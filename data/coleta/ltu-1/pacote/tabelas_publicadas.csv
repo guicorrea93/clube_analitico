@@ -327,7 +327,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2001,Liga,,5,Inakaras,Inkaras Kaunas,36,11,12,13,50,44,45,https://en.wikipedia.org/wiki/2001_A_Lyga
 2001,Liga,,6,Geležinis Vilkas,Geležinis Vilkas,36,10,6,20,42,69,36,https://en.wikipedia.org/wiki/2001_A_Lyga
 2001,Liga,,7,Nevėžis,Nevėžis,36,8,11,17,33,54,35,https://en.wikipedia.org/wiki/2001_A_Lyga
-2001,Liga,,8,Sakalas,Kareda Kaunas,36,7,13,16,32,61,34,https://en.wikipedia.org/wiki/2001_A_Lyga
+2001,Liga,,8,Sakalas,Sakalas Šiauliai,36,7,13,16,32,61,34,https://en.wikipedia.org/wiki/2001_A_Lyga
 2001,Liga,,9,Vėtra,Vėtra,36,7,11,18,32,57,32,https://en.wikipedia.org/wiki/2001_A_Lyga
 2001,Liga,,10,Dainava,Dainava Alytus,36,7,9,20,34,83,30,https://en.wikipedia.org/wiki/2001_A_Lyga
 2001,Liga,,1,FBK Kaunas,FBK Kaunas,36,26,7,3,76,13,85,https://www.rsssf.org/tablesl/lito01.html
@@ -337,7 +337,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2001,Liga,,5,Inkaras Kaunas,Inkaras Kaunas,36,11,12,13,50,44,45,https://www.rsssf.org/tablesl/lito01.html
 2001,Liga,,6,Gelezinis Vilkas Vilnius,Geležinis Vilkas,36,10,6,20,42,69,36,https://www.rsssf.org/tablesl/lito01.html
 2001,Liga,,7,Nevezis Kedainiai,Nevėžis,36,8,11,17,33,54,35,https://www.rsssf.org/tablesl/lito01.html
-2001,Liga,,8,Sakalas Siauliai,Kareda Kaunas,36,7,13,16,32,61,34,https://www.rsssf.org/tablesl/lito01.html
+2001,Liga,,8,Sakalas Siauliai,Sakalas Šiauliai,36,7,13,16,32,61,34,https://www.rsssf.org/tablesl/lito01.html
 2001,Liga,,9,Vetra Rudiskes,Vėtra,36,7,11,18,32,57,32,https://www.rsssf.org/tablesl/lito01.html
 2001,Liga,,10,Dainava Alytus,Dainava Alytus,36,7,9,20,34,83,30,https://www.rsssf.org/tablesl/lito01.html
 2002,Liga,,1,FBK Kaunas,FBK Kaunas,32,24,6,2,85,20,78,https://en.wikipedia.org/wiki/2002_A_Lyga
@@ -346,7 +346,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2002,Liga,,4,Žalgiris,Žalgiris,32,12,11,9,46,37,47,https://en.wikipedia.org/wiki/2002_A_Lyga
 2002,Liga,,5,Inkaras,Inkaras Kaunas,32,13,7,12,34,29,46,https://en.wikipedia.org/wiki/2002_A_Lyga
 2002,Liga,,6,Sūduva,Sūduva,32,11,8,13,44,50,41,https://en.wikipedia.org/wiki/2002_A_Lyga
-2002,Liga,,7,Sakalas,Kareda Kaunas,32,8,10,14,30,56,34,https://en.wikipedia.org/wiki/2002_A_Lyga
+2002,Liga,,7,Sakalas,Sakalas Šiauliai,32,8,10,14,30,56,34,https://en.wikipedia.org/wiki/2002_A_Lyga
 2002,Liga,,8,Geležinis Vilkas,Geležinis Vilkas,32,4,6,22,26,75,18,https://en.wikipedia.org/wiki/2002_A_Lyga
 2002,Liga,,9,Nevėžis,Nevėžis,32,2,6,24,19,70,12,https://en.wikipedia.org/wiki/2002_A_Lyga
 2002,Liga,,1,FBK Kaunas,FBK Kaunas,32,24,6,2,85,20,78,https://www.rsssf.org/tablesl/lito02.html
@@ -355,7 +355,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2002,Liga,,4,Zalgiris Vilnius,Žalgiris,32,12,11,9,46,37,47,https://www.rsssf.org/tablesl/lito02.html
 2002,Liga,,5,Inkaras Kaunas,Inkaras Kaunas,32,13,7,12,34,29,46,https://www.rsssf.org/tablesl/lito02.html
 2002,Liga,,6,Suduva Marijampole,Sūduva,32,11,8,13,44,50,41,https://www.rsssf.org/tablesl/lito02.html
-2002,Liga,,7,Sakalas Siauliai,Kareda Kaunas,32,8,10,14,30,56,34,https://www.rsssf.org/tablesl/lito02.html
+2002,Liga,,7,Sakalas Siauliai,Sakalas Šiauliai,32,8,10,14,30,56,34,https://www.rsssf.org/tablesl/lito02.html
 2002,Liga,,8,Gelezinis Vilkas Vilnius,Geležinis Vilkas,32,4,6,22,26,75,18,https://www.rsssf.org/tablesl/lito02.html
 2002,Liga,,9,Nevezis Kedainiai,Nevėžis,32,2,6,24,19,70,12,https://www.rsssf.org/tablesl/lito02.html
 2003,Liga,,1,FBK Kaunas,FBK Kaunas,28,21,5,2,64,20,68,https://en.wikipedia.org/wiki/2003_A_Lyga
@@ -365,7 +365,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2003,Liga,,5,Atlantas,Atlantas,28,9,6,13,27,30,33,https://en.wikipedia.org/wiki/2003_A_Lyga
 2003,Liga,,6,Sūduva,Sūduva,28,8,8,12,39,45,32,https://en.wikipedia.org/wiki/2003_A_Lyga
 2003,Liga,,7,Šviesa,FC Vilnius,28,7,5,16,25,38,26,https://en.wikipedia.org/wiki/2003_A_Lyga
-2003,Liga,,8,Sakalas,Kareda Kaunas,28,1,5,22,13,86,8,https://en.wikipedia.org/wiki/2003_A_Lyga
+2003,Liga,,8,Sakalas,Sakalas Šiauliai,28,1,5,22,13,86,8,https://en.wikipedia.org/wiki/2003_A_Lyga
 2003,Liga,,1,FBK Kaunas,FBK Kaunas,28,21,5,2,64,20,68,https://www.rsssf.org/tablesl/lito03.html
 2003,Liga,,2,Ekranas Panevezys,Ekranas,28,18,8,2,50,19,62,https://www.rsssf.org/tablesl/lito03.html
 2003,Liga,,3,Vetra Rudiskes,Vėtra,28,13,8,7,42,22,47,https://www.rsssf.org/tablesl/lito03.html
@@ -373,7 +373,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2003,Liga,,5,Atlantas Klaipeda,Atlantas,28,9,6,13,27,30,33,https://www.rsssf.org/tablesl/lito03.html
 2003,Liga,,6,Suduva Marijampole,Sūduva,28,8,8,12,39,45,32,https://www.rsssf.org/tablesl/lito03.html
 2003,Liga,,7,Sviesa Vilnius,FC Vilnius,28,7,5,16,25,38,26,https://www.rsssf.org/tablesl/lito03.html
-2003,Liga,,8,Sakalas Siauliai,Kareda Kaunas,28,1,5,22,13,86,8,https://www.rsssf.org/tablesl/lito03.html
+2003,Liga,,8,Sakalas Siauliai,Sakalas Šiauliai,28,1,5,22,13,86,8,https://www.rsssf.org/tablesl/lito03.html
 2004,Liga,,1,FBK Kaunas,FBK Kaunas,28,20,5,3,49,19,65,https://en.wikipedia.org/wiki/2004_A_Lyga
 2004,Liga,,2,Ekranas,Ekranas,28,20,2,6,59,22,62,https://en.wikipedia.org/wiki/2004_A_Lyga
 2004,Liga,,3,Atlantas,Atlantas,28,15,5,8,36,29,50,https://en.wikipedia.org/wiki/2004_A_Lyga
@@ -1142,13 +1142,13 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1935,Fase regional,Klaipėda,2,Šaulys Klaipėda,Šaulys Klaipėda,4,2,0,2,6,11,4,https://en.wikipedia.org/wiki/1935_LFF_Lyga
 1935,Fase regional,Klaipėda,3,MSK Klaipėda,MSK Klaipėda,3,1,0,2,5,13,2,https://en.wikipedia.org/wiki/1935_LFF_Lyga
 1935,Fase regional,Klaipėda,4,KDS Klaipėda,KDS Klaipėda,3,0,0,3,1,11,0,https://en.wikipedia.org/wiki/1935_LFF_Lyga
-1935,Fase regional,Šiauliai,1,Sakalas Siauliai,Kareda Kaunas,5,5,0,0,25,1,10,https://www.rsssf.org/tablesl/litohist.html
+1935,Fase regional,Šiauliai,1,Sakalas Siauliai,Sakalas Šiauliai,5,5,0,0,25,1,10,https://www.rsssf.org/tablesl/litohist.html
 1935,Fase regional,Šiauliai,2,VIII pestinink. plk.,VIII PP Šiauliai,5,3,1,1,18,14,7,https://www.rsssf.org/tablesl/litohist.html
 1935,Fase regional,Šiauliai,3,SSK Siauliai,ŠSK Šiauliai,5,3,1,1,16,13,7,https://www.rsssf.org/tablesl/litohist.html
 1935,Fase regional,Šiauliai,4,Makabi Siauliai,Makabi Šiauliai,5,1,1,3,11,18,3,https://www.rsssf.org/tablesl/litohist.html
 1935,Fase regional,Šiauliai,5,LGSF Siauliai,LGSF Šiauliai,5,1,1,3,7,18,3,https://www.rsssf.org/tablesl/litohist.html
 1935,Fase regional,Šiauliai,6,JSO Siauliai,JSO Šiauliai,5,0,0,5,3,16,0,https://www.rsssf.org/tablesl/litohist.html
-1935,Fase regional,Šiauliai,1,Sakalas Šiauliai,Kareda Kaunas,5,5,0,0,25,1,10,https://en.wikipedia.org/wiki/1935_LFF_Lyga
+1935,Fase regional,Šiauliai,1,Sakalas Šiauliai,Sakalas Šiauliai,5,5,0,0,25,1,10,https://en.wikipedia.org/wiki/1935_LFF_Lyga
 1935,Fase regional,Šiauliai,2,VIII PP Šiauliai,VIII PP Šiauliai,5,3,1,1,18,14,7,https://en.wikipedia.org/wiki/1935_LFF_Lyga
 1935,Fase regional,Šiauliai,3,ŠSK Šiauliai,ŠSK Šiauliai,5,3,1,1,16,13,7,https://en.wikipedia.org/wiki/1935_LFF_Lyga
 1935,Fase regional,Šiauliai,4,Makabi Šiauliai,Makabi Šiauliai,5,1,1,3,11,18,3,https://en.wikipedia.org/wiki/1935_LFF_Lyga
@@ -1203,7 +1203,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1937/38,Liga,,7,CJSO Kaunas,CJSO Kaunas,18,7,2,9,30,30,16,https://www.rsssf.org/tablesl/litohist.html
 1937/38,Liga,,8,Makabi Kaunas,Makabi Kaunas,18,5,3,10,25,45,13,https://www.rsssf.org/tablesl/litohist.html
 1937/38,Liga,,9,JSO Kybartai,JSO Kybartai,18,2,2,14,15,60,6,https://www.rsssf.org/tablesl/litohist.html
-1937/38,Liga,,10,Sakalas Siauliai,Kareda Kaunas,18,2,1,15,15,66,5,https://www.rsssf.org/tablesl/litohist.html
+1937/38,Liga,,10,Sakalas Siauliai,Sakalas Šiauliai,18,2,1,15,15,66,5,https://www.rsssf.org/tablesl/litohist.html
 1937/38,Liga,,1,KSS Klaipėda,KSS Klaipėda,18,12,2,4,54,20,26,https://en.wikipedia.org/wiki/1937–38_LFF_Lyga
 1937/38,Liga,,2,LGSF Kaunas,LGSF Kaunas,18,12,2,4,43,18,26,https://en.wikipedia.org/wiki/1937–38_LFF_Lyga
 1937/38,Liga,,3,Švyturys Klaipėda,Švyturys Klaipėda,18,11,2,5,34,20,24,https://en.wikipedia.org/wiki/1937–38_LFF_Lyga
@@ -1213,7 +1213,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1937/38,Liga,,7,CJSO Kaunas,CJSO Kaunas,18,7,2,9,30,30,16,https://en.wikipedia.org/wiki/1937–38_LFF_Lyga
 1937/38,Liga,,8,Makabi Kaunas,Makabi Kaunas,18,5,3,10,25,45,13,https://en.wikipedia.org/wiki/1937–38_LFF_Lyga
 1937/38,Liga,,9,JSO Kybartai,JSO Kybartai,18,2,2,14,15,60,6,https://en.wikipedia.org/wiki/1937–38_LFF_Lyga
-1937/38,Liga,,10,Sakalas Šiauliai,Kareda Kaunas,18,2,1,15,15,66,5,https://en.wikipedia.org/wiki/1937–38_LFF_Lyga
+1937/38,Liga,,10,Sakalas Šiauliai,Sakalas Šiauliai,18,2,1,15,15,66,5,https://en.wikipedia.org/wiki/1937–38_LFF_Lyga
 1938/39,Liga,,1,LGSF Kaunas,LGSF Kaunas,13,8,1,4,31,20,17,https://www.rsssf.org/tablesl/litohist.html
 1938/39,Liga,,2,Kovas Kaunas,Kovas Kaunas,13,8,0,5,28,18,16,https://www.rsssf.org/tablesl/litohist.html
 1938/39,Liga,,3,KSS Klaipeda/Telsiai,KSS Klaipėda,13,8,0,5,34,31,16,https://www.rsssf.org/tablesl/litohist.html

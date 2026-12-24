@@ -1,10 +1,14 @@
 """Cadastro dos clubes finlandeses (fin-1).
 
-Chave: o nome de exibição no painel, o título do artigo da Wikipédia (em inglês) sem a sigla ("FC Haka" -> "Haka", "FC
-Inter Turku" -> "Inter Turku", "FF Jaro" -> "Jaro", "AC Allianssi" -> "Allianssi"), sem o "(football)", "(men)" e
-"(men's football)" e sem o ano dos refundados ("FC Kiffen 08" -> "Kiffen"). A sigla fica quando o resto é só o nome da
-cidade ("FC Lahti", "FC Oulu", "AC Oulu", "FC Hämeenlinna"), como o "OFK Beograd" do srb-1. Os artigos de nome por
-extenso ficam com o título ("Helsingin Jalkapalloklubi", "Turun Palloseura", "Kuopion Palloseura", "Vaasan Palloseura").
+Chave: o título do artigo da Wikipédia (em inglês) sem a sigla ("FC Haka" -> "Haka", "FC Inter Turku" -> "Inter
+Turku", "FF Jaro" -> "Jaro", "AC Allianssi" -> "Allianssi"), sem o "(football)", "(men)" e "(men's football)" e sem o
+ano dos refundados ("FC Kiffen 08" -> "Kiffen"). A sigla fica quando o resto é só o nome da cidade ("FC Lahti", "FC
+Oulu", "AC Oulu", "FC Hämeenlinna"), como o "OFK Beograd" do srb-1. Os artigos de nome por extenso ficam com o título
+("Helsingin Jalkapalloklubi", "Turun Palloseura", "Kuopion Palloseura", "Vaasan Palloseura") na chave.
+Nome de exibição no painel (PE-T3, decisão do Guilherme, 24/12/2026, como na isl-1): a chave, menos nos clubes de nome
+por extenso, que aparecem com o nome curto de uso comum, o que o próprio artigo dá ("Helsingin Jalkapalloklubi" ->
+"HJK", "Turun Palloseura" -> "TPS", "Kuopion Palloseura" -> "KuPS", "Myllykosken Pallo −47" -> "MyPa"), ou, sem ele, o
+das tabelas da Wikipédia (EXIBICAO, no fim do arquivo). A chave não muda.
 Sem artigo em inglês (a era de copa e a copa de 1945, pela Wikipédia em finlandês): o título do artigo em finlandês, sem
 o "(jalkapallo)" e o "(urheiluseura)", ou o nome do link vermelho. Nome que já existe noutro país: com a cidade entre
 parênteses ("IF Drott (Pietarsaari)", "Arsenal (Helsinki)"). País: FIN (também os clubes de Viipuri e Sortavala, hoje
@@ -985,5 +989,27 @@ def familia(chave: str) -> list[str]:
     return next((f for f in FAMILIAS if chave in f), [chave])
 
 
+# Nome de exibição dos clubes de nome por extenso (PE-T3, decisão do Guilherme, 24/12/2026: nomes curtos e de uso comum,
+# como na isl-1; a chave não muda). Fonte: a 1ª frase ou o quadro do artigo da Wikipédia em inglês (consulta de
+# 24/12/2026: "Helsingin Jalkapalloklubi (HJK)", "commonly referred to as MyPa", "Kemin Palloseura (or KePS)", "Turun
+# Urheiluliitto (TuUL)", "abbreviated PPJ", "Short name: TaPa", o quadro "Ilves-Kissat"; "formerly known as
+# Polyteknikkojen urheiluseura ... or PUS", o nome do clube em 1908 e 1909, os únicos anos dele aqui); sem a sigla no
+# artigo, o nome das tabelas da Wikipédia ("KoRe Kotka" para o Kotkan Reipas; "VPV", "YVPS" e "YVP" na Wikipédia em
+# finlandês). Nenhum colide com um clube de outro país nos clubes.csv dos pacotes (conferido sem pontos e acentos).
+EXIBICAO: dict[str, str] = {
+    "Helsingin Jalkapalloklubi": "HJK", "Turun Palloseura": "TPS", "Kuopion Palloseura": "KuPS",
+    "Myllykosken Pallo −47": "MyPa", "Vaasan Palloseura": "VPS", "Helsingin Palloseura": "HPS",
+    "Kotkan Työväen Palloilijat": "KTP", "Kokkolan Palloveikot": "KPV", "Rovaniemen Palloseura": "RoPS",
+    "Seinäjoen Jalkapallokerho": "SJK", "Oulun Palloseura": "OPS", "Oulun Työväen Palloilijat": "OTP",
+    "Mikkelin Pallo-Kissat": "MiPK", "Mikkelin Palloilijat": "MP", "Kemin Palloseura": "KePS",
+    "Kajaanin Palloilijat": "KaPa", "Kotkan Reipas": "KoRe", "Pallo-Pojat Juniorit": "PPJ",
+    "Rosenlewin Urheilijat-38": "RU-38", "Tampereen Kisatoverit": "TKT", "Tampereen Pallo-Veikot": "TPV",
+    "Tampereen Palloilijat": "TaPa", "Tampereen-Viipurin Ilves-Kissat": "Ilves-Kissat", "Turun Pallokerho": "TPK",
+    "Turun Toverit": "TuTo", "Turun Urheiluliitto": "TuUL", "Turun Weikot": "TuWe", "Vaasan Pallo-Veikot": "VPV",
+    "Ylä-Vuoksen Palloseura": "YVPS", "Yhdistyneitten Villatehtaitten Palloilijat": "YVP",
+    "Aalto University Sports Club": "PUS", "Unitas Sports Club": "Unitas",
+}
+
+
 def exibicao(chave_clube: str) -> str:
-    return chave_clube
+    return EXIBICAO.get(chave_clube, chave_clube)

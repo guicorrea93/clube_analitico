@@ -1530,7 +1530,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,1,Atlantas,2,3,1,1,0,0,2,1,meio
 2002,1,Geležinis Vilkas,3,3,1,1,0,0,1,0,meio
 2002,1,Žalgiris,4,3,1,1,0,0,1,0,meio
-2002,1,Kareda Kaunas,5,0,1,0,0,1,1,2,meio
+2002,1,Sakalas Šiauliai,5,0,1,0,0,1,1,2,meio
 2002,1,Ekranas,6,0,1,0,0,1,0,1,meio
 2002,1,Nevėžis,7,0,1,0,0,1,0,1,meio
 2002,1,Sūduva,8,0,1,0,0,1,1,5,rebaixamento
@@ -1539,14 +1539,14 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,2,Atlantas,3,6,2,2,0,0,3,1,meio
 2002,2,Inkaras Kaunas,4,3,1,1,0,0,1,0,meio
 2002,2,Geležinis Vilkas,5,3,2,1,0,1,2,3,meio
-2002,2,Kareda Kaunas,6,0,2,0,0,2,2,4,meio
+2002,2,Sakalas Šiauliai,6,0,2,0,0,2,2,4,meio
 2002,2,Ekranas,7,0,2,0,0,2,0,2,meio
 2002,2,Nevėžis,8,0,2,0,0,2,0,2,rebaixamento
 2002,2,Sūduva,9,0,1,0,0,1,1,5,rebaixamento
 2002,3,FBK Kaunas,1,9,3,3,0,0,9,2,titulo
 2002,3,Žalgiris,2,9,3,3,0,0,6,1,meio
 2002,3,Atlantas,3,9,3,3,0,0,4,1,meio
-2002,3,Kareda Kaunas,4,3,3,1,0,2,4,4,meio
+2002,3,Sakalas Šiauliai,4,3,3,1,0,2,4,4,meio
 2002,3,Inkaras Kaunas,5,3,2,1,0,1,1,2,meio
 2002,3,Geležinis Vilkas,6,3,3,1,0,2,2,4,meio
 2002,3,Ekranas,7,0,2,0,0,2,0,2,meio
@@ -1555,7 +1555,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,4,FBK Kaunas,1,12,4,4,0,0,12,2,titulo
 2002,4,Atlantas,2,12,4,4,0,0,7,1,meio
 2002,4,Žalgiris,3,12,4,4,0,0,7,1,meio
-2002,4,Kareda Kaunas,4,3,3,1,0,2,4,4,meio
+2002,4,Sakalas Šiauliai,4,3,3,1,0,2,4,4,meio
 2002,4,Sūduva,5,3,3,1,0,2,3,7,meio
 2002,4,Inkaras Kaunas,6,3,3,1,0,2,1,5,meio
 2002,4,Geležinis Vilkas,7,3,4,1,0,3,2,7,meio
@@ -1564,7 +1564,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,5,FBK Kaunas,1,15,5,5,0,0,13,2,titulo
 2002,5,Žalgiris,2,12,4,4,0,0,7,1,meio
 2002,5,Atlantas,3,12,5,4,0,1,8,4,meio
-2002,5,Kareda Kaunas,4,4,4,1,1,2,4,4,meio
+2002,5,Sakalas Šiauliai,4,4,4,1,1,2,4,4,meio
 2002,5,Sūduva,5,4,4,1,1,2,4,8,meio
 2002,5,Geležinis Vilkas,6,4,5,1,1,3,3,8,meio
 2002,5,Ekranas,7,3,4,1,0,3,3,4,meio
@@ -1573,7 +1573,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,6,FBK Kaunas,1,18,6,6,0,0,14,2,titulo
 2002,6,Žalgiris,2,15,5,5,0,0,10,2,meio
 2002,6,Atlantas,3,12,6,4,0,2,9,7,meio
-2002,6,Kareda Kaunas,4,5,5,1,2,2,4,4,meio
+2002,6,Sakalas Šiauliai,4,5,5,1,2,2,4,4,meio
 2002,6,Sūduva,5,5,5,1,2,2,5,9,meio
 2002,6,Geležinis Vilkas,6,5,6,1,2,3,3,8,meio
 2002,6,Inkaras Kaunas,7,4,5,1,1,3,2,7,meio
@@ -1582,7 +1582,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,7,FBK Kaunas,1,19,7,6,1,0,16,4,titulo
 2002,7,Žalgiris,2,16,6,5,1,0,12,4,meio
 2002,7,Atlantas,3,12,6,4,0,2,9,7,meio
-2002,7,Kareda Kaunas,4,8,6,2,2,2,5,4,meio
+2002,7,Sakalas Šiauliai,4,8,6,2,2,2,5,4,meio
 2002,7,Geležinis Vilkas,5,8,7,2,2,3,5,9,meio
 2002,7,Ekranas,6,6,6,2,0,4,5,5,meio
 2002,7,Sūduva,7,5,6,1,2,3,5,11,meio
@@ -1591,7 +1591,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,8,FBK Kaunas,1,22,8,7,1,0,17,4,titulo
 2002,8,Žalgiris,2,17,7,5,2,0,13,5,meio
 2002,8,Atlantas,3,12,7,4,0,3,9,8,meio
-2002,8,Kareda Kaunas,4,9,7,2,3,2,6,5,meio
+2002,8,Sakalas Šiauliai,4,9,7,2,3,2,6,5,meio
 2002,8,Geležinis Vilkas,5,8,7,2,2,3,5,9,meio
 2002,8,Ekranas,6,7,7,2,1,4,6,6,meio
 2002,8,Inkaras Kaunas,7,7,7,2,1,4,3,8,meio
@@ -1602,7 +1602,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,9,Atlantas,3,15,8,5,0,3,12,9,meio
 2002,9,Ekranas,4,10,8,3,1,4,10,7,meio
 2002,9,Inkaras Kaunas,5,10,8,3,1,4,6,9,meio
-2002,9,Kareda Kaunas,6,9,8,2,3,3,7,8,meio
+2002,9,Sakalas Šiauliai,6,9,8,2,3,3,7,8,meio
 2002,9,Geležinis Vilkas,7,8,8,2,2,4,6,12,meio
 2002,9,Sūduva,8,6,8,1,3,4,7,15,rebaixamento
 2002,9,Nevėžis,9,1,8,0,1,7,2,13,rebaixamento
@@ -1611,7 +1611,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,10,Atlantas,3,18,9,6,0,3,16,10,meio
 2002,10,Ekranas,4,13,9,4,1,4,12,7,meio
 2002,10,Inkaras Kaunas,5,10,8,3,1,4,6,9,meio
-2002,10,Kareda Kaunas,6,9,9,2,3,4,8,12,meio
+2002,10,Sakalas Šiauliai,6,9,9,2,3,4,8,12,meio
 2002,10,Geležinis Vilkas,7,8,9,2,2,5,6,14,meio
 2002,10,Sūduva,8,6,9,1,3,5,7,20,rebaixamento
 2002,10,Nevėžis,9,2,9,0,2,7,2,13,rebaixamento
@@ -1620,7 +1620,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,11,Atlantas,3,21,10,7,0,3,20,11,meio
 2002,11,Ekranas,4,13,10,4,1,5,12,8,meio
 2002,11,Inkaras Kaunas,5,13,9,4,1,4,7,9,meio
-2002,11,Kareda Kaunas,6,9,10,2,3,5,8,18,meio
+2002,11,Sakalas Šiauliai,6,9,10,2,3,5,8,18,meio
 2002,11,Geležinis Vilkas,7,8,10,2,2,6,6,16,meio
 2002,11,Sūduva,8,6,9,1,3,5,7,20,rebaixamento
 2002,11,Nevėžis,9,2,10,0,2,8,3,17,rebaixamento
@@ -1629,7 +1629,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,12,Atlantas,3,24,11,8,0,3,24,11,meio
 2002,12,Ekranas,4,13,10,4,1,5,12,8,meio
 2002,12,Inkaras Kaunas,5,13,10,4,1,5,8,11,meio
-2002,12,Kareda Kaunas,6,10,11,2,4,5,9,19,meio
+2002,12,Sakalas Šiauliai,6,10,11,2,4,5,9,19,meio
 2002,12,Geležinis Vilkas,7,8,11,2,2,7,6,20,meio
 2002,12,Sūduva,8,7,10,1,4,5,8,21,rebaixamento
 2002,12,Nevėžis,9,2,11,0,2,9,3,27,rebaixamento
@@ -1638,7 +1638,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,13,Atlantas,3,27,12,9,0,3,26,11,meio
 2002,13,Ekranas,4,14,11,4,2,5,12,8,meio
 2002,13,Inkaras Kaunas,5,13,11,4,1,6,8,13,meio
-2002,13,Kareda Kaunas,6,10,11,2,4,5,9,19,meio
+2002,13,Sakalas Šiauliai,6,10,11,2,4,5,9,19,meio
 2002,13,Sūduva,7,10,11,2,4,5,10,21,meio
 2002,13,Geležinis Vilkas,8,8,12,2,2,8,7,24,rebaixamento
 2002,13,Nevėžis,9,2,12,0,2,10,3,29,rebaixamento
@@ -1646,7 +1646,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,14,Atlantas,2,30,13,10,0,3,28,12,meio
 2002,14,Žalgiris,3,28,12,8,4,0,20,7,meio
 2002,14,Ekranas,4,14,12,4,2,6,13,10,meio
-2002,14,Kareda Kaunas,5,13,12,3,4,5,11,19,meio
+2002,14,Sakalas Šiauliai,5,13,12,3,4,5,11,19,meio
 2002,14,Inkaras Kaunas,6,13,12,4,1,7,8,16,meio
 2002,14,Sūduva,7,13,12,3,4,5,11,21,meio
 2002,14,Geležinis Vilkas,8,8,13,2,2,9,7,25,rebaixamento
@@ -1655,7 +1655,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,15,Atlantas,2,33,14,11,0,3,29,12,meio
 2002,15,Žalgiris,3,28,13,8,4,1,20,8,meio
 2002,15,Ekranas,4,17,13,5,2,6,14,10,meio
-2002,15,Kareda Kaunas,5,16,13,4,4,5,14,20,meio
+2002,15,Sakalas Šiauliai,5,16,13,4,4,5,14,20,meio
 2002,15,Inkaras Kaunas,6,16,13,5,1,7,10,16,meio
 2002,15,Sūduva,7,13,13,3,4,6,11,23,meio
 2002,15,Geležinis Vilkas,8,8,14,2,2,10,8,28,rebaixamento
@@ -1664,7 +1664,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,16,Atlantas,2,33,14,11,0,3,29,12,meio
 2002,16,Žalgiris,3,28,14,8,4,2,20,10,meio
 2002,16,Ekranas,4,17,14,5,2,7,14,11,meio
-2002,16,Kareda Kaunas,5,17,14,4,5,5,14,20,meio
+2002,16,Sakalas Šiauliai,5,17,14,4,5,5,14,20,meio
 2002,16,Inkaras Kaunas,6,17,14,5,2,7,10,16,meio
 2002,16,Sūduva,7,16,14,4,4,6,12,23,meio
 2002,16,Geležinis Vilkas,8,8,15,2,2,11,11,32,rebaixamento
@@ -1674,7 +1674,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,17,Žalgiris,3,31,15,9,4,2,23,10,meio
 2002,17,Ekranas,4,20,15,6,2,7,17,12,meio
 2002,17,Inkaras Kaunas,5,20,15,6,2,7,13,16,meio
-2002,17,Kareda Kaunas,6,17,15,4,5,6,15,23,meio
+2002,17,Sakalas Šiauliai,6,17,15,4,5,6,15,23,meio
 2002,17,Sūduva,7,16,15,4,4,7,12,26,meio
 2002,17,Geležinis Vilkas,8,8,15,2,2,11,11,32,rebaixamento
 2002,17,Nevėžis,9,5,15,1,2,12,7,37,rebaixamento
@@ -1683,7 +1683,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,18,Žalgiris,3,34,16,10,4,2,26,10,meio
 2002,18,Ekranas,4,23,16,7,2,7,19,12,meio
 2002,18,Inkaras Kaunas,5,23,16,7,2,7,14,16,meio
-2002,18,Kareda Kaunas,6,17,16,4,5,7,15,26,meio
+2002,18,Sakalas Šiauliai,6,17,16,4,5,7,15,26,meio
 2002,18,Sūduva,7,16,16,4,4,8,13,30,meio
 2002,18,Geležinis Vilkas,8,8,16,2,2,12,11,33,rebaixamento
 2002,18,Nevėžis,9,5,16,1,2,13,7,39,rebaixamento
@@ -1692,7 +1692,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,19,Žalgiris,3,37,17,11,4,2,31,13,meio
 2002,19,Ekranas,4,26,17,8,2,7,22,13,meio
 2002,19,Inkaras Kaunas,5,23,16,7,2,7,14,16,meio
-2002,19,Kareda Kaunas,6,17,17,4,5,8,15,29,meio
+2002,19,Sakalas Šiauliai,6,17,17,4,5,8,15,29,meio
 2002,19,Sūduva,7,17,17,4,5,8,14,31,meio
 2002,19,Geležinis Vilkas,8,8,17,2,2,13,12,36,rebaixamento
 2002,19,Nevėžis,9,5,17,1,2,14,10,44,rebaixamento
@@ -1701,7 +1701,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,20,Žalgiris,3,38,18,11,5,2,32,14,meio
 2002,20,Ekranas,4,29,18,9,2,7,24,14,meio
 2002,20,Inkaras Kaunas,5,23,17,7,2,8,15,18,meio
-2002,20,Kareda Kaunas,6,17,18,4,5,9,16,33,meio
+2002,20,Sakalas Šiauliai,6,17,18,4,5,9,16,33,meio
 2002,20,Sūduva,7,17,17,4,5,8,14,31,meio
 2002,20,Geležinis Vilkas,8,9,18,2,3,13,13,37,rebaixamento
 2002,20,Nevėžis,9,6,18,1,3,14,10,44,rebaixamento
@@ -1711,7 +1711,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,21,Ekranas,4,29,18,9,2,7,24,14,meio
 2002,21,Inkaras Kaunas,5,26,18,8,2,8,17,18,meio
 2002,21,Sūduva,6,20,18,5,5,8,18,32,meio
-2002,21,Kareda Kaunas,7,17,19,4,5,10,17,37,meio
+2002,21,Sakalas Šiauliai,7,17,19,4,5,10,17,37,meio
 2002,21,Geležinis Vilkas,8,12,19,3,3,13,14,37,rebaixamento
 2002,21,Nevėžis,9,6,19,1,3,15,12,49,rebaixamento
 2002,22,FBK Kaunas,1,51,20,16,3,1,61,11,titulo
@@ -1720,7 +1720,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,22,Ekranas,4,30,19,9,3,7,24,14,meio
 2002,22,Inkaras Kaunas,5,29,19,9,2,8,18,18,meio
 2002,22,Sūduva,6,23,19,6,5,8,20,33,meio
-2002,22,Kareda Kaunas,7,17,19,4,5,10,17,37,meio
+2002,22,Sakalas Šiauliai,7,17,19,4,5,10,17,37,meio
 2002,22,Geležinis Vilkas,8,12,20,3,3,14,15,41,rebaixamento
 2002,22,Nevėžis,9,6,20,1,3,16,13,51,rebaixamento
 2002,23,FBK Kaunas,1,54,21,17,3,1,62,11,titulo
@@ -1729,7 +1729,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,23,Ekranas,4,30,20,9,3,8,25,18,meio
 2002,23,Inkaras Kaunas,5,29,20,9,2,9,18,19,meio
 2002,23,Sūduva,6,26,20,7,5,8,24,35,meio
-2002,23,Kareda Kaunas,7,20,20,5,5,10,20,37,meio
+2002,23,Sakalas Šiauliai,7,20,20,5,5,10,20,37,meio
 2002,23,Geležinis Vilkas,8,12,21,3,3,15,17,45,rebaixamento
 2002,23,Nevėžis,9,6,21,1,3,17,13,54,rebaixamento
 2002,24,FBK Kaunas,1,54,22,17,3,2,62,12,titulo
@@ -1738,7 +1738,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,24,Ekranas,4,33,21,10,3,8,26,18,meio
 2002,24,Inkaras Kaunas,5,29,21,9,2,10,18,21,meio
 2002,24,Sūduva,6,29,21,8,5,8,26,35,meio
-2002,24,Kareda Kaunas,7,21,21,5,6,10,21,38,meio
+2002,24,Sakalas Šiauliai,7,21,21,5,6,10,21,38,meio
 2002,24,Geležinis Vilkas,8,13,22,3,4,15,18,46,rebaixamento
 2002,24,Nevėžis,9,6,21,1,3,17,13,54,rebaixamento
 2002,25,FBK Kaunas,1,57,23,18,3,2,65,14,titulo
@@ -1747,7 +1747,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,25,Ekranas,4,36,22,11,3,8,30,19,meio
 2002,25,Inkaras Kaunas,5,30,22,9,3,10,19,22,meio
 2002,25,Sūduva,6,29,22,8,5,9,27,39,meio
-2002,25,Kareda Kaunas,7,22,22,5,7,10,22,39,meio
+2002,25,Sakalas Šiauliai,7,22,22,5,7,10,22,39,meio
 2002,25,Geležinis Vilkas,8,14,23,3,5,15,19,47,rebaixamento
 2002,25,Nevėžis,9,7,22,1,4,17,14,55,rebaixamento
 2002,26,FBK Kaunas,1,58,24,18,4,2,66,15,titulo
@@ -1756,7 +1756,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,26,Ekranas,4,37,23,11,4,8,30,19,meio
 2002,26,Inkaras Kaunas,5,33,23,10,3,10,20,22,meio
 2002,26,Sūduva,6,30,23,8,6,9,29,41,meio
-2002,26,Kareda Kaunas,7,23,23,5,8,10,22,39,meio
+2002,26,Sakalas Šiauliai,7,23,23,5,8,10,22,39,meio
 2002,26,Geležinis Vilkas,8,14,23,3,5,15,19,47,rebaixamento
 2002,26,Nevėžis,9,7,23,1,4,18,14,56,rebaixamento
 2002,27,FBK Kaunas,1,58,24,18,4,2,66,15,titulo
@@ -1765,7 +1765,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,27,Ekranas,4,40,24,12,4,8,33,20,meio
 2002,27,Inkaras Kaunas,5,36,24,11,3,10,28,22,meio
 2002,27,Sūduva,6,30,24,8,6,10,29,42,meio
-2002,27,Kareda Kaunas,7,26,24,6,8,10,23,39,meio
+2002,27,Sakalas Šiauliai,7,26,24,6,8,10,23,39,meio
 2002,27,Geležinis Vilkas,8,14,24,3,5,16,19,55,rebaixamento
 2002,27,Nevėžis,9,7,24,1,4,19,15,59,rebaixamento
 2002,28,FBK Kaunas,1,61,25,19,4,2,70,16,titulo
@@ -1774,7 +1774,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,28,Žalgiris,4,42,25,11,9,5,36,22,meio
 2002,28,Inkaras Kaunas,5,36,24,11,3,10,28,22,meio
 2002,28,Sūduva,6,30,25,8,6,11,30,46,meio
-2002,28,Kareda Kaunas,7,26,25,6,8,11,23,41,meio
+2002,28,Sakalas Šiauliai,7,26,25,6,8,11,23,41,meio
 2002,28,Geležinis Vilkas,8,14,25,3,5,17,19,58,rebaixamento
 2002,28,Nevėžis,9,8,25,1,5,19,15,59,rebaixamento
 2002,29,FBK Kaunas,1,64,26,20,4,2,71,16,titulo
@@ -1783,7 +1783,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,29,Žalgiris,4,43,26,11,10,5,38,24,meio
 2002,29,Inkaras Kaunas,5,37,25,11,4,10,28,22,meio
 2002,29,Sūduva,6,30,25,8,6,11,30,46,meio
-2002,29,Kareda Kaunas,7,26,26,6,8,12,23,42,meio
+2002,29,Sakalas Šiauliai,7,26,26,6,8,12,23,42,meio
 2002,29,Geležinis Vilkas,8,15,26,3,6,17,21,60,rebaixamento
 2002,29,Nevėžis,9,8,26,1,5,20,16,62,rebaixamento
 2002,30,FBK Kaunas,1,67,27,21,4,2,74,17,titulo
@@ -1792,7 +1792,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,30,Žalgiris,4,44,27,11,11,5,39,25,meio
 2002,30,Inkaras Kaunas,5,38,26,11,5,10,29,23,meio
 2002,30,Sūduva,6,33,26,9,6,11,37,47,meio
-2002,30,Kareda Kaunas,7,26,27,6,8,13,24,49,meio
+2002,30,Sakalas Šiauliai,7,26,27,6,8,13,24,49,meio
 2002,30,Geležinis Vilkas,8,15,27,3,6,18,23,65,rebaixamento
 2002,30,Nevėžis,9,8,27,1,5,21,17,65,rebaixamento
 2002,31,FBK Kaunas,1,70,28,22,4,2,76,17,titulo
@@ -1801,7 +1801,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,31,Žalgiris,4,44,28,11,11,6,41,28,meio
 2002,31,Inkaras Kaunas,5,38,27,11,5,11,30,25,meio
 2002,31,Sūduva,6,33,27,9,6,12,37,48,meio
-2002,31,Kareda Kaunas,7,26,27,6,8,13,24,49,meio
+2002,31,Sakalas Šiauliai,7,26,27,6,8,13,24,49,meio
 2002,31,Geležinis Vilkas,8,15,28,3,6,19,23,67,rebaixamento
 2002,31,Nevėžis,9,11,28,2,5,21,18,65,rebaixamento
 2002,32,FBK Kaunas,1,73,29,23,4,2,79,17,titulo
@@ -1810,7 +1810,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,32,Žalgiris,4,44,28,11,11,6,41,28,meio
 2002,32,Inkaras Kaunas,5,38,28,11,5,12,30,28,meio
 2002,32,Sūduva,6,36,28,10,6,12,41,48,meio
-2002,32,Kareda Kaunas,7,27,28,6,9,13,25,50,meio
+2002,32,Sakalas Šiauliai,7,27,28,6,9,13,25,50,meio
 2002,32,Geležinis Vilkas,8,15,29,3,6,20,23,71,rebaixamento
 2002,32,Nevėžis,9,12,29,2,6,21,19,66,rebaixamento
 2002,33,FBK Kaunas,1,74,30,23,5,2,81,19,titulo
@@ -1819,7 +1819,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,33,Žalgiris,4,44,29,11,11,7,42,31,meio
 2002,33,Inkaras Kaunas,5,39,29,11,6,12,30,28,meio
 2002,33,Sūduva,6,37,29,10,7,12,41,48,meio
-2002,33,Kareda Kaunas,7,30,29,7,9,13,28,52,meio
+2002,33,Sakalas Šiauliai,7,30,29,7,9,13,28,52,meio
 2002,33,Geležinis Vilkas,8,15,30,3,6,21,25,74,rebaixamento
 2002,33,Nevėžis,9,12,29,2,6,21,19,66,rebaixamento
 2002,34,FBK Kaunas,1,77,31,24,5,2,84,19,titulo
@@ -1828,7 +1828,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,34,Žalgiris,4,44,30,11,11,8,42,34,meio
 2002,34,Inkaras Kaunas,5,40,30,11,7,12,31,29,meio
 2002,34,Sūduva,6,37,30,10,7,13,41,49,meio
-2002,34,Kareda Kaunas,7,31,30,7,10,13,29,53,meio
+2002,34,Sakalas Šiauliai,7,31,30,7,10,13,29,53,meio
 2002,34,Geležinis Vilkas,8,18,31,4,6,21,26,74,rebaixamento
 2002,34,Nevėžis,9,12,30,2,6,22,19,67,rebaixamento
 2002,35,FBK Kaunas,1,78,32,24,6,2,85,20,titulo
@@ -1837,7 +1837,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,35,Žalgiris,4,44,31,11,11,9,43,37,meio
 2002,35,Inkaras Kaunas,5,43,31,12,7,12,33,29,meio
 2002,35,Sūduva,6,40,31,11,7,13,44,50,meio
-2002,35,Kareda Kaunas,7,34,31,8,10,13,30,53,meio
+2002,35,Sakalas Šiauliai,7,34,31,8,10,13,30,53,meio
 2002,35,Geležinis Vilkas,8,18,31,4,6,21,26,74,rebaixamento
 2002,35,Nevėžis,9,12,31,2,6,23,19,69,rebaixamento
 2002,36,FBK Kaunas,1,78,32,24,6,2,85,20,titulo
@@ -1846,7 +1846,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2002,36,Žalgiris,4,47,32,12,11,9,46,37,meio
 2002,36,Inkaras Kaunas,5,46,32,13,7,12,34,29,meio
 2002,36,Sūduva,6,41,32,11,8,13,44,50,meio
-2002,36,Kareda Kaunas,7,34,32,8,10,14,30,56,meio
+2002,36,Sakalas Šiauliai,7,34,32,8,10,14,30,56,meio
 2002,36,Geležinis Vilkas,8,18,32,4,6,22,26,75,rebaixamento
 2002,36,Nevėžis,9,12,32,2,6,24,19,70,rebaixamento
 2004,1,Ekranas,1,3,1,1,0,0,3,0,titulo

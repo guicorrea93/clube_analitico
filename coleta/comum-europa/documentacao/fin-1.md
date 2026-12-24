@@ -183,17 +183,17 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Observações das edições** (formato, punições, casos especiais):
 
-- 1945: campeão interno da SPL: Turun Palloseura (RSSSF, finchamp.html: "The SPL champions during those years were"); o campeão finlandês saiu da fase final entre os clubes da SPL e do TUL (a federação operária), que até 1944 não jogavam o campeonato
+- 1945: campeão interno da SPL: TPS (RSSSF, finchamp.html: "The SPL champions during those years were"); o campeão finlandês saiu da fase final entre os clubes da SPL e do TUL (a federação operária), que até 1944 não jogavam o campeonato
 - 1946: campeão interno da SPL: Vasa IFK (RSSSF, finchamp.html: "The SPL champions during those years were"); o campeão finlandês saiu da fase final entre os clubes da SPL e do TUL (a federação operária), que até 1944 não jogavam o campeonato
 - 1947: campeão interno da SPL: Vasa IFK (RSSSF, finchamp.html: "The SPL champions during those years were"); o campeão finlandês saiu da fase final entre os clubes da SPL e do TUL (a federação operária), que até 1944 não jogavam o campeonato
 - 1939: abandonado pela guerra (14 rodadas previstas) e a tabela declarada final, com os clubes com 11 a 13 jogos (RSSSF, finhist.html: "The league was abandoned due to World War II ... The above table was declared final")
 - 1941: a liga de 1940/41 (o título de 1941, na lista da RSSSF), abandonada pela guerra e com a tabela declarada final (RSSSF, finhist.html); o Sudet mandou os jogos em Helsinque
 - 1944: a liga de 1943/44 (o título de 1944), em turno único, com o desempate VIFK 5-1 TPS; o MKV Turku e o TPV Tampere, do TUL, desistiram antes da última rodada e todos os jogos deles foram anulados (fora do pacote: a RSSSF só dá a campanha deles, e a matriz da Wikipédia não os tem)
 - 1948: temporada de transição de outono: os 8 clubes da SPL e 8 do TUL em turno único, com o desempate VPS 3-0 TPS (RSSSF, finhist.html); a liga interna da SPL de 1947/48, terminada na primavera, fica fora (decisão do Guilherme, 23/12/2026)
-- 1980: punições: Oulun Palloseura -17 pontos; Haka -15 pontos; Helsingin Jalkapalloklubi -15 pontos; Turun Palloseura -15 pontos; Kotkan Työväen Palloilijat -12 pontos; Ilves -9 pontos; Sepsi-78 -9 pontos; Kuopion Palloseura -8 pontos
-- 1981: punições: Helsingin Jalkapalloklubi -14 pontos; Koparit -15 pontos; Haka -13 pontos; Turun Palloseura -14 pontos; Ilves -12 pontos; Kotkan Työväen Palloilijat -13 pontos; Kuopion Palloseura -11 pontos; Oulun Palloseura -12 pontos
-- 1982: punições: Kuusysi -12 pontos; Helsingin Jalkapalloklubi -12 pontos; Haka -14 pontos; Turun Palloseura -14 pontos; Koparit -14 pontos; Kokkolan Palloveikot -12 pontos; Ilves -13 pontos; Kuopion Palloseura -10 pontos
-- 1983: punições: Ilves -14 pontos; Helsingin Jalkapalloklubi -14 pontos; Haka -14 pontos; Turun Palloseura -16 pontos; Kuusysi -14 pontos; Kokkolan Palloveikot -11 pontos; Koparit -10 pontos; Rovaniemen Palloseura -12 pontos
+- 1980: punições: OPS -17 pontos; Haka -15 pontos; HJK -15 pontos; TPS -15 pontos; KTP -12 pontos; Ilves -9 pontos; Sepsi-78 -9 pontos; KuPS -8 pontos
+- 1981: punições: HJK -14 pontos; Koparit -15 pontos; Haka -13 pontos; TPS -14 pontos; Ilves -12 pontos; KTP -13 pontos; KuPS -11 pontos; OPS -12 pontos
+- 1982: punições: Kuusysi -12 pontos; HJK -12 pontos; Haka -14 pontos; TPS -14 pontos; Koparit -14 pontos; KPV -12 pontos; Ilves -13 pontos; KuPS -10 pontos
+- 1983: punições: Ilves -14 pontos; HJK -14 pontos; Haka -14 pontos; TPS -16 pontos; Kuusysi -14 pontos; KPV -11 pontos; Koparit -10 pontos; RoPS -12 pontos
 - 2006: 13 clubes: o Allianssi não recebeu a licença e desistiu (RSSSF, finhist.html)
 - 2016: punições: PK-35 Vantaa -6 pontos
 - 2020: a fase final (o grupo do título e o de rebaixamento) foi cancelada em 28/10/2020 pela covid-19, e a tabela depois das 22 rodadas valeu como a final (Wikipédia: "it was decided to cancel the championship and relegation round ... the regular season standings after 22 rounds would be considered final"; RSSSF, fin2020.html: "cancelled on Oct 29 due to Covid-19 pandemic"); a liga não foi interrompida: todos os jogos da fase regular foram disputados
@@ -202,11 +202,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Títulos:**
 
-- Helsingin Jalkapalloklubi: 33
-- Helsingin Palloseura: 9
+- HJK: 33
+- HPS: 9
 - Haka: 9
-- Turun Palloseura: 8
-- Kuopion Palloseura: 8
+- TPS: 8
+- KuPS: 8
 - HIFK: 7
 - Kuusysi: 5
 - Kiffen: 4
@@ -214,60 +214,60 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Vasa IFK: 3
 - Reipas Lahti: 3
 - Tampere United: 3
-- Vaasan Palloseura: 2
-- Kotkan Työväen Palloilijat: 2
-- Oulun Palloseura: 2
+- VPS: 2
+- KTP: 2
+- OPS: 2
 - Jazz: 2
 - Inter Turku: 2
-- Unitas Sports Club: 1
-- Aalto University Sports Club: 1
+- Unitas: 1
+- PUS: 1
 - Sudet: 1
 - Toverit Helsinki: 1
-- Tampereen-Viipurin Ilves-Kissat: 1
+- Ilves-Kissat: 1
 - Pyrkivä Turku: 1
-- Kokkolan Palloveikot: 1
+- KPV: 1
 - Ilves: 1
-- Tampereen Pallo-Veikot: 1
-- Myllykosken Pallo −47: 1
-- Seinäjoen Jalkapallokerho: 1
+- TPV: 1
+- MyPa: 1
+- SJK: 1
 - IFK Mariehamn: 1
 
-**Rebaixamentos:** 178 no total; quem mais caiu: Vaasan Palloseura (10), Kotkan Työväen Palloilijat (8), Turun Palloseura (7), Oulun Työväen Palloilijat (6), Rovaniemen Palloseura (6).
+**Rebaixamentos:** 178 no total; quem mais caiu: VPS (10), KTP (8), TPS (7), OTP (6), RoPS (6).
 
 **Punições em pontos:**
 
-- 1980: Oulun Palloseura -17
+- 1980: OPS -17
 - 1980: Haka -15
-- 1980: Helsingin Jalkapalloklubi -15
-- 1980: Turun Palloseura -15
-- 1980: Kotkan Työväen Palloilijat -12
+- 1980: HJK -15
+- 1980: TPS -15
+- 1980: KTP -12
 - 1980: Ilves -9
 - 1980: Sepsi-78 -9
-- 1980: Kuopion Palloseura -8
-- 1981: Helsingin Jalkapalloklubi -14
+- 1980: KuPS -8
+- 1981: HJK -14
 - 1981: Koparit -15
 - 1981: Haka -13
-- 1981: Turun Palloseura -14
+- 1981: TPS -14
 - 1981: Ilves -12
-- 1981: Kotkan Työväen Palloilijat -13
-- 1981: Kuopion Palloseura -11
-- 1981: Oulun Palloseura -12
+- 1981: KTP -13
+- 1981: KuPS -11
+- 1981: OPS -12
 - 1982: Kuusysi -12
-- 1982: Helsingin Jalkapalloklubi -12
+- 1982: HJK -12
 - 1982: Haka -14
-- 1982: Turun Palloseura -14
+- 1982: TPS -14
 - 1982: Koparit -14
-- 1982: Kokkolan Palloveikot -12
+- 1982: KPV -12
 - 1982: Ilves -13
-- 1982: Kuopion Palloseura -10
+- 1982: KuPS -10
 - 1983: Ilves -14
-- 1983: Helsingin Jalkapalloklubi -14
+- 1983: HJK -14
 - 1983: Haka -14
-- 1983: Turun Palloseura -16
+- 1983: TPS -16
 - 1983: Kuusysi -14
-- 1983: Kokkolan Palloveikot -11
+- 1983: KPV -11
 - 1983: Koparit -10
-- 1983: Rovaniemen Palloseura -12
+- 1983: RoPS -12
 - 2016: PK-35 Vantaa -6
 
 ## 7. Correções e decisões (com o motivo)
@@ -306,7 +306,7 @@ Registradas em `coleta/fin-1/importar.py`; cada uma também aparece no relatóri
 
 - Base: a Wikipédia em finlandês na era de copa (1908 a 1929, 1940 e 1942: montar_copa, com as tabelas das rodadas, as chaves e as fichas) e de 1945 a 1947 (montar_fase_final: a liga interna da SPL e a fase final com o TUL). Na liga, o ogol em 1991, 1992, 2000, 2001 e desde 2003, conferido com a matriz da Wikipédia (trava do isr-1), com as rodadas da RSSSF e com o football-data. Nos outros anos, a matriz, com a rodada, a data e o 3º placar das rodadas da RSSSF em 1998, 1999 e 2002 (casar_rsssf). 2 pontos por vitória até 1990, 3 desde 1991.
 - Fases: o grupo do título, com os pontos levados, de 1979 a 1983, em 1988, 1989, 1993, 1996, 1999, 2002 e desde 2019 (menos 2020, em que a fase final foi cancelada pela covid e a tabela das 22 rodadas valeu). O mata-mata do título de 1984, 1985 e 1990 vem da finhist.html, sem datas. 11 desempates entre clubes da 1ª divisão (finhist.html) ficam na fase 'Desempate'. Em 2019, as tabelas da fase regular e dos grupos vêm da RSSSF, porque a Wikipédia só tem a tabela final. Correções do ogol: AC Oulu 0-3 Inter Turku em 2022 (W.O.; RSSSF: 'awarded 0-3; originally 1-0'); o fase '' do ogol em 2023 e 2024 é o play-off europeu (fora).
-- Identidade 1 (23/12/2026), 159 clubes. Juntos o clube poliesportivo e o futebol de HIFK, Ilves e TPS (o mesmo time aparece ligado aos dois artigos na mesma temporada). Separados: IKissat e Ilves (o redirecionamento 'IKissat Tampere' -> 'Ilves' engana); Kuusysi e FC Lahti antes de 1996. O código 1906 do ogol é o KooTeePee até 2008 e o KTP desde 2015. Não caíram (D-18): OTP 1991 (fusão no FC Oulu), PK-35 1998 (virou o Jokerit), Atlantis 2001 (virou o Allianssi), Jokerit 2003 (desistiu), Allianssi 2005 (sem licença), Tampere United 2010 (banido) e AC Oulu 2010 (sem licença).
+- Identidade 1 (23/12/2026), 159 clubes. Nome de exibição (PE-T3, decisão do Guilherme, 24/12/2026, como na isl-1): os 32 clubes de nome por extenso aparecem com o nome curto do artigo ou das tabelas (HJK, TPS, KuPS, MyPa, VPS, KTP, RoPS, SJK...); a chave do cadastro não muda (EXIBICAO em clubes_fin.py). Juntos o clube poliesportivo e o futebol de HIFK, Ilves e TPS (o mesmo time aparece ligado aos dois artigos na mesma temporada). Separados: IKissat e Ilves (o redirecionamento 'IKissat Tampere' -> 'Ilves' engana); Kuusysi e FC Lahti antes de 1996. O código 1906 do ogol é o KooTeePee até 2008 e o KTP desde 2015. Não caíram (D-18): OTP 1991 (fusão no FC Oulu), PK-35 1998 (virou o Jokerit), Atlantis 2001 (virou o Allianssi), Jokerit 2003 (desistiu), Allianssi 2005 (sem licença), Tampere United 2010 (banido) e AC Oulu 2010 (sem licença).
 
 ## 10. Arquivos
 

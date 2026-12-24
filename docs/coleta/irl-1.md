@@ -4,13 +4,13 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 
 **Edições:** 106, de 1921/22 a 2026: a liga da República da Irlanda inteira, os 106 títulos da lista da RSSSF (ierchamp.html). A League of Ireland em divisão única (1921/22 a 1984/85), a Premier Division de inverno (1985/86 a 2001/02), a temporada curta de transição 2002/03 (julho de 2002 a janeiro de 2003, edição própria) e a Premier Division de ano civil (2003 a 2026). O Derry City (da Irlanda do Norte, na liga desde 1985/86) tem o país NIR. Ficam de fora a Irish League de antes de 1921 (de toda a ilha; é a da Irlanda do Norte), as barragens com a First Division e 2027.
 
-**Total:** 16068 jogos (5678 com data, 5864 com rodada, 5321 com hora), 48367 gols, 50 clubes; 3161 gols com autor (ESPN, nos jogos de 2009 a 2016 e em parte dos de 2021, os que ela traz com os lances; e os das fichas da Wikipédia em dois jogos extras pelo título); 0 cartões (a ESPN não traz os cartões desta liga). 80 das 106 temporadas fecham inteiras com as tabelas publicadas.
+**Total:** 16099 jogos (5709 com data, 5895 com rodada, 5335 com hora), 48367 gols, 50 clubes; 3161 gols com autor (ESPN, nos jogos de 2009 a 2016 e em parte dos de 2021, os que ela traz com os lances; e os das fichas da Wikipédia em dois jogos extras pelo título); 0 cartões (a ESPN não traz os cartões desta liga). 80 das 106 temporadas fecham inteiras com as tabelas publicadas.
 
 **Fontes:**
 - ogol (zerozero: "liga-rep-irlanda-116"): base dos jogos desde 1996/97, com data, hora e rodada (as edições de antes vêm vazias); as edições pelo id, porque o ogol dá o rótulo do ano do fim ("1997" = 1996/97) e repete "2003" (2002/03 e 2003); calendários em `data/cache/ogol-irl-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1921/22 a 1995/96, sem datas; depois, conferência jogo a jogo, com a trava do isr-1) e as tabelas (ordem oficial, punições, notas); os jogos extras pelo título (1961/62, 1970/71 e o triangular de 1992/93) pelo texto e pelas fichas dos artigos;
-- RSSSF: as tabelas finais de 1921/22 a 2006 (tablesi/ierhist.html) e as páginas das temporadas que existem (ier49, ier67, ier94 a ier09, ier2010 a ier2025; a de 2026 ainda não existe): conferência das tabelas e, nas rodadas, voto na conferência do ogol e a rodada dos jogos de 1995/96; a lista de campeões (ierchamp.html) e a de artilheiros (iertops.html);
-- football-data (/new/IRL.csv, 2012 a 2026): voto nos placares e a hora; ESPN (irl.1, consulta de um dia, de 2009 a 2025; nada em 2008 e 2026): autores dos gols (só de 2009 a 2016 e em parte de 2021), hora, estádio e público.
+- RSSSF: as tabelas finais de 1921/22 a 2006 (tablesi/ierhist.html) e as páginas das temporadas que existem (ier49, ier67, ier94 a ier09, ier2010 a ier2025; a de 2026 ainda não existe): conferência das tabelas e, nas rodadas, voto na conferência do ogol e a rodada dos jogos de 1995/96; os jogos anulados do Dublin City em 2006 (n/p); a lista de campeões (ierchamp.html) e a de artilheiros (iertops.html);
+- football-data (/new/IRL.csv, 2012 a 2026): voto nos placares e a hora; os jogos anulados do Monaghan United em 2012 (n/p); ESPN (irl.1, consulta de um dia, de 2009 a 2025; nada em 2008 e 2026): autores dos gols (só de 2009 a 2016 e em parte de 2021), hora, estádio e público.
 
 **Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números, e só com o mesmo número de jogos) é comparada com a tabela calculada dos jogos. Placar do ogol diferente da matriz da Wikipédia: as trocas pela matriz só ficam quando melhoram a conferência da temporada inteira. Matriz que não fecha com as duas tabelas (que concordam entre si): a classificação fica com os números publicados (observação na linha). Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo; até 1983/84 a liga não tinha rebaixamento (os clubes eram eleitos), e ninguém fica como rebaixado. Pontos: 2 por vitória, menos 1981/82 (pontos por mando: vitória em casa 3, fora 4; empate em casa 1, fora 2; o ponto a mais de fora em `ajuste_pontos`), 1982/83 (3 por vitória) e desde 1993/94 (3 por vitória).
 
@@ -105,13 +105,13 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 | 2003 | 10 | 180 | 434 | 0 | 2 / 0 | Shelbourne | — |
 | 2004 | 10 | 180 | 422 | 0 | 2 / 0 | Shelbourne | — |
 | 2005 | 12 | 198 | 469 | 0 | 2 / 0 | Cork City | Shamrock Rovers -8 pontos |
-| 2006 | 12 | 165 | 365 | 0 | 2 / 0 | Shelbourne | Bohemian -3 pontos |
+| 2006 | 12 | 182 | 365 | 0 | 2 / 0 | Shelbourne | Bohemian -3 pontos |
 | 2007 | 12 | 198 | 427 | 0 | 1 / 1 | Drogheda United | Longford Town -6 pontos |
 | 2008 | 12 | 198 | 440 | 0 | 2 / 0 | Bohemian | Cork City -10 pontos; Drogheda United -10 pontos |
 | 2009 | 10 | 180 | 418 | 277 | 2 / 0 | Bohemian | — |
 | 2010 | 10 | 180 | 479 | 363 | 2 / 0 | Shamrock Rovers | — |
 | 2011 | 10 | 180 | 503 | 453 | 2 / 0 | Shamrock Rovers | — |
-| 2012 | 12 | 165 | 436 | 198 | 2 / 0 | Sligo Rovers | — |
+| 2012 | 12 | 179 | 436 | 198 | 2 / 0 | Sligo Rovers | — |
 | 2013 | 12 | 198 | 523 | 523 | 2 / 0 | St Patrick's Athletic (Dublin) | — |
 | 2014 | 12 | 198 | 528 | 491 | 1 / 1 | Dundalk | — |
 | 2015 | 12 | 198 | 548 | 467 | 2 / 0 | Dundalk | — |
@@ -538,12 +538,12 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 
 ### 1996/97
 
+- Shamrock Rovers x Bohemian (1997-04-24): fica Bohemian 1-3 Shamrock Rovers (mando da matriz da Wikipédia); o ogol dá Shamrock Rovers 3-1 Bohemian
+- Bray Wanderers x Derry City (1997-04-27): fica Derry City 5-2 Bray Wanderers (mando da matriz da Wikipédia); o ogol dá Bray Wanderers 2-5 Derry City
 - Derry City x Shelbourne (1997-01-25): fica Shelbourne 2-2 Derry City (mando da matriz da Wikipédia); o ogol dá Derry City 2-2 Shelbourne
 - Shelbourne x Derry City (1997-04-12): fica Derry City 1-1 Shelbourne (mando da matriz da Wikipédia); o ogol dá Shelbourne 1-1 Derry City
-- Bray Wanderers x Derry City (1997-04-27): fica Derry City 5-2 Bray Wanderers (mando da matriz da Wikipédia); o ogol dá Bray Wanderers 2-5 Derry City
 - St Patrick's Athletic (Dublin) x Home Farm (1997-04-27): fica Home Farm 1-3 St Patrick's Athletic (Dublin) (mando da matriz da Wikipédia); o ogol dá St Patrick's Athletic (Dublin) 3-1 Home Farm
 - Shamrock Rovers x Shelbourne (1996-08-30): fica Shelbourne 2-0 Shamrock Rovers (mando da matriz da Wikipédia); o ogol dá Shamrock Rovers 0-2 Shelbourne
-- Shamrock Rovers x Bohemian (1997-04-24): fica Bohemian 1-3 Shamrock Rovers (mando da matriz da Wikipédia); o ogol dá Shamrock Rovers 3-1 Bohemian
 - Dundalk x Bohemian (1997-01-03): fica 0-2 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 0-1, que fecha pior com as tabelas
 - placar diferente na matriz da Wikipédia — Finn Harps x Bohemian: ogol 1-2, 2-2; Wikipédia 1-2, 3-3
 - RSSSF — Shamrock Rovers x Shelbourne: ogol 6-4, RSSSF 0-2
@@ -608,7 +608,8 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 ### 2006
 
 - Derry City x Drogheda United: placar corrigido para 0-0 (o ogol dá Derry City 1-2 Drogheda em 20/10/2006 (como "R7"), repetindo o jogo de 10/10; a RSSSF (ier06.html) dá Derry 0-0 Drogheda na 29ª rodada (20/10), como a matriz da Wikipédia, e as duas tabelas fecham com o 0-0)
-- Dublin City: desistiu da liga em 18/07/2006, sem terminar a temporada, e todos os jogos dele foram anulados (Wikipédia: "Dublin City withdrew from league on 18 July"; RSSSF, ier06.html: "withdrew; all matches annulled"); o ogol e a matriz da Wikipédia não têm os jogos; o ogol não tem os jogos dele, e ele fica no fim da classificação, sem números
+- 17 jogos anulados do Dublin City pelas rodadas da RSSSF (ier06.html, com a rodada e a data): entram sem placar (n/p), com o placar de campo na observação, fora das tabelas (decisão do Guilherme, 24/12/2026); a soma de campo deles (17 4 3 10 11-24) é igual à linha da RSSSF na desistência ("record at withdrawal")
+- 17 jogos do Dublin City anulados (n/p, sem placar; o de campo na observação): desistiu da liga em 18/07/2006, sem terminar a temporada, e todos os jogos dele foram anulados (Wikipédia: "Dublin City withdrew from league on 18 July"; RSSSF, ier06.html: "withdrew; all matches annulled"); o ogol e a matriz da Wikipédia não têm os jogos
 - placar diferente na matriz da Wikipédia — Cork City x Derry City: ogol 1-1; Wikipédia 1-0
 - Shelbourne não está na temporada seguinte, mas não caiu: o campeão foi rebaixado pela liga para a First Division de 2007 por causa das dívidas, e o Waterford United, que tinha perdido a barragem, ficou com a vaga (Wikipédia: "Shelbourne were subsequently demoted to the First Division ... because of their financial difficulties"; "Waterford United lost promotion/relegation play-off but subsequently replaced Shelbourne")
 - rebaixados (—) diferentes da marca da Wikipédia (Shelbourne)
@@ -642,7 +643,9 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 
 ### 2012
 
-- Monaghan United: desistiu da liga no meio da temporada (junho de 2012), e todos os jogos dele foram anulados (Wikipédia: "Monaghan United announced their withdrawal from the league"; RSSSF, ier2012.html: "withdrew; all matches annulled"); o ogol não tem os jogos; o ogol não tem os jogos dele, e ele fica no fim da classificação, sem números
+- Sligo Rovers 1-3 Monaghan United, na matriz da RSSSF (ier2012.html), fica de fora: é o placar do jogo da FAI Cup de 25/05/2012 (2ª fase, na mesma página da RSSSF: "Sligo Rovers 1-3 Monaghan United"); o jogo dos dois na liga, pelo football-data, foi em Monaghan (0-1, 23/03/2012, também na matriz da RSSSF)
+- 14 jogos anulados do Monaghan United pelo football-data (data e hora), 12 com o mesmo placar na matriz da RSSSF (ier2012.html): entram sem placar (n/p), com o placar de campo na observação, fora das tabelas (decisão do Guilherme, 24/12/2026); 14 com a rodada (a do ogol em que o adversário folga)
+- 14 jogos do Monaghan United anulados (n/p, sem placar; o de campo na observação): desistiu da liga no meio da temporada (junho de 2012), e todos os jogos dele foram anulados (Wikipédia: "Monaghan United announced their withdrawal from the league"; RSSSF, ier2012.html: "withdrew; all matches annulled"); o ogol não tem os jogos
 - placar diferente na matriz da Wikipédia — University College Dublin x Cork City: ogol 1-0, 3-1; Wikipédia 1-0, 3-2
 
 ### 2013
@@ -752,5 +755,5 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 - **Datas de 1921/22 a 1995/96:** o ogol não tem os jogos, e a matriz da Wikipédia não traz datas; as páginas da RSSSF dessas temporadas só têm tabelas (a de 1995/96 dá as rodadas, sem o dia).
 - **Placar de uma fonte só de 1921/22 a 1995/96:** a matriz da Wikipédia, conferida só pelos totais das tabelas da Wikipédia e da RSSSF.
 - **1950/51 sem os jogos:** a matriz do artigo da Wikipédia é a de 1949/50; a edição fica com a tabela final.
-- **Jogos anulados do Dublin City (2006) e do Monaghan United (2012):** o ogol e a matriz não os têm (a RSSSF os traz nas rodadas); os dois ficam no fim da classificação, sem números.
+- **Placar dos jogos anulados do Dublin City (2006) e do Monaghan United (2012):** o ogol e a matriz da Wikipédia não têm os jogos. Eles entram sem placar (n/p), com o placar de campo na observação, fora das tabelas (decisão do Guilherme, 24/12/2026): os do Dublin City pelas rodadas da RSSSF (ier06.html, com a rodada e a data); os do Monaghan pelo football-data (data e hora), conferidos com a matriz da RSSSF (ier2012.html, que não tem datas). Os dois clubes ficam no fim da classificação, sem números.
 - **Autores dos gols antes de 2009, de 2017 a 2020 e de 2022 a 2026, e os cartões:** a ESPN não traz os lances nesses anos (nem os cartões em nenhum); a RSSSF traz os autores nas páginas de 1999/2000 a 2009 (fonte possível para depois).

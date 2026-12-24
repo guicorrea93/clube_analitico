@@ -1352,6 +1352,25 @@ ANULADOS_OGOL: dict[str, tuple[str, str]] = {
                                 "(Wikipédia: \"Monaghan United announced their withdrawal from the league\"; RSSSF, "
                                 "ier2012.html: \"withdrew; all matches annulled\"); o ogol não tem os jogos"),
 }
+# os jogos anulados desses dois clubes, que o ogol não tem, entram sem placar (n/p), com o placar de campo na observação,
+# fora das tabelas, como o Željezničar no yug-1 e o Žalgiris de 1990 no urs-1 (decisão do Guilherme, 24/12/2026: PE-24 em
+# docs/coleta/pendencias-europa.md). A classificação não muda. Temporada -> de onde vêm os jogos:
+#   "rodadas": as rodadas da RSSSF (ier06.html: "Cork 1-0 Dublin [annulled]"), com a rodada e a data;
+#   "football-data": o football-data (data e hora; a RSSSF de 2012 só tem a matriz, sem datas), conferido com a matriz da
+#   RSSSF (ier2012.html, "Cross-Table"); a rodada é a do ogol em que o adversário folga (11 clubes, 5 jogos por rodada)
+JOGOS_ANULADOS: dict[str, str] = {"2006": "rodadas", "2012": "football-data"}
+# nomes curtos da RSSSF nesses jogos que o cadastro não reconhece sozinho
+RSSSF_NOMES_ANULADOS = {"Cork": "Cork City", "Dublin": "Dublin City", "Saint Patrick's": "St Patrick's Athletic (Dublin)",
+                        "St. Patrick's Athl.": "St Patrick's Athletic (Dublin)",
+                        "Univ. Coll. Dublin": "University College Dublin"}
+# jogo do clube anulado na matriz da RSSSF que o football-data não tem: (temporada, mandante, visitante, gols, gols) ->
+# motivo (fica de fora)
+ANULADOS_FORA: dict[tuple, str] = {
+    ("2012", "Sligo Rovers", "Monaghan United", 1, 3):
+        "é o placar do jogo da FAI Cup de 25/05/2012 (2ª fase, na mesma página da RSSSF: \"Sligo Rovers 1-3 Monaghan "
+        "United\"); o jogo dos dois na liga, pelo football-data, foi em Monaghan (0-1, 23/03/2012, também na matriz da "
+        "RSSSF)",
+}
 # clube excluído no meio da temporada, com os jogos depois de uma rodada anulados: temporada -> (clube, última rodada que
 # vale, motivo e fonte). Os jogos dele depois dela ficam sem placar (n/p) e os que só a matriz tem não entram
 EXCLUIDO_APOS: dict[str, tuple[str, int, str]] = {}
@@ -1455,6 +1474,134 @@ def separar(jogos: list[dict], so: set) -> tuple[list[dict], list[dict]]:
     return regular, resto
 
 
+def _nome_anulado(s: str, t: str, cs: set) -> str:
+    c = RSSSF_NOMES_ANULADOS.get(s.strip()) or clubes.esd(sem_pontos(s.strip()), t)
+    if c not in cs:
+        raise SystemExit(f"{t}: nome da RSSSF fora dos clubes da temporada: {s!r} -> {c}")
+    return c
+
+
+def rodada_pela_folga(js: list[dict], adv: str, d: str) -> int | None:
+    """A rodada do ogol em que o adversário do clube anulado não joga (11 clubes, 5 jogos por rodada: quem folga enfrentava
+    o clube que saiu), a de data mais perto (até 7 dias, e uma só)."""
+    por_r = defaultdict(list)
+    for o in js:
+        if o["rodada"] and o["regular"] and o["fonte"] == "ogol":
+            por_r[o["rodada"]].append(o)
+    cand = []
+    for r, os_ in por_r.items():
+        if adv in {c for o in os_ for c in (o["m"], o["v"])}:
+            continue
+        ds = [abs((date.fromisoformat(o["data"]) - date.fromisoformat(d)).days) for o in os_ if o["data"]]
+        if ds:
+            cand.append((min(ds), r))
+    cand.sort()
+    if cand and cand[0][0] <= 7 and (len(cand) == 1 or cand[1][0] > cand[0][0]):
+        return cand[0][1]
+    return None
+
+
+def jogos_anulados(t: str, js: list[dict], fd_t: list[dict], ocorr: list[str]) -> list[dict]:
+    """Os jogos anulados do clube que desistiu (ANULADOS_OGOL), que o ogol não tem, pela fonte de JOGOS_ANULADOS, com o
+    placar de campo (liga_ogol os deixa sem placar, n/p, com o de campo na observação)."""
+    an_c = ANULADOS_OGOL[t][0]
+    cs = {c for j in js for c in (j["m"], j["v"])} | {an_c}
+    arq = DADOS / "rsssf" / f"{rsssf_nome(t)}.html"
+    txt = texto_rsssf(arq)
+    novos = []
+
+    def jogo(d, m, v, nm, nv, gm, gv, rod, fonte, obs, nomes_de):
+        return {"data": d, "hora": None, "m": m, "v": v, "nm": nm, "nv": nv, "gm": gm, "gv": gv, "rodada": rod,
+                "fonte": fonte, "fonte_id": None, "ogol": {"fase": "", "resultado": "", "id": None}, "fase": "Liga",
+                "grupo": None, "especial": None, "obs": obs, "pen": None, "regular": True, "fase_fixa": None,
+                "nomes_de": nomes_de}
+    if JOGOS_ANULADOS[t] == "rodadas":
+        rod = d = None
+        for l in txt.split("\n"):
+            st = l.strip()
+            if re.match(r"(?i)^FA of Ireland Cup", st):   # (o fim da Premier Division na página)
+                break
+            m_ = re.match(r"^Round (\d+)$", st)
+            if m_:
+                rod, d = int(m_.group(1)), None
+                continue
+            m_ = re.match(r"^\[([A-Z][a-z]{2}) (\d{1,2})\]$", st)
+            if m_ and m_.group(1) in MESES:
+                d = f"{t[:4]}-{MESES[m_.group(1)]:02d}-{int(m_.group(2)):02d}"
+                continue
+            m_ = re.match(r"^(\S.*?)\s+(\d+)-(\d+)\s+(\S.*?)\s+\[annulled\]$", st)
+            if not m_:
+                continue
+            m, v = _nome_anulado(m_.group(1), t, cs), _nome_anulado(m_.group(4), t, cs)
+            if an_c not in (m, v):
+                continue
+            novos.append(jogo(d, m, v, m_.group(1), m_.group(4), int(m_.group(2)), int(m_.group(3)), rod, "RSSSF",
+                              f"jogo das rodadas da RSSSF ({arq.name}, rodada {rod}; a data é a do bloco da rodada)", "rsssf"))
+        soma = resumo_anulados(novos, an_c)
+        lin = re.search(r"record at withdrawal:\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)-(\d+)", txt)
+        conf = ("é igual à linha da RSSSF na desistência (\"record at withdrawal\")" if lin and
+                tuple(int(x) for x in lin.groups()) == soma else
+                f"não fecha com a linha da RSSSF na desistência ({' '.join(lin.groups()) if lin else 'sem a linha'})")
+        ocorr.append(f"{len(novos)} jogos anulados do {an_c} pelas rodadas da RSSSF ({arq.name}, com a rodada e a data): "
+                     f"entram sem placar (n/p), com o placar de campo na observação, fora das tabelas (decisão do "
+                     f"Guilherme, 24/12/2026); a soma de campo deles ({soma[0]} {soma[1]} {soma[2]} {soma[3]} "
+                     f"{soma[4]}-{soma[5]}) {conf}")
+        return novos
+    # (2012) a matriz da RSSSF ("Cross-Table": o nome em 20 colunas, cada placar em 5; a 1ª matriz, antes da desistência)
+    ls = txt.split("\n")
+    i0 = next(i for i, l in enumerate(ls) if l.startswith("Cross-Table"))
+    linhas = []
+    for l in ls[i0 + 1:]:
+        if not l.strip() and not linhas:
+            continue
+        if "---" not in l:
+            break
+        linhas.append(l)
+    nomes_mz = [_nome_anulado(l[:20], t, cs) for l in linhas]
+    mz = {}
+    for i, l in enumerate(linhas):
+        for k in range(len(linhas)):
+            cel = l[20 + 5 * k:23 + 5 * k].strip()
+            if k == i:
+                if cel != "---":
+                    raise SystemExit(f"{t}: matriz da RSSSF fora do lugar na linha {l!r}")
+            elif cel and an_c in (nomes_mz[i], nomes_mz[k]):
+                mz[(nomes_mz[i], nomes_mz[k])] = tuple(int(x) for x in cel.split("-"))
+    iguais = 0
+    for x in sorted((x for x in fd_t if an_c in (x["m"], x["v"])), key=lambda x: x["data"]):
+        rs = mz.pop((x["m"], x["v"]), None)
+        iguais += rs == (x["gm"], x["gv"])
+        conf = ("a matriz da RSSSF dá o mesmo placar" if rs == (x["gm"], x["gv"]) else
+                "a matriz da RSSSF não tem o jogo" if rs is None else f"a matriz da RSSSF dá {rs[0]}-{rs[1]}")
+        adv = x["v"] if x["m"] == an_c else x["m"]
+        rod = rodada_pela_folga(js, adv, x["data"])
+        novos.append(jogo(x["data"], x["m"], x["v"], x["nm"], x["nv"], x["gm"], x["gv"], rod, "football-data",
+                          f"jogo do football-data (data e hora); {conf}" + (f"; rodada {rod}: a do ogol em que o {adv} "
+                                                                            f"folga" if rod else ""), "football-data"))
+    for (m, v), (gm, gv) in sorted(mz.items()):
+        motivo = ANULADOS_FORA.get((t, m, v, gm, gv))
+        if not motivo:
+            raise SystemExit(f"{t}: jogo do {an_c} na matriz da RSSSF sem o jogo do football-data: {m} {gm}-{gv} {v}")
+        ocorr.append(f"{m} {gm}-{gv} {v}, na matriz da RSSSF ({arq.name}), fica de fora: {motivo}")
+    ocorr.append(f"{len(novos)} jogos anulados do {an_c} pelo football-data (data e hora), {iguais} com o mesmo placar na "
+                 f"matriz da RSSSF ({arq.name}): entram sem placar (n/p), com o placar de campo na observação, fora das "
+                 f"tabelas (decisão do Guilherme, 24/12/2026); {sum(1 for j in novos if j['rodada'])} com a rodada (a do "
+                 f"ogol em que o adversário folga)")
+    return novos
+
+
+def resumo_anulados(js: list[dict], c: str) -> tuple:
+    """J V E D GP GC do clube nos jogos (de campo)."""
+    q = [0] * 6
+    for j in js:
+        gp, gc = (j["gm"], j["gv"]) if j["m"] == c else (j["gv"], j["gm"])
+        q[0] += 1
+        q[1 if gp > gc else 2 if gp == gc else 3] += 1
+        q[4] += gp
+        q[5] += gc
+    return tuple(q)
+
+
 def liga_ogol(t: str, W: dict, jogos: list[dict], ocorr: list[str]) -> dict:
     tbs = [tb for tb in W["tbs"] if tb["ativos"] and not fora_do_campeonato(tb)]
     sem_cadastro(t, tbs)
@@ -1473,8 +1620,8 @@ def liga_ogol(t: str, W: dict, jogos: list[dict], ocorr: list[str]) -> dict:
     if t in ANULADOS_OGOL:
         an_c, an_m = ANULADOS_OGOL[t]
         an_js = [j for j in jogos if an_c in (j["m"], j["v"]) and {j["m"], j["v"]} - {an_c} <= liga]
-        for j in an_js:
-            j["obs"] = "; ".join(x for x in (j["obs"], f"jogo anulado ({j['gm']}-{j['gv']} em campo): {an_m}") if x)
+        for j in an_js:   # (a nota do anulado na frente, como no yug-1 e no urs-1)
+            j["obs"] = "; ".join(x for x in (f"jogo anulado ({j['gm']}-{j['gv']} em campo): {an_m}", j["obs"]) if x)
             j["gm"] = j["gv"] = None
             j["especial"] = "n/p"
         liga = liga | {an_c}
@@ -1668,6 +1815,8 @@ def main() -> None:
             for j in ogol[t]:
                 for lado in ("m", "v"):
                     nomes[j[lado]][f"ogol:{j['n' + lado]}"].add(t)
+            if t in JOGOS_ANULADOS:   # os jogos anulados que o ogol não tem (PE-24, decisão do Guilherme, 24/12/2026)
+                ogol[t].extend(jogos_anulados(t, ogol[t], fd.get(t, []), ocorr[t]))
             est = liga_ogol(t, W, ogol[t], ocorr[t])
         else:
             est = (liga_ia_ib if t in IA_IB else liga_wiki if t in SO_A_LIGA else
@@ -1760,6 +1909,8 @@ def main() -> None:
             # ---- decididos fora de campo (sem placar no ogol): placar da matriz da Wikipédia
             nao_jogados = []
             for j in jogos:
+                if j["especial"] == "n/p":   # (os jogos anulados do clube que desistiu, sem placar de propósito: PE-24)
+                    continue
                 chave_d = (t, j["m"], j["v"], j["data"]) if (t, j["m"], j["v"], j["data"]) in DECIDIDOS else (t, j["m"], j["v"])
                 if chave_d in DECIDIDOS and len(chave_d) == 4 and not j.get("especial"):
                     j["gm"], j["gv"], motivo = DECIDIDOS[chave_d]
@@ -1876,7 +2027,8 @@ def main() -> None:
             d_ogol_ = dist_total_()
             # ---- mando trocado pelo ogol (HUN1-007): o jogo do ogol que não está na matriz da Wikipédia e cujo par invertido
             # está, com os mesmos gols de cada clube (ou o mesmo placar escrito), fica com o mando da matriz
-            for par in {frozenset((j["m"], j["v"])) for j in jogos if j["fonte"] == "ogol"}:
+            # (em ordem fixa: o conjunto de pares mudava a ordem do relatório a cada execução)
+            for par in sorted({frozenset((j["m"], j["v"])) for j in jogos if j["fonte"] == "ogol"}, key=sorted):
                 js_par = [j for j in jogos if j["fonte"] == "ogol" and j["fase"] in ("Liga", "Fase regular") and not j["especial"]
                           and frozenset((j["m"], j["v"])) == par and j["gm"] is not None and not j.get("mando_certo")]
                 if len(par) != 2 or not js_par:
@@ -2592,7 +2744,8 @@ def main() -> None:
             e, x = j.get("espn"), j.get("fd")
             if j["fonte"] != "ogol":
                 for lado in ("m", "v"):
-                    nomes[j[lado]][f"{'rsssf' if j['fonte'] == 'RSSSF' else 'wikipedia'}:{j['n' + lado]}"].add(t)
+                    nomes[j[lado]][f"{j.get('nomes_de') or ('rsssf' if j['fonte'] == 'RSSSF' else 'wikipedia')}:"
+                                   f"{j['n' + lado]}"].add(t)
             hora = j["hora"]
             if not hora and x and x.get("hora"):
                 hora = datetime.fromisoformat(f"{x['data']}T{x['hora']}").replace(tzinfo=LONDRES).astimezone(OSLO).strftime("%H:%M")
@@ -2600,7 +2753,7 @@ def main() -> None:
                 local = e["utc"].astimezone(OSLO)
                 if local.date().isoformat() == j["data"]:
                     hora = local.strftime("%H:%M")
-            fontes = [j["fonte"]] + (["football-data"] if x else []) + (["ESPN"] if e else [])
+            fontes = [j["fonte"]] + (["football-data"] if x and j["fonte"] != "football-data" else []) + (["ESPN"] if e else [])
             ids = ([j["fonte_id"]] if j["fonte_id"] else []) + ([f"espn:{e['id']}"] if e else [])
             obs = j["obs"]
             if j.get("pen"):
@@ -2730,6 +2883,8 @@ def main() -> None:
         esperados = (sum(pub_wiki(x, pts)[0] for x in etapas[0]["tb"]["ativos"]) // 2
                      if len(etapas) == 1 and t not in FASE_NACIONAL and not any(j["fase"] != etapas[0]["fase"] for j in jogos)
                      else None)
+        if esperados is not None:   # (os jogos anulados, n/p, fora das tabelas: contados à parte, como no urs-1)
+            esperados += sum(1 for j in jogos if j["especial"] == "n/p")
         tab["conferencia"].append({"temporada": t, "jogos": len(jogos), "jogos_esperados": esperados, "tabelas_conferidas": conferidas,
                                    "tabelas_divergentes": divergentes, "gols": gols_ano, "gols_com_autor": autor_ano,
                                    "observacao": (f"campeão {clubes.exibicao(campeao)}" if campeao else
@@ -2800,9 +2955,10 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "1970/71 e o triangular de 1992/93) pelo texto e pelas fichas dos artigos;",
         "- RSSSF: as tabelas finais de 1921/22 a 2006 (tablesi/ierhist.html) e as páginas das temporadas que existem (ier49, "
         "ier67, ier94 a ier09, ier2010 a ier2025; a de 2026 ainda não existe): conferência das tabelas e, nas rodadas, voto "
-        "na conferência do ogol e a rodada dos jogos de 1995/96; a lista de campeões (ierchamp.html) e a de artilheiros "
-        "(iertops.html);",
-        "- football-data (/new/IRL.csv, 2012 a 2026): voto nos placares e a hora; ESPN (irl.1, consulta de um dia, de 2009 a "
+        "na conferência do ogol e a rodada dos jogos de 1995/96; os jogos anulados do Dublin City em 2006 (n/p); a lista de "
+        "campeões (ierchamp.html) e a de artilheiros (iertops.html);",
+        "- football-data (/new/IRL.csv, 2012 a 2026): voto nos placares e a hora; os jogos anulados do Monaghan United em "
+        "2012 (n/p); ESPN (irl.1, consulta de um dia, de 2009 a "
         "2025; nada em 2008 e 2026): autores dos gols (só de 2009 a 2016 e em parte de 2021), hora, estádio e público.", "",
         "**Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números, e só com o mesmo número de "
         "jogos) é comparada com a tabela calculada dos jogos. Placar do ogol diferente da matriz da Wikipédia: as trocas pela "
@@ -2847,8 +3003,11 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "- **Placar de uma fonte só de 1921/22 a 1995/96:** a matriz da Wikipédia, conferida só pelos totais das tabelas da "
         "Wikipédia e da RSSSF.",
         "- **1950/51 sem os jogos:** a matriz do artigo da Wikipédia é a de 1949/50; a edição fica com a tabela final.",
-        "- **Jogos anulados do Dublin City (2006) e do Monaghan United (2012):** o ogol e a matriz não os têm (a RSSSF os "
-        "traz nas rodadas); os dois ficam no fim da classificação, sem números.",
+        "- **Placar dos jogos anulados do Dublin City (2006) e do Monaghan United (2012):** o ogol e a matriz da Wikipédia "
+        "não têm os jogos. Eles entram sem placar (n/p), com o placar de campo na observação, fora das tabelas (decisão do "
+        "Guilherme, 24/12/2026): os do Dublin City pelas rodadas da RSSSF (ier06.html, com a rodada e a data); os do "
+        "Monaghan pelo football-data (data e hora), conferidos com a matriz da RSSSF (ier2012.html, que não tem datas). Os "
+        "dois clubes ficam no fim da classificação, sem números.",
         "- **Autores dos gols antes de 2009, de 2017 a 2020 e de 2022 a 2026, e os cartões:** a ESPN não traz os lances "
         "nesses anos (nem os cartões em nenhum); a RSSSF traz os autores nas páginas de 1999/2000 a 2009 (fonte possível "
         "para depois).",

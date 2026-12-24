@@ -134,7 +134,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2000,2,Žalgiris,36,25,8,3,108,28,83,0,,Wikipédia (ordem oficial),
 2000,3,Atlantas,36,21,4,11,70,45,67,0,,Wikipédia (ordem oficial),
 2000,4,Ekranas,36,18,8,10,57,31,62,0,,Wikipédia (ordem oficial),
-2000,5,Kareda Kaunas,36,17,9,10,56,49,60,0,,Wikipédia (ordem oficial),
+2000,5,Kareda Kaunas,36,17,9,10,56,49,60,0,,Wikipédia (ordem oficial),"não caiu: foi excluído por ser time-satélite do FBK Kaunas (RSSSF, lito01.html: ""Kareda Kaunas and Polonija Vilnius were not anymore eligible to play as being farm clubs of FBK Kaunas and Zalgiris Vilnius""); a exclusão não é queda em campo (D-18)"
 2000,6,Nevėžis,36,11,14,11,31,44,47,0,,Wikipédia (ordem oficial),
 2000,7,Dainava Alytus,36,8,9,19,34,66,33,0,,Wikipédia (ordem oficial),
 2000,8,Polonia Wilno,36,6,7,23,27,82,25,0,,Wikipédia (ordem oficial),"Polonija: ganhou a barragem, mas foi rebaixado à divisão de baixo pelo regulamento da federação (LFF), por ser time reserva do Žalgiris; não caiu: ganhou a barragem para ficar na 1ª divisão (RSSSF, lito00.html: ""Inkaras and Polonija remain at 1st level""), mas foi excluído por ser time-satélite do Žalgiris (lito01.html: ""Kareda Kaunas and Polonija Vilnius were not anymore eligible to play as being farm clubs of FBK Kaunas and Zalgiris Vilnius""); não caiu em campo (D-18)"
@@ -147,7 +147,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001,5,Inkaras Kaunas,36,11,12,13,50,44,45,0,,Wikipédia (ordem oficial),
 2001,6,Geležinis Vilkas,36,10,6,20,42,69,36,0,,Wikipédia (ordem oficial),
 2001,7,Nevėžis,36,8,11,17,33,54,35,0,,Wikipédia (ordem oficial),
-2001,8,Kareda Kaunas,36,7,13,16,32,61,34,0,,Wikipédia (ordem oficial),
+2001,8,Sakalas Šiauliai,36,7,13,16,32,61,34,0,,Wikipédia (ordem oficial),
 2001,9,Vėtra,36,7,11,18,32,57,32,0,rebaixado,Wikipédia (ordem oficial),
 2001,10,Dainava Alytus,36,7,9,20,34,83,30,0,rebaixado,Wikipédia (ordem oficial),
 2002,1,FBK Kaunas,32,24,6,2,85,20,78,0,campeao,Wikipédia (ordem oficial),
@@ -156,7 +156,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2002,4,Žalgiris,32,12,11,9,46,37,47,0,,Wikipédia (ordem oficial),
 2002,5,Inkaras Kaunas,32,13,7,12,34,29,46,0,,Wikipédia (ordem oficial),"não caiu: 5º; desistiu antes de 2003 (RSSSF, lito03.html: ""Inkaras Kaunas apparently withdrew""); a saída não é queda em campo (D-18)"
 2002,6,Sūduva,32,11,8,13,44,50,41,0,,Wikipédia (ordem oficial),
-2002,7,Kareda Kaunas,32,8,10,14,30,56,34,0,,Wikipédia (ordem oficial),
+2002,7,Sakalas Šiauliai,32,8,10,14,30,56,34,0,,Wikipédia (ordem oficial),
 2002,8,Geležinis Vilkas,32,4,6,22,26,75,18,0,rebaixado,Wikipédia (ordem oficial),
 2002,9,Nevėžis,32,2,6,24,19,70,12,0,rebaixado,Wikipédia (ordem oficial),
 2003,1,FBK Kaunas,28,21,5,2,64,20,68,0,campeao,Wikipédia (ordem oficial),
@@ -166,7 +166,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2003,5,Atlantas,28,9,6,13,27,30,33,0,,Wikipédia (ordem oficial),
 2003,6,Sūduva,28,8,8,12,39,45,32,0,,Wikipédia (ordem oficial),
 2003,7,FC Vilnius,28,7,5,16,25,38,26,0,,Wikipédia (ordem oficial),
-2003,8,Kareda Kaunas,28,1,5,22,13,86,8,0,rebaixado,Wikipédia (ordem oficial),
+2003,8,Sakalas Šiauliai,28,1,5,22,13,86,8,0,rebaixado,Wikipédia (ordem oficial),
 2004,1,FBK Kaunas,28,20,5,3,49,19,65,0,campeao,Wikipédia (ordem oficial),
 2004,2,Ekranas,28,20,2,6,59,22,62,0,,Wikipédia (ordem oficial),
 2004,3,Atlantas,28,15,5,8,36,29,50,0,,Wikipédia (ordem oficial),
@@ -528,7 +528,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1934,7,Makabi Panevėžys,6,0,0,6,2,38,0,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
 1935,1,Kovas Kaunas,10,6,1,3,24,15,13,0,campeao,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números; campeão: final regional Kovas Kaunas 3-0 MSK Kaunas; semifinal Kovas Kaunas 6-2 Šaulys Ukmergė; final Kovas Kaunas 3-2 KSS Klaipėda
 1935,2,KSS Klaipėda,4,4,0,0,24,1,8,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números
-1935,3,Kareda Kaunas,5,5,0,0,25,1,10,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números
+1935,3,Sakalas Šiauliai,5,5,0,0,25,1,10,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números
 1935,4,Šaulys Ukmergė,1,1,0,0,4,0,2,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números dos jogos do grupo regional (sem tabela publicada); o mata-mata fica fora dos números
 1935,5,Šaulys Panevėžys,2,2,0,0,9,1,4,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números da tabela publicada do grupo (sem os jogos); o mata-mata fica fora dos números
 1935,6,Orija Kalvarija,1,1,0,0,2,1,2,0,,"RSSSF (litohist.html: o campeão, o vice e os eliminados em cada fase do mata-mata; depois a posição no grupo, os pontos e o saldo)",números dos jogos do grupo regional (sem tabela publicada); o mata-mata fica fora dos números
@@ -577,7 +577,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1937/38,7,CJSO Kaunas,18,7,2,9,30,30,16,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
 1937/38,8,Makabi Kaunas,18,5,3,10,25,45,13,0,rebaixado,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
 1937/38,9,JSO Kybartai,18,2,2,14,15,60,6,0,rebaixado,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
-1937/38,10,Kareda Kaunas,18,2,1,15,15,66,5,0,rebaixado,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
+1937/38,10,Sakalas Šiauliai,18,2,1,15,15,66,5,0,rebaixado,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
 1938/39,1,LGSF Kaunas,13,8,1,4,31,20,17,0,campeao,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
 1938/39,2,Kovas Kaunas,13,8,0,5,28,18,16,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)
 1938/39,3,KSS Klaipėda,13,8,0,5,34,31,16,0,,"RSSSF (litohist.html, tabela final)",números da tabela publicada (sem os jogos)

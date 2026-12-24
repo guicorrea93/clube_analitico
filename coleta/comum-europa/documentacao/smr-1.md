@@ -121,9 +121,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1986/87: punições: Tre Penne -1 ponto
 - 1987/88: a final: 3-3 e 3-2 nos pênaltis na página da temporada da RSSSF (sanm88.html), que fica; a lista de campeões (sanmchamp.html) dá 6-5 nos pênaltis
 - 2019/20: campeão declarado: a temporada foi abandonada pela covid-19 e o Tre Fiori, 1º do grupo 1 da 2ª fase, declarado campeão (RSSSF, sanmchamp.html: "declared champions of abandoned season"; sanm2020.html, a tabela do grupo Q1 "at abandonment"); a RSSSF não dá vice
-- 2022/23: vice: o 2º da liga (Cosmos); a lista de campeões da RSSSF dá a La Fiorita, que ganhou o play-off do 2º lugar e da vaga europeia, fora do escopo (como no mlt-1)
-- 2023/24: vice: o 2º da liga (La Fiorita); a lista de campeões da RSSSF dá o Tre Penne, que ganhou o play-off do 2º lugar e da vaga europeia, fora do escopo (como no mlt-1)
-- 2025/26: punições: La Fiorita -5 pontos; Murata -9 pontos
+- 2022/23: vice: o 2º da liga (Cosmos), pela decisão do Guilherme (24/12/2026, PE-44); o play-off do 2º lugar e da vaga europeia (fora do escopo, como no mlt-1) foi da La Fiorita, 2-1 no Cosmos na final de 20/05/2023, e por isso a lista de campeões da RSSSF dá a La Fiorita como 2ª (RSSSF, sanm2023.html: "Second Place Match"; sanmchamp.html)
+- 2023/24: vice: o 2º da liga (La Fiorita), pela decisão do Guilherme (24/12/2026, PE-44); o play-off do 2º lugar e da vaga europeia (fora do escopo, como no mlt-1) foi do Tre Penne, 3-2 no Murata na prorrogação, na final de 18/05/2024, e por isso a lista de campeões da RSSSF dá o Tre Penne como 2º (RSSSF, sanm2024.html: "Second Place Match"; sanmchamp.html; a Wikipédia também dá o Tre Penne como vencedor do play-off)
+- 2024/25: vice: o 2º da liga (La Fiorita), pela decisão do Guilherme (24/12/2026, PE-44); o play-off do 2º lugar e da vaga europeia (fora do escopo, como no mlt-1) também foi da La Fiorita, 1-0 no Tre Fiori na final de 17/05/2025 (RSSSF, sanm2025.html: "Second Place Match"; a lista de campeões e a Wikipédia dão o mesmo)
+- 2025/26: punições: La Fiorita -5 pontos; Murata -9 pontos; vice: o 2º da liga (Virtus), pela decisão do Guilherme (24/12/2026, PE-44); o play-off do 2º lugar e da vaga europeia (fora do escopo, como no mlt-1) também foi do Virtus, 2-1 na La Fiorita na final de 16/05/2026 (RSSSF, sanm2026.html: "Second Place Match"; a lista de campeões dá o mesmo)
 
 ## 6. Campeões, rebaixados e punições
 

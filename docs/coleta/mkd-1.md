@@ -215,7 +215,7 @@ Gerado por `python coleta/mkd-1/importar.py`. Pacote em `data/coleta/mkd-1/pacot
 
 ### 2010/11
 
-- o Vardar caiu em campo (11º; RSSSF: "Relegated") e ficou na 1ª divisão com a vaga do Miravci, que subiu da 2ª e a vendeu por uma fusão (RSSSF, fyrom2011.html: "Miravci sold their place to Vardar through a complicated merger procedure"); pela regra (rebaixado = quem não está na temporada seguinte), ele fica sem a marca de rebaixado
+- o Vardar caiu em campo (11º; RSSSF: "Relegated") e ficou na 1ª divisão com a vaga do Miravci, que subiu da 2ª e a vendeu por uma fusão (RSSSF, fyrom2011.html: "Miravci sold their place to Vardar through a complicated merger procedure"); fica sem a marca de rebaixado, com a observação na linha dele (fusão não é queda: D-18, regra PE-T5; decisão do Guilherme de 24/12/2026)
 - as trocas pela matriz da Wikipédia (mando e placar) não melhoram a conferência com a tabela dela: ficam os placares do ogol
 - placar diferente na matriz da Wikipédia — Metalurg Skopje x Skopje: ogol 2-1, 3-0; Wikipédia 1-2
 - placar diferente na matriz da Wikipédia — Metalurg Skopje x Sileks: ogol 1-2; Wikipédia 3-0, 2-1

@@ -450,9 +450,11 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    `secao_hist`). As páginas da RSSSF vêm em cp1252. 1981/82 usa pontos por mando (`CASA_FORA`). 1992/93 e 1993/94 são
    lidos como uma liga só (`SO_A_LIGA`). Os jogos extras pelo título estão em `EXTRA_TITULO`. As correções da matriz
    estão em `MATRIZ_COPIADA` (1950/51), `PERMUTA_MATRIZ` (1992/93), `TROCA_MATRIZ` e `PONTOS_PASSADOS`. Até 1983/84
-   ninguém cai (liga por eleição). A ESPN só traz os autores dos gols de 2009 a 2016 e de parte de 2021. As notas novas
-   das tabelas estão no MANUAL do notas_wiki.py. O importador veio do da srb-1. Recado no fim de
-   `docs/coleta/pedidos-europa.md`.
+   ninguém cai (liga por eleição). A ESPN só traz os autores dos gols de 2009 a 2016 e de parte de 2021. Os jogos
+   anulados do Dublin City (2006) e do Monaghan United (2012) entram como n/p, fora das tabelas (`JOGOS_ANULADOS`;
+   PE-24, decisão do Guilherme, 24/12/2026). 2006 vem das rodadas da RSSSF; 2012 vem do football-data, conferido com a
+   matriz da RSSSF. As notas novas das tabelas estão no MANUAL do notas_wiki.py. O importador veio do da srb-1. Recado
+   no fim de `docs/coleta/pedidos-europa.md`.
 
    **Armênia (`arm-1`), pronta em 22/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** as 35 edições de
    1992 a 2025/26, ou seja, os 34 títulos e a primavera de transição de 1995, sem campeão (`SEM_CAMPEAO`). 1992 tem dois
@@ -485,7 +487,8 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    1997/98 e 1999/00 sai das fichas e dos quadros (`montar_playoff`, `fichas`), com autores dos gols, estádio, público e
    árbitro. Os artilheiros vêm da ficha e da tabela "Top goalscorers" dos artigos (`artilheiros_wiki`). As páginas da
    RSSSF vêm em UTF-8 ou windows-1250. As notas novas das tabelas estão no MANUAL do notas_wiki.py. O importador veio do
-   da srb-1. Recado no fim de `docs/coleta/pedidos-europa.md`.
+   da srb-1. Recado no fim de `docs/coleta/pedidos-europa.md`. Em 24/12/2026 (PE-09), os 7 clubes que saíram depois do
+   torneio de guerra de 1994/95 ficaram como não rebaixados (D-18).
 
    **Coleta em paralelo, 2º lote (23/12/2026):** mais 7 ligas, do mesmo jeito do 1º lote (um agente por liga; o agente
    principal juntou os arquivos comuns e refez os testes de carga e as varreduras antes do commit).
@@ -513,7 +516,9 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    (as tabelas de 1930 a 2019, os desempates, o mata-mata, as semifinais e as finais da era de copa) e as páginas de
    temporada. Os links dos artigos em finlandês vão ao artigo em inglês pelo interlink
    (`data/coleta/fin-1/wikifi/_interlinks.json`). O importador veio do da isl-1. As notas novas das tabelas foram para o
-   MANUAL do notas_wiki.py. Recado no fim de `docs/coleta/pedidos-europa.md`.
+   MANUAL do notas_wiki.py. Recado no fim de `docs/coleta/pedidos-europa.md`. Em 24/12/2026 (PE-T3), os clubes de nome
+   por extenso passaram a aparecer com o nome curto (HJK, TPS, KuPS, MyPa...), pelo `EXIBICAO` do clubes_fin.py; a chave
+   não mudou.
 
    **Cazaquistão (`kaz-1`), pronta em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** são as 35
    edições de 1992 a 2026, os títulos "as independent championship" da RSSSF, um por ano civil. Entram todas as fases e
@@ -581,7 +586,8 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    1993/94 vem da ficha (`montar_barragem`). Os artilheiros vêm dos artigos e são conferidos com fyromtops.html
    (`conferir_artilheiros`). Cadastro em `coleta/comum-europa/clubes_mkd.py`, com as chaves do yug para Vardar,
    Pelister, Rabotnički e Teteks. As notas novas das tabelas estão no MANUAL do notas_wiki.py. O importador veio do da
-   bih-1. Recado no fim de `docs/coleta/pedidos-europa.md`.
+   bih-1. Recado no fim de `docs/coleta/pedidos-europa.md`. Observação a mais na linha da classificação: `OBS_LINHA`
+   (24/12/2026, o Vardar de 2010/11, PE-T5).
 
    **Coleta em paralelo, 3º lote (23/12/2026):** mais 7 ligas, do mesmo jeito do 1º e do 2º lote (um agente por liga; o
    agente principal juntou os arquivos comuns e refez os testes de carga e as varreduras antes do commit).
@@ -607,7 +613,9 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    Windows-1257 (`texto_rsssf`). O entreguerras sai da litohist.html (`montar_antigas`: tabelas, finais, desempates e o
    mata-mata de 1930 e de 1935). 1990 sai da tabela da Aukščiausioji lyga e das fichas do mata-mata na Wikipédia em
    lituano (`montar_1990`, com os autores dos gols). O importador veio do da lva-1, e as notas novas das tabelas foram
-   para o MANUAL do notas_wiki.py. Recado no fim de `docs/coleta/pedidos-europa.md`.
+   para o MANUAL do notas_wiki.py. Recado no fim de `docs/coleta/pedidos-europa.md`. Em 24/12/2026 (PE-29), o "Sakalas
+   Šiauliai" de antes da guerra e o de 2001 a 2003 ganhou chave própria, separado do FK Kareda: são 120 clubes, eram
+   119; o Kareda de 2000 não caiu (excluído por ser time-satélite, D-18).
 
    **Gibraltar (`gib-1`), pronto em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** são 112 edições,
    de 1907/08 a 2025/26, e 113 títulos contando o de 1984/85, dividido entre o Glacis United e o Lincoln (co_campeao).
@@ -642,13 +650,15 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    disputados. A base é a matriz da Wikipédia de cada fase, com as tabelas com `show_matches` nas fases finais. A data,
    a hora e a rodada vêm do ogol desde 2008/09 e das rodadas da RSSSF de 1995/96 a 2007/08, casadas par a par (`casar`,
    `aplicar_externo` e `resolver_placares` no importador). No ogol, a liga é a `liga-maltesa/513`, e as edições vão pelo
-   id (`OGOL_ID` em edicoes.py), porque a página não tem o seletor. O mando das rodadas da RSSSF vale sobre o da matriz.
-   As páginas da RSSSF usam o ano do fim (malt2025.html = 2024/25) e são lidas por `coleta/mlt-1/rsssf_mlt.py`, que
-   cobre a malthist, as rodadas, a matriz de 1993/94 e as datas sem mando de 1992/93. A metade dos pontos de 1999/2000 a
-   2015/16 é regulamento (`METADE`, com os pontos oficiais da última fase). Os dois turnos de 2024/25 e 2025/26 viram as
-   fases "1º Turno - ..." e "2º Turno - ...", com a Final Four e a classificação agregada. O importador é novo, com
-   funções copiadas do alb-1. As notas novas das tabelas foram para o MANUAL do notas_wiki.py. O recado está no fim de
-   `docs/coleta/pedidos-europa.md`.
+   id (`OGOL_ID` em edicoes.py), porque a página não tem o seletor. O mando da matriz só muda quando o ogol e a RSSSF
+   concordam com a outra casa; com uma fonte só contra, fica o da matriz, com a observação (`REGRA_MANDO`, PE-T2,
+   decisão do Guilherme, 24/12/2026). A nota da própria matriz conta como a base: em 2009/10, Valletta x Hibernians
+   (`CORRECAO_JOGO`). As páginas da RSSSF usam o ano do fim (malt2025.html = 2024/25) e são lidas por
+   `coleta/mlt-1/rsssf_mlt.py`, que cobre a malthist, as rodadas, a matriz de 1993/94 e as datas sem mando de 1992/93. A
+   metade dos pontos de 1999/2000 a 2015/16 é regulamento (`METADE`, com os pontos oficiais da última fase). Os dois
+   turnos de 2024/25 e 2025/26 viram as fases "1º Turno - ..." e "2º Turno - ...", com a Final Four e a classificação
+   agregada. O importador é novo, com funções copiadas do alb-1. As notas novas das tabelas foram para o MANUAL do
+   notas_wiki.py. O recado está no fim de `docs/coleta/pedidos-europa.md`.
 
    **Estônia (`est-1`), pronta em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** são as 55 edições
    "Republic of Estonia" da RSSSF, de 1921 a 2026: o mata-mata de 1921 a 1928 (em 1928, só a final do Liiduklass), a
@@ -699,17 +709,18 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    com a 2ª divisão e 2026/27. De 1910/11 a 1998/99, a base é a matriz da RSSSF (luxhist.html), lida por
    `coleta/lux-1/rsssf_lux.py`: o clube da coluna vem da linha que tem o "***", e os W.O. estão em `AWD`, `DERROTA_DOIS`
    e `ANULADOS`. Ela é conferida com a matriz da Wikipédia, a 2ª fonte do placar. As rodadas das páginas da RSSSF
-   (lux1911 a lux1916 e desde lux97) dão a data e a rodada. De 1999/2000 a 2025/26, a base é a matriz da Wikipédia, com
-   as rodadas da RSSSF e o ogol desde 2006/07 ("liga-luxemburguesa", pelos ids em `OGOL_ID`). O importador veio do
-   mlt-1: `casar`, `aplicar_externo` e `resolver_placares`. Ele ganhou a matriz da RSSSF como base (`blocos_rsssf`, com
-   `TROCA_MATRIZ` e `ROTULOS_MATRIZ`), a metade dos pontos sem arredondar de 1987/88 a 1993/94 (`METADE`; o meio ponto
-   fica vazio, com o valor na observação) e os grupos de rebaixamento com a 2ª divisão (`GRUPO_COM_2A`; fora do pacote,
-   como as barragens, desde 24/12/2026). Tem também os
-   desempates em `DESEMPATES`, o mata-mata de 1914/15 e de 1944/45 (`JOGOS_1915`, `JOGOS_1945`, D-02) e o campeão pela
-   federação de 1924/25. O cadastro está em `coleta/comum-europa/clubes_lux.py`, com a exceção aprovada: o Alliance e o
-   US Dudelange, e o Chiers e o Racing Rodange, ficam separados pelo nome. Os redirecionamentos estão em
-   `data/coleta/lux-1/wikipedia/_redirecionamentos.json`. Não houve notas novas das tabelas para o MANUAL do
-   notas_wiki.py. O recado está no fim de `docs/coleta/pedidos-europa.md`.
+   (lux1910 a lux1916 e desde lux97) dão a data e a rodada. A 1909/10 tem os jogos conhecidos da lux1910.html
+   (`jogos_1910`, `NOMES_1910`, `WO_1910`; PE-31, decisão do Guilherme, 24/12/2026), e a classificação fica pela tabela.
+   De 1999/2000 a 2025/26, a base é a matriz da Wikipédia, com as rodadas da RSSSF e o ogol desde 2006/07
+   ("liga-luxemburguesa", pelos ids em `OGOL_ID`). O importador veio do mlt-1: `casar`, `aplicar_externo` e
+   `resolver_placares`. Ele ganhou a matriz da RSSSF como base (`blocos_rsssf`, com `TROCA_MATRIZ` e `ROTULOS_MATRIZ`),
+   a metade dos pontos sem arredondar de 1987/88 a 1993/94 (`METADE`; o meio ponto fica vazio, com o valor na
+   observação) e os grupos de rebaixamento com a 2ª divisão (`GRUPO_COM_2A`; fora do pacote, como as barragens, desde
+   24/12/2026). Tem também os desempates em `DESEMPATES`, o mata-mata de 1914/15 e de 1944/45 (`JOGOS_1915`,
+   `JOGOS_1945`, D-02) e o campeão pela federação de 1924/25. O cadastro está em `coleta/comum-europa/clubes_lux.py`,
+   com a exceção aprovada: o Alliance e o US Dudelange, e o Chiers e o Racing Rodange, ficam separados pelo nome. Os
+   redirecionamentos estão em `data/coleta/lux-1/wikipedia/_redirecionamentos.json`. Não houve notas novas das tabelas
+   para o MANUAL do notas_wiki.py. O recado está no fim de `docs/coleta/pedidos-europa.md`.
 
    **Montenegro (`mne-1`), pronta em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** são as 20
    temporadas de 2006/07 a 2025/26 (os títulos "since independence" da RSSSF, montegchamp.html), todas pelo ogol
@@ -749,7 +760,9 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    ("liga-sao-marino", só em 2008/09, 2012/13 e desde 2018/19). O cadastro `clubes_smr.py` tem a exceção do Juvenes e do
    Dogana, separados até a fusão de 2000, e o San Marino Academy U-22 com chave própria; "Aurora" e "Cosmos" ganham
    "(San Marino)" na exibição. As notas novas das tabelas foram para o MANUAL do notas_wiki.py. O importador foi escrito
-   do zero, com as regras do and-1 e do est-1. O recado está no fim de `docs/coleta/pedidos-europa.md`.
+   do zero, com as regras do and-1 e do est-1. O recado está no fim de `docs/coleta/pedidos-europa.md`. De 2022/23 a
+   2025/26, o vice é o 2º da liga, e o vencedor do play-off do 2º lugar fica na observação da edição
+   (`PLAYOFF_2O_LUGAR`, PE-44, decisão do Guilherme, 24/12/2026).
 
    **URSS (`urs-1`), pronta em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** são as 54 edições da
    lista de campeões da RSSSF ("National First Division"), de 1936 a 1991, com duas edições em 1936 e em 1976 ("1936

@@ -313,19 +313,23 @@ LIMITES: dict[str, list[str]] = {
         " 2027.",
     ],
     "irl-1": [
-        "Sem datas de 1921/22 a 1995/96. O ogol não tem esses jogos, e a base é a matriz da Wikipédia, de uma fonte "
-        "só para os placares, conferida só pelos totais das tabelas da Wikipédia e da RSSSF. Autores dos gols só da "
-        "ESPN, de 2009 a 2016 e em parte de 2021, e sem cartões: a ESPN não traz os cartões desta liga. A RSSSF traz "
-        "os autores nas páginas de 1999/2000 a 2009, fonte possível para depois.",
-        "1950/51 fica sem os jogos, porque a matriz da Wikipédia é cópia da de 1949/50: só a tabela final. O Dublin "
-        "City (2006) e o Monaghan United (2012) desistiram no meio da temporada e tiveram os jogos anulados. Os dois "
-        "ficam no fim da classificação, sem números e sem os jogos.",
-        "12 temporadas da matriz não fecham com as duas tabelas publicadas, que concordam entre si: 1935/36, 1942/43,"
-        " 1944/45, 1945/46, 1948/49, 1949/50, 1955/56, 1963/64, 1969/70, 1981/82, 1992/93 e 1994/95. Quase sempre é "
-        "um ou dois gols, e ficam os números publicados. Em outras 13, só uma das tabelas tem erro de digitação. Em "
-        "1961/62, 1971/72 e 1972/73, a RSSSF conta como vitória o jogo com os pontos passados.",
-        "Fora do escopo (decisão do Guilherme, 22/12/2026): a Irish League de antes de 1921 (a da Irlanda do Norte, "
-        "nir-1), as barragens com a First Division e 2027.",
+        "Sem datas de 1921/22 a 1995/96. O ogol não tem esses jogos, e a base é a matriz da Wikipédia, de uma "
+        "fonte só para os placares, conferida só pelos totais das tabelas da Wikipédia e da RSSSF. Autores dos "
+        "gols só da ESPN, de 2009 a 2016 e em parte de 2021, e sem cartões: a ESPN não traz os cartões desta "
+        "liga. A RSSSF traz os autores nas páginas de 1999/2000 a 2009, fonte possível para depois.",
+        "1950/51 fica sem os jogos, porque a matriz da Wikipédia é cópia da de 1949/50: só a tabela final. O "
+        "Dublin City (2006) e o Monaghan United (2012) desistiram no meio da temporada e tiveram os jogos "
+        "anulados. Os jogos anulados deles entram sem placar (n/p), com o placar de campo na observação, fora "
+        "das tabelas (decisão do Guilherme, 24/12/2026). Os 17 do Dublin City vêm das rodadas da RSSSF "
+        "(ier06.html), com rodada e data. Os 14 do Monaghan vêm do football-data (data e hora), conferidos com a "
+        "matriz da RSSSF (ier2012.html). Os dois clubes ficam no fim da classificação, sem números.",
+        "12 temporadas da matriz não fecham com as duas tabelas publicadas, que concordam entre si: 1935/36, "
+        "1942/43, 1944/45, 1945/46, 1948/49, 1949/50, 1955/56, 1963/64, 1969/70, 1981/82, 1992/93 e 1994/95. "
+        "Quase sempre é um ou dois gols, e ficam os números publicados. Em outras 13, só uma das tabelas tem "
+        "erro de digitação. Em 1961/62, 1971/72 e 1972/73, a RSSSF conta como vitória o jogo com os pontos "
+        "passados.",
+        "Fora do escopo (decisão do Guilherme, 22/12/2026): a Irish League de antes de 1921 (a da Irlanda do "
+        "Norte, nir-1), as barragens com a First Division e 2027.",
     ],
     "arm-1": [
         "Sem datas de 1992 a 1998: o ogol só tem os jogos desde 2007, e a RSSSF tem só matrizes até 1995/96 e rodadas"
@@ -479,7 +483,8 @@ LIMITES: dict[str, list[str]] = {
         "1993/94, 1995/96 e 1997/98: em alguns clubes, a matriz não fecha com as tabelas (um gol; em 1995/96, "
         "vitórias e empates). Não há 3ª fonte jogo a jogo (a RSSSF só tem as tabelas até 1996/97, e em 1997/98 "
         "as rodadas dela concordam com a matriz), então ficam os números publicados. 2010/11: o Vardar caiu em "
-        "campo e ficou com a vaga do Miravci; pela regra, fica sem a marca de rebaixado.",
+        "campo e ficou com a vaga do Miravci, comprada por fusão; fica sem a marca de rebaixado, com a "
+        "observação na linha dele (D-18, regra PE-T5; decisão do Guilherme, 24/12/2026).",
         "Fora do escopo (decisão do Guilherme, 23/12/2026): o campeonato macedônio de antes da independência (a "
         "liga da república iugoslava), as barragens com a 2ª divisão e 2026/27. Os jogos anulados de 1997/98 "
         "(Bregalnica Štip, da 14ª rodada em diante) e de 2009/10 (Pobeda, e as rodadas 12 e 13 do Makedonija "
@@ -646,11 +651,12 @@ LIMITES: dict[str, list[str]] = {
         "não há rodada, fora a desses primeiros anos. Os autores dos gols só existem de 2004/05 a 2009/10, pelas "
         "rodadas da RSSSF. Não há cartões, estádio nem público: a ESPN e o football-data não têm a liga, e as "
         "fichas do ogol não foram baixadas.",
-        "A 1909/10 só tem a tabela da RSSSF, sem os gols, e o jogo final; a página lux1910.html tem as rodadas "
-        "conhecidas, que o escopo deixou de fora. Os grupos de rebaixamento de 1992/93 e 1993/94 só têm as "
-        "tabelas. Na 1944/45, as séries regionais não têm os jogos. De 1987/88 a 1993/94, 20 clubes do grupo do "
-        "título têm meio ponto nos pontos oficiais. Nesses casos, pontos e ajuste_pontos ficam vazios, com o "
-        "valor na observação, como no chn-1.",
+        "A 1909/10 tem os 21 jogos conhecidos entre os 6 que terminaram, das rodadas da RSSSF (lux1910.html, com "
+        "as datas; decisão do Guilherme, 24/12/2026). Dois deles não têm placar (\"bt\", vit_m), e um é W.O. "
+        "Eles não fecham com a tabela final da RSSSF (26 jogos, sem os gols), e a classificação fica com ela. Os "
+        "grupos de rebaixamento de 1992/93 e 1993/94 só têm as tabelas. Na 1944/45, as séries regionais não têm "
+        "os jogos. De 1987/88 a 1993/94, 20 clubes do grupo do título têm meio ponto nos pontos oficiais. Nesses "
+        "casos, pontos e ajuste_pontos ficam vazios, com o valor na observação, como no chn-1.",
         "Em 1921/22, as duas matrizes são iguais e ficam a 2 gols das duas tabelas no Red Boys e no Tricolore "
         "Muhlenweg. Em 1924/25, o Spora é campeão pela federação, como na RSSSF e na Wikipédia, mas a "
         "classificação usa os números dos jogos: o Stade fica em 2º, também com 21 pontos, sem o ponto a menos "
@@ -1020,23 +1026,27 @@ REVISAO: dict[str, list[str]] = {
         " o link do KA (LINK_TEMPORADA).",
     ],
     "irl-1": [
-        "Base: o ogol desde 1996/97, com as edições pelo id (OGOL_ID: o rótulo é o ano do fim, e \"2003\" se repete "
-        "para 2002/03 e 2003). Ele é conferido com a matriz da Wikipédia (trava do isr-1), com o football-data (2012 "
-        "a 2026) e com as rodadas da RSSSF (voto). Antes de 1996/97, a matriz, conferida com ierhist.html e com as "
-        "páginas das temporadas. Pontos: 2 por vitória, menos 1981/82 (pontos por mando, CASA_FORA: o ponto a mais de"
-        " fora fica em ajuste_pontos) e 1982/83 (3). Desde 1993/94, 3 por vitória.",
+        "Base: o ogol desde 1996/97, com as edições pelo id (OGOL_ID: o rótulo é o ano do fim, e \"2003\" se "
+        "repete para 2002/03 e 2003). Ele é conferido com a matriz da Wikipédia (trava do isr-1), com o "
+        "football-data (2012 a 2026) e com as rodadas da RSSSF (voto). Antes de 1996/97, a matriz, conferida com "
+        "ierhist.html e com as páginas das temporadas. Pontos: 2 por vitória, menos 1981/82 (pontos por mando, "
+        "CASA_FORA: o ponto a mais de fora fica em ajuste_pontos) e 1982/83 (3). Desde 1993/94, 3 por vitória.",
         "1992/93 e 1993/94 lidos como uma liga só (SO_A_LIGA, 32 jogos; os dois grupos da RSSSF juntados numa "
-        "tabela). Jogos extras pelo título (EXTRA_TITULO): 1961/62, 1970/71 e o triangular de 1992/93, com o Cork "
-        "City em 1º por POSICAO_OFICIAL. 1940/41 com o título dado sem jogo. Matriz corrigida: 1950/51 é cópia da de "
-        "1949/50 (MATRIZ_COPIADA); 1992/93 tem os rótulos do grupo de cima trocados (PERMUTA_MATRIZ, provado pelas "
-        "tabelas da RSSSF da 1ª e da 2ª fase); 1940/41 troca Brideville e Limerick (TROCA_MATRIZ); 1941/42 e 1961/62 "
-        "têm o resultado de campo sem os gols e os pontos passados (PONTOS_PASSADOS); 1922/23, empate dado pela liga.",
+        "tabela). Jogos extras pelo título (EXTRA_TITULO): 1961/62, 1970/71 e o triangular de 1992/93, com o "
+        "Cork City em 1º por POSICAO_OFICIAL. 1940/41 com o título dado sem jogo. Matriz corrigida: 1950/51 é "
+        "cópia da de 1949/50 (MATRIZ_COPIADA); 1992/93 tem os rótulos do grupo de cima trocados (PERMUTA_MATRIZ, "
+        "provado pelas tabelas da RSSSF da 1ª e da 2ª fase); 1940/41 troca Brideville e Limerick (TROCA_MATRIZ); "
+        "1941/42 e 1961/62 têm o resultado de campo sem os gols e os pontos passados (PONTOS_PASSADOS); 1922/23, "
+        "empate dado pela liga.",
         "ogol corrigido pela RSSSF e pelas duas tabelas: Shamrock Rovers 3-1 Derry City em 1997/98, e Derry 0-0 "
         "Drogheda em 2006 (placar e as rodadas 7 e 29 trocadas). Não caíram: ninguém até 1983/84 (a liga era por "
-        "eleição); Shelbourne em 2006 (rebaixado por dívidas), Cork City e Derry City em 2009 (expulsos) e Sporting "
-        "Fingal em 2010 (desistiu). Identidade 1: Cork United (1940-48) e Cork Athletic separados, Cork City (1938) à"
-        " parte. Dolphin, Olympia e St Patrick's Athletic levam \"(Dublin)\", porque o nome já existe em outro país "
-        "do banco.",
+        "eleição); Shelbourne em 2006 (rebaixado por dívidas), Cork City e Derry City em 2009 (expulsos) e "
+        "Sporting Fingal em 2010 (desistiu). Identidade 1: Cork United (1940-48) e Cork Athletic separados, Cork "
+        "City (1938) à parte. Dolphin, Olympia e St Patrick's Athletic levam \"(Dublin)\", porque o nome já "
+        "existe em outro país do banco. Os jogos anulados do Dublin City (2006) e do Monaghan United (2012) "
+        "estão como n/p (JOGOS_ANULADOS). 2006 vem das rodadas da RSSSF. 2012 vem do football-data, com a rodada "
+        "do ogol em que o adversário folga. O Sligo 1-3 Monaghan da matriz da RSSSF é o jogo da copa e fica de "
+        "fora (ANULADOS_FORA).",
     ],
     "arm-1": [
         "Base: o ogol desde 2007, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da RSSSF "
@@ -1084,20 +1094,22 @@ REVISAO: dict[str, list[str]] = {
         "(OGOL_TEMPORADA).",
     ],
     "bih-1": [
-        "Base: o ogol desde 2002/03, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da RSSSF "
-        "(voto e datas). De 1995/96 a 2001/02, a base é a matriz, com a rodada, a data e o 3º placar das rodadas da "
-        "RSSSF (casar_rsssf: 8 placares trocados). 1994/95 vem dos quadros de resultados da Wikipédia (montar_1995). "
-        "Em 1997/98 e 1999/00, a liga e depois o play-off do título com os croatas (montar_playoff): o campeão e o "
-        "vice saem da final, e a classificação soma a liga e o play-off. 3 pontos por vitória em todas as temporadas.",
+        "Base: o ogol desde 2002/03, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da "
+        "RSSSF (voto e datas). De 1995/96 a 2001/02, a base é a matriz, com a rodada, a data e o 3º placar das "
+        "rodadas da RSSSF (casar_rsssf: 8 placares trocados). 1994/95 vem dos quadros de resultados da Wikipédia "
+        "(montar_1995). Em 1997/98 e 1999/00, a liga e depois o play-off do título com os croatas "
+        "(montar_playoff): o campeão e o vice saem da final, e a classificação soma a liga e o play-off. 3 "
+        "pontos por vitória em todas as temporadas.",
         "Correções no ogol. Clube trocado (OGOL_CLUBE_ERRADO): o \"Novi Travnik\" de 2003/04 a 2007/08 é o NK "
-        "Travnik, e o \"Rudar Ugljevik\" de 2009/10 é o Rudar Prijedor. 3 datas de jogos marcados no dia de outra "
-        "rodada (2003/04 e 2007/08). 2 placares, pela matriz e pela RSSSF: Žepče 4-0 Jedinstvo (2002/03) e Čelik 0-1 "
-        "Modriča (2006/07). 9 datas de 2021/22 com o ano errado. 2019/20 foi interrompida (22 de 33 rodadas): o "
-        "Sarajevo foi declarado campeão e o Čelik e o Zvijezda 09 caíram (QUEDA_NA_INTERROMPIDA).",
-        "Identidade 1 (22/12/2026): o NK Zenica (ZSK) junto com o NK Đerzelez, o FK Olimpic com o FK Olimpik e o Alfa"
-        " Modriča com o FK Modriča. Exceção: o Drina Zvornik (Živinice) dos anos 1990 fica separado do FK Drina "
-        "Zvornik. 7 clubes sem artigo em inglês têm chave própria. 1994/95: os 7 clubes que não estão na liga de "
-        "1995/96 ficam como rebaixados, pela regra; as fontes não falam em queda.",
+        "Travnik, e o \"Rudar Ugljevik\" de 2009/10 é o Rudar Prijedor. 3 datas de jogos marcados no dia de "
+        "outra rodada (2003/04 e 2007/08). 2 placares, pela matriz e pela RSSSF: Žepče 4-0 Jedinstvo (2002/03) e "
+        "Čelik 0-1 Modriča (2006/07). 9 datas de 2021/22 com o ano errado. 2019/20 foi interrompida (22 de 33 "
+        "rodadas): o Sarajevo foi declarado campeão e o Čelik e o Zvijezda 09 caíram (QUEDA_NA_INTERROMPIDA).",
+        "Identidade 1 (22/12/2026): o NK Zenica (ZSK) junto com o NK Đerzelez, o FK Olimpic com o FK Olimpik e o "
+        "Alfa Modriča com o FK Modriča. Exceção: o Drina Zvornik (Živinice) dos anos 1990 fica separado do FK "
+        "Drina Zvornik. 7 clubes sem artigo em inglês têm chave própria. 1994/95: os 7 clubes que não estão na "
+        "liga de 1995/96 ficam como não rebaixados (D-18): foi um torneio de guerra, e nenhuma fonte dá queda em "
+        "campo (decisão do Guilherme, 24/12/2026).",
     ],
     "kvx-1": [
         "Base: o ogol desde 2016/17, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da "
@@ -1133,12 +1145,15 @@ REVISAO: dict[str, list[str]] = {
         "dos grupos vêm da RSSSF, porque a Wikipédia só tem a tabela final. Correções do ogol: AC Oulu 0-3 Inter "
         "Turku em 2022 (W.O.; RSSSF: 'awarded 0-3; originally 1-0'); o fase '' do ogol em 2023 e 2024 é o "
         "play-off europeu (fora).",
-        "Identidade 1 (23/12/2026), 159 clubes. Juntos o clube poliesportivo e o futebol de HIFK, Ilves e TPS (o "
-        "mesmo time aparece ligado aos dois artigos na mesma temporada). Separados: IKissat e Ilves (o "
-        "redirecionamento 'IKissat Tampere' -> 'Ilves' engana); Kuusysi e FC Lahti antes de 1996. O código 1906 "
-        "do ogol é o KooTeePee até 2008 e o KTP desde 2015. Não caíram (D-18): OTP 1991 (fusão no FC Oulu), "
-        "PK-35 1998 (virou o Jokerit), Atlantis 2001 (virou o Allianssi), Jokerit 2003 (desistiu), Allianssi "
-        "2005 (sem licença), Tampere United 2010 (banido) e AC Oulu 2010 (sem licença).",
+        "Identidade 1 (23/12/2026), 159 clubes. Nome de exibição (PE-T3, decisão do Guilherme, 24/12/2026, como "
+        "na isl-1): os 32 clubes de nome por extenso aparecem com o nome curto do artigo ou das tabelas (HJK, "
+        "TPS, KuPS, MyPa, VPS, KTP, RoPS, SJK...); a chave do cadastro não muda (EXIBICAO em clubes_fin.py). "
+        "Juntos o clube poliesportivo e o futebol de HIFK, Ilves e TPS (o mesmo time aparece ligado aos dois "
+        "artigos na mesma temporada). Separados: IKissat e Ilves (o redirecionamento 'IKissat Tampere' -> "
+        "'Ilves' engana); Kuusysi e FC Lahti antes de 1996. O código 1906 do ogol é o KooTeePee até 2008 e o KTP "
+        "desde 2015. Não caíram (D-18): OTP 1991 (fusão no FC Oulu), PK-35 1998 (virou o Jokerit), Atlantis 2001 "
+        "(virou o Allianssi), Jokerit 2003 (desistiu), Allianssi 2005 (sem licença), Tampere United 2010 "
+        "(banido) e AC Oulu 2010 (sem licença).",
     ],
     "kaz-1": [
         "Base: o ogol desde 2007 (as edições de 1992 a 2006 vêm vazias), conferido com a matriz da Wikipédia "
@@ -1305,14 +1320,16 @@ REVISAO: dict[str, list[str]] = {
         "Não caíram em campo (D-18). Por fusão ou renomeação: Vilija 1991 (fusão com o Banga), Mažeikiai 1991/92 "
         "(virou o ROMAR), Žalgiris-2 1995/96, Žalgiris-Volmeta 1996/97 e Geležinis Vilkas 1997/98. Por "
         "desistência, exclusão ou licença: ROMAR 1994/95 e 1995/96; Ranga-Politechnika 1997/98; Žalgiris-2, "
-        "Jėgeriai, Mastis, Lokomotyvas e Panerys em 1998/99; Polonija 2000; Inkaras 2002; FC Vilnius 2007; FBK "
-        "Kaunas, Atlantas e Žalgiris em 2008; Vėtra 2010; Mažeikiai, FC Klaipėda e FBK Kaunas em 2011; REO 2012; "
-        "Ekranas 2014; Kruoja e Klaipėdos Granitas em 2015; Utenis 2017; Stumbras, Atlantas e Palanga em 2019. "
-        "Antes da guerra, o Švyturys em 1938/39; em 1990, o Sirijietis. Identidade: o \"Sakalas Šiauliai\" de "
-        "antes da guerra e o de 2001 a 2003 ficam com o FK Kareda, pela nota do topo do artigo FC Šiauliai. A "
-        "RSSSF, porém, diz que o de 2001 é o Klevas renomeado. O Tauras Šiauliai fica à parte. As renomeações "
-        "que a RSSSF dá como o mesmo clube ficam separadas pela identidade 1: ROMAR, Žalgiris-Volmeta e Ardena. "
-        "O ogol usa um só código para dois clubes em 2 casos (OGOL_TEMPORADA).",
+        "Jėgeriai, Mastis, Lokomotyvas e Panerys em 1998/99; Polonija e Kareda em 2000 (times-satélite "
+        "excluídos); Inkaras 2002; FC Vilnius 2007; FBK Kaunas, Atlantas e Žalgiris em 2008; Vėtra 2010; "
+        "Mažeikiai, FC Klaipėda e FBK Kaunas em 2011; REO 2012; Ekranas 2014; Kruoja e Klaipėdos Granitas em "
+        "2015; Utenis 2017; Stumbras, Atlantas e Palanga em 2019. Antes da guerra, o Švyturys em 1938/39; em "
+        "1990, o Sirijietis. Identidade: o \"Sakalas Šiauliai\" de antes da guerra e o de 2001 a 2003 têm chave "
+        "própria (PE-29, decisão do Guilherme, 24/12/2026), porque as fontes discordam: o link vai para o FC "
+        "Šiauliai, a nota do topo desse artigo o manda para o FK Kareda e a RSSSF diz que o de 2001 é o Klevas "
+        "renomeado. O Sakalas de 1991 a 1994/95 continua no FK Kareda. O Tauras Šiauliai fica à parte. As "
+        "renomeações que a RSSSF dá como o mesmo clube ficam separadas pela identidade 1: ROMAR, "
+        "Žalgiris-Volmeta e Ardena. O ogol usa um só código para dois clubes em 2 casos (OGOL_TEMPORADA).",
     ],
     "gib-1": [
         "Base: o ogol desde 2013/14 (\"liga-gibraltina/2631\", pelo id de cada edição, porque o endereço sem o "
@@ -1488,18 +1505,20 @@ REVISAO: dict[str, list[str]] = {
         "Os W.O. da matriz da RSSSF seguem as notas dela. Os \"awd\" estão em AWD, com os gols de campo que as "
         "tabelas contam. Os \"0a3\" são forfait, com os gols do placar dado. Em 1916/17, o Fola x Jeunesse é "
         "derrota para os dois. No F91 x Käerjéng de 2010/11, fica o placar dado pela federação. Ficam fora os "
-        "resultados anulados: o Jeunesse Echternach em 1910/11, o SC Differdange em 1911/12, o Stade Dudelange e "
-        "o S.Vg. Esch em 1913/14, e os jogos do Sporting no mata-mata de 1914/15, anulados pelo protesto do US "
-        "Hollerich. Os rótulos da matriz da RSSSF foram corrigidos em 1946/47 (US Dudelange e Progrès trocados), "
-        "em 1996/97 (Aris e Avenir trocados) e na fase final de 1993/94 (rótulos deslocados).",
+        "resultados anulados: o Sporting, o Chiers e o Sparta em 1909/10 (NOMES_1910), o Jeunesse Echternach em "
+        "1910/11, o SC Differdange em 1911/12, o Stade Dudelange e o S.Vg. Esch em 1913/14, e os jogos do "
+        "Sporting no mata-mata de 1914/15, anulados pelo protesto do US Hollerich. Os rótulos da matriz da RSSSF "
+        "foram corrigidos em 1946/47 (US Dudelange e Progrès trocados), em 1996/97 (Aris e Avenir trocados) e na "
+        "fase final de 1993/94 (rótulos deslocados). Em 1909/10, o Hollerich x National é W.O. sem gols "
+        "(WO_1910).",
         "De 1987/88 a 1993/94, o grupo do título começa com a metade dos pontos da 1ª fase, sem arredondar. Os "
         "grupos de rebaixamento, com clubes da 2ª divisão, ficam fora do pacote como as barragens (decisão do "
-        "Guilherme, 24/12/2026, como o grupo misto do geo-1). A classificação traz os outros clubes da 1ª divisão "
-        "pela 1ª fase, com os números só dela. De 1999/2000 a 2005/06, os grupos "
-        "acumulam a 1ª fase, e os dois de rebaixamento são juntados pelos pontos acumulados. A 1914/15 (cinco "
-        "séries e o mata-mata do título) e a 1944/45 (Coupe de la Libération) têm a classificação do mata-mata "
-        "(D-02). São 16 desempates na fase \"Desempate\": 1910/11, 1911/12 (W.O.), 1930/31, 1931/32, 1936/37 (os "
-        "dois triangulares), 1948/49, 1952/53, 1960/61 e 1961/62. Em 1924/25, o Spora é o campeão pela federação.",
+        "Guilherme, 24/12/2026, como o grupo misto do geo-1). A classificação traz os outros clubes da 1ª "
+        "divisão pela 1ª fase, com os números só dela. De 1999/2000 a 2005/06, os grupos acumulam a 1ª fase, e "
+        "os dois de rebaixamento são juntados pelos pontos acumulados. A 1914/15 (cinco séries e o mata-mata do "
+        "título) e a 1944/45 (Coupe de la Libération) têm a classificação do mata-mata (D-02). São 16 desempates "
+        "na fase \"Desempate\": 1910/11, 1911/12 (W.O.), 1930/31, 1931/32, 1936/37 (os dois triangulares), "
+        "1948/49, 1952/53, 1960/61 e 1961/62. Em 1924/25, o Spora é o campeão pela federação.",
         "Até 1914/15, não há rebaixamento em campo: em 1910/11 o Racing saiu em protesto, depois de 1912/13 os "
         "clubes escolheram a divisão, e em 1914/15 a liga foi em séries por causa da guerra. O Alliance "
         "Dudelange de 1959/60 não caiu em campo: foi uma punição disciplinar (D-18). O Aris de 1987/88 caiu na "

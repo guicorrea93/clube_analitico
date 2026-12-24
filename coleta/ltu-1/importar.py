@@ -182,6 +182,11 @@ NAO_REBAIXADOS: dict[tuple, str] = {
                                 "remain at 1st level\"), mas foi excluído por ser time-satélite do Žalgiris (lito01.html: "
                                 "\"Kareda Kaunas and Polonija Vilnius were not anymore eligible to play as being farm clubs "
                                 "of FBK Kaunas and Zalgiris Vilnius\"); não caiu em campo (D-18)"),
+    # (PE-29, decisão do Guilherme, 24/12/2026: o "Sakalas Šiauliai" de 2001 tem chave própria, e o Kareda deixa de estar
+    # em 2001; até 23/12 ele "continuava" como o Sakalas e não precisava deste motivo)
+    ("2000", "Kareda Kaunas"): ("foi excluído por ser time-satélite do FBK Kaunas (RSSSF, lito01.html: \"Kareda Kaunas and "
+                                "Polonija Vilnius were not anymore eligible to play as being farm clubs of FBK Kaunas and "
+                                "Zalgiris Vilnius\"); a exclusão não é queda em campo (D-18)"),
 }
 REBAIXADOS_SEM_SEGUINTE: dict[str, tuple[set, str]] = {}
 # temporadas em que "rebaixado" é a marca da Wikipédia
@@ -213,9 +218,10 @@ EXPLICACOES: dict[str, list[str]] = {
                 "para o \"I Lyga Group B\" (decisão do Guilherme, 23/12/2026): os clubes do grupo de rebaixamento de 1995/96 "
                 "ficam como rebaixados (a Wikipédia só marca o Alsa e o JR Klaipėda/Sirijus, que caíram para a 3ª)"],
     "2000": ["a Wikipédia marca o Kareda e o Polonija como rebaixados: os dois foram excluídos por serem times-satélite do "
-             "FBK Kaunas e do Žalgiris (RSSSF, lito01.html); o Kareda está em 2001 porque o \"Sakalas Šiauliai\" de 2001 a "
-             "2003 tem, na Wikipédia, o artigo do FK Kareda (identidade 1), embora a RSSSF diga que é o Klevas Šiauliai "
-             "renomeado (\"Klevas (renamed Sakalas) Siauliai\")"],
+             "FBK Kaunas e do Žalgiris (RSSSF, lito01.html), o que não é queda em campo (D-18); o \"Sakalas Šiauliai\" de "
+             "2001 a 2003 fica com chave própria, separado do FK Kareda (PE-29, decisão do Guilherme, 24/12/2026): o link "
+             "redireciona para o FC Šiauliai, a nota do topo desse artigo o manda para o FK Kareda e a RSSSF diz que é o "
+             "Klevas Šiauliai renomeado (\"Klevas (renamed Sakalas) Siauliai\")"],
     "2006": ["a Wikipédia marca o Šilutė como rebaixado (perdeu a barragem com o Interas nos pênaltis), mas ele ficou na 1ª "
              "divisão porque o Alytis Alytus, que tinha subido, desistiu (RSSSF, lito06.html: \"Šilutė remained at the top "
              "level\")"],
@@ -241,9 +247,10 @@ EXCLUIDO: dict[str, tuple[str, str]] = {}
 EPOCAS: dict[str, list[tuple[str, str, str]]] = {
     "FBK Kaunas": [("Banga Kaunas", "1991", "1992/93"), ("FK Kaunas", "1993/94", "1998/99"), ("Žalgiris Kaunas", "1999", "1999")],
     "Atlantas": [("Granitas Klaipėda", "1990", "1991/92"), ("Aras Klaipėda", "1992/93", "1995/96")],
-    "Kareda Kaunas": [("Sakalas Šiauliai", "1935", "1937/38"), ("Sakalas Šiauliai", "1991", "1994/95"),
-                      ("Kareda-Sakalas Šiauliai", "1995/96", "1995/96"), ("Kareda Šiauliai", "1996/97", "1999"),
-                      ("Sakalas Šiauliai", "2001", "2003")],
+    # (o Sakalas de antes da guerra e o de 2001 a 2003 têm chave própria, "Sakalas Šiauliai": PE-29, decisão do Guilherme,
+    # 24/12/2026)
+    "Kareda Kaunas": [("Sakalas Šiauliai", "1991", "1994/95"), ("Kareda-Sakalas Šiauliai", "1995/96", "1995/96"),
+                      ("Kareda Šiauliai", "1996/97", "1999")],
     "Tauras Tauragė": [("Elektronas Tauragė", "1990", "1991/92"), ("Tauras-Karšuva Tauragė", "1992/93", "1993/94")],
     "Mažeikiai": [("Jovaras Mažeikiai", "1990", "1991/92")],
     "Dainava Alytus": [("Snaigė Alytus", "1991/92", "1992/93")],
@@ -3159,18 +3166,21 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "- Cadastro em `coleta/comum-europa/clubes_ltu.py` (identidade 1, Guilherme, 23/12/2026): um clube por artigo da "
         "Wikipédia (em inglês), seguindo os redirecionamentos de 23/12/2026 (o Žalgiris de 1947 e o refundado em 2009 num "
         "só; o Banga Kaunas, o FK Kaunas e o Žalgiris Kaunas de 1999 com o FBK Kaunas; o Granitas e o Aras com o Atlantas; "
-        "o Sakalas, o Kareda-Sakalas e o Kareda com o FK Kareda; o Elektronas e o Tauras-Karšuva com o Tauras Tauragė; o "
+        "o Sakalas de 1991 a 1994/95, o Kareda-Sakalas e o Kareda com o FK Kareda; o Elektronas e o Tauras-Karšuva com o Tauras Tauragė; o "
         "Jovaras com o FK Mažeikiai, separado do ROMAR Mažeikiai; o Snaigė com o Dainava Alytus; o Spyris com o Kauno "
-        "Žalgiris; o FK Trakai com o Riteriai; o Ardena e o Polonija com o Polonia Wilno). O link \"Sakalas Šiauliai\" vai "
-        "para o FC Šiauliai, cujo artigo é o do clube de 2004 a 2016 e manda o de 1935 a 2003 para o FK Kareda: fica com o "
-        "FK Kareda; o \"Tauras Šiauliai\" (1990 a 1991/92) fica à parte.",
+        "Žalgiris; o FK Trakai com o Riteriai; o Ardena e o Polonija com o Polonia Wilno). O \"Tauras Šiauliai\" (1990 a "
+        "1991/92) fica à parte.",
+        "- O \"Sakalas Šiauliai\" de antes da guerra (1935 e 1937/38) e o de 2001 a 2003 (o link \"Sakalas Šiauliai\") têm "
+        "chave própria (PE-29, decisão do Guilherme, 24/12/2026: separar), porque as fontes discordam: o link redireciona "
+        "para o FC Šiauliai, cujo artigo é o do clube de 2004 a 2016; a nota do topo desse artigo manda o clube de 1935 a "
+        "2003 para o FK Kareda; a RSSSF (lito01.html) diz que o de 2001 é o Klevas Šiauliai renomeado. Até 23/12/2026 ficava "
+        "com o FK Kareda. Com a troca, o Kareda não está em 2001: a exclusão de 2000 (time-satélite) não é queda (D-18).",
         "- Times B e satélites que jogaram a mesma liga que o principal ficam à parte (LFLS Kaunas II, Spielvereinigung "
         "Klaipėda II, Žalgiris-2, Žalgiris-Volmeta).",
         "- Renomeações que a RSSSF dá como o mesmo clube e a Wikipédia separa (identidade 1; os clubes não caem na troca): "
         "o FK Mažeikiai (Jovaras) e o ROMAR Mažeikiai (1992/93); o Žalgiris-2, o Žalgiris-Volmeta (1996/97) e o Geležinis "
         "Vilkas (1997/98), que voltou a ser Žalgiris-2 em 1998/99; o Lokomotyvas Vilnius e o Ardena (Polonia Wilno, desde "
-        "a 4ª rodada de 1999). O \"Sakalas Šiauliai\" de 2001 a 2003 fica com o FK Kareda (Wikipédia), mas a RSSSF diz que "
-        "é o Klevas Šiauliai renomeado.",
+        "a 4ª rodada de 1999).",
         "- Nas fontes sem link (ogol, RSSSF), o código do ogol e os padrões do cadastro; os nomes curtos da RSSSF entre os "
         "clubes da temporada (`nome_rs_curto`, RSSSF_NOMES por temporada).",
         "- Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.", "",

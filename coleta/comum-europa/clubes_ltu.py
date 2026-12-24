@@ -15,11 +15,15 @@ redirecionamentos (consulta de 23/12/2026):
   FBK renomeado no meio da temporada, pela RSSSF) e o FBK Kaunas (até 2011);
 - FK Atlantas: o Granitas Klaipėda (1990 a 1991/92) e o Aras (1992/93 a 1995/96); o FK Klaipėdos Granitas (2014 e 2015)
   é outro artigo;
-- FK Kareda Kaunas: o Sakalas Šiauliai (1991 a 1994/95), o Kareda-Sakalas e o Kareda (Šiauliai até 1999, Kaunas em 2000).
-  O link "Sakalas Šiauliai" (o Sakalas de antes da guerra e o de 2001 a 2003) redireciona para o FC Šiauliai, mas o artigo
-  dele é o do clube de 2004 a 2016 e manda o clube "active 1935–2003" para o FK Kareda (nota do topo do artigo): fica
-  com o FK Kareda. O "Tauras Šiauliai" (1990 a 1991/92) também redireciona para o FC Šiauliai,
-  que só começa em 1994 (KFK Šiauliai) e não o cita: fica à parte, pelo nome;
+- FK Kareda Kaunas: o Sakalas Šiauliai de 1991 a 1994/95 (a Wikipédia liga esse ao artigo FK Kareda Kaunas), o
+  Kareda-Sakalas e o Kareda (Šiauliai até 1999, Kaunas em 2000). O "Tauras Šiauliai" (1990 a 1991/92) redireciona para o
+  FC Šiauliai, que só começa em 1994 (KFK Šiauliai) e não o cita: fica à parte, pelo nome;
+- "Sakalas Šiauliai" (chave própria; PE-29, decisão do Guilherme, 24/12/2026: separar): o Sakalas de antes da guerra
+  (1935 e 1937/38) e o de 2001 a 2003, os do link "Sakalas Šiauliai". As fontes discordam sobre de quem ele é: o link
+  redireciona para o FC Šiauliai (o artigo do clube de 2004 a 2016); a nota do topo desse artigo manda o clube "active
+  1935–2003" para o FK Kareda; a RSSSF (lito01.html) diz que o de 2001 é o Klevas Šiauliai renomeado ("Klevas (renamed
+  Sakalas) Siauliai"). Juntar sem fonte é pior que separar. (Até 23/12/2026 ficava com o FK Kareda, pela nota do topo.)
+  Nas fontes sem link, o "Sakalas" de 1990 a 2000 continua o FK Kareda (por_temporada);
 - FK Tauras Tauragė: o Elektronas (1990 a 1991/92), o Tauras-Karšuva e o Tauras; FK Mažeikiai: o Jovaras (1990 a 1991/92)
   e o FK Mažeikiai; o ROMAR Mažeikiai (1992/93 a 1994/95) tem artigo próprio e fica separado, embora a RSSSF diga que é o
   mesmo clube; FK Dainava Alytus: o Snaigė (1991/92 e 1992/93) e o Dainava (até 2014); FK Neris Vilnius: o Lietuvos Makabi
@@ -84,6 +88,7 @@ CLUBES: dict[str, list] = {
     "FK Ukmergė": ["Ukmergė", "LTU"], "Geležinis Vilkas": ["Vilnius", "LTU"], "Hegelmann": ["Kaunas", "LTU"],
     "Inkaras Kaunas": ["Kaunas", "LTU"], "Interas Visaginas": ["Visaginas", "LTU"], "Jonava": ["Jonava", "LTU"],
     "Kareda Kaunas": ["Kaunas", "LTU"], "Kauno Jėgeriai": ["Kaunas", "LTU"], "Kauno Žalgiris": ["Kaunas", "LTU"],
+    "Sakalas Šiauliai": ["Šiauliai", "LTU"],
     "Klaipėdos Granitas": ["Klaipėda", "LTU"], "Kruoja Pakruojis": ["Pakruojis", "LTU"],
     "Lokomotyvas Vilnius": ["Vilnius", "LTU"], "Mastis Telšiai": ["Telšiai", "LTU"], "Mažeikiai": ["Mažeikiai", "LTU"],
     "Minija Kretinga": ["Kretinga", "LTU"], "Neris Vilnius": ["Vilnius", "LTU"], "Nevėžis": ["Kėdainiai", "LTU"],
@@ -106,7 +111,7 @@ LINKS = {
     "KSS Klaipėda": "KSS Klaipėda", "LGSF Kaunas": "LGSF Kaunas", "Sparta Kaunas": "Sparta Kowno",
     "Sparta Kowno": "Sparta Kowno", "Džiugas Telšiai": "Džiugas Telšiai", "FC Džiugas Telšiai": "Džiugas Telšiai",
     "Sveikata Kybartai": "Sveikata Kybartai", "FK Sveikata Kybartai": "Sveikata Kybartai",
-    "Sakalas Šiauliai": "Kareda Kaunas", "Tauras Šiauliai": "Tauras Šiauliai", "FK Šiauliai": "FC Šiauliai",
+    "Sakalas Šiauliai": "Sakalas Šiauliai", "Tauras Šiauliai": "Tauras Šiauliai", "FK Šiauliai": "FC Šiauliai",
     "KFK Šiauliai": "FC Šiauliai", "FC Šiauliai": "FC Šiauliai", "FA Šiauliai": "FA Šiauliai",
     "FK Žalgiris": "Žalgiris", "FC Žalgiris": "Žalgiris", "Žalgiris Vilnius": "Žalgiris", "VMFD Žalgiris": "Žalgiris",
     "FBK Kaunas": "FBK Kaunas", "Banga Kaunas": "FBK Kaunas", "FK Atlantas": "Atlantas", "Granitas Klaipėda": "Atlantas",
@@ -215,7 +220,8 @@ PADROES: list[tuple[str, str]] = [
     (r"^zalgiris[- ]?2( vilnius)?$", "Žalgiris-2 Vilnius"), (r"^zalgiris volmeta( vilnius)?$", "Žalgiris-Volmeta Vilnius"),
     (r"^banga kaunas$|^(fbk |fk )?kaunas$|^fbk$", "FBK Kaunas"), (r"^banga( gargzdai)?$", "Banga Gargždai"),
     (r"^(granitas|(psk )?aras|atlantas)( klaipeda)?$", "Atlantas"), (r"^klaipedos granitas$", "Klaipėdos Granitas"),
-    (r"^(sakalas|kareda( sakalas)?)( siauliai| kaunas)?$", "Kareda Kaunas"),
+    (r"^sakalas( siauliai)?$", "Sakalas Šiauliai"),   # de 1990 a 2000, o FK Kareda (por_temporada)
+    (r"^kareda( sakalas)?( siauliai| kaunas)?$|^sakalas kaunas$", "Kareda Kaunas"),
     (r"^(elektronas|tauras karsuva|tauras( erra)?)( taurage)?$", "Tauras Tauragė"), (r"^tauras siauliai$", "Tauras Šiauliai"),
     (r"^(jovaras|yovaras|fk mazeikiai|mazeikiai)( mazeikiai)?$", "Mažeikiai"),
     (r"^romar( mazeikiai| mazekiai)?$", "ROMAR Mažeikiai"),
@@ -253,9 +259,12 @@ FAMILIAS: list[list[str]] = []
 
 
 def por_temporada(c: str | None, t: str | None) -> str | None:
-    """Nomes que mudam de clube com a época (só nas fontes sem link)."""
+    """Nomes que mudam de clube com a época (só nas fontes sem link): o "Sakalas" de 1990 a 2000 é o FK Kareda (o de antes
+    da guerra e o de 2001 a 2003 têm chave própria, PE-29)."""
     if not c or not t:
         return c
+    if c == "Sakalas Šiauliai" and 1990 <= int(t[:4]) <= 2000:
+        return "Kareda Kaunas"
     return c
 
 

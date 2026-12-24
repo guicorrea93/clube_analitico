@@ -6,10 +6,11 @@ ocupação, também), 2019/20 (abandonada pela covid, sem campeão, como no gib-
 1959/60 e as recentes) e 2026/27. Cada edição com todas as fases: os 5 grupos e os jogos do título de 1914/15; a fase
 final e a do rebaixamento de 1987/88 a 1993/94 e de 1999/00 a 2005/06; os desempates do título (1910/11, 1911/12 por
 W.O., 1931/32, os triangulares de 1936/37 e 1960/61) e os de rebaixamento entre clubes da 1ª divisão (1930/31, 1931/32,
-1948/49, 1952/53, 1961/62) como "Desempate". 1909/10 só com a tabela e o jogo final (Racing 3-2 Hollerich); 1944/45 com
-os 11 jogos da Coupe de la Libération e da qualificação regional. Base: a matriz da RSSSF (luxhist.html) de 1910/11 a
-1998/99, conferida com a da Wikipédia desde 1915/16; a matriz da Wikipédia de 1999/00 a 2005/06, com as rodadas
-datadas da RSSSF; o ogol desde 2006/07, conferido com a Wikipédia e a RSSSF.
+1948/49, 1952/53, 1961/62) como "Desempate". 1909/10 com a tabela e os jogos conhecidos das rodadas da RSSSF
+(lux1910.html, decisão do Guilherme, 24/12/2026; antes só o jogo final, Racing 3-2 Hollerich); 1944/45 com os 11 jogos
+da Coupe de la Libération e da qualificação regional. Base: a matriz da RSSSF (luxhist.html) de 1910/11 a 1998/99,
+conferida com a da Wikipédia desde 1915/16; a matriz da Wikipédia de 1999/00 a 2005/06, com as rodadas datadas da
+RSSSF; o ogol desde 2006/07, conferido com a Wikipédia e a RSSSF.
 
 A chave de cada temporada: "1909/10" (outono-primavera, em todas).
 """
@@ -30,7 +31,7 @@ def _t(a: int) -> str:
 NAO_DISPUTADAS = {1912, 1940, 1941, 1942, 1943}
 FORA = {2019}
 TEMPORADAS = [_t(a) for a in range(1909, 2026) if a not in NAO_DISPUTADAS | FORA]
-SO_TABELA = {"1909/10"}   # só a tabela e o jogo final (como no gib-1)
+SO_TABELA = {"1909/10"}   # a classificação pela tabela publicada; os jogos conhecidos não são todos (como no gib-1)
 MATA_MATA = {"1944/45"}   # a Coupe de la Libération e a qualificação regional (sem liga)
 RSSSF_ATE = "1998/99"     # a matriz da RSSSF (luxhist.html) é a base até aqui
 OGOL_COMPETICAO = "liga-luxemburguesa"

@@ -1,6 +1,6 @@
 clube,regiao,cidade,pais,nomes_fonte
 AC Oulu,,Oulu,FIN,football-data:AC Oulu:2021-2026|ogol:AC Oulu:2007-2026|rsssf:AC Oulu:2007-2010|rsssf:AC Oulu (Oulu):2021-2025|wikipedia:AC Oulu:2007-2026|wikipedia:Oulu:2021-2024
-Aalto University Sports Club,,Helsinki,FIN,wikipedia-fi:PUS:1908|wikipedia-fi:Polyteknikkojen Urheiluseura:1908-1909
+PUS,,Helsinki,FIN,wikipedia-fi:PUS:1908|wikipedia-fi:Polyteknikkojen Urheiluseura:1908-1909
 Allianssi,,Vantaa,FIN,ogol:Allianssi:2003-2005|rsssf:Allianssi Vantaa:2002-2005|wikipedia:AC Allianssi:2002-2005|wikipedia:Allianssi Vantaa:2002-2003
 Arsenal (Helsinki),,Helsinki,FIN,wikipedia-fi:Arsenal:1940-1945
 Atlantis,,Helsinki,FIN,ogol:Atlantis:2001|rsssf:Atlantis Helsinki:2001|wikipedia:Atlantis FC:2001
@@ -20,12 +20,12 @@ Haka,,Valkeakoski,FIN,football-data:Haka:2012-2025|ogol:FC Haka:1991-2025|rsssf:
 Hakaniemen Palloilijat,,Helsinki,FIN,wikipedia-fi:Hakaniemen Palloilijat:1945
 Hangon Toverit,,Hanko,FIN,wikipedia-fi:Hangon Toverit:1945
 Hangö IK,,Hanko,FIN,rsssf:HIK Hanko:1962|wikipedia-fi:Hangö IK:1928-1945|wikipedia:HIK:1962|wikipedia:HIK Hanko:1962
-Helsingin Jalkapalloklubi,,Helsinki,FIN,football-data:HJK:2012-2026|ogol:HJK:1991-2026|rsssf:HJK (Helsinki):2020-2025|rsssf:HJK Helsinki:1931-2019|wikipedia-fi:HJK:1910-1947|wikipedia-fi:Helsingin Jalkapalloklubi:1908-1945|wikipedia:HJK:1931-2026|wikipedia:HJK Helsinki:1931-2019|wikipedia:Helsingin Jalkapalloklubi:1955-1990
+HJK,,Helsinki,FIN,football-data:HJK:2012-2026|ogol:HJK:1991-2026|rsssf:HJK (Helsinki):2020-2025|rsssf:HJK Helsinki:1931-2019|wikipedia-fi:HJK:1910-1947|wikipedia-fi:Helsingin Jalkapalloklubi:1908-1945|wikipedia:HJK:1931-2026|wikipedia:HJK Helsinki:1931-2019|wikipedia:Helsingin Jalkapalloklubi:1955-1990
 Helsingin Kaleva,,Helsinki,FIN,wikipedia-fi:Helsingin Kaleva:1915-1916|wikipedia-fi:Kaleva:1916
 Helsingin Kisa,,Helsinki,FIN,wikipedia-fi:Helsingin Kisa:1917|wikipedia-fi:Kisa:1917
 Helsingin Kisa-Veikot,,Helsinki,FIN,wikipedia-fi:Helsingin Kisa-Veikot:1913-1915
 Helsingin Pallo-Veikot,,Helsinki,FIN,wikipedia-fi:Helsingin Pallo-Veikot:1917|wikipedia-fi:Pallo-Veikot:1917
-Helsingin Palloseura,,Helsinki,FIN,rsssf:HPS Helsinki:1930-1964|wikipedia-fi:HPS:1940-1947|wikipedia-fi:Helsingin Palloseura:1918-1945|wikipedia:HPS:1930-1964|wikipedia:HPS Helsinki:1930-1964|wikipedia:Helsingin Palloseura:1958
+HPS,,Helsinki,FIN,rsssf:HPS Helsinki:1930-1964|wikipedia-fi:HPS:1940-1947|wikipedia-fi:Helsingin Palloseura:1918-1945|wikipedia:HPS:1930-1964|wikipedia:HPS Helsinki:1930-1964|wikipedia:Helsingin Palloseura:1958
 Helsingin Ponnistus,,Helsinki,FIN,rsssf:Ponnistus Helsinki:1948-1995|wikipedia-fi:Helsingin Ponnistus:1945|wikipedia:Ponnistus:1948-1995|wikipedia:Ponnistus Helsinki:1948-1995
 Helsingin Veikot,,Helsinki,FIN,wikipedia-fi:Helsingin Veikot:1915-1916|wikipedia-fi:Veikot:1916
 Honka,,Espoo,FIN,football-data:Honka:2012-2023|ogol:FC Honka:2006-2023|rsssf:FC Honka (Espoo):2020-2023|rsssf:Honka Espoo:2006-2019|wikipedia:FC Honka:2006-2020|wikipedia:Honka:2018-2023|wikipedia:Honka Espoo:2019
@@ -52,24 +52,24 @@ Jyväskylän Ahmat,,Jyväskylä,FIN,wikipedia-fi:Jyväskylän Ahmat:1945
 Jyväskylän Palloilijat,,Jyväskylä,FIN,wikipedia-fi:Jyväskylän Palloilijat:1945
 Jäntevä Kotka,,Kotka,FIN,rsssf:Jäntevä Kotka:1952-1954|wikipedia-fi:Kotkan Jäntevä:1945|wikipedia:Jäntevä:1952-1954|wikipedia:Jäntevä Kotka:1952-1954
 Kaipiaisten Kajastus,,Kaipiainen,FIN,wikipedia-fi:Kaipiaisten Kajastus:1945
-Kajaanin Palloilijat,,Kajaani,FIN,rsssf:KaPa Kajaani:1953|wikipedia:KaPa:1953|wikipedia:KaPa Kajaani:1953
+KaPa,,Kajaani,FIN,rsssf:KaPa Kajaani:1953|wikipedia:KaPa:1953|wikipedia:KaPa Kajaani:1953
 Kallion Palloseura,,Helsinki,FIN,wikipedia-fi:Kallion Palloseura:1945
-Kemin Palloseura,,Kemi,FIN,football-data:PS Kemi:2016-2018|ogol:PS Kemi:2016-2018|rsssf:KePS Kemi:1984-1989|rsssf:PS Kemi:2016-2018|wikipedia:KePS:1984-1989|wikipedia:KePS Kemi:1984-1989|wikipedia:Kemin Palloseura:1985|wikipedia:PS Kemi Kings:2016-2018
+KePS,,Kemi,FIN,football-data:PS Kemi:2016-2018|ogol:PS Kemi:2016-2018|rsssf:KePS Kemi:1984-1989|rsssf:PS Kemi:2016-2018|wikipedia:KePS:1984-1989|wikipedia:KePS Kemi:1984-1989|wikipedia:Kemin Palloseura:1985|wikipedia:PS Kemi Kings:2016-2018
 Kiffen,,Helsinki,FIN,rsssf:KIF Helsinki:1930-1964|rsssf:Kiffen Helsinki:1977-1978|wikipedia-fi:KIF:1911-1947|wikipedia-fi:Kiffen:1926|wikipedia-fi:Kronohagens IF:1910-1945|wikipedia:KIF:1930-1964|wikipedia:KIF Helsinki:1930-1964|wikipedia:Kiffen:1977-1978|wikipedia:Kiffen Helsinki:1977-1978
 Kiri Kotka,,Kotka,FIN,rsssf:Kiri Kotka:1948|wikipedia-fi:Metsolan Kiri:1945|wikipedia:Kiri:1948|wikipedia:Kiri Kotka:1948
 Kokkolan Palloseura,,Kokkola,FIN,wikipedia-fi:Kokkolan Palloseura:1926
-Kokkolan Palloveikot,,Kokkola,FIN,football-data:KPV Kokkola:2019|ogol:KPV:2019|rsssf:KPV Kokkola:1967-2019|wikipedia-fi:KPV:1940-1942|wikipedia-fi:Kokkolan Pallo-Veikot:1945|wikipedia:KPV:1967-1990|wikipedia:KPV Kokkola:1967-2019|wikipedia:Kokkolan Palloveikot:1984-1990
+KPV,,Kokkola,FIN,football-data:KPV Kokkola:2019|ogol:KPV:2019|rsssf:KPV Kokkola:1967-2019|wikipedia-fi:KPV:1940-1942|wikipedia-fi:Kokkolan Pallo-Veikot:1945|wikipedia:KPV:1967-1990|wikipedia:KPV Kokkola:1967-2019|wikipedia:Kokkolan Palloveikot:1984-1990
 KooTeePee,,Kotka,FIN,ogol:FC KooTeePee:2003-2008|rsssf:KooTeePee Kotka:2003-2008|wikipedia:FC KooTeePee:2003-2008
 Koparit,,Kuopio,FIN,rsssf:KPT Kuopio:1938-1981|rsssf:Koparit Kuopio:1982-1987|wikipedia-fi:KPT:1940-1946|wikipedia-fi:Kuopion Pallo-Toverit:1945|wikipedia:KPT:1938-1987|wikipedia:KPT Kuopio:1938-1981|wikipedia:Koparit:1938-1986|wikipedia:Koparit Kuopio:1982-1987
 Kotkan Into,,Kotka,FIN,wikipedia-fi:Kotkan Into:1922
 Kotkan Palloseura,,Kotka,FIN,wikipedia-fi:Kotkan Palloseura:1923-1945
-Kotkan Reipas,,Kotka,FIN,rsssf:KoRe Kotka:1955-1957|wikipedia-fi:Puistolan Reipas:1945|wikipedia:KoRe:1955-1957|wikipedia:KoRe Kotka:1955-1957
-Kotkan Työväen Palloilijat,,Kotka,FIN,football-data:KTP:2015-2025|ogol:FC KTP:2015-2025|ogol:KTP Kotka:2000|rsssf:FC KTP (Kotka):2021-2025|rsssf:KTP Kotka:1948-2015|wikipedia-fi:KTP:1945-1947|wikipedia-fi:Kotkan Työväen Palloilijat:1945|wikipedia:KTP:1948-2025|wikipedia:KTP Kotka:1948-2000
+KoRe,,Kotka,FIN,rsssf:KoRe Kotka:1955-1957|wikipedia-fi:Puistolan Reipas:1945|wikipedia:KoRe:1955-1957|wikipedia:KoRe Kotka:1955-1957
+KTP,,Kotka,FIN,football-data:KTP:2015-2025|ogol:FC KTP:2015-2025|ogol:KTP Kotka:2000|rsssf:FC KTP (Kotka):2021-2025|rsssf:KTP Kotka:1948-2015|wikipedia-fi:KTP:1945-1947|wikipedia-fi:Kotkan Työväen Palloilijat:1945|wikipedia:KTP:1948-2025|wikipedia:KTP Kotka:1948-2000
 Kouvolan Urheilijat,,Kouvola,FIN,wikipedia-fi:Kouvolan Urheilijain Palloilijat:1923-1945|wikipedia-fi:Kouvolan Urheilijat:1921
 Kullervo Helsinki,,Helsinki,FIN,rsssf:Kullervo Helsinki:1948-1950|wikipedia-fi:Helsingin Kullervo:1945|wikipedia-fi:Kullervo:1942|wikipedia:Kullervo:1948-1950|wikipedia:Kullervo Helsinki:1948-1950
 Kuopion Kisa-Veikot,,Kuopio,FIN,wikipedia-fi:Kuopion Kisa-Veikot:1945
 Kuopion Osmo,,Kuopio,FIN,wikipedia-fi:Kuopion Osmo:1926
-Kuopion Palloseura,,Kuopio,FIN,football-data:KuPS:2012-2026|ogol:KuPS:1991-2026|rsssf:KuPS (Kuopio):2020-2025|rsssf:KuPS Kuopio:1949-2019|wikipedia-fi:KuPS:1940-1942|wikipedia-fi:Kuopion Palloseura:1923-1945|wikipedia:KuPS:1949-2026|wikipedia:KuPS Kuopio:1949-2019|wikipedia:Kuopion Palloseura:1958-1990
+KuPS,,Kuopio,FIN,football-data:KuPS:2012-2026|ogol:KuPS:1991-2026|rsssf:KuPS (Kuopio):2020-2025|rsssf:KuPS Kuopio:1949-2019|wikipedia-fi:KuPS:1940-1942|wikipedia-fi:Kuopion Palloseura:1923-1945|wikipedia:KuPS:1949-2026|wikipedia:KuPS Kuopio:1949-2019|wikipedia:Kuopion Palloseura:1958-1990
 Kuopion Riento,,Kuopio,FIN,wikipedia-fi:Kuopion Työväen Urheilijat:1945
 Kuusankosken Kumu,,Kuusankoski,FIN,rsssf:Kumu Kuusankoski:1990|wikipedia:Kumu:1990|wikipedia:Kumu Kuusankoski:1990
 Kuusysi,,Lahti,FIN,ogol:FC Kuusysi:1991-1992|rsssf:Kuusysi Lahti:1974-1995|rsssf:L-69 Lahti:1969-1973|rsssf:UponP Lahti:1965-1968|wikipedia-fi:Lahden Pallo-Miehet:1945|wikipedia:Kuusysi:1974-1995|wikipedia:Kuusysi Lahti:1969-1995|wikipedia:Lahti-69:1969-1973|wikipedia:UPallo:1965-1968|wikipedia:Upon Pallo Lahti:1965-1968
@@ -81,19 +81,19 @@ Loviisan Riento,,Loviisa,FIN,wikipedia-fi:Loviisan Riento:1945
 Loviisan Tor,,Loviisa,FIN,wikipedia-fi:Loviisan Tor:1915
 Makkabi Helsinki,,Helsinki,FIN,rsssf:Stjärnan Helsinki:1930|wikipedia-fi:Stjärnan:1929|wikipedia:Stjärnan:1930|wikipedia:Stjärnan Helsinki:1930
 Mikkelin Kilpa-Veikot,,Mikkeli,FIN,wikipedia-fi:Mikkelin Kilpa-Veikot:1927-1928
-Mikkelin Pallo-Kissat,,Mikkeli,FIN,rsssf:MiPK Mikkeli:1962-1981|wikipedia:MiPK:1962-1981|wikipedia:MiPK Mikkeli:1963-1981|wikipedia:Mikkelin Pallo-Kissat:1962
-Mikkelin Palloilijat,,Mikkeli,FIN,ogol:MP Mikkelin:1991-1992|rsssf:MP Mikkeli:1966-1996|wikipedia:MP:1966-1996|wikipedia:MP Mikkeli:1966-1995|wikipedia:MPS:1995|wikipedia:Mikkelin Palloilijat:1990
+MiPK,,Mikkeli,FIN,rsssf:MiPK Mikkeli:1962-1981|wikipedia:MiPK:1962-1981|wikipedia:MiPK Mikkeli:1963-1981|wikipedia:Mikkelin Pallo-Kissat:1962
+MP,,Mikkeli,FIN,ogol:MP Mikkelin:1991-1992|rsssf:MP Mikkeli:1966-1996|wikipedia:MP:1966-1996|wikipedia:MP Mikkeli:1966-1995|wikipedia:MPS:1995|wikipedia:Mikkelin Palloilijat:1990
 Myllykosken Kilpa-Veikot,,Myllykoski,FIN,wikipedia-fi:Myllykosken Kilpa-Veikot:1945
-Myllykosken Pallo −47,,Anjalankoski,FIN,football-data:MyPa:2012-2014|ogol:MyPa:1992-2014|rsssf:MyPa Myllykoski:1975-2014|wikipedia:MYPA:2004-2014|wikipedia:MyPa:1975-2007|wikipedia:MyPa Anjalankoski:1975-2003
+MyPa,,Anjalankoski,FIN,football-data:MyPa:2012-2014|ogol:MyPa:1992-2014|rsssf:MyPa Myllykoski:1975-2014|wikipedia:MYPA:2004-2014|wikipedia:MyPa:1975-2007|wikipedia:MyPa Anjalankoski:1975-2003
 Nykarleby IK,,Uusikaarlepyy,FIN,wikipedia-fi:Nykarleby IK:1945
-Oulun Palloseura,,Oulu,FIN,rsssf:OPS Oulu:1976-1983|wikipedia-fi:Oulun Palloseura:1926-1945|wikipedia:OPS:1976-1983|wikipedia:OPS Oulu:1976-1983
+OPS,,Oulu,FIN,rsssf:OPS Oulu:1976-1983|wikipedia-fi:Oulun Palloseura:1926-1945|wikipedia:OPS:1976-1983|wikipedia:OPS Oulu:1976-1983
 Oulun Partiolais-Palloilijat,,Oulu,FIN,wikipedia-fi:Oulun Partiolais-Palloilijat:1922
 Oulun Pyrintö,,Oulu,FIN,wikipedia-fi:Oulun Pyrintö:1923-1925
-Oulun Työväen Palloilijat,,Oulu,FIN,ogol:OTP:1991|rsssf:OTP Oulu:1966-1991|wikipedia:OTP:1966-1990|wikipedia:OTP Oulu:1966-1991|wikipedia:Oulun Työväen Palloilijat:1975-1990
+OTP,,Oulu,FIN,ogol:OTP:1991|rsssf:OTP Oulu:1966-1991|wikipedia:OTP:1966-1990|wikipedia:OTP Oulu:1966-1991|wikipedia:Oulun Työväen Palloilijat:1975-1990
 PK-35,,Helsinki,FIN,rsssf:PK-35 Helsinki:1998|wikipedia:PK-35:1998
 PK-35 Vantaa,,Vantaa,FIN,football-data:PK-35 Vantaa:2016|ogol:PK-35 Vantaa:2016|rsssf:PK-35 Vantaa:2016|wikipedia:PK-35 Vantaa:2016
 Pallo-Iirot,,Rauma,FIN,wikipedia-fi:Rauman Iirot:1945
-Pallo-Pojat Juniorit,,Helsinki,FIN,rsssf:PPojat Helsinki:1959-1961|wikipedia-fi:PP:1940-1942|wikipedia-fi:Pallo-Pojat:1945|wikipedia:PPojat:1959-1961|wikipedia:PPojat Helsinki:1959-1961
+PPJ,,Helsinki,FIN,rsssf:PPojat Helsinki:1959-1961|wikipedia-fi:PP:1940-1942|wikipedia-fi:Pallo-Pojat:1945|wikipedia:PPojat:1959-1961|wikipedia:PPojat Helsinki:1959-1961
 Pallo-Sepot 44,,Helsinki,FIN,wikipedia-fi:Pallo-Sepot 44:1945
 Pargas Idrottsförening,,Parainen,FIN,wikipedia-fi:Pargas IF:1945
 Porin Kärpät,,Pori,FIN,wikipedia-fi:Porin Kärpät:1945
@@ -103,11 +103,11 @@ Porvoon Weikot,,Porvoo,FIN,wikipedia-fi:Porvoon Veikot:1945
 Pyrkivä Turku,,Turku,FIN,rsssf:Pyrkivä Turku:1952-1979|wikipedia-fi:Turun Pyrkivä:1945|wikipedia:Pyrkivä:1952-1979|wikipedia:Pyrkivä Turku:1952-1979
 RTU Rauma,,Rauma,FIN,rsssf:RTU Rauma:1948|wikipedia-fi:Rauman Työväen Urheilijat:1945|wikipedia:RTU:1948|wikipedia:RTU Rauma:1948
 Reipas Lahti,,Lahti,FIN,ogol:Reipas Lahti:1991|rsssf:Reipas Lahti:1961-1991|wikipedia:Reipas:1961-1990|wikipedia:Reipas Lahti:1961-1991
-Rosenlewin Urheilijat-38,,Pori,FIN,rsssf:RU-38 Pori:1959-1960|wikipedia-fi:Rosenlewin Urheilijat -38:1945|wikipedia:RU-38:1959-1960|wikipedia:RU-38 Pori:1959-1960
-Rovaniemen Palloseura,,Rovaniemi,FIN,football-data:Rovaniemi:2013-2020|ogol:RoPS:1991-2020|rsssf:RoPS (Rovaniemi):2020|rsssf:RoPS Rovaniemi:1981-2019|wikipedia:RoPS:1981-2020|wikipedia:RoPS Rovaniemi:1981-2019|wikipedia:Rovaniemen Palloseura:1990
+RU-38,,Pori,FIN,rsssf:RU-38 Pori:1959-1960|wikipedia-fi:Rosenlewin Urheilijat -38:1945|wikipedia:RU-38:1959-1960|wikipedia:RU-38 Pori:1959-1960
+RoPS,,Rovaniemi,FIN,football-data:Rovaniemi:2013-2020|ogol:RoPS:1991-2020|rsssf:RoPS (Rovaniemi):2020|rsssf:RoPS Rovaniemi:1981-2019|wikipedia:RoPS:1981-2020|wikipedia:RoPS Rovaniemi:1981-2019|wikipedia:Rovaniemen Palloseura:1990
 SLU Turku,,Turku,FIN,wikipedia-fi:SLU Turku:1920
 Salon Vilpas,,Salo,FIN,wikipedia-fi:Salon Vilpas:1945
-Seinäjoen Jalkapallokerho,,Seinäjoki,FIN,football-data:SJK:2014-2026|ogol:SJK:2014-2026|rsssf:SJK (Seinäjoki):2020-2025|rsssf:SJK Seinäjoki:2014-2019|wikipedia:SJK:2014-2026|wikipedia:SJK Seinäjoki:2019
+SJK,,Seinäjoki,FIN,football-data:SJK:2014-2026|ogol:SJK:2014-2026|rsssf:SJK (Seinäjoki):2020-2025|rsssf:SJK Seinäjoki:2014-2019|wikipedia:SJK:2014-2026|wikipedia:SJK Seinäjoki:2019
 Sepsi-78,,Seinäjoki,FIN,rsssf:Sepsi-78 Seinäjoki:1980-1982|wikipedia-fi:Seinäjoen Palloseura:1945|wikipedia:Sepsi-78:1980-1982
 Sortavalan Palloseura,,Sortavala,FIN,wikipedia-fi:Sortavalan Palloseura:1945
 Sortavalan Viritys,,Sortavala,FIN,wikipedia-fi:Sortavalan Viritys:1923-1929
@@ -117,12 +117,12 @@ TP-47,,Tornio,FIN,ogol:TP-47:2004-2005|rsssf:TP-47 Tornio:2004-2005|wikipedia:TP
 TP-Seinäjoki,,Seinäjoki,FIN,rsssf:TP Seinäjoki:1997|wikipedia:TP-Seinäjoki:1997
 Talikkalan Toverit,,Viipuri,FIN,wikipedia-fi:Viipurin Toverit:1945
 Tampere United,,Tampere,FIN,ogol:Tampere United:2000-2010|rsssf:TamU Tampere:2000-2010|wikipedia:Tampere United:2000-2010
-Tampereen Kisatoverit,,Tampere,FIN,rsssf:TKT Tampere:1960|wikipedia-fi:Tampereen Kisatoverit:1945|wikipedia:TKT:1960|wikipedia:TKT Tampere:1960
-Tampereen Pallo-Veikot,,Tampere,FIN,rsssf:TPV Tampere:1971-1999|wikipedia-fi:TPV:1946|wikipedia-fi:Tampereen Palloveikot:1945|wikipedia:TPV:1971-1999|wikipedia:TPV Tampere:1971-1999
-Tampereen Palloilijat,,Tampere,FIN,rsssf:TaPa Tampere:1961-1973|wikipedia-fi:TaPa:1940|wikipedia-fi:Tampereen Palloilijat:1921-1945|wikipedia:TaPa:1961-1973|wikipedia:TaPa Tampere:1961-1972
+TKT,,Tampere,FIN,rsssf:TKT Tampere:1960|wikipedia-fi:Tampereen Kisatoverit:1945|wikipedia:TKT:1960|wikipedia:TKT Tampere:1960
+TPV,,Tampere,FIN,rsssf:TPV Tampere:1971-1999|wikipedia-fi:TPV:1946|wikipedia-fi:Tampereen Palloveikot:1945|wikipedia:TPV:1971-1999|wikipedia:TPV Tampere:1971-1999
+TaPa,,Tampere,FIN,rsssf:TaPa Tampere:1961-1973|wikipedia-fi:TaPa:1940|wikipedia-fi:Tampereen Palloilijat:1921-1945|wikipedia:TaPa:1961-1973|wikipedia:TaPa Tampere:1961-1972
 Tampereen Pyrintö,,Tampere,FIN,wikipedia-fi:Tampereen Pyrintö:1919-1945
 Tampereen Yritys,,Tampere,FIN,wikipedia-fi:T. Yritys:1945
-Tampereen-Viipurin Ilves-Kissat,,Tampere,FIN,rsssf:IKissat Tampere:1949-1974|wikipedia-fi:Ilves:1942|wikipedia-fi:Ilves-Kissat:1945|wikipedia:I-Kissat:1964-1971|wikipedia:IKissat:1949-1974|wikipedia:IKissat Tampere:1949-1974|wikipedia:Ilves-Kissat Tampere:1966-1971|wikipedia:Tampereen-Viipurin Ilves-Kissat:1958
+Ilves-Kissat,,Tampere,FIN,rsssf:IKissat Tampere:1949-1974|wikipedia-fi:Ilves:1942|wikipedia-fi:Ilves-Kissat:1945|wikipedia:I-Kissat:1964-1971|wikipedia:IKissat:1949-1974|wikipedia:IKissat Tampere:1949-1974|wikipedia:Ilves-Kissat Tampere:1966-1971|wikipedia:Tampereen-Viipurin Ilves-Kissat:1958
 Tornion Palloilijat,,Tornio,FIN,wikipedia-fi:Tornion Palloilijat:1922
 Toukolan Teräs,,Helsinki,FIN,wikipedia-fi:Toukolan Teräs:1945
 Toverit Helsinki,,Helsinki,FIN,rsssf:HT Helsinki:1932-1941|wikipedia-fi:Helsingin Toverit:1923-1945|wikipedia-fi:Toverit:1940-1942|wikipedia:HT:1932-1941|wikipedia:HT Helsinki:1934-1941|wikipedia:Toverit Helsinki:1932
@@ -130,16 +130,16 @@ TuKV Turku,,Turku,FIN,rsssf:TuKV Turku:1948|wikipedia-fi:Turun Kisa-Veikot:1945|
 Turun AIK,,Turku,FIN,wikipedia-fi:AIK:1917|wikipedia-fi:Turun AIK:1915-1917
 Turun Kisa-Toverit,,Turku,FIN,wikipedia-fi:Turun Kisa-Toverit:1945
 Turun Kärpät,,Turku,FIN,wikipedia-fi:Turun Kärpät:1945
-Turun Pallokerho,,Turku,FIN,rsssf:TPK Turku:1951-1952|wikipedia-fi:Turun Pallokerho:1945|wikipedia:TPK:1951-1952|wikipedia:TPK Turku:1951-1952
-Turun Palloseura,,Turku,FIN,football-data:TPS:2012-2026|ogol:TPS Turku:1991-2026|rsssf:TPS (Turku):2020|rsssf:TPS Turku:1930-2018|wikipedia-fi:TPS:1940-1947|wikipedia-fi:Turun Palloseura:1923-1945|wikipedia:TPS:1930-2026|wikipedia:TPS Turku:1930-2003|wikipedia:Turun Palloseura:1930-1990
+TPK,,Turku,FIN,rsssf:TPK Turku:1951-1952|wikipedia-fi:Turun Pallokerho:1945|wikipedia:TPK:1951-1952|wikipedia:TPK Turku:1951-1952
+TPS,,Turku,FIN,football-data:TPS:2012-2026|ogol:TPS Turku:1991-2026|rsssf:TPS (Turku):2020|rsssf:TPS Turku:1930-2018|wikipedia-fi:TPS:1940-1947|wikipedia-fi:Turun Palloseura:1923-1945|wikipedia:TPS:1930-2026|wikipedia:TPS Turku:1930-2003|wikipedia:Turun Palloseura:1930-1990
 Turun Riento,,Turku,FIN,wikipedia-fi:Riento:1916|wikipedia-fi:Turun Riento:1913-1922
-Turun Toverit,,Turku,FIN,rsssf:TuTo Turku:1948-1961|wikipedia-fi:TuTo:1947|wikipedia-fi:Turun Toverit:1945|wikipedia:TuTo:1948-1961|wikipedia:TuTo Turku:1948-1961|wikipedia:Turun Toverit:1955
-Turun Urheiluliitto,,Turku,FIN,rsssf:UL Turku:1934-1937|wikipedia-fi:Turun Urheiluliitto:1917-1922|wikipedia:UL:1934-1937|wikipedia:UL Turku:1934-1937
-Turun Weikot,,Turku,FIN,rsssf:TuWe Turku:1948-1950|wikipedia-fi:Turun Voima:1945|wikipedia:TuWe:1948-1950|wikipedia:TuWe Turku:1948-1950
+TuTo,,Turku,FIN,rsssf:TuTo Turku:1948-1961|wikipedia-fi:TuTo:1947|wikipedia-fi:Turun Toverit:1945|wikipedia:TuTo:1948-1961|wikipedia:TuTo Turku:1948-1961|wikipedia:Turun Toverit:1955
+TuUL,,Turku,FIN,rsssf:UL Turku:1934-1937|wikipedia-fi:Turun Urheiluliitto:1917-1922|wikipedia:UL:1934-1937|wikipedia:UL Turku:1934-1937
+TuWe,,Turku,FIN,rsssf:TuWe Turku:1948-1950|wikipedia-fi:Turun Voima:1945|wikipedia:TuWe:1948-1950|wikipedia:TuWe Turku:1948-1950
 Töölön Vesa,,Helsinki,FIN,wikipedia-fi:Töölön Vesa:1945
-Unitas Sports Club,,Helsinki,FIN,wikipedia-fi:Sportklubben Unitas:1908|wikipedia-fi:Unitas:1908
-Vaasan Pallo-Veikot,,Vaasa,FIN,wikipedia-fi:VPV:1940-1945|wikipedia-fi:Vaasan Pallo-Veikot:1945
-Vaasan Palloseura,,Vaasa,FIN,football-data:VPS:2012-2026|ogol:VPS:2000-2026|rsssf:VPS (Vaasa):2022-2025|rsssf:VPS Vaasa:1930-2019|wikipedia-fi:VPS:1940-1947|wikipedia-fi:Vaasan Palloseura:1925-1945|wikipedia:VPS:1930-2026|wikipedia:VPS Vaasa:1930-2019|wikipedia:Vaasan Palloseura:1948
+Unitas,,Helsinki,FIN,wikipedia-fi:Sportklubben Unitas:1908|wikipedia-fi:Unitas:1908
+VPV,,Vaasa,FIN,wikipedia-fi:VPV:1940-1945|wikipedia-fi:Vaasan Pallo-Veikot:1945
+VPS,,Vaasa,FIN,football-data:VPS:2012-2026|ogol:VPS:2000-2026|rsssf:VPS (Vaasa):2022-2025|rsssf:VPS Vaasa:1930-2019|wikipedia-fi:VPS:1940-1947|wikipedia-fi:Vaasan Palloseura:1925-1945|wikipedia:VPS:1930-2026|wikipedia:VPS Vaasa:1930-2019|wikipedia:Vaasan Palloseura:1948
 Vaasan Toverit,,Vaasa,FIN,wikipedia-fi:Vaasan Toverit:1945
 Vaasan Vasama,,Vaasa,FIN,wikipedia-fi:Vaasan Vasama:1921-1924
 Varkauden Suojeluskunnan Palloilijat,,Varkaus,FIN,wikipedia-fi:Varkauden Suojeluskunnan Palloilijat:1924|wikipedia-fi:Varkauden sk Palloilijat:1922|wikipedia-fi:Varkauden sk. Palloilijat:1923
@@ -155,6 +155,6 @@ Viipurin Reipas,,Viipuri,FIN,rsssf:Reipas Viipuri:1939|wikipedia-fi:Reipas:1916|
 Viipurin Venäläinen Yhdistys,,Viipuri,FIN,wikipedia-fi:Viipurin Venäläinen Yhdistys:1922
 Visa,,,FIN,wikipedia-fi:Visa:1945
 Vuoksenniskan Vesa,,Imatra,FIN,wikipedia-fi:Vuoksenniskan Vesa:1945
-Yhdistyneitten Villatehtaitten Palloilijat,,Hyvinkää,FIN,wikipedia-fi:YVP:1940|wikipedia-fi:Yhdistyneitten Villatehtaitten Palloilijat:1945
-Ylä-Vuoksen Palloseura,,Imatra,FIN,wikipedia-fi:YVPS:1940-1942|wikipedia-fi:Ylä-Vuoksen Palloseura:1945
+YVP,,Hyvinkää,FIN,wikipedia-fi:YVP:1940|wikipedia-fi:Yhdistyneitten Villatehtaitten Palloilijat:1945
+YVPS,,Imatra,FIN,wikipedia-fi:YVPS:1940-1942|wikipedia-fi:Ylä-Vuoksen Palloseura:1945
 Åbo IFK,,Turku,FIN,rsssf:ÅIFK Turku:1930-1967|wikipedia-fi:Åbo IFK:1910-1945|wikipedia:ÅIFK:1930-1967|wikipedia:ÅIFK Turku:1930-1967

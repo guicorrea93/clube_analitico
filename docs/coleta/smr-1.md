@@ -2,7 +2,7 @@
 
 Gerado por `python coleta/smr-1/importar.py`. Pacote em `data/coleta/smr-1/pacote/`.
 
-**Edições:** 41, de 1985/86 a 2025/26: os 41 títulos da lista de campeões da RSSSF (sanmchamp.html; opção A e identidade 1, Guilherme, 23/12/2026), cada um com as fases que decidem o título: a liga única em 1985/86 e desde 2022/23 (o campeão é o 1º); a Serie A1 e o play-off do título de 1986/87 a 1995/96 (com os clubes da Serie A2 que o jogaram); os dois grupos e o play-off em eliminação dupla de 1996/97 a 2017/18; as três fases em 2018/19 e 2019/20 (2019/20 interrompida pela covid-19, com o Tre Fiori campeão declarado); a liga e o play-off em 2020/21 e 2021/22. Ficam de fora a tabela da Serie A2, o play-off do 2º lugar e da vaga europeia de 2022/23 a 2025/26 (como no mlt-1) e 2026/27.
+**Edições:** 41, de 1985/86 a 2025/26: os 41 títulos da lista de campeões da RSSSF (sanmchamp.html; opção A e identidade 1, Guilherme, 23/12/2026), cada um com as fases que decidem o título: a liga única em 1985/86 e desde 2022/23 (o campeão é o 1º); a Serie A1 e o play-off do título de 1986/87 a 1995/96 (com os clubes da Serie A2 que o jogaram); os dois grupos e o play-off em eliminação dupla de 1996/97 a 2017/18; as três fases em 2018/19 e 2019/20 (2019/20 interrompida pela covid-19, com o Tre Fiori campeão declarado); a liga e o play-off em 2020/21 e 2021/22. Ficam de fora a tabela da Serie A2, o play-off do 2º lugar e da vaga europeia de 2022/23 a 2025/26 (como no mlt-1) e 2026/27. Nessas quatro edições o vice é o 2º da liga, e o vencedor do play-off do 2º lugar fica na observação da edição (PE-44, decisão do Guilherme, 24/12/2026).
 
 **Total:** 6074 jogos (4559 com data, 1720 com hora, 5030 com rodada), 17878 gols (645 com o autor, da RSSSF), 19 clubes. Sem a ESPN e sem o football-data (não têm a liga samarinesa): sem cartões.
 
@@ -404,13 +404,13 @@ Gerado por `python coleta/smr-1/importar.py`. Pacote em `data/coleta/smr-1/pacot
 ### 2022/23
 
 - Liga: base RSSSF (210 jogos para 210 das tabelas; cada fonte sozinha contra as tabelas publicadas: RSSSF 210 jogos, distância 0; ogol 210 jogos, distância 0; matriz da Wikipédia 210 jogos, distância 0)
-- vice diferente na lista de campeões da RSSSF: SP La Fiorita (Montegiardino) (classificação: Cosmos); desde 2022/23 o 2º lugar sai do play-off do 2º lugar e da vaga europeia, que fica fora do escopo (como no mlt-1): o vice do pacote é o 2º da liga
+- vice diferente na lista de campeões da RSSSF: SP La Fiorita (Montegiardino) (classificação: Cosmos); desde 2022/23 o 2º lugar sai do play-off do 2º lugar e da vaga europeia, que fica fora do escopo (como no mlt-1): o vice do pacote é o 2º da liga (PE-44, decisão do Guilherme, 24/12/2026), com o vencedor do play-off na observação da edição
 
 ### 2023/24
 
 - Fiorentino x Libertas (2024-03-09): fica 4-3 (placar do ogol e da RSSSF; a matriz da Wikipédia 4-2)
 - Liga: base RSSSF (240 jogos para 240 das tabelas; cada fonte sozinha contra as tabelas publicadas: RSSSF 240 jogos, distância 0; ogol 240 jogos, distância 0; matriz da Wikipédia 240 jogos, distância 4); placares diferentes da base: matriz da Wikipédia 1
-- vice diferente na lista de campeões da RSSSF: SP Tre Penne (San Marino) (classificação: La Fiorita); desde 2022/23 o 2º lugar sai do play-off do 2º lugar e da vaga europeia, que fica fora do escopo (como no mlt-1): o vice do pacote é o 2º da liga
+- vice diferente na lista de campeões da RSSSF: SP Tre Penne (San Marino) (classificação: La Fiorita); desde 2022/23 o 2º lugar sai do play-off do 2º lugar e da vaga europeia, que fica fora do escopo (como no mlt-1): o vice do pacote é o 2º da liga (PE-44, decisão do Guilherme, 24/12/2026), com o vencedor do play-off na observação da edição
 
 ### 2024/25
 

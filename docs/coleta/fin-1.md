@@ -21,122 +21,122 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 | Temporada | Clubes | Jogos | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Punições |
 |---|---|---|---|---|---|---|---|
-| 1908 | 5 | 5 | 35 | 0 | 0 / 0 | Unitas Sports Club | — |
-| 1909 | 4 | 4 | 15 | 0 | 0 / 0 | Aalto University Sports Club | — |
+| 1908 | 5 | 5 | 35 | 0 | 0 / 0 | Unitas | — |
+| 1909 | 4 | 4 | 15 | 0 | 0 / 0 | PUS | — |
 | 1910 | 6 | 5 | 28 | 0 | 0 / 0 | Åbo IFK | — |
-| 1911 | 8 | 10 | 43 | 0 | 0 / 0 | Helsingin Jalkapalloklubi | — |
-| 1912 | 5 | 4 | 21 | 8 | 0 / 0 | Helsingin Jalkapalloklubi | — |
+| 1911 | 8 | 10 | 43 | 0 | 0 / 0 | HJK | — |
+| 1912 | 5 | 4 | 21 | 8 | 0 / 0 | HJK | — |
 | 1913 | 6 | 7 | 42 | 0 | 0 / 0 | Kiffen | — |
 | 1915 | 10 | 10 | 66 | 0 | 0 / 0 | Kiffen | — |
 | 1916 | 10 | 10 | 70 | 0 | 0 / 0 | Kiffen | — |
-| 1917 | 13 | 14 | 82 | 0 | 0 / 0 | Helsingin Jalkapalloklubi | — |
-| 1918 | 8 | 8 | 28 | 0 | 0 / 0 | Helsingin Jalkapalloklubi | — |
-| 1919 | 9 | 9 | 43 | 0 | 0 / 0 | Helsingin Jalkapalloklubi | — |
+| 1917 | 13 | 14 | 82 | 0 | 0 / 0 | HJK | — |
+| 1918 | 8 | 8 | 28 | 0 | 0 / 0 | HJK | — |
+| 1919 | 9 | 9 | 43 | 0 | 0 / 0 | HJK | — |
 | 1920 | 10 | 10 | 43 | 0 | 0 / 0 | Åbo IFK | — |
-| 1921 | 14 | 15 | 69 | 0 | 0 / 0 | Helsingin Palloseura | — |
-| 1922 | 21 | 20 | 117 | 0 | 0 / 0 | Helsingin Palloseura | — |
-| 1923 | 25 | 25 | 144 | 0 | 0 / 0 | Helsingin Jalkapalloklubi | — |
+| 1921 | 14 | 15 | 69 | 0 | 0 / 0 | HPS | — |
+| 1922 | 21 | 20 | 117 | 0 | 0 / 0 | HPS | — |
+| 1923 | 25 | 25 | 144 | 0 | 0 / 0 | HJK | — |
 | 1924 | 21 | 26 | 124 | 0 | 0 / 0 | Åbo IFK | — |
-| 1925 | 14 | 15 | 85 | 0 | 0 / 0 | Helsingin Jalkapalloklubi | — |
-| 1926 | 17 | 17 | 96 | 0 | 0 / 0 | Helsingin Palloseura | — |
-| 1927 | 21 | 21 | 121 | 0 | 0 / 0 | Helsingin Palloseura | — |
-| 1928 | 20 | 20 | 100 | 0 | 0 / 0 | Turun Palloseura | — |
-| 1929 | 22 | 24 | 143 | 0 | 0 / 0 | Helsingin Palloseura | — |
+| 1925 | 14 | 15 | 85 | 0 | 0 / 0 | HJK | — |
+| 1926 | 17 | 17 | 96 | 0 | 0 / 0 | HPS | — |
+| 1927 | 21 | 21 | 121 | 0 | 0 / 0 | HPS | — |
+| 1928 | 20 | 20 | 100 | 0 | 0 / 0 | TPS | — |
+| 1929 | 22 | 24 | 143 | 0 | 0 / 0 | HPS | — |
 | 1930 | 8 | 29 | 156 | 0 | 2 / 0 | HIFK | — |
 | 1931 | 8 | 28 | 136 | 0 | 2 / 0 | HIFK | — |
-| 1932 | 8 | 56 | 282 | 0 | 2 / 0 | Helsingin Palloseura | — |
+| 1932 | 8 | 56 | 282 | 0 | 2 / 0 | HPS | — |
 | 1933 | 8 | 56 | 238 | 0 | 2 / 0 | HIFK | — |
-| 1934 | 8 | 56 | 229 | 0 | 2 / 0 | Helsingin Palloseura | — |
-| 1935 | 8 | 56 | 238 | 0 | 2 / 0 | Helsingin Palloseura | — |
-| 1936 | 8 | 56 | 234 | 0 | 2 / 0 | Helsingin Jalkapalloklubi | — |
+| 1934 | 8 | 56 | 229 | 0 | 2 / 0 | HPS | — |
+| 1935 | 8 | 56 | 238 | 0 | 2 / 0 | HPS | — |
+| 1936 | 8 | 56 | 234 | 0 | 2 / 0 | HJK | — |
 | 1937 | 8 | 56 | 265 | 0 | 2 / 0 | HIFK | — |
-| 1938 | 8 | 57 | 240 | 0 | 2 / 0 | Helsingin Jalkapalloklubi | — |
-| 1939 | 8 | 49 | 211 | 0 | 2 / 0 | Turun Palloseura | — |
+| 1938 | 8 | 57 | 240 | 0 | 2 / 0 | HJK | — |
+| 1939 | 8 | 49 | 211 | 0 | 2 / 0 | TPS | — |
 | 1940 | 18 | 17 | 101 | 35 | 0 / 0 | Sudet | — |
-| 1941 | 8 | 52 | 242 | 0 | 2 / 0 | Turun Palloseura | — |
+| 1941 | 8 | 52 | 242 | 0 | 2 / 0 | TPS | — |
 | 1942 | 15 | 15 | 84 | 0 | 0 / 0 | Toverit Helsinki | — |
 | 1944 | 8 | 29 | 134 | 0 | 2 / 0 | Vasa IFK | — |
-| 1945 | 88 | 119 | 640 | 0 | 4 / 0 | Vaasan Palloseura | — |
+| 1945 | 88 | 119 | 640 | 0 | 4 / 0 | VPS | — |
 | 1946 | 9 | 59 | 245 | 14 | 2 / 0 | Vasa IFK | — |
 | 1947 | 10 | 64 | 280 | 5 | 2 / 2 | HIFK | — |
-| 1948 | 16 | 121 | 427 | 0 | 2 / 0 | Vaasan Palloseura | — |
-| 1949 | 12 | 132 | 506 | 0 | 2 / 0 | Turun Palloseura | — |
-| 1950 | 10 | 90 | 357 | 0 | 2 / 0 | Tampereen-Viipurin Ilves-Kissat | — |
-| 1951 | 10 | 90 | 356 | 0 | 0 / 2 | Kotkan Työväen Palloilijat | — |
-| 1952 | 10 | 90 | 322 | 0 | 2 / 0 | Kotkan Työväen Palloilijat | — |
+| 1948 | 16 | 121 | 427 | 0 | 2 / 0 | VPS | — |
+| 1949 | 12 | 132 | 506 | 0 | 2 / 0 | TPS | — |
+| 1950 | 10 | 90 | 357 | 0 | 2 / 0 | Ilves-Kissat | — |
+| 1951 | 10 | 90 | 356 | 0 | 0 / 2 | KTP | — |
+| 1952 | 10 | 90 | 322 | 0 | 2 / 0 | KTP | — |
 | 1953 | 10 | 91 | 304 | 0 | 0 / 2 | Vasa IFK | — |
 | 1954 | 10 | 90 | 279 | 0 | 2 / 0 | Pyrkivä Turku | — |
 | 1955 | 10 | 91 | 325 | 0 | 2 / 0 | Kiffen | — |
-| 1956 | 10 | 90 | 283 | 0 | 2 / 0 | Kuopion Palloseura | — |
-| 1957 | 10 | 90 | 342 | 0 | 2 / 0 | Helsingin Palloseura | — |
-| 1958 | 10 | 92 | 361 | 0 | 0 / 2 | Kuopion Palloseura | — |
+| 1956 | 10 | 90 | 283 | 0 | 2 / 0 | KuPS | — |
+| 1957 | 10 | 90 | 342 | 0 | 2 / 0 | HPS | — |
+| 1958 | 10 | 92 | 361 | 0 | 0 / 2 | KuPS | — |
 | 1959 | 10 | 90 | 355 | 0 | 2 / 0 | HIFK | — |
 | 1960 | 12 | 132 | 574 | 0 | 2 / 0 | Haka | — |
 | 1961 | 12 | 132 | 515 | 0 | 2 / 0 | HIFK | — |
 | 1962 | 12 | 132 | 499 | 0 | 2 / 0 | Haka | — |
 | 1963 | 12 | 132 | 428 | 0 | 0 / 2 | Reipas Lahti | — |
-| 1964 | 12 | 132 | 423 | 0 | 2 / 0 | Helsingin Jalkapalloklubi | — |
+| 1964 | 12 | 132 | 423 | 0 | 2 / 0 | HJK | — |
 | 1965 | 12 | 132 | 398 | 0 | 2 / 0 | Haka | — |
-| 1966 | 12 | 132 | 423 | 0 | 2 / 0 | Kuopion Palloseura | — |
+| 1966 | 12 | 132 | 423 | 0 | 2 / 0 | KuPS | — |
 | 1967 | 12 | 132 | 412 | 0 | 2 / 0 | Reipas Lahti | — |
-| 1968 | 12 | 132 | 449 | 0 | 2 / 0 | Turun Palloseura | — |
-| 1969 | 12 | 132 | 460 | 0 | 2 / 0 | Kokkolan Palloveikot | — |
+| 1968 | 12 | 132 | 449 | 0 | 2 / 0 | TPS | — |
+| 1969 | 12 | 132 | 460 | 0 | 2 / 0 | KPV | — |
 | 1970 | 12 | 132 | 446 | 0 | 2 / 0 | Reipas Lahti | — |
-| 1971 | 14 | 182 | 535 | 0 | 0 / 2 | Turun Palloseura | — |
-| 1972 | 12 | 132 | 404 | 0 | 2 / 0 | Turun Palloseura | — |
-| 1973 | 12 | 132 | 370 | 0 | 0 / 2 | Helsingin Jalkapalloklubi | — |
-| 1974 | 12 | 132 | 406 | 0 | 2 / 0 | Kuopion Palloseura | — |
-| 1975 | 12 | 133 | 368 | 0 | 2 / 0 | Turun Palloseura | — |
-| 1976 | 12 | 132 | 364 | 0 | 2 / 0 | Kuopion Palloseura | — |
+| 1971 | 14 | 182 | 535 | 0 | 0 / 2 | TPS | — |
+| 1972 | 12 | 132 | 404 | 0 | 2 / 0 | TPS | — |
+| 1973 | 12 | 132 | 370 | 0 | 0 / 2 | HJK | — |
+| 1974 | 12 | 132 | 406 | 0 | 2 / 0 | KuPS | — |
+| 1975 | 12 | 133 | 368 | 0 | 2 / 0 | TPS | — |
+| 1976 | 12 | 132 | 364 | 0 | 2 / 0 | KuPS | — |
 | 1977 | 12 | 132 | 364 | 0 | 2 / 0 | Haka | — |
-| 1978 | 12 | 132 | 370 | 0 | 2 / 0 | Helsingin Jalkapalloklubi | — |
-| 1979 | 12 | 160 | 485 | 0 | 4 / 0 | Oulun Palloseura | — |
-| 1980 | 12 | 160 | 489 | 0 | 4 / 0 | Oulun Palloseura | Oulun Palloseura -17 pontos; Haka -15 pontos; Helsingin Jalkapalloklubi -15 pontos; Turun Palloseura -15 pontos; Kotkan Työväen Palloilijat -12 pontos; Ilves -9 pontos; Sepsi-78 -9 pontos; Kuopion Palloseura -8 pontos |
-| 1981 | 12 | 160 | 498 | 0 | 4 / 0 | Helsingin Jalkapalloklubi | Helsingin Jalkapalloklubi -14 pontos; Koparit -15 pontos; Haka -13 pontos; Turun Palloseura -14 pontos; Ilves -12 pontos; Kotkan Työväen Palloilijat -13 pontos; Kuopion Palloseura -11 pontos; Oulun Palloseura -12 pontos |
-| 1982 | 12 | 160 | 530 | 0 | 4 / 0 | Kuusysi | Kuusysi -12 pontos; Helsingin Jalkapalloklubi -12 pontos; Haka -14 pontos; Turun Palloseura -14 pontos; Koparit -14 pontos; Kokkolan Palloveikot -12 pontos; Ilves -13 pontos; Kuopion Palloseura -10 pontos |
-| 1983 | 12 | 160 | 514 | 0 | 4 / 0 | Ilves | Ilves -14 pontos; Helsingin Jalkapalloklubi -14 pontos; Haka -14 pontos; Turun Palloseura -16 pontos; Kuusysi -14 pontos; Kokkolan Palloveikot -11 pontos; Koparit -10 pontos; Rovaniemen Palloseura -12 pontos |
+| 1978 | 12 | 132 | 370 | 0 | 2 / 0 | HJK | — |
+| 1979 | 12 | 160 | 485 | 0 | 4 / 0 | OPS | — |
+| 1980 | 12 | 160 | 489 | 0 | 4 / 0 | OPS | OPS -17 pontos; Haka -15 pontos; HJK -15 pontos; TPS -15 pontos; KTP -12 pontos; Ilves -9 pontos; Sepsi-78 -9 pontos; KuPS -8 pontos |
+| 1981 | 12 | 160 | 498 | 0 | 4 / 0 | HJK | HJK -14 pontos; Koparit -15 pontos; Haka -13 pontos; TPS -14 pontos; Ilves -12 pontos; KTP -13 pontos; KuPS -11 pontos; OPS -12 pontos |
+| 1982 | 12 | 160 | 530 | 0 | 4 / 0 | Kuusysi | Kuusysi -12 pontos; HJK -12 pontos; Haka -14 pontos; TPS -14 pontos; Koparit -14 pontos; KPV -12 pontos; Ilves -13 pontos; KuPS -10 pontos |
+| 1983 | 12 | 160 | 514 | 0 | 4 / 0 | Ilves | Ilves -14 pontos; HJK -14 pontos; Haka -14 pontos; TPS -16 pontos; Kuusysi -14 pontos; KPV -11 pontos; Koparit -10 pontos; RoPS -12 pontos |
 | 1984 | 12 | 141 | 462 | 0 | 2 / 0 | Kuusysi | — |
-| 1985 | 12 | 142 | 424 | 0 | 2 / 0 | Helsingin Jalkapalloklubi | — |
+| 1985 | 12 | 142 | 424 | 0 | 2 / 0 | HJK | — |
 | 1986 | 12 | 132 | 354 | 0 | 2 / 0 | Kuusysi | — |
-| 1987 | 12 | 132 | 371 | 0 | 0 / 2 | Helsingin Jalkapalloklubi | — |
-| 1988 | 12 | 162 | 441 | 0 | 6 / 0 | Helsingin Jalkapalloklubi | — |
+| 1987 | 12 | 132 | 371 | 0 | 0 / 2 | HJK | — |
+| 1988 | 12 | 162 | 441 | 0 | 6 / 0 | HJK | — |
 | 1989 | 12 | 162 | 477 | 0 | 0 / 6 | Kuusysi | — |
-| 1990 | 12 | 150 | 370 | 0 | 2 / 0 | Helsingin Jalkapalloklubi | — |
+| 1990 | 12 | 150 | 370 | 0 | 2 / 0 | HJK | — |
 | 1991 | 12 | 198 | 600 | 0 | 2 / 0 | Kuusysi | — |
-| 1992 | 12 | 198 | 566 | 0 | 2 / 0 | Helsingin Jalkapalloklubi | — |
+| 1992 | 12 | 198 | 566 | 0 | 2 / 0 | HJK | — |
 | 1993 | 12 | 160 | 433 | 0 | 4 / 0 | Jazz | — |
-| 1994 | 14 | 182 | 508 | 0 | 0 / 2 | Tampereen Pallo-Veikot | — |
+| 1994 | 14 | 182 | 508 | 0 | 0 / 2 | TPV | — |
 | 1995 | 14 | 182 | 487 | 0 | 2 / 0 | Haka | — |
 | 1996 | 12 | 162 | 412 | 0 | 6 / 0 | Jazz | — |
-| 1997 | 10 | 135 | 334 | 0 | 2 / 0 | Helsingin Jalkapalloklubi | — |
+| 1997 | 10 | 135 | 334 | 0 | 2 / 0 | HJK | — |
 | 1998 | 10 | 135 | 343 | 0 | 2 / 0 | Haka | — |
 | 1999 | 12 | 172 | 442 | 395 | 6 / 0 | Haka | — |
 | 2000 | 12 | 198 | 517 | 499 | 2 / 0 | Haka | — |
 | 2001 | 12 | 198 | 508 | 502 | 2 / 0 | Tampere United | — |
-| 2002 | 12 | 160 | 408 | 0 | 4 / 0 | Helsingin Jalkapalloklubi | — |
-| 2003 | 14 | 182 | 520 | 0 | 2 / 0 | Helsingin Jalkapalloklubi | — |
+| 2002 | 12 | 160 | 408 | 0 | 4 / 0 | HJK | — |
+| 2003 | 14 | 182 | 520 | 0 | 2 / 0 | HJK | — |
 | 2004 | 14 | 182 | 496 | 490 | 2 / 0 | Haka | — |
-| 2005 | 14 | 182 | 473 | 472 | 1 / 1 | Myllykosken Pallo −47 | — |
+| 2005 | 14 | 182 | 473 | 472 | 1 / 1 | MyPa | — |
 | 2006 | 13 | 156 | 410 | 410 | 2 / 0 | Tampere United | — |
 | 2007 | 14 | 182 | 458 | 0 | 2 / 0 | Tampere United | — |
 | 2008 | 14 | 182 | 482 | 0 | 2 / 0 | Inter Turku | — |
-| 2009 | 14 | 182 | 498 | 0 | 2 / 0 | Helsingin Jalkapalloklubi | — |
-| 2010 | 14 | 182 | 513 | 0 | 2 / 0 | Helsingin Jalkapalloklubi | — |
-| 2011 | 12 | 198 | 599 | 0 | 2 / 0 | Helsingin Jalkapalloklubi | — |
-| 2012 | 12 | 198 | 535 | 0 | 2 / 0 | Helsingin Jalkapalloklubi | — |
-| 2013 | 12 | 198 | 525 | 0 | 2 / 0 | Helsingin Jalkapalloklubi | — |
-| 2014 | 12 | 198 | 513 | 0 | 2 / 0 | Helsingin Jalkapalloklubi | — |
-| 2015 | 12 | 198 | 448 | 0 | 1 / 1 | Seinäjoen Jalkapallokerho | — |
+| 2009 | 14 | 182 | 498 | 0 | 2 / 0 | HJK | — |
+| 2010 | 14 | 182 | 513 | 0 | 2 / 0 | HJK | — |
+| 2011 | 12 | 198 | 599 | 0 | 2 / 0 | HJK | — |
+| 2012 | 12 | 198 | 535 | 0 | 2 / 0 | HJK | — |
+| 2013 | 12 | 198 | 525 | 0 | 2 / 0 | HJK | — |
+| 2014 | 12 | 198 | 513 | 0 | 2 / 0 | HJK | — |
+| 2015 | 12 | 198 | 448 | 0 | 1 / 1 | SJK | — |
 | 2016 | 12 | 198 | 459 | 0 | 2 / 0 | IFK Mariehamn | PK-35 Vantaa -6 pontos |
-| 2017 | 12 | 198 | 542 | 0 | 2 / 0 | Helsingin Jalkapalloklubi | — |
-| 2018 | 12 | 198 | 490 | 0 | 2 / 0 | Helsingin Jalkapalloklubi | — |
-| 2019 | 12 | 162 | 396 | 0 | 3 / 0 | Kuopion Palloseura | — |
-| 2020 | 12 | 132 | 372 | 0 | 2 / 0 | Helsingin Jalkapalloklubi | — |
-| 2021 | 12 | 162 | 408 | 0 | 6 / 0 | Helsingin Jalkapalloklubi | — |
-| 2022 | 12 | 162 | 480 | 0 | 5 / 0 | Helsingin Jalkapalloklubi | — |
-| 2023 | 12 | 162 | 417 | 0 | 5 / 0 | Helsingin Jalkapalloklubi | — |
-| 2024 | 12 | 162 | 475 | 0 | 5 / 0 | Kuopion Palloseura | — |
-| 2025 | 12 | 177 | 583 | 0 | 6 / 0 | Kuopion Palloseura | — |
+| 2017 | 12 | 198 | 542 | 0 | 2 / 0 | HJK | — |
+| 2018 | 12 | 198 | 490 | 0 | 2 / 0 | HJK | — |
+| 2019 | 12 | 162 | 396 | 0 | 3 / 0 | KuPS | — |
+| 2020 | 12 | 132 | 372 | 0 | 2 / 0 | HJK | — |
+| 2021 | 12 | 162 | 408 | 0 | 6 / 0 | HJK | — |
+| 2022 | 12 | 162 | 480 | 0 | 5 / 0 | HJK | — |
+| 2023 | 12 | 162 | 417 | 0 | 5 / 0 | HJK | — |
+| 2024 | 12 | 162 | 475 | 0 | 5 / 0 | KuPS | — |
+| 2025 | 12 | 177 | 583 | 0 | 6 / 0 | KuPS | — |
 | 2026 | 12 | 177 | 462 | 0 | 3 / 0 | Inter Turku | — |
 
 ## Conferência e ocorrências, temporada a temporada
@@ -144,13 +144,13 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 ### 1908
 
 - 5 jogos pela Wikipédia em finlandês (5 com data); as semifinais e a final da RSSSF (finhist.html): 3 iguais e 0 diferentes
-- autores da Wikipédia em finlandês que não fecham com o placar (ou com autor desconhecido): Unitas Sports Club 4-1 Aalto University Sports Club
+- autores da Wikipédia em finlandês que não fecham com o placar (ou com autor desconhecido): Unitas 4-1 PUS
 
 ### 1909
 
 - 4 jogos pela Wikipédia em finlandês (4 com data); as semifinais e a final da RSSSF (finhist.html): 2 iguais e 1 diferentes
-- HIFK x Helsingin Jalkapalloklubi (1909-09-26): jogo anulado e jogado de novo; fica sem placar (n/p): a semifinal de 26/09 (2-1 em campo) foi declarada "riidan alaiseksi" e mandada jogar de novo pela federação (Wikipédia em finlandês: "ottelu julistettiin riidan alaiseksi ja palloliiton harkinnan jälkeen määrättiin uusittavaksi"); o jogo que valeu foi o de 10/10
-- RSSSF diferente — semifinal HIFK x Helsingin Jalkapalloklubi: RSSSF 1-1, 3-2, Wikipédia (fi) 3-1 (fica a Wikipédia em finlandês, que cita os jornais da época)
+- HIFK x HJK (1909-09-26): jogo anulado e jogado de novo; fica sem placar (n/p): a semifinal de 26/09 (2-1 em campo) foi declarada "riidan alaiseksi" e mandada jogar de novo pela federação (Wikipédia em finlandês: "ottelu julistettiin riidan alaiseksi ja palloliiton harkinnan jälkeen määrättiin uusittavaksi"); o jogo que valeu foi o de 10/10
+- RSSSF diferente — semifinal HIFK x HJK: RSSSF 1-1, 3-2, Wikipédia (fi) 3-1 (fica a Wikipédia em finlandês, que cita os jornais da época)
 
 ### 1910
 
@@ -185,7 +185,7 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 ### 1918
 
 - 8 jogos pela Wikipédia em finlandês (8 com data); as semifinais e a final da RSSSF (finhist.html): 2 iguais e 1 diferentes
-- RSSSF diferente — semifinal Helsingin Jalkapalloklubi x HIFK: RSSSF 4-1, Wikipédia (fi) 0-0, 4-1 (fica a Wikipédia em finlandês, que cita os jornais da época)
+- RSSSF diferente — semifinal HJK x HIFK: RSSSF 4-1, Wikipédia (fi) 0-0, 4-1 (fica a Wikipédia em finlandês, que cita os jornais da época)
 
 ### 1919
 
@@ -206,7 +206,7 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 ### 1923
 
 - 25 jogos pela Wikipédia em finlandês (24 com data); as semifinais e a final da RSSSF (finhist.html): 3 iguais e 0 diferentes
-- autores da Wikipédia em finlandês que não fecham com o placar (ou com autor desconhecido): Helsingin Jalkapalloklubi 3-1 Turun Palloseura
+- autores da Wikipédia em finlandês que não fecham com o placar (ou com autor desconhecido): HJK 3-1 TPS
 
 ### 1924
 
@@ -231,11 +231,11 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 ### 1929
 
 - 24 jogos pela Wikipédia em finlandês (24 com data); as semifinais e a final da RSSSF (finhist.html): 2 iguais e 1 diferentes
-- RSSSF diferente — final Helsingin Palloseura x HIFK: RSSSF 4-0, Wikipédia (fi) 6-2 (fica a Wikipédia em finlandês, que cita os jornais da época)
+- RSSSF diferente — final HPS x HIFK: RSSSF 4-0, Wikipédia (fi) 6-2 (fica a Wikipédia em finlandês, que cita os jornais da época)
 
 ### 1930
 
-- 1 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga; RSSSF, finhist.html): HIFK 4-1 Turun Palloseura
+- 1 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga; RSSSF, finhist.html): HIFK 4-1 TPS
 
 ### 1931
 
@@ -284,12 +284,12 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 ### 1942
 
 - 15 jogos pela Wikipédia em finlandês (14 com data); as semifinais e a final da RSSSF (finhist.html): 3 iguais e 0 diferentes
-- autores da Wikipédia em finlandês que não fecham com o placar (ou com autor desconhecido): Vaasan Palloseura 1-4 Toverit Helsinki
+- autores da Wikipédia em finlandês que não fecham com o placar (ou com autor desconhecido): VPS 1-4 Toverit Helsinki
 - autores da Wikipédia em finlandês que não fecham com o placar (ou com autor desconhecido): Toverit Helsinki 6-4 Sudet
 
 ### 1944
 
-- 1 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga; RSSSF, finhist.html): Vasa IFK 5-1 Turun Palloseura
+- 1 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga; RSSSF, finhist.html): Vasa IFK 5-1 TPS
 
 ### 1945
 
@@ -301,18 +301,18 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 ### 1947
 
-- tabela (Liga interna da SPL) da Wikipédia (fi) x jogos — Vaasan Palloseura tabela [14, 8, 1, 5, 36, 21, 17] jogos [14, 8, 1, 5, 37, 21, 17]
+- tabela (Liga interna da SPL) da Wikipédia (fi) x jogos — VPS tabela [14, 8, 1, 5, 36, 21, 17] jogos [14, 8, 1, 5, 37, 21, 17]
 - tabela (Liga interna da SPL) da Wikipédia (fi) x jogos — Kiffen tabela [14, 0, 2, 12, 16, 52, 2] jogos [14, 0, 2, 12, 16, 53, 2]
 - tabela (Liga interna da SPL) da RSSSF x jogos — HIFK tabela [14, 9, 2, 3, 37, 19, 20] jogos [14, 9, 2, 3, 37, 18, 20]
-- tabela (Liga interna da SPL) da RSSSF x jogos — Vaasan Palloseura tabela [14, 8, 1, 5, 36, 21, 17] jogos [14, 8, 1, 5, 37, 21, 17]
-- tabela (Liga interna da SPL) da RSSSF x jogos — Turun Palloseura tabela [14, 8, 1, 5, 35, 22, 17] jogos [14, 8, 1, 5, 34, 22, 17]
+- tabela (Liga interna da SPL) da RSSSF x jogos — VPS tabela [14, 8, 1, 5, 36, 21, 17] jogos [14, 8, 1, 5, 37, 21, 17]
+- tabela (Liga interna da SPL) da RSSSF x jogos — TPS tabela [14, 8, 1, 5, 35, 22, 17] jogos [14, 8, 1, 5, 34, 22, 17]
 - tabela (Liga interna da SPL) da RSSSF x jogos — Kiffen tabela [14, 0, 2, 12, 16, 52, 2] jogos [14, 0, 2, 12, 16, 53, 2]
-- Vaasan Palloseura: a matriz da Wikipédia (fi) não fecha com as duas tabelas publicadas, que concordam: a classificação fica com os números publicados
+- VPS: a matriz da Wikipédia (fi) não fecha com as duas tabelas publicadas, que concordam: a classificação fica com os números publicados
 - Kiffen: a matriz da Wikipédia (fi) não fecha com as duas tabelas publicadas, que concordam: a classificação fica com os números publicados
 
 ### 1948
 
-- 1 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga; RSSSF, finhist.html): Vaasan Palloseura 3-0 Turun Palloseura
+- 1 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga; RSSSF, finhist.html): VPS 3-0 TPS
 
 ### 1949
 
@@ -324,10 +324,10 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 ### 1951
 
-- tabela da Wikipédia x jogos — Turun Pallokerho tabela [18, 8, 7, 3, 40, 25, 23] jogos [18, 8, 7, 3, 41, 25, 23]
-- tabela da Wikipédia x jogos — Kuopion Palloseura tabela [18, 8, 2, 8, 38, 35, 18] jogos [18, 8, 2, 8, 38, 36, 18]
-- tabela da RSSSF x jogos — Turun Pallokerho tabela [18, 8, 7, 3, 40, 25, 23] jogos [18, 8, 7, 3, 41, 25, 23]
-- tabela da RSSSF x jogos — Kuopion Palloseura tabela [18, 8, 2, 8, 38, 35, 18] jogos [18, 8, 2, 8, 38, 36, 18]
+- tabela da Wikipédia x jogos — TPK tabela [18, 8, 7, 3, 40, 25, 23] jogos [18, 8, 7, 3, 41, 25, 23]
+- tabela da Wikipédia x jogos — KuPS tabela [18, 8, 2, 8, 38, 35, 18] jogos [18, 8, 2, 8, 38, 36, 18]
+- tabela da RSSSF x jogos — TPK tabela [18, 8, 7, 3, 40, 25, 23] jogos [18, 8, 7, 3, 41, 25, 23]
+- tabela da RSSSF x jogos — KuPS tabela [18, 8, 2, 8, 38, 35, 18] jogos [18, 8, 2, 8, 38, 36, 18]
 - os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
 
 ### 1952
@@ -337,8 +337,8 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 ### 1953
 
 - 1 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga; RSSSF, finhist.html): Vasa IFK 3-1 Jäntevä Kotka
-- tabela da Wikipédia x jogos — Helsingin Jalkapalloklubi tabela [18, 7, 3, 8, 28, 22, 17] jogos [18, 6, 5, 7, 28, 22, 17]
-- tabela da RSSSF x jogos — Helsingin Jalkapalloklubi tabela [18, 7, 3, 8, 28, 22, 17] jogos [18, 6, 5, 7, 28, 22, 17]
+- tabela da Wikipédia x jogos — HJK tabela [18, 7, 3, 8, 28, 22, 17] jogos [18, 6, 5, 7, 28, 22, 17]
+- tabela da RSSSF x jogos — HJK tabela [18, 7, 3, 8, 28, 22, 17] jogos [18, 6, 5, 7, 28, 22, 17]
 - os jogos da matriz não fecham com as tabelas publicadas em 1 clubes: a classificação final fica com os números publicados (observação na linha)
 
 ### 1954
@@ -347,12 +347,12 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 ### 1955
 
-- 1 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga; RSSSF, finhist.html): Helsingin Jalkapalloklubi 1-0 Turun Toverit
-- rebaixados (Kotkan Reipas, Turun Toverit) diferentes da marca da Wikipédia (Kotkan Reipas)
+- 1 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga; RSSSF, finhist.html): HJK 1-0 TuTo
+- rebaixados (KoRe, TuTo) diferentes da marca da Wikipédia (KoRe)
 
 ### 1956
 
-- Vaasan Palloseura x Haka: fica 0-1; a matriz da Wikipédia dá 1-0 (invertido), que não fecha com as tabelas
+- VPS x Haka: fica 0-1; a matriz da Wikipédia dá 1-0 (invertido), que não fecha com as tabelas
 
 ### 1957
 
@@ -360,17 +360,17 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 ### 1958
 
-- 2 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga; RSSSF, finhist.html): Kuopion Palloseura 1-0 Helsingin Palloseura; Haka 4-1 Tampereen-Viipurin Ilves-Kissat
-- tabela da Wikipédia x jogos — Turun Palloseura tabela [18, 9, 2, 7, 47, 34, 20] jogos [18, 9, 2, 7, 47, 35, 20]
-- tabela da Wikipédia x jogos — Vaasan Palloseura tabela [18, 3, 4, 11, 24, 48, 10] jogos [18, 3, 4, 11, 25, 48, 10]
-- tabela da RSSSF x jogos — Turun Palloseura tabela [18, 9, 2, 7, 47, 34, 20] jogos [18, 9, 2, 7, 47, 35, 20]
-- tabela da RSSSF x jogos — Vaasan Palloseura tabela [18, 3, 4, 11, 24, 48, 10] jogos [18, 3, 4, 11, 25, 48, 10]
+- 2 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga; RSSSF, finhist.html): KuPS 1-0 HPS; Haka 4-1 Ilves-Kissat
+- tabela da Wikipédia x jogos — TPS tabela [18, 9, 2, 7, 47, 34, 20] jogos [18, 9, 2, 7, 47, 35, 20]
+- tabela da Wikipédia x jogos — VPS tabela [18, 3, 4, 11, 24, 48, 10] jogos [18, 3, 4, 11, 25, 48, 10]
+- tabela da RSSSF x jogos — TPS tabela [18, 9, 2, 7, 47, 34, 20] jogos [18, 9, 2, 7, 47, 35, 20]
+- tabela da RSSSF x jogos — VPS tabela [18, 3, 4, 11, 24, 48, 10] jogos [18, 3, 4, 11, 25, 48, 10]
 - os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
-- rebaixados (Kotkan Työväen Palloilijat, Tampereen-Viipurin Ilves-Kissat, Vaasan Palloseura) diferentes da marca da Wikipédia (Kotkan Työväen Palloilijat, Vaasan Palloseura)
+- rebaixados (KTP, Ilves-Kissat, VPS) diferentes da marca da Wikipédia (KTP, VPS)
 
 ### 1959
 
-- Pallo-Pojat Juniorit x GBK Kokkola: fica 5-1; a matriz da Wikipédia dá 1-5 (invertido), que não fecha com as tabelas
+- PPJ x GBK Kokkola: fica 5-1; a matriz da Wikipédia dá 1-5 (invertido), que não fecha com as tabelas
 
 ### 1960
 
@@ -382,7 +382,7 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 ### 1962
 
-- Kuopion Palloseura x Kiffen: fica 1-3; a matriz da Wikipédia dá 3-1 (invertido), que não fecha com as tabelas
+- KuPS x Kiffen: fica 1-3; a matriz da Wikipédia dá 3-1 (invertido), que não fecha com as tabelas
 
 ### 1963
 
@@ -422,12 +422,12 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 ### 1971
 
-- tabela da Wikipédia x jogos — Helsingin Jalkapalloklubi tabela [26, 10, 11, 5, 46, 32, 31] jogos [26, 10, 11, 5, 45, 31, 31]
+- tabela da Wikipédia x jogos — HJK tabela [26, 10, 11, 5, 46, 32, 31] jogos [26, 10, 11, 5, 45, 31, 31]
 - tabela da Wikipédia x jogos — Kuusysi tabela [26, 10, 9, 7, 40, 29, 29] jogos [26, 10, 9, 7, 39, 28, 29]
-- tabela da RSSSF x jogos — Helsingin Jalkapalloklubi tabela [26, 10, 11, 5, 46, 32, 31] jogos [26, 10, 11, 5, 45, 31, 31]
+- tabela da RSSSF x jogos — HJK tabela [26, 10, 11, 5, 46, 32, 31] jogos [26, 10, 11, 5, 45, 31, 31]
 - tabela da RSSSF x jogos — Kuusysi tabela [26, 10, 9, 7, 40, 29, 29] jogos [26, 10, 9, 7, 39, 28, 29]
 - os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
-- rebaixados (Mikkelin Pallo-Kissat, Oulun Työväen Palloilijat, Tampereen Pallo-Veikot, Tampereen-Viipurin Ilves-Kissat) diferentes da marca da Wikipédia (Mikkelin Pallo-Kissat, Oulun Työväen Palloilijat, Tampereen-Viipurin Ilves-Kissat)
+- rebaixados (MiPK, OTP, TPV, Ilves-Kissat) diferentes da marca da Wikipédia (MiPK, OTP, Ilves-Kissat)
 
 ### 1972
 
@@ -435,12 +435,12 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 ### 1973
 
-- tabela da Wikipédia x jogos — Kuopion Palloseura tabela [22, 10, 6, 6, 34, 22, 26] jogos [22, 9, 6, 7, 34, 24, 24]
-- tabela da Wikipédia x jogos — Mikkelin Palloilijat tabela [22, 6, 7, 9, 23, 24, 19] jogos [22, 7, 7, 8, 25, 24, 21]
-- tabela da RSSSF x jogos — Kuopion Palloseura tabela [22, 10, 6, 6, 34, 22, 26] jogos [22, 9, 6, 7, 34, 24, 24]
-- tabela da RSSSF x jogos — Mikkelin Palloilijat tabela [22, 6, 7, 9, 23, 24, 19] jogos [22, 7, 7, 8, 25, 24, 21]
+- tabela da Wikipédia x jogos — KuPS tabela [22, 10, 6, 6, 34, 22, 26] jogos [22, 9, 6, 7, 34, 24, 24]
+- tabela da Wikipédia x jogos — MP tabela [22, 6, 7, 9, 23, 24, 19] jogos [22, 7, 7, 8, 25, 24, 21]
+- tabela da RSSSF x jogos — KuPS tabela [22, 10, 6, 6, 34, 22, 26] jogos [22, 9, 6, 7, 34, 24, 24]
+- tabela da RSSSF x jogos — MP tabela [22, 6, 7, 9, 23, 24, 19] jogos [22, 7, 7, 8, 25, 24, 21]
 - os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
-- nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 3 posições (ex.: ['Kuopion Palloseura', 'Oulun Työväen Palloilijat'])
+- nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 3 posições (ex.: ['KuPS', 'OTP'])
 
 ### 1974
 
@@ -448,8 +448,8 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 ### 1975
 
-- 1 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga; RSSSF, finhist.html): Haka 1-0 Oulun Työväen Palloilijat
-- rebaixados (Myllykosken Pallo −47, Oulun Työväen Palloilijat) diferentes da marca da Wikipédia (Myllykosken Pallo −47)
+- 1 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga; RSSSF, finhist.html): Haka 1-0 OTP
+- rebaixados (MyPa, OTP) diferentes da marca da Wikipédia (MyPa)
 
 ### 1976
 
@@ -485,16 +485,16 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 ### 1984
 
-- mata-mata do título (RSSSF, finhist.html): 8 jogos; campeão Kuusysi, vice Turun Palloseura, 3º Ilves
-- 1 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga; RSSSF, finhist.html): Koparit 2-1 Kokkolan Palloveikot
-- play-off do título: Kuusysi campeão e Turun Palloseura vice (a liga: Haka em 1º); a classificação traz os dois em 1º e 2º, depois a ordem da liga
+- mata-mata do título (RSSSF, finhist.html): 8 jogos; campeão Kuusysi, vice TPS, 3º Ilves
+- 1 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga; RSSSF, finhist.html): Koparit 2-1 KPV
+- play-off do título: Kuusysi campeão e TPS vice (a liga: Haka em 1º); a classificação traz os dois em 1º e 2º, depois a ordem da liga
 
 ### 1985
 
-- mata-mata do título (RSSSF, finhist.html): 8 jogos; campeão Helsingin Jalkapalloklubi, vice Ilves, 3º Kemin Palloseura
-- 2 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga; RSSSF, finhist.html): Ilves 3-3 Kuusysi; Oulun Työväen Palloilijat 3-1 Koparit
-- a ordem oficial entre Oulun Työväen Palloilijat e Koparit (empatados) é a do desempate depois da tabela; o critério calculado (saldo) os inverte
-- play-off do título: Helsingin Jalkapalloklubi campeão e Ilves vice (a liga: Turun Palloseura em 1º); a classificação traz os dois em 1º e 2º, depois a ordem da liga
+- mata-mata do título (RSSSF, finhist.html): 8 jogos; campeão HJK, vice Ilves, 3º KePS
+- 2 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga; RSSSF, finhist.html): Ilves 3-3 Kuusysi; OTP 3-1 Koparit
+- a ordem oficial entre OTP e Koparit (empatados) é a do desempate depois da tabela; o critério calculado (saldo) os inverte
+- play-off do título: HJK campeão e Ilves vice (a liga: TPS em 1º); a classificação traz os dois em 1º e 2º, depois a ordem da liga
 
 ### 1986
 
@@ -503,11 +503,11 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 ### 1987
 
 - tabela da Wikipédia x jogos — Reipas Lahti tabela [22, 4, 6, 12, 20, 43, 14] jogos [22, 3, 7, 12, 20, 44, 13]
-- tabela da Wikipédia x jogos — Kemin Palloseura tabela [22, 5, 3, 14, 19, 33, 13] jogos [22, 5, 4, 13, 20, 33, 14]
+- tabela da Wikipédia x jogos — KePS tabela [22, 5, 3, 14, 19, 33, 13] jogos [22, 5, 4, 13, 20, 33, 14]
 - tabela da RSSSF x jogos — Reipas Lahti tabela [22, 4, 6, 12, 20, 43, 14] jogos [22, 3, 7, 12, 20, 44, 13]
-- tabela da RSSSF x jogos — Kemin Palloseura tabela [22, 5, 3, 14, 19, 33, 13] jogos [22, 5, 4, 13, 20, 33, 14]
+- tabela da RSSSF x jogos — KePS tabela [22, 5, 3, 14, 19, 33, 13] jogos [22, 5, 4, 13, 20, 33, 14]
 - os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
-- nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Reipas Lahti', 'Kemin Palloseura'])
+- nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Reipas Lahti', 'KePS'])
 
 ### 1988
 
@@ -515,26 +515,26 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 ### 1989
 
-- tabela da Wikipédia x jogos — Turun Palloseura tabela [22, 12, 8, 2, 37, 17, 32] jogos [22, 13, 7, 2, 39, 17, 33]
-- tabela da Wikipédia x jogos — Kemin Palloseura tabela [22, 1, 9, 12, 20, 53, 11] jogos [22, 1, 8, 13, 20, 55, 10]
-- tabela da RSSSF x jogos — Turun Palloseura tabela [22, 12, 8, 2, 37, 17, 32] jogos [22, 13, 7, 2, 39, 17, 33]
-- tabela da RSSSF x jogos — Kemin Palloseura tabela [22, 1, 9, 12, 20, 53, 11] jogos [22, 1, 8, 13, 20, 55, 10]
-- nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 4 posições (ex.: ['Kuusysi', 'Turun Palloseura'])
-- tabela da Wikipédia x jogos — Turun Palloseura tabela [27, 15, 9, 3, 46, 21, 39] jogos [27, 16, 8, 3, 48, 21, 40]
-- tabela da RSSSF x jogos — Turun Palloseura tabela [27, 15, 9, 3, 46, 21, 39] jogos [27, 16, 8, 3, 48, 21, 40]
-- tabela da Wikipédia x jogos — Kemin Palloseura tabela [27, 2, 10, 15, 27, 66, 14] jogos [27, 2, 9, 16, 27, 68, 13]
-- tabela da RSSSF x jogos — Kemin Palloseura tabela [27, 2, 10, 15, 27, 66, 14] jogos [27, 2, 9, 16, 27, 68, 13]
-- rebaixados (Jaro, Kemin Palloseura) diferentes da marca da Wikipédia (Jaro)
+- tabela da Wikipédia x jogos — TPS tabela [22, 12, 8, 2, 37, 17, 32] jogos [22, 13, 7, 2, 39, 17, 33]
+- tabela da Wikipédia x jogos — KePS tabela [22, 1, 9, 12, 20, 53, 11] jogos [22, 1, 8, 13, 20, 55, 10]
+- tabela da RSSSF x jogos — TPS tabela [22, 12, 8, 2, 37, 17, 32] jogos [22, 13, 7, 2, 39, 17, 33]
+- tabela da RSSSF x jogos — KePS tabela [22, 1, 9, 12, 20, 53, 11] jogos [22, 1, 8, 13, 20, 55, 10]
+- nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 4 posições (ex.: ['Kuusysi', 'TPS'])
+- tabela da Wikipédia x jogos — TPS tabela [27, 15, 9, 3, 46, 21, 39] jogos [27, 16, 8, 3, 48, 21, 40]
+- tabela da RSSSF x jogos — TPS tabela [27, 15, 9, 3, 46, 21, 39] jogos [27, 16, 8, 3, 48, 21, 40]
+- tabela da Wikipédia x jogos — KePS tabela [27, 2, 10, 15, 27, 66, 14] jogos [27, 2, 9, 16, 27, 68, 13]
+- tabela da RSSSF x jogos — KePS tabela [27, 2, 10, 15, 27, 66, 14] jogos [27, 2, 9, 16, 27, 68, 13]
+- rebaixados (Jaro, KePS) diferentes da marca da Wikipédia (Jaro)
 
 ### 1990
 
-- mata-mata do título (RSSSF, finhist.html): 17 jogos; campeão Helsingin Jalkapalloklubi, vice Kuusysi, 3º Mikkelin Palloilijat
-- 1 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga; RSSSF, finhist.html): Oulun Työväen Palloilijat 2-1 Kokkolan Palloveikot
-- play-off do título: Helsingin Jalkapalloklubi campeão e Kuusysi vice (a liga: Kuusysi em 1º); a classificação traz os dois em 1º e 2º, depois a ordem da liga
+- mata-mata do título (RSSSF, finhist.html): 17 jogos; campeão HJK, vice Kuusysi, 3º MP
+- 1 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga; RSSSF, finhist.html): OTP 2-1 KPV
+- play-off do título: HJK campeão e Kuusysi vice (a liga: Kuusysi em 1º); a classificação traz os dois em 1º e 2º, depois a ordem da liga
 
 ### 1991
 
-- Oulun Työväen Palloilijat não está na temporada seguinte, mas não caiu: ficou na 1ª divisão pela barragem e se fundiu com o OLS no FC Oulu antes de 1992 (RSSSF, finhist.html: "OTP Oulu stayed in Premier Division" e "# merger of OTP Oulu and OLS Oulu")
+- OTP não está na temporada seguinte, mas não caiu: ficou na 1ª divisão pela barragem e se fundiu com o OLS no FC Oulu antes de 1992 (RSSSF, finhist.html: "OTP Oulu stayed in Premier Division" e "# merger of OTP Oulu and OLS Oulu")
 
 ### 1992
 
@@ -546,9 +546,9 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 ### 1994
 
-- tabela da Wikipédia x jogos — Turun Palloseura tabela [26, 9, 7, 10, 38, 34, 34] jogos [26, 10, 6, 10, 38, 33, 36]
+- tabela da Wikipédia x jogos — TPS tabela [26, 9, 7, 10, 38, 34, 34] jogos [26, 10, 6, 10, 38, 33, 36]
 - tabela da Wikipédia x jogos — Ilves tabela [26, 7, 7, 12, 35, 45, 28] jogos [26, 7, 6, 13, 34, 45, 27]
-- tabela da RSSSF x jogos — Turun Palloseura tabela [26, 9, 7, 10, 38, 34, 34] jogos [26, 10, 6, 10, 38, 33, 36]
+- tabela da RSSSF x jogos — TPS tabela [26, 9, 7, 10, 38, 34, 34] jogos [26, 10, 6, 10, 38, 33, 36]
 - tabela da RSSSF x jogos — Ilves tabela [26, 7, 7, 12, 35, 45, 28] jogos [26, 7, 6, 13, 34, 45, 27]
 - os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
 
@@ -580,7 +580,7 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 ### 2001
 
 - Atlantis não está na temporada seguinte, mas não caiu: o Atlantis virou o AC Allianssi antes de 2002 (RSSSF, fin02.html: "Atlantis were renamed Allianssi"; finhist.html: "a new club founded on the divisional place of Atlantis Helsinki"); a Wikipédia tem artigos separados para os dois
-- rebaixados (Rovaniemen Palloseura) diferentes da marca da Wikipédia (Jokerit, Rovaniemen Palloseura)
+- rebaixados (RoPS) diferentes da marca da Wikipédia (Jokerit, RoPS)
 
 ### 2002
 
@@ -590,7 +590,7 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 - 60 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Allianssi x Tampere United, ogol 2003-05-18, RSSSF 2003-05-19)
 - Jokerit não está na temporada seguinte, mas não caiu: desistiu da 1ª divisão antes de 2004, e a vaga ficou com o KooTeePee (RSSSF, finhist.html: "Jokerit Helsinki withdrew; their divisional place was inherited by KooTeePee Kotka")
-- rebaixados (Kuopion Palloseura) diferentes da marca da Wikipédia (KooTeePee, Kuopion Palloseura)
+- rebaixados (KuPS) diferentes da marca da Wikipédia (KooTeePee, KuPS)
 
 ### 2004
 
@@ -602,13 +602,13 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 - placar diferente na matriz da Wikipédia — Tampere United x Inter Turku: ogol 1-0; Wikipédia 3-0
 - placar diferente na matriz da Wikipédia — Tampere United x Jaro: ogol 3-0; Wikipédia 2-0
 - placar diferente na matriz da Wikipédia — Tampere United x KooTeePee: ogol 2-0; Wikipédia 0-0
-- placar diferente na matriz da Wikipédia — Tampere United x Kuopion Palloseura: ogol 0-0; Wikipédia 3-1
+- placar diferente na matriz da Wikipédia — Tampere United x KuPS: ogol 0-0; Wikipédia 3-1
 - placar diferente na matriz da Wikipédia — Tampere United x FC Lahti: ogol 3-1; Wikipédia 2-1
-- placar diferente na matriz da Wikipédia — Turun Palloseura x IFK Mariehamn: ogol 4-1; Wikipédia 1-3
-- placar diferente na matriz da Wikipédia — Turun Palloseura x Inter Turku: ogol 1-3; Wikipédia 2-0
-- placar diferente na matriz da Wikipédia — Turun Palloseura x Jaro: ogol 2-0; Wikipédia 3-1
-- placar diferente na matriz da Wikipédia — Turun Palloseura x Kuopion Palloseura: ogol 3-1; Wikipédia 0-1
-- placar diferente na matriz da Wikipédia — Turun Palloseura x FC Lahti: ogol 0-1; Wikipédia 4-1
+- placar diferente na matriz da Wikipédia — TPS x IFK Mariehamn: ogol 4-1; Wikipédia 1-3
+- placar diferente na matriz da Wikipédia — TPS x Inter Turku: ogol 1-3; Wikipédia 2-0
+- placar diferente na matriz da Wikipédia — TPS x Jaro: ogol 2-0; Wikipédia 3-1
+- placar diferente na matriz da Wikipédia — TPS x KuPS: ogol 3-1; Wikipédia 0-1
+- placar diferente na matriz da Wikipédia — TPS x FC Lahti: ogol 0-1; Wikipédia 4-1
 - placar diferente na matriz da Wikipédia — TP-47 x IFK Mariehamn: ogol 0-2; Wikipédia 1-1
 - placar diferente na matriz da Wikipédia — TP-47 x Inter Turku: ogol 1-1; Wikipédia 0-0
 - placar diferente na matriz da Wikipédia — TP-47 x Jaro: ogol 0-0; Wikipédia 0-2
@@ -618,7 +618,7 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 - tabela da RSSSF x jogos — Inter Turku tabela [26, 12, 8, 6, 38, 20, 44] jogos [26, 12, 8, 6, 37, 20, 44] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — IFK Mariehamn tabela [26, 6, 5, 15, 27, 43, 23] jogos [26, 6, 5, 15, 27, 42, 23] (a tabela da Wikipédia fecha com os jogos)
 - Allianssi não está na temporada seguinte, mas não caiu: não recebeu a licença para 2006 e desistiu (RSSSF, finhist.html: "Allianssi Vantaa did not get a licence to the Premier Division and withdrew")
-- rebaixados (Rovaniemen Palloseura, TP-47) diferentes da marca da Wikipédia (TP-47)
+- rebaixados (RoPS, TP-47) diferentes da marca da Wikipédia (TP-47)
 
 ### 2006
 
@@ -627,7 +627,7 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 ### 2007
 
 - as trocas pela matriz da Wikipédia (mando e placar) não melhoram a conferência com a tabela dela: ficam os placares do ogol
-- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Helsingin Jalkapalloklubi x Honka, ogol 2007-09-03, RSSSF 2007-10-31)
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: HJK x Honka, ogol 2007-09-03, RSSSF 2007-10-31)
 - placar diferente na matriz da Wikipédia — Haka x Tampere United: ogol 1-1; Wikipédia 1-2
 
 ### 2008
@@ -652,18 +652,18 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 ### 2012
 
 - as trocas pela matriz da Wikipédia (mando e placar) não melhoram a conferência com a tabela dela: ficam os placares do ogol
-- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Honka x Kuopion Palloseura, ogol 2012-05-24, RSSSF 2012-08-30)
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Honka x KuPS, ogol 2012-05-24, RSSSF 2012-08-30)
 
 ### 2013
 
-- Rovaniemen Palloseura x FC Lahti (2013-04-21): DA no ogol; fica 3-0 pela matriz da Wikipédia
-- 8 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Kuopion Palloseura x Rovaniemen Palloseura, ogol 2013-05-18, RSSSF 2013-05-17)
+- RoPS x FC Lahti (2013-04-21): DA no ogol; fica 3-0 pela matriz da Wikipédia
+- 8 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: KuPS x RoPS, ogol 2013-05-18, RSSSF 2013-05-17)
 
 ### 2014
 
-- IFK Mariehamn x Vaasan Palloseura (2014-04-13): DA no ogol; fica 0-3 pela matriz da Wikipédia
-- Helsingin Jalkapalloklubi x Rovaniemen Palloseura (2014-10-26): fica 3-0 pela matriz da Wikipédia (igual ao football-data); o ogol dá 0-3, que fecha pior com as tabelas
-- RSSSF — Helsingin Jalkapalloklubi x Rovaniemen Palloseura: ogol 3-0, RSSSF 0-3
+- IFK Mariehamn x VPS (2014-04-13): DA no ogol; fica 0-3 pela matriz da Wikipédia
+- HJK x RoPS (2014-10-26): fica 3-0 pela matriz da Wikipédia (igual ao football-data); o ogol dá 0-3, que fecha pior com as tabelas
+- RSSSF — HJK x RoPS: ogol 3-0, RSSSF 0-3
 
 ### 2015
 
@@ -672,8 +672,8 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 ### 2016
 
 - jogos da página da RSSSF fora da conferência: só 1 de 9 batem com o ogol (a página mistura outras competições ou a leitura falhou)
-- Kemin Palloseura x Seinäjoen Jalkapallokerho (2016-04-09): fica 3-0 pela matriz da Wikipédia (igual ao football-data); o ogol dá 2-0, que fecha pior com as tabelas
-- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Vaasan Palloseura x Seinäjoen Jalkapallokerho, ogol 2016-09-21, RSSSF 2016-04-21)
+- KePS x SJK (2016-04-09): fica 3-0 pela matriz da Wikipédia (igual ao football-data); o ogol dá 2-0, que fecha pior com as tabelas
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: VPS x SJK, ogol 2016-09-21, RSSSF 2016-04-21)
 - nota da tabela sem tradução: 'PK-35 Vantaa were deducted 6 points for overdue debts.'
 
 ### 2017
@@ -688,15 +688,15 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 ### 2019
 
 - a fase regular e os grupos finais (o do título e o de rebaixamento) pelas tabelas da RSSSF (finhist.html): a Wikipédia só tem a tabela final, com os 27 jogos de cada clube (a ordem dela é a mesma: o grupo do título e depois o de rebaixamento)
-- jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): Helsingin Jalkapalloklubi 2-2 FC Lahti (2019-10-23, fase "QF")
+- jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): HJK 2-2 FC Lahti (2019-10-23, fase "QF")
 - jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): IFK Mariehamn 0-0 HIFK (2019-10-23, fase "QF")
-- jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): Helsingin Jalkapalloklubi 1-2 IFK Mariehamn (2019-10-27, fase "SF")
+- jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): HJK 1-2 IFK Mariehamn (2019-10-27, fase "SF")
 - jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): IFK Mariehamn 1-2 Honka (2019-10-30, fase "F")
 - jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): Honka 1-0 IFK Mariehamn (2019-11-03, fase "F")
-- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Rovaniemen Palloseura x Vaasan Palloseura, ogol 2019-08-11, RSSSF 2019-09-28)
-- football-data — Helsingin Jalkapalloklubi x FC Lahti (2019-10-23): ogol 4-0, football-data 2-2
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: RoPS x VPS, ogol 2019-08-11, RSSSF 2019-09-28)
+- football-data — HJK x FC Lahti (2019-10-23): ogol 4-0, football-data 2-2
 - football-data — IFK Mariehamn x HIFK (2019-10-23): ogol 1-3, football-data 0-0
-- football-data — Helsingin Jalkapalloklubi x IFK Mariehamn (2019-10-27): ogol 2-1, 3-0, football-data 1-1
+- football-data — HJK x IFK Mariehamn (2019-10-27): ogol 2-1, 3-0, football-data 1-1
 - football-data — IFK Mariehamn x Honka (2019-10-30): ogol 2-2, football-data 1-2
 - football-data — Honka x IFK Mariehamn (2019-11-03): ogol 1-3, 3-0, football-data 1-0
 
@@ -706,7 +706,7 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 ### 2021
 
-- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Helsingin Jalkapalloklubi x Inter Turku, ogol 2021-10-24, RSSSF 2021-10-23)
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: HJK x Inter Turku, ogol 2021-10-24, RSSSF 2021-10-23)
 
 ### 2022
 
@@ -714,39 +714,39 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 - as trocas pela matriz da Wikipédia (mando e placar) não melhoram a conferência com a tabela dela: ficam os placares do ogol
 - placar diferente na matriz da Wikipédia — AC Oulu x Inter Turku: ogol 0-3; Wikipédia 1-0
 - football-data — AC Oulu x Inter Turku (2022-08-21): ogol 0-3, football-data 1-0
-- football-data — Seinäjoen Jalkapallokerho x AC Oulu (2022-10-19): ogol 3-2, football-data 0-1
-- football-data — Inter Turku x Vaasan Palloseura (2022-10-19): ogol 1-1, football-data 1-5
-- football-data — AC Oulu x Vaasan Palloseura (2022-10-22): ogol 0-6, football-data 0-0
-- football-data — Vaasan Palloseura x Haka (2022-10-26): ogol 3-3, football-data 0-3
-- football-data — Haka x Vaasan Palloseura (2022-10-30): ogol 0-2, football-data 1-2
+- football-data — SJK x AC Oulu (2022-10-19): ogol 3-2, football-data 0-1
+- football-data — Inter Turku x VPS (2022-10-19): ogol 1-1, football-data 1-5
+- football-data — AC Oulu x VPS (2022-10-22): ogol 0-6, football-data 0-0
+- football-data — VPS x Haka (2022-10-26): ogol 3-3, football-data 0-3
+- football-data — Haka x VPS (2022-10-30): ogol 0-2, football-data 1-2
 
 ### 2023
 
 - jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): Honka 0-0 Inter Turku (2023-10-25, fase "")
-- jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): Seinäjoen Jalkapallokerho 2-2 AC Oulu (2023-10-25, fase "")
+- jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): SJK 2-2 AC Oulu (2023-10-25, fase "")
 - jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): Honka 5-0 AC Oulu (2023-10-28, fase "")
-- jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): Honka 0-1 Vaasan Palloseura (2023-11-01, fase "")
-- jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): Vaasan Palloseura 1-0 Honka (2023-11-05, fase "")
+- jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): Honka 0-1 VPS (2023-11-01, fase "")
+- jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): VPS 1-0 Honka (2023-11-05, fase "")
 - 3 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: AC Oulu x IFK Mariehamn, ogol 2023-09-16, RSSSF 2023-06-03)
 - football-data — Honka x Inter Turku (2023-10-25): ogol 1-0, 3-0, football-data 0-0
-- football-data — Seinäjoen Jalkapallokerho x AC Oulu (2023-10-25): ogol 1-4, football-data 2-2
+- football-data — SJK x AC Oulu (2023-10-25): ogol 1-4, football-data 2-2
 - football-data — Honka x AC Oulu (2023-10-28): ogol 4-1, football-data 5-0
-- football-data — Honka x Vaasan Palloseura (2023-11-01): ogol 1-0, 0-3, football-data 0-1
-- football-data — Vaasan Palloseura x Honka (2023-11-05): ogol 0-0, football-data 1-0
+- football-data — Honka x VPS (2023-11-01): ogol 1-0, 0-3, football-data 0-1
+- football-data — VPS x Honka (2023-11-05): ogol 0-0, football-data 1-0
 
 ### 2024
 
-- jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): Vaasan Palloseura 0-1 IF Gnistan (2024-10-23, fase "")
+- jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): VPS 0-1 IF Gnistan (2024-10-23, fase "")
 - jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): Haka 2-1 Inter Turku (2024-10-23, fase "")
 - jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): Haka 3-3 IF Gnistan (2024-10-26, fase "")
-- jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): Haka 1-2 Seinäjoen Jalkapallokerho (2024-10-30, fase "")
-- jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): Seinäjoen Jalkapallokerho 2-2 Haka (2024-11-02, fase "")
+- jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): Haka 1-2 SJK (2024-10-30, fase "")
+- jogo do ogol fora da liga, sem par nos desempates da RSSSF (fora do pacote): SJK 2-2 Haka (2024-11-02, fase "")
 - 3 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: IF Gnistan x IFK Mariehamn, ogol 2024-09-15, RSSSF 2024-08-21)
 - football-data — Haka x Inter Turku (2024-10-23): ogol 0-0, football-data 1-1
-- football-data — Vaasan Palloseura x IF Gnistan (2024-10-23): ogol 3-2, football-data 0-1
+- football-data — VPS x IF Gnistan (2024-10-23): ogol 3-2, football-data 0-1
 - football-data — Haka x IF Gnistan (2024-10-26): ogol 1-2, football-data 2-2
-- football-data — Haka x Seinäjoen Jalkapallokerho (2024-10-30): ogol 2-0, 0-3, football-data 1-2
-- football-data — Seinäjoen Jalkapallokerho x Haka (2024-11-02): ogol 2-1, football-data 2-2
+- football-data — Haka x SJK (2024-10-30): ogol 2-0, 0-3, football-data 1-2
+- football-data — SJK x Haka (2024-11-02): ogol 2-1, football-data 2-2
 
 ### 2025
 
@@ -765,6 +765,7 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 - Separados (artigos diferentes): Viipurin Reipas e Reipas Lahti; Kuusysi e FC Lahti; IKissat, Ilves e Tampere United; PK-35 e PK-35 Vantaa; PK-35 e Jokerit; Atlantis e Allianssi; KooTeePee e KTP (o código 1906 do ogol é o KooTeePee até 2008 e o KTP desde 2015).
 - Nas fontes sem link (ogol, RSSSF, football-data), o código do ogol e os padrões do cadastro (`OGOL`, `NOMES`, `PADROES`); os nomes curtos das rodadas da RSSSF entre os clubes da temporada (`nome_rs_curto`).
 - Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.
+- Nome de exibição (PE-T3, decisão do Guilherme, 24/12/2026, como na isl-1): os clubes de nome por extenso aparecem com o nome curto de uso comum, o que o artigo da Wikipédia (em inglês) dá ou, sem ele, o das tabelas da Wikipédia; a chave do cadastro não muda (`EXIBICAO` em `clubes_fin.py`): Helsingin Jalkapalloklubi -> HJK; Turun Palloseura -> TPS; Kuopion Palloseura -> KuPS; Myllykosken Pallo −47 -> MyPa; Vaasan Palloseura -> VPS; Helsingin Palloseura -> HPS; Kotkan Työväen Palloilijat -> KTP; Kokkolan Palloveikot -> KPV; Rovaniemen Palloseura -> RoPS; Seinäjoen Jalkapallokerho -> SJK; Oulun Palloseura -> OPS; Oulun Työväen Palloilijat -> OTP; Mikkelin Pallo-Kissat -> MiPK; Mikkelin Palloilijat -> MP; Kemin Palloseura -> KePS; Kajaanin Palloilijat -> KaPa; Kotkan Reipas -> KoRe; Pallo-Pojat Juniorit -> PPJ; Rosenlewin Urheilijat-38 -> RU-38; Tampereen Kisatoverit -> TKT; Tampereen Pallo-Veikot -> TPV; Tampereen Palloilijat -> TaPa; Tampereen-Viipurin Ilves-Kissat -> Ilves-Kissat; Turun Pallokerho -> TPK; Turun Toverit -> TuTo; Turun Urheiluliitto -> TuUL; Turun Weikot -> TuWe; Vaasan Pallo-Veikot -> VPV; Ylä-Vuoksen Palloseura -> YVPS; Yhdistyneitten Villatehtaitten Palloilijat -> YVP; Aalto University Sports Club -> PUS; Unitas Sports Club -> Unitas.
 
 ## O que não deu para coletar
 

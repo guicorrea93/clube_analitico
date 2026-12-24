@@ -9,9 +9,9 @@ Gerado por `python coleta/mlt-1/importar.py`. Pacote em `data/coleta/mlt-1/pacot
 **Fontes:**
 - Wikipédia (en): a matriz de resultados de todas as temporadas e as tabelas com os jogos das fases finais (base dos jogos), as tabelas (ordem oficial, ajustes, notas, a classificação agregada de 2024/25 e 2025/26) e as fichas das decisões; em 1933/34, a tabela de confrontos do artigo;
 - ogol (zerozero: "liga-maltesa/513"): data, hora, rodada e o código dos jogos desde 2008/09 (as edições de antes vêm vazias), casados pelo par e pelo placar em cada fase; calendários em `data/cache/ogol-mlt-1/`; a 2026/27, para saber quem caiu em 2025/26;
-- RSSSF (tablesm): as tabelas finais de 1909/10 a 1998/99 e os desempates (malthist.html); as páginas de temporada desde 1992/93 (as tabelas; as rodadas de 1995/96 a 2024/25, com a data desde 1998/99 e sem 2010/11 e 2011/12, que dão a data e a rodada antes do ogol, o mando e o 3º placar; os autores dos gols de 2004/05; as decisões depois da tabela); a lista de campeões (maltchamp.html) e a de artilheiros (malttops.html).
+- RSSSF (tablesm): as tabelas finais de 1909/10 a 1998/99 e os desempates (malthist.html); as páginas de temporada desde 1992/93 (as tabelas; as rodadas de 1995/96 a 2024/25, com a data desde 1998/99 e sem 2010/11 e 2011/12, que dão a data e a rodada antes do ogol, a 2ª fonte do mando e o 3º placar; os autores dos gols de 2004/05; as decisões depois da tabela); a lista de campeões (maltchamp.html) e a de artilheiros (malttops.html).
 
-**Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Placar da matriz diferente do ogol ou da RSSSF: fica o que fecha melhor com as tabelas da fase; no empate, o das mais fontes; a matriz incompleta (2014/15, 2025/26) ganha os jogos que faltam pelo ogol. O mando das rodadas da RSSSF (a lista dos jogos, que as tabelas da Wikipédia citam) vale sobre o da matriz; o do ogol, não. Antes de 1992/93, quando os jogos da matriz não fecham com as tabelas publicadas (e as duas concordam), a classificação final fica com os números publicados, com a observação na linha. As fases finais de 1999/2000 a 2015/16 começam com a metade dos pontos da 1ª fase (arredondada para cima): é regulamento, e a classificação final traz os pontos oficiais da última fase (a diferença em ajuste_pontos); onde a tabela da Wikipédia arredonda para baixo ou troca os ajustes, ficam os da RSSSF, que seguem a regra. Os clubes com os resultados anulados (1912/13, 2009/10) ficam fora das tabelas e do pacote, como na tabela oficial. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo (D-18); até 1944/45 as fontes não dão rebaixamento: as tabelas da RSSSF (malthist.html) só trazem a linha de rebaixamento desde 1945/46, e os artigos da Wikipédia só marcam rebaixados desde 1945/46 (o "relegated" da ficha vem vazio antes); quem saiu da liga não caiu em campo (o motivo não está nas fontes). Pontos: 2 por vitória até 1993/94, 3 desde 1994/95. As decisões depois da tabela entre clubes da 1ª divisão ficam na fase "Desempate" (título, colocação, barragem interna) ou nas fases da Final Four, fora dos números da liga.
+**Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Placar da matriz diferente do ogol ou da RSSSF: fica o que fecha melhor com as tabelas da fase; no empate, o das mais fontes; a matriz incompleta (2014/15, 2025/26) ganha os jogos que faltam pelo ogol. Mando: o mando da matriz da Wikipédia só muda quando as duas outras fontes (o ogol e a RSSSF) concordam com a outra casa; com uma fonte só contra, fica o da matriz, com a observação no jogo (regra única do mando, PE-T2, decisão do Guilherme, 24/12/2026); a nota da própria matriz conta como a base (2009/10, Hibernians x Valletta). Antes de 1992/93, quando os jogos da matriz não fecham com as tabelas publicadas (e as duas concordam), a classificação final fica com os números publicados, com a observação na linha. As fases finais de 1999/2000 a 2015/16 começam com a metade dos pontos da 1ª fase (arredondada para cima): é regulamento, e a classificação final traz os pontos oficiais da última fase (a diferença em ajuste_pontos); onde a tabela da Wikipédia arredonda para baixo ou troca os ajustes, ficam os da RSSSF, que seguem a regra. Os clubes com os resultados anulados (1912/13, 2009/10) ficam fora das tabelas e do pacote, como na tabela oficial. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo (D-18); até 1944/45 as fontes não dão rebaixamento: as tabelas da RSSSF (malthist.html) só trazem a linha de rebaixamento desde 1945/46, e os artigos da Wikipédia só marcam rebaixados desde 1945/46 (o "relegated" da ficha vem vazio antes); quem saiu da liga não caiu em campo (o motivo não está nas fontes). Pontos: 2 por vitória até 1993/94, 3 desde 1994/95. As decisões depois da tabela entre clubes da 1ª divisão ficam na fase "Desempate" (título, colocação, barragem interna) ou nas fases da Final Four, fora dos números da liga.
 
 **Formatos:** pontos corridos quase sempre (2 a 16 clubes; de 1 a 4 turnos). Grupos e pools em 1978/79 e 1983/84; fase regular e grupos do título e de rebaixamento de 1999/2000 a 2013/14 e em 2021/22; três turnos com os pontos divididos depois do 2º em 2014/15 e 2015/16; dois turnos (1º e 2º, cada um com 1ª fase e grupos), Final Four e barragens internas em 2024/25 e 2025/26.
 
@@ -646,7 +646,7 @@ Gerado por `python coleta/mlt-1/importar.py`. Pacote em `data/coleta/mlt-1/pacot
 
 ### 1996/97
 
-- 8 jogos com o mando das rodadas da RSSSF (a lista dos jogos, que as tabelas da Wikipédia citam); a matriz da Wikipédia os dá na outra casa, com o mesmo resultado (ex.: Birkirkara 1-0 Valletta, na RSSSF Valletta 0-1 Birkirkara)
+- 8 jogos em que só a RSSSF (as rodadas) dá a outra casa: fica o mando da matriz da Wikipédia, com a observação no jogo (regra única do mando, PE-T2, decisão do Guilherme, 24/12/2026); ex.: Birkirkara x Valletta (1-0); Birkirkara x Naxxar Lions (3-1); Sliema Wanderers x Valletta (2-3); Hamrun Spartans x Valletta (2-4)
 - RSSSF rodada a rodada: 135 de 135 jogos da matriz com par nela (a data e a rodada, quando ela dá)
 - Naxxar Lions x Lija Athletic (sem data): fica 2-0 (RSSSF), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da Wikipédia dá 2-2
 - Lija Athletic x Valletta (sem data): fica 0-8 (RSSSF), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da Wikipédia dá 1-8
@@ -654,7 +654,7 @@ Gerado por `python coleta/mlt-1/importar.py`. Pacote em `data/coleta/mlt-1/pacot
 
 ### 1997/98
 
-- 65 jogos com o mando das rodadas da RSSSF (a lista dos jogos, que as tabelas da Wikipédia citam); a matriz da Wikipédia os dá na outra casa, com o mesmo resultado (ex.: Valletta 2-2 Sliema Wanderers, na RSSSF Sliema Wanderers 2-2 Valletta)
+- 65 jogos em que só a RSSSF (as rodadas) dá a outra casa: fica o mando da matriz da Wikipédia, com a observação no jogo (regra única do mando, PE-T2, decisão do Guilherme, 24/12/2026); ex.: Valletta x Sliema Wanderers (2-2); Valletta x Hibernians (4-0); Valletta x Pietà Hotspurs (2-1); Valletta x Hamrun Spartans (3-1)
 - RSSSF rodada a rodada: 135 de 135 jogos da matriz com par nela (a data e a rodada, quando ela dá)
 - 114 jogos da matriz sem par datado no ogol ou na RSSSF: ficam sem data (ex.: Valletta x Birkirkara 4-1, Liga)
 - artilheiro em dois clubes na temporada (Joe Brincat: Birkirkara,Floriana): fica o 1º
@@ -666,7 +666,7 @@ Gerado por `python coleta/mlt-1/importar.py`. Pacote em `data/coleta/mlt-1/pacot
 
 ### 1999/00
 
-- 5 jogos com o mando das rodadas da RSSSF (a lista dos jogos, que as tabelas da Wikipédia citam); a matriz da Wikipédia os dá na outra casa, com o mesmo resultado (ex.: Gozo 0-1 Floriana, na RSSSF Floriana 1-0 Gozo)
+- 5 jogos em que só a RSSSF (as rodadas) dá a outra casa: fica o mando da matriz da Wikipédia, com a observação no jogo (regra única do mando, PE-T2, decisão do Guilherme, 24/12/2026); ex.: Gozo x Floriana (0-1); Gozo x Naxxar Lions (0-0); Rabat Ajax x Gozo (2-1); Birkirkara x Pietà Hotspurs (5-0)
 - RSSSF rodada a rodada: 132 de 132 jogos da matriz com par nela (a data e a rodada, quando ela dá)
 - tabela (Primeira fase) da RSSSF x jogos — Rabat Ajax tabela [18, 2, 3, 12, 19, 51, 9] jogos [18, 2, 3, 13, 19, 51, 9] (a tabela da Wikipédia fecha com os jogos)
 
@@ -678,23 +678,23 @@ Gerado por `python coleta/mlt-1/importar.py`. Pacote em `data/coleta/mlt-1/pacot
 
 ### 2001/02
 
-- 2 jogos com o mando das rodadas da RSSSF (a lista dos jogos, que as tabelas da Wikipédia citam); a matriz da Wikipédia os dá na outra casa, com o mesmo resultado (ex.: Birkirkara 4-0 Hamrun Spartans, na RSSSF Hamrun Spartans 0-4 Birkirkara)
+- 2 jogos em que só a RSSSF (as rodadas) dá a outra casa: fica o mando da matriz da Wikipédia, com a observação no jogo (regra única do mando, PE-T2, decisão do Guilherme, 24/12/2026); ex.: Birkirkara x Hamrun Spartans (4-0); Lija Athletic x Pietà Hotspurs (1-0)
 - RSSSF rodada a rodada: 132 de 132 jogos da matriz com par nela (a data e a rodada, quando ela dá)
 - Hibernians x Hamrun Spartans (2002-04-20): fica 4-0 (RSSSF), que fecha melhor com as tabelas; a matriz da Wikipédia dá 2-0
 - 1 jogo(s) depois da tabela (fora dos números da liga): desempate Floriana 0-0 Marsa (2002-02-26)
 
 ### 2002/03
 
-- 2 jogos com o mando das rodadas da RSSSF (a lista dos jogos, que as tabelas da Wikipédia citam); a matriz da Wikipédia os dá na outra casa, com o mesmo resultado (ex.: Sliema Wanderers 2-1 Pietà Hotspurs, na RSSSF Pietà Hotspurs 1-2 Sliema Wanderers)
+- 2 jogos em que só a RSSSF (as rodadas) dá a outra casa: fica o mando da matriz da Wikipédia, com a observação no jogo (regra única do mando, PE-T2, decisão do Guilherme, 24/12/2026); ex.: Sliema Wanderers x Pietà Hotspurs (2-1); Mosta x Hamrun Spartans (0-3)
 - RSSSF rodada a rodada: 132 de 132 jogos da matriz com par nela (a data e a rodada, quando ela dá)
 - Sliema Wanderers x Marsaxlokk (2002-09-11): fica 1-0 (RSSSF), que fecha melhor com as tabelas; a matriz da Wikipédia dá 2-0
 - Marsaxlokk x Birkirkara (2003-05-04): fica 1-4 (RSSSF), que fecha melhor com as tabelas; a matriz da Wikipédia dá 0-4
 - Mosta x Floriana (2003-05-09): fica 0-3 (RSSSF), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da Wikipédia dá 0-1
-- Hamrun Spartans x Mosta (2003-05-03): fica 1-0 (RSSSF), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da Wikipédia dá 3-0
+- Mosta x Hamrun Spartans (2003-05-03): fica 0-1 (RSSSF), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da Wikipédia dá 0-3
 
 ### 2003/04
 
-- 2 jogos com o mando das rodadas da RSSSF (a lista dos jogos, que as tabelas da Wikipédia citam); a matriz da Wikipédia os dá na outra casa, com o mesmo resultado (ex.: Sliema Wanderers 4-1 Floriana, na RSSSF Floriana 1-4 Sliema Wanderers)
+- 2 jogos em que só a RSSSF (as rodadas) dá a outra casa: fica o mando da matriz da Wikipédia, com a observação no jogo (regra única do mando, PE-T2, decisão do Guilherme, 24/12/2026); ex.: Sliema Wanderers x Floriana (4-1); Hamrun Spartans x Balzan (1-2)
 - RSSSF rodada a rodada: 132 de 132 jogos da matriz com par nela (a data e a rodada, quando ela dá)
 - Marsaxlokk x Hibernians (2004-02-08): fica 1-1 (RSSSF), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da Wikipédia dá 3-2
 - Marsaxlokk x Hamrun Spartans (2003-09-13): fica 3-2 (RSSSF), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da Wikipédia dá 1-1
@@ -706,7 +706,7 @@ Gerado por `python coleta/mlt-1/importar.py`. Pacote em `data/coleta/mlt-1/pacot
 ### 2004/05
 
 - Birkirkara x Lija Athletic: sem data (a RSSSF (malt05.html) dá 05/01/2005 na 17ª rodada, entre jogos de 29/01 e 04/02, e o Lija jogou em 05/01 pela 12ª (Sliema W. 0-1 Lija A.): a data certa não está nas fontes)
-- 1 jogos com o mando das rodadas da RSSSF (a lista dos jogos, que as tabelas da Wikipédia citam); a matriz da Wikipédia os dá na outra casa, com o mesmo resultado (ex.: Sliema Wanderers 2-0 Marsaxlokk, na RSSSF Marsaxlokk 0-2 Sliema Wanderers)
+- 1 jogos em que só a RSSSF (as rodadas) dá a outra casa: fica o mando da matriz da Wikipédia, com a observação no jogo (regra única do mando, PE-T2, decisão do Guilherme, 24/12/2026); ex.: Sliema Wanderers x Marsaxlokk (2-0)
 - RSSSF rodada a rodada: 132 de 132 jogos da matriz com par nela (a data e a rodada, quando ela dá)
 - 1 jogos da matriz sem par datado no ogol ou na RSSSF: ficam sem data (ex.: Birkirkara x Lija Athletic 4-0, Primeira fase)
 - tabela (Grupo do título) da Wikipédia x jogos — Birkirkara tabela [10, 6, 4, 0, 25, 14, 38] jogos [10, 6, 4, 0, 25, 11, 38] (a tabela da RSSSF fecha com os jogos)
@@ -714,7 +714,7 @@ Gerado por `python coleta/mlt-1/importar.py`. Pacote em `data/coleta/mlt-1/pacot
 
 ### 2005/06
 
-- 2 jogos com o mando das rodadas da RSSSF (a lista dos jogos, que as tabelas da Wikipédia citam); a matriz da Wikipédia os dá na outra casa, com o mesmo resultado (ex.: Birkirkara 3-0 Valletta, na RSSSF Valletta 0-3 Birkirkara)
+- 2 jogos em que só a RSSSF (as rodadas) dá a outra casa: fica o mando da matriz da Wikipédia, com a observação no jogo (regra única do mando, PE-T2, decisão do Guilherme, 24/12/2026); ex.: Birkirkara x Valletta (3-0); Mosta x Hamrun Spartans (5-3)
 - RSSSF rodada a rodada: 132 de 132 jogos da matriz com par nela (a data e a rodada, quando ela dá)
 - Sliema Wanderers x Msida Saint-Joseph (2006-03-26): fica 4-1 (RSSSF), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da Wikipédia dá 0-1
 - Sliema Wanderers x Marsaxlokk (2006-04-16): fica 0-1 (RSSSF), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da Wikipédia dá 4-1
@@ -723,7 +723,7 @@ Gerado por `python coleta/mlt-1/importar.py`. Pacote em `data/coleta/mlt-1/pacot
 
 ### 2006/07
 
-- 1 jogos com o mando das rodadas da RSSSF (a lista dos jogos, que as tabelas da Wikipédia citam); a matriz da Wikipédia os dá na outra casa, com o mesmo resultado (ex.: Marsaxlokk 6-1 Birkirkara, na RSSSF Birkirkara 1-6 Marsaxlokk)
+- 1 jogos em que só a RSSSF (as rodadas) dá a outra casa: fica o mando da matriz da Wikipédia, com a observação no jogo (regra única do mando, PE-T2, decisão do Guilherme, 24/12/2026); ex.: Marsaxlokk x Birkirkara (6-1)
 - RSSSF rodada a rodada: 132 de 132 jogos da matriz com par nela (a data e a rodada, quando ela dá)
 - St. George's x Marsa (2006-08-25): fica 0-0 (RSSSF), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da Wikipédia dá 1-5
 - St. George's x Marsaxlokk (2006-10-01): fica 1-5 (RSSSF), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da Wikipédia dá 1-3
@@ -733,7 +733,7 @@ Gerado por `python coleta/mlt-1/importar.py`. Pacote em `data/coleta/mlt-1/pacot
 
 ### 2007/08
 
-- 1 jogos com o mando das rodadas da RSSSF (a lista dos jogos, que as tabelas da Wikipédia citam); a matriz da Wikipédia os dá na outra casa, com o mesmo resultado (ex.: Valletta 2-1 Birkirkara, na RSSSF Birkirkara 1-2 Valletta)
+- 1 jogos em que só a RSSSF (as rodadas) dá a outra casa: fica o mando da matriz da Wikipédia, com a observação no jogo (regra única do mando, PE-T2, decisão do Guilherme, 24/12/2026); ex.: Valletta x Birkirkara (2-1)
 - RSSSF rodada a rodada: 132 de 132 jogos da matriz com par nela (a data e a rodada, quando ela dá)
 - Valletta x Marsaxlokk (2008-04-06): fica 2-1 (RSSSF), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da Wikipédia dá 0-1
 - Valletta x Sliema Wanderers (2008-05-10): fica 0-1 (RSSSF), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da Wikipédia dá 2-1
@@ -760,8 +760,7 @@ Gerado por `python coleta/mlt-1/importar.py`. Pacote em `data/coleta/mlt-1/pacot
 ### 2008/09
 
 - Birkirkara x Valletta (3-1): o ogol dá o jogo na outra casa; fica o mando da matriz da Wikipédia
-- Floriana x Hibernians (0-2): o ogol dá o jogo na outra casa; fica o mando da matriz da Wikipédia
-- 1 jogos com o mando das rodadas da RSSSF (a lista dos jogos, que as tabelas da Wikipédia citam); a matriz da Wikipédia os dá na outra casa, com o mesmo resultado (ex.: Floriana 0-2 Hibernians, na RSSSF Hibernians 2-0 Floriana)
+- Hibernians x Floriana (2-0): mando do ogol e da RSSSF, que concordam; a célula da matriz dá Floriana 0-2 Hibernians
 - RSSSF rodada a rodada: 132 de 132 jogos da matriz com par nela (3ª fonte do placar)
 - ogol: 132 de 132 jogos da matriz com par nele (data, hora, rodada)
 - placar diferente — Birkirkara x Msida Saint-Joseph (2008-09-13): matriz da Wikipédia 2-0, ogol 1-2 (fica a matriz, que fecha melhor com as tabelas)
@@ -783,7 +782,7 @@ Gerado por `python coleta/mlt-1/importar.py`. Pacote em `data/coleta/mlt-1/pacot
 
 ### 2009/10
 
-- 1 jogos com o mando das rodadas da RSSSF (a lista dos jogos, que as tabelas da Wikipédia citam); a matriz da Wikipédia os dá na outra casa, com o mesmo resultado (ex.: Hibernians 1-3 Valletta, na RSSSF Valletta 3-1 Hibernians)
+- Valletta x Hibernians (3-1): mando da nota da matriz da Wikipédia e da RSSSF; a célula da matriz dá Hibernians 1-3 Valletta
 - 3 jogos da RSSSF de clubes com os resultados anulados, fora do pacote: Vittoriosa Stars e Marsaxlokk foram rebaixados no começo da temporada por suborno em jogos de 2008/09 (RSSSF, malt2010.html: "Vittoriosa Stars and Marsaxlokk excluded after start of season and replaced by Msida St. Joseph and Ħamrun Spartans"; os resultados deles foram anulados, e a tabela oficial não os tem)
 - RSSSF rodada a rodada: 132 de 132 jogos da matriz com par nela (3ª fonte do placar)
 - ogol: 132 de 132 jogos da matriz com par nele (data, hora, rodada)

@@ -5,7 +5,8 @@ resultados da Wikipédia (en) de cada fase (as tabelas com os jogos, "show_match
 temporadas têm (1933/34: a tabela de confrontos do artigo). Data, hora, rodada e o código do jogo: o calendário do ogol
 desde 2008/09 e as rodadas da RSSSF de 1995/96 a 2007/08 (e 1992/93, por data e sem o mando), casados pelo par e pelo
 placar dentro de cada fase; com o placar diferente, fica o que fecha melhor com as tabelas publicadas (Wikipédia e RSSSF),
-e o empate fica com a maioria das fontes (a RSSSF é a 3ª fonte). Tabelas publicadas: Wikipédia (ordem oficial, ajustes,
+e o empate fica com a maioria das fontes (a RSSSF é a 3ª fonte). O mando da matriz só muda quando o ogol e a
+RSSSF concordam com a outra casa (REGRA_MANDO). Tabelas publicadas: Wikipédia (ordem oficial, ajustes,
 notas) e RSSSF (malthist.html até 1998/99 e as páginas de temporada desde 1992/93), casadas pelo nome e pelos números.
 As decisões depois da tabela (desempates, Final Four, barragens entre clubes da 1ª divisão): a RSSSF (malthist e as
 páginas de temporada), com a data e o código do ogol e as fichas da Wikipédia. Campeões: RSSSF (maltchamp.html);
@@ -177,6 +178,22 @@ DATA_RSSSF_ERRADA: dict[tuple, str] = {
     ("2004/05", "Birkirkara", "Lija Athletic"): ("a RSSSF (malt05.html) dá 05/01/2005 na 17ª rodada, entre jogos de 29/01 e "
                                                   "04/02, e o Lija jogou em 05/01 pela 12ª (Sliema W. 0-1 Lija A.): a data "
                                                   "certa não está nas fontes"),
+}
+# regra única do mando (PE-T2, decisão do Guilherme, 24/12/2026, com o wal-1 como modelo): o mando da matriz da Wikipédia
+# fica, a não ser que as duas outras fontes (o ogol e a RSSSF) concordem com a outra casa; com uma fonte só contra, fica o
+# da matriz, com a observação no jogo. Até 23/12/2026, as rodadas da RSSSF mudavam o mando sozinhas (91 jogos, 65 em
+# 1997/98); 89 voltam ao mando da matriz e 2 continuam trocados (2008/09, pelo ogol e pela RSSSF; 2009/10, abaixo).
+REGRA_MANDO = ("o mando da matriz da Wikipédia só muda quando as duas outras fontes (o ogol e a RSSSF) concordam com a "
+               "outra casa; com uma fonte só contra, fica o da matriz, com a observação no jogo (regra única do mando, "
+               "PE-T2, decisão do Guilherme, 24/12/2026)")
+# mando de um jogo que não é o da célula da matriz: (temporada, mandante, visitante da matriz) -> motivo e fonte
+CORRECAO_JOGO: dict[tuple, str] = {
+    ("2009/10", "Hibernians", "Valletta"): ("mando da nota da própria matriz da Wikipédia (\"Valletta were assigned as home "
+                                            "team for both Championship Round matches against Hibernians\"), que a RSSSF "
+                                            "(malt2010.html) confirma: a célula Hibernians x Valletta é só o lugar do jogo "
+                                            "na matriz; o ogol dá Hibernians x Valletta. Pela regra única do mando (PE-T2, "
+                                            "decisão do Guilherme, 24/12/2026), a base é a da nota, e uma fonte só contra "
+                                            "não a muda"),
 }
 # jogo do ogol fora do pacote: id -> motivo
 IGNORA_OGOL: dict[str, str] = {}
@@ -819,9 +836,21 @@ def aplicar_externo(t: str, etapas: list[dict], xs: list[dict], fonte: str, pts,
                 au = rsssf_mlt.autores(x["gols_txt"], j["gm"], j["gv"])
                 if au:
                     j["autores_rs"], j["autores_fonte"] = au, "RSSSF"
-            if tipo in ("mando", "mando_placar") and fonte == "RSSSF" and not x.get("matriz"):
-                # o mando das rodadas da RSSSF (a lista dos jogos, com a rodada; a fonte que as tabelas da Wikipédia citam)
+            tp_og = j["ext"].get("ogol", (None, None, None))[2] if fonte == "RSSSF" else None
+            nota_m = CORRECAO_JOGO.get((t, j["m"], j["v"])) if fonte == "RSSSF" else None
+            if (tipo in ("mando", "mando_placar") and fonte == "RSSSF" and not x.get("matriz")
+                    and tp_og not in ("mando", "mando_placar") and not nota_m):
+                # a RSSSF sozinha dá a outra casa: fica o mando da matriz (REGRA_MANDO)
+                j["obs"] = "; ".join(y for y in (j["obs"], f"a RSSSF dá o jogo na outra casa ({x['nm']} x {x['nv']}); fica "
+                                                           f"o mando da matriz da Wikipédia") if y)
+                j["_mando_so_rs"] = f"{j['m']} x {j['v']} ({j['gm']}-{j['gv']})"
+            elif tipo in ("mando", "mando_placar") and fonte == "RSSSF" and not x.get("matriz"):
+                # a outra casa com duas fontes: o ogol e a RSSSF, ou a nota da matriz e a RSSSF (REGRA_MANDO, CORRECAO_JOGO)
                 velho = f"{j['m']} {j['gm']}-{j['gv']} {j['v']}"
+                if j.get("_obs_og_mando"):   # (a observação do ogol, de quando ele estava sozinho, sai)
+                    j["obs"] = "; ".join(y for y in j["obs"].replace(j["_obs_og_mando"], "").split("; ") if y)
+                    if j.get("_ocorr_og_mando") in ocorr:
+                        ocorr.remove(j["_ocorr_og_mando"])
                 j["m"], j["v"], j["nm"], j["nv"], j["gm"], j["gv"] = j["v"], j["m"], j["nv"], j["nm"], j["gv"], j["gm"]
                 if j.get("campo"):
                     j["campo"] = (j["campo"][1], j["campo"][0])
@@ -830,15 +859,26 @@ def aplicar_externo(t: str, etapas: list[dict], xs: list[dict], fonte: str, pts,
                         j["ext"][f_] = (g1, g2, {"igual": "mando", "mando": "igual", "placar": "mando_placar",
                                                  "mando_placar": "placar"}.get(tp, tp))
                 j["ext"][fonte] = (x["gm"], x["gv"], "igual" if tipo == "mando" else "placar")
-                j["obs"] = "; ".join(y for y in (j["obs"], f"mando das rodadas da RSSSF (a matriz da Wikipédia dá {velho}, na "
-                                                           f"outra casa)") if y)
+                if nota_m:
+                    o_ = (f"mando da nota da matriz da Wikipédia e das rodadas da RSSSF (a célula da matriz dá {velho}, que é só "
+                          f"o lugar do jogo nela)")
+                else:
+                    o_ = f"mando do ogol e das rodadas da RSSSF, que concordam (a matriz da Wikipédia dá {velho}, na outra casa)"
+                j["obs"] = "; ".join(y for y in (j["obs"], o_) if y)
+                if j["ext"].get("ogol", (None, None, None))[2] in ("mando", "mando_placar"):   # (o ogol fica sozinho contra)
+                    j["obs"] = "; ".join(y for y in (j["obs"], "o ogol dá o jogo na outra casa; fica o mando da nota da "
+                                                               "matriz e da RSSSF (regra única do mando, decisão do "
+                                                               "Guilherme, 24/12/2026)") if y)
                 n_dif += 1
                 j["_mando_rs"] = velho
             elif tipo in ("mando", "mando_placar"):
-                j["obs"] = "; ".join(y for y in (j["obs"], f"{'o' if fonte == 'ogol' else 'a'} {fonte} dá o jogo na outra casa ({x['nm']} x {x['nv']}); fica "
-                                                           f"o mando da matriz da Wikipédia") if y)
+                o_ = (f"{'o' if fonte == 'ogol' else 'a'} {fonte} dá o jogo na outra casa ({x['nm']} x {x['nv']}); fica "
+                      f"o mando da matriz da Wikipédia")
+                j["obs"] = "; ".join(y for y in (j["obs"], o_) if y)
                 ocorr.append(f"{j['m']} x {j['v']} ({j['gm']}-{j['gv']}): {'o' if fonte == 'ogol' else 'a'} {fonte} dá o jogo na outra casa; fica o mando da "
                              f"matriz da Wikipédia")
+                if fonte == "ogol":   # (sai, se a RSSSF concordar com o ogol: REGRA_MANDO)
+                    j["_obs_og_mando"], j["_ocorr_og_mando"] = o_, ocorr[-1]
             if tipo == "placar":
                 n_dif += 1
         for j in sem_j:
@@ -1294,11 +1334,16 @@ def main() -> None:
                         j["obs"] = "; ".join(y for y in (j["obs"], f"sem data: {DATA_RSSSF_ERRADA[k_]}") if y)
                         j["data"] = None
             mando_rs = [j for e in etapas for j in e["jogos"] if j.get("_mando_rs")]
-            if mando_rs:
-                ocorr[t].append(f"{len(mando_rs)} jogos com o mando das rodadas da RSSSF (a lista dos jogos, que as tabelas da "
-                                f"Wikipédia citam); a matriz da Wikipédia os dá na outra casa, com o mesmo resultado (ex.: "
-                                f"{mando_rs[0]['_mando_rs']}, na RSSSF {mando_rs[0]['m']} {mando_rs[0]['gm']}-"
-                                f"{mando_rs[0]['gv']} {mando_rs[0]['v']})")
+            for j in mando_rs:
+                ocorr[t].append(f"{j['m']} x {j['v']} ({j['gm']}-{j['gv']}): mando "
+                                + ("da nota da matriz da Wikipédia e da RSSSF" if CORRECAO_JOGO.get((t, j["v"], j["m"]))
+                                   else "do ogol e da RSSSF, que concordam")
+                                + f"; a célula da matriz dá {j['_mando_rs']}")
+            so_rs = [j["_mando_so_rs"] for e in etapas for j in e["jogos"] if j.get("_mando_so_rs")]
+            if so_rs:
+                ocorr[t].append(f"{len(so_rs)} jogos em que só a RSSSF (as rodadas) dá a outra casa: fica o mando da matriz da "
+                                f"Wikipédia, com a observação no jogo (regra única do mando, PE-T2, decisão do Guilherme, "
+                                f"24/12/2026); ex.: " + "; ".join(so_rs[:4]))
             if sem_mando:   # (1992/93: sem o mando; a data pelo par sem ordem e pelo placar)
                 n_ = 0
                 for x in sem_mando:
@@ -1725,12 +1770,12 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "saber quem caiu em 2025/26;",
         "- RSSSF (tablesm): as tabelas finais de 1909/10 a 1998/99 e os desempates (malthist.html); as páginas de temporada "
         "desde 1992/93 (as tabelas; as rodadas de 1995/96 a 2024/25, com a data desde 1998/99 e sem 2010/11 e 2011/12, que "
-        "dão a data e a rodada antes do ogol, o mando e o 3º placar; os autores dos gols de 2004/05; as decisões depois da "
+        "dão a data e a rodada antes do ogol, a 2ª fonte do mando e o 3º placar; os autores dos gols de 2004/05; as decisões depois da "
         "tabela); a lista de campeões (maltchamp.html) e a de artilheiros (malttops.html).", "",
         "**Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela "
         "calculada dos jogos. Placar da matriz diferente do ogol ou da RSSSF: fica o que fecha melhor com as tabelas da fase; "
-        "no empate, o das mais fontes; a matriz incompleta (2014/15, 2025/26) ganha os jogos que faltam pelo ogol. O mando "
-        "das rodadas da RSSSF (a lista dos jogos, que as tabelas da Wikipédia citam) vale sobre o da matriz; o do ogol, não. "
+        "no empate, o das mais fontes; a matriz incompleta (2014/15, 2025/26) ganha os jogos que faltam pelo ogol. Mando: "
+        f"{REGRA_MANDO}; a nota da própria matriz conta como a base (2009/10, Hibernians x Valletta). "
         "Antes de 1992/93, quando os jogos da matriz não fecham com as tabelas publicadas (e as duas concordam), a "
         "classificação final fica com os números publicados, com a observação na linha. As fases finais de 1999/2000 a "
         "2015/16 começam com a metade dos pontos da 1ª fase (arredondada para cima): é regulamento, e a classificação final "

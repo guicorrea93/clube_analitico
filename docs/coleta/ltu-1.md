@@ -4,7 +4,7 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 
 **Edições:** 56, de 1922 a 2026: os títulos da Lituânia independente na lista da RSSSF ("as independent state"). O campeonato de 1922 a 1938/39 (a liga de Kaunas em 1922 e 1923; grupos regionais e final de 1924 a 1930 e em 1935; liga nacional nos outros anos; "1937" é a 1ª temporada de outono a primavera, como na RSSSF) e o de desde 1990 (1990 com a Aukščiausioji lyga e o mata-mata de 8; outono-primavera de 1991/92 a 1998/99; o outono de transição de 1999; ano civil desde 2000). Ficam de fora 1939/40 (abandonada), 1941 e 1943/44 (incompletas), 1942 e 1942/43 (guerra), a liga da RSS da Lituânia (1945-1989), o grupo B de 1996/97 (2º nível pela RSSSF), as barragens com a I Lyga e 2027.
 
-**Total:** 5719 jogos (4824 com data, 5123 com rodada), 15700 gols, 119 clubes, 35 gols com autor (o mata-mata de 1990, pela Wikipédia em lituano). Sem a ESPN e sem o football-data (não têm a liga lituana): sem cartões. De 1922 a 1938/39, só as tabelas finais e os placares das finais, dos desempates e dos jogos regionais sem tabela.
+**Total:** 5719 jogos (4824 com data, 5123 com rodada), 15700 gols, 120 clubes, 35 gols com autor (o mata-mata de 1990, pela Wikipédia em lituano). Sem a ESPN e sem o football-data (não têm a liga lituana): sem cartões. De 1922 a 1938/39, só as tabelas finais e os placares das finais, dos desempates e dos jogos regionais sem tabela.
 
 **Fontes:**
 - ogol (zerozero, "liga-lituana"): base dos jogos desde 2005, com data, hora e rodada (as edições de 1990 a 2004 vêm vazias; 2007 sem a rodada, que fica a da RSSSF); calendários em `data/cache/ogol-ltu-1/`;
@@ -161,11 +161,11 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 - Šaulys Ukmergė 4-0 Sparta Ukmergė: jogo do grupo de Ukmergė (RSSSF, litohist.html; sem data, sem o local e sem o mando: a ordem é a da RSSSF)
 - Džiugas Telšiai 3-1 Šaulys Seda: jogo do grupo de Žemaitija (RSSSF, litohist.html; sem data, sem o local e sem o mando: a ordem é a da RSSSF)
 - Kovas Kaunas 3-0 MSK Kaunas: final do grupo de Kaunas; W.O.: vitória dada ao Kovas Kaunas ("+:-" na RSSSF; o 3-0 é o placar do pacote para o W.O.; em campo, 2:1) (RSSSF, litohist.html; sem data, sem o local e sem o mando: a ordem é a da RSSSF)
-- Kareda Kaunas 3-1 Džiugas Telšiai: oitavas de final (RSSSF, litohist.html; sem data, sem o local e sem o mando: a ordem é a da RSSSF)
+- Sakalas Šiauliai 3-1 Džiugas Telšiai: oitavas de final (RSSSF, litohist.html; sem data, sem o local e sem o mando: a ordem é a da RSSSF)
 - Šaulys Ukmergė 5-0 Orija Kalvarija: quartas de final (RSSSF, litohist.html; sem data, sem o local e sem o mando: a ordem é a da RSSSF)
-- Kareda Kaunas 3-0 Šaulys Panevėžys: quartas de final; W.O.: vitória dada ao Kareda Kaunas ("+:-" na RSSSF; o 3-0 é o placar do pacote para o W.O.) (RSSSF, litohist.html; sem data, sem o local e sem o mando: a ordem é a da RSSSF)
+- Sakalas Šiauliai 3-0 Šaulys Panevėžys: quartas de final; W.O.: vitória dada ao Sakalas Šiauliai ("+:-" na RSSSF; o 3-0 é o placar do pacote para o W.O.) (RSSSF, litohist.html; sem data, sem o local e sem o mando: a ordem é a da RSSSF)
 - Kovas Kaunas 6-2 Šaulys Ukmergė: semifinal (RSSSF, litohist.html; sem data, sem o local e sem o mando: a ordem é a da RSSSF)
-- KSS Klaipėda 7-0 Kareda Kaunas: semifinal (RSSSF, litohist.html; sem data, sem o local e sem o mando: a ordem é a da RSSSF)
+- KSS Klaipėda 7-0 Sakalas Šiauliai: semifinal (RSSSF, litohist.html; sem data, sem o local e sem o mando: a ordem é a da RSSSF)
 - Kovas Kaunas 3-2 KSS Klaipėda: final (RSSSF, litohist.html; sem data, sem o local e sem o mando: a ordem é a da RSSSF)
 - o grupo de Kaunas acabou com o Kovas e o MSK empatados em pontos, e o Kovas ganhou a final do grupo (2:1 em campo e a vitória dada a ele, "(2:1) +:-" na RSSSF); a vitória do Sakalas sobre o Šaulys Panevėžys nas quartas foi por W.O. ("+:-")
 
@@ -277,8 +277,9 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 
 ### 2000
 
-- a Wikipédia marca o Kareda e o Polonija como rebaixados: os dois foram excluídos por serem times-satélite do FBK Kaunas e do Žalgiris (RSSSF, lito01.html); o Kareda está em 2001 porque o "Sakalas Šiauliai" de 2001 a 2003 tem, na Wikipédia, o artigo do FK Kareda (identidade 1), embora a RSSSF diga que é o Klevas Šiauliai renomeado ("Klevas (renamed Sakalas) Siauliai")
+- a Wikipédia marca o Kareda e o Polonija como rebaixados: os dois foram excluídos por serem times-satélite do FBK Kaunas e do Žalgiris (RSSSF, lito01.html), o que não é queda em campo (D-18); o "Sakalas Šiauliai" de 2001 a 2003 fica com chave própria, separado do FK Kareda (PE-29, decisão do Guilherme, 24/12/2026): o link redireciona para o FC Šiauliai, a nota do topo desse artigo o manda para o FK Kareda e a RSSSF diz que é o Klevas Šiauliai renomeado ("Klevas (renamed Sakalas) Siauliai")
 - RSSSF rodada a rodada: 178 de 180 jogos da matriz com a rodada (178 com a data)
+- Kareda Kaunas não está na temporada seguinte, mas não caiu: foi excluído por ser time-satélite do FBK Kaunas (RSSSF, lito01.html: "Kareda Kaunas and Polonija Vilnius were not anymore eligible to play as being farm clubs of FBK Kaunas and Zalgiris Vilnius"); a exclusão não é queda em campo (D-18)
 - Polonia Wilno não está na temporada seguinte, mas não caiu: ganhou a barragem para ficar na 1ª divisão (RSSSF, lito00.html: "Inkaras and Polonija remain at 1st level"), mas foi excluído por ser time-satélite do Žalgiris (lito01.html: "Kareda Kaunas and Polonija Vilnius were not anymore eligible to play as being farm clubs of FBK Kaunas and Zalgiris Vilnius"); não caiu em campo (D-18)
 - rebaixados (Banga Gargždai) diferentes da marca da Wikipédia (Banga Gargždai, Kareda Kaunas, Polonia Wilno)
 
@@ -487,9 +488,10 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 
 ## Identidade dos clubes
 
-- Cadastro em `coleta/comum-europa/clubes_ltu.py` (identidade 1, Guilherme, 23/12/2026): um clube por artigo da Wikipédia (em inglês), seguindo os redirecionamentos de 23/12/2026 (o Žalgiris de 1947 e o refundado em 2009 num só; o Banga Kaunas, o FK Kaunas e o Žalgiris Kaunas de 1999 com o FBK Kaunas; o Granitas e o Aras com o Atlantas; o Sakalas, o Kareda-Sakalas e o Kareda com o FK Kareda; o Elektronas e o Tauras-Karšuva com o Tauras Tauragė; o Jovaras com o FK Mažeikiai, separado do ROMAR Mažeikiai; o Snaigė com o Dainava Alytus; o Spyris com o Kauno Žalgiris; o FK Trakai com o Riteriai; o Ardena e o Polonija com o Polonia Wilno). O link "Sakalas Šiauliai" vai para o FC Šiauliai, cujo artigo é o do clube de 2004 a 2016 e manda o de 1935 a 2003 para o FK Kareda: fica com o FK Kareda; o "Tauras Šiauliai" (1990 a 1991/92) fica à parte.
+- Cadastro em `coleta/comum-europa/clubes_ltu.py` (identidade 1, Guilherme, 23/12/2026): um clube por artigo da Wikipédia (em inglês), seguindo os redirecionamentos de 23/12/2026 (o Žalgiris de 1947 e o refundado em 2009 num só; o Banga Kaunas, o FK Kaunas e o Žalgiris Kaunas de 1999 com o FBK Kaunas; o Granitas e o Aras com o Atlantas; o Sakalas de 1991 a 1994/95, o Kareda-Sakalas e o Kareda com o FK Kareda; o Elektronas e o Tauras-Karšuva com o Tauras Tauragė; o Jovaras com o FK Mažeikiai, separado do ROMAR Mažeikiai; o Snaigė com o Dainava Alytus; o Spyris com o Kauno Žalgiris; o FK Trakai com o Riteriai; o Ardena e o Polonija com o Polonia Wilno). O "Tauras Šiauliai" (1990 a 1991/92) fica à parte.
+- O "Sakalas Šiauliai" de antes da guerra (1935 e 1937/38) e o de 2001 a 2003 (o link "Sakalas Šiauliai") têm chave própria (PE-29, decisão do Guilherme, 24/12/2026: separar), porque as fontes discordam: o link redireciona para o FC Šiauliai, cujo artigo é o do clube de 2004 a 2016; a nota do topo desse artigo manda o clube de 1935 a 2003 para o FK Kareda; a RSSSF (lito01.html) diz que o de 2001 é o Klevas Šiauliai renomeado. Até 23/12/2026 ficava com o FK Kareda. Com a troca, o Kareda não está em 2001: a exclusão de 2000 (time-satélite) não é queda (D-18).
 - Times B e satélites que jogaram a mesma liga que o principal ficam à parte (LFLS Kaunas II, Spielvereinigung Klaipėda II, Žalgiris-2, Žalgiris-Volmeta).
-- Renomeações que a RSSSF dá como o mesmo clube e a Wikipédia separa (identidade 1; os clubes não caem na troca): o FK Mažeikiai (Jovaras) e o ROMAR Mažeikiai (1992/93); o Žalgiris-2, o Žalgiris-Volmeta (1996/97) e o Geležinis Vilkas (1997/98), que voltou a ser Žalgiris-2 em 1998/99; o Lokomotyvas Vilnius e o Ardena (Polonia Wilno, desde a 4ª rodada de 1999). O "Sakalas Šiauliai" de 2001 a 2003 fica com o FK Kareda (Wikipédia), mas a RSSSF diz que é o Klevas Šiauliai renomeado.
+- Renomeações que a RSSSF dá como o mesmo clube e a Wikipédia separa (identidade 1; os clubes não caem na troca): o FK Mažeikiai (Jovaras) e o ROMAR Mažeikiai (1992/93); o Žalgiris-2, o Žalgiris-Volmeta (1996/97) e o Geležinis Vilkas (1997/98), que voltou a ser Žalgiris-2 em 1998/99; o Lokomotyvas Vilnius e o Ardena (Polonia Wilno, desde a 4ª rodada de 1999).
 - Nas fontes sem link (ogol, RSSSF), o código do ogol e os padrões do cadastro; os nomes curtos da RSSSF entre os clubes da temporada (`nome_rs_curto`, RSSSF_NOMES por temporada).
 - Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.
 

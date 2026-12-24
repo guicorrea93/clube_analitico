@@ -49,6 +49,9 @@ from wiki_tabela import tabelas as wiki_tabelas  # noqa: E402
 
 PACOTE = DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / "fin-1.md"
+# nome de exibição -> chave do cadastro (PE-T3, decisão do Guilherme, 24/12/2026: o pacote mostra o nome curto, "HJK",
+# e a chave fica "Helsingin Jalkapalloklubi"; ver EXIBICAO em clubes_fin.py): para o que o importador lê de volta do pacote
+CHAVE_DE_EXIBICAO = {clubes.exibicao(k): k for k in clubes.CLUBES}
 OSLO = ZoneInfo("Europe/Helsinki")   # fuso dos jogos (o nome vem do importador do nor-1)
 LONDRES = ZoneInfo("Europe/London")
 DOIS, TRES = (2, 1, 0), (3, 1, 0)
@@ -1766,7 +1769,8 @@ def jogos_copa(t: str, arquivos: list[Path], ocorr: list[str], nomes: dict, so_s
                 venc = j["m"] if j["negrito"] == "a" else j["v"]
                 j["especial"], j["vencedor"] = "wo", venc
                 txt_ = (j.get("texto") or "").strip()
-                j["obs"] = "; ".join(x for x in (j["obs"], f"vitória de {venc} sem jogo (W.O.; no artigo: "
+                j["obs"] = "; ".join(x for x in (j["obs"], f"vitória de {clubes.exibicao(venc)} sem jogo (W.O.; "
+                                                 f"no artigo: "
                                                  f"\"{txt_ or 'luovutus'}\")") if x)
             else:
                 j["especial"] = "n/p"
@@ -2244,7 +2248,8 @@ def main() -> None:
     linhas_rel += montar_copa(tab, nomes, ocorr, camp_rs)
     linhas_rel += montar_fase_final(tab, nomes, ocorr, camp_rs)
     # (a temporada seguinte de 1943/44 é a liga interna da SPL de 1945, os dois grupos da primavera)
-    clubes_de["1945"] = {x["clube"] for x in tab["tabelas_publicadas"]
+    # (o pacote tem o nome de exibição, PE-T3: de volta à chave)
+    clubes_de["1945"] = {CHAVE_DE_EXIBICAO.get(x["clube"], x["clube"]) for x in tab["tabelas_publicadas"]
                          if x["temporada"] == "1945" and x["fase"] == "Liga interna da SPL"}
 
     for t in LIGA:
@@ -3323,7 +3328,7 @@ def main() -> None:
             jogos = jogos_r
 
         # ---- edição, fases, conferência
-        pun = "; ".join(f"{c} {v:+d} pontos" for c, v in punicao.items())
+        pun = "; ".join(f"{clubes.exibicao(c)} {v:+d} pontos" for c, v in punicao.items())   # nome de exibição (PE-T3)
         metade = t in METADE
         obs_ed = [x for x in (
             f"punições: {pun}" if pun else "",
@@ -3406,8 +3411,8 @@ def main() -> None:
               f"campeão {campeao or '—'}", flush=True)
 
     for x in tab["classificacao_final"]:   # quem só está nas tabelas (a seleção de 1953, sem jogos): o nome da Wikipédia
-        if x["clube"] not in nomes:
-            nomes[x["clube"]][f"wikipedia:{x['clube']}"].add(x["temporada"])
+        if CHAVE_DE_EXIBICAO.get(x["clube"], x["clube"]) not in nomes:   # (o pacote tem o nome de exibição, PE-T3)
+            nomes[CHAVE_DE_EXIBICAO.get(x["clube"], x["clube"])][f"wikipedia:{x['clube']}"].add(x["temporada"])
     if set(CORRIGE_MATRIZ) - USADOS_MATRIZ:
         raise SystemExit(f"correção de placar da matriz sem o jogo: {sorted(set(CORRIGE_MATRIZ) - USADOS_MATRIZ)}")
     for c, (cidade, pais) in sorted(clubes.CLUBES.items()):
@@ -3429,6 +3434,18 @@ def main() -> None:
                 a["clube"] = clubes.exibicao(alt[0])
     gravar(PACOTE, COMPETICAO, tab)
     relatorio(linhas_rel, ocorr, tab, criterios, mapa_espn)
+
+
+_CHAVE_LONGA = re.compile(r"(?<![\w-])(" + "|".join(re.escape(k) for k in sorted(clubes.EXIBICAO, key=len, reverse=True))
+                          + r")(?![\w-])")
+
+
+def exibir_texto(s: str) -> str:
+    """As ocorrências do relatório com o nome de exibição no lugar da chave (PE-T3, decisão do Guilherme, 24/12/2026:
+    "Helsingin Jalkapalloklubi" -> "HJK"), fora dos trechos entre aspas duplas (citações das fontes ficam como estão)."""
+    partes = re.split(r'("[^"]*")', s)
+    return "".join(p if p.startswith('"') else _CHAVE_LONGA.sub(lambda m: clubes.exibicao(m.group(1)), p)
+                   for p in partes)
 
 
 def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
@@ -3491,7 +3508,7 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         out.append(f"| {t} | {n} | {j} | {g} | {au} | {ok} / {dv} | {camp} | {pun or '—'} |")
     out += ["", "## Conferência e ocorrências, temporada a temporada", ""]
     for t, *_ in sorted(linhas, key=lambda x: TEMPORADAS_ORDEM[x[0]]):
-        out += [f"### {t}", ""] + [f"- {o}" for o in ocorr.get(t, []) or ["sem ocorrências"]] + [""]
+        out += [f"### {t}", ""] + [f"- {exibir_texto(o)}" for o in ocorr.get(t, []) or ["sem ocorrências"]] + [""]
     out += [
         "## Identidade dos clubes", "",
         "- Cadastro em `coleta/comum-europa/clubes_fin.py` (identidade 1, Guilherme, 23/12/2026): um clube por artigo da "
@@ -3507,7 +3524,11 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "KooTeePee até 2008 e o KTP desde 2015).",
         "- Nas fontes sem link (ogol, RSSSF, football-data), o código do ogol e os padrões do cadastro (`OGOL`, `NOMES`, "
         "`PADROES`); os nomes curtos das rodadas da RSSSF entre os clubes da temporada (`nome_rs_curto`).",
-        "- Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.", "",
+        "- Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.",
+        "- Nome de exibição (PE-T3, decisão do Guilherme, 24/12/2026, como na isl-1): os clubes de nome por extenso "
+        "aparecem com o nome curto de uso comum, o que o artigo da Wikipédia (em inglês) dá ou, sem ele, o das tabelas da "
+        "Wikipédia; a chave do cadastro não muda (`EXIBICAO` em `clubes_fin.py`): "
+        + "; ".join(f"{k} -> {v}" for k, v in clubes.EXIBICAO.items()) + ".", "",
         "## O que não deu para coletar", "",
         "- **Datas de 1930 a 1990 e de 1993 a 1997:** a matriz não tem as datas e a RSSSF só tem as tabelas (fora os "
         "desempates e o mata-mata de 1984, 1985 e 1990, sem data); 1911, 1915 e a copa de 1945 também sem data.",

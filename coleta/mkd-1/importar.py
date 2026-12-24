@@ -124,6 +124,11 @@ NAO_REBAIXADOS: dict[tuple, str] = {
     ("2024/25", "Gostivari"): _SAIU_2025, ("2024/25", "Voska Sport"): _SAIU_2025,
 }
 REBAIXADOS_SEM_SEGUINTE: dict[str, tuple[set, str]] = {}
+# observação a mais na linha da classificação: (temporada, clube) -> texto (com o motivo e a fonte)
+_VARDAR_2011 = ("caiu em campo (11º; RSSSF, fyrom2011.html: \"Relegated\") e ficou na 1ª divisão com a vaga do Miravci, "
+                "comprada por fusão (RSSSF: \"Miravci sold their place to Vardar through a complicated merger procedure\"); "
+                "fica sem a marca de rebaixado (fusão não é queda: D-18, regra PE-T5; decisão do Guilherme de 24/12/2026)")
+OBS_LINHA: dict[tuple, str] = {("2010/11", "Vardar"): _VARDAR_2011}
 # temporadas em que "rebaixado" é a marca da Wikipédia
 REBAIXADOS_PELA_MARCA: set = set()
 # a linha da tabela publicada (a da Wikipédia) no lugar dos números dos jogos: temporada -> (clubes, motivo)
@@ -168,8 +173,8 @@ EXPLICACOES: dict[str, list[str]] = {
                 "dissolved\"): a liga teve 11 clubes, em três turnos (30 jogos cada)"],
     "2010/11": ["o Vardar caiu em campo (11º; RSSSF: \"Relegated\") e ficou na 1ª divisão com a vaga do Miravci, que subiu "
                 "da 2ª e a vendeu por uma fusão (RSSSF, fyrom2011.html: \"Miravci sold their place to Vardar through a "
-                "complicated merger procedure\"); pela regra (rebaixado = quem não está na temporada seguinte), ele fica "
-                "sem a marca de rebaixado"],
+                "complicated merger procedure\"); fica sem a marca de rebaixado, com a observação na linha dele (fusão "
+                "não é queda: D-18, regra PE-T5; decisão do Guilherme de 24/12/2026)"],
     "2019/20": ["temporada parada depois da 23ª rodada (de 36) pela covid-19 e encerrada em 04/06/2020, sem campeão (RSSSF) e "
                 "sem rebaixamento; segundo a Wikipédia, a federação deu o título ao Vardar (12 títulos na Wikipédia, 11 na "
                 "RSSSF); fica como na RSSSF (escopo A, Guilherme, 23/12/2026)"],
@@ -210,6 +215,8 @@ EDICAO_NOTA: dict[str, str] = {
                 "abandonment\", descrita como \"frozen\" em 26/06/2020); segundo a Wikipédia (o artigo da temporada, a lista "
                 "de campeões e o da liga), a federação deu o título ao Vardar; o Sileks foi à Liga dos Campeões, porque o "
                 "Vardar não tinha a licença da UEFA (RSSSF)"),
+    "2010/11": ("o Vardar caiu em campo (11º) e ficou na 1ª divisão com a vaga do Miravci, comprada por fusão (RSSSF, "
+                "fyrom2011.html); sem a marca de rebaixado (decisão do Guilherme de 24/12/2026)"),
 }
 # jogos anulados que ficam fora do pacote, como na tabela oficial (o placar em itálico na matriz da Wikipédia): temporada
 # -> o que houve e a fonte
@@ -2897,6 +2904,8 @@ def main() -> None:
                 obs.append(PONTOS_OFICIAIS[(t, c)][1])
             if (t, c) in PUNICAO_DEVOLVIDA:
                 obs.append(PUNICAO_DEVOLVIDA[(t, c)])
+            if (t, c) in OBS_LINHA:
+                obs.append(OBS_LINHA[(t, c)])
             tab["classificacao_final"].append({
                 "temporada": t, "posicao": pos, "clube": clubes.exibicao(c), "jogos": j_, "vitorias": v_, "empates": e_,
                 "derrotas": d_, "gols_pro": gp, "gols_contra": gc, "pontos": p + aj, "ajuste_pontos": aj,

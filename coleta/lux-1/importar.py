@@ -6,11 +6,12 @@ existe (e as tabelas com os jogos de 1910/11 e 1911/12); de 1999/2000 a 2025/26,
 hora, rodada e o código do jogo: o calendário do ogol desde 2006/07 e as rodadas da RSSSF (as páginas de temporada de
 1910/11 a 1915/16 e desde 1996/97), casados pelo par e pelo placar dentro de cada fase; com o placar diferente, fica o que
 fecha melhor com as tabelas publicadas (Wikipédia e RSSSF), e o empate fica com a maioria das fontes (a RSSSF é a 3ª fonte
-desde 1999/2000). Tabelas publicadas: Wikipédia (ordem oficial, ajustes, notas) e RSSSF (luxhist.html até 1998/99 e as
-páginas de temporada desde 1999/2000), casadas pelo nome e pelos números. Os desempates (título e queda entre clubes da 1ª
-divisão), o mata-mata do título de 1914/15 e a Coupe de la Libération de 1944/45: a RSSSF (luxhist.html), conferida com
-as chaves da Wikipédia. Campeões: RSSSF (luxchamp.html); artilheiros: RSSSF (luxtops.html, desde 1987/88); autores
-dos gols: as rodadas da RSSSF (2004/05 a 2009/10).
+desde 1999/2000). 1909/10: os jogos conhecidos das rodadas da RSSSF (lux1910.html, com as datas; decisão do Guilherme,
+24/12/2026), com a classificação pela tabela (os jogos não são todos). Tabelas publicadas: Wikipédia (ordem oficial,
+ajustes, notas) e RSSSF (luxhist.html até 1998/99 e as páginas de temporada desde 1999/2000), casadas pelo nome e pelos
+números. Os desempates (título e queda entre clubes da 1ª divisão), o mata-mata do título de 1914/15 e a Coupe de la
+Libération de 1944/45: a RSSSF (luxhist.html), conferida com as chaves da Wikipédia. Campeões: RSSSF (luxchamp.html);
+artilheiros: RSSSF (luxtops.html, desde 1987/88); autores dos gols: as rodadas da RSSSF (2004/05 a 2009/10).
 Sem a ESPN e sem o football-data (não têm a liga).
 
 Uso: python coleta/lux-1/importar.py
@@ -1308,9 +1309,10 @@ def artilheiros(ocorr, clubes_da: dict) -> list[dict]:
 # ------------------------------------------------------------------ formato
 TURNOS = {1: "turno único", 2: "turno e returno", 3: "três turnos", 4: "quatro turnos"}
 FORMATO: dict[str, str] = {
-    "1909/10": ("pontos corridos (9 clubes inscritos, 6 até o fim: o Sporting, o Chiers e o Sparta desistiram, e os "
-                "resultados deles foram anulados); sem jogos (só a tabela final da RSSSF, \"based on available data\", sem os "
-                "gols) e o jogo final da última rodada (Racing 3-2 US Hollerich, 05/05/1910)"),
+    "1909/10": ("jogos incompletos; pontos corridos (9 clubes inscritos, 6 até o fim: o Sporting, o Chiers e o Sparta "
+                "desistiram, e os resultados deles foram anulados); os jogos conhecidos entre os 6, com as datas (RSSSF, "
+                "lux1910.html), até o jogo final da última rodada (Racing 3-2 US Hollerich, 05/05/1910); a classificação é "
+                "a tabela final da RSSSF (\"based on available data\", sem os gols)"),
     "1914/15": ("cinco séries regionais em turno e returno (2 ou 3 clubes) por causa da guerra; depois, os jogos do título "
                 "entre os vencedores das séries e a final, em jogo único"),
     "1944/45": ("sem liga, por causa da guerra: séries regionais (sem os jogos nas fontes), a qualificação (Centro e Bassin "
@@ -1362,20 +1364,154 @@ def formato_edicao(t: str, etapas: list[dict], jogos: list[dict], pts) -> str:
 
 
 # ------------------------------------------------------------------ edições especiais
+# 1909/10: os jogos conhecidos da página da RSSSF (lux1910.html, Division A), com as datas, além da tabela e do jogo final
+# (decisão do Guilherme, 24/12/2026: PE-31 em docs/coleta/pendencias-europa.md). Nomes das rodadas -> chave (None: os que
+# desistiram, com os resultados anulados, fora do pacote como em 1910/11)
+NOMES_1910: dict[str, str | None] = {
+    "Racing-Club Luxembourg": "Racing Club Luxembourg", "US Hollerich": "US Hollerich Bonnevoie",
+    "Jeunesse Echternach": "Jeunesse Echternach", "Jeunesse de la Frontière": "Jeunesse Esch", "US Rumelange": "Rumelange",
+    "The National Esch": "The National Esch",
+    "Sporting-Club Luxembourg": None, "Chiers Rodange": None, "Sparta Dudelange": None}
+# o W.O. de 1909/10 entre os que terminaram ("w/o" nas rodadas): (mandante, visitante) -> (gols do pacote, gols de campo que
+# as tabelas contam, motivo), como os W.O. sem gols do AWD
+WO_1910: dict[tuple, tuple] = {
+    ("US Hollerich Bonnevoie", "The National Esch"): (
+        (3, 0), (0, 0), "vitória dada ao US Hollerich, sem gols: o National apareceu sem as licenças, e os dois jogaram um "
+                        "amistoso (4-0) no lugar (RSSSF, lux1910.html: \"awarded to Hollerich, National appeared without "
+                        "licenses; a friendly (4-0) was played instead\"; na matriz: \"w/o: walkover win home team (no goals "
+                        "awarded)\")"),
+}
+# as linhas das rodadas sem jogo (não entram): código da RSSSF -> (singular, plural)
+SEM_JOGO_1910 = {"ppd": ("adiamento (\"ppd\"; o jogo remarcado, quando houve, está na data nova)",
+                         "adiamentos (\"ppd\"; o jogo remarcado, quando houve, está na data nova)"),
+                 "abd": ("jogo abandonado e anulado (\"abd\": Rumelange x Jeunesse de la Frontière, 19/12/1909)",
+                         "jogos abandonados e anulados (\"abd\")"),
+                 "n/p": ("jogo não disputado (\"n/p\")", "jogos não disputados (\"n/p\")"),
+                 "-": ("jogo sem resultado conhecido (\"-\")", "jogos sem resultado conhecido (\"-\")")}
+
+
+def nota_1910(nota: str) -> str:
+    """A nota da rodada ("[refixtured from Dec 26]") em português, com o texto da RSSSF."""
+    m_ = re.match(r"^refixtured from ([A-Z][a-z]{2}) (\d{1,2})$", nota)
+    if m_:
+        d = _data_1910(m_.group(1), m_.group(2))
+        return f"jogo remarcado: era de {d[8:]}/{d[5:7]}/{d[:4]} (RSSSF: \"{nota}\")"
+    return f"RSSSF: {nota}"
+
+
+def _data_1910(mes: str, dia: str) -> str:
+    m = {x: i for i, x in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1)}[mes]
+    return f"{1909 if m >= 7 else 1910}-{m:02d}-{int(dia):02d}"
+
+
+def jogos_1910(cs: set, ocorr: list[str]) -> list[dict]:
+    """Os jogos da Division A em lux1910.html entre os 6 que terminaram: "Round 3 [Dec 26]" (ou "Round 4" e depois "[Jan
+    1]") e, depois da 7ª rodada, só os blocos de data ("[Jan 30]"); o jogo: "US Hollerich              3-0 US Rumelange".
+    Placar: entra; "bt": vitória sem placar conhecido (vit_m/vit_v); "w/o": W.O. (WO_1910); "abd", "ppd", "n/p" e "-":
+    não entram (contados no relatório)."""
+    txt = rsssf_lux.texto(DADOS / "rsssf" / "lux1910.html")
+    i0 = txt.find("\nDivision A\n\nParticipants")
+    i1 = txt.find("\nCross-Table (known results", i0)
+    if i0 < 0 or i1 < 0:
+        raise SystemExit("1909/10: a Division A não está onde se espera em lux1910.html")
+    res, fora, sem = [], 0, Counter()
+    rod = data = None
+    for l in txt[i0:i1].split("\n"):
+        if not l.strip() or l[0].isspace():   # (tabelas, notas de duas linhas, escalações, o amistoso de 03/04)
+            continue
+        m_ = re.match(r"^Round (\d+)\s*(?:\[([A-Z][a-z]{2}) (\d{1,2})\])?\s*$", l)
+        if m_:
+            rod = int(m_.group(1))
+            data = _data_1910(m_.group(2), m_.group(3)) if m_.group(2) else None
+            continue
+        m_ = re.match(r"^\[([A-Z][a-z]{2}) (\d{1,2})\b", l)
+        if m_:
+            data = _data_1910(m_.group(1), m_.group(2))
+            continue
+        if re.match(r"^(Table|Reported Table|NB:|Probable)", l):   # (depois da 7ª rodada, só blocos de data, sem rodada)
+            rod = None
+            continue
+        m_ = re.match(r"^(\S.*?)\s+(\d+-\d+|bt|w/o|abd|ppd|n/p|-)\s+(\S.*?)(?:\s{2,}(.*))?$", l)
+        if not m_:
+            continue
+        a, tok, b, nota = m_.group(1).strip(), m_.group(2), m_.group(3).strip(), (m_.group(4) or "").strip()
+        if a not in NOMES_1910 or b not in NOMES_1910:
+            raise SystemExit(f"1909/10: nome da RSSSF sem chave em NOMES_1910: {l!r}")
+        m, v = NOMES_1910[a], NOMES_1910[b]
+        if m is None or v is None:   # (conta só os que têm resultado: placar, "bt" ou "w/o")
+            fora += tok not in SEM_JOGO_1910
+            continue
+        if not {m, v} <= cs:
+            raise SystemExit(f"1909/10: clube fora da tabela: {l!r}")
+        if tok in SEM_JOGO_1910:
+            sem[tok] += 1
+            continue
+        if not data:
+            raise SystemExit(f"1909/10: jogo sem data: {l!r}")
+        nota_rs = nota if nota.startswith("[") and nota.endswith("]") else ""
+        if tok == "bt":
+            j = _jogo(m, v, None, None, "Liga", fonte="RSSSF", nm=a, nv=b)
+            j["especial"] = "vit_m"
+            j["obs"] = (f"vitória do {clubes.exibicao(m)} sem placar conhecido (a RSSSF diz só quem venceu: \"bt\" na "
+                        f"rodada, \"w-l\" na matriz)" + (f"; {nota_1910(nota_rs[1:-1])}" if nota_rs else ""))
+        elif tok == "w/o":
+            if (m, v) not in WO_1910:
+                raise SystemExit(f"1909/10: W.O. sem o motivo em WO_1910: {l!r}")
+            (gm, gv), campo, motivo = WO_1910[(m, v)]
+            j = _jogo(m, v, gm, gv, "Liga", fonte="RSSSF", nm=a, nv=b)
+            j["especial"], j["campo"], j["obs"] = "awd", campo, f"W.O.: {motivo}"
+        else:
+            gm, gv = (int(x) for x in tok.split("-"))
+            j = _jogo(m, v, gm, gv, "Liga", fonte="RSSSF", nm=a, nv=b)
+            if nota_rs:
+                if re.search(r"(?i)annul", nota_rs):
+                    raise SystemExit(f"1909/10: jogo anulado entre os que terminaram: {l!r}")
+                j["obs"] = nota_1910(nota_rs[1:-1])
+        j["data"], j["rodada"] = data, rod
+        res.append(j)
+    ocorr.append(f"{len(res)} jogos conhecidos entre os 6 que terminaram, pelas rodadas da RSSSF (lux1910.html, com as "
+                 f"datas; a rodada só nas 7 primeiras): decisão do Guilherme, 24/12/2026. Ficam de fora {fora} jogos dos "
+                 f"que desistiram (Sporting, Chiers e Sparta; os resultados deles foram anulados, como em 1910/11) e "
+                 + "as linhas sem jogo entre os que terminaram: "
+                 + ", ".join(f"{sem[k]} {SEM_JOGO_1910[k][sem[k] > 1]}" for k in SEM_JOGO_1910 if sem[k]))
+    return res
+
+
 def montar_1909(t: str, W: dict, ocorr: list[str]) -> tuple[list[dict], list[dict]]:
-    """1909/10: a tabela da RSSSF (sem os gols) e o jogo final da última rodada (Racing 3-2 US Hollerich, 05/05/1910)."""
+    """1909/10: a tabela da RSSSF (sem os gols), os jogos conhecidos das rodadas da RSSSF (lux1910.html, com as datas) e o
+    jogo final da última rodada (Racing 3-2 US Hollerich, 05/05/1910). A classificação fica com a tabela: os jogos
+    conhecidos não são todos."""
     tbs = tb_de_rsssf(t, ocorr)
     e = {"fase": "Liga", "grupo": None, "tb": tbs[0], "jogos": [], "base": [], "rs": None, "turno": "", "sem_jogos": True,
          "acumula": False}
-    j = _jogo("Racing Club Luxembourg", "US Hollerich Bonnevoie", 3, 2, "Liga", fonte="RSSSF")
-    j["data"] = "1910-05-05"
-    j["obs"] = ("o último jogo da liga, entre os dois primeiros (RSSSF, luxhist.html: \"Final Match (May 5): Racing Club "
-                "Luxembourg - US Hollerich/Bonnevoie 3-2 ... this was the final match of the regular league programme and not "
-                "a playoff\"; a Wikipédia o põe como \"Final\"); os outros jogos não estão na luxhist.html")
-    ocorr.append("só a tabela da RSSSF (\"based on available data\", sem os gols) e o jogo final da última rodada; a "
-                 "Wikipédia lista os 9 inscritos sem os números (o Sporting, o Chiers e o Gallia/Sparta desistiram, com os "
-                 "resultados anulados)")
-    return [e], [j]
+    cs = {x["clube"] for x in tbs[0]["ativos"]}
+    js = jogos_1910(cs, ocorr)
+    final = [j for j in js if (j["m"], j["v"], j["data"]) == ("Racing Club Luxembourg", "US Hollerich Bonnevoie",
+                                                               "1910-05-05")]
+    if len(final) != 1 or (final[0]["gm"], final[0]["gv"]) != (3, 2):
+        raise SystemExit("1909/10: o jogo final (Racing 3-2 US Hollerich, 05/05/1910) não está nas rodadas da lux1910.html")
+    final[0]["obs"] = ("o último jogo da liga, entre os dois primeiros (RSSSF, luxhist.html: \"Final Match (May 5): Racing "
+                       "Club Luxembourg - US Hollerich/Bonnevoie 3-2 ... this was the final match of the regular league "
+                       "programme and not a playoff\"; a Wikipédia o põe como \"Final\")")
+    # os jogos conhecidos x a tabela (sem os gols): quem fecha (jogos, vitórias, empates e derrotas)
+    conta = {c: [0, 0, 0, 0] for c in cs}
+    for j in js:
+        vm = (j["especial"] == "vit_m" or j["gm"] is not None and j["gm"] > j["gv"])
+        vv = (j["especial"] == "vit_v" or j["gm"] is not None and j["gm"] < j["gv"])
+        for c, ganhou, perdeu in ((j["m"], vm, vv), (j["v"], vv, vm)):
+            conta[c][0] += 1
+            conta[c][1 if ganhou else 3 if perdeu else 2] += 1
+    tb_ = {x["clube"]: pub_wiki(x, pontos(t))[:4] for x in tbs[0]["ativos"]}
+    fecham = [c for c in sorted(cs, key=lambda c: [x["clube"] for x in tbs[0]["ativos"]].index(c)) if conta[c] == tb_[c]]
+    faltam = [f"{c} ({conta[c][0]} de {tb_[c][0]})" for c in sorted(cs, key=lambda c: [x["clube"] for x in
+                                                                                       tbs[0]["ativos"]].index(c))
+              if conta[c] != tb_[c]]
+    n_tb = sum(x[0] for x in tb_.values()) // 2
+    ocorr.append(f"os {len(js)} jogos conhecidos não fecham com a tabela final da RSSSF ({n_tb} jogos, \"based on available "
+                 f"data\", sem os gols): fecham {' e '.join(fecham) or 'nenhum'}; faltam jogos de {', '.join(faltam)}. A "
+                 f"classificação fica com a tabela publicada; a Wikipédia lista os 9 inscritos sem os números (o Sporting, o "
+                 f"Chiers e o Gallia/Sparta desistiram, com os resultados anulados)")
+    return [e], js
 
 
 # ------------------------------------------------------------------ principal
@@ -1909,9 +2045,9 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         f"{len(tab['clubes'])} clubes. Sem a ESPN e sem o football-data: sem cartões.", "",
         "**Fontes:**",
         "- RSSSF (tablesl): a matriz de resultados e as tabelas de 1910/11 a 1998/99 (luxhist.html: a base dos jogos até "
-        "1998/99, com os W.O. pelas notas \"NB:\" e os placares dados \"0a3\"), as páginas de temporada (lux1911.html a "
-        "lux1916.html: as rodadas datadas dos primeiros anos; lux97.html a lux2026.html: as rodadas, com a data desde "
-        "1996/97, os autores dos gols de alguns anos e as tabelas), a lista de campeões (luxchamp.html) e os desempates, o "
+        "1998/99, com os W.O. pelas notas \"NB:\" e os placares dados \"0a3\"), as páginas de temporada (lux1910.html a "
+        "lux1916.html: as rodadas datadas dos primeiros anos, e os jogos conhecidos de 1909/10; lux97.html a "
+        "lux2026.html: as rodadas, com a data desde 1996/97, os autores dos gols de alguns anos e as tabelas), a lista de campeões (luxchamp.html) e os desempates, o "
         "mata-mata de 1914/15 e a Coupe de la Libération de 1944/45 (luxhist.html);",
         "- Wikipédia (en): a matriz de resultados (a 2ª fonte do placar até 1998/99, a base dos jogos de 1999/2000 a "
         "2025/26), as tabelas (ordem oficial, ajustes, notas, os pontos de partida das fases finais de 1987/88 a 1993/94) e "
@@ -1926,7 +2062,8 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "matriz da Wikipédia, e o mando das rodadas da RSSSF vale sobre o dela. W.O.: `resultado_especial` \"awd\", com o "
         "placar do pacote (3-0 quando não houve jogo) e os gols de campo que as tabelas contam (as notas da RSSSF: \"goal "
         "records unchanged\", \"awarded 0-0 win\"). Os clubes que desistiram ou foram excluídos com os resultados anulados "
-        "(1910/11, 1911/12, 1913/14) ficam fora das tabelas e do pacote, como na tabela oficial. De 1987/88 a 1993/94 o "
+        "(1909/10, 1910/11, 1911/12, 1913/14) ficam fora das tabelas e do pacote, como na tabela oficial. Vitória sem placar "
+        "conhecido (\"bt\" na RSSSF, 1909/10): `resultado_especial` \"vit_m\"/\"vit_v\", sem os gols. De 1987/88 a 1993/94 o "
         "grupo do título começa com a metade dos pontos da 1ª fase (sem arredondar), e os grupos de rebaixamento, com "
         "clubes da 2ª divisão, ficam fora do pacote como as barragens (como no geo-1): a classificação da 1ª divisão traz o "
         "grupo do título e depois os outros pela 1ª fase, com os números só da 1ª fase; com "
@@ -1965,8 +2102,9 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "RSSSF entre os clubes da temporada (`nome_rs_curto`, com `NOMES_EPOCA`).",
         "- Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.", "",
         "## O que não deu para coletar", "",
-        "- **1909/10:** só a tabela da RSSSF (sem os gols) e o jogo final; a página lux1910.html da RSSSF tem as rodadas "
-        "conhecidas, com datas, que o escopo aprovado deixou de fora.",
+        "- **1909/10:** só os jogos conhecidos entre os 6 que terminaram, das rodadas da RSSSF (lux1910.html, com as datas: "
+        "decisão do Guilherme, 24/12/2026); faltam os gols de dois jogos (\"bt\", só o vencedor) e os jogos sem resultado "
+        "conhecido. Os jogos não fecham com a tabela final da RSSSF (sem os gols), e a classificação fica com ela.",
         "- **Datas de 1916/17 a 1995/96:** nenhuma fonte tem a data jogo a jogo; esses jogos ficam só com o placar das "
         "matrizes. De 1910/11 a 1915/16 as datas vêm das rodadas das páginas da RSSSF (lux1911.html a lux1916.html), onde "
         "o par e o placar casam; em 1996/97 e 1997/98 a RSSSF dá os dias da rodada, e só parte dos jogos tem a data.",

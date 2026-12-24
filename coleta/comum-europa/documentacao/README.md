@@ -40,7 +40,7 @@ Regras de trabalho, ordem das pendências e como fazer uma liga nova: `coleta/co
 | Campeonato Iugoslavo | 65 (1923–1991/92) | 12170 | 20855 | 0 | 95 | 115 / 22 | 0 | [yug-1](yug-1.md) |
 | Campeonato Russo | 34 (1992–2025/26) | 8516 | 11467 | 21321 | 53 | 73 / 5 | 0 | [rus-1](rus-1.md) |
 | Campeonato Islandês | 115 (1912–2026) | 6538 | 10215 | 0 | 32 | 211 / 31 | 0 | [isl-1](isl-1.md) |
-| Campeonato Irlandês | 106 (1921/22–2026) | 16068 | 3161 | 0 | 50 | 171 / 38 | 0 | [irl-1](irl-1.md) |
+| Campeonato Irlandês | 106 (1921/22–2026) | 16099 | 3161 | 0 | 50 | 171 / 38 | 0 | [irl-1](irl-1.md) |
 | Campeonato Armênio | 35 (1992–2025/26) | 4772 | 0 | 0 | 44 | 70 / 19 | 0 | [arm-1](arm-1.md) |
 | Campeonato Letão | 54 (1922–2026) | 4957 | 0 | 0 | 82 | 93 / 14 | 0 | [lva-1](lva-1.md) |
 | Campeonato Bósnio | 32 (1994/95–2025/26) | 7379 | 22 | 0 | 61 | 72 / 16 | 0 | [bih-1](bih-1.md) |
@@ -52,14 +52,14 @@ Regras de trabalho, ordem das pendências e como fazer uma liga nova: `coleta/co
 | Campeonato Albanês | 87 (1930–2025/26) | 13820 | 3909 | 0 | 47 | 142 / 65 | 0 | [alb-1](alb-1.md) |
 | Campeonato Macedônio | 34 (1992/93–2025/26) | 6492 | 6029 | 0 | 47 | 71 / 9 | 0 | [mkd-1](mkd-1.md) |
 | Campeonato Bielorrusso | 36 (1992–2026) | 7713 | 10753 | 0 | 45 | 72 / 8 | 0 | [blr-1](blr-1.md) |
-| Campeonato Lituano | 56 (1922–2026) | 5719 | 35 | 0 | 119 | 113 / 10 | 0 | [ltu-1](ltu-1.md) |
+| Campeonato Lituano | 56 (1922–2026) | 5719 | 35 | 0 | 120 | 113 / 10 | 0 | [ltu-1](ltu-1.md) |
 | Campeonato Gibraltino | 112 (1907/08–2025/26) | 2153 | 3061 | 0 | 32 | 49 / 9 | 0 | [gib-1](gib-1.md) |
 | Campeonato Andorrano | 32 (1994/95–2025/26) | 2810 | 0 | 0 | 31 | 144 / 4 | 0 | [and-1](and-1.md) |
 | Campeonato Maltês | 111 (1909/10–2025/26) | 8514 | 411 | 0 | 54 | 247 / 75 | 0 | [mlt-1](mlt-1.md) |
 | Campeonato Estoniano | 55 (1921–2026) | 5733 | 4495 | 0 | 61 | 108 / 10 | 0 | [est-1](est-1.md) |
 | Campeonato Georgiano | 38 (1990–2026) | 7835 | 4590 | 0 | 55 | 108 / 8 | 0 | [geo-1](geo-1.md) |
 | Campeonato Norte-Irlandês | 125 (1890/91–2025/26) | 18005 | 6105 | 37 | 47 | 218 / 31 | 0 | [nir-1](nir-1.md) |
-| Campeonato Luxemburguês | 111 (1909/10–2025/26) | 13505 | 2720 | 0 | 62 | 290 / 18 | 0 | [lux-1](lux-1.md) |
+| Campeonato Luxemburguês | 111 (1909/10–2025/26) | 13525 | 2720 | 0 | 62 | 290 / 18 | 0 | [lux-1](lux-1.md) |
 | Campeonato Montenegrino | 20 (2006/07–2025/26) | 3773 | 416 | 0 | 23 | 35 / 5 | 0 | [mne-1](mne-1.md) |
 | Campeonato Galês | 34 (1992/93–2025/26) | 8963 | 11603 | 0 | 44 | 105 / 13 | 0 | [wal-1](wal-1.md) |
 | Campeonato Samarinês | 41 (1985/86–2025/26) | 6074 | 645 | 0 | 19 | 123 / 9 | 0 | [smr-1](smr-1.md) |

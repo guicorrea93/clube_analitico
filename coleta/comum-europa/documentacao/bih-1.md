@@ -115,7 +115,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Leotar: 1
 - Modriča: 1
 
-**Rebaixamentos:** 91 no total; quem mais caiu: Budućnost Banovići (5), Olimpik (5), Travnik (4), Borac Banja Luka (4), Rudar Prijedor (4).
+**Rebaixamentos:** 84 no total; quem mais caiu: Olimpik (5), Travnik (4), Budućnost Banovići (4), Borac Banja Luka (4), Rudar Prijedor (4).
 
 **Punições em pontos:**
 
@@ -131,9 +131,19 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/bih-1/importar.py`; cada uma também aparece no relatório, na temporada.
 
+### Fora da temporada seguinte sem ter sido rebaixado (`NAO_REBAIXADOS`)
+
+- **1994/95 · Bosna Visoko:** torneio de guerra; nenhuma fonte dá queda em campo; decisão do Guilherme de 24/12/2026 (a liga de 1995/96 foi formada com 16 clubes, e a Wikipédia e a RSSSF não falam em rebaixamento no torneio de 1994/95)
+- **1994/95 · Slaven Živinice:** torneio de guerra; nenhuma fonte dá queda em campo; decisão do Guilherme de 24/12/2026 (a liga de 1995/96 foi formada com 16 clubes, e a Wikipédia e a RSSSF não falam em rebaixamento no torneio de 1994/95)
+- **1994/95 · Rudar Zenica:** torneio de guerra; nenhuma fonte dá queda em campo; decisão do Guilherme de 24/12/2026 (a liga de 1995/96 foi formada com 16 clubes, e a Wikipédia e a RSSSF não falam em rebaixamento no torneio de 1994/95)
+- **1994/95 · Natron Maglaj:** torneio de guerra; nenhuma fonte dá queda em campo; decisão do Guilherme de 24/12/2026 (a liga de 1995/96 foi formada com 16 clubes, e a Wikipédia e a RSSSF não falam em rebaixamento no torneio de 1994/95)
+- **1994/95 · Budućnost Banovići:** torneio de guerra; nenhuma fonte dá queda em campo; decisão do Guilherme de 24/12/2026 (a liga de 1995/96 foi formada com 16 clubes, e a Wikipédia e a RSSSF não falam em rebaixamento no torneio de 1994/95)
+- **1994/95 · Vrbanjuša Sarajevo:** torneio de guerra; nenhuma fonte dá queda em campo; decisão do Guilherme de 24/12/2026 (a liga de 1995/96 foi formada com 16 clubes, e a Wikipédia e a RSSSF não falam em rebaixamento no torneio de 1994/95)
+- **1994/95 · Usora Žabljak:** torneio de guerra; nenhuma fonte dá queda em campo; decisão do Guilherme de 24/12/2026 (a liga de 1995/96 foi formada com 16 clubes, e a Wikipédia e a RSSSF não falam em rebaixamento no torneio de 1994/95)
+
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
-- **1994/95:** a liga de 1995/96 foi formada com 16 clubes; os 7 de 1994/95 que não estão nela (Bosna Visoko, Slaven Živinice, Rudar Zenica, Natron Maglaj, Budućnost Banovići, Vrbanjuša Sarajevo e Usora Žabljak) ficam como rebaixados pela regra (quem não está na seguinte); as fontes não falam em rebaixamento num torneio de grupos / os grupos regionais (e o grupo final, em Zenica) foram jogados numa cidade só; o mando dos quadros da Wikipédia e o da RSSSF diferem em 17 jogos: fica o da Wikipédia, que dá as datas
+- **1994/95:** a liga de 1995/96 foi formada com 16 clubes; os 7 de 1994/95 que não estão nela (Bosna Visoko, Slaven Živinice, Rudar Zenica, Natron Maglaj, Budućnost Banovići, Vrbanjuša Sarajevo e Usora Žabljak) ficam como não rebaixados (D-18): foi um torneio de guerra, e nenhuma fonte dá queda em campo (decisão do Guilherme de 24/12/2026; antes, ficavam como rebaixados pela regra de quem não está na seguinte) / os grupos regionais (e o grupo final, em Zenica) foram jogados numa cidade só; o mando dos quadros da Wikipédia e o da RSSSF diferem em 17 jogos: fica o da Wikipédia, que dá as datas
 - **1995/96:** a matriz da Wikipédia e as rodadas da RSSSF (240 jogos) dão os mesmos placares, mas as duas tabelas publicadas (iguais entre si) diferem deles nos gols de 7 clubes (de 1 a 2 gols; as vitórias, os empates e as derrotas batem): a classificação fica com os números publicados
 - **1997/98:** a tabela da Wikipédia e a da RSSSF dão ao Jedinstvo Bihać 30 gols pró, e os jogos (a matriz e as rodadas da RSSSF) dão 39; com 30, a soma dos gols pró da tabela (624) não fecha com a dos gols contra (633): é erro de digitação das tabelas, e ficam os números dos jogos / a tabela da RSSSF dos grupos do play-off dá 3 jogos a cada clube, com 2 jogados (turno único entre 3): a da Wikipédia fecha com os jogos / a final foi no Koševo, o estádio do Sarajevo: a ficha da Wikipédia dá o Sarajevo como mandante, e a RSSSF escreve "Zeljeznicar - Sarajevo"
 - **1998/99:** a RSSSF dá o Zenica (14º) como rebaixado, e ele está em 1999/00 com o nome de Đerzelez (Wikipédia: o artigo "NK Zenica" redireciona para "NK Đerzelez"; pela identidade 1, o mesmo clube); a Wikipédia não o marca como rebaixado / play-off do título com os clubes croatas cancelado: a NSBiH proclamou campeão o Sarajevo, 1º da liga (RSSSF, bihchamp.html: "as the 'Muslim'/Croat playoff was cancelled, NSBiH proclaimed the winners of their regular season as champions")
@@ -162,7 +172,7 @@ Registradas em `coleta/bih-1/importar.py`; cada uma também aparece no relatóri
 
 - Base: o ogol desde 2002/03, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da RSSSF (voto e datas). De 1995/96 a 2001/02, a base é a matriz, com a rodada, a data e o 3º placar das rodadas da RSSSF (casar_rsssf: 8 placares trocados). 1994/95 vem dos quadros de resultados da Wikipédia (montar_1995). Em 1997/98 e 1999/00, a liga e depois o play-off do título com os croatas (montar_playoff): o campeão e o vice saem da final, e a classificação soma a liga e o play-off. 3 pontos por vitória em todas as temporadas.
 - Correções no ogol. Clube trocado (OGOL_CLUBE_ERRADO): o "Novi Travnik" de 2003/04 a 2007/08 é o NK Travnik, e o "Rudar Ugljevik" de 2009/10 é o Rudar Prijedor. 3 datas de jogos marcados no dia de outra rodada (2003/04 e 2007/08). 2 placares, pela matriz e pela RSSSF: Žepče 4-0 Jedinstvo (2002/03) e Čelik 0-1 Modriča (2006/07). 9 datas de 2021/22 com o ano errado. 2019/20 foi interrompida (22 de 33 rodadas): o Sarajevo foi declarado campeão e o Čelik e o Zvijezda 09 caíram (QUEDA_NA_INTERROMPIDA).
-- Identidade 1 (22/12/2026): o NK Zenica (ZSK) junto com o NK Đerzelez, o FK Olimpic com o FK Olimpik e o Alfa Modriča com o FK Modriča. Exceção: o Drina Zvornik (Živinice) dos anos 1990 fica separado do FK Drina Zvornik. 7 clubes sem artigo em inglês têm chave própria. 1994/95: os 7 clubes que não estão na liga de 1995/96 ficam como rebaixados, pela regra; as fontes não falam em queda.
+- Identidade 1 (22/12/2026): o NK Zenica (ZSK) junto com o NK Đerzelez, o FK Olimpic com o FK Olimpik e o Alfa Modriča com o FK Modriča. Exceção: o Drina Zvornik (Živinice) dos anos 1990 fica separado do FK Drina Zvornik. 7 clubes sem artigo em inglês têm chave própria. 1994/95: os 7 clubes que não estão na liga de 1995/96 ficam como não rebaixados (D-18): foi um torneio de guerra, e nenhuma fonte dá queda em campo (decisão do Guilherme, 24/12/2026).
 
 ## 10. Arquivos
 

@@ -88,10 +88,25 @@ NAO_REBAIXADOS: dict[tuple, str] = {
 DIVERGENCIAS: dict[str, str] = {
     "1987/88": ("a final: 3-3 e 3-2 nos pênaltis na página da temporada da RSSSF (sanm88.html), que fica; a lista de "
                 "campeões (sanmchamp.html) dá 6-5 nos pênaltis"),
-    "2022/23": ("vice: o 2º da liga (Cosmos); a lista de campeões da RSSSF dá a La Fiorita, que ganhou o play-off do 2º "
-                "lugar e da vaga europeia, fora do escopo (como no mlt-1)"),
-    "2023/24": ("vice: o 2º da liga (La Fiorita); a lista de campeões da RSSSF dá o Tre Penne, que ganhou o play-off do 2º "
-                "lugar e da vaga europeia, fora do escopo (como no mlt-1)"),
+}
+# o play-off do 2º lugar e da vaga europeia (2022/23 a 2025/26; fora do escopo, como no mlt-1): o vice do pacote continua o
+# 2º da liga, e o vencedor do play-off fica na observação da edição (PE-44, decisão do Guilherme, 24/12/2026): temporada ->
+# texto, com a fonte
+PLAYOFF_2O_LUGAR: dict[str, str] = {
+    "2022/23": ("vice: o 2º da liga (Cosmos), pela decisão do Guilherme (24/12/2026, PE-44); o play-off do 2º lugar e da "
+                "vaga europeia (fora do escopo, como no mlt-1) foi da La Fiorita, 2-1 no Cosmos na final de 20/05/2023, e "
+                "por isso a lista de campeões da RSSSF dá a La Fiorita como 2ª (RSSSF, sanm2023.html: \"Second Place "
+                "Match\"; sanmchamp.html)"),
+    "2023/24": ("vice: o 2º da liga (La Fiorita), pela decisão do Guilherme (24/12/2026, PE-44); o play-off do 2º lugar e "
+                "da vaga europeia (fora do escopo, como no mlt-1) foi do Tre Penne, 3-2 no Murata na prorrogação, na final "
+                "de 18/05/2024, e por isso a lista de campeões da RSSSF dá o Tre Penne como 2º (RSSSF, sanm2024.html: "
+                "\"Second Place Match\"; sanmchamp.html; a Wikipédia também dá o Tre Penne como vencedor do play-off)"),
+    "2024/25": ("vice: o 2º da liga (La Fiorita), pela decisão do Guilherme (24/12/2026, PE-44); o play-off do 2º lugar e "
+                "da vaga europeia (fora do escopo, como no mlt-1) também foi da La Fiorita, 1-0 no Tre Fiori na final de "
+                "17/05/2025 (RSSSF, sanm2025.html: \"Second Place Match\"; a lista de campeões e a Wikipédia dão o mesmo)"),
+    "2025/26": ("vice: o 2º da liga (Virtus), pela decisão do Guilherme (24/12/2026, PE-44); o play-off do 2º lugar e da "
+                "vaga europeia (fora do escopo, como no mlt-1) também foi do Virtus, 2-1 na La Fiorita na final de "
+                "16/05/2026 (RSSSF, sanm2026.html: \"Second Place Match\"; a lista de campeões dá o mesmo)"),
 }
 SEM_TRADUCAO: list[tuple] = []
 
@@ -1111,7 +1126,8 @@ def main() -> None:
         if vice and vice_rs and vice_rs != vice:
             ocorr[t].append(f"vice diferente na lista de campeões da RSSSF: {nome_c[1]} (classificação: {vice})"
                             + ("; desde 2022/23 o 2º lugar sai do play-off do 2º lugar e da vaga europeia, que fica fora "
-                               "do escopo (como no mlt-1): o vice do pacote é o 2º da liga" if ano_inicio(t) >= 2022 else ""))
+                               "do escopo (como no mlt-1): o vice do pacote é o 2º da liga (PE-44, decisão do Guilherme, 24/12/2026), "
+                               "com o vencedor do play-off na observação da edição" if ano_inicio(t) >= 2022 else ""))
         # os do play-off: a fase alcançada (a última fase jogada), e os jogos de colocação
         no_po = []
         if po:
@@ -1262,7 +1278,7 @@ def main() -> None:
 
         # ---- edição, fases, conferência
         pun = "; ".join(f"{c} {v:+d} {'ponto' if abs(v) == 1 else 'pontos'}" for c, v in sorted(ajuste.items()))
-        obs_ed = [x for x in (f"punições: {pun}" if pun else "", DIVERGENCIAS.get(t, ""),
+        obs_ed = [x for x in (f"punições: {pun}" if pun else "", DIVERGENCIAS.get(t, ""), PLAYOFF_2O_LUGAR.get(t, ""),
                               CAMPEAO_DECLARADO.get(t, "")) if x]
         tab["edicoes"].append({
             "temporada": t, "ano_inicio": ano_inicio(t), "ano_fim": ano_fim(t), "nome_oficial": nome_oficial(t),
@@ -1427,7 +1443,8 @@ TEXTO_EDICOES = (
     "jogaram); os dois grupos e o play-off em eliminação dupla de 1996/97 a 2017/18; as três fases em 2018/19 e 2019/20 "
     "(2019/20 interrompida pela covid-19, com o Tre Fiori campeão declarado); a liga e o play-off em 2020/21 e 2021/22. "
     "Ficam de fora a tabela da Serie A2, o play-off do 2º lugar e da vaga europeia de 2022/23 a 2025/26 (como no mlt-1) e "
-    "2026/27.")
+    "2026/27. Nessas quatro edições o vice é o 2º da liga, e o vencedor do play-off do 2º lugar fica na observação da "
+    "edição (PE-44, decisão do Guilherme, 24/12/2026).")
 TEXTO_FIXO = [
     "**Fontes:**",
     "- RSSSF: a página de cada temporada (tabless/sanm86.html a sanm09.html, com sanm00 = 1999/2000, e sanm2010.html a "

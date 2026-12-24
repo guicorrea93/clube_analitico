@@ -32,176 +32,229 @@ Ordem combinada com o Guilherme (24/12/2026):
 
 ## 2. Regras sem padrão entre as ligas (decisão do Guilherme)
 
+**Respondidas em 24/12/2026: o Guilherme aprovou todas as recomendações das seções 2 e 3 ("aprovo").** Mudam o pacote:
+PE-T1 (hora local, etapa própria), PE-T2 (mlt-1), PE-T3 (fin-1), PE-T5 (observação do Vardar no mkd-1), PE-09 (bih-1),
+PE-24 (irl-1), PE-29 (ltu-1), PE-31 (lux-1) e PE-44 (observação no smr-1); o PE-23 vai para a etapa 4. As outras ficam
+como estão.
+
 - **PE-T1, hora dos jogos:** o rus-1 converte a hora do ogol (horário de Brasília) para a de Moscou, com a ESPN na
    frente; as outras ligas guardam a hora do ogol como vem (o defeito conhecido THA1-012 / AUS1-013); o irl-1 usa a hora
-   da ESPN convertida para o fuso local quando falta a do ogol, e mistura os dois.
+   da ESPN convertida para o fuso local quando falta a do ogol, e mistura os dois. **Recomendação:** hora local do jogo
+   em todas as ligas, como no rus-1 (a do ogol, que é a de Brasília, convertida para o fuso do país; a da ESPN na frente
+   quando houver); o irl-1 passa a usar a mesma regra. Pede refazer os pacotes da Europa numa etapa própria.
 - **PE-T2, mando de campo quando as fontes discordam:** mlt-1, a RSSSF decide sozinha; wal-1, só com o ogol e a RSSSF
    juntos; alb-1, só nos pares com os dois jogos trocados; geo-1 (1990 a 1993/94, 433 jogos), fica a Wikipédia.
+   **Recomendação:** uma regra só: o mando da base fica, a não ser que duas fontes contra ela concordem (a regra do
+   wal-1); com uma fonte só contra, fica a base, com a observação. Muda o mlt-1 (os 91 jogos voltam ao mando da matriz);
+   o alb-1, o geo-1 e o wal-1 já seguem isso.
 - **PE-T3, nome de exibição:** o fin-1 usa o título do artigo sem a sigla ("Helsingin Jalkapalloklubi", "Turun
-   Palloseura"); a isl-1 usa os nomes curtos (HJK, TPS).
+   Palloseura"); a isl-1 usa os nomes curtos (HJK, TPS). **Recomendação:** nomes curtos e de uso comum na exibição, como
+   na isl-1 (HJK, TPS, KuPS, MyPa); a chave do cadastro não muda.
 - **PE-T4, desempates além do escopo aprovado:** entraram como fase "Desempate" pela regra dos jogos entre dois clubes
    da 1ª divisão: alb-1 (1957, 1961, 1965/66, 1977/78, 2002/03, 2005/06 e o da Intertoto de 1999/00), blr-1 (2002 e
    2004), mda-1 (2015/16), isl-1 (o "Finale" de 1916), nir-1 (o split de 2002/03), est-1 (o play-off do 5º lugar de
-   2020).
+   2020). **Recomendação:** manter: um jogo entre dois clubes da 1ª divisão que decide uma posição é da liga (fase
+   "Desempate" ou fase interna), em todas.
 - **PE-T5, D-18 em casos novos:** perda de licença (mda-1 Dinamo-Auto 2022/23; and-1 UE Santa Coloma 2025/26),
    desistência na zona de queda (wal-1 Cardiff Grange Harlequins 2005/06), fusão (blr-1 Dnepr 2018, mkd-1 Vardar
-   2010/11).
+   2010/11). **Recomendação:** perda de licença, fusão e exclusão não são queda em campo (D-18: não rebaixado, com o
+   motivo); desistência de quem já estava na zona de queda é queda (rebaixado, com a observação). Os casos citados já
+   estão assim; no mkd-1, o Vardar de 2010/11 fica sem a marca, com a observação de que caiu em campo e ficou com a vaga
+   comprada.
 
 ## 3. Decisões por liga (o que os agentes deixaram para o Guilherme)
+
+**Aplicadas em 24/12/2026** (um agente por par de ligas; pacotes refeitos, duas execuções iguais, carga OK): PE-T2 no
+mlt-1 (89 dos 91 jogos voltaram ao mando da matriz; ficam trocados o Hibernians x Floriana de 2008/09, em que o ogol e a
+RSSSF concordam, e o Valletta x Hibernians de 2009/10, em que a nota da própria matriz e a RSSSF concordam); PE-T3 no
+fin-1 (32 nomes curtos na exibição); PE-T5 no mkd-1 (a observação do Vardar de 2010/11); PE-09 no bih-1 (os 7 de 1994/95
+não caíram); PE-24 no irl-1 (31 jogos anulados como n/p: 17 do Dublin City em 2006, 14 do Monaghan em 2012); PE-29 no
+ltu-1 (o Sakalas Šiauliai com chave própria; o Kareda de 2000 não caiu, D-18); PE-31 no lux-1 (21 jogos de 1909/10);
+PE-44 no smr-1 (o vencedor do play-off do 2º lugar na observação de 2022/23 a 2025/26). Falta a PE-T1 (hora local), que
+mexe em todas as ligas, e a PE-23 (etapa 4).
 
 51 itens (os que já estão nas regras da seção 2 ficaram só lá); a etapa 3 os junta com a recomendação em cada um.
 
 - **PE-01 (alb-1):** Confirmar os desempates que entraram além dos aprovados. Pelo mesmo critério do de 1937 (dois
    clubes da 1ª divisão), entraram também: os pelo título de 1957, 1961 e 1965/66; os pela queda de 1977/78, 2002/03 e
-   2005/06; e o da Intertoto de 1999/00.
+   2005/06; e o da Intertoto de 1999/00. **Recomendação:** manter como está (PE-T4).
 - **PE-02 (alb-1):** Confirmar o mando de 1930 a 1949. Em 55 pares (110 jogos), ficou o mando da matriz da RSSSF, porque
-   a Wikipédia, que a cita como fonte, troca de casa os dois jogos do par.
+   a Wikipédia, que a cita como fonte, troca de casa os dois jogos do par. **Recomendação:** manter como está: a base é
+   a matriz da RSSSF, e a Wikipédia a copia.
 - **PE-03 (alb-1):** Confirmar, pela D-18, os excluídos que não caíram: Bylis em 2013/14 e Kamza em 2018/19 (expulsos da
    liga), Dinamo Vlora em 1952 (substituída pela Dinamo Durrës) e a Vlora em 1948 (excluída depois de 2 rodadas em
-   1949).
+   1949). **Recomendação:** manter como está (D-18).
 - **PE-04 (and-1):** Decisão do Guilherme sobre o Veterans d'Andorra (1996/97 e 1997/98; o "FC Andorra" da RSSSF em
    1997/98). As tabelas da Wikipédia o ligam ao artigo FC Andorra (o clube da liga espanhola), com o rótulo "Veterans
    Andorra", mas o artigo não fala dele. Pela identidade 1 estrita, seria o FC Andorra; deixei com chave própria,
-   seguindo o pedido de não juntar sem fonte.
+   seguindo o pedido de não juntar sem fonte. **Recomendação:** manter como está: chave própria, porque o artigo FC
+   Andorra não fala dele.
 - **PE-05 (and-1):** Decisão do Guilherme sobre o Spordany Juvenil. O pedido dava Spordany Juvenil = Sporting
    d'Escaldes, pela nota da RSSSF ("formerly Spordany Juvenil"). Mas os dois jogaram juntos em 1995/96 e 1996/97, a
    Wikipédia os liga a artigos diferentes, e o artigo do Sporting Club d'Escaldes diz que ele foi fundado como Sporting
    Club d'Engordany e renomeado em 1998. Por isso o Sporting Engordany ficou no Sporting d'Escaldes e o Spordany Juvenil
-   ficou separado.
+   ficou separado. **Recomendação:** manter como está: os dois jogaram juntos, e a Wikipédia os liga a artigos
+   diferentes.
 - **PE-06 (and-1):** O escopo dizia que 1996/97 ficaria sem datas, mas a RSSSF dá a data de parte das rodadas: 83 jogos
-   de 1996/97 ficaram com a data da rodada. Confirmar se isso fica.
+   de 1996/97 ficaram com a data da rodada. Confirmar se isso fica. **Recomendação:** manter como está: as datas das
+   rodadas da RSSSF são boas.
 - **PE-07 (arm-1):** Decisão do Guilherme: o Kilikia de 1992 (um clube que se fundiu ao Malatia em 1993) fica no mesmo
    clube do Kilikia de 1999 a 2010, porque as temporadas ligam os dois ao mesmo artigo ("Kilikia FC", que diz "founded
-   in 1992... revived in 1997"). Se ele quiser separar, é uma entrada em LINK_TEMPORADA.
+   in 1992... revived in 1997"). Se ele quiser separar, é uma entrada em LINK_TEMPORADA. **Recomendação:** manter como
+   está (identidade 1: o mesmo artigo).
 - **PE-08 (arm-1):** Confirmar com o Guilherme: o Karabakh Stepanakert de 1999 ficou no Lernayin Artsakh (link da
    Wikipédia de 1999). Ele e o Yerazank têm país ARM, com a observação na coluna observacao do clubes.csv. Essa coluna é
    escrita pelo próprio importador (obs_clubes), porque o pacote.py comum não a grava; o carregador a lê.
+   **Recomendação:** manter como está.
 - **PE-09 (bih-1):** Decisão do Guilherme: em 1994/95 (torneio de grupos), os 7 clubes que não estão na liga de 1995/96
    (Bosna Visoko, Slaven Živinice, Rudar Zenica, Natron Maglaj, Budućnost Banovići, Vrbanjuša Sarajevo e Usora Žabljak)
    ficaram como rebaixados pela regra, sem fonte de queda. O Bosna Visoko foi 3º no grupo final. Manter, ou tratar como
-   não rebaixados (D-18)?
+   não rebaixados (D-18)? **Recomendação:** tratar como não rebaixados (D-18): o torneio de 1994/95 foi de guerra, e
+   nenhuma fonte dá queda em campo.
 - **PE-10 (bih-1):** Decisão do Guilherme: nos anos do play-off (1997/98 e 1999/00), a classificação traz o campeão e o
    vice da final, depois os outros clubes do play-off (pela posição no grupo) e depois o resto da liga, com os números
-   da liga e do play-off somados. Os croatas só têm os jogos do play-off. Confirmar esse formato.
+   da liga e do play-off somados. Os croatas só têm os jogos do play-off. Confirmar esse formato. **Recomendação:**
+   manter como está (segue a D-02).
 - **PE-11 (blr-1):** Decisão do Guilherme ou da revisão: os 6 pontos a menos do Belshina em 2013 vêm da RSSSF e da
    Wikipédia em russo; a Wikipédia em inglês não traz a punição. A classificação ficou com os 47 pontos da RSSSF, e o
-   Belshina segue em 7º.
+   Belshina segue em 7º. **Recomendação:** manter como está: duas fontes dão a punição.
 - **PE-12 (est-1):** Decisão: o Tartu Kalev (1992), o EsDAG (1992/93 e 1993/94) e o DAG (1994/95) estão juntos num clube
    só ('Tartu DAG'), pelo artigo da Wikipédia em estoniano 'Tartu FC DAG'. Os três são links vermelhos na Wikipédia em
-   inglês; pela regra estrita dos links vermelhos, seriam três clubes. Confirmar.
+   inglês; pela regra estrita dos links vermelhos, seriam três clubes. Confirmar. **Recomendação:** manter como está: o
+   artigo em estoniano é um só para os três nomes.
 - **PE-13 (fin-1):** Identidade: juntei o clube poliesportivo e o futebol de HIFK, Ilves e TPS, porque o mesmo time
    aparece ligado aos dois artigos na mesma temporada (a tabela num, a matriz noutro). Isso contraria o pedido literal
    de 'Ilves e Ilves (football) separados'. Preciso do ok do Guilherme. IKissat, Ilves e Tampere United ficaram
-   separados.
+   separados. **Recomendação:** manter como está: o mesmo time aparece ligado aos dois artigos na mesma temporada.
 - **PE-14 (fin-1):** Era de copa: em 5 das 72 semifinais e finais (1909, 1911, 1913, 1918 e 1929), fiquei com a
    Wikipédia em finlandês, que cita os jornais da época, e não com a RSSSF. Precisa do ok do Guilherme ou de uma 3ª
-   fonte.
+   fonte. **Recomendação:** manter como está: a Wikipédia em finlandês cita os jornais da época.
 - **PE-15 (fro-1):** Nome de 2026, para o Guilherme decidir: usei Meistaradeildin, porque o artigo da liga na Wikipédia
-   diz "since 2026 Meistaradeildin menn"; a far2026.html da RSSSF ainda escreve Betrideildin.
+   diz "since 2026 Meistaradeildin menn"; a far2026.html da RSSSF ainda escreve Betrideildin. **Recomendação:** manter
+   como está: é o nome oficial desde 2026.
 - **PE-16 (fro-1):** Chaves dos clubes, para o Guilherme confirmar: nos artigos de nome por extenso, usei a sigla com a
    cidade, como os artigos das temporadas mostram o clube (HB Tórshavn, KÍ Klaksvík, TB Tvøroyri, VB Vágur, GÍ Gøta, ÍF
    Fuglafjørður, SÍ Sørvágur, MB Miðvágur, EB Eiði, AB Argir). Nos outros, o título sem o FC ou o ÍF (Suðuroy, Skála,
    Hoyvík). Nos links vermelhos de 1942 e 1943, a sigla com a cidade (SVB Sandvík, TGB Trongisvágur, BF Sandur, FB
-   Fámjin, ØB Øravík).
+   Fámjin, ØB Øravík). **Recomendação:** manter como está.
 - **PE-17 (fro-1):** 2018: o TB/FC Suðuroy/Royn ficou como não rebaixado (fim da fusão), porque em 2019 jogou o TB,
-   segundo a Wikipédia e a RSSSF. As fontes não dizem que a fusão foi desfeita; vale confirmar.
+   segundo a Wikipédia e a RSSSF. As fontes não dizem que a fusão foi desfeita; vale confirmar. **Recomendação:** manter
+   como está (D-18: o fim da fusão).
 - **PE-18 (geo-1):** 2016 não tem classificação oficial completa. Do 1º ao 6º, a ordem sai dos play-offs; daí para
-   baixo, da posição no grupo, depois pontos e saldo (ordem_playoffs). Vale confirmar com o Guilherme.
+   baixo, da posição no grupo, depois pontos e saldo (ordem_playoffs). Vale confirmar com o Guilherme. **Recomendação:**
+   manter como está.
 - **PE-19 (geo-1):** Identidade, para o Guilherme confirmar: o "FC Merani Tbilisi (2015)" ficou com a chave "Merani
    Tbilisi (2015)", porque o nome colide com o FC Merani Tbilisi dissolvido em 2009. O TSU Tbilisi (link vermelho) ficou
    separado do Shevardeni-1906 Tbilisi, embora a RSSSF diga que é o mesmo clube renomeado em 1996/97, porque a Wikipédia
-   liga o Shevardeni a outro artigo.
+   liga o Shevardeni a outro artigo. **Recomendação:** manter como está (identidade 1).
 - **PE-20 (gib-1):** Decisão do Guilherme: o Europa do artigo único (College Cosmos e College Europa incluídos, como
    aprovado) contradiz o artigo do College 1975, que diz que o College Cosmos era ele. Se o Guilherme preferir o College
-   1975, a mudança é só no clubes_gib.py.
+   1975, a mudança é só no clubes_gib.py. **Recomendação:** manter como está (aprovado no escopo).
 - **PE-21 (gib-1):** Decisão do Guilherme: o Pegasus FC de 2000/01 e 2001/02 ficou no Europa Pegasus porque o título
    "Pegasus F.C. (Gibraltar)" redireciona para ele. É uma inferência por redirecionamento, sem link nas temporadas.
+   **Recomendação:** manter como está, com a nota de que é inferência pelo redirecionamento.
 - **PE-22 (gib-1):** Decisão do Guilherme: em 2025/26, o Magpies e o Manchester 62 ficaram com os números das tabelas
    publicadas, pela regra PUBLICADOS_CONFIRMADOS do kvx-1. Os jogos mantêm o 2-2 do ogol e da matriz. A alternativa é
-   contar esse jogo como W.O. 0-3, mas nenhuma fonte dá o motivo.
+   contar esse jogo como W.O. 0-3, mas nenhuma fonte dá o motivo. **Recomendação:** manter como está (a regra
+   PUBLICADOS_CONFIRMADOS do kvx-1).
 - **PE-23 (irl-1):** 1950/51 ficou sem jogos, porque a matriz da Wikipédia é cópia da de 1949/50. Decidir se vale
-   procurar outra fonte: o artigo cita o foot.dk, e a RSSSF não tem a página da temporada.
+   procurar outra fonte: o artigo cita o foot.dk, e a RSSSF não tem a página da temporada. **Recomendação:** procurar o
+   foot.dk na etapa 4 (fontes).
 - **PE-24 (irl-1):** Os jogos anulados do Dublin City (2006) e do Monaghan United (2012) estão nas rodadas da RSSSF
-   (ier06, ier2012). Decidir se entram como n/p, sem placar, com o resultado de campo na observação.
+   (ier06, ier2012). Decidir se entram como n/p, sem placar, com o resultado de campo na observação. **Recomendação:**
+   entram como n/p, sem placar, com o resultado de campo na observação (como no yug-1 e no urs-1).
 - **PE-25 (irl-1):** Nomes de exibição com "(Dublin)" para Dolphin, Olympia e St Patrick's Athletic, porque o carregador
    recusa um nome que já existe em outro país (NGA, SUR, NZL). Confirmar se é a forma desejada. A chave do Bohemians
-   segue o artigo: "Bohemian".
+   segue o artigo: "Bohemian". **Recomendação:** manter como está.
 - **PE-26 (isl-1):** O desempate de 1912 ficou com o 3-1 da RSSSF, como o Guilherme decidiu, com a nota do 3-2 da
-   Wikipédia. Falta uma 3ª fonte.
+   Wikipédia. Falta uma 3ª fonte. **Recomendação:** manter como está (já decidido).
 - **PE-27 (kaz-1):** Três escolhas em que fiquei com a RSSSF contra a Wikipédia: a punição de 3 pontos do Akzhayik em
    2012, a do Irtysh em 2013 (a Wikipédia a dá ao Ordabasy) e as linhas trocadas do Aktobe e do Shakhter em 2002. Vale o
-   Guilherme confirmar.
+   Guilherme confirmar. **Recomendação:** manter como está: a RSSSF dá o motivo nos três casos.
 - **PE-28 (kvx-1):** Identidade, a confirmar pelo Guilherme: (1) o "Kitka" da tabela de 1996/97 foi posto no KF Kika
    (não há artigo "KF Kitka"; o nome de 1999/00 é Kika e o artigo dá ao Kika o vice de 1992/93); (2) o "Skenderaj" de
-   1996/97 ficou separado do KF Drenica, que é da mesma cidade; nenhuma fonte liga os dois.
+   1996/97 ficou separado do KF Drenica, que é da mesma cidade; nenhuma fonte liga os dois. **Recomendação:** manter
+   como está.
 - **PE-29 (ltu-1):** Decisão do Guilherme: o 'Sakalas Šiauliai' de 2001 a 2003, e o de antes da guerra, ficou com o FK
    Kareda, pela nota do topo do artigo FC Šiauliai, para onde o link redireciona. A RSSSF (lito01.html) diz que o de
    2001 é o Klevas Šiauliai renomeado. As opções são manter, separar como 'Sakalas Šiauliai' ou seguir o
-   redirecionamento ao pé da letra (FC Šiauliai).
+   redirecionamento ao pé da letra (FC Šiauliai). **Recomendação:** separar: chave própria "Sakalas Šiauliai", porque as
+   fontes discordam e juntar sem fonte é pior que separar.
 - **PE-30 (ltu-1):** Decisão do Guilherme: as renomeações que a RSSSF dá como o mesmo clube ficaram separadas pela
    identidade 1 (Mažeikiai/ROMAR, Žalgiris-2/Žalgiris-Volmeta/Geležinis Vilkas, Lokomotyvas/Ardena-Polonia). Nessas
-   trocas, os clubes não caem, e a regra D-18 está aplicada.
+   trocas, os clubes não caem, e a regra D-18 está aplicada. **Recomendação:** manter como está (identidade 1).
 - **PE-31 (lux-1):** Decisão do Guilherme: a 1909/10 entrou como aprovada, só com a tabela e o jogo final. Mas a RSSSF
    (lux1910.html, já baixada em data/coleta/lux-1/rsssf/) tem as rodadas conhecidas com as datas. Dá para incluir os
-   jogos, se ele quiser.
+   jogos, se ele quiser. **Recomendação:** incluir os jogos de 1909/10 da página da RSSSF.
 - **PE-32 (lux-1):** Decisão do Guilherme: em 1924/25, o Spora é o 1º da classificação como campeão pela federação, mas
    com os números dos jogos (21 pontos, como o Stade). O livro da federação dá 20 pontos ao Stade e 18 ao Jeunesse.
-   Aplicar esses ajustes poria o Jeunesse à frente do Fola.
+   Aplicar esses ajustes poria o Jeunesse à frente do Fola. **Recomendação:** manter como está: os números dos jogos na
+   tabela e os pontos do livro da federação na observação.
 - **PE-33 (lux-1):** Decisão do Guilherme: as datas de 1910/11 a 1915/16 vêm das rodadas das páginas da RSSSF (lux1911 a
    lux1916), onde o par e o placar casam. O escopo falava em datas só desde 1996/97, e a pesquisa não tinha visto essas
-   páginas.
+   páginas. **Recomendação:** manter como está.
 - **PE-34 (lva-1):** Precisa de decisão ou de fonte: o Cēsu VB (final de 1924) e o Cēsu Sporta biedrība (1931) ficaram
    separados; o Kvadrāts (1995) e o Sarkanais Kvadrāts (1991) também. Já o Riga US (1935-36) e o Universitātes Sports
-   (1937/38-1939/40) ficaram juntos, pelo US da RSSSF. Todos são links vermelhos.
+   (1937/38-1939/40) ficaram juntos, pelo US da RSSSF. Todos são links vermelhos. **Recomendação:** manter como está.
 - **PE-35 (mda-1):** Decidir: 2002/03, o FC Hîncești (desistiu no inverno, resultados anulados) ficou fora do pacote
-   pela mesma regra aprovada para 2007/08 e 2014/15. O escopo não citava este caso.
+   pela mesma regra aprovada para 2007/08 e 2014/15. O escopo não citava este caso. **Recomendação:** manter como está
+   (a mesma regra aprovada para 2007/08 e 2014/15).
 - **PE-36 (mkd-1):** 2024/25: o escopo aprovado falava em deixar fora os jogos anulados do Gostivari e do Voska Sport,
    mas as fontes não anulam nada. Os jogos que faltavam valeram 3-0 W.O. para os adversários (a matriz, a RSSSF e a
-   tabela oficial com 33 jogos), e assim ficaram, marcados "awd". Falta o Guilherme confirmar.
+   tabela oficial com 33 jogos), e assim ficaram, marcados "awd". Falta o Guilherme confirmar. **Recomendação:** manter
+   como está: as fontes dão os W.O.
 - **PE-37 (mkd-1):** 2009/10: o Makedonija G.P. e o Sloga Jugomagnat ficaram com 0 ponto, como na RSSSF ("forfeited all
    their points gained in rounds 1-11"), atrás do Milano (9º). A tabela da Wikipédia dá 19 e 11 pontos e os põe à
-   frente. Falta confirmar.
+   frente. Falta confirmar. **Recomendação:** manter como está: a RSSSF dá o texto da punição.
 - **PE-38 (mlt-1):** O -5 do Qormi em 2020/21 e os -2 de 1999/2000 (Ħamrun, por incidentes no jogo com o Marsa) que o
    escopo listava são da 2ª divisão (RSSSF, malt2021.html e malt00.html). Não foram aplicados: confirmar com o
-   Guilherme.
+   Guilherme. **Recomendação:** não aplicar (são da 2ª divisão).
 - **PE-39 (mlt-1):** Chaves que valem decisão: "Hamrun Spartans" é o título do artigo, sem o Ħ. "Malta Police" ficou com
    chave própria, porque o link vai para o artigo da polícia; o escopo citava só o KOMR e a Malta University.
+   **Recomendação:** manter como está.
 - **PE-40 (mne-1):** Decisão para o Guilherme: a chave do campeão de 2015/16 ficou "OFK Titograd", com a sigla, como o
    OFK Beograd. "Titograd" sozinho é o nome antigo da cidade e confundiria com o "Budućnost Titograd" da Iugoslávia.
-   Pela regra geral seria "Titograd".
+   Pela regra geral seria "Titograd". **Recomendação:** manter como está.
 - **PE-41 (nir-1):** 1905/06: a pesquisa de escopo, já aprovada, dava os desempates como 0-0 e 3-3 (nilhist). Usei o 2-2
    do 2º jogo, que está na ficha da Wikipédia com a reportagem do Belfast News Letter de 31/05/1906 e os quatro autores.
-   O Guilherme confirma ou manda voltar ao 3-3.
+   O Guilherme confirma ou manda voltar ao 3-3. **Recomendação:** manter como está: o 2-2 da ficha com o jornal da
+   época, com o 3-3 da nilhist na observação.
 - **PE-42 (nir-1):** 2007/08, na passagem de 16 para 12 clubes: Larne, Portadown e Donegal Celtic ficaram como não
    rebaixados (D-18: não se candidatou, perdeu o prazo, 13º na lista de entrada). Armagh City e Limavady United ficaram
-   como rebaixados (últimos, sem a licença, com a marca R da Wikipédia). Confirmar.
+   como rebaixados (últimos, sem a licença, com a marca R da Wikipédia). Confirmar. **Recomendação:** manter como está
+   (D-18).
 - **PE-43 (rus-1):** Decisão de identidade para o Guilherme: Torpedo-ZIL (2001 a 2003) e FC Moscow (2004 a 2009). A
    Wikipédia tem um artigo para cada um ("used it to form a new club"), e a identidade 1 os separa. A RSSSF fala em
    troca de nome ("The name change became official on May 28"). Se for para juntar, basta uma FAMILIAS no clubes_rus.py.
+   **Recomendação:** manter como está: separados, pela identidade 1.
 - **PE-44 (smr-1):** Guilherme: confirmar o vice de 2022/23 e 2023/24. O pacote usa o 2º da liga (Cosmos e La Fiorita);
    a lista de campeões da RSSSF dá o vencedor do play-off do 2º lugar (La Fiorita e Tre Penne), que ficou fora do
-   escopo.
+   escopo. **Recomendação:** manter como está: o 2º da liga como vice, e o vencedor do play-off do 2º lugar na
+   observação.
 - **PE-45 (smr-1):** Guilherme ou revisão: confirmar que os clubes da Serie A2 que jogaram o play-off do título (1987/88
    a 1995/96) ficam na classificação final, com uma observação. O vice de 1987/88 (Virtus) e o campeão de 1995/96
-   (Libertas) eram clubes da A2.
+   (Libertas) eram clubes da A2. **Recomendação:** manter como está.
 - **PE-46 (urs-1):** Confirmar com o Guilherme a identidade de 1938: o Stalinets Leningrad e o Zenit Leningrad jogaram a
    mesma temporada e os links dos dois levam ao artigo do Zenit. O Stalinets ficou como "Zenit Saint Petersburg", que é
    a linhagem pela nota da RSSSF de 1940, e o Zenit de 1938 ficou à parte, como "Zenit Leningrad" (o precedente do
-   lux-1).
+   lux-1). **Recomendação:** manter como está.
 - **PE-47 (urs-1):** Krylia Sovetov Moscow: os dois links vermelhos de grafias diferentes ("FC Krylia Sovetov Moscow" em
    1938 e 1940; "SC Krylia Sovetov Moscow" de 1945 a 1948) viraram um clube só, porque a RSSSF chama os dois de "Krylya
-   Sovetov Moskva". O Guilherme deve confirmar. O MVO, sem link nem artigo, ficou como "MVO Moscow".
+   Sovetov Moskva". O Guilherme deve confirmar. O MVO, sem link nem artigo, ficou como "MVO Moscow". **Recomendação:**
+   manter como está.
 - **PE-48 (wal-1):** País do The New Saints e do Oswestry Town: pus WAL, porque os dois são da federação galesa e jogam
    a liga galesa, com a cidade Oswestry, que fica na Inglaterra. O irl-1 deu ao Derry City o país da sede (NIR). Se o
-   Guilherme preferir a sede, os dois passam para ENG, e o ENG tem de entrar no paises.csv.
+   Guilherme preferir a sede, os dois passam para ENG, e o ENG tem de entrar no paises.csv. **Recomendação:** manter
+   como está: o país da federação em que o clube joga.
 - **PE-49 (yug-1):** Decisão do Guilherme: o escopo aprovado falava em 64 edições, mas pede 62 + 1945 + 1945/46 +
    1991/92 = 65. A RSSSF conta os 62 sem o 1945 (da Srbija), e a pesquisa de escopo errou na conta. O pacote tem 65
-   edições. Se ele quiser 64, a saída é tirar o 1945 ou outra edição.
+   edições. Se ele quiser 64, a saída é tirar o 1945 ou outra edição. **Recomendação:** manter como está: 65 edições.
 - **PE-50 (yug-1):** Identidade a confirmar: o 'Prishtina' dos anos 1980 (artigo FC Prishtina, país KVX) ficou separado
    do 'Priština' do srb-1 (artigo FK Priština). São dois artigos na Wikipédia, mas podem ser o mesmo clube na história
-   do banco.
+   do banco. **Recomendação:** manter como está: separados, porque são dois artigos; a observação liga os dois.
 - **PE-51 (yug-1):** Identidade a confirmar: o HAŠK ficou como um clube só, embora os links das temporadas alternem
-   entre 'HAŠK' (a sociedade) e 'NK HAŠK' (o clube); o 'HAŠK Mladost' de 1933 também entra nele.
+   entre 'HAŠK' (a sociedade) e 'NK HAŠK' (o clube); o 'HAŠK Mladost' de 1933 também entra nele. **Recomendação:**
+   manter como está.
 
 ## 4. Achados da revisão abertos para a coleta Europa
 

@@ -117,7 +117,15 @@ CAMPEAO_RSSSF: dict[str, str] = {}
 # (temporada, mandante, visitante, data) -> (gols, gols, motivo): placar oficial de jogo decidido fora de campo
 DECIDIDOS: dict[tuple, tuple] = {}
 # clube que não está na temporada seguinte sem ter caído em campo (D-18; regra HUN1-004): o motivo e a fonte
-NAO_REBAIXADOS: dict[tuple, str] = {}
+# 1994/95 (PE-09): os 7 que não estão na liga de 1995/96 não caíram (decisão do Guilherme, 24/12/2026; fontes: a
+# Wikipédia, "1994–95 First League of Bosnia and Herzegovina", e a RSSSF, bih95.html, não falam em queda)
+_GUERRA_95 = ("torneio de guerra; nenhuma fonte dá queda em campo; decisão do Guilherme de 24/12/2026 (a liga de 1995/96 "
+              "foi formada com 16 clubes, e a Wikipédia e a RSSSF não falam em rebaixamento no torneio de 1994/95)")
+NAO_REBAIXADOS: dict[tuple, str] = {
+    ("1994/95", c): _GUERRA_95
+    for c in ("Bosna Visoko", "Slaven Živinice", "Rudar Zenica", "Natron Maglaj", "Budućnost Banovići",
+              "Vrbanjuša Sarajevo", "Usora Žabljak")
+}
 REBAIXADOS_SEM_SEGUINTE: dict[str, tuple[set, str]] = {}
 # temporadas em que "rebaixado" é a marca da Wikipédia
 REBAIXADOS_PELA_MARCA: set = set()
@@ -133,8 +141,8 @@ POSICAO_OFICIAL: dict[str, dict[str, tuple[int, str]]] = {}
 EXPLICACOES: dict[str, list[str]] = {
     "1994/95": ["a liga de 1995/96 foi formada com 16 clubes; os 7 de 1994/95 que não estão nela (Bosna Visoko, Slaven "
                 "Živinice, Rudar Zenica, Natron Maglaj, Budućnost Banovići, Vrbanjuša Sarajevo e Usora Žabljak) ficam como "
-                "rebaixados pela regra (quem não está na seguinte); as fontes não falam em rebaixamento num torneio de "
-                "grupos",
+                "não rebaixados (D-18): foi um torneio de guerra, e nenhuma fonte dá queda em campo (decisão do "
+                "Guilherme de 24/12/2026; antes, ficavam como rebaixados pela regra de quem não está na seguinte)",
                 "os grupos regionais (e o grupo final, em Zenica) foram jogados numa cidade só; o mando dos quadros da "
                 "Wikipédia e o da RSSSF diferem em 17 jogos: fica o da Wikipédia, que dá as datas"],
     "1995/96": ["a matriz da Wikipédia e as rodadas da RSSSF (240 jogos) dão os mesmos placares, mas as duas tabelas "

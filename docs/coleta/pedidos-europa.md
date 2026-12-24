@@ -4295,3 +4295,18 @@ Para o agente 1 (banco e painel) e o agente de revisão. O levantamento completo
 4. **Fichas (`coleta/comum-europa/documentacao/`):** a seção falsa "Rebaixamentos fora de campo" (uma regex com o nome de um dicionário) saiu de 27 fichas.
 
 Os pacotes refeitos passaram no teste de carga e pedem recarga se já estiverem no banco. Commit: o desta etapa.
+
+## Pendências da Europa, decisões aplicadas — 24/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão. O Guilherme aprovou em 24/12/2026 as recomendações do `docs/coleta/pendencias-europa.md` (seções 2 e 3). Aplicadas nos importadores e nos pacotes:
+
+1. **mlt-1 (PE-T2, uma regra só para o mando):** o mando da matriz só muda quando o ogol e a RSSSF concordam; 89 jogos voltaram ao mando da matriz. Nas temporadas sem data, a ordem dos jogos sai do mandante, e os ids de 39 outros jogos mudaram: **recarregar o mlt-1 inteiro, não por id**.
+2. **fin-1 (PE-T3):** 32 clubes com o nome curto na exibição (HJK, TPS, KuPS, MyPa, VPS...); a chave não muda, mas o nome muda em todos os arquivos do pacote.
+3. **mkd-1 (PE-T5):** a linha do Vardar de 2010/11 ganhou a observação (caiu em campo e ficou com a vaga comprada).
+4. **bih-1 (PE-09):** os 7 clubes de 1994/95 que não estão em 1995/96 ficam como não rebaixados (D-18).
+5. **irl-1 (PE-24):** 31 jogos anulados entram como n/p (sem placar, fora das tabelas): 17 do Dublin City em 2006 e 14 do Monaghan United em 2012. O pacote passa a 16.099 jogos. O importador também deixou de mudar o relatório a cada execução.
+6. **ltu-1 (PE-29):** o "Sakalas Šiauliai" (antes da guerra e 2001 a 2003) é um clube novo, separado do FK Kareda (120 clubes); o Kareda de 2000 não caiu (D-18).
+7. **lux-1 (PE-31):** a 1909/10 tem 21 jogos (o pacote, 13.525); dois sem placar estão como `vit_m`, que o painel ainda não mostra (fica "sem placar").
+8. **smr-1 (PE-44):** o vencedor do play-off do 2º lugar fica na observação das edições de 2022/23 a 2025/26.
+
+Os pacotes passaram no teste de carga e pedem recarga se já estiverem no banco. Commit: o desta etapa.
