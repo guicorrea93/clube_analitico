@@ -47,8 +47,10 @@ de cada clube de 2001 a 2016; os números conferidos com os das tabelas da RSSSF
   - Hiriyaa (Hinnavaru, 2005) ≠ Haspress Club (Hinnavaru, 2001): a tabela histórica (à parte);
   - os times de ilha da Minivan Championship (AA. Maalhos, DH. Kudahuvadhoo, SH. Milandhoo e GDH. Thinadhoo em 2017;
     B. Fehendhoo e TH. Thimarafushi em 2018) são as seleções das ilhas (a Wikipédia liga o artigo da ilha), à parte dos
-    clubes da ilha que jogaram antes (o GDH. Thinadhoo ≠ Thinadhoo ZC; a confirmar), menos os que têm o artigo de clube
-    (Foakaidhoo FC, Nilandhoo SC);
+    clubes da ilha que jogaram antes, menos os que têm o artigo de clube (Foakaidhoo FC, Nilandhoo SC). GDH. Thinadhoo ≠
+    Thinadhoo ZC, confirmado em 24/12/2026 pela RSSSF: em 2017, "Zone 7: GDH. Thinadhoo [aka Thinadhoo Sports]"
+    (maled2017.html); em 2008, o Thinadhoo Sports e o Thinadhoo Zuvaanunge Club disputam a mesma zona 7 (maled08.html:
+    "Thinadhoo TIMFES 5-2 Thinadhoo Sports"; "Thinadhoo Zuvaanunge Club qualified automatically"): dois clubes;
   - New Radiant de 2025/26: o mesmo New Radiant (1979), que voltou da suspensão de 2019 na vaga do Super United Sports,
     falido (a RSSSF: "New Radiant SC replaced Super United Sports, who went bankrupt"); a vaga não muda o clube.
 
