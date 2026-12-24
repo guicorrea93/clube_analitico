@@ -1,12 +1,12 @@
 clube,regiao,cidade,pais,nomes_fonte
+Air Force United,Pathum Thani,Pathum Thani,THA,ogol:Air Force United:2014-2018|rsssf:Royal Thai Air Force:1996-2003|rsssf:Air Force Central:2014-2018|wikipedia:Royal Thai Air Force:1997
 Army United,Bangkok,Bangkok,THA,ogol:Royal Thai Army FC:2010|ogol:Army United:2011-2015|rsssf:Royal Thai Army:1996-2008|rsssf:Royal Thai Army (Bangkok):2010-2012|rsssf:Army United:2013-2016|wikipedia:Royal Thai Army:1997
 Ayutthaya United,Phra Nakhon Si Ayutthaya,Ayutthaya,THA,ogol:Ayutthaya FC:2025|rsssf:Ayutthaya United:2025
-BBCU,Bangkok,Bangkok,THA,ogol:BB-CU FC:2009-2012|rsssf:Chula-Sinthana:2008|rsssf:Chula United:2009|rsssf:BBCU FC:2012|rsssf:Big Bang Chula United:2016
+BBCU,Bangkok,Bangkok,THA,ogol:BB-CU FC:2009-2012|rsssf:Sinthana:1996-2003|rsssf:Chula-Sinthana:2008|rsssf:Chula United:2009|rsssf:BBCU FC:2012|rsssf:Big Bang Chula United:2016|wikipedia:Sinthana:1997
 BG Pathum United,Pathum Thani,Pathum Thani,THA,ogol:BG Pathum United:2009-2025|rsssf:Bangkok Glass:2009|rsssf:Bangkok Glass (Pathum Thani):2010-2018|rsssf:BG Pathum United:2020-2025
 Bangkok Bank,Bangkok,Bangkok,THA,rsssf:Bangkok Bank:1996-2000|rsssf:Bangkok Bank Ltd.:2001-2008|wikipedia:Bangkok Bank:1997
 Bangkok Bank of Commerce,Bangkok,Bangkok,THA,rsssf:Bangkok Bank of Commerce:1996-1999
 Bangkok Christian College,Bangkok,Bangkok,THA,rsssf:Bangkok Christian College:2002
-Bangkok Metropolitan Administration,Bangkok,Bangkok,THA,rsssf:Stock Exchange of Thailand:1996|rsssf:Bangkok Metropolitan Administration:1998-2000|wikipedia:Bangkok Metro:1997
 Bangkok United,Pathum Thani,Pathum Thani,THA,ogol:Bangkok United:2009-2025|rsssf:Bangkok University:2003-2008|rsssf:Bangkok United:2009-2025|rsssf:Bangkok United (Bangkok):2010
 Buriram United,Buriram,Buriram,THA,ogol:Buriram United:2009-2025|rsssf:Provincial Electrical Authority:2004-2009|rsssf:Buriram PEA (Buriram):2010-2011|rsssf:Buriram United (Buriram):2012|rsssf:Buriram United:2013-2025
 Chainat Hornbill,Chai Nat,Chai Nat,THA,ogol:Chainat Hornbill:2012-2019|rsssf:Chainat FC:2012-2016|rsssf:Chainat Hornbill:2018-2019
@@ -15,7 +15,6 @@ Chiangmai United,Chiang Mai,Chiang Mai,THA,ogol:Chiangmai United:2021|rsssf:Chia
 Chiangrai United,Chiang Rai,Chiang Rai,THA,ogol:Chiangrai United:2011-2025|rsssf:Chiangrai United:2011-2025
 Chonburi,Chonburi,Chonburi,THA,ogol:Chonburi:2009-2025|rsssf:Chonburi FC (Chonburi):2006-2012|rsssf:Chonburi FC:2013-2025
 Customs United,Bangkok,Bangkok,THA,rsssf:Customs Department:2008
-Esan United,Ubon Ratchathani,Ubon Ratchathani,THA,ogol:Sisaket FC:2010-2011|ogol:Esan United:2012|rsssf:Si Sa Ket (Si Sa Ket):2010-2011|rsssf:Esan United:2012
 Kanchanaburi Power,Kanchanaburi,Kanchanaburi,THA,ogol:Kanchanaburi FC:2025|rsssf:Kanchanaburi Power:2025
 Khon Kaen,Khon Kaen,Khon Kaen,THA,ogol:Khon Kaen FC:2011|rsssf:Khon Kaen:2011
 Khon Kaen United,Khon Kaen,Khon Kaen,THA,ogol:Khon Kaen United:2021-2024|rsssf:Khon Kaen United:2021-2024
@@ -32,17 +31,16 @@ Police Tero,Bangkok,Bangkok,THA,ogol:BEC Tero Sasana:2009-2017|ogol:Police Tero:
 Police United,Bangkok,Bangkok,THA,ogol:Police United:2010-2014|rsssf:Police:1996-2001|rsssf:Royal Thai Police:2007|rsssf:Police United (Pathum Thani):2010-2014|wikipedia:Royal Thai Police:1997
 Port,Bangkok,Bangkok,THA,ogol:Singhtarua Football Club:2009|ogol:Thai Port FC:2010-2012|ogol:Port FC:2014-2025|rsssf:Port Authority of Thailand:1996-2008|rsssf:Thai Port:2009|rsssf:Thai Port (Bangkok):2010-2012|rsssf:Singhtarua:2014|rsssf:Port FC (Bangkok):2015|rsssf:Port FC:2017-2025|wikipedia:Port Authority:1997
 Prachuap,Prachuap Khiri Khan,Prachuap Khiri Khan,THA,ogol:Prachuap FC:2018-2025|rsssf:PT Prachuap:2018-2025
+RBAC,Bangkok,Bangkok,THA,rsssf:Stock Exchange of Thailand:1996|rsssf:Bangkok Metropolitan Administration:1998-2000|rsssf:Ratana Bundit Bangkok:2001|wikipedia:Bangkok Metro:1997
 Rajpracha,Nonthaburi,Nonthaburi,THA,rsssf:UCOM-Rajpracha:1996|rsssf:UCOM Rajpracha:1998|wikipedia:UCOM Raj Pracha:1997
 Rajvithi,Bangkok,Bangkok,THA,rsssf:Rajvithi-Agfatech:1996
 Ratchaburi Mitr Phol,Ratchaburi,Ratchaburi,THA,ogol:Ratchaburi:2013-2025|rsssf:Ratchaburi:2013-2018|rsssf:Ratchaburi Mitr Phol:2019-2025
-Rattana Bundit,Bangkok,Bangkok,THA,rsssf:Ratana Bundit Bangkok:2001
 Rayong,Rayong,Rayong,THA,ogol:Rayong FC:2020-2025|rsssf:Rayong FC:2020-2025
 Samut Prakan City,Samut Prakan,Samut Prakan,THA,ogol:Pattaya United:2009-2018|ogol:Samut Prakan City:2019-2021|rsssf:Coke-Bangpra (Chonburi):2008|rsssf:Pattaya United:2009-2018|rsssf:Pattaya United (Chonburi):2010|rsssf:Samut Prakan City:2019-2021
 Samut Songkhram,Samut Songkhram,Samut Songkhram,THA,ogol:Samut Songkhram:2009-2014|rsssf:Samut Songkhram:2008-2014|rsssf:Samut Songkhram (Samut Songkhram):2010-2012
 Saraburi,Saraburi,Saraburi,THA,ogol:Saraburi:2015|rsssf:Saraburi:2015
 Singha-Thamrongthai,Bangkok,Bangkok,THA,rsssf:Singha-Thamrongthai:1996
-Sinthana,Bangkok,Bangkok,THA,rsssf:Sinthana:1996-2003|wikipedia:Sinthana:1997
-Sisaket United,Sisaket,Sisaket,THA,ogol:Sisaket United:2014-2017|rsssf:Si Sa Ket (Si Sa Ket):2014-2015|rsssf:Si Sa Ket FC:2016-2017
+Sisaket,Sisaket,Sisaket,THA,ogol:Sisaket FC:2010-2011|ogol:Esan United:2012|ogol:Sisaket United:2014-2017|rsssf:Si Sa Ket (Si Sa Ket):2010-2015|rsssf:Esan United:2012|rsssf:Si Sa Ket FC:2016-2017
 Songkhla United,Songkhla,Songkhla,THA,ogol:Wuachon United:2012|ogol:Songkhla United:2013-2014|rsssf:Wuachon United (Songkhla):2012|rsssf:Songkhla United:2013-2014
 Sriracha,Chonburi,Sriracha,THA,ogol:Sriracha FC:2009-2011|rsssf:Sriracha:2009-2011
 Sukhothai,Sukhothai,Sukhothai,THA,ogol:Sukhothai FC:2017-2025|rsssf:Sukhothai FC:2016-2025
@@ -54,4 +52,4 @@ Thai Honda,Bangkok,Bangkok,THA,ogol:Thai Honda FC:2017|rsssf:Thai-Honda:2006-200
 Thailand Tobacco Monopoly,Bangkok,Bangkok,THA,ogol:TTM Samut Sakhon:2009|ogol:TTM Phichit:2010-2011|ogol:TTM Chaingmai:2012|rsssf:Thailand Tobacco Monopoly:1996-2008|rsssf:TTM Samut Sakhon:2009|rsssf:TTM Phichit (Phichit):2010-2011|rsssf:TTM Chiang Mai (Chiang Mai):2012
 Trat,Trat,Trat,THA,ogol:Trat FC:2019-2023|rsssf:Trat FC:2019-2023
 Ubon UMT United,Ubon Ratchathani,Ubon Ratchathani,THA,ogol:Ubon UMT:2017-2018|rsssf:Ubon UMT United:2017-2018
-Uthai Thani,Uthai Thani,Uthai Thani,THA,ogol:Air Force United:2014-2018|ogol:Uthai Thani:2023-2025|rsssf:Royal Thai Air Force:1996-2003|rsssf:Air Force Central:2014-2018|rsssf:Uthai Thani:2023-2025|wikipedia:Royal Thai Air Force:1997
+Uthai Thani,Uthai Thani,Uthai Thani,THA,ogol:Uthai Thani:2023-2025|rsssf:Uthai Thani:2023-2025

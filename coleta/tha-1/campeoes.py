@@ -5,7 +5,9 @@ escopo de 16/12/2026).
 A tabela tem uma linha por temporada: "|align=center|[[1996–97 Thailand Soccer League|1996–97]]", depois uma célula por
 linha (campeão, vice, 3º, artilheiro, gols). 1996/97 não tem 3º (a decisão foi no mata-mata dos 4 primeiros).
 
-Uso como biblioteca: lista() -> [{"temporada": "1996/97", "campeao", "vice", "terceiro": nome de exibição ou None}];
+Uso como biblioteca: lista() -> [{"temporada": "1996/97", "campeao", "vice", "terceiro": nome de exibição ou None,
+"artilheiros": [{"jogador", "clube", "gols"}] (as colunas 4 e 5; só entram no pacote onde uma 2ª fonte confere,
+explicacoes.ARTILHEIROS)}];
 para conferir: python coleta/tha-1/campeoes.py
 """
 from __future__ import annotations
@@ -45,11 +47,18 @@ def lista() -> list[dict]:
             nomes.append(None if c in ("-", "—", "–") else clube(c, tp))
             if c not in ("-", "—", "–") and nomes[-1] is None:
                 raise SystemExit(f"clube sem regra na lista de campeões: {c!r} ({tp}; acrescente em clubes_tha.REGRAS)")
-        saida.append({"temporada": tp, "campeao": nomes[0], "vice": nomes[1], "terceiro": nomes[2]})
+        art = []
+        if len(cel) > 4 and cel[4].isdigit():   # artilheiro(s) e gols: "Ampon Ampansuwan (TOT)", "21"
+            for p in re.split(r"<br\s*/?>", cel[3]):
+                ma = re.fullmatch(r"\s*\|?\s*(.+?)\s*\(([^()]+)\)\s*", p)
+                if not ma or clube(ma.group(2), tp) is None:
+                    raise SystemExit(f"artilheiro sem clube na lista de campeões: {p!r} ({tp})")
+                art.append({"jogador": ma.group(1), "clube": clube(ma.group(2), tp), "gols": int(cel[4])})
+        saida.append({"temporada": tp, "campeao": nomes[0], "vice": nomes[1], "terceiro": nomes[2], "artilheiros": art})
     return saida
 
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     for x in lista():
-        print(x["temporada"], "|", x["campeao"], "|", x["vice"], "|", x["terceiro"])
+        print(x["temporada"], "|", x["campeao"], "|", x["vice"], "|", x["terceiro"], "|", x["artilheiros"])

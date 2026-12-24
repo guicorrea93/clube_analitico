@@ -7,7 +7,10 @@
   RSSSF completa os jogos que faltam no ogol, vale no "awd" e confere os placares; a data da RSSSF entra quando a do
   ogol é a do dia seguinte). 1996/97: a fase final dos 4 primeiros (semifinais e final).
 - Classificação: a tabela da RSSSF (a da Wikipédia em 1997), com o campeão e o vice da lista em cima; em 1996/97, os
-  semifinalistas em 3º e 4º.
+  semifinalistas em 3º e 4º. Rebaixado: o marcado na RSSSF e os de explicacoes.REBAIXADOS.
+- Artilheiro: o da lista de campeões da Wikipédia en, nas temporadas em que uma 2ª fonte confere (explicacoes.ARTILHEIROS).
+- Revisão de 16/12/2026 (docs/revisao/tha-1.md, THA1-001 a THA1-021): correções com prova no explicacoes.py e no
+  clubes_tha.py; hora do ogol na hora da Tailândia (fontes.hora_local).
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol
   nos placares; os placares que ficam contra a matriz de resultados da Wikipédia (2007 a 2016 e 2025/26).
 
@@ -29,13 +32,15 @@ import fontes as F  # noqa: E402
 from baixar_wikipedia import temporadas as titulos_wiki  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_tha import CLUBES, cidade_da_epoca, clube  # noqa: E402
-from explicacoes import AWD, JOGO_CORRIGE, TABELA_RSSSF  # noqa: E402
+from explicacoes import (ARTILHEIROS, AWD, JOGO_CORRIGE, PUNICOES, REBAIXADOS, SAIDAS, TABELA_CORRIGE,  # noqa: E402
+                         TABELA_RSSSF)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
 DADOS = RAIZ / "data" / "coleta" / "tha-1"
 PACOTE = DADOS / "pacote"
 ORDEM_FASE = {"Liga": 0, "Semifinais": 1, "Final": 2}
+USADAS: set = set()   # chaves do JOGO_CORRIGE que acharam o jogo (as outras são avisadas no fim)
 TEXTO_TEMPORADA = {
     "1996/97": "primeira edição da liga, 18 clubes em turno e returno; os 4 primeiros jogaram a fase final (semifinais e "
                "final em jogo único) e o Bangkok Bank foi campeão; a RSSSF só tem 43 jogos da fase de liga (\"known "
@@ -45,8 +50,8 @@ TEXTO_TEMPORADA = {
             "jogos): só a tabela da Wikipédia",
     "1998": "sem os jogos (a RSSSF só tem a tabela)",
     "1999": "a RSSSF só tem os jogos das primeiras rodadas",
-    "2013": "o Esan United foi excluído no meio da temporada e os resultados dele foram anulados (RSSSF): ficam de fora "
-            "da tabela e dos jogos",
+    "2013": "o Esan United (o Sisaket de 2014 em diante) foi excluído no meio da temporada e os resultados dele foram "
+            "anulados (RSSSF): ficam de fora da tabela e dos jogos",
     "2016": "temporada interrompida pela morte do rei Bhumibol (13/10/2016): a federação deu como final a tabela daquele "
             "dia, com o Muangthong United campeão (RSSSF); os jogos que faltavam não foram jogados",
     "2020/21": "temporada começada em fevereiro de 2020, parada pela covid de março a setembro e terminada em março de 2021",
@@ -123,18 +128,46 @@ def edicao(of: dict) -> dict:
     pv = pontos_vitoria(tab)
     r["pv"] = pv
     rj = F.rsssf_jogos(tp)
-    extra = [j for j in rj if j["fase"] != "Liga"]   # fase final de 1996/97
-    rj = [j for j in rj if j["fase"] == "Liga"]
     og = F.ogol(tp)
-    # correções com prova (explicacoes.py), antes de casar o ogol com a RSSSF (o mando trocado não casaria)
-    for j in og:
-        c = JOGO_CORRIGE.get((tp, j["data"], j["mandante"], j["visitante"]))
-        if c:
-            muda = {k: v for k, v in c.items() if k in ("mandante", "visitante", "gm", "gv", "data")}
+    # correções com prova (explicacoes.py), antes de casar o ogol com a RSSSF (o mando trocado não casaria); as de
+    # "fonte": "RSSSF" valem para os jogos da RSSSF (revisão de 16/12/2026, THA1-006 e THA1-013), as outras para os do ogol
+    for fonte, js in (("RSSSF", rj), ("ogol", og)):
+        for j in js:
+            k = (tp, j["data"], j["mandante"], j["visitante"])
+            c = JOGO_CORRIGE.get(k)
+            if not c or c.get("fonte", "ogol") != fonte:
+                continue
+            USADAS.add(k)
+            muda = {x: v for x, v in c.items() if x in ("mandante", "visitante", "gm", "gv", "data", "rodada")}
+            if "mandante" in muda:
+                j["lados_fonte"] = (j["mandante"], j["visitante"], j["gm"], j["gv"])
             r["obs"].append(f"{j['mandante']} x {j['visitante']} ({j['data']}): " + ("corrigido: " if muda else "divergência: ")
                             + c["motivo"])
             j.update(muda, corrigido=bool(muda))
             j["obs"].append(("corrigido: " if muda else "divergência: ") + c["motivo"])
+    extra = [j for j in rj if j["fase"] != "Liga"]   # fase final de 1996/97
+    rj = [j for j in rj if j["fase"] == "Liga"]
+    # THA1-011 (revisão de 16/12/2026): o ogol troca a rodada da ida com a da volta em alguns pares (2012, 2020/21,
+    # 2021/22, 2023/24, 2024/25: o jogo de setembro na rodada 30 e o de maio na rodada 1); quando o jogo mais cedo do par
+    # tem a rodada maior, as duas trocam (o transfermarkt e a RSSSF dão a rodada trocada em 26 dos 28 jogos; os 2 de 2012,
+    # sem as duas fontes, ficam com a rodada dos outros jogos do dia)
+    por_par = defaultdict(list)
+    for j in og:
+        if j.get("rodada"):
+            por_par[frozenset((j["mandante"], j["visitante"]))].append(j)
+    trocadas = 0
+    for js in por_par.values():
+        if len(js) != 2 or js[0]["mandante"] == js[1]["mandante"] or not all(j["data"] for j in js):
+            continue
+        a, b = sorted(js, key=lambda j: j["data"])
+        if a["rodada"] > b["rodada"]:
+            for j, nova in ((a, b["rodada"]), (b, a["rodada"])):
+                j["obs"].append(f"rodada {nova} (o ogol dá {j['rodada']}, a do outro jogo do par; ida e volta com as rodadas "
+                                "trocadas)")
+                j["rodada"] = nova
+                trocadas += 1
+    if trocadas:
+        r["obs"].append(f"{trocadas} jogos com a rodada da ida trocada com a da volta no ogol: ficam com a do outro jogo")
     if tab and all(x["jogos"] for x in tab):
         r["esperados"] = sum(x["jogos"] for x in tab) // 2
     esperados = r["esperados"]
@@ -306,10 +339,12 @@ def edicao(of: dict) -> dict:
 
 
 def autores(j: dict) -> tuple[list[dict], str]:
-    a = F.ler_rsssf.autores(j["autores"], j["gm"], j["gv"])
+    # no jogo com o mando corrigido (THA1-006), os autores estão na ordem da RSSSF: o mandante dela primeiro
+    m0, v0, gm0, gv0 = j.get("lados_fonte") or (j["mandante"], j["visitante"], j["gm"], j["gv"])
+    a = F.ler_rsssf.autores(j["autores"], gm0, gv0)
     if not a:
         return [], j["autores"].strip("[] ")
-    lados = (j["mandante"], j["visitante"])
+    lados = (m0, v0)
     gols = [{"clube": lados[i], "jogador": re.sub(r"\s+", " ", nome).strip(" .,'"), "minuto": mi, "acrescimo": None,
              "tipo": tipo, "fonte": "RSSSF"} for i, lado in enumerate(a) for nome, mi, tipo in lado]
     if len(gols) != j["gm"] + j["gv"] or sum(1 for g in gols if g["clube"] == j["mandante"]) != j["gm"]:
@@ -343,17 +378,35 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
     if topo:
         ordem = sorted(ordem, key=lambda x: topo.index(x["clube"]) if x["clube"] in topo else len(topo))
     clf = []
+    corrige = TABELA_CORRIGE.get(tp, {})
+    rebaixados = REBAIXADOS.get(tp, {})
+    assert set(corrige) <= {x["clube"] for x in tab} and set(rebaixados) <= {x["clube"] for x in tab}, (tp, corrige, rebaixados)
     for i, x in enumerate(ordem, 1):
+        notas = [obs_linha.get(x["clube"], "")]
         ajuste = ""
         if pv and x.get("v") is not None and x["pontos"] is not None and x["pontos"] != pv * x["v"] + x["e"]:
             ajuste = x["pontos"] - (pv * x["v"] + x["e"])
-            r["obs"].append(f"{x['clube']}: {ajuste:+d} ponto(s) na tabela ({r['fonte_tabela']}; punição ou bônus)")
+            motivo = PUNICOES.get((tp, x["clube"]), "punição ou bônus")   # THA1-017
+            r["obs"].append(f"{x['clube']}: {ajuste:+d} ponto(s) na tabela ({r['fonte_tabela']}; {motivo})")
+            if (tp, x["clube"]) in PUNICOES:
+                notas.append(PUNICOES[(tp, x["clube"])])
         caiu = re.search(r"(?i)relegat", x.get("obs") or "") and not re.search(r"(?i)playoff", x.get("obs") or "")
+        if x["clube"] in rebaixados:   # THA1-015: rebaixado que a tabela da RSSSF não marca
+            caiu = True
+            notas.append(rebaixados[x["clube"]])
+        gp, gc = x["gp"], x["gc"]
+        if x["clube"] in corrige:   # THA1-018: gols de outra fonte (o tabelas_publicadas fica com os da RSSSF)
+            gp, gc = corrige[x["clube"]]["gp"], corrige[x["clube"]]["gc"]
+            notas.append(corrige[x["clube"]]["motivo"])
+        if (tp, x["clube"]) in SAIDAS:   # THA1-016
+            notas.append(SAIDAS[(tp, x["clube"])])
+        notas.append(cidade_da_epoca(x["clube"], tp))
         sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else ""
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
-                    "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "ajuste_pontos": ajuste,
-                    "situacao": sit, "fonte": r["fonte_tabela"] + (" (com o campeão e o vice da lista em cima)" if camp else ""),
-                    "observacao": "; ".join(o for o in (obs_linha.get(x["clube"], ""), cidade_da_epoca(x["clube"], tp)) if o)})
+                    "gols_pro": gp, "gols_contra": gc, "pontos": x["pontos"], "ajuste_pontos": ajuste,
+                    "situacao": sit, "fonte": r["fonte_tabela"] + (" (com o campeão e o vice da lista em cima)" if camp else "")
+                    + (" e gols da Wikipédia" if x["clube"] in corrige else ""),
+                    "observacao": "; ".join(o for o in notas if o)})
     return clf, pub
 
 
@@ -459,6 +512,11 @@ def main() -> None:
                     if sum(c.values()) == topo:
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
                                      "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+        elif tp in ARTILHEIROS:   # THA1-021 (D-75): o da lista da Wikipédia en, onde uma 2ª fonte confere
+            assert of["artilheiros"], tp
+            for x in of["artilheiros"]:
+                outra = "transfermarkt" if ARTILHEIROS[tp].startswith("transfermarkt") else "Wikipédia th"
+                ar_l.append(dict(x, temporada=tp, fonte=f"Wikipédia en (lista de campeões), conferido com: {outra}"))
         n_liga = sum(1 for j in jogos if j["fase"] == "Liga")
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados"] or "") if n_liga else "",
@@ -511,6 +569,10 @@ def main() -> None:
     escrever("conferencia", ["temporada", "jogos", "jogos_esperados", "tabelas_conferidas", "tabelas_divergentes", "gols",
                              "gols_com_autor", "observacao"], co_l)
     print(f"{len(ed_l)} edições, {len(pa_l)} jogos, {len(go_l)} gols com autor, {len(cl_l)} clubes")
+    if not so:
+        for k in sorted(set(JOGO_CORRIGE) - USADAS):
+            print("AVISO: correção do explicacoes.JOGO_CORRIGE sem jogo:", k)
+        assert all(k[0] in {e["temporada"] for e in ed_l} for k in SAIDAS)
     for r in res:
         print(r["tp"], "|", r["fonte_jogos"], "| jogos", len(r["jogos"]), "esp", r["esperados"], "| pv", r["pv"],
               "| conf", r["conf"], "| difs", len(r["difs"]), r["difs"][:2], "|", "; ".join(r["obs"])[:90])

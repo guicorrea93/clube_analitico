@@ -6,27 +6,266 @@
   certo, "motivo": a prova}.
 - AWD: jogos decididos fora de campo: chave (temporada, mandante, visitante) -> {"gm", "gv" (o placar dado), "campo"
   (o de campo, quando o ogol tem outro), "motivo"}.
-- JOGO_CORRIGE: jogos do ogol com placar, mando ou data errados: chave (temporada, data no ogol, mandante e visitante no
-  ogol) -> {"mandante", "visitante", "gm", "gv", "data" (os que mudam), "motivo"}; sem campo a mudar, só a observação
-  com a divergência.
+- JOGO_CORRIGE: jogos com placar, mando, data ou rodada errados: chave (temporada, data na fonte, mandante e visitante
+  na fonte) -> {"mandante", "visitante", "gm", "gv", "data", "rodada" (os que mudam), "motivo"}; sem campo a mudar, só a
+  observação com a divergência. Vale para os jogos do ogol; com "fonte": "RSSSF", para os da RSSSF.
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada.
+- TABELA_CORRIGE: números da classificação final que não são os da tabela da RSSSF (o tabelas_publicadas.csv continua
+  com a da RSSSF): chave temporada -> {clube: {"gp", "gc", "motivo"}}.
+- REBAIXADOS: rebaixados que a tabela da RSSSF não marca: chave temporada -> {clube: motivo}.
+- SAIDAS: clubes que saíram da liga sem rebaixamento: chave (temporada, clube) -> nota na classificação.
+- PUNICOES: motivo dos pontos tirados ou dados na tabela: chave (temporada, clube) -> motivo.
+- ARTILHEIROS: temporadas em que o artilheiro da lista de campeões da Wikipédia en (campeoes.py) confere com uma 2ª
+  fonte (regra D-75): chave temporada -> a 2ª fonte.
+
+Revisão de 16/12/2026 (docs/revisao/tha-1.md): os ids THA1-0xx estão em cada entrada. As fontes novas que a revisão usou
+(transfermarkt, Soccerway e Wikipédia th) estão no cache dela (data/cache/revisao/THA1/); as provas citam a página.
 """
 from __future__ import annotations
 
-CONSERTA_TEXTO: dict = {}
+CONSERTA_TEXTO: dict = {
+    # THA1-011: o título "Round 1 [postponed from Feb 26-28]" tem "26-28", que o leitor toma por placar: a linha não vira
+    # seção e os 9 jogos da rodada 1 (16/03 e 15/04/2016) ficavam na rodada 4
+    ("2016", 1): ("Round 1 [postponed from Feb 26-28]", "Round 1 [postponed]",
+                  "a RSSSF (thai2016) dá a rodada 1 adiada de 26-28/02 para 16/03; o leitor lia \"26-28\" como placar"),
+}
 OGOL_CORRIGE: dict = {}
 AWD: dict = {}
-JOGO_CORRIGE = {
+
+# --- THA1-006: mando invertido nos jogos da RSSSF (o par fica com o mesmo mandante nos dois turnos); o Soccerway
+# (int.soccerway.com/thailand/thai-league-1-<temporada>/results/) dá o outro mando na mesma data e com o mesmo placar
+_SW = "o Soccerway (thai-league-1-{t}) dá {m} {gm}-{gv} {v} na mesma data; a RSSSF repete o mandante do outro jogo do par (THA1-006)"
+
+
+def _rsssf_mando(tp: str, data: str, m: str, v: str, gm: int, gv: int, t: str) -> tuple:
+    """Entrada de JOGO_CORRIGE para o jogo da RSSSF `m x v` (a RSSSF dá v x m com o placar `gv-gm`)."""
+    return (tp, data, v, m), {"fonte": "RSSSF", "mandante": m, "visitante": v, "gm": gm, "gv": gv,
+                              "motivo": _SW.format(t=t, m=m, v=v, gm=gm, gv=gv)}
+
+
+# --- THA1-007 e THA1-008: mando invertido no ogol
+_TM = ("o ogol dá o mando trocado (o par fica com o mesmo mandante nos dois turnos); o transfermarkt (gesamtspielplan "
+       "THA1, saison_id {s}) dá {m} {gm}-{gv} {v} na mesma data{extra} (THA1-007)")
+_SW11 = ("o ogol dá o mando trocado; o Soccerway (thai-league-1-2011) e a matriz de resultados da Wikipédia en (2011 Thai "
+         "Premier League) dão {m} {gm}-{gv} {v}{extra} ({id_})")
+
+JOGO_CORRIGE = dict([
+    _rsssf_mando("2002/03", "2002-11-12", "Krung Thai Bank", "Port", 1, 1, "2002-2003"),
+    _rsssf_mando("2002/03", "2002-11-29", "Bangkok Christian College", "Super Power Samut Prakan", 1, 1, "2002-2003"),
+    _rsssf_mando("2002/03", "2003-01-19", "Bangkok Christian College", "Krung Thai Bank", 0, 1, "2002-2003"),
+    _rsssf_mando("2002/03", "2003-03-16", "Bangkok Christian College", "Bangkok Bank", 0, 1, "2002-2003"),
+    _rsssf_mando("2002/03", "2003-03-22", "Port", "Air Force United", 1, 3, "2002-2003"),
+    _rsssf_mando("2002/03", "2003-03-23", "TOT", "BBCU", 2, 2, "2002-2003"),
+    _rsssf_mando("2002/03", "2003-05-17", "Thailand Tobacco Monopoly", "Bangkok Christian College", 2, 0, "2002-2003"),
+    _rsssf_mando("2003/04", "2004-02-27", "Bangkok United", "Air Force United", 3, 0, "2003-2004"),
+    _rsssf_mando("2004/05", "2004-12-03", "Port", "Buriram United", 1, 1, "2004-2005"),
+    _rsssf_mando("2006", "2006-06-03", "Thailand Tobacco Monopoly", "Super Power Samut Prakan", 0, 0, "2006"),
+    _rsssf_mando("2006", "2006-06-17", "Krung Thai Bank", "Thailand Tobacco Monopoly", 2, 2, "2006"),
+])
+JOGO_CORRIGE.update({
     ("2020/21", "2020-02-15", "Suphanburi", "Sukhothai"): {
         "mandante": "Sukhothai", "visitante": "Suphanburi", "gm": 1, "gv": 0,
         "motivo": "o ogol dá o Suphanburi mandante nos dois jogos do par (15/02/2020 e 28/03/2021); a RSSSF (thai2020) dá "
                   "Sukhothai 1-0 Suphanburi em 15/02/2020"},
-}
+    # 2011 (THA1-007 e THA1-008)
+    ("2011", "2011-12-03", "Muangthong United", "Police United"): {
+        "mandante": "Police United", "visitante": "Muangthong United", "gm": 0, "gv": 2,
+        "motivo": _SW11.format(m="Police United", v="Muangthong United", gm=0, gv=2, extra="", id_="THA1-007")},
+    ("2011", "2011-12-17", "Thailand Tobacco Monopoly", "TOT"): {
+        "mandante": "TOT", "visitante": "Thailand Tobacco Monopoly", "gm": 2, "gv": 3,
+        "motivo": _SW11.format(m="TOT", v="Thailand Tobacco Monopoly", gm=2, gv=3, extra="", id_="THA1-007")},
+    ("2011", "2011-12-31", "Muangthong United", "Buriram United"): {
+        "mandante": "Buriram United", "visitante": "Muangthong United", "gm": 1, "gv": 0,
+        "motivo": _SW11.format(m="Buriram United", v="Muangthong United", gm=1, gv=0, extra="", id_="THA1-007")},
+    ("2011", "2011-12-24", "Army United", "Samut Prakan City"): {
+        "mandante": "Samut Prakan City", "visitante": "Army United", "gm": 1, "gv": 0,
+        "motivo": _SW11.format(m="Samut Prakan City", v="Army United", gm=1, gv=0, extra="", id_="THA1-007")},
+    ("2011", "2011-06-04", "Samut Prakan City", "Army United"): {
+        "mandante": "Army United", "visitante": "Samut Prakan City", "gm": 3, "gv": 3,
+        "motivo": "o ogol dá o mando trocado nos dois jogos do par; a matriz de resultados da Wikipédia en (2011 Thai "
+                  "Premier League) dá Army United 3-3 Samut Prakan City, e o Soccerway dá o returno (24/12) com o Samut "
+                  "Prakan City mandante (THA1-008)"},
+    ("2011", "2011-12-10", "Sisaket", "TOT"): {
+        "mandante": "TOT", "visitante": "Sisaket", "gm": 0, "gv": 0,
+        "motivo": "o ogol dá Esan United 0-0 TOT (o mando trocado nos dois jogos do par, não o placar); o Soccerway "
+                  "(thai-league-1-2011) dá TOT 0-0 Esan United em 10/12 e a matriz da Wikipédia en, TOT 0-0 Esan United; "
+                  "antes, a troca de placar pela matriz punha o 2-0 neste jogo (THA1-008)"},
+    ("2011", "2011-05-28", "TOT", "Sisaket"): {
+        "mandante": "Sisaket", "visitante": "TOT", "gm": 2, "gv": 0,
+        "motivo": "o ogol dá TOT 2-0 Esan United (o mando trocado nos dois jogos do par); a matriz de resultados da "
+                  "Wikipédia en dá Esan United 2-0 TOT, e o Soccerway dá o returno (10/12) com o TOT mandante; antes, a "
+                  "troca de placar pela matriz punha o 0-0 neste jogo (THA1-008)"},
+    ("2011", "2012-01-22", "Samut Songkhram", "TOT"): {
+        "mandante": "TOT", "visitante": "Samut Songkhram", "gm": 1, "gv": 0, "data": "2012-01-04",
+        "motivo": "o ogol dá Samut Songkhram 0-1 TOT em 22/01/2012 (o Samut Songkhram mandante nos dois jogos do par); o "
+                  "Soccerway (thai-league-1-2011, rodada 30) dá TOT 1-0 Samut Songkhram em 04/01/2012 e a matriz da "
+                  "Wikipédia en, TOT 1-0 Samut Songkhram (o Samut Songkhram 3-1 TOT é o jogo de 15/05); a data é a do "
+                  "Soccerway, a única fonte com o mando certo (THA1-008)"},
+    ("2012", "2012-10-10", "Police United", "BG Pathum United"): {
+        "motivo": "o Soccerway (thai-league-1-2012) dá BG Pathum United 1-3 Police United nesta data; o ogol e a matriz de "
+                  "resultados da Wikipédia en dão o Police United mandante (e o BG mandante no 2-0 de 07/04): fica o do "
+                  "ogol (THA1-007)"},
+    # 2014, 2018 e 2019 (THA1-007)
+    ("2014", "2014-03-15", "Buriram United", "Police Tero"): {
+        "mandante": "Police Tero", "visitante": "Buriram United", "gm": 3, "gv": 2,
+        "motivo": _TM.format(s=2013, m="Police Tero", v="Buriram United", gm=3, gv=2, extra=" (a RSSSF também)")},
+    ("2014", "2014-03-15", "Sisaket", "Chainat Hornbill"): {
+        "mandante": "Chainat Hornbill", "visitante": "Sisaket", "gm": 1, "gv": 1,
+        "motivo": _TM.format(s=2013, m="Chainat Hornbill", v="Sisaket", gm=1, gv=1, extra=" (a RSSSF também)")},
+    ("2014", "2014-05-31", "Samut Songkhram", "TOT"): {
+        "mandante": "TOT", "visitante": "Samut Songkhram", "gm": 1, "gv": 2,
+        "motivo": _TM.format(s=2013, m="TOT", v="Samut Songkhram", gm=1, gv=2, extra=" (a RSSSF também)")},
+    ("2014", "2014-06-08", "Super Power Samut Prakan", "Air Force United"): {
+        "mandante": "Air Force United", "visitante": "Super Power Samut Prakan", "gm": 0, "gv": 0,
+        "motivo": _TM.format(s=2013, m="Air Force Central", v="Super Power Samut Prakan", gm=0, gv=0,
+                             extra=" (a RSSSF também)")},
+    ("2018", "2018-04-08", "Navy", "Muangthong United"): {
+        "mandante": "Muangthong United", "visitante": "Navy", "gm": 4, "gv": 0,
+        "motivo": _TM.format(s=2017, m="Muangthong United", v="Navy", gm=4, gv=0, extra=" (a RSSSF também)")},
+    ("2019", "2019-04-03", "Chiangrai United", "Buriram United"): {
+        "mandante": "Buriram United", "visitante": "Chiangrai United", "gm": 0, "gv": 0,
+        "motivo": _TM.format(s=2018, m="Buriram United", v="Chiangrai United", gm=0, gv=0,
+                             extra=" e o returno (31/07, Chiangrai 4-0 Buriram) com o outro mando; a RSSSF repete o mando do "
+                                   "ogol")},
+    ("2019", "2019-04-03", "Muangthong United", "Chainat Hornbill"): {
+        "mandante": "Chainat Hornbill", "visitante": "Muangthong United", "gm": 3, "gv": 0,
+        "motivo": _TM.format(s=2018, m="Chainat Hornbill", v="Muangthong United", gm=3, gv=0,
+                             extra=" e o returno (31/07, Muangthong 3-0 Chainat) com o outro mando; a RSSSF repete o mando do "
+                                   "ogol")},
+    # THA1-009: datas do ogol contra RSSSF + transfermarkt + Soccerway (as três iguais)
+    ("2014", "2014-08-30", "PTT Rayong", "Chainat Hornbill"): {
+        "data": "2014-08-23",
+        "motivo": "o ogol dá 30/08/2014; a RSSSF (thai2014), o transfermarkt (saison_id 2013) e o Soccerway dão 23/08/2014 "
+                  "(THA1-009)"},
+    ("2014", "2014-08-31", "Samut Songkhram", "Super Power Samut Prakan"): {
+        "data": "2014-08-24",
+        "motivo": "o ogol dá 31/08/2014; a RSSSF (thai2014), o transfermarkt (saison_id 2013) e o Soccerway dão 24/08/2014 "
+                  "(THA1-009)"},
+    ("2014", "2014-08-31", "Suphanburi", "Sisaket"): {
+        "data": "2014-08-24",
+        "motivo": "o ogol dá 31/08/2014; a RSSSF (thai2014), o transfermarkt (saison_id 2013) e o Soccerway dão 24/08/2014 "
+                  "(THA1-009)"},
+    ("2018", "2018-08-08", "Chiangrai United", "Air Force United"): {
+        "data": "2018-08-04",
+        "motivo": "o ogol dá 08/08/2018 (dia das quartas da FA Cup entre os dois); a RSSSF (thai2018), o transfermarkt "
+                  "(saison_id 2017) e o Soccerway dão 04/08/2018 (THA1-009)"},
+    ("2020/21", "2020-07-05", "Nakhon Ratchasima", "Ratchaburi Mitr Phol"): {
+        "data": "2021-02-10",
+        "motivo": "o ogol dá 05/07/2020, no meio da parada da covid (rodada 18); a RSSSF (thai2020), o transfermarkt "
+                  "(saison_id 2020) e o Soccerway dão 10/02/2021 (THA1-009)"},
+    # THA1-011: rodada do ogol contra a RSSSF e o transfermarkt (as duas iguais)
+    ("2019", "2019-06-01", "Sukhothai", "Buriram United"): {
+        "rodada": 11, "motivo": "o ogol dá a rodada 13; a RSSSF (thai2019) e o transfermarkt (saison_id 2018) dão a 11 (THA1-011)"},
+    ("2019", "2019-05-25", "Nakhon Ratchasima", "Port"): {
+        "rodada": 12, "motivo": "o ogol dá a rodada 11; a RSSSF (thai2019) e o transfermarkt (saison_id 2018) dão a 12 (THA1-011)"},
+    ("2019", "2019-05-29", "Muangthong United", "Sukhothai"): {
+        "rodada": 13, "motivo": "o ogol dá a rodada 12; a RSSSF (thai2019) e o transfermarkt (saison_id 2018) dão a 13 (THA1-011)"},
+})
+
+# THA1-013: 1996/97, só a RSSSF tem os jogos ("known results"); nada muda, fica a nota
+_JAN97 = ("a RSSSF dá os dois jogos do par em dias seguidos (TOT 1-1 Bangkok Bank em 08/01 e Bangkok Bank 0-0 TOT em "
+          "09/01/1997), e o par ainda se encontra na semifinal; um dos dois pode ser de outra competição; nenhuma outra fonte "
+          "tem os jogos da fase de liga de 1996/97 (THA1-013)")
+_BLOCO = ("a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só (\"23/25- 1-97\"), e o pacote põe todos no dia 23; o {c} tem "
+          "dois jogos no bloco, um deles deve ser de 25/01 (THA1-013)")
+for _k, _c in ((("1996/97", "1997-01-08", "TOT", "Bangkok Bank"), None), (("1996/97", "1997-01-09", "Bangkok Bank", "TOT"), None),
+               (("1996/97", "1997-01-23", "Port", "Rajvithi"), "Port"), (("1996/97", "1997-01-23", "TOT", "Port"), "Port"),
+               (("1996/97", "1997-01-23", "Navy", "Police United"), "Navy"),
+               (("1996/97", "1997-01-23", "Thai Farmers Bank", "Navy"), "Navy")):
+    JOGO_CORRIGE[_k] = {"fonte": "RSSSF", "motivo": _JAN97 if _c is None else _BLOCO.format(c=_c)}
+
 TABELA_RSSSF = {
     "1996/97": "A tabela da RSSSF não fecha (848 gols marcados e 857 sofridos; a própria RSSSF avisa: \"total GD -5 "
                "(mistake with RTAF?)\"), e a linha do Royal Thai Air Force (14-12-8, 60-50) é igual à do Royal Thai Army; a "
-               "Wikipédia en dá ao Air Force 48-35 e ao Singha-Thamrongthai 26-101 (a RSSSF, 26-111), mas também não fecha "
-               "(836 a 832). Fica a da RSSSF.",
+               "Wikipédia en e a th dão ao Air Force 48-35 e ao Singha-Thamrongthai 26-101 (a RSSSF, 26-111), números que "
+               "ficam na classificação (TABELA_CORRIGE; THA1-018), mas também não fecham (836 a 832); a th dá ainda "
+               "Sinthana 45-53 e Police 51-39 (a RSSSF e a en, 45-45 e 53-39), que ficam como estão (só uma fonte)",
     "2001/02": "A RSSSF não tem um dos dois BEC Tero Sasana x Bangkok Bank (só o Bangkok Bank 0-0 BEC Tero Sasana): 131 "
                "dos 132 jogos.",
+}
+
+# THA1-018: a linha do Air Force é a do Army na RSSSF; a en e a th (módulo da tabela, fonte fat.or.th/web/tpl1996.php
+# pelo archive.org) dão os mesmos números
+_T97 = ("gols da Wikipédia en (1996–97 Thailand Soccer League) e da th (ไทยแลนด์ซอกเกอร์ลีก ฤดูกาล 2539/40): {gp}-{gc}; a "
+        "RSSSF dá {r} e admite o erro (\"mistake with RTAF?\"); a tabela não fecha em nenhuma fonte (THA1-018)")
+TABELA_CORRIGE = {
+    "1996/97": {
+        "Air Force United": {"gp": 48, "gc": 35, "motivo": _T97.format(gp=48, gc=35, r="60-50 (a linha do Army)")},
+        "Singha-Thamrongthai": {"gp": 26, "gc": 101, "motivo": _T97.format(gp=26, gc=101, r="26-111")},
+    },
+}
+
+# THA1-015: rebaixados que a tabela da RSSSF não marca (a Wikipédia en marca todos no infobox, "relegated =", dos
+# artigos das temporadas em data/coleta/tha-1/wikipedia/temporadas/; nas outras edições a en e a RSSSF são iguais)
+_R97 = ("rebaixado: a liga passou de 18 para 12 clubes; a RSSSF (thai97): \"Another six teams, who failed to make it into "
+        "the top 12 elite... will join... a new second tier\"; a Wikipédia en e a th dão os 6 últimos como rebaixados")
+REBAIXADOS = {
+    "1996/97": {c: _R97 for c in ("Thailand Tobacco Monopoly", "Super Power Samut Prakan", "Bangkok Bank of Commerce",
+                                   "Rajvithi", "Krung Thai Bank", "Singha-Thamrongthai")},
+    "1997": {"Police United": "rebaixado: perdeu a repescagem para o Osotspa (0-0 e 0-1; Wikipédia th 2540); a en: "
+                              "\"relegated = Royal Thai Police, Royal Thai Navy\"",
+             "Navy": "rebaixado (último; Wikipédia en: \"relegated = Royal Thai Police, Royal Thai Navy\"; th igual)"},
+    "1999": {"Army United": "rebaixado (Wikipédia en: \"relegated = Royal Thai Army, Bangkok Bank of Commerce\"; th igual)"},
+    "2001/02": {c: "rebaixado: a liga passou de 12 para 10 clubes (Wikipédia en: \"relegated = Navy, Police, Rattana "
+                   "Bundit\"; th igual)" for c in ("Navy", "Police United", "RBAC")},
+    "2010": {"Bangkok United": "rebaixado: perdeu a repescagem (Wikipédia en: \"relegated = Bangkok United\")"},
+}
+
+# THA1-016: saídas sem rebaixamento
+SAIDAS = {
+    ("2000", "Thai Farmers Bank"): "clube desfeito depois da temporada (Wikipédia en, \"Thai Farmers Bank F.C.\": "
+                                   "\"dissolved = 2000\"; a en de 2001-02 fala do clube \"que saiu\" antes do BMA)",
+    ("2008", "Krung Thai Bank"): "saiu da liga: vendeu a vaga ao Bangkok Glass (BG Pathum United) em janeiro de 2009 "
+                                 "(Wikipédia en, \"Krung Thai Bank F.C.\": \"withdrew... after being bought out by Bangkok "
+                                 "Glass\"; th: a BGFC Sport \"เทคโอเวอร์\")",
+    ("2015", "Saraburi"): "saiu da liga depois da temporada, e o BEC Tero Sasana escapou do rebaixamento (Wikipédia en, "
+                          "2016 Thai League: \"14th-placed Saraburi withdrew from the league after the season\")",
+    ("2019", "PTT Rayong"): "clube desfeito depois da temporada (Wikipédia en, \"PTT Rayong F.C.\": \"dissolved = 2019\", "
+                            "\"PTT Public Company Limited decided to dissolve\")",
+}
+
+# THA1-017: motivo das punições
+PUNICOES = {
+    ("2014", "Muangthong United"): "punição de 9 pontos pela briga das torcidas no jogo com o Port (Wikipédia en, 2014 "
+                                   "Thai Premier League: \"Muangthong United and Singhtarua a nine-point deduction following "
+                                   "a fight between their fans\")",
+    ("2014", "Port"): "punição de 9 pontos pela briga das torcidas no jogo com o Muangthong United (Wikipédia en, 2014 Thai "
+                      "Premier League: \"Muangthong United and Singhtarua a nine-point deduction following a fight between "
+                      "their fans\")",
+    ("2008", "Customs United"): "3 pontos a menos na tabela da RSSSF (thai08: 5-5-20 e 17 pontos), sem o motivo; a Wikipédia "
+                                "th dá 20 pontos, sem a punição; motivo não achado",
+}
+
+# THA1-021 (regra D-75: artilheiro só onde duas fontes conferem): o artilheiro e os gols da lista de campeões da Wikipédia
+# en (campeoes.py) entram nas temporadas em que a 2ª fonte dá o mesmo jogador com os mesmos gols. Ficam de fora: 1997 (a
+# Wikipédia th dá o mesmo Worrawoot Srimaka, mas sem os gols), 2010 e 2011 (a th não tem a lista e o transfermarkt não
+# tem a lista dessas temporadas) e 2025/26 (a en ainda não tem)
+_TH = "Wikipédia th, artigo da temporada, seção \"ผู้ทำประตูสูงสุด\": "
+_TMA = "transfermarkt, torschuetzenliste THA1 saison_id {s} (data/cache/tm-tha-1/artilheiros_{s}.html): {n}, {g} gols"
+ARTILHEIROS = {
+    "1996/97": _TH + "\"21 ประตู\" อัมพร อำพันสุวรรณ (องค์การโทรศัพท์ฯ = TOT)",
+    "1998": _TH + "รณชัย สยมชัย (การท่าเรือฯ = Port), \"23 ประตู\"",
+    "1999": _TH + "\"13 ประตู\" สุธี สุขสมกิจ (ธนาคารกสิกรไทย = Thai Farmers Bank)",
+    "2000": _TH + "\"16 ประตู\" สุธี สุขสมกิจ (ธนาคารกสิกรไทย = Thai Farmers Bank)",
+    "2001/02": _TH + "\"12 ประตู\" วรวุฒิ ศรีมะฆะ (บีอีซี เทโรศาสน) e ปิติพงษ์ กุลดิลก (การท่าเรือฯ)",
+    "2002/03": _TH + "\"12 ประตู\" ศรายุทธ ชัยคำดี (การท่าเรือฯ = Port)",
+    "2003/04": _TH + "วิมล จันทร์คำ (โอสถสภา = Osotspa), \"14 ประตู\"",
+    "2004/05": _TH + "\"10 ประตู\" ศรายุทธ ชัยคำดี (การท่าเรือฯ) e ศุภกิจ จินะใจ (การไฟฟ้าส่วนภูมิภาค = PEA)",
+    "2006": _TH + "\"12 ประตู\" พิพัฒน์ ต้นกันยา (บีอีซี เทโรศาสน)",
+    "2007": _TH + "\"18 ประตู\" เนย์ ฟาเบียโน่ (พนักงานยาสูบ = Thailand Tobacco Monopoly)",
+    "2008": _TH + "\"20 ประตู\" อานนท์ สังสระน้อย (บีอีซี เทโรศาสน)",
+    "2009": _TH + "อานนท์ สังสระน้อย (บีอีซี เทโรศาสน), 18",
+    "2012": _TH + "คลีตัน โอลิเวียรา ซิลวา (บีอีซี เทโรศาสน) e ธีรศิลป์ แดงดา (เอสซีจี เมืองทอง ยูไนเต็ด), 24",
+    "2013": _TMA.format(s=2012, n="Carmelo González", g=23),
+    "2014": _TMA.format(s=2013, n="Heberty", g=26),
+    "2015": _TMA.format(s=2014, n="Diogo", g=33),
+    "2016": _TMA.format(s=2015, n="Cleiton Silva", g=27),
+    "2017": _TMA.format(s=2016, n="Dragan Boskovic", g=38),
+    "2018": _TMA.format(s=2017, n="Diogo", g=34),
+    "2019": _TMA.format(s=2018, n="Lonsana Doumbouya", g=20),
+    "2020/21": _TMA.format(s=2020, n="Tardeli", g=25),
+    "2021/22": _TMA.format(s=2021, n="Hamilton", g=19),
+    "2022/23": _TMA.format(s=2022, n="Supachai Chaided", g=19),
+    "2023/24": _TMA.format(s=2023, n="Supachai Chaided", g=21),
+    "2024/25": _TMA.format(s=2024, n="Bissoli", g=25),
 }

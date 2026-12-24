@@ -33,14 +33,17 @@ a repescagem.
 e 2013 em diante; autores dos gols em poucos jogos); ogol (competição "liga-tailandesa", jogos de 2009 a 2025/26, menos
 2016: `data/coleta/tha-1/ogol/` e `data/cache/ogol-tha-1/`); Wikipédia em inglês (campeões, artigos das 29 temporadas,
 com a tabela final até 2016 e a matriz de resultados de 2007 a 2016 e de 2025/26, e os artigos dos clubes, em
-`data/coleta/tha-1/wikipedia/`). A ESPN não tem a liga; o transfermarkt não foi baixado.
+`data/coleta/tha-1/wikipedia/`). A ESPN não tem a liga. Desde a revisão de 16/12/2026 (`docs/revisao/tha-1.md`):
+transfermarkt (lista de artilheiros de 2013 a 2024/25, `data/cache/tm-tha-1/`) e as fontes que a revisão usou
+(transfermarkt, Soccerway e Wikipédia th, citadas nas provas do `coleta/tha-1/explicacoes.py`).
 
 **Clubes:** {n_cl}. Nome atual (ou o último), sem patrocinador. Identidade pela regra D-29 a, pelos artigos dos clubes
-(motivos no `coleta/tha-1/clubes_tha.py`): Uthai Thani = Royal Thai Air Force; Buriram United = PEA; Samut Prakan City
-= Pattaya United = Coke-Bangpra; Super Power Samut Prakan = Osotspa; Port = Port Authority; Navy = Royal Thai Navy;
-Police Tero = BEC Tero Sasana; Bangkok Metropolitan Administration = Stock Exchange of Thailand; Esan United = Sisaket
-FC; separados: Krung Thai Bank ≠ BG Pathum United e BMA ≠ Rattana Bundit (vaga tomada por outro clube), Sinthana ≠
-BBCU e Police United ≠ Police Tero (fusões), Sisaket United ≠ Esan United.
+(motivos no `coleta/tha-1/clubes_tha.py`): Buriram United = PEA; Samut Prakan City = Pattaya United = Coke-Bangpra;
+Super Power Samut Prakan = Osotspa; Port = Port Authority; Navy = Royal Thai Navy; Police Tero = BEC Tero Sasana;
+pela revisão de 16/12/2026 (decisões D-90 a D-93): Air Force United (Royal Thai Air Force / Air Force Central; nome trocado pelo Guilherme em 24/12) ≠ Uthai
+Thani (vaga vendida em 2019; os títulos de 1997 e 1999 são do Air Force), BBCU = Sinthana, RBAC = Stock Exchange of
+Thailand = Bangkok Metropolitan Administration = Rattana Bundit, Sisaket = Esan United (o "Sisaket United" do ogol de
+2014-2017); separados: Krung Thai Bank ≠ BG Pathum United (vaga vendida) e Police United ≠ Police Tero (fusão).
 
 **Regras:** placar oficial; jogo decidido fora de campo (`awd`) com o placar dado e o de campo na observação; jogo
 abandonado sem placar dado e jogo anulado (Esan United, 2013) ficam de fora. Jogos: da RSSSF até 2008 e em 2016, do ogol
@@ -48,8 +51,10 @@ nos outros anos; o ogol e a RSSSF são casados pelo par e pela data mais perto; 
 da Wikipédia, fica o placar que fecha a tabela da RSSSF; a data da RSSSF entra quando a do ogol é a do dia seguinte ou
 põe um clube em dois jogos no dia. Correções com prova em `coleta/tha-1/explicacoes.py`. Classificação: a tabela da
 RSSSF (a da Wikipédia em 1997), com o campeão e o vice em cima; 1996/97 com os semifinalistas da fase final em 3º e 4º.
-3 pontos por vitória em todas. Rebaixado: o marcado na tabela da RSSSF. Artilheiro: a soma dos gols com autor quando ao
-menos 95% dos gols têm autor.
+3 pontos por vitória em todas. Rebaixado: o marcado na tabela da RSSSF e os 13 que ela não marca (redução da liga em
+1996/97 e 2001/02, repescagem; `REBAIXADOS`). Artilheiro: o da lista de campeões da Wikipédia en, nas temporadas em que
+o transfermarkt ou a Wikipédia th dão o mesmo jogador com os mesmos gols (regra D-75). Hora: a da Tailândia (o ogol dá a
+de Brasília).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.

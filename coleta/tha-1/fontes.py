@@ -7,7 +7,8 @@ escrita ("1996/97", "1997", "2020/21"): 1996/97 e 1997 terminam no mesmo ano.
 - rsssf_tabelas(tp): a tabela final da liga (a primeira da página), com a cidade e as notas entre colchetes tiradas da
   observação;
 - ogol(tp): jogos do calendário do ogol (2009 em diante, menos 2016; só a fase de liga, R1, R2...; sem os sem placar).
-  A edição do ogol de cada temporada sai do ano do primeiro jogo (o rótulo do ogol nem sempre é a temporada);
+  A edição do ogol de cada temporada sai do ano do primeiro jogo (o rótulo do ogol nem sempre é a temporada). A hora
+  vai na hora da Tailândia (o ogol dá a de Brasília; hora_local, THA1-012);
 - wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
 """
 from __future__ import annotations
@@ -15,7 +16,9 @@ from __future__ import annotations
 import json
 import re
 import sys
+from datetime import date, datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
@@ -26,6 +29,7 @@ from explicacoes import OGOL_CORRIGE  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "tha-1"
 FASE_DO_PLAYOFF = {"semifinal": "Semifinais", "final": "Final"}
+BRASILIA, BANGCOC = ZoneInfo("America/Sao_Paulo"), ZoneInfo("Asia/Bangkok")
 
 
 def _c(nome: str, tp: str) -> str:
@@ -111,6 +115,23 @@ def _ogol_bruto(tp: str) -> list[dict]:
     return json.loads((DADOS / "ogol" / f"{ed}.json").read_text(encoding="utf-8")) if ed else []
 
 
+def hora_local(data: str | None, hora: str | None) -> str | None:
+    """Hora do ogol (a de Brasília, com o horário de verão de antes de 2019) na hora da Tailândia (UTC+7).
+
+    Revisão de 16/12/2026, THA1-012: o ogol.com.br mostra a hora de Brasília (2023/24 Nakhon Pathom x Port "09:00"; o
+    transfermarkt dá 2:00 PM na hora da Europa Central, 19:00 em Bangkok). Conferido com o transfermarkt (cache da
+    revisão, saison_id 2012 a 2025): a mesma hora em UTC em 2.616 de 2.677 jogos casados (98%); as 3.195 horas
+    convertidas ficam entre 15:00 e 21:30 (antes, entre 05:00 e 11:30). Se a conversão mudar o dia (não acontece hoje),
+    fica sem hora.
+    """
+    if not data or not hora or not re.fullmatch(r"\d{1,2}:\d{2}", hora):
+        return None
+    hh, mm = map(int, hora.split(":"))
+    d = date.fromisoformat(data)
+    local = datetime(d.year, d.month, d.day, hh, mm, tzinfo=BRASILIA).astimezone(BANGCOC)
+    return local.strftime("%H:%M") if local.date() == d else None
+
+
 def ogol(tp: str) -> list[dict]:
     saida = []
     for o in _ogol_bruto(tp):
@@ -118,8 +139,8 @@ def ogol(tp: str) -> list[dict]:
             continue
         m, v = (OGOL_CORRIGE.get((tp, n), {}).get("clube") or _c(n, tp) for n in (o["mandante"], o["visitante"]))
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"],
-                           o["data"], "ogol", f"ogol:{o['id']}", hora=o.get("hora"), rodada=o.get("rodada"),
-                           secao=o.get("fase")))
+                           o["data"], "ogol", f"ogol:{o['id']}", hora=hora_local(o["data"], o.get("hora")),
+                           rodada=o.get("rodada"), secao=o.get("fase")))
     return saida
 
 

@@ -1,9 +1,9 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
-200203-0031,Sinthana,Satrupai Srinarong,75,,normal,RSSSF
+200203-0031,BBCU,Satrupai Srinarong,75,,normal,RSSSF
 200203-0032,Krung Thai Bank,Yuthana Chaikaew,49,,normal,RSSSF
 200203-0032,Krung Thai Bank,Amnaj Kaewkew,51,,normal,RSSSF
 200203-0032,Thailand Tobacco Monopoly,Wasant Natasant,22,,normal,RSSSF
-200203-0033,Uthai Thani,Narongsak Pantang,56,,normal,RSSSF
+200203-0033,Air Force United,Narongsak Pantang,56,,normal,RSSSF
 200203-0034,Bangkok Christian College,Suwit Wattant,63,,normal,RSSSF
 200203-0034,Port,Sarayuth Chaikumdee,1,,normal,RSSSF
 200203-0034,Port,Ekkachai Preechakul,47,,normal,RSSSF
@@ -32,7 +32,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0045,Thailand Tobacco Monopoly,Kritsana Wongbutdee,83,,normal,RSSSF
 200203-0047,Port,Sarayuth Chaikumdee,28,,normal,RSSSF
 200203-0049,Thailand Tobacco Monopoly,Wasant Natasant,11,,normal,RSSSF
-200203-0050,Uthai Thani,Narongsak Pantang,45,,normal,RSSSF
+200203-0050,Air Force United,Narongsak Pantang,45,,normal,RSSSF
 200203-0050,Bangkok Bank,Sanong Chaiprakom,1,,normal,RSSSF
 200203-0050,Bangkok Bank,Sanong Chaiprakom,17,,normal,RSSSF
 200203-0050,Bangkok Bank,Sanong Chaiprakom,78,,normal,RSSSF
@@ -43,9 +43,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0052,Bangkok Bank,Manit Noyvech,14,,normal,RSSSF
 200203-0054,Police Tero,Datsakorn Thonglao,51,,normal,RSSSF
 200203-0054,Police Tero,Patipan Petchpoon,80,,contra,RSSSF
-200203-0055,Uthai Thani,Anucha Chuesri,15,,normal,RSSSF
-200203-0055,Uthai Thani,Anucha Chuesri,38,,normal,RSSSF
-200203-0055,Uthai Thani,Anucha Chuesri,67,,normal,RSSSF
+200203-0055,Air Force United,Anucha Chuesri,15,,normal,RSSSF
+200203-0055,Air Force United,Anucha Chuesri,38,,normal,RSSSF
+200203-0055,Air Force United,Anucha Chuesri,67,,normal,RSSSF
 200203-0055,Port,Udom Jokrob,90,,normal,RSSSF
 200203-0057,Bangkok Bank,Nattapong Rutjitanat,63,,normal,RSSSF
 200203-0057,Krung Thai Bank,Yuthana Chaikaew,20,,normal,RSSSF
@@ -58,27 +58,27 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0063,Bangkok Bank,Sanong Chaiprokom,1,,normal,RSSSF
 200203-0063,Super Power Samut Prakan,Vimol Junkum,0,,normal,RSSSF
 200203-0064,Police Tero,Vorawuth Srimakha,1,,normal,RSSSF
-200203-0064,Sinthana,Santi Chaipuek,0,,normal,RSSSF
+200203-0064,BBCU,Santi Chaipuek,0,,normal,RSSSF
 200203-0065,TOT,Sayed Mir,80,,normal,RSSSF
 200203-0065,TOT,Kittipong Moopong,2,,normal,RSSSF
-200203-0065,Uthai Thani,Anucha Chuesri,45,,normal,RSSSF
-200203-0065,Uthai Thani,Anucha Chuesri,55,,normal,RSSSF
-200203-0065,Uthai Thani,Anucha Chuesri,84,,normal,RSSSF
+200203-0065,Air Force United,Anucha Chuesri,45,,normal,RSSSF
+200203-0065,Air Force United,Anucha Chuesri,55,,normal,RSSSF
+200203-0065,Air Force United,Anucha Chuesri,84,,normal,RSSSF
 200203-0067,Bangkok Bank,Sanong Chaiprakom,85,,normal,RSSSF
-200203-0070,Sinthana,Sakesan Pituratana,56,,normal,RSSSF
+200203-0070,BBCU,Sakesan Pituratana,56,,normal,RSSSF
 200203-0071,Port,Songsak Chaisamak,29,,normal,RSSSF
 200203-0072,Super Power Samut Prakan,Kittisak Jaiharn,1,,normal,RSSSF
-200203-0072,Sinthana,Sakesan Pituratana,0,,normal,RSSSF
+200203-0072,BBCU,Sakesan Pituratana,0,,normal,RSSSF
 200203-0074,Bangkok Bank,Kampee Pintakul,25,,normal,RSSSF
 200203-0074,Bangkok Bank,Sanong Chaiprakom,56,,normal,RSSSF
 200203-0077,Super Power Samut Prakan,Kittisak Jaiharn,88,,penalti,RSSSF
 200203-0077,Super Power Samut Prakan,Phaitoon Tiebma,90,3,normal,RSSSF
 200203-0078,Port,Sarayuth Chaikumdee,12,,normal,RSSSF
-200203-0078,Sinthana,Sakesan Pituratana,32,,normal,RSSSF
+200203-0078,BBCU,Sakesan Pituratana,32,,normal,RSSSF
 200203-0079,Police Tero,Vorawuth Srimakha,28,,normal,RSSSF
 200203-0080,Police Tero,Vorawuth Srimaka,19,,normal,RSSSF
 200203-0080,Police Tero,Jatupong Thongsukh,81,,normal,RSSSF
-200203-0080,Uthai Thani,Anuwat Innyin,16,,normal,RSSSF
+200203-0080,Air Force United,Anuwat Innyin,16,,normal,RSSSF
 200203-0081,Krung Thai Bank,Vicharn Sakeeya,77,,normal,RSSSF
 200203-0086,Police Tero,Therdsak Chaiman,26,,normal,RSSSF
 200203-0086,Police Tero,Pipop On-mo,43,,normal,RSSSF
@@ -92,17 +92,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0012,Super Power Samut Prakan,Phaitoon Tiebma,6,,normal,RSSSF
 200304-0012,Super Power Samut Prakan,Kittisak Jaiharn,53,,normal,RSSSF
 200304-0012,Super Power Samut Prakan,Nawin Jan-ngarm,85,,normal,RSSSF
-200304-0014,Uthai Thani,Nopporn Pitisai,17,,normal,RSSSF
+200304-0014,Air Force United,Nopporn Pitisai,17,,normal,RSSSF
 200304-0015,Port,Narongrit Radsrivo,61,,normal,RSSSF
 200304-0016,Police Tero,Naret Suk-ngarm,2,,normal,RSSSF
 200304-0018,Bangkok Bank,Manit Noyvech,79,,normal,RSSSF
-200304-0018,Uthai Thani,Sanet Lungkaew,47,,normal,RSSSF
-200304-0018,Uthai Thani,Kwan Waitayacheeva,49,,normal,RSSSF
-200304-0020,Sinthana,Erito,86,,normal,RSSSF
+200304-0018,Air Force United,Sanet Lungkaew,47,,normal,RSSSF
+200304-0018,Air Force United,Kwan Waitayacheeva,49,,normal,RSSSF
+200304-0020,BBCU,Erito,86,,normal,RSSSF
 200304-0020,Navy,Banluesak Yodyingyong,28,,normal,RSSSF
 200304-0020,Navy,Supachai Kumsup,87,,normal,RSSSF
 200304-0021,Bangkok Bank,Ekaphan Intasen,65,,normal,RSSSF
-200304-0021,Sinthana,Taweepong Charoenrup,51,,normal,RSSSF
+200304-0021,BBCU,Taweepong Charoenrup,51,,normal,RSSSF
 200304-0022,Krung Thai Bank,Saran Promkaew,60,,normal,RSSSF
 200304-0022,Krung Thai Bank,Piyawat Thongmaen,87,,normal,RSSSF
 200304-0044,Krung Thai Bank,Piyawat Thongmaen,69,,normal,RSSSF

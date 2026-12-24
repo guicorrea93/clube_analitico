@@ -5,7 +5,7 @@ Gerado por `python coleta/tha-1/relatorio.py` depois do `importar.py`. Pacote em
 **Edições:** 29, de 1996/97 a 2025/26 (escopo aprovado pelo Guilherme em 16/12/2026: só a liga): 1996/97 e 1997;
 1998 a 2000; 2001/02 a 2004/05; 2006 a 2019; 2020/21 a 2025/26 (sem 2005). A temporada é a escrita: 1996/97 e 1997
 terminam no mesmo ano. Campeão, vice e 3º: a lista da Wikipédia em inglês ("List of Thai football champions"). 2016
-interrompida pela morte do rei (tabela do dia 13/10 como final). Títulos: Buriram United 12, Muangthong United 4, Uthai Thani 2, Police Tero 2, Krung Thai Bank 2, Bangkok Bank 1, Sinthana 1, Thailand Tobacco Monopoly 1, Bangkok United 1, Chonburi 1, Chiangrai United 1, BG Pathum United 1.
+interrompida pela morte do rei (tabela do dia 13/10 como final). Títulos: Buriram United 12, Muangthong United 4, Air Force United 2, Police Tero 2, Krung Thai Bank 2, Bangkok Bank 1, BBCU 1, Thailand Tobacco Monopoly 1, Bangkok United 1, Chonburi 1, Chiangrai United 1, BG Pathum United 1.
 
 **Fora do pacote:** a Yai Cup / Kor Royal Cup (1916-1995, copa em mata-mata; pode entrar na fase das copas), as copas
 (Thai FA Cup, League Cup, Queen's Cup, King's Trophy), a 2ª divisão (Division 1, Thai League 2), a Provincial League e
@@ -16,14 +16,17 @@ a repescagem.
 e 2013 em diante; autores dos gols em poucos jogos); ogol (competição "liga-tailandesa", jogos de 2009 a 2025/26, menos
 2016: `data/coleta/tha-1/ogol/` e `data/cache/ogol-tha-1/`); Wikipédia em inglês (campeões, artigos das 29 temporadas,
 com a tabela final até 2016 e a matriz de resultados de 2007 a 2016 e de 2025/26, e os artigos dos clubes, em
-`data/coleta/tha-1/wikipedia/`). A ESPN não tem a liga; o transfermarkt não foi baixado.
+`data/coleta/tha-1/wikipedia/`). A ESPN não tem a liga. Desde a revisão de 16/12/2026 (`docs/revisao/tha-1.md`):
+transfermarkt (lista de artilheiros de 2013 a 2024/25, `data/cache/tm-tha-1/`) e as fontes que a revisão usou
+(transfermarkt, Soccerway e Wikipédia th, citadas nas provas do `coleta/tha-1/explicacoes.py`).
 
-**Clubes:** 56. Nome atual (ou o último), sem patrocinador. Identidade pela regra D-29 a, pelos artigos dos clubes
-(motivos no `coleta/tha-1/clubes_tha.py`): Uthai Thani = Royal Thai Air Force; Buriram United = PEA; Samut Prakan City
-= Pattaya United = Coke-Bangpra; Super Power Samut Prakan = Osotspa; Port = Port Authority; Navy = Royal Thai Navy;
-Police Tero = BEC Tero Sasana; Bangkok Metropolitan Administration = Stock Exchange of Thailand; Esan United = Sisaket
-FC; separados: Krung Thai Bank ≠ BG Pathum United e BMA ≠ Rattana Bundit (vaga tomada por outro clube), Sinthana ≠
-BBCU e Police United ≠ Police Tero (fusões), Sisaket United ≠ Esan United.
+**Clubes:** 54. Nome atual (ou o último), sem patrocinador. Identidade pela regra D-29 a, pelos artigos dos clubes
+(motivos no `coleta/tha-1/clubes_tha.py`): Buriram United = PEA; Samut Prakan City = Pattaya United = Coke-Bangpra;
+Super Power Samut Prakan = Osotspa; Port = Port Authority; Navy = Royal Thai Navy; Police Tero = BEC Tero Sasana;
+pela revisão de 16/12/2026 (decisões D-90 a D-93): Air Force United (Royal Thai Air Force / Air Force Central; nome trocado pelo Guilherme em 24/12) ≠ Uthai
+Thani (vaga vendida em 2019; os títulos de 1997 e 1999 são do Air Force), BBCU = Sinthana, RBAC = Stock Exchange of
+Thailand = Bangkok Metropolitan Administration = Rattana Bundit, Sisaket = Esan United (o "Sisaket United" do ogol de
+2014-2017); separados: Krung Thai Bank ≠ BG Pathum United (vaga vendida) e Police United ≠ Police Tero (fusão).
 
 **Regras:** placar oficial; jogo decidido fora de campo (`awd`) com o placar dado e o de campo na observação; jogo
 abandonado sem placar dado e jogo anulado (Esan United, 2013) ficam de fora. Jogos: da RSSSF até 2008 e em 2016, do ogol
@@ -31,8 +34,10 @@ nos outros anos; o ogol e a RSSSF são casados pelo par e pela data mais perto; 
 da Wikipédia, fica o placar que fecha a tabela da RSSSF; a data da RSSSF entra quando a do ogol é a do dia seguinte ou
 põe um clube em dois jogos no dia. Correções com prova em `coleta/tha-1/explicacoes.py`. Classificação: a tabela da
 RSSSF (a da Wikipédia em 1997), com o campeão e o vice em cima; 1996/97 com os semifinalistas da fase final em 3º e 4º.
-3 pontos por vitória em todas. Rebaixado: o marcado na tabela da RSSSF. Artilheiro: a soma dos gols com autor quando ao
-menos 95% dos gols têm autor.
+3 pontos por vitória em todas. Rebaixado: o marcado na tabela da RSSSF e os 13 que ela não marca (redução da liga em
+1996/97 e 2001/02, repescagem; `REBAIXADOS`). Artilheiro: o da lista de campeões da Wikipédia en, nas temporadas em que
+o transfermarkt ou a Wikipédia th dão o mesmo jogador com os mesmos gols (regra D-75). Hora: a da Tailândia (o ogol dá a
+de Brasília).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
@@ -43,11 +48,11 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
-| 1996/97 | 18 | 44 | 111 | 0 | RSSSF | Bangkok Bank | Bangkok Metropolitan Administration |
-| 1997 | 12 | 0 | 0 | 0 | nenhuma | Uthai Thani | Sinthana |
-| 1998 | 12 | 0 | 0 | 0 | nenhuma | Sinthana | Uthai Thani |
-| 1999 | 12 | 58 | 159 | 0 | RSSSF | Uthai Thani | Port |
-| 2000 | 12 | 132 | 314 | 0 | RSSSF | Police Tero | Uthai Thani |
+| 1996/97 | 18 | 44 | 111 | 0 | RSSSF | Bangkok Bank | RBAC |
+| 1997 | 12 | 0 | 0 | 0 | nenhuma | Air Force United | BBCU |
+| 1998 | 12 | 0 | 0 | 0 | nenhuma | BBCU | Air Force United |
+| 1999 | 12 | 58 | 159 | 0 | RSSSF | Air Force United | Port |
+| 2000 | 12 | 132 | 314 | 0 | RSSSF | Police Tero | Air Force United |
 | 2001/02 | 12 | 131 | 274 | 0 | RSSSF | Police Tero | Super Power Samut Prakan |
 | 2002/03 | 10 | 90 | 238 | 88 | RSSSF | Krung Thai Bank | Police Tero |
 | 2003/04 | 10 | 90 | 258 | 19 | RSSSF | Krung Thai Bank | Police Tero |
@@ -80,9 +85,16 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 18 clubes, e fase final dos 4 primeiros (semifinais e final) (jogos incompletos).
 - Jogos: RSSSF.
 - primeira edição da liga, 18 clubes em turno e returno; os 4 primeiros jogaram a fase final (semifinais e final em jogo único) e o Bangkok Bank foi campeão; a RSSSF só tem 43 jogos da fase de liga ("known results") e a tabela (os do bloco "23/25- 1-97" ficam com o dia 23; 2 abandonados, sem resultado, ficam de fora).
-- A tabela da RSSSF não fecha (848 gols marcados e 857 sofridos; a própria RSSSF avisa: "total GD -5 (mistake with RTAF?)"), e a linha do Royal Thai Air Force (14-12-8, 60-50) é igual à do Royal Thai Army; a Wikipédia en dá ao Air Force 48-35 e ao Singha-Thamrongthai 26-101 (a RSSSF, 26-111), mas também não fecha (836 a 832). Fica a da RSSSF.
+- A tabela da RSSSF não fecha (848 gols marcados e 857 sofridos; a própria RSSSF avisa: "total GD -5 (mistake with RTAF?)"), e a linha do Royal Thai Air Force (14-12-8, 60-50) é igual à do Royal Thai Army; a Wikipédia en e a th dão ao Air Force 48-35 e ao Singha-Thamrongthai 26-101 (a RSSSF, 26-111), números que ficam na classificação (TABELA_CORRIGE; THA1-018), mas também não fecham (836 a 832); a th dá ainda Sinthana 45-53 e Police 51-39 (a RSSSF e a en, 45-45 e 53-39), que ficam como estão (só uma fonte).
+- TOT x Bangkok Bank (1997-01-08): divergência: a RSSSF dá os dois jogos do par em dias seguidos (TOT 1-1 Bangkok Bank em 08/01 e Bangkok Bank 0-0 TOT em 09/01/1997), e o par ainda se encontra na semifinal; um dos dois pode ser de outra competição; nenhuma outra fonte tem os jogos da fase de liga de 1996/97 (THA1-013).
+- Bangkok Bank x TOT (1997-01-09): divergência: a RSSSF dá os dois jogos do par em dias seguidos (TOT 1-1 Bangkok Bank em 08/01 e Bangkok Bank 0-0 TOT em 09/01/1997), e o par ainda se encontra na semifinal; um dos dois pode ser de outra competição; nenhuma outra fonte tem os jogos da fase de liga de 1996/97 (THA1-013).
+- Port x Rajvithi (1997-01-23): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só ("23/25- 1-97"), e o pacote põe todos no dia 23; o Port tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013).
+- Navy x Police United (1997-01-23): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só ("23/25- 1-97"), e o pacote põe todos no dia 23; o Navy tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013).
+- Thai Farmers Bank x Navy (1997-01-23): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só ("23/25- 1-97"), e o pacote põe todos no dia 23; o Navy tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013).
+- TOT x Port (1997-01-23): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só ("23/25- 1-97"), e o pacote põe todos no dia 23; o Port tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013).
 - classificação: campeão, vice e semifinalistas pela fase final, os demais pela tabela da fase de liga; os números são os da fase de liga.
-- Diferenças: tabela RSSSF x Wikipédia, Uthai Thani: 34 14-12-8 60-50 x 34 14-12-8 48-35; tabela RSSSF x Wikipédia, Singha-Thamrongthai: 34 1-6-27 26-111 x 34 1-6-27 26-101.
+- Diferenças: tabela RSSSF x Wikipédia, Air Force United: 34 14-12-8 60-50 x 34 14-12-8 48-35; tabela RSSSF x Wikipédia, Singha-Thamrongthai: 34 1-6-27 26-111 x 34 1-6-27 26-101.
+- Artilheiro: Ampon Ampansuwan (TOT), 21.
 
 ### 1997
 
@@ -95,44 +107,63 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 12 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
 - sem os jogos (a RSSSF só tem a tabela).
+- Artilheiro: Ronnachai Sayomchai (Port), 23.
 
 ### 1999
 
 - Formato: pontos corridos, 12 clubes (jogos incompletos).
 - Jogos: RSSSF.
 - a RSSSF só tem os jogos das primeiras rodadas.
+- Artilheiro: Sutee Suksomkit (Thai Farmers Bank), 13.
 
 ### 2000
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
+- Artilheiro: Sutee Suksomkit (Thai Farmers Bank), 16.
 
 ### 2001/02
 
 - Formato: pontos corridos, 12 clubes (jogos incompletos).
 - Jogos: RSSSF.
 - A RSSSF não tem um dos dois BEC Tero Sasana x Bangkok Bank (só o Bangkok Bank 0-0 BEC Tero Sasana): 131 dos 132 jogos.
+- Artilheiro: Worrawoot Srimaka (Police Tero), 12; Pitipong Kuldilok (Port), 12.
 
 ### 2002/03
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
+- Port x Krung Thai Bank (2002-11-12): corrigido: o Soccerway (thai-league-1-2002-2003) dá Krung Thai Bank 1-1 Port na mesma data; a RSSSF repete o mandante do outro jogo do par (THA1-006).
+- Super Power Samut Prakan x Bangkok Christian College (2002-11-29): corrigido: o Soccerway (thai-league-1-2002-2003) dá Bangkok Christian College 1-1 Super Power Samut Prakan na mesma data; a RSSSF repete o mandante do outro jogo do par (THA1-006).
+- Krung Thai Bank x Bangkok Christian College (2003-01-19): corrigido: o Soccerway (thai-league-1-2002-2003) dá Bangkok Christian College 0-1 Krung Thai Bank na mesma data; a RSSSF repete o mandante do outro jogo do par (THA1-006).
+- Bangkok Bank x Bangkok Christian College (2003-03-16): corrigido: o Soccerway (thai-league-1-2002-2003) dá Bangkok Christian College 0-1 Bangkok Bank na mesma data; a RSSSF repete o mandante do outro jogo do par (THA1-006).
+- Air Force United x Port (2003-03-22): corrigido: o Soccerway (thai-league-1-2002-2003) dá Port 1-3 Air Force United na mesma data; a RSSSF repete o mandante do outro jogo do par (THA1-006).
+- BBCU x TOT (2003-03-23): corrigido: o Soccerway (thai-league-1-2002-2003) dá TOT 2-2 BBCU na mesma data; a RSSSF repete o mandante do outro jogo do par (THA1-006).
+- Bangkok Christian College x Thailand Tobacco Monopoly (2003-05-17): corrigido: o Soccerway (thai-league-1-2002-2003) dá Thailand Tobacco Monopoly 2-0 Bangkok Christian College na mesma data; a RSSSF repete o mandante do outro jogo do par (THA1-006).
+- Artilheiro: Sarayoot Chaikamdee (Port), 12.
 
 ### 2003/04
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
+- Air Force United x Bangkok United (2004-02-27): corrigido: o Soccerway (thai-league-1-2003-2004) dá Bangkok United 3-0 Air Force United na mesma data; a RSSSF repete o mandante do outro jogo do par (THA1-006).
+- Artilheiro: Vimol Jankam (Super Power Samut Prakan), 14.
 
 ### 2004/05
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
+- Buriram United x Port (2004-12-03): corrigido: o Soccerway (thai-league-1-2004-2005) dá Port 1-1 Buriram United na mesma data; a RSSSF repete o mandante do outro jogo do par (THA1-006).
 - Diferenças: tabela RSSSF x Wikipédia, Krung Thai Bank: 18 6-7-5 24-22 x 18 6-7-5 24-24.
+- Artilheiro: Supakit Jinajai (Buriram United), 10; Sarayoot Chaikamdee (Port), 10.
 
 ### 2006
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
+- Super Power Samut Prakan x Thailand Tobacco Monopoly (2006-06-03): corrigido: o Soccerway (thai-league-1-2006) dá Thailand Tobacco Monopoly 0-0 Super Power Samut Prakan na mesma data; a RSSSF repete o mandante do outro jogo do par (THA1-006).
+- Thailand Tobacco Monopoly x Krung Thai Bank (2006-06-17): corrigido: o Soccerway (thai-league-1-2006) dá Krung Thai Bank 2-2 Thailand Tobacco Monopoly na mesma data; a RSSSF repete o mandante do outro jogo do par (THA1-006).
+- Artilheiro: Pipat Thonkanya (Police Tero), 12.
 
 ### 2007
 
@@ -140,14 +171,16 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - Wikipédia: 235 placares iguais, 5 diferentes.
 - Diferenças: 2007-03-24 Police United 0-3 Thailand Tobacco Monopoly (Wikipédia 0-2); 2007-04-21 Police United 0-0 Chonburi (Wikipédia 0-2); 2007-04-28 Buriram United 0-1 Nakhon Pathom United (Wikipédia 1-0); 2007-11-13 Chonburi 2-0 Police United (Wikipédia 0-0); 2007-10-31 Nakhon Pathom United 0-1 Buriram United (Wikipédia 1-0).
+- Artilheiro: Ney Fabiano (Thailand Tobacco Monopoly), 18.
 
 ### 2008
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: RSSSF.
-- Customs United: -3 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Customs United: -3 ponto(s) na tabela (RSSSF; 3 pontos a menos na tabela da RSSSF (thai08: 5-5-20 e 17 pontos), sem o motivo; a Wikipédia th dá 20 pontos, sem a punição; motivo não achado).
 - Wikipédia: 240 placares iguais, 0 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Bangkok United: 30 9-8-13 27-36 x 30 9-8-13 28-36.
+- Artilheiro: Anon Sangsanoi (Police Tero), 20.
 
 ### 2009
 
@@ -160,13 +193,14 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Wikipédia: 240 placares iguais, 0 diferentes.
+- Artilheiro: Anon Sangsanoi (Police Tero), 18.
 
 ### 2010
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
-- Navy x Esan United: placar da RSSSF (o ogol dá 4-2).
-- Chonburi x Esan United: placar da RSSSF (o ogol dá 3-0).
+- Navy x Sisaket: placar da RSSSF (o ogol dá 4-2).
+- Chonburi x Sisaket: placar da RSSSF (o ogol dá 3-0).
 - Port x Army United: placar da RSSSF (o ogol dá 4-0).
 - 9 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
 - RSSSF: 240 placares iguais, 0 diferentes.
@@ -176,41 +210,59 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 18 clubes.
 - Jogos: ogol.
-- Esan United x Navy: placar da Wikipédia (o ogol dá 1-1).
-- TOT x Esan United: placar da Wikipédia (o ogol dá 2-0).
+- TOT x Sisaket (2011-05-28): corrigido: o ogol dá TOT 2-0 Esan United (o mando trocado nos dois jogos do par); a matriz de resultados da Wikipédia en dá Esan United 2-0 TOT, e o Soccerway dá o returno (10/12) com o TOT mandante; antes, a troca de placar pela matriz punha o 0-0 neste jogo (THA1-008).
+- Samut Prakan City x Army United (2011-06-04): corrigido: o ogol dá o mando trocado nos dois jogos do par; a matriz de resultados da Wikipédia en (2011 Thai Premier League) dá Army United 3-3 Samut Prakan City, e o Soccerway dá o returno (24/12) com o Samut Prakan City mandante (THA1-008).
+- Muangthong United x Police United (2011-12-03): corrigido: o ogol dá o mando trocado; o Soccerway (thai-league-1-2011) e a matriz de resultados da Wikipédia en (2011 Thai Premier League) dão Police United 0-2 Muangthong United (THA1-007).
+- Sisaket x TOT (2011-12-10): corrigido: o ogol dá Esan United 0-0 TOT (o mando trocado nos dois jogos do par, não o placar); o Soccerway (thai-league-1-2011) dá TOT 0-0 Esan United em 10/12 e a matriz da Wikipédia en, TOT 0-0 Esan United; antes, a troca de placar pela matriz punha o 2-0 neste jogo (THA1-008).
+- Thailand Tobacco Monopoly x TOT (2011-12-17): corrigido: o ogol dá o mando trocado; o Soccerway (thai-league-1-2011) e a matriz de resultados da Wikipédia en (2011 Thai Premier League) dão TOT 2-3 Thailand Tobacco Monopoly (THA1-007).
+- Army United x Samut Prakan City (2011-12-24): corrigido: o ogol dá o mando trocado; o Soccerway (thai-league-1-2011) e a matriz de resultados da Wikipédia en (2011 Thai Premier League) dão Samut Prakan City 1-0 Army United (THA1-007).
+- Muangthong United x Buriram United (2011-12-31): corrigido: o ogol dá o mando trocado; o Soccerway (thai-league-1-2011) e a matriz de resultados da Wikipédia en (2011 Thai Premier League) dão Buriram United 1-0 Muangthong United (THA1-007).
+- Samut Songkhram x TOT (2012-01-22): corrigido: o ogol dá Samut Songkhram 0-1 TOT em 22/01/2012 (o Samut Songkhram mandante nos dois jogos do par); o Soccerway (thai-league-1-2011, rodada 30) dá TOT 1-0 Samut Songkhram em 04/01/2012 e a matriz da Wikipédia en, TOT 1-0 Samut Songkhram (o Samut Songkhram 3-1 TOT é o jogo de 15/05); a data é a do Soccerway, a única fonte com o mando certo (THA1-008).
+- Sisaket x Navy: placar da Wikipédia (o ogol dá 1-1).
 - Chiangrai United x Police Tero: placar da Wikipédia (o ogol dá 1-0).
 - Thailand Tobacco Monopoly x Port: placar da Wikipédia (o ogol dá 7-0).
-- Esan United x TOT: placar da Wikipédia (o ogol dá 0-0).
 - Police United x BG Pathum United: placar da Wikipédia (o ogol dá 0-1).
 - Army United x Buriram United: placar da Wikipédia (o ogol dá 0-3).
-- Wikipédia: 299 placares iguais, 7 diferentes.
-- Diferenças: 2011-06-04 Samut Prakan City 3-3 Army United (Wikipédia 1-0); 2011-08-01 Chiangrai United 3-0 Navy (Wikipédia 3-1); 2011-12-03 Muangthong United 2-0 Police United (Wikipédia 3-1); 2011-12-17 Thailand Tobacco Monopoly 3-2 TOT (Wikipédia 0-1); 2011-12-24 Army United 0-1 Samut Prakan City (Wikipédia 3-3); 2011-12-31 Muangthong United 0-1 Buriram United (Wikipédia 0-0); 2012-01-22 Samut Songkhram 0-1 TOT (Wikipédia 3-1); tabela RSSSF x Wikipédia, Chonburi: 34 20-9-5 60-30 x 34 20-9-5 58-29; tabela RSSSF x Wikipédia, Port: 34 12-9-13 33-37 x 34 12-9-13 33-38; tabela RSSSF x Wikipédia, Navy: 34 9-6-19 28-52 x 34 9-6-19 28-51; tabela RSSSF x Wikipédia, Sriracha: 34 7-11-16 33-43 x 34 7-11-16 32-43.
+- Wikipédia: 305 placares iguais, 1 diferentes.
+- Diferenças: 2011-08-01 Chiangrai United 3-0 Navy (Wikipédia 3-1); tabela RSSSF x Wikipédia, Chonburi: 34 20-9-5 60-30 x 34 20-9-5 58-29; tabela RSSSF x Wikipédia, Port: 34 12-9-13 33-37 x 34 12-9-13 33-38; tabela RSSSF x Wikipédia, Navy: 34 9-6-19 28-52 x 34 9-6-19 28-51; tabela RSSSF x Wikipédia, Sriracha: 34 7-11-16 33-43 x 34 7-11-16 32-43.
 
 ### 2012
 
 - Formato: pontos corridos, 18 clubes.
 - Jogos: ogol.
+- Police United x BG Pathum United (2012-10-10): divergência: o Soccerway (thai-league-1-2012) dá BG Pathum United 1-3 Police United nesta data; o ogol e a matriz de resultados da Wikipédia en dão o Police United mandante (e o BG mandante no 2-0 de 07/04): fica o do ogol (THA1-007).
+- 2 jogos com a rodada da ida trocada com a da volta no ogol: ficam com a do outro jogo.
 - Wikipédia: 306 placares iguais, 0 diferentes.
+- Artilheiro: Cleiton Silva (Police Tero), 24; Teerasil Dangda (Muangthong United), 24.
 
 ### 2013
 
 - Formato: pontos corridos, 17 clubes.
 - Jogos: ogol.
-- o Esan United foi excluído no meio da temporada e os resultados dele foram anulados (RSSSF): ficam de fora da tabela e dos jogos.
+- o Esan United (o Sisaket de 2014 em diante) foi excluído no meio da temporada e os resultados dele foram anulados (RSSSF): ficam de fora da tabela e dos jogos.
 - RSSSF: 272 placares iguais, 0 diferentes.
 - Wikipédia: 272 placares iguais, 0 diferentes.
+- Artilheiro: Carmelo González (Buriram United), 23.
 
 ### 2014
 
 - Formato: pontos corridos, 20 clubes.
 - Jogos: ogol.
+- Buriram United x Police Tero (2014-03-15): corrigido: o ogol dá o mando trocado (o par fica com o mesmo mandante nos dois turnos); o transfermarkt (gesamtspielplan THA1, saison_id 2013) dá Police Tero 3-2 Buriram United na mesma data (a RSSSF também) (THA1-007).
+- Sisaket x Chainat Hornbill (2014-03-15): corrigido: o ogol dá o mando trocado (o par fica com o mesmo mandante nos dois turnos); o transfermarkt (gesamtspielplan THA1, saison_id 2013) dá Chainat Hornbill 1-1 Sisaket na mesma data (a RSSSF também) (THA1-007).
+- Samut Songkhram x TOT (2014-05-31): corrigido: o ogol dá o mando trocado (o par fica com o mesmo mandante nos dois turnos); o transfermarkt (gesamtspielplan THA1, saison_id 2013) dá TOT 1-2 Samut Songkhram na mesma data (a RSSSF também) (THA1-007).
+- Super Power Samut Prakan x Air Force United (2014-06-08): corrigido: o ogol dá o mando trocado (o par fica com o mesmo mandante nos dois turnos); o transfermarkt (gesamtspielplan THA1, saison_id 2013) dá Air Force Central 0-0 Super Power Samut Prakan na mesma data (a RSSSF também) (THA1-007).
+- PTT Rayong x Chainat Hornbill (2014-08-30): corrigido: o ogol dá 30/08/2014; a RSSSF (thai2014), o transfermarkt (saison_id 2013) e o Soccerway dão 23/08/2014 (THA1-009).
+- Samut Songkhram x Super Power Samut Prakan (2014-08-31): corrigido: o ogol dá 31/08/2014; a RSSSF (thai2014), o transfermarkt (saison_id 2013) e o Soccerway dão 24/08/2014 (THA1-009).
+- Suphanburi x Sisaket (2014-08-31): corrigido: o ogol dá 31/08/2014; a RSSSF (thai2014), o transfermarkt (saison_id 2013) e o Soccerway dão 24/08/2014 (THA1-009).
 - 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
 - 7 data(s) da RSSSF no lugar das do ogol (jogo adiado que o ogol põe no dia de outro jogo do clube).
-- Muangthong United: -9 ponto(s) na tabela (RSSSF; punição ou bônus).
-- Port: -9 ponto(s) na tabela (RSSSF; punição ou bônus).
-- RSSSF: 375 placares iguais, 0 diferentes.
-- Wikipédia: 374 placares iguais, 5 diferentes.
-- Diferenças: 2014-03-15 Buriram United 2-3 Police Tero (Wikipédia 1-1); 2014-03-15 Sisaket United 1-1 Chainat Hornbill (Wikipédia 2-0); 2014-05-31 Samut Songkhram 2-1 TOT (Wikipédia 1-2); 2014-06-08 Super Power Samut Prakan 0-0 Uthai Thani (Wikipédia 3-2); 2014-06-22 Super Power Samut Prakan 5-3 Army United (Wikipédia 2-0).
+- Muangthong United: -9 ponto(s) na tabela (RSSSF; punição de 9 pontos pela briga das torcidas no jogo com o Port (Wikipédia en, 2014 Thai Premier League: "Muangthong United and Singhtarua a nine-point deduction following a fight between their fans")).
+- Port: -9 ponto(s) na tabela (RSSSF; punição de 9 pontos pela briga das torcidas no jogo com o Muangthong United (Wikipédia en, 2014 Thai Premier League: "Muangthong United and Singhtarua a nine-point deduction following a fight between their fans")).
+- RSSSF: 379 placares iguais, 0 diferentes.
+- Wikipédia: 378 placares iguais, 1 diferentes.
+- Diferenças: 2014-06-22 Super Power Samut Prakan 5-3 Army United (Wikipédia 2-0).
+- Artilheiro: Heberty (Ratchaburi Mitr Phol), 26.
 
 ### 2015
 
@@ -219,7 +271,8 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - 6 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
 - RSSSF: 306 placares iguais, 0 diferentes.
 - Wikipédia: 305 placares iguais, 1 diferentes.
-- Diferenças: 2015-11-14 Port 3-1 Sisaket United (Wikipédia 2-1).
+- Diferenças: 2015-11-14 Port 3-1 Sisaket (Wikipédia 2-1).
+- Artilheiro: Diogo (Buriram United), 33.
 
 ### 2016
 
@@ -228,6 +281,7 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - temporada interrompida pela morte do rei Bhumibol (13/10/2016): a federação deu como final a tabela daquele dia, com o Muangthong United campeão (RSSSF); os jogos que faltavam não foram jogados.
 - Wikipédia: 277 placares iguais, 0 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Navy: 31 7-10-14 24-40 x 31 7-10-14 25-40.
+- Artilheiro: Cleiton Silva (Muangthong United), 27.
 
 ### 2017
 
@@ -235,19 +289,29 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - Jogos: ogol.
 - RSSSF: 305 placares iguais, 0 diferentes.
 - Wikipédia: 306 placares iguais, 0 diferentes.
+- Artilheiro: Dragan Bošković (Bangkok United), 38.
 
 ### 2018
 
 - Formato: pontos corridos, 18 clubes.
 - Jogos: ogol.
+- Navy x Muangthong United (2018-04-08): corrigido: o ogol dá o mando trocado (o par fica com o mesmo mandante nos dois turnos); o transfermarkt (gesamtspielplan THA1, saison_id 2017) dá Muangthong United 4-0 Navy na mesma data (a RSSSF também) (THA1-007).
+- Chiangrai United x Air Force United (2018-08-08): corrigido: o ogol dá 08/08/2018 (dia das quartas da FA Cup entre os dois); a RSSSF (thai2018), o transfermarkt (saison_id 2017) e o Soccerway dão 04/08/2018 (THA1-009).
 - 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
-- RSSSF: 305 placares iguais, 0 diferentes.
+- RSSSF: 306 placares iguais, 0 diferentes.
+- Artilheiro: Diogo (Buriram United), 34.
 
 ### 2019
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
-- RSSSF: 240 placares iguais, 0 diferentes.
+- Chiangrai United x Buriram United (2019-04-03): corrigido: o ogol dá o mando trocado (o par fica com o mesmo mandante nos dois turnos); o transfermarkt (gesamtspielplan THA1, saison_id 2018) dá Buriram United 0-0 Chiangrai United na mesma data e o returno (31/07, Chiangrai 4-0 Buriram) com o outro mando; a RSSSF repete o mando do ogol (THA1-007).
+- Muangthong United x Chainat Hornbill (2019-04-03): corrigido: o ogol dá o mando trocado (o par fica com o mesmo mandante nos dois turnos); o transfermarkt (gesamtspielplan THA1, saison_id 2018) dá Chainat Hornbill 3-0 Muangthong United na mesma data e o returno (31/07, Muangthong 3-0 Chainat) com o outro mando; a RSSSF repete o mando do ogol (THA1-007).
+- Nakhon Ratchasima x Port (2019-05-25): corrigido: o ogol dá a rodada 11; a RSSSF (thai2019) e o transfermarkt (saison_id 2018) dão a 12 (THA1-011).
+- Muangthong United x Sukhothai (2019-05-29): corrigido: o ogol dá a rodada 12; a RSSSF (thai2019) e o transfermarkt (saison_id 2018) dão a 13 (THA1-011).
+- Sukhothai x Buriram United (2019-06-01): corrigido: o ogol dá a rodada 13; a RSSSF (thai2019) e o transfermarkt (saison_id 2018) dão a 11 (THA1-011).
+- RSSSF: 238 placares iguais, 0 diferentes.
+- Artilheiro: Lonsana Doumbouya (Trat), 20.
 
 ### 2020/21
 
@@ -255,32 +319,42 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - Jogos: ogol.
 - temporada começada em fevereiro de 2020, parada pela covid de março a setembro e terminada em março de 2021.
 - Suphanburi x Sukhothai (2020-02-15): corrigido: o ogol dá o Suphanburi mandante nos dois jogos do par (15/02/2020 e 28/03/2021); a RSSSF (thai2020) dá Sukhothai 1-0 Suphanburi em 15/02/2020.
+- Nakhon Ratchasima x Ratchaburi Mitr Phol (2020-07-05): corrigido: o ogol dá 05/07/2020, no meio da parada da covid (rodada 18); a RSSSF (thai2020), o transfermarkt (saison_id 2020) e o Soccerway dão 10/02/2021 (THA1-009).
+- 2 jogos com a rodada da ida trocada com a da volta no ogol: ficam com a do outro jogo.
 - 1 jogo(s) sem placar no ogol entraram pela RSSSF.
 - RSSSF: 239 placares iguais, 0 diferentes.
+- Artilheiro: Barros Tardeli (Samut Prakan City), 25.
 
 ### 2021/22
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
+- 16 jogos com a rodada da ida trocada com a da volta no ogol: ficam com a do outro jogo.
 - RSSSF: 239 placares iguais, 0 diferentes.
+- Artilheiro: Hamilton Soares (Nongbua Pitchaya), 19.
 
 ### 2022/23
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
 - RSSSF: 240 placares iguais, 0 diferentes.
+- Artilheiro: Supachai Chaided (Buriram United), 19.
 
 ### 2023/24
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
+- 6 jogos com a rodada da ida trocada com a da volta no ogol: ficam com a do outro jogo.
 - RSSSF: 240 placares iguais, 0 diferentes.
+- Artilheiro: Supachai Chaided (Buriram United), 21.
 
 ### 2024/25
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
+- 2 jogos com a rodada da ida trocada com a da volta no ogol: ficam com a do outro jogo.
 - RSSSF: 240 placares iguais, 0 diferentes.
+- Artilheiro: Guilherme Bissoli (Buriram United), 25.
 
 ### 2025/26
 
