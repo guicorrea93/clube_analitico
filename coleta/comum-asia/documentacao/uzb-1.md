@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 ## 1. O que temos
 
 - **Edições:** 35, de 1992 a 2026; 0 sem jogos.
-- **Jogos:** 7813 (7806 com placar); **gols:** 22360; **gols com autor:** 10030 (45%); **cartões:** 0.
-- **Clubes:** 41; **artilheiros:** 11 edições com artilheiro (12 linhas, com empates).
+- **Jogos:** 7902 (7895 com placar); **gols:** 22618; **gols com autor:** 10030 (44%); **cartões:** 0.
+- **Clubes:** 42; **artilheiros:** 14 edições com artilheiro (15 linhas, com empates).
 - **Classificação final:** 35 edições; **tabelas publicadas guardadas para conferência:** 551 linhas.
-- **No banco:** sim; **último commit do pacote:** 8f85e2e7.
+- **No banco:** sim; **último commit do pacote:** 3feee63a.
 - **Observação da competição:** Oliy Liga (1992-2017) e Super Liga (2018 em diante); desde a independência (o campeonato da república soviética, de 1926 a 1991, não entra)
 
 ## 2. Edições, fontes e regras
@@ -21,20 +21,20 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Edições:** 35, de 1992 a 2026 (escopo aprovado pelo Guilherme em 16/12/2026): Oliy Liga (1992-2017) e Super Liga (2018 em diante), desde a independência. Pontos corridos em turno e returno; 2018 com uma segunda fase em dois grupos (título e rebaixamento). Campeão: a lista da RSSSF (`oezchamp.html`); vice: o 2º da tabela. 1992: título dividido entre Pakhtakor e Neftchi (51 pontos cada): o Pakhtakor (1º da tabela, pelo saldo) em campeão, o Neftchi em co-campeão e o vice vazio (D-07). Títulos: Pakhtakor 16, Neftchi Fergana 6, Bunyodkor 5, Lokomotiv Tashkent 3, Dustlik 2, Navbahor Namangan 1, MHSK 1, Nasaf 1.
 
-**Fontes:** RSSSF (`data/coleta/uzb-1/rsssf/`, pasta `tableso/`: uma página por temporada, `oez92.html` a `oez09.html` e `oez2010.html` em diante, de 2022 em diante em UTF-16; a lista de campeões, a de trocas de nome `oez-names.html` e a de datas de fundação `oezfound.html`; jogos de todas as temporadas menos 2011 e 2012, com autores dos gols e público em muitas); ogol (competição "liga-usbequistao", jogos de 2008 em diante: `data/coleta/uzb-1/ogol/` e `data/cache/ogol-uzb-1/`); Wikipédia em inglês (artigos das temporadas, com a tabela e, em várias, a matriz de resultados, e os artigos dos clubes, em `data/coleta/uzb-1/wikipedia/`).
+**Fontes:** RSSSF (`data/coleta/uzb-1/rsssf/`, pasta `tableso/`: uma página por temporada, `oez92.html` a `oez09.html` e `oez2010.html` em diante, de 2022 em diante em UTF-16; a lista de campeões, a de trocas de nome `oez-names.html` e a de datas de fundação `oezfound.html`; jogos de todas as temporadas menos 2011 e 2012, com autores dos gols e público em muitas); ogol (competição "liga-usbequistao", jogos de 2008 em diante: `data/coleta/uzb-1/ogol/` e `data/cache/ogol-uzb-1/`); Wikipédia em inglês (artigos das temporadas, com a tabela e, em várias, a matriz de resultados, e os artigos dos clubes, em `data/coleta/uzb-1/wikipedia/`); fontes novas da 1ª revisão (16/12/2026), usadas nas correções de 24/12: Wikipédia em russo (artigos das temporadas, com a matriz de resultados, a lista de jogos, a tabela e os artilheiros, em `data/coleta/uzb-1/wikipedia/ru/`) e o calendário do transfermarkt (2007 a 2026, `data/coleta/uzb-1/transfermarkt/`, extraído das páginas de `data/cache/tm-uzb-1/`).
 
-**Clubes:** 41, todos do Uzbequistão. Nome atual (ou o último), na grafia da Wikipédia em inglês, sem "FC"/"FK". Identidade pela regra D-29 a, pelos artigos dos clubes e pelas listas da RSSSF (motivos no `coleta/uzb-1/clubes_uzb.py`): trocas de nome (Buxoro = Nurafshon; Andijon = Navro'z; Dinamo Samarqand = Maroqand = Afrosiyob = Samarqand-Dinamo; Dustlik = Politotdel; Khorazm = Dinamo Urganch; Bunyodkor = Quruvchi; OKMK = O.T.M.K. = Olmaliq FK...); o "Paxtakor-79" de 1992 é o MHSK (o time do exército), não o Pakhtakor; o Kokand (Temiryo'lchi, 1992-2011) e o Kokand 1912 (revivido em 2012) são dois clubes (refundação). A confirmar: o Guliston de 2000, Kimyogar Chirchiq = Chirchiq FK, Kimyogar Olmaliq ≠ OKMK.
+**Clubes:** 42, todos do Uzbequistão. Nome atual (ou o último), na grafia da Wikipédia em inglês, sem "FC"/"FK". Identidade pela regra D-29 a, pelos artigos dos clubes e pelas listas da RSSSF (motivos no `coleta/uzb-1/clubes_uzb.py`): trocas de nome (Buxoro = Nurafshon; Andijon = Navro'z; Dinamo Samarqand = Maroqand = Afrosiyob = Samarqand-Dinamo; Dustlik = Politotdel; Khorazm = Dinamo Urganch; Bunyodkor = Quruvchi; OKMK = O.T.M.K. = Olmaliq FK...); o "Paxtakor-79" de 1992 é o MHSK (o time do exército), não o Pakhtakor; o Kokand (Temiryo'lchi, 1992-2011) e o Kokand 1912 (revivido em 2012) são dois clubes (refundação; a nota vai na classificação dos dois). Decididos pelo Guilherme (D-135, 16/12): Kokand e Kokand 1912 separados; o Chirchiq FK (1992-1995) separado do Kimyogar Chirchiq (2000-2001); o Guliston de 2000 no Guliston (com a nota da RSSSF); Kimyogar Olmaliq separado do OKMK.
 
-**Regras:** placar oficial; jogo dado (`awd`) com o placar dado (3-0; "+:-" sem placar também fica 3-0); em 2017 os jogos do Obod depois da desistência ("awarded 0-0 loss") ficam sem placar, com o vencedor na observação; jogo abandonado sem placar dado fica de fora. A liga nunca teve mata-mata (o da página é da copa). Jogos: da RSSSF até 2008, do ogol de 2009 em diante (2011 e 2012 só pelo ogol); o ogol e a RSSSF são casados pelo par e pela data mais perto; onde o ogol discorda da RSSSF ou da matriz da Wikipédia, fica o placar que fecha a tabela da RSSSF; a data da RSSSF entra quando a do ogol é a do dia seguinte ou põe um clube em dois jogos no dia; os autores e o público da RSSSF entram também nos jogos do ogol (mesmo placar). Correções com prova em `coleta/uzb-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; em 2018, a dos dois grupos da segunda fase. Pontos por vitória tirados da tabela (2 até 1994, 3 de 1995 em diante). Rebaixado: o marcado na tabela da RSSSF. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado (3-0; "+:-" sem placar também fica 3-0); em 2017 os jogos do Obod depois da desistência ("awarded 0-0 loss") ficam sem placar, com o vencedor na observação; jogo abandonado sem placar dado fica de fora. A liga nunca teve mata-mata (o da página é da copa). Jogos: da RSSSF até 2008, do ogol de 2009 em diante (2011 e 2012 só pelo ogol); o ogol e a RSSSF são casados pelo par e pela data mais perto; onde o ogol discorda da RSSSF ou da matriz da Wikipédia, fica o placar que fecha a tabela da RSSSF; data do ogol x data da RSSSF: vale a que o transfermarkt confirma, e sem ele a da RSSSF quando a do ogol é a do dia seguinte ou põe um clube em dois jogos no dia; os autores e o público da RSSSF entram também nos jogos do ogol (mesmo placar). Em 1996, 1997, 1999, 2000 e 2001 os jogos que a RSSSF não tem vêm da matriz de resultados da Wikipédia ru, sem data (D-136). Rodada com cabeçalho de vários dias na RSSSF (1997 e 1998): o jogo fica com o 1º dia, e a observação diz os dias. Correções com prova em `coleta/uzb-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; em 2018, a dos dois grupos da segunda fase. Pontos por vitória tirados da tabela (2 até 1994, 3 de 1995 em diante). Rebaixado: "Relegated" na tabela da RSSSF; "Relegation Playoff" só quando o clube não está na edição seguinte; readmitidos sem a marca, com a nota (D-18 d); licença negada, desistências e exclusões com a nota da RSSSF. Artilheiro: a lista da RSSSF conferida com a Wikipédia ru (D-75) em 1995, 2000, 2004, 2005 e 2024; nas outras, a soma dos gols com autor quando ao menos 95% dos gols têm autor.
 
 ## 3. Conferência
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 26.
-- **Edições com alguma tabela divergente** (4; motivo no relatório, na edição): 1995, 2005, 2011, 2012.
-- **Edições sem tabela para conferir** (5): 1996, 1997, 1999, 2000, 2001.
-- **Edições com menos jogos que o esperado:** 1996 (237 de 240), 1997 (242 de 306), 1999 (239 de 240), 2000 (370 de 380), 2001 (295 de 306).
+- **Edições em que todas as tabelas fecham com os jogos:** 31.
+- **Edições com alguma tabela divergente** (4; motivo no relatório, na edição): 1995, 2000, 2001, 2005.
+- **Edições sem tabela para conferir** (0): nenhuma.
+- **Edições com menos jogos que o esperado:** nenhuma.
 
 ## 4. Cobertura de cada campo, por década
 
@@ -42,10 +42,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1990s | 8 | 1950 | 96% | 0% | 100% | 0% | 0% | 38% | 42% | 0.0 |
-| 2000s | 10 | 2469 | 93% | 10% | 100% | 0% | 0% | 50% | 68% | 0.0 |
-| 2010s | 10 | 2004 | 100% | 80% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 7 | 1390 | 100% | 87% | 100% | 0% | 0% | 67% | 67% | 0.0 |
+| 1990s | 8 | 2018 | 93% | 0% | 96% | 0% | 0% | 36% | 41% | 0.0 |
+| 2000s | 10 | 2490 | 92% | 0% | 99% | 0% | 0% | 49% | 67% | 0.0 |
+| 2010s | 10 | 2004 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 7 | 1390 | 100% | 0% | 100% | 0% | 0% | 67% | 67% | 0.0 |
 
 Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.
 
@@ -81,13 +81,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Formato** (fases na ordem, do edicoes.csv):
 
 - 1992: pontos corridos, 17 clubes
-- 1993 a 1995: pontos corridos, 16 clubes
-- 1996: pontos corridos, 16 clubes (jogos incompletos)
-- 1997: pontos corridos, 18 clubes (jogos incompletos)
-- 1998: pontos corridos, 16 clubes
-- 1999: pontos corridos, 16 clubes (jogos incompletos)
-- 2000: pontos corridos, 20 clubes (jogos incompletos)
-- 2001: pontos corridos, 18 clubes (jogos incompletos)
+- 1993 a 1996: pontos corridos, 16 clubes
+- 1997: pontos corridos, 18 clubes
+- 1998 a 1999: pontos corridos, 16 clubes
+- 2000: pontos corridos, 20 clubes
+- 2001: pontos corridos, 18 clubes
 - 2002 a 2003: pontos corridos, 16 clubes
 - 2004 a 2005: pontos corridos, 14 clubes
 - 2006 a 2009: pontos corridos, 16 clubes
@@ -108,28 +106,30 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Observações das edições:**
 
 - 1992: título dividido entre Pakhtakor e Neftchi Farg'ona, os dois com 51 pontos (RSSSF: "Champions" nos dois; sem jogo extra); o Pakhtakor fica em campeão por ser o 1º da tabela da RSSSF (saldo de gols) e o Neftchi em co-campeão (D-07); a tabela da RSSSF conta os jogos dados (W.O., "awarded") sem os gols: o pacote fica com o placar dado (3-0) e a conferência da tabela conta esses jogos sem gols (10 jogos dados)
-- 1994: a tabela da RSSSF conta os jogos dados (W.O., "awarded") sem os gols: o pacote fica com o placar dado (3-0) e a conferência da tabela conta esses jogos sem gols (1 jogo dado, Orol 3-0 Guliston)
-- 1995: a tabela da RSSSF conta os jogos dados (W.O., "awarded") sem os gols: o pacote fica com o placar dado (3-0) e a conferência da tabela conta esses jogos sem gols (13 jogos dados, 10 deles contra o Nurafshon; o Nurafshon fica com 3 gols contra a mais na tabela, um jogo dado contado com os gols); o Nurafshon 0-3 Neftchi dado (rodada 29) tem a mesma data do Neftchi 3-1 Politotdel (28/10, rodada 24), como na RSSSF; os jogos com "[?]" na página ficam sem data
-- 1996: a RSSSF não tem 3 jogos (Neftchi x Kosonsoy, MHSK x Neftchi e Andijon x Navbahor)
-- 1997: a RSSSF não tem as rodadas 1 a 7 (a página começa na rodada 8) e o ogol não tem os jogos: faltam 63 jogos
-- 1999: a RSSSF não tem o Yangiyer x Metallurg
-- 2000: a RSSSF não tem 10 jogos ("other matches still to be played" na rodada 32 e "Zarafshon lt. Traktor", derrota sem placar)
-- 2001: a RSSSF não tem 11 jogos (adiados, "ppd", sem o jogo depois, e "Traktor ??? Sugdiyona"); 4 pares têm o mesmo mando duas vezes, e o Academia (rodada 33) e o Neftchi (rodada 34) têm dois jogos cada um na mesma rodada, com a data dela (um deles é jogo adiado); "Surkhon +:- Semurg" (vitória dada sem placar) fica 3-0
-- 2004: Bukhara: -3 ponto(s) na tabela (RSSSF; punição ou bônus); Surkhon Termez: -3 ponto(s) na tabela (RSSSF; punição ou bônus)
-- 2005: a tabela da RSSSF tem 1 gol de diferença para Traktor, Navbahor, To'palang e Lokomotiv em relação aos jogos da própria RSSSF (sem outra fonte com os jogos; fica a lista de jogos)
-- 2009: Bunyodkor x Metallurg Bekabad: placar da RSSSF (o ogol dá 3-1); Shurtan Guzar x Lokomotiv Tashkent: placar da RSSSF (o ogol dá 2-2); Neftchi Fergana x Navbahor Namangan: placar da RSSSF (o ogol dá 1-0); Shurtan Guzar x Mash'al Mubarek: placar da RSSSF (o ogol dá 1-1); 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)
-- 2010: 8 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)
-- 2011: a tabela da RSSSF dá 1 gol a mais ao Bunyodkor e 1 a menos ao Qizilqum que os jogos do ogol e a matriz de resultados da Wikipédia (Qizilqum 1-3 Bunyodkor e Bunyodkor 3-1 Qizilqum nas duas): ficam os jogos; Metallurg Bekabad x Bunyodkor: placar da Wikipédia (o ogol dá 3-1); Neftchi Fergana x Dinamo Samarqand: placar da Wikipédia (o ogol dá 0-0); Andijon x Neftchi Fergana: placar da Wikipédia (o ogol dá 2-1); Bunyodkor x Metallurg Bekabad: placar da Wikipédia (o ogol dá 1-2)
-- 2012: a tabela da RSSSF dá 1 gol a mais ao Buxoro contra o Andijon que os jogos do ogol e a matriz da Wikipédia (Andijon 1-2 Buxoro e Buxoro 1-0 Andijon nas duas): ficam os jogos
+- 1994: a tabela da RSSSF conta os jogos dados (W.O., "awarded") sem os gols: o pacote fica com o placar dado (3-0) e a conferência da tabela conta esses jogos sem gols (1 jogo dado, Orol 3-0 Guliston); Pakhtakor x Neftchi Fergana (1994-10-29): divergência: a matriz e a tabela da Wikipédia ru dão 1:1 (Neftchi 21-9-0); fica o 2-0 da RSSSF, com o qual os jogos fecham com a tabela dela, até uma 3ª fonte
+- 1995: a tabela da RSSSF conta os jogos dados (W.O., "awarded") sem os gols: o pacote fica com o placar dado (3-0) e a conferência da tabela conta esses jogos sem gols (13 jogos dados, 10 deles contra o Nurafshon; o Nurafshon fica com 3 gols contra a mais na tabela, um jogo dado contado com os gols); o Nurafshon 0-3 Neftchi dado (rodada 29) fica sem data (RSSSF_JOGO); os jogos com "[?]" na página ficam sem data; Bukhara x Neftchi Fergana (1995-10-28): corrigido: a RSSSF põe o Nurafshon 0-3 Neftchi dado (rodada 29) em 28/10, o mesmo dia do Neftchi 3-1 Politotdel (rodada 24, jogado depois): o Neftchi teria dois jogos no dia; o dia do jogo dado não é conhecido (a Wikipédia ru não tem as datas de 1995)
+- 1996: 3 jogo(s) da matriz de resultados da Wikipédia ru, sem data (a RSSSF não tem; D-136): com eles a tabela dos jogos fecha com a da RSSSF nos 16 clubes
+- 1997: a RSSSF não tem as rodadas 1 a 7 (a página começa na rodada 8) e o ogol não tem os jogos: os 64 jogos que faltam vêm da matriz de resultados da Wikipédia ru, sem data (D-136); Atlaschi: d = 26 na classificação (a RSSSF dá 6-2-25 em 34 jogos (soma 33); a tabela e a matriz de resultados da Wikipédia ru dão 26 derrotas (pontos e gols iguais)); Khorazm: d = 18 na classificação (a RSSSF dá 13-3-19 em 34 jogos (soma 35); 34 jogos e 42 pontos só fecham com 13-3-18, que é o que dá a matriz de resultados da Wikipédia ru (a tabela da ru repete o 19)); 64 jogo(s) da matriz de resultados da Wikipédia ru, sem data (a RSSSF não tem; D-136): as rodadas 1 a 7, que a página da RSSSF não tem; com eles a tabela dos jogos fecha com a da RSSSF nos 18 clubes (com as derrotas do Khorazm e do Atlaschi corrigidas, TABELA_CORRIGE)
+- 1999: nenhum rebaixado (RSSSF oez99: "No teams were relegated"); a liga passou a 20 clubes em 2000; 1 jogo(s) da matriz de resultados da Wikipédia ru, sem data (a RSSSF não tem; D-136): com ele a tabela dos jogos fecha com a da RSSSF nos 16 clubes
+- 2000: página da RSSSF corrigida: "Sogdiana 3-2 Bukhoro [Alikulov" vira "Sogdiana 3-2 Zarafshon [Alikulov" (rodada 26: a RSSSF dá "Sogdiana 3-2 Bukhoro", o 3º Sogdiana x Bukhoro (os outros são 0-1 na rodada 16 e Bukhoro 3-2 Sogdiana na 23); o Kasymov, que marca no jogo, é do Zarafshon (rodadas 20, 24 e 30 da página) e a matriz de resultados da Wikipédia ru tem Sogdiana 3:2 Zarafshon); 10 jogo(s) da matriz de resultados da Wikipédia ru, sem data (a RSSSF não tem; D-136): com eles a tabela dos jogos fecha com a da RSSSF em pontos, vitórias, empates e derrotas nos 20 clubes; ficam 5 diferenças de 1 gol (Bukhara, Pakhtakor, Andijon, Khorazm e Kokand) entre a tabela da RSSSF e os jogos da própria RSSSF, que a matriz da Wikipédia ru também tem
+- 2001: "Surkhon +:- Semurg" (vitória dada sem placar) fica 3-0; a tabela da RSSSF conta os jogos dados (W.O., "awarded") sem os gols: o pacote fica com o placar dado (3-0) e a conferência da tabela conta esses jogos sem gols; o Academia tem dois jogos na rodada 33 (Academia 2-1 Pakhtakor e Bukhoro 0-2 Academia), os dois com a data dela, 07/11 (um deles é jogo adiado, sem a data na RSSSF); página da RSSSF corrigida: "Zarafshon 0.2 Pakhtakor" vira "Zarafshon 0-2 Pakhtakor" (a RSSSF (oez01, rodada 17) escreve o placar com ponto ("0.2"); com 0-2 a tabela da RSSSF fecha para os dois clubes); página da RSSSF corrigida: "Semurg 0-2 Nawbahor / Traktor ???" vira "Traktor ???" (a RSSSF repete na rodada 2 o "Semurg 0-2 Nawbahor" da rodada 1 (a matriz de resultados da Wikipédia ru (D-136; revisao/UZB1/caso2001.txt): um Angren 0:2 Navbahor só; o outro jogo do par é Navbahor 6:1 Angren, na rodada 36): a linha repetida sai); página da RSSSF corrigida: "Pakhtakor 3-1 Nawbahor" vira "Traktor 3-1 Nawbahor" (rodada 10: a RSSSF dá "Pakhtakor 3-1 Nawbahor", mas o Pakhtakor tem o "Turon ppd Pakhtakor" na mesma rodada e o Pakhtakor 2-1 Nawbahor na 34, e o Traktor não joga na rodada 10; a matriz de resultados da Wikipédia ru (D-136; revisao/UZB1/caso2001.txt) tem Traktor 3:1 Navbahor); página da RSSSF corrigida: "Dustlik 3-4 Neftchi" vira "Dustlik 3-4 Nasaf" (rodada 34: a RSSSF dá "Dustlik 3-4 Neftchi", mas o Neftchi joga o "Academia 1-0 Neftchi" na mesma rodada e o Dustlik 2-1 Neftchi é da 19; a matriz de resultados da Wikipédia ru (D-136; revisao/UZB1/caso2001.txt) tem Dustlik 3:4 Nasaf); página da RSSSF corrigida: "Zarafshon 3-2 Kimyogar" vira "Zarafshon 2-3 Kimyogar" (rodada 26: a matriz de resultados da Wikipédia ru (D-136; revisao/UZB1/caso2001.txt) tem Zarafshon 2:3 Kimyogar, e a tabela da RSSSF fecha com 2-3 para os dois); página da RSSSF corrigida: "Dustlik 3-2 Turon" vira "Turon 4-3 Dustlik" (rodada 26: a RSSSF dá "Dustlik 3-2 Turon", o 2º Dustlik x Turon em casa (o 1º é o 4-1 da rodada 12); a matriz de resultados da Wikipédia ru (D-136; revisao/UZB1/caso2001.txt) tem Orol 4:3 Dustlik, e com ele a tabela da RSSSF fecha para os dois); página da RSSSF corrigida: "Zarafshon 0-3 Nasaf" vira "Zarafshon 1-3 Nasaf" (rodada 6: a matriz de resultados da Wikipédia ru (D-136; revisao/UZB1/caso2001.txt) tem Zarafshon 1:3 Nasaf (o Nasaf 3:0 Zarafshon é o do returno); com 1-3 a tabela da RSSSF fecha para o Zarafshon); 12 jogo(s) da matriz de resultados da Wikipédia ru, sem data (a RSSSF não tem; D-136): com eles e os jogos trocados corrigidos (CONSERTA_TEXTO) a tabela dos jogos fecha com a da RSSSF em 17 dos 18 clubes; o Nasaf fica com 80-45 (a RSSSF dá 82-47; a matriz da Wikipédia ru também dá 80-45)
+- 2002: página da RSSSF corrigida: "Pakhtakor 6-0 Zarafshon" vira "Zarafshon 0-6 Pakhtakor" (rodada 9 (jogada depois): a RSSSF dá "Pakhtakor 6-0 Zarafshon" e "Pakhtakor 4-2 Zarafshon" na 22; a matriz de resultados da Wikipédia ru tem Zarafshon 0:6 Pakhtakor); página da RSSSF corrigida: "Qyzylqum 1-2 Qoqon" vira "Qoqon 2-1 Qyzylqum" (rodada 30: a RSSSF dá "Qyzylqum 1-2 Qoqon" e "Qyzylqum 3-0 Temiryulchi" na rodada 1; a matriz de resultados da Wikipédia ru tem Kokand 2:1 Qizilqum); Mash'al Mubarek x Zarafshon Navoiy (2002-04-06): divergência: a matriz e a tabela da Wikipédia ru dão 1:0; fica o 0-1 da RSSSF, com o qual os jogos fecham com a tabela dela, até uma 3ª fonte; Nasaf x Traktor Tashkent (2002-04-27): divergência: a matriz e a tabela da Wikipédia ru dão 3:0; fica o 2-0 da RSSSF, com o qual os jogos fecham com a tabela dela, até uma 3ª fonte
+- 2004: Bukhara: -3 ponto(s) na tabela (RSSSF; 3 pontos tirados por não pagar a taxa de participação (RSSSF oez04: "3 points deducted for non-payment of participation fees"; Wikipédia ru 2004)); Surkhon Termez: -3 ponto(s) na tabela (RSSSF; 3 pontos tirados por não pagar a taxa de participação (RSSSF oez04: "3 points deducted for non-payment of participation fees"; Wikipédia ru 2004))
+- 2005: a tabela da RSSSF tem 1 gol de diferença para Traktor, Navbahor, To'palang e Lokomotiv em relação aos jogos da própria RSSSF (a matriz de resultados da Wikipédia ru tem os mesmos jogos; fica a lista de jogos); página da RSSSF corrigida: "Mash'al 2-0 Metallurg" vira "Metallurg 0-2 Mash'al" (rodada 20: a RSSSF dá "Mash'al 2-0 Metallurg" e "Mash'al 3-1 Metallurg" na rodada 7; a matriz de resultados da Wikipédia ru tem Metallurg 0:2 Mash'al (os dois gols são do Mirjalol Qosimov, do Mash'al))
+- 2009: Bunyodkor x Metallurg Bekabad: placar da RSSSF (o ogol dá 3-1); Shurtan Guzar x Lokomotiv Tashkent: placar da RSSSF (o ogol dá 2-2); Neftchi Fergana x Navbahor Namangan: placar da RSSSF (o ogol dá 1-0); Shurtan Guzar x Mash'al Mubarek: placar da RSSSF (o ogol dá 1-1); 1 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)
+- 2010: 12 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)
+- 2011: Metallurg Bekabad x Bunyodkor (2011-03-20): corrigido: o ogol inverte o mando nos dois jogos do par (20/03 Metallurg 3-1 Bunyodkor e 22/10 Bunyodkor 1-2 Metallurg); o transfermarkt dá 20/03/2011 Bunyodkor 3-1 Metallurg e 23/10/2011 Metallurg 2-1 Bunyodkor, e as matrizes da Wikipédia en e ru têm Bunyodkor 3:1 e Metallurg 2:1; Qizilqum x Bunyodkor (2011-05-15): corrigido: o ogol e a matriz da Wikipédia en dão 1-3; o transfermarkt (15/05/2011) e a matriz da Wikipédia ru dão 1-4, e com 1-4 a tabela da RSSSF (Bunyodkor 51-14, Qizilqum 23-40) fecha com os jogos; Bunyodkor x Metallurg Bekabad (2011-10-22): corrigido: o ogol inverte o mando nos dois jogos do par (20/03 Metallurg 3-1 Bunyodkor e 22/10 Bunyodkor 1-2 Metallurg); o transfermarkt dá 20/03/2011 Bunyodkor 3-1 Metallurg e 23/10/2011 Metallurg 2-1 Bunyodkor, e as matrizes da Wikipédia en e ru têm Bunyodkor 3:1 e Metallurg 2:1; a data fica a do ogol (22/10: o transfermarkt dá 23/10, sem outra fonte); Neftchi Fergana x Dinamo Samarqand: placar da Wikipédia (o ogol dá 0-0); Andijon x Neftchi Fergana: placar da Wikipédia (o ogol dá 2-1)
+- 2012: Bukhara x Andijon (2012-11-17): corrigido: o ogol e as matrizes da Wikipédia en e ru dão 1-0; o transfermarkt (17/11/2012) e a lista de jogos da Wikipédia ru dão 2-0, e com 2-0 a tabela da RSSSF (Buxoro 25-31, Andijon 29-53) fecha com os jogos
 - 2013: Metallurg Bekabad x Qizilqum: placar da RSSSF (o ogol dá 2-0); Sogdiana Jizzakh x Dinamo Samarqand: placar da RSSSF (o ogol dá 4-2)
-- 2015: 9 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)
-- 2016: Shurtan Guzar: -3 ponto(s) na tabela (RSSSF; punição ou bônus)
-- 2017: Metallurg Bekabad x Lokomotiv Tashkent (2017-06-30): corrigido: o ogol inverte o mando (Metallurg 1-3 Lokomotiv); a RSSSF (rodada 3) dá Lokomotiv 3-1 Metallurg, e com o mando do ogol o par Metallurg x Lokomotiv jogaria duas vezes em casa e o outro nenhuma; Shurtan Guzar x Nasaf (2017-11-09): corrigido: o ogol inverte o mando (Sho'rtan 0-3 Nasaf); a RSSSF (rodada 28) dá Nasaf 3-0 Sho'rtan, e com o mando do ogol o par Sho'rtan x Nasaf jogaria duas vezes em casa e o outro nenhuma; 7 jogo(s) sem placar no ogol entraram pela RSSSF; Lokomotiv Tashkent x Qizilqum: placar da RSSSF (o ogol dá 5-0); Dinamo Samarqand x Mash'al Mubarek: placar da RSSSF (o ogol dá 0-1); Lokomotiv Tashkent x Bunyodkor: placar da RSSSF (o ogol dá 1-0); 2 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)
-- 2018: primeira fase em turno e returno (12 clubes, 22 rodadas) e segunda fase em dois grupos de 6 (título e rebaixamento), em turno e returno, com os jogos da primeira fase entre os 6 contando na tabela do grupo; a classificação é a das tabelas finais dos grupos (RSSSF); OKMK x Nasaf: placar da RSSSF (o ogol dá 2-1); 14 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)
-- 2019: Bunyodkor x Bukhara (2019-04-26): corrigido: o ogol inverte o mando (Bunyodkor 2-2 Buxoro); a RSSSF (rodada 6) dá Buxoro 2-2 Bunyodkor (como a matriz da Wikipédia), e com o mando do ogol o par Bunyodkor x Buxoro jogaria duas vezes em casa e o outro nenhuma; Kokand 1912 x Lokomotiv Tashkent (2019-05-02): corrigido: o ogol inverte o mando (Qo'qon 1912 2-2 Lokomotiv); a RSSSF (rodada 7) dá Lokomotiv 2-2 Qo'qon 1912 (como a matriz da Wikipédia), e com o mando do ogol o par Qo'qon 1912 x Lokomotiv jogaria duas vezes em casa e o outro nenhuma; Kokand 1912 x Nasaf: placar da RSSSF (o ogol dá 0-2); Pakhtakor x Andijon: placar da RSSSF (o ogol dá 5-0); Nasaf x Kokand 1912: placar da RSSSF (o ogol dá 1-0); Bunyodkor x Bukhara: placar da RSSSF (o ogol dá 2-1); Andijon x Qizilqum: placar da RSSSF (o ogol dá 0-0); 4 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)
-- 2020: 68 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)
-- 2024: 1 jogo(s) sem placar no ogol entraram pela RSSSF
-- 2025: 3 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite)
+- 2014: nenhum rebaixado: a liga passou a 16 clubes em 2015 (RSSSF oez2014: "no clubs relegated as league was extended to 16 clubs for 2015")
+- 2015: 2 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)
+- 2016: 1 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma); Shurtan Guzar: -3 ponto(s) na tabela (RSSSF; 3 pontos tirados, motivo não informado (RSSSF oez2016: "Sho'rtan 3 points deducted"; a Wikipédia ru também só diz "снято 3 очка"))
+- 2017: Metallurg Bekabad x Lokomotiv Tashkent (2017-06-30): corrigido: o ogol inverte o mando (Metallurg 1-3 Lokomotiv); a RSSSF (rodada 3) dá Lokomotiv 3-1 Metallurg, e com o mando do ogol o par Metallurg x Lokomotiv jogaria duas vezes em casa e o outro nenhuma; Shurtan Guzar x Nasaf (2017-11-09): corrigido: o ogol inverte o mando (Sho'rtan 0-3 Nasaf); a RSSSF (rodada 28) dá Nasaf 3-0 Sho'rtan, e com o mando do ogol o par Sho'rtan x Nasaf jogaria duas vezes em casa e o outro nenhuma; 7 jogo(s) sem placar no ogol entraram pela RSSSF; Lokomotiv Tashkent x Qizilqum: placar da RSSSF (o ogol dá 5-0); Dinamo Samarqand x Mash'al Mubarek: placar da RSSSF (o ogol dá 0-1); Lokomotiv Tashkent x Bunyodkor: placar da RSSSF (o ogol dá 1-0); 4 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)
+- 2018: primeira fase em turno e returno (12 clubes, 22 rodadas) e segunda fase em dois grupos de 6 (título e rebaixamento), em turno e returno, com os jogos da primeira fase entre os 6 contando na tabela do grupo; a classificação é a das tabelas finais dos grupos (RSSSF); OKMK x Nasaf: placar da RSSSF (o ogol dá 2-1); 24 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)
+- 2019: Bunyodkor x Bukhara (2019-04-26): corrigido: o ogol inverte o mando (Bunyodkor 2-2 Buxoro); a RSSSF (rodada 6) dá Buxoro 2-2 Bunyodkor (como a matriz da Wikipédia), e com o mando do ogol o par Bunyodkor x Buxoro jogaria duas vezes em casa e o outro nenhuma; Kokand 1912 x Lokomotiv Tashkent (2019-05-02): corrigido: o ogol inverte o mando (Qo'qon 1912 2-2 Lokomotiv); a RSSSF (rodada 7) dá Lokomotiv 2-2 Qo'qon 1912 (como a matriz da Wikipédia), e com o mando do ogol o par Qo'qon 1912 x Lokomotiv jogaria duas vezes em casa e o outro nenhuma; Kokand 1912 x Nasaf (2019-05-18): corrigido: o ogol inverte o mando nos dois jogos do par (18/05 Qo'qon 1912 0-2 Nasaf e 27/08 Nasaf 1-0 Qo'qon 1912); a RSSSF, o transfermarkt e a lista de jogos da Wikipédia ru dão 18/05 Nasaf 2-0 Qo'qon 1912 e 27/08 Qo'qon 1912 1-0 Nasaf; Nasaf x Kokand 1912 (2019-08-27): corrigido: o ogol inverte o mando nos dois jogos do par (18/05 Qo'qon 1912 0-2 Nasaf e 27/08 Nasaf 1-0 Qo'qon 1912); a RSSSF, o transfermarkt e a lista de jogos da Wikipédia ru dão 18/05 Nasaf 2-0 Qo'qon 1912 e 27/08 Qo'qon 1912 1-0 Nasaf; Pakhtakor x Andijon: placar da RSSSF (o ogol dá 5-0); Bunyodkor x Bukhara: placar da RSSSF (o ogol dá 2-1); Andijon x Qizilqum: placar da RSSSF (o ogol dá 0-0); 8 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)
+- 2020: 115 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)
+- 2024: 1 jogo(s) sem placar no ogol entraram pela RSSSF; 1 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)
+- 2025: 7 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma)
 - 2026: 1 jogo(s) sem placar no ogol entraram pela RSSSF
 
 ## 6. Campeões, rebaixados e ajustes de pontos
@@ -185,7 +185,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 | Neftchi Fergana | Pakhtakor |
 | 2026 | Neftchi Fergana | Pakhtakor |
 
-**Rebaixados marcados na classificação:** 59 em 32 edições (só onde a tabela publicada marca a queda); quem mais caiu: Dinamo Samarqand (7), Sogdiana Jizzakh (5), Guliston (4), Andijon (4), Shurtan Guzar (4).
+**Rebaixados marcados na classificação:** 60 em 31 edições (só onde a tabela publicada marca a queda); quem mais caiu: Dinamo Samarqand (6), Guliston (4), Sogdiana Jizzakh (4), Andijon (4), Mash'al Mubarek (4).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -197,29 +197,41 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/uzb-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 1)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 11)
 
 - **2001 · 1:** «Zarafshon       0.2     Pakhtakor» → «Zarafshon       0-2     Pakhtakor»: a RSSSF (oez01, rodada 17) escreve o placar com ponto ("0.2"); com 0-2 a tabela da RSSSF fecha para os dois clubes
+- **2001 · 2:** «Semurg          0-2     Nawbahor 
+Traktor         ???» → «Traktor         ???»: a RSSSF repete na rodada 2 o "Semurg 0-2 Nawbahor" da rodada 1 (a matriz de resultados da Wikipédia ru (D-136; revisao/UZB1/caso2001.txt): um Angren 0:2 Navbahor só; o outro jogo do par é Navbahor 6:1 Angren, na rodada 36): a linha repetida sai
+- **2001 · 3:** «Pakhtakor       3-1     Nawbahor» → «Traktor         3-1     Nawbahor»: rodada 10: a RSSSF dá "Pakhtakor 3-1 Nawbahor", mas o Pakhtakor tem o "Turon ppd Pakhtakor" na mesma rodada e o Pakhtakor 2-1 Nawbahor na 34, e o Traktor não joga na rodada 10; a matriz de resultados da Wikipédia ru (D-136; revisao/UZB1/caso2001.txt) tem Traktor 3:1 Navbahor
+- **2001 · 4:** «Dustlik         3-4     Neftchi» → «Dustlik         3-4     Nasaf»: rodada 34: a RSSSF dá "Dustlik 3-4 Neftchi", mas o Neftchi joga o "Academia 1-0 Neftchi" na mesma rodada e o Dustlik 2-1 Neftchi é da 19; a matriz de resultados da Wikipédia ru (D-136; revisao/UZB1/caso2001.txt) tem Dustlik 3:4 Nasaf
+- **2001 · 5:** «Zarafshon       3-2     Kimyogar» → «Zarafshon       2-3     Kimyogar»: rodada 26: a matriz de resultados da Wikipédia ru (D-136; revisao/UZB1/caso2001.txt) tem Zarafshon 2:3 Kimyogar, e a tabela da RSSSF fecha com 2-3 para os dois
+- **2001 · 6:** «Dustlik         3-2     Turon» → «Turon           4-3     Dustlik»: rodada 26: a RSSSF dá "Dustlik 3-2 Turon", o 2º Dustlik x Turon em casa (o 1º é o 4-1 da rodada 12); a matriz de resultados da Wikipédia ru (D-136; revisao/UZB1/caso2001.txt) tem Orol 4:3 Dustlik, e com ele a tabela da RSSSF fecha para os dois
+- **2001 · 7:** «Zarafshon       0-3     Nasaf» → «Zarafshon       1-3     Nasaf»: rodada 6: a matriz de resultados da Wikipédia ru (D-136; revisao/UZB1/caso2001.txt) tem Zarafshon 1:3 Nasaf (o Nasaf 3:0 Zarafshon é o do returno); com 1-3 a tabela da RSSSF fecha para o Zarafshon
+- **2000 · 1:** «Sogdiana    3-2 Bukhoro     [Alikulov» → «Sogdiana    3-2 Zarafshon   [Alikulov»: rodada 26: a RSSSF dá "Sogdiana 3-2 Bukhoro", o 3º Sogdiana x Bukhoro (os outros são 0-1 na rodada 16 e Bukhoro 3-2 Sogdiana na 23); o Kasymov, que marca no jogo, é do Zarafshon (rodadas 20, 24 e 30 da página) e a matriz de resultados da Wikipédia ru tem Sogdiana 3:2 Zarafshon
+- **2002 · 1:** «Pakhtakor   6-0 Zarafshon» → «Zarafshon   0-6 Pakhtakor»: rodada 9 (jogada depois): a RSSSF dá "Pakhtakor 6-0 Zarafshon" e "Pakhtakor 4-2 Zarafshon" na 22; a matriz de resultados da Wikipédia ru tem Zarafshon 0:6 Pakhtakor
+- **2002 · 2:** «Qyzylqum    1-2 Qoqon» → «Qoqon       2-1 Qyzylqum»: rodada 30: a RSSSF dá "Qyzylqum 1-2 Qoqon" e "Qyzylqum 3-0 Temiryulchi" na rodada 1; a matriz de resultados da Wikipédia ru tem Kokand 2:1 Qizilqum
+- **2005 · 1:** «Mash'al    2-0 Metallurg» → «Metallurg  0-2 Mash'al»: rodada 20: a RSSSF dá "Mash'al 2-0 Metallurg" e "Mash'al 3-1 Metallurg" na rodada 7; a matriz de resultados da Wikipédia ru tem Metallurg 0:2 Mash'al (os dois gols são do Mirjalol Qosimov, do Mash'al)
 
-### Linhas da tabela da RSSSF que não fecham com os jogos (e a prova) (`TABELA_RSSSF`, 10)
+### Linhas da tabela da RSSSF que não fecham com os jogos (e a prova) (`TABELA_RSSSF`, 5)
 
 - **1992:** a tabela da RSSSF conta os jogos dados (W.O., "awarded") sem os gols: o pacote fica com o placar dado (3-0) e a conferência da tabela conta esses jogos sem gols (10 jogos dados)
 - **1994:** a tabela da RSSSF conta os jogos dados (W.O., "awarded") sem os gols: o pacote fica com o placar dado (3-0) e a conferência da tabela conta esses jogos sem gols (1 jogo dado, Orol 3-0 Guliston)
-- **1995:** a tabela da RSSSF conta os jogos dados (W.O., "awarded") sem os gols: o pacote fica com o placar dado (3-0) e a conferência da tabela conta esses jogos sem gols (13 jogos dados, 10 deles contra o Nurafshon; o Nurafshon fica com 3 gols contra a mais na tabela, um jogo dado contado com os gols); o Nurafshon 0-3 Neftchi dado (rodada 29) tem a mesma data do Neftchi 3-1 Politotdel (28/10, rodada 24), como na RSSSF; os jogos com "[?]" na página ficam sem data
-- **1996:** a RSSSF não tem 3 jogos (Neftchi x Kosonsoy, MHSK x Neftchi e Andijon x Navbahor)
-- **1999:** a RSSSF não tem o Yangiyer x Metallurg
-- **2000:** a RSSSF não tem 10 jogos ("other matches still to be played" na rodada 32 e "Zarafshon lt. Traktor", derrota sem placar)
-- **2001:** a RSSSF não tem 11 jogos (adiados, "ppd", sem o jogo depois, e "Traktor ??? Sugdiyona"); 4 pares têm o mesmo mando duas vezes, e o Academia (rodada 33) e o Neftchi (rodada 34) têm dois jogos cada um na mesma rodada, com a data dela (um deles é jogo adiado); "Surkhon +:- Semurg" (vitória dada sem placar) fica 3-0
-- **2005:** a tabela da RSSSF tem 1 gol de diferença para Traktor, Navbahor, To'palang e Lokomotiv em relação aos jogos da própria RSSSF (sem outra fonte com os jogos; fica a lista de jogos)
-- **2011:** a tabela da RSSSF dá 1 gol a mais ao Bunyodkor e 1 a menos ao Qizilqum que os jogos do ogol e a matriz de resultados da Wikipédia (Qizilqum 1-3 Bunyodkor e Bunyodkor 3-1 Qizilqum nas duas): ficam os jogos
-- **2012:** a tabela da RSSSF dá 1 gol a mais ao Buxoro contra o Andijon que os jogos do ogol e a matriz da Wikipédia (Andijon 1-2 Buxoro e Buxoro 1-0 Andijon nas duas): ficam os jogos
+- **1995:** a tabela da RSSSF conta os jogos dados (W.O., "awarded") sem os gols: o pacote fica com o placar dado (3-0) e a conferência da tabela conta esses jogos sem gols (13 jogos dados, 10 deles contra o Nurafshon; o Nurafshon fica com 3 gols contra a mais na tabela, um jogo dado contado com os gols); o Nurafshon 0-3 Neftchi dado (rodada 29) fica sem data (RSSSF_JOGO); os jogos com "[?]" na página ficam sem data
+- **2001:** "Surkhon +:- Semurg" (vitória dada sem placar) fica 3-0; a tabela da RSSSF conta os jogos dados (W.O., "awarded") sem os gols: o pacote fica com o placar dado (3-0) e a conferência da tabela conta esses jogos sem gols; o Academia tem dois jogos na rodada 33 (Academia 2-1 Pakhtakor e Bukhoro 0-2 Academia), os dois com a data dela, 07/11 (um deles é jogo adiado, sem a data na RSSSF)
+- **2005:** a tabela da RSSSF tem 1 gol de diferença para Traktor, Navbahor, To'palang e Lokomotiv em relação aos jogos da própria RSSSF (a matriz de resultados da Wikipédia ru tem os mesmos jogos; fica a lista de jogos)
 
-### Jogos do ogol com placar, mando ou data corrigidos, ou com divergência (com a prova) (`JOGO_CORRIGE`, 4)
+### Jogos do ogol com placar, mando ou data corrigidos, ou com divergência (com a prova) (`JOGO_CORRIGE`, 10)
 
 - **2017 · 2017-06-30 · Metallurg Bekabad · Lokomotiv Tashkent:** [mandante = Lokomotiv Tashkent, visitante = Metallurg Bekabad, gm = 3, gv = 1] o ogol inverte o mando (Metallurg 1-3 Lokomotiv); a RSSSF (rodada 3) dá Lokomotiv 3-1 Metallurg, e com o mando do ogol o par Metallurg x Lokomotiv jogaria duas vezes em casa e o outro nenhuma
 - **2017 · 2017-11-09 · Shurtan Guzar · Nasaf:** [mandante = Nasaf, visitante = Shurtan Guzar, gm = 3, gv = 0] o ogol inverte o mando (Sho'rtan 0-3 Nasaf); a RSSSF (rodada 28) dá Nasaf 3-0 Sho'rtan, e com o mando do ogol o par Sho'rtan x Nasaf jogaria duas vezes em casa e o outro nenhuma
 - **2019 · 2019-04-26 · Bunyodkor · Bukhara:** [mandante = Bukhara, visitante = Bunyodkor] o ogol inverte o mando (Bunyodkor 2-2 Buxoro); a RSSSF (rodada 6) dá Buxoro 2-2 Bunyodkor (como a matriz da Wikipédia), e com o mando do ogol o par Bunyodkor x Buxoro jogaria duas vezes em casa e o outro nenhuma
 - **2019 · 2019-05-02 · Kokand 1912 · Lokomotiv Tashkent:** [mandante = Lokomotiv Tashkent, visitante = Kokand 1912] o ogol inverte o mando (Qo'qon 1912 2-2 Lokomotiv); a RSSSF (rodada 7) dá Lokomotiv 2-2 Qo'qon 1912 (como a matriz da Wikipédia), e com o mando do ogol o par Qo'qon 1912 x Lokomotiv jogaria duas vezes em casa e o outro nenhuma
+- **2011 · 2011-03-20 · Metallurg Bekabad · Bunyodkor:** [mandante = Bunyodkor, visitante = Metallurg Bekabad, gm = 3, gv = 1] o ogol inverte o mando nos dois jogos do par (20/03 Metallurg 3-1 Bunyodkor e 22/10 Bunyodkor 1-2 Metallurg); o transfermarkt dá 20/03/2011 Bunyodkor 3-1 Metallurg e 23/10/2011 Metallurg 2-1 Bunyodkor, e as matrizes da Wikipédia en e ru têm Bunyodkor 3:1 e Metallurg 2:1
+- **2011 · 2011-10-22 · Bunyodkor · Metallurg Bekabad:** [mandante = Metallurg Bekabad, visitante = Bunyodkor, gm = 2, gv = 1] o ogol inverte o mando nos dois jogos do par (20/03 Metallurg 3-1 Bunyodkor e 22/10 Bunyodkor 1-2 Metallurg); o transfermarkt dá 20/03/2011 Bunyodkor 3-1 Metallurg e 23/10/2011 Metallurg 2-1 Bunyodkor, e as matrizes da Wikipédia en e ru têm Bunyodkor 3:1 e Metallurg 2:1; a data fica a do ogol (22/10: o transfermarkt dá 23/10, sem outra fonte)
+- **2019 · 2019-05-18 · Kokand 1912 · Nasaf:** [mandante = Nasaf, visitante = Kokand 1912, gm = 2, gv = 0] o ogol inverte o mando nos dois jogos do par (18/05 Qo'qon 1912 0-2 Nasaf e 27/08 Nasaf 1-0 Qo'qon 1912); a RSSSF, o transfermarkt e a lista de jogos da Wikipédia ru dão 18/05 Nasaf 2-0 Qo'qon 1912 e 27/08 Qo'qon 1912 1-0 Nasaf
+- **2019 · 2019-08-27 · Nasaf · Kokand 1912:** [mandante = Kokand 1912, visitante = Nasaf, gm = 1, gv = 0] o ogol inverte o mando nos dois jogos do par (18/05 Qo'qon 1912 0-2 Nasaf e 27/08 Nasaf 1-0 Qo'qon 1912); a RSSSF, o transfermarkt e a lista de jogos da Wikipédia ru dão 18/05 Nasaf 2-0 Qo'qon 1912 e 27/08 Qo'qon 1912 1-0 Nasaf
+- **2011 · 2011-05-15 · Qizilqum · Bunyodkor:** [gm = 1, gv = 4] o ogol e a matriz da Wikipédia en dão 1-3; o transfermarkt (15/05/2011) e a matriz da Wikipédia ru dão 1-4, e com 1-4 a tabela da RSSSF (Bunyodkor 51-14, Qizilqum 23-40) fecha com os jogos
+- **2012 · 2012-11-17 · Bukhara · Andijon:** [gm = 2, gv = 0] o ogol e as matrizes da Wikipédia en e ru dão 1-0; o transfermarkt (17/11/2012) e a lista de jogos da Wikipédia ru dão 2-0, e com 2-0 a tabela da RSSSF (Buxoro 25-31, Andijon 29-53) fecha com os jogos
 
 ### Identidade dos clubes
 
@@ -243,26 +255,31 @@ quando o novo fica com a história dele). Do agente, pelos artigos dos clubes na
   só, de 1968 em diante); Xorazm = Dinamo Urganch (1993-1996); Kosonsoy = Kosonsoychi = Kushon (1993); Guliston =
   Shifokor (até 1994); Orol Nukus = Aral = Turon Nukus (2000-2001); Qizilqum = Progress; Metallurg Bekobod; Bunyodkor
   = Quruvchi (2005-2008, trocou de nome no meio de 2008); OKMK = AGMK = O.T.M.K. = Olmaliq FK (2009-2017); Angren =
-  Semurg' (2000-2001); Shahrixon = Shahrixonchi; Kimyogar Chirchiq = Chirchiq FK (1992-1995; fundado como Khimik
-  Chirchik, 1962);
+  Semurg' (2000-2001); Shahrixon = Shahrixonchi;
 - o "Paxtakor-79" de 1992 não é o Pakhtakor: é o time do exército (SKA Tashkent), que virou fazenda do Pakhtakor em
   1992 e jogou como MHSK de 1993 a 1998 (Wikipédia "MHSK Tashkent" e RSSSF: "M.X.S.K Toshkent 1992- PAXTAKOR-79");
-- refundação, outro clube: o Kokand (Temiryo'lchi Qo'qon de 1992 a 2001, Qo'qon de 2002 a 2008, Bunyodkor-Kokand
-  de 2009 a 2011), que "em 2010-2011 deixou de existir", e o Kokand 1912, "revivido" em 2012 (Wikipédia "FC Kokand
-  1912", o mesmo artigo para os dois);
-- separados: Kimyogar Olmaliq (1992) ≠ OKMK (fundado em 2004, segundo a Wikipédia; a RSSSF de 2007 dá "Olmaliq FK
-  1992- KIMYOGAR Olmaliq", antes da troca de nome do O.T.M.K. em 2009); Zarafshon Navoiy (1965) ≠ Qizilqum
-  (Zarafshon, hoje em Navoiy); Yangiyer ≠ Guliston; Turon Yaypan (2017) ≠ Orol Nukus ("Turon" de 2000 e 2001);
-  Uz-Dong-Joo ≠ Andijon;
-- a confirmar: o "FK Guliston" de 2000 (a RSSSF de 1999 diz que o Yangiyer "mudou para Guliston e trocou de nome"; o
-  artigo da Wikipédia do Guliston conta o 2000 como temporada dele, e é o que fica); Kimyogar Chirchiq = Chirchiq FK
-  (mesma cidade, a RSSSF só tem o Qimyogar Chirchiq na lista de fundação); Kimyogar Olmaliq ≠ OKMK.
+- refundação, outro clube (D-135 a, 1ª revisão de 16/12/2026, UZB1-024): o Kokand (Temiryo'lchi Qo'qon de 1992 a
+  2001, Qo'qon de 2002 a 2008, Bunyodkor-Kokand de 2009 a 2011), que "em 2010-2011 deixou de existir", e o Kokand 1912,
+  "revivido" em 2012 (Wikipédia en "FC Kokand 1912" e ru "Коканд 1912": "сезоны 2010—2011 клуб пропустил, фактически
+  перестав существовать. В 2012 году он был возрождён"). O clube atual se diz o mesmo (um artigo só, fundado em 1912):
+  a nota vai na observação da classificação dos dois (NOTA_CLUBE);
+- dois clubes de Chirchiq (D-135 b, UZB1-010): o Chirchiq FK de 1992 a 1995 (Wikipédia ru "Чирчик (футбольный клуб)":
+  fundado em 1988 como Selmashevets, "Chirchiq" de 1990 a 1995, extinto em 1995, 12º da Oliy Liga em 1992) e o Kimyogar
+  Chirchiq de 2000 e 2001 (ru "Кимёгар (футбольный клуб, Чирчик)": fundado em 1953 como Khimik, "Kimyogar" de 1992 a
+  2008; em 1992 jogava a Segunda Liga, ao mesmo tempo que o Chirchiq FK jogava a Oliy Liga). Antes um clube só;
+- separados: Kimyogar Olmaliq (1992) ≠ OKMK (D-135 d, UZB1-027: o Kimyogar de Olmaliq foi extinto em 1994 e o AGMK
+  fundado em 2004 "como sucessor", Wikipédia ru; a RSSSF de 2007 dá "Olmaliq FK 1992- KIMYOGAR Olmaliq"); Zarafshon
+  Navoiy (1965) ≠ Qizilqum (Zarafshon, hoje em Navoiy); Yangiyer ≠ Guliston; Turon Yaypan (2017) ≠ Orol Nukus ("Turon"
+  de 2000 e 2001); Uz-Dong-Joo ≠ Andijon;
+- o "FK Guliston" de 2000 fica no Guliston (D-135 c, UZB1-025): a RSSSF de 1999 diz que o Yangiyer "mudou para Guliston
+  e trocou de nome", mas as Wikipédias en e ru contam o ano no Guliston; a nota da RSSSF vai na observação da
+  classificação de 2000 (explicacoes.OBS_LINHA).
 ```
 
 ## 8. O que não deu para coletar
 
 - **Fora do pacote:** o campeonato da república soviética (1926 a 1991; os clubes grandes jogavam o campeonato da URSS), a copa, a supercopa, a 2ª e a 3ª divisão (Pro Liga, Birinchi Liga) e a repescagem contra a 2ª divisão.
-- **Edições sem jogos:** 0 (). **Jogos que faltam:** 1997 (as rodadas 1 a 7, 63 jogos e mais 1), 1996 (3), 1999 (1), 2000 (10) e 2001 (11), que nenhuma fonte acessível tem.
+- **Edições sem jogos:** 0 (). **Jogos sem data:** os 90 da matriz da Wikipédia ru (1996 3, 1997 64, 1999 1, 2000 10, 2001 12: os 11 que a RSSSF não tinha e o que ocupa o lugar da linha repetida da rodada 2) e alguns da RSSSF ("[?]" em 1995 e o jogo dado Nurafshon 0-3 Neftchi).
 - **Edições sem jogos** (0): nenhuma.
 - **Décadas com menos da metade dos gols com autor:** 1990s, 2010s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1990s, 2000s, 2010s, 2020s.
@@ -270,9 +287,10 @@ quando o novo fica com a história dele). Do agente, pelos artigos dos clubes na
 
 ## 9. Pendências e próximos passos
 
-- Jogos que faltam: 1997 (a RSSSF começa na rodada 8: 64 jogos), 1996 (3), 1999 (1), 2000 (10) e 2001 (11; adiados sem o jogo depois); o ogol só tem jogos de 2008 em diante. Fonte que resolveria: o arquivo da PFL (pfl.uz), o Sport-Express ou o football.uz.
-- 2001: 4 pares com o mesmo mando duas vezes e dois jogos do Academia (rodada 33) e do Neftchi (rodada 34) na mesma rodada, como na RSSSF; 1995: o Nurafshon 0-3 Neftchi dado com a data de outro jogo do Neftchi. Tabelas da RSSSF com 1 gol de diferença dos jogos em 2005, 2011 e 2012 (listadas em cada edição).
-- Identidade a confirmar: o Guliston de 2000 (a RSSSF diz que o Yangiyer mudou para Guliston e trocou de nome; fica com o Guliston, como no artigo dele); Kimyogar Chirchiq = Chirchiq FK (1992-1995); Kimyogar Olmaliq (1992) separado do OKMK; o Kokand (até 2011) separado do Kokand 1912 (revivido em 2012; refundação, D-29 a).
+- 90 jogos sem data, da matriz da Wikipédia ru (1996 3, 1997 64, 1999 1, 2000 10, 2001 12; D-136); em 2000 ficam 5 diferenças de 1 gol entre a tabela da RSSSF e os jogos (os dela e os da ru); o ogol só tem jogos de 2008 em diante. Fonte que resolveria: o arquivo da PFL (pfl.uz), o Sport-Express ou o football.uz.
+- Sem a hora dos jogos: a do ogol não é a hora local e saiu (UZB1-020, decisão do Guilherme de 24/12); volta com uma fonte da hora local conferida.
+- Sem 3ª fonte: os placares de 3 jogos em que a RSSSF e a ru divergem (UZB1-016), a ordem da RSSSF nos empates sem o regulamento da época (UZB1-017), o Lokomotiv x Bunyodkor de 2017 (três datas) e o artilheiro de 2003 (25 x 26).
+- Identidade a confirmar: o Kimyogar Olmaliq (1992) separado do OKMK.
 - Autores dos gols só nos jogos da RSSSF que os têm (quase nenhum de 2010 a 2021); sem cartões e estádio. Fonte que resolveria: o site da PFL (pfl.uz) ou o FBref.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/uzb-1.md`):
@@ -311,6 +329,7 @@ Código em `coleta/uzb-1/`:
 | `baixar_ogol.py` | Baixa o calendário de cada edição da liga uzbeque no ogol ("liga-usbequistao") para |
 | `baixar_rsssf.py` | Baixa as páginas da RSSSF da liga uzbeque para data/coleta/uzb-1/rsssf/: a lista de campeões (oezchamp.html) e uma |
 | `baixar_wikipedia.py` | Baixa da Wikipédia em inglês, para data/coleta/uzb-1/wikipedia/: |
+| `baixar_wikipedia_ru.py` | Baixa da Wikipédia em russo os artigos de temporada ("Чемпионат Узбекистана по футболу <ano>", 1992 a 2026) para |
 | `campeoes.py` | Campeão de cada temporada da liga uzbeque pela lista da RSSSF (data/coleta/uzb-1/rsssf/oezchamp.html, parte "since |
 | `clubes_uzb.py` | Identidade dos clubes da liga uzbeque: cada grafia de cada fonte (RSSSF, ogol, Wikipédia) aponta para um clube. |
 | `explicacoes.py` | Correções e casos especiais da liga uzbeque, com a prova de cada um. |
@@ -319,6 +338,7 @@ Código em `coleta/uzb-1/`:
 | `ler_rsssf.py` | Lê as páginas da RSSSF da liga uzbeque (data/coleta/uzb-1/rsssf/oezNN.html até 2009 e oezNNNN.html de 2010 em |
 | `relatorio.py` | Escreve o relatório da coleta (docs/coleta/uzb-1.md) a partir do pacote e de data/coleta/uzb-1/conferencia_detalhe.json. |
 | `wiki.py` | Tabela final e matriz de resultados dos artigos de temporada da Wikipédia em inglês |
+| `wiki_ru.py` | Lê os artigos de temporada da Wikipédia em russo (data/coleta/uzb-1/wikipedia/ru/<ano>.txt, baixar_wikipedia_ru.py). |
 
 - Fontes baixadas: `data/coleta/uzb-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-asia/`, do ogol em `data/cache/ogol-uzb-1/`.
 - Pacote: `data/coleta/uzb-1/pacote/`; relatório: `docs/coleta/uzb-1.md`.
@@ -328,6 +348,7 @@ Código em `coleta/uzb-1/`:
 python coleta/uzb-1/baixar_ogol.py
 python coleta/uzb-1/baixar_rsssf.py
 python coleta/uzb-1/baixar_wikipedia.py
+python coleta/uzb-1/baixar_wikipedia_ru.py
 python coleta/uzb-1/importar.py
 python coleta/uzb-1/conferir.py [-v temporada]   # divergências
 python coleta/comum-asia/testar_carga.py uzb-1 <scratchpad>

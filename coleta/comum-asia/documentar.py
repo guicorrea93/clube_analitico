@@ -123,71 +123,69 @@ PENDENCIAS: dict[str, list[str]] = {
     ],
     "tha-1": [
         "Sem os jogos em 1997 (a RSSSF não tem a página e o ogol não tem os jogos; tabela da Wikipédia) e 1998 (só a "
-        "tabela); jogos incompletos em 1996/97 (43 \"known results\" e a fase final), 1999 (primeiras rodadas) e "
-        "2001/02 (falta um BEC Tero Sasana x Bangkok Bank). Fonte que resolveria: o arquivo da federação (fathailand.org), "
-        "o Siam Sport ou o thaileague.co.th.",
-        "Tabelas que não fecham ou divergem: 1996/97 (a RSSSF repete na linha do Royal Thai Air Force os números do Royal "
-        "Thai Army e avisa; a Wikipédia dá outros, que também não fecham); 1 gol de diferença entre a tabela da RSSSF e a "
-        "da Wikipédia em 2004/05, 2008, 2011 e 2016; placares que diferem só da matriz da Wikipédia em 2007, 2011, 2014, "
-        "2015 e 2025/26 (listados em cada edição).",
-        "Identidade a confirmar: Bangkok Metropolitan Administration ≠ Rattana Bundit (o artigo do RBAC junta os dois, mas "
-        "diz que o Rattana Bundit, \"newly formed club\", substituiu o BMA em 2001); Sriracha (2009 e 2011) tem dois "
-        "artigos na Wikipédia (Thawiwatthana-Sriracha e Nakhon Ratchasima United) com a mesma fundação.",
-        "Autores dos gols só em poucos jogos da RSSSF; sem cartões, estádio e público; o transfermarkt não foi baixado "
-        "(as datas do ogol só são conferidas com a RSSSF). Fonte que resolveria: o site da liga (thaileague.co.th) ou o "
-        "FBref.",
+        "tabela); jogos incompletos em 1996/97 (43 \"known results\" e a fase final), 1999 (primeiras rodadas) e 2001/02 "
+        "(falta um BEC Tero Sasana x Bangkok Bank). Fonte que resolveria: o arquivo da federação (fathailand.org), o Siam "
+        "Sport ou o thaileague.co.th.",
+        "Tabelas que não fecham ou divergem: 1996/97 (a RSSSF repete na linha do Air Force United os números do Royal "
+        "Thai Army e avisa; ficam os da Wikipédia en e th, 48-35, que também não fecham; THA1-018); 1 gol de diferença "
+        "entre a tabela da RSSSF e a da Wikipédia em 2004/05, 2008, 2011 e 2016.",
+        "Sem 2ª fonte: o mando do Police United x BG de 10/10/2012 (só o Soccerway dá o outro; THA1-007), o motivo do -3 "
+        "do Customs em 2008 (THA1-017) e os artilheiros de 1997, 2010, 2011 e 2025/26 (THA1-021).",
+        "Identidade a confirmar: o Sriracha (2009 e 2011) tem dois artigos na Wikipédia (Thawiwatthana-Sriracha e Nakhon "
+        "Ratchasima United) com a mesma fundação.",
+        "Autores dos gols só em poucos jogos da RSSSF; sem cartões, estádio e público. Fonte que resolveria: o site da "
+        "liga (thaileague.co.th) ou o FBref.",
     ],
     "mas-1": [
-        "Sem os jogos de 1982 a 1988 (a RSSSF só tem as tabelas da liga, que era a fase de classificação da Malaysia Cup), "
-        "de 1990 a 1993 e em 2011 e 2012 (nem a RSSSF nem o ogol têm); 1989, 1994, 1995 e 1996 com parte dos jogos; 1982 "
-        "só com os 3 primeiros; 1987 e 1991 só com os pontos; 1994 com a tabela de 13/08 (27 ou 28 jogos de 30). Fonte que "
-        "resolveria: o arquivo da FAM (fam.org.my), o New Straits Times (arquivo) ou o Utusan.",
-        "Tabelas que não fecham com os jogos da RSSSF (2001) e diferenças com a matriz da Wikipédia (2005: 28 placares, "
-        "provavelmente o mando trocado em um dos dois), listadas em cada edição.",
-        "Identidade a confirmar: o \"Air Force\" de 1988 (a Força Aérea) fica separado do ATM (Armed Forces), que não "
-        "joga nesse ano; o Johor FA (campeão de 1991) é hoje o Johor Darul Ta'zim II, o time B do JDT.",
-        "Autores dos gols só nos jogos da RSSSF que os têm; sem cartões, estádio e público; o transfermarkt não foi "
-        "baixado. Fonte que resolveria: o site da Malaysian Football League (malaysianfootballleague.com) ou o FBref.",
+        "Sem os jogos de 1982 a 1986, 1988, 1990 a 1993, 2011 e 2012: a RSSSF só tem as tabelas, e o arquivo dimos (1986, "
+        "1988, 1990 a 1992) e as fontes únicas de 2011 (Soccerway) e 2012 (transfermarkt) não fecham com a tabela da "
+        "RSSSF e ficam fora (D-98; decisão do Guilherme de 24/12); 1994, 1995 e 1996 com parte dos jogos; 1982 só com os "
+        "3 primeiros; 1991 só com os pontos. Fonte que resolveria: o arquivo da FAM (fam.org.my), o New Straits Times "
+        "(arquivo) ou o Utusan.",
+        "Diferenças com a matriz da Wikipédia em 2005 (28 placares, provavelmente o mando trocado em um dos dois), "
+        "listadas na edição; os mandos repetidos de 1997 e 1998 só têm a RSSSF (MAS1-018); o artilheiro de 2023 fica de "
+        "fora (as fontes dão 22 e 23).",
+        "Identidade a confirmar: o Johor FA (campeão de 1991) é hoje o Johor Darul Ta'zim II, o time B do JDT.",
+        "Autores dos gols só nos jogos da RSSSF que os têm (o transfermarkt não tem autores antes de 2017); sem cartões, "
+        "estádio e público. Fonte que resolveria: o site da Malaysian Football League (malaysianfootballleague.com) ou o "
+        "FBref.",
     ],
     "aus-1": [
-        "Sem os jogos da fase regular de 1984 a 1995/96 (menos 1987, em parte): a RSSSF só tem as tabelas e a fase final, "
-        "e o ogol só tem 1977 a 1983 e a A-League; 1986, 1989/90 e 1990/91 sem a página da temporada (só a tabela). "
-        "Fonte que resolveria: o arquivo da Football Australia, o Ozfootball.net ou os jornais (Trove).",
-        "Diferenças de placar com a matriz da Wikipédia em 1977 e 1983 (listadas em cada edição); 2000/01 com o Carlton "
-        "fora da tabela e todos os jogos dele dados por 3-0 ao adversário.",
-        "Identidade a confirmar: o Brisbane Lions (Queensland Lions, ainda em atividade) fica separado do Brisbane Roar, "
-        "embora o artigo do Roar diga \"founded 1957 as Hollandia-Inala\"; o \"Newcastle United\" de 1984 fica com o "
-        "Rosebud United (que tomou a vaga do KB United em 1984).",
-        "Autores dos gols só nos jogos da RSSSF que os têm; sem cartões, estádio e público; o transfermarkt não foi "
-        "baixado. Fonte que resolveria: o site da A-League (keepup.com.au) ou o FBref.",
+        "Sem os jogos da fase regular de 1984 e 1986, e 1987 só em parte: a tabela refeita com o ozfootball não fecha com "
+        "a da RSSSF, e a D-124 só aceita as que fecham. Em 1994/95 a página só dá os dias da rodada (129 jogos no 1º "
+        "dia). Fonte que resolveria: o arquivo da Football Australia ou os jornais (Trove).",
+        "Sem 3ª fonte: as datas do ogol de 1977 a 1982 que o ozfootball dá diferentes (AUS1-019), o mando de 6 jogos "
+        "(AUS1-020) e o Morwell x South Melbourne de 1995/96, que a página dá antes da rodada 1; diferenças de placar com "
+        "a matriz da Wikipédia em 1977 e 1983 (listadas em cada edição).",
+        "Hora: só de 2009/10 em diante, na hora local da cidade do mandante (o ogol dá a de Brasília; AUS1-013).",
+        "Autores dos gols só onde a RSSSF ou o ozfootball os têm; sem cartões, estádio e público. Fonte que resolveria: o "
+        "site da A-League (keepup.com.au) ou o FBref.",
     ],
     "uzb-1": [
-        "Jogos que faltam: 1997 (a RSSSF começa na rodada 8: 64 jogos), 1996 (3), 1999 (1), 2000 (10) e 2001 (11; adiados "
-        "sem o jogo depois); o ogol só tem jogos de 2008 em diante. Fonte que resolveria: o arquivo da PFL (pfl.uz), o "
-        "Sport-Express ou o football.uz.",
-        "2001: 4 pares com o mesmo mando duas vezes e dois jogos do Academia (rodada 33) e do Neftchi (rodada 34) na mesma "
-        "rodada, como na RSSSF; 1995: o Nurafshon 0-3 Neftchi dado com a data de outro jogo do Neftchi. Tabelas da RSSSF "
-        "com 1 gol de diferença dos jogos em 2005, 2011 e 2012 (listadas em cada edição).",
-        "Identidade a confirmar: o Guliston de 2000 (a RSSSF diz que o Yangiyer mudou para Guliston e trocou de nome; fica "
-        "com o Guliston, como no artigo dele); Kimyogar Chirchiq = Chirchiq FK (1992-1995); Kimyogar Olmaliq (1992) "
-        "separado do OKMK; o Kokand (até 2011) separado do Kokand 1912 (revivido em 2012; refundação, D-29 a).",
-        "Autores dos gols só nos jogos da RSSSF que os têm (quase nenhum de 2010 a 2021); sem cartões e estádio. Fonte que "
-        "resolveria: o site da PFL (pfl.uz) ou o FBref.",
+        "90 jogos sem data, da matriz da Wikipédia ru (1996 3, 1997 64, 1999 1, 2000 10, 2001 12; D-136); em 2000 ficam 5 "
+        "diferenças de 1 gol entre a tabela da RSSSF e os jogos (os dela e os da ru); o ogol só tem jogos de 2008 em "
+        "diante. Fonte que resolveria: o arquivo da PFL (pfl.uz), o Sport-Express ou o football.uz.",
+        "Sem a hora dos jogos: a do ogol não é a hora local e saiu (UZB1-020, decisão do Guilherme de 24/12); volta com "
+        "uma fonte da hora local conferida.",
+        "Sem 3ª fonte: os placares de 3 jogos em que a RSSSF e a ru divergem (UZB1-016), a ordem da RSSSF nos empates sem "
+        "o regulamento da época (UZB1-017), o Lokomotiv x Bunyodkor de 2017 (três datas) e o artilheiro de 2003 (25 x "
+        "26).",
+        "Identidade a confirmar: o Kimyogar Olmaliq (1992) separado do OKMK.",
+        "Autores dos gols só nos jogos da RSSSF que os têm (quase nenhum de 2010 a 2021); sem cartões e estádio. Fonte "
+        "que resolveria: o site da PFL (pfl.uz) ou o FBref.",
     ],
     "chn-1": [
-        "De 1951 a 1992 quase sem jogos (a RSSSF só tem as tabelas; finais, desempates e jogos de colocação em 1953, 1955 e "
-        "1956; 1993 quase todos); classificação parcial em 1953 (só o pódio da Wikipédia), 1961 (só o grupo final), 1963 "
-        "(sem o 11º e o 12º); 1976 e 1983 sem classificação. Fonte que resolveria: o arquivo da CFA ou o Zhongguo Zuqiu "
-        "Yundongshi (citado pela RSSSF).",
+        "De 1951 a 1992 quase sem jogos (a RSSSF só tem as tabelas; finais, desempates e jogos de colocação em 1953, 1955 "
+        "e 1956; 1993 quase todos); classificação parcial em 1953 (só o pódio da Wikipédia), 1961 (só o grupo final), "
+        "1963 (sem o 11º e o 12º); 1976 e 1983 sem classificação. Fonte que resolveria: o arquivo da CFA ou o Zhongguo "
+        "Zuqiu Yundongshi (citado pela RSSSF).",
         "Identidade a confirmar (1951-1993): o Beijing Youth de 1961 a 1963 como o Beijing (Guoan); o Shanghai como o "
         "Shanghai Shenhua; Henan e Hebei (seleções de província) separados do Henan FC e do Hebei FC.",
-        "Diferenças de placar RSSSF x ogol que nenhuma terceira fonte resolve (2005, 2007: a ida e a volta trocadas numa das "
-        "duas; 1999: Chongqing x Shandong, 0-0 no ogol e 0-1 na RSSSF, sem data), listadas em cada edição; 2002 com 209 dos 210 "
-        "jogos (só a RSSSF).",
-        "2020: a classificação sai das disputas de colocação (a RSSSF não dá a tabela final); 2021: o Dalian Pro e o Qingdao "
-        "FC foram para a repescagem (fora do pacote) e ficam sem a marca de rebaixado.",
-        "Autores dos gols só de 2001 a 2010 (a RSSSF de 1994 a 2000 e de 2011 em diante não tem); sem cartões e estádio. Fonte "
-        "que resolveria: o site da CSL (csl-china.com), o sina.com.cn ou o FBref.",
+        "Sem 3ª fonte: o Chongqing x Shandong de 1999 (0-0 no ogol, 0-1 na RSSSF, sem data); o artilheiro de 2002 só com "
+        "o Li Jinyu (o Tiago tem 16 na en e 11 na zh).",
+        "2020: a classificação sai das disputas de colocação (a RSSSF não dá a tabela final).",
+        "Autores dos gols só de 2001 a 2010 (a RSSSF de 1994 a 2000 e de 2011 em diante não tem); sem cartões e estádio. "
+        "Fonte que resolveria: o site da CSL (csl-china.com), o sina.com.cn ou o FBref.",
     ],
     "irq-1": [
         "Temporadas em fases (parte 2): 1988/89 sem os resultados de três dos quatro grupos regionais (só o de Bagdá; os "

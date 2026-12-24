@@ -5,7 +5,7 @@ primeiro o plano único `docs/coleta/plano-de-coleta.md`** (25/11/2026: ordem da
 deste arquivo). Leia também o guia geral `docs/agentes-internacionais-COMECE-AQUI.md`, com o formato do pacote, as pastas de cada agente e as
 regras de identidade dos clubes. Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 23/12/2026 (FASE 1 CONCLUÍDA; lote 5 do multiagente no GitHub: sri-1 c7c8569f, yem-1 ec9feac4, pak-1 e755b474, gum-1 423e02bb, nmi-1 9505066b; lotes 1 a 4 no GitHub, docs 96e0cf99, 0035936d, d013ae76 e a105a58f).
+Última atualização: 24/12/2026 (correções da 1ª revisão de 16/12 no GitHub: tha-1 a6e699ee, mas-1 8cf6ba8c, aus-1 d7fa6843, uzb-1 3feee63a, chn-1 abc0ee78; fase 1 concluída em 23/12).
 
 **Documentação completa:** `coleta/comum-asia/documentacao/`, gerada por `python coleta/comum-asia/documentar.py` a partir
 dos pacotes, do código e dos relatórios (uma ficha por competição e o índice `README.md`). Rode depois de toda
@@ -55,11 +55,11 @@ importação ou correção e mantenha à mão só as listas `LIGAS`, `PAIS` e `P
 | `uae-1` Emiradense | 53 (1973/74–2025/26) | 4.581 | 23 | e0afcd3a (no GitHub) | recarregar (agente 1) |
 | `irn-1` Iraniano | 44 (1970/71–2025/26) | 6.754 | 108 | e0afcd3a (no GitHub) | recarregar (agente 1) |
 | `qat-1` Catariano | 62 (1963/64–2025/26; 9 não oficiais) | 3.606 | 20 | c32d822f (no GitHub) | não |
-| `tha-1` Tailandês | 29 (1996/97–2025/26) | 5.866 | 56 | 68fa7a24 (no GitHub) | não |
-| `mas-1` Malaio | 44 (1982–2025/26) | 3.880 | 44 | f3bef587 (no GitHub) | não |
-| `aus-1` Australiano | 49 (1977–2025/26) | 6.121 | 55 | 480d940d (no GitHub) | não |
-| `uzb-1` Uzbeque | 35 (1992–2026) | 7.813 | 41 | 8f85e2e7 (no GitHub) | não |
-| `chn-1` Chinês | 67 (1951–2026) | 6.944 | 135 | eaf5088a + b5f8cb16 (no GitHub) | não |
+| `tha-1` Tailandês | 29 (1996/97–2025/26) | 5.866 | 54 | 68fa7a24 + a6e699ee (correções de 16/12; no GitHub) | recarregar (agente 1) |
+| `mas-1` Malaio | 44 (1982–2025/26) | 4.063 | 42 | f3bef587 + 8cf6ba8c (correções de 16/12; no GitHub) | recarregar (agente 1) |
+| `aus-1` Australiano | 49 (1977–2025/26) | 8.048 | 55 | 480d940d + d7fa6843 (correções de 16/12; no GitHub) | recarregar (agente 1) |
+| `uzb-1` Uzbeque | 35 (1992–2026) | 7.902 | 42 | 8f85e2e7 + 3feee63a (correções de 16/12; no GitHub) | recarregar (agente 1) |
+| `chn-1` Chinês | 67 (1951–2026) | 6.945 | 135 | eaf5088a + b5f8cb16 + abc0ee78 (correções de 16/12; no GitHub) | não |
 | `irq-1` Iraquiano | 53 (1974/75–2025/26) | 14.216 | 80 | fd2311c8 + 32fe060c (no GitHub) | não |
 | `jor-1` Jordaniano | 74 (1944–2025/26) | 4.016 | 40 | b7baea5c (no GitHub) | não |
 | `vie-1` Vietnamita | 43 (1980–2025/26) | 4.870 | 58 | 9a37b7eb + ec1b1188 (no GitHub) | não |
@@ -111,6 +111,8 @@ Foto de 25/11/2026, fixa (não muda depois). Depois da fase 1, a fase 2 (copas) 
 **Fase 1 concluída em 23/12/2026** (as 47 ligas da tabela abaixo prontas; o lote 5 fecha a lista). **Parar e esperar o
 Guilherme:** a fase 2 (copas) só começa com ordem dele (pedido de 23/12: "vamos aguardar um pouco antes de seguir").
 Pendências que voltam sozinhas: Sri Lanka 2026 e Iêmen 2025/26 entram quando acabarem (seção 2 e recados).
+
+**24/12/2026: pendências (ordem do Guilherme: "vamos fazer todas as pendencias, mas só começar a fase 2 quando eu mandar").** Feito: os 107 achados abertos da 1ª revisão de 16/12 (`tha-1`, `mas-1`, `aus-1`, `uzb-1`, `chn-1`; seções "Correções da revisão de 16/12" no fim de `docs/coleta/pedidos-asia.md`). Falta, nesta ordem: (1) a hora do ogol, que vem na hora de Brasília em todas as ligas com ogol (só `tha-1`, `mas-1` e `chn-1` convertem, cada uma com o seu `fontes.hora_local`; a `uzb-1` ficou sem hora, UZB1-020; a revisão viu o mesmo no `qat-1`): uma função comum em `ogol.py`; (2) as pendências de fonte de `documentar.PENDENCIAS` e os "a confirmar" de identidade. Fora da coleta: a 1ª revisão de `qat-1`, `irq-1`, `jor-1`, `vie-1` e das 33 ligas do multiagente; a carga das 37 ligas que não estão no banco (agente 1).
 
 | # | Federação | Pontos | Slug | Estado |
 |---|---|---|---|---|
@@ -1580,6 +1582,15 @@ pacotes não mudaram.
 
 ## 7. Decisões do Guilherme já tomadas
 
+- 24/12, correções da 1ª revisão de 16/12 (as recomendações do agente):
+  - Tailândia: o clube da Força Aérea (Royal Thai Air Force / Air Force Central, 1996/97 a 2018) se chama **Air Force
+    United**, o último nome, e não "Royal Thai Air Force" (D-90), para não confundir com o Royal Thai Air Force F.C.
+    de 2019.
+  - Uzbequistão: **sem a hora do ogol** (UZB1-020; não é a hora local) até haver fonte com a hora local conferida; 2000
+    com os 10 jogos da matriz ru (D-136 A confirmada).
+  - Malásia: 2011 e 2012 sem os jogos de fonte única que não fecham com a tabela da RSSSF (critério da D-98).
+  - Austrália: aceitos os 7 placares pela lista de gols do ozfootball; a D-124 **estendida a 1994/95 e 1995/96**
+    (entraram as duas: a tabela refeita fecha com a da RSSSF).
 - 23/12, lote 5, o último da fase 1 (multiagente, opção A nas 5, recomendada pelo agente; identidade dos clubes do
   agente, pela regra D-29 a, com os motivos no `clubes_<pais>.py`):
   - Sri Lanka: **de 1985 a 2021/22** (35 edições; a Colombo Football League de 1985 a 1988 conta): a Super League 2026

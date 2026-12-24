@@ -2194,3 +2194,293 @@ abaixo).
    - a skunk rule (2021 em diante): o placar que conta e o de campo na observação;
    - os autores da final de 2021 Fall (o Sunjoon Tenorio pelo Tan Holdings, na ordem da RSSSF).
 8. **Próximo:** a fase 1 da Ásia acaba aqui (a 1ª divisão de todas as federações da AFC). Parar e esperar o Guilherme: a fase 2 (copas) só com ordem dele (pedido de 23/12).
+
+## Correções da revisão de 16/12 — Tailândia (`tha-1`) — 24/12/2026
+
+**Commit:** a6e699ee (no GitHub, 24/12), push pelo hash.
+
+Parecer: `docs/revisao/tha-1.md`. Decisões: D-90 B, D-91 A, D-92 A e D-93 A (respondidas em 16/12), mais a D-75.
+
+A prova de cada correção está no código:
+- `coleta/tha-1/clubes_tha.py`: a identidade dos clubes;
+- `coleta/tha-1/explicacoes.py`: `JOGO_CORRIGE`, que agora vale também para os jogos da RSSSF, e as tabelas novas `TABELA_CORRIGE`, `REBAIXADOS`, `SAIDAS`, `PUNICOES` e `ARTILHEIROS`;
+- `coleta/tha-1/fontes.py`: `hora_local`.
+
+**Clubes**
+- **THA1-001 (D-90 B):** separei o Air Force United (Royal Thai Air Force / Air Force Central, 1996/97 a 2018) do Uthai Thani (2023/24 em diante).
+  - Os títulos de 1997 e 1999 e os vices de 1998 e 2000 vão para o Air Force United.
+  - Prova: a Wikipédia th do Air Force United, "ขายสิทธิ์การทำทีม" (venda da vaga em 25/12/2019), que cita a Thai PBS 287402.
+  - Nome de exibição "Air Force United", o último nome do clube (decisão do Guilherme de 24/12, que trocou o "Royal Thai Air Force" da D-90): evita a confusão com o Royal Thai Air Force F.C., outro clube, criado pela Força Aérea em 2019, que joga a T3.
+- **THA1-002 (D-91 A):** o Sinthana agora é o BBCU, com o título de 1998 e o vice de 1997. Prova: a th do BBCU (Bangtoey 1976 > Sinthana 1990) e a en do BBCU.
+- **THA1-003 (D-92 A):** SET, BMA e Rattana Bundit são o "RBAC". Prova: a th do RBAC, "เทคโอเวอร์ทีม ในปี 2540" e o "ปีแรกที่รวมทีม" com a universidade em 2001/02.
+- **THA1-004 (D-93 A):** o "Sisaket" é um clube só.
+  - Sisaket FC em 2010-2011, Esan United em 2012-2013 (em Ubon Ratchathani) e o "Sisaket United" do ogol em 2014-2017.
+  - A cidade de cada época vai na observação.
+  - Prova: a en do Sisaket F.C., "returned to the Thai Premier League in 2014, returning to their old name of Sisaket".
+
+**Jogos**
+- **THA1-006:** os 11 jogos da RSSSF com o mando invertido (2002/03 a 2006) ficam com o mando do Soccerway: mesma data e mesmo placar. Os autores seguem a ordem da RSSSF.
+- **THA1-007 (em parte):** 12 dos 13 jogos do ogol corrigidos.
+  - 2011 pelo Soccerway e pela matriz en.
+  - 2014 e 2018 pelo transfermarkt e pela RSSSF.
+  - 2019 pelo transfermarkt, que dá ida e volta com um mando cada. A RSSSF repete o mando do ogol.
+  - O 2012 Police United x BG (10/10) fica como estava, com a divergência na observação: só o Soccerway dá o outro mando, e o ogol e a matriz en concordam entre si.
+- **THA1-008:** em 2011, o ogol tinha errado o mando dos dois TOT x Esan United, não o placar.
+  - Ficam 28/05 Esan 2-0 TOT e 10/12 TOT 0-0 Esan.
+  - Army 3-3 Samut Prakan City (04/06).
+  - TOT 1-0 Samut Songkhram em 04/01/2012. O ogol dava Samut Songkhram 0-1 TOT em 22/01. A data é a do Soccerway, a única fonte com o mando certo.
+- **THA1-009:** 5 datas do ogol trocadas pelas da RSSSF, que o transfermarkt e o Soccerway confirmam: 3 de 2014, o 2018 Chiangrai x Air Force e o 2020/21 Nakhon Ratchasima x Ratchaburi (10/02/2021).
+- **THA1-011:** 40 rodadas corrigidas.
+  - 2016: o título "Round 1 [postponed from Feb 26-28]" não era lido (o "26-28" parecia placar), e os 9 jogos da rodada 1 ficavam na rodada 4. Corrigi pelo `CONSERTA_TEXTO`.
+  - As rodadas 2 a 4 de 2016 ficam como a RSSSF numera, que é a numeração oficial. O transfermarkt numera pela ordem do calendário.
+  - Ogol: ida e volta com as rodadas trocadas (o jogo de setembro na rodada 30, o de maio na 1). A regra nova no `importar.py` troca as duas: 28 jogos, 26 confirmados pelo transfermarkt e pela RSSSF.
+  - Mais 3 rodadas de 2019, pelo transfermarkt e pela RSSSF.
+- **THA1-012:** a hora do ogol, que vem na hora de Brasília, agora vai na hora da Tailândia.
+  - A conversão usa zoneinfo e trata o horário de verão.
+  - Conferi com o transfermarkt: a mesma hora em UTC em 2.616 de 2.677 jogos.
+  - O qat-1 tem o mesmo problema.
+- **THA1-013:** nota, sem mudança, nos 6 jogos de janeiro de 1997: o par TOT x Bangkok Bank em dias seguidos e o bloco "23/25- 1-97".
+
+**Classificação**
+- **THA1-015:** 13 rebaixados marcados, com o motivo: a redução da liga de 1996/97 e de 2001/02 e as repescagens de 1997 e 2010. Prova: a RSSSF thai97 e o "relegated =" da en, que bate com a RSSSF em todas as outras edições.
+- **THA1-016:** nota de saída no Thai Farmers Bank (2000), no Krung Thai Bank (2008, vaga vendida ao Bangkok Glass), no Saraburi (2015) e no PTT Rayong (2019).
+- **THA1-017 (em parte):** o -9 do Muangthong e o do Port em 2014 foram pela briga das torcidas (en de 2014). O -3 do Customs em 2008 segue sem motivo em nenhuma fonte, e a nota diz isso.
+- **THA1-018:** a classificação de 1996/97 usa os gols da Wikipédia en e da th para o Air Force (48-35) e o Singha-Thamrongthai (26-101). O `tabelas_publicadas.csv` continua com os da RSSSF.
+
+**Artilheiros**
+- **THA1-021 (em parte, D-75):** 28 artilheiros em 25 temporadas.
+  - Vêm da lista da Wikipédia en, conferida com a th (1996/97 a 2012) e com o transfermarkt (2013 a 2024/25).
+  - Ficam de fora 1997 (a th não dá os gols), 2010 e 2011 (sem 2ª fonte) e 2025/26.
+
+**Antes e depois**
+- Iguais: 29 edições, 5.866 jogos, 15.908 gols, 167 gols com autor, 441 linhas de classificação e de tabelas publicadas.
+- Clubes: 56 -> 54. Artilheiros: 0 -> 28. Rebaixados marcados: 63 -> 76.
+- Nos jogos:
+  - 26 com o mando invertido; 2 deles com o placar de volta ao lugar;
+  - 6 datas;
+  - 40 rodadas;
+  - as 3.195 horas.
+- Varredura: "mesmo mando repetido" 23 -> 1 (fica o 2007 Police United x TTM, sem 2ª fonte). Nenhum aviso novo que seja erro.
+
+**Teste de carga:** OK (`tha-1: 29 edições, 5866 jogos, 3 clubes novos -> OK`).
+
+**Ao agente 1:** recarregar `tha-1`.
+- Clubes que saem: Sinthana, Rattana Bundit, Bangkok Metropolitan Administration, Esan United e Sisaket United.
+- Clubes que entram: Air Force United, RBAC e Sisaket.
+- Os títulos de 1997 e 1999 saem do Uthai Thani e vão para o Air Force United; o de 1998 vai para o BBCU.
+- Falta a bandeira `th.png` (THA1-022, do agente 1).
+
+## Correções da revisão de 16/12 — Malásia (`mas-1`) — 24/12/2026
+
+**Commit:** 8cf6ba8c (no GitHub, 24/12), push pelo hash.
+
+Parecer: `docs/revisao/mas-1.md` (27 achados; 21 abertos da coleta). A prova de cada um está em `coleta/mas-1/explicacoes.py`, nos blocos novos `JOGO_CORRIGE`, `WIKI_CORRIGE`, `LINHA`, `ORDEM`, `GRAFIA_AUTOR`, `ARTILHEIROS` e `EDICAO_OBS`. Leitor novo: `coleta/mas-1/ler_dimos.py`, com as páginas em `data/coleta/mas-1/dimos/`. Decisões usadas: D-18, D-29 a, D-75, D-96, D-97 e D-98.
+
+- **MAS1-001 (alto):** 1995 lida com a linha sem traço nos gols. Pahang 28 20 5 3 46-23 65 ... Kelantan 23. Pontos por vitória: 3.
+- **MAS1-002 (alto):** em 1989, 1990 e 1993 a RSSSF só tem os pontos. Ficam os pontos, a ordem e as notas da RSSSF, com V/E/D e gols da Wikipédia en. Em 1990 a vitória valia 2: Selangor 25, Singapore 25, Perak 24, Johor 20 e KL 19. O Johor fica com 20 (RSSSF e dimos), com nota: o V/E/D dá 19.
+- **MAS1-003:** 28 rebaixados marcados, cada um com o motivo. 1988: divisão da liga em 1989. 1989 e 1990: a nota Relegated da RSSSF. 1992 e 2012: repescagem. 1997: torneio de 1998. 1999, 2004 e 2011: Wikipédia en e ms. 2003: play-off da Super League. 2015: repescagem com o T-Team. Também o Melaka de 2006/07 (Wikipédia en).
+- **MAS1-004:** Pahang 2009 sem marca, com a nota "rebaixado em campo e readmitido".
+- **MAS1-005:** PDRM 2020: 0-2-9, 5-29, -1 ponto, ajuste -3 (salários atrasados, ms). O leitor agora lê pontos negativos.
+- **MAS1-006:** Melaka United 2-1 Kelantan (14/07/2001), pelo Soccerway. A tabela de 2001 fecha.
+- **MAS1-007:** 15 datas do ogol trocadas pela da RSSSF e do transfermarkt: 2009, a rodada de 17/07/2010, 3 de 2017, 1 de 2018 e 3 de 2019. Em 3 delas o placar da RSSSF fica junto.
+- **MAS1-008:** Perak 1993 com 23 gols pró (a Wikipédia dava 3). Com 23 as somas fecham.
+- **MAS1-009:** Kelantan United, Kelantan Darul Naim e Kelantan TRW são um clube só, "Kelantan The Real Warriors" (D-97), com o nome da época na observação.
+- **MAS1-010:** o "Air Force" de 1988 é o ATM (D-96), com o nome da época na observação.
+- **MAS1-011:** "Indra Putra Mahayudin" passa a "Mahayuddin". Artilheiro de 2004: Indra Putra, 15, sozinho.
+- **MAS1-012:** os 11 "X og 64" viram gol contra.
+- **MAS1-013:** as 22 saídas sem queda têm a nota da fonte, com 1984 Melaka e 1985 Sabah. Também há notas nas edições de 1985 (Melaka suspenso) e 1986 (Sabah desistiu, pelo dimos).
+- **MAS1-014:** 2013 com Perak 7º e PKNS 8º. A tabela publicada fica como a da RSSSF.
+- **MAS1-015:** pontos por vitória da época: 1986 3, 1987 3, 1991 2, 1995 3, 1999 3. Em 1982 entram os 16 clubes, com nota.
+- **MAS1-016:** a hora do ogol agora é a da Malásia, porque o ogol dá o horário de Brasília (com o horário de verão). 1 jogo ficou sem hora.
+- **MAS1-017:** 3 datas com a terceira fonte. O Soccerway de 2017 e o de 2019 concordam com o ogol e o transfermarkt: 09/05/2017 (2 jogos) e 20/04/2019.
+- **MAS1-018 (não corrigido):** 1997 e 1998 não têm segunda fonte. O mando fica como na RSSSF.
+- **MAS1-019:** 1989 com os 72 jogos do dimos (D-98), que refazem a tabela dos 9 clubes. Os 2 jogos que diferem da RSSSF ficam como no dimos, com nota. O Kelantan tem 25 gols contra: a tabela dava 26, e a soma dos gols contra passava a dos gols pró em 1.
+- **MAS1-021:** 10 artilheiros com duas fontes (D-75). RSSSF e ms: 1994, 1995, 1997, 1999 e 2024/25. Transfermarkt e ms: 2017 a 2022. 2023 fica de fora: 22 x 23.
+- **MAS1-022 (em parte):** do dimos entram os jogos e a tabela de 1987 e os jogos de 1989. Ficam fora, com nota, os anos que não fecham: 1986, 1988, 1990, 1991, 1992 e a tabela de 1991. 2011 e 2012 também ficam fora, com nota (decisão do Guilherme de 24/12, opção A, o critério da D-98): os jogos de fonte única não fecham com a tabela da RSSSF (2012: transfermarkt, 8 dos 14 clubes; 2011: Soccerway, 113 dos 182 jogos).
+- **MAS1-020:** é do agente 1 (bandeiras).
+
+Comparado com o pacote de antes:
+- Jogos: 3.880 -> 4.063 (+136 em 1987; +47 em 1989). Gols nos placares: 11.275 -> 11.807.
+- Gols com autor: 1.596 nos dois (11 viraram gol contra e 1 mudou de grafia).
+- Clubes: 44 -> 42. Classificação: 550 linhas nos dois. Rebaixados: 43 -> 70.
+- Tabelas conferidas: 27 -> 29. Divergentes: 1 -> 0. Artilheiros: 6 -> 16 linhas.
+- 18 datas, 1 placar e a hora de 1.741 jogos do ogol mudaram. Nenhum título mudou de clube.
+- As conferências do revisor (datas.py e comparar_jogos.py) dão "PACOTE ERRADO" 0, 2001 108/108 e 2017 132/132.
+
+Teste de carga OK (`mas-1: 44 edições, 4063 jogos, 0 clubes novos -> OK`; "2 clubes sem jogo, tabela, gol ou título apagados" são os 2 juntados).
+
+Varredura (`revisao/UZB1/varredura_pacote.py`):
+- Saíram: os 11 "autor suspeito" com og, os "pontos fora de ordem" de 1990, 1995 e 2013, e o "fase sem jogos" de 1987.
+- Entraram 2 avisos esperados: 1982 "num_clubes x classificação 16 x 3", com nota, e 1990 Johor "19, pontos 20", da MAS1-002.
+- Em 1999, os avisos de pontos (o ponto dos pênaltis) agora usam 3 por vitória.
+
+**Ao agente 1:** recarregar `mas-1`. O "Kelantan Darul Naim" foi para o "Kelantan The Real Warriors", e o "Royal Malaysian Air Force" foi para o "ATM". Há uma fonte nova nos jogos, "arquivo dimos" (1987 e 1989). As bandeiras (MAS1-020) seguem com você.
+
+## Correções da revisão de 16/12 — Austrália (`aus-1`) — 24/12/2026
+
+**Commit:** d7fa6843 (no GitHub, 24/12), push pelo hash.
+
+Parecer: `docs/revisao/aus-1.md`. Corrigi os 28 achados abertos da coleta (`AUS1-001` a `025`, `029`, `031`, `032`), seguindo D-02, D-74, D-75, D-124, D-125 e D-126. O código está em `coleta/aus-1/`; cada correção tem a prova em `explicacoes.py`. Fonte nova: o ozfootball (`baixar_ozfootball.py`, `ozfootball.py`, 264 páginas em `data/coleta/aus-1/ozfootball/`).
+
+- **AUS1-001 (alta):** a classificação agora segue a D-02: campeão, vice, depois a fase alcançada e, dentro dela, os pontos da campanha toda. Os números somam a fase regular e a fase final. Em 2002/03, do 3º ao 6º vão pela tabela publicada do grupo do título (D-74). 90 posições mudaram.
+- **AUS1-002 (alta):** 1994/95 vem da tabela da RSSSF (aus95), lida com as 8 colunas. São 24 jogos por clube, 4 pontos por vitória, 2 e 1 nos pênaltis (Knights 70, Adelaide 69, Sydney United 68). O ponto a mais das vitórias nos pênaltis está no ajuste.
+- **AUS1-003:** entram os 23 jogos da fase final de 1997/98, 1998/99 e 2000/01. Duas linhas da RSSSF desligavam a liga sem ser título: a lista de artilheiros (por causa do "Olympic") e a nota "X to minor semifinal".
+- **AUS1-004 (em parte):** o leitor agora entende a data "[11 Oct 96]" (364 jogos). Entram datas do ozfootball em 1983, 1987, nas fases finais de 1984, 1985 e 1992/93 e em 10 jogos de 1999/00. Ficam 4 jogos sem data, que nenhuma fonte tem.
+- **AUS1-005:** os artilheiros vêm onde duas fontes conferem (D-75): 22 linhas em 20 temporadas. Saíram as 6 linhas da fase final.
+- **AUS1-006 e AUS1-017:** dois consertos de texto. Wollongong United 1990/91 fica com 26 jogos e 15 pontos. 1983 fica com APIA 43 gols pró e West Adelaide 37 contra.
+- **AUS1-007:** os 12 rebaixados agora têm a marca (aushist e ozfootball).
+- **AUS1-008:** as saídas da liga ganharam nota com a fonte, em 14 edições.
+- **AUS1-009:** o Carlton entra em 16º em 2000/01, pelos jogos, com a observação.
+- **AUS1-010:** cada punição tem o motivo. Saiu a frase errada sobre o Eastern Pride.
+- **AUS1-011:** 7 datas do ogol ficam (o transfermarkt confirma). City x Wanderers vai para 09/01/2022 e a eliminatória de 2018/19 para 05/05/2019.
+- **AUS1-012:** viram awd os 3 jogos de 1979 contra o South Melbourne e o 1987 Heidelberg 0-3 Footscray. Também 1985 Marconi x APIA (vitória sem gols) e 1987 APIA x Melbourne Knights.
+- **AUS1-013:** a hora agora é a local do mandante, de 2009/10 em diante (o ogol dá a de Brasília). Fica vazia antes disso e nos jogos fora de casa da covid.
+- **AUS1-014:** 1979 fica com 2 pontos por vitória e o bônus no ajuste.
+- **AUS1-015:** a nota de Premier sai pelo 1º da tabela, com as duas conferências.
+- **AUS1-016:** em 1987 sai a fase final do formato. As fases sem título de 1978, 1979, 1980, 1982 e 1987 ganharam nota.
+- **AUS1-018 (em parte):** os jogos do ozfootball entram em 8 temporadas (1985 e 1988 a 1993/94), com 1.550 jogos, porque nelas a tabela refeita fecha com a RSSSF (D-124). Houve 7 consertos de digitação e 7 placares pela lista de gols da própria página. 1984, 1986 e 1987 ficam de fora, com nota: as tabelas não fecham.
+- **AUS1-019 e AUS1-020:** sem 3ª fonte, nada muda. As divergências ficam na observação.
+- **AUS1-021 a AUS1-024:** D-125 e D-126 a/b como estava. Pela D-126 c, o clube de Morwell passa a se chamar "Eastern Pride" (era "Falcons 2000").
+- **AUS1-025:** 1984 ganhou a nota das 7 rodadas do KB United.
+- **AUS1-029:** o awd fica. A APL confirma (sydneyfc.com, sanção dos sub-23).
+- **AUS1-031:** 11 mandos invertidos pelo ozfootball: 3 em 1998/99, 7 em 2000/01 e 1 em 2001/02.
+- **AUS1-032:** nos cabeçalhos de vários dias, fica o dia do ozfootball quando ele cai dentro deles (120 jogos). Nos outros, fica o 1º dia, com a observação.
+- **Placares pela lista de gols do ozfootball (confirmado pelo Guilherme em 24/12, opção A):** os 7 jogos em que o placar escrito difere da lista de gols da própria página e só a lista fecha a tabela com a RSSSF ficam com o placar da lista, com nota em cada edição.
+- **Extensão da D-124 (pedido do Guilherme de 24/12):** a regra passou a valer também para 1994/95 e 1995/96. Os jogos da fase regular vêm das páginas de rodada do ozfootball (baixadas agora) e entram porque a tabela refeita fecha com a da RSSSF em todos os clubes; nenhum placar pela lista de gols.
+  - **1994/95:** 156 jogos. Os 35 empates foram decididos nos pênaltis e estão nos campos de pênaltis; as vitórias e derrotas nos pênaltis de cada clube conferem com a tabela da RSSSF (4 pontos por vitória, 2 e 1 nos pênaltis). A página só dá os dias da rodada: 129 jogos ficam no 1º dia, com nota; na rodada 10, dois ficam em 24/12, porque o Knights e o South Melbourne jogaram em 23/12 o jogo adiantado da rodada 13.
+  - **1995/96:** 198 jogos em três turnos, com dia e público. A página dá o Morwell x South Melbourne da rodada 2 em 03/10/1995, antes da rodada 1, sem 3ª fonte para conferir.
+  - 1994/95: 9 -> 165 jogos e 21 -> 447 gols com autor; 1995/96: 9 -> 207 e 18 -> 582. Fora das duas edições nada mudou.
+
+Antes e depois:
+- **Volume:** 6.121 -> 8.048 jogos; 17.644 -> 22.840 gols; 280 -> 5.256 gols com autor; 642 -> 643 linhas de classificação; 6 -> 22 artilheiros; 55 clubes.
+- **Títulos:** nenhum mudou de clube. Rebaixados: 7 -> 19.
+- **Varredura:** 848 -> 853 avisos, nenhum novo que seja erro (os 66 "mesmo mando repetido" de 1995/96 vêm dos três turnos).
+
+Teste de carga: `aus-1: 49 edições, 8048 jogos, 1 clubes novos -> OK`. O clube novo é o Eastern Pride.
+
+Ao agente 1: recarregar `aus-1`. O "Falcons 2000" virou "Eastern Pride" e fica sem jogos. Falta a bandeira au.png (AUS1-030).
+
+## Correções da revisão de 16/12 — Uzbequistão (`uzb-1`) — 24/12/2026
+
+**Commit:** 3feee63a (no GitHub, 24/12), push pelo hash.
+
+Parecer: `docs/revisao/uzb-1.md` (24 achados abertos da coleta). Decisões seguidas: D-135 A nas quatro partes, D-136 A, D-18 d, D-75 e D-29 a. Prova de cada correção em `coleta/uzb-1/explicacoes.py` (`CONSERTA_TEXTO`, `JOGO_CORRIGE`, `RSSSF_JOGO`, `MATRIZ_RU`, `TABELA_CORRIGE`, `SITUACAO`, `PUNICAO`, `ARTILHEIRO`, `NOME_GOL`, notas). Fontes novas da revisão, agora na coleta:
+- Wikipédia ru (`coleta/uzb-1/baixar_wikipedia_ru.py`, leitor `wiki_ru.py`, arquivos em `data/coleta/uzb-1/wikipedia/ru/`);
+- transfermarkt (páginas copiadas do cache da revisão para `data/cache/tm-uzb-1/`, extraídas para `data/coleta/uzb-1/transfermarkt/` com o `comum-asia/transfermarkt.py`).
+
+- **UZB1-001 (alto):** a regra aceita "play-off" com hífen. Quem está na zona da repescagem só cai se não estiver na edição seguinte. Shurtan Guzar e Sogdiana de 2005 perdem a marca, com "Remained in Oliy Liga" (RSSSF oez05).
+- **UZB1-002:** 2001, seis consertos na página da RSSSF pela matriz ru (D-136):
+  - sai a linha repetida da rodada 2;
+  - Traktor 3-1 Navbahor (rodada 10);
+  - Dustlik 3-4 Nasaf (34);
+  - Zarafshon 2-3 Kimyogar (26);
+  - Orol 4-3 Dustlik (26);
+  - Zarafshon 1-3 Nasaf (6).
+  - Com os 12 jogos que faltam, a tabela fecha com a da RSSSF em 17 de 18 clubes. O Nasaf fica 80-45, como na matriz.
+- **UZB1-003:** 2000, a rodada 26 é Sogdiana 3-2 Zarafshon.
+- **UZB1-004:** mando invertido, pela matriz ru:
+  - Zarafshon 0-6 Pakhtakor e Kokand 2-1 Qizilqum (2002);
+  - Metallurg 0-2 Mash'al (2005).
+- **UZB1-005:** Qizilqum 1-4 Bunyodkor (2011) e Bukhara 2-0 Andijon (2012), pelo transfermarkt e pela ru. Os jogos fecham com a tabela da RSSSF.
+- **UZB1-006:** data do ogol x data da RSSSF: vale a que o transfermarkt confirma. Os 73 jogos "pacote contra RSSSF e tm" do `revisao/UZB1/datas3.py` caíram a zero. Fica o Lokomotiv x Bunyodkor de 2017, com três datas diferentes.
+- **UZB1-007:** se o transfermarkt confirma a data do ogol, ela não muda. Os 7 jogos de 15 e 16/08/2015 voltaram.
+- **UZB1-008:** o mando é trocado, e não o placar, em 2011 Bunyodkor x Metallurg e 2019 Nasaf x Kokand 1912.
+- **UZB1-009:** 1997 e 1998, 215 jogos de rodadas com vários dias. O jogo fica no 1º dia, com a nota "rodada de 18 e 19/03 (RSSSF): o dia de cada jogo não é conhecido".
+- **UZB1-010 (D-135 b):** clube novo "Chirchiq" de 1992 a 1995. O Kimyogar Chirchiq fica só com 2000 e 2001.
+- **UZB1-011:** 2001 Surkhon e 2004 Dinamo Samarqand ficam sem a marca, com a nota (D-18 d).
+- **UZB1-012:** rebaixados com a nota:
+  - 2004 Surkhon;
+  - 2017 Mash'al (licença negada);
+  - 2021 Mash'al, 2022 Lokomotiv e 2024 Olympic (perderam a repescagem).
+  - **Diferente do parecer:** o Metallurg de 2024 ganhou a repescagem ("Metallurg keep their place", oez2024) e desistiu de 2025 (oez2025). Fica sem a marca, com essa nota.
+- **UZB1-013:** 2004 Mirxoldirshoyev 31 e 2005 Anvar Soliyev 29 (RSSSF e ru). Os 13 gols de "Soliyev" do Pakhtakor de 2005 viram "Anvar Soliyev".
+- **UZB1-014 (D-136):** 90 jogos da matriz ru, sem data e com aviso: 1996 3, 1997 64, 1999 1, 2000 10 e 2001 12.
+  - Fecham com a RSSSF em 1996, 1997 e 1999, e em 17 de 18 clubes em 2001.
+  - Em 2000 fecham em pontos e V-E-D. Ficam 5 diferenças de 1 gol que já estavam entre a tabela da RSSSF e os jogos dela (pedido de confirmação ao Guilherme).
+- **UZB1-015:** 1997, Atlaschi 6-2-26 e Khorazm 13-3-18 na classificação. A tabela publicada fica como a RSSSF escreve.
+- **UZB1-016 (em parte):** os placares da RSSSF ficam, sem 3ª fonte. A divergência com a ru vai na observação dos 3 jogos.
+- **UZB1-017 (não corrigido):** a ordem dos empatados fica a da RSSSF. Não achei o regulamento da época (D-19).
+- **UZB1-018:** nota em cada saída, permanência ou readmissão fora do padrão (1996, 1999, 2001, 2003, 2007, 2008, 2011 e 2017). 1999 e 2014 ganham nota na edição. Duas travas na montagem: rebaixado que volta sem explicação e saída sem nota.
+- **UZB1-019:** motivo dos pontos tirados:
+  - 2004 Surkhon e Bukhara: taxa de participação não paga;
+  - 2016 Shurtan: "motivo não informado".
+- **UZB1-020 (decisão do Guilherme de 24/12, opção A):** a hora do ogol saiu dos 3.046 jogos (2009 a 2026). Ela não é a hora local: a diferença para a Wikipédia ru muda por temporada (+7 h em 2012-2014, +8 h em 2015 e 2024, +9 h em 2016 e 2018), a conversão de fuso só acerta 35% e o transfermarkt dá uma terceira hora. Volta quando houver fonte com a hora local conferida (`fontes.ogol`).
+- **2000 (D-136, confirmada pelo Guilherme em 24/12, opção A):** ficam os 10 jogos da matriz ru; com eles a tabela fecha com a da RSSSF em pontos e V-E-D nos 20 clubes (5 diferenças de 1 gol, as mesmas nos jogos da RSSSF e na ru).
+- **UZB1-021:** artilheiros novos: 1995 Shatskix 26, 2000 Irismetov 45 e 2024 Ćeran 13 (D-75). 2003 fica sem: as fontes divergem.
+- **UZB1-022:** o Nurafshon 0-3 Neftchi dado de 1995 fica sem data, com a nota.
+- **UZB1-024 e UZB1-025 (D-135 a e c):** Kokand e Kokand 1912 ficam separados, com a nota nos dois. O Guliston de 2000 fica no Guliston, com a nota da RSSSF.
+
+**Comparado com o pacote de antes:**
+- edições: 35, iguais;
+- jogos: 7.813 -> 7.902 (90 da matriz ru, 1 repetido a menos), com placar 7.806 -> 7.895, sem data 249 -> 340;
+- gols: 22.360 -> 22.618, com autor 10.030 nos dois;
+- clubes: 41 -> 42 (Chirchiq);
+- classificação: 539 linhas, rebaixados 59 -> 60, 10 situações mudadas, 59 linhas com nota;
+- artilheiros: 12 -> 15;
+- campeões e vices iguais.
+- Varredura (`revisao/UZB1/varredura_pacote.py`): saíram 12 avisos ("mesmo mando repetido" de 2000, 2001, 2002 e 2005; "2 jogos no dia" do Neftchi em 1995 e 2001; "V+E+D" de 1997). Nenhum novo. Ficam os 25 "Ni", o 2018 (D-74) e o Akademiya com 2 jogos em 07/11/2001 (rodada 33 da RSSSF, já explicado).
+
+**Teste de carga:** OK (`uzb-1: 35 edições, 7902 jogos, 1 clubes novos -> OK`; a `uzb-1` já está no banco local, e o clube novo é o Chirchiq).
+
+**Ao agente 1:** recarregar `uzb-1`. Clube novo: Chirchiq (Chirchiq, Tashkent Region), com 1992 a 1995, que saíram do Kimyogar Chirchiq. Escudo e Pódio do Chirchiq e do Kimyogar Chirchiq mudam. A bandeira do UZB (UZB1-023) continua com o agente 1.
+
+## Correções da revisão de 16/12 — China (`chn-1`) — 24/12/2026
+
+**Commit:** abc0ee78 (no GitHub, 24/12), push pelo hash.
+
+Parecer: `docs/revisao/chn-1.md`. Pedido do Guilherme de 24/12. Os 18 ids abertos da coleta foram tratados. A prova de cada um está em `coleta/chn-1/explicacoes.py`, com os dicionários novos: `PUNICAO`, `REBAIXADO`, `READMITIDO`, `SAIDA`, `CASSADO`, `CIDADE_EPOCA`, `ORDEM_CORRIGE`, `TABELA_CORRIGE`, `NOTA_RSSSF`, `ARTILHEIROS` e `NOME_JOGADOR`, além de `JOGO_CORRIGE` e `AWD`. Segui as decisões D-18 d, D-29 a, D-75 A, D-156 A e D-157 A.
+
+- **CHN1-001 (alto):** o `wiki.py` agora soma o `startpoints_X` ao ajuste. Os pontos de 2026 ficam como na Wikipédia en e no transfermarkt:
+  - Beijing Guoan 50, Shandong 47, Shanghai Port 45, Shenhua 40, Zhejiang 37;
+  - Tianjin 31, Henan 28, Wuhan Three Towns 22, Qingdao Hainiu 15.
+  - Cada linha traz o motivo (punição da CFA de 29/01/2026).
+- **CHN1-002:** novos rebaixados marcados:
+  - 2000: Xiamen e Yanbian;
+  - 2003: Bayi e Harbin Guoli;
+  - 2021: Qingdao FC.
+  - Achado novo, mesmo tipo: as quedas forçadas de 2009 (Chengdu e Guangzhou FC) ganharam o motivo.
+- **CHN1-003 (D-18 d):** o Cangzhou de 2020 perdeu a marca. Têm agora a nota "rebaixado em campo, readmitido": 2003 Chongqing, 2019 Shenzhen, 2021 Dalian Pro e 2024 Meizhou. Achados novos, mesmo caso: 2009 Zhejiang e Chongqing; 2012 Shanghai Shenxin.
+- **CHN1-004:** nota de saída nos 13 da lista (desfeito, fundido ou registro comprado). Achados novos: 2005 Sichuan e 2007 Xiamen (lista zh).
+- **CHN1-005:** o motivo de cada um dos 8 ajustes (2004, 2009, 2013 e 2022), na linha e na edição.
+- **CHN1-006:** 2014 Zhejiang 12º e Changchun 13º, pelo confronto direto.
+- **CHN1-007 (D-157 A):** as posições ficam. As 5 linhas de 1999 e 2003 ganharam a nota de resultados cassados em 18/02/2013.
+- **CHN1-008:** 10 mandos do ogol corrigidos, todos com RSSSF e transfermarkt ou Soccerway: 2005 (3), 2007 (4), 2009 (2) e 2011 (1). Saíram as "diferenças RSSSF" de 2005 e 2007.
+- **CHN1-009:** 17 datas corrigidas, com duas fontes em cada. O par em dias seguidos caiu de 9 casos para 0.
+- **CHN1-010:** entrou o 210º jogo de 2002 (Beijing Chengfeng 0-1 Dalian Shide, 15/09; conserto da vírgula da RSSSF; o Soccerway confirma). O mando de 07/04 não muda, e não é erro: a RSSSF diz "Shaanxi banned from staging home matches after round 3". A nota vai no jogo.
+- **CHN1-011:** 1997 Yanbian 2-0 Bayi (ogol, transfermarkt e tabela zh). Na classificação, Yanbian 22-22 e Bayi 21-33. O `tabelas_publicadas.csv` continua com os números da RSSSF.
+- **CHN1-012 (D-75 A):**
+  - 2001: Hao Haidong 16;
+  - 2005: Jelic 21;
+  - 2009: Barcos 17 (nota dos dois clubes);
+  - 2002: só o Li Jinyu 16. A en dá 16 ao Tiago e a zh dá 11, então ele fica fora.
+  - "Tiago Jorge Honorio" virou "Tiago" nos gols.
+- **CHN1-013:** a hora agora é a de Pequim, passada da hora de Brasília do ogol (com o horário de verão). Fica vazia de 1994 a 1999, em 2005 e onde o ogol dá a hora padrão. Bate com o Soccerway em 280 de 283 jogos.
+- **CHN1-014:** as 10 datas de 1999 vêm do transfermarkt, e a RSSSF dá a mesma data para a rodada.
+- **CHN1-015:**
+  - 2004: os dois jogos têm o placar do abandono (1-1 aos 80' e 2-2 aos 85');
+  - 2022: os três W.O. não dizem mais "3-0 em campo";
+  - 1997 e 2022-06: o texto da nota foi limpo pelo conserto do leitor. **Sem id:** o jogo Dalian Pro x Guangzhou City foi para 08/06/2022 (RSSSF e transfermarkt).
+- **CHN1-016:** a linha do Wuhan de 2008 ganhou a nota da exclusão.
+- **CHN1-017 (D-29 a 1):** cidade de cada época na observação: Beijing Chengfeng, Guangzhou City, Harbin Guoli, Cangzhou, Shanghai Shenxin e Hebei.
+- **CHN1-019 (D-156 A):** um clube só, como estava. A decisão está registrada no `clubes_chn.py`.
+- **Sem id:** a ordem das fases de 2020 (e os ids dos jogos) mudava a cada execução. Agora é fixa.
+
+Comparado com o pacote de antes:
+- jogos 6.944 -> 6.945;
+- gols com autor 4.930 -> 4.950;
+- classificação com as mesmas 985 linhas, rebaixados de 1994 a 2026: 47 -> 51;
+- 90 linhas com observação nova;
+- tabelas publicadas iguais, menos os pontos de 2026;
+- títulos e vices iguais.
+
+Teste de carga OK (`chn-1: 67 edições, 6945 jogos, 135 clubes novos -> OK`). Varredura (cópia CHN1): 209 -> 200 avisos. Saíram os mandos repetidos de 2005, 2007 e 2011 e os pontos fora de ordem de 2026; nenhum aviso novo. Fica o mando repetido de 2002, explicado.
+
+**Ao agente 1:** recarregar `chn-1`. Mudaram:
+- os pontos de 2026;
+- os rebaixados;
+- as horas;
+- 10 mandos e 28 datas;
+- o jogo novo de 2002;
+- os artilheiros de 2001, 2002, 2005 e 2009.
+
+**Fim do plano da revisão de 16/12 para a Ásia (24/12/2026).** Os 107 achados abertos da coleta em `tha-1`, `mas-1`, `aus-1`, `uzb-1` e `chn-1` foram tratados: 94 corrigidos, 7 em parte, 4 sem fonte (ficam como estavam, com nota), 1 `nao-e-erro` e 1 decisão do Guilherme (UZB1-020, aplicada). Os do Irã (IRN1-007 e RC5-120) já tinham sido corrigidos em 15 e 16/12 e só esperam a reconferência. **À revisão:** reconferir os 5 pacotes. **Ao agente 1:** recarregar `tha-1`, `mas-1`, `aus-1` e `uzb-1` e carregar `chn-1` (detalhes no fim de cada seção acima).
