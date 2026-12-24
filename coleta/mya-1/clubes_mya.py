@@ -50,9 +50,15 @@ pelos números (RSSSF x jogos x Wikipédia):
   - Tatmadaw = Army = "Army (A)" (o "Army (B)" da 2ª divisão é o segundo time).
 - clubes à parte:
   - Myawady (2009, Naypyidaw, do Ministério da Defesa) não é o Tatmadaw da Premier League nem o Mawyawadi (2012, Lashio,
-    a MNL de 2012): nenhuma fonte liga os três, e as datas de fundação são diferentes (a confirmar);
+    a MNL de 2012): nenhuma fonte liga os três, e as datas de fundação são diferentes. Myawady x Mawyawadi confirmado
+    em 24/12/2026: os nomes em birmanês são outros (မြဝတီ x မောရဝတီ, nos artigos da Wikipédia), e a RSSSF myanfound
+    lista os dois à parte ("2009 Myawady FC (Naypyitaw)", "2012 Mawyawadi FC (Lashio)"). Myawady x Tatmadaw: sem fonte;
+    uma versão antiga do artigo da Wikipédia (até 25/08/2025, tirada por falta de fonte) dizia "They started as Ministry
+    of Defence Football Club ... In 2009, the club had changed its name to Myawady F.C." (o Ministry of Defence é outro
+    clube no pacote, não o Tatmadaw);
   - Banner: a RSSSF diz em 2006 "Banner were renamed or merged into MRT"; o Myanmar Railways (MRT) já estava na mesma
-    tabela de 2005/06, então ficam dois clubes (a fusão não continua o Banner; a confirmar);
+    tabela de 2005/06, então ficam dois clubes (a fusão não continua o Banner; sem fonte em 24/12/2026: só a nota da
+    RSSSF de 2006/07);
   - Yarmanya United (fundado em 2024, no Yamanya Stadium de Mawlamyine) não é o Southern Myanmar (2009), que jogava no
     mesmo estádio: outro dono e outra fundação;
   - Royal FC (1999/00) e Royal Eleven (2007/08): nenhuma fonte liga os dois.
