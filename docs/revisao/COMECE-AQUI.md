@@ -150,7 +150,8 @@ Números de 03/12 (4ª rodada):
    pendências; seção 14; roteiro em revisao/RC6/brutos/brief-sul-23-12.md). CONCACAF revisada em 24/12 (1ª revisão das
    21 ligas novas, inclusive nca-1, e reconferência de 56be6d25; seção 15; roteiro em revisao/RC6/brutos/brief-cc-24-12.md;
    cuidado: um revisor que lança subagentes e devolve cedo deixa os subagentes vivos: não relance sem ver ListAgents).
-   Oceania: as 6 partes do parecer de 23/12 reconferidas em 24/12 (seção 16; 97 de 116 corrigidos; só o KIR1-001 alto).
+   Oceania: as 6 partes do parecer de 23/12 reconferidas em 24/12 (seção 16; 97 de 116 corrigidos); KIR1-001 corrigido
+   (193a0a7b) e reconferido em 24/12: nenhum alto aberto na Oceania, tudo liberado para o site (adendo ao agente 1).
    Decisões até D-226, todas respondidas.
    Primeira revisão: roteiro `revisao/rodada4/briefing-revisao-v4.md` (modelo `civ-1.md`); juntar com
    `python -I revisao/RC6/consolidar_novas.py <SCRATCH> <PREFIXO>`.
