@@ -41,7 +41,7 @@ a 2005/06; a liga é o trecho da página entre o título dela e o da seção seg
 com a tabela de 2008/09 a 2021/22 e de 2023/24, sem matriz de resultados; os artigos dos clubes, em
 `data/coleta/ple-1/wikipedia/clubes/`). Nenhuma fonte tem os autores dos gols nem os cartões.
 
-**Clubes:** 35, todos com o país PLE (os de Jerusalém Oriental também). Nome do artigo da Wikipédia em inglês, com o
+**Clubes:** 34, todos com o país PLE (os de Jerusalém Oriental também). Nome do artigo da Wikipédia em inglês, com o
 nome da cidade na grafia da RSSSF ("Al-Khalil", "Tulkarm"); sem artigo, o nome da RSSSF. Identidade pela regra D-29 a
 (motivos no `coleta/ple-1/clubes_ple.py`):
 - Shabab Al-Dhahiriya = Al-Thahriyeh (RSSSF, 2 títulos) = Shabab Al Thahrea (ogol) = Shabab Azthahiryya (1986/87);
@@ -52,7 +52,8 @@ nome da cidade na grafia da RSSSF ("Al-Khalil", "Tulkarm"); sem artigo, o nome d
   Shabab Al-Khalil (6 títulos) e Ahli Al-Khalil também; Hilal Al-Quds, Jabal Al-Mukaber e Silwan, os três de Jerusalém
   Oriental, também;
 - Mosaset Al-Bireh = Al-Bireh (RSSSF, ogol) = Al-Bireh Institute e Shabab Al-Bireh (Wikipédia) = Mu'assassat al-Bireh
-  (1981/82); o "Al-Bireh Group" de 1976/77 fica à parte (a confirmar);
+  (1981/82) = "Al-Bireh Group" (1976/77: o "Primeiro Grupo de Al-Bireh", de 1964, que a fusão de 1976 continua;
+  decisão do Guilherme de 24/12/2026);
 - Islami Bethlehem = Islamic Club of Bethlehem = "Al-Islam" (2005/06; a confirmar); Hittin Nablus = Majmoo'at Hittin
   (1984); Duwwara = Shabab Dura (Wikipédia); Al-Quwaat Al-Falistinia = Palestinian Forces;
 - Silwan: o campeão de 1976/77 e o Silwan de hoje são o mesmo clube pela lista de campeões, embora a lista de fundação dê

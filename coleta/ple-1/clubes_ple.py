@@ -51,15 +51,21 @@ casando a tabela da RSSSF com os jogos, com a tabela da Wikipédia e com os jogo
   Jerusalém Oriental (o artigo dá 1996; joga em Al-Ram).
 - Silwan = Silwan SC = Salwan (2005/06): o clube do bairro de Silwan, em Jerusalém Oriental, campeão de 1976/77 (a lista
   de campeões conta o título do "Silwan" de 1976/77 e o mesmo nome sobe da 2ª divisão em 2014/15). A lista de fundação
-  dá 1992 ("Nadi Silwan ... 1992"), depois do título de 1976/77: pode ser uma refundação, mas nenhuma fonte diz que é
-  outro clube; fica um clube só (a confirmar).
+  dá 1992 ("Nadi Silwan ... 1992"), depois do título de 1976/77. Confirmado um clube só em 24/12/2026: a Wikipédia em
+  árabe ("نادي سلوان", com a PalSport) dá a fundação em 13/10/1965, em Jerusalém, e a história seguida até hoje, com
+  "1977م: أهم الإنجازات وهي الفوز ببطولة الدوري الفلسطيني" (o título de 1976/77); o 1992 da RSSSF não é refundação.
 - Mosaset Al-Bireh = Al-Bireh/Al-Birah (RSSSF, ogol) = Al-Bireh Institute/Institution, Shabab Al-Bireh Institute e
   Shabab Al-Bireh (a Wikipédia, na linha do Al-Bireh da RSSSF, conforme o ano) = "Mu'assassat al-Bireh" (1981/82;
   "mu'assasa" é "instituição"): o clube de Al-Bireh, ao lado de Ramallah. O nome é o do artigo da liga na Wikipédia
   ("Mosaset Al-Bireh Club", 9º de 2021/22, a linha do Al-Bireh da RSSSF). A lista de fundação da RSSSF dá um "Shabab
-  Al-Bireh 1964 Ramallah", que pode ser o mesmo clube com o nome curto (a Wikipédia usa os dois nomes na mesma linha; a
-  confirmar). O "Al-Bireh Group (Al-Bireh)", 4º de 1976/77 (a Wikipédia: "Al-Beireh Group"), fica à parte, sem ligação
-  conhecida ("group" é "majmu'a", não "mu'assasa"; a confirmar).
+  Al-Bireh 1964 Ramallah", o mesmo clube com o nome curto (confirmado em 24/12/2026: o nome árabe é "مؤسسة شباب
+  البيرة", Mu'assasat Shabab al-Bireh, e a Wikipédia em árabe, com a página do clube na federação, pfa.ps, cópia do
+  Archive de 02/05/2011, dá 1964 como o ano da "مجموعة البيرة الأولى", que se fundiu ao Al-Bireh Al-Ahli em 1976 com o
+  nome de hoje). O "Al-Bireh Group (Al-Bireh)", 4º de 1976/77 (a Wikipédia: "Al-Beireh Group"), é o mesmo clube: é a
+  "مجموعة البيرة الأولى" ("o Primeiro Grupo de Al-Bireh", de 1964) antes ou na hora da fusão de 1976. A federação
+  (pfa-club7.html) conta a história da "Group" como a do clube, e o 1964 da lista de fundação da RSSSF é o ano dela.
+  Pela D-29 a, a fusão continua a "Group", porque o clube novo fica com a história dela. Decisão do Guilherme de
+  24/12/2026 (antes, um clube à parte).
 - Duwwara = Shabab Dura (a Wikipédia de 2014/15 a 2016/17, na linha do Duwwara da RSSSF, com os mesmos números) = Duwwara
   SC: o clube de Dura, perto de Hebron (o artigo do Shabab Dura: fundado em 1943).
 - Ahli Al-Khalil = Ahli Al-Khaleel (2005/06, Wikipédia) = Al-Ahli Al-Khalil (2008/09): o Al-Ahli de Hebron (o artigo:
@@ -99,7 +105,6 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Ahli Al-Khalil": HEB + ("PLE",),
     "Ahli Qalqilya": ("Qalqilya", "Qalqilya", "PLE"),
     "Al-Arabi Beit Safafa": ("Beit Safafa", "Jerusalém", "PLE"),
-    "Al-Bireh Group": ("Al-Bireh", "Ramallah e Al-Bireh", "PLE"),
     "Al-Quwaat Al-Falistinia": ("", "", "PLE"),
     "Al-Sawahreh": ("Al-Sawahreh", "Jerusalém", "PLE"),
     "Beit Ummar": ("Beit Ummar", "Hebron", "PLE"),
@@ -148,7 +153,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^(silwan|salwan)$", "Silwan"),
     (r"^(shabab )?al bi(re|ra)h( institute| institution)?$|^shabab al bireh institute$|^(muassassat|mosaset) al bireh$",
      "Mosaset Al-Bireh"),
-    (r"^al bireh group$", "Al-Bireh Group"),
+    (r"^al bireh group$", "Mosaset Al-Bireh"),  # 1976/77
     (r"^(al )?ahli (sc|qalqili?y?ah?)$", "Ahli Qalqilya"),
     (r"^islami qalqil(i)?yah?$", "Islami Qalqilya"),
     (r"^(islami beith?lehem|islamic club of bethlehem|islam[iy] bethlehem|al islam)$", "Islami Bethlehem"),
