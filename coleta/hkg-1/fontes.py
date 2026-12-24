@@ -21,13 +21,20 @@ from collections import defaultdict
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI.parent / "comum-asia"))
 sys.path.insert(0, str(AQUI))
 import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from clubes_hkg import clube  # noqa: E402
 from explicacoes import OGOL_CORRIGE, RETOMADA, SEM_DATA_RODADA  # noqa: E402
+from ogol import hora_local  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "hkg-1"
+# Hora: o ogol dá a de Brasília (com o horário de verão de antes de 2019); vai no fuso de Hong Kong (hora_local, +10 ou
+# +11 h). Conferida em 24/12/2026 com as caixas de jogo do artigo da Wikipédia de 2011/12 (hora em GMT+8): os 37 jogos
+# do pacote com hora (todos de 2011/12) dão a mesma hora (0 lidos como hora local). Ex.: 2011/12 South China x Kitchee,
+# 18/12/2011, ogol 07:30, Wikipédia 17:30. Ficam entre 14:30 e 20:00.
+FUSO = "Asia/Hong_Kong"
 # clubes com todos os jogos anulados que a página não marca um a um (2009/10: "Tuen Mun Progoal disqualified; all
 # results annulled"; a página marca só parte dos jogos com "[annulled]")
 ANULADOS = {"2009/10": {"Tuen Mun Progoal"}}
@@ -219,8 +226,8 @@ def ogol(tp: str) -> list[dict]:
             continue
         m, v = (OGOL_CORRIGE.get((tp, n), {}).get("clube") or _c(n, tp) for n in (o["mandante"], o["visitante"]))
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"],
-                           o["data"], "ogol", f"ogol:{o['id']}", hora=o.get("hora"), rodada=o.get("rodada"),
-                           secao=o.get("fase")))
+                           o["data"], "ogol", f"ogol:{o['id']}", hora=hora_local(o["data"], o.get("hora"), FUSO),
+                           rodada=o.get("rodada"), secao=o.get("fase")))
     return saida
 
 
