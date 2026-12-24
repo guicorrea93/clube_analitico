@@ -9,6 +9,7 @@ a da lista de campeões da RSSSF ("1979/80", "1990/92", "2007", "2023/24"). Cóp
   colchetes tiradas da observação;
 - ogol(tp): jogos do calendário do ogol (2008/09, 2009/10 e de 2017 em diante; só a liga; sem os sem placar, como os
   "ANU" anulados de 2020); a edição do ogol pelo rótulo do seletor, com OGOL_ROTULO onde o rótulo não é a temporada;
+  a hora vai para a da cidade do mandante (hora_ogol), menos em SEM_HORA_OGOL;
 - wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
 """
 from __future__ import annotations
@@ -20,13 +21,30 @@ from collections import defaultdict
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI.parent / "comum-asia"))
 sys.path.insert(0, str(AQUI))
 import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
-from clubes_idn import clube  # noqa: E402
+from clubes_idn import CLUBES, clube  # noqa: E402
 from explicacoes import OGOL_CORRIGE, SEM_DATA_RODADA  # noqa: E402
+from ogol import hora_local  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "idn-1"
+# Hora: o ogol dá a de Brasília (com o horário de verão de antes de 2019); vai no fuso da cidade do mandante
+# (clubes_idn.CLUBES; hora_ogol). Só 2009/10 e 2019 têm hora do ogol no pacote. Conferida em 24/12/2026:
+# - 2019: com o transfermarkt (data/cache/tm-idn-1/2018.html, hora da Europa Central), 274 dos 299 jogos casados com
+#   hora nas duas fontes (92%) dão a mesma hora em UTC; os outros diferem quase sempre em 1 h ou 3 h. Ex.: PSS Sleman x
+#   Arema (15/05/2019), ogol 10:30, transfermarkt 3:30 PM, 20:30 em Sleman (WIB);
+# - 2009/10 (SEM_HORA_OGOL): não bate. Com as súmulas do site da liga (liga-indonesia.co.id no Internet Archive,
+#   data/cache/arquivo-idn-1/, "KICK OFF TIME") ficam iguais em UTC só 11 de 28 (10 lendo a súmula na hora da
+#   cidade); com o calendário oficial (a mesma cópia, coluna JAM), 76 de 180. As diferenças vão de 30 min a 3h30, sem
+#   regra. Ex.: Persela Lamongan x Pelita Jaya (11/10/2009), ogol 07:00 (16:00 em Lamongan), súmula 19:00. A hora
+#   desta temporada fica vazia, como na uzb-1 (UZB1-020).
+SEM_HORA_OGOL = {"2009/10"}
+# fuso pela província (CLUBES): WITA (UTC+8) em Bali, Sulawesi, Kalimantan Oriental e do Sul e Nusa Tenggara; WIT
+# (UTC+9) em Papua e nas Molucas; WIB (UTC+7) no resto (Sumatra, Java, Kalimantan Ocidental e Central)
+_WITA = ("Bali", "Sulawesi", "Kalimantan Oriental", "Kalimantan do Sul", "Kalimantan do Norte", "Nusa Tenggara")
+_WIT = ("Papua", "Molucas")
 # clubes com todos os jogos anulados que a página não marca um a um
 ANULADOS: dict[str, set] = {}
 # onde a lista das rodadas e a tabela de confrontos dão placares diferentes para o mesmo jogo, fica o da tabela de
@@ -206,6 +224,19 @@ def _ogol_bruto(tp: str) -> list[dict]:
     return json.loads((DADOS / "ogol" / f"{ed}.json").read_text(encoding="utf-8")) if ed else []
 
 
+def fuso(clube_: str) -> str:
+    """O fuso da cidade do clube (a província em clubes_idn.CLUBES)."""
+    prov = CLUBES[clube_][1]
+    if prov.startswith(_WIT):
+        return "Asia/Jayapura"
+    return "Asia/Makassar" if prov.startswith(_WITA) else "Asia/Jakarta"
+
+
+def hora_ogol(tp: str, data: str | None, hora: str | None, mandante: str) -> str | None:
+    """A hora do ogol na hora da cidade do mandante (hora_local); vazia nas temporadas de SEM_HORA_OGOL."""
+    return None if tp in SEM_HORA_OGOL else hora_local(data, hora, fuso(mandante))
+
+
 def ogol(tp: str) -> list[dict]:
     saida = []
     for o in _ogol_bruto(tp):
@@ -213,7 +244,8 @@ def ogol(tp: str) -> list[dict]:
             continue
         m, v = (OGOL_CORRIGE.get((tp, n), {}).get("clube") or _c(n, tp) for n in (o["mandante"], o["visitante"]))
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"],
-                           o["data"], "ogol", f"ogol:{o['id']}", hora=o.get("hora"), rodada=o.get("rodada"),
+                           o["data"], "ogol", f"ogol:{o['id']}", hora=hora_ogol(tp, o["data"], o.get("hora"), m),
+                           rodada=o.get("rodada"),
                            secao=o.get("fase")))
     return saida
 
