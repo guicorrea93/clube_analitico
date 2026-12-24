@@ -2985,3 +2985,55 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: República Centro-Africana (CTA).
+
+## Recado de fim de coleta — ssd-1 — 24/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `ssd-1` (Campeonato Sul-Sudanês), 10 edições de 2013 a 2025/26, todas com campeão; 493 jogos
+   (todos da RSSSF; 1 decidido fora de campo, 4 só com o vencedor, 1 anulado e jogado de novo, 1 abandonado e jogado de
+   novo); 1.681 gols, 7 com autor; 0 cartões; 49 clubes, todos novos; artilheiros em nenhum ano (a lista do artigo en da
+   Premier League não tem 2ª fonte, como no COD1-009). Fontes: RSSSF (lista de campeões e vices; as páginas de temporada de
+   2013 a 2025/26: até 2015 só parte dos jogos, o torneio inteiro de 2017 em diante), ogol (Campeonato Sudão do Sul: 62
+   jogos casados, os de 2017, 2019 e 2023 e as finais de 2015 e 2018, para conferir), Wikipédia (a lista de campeões do
+   artigo fr como 2ª fonte, as do en e do pt para comparar, a tabela do artigo en de 2024-25 como 3ª fonte).
+2. **Commit:** o deste recado (`Coleta Sudão do Sul (ssd-1): 10 edições, 493 jogos`).
+3. **Teste de carga:** `ssd-1: 10 edições, 493 jogos, 49 clubes novos -> OK` (numa cópia do banco de 16/12).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `ssd-1`; **país novo: SSD (Sudão do Sul, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas**: ano civil de 2013 a 2025 e 2025/26 em duas metades. A 2025 foi de dez/2024 a mai/2025 (ano_inicio
+     2024, como a "1996" da sle-1). Não há edição de 2016 nem de 2020 a 2022;
+   - de 2013 a 2024 a edição é a **fase nacional entre campeões regionais**: grupos ou zonas e uma fase final (triangular
+     em 2014, 2019, 2023 e 2024; final em jogo único em 2015, 2017 e 2018). Em 2018 há ainda os grupos A1 e A2, o
+     desempate do A2 e a final do grupo A. A 2025 e a 2025/26 são **pontos corridos** com 14 clubes;
+   - **3 edições com "jogos incompletos"**: 2013 (6 jogos), 2014 (22) e 2015 (só a final). Em 2013 e 2014 a classificação
+     é calculada e não há vice;
+   - os clubes de Abyei (área disputada com o Sudão) têm país SSD.
+5. **Decisões tomadas:**
+   - o escopo e as 8 decisões do Guilherme (24/12, opção A). Pela mesma regra, ficam fora o "South Sudan Tournament
+     2013" (agosto e setembro) e a National League de 2026 (hoje a 2ª divisão);
+   - identidade pelas notas e listas das páginas ("aka", a lista da MTN Cup de 2015) e pelo código do ogol: Tiger de
+     Kuajok = Tiger United; Aweil United = 22 Brothers; Al-Salam de Wau = Salaam FC (Wau) de 2023; Al-Merikh de Renk de
+     2017 = El-Merriekh (Renk) de 2023; Lizira Super Star = Super Star (Yei);
+   - ficam separados o Aweil Star e o Aweil United, e o Al-Merikh de Abyei e o Abyei City (o ogol junta os dois pares);
+     também o Olympic de Bentiu e o de Renk, e os Al-Malakia de Juba e de Torit;
+   - 2018: o jogo extra de 19/10 fica fora;
+   - 2025/26: Atlabara x Kator de 23/01 (dado 2-0, decisão anulada, jogo repetido) não vale.
+   Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:**
+   - a maior parte dos jogos de 2013 a 2015: 2013 com 6 resultados e sem final; 2014 com 4 jogos sem resultado e 3 só com
+     o vencedor; 2015 só com a final;
+   - as tabelas de 2013 e 2014;
+   - Nile City x Al-Gadesia (2018) e Tiger x Aweil United (2019), sem resultado;
+   - quase todos os autores dos gols, os cartões e os artilheiros (fonte única).
+   Fonte que resolveria: a South Sudan Football Association ou a imprensa de Juba (Juba Monitor, Eye Radio, Radio Tamazuj).
+7. **Onde a revisão deve olhar primeiro:**
+   - 2013 e 2014: classificação calculada com poucos jogos;
+   - 2015: final 3-1 na RSSSF e 1-0 no ogol e no texto da Wikipédia fr;
+   - 2018: grupos A1 e A2, desempate, final do grupo A, e os pênaltis da final, 5-6 na RSSSF e 6-7 no ogol;
+   - 2025/26: o jogo dado 2-0 ao Bentiu City, o anulado e o abandonado;
+   - a identidade do Tiger de Kuajok (pela lista da MTN Cup), do Al-Salam de Wau de 2023, do Aweil United x Aweil Star e
+     do Al-Merikh de Abyei x Abyei City.
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Sudão do Sul (SSD).

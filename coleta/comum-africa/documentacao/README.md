@@ -51,7 +51,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Liberiano | 55 (1963–2025/26) | 30 | 2296 | 408 | 0 | 75 | 10 / 1 | não | c68ce93e | 0 | [lbr-1](lbr-1.md) |
 | Campeonato Etíope | 80 (1944–2025/26) | 48 | 5175 | 6 | 0 | 75 | 21 / 3 | não | 59ca8665 | 0 | [eth-1](eth-1.md) |
 | Campeonato Lesotiano | 56 (1970–2025/26) | 30 | 3667 | 3 | 0 | 55 | 16 / 1 | não | 8156d615 | 0 | [les-1](les-1.md) |
-| Campeonato Centro-Africano | 52 (1968–2024/25) | 32 | 1041 | 0 | 0 | 37 | 4 / 0 | não | — | 0 | [cta-1](cta-1.md) |
+| Campeonato Centro-Africano | 52 (1968–2024/25) | 32 | 1041 | 0 | 0 | 37 | 4 / 0 | não | 757697ef | 0 | [cta-1](cta-1.md) |
+| Campeonato Sul-Sudanês | 10 (2013–2025/26) | 0 | 493 | 7 | 0 | 49 | 7 / 0 | não | — | 0 | [ssd-1](ssd-1.md) |
 
 ## Pendências de todas as competições
 
@@ -293,6 +294,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **cta-1:** Tabelas que não fecham, publicadas como estão: 2015/16 (Olympique Réal "[10 losses?]", Sporting Club de Bangui "[15 points?]"), 2017/18 (Anges de Fatima "[-3?]") e 2023/24 (os gols). 2020/21: o FC FDS 1-3 JS Boeing, que a tabela de resultados conhecidos da RSSSF conta como 3-1, sem terceira fonte. 2019/20 abandonada pela Covid-19, sem campeão, com a tabela de 7 de março.
 - **cta-1:** Artilheiros: nenhum (a RSSSF dá os de 2015/16, 2016/17 e 2017/18, sem segunda fonte: COD1-009); autores dos gols e cartões, nenhum.
 - **cta-1:** Identidade a conferir: o "Abeilles du Stade Centrafricain" de 1999 entrou como o Stade Centrafricain; o FCDN de 2001 ficou separado do FC FDS (FACA); o SCB, que a copa de 2004 chama de "Sté C. Brasserie", entrou como o Sporting Club de Bangui; ECB = Espoir Club de Bégoua; o FC SOS de Gbangouma e o SOS Pius Njawe ficaram separados. O ogol só tem os 3 jogos da fase final de 2003, com o Réal Comboni no lugar do Olympique Réal e outra data no 5-0 do Tempête Mocaf.
+- **ssd-1:** 2013 a 2015 pela página de cada temporada da RSSSF, com só parte dos jogos. 2013: o torneio de novembro com 6 resultados, sem tabela nem final. 2014: 19 placares, 3 jogos só com o vencedor e 4 sem resultado, sem tabela. 2015: só a final; a chave de 12 clubes vem sem resultados. Em 2013 e 2014 a classificação é calculada e não há vice (`SEM_VICE`). Sem resultado também Nile City x Al-Gadesia (2018) e Tiger de Kuajok x Aweil United (2019). Fonte que resolveria: a South Sudan Football Association ou a imprensa de Juba (Juba Monitor, Eye Radio, Radio Tamazuj).
+- **ssd-1:** Decisões do Guilherme (24/12, opção A em todas): o torneio de 2011/12 ("unofficial") fica fora; 2020 fica fora, como 2012, 2016, 2021 e 2022; entra só a fase nacional entre os campeões regionais; 2024 entra com o El-Merriekh de Bentiu e os 24 jogos; a Premier League de dez/2024 a mai/2025 é a "2025"; 2013 a 2015 entram com os jogos que houver; o jogo extra de 19/10/2018 fica fora; os clubes de Abyei ficam com o país SSD. Pela mesma regra, ficam fora o "South Sudan Tournament 2013" e a National League de 2026 (2ª divisão).
+- **ssd-1:** Divergências que ficam (sem terceira fonte): a final de 2015 é 3-1 na RSSSF e 1-0 no ogol e no texto da Wikipédia fr; os pênaltis da final de 2018 são 5-6 na RSSSF e 6-7 no ogol. A Wikipédia pt diz que não houve campeonato em 2014; a en não tem a 2024 e dá o Super Star de Bor (campeão da National League, hoje 2ª divisão) em 2025/26.
+- **ssd-1:** Artilheiros: nenhum. A lista "Top goalscorers" do artigo en da Premier League (2024-25 e 2025-26) não tem 2ª fonte (COD1-009). Autores dos gols só nas finais de 2015 e 2017 (7 gols); cartões, nenhum.
+- **ssd-1:** Identidade a conferir: Tiger de Kuajok = Tiger United de 2014 (pela lista da MTN Cup de 2015); Al-Salam de Wau = Salaam FC (Wau) de 2023 (o mesmo código no ogol); Al-Merikh de Renk de 2017 = El-Merriekh (Renk) de 2023; Aweil United = 22 Brothers. Ficam separados, sem nota que os ligue: Olympic de Bentiu e Olympic de Renk; Al-Malakia de Juba e Al-Malakia de Torit; Imatong de Torit e de Melut; Tahrir de Yambio e de Melut. O ogol junta o Aweil Star (2017) com o Aweil United (2019) e o Al-Merikh de Abyei (2017) com o Abyei City (2019); aqui eles ficam separados. Em 2019 o ogol põe 0-0 num jogo sem resultado na RSSSF.
 
 ## Próximas competições
 

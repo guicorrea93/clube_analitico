@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1", "lbr-1", "eth-1", "les-1", "cta-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1", "lbr-1", "eth-1", "les-1", "cta-1", "ssd-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi", "lbr-1": "lbr", "eth-1": "eth", "les-1": "les", "cta-1": "cta"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi", "lbr-1": "lbr", "eth-1": "eth", "les-1": "les", "cta-1": "cta", "ssd-1": "ssd"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -982,6 +982,31 @@ PENDENCIAS: dict[str, list[str]] = {
         " o Sporting Club de Bangui; ECB = Espoir Club de Bégoua; o FC SOS de Gbangouma e o SOS Pius Njawe ficaram "
         "separados. O ogol só tem os 3 jogos da fase final de 2003, com o Réal Comboni no lugar do Olympique Réal e "
         "outra data no 5-0 do Tempête Mocaf.",
+    ],
+    "ssd-1": [
+        "2013 a 2015 pela página de cada temporada da RSSSF, com só parte dos jogos. 2013: o torneio de novembro com "
+        "6 resultados, sem tabela nem final. 2014: 19 placares, 3 jogos só com o vencedor e 4 sem resultado, sem "
+        "tabela. 2015: só a final; a chave de 12 clubes vem sem resultados. Em 2013 e 2014 a classificação é "
+        "calculada e não há vice (`SEM_VICE`). Sem resultado também Nile City x Al-Gadesia (2018) e Tiger de Kuajok x"
+        " Aweil United (2019). Fonte que resolveria: a South Sudan Football Association ou a imprensa de Juba (Juba "
+        "Monitor, Eye Radio, Radio Tamazuj).",
+        "Decisões do Guilherme (24/12, opção A em todas): o torneio de 2011/12 (\"unofficial\") fica fora; 2020 fica "
+        "fora, como 2012, 2016, 2021 e 2022; entra só a fase nacional entre os campeões regionais; 2024 entra com o "
+        "El-Merriekh de Bentiu e os 24 jogos; a Premier League de dez/2024 a mai/2025 é a \"2025\"; 2013 a 2015 entram "
+        "com os jogos que houver; o jogo extra de 19/10/2018 fica fora; os clubes de Abyei ficam com o país SSD. Pela"
+        " mesma regra, ficam fora o \"South Sudan Tournament 2013\" e a National League de 2026 (2ª divisão).",
+        "Divergências que ficam (sem terceira fonte): a final de 2015 é 3-1 na RSSSF e 1-0 no ogol e no texto da "
+        "Wikipédia fr; os pênaltis da final de 2018 são 5-6 na RSSSF e 6-7 no ogol. A Wikipédia pt diz que não houve "
+        "campeonato em 2014; a en não tem a 2024 e dá o Super Star de Bor (campeão da National League, hoje 2ª "
+        "divisão) em 2025/26.",
+        "Artilheiros: nenhum. A lista \"Top goalscorers\" do artigo en da Premier League (2024-25 e 2025-26) não tem 2ª"
+        " fonte (COD1-009). Autores dos gols só nas finais de 2015 e 2017 (7 gols); cartões, nenhum.",
+        "Identidade a conferir: Tiger de Kuajok = Tiger United de 2014 (pela lista da MTN Cup de 2015); Al-Salam de "
+        "Wau = Salaam FC (Wau) de 2023 (o mesmo código no ogol); Al-Merikh de Renk de 2017 = El-Merriekh (Renk) de "
+        "2023; Aweil United = 22 Brothers. Ficam separados, sem nota que os ligue: Olympic de Bentiu e Olympic de "
+        "Renk; Al-Malakia de Juba e Al-Malakia de Torit; Imatong de Torit e de Melut; Tahrir de Yambio e de Melut. O "
+        "ogol junta o Aweil Star (2017) com o Aweil United (2019) e o Al-Merikh de Abyei (2017) com o Abyei City "
+        "(2019); aqui eles ficam separados. Em 2019 o ogol põe 0-0 num jogo sem resultado na RSSSF.",
     ],
 }
 

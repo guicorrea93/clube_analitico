@@ -121,7 +121,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 44 | — | 144 | Etiópia (ETH) | `eth-1` | pronto |
 | 45 | — | 147 | Lesoto (LES) | `les-1` | pronto |
 | 46 | — | 150 | República Centro-Africana (CTA) | `cta-1` | pronto |
-| 47 | — | 170 | Sudão do Sul (SSD) | `ssd-1` |  |
+| 47 | — | 170 | Sudão do Sul (SSD) | `ssd-1` | pronto |
 | 48 | — | 179 | Maurício (MRI) | `mri-1` |  |
 | 49 | — | 180 | Chade (CHA) | `cha-1` |  |
 | 50 | — | 186 | Eritreia (ERI) | `eri-1` |  |
@@ -177,7 +177,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `lbr-1` Liberiano | 55 (1963–2025/26) | 2.296 | 75 | "Coleta Libéria (lbr-1)..." (23/12; teste OK) | sim (23/12) |
 | `eth-1` Etíope | 80 (1944–2025/26) | 5.175 | 75 | "Coleta Etiópia (eth-1)..." (23/12; teste OK) | sim (23/12) |
 | `les-1` Lesotiano | 56 (1970–2025/26) | 3.667 | 55 | "Coleta Lesoto (les-1)..." (23/12; teste OK) | sim (23/12) |
-| `cta-1` Centro-Africano | 52 (1968–2024/25) | 1.041 | 37 | pronto em 24/12, sem commit (teste de carga OK) | não |
+| `cta-1` Centro-Africano | 52 (1968–2024/25) | 1.041 | 37 | "Coleta República Centro-Africana (cta-1)..." (24/12; teste OK) | sim (24/12) |
+| `ssd-1` Sul-Sudanês | 10 (2013–2025/26) | 493 | 49 | pronto em 24/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -341,7 +342,12 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     edições de 1968 a 2024/25: 49 campeões e 1998, 2002 e 2019/20 sem campeão. Ficam fora a era colonial, 1969, 1970,
     1972, 1987, 2007, 2013 e 2014/15, o Championnat National de 2021 a 2024 e a Super Ligue 2025/26. A Ligue de Bangui é
     a liga desde 2009; de 1968 a 1992 quase só há o campeão. Pacote pronto em 24/12 (teste de carga OK; recado no fim de
-    `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
+    `docs/coleta/pedidos-africa.md`); no GitHub (757697ef).
+13ah. `ssd-1` (Sudão do Sul): escopo aprovado pelo Guilherme em 24/12, opção A em todas as decisões (2013 a 2025/26, 10
+    edições, todas com campeão; ficam fora o torneio não oficial de 2011/12, 2012, 2016, 2020 a 2022 e a 2026/27; até
+    2024 só a fase nacional entre os campeões regionais; 2013, 2014 e 2015 com os jogos que houver; rótulos da RSSSF,
+    com a 2025 de dez/2024 a mai/2025; clubes de Abyei com país SSD). Pacote pronto em 24/12 (teste de carga OK; recado
+    no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -599,6 +605,48 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Sudão do Sul (`ssd-1`):**
+- **Escopo (pesquisa de 24/12; o Guilherme aprovou em 24/12, opção A em todas as decisões):** o campeonato nacional
+  desde a independência (9/7/2011), como a lista da RSSSF (`tablesz/zsoedhonours.html`, "Number of Titles (10)"): 10
+  edições, de 2013 a 2025/26, todas com campeão. Até 2024 é a fase nacional entre os campeões regionais: o "Championship
+  Tournament" (2013), a "Premier League" (2014, 2015), a "Champions League" (2017 a 2019) e a "South Sudan National League"
+  (2023, 2024). De 2025 em diante é a South Sudan Premier League, com 14 clubes. Temporadas: ano civil de 2013 a 2025; a
+  2025 foi de dez/2024 a mai/2025 (ano_inicio 2024). A 2025/26 é em duas metades. Fora: as ligas regionais, as copas, o
+  "South Sudan Tournament 2013" e a National League de 2026 (hoje a 2ª divisão).
+- **Decisões do Guilherme (24/12, opção A em todas):** ficam fora o torneio de 2011/12 ("unofficial") e 2020 (cancelado
+  antes da fase nacional), como 2012, 2016, 2021, 2022 e a 2026/27. Entra só a fase nacional. 2024 entra com o
+  El-Merriekh de Bentiu e os 24 jogos (a Wikipédia en: "not held"). A edição de dez/2024 a mai/2025 é a "2025". 2013, 2014
+  e 2015 entram com os jogos que houver. O jogo extra de 19/10/2018 fica fora (`CORRIGE`). Os clubes de Abyei ficam SSD.
+- Trechos pela seção da página (`ler_rsssf.secao`: o último título da 1ª divisão dos 40 primeiros; `FIM_SEMPRE`: a copa,
+  a supercopa, o torneio de agosto de 2013, as ligas regionais, a National League de 2026). "bye" e jogo sem resultado
+  (" - ") saem no `linhas()`. Em 2014 as rodadas das duas zonas vêm juntas: o grupo sai de `GRUPO_DO_CLUBE`. "Jogos
+  incompletos" em 2013, 2014 e 2015; sem vice em 2013 e 2014 (`SEM_VICE` no `importar.py`). 3 pontos por vitória em
+  todas as edições.
+- Casos especiais:
+  - 2018: "Group A-A" e "A-B" viram A1 e A2; o desempate do A2 e a final do grupo A são fases (`Edicao.fases`).
+  - 2025/26: Bentiu City x Kator, 3-5 em campo, dado 2-0 (`CONSERTA_TEXTO`); Atlabara x Kator de 23/01 anulado e
+    repetido (`CONSERTA_TEXTO` e `CORRIGE` com "sem_oficial", novo no `ler_rsssf.ler`); a nota desse jogo continua na
+    linha de Bentiu City x Holy Family, que o leitor marcava como anulado (`CORRIGE`).
+  - 2017: os autores da final com o placar parcial (`CONSERTA_TEXTO`).
+- Identidade pelas notas das páginas ("aka", a lista da MTN Cup de 2015; ver `clubes_ssd.py`): Tiger de Kuajok = Tiger
+  United; Aweil United = 22 Brothers (vira "Twenty-Two Brothers" no `linhas()`: o leitor recusa nome que começa por
+  número); Lizira Super Star = Super Star (Yei); Al-Malakia de Juba = Malakia SC. Pelo código do ogol: Al-Salam de Wau =
+  Salaam FC (Wau) e Al-Merikh de Renk = El-Merriekh (Renk). Todos os Salam, Merikh, Malakia, Olympic, Tahrir e Imatong
+  levam a cidade; "Volcano de Torit" também, por causa do "Volcano" do ken-1.
+- ogol ("Campeonato Sudão do Sul", competição 3455; o seletor vem da edição 184197; o calendário vem pela URL com o slug e
+  o canonical conferido, como na les-1). Os rótulos são de duas metades, um ano antes da RSSSF ("2012/13" = 2013); o
+  "2025/26" é a 2025, sem jogos. Os jogos de 2017, 2019 e 2023 e as finais de 2015 e 2018 dão 62 casados e nenhum mando
+  invertido. Divergências: a final de 2015 (1-0) e os pênaltis de 2018 (6-7). O ogol chama o Aweil United de 2019 de "Aweil
+  Star" e o Al-Merikh de Abyei de 2017 de "Abyei City" (regras de ano no `clubes_ssd.py`), e põe 0-0 num jogo sem
+  resultado de 2019 (`EXPLICACOES`).
+- Wikipédia:
+  - a lista "Palmarès" do artigo fr é a 2ª fonte do campeão e bate em 10 de 10;
+  - as listas do en ("South Sudan National League" e "South Sudan Premier League") batem em 9 de 10 (falta a 2024) e a
+    do pt em 5 de 6 (2014 "não houve"), e vão para o relatório;
+  - a tabela do artigo en "2024–25 South Sudan Premier League" é a 3ª fonte; a do 2025–26 parou em 11/03/2026 e não é
+    usada;
+  - artilheiros com duas fontes: nenhum.
 
 **República Centro-Africana (`cta-1`):**
 - **Escopo (pesquisa de 24/12; o Guilherme aprovou em 24/12, opção A em todas as decisões):**
@@ -1807,6 +1855,20 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Sudão do Sul):**
+- As páginas de temporada (`tablesz/zsoed2011.html` a `zsoed2027.html`) levam o número do ano em que a temporada
+  termina: a `zsoed2023` é a "South Sudan 2022/23", com a National League de maio de 2023, e a `zsoed2025` é a "2024/25",
+  com a Premier League que a lista chama de "2025". O topo de cada página repete os títulos num índice; a 1ª divisão
+  começa no último título dos 40 primeiros.
+- A folga da rodada vem como jogo ("Malakia (Juba)  bye Salaam (Abyei)", "Salaam FC (Wau)  bye"), e o jogo sem resultado
+  como "A  -  B": os dois saem na leitura. "bt"/"lt" sem placar (2014, 2018).
+- "22 Brothers FC (Aweil)" começa por número, e o leitor comum recusa a linha do jogo e a da tabela. "Group A-A" e "Group
+  A-B" (2018) têm grupo de três caracteres. Na tabela do A2, a linha empatada vem sem o número da posição (o leitor lê).
+- Em 2025/26 a nota do jogo continua à direita das linhas de baixo ("[awarded 2-0; originally 3-5, Kator" ... "fielded 6
+  foreign players]"). "awd" e "ann" vêm no lugar do placar, e o placar de campo fica na nota ("originally 3-5", "original
+  score 1-2").
+- Erros de digitação: "Merikh FC (Abyeil)" (2017) é Abyei; "Malut" e "Melut" são a mesma cidade.
 
 **RSSSF (República Centro-Africana):**
 - A lista é a `tablesc/cafrchamp.html`. As páginas de temporada usam 2 dígitos até 2009 (`cafr93`, `cafr00`, `cafr09`) e 4 dígitos de 2010 em diante (`cafr2010`).

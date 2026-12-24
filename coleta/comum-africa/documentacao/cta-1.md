@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 1041 (985 com placar); **gols:** 2862; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 37; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 50 edições; **tabelas publicadas guardadas para conferência:** 116 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 757697ef.
 - **Observação da competição:** Campeonato da República Centro-Africana (Championnat National; a Ligue de Bangui desde 2009) de 1968 a 2024/25, como a lista de campeões da RSSSF: 52 edições, 49 com campeão e 1998, 2002 e 2019/20 sem campeão. Ficam de fora a era colonial (1958), os anos de campeão desconhecido (1969, 1970, 1972, 1987 e 2007), 2013 e 2014/15 (não disputados), o Championnat National de 2021 a 2024 (o campeão de Bangui contra os campeões regionais) e a Super Ligue 2025/26. Ano civil até 2012 (mais a 1993/94) e duas metades de 2013/14 em diante (menos a 2016).
 
 ## 2. Edições, fontes e regras
