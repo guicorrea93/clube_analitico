@@ -17,7 +17,9 @@ Os casos (decisões do agente pela D-29 a):
 - Tribhuvan Army Club = Nepal Army Club (2011 a 2019/20) = "Army XI" (1957/58): "Nepal Army Club (Kathmandu) [founded as
   Army XI Club; later called Tribhuvan Army Club]", 1951 (lista de fundação); "[*] Nepal Army Club reverted to their former
   name Tribhuvan Army Club" (RSSSF 2021/22); a Wikipédia liga o "Army XI" ao artigo do Nepal Army F.C. A lista de campeões
-  da RSSSF conta o Army XI à parte (1): a confirmar. "Tribhuwan Army Club" (2006/07) é grafia.
+  da RSSSF conta o Army XI à parte (1), mas só lista o nome da época. Confirmado em 24/12/2026: a lista de fundação diz
+  com todas as letras que o Nepal Army Club foi "founded as Army XI Club" (troca de nome, D-29 a 3). "Tribhuwan Army
+  Club" (2006/07) é grafia.
 - Sankata Club = Sankata Boys Sports Club = Sankata Boys Club (os títulos de 1980, 1983 e 1985) = SBSC Sankata (1985) =
   Sankata Kathmandu Mall Club (2010, "[*2] Sankata Boys Sports Club were renamed Sankata Kathmandu Mall Club") = "Sankata
   Badge SC" (2000, a tabela; nos jogos, "Sankata"); hoje Sankata FC (Wikipédia).
@@ -48,8 +50,9 @@ Os casos (decisões do agente pela D-29 a):
 - Brigade Boys Club ≠ Boys Sports Club: a lista de fundação diz "Brigade Boys Club (Lalitpur) [founded as Boys Sport
   Club]", de 1987, mas o Boys Sports Club (Kathmandu, 1979) jogou a A-Division de 1985 a 2003 enquanto o Brigade Boys
   jogava a B-Division (2000: 3º da B, com o Boys Sports na A): são dois clubes.
-- Boudha FC: o de 2005/06 e o de 2011 a 2012/13 são o mesmo (o mesmo nome, de Kathmandu); a lista de fundação dá 2011, a
-  confirmar.
+- Boudha FC: o de 2005/06 e o de 2011 a 2012/13 são o mesmo (o mesmo nome, de Kathmandu). A lista de fundação dá 2011,
+  mas o clube já existia: confirmado em 24/12/2026 pelo The Himalayan Times de 14/12/2008 ("Boudha FC promoted": "Boudha
+  Football Club got promoted to the upper Division", "Boudha are back into the top flight after three years").
 - FC Khumaltar = Khumaltar Youth Club (2023; "known until 2023 as Khumaltar Youth Club", Wikipédia).
 - Os excluídos de 2018/19 sem jogos (Far Western, Jagadamba Lumbini, Jhapa XI, Morang FC) ficam fora do pacote.
 Nome de exibição: o nome atual sem o patrocínio, com o "Club" ou o "FC" quando faz parte do nome ("Three Star Club",

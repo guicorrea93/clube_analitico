@@ -36,7 +36,7 @@ os artilheiros; os artigos das temporadas, com a tabela, de 2005/06, 2010, 2011,
 Samsung, Kathmandu Mall). Identidade pela regra D-29 a (motivos no `coleta/nep-1/clubes_nep.py`): Nepal Police Club =
 Mahendra Police Club = "Police Force" (1955/56 e 1956/57; a confirmar: a RSSSF conta à parte, a Wikipédia junta, e o
 clube fica com 5 títulos); Tribhuvan Army Club = Nepal Army Club = "Army XI" (1957/58; "founded as Army XI Club", lista
-de fundação da RSSSF; a confirmar); Sankata Club = Sankata Boys (Sports) Club = Sankata Kathmandu Mall; APF FC = Nepal
+de fundação da RSSSF); Sankata Club = Sankata Boys (Sports) Club = Sankata Kathmandu Mall; APF FC = Nepal
 Armed Police Force = Gyanendra APF Team; Himalayan Sherpa Club = Yeti Himalayan Sherpa; Madhyapur Youth Association =
 Iceberg MYA; Bansbari Club = Mahindra Bansbari; FC Khumaltar = Khumaltar Youth Club; Naxal Yuwa Mandal = Naxal Youth
 Alliance. À parte: o Annapurna Club (campeão de 1977 e 1982) do Ranipokhari; o Friends Union (1967/68) do Friends Club
