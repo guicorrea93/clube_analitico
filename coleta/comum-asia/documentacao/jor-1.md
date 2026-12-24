@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 4016 (4016 com placar); **gols:** 10241; **gols com autor:** 1836 (18%); **cartões:** 0.
 - **Clubes:** 40; **artilheiros:** 6 edições com artilheiro (9 linhas, com empates).
 - **Classificação final:** 54 edições; **tabelas publicadas guardadas para conferência:** 528 linhas.
-- **No banco:** ainda não; **último commit do pacote:** b7baea5c.
+- **No banco:** ainda não; **último commit do pacote:** 2a3f2f73.
 - **Observação da competição:** liga nacional desde 1944 (Jordan League e, desde 2020, Jordanian Pro League); de 1944 a 1966 só os campeões
 
 ## 2. Edições, fontes e regras

@@ -112,7 +112,7 @@ Foto de 25/11/2026, fixa (não muda depois). Depois da fase 1, a fase 2 (copas) 
 Guilherme:** a fase 2 (copas) só começa com ordem dele (pedido de 23/12: "vamos aguardar um pouco antes de seguir").
 Pendências que voltam sozinhas: Sri Lanka 2026 e Iêmen 2025/26 entram quando acabarem (seção 2 e recados).
 
-**24/12/2026: pendências (ordem do Guilherme: "vamos fazer todas as pendencias, mas só começar a fase 2 quando eu mandar").** Feito: os 107 achados abertos da 1ª revisão de 16/12 (`tha-1`, `mas-1`, `aus-1`, `uzb-1`, `chn-1`; seções "Correções da revisão de 16/12" no fim de `docs/coleta/pedidos-asia.md`). Falta, nesta ordem: (1) a hora do ogol, que vem na hora de Brasília em todas as ligas com ogol (só `tha-1`, `mas-1` e `chn-1` convertem, cada uma com o seu `fontes.hora_local`; a `uzb-1` ficou sem hora, UZB1-020; a revisão viu o mesmo no `qat-1`): uma função comum em `ogol.py`; (2) as pendências de fonte de `documentar.PENDENCIAS` e os "a confirmar" de identidade. Fora da coleta: a 1ª revisão de `qat-1`, `irq-1`, `jor-1`, `vie-1` e das 33 ligas do multiagente; a carga das 37 ligas que não estão no banco (agente 1).
+**24/12/2026: pendências (ordem do Guilherme: "vamos fazer todas as pendencias, mas só começar a fase 2 quando eu mandar").** Feito: os 107 achados abertos da 1ª revisão de 16/12 (`tha-1`, `mas-1`, `aus-1`, `uzb-1`, `chn-1`; seções "Correções da revisão de 16/12" no fim de `docs/coleta/pedidos-asia.md`). Feito também (24/12): a hora do ogol nas 17 ligas que a tinham na hora de Brasília (função comum `ogol.hora_local`, 7b1de6b5; seção "Hora do ogol nas ligas da Ásia" no fim de `docs/coleta/pedidos-asia.md`). Falta: as pendências de fonte de `documentar.PENDENCIAS` e os "a confirmar" de identidade. Fora da coleta: a 1ª revisão de `qat-1`, `irq-1`, `jor-1`, `vie-1` e das 33 ligas do multiagente; a carga das 37 ligas que não estão no banco (agente 1).
 
 | # | Federação | Pontos | Slug | Estado |
 |---|---|---|---|---|
@@ -1539,6 +1539,12 @@ Sul é `coleta/ven-1/`. Copie para `coleta/<slug>/` e troque o `sys.path` para `
 - Lista de campeões da Wikipédia: Will 2001 com 20 gols (são 24); 2020 e 2021 com o artilheiro na mesma linha do pódio.
 - 2021, Urawa x Shonan: 2-3 em campo, 0-3 oficial (`AWD`).
 - Siglas da lista: "Yokahama M"/"Yokahama F" (com erro de grafia), "F-Tokyo", "V-Kawasaki"...
+
+**ogol, hora dos jogos** (24/12/2026): o ogol.com.br mostra a hora de Brasília (com o horário de verão de antes de
+  2019), não a local. Use `ogol.hora_local(data, hora, fuso)`, e só depois de conferir uma amostra com uma fonte da
+  hora local: em algumas ligas a hora do ogol é a hora padrão dele (a mesma em blocos, meia-noite da Europa) e sai
+  (`ban-1`, `tjk-1`, `tkm-1`, `sri-1`, `uzb-1`, a `idn-1` de 2009/10). O transfermarkt erra 1 h de março a outubro
+  no Iraque e na Jordânia; o Soccerway antigo das ligas pequenas dá uma hora só para todos os jogos.
 
 **ESPN**
 - `jpn.1` tem jogos desde 2006; tem placares parciais (9 jogos de 2009-2014 com menos gols): só conferência. Hora em UTC

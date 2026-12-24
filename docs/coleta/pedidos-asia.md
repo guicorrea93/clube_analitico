@@ -2484,3 +2484,129 @@ Teste de carga OK (`chn-1: 67 edições, 6945 jogos, 135 clubes novos -> OK`). V
 - os artilheiros de 2001, 2002, 2005 e 2009.
 
 **Fim do plano da revisão de 16/12 para a Ásia (24/12/2026).** Os 107 achados abertos da coleta em `tha-1`, `mas-1`, `aus-1`, `uzb-1` e `chn-1` foram tratados: 94 corrigidos, 7 em parte, 4 sem fonte (ficam como estavam, com nota), 1 `nao-e-erro` e 1 decisão do Guilherme (UZB1-020, aplicada). Os do Irã (IRN1-007 e RC5-120) já tinham sido corrigidos em 15 e 16/12 e só esperam a reconferência. **À revisão:** reconferir os 5 pacotes. **Ao agente 1:** recarregar `tha-1`, `mas-1`, `aus-1` e `uzb-1` e carregar `chn-1` (detalhes no fim de cada seção acima).
+
+## Hora do ogol nas ligas da Ásia — 24/12/2026
+
+Pendência achada nas correções de 16/12 (THA1-012, MAS1-016, AUS1-013, CHN1-013 e o mesmo no `qat-1`): o ogol.com.br mostra a hora de Brasília (com o horário de verão de antes de 2019), e os pacotes a guardavam como hora local. Função comum nova: `hora_local(data, hora, fuso, minimo=10, maximo=23)` em `coleta/comum-asia/ogol.py` (7b1de6b5). Cada liga foi conferida antes com uma fonte independente da hora local (transfermarkt, Soccerway, Wikipédia ou o site da liga); a prova está no comentário do `fontes.py` de cada uma. Em todas, só a coluna hora do `partidas.csv` mudou, e o teste de carga deu OK.
+
+- Convertidas (12): `qat-1`, `kuw-1`, `bhr-1`, `irq-1`, `jor-1`, `lib-1`, `vie-1`, `sgp-1`, `oma-1`, `hkg-1`, `ind-1`, `mdv-1`.
+- Sem hora (4; a do ogol não bate com a fonte ou é a hora padrão dele): `tkm-1`, `tjk-1`, `ban-1`, `sri-1`.
+- Em parte (1): `idn-1`.
+- Já certas antes: `tha-1`, `mas-1`, `aus-1`, `chn-1` (16/12) e `ksa-1` (a hora vem da ESPN, convertida); a `uzb-1` ficou sem hora (UZB1-020). As outras ligas da Ásia não têm hora do ogol no pacote.
+
+### Hora do ogol — Catar (`qat-1`) — 258bac54
+- Decisão: converter. O ogol dá a hora de Brasília, e agora ela vai na hora do Catar (`hora_local(..., "Asia/Qatar")` do comum-asia/ogol.py).
+- Prova: transfermarkt de 2011/12 a 2025/26 (data/cache/tm-qat-1/). Dos 1.894 jogos casados com hora, 1.796 (95%) dão a mesma hora em UTC depois da conversão; antes, nenhum batia. Os 98 restantes diferem em cerca de 1 h, perto do horário de verão.
+- Números: 2.263 jogos tinham hora, e 2.206 têm hora agora. Os 57 que perdem a hora são os de 2008/09 às 20:00, 21:00 e 22:00, a hora padrão do ogol (meia-noite de Lisboa). A maior parte dos jogos fica entre 16:00 e 20:59 em Doha.
+- No código: coleta/qat-1/fontes.py (FUSO e o comentário com a prova, função ogol), mais uma frase no relatório. No pacote, só a coluna hora do partidas.csv mudou.
+
+### Hora do ogol — Kuwait (`kuw-1`) — bdc46a60
+- Decisão: converter. O ogol dá a hora de Brasília, e agora ela vai na hora do Kuwait (`hora_local(..., "Asia/Kuwait")`).
+- Prova: Soccerway de 2025/26 (data/cache/sw-kuw-1/2025-2026.html, com a hora em UTC). Dos 102 jogos casados, os 102 batem em UTC depois da conversão; antes, nenhum batia.
+- Números: só 2025/26 tem hora (111 jogos, antes e depois). Agora vão das 16:00 às 21:45.
+- No código: coleta/kuw-1/fontes.py (FUSO, `_hora` e o comentário com a prova, usado em ogol) e coleta/kuw-1/parte2.py (`_ogol_fases`, a fonte de 2025/26), mais uma frase no relatório. No pacote, só a coluna hora do partidas.csv mudou.
+
+### Hora do ogol — Bahrein (`bhr-1`) — 58ef8dc0
+- Decisão: converter. O ogol dá a hora de Brasília, e agora ela vai na hora do Bahrein (`hora_local(..., "Asia/Bahrain")`).
+- Prova: Soccerway de 2025/26 (data/cache/sw-bhr-1/2025-2026.html, com a hora em UTC). Dos 96 jogos casados, os 96 batem em UTC depois da conversão; antes, nenhum batia.
+- Números: só 2025/26 tem hora (131 jogos, antes e depois). Agora 89 jogos são às 19:00, e os outros ficam entre 16:15 e 21:30.
+- No código: coleta/bhr-1/fontes.py (FUSO, `_hora` e o comentário com a prova, função ogol), mais uma frase no relatório. No pacote, só a coluna hora do partidas.csv mudou.
+
+### Hora do ogol — Iraque (`irq-1`) — 39da4a92
+- Decisão (24/12/2026): converter a hora do ogol (Brasília) para Asia/Baghdad (UTC+3), com a função comum `hora_local`.
+- Prova: o Soccerway (início em UTC) bate em 88 de 89 jogos de 2025/26 (abril e maio de 2026). Exemplo: Newroz x Al-Minaa, 13/04/2026, ogol "11:00" = 17:00 em Bagdá. Antes da conversão, nenhum batia.
+- O transfermarkt bate em 234 de 367. Nos outros fica 1 h antes, de março a outubro, inclusive nos jogos em que o Soccerway bate com o ogol. O erro é do transfermarkt.
+- Números: 371 jogos com hora antes e depois, todos de 2025/26. A faixa passou de 09:00–17:15 para 15:00–23:15. No pacote, só a coluna hora do partidas.csv mudou.
+- Código: `coleta/irq-1/fontes.py`, função `_hora`, usada em `ogol()`. Caches em `data/cache/sw-irq-1/` e `data/cache/tm-irq-1/`.
+
+### Hora do ogol — Jordânia (`jor-1`) — 2a3f2f73
+- Decisão (24/12/2026): converter a hora do ogol (Brasília) para Asia/Amman (UTC+3 o ano todo desde 2022), com a função comum `hora_local`.
+- Prova: o Soccerway (início em UTC) bate em 174 de 174 jogos (90 de 2024/25, 84 de 2025/26). Exemplo: Ma'an x Al-Sareeh, 26/10/2024, ogol "13:45" = 19:45 em Amã. Antes da conversão, nenhum batia.
+- O transfermarkt (código JO1L) bate em 177 de 260. Nos outros fica 1 h antes, de março a outubro de 2024/25, nos jogos em que o Soccerway bate com o ogol. O erro é do transfermarkt.
+- Números: 266 jogos com hora antes e depois (2024/25 e 2025/26). A faixa passou de 10:00–16:00 para 16:00–22:00. No pacote, só a coluna hora do partidas.csv mudou.
+- Código: `coleta/jor-1/fontes.py`, função `_hora`, usada em `ogol()`. Caches em `data/cache/sw-jor-1/` e `data/cache/tm-jor-1/`.
+
+### Hora do ogol — Líbano (`lib-1`) — 065d7562
+- Decisão (24/12/2026): converter a hora do ogol (Brasília) para Asia/Beirut (UTC+2; UTC+3 no horário de verão), com a função comum `hora_local`.
+- Prova: o Soccerway (início em UTC) bate em 73 de 74 jogos de 2025/26, no inverno e no verão. Exemplo: Safa x Jwaya, 21/12/2025, ogol "11:00" = 16:00 em Beirute. O transfermarkt bate em 107 de 114. Antes da conversão, nenhum batia.
+- Números: 115 jogos com hora antes e depois, todos de 2025/26. A faixa passou de 08:15–16:00 para 13:15–22:00. No pacote, só a coluna hora do partidas.csv mudou.
+- Código: `coleta/lib-1/fontes.py`, função `_hora`, usada em `ogol()` e em `parte2._ogol_regular` (fase regular de 2025/26). Caches em `data/cache/sw-lib-1/`, `data/cache/tm-lib-1/` e `data/cache/gsa-lib-1/`.
+
+### Hora do ogol — Vietnã (`vie-1`) — 656a4185
+- Decisão: converter da hora de Brasília para Asia/Ho_Chi_Minh (hora_local do comum, com teto de 21:00). Só 2011 e 2012 têm hora do ogol no pacote.
+- Prova: Soccerway (data/cache/sw-vie-1/, hora em UTC); o transfermarkt não tem essas temporadas. Dos 149 jogos casados, 97 batem em UTC. 29 são de rodadas em que o ogol dá 12:00 ou 13:00 (22:00 ou 23:00 locais); o Soccerway dá 16:00 ou 17:00. Esses ficam vazios.
+- Números: 233 jogos com hora antes, 191 depois. A hora local fica entre 16:00 e 18:00.
+- Código: coleta/vie-1/fontes.py (FUSO, HORA_MAXIMA, ogol()). Só a coluna hora do partidas.csv mudou.
+
+### Hora do ogol — Singapura (`sgp-1`) — bccd8faa
+- Decisão: converter da hora de Brasília para Asia/Singapore (hora_local do comum). Só 2011 tem hora do ogol no pacote.
+- Prova: transfermarkt (data/cache/tm-sgp-1/2010.html). Dos 189 jogos casados com hora, 168 (89%) batem em UTC. Os outros diferem de 15 min a 1 h, 9 deles em agosto (Ramadã).
+- Números: 198 jogos com hora antes e 198 depois. Agora quase todos às 19:30 locais (antes, 08:30).
+- Código: coleta/sgp-1/fontes.py (FUSO, ogol()). Só a coluna hora do partidas.csv mudou.
+
+### Hora do ogol — Indonésia (`idn-1`) — c7b491d3
+- Decisão: misto. 2019 convertido da hora de Brasília para o fuso da cidade do mandante (WIB, WITA ou WIT pela província em clubes_idn.CLUBES). 2009/10 sem hora, como na uzb-1 (UZB1-020).
+- Prova 2019: transfermarkt (data/cache/tm-idn-1/2018.html). Dos 299 jogos casados com hora, 274 (92%) batem em UTC.
+- Prova 2009/10: o transfermarkt e o Soccerway não têm essa temporada. No site da liga (Internet Archive, data/cache/arquivo-idn-1/), só 11 de 28 súmulas e 76 de 180 jogos do calendário oficial batem. As diferenças não seguem regra.
+- Números: 555 jogos com hora antes, 306 depois (os 249 de 2009/10 ficaram vazios).
+- Código: coleta/idn-1/fontes.py (SEM_HORA_OGOL, fuso(), hora_ogol(), ogol()). Só a coluna hora do partidas.csv mudou.
+
+### Hora do ogol — Omã (`oma-1`) — 909ef5a9
+- Decisão: converter. O ogol dá a hora de Brasília; agora ela vai na hora de Omã (Asia/Muscat, UTC+4), pelo `hora_local` comum (coleta/comum-asia/ogol.py).
+- Prova: em 2025/26 (a única temporada com jogos do ogol no pacote), a hora em UTC bate em 123 de 136 jogos do transfermarkt (OM1L) e em 98 de 99 do Soccerway. Em 2022/23, bate em 102 de 103 do Soccerway. Lendo a hora do ogol como local, não bate nenhum.
+- Exemplo: 16/08/2025, Al-Nahda 3-0 Samail. O ogol dá 11:05, o transfermarkt 4:05 PM (Europa Central). Em Omã são 18:05.
+- Números: 182 jogos com hora, antes e depois. A faixa passou de 09:40 a 15:30 para 16:40 a 22:30. No pacote, só a coluna hora do partidas.csv mudou.
+- No código: coleta/oma-1/fontes.py, função ogol(), com o comentário da prova.
+
+### Hora do ogol — Turcomenistão (`tkm-1`) — e8721530
+- Decisão: tirar. A hora do ogol sai, como na uzb-1 (UZB1-020). Ela é a de Brasília e nenhuma fonte tem a hora local para conferir a conversão.
+- Prova: o transfermarkt não tem a liga. O Soccerway de 2012 tem os 144 jogos, todos com a mesma hora (15:00 na Europa Central): é uma hora-padrão, que bate com a conversão em só 13 dos 32 jogos com hora. Wikipédia ru, turkmenistan.gov.tm e RSSSF não têm a hora; o worldfootball e o tribuna bloquearam o download.
+- Números: 32 jogos de 2012 tinham hora (08:30 a 11:30, na verdade de Brasília); agora são 0. No pacote, só a coluna hora do partidas.csv mudou.
+- A conversão daria de 16:30 a 19:30 em Asgabate (plausível); a hora pode voltar com hora_local(..., "Asia/Ashgabat") se aparecer fonte.
+- No código: coleta/tkm-1/fontes.py, função ogol() (hora=None), com o comentário da prova.
+
+### Hora do ogol — Tajiquistão (`tjk-1`) — 85890856
+- Decisão: tirar. A hora do ogol sai, como na uzb-1 (UZB1-020).
+- Prova: em 2011, a única temporada com jogos do ogol no pacote, a hora vem em blocos (09:00 em agosto, 08:30 em setembro, 07:00 de outubro a dezembro, na hora de Brasília, que muda com o horário de verão do Brasil). Ela não bate em UTC com nenhum dos 103 jogos casados do Soccerway, que também só tem uma hora-padrão (13:00 na Europa Central). O transfermarkt tem só 6 jogos de 2011, sem hora útil.
+- Números: 220 jogos de 2011 tinham hora (07:00 a 09:00); agora são 0. No pacote, só a coluna hora do partidas.csv mudou.
+- No código: coleta/tjk-1/fontes.py, função ogol() (hora=None), com o comentário da prova.
+
+### Hora do ogol — Hong Kong (`hkg-1`) — 22c2c0a5
+- Decisão: converter. A hora do ogol (de Brasília) vai para o fuso de Hong Kong pelo `hora_local` comum (fuso `Asia/Hong_Kong`).
+- Prova: as caixas de jogo da Wikipédia de 2011/12 (hora em GMT+8). Os 37 jogos com hora batem em UTC depois da conversão; antes, nenhum batia. Ex.: South China x Kitchee, 18/12/2011: ogol 07:30, Wikipédia 17:30.
+- Números: 37 jogos com hora antes e 37 depois, todos de 2011/12. Agora ficam às 14:30, 17:30 ou 20:00. Antes ficavam entre 03:30 e 10:00.
+- No código: `coleta/hkg-1/fontes.py`, função `ogol()`, com `hora=hora_local(..., FUSO)`. O comentário com a prova está junto de `FUSO`.
+- No pacote, só a coluna hora do `partidas.csv` mudou. A liga não está no banco.
+
+### Hora do ogol — Índia (`ind-1`) — a1062b07
+- Decisão: converter. A hora do ogol (de Brasília) vai para o fuso da Índia pelo `hora_local` comum (fuso `Asia/Kolkata`, +8h30).
+- Prova: as caixas de jogo das páginas da temporada 2025/26 dos clubes na Wikipédia (hora IST; cópias em `data/cache/wiki-ind-1/`). Dos 40 jogos casados, 39 batem depois da conversão; antes, nenhum batia.
+- O jogo que não bate: Kerala Blasters x Chennaiyin, 07/03/2026. O ogol dá 19:30; a Wikipédia dá 17:00.
+- Números: só a ISL de 2025/26 tem hora (90 jogos antes e 90 depois). Agora ficam às 17:00 ou 19:30. Antes ficavam às 08:30 ou 11:00.
+- No código: `coleta/ind-1/fontes.py`, função `ogol()`, com `hora=hora_local(..., FUSO)`. O comentário com a prova está junto de `FUSO`.
+- No pacote, só a coluna hora do `partidas.csv` mudou. A liga não está no banco.
+
+### Hora do ogol — Bangladesh (`ban-1`) — 830184ef
+- Decisão: tirar. A 2010/11 não estava na hora local. Os 132 jogos estavam às 21:00, 20:00 ou 19:00 de Brasília, e todas essas horas são a meia-noite da Europa Central, ou seja, a hora padrão do ogol. A troca acompanha o horário de verão do Brasil (20/02/2011) e o da Europa (27/03/2011). Em Daca seriam 04:00 ou 05:00 do dia seguinte.
+- Prova da regra: as horas de verdade do ogol nessa liga são de Brasília. Na 2015, 23 de 25 jogos batem com as caixas de jogo da Wikipédia depois da conversão. Para a 2010/11 não achei fonte com a hora de cada jogo.
+- Números: 132 jogos com hora antes e 0 depois. Só a 2010/11 vinha do ogol com hora.
+- No código: `coleta/ban-1/fontes.py`, função `ogol()`, com `hora=hora_local(..., FUSO)` (fuso `Asia/Dhaka`). O `hora_local` deixa vazia a hora que muda o dia. Se outra temporada vier do ogol, a hora de verdade é convertida e a hora padrão sai. O comentário está junto de `FUSO`.
+- No pacote, só a coluna hora do `partidas.csv` mudou. A liga não está no banco.
+
+### Hora do ogol — Maldivas (`mdv-1`) — 6cb7caec
+- Decisão: converter de Brasília para Indian/Maldives (+8 h) com hora_local, e ficar só com 16:00 e 21:00, os dois horários da liga.
+- Prova: as 105 caixas de jogo da Wikipédia de 2025/26. Dos 90 jogos com hora, 71 batem depois da conversão e 0 sem ela.
+- Os outros 19 têm hora quebrada no ogol (05:17, 07:50, 13:01, 13:59 e um 06:00) e ficaram sem hora.
+- Números: 90 jogos com hora antes, 71 depois (40 às 21:00, 31 às 16:00). Só a coluna hora do partidas.csv mudou.
+- Código: coleta/mdv-1/fontes.py (_hora e HORAS_MDV, com o comentário da prova). Em coleta/mdv-1/importar.py, a ordem dos jogos do dia passa a usar a hora crua do ogol (hora_ogol), para os ids não mudarem.
+- A liga não está no banco: não precisa recarregar.
+
+### Hora do ogol — Sri Lanka (`sri-1`) — 83abe51d
+- Decisão: tirar a hora do ogol, como na uzb-1 (UZB1-020). Ela não é a hora local nem a de Brasília convertida.
+- Prova 2021: 42 jogos casados com as caixas de jogo da Wikipédia. Batem 0 depois da conversão e 3 sem ela. O The Morning de 07/01/2022 (15:30 em dois jogos e "under lights" nos outros dois) mostra o ogol convertido errado em 3 de 4.
+- Prova 2011/12: o ogol põe uma hora só em todos os 132 jogos (18:30 local até meados de outubro de 2011, 19:30 depois), em campos de várias cidades. Nenhuma fonte achada dá a hora desses jogos.
+- Números: 176 jogos com hora antes (132 de 2011/12 e 44 de 2021), 0 depois. Só a coluna hora do partidas.csv mudou.
+- Código: coleta/sri-1/fontes.py, função ogol (hora=None, com o comentário da prova). A hora volta quando houver fonte com a hora local conferida.
+- A liga não está no banco: não precisa recarregar.
+
+**Ao agente 1:** recarregar `qat-1` (a única das 17 que está no banco); as outras entram com a hora certa na primeira carga. **À revisão:** na 1ª revisão destas ligas, a hora já está na hora local (ou vazia, com o motivo).

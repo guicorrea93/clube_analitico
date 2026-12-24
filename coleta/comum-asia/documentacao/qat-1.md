@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 3606 (3606 com placar); **gols:** 11201; **gols com autor:** 1950 (17%); **cartões:** 0.
 - **Clubes:** 20; **artilheiros:** 4 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 62 edições; **tabelas publicadas guardadas para conferência:** 370 linhas.
-- **No banco:** sim; **último commit do pacote:** c32d822f.
+- **No banco:** sim; **último commit do pacote:** 258bac54.
 - **Observação da competição:** Qatar League (1963/64 em diante; não oficial até 1971/72) e Qatar Stars League (2009/10 em diante)
 
 ## 2. Edições, fontes e regras
@@ -25,7 +25,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Clubes:** 20. Nome atual, na grafia da Wikipédia em inglês, com hífen; homônimo de clube de outro país leva a cidade (Al-Ahli de Doha, Al-Arabi de Doha, Al-Oruba de Doha). Identidade (escopo, 02/12): Al-Duhail = Lekhwiya = Al-Shorta (o El Jaish, que se juntou a ele em 2017, fica separado); Qatar SC = Al-Esteqlal; Al-Gharafa = Al-Ittihad. Do agente, pelos artigos dos clubes: Al-Khor = Al-Taawun; Al-Markhiya = Al-Ittifaq; Al-Oruba ≠ Qatar SC (a fusão de 1972 com o Al-Nasour fez um clube novo; decisão do Guilherme de 15/12, D-29 a). Regras em `coleta/qat-1/clubes_qat.py`.
 
-**Regras:** placar oficial; jogo decidido fora de campo (`awd`) com o placar dado e o de campo na observação. Jogos: da RSSSF até 2007/08 e do ogol de 2008/09 em diante; o ogol e a RSSSF são casados pelo par de clubes e pela data mais perto (o par se repete nos três turnos de 2004/05 a 2008/09); onde os dois discordam, fica o placar que fecha a tabela da RSSSF, e a data da RSSSF quando a do ogol é a do dia seguinte. Correções com prova em `coleta/qat-1/explicacoes.py`. Jogos de desempate: o do título de 1979/80 (Al-Sadd 1-0 Al-Arabi) e o do rebaixamento de 2010/11 (Al-Ahli 1-0 Al-Siliya), em fases próprias. Classificação: a tabela da RSSSF, com o campeão em cima. Pontos por vitória tirados da tabela: 2 até 1991/92 e 3 de 1995/96 em diante; diferenças em `ajuste_pontos`. Rebaixado: o marcado na tabela da RSSSF (e o perdedor do desempate). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+**Regras:** placar oficial; jogo decidido fora de campo (`awd`) com o placar dado e o de campo na observação. Jogos: da RSSSF até 2007/08 e do ogol de 2008/09 em diante; o ogol e a RSSSF são casados pelo par de clubes e pela data mais perto (o par se repete nos três turnos de 2004/05 a 2008/09); onde os dois discordam, fica o placar que fecha a tabela da RSSSF, e a data da RSSSF quando a do ogol é a do dia seguinte. Correções com prova em `coleta/qat-1/explicacoes.py`. Jogos de desempate: o do título de 1979/80 (Al-Sadd 1-0 Al-Arabi) e o do rebaixamento de 2010/11 (Al-Ahli 1-0 Al-Siliya), em fases próprias. Classificação: a tabela da RSSSF, com o campeão em cima. Pontos por vitória tirados da tabela: 2 até 1991/92 e 3 de 1995/96 em diante; diferenças em `ajuste_pontos`. Rebaixado: o marcado na tabela da RSSSF (e o perdedor do desempate). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor. Hora: a do Catar (o ogol dá a de Brasília; conferida com o transfermarkt, 95% iguais em UTC).
 
 ## 3. Conferência
 
@@ -46,7 +46,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 9 | 1 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 161 | 92% | 0% | 99% | 0% | 0% | 0% | 40% | 0.0 |
-| 2000s | 10 | 1131 | 100% | 17% | 100% | 0% | 0% | 0% | 51% | 0.0 |
+| 2000s | 10 | 1131 | 100% | 12% | 100% | 0% | 0% | 0% | 51% | 0.0 |
 | 2010s | 10 | 1521 | 100% | 84% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 792 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 

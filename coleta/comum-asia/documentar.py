@@ -1031,7 +1031,7 @@ def main() -> None:
     no_banco = {r[0] for r in con.execute("select slug from competicao")}
     commits = {}
     for slug in LIGAS:
-        r = subprocess.run(["git", "log", "-1", "--format=%h", "--", f"data/coleta/{slug}/pacote"], cwd=RAIZ,
+        r = subprocess.run(["git", "log", "-1", "--format=%h", "--abbrev=8", "--", f"data/coleta/{slug}/pacote"], cwd=RAIZ,
                            capture_output=True, text=True)
         commits[slug] = r.stdout.strip()
     resumos = []

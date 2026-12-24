@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 2944 (2941 com placar); **gols:** 8925; **gols com autor:** 1415 (16%); **cartões:** 0.
 - **Clubes:** 56; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 35 edições; **tabelas publicadas guardadas para conferência:** 417 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 7b354562.
+- **No banco:** ainda não; **último commit do pacote:** 85890856.
 - **Observação da competição:** Higher League (Ligai Olii Tojikiston), a liga nacional desde a independência, em 1992; o campeonato da RSS Tajique (1937 a 1991), uma liga regional sem os clubes das divisões soviéticas, não entra
 
 ## 2. Edições, fontes e regras
@@ -44,7 +44,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 8 | 135 | 30% | 0% | 93% | 0% | 0% | 0% | 2% | 0.0 |
 | 2000s | 10 | 836 | 63% | 0% | 69% | 0% | 0% | 6% | 17% | 0.0 |
-| 2010s | 10 | 1132 | 100% | 19% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 10 | 1132 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 7 | 841 | 100% | 0% | 100% | 0% | 0% | 25% | 42% | 0.0 |
 
 Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.

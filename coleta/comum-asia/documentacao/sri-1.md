@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 2152 (2150 com placar); **gols:** 6337; **gols com autor:** 140 (2%); **cartões:** 0.
 - **Clubes:** 50; **artilheiros:** 10 edições com artilheiro (10 linhas, com empates).
 - **Classificação final:** 25 edições; **tabelas publicadas guardadas para conferência:** 363 linhas.
-- **No banco:** ainda não; **último commit do pacote:** c7c8569f.
+- **No banco:** ainda não; **último commit do pacote:** 83abe51d.
 - **Observação da competição:** a 1ª divisão do Sri Lanka de 1985 a 2021/22: as 35 edições da lista de campeões da RSSSF (Colombo Football League 1985-1988, Bristol League 1989-1998/99, Premier League 1999/00-2008/09, Champions League 2009/10-2018/19, Super League 2021); os anos antigos só com o campeão ou com parte da tabela; a Super League de 2026 entra quando acabar
 
 ## 2. Edições, fontes e regras
@@ -45,8 +45,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 5 | 20 | 10% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 11 | 48 | 19% | 0% | 50% | 0% | 0% | 0% | 1% | 0.0 |
 | 2000s | 10 | 871 | 69% | 0% | 95% | 0% | 0% | 0% | 1% | 0.0 |
-| 2010s | 8 | 1168 | 99% | 11% | 99% | 0% | 0% | 0% | 1% | 0.0 |
-| 2020s | 1 | 45 | 100% | 98% | 100% | 0% | 0% | 0% | 72% | 0.0 |
+| 2010s | 8 | 1168 | 99% | 0% | 99% | 0% | 0% | 0% | 1% | 0.0 |
+| 2020s | 1 | 45 | 100% | 0% | 100% | 0% | 0% | 0% | 72% | 0.0 |
 
 Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.
 

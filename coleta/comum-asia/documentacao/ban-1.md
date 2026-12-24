@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 3232 (3223 com placar); **gols:** 9378; **gols com autor:** 2878 (31%); **cartões:** 0.
 - **Clubes:** 55; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 43 edições; **tabelas publicadas guardadas para conferência:** 538 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 33a0b02e.
+- **No banco:** ainda não; **último commit do pacote:** 830184ef.
 - **Observação da competição:** a liga de Dhaka de 1948 a 2005 (Dhaka First Division League até 1991/92, Dhaka Premier Division League de 1993 em diante; a 1ª divisão do país, com os anos do Paquistão Oriental) e a liga nacional desde 2007 (B.League, Bangladesh League, Bangladesh Premier League, Bangladesh Football League): a contagem oficial de 69 títulos; de 1949 a 1983 quase só os campeões
 
 ## 2. Edições, fontes e regras
@@ -49,7 +49,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 10 | 1 | 100% | 0% | 0% | 0% | 0% | 0% | 100% | 0.0 |
 | 1990s | 7 | 180 | 34% | 0% | 41% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 8 | 700 | 99% | 0% | 99% | 0% | 0% | 0% | 37% | 0.0 |
-| 2010s | 8 | 869 | 100% | 15% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 8 | 869 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 7 | 704 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 5115 (5115 com placar); **gols:** 13232; **gols com autor:** 3008 (23%); **cartões:** 0.
 - **Clubes:** 43; **artilheiros:** 16 edições com artilheiro (17 linhas, com empates).
 - **Classificação final:** 41 edições; **tabelas publicadas guardadas para conferência:** 563 linhas.
-- **No banco:** ainda não; **último commit do pacote:** fb443c91.
+- **No banco:** ainda não; **último commit do pacote:** 065d7562.
 - **Observação da competição:** liga nacional desde 1933/34 (a Edmond Rubeiz Cup, em mata-mata; depois Lebanese Premier League), com muitos anos sem campeonato (a guerra civil de 1975 a 1987); de 1934/35 a 1972/73 só os campeões; 2000/01 (anulada) e 2019/20 (cancelada) sem campeão
 
 ## 2. Edições, fontes e regras

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 3740 (3664 com placar); **gols:** 11031; **gols com autor:** 2091 (19%); **cartões:** 0.
 - **Clubes:** 33; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 34 edições; **tabelas publicadas guardadas para conferência:** 332 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 71005a9e.
+- **No banco:** ainda não; **último commit do pacote:** e8721530.
 - **Observação da competição:** Ýokary Liga (Türkmenistan 1. Toparlar), a liga nacional desde a independência, em 1992; o campeonato da RSS Turcomena (1937/38 a 1991), uma liga regional sem os clubes das divisões soviéticas, não entra
 
 ## 2. Edições, fontes e regras
@@ -44,7 +44,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 7 | 561 | 0% | 0% | 21% | 0% | 0% | 0% | 6% | 0.0 |
 | 2000s | 10 | 937 | 72% | 0% | 98% | 0% | 0% | 1% | 49% | 0.0 |
-| 2010s | 10 | 1502 | 88% | 2% | 88% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 10 | 1502 | 88% | 0% | 88% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 7 | 740 | 100% | 0% | 100% | 0% | 0% | 0% | 30% | 0.0 |
 
 Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.

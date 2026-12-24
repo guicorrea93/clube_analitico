@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 1411 (1411 com placar); **gols:** 4871; **gols com autor:** 1772 (36%); **cartões:** 30.
 - **Clubes:** 38; **artilheiros:** 6 edições com artilheiro (7 linhas, com empates).
 - **Classificação final:** 24 edições; **tabelas publicadas guardadas para conferência:** 264 linhas.
-- **No banco:** ainda não; **último commit do pacote:** c2d2801a.
+- **No banco:** ainda não; **último commit do pacote:** 6cb7caec.
 - **Observação da competição:** liga nacional desde 2000: Dhivehi League (2000-2014; até 2008 a fase classificatória do playoff nacional, o National Championship / President's Cup) e Dhivehi Premier League (desde 2015); 2024 e 2025 sem campeonato; o National Championship (1946-2005) e a President's Cup não entram
 
 ## 2. Edições, fontes e regras
@@ -68,7 +68,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 2000s | 10 | 401 | 100% | 0% | 84% | 0% | 0% | 0% | 69% | 0.0 |
 | 2010s | 10 | 724 | 100% | 0% | 100% | 0% | 0% | 0% | 11% | 0.0 |
-| 2020s | 4 | 286 | 97% | 31% | 100% | 0% | 0% | 0% | 50% | 0.0 |
+| 2020s | 4 | 286 | 97% | 25% | 100% | 0% | 0% | 0% | 50% | 0.0 |
 
 Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.
 
