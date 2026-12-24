@@ -298,6 +298,8 @@ def classificacao_rodada(temporada: str, fase: str, ps: list, e: dict, ultima: b
 
 def normalizar_especial(e: str) -> str:
     e = (e or "").lower()
+    if e == "emp":   # empate de placar desconhecido (revisão de 23/12, item 1; "emp" como na África, RC5-084)
+        return "emp"
     return "awd" if e in ("awd", "dns") or e.startswith("w") or "wo" in e else "n/p" if e in ("n/p", "canc") else "abd" if e == "abd" else ""
 
 

@@ -2058,7 +2058,6 @@ como na RSSSF.
 
 - tabela publicada x jogos — Primeira fase / -: Corinthians tabela [12, 7, 2, 3, 19, 11] jogos [12, 7, 2, 3, 19, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Palmeiras x Corinthians, ogol 2022-03-17); fica a do ogol
-- jogo só no ogol, incluído em Second Phase - Fase Quartas-de-final: Corinthians 1-1 Guarani (2022-03-24)
 - jogo do Troféu do Interior no ogol (torneio à parte), fica de fora: Mirassol 0-1 EC Água Santa (2022-03-25)
 - jogo do Troféu do Interior no ogol (torneio à parte), fica de fora: Ferroviária-SP 1-1 Inter de Limeira (2022-03-26)
 - jogo do Troféu do Interior no ogol (torneio à parte), fica de fora: Botafogo-SP 3-0 Inter de Limeira (2022-03-28)

@@ -3354,3 +3354,89 @@ escopo: ano com página entra pela página):
 5. **Acreano:** a de 2025 não existe.
 
 Teste de carga OK: bra-se-1, bra-ms-1, bra-rr-1 e bra-pi-1; nenhum clube novo. **Agente 1:** recarregar essas quatro.
+
+
+## Parecer da revisão de 23/12 (13 estaduais), parte 1: código comum, itens 1 e 4 — 24/12/2026
+
+Do parecer de 23/12 (`docs/revisao/bra-<uf>-1.md`), os itens 1 (linhas com placar que somem) e 4 (pênaltis e prorrogação
+entre parênteses), nos 27 estaduais. Os itens 2, 3 e 5 a 9, os altos e as decisões D-176 a D-194 vêm nas próximas partes.
+Regras novas no `coleta/comum/COMECE-AQUI.md`, seção 6, "Linhas que o leitor não lê".
+
+1. **A coleta para em toda linha com cara de jogo que não lê** (`rsssf.NAO_LIDOS`, `rsssf.parar_se_perdeu`, nos 27
+   `rsssf_<uf>1.ler`). Saídas possíveis:
+   - a linha é lida, por uma regra comum ou por uma correção em `_POR_PAGINA`;
+   - a linha fica marcada em `NAO_E_JOGO`, com o motivo;
+   - a linha não precisa de nada: repete jogos lidos ou é frase do texto.
+   Nos anos de `FUTEBOL_NACIONAL` a parada não vale. As 27 páginas passam.
+2. **Resultado sem placar e W.O.** (BRPB1-002, BRPB1-011, BRRO1-001, BRDF1-001, RC5-147):
+   - "[X won]" vira vitória de placar desconhecido (o modelo do Mineiro);
+   - "[Tie]" e "X drew Y" viram `emp`, empate sem placar, como na África (RC5-084);
+   - "bt" vira vitória de placar desconhecido;
+   - "W0-0", "WO x 0" e "X WO Y" viram W.O.;
+   - "1-WO" dá a vitória ao lado do 1 (corrigidos 11 W.O. do PB em 1936-1937, RN em 1943, 1951 e 1981, RS em 1926 e
+     1928, e AL em 1940; o RS e o AL foram conferidos pelas páginas);
+   - pontos dados fora de campo viram vitória sem gols de quem ganhou os pontos, com o placar de campo na observação
+     (D-15).
+   PB 1932: o vice agora é o Internacional, pela tabela da página (BRPB1-001, alto); 1931 tem o desempate do 2º lugar.
+3. **Pênaltis e prorrogação** (BRRO1-002, BRDF1-006, BRRR1-001, BRAC1-005, BRPI1-003, BRPI1-004):
+   - formas agora lidas: "(pen. 5-6)", "(pks 6-7)", "(4-2 pen)", "3-5 pen", "P.K.: 2-3", "P.K." na linha de baixo e
+     "(3-2 on penalty shoots)";
+   - a prorrogação, em "(aet 1-0)", "(1-0 aet)" e "[Pro 2-0]", entra no placar como gols da prorrogação;
+   - PI 2005: o "[aet 2-4]" é o placar depois da prorrogação, e fica Ríver 4-2, como o ogol;
+   - os nove placares do BRPI1-003 batem com os da revisão;
+   - **conferir:** PI 2009 (Comercial 1-3 Oeiras) e SC 2009 (Avaí 6-1 Chapecoense na volta da final, "(aet 3-0)").
+4. **Achados que a revisão não tinha visto** (a parada mostrou):
+   - **Catarinense:**
+     - 1936 tinha 3 jogos do campeonato da ACD, que não é oficial; cortado, como em 1935;
+     - 1951-1953, 1937, 1938, 1942 e 1992 tinham jogos em colunas que o leitor não lia. Em 1952 só a final estava no
+       pacote; em 1938, só 1 jogo da série CIP x Avaí;
+     - 1999: faltava a volta da final (Figueirense 2-1 Avaí, o título).
+   - **Paraense 2006:** faltava a final do 1º turno (Remo 0-0 Paysandu, Paysandu nos pênaltis). A data saiu errada pela
+     junção com o ogol (item 6).
+   - **Paranaense:**
+     - 1960: faltavam os três jogos da final estadual (Coritiba x Mandaguari);
+     - 1932: as datas de janeiro e fevereiro passam a 1933;
+     - 1959: jogos da fase final;
+     - 1963-1964: pontos dados fora de campo;
+     - a liga de Ponta Grossa de 1929 fica fora, como estava.
+   - **Carioca, W.O. no ar com o vencedor trocado:**
+     - 1907: Fluminense x Internacional;
+     - 1912: Flamengo x Bangu e Rio Cricket x Mangueira.
+     Nesses anos o "WO" marca quem faltou ("O Bangu não compareceu").
+   - **Carioca, outras correções:**
+     - nove jogos com pontos dados fora de campo contavam com o placar de campo (1928, 1931, 1933, 1935, 1938, 1945,
+       1946 e 1971);
+     - entraram 13 jogos que faltavam (1906, 1909, 1910, 1912, 1915, 1923, 1931, 1933 e 1935);
+     - a nota que continua na coluna da direita engolia jogos (`NOTA_EM_COLUNA`);
+     - 1915 passa a sair pela página, com os turnos dela;
+     - 1911: os que faltavam são do Seletivo e do Botafogo, que abandonou, e ficam fora.
+   - **Sergipano 1956:** "Aracaju}" fazia a nota engolir o título, e a final saía como "Fase regional".
+   - **Piauiense 1973:** a final tem o W.O. do Ríver e os pênaltis do 0-0.
+   - **Baiano 2018:** o Ba-Vi de 18/02 faltava (pontos ao Bahia, D-15).
+   - **Outros jogos que faltavam:** CE 1996 (2 jogos da 2ª fase, colados aos pênaltis), PE 1929, PE 1985 (desempate dado
+     no tribunal), MA 1972-1973 (desempates), GO 1998 (a série Itumbiara x Goiás), MS 1988, RN 1950 (W.O. contra o
+     Potiguar), RN 1987, RN 1990, BA 1964 e vários W.O. contra o Flamengo do Recife (PE).
+   - **Clubes novos:** só dois, ambos no Catarinense, com cidade pela página: Barriga Verde (Laguna) e Dom Pedro II
+     (Corupá). "Third" e "GREMIO FBPA" eram falsos e saíram do cadastro (o GREMIO FBPA é o Grêmio).
+5. **Jogos por estado** (antes → agora):
+
+| Estado | Jogos | Estado | Jogos |
+|---|---|---|---|
+| SP | 21.849 → 21.849 | PE | 9.314 → 9.330 |
+| RJ | 14.074 → 14.087 | AL | 3.920 → 3.928 |
+| MG | 11.518 → 11.518 | PA | 4.659 → 4.662 |
+| RS | 12.869 → 12.887 | MT | 4.019 → 4.027 |
+| PR | 14.505 → 14.560 | AM | 3.755 → 3.755 |
+| CE | 8.596 → 8.605 | RN | 5.725 → 5.740 |
+| GO | 8.745 → 8.752 | PB | 7.779 → 7.844 |
+| SC | 10.324 → 10.376 | MA | 4.580 → 4.600 |
+| BA | 8.610 → 8.637 | SE | 7.119 → 7.182 |
+| DF | 4.090 → 4.102 | RR | 1.000 → 1.011 |
+| MS | 3.515 → 3.520 | RO | 2.097 → 2.105 |
+| PI | 3.649 → 3.658 | AC | 1.764 → 1.764 |
+| ES | 5.519 → 5.527 | TO | 1.874 → 1.874 |
+| AP | 1.371 → 1.376 | | |
+
+   Série C, Série D, Copa do Brasil e A2 (o mesmo leitor) não mudam. Teste de carga OK nos 27.
+
+**Agente 1:** recarregar os 27 estaduais. **Revisão:** os ids acima ficam para reconferir com as próximas partes.

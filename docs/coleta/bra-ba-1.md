@@ -27,14 +27,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1911 | RSSSF | 5 | 20 (0) | 71 | 0 | 0 / 2 | Sport Club Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1912 | RSSSF | 5 | 13 (0) | 34 | 0 | 0 / 2 | Santos Dumont | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1913 | RSSSF | 4 | 12 (0) | 32 | 0 | 2 / 0 | Fluminense de Salvador | RSSSF (classificação geral publicada) |
-| 1914 | RSSSF | 5 | 18 (0) | 27 | 0 | 0 / 1 | Internacional de Cricket | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1915 | RSSSF | 5 | 17 (0) | 38 | 0 | 0 / 1 | Fluminense de Salvador | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1914 | RSSSF | 5 | 19 (0) | 27 | 0 | 0 / 1 | Internacional de Cricket | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1915 | RSSSF | 5 | 20 (0) | 38 | 0 | 1 / 0 | Fluminense de Salvador | RSSSF (classificação geral publicada) |
 | 1916 | RSSSF | 5 | 20 (0) | 62 | 0 | 1 / 0 | República-BA | RSSSF (classificação geral publicada) |
-| 1917 | RSSSF | 6 | 26 (0) | 59 | 0 | 0 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1918 | RSSSF | 5 | 18 (0) | 66 | 0 | 0 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1919 | RSSSF | 6 | 31 (0) | 90 | 0 | 0 / 1 | Botafogo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1920 | RSSSF | 12 | 65 (0) | 231 | 0 | 1 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1921 | RSSSF | 12 | 64 (0) | 231 | 0 | 0 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1917 | RSSSF | 6 | 30 (0) | 59 | 0 | 1 / 0 | Ypiranga-BA | RSSSF (classificação geral publicada) |
+| 1918 | RSSSF | 5 | 20 (0) | 66 | 0 | 1 / 0 | Ypiranga-BA | RSSSF (classificação geral publicada) |
+| 1919 | RSSSF | 6 | 32 (0) | 90 | 0 | 1 / 0 | Botafogo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1920 | RSSSF | 12 | 69 (0) | 231 | 0 | 1 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1921 | RSSSF | 12 | 66 (0) | 231 | 0 | 0 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1922 | RSSSF | 7 | 42 (0) | 154 | 34 | 0 / 0 | Botafogo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1923 | RSSSF | 11 | 57 (0) | 169 | 0 | 0 / 0 | Botafogo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1924 | RSSSF | 9 | 76 (0) | 303 | 6 | 0 / 0 | AA da Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -49,8 +49,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1933 | RSSSF | 8 | 43 (0) | 232 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1934 | RSSSF | 7 | 42 (0) | 205 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1935 | RSSSF | 8 | 56 (0) | 277 | 0 | 0 / 0 | Botafogo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1936 | RSSSF | 7 | 39 (0) | 205 | 0 | 0 / 1 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1937 | RSSSF | 5 | 29 (0) | 126 | 0 | 0 / 1 | Galícia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1936 | RSSSF | 7 | 42 (0) | 205 | 0 | 1 / 0 | Bahia | RSSSF (classificação geral publicada) |
+| 1937 | RSSSF | 5 | 30 (0) | 126 | 0 | 1 / 0 | Galícia | RSSSF (classificação geral publicada) |
 | 1938 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1939 | RSSSF | 5 | 30 (0) | 168 | 164 | 1 / 0 | Ypiranga-BA | RSSSF (classificação geral publicada) |
 | 1940 | RSSSF | 5 | 21 (0) | 116 | 0 | 1 / 0 | Bahia | RSSSF (classificação geral publicada) |
@@ -77,11 +77,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1961 | RSSSF | 9 | 32 (0) | 78 | 11 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1962 | RSSSF | 9 | 43 (0) | 115 | 33 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1963 | RSSSF | 9 | 37 (0) | 83 | 5 | 0 / 0 | Fluminense-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1964 | RSSSF | 9 | 66 (0) | 196 | 0 | 0 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1964 | RSSSF | 9 | 67 (0) | 196 | 0 | 0 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1965 | RSSSF | 9 | 67 (0) | 177 | 0 | 3 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1966 | RSSSF | 11 | 76 (0) | 231 | 0 | 3 / 0 | Leônico-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1967 | RSSSF | 14 | 186 (0) | 445 | 0 | 0 / 4 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1968 | RSSSF | 14 | 137 (0) | 315 | 0 | 4 / 2 | Galícia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1967 | RSSSF | 14 | 187 (0) | 445 | 0 | 2 / 2 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1968 | RSSSF | 14 | 138 (0) | 315 | 0 | 4 / 2 | Galícia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1969 | RSSSF | 16 | 202 (0) | 533 | 45 | 0 / 0 | Fluminense-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1970 | RSSSF | 16 | 129 (0) | 305 | 30 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1971 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -89,9 +89,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1973 | RSSSF | 13 | 146 (0) | 299 | 0 | 5 / 2 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1975 | RSSSF | 10 | 103 (0) | 215 | 0 | 4 / 1 | Bahia | RSSSF (classificação geral publicada) |
-| 1976 | RSSSF | 12 | 156 (0) | 396 | 0 | 4 / 9 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF | 12 | 157 (0) | 398 | 0 | 4 / 9 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF | 12 | 172 (0) | 405 | 0 | 4 / 8 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1978 | RSSSF | 9 | 85 (0) | 203 | 0 | 3 / 1 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1978 | RSSSF | 9 | 86 (0) | 203 | 0 | 4 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1979 | RSSSF | 11 | 153 (0) | 345 | 0 | 2 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1980 | RSSSF | 13 | 191 (0) | 410 | 0 | 0 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 | RSSSF | 12 | 182 (0) | 442 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -131,7 +131,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2015 | RSSSF + ogol | 12 | 56 (56) | 126 | 126 | 6 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 12 | 56 (56) | 136 | 95 | 1 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 11 | 61 (61) | 156 | 156 | 4 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2018 | RSSSF + ogol | 10 | 50 (51) | 135 | 135 | 3 / 1 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2018 | RSSSF + ogol | 10 | 51 (51) | 135 | 135 | 3 / 1 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 10 | 51 (51) | 142 | 142 | 4 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 10 | 51 (51) | 141 | 141 | 4 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 10 | 51 (51) | 111 | 111 | 3 / 0 | Atlético-BA | RSSSF (classificação geral publicada) |
@@ -239,9 +239,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1914
 
-- tabela publicada x jogos — Segunda fase / -: Ypiranga-BA tabela [8, 3, 3, 2, 3, 3] jogos [7, 1, 3, 3, 2, 4] — a tabela conta 8 jogos e as fontes trazem 7
+- tabela publicada x jogos — Segunda fase / -: Ypiranga-BA tabela [8, 3, 3, 2, 3, 3] jogos [8, 2, 3, 3, 2, 4] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Sul América-BA tabela [8, 2, 1, 5, 6, 9] jogos [7, 3, 0, 4, 6, 7] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — Segunda fase / -: Brasileiro tabela [8, 0, 0, 8, 3, 11] jogos [8, 0, 1, 7, 4, 12] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Segunda fase / -: Brasileiro tabela [8, 0, 0, 8, 3, 11] jogos [9, 0, 1, 8, 4, 12] — a tabela conta 8 jogos e as fontes trazem 9
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Brasileiro
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Internacional
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sul América
@@ -251,10 +251,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1915
 
-- tabela publicada x jogos — Segunda fase / -: Fluminense de Salvador tabela [8, 6, 1, 1, 11, 5] jogos [7, 5, 1, 1, 11, 5] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — Segunda fase / -: Internacional de Cricket tabela [8, 4, 0, 4, 8, 13] jogos [7, 3, 0, 4, 8, 13] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — Segunda fase / -: Sul América-BA tabela [8, 3, 1, 4, 8, 11] jogos [7, 2, 1, 4, 8, 11] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — Segunda fase / -: Guarany-BA tabela [8, 0, 0, 8, 0, 5] jogos [5, 0, 0, 5, 0, 5] — a tabela conta 8 jogos e as fontes trazem 5
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guarany
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Internacional
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sul América
@@ -275,12 +271,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1917
 
-- tabela publicada x jogos — Segunda fase / -: Ypiranga-BA tabela [10, 8, 2, 0, 9, 1] jogos [8, 6, 2, 0, 9, 1] — a tabela conta 10 jogos e as fontes trazem 8
-- tabela publicada x jogos — Segunda fase / -: Fluminense de Salvador tabela [10, 4, 3, 3, 9, 8] jogos [9, 3, 3, 3, 9, 8] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — Segunda fase / -: Botafogo-BA tabela [10, 3, 4, 3, 14, 11] jogos [9, 3, 4, 2, 14, 11] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — Segunda fase / -: República-BA tabela [10, 3, 3, 4, 12, 9] jogos [9, 3, 3, 3, 12, 9] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — Segunda fase / -: Internacional de Cricket tabela [10, 2, 5, 3, 9, 11] jogos [9, 1, 5, 3, 9, 11] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — Segunda fase / -: Sul América-BA tabela [10, 1, 1, 8, 6, 19] jogos [8, 1, 1, 6, 6, 19] — a tabela conta 10 jogos e as fontes trazem 8
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Internacional
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): República
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sul América
@@ -291,10 +281,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1918
 
-- tabela publicada x jogos — Segunda fase / -: Ypiranga-BA tabela [8, 8, 0, 0, 21, 7] jogos [7, 7, 0, 0, 21, 7] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — Segunda fase / -: Botafogo-BA tabela [8, 4, 1, 3, 20, 10] jogos [7, 4, 1, 2, 20, 10] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — Segunda fase / -: Fluminense de Salvador tabela [8, 4, 1, 3, 9, 7] jogos [7, 3, 1, 3, 9, 7] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — Segunda fase / -: Sul América-BA tabela [8, 3, 0, 5, 10, 15] jogos [7, 3, 0, 4, 10, 15] — a tabela conta 8 jogos e as fontes trazem 7
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Internacional
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sul América
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional de Cricket)
@@ -302,8 +288,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1919
 
-- tabela publicada x jogos — Segunda fase / -: Fluminense de Salvador tabela [10, 8, 1, 1, 20, 6] jogos [9, 7, 1, 1, 20, 6] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — Segunda fase / -: Ypiranga-BA tabela [10, 5, 1, 4, 17, 8] jogos [9, 5, 1, 3, 17, 8] — a tabela conta 10 jogos e as fontes trazem 9
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Internacional
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sul América
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional de Cricket)
@@ -311,14 +295,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1920
 
-- tabela publicada x jogos — Fase única / -: Fluminense de Salvador tabela [11, 9, 1, 1, 44, 5] jogos [10, 9, 1, 0, 44, 5] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase única / -: Santa Cruz-BA tabela [11, 7, 2, 2, 21, 15] jogos [10, 6, 2, 2, 21, 15] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase única / -: Botafogo-BA tabela [11, 5, 3, 3, 13, 15] jogos [10, 4, 3, 3, 13, 15] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase única / -: Vitória tabela [11, 3, 2, 6, 19, 18] jogos [10, 3, 2, 5, 19, 18] — a tabela conta 11 jogos e as fontes trazem 10
 - tabela publicada x jogos — Fase única / -: Yankee tabela [11, 3, 2, 6, 14, 27] jogos [11, 2, 2, 7, 11, 30] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Sul América-BA tabela [11, 2, 4, 5, 3, 16] jogos [10, 1, 4, 5, 3, 16] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase única / -: Internacional de Cricket tabela [11, 0, 3, 8, 4, 21] jogos [10, 1, 3, 6, 7, 18] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase única / -: Itapagipe tabela [11, 1, 0, 10, 4, 39] jogos [9, 0, 0, 9, 4, 39] — a tabela conta 11 jogos e as fontes trazem 9
+- tabela publicada x jogos — Fase única / -: Internacional de Cricket tabela [11, 0, 3, 8, 4, 21] jogos [11, 1, 3, 7, 7, 18] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bahiano de Tênis
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Internacional
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Itapagipe
@@ -338,10 +316,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1921
 
-- tabela publicada x jogos — Fase única / -: AA da Bahia tabela [11, 10, 0, 1, 41, 6] jogos [10, 9, 0, 1, 41, 6] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase única / -: Botafogo-BA tabela [11, 7, 1, 3, 20, 11] jogos [10, 7, 1, 2, 20, 11] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase única / -: São Bento-BA tabela [11, 4, 2, 5, 13, 25] jogos [10, 3, 2, 5, 13, 25] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase única / -: Sul América-BA tabela [11, 1, 1, 9, 10, 31] jogos [10, 0, 1, 9, 5, 36] — a tabela conta 11 jogos e as fontes trazem 10
+- tabela publicada x jogos — Fase única / -: Sul América-BA tabela [11, 1, 1, 9, 10, 31] jogos [11, 0, 1, 10, 5, 36] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: Internacional de Cricket tabela [11, 1, 1, 9, 16, 39] jogos [11, 2, 1, 8, 21, 34] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bahiano de Tênis
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Internacional
@@ -522,10 +497,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1936
 
-- tabela publicada x jogos — Fase única / -: Galícia tabela [12, 7, 3, 2, 22, 15] jogos [11, 6, 3, 2, 22, 15] — a tabela conta 12 jogos e as fontes trazem 11
-- tabela publicada x jogos — Fase única / -: Botafogo-BA tabela [12, 6, 2, 4, 35, 22] jogos [11, 5, 2, 4, 35, 22] — a tabela conta 12 jogos e as fontes trazem 11
-- tabela publicada x jogos — Fase única / -: Vitória tabela [12, 4, 1, 7, 34, 22] jogos [9, 4, 1, 4, 34, 22] — a tabela conta 12 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase única / -: Fluminense de Salvador tabela [12, 1, 2, 9, 12, 53] jogos [11, 0, 2, 9, 12, 53] — a tabela conta 12 jogos e as fontes trazem 11
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bahia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Brasil
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Galícia
@@ -537,8 +508,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1937
 
-- tabela publicada x jogos — Fase única / -: Galícia tabela [12, 11, 0, 1, 34, 10] jogos [11, 10, 0, 1, 34, 10] — a tabela conta 12 jogos e as fontes trazem 11
-- tabela publicada x jogos — Fase única / -: Botafogo-BA tabela [11, 4, 0, 7, 20, 23] jogos [10, 4, 0, 6, 20, 23] — a tabela conta 11 jogos e as fontes trazem 10
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bahia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Galícia
 - Bahia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bahia)
@@ -928,6 +897,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1964
 
 - tabela publicada x jogos — 1º Turno / -: Leônico-BA tabela [8, 5, 1, 2, 16, 14] jogos [8, 5, 1, 2, 16, 11] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 1º Turno / -: Ypiranga-BA tabela [7, 3, 3, 1, 13, 3] jogos [8, 3, 3, 2, 13, 3] — a tabela conta 7 jogos e as fontes trazem 8
+- tabela publicada x jogos — 1º Turno / -: Galícia tabela [7, 3, 1, 3, 14, 11] jogos [8, 4, 1, 3, 14, 11] — a tabela conta 7 jogos e as fontes trazem 8
 - tabela publicada x jogos — 1º Turno / -: Guarany-BA tabela [8, 1, 0, 7, 8, 35] jogos [8, 1, 0, 7, 6, 35] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bahia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Galícia
@@ -983,8 +954,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 1º Turno / -: Conquista 1967 tabela [13, 5, 3, 5, 20, 16] jogos [13, 5, 3, 5, 20, 17] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 1º Turno / -: Bahia de Feira tabela [13, 3, 5, 5, 17, 15] jogos [13, 3, 5, 5, 13, 14] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 1º Turno / -: Ypiranga-BA tabela [13, 2, 2, 9, 13, 27] jogos [13, 2, 2, 9, 11, 27] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — *mando de campo invertido por decisão dos clubes / -: São Cristóvão-BA tabela [13, 3, 6, 4, 11, 18] jogos [12, 2, 6, 4, 11, 18] — a tabela conta 13 jogos e as fontes trazem 12
-- tabela publicada x jogos — *mando de campo invertido por decisão dos clubes / -: Vitória de Ilhéus tabela [13, 1, 5, 7, 10, 21] jogos [12, 1, 5, 6, 10, 21] — a tabela conta 13 jogos e as fontes trazem 12
 - tabela publicada x jogos — Final / -: Fluminense-BA tabela [26, 15, 8, 3, 39, 14] jogos [26, 15, 8, 3, 44, 14] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Final / -: Conquista 1967 tabela [25, 8, 5, 12, 30, 30] jogos [25, 8, 5, 12, 30, 31] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Final / -: Vitória tabela [26, 6, 8, 12, 24, 34] jogos [26, 9, 9, 8, 25, 26] — há jogo do clube sem conferência no ogol
@@ -1012,7 +981,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1968
 
 - tabela publicada x jogos — Segunda fase / CHAVE B 2º Turno: Flamengo-BA tabela [12, 3, 6, 3, 10, 14] jogos [6, 0, 5, 1, 4, 7] — a tabela conta 12 jogos e as fontes trazem 6
-- tabela publicada x jogos — Fase final / -: Flamengo-BA tabela [12, 3, 6, 3, 10, 14] jogos [11, 2, 6, 3, 11, 15] — a tabela conta 12 jogos e as fontes trazem 11
+- tabela publicada x jogos — Fase final / -: Flamengo-BA tabela [12, 3, 6, 3, 10, 14] jogos [12, 2, 6, 4, 11, 15] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bahia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bahia de Feira
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Flamengo
@@ -1178,14 +1147,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 1º Turno - Fase final / -: Leônico-BA tabela [3, 0, 1, 2, 2, 5] jogos [25, 5, 6, 14, 23, 44] — a tabela conta 3 jogos e as fontes trazem 25
 - tabela publicada x jogos — 2º Turno - Final / -: Bahia tabela [3, 3, 0, 0, 5, 1] jogos [36, 27, 6, 3, 92, 14] — a tabela conta 3 jogos e as fontes trazem 36
 - tabela publicada x jogos — 2º Turno - Final / -: Vitória tabela [3, 2, 0, 1, 7, 6] jogos [36, 23, 8, 5, 77, 22] — a tabela conta 3 jogos e as fontes trazem 36
-- tabela publicada x jogos — 2º Turno - Final / -: Fluminense-BA tabela [3, 1, 0, 2, 2, 4] jogos [24, 6, 9, 9, 22, 31] — a tabela conta 3 jogos e as fontes trazem 24
+- tabela publicada x jogos — 2º Turno - Final / -: Fluminense-BA tabela [3, 1, 0, 2, 2, 4] jogos [25, 6, 9, 10, 22, 33] — a tabela conta 3 jogos e as fontes trazem 25
 - tabela publicada x jogos — 2º Turno - Final / -: Atlético-BA tabela [3, 0, 0, 3, 3, 6] jogos [34, 16, 9, 9, 49, 39] — a tabela conta 3 jogos e as fontes trazem 34
 - tabela publicada x jogos — 2º Turno - Segunda fase / Grupo A: Bahia tabela [6, 4, 1, 1, 16, 3] jogos [9, 7, 1, 1, 22, 4] — a tabela conta 6 jogos e as fontes trazem 9
 - tabela publicada x jogos — 2º Turno - Segunda fase / Grupo A: Ypiranga-BA tabela [6, 4, 1, 1, 9, 4] jogos [9, 4, 1, 4, 11, 12] — a tabela conta 6 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno - Segunda fase / Grupo A: Fluminense-BA tabela [6, 0, 3, 3, 4, 11] jogos [5, 0, 3, 2, 4, 9] — a tabela conta 6 jogos e as fontes trazem 5
 - tabela publicada x jogos — 2º Turno - Segunda fase / Grupo B: Atlético-BA tabela [6, 4, 2, 0, 6, 0] jogos [9, 5, 2, 2, 9, 6] — a tabela conta 6 jogos e as fontes trazem 9
 - tabela publicada x jogos — 2º Turno - Segunda fase / Grupo B: Vitória tabela [6, 4, 1, 1, 11, 3] jogos [9, 6, 1, 2, 17, 5] — a tabela conta 6 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno - Segunda fase / Grupo B: Galícia tabela [6, 2, 1, 3, 5, 9] jogos [5, 1, 1, 3, 3, 9] — a tabela conta 6 jogos e as fontes trazem 5
 - tabela publicada x jogos — 2º Turno - Fase final / -: Bahia tabela [3, 3, 0, 0, 6, 1] jogos [36, 27, 6, 3, 92, 14] — a tabela conta 3 jogos e as fontes trazem 36
 - tabela publicada x jogos — 2º Turno - Fase final / -: Atlético-BA tabela [3, 1, 0, 2, 3, 6] jogos [34, 16, 9, 9, 49, 39] — a tabela conta 3 jogos e as fontes trazem 34
 - tabela publicada x jogos — 2º Turno - Fase final / -: Ypiranga-BA tabela [3, 0, 0, 3, 2, 8] jogos [25, 10, 4, 11, 30, 34] — a tabela conta 3 jogos e as fontes trazem 25
@@ -1241,8 +1208,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1978
 
-- tabela publicada x jogos — 1º Turno / -: Itabuna-BA tabela [8, 4, 4, 0, 8, 5] jogos [7, 3, 4, 0, 8, 5] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — 1º Turno / -: Vitória tabela [8, 3, 1, 4, 6, 5] jogos [7, 3, 1, 3, 6, 5] — a tabela conta 8 jogos e as fontes trazem 7
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): ABB
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): BAHIA
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): ITABUNA
@@ -1258,6 +1223,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - REDENÇÃO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Redenção)
 - VITÓRIA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 - 85 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Vitória None-None Itabuna-BA
 
 ### 1979
 
@@ -1646,7 +1612,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Final / -: Poções tabela [9, 4, 3, 2, 9, 7] jogos [11, 4, 3, 4, 10, 10] — a tabela conta 9 jogos e as fontes trazem 11
 - tabela publicada x jogos — Final / -: Juazeiro tabela [9, 4, 2, 3, 16, 11] jogos [11, 4, 3, 4, 17, 15] — a tabela conta 9 jogos e as fontes trazem 11
 - tabela publicada x jogos — Final / -: Camaçari tabela [9, 3, 2, 4, 16, 17] jogos [11, 3, 3, 5, 19, 21] — a tabela conta 9 jogos e as fontes trazem 11
-- 1 jogos de repescagem contra clube de fora da divisão ficam fora (D-04): Fluminense 1-1 Galícia
+- 2 jogos de repescagem contra clube de fora da divisão ficam fora (D-04): Fluminense 1-1 Galícia; Galícia 0-0 Fluminense
 - placar diferente no ogol — Poções x Vitória (1999-05-09): RSSSF 1-2, ogol 1-1; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Bahia x Camaçari, ogol 1999-05-15); fica a do ogol
 - só na RSSSF (não achado no ogol): Vitória None-None Bahia (1999-06-13)
@@ -1759,23 +1725,16 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2007
 
-- tabela publicada x jogos — Primeira fase / -: Bahia tabela [22, 15, 5, 2, 50, 27] jogos [22, 15, 5, 2, 51, 27] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Bahia tabela [22, 15, 5, 2, 50, 27] jogos [22, 15, 5, 2, 51, 27] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Atlético-BA tabela [22, 11, 3, 8, 42, 35] jogos [22, 11, 3, 8, 42, 34] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Juazeiro tabela [22, 11, 1, 10, 33, 35] jogos [22, 11, 1, 10, 32, 35] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Juazeiro tabela [22, 11, 1, 10, 33, 35] jogos [22, 11, 1, 10, 32, 35] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Catuense tabela [22, 3, 4, 15, 19, 49] jogos [22, 3, 4, 15, 19, 50] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: Bahia tabela [22, 15, 5, 2, 50, 27] jogos [22, 15, 5, 2, 51, 27] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Bahia tabela [22, 15, 5, 2, 50, 27] jogos [22, 15, 5, 2, 51, 27] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Atlético-BA tabela [22, 11, 3, 8, 42, 35] jogos [22, 11, 3, 8, 42, 34] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Juazeiro tabela [22, 11, 1, 10, 33, 35] jogos [22, 11, 1, 10, 32, 35] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Juazeiro tabela [22, 11, 1, 10, 33, 35] jogos [22, 11, 1, 10, 32, 35] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Catuense tabela [22, 3, 4, 15, 19, 49] jogos [22, 3, 4, 15, 19, 50] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 75 jogos (ex.: Juazeiro x Ipitanga, ogol 2007-02-14); fica a do ogol
-- jogo só no ogol, incluído em FIRST STAGE:: Atlético-BA 1-1 Colo Colo-BA (2007-01-17)
-- jogo só no ogol, incluído em FIRST STAGE:: Atlético-BA 2-1 Itabuna-BA (2007-01-21)
-- jogo só no ogol, incluído em FIRST STAGE:: Atlético-BA 7-0 Ipitanga (2007-01-31)
-- jogo só no ogol, incluído em FIRST STAGE:: Atlético-BA 1-3 Bahia (2007-02-04)
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 76 jogos (ex.: Juazeiro x Ipitanga, ogol 2007-02-14); fica a do ogol
 - jogo só no ogol, incluído em FIRST STAGE:: Atlético-BA 2-3 Vitória da Conquista (2007-02-14)
-- jogo só no ogol, incluído em FIRST STAGE:: Atlético-BA 1-2 Juazeiro (2007-02-21)
-- jogo só no ogol, incluído em Final Stage: Poções 0-2 Bahia (2007-05-03)
-- jogo só no ogol, incluído em Final Stage: Poções 1-2 Vitória (2007-05-06)
 
 ### 2008
 
@@ -1855,9 +1814,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2018
 
-- tabela publicada x jogos — Primeira fase / -: Vitória tabela [9, 7, 1, 1, 19, 9] jogos [8, 7, 1, 0, 19, 6] — a tabela conta 9 jogos e as fontes trazem 8
-- tabela publicada x jogos — Primeira fase / -: Bahia tabela [9, 6, 2, 1, 21, 6] jogos [8, 5, 2, 1, 18, 6] — a tabela conta 9 jogos e as fontes trazem 8
-- W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Vitória x Bahia (2018-02-18)
+- tabela publicada x jogos — Primeira fase / -: Vitória tabela [9, 7, 1, 1, 19, 9] jogos [9, 7, 1, 1, 19, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: Bahia tabela [9, 6, 2, 1, 21, 6] jogos [9, 6, 2, 1, 18, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 
 ### 2019
 

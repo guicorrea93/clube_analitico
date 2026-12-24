@@ -1860,8 +1860,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0032,Coritiba-SE,Agnaldo,,,normal,RSSSF
 2015-0032,Confiança,Leandro Kível,,,normal,RSSSF
 2015-0032,Confiança,Leandro Kível,,,normal,RSSSF
-2015-0034,Estanciano,Da Silva,,,normal,RSSSF
-2015-0034,Lagarto,Xande,,,normal,RSSSF
+2015-0033,Estanciano,Da Silva,,,normal,RSSSF
+2015-0033,Lagarto,Xande,,,normal,RSSSF
+2015-0034,Boquinhense,Adriano,,,normal,RSSSF
 2015-0035,Itabaiana,Carlos Henrique,,,normal,RSSSF
 2015-0035,Itabaiana,Kako,,,normal,RSSSF
 2015-0035,Itabaiana,Renan,,,normal,RSSSF
@@ -1928,7 +1929,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0006,Dorense,"Alexandre ""Caça Rato""",55,,normal,RSSSF
 2016-0007,Amadense,Wesley,24,,normal,RSSSF
 2016-0008,Estanciano,Rodrigão,78,,normal,RSSSF
+2016-0009,Confiança,Danilo Bala,33,,normal,RSSSF
+2016-0009,Confiança,Warley,54,,normal,RSSSF
+2016-0009,Confiança,Diego Ceará,68,,normal,RSSSF
 2016-0010,Boca Júnior-SE,Carlinhos Arauá,68,,normal,RSSSF
+2016-0011,Guarany-SE,Robinho,55,,normal,RSSSF
+2016-0011,Guarany-SE,Robinho,76,,normal,RSSSF
+2016-0011,Guarany-SE,Geovane,61,,normal,RSSSF
 2016-0012,Confiança,Leandro Kível,45,3,normal,RSSSF
 2016-0012,Sergipe,"Marcinho ""Beija Flor""",45,,penalti,RSSSF
 2016-0013,Lagarto,Fabinho,44,,normal,RSSSF

@@ -263,10 +263,36 @@ def _grupos_pelas_tabelas(jogos: list, tabelas: list) -> None:
             x.grupo = ""
 
 
+# correções de cada página da revisão de 23/12 (item 1), com o motivo
+_POR_PAGINA: list[tuple[str, list]] = [
+    # 2022: os pênaltis das quartas (Corinthians 1-1 Guarani, 7-6 nos pênaltis) escritos depois do jogo ("Guarani -
+    # Penâltis: Corinthians 7x6 Guarani"): a linha não era lida e o pacote não tinha os pênaltis (revisão de 23/12, item 4)
+    ("sp2022.htm", [(r"^(Corinthians[ \t]+1-1[ \t]+Guarani)[ \t]+-[ \t]+Penâltis: Corinthians 7x6 Guarani[ \t]*$", r"\1  [pen 7-6]",
+                     "pênaltis depois do jogo")]),
+]
+for _arq, _lista in _POR_PAGINA:
+    rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)
+
+
+# linhas com cara de jogo que não são jogo do campeonato: a coleta para em toda linha com placar que não lê (revisão de
+# 23/12, item 1); página -> [(padrão, motivo)]
+NAO_E_JOGO: dict[str, list[tuple[str, str]]] = {
+    "sp1923.htm": [(r"^Palestra Itália WO x 0 Corinthians \(awarded 0-1\)", "o jogo está no pacote (Palmeiras 0-1 Corinthians, 16/09: "
+                    "o W.O. com o placar dado)")],
+    "sp1995.htm": [(r"^(?:São Paulo +0 x 1 Palmeiras|Mogi Mirim +1 x 0 Guarani) ", "o jogo está no pacote, com o mesmo placar")],
+    "sp2018.htm": [(r"^Ponte Preta +1-2 +Santos +\{Att", "o jogo está no pacote, com o mesmo placar")],
+    "sp2024.htm": [(r"^(?:SANTOS FUTEBOL CLUBE 1 X 0 SOCIEDADE ESPORTIVA PALMEIRAS|SOCIEDADE ESPORTIVA PALMEIRAS 2 X 0 SANTOS FUTEBOL CLUBE)",
+                    "súmula da final, os jogos já lidos")],
+}
+
+
 def ler(temporada: str):
     LIGA_ATUAL["liga"] = liga_de(temporada)
     try:
         jogos, tabelas = rsssf.ler(ano_de(temporada))
+        import edicoes
+        if temporada not in getattr(edicoes, "FUTEBOL_NACIONAL", {}):   # nos anos do Futebol Nacional (D-60) os jogos não vêm da página
+            rsssf.parar_se_perdeu(rsssf.MODELO.format(ano=ano_de(temporada)), jogos, NAO_E_JOGO)
     finally:
         LIGA_ATUAL["liga"] = ""
     for x in [*jogos, *tabelas]:

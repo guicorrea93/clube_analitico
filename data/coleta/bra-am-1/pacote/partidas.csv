@@ -162,7 +162,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1963-0084,1963,Terceira fase,,,1964-01-11,,América-AM,Fast-AM,2,2,,,,,,,RSSSF Brasil,ogol:4266296,,
 1963-0085,1963,Terceira fase,,,1964-01-11,,Auto Esporte-AM,Sul América,,,,,n/p,,,,RSSSF Brasil,,,
 1963-0086,1963,Terceira fase,,,1964-01-19,,América-AM,Rio Negro-AM,1,1,,,,,,,RSSSF Brasil,ogol:4266298,,
-1963-0087,1963,Terceira fase,,,1964-01-22,,América-AM,Rio Negro-AM,2,2,,,,,,,RSSSF Brasil,ogol:4266299,,
+1963-0087,1963,Terceira fase,,,1964-01-22,,América-AM,Rio Negro-AM,3,2,,,,,,,RSSSF Brasil,ogol:4266299,,aet 1-0; 90 minutos: 2-2; prorrogação: 1-0
 1963-0088,1963,Fase final,,,1964-01-26,,Nacional-AM,Fast-AM,4,2,,,,,,,RSSSF Brasil,ogol:4266300,,
 1963-0089,1963,Fase final,,,1964-02-02,,América-AM,Fast-AM,2,1,,,,,,,RSSSF Brasil,ogol:4266301,,
 1963-0090,1963,Fase final,,,1964-02-16,,Nacional-AM,América-AM,1,1,,,,,,,RSSSF Brasil,ogol:4266302,,
@@ -2780,7 +2780,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0065,2010,2º Turno,Grupo 2,5,2010-04-21,17:00,Princesa,Penarol-AM,4,0,,,,,,,RSSSF Brasil,ogol:1224988,,
 2010-0066,2010,2º Turno - Semifinal,,,2010-04-25,17:00,São Raimundo,Princesa,2,2,,,,,,,RSSSF Brasil,ogol:1235726,,
 2010-0067,2010,2º Turno - Semifinal,,,2010-04-25,17:00,Penarol-AM,Nacional-AM,1,1,,,,,,,RSSSF Brasil,ogol:1235727,[Fininho 69p; Clayton He-Man 90+2],
-2010-0068,2010,2º Turno - Final,,,2010-05-02,20:00,Penarol-AM,São Raimundo,1,1,,,,,,,RSSSF Brasil,ogol:1235728,,
+2010-0068,2010,2º Turno - Final,,,2010-05-02,20:00,Penarol-AM,São Raimundo,1,1,5,4,,,,,RSSSF Brasil,ogol:1235728,,
 2010-0069,2010,Final,,,2010-05-05,,Penarol-AM,Fast-AM,1,0,,,,,,,RSSSF Brasil,ogol:1526002,[Rondinelle 90+1],
 2010-0070,2010,Final,,,2010-05-09,,Fast-AM,Penarol-AM,0,1,,,,,,,RSSSF Brasil,ogol:1526003,,
 2011-0001,2011,1º Turno,,1,2011-01-29,17:00,Penarol-AM,Rio Negro-AM,2,2,,,,,,,RSSSF Brasil,ogol:1582368,,
@@ -2961,7 +2961,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0096,2012,2º Turno,,9,2012-04-25,15:30,Rio Negro-AM,Operário-AM,3,1,,,,,,,RSSSF Brasil,ogol:2141984,,
 2012-0097,2012,2º Turno - Semifinal,,,2012-04-28,16:00,Rio Negro-AM,Fast-AM,0,0,,,,,,,RSSSF Brasil,ogol:2221533,,
 2012-0098,2012,2º Turno - Semifinal,,,2012-05-02,20:00,Iranduba,São Raimundo,0,0,,,,,,,RSSSF Brasil,ogol:2221532,,
-2012-0099,2012,2º Turno - Semifinal,,,2012-05-05,15:30,Fast-AM,Rio Negro-AM,0,0,,,,,,,RSSSF Brasil,ogol:2221537,,
+2012-0099,2012,2º Turno - Semifinal,,,2012-05-05,15:30,Fast-AM,Rio Negro-AM,0,0,3,1,,,,,RSSSF Brasil,ogol:2221537,,
 2012-0100,2012,2º Turno - Semifinal,,,2012-05-09,20:00,São Raimundo,Iranduba,1,3,,,,,,,RSSSF Brasil,ogol:2221536,"[Junior 37'p,54', Juan 52'; Washington 87']",
 2012-0101,2012,2º Turno - Final,,,2012-05-12,16:00,Iranduba,Fast-AM,0,2,,,,,,,RSSSF Brasil,ogol:2228908,,
 2012-0102,2012,2º Turno - Final,,,2012-05-16,20:00,Fast-AM,Iranduba,2,0,,,,,,,RSSSF Brasil,ogol:2228909,,
@@ -2972,19 +2972,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0003,2013,1º Turno,,1,2013-02-16,17:30,Tarumã,Fast-AM,1,2,,,,,,,RSSSF Brasil,ogol:2752439,,
 2013-0004,2013,1º Turno,,1,2013-02-21,21:00,São Raimundo,Rio Negro-AM,1,0,,,,,,,RSSSF Brasil,ogol:2752438,,
 2013-0005,2013,1º Turno,,1,2013-02-23,16:00,Nacional-AM,Sul América,5,2,,,,,,,RSSSF Brasil,ogol:2752437,,
-2013-0006,2013,1º Turno,,,2013-02-23,16:30,Iranduba,Penarol-AM,1,6,,,,,,,ogol,ogol:2752444,,
+2013-0006,2013,1º Turno,,2,2013-02-23,16:30,Iranduba,Penarol-AM,1,6,,,,,,,RSSSF Brasil,ogol:2752444,,"jogo em Stadium Francisco Garcia, Rio Preto da Eva"
 2013-0007,2013,1º Turno,,2,2013-02-24,16:30,Princesa,São Raimundo,1,1,,,,,,,RSSSF Brasil,ogol:2752442,,
 2013-0008,2013,1º Turno,,2,2013-02-24,16:30,Fast-AM,Holanda-AM,2,1,,,,,,,RSSSF Brasil,ogol:2752443,,
-2013-0009,2013,1º Turno,,,2013-02-27,16:30,Sul América,São Raimundo,2,2,,,,,,,ogol,ogol:2752445,,
-2013-0010,2013,1º Turno,,,2013-02-27,16:30,Rio Negro-AM,Princesa,1,0,,,,,,,ogol,ogol:2752446,,
+2013-0009,2013,1º Turno,,3,2013-02-27,16:30,Sul América,São Raimundo,2,2,,,,,,,RSSSF Brasil,ogol:2752445,,"jogo em Stadium Gilberto Mestrinho, Manacapuru"
+2013-0010,2013,1º Turno,,3,2013-02-27,16:30,Rio Negro-AM,Princesa,1,0,,,,,,,RSSSF Brasil,ogol:2752446,,"jogo em Stadium Valdomiro Gusmão, Manaquiri"
 2013-0011,2013,1º Turno,,3,2013-02-27,16:30,Penarol-AM,Tarumã,7,1,,,,,,,RSSSF Brasil,ogol:2752447,,
 2013-0012,2013,1º Turno,,3,2013-02-27,16:30,Holanda-AM,Iranduba,1,3,,,,,,,RSSSF Brasil,ogol:2752448,,
 2013-0013,2013,1º Turno,,4,2013-03-02,16:00,Rio Negro-AM,Sul América,1,3,,,,,,,RSSSF Brasil,ogol:2752450,,
 2013-0014,2013,1º Turno,,4,2013-03-03,11:00,Holanda-AM,Tarumã,3,1,,,,,,,RSSSF Brasil,ogol:2752452,,
 2013-0015,2013,1º Turno,,4,2013-03-03,16:30,Princesa,Nacional-AM,1,0,,,,,,,RSSSF Brasil,ogol:2752449,,
 2013-0016,2013,1º Turno,,4,2013-03-04,16:30,Iranduba,Fast-AM,1,4,,,,,,,RSSSF Brasil,ogol:2752451,"[Israel 15', Deivid Macedo 25', Robemar 30', 50'p, 90'+1, Henrique/OG 32', Igor Cearense 66'; Rodrigão 74']",
-2013-0017,2013,1º Turno,,,2013-03-09,16:00,Sul América,Princesa,0,4,,,,,,,ogol,ogol:2752454,,
-2013-0018,2013,1º Turno,,5,2013-03-09,16:00,São Raimundo,Nacional-AM,1,0,,,,,,,RSSSF Brasil,ogol:2752453,,
+2013-0017,2013,1º Turno,,5,2013-03-09,16:00,São Raimundo,Nacional-AM,1,0,,,,,,,RSSSF Brasil,ogol:2752453,,
+2013-0018,2013,1º Turno,,5,2013-03-09,16:00,Sul América,Princesa,0,4,,,,,,,RSSSF Brasil,ogol:2752454,,"jogo em Stadium Floro de Mendonça, Itacoatiara"
 2013-0019,2013,1º Turno,,5,2013-03-09,16:00,Fast-AM,Penarol-AM,0,5,,,,,,,RSSSF Brasil,ogol:2752456,,
 2013-0020,2013,1º Turno,,5,2013-03-09,16:00,Tarumã,Iranduba,2,2,,,,,,,RSSSF Brasil,ogol:2752455,,
 2013-0021,2013,1º Turno - Semifinal,,,2013-03-16,16:00,Fast-AM,São Raimundo,1,1,,,,,,,RSSSF Brasil,ogol:2752457,,
@@ -3223,7 +3223,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0040,2016,Primeira fase,,14,2016-10-15,12:00,Nacional-AM,Princesa,1,3,,,,,,,RSSSF Brasil,ogol:5035781,,
 2016-0041,2016,Primeira fase,,14,2016-10-15,16:30,Nacional Borbense,São Raimundo,1,2,,,,,,,RSSSF Brasil,ogol:5035779,,
 2016-0042,2016,Primeira fase,,14,2016-10-15,17:00,Rio Negro-AM,Fast-AM,1,0,,,,,,,RSSSF Brasil,ogol:5035780,,
-2016-0043,2016,Semifinal,,,2016-10-19,20:00,Fast-AM,Rio Negro-AM,1,1,,,,,,,RSSSF Brasil,ogol:5184768,"[Robinho 028, Ronan 115; Rodrigo Ítalo 33]",prorrogação 1-0
+2016-0043,2016,Semifinal,,,2016-10-19,20:00,Fast-AM,Rio Negro-AM,2,1,,,,,,,RSSSF Brasil,ogol:5184768,,aet 1-0; 90 minutos: 1-1; prorrogação: 1-0
 2016-0044,2016,Semifinal,,,2016-10-19,22:30,Nacional-AM,Princesa,0,2,,,,,,,RSSSF Brasil,ogol:5184769,,
 2016-0045,2016,Final,,,2016-10-22,20:00,Fast-AM,Princesa,3,1,,,,,,,RSSSF Brasil,ogol:5192431,,
 2017-0001,2017,Primeira fase,,1,2017-03-14,21:00,Fast-AM,Penarol-AM,1,0,,,,,,,RSSSF Brasil,ogol:5345978,,
@@ -3567,7 +3567,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0079,2022,Final,,,2022-03-30,16:30,Manaus FC,Princesa,2,1,,,,,,,RSSSF Brasil,ogol:8630256,"[Apr 2, 2022] - Sábado - Volta","Gílson 58, Moreira 82 | Max 84"
 2022-0080,2022,Final,,,2022-04-02,16:30,Princesa,Manaus FC,1,2,,,,,,,RSSSF Brasil,ogol:8630257,,"Jonas 66 | Júnior Palmares 64, Rayne 89"
 2023-0001,2023,Primeira fase,,1,2023-01-28,21:00,Nacional-AM,Rio Negro-AM,1,1,,,,,,,RSSSF Brasil,ogol:9072046,[Léo Aquino 22’; Vitinho 90’+5],
-2023-0002,2023,Primeira fase,,,2023-01-29,11:00,Iranduba,Princesa,1,2,,,,,,,ogol,ogol:9072047,,
+2023-0002,2023,Primeira fase,,1,2023-01-29,11:00,Iranduba,Princesa,1,2,,,,,,,RSSSF Brasil,ogol:9072047,,Played Ismael Benigno Stadium
 2023-0003,2023,Primeira fase,,1,2023-01-29,11:00,Manaus FC,Parintins FC,1,1,,,,,,,RSSSF Brasil,ogol:9072044,,
 2023-0004,2023,Primeira fase,,1,2023-01-29,16:30,Amazonas,Manauara EC,0,2,,,,,,,RSSSF Brasil,ogol:9072048,,
 2023-0005,2023,Primeira fase,,2,2023-02-01,16:30,Princesa,Operário-AM,2,0,,,,,,,RSSSF Brasil,ogol:9072053,,
@@ -3670,7 +3670,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0052,2024,Quartas de final,,,2024-03-31,15:30,Manaus FC,São Raimundo,5,0,,,,Arena da Amazônia,,,RSSSF Brasil,ogol:10017691,,
 2024-0053,2024,Quartas de final,,,2024-03-31,16:00,Amazonas,Parintins FC,1,3,,,,Gilbertão (AM),,,RSSSF Brasil,ogol:10017692,,
 2024-0054,2024,Semifinal,,,2024-02-16,20:00,Amazonas,Nacional-AM,2,1,,,,Arena da Amazônia,,,RSSSF Brasil,ogol:9954471,,
-2024-0055,2024,Semifinal,,,2024-02-17,20:00,Parintins FC,São Raimundo,0,0,,,,Chicão,,,RSSSF Brasil,ogol:9954472,,
+2024-0055,2024,Semifinal,,,2024-02-17,20:00,Parintins FC,São Raimundo,0,0,0,3,,Chicão,,,RSSSF Brasil,ogol:9954472,,
 2024-0056,2024,Semifinal,,,2024-04-03,15:00,Manaus FC,Alvorada-AM,4,0,,,,Arena da Amazônia,,,RSSSF Brasil,ogol:10017766,,
 2024-0057,2024,Semifinal,,,2024-04-03,15:00,Manauara EC,Parintins FC,1,2,,,,Colina,,,RSSSF Brasil,ogol:10017765,,
 2024-0058,2024,Fase final,,,2024-02-25,18:00,Amazonas,São Raimundo,2,0,,,,Chicão,,,RSSSF Brasil,ogol:9961996,,

@@ -24,6 +24,7 @@ from edicoes import PASTA_DADOS, TEMPORADAS, ano_de, pagina_rsssf  # noqa: E402
 rsssf.PASTA = PASTA_DADOS / "rsssfbrasil"
 rsssf.MODELO = "sc{ano}.htm"
 rsssf.QUEBRA_BLOCOS = True   # <P>/<PRE>/<H2> sem <br>: o título ficava colado no jogo
+rsssf.RESULTADO_SEM_PLACAR = True   # "[X won]", "[Tie]", "bt", "W0-0", "WO x 0" (revisão de 23/12, item 1)
 
 
 def _data_mes(t: str) -> str:
@@ -322,8 +323,131 @@ def _planilha_2026(t: str) -> str:
                   lambda m: f"[{MESES_EN[int(m[2]) - 1]} {int(m[1])}, 2026] {m[3]}  {m[4]}-{m[5]}  {m[6]}", t)
 
 
+def _ida_volta_em_colunas(t: str) -> str:
+    """1951-1953: ida e volta em duas colunas, com as duas datas na linha de cima e vários jogos embaixo ("[Mar 1st, 1953]
+    ���� [Mar 08, 1953]" / "GRÊMIO 0-0 Hercílio Luz���� Hercílio Luz 0-2 GRÊMIO" / "Dom Pedro II 1-8 América���� América
+    6-5 Dom Pedro II"), às vezes quebrados em duas linhas e separados por caracteres perdidos ("�"). O leitor só lia parte:
+    a fase preliminar, as quartas e as semifinais de 1952 e parte de 1951 e 1953 sumiam (revisão de 23/12, item 1). Cada
+    coluna vira uma lista de jogos com a sua data; sem as datas em cima, os dois jogos ficam sem data (antes herdavam a
+    data de cima)."""
+    t = re.sub(r"\[([A-Z][a-z]{2} \d{1,2}[^\]\n]*)\n[ \t]*(\d{4}\])", r"[\1 \2", t)   # "[May 08," / "1953]"
+    t = re.sub(r"(\[[A-Z][a-z]{2} \d{1,2})(?:st|nd|rd|th)\b", r"\1", t)   # "[Mar 1st, 1953]"
+    t = re.sub(r"(?:[ \t]*�){2,}[ \t]*", "      ", t)   # os "�" em série separam as colunas
+    t = re.sub(r"(?m)^[ \t]*�+[ \t]*", "      ", t)
+    t = re.sub(r"(?m)[ \t]*�+[ \t]*$", "", t)
+    t = re.sub(r"(?m)^([ \t]*\[[^\]\n]+\])[ \t]*\n[ \t]*(\[[^\]\n]+\])[ \t]*$", r"\1      \2", t)   # as duas datas quebradas
+    t = re.sub(r"(?m)^(\S[^\n]*?\d-\d[^\n]*?)[ \t]*\n[ \t]{3,}(\S[^\n]*?\d-\d[^\n]*)$", r"\1      \2", t)   # a volta na linha de baixo
+    t = re.sub(r"(?m)^([A-ZÀ-Ý][^\d\n\[\]]{1,25}?)[ \t]*\n(\d{1,2}-\d{1,2}[ \t]+\S)", r"\1 \2", t)   # "GRÊMIO" / "3-1 Avaí"
+    linhas, saida, i = t.split("\n"), [], 0
+    par = re.compile(r"^[ \t]*(\[[^\]\n]+\])[ \t]{3,}(\[[^\]\n]+\])[ \t]*$")
+
+    def colunas(l):
+        partes = [x.strip() for x in re.split(r"[ \t]{3,}", l.strip()) if x.strip()]
+        return partes if len(partes) == 2 and all(re.search(r"\s(?:\d{1,2}-\d{1,2}|WO-\d|\d-WO)\s", f" {x} ") for x in partes) else None
+    while i < len(linhas):
+        m = par.match(linhas[i])
+        if m or colunas(linhas[i]):
+            d1, d2 = (m[1], m[2]) if m else ("[date unknown]", "[date unknown]")
+            j, ida, volta = (i + 1 if m else i), [], []
+            while j < len(linhas):
+                if not linhas[j].strip():
+                    j += 1
+                    continue
+                c = colunas(linhas[j])
+                if not c:
+                    break
+                ida.append(c[0]); volta.append(c[1]); j += 1
+            if ida:
+                saida += [d1, *ida, d2, *volta, ""]
+                i = j
+                continue
+        saida.append(linhas[i])
+        i += 1
+    return "\n".join(saida)
+
+
+def _varias_colunas(t: str) -> str:
+    """Jogos em duas ou três colunas, cada coluna com a sua data (na linha de cima, "[Feb 5, 1939]  [Mar 5, 1939](*)  [Mar 12,
+    1939]") e, às vezes, o seu grupo ("Zona Sul    Zona Norte    Zona Itajaí-Blumenau-Brusque", 1942): o leitor ficava com a
+    1ª coluna e as outras sumiam (a série final de 1938, CIP x Avaí, tinha 1 dos 3 jogos; revisão de 23/12, item 1). Cada
+    coluna vira uma lista, com o seu grupo e a sua data; sem data em cima, os jogos ficam sem data."""
+    jogo = re.compile(r"\S.*?\s(?:\d{1,2}-\d{1,2}|WO-\d|\d-WO)\s+\S")
+    linhas, saida, i = t.split("\n"), [], 0
+    def cols(l):
+        return [x.strip() for x in re.split(r"[ \t]{3,}", l.strip()) if x.strip()]
+    while i < len(linhas):
+        c = cols(linhas[i])
+        if len(c) >= 2 and all(jogo.match(x + " ") for x in c):
+            n = len(c)
+            ant = [k for k in range(i - 1, max(-1, i - 6), -1) if linhas[k].strip()]
+            datas, grupos, usados = [None] * n, [None] * n, set()
+            for k in ant[:3]:
+                d = re.findall(r"\[[^\]\n]+\]", linhas[k])
+                if len(d) == n and not datas[0]:
+                    datas, usados = d, usados | {k}
+                elif len(cols(linhas[k])) == n and all(re.match(r"(?i)zona|grupo|group|chave", x) for x in cols(linhas[k])):
+                    grupos, usados = cols(linhas[k]), usados | {k}
+            if usados:   # tira as linhas de datas e de grupos já usadas da saída
+                tirar = {linhas[k] for k in usados}
+                while saida and (not saida[-1].strip() or saida[-1] in tirar):
+                    saida.pop()
+            j, colunas = i, [[] for _ in range(n)]
+            while j < len(linhas):
+                if not linhas[j].strip():
+                    j += 1
+                    continue
+                cj = cols(linhas[j])
+                if len(cj) != n or not all(jogo.match(x + " ") for x in cj):
+                    break
+                for k in range(n):
+                    colunas[k].append(cj[k])
+                j += 1
+            for k in range(n):
+                if grupos[k]:
+                    saida.append(grupos[k])
+                saida.append(datas[k] or "[date unknown]")
+                saida += colunas[k]
+            saida.append("")
+            i = j
+            continue
+        saida.append(linhas[i])
+        i += 1
+    return "\n".join(saida)
+
+
 # correções de cada página, com o motivo (a mesma página pode estar em mais de um grupo: as listas se somam)
 _POR_PAGINA: list[tuple[str, list]] = [
+    ("sc1937.htm", [(_varias_colunas, None, "jogos em colunas")]),
+    ("sc1938.htm", [(_varias_colunas, None, "jogos em colunas")]),
+    ("sc1942.htm", [(_varias_colunas, None, "jogos em colunas")]),
+    ("sc1992.htm", [(_varias_colunas, None, "jogos em colunas")]),
+    ("sc1951.htm", [(_ida_volta_em_colunas, None, "ida e volta em duas colunas"),
+                    # (*) "The Tribunal of Sport Justice ... Comerciário lost the points. The Hercílio Luz was declared winner by 1-0"
+                    (r"^([ \t]*)Comerciário 3-1 Hercílio Luz \(0-1 TJD\)\(\*\)[ \t]*$",
+                     r"\1Comerciário  awd  Hercílio Luz  [awarded 0-1; TJD: Comerciário 3-1 Hercílio Luz no campo]",
+                     "resultado do tribunal (nota (*) da página)"),
+                    # (**) "The Tribunal of Sport Justice canceled the match because the referee had [ended it] 4 minutes [early]":
+                    # refeito em 01/06 (Avaí 3-2 Hercílio Luz)
+                    (r"^([ \t]*Avaí 0-3 Hercílio Luz) \(0-1 aet\)\(\*\*\)[ \t]*$", r"\1 (cancelled)", "jogo anulado pelo tribunal")]),
+    ("sc1952.htm", [(_ida_volta_em_colunas, None, "ida e volta em duas colunas")]),
+    # 1999: a volta da final (o jogo do título) só está na súmula ("Date:25.07.1999" / "FIGUEIRENSE 2-1 AVAÍ (0-0), 0-0 in
+    # extra-time") e faltava no pacote (achado ao ligar a parada nas linhas não lidas, 23/12/2026)
+    ("sc1999.htm", [(r"^[ \t]*FIGUEIRENSE 2-1 AVAÍ \(0-0\), 0-0 in extra-time[ \t]*$",
+                     "[Jul 25, 1999]\nFigueirense  2-1  Avaí  [intervalo 0-0; prorrogação 0-0]",
+                     "a volta da final, só na súmula")]),
+    # 1936: a página traz, depois do campeonato da FCD (o oficial, citadino de Florianópolis), o da ACD de Joinville, que a
+    # FCF não reconhece (como em 1935, D-10): três jogos dele entravam (Caxias x São Luiz, Pery x América de Mafra e a final
+    # Ypiranga x Pery), e o 2º da tabela calculada era o Pery. Achado ao ligar a parada nas linhas não lidas (23/12/2026)
+    ("sc1936.htm", [(r"(?s)ACD\. Associacao Catarinense de.*?4\. \) América \(Mafra\)[ \t]*", "",
+                     "o campeonato da ACD, não oficial, fica fora (como em 1935)"),
+                    (lambda t: re.sub(r"(?m)^([^\n(]*?\d-\d[^\n(]*?)[ \t]*\((\d{1,2}) ([A-Za-z]{3}) (\d{4})(?: - ([^\n]*?))?\)\.?[ \t]*$",
+                                      lambda m: f"[{_MESES_PT_CURTO.get(m[3].lower(), m[3])} {int(m[2])}, {m[4]}]\n{m[1]}"
+                                                + (f"  [{m[5].strip()}{')' * (m[5].count('(') - m[5].count(')'))}]" if m[5] else "")
+                                                + "\n[date unknown]",   # o jogo de baixo não herda a data
+                                      re.sub(r"\(([^)\n]*)\n[ \t]*([^)\n]*\))", r"(\1 \2", t)), None,
+                     "data entre parênteses depois do jogo (\"Figueirense 6-1 Avahy (26 Jul 1936 - árbitro: ...)\"): os "
+                     "jogos com o árbitro e os gols na nota não eram lidos")]),
+    ("sc1953.htm", [(_ida_volta_em_colunas, None, "ida e volta em duas colunas")]),
     # 1988: a data com a rodada na mesma linha ("[Apr 3, 1988] - 2ª RODADA", 33 rodadas) não era lida, e os jogos ficavam
     # com a data da rodada anterior lida (30 jogos do 2º turno em 30/03; RC5-010); o título "2. TURNO - 1ª FASE - 1ª
     # RODADA" também não virava fase
@@ -697,11 +821,24 @@ def sem_sumulas(jogos: list) -> list:
     return saida
 
 
+# linhas com cara de jogo que não são jogo do campeonato: a coleta para em toda linha com placar que não lê (revisão de
+# 23/12, item 1); página -> [(padrão, motivo)]
+NAO_E_JOGO: dict[str, list[tuple[str, str]]] = {
+    "sc1948.htm": [(r"^prorrogação: 0-0  /  pênaltis", "a prorrogação e os pênaltis do jogo de cima, não um jogo")],
+    "sc1982.htm": [(r"^Joinville won Copa Governador", "frase: o vencedor de uma taça")],
+    "sc2024.htm": [(r"^- \d{1,2}:\d{2} ", "súmula (hora, estádio, autores): os jogos vêm do ogol, com o mesmo placar "
+                                         "(conferidos os 92 em 23/12/2026)")],
+}
+
+
 def ler(temporada: str):
     from edicoes import SEM_JOGOS
     if temporada in SEM_JOGOS:   # a página só traz jogos soltos: a edição entra só com o pódio
         return [], []
     jogos, tabelas = rsssf.ler(ano_de(temporada), pagina_rsssf(temporada))
+    import edicoes
+    if temporada not in getattr(edicoes, "FUTEBOL_NACIONAL", {}):   # nos anos do Futebol Nacional (D-60) os jogos não vêm da página
+        rsssf.parar_se_perdeu(pagina_rsssf(temporada), jogos, NAO_E_JOGO)
     ANULADOS[temporada] = [j for j in jogos if ANULADO.search(j.nota)]
     jogos = [j for j in jogos if j not in ANULADOS[temporada] and not A_PARTE.match(j.fase) and not JOGO_FORA.match(j.fase)]
     jogos = [j for j in jogos if not (FORA_DO_CAMPEONATO.search(j.mandante.strip()) or FORA_DO_CAMPEONATO.search(j.visitante.strip()))]

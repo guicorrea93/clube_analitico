@@ -53,7 +53,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1983 | RSSSF | 8 | 11 (0) | 24 | 10 | 0 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1984 | RSSSF | 8 | 14 (0) | 35 | 9 | 0 / 0 | Baré | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 | RSSSF | 8 | 11 (0) | 36 | 0 | 1 / 0 | River-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1986 | RSSSF | 8 | 43 (0) | 114 | 97 | 0 / 5 | Baré | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1986 | RSSSF | 8 | 54 (0) | 114 | 97 | 5 / 0 | Baré | RSSSF (classificação geral publicada) |
 | 1987 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1988 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1989 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -72,7 +72,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2002 | RSSSF | 7 | 25 (0) | 126 | 0 | 1 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF | 7 | 34 (0) | 148 | 0 | 2 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF | 8 | 35 (0) | 141 | 128 | 1 / 2 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF | 8 | 42 (0) | 214 | 204 | 2 / 1 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF | 8 | 42 (0) | 216 | 212 | 2 / 1 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF | 8 | 41 (0) | 138 | 11 | 2 / 2 | Baré | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF | 6 | 22 (0) | 74 | 0 | 4 / 0 | Atlético Roraima | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 8 | 28 (28) | 144 | 0 | 5 / 0 | Atlético Roraima | RSSSF (classificação geral publicada) |
@@ -82,7 +82,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2012 | RSSSF + ogol | 6 | 31 (31) | 140 | 2 | 2 / 3 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 5 | 21 (21) | 60 | 60 | 3 / 0 | Náutico-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 6 | 18 (18) | 69 | 69 | 1 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2015 | RSSSF + ogol | 6 | 24 (24) | 84 | 69 | 3 / 0 | Náutico-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2015 | RSSSF + ogol | 6 | 24 (24) | 84 | 72 | 3 / 0 | Náutico-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 4 | 15 (15) | 40 | 40 | 2 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 6 | 22 (22) | 95 | 64 | 4 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 8 | 30 (24) | 99 | 94 | 4 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -245,40 +245,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1986
 
-- tabela publicada x jogos — 1º Turno / -: Náutico-RR tabela [7, 3, 3, 1, 13, 4] jogos [6, 3, 2, 1, 13, 4] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — 1º Turno / -: River-RR tabela [7, 3, 3, 1, 9, 6] jogos [6, 3, 2, 1, 9, 6] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — 1º Turno / -: Progresso-RR tabela [7, 1, 4, 2, 5, 8] jogos [6, 1, 3, 2, 5, 8] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — 1º Turno / -: GAS tabela [7, 1, 1, 5, 2, 25] jogos [6, 1, 0, 5, 2, 25] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — 1º Turno / -: Náutico-RR tabela [7, 3, 3, 1, 13, 4] jogos [6, 3, 2, 1, 13, 4] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — 1º Turno / -: River-RR tabela [7, 3, 3, 1, 9, 6] jogos [6, 3, 2, 1, 9, 6] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — 1º Turno / -: Progresso-RR tabela [7, 1, 4, 2, 5, 8] jogos [6, 1, 3, 2, 5, 8] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — 1º Turno / -: GAS tabela [7, 1, 1, 5, 2, 25] jogos [6, 1, 0, 5, 2, 25] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — 2º Turno / -: Baré tabela [7, 4, 3, 0, 8, 5] jogos [5, 2, 3, 0, 8, 5] — a tabela conta 7 jogos e as fontes trazem 5
-- tabela publicada x jogos — 2º Turno / -: Náutico-RR tabela [7, 3, 4, 0, 3, 1] jogos [5, 1, 4, 0, 3, 1] — a tabela conta 7 jogos e as fontes trazem 5
-- tabela publicada x jogos — 2º Turno / -: Atlético Roraima tabela [7, 3, 2, 2, 16, 9] jogos [5, 3, 1, 1, 16, 9] — a tabela conta 7 jogos e as fontes trazem 5
-- tabela publicada x jogos — 2º Turno / -: São Raimundo-RR tabela [6, 1, 4, 1, 2, 4] jogos [3, 0, 2, 1, 2, 4] — a tabela conta 6 jogos e as fontes trazem 3
-- tabela publicada x jogos — 2º Turno / -: Rio Negro-RR tabela [6, 1, 3, 2, 6, 6] jogos [4, 1, 2, 1, 6, 6] — a tabela conta 6 jogos e as fontes trazem 4
-- tabela publicada x jogos — 2º Turno / -: River-RR tabela [7, 1, 3, 3, 3, 6] jogos [3, 0, 1, 2, 3, 6] — a tabela conta 7 jogos e as fontes trazem 3
-- tabela publicada x jogos — 2º Turno / -: Progresso-RR tabela [6, 2, 0, 4, 7, 12] jogos [5, 2, 0, 3, 7, 12] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — 2º Turno / -: GAS tabela [6, 1, 1, 4, 4, 6] jogos [4, 1, 1, 2, 4, 6] — a tabela conta 6 jogos e as fontes trazem 4
-- tabela publicada x jogos — 2º Turno / -: Baré tabela [7, 4, 3, 0, 8, 5] jogos [5, 2, 3, 0, 8, 5] — a tabela conta 7 jogos e as fontes trazem 5
-- tabela publicada x jogos — 2º Turno / -: Náutico-RR tabela [7, 3, 4, 0, 3, 1] jogos [5, 1, 4, 0, 3, 1] — a tabela conta 7 jogos e as fontes trazem 5
-- tabela publicada x jogos — 2º Turno / -: Atlético Roraima tabela [7, 3, 2, 2, 16, 9] jogos [5, 3, 1, 1, 16, 9] — a tabela conta 7 jogos e as fontes trazem 5
-- tabela publicada x jogos — 2º Turno / -: São Raimundo-RR tabela [6, 1, 4, 1, 2, 4] jogos [3, 0, 2, 1, 2, 4] — a tabela conta 6 jogos e as fontes trazem 3
-- tabela publicada x jogos — 2º Turno / -: Rio Negro-RR tabela [6, 1, 3, 2, 6, 6] jogos [4, 1, 2, 1, 6, 6] — a tabela conta 6 jogos e as fontes trazem 4
-- tabela publicada x jogos — 2º Turno / -: River-RR tabela [7, 1, 3, 3, 3, 6] jogos [3, 0, 1, 2, 3, 6] — a tabela conta 7 jogos e as fontes trazem 3
-- tabela publicada x jogos — 2º Turno / -: Progresso-RR tabela [6, 2, 0, 4, 7, 12] jogos [5, 2, 0, 3, 7, 12] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — 2º Turno / -: GAS tabela [6, 1, 1, 4, 4, 6] jogos [4, 1, 1, 2, 4, 6] — a tabela conta 6 jogos e as fontes trazem 4
-- tabela publicada x jogos — Fase final / -: Baré tabela [14, 9, 3, 2, 18, 8] jogos [12, 7, 3, 2, 18, 8] — a tabela conta 14 jogos e as fontes trazem 12
-- tabela publicada x jogos — Fase final / -: Náutico-RR tabela [14, 6, 7, 1, 16, 5] jogos [11, 4, 6, 1, 16, 5] — a tabela conta 14 jogos e as fontes trazem 11
-- tabela publicada x jogos — Fase final / -: Atlético Roraima tabela [14, 6, 3, 5, 30, 15] jogos [12, 6, 2, 4, 30, 15] — a tabela conta 14 jogos e as fontes trazem 12
-- tabela publicada x jogos — Fase final / -: Rio Negro-RR tabela [13, 5, 4, 4, 15, 10] jogos [11, 5, 3, 3, 15, 10] — a tabela conta 13 jogos e as fontes trazem 11
-- tabela publicada x jogos — Fase final / -: River-RR tabela [14, 4, 6, 4, 12, 12] jogos [9, 3, 3, 3, 12, 12] — a tabela conta 14 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: Progresso-RR tabela [13, 3, 4, 6, 12, 20] jogos [11, 3, 3, 5, 12, 20] — a tabela conta 13 jogos e as fontes trazem 11
-- tabela publicada x jogos — Fase final / -: São Raimundo-RR tabela [13, 2, 5, 6, 5, 13] jogos [10, 1, 3, 6, 5, 13] — a tabela conta 13 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / -: GAS tabela [13, 2, 2, 9, 6, 31] jogos [10, 2, 1, 7, 6, 31] — a tabela conta 13 jogos e as fontes trazem 10
-- campeão pela lista oficial, Baré; o 1º pela soma dos jogos da última fase é Atlético Roraima (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia: Náutico-RR (Wikipédia e Futebol Nacional (Náutico); o Baré venceu os dois turnos e não houve final)
+- sem ocorrências
 
 ### 1987
 
@@ -447,7 +414,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2015
 
-- jogo só no ogol, incluído em 1. Turno: Baré 0-3 Náutico-RR (2015-04-18)
+- sem ocorrências
 
 ### 2016
 

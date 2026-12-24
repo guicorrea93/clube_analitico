@@ -24,6 +24,7 @@ from edicoes import PASTA_DADOS, TEMPORADAS, ano_de, pagina_rsssf  # noqa: E402
 rsssf.PASTA = PASTA_DADOS / "rsssfbrasil"
 rsssf.MODELO = "pe{ano}.htm"
 rsssf.QUEBRA_BLOCOS = True   # <P>/<PRE>/<H2> sem <br>: o título ficava colado no jogo
+rsssf.RESULTADO_SEM_PLACAR = True   # "[X won]", "[Tie]", "bt", "W0-0", "WO x 0" (revisão de 23/12, item 1)
 
 
 def _data_mes(t: str) -> str:
@@ -411,6 +412,14 @@ def _frase_nao_titulo(t: str) -> str:
 _PUBLICO_NO_FIM = (r"^(\S.*?\d+-\d+\s+\S.*?)\s+\d{1,3}(?:\.\d{3})*(?:\s*\((?:em|in)\s[^)]*\))?\s*$", r"\1",
                    "público \"1.968\" no fim da linha do jogo, às vezes com a cidade \"(em Serrinha)\"")
 _POR_PAGINA: list[tuple[str, list]] = [
+    # 1985: o desempate do 1º turno dado ao Íbis no tribunal ("Ferroviário 5-1 Íbis (awd 0-1)"): a linha não era lida e,
+    # lida, ficava com o placar de campo (revisão de 23/12, item 1)
+    ("pe1985.htm", [(r"^([ \t]*Ferroviário)[ \t]+5-1[ \t]+(Íbis)[ \t]+\(awd 0-1\)[ \t]*\((prel\. Sport x Central)\)[ \t]*$",
+                     r"\1  awd  \2  [awarded 0-1; placar de campo 5-1; \3]", "resultado dado no tribunal")]),
+    # 1929: a continuação da nota do jogo de 19/01 ("... the last" / "minutes; points awarded to Torre]") ficava colada ao
+    # jogo de 26/01 (Náutico 0-1 Torre), que não era lido (revisão de 23/12, item 1)
+    ("pe1929.htm", [(r"(Am[ée]rica refused to play the last)([ \t]*\n[^\n]*?Náutico 0-1 Torre)[ \t]+minutes; points awarded to Torre\]",
+                     r"\1 minutes; points awarded to Torre]\2", "nota partida em duas colunas")]),
     ("pe1974.htm", [(_celulas, None, "cada célula da tabela numa linha")]),
     ("pe1964.htm", [(_pe1964, None, "nota \"[points awarded to Santa Cruz]\" partida em duas linhas")]),
     ("pe1979.htm", [(_pe1979, None, "nome partido (\"Santo\" / \"Amaro\"), \"[extra-time: 0-2]\" e \"[*]\" no nome")]),
@@ -796,11 +805,22 @@ def sem_sumulas(jogos: list) -> list:
     return saida
 
 
+# linhas com cara de jogo que não são jogo do campeonato: a coleta para em toda linha com placar que não lê (revisão de
+# 23/12, item 1); página -> [(padrão, motivo)]
+NAO_E_JOGO: dict[str, list[tuple[str, str]]] = {
+    "pe1942.htm": [(r"^No final needed since", "frase")],
+    "pe1979.htm": [(r"^Cruz had won all three Turnos", "frase")],
+}
+
+
 def ler(temporada: str):
     from edicoes import SEM_JOGOS
     if temporada in SEM_JOGOS:   # a página só traz jogos soltos: a edição entra só com o pódio
         return [], []
     jogos, tabelas = rsssf.ler(ano_de(temporada), pagina_rsssf(temporada))
+    import edicoes
+    if temporada not in getattr(edicoes, "FUTEBOL_NACIONAL", {}):   # nos anos do Futebol Nacional (D-60) os jogos não vêm da página
+        rsssf.parar_se_perdeu(pagina_rsssf(temporada), jogos, NAO_E_JOGO)
     ANULADOS[temporada] = [j for j in jogos if ANULADO.search(j.nota)]
     jogos = [j for j in jogos if j not in ANULADOS[temporada] and not A_PARTE.match(j.fase) and not JOGO_FORA.match(j.fase)]
     jogos = [j for j in jogos if not (FORA_DO_CAMPEONATO.search(j.mandante.strip()) or FORA_DO_CAMPEONATO.search(j.visitante.strip()))]

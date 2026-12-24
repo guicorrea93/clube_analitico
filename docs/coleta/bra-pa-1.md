@@ -73,7 +73,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1965 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1966 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1967 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1968 | RSSSF | 6 | 29 (0) | 118 | 0 | 1 / 1 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1968 | RSSSF | 6 | 30 (0) | 118 | 0 | 2 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1969 | RSSSF | 7 | 50 (0) | 162 | 0 | 2 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1970 | RSSSF | 8 | 42 (0) | 122 | 0 | 0 / 4 | Tuna Luso | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1971 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -87,7 +87,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1979 | RSSSF | 6 | 65 (0) | 220 | 3 | 5 / 6 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1980 | RSSSF | 7 | 71 (0) | 183 | 2 | 9 / 0 | Paysandu | RSSSF (classificação geral publicada) |
 | 1981 | RSSSF | 7 | 69 (0) | 176 | 0 | 5 / 4 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1982 | RSSSF | 7 | 82 (0) | 205 | 0 | 6 / 3 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1982 | RSSSF | 7 | 83 (0) | 205 | 0 | 6 / 3 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1983 | RSSSF | 8 | 87 (0) | 221 | 1 | 8 / 2 | Tuna Luso | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1984 | RSSSF | 8 | 78 (0) | 195 | 0 | 2 / 2 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 | RSSSF | 8 | 71 (0) | 203 | 0 | 8 / 0 | Paysandu | RSSSF (classificação geral publicada) |
@@ -111,7 +111,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2003 | RSSSF + ogol | 14 | 81 (81) | 259 | 197 | 6 / 2 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 14 | 101 (102) | 303 | 267 | 4 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 14 | 103 (103) | 297 | 191 | 4 / 3 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 14 | 104 (104) | 323 | 208 | 1 / 4 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 14 | 105 (104) | 323 | 208 | 1 / 4 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 14 | 143 (143) | 368 | 172 | 4 / 0 | Remo | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 13 | 134 (134) | 418 | 0 | 4 / 3 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 14 | 111 (111) | 356 | 190 | 3 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -127,7 +127,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2019 | RSSSF + ogol | 10 | 57 (57) | 128 | 128 | 5 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 10 | 56 (56) | 153 | 153 | 4 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 12 | 63 (63) | 161 | 109 | 4 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2022 | RSSSF + ogol | 12 | 64 (64) | 155 | 139 | 11 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 12 | 64 (64) | 155 | 151 | 11 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 12 | 64 (64) | 171 | 165 | 11 / 0 | Águia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 12 | 62 (62) | 134 | 131 | 10 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | ogol | 12 | 56 (56) | 138 | 0 | 0 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -576,8 +576,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1968
 
-- tabela publicada x jogos — 1º Turno / -: Sport Belém tabela [5, 1, 1, 3, 3, 9] jogos [4, 1, 1, 2, 3, 9] — a tabela conta 5 jogos e as fontes trazem 4
-- tabela publicada x jogos — 1º Turno / -: Sacramenta tabela [5, 1, 0, 4, 2, 21] jogos [4, 0, 0, 4, 2, 21] — a tabela conta 5 jogos e as fontes trazem 4
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Combatentes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paysandu
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Remo
@@ -910,15 +908,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1982
 
 - tabela publicada x jogos — Fase final / -: Paysandu tabela [3, 2, 1, 0, 6, 1] jogos [9, 5, 4, 0, 16, 5] — a tabela conta 3 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: Remo tabela [3, 1, 0, 2, 4, 5] jogos [8, 4, 2, 2, 10, 7] — a tabela conta 3 jogos e as fontes trazem 8
+- tabela publicada x jogos — Fase final / -: Remo tabela [3, 1, 0, 2, 4, 5] jogos [9, 5, 2, 2, 10, 7] — a tabela conta 3 jogos e as fontes trazem 9
 - tabela publicada x jogos — Fase final / -: Tuna Luso tabela [3, 0, 1, 2, 3, 6] jogos [9, 0, 1, 8, 4, 16] — a tabela conta 3 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: Remo tabela [3, 2, 1, 0, 3, 1] jogos [8, 4, 2, 2, 10, 7] — a tabela conta 3 jogos e as fontes trazem 8
+- tabela publicada x jogos — Fase final / -: Remo tabela [3, 2, 1, 0, 3, 1] jogos [9, 5, 2, 2, 10, 7] — a tabela conta 3 jogos e as fontes trazem 9
 - tabela publicada x jogos — Fase final / -: Paysandu tabela [3, 1, 2, 0, 5, 2] jogos [9, 5, 4, 0, 16, 5] — a tabela conta 3 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: Izabelense tabela [3, 1, 1, 1, 1, 0] jogos [5, 2, 1, 2, 3, 4] — a tabela conta 3 jogos e as fontes trazem 5
+- tabela publicada x jogos — Fase final / -: Izabelense tabela [3, 1, 1, 1, 1, 0] jogos [6, 2, 1, 3, 3, 4] — a tabela conta 3 jogos e as fontes trazem 6
 - tabela publicada x jogos — Fase final / -: Tuna Luso tabela [3, 0, 0, 3, 1, 7] jogos [9, 0, 1, 8, 4, 16] — a tabela conta 3 jogos e as fontes trazem 9
 - tabela publicada x jogos — Fase final / -: Paysandu tabela [3, 2, 1, 0, 5, 2] jogos [9, 5, 4, 0, 16, 5] — a tabela conta 3 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: Remo tabela [3, 2, 1, 0, 3, 1] jogos [8, 4, 2, 2, 10, 7] — a tabela conta 3 jogos e as fontes trazem 8
-- tabela publicada x jogos — Fase final / -: Izabelense tabela [3, 1, 0, 2, 2, 4] jogos [5, 2, 1, 2, 3, 4] — a tabela conta 3 jogos e as fontes trazem 5
+- tabela publicada x jogos — Fase final / -: Remo tabela [3, 2, 1, 0, 3, 1] jogos [9, 5, 2, 2, 10, 7] — a tabela conta 3 jogos e as fontes trazem 9
+- tabela publicada x jogos — Fase final / -: Izabelense tabela [3, 1, 0, 2, 2, 4] jogos [6, 2, 1, 3, 3, 4] — a tabela conta 3 jogos e as fontes trazem 6
 - tabela publicada x jogos — Fase final / -: Tuna Luso tabela [3, 0, 0, 3, 0, 3] jogos [9, 0, 1, 8, 4, 16] — a tabela conta 3 jogos e as fontes trazem 9
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Izabelense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paysandu
@@ -1430,11 +1428,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / Grupo A: Águia tabela [7, 0, 3, 4, 9, 18] jogos [7, 0, 3, 4, 9, 16] — há jogo do clube sem conferência no ogol
 - jogo do ogol ignorado — 21/07: Remo 0-0 Paysandu (3-4 pên.) só no ogol, depois da final; não é jogo do estadual
 - mando invertido no ogol — RSSSF Ananindeua 1-1 Castanhal, ogol Castanhal 1-1 Ananindeua (2006-03-29); fica a RSSSF
+- placar diferente no ogol — Remo x Paysandu (2006-02-19): RSSSF 0-0, ogol 1-1; fica o da RSSSF
 - fase preliminar com o ano da temporada no ogol em 44 jogos (ex.: Tiradentes-PA x Sport Belém, 2005-11-26); fica a data da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Remo x Paysandu, ogol 2006-02-19); fica a do ogol
 - jogo só no ogol, incluído em 2º Turno / Group B: São Raimundo-PA 3-2 Vênus-PA (2006-03-15)
 - jogo só no ogol, incluído em 2º Turno / Group B: Remo 1-0 Ananindeua (2006-03-19)
 - jogo só no ogol, incluído em 2º Turno / Group A: Castanhal 2-1 Águia (2006-03-19)
 - jogo só no ogol, incluído em 2º Turno / Group B: São Raimundo-PA 0-3 Remo (2006-03-26)
+- só na RSSSF (não achado no ogol): Remo 1-1 Paysandu (2006-02-19)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Paysandu
 
 ### 2007
@@ -1621,12 +1622,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2022
 
-- jogo só no ogol, incluído em First Stage - Qualifying: Paragominas 1-1 Tapajós (2022-03-06)
-- jogo só no ogol, incluído em First Stage - Qualifying: Bragantino-PA 3-2 Independente Tucuruí (2022-03-06)
-- jogo só no ogol, incluído em First Stage - Qualifying: Amazônia Independente 1-1 Itupiranga (2022-03-06)
-- jogo só no ogol, incluído em First Stage - Qualifying: Tuna Luso 1-0 Caeté (2022-03-06)
-- jogo só no ogol, incluído em First Stage - Qualifying: Castanhal 4-0 Paysandu (2022-03-06)
-- jogo só no ogol, incluído em First Stage - Qualifying: Remo 1-1 Águia (2022-03-06)
+- sem ocorrências
 
 ### 2023
 

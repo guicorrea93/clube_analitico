@@ -3226,6 +3226,102 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2020,Primeira fase,10,Independente Tucuruí,8,10,10,3,1,6,10,14,meio
 2020,Primeira fase,10,Tapajós,9,8,10,2,2,6,11,14,meio
 2020,Primeira fase,10,Carajás,10,2,10,0,2,8,8,23,meio
+2022,Primeira fase,1,Itupiranga,1,3,1,1,0,0,4,1,meio
+2022,Primeira fase,1,Paysandu,2,3,1,1,0,0,3,1,meio
+2022,Primeira fase,1,Castanhal,3,3,1,1,0,0,1,0,meio
+2022,Primeira fase,1,Remo,4,3,1,1,0,0,1,0,meio
+2022,Primeira fase,1,Independente Tucuruí,5,1,1,0,1,0,1,1,meio
+2022,Primeira fase,1,Tapajós,6,1,1,0,1,0,1,1,meio
+2022,Primeira fase,1,Tuna Luso,7,1,1,0,1,0,1,1,meio
+2022,Primeira fase,1,Águia,8,1,1,0,1,0,1,1,meio
+2022,Primeira fase,1,Amazônia Independente,9,0,1,0,0,1,0,1,meio
+2022,Primeira fase,1,Paragominas,10,0,1,0,0,1,0,1,meio
+2022,Primeira fase,1,Bragantino-PA,11,0,1,0,0,1,1,3,meio
+2022,Primeira fase,1,Caeté,12,0,1,0,0,1,1,4,meio
+2022,Primeira fase,2,Paysandu,1,6,2,2,0,0,6,1,meio
+2022,Primeira fase,2,Independente Tucuruí,2,4,2,1,1,0,3,1,meio
+2022,Primeira fase,2,Castanhal,3,4,2,1,1,0,1,0,meio
+2022,Primeira fase,2,Remo,4,4,2,1,1,0,1,0,meio
+2022,Primeira fase,2,Itupiranga,5,3,2,1,0,1,4,3,meio
+2022,Primeira fase,2,Bragantino-PA,6,3,2,1,0,1,2,3,meio
+2022,Primeira fase,2,Caeté,7,3,2,1,0,1,2,4,meio
+2022,Primeira fase,2,Tapajós,8,1,2,0,1,1,1,2,meio
+2022,Primeira fase,2,Águia,9,1,2,0,1,1,1,2,meio
+2022,Primeira fase,2,Amazônia Independente,10,1,2,0,1,1,0,1,meio
+2022,Primeira fase,2,Paragominas,11,1,2,0,1,1,0,1,meio
+2022,Primeira fase,2,Tuna Luso,12,1,2,0,1,1,1,4,meio
+2022,Primeira fase,3,Paysandu,1,9,3,3,0,0,7,1,meio
+2022,Primeira fase,3,Remo,2,7,3,2,1,0,4,0,meio
+2022,Primeira fase,3,Caeté,3,6,3,2,0,1,5,5,meio
+2022,Primeira fase,3,Independente Tucuruí,4,4,3,1,1,1,3,2,meio
+2022,Primeira fase,3,Paragominas,5,4,3,1,1,1,3,3,meio
+2022,Primeira fase,3,Tapajós,6,4,3,1,1,1,2,2,meio
+2022,Primeira fase,3,Castanhal,7,4,3,1,1,1,1,1,meio
+2022,Primeira fase,3,Tuna Luso,8,4,3,1,1,1,5,6,meio
+2022,Primeira fase,3,Bragantino-PA,9,3,3,1,0,2,4,6,meio
+2022,Primeira fase,3,Itupiranga,10,3,3,1,0,2,4,6,meio
+2022,Primeira fase,3,Amazônia Independente,11,1,3,0,1,2,2,5,meio
+2022,Primeira fase,3,Águia,12,1,3,0,1,2,2,5,meio
+2022,Primeira fase,4,Paysandu,1,12,4,4,0,0,9,1,meio
+2022,Primeira fase,4,Remo,2,10,4,3,1,0,6,1,meio
+2022,Primeira fase,4,Tuna Luso,3,7,4,2,1,1,7,7,meio
+2022,Primeira fase,4,Itupiranga,4,6,4,2,0,2,6,7,meio
+2022,Primeira fase,4,Bragantino-PA,5,6,4,2,0,2,5,6,meio
+2022,Primeira fase,4,Caeté,6,6,4,2,0,2,5,7,meio
+2022,Primeira fase,4,Independente Tucuruí,7,5,4,1,2,1,3,2,meio
+2022,Primeira fase,4,Paragominas,8,4,4,1,1,2,4,5,meio
+2022,Primeira fase,4,Tapajós,9,4,4,1,1,2,3,4,meio
+2022,Primeira fase,4,Castanhal,10,4,4,1,1,2,2,3,meio
+2022,Primeira fase,4,Águia,11,2,4,0,2,2,2,5,meio
+2022,Primeira fase,4,Amazônia Independente,12,1,4,0,1,3,2,6,meio
+2022,Primeira fase,5,Paysandu,1,13,5,4,1,0,9,1,meio
+2022,Primeira fase,5,Remo,2,11,5,3,2,0,6,1,meio
+2022,Primeira fase,5,Caeté,3,9,5,3,0,2,6,7,meio
+2022,Primeira fase,5,Independente Tucuruí,4,8,5,2,2,1,6,4,meio
+2022,Primeira fase,5,Tuna Luso,5,8,5,2,2,1,7,7,meio
+2022,Primeira fase,5,Castanhal,6,7,5,2,1,2,4,4,meio
+2022,Primeira fase,5,Bragantino-PA,7,6,5,2,0,3,6,8,meio
+2022,Primeira fase,5,Itupiranga,8,6,5,2,0,3,8,11,meio
+2022,Primeira fase,5,Águia,9,5,5,1,2,2,6,7,meio
+2022,Primeira fase,5,Tapajós,10,5,5,1,2,2,3,4,meio
+2022,Primeira fase,5,Paragominas,11,4,5,1,1,3,6,8,meio
+2022,Primeira fase,5,Amazônia Independente,12,1,5,0,1,4,2,7,meio
+2022,Primeira fase,6,Paysandu,1,16,6,5,1,0,13,1,meio
+2022,Primeira fase,6,Remo,2,12,6,3,3,0,7,2,meio
+2022,Primeira fase,6,Castanhal,3,10,6,3,1,2,6,4,meio
+2022,Primeira fase,6,Caeté,4,10,6,3,1,2,6,7,meio
+2022,Primeira fase,6,Independente Tucuruí,5,8,6,2,2,2,6,5,meio
+2022,Primeira fase,6,Águia,6,8,6,2,2,2,8,8,meio
+2022,Primeira fase,6,Tuna Luso,7,8,6,2,2,2,7,9,meio
+2022,Primeira fase,6,Bragantino-PA,8,7,6,2,1,3,7,9,meio
+2022,Primeira fase,6,Itupiranga,9,6,6,2,0,4,8,15,meio
+2022,Primeira fase,6,Paragominas,10,5,6,1,2,3,6,8,meio
+2022,Primeira fase,6,Tapajós,11,5,6,1,2,3,4,6,meio
+2022,Primeira fase,6,Amazônia Independente,12,4,6,1,1,4,3,7,meio
+2022,Primeira fase,7,Paysandu,1,17,7,5,2,0,14,2,meio
+2022,Primeira fase,7,Caeté,2,13,7,4,1,2,8,8,meio
+2022,Primeira fase,7,Remo,3,13,7,3,4,0,8,3,meio
+2022,Primeira fase,7,Independente Tucuruí,4,11,7,3,2,2,7,5,meio
+2022,Primeira fase,7,Águia,5,11,7,3,2,2,9,8,meio
+2022,Primeira fase,7,Castanhal,6,10,7,3,1,3,6,5,meio
+2022,Primeira fase,7,Tapajós,7,8,7,2,2,3,5,6,meio
+2022,Primeira fase,7,Tuna Luso,8,8,7,2,2,3,7,10,meio
+2022,Primeira fase,7,Bragantino-PA,9,7,7,2,1,4,8,11,meio
+2022,Primeira fase,7,Itupiranga,10,7,7,2,1,4,9,16,meio
+2022,Primeira fase,7,Paragominas,11,6,7,1,3,3,7,9,meio
+2022,Primeira fase,7,Amazônia Independente,12,4,7,1,1,5,3,8,meio
+2022,Primeira fase,8,Paysandu,1,17,8,5,2,1,14,6,meio
+2022,Primeira fase,8,Remo,2,14,8,3,5,0,9,4,meio
+2022,Primeira fase,8,Castanhal,3,13,8,4,1,3,10,5,meio
+2022,Primeira fase,8,Caeté,4,13,8,4,1,3,8,9,meio
+2022,Primeira fase,8,Águia,5,12,8,3,3,2,10,9,meio
+2022,Primeira fase,8,Independente Tucuruí,6,11,8,3,2,3,9,8,meio
+2022,Primeira fase,8,Tuna Luso,7,11,8,3,2,3,8,10,meio
+2022,Primeira fase,8,Bragantino-PA,8,10,8,3,1,4,11,13,meio
+2022,Primeira fase,8,Tapajós,9,9,8,2,3,3,6,7,meio
+2022,Primeira fase,8,Itupiranga,10,8,8,2,2,4,10,17,meio
+2022,Primeira fase,8,Paragominas,11,7,8,1,4,3,8,10,meio
+2022,Primeira fase,8,Amazônia Independente,12,5,8,1,2,5,4,9,meio
 2023,Primeira fase,1,Remo,1,3,1,1,0,0,3,1,meio
 2023,Primeira fase,1,Cametá,2,3,1,1,0,0,1,0,meio
 2023,Primeira fase,1,Paysandu,3,3,1,1,0,0,1,0,meio

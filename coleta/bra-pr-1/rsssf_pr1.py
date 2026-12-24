@@ -24,6 +24,7 @@ from edicoes import PASTA_DADOS, TEMPORADAS, ano_de, pagina_rsssf  # noqa: E402
 rsssf.PASTA = PASTA_DADOS / "rsssfbrasil"
 rsssf.MODELO = "pr{ano}.htm"
 rsssf.QUEBRA_BLOCOS = True   # <P>/<PRE>/<H2> sem <br>: o título ficava colado no jogo
+rsssf.RESULTADO_SEM_PLACAR = True   # "[X won]", "[Tie]", "bt", "W0-0", "WO x 0" (revisão de 23/12, item 1)
 
 
 def _data_mes(t: str) -> str:
@@ -272,7 +273,64 @@ def _planilha_2026(t: str) -> str:
 
 
 # correções de cada página, com o motivo (a mesma página pode estar em mais de um grupo: as listas se somam)
+_MESES_PT_DATA = dict(zip("jan fev mar abr mai jun jul ago set out nov dez".split(),
+                          "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()))
 _POR_PAGINA: list[tuple[str, list]] = [
+    # 1960: a final estadual (Coritiba x Mandaguari) com a data "[02/abr/61]": os três jogos não eram lidos e faltavam no
+    # pacote (revisão de 23/12, item 1)
+    ("pr1960.htm", [(lambda t: re.sub(r"\[(\d{2})/(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)/(\d{2})\]",
+                                      lambda m: f"[{_MESES_PT_DATA[m[2]]} {int(m[1])}, 19{m[3]}]", t), None,
+                     "data \"[02/abr/61]\" com o mês em português")]),
+    # revisão de 23/12, item 1: jogos com a explicação depois do visitante, que não eram lidos. Pontos dados fora de campo
+    # ("X ganhou os pontos", "Y perdeu os pontos"): vitória sem gols de quem ganhou os pontos, com o placar de campo na nota
+    # (D-15, como no Paulista); os outros, o placar da página com a explicação na nota
+    ("pr1923.htm", [(r"^([ \t]*Coritiba)[ \t]+2-3[ \t]+(Universal)[ \t]+\*[ \t]*o Coritiba ganhou os pontos pois ([^\n]*)$",
+                     r"\1  awd  \2  [W.O.: victory awarded to Coritiba; pontos dados fora de campo (\3); placar de campo 2-3]", "pontos dados fora de campo")]),
+    # 1929: a tabela da página conta os dois jogos depois do abandono (Coritiba 12 jogos e 56-32; Paranaense e Aquidaban 7)
+    ("pr1929.htm", [(r"^([ \t]*Paranaense[ \t]+0-10[ \t]+Coritiba)[ \t]+Paranaense abandonou o campeonato[ \t]*$",
+                     r"\1  [o Paranaense abandonou o campeonato]", "explicação depois do jogo"),
+                    (r"^([ \t]*Aquidaban[ \t]+1-10[ \t]+Coritiba)[ \t]+Aquibadan abandonou o campeonato[ \t]*$",
+                     r"\1  [o Aquidaban abandonou o campeonato]", "explicação depois do jogo")]),
+    ("pr1932.htm", [(r"\[Jan 1st, 1933\]", "[Jan 1, 1933]", "\"1st\" na data: o jogo (Ferroviário W.O. Britânia) ficava na nota do jogo ao lado"),
+                    (r"\(stopped at 1-1; final minutes played on Sep 4\]", "[stopped at 1-1; final minutes played on Sep 4]",
+                     "nota aberta com parêntese e fechada com colchete")]),
+    ("pr1959.htm", [(r"^([ \t]*Gera)[ \t]+2x2[ \t]+(Nacional)[ \t]+(Est\. Vitorino Gonçalves Dias - Londrina)[ \t]+Gera perdeu os pontos por ter usado jogador irregular[ \t]*$",
+                     r"\1  awd  \2  [W.O.: victory awarded to Nacional; pontos dados fora de campo (o Gera usou jogador irregular); placar de campo 2-2; \3]",
+                     "pontos dados fora de campo")]),
+    ("pr1960.htm", [(r"^([ \t]*Londrina)[ \t]+2-2[ \t]+(Nacional)[ \t]+\*Nacional ganhou os pontos da partida[ \t]*$",
+                     r"\1  awd  \2  [W.O.: victory awarded to Nacional; pontos dados fora de campo; placar de campo 2-2]", "pontos dados fora de campo")]),
+    ("pr1961.htm", [(r"^([ \t]*Nacional[ \t]+0-3[ \t]+Mandaguari)[ \t]+Resultado depende de confirmação[ \t]*$",
+                     r"\1  [resultado a confirmar, diz a página]", "explicação depois do jogo")]),
+    ("pr1962.htm", [(r"^([ \t]*Paranavaí)[ \t]+1-0[ \t]+(Nova Esperança)[ \t]+Paranavaí perdeu os pontos - utilizar jogador irregular[ \t]*$",
+                     r"\1  awd  \2  [W.O.: victory awarded to Nova Esperança; pontos dados fora de campo (o Paranavaí usou jogador irregular); placar de campo 1-0]",
+                     "pontos dados fora de campo"),
+                    (r"^([ \t]*Londrina[ \t]+2-1[ \t]+Apucarana)[ \t]+Jogo realizado em Curitiba[ \t]*$", r"\1  [jogo em Curitiba]",
+                     "explicação depois do jogo"),
+                    (r"^([ \t]*Araucária)[ \t]+0-0[ \t]+(Pindorama Siq)[ \t]+Pindorama perdeu o ponto desse jogo por utilizar jogadores irregulares[ \t]*$",
+                     r"\1  awd  \2  [W.O.: victory awarded to Araucária; pontos dados fora de campo (o Pindorama usou jogadores irregulares); placar de campo 0-0]",
+                     "pontos dados fora de campo")]),
+    ("pr1963.htm", [(r"^([ \t]*Comercial)[ \t]+0-0[ \t]+(Arapongas)[ \t]+Arapongas ganhou os pontos[ \t]*$",
+                     r"\1  awd  \2  [W.O.: victory awarded to Arapongas; pontos dados fora de campo; placar de campo 0-0]", "pontos dados fora de campo"),
+                    (r"^([ \t]*Independente)[ \t]+0-0[ \t]+(Comercial)[ \t]+Independente ganhou os pontos[ \t]*$",
+                     r"\1  awd  \2  [W.O.: victory awarded to Independente; pontos dados fora de campo; placar de campo 0-0]", "pontos dados fora de campo"),
+                    (r"^([ \t]*Mandaguari)[ \t]+0-0[ \t]+(Comercial)[ \t]+Mandaguari ganhou os pontos[ \t]*$",
+                     r"\1  awd  \2  [W.O.: victory awarded to Mandaguari; pontos dados fora de campo; placar de campo 0-0]", "pontos dados fora de campo")]),
+    ("pr1964.htm", [(r"^([ \t]*Palestra Itália)[ \t]+2-2[ \t]+(Primavera)[ \t]+Primavera ganhou os pontos da partida\.[ \t]*$",
+                     r"\1  awd  \2  [W.O.: victory awarded to Primavera; pontos dados fora de campo; placar de campo 2-2]", "pontos dados fora de campo"),
+                    (r"^([ \t]*Água Verde)[ \t]+1-2[ \t]+(Seleto)[ \t]+Água Verde ganhou os pontos da partida\.[ \t]*$",
+                     r"\1  awd  \2  [W.O.: victory awarded to Água Verde; pontos dados fora de campo; placar de campo 1-2]", "pontos dados fora de campo"),
+                    (r"^([ \t]*Iraty)[ \t]+2-1[ \t]+(Caramuru)[ \t]+Caramuru ganhou os pontos da partida\.[ \t]*$",
+                     r"\1  awd  \2  [W.O.: victory awarded to Caramuru; pontos dados fora de campo; placar de campo 2-1]", "pontos dados fora de campo"),
+                    (r"^([ \t]*Jandaia)[ \t]+1-0[ \t]+(Mandaguari)[ \t]+\* Mandaguari ganhou os pontos deste jogo\.[ \t]*$",
+                     r"\1  awd  \2  [W.O.: victory awarded to Mandaguari; pontos dados fora de campo; placar de campo 1-0]", "pontos dados fora de campo"),
+                    (r"^([ \t]*Comercial[ \t]+1-5[ \t]+Cambé)[ \t]+\* Comercial abandonou o campeonato e os pontos deste jogo[ \t]*$",
+                     r"\1  [o Comercial abandonou o campeonato]", "explicação depois do jogo")]),
+    ("pr1965.htm", [(r"^([ \t]*Paranavaí[ \t]+1-0[ \t]+Jandaia)[ \t]+\*Jogo cancelado e refeito em 01/01/1966[ \t]*$", r"\1 (cancelled)",
+                     "jogo cancelado (refeito em 01/01/1966)")]),
+    # 1971: a nota da linha é de outro jogo (o Apucarana desistiu), não do Paranavaí x Jandaia
+    ("pr1971.htm", [(r"^([^\n]*Paranavaí[ \t]+2-3[ \t]+Jandaia)[ \t]+O Apucarana desistiu do campeonato e os seus jogos foram cancelados\.[ \t]*$",
+                     r"\1", "nota de outro jogo na mesma linha")]),
+    ("pr1992.htm", [(r"\bTOLE1DO\b", "TOLEDO", "lixo do escaneamento")]),
     *[(f"pr{a}.htm", [(_data_barra_mes, None, "data \"[12/mai]\"")])
       for a in (1918, 1919, 1920, 1922, 1923, 1924, 1925, 1933, 1934, 1935, 1936, 1960, 1964, 1965)],
     *[(f"pr{a}.htm", [(_data_traco_mes, None, "data \"29-abr\" na frente de cada jogo, vários na mesma linha")])
@@ -323,6 +381,7 @@ _TACAS = {"First Taça - First Phase": "1º Turno", "First Taça - Semifinal": "
           "First Taça - Final": "1º Turno - Final", "Second Taça - First Phase": "2º Turno",
           "Second Taça - Semifinal": "2º Turno - Semifinal", "Second Taça - Final": "2º Turno - Final", "Final": "Final"}
 FASE_ANO: dict[str, dict[str, str]] = {
+    "1960": {"FINAL ESTADUAL": "Final"},   # a final estadual (Coritiba x Mandaguari), lida desde a revisão de 23/12
     "1916": {"APSA 1º Turno": "1º Turno|APSA", "APSA 2º Turno": "2º Turno|APSA", "LSP 1º Turno": "1º Turno|LSP",
              "LSP 2º Turno": "2º Turno|LSP", "FINAL": "Primeira fase - Final|LSP",
              "Jogo decisivo entre os campeões das ligas": "Final"},
@@ -553,8 +612,30 @@ def sem_sumulas(jogos: list) -> list:
     return saida
 
 
+# linhas com cara de jogo que não são jogo do campeonato: a coleta para em toda linha com placar que não lê (revisão de
+# 23/12, item 1); página -> [(padrão, motivo)]
+NAO_E_JOGO: dict[str, list[tuple[str, str]]] = {
+    "pr2021.htm": [(r"^FC Cascavel +1-1 +Londrina EC +PK: 5-6 +13/10", "súmula da volta da final, já lida (FC Cascavel 1-1 Londrina, "
+                    "5-6 nos pênaltis)")],
+    "pr1929.htm": [(r"^(?:Domingo|Segunda feira|Quinta feira),\s+\d+ de \w+ de 1929\s", "Liga Ponta-Grossense, regional: fica fora (o "
+                    "pacote tem a final estadual Atlético x Operário)"),
+                   (r"^(?:Olinda 4 x 3 Vila Estrella|União 3 x 3 B\.E\.Paranaense)", "Liga Ponta-Grossense, regional: fica fora")],
+    "pr1930.htm": [(r"^O Operário desistiu do segundo jogo", "frase")],
+    "pr1964.htm": [(r"^Primavera ganhou 1 ponto no empate", "frase (explica os pontos do Palestra x Primavera)"),
+                   (r"^Caramuru ganhou os pontos da derrota", "frase (explica os pontos do Iraty x Caramuru)"),
+                   (r"^Mandaguari[ \t]+1-1[ \t]+GERA[ \t]+\*Jogo aguardando confirmação", "a página diz que o jogo possivelmente não "
+                    "aconteceu ou foi anulado: fica fora")],
+    "pr1970.htm": [(r"^C\. A Seleto 1 X 4 C\. A\. Paranaense", "súmula do jogo do título (Seleto 1-4 Atlético, 13/09), já lido")],
+    "pr1971.htm": [(r"^Grêmio Oeste[ \t]+1-2[ \t]+Coritiba[ \t]+O Grêmio Oeste desistiu", "jogo cancelado: o Grêmio Oeste desistiu e os "
+                    "pontos dele foram cancelados")],
+}
+
+
 def ler(temporada: str):
     jogos, tabelas = rsssf.ler(ano_de(temporada), pagina_rsssf(temporada))
+    import edicoes
+    if temporada not in getattr(edicoes, "FUTEBOL_NACIONAL", {}):   # nos anos do Futebol Nacional (D-60) os jogos não vêm da página
+        rsssf.parar_se_perdeu(pagina_rsssf(temporada), jogos, NAO_E_JOGO)
     ANULADOS[temporada] = [j for j in jogos if ANULADO.search(j.nota)]
     jogos = [j for j in jogos if j not in ANULADOS[temporada] and not A_PARTE.match(j.fase)]
     tabelas = [tb for tb in tabelas if not A_PARTE.match(tb.fase)]

@@ -78,8 +78,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1973-0026,1973,Primeira fase,,,1973-11-11,,Amapá,Independente-AP,2,1,,,,,,,RSSSF Brasil,,,
 1973-0027,1973,Primeira fase,,,1973-11-18,,Ypiranga-AP,Guarany-AP,0,3,,,,,,,RSSSF Brasil,,,
 1973-0028,1973,Primeira fase,,,1973-11-18,,Santana,Trem,5,1,,,,,,,RSSSF Brasil,,,
-1973-0029,1973,Fase final,,,1973-11-25,,Macapá,Ypiranga-AP,3,1,,,,,,,RSSSF Brasil,,,
-1973-0030,1973,Fase final,,,1973-12-02,,Amapá,Guarany-AP,2,1,,,,,,,RSSSF Brasil,,,
+1973-0029,1973,Primeira fase,,,1973-11-18,,Trem,Independente-AP,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Trem (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1973-0030,1973,Primeira fase,,,1973-11-18,,Ypiranga-AP,Independente-AP,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Ypiranga-AP (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1973-0031,1973,Primeira fase,,,1973-11-18,,Macapá,Guarany-AP,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Macapá (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1973-0032,1973,Primeira fase,,,1973-11-18,,São José-AP,Trem,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do São José-AP (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1973-0033,1973,Primeira fase,,,1973-11-18,,Amapá,Treze de Setembro,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Amapá (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1973-0034,1973,Fase final,,,1973-11-25,,Macapá,Ypiranga-AP,3,1,,,,,,,RSSSF Brasil,,,
+1973-0035,1973,Fase final,,,1973-12-02,,Amapá,Guarany-AP,2,1,,,,,,,RSSSF Brasil,,,
 1974-0001,1974,1º Turno,,,,,Macapá,Ypiranga-AP,1,0,,,,,,,Futebol Nacional,,,
 1974-0002,1974,1º Turno,,,,,Guarany-AP,Amapá,1,0,,,,,,,Futebol Nacional,,,
 1974-0003,1974,2º Turno,,,1974-10-06,,Amapá,Santana,2,2,,,,,,,Futebol Nacional,,,

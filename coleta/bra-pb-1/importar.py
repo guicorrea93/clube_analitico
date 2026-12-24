@@ -344,6 +344,9 @@ def ler_rsssf(ano: int, mapa: dict[str, str], rs: list) -> list[Partida]:
         p = Partida(ano, j.fase, j.grupo, j.rodada, j.data, m, v, j.gm, j.gv, hora=j.hora or None, especial=j.especial,
                     estadio=j.estadio or None, publico=j.publico, fonte=fonte_rsssf(ano), gols_texto=j.gols, obs=j.nota, linha=j.linha)
         p.pen_m, p.pen_v = penaltis(f"{j.nota} {j.gols}")
+        if j.gm is None and j.especial == "emp":   # "[Tie]": empate de placar desconhecido (revisão de 23/12, item 1)
+            p.obs = "; ".join(x for x in ["placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)",
+                                          re.sub(r"^(?:score unknown;\s*)?draw;?\s*", "", j.nota or "").strip(" ;")] if x)
         if j.gm is None and j.especial in ("awd", "dns"):
             # W.O. sem placar ("A awd B [W.O.: victory awarded to A]"): vitória sem gols (D-15), pelo nome da própria página
             mw = re.search(r"awarded(?:\s+[\d-]+)?\s+to\s+(.+?)(?:[;,\]]|$)", j.nota or "")
@@ -376,6 +379,10 @@ def ler_rsssf(ano: int, mapa: dict[str, str], rs: list) -> list[Partida]:
 def campanha(partidas: list[Partida], so: set | None = None) -> dict[str, list[int]]:
     c: dict[str, list[int]] = defaultdict(lambda: [0] * 6)
     for p in partidas:
+        if p.gm is None and p.especial == "emp":   # empate de placar desconhecido: o empate conta, sem gols
+            for eu in (p.mandante, p.visitante):
+                c[eu][0] += 1; c[eu][2] += 1
+            continue
         if p.gm is None and p.especial in ("wo-m", "wo-v"):   # W.O. sem placar: vitória sem gols (wo_do_ogol)
             venc, perd = (p.mandante, p.visitante) if p.especial == "wo-m" else (p.visitante, p.mandante)
             c[venc][0] += 1; c[venc][1] += 1
@@ -566,7 +573,7 @@ def juntar_ogol(ano: int, partidas: list[Partida], og: list[dict], tabs: list[tu
             else:
                 log.append(f"{ano}: placar diferente no ogol — {nome(p.mandante)} x {nome(p.visitante)} ({p.data}): "
                            f"RSSSF {p.gm}-{p.gv}, ogol {alt[0]}-{alt[1]}; fica o da RSSSF")
-        elif p.gm is None and alt[0] is not None and p.especial not in ("wo-m", "wo-v"):
+        elif p.gm is None and alt[0] is not None and p.especial not in ("wo-m", "wo-v", "emp"):
             p.gm, p.gv = alt   # W.O. (e "bt", vitória sem placar conhecido) fica sem gols (D-15); o ogol grava 1-0
     if datas_trocadas:
         log.append(f"{ano}: data com dia e mês trocados na RSSSF em {len(datas_trocadas)} jogos (ex.: {nome(datas_trocadas[0].mandante)} x "
@@ -1150,7 +1157,7 @@ for _n in range(1, 5):
                      (" - Semifinal", 0.3), (" - Fase final", 0.5), (" - Final", 0.6)):
         ORDEM.setdefault(f"{_n}º Turno{_suf}", _n + _d)
 # fases que não são avanço na classificação: quem as joga fica com a fase anterior (o torneio de rebaixamento)
-FORA_DO_ALCANCE = {"Torneio de rebaixamento", "Repescagem", "Torneio extra", "Desempate do rebaixamento",
+FORA_DO_ALCANCE = {"Torneio de rebaixamento", "Repescagem", "Torneio extra", "Desempate do rebaixamento", "Desempate do 2º lugar",
                    "Desempate da vaga em 1982"}
 # turnos: valem como a 1ª fase para a fase alcançada (a ordem entre eles sai dos pontos)
 TURNO_ALCANCE = {"1º Turno": 1, "1º Turno - Semifinal": 1, "1º Turno - Final": 1, "2º Turno": 1, "2º Turno - Semifinal": 1,
@@ -1202,6 +1209,9 @@ def codigo_podio(c: str) -> str:
 # vice sem final de dois clubes, quando o 2º da tabela e o vice da Wikipédia divergem (revisão de 03/12): a decisão
 # pelo Futebol Nacional (temporada -> motivo); sem decisão, a importação para (classificacao, PARAR)
 VICE_PELA_WIKI: dict[str, str] = {
+    # 1931: a página dá o vencedor do desempate do 2º lugar ("Internacional are the 1931 Paraíba State League runner-up");
+    # o 2º da tabela calculada é o Santa Cruz (os jogos com o vencedor e sem placar entram desde a revisão de 23/12)
+    "1931": "Wikipédia e a página (Internacional, vencedor do desempate do 2º lugar); o 2º da tabela é o Santa Cruz",
     # o vice por duas das três fontes (Wikipédia, Futebol Nacional e a página da RSSSF); o 2º da tabela calculada é outro
     "1935": "Wikipédia e Futebol Nacional (Botafogo); o 2º da tabela é o Sol Levante",
     "1936": "Wikipédia e Futebol Nacional (Palmeiras); o 2º da tabela é o Pitaguares",
@@ -1213,6 +1223,9 @@ VICE_PELA_WIKI: dict[str, str] = {
     "1996": "Wikipédia e a tabela da fase final da página, com o ponto de bônus (Botafogo); o 2º da tabela é o Sousa",
 }
 VICE_PELA_TABELA: dict[str, str] = {
+    # 1932 (BRPB1-001): a tabela da página ("Standings based on known data": 2.Internacional, 14 pts) e o Futebol Nacional;
+    # a Wikipédia dá o Pitaguares. Com os 61 jogos sem placar de 1931-1958, a tabela calculada também dá o Internacional
+    "1932": "tabela da página e Futebol Nacional (Internacional); a Wikipédia dá o Pitaguares",
     "1990": "tabela e Wikipédia (Nacional de Patos)",
     "1943": "tabela e a classificação final da página (Felipeia); a Wikipédia dá o Cabo Branco, que não jogou",
     "1944": "tabela e Futebol Nacional (Treze); a Wikipédia dá o Dolaport",

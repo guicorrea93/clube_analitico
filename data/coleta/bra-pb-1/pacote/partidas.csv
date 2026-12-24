@@ -7,10 +7,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1923-0003,1923,Fase única,,,1923-09-16,,América (João Pessoa),Brasil FC-PB,4,0,,,,,,,RSSSF Brasil,,,
 1923-0004,1923,Fase única,,,1923-09-23,,Cabo Branco,Pitaguares,2,0,,,,,,,RSSSF Brasil,,,
 1923-0005,1923,Fase única,,,1923-09-30,,Sanhauá,América (João Pessoa),1,2,,,,,,,RSSSF Brasil,,,
-1923-0006,1923,Fase única,,,1923-10-21,,Pitaguares,Sanhauá,3,1,,,,,,,RSSSF Brasil,,,
-1923-0007,1923,Fase única,,,1923-10-28,,América (João Pessoa),Cabo Branco,0,0,,,,,,,RSSSF Brasil,,,
-1923-0008,1923,Fase única,,,1923-11-04,,Brasil FC-PB,Pitaguares,1,2,,,,,,,RSSSF Brasil,,,
-1923-0009,1923,Desempate,,,,,América (João Pessoa),Cabo Branco,2,1,,,,,,,RSSSF Brasil,,,
+1923-0006,1923,Fase única,,,1923-10-07,,Cabo Branco,Brasil FC-PB,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1923-0007,1923,Fase única,,,1923-10-21,,Pitaguares,Sanhauá,3,1,,,,,,,RSSSF Brasil,,,
+1923-0008,1923,Fase única,,,1923-10-28,,América (João Pessoa),Cabo Branco,0,0,,,,,,,RSSSF Brasil,,,
+1923-0009,1923,Fase única,,,1923-11-04,,Brasil FC-PB,Pitaguares,1,2,,,,,,,RSSSF Brasil,,,
+1923-0010,1923,Desempate,,,,,América (João Pessoa),Cabo Branco,2,1,,,,,,,RSSSF Brasil,,,
 1928-0001,1928,Fase única,,,1928-03-25,,Tibiri (Santa Rita),América (João Pessoa),0,0,,,,,,,RSSSF Brasil,,,
 1928-0002,1928,Fase única,,,1928-04-01,,Palmeiras-PB,Cabo Branco,3,2,,,,,,,RSSSF Brasil,,,
 1928-0003,1928,Fase única,,,1928-04-08,,Pitaguares,Tibiri (Santa Rita),6,0,,,,,,,RSSSF Brasil,,,
@@ -51,37 +52,69 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1929-0022,1929,Fase única,,,1929-08-04,,Pitaguares,Vasco da Gama-PB,2,2,,,,,,,Futebol Nacional,,,
 1929-0023,1929,Fase única,,,1929-08-11,,Palmeiras-PB,Pitaguares,5,1,,,,,,,Futebol Nacional,,,
 1929-0024,1929,Fase única,,,1929-08-18,,Cabo Branco,Palmeiras-PB,5,0,,,,,,,Futebol Nacional,,,
-1931-0001,1931,Fase única,,,1931-05-31,,Internacional (João Pessoa),Vasco da Gama-PB,3,1,,,,,,,RSSSF Brasil,,,
-1931-0002,1931,Fase única,,,1931-06-07,,Cabo Branco,Palmeiras-PB,2,0,,,,,,,RSSSF Brasil,,,
-1931-0003,1931,Fase única,,,1931-06-14,,Pitaguares,Santa Cruz (João Pessoa),3,0,,,,,,,RSSSF Brasil,,,
-1931-0004,1931,Fase única,,,1931-06-21,,Palmeiras-PB,Internacional (João Pessoa),4,0,,,,,,,RSSSF Brasil,,,
-1931-0005,1931,Fase única,,,1931-07-05,,Cabo Branco,Pitaguares,4,2,,,,,,,RSSSF Brasil,,,
-1931-0006,1931,Fase única,,,1931-08-02,,Santa Cruz (João Pessoa),Internacional (João Pessoa),2,0,,,,,,,RSSSF Brasil,,,
-1931-0007,1931,Fase única,,,1931-08-09,,Cabo Branco,Vasco da Gama-PB,2,1,,,,,,,RSSSF Brasil,,,
-1931-0008,1931,Fase única,,,1931-08-23,,Pitaguares,Palmeiras-PB,2,0,,,,,,,RSSSF Brasil,,,
-1931-0009,1931,Fase única,,,1931-08-30,,Cabo Branco,Santa Cruz (João Pessoa),2,1,,,,,,,RSSSF Brasil,,,
-1931-0010,1931,Fase única,,,1931-09-13,,Cabo Branco,Internacional (João Pessoa),3,1,,,,,,,RSSSF Brasil,,,
-1931-0011,1931,Fase única,,,1931-09-20,,Santa Cruz (João Pessoa),Palmeiras-PB,2,1,,,,,,,RSSSF Brasil,,,
-1931-0012,1931,Fase única,,,1931-10-05,,Vasco da Gama-PB,Santa Cruz (João Pessoa),2,2,,,,,,,RSSSF Brasil,,,
-1931-0013,1931,Fase única,,,1931-10-12,,Vasco da Gama-PB,Internacional (João Pessoa),1,1,,,,,,,RSSSF Brasil,,,
-1931-0014,1931,Fase única,,,1931-10-18,,Palmeiras-PB,Cabo Branco,0,4,,,,,,,RSSSF Brasil,,,
-1931-0015,1931,Fase única,,,1931-10-25,,Internacional (João Pessoa),Palmeiras-PB,5,1,,,,,,,RSSSF Brasil,,,
-1931-0016,1931,Fase única,,,1931-10-30,,Santa Cruz (João Pessoa),Vasco da Gama-PB,1,0,,,,,,,RSSSF Brasil,,,
-1931-0017,1931,Fase única,,,1931-11-01,,Pitaguares,Cabo Branco,1,4,,,,,,,RSSSF Brasil,,,
-1931-0018,1931,Fase única,,,1931-11-08,,Internacional (João Pessoa),Santa Cruz (João Pessoa),4,0,,,,,,,RSSSF Brasil,,,
-1931-0019,1931,Fase única,,,1931-11-15,,Vasco da Gama-PB,Cabo Branco,1,5,,,,,,,RSSSF Brasil,,,
-1932-0001,1932,Fase única,,,1932-06-05,,Palmeiras-PB,Pitaguares,2,3,,,,,,,RSSSF Brasil,,,
-1932-0002,1932,Fase única,,,1932-06-12,,Vasco da Gama-PB,Santa Cruz (João Pessoa),3,1,,,,,,,RSSSF Brasil,,,
-1932-0003,1932,Fase única,,,1932-06-19,,Vencedor,Internacional (João Pessoa),0,4,,,,,,,RSSSF Brasil,,,
-1932-0004,1932,Fase única,,,1932-07-03,,Pitaguares,Cabo Branco,2,0,,,,,,,RSSSF Brasil,,,
-1932-0005,1932,Fase única,,,1932-07-24,,Palmeiras-PB,Vasco da Gama-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Palmeiras-PB; Vasco abriu mão dos pontos
-1932-0006,1932,Fase única,,,1932-07-31,,Santa Cruz (João Pessoa),Cabo Branco,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Cabo Branco; Santa Cruz requested withdrawal from the league. Cabo Branco won the points.
-1932-0007,1932,Fase única,,,1932-08-07,,Vasco da Gama-PB,Vencedor,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Vencedor; Vasco requested withdrawal from the league. Vencedor won the points.
-1932-0008,1932,Fase única,,,1932-08-07,,Palmeiras-PB,Santa Cruz (João Pessoa),,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Palmeiras-PB; Palmeiras won the points
-1932-0009,1932,Fase única,,,1932-08-07,,Internacional (João Pessoa),Miramar-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Internacional (João Pessoa); Miramar requested withdrawal from the league. Internacional won the points.
-1932-0010,1932,Fase única,,,1932-08-14,,Vasco da Gama-PB,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Pitaguares; Pitaguares won the points
-1932-0011,1932,Fase única,,,1932-08-21,,Santa Cruz (João Pessoa),Miramar-PB,,,,,awd,,,,RSSSF Brasil,,,"W.O.: vitória do Miramar-PB; Miramar won the points, despite being suspended"
-1932-0012,1932,Fase única,,,1932-08-21,,Vasco da Gama-PB,Cabo Branco,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Cabo Branco; Cabo Branco won the points
+1931-0001,1931,Desempate do 2º lugar,,,1931-11-22,,Pitaguares,Santa Cruz (João Pessoa),,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Santa Cruz (João Pessoa) (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1931-0002,1931,Desempate do 2º lugar,,,1931-11-29,,Internacional (João Pessoa),Santa Cruz (João Pessoa),,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1931-0003,1931,Fase única,,,1931-05-31,,Internacional (João Pessoa),Vasco da Gama-PB,3,1,,,,,,,RSSSF Brasil,,,
+1931-0004,1931,Fase única,,,1931-06-07,,Cabo Branco,Palmeiras-PB,2,0,,,,,,,RSSSF Brasil,,,
+1931-0005,1931,Fase única,,,1931-06-14,,Pitaguares,Santa Cruz (João Pessoa),3,0,,,,,,,RSSSF Brasil,,,
+1931-0006,1931,Fase única,,,1931-06-21,,Palmeiras-PB,Internacional (João Pessoa),4,0,,,,,,,RSSSF Brasil,,,
+1931-0007,1931,Fase única,,,1931-07-05,,Cabo Branco,Pitaguares,4,2,,,,,,,RSSSF Brasil,,,
+1931-0008,1931,Fase única,,,1931-08-02,,Santa Cruz (João Pessoa),Internacional (João Pessoa),2,0,,,,,,,RSSSF Brasil,,,
+1931-0009,1931,Fase única,,,1931-08-09,,Cabo Branco,Vasco da Gama-PB,2,1,,,,,,,RSSSF Brasil,,,
+1931-0010,1931,Fase única,,,1931-08-23,,Pitaguares,Palmeiras-PB,2,0,,,,,,,RSSSF Brasil,,,
+1931-0011,1931,Fase única,,,1931-08-30,,Cabo Branco,Santa Cruz (João Pessoa),2,1,,,,,,,RSSSF Brasil,,,
+1931-0012,1931,Fase única,,,1931-09-06,,Internacional (João Pessoa),Pitaguares,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Pitaguares (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1931-0013,1931,Fase única,,,1931-09-07,,Palmeiras-PB,Vasco da Gama-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Vasco da Gama-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1931-0014,1931,Fase única,,,1931-09-13,,Cabo Branco,Internacional (João Pessoa),3,1,,,,,,,RSSSF Brasil,,,
+1931-0015,1931,Fase única,,,1931-09-20,,Santa Cruz (João Pessoa),Palmeiras-PB,2,1,,,,,,,RSSSF Brasil,,,
+1931-0016,1931,Fase única,,,1931-09-27,,Pitaguares,Vasco da Gama-PB,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1931-0017,1931,Fase única,,,1931-10-05,,Vasco da Gama-PB,Santa Cruz (João Pessoa),2,2,,,,,,,RSSSF Brasil,,,
+1931-0018,1931,Fase única,,,1931-10-12,,Vasco da Gama-PB,Internacional (João Pessoa),1,1,,,,,,,RSSSF Brasil,,,
+1931-0019,1931,Fase única,,,1931-10-18,,Palmeiras-PB,Cabo Branco,0,4,,,,,,,RSSSF Brasil,,,
+1931-0020,1931,Fase única,,,1931-10-24,,Santa Cruz (João Pessoa),Pitaguares,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Santa Cruz (João Pessoa) (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1931-0021,1931,Fase única,,,1931-10-25,,Internacional (João Pessoa),Palmeiras-PB,5,1,,,,,,,RSSSF Brasil,,,
+1931-0022,1931,Fase única,,,1931-10-30,,Santa Cruz (João Pessoa),Vasco da Gama-PB,1,0,,,,,,,RSSSF Brasil,,,
+1931-0023,1931,Fase única,,,1931-11-01,,Pitaguares,Cabo Branco,1,4,,,,,,,RSSSF Brasil,,,
+1931-0024,1931,Fase única,,,1931-11-08,,Internacional (João Pessoa),Santa Cruz (João Pessoa),4,0,,,,,,,RSSSF Brasil,,,
+1931-0025,1931,Fase única,,,1931-11-15,,Vasco da Gama-PB,Cabo Branco,1,5,,,,,,,RSSSF Brasil,,,
+1931-0026,1931,Fase única,,,1931-11-18,,Palmeiras-PB,Pitaguares,,,,,awd,,,,RSSSF Brasil,,[cancelled matches],W.O.: vitória do Pitaguares; Palmeiras entregou os pontos.
+1932-0001,1932,Fase única,,,1932-04-17,,Pitaguares,Miramar-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Pitaguares (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1932-0002,1932,Fase única,,,1932-04-24,,Cabo Branco,Palmeiras-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1932-0003,1932,Fase única,,,1932-05-08,,Internacional (João Pessoa),Vasco da Gama-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1932-0004,1932,Fase única,,,1932-05-22,,Santa Cruz (João Pessoa),Vencedor,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1932-0005,1932,Fase única,,,1932-05-29,,Miramar-PB,Cabo Branco,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1932-0006,1932,Fase única,,,1932-06-05,,Palmeiras-PB,Pitaguares,2,3,,,,,,,RSSSF Brasil,,,
+1932-0007,1932,Fase única,,,1932-06-12,,Vasco da Gama-PB,Santa Cruz (João Pessoa),3,1,,,,,,,RSSSF Brasil,,,
+1932-0008,1932,Fase única,,,1932-06-19,,Vencedor,Internacional (João Pessoa),0,4,,,,,,,RSSSF Brasil,,,
+1932-0009,1932,Fase única,,,1932-06-26,,Miramar-PB,Palmeiras-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1932-0010,1932,Fase única,,,1932-07-03,,Pitaguares,Cabo Branco,2,0,,,,,,,RSSSF Brasil,,,
+1932-0011,1932,Fase única,,,1932-07-10,,Santa Cruz (João Pessoa),Internacional (João Pessoa),,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1932-0012,1932,Fase única,,,1932-07-17,,Vasco da Gama-PB,Miramar-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Vasco da Gama-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1932-0013,1932,Fase única,,,1932-07-17,,Vencedor,Palmeiras-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1932-0014,1932,Fase única,,,1932-07-24,,Pitaguares,Santa Cruz (João Pessoa),,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1932-0015,1932,Fase única,,,1932-07-24,,Cabo Branco,Internacional (João Pessoa),,,,,awd,,,,RSSSF Brasil,,[cancelled],"placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1932-0016,1932,Fase única,,,1932-07-24,,Palmeiras-PB,Vasco da Gama-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Palmeiras-PB; Vasco abriu mão dos pontos
+1932-0017,1932,Fase única,,,1932-07-31,,Miramar-PB,Vencedor,,,,,awd,,,,RSSSF Brasil,,[cancelled],"placar desconhecido: vitória do Vencedor (a página diz só quem venceu; conta como vitória sem gols, como o W.O.; Vencedor won. Miramar abandoned the pitch and was suspended for three months."
+1932-0018,1932,Fase única,,,1932-07-31,,Santa Cruz (João Pessoa),Cabo Branco,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Cabo Branco; Santa Cruz requested withdrawal from the league. Cabo Branco won the points.
+1932-0019,1932,Fase única,,,1932-08-07,,Pitaguares,Internacional (João Pessoa),,,,,emp,,,,RSSSF Brasil,,[cancelled matches],placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1932-0020,1932,Fase única,,,1932-08-07,,Vasco da Gama-PB,Vencedor,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Vencedor; Vasco requested withdrawal from the league. Vencedor won the points.
+1932-0021,1932,Fase única,,,1932-08-07,,Palmeiras-PB,Santa Cruz (João Pessoa),,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Palmeiras-PB; Palmeiras won the points
+1932-0022,1932,Fase única,,,1932-08-07,,Internacional (João Pessoa),Miramar-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Internacional (João Pessoa); Miramar requested withdrawal from the league. Internacional won the points.
+1932-0023,1932,Fase única,,,1932-08-14,,Cabo Branco,Vencedor,,,,,awd,,,,RSSSF Brasil,,[cancelled match],"placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1932-0024,1932,Fase única,,,1932-08-14,,Vasco da Gama-PB,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Pitaguares; Pitaguares won the points
+1932-0025,1932,Fase única,,,1932-08-21,,Internacional (João Pessoa),Palmeiras-PB,,,,,awd,,,,RSSSF Brasil,,[cancelled matches],"placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1932-0026,1932,Fase única,,,1932-08-21,,Santa Cruz (João Pessoa),Miramar-PB,,,,,awd,,,,RSSSF Brasil,,,"W.O.: vitória do Miramar-PB; Miramar won the points, despite being suspended"
+1932-0027,1932,Fase única,,,1932-08-21,,Vasco da Gama-PB,Cabo Branco,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Cabo Branco; Cabo Branco won the points
+1932-0028,1932,Fase única,,,1932-08-28,,Vencedor,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Pitaguares (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1932-0029,1932,Fase única,,,1932-09-11,,Palmeiras-PB,Cabo Branco,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1932-0030,1932,Fase única,,,1932-09-18,,Vencedor,Santa Cruz (João Pessoa),,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Santa Cruz (João Pessoa) (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1932-0031,1932,Fase única,,,1932-10-09,,Cabo Branco,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1932-0032,1932,Fase única,,,1932-10-30,,Palmeiras-PB,Vencedor,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1932-0033,1932,Fase única,,,1932-11-06,,Santa Cruz (João Pessoa),Pitaguares,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1932-0034,1932,Fase única,,,1932-11-27,,Internacional (João Pessoa),Cabo Branco,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1932-0035,1932,Fase única,,,1932-12-04,,Cabo Branco,Santa Cruz (João Pessoa),,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1932-0036,1932,Fase única,,,1932-12-18,,Internacional (João Pessoa),Pitaguares,,,,,awd,,,,RSSSF Brasil,,[unknown date],"placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1932-0037,1932,Fase única,,,1933-01-08,,Vencedor,Cabo Branco,,,,,awd,,,,RSSSF Brasil,,[cancelled matches],"placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
 1933-0001,1933,Fase única,,,1933-04-09,,Palmeiras-PB,Vencedor,1,0,,,,,,,RSSSF Brasil,,,
 1933-0002,1933,Fase única,,,1933-04-23,,Cabo Branco,Vasco da Gama-PB,5,1,,,,,,,RSSSF Brasil,,,
 1933-0003,1933,Fase única,,,1933-04-30,,Internacional (João Pessoa),Pitaguares,4,0,,,,,,,RSSSF Brasil,,,
@@ -119,23 +152,48 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1933-0035,1933,Fase única,,,1933-10-29,,Internacional (João Pessoa),Palmeiras-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Palmeiras-PB
 1933-0036,1933,Fase única,,,1933-10-29,,Pitaguares,Vasco da Gama-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Pitaguares
 1933-0037,1933,Fase única,,,1933-10-29,,Internacional (João Pessoa),Cabo Branco,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Cabo Branco
-1933-0038,1933,Fase única,,,1933-11-19,,Pitaguares,Palmeiras-PB,0,1,,,,,,,RSSSF Brasil,,,
-1933-0039,1933,Fase única,,,1933-12-03,,Cabo Branco,Pitaguares,1,1,,,,,,,RSSSF Brasil,,[unknown date],
-1933-0040,1933,Fase única,,,1933-12-17,,Cabo Branco,Palmeiras-PB,2,2,,,,,,,RSSSF Brasil,,,
-1933-0041,1933,Fase única,,,1933-12-24,,Palmeiras-PB,Cabo Branco,3,4,,,,,,,RSSSF Brasil,,"[1] Cabo Branco lost the points for fielding Arnaldo von Sohsten, who was in irregular match condition. [1] O Cabo Branco perdeu os pontos desta partida pela inclusão irregular do atleta Arnaldo von Sohsten. *** PALMEIRAS are the 1933 Paraíba State League champions *** 1932 1934 list of champions composition of the championships",
+1933-0038,1933,Fase única,,,1933-11-12,,Sol Levante,Cabo Branco,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1933-0039,1933,Fase única,,,1933-11-19,,Pitaguares,Palmeiras-PB,0,1,,,,,,,RSSSF Brasil,,,
+1933-0040,1933,Fase única,,,1933-12-03,,Cabo Branco,Pitaguares,1,1,,,,,,,RSSSF Brasil,,[unknown date],
+1933-0041,1933,Fase única,,,1933-12-03,,Sol Levante,Vencedor,,,,,awd,,,,RSSSF Brasil,,[cancelled],"placar desconhecido: vitória do Sol Levante (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1933-0042,1933,Fase única,,,1933-12-17,,Cabo Branco,Palmeiras-PB,2,2,,,,,,,RSSSF Brasil,,,
+1933-0043,1933,Fase única,,,1933-12-24,,Palmeiras-PB,Cabo Branco,3,4,,,,,,,RSSSF Brasil,,"[1] Cabo Branco lost the points for fielding Arnaldo von Sohsten, who was in irregular match condition. [1] O Cabo Branco perdeu os pontos desta partida pela inclusão irregular do atleta Arnaldo von Sohsten. *** PALMEIRAS are the 1933 Paraíba State League champions *** 1932 1934 list of champions composition of the championships",
 1934-0001,1934,Fase única,,,1934-04-22,,Sport-PB,Botafogo-PB,1,5,,,,,,,RSSSF Brasil,,,
 1934-0002,1934,Fase única,,,1934-04-29,,Cabo Branco,Sol Levante,1,1,,,,,,,RSSSF Brasil,,,
-1934-0003,1934,Fase única,,,1934-05-13,,Sol Levante,Sport-PB,5,0,,,,,,,RSSSF Brasil,,,
-1934-0004,1934,Fase única,,,1934-06-03,,Sol Levante,Pitaguares,7,0,,,,,,,RSSSF Brasil,,"[1] Pitaguares remained in the field but stopped playing with a few minutes left in protest against the expelling of Patrício. After that, Sol Levante scored five goals.",
-1934-0005,1934,Fase única,,,1934-08-26,,Cabo Branco,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Cabo Branco; Cabo Branco won the points as Botafogo withdrew the league early in the week
+1934-0003,1934,Fase única,,,1934-05-06,,Pitaguares,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Pitaguares (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1934-0004,1934,Fase única,,,1934-05-13,,Sol Levante,Sport-PB,5,0,,,,,,,RSSSF Brasil,,,
+1934-0005,1934,Fase única,,,1934-05-20,,Botafogo-PB,Cabo Branco,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1934-0006,1934,Fase única,,,1934-06-03,,Sol Levante,Pitaguares,7,0,,,,,,,RSSSF Brasil,,"[1] Pitaguares remained in the field but stopped playing with a few minutes left in protest against the expelling of Patrício. After that, Sol Levante scored five goals.",
+1934-0007,1934,Fase única,,,1934-06-10,,Sport-PB,Cabo Branco,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1934-0008,1934,Fase única,,,1934-06-17,,Botafogo-PB,Sol Levante,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Sol Levante (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1934-0009,1934,Fase única,,,1934-07-01,,Pitaguares,Sport-PB,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1934-0010,1934,Fase única,,,1934-07-15,,Cabo Branco,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1934-0011,1934,Fase única,,,1934-07-29,,Botafogo-PB,Sport-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Botafogo-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1934-0012,1934,Fase única,,,1934-08-19,,Botafogo-PB,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Pitaguares; Pitaguares won the points as Botafogo fielded an irregular player
+1934-0013,1934,Fase única,,,1934-08-26,,Cabo Branco,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Cabo Branco; Cabo Branco won the points as Botafogo withdrew the league early in the week
+1934-0014,1934,Fase única,,,1934-08-28,,Sol Levante,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Sol Levante; Sol Levante probably won the points
 1935-0001,1935,Fase única,,,1935-04-28,,Pitaguares,Internacional (João Pessoa),1,3,,,,,,,RSSSF Brasil,,,
-1935-0002,1935,Fase única,,,1935-06-16,,Sol Levante,Internacional (João Pessoa),,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Sol Levante; Internacional não compareceu
-1935-0003,1935,Fase única,,,1935-06-23,,Internacional (João Pessoa),Palmeiras-PB,,,,,awd,,,,RSSSF Brasil,,[2] Match interrupted when there were 13' left and resumed in unknown date. Felipeia won. [3] Internacional quit the league due to transport difficulties. Points of the rest of the first stage matches were awarded to their opponents.,W.O.: vitória do Palmeiras-PB
-1935-0004,1935,Fase única,,,1935-07-14,,Pitaguares,Sol Levante,0,4,,,,,,,RSSSF Brasil,,,
-1935-0005,1935,Fase única,,,1935-09-01,,Felipeia,Palmeiras-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Palmeiras-PB; Felipeia abriu mão dos pontos
-1935-0006,1935,Fase única,,,1935-09-22,,Palmeiras-PB,Botafogo-PB,4,2,,,,,,,RSSSF Brasil,,,
-1935-0007,1935,Fase única,,,1935-10-06,,Botafogo-PB,Sol Levante,2,1,,,,,,,RSSSF Brasil,,,
-1935-0008,1935,Fase única,,,1935-10-20,,Sol Levante,Felipeia,4,2,,,,,,,RSSSF Brasil,,,
+1935-0002,1935,Fase única,,,1935-05-12,,Palmeiras-PB,Sol Levante,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1935-0003,1935,Fase única,,,1935-05-26,,Felipeia,Sol Levante,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Sol Levante (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1935-0004,1935,Fase única,,,1935-06-02,,Internacional (João Pessoa),Botafogo-PB,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1935-0005,1935,Fase única,,,1935-06-09,,Palmeiras-PB,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1935-0006,1935,Fase única,,,1935-06-16,,Sol Levante,Internacional (João Pessoa),,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Sol Levante; Internacional não compareceu
+1935-0007,1935,Fase única,,,1935-06-23,,Internacional (João Pessoa),Palmeiras-PB,,,,,awd,,,,RSSSF Brasil,,[2] Match interrupted when there were 13' left and resumed in unknown date. Felipeia won. [3] Internacional quit the league due to transport difficulties. Points of the rest of the first stage matches were awarded to their opponents.,W.O.: vitória do Palmeiras-PB
+1935-0008,1935,Fase única,,,1935-06-30,,Sol Levante,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Sol Levante (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1935-0009,1935,Fase única,,,1935-07-07,,Botafogo-PB,Palmeiras-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Botafogo-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1935-0010,1935,Fase única,,,1935-07-14,,Pitaguares,Sol Levante,0,4,,,,,,,RSSSF Brasil,,,
+1935-0011,1935,Fase única,,,1935-07-21,,Palmeiras-PB,Felipeia,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1935-0012,1935,Fase única,,,1935-07-28,,Botafogo-PB,Felipeia,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Botafogo-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1935-0013,1935,Fase única,,,1935-08-11,,Felipeia,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Botafogo-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1935-0014,1935,Fase única,,,1935-08-18,,Sol Levante,Palmeiras-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1935-0015,1935,Fase única,,,1935-08-25,,Botafogo-PB,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Botafogo-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1935-0016,1935,Fase única,,,1935-09-01,,Felipeia,Palmeiras-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Palmeiras-PB; Felipeia abriu mão dos pontos
+1935-0017,1935,Fase única,,,1935-09-15,,Sol Levante,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Sol Levante (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1935-0018,1935,Fase única,,,1935-09-22,,Palmeiras-PB,Botafogo-PB,4,2,,,,,,,RSSSF Brasil,,,
+1935-0019,1935,Fase única,,,1935-09-29,,Pitaguares,Felipeia,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Pitaguares (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1935-0020,1935,Fase única,,,1935-10-06,,Botafogo-PB,Sol Levante,2,1,,,,,,,RSSSF Brasil,,,
+1935-0021,1935,Fase única,,,1935-10-13,,Pitaguares,Palmeiras-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1935-0022,1935,Fase única,,,1935-10-20,,Sol Levante,Felipeia,4,2,,,,,,,RSSSF Brasil,,,
 1936-0001,1936,Fase única,,,1936-06-07,,Botafogo-PB,Palmeiras-PB,1,1,,,,,,,RSSSF Brasil,,,
 1936-0002,1936,Fase única,,,1936-06-14,,União-PB,Sol Levante,1,3,,,,,,,RSSSF Brasil,,,
 1936-0003,1936,Fase única,,,1936-06-21,,Pitaguares,Felipeia,2,1,,,,,,,RSSSF Brasil,,,
@@ -164,8 +222,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1936-0026,1936,Fase única,,,1936-12-06,,Pitaguares,Botafogo-PB,2,1,,,,,,,RSSSF Brasil,,,
 1936-0027,1936,Fase única,,,1936-12-08,,União-PB,Felipeia,2,1,,,,,,,RSSSF Brasil,,,
 1936-0028,1936,Fase única,,,1936-12-13,,Sol Levante,Botafogo-PB,2,3,,,,,,,RSSSF Brasil,,,
-1936-0029,1936,Fase única,,,1936-12-20,,Felipeia,Palmeiras-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Felipeia; Felipeia gave away the points to Palmeiras
-1936-0030,1936,Fase única,,,1936-12-27,,União-PB,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Pitaguares; Pitaguares gave away the points to União
+1936-0029,1936,Fase única,,,1936-12-20,,Felipeia,Palmeiras-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Palmeiras-PB; Felipeia gave away the points to Palmeiras
+1936-0030,1936,Fase única,,,1936-12-27,,União-PB,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do União-PB; Pitaguares gave away the points to União
 1937-0001,1937,Fase única,,,1937-04-18,,Botafogo-PB,Palmeiras-PB,3,1,,,,,,,RSSSF Brasil,,,
 1937-0002,1937,Fase única,,,1937-04-21,,Sol Levante,Sport-PB,2,0,,,,,,,RSSSF Brasil,,,
 1937-0003,1937,Fase única,,,1937-04-25,,Felipeia,União-PB,4,1,,,,,,,RSSSF Brasil,,,
@@ -194,20 +252,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1937-0026,1937,Fase única,,,1937-09-19,,Sol Levante,Palmeiras-PB,3,3,,,,,,,RSSSF Brasil,,,
 1937-0027,1937,Fase única,,,1937-09-26,,Felipeia,Sport-PB,4,1,,,,,,,RSSSF Brasil,,,
 1937-0028,1937,Fase única,,,1937-10-03,,Botafogo-PB,União-PB,1,0,,,,,,,RSSSF Brasil,,,
-1937-0029,1937,Fase única,,,1937-10-10,,Pitaguares,Sol Levante,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Pitaguares; Pitaguares gave away the points to Sol Levante
+1937-0029,1937,Fase única,,,1937-10-10,,Pitaguares,Sol Levante,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Sol Levante; Pitaguares gave away the points to Sol Levante
 1937-0030,1937,Fase única,,,1937-10-12,,União-PB,Palmeiras-PB,3,2,,,,,,,RSSSF Brasil,,,
-1937-0031,1937,Fase única,,,1937-10-13,,Sport-PB,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Pitaguares; Pitaguares gave away the points to Sport
+1937-0031,1937,Fase única,,,1937-10-13,,Sport-PB,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Sport-PB; Pitaguares gave away the points to Sport
 1937-0032,1937,Fase única,,,1937-10-17,,União-PB,Sol Levante,0,1,,,,,,,RSSSF Brasil,,,
 1937-0033,1937,Fase única,,,1937-10-24,,Felipeia,Botafogo-PB,0,1,,,,,,,RSSSF Brasil,,,
-1937-0034,1937,Fase única,,,1937-10-26,,Pitaguares,Palmeiras-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Pitaguares; Pitaguares gave away the points to Palmeiras
+1937-0034,1937,Fase única,,,1937-10-26,,Pitaguares,Palmeiras-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Palmeiras-PB; Pitaguares gave away the points to Palmeiras
 1937-0035,1937,Fase única,,,1937-11-07,,Sport-PB,União-PB,2,2,,,,,,,RSSSF Brasil,,,
 1937-0036,1937,Fase única,,,1937-11-21,,Sol Levante,Felipeia,2,5,,,,,,,RSSSF Brasil,,,
-1937-0037,1937,Fase única,,,1937-11-21,,Palmeiras-PB,Sport-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Palmeiras-PB
-1937-0038,1937,Fase única,,,1937-11-21,,Felipeia,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Pitaguares
-1937-0039,1937,Fase única,,,1937-11-21,,Sol Levante,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Botafogo-PB
-1937-0040,1937,Fase única,,,1937-11-21,,Palmeiras-PB,Felipeia,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Palmeiras-PB
-1937-0041,1937,Fase única,,,1937-11-21,,Botafogo-PB,Sport-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Botafogo-PB
-1937-0042,1937,Fase única,,,1937-11-21,,Pitaguares,União-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Pitaguares
+1937-0037,1937,Fase única,,,1937-11-21,,Palmeiras-PB,Sport-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Sport-PB
+1937-0038,1937,Fase única,,,1937-11-21,,Felipeia,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Felipeia
+1937-0039,1937,Fase única,,,1937-11-21,,Sol Levante,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Sol Levante
+1937-0040,1937,Fase única,,,1937-11-21,,Palmeiras-PB,Felipeia,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Felipeia
+1937-0041,1937,Fase única,,,1937-11-21,,Botafogo-PB,Sport-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Sport-PB
+1937-0042,1937,Fase única,,,1937-11-21,,Pitaguares,União-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do União-PB
 1937-0043,1937,Desempate,,,1937-11-28,,Sport-PB,União-PB,1,1,,,,,,,RSSSF Brasil,,,1-0 a.e.t.
 1937-0044,1937,Desempate,,,1937-12-05,,Felipeia,Sol Levante,4,0,,,,,,,RSSSF Brasil,,,
 1937-0045,1937,Desempate,,,1937-12-12,,Sport-PB,Felipeia,3,3,,,,,,,RSSSF Brasil,,,
@@ -451,14 +509,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1947-0022,1947,1º Turno,,,1947-10-26,,Botafogo-PB,Equador-PB,1,4,,,,,,,RSSSF Brasil,,,
 1947-0023,1947,1º Turno,,,1947-11-09,,União-PB,Central-PB,0,2,,,,,,,RSSSF Brasil,,,
 1947-0024,1947,1º Turno,,,1947-11-23,,Equador-PB,União-PB,1,0,,,,,,,RSSSF Brasil,,,
-1947-0025,1947,2º Turno,,,1948-01-18,,Central-PB,Equador-PB,1,5,,,,,,,RSSSF Brasil,,,
-1947-0026,1947,2º Turno,,,1948-01-25,,Ipiranga-PB,Botafogo-PB,0,2,,,,,,,RSSSF Brasil,,,
-1947-0027,1947,2º Turno,,,1948-02-22,,Central-PB,Ipiranga-PB,1,4,,,,,,,RSSSF Brasil,,,
-1947-0028,1947,2º Turno,,,1948-03-07,,Equador-PB,Botafogo-PB,1,1,,,,,,,RSSSF Brasil,,,
-1947-0029,1947,2º Turno,,,1948-03-14,,Equador-PB,Ipiranga-PB,1,0,,,,,,,RSSSF Brasil,,,
-1947-0030,1947,2º Turno,,,1948-03-21,,Equador-PB,Botafogo-PB,3,4,,,,,,,RSSSF Brasil,,,
-1947-0031,1947,Final,,,1948-04-04,,Botafogo-PB,Ipiranga-PB,8,1,,,,,,,RSSSF Brasil,,,
-1947-0032,1947,Final,,,1948-04-25,,Ipiranga-PB,Botafogo-PB,1,5,,,,,,,RSSSF Brasil,,,
+1947-0025,1947,1º Turno,,,1947-12-07,,Ipiranga-PB,Auto Esporte,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1947-0026,1947,2º Turno,,,1948-01-18,,Central-PB,Equador-PB,1,5,,,,,,,RSSSF Brasil,,,
+1947-0027,1947,2º Turno,,,1948-01-25,,Ipiranga-PB,Botafogo-PB,0,2,,,,,,,RSSSF Brasil,,,
+1947-0028,1947,2º Turno,,,1948-02-22,,Central-PB,Ipiranga-PB,1,4,,,,,,,RSSSF Brasil,,,
+1947-0029,1947,2º Turno,,,1948-02-29,,Botafogo-PB,Central-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Botafogo-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1947-0030,1947,2º Turno,,,1948-03-07,,Equador-PB,Botafogo-PB,1,1,,,,,,,RSSSF Brasil,,,
+1947-0031,1947,2º Turno,,,1948-03-14,,Equador-PB,Ipiranga-PB,1,0,,,,,,,RSSSF Brasil,,,
+1947-0032,1947,2º Turno,,,1948-03-21,,Equador-PB,Botafogo-PB,3,4,,,,,,,RSSSF Brasil,,,
+1947-0033,1947,Final,,,1948-04-04,,Botafogo-PB,Ipiranga-PB,8,1,,,,,,,RSSSF Brasil,,,
+1947-0034,1947,Final,,,1948-04-25,,Ipiranga-PB,Botafogo-PB,1,5,,,,,,,RSSSF Brasil,,,
 1948-0001,1948,1º Turno,,1,1948-06-27,,Ipiranga-PB,Central-PB,3,4,,,,,,,RSSSF Brasil,,,
 1948-0002,1948,1º Turno,,1,1948-07-04,,Auto Esporte,Botafogo-PB,1,6,,,,,,,RSSSF Brasil,,,
 1948-0003,1948,1º Turno,,1,1948-07-11,,Equador-PB,19 de Março,2,1,,,,,,,RSSSF Brasil,,,
@@ -584,15 +644,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1955-0006,1955,1º Turno,,,1955-09-20,,Botafogo-PB,Arsenal-PB,4,1,,,,,,,RSSSF Brasil,,,
 1955-0007,1955,1º Turno,,,1955-09-23,,União-PB,Auto Esporte,3,4,,,,,,,RSSSF Brasil,,,
 1955-0008,1955,1º Turno,,,1955-09-25,,Arsenal-PB,Oitizeiro,2,4,,,,,,,RSSSF Brasil,,,
-1955-0009,1955,1º Turno,,,1955-10-09,,Auto Esporte,Botafogo-PB,2,2,,,,,,,RSSSF Brasil,,,
-1955-0010,1955,1º Turno,,,1955-10-11,,União-PB,Oitizeiro,2,2,,,,,,,RSSSF Brasil,,,
-1955-0011,1955,1º Turno,,,1955-10-14,,Arsenal-PB,Santos-PB,0,3,,,,,,,RSSSF Brasil,,,
-1955-0012,1955,2º Turno,,1,1956-01-22,,Auto Esporte,Oitizeiro,2,1,,,,,,,RSSSF Brasil,,,
-1955-0013,1955,2º Turno,,2,1956-01-25,,Oitizeiro,Botafogo-PB,0,8,,,,,,,RSSSF Brasil,,,
-1955-0014,1955,2º Turno,,3,1956-02-05,,Botafogo-PB,Auto Esporte,1,1,,,,,,,RSSSF Brasil,,,
-1955-0015,1955,Final,,,1956-02-26,,Auto Esporte,Botafogo-PB,0,4,,,,,,,RSSSF Brasil,,,
-1955-0016,1955,Final,,,1956-03-04,,Botafogo-PB,Auto Esporte,0,2,,,,,,,RSSSF Brasil,,,
-1955-0017,1955,Final,,,1956-03-11,,Botafogo-PB,Auto Esporte,1,0,,,,,,,RSSSF Brasil,,,
+1955-0009,1955,1º Turno,,,1955-09-30,,Botafogo-PB,União-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Botafogo-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1955-0010,1955,1º Turno,,,1955-10-07,,Oitizeiro,Santos-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Oitizeiro (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1955-0011,1955,1º Turno,,,1955-10-09,,Auto Esporte,Botafogo-PB,2,2,,,,,,,RSSSF Brasil,,,
+1955-0012,1955,1º Turno,,,1955-10-11,,União-PB,Oitizeiro,2,2,,,,,,,RSSSF Brasil,,,
+1955-0013,1955,1º Turno,,,1955-10-14,,Arsenal-PB,Santos-PB,0,3,,,,,,,RSSSF Brasil,,,
+1955-0014,1955,2º Turno,,1,1956-01-22,,Auto Esporte,Oitizeiro,2,1,,,,,,,RSSSF Brasil,,,
+1955-0015,1955,2º Turno,,2,1956-01-25,,Oitizeiro,Botafogo-PB,0,8,,,,,,,RSSSF Brasil,,,
+1955-0016,1955,2º Turno,,3,1956-02-05,,Botafogo-PB,Auto Esporte,1,1,,,,,,,RSSSF Brasil,,,
+1955-0017,1955,Final,,,1956-02-26,,Auto Esporte,Botafogo-PB,0,4,,,,,,,RSSSF Brasil,,,
+1955-0018,1955,Final,,,1956-03-04,,Botafogo-PB,Auto Esporte,0,2,,,,,,,RSSSF Brasil,,,
+1955-0019,1955,Final,,,1956-03-11,,Botafogo-PB,Auto Esporte,1,0,,,,,,,RSSSF Brasil,,,
 1956-0001,1956,1º Turno,,,1956-06-03,,Oitizeiro,Arsenal-PB,4,2,,,,,,,RSSSF Brasil,,,
 1956-0002,1956,1º Turno,,,1956-06-09,,Auto Esporte,Vasco da Gama-PB,8,1,,,,,,,RSSSF Brasil,,,
 1956-0003,1956,1º Turno,,,1956-06-10,,Botafogo-PB,Santos-PB,1,1,,,,,,,RSSSF Brasil,,,
@@ -615,13 +677,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1956-0020,1956,2º Turno,,,1956-09-02,,Santos-PB,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,Original score 0-4. Botafogo lost the points of this match in the sports court
 1956-0021,1956,2º Turno,,,1956-09-08,,Oitizeiro,Santos-PB,0,1,,,,,,,RSSSF Brasil,,,
 1956-0022,1956,2º Turno,,,1956-09-09,,Botafogo-PB,Vasco da Gama-PB,4,2,,,,,,,RSSSF Brasil,,,
-1956-0023,1956,2º Turno,,,1956-09-16,,Auto Esporte,Botafogo-PB,1,3,,,,,,,RSSSF Brasil,,,
-1956-0024,1956,2º Turno,,,1957-01-06,,Vasco da Gama-PB,Auto Esporte,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Auto Esporte; Vasco once again did not show
-1956-0025,1956,Desempate do 2º turno,,,,,Auto Esporte,Santos-PB,0,0,,,,,,,RSSSF Brasil,,,
-1956-0026,1956,Desempate do 2º turno,,,,,Santos-PB,Auto Esporte,,,,,awd,,,,RSSSF Brasil,,"[1] Santos gave away the points of the replay match to Auto Esporte, who qualified for the tiebreak final. [1] O Santos entregou os pontos ao Auto Esporte, que classificou-se para decidir o returno contra o Botafogo. Match 2 [Mar 24]",W.O.: vitória do Auto Esporte
-1956-0027,1956,Desempate do 2º turno,,,,,Auto Esporte,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Auto Esporte
-1956-0028,1956,Final,,,,,Botafogo-PB,Auto Esporte,1,2,,,,,,,RSSSF Brasil,,,
-1956-0029,1956,Final,,,,,Auto Esporte,Botafogo-PB,2,1,,,,,,,RSSSF Brasil,,,
+1956-0023,1956,2º Turno,,,1956-09-15,,Santos-PB,Vasco da Gama-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Santos-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1956-0024,1956,2º Turno,,,1956-09-16,,Auto Esporte,Botafogo-PB,1,3,,,,,,,RSSSF Brasil,,,
+1956-0025,1956,2º Turno,,,1957-01-06,,Vasco da Gama-PB,Auto Esporte,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Auto Esporte; Vasco once again did not show
+1956-0026,1956,Desempate do 2º turno,,,,,Auto Esporte,Santos-PB,0,0,,,,,,,RSSSF Brasil,,,
+1956-0027,1956,Desempate do 2º turno,,,,,Santos-PB,Auto Esporte,,,,,awd,,,,RSSSF Brasil,,"[1] Santos gave away the points of the replay match to Auto Esporte, who qualified for the tiebreak final. [1] O Santos entregou os pontos ao Auto Esporte, que classificou-se para decidir o returno contra o Botafogo. Match 2 [Mar 24]",W.O.: vitória do Auto Esporte
+1956-0028,1956,Desempate do 2º turno,,,,,Auto Esporte,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Auto Esporte
+1956-0029,1956,Final,,,,,Botafogo-PB,Auto Esporte,1,2,,,,,,,RSSSF Brasil,,,
+1956-0030,1956,Final,,,,,Auto Esporte,Botafogo-PB,2,1,,,,,,,RSSSF Brasil,,,
 1957-0001,1957,Fase única,,1,1957-08-10,,Botafogo-PB,Oitizeiro,8,0,,,,,,,RSSSF Brasil,,,
 1957-0002,1957,Fase única,,1,1957-08-18,,Auto Esporte,Santos-PB,3,0,,,,,,,RSSSF Brasil,,,
 1957-0003,1957,Fase única,,2,1957-08-25,,Oitizeiro,Estrela do Mar-PB,1,4,,,,,,,RSSSF Brasil,,,
@@ -677,7 +740,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1958-0033,1958,2º Turno,,4,1958-11-23,,Santos-PB,Íbis-PB,0,2,,,,,,,RSSSF Brasil,,,
 1958-0034,1958,2º Turno,,5,1958-11-30,,Oitizeiro,Auto Esporte,2,3,,,,,,,RSSSF Brasil,,,
 1958-0035,1958,2º Turno,,5,1958-12-07,,Íbis-PB,Estrela do Mar-PB,2,1,,,,,,,RSSSF Brasil,,[unknown date],
-1958-0036,1958,Desempate do 2º turno,,,1958-12-21,,Auto Esporte,Íbis-PB,3,1,,,,,,,RSSSF Brasil,,,
+1958-0036,1958,2º Turno,,5,1958-12-07,,Comerciários,Santos-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Comerciários (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1958-0037,1958,Desempate do 2º turno,,,1958-12-21,,Auto Esporte,Íbis-PB,3,1,,,,,,,RSSSF Brasil,,,
 1959-0001,1959,1º Turno,,,1959-06-06,,Auto Esporte,Comerciários,7,2,,,,,,,RSSSF Brasil,,,
 1959-0002,1959,1º Turno,,,1959-06-07,,Red Cross,Íbis-PB,1,1,,,,,,,RSSSF Brasil,,,
 1959-0003,1959,1º Turno,,,1959-06-13,,Santos-PB,Oitizeiro,1,0,,,,,,,RSSSF Brasil,,,
@@ -1613,11 +1677,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1973-0053,1973,2º Turno,,,1973-09-23,,Campinense,Treze,0,0,,,,,,,RSSSF Brasil,,,
 1973-0054,1973,2º Turno,,,1973-09-23,,Esporte de Patos,Nacional-PB,0,1,,,,,,,RSSSF Brasil,,,
 1973-0055,1973,2º Turno,,,,,Auto Esporte,Nacional-PB,1,1,,,,,,,RSSSF Brasil,,,
-1973-0056,1973,Desempate,,,1973-09-30,,Treze,Nacional-PB,1,0,,,,,,,RSSSF Brasil,,,
-1973-0057,1973,Desempate,,,1973-10-07,,Nacional-PB,Treze,0,1,,,,,,,RSSSF Brasil,,,
-1973-0058,1973,Final,,,1973-10-14,,Campinense,Treze,0,0,,,,,,,RSSSF Brasil,,,
-1973-0059,1973,Final,,,1973-10-21,,Treze,Campinense,0,1,,,,,,,RSSSF Brasil,,,
-1973-0060,1973,Final,,,1973-10-28,,Campinense,Treze,2,1,,,,,,,RSSSF Brasil,,,
+1973-0056,1973,2º Turno,,,,,Santos-PB,Guarabira EC,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Santos-PB
+1973-0057,1973,Desempate,,,1973-09-30,,Treze,Nacional-PB,1,0,,,,,,,RSSSF Brasil,,,
+1973-0058,1973,Desempate,,,1973-10-07,,Nacional-PB,Treze,0,1,,,,,,,RSSSF Brasil,,,
+1973-0059,1973,Final,,,1973-10-14,,Campinense,Treze,0,0,,,,,,,RSSSF Brasil,,,
+1973-0060,1973,Final,,,1973-10-21,,Treze,Campinense,0,1,,,,,,,RSSSF Brasil,,,
+1973-0061,1973,Final,,,1973-10-28,,Campinense,Treze,2,1,,,,,,,RSSSF Brasil,,,
 1974-0001,1974,Primeira fase,,,1974-03-17,,Santa Cruz-PB,Treze,1,1,,,,,,,RSSSF Brasil,,,
 1974-0002,1974,Primeira fase,,,1974-03-17,,Nacional-PB,Botafogo (Cajazeiras),0,1,,,,,,,RSSSF Brasil,,,
 1974-0003,1974,Primeira fase,,,1974-03-17,,Santos-PB,Botafogo-PB,3,2,,,,,,,RSSSF Brasil,,,
@@ -7675,7 +7740,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0048,2024,Semifinal,,2,2024-04-02,18:30,Serra Branca-PB,Botafogo-PB,1,2,,,,O Amigão,,,RSSSF Brasil,ogol:10004686,51 Marcelo Toscano;  Pipico  5 Bruno Leite  84,
 2024-0049,2024,Semifinal,,2,2024-04-03,20:00,Treze,Sousa,0,0,,,,O Amigão,,,RSSSF Brasil,ogol:10004685,,
 2024-0050,2024,Final,,1,2024-04-06,19:00,Sousa,Botafogo-PB,0,0,,,,Marizão,,,RSSSF Brasil,ogol:10024614,,
-2024-0051,2024,Final,,2,2024-04-13,19:00,Botafogo-PB,Sousa,1,1,,,,Almeidão,,,RSSSF Brasil,ogol:10024615,P.K.: 3-4   89 Bruno Leite;  Diego Ceará  51,
+2024-0051,2024,Final,,2,2024-04-13,19:00,Botafogo-PB,Sousa,1,1,3,4,,Almeidão,,,RSSSF Brasil,ogol:10024615,89 Bruno Leite;  Diego Ceará  51,
 2025-0001,2025,Primeira fase,,,2025-01-11,16:30,Serra Branca-PB,Campinense,1,0,,,,,,,ogol,ogol:10646335,,
 2025-0002,2025,Primeira fase,,,2025-01-12,16:00,Botafogo-PB,Nacional-PB,4,2,,,,,,,ogol,ogol:10646336,,
 2025-0003,2025,Primeira fase,,,2025-01-12,16:00,Treze,Auto Esporte,1,1,,,,,,,ogol,ogol:10646338,,

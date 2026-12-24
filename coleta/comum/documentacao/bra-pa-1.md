@@ -5,9 +5,9 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 114, de 1908 a 2026; sem nenhum jogo: 1910, 1915, 1916, 1918, 1919, 1925, 1926, 1927, 1928, 1930, 1931, 1932, 1933, 1934, 1936, 1940, 1941, 1943, 1944, 1945, 1948, 1949, 1950, 1951, 1954, 1955, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1971.
-- **Jogos:** 4659; **gols:** 13255; **gols com autor:** 3581 (27%); **cartões:** 0.
+- **Jogos:** 4662; **gols:** 13255; **gols com autor:** 3593 (27%); **cartões:** 0.
 - **Clubes:** 67; **artilheiros:** 74 temporadas com artilheiro (84 linhas, com empates).
-- **Classificação final:** 76 temporadas; **rodada a rodada:** 30 temporadas.
+- **Classificação final:** 76 temporadas; **rodada a rodada:** 31 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2250 linhas.
 - **No banco (`db/futebol.db`):** sim (114 edições, 4659 jogos).
 - **Observação da competição:** 1ª divisão do Pará, de 1908 a 2026 (não houve campeonato em 1909, 1911, 1912, 1935 e 1946). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 275 tabelas fecham com os jogos e 109 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1914, 1917, 1923, 1968, 1970, 1972, 1973, 1974, 1975, 1977, 1978, 1979, 1981, 1982, 1983, 1984, 1986, 1988, 1989, 1991, 1993, 1996, 1997, 1998, 1999, 2001, 2003, 2005, 2006, 2008, 2012, 2013, 2016, 2018.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 276 tabelas fecham com os jogos e 108 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1914, 1917, 1923, 1970, 1972, 1973, 1974, 1975, 1977, 1978, 1979, 1981, 1982, 1983, 1984, 1986, 1988, 1989, 1991, 1993, 1996, 1997, 1998, 1999, 2001, 2003, 2005, 2006, 2008, 2012, 2013, 2016, 2018.
 - Temporadas sem tabela para conferir: 1910, 1915, 1916, 1918, 1919, 1920, 1921, 1922, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1936, 1937, 1938, 1939, 1940, 1941, 1943, 1944, 1945, 1948, 1949, 1950, 1951, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1971, 1992, 1994, 2000, 2025.
 - Temporadas com menos jogos do que o ogol: 2004 (101 de 102).
 
@@ -39,15 +39,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1930s | 31 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 20 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 61 | 100% | 0% | 0% | 0% | 0% | 0% | 1% | 0.0 |
-| 1960s | 79 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 80 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 508 | 100% | 0% | 6% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 826 | 100% | 0% | 27% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 827 | 100% | 0% | 27% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 695 | 90% | 0% | 55% | 0% | 0% | 0% | 13% | 0.0 |
-| 2000s | 1102 | 91% | 7% | 87% | 0% | 0% | 0% | 38% | 0.0 |
+| 2000s | 1103 | 91% | 7% | 87% | 0% | 0% | 0% | 38% | 0.0 |
 | 2010s | 791 | 100% | 80% | 83% | 0% | 0% | 0% | 60% | 0.0 |
-| 2020s | 409 | 100% | 100% | 65% | 0% | 0% | 0% | 76% | 0.0 |
+| 2020s | 409 | 100% | 100% | 66% | 0% | 0% | 0% | 77% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 4539; ogol: 120.
+**Fonte de cada jogo:** RSSSF Brasil: 4548; ogol: 114.
 
 ## 5. Formato ao longo do tempo
 
@@ -171,8 +171,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1999: 2 grupos + mata-mata + pontos corridos + mata-mata
 - 2000 a 2003: pontos corridos + mata-mata
 - 2004: pontos corridos
-- 2005: pontos corridos + 2 grupos + mata-mata + 2 grupos + mata-mata
-- 2006: pontos corridos + 2 grupos + mata-mata
+- 2005 a 2006: pontos corridos + 2 grupos + mata-mata + 2 grupos + mata-mata
 - 2007 a 2014: pontos corridos + mata-mata + pontos corridos + mata-mata
 - 2015: 2 grupos + mata-mata + pontos corridos + mata-mata
 - 2016: 2 grupos + pontos corridos + mata-mata
@@ -180,7 +179,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2025: 2 grupos + mata-mata
 - 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Final (43); Primeira fase (39); Segunda fase (33); 1º Turno (25); 2º Turno (25); Terceira fase (17); Fase final (16); Fase única (14); 2º Turno - Final (13); 1º Turno - Final (12); Fase preliminar (10); 2º Turno - Semifinal (9); 1º Turno - Semifinal (7); 3º Turno (6); Semifinal (4); 3º Turno - Final (3); Quarta fase (3); 1º Turno - Segunda fase (3); 2º Turno - Segunda fase (3); Quartas de final (3); 3º Turno - Semifinal (2); 3º Turno - Desempate (1); Desempate (1); 1º Turno - Fase final (1); 2º Turno - Fase final (1); Mata-mata (1).
+**Fases que aparecem** (número de temporadas): Final (43); Primeira fase (39); Segunda fase (33); 1º Turno (25); 2º Turno (25); Terceira fase (17); Fase final (16); Fase única (14); 1º Turno - Final (13); 2º Turno - Final (13); Fase preliminar (10); 2º Turno - Semifinal (9); 1º Turno - Semifinal (7); 3º Turno (6); Semifinal (4); 3º Turno - Final (3); Quarta fase (3); 1º Turno - Segunda fase (3); 2º Turno - Segunda fase (3); Quartas de final (3); 3º Turno - Semifinal (2); 3º Turno - Desempate (1); Desempate (1); 1º Turno - Fase final (1); 2º Turno - Fase final (1); Mata-mata (1).
 
 **Observações das edições:**
 

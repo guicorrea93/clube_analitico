@@ -73,6 +73,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1955-0129,Monte Alegre,Nelson,60,,normal,RSSSF
 1955-0129,Ferroviário-PR,Arion,73,,normal,RSSSF
 1955-0130,Monte Alegre,Nelson,42,,normal,RSSSF
+1960-0315,Coritiba,Duílio,,,normal,RSSSF
+1960-0315,Coritiba,Duílio,,,normal,RSSSF
+1960-0317,Coritiba,Duílio,,,normal,RSSSF
+1960-0317,Coritiba,Duílio,,,normal,RSSSF
+1960-0317,Coritiba,Oda,,,normal,RSSSF
+1960-0317,Coritiba,Oda,,,normal,RSSSF
 1970-0209,Coritiba,Leocádio,11,,normal,RSSSF
 1970-0209,Coritiba,Verneck,37,,normal,RSSSF
 1970-0210,União Bandeirante,Tião Abatiá,24,,normal,RSSSF
@@ -116,8 +122,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1992-0177,Cascavel,Biro-Biro,,,normal,RSSSF
 1992-0177,Cascavel,Naldo,,,normal,RSSSF
 1992-0177,Goioerê,?,,,normal,RSSSF
-1992-0201,Cascavel,Lela,,,normal,RSSSF
-1992-0201,Batel,?,,,normal,RSSSF
+1992-0202,Cascavel,Lela,,,normal,RSSSF
+1992-0202,Batel,?,,,normal,RSSSF
 2005-0011,Coritiba,Marciano,,,normal,RSSSF
 2005-0024,Coritiba,Marquinhos,,,normal,RSSSF
 2010-0001,J.Malucelli,Oliveira,,,normal,RSSSF
@@ -2083,6 +2089,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0036,Maringá,Alex Fraga,75,,normal,RSSSF
 2018-0037,Foz do Iguaçu,Luccas Brasil,17,,normal,RSSSF
 2018-0037,Coritiba,Kady,58,,normal,RSSSF
+2018-0039,Coritiba,Alecsandro,37,,normal,RSSSF
+2018-0039,Coritiba,Thalisson Kelven,60,,normal,RSSSF
+2018-0039,Coritiba,Guilherme Parede,68,,normal,RSSSF
 2018-0040,Cianorte,André Luís,35,,normal,RSSSF
 2018-0040,Cianorte,Neto Costa,77,,normal,RSSSF
 2018-0040,Paraná,Marcelo Báez,17,,normal,RSSSF
@@ -2174,6 +2183,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0071,Athletico-PR,Marcinho,59,,normal,RSSSF
 2018-0071,Athletico-PR,Éderson,70,,normal,RSSSF
 2018-0071,Athletico-PR,Éderson,80,,normal,RSSSF
+2018-0072,Athletico-PR,Zé Ivaldo,15,,normal,RSSSF
 2018-0073,Coritiba,Júlio Rusch,28,,falta,RSSSF
 2018-0074,Athletico-PR,Éderson,45,,normal,RSSSF
 2018-0074,Athletico-PR,Bruno Guimarães,45,2,normal,RSSSF

@@ -24,6 +24,7 @@ from edicoes import PASTA_DADOS, TEMPORADAS, ano_de, pagina_rsssf  # noqa: E402
 rsssf.PASTA = PASTA_DADOS / "rsssfbrasil"
 rsssf.MODELO = "al{ano}.htm"
 rsssf.QUEBRA_BLOCOS = True   # <P>/<PRE>/<H2> sem <br>: o título ficava colado no jogo
+rsssf.RESULTADO_SEM_PLACAR = True   # "[X won]", "[Tie]", "bt", "W0-0", "WO x 0" (revisão de 23/12, item 1)
 
 
 def _data_mes(t: str) -> str:
@@ -447,6 +448,12 @@ def _al1984(t: str) -> str:
 
 
 _POR_PAGINA: list[tuple[str, list]] = [
+    # 1940: "Barroso W0-2 Nordeste" (W.O. com o placar dado): a tabela do returno conta 2-0 para o Nordeste (o Barroso 0-7 em
+    # 3 jogos); a linha não era lida (revisão de 23/12, item 1)
+    ("al1940.htm", [(r"^([ \t]*)Barroso W0-2 Nordeste[ \t]*$", r"\1Barroso  awd  Nordeste  [awarded 0-2; W.O.]",
+                     "W.O. com o placar dado")]),
+    # 1947: "match anulled" (com um n só): o jogo anulado não saía (revisão de 23/12, item 1)
+    ("al1947.htm", [(r"\(match anulled;", "(match annulled;", "\"anulled\" escrito errado")]),
     ("al1984.htm", [(_al1984, None, "do 2º turno em diante, a página repete a de 1983 (D-58)")]),
     ("al1988.htm", [(_al1988, None, "dia/mês na frente, \"??/??\" e jogos só com \"won\", \"lost\" ou \"drew\"")]),
     # 2022: a volta da seletiva da Copa do Brasil é contra o Cruzeiro, o mesmo da ida (ogol 8651156 e Futebol Nacional:
@@ -833,11 +840,19 @@ def sem_sumulas(jogos: list) -> list:
     return saida
 
 
+# linhas com cara de jogo que não são jogo do campeonato: a coleta para em toda linha com placar que não lê (revisão de
+# 23/12, item 1); página -> [(padrão, motivo)]
+NAO_E_JOGO: dict[str, list[tuple[str, str]]] = {}
+
+
 def ler(temporada: str):
     from edicoes import SEM_JOGOS
     if temporada in SEM_JOGOS:   # a página só traz jogos soltos: a edição entra só com o pódio
         return [], []
     jogos, tabelas = rsssf.ler(ano_de(temporada), pagina_rsssf(temporada))
+    import edicoes
+    if temporada not in getattr(edicoes, "FUTEBOL_NACIONAL", {}):   # nos anos do Futebol Nacional (D-60) os jogos não vêm da página
+        rsssf.parar_se_perdeu(pagina_rsssf(temporada), jogos, NAO_E_JOGO)
     ANULADOS[temporada] = [j for j in jogos if ANULADO.search(j.nota)]
     jogos = [j for j in jogos if j not in ANULADOS[temporada] and not A_PARTE.match(j.fase) and not JOGO_FORA.match(j.fase)]
     jogos = [j for j in jogos if not (FORA_DO_CAMPEONATO.search(j.mandante.strip()) or FORA_DO_CAMPEONATO.search(j.visitante.strip()))]

@@ -24,6 +24,7 @@ from edicoes import PASTA_DADOS, TEMPORADAS, ano_de, pagina_rsssf  # noqa: E402
 rsssf.PASTA = PASTA_DADOS / "rsssfbrasil"
 rsssf.MODELO = "ba{ano}.htm"
 rsssf.QUEBRA_BLOCOS = True   # <P>/<PRE>/<H2> sem <br>: o título ficava colado no jogo
+rsssf.RESULTADO_SEM_PLACAR = True   # "[X won]", "[Tie]", "bt", "W0-0", "WO x 0" (revisão de 23/12, item 1)
 
 
 def _data_mes(t: str) -> str:
@@ -301,6 +302,11 @@ def _finais_1949(t: str) -> str:
 
 
 _POR_PAGINA: list[tuple[str, list]] = [
+    # 2018: o Ba-Vi encerrado aos 79 minutos, com a explicação entre parênteses e os pontos dados ao Bahia: a linha não era
+    # lida e o jogo faltava (revisão de 23/12, item 1); pontos dados fora de campo: vitória sem gols do Bahia (D-15)
+    ("ba2018.htm", [(r"^Vitória[ \t]+1-1[ \t]+Bahia[ \t]+\((Jogo encerrado aos 79[^\n]*?)\)\[Bahia won the points\]\[Awarded: 0x3\][ \t]*$",
+                     r"Vitória  awd  Bahia  [W.O.: victory awarded to Bahia; pontos dados fora de campo (\1); placar de campo 1-1]",
+                     "pontos dados fora de campo")]),
     ("ba1949.htm", [(_finais_1949, None, "finais em blocos (\"27/11 - Primeiro Jogo:\") com o título \"Finais do Campeonato:\"")]),
     ("ba2012.htm", [_PUBLICO_NO_FIM]),
     ("ba2016.htm", [_PUBLICO_NO_FIM]),
@@ -650,11 +656,23 @@ def sem_sumulas(jogos: list) -> list:
     return saida
 
 
+# linhas com cara de jogo que não são jogo do campeonato: a coleta para em toda linha com placar que não lê (revisão de
+# 23/12, item 1); página -> [(padrão, motivo)]
+NAO_E_JOGO: dict[str, list[tuple[str, str]]] = {
+    "ba1967.htm": [(r"^Jogo \d+ ", "Torneio Início (\"Torneio Início realizado em 17/07/1967\"), fora do campeonato")],
+    "ba1981.htm": [(r"^com o Bahia\. Na prorrogação", "nota: a prorrogação de 30 minutos de desempate depois do jogo de 02/08 "
+                                                    "(Leônico 0-2 Catuense), não um jogo")],
+}
+
+
 def ler(temporada: str):
     from edicoes import SEM_JOGOS
     if temporada in SEM_JOGOS:   # a página só traz jogos soltos: a edição entra só com o pódio
         return [], []
     jogos, tabelas = rsssf.ler(ano_de(temporada), pagina_rsssf(temporada))
+    import edicoes
+    if temporada not in getattr(edicoes, "FUTEBOL_NACIONAL", {}):   # nos anos do Futebol Nacional (D-60) os jogos não vêm da página
+        rsssf.parar_se_perdeu(pagina_rsssf(temporada), jogos, NAO_E_JOGO)
     ANULADOS[temporada] = [j for j in jogos if ANULADO.search(j.nota)]
     jogos = [j for j in jogos if j not in ANULADOS[temporada] and not A_PARTE.match(j.fase) and not JOGO_FORA.match(j.fase)]
     jogos = [j for j in jogos if not (FORA_DO_CAMPEONATO.search(j.mandante.strip()) or FORA_DO_CAMPEONATO.search(j.visitante.strip()))]

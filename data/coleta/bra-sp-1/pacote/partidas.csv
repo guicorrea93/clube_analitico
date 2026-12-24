@@ -21459,7 +21459,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0097,2022,Segunda fase,,,2022-03-22,20:30,São Paulo,São Bernardo,4,1,,,,,,,RSSSF Brasil,ogol:8618456,"[Rodrigo Nestor 65', Pablo Maia 82', Marquinhos 87' e Calleri 90' + 1' / Matheus Davó 52']",
 2022-0098,2022,Segunda fase,,,2022-03-23,19:00,Bragantino,Santo André,1,0,,,,,,,RSSSF Brasil,ogol:8618458,,
 2022-0099,2022,Segunda fase,,,2022-03-23,21:35,Palmeiras,Ituano,2,0,,,,,,,RSSSF Brasil,ogol:8618457,,
-2022-0100,2022,Segunda fase,,,2022-03-24,19:00,Corinthians,Guarani,1,1,,,,,,,ogol,ogol:8618455,,
+2022-0100,2022,Segunda fase,,,2022-03-24,19:00,Corinthians,Guarani,1,1,7,6,,,,,RSSSF Brasil,ogol:8618455,[Gil 43' / João Victor 54'],
 2022-0101,2022,Semifinal,,,2022-03-26,18:30,Palmeiras,Bragantino,2,1,,,,,,,RSSSF Brasil,ogol:8627239,[Murilo 2' e Rony 39' / Léo Realpe 18'],
 2022-0102,2022,Semifinal,,,2022-03-27,16:00,São Paulo,Corinthians,2,1,,,,,,,RSSSF Brasil,ogol:8627240,[Wellington 41' e Alisson 62' / Jo 86'],
 2022-0103,2022,Final,,,2022-03-30,21:40,São Paulo,Palmeiras,3,1,,,,,,,RSSSF Brasil,ogol:8628325,"[Calleri (penâlti) 45' + 5', Pablo Maia 64' e Calleri 81' / Raphael Veiga 84']",

@@ -30,10 +30,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1927 | RSSSF | 4 | 12 (0) | 66 | 0 | 1 / 0 | América-RN | RSSSF (classificação geral publicada) |
 | 1928 | RSSSF | 6 | 13 (0) | 84 | 0 | 1 / 0 | ABC | RSSSF (classificação geral publicada) |
 | 1929 | RSSSF | 5 | 10 (0) | 43 | 0 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1930 | RSSSF | 5 | 13 (0) | 66 | 0 | 0 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1931 | RSSSF | 4 | 7 (0) | 40 | 0 | 0 / 0 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1930 | RSSSF | 5 | 14 (0) | 66 | 0 | 0 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1931 | RSSSF | 4 | 8 (0) | 40 | 0 | 0 / 0 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1932 | RSSSF | 4 | 9 (0) | 36 | 0 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1933 | RSSSF | 4 | 10 (0) | 62 | 0 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1933 | RSSSF | 5 | 12 (0) | 62 | 0 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1934 | RSSSF | 4 | 9 (0) | 54 | 0 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1935 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1936 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -46,12 +46,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1944 | RSSSF | 5 | 19 (0) | 112 | 0 | 1 / 2 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1945 | RSSSF | 5 | 19 (0) | 105 | 82 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1946 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1947 | RSSSF | 7 | 44 (0) | 176 | 0 | 1 / 2 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1947 | RSSSF | 7 | 45 (0) | 176 | 0 | 1 / 2 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1948 | RSSSF | 6 | 32 (0) | 143 | 0 | 2 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1949 | RSSSF | 8 | 25 (0) | 84 | 0 | 0 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1950 | RSSSF | 8 | 46 (0) | 166 | 0 | 0 / 1 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1949 | RSSSF | 8 | 27 (0) | 84 | 0 | 1 / 0 | América-RN | RSSSF (classificação geral publicada) |
+| 1950 | RSSSF | 8 | 49 (0) | 166 | 0 | 0 / 1 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1951 | RSSSF | 7 | 33 (0) | 137 | 0 | 0 / 2 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1952 | RSSSF | 6 | 28 (0) | 99 | 0 | 0 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1952 | RSSSF | 6 | 29 (0) | 99 | 0 | 0 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1953 | RSSSF | 7 | 45 (0) | 179 | 0 | 1 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1954 | RSSSF | 6 | 42 (0) | 171 | 0 | 5 / 0 | ABC | RSSSF (classificação geral publicada) |
 | 1955 | RSSSF | 6 | 41 (0) | 158 | 155 | 3 / 0 | ABC | RSSSF (classificação geral publicada) |
@@ -82,14 +82,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1980 | RSSSF | 6 | 82 (0) | 186 | 0 | 4 / 3 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 | RSSSF | 8 | 68 (0) | 199 | 0 | 6 / 6 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 | RSSSF | 8 | 89 (0) | 209 | 0 | 4 / 1 | América-RN | RSSSF (classificação geral publicada) |
-| 1983 | RSSSF | 8 | 122 (0) | 349 | 1 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF | 8 | 123 (0) | 349 | 1 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1984 | RSSSF | 8 | 123 (0) | 276 | 0 | 7 / 0 | ABC | RSSSF (classificação geral publicada) |
 | 1985 | RSSSF | 7 | 72 (0) | 155 | 0 | 10 / 0 | Alecrim | RSSSF (classificação geral publicada) |
 | 1986 | RSSSF | 7 | 74 (0) | 150 | 0 | 7 / 2 | Alecrim | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1987 | RSSSF | 7 | 79 (0) | 148 | 0 | 4 / 8 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1987 | RSSSF | 7 | 80 (0) | 148 | 0 | 4 / 8 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 7 | 111 (0) | 245 | 0 | 3 / 6 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 6 | 67 (0) | 118 | 0 | 6 / 3 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1990 | RSSSF | 5 | 42 (0) | 92 | 0 | 1 / 4 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1990 | RSSSF | 5 | 44 (0) | 92 | 0 | 3 / 2 | ABC | RSSSF (classificação geral publicada) |
 | 1991 | RSSSF | 6 | 72 (0) | 157 | 143 | 4 / 5 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 | RSSSF | 6 | 65 (0) | 142 | 0 | 4 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 8 | 96 (0) | 268 | 4 | 10 / 0 | ABC | RSSSF (classificação geral publicada) |
@@ -103,20 +103,20 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2001 | RSSSF + ogol | 10 | 96 (95) | 282 | 0 | 0 / 4 | Coríntians-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 10 | 94 (94) | 271 | 0 | 1 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 48 (48) | 150 | 0 | 2 / 2 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF + ogol | 14 | 98 (98) | 304 | 276 | 2 / 1 | Potiguar | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF + ogol | 12 | 74 (74) | 235 | 203 | 3 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 12 | 84 (80) | 230 | 192 | 0 / 1 | Baraúnas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 14 | 98 (98) | 304 | 290 | 2 / 1 | Potiguar | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF + ogol | 12 | 74 (74) | 235 | 219 | 3 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 12 | 84 (80) | 229 | 202 | 1 / 0 | Baraúnas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 12 | 80 (80) | 219 | 214 | 1 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 12 | 81 (81) | 230 | 0 | 4 / 4 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 11 | 89 (89) | 255 | 210 | 2 / 1 | ASSU | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2009 | RSSSF + ogol | 11 | 89 (89) | 255 | 211 | 3 / 0 | ASSU | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF + ogol | 10 | 94 (94) | 276 | 0 | 3 / 2 | ABC | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 10 | 94 (94) | 232 | 0 | 2 / 3 | ABC | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 10 | 101 (100) | 242 | 2 | 1 / 3 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 10 | 118 (118) | 278 | 78 | 2 / 2 | Potiguar | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 10 | 118 (118) | 278 | 81 | 2 / 2 | Potiguar | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 10 | 86 (86) | 225 | 222 | 2 / 2 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 10 | 77 (77) | 221 | 0 | 0 / 0 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 8 | 60 (60) | 163 | 0 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2017 | RSSSF + ogol | 8 | 62 (62) | 152 | 148 | 2 / 3 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2017 | RSSSF + ogol | 8 | 62 (62) | 152 | 152 | 2 / 3 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 8 | 56 (56) | 141 | 0 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 8 | 60 (60) | 130 | 0 | 0 / 0 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 8 | 58 (58) | 201 | 0 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -177,7 +177,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Fase única / -: América-RN tabela [7, 6, 0, 1, 22, 9] jogos [7, 6, 0, 1, 25, 9] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: ABC tabela [7, 4, 0, 3, 28, 11] jogos [7, 4, 0, 3, 28, 13] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Sport Club Natal tabela [7, 3, 0, 4, 11, 18] jogos [6, 2, 0, 4, 11, 18] — a tabela conta 7 jogos e as fontes trazem 6
+- tabela publicada x jogos — Fase única / -: Santa Cruz Esporte e Cultura tabela [4, 0, 0, 4, 1, 19] jogos [5, 0, 0, 5, 1, 19] — a tabela conta 4 jogos e as fontes trazem 5
 
 ### 1931
 
@@ -234,14 +234,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / -: Santa Cruz Esporte e Cultura tabela [5, 4, 0, 1, 10, 4] jogos [10, 4, 3, 3, 32, 29] — a tabela conta 5 jogos e as fontes trazem 10
 - tabela publicada x jogos — 2º Turno / -: América-RN tabela [5, 4, 0, 1, 8, 7] jogos [10, 5, 1, 4, 31, 29] — a tabela conta 5 jogos e as fontes trazem 10
 - tabela publicada x jogos — 2º Turno / -: ABC tabela [5, 3, 0, 2, 15, 7] jogos [9, 5, 1, 3, 33, 26] — a tabela conta 5 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno / -: Atlético Potiguar tabela [5, 3, 0, 2, 14, 8] jogos [10, 6, 1, 3, 46, 24] — a tabela conta 5 jogos e as fontes trazem 10
-- tabela publicada x jogos — 2º Turno / -: Alecrim tabela [5, 1, 0, 4, 2, 10] jogos [9, 3, 1, 5, 11, 32] — a tabela conta 5 jogos e as fontes trazem 9
+- tabela publicada x jogos — 2º Turno / -: Atlético Potiguar tabela [5, 3, 0, 2, 14, 8] jogos [10, 7, 1, 2, 46, 24] — a tabela conta 5 jogos e as fontes trazem 10
+- tabela publicada x jogos — 2º Turno / -: Alecrim tabela [5, 1, 0, 4, 2, 10] jogos [9, 2, 1, 6, 11, 32] — a tabela conta 5 jogos e as fontes trazem 9
 - tabela publicada x jogos — 2º Turno / -: Baependi-RN tabela [5, 0, 0, 5, 4, 17] jogos [10, 1, 3, 6, 17, 30] — a tabela conta 5 jogos e as fontes trazem 10
 - tabela publicada x jogos — Fase final / -: Santa Cruz Esporte e Cultura tabela [10, 7, 1, 2, 17, 12] jogos [10, 4, 3, 3, 32, 29] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: América-RN tabela [10, 7, 1, 2, 28, 19] jogos [10, 5, 1, 4, 31, 29] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: ABC tabela [10, 6, 0, 4, 26, 17] jogos [9, 5, 1, 3, 33, 26] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: Atlético Potiguar tabela [10, 4, 0, 6, 30, 26] jogos [10, 6, 1, 3, 46, 24] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Alecrim tabela [10, 3, 0, 7, 6, 27] jogos [9, 3, 1, 5, 11, 32] — a tabela conta 10 jogos e as fontes trazem 9
+- tabela publicada x jogos — Fase final / -: Atlético Potiguar tabela [10, 4, 0, 6, 30, 26] jogos [10, 7, 1, 2, 46, 24] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Alecrim tabela [10, 3, 0, 7, 6, 27] jogos [9, 2, 1, 6, 11, 32] — a tabela conta 10 jogos e as fontes trazem 9
 - tabela publicada x jogos — Fase final / -: Baependi-RN tabela [10, 0, 0, 10, 7, 23] jogos [10, 1, 3, 6, 17, 30] — há jogo do clube sem conferência no ogol
 - jogo anulado ou cancelado fica de fora: Alecrim 2-8 ABC (1943-08-29) [Match annulled and not replayed because Alecrim was later expelled from the league]
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Baependi
@@ -266,10 +266,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1947
 
-- tabela publicada x jogos — Segunda fase / -: Atlético Potiguar tabela [6, 2, 1, 3, 8, 10] jogos [5, 1, 1, 3, 7, 10] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — Segunda fase / -: Alecrim tabela [6, 1, 2, 3, 5, 5] jogos [5, 1, 2, 2, 5, 4] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — Final / -: Alecrim tabela [12, 3, 3, 6, 14, 9] jogos [11, 3, 3, 5, 14, 8] — a tabela conta 12 jogos e as fontes trazem 11
-- tabela publicada x jogos — Final / -: Atlético Potiguar tabela [12, 2, 2, 8, 12, 42] jogos [11, 1, 2, 8, 11, 42] — a tabela conta 12 jogos e as fontes trazem 11
+- tabela publicada x jogos — Segunda fase / -: Atlético Potiguar tabela [6, 2, 1, 3, 8, 10] jogos [6, 2, 1, 3, 7, 10] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Segunda fase / -: Alecrim tabela [6, 1, 2, 3, 5, 5] jogos [6, 1, 2, 3, 5, 4] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Final / -: Alecrim tabela [12, 3, 3, 6, 14, 9] jogos [12, 3, 3, 6, 14, 8] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Final / -: Atlético Potiguar tabela [12, 2, 2, 8, 12, 42] jogos [12, 2, 2, 8, 11, 42] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Juventus
 - Juventus — clube que o ogol não tem; entra só pela RSSSF
 
@@ -282,41 +282,35 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1949
 
-- tabela publicada x jogos — Fase única / -: Atlético Potiguar tabela [7, 2, 2, 3, 9, 16] jogos [6, 1, 2, 3, 9, 16] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — Fase única / -: Potiguar de Parnamirim tabela [7, 2, 1, 4, 6, 14] jogos [6, 1, 1, 4, 6, 14] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — Fase única / -: Riachuelo-RN tabela [7, 0, 0, 7, 3, 11] jogos [5, 0, 0, 5, 3, 11] — a tabela conta 7 jogos e as fontes trazem 5
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Riachuelo
 - Riachuelo — clube que o ogol não tem; entra só pela RSSSF
 
 ### 1950
 
-- tabela publicada x jogos — 2º Turno / -: ABC tabela [13, 8, 3, 2, 24, 9] jogos [12, 7, 3, 2, 24, 9] — a tabela conta 13 jogos e as fontes trazem 12
 - tabela publicada x jogos — 2º Turno / -: União de Parnamirim tabela [13, 6, 2, 5, 24, 31] jogos [13, 5, 2, 6, 24, 31] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: América-RN tabela [13, 6, 2, 5, 26, 24] jogos [12, 5, 2, 5, 26, 24] — a tabela conta 13 jogos e as fontes trazem 12
 - tabela publicada x jogos — 2º Turno / -: Riachuelo-RN tabela [13, 5, 2, 6, 26, 32] jogos [13, 4, 3, 6, 26, 28] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Alecrim tabela [13, 4, 3, 6, 13, 25] jogos [12, 3, 3, 6, 13, 25] — a tabela conta 13 jogos e as fontes trazem 12
 - tabela publicada x jogos — 2º Turno / -: Atlético Potiguar tabela [13, 4, 1, 8, 19, 25] jogos [13, 4, 1, 8, 19, 29] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Potiguar de Parnamirim tabela [7, 0, 0, 7, 6, 8] jogos [4, 1, 1, 2, 6, 8] — a tabela conta 7 jogos e as fontes trazem 4
+- tabela publicada x jogos — 2º Turno / -: Potiguar de Parnamirim tabela [7, 0, 0, 7, 6, 8] jogos [7, 1, 1, 5, 6, 8] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): RIACHUELO
 - RIACHUELO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Riachuelo-RN)
 
 ### 1951
 
 - tabela publicada x jogos — First round-robin standings / -: ABC tabela [6, 5, 1, 0, 23, 5] jogos [6, 4, 2, 0, 23, 5] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — First round-robin standings / -: Riachuelo-RN tabela [6, 2, 1, 3, 8, 14] jogos [6, 1, 1, 4, 7, 14] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — First round-robin standings / -: Potiguar de Parnamirim tabela [6, 0, 0, 6, 5, 19] jogos [6, 1, 1, 4, 5, 18] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — First round-robin standings / -: Riachuelo-RN tabela [6, 2, 1, 3, 8, 14] jogos [6, 2, 1, 3, 7, 14] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — First round-robin standings / -: Potiguar de Parnamirim tabela [6, 0, 0, 6, 5, 19] jogos [6, 0, 1, 5, 5, 18] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Final / -: ABC tabela [10, 8, 2, 0, 42, 9] jogos [10, 7, 3, 0, 42, 9] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Final / -: Riachuelo-RN tabela [10, 3, 2, 5, 15, 23] jogos [10, 2, 2, 6, 14, 23] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Final / -: Potiguar de Parnamirim tabela [6, 0, 0, 6, 5, 19] jogos [6, 1, 1, 4, 5, 18] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Final / -: Riachuelo-RN tabela [10, 3, 2, 5, 15, 23] jogos [10, 3, 2, 5, 14, 23] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Final / -: Potiguar de Parnamirim tabela [6, 0, 0, 6, 5, 19] jogos [6, 0, 1, 5, 5, 18] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Riachuelo
 - Riachuelo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Riachuelo-RN)
 
 ### 1952
 
 - tabela publicada x jogos — América venceu o 2º Turno e o Campeonato Potiguar de 1952 / -: Riachuelo-RN tabela [9, 3, 1, 5, 15, 16] jogos [9, 3, 1, 5, 15, 17] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — América venceu o 2º Turno e o Campeonato Potiguar de 1952 / -: Alecrim tabela [10, 3, 1, 6, 9, 15] jogos [9, 2, 1, 6, 8, 15] — a tabela conta 10 jogos e as fontes trazem 9
+- tabela publicada x jogos — América venceu o 2º Turno e o Campeonato Potiguar de 1952 / -: Alecrim tabela [10, 3, 1, 6, 9, 15] jogos [10, 3, 1, 6, 8, 15] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — América venceu o 2º Turno e o Campeonato Potiguar de 1952 / -: Potiguar de Parnamirim tabela [10, 2, 1, 7, 13, 22] jogos [10, 2, 1, 7, 13, 23] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — América venceu o 2º Turno e o Campeonato Potiguar de 1952 / -: Atlético Potiguar tabela [9, 2, 0, 7, 8, 30] jogos [8, 2, 0, 6, 9, 29] — a tabela conta 9 jogos e as fontes trazem 8
+- tabela publicada x jogos — América venceu o 2º Turno e o Campeonato Potiguar de 1952 / -: Atlético Potiguar tabela [9, 2, 0, 7, 8, 30] jogos [9, 2, 0, 7, 9, 29] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Riachuelo
 - Riachuelo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Riachuelo-RN)
 
@@ -608,18 +602,18 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1981
 
-- tabela publicada x jogos — 3º Turno / -: Ferroviário-RN tabela [4, 1, 0, 3, 2, 8] jogos [4, 2, 0, 2, 2, 7] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 3º Turno / -: Baraúnas tabela [4, 3, 0, 1, 4, 2] jogos [4, 2, 0, 2, 3, 2] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 3º Turno / -: Ferroviário-RN tabela [4, 1, 0, 3, 2, 8] jogos [4, 1, 0, 3, 2, 7] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 3º Turno / -: Baraúnas tabela [4, 3, 0, 1, 4, 2] jogos [4, 3, 0, 1, 3, 2] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno - Final / -: Baraúnas tabela [3, 2, 1, 0, 3, 1] jogos [6, 4, 1, 1, 8, 3] — a tabela conta 3 jogos e as fontes trazem 6
 - tabela publicada x jogos — 3º Turno - Final / -: América-RN tabela [3, 1, 0, 2, 2, 4] jogos [6, 4, 0, 2, 7, 6] — a tabela conta 3 jogos e as fontes trazem 6
 - tabela publicada x jogos — 3º Turno - Final / -: Potyguar Seridoense tabela [3, 0, 1, 2, 2, 4] jogos [6, 0, 1, 5, 2, 13] — a tabela conta 3 jogos e as fontes trazem 6
-- tabela publicada x jogos — Standings - stages 1 to 3 / -: Baraúnas tabela [14, 9, 3, 2, 17, 12] jogos [14, 8, 3, 3, 16, 12] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Standings - stages 1 to 3 / -: Ferroviário-RN tabela [11, 1, 2, 8, 5, 24] jogos [11, 2, 2, 7, 5, 23] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Standings - stages 1 to 3 / -: Baraúnas tabela [14, 9, 3, 2, 17, 12] jogos [14, 9, 3, 2, 16, 12] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Standings - stages 1 to 3 / -: Ferroviário-RN tabela [11, 1, 2, 8, 5, 24] jogos [11, 1, 2, 8, 5, 23] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno - Final / -: América-RN tabela [3, 3, 0, 0, 5, 2] jogos [6, 4, 0, 2, 7, 6] — a tabela conta 3 jogos e as fontes trazem 6
 - tabela publicada x jogos — 3º Turno - Final / -: Baraúnas tabela [3, 2, 0, 1, 5, 2] jogos [6, 4, 1, 1, 8, 3] — a tabela conta 3 jogos e as fontes trazem 6
 - tabela publicada x jogos — 3º Turno - Final / -: Potyguar Seridoense tabela [3, 0, 0, 3, 0, 9] jogos [6, 0, 1, 5, 2, 13] — a tabela conta 3 jogos e as fontes trazem 6
-- tabela publicada x jogos — Fase final / -: Baraúnas tabela [17, 11, 3, 3, 22, 14] jogos [17, 10, 3, 4, 21, 14] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Ferroviário-RN tabela [11, 1, 2, 8, 5, 24] jogos [11, 2, 2, 7, 5, 23] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Baraúnas tabela [17, 11, 3, 3, 22, 14] jogos [17, 11, 3, 3, 21, 14] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Ferroviário-RN tabela [11, 1, 2, 8, 5, 24] jogos [11, 1, 2, 8, 5, 23] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ferroviário
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Riachuelo
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-RN)
@@ -679,7 +673,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / Grupo dos Classificados: América-RN tabela [6, 1, 2, 3, 1, 5] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — 2º Turno / Grupo Repescagem: Potiguar tabela [4, 3, 1, 0, 7, 1] jogos [5, 4, 1, 0, 10, 1] — a tabela conta 4 jogos e as fontes trazem 5
 - tabela publicada x jogos — 2º Turno / Grupo Repescagem: Atlético Potiguar tabela [4, 0, 2, 2, 3, 7] jogos [5, 0, 2, 3, 3, 10] — a tabela conta 4 jogos e as fontes trazem 5
-- tabela publicada x jogos — 2º Turno - Final / -: ABC tabela [4, 2, 0, 2, 0, 0] jogos [2, 0, 2, 0, 0, 0] — a tabela conta 4 jogos e as fontes trazem 2
+- tabela publicada x jogos — 2º Turno - Final / -: Baraúnas tabela [2, 1, 1, 0, 1, 0] jogos [3, 2, 1, 0, 1, 0] — a tabela conta 2 jogos e as fontes trazem 3
+- tabela publicada x jogos — 2º Turno - Final / -: ABC tabela [4, 2, 0, 2, 0, 0] jogos [3, 0, 2, 1, 0, 0] — a tabela conta 4 jogos e as fontes trazem 3
 - tabela publicada x jogos — 3º Turno - Final / -: América-RN tabela [3, 1, 2, 0, 4, 3] jogos [4, 2, 2, 0, 5, 3] — a tabela conta 3 jogos e as fontes trazem 4
 - tabela publicada x jogos — 3º Turno - Final / -: Riachuelo-RN tabela [3, 1, 2, 0, 1, 0] jogos [4, 1, 2, 1, 1, 1] — a tabela conta 3 jogos e as fontes trazem 4
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): RIACHUELO
@@ -722,21 +717,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1990
 
-- tabela publicada x jogos — 1º Turno - Segunda fase / -: América-RN tabela [4, 1, 3, 0, 2, 0] jogos [19, 8, 7, 4, 26, 20] — a tabela conta 4 jogos e as fontes trazem 19
-- tabela publicada x jogos — 1º Turno - Segunda fase / -: Baraúnas tabela [4, 1, 3, 0, 1, 0] jogos [15, 3, 6, 6, 14, 20] — a tabela conta 4 jogos e as fontes trazem 15
+- tabela publicada x jogos — 1º Turno - Segunda fase / -: América-RN tabela [4, 1, 3, 0, 2, 0] jogos [20, 9, 7, 4, 26, 20] — a tabela conta 4 jogos e as fontes trazem 20
+- tabela publicada x jogos — 1º Turno - Segunda fase / -: Baraúnas tabela [4, 1, 3, 0, 1, 0] jogos [16, 4, 6, 6, 14, 20] — a tabela conta 4 jogos e as fontes trazem 16
 - tabela publicada x jogos — 1º Turno - Segunda fase / -: ABC tabela [4, 1, 3, 0, 3, 2] jogos [20, 10, 9, 1, 28, 12] — a tabela conta 4 jogos e as fontes trazem 20
-- tabela publicada x jogos — 1º Turno - Segunda fase / -: Alecrim tabela [4, 1, 1, 2, 3, 3] jogos [15, 3, 6, 6, 14, 16] — a tabela conta 4 jogos e as fontes trazem 15
-- tabela publicada x jogos — 1º Turno - Segunda fase / -: Potiguar tabela [4, 0, 2, 2, 1, 5] jogos [13, 1, 4, 8, 10, 24] — a tabela conta 4 jogos e as fontes trazem 13
+- tabela publicada x jogos — 1º Turno - Segunda fase / -: Alecrim tabela [4, 1, 1, 2, 3, 3] jogos [16, 4, 6, 6, 14, 16] — a tabela conta 4 jogos e as fontes trazem 16
+- tabela publicada x jogos — 1º Turno - Segunda fase / -: Potiguar tabela [4, 0, 2, 2, 1, 5] jogos [16, 1, 4, 11, 10, 24] — a tabela conta 4 jogos e as fontes trazem 16
 - tabela publicada x jogos — 2º Turno / -: ABC tabela [4, 2, 2, 0, 7, 3] jogos [5, 2, 3, 0, 8, 4] — a tabela conta 4 jogos e as fontes trazem 5
 - tabela publicada x jogos — 2º Turno / -: América-RN tabela [4, 2, 2, 0, 6, 4] jogos [5, 2, 3, 0, 7, 5] — a tabela conta 4 jogos e as fontes trazem 5
-- tabela publicada x jogos — 3º Turno / -: América-RN tabela [4, 3, 0, 1, 3, 1] jogos [3, 2, 0, 1, 3, 1] — a tabela conta 4 jogos e as fontes trazem 3
-- tabela publicada x jogos — 3º Turno / -: Alecrim tabela [4, 1, 2, 1, 2, 4] jogos [3, 0, 2, 1, 2, 4] — a tabela conta 4 jogos e as fontes trazem 3
-- tabela publicada x jogos — 3º Turno / -: Baraúnas tabela [4, 1, 1, 2, 2, 6] jogos [3, 0, 1, 2, 2, 6] — a tabela conta 4 jogos e as fontes trazem 3
-- tabela publicada x jogos — 3º Turno / -: Potiguar tabela [4, 0, 0, 4, 0, 2] jogos [1, 0, 0, 1, 0, 2] — a tabela conta 4 jogos e as fontes trazem 1
-- tabela publicada x jogos — 3º Turno / -: América-RN tabela [20, 9, 7, 4, 26, 20] jogos [19, 8, 7, 4, 26, 20] — a tabela conta 20 jogos e as fontes trazem 19
-- tabela publicada x jogos — 3º Turno / -: Alecrim tabela [16, 4, 6, 6, 14, 16] jogos [15, 3, 6, 6, 14, 16] — a tabela conta 16 jogos e as fontes trazem 15
-- tabela publicada x jogos — 3º Turno / -: Baraúnas tabela [16, 4, 6, 6, 14, 20] jogos [15, 3, 6, 6, 14, 20] — a tabela conta 16 jogos e as fontes trazem 15
-- tabela publicada x jogos — 3º Turno / -: Potiguar tabela [16, 1, 4, 11, 10, 24] jogos [13, 1, 4, 8, 10, 24] — a tabela conta 16 jogos e as fontes trazem 13
 
 ### 1991
 
@@ -914,44 +901,29 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Final / -: Potiguar tabela [12, 3, 2, 7, 21, 36] jogos [18, 9, 7, 2, 37, 18] — a tabela conta 12 jogos e as fontes trazem 18
 - tabela publicada x jogos — Final / -: Coríntians-RN tabela [16, 7, 3, 6, 27, 11] jogos [16, 7, 3, 6, 27, 22] — placar diverge entre RSSSF e ogol em América-RN x Coríntians-RN (5-0 x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Final / -: ASSU tabela [14, 7, 2, 5, 24, 27] jogos [14, 7, 2, 5, 23, 27] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Final / -: ASSU tabela [14, 7, 2, 5, 24, 27] jogos [14, 7, 2, 5, 23, 27] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Final / -: Caicó tabela [14, 4, 6, 4, 17, 15] jogos [14, 4, 6, 4, 17, 14] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar diferente no ogol — América-RN x Coríntians-RN (2004-04-04): RSSSF 5-0, ogol 3-0; fica o da RSSSF
-- jogo só no ogol, incluído em First Phase / Group A: São Gonçalo-RN 3-1 Potiguar de Parnamirim (2004-02-08)
-- jogo só no ogol, incluído em First Phase / Group B: Coríntians-RN 3-1 ASSU (2004-02-15)
-- jogo só no ogol, incluído em First Phase / Group A: São Gonçalo-RN 6-0 Alecrim (2004-02-29)
 
 ### 2005
 
 - placar diferente no ogol — ASSU x Potiguar (2005-05-01): RSSSF 4-1, ogol 4-0; fica o da RSSSF
-- jogo só no ogol, incluído em First Phase / Group A: São Gonçalo-RN 1-1 Potiguar de Parnamirim (2005-02-19)
-- jogo só no ogol, incluído em First Phase / Group A: Alecrim 3-4 São Gonçalo-RN (2005-03-06)
-- jogo só no ogol, incluído em First Phase / Group A: São Gonçalo-RN 1-0 Potyguar Seridoense (2005-03-20)
-- jogo só no ogol, incluído em First Phase / Group A: Alecrim 0-1 Potiguar de Parnamirim (2005-04-03)
 - jogo só no ogol, incluído em First Phase / Group A: Potyguar Seridoense 2-1 Potiguar de Parnamirim (2005-04-10)
-- jogo só no ogol, incluído em First Phase / Group A: Alecrim 3-2 Potyguar Seridoense (2005-04-17)
 
 ### 2006
 
-- tabela publicada x jogos — Primeira fase / -: Santa Cruz-RN tabela [11, 4, 3, 4, 16, 18] jogos [10, 3, 3, 4, 15, 18] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Primeira fase / -: Alecrim tabela [11, 4, 2, 5, 12, 17] jogos [10, 4, 2, 4, 12, 16] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Primeira fase / -: São Gonçalo-RN tabela [11, 3, 5, 3, 13, 12] jogos [9, 2, 4, 3, 8, 10] — a tabela conta 11 jogos e as fontes trazem 9
-- tabela publicada x jogos — Primeira fase / -: Macau tabela [11, 2, 3, 6, 9, 16] jogos [10, 2, 3, 5, 9, 13] — a tabela conta 11 jogos e as fontes trazem 10
 - jogo anulado ou cancelado fica de fora: ABC 1-2 Potiguar/M (2006-03-31) [annulled]
 - jogo anulado ou cancelado fica de fora: Potiguar/M 1-2 ABC (2006-04-02) [annulled]
 - jogo anulado ou cancelado fica de fora: Potiguar/M 0-2 Baraúnas (2006-04-05) [annulled]
 - jogo anulado ou cancelado fica de fora: Baraúnas 1-3 Potiguar/M (2006-04-09) [annulled]
+- placar diferente no ogol — São Gonçalo-RN x Macau (2006-02-12): RSSSF 3-0, ogol 3-1; fica o da RSSSF
 - placar diferente no ogol — Baraúnas x Alecrim (2006-03-12): RSSSF 4-1, ogol 3-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 58 jogos (ex.: ABC x Macau, ogol 2006-02-05); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 59 jogos (ex.: ABC x Macau, ogol 2006-02-05); fica a do ogol
 - mando invertido e placar diferente no ogol — RSSSF ABC 1-1 Alecrim, ogol Alecrim 1-1 ABC (2006-02-05); fica a RSSSF
-- jogo só no ogol, incluído em First Phase: São Gonçalo-RN 2-2 Potiguar (2006-02-01)
-- jogo só no ogol, incluído em First Phase: Alecrim 0-1 Santa Cruz-RN (2006-02-08)
-- jogo só no ogol, incluído em First Phase: São Gonçalo-RN 3-1 Macau (2006-02-15)
 - jogo só no ogol, incluído em First Phase: Baraúnas 2-1 Potiguar (2006-02-19)
 - jogo só no ogol, incluído em First Phase: América-RN 2-1 Alecrim (2006-02-25)
 - jogo só no ogol, incluído em First Phase: São Gonçalo-RN 2-3 Alecrim (2006-03-08)
 - jogo só no ogol, incluído em First Phase: Macau 1-2 ASSU (2006-03-08)
-- jogo só no ogol, incluído em First Phase: São Gonçalo-RN 1-1 Baraúnas (2006-03-30)
 - só na RSSSF (não achado no ogol): Alecrim 1-2 América-RN (2006-02-12)
 - só na RSSSF (não achado no ogol): Potiguar 1-2 Baraúnas (2006-02-12)
 - só na RSSSF (não achado no ogol): ASSU 2-1 Macau (2006-02-22)
@@ -988,14 +960,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / Grupo B: Macau tabela [6, 1, 2, 3, 6, 9] jogos [5, 1, 1, 3, 2, 4] — a tabela conta 6 jogos e as fontes trazem 5
 - tabela publicada x jogos — Primeira fase / Grupo B: Coríntians-RN tabela [6, 1, 1, 4, 4, 10] jogos [5, 1, 1, 3, 3, 7] — a tabela conta 6 jogos e as fontes trazem 5
 - tabela publicada x jogos — Primeira fase / Grupo B: ASSU tabela [6, 3, 0, 3, 15, 15] jogos [5, 3, 2, 0, 5, 2] — a tabela conta 6 jogos e as fontes trazem 5
+- mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Santa Cruz-RN x ASSU na Stage semifinals: sempre na mesma ordem) — ogol ASSU 1-1 Santa Cruz-RN (2008-02-15)
 - placar diferente no ogol — Potyguar Seridoense x Alecrim (2008-02-21): RSSSF 2-0, ogol 2-1; fica o da RSSSF
-- jogo só no ogol, incluído em Stage semifinals:: ASSU 1-1 Santa Cruz-RN (2008-02-15)
 
 ### 2009
 
-- tabela publicada x jogos — 2º Turno / -: ABC tabela [10, 6, 3, 1, 18, 10] jogos [11, 6, 3, 2, 18, 11] — a tabela conta 10 jogos e as fontes trazem 11
-- tabela publicada x jogos — 2º Turno / -: Potyguar Seridoense tabela [10, 5, 3, 2, 19, 12] jogos [11, 6, 3, 2, 20, 12] — a tabela conta 10 jogos e as fontes trazem 11
-- jogo só no ogol, incluído em Second Stage - First Phase: ABC 0-1 Potyguar Seridoense (2009-04-19)
+- sem ocorrências
 
 ### 2010
 
@@ -1100,7 +1070,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando invertido no ogol — RSSSF Coríntians-RN 1-1 Palmeira do Potengi, ogol Palmeira do Potengi 1-1 Coríntians-RN (2013-02-17); fica a RSSSF
 - placar diferente no ogol — Baraúnas x Coríntians-RN (2013-02-09): RSSSF 0-0, ogol 9-0; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Palmeira do Potengi x Santa Cruz-RN, ogol 2013-01-30); fica a do ogol
-- jogo só no ogol, incluído em Final: Potiguar 2-1 América-RN (2013-05-12)
 
 ### 2014
 
@@ -1136,7 +1105,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / -: Potiguar tabela [7, 4, 2, 1, 12, 8] jogos [9, 4, 2, 3, 13, 14] — a tabela conta 7 jogos e as fontes trazem 9
 - tabela publicada x jogos — Segunda fase / -: ABC tabela [2, 2, 0, 0, 6, 1] jogos [20, 14, 4, 2, 40, 16] — a tabela conta 2 jogos e as fontes trazem 20
 - tabela publicada x jogos — Segunda fase / -: Potiguar tabela [2, 0, 0, 2, 1, 6] jogos [16, 6, 3, 7, 21, 27] — a tabela conta 2 jogos e as fontes trazem 16
-- jogo só no ogol, incluído em Second Phase: Baraúnas 3-1 Globo FC (2017-04-12)
 
 ### 2018
 

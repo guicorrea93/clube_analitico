@@ -38,7 +38,7 @@ PLACAR_X_ESPACADO = False
 QUEBRA_BLOCOS = False
 JOGO = re.compile(r"^\s*(?P<m>\S.*?)\s+(?P<gm>\d{1,2})(?:\s*-\s*|x)(?P<gv>\d{1,2})\s+(?P<v>\S.*?)\s*(?:\[(?P<nota>.*?)\]?)?\s*$")
 # W.O., não jogado, abandonado: "A  awd  B [awarded 1-0]", "A  n/p  B"
-ESPECIAL = re.compile(r"^\s*(?P<m>\S.*?)\s+(?P<tipo>awd|dns|w\.o\.|wo-\d|\d-wo|wo|n/p|abd|canc)\s+(?P<v>\S.*?)\s*(?:\[(?P<nota>.*?)\]?)?\s*$", re.I)
+ESPECIAL = re.compile(r"^\s*(?P<m>\S.*?)\s+(?P<tipo>awd|dns|w\.o\.|wo-\d|\d-wo|wo|n/p|abd|canc|emp)\s+(?P<v>\S.*?)\s*(?:\[(?P<nota>.*?)\]?)?\s*$", re.I)
 SEM_PLACAR = re.compile(r"^\s*(?P<m>[^\[\d].*?)\s{2,}-\s{2,}(?P<v>\S.*?)\s*$")
 # "[Sep 12]", "[Sep 12, 1971]", "[Feb 2/72]", e ida e volta "[Feb 2 and 9]" / "[Feb 26 and Mar 2]"
 MES_EN = r"(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)"
@@ -152,6 +152,198 @@ TIRADOS: list[tuple[int, str]] = []
 # (mesmo_jogo_tirado dos importadores; RC5-019 e BRAL1-003: o ogol trazia de volta os jogos do Penedense de 2008)
 CANCELADOS: dict[int, list[Jogo]] = {}
 JOGO_CANCELADO = re.compile(r"^(?P<m>\S.*?)\s+(?P<gm>\d+)\s*-\s*(?P<gv>\d+)\s+(?P<v>\S.*?)\s*\(")
+# linha com cara de jogo (dois nomes em volta de um placar, de um W.O. ou de "won") que o leitor não leu: vai para NAO_LIDOS
+# (arquivo, número da linha, texto), e o importador para (revisão de 23/12, item 1: "W0-0", "X WO x 0 Y", "[X won]"
+# sumiam sem aviso)
+CARA_DE_JOGO = re.compile(r"^(?:\[[^\]\n]{3,22}\]\s+)?[^\d\[(\s][^\[(]*?[A-Za-zÀ-ú.)]\s+(?:\d{1,2}\s*[-x]\s*\d{1,2}|W[O0]\s*[-x]?\s*\d?|\d\s*[-x]\s*W[O0]|"
+                          r"won|bt|beat|awd|w\.o\.?)\s+[A-Za-zÀ-ú]", re.I)
+NAO_LIDOS: list[tuple[str, int, str]] = []
+# jogo com o resultado e sem o placar, e W.O. em outras grafias (revisão de 23/12, item 1): ligado nos estaduais. A linha vira
+# "A  awd  B  [score unknown; victory awarded to X]" (vitória de placar desconhecido, o modelo do Mineiro), "A  awd  B
+# [W.O.: victory awarded to X]" (W.O. ou pontos dados no tribunal) ou "A  emp  B  [score unknown; draw]" (empate de placar
+# desconhecido, "emp" como nas coletas da África e da CONCACAF, RC5-084)
+RESULTADO_SEM_PLACAR = False
+_NOME = r"[^\s\[(\d](?:[^\[(\n]|\([A-Za-z]{1,3}\))*?"   # o nome pode ter a cidade abreviada ("Guarany (F)", "Guarany(F)")
+_ANTES = r"(?P<pre>[ \t]*(?:\[[^\]\n]*\][ \t]+|\d{1,2}/\d{1,2}[ \t]+|\?\?/\?\?[ \t]+)?)"
+_PARENTESE = r"\((?:[^()\n]|\([^()\n]*\))*\)?"   # "(Guarany (F) Venceu)"
+SO_NOTA = re.compile(r"^" + _ANTES + r"(?P<m>" + _NOME + r")[ \t]+-[ \t]+(?P<v>" + _NOME + r")[ \t]*"
+                     r"(?P<nota>(?:\[[^\]\n]*\]?[ \t]*)+(?:" + _PARENTESE + r")?|" + _PARENTESE + r"|tie|draw)[ \t]*$", re.I)
+EMPATOU_SOLTO = re.compile(r"^" + _ANTES + r"(?P<m>" + _NOME + r")[ \t]+drew[ \t]+(?P<v>" + _NOME + r")[ \t]*$", re.I)
+BT = re.compile(r"^" + _ANTES + r"(?P<m>" + _NOME + r")[ \t]+bt[ \t]+(?P<v>" + _NOME + r")[ \t]*(?:\[score unknown\])?[ \t]*$", re.I)
+VENCEU_SOLTO = re.compile(r"^" + _ANTES + r"(?P<m>" + _NOME + r")[ \t]+won[ \t]+(?P<v>" + _NOME + r")(?P<wo>[ \t]+by[ \t]+W\.?O\.?)?[ \t]*$", re.I)
+NAO_CLUBE = re.compile(r"(?i)\b(copa|ta[çc]a|torneio|tournament|stage|turno|phase|fase|title|championship|campeonato|points?|"
+                       r"bonus|cup|the|league|first|second|third|fourth|fifth|round|both|all|two|one|state|due|because|and|e|que)\b|^\*")
+EMPATE = re.compile(r"(?i)^(?:tie|draw|empate|match was a draw|exact score unknown; match was a draw)\.?$")
+VENCEDOR = re.compile(r"(?i)(?:^|[\[(;.]\s*)(?P<x>[^\[\];.(][^\[\];.]*?)\s+(?:probably\s+)?(?:won(?!\s+by\s+(?!W\.?O\b))|venceu|ganhou)\b|"
+                      r"\b(?:won by|vit[óo]ria d[oa])\s+(?P<y>[^\[\];,.()]+)|(?P<z>[^\[\];.(][^\[\];.]*?)\s+wins?\s+by\s+W\.?O\b")
+PONTOS_NA_NOTA = False   # ligado no Carioca (nota dos pontos dados fora de campo vira W.O., D-15)
+PONTOS_DADOS = re.compile(r"(?i)(?:match awarded as (?:a )?win of|points? (?:were )?awarded to|win awarded to)\s+(?P<x>[A-ZÀ-Ý][^\s;,\]()]*(?:\s+[A-ZÀ-Ý][^\s;,\]()]*)*)")
+MEXE_NO_RESULTADO = re.compile(r"(?i)pontos|points|anul|annul|cancel|\bW\.?O\.?\b|desist|abandon|perdeu|ganhou|venceu|\bwon\b|"
+                               r"\blost\b|award|confirma|originally|suspens|interromp|encerrad|\bpk\b|p\.k\.|pen\b|pen\.|p[eê]naltis|aet|"
+                               r"prorroga")
+WO_NA_NOTA = re.compile(r"(?i)\bW\.?O\.?\b|won the points|ganhou os pontos|gave away|points awarded|cedeu os pontos")
+
+
+FRASE = re.compile(r"(?i)\b(the|stage|phase|due|because|after|both|champions?|their|were|was|they|would|playoff|title|league|"
+                   r"if|as|and are|first|second|third|this|with|which|que|foi|campe[aã]o|bonus|points)\b")
+
+
+def _k5(n: str) -> str:
+    return re.sub(r"[^a-z]", "", chave(n, estado=True))[:5]
+
+
+def repete_lidos(s: str, jogos: list) -> bool:
+    """Todo placar da linha é de um jogo já lido (súmula, ficha, campanha do campeão em colunas): o nome logo antes e logo
+    depois de cada placar, contra os jogos lidos (5 primeiras letras, com o mando trocado também)."""
+    lidos = {(_k5(j.mandante), _k5(j.visitante), j.gm, j.gv) for j in jogos if j.gm is not None}
+    lidos |= {(b, a, y, x) for a, b, x, y in lidos}
+    achou = 0
+    for mm in re.finditer(r"(?<![\d/:])(\d{1,2})\s*[-xX]\s*(\d{1,2})(?![\d/:'])", s):
+        antes = re.split(r"\s{2,}|�+|\)\s|\d\s", s[:mm.start()].rstrip())[-1].strip(" -")
+        depois = re.split(r"\s{2,}|�+|\s[\[(]|\s\d", s[mm.end():].strip())[0].strip(" -.,")
+        if not re.match(r"[A-Za-zÀ-ú]", antes) or not re.match(r"[A-Za-zÀ-ú]", depois):
+            return False
+        a, b = int(mm[1]), int(mm[2])
+        if not any((x, y, a, b) in lidos for x in {_k5(antes), _k5(antes.split()[-1])} for y in {_k5(depois), _k5(depois.split()[0])}):
+            return False
+        achou += 1
+    return achou > 0
+
+
+def parar_se_perdeu(arquivo: str, jogos: list, nao_e_jogo: dict[str, list[tuple[str, str]]]) -> None:
+    """Para a coleta se a página tem linha com cara de jogo que não foi lida (revisão de 23/12, item 1). Não param: a linha
+    que repete jogos lidos, a frase do texto e a que a coleta marcou em nao_e_jogo ({arquivo: [(padrão, motivo)]}, o motivo
+    de não ser jogo do campeonato)."""
+    sobra, fica = [], []
+    for arq, n, s in NAO_LIDOS:
+        if arq != arquivo:
+            fica.append((arq, n, s))
+            continue
+        if repete_lidos(s, jogos):
+            continue
+        if FRASE.search(s) and not re.search(r"\s{2,}", s.split("[")[0].strip()) and not SO_NOTA.match(s):
+            continue
+        if any(re.search(p, s) for p, _motivo in nao_e_jogo.get(arquivo, [])):
+            continue
+        sobra.append(f"  {arq}:{n}: {s[:140]}")
+    NAO_LIDOS[:] = fica
+    if sobra:
+        raise SystemExit(f"{arquivo}: {len(sobra)} linha(s) com cara de jogo não lida(s) (ler ou marcar em NAO_E_JOGO, com o "
+                         f"motivo):\n" + "\n".join(sobra))
+
+
+def _lado(x: str, m: str, v: str) -> str | None:
+    """O vencedor escrito na nota ("Pitaguares", "União Sportiva", "Guarany (F)") é o mandante ou o visitante?"""
+    kx, km, kv = chave(x), chave(m), chave(v)
+    sm, sv = (max(difflib.SequenceMatcher(None, kx, k).ratio(), 1.0 if k and (kx.startswith(k) or k.startswith(kx)) else 0)
+              for k in (km, kv))
+    if max(sm, sv) < 0.6 or sm == sv:
+        return None
+    return m if sm > sv else v
+
+
+# pênaltis e prorrogação entre parênteses ou soltos depois do jogo (revisão de 23/12, item 4: "(pen. 5-6)", "(pks 6-7)", "(4-2
+# pen)", "(aet 1-1, pen. 1-3)", "3-5 pen"): só os entre colchetes eram lidos, e a final decidida nos pênaltis virava empate.
+# Viram a nota "[pen 5-6]" / "[aet 1-0]" (na ordem da linha; a prorrogação, os gols dela, que o leitor de cada estado soma)
+PEN_AET = [
+    (r"\(\s*aet\s*:?\s*(\d+)\s*-\s*(\d+)\s*[,;]\s*(?:pen\w*|pks?)\.?\s*:?\s*(\d+)\s*-\s*(\d+)\s*\)", r"[aet \1-\2; pen \3-\4]"),
+    (r"\(\s*prorroga\w*\s*(\d+)\s*-\s*(\d+)\s*,\s*p\w*naltis\s*(\d+)\s*-\s*(\d+)\s*\)", r"[aet \1-\2; pen \3-\4]"),
+    (r"\(\s*aet\s*;\s*(\d+)\s*-\s*(\d+)\s+on penalty shoots?\s*\)", r"[pen \1-\2]"),
+    (r"\(\s*(\d+)\s*-\s*(\d+)\s+on penalty shoots?\s*\)", r"[pen \1-\2]"),   # "(3-2 on penalty shoots)" (PI 1973)
+    (r"\[\s*aet\s*;\s*(\d+)\s*-\s*(\d+)\s*pen\s*\]", r"[pen \1-\2]"),   # "[aet; 4-2 pen]" (PI 1997)
+    (r"\(\s*(?:pen(?:alties|s)?|pks?)\s*\.?\s*:?\s*(\d+)\s*-\s*(\d+)\s*\)", r"[pen \1-\2]"),
+    (r"\(\s*(\d+)\s*-\s*(\d+)\s*(?:pen(?:alties|s)?|pks?)\.?\s*\)", r"[pen \1-\2]"),
+    (r"\(\s*(?:aet|pror)\.?\s*:?\s*(\d+)\s*-\s*(\d+)\s*\)", r"[aet \1-\2]"),
+    (r"\(\s*(\d+)\s*-\s*(\d+)\s*aet\s*\)", r"[aet \1-\2]"),
+    (r"(?<=\s)(\d+)\s*-\s*(\d+)\s*\(?pen\.?\)?[ \t]*$", r"[pen \1-\2]"),
+    (r"\s[–-]\s*prorroga[çc][ãa]o:\s*(\d+)\s*-\s*(\d+)\s*[–-]\s*disputa por p[êe]naltis:\s*(\d+)\s*-\s*(\d+)", r"  [aet \1-\2; pen \3-\4]  "),
+    # "P.K.: 2-3", "[p.k.:4-2]", "p.k. 6-5", "[0-0 a.e.t., 4-2 p.k.]" (páginas em planilha): só os pênaltis (o "a.e.t." ali é o
+    # placar depois da prorrogação, não os gols dela)
+    (r"\[\s*\d+\s*-\s*\d+\s*a\.e\.t\.\s*,\s*(\d+)\s*-\s*(\d+)\s*p\.k\.\s*\]", r"[pen \1-\2]"),
+    (r"[\[(]?\s*\bp\.\s?k\.\s*:?\s*(\d+)\s*-\s*(\d+)\s*[\])]?", r"[pen \1-\2]"),
+]
+_LINHA_COM_PLACAR = re.compile(r"^(?P<ini>[ \t]*(?:\[[^\]\n]*\][ \t]*)?[^\[\s][^\[\n]*?[ \t]\d{1,2}[ \t]*-[ \t]*\d{1,2}[ \t])(?P<resto>.*)$")
+
+
+def pen_aet(l: str) -> str:
+    m = _LINHA_COM_PLACAR.match(l)
+    if not m or not re.search(r"(?i)\b(pen|pks?|aet|pror|prorroga|p\.\s?k\.)", m["resto"]):
+        return l
+    original = m["resto"].lstrip()
+    lead = m["resto"][:len(m["resto"]) - len(original)]
+    resto, novas = original, []
+    for padrao, troca in PEN_AET:
+        resto, n = re.subn(padrao, lambda mm, tr=troca: (novas.append(mm.expand(tr).strip()), "  ")[1], resto, flags=re.I)
+    if not novas:
+        return l   # nada entre parênteses: a linha fica como está (as notas já entre colchetes o leitor lê)
+    vistos, saida = set(), []   # "(aet 3-0)(pror. 3-0)": a mesma prorrogação duas vezes
+    for x in novas:
+        if x not in vistos:
+            vistos.add(x); saida.append(x.strip("[]").strip())
+    # o resto da linha fica no lugar (o local entre parênteses, "(played in Fortaleza)", o leitor tira do nome); a nota nova
+    # vai para o fim
+    return m["ini"] + lead + resto.rstrip() + "  [" + "; ".join(saida) + "]"
+
+
+def resultado_sem_placar(t: str) -> str:
+    saida = []
+    t = re.sub(r"(?im)^([ \t]*)Tie-?Break(?:ing)? Match[ \t]*:[ \t]*(\S[^\n]*\d[ \t]*-[ \t]*\d[^\n]*)$", r"\1Tie-Breaking Match\n\1\2", t)
+    for l in t.split("\n"):   # "Tie-Break Match: CSA 1-0 CRB" (AL 1973, MA 1972-1973, PE 1940): o desempate na linha do título
+        l = pen_aet(l)
+        # "Flamengo  1-1  Parnaíba [Pro 2-0]" (Piauiense, Acreano, Amazonense): os gols da prorrogação, como o "[aet 2-0]"
+        # (BRPI1-003: 3-1, como o Bola n@ Área e o ogol)
+        l = re.sub(r"\[Pro\.?[ \t]+(\d+)[ \t]*-[ \t]*(\d+)\]", r"[aet \1-\2]", l)
+        # os pênaltis na linha de baixo do jogo ("FC Cascavel  1-1  Londrina" / "P.K.: 5-6  [autores]", Paranaense 2021): vão
+        # para a nota do jogo
+        mp = re.match(r"^[ \t]*P\.?\s?K\.?[ \t]*:?[ \t]*(\d+)[ \t]*-[ \t]*(\d+)[ \t]*(.*)$", l, re.I) or \
+            re.match(r"^[ \t]*\([ \t]*(\d+)[ \t]*-[ \t]*(\d+)[ \t]+on penalty shoots?[ \t]*\)[ \t]*()$", l, re.I)   # (PI 1973)
+        if mp and saida:
+            k = len(saida) - 1
+            while k >= 0 and not saida[k].strip():
+                k -= 1
+            if k >= 0 and _LINHA_COM_PLACAR.match(saida[k] + " ") and "[" not in saida[k]:
+                saida[k] = saida[k].rstrip() + f"  [pen {mp[1]}-{mp[2]}]"
+                l = mp[3]
+        l = re.sub(r"(?<=\s)W0-0(?=\s)", "WO-0", l)   # "CRB  W0-0  Flamengo": zero no lugar do O (BA, AL, MT, RO...; RC5-147)
+        l = re.sub(r"(?<=\s)0-W0(?=\s)", "0-WO", l)
+        l = re.sub(r"(?<=\s)WO\s*x\s*0(?=\s)", "WO-0", l, flags=re.I)   # "JAGUAR WO x 0 HUMAITÁ" (DF, BRDF1-001)
+        l = re.sub(r"(?<=\s)0\s*x\s*WO(?=\s)", "0-WO", l, flags=re.I)
+        # "ABC WO POTIGUAR", "BARAUNAS WO ABC*", "Galícia WO no Ypiranga" (Potiguar 1950, 1987 e 1990; Baiano 1964): o da
+        # esquerda venceu por W.O. ("o ABC não concordou em disputar um jogo extra"); a linha não era lida
+        l = re.sub(r"^(?P<a>[ \t]*(?:\[[^\]\n]*\][ \t]+)?[^\s\[(\d][^\[(\n]*?[A-Za-zÀ-ú.)])(?<![ \t]x)[ \t]+(?i:wo)[ \t]+(?:no[ \t]+)?(?P<b>[A-ZÀ-Ý][^\[(\n]*?)\*?[ \t]*(?:\(\s*\d+\s*\))?[ \t]*$",
+                   lambda m: f"{m['a']}  awd  {m['b'].strip()}  [W.O.: victory awarded to "
+                             f"{re.sub(r'^[ \t]*(?:\[[^\]]*\][ \t]+)?', '', m['a']).strip()}]", l)
+        nova = None
+        if (m := SO_NOTA.match(l)):
+            nota = re.sub(r"\s+", " ", m["nota"]).strip()
+            limpa = re.sub(r"^\[\?\]\s*", "", nota).strip("[]() ")
+            a, b = m["m"].strip(), m["v"].strip()
+            if EMPATE.match(limpa):
+                nova = f"{m['pre']}{a}  emp  {b}  [score unknown; draw]"
+            elif VENCEDOR.search(limpa) and not re.search(r"(?i)\bor\b", limpa):
+                # o 1º nome da nota que é um dos dois clubes ("apparently won by Rio Branco": "apparently" não é)
+                venc = next((v for mv in VENCEDOR.finditer(limpa) if (v := _lado((mv["x"] or mv["y"] or mv["z"]).strip(), a, b))), None)
+                anulado = re.search(r"(?i)annul|anulad|cancel", limpa)
+                pontos = WO_NA_NOTA.search(limpa)
+                if venc and anulado and not pontos:
+                    TIRADOS.append((0, f"anulado: {l.strip()}"))
+                    continue   # "[Botafogo won, but match was annulled and rescheduled to Jul 28]": fora, vale o refeito
+                if "[?]" in nota and not pontos:
+                    venc = None   # "[?]  (União Sportiva venceu o jogo)": a página duvida (e a tabela dela não conta o jogo)
+                if venc:
+                    resto = "" if re.fullmatch(r"(?i)[^;.]*\b(won|venceu)( by W\.?O\.?)?\.?", limpa) else f"; {limpa}"
+                    tipo = "W.O.: victory awarded to" if pontos else "score unknown; victory awarded to"
+                    nova = f"{m['pre']}{a}  awd  {b}  [{tipo} {venc}{resto}]"
+        elif (m := EMPATOU_SOLTO.match(l)) and not NAO_CLUBE.search(m["m"] + " " + m["v"]):   # "Americano drew Sampaio Corrêa"
+            nova = f"{m['pre']}{m['m'].strip()}  emp  {m['v'].strip()}  [score unknown; draw]"
+        elif (m := BT.match(l)):
+            nova = f"{m['pre']}{m['m'].strip()}  awd  {m['v'].strip()}  [score unknown; victory awarded to {m['m'].strip()}]"
+        elif (m := VENCEU_SOLTO.match(l)) and not NAO_CLUBE.search(m["m"]) and not NAO_CLUBE.search(m["v"]) \
+                and len(m["m"].split()) <= 4 and len(m["v"].split()) <= 4:
+            tipo = "W.O.: victory awarded to" if m["wo"] else "score unknown; victory awarded to"
+            nova = f"{m['pre']}{m['m'].strip()}  awd  {m['v'].strip()}  [{tipo} {m['m'].strip()}]"
+        saida.append(nova if nova is not None else l)
+    return "\n".join(saida)
 
 
 def ler_planilha(bruta: str) -> dict | None:
@@ -174,6 +366,33 @@ def ler_planilha(bruta: str) -> dict | None:
             "gols": (dm[2] or "").strip()}
 
 
+# nota que continua numa coluna à direita dos jogos de baixo (Carioca: "São Cristóvão 2-2 Madureira   [points awarded to São
+# Cristóvão - O São Cristóvão" / "22/Jul  Madureira 0-4 Flamengo   ganhou os pontos porque o Madureira colocou em" ...): o
+# leitor juntava as linhas para fechar o colchete e os jogos de baixo sumiam dentro da nota (revisão de 23/12, item 1). O
+# texto da coluna da direita volta para a linha que abriu a nota, e cada jogo fica na sua linha. Ligado no Carioca
+NOTA_EM_COLUNA = False
+_JOGO_E_COLUNA = re.compile(r"^(?P<esq>[ \t]*\S.*?\s\d{1,2}\s*[-x]\s*\d{1,2}\s+\S.*?)[ \t]{3,}(?P<dir>[^\s\[].*?)[ \t]*$")
+
+
+def nota_em_coluna(t: str) -> str:
+    saida: list[str] = []
+    aberta = None   # índice (em saida) da linha de jogo com a nota aberta
+    for l in t.split("\n"):
+        if aberta is not None:
+            m = _JOGO_E_COLUNA.match(l)
+            if m and not re.match(r"\S.*?\s\d{1,2}\s*[-x]\s*\d{1,2}\s", m["dir"]):
+                saida[aberta] += " " + m["dir"]
+                saida.append(m["esq"])
+                if saida[aberta].count("[") <= saida[aberta].count("]") and saida[aberta].count("(") <= saida[aberta].count(")"):
+                    aberta = None
+                continue
+            aberta = None
+        saida.append(l)
+        if re.search(r"\s\d{1,2}\s*[-x]\s*\d{1,2}\s", l) and (l.count("[") > l.count("]") or l.count("(") > l.count(")")):
+            aberta = len(saida) - 1
+    return "\n".join(saida)
+
+
 def texto(ano: int, arquivo: str | None = None) -> str:
     """Texto puro da página (tira as tags e as entidades; tabulação vira espaços)."""
     arquivo = arquivo or MODELO.format(ano=ano)
@@ -190,9 +409,12 @@ def texto(ano: int, arquivo: str | None = None) -> str:
         t = re.sub(r"(?i)</?(?:p|pre|h[1-6]|div|center)\b[^>]*>", "\n", t)
     t = html.unescape(re.sub(r"<[^>]+>", "", t)).replace("\xa0", " ").replace("\r", "").replace("﻿", "")
     t = t.expandtabs(8)
+    if NOTA_EM_COLUNA:
+        t = nota_em_coluna(t)
     for padrao, troca, _motivo in CORRECOES.get(arquivo, []):
         t = padrao(t) if callable(padrao) else re.sub(padrao, troca, t, flags=re.M)   # função: reescreve a página inteira
-    return costurar(t)
+    t = costurar(t)
+    return resultado_sem_placar(t) if RESULTADO_SEM_PLACAR else t
 
 
 def costurar(t: str) -> str:
@@ -381,7 +603,9 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
             ultimo = None
             continue
         # data na mesma linha do jogo: "[16 Oct] Moto Club  2-2  Santa Cruz" (1994), "[Nov 04, 12]  A  1-1  1-1  B" (1989)
-        md = re.match(r"^\s*(?P<d>\[[^\]]{3,22}\])\s+(?P<resto>\S.*\d\s*-\s*\d.*)$", bruta)
+        # (também o W.O. e o resultado sem placar: "[Mar 27] Gama  awd  Planaltina", Brasiliense 1988; o jogo sumia)
+        md = re.match(r"^\s*(?P<d>\[[^\]]{3,22}\])\s+(?P<resto>\S.*(?:\d\s*-\s*\d|\s(?:awd|emp|dns|wo|wo-\d|\d-wo)\s).*)$", bruta, re.I) \
+            if RESULTADO_SEM_PLACAR else re.match(r"^\s*(?P<d>\[[^\]]{3,22}\])\s+(?P<resto>\S.*\d\s*-\s*\d.*)$", bruta)
         if md and ler_data(md["d"]):
             bruta, ficha = " " + md["resto"], False
             s = bruta.strip()
@@ -423,13 +647,25 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
         if ficha and (JOGO.match(bruta) or IDA_VOLTA.match(bruta)):
             continue   # placar repetido na ficha técnica
         me = ESPECIAL.match(bruta)   # antes do placar: a nota do tribunal ("awarded 2-0") tem cara de placar
-        if me and iniciou and nome_valido(limpar_nome(me["m"])) and nome_valido(limpar_nome(me["v"])):
-            ultimo = Jogo(fase, grupo, rodada, data, limpar_nome(me["m"]), limpar_nome(me["v"]), None, None,
-                          (me["nota"] or "").strip(), especial=me["tipo"].lower(), linha=n)
+        vis_e, nota_e = (limpar_nome(me["v"]), (me["nota"] or "").strip()) if me else ("", "")
+        if me and RESULTADO_SEM_PLACAR and not nome_valido(vis_e):
+            # W.O. com a explicação depois do visitante ("Fênix FC   (O Vasco cedeu os pontos ...)"): o resto vai para a nota
+            pedacos = re.split(r"\s{2,}", me["v"].strip(), maxsplit=1)
+            if len(pedacos) > 1 and nome_valido(limpar_nome(pedacos[0])):
+                vis_e = limpar_nome(pedacos[0])
+                nota_e = "; ".join(x for x in (nota_e, pedacos[1].strip(" ()")) if x)
+        if me and iniciou and nome_valido(limpar_nome(me["m"])) and nome_valido(vis_e):
+            ultimo = Jogo(fase, grupo, rodada, data, limpar_nome(me["m"]), vis_e, None, None,
+                          nota_e, especial=me["tipo"].lower(), linha=n)
             aplicar_tribunal(ultimo)
             if ultimo.gm is None and re.fullmatch(r"\d-wo|wo-\d", ultimo.especial):   # "0-WO": W.O. a favor do visitante
-                # vitória sem gols, com o vencedor na nota (D-15 e D-59; antes, o placar de 3-0 da tabela publicada)
-                venc = ultimo.visitante if ultimo.especial.endswith("wo") else ultimo.mandante
+                # vitória sem gols, com o vencedor na nota (D-15 e D-59; antes, o placar de 3-0 da tabela publicada). O
+                # algarismo é o placar do lado dele: "0-WO" e "WO-0" dão a vitória ao lado do WO, mas "1-WO" e "WO-1" ao do
+                # 1 (o WO marca quem faltou, como no Mineiro; revisão de 23/12, BRPB1-011: 11 W.O. de 1936-1937 trocados)
+                d, algarismo_antes = int(re.search(r"\d", ultimo.especial)[0]), ultimo.especial[0].isdigit()
+                lado_do_numero = ultimo.mandante if algarismo_antes else ultimo.visitante
+                lado_do_wo = ultimo.visitante if algarismo_antes else ultimo.mandante
+                venc = lado_do_numero if d > 0 else lado_do_wo
                 ultimo.especial = "awd"
                 ultimo.nota = f"W.O.: victory awarded to {venc}" + ("; " + ultimo.nota if ultimo.nota else "")
             jogos.append(ultimo)
@@ -463,15 +699,40 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
         mj = JOGO.match(bruta)
         if mj and iniciou and not COMECA_COM_POSICAO.match(bruta):
             a, b = limpar_nome(mj["m"]), limpar_nome(mj["v"])
+            nota_extra = ""
+            if RESULTADO_SEM_PLACAR and nome_valido(a) and not nome_valido(b):
+                # texto depois do visitante ("Potiguar/P   Att: preliminary match of ABC", "Quatro de Julho   Lindolfo
+                # Monteiro", "Penarol   played in Stadium..."): o visitante é o pedaço antes, o resto vai para a nota. Não vale
+                # quando o texto mexe no resultado (pontos, anulação, W.O.): a linha fica para a coleta decidir
+                # (também a cidade depois de " - " ou " / ": "Vitoriense - Santa Vitória do Palmar", Gaúcho 1931)
+                pedacos = re.split(r"\s{2,}|\s+[–-]\s+(?=played)|\s+(?=(?:att[:;]|played in|preliminary)\b)|"
+                                   r"\s+[-/–]\s+(?=[A-ZÀ-Ý][^\d\[\]]*$)", mj["v"].strip(), maxsplit=1, flags=re.I)
+                resto = pedacos[1] if len(pedacos) > 1 else ""
+                outro_jogo = re.search(r"[A-Za-zÀ-ú.)]\s+\d{1,2}\s*[-x]\s*\d{1,2}\s+[A-Za-zÀ-ú]", resto)   # dois jogos lado a lado
+                if resto and not outro_jogo and not MEXE_NO_RESULTADO.search(resto) \
+                        and nome_valido(limpar_nome(pedacos[0])):
+                    b, nota_extra = limpar_nome(pedacos[0]), resto.strip(" ()")
             if nome_valido(a) and nome_valido(b):
-                ultimo = Jogo(fase, grupo, rodada, data, a, b, int(mj["gm"]), int(mj["gv"]), (mj["nota"] or "").strip(), linha=n)
+                nota = "; ".join(x for x in ((mj["nota"] or "").strip(), nota_extra) if x)
+                ultimo = Jogo(fase, grupo, rodada, data, a, b, int(mj["gm"]), int(mj["gv"]), nota, linha=n)
+                if PONTOS_NA_NOTA and (mp := PONTOS_DADOS.search(nota)) and \
+                        (venc := _lado(mp["x"].strip(), a, b)) and not re.search(r"(?i)\bnot\b|não foi confirmado", nota):
+                    # pontos dados fora de campo ("match awarded as win of América due to ...", "points awarded to Carioca"):
+                    # vitória sem gols de quem ganhou os pontos, com o placar de campo na nota (D-15; revisão de 23/12)
+                    ultimo.nota = f"W.O.: victory awarded to {venc}; pontos dados fora de campo; placar de campo {ultimo.gm}-{ultimo.gv}; {nota}"
+                    ultimo.gm = ultimo.gv = None
+                    ultimo.especial = "awd"
                 ultimo.publico = pub[0] if pub else None
                 jogos.append(ultimo)
                 continue
         if SEM_PLACAR.match(bruta) and iniciou:
             ultimo = None   # jogo ainda sem resultado na página
+            if re.search(r"\b(won|tie|draw|w\.?o\.?|awarded|venceu|empate)\b", s, re.I):   # ... ou com o resultado sem placar
+                NAO_LIDOS.append((arquivo or MODELO.format(ano=ano), n + 1, s))
             continue
         ultimo = None
+        if iniciou and CARA_DE_JOGO.match(s):
+            NAO_LIDOS.append((arquivo or MODELO.format(ano=ano), n + 1, s))
         # título? (curto, sem cara de frase)
         if len(s) <= 60 and not s.endswith(".") and not s.startswith(("[", "(")) and not IGNORAR_TITULO.match(s):
             r = RODADA.match(s)

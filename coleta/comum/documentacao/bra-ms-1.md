@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 48, de 1979 a 2026; sem nenhum jogo: 1984, 1986, 1989, 1990, 1991, 1992, 1993.
-- **Jogos:** 3515; **gols:** 9860; **gols com autor:** 2432 (25%); **cartões:** 0.
+- **Jogos:** 3520; **gols:** 9862; **gols com autor:** 2435 (25%); **cartões:** 0.
 - **Clubes:** 66; **artilheiros:** 45 temporadas com artilheiro (49 linhas, com empates).
 - **Classificação final:** 41 temporadas; **rodada a rodada:** 16 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 989 linhas.
@@ -34,13 +34,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|
 | 1970s | 45 | 100% | 0% | 0% | 0% | 0% | 0% | 2% | 0.0 |
-| 1980s | 453 | 99% | 0% | 28% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 458 | 98% | 0% | 28% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 530 | 100% | 0% | 48% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1134 | 100% | 18% | 94% | 0% | 0% | 0% | 16% | 0.0 |
 | 2010s | 936 | 100% | 93% | 85% | 0% | 0% | 0% | 45% | 0.0 |
 | 2020s | 417 | 100% | 60% | 54% | 0% | 0% | 0% | 62% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 3166; Futebol Nacional: 333; ogol: 16.
+**Fonte de cada jogo:** RSSSF Brasil: 3172; Futebol Nacional: 333; ogol: 15.
 
 ## 5. Formato ao longo do tempo
 

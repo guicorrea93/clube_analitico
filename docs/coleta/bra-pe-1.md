@@ -30,30 +30,30 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 1923 | RSSSF | 8 | 56 (0) | 218 | 0 | 0 / 1 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1924 | RSSSF | 8 | 41 (0) | 173 | 0 | 0 / 1 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1925 | RSSSF | 6 | 30 (0) | 120 | 0 | 0 / 1 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1926 | RSSSF | 8 | 36 (0) | 117 | 0 | 0 / 1 | Torre | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1926 | RSSSF | 8 | 38 (0) | 117 | 0 | 0 / 1 | Torre | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1927 | RSSSF | 7 | 42 (0) | 131 | 0 | 1 / 0 | América-PE | RSSSF (classificação geral publicada) |
 | 1928 | RSSSF | 7 | 42 (0) | 162 | 0 | 1 / 0 | Sport | RSSSF (classificação geral publicada) |
-| 1929 | RSSSF | 8 | 48 (0) | 154 | 0 | 0 / 1 | Torre | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1929 | RSSSF | 8 | 49 (0) | 155 | 0 | 0 / 1 | Torre | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1930 | RSSSF | 8 | 36 (0) | 139 | 0 | 1 / 0 | Torre | RSSSF (classificação geral publicada) |
 | 1931 | RSSSF | 11 | 55 (0) | 314 | 0 | 1 / 0 | Santa Cruz | RSSSF (classificação geral publicada) |
 | 1932 | RSSSF | 11 | 52 (0) | 296 | 0 | 2 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1933 | RSSSF | 14 | 87 (0) | 433 | 0 | 2 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1934 | RSSSF | 8 | 57 (0) | 257 | 0 | 1 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1935 | RSSSF | 8 | 55 (0) | 359 | 0 | 0 / 1 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1936 | RSSSF | 9 | 55 (0) | 349 | 0 | 0 / 1 | Tramways-PE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1935 | RSSSF | 8 | 56 (0) | 359 | 0 | 1 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1936 | RSSSF | 9 | 56 (0) | 349 | 0 | 1 / 0 | Tramways-PE | RSSSF (classificação geral publicada) |
 | 1937 | RSSSF | 9 | 67 (0) | 375 | 0 | 0 / 1 | Tramways-PE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1938 | RSSSF | 8 | 56 (0) | 336 | 0 | 2 / 1 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1938 | RSSSF | 8 | 59 (0) | 336 | 0 | 3 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1939 | RSSSF | 5 | 40 (0) | 204 | 0 | 2 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1940 | RSSSF | 8 | 76 (0) | 331 | 0 | 2 / 1 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1941 | RSSSF | 7 | 35 (0) | 194 | 0 | 1 / 2 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1942 | RSSSF | 5 | 47 (0) | 186 | 0 | 6 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1943 | RSSSF | 6 | 22 (0) | 110 | 0 | 2 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1944 | RSSSF | 7 | 64 (0) | 311 | 2 | 1 / 2 | América-PE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1944 | RSSSF | 7 | 67 (0) | 311 | 0 | 2 / 1 | América-PE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1945 | RSSSF | 7 | 52 (0) | 266 | 0 | 2 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1946 | RSSSF | 6 | 27 (0) | 125 | 0 | 1 / 1 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1947 | RSSSF | 7 | 66 (0) | 316 | 0 | 2 / 1 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1947 | RSSSF | 7 | 67 (0) | 316 | 0 | 3 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1948 | RSSSF | 5 | 33 (0) | 132 | 0 | 2 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1949 | RSSSF | 8 | 40 (0) | 183 | 0 | 1 / 1 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1949 | RSSSF | 8 | 41 (0) | 183 | 0 | 2 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1950 | RSSSF | 5 | 43 (0) | 152 | 0 | 1 / 1 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1951 | RSSSF | 5 | 43 (0) | 144 | 0 | 2 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1952 | RSSSF | 7 | 72 (0) | 210 | 0 | 1 / 1 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -87,13 +87,13 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 1980 | RSSSF | 10 | 146 (0) | 374 | 0 | 1 / 9 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 | RSSSF | 10 | 160 (0) | 430 | 0 | 6 / 1 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 | RSSSF | 12 | 177 (0) | 499 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1983 | RSSSF | 11 | 165 (0) | 471 | 0 | 4 / 14 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF | 11 | 166 (0) | 473 | 0 | 5 / 13 | Santa Cruz | RSSSF (classificação geral publicada) |
 | 1984 | RSSSF | 11 | 155 (0) | 414 | 0 | 0 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1985 | RSSSF | 11 | 157 (0) | 414 | 0 | 8 / 4 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF | 11 | 158 (0) | 415 | 0 | 9 / 3 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 | RSSSF | 11 | 114 (0) | 325 | 0 | 17 / 3 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1987 | RSSSF | 11 | 160 (0) | 375 | 0 | 0 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 10 | 101 (0) | 268 | 0 | 4 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1989 | RSSSF | 12 | 142 (0) | 370 | 2 | 4 / 1 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1989 | RSSSF | 12 | 143 (0) | 370 | 0 | 4 / 1 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 | RSSSF | 12 | 139 (0) | 357 | 0 | 0 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1991 | RSSSF + ogol | 13 | 91 (2) | 286 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 | RSSSF | 9 | 101 (0) | 255 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -282,9 +282,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 - tabela publicada x jogos — Fase única / -: Torre tabela [11, 8, 2, 1, 17, 7] jogos [11, 7, 2, 2, 17, 7] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: Santa Cruz tabela [11, 5, 3, 3, 13, 14] jogos [11, 4, 4, 3, 13, 14] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Sport tabela [7, 4, 0, 3, 17, 4] jogos [6, 3, 0, 3, 17, 4] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — Fase única / -: CS Pernambucano tabela [11, 3, 1, 7, 10, 23] jogos [10, 2, 1, 7, 10, 23] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase única / -: Flamengo Recife tabela [11, 2, 0, 9, 13, 16] jogos [9, 3, 1, 5, 13, 16] — a tabela conta 11 jogos e as fontes trazem 9
+- tabela publicada x jogos — Fase única / -: Flamengo Recife tabela [11, 2, 0, 9, 13, 16] jogos [11, 3, 1, 7, 13, 16] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América-PE
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CS Pernambucano
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Equador-PE
@@ -338,8 +336,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 1929
 
-- tabela publicada x jogos — Fase única / -: Torre tabela [13, 9, 4, 0, 26, 10] jogos [12, 7, 5, 0, 25, 10] — a tabela conta 13 jogos e as fontes trazem 12
-- tabela publicada x jogos — Fase única / -: Náutico tabela [13, 7, 2, 4, 27, 18] jogos [12, 7, 2, 3, 27, 17] — a tabela conta 13 jogos e as fontes trazem 12
+- tabela publicada x jogos — Fase única / -: Torre tabela [13, 9, 4, 0, 26, 10] jogos [13, 8, 5, 0, 26, 10] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: América-PE tabela [13, 6, 2, 5, 27, 17] jogos [13, 6, 3, 4, 27, 17] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América-PE
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Encruzilhada
@@ -479,8 +476,6 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 1935
 
-- tabela publicada x jogos — Fase única / -: Sport tabela [14, 8, 2, 4, 46, 35] jogos [13, 7, 2, 4, 46, 35] — a tabela conta 14 jogos e as fontes trazem 13
-- tabela publicada x jogos — Fase única / -: Flamengo Recife tabela [12, 2, 3, 7, 29, 43] jogos [11, 2, 3, 6, 29, 43] — a tabela conta 12 jogos e as fontes trazem 11
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América-PE
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Encruzilhada
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Flamengo (RE)
@@ -500,8 +495,6 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 1936
 
-- tabela publicada x jogos — Fase única / -: Náutico tabela [12, 8, 1, 3, 47, 24] jogos [11, 7, 1, 3, 47, 24] — a tabela conta 12 jogos e as fontes trazem 11
-- tabela publicada x jogos — Fase única / -: Flamengo Recife tabela [12, 4, 1, 7, 19, 44] jogos [11, 4, 1, 6, 19, 44] — a tabela conta 12 jogos e as fontes trazem 11
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América-PE
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Flamengo (RE)
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Great Western
@@ -547,10 +540,6 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 1938
 
-- tabela publicada x jogos — Fase preliminar / -: Santa Cruz tabela [7, 5, 1, 1, 25, 13] jogos [6, 4, 1, 1, 25, 13] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — Fase preliminar / -: Náutico tabela [7, 4, 2, 1, 23, 15] jogos [6, 3, 2, 1, 23, 15] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — Fase preliminar / -: Great Western tabela [7, 2, 0, 5, 18, 36] jogos [6, 1, 0, 5, 18, 36] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — Fase preliminar / -: Flamengo Recife tabela [7, 0, 0, 7, 3, 38] jogos [4, 0, 0, 4, 3, 38] — a tabela conta 7 jogos e as fontes trazem 4
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América-PE
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Flamengo (RE)
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Great Western
@@ -662,10 +651,6 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 - tabela publicada x jogos — 1º Turno / -: Sport tabela [6, 4, 1, 1, 17, 8] jogos [6, 3, 2, 1, 17, 8] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 1º Turno / -: Portela-PE tabela [6, 1, 1, 4, 12, 15] jogos [6, 1, 2, 3, 12, 15] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 3º Turno / -: Náutico tabela [6, 4, 2, 0, 15, 7] jogos [5, 3, 2, 0, 15, 7] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — 3º Turno / -: Sport tabela [6, 4, 1, 1, 12, 7] jogos [5, 3, 1, 1, 12, 7] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — 3º Turno / -: Santa Cruz tabela [6, 4, 1, 1, 14, 13] jogos [5, 3, 1, 1, 14, 13] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — 3º Turno / -: Flamengo Recife tabela [6, 0, 1, 5, 7, 21] jogos [3, 0, 1, 2, 7, 21] — a tabela conta 6 jogos e as fontes trazem 3
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América-PE
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Flamengo (RE)
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Great Western
@@ -720,8 +705,6 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 1947
 
-- tabela publicada x jogos — 1º Turno / -: Santa Cruz tabela [8, 7, 0, 1, 19, 8] jogos [7, 6, 0, 1, 19, 8] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — 1º Turno / -: Flamengo Recife tabela [8, 5, 0, 3, 3, 17] jogos [7, 5, 0, 2, 3, 17] — a tabela conta 8 jogos e as fontes trazem 7
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América-PE
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Flamengo (RE)
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Moinho Recife
@@ -752,8 +735,6 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 1949
 
-- tabela publicada x jogos — 1º Turno / -: Great Western tabela [7, 4, 1, 2, 11, 5] jogos [6, 3, 1, 2, 11, 5] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — 1º Turno / -: Flamengo Recife tabela [7, 0, 0, 7, 2, 46] jogos [6, 0, 0, 6, 2, 46] — a tabela conta 7 jogos e as fontes trazem 6
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América-PE
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Flamengo (RE)
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Great Western
@@ -1383,9 +1364,9 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - tabela publicada x jogos — 2º Turno - Fase final / -: Santa Cruz tabela [3, 0, 3, 0, 1, 1] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — 2º Turno - Fase final / -: Central tabela [3, 0, 2, 1, 1, 2] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — 2º Turno - Fase final / -: Sport tabela [3, 0, 2, 1, 2, 4] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — 2º Turno / -: Náutico tabela [17, 11, 3, 3, 31, 6] jogos [46, 29, 10, 7, 102, 22] — a tabela conta 17 jogos e as fontes trazem 46
+- tabela publicada x jogos — 2º Turno / -: Náutico tabela [17, 11, 3, 3, 31, 6] jogos [47, 29, 11, 7, 103, 23] — a tabela conta 17 jogos e as fontes trazem 47
 - tabela publicada x jogos — 2º Turno / -: Santa Cruz tabela [17, 11, 4, 2, 40, 5] jogos [47, 29, 13, 5, 100, 22] — a tabela conta 17 jogos e as fontes trazem 47
-- tabela publicada x jogos — 2º Turno / -: Sport tabela [14, 10, 2, 2, 34, 8] jogos [43, 27, 10, 6, 82, 23] — a tabela conta 14 jogos e as fontes trazem 43
+- tabela publicada x jogos — 2º Turno / -: Sport tabela [14, 10, 2, 2, 34, 8] jogos [44, 27, 11, 6, 83, 24] — a tabela conta 14 jogos e as fontes trazem 44
 - tabela publicada x jogos — 2º Turno / -: Central tabela [14, 6, 2, 6, 23, 15] jogos [38, 16, 6, 16, 62, 41] — a tabela conta 14 jogos e as fontes trazem 38
 - tabela publicada x jogos — 2º Turno / -: América-PE tabela [9, 4, 2, 3, 7, 9] jogos [26, 8, 8, 10, 29, 44] — a tabela conta 9 jogos e as fontes trazem 26
 - tabela publicada x jogos — 2º Turno / -: Sete de Setembro-PE tabela [10, 2, 4, 4, 13, 18] jogos [25, 4, 8, 13, 23, 47] — a tabela conta 10 jogos e as fontes trazem 25
@@ -1397,8 +1378,6 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - tabela publicada x jogos — 3º Turno / -: Náutico tabela [7, 6, 0, 1, 19, 3] jogos [8, 6, 0, 2, 19, 4] — a tabela conta 7 jogos e as fontes trazem 8
 - tabela publicada x jogos — 3º Turno / -: Sport tabela [7, 6, 0, 1, 12, 5] jogos [8, 7, 0, 1, 13, 5] — a tabela conta 7 jogos e as fontes trazem 8
 - tabela publicada x jogos — Fase final / -: Náutico tabela [2, 0, 2, 0, 1, 1] jogos [3, 0, 3, 0, 2, 2] — a tabela conta 2 jogos e as fontes trazem 3
-- tabela publicada x jogos — Fase final / -: Náutico tabela [47, 29, 11, 7, 103, 23] jogos [46, 29, 10, 7, 102, 22] — a tabela conta 47 jogos e as fontes trazem 46
-- tabela publicada x jogos — Fase final / -: Sport tabela [44, 27, 11, 6, 83, 24] jogos [43, 27, 10, 6, 82, 23] — a tabela conta 44 jogos e as fontes trazem 43
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atlético Caruaru
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Central
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Náutico
@@ -1429,8 +1408,6 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 1985
 
-- tabela publicada x jogos — 1º Turno - Desempate / Grupo B: Íbis tabela [4, 2, 1, 1, 2, 4] jogos [3, 1, 1, 1, 1, 4] — a tabela conta 4 jogos e as fontes trazem 3
-- tabela publicada x jogos — 1º Turno - Desempate / Grupo B: Ferroviário do Recife tabela [4, 0, 2, 2, 3, 5] jogos [3, 0, 2, 1, 3, 4] — a tabela conta 4 jogos e as fontes trazem 3
 - tabela publicada x jogos — 3º Turno / Grupo A: Central tabela [5, 3, 0, 2, 13, 8] jogos [5, 3, 0, 2, 13, 7] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno / Grupo B: Íbis tabela [4, 1, 1, 2, 5, 7] jogos [4, 1, 1, 2, 5, 8] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno - Segunda fase / Grupo A: Atlético Caruaru tabela [5, 0, 0, 5, 2, 9] jogos [5, 0, 0, 5, 2, 8] — há jogo do clube sem conferência no ogol
@@ -1500,8 +1477,8 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 1989
 
-- tabela publicada x jogos — 1º Turno / -: Central tabela [7, 4, 1, 2, 7, 2] jogos [6, 3, 1, 2, 7, 2] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — 1º Turno / -: Sete de Setembro-PE tabela [7, 2, 2, 3, 3, 5] jogos [6, 2, 2, 2, 3, 5] — a tabela conta 7 jogos e as fontes trazem 6
+- tabela publicada x jogos — 1º Turno / -: Central tabela [7, 4, 1, 2, 7, 2] jogos [7, 3, 1, 3, 7, 2] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 1º Turno / -: Sete de Setembro-PE tabela [7, 2, 2, 3, 3, 5] jogos [7, 3, 2, 2, 3, 5] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Central
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Estudantes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Náutico
@@ -1994,10 +1971,6 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - tabela publicada x jogos — Primeira fase / Grupo: Íbis tabela [3, 1, 2, 0, 4, 2] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — Primeira fase / Grupo: Sete de Setembro-PE tabela [3, 0, 3, 0, 3, 3] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — Primeira fase / Grupo: Vera Cruz-PE tabela [3, 0, 1, 2, 3, 8] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- jogo só no ogol, incluído em Semifinal: Náutico 0-0 Santa Cruz (2022-04-02)
-- jogo só no ogol, incluído em Quartas de final: Sport 2-2 Salgueiro (2022-04-07)
-- jogo só no ogol, incluído em Final: Retrô FC 0-1 Náutico (2022-04-30)
-- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Náutico
 
 ### 2023
 

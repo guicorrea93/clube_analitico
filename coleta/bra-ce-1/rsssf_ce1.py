@@ -24,6 +24,7 @@ from edicoes import PASTA_DADOS, TEMPORADAS, ano_de, pagina_rsssf  # noqa: E402
 rsssf.PASTA = PASTA_DADOS / "rsssfbrasil"
 rsssf.MODELO = "ce{ano}.htm"
 rsssf.QUEBRA_BLOCOS = True   # <P>/<PRE>/<H2> sem <br>: o título ficava colado no jogo
+rsssf.RESULTADO_SEM_PLACAR = True   # "[X won]", "[Tie]", "bt", "W0-0", "WO x 0" (revisão de 23/12, item 1)
 
 
 def _data_mes(t: str) -> str:
@@ -258,6 +259,12 @@ def _planilha_2026(t: str) -> str:
 
 # correções de cada página, com o motivo (a mesma página pode estar em mais de um grupo: as listas se somam)
 _POR_PAGINA: list[tuple[str, list]] = [
+    # 1996: os pênaltis da 2ª fase numa linha depois do jogo ("* nos penaltis, Ceará 8-7"): o leitor juntava a linha ao jogo
+    # seguinte, que sumia (Itapipoca 3-1 América-R e Fortaleza 5-1 Guarani-J; revisão de 23/12, item 1)
+    ("ce1996.htm", [(r"^([ \t]*Ferroviário 0-0 Ceará)[ \t]*\n[ \t]*\* nos penaltis, Ceará 8-7[ \t]*$", r"\1  [Ceará 8-7 on pen]",
+                     "pênaltis numa linha depois do jogo"),
+                    (r"^([ \t]*Itapipoca 3-1 América-R)[ \t]*\n[ \t]*\* nos penaltis, Amé-R 5-3[ \t]*$", r"\1  [América-R 5-3 on pen]",
+                     "pênaltis numa linha depois do jogo")]),
 ]
 for _arq, _lista in _POR_PAGINA:
     rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)
@@ -529,8 +536,18 @@ def sem_sumulas(jogos: list) -> list:
     return saida
 
 
+# linhas com cara de jogo que não são jogo do campeonato: a coleta para em toda linha com placar que não lê (revisão de
+# 23/12, item 1); página -> [(padrão, motivo)]
+NAO_E_JOGO: dict[str, list[tuple[str, str]]] = {
+    "ce1981.htm": [(r"^No Final needed since", "frase")],
+}
+
+
 def ler(temporada: str):
     jogos, tabelas = rsssf.ler(ano_de(temporada), pagina_rsssf(temporada))
+    import edicoes
+    if temporada not in getattr(edicoes, "FUTEBOL_NACIONAL", {}):   # nos anos do Futebol Nacional (D-60) os jogos não vêm da página
+        rsssf.parar_se_perdeu(pagina_rsssf(temporada), jogos, NAO_E_JOGO)
     ANULADOS[temporada] = [j for j in jogos if ANULADO.search(j.nota)]
     jogos = [j for j in jogos if j not in ANULADOS[temporada] and not A_PARTE.match(j.fase)]
     tabelas = [tb for tb in tabelas if not A_PARTE.match(tb.fase)]

@@ -5,11 +5,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 104, de 1919 a 2026; sem nenhum jogo: 1920, 1921, 1924, 1925, 1926, 1927.
-- **Jogos:** 7779; **gols:** 22155; **gols com autor:** 2599 (12%); **cartões:** 0.
+- **Jogos:** 7844; **gols:** 22155; **gols com autor:** 2599 (12%); **cartões:** 0.
 - **Clubes:** 76; **artilheiros:** 60 temporadas com artilheiro (61 linhas, com empates).
-- **Classificação final:** 98 temporadas; **rodada a rodada:** 45 temporadas.
+- **Classificação final:** 98 temporadas; **rodada a rodada:** 44 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2855 linhas.
-- **No banco (`db/futebol.db`):** não.
+- **No banco (`db/futebol.db`):** sim (104 edições, 7779 jogos).
 - **Observação da competição:** 1ª divisão do Rio Grande do Norte, de 1919 a 2026 (sem 1918, não terminado, e 1942, cancelado pela guerra). Título dividido em 1925 (Alecrim e ABC). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
 ## 2. Fontes e regras
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 278 tabelas fecham com os jogos e 142 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1923, 1931, 1933, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1944, 1947, 1948, 1949, 1950, 1953, 1955, 1956, 1957, 1958, 1959, 1960, 1964, 1965, 1967, 1968, 1972, 1973, 1974, 1976, 1977, 1979, 1980, 1981, 1982, 1983, 1984, 1986, 1987, 1988, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2004, 2005, 2006, 2007, 2008, 2011, 2020, 2022, 2023.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 286 tabelas fecham com os jogos e 134 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1931, 1933, 1935, 1937, 1938, 1939, 1940, 1941, 1942, 1944, 1947, 1948, 1949, 1950, 1953, 1956, 1957, 1958, 1959, 1960, 1964, 1965, 1967, 1968, 1972, 1974, 1976, 1977, 1979, 1980, 1981, 1982, 1983, 1984, 1986, 1987, 1988, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2004, 2005, 2006, 2007, 2008, 2011, 2020, 2022, 2023.
 - Temporadas sem tabela para conferir: 1919, 1920, 1921, 1924, 1925, 1926, 1927, 1929, 1932, 1934, 2025.
 - Temporadas com menos jogos do que o ogol: nenhuma.
 
@@ -34,19 +34,19 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|
 | 1910s | 3 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1920s | 49 | 98% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1930s | 226 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1940s | 226 | 99% | 0% | 26% | 0% | 0% | 0% | 0% | 0.0 |
-| 1950s | 228 | 98% | 0% | 25% | 0% | 0% | 0% | 0% | 0.0 |
+| 1920s | 50 | 98% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1930s | 283 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1940s | 228 | 99% | 0% | 26% | 0% | 0% | 0% | 0% | 0.0 |
+| 1950s | 232 | 98% | 0% | 25% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 642 | 100% | 0% | 17% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 844 | 100% | 0% | 33% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 845 | 100% | 0% | 33% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 1361 | 100% | 0% | 55% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 2012 | 100% | 0% | 74% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 914 | 100% | 19% | 85% | 0% | 0% | 0% | 20% | 0.0 |
 | 2010s | 932 | 100% | 99% | 88% | 0% | 0% | 0% | 66% | 0.0 |
 | 2020s | 342 | 100% | 100% | 75% | 15% | 0% | 0% | 45% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 7688; ogol: 67; Futebol Nacional: 24.
+**Fonte de cada jogo:** RSSSF Brasil: 7753; ogol: 67; Futebol Nacional: 24.
 
 ## 5. Formato ao longo do tempo
 
@@ -188,7 +188,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2022: 2 grupos + mata-mata
 - 2023 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): 2º Turno (56); 1º Turno (55); Final (44); Primeira fase (27); 2º Turno - Final (22); 1º Turno - Final (19); Fase única (17); Segunda fase (17); 3º Turno (14); Semifinal (14); 1º Turno - Semifinal (12); 2º Turno - Semifinal (12); 2º Turno - Fase final (8); 3º Turno - Final (7); 1º Turno - Fase final (7); Fase final (6); Desempate (4); Desempate do 2º turno (3); 1º Turno - Desempate (3); Terceira fase (3); 2º Turno - Segunda fase (3); 3º Turno - Fase final (3); Fase classificatória (2); 1º Turno - Segunda fase (2); 3º Turno - Segunda fase (2); 4º Turno (1); Quarta fase (1); Torneio de rebaixamento (1).
+**Fases que aparecem** (número de temporadas): 2º Turno (56); 1º Turno (55); Final (44); Primeira fase (27); 2º Turno - Final (22); 1º Turno - Final (19); Fase única (17); Segunda fase (17); 3º Turno (14); Semifinal (14); 1º Turno - Semifinal (12); 2º Turno - Semifinal (12); 2º Turno - Fase final (8); 3º Turno - Final (7); 1º Turno - Fase final (7); Fase final (6); Desempate (4); Desempate do 2º turno (3); 1º Turno - Desempate (3); Terceira fase (3); 2º Turno - Segunda fase (3); 3º Turno - Fase final (3); Fase classificatória (2); 1º Turno - Segunda fase (2); 3º Turno - Segunda fase (2); Desempate do 2º lugar (1); 4º Turno (1); Quarta fase (1); Torneio de rebaixamento (1).
 
 **Observações das edições:**
 
@@ -248,6 +248,7 @@ Registradas nos módulos de `coleta/bra-pb-1/`; cada uma também aparece no rela
 
 ### Fases da página renomeadas (por temporada) (`rsssf_pb1.FASE_ANO`)
 
+- **1931:** SECOND PLACE TIEBREAK → Desempate do 2º lugar
 - **1967:** 1. Turno/1st Stage → 1º Turno; 2. Turno/2nd Stage → 2º Turno; 3. TURNO/3rd Stage → 3º Turno; 4. Turno/4th Stage → 4º Turno
 - **1984:** First Round - First Phase → 1º Turno; First Round - Second Phase → 1º Turno - Fase final; Second Round - First Phase → 2º Turno; Second Round - Second Phase → 2º Turno - Fase final; Third Round - First Phase → 3º Turno; Third Round - Second Phase → 3º Turno - Fase final
 - **2003:** First Stage - First Phase → 1º Turno; First Stage - Semifinals → 1º Turno - Semifinal; First Stage - Finals → 1º Turno - Final; Second Stage - First Phase → 2º Turno; Second Stage - Semifinals → 2º Turno - Semifinal; Second Stage - Finals → 2º Turno - Final; Championship Finals (between stage winners) → Final

@@ -55,118 +55,6 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1978,2º Turno,7,Rio Negro-RR,6,2,3,1,0,2,2,6,meio
 1978,2º Turno,7,Náutico-RR,7,0,1,0,0,1,0,1,meio
 1978,2º Turno,7,São Raimundo-RR,8,0,3,0,0,3,0,4,meio
-1986,1º Turno,1,Atlético Roraima,1,2,1,1,0,0,2,0,meio
-1986,1º Turno,1,Rio Negro-RR,2,2,1,1,0,0,1,0,meio
-1986,1º Turno,1,River-RR,3,2,1,1,0,0,1,0,meio
-1986,1º Turno,1,GAS,4,0,0,0,0,0,0,0,meio
-1986,1º Turno,1,Progresso-RR,5,0,0,0,0,0,0,0,meio
-1986,1º Turno,1,Baré,6,0,1,0,0,1,0,1,meio
-1986,1º Turno,1,Náutico-RR,7,0,1,0,0,1,0,1,meio
-1986,1º Turno,1,São Raimundo-RR,8,0,1,0,0,1,0,2,meio
-1986,1º Turno,2,Atlético Roraima,1,4,2,2,0,0,8,0,meio
-1986,1º Turno,2,Progresso-RR,2,2,1,1,0,0,1,0,meio
-1986,1º Turno,2,River-RR,3,2,1,1,0,0,1,0,meio
-1986,1º Turno,2,Baré,4,2,2,1,0,1,1,1,meio
-1986,1º Turno,2,Rio Negro-RR,5,2,2,1,0,1,1,1,meio
-1986,1º Turno,2,Náutico-RR,6,0,1,0,0,1,0,1,meio
-1986,1º Turno,2,São Raimundo-RR,7,0,2,0,0,2,0,3,meio
-1986,1º Turno,2,GAS,8,0,1,0,0,1,0,6,meio
-1986,1º Turno,3,Atlético Roraima,1,6,3,3,0,0,11,0,meio
-1986,1º Turno,3,Rio Negro-RR,2,4,3,2,0,1,4,2,meio
-1986,1º Turno,3,São Raimundo-RR,3,2,3,1,0,2,3,3,meio
-1986,1º Turno,3,Náutico-RR,4,2,2,1,0,1,1,1,meio
-1986,1º Turno,3,River-RR,5,2,2,1,0,1,2,3,meio
-1986,1º Turno,3,Baré,6,2,3,1,0,2,1,2,meio
-1986,1º Turno,3,Progresso-RR,7,2,2,1,0,1,1,3,meio
-1986,1º Turno,3,GAS,8,0,2,0,0,2,0,9,meio
-1986,1º Turno,4,Atlético Roraima,1,6,4,3,0,1,12,2,meio
-1986,1º Turno,4,Rio Negro-RR,2,5,4,2,1,1,5,3,meio
-1986,1º Turno,4,Baré,3,4,4,2,0,2,6,2,meio
-1986,1º Turno,4,Náutico-RR,4,4,3,2,0,1,3,1,meio
-1986,1º Turno,4,River-RR,5,4,3,2,0,1,4,4,meio
-1986,1º Turno,4,Progresso-RR,6,3,3,1,1,1,2,4,meio
-1986,1º Turno,4,São Raimundo-RR,7,2,4,1,0,3,3,5,meio
-1986,1º Turno,4,GAS,8,0,3,0,0,3,0,14,meio
-1986,1º Turno,5,Rio Negro-RR,1,7,5,3,1,1,6,3,meio
-1986,1º Turno,5,Atlético Roraima,2,6,5,3,0,2,12,3,meio
-1986,1º Turno,5,Baré,3,6,5,3,0,2,7,2,meio
-1986,1º Turno,5,River-RR,4,6,4,3,0,1,8,5,meio
-1986,1º Turno,5,Náutico-RR,5,5,4,2,1,1,4,2,meio
-1986,1º Turno,5,Progresso-RR,6,4,4,1,2,1,3,5,meio
-1986,1º Turno,5,São Raimundo-RR,7,2,5,1,0,4,3,6,meio
-1986,1º Turno,5,GAS,8,0,4,0,0,4,1,18,meio
-1986,1º Turno,6,Baré,1,8,6,4,0,2,9,3,meio
-1986,1º Turno,6,Atlético Roraima,2,7,6,3,1,2,14,5,meio
-1986,1º Turno,6,River-RR,3,7,5,3,1,1,8,5,meio
-1986,1º Turno,6,Rio Negro-RR,4,7,6,3,1,2,6,4,meio
-1986,1º Turno,6,Náutico-RR,5,6,5,2,2,1,6,4,meio
-1986,1º Turno,6,Progresso-RR,6,4,5,1,2,2,4,7,meio
-1986,1º Turno,6,São Raimundo-RR,7,3,6,1,1,4,3,6,meio
-1986,1º Turno,6,GAS,8,2,5,1,0,4,2,18,meio
-1986,1º Turno,7,Baré,1,10,7,5,0,2,10,3,meio
-1986,1º Turno,7,Rio Negro-RR,2,9,7,4,1,2,9,4,meio
-1986,1º Turno,7,Náutico-RR,3,8,6,3,2,1,13,4,meio
-1986,1º Turno,7,River-RR,4,8,6,3,2,1,9,6,meio
-1986,1º Turno,7,Atlético Roraima,5,7,7,3,1,3,14,6,meio
-1986,1º Turno,7,Progresso-RR,6,5,6,1,3,2,5,8,meio
-1986,1º Turno,7,São Raimundo-RR,7,3,7,1,1,5,3,9,meio
-1986,1º Turno,7,GAS,8,2,6,1,0,5,2,25,meio
-1986,2º Turno,1,Atlético Roraima,1,2,1,1,0,0,4,2,titulo
-1986,2º Turno,1,Progresso-RR,2,2,1,1,0,0,3,2,meio
-1986,2º Turno,1,Rio Negro-RR,3,1,1,0,1,0,2,2,meio
-1986,2º Turno,1,São Raimundo-RR,4,1,1,0,1,0,2,2,meio
-1986,2º Turno,1,Baré,5,1,1,0,1,0,0,0,meio
-1986,2º Turno,1,Náutico-RR,6,1,1,0,1,0,0,0,meio
-1986,2º Turno,1,GAS,7,0,1,0,0,1,2,3,meio
-1986,2º Turno,1,River-RR,8,0,1,0,0,1,2,4,meio
-1986,2º Turno,2,Náutico-RR,1,3,2,1,1,0,2,0,titulo
-1986,2º Turno,2,Atlético Roraima,2,2,1,1,0,0,4,2,meio
-1986,2º Turno,2,Progresso-RR,3,2,2,1,0,1,3,4,meio
-1986,2º Turno,2,Rio Negro-RR,4,2,2,0,2,0,3,3,meio
-1986,2º Turno,2,Baré,5,2,2,0,2,0,1,1,meio
-1986,2º Turno,2,São Raimundo-RR,6,1,1,0,1,0,2,2,meio
-1986,2º Turno,2,GAS,7,0,1,0,0,1,2,3,meio
-1986,2º Turno,2,River-RR,8,0,1,0,0,1,2,4,meio
-1986,2º Turno,3,Atlético Roraima,1,4,2,2,0,0,7,3,titulo
-1986,2º Turno,3,Náutico-RR,2,3,2,1,1,0,2,0,meio
-1986,2º Turno,3,Progresso-RR,3,2,2,1,0,1,3,4,meio
-1986,2º Turno,3,Rio Negro-RR,4,2,2,0,2,0,3,3,meio
-1986,2º Turno,3,Baré,5,2,2,0,2,0,1,1,meio
-1986,2º Turno,3,São Raimundo-RR,6,1,1,0,1,0,2,2,meio
-1986,2º Turno,3,River-RR,7,0,1,0,0,1,2,4,meio
-1986,2º Turno,3,GAS,8,0,2,0,0,2,3,6,meio
-1986,2º Turno,4,Atlético Roraima,1,4,3,2,0,1,9,6,titulo
-1986,2º Turno,4,Progresso-RR,2,4,3,2,0,1,4,4,meio
-1986,2º Turno,4,Náutico-RR,3,4,3,1,2,0,2,0,meio
-1986,2º Turno,4,Rio Negro-RR,4,4,3,1,2,0,6,5,meio
-1986,2º Turno,4,São Raimundo-RR,5,2,2,0,2,0,2,2,meio
-1986,2º Turno,4,Baré,6,2,2,0,2,0,1,1,meio
-1986,2º Turno,4,GAS,7,0,2,0,0,2,3,6,meio
-1986,2º Turno,4,River-RR,8,0,2,0,0,2,2,5,meio
-1986,2º Turno,5,Atlético Roraima,1,4,3,2,0,1,9,6,titulo
-1986,2º Turno,5,Progresso-RR,2,4,4,2,0,2,6,7,meio
-1986,2º Turno,5,Náutico-RR,3,4,3,1,2,0,2,0,meio
-1986,2º Turno,5,Baré,4,4,3,1,2,0,4,3,meio
-1986,2º Turno,5,Rio Negro-RR,5,4,4,1,2,1,6,6,meio
-1986,2º Turno,5,GAS,6,2,3,1,0,2,4,6,meio
-1986,2º Turno,5,São Raimundo-RR,7,2,2,0,2,0,2,2,meio
-1986,2º Turno,5,River-RR,8,0,2,0,0,2,2,5,meio
-1986,2º Turno,6,Atlético Roraima,1,6,4,3,0,1,14,7,titulo
-1986,2º Turno,6,Baré,2,6,4,2,2,0,6,3,meio
-1986,2º Turno,6,Náutico-RR,3,5,4,1,3,0,2,0,meio
-1986,2º Turno,6,Progresso-RR,4,4,5,2,0,3,7,12,meio
-1986,2º Turno,6,Rio Negro-RR,5,4,4,1,2,1,6,6,meio
-1986,2º Turno,6,GAS,6,3,4,1,1,2,4,6,meio
-1986,2º Turno,6,São Raimundo-RR,7,2,3,0,2,1,2,4,meio
-1986,2º Turno,6,River-RR,8,0,2,0,0,2,2,5,meio
-1986,2º Turno,7,Atlético Roraima,1,7,5,3,1,1,16,9,titulo
-1986,2º Turno,7,Baré,2,7,5,2,3,0,8,5,meio
-1986,2º Turno,7,Náutico-RR,3,6,5,1,4,0,3,1,meio
-1986,2º Turno,7,Progresso-RR,4,4,5,2,0,3,7,12,meio
-1986,2º Turno,7,Rio Negro-RR,5,4,4,1,2,1,6,6,meio
-1986,2º Turno,7,GAS,6,3,4,1,1,2,4,6,meio
-1986,2º Turno,7,São Raimundo-RR,7,2,3,0,2,1,2,4,meio
-1986,2º Turno,7,River-RR,8,1,3,0,1,2,3,6,meio
 2000,1º Turno,1,Rio Negro-RR,1,3,1,1,0,0,3,0,meio
 2000,1º Turno,1,Progresso-RR,2,3,1,1,0,0,1,0,meio
 2000,1º Turno,1,Atlético Roraima,3,0,0,0,0,0,0,0,meio
@@ -795,6 +683,54 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2014,1º Turno,8,Rio Negro-RR,4,7,5,2,1,2,7,11,meio
 2014,1º Turno,8,Atlético Roraima,5,5,5,1,2,2,8,13,meio
 2014,1º Turno,8,GAS,6,0,5,0,0,5,4,16,meio
+2015,1º Turno,1,Náutico-RR,1,3,1,1,0,0,4,1,meio
+2015,1º Turno,1,Baré,2,3,1,1,0,0,1,0,meio
+2015,1º Turno,1,Rio Negro-RR,3,0,0,0,0,0,0,0,meio
+2015,1º Turno,1,São Raimundo-RR,4,0,0,0,0,0,0,0,meio
+2015,1º Turno,1,GAS,5,0,1,0,0,1,0,1,meio
+2015,1º Turno,1,Atlético Roraima,6,0,1,0,0,1,1,4,meio
+2015,1º Turno,2,São Raimundo-RR,1,3,1,1,0,0,4,0,meio
+2015,1º Turno,2,Náutico-RR,2,3,1,1,0,0,4,1,meio
+2015,1º Turno,2,GAS,3,3,2,1,0,1,2,1,meio
+2015,1º Turno,2,Baré,4,3,1,1,0,0,1,0,meio
+2015,1º Turno,2,Rio Negro-RR,5,0,1,0,0,1,0,4,meio
+2015,1º Turno,2,Atlético Roraima,6,0,2,0,0,2,1,6,meio
+2015,1º Turno,3,Baré,1,6,2,2,0,0,5,0,meio
+2015,1º Turno,3,Náutico-RR,2,6,2,2,0,0,7,3,meio
+2015,1º Turno,3,São Raimundo-RR,3,3,2,1,0,1,6,3,meio
+2015,1º Turno,3,GAS,4,3,2,1,0,1,2,1,meio
+2015,1º Turno,3,Atlético Roraima,5,0,2,0,0,2,1,6,meio
+2015,1º Turno,3,Rio Negro-RR,6,0,2,0,0,2,0,8,meio
+2015,1º Turno,4,Náutico-RR,1,9,3,3,0,0,10,4,meio
+2015,1º Turno,4,Baré,2,6,2,2,0,0,5,0,meio
+2015,1º Turno,4,São Raimundo-RR,3,3,2,1,0,1,6,3,meio
+2015,1º Turno,4,GAS,4,3,3,1,0,2,3,4,meio
+2015,1º Turno,4,Atlético Roraima,5,1,3,0,1,2,2,7,meio
+2015,1º Turno,4,Rio Negro-RR,6,1,3,0,1,2,1,9,meio
+2015,1º Turno,5,Náutico-RR,1,9,4,3,0,1,11,6,meio
+2015,1º Turno,5,São Raimundo-RR,2,6,3,2,0,1,10,3,meio
+2015,1º Turno,5,Baré,3,6,2,2,0,0,5,0,meio
+2015,1º Turno,5,Rio Negro-RR,4,4,4,1,1,2,3,10,meio
+2015,1º Turno,5,GAS,5,3,4,1,0,3,3,8,meio
+2015,1º Turno,5,Atlético Roraima,6,1,3,0,1,2,2,7,meio
+2015,1º Turno,6,São Raimundo-RR,1,9,4,3,0,1,13,4,meio
+2015,1º Turno,6,Náutico-RR,2,9,4,3,0,1,11,6,meio
+2015,1º Turno,6,Rio Negro-RR,3,7,5,2,1,2,5,11,meio
+2015,1º Turno,6,Baré,4,6,3,2,0,1,6,3,meio
+2015,1º Turno,6,GAS,5,3,5,1,0,4,4,10,meio
+2015,1º Turno,6,Atlético Roraima,6,1,3,0,1,2,2,7,meio
+2015,1º Turno,7,São Raimundo-RR,1,12,5,4,0,1,21,4,meio
+2015,1º Turno,7,Náutico-RR,2,12,5,4,0,1,14,6,meio
+2015,1º Turno,7,Rio Negro-RR,3,7,5,2,1,2,5,11,meio
+2015,1º Turno,7,Baré,4,6,4,2,0,2,6,6,meio
+2015,1º Turno,7,GAS,5,3,5,1,0,4,4,10,meio
+2015,1º Turno,7,Atlético Roraima,6,1,4,0,1,3,2,15,meio
+2015,1º Turno,8,São Raimundo-RR,1,12,5,4,0,1,21,4,meio
+2015,1º Turno,8,Náutico-RR,2,12,5,4,0,1,14,6,meio
+2015,1º Turno,8,Rio Negro-RR,3,7,5,2,1,2,5,11,meio
+2015,1º Turno,8,Baré,4,6,5,2,0,3,8,9,meio
+2015,1º Turno,8,Atlético Roraima,5,4,5,1,1,3,5,17,meio
+2015,1º Turno,8,GAS,6,3,5,1,0,4,4,10,meio
 2016,1º Turno,1,Baré,1,3,1,1,0,0,4,0,meio
 2016,1º Turno,1,Náutico-RR,2,3,1,1,0,0,1,0,meio
 2016,1º Turno,1,São Raimundo-RR,3,0,1,0,0,1,0,1,meio

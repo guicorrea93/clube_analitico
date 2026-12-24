@@ -18,24 +18,24 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1940,0,,0,0,0,0,campeão ? (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe)
 1941,0,,0,0,0,0,campeão ? (RSSSF: Riachuelo Futebol Clube; Wikipédia: Riachuelo)
 1942,0,,0,0,0,0,campeão ? (RSSSF: Cotinguiba Sport Club; Wikipédia: Cotinguiba)
-1943,33,,0,1,162,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe); divergências explicadas no relatório
-1944,32,,0,1,152,0,campeão Vasco-SE (RSSSF: Vasco Esporte Clube; Wikipédia: Vasco EC); divergências explicadas no relatório
-1945,45,,0,3,201,0,campeão Ipiranga (Maruim) (RSSSF: Atlético Clube Ipiranga; Wikipédia: Ipiranga); divergências explicadas no relatório
-1946,36,,1,0,171,0,campeão Pirambu (RSSSF: Olímpico Futebol Clube; Wikipédia: Olímpico FC)
-1947,41,,0,1,186,0,campeão Pirambu (RSSSF: Olímpico Futebol Clube; Wikipédia: Olímpico FC); divergências explicadas no relatório
+1943,34,,1,0,162,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe)
+1944,33,,1,0,152,0,campeão Vasco-SE (RSSSF: Vasco Esporte Clube; Wikipédia: Vasco EC)
+1945,50,,0,3,201,0,campeão Ipiranga (Maruim) (RSSSF: Atlético Clube Ipiranga; Wikipédia: Ipiranga); divergências explicadas no relatório
+1946,44,,1,0,171,0,campeão Pirambu (RSSSF: Olímpico Futebol Clube; Wikipédia: Olímpico FC)
+1947,42,,0,1,186,0,campeão Pirambu (RSSSF: Olímpico Futebol Clube; Wikipédia: Olímpico FC); divergências explicadas no relatório
 1948,50,,0,1,244,0,campeão Vasco-SE (RSSSF: Vasco Esporte Clube; Wikipédia: Vasco EC); divergências explicadas no relatório
-1949,48,,0,1,204,0,campeão Palestra-SE (RSSSF: Palestra Futebol Clube; Wikipédia: Palestra); divergências explicadas no relatório
+1949,52,,0,1,204,0,campeão Palestra-SE (RSSSF: Palestra Futebol Clube; Wikipédia: Palestra); divergências explicadas no relatório
 1950,28,,1,0,121,0,campeão Passagem (RSSSF: Passagem Futebol Clube; Wikipédia: Passagem)
 1951,59,,1,0,250,0,campeão Confiança (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança)
-1952,54,,0,2,215,0,campeão Cotinguiba (RSSSF: Cotinguiba Sport Club; Wikipédia: Cotinguiba); divergências explicadas no relatório
-1953,68,,2,4,241,0,campeão Vasco-SE (RSSSF: Vasco Esporte Clube; Wikipédia: Vasco EC); divergências explicadas no relatório
-1954,38,,0,2,132,19,campeão Confiança (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança); divergências explicadas no relatório
+1952,59,,2,0,215,0,campeão Cotinguiba (RSSSF: Cotinguiba Sport Club; Wikipédia: Cotinguiba)
+1953,74,,3,3,241,0,campeão Vasco-SE (RSSSF: Vasco Esporte Clube; Wikipédia: Vasco EC); divergências explicadas no relatório
+1954,64,,0,2,132,19,campeão Confiança (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança); divergências explicadas no relatório
 1955,0,,0,0,0,0,campeão ? (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe)
-1956,63,,1,3,216,0,campeão Santa Cruz (Estância) (RSSSF: Sport Club Santa Cruz; Wikipédia: EC Santa Cruz); divergências explicadas no relatório
-1957,59,,0,2,189,0,campeão Santa Cruz (Estância) (RSSSF: Sport Club Santa Cruz; Wikipédia: EC Santa Cruz); divergências explicadas no relatório
+1956,64,,1,3,216,0,campeão Santa Cruz (Estância) (RSSSF: Sport Club Santa Cruz; Wikipédia: EC Santa Cruz); divergências explicadas no relatório
+1957,60,,1,1,189,0,campeão Santa Cruz (Estância) (RSSSF: Sport Club Santa Cruz; Wikipédia: EC Santa Cruz); divergências explicadas no relatório
 1958,50,,0,2,159,0,campeão Santa Cruz (Estância) (RSSSF: Sport Club Santa Cruz; Wikipédia: EC Santa Cruz); divergências explicadas no relatório
 1959,98,,1,1,326,0,campeão Santa Cruz (Estância) (RSSSF: Sport Club Santa Cruz; Wikipédia: EC Santa Cruz); divergências explicadas no relatório
-1960,86,,1,2,306,0,campeão Santa Cruz (Estância) (RSSSF: Sport Club Santa Cruz; Wikipédia: EC Santa Cruz); divergências explicadas no relatório
+1960,87,,3,0,306,0,campeão Santa Cruz (Estância) (RSSSF: Sport Club Santa Cruz; Wikipédia: EC Santa Cruz)
 1961,91,,3,0,319,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe)
 1962,0,,0,0,0,0,campeão ? (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança)
 1963,0,,0,0,0,0,campeão ? (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança)
@@ -62,12 +62,12 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1984,121,,3,2,247,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe); divergências explicadas no relatório
 1985,102,,3,4,180,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe); divergências explicadas no relatório
 1986,89,,4,4,162,0,campeão Confiança (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança); divergências explicadas no relatório
-1987,127,,2,2,227,0,campeão Vasco-SE (RSSSF: Vasco Esporte Clube; Wikipédia: Vasco EC); divergências explicadas no relatório
+1987,129,,2,2,229,0,campeão Vasco-SE (RSSSF: Vasco Esporte Clube; Wikipédia: Vasco EC); divergências explicadas no relatório
 1988,111,,2,3,216,0,campeão Confiança (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança); divergências explicadas no relatório
 1989,78,,0,10,174,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe); divergências explicadas no relatório
 1990,72,,0,1,128,0,campeão Confiança (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança); divergências explicadas no relatório
 1991,119,,4,3,242,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe); divergências explicadas no relatório
-1992,110,,6,4,258,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe); divergências explicadas no relatório
+1992,111,,8,2,258,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe); divergências explicadas no relatório
 1993,216,,8,0,424,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe)
 1994,216,,7,1,534,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe); divergências explicadas no relatório
 1995,206,,3,1,505,0,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe); divergências explicadas no relatório
@@ -90,8 +90,8 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 2012,104,104,2,2,228,0,campeão Itabaiana (RSSSF: Associação Olímpica Itabaiana; Wikipédia: Itabaiana); divergências explicadas no relatório
 2013,124,124,4,0,285,94,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe)
 2014,124,124,1,2,280,270,campeão Confiança (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança); divergências explicadas no relatório
-2015,64,64,6,0,161,129,campeão Confiança (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança)
-2016,89,89,0,1,226,89,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe); divergências explicadas no relatório
+2015,64,64,6,0,161,130,campeão Confiança (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança)
+2016,89,89,1,0,226,95,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe)
 2017,88,89,3,1,241,217,campeão Confiança (RSSSF: Associação Desportiva Confiança; Wikipédia: Confiança); divergências explicadas no relatório
 2018,61,62,0,1,125,51,campeão Sergipe (RSSSF: Club Sportivo Sergipe; Wikipédia: Sergipe); divergências explicadas no relatório
 2019,53,53,3,0,124,121,campeão Frei Paulistano (RSSSF: Frei Paulistano; Wikipédia: Freipaulistano)

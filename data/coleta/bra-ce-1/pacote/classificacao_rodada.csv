@@ -2069,3 +2069,77 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2022,Primeira fase,14,Icasa,6,16,14,3,7,4,9,11,meio
 2022,Primeira fase,14,Atlético Cearense,7,13,14,3,4,7,19,24,meio
 2022,Primeira fase,14,Crato,8,5,13,1,2,10,5,36,meio
+2024,Primeira fase,1,Floresta-CE,1,3,1,1,0,0,3,1,meio
+2024,Primeira fase,1,Fortaleza,2,3,1,1,0,0,2,0,meio
+2024,Primeira fase,1,Iguatu,3,3,1,1,0,0,2,0,meio
+2024,Primeira fase,1,Caucaia,4,3,1,1,0,0,2,1,meio
+2024,Primeira fase,1,Ceará,5,1,1,0,1,0,1,1,meio
+2024,Primeira fase,1,Maracanã,6,1,1,0,1,0,1,1,meio
+2024,Primeira fase,1,Barbalha,7,0,1,0,0,1,1,2,meio
+2024,Primeira fase,1,Ferroviário-CE,8,0,1,0,0,1,1,3,meio
+2024,Primeira fase,1,Atlético Cearense,9,0,1,0,0,1,0,2,rebaixamento
+2024,Primeira fase,1,Horizonte,10,0,1,0,0,1,0,2,rebaixamento
+2024,Primeira fase,2,Fortaleza,1,6,2,2,0,0,7,0,meio
+2024,Primeira fase,2,Iguatu,2,6,2,2,0,0,3,0,meio
+2024,Primeira fase,2,Maracanã,3,4,2,1,1,0,4,2,meio
+2024,Primeira fase,2,Ceará,4,4,2,1,1,0,2,1,meio
+2024,Primeira fase,2,Floresta-CE,5,3,2,1,0,1,3,2,meio
+2024,Primeira fase,2,Caucaia,6,3,2,1,0,1,2,2,meio
+2024,Primeira fase,2,Ferroviário-CE,7,3,2,1,0,1,3,4,meio
+2024,Primeira fase,2,Atlético Cearense,8,0,2,0,0,2,1,4,meio
+2024,Primeira fase,2,Horizonte,9,0,2,0,0,2,1,5,rebaixamento
+2024,Primeira fase,2,Barbalha,10,0,2,0,0,2,1,7,rebaixamento
+2024,Primeira fase,3,Fortaleza,1,9,3,3,0,0,10,1,meio
+2024,Primeira fase,3,Ceará,2,7,3,2,1,0,8,1,meio
+2024,Primeira fase,3,Maracanã,3,7,3,2,1,0,6,3,meio
+2024,Primeira fase,3,Floresta-CE,4,6,3,2,0,1,7,4,meio
+2024,Primeira fase,3,Iguatu,5,6,3,2,0,1,4,3,meio
+2024,Primeira fase,3,Ferroviário-CE,6,6,3,2,0,1,5,5,meio
+2024,Primeira fase,3,Caucaia,7,3,3,1,0,2,3,4,meio
+2024,Primeira fase,3,Horizonte,8,0,3,0,0,3,3,9,meio
+2024,Primeira fase,3,Barbalha,9,0,3,0,0,3,2,9,rebaixamento
+2024,Primeira fase,3,Atlético Cearense,10,0,3,0,0,3,1,10,rebaixamento
+2024,Primeira fase,4,Ceará,1,10,4,3,1,0,13,1,meio
+2024,Primeira fase,4,Fortaleza,2,10,4,3,1,0,11,2,meio
+2024,Primeira fase,4,Maracanã,3,8,4,2,2,0,8,5,meio
+2024,Primeira fase,4,Floresta-CE,4,7,4,2,1,1,7,4,meio
+2024,Primeira fase,4,Iguatu,5,7,4,2,1,1,6,5,meio
+2024,Primeira fase,4,Ferroviário-CE,6,7,4,2,1,1,6,6,meio
+2024,Primeira fase,4,Caucaia,7,3,4,1,0,3,3,9,meio
+2024,Primeira fase,4,Horizonte,8,1,4,0,1,3,4,10,meio
+2024,Primeira fase,4,Barbalha,9,1,4,0,1,3,2,9,rebaixamento
+2024,Primeira fase,4,Atlético Cearense,10,1,4,0,1,3,2,11,rebaixamento
+2024,Primeira fase,5,Ceará,1,11,5,3,2,0,16,4,meio
+2024,Primeira fase,5,Fortaleza,2,11,5,3,2,0,14,5,meio
+2024,Primeira fase,5,Iguatu,3,10,5,3,1,1,7,5,meio
+2024,Primeira fase,5,Maracanã,4,9,5,2,3,0,8,5,meio
+2024,Primeira fase,5,Ferroviário-CE,5,8,5,2,2,1,6,6,meio
+2024,Primeira fase,5,Floresta-CE,6,7,5,2,1,2,7,5,meio
+2024,Primeira fase,5,Horizonte,7,4,5,1,1,3,5,10,meio
+2024,Primeira fase,5,Caucaia,8,3,5,1,0,4,3,10,meio
+2024,Primeira fase,5,Barbalha,9,2,5,0,2,3,2,9,rebaixamento
+2024,Primeira fase,5,Atlético Cearense,10,2,5,0,2,3,2,11,rebaixamento
+2024,Torneio de rebaixamento,1,Atlético Cearense,1,1,1,0,1,0,2,2,meio
+2024,Torneio de rebaixamento,1,Caucaia,2,1,1,0,1,0,2,2,meio
+2024,Torneio de rebaixamento,1,Barbalha,3,1,1,0,1,0,0,0,meio
+2024,Torneio de rebaixamento,1,Horizonte,4,1,1,0,1,0,0,0,meio
+2024,Torneio de rebaixamento,2,Caucaia,1,4,2,1,1,0,4,2,meio
+2024,Torneio de rebaixamento,2,Horizonte,2,4,2,1,1,0,2,1,meio
+2024,Torneio de rebaixamento,2,Atlético Cearense,3,1,2,0,1,1,3,4,meio
+2024,Torneio de rebaixamento,2,Barbalha,4,1,2,0,1,1,0,2,meio
+2024,Torneio de rebaixamento,3,Caucaia,1,5,3,1,2,0,5,3,meio
+2024,Torneio de rebaixamento,3,Horizonte,2,5,3,1,2,0,3,2,meio
+2024,Torneio de rebaixamento,3,Atlético Cearense,3,4,3,1,1,1,6,6,meio
+2024,Torneio de rebaixamento,3,Barbalha,4,1,3,0,1,2,2,5,meio
+2024,Torneio de rebaixamento,4,Caucaia,1,6,4,1,3,0,5,3,meio
+2024,Torneio de rebaixamento,4,Horizonte,2,6,4,1,3,0,3,2,meio
+2024,Torneio de rebaixamento,4,Barbalha,3,4,4,1,1,2,4,5,meio
+2024,Torneio de rebaixamento,4,Atlético Cearense,4,4,4,1,1,2,6,8,meio
+2024,Torneio de rebaixamento,5,Horizonte,1,9,5,2,3,0,4,2,meio
+2024,Torneio de rebaixamento,5,Barbalha,2,7,5,2,1,2,5,5,meio
+2024,Torneio de rebaixamento,5,Caucaia,3,6,5,1,3,1,5,4,meio
+2024,Torneio de rebaixamento,5,Atlético Cearense,4,4,5,1,1,3,6,9,meio
+2024,Torneio de rebaixamento,6,Horizonte,1,12,6,3,3,0,6,3,meio
+2024,Torneio de rebaixamento,6,Barbalha,2,7,6,2,1,3,6,7,meio
+2024,Torneio de rebaixamento,6,Atlético Cearense,3,7,6,2,1,3,7,9,meio
+2024,Torneio de rebaixamento,6,Caucaia,4,6,6,1,3,2,5,5,meio

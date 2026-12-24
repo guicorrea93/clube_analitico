@@ -445,7 +445,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-0029,1996,2º Turno,,4,1996-06-30,,Vasco da Gama-AC,Grêmio Acreano,4,0,,,,,,,RSSSF Brasil,,,
 1996-0030,1996,2º Turno,,4,1996-06-30,,Independência,Atlético-AC,1,1,,,,,,,RSSSF Brasil,,,
 1996-0031,1996,2º Turno - Final,,,1996-07-04,,Rio Branco-AC,Juventus-AC,3,0,,,,,,,RSSSF Brasil,,,
-1996-0032,1996,2º Turno - Final,,,1996-07-07,,Juventus-AC,Rio Branco-AC,4,0,,,,,,,RSSSF Brasil,,,
+1996-0032,1996,2º Turno - Final,,,1996-07-07,,Juventus-AC,Rio Branco-AC,4,0,4,3,,,,,RSSSF Brasil,,,
 1996-0033,1996,Fase final,,,1996-07-16,,ADESG,Atlético-AC,1,2,,,,,,,RSSSF Brasil,,,
 1996-0034,1996,Fase final,,,1996-07-16,,Vasco da Gama-AC,Independência,0,2,,,,,,,RSSSF Brasil,,,
 1996-0035,1996,Fase final,,,1996-07-19,,Juventus-AC,Vasco da Gama-AC,2,0,,,,,,,RSSSF Brasil,,,
@@ -787,7 +787,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0012,2006,1º Turno,Grupo B,3,2006-04-13,,Juventus-AC,Independência,1,1,,,,,,,RSSSF Brasil,ogol:9807679,,
 2006-0013,2006,1º Turno - Semifinal,,,2006-04-20,,Rio Branco-AC,Independência,2,1,,,,,,,RSSSF Brasil,ogol:9807680,,
 2006-0014,2006,1º Turno - Semifinal,,,2006-04-20,,ADESG,Andirá-AC,3,2,,,,,,,RSSSF Brasil,ogol:9807681,"[Luis Carlos (2p), Eliseu 90'; Egídio, Paulinho Pitbull 48']",
-2006-0015,2006,1º Turno - Final,,,2006-04-23,,Rio Branco-AC,ADESG,1,1,,,,,,,RSSSF Brasil,ogol:9807682,,
+2006-0015,2006,1º Turno - Final,,,2006-04-23,,Rio Branco-AC,ADESG,1,1,7,8,,,,,RSSSF Brasil,ogol:9807682,,
 2006-0016,2006,2º Turno,,1,2006-04-27,,Rio Branco-AC,São Francisco FC-AC,5,1,,,,,,,RSSSF Brasil,ogol:9808938,,
 2006-0017,2006,2º Turno,,1,2006-04-27,,Atlético-AC,ADESG,1,2,,,,,,,RSSSF Brasil,ogol:9808939,,
 2006-0018,2006,2º Turno,,1,2006-04-30,,Independência,Vasco da Gama-AC,3,3,,,,,,,RSSSF Brasil,ogol:9808940,,
@@ -1187,7 +1187,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0059,2013,Semifinal,,,2013-05-19,18:00,Atlético-AC,Plácido de Castro,0,0,,,,,,,RSSSF Brasil,ogol:2813624,,
 2013-0060,2013,Semifinal,,,2013-05-19,20:00,Rio Branco-AC,Galvez EC,5,1,,,,,,,RSSSF Brasil,ogol:2813623,,
 2013-0061,2013,Final,,,2013-05-23,20:30,Plácido de Castro,Rio Branco-AC,0,2,,,,,,,RSSSF Brasil,ogol:2814549,,
-2013-0062,2013,Final,,,2013-05-26,18:00,Rio Branco-AC,Plácido de Castro,0,3,2,4,,,,,RSSSF Brasil,ogol:2814550,,prorrogação 0-0; Plácido de Castro campeão acreano
+2013-0062,2013,Final,,,2013-05-26,18:00,Rio Branco-AC,Plácido de Castro,0,3,2,4,,,,,RSSSF Brasil,ogol:2814550,,aet 0-0; Plácido de Castro campeão acreano
 2014-0001,2014,Primeira fase,,1,2014-03-16,16:00,Plácido de Castro,Vasco da Gama-AC,1,3,,,,,,,RSSSF Brasil,ogol:3352545,,
 2014-0002,2014,Primeira fase,,1,2014-03-16,18:00,Rio Branco-AC,Andirá-AC,4,1,,,,,,,RSSSF Brasil,ogol:3352546,,
 2014-0003,2014,Primeira fase,,1,2014-03-18,20:00,Galvez EC,Náuas,2,2,,,,,,,RSSSF Brasil,ogol:3352547,,

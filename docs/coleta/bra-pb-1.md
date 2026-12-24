@@ -24,19 +24,19 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1919 | RSSSF | 4 | 3 (0) | 8 | 0 | 0 / 0 | Palmeiras-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1920 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1921 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1923 | RSSSF | 5 | 9 (0) | 23 | 0 | 0 / 1 | América (João Pessoa) | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1923 | RSSSF | 5 | 10 (0) | 23 | 0 | 1 / 0 | América (João Pessoa) | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1924 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1925 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1926 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1927 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1928 | RSSSF | 5 | 16 (0) | 65 | 0 | 1 / 0 | Palmeiras-PB | RSSSF (classificação geral publicada) |
 | 1929 | RSSSF | 5 | 24 (0) | 86 | 0 | 0 / 0 | Cabo Branco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1931 | RSSSF | 6 | 19 (0) | 68 | 0 | 0 / 1 | Cabo Branco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1932 | RSSSF | 8 | 12 (0) | 15 | 0 | 0 / 0 | Cabo Branco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1933 | RSSSF | 7 | 41 (0) | 116 | 0 | 0 / 1 | Palmeiras-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1934 | RSSSF | 5 | 5 (0) | 20 | 0 | 0 / 0 | Cabo Branco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1935 | RSSSF | 6 | 8 (0) | 23 | 0 | 0 / 2 | Palmeiras-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1936 | RSSSF | 6 | 30 (0) | 125 | 0 | 0 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1931 | RSSSF | 6 | 26 (0) | 68 | 0 | 0 / 1 | Cabo Branco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1932 | RSSSF | 8 | 37 (0) | 15 | 0 | 0 / 0 | Cabo Branco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1933 | RSSSF | 7 | 43 (0) | 116 | 0 | 0 / 1 | Palmeiras-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1934 | RSSSF | 5 | 14 (0) | 20 | 0 | 0 / 0 | Cabo Branco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1935 | RSSSF | 6 | 22 (0) | 23 | 0 | 0 / 2 | Palmeiras-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1936 | RSSSF | 6 | 30 (0) | 125 | 0 | 2 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1937 | RSSSF | 7 | 47 (0) | 135 | 0 | 0 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1938 | RSSSF | 7 | 44 (0) | 161 | 0 | 1 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1939 | RSSSF | 8 | 20 (0) | 94 | 0 | 0 / 1 | Auto Esporte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -47,17 +47,17 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1944 | RSSSF | 8 | 29 (0) | 132 | 0 | 1 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1945 | RSSSF | 5 | 21 (0) | 105 | 0 | 3 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1946 | RSSSF | 5 | 13 (0) | 43 | 0 | 3 / 0 | Felipeia | RSSSF (classificação geral publicada) |
-| 1947 | RSSSF | 9 | 32 (0) | 155 | 0 | 0 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1947 | RSSSF | 9 | 34 (0) | 155 | 0 | 1 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1948 | RSSSF | 6 | 25 (0) | 98 | 0 | 2 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1949 | RSSSF | 6 | 19 (0) | 85 | 0 | 0 / 3 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1950 | RSSSF | 5 | 20 (0) | 75 | 0 | 0 / 1 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1952 | RSSSF | 6 | 19 (0) | 72 | 0 | 2 / 0 | Red Cross | RSSSF (classificação geral publicada) |
 | 1953 | RSSSF | 5 | 19 (0) | 73 | 0 | 0 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1954 | RSSSF | 6 | 15 (0) | 72 | 0 | 1 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
-| 1955 | RSSSF | 6 | 17 (0) | 74 | 0 | 1 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1956 | RSSSF | 6 | 29 (0) | 109 | 0 | 1 / 3 | Auto Esporte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1955 | RSSSF | 6 | 19 (0) | 74 | 0 | 3 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
+| 1956 | RSSSF | 6 | 30 (0) | 109 | 0 | 1 / 3 | Auto Esporte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1957 | RSSSF | 5 | 20 (0) | 76 | 0 | 0 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1958 | RSSSF | 7 | 36 (0) | 130 | 0 | 1 / 2 | Auto Esporte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1958 | RSSSF | 7 | 37 (0) | 130 | 0 | 2 / 1 | Auto Esporte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1959 | RSSSF | 8 | 53 (0) | 174 | 0 | 2 / 1 | Estrela do Mar-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1960 | RSSSF | 8 | 58 (0) | 208 | 0 | 1 / 2 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1961 | RSSSF | 6 | 32 (0) | 121 | 0 | 5 / 0 | Campinense | RSSSF (classificação geral publicada) |
@@ -72,7 +72,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1970 | RSSSF | 7 | 44 (0) | 160 | 0 | 4 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1971 | RSSSF | 8 | 61 (0) | 185 | 0 | 4 / 0 | Campinense | RSSSF (classificação geral publicada) |
 | 1972 | RSSSF | 9 | 80 (0) | 227 | 0 | 2 / 4 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1973 | RSSSF | 8 | 60 (0) | 163 | 0 | 1 / 1 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1973 | RSSSF | 8 | 61 (0) | 163 | 0 | 2 / 0 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 | RSSSF | 10 | 103 (0) | 242 | 2 | 1 / 3 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 | RSSSF | 11 | 108 (0) | 284 | 0 | 3 / 0 | Treze | RSSSF (classificação geral publicada) |
 | 1976 | RSSSF | 13 | 115 (0) | 349 | 0 | 2 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -148,8 +148,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1923
 
-- tabela publicada x jogos — Fase única / -: Cabo Branco tabela [4, 2, 2, 0, 4, 0] jogos [3, 2, 1, 0, 4, 0] — a tabela conta 4 jogos e as fontes trazem 3
-- tabela publicada x jogos — Fase única / -: Brasil FC-PB tabela [3, 0, 1, 2, 1, 6] jogos [2, 0, 0, 2, 1, 6] — a tabela conta 3 jogos e as fontes trazem 2
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cabo Branco
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sanhauá
 - Cabo Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cabo Branco)
@@ -188,15 +186,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1931
 
-- tabela publicada x jogos — Fase única / -: Pitaguares tabela [8, 4, 1, 3, 9, 8] jogos [4, 2, 0, 2, 8, 8] — a tabela conta 8 jogos e as fontes trazem 4
-- tabela publicada x jogos — Fase única / -: Santa Cruz (João Pessoa) tabela [8, 4, 1, 3, 8, 12] jogos [7, 3, 1, 3, 8, 12] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — Fase única / -: Internacional (João Pessoa) tabela [8, 3, 1, 4, 14, 12] jogos [7, 3, 1, 3, 14, 12] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — Fase única / -: Vasco da Gama-PB tabela [8, 1, 3, 4, 6, 14] jogos [6, 0, 2, 4, 6, 14] — a tabela conta 8 jogos e as fontes trazem 6
-- tabela publicada x jogos — Fase única / -: Palmeiras-PB tabela [8, 1, 0, 7, 6, 16] jogos [6, 1, 0, 5, 6, 15] — a tabela conta 8 jogos e as fontes trazem 6
+- tabela publicada x jogos — Fase única / -: Pitaguares tabela [8, 4, 1, 3, 9, 8] jogos [8, 4, 1, 3, 8, 8] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: Palmeiras-PB tabela [8, 1, 0, 7, 6, 16] jogos [8, 1, 0, 7, 6, 15] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cabo Branco
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Palmeiras
 - Cabo Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cabo Branco)
 - Palmeiras — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Palmeiras-PB)
+- AVISO fase sem ordem (importar.ORDEM): Desempate do 2º lugar
+- vice pela Wikipédia: Internacional (João Pessoa) (Wikipédia e a página (Internacional, vencedor do desempate do 2º lugar); o 2º da tabela é o Santa Cruz)
 
 ### 1932
 
@@ -208,13 +205,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Miramar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Miramar-PB)
 - Palmeiras — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Palmeiras-PB)
 - Vencedor — clube que o ogol não tem; entra só pela RSSSF
-- campeão pela lista oficial, Cabo Branco; o 1º pela soma dos jogos da última fase é Pitaguares (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1933
 
-- tabela publicada x jogos — Fase única / -: Cabo Branco tabela [12, 9, 3, 0, 30, 9] jogos [11, 8, 3, 0, 30, 9] — a tabela conta 12 jogos e as fontes trazem 11
-- tabela publicada x jogos — Fase única / -: Sol Levante tabela [11, 5, 2, 4, 10, 17] jogos [9, 4, 1, 4, 10, 17] — a tabela conta 11 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase única / -: Vencedor tabela [12, 3, 3, 6, 7, 20] jogos [11, 3, 3, 5, 7, 20] — a tabela conta 12 jogos e as fontes trazem 11
+- tabela publicada x jogos — Fase única / -: Cabo Branco tabela [12, 9, 3, 0, 30, 9] jogos [12, 8, 4, 0, 30, 9] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: Pitaguares tabela [11, 1, 3, 7, 7, 22] jogos [11, 1, 4, 6, 7, 22] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cabo Branco
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Palmeiras
@@ -236,30 +230,22 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1935
 
-- tabela publicada x jogos — Fase única / -: Palmeiras-PB tabela [9, 8, 0, 1, 28, 10] jogos [3, 3, 0, 0, 4, 2] — a tabela conta 9 jogos e as fontes trazem 3
-- tabela publicada x jogos — Fase única / -: Botafogo-PB tabela [9, 6, 1, 2, 25, 13] jogos [2, 1, 0, 1, 4, 5] — a tabela conta 9 jogos e as fontes trazem 2
-- tabela publicada x jogos — Fase única / -: Sol Levante tabela [9, 6, 0, 3, 23, 12] jogos [4, 3, 0, 1, 9, 4] — a tabela conta 9 jogos e as fontes trazem 4
-- tabela publicada x jogos — Fase única / -: Felipeia tabela [9, 2, 0, 7, 12, 25] jogos [2, 0, 0, 2, 2, 4] — a tabela conta 9 jogos e as fontes trazem 2
-- tabela publicada x jogos — Fase única / -: Pitaguares tabela [9, 1, 0, 8, 8, 38] jogos [2, 0, 0, 2, 1, 7] — a tabela conta 9 jogos e as fontes trazem 2
+- tabela publicada x jogos — Fase única / -: Palmeiras-PB tabela [9, 8, 0, 1, 28, 10] jogos [9, 8, 0, 1, 4, 2] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: Botafogo-PB tabela [9, 6, 1, 2, 25, 13] jogos [8, 5, 1, 2, 4, 5] — a tabela conta 9 jogos e as fontes trazem 8
+- tabela publicada x jogos — Fase única / -: Sol Levante tabela [9, 6, 0, 3, 23, 12] jogos [9, 6, 0, 3, 9, 4] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: Felipeia tabela [9, 2, 0, 7, 12, 25] jogos [7, 0, 0, 7, 2, 4] — a tabela conta 9 jogos e as fontes trazem 7
+- tabela publicada x jogos — Fase única / -: Pitaguares tabela [9, 1, 0, 8, 8, 38] jogos [7, 1, 0, 6, 1, 7] — a tabela conta 9 jogos e as fontes trazem 7
+- jogo anulado ou cancelado fica de fora: Felipeia - Internacional (1935-07-07) [W.O.: victory awarded to Felipeia; Match cancelled. Felipeia won the points.]
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Felipeia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Palmeiras
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sol Levante
 - Felipeia — clube que o ogol não tem; entra só pela RSSSF
 - Palmeiras — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Palmeiras-PB)
 - Sol Levante — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sol Levante)
-- campeão pela lista oficial, Palmeiras-PB; o 1º pela soma dos jogos da última fase é Sol Levante (desempate, jogo extra ou pontos tirados fora de campo)
 - vice pela Wikipédia: Botafogo-PB (Wikipédia e Futebol Nacional (Botafogo); o 2º da tabela é o Sol Levante)
 
 ### 1936
 
-- tabela publicada x jogos — Fase única / -: Palmeiras-PB tabela [10, 6, 2, 2, 25, 19] jogos [10, 5, 2, 3, 25, 19] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Pitaguares tabela [10, 6, 0, 4, 24, 20] jogos [10, 7, 0, 3, 24, 20] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: União-PB tabela [10, 3, 0, 7, 11, 30] jogos [10, 2, 0, 8, 11, 30] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Felipeia tabela [10, 1, 0, 9, 7, 27] jogos [10, 2, 0, 8, 7, 27] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Palmeiras-PB tabela [10, 6, 2, 2, 25, 19] jogos [10, 5, 2, 3, 25, 19] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Pitaguares tabela [10, 6, 0, 4, 24, 20] jogos [10, 7, 0, 3, 24, 20] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: União-PB tabela [10, 3, 0, 7, 11, 30] jogos [10, 2, 0, 8, 11, 30] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Felipeia tabela [10, 1, 0, 9, 7, 27] jogos [10, 2, 0, 8, 7, 27] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Felipeia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Palmeiras
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sol Levante
@@ -268,24 +254,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Palmeiras — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Palmeiras-PB)
 - Sol Levante — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sol Levante)
 - União — clube que o ogol não tem; entra só pela RSSSF
-- vice pela Wikipédia: Palmeiras-PB (Wikipédia e Futebol Nacional (Palmeiras); o 2º da tabela é o Pitaguares)
 
 ### 1937
 
-- tabela publicada x jogos — Fase única / -: Botafogo-PB tabela [12, 8, 2, 2, 29, 8] jogos [12, 10, 2, 0, 29, 8] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Felipeia tabela [12, 6, 2, 4, 18, 15] jogos [16, 6, 4, 6, 29, 21] — a tabela conta 12 jogos e as fontes trazem 16
-- tabela publicada x jogos — Fase única / -: Sol Levante tabela [12, 6, 2, 4, 17, 17] jogos [13, 4, 2, 7, 17, 21] — a tabela conta 12 jogos e as fontes trazem 13
-- tabela publicada x jogos — Fase única / -: União-PB tabela [12, 6, 2, 4, 17, 17] jogos [13, 4, 4, 5, 18, 18] — a tabela conta 12 jogos e as fontes trazem 13
-- tabela publicada x jogos — Fase única / -: Sport-PB tabela [12, 6, 2, 4, 13, 17] jogos [16, 3, 6, 7, 20, 25] — a tabela conta 12 jogos e as fontes trazem 16
-- tabela publicada x jogos — Fase única / -: Palmeiras-PB tabela [12, 2, 5, 5, 16, 18] jogos [12, 3, 5, 4, 16, 18] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Pitaguares tabela [12, 0, 1, 11, 6, 24] jogos [12, 5, 1, 6, 6, 24] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Botafogo-PB tabela [12, 8, 2, 2, 29, 8] jogos [12, 10, 2, 0, 29, 8] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Felipeia tabela [12, 6, 2, 4, 18, 15] jogos [16, 6, 4, 6, 29, 21] — a tabela conta 12 jogos e as fontes trazem 16
-- tabela publicada x jogos — Fase final / -: Sport-PB tabela [12, 6, 2, 4, 13, 17] jogos [16, 3, 6, 7, 20, 25] — a tabela conta 12 jogos e as fontes trazem 16
-- tabela publicada x jogos — Fase final / -: União-PB tabela [12, 6, 2, 4, 17, 17] jogos [13, 4, 4, 5, 18, 18] — a tabela conta 12 jogos e as fontes trazem 13
-- tabela publicada x jogos — Fase final / -: Sol Levante tabela [12, 6, 2, 4, 17, 17] jogos [13, 4, 2, 7, 17, 21] — a tabela conta 12 jogos e as fontes trazem 13
-- tabela publicada x jogos — Fase final / -: Palmeiras-PB tabela [12, 2, 5, 5, 16, 18] jogos [12, 3, 5, 4, 16, 18] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Pitaguares tabela [12, 0, 1, 11, 6, 24] jogos [12, 5, 1, 6, 6, 24] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: União-PB tabela [12, 6, 2, 4, 17, 17] jogos [12, 5, 3, 4, 17, 17] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: Sport-PB tabela [12, 6, 2, 4, 13, 17] jogos [12, 6, 3, 3, 13, 17] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Sport-PB tabela [12, 6, 2, 4, 13, 17] jogos [12, 6, 3, 3, 13, 17] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: União-PB tabela [12, 6, 2, 4, 17, 17] jogos [12, 5, 3, 4, 17, 17] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Felipeia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Palmeiras
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sol Levante
@@ -427,11 +402,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1947
 
-- tabela publicada x jogos — 1º Turno / -: Ipiranga-PB tabela [6, 5, 1, 0, 16, 6] jogos [5, 5, 0, 0, 16, 6] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — 1º Turno / -: Auto Esporte tabela [6, 2, 3, 1, 12, 12] jogos [5, 2, 2, 1, 12, 12] — a tabela conta 6 jogos e as fontes trazem 5
 - tabela publicada x jogos — 2º Turno / -: Equador-PB tabela [3, 2, 1, 0, 7, 2] jogos [4, 2, 1, 1, 10, 6] — a tabela conta 3 jogos e as fontes trazem 4
-- tabela publicada x jogos — 2º Turno / -: Botafogo-PB tabela [3, 2, 1, 0, 3, 1] jogos [3, 2, 1, 0, 7, 4] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Central-PB tabela [3, 0, 0, 3, 2, 9] jogos [2, 0, 0, 2, 2, 9] — a tabela conta 3 jogos e as fontes trazem 2
+- tabela publicada x jogos — 2º Turno / -: Botafogo-PB tabela [3, 2, 1, 0, 3, 1] jogos [4, 3, 1, 0, 7, 4] — a tabela conta 3 jogos e as fontes trazem 4
 - jogo anulado ou cancelado fica de fora: Ipiranga 1-2 Botafogo (1948-04-11) [annulled]
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Central
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Equador
@@ -529,14 +501,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1955
 
-- tabela publicada x jogos — 1º Turno / -: Botafogo-PB tabela [4, 3, 1, 0, 11, 3] jogos [3, 2, 1, 0, 11, 3] — a tabela conta 4 jogos e as fontes trazem 3
-- tabela publicada x jogos — 1º Turno / -: Oitizeiro tabela [4, 2, 1, 1, 6, 9] jogos [3, 1, 1, 1, 6, 9] — a tabela conta 4 jogos e as fontes trazem 3
-- tabela publicada x jogos — 1º Turno / -: União-PB tabela [5, 1, 2, 2, 8, 7] jogos [4, 1, 2, 1, 8, 7] — a tabela conta 5 jogos e as fontes trazem 4
-- tabela publicada x jogos — 1º Turno / -: Santos-PB tabela [4, 1, 0, 3, 6, 8] jogos [3, 1, 0, 2, 6, 8] — a tabela conta 4 jogos e as fontes trazem 3
-- tabela publicada x jogos — Fase final / -: Botafogo-PB tabela [9, 6, 2, 1, 25, 6] jogos [8, 5, 2, 1, 25, 6] — a tabela conta 9 jogos e as fontes trazem 8
-- tabela publicada x jogos — Fase final / -: Oitizeiro tabela [6, 2, 1, 3, 7, 19] jogos [5, 1, 1, 3, 7, 19] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — Fase final / -: União-PB tabela [5, 1, 2, 2, 8, 7] jogos [4, 1, 2, 1, 8, 7] — a tabela conta 5 jogos e as fontes trazem 4
-- tabela publicada x jogos — Fase final / -: Santos-PB tabela [4, 1, 0, 3, 6, 8] jogos [3, 1, 0, 2, 6, 8] — a tabela conta 4 jogos e as fontes trazem 3
 - jogo anulado ou cancelado fica de fora: Auto Esporte 3-1 Red Cross (1955-09-07) [annulled]
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Arsenal
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Oitizeiro
@@ -552,13 +516,16 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — 2º Turno / -: Botafogo-PB tabela [4, 3, 0, 1, 14, 4] jogos [3, 3, 0, 0, 10, 4] — a tabela conta 4 jogos e as fontes trazem 3
 - tabela publicada x jogos — 2º Turno / -: Auto Esporte tabela [4, 3, 0, 1, 9, 5] jogos [5, 4, 0, 1, 9, 5] — a tabela conta 4 jogos e as fontes trazem 5
-- tabela publicada x jogos — 2º Turno / -: Santos-PB tabela [4, 3, 0, 1, 3, 7] jogos [2, 1, 0, 1, 3, 3] — a tabela conta 4 jogos e as fontes trazem 2
+- tabela publicada x jogos — 2º Turno / -: Santos-PB tabela [4, 3, 0, 1, 3, 7] jogos [3, 2, 0, 1, 3, 3] — a tabela conta 4 jogos e as fontes trazem 3
+- tabela publicada x jogos — 2º Turno / -: Vasco da Gama-PB tabela [4, 1, 0, 3, 2, 4] jogos [5, 1, 0, 4, 2, 4] — a tabela conta 4 jogos e as fontes trazem 5
 - tabela publicada x jogos — Updated second stage standings / -: Botafogo-PB tabela [4, 4, 0, 0, 14, 4] jogos [3, 3, 0, 0, 10, 4] — a tabela conta 4 jogos e as fontes trazem 3
 - tabela publicada x jogos — Updated second stage standings / -: Auto Esporte tabela [4, 3, 0, 1, 9, 5] jogos [5, 4, 0, 1, 9, 5] — a tabela conta 4 jogos e as fontes trazem 5
-- tabela publicada x jogos — Updated second stage standings / -: Santos-PB tabela [4, 2, 0, 2, 3, 7] jogos [2, 1, 0, 1, 3, 3] — a tabela conta 4 jogos e as fontes trazem 2
+- tabela publicada x jogos — Updated second stage standings / -: Santos-PB tabela [4, 2, 0, 2, 3, 7] jogos [3, 2, 0, 1, 3, 3] — a tabela conta 4 jogos e as fontes trazem 3
+- tabela publicada x jogos — Updated second stage standings / -: Vasco da Gama-PB tabela [4, 1, 0, 3, 2, 4] jogos [5, 1, 0, 4, 2, 4] — a tabela conta 4 jogos e as fontes trazem 5
 - tabela publicada x jogos — Fase final / -: Auto Esporte tabela [11, 10, 0, 1, 42, 11] jogos [15, 13, 1, 1, 42, 11] — a tabela conta 11 jogos e as fontes trazem 15
 - tabela publicada x jogos — Fase final / -: Botafogo-PB tabela [11, 7, 1, 3, 29, 16] jogos [11, 6, 1, 4, 25, 16] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Santos-PB tabela [9, 5, 1, 3, 19, 17] jogos [9, 4, 2, 3, 19, 13] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Santos-PB tabela [9, 5, 1, 3, 19, 17] jogos [10, 5, 2, 3, 19, 13] — a tabela conta 9 jogos e as fontes trazem 10
+- tabela publicada x jogos — Fase final / -: Vasco da Gama-PB tabela [8, 1, 1, 6, 9, 23] jogos [9, 1, 1, 7, 9, 23] — a tabela conta 8 jogos e as fontes trazem 9
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Arsenal
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Oitizeiro
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santos
@@ -580,11 +547,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1958
 
-- tabela publicada x jogos — 2º Turno / -: Comerciários tabela [5, 3, 0, 2, 4, 4] jogos [4, 2, 0, 2, 4, 4] — a tabela conta 5 jogos e as fontes trazem 4
 - tabela publicada x jogos — Fase final / -: Auto Esporte tabela [11, 9, 1, 1, 39, 12] jogos [12, 10, 1, 1, 42, 13] — a tabela conta 11 jogos e as fontes trazem 12
-- tabela publicada x jogos — Fase final / -: Comerciários tabela [11, 5, 1, 5, 13, 15] jogos [10, 4, 1, 5, 13, 15] — a tabela conta 11 jogos e as fontes trazem 10
 - tabela publicada x jogos — Fase final / -: Íbis-PB tabela [11, 4, 2, 5, 12, 18] jogos [12, 4, 2, 6, 13, 21] — a tabela conta 11 jogos e as fontes trazem 12
-- tabela publicada x jogos — Fase final / -: Santos-PB tabela [11, 4, 0, 7, 17, 21] jogos [10, 4, 0, 6, 17, 21] — a tabela conta 11 jogos e as fontes trazem 10
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Arsenal
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Comerciários
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Estrela do Mar
@@ -787,12 +751,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1973
 
-- tabela publicada x jogos — 2º Turno / -: Santos-PB tabela [7, 1, 1, 5, 2, 14] jogos [6, 0, 1, 5, 2, 14] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — 2º Turno / -: Guarabira EC tabela [7, 0, 3, 4, 6, 18] jogos [6, 0, 3, 3, 6, 18] — a tabela conta 7 jogos e as fontes trazem 6
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santos
 - Santos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos-PB)
 - 53 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
-- 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Treze 2-0 Nacional-PB
+- 3 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Treze 2-0 Nacional-PB
 
 ### 1974
 
@@ -1404,7 +1366,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2024
 
-- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Sousa
+- sem ocorrências
 
 ### 2025
 

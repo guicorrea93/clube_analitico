@@ -24,6 +24,7 @@ from edicoes import PASTA_DADOS, TEMPORADAS, ano_de, pagina_rsssf  # noqa: E402
 rsssf.PASTA = PASTA_DADOS / "rsssfbrasil"
 rsssf.MODELO = "rs{ano}.htm"
 rsssf.QUEBRA_BLOCOS = True   # <P>/<PRE>/<H2> sem <br>: o título ficava colado no jogo
+rsssf.RESULTADO_SEM_PLACAR = True   # "[X won]", "[Tie]", "bt", "W0-0", "WO x 0" (revisão de 23/12, item 1)
 
 
 def _data_mes(t: str) -> str:
@@ -365,8 +366,47 @@ def sem_sumulas(jogos: list) -> list:
     return saida
 
 
+# correções de cada página da revisão de 23/12 (item 1), com o motivo
+_POR_PAGINA: list[tuple[str, list]] = [
+    # linhas que não eram lidas e cujos jogos faltavam (revisão de 23/12, item 1): o 9º Regimento escrito "9º REGIMENTO" /
+    # "9º RI" (1935, 1936), a prorrogação do 2º desempate de 1938 (Guarany 1-0 Riograndense, a 3 minutos; o título),
+    # o lixo do escaneamento ("??? 0-1", 1962; "AlM1ORÉ", 1963), dois jogos na mesma linha (1964, 1985), o placar "2X1"
+    # (1974) e os pênaltis da final do 2º turno de 2011 (Internacional 4-2), que ficavam longe do jogo
+    ("rs1935.htm", [(r"\b9º[ \t]*(?:REGIMENTO|RI)\b", "Nono RI", "\"9º REGIMENTO\": o leitor recusa nome com número")]),
+    ("rs1936.htm", [(r"\b9º[ \t]*(?:REGIMENTO|RI)\b", "Nono RI", "\"9º RI\": o leitor recusa nome com número")]),
+    ("rs1938.htm", [(r"(Guarany 1-1 Riograndense)(\s*\n[ \t]*Medina; Chines[ \t]*)\s*\n[ \t]*Prorrogação: Guarany 1-0\s*\n[ \t]*"
+                     r"Gol: Rubilar aos 3 minutos", r"\1  [prorrogação: Guarany 1-0; gol: Rubilar aos 3 minutos]\2",
+                     "a prorrogação e o autor do gol em linhas à parte")]),
+    ("rs1962.htm", [(r"(Cruzeiro/POA 1x0 Brasil/PE)\s*\?\?\? 0-1\s*(Flamengo 1x0 Floriano)", r"\1\n\2", "lixo do escaneamento"),
+                    (r"(Guarani/BA 1x0 Pelotas)\s*\?\?\? 0-0\s*(RODADA 3)", r"\1\n\n\2", "lixo do escaneamento")]),
+    ("rs1963.htm", [(r"\bAlM1ORÉ\b", "AIMORÉ", "lixo do escaneamento")]),
+    ("rs1964.htm", [(r"^(CRUZEIRO 0-1 FLAMENGO) (BRASIL 3-1 RIO GRANDE)[ \t]*$", r"\1\n\2", "dois jogos na mesma linha")]),
+    ("rs1974.htm", [(r"^(ARMOUR) 2X1 (INTERNACIONAL \(SM\))", r"\1 2-1 \2", "placar \"2X1\"")]),
+    ("rs1985.htm", [(r"^(PELOTAS 0-0 CAXIAS) (AIMORÉ 0-0 SANTA CRUZ)[ \t]*$", r"\1\n\2", "dois jogos na mesma linha")]),
+    ("rs2011.htm", [(r"^(INTERNACIONAL \(RS\) 1-1 GRÊMIO \(RS\)) \(2\)[ \t]*$", r"\1  [pen 4-2]", "os pênaltis da final do 2º turno"),
+                    (r"(?m)^Pk: Inter 4-2[ \t]*\n", "", "os pênaltis da final do 2º turno, longe do jogo")]),
+]
+for _arq, _lista in _POR_PAGINA:
+    rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)
+
+
+# linhas com cara de jogo que não são jogo do campeonato: a coleta para em toda linha com placar que não lê (revisão de
+# 23/12, item 1); página -> [(padrão, motivo)]
+NAO_E_JOGO: dict[str, list[tuple[str, str]]] = {
+    "rs1951.htm": [(r"^Chave 2 - 14 de Julho", "lista dos clubes da chave (\"14 de Julho\" tem cara de placar)")],
+    "rs1952.htm": [(r"^Chave 2 - 14 de Julho", "lista dos clubes da chave (\"14 de Julho\" tem cara de placar)")],
+    "rs1977.htm": [(r"^Note: Correio Riograndense publicou", "nota sobre os saldos da tabela")],
+    "rs1987.htm": [(r"^(?:Inter|Caxias|Grêmio|Juventude|Inter/SM) \d+x\d+ \S[^\n]*? {8,}(?:Inter|Caxias|Grêmio|Juventude|Inter/SM) \d+x\d+",
+                    "rodadas das copas do meio do campeonato (Cup 250 Years of Rio Grande City e Cup Desportista Rubem Moreira) em "
+                    "duas colunas: os jogos vêm do ogol (conferidos no pacote em 23/12/2026)")],
+}
+
+
 def ler(temporada: str):
     jogos, tabelas = rsssf.ler(ano_de(temporada), pagina_rsssf(temporada))
+    import edicoes
+    if temporada not in getattr(edicoes, "FUTEBOL_NACIONAL", {}):   # nos anos do Futebol Nacional (D-60) os jogos não vêm da página
+        rsssf.parar_se_perdeu(pagina_rsssf(temporada), jogos, NAO_E_JOGO)
     ANULADOS[temporada] = [j for j in jogos if ANULADO.search(j.nota)]
     jogos = [j for j in jogos if j not in ANULADOS[temporada] and not A_PARTE.match(j.fase)]
     tabelas = [tb for tb in tabelas if not A_PARTE.match(tb.fase)]

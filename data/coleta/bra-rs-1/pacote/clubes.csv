@@ -41,7 +41,7 @@ Esperança-RS,RS,Novo Hamburgo,BRA,rsssf:Esperança:1945
 Esportivo-RS,RS,Bento Gonçalves,BRA,fn:Esportivo:1970-1979|ogol:Esportivo:1977-2023|rsssf:ESPORTIVO:1974-2013|rsssf:Esportivo:1938-2023
 Estrela-RS,RS,Estrela,BRA,fn:Estrela:1978-1979|ogol:Estrela-RS:1977-1979|rsssf:Estrela:1976-1977
 FC Riograndense,RS,Rio Grande,BRA,ogol:FC Riograndense:1985|rsssf:RIOGRANDENSE:1935-1985|rsssf:Rio-Grandense:1975|rsssf:Riograndense:1927-1957|rsssf:Riograndense (RG):1937|rsssf:Riograndense RG:1938-1948|rsssf:Riograndense(RG):1968
-Farroupilha,RS,Pelotas,BRA,fn:Farroupilha:1970-1979|ogol:Farroupilha:1965-2006|rsssf:9º RI:1934-1938|rsssf:FARROUPILHA:1963-1969|rsssf:Farroupilha:1943-2006|rsssf:GA 9º RI:1935|rsssf:Grêmio 9º RI:1934
+Farroupilha,RS,Pelotas,BRA,fn:Farroupilha:1970-1979|ogol:Farroupilha:1965-2006|rsssf:9º RI:1934-1938|rsssf:FARROUPILHA:1963-1969|rsssf:Farroupilha:1943-2006|rsssf:GA 9º RI:1935|rsssf:Grêmio 9º RI:1934-1936
 Ferro Carril,RS,Uruguaiana,BRA,rsssf:Ferro Carril:1929-1957|rsssf:Ferrocarril:1976
 Ferroviário-RS,RS,Bagé,BRA,rsssf:Ferroviário:1937
 Flamengo-RS,RS,Alegrete,BRA,fn:Flamengo:1970|ogol:Flamengo-RS:1965|rsssf:FLAMENGO:1963-1969|rsssf:Flamengo:1961-1971
@@ -52,7 +52,7 @@ Gaúcho,RS,Passo Fundo,BRA,fn:Gaúcho:1970-1979|ogol:Gaúcho:1977-2007|rsssf:GA�
 General Osório (Jaguarão),RS,Jaguarão,BRA,rsssf:GS Gen. Osório:1935|rsssf:Gen. Osório:1935
 General Osório (Rio Grande),RS,Rio Grande,BRA,rsssf:Gen. Osório - Rio Grande:1925
 Glória,RS,Vacaria,BRA,ogol:Glória:1989-2016|rsssf:GLORIA:1990-1994|rsssf:GLÓRIA:1990-1994|rsssf:Gloria:1997|rsssf:Glória:1989-2016
-Grêmio,RS,Porto Alegre,BRA,fn:Grêmio:1970-1979|ogol:Grêmio:1919-2026|rsssf:GRÊMIO:1920-2013|rsssf:GRÊMIO (RS):2011|rsssf:Gremio PA:1997|rsssf:Grêmio:1919-2024|rsssf:Grêmio/PA:1993-1998
+Grêmio,RS,Porto Alegre,BRA,fn:Grêmio:1970-1979|ogol:Grêmio:1919-2026|rsssf:GREMIO FBPA:1935|rsssf:GRÊMIO:1920-2013|rsssf:GRÊMIO (RS):2011|rsssf:Gremio PA:1997|rsssf:Grêmio:1919-2024|rsssf:Grêmio/PA:1993-1998
 Grêmio 7º RI (Santa Maria),RS,Santa Maria,BRA,rsssf:Grêmio E. 7º RI - SM:1934
 Grêmio Ijuhyense,RS,,BRA,rsssf:Grêmio Ijuhyense:1927-1928
 Grêmio Santanense,RS,Santana do Livramento,BRA,ogol:Grêmio Santanense:1992-1999|rsssf:GREMIO SANTANENSE:1935|rsssf:Gremio SL:1997|rsssf:Grêmio SANTANENSE:1925|rsssf:Grêmio Santanense:1935-1948|rsssf:Grêmio/SL:1993-1998|rsssf:SANTANENSE:1992-1994|rsssf:Santanense:1937-1999
@@ -93,7 +93,7 @@ Rio Grande,RS,Rio Grande,BRA,ogol:Rio Grande:1965-2000|rsssf:RIO GRANDE:1963-199
 Riograndense,RS,Santa Maria,BRA,fn:Riograndense(SM):1979|ogol:Riograndense:1921-1979|rsssf:RIOGRANDENSE:1966-1974|rsssf:Riograndense:1921-1977|rsssf:Riograndense (SM):1937-1938|rsssf:Riograndense SM:1926-1971
 Riograndense (Cruz Alta),RS,Cruz Alta,BRA,rsssf:Grêmio Riograndense CA:1933-1938|rsssf:Riograndense CA:1934-1939
 Riograndense (Passo Fundo),RS,Passo Fundo,BRA,rsssf:Riograndense PF:1935-1941
-SC Rio Branco-RS,RS,,BRA,rsssf:SC Rio Branco:1935
+SC Rio Branco-RS,RS,,BRA,rsssf:Rio Branco:1936-1939|rsssf:SC Rio Branco:1935
 SE São Borja,RS,São Borja,BRA,fn:SE São Borja:1978-1979|ogol:São Borja:1977-1997|rsssf:Sao Borja:1997|rsssf:SÃO BORJA:1981-1985|rsssf:São Borja:1977-1987
 Santa Cruz-RS,RS,Santa Cruz do Sul,BRA,fn:Associação Santa Cruz:1978|fn:Santa Cruz:1970|ogol:Santa Cruz-RS:1977-2024|rsssf:SANTA CRUZ:1932-2013|rsssf:Santa Cruz:1926-2024
 Santa Rosa-RS,RS,,BRA,rsssf:Santa Rosa:1976
@@ -116,5 +116,5 @@ União Frederiquense,RS,Frederico Westphalen,BRA,ogol:União Frederiquense:2015-
 Uruguaiana,RS,Uruguaiana,BRA,ogol:Uruguaiana:1920-1921|rsssf:URUGUAIANA:1920-1950|rsssf:Uruguaiana:1921-1955
 Veranópolis,RS,Veranópolis,BRA,ogol:Veranópolis:1994-2019|rsssf:VERANÓPOLIS:1994-2013|rsssf:Vec:1995|rsssf:Veranopolis:1997|rsssf:Veranópolis:1994-2019
 Veronese,RS,Canoas,BRA,rsssf:Veronese:1956-1958
-Vitoriense,RS,,BRA,rsssf:Vitoriense:1933
+Vitoriense,RS,,BRA,rsssf:Vitoriense:1931-1933
 Ypiranga-RS,RS,Erechim,BRA,fn:Ypiranga:1970|ogol:Ypiranga-RS:1977-2026|rsssf:YPIRANGA:1968-1994|rsssf:Ypiranga:1971-2024

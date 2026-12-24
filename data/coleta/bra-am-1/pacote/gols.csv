@@ -1356,11 +1356,23 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0005,Nacional-AM,Miltinho,89,,normal,RSSSF
 2013-0005,Sul América,Jânio Guerreiro,17,,normal,RSSSF
 2013-0005,Sul América,Palermo,83,,normal,RSSSF
+2013-0006,Iranduba,Júnior,56,,normal,RSSSF
+2013-0006,Penarol-AM,Deivid Macedo,11,,normal,RSSSF
+2013-0006,Penarol-AM,Deivid Macedo,51,,normal,RSSSF
+2013-0006,Penarol-AM,Robemar,25,,normal,RSSSF
+2013-0006,Penarol-AM,Robemar,81,,penalti,RSSSF
+2013-0006,Penarol-AM,França,45,,normal,RSSSF
+2013-0006,Penarol-AM,Thompson p,,,normal,RSSSF
 2013-0007,Princesa,Léo,50,,normal,RSSSF
 2013-0007,São Raimundo,Maílson,75,,normal,RSSSF
 2013-0008,Fast-AM,Bruno Recife,58,,normal,RSSSF
 2013-0008,Fast-AM,Thiago Brandão,61,,normal,RSSSF
 2013-0008,Holanda-AM,Tiago Verçosa,6,,normal,RSSSF
+2013-0009,Sul América,Maykon,42,,normal,RSSSF
+2013-0009,Sul América,Imperador,90,3,penalti,RSSSF
+2013-0009,São Raimundo,Maílson,8,,normal,RSSSF
+2013-0009,São Raimundo,Rondinelle,45,,normal,RSSSF
+2013-0010,Rio Negro-AM,Kayck,32,,normal,RSSSF
 2013-0011,Penarol-AM,Israel,15,,normal,RSSSF
 2013-0011,Penarol-AM,Deivid Macedo,25,,normal,RSSSF
 2013-0011,Penarol-AM,Robemar,30,,normal,RSSSF
@@ -1382,7 +1394,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0014,Holanda-AM,Weverton,68,,normal,RSSSF
 2013-0014,Tarumã,Israel Mineiro,61,,normal,RSSSF
 2013-0015,Princesa,Vinícius,49,,penalti,RSSSF
-2013-0018,São Raimundo,Marinho,,,normal,RSSSF
+2013-0017,São Raimundo,Marinho,,,normal,RSSSF
+2013-0018,Princesa,Toró,,,normal,RSSSF
+2013-0018,Princesa,Toró,,,normal,RSSSF
+2013-0018,Princesa,Marinelson,,,normal,RSSSF
+2013-0018,Princesa,Léo,,,normal,RSSSF
 2013-0025,Princesa,Nando,,,normal,RSSSF
 2013-0025,Princesa,Marinelson,,,normal,RSSSF
 2013-0027,Nacional-AM,Leonardo,39,,normal,RSSSF
@@ -2054,6 +2070,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0041,São Raimundo,Marinelson,,,normal,RSSSF
 2016-0041,São Raimundo,Leozinho,,,normal,RSSSF
 2016-0042,Rio Negro-AM,Branco,19,,normal,RSSSF
+2016-0043,Fast-AM,Robinho,28,,normal,RSSSF
+2016-0043,Fast-AM,Ronan,115,,normal,RSSSF
+2016-0043,Rio Negro-AM,Rodrigo Ítalo,33,,normal,RSSSF
 2016-0044,Princesa,Michel Parintins,26,,normal,RSSSF
 2016-0044,Princesa,Jefferson,61,,normal,RSSSF
 2016-0045,Fast-AM,Peninha,41,,penalti,RSSSF
@@ -2636,6 +2655,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0030,Nacional-AM,Feb,6,,normal,RSSSF
 2022-0072,Nacional-AM,Mar,20,,normal,RSSSF
 2022-0072,Nacional-AM,Mar,22,,normal,RSSSF
+2023-0002,Iranduba,Alexandre,41,,normal,RSSSF
+2023-0002,Princesa,Ivanzinho,11,,normal,RSSSF
+2023-0002,Princesa,Felipe Eduardo,76,,normal,RSSSF
 2023-0003,Manaus FC,Gutierrez,12,,normal,RSSSF
 2023-0003,Parintins FC,João Pedro,90,,normal,RSSSF
 2023-0004,Manauara EC,Iury Tanque,41,,normal,RSSSF

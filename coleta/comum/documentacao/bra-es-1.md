@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 110, de 1917 a 2026; sem nenhum jogo: 1918, 1920, 1922, 1923, 1924, 1925, 1928, 1930, 1931, 1933, 1934, 1935, 1937, 1938, 1939, 1941, 1943, 1946, 1949, 1952, 1961, 1962, 1963, 1965, 1966, 1967, 1968.
-- **Jogos:** 5519; **gols:** 13334; **gols com autor:** 3335 (25%); **cartões:** 0.
+- **Jogos:** 5527; **gols:** 13334; **gols com autor:** 3335 (25%); **cartões:** 0.
 - **Clubes:** 91; **artilheiros:** 51 temporadas com artilheiro (62 linhas, com empates).
 - **Classificação final:** 83 temporadas; **rodada a rodada:** 37 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1267 linhas.
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 119 tabelas fecham com os jogos e 57 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1942, 1945, 1960, 1970, 1977, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1987, 1988, 1996, 1997, 1998, 2000, 2001, 2002, 2004, 2006, 2007, 2009, 2011, 2014, 2016, 2017, 2018.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 120 tabelas fecham com os jogos e 56 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1942, 1945, 1960, 1970, 1977, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1987, 1988, 1996, 1997, 2000, 2001, 2002, 2004, 2006, 2007, 2009, 2011, 2014, 2016, 2017, 2018.
 - Temporadas sem tabela para conferir: 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1943, 1944, 1946, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1971, 1989, 1990, 1992, 1993.
 - Temporadas com menos jogos do que o ogol: 2016 (82 de 84), 2019 (58 de 59).
 
@@ -40,13 +40,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1950s | 84 | 98% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 28 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 676 | 100% | 0% | 39% | 0% | 0% | 0% | 5% | 0.0 |
-| 1980s | 996 | 100% | 0% | 76% | 0% | 0% | 0% | 11% | 0.0 |
-| 1990s | 1500 | 100% | 0% | 47% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 998 | 100% | 0% | 76% | 0% | 0% | 0% | 11% | 0.0 |
+| 1990s | 1506 | 100% | 0% | 47% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 892 | 100% | 10% | 94% | 0% | 0% | 0% | 50% | 0.0 |
 | 2010s | 754 | 100% | 99% | 92% | 0% | 0% | 0% | 85% | 0.0 |
 | 2020s | 413 | 100% | 100% | 76% | 0% | 0% | 0% | 0% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 5299; Futebol Nacional: 211; ogol: 9.
+**Fonte de cada jogo:** RSSSF Brasil: 5307; Futebol Nacional: 211; ogol: 9.
 
 ## 5. Formato ao longo do tempo
 

@@ -684,6 +684,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0004,Alecrim,Robson,14,,normal,RSSSF
 2004-0004,Alecrim,Robson,41,,normal,RSSSF
 2004-0004,Alecrim,Alessandro,67,,normal,RSSSF
+2004-0005,São Gonçalo-RN,Marildo,,,normal,RSSSF
+2004-0005,São Gonçalo-RN,Rodrigo,,,normal,RSSSF
+2004-0005,São Gonçalo-RN,Flaviano,,,normal,RSSSF
+2004-0005,Potiguar de Parnamirim,Josenildo,,,normal,RSSSF
 2004-0006,América-RN,Fabinho,,,normal,RSSSF
 2004-0006,América-RN,Luiz Fabiano,,,normal,RSSSF
 2004-0006,América-RN,Helinho,,,normal,RSSSF
@@ -729,14 +733,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0021,Potyguar Seridoense,Ângelo,,,normal,RSSSF
 2004-0021,Potyguar Seridoense,Quinho,,,normal,RSSSF
 2004-0021,Potiguar de Parnamirim,Batista,,,normal,RSSSF
-2004-0023,Potiguar de Parnamirim,Rinaldo,,,normal,RSSSF
-2004-0023,Potiguar de Parnamirim,Júlio César,,,normal,RSSSF
-2004-0023,Potiguar de Parnamirim,Júlio César,,,normal,RSSSF
-2004-0023,Potiguar de Parnamirim,Josivan,,,normal,RSSSF
-2004-0023,ABC,Adilson,,,normal,RSSSF
-2004-0023,ABC,Finazzi,,,normal,RSSSF
-2004-0023,ABC,Reinaldo Aleluia,,,normal,RSSSF
-2004-0023,ABC,Reinaldo Aleluia,,,normal,RSSSF
+2004-0022,Potiguar de Parnamirim,Rinaldo,,,normal,RSSSF
+2004-0022,Potiguar de Parnamirim,Júlio César,,,normal,RSSSF
+2004-0022,Potiguar de Parnamirim,Júlio César,,,normal,RSSSF
+2004-0022,Potiguar de Parnamirim,Josivan,,,normal,RSSSF
+2004-0022,ABC,Adilson,,,normal,RSSSF
+2004-0022,ABC,Finazzi,,,normal,RSSSF
+2004-0022,ABC,Reinaldo Aleluia,,,normal,RSSSF
+2004-0022,ABC,Reinaldo Aleluia,,,normal,RSSSF
+2004-0023,São Gonçalo-RN,Jivago,,,normal,RSSSF
+2004-0023,São Gonçalo-RN,Fernando Pilar,,,normal,RSSSF
+2004-0023,São Gonçalo-RN,Fernando Pilar,,,normal,RSSSF
+2004-0023,São Gonçalo-RN,Marlos,,,normal,RSSSF
+2004-0023,São Gonçalo-RN,Marlos,,,normal,RSSSF
+2004-0023,São Gonçalo-RN,Madureira,,,normal,RSSSF
 2004-0024,América-RN,Adriano,,,normal,RSSSF
 2004-0025,ABC,Leonardo,,,normal,RSSSF
 2004-0025,ABC,Leonardo,,,normal,RSSSF
@@ -824,7 +834,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0054,Pauferrense,Rodrigues,,,normal,RSSSF
 2004-0054,Pauferrense,Jacobina,,,normal,RSSSF
 2004-0054,Coríntians-RN,Oliveira,,,normal,RSSSF
-2004-0056,Potiguar,Chiquinho,,,normal,RSSSF
+2004-0055,Potiguar,Chiquinho,,,normal,RSSSF
+2004-0056,Coríntians-RN,Betinho,,,normal,RSSSF
+2004-0056,Coríntians-RN,Betinho,,,normal,RSSSF
+2004-0056,Coríntians-RN,Oliveira,,,normal,RSSSF
+2004-0056,ASSU,Baiano,,,normal,RSSSF
 2004-0057,Atlético Piranhas,Paulinho,,,normal,RSSSF
 2004-0057,Pauferrense,Pedro,,,normal,RSSSF
 2004-0058,Potiguar,Canindezinho,,,normal,RSSSF
@@ -962,6 +976,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0004,ABC,Sérgio Alves,,,normal,RSSSF
 2005-0004,ABC,Toinzé,,,normal,RSSSF
 2005-0004,Potyguar Seridoense,Osivânio,,,normal,RSSSF
+2005-0005,São Gonçalo-RN,Nino,,,normal,RSSSF
+2005-0005,Potiguar de Parnamirim,Josivan,,,normal,RSSSF
 2005-0006,América-RN,Zezinho,,,normal,RSSSF
 2005-0006,América-RN,Zezinho,,,normal,RSSSF
 2005-0006,Alecrim,Nildo,,,normal,RSSSF
@@ -976,10 +992,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0009,Potiguar de Parnamirim,Montanha,,,normal,RSSSF
 2005-0009,Potiguar de Parnamirim,Josivan,,,normal,RSSSF
 2005-0009,Alecrim,Gustavo,,,normal,RSSSF
-2005-0011,América-RN,Reinaldo,,,normal,RSSSF
-2005-0011,América-RN,Reinaldo,,,normal,RSSSF
-2005-0011,ABC,Sérgio Alves,,,normal,RSSSF
-2005-0011,ABC,Ivan,,,normal,RSSSF
+2005-0010,América-RN,Reinaldo,,,normal,RSSSF
+2005-0010,América-RN,Reinaldo,,,normal,RSSSF
+2005-0010,ABC,Sérgio Alves,,,normal,RSSSF
+2005-0010,ABC,Ivan,,,normal,RSSSF
+2005-0011,Alecrim,Gustavo,,,normal,RSSSF
+2005-0011,Alecrim,Joelson,,,normal,RSSSF
+2005-0011,Alecrim,Paulão,,,normal,RSSSF
+2005-0011,São Gonçalo-RN,Kanu,,,normal,RSSSF
+2005-0011,São Gonçalo-RN,Tobias,,,normal,RSSSF
+2005-0011,São Gonçalo-RN,William,,,normal,RSSSF
+2005-0011,São Gonçalo-RN,Bruno,,,normal,RSSSF
 2005-0012,Potiguar de Parnamirim,Damião,,,normal,RSSSF
 2005-0012,Potyguar Seridoense,Baiano,,,normal,RSSSF
 2005-0013,São Gonçalo-RN,Max,,,normal,RSSSF
@@ -996,6 +1019,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0015,Alecrim,Paulinho,,,normal,RSSSF
 2005-0015,Alecrim,Naldinho,,,normal,RSSSF
 2005-0016,ABC,Bruno Lourenço,,,normal,RSSSF
+2005-0017,São Gonçalo-RN,Júnior,,,normal,RSSSF
 2005-0018,América-RN,Reinaldo,,,normal,RSSSF
 2005-0018,América-RN,Reinaldo,,,normal,RSSSF
 2005-0018,América-RN,Arilson,,,normal,RSSSF
@@ -1008,6 +1032,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0020,América-RN,Reinaldo,,,normal,RSSSF
 2005-0020,América-RN,Marcelo Passos,,,normal,RSSSF
 2005-0021,América-RN,Rogério Baiano,,,normal,RSSSF
+2005-0022,Potiguar de Parnamirim,Damião,,,normal,RSSSF
 2005-0023,ABC,Ivan,,,normal,RSSSF
 2005-0023,ABC,Sérgio Alves,,,normal,RSSSF
 2005-0026,ABC,Sérgio Alves,,,normal,RSSSF
@@ -1015,7 +1040,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0027,ABC,Sérgio Alves,,,normal,RSSSF
 2005-0027,ABC,Fabiano Silva,,,normal,RSSSF
 2005-0027,ABC,Barata,,,normal,RSSSF
-2005-0029,São Gonçalo-RN,Marielson,,,normal,RSSSF
+2005-0028,São Gonçalo-RN,Marielson,,,normal,RSSSF
+2005-0029,Alecrim,Alexandre,,,normal,RSSSF
+2005-0029,Alecrim,Paulão,,,normal,RSSSF
+2005-0029,Alecrim,Luís Antônio,,,normal,RSSSF
+2005-0029,Potyguar Seridoense,Viana,,,normal,RSSSF
+2005-0029,Potyguar Seridoense,Samuel,,,normal,RSSSF
 2005-0030,Potiguar de Parnamirim,Damião,,,normal,RSSSF
 2005-0030,ABC,Barata,,,normal,RSSSF
 2005-0030,ABC,Barata,,,normal,RSSSF
@@ -1147,26 +1177,31 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0073,ABC,Barata,,,normal,RSSSF
 2005-0073,ABC,Barata,,,normal,RSSSF
 2005-0073,ABC,Sérgio Alves,,,normal,RSSSF
-2006-0001,América-RN,Leandro Sena,14,,normal,RSSSF
-2006-0001,América-RN,Claudinho Baiano,75,,normal,RSSSF
-2006-0001,América-RN,Paulinho Marília,84,,normal,RSSSF
+2006-0001,São Gonçalo-RN,Joilson,,,normal,RSSSF
+2006-0001,São Gonçalo-RN,Diego,,,normal,RSSSF
+2006-0001,Potiguar,Adeílson,,,normal,RSSSF
+2006-0001,Potiguar,Fábio Giutinni,,,normal,RSSSF
+2006-0002,América-RN,Leandro Sena,14,,normal,RSSSF
+2006-0002,América-RN,Claudinho Baiano,75,,normal,RSSSF
+2006-0002,América-RN,Paulinho Marília,84,,normal,RSSSF
 2006-0003,ABC,Barata,,,normal,RSSSF
 2006-0003,Alecrim,Chapinha,,,normal,RSSSF
 2006-0004,Potiguar de Parnamirim,Damião,,,normal,RSSSF
 2006-0004,Baraúnas,Maurício Pantera,,,normal,RSSSF
 2006-0004,Baraúnas,Luciano Paraíba,,,normal,RSSSF
-2006-0005,América-RN,Paulinho Marília,,,normal,RSSSF
-2006-0006,ABC,Barata,90,3,penalti,RSSSF
-2006-0006,Macau,Marcelinho,60,,normal,RSSSF
-2006-0007,ASSU,Marcelo,,,normal,RSSSF
-2006-0009,Baraúnas,Luciano Paraíba,18,,normal,RSSSF
-2006-0009,Baraúnas,Maurício Pantera,23,,normal,RSSSF
-2006-0009,Baraúnas,Chiquinho,53,,normal,RSSSF
-2006-0009,Baraúnas,Ely Tadeu,39,,normal,RSSSF
-2006-0009,Baraúnas,Ely Tadeu,76,,normal,RSSSF
-2006-0009,Baraúnas,William,86,,normal,RSSSF
-2006-0009,Coríntians-RN,Valério,4,,normal,RSSSF
-2006-0009,Coríntians-RN,Merica,45,,normal,RSSSF
+2006-0005,Santa Cruz-RN,Eraldo,,,normal,RSSSF
+2006-0006,América-RN,Paulinho Marília,,,normal,RSSSF
+2006-0007,ABC,Barata,90,3,penalti,RSSSF
+2006-0007,Macau,Marcelinho,60,,normal,RSSSF
+2006-0008,ASSU,Marcelo,,,normal,RSSSF
+2006-0010,Baraúnas,Luciano Paraíba,18,,normal,RSSSF
+2006-0010,Baraúnas,Maurício Pantera,23,,normal,RSSSF
+2006-0010,Baraúnas,Chiquinho,53,,normal,RSSSF
+2006-0010,Baraúnas,Ely Tadeu,39,,normal,RSSSF
+2006-0010,Baraúnas,Ely Tadeu,76,,normal,RSSSF
+2006-0010,Baraúnas,William,86,,normal,RSSSF
+2006-0010,Coríntians-RN,Valério,4,,normal,RSSSF
+2006-0010,Coríntians-RN,Merica,45,,normal,RSSSF
 2006-0011,Potiguar,Canidezinho,,,normal,RSSSF
 2006-0012,Coríntians-RN,Valério,,,normal,RSSSF
 2006-0012,Coríntians-RN,Tamboriul,,,normal,RSSSF
@@ -1181,18 +1216,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0016,Potiguar,Fábio Giuntini,,,normal,RSSSF
 2006-0016,Baraúnas,Eliomar,,,normal,RSSSF
 2006-0016,Baraúnas,Luciano Paraíba,,,normal,RSSSF
-2006-0017,Potiguar de Parnamirim,Clayton Maranhense,,,normal,RSSSF
-2006-0017,Potiguar de Parnamirim,Didi,,,normal,RSSSF
-2006-0018,São Gonçalo-RN,Piuba,,,normal,RSSSF
-2006-0019,Potyguar Seridoense,Nino Potiguar,,,normal,RSSSF
-2006-0019,Coríntians-RN,Valério,,,normal,RSSSF
-2006-0019,Coríntians-RN,Valério,,,normal,RSSSF
-2006-0019,Coríntians-RN,Valério,,,normal,RSSSF
-2006-0020,ASSU,Marcelo,,,normal,RSSSF
-2006-0020,Baraúnas,Luciano Paraíba,,,normal,RSSSF
-2006-0020,Baraúnas,Luciano Paraíba,,,normal,RSSSF
-2006-0020,Baraúnas,Cícero Ramalho,,,normal,RSSSF
-2006-0021,Potiguar,Fábio Giuntini,,,normal,RSSSF
+2006-0017,São Gonçalo-RN,Da Silva,,,normal,RSSSF
+2006-0017,São Gonçalo-RN,Da Silva,,,normal,RSSSF
+2006-0017,São Gonçalo-RN,Eudes,,,normal,RSSSF
+2006-0018,Potiguar de Parnamirim,Clayton Maranhense,,,normal,RSSSF
+2006-0018,Potiguar de Parnamirim,Didi,,,normal,RSSSF
+2006-0019,São Gonçalo-RN,Piuba,,,normal,RSSSF
+2006-0020,Potyguar Seridoense,Nino Potiguar,,,normal,RSSSF
+2006-0020,Coríntians-RN,Valério,,,normal,RSSSF
+2006-0020,Coríntians-RN,Valério,,,normal,RSSSF
+2006-0020,Coríntians-RN,Valério,,,normal,RSSSF
+2006-0021,ASSU,Marcelo,,,normal,RSSSF
+2006-0021,Baraúnas,Luciano Paraíba,,,normal,RSSSF
+2006-0021,Baraúnas,Luciano Paraíba,,,normal,RSSSF
+2006-0021,Baraúnas,Cícero Ramalho,,,normal,RSSSF
+2006-0022,Potiguar,Fábio Giuntini,,,normal,RSSSF
 2006-0024,América-RN,Adílson,,,normal,RSSSF
 2006-0024,América-RN,Xuxa,,,normal,RSSSF
 2006-0026,ASSU,Carlos Mota,,,normal,RSSSF
@@ -1303,17 +1341,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0069,Coríntians-RN,Tiago,,,normal,RSSSF
 2006-0069,América-RN,Roni,,,normal,RSSSF
 2006-0069,América-RN,Renatinho,,,normal,RSSSF
-2006-0071,Potiguar,Paloma,,,normal,RSSSF
-2006-0071,Potiguar,Paloma,,,normal,RSSSF
-2006-0071,Potiguar,Gustavo Dourado,,,normal,RSSSF
-2006-0071,Potiguar,Niel,,,normal,RSSSF
-2006-0072,Alecrim,Torona,,,normal,RSSSF
-2006-0073,Potiguar,Fabio Giuntini,,,normal,RSSSF
-2006-0073,Santa Cruz-RN,Didi,,,normal,RSSSF
-2006-0074,ASSU,Lanzinho,,,normal,RSSSF
-2006-0074,ABC,Marcelo Rocha,,,normal,RSSSF
-2006-0075,Baraúnas,Luciano Paraíba,,,normal,RSSSF
-2006-0075,São Gonçalo-RN,Mariozam,,,normal,RSSSF
+2006-0070,Potiguar,Paloma,,,normal,RSSSF
+2006-0070,Potiguar,Paloma,,,normal,RSSSF
+2006-0070,Potiguar,Gustavo Dourado,,,normal,RSSSF
+2006-0070,Potiguar,Niel,,,normal,RSSSF
+2006-0071,Alecrim,Torona,,,normal,RSSSF
+2006-0072,Potiguar,Fabio Giuntini,,,normal,RSSSF
+2006-0072,Santa Cruz-RN,Didi,,,normal,RSSSF
+2006-0073,ASSU,Lanzinho,,,normal,RSSSF
+2006-0073,ABC,Marcelo Rocha,,,normal,RSSSF
+2006-0074,Baraúnas,Luciano Paraíba,,,normal,RSSSF
+2006-0074,São Gonçalo-RN,Mariozam,,,normal,RSSSF
+2006-0075,São Gonçalo-RN,Sérgio Alves,84,,normal,RSSSF
+2006-0075,Baraúnas,Maurício Pantera,65,,normal,RSSSF
 2006-0076,América-RN,Adilson,72,,normal,RSSSF
 2006-0077,Santa Cruz-RN,Negreti,,,normal,RSSSF
 2006-0077,Santa Cruz-RN,Negreti,,,normal,RSSSF
@@ -1755,6 +1795,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0085,ASSU,Leandro Mineiro,,,normal,RSSSF
 2009-0085,ASSU,Jéferson,,,normal,RSSSF
 2009-0085,Potyguar Seridoense,Leandro Macaxeira,19,,falta,RSSSF
+2009-0087,Potyguar Seridoense,Thiago,68,,normal,RSSSF
 2009-0088,ASSU,Luciano Paraíba,,,normal,RSSSF
 2009-0088,ASSU,Luciano Paraíba,,,normal,RSSSF
 2009-0088,ASSU,Marcelo Açuense,,,normal,RSSSF
@@ -1837,6 +1878,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0114,Santa Cruz-RN,Nino,77,,normal,RSSSF
 2013-0114,Potiguar,Paulinho,58,,normal,RSSSF
 2013-0114,Potiguar,Paulinho,81,,normal,RSSSF
+2013-0116,Potiguar,Radames,46,,normal,RSSSF
+2013-0116,Potiguar,Radames,90,1,normal,RSSSF
+2013-0116,América-RN,Tiago Adan,72,,normal,RSSSF
 2013-0117,Potiguar,Daniel,14,,normal,RSSSF
 2013-0117,Potiguar,Paulinho,24,,normal,RSSSF
 2013-0117,América-RN,Índio,4,,normal,RSSSF
@@ -2198,13 +2242,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0053,Baraúnas,Capacete,35,,normal,RSSSF
 2017-0053,Baraúnas,Ítalo,83,,normal,RSSSF
 2017-0054,ASSU,Romeu,65,,normal,RSSSF
-2017-0056,Potiguar,Sabão,17,,normal,RSSSF
-2017-0056,Potiguar,Hugo,87,,normal,RSSSF
-2017-0057,ABC,Marques,73,,normal,RSSSF
-2017-0057,ABC,Gegê,89,,normal,RSSSF
-2017-0057,Alecrim,Léo Bahia,58,,normal,RSSSF
-2017-0058,América-RN,Daniel Morais,70,,normal,RSSSF
-2017-0058,América-RN,Daniel Morais,72,,penalti,RSSSF
+2017-0055,Potiguar,Sabão,17,,normal,RSSSF
+2017-0055,Potiguar,Hugo,87,,normal,RSSSF
+2017-0056,ABC,Marques,73,,normal,RSSSF
+2017-0056,ABC,Gegê,89,,normal,RSSSF
+2017-0056,Alecrim,Léo Bahia,58,,normal,RSSSF
+2017-0057,América-RN,Daniel Morais,70,,normal,RSSSF
+2017-0057,América-RN,Daniel Morais,72,,penalti,RSSSF
+2017-0058,Baraúnas,Beleu,50,,normal,RSSSF
+2017-0058,Baraúnas,Beleu,71,,normal,RSSSF
+2017-0058,Baraúnas,Ítalo,60,,normal,RSSSF
+2017-0058,Globo FC,Gláucio,27,,normal,RSSSF
 2017-0059,ABC,Joseph,67,,contra,RSSSF
 2017-0059,ABC,Nando,30,,normal,RSSSF
 2017-0059,ABC,Gegê,55,,normal,RSSSF

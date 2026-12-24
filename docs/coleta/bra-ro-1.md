@@ -70,11 +70,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1989 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1990 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1991 | RSSSF + ogol | 9 | 74 (74) | 147 | 0 | 1 / 2 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1992 | RSSSF | 11 | 109 (0) | 282 | 0 | 4 / 2 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1993 | RSSSF | 11 | 106 (0) | 249 | 0 | 8 / 2 | SE Ariquemes | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1994 | RSSSF | 7 | 53 (0) | 104 | 0 | 3 / 2 | SE Ariquemes | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1995 | RSSSF | 7 | 53 (0) | 133 | 0 | 1 / 2 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1996 | RSSSF | 5 | 18 (0) | 43 | 0 | 1 / 2 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1992 | RSSSF | 11 | 112 (0) | 282 | 0 | 6 / 0 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1993 | RSSSF | 11 | 107 (0) | 249 | 0 | 10 / 0 | SE Ariquemes | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1994 | RSSSF | 7 | 54 (0) | 104 | 0 | 5 / 0 | SE Ariquemes | RSSSF (classificação geral publicada) |
+| 1995 | RSSSF | 7 | 54 (0) | 133 | 0 | 3 / 0 | Ji-Paraná | RSSSF (classificação geral publicada) |
+| 1996 | RSSSF | 5 | 20 (0) | 43 | 0 | 3 / 0 | Ji-Paraná | RSSSF (classificação geral publicada) |
 | 1997 | RSSSF | 6 | 18 (0) | 51 | 0 | 2 / 0 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 4 | 13 (0) | 44 | 0 | 2 / 0 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 9 | 38 (0) | 107 | 0 | 1 / 1 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -85,7 +85,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2004 | RSSSF | 8 | 38 (0) | 137 | 0 | 2 / 1 | União Cacoalense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF | 7 | 47 (0) | 169 | 163 | 0 / 1 | Vilhena | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF | 7 | 48 (0) | 177 | 21 | 0 / 1 | Ulbra-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 7 | 48 (48) | 152 | 0 | 3 / 0 | Ulbra-RO | RSSSF (classificação geral publicada) |
+| 2007 | RSSSF + ogol | 7 | 48 (48) | 155 | 0 | 2 / 1 | Ulbra-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 8 | 62 (62) | 164 | 0 | 3 / 0 | Ulbra-RO | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 8 | 62 (62) | 255 | 0 | 3 / 0 | Vilhena | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 8 | 62 (62) | 224 | 147 | 0 / 2 | Vilhena | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -344,48 +344,24 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1992
 
-- tabela publicada x jogos — 2º Turno / Grupo Azul: Colorado (Pimenta Bueno) tabela [10, 4, 1, 5, 11, 13] jogos [9, 3, 1, 5, 11, 13] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno / Grupo Azul: União Cacoalense tabela [10, 4, 1, 5, 10, 13] jogos [9, 3, 1, 5, 10, 13] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno / Grupo Azul: Operário-RO tabela [10, 3, 2, 5, 10, 15] jogos [8, 2, 2, 4, 10, 15] — a tabela conta 10 jogos e as fontes trazem 8
-- tabela publicada x jogos — 2º Turno / Grupo Azul: Pinheiros-RO tabela [10, 2, 2, 6, 5, 9] jogos [8, 2, 2, 4, 5, 9] — a tabela conta 10 jogos e as fontes trazem 8
-- tabela publicada x jogos — Fase final / -: União Cacoalense tabela [22, 8, 6, 8, 20, 26] jogos [21, 7, 6, 8, 20, 26] — a tabela conta 22 jogos e as fontes trazem 21
-- tabela publicada x jogos — Fase final / -: Pinheiros-RO tabela [20, 5, 7, 8, 17, 19] jogos [18, 5, 7, 6, 17, 19] — a tabela conta 20 jogos e as fontes trazem 18
-- tabela publicada x jogos — Fase final / -: Colorado (Pimenta Bueno) tabela [20, 6, 4, 10, 23, 26] jogos [19, 5, 4, 10, 23, 26] — a tabela conta 20 jogos e as fontes trazem 19
-- tabela publicada x jogos — Fase final / -: Operário-RO tabela [20, 3, 5, 12, 15, 37] jogos [18, 2, 5, 11, 15, 37] — a tabela conta 20 jogos e as fontes trazem 18
 - vice pela Wikipédia: Grêmio (Espigão do Oeste) (Grêmio (Espigão do Oeste): Wikipédia e Futebol Nacional ("Grêmio Esportivo"); o 2º da soma dos jogos é o VEC)
 
 ### 1993
 
-- tabela publicada x jogos — 2º Turno - Segunda fase / Grupo Principal: Pimentense tabela [8, 4, 2, 2, 12, 10] jogos [7, 3, 2, 2, 12, 10] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — 2º Turno - Segunda fase / Grupo Principal: Vilhena tabela [8, 0, 1, 7, 2, 17] jogos [7, 0, 1, 6, 2, 17] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — Fase final / -: Pimentense tabela [20, 9, 5, 6, 29, 21] jogos [19, 8, 5, 6, 29, 21] — a tabela conta 20 jogos e as fontes trazem 19
-- tabela publicada x jogos — Fase final / -: Vilhena tabela [18, 8, 2, 8, 29, 26] jogos [17, 8, 2, 7, 29, 26] — a tabela conta 18 jogos e as fontes trazem 17
 - campeão pela lista oficial, SE Ariquemes; o 1º pela soma dos jogos da última fase é Porto Velho FC (desempate, jogo extra ou pontos tirados fora de campo)
 - vice pela Wikipédia: Porto Velho FC (Porto Velho FC: Wikipédia e Futebol Nacional; o 2º da soma dos jogos é o Grêmio)
 
 ### 1994
 
-- tabela publicada x jogos — Fase final / -: Flamengo-RO tabela [6, 2, 2, 2, 4, 6] jogos [5, 1, 2, 2, 4, 6] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — Fase final / -: Pimentense tabela [6, 0, 2, 4, 0, 10] jogos [5, 0, 2, 3, 0, 10] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — Fase final / -: Flamengo-RO tabela [18, 9, 4, 5, 19, 16] jogos [17, 8, 4, 5, 19, 16] — a tabela conta 18 jogos e as fontes trazem 17
-- tabela publicada x jogos — Fase final / -: Pimentense tabela [18, 6, 3, 9, 11, 22] jogos [17, 6, 3, 8, 11, 22] — a tabela conta 18 jogos e as fontes trazem 17
+- sem ocorrências
 
 ### 1995
 
-- tabela publicada x jogos — Fase final / -: SE Ariquemes tabela [6, 3, 2, 1, 8, 6] jogos [5, 2, 2, 1, 8, 6] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — Fase final / -: Jaru FC tabela [6, 0, 1, 5, 4, 14] jogos [5, 0, 1, 4, 4, 14] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — Fase final / -: SE Ariquemes tabela [18, 8, 5, 5, 21, 18] jogos [17, 7, 5, 5, 21, 18] — a tabela conta 18 jogos e as fontes trazem 17
-- tabela publicada x jogos — Fase final / -: Jaru FC tabela [18, 4, 5, 9, 12, 23] jogos [17, 4, 5, 8, 12, 23] — a tabela conta 18 jogos e as fontes trazem 17
 - 6 jogos do Esportiva ficam de fora: a Sociedade Esportiva Rondoniense foi desclassificada depois de não comparecer ao 2º jogo contra o Jaru, e todos os seus jogos foram anulados (nota da página; a tabela não os conta)
+- vice pela Wikipédia: Pinheiros-RO (Wikipédia e a classificação final da página (Pinheiros); o 2º da tabela da fase final é o Ariquemes)
 
 ### 1996
 
-- tabela publicada x jogos — Segunda fase / -: Grêmio (Espigão do Oeste) tabela [4, 2, 0, 2, 5, 4] jogos [3, 2, 0, 1, 5, 4] — a tabela conta 4 jogos e as fontes trazem 3
-- tabela publicada x jogos — Segunda fase / -: Ariquemes AC tabela [4, 2, 0, 2, 0, 2] jogos [2, 0, 0, 2, 0, 2] — a tabela conta 4 jogos e as fontes trazem 2
-- tabela publicada x jogos — Segunda fase / -: União Cacoalense tabela [4, 0, 1, 3, 3, 6] jogos [3, 0, 1, 2, 3, 6] — a tabela conta 4 jogos e as fontes trazem 3
-- tabela publicada x jogos — Fase final / -: Grêmio (Espigão do Oeste) tabela [8, 3, 1, 4, 9, 8] jogos [7, 3, 1, 3, 9, 8] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — Fase final / -: Ariquemes AC tabela [8, 2, 3, 3, 2, 5] jogos [6, 0, 3, 3, 2, 5] — a tabela conta 8 jogos e as fontes trazem 6
-- tabela publicada x jogos — Fase final / -: União Cacoalense tabela [8, 1, 2, 5, 9, 16] jogos [7, 1, 2, 4, 9, 16] — a tabela conta 8 jogos e as fontes trazem 7
 - vice pela Wikipédia: Cruzeiro-RO (Cruzeiro: Wikipédia e a classificação final da página da RSSSF (o Futebol Nacional dá o Ariquemes AC); o 2º da soma dos jogos é o Grêmio)
 
 ### 1997
@@ -478,12 +454,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2007
 
+- tabela publicada x jogos — Fase final / -: Ulbra-RO tabela [16, 8, 7, 1, 27, 12] jogos [16, 8, 7, 1, 29, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: Jaruense tabela [16, 9, 3, 4, 38, 14] jogos [16, 9, 3, 4, 39, 16] — placar diverge entre RSSSF e ogol em Jaruense x Ji-Paraná (0-0 x 1-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - placar diferente no ogol — Jaruense x Ji-Paraná (2007-03-18): RSSSF 0-0, ogol 1-1; fica o da RSSSF
 - placar diferente no ogol — Jaruense x Pimentense (2007-04-19): RSSSF 6-1, ogol 3-0; fica o da RSSSF
 - placar diferente no ogol — União Cacoalense x Genus (2007-04-19): RSSSF 4-1, ogol 4-0; fica o da RSSSF
-- placar diferente no ogol — Ulbra-RO x Jaruense (2007-06-03): RSSSF 3-2, ogol 5-3; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Ulbra-RO x Vilhena, ogol 2007-04-20); fica a do ogol
-- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Ulbra-RO
 
 ### 2008
 
@@ -506,7 +482,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2011
 
 - placar diferente no ogol — Genus x Rolim de Moura (2011-04-30): RSSSF 4-2, ogol 4-1; fica o da RSSSF
-- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Espigão
 
 ### 2012
 
@@ -602,7 +577,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Final / -: Real Ariquemes tabela [10, 7, 2, 1, 13, 2] jogos [10, 7, 2, 1, 14, 3] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Final / -: Rondoniense tabela [6, 2, 1, 3, 7, 7] jogos [6, 2, 1, 3, 8, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Final / -: Genus tabela [6, 0, 0, 6, 2, 17] jogos [6, 0, 0, 6, 2, 18] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Gazin Porto Velho EC
 
 ### 2022
 

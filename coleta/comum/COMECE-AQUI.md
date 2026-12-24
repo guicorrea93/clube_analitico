@@ -9,7 +9,8 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; páginas do Internet Archive conferidas com o site; seção 3, item 1).
+Última atualização: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; páginas do Internet Archive conferidas com o site; revisão de 23/12, itens 1 e 4 (linhas não lidas, pênaltis e
+prorrogação; seção 6, "Linhas que o leitor não lê"); seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
 - tudo o que o pacote tem;
@@ -1001,6 +1002,43 @@ herdada do jogo de cima).
 - **Sobras no cadastro comum:** rodadas intermediárias podem deixar entradas sem uso em `clubes_ogol.json`. Antes do
   commit, compare com o `clubes.csv` do pacote e tire as que sobraram; nenhum nome já existente pode mudar sem o ok do
   Guilherme (as trocas de 04/12 estão na seção 6, "Revisão de 03/12").
+
+**Linhas que o leitor não lê (revisão de 23/12, itens 1 e 4)**
+
+O leitor comum guarda em `rsssf.NAO_LIDOS` toda linha com cara de jogo que ele não leu: placar, W.O., "won", "bt" ou
+"awd". Os 27 `rsssf_<uf>1.ler` chamam `rsssf.parar_se_perdeu`, e a coleta **para** se sobrar alguma. Nos anos de
+`FUTEBOL_NACIONAL` a parada não vale, porque ali a página não é a fonte. Há três saídas, e a linha nunca pode sumir calada:
+- **ler a linha:** com uma regra comum ou uma correção em `_POR_PAGINA`;
+- **marcar a linha:** em `NAO_E_JOGO` de cada `rsssf_<uf>1.py` (`{página: [(padrão, motivo)]}`), com o motivo (súmula
+  repetida, frase, torneio à parte, jogo que vem do ogol e foi conferido no pacote);
+- **deixar sem marcar:** a linha que repete jogos já lidos e as frases do texto não param.
+
+O que o leitor comum passou a ler, ligado por `rsssf.RESULTADO_SEM_PLACAR = True` em todos os estaduais menos SP e RJ:
+- **Resultado sem placar:**
+  - "A - B [X won]" e "(X venceu)" viram `awd`, com "score unknown; victory awarded to X" (o modelo do Mineiro).
+  - "[X won the points]" e "won by WO" viram o W.O. do X.
+  - "[Tie]", "[match was a draw]" e "X drew Y" viram `emp` (empate de placar desconhecido, como na África, RC5-084). Ele
+    conta como empate sem gols em `campanha()` e fica `emp` no pacote.
+  - "A bt B" vira `awd`.
+- **Grafias de W.O.:**
+  - "W0-0", "0-W0", "WO x 0" e "WOx0" passam a ser lidas.
+  - "X WO Y" e "X wo Y" dão a vitória a X (Potiguar e Baiano).
+- **Regra do algarismo:** "1-WO" e "WO-1" dão a vitória ao lado do 1; "0-WO" e "WO-0", ao lado do WO (o RJ tem a regra
+  dele, abaixo).
+- **Texto depois do visitante:** "Att: preliminary...", "played in...", o estádio ou " - Cidade" vão para a nota. Isso não
+  vale quando o texto mexe no resultado (pontos, anulação, W.O., pênaltis) ou traz outro jogo ao lado.
+- **Pênaltis e prorrogação entre parênteses:**
+  - "(pen. 5-6)", "(pks 6-7)", "(4-2 pen)", "3-5 pen", "P.K.: 2-3" e o "P.K." na linha de baixo viram "[pen 5-6]".
+  - "(aet 1-0)" e "(1-0 aet)" viram "[aet 1-0]". Os gols da prorrogação são somados ao placar pelo `_somar_prorrogacao`
+    de cada estado: "Ulbra 3-2 Jaruense (aet 2-1)" só fecha assim.
+- **Desempate na linha do título:** "Tie-Break Match: CSA 1-0 CRB" vai para a linha de baixo.
+- **Resultado marcado como duvidoso:** "[?]" sem pontos dados não vira jogo (PA 1908: a tabela da página não conta).
+
+No Carioca, o "WO" marca quem faltou ("Flamengo 0-WO Bangu" / "O Bangu não compareceu"):
+- `_wo_quem_faltou` lê a frase de baixo em 1907 e 1912; nos outros anos, os W.O. vêm do Futebol Nacional (D-59 A).
+- `rsssf.NOTA_EM_COLUNA` devolve à linha certa a nota que continua à direita dos jogos de baixo (antes, os jogos sumiam
+  dentro dela).
+- `rsssf.PONTOS_NA_NOTA` transforma "match awarded as win of X" e "points awarded to X" em vitória sem gols de X (D-15).
 
 ## 7. Decisões do Guilherme já tomadas
 

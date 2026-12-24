@@ -28,7 +28,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1924 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1925 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1926 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1927 | RSSSF | 7 | 19 (0) | 85 | 2 | 0 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1927 | RSSSF | 7 | 21 (0) | 85 | 2 | 0 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1928 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1929 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1930 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -38,7 +38,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1937 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1938 | RSSSF | 6 | 31 (0) | 128 | 7 | 0 / 3 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1939 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1940 | RSSSF | 6 | 25 (0) | 132 | 0 | 0 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1940 | RSSSF | 6 | 26 (0) | 134 | 0 | 1 / 1 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1941 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1942 | RSSSF | 4 | 18 (0) | 94 | 0 | 1 / 0 | CSA | RSSSF (classificação geral publicada) |
 | 1944 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -70,7 +70,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1970 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1971 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1972 | RSSSF | 8 | 76 (0) | 248 | 0 | 4 / 0 | CRB | RSSSF (classificação geral publicada) |
-| 1973 | RSSSF | 9 | 85 (0) | 212 | 0 | 2 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1973 | RSSSF | 9 | 86 (0) | 213 | 0 | 1 / 1 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1975 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1976 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -80,12 +80,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1980 | RSSSF | 8 | 114 (0) | 282 | 1 | 7 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1982 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1983 | RSSSF | 9 | 126 (0) | 327 | 0 | 3 / 4 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF | 9 | 127 (0) | 331 | 0 | 3 / 4 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1984 | RSSSF | 8 | 33 (0) | 66 | 0 | 1 / 1 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 | RSSSF | 8 | 15 (0) | 27 | 0 | 0 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 | RSSSF | 8 | 74 (0) | 153 | 0 | 6 / 4 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1987 | RSSSF | 10 | 146 (0) | 315 | 0 | 3 / 3 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF | 10 | 204 (0) | 433 | 0 | 0 / 4 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1987 | RSSSF | 10 | 148 (0) | 317 | 0 | 3 / 3 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF | 10 | 205 (0) | 433 | 0 | 0 / 4 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1990 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1991 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -110,7 +110,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2010 | RSSSF + ogol | 10 | 98 (98) | 303 | 0 | 3 / 0 | Murici | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 10 | 98 (98) | 300 | 26 | 2 / 0 | ASA | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 10 | 104 (104) | 313 | 3 | 4 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 10 | 104 (92) | 290 | 287 | 4 / 3 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 10 | 104 (92) | 292 | 292 | 4 / 3 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 10 | 90 (90) | 230 | 73 | 1 / 0 | Coruripe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 9 | 73 (73) | 172 | 152 | 1 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 10 | 83 (83) | 206 | 201 | 4 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -165,14 +165,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1927
 
-- tabela publicada x jogos — Fase única / -: CRB tabela [6, 6, 0, 0, 20, 1] jogos [5, 4, 1, 0, 20, 1] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — Fase única / -: Tiradentes-AL tabela [6, 2, 1, 3, 4, 23] jogos [5, 1, 1, 3, 4, 23] — a tabela conta 6 jogos e as fontes trazem 5
+- tabela publicada x jogos — Fase única / -: CRB tabela [6, 6, 0, 0, 20, 1] jogos [6, 5, 1, 0, 20, 1] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: Uruguai tabela [6, 0, 2, 4, 5, 14] jogos [6, 0, 3, 3, 5, 14] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Flamengo-AL tabela [6, 0, 1, 5, 5, 17] jogos [4, 0, 1, 3, 5, 17] — a tabela conta 6 jogos e as fontes trazem 4
-- tabela publicada x jogos — Fase única / -: CRB tabela [6, 6, 0, 0, 20, 1] jogos [5, 4, 1, 0, 20, 1] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — Fase única / -: Tiradentes-AL tabela [6, 2, 1, 3, 4, 23] jogos [5, 1, 1, 3, 4, 23] — a tabela conta 6 jogos e as fontes trazem 5
+- tabela publicada x jogos — Fase única / -: CRB tabela [6, 6, 0, 0, 20, 1] jogos [6, 5, 1, 0, 20, 1] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: Uruguai tabela [6, 0, 2, 4, 5, 14] jogos [6, 0, 3, 3, 5, 14] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Flamengo-AL tabela [6, 0, 1, 5, 5, 17] jogos [4, 0, 1, 3, 5, 17] — a tabela conta 6 jogos e as fontes trazem 4
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Barroso
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CRB
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CSA
@@ -187,7 +183,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Tiradentes — clube que o ogol não tem; entra só pela RSSSF
 - Uruguai — clube que o ogol não tem; entra só pela RSSSF
 - Vera Cruz — clube que o ogol não tem; entra só pela RSSSF
-- campeão pela lista oficial, CRB; o 1º pela soma dos jogos da última fase é CSA (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1928
 
@@ -243,10 +238,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1940
 
-- tabela publicada x jogos — 1º Turno / -: Barroso tabela [5, 2, 0, 3, 7, 12] jogos [5, 1, 0, 4, 5, 12] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 1º Turno / -: Santa Cruz-AL tabela [5, 0, 2, 3, 8, 20] jogos [5, 1, 2, 2, 8, 18] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Nordeste tabela [5, 1, 3, 1, 13, 15] jogos [4, 0, 3, 1, 11, 15] — a tabela conta 5 jogos e as fontes trazem 4
-- tabela publicada x jogos — 2º Turno / -: Barroso tabela [3, 0, 0, 3, 0, 7] jogos [2, 0, 0, 2, 0, 5] — a tabela conta 3 jogos e as fontes trazem 2
+- tabela publicada x jogos — 1º Turno / -: Barroso tabela [5, 2, 0, 3, 7, 12] jogos [5, 2, 0, 3, 5, 12] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 1º Turno / -: Santa Cruz-AL tabela [5, 0, 2, 3, 8, 20] jogos [5, 0, 2, 3, 8, 18] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Barroso
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CRB
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CSA
@@ -422,6 +415,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1973
 
+- tabela publicada x jogos — 3º Turno / -: CSA tabela [6, 3, 3, 0, 12, 6] jogos [7, 4, 3, 0, 13, 6] — a tabela conta 6 jogos e as fontes trazem 7
+- tabela publicada x jogos — 3º Turno / -: CRB tabela [6, 3, 3, 0, 10, 4] jogos [7, 3, 3, 1, 10, 5] — a tabela conta 6 jogos e as fontes trazem 7
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): ASA
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CRB
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CSA
@@ -507,18 +502,19 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Fase final / -: CRB tabela [3, 3, 0, 0, 4, 0] jogos [9, 7, 2, 0, 17, 4] — a tabela conta 3 jogos e as fontes trazem 9
 - tabela publicada x jogos — Fase final / -: CSE tabela [3, 1, 1, 1, 3, 2] jogos [9, 1, 4, 4, 7, 12] — a tabela conta 3 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: ASA tabela [3, 0, 2, 1, 1, 3] jogos [8, 1, 4, 3, 7, 14] — a tabela conta 3 jogos e as fontes trazem 8
-- tabela publicada x jogos — Fase final / -: CSA tabela [3, 0, 1, 2, 0, 3] jogos [8, 1, 4, 3, 5, 6] — a tabela conta 3 jogos e as fontes trazem 8
+- tabela publicada x jogos — Fase final / -: ASA tabela [3, 0, 2, 1, 1, 3] jogos [9, 1, 4, 4, 7, 14] — a tabela conta 3 jogos e as fontes trazem 9
+- tabela publicada x jogos — Fase final / -: CSA tabela [3, 0, 1, 2, 0, 3] jogos [9, 2, 4, 3, 5, 6] — a tabela conta 3 jogos e as fontes trazem 9
 - tabela publicada x jogos — Fase final / -: CRB tabela [3, 2, 1, 0, 7, 2] jogos [9, 7, 2, 0, 17, 4] — a tabela conta 3 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: CSA tabela [3, 1, 1, 1, 1, 2] jogos [8, 1, 4, 3, 5, 6] — a tabela conta 3 jogos e as fontes trazem 8
-- tabela publicada x jogos — Fase final / -: ASA tabela [3, 1, 1, 1, 3, 3] jogos [8, 1, 4, 3, 7, 14] — a tabela conta 3 jogos e as fontes trazem 8
+- tabela publicada x jogos — Fase final / -: CSA tabela [3, 1, 1, 1, 1, 2] jogos [9, 2, 4, 3, 5, 6] — a tabela conta 3 jogos e as fontes trazem 9
+- tabela publicada x jogos — Fase final / -: ASA tabela [3, 1, 1, 1, 3, 3] jogos [9, 1, 4, 4, 7, 14] — a tabela conta 3 jogos e as fontes trazem 9
 - tabela publicada x jogos — Fase final / -: CSE tabela [3, 0, 1, 2, 0, 4] jogos [9, 1, 4, 4, 7, 12] — a tabela conta 3 jogos e as fontes trazem 9
 - tabela publicada x jogos — Fase final / -: CRB tabela [3, 2, 1, 0, 6, 2] jogos [9, 7, 2, 0, 17, 4] — a tabela conta 3 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: CSA tabela [3, 1, 2, 0, 5, 1] jogos [8, 1, 4, 3, 5, 6] — a tabela conta 3 jogos e as fontes trazem 8
+- tabela publicada x jogos — Fase final / -: CSA tabela [3, 1, 2, 0, 5, 1] jogos [9, 2, 4, 3, 5, 6] — a tabela conta 3 jogos e as fontes trazem 9
 - tabela publicada x jogos — Fase final / -: CSE tabela [3, 0, 2, 1, 4, 6] jogos [9, 1, 4, 4, 7, 12] — a tabela conta 3 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: ASA tabela [3, 0, 1, 2, 3, 9] jogos [8, 1, 4, 3, 7, 14] — a tabela conta 3 jogos e as fontes trazem 8
-- tabela publicada x jogos — Fase final / -: CSA tabela [34, 15, 12, 7, 67, 22] jogos [33, 14, 12, 7, 66, 22] — a tabela conta 34 jogos e as fontes trazem 33
-- tabela publicada x jogos — Fase final / -: ASA tabela [33, 15, 11, 7, 58, 38] jogos [32, 15, 11, 6, 58, 37] — a tabela conta 33 jogos e as fontes trazem 32
+- tabela publicada x jogos — Fase final / -: ASA tabela [3, 0, 1, 2, 3, 9] jogos [9, 1, 4, 4, 7, 14] — a tabela conta 3 jogos e as fontes trazem 9
+- tabela publicada x jogos — Fase final / -: CRB tabela [34, 24, 8, 2, 71, 14] jogos [34, 25, 7, 2, 74, 15] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: CSA tabela [34, 15, 12, 7, 67, 22] jogos [34, 15, 11, 8, 67, 25] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: ASA tabela [33, 15, 11, 7, 58, 38] jogos [33, 15, 11, 7, 58, 37] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): ASA
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CRB
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CSA
@@ -535,7 +531,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-AL)
 - Penedense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Penedense)
 - São Sebastião — clube que o ogol não tem; entra só pela RSSSF
-- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, CRB
 
 ### 1984
 
@@ -612,15 +607,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — 1º Turno / -: CSE tabela [9, 4, 2, 3, 9, 10] jogos [8, 3, 2, 3, 9, 10] — a tabela conta 9 jogos e as fontes trazem 8
 - tabela publicada x jogos — 1º Turno / -: Comercial-AL tabela [9, 2, 1, 6, 12, 13] jogos [8, 2, 1, 5, 12, 13] — a tabela conta 9 jogos e as fontes trazem 8
-- tabela publicada x jogos — 2º Turno - Final / -: CRB tabela [18, 6, 9, 3, 20, 14] jogos [38, 20, 11, 7, 52, 28] — a tabela conta 18 jogos e as fontes trazem 38
+- tabela publicada x jogos — 2º Turno - Final / -: CRB tabela [18, 6, 9, 3, 20, 14] jogos [39, 20, 12, 7, 52, 28] — a tabela conta 18 jogos e as fontes trazem 39
 - tabela publicada x jogos — 2º Turno - Final / -: CSA tabela [18, 6, 9, 3, 17, 14] jogos [34, 10, 15, 9, 24, 24] — a tabela conta 18 jogos e as fontes trazem 34
 - tabela publicada x jogos — 2º Turno - Final / -: Penedense tabela [18, 6, 7, 5, 18, 18] jogos [33, 8, 8, 17, 29, 49] — a tabela conta 18 jogos e as fontes trazem 33
-- tabela publicada x jogos — 2º Turno - Final / -: CSE tabela [18, 6, 7, 5, 16, 17] jogos [37, 14, 13, 10, 36, 29] — a tabela conta 18 jogos e as fontes trazem 37
+- tabela publicada x jogos — 2º Turno - Final / -: CSE tabela [18, 6, 7, 5, 16, 17] jogos [38, 14, 14, 10, 37, 30] — a tabela conta 18 jogos e as fontes trazem 38
 - tabela publicada x jogos — 2º Turno - Final / -: Comercial-AL tabela [18, 7, 4, 7, 23, 21] jogos [32, 10, 8, 14, 38, 43] — a tabela conta 18 jogos e as fontes trazem 32
 - tabela publicada x jogos — 2º Turno - Final / -: Capelense-AL tabela [18, 5, 8, 5, 20, 18] jogos [24, 5, 11, 8, 22, 27] — a tabela conta 18 jogos e as fontes trazem 24
-- tabela publicada x jogos — 1º Turno / -: CRB tabela [10, 8, 0, 2, 15, 5] jogos [38, 20, 11, 7, 52, 28] — a tabela conta 10 jogos e as fontes trazem 38
-- tabela publicada x jogos — 1º Turno / -: ASA tabela [10, 4, 3, 3, 16, 13] jogos [40, 22, 12, 6, 65, 33] — a tabela conta 10 jogos e as fontes trazem 40
-- tabela publicada x jogos — 1º Turno / -: CSE tabela [10, 4, 3, 3, 9, 7] jogos [37, 14, 13, 10, 36, 29] — a tabela conta 10 jogos e as fontes trazem 37
+- tabela publicada x jogos — 1º Turno / -: CRB tabela [10, 8, 0, 2, 15, 5] jogos [39, 20, 12, 7, 52, 28] — a tabela conta 10 jogos e as fontes trazem 39
+- tabela publicada x jogos — 1º Turno / -: ASA tabela [10, 4, 3, 3, 16, 13] jogos [42, 22, 14, 6, 66, 34] — a tabela conta 10 jogos e as fontes trazem 42
+- tabela publicada x jogos — 1º Turno / -: CSE tabela [10, 4, 3, 3, 9, 7] jogos [38, 14, 14, 10, 37, 30] — a tabela conta 10 jogos e as fontes trazem 38
 - tabela publicada x jogos — 1º Turno / -: CSA tabela [10, 3, 3, 4, 6, 7] jogos [34, 10, 15, 9, 24, 24] — a tabela conta 10 jogos e as fontes trazem 34
 - tabela publicada x jogos — 1º Turno / -: Comercial-AL tabela [9, 2, 3, 4, 7, 10] jogos [32, 10, 8, 14, 38, 43] — a tabela conta 9 jogos e as fontes trazem 32
 - tabela publicada x jogos — 1º Turno / -: Penedense tabela [9, 2, 0, 7, 7, 18] jogos [33, 8, 8, 17, 29, 49] — a tabela conta 9 jogos e as fontes trazem 33
@@ -649,12 +644,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / -: Penedense tabela [18, 5, 6, 7, 15, 16] jogos [17, 5, 5, 7, 15, 16] — a tabela conta 18 jogos e as fontes trazem 17
 - tabela publicada x jogos — 2º Turno / -: CSA tabela [18, 5, 3, 10, 14, 19] jogos [17, 5, 2, 10, 14, 19] — a tabela conta 18 jogos e as fontes trazem 17
 - tabela publicada x jogos — Fase final / -: ASA tabela [6, 2, 3, 1, 4, 3] jogos [12, 2, 8, 2, 13, 13] — a tabela conta 6 jogos e as fontes trazem 12
-- tabela publicada x jogos — Fase final / -: São Domingos tabela [6, 1, 5, 0, 6, 5] jogos [15, 4, 6, 5, 18, 16] — a tabela conta 6 jogos e as fontes trazem 15
-- tabela publicada x jogos — Fase final / -: CSE tabela [6, 1, 5, 0, 5, 4] jogos [15, 3, 7, 5, 18, 23] — a tabela conta 6 jogos e as fontes trazem 15
+- tabela publicada x jogos — Fase final / -: São Domingos tabela [6, 1, 5, 0, 6, 5] jogos [16, 5, 6, 5, 18, 16] — a tabela conta 6 jogos e as fontes trazem 16
+- tabela publicada x jogos — Fase final / -: CSE tabela [6, 1, 5, 0, 5, 4] jogos [16, 3, 7, 6, 18, 23] — a tabela conta 6 jogos e as fontes trazem 16
 - tabela publicada x jogos — 2º Turno / -: CSA tabela [18, 9, 6, 3, 19, 14] jogos [45, 21, 10, 14, 51, 43] — a tabela conta 18 jogos e as fontes trazem 45
-- tabela publicada x jogos — 2º Turno / -: São Domingos tabela [18, 9, 5, 4, 24, 15] jogos [50, 20, 16, 14, 56, 42] — a tabela conta 18 jogos e as fontes trazem 50
+- tabela publicada x jogos — 2º Turno / -: São Domingos tabela [18, 9, 5, 4, 24, 15] jogos [51, 21, 16, 14, 56, 42] — a tabela conta 18 jogos e as fontes trazem 51
 - tabela publicada x jogos — 2º Turno / -: CRB tabela [18, 8, 6, 4, 23, 10] jogos [39, 17, 9, 13, 43, 31] — a tabela conta 18 jogos e as fontes trazem 39
-- tabela publicada x jogos — 2º Turno / -: CSE tabela [18, 8, 6, 4, 21, 20] jogos [48, 20, 17, 11, 63, 51] — a tabela conta 18 jogos e as fontes trazem 48
+- tabela publicada x jogos — 2º Turno / -: CSE tabela [18, 8, 6, 4, 21, 20] jogos [49, 20, 17, 12, 63, 51] — a tabela conta 18 jogos e as fontes trazem 49
 - tabela publicada x jogos — 2º Turno / -: ASA tabela [18, 7, 8, 3, 20, 11] jogos [47, 21, 19, 7, 60, 33] — a tabela conta 18 jogos e as fontes trazem 47
 - tabela publicada x jogos — 2º Turno / -: Capelense-AL tabela [18, 7, 6, 5, 16, 13] jogos [35, 14, 9, 12, 38, 27] — a tabela conta 18 jogos e as fontes trazem 35
 - tabela publicada x jogos — 2º Turno / -: Penedense tabela [17, 6, 3, 8, 20, 19] jogos [33, 11, 7, 15, 35, 35] — a tabela conta 17 jogos e as fontes trazem 33
@@ -662,9 +657,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / -: Ferroviário-AL tabela [17, 4, 6, 7, 20, 22] jogos [34, 7, 12, 15, 37, 52] — a tabela conta 17 jogos e as fontes trazem 34
 - tabela publicada x jogos — 2º Turno / -: Cruzeiro-AL tabela [18, 0, 1, 17, 8, 45] jogos [36, 0, 4, 32, 11, 81] — a tabela conta 18 jogos e as fontes trazem 36
 - tabela publicada x jogos — Fase final / -: CSA tabela [12, 6, 4, 2, 0, 13] jogos [45, 21, 10, 14, 51, 43] — a tabela conta 12 jogos e as fontes trazem 45
-- tabela publicada x jogos — Fase final / -: São Domingos tabela [6, 3, 1, 2, 7, 6] jogos [50, 20, 16, 14, 56, 42] — a tabela conta 6 jogos e as fontes trazem 50
+- tabela publicada x jogos — Fase final / -: São Domingos tabela [6, 3, 1, 2, 7, 6] jogos [51, 21, 16, 14, 56, 42] — a tabela conta 6 jogos e as fontes trazem 51
 - tabela publicada x jogos — Fase final / -: ASA tabela [6, 0, 5, 1, 9, 10] jogos [47, 21, 19, 7, 60, 33] — a tabela conta 6 jogos e as fontes trazem 47
-- tabela publicada x jogos — Fase final / -: CSE tabela [6, 0, 2, 4, 8, 14] jogos [48, 20, 17, 11, 63, 51] — a tabela conta 6 jogos e as fontes trazem 48
+- tabela publicada x jogos — Fase final / -: CSE tabela [6, 0, 2, 4, 8, 14] jogos [49, 20, 17, 12, 63, 51] — a tabela conta 6 jogos e as fontes trazem 49
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): ASA
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CRB
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CSA
@@ -993,19 +988,19 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2013
 
-- tabela publicada x jogos — Semifinal / -: CRB tabela [10, 6, 2, 2, 19, 7] jogos [12, 6, 4, 2, 21, 9] — a tabela conta 10 jogos e as fontes trazem 12
-- tabela publicada x jogos — Semifinal / -: CSA tabela [10, 4, 5, 1, 16, 11] jogos [12, 5, 5, 2, 17, 12] — a tabela conta 10 jogos e as fontes trazem 12
-- tabela publicada x jogos — Semifinal / -: ASA tabela [10, 4, 2, 4, 16, 16] jogos [12, 5, 2, 5, 17, 17] — a tabela conta 10 jogos e as fontes trazem 12
-- tabela publicada x jogos — Semifinal / -: CEO tabela [10, 4, 1, 5, 10, 18] jogos [12, 4, 3, 5, 12, 20] — a tabela conta 10 jogos e as fontes trazem 12
-- tabela publicada x jogos — Semifinal / -: CRB tabela [10, 6, 2, 2, 19, 7] jogos [12, 6, 4, 2, 21, 9] — a tabela conta 10 jogos e as fontes trazem 12
-- tabela publicada x jogos — Semifinal / -: CSA tabela [10, 4, 5, 1, 16, 11] jogos [12, 5, 5, 2, 17, 12] — a tabela conta 10 jogos e as fontes trazem 12
-- tabela publicada x jogos — Semifinal / -: ASA tabela [10, 4, 2, 4, 16, 16] jogos [12, 5, 2, 5, 17, 17] — a tabela conta 10 jogos e as fontes trazem 12
-- tabela publicada x jogos — Semifinal / -: CEO tabela [10, 4, 1, 5, 10, 18] jogos [12, 4, 3, 5, 12, 20] — a tabela conta 10 jogos e as fontes trazem 12
-- tabela publicada x jogos — Fase final / -: CRB tabela [14, 7, 4, 3, 26, 12] jogos [14, 7, 4, 3, 25, 12] — placar diverge entre RSSSF e ogol em CRB x CEO (1-1 x 2-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Fase final / -: CSA tabela [28, 12, 9, 7, 44, 32] jogos [28, 12, 9, 7, 43, 32] — placar diverge entre RSSSF e ogol em CSA x ASA (0-1 x 1-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Semifinal / -: CRB tabela [10, 6, 2, 2, 19, 7] jogos [12, 7, 3, 2, 22, 9] — a tabela conta 10 jogos e as fontes trazem 12
+- tabela publicada x jogos — Semifinal / -: CSA tabela [10, 4, 5, 1, 16, 11] jogos [12, 5, 6, 1, 18, 12] — a tabela conta 10 jogos e as fontes trazem 12
+- tabela publicada x jogos — Semifinal / -: ASA tabela [10, 4, 2, 4, 16, 16] jogos [12, 4, 3, 5, 17, 18] — a tabela conta 10 jogos e as fontes trazem 12
+- tabela publicada x jogos — Semifinal / -: CEO tabela [10, 4, 1, 5, 10, 18] jogos [12, 4, 2, 6, 12, 21] — a tabela conta 10 jogos e as fontes trazem 12
+- tabela publicada x jogos — Semifinal / -: CRB tabela [10, 6, 2, 2, 19, 7] jogos [12, 7, 3, 2, 22, 9] — a tabela conta 10 jogos e as fontes trazem 12
+- tabela publicada x jogos — Semifinal / -: CSA tabela [10, 4, 5, 1, 16, 11] jogos [12, 5, 6, 1, 18, 12] — a tabela conta 10 jogos e as fontes trazem 12
+- tabela publicada x jogos — Semifinal / -: ASA tabela [10, 4, 2, 4, 16, 16] jogos [12, 4, 3, 5, 17, 18] — a tabela conta 10 jogos e as fontes trazem 12
+- tabela publicada x jogos — Semifinal / -: CEO tabela [10, 4, 1, 5, 10, 18] jogos [12, 4, 2, 6, 12, 21] — a tabela conta 10 jogos e as fontes trazem 12
+- tabela publicada x jogos — Fase final / -: CRB tabela [14, 7, 4, 3, 26, 12] jogos [14, 8, 3, 3, 26, 12] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: CSA tabela [28, 12, 9, 7, 44, 32] jogos [28, 12, 10, 6, 44, 32] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: ASA tabela [12, 5, 2, 5, 17, 17] jogos [12, 4, 3, 5, 17, 18] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: CEO tabela [26, 9, 8, 9, 29, 34] jogos [26, 9, 7, 10, 29, 35] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - mando invertido no ogol — RSSSF Murici 1-0 Corinthians-AL, ogol Corinthians-AL 0-1 Murici (2013-04-07); fica a RSSSF
-- placar diferente no ogol — CRB x CEO (2013-05-04): RSSSF 1-1, ogol 2-1; fica o da RSSSF
-- placar diferente no ogol — CSA x ASA (2013-05-05): RSSSF 0-1, ogol 1-1; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: CEO x ASA, ogol 2013-04-03); fica a do ogol
 - só na RSSSF (não achado no ogol): CSE 4-0 União-AL (2013-03-09)
 - só na RSSSF (não achado no ogol): Sport Atalaia 1-1 Comercial-AL (2013-03-10)

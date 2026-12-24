@@ -47,7 +47,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2010s | 1594 | 100% | 100% | 93% | 1% | 1% | 6% | 95% | 0.0 |
 | 2020s | 696 | 100% | 100% | 76% | 0% | 0% | 0% | 55% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 21641; ogol: 191; Futebol Nacional: 17.
+**Fonte de cada jogo:** RSSSF Brasil: 21642; ogol: 190; Futebol Nacional: 17.
 
 ## 5. Formato ao longo do tempo
 
@@ -479,7 +479,7 @@ Registradas nos módulos de `coleta/bra-sp-1/`; cada uma também aparece no rela
 - **sp2019.htm:** letras trocadas por "�" na página; a página traz o Troféu do Interior (torneio à parte); títulos das tabelas dos grupos
 - **sp2020.htm:** letras trocadas por "�" na página; a página traz o Troféu do Interior (torneio à parte); títulos das tabelas dos grupos
 - **sp2021.htm:** letras trocadas por "�" na página; a página traz o Troféu do Interior (torneio à parte); títulos das tabelas dos grupos
-- **sp2022.htm:** letras trocadas por "�" na página; a página traz o Troféu do Interior (torneio à parte); títulos das tabelas dos grupos
+- **sp2022.htm:** letras trocadas por "�" na página; a página traz o Troféu do Interior (torneio à parte); títulos das tabelas dos grupos; pênaltis depois do jogo
 - **sp2023.htm:** letras trocadas por "�" na página; a página traz a Taça Independência (torneio à parte dos clubes eliminados); títulos das tabelas dos grupos; o grupo D da 1ª fase vem como "Group L"
 - **sp2024.htm:** letras trocadas por "�" na página; títulos das tabelas dos grupos
 - **sp2025.htm:** letras trocadas por "�" na página; títulos das tabelas dos grupos

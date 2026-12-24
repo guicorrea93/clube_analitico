@@ -2434,77 +2434,77 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0025,Jacobina,Abdala,44,,contra,RSSSF
 2018-0025,Jacobina,Vitinho,77,,normal,RSSSF
 2018-0026,Jacuipense,Brasão,90,4,normal,RSSSF
-2018-0027,Juazeirense,Rayllan,69,,falta,RSSSF
-2018-0027,Juazeirense,Salatiel,86,,normal,RSSSF
-2018-0027,Jequié,Wesley,9,,normal,RSSSF
-2018-0028,Vitória,Pedro Botelho,42,,normal,RSSSF
-2018-0029,Bahia de Feira,Deon,70,,normal,RSSSF
-2018-0029,Bahia de Feira,Bruninho,87,,normal,RSSSF
-2018-0030,Bahia de Feira,Deon,24,,penalti,RSSSF
-2018-0030,Bahia de Feira,Deon,74,,normal,RSSSF
-2018-0030,Bahia de Feira,Misso,70,,normal,RSSSF
-2018-0031,Jacuipense,Lídio,29,,normal,RSSSF
-2018-0031,Jacuipense,Eudair,58,,normal,RSSSF
-2018-0031,Jacuipense,Brasão,66,,normal,RSSSF
-2018-0031,Jacuipense,Birungueta,90,,normal,RSSSF
-2018-0032,Bahia,Zé Rafael,5,,normal,RSSSF
-2018-0032,Bahia,Helton,90,3,normal,RSSSF
-2018-0032,Atlântico-BA,Jean Carlos,35,,normal,RSSSF
-2018-0033,Fluminense-BA,Maranhão,52,,normal,RSSSF
-2018-0033,Fluminense-BA,Mário Lúcio,82,,normal,RSSSF
-2018-0033,Fluminense-BA,Deysinho,87,,normal,RSSSF
-2018-0033,Juazeirense,Jildemar,77,,normal,RSSSF
-2018-0034,Jequié,Fabiano Tanque,82,,normal,RSSSF
-2018-0034,Vitória,Denilson,19,,normal,RSSSF
-2018-0034,Vitória,Neilton,31,,penalti,RSSSF
-2018-0034,Vitória,Neilton,69,,normal,RSSSF
-2018-0034,Vitória,Guilherme,45,,normal,RSSSF
-2018-0034,Vitória,André Lima,90,1,normal,RSSSF
-2018-0035,Jacuipense,Matheus,90,2,normal,RSSSF
-2018-0036,Vitória,André Lima,18,,normal,RSSSF
-2018-0036,Vitória,André Lima,90,3,normal,RSSSF
-2018-0036,Jacobina,Vitinho,41,,normal,RSSSF
-2018-0037,Vitória da Conquista,Beleu,12,,normal,RSSSF
-2018-0037,Fluminense-BA,Gabriel,64,,contra,RSSSF
-2018-0037,Fluminense-BA,Maranhão,14,,penalti,RSSSF
-2018-0038,Bahia de Feira,Deon,35,,normal,RSSSF
-2018-0038,Bahia de Feira,Deon,90,3,normal,RSSSF
-2018-0038,Atlântico-BA,Matheus,55,,penalti,RSSSF
-2018-0038,Atlântico-BA,Hugo,76,,normal,RSSSF
-2018-0039,Juazeirense,Bruno Matos,25,,normal,RSSSF
-2018-0039,Bahia,Júnior Gaúcho,82,,contra,RSSSF
-2018-0039,Bahia,Júnior Brumado,90,,normal,RSSSF
-2018-0040,Bahia,Zé Rafael,4,,normal,RSSSF
-2018-0040,Bahia,Vinícius,7,,normal,RSSSF
-2018-0040,Bahia,Vinícius,80,,normal,RSSSF
-2018-0040,Bahia,Rodrigo Becão,27,,normal,RSSSF
-2018-0040,Bahia,Nino Paraíba,72,,normal,RSSSF
-2018-0040,Bahia,Júnior Brumado,83,,normal,RSSSF
-2018-0040,Jequié,Luiz Fernando,29,,normal,RSSSF
-2018-0041,Fluminense-BA,Jó Boy,78,,normal,RSSSF
-2018-0041,Vitória,Nickson,18,,normal,RSSSF
-2018-0041,Vitória,André Lima,52,,normal,RSSSF
-2018-0042,Atlântico-BA,Matheus,39,,normal,RSSSF
-2018-0042,Juazeirense,Júnior Gaúcho,7,,normal,RSSSF
-2018-0042,Juazeirense,Jildemar,45,1,normal,RSSSF
-2018-0042,Juazeirense,Rayllan,73,,normal,RSSSF
-2018-0043,Bahia de Feira,Gil Baiano,68,,normal,RSSSF
-2018-0044,Jacobina,Vitinho,36,,normal,RSSSF
-2018-0044,Jacobina,Menso,40,,normal,RSSSF
-2018-0046,Bahia de Feira,Walisson Maia,90,3,contra,RSSSF
-2018-0046,Vitória,Jonatas Belusso,43,,normal,RSSSF
-2018-0047,Vitória,Neilton,6,,normal,RSSSF
-2018-0047,Vitória,Neilton,75,,normal,RSSSF
-2018-0047,Vitória,Uillian Correia,34,,normal,RSSSF
-2018-0047,Bahia de Feira,Bruninho,19,,normal,RSSSF
-2018-0047,Bahia de Feira,Jarbas,44,,normal,RSSSF
-2018-0048,Bahia,Júnior Gaúcho,16,,contra,RSSSF
-2018-0048,Bahia,Capone,58,,contra,RSSSF
-2018-0048,Bahia,Júnior Brumado,77,,normal,RSSSF
-2018-0049,Bahia,Edigar Junio,24,,normal,RSSSF
-2018-0049,Bahia,Vinícius,52,,penalti,RSSSF
-2018-0049,Vitória,Luan,57,,normal,RSSSF
-2018-0050,Bahia,Elton,48,,normal,RSSSF
+2018-0028,Juazeirense,Rayllan,69,,falta,RSSSF
+2018-0028,Juazeirense,Salatiel,86,,normal,RSSSF
+2018-0028,Jequié,Wesley,9,,normal,RSSSF
+2018-0029,Vitória,Pedro Botelho,42,,normal,RSSSF
+2018-0030,Bahia de Feira,Deon,70,,normal,RSSSF
+2018-0030,Bahia de Feira,Bruninho,87,,normal,RSSSF
+2018-0031,Bahia de Feira,Deon,24,,penalti,RSSSF
+2018-0031,Bahia de Feira,Deon,74,,normal,RSSSF
+2018-0031,Bahia de Feira,Misso,70,,normal,RSSSF
+2018-0032,Jacuipense,Lídio,29,,normal,RSSSF
+2018-0032,Jacuipense,Eudair,58,,normal,RSSSF
+2018-0032,Jacuipense,Brasão,66,,normal,RSSSF
+2018-0032,Jacuipense,Birungueta,90,,normal,RSSSF
+2018-0033,Bahia,Zé Rafael,5,,normal,RSSSF
+2018-0033,Bahia,Helton,90,3,normal,RSSSF
+2018-0033,Atlântico-BA,Jean Carlos,35,,normal,RSSSF
+2018-0034,Fluminense-BA,Maranhão,52,,normal,RSSSF
+2018-0034,Fluminense-BA,Mário Lúcio,82,,normal,RSSSF
+2018-0034,Fluminense-BA,Deysinho,87,,normal,RSSSF
+2018-0034,Juazeirense,Jildemar,77,,normal,RSSSF
+2018-0035,Jequié,Fabiano Tanque,82,,normal,RSSSF
+2018-0035,Vitória,Denilson,19,,normal,RSSSF
+2018-0035,Vitória,Neilton,31,,penalti,RSSSF
+2018-0035,Vitória,Neilton,69,,normal,RSSSF
+2018-0035,Vitória,Guilherme,45,,normal,RSSSF
+2018-0035,Vitória,André Lima,90,1,normal,RSSSF
+2018-0036,Jacuipense,Matheus,90,2,normal,RSSSF
+2018-0037,Vitória,André Lima,18,,normal,RSSSF
+2018-0037,Vitória,André Lima,90,3,normal,RSSSF
+2018-0037,Jacobina,Vitinho,41,,normal,RSSSF
+2018-0038,Vitória da Conquista,Beleu,12,,normal,RSSSF
+2018-0038,Fluminense-BA,Gabriel,64,,contra,RSSSF
+2018-0038,Fluminense-BA,Maranhão,14,,penalti,RSSSF
+2018-0039,Bahia de Feira,Deon,35,,normal,RSSSF
+2018-0039,Bahia de Feira,Deon,90,3,normal,RSSSF
+2018-0039,Atlântico-BA,Matheus,55,,penalti,RSSSF
+2018-0039,Atlântico-BA,Hugo,76,,normal,RSSSF
+2018-0040,Juazeirense,Bruno Matos,25,,normal,RSSSF
+2018-0040,Bahia,Júnior Gaúcho,82,,contra,RSSSF
+2018-0040,Bahia,Júnior Brumado,90,,normal,RSSSF
+2018-0041,Bahia,Zé Rafael,4,,normal,RSSSF
+2018-0041,Bahia,Vinícius,7,,normal,RSSSF
+2018-0041,Bahia,Vinícius,80,,normal,RSSSF
+2018-0041,Bahia,Rodrigo Becão,27,,normal,RSSSF
+2018-0041,Bahia,Nino Paraíba,72,,normal,RSSSF
+2018-0041,Bahia,Júnior Brumado,83,,normal,RSSSF
+2018-0041,Jequié,Luiz Fernando,29,,normal,RSSSF
+2018-0042,Fluminense-BA,Jó Boy,78,,normal,RSSSF
+2018-0042,Vitória,Nickson,18,,normal,RSSSF
+2018-0042,Vitória,André Lima,52,,normal,RSSSF
+2018-0043,Atlântico-BA,Matheus,39,,normal,RSSSF
+2018-0043,Juazeirense,Júnior Gaúcho,7,,normal,RSSSF
+2018-0043,Juazeirense,Jildemar,45,1,normal,RSSSF
+2018-0043,Juazeirense,Rayllan,73,,normal,RSSSF
+2018-0044,Bahia de Feira,Gil Baiano,68,,normal,RSSSF
+2018-0045,Jacobina,Vitinho,36,,normal,RSSSF
+2018-0045,Jacobina,Menso,40,,normal,RSSSF
+2018-0047,Bahia de Feira,Walisson Maia,90,3,contra,RSSSF
+2018-0047,Vitória,Jonatas Belusso,43,,normal,RSSSF
+2018-0048,Vitória,Neilton,6,,normal,RSSSF
+2018-0048,Vitória,Neilton,75,,normal,RSSSF
+2018-0048,Vitória,Uillian Correia,34,,normal,RSSSF
+2018-0048,Bahia de Feira,Bruninho,19,,normal,RSSSF
+2018-0048,Bahia de Feira,Jarbas,44,,normal,RSSSF
+2018-0049,Bahia,Júnior Gaúcho,16,,contra,RSSSF
+2018-0049,Bahia,Capone,58,,contra,RSSSF
+2018-0049,Bahia,Júnior Brumado,77,,normal,RSSSF
+2018-0050,Bahia,Edigar Junio,24,,normal,RSSSF
+2018-0050,Bahia,Vinícius,52,,penalti,RSSSF
+2018-0050,Vitória,Luan,57,,normal,RSSSF
+2018-0051,Bahia,Elton,48,,normal,RSSSF
 2019-0001,Bahia de Feira,Vitinho,18,,normal,RSSSF
 2019-0001,Bahia de Feira,Van,32,,normal,RSSSF
 2019-0001,Jacuipense,Marcelo Nicácio,65,,normal,RSSSF

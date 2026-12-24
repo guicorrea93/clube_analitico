@@ -29,6 +29,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1906-0028,1906,Fase única,,,1906-10-14,,Rio Cricket,Fluminense,1,4,,,,,,,RSSSF Brasil,ogol:4323678,,"Rua Da Constituição, Icarahy, Niterói"
 1906-0029,1906,Fase única,,,1906-10-21,16:00,Fluminense,Bangu,2,0,,,,,,,RSSSF Brasil,ogol:4323677,,Rua Guanabara
 1906-0030,1906,Fase única,,,1906-10-28,,Football and Athletic,Rio Cricket,,,,,awd,,,,RSSSF Brasil,ogol:4323676,,W.O.: vitória do Football and Athletic
+1906-0031,1906,Fase única,,,1906-11-04,,Football and Athletic,Riachuelo-RJ,5,2,,,,,,,RSSSF Brasil,,,Laranjeiras
 1907-0001,1907,Fase única,,,1907-05-05,,Football and Athletic,Fluminense,0,5,,,,,,,RSSSF Brasil,ogol:4323717,,
 1907-0002,1907,Fase única,,,1907-05-26,,Paysandu-RJ,Football and Athletic,1,0,,,,,,,RSSSF Brasil,ogol:4323716,,
 1907-0003,1907,Fase única,,,1907-06-02,,Fluminense,Botafogo,3,0,,,,,,,RSSSF Brasil,ogol:4323715,,
@@ -37,8 +38,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1907-0006,1907,Fase única,,,1907-07-14,,Football and Athletic,Botafogo,0,2,,,,,,,RSSSF Brasil,ogol:4323712,,
 1907-0007,1907,Fase única,,,1907-09-15,,Paysandu-RJ,Botafogo,1,3,,,,,,,RSSSF Brasil,ogol:4323711,,
 1907-0008,1907,Fase única,,,1907-09-22,,Botafogo,Fluminense,4,2,,,,,,,RSSSF Brasil,ogol:4323710,,
-1907-0009,1907,Fase única,,,1907-09-29,,Botafogo,Football and Athletic,1,0,,,,,,,ogol,ogol:4323709,,
-1907-0010,1907,Fase única,,,1907-10-06,,Fluminense,Football and Athletic,,,,,awd,,,,RSSSF Brasil,ogol:4323708,,W.O.: vitória do Football and Athletic
+1907-0009,1907,Fase única,,,1907-09-29,,Botafogo,Football and Athletic,,,,,awd,,,,RSSSF Brasil,ogol:4323709,,W.O.: vitória do Botafogo
+1907-0010,1907,Fase única,,,1907-10-06,,Fluminense,Football and Athletic,,,,,awd,,,,RSSSF Brasil,ogol:4323708,,W.O.: vitória do Fluminense
 1907-0011,1907,Fase única,,,1907-10-20,,Football and Athletic,Paysandu-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4323707,,
 1907-0012,1907,Fase única,,,1907-10-27,,Fluminense,Paysandu-RJ,2,0,,,,,,,RSSSF Brasil,ogol:4323706,,
 1908-0001,1908,Fase única,,,1908-05-03,,Paysandu-RJ,Fluminense,1,10,,,,,,,RSSSF Brasil,ogol:4323675,,Rua Guanabara
@@ -99,9 +100,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1909-0026,1909,Fase única,,,1909-09-19,,Haddock Lobo,Fluminense,1,8,,,,,,,RSSSF Brasil,ogol:4323615,,Rua Guanabara
 1909-0027,1909,Fase única,,,1909-09-26,,América-RJ,Botafogo,1,1,,,,,,,RSSSF Brasil,ogol:4323613,,Rua Voluntários da Pátria
 1909-0028,1909,Fase única,,,1909-09-26,,Riachuelo-RJ,Fluminense,2,8,,,,,,,RSSSF Brasil,ogol:4323614,,Rua Magalhães Castro
-1909-0029,1909,Fase única,,,1909-10-10,,Haddock Lobo,Botafogo,,,,,awd,,,,ogol,ogol:4323611,,"W.O.: vitória do Botafogo (a página dá 0-1); Futebol Nacional (0-WO: O Haddock Lobo não compareceu; D-59 A, BRARJ1-010)"
-1909-0030,1909,Fase única,,,1909-10-24,,América-RJ,Riachuelo-RJ,3,0,,,,,,,RSSSF Brasil,ogol:4323609,,Rua Voluntários da Pátria
-1909-0031,1909,Fase única,,,1909-10-31,,Riachuelo-RJ,Haddock Lobo,6,2,,,,,,,RSSSF Brasil,ogol:4323608,,Rua Magalhães Castro
+1909-0029,1909,Fase única,,,1909-10-03,,América-RJ,Mangueira,,,,,awd,,,,RSSSF Brasil,ogol:4323612,,W.O.: vitória do América-RJ
+1909-0030,1909,Fase única,,,1909-10-10,,Haddock Lobo,Botafogo,,,,,awd,,,,ogol,ogol:4323611,,"W.O.: vitória do Botafogo (a página dá 0-1); Futebol Nacional (0-WO: O Haddock Lobo não compareceu; D-59 A, BRARJ1-010)"
+1909-0031,1909,Fase única,,,1909-10-10,,Fluminense,Mangueira,,,,,awd,,,,RSSSF Brasil,ogol:4323610,[Oct 10] Haddock Lobo wo-0 Botafogo  [Rua Voluntários da Pátria],W.O.: vitória do Fluminense
+1909-0032,1909,Fase única,,,1909-10-24,,América-RJ,Riachuelo-RJ,3,0,,,,,,,RSSSF Brasil,ogol:4323609,,Rua Voluntários da Pátria
+1909-0033,1909,Fase única,,,1909-10-31,,Riachuelo-RJ,Haddock Lobo,6,2,,,,,,,RSSSF Brasil,ogol:4323608,,Rua Magalhães Castro
 1910-0001,1910,Fase única,,,1910-05-01,,América-RJ,Fluminense,2,5,,,,,,,RSSSF Brasil,ogol:4323599,,Rua Guanabara
 1910-0002,1910,Fase única,,,1910-05-15,,Riachuelo-RJ,Haddock Lobo,7,2,,,,,,,RSSSF Brasil,ogol:4323598,,Rua Voluntários da Pátria
 1910-0003,1910,Fase única,,,1910-05-22,,América-RJ,Botafogo,4,1,,,,,,,RSSSF Brasil,ogol:4323597,,Rua Guanabara
@@ -116,20 +119,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1910-0012,1910,Fase única,,,1910-07-10,,Botafogo,Rio Cricket,6,0,,,,,,,RSSSF Brasil,ogol:4323587,,Rua Voluntários da Pátria
 1910-0013,1910,Fase única,,,1910-07-10,,Fluminense,Riachuelo-RJ,7,1,,,,,,,RSSSF Brasil,ogol:4323588,,Rua Guanabara
 1910-0014,1910,Fase única,,,1910-07-17,,Haddock Lobo,América-RJ,2,4,,,,,,,RSSSF Brasil,ogol:4323586,,Rua Guanabara
-1910-0015,1910,Fase única,,,1910-07-31,,Fluminense,América-RJ,4,2,,,,,,,RSSSF Brasil,ogol:4323584,,Rua Guanabara
-1910-0016,1910,Fase única,,,1910-08-07,,Rio Cricket,Botafogo,0,5,,,,,,,RSSSF Brasil,ogol:4323582,,Rua Voluntários da Pátria
-1910-0017,1910,Fase única,,,1910-08-07,,Haddock Lobo,Riachuelo-RJ,1,4,,,,,,,RSSSF Brasil,ogol:4323583,,Rua Guanabara
-1910-0018,1910,Fase única,,,1910-08-21,,Rio Cricket,Fluminense,1,1,,,,,,,RSSSF Brasil,ogol:4323581,,Rua Guanabara
-1910-0019,1910,Fase única,,,1910-09-04,,Rio Cricket,Haddock Lobo,2,1,,,,,,,ogol,ogol:4323580,,
-1910-0020,1910,Fase única,,,1910-09-04,,Riachuelo-RJ,Botafogo,1,15,,,,,,,RSSSF Brasil,ogol:4323579,,Rua Guanabara
-1910-0021,1910,Fase única,,,1910-09-11,,Botafogo,América-RJ,3,1,,,,,,,RSSSF Brasil,ogol:4323578,,Rua Voluntários da Pátria
-1910-0022,1910,Fase única,,,1910-09-18,,América-RJ,Riachuelo-RJ,,,,,awd,,,,ogol,ogol:4323577,,"W.O.: vitória do América-RJ (a página dá 1-0); Futebol Nacional (WO-0: O Riachuelo não compareceu; D-59 A, BRARJ1-010)"
-1910-0023,1910,Fase única,,,1910-09-25,,Botafogo,Fluminense,6,1,,,,,,,RSSSF Brasil,ogol:4323576,,Rua Voluntários da Pátria
-1910-0024,1910,Fase única,,,1910-10-02,,Haddock Lobo,Botafogo,0,11,,,,,,,RSSSF Brasil,ogol:4323574,,Rua Voluntários da Pátria
-1910-0025,1910,Fase única,,,1910-10-02,,Rio Cricket,América-RJ,0,2,,,,,,,RSSSF Brasil,ogol:4323575,,"Rua Da Constituição, Icarahy, Niterói"
-1910-0026,1910,Fase única,,,1910-10-09,,Riachuelo-RJ,Fluminense,,,,,awd,,,,ogol,ogol:4323573,,W.O.: vitória do Fluminense (o ogol não diz o vencedor; vencedor pela tabela publicada)
-1910-0027,1910,Fase única,,,1910-10-16,,América-RJ,Haddock Lobo,10,1,,,,,,,RSSSF Brasil,ogol:4323572,,Rua Guanabara
-1910-0028,1910,Fase única,,,1910-10-20,,Fluminense,Haddock Lobo,,,,,awd,,,,ogol,ogol:4323571,,W.O.: vitória do Fluminense (o ogol não diz o vencedor; vencedor pela tabela publicada)
+1910-0015,1910,Fase única,,,1910-07-24,,Riachuelo-RJ,Rio Cricket,,,,,awd,,,,RSSSF Brasil,ogol:4323585,,W.O.: vitória do Riachuelo-RJ; Rua Magalhães Castro
+1910-0016,1910,Fase única,,,1910-07-31,,Fluminense,América-RJ,4,2,,,,,,,RSSSF Brasil,ogol:4323584,,Rua Guanabara
+1910-0017,1910,Fase única,,,1910-08-07,,Rio Cricket,Botafogo,0,5,,,,,,,RSSSF Brasil,ogol:4323582,,Rua Voluntários da Pátria
+1910-0018,1910,Fase única,,,1910-08-07,,Haddock Lobo,Riachuelo-RJ,1,4,,,,,,,RSSSF Brasil,ogol:4323583,,Rua Guanabara
+1910-0019,1910,Fase única,,,1910-08-21,,Rio Cricket,Fluminense,1,1,,,,,,,RSSSF Brasil,ogol:4323581,,Rua Guanabara
+1910-0020,1910,Fase única,,,1910-09-04,,Rio Cricket,Haddock Lobo,2,1,,,,,,,ogol,ogol:4323580,,
+1910-0021,1910,Fase única,,,1910-09-04,,Riachuelo-RJ,Botafogo,1,15,,,,,,,RSSSF Brasil,ogol:4323579,,Rua Guanabara
+1910-0022,1910,Fase única,,,1910-09-11,,Botafogo,América-RJ,3,1,,,,,,,RSSSF Brasil,ogol:4323578,,Rua Voluntários da Pátria
+1910-0023,1910,Fase única,,,1910-09-18,,América-RJ,Riachuelo-RJ,,,,,awd,,,,ogol,ogol:4323577,,"W.O.: vitória do América-RJ (a página dá 1-0); Futebol Nacional (WO-0: O Riachuelo não compareceu; D-59 A, BRARJ1-010)"
+1910-0024,1910,Fase única,,,1910-09-25,,Botafogo,Fluminense,6,1,,,,,,,RSSSF Brasil,ogol:4323576,,Rua Voluntários da Pátria
+1910-0025,1910,Fase única,,,1910-10-02,,Haddock Lobo,Botafogo,0,11,,,,,,,RSSSF Brasil,ogol:4323574,,Rua Voluntários da Pátria
+1910-0026,1910,Fase única,,,1910-10-02,,Rio Cricket,América-RJ,0,2,,,,,,,RSSSF Brasil,ogol:4323575,,"Rua Da Constituição, Icarahy, Niterói"
+1910-0027,1910,Fase única,,,1910-10-09,,Riachuelo-RJ,Fluminense,,,,,awd,,,,ogol,ogol:4323573,,W.O.: vitória do Fluminense (o ogol não diz o vencedor; vencedor pela tabela publicada)
+1910-0028,1910,Fase única,,,1910-10-16,,América-RJ,Haddock Lobo,10,1,,,,,,,RSSSF Brasil,ogol:4323572,,Rua Guanabara
+1910-0029,1910,Fase única,,,1910-10-20,,Fluminense,Haddock Lobo,,,,,awd,,,,ogol,ogol:4323571,,W.O.: vitória do Fluminense (o ogol não diz o vencedor; vencedor pela tabela publicada)
+1910-0030,1910,Fase única,,,1910-10-30,,Rio Cricket,Riachuelo-RJ,,,,,awd,,,,RSSSF Brasil,ogol:4323570,,"W.O.: vitória do Rio Cricket; Rua Da Constituição, Icarahy, Niterói"
 1911-0001,1911,Primeira fase,,,1911-05-07,,Paysandu-RJ,Fluminense,0,2,,,,,,,ogol,ogol:4323569,,
 1911-0002,1911,Primeira fase,,,1911-05-28,,Rio Cricket,América-RJ,3,3,,,,,,,ogol,ogol:4323568,,
 1911-0003,1911,Primeira fase,,,1911-06-11,,Rio Cricket,Fluminense,0,5,,,,,,,ogol,ogol:4323567,,
@@ -176,7 +181,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1912 LMSA-0005,1912 LMSA,1º Turno,,,1912-05-12,,Rio Cricket,São Cristóvão,5,0,,,,,,,RSSSF Brasil,ogol:4323552,,
 1912 LMSA-0006,1912 LMSA,1º Turno,,,1912-05-12,16:00,Bangu,Mangueira,1,0,,,,,,,RSSSF Brasil,ogol:4323551,,
 1912 LMSA-0007,1912 LMSA,1º Turno,,,1912-05-19,,Flamengo,América-RJ,6,3,,,,,,,RSSSF Brasil,ogol:4323549,,
-1912 LMSA-0008,1912 LMSA,1º Turno,,,1912-05-19,,Rio Cricket,Mangueira,,,,,awd,,,,RSSSF Brasil,ogol:4323550,,W.O.: vitória do Mangueira
+1912 LMSA-0008,1912 LMSA,1º Turno,,,1912-05-19,,Rio Cricket,Mangueira,,,,,awd,,,,RSSSF Brasil,ogol:4323550,,W.O.: vitória do Rio Cricket
 1912 LMSA-0009,1912 LMSA,1º Turno,,,1912-05-26,,Fluminense,Paysandu-RJ,0,5,,,,,,,RSSSF Brasil,ogol:4323548,,
 1912 LMSA-0010,1912 LMSA,1º Turno,,,1912-05-26,15:30,São Cristóvão,Bangu,1,0,,,,,,,RSSSF Brasil,ogol:4323547,,
 1912 LMSA-0011,1912 LMSA,1º Turno,,,1912-06-02,,São Cristóvão,Fluminense,0,1,,,,,,,ogol,ogol:4323545,,
@@ -210,20 +215,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1912 LMSA-0039,1912 LMSA,2º Turno,,,1912-09-08,,Flamengo,Mangueira,14,0,,,,,,,RSSSF Brasil,ogol:4323517,,
 1912 LMSA-0040,1912 LMSA,2º Turno,,,1912-09-08,,América-RJ,São Cristóvão,7,1,,,,,,,RSSSF Brasil,ogol:4323518,,
 1912 LMSA-0041,1912 LMSA,2º Turno,,,1912-09-22,,Mangueira,Paysandu-RJ,1,11,,,,,,,RSSSF Brasil,ogol:4323516,,
-1912 LMSA-0042,1912 LMSA,2º Turno,,,1912-09-22,,Flamengo,Bangu,,,,,awd,,,,RSSSF Brasil,ogol:4323515,,W.O.: vitória do Bangu
+1912 LMSA-0042,1912 LMSA,2º Turno,,,1912-09-22,,Flamengo,Bangu,,,,,awd,,,,RSSSF Brasil,ogol:4323515,,W.O.: vitória do Flamengo
 1912 LMSA-0043,1912 LMSA,2º Turno,,,1912-09-29,,Fluminense,América-RJ,1,2,,,,,,,RSSSF Brasil,ogol:4323513,,
-1912 LMSA-0044,1912 LMSA,2º Turno,,,1912-10-06,,Paysandu-RJ,Flamengo,1,1,,,,,,,RSSSF Brasil,ogol:4323510,,
-1912 LMSA-0045,1912 LMSA,2º Turno,,,1912-10-06,,Mangueira,Fluminense,0,1,,,,,,,RSSSF Brasil,ogol:4323512,,
-1912 LMSA-0046,1912 LMSA,2º Turno,,,1912-10-06,16:00,Bangu,América-RJ,1,3,,,,,,,RSSSF Brasil,ogol:4323511,,
-1912 LMSA-0047,1912 LMSA,2º Turno,,,1912-10-12,,Mangueira,São Cristóvão,3,1,,,,,,,RSSSF Brasil,ogol:4323509,,
-1912 LMSA-0048,1912 LMSA,2º Turno,,,1912-10-13,16:00,Bangu,Rio Cricket,3,5,,,,,,,RSSSF Brasil,ogol:4323508,,
-1912 LMSA-0049,1912 LMSA,2º Turno,,,1912-10-20,,Rio Cricket,Flamengo,1,1,,,,,,,RSSSF Brasil,ogol:4323505,,
-1912 LMSA-0050,1912 LMSA,2º Turno,,,1912-10-20,,Mangueira,América-RJ,0,3,,,,,,,RSSSF Brasil,ogol:4323506,,
-1912 LMSA-0051,1912 LMSA,2º Turno,,,1912-10-20,,Fluminense,Paysandu-RJ,2,4,,,,,,,RSSSF Brasil,ogol:4323507,,
-1912 LMSA-0052,1912 LMSA,2º Turno,,,1912-10-27,,Flamengo,Fluminense,4,0,,,,,,,RSSSF Brasil,ogol:4323502,,
-1912 LMSA-0053,1912 LMSA,2º Turno,,,1912-10-27,,América-RJ,Rio Cricket,3,0,,,,,,,RSSSF Brasil,ogol:4323503,,
-1912 LMSA-0054,1912 LMSA,2º Turno,,,1912-10-27,16:00,Bangu,São Cristóvão,8,0,,,,,,,RSSSF Brasil,ogol:4323504,,
-1912 LMSA-0055,1912 LMSA,2º Turno,,,1912-11-01,,São Cristóvão,Flamengo,0,3,,,,,,,ogol,ogol:4323501,,
+1912 LMSA-0044,1912 LMSA,2º Turno,,,1912-09-29,,São Cristóvão,Rio Cricket,,,,,awd,,,,RSSSF Brasil,ogol:4323514,,W.O.: vitória do Rio Cricket
+1912 LMSA-0045,1912 LMSA,2º Turno,,,1912-10-06,,Paysandu-RJ,Flamengo,1,1,,,,,,,RSSSF Brasil,ogol:4323510,,
+1912 LMSA-0046,1912 LMSA,2º Turno,,,1912-10-06,,Mangueira,Fluminense,0,1,,,,,,,RSSSF Brasil,ogol:4323512,,
+1912 LMSA-0047,1912 LMSA,2º Turno,,,1912-10-06,16:00,Bangu,América-RJ,1,3,,,,,,,RSSSF Brasil,ogol:4323511,,
+1912 LMSA-0048,1912 LMSA,2º Turno,,,1912-10-12,,Mangueira,São Cristóvão,3,1,,,,,,,RSSSF Brasil,ogol:4323509,,
+1912 LMSA-0049,1912 LMSA,2º Turno,,,1912-10-13,16:00,Bangu,Rio Cricket,3,5,,,,,,,RSSSF Brasil,ogol:4323508,,
+1912 LMSA-0050,1912 LMSA,2º Turno,,,1912-10-20,,Rio Cricket,Flamengo,1,1,,,,,,,RSSSF Brasil,ogol:4323505,,
+1912 LMSA-0051,1912 LMSA,2º Turno,,,1912-10-20,,Mangueira,América-RJ,0,3,,,,,,,RSSSF Brasil,ogol:4323506,,
+1912 LMSA-0052,1912 LMSA,2º Turno,,,1912-10-20,,Fluminense,Paysandu-RJ,2,4,,,,,,,RSSSF Brasil,ogol:4323507,,
+1912 LMSA-0053,1912 LMSA,2º Turno,,,1912-10-27,,Flamengo,Fluminense,4,0,,,,,,,RSSSF Brasil,ogol:4323502,,
+1912 LMSA-0054,1912 LMSA,2º Turno,,,1912-10-27,,América-RJ,Rio Cricket,3,0,,,,,,,RSSSF Brasil,ogol:4323503,,
+1912 LMSA-0055,1912 LMSA,2º Turno,,,1912-10-27,16:00,Bangu,São Cristóvão,8,0,,,,,,,RSSSF Brasil,ogol:4323504,,
+1912 LMSA-0056,1912 LMSA,2º Turno,,,1912-11-01,,São Cristóvão,Flamengo,0,3,,,,,,,ogol,ogol:4323501,,
 1913-0001,1913,1º Turno,,,1913-05-03,,Paysandu-RJ,Fluminense,5,4,,,,,,,RSSSF Brasil,ogol:4322803,,Rua Guanabara
 1913-0002,1913,1º Turno,,,1913-05-03,,América-RJ,SC Americano-RJ,9,1,,,,,,,RSSSF Brasil,ogol:4322804,,Rua Campos Salles
 1913-0003,1913,1º Turno,,,1913-05-04,,Flamengo,São Cristóvão,2,3,,,,,,,RSSSF Brasil,ogol:4322802,,Rua Campos Salles
@@ -335,47 +341,49 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1915-0001,1915,Fase preliminar,,,,,Andarahy,Rio Cricket,2,2,,,,,,,RSSSF Brasil,,,
 1915-0002,1915,Fase preliminar,,,,,Rio Cricket,Andarahy,2,2,,,,,,,RSSSF Brasil,,,
 1915-0003,1915,Fase preliminar,,,,,Andarahy,Rio Cricket,4,2,,,,,,,RSSSF Brasil,,,
-1915-0004,1915,Primeira fase,,,1915-05-03,,São Cristóvão,Fluminense,1,3,,,,,,,ogol,ogol:4320108,,
-1915-0005,1915,Primeira fase,,,1915-05-09,,Fluminense,Flamengo,0,5,,,,,,,ogol,ogol:4320106,,
-1915-0006,1915,Primeira fase,,,1915-05-09,,Rio Cricket,Botafogo,0,3,,,,,,,ogol,ogol:4320107,,
-1915-0007,1915,Primeira fase,,,1915-05-13,,Botafogo,América-RJ,1,0,,,,,,,ogol,ogol:4320105,,
-1915-0008,1915,Primeira fase,,,1915-05-16,,Fluminense,Rio Cricket,3,1,,,,,,,ogol,ogol:4320103,,
-1915-0009,1915,Primeira fase,,,1915-05-16,15:50,Bangu,América-RJ,0,5,,,,,,,ogol,ogol:4320104,,
-1915-0010,1915,Primeira fase,,,1915-05-23,,São Cristóvão,Flamengo,0,5,,,,,,,ogol,ogol:4320102,,
-1915-0011,1915,Primeira fase,,,1915-05-23,15:50,Bangu,Fluminense,3,5,,,,,,,ogol,ogol:4320101,,
-1915-0012,1915,Primeira fase,,,1915-05-30,,Flamengo,Botafogo,2,1,,,,,,,ogol,ogol:4320099,,
-1915-0013,1915,Primeira fase,,,1915-05-30,,Rio Cricket,América-RJ,0,8,,,,,,,ogol,ogol:4320100,,
-1915-0014,1915,Primeira fase,,,1915-06-13,,América-RJ,São Cristóvão,3,1,,,,,,,ogol,ogol:4320098,,
-1915-0015,1915,Primeira fase,,,1915-06-13,15:30,Rio Cricket,Bangu,3,1,,,,,,,ogol,ogol:4320097,,
-1915-0016,1915,Primeira fase,,,1915-07-04,,Fluminense,Botafogo,2,2,,,,,,,ogol,ogol:4320096,,
-1915-0017,1915,Primeira fase,,,1915-07-04,15:30,Bangu,São Cristóvão,8,2,,,,,,,ogol,ogol:4320095,,
-1915-0018,1915,Primeira fase,,,1915-07-11,,São Cristóvão,Rio Cricket,,,,,awd,,,,ogol,ogol:4320093,,"W.O.: vitória do Rio Cricket (a página dá 0-1); Futebol Nacional (0-WO: O São Cristóvão deixou de comparecer a este jogo por estar com seu elenco completamente desfalcado após a partida contra o Bangu, em que o time terminou o jogo com apenas seis atletas em campo, ficando todos os outros contundidos; D-59 A, BRARJ1-010)"
-1915-0019,1915,Primeira fase,,,1915-07-11,,América-RJ,Flamengo,2,4,,,,,,,ogol,ogol:4320094,,
-1915-0020,1915,Primeira fase,,,1915-07-18,15:30,Botafogo,Bangu,4,1,,,,,,,ogol,ogol:4320092,,
-1915-0021,1915,Primeira fase,,,1915-07-25,,Botafogo,São Cristóvão,3,1,,,,,,,ogol,ogol:4320090,,
-1915-0022,1915,Primeira fase,,,1915-07-25,15:50,Bangu,Flamengo,0,4,,,,,,,ogol,ogol:4320091,,
-1915-0023,1915,Primeira fase,,,1915-08-01,,Rio Cricket,Flamengo,2,5,,,,,,,ogol,ogol:4320088,,
-1915-0024,1915,Primeira fase,,,1915-08-01,,Fluminense,São Cristóvão,9,1,,,,,,,ogol,ogol:4320089,,
-1915-0025,1915,Primeira fase,,,1915-08-15,,Botafogo,Rio Cricket,6,3,,,,,,,ogol,ogol:4320087,,
-1915-0026,1915,Primeira fase,,,1915-08-15,15:40,América-RJ,Bangu,6,1,,,,,,,ogol,ogol:4320086,,
-1915-0027,1915,Primeira fase,,,1915-08-22,,Flamengo,Fluminense,1,1,,,,,,,ogol,ogol:4320085,,
-1915-0028,1915,Primeira fase,,,1915-08-22,15:40,São Cristóvão,Bangu,3,0,,,,,,,ogol,ogol:4320084,,
-1915-0029,1915,Primeira fase,,,1915-08-29,,Rio Cricket,Fluminense,0,5,,,,,,,ogol,ogol:4320082,,
-1915-0030,1915,Primeira fase,,,1915-08-29,,América-RJ,Botafogo,3,0,,,,,,,ogol,ogol:4320083,,
-1915-0031,1915,Primeira fase,,,1915-09-05,,Flamengo,São Cristóvão,0,0,,,,,,,ogol,ogol:4320081,,
-1915-0032,1915,Primeira fase,,,1915-09-05,15:40,Fluminense,Bangu,5,0,,,,,,,ogol,ogol:4320080,,
-1915-0033,1915,Primeira fase,,,1915-09-19,,Botafogo,Flamengo,0,0,,,,,,,ogol,ogol:4320078,,
-1915-0034,1915,Primeira fase,,,1915-09-19,,América-RJ,Rio Cricket,7,0,,,,,,,ogol,ogol:4320079,,
-1915-0035,1915,Primeira fase,,,1915-09-26,,São Cristóvão,América-RJ,1,3,,,,,,,ogol,ogol:4320077,,
-1915-0036,1915,Primeira fase,,,1915-09-26,15:40,Bangu,Rio Cricket,4,1,,,,,,,ogol,ogol:4320076,,
-1915-0037,1915,Primeira fase,,,1915-10-10,,Flamengo,América-RJ,2,2,,,,,,,ogol,ogol:4320074,,
-1915-0038,1915,Primeira fase,,,1915-10-10,,Rio Cricket,São Cristóvão,1,4,,,,,,,ogol,ogol:4320075,,
-1915-0039,1915,Primeira fase,,,1915-10-12,,Botafogo,Fluminense,1,4,,,,,,,ogol,ogol:4320073,,
-1915-0040,1915,Primeira fase,,,1915-10-17,,Fluminense,América-RJ,2,1,,,,,,,ogol,ogol:4320072,,
-1915-0041,1915,Primeira fase,,,1915-10-17,15:40,Bangu,Botafogo,4,2,,,,,,,ogol,ogol:4320071,,
-1915-0042,1915,Primeira fase,,,1915-10-31,,São Cristóvão,Botafogo,4,1,,,,,,,ogol,ogol:4320069,,
-1915-0043,1915,Primeira fase,,,1915-10-31,15:50,Flamengo,Bangu,5,1,,,,,,,ogol,ogol:4320070,,
-1915-0044,1915,Primeira fase,,,1915-11-01,,América-RJ,Fluminense,5,3,,,,,,,ogol,ogol:4320068,,
+1915-0004,1915,1º Turno,,,1915-05-02,,Flamengo,Rio Cricket,2,2,,,,,,,RSSSF Brasil,ogol:4320109,,General Severiano
+1915-0005,1915,1º Turno,,,1915-05-03,,São Cristóvão,Fluminense,1,3,,,,,,,RSSSF Brasil,ogol:4320108,,Laranjeiras
+1915-0006,1915,1º Turno,,,1915-05-09,,Fluminense,Flamengo,0,5,,,,,,,RSSSF Brasil,ogol:4320106,,Laranjeiras
+1915-0007,1915,1º Turno,,,1915-05-09,,Rio Cricket,Botafogo,0,3,,,,,,,RSSSF Brasil,ogol:4320107,,Icarahy
+1915-0008,1915,1º Turno,,,1915-05-13,,Botafogo,América-RJ,1,0,,,,,,,RSSSF Brasil,ogol:4320105,,General Severiano
+1915-0009,1915,1º Turno,,,1915-05-16,,Fluminense,Rio Cricket,3,1,,,,,,,RSSSF Brasil,ogol:4320103,,Laranjeiras
+1915-0010,1915,1º Turno,,,1915-05-16,15:50,Bangu,América-RJ,0,5,,,,,,,RSSSF Brasil,ogol:4320104,,Rua Ferrer
+1915-0011,1915,1º Turno,,,1915-05-23,,São Cristóvão,Flamengo,0,5,,,,,,,RSSSF Brasil,ogol:4320102,,Laranjeiras
+1915-0012,1915,1º Turno,,,1915-05-23,15:50,Bangu,Fluminense,3,5,,,,,,,RSSSF Brasil,ogol:4320101,,Rua Ferrer
+1915-0013,1915,1º Turno,,,1915-05-30,,Flamengo,Botafogo,2,1,,,,,,,RSSSF Brasil,ogol:4320099,,General Severiano
+1915-0014,1915,1º Turno,,,1915-05-30,,Rio Cricket,América-RJ,0,8,,,,,,,RSSSF Brasil,ogol:4320100,,Icarahy
+1915-0015,1915,1º Turno,,,1915-06-13,,América-RJ,São Cristóvão,3,1,,,,,,,RSSSF Brasil,ogol:4320098,,Campos Salles
+1915-0016,1915,1º Turno,,,1915-06-13,15:30,Rio Cricket,Bangu,3,1,,,,,,,RSSSF Brasil,ogol:4320097,,Icarahy
+1915-0017,1915,1º Turno,,,1915-07-04,,Fluminense,Botafogo,2,2,,,,,,,RSSSF Brasil,ogol:4320096,,Laranjeiras
+1915-0018,1915,1º Turno,,,1915-07-04,15:30,Bangu,São Cristóvão,8,2,,,,,,,RSSSF Brasil,ogol:4320095,,Rua Ferrer
+1915-0019,1915,1º Turno,,,1915-07-11,,São Cristóvão,Rio Cricket,,,,,awd,,,,ogol,ogol:4320093,,"W.O.: vitória do Rio Cricket (a página dá 0-1); Futebol Nacional (0-WO: O São Cristóvão deixou de comparecer a este jogo por estar com seu elenco completamente desfalcado após a partida contra o Bangu, em que o time terminou o jogo com apenas seis atletas em campo, ficando todos os outros contundidos; D-59 A, BRARJ1-010)"
+1915-0020,1915,1º Turno,,,1915-07-11,,América-RJ,Flamengo,2,4,,,,,,,RSSSF Brasil,ogol:4320094,,Campos Salles
+1915-0021,1915,1º Turno,,,1915-07-18,,América-RJ,Fluminense,2,2,,,,,,,RSSSF Brasil,,,Campos Salles
+1915-0022,1915,1º Turno,,,1915-07-18,15:30,Botafogo,Bangu,4,1,,,,,,,RSSSF Brasil,ogol:4320092,,General Severiano
+1915-0023,1915,1º Turno,,,1915-07-25,,Botafogo,São Cristóvão,3,1,,,,,,,RSSSF Brasil,ogol:4320090,,General Severiano
+1915-0024,1915,1º Turno,,,1915-07-25,15:50,Bangu,Flamengo,0,4,,,,,,,RSSSF Brasil,ogol:4320091,,Rua Ferrer
+1915-0025,1915,2º Turno,,,1915-08-01,,Rio Cricket,Flamengo,2,5,,,,,,,RSSSF Brasil,ogol:4320088,,Icarahy
+1915-0026,1915,2º Turno,,,1915-08-01,,Fluminense,São Cristóvão,9,1,,,,,,,RSSSF Brasil,ogol:4320089,,Laranjeiras
+1915-0027,1915,2º Turno,,,1915-08-15,,Botafogo,Rio Cricket,6,3,,,,,,,RSSSF Brasil,ogol:4320087,,General Severiano
+1915-0028,1915,2º Turno,,,1915-08-15,15:40,América-RJ,Bangu,6,1,,,,,,,RSSSF Brasil,ogol:4320086,,Campos Salles
+1915-0029,1915,2º Turno,,,1915-08-22,,Flamengo,Fluminense,1,1,,,,,,,RSSSF Brasil,ogol:4320085,,General Severiano
+1915-0030,1915,2º Turno,,,1915-08-22,15:40,São Cristóvão,Bangu,3,0,,,,,,,RSSSF Brasil,ogol:4320084,,Laranjeiras
+1915-0031,1915,2º Turno,,,1915-08-29,,Rio Cricket,Fluminense,0,5,,,,,,,RSSSF Brasil,ogol:4320082,,Icarahy
+1915-0032,1915,2º Turno,,,1915-08-29,,América-RJ,Botafogo,3,0,,,,,,,RSSSF Brasil,ogol:4320083,,Campos Salles
+1915-0033,1915,2º Turno,,,1915-09-05,,Flamengo,São Cristóvão,0,0,,,,,,,RSSSF Brasil,ogol:4320081,,General Severiano
+1915-0034,1915,2º Turno,,,1915-09-05,15:40,Fluminense,Bangu,5,0,,,,,,,RSSSF Brasil,ogol:4320080,,Laranjeiras
+1915-0035,1915,2º Turno,,,1915-09-19,,América-RJ,Rio Cricket,6,0,,,,,,,RSSSF Brasil,ogol:4320079,,Campos Salles
+1915-0036,1915,2º Turno,,,1915-09-19,,Botafogo,Flamengo,0,0,,,,,,,RSSSF Brasil,ogol:4320078,,General Severiano
+1915-0037,1915,2º Turno,,,1915-09-26,,São Cristóvão,América-RJ,1,3,,,,,,,RSSSF Brasil,ogol:4320077,,Laranjeiras
+1915-0038,1915,2º Turno,,,1915-09-26,15:40,Bangu,Rio Cricket,4,1,,,,,,,RSSSF Brasil,ogol:4320076,,Rua Ferrer
+1915-0039,1915,2º Turno,,,1915-10-10,,Flamengo,América-RJ,2,2,,,,,,,RSSSF Brasil,ogol:4320074,,General Severiano
+1915-0040,1915,2º Turno,,,1915-10-10,,Rio Cricket,São Cristóvão,1,4,,,,,,,RSSSF Brasil,ogol:4320075,,Icarahy
+1915-0041,1915,2º Turno,,,1915-10-12,,Botafogo,Fluminense,1,4,,,,,,,RSSSF Brasil,ogol:4320073,,General Severiano
+1915-0042,1915,2º Turno,,,1915-10-17,,Fluminense,América-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4320072,,Laranjeiras
+1915-0043,1915,2º Turno,,,1915-10-17,15:40,Bangu,Botafogo,4,2,,,,,,,RSSSF Brasil,ogol:4320071,,Rua Ferrer
+1915-0044,1915,2º Turno,,,1915-10-31,,São Cristóvão,Botafogo,4,1,,,,,,,RSSSF Brasil,ogol:4320069,,Laranjeiras
+1915-0045,1915,2º Turno,,,1915-10-31,15:50,Flamengo,Bangu,5,1,,,,,,,RSSSF Brasil,ogol:4320070,,Rua Paysandu
+1915-0046,1915,2º Turno,,,1915-11-01,,América-RJ,Fluminense,5,3,,,,,,,ogol,ogol:4320068,,
 1916-0001,1916,Fase única,,,1916-05-03,,Fluminense,São Cristóvão,3,3,,,,,,,RSSSF Brasil,ogol:4319966,,Rua Guanabara
 1916-0002,1916,Fase única,,,1916-05-07,,Andarahy,Flamengo,0,4,,,,,,,ogol,ogol:4319964,,
 1916-0003,1916,Fase única,,,1916-05-07,16:00,Bangu,América-RJ,2,0,,,,,,,RSSSF Brasil,ogol:4319965,,Rua Ferrer
@@ -1016,60 +1024,62 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1923-0056,1923,Série B,,,1923-08-26,,Villa Isabel,Americano FC Rio,10,0,,,,,,,RSSSF Brasil,,,Jardim Zoológico
 1923-0057,1923,Série B,,,1923-09-20,,Villa Isabel,Mangueira,3,2,,,,,,,RSSSF Brasil,,,Rua General Severiano
 1923-0058,1923,Primeira fase,,,1923-10-14,,Botafogo,Villa Isabel,3,1,,,,,,,RSSSF Brasil,ogol:4319923,,
-1923-0059,1923,Primeira fase,Série A,,1923-04-15,,Vasco,Andarahy,,,,,awd,,,,ogol,ogol:4319869,,W.O.: vitória do Vasco (o ogol não diz o vencedor; vencedor pela tabela publicada)
-1923-0060,1923,Primeira fase,Série A,,1923-04-15,,São Cristóvão,América-RJ,1,4,,,,,,,RSSSF Brasil,ogol:4319868,,Rua Figueira de Mello
+1923-0059,1923,Primeira fase,Série A,,1923-04-15,,São Cristóvão,América-RJ,1,4,,,,,,,RSSSF Brasil,ogol:4319868,,Rua Figueira de Mello
+1923-0060,1923,Primeira fase,Série A,,1923-04-15,,Vasco,Andarahy,,,,,awd,,,,RSSSF Brasil,ogol:4319869,,W.O.: vitória do Vasco; pontos dados fora de campo (o Andarahy usou jogador irregular); placar de campo 1-1; Rua General Severiano
 1923-0061,1923,Primeira fase,Série A,,1923-04-15,16:10,Bangu,Botafogo,3,5,,,,,,,RSSSF Brasil,ogol:4319867,,Rua Ferrer
-1923-0062,1923,Primeira fase,Série A,,1923-04-22,,Andarahy,São Cristóvão,,,,,awd,,,,ogol,ogol:4319872,,W.O.: vitória do São Cristóvão (o ogol não diz o vencedor; vencedor pela tabela publicada)
-1923-0063,1923,Primeira fase,Série A,,1923-04-22,,Botafogo,Vasco,1,3,,,,,,,RSSSF Brasil,ogol:4319871,,Rua General Severiano
+1923-0062,1923,Primeira fase,Série A,,1923-04-22,,Botafogo,Vasco,1,3,,,,,,,RSSSF Brasil,ogol:4319871,,Rua General Severiano
+1923-0063,1923,Primeira fase,Série A,,1923-04-22,,Andarahy,São Cristóvão,,,,,awd,,,,RSSSF Brasil,ogol:4319872,,W.O.: vitória do São Cristóvão; pontos dados fora de campo (o Andarahy usou jogador irregular); placar de campo 0-0; Rua Prefeito Serzedello Corrêa
 1923-0064,1923,Primeira fase,Série A,,1923-04-22,15:50,Bangu,América-RJ,6,1,,,,,,,RSSSF Brasil,ogol:4319870,,Rua Ferrer
 1923-0065,1923,Primeira fase,Série A,,1923-04-29,,Flamengo,Vasco,1,3,,,,,,,RSSSF Brasil,ogol:4319873,,Rua Paysandu
-1923-0066,1923,Primeira fase,Série A,,1923-04-29,15:50,Bangu,Fluminense,1,5,,,,,,,RSSSF Brasil,ogol:4319874,,Rua Ferrer
-1923-0067,1923,Primeira fase,Série A,,1923-05-06,,Fluminense,Botafogo,3,5,,,,,,,RSSSF Brasil,ogol:4319876,,Laranjeiras
-1923-0068,1923,Primeira fase,Série A,,1923-05-06,,São Cristóvão,Flamengo,1,3,,,,,,,RSSSF Brasil,ogol:4319877,,Rua F. de Mello
-1923-0069,1923,Primeira fase,Série A,,1923-05-13,,Andarahy,Bangu,2,2,,,,,,,RSSSF Brasil,ogol:4319878,,Rua Pref. Serzedello Corrêa
-1923-0070,1923,Primeira fase,Série A,,1923-05-13,,América-RJ,Vasco,0,1,,,,,,,RSSSF Brasil,ogol:4319879,,Rua Campos Salles
-1923-0071,1923,Primeira fase,Série A,,1923-05-13,,Flamengo,Fluminense,1,1,,,,,,,RSSSF Brasil,ogol:4319880,,Rua Paysandu
-1923-0072,1923,Primeira fase,Série A,,1923-05-20,,Vasco,Fluminense,1,0,,,,,,,RSSSF Brasil,ogol:4319882,,Laranjeiras
-1923-0073,1923,Primeira fase,Série A,,1923-05-20,,América-RJ,Botafogo,1,0,,,,,,,RSSSF Brasil,ogol:4319883,,Rua Campos Salles
-1923-0074,1923,Primeira fase,Série A,,1923-05-20,15:50,Bangu,São Cristóvão,1,2,,,,,,,RSSSF Brasil,ogol:4319881,,Rua Ferrer
-1923-0075,1923,Primeira fase,Série A,,1923-05-27,,América-RJ,Fluminense,2,4,,,,,,,RSSSF Brasil,ogol:4319884,,Rua Campos Salles
-1923-0076,1923,Primeira fase,Série A,,1923-05-27,,Flamengo,Botafogo,4,1,,,,,,,RSSSF Brasil,ogol:4319885,,Rua Paysandu
-1923-0077,1923,Primeira fase,Série A,,1923-06-03,,Flamengo,Andarahy,4,1,,,,,,,RSSSF Brasil,ogol:4319886,,Rua Paysandu
-1923-0078,1923,Primeira fase,Série A,,1923-06-03,,São Cristóvão,Botafogo,6,1,,,,,,,RSSSF Brasil,ogol:4319888,,Rua Figueira de Mello
-1923-0079,1923,Primeira fase,Série A,,1923-06-03,15:30,Vasco,Bangu,3,2,,,,,,,RSSSF Brasil,ogol:4319887,,Laranjeiras
-1923-0080,1923,Primeira fase,Série A,,1923-06-10,,Fluminense,Andarahy,3,3,,,,,,,RSSSF Brasil,ogol:4319889,,Laranjeiras
-1923-0081,1923,Primeira fase,Série A,,1923-06-10,,São Cristóvão,Vasco,2,3,,,,,,,RSSSF Brasil,ogol:4319890,,Rua Figueira de Mello
-1923-0082,1923,Primeira fase,Série A,,1923-06-10,,América-RJ,Flamengo,1,3,,,,,,,RSSSF Brasil,ogol:4319891,,Rua Campos Salles
-1923-0083,1923,Primeira fase,Série A,,1923-06-17,,Botafogo,Andarahy,2,4,,,,,,,RSSSF Brasil,ogol:4319892,,Rua General Severiano
-1923-0084,1923,Primeira fase,Série A,,1923-06-17,,São Cristóvão,Fluminense,4,1,,,,,,,RSSSF Brasil,ogol:4319893,,Rua Figueira de Mello
-1923-0085,1923,Primeira fase,Série A,,1923-06-17,15:40,Flamengo,Bangu,6,0,,,,,,,RSSSF Brasil,ogol:4319894,,Rua Paysandu
-1923-0086,1923,Primeira fase,Série A,,1923-06-24,,Andarahy,Vasco,1,3,,,,,,,RSSSF Brasil,ogol:4319896,,Rua Pref. Serzedello Corrêa
-1923-0087,1923,Primeira fase,Série A,,1923-06-24,,América-RJ,São Cristóvão,0,0,,,,,,,RSSSF Brasil,ogol:4319897,,Rua Campos Salles
-1923-0088,1923,Primeira fase,Série A,,1923-06-24,15:20,Botafogo,Bangu,0,2,,,,,,,RSSSF Brasil,ogol:4319895,,Rua General Severiano
-1923-0089,1923,Primeira fase,Série A,,1923-07-01,,Vasco,Botafogo,3,2,,,,,,,RSSSF Brasil,ogol:4319898,,Laranjeiras
-1923-0090,1923,Primeira fase,Série A,,1923-07-01,,América-RJ,Bangu,3,3,,,,,,,RSSSF Brasil,ogol:4319899,,Rua Campos Salles
-1923-0091,1923,Primeira fase,Série A,,1923-07-08,,Botafogo,Fluminense,1,2,,,,,,,RSSSF Brasil,ogol:4319900,,Rua General Severiano
-1923-0092,1923,Primeira fase,Série A,,1923-07-08,,São Cristóvão,Andarahy,6,2,,,,,,,RSSSF Brasil,ogol:4319901,,Rua Figueira de Mello
-1923-0093,1923,Primeira fase,Série A,,1923-07-08,,Vasco,Flamengo,2,3,,,,,,,RSSSF Brasil,ogol:4319902,,Laranjeiras
-1923-0094,1923,Primeira fase,Série A,,1923-07-14,,Fluminense,Flamengo,2,2,,,,,,,RSSSF Brasil,ogol:4319903,,Laranjeiras
-1923-0095,1923,Primeira fase,Série A,,1923-07-14,,Botafogo,São Cristóvão,2,3,,,,,,,RSSSF Brasil,ogol:4319904,,Rua General Severiano
-1923-0096,1923,Primeira fase,Série A,,1923-07-14,15:40,Bangu,Andarahy,2,0,,,,,,,RSSSF Brasil,ogol:4319905,,Rua Ferrer
-1923-0097,1923,Primeira fase,Série A,,1923-07-22,,Vasco,América-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4319907,,Laranjeiras
-1923-0098,1923,Primeira fase,Série A,,1923-07-22,15:20,São Cristóvão,Bangu,5,1,,,,,,,RSSSF Brasil,ogol:4319906,,Rua Figueira de Mello
-1923-0099,1923,Primeira fase,Série A,,1923-07-29,,Fluminense,Vasco,1,2,,,,,,,RSSSF Brasil,ogol:4319909,,Laranjeiras
-1923-0100,1923,Primeira fase,Série A,,1923-07-29,,Bangu,Flamengo,3,3,,,,,,,RSSSF Brasil,ogol:4319910,,Rua Ferrer
-1923-0101,1923,Primeira fase,Série A,,1923-08-05,,Fluminense,Bangu,6,0,,,,,,,RSSSF Brasil,ogol:4319911,,Laranjeiras
-1923-0102,1923,Primeira fase,Série A,,1923-08-05,,Botafogo,Flamengo,1,4,,,,,,,RSSSF Brasil,ogol:4319912,,Rua General Severiano
-1923-0103,1923,Primeira fase,Série A,,1923-08-05,,América-RJ,Andarahy,2,1,,,,,,,RSSSF Brasil,ogol:4319913,,Rua Campos Salles
-1923-0104,1923,Primeira fase,Série A,,1923-08-12,,Fluminense,América-RJ,3,1,,,,,,,RSSSF Brasil,ogol:4319914,,Laranjeiras
-1923-0105,1923,Primeira fase,Série A,,1923-08-12,,Andarahy,Flamengo,3,2,,,,,,,RSSSF Brasil,ogol:4319915,,Rua Pref. Serzedello Corrêa
-1923-0106,1923,Primeira fase,Série A,,1923-08-12,,Vasco,São Cristóvão,3,2,,,,,,,RSSSF Brasil,ogol:4319916,,Rua General Severiano
-1923-0107,1923,Primeira fase,Série A,,1923-08-19,,Flamengo,São Cristóvão,2,1,,,,,,,RSSSF Brasil,ogol:4319917,,Rua Paysandu
-1923-0108,1923,Primeira fase,Série A,,1923-08-19,,Botafogo,América-RJ,0,1,,,,,,,RSSSF Brasil,ogol:4319918,,Rua General Severiano
-1923-0109,1923,Primeira fase,Série A,,1923-08-19,15:50,Bangu,Vasco,2,2,,,,,,,RSSSF Brasil,ogol:4319919,,Rua Ferrer
-1923-0110,1923,Primeira fase,Série A,,1923-08-26,,Andarahy,Botafogo,,,,,awd,,,,ogol,ogol:4319922,,W.O.: vitória do Andarahy (o ogol não diz o vencedor; vencedor pela tabela publicada)
-1923-0111,1923,Primeira fase,Série A,,1923-08-26,,Fluminense,São Cristóvão,0,1,,,,,,,RSSSF Brasil,ogol:4319920,,Laranjeiras
-1923-0112,1923,Primeira fase,Série A,,1923-08-26,,Flamengo,América-RJ,1,3,,,,,,,RSSSF Brasil,ogol:4319921,[Aug 26] Andarahy 0-wo Botafogo  [Rua Pref. Serzedello Corrêa],Rua Paysandu
+1923-0066,1923,Primeira fase,Série A,,1923-04-29,,Andarahy,América-RJ,0,0,,,,,,,RSSSF Brasil,ogol:4319875,,Rua Prefeito Serzedello Corrêa
+1923-0067,1923,Primeira fase,Série A,,1923-04-29,15:50,Bangu,Fluminense,1,5,,,,,,,RSSSF Brasil,ogol:4319874,,Rua Ferrer
+1923-0068,1923,Primeira fase,Série A,,1923-05-06,,Fluminense,Botafogo,3,5,,,,,,,RSSSF Brasil,ogol:4319876,,Laranjeiras
+1923-0069,1923,Primeira fase,Série A,,1923-05-06,,São Cristóvão,Flamengo,1,3,,,,,,,RSSSF Brasil,ogol:4319877,,Rua F. de Mello
+1923-0070,1923,Primeira fase,Série A,,1923-05-13,,Andarahy,Bangu,2,2,,,,,,,RSSSF Brasil,ogol:4319878,,Rua Pref. Serzedello Corrêa
+1923-0071,1923,Primeira fase,Série A,,1923-05-13,,América-RJ,Vasco,0,1,,,,,,,RSSSF Brasil,ogol:4319879,,Rua Campos Salles
+1923-0072,1923,Primeira fase,Série A,,1923-05-13,,Flamengo,Fluminense,1,1,,,,,,,RSSSF Brasil,ogol:4319880,,Rua Paysandu
+1923-0073,1923,Primeira fase,Série A,,1923-05-20,,Vasco,Fluminense,1,0,,,,,,,RSSSF Brasil,ogol:4319882,,Laranjeiras
+1923-0074,1923,Primeira fase,Série A,,1923-05-20,,América-RJ,Botafogo,1,0,,,,,,,RSSSF Brasil,ogol:4319883,,Rua Campos Salles
+1923-0075,1923,Primeira fase,Série A,,1923-05-20,15:50,Bangu,São Cristóvão,1,2,,,,,,,RSSSF Brasil,ogol:4319881,,Rua Ferrer
+1923-0076,1923,Primeira fase,Série A,,1923-05-27,,América-RJ,Fluminense,2,4,,,,,,,RSSSF Brasil,ogol:4319884,,Rua Campos Salles
+1923-0077,1923,Primeira fase,Série A,,1923-05-27,,Flamengo,Botafogo,4,1,,,,,,,RSSSF Brasil,ogol:4319885,,Rua Paysandu
+1923-0078,1923,Primeira fase,Série A,,1923-06-03,,Flamengo,Andarahy,4,1,,,,,,,RSSSF Brasil,ogol:4319886,,Rua Paysandu
+1923-0079,1923,Primeira fase,Série A,,1923-06-03,,São Cristóvão,Botafogo,6,1,,,,,,,RSSSF Brasil,ogol:4319888,,Rua Figueira de Mello
+1923-0080,1923,Primeira fase,Série A,,1923-06-03,15:30,Vasco,Bangu,3,2,,,,,,,RSSSF Brasil,ogol:4319887,,Laranjeiras
+1923-0081,1923,Primeira fase,Série A,,1923-06-10,,Fluminense,Andarahy,3,3,,,,,,,RSSSF Brasil,ogol:4319889,,Laranjeiras
+1923-0082,1923,Primeira fase,Série A,,1923-06-10,,São Cristóvão,Vasco,2,3,,,,,,,RSSSF Brasil,ogol:4319890,,Rua Figueira de Mello
+1923-0083,1923,Primeira fase,Série A,,1923-06-10,,América-RJ,Flamengo,1,3,,,,,,,RSSSF Brasil,ogol:4319891,,Rua Campos Salles
+1923-0084,1923,Primeira fase,Série A,,1923-06-17,,Botafogo,Andarahy,2,4,,,,,,,RSSSF Brasil,ogol:4319892,,Rua General Severiano
+1923-0085,1923,Primeira fase,Série A,,1923-06-17,,São Cristóvão,Fluminense,4,1,,,,,,,RSSSF Brasil,ogol:4319893,,Rua Figueira de Mello
+1923-0086,1923,Primeira fase,Série A,,1923-06-17,15:40,Flamengo,Bangu,6,0,,,,,,,RSSSF Brasil,ogol:4319894,,Rua Paysandu
+1923-0087,1923,Primeira fase,Série A,,1923-06-24,,Andarahy,Vasco,1,3,,,,,,,RSSSF Brasil,ogol:4319896,,Rua Pref. Serzedello Corrêa
+1923-0088,1923,Primeira fase,Série A,,1923-06-24,,América-RJ,São Cristóvão,0,0,,,,,,,RSSSF Brasil,ogol:4319897,,Rua Campos Salles
+1923-0089,1923,Primeira fase,Série A,,1923-06-24,15:20,Botafogo,Bangu,0,2,,,,,,,RSSSF Brasil,ogol:4319895,,Rua General Severiano
+1923-0090,1923,Primeira fase,Série A,,1923-07-01,,Vasco,Botafogo,3,2,,,,,,,RSSSF Brasil,ogol:4319898,,Laranjeiras
+1923-0091,1923,Primeira fase,Série A,,1923-07-01,,América-RJ,Bangu,3,3,,,,,,,RSSSF Brasil,ogol:4319899,,Rua Campos Salles
+1923-0092,1923,Primeira fase,Série A,,1923-07-08,,Botafogo,Fluminense,1,2,,,,,,,RSSSF Brasil,ogol:4319900,,Rua General Severiano
+1923-0093,1923,Primeira fase,Série A,,1923-07-08,,São Cristóvão,Andarahy,6,2,,,,,,,RSSSF Brasil,ogol:4319901,,Rua Figueira de Mello
+1923-0094,1923,Primeira fase,Série A,,1923-07-08,,Vasco,Flamengo,2,3,,,,,,,RSSSF Brasil,ogol:4319902,,Laranjeiras
+1923-0095,1923,Primeira fase,Série A,,1923-07-14,,Fluminense,Flamengo,2,2,,,,,,,RSSSF Brasil,ogol:4319903,,Laranjeiras
+1923-0096,1923,Primeira fase,Série A,,1923-07-14,,Botafogo,São Cristóvão,2,3,,,,,,,RSSSF Brasil,ogol:4319904,,Rua General Severiano
+1923-0097,1923,Primeira fase,Série A,,1923-07-14,15:40,Bangu,Andarahy,2,0,,,,,,,RSSSF Brasil,ogol:4319905,,Rua Ferrer
+1923-0098,1923,Primeira fase,Série A,,1923-07-22,,Vasco,América-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4319907,,Laranjeiras
+1923-0099,1923,Primeira fase,Série A,,1923-07-22,,Andarahy,Fluminense,2,2,,,,,,,RSSSF Brasil,ogol:4319908,,Rua Prefeito Serzedello Corrêa
+1923-0100,1923,Primeira fase,Série A,,1923-07-22,15:20,São Cristóvão,Bangu,5,1,,,,,,,RSSSF Brasil,ogol:4319906,,Rua Figueira de Mello
+1923-0101,1923,Primeira fase,Série A,,1923-07-29,,Fluminense,Vasco,1,2,,,,,,,RSSSF Brasil,ogol:4319909,,Laranjeiras
+1923-0102,1923,Primeira fase,Série A,,1923-07-29,,Bangu,Flamengo,3,3,,,,,,,RSSSF Brasil,ogol:4319910,,Rua Ferrer
+1923-0103,1923,Primeira fase,Série A,,1923-08-05,,Fluminense,Bangu,6,0,,,,,,,RSSSF Brasil,ogol:4319911,,Laranjeiras
+1923-0104,1923,Primeira fase,Série A,,1923-08-05,,Botafogo,Flamengo,1,4,,,,,,,RSSSF Brasil,ogol:4319912,,Rua General Severiano
+1923-0105,1923,Primeira fase,Série A,,1923-08-05,,América-RJ,Andarahy,2,1,,,,,,,RSSSF Brasil,ogol:4319913,,Rua Campos Salles
+1923-0106,1923,Primeira fase,Série A,,1923-08-12,,Fluminense,América-RJ,3,1,,,,,,,RSSSF Brasil,ogol:4319914,,Laranjeiras
+1923-0107,1923,Primeira fase,Série A,,1923-08-12,,Andarahy,Flamengo,3,2,,,,,,,RSSSF Brasil,ogol:4319915,,Rua Pref. Serzedello Corrêa
+1923-0108,1923,Primeira fase,Série A,,1923-08-12,,Vasco,São Cristóvão,3,2,,,,,,,RSSSF Brasil,ogol:4319916,,Rua General Severiano
+1923-0109,1923,Primeira fase,Série A,,1923-08-19,,Flamengo,São Cristóvão,2,1,,,,,,,RSSSF Brasil,ogol:4319917,,Rua Paysandu
+1923-0110,1923,Primeira fase,Série A,,1923-08-19,,Botafogo,América-RJ,0,1,,,,,,,RSSSF Brasil,ogol:4319918,,Rua General Severiano
+1923-0111,1923,Primeira fase,Série A,,1923-08-19,15:50,Bangu,Vasco,2,2,,,,,,,RSSSF Brasil,ogol:4319919,,Rua Ferrer
+1923-0112,1923,Primeira fase,Série A,,1923-08-26,,Andarahy,Botafogo,,,,,awd,,,,ogol,ogol:4319922,,W.O.: vitória do Andarahy (o ogol não diz o vencedor; vencedor pela tabela publicada)
+1923-0113,1923,Primeira fase,Série A,,1923-08-26,,Fluminense,São Cristóvão,0,1,,,,,,,RSSSF Brasil,ogol:4319920,,Laranjeiras
+1923-0114,1923,Primeira fase,Série A,,1923-08-26,,Flamengo,América-RJ,1,3,,,,,,,RSSSF Brasil,ogol:4319921,[Aug 26] Andarahy 0-wo Botafogo  [Rua Pref. Serzedello Corrêa],Rua Paysandu
 1924 LMDT-0001,1924 LMDT,Primeira fase,Série A,,1924-05-25,,Vasco,Villa Isabel,3,1,,,,,,,RSSSF Brasil,ogol:4320259,,
 1924 LMDT-0002,1924 LMDT,Primeira fase,Série A,,1924-05-25,,Palmeiras-RJ,River-RJ,3,3,,,,,,,RSSSF Brasil,ogol:4320260,,
 1924 LMDT-0003,1924 LMDT,Primeira fase,Série A,,1924-05-25,,Carioca FC,Andarahy,1,1,,,,,,,RSSSF Brasil,ogol:4320261,,
@@ -1557,10 +1567,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1928-0003,1928,1º Turno,,,1928-04-08,,Andarahy,Fluminense,4,2,,,,,,,RSSSF Brasil,ogol:4317123,,
 1928-0004,1928,1º Turno,,,1928-04-08,,Vasco,São Cristóvão,1,2,,,,,,,RSSSF Brasil,ogol:4317124,,
 1928-0005,1928,1º Turno,,,1928-04-08,15:30,Flamengo,Bangu,0,4,,,,,,,RSSSF Brasil,ogol:4317125,,
-1928-0006,1928,1º Turno,,,1928-04-15,,Fluminense,Villa Isabel,8,1,,,,,,,ogol,ogol:4317118,,
+1928-0006,1928,1º Turno,,,1928-04-15,,Fluminense,Villa Isabel,8,1,,,,,,,RSSSF Brasil,ogol:4317118,,
 1928-0007,1928,1º Turno,,,1928-04-15,,Andarahy,SC Brasil-RJ,3,2,,,,,,,RSSSF Brasil,ogol:4317119,,
 1928-0008,1928,1º Turno,,,1928-04-15,,Flamengo,América-RJ,1,3,,,,,,,RSSSF Brasil,ogol:4317120,,
-1928-0009,1928,1º Turno,,,1928-04-15,15:20,Bangu,Botafogo,2,2,,,,,,,RSSSF Brasil,ogol:4317117,,Bangu fielded ineligible player Aragão
+1928-0009,1928,1º Turno,,,1928-04-15,15:20,Bangu,Botafogo,,,,,awd,,,,RSSSF Brasil,ogol:4317117,,W.O.: vitória do Botafogo; pontos dados fora de campo; placar de campo 2-2; Bangu fielded ineligible player Aragão; points awarded to Botafogo
 1928-0010,1928,1º Turno,,,1928-04-22,,Botafogo,Fluminense,1,3,,,,,,,RSSSF Brasil,ogol:4317111,,
 1928-0011,1928,1º Turno,,,1928-04-22,,Vasco,Andarahy,4,0,,,,,,,RSSSF Brasil,ogol:4317112,,
 1928-0012,1928,1º Turno,,,1928-04-22,,Villa Isabel,América-RJ,0,5,,,,,,,RSSSF Brasil,ogol:4317113,,
@@ -1636,12 +1646,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1928-0082,1928,2º Turno,,,1928-09-23,,SC Brasil-RJ,Syrio e Libanez,1,2,,,,,,,RSSSF Brasil,ogol:4317029,,
 1928-0083,1928,2º Turno,,,1928-09-23,,Botafogo,São Cristóvão,2,1,,,,,,,RSSSF Brasil,ogol:4317031,,
 1928-0084,1928,2º Turno,,,1928-09-23,,Bangu,América-RJ,1,2,,,,,,,RSSSF Brasil,ogol:4317033,,
-1928-0085,1928,2º Turno,,,1928-09-30,,América-RJ,Botafogo,2,2,,,,,,,ogol,ogol:4317027,,
-1928-0086,1928,2º Turno,,,1928-09-30,,Fluminense,Syrio e Libanez,1,3,,,,,,,RSSSF Brasil,ogol:4317035,,
-1928-0087,1928,2º Turno,,,1928-09-30,,Flamengo,Vasco,1,2,,,,,,,RSSSF Brasil,ogol:4317028,,
-1928-0088,1928,2º Turno,,,1928-09-30,,Bangu,SC Brasil-RJ,5,0,,,,,,,RSSSF Brasil,ogol:4317030,,
-1928-0089,1928,2º Turno,,,1928-09-30,,Andarahy,São Cristóvão,4,6,,,,,,,RSSSF Brasil,ogol:4317032,,
-1928-0090,1928,2º Turno,,,1928-10-07,,Vasco,Villa Isabel,4,0,,,,,,,ogol,ogol:4317023,,
+1928-0085,1928,2º Turno,,,1928-09-30,,Fluminense,Syrio e Libanez,1,3,,,,,,,RSSSF Brasil,ogol:4317035,,
+1928-0086,1928,2º Turno,,,1928-09-30,,Flamengo,Vasco,1,2,,,,,,,RSSSF Brasil,ogol:4317028,,
+1928-0087,1928,2º Turno,,,1928-09-30,,Bangu,SC Brasil-RJ,5,0,,,,,,,RSSSF Brasil,ogol:4317030,,
+1928-0088,1928,2º Turno,,,1928-09-30,,Andarahy,São Cristóvão,4,6,,,,,,,RSSSF Brasil,ogol:4317032,,
+1928-0089,1928,2º Turno,,,1928-09-30,,América-RJ,Botafogo,,,,,awd,,,,RSSSF Brasil,ogol:4317027,,W.O.: vitória do América-RJ; pontos dados fora de campo; placar de campo 2-2; match awarded as win of América due to the fielding of an ineligible player by Botafogo (*)
+1928-0090,1928,2º Turno,,,1928-10-07,,Vasco,Villa Isabel,4,0,,,,,,,RSSSF Brasil,ogol:4317023,,
 1928-0091,1928,2º Turno,,,1928-10-07,,São Cristóvão,Fluminense,4,0,,,,,,,RSSSF Brasil,ogol:4317024,,
 1928-0092,1928,2º Turno,,,1928-10-07,,Flamengo,SC Brasil-RJ,2,0,,,,,,,RSSSF Brasil,ogol:4317025,,
 1928-0093,1928,2º Turno,,,1928-10-07,,Andarahy,Bangu,2,3,,,,,,,RSSSF Brasil,ogol:4317026,,
@@ -1968,14 +1978,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1931-0089,1931,Fase única,,,1931-11-22,,Andarahy,Botafogo,0,4,,,,,,,RSSSF Brasil,ogol:4312264,,
 1931-0090,1931,Fase única,,,1931-11-22,,América-RJ,Vasco,4,1,,,,,,,RSSSF Brasil,ogol:4312265,,
 1931-0091,1931,Fase única,,,1931-11-22,,SC Brasil-RJ,Flamengo,2,3,,,,,,,RSSSF Brasil,ogol:4312266,,match annulled
-1931-0092,1931,Fase única,,,1931-11-29,,São Cristóvão,América-RJ,,,,,awd,,,,ogol,ogol:4312267,,W.O.: vitória do América-RJ (o ogol não diz o vencedor; vencedor pela tabela publicada)
+1931-0092,1931,Fase única,,,1931-11-29,,São Cristóvão,América-RJ,,,,,awd,,,,RSSSF Brasil,ogol:4312267,,W.O.: vitória do América-RJ
 1931-0093,1931,Fase única,,,1931-11-29,,Carioca FC,SC Brasil-RJ,3,1,,,,,,,RSSSF Brasil,ogol:4312268,,
 1931-0094,1931,Fase única,,,1931-11-29,,Botafogo,Fluminense,1,2,,,,,,,RSSSF Brasil,ogol:4312269,,
 1931-0095,1931,Fase única,,,1931-11-29,,Bonsucesso,Andarahy,7,3,,,,,,,RSSSF Brasil,ogol:4312270,,
 1931-0096,1931,Fase única,,,1931-11-29,17:00,Bangu,Vasco,2,0,,,,,,,RSSSF Brasil,ogol:4312271,,
-1931-0097,1931,Fase única,,,1931-12-06,,São Cristóvão,Flamengo,3,4,,,,,,,ogol,ogol:4312274,,
-1931-0098,1931,Fase única,,,1931-12-06,,Fluminense,América-RJ,3,2,,,,,,,RSSSF Brasil,ogol:4312272,,
-1931-0099,1931,Fase única,,,1931-12-06,,Carioca FC,Andarahy,3,3,,,,,,,RSSSF Brasil,ogol:4312273,,Andarahy abandoned the pitch when Carioca scored
+1931-0097,1931,Fase única,,,1931-12-06,,Fluminense,América-RJ,3,2,,,,,,,RSSSF Brasil,ogol:4312272,,
+1931-0098,1931,Fase única,,,1931-12-06,,Carioca FC,Andarahy,,,,,awd,,,,RSSSF Brasil,ogol:4312273,,"W.O.: vitória do Carioca FC; pontos dados fora de campo; placar de campo 3-3; Andarahy abandoned the pitch when Carioca scored their 3rd goal, at 67'; points awarded to Carioca"
+1931-0099,1931,Fase única,,,1931-12-06,,São Cristóvão,Flamengo,3,4,,,,,,,RSSSF Brasil,ogol:4312274,,
 1931-0100,1931,Fase única,,,1931-12-06,,Botafogo,Bonsucesso,3,3,,,,,,,RSSSF Brasil,ogol:4312275,,
 1931-0101,1931,Fase única,,,1931-12-06,,Bangu,SC Brasil-RJ,2,0,,,,,,,RSSSF Brasil,ogol:4312276,,
 1931-0102,1931,Fase única,,,1931-12-13,,Fluminense,São Cristóvão,3,3,,,,,,,RSSSF Brasil,ogol:4312277,,
@@ -1988,7 +1998,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1931-0109,1931,Fase única,,,1931-12-20,,Carioca FC,Bangu,1,0,,,,,,,RSSSF Brasil,ogol:4312284,,
 1931-0110,1931,Fase única,,,1931-12-20,,Andarahy,SC Brasil-RJ,3,1,,,,,,,RSSSF Brasil,ogol:4312285,,
 1931-0111,1931,Fase única,,,1931-12-20,,América-RJ,Bonsucesso,3,1,,,,,,,RSSSF Brasil,ogol:4312286,,
-1931-0112,1931,Fase única,,,1932-01-03,,Carioca FC,Andarahy,3,1,,,,,,,ogol,ogol:4312289,,
+1931-0112,1931,Fase única,,,1931-12-27,,SC Brasil-RJ,Flamengo,,,,,awd,,,,RSSSF Brasil,ogol:4312287,,W.O.: vitória do Flamengo
+1931-0113,1931,Fase única,,,1932-01-03,,Carioca FC,Andarahy,3,1,,,,,,,ogol,ogol:4312289,,
 1932-0001,1932,Fase única,,,1932-04-24,,Andarahy,América-RJ,4,3,,,,,,,RSSSF Brasil,ogol:4315960,,
 1932-0002,1932,Fase única,,,1932-04-24,,Bonsucesso,Carioca FC,5,2,,,,,,,RSSSF Brasil,ogol:4315961,,
 1932-0003,1932,Fase única,,,1932-04-24,,Flamengo,Olaria,4,2,,,,,,,RSSSF Brasil,ogol:4315962,,
@@ -2122,101 +2133,102 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1932-0131,1932,Fase única,,,1932-10-16,,Fluminense,Olaria,1,5,,,,,,,RSSSF Brasil,ogol:4316089,,
 1932-0132,1932,Fase única,,,1932-10-16,,Carioca FC,América-RJ,4,3,,,,,,,RSSSF Brasil,ogol:4316090,,
 1932-0133,1932,Fase única,,,1932-10-16,,Botafogo,Andarahy,2,0,,,,,,,RSSSF Brasil,ogol:4316091,,
-1933 AMEA-0001,1933 AMEA,Fase única,,,1933-04-30,,Engenho de Dentro,Andarahy,1,2,,,,,,,ogol,ogol:4316123,,
-1933 AMEA-0002,1933 AMEA,Fase única,,,1933-04-30,,SC Brasil-RJ,Confiança-RJ,4,0,,,,,,,RSSSF Brasil,ogol:4316122,,SC Brasil fielded the ineligible player
-1933 AMEA-0003,1933 AMEA,Fase única,,,1933-04-30,,Flamengo,Olaria,2,2,,,,,,,RSSSF Brasil,,,
-1933 AMEA-0004,1933 AMEA,Fase única,,,1933-04-30,,River-RJ,Carioca FC,4,5,,,,,,,RSSSF Brasil,,,
-1933 AMEA-0005,1933 AMEA,Fase única,,,1933-05-07,,Confiança-RJ,Portuguesa-RJ,3,0,,,,,,,RSSSF Brasil,ogol:4316127,,
-1933 AMEA-0006,1933 AMEA,Fase única,,,1933-05-07,,Olaria,Andarahy,3,2,,,,,,,RSSSF Brasil,ogol:4316128,,
-1933 AMEA-0007,1933 AMEA,Fase única,,,1933-05-07,,Botafogo,Engenho de Dentro,5,1,,,,,,,RSSSF Brasil,ogol:4316129,,
-1933 AMEA-0008,1933 AMEA,Fase única,,,1933-05-07,,São Cristóvão,SC Brasil-RJ,6,3,,,,,,,RSSSF Brasil,,,
-1933 AMEA-0009,1933 AMEA,Fase única,,,1933-05-07,,Carioca FC,Flamengo,2,3,,,,,,,RSSSF Brasil,,,
-1933 AMEA-0010,1933 AMEA,Fase única,,,1933-05-14,,Cocotá,Olaria,3,2,,,,,,,RSSSF Brasil,ogol:4316132,,
-1933 AMEA-0011,1933 AMEA,Fase única,,,1933-05-14,,Portuguesa-RJ,Botafogo,2,9,,,,,,,RSSSF Brasil,ogol:4316133,,
-1933 AMEA-0012,1933 AMEA,Fase única,,,1933-05-14,,Flamengo,River-RJ,16,2,,,,,,,RSSSF Brasil,,,
-1933 AMEA-0013,1933 AMEA,Fase única,,,1933-05-14,,Engenho de Dentro,Carioca FC,2,1,,,,,,,RSSSF Brasil,,,
-1933 AMEA-0014,1933 AMEA,Fase única,,,1933-05-14,,Andarahy,São Cristóvão,3,2,,,,,,,RSSSF Brasil,,,
-1933 AMEA-0015,1933 AMEA,Fase única,,,1933-05-21,,Confiança-RJ,Botafogo,2,2,,,,,,,RSSSF Brasil,ogol:4316137,,
-1933 AMEA-0016,1933 AMEA,Fase única,,,1933-05-21,,Mavilis,Engenho de Dentro,2,2,,,,,,,RSSSF Brasil,ogol:4316138,,
-1933 AMEA-0017,1933 AMEA,Fase única,,,1933-05-21,,Olaria,Portuguesa-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4316139,,
-1933 AMEA-0018,1933 AMEA,Fase única,,,1933-05-21,,SC Brasil-RJ,Andarahy,8,5,,,,,,,RSSSF Brasil,ogol:4316140,,
-1933 AMEA-0019,1933 AMEA,Fase única,,,1933-05-21,,River-RJ,São Cristóvão,1,5,,,,,,,RSSSF Brasil,,,
-1933 AMEA-0020,1933 AMEA,Fase única,,,1933-05-28,,Botafogo,River-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4316142,,
-1933 AMEA-0021,1933 AMEA,Fase única,,,1933-05-28,,Portuguesa-RJ,Engenho de Dentro,2,2,,,,,,,RSSSF Brasil,ogol:4316143,,
-1933 AMEA-0022,1933 AMEA,Fase única,,,1933-05-28,,Olaria,Mavilis,2,2,,,,,,,RSSSF Brasil,ogol:4316144,,
-1933 AMEA-0023,1933 AMEA,Fase única,,,1933-05-28,,Cocotá,Confiança-RJ,4,0,,,,,,,RSSSF Brasil,ogol:4316145,,
-1933 AMEA-0024,1933 AMEA,Fase única,,,1933-06-04,,Olaria,SC Brasil-RJ,4,3,,,,,,,RSSSF Brasil,ogol:4316146,,
-1933 AMEA-0025,1933 AMEA,Fase única,,,1933-06-04,,Engenho de Dentro,Cocotá,4,0,,,,,,,RSSSF Brasil,ogol:4316147,,
-1933 AMEA-0026,1933 AMEA,Fase única,,,1933-06-04,,Confiança-RJ,River-RJ,3,0,,,,,,,RSSSF Brasil,ogol:4316148,,
-1933 AMEA-0027,1933 AMEA,Fase única,,,1933-06-04,,Andarahy,Botafogo,0,1,,,,,,,RSSSF Brasil,ogol:4316149,,match interrupted and concluded on 26/Nov
-1933 AMEA-0028,1933 AMEA,Fase única,,,1933-06-11,,Mavilis,Cocotá,3,3,,,,,,,RSSSF Brasil,ogol:4316150,,
-1933 AMEA-0029,1933 AMEA,Fase única,,,1933-06-11,,River-RJ,Andarahy,1,7,,,,,,,RSSSF Brasil,ogol:4316151,,
-1933 AMEA-0030,1933 AMEA,Fase única,,,1933-06-18,,Mavilis,Botafogo,1,4,,,,,,,RSSSF Brasil,ogol:4316152,,
-1933 AMEA-0031,1933 AMEA,Fase única,,,1933-06-18,,Confiança-RJ,Engenho de Dentro,1,0,,,,,,,RSSSF Brasil,ogol:4316153,,
-1933 AMEA-0032,1933 AMEA,Fase única,,,1933-06-18,,River-RJ,Olaria,4,2,,,,,,,RSSSF Brasil,ogol:4316154,,
-1933 AMEA-0033,1933 AMEA,Fase única,,,1933-06-25,,SC Brasil-RJ,Mavilis,1,1,,,,,,,RSSSF Brasil,ogol:4316155,,
-1933 AMEA-0034,1933 AMEA,Fase única,,,1933-06-25,,Andarahy,Cocotá,8,0,,,,,,,RSSSF Brasil,ogol:4316156,,
-1933 AMEA-0035,1933 AMEA,Fase única,,,1933-06-25,,Portuguesa-RJ,River-RJ,3,1,,,,,,,RSSSF Brasil,ogol:4316157,,
-1933 AMEA-0036,1933 AMEA,Fase única,,,1933-07-02,,Cocotá,Portuguesa-RJ,2,2,,,,,,,RSSSF Brasil,ogol:4316158,,
-1933 AMEA-0037,1933 AMEA,Fase única,,,1933-07-02,,Botafogo,SC Brasil-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4316159,,
-1933 AMEA-0038,1933 AMEA,Fase única,,,1933-07-02,,Andarahy,Confiança-RJ,1,0,,,,,,,RSSSF Brasil,ogol:4316160,,
-1933 AMEA-0039,1933 AMEA,Fase única,,,1933-07-02,,Engenho de Dentro,River-RJ,2,0,,,,,,,RSSSF Brasil,ogol:4316161,,
-1933 AMEA-0040,1933 AMEA,Fase única,,,1933-07-09,,SC Brasil-RJ,Cocotá,3,1,,,,,,,RSSSF Brasil,ogol:4316162,,
-1933 AMEA-0041,1933 AMEA,Fase única,,,1933-07-09,,River-RJ,Mavilis,0,3,,,,,,,RSSSF Brasil,ogol:4316163,,
-1933 AMEA-0042,1933 AMEA,Fase única,,,1933-07-09,,Confiança-RJ,Olaria,2,1,,,,,,,RSSSF Brasil,ogol:4316164,,"match suspended at 77' due to an invasion of the pitch; remanining minutes would be played in 03/Dec, but Olaria withdrew from this match; result stood"
-1933 AMEA-0043,1933 AMEA,Fase única,,,1933-07-16,,Botafogo,Cocotá,7,4,,,,,,,RSSSF Brasil,ogol:4316165,,
-1933 AMEA-0044,1933 AMEA,Fase única,,,1933-07-23,,Olaria,Botafogo,3,1,,,,,,,RSSSF Brasil,ogol:4316166,,
-1933 AMEA-0045,1933 AMEA,Fase única,,,1933-07-23,,Mavilis,Andarahy,3,3,,,,,,,RSSSF Brasil,ogol:4316167,,
-1933 AMEA-0046,1933 AMEA,Fase única,,,1933-07-23,,SC Brasil-RJ,Engenho de Dentro,2,4,,,,,,,RSSSF Brasil,ogol:4316168,,
-1933 AMEA-0047,1933 AMEA,Fase única,,,1933-07-30,,Cocotá,River-RJ,4,2,,,,,,,RSSSF Brasil,ogol:4316169,,
-1933 AMEA-0048,1933 AMEA,Fase única,,,1933-07-30,,Portuguesa-RJ,Mavilis,3,3,,,,,,,RSSSF Brasil,ogol:4316170,,
-1933 AMEA-0049,1933 AMEA,Fase única,,,1933-07-30,,Engenho de Dentro,Olaria,2,1,,,,,,,RSSSF Brasil,ogol:4316171,,
-1933 AMEA-0050,1933 AMEA,Fase única,,,1933-08-13,,Confiança-RJ,SC Brasil-RJ,1,1,,,,,,,RSSSF Brasil,ogol:4316172,,
-1933 AMEA-0051,1933 AMEA,Fase única,,,1933-08-13,,Andarahy,Engenho de Dentro,1,4,,,,,,,RSSSF Brasil,ogol:4316173,,
-1933 AMEA-0052,1933 AMEA,Fase única,,,1933-08-20,,Portuguesa-RJ,Confiança-RJ,4,1,,,,,,,RSSSF Brasil,ogol:4316174,,
-1933 AMEA-0053,1933 AMEA,Fase única,,,1933-08-20,,Engenho de Dentro,Botafogo,4,2,,,,,,,RSSSF Brasil,ogol:4316175,,
-1933 AMEA-0054,1933 AMEA,Fase única,,,1933-08-20,,Andarahy,Olaria,2,1,,,,,,,RSSSF Brasil,ogol:4316176,,
-1933 AMEA-0055,1933 AMEA,Fase única,,,1933-08-27,,Olaria,Cocotá,6,0,,,,,,,RSSSF Brasil,ogol:4316177,,
-1933 AMEA-0056,1933 AMEA,Fase única,,,1933-08-27,,Mavilis,Confiança-RJ,2,2,,,,,,,RSSSF Brasil,ogol:4316178,,
-1933 AMEA-0057,1933 AMEA,Fase única,,,1933-08-27,,Botafogo,Portuguesa-RJ,1,0,,,,,,,RSSSF Brasil,ogol:4316179,,
-1933 AMEA-0058,1933 AMEA,Fase única,,,1933-09-03,,Engenho de Dentro,Mavilis,3,1,,,,,,,RSSSF Brasil,ogol:4316180,,
-1933 AMEA-0059,1933 AMEA,Fase única,,,1933-09-03,,Botafogo,Confiança-RJ,1,1,,,,,,,RSSSF Brasil,ogol:4316181,,
-1933 AMEA-0060,1933 AMEA,Fase única,,,1933-09-03,,Portuguesa-RJ,Olaria,2,2,,,,,,,RSSSF Brasil,ogol:4316182,,
-1933 AMEA-0061,1933 AMEA,Fase única,,,1933-09-03,,Andarahy,SC Brasil-RJ,4,1,,,,,,,RSSSF Brasil,ogol:4316183,,
-1933 AMEA-0062,1933 AMEA,Fase única,,,1933-09-10,,Engenho de Dentro,Portuguesa-RJ,1,1,,,,,,,RSSSF Brasil,ogol:4316184,,
-1933 AMEA-0063,1933 AMEA,Fase única,,,1933-09-10,,Confiança-RJ,Cocotá,1,1,,,,,,,RSSSF Brasil,ogol:4316185,,
-1933 AMEA-0064,1933 AMEA,Fase única,,,1933-09-10,,River-RJ,Botafogo,2,3,,,,,,,RSSSF Brasil,ogol:4316186,,
-1933 AMEA-0065,1933 AMEA,Fase única,,,1933-09-10,,Mavilis,Olaria,2,4,,,,,,,RSSSF Brasil,ogol:4316187,,
-1933 AMEA-0066,1933 AMEA,Fase única,,,1933-09-17,,Cocotá,Engenho de Dentro,1,1,,,,,,,RSSSF Brasil,ogol:4316188,,
-1933 AMEA-0067,1933 AMEA,Fase única,,,1933-09-17,,SC Brasil-RJ,Olaria,1,4,,,,,,,RSSSF Brasil,ogol:4316189,,
-1933 AMEA-0068,1933 AMEA,Fase única,,,1933-09-17,,Botafogo,Andarahy,3,2,,,,,,,RSSSF Brasil,ogol:4316190,,
-1933 AMEA-0069,1933 AMEA,Fase única,,,1933-09-17,,River-RJ,Confiança-RJ,1,1,,,,,,,RSSSF Brasil,ogol:4316191,,
-1933 AMEA-0070,1933 AMEA,Fase única,,,1933-10-01,,Portuguesa-RJ,SC Brasil-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4316192,,
-1933 AMEA-0071,1933 AMEA,Fase única,,,1933-10-01,,Engenho de Dentro,Confiança-RJ,2,2,,,,,,,RSSSF Brasil,ogol:4316193,,
-1933 AMEA-0072,1933 AMEA,Fase única,,,1933-10-01,,Olaria,River-RJ,6,2,,,,,,,RSSSF Brasil,ogol:4316194,,
-1933 AMEA-0073,1933 AMEA,Fase única,,,1933-10-01,,Cocotá,Andarahy,1,0,,,,,,,RSSSF Brasil,ogol:4316195,,
-1933 AMEA-0074,1933 AMEA,Fase única,,,1933-10-01,,Botafogo,Mavilis,3,0,,,,,,,RSSSF Brasil,ogol:4316196,,
-1933 AMEA-0075,1933 AMEA,Fase única,,,1933-10-08,,River-RJ,Portuguesa-RJ,3,2,,,,,,,RSSSF Brasil,ogol:4316197,,
-1933 AMEA-0076,1933 AMEA,Fase única,,,1933-10-15,,SC Brasil-RJ,Portuguesa-RJ,1,1,,,,,,,RSSSF Brasil,ogol:4316198,,
-1933 AMEA-0077,1933 AMEA,Fase única,,,1933-10-15,,Andarahy,River-RJ,4,3,,,,,,,RSSSF Brasil,ogol:4316199,,
-1933 AMEA-0078,1933 AMEA,Fase única,,,1933-10-22,,Portuguesa-RJ,Cocotá,2,0,,,,,,,RSSSF Brasil,ogol:4316200,,
-1933 AMEA-0079,1933 AMEA,Fase única,,,1933-10-22,,River-RJ,Engenho de Dentro,2,1,,,,,,,RSSSF Brasil,ogol:4316201,,
-1933 AMEA-0080,1933 AMEA,Fase única,,,1933-10-22,,Confiança-RJ,Andarahy,2,3,,,,,,,RSSSF Brasil,ogol:4316202,,
-1933 AMEA-0081,1933 AMEA,Fase única,,,1933-10-22,,SC Brasil-RJ,Botafogo,1,3,,,,,,,RSSSF Brasil,ogol:4316203,,
-1933 AMEA-0082,1933 AMEA,Fase única,,,1933-10-29,,Olaria,Confiança-RJ,6,0,,,,,,,RSSSF Brasil,ogol:4316204,,
-1933 AMEA-0083,1933 AMEA,Fase única,,,1933-10-29,,Mavilis,River-RJ,4,1,,,,,,,RSSSF Brasil,ogol:4316205,,
-1933 AMEA-0084,1933 AMEA,Fase única,,,1933-10-29,,Cocotá,SC Brasil-RJ,2,0,,,,,,,RSSSF Brasil,ogol:4316206,,
-1933 AMEA-0085,1933 AMEA,Fase única,,,1933-10-29,,Andarahy,Portuguesa-RJ,4,3,,,,,,,RSSSF Brasil,ogol:4316207,,
-1933 AMEA-0086,1933 AMEA,Fase única,,,1933-11-05,,Engenho de Dentro,SC Brasil-RJ,2,3,,,,,,,RSSSF Brasil,ogol:4316208,,
-1933 AMEA-0087,1933 AMEA,Fase única,,,1933-11-05,,Botafogo,Olaria,1,1,,,,,,,RSSSF Brasil,ogol:4316209,,
-1933 AMEA-0088,1933 AMEA,Fase única,,,1933-11-05,,Andarahy,Mavilis,2,2,,,,,,,RSSSF Brasil,ogol:4316210,[Nov 12] River 0-wo Cocotá,
-1933 AMEA-0089,1933 AMEA,Fase única,,,1933-11-12,,Olaria,Engenho de Dentro,5,2,,,,,,,RSSSF Brasil,ogol:4316212,,
-1933 AMEA-0090,1933 AMEA,Fase única,,,1933-11-12,,Mavilis,Portuguesa-RJ,3,2,,,,,,,RSSSF Brasil,ogol:4316213,,
-1933 AMEA-0091,1933 AMEA,Fase única,,,1933-11-15,,River-RJ,SC Brasil-RJ,3,2,,,,,,,RSSSF Brasil,ogol:4316214,,
-1933 AMEA-0092,1933 AMEA,Fase única,,,1933-11-19,,Portuguesa-RJ,Andarahy,2,5,,,,,,,RSSSF Brasil,ogol:4316215,,
-1933 AMEA-0093,1933 AMEA,Fase única,,,1933-11-19,,Confiança-RJ,Mavilis,4,2,,,,,,,RSSSF Brasil,ogol:4316216,,
-1933 AMEA-0094,1933 AMEA,Fase única,,,1933-11-19,,Cocotá,Botafogo,1,1,,,,,,,RSSSF Brasil,ogol:4316217,[Nov 19] SC Brasil 0-wo River,
-1933 AMEA-0095,1933 AMEA,Fase única,,,1933-11-26,,Mavilis,SC Brasil-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4316219,"[Dec 03] Cocotá 0-wo Mavilis P   G   W   D   L  GF  GA  GD 1. Botafogo             28  18  12   4   2  51  27  24   champions 2. Olaria               23  18  10   3   5  55  32  23 3. Andarahy             22  18  10   2   6  55  39  16 4. Engenho de Dentro    19  18   7   5   6  38  33   5 4. Confiança            19  18   6   7   5  26  35  -9 6. Cocotá               17  18   6   5   7  27  42 -15 7. Mavilis              16  18   4   8   6  36  40  -4 8. Portuguesa           14  18   4   6   8  34  44 -10 9. SC Brasil            11  18   4   3  11  34  41  -7 9. River                11  18   5   1  12  26  49 -23 Topscorers: Nilo (Botafogo), 19 gols. Carvalho Leite (Botafogo), 13. Chiquinho (Andarahy), 12. Gaúcho (Olaria), 11. Mário (Engenho de Dentro), 10.",
+1933 AMEA-0001,1933 AMEA,Fase única,,,1933-04-30,,SC Brasil-RJ,Confiança-RJ,,,,,awd,,,,RSSSF Brasil,ogol:4316122,,W.O.: vitória do Confiança-RJ; pontos dados fora de campo; placar de campo 4-0; SC Brasil fielded the ineligible player Waldemar Luiz Bittencourt; points awarded to Confiança
+1933 AMEA-0002,1933 AMEA,Fase única,,,1933-04-30,,Engenho de Dentro,Andarahy,1,2,,,,,,,RSSSF Brasil,ogol:4316123,,
+1933 AMEA-0003,1933 AMEA,Fase única,,,1933-04-30,,Cocotá,São Cristóvão,2,3,,,,,,,RSSSF Brasil,,,
+1933 AMEA-0004,1933 AMEA,Fase única,,,1933-04-30,,Flamengo,Olaria,2,2,,,,,,,RSSSF Brasil,,,
+1933 AMEA-0005,1933 AMEA,Fase única,,,1933-04-30,,River-RJ,Carioca FC,4,5,,,,,,,RSSSF Brasil,,,
+1933 AMEA-0006,1933 AMEA,Fase única,,,1933-05-07,,Confiança-RJ,Portuguesa-RJ,3,0,,,,,,,RSSSF Brasil,ogol:4316127,,
+1933 AMEA-0007,1933 AMEA,Fase única,,,1933-05-07,,Olaria,Andarahy,3,2,,,,,,,RSSSF Brasil,ogol:4316128,,
+1933 AMEA-0008,1933 AMEA,Fase única,,,1933-05-07,,Botafogo,Engenho de Dentro,5,1,,,,,,,RSSSF Brasil,ogol:4316129,,
+1933 AMEA-0009,1933 AMEA,Fase única,,,1933-05-07,,São Cristóvão,SC Brasil-RJ,6,3,,,,,,,RSSSF Brasil,,,
+1933 AMEA-0010,1933 AMEA,Fase única,,,1933-05-07,,Carioca FC,Flamengo,2,3,,,,,,,RSSSF Brasil,,,
+1933 AMEA-0011,1933 AMEA,Fase única,,,1933-05-14,,Cocotá,Olaria,3,2,,,,,,,RSSSF Brasil,ogol:4316132,,
+1933 AMEA-0012,1933 AMEA,Fase única,,,1933-05-14,,Portuguesa-RJ,Botafogo,2,9,,,,,,,RSSSF Brasil,ogol:4316133,,
+1933 AMEA-0013,1933 AMEA,Fase única,,,1933-05-14,,Flamengo,River-RJ,16,2,,,,,,,RSSSF Brasil,,,
+1933 AMEA-0014,1933 AMEA,Fase única,,,1933-05-14,,Engenho de Dentro,Carioca FC,2,1,,,,,,,RSSSF Brasil,,,
+1933 AMEA-0015,1933 AMEA,Fase única,,,1933-05-14,,Andarahy,São Cristóvão,3,2,,,,,,,RSSSF Brasil,,,
+1933 AMEA-0016,1933 AMEA,Fase única,,,1933-05-21,,Confiança-RJ,Botafogo,2,2,,,,,,,RSSSF Brasil,ogol:4316137,,
+1933 AMEA-0017,1933 AMEA,Fase única,,,1933-05-21,,Mavilis,Engenho de Dentro,2,2,,,,,,,RSSSF Brasil,ogol:4316138,,
+1933 AMEA-0018,1933 AMEA,Fase única,,,1933-05-21,,Olaria,Portuguesa-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4316139,,
+1933 AMEA-0019,1933 AMEA,Fase única,,,1933-05-21,,SC Brasil-RJ,Andarahy,8,5,,,,,,,RSSSF Brasil,ogol:4316140,,
+1933 AMEA-0020,1933 AMEA,Fase única,,,1933-05-21,,River-RJ,São Cristóvão,1,5,,,,,,,RSSSF Brasil,,,
+1933 AMEA-0021,1933 AMEA,Fase única,,,1933-05-28,,Botafogo,River-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4316142,,
+1933 AMEA-0022,1933 AMEA,Fase única,,,1933-05-28,,Portuguesa-RJ,Engenho de Dentro,2,2,,,,,,,RSSSF Brasil,ogol:4316143,,
+1933 AMEA-0023,1933 AMEA,Fase única,,,1933-05-28,,Olaria,Mavilis,2,2,,,,,,,RSSSF Brasil,ogol:4316144,,
+1933 AMEA-0024,1933 AMEA,Fase única,,,1933-05-28,,Cocotá,Confiança-RJ,4,0,,,,,,,RSSSF Brasil,ogol:4316145,,
+1933 AMEA-0025,1933 AMEA,Fase única,,,1933-06-04,,Olaria,SC Brasil-RJ,4,3,,,,,,,RSSSF Brasil,ogol:4316146,,
+1933 AMEA-0026,1933 AMEA,Fase única,,,1933-06-04,,Engenho de Dentro,Cocotá,4,0,,,,,,,RSSSF Brasil,ogol:4316147,,
+1933 AMEA-0027,1933 AMEA,Fase única,,,1933-06-04,,Confiança-RJ,River-RJ,3,0,,,,,,,RSSSF Brasil,ogol:4316148,,
+1933 AMEA-0028,1933 AMEA,Fase única,,,1933-06-04,,Andarahy,Botafogo,0,1,,,,,,,RSSSF Brasil,ogol:4316149,,match interrupted and concluded on 26/Nov
+1933 AMEA-0029,1933 AMEA,Fase única,,,1933-06-11,,Mavilis,Cocotá,3,3,,,,,,,RSSSF Brasil,ogol:4316150,,
+1933 AMEA-0030,1933 AMEA,Fase única,,,1933-06-11,,River-RJ,Andarahy,1,7,,,,,,,RSSSF Brasil,ogol:4316151,,
+1933 AMEA-0031,1933 AMEA,Fase única,,,1933-06-18,,Mavilis,Botafogo,1,4,,,,,,,RSSSF Brasil,ogol:4316152,,
+1933 AMEA-0032,1933 AMEA,Fase única,,,1933-06-18,,Confiança-RJ,Engenho de Dentro,1,0,,,,,,,RSSSF Brasil,ogol:4316153,,
+1933 AMEA-0033,1933 AMEA,Fase única,,,1933-06-18,,River-RJ,Olaria,4,2,,,,,,,RSSSF Brasil,ogol:4316154,,
+1933 AMEA-0034,1933 AMEA,Fase única,,,1933-06-25,,SC Brasil-RJ,Mavilis,1,1,,,,,,,RSSSF Brasil,ogol:4316155,,
+1933 AMEA-0035,1933 AMEA,Fase única,,,1933-06-25,,Andarahy,Cocotá,8,0,,,,,,,RSSSF Brasil,ogol:4316156,,
+1933 AMEA-0036,1933 AMEA,Fase única,,,1933-06-25,,Portuguesa-RJ,River-RJ,3,1,,,,,,,RSSSF Brasil,ogol:4316157,,
+1933 AMEA-0037,1933 AMEA,Fase única,,,1933-07-02,,Cocotá,Portuguesa-RJ,2,2,,,,,,,RSSSF Brasil,ogol:4316158,,
+1933 AMEA-0038,1933 AMEA,Fase única,,,1933-07-02,,Botafogo,SC Brasil-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4316159,,
+1933 AMEA-0039,1933 AMEA,Fase única,,,1933-07-02,,Andarahy,Confiança-RJ,1,0,,,,,,,RSSSF Brasil,ogol:4316160,,
+1933 AMEA-0040,1933 AMEA,Fase única,,,1933-07-02,,Engenho de Dentro,River-RJ,2,0,,,,,,,RSSSF Brasil,ogol:4316161,,
+1933 AMEA-0041,1933 AMEA,Fase única,,,1933-07-09,,SC Brasil-RJ,Cocotá,3,1,,,,,,,RSSSF Brasil,ogol:4316162,,
+1933 AMEA-0042,1933 AMEA,Fase única,,,1933-07-09,,River-RJ,Mavilis,0,3,,,,,,,RSSSF Brasil,ogol:4316163,,
+1933 AMEA-0043,1933 AMEA,Fase única,,,1933-07-09,,Confiança-RJ,Olaria,2,1,,,,,,,RSSSF Brasil,ogol:4316164,,"match suspended at 77' due to an invasion of the pitch; remanining minutes would be played in 03/Dec, but Olaria withdrew from this match; result stood"
+1933 AMEA-0044,1933 AMEA,Fase única,,,1933-07-16,,Botafogo,Cocotá,7,4,,,,,,,RSSSF Brasil,ogol:4316165,,
+1933 AMEA-0045,1933 AMEA,Fase única,,,1933-07-23,,Olaria,Botafogo,3,1,,,,,,,RSSSF Brasil,ogol:4316166,,
+1933 AMEA-0046,1933 AMEA,Fase única,,,1933-07-23,,Mavilis,Andarahy,3,3,,,,,,,RSSSF Brasil,ogol:4316167,,
+1933 AMEA-0047,1933 AMEA,Fase única,,,1933-07-23,,SC Brasil-RJ,Engenho de Dentro,2,4,,,,,,,RSSSF Brasil,ogol:4316168,,
+1933 AMEA-0048,1933 AMEA,Fase única,,,1933-07-30,,Cocotá,River-RJ,4,2,,,,,,,RSSSF Brasil,ogol:4316169,,
+1933 AMEA-0049,1933 AMEA,Fase única,,,1933-07-30,,Portuguesa-RJ,Mavilis,3,3,,,,,,,RSSSF Brasil,ogol:4316170,,
+1933 AMEA-0050,1933 AMEA,Fase única,,,1933-07-30,,Engenho de Dentro,Olaria,2,1,,,,,,,RSSSF Brasil,ogol:4316171,,
+1933 AMEA-0051,1933 AMEA,Fase única,,,1933-08-13,,Confiança-RJ,SC Brasil-RJ,1,1,,,,,,,RSSSF Brasil,ogol:4316172,,
+1933 AMEA-0052,1933 AMEA,Fase única,,,1933-08-13,,Andarahy,Engenho de Dentro,1,4,,,,,,,RSSSF Brasil,ogol:4316173,,
+1933 AMEA-0053,1933 AMEA,Fase única,,,1933-08-20,,Portuguesa-RJ,Confiança-RJ,4,1,,,,,,,RSSSF Brasil,ogol:4316174,,
+1933 AMEA-0054,1933 AMEA,Fase única,,,1933-08-20,,Engenho de Dentro,Botafogo,4,2,,,,,,,RSSSF Brasil,ogol:4316175,,
+1933 AMEA-0055,1933 AMEA,Fase única,,,1933-08-20,,Andarahy,Olaria,2,1,,,,,,,RSSSF Brasil,ogol:4316176,,
+1933 AMEA-0056,1933 AMEA,Fase única,,,1933-08-27,,Olaria,Cocotá,6,0,,,,,,,RSSSF Brasil,ogol:4316177,,
+1933 AMEA-0057,1933 AMEA,Fase única,,,1933-08-27,,Mavilis,Confiança-RJ,2,2,,,,,,,RSSSF Brasil,ogol:4316178,,
+1933 AMEA-0058,1933 AMEA,Fase única,,,1933-08-27,,Botafogo,Portuguesa-RJ,1,0,,,,,,,RSSSF Brasil,ogol:4316179,,
+1933 AMEA-0059,1933 AMEA,Fase única,,,1933-09-03,,Engenho de Dentro,Mavilis,3,1,,,,,,,RSSSF Brasil,ogol:4316180,,
+1933 AMEA-0060,1933 AMEA,Fase única,,,1933-09-03,,Botafogo,Confiança-RJ,1,1,,,,,,,RSSSF Brasil,ogol:4316181,,
+1933 AMEA-0061,1933 AMEA,Fase única,,,1933-09-03,,Portuguesa-RJ,Olaria,2,2,,,,,,,RSSSF Brasil,ogol:4316182,,
+1933 AMEA-0062,1933 AMEA,Fase única,,,1933-09-03,,Andarahy,SC Brasil-RJ,4,1,,,,,,,RSSSF Brasil,ogol:4316183,,
+1933 AMEA-0063,1933 AMEA,Fase única,,,1933-09-10,,Engenho de Dentro,Portuguesa-RJ,1,1,,,,,,,RSSSF Brasil,ogol:4316184,,
+1933 AMEA-0064,1933 AMEA,Fase única,,,1933-09-10,,Confiança-RJ,Cocotá,1,1,,,,,,,RSSSF Brasil,ogol:4316185,,
+1933 AMEA-0065,1933 AMEA,Fase única,,,1933-09-10,,River-RJ,Botafogo,2,3,,,,,,,RSSSF Brasil,ogol:4316186,,
+1933 AMEA-0066,1933 AMEA,Fase única,,,1933-09-10,,Mavilis,Olaria,2,4,,,,,,,RSSSF Brasil,ogol:4316187,,
+1933 AMEA-0067,1933 AMEA,Fase única,,,1933-09-17,,Cocotá,Engenho de Dentro,1,1,,,,,,,RSSSF Brasil,ogol:4316188,,
+1933 AMEA-0068,1933 AMEA,Fase única,,,1933-09-17,,SC Brasil-RJ,Olaria,1,4,,,,,,,RSSSF Brasil,ogol:4316189,,
+1933 AMEA-0069,1933 AMEA,Fase única,,,1933-09-17,,Botafogo,Andarahy,3,2,,,,,,,RSSSF Brasil,ogol:4316190,,
+1933 AMEA-0070,1933 AMEA,Fase única,,,1933-09-17,,River-RJ,Confiança-RJ,1,1,,,,,,,RSSSF Brasil,ogol:4316191,,
+1933 AMEA-0071,1933 AMEA,Fase única,,,1933-10-01,,Portuguesa-RJ,SC Brasil-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4316192,,
+1933 AMEA-0072,1933 AMEA,Fase única,,,1933-10-01,,Engenho de Dentro,Confiança-RJ,2,2,,,,,,,RSSSF Brasil,ogol:4316193,,
+1933 AMEA-0073,1933 AMEA,Fase única,,,1933-10-01,,Olaria,River-RJ,6,2,,,,,,,RSSSF Brasil,ogol:4316194,,
+1933 AMEA-0074,1933 AMEA,Fase única,,,1933-10-01,,Cocotá,Andarahy,1,0,,,,,,,RSSSF Brasil,ogol:4316195,,
+1933 AMEA-0075,1933 AMEA,Fase única,,,1933-10-01,,Botafogo,Mavilis,3,0,,,,,,,RSSSF Brasil,ogol:4316196,,
+1933 AMEA-0076,1933 AMEA,Fase única,,,1933-10-08,,River-RJ,Portuguesa-RJ,3,2,,,,,,,RSSSF Brasil,ogol:4316197,,
+1933 AMEA-0077,1933 AMEA,Fase única,,,1933-10-15,,SC Brasil-RJ,Portuguesa-RJ,1,1,,,,,,,RSSSF Brasil,ogol:4316198,,
+1933 AMEA-0078,1933 AMEA,Fase única,,,1933-10-15,,Andarahy,River-RJ,4,3,,,,,,,RSSSF Brasil,ogol:4316199,,
+1933 AMEA-0079,1933 AMEA,Fase única,,,1933-10-22,,Portuguesa-RJ,Cocotá,2,0,,,,,,,RSSSF Brasil,ogol:4316200,,
+1933 AMEA-0080,1933 AMEA,Fase única,,,1933-10-22,,River-RJ,Engenho de Dentro,2,1,,,,,,,RSSSF Brasil,ogol:4316201,,
+1933 AMEA-0081,1933 AMEA,Fase única,,,1933-10-22,,Confiança-RJ,Andarahy,2,3,,,,,,,RSSSF Brasil,ogol:4316202,,
+1933 AMEA-0082,1933 AMEA,Fase única,,,1933-10-22,,SC Brasil-RJ,Botafogo,1,3,,,,,,,RSSSF Brasil,ogol:4316203,,
+1933 AMEA-0083,1933 AMEA,Fase única,,,1933-10-29,,Olaria,Confiança-RJ,6,0,,,,,,,RSSSF Brasil,ogol:4316204,,
+1933 AMEA-0084,1933 AMEA,Fase única,,,1933-10-29,,Mavilis,River-RJ,4,1,,,,,,,RSSSF Brasil,ogol:4316205,,
+1933 AMEA-0085,1933 AMEA,Fase única,,,1933-10-29,,Cocotá,SC Brasil-RJ,2,0,,,,,,,RSSSF Brasil,ogol:4316206,,
+1933 AMEA-0086,1933 AMEA,Fase única,,,1933-10-29,,Andarahy,Portuguesa-RJ,4,3,,,,,,,RSSSF Brasil,ogol:4316207,,
+1933 AMEA-0087,1933 AMEA,Fase única,,,1933-11-05,,Engenho de Dentro,SC Brasil-RJ,2,3,,,,,,,RSSSF Brasil,ogol:4316208,,
+1933 AMEA-0088,1933 AMEA,Fase única,,,1933-11-05,,Botafogo,Olaria,1,1,,,,,,,RSSSF Brasil,ogol:4316209,,
+1933 AMEA-0089,1933 AMEA,Fase única,,,1933-11-05,,Andarahy,Mavilis,2,2,,,,,,,RSSSF Brasil,ogol:4316210,[Nov 12] River 0-wo Cocotá,
+1933 AMEA-0090,1933 AMEA,Fase única,,,1933-11-12,,Olaria,Engenho de Dentro,5,2,,,,,,,RSSSF Brasil,ogol:4316212,,
+1933 AMEA-0091,1933 AMEA,Fase única,,,1933-11-12,,Mavilis,Portuguesa-RJ,3,2,,,,,,,RSSSF Brasil,ogol:4316213,,
+1933 AMEA-0092,1933 AMEA,Fase única,,,1933-11-15,,River-RJ,SC Brasil-RJ,3,2,,,,,,,RSSSF Brasil,ogol:4316214,,
+1933 AMEA-0093,1933 AMEA,Fase única,,,1933-11-19,,Portuguesa-RJ,Andarahy,2,5,,,,,,,RSSSF Brasil,ogol:4316215,,
+1933 AMEA-0094,1933 AMEA,Fase única,,,1933-11-19,,Confiança-RJ,Mavilis,4,2,,,,,,,RSSSF Brasil,ogol:4316216,,
+1933 AMEA-0095,1933 AMEA,Fase única,,,1933-11-19,,Cocotá,Botafogo,1,1,,,,,,,RSSSF Brasil,ogol:4316217,[Nov 19] SC Brasil 0-wo River,
+1933 AMEA-0096,1933 AMEA,Fase única,,,1933-11-26,,Mavilis,SC Brasil-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4316219,"[Dec 03] Cocotá 0-wo Mavilis P   G   W   D   L  GF  GA  GD 1. Botafogo             28  18  12   4   2  51  27  24   champions 2. Olaria               23  18  10   3   5  55  32  23 3. Andarahy             22  18  10   2   6  55  39  16 4. Engenho de Dentro    19  18   7   5   6  38  33   5 4. Confiança            19  18   6   7   5  26  35  -9 6. Cocotá               17  18   6   5   7  27  42 -15 7. Mavilis              16  18   4   8   6  36  40  -4 8. Portuguesa           14  18   4   6   8  34  44 -10 9. SC Brasil            11  18   4   3  11  34  41  -7 9. River                11  18   5   1  12  26  49 -23 Topscorers: Nilo (Botafogo), 19 gols. Carvalho Leite (Botafogo), 13. Chiquinho (Andarahy), 12. Gaúcho (Olaria), 11. Mário (Engenho de Dentro), 10.",
 1933 LCF-0001,1933 LCF,Fase única,,,1933-05-07,,Fluminense,Vasco,3,1,,,,,,,RSSSF Brasil,ogol:4316092,,
 1933 LCF-0002,1933 LCF,Fase única,,,1933-05-07,,América-RJ,Bangu,2,6,,,,,,,RSSSF Brasil,ogol:4316093,,
 1933 LCF-0003,1933 LCF,Fase única,,,1933-05-14,,Fluminense,Bangu,0,2,,,,,,,RSSSF Brasil,ogol:4316094,,
@@ -2242,9 +2254,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1933 LCF-0023,1933 LCF,Fase única,,,1933-10-22,,Bonsucesso,América-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4316114,,
 1933 LCF-0024,1933 LCF,Fase única,,,1933-10-22,,Vasco,Fluminense,0,1,,,,,,,RSSSF Brasil,ogol:4316115,,
 1933 LCF-0025,1933 LCF,Fase única,,,1933-10-29,,Flamengo,América-RJ,0,2,,,,,,,RSSSF Brasil,ogol:4316116,,
-1933 LCF-0026,1933 LCF,Fase única,,,1933-11-05,,Flamengo,Bonsucesso,,,,,awd,,,,ogol,ogol:4316117,,W.O.: vitória do Bonsucesso (o ogol não diz o vencedor; vencedor pela tabela publicada)
-1933 LCF-0027,1933 LCF,Fase única,,,1933-11-12,,América-RJ,Vasco,1,3,,,,,,,ogol,ogol:4316119,,
-1933 LCF-0028,1933 LCF,Fase única,,,1933-11-12,,Bangu,Fluminense,4,0,,,,,,,ogol,ogol:4316118,,
+1933 LCF-0026,1933 LCF,Fase única,,,1933-11-05,,Flamengo,Bonsucesso,,,,,awd,,,,RSSSF Brasil,ogol:4316117,,W.O.: vitória do Bonsucesso; pontos dados fora de campo; placar de campo 2-2; match awarded as win of Bonsucesso due to the utilization of the ineligible player Vanni by Flamengo
+1933 LCF-0027,1933 LCF,Fase única,,,1933-11-12,,Bangu,Fluminense,4,0,,,,,,,RSSSF Brasil,ogol:4316118,,
+1933 LCF-0028,1933 LCF,Fase única,,,1933-11-12,,América-RJ,Vasco,1,3,,,,,,,RSSSF Brasil,ogol:4316119,,
 1933 LCF-0029,1933 LCF,Fase única,,,1933-11-15,,Bonsucesso,Vasco,1,0,,,,,,,RSSSF Brasil,ogol:4316120,,
 1933 LCF-0030,1933 LCF,Fase única,,,1933-11-15,15:40,Bangu,América-RJ,7,3,,,,,,,RSSSF Brasil,ogol:4316121,,
 1934 AMEA-0001,1934 AMEA,Fase única,,,1934-04-08,,Engenho de Dentro,Portuguesa-RJ,5,1,,,,,,,RSSSF Brasil,ogol:4316410,,
@@ -2338,8 +2350,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1935 FMD-0008,1935 FMD,Fase única,,,1935-05-26,,Madureira,Carioca FC,0,1,,,,,,,RSSSF Brasil,ogol:4316512,,
 1935 FMD-0009,1935 FMD,Fase única,,,1935-05-26,,Botafogo,SC Brasil-RJ,3,0,,,,,,,RSSSF Brasil,,,
 1935 FMD-0010,1935 FMD,Fase única,,,1935-05-26,15:50,Bangu,Vasco,5,4,,,,,,,RSSSF Brasil,ogol:4316513,,
-1935 FMD-0011,1935 FMD,Fase única,,,1935-06-09,,Botafogo,São Cristóvão,3,0,,,,,,,ogol,ogol:4316516,,
-1935 FMD-0012,1935 FMD,Fase única,,,1935-06-09,,Olaria,Carioca FC,0,1,,,,,,,RSSSF Brasil,ogol:4316515,,match suspended at 76' due to lack
+1935 FMD-0011,1935 FMD,Fase única,,,1935-06-09,,Olaria,Carioca FC,0,1,,,,,,,RSSSF Brasil,ogol:4316515,,match suspended at 76' due to lack of light and concluded at 16/Jul
+1935 FMD-0012,1935 FMD,Fase única,,,1935-06-09,,Botafogo,São Cristóvão,3,0,,,,,,,RSSSF Brasil,ogol:4316516,,
 1935 FMD-0013,1935 FMD,Fase única,,,1935-06-09,,Madureira,Andarahy,0,2,,,,,,,RSSSF Brasil,ogol:4316517,,
 1935 FMD-0014,1935 FMD,Fase única,,,1935-06-09,,Bangu,SC Brasil-RJ,6,2,,,,,,,RSSSF Brasil,,,
 1935 FMD-0015,1935 FMD,Fase única,,,1935-06-16,,Olaria,Madureira,2,2,,,,,,,RSSSF Brasil,ogol:4316519,,
@@ -2406,22 +2418,23 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1935 FMD-0076,1935 FMD,Fase única,,,1935-12-26,,São Cristóvão,Bangu,0,0,,,,,,,ogol,ogol:4316578,,
 1935 FMD-0077,1935 FMD,Fase única,,,1935-12-29,,São Cristóvão,Botafogo,4,6,,,,,,,ogol,ogol:4316579,,
 1935 FMD-0078,1935 FMD,Fase única,,,1935-12-29,,Vasco,Olaria,8,1,,,,,,,ogol,ogol:4316580,,
-1935 FMD-0079,1935 FMD,Fase única,,,1935-12-29,,Madureira,Carioca FC,,,,,awd,,,,ogol,ogol:4316581,,W.O.: vitória do Madureira (o ogol não diz o vencedor; vencedor pela tabela publicada)
+1935 FMD-0079,1935 FMD,Fase única,,,1935-12-29,,Madureira,Carioca FC,,,,,awd,,,,RSSSF Brasil,ogol:4316581,,W.O.: vitória do Madureira
 1935 FMD-0080,1935 FMD,Fase única,,,1936-01-05,,Madureira,Andarahy,4,4,,,,,,,RSSSF Brasil,ogol:4316583,,
-1935 FMD-0081,1935 FMD,Fase única,,,1936-01-05,,Vasco,Botafogo,1,0,,,,,,,RSSSF Brasil,ogol:4316584,"[Jan 12, 1936] Olaria 0-wo Carioca",
+1935 FMD-0081,1935 FMD,Fase única,,,1936-01-05,,Vasco,Botafogo,1,0,,,,,,,RSSSF Brasil,ogol:4316584,,
 1935 FMD-0082,1935 FMD,Fase única,,,1936-01-05,16:30,Olaria,Bangu,4,2,,,,,,,RSSSF Brasil,ogol:4316582,,
-1935 FMD-0083,1935 FMD,Fase única,,,1936-01-12,,Olaria,Carioca FC,,,,,awd,,,,ogol,ogol:4316585,,W.O.: vitória do Olaria (o ogol não diz o vencedor; vencedor pela tabela publicada)
+1935 FMD-0083,1935 FMD,Fase única,,,1936-01-12,,Olaria,Carioca FC,,,,,awd,,,,RSSSF Brasil,ogol:4316585,,W.O.: vitória do Olaria
 1935 FMD-0084,1935 FMD,Fase única,,,1936-01-12,,Madureira,Botafogo,2,3,,,,,,,RSSSF Brasil,ogol:4316586,,
 1935 FMD-0085,1935 FMD,Fase única,,,1936-01-12,,Vasco,São Cristóvão,0,0,,,,,,,RSSSF Brasil,ogol:4316587,,"match annuled, not rescheduled (as Botafogo was already the champion); result stood as 0-0 in 07/Feb/1936"
 1935 FMD-0086,1935 FMD,Fase única,,,1936-01-19,,Olaria,Andarahy,0,2,,,,,,,RSSSF Brasil,ogol:4316589,,
-1935 FMD-0087,1935 FMD,Fase única,,,1936-01-19,,Vasco,Madureira,4,1,,,,,,,RSSSF Brasil,ogol:4316590,"[Jan 23, 1936] Vasco 0-wo Carioca [Jan 26, 1936] São Cristóvão 0-wo Carioca",
+1935 FMD-0087,1935 FMD,Fase única,,,1936-01-19,,Vasco,Madureira,4,1,,,,,,,RSSSF Brasil,ogol:4316590,,
 1935 FMD-0088,1935 FMD,Fase única,,,1936-01-19,16:00,Botafogo,Bangu,3,1,,,,,,,RSSSF Brasil,ogol:4316588,,
-1935 FMD-0089,1935 FMD,Fase única,,,1936-01-26,,São Cristóvão,Carioca FC,,,,,awd,,,,ogol,ogol:4316592,,W.O.: vitória do São Cristóvão (o ogol não diz o vencedor; vencedor pela tabela publicada)
-1935 FMD-0090,1935 FMD,Fase única,,,1936-01-26,,Botafogo,Andarahy,5,4,,,,,,,RSSSF Brasil,ogol:4316593,,
-1935 LCF-0001,1935 LCF,Fase única,,,1935-07-21,,Fluminense,Flamengo,2,2,,,,,,,ogol,ogol:4316783,,
-1935 LCF-0002,1935 LCF,Fase única,,,1935-07-21,,América-RJ,Bonsucesso,2,1,,,,,,,ogol,ogol:4316784,,
-1935 LCF-0003,1935 LCF,Fase única,,,1935-07-21,,Portuguesa-RJ,Modesto,3,4,,,,,,,RSSSF Brasil,ogol:4316782,,points awarded to Portuguesa due to
-1935 LCF-0004,1935 LCF,Fase única,,,1935-07-28,,Flamengo,Portuguesa-RJ,6,1,,,,,,,ogol,ogol:4316785,,
+1935 FMD-0089,1935 FMD,Fase única,,,1936-01-23,,Vasco,Carioca FC,,,,,awd,,,,RSSSF Brasil,ogol:4316591,,W.O.: vitória do Vasco
+1935 FMD-0090,1935 FMD,Fase única,,,1936-01-26,,São Cristóvão,Carioca FC,,,,,awd,,,,RSSSF Brasil,ogol:4316592,,W.O.: vitória do São Cristóvão
+1935 FMD-0091,1935 FMD,Fase única,,,1936-01-26,,Botafogo,Andarahy,5,4,,,,,,,RSSSF Brasil,ogol:4316593,,
+1935 LCF-0001,1935 LCF,Fase única,,,1935-07-21,,Portuguesa-RJ,Modesto,,,,,awd,,,,RSSSF Brasil,ogol:4316782,,"W.O.: vitória do Portuguesa-RJ; pontos dados fora de campo; placar de campo 3-4; points awarded to Portuguesa due to the player Rubens da Motta, from Modesto, falsified its signature as ""Rubens José Nogueira"""
+1935 LCF-0002,1935 LCF,Fase única,,,1935-07-21,,Fluminense,Flamengo,2,2,,,,,,,RSSSF Brasil,ogol:4316783,,
+1935 LCF-0003,1935 LCF,Fase única,,,1935-07-21,,América-RJ,Bonsucesso,2,1,,,,,,,RSSSF Brasil,ogol:4316784,,
+1935 LCF-0004,1935 LCF,Fase única,,,1935-07-28,,Flamengo,Portuguesa-RJ,6,1,,,,,,,RSSSF Brasil,ogol:4316785,,
 1935 LCF-0005,1935 LCF,Fase única,,,1935-07-28,,América-RJ,Modesto,3,1,,,,,,,RSSSF Brasil,ogol:4316786,,
 1935 LCF-0006,1935 LCF,Fase única,,,1935-08-04,,Bonsucesso,Fluminense,0,4,,,,,,,RSSSF Brasil,ogol:4316787,,
 1935 LCF-0007,1935 LCF,Fase única,,,1935-08-11,,Portuguesa-RJ,Bonsucesso,2,3,,,,,,,RSSSF Brasil,ogol:4316788,,
@@ -2484,7 +2497,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1936 FMD-0019,1936 FMD,1º Turno,,,1936-08-30,,Madureira,Andarahy,3,3,,,,,,,RSSSF Brasil,ogol:4312372,,
 1936 FMD-0020,1936 FMD,1º Turno,,,1936-08-30,15:40,Olaria,Bangu,2,4,,,,,,,RSSSF Brasil,ogol:4312371,,
 1936 FMD-0021,1936 FMD,1º Turno,,,1936-09-07,,Botafogo,Olaria,7,0,,,,,,,RSSSF Brasil,ogol:4312369,,
-1936 FMD-0022,1936 FMD,1º Turno,,,1936-09-13,,Vasco,São Cristóvão,2,0,,,,,,,ogol,ogol:4312474,,
+1936 FMD-0022,1936 FMD,1º Turno,,,1936-09-13,,Vasco,São Cristóvão,2,0,,,,,,,RSSSF Brasil,ogol:4312474,,Vasco classified
 1936 FMD-0023,1936 FMD,2º Turno,,,1936-10-04,,Botafogo,Andarahy,4,0,,,,,,,RSSSF Brasil,ogol:4312408,,
 1936 FMD-0024,1936 FMD,2º Turno,,,1936-10-04,,São Cristóvão,Olaria,5,0,,,,,,,RSSSF Brasil,ogol:4312409,,
 1936 FMD-0025,1936 FMD,2º Turno,,,1936-10-04,,Madureira,Vasco,1,0,,,,,,,RSSSF Brasil,ogol:4312410,,
@@ -2777,9 +2790,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1938-0060,1938,Fase única,,,1938-12-25,,Flamengo,América-RJ,0,1,,,,,,,RSSSF Brasil,ogol:4311799,,
 1938-0061,1938,Fase única,,,1938-12-25,,Botafogo,Fluminense,0,2,,,,,,,RSSSF Brasil,ogol:4311800,,
 1938-0062,1938,Fase única,,,1938-12-29,,Vasco,São Cristóvão,7,1,,,,,,,RSSSF Brasil,ogol:4311795,,
-1938-0063,1938,Fase única,,,1938-12-29,,Bonsucesso,Botafogo,1,2,,,,,,,RSSSF Brasil,ogol:4311796,,match postponed from 13/Nov; points
+1938-0063,1938,Fase única,,,1938-12-29,,Bonsucesso,Botafogo,,,,,awd,,,,RSSSF Brasil,ogol:4311796,,W.O.: vitória do Bonsucesso; pontos dados fora de campo; placar de campo 1-2; match postponed from 13/Nov; points awarded to Bonsucesso due to Botafogo fielded the ineligible player Humberto
 1938-0064,1938,Fase única,,,1938-12-30,,Fluminense,América-RJ,2,2,,,,,,,RSSSF Brasil,ogol:4311794,,
-1938-0065,1938,Fase única,,,1939-01-01,,São Cristóvão,Bonsucesso,3,3,,,,,,,ogol,ogol:4311792,,
+1938-0065,1938,Fase única,,,1939-01-01,,São Cristóvão,Bonsucesso,3,3,,,,,,,RSSSF Brasil,ogol:4311792,,
 1938-0066,1938,Fase única,,,1939-01-01,,Botafogo,Madureira,11,3,,,,,,,RSSSF Brasil,ogol:4311793,,
 1938-0067,1938,Fase única,,,1939-01-03,22:00,Bangu,Flamengo,2,2,,,,,,,RSSSF Brasil,ogol:4311791,,
 1938-0068,1938,Fase única,,,1939-01-05,,São Cristóvão,Flamengo,2,4,,,,,,,RSSSF Brasil,ogol:4311790,,
@@ -3258,12 +3271,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1942-0133,1942,Fase única,,,1942-10-11,,Fluminense,Flamengo,1,1,,,,,,,RSSSF Brasil,ogol:4311182,,
 1942-0134,1942,Fase única,,,1942-10-11,,Bonsucesso,São Cristóvão,1,4,,,,,,,RSSSF Brasil,ogol:4311183,,
 1942-0135,1942,Fase única,,,1942-10-11,15:30,Bangu,América-RJ,2,4,,,,,,,RSSSF Brasil,ogol:4311184,,
-1943-0001,1943,Fase única,,,1943-06-13,,Flamengo,Madureira,2,1,,,,,,,ogol,ogol:4311189,,
-1943-0002,1943,Fase única,,,1943-06-13,,São Cristóvão,Bonsucesso,4,1,,,,,,,RSSSF Brasil,ogol:4311186,,
-1943-0003,1943,Fase única,,,1943-06-13,,Botafogo,Canto do Rio,4,0,,,,,,,RSSSF Brasil,ogol:4311187,,
-1943-0004,1943,Fase única,,,1943-06-13,,Fluminense,Vasco,3,0,,,,,,,RSSSF Brasil,ogol:4311188,,Vasco didn't play the 2nd half
+1943-0001,1943,Fase única,,,1943-06-13,,São Cristóvão,Bonsucesso,4,1,,,,,,,RSSSF Brasil,ogol:4311186,,
+1943-0002,1943,Fase única,,,1943-06-13,,Botafogo,Canto do Rio,4,0,,,,,,,RSSSF Brasil,ogol:4311187,,
+1943-0003,1943,Fase única,,,1943-06-13,,Fluminense,Vasco,3,0,,,,,,,RSSSF Brasil,ogol:4311188,,Vasco didn't play the 2nd half; the result of 1st half (3-0) was stood by the state FA
+1943-0004,1943,Fase única,,,1943-06-13,,Flamengo,Madureira,2,1,,,,,,,RSSSF Brasil,ogol:4311189,,
 1943-0005,1943,Fase única,,,1943-06-13,15:30,Bangu,América-RJ,2,2,,,,,,,RSSSF Brasil,ogol:4311185,,
-1943-0006,1943,Fase única,,,1943-06-17,21:00,Fluminense,Bangu,6,2,,,,,,,ogol,ogol:4311190,,
+1943-0006,1943,Fase única,,,1943-06-17,21:00,Fluminense,Bangu,6,2,,,,,,,RSSSF Brasil,ogol:4311190,,
 1943-0007,1943,Fase única,,,1943-06-20,,Botafogo,Flamengo,1,4,,,,,,,RSSSF Brasil,ogol:4311191,,
 1943-0008,1943,Fase única,,,1943-06-20,,Madureira,América-RJ,4,4,,,,,,,RSSSF Brasil,ogol:4311192,,
 1943-0009,1943,Fase única,,,1943-06-20,,Canto do Rio,Bonsucesso,7,2,,,,,,,RSSSF Brasil,ogol:4311193,,
@@ -3445,12 +3458,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1945-0005,1945,Fase única,,,1945-07-15,,América-RJ,Flamengo,3,2,,,,,,,RSSSF Brasil,ogol:4311357,,
 1945-0006,1945,Fase única,,,1945-07-15,,Canto do Rio,Botafogo,2,4,,,,,,,RSSSF Brasil,ogol:4311358,,
 1945-0007,1945,Fase única,,,1945-07-15,,Bonsucesso,Fluminense,1,5,,,,,,,RSSSF Brasil,ogol:4311359,,
-1945-0008,1945,Fase única,,,1945-07-15,,São Cristóvão,Madureira,2,2,,,,,,,RSSSF Brasil,ogol:4311360,,points awarded to São Cristóvão - O São Cristóvão
-1945-0009,1945,Fase única,,,1945-07-22,,Madureira,Flamengo,0,4,,,,,,,ogol,ogol:4311353,,
-1945-0010,1945,Fase única,,,1945-07-22,,Botafogo,Fluminense,1,1,,,,,,,ogol,ogol:4311355,,
-1945-0011,1945,Fase única,,,1945-07-22,,Canto do Rio,América-RJ,1,2,,,,,,,ogol,ogol:4311356,,
-1945-0012,1945,Fase única,,,1945-07-22,15:30,São Cristóvão,Bangu,1,1,,,,,,,ogol,ogol:4311354,,
-1945-0013,1945,Fase única,,,1945-07-29,,Bonsucesso,Canto do Rio,0,2,,,,,,,ogol,ogol:4311349,,
+1945-0008,1945,Fase única,,,1945-07-15,,São Cristóvão,Madureira,,,,,awd,,,,RSSSF Brasil,ogol:4311360,,W.O.: vitória do São Cristóvão; pontos dados fora de campo; placar de campo 2-2; points awarded to São Cristóvão - O São Cristóvão ganhou os pontos porque o Madureira colocou em campo o jogador Waldemar (atacante) que estava irregular (sem exame médico) na Federação Metropolitana. Fontes: A Noite e Jornal dos Sports de 20 / 07 / 1945.
+1945-0009,1945,Fase única,,,1945-07-22,,Madureira,Flamengo,0,4,,,,,,,RSSSF Brasil,ogol:4311353,,
+1945-0010,1945,Fase única,,,1945-07-22,,Botafogo,Fluminense,1,1,,,,,,,RSSSF Brasil,ogol:4311355,,
+1945-0011,1945,Fase única,,,1945-07-22,,Canto do Rio,América-RJ,1,2,,,,,,,RSSSF Brasil,ogol:4311356,,
+1945-0012,1945,Fase única,,,1945-07-22,15:30,São Cristóvão,Bangu,1,1,,,,,,,RSSSF Brasil,ogol:4311354,,
+1945-0013,1945,Fase única,,,1945-07-29,,Bonsucesso,Canto do Rio,0,2,,,,,,,RSSSF Brasil,ogol:4311349,,
 1945-0014,1945,Fase única,,,1945-07-29,,São Cristóvão,Vasco,0,1,,,,,,,RSSSF Brasil,ogol:4311350,,
 1945-0015,1945,Fase única,,,1945-07-29,,Madureira,Botafogo,0,3,,,,,,,RSSSF Brasil,ogol:4311351,,
 1945-0016,1945,Fase única,,,1945-07-29,,América-RJ,Bangu,2,0,,,,,,,RSSSF Brasil,ogol:4311352,,
@@ -3529,12 +3542,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1945-0089,1945,Fase única,,,1945-11-18,,América-RJ,Botafogo,4,1,,,,,,,RSSSF Brasil,ogol:4311275,,
 1945-0090,1945,Fase única,,,1945-11-18,,Flamengo,Vasco,2,2,,,,,,,RSSSF Brasil,ogol:4311276,"[Jogo suspenso no dia 18 (Gávea), aos 26 minutos do 2° tempo (2 a 2). Faltam, assim, 19 minutos de jogo. Desentendimento do half Biguá do rubro-negro, com o árbitro, agravado com invasão de campo por dirigentes do Flamengo e posteriormente uma briga generalizada nas arquibancadas, as pessoas invadiram o campo. O policiamento foi deficiente não conseguindo afastar do gramado os torcedores. A partida reiniciou no dia 20 (Laranjeiras) às 18 horas e 45 minutos e terminou sem alteração do placar. Logo após, jogaram às 19 horas e 20 minutos,",match finished at 20/Nov
 1946-0001,1946,Fase única,,,1946-07-06,15:30,Bangu,Flamengo,0,4,,,,,,,RSSSF Brasil,ogol:4311037,,
-1946-0002,1946,Fase única,,,1946-07-07,,Canto do Rio,América-RJ,3,2,,,,,,,ogol,ogol:4311035,,
-1946-0003,1946,Fase única,,,1946-07-07,,Botafogo,Vasco,0,3,,,,,,,ogol,ogol:4311036,,
-1946-0004,1946,Fase única,,,1946-07-07,,Fluminense,Bonsucesso,5,1,,,,,,,RSSSF Brasil,ogol:4311033,,
-1946-0005,1946,Fase única,,,1946-07-07,,São Cristóvão,Madureira,1,1,,,,,,,RSSSF Brasil,ogol:4311034,,points awarded to São Cristóvão - Obs: O São Cristóvão
-1946-0006,1946,Fase única,,,1946-07-13,15:30,Vasco,Bangu,2,6,,,,,,,ogol,ogol:4311032,,
-1946-0007,1946,Fase única,,,1946-07-14,,Fluminense,Canto do Rio,5,0,,,,,,,ogol,ogol:4311030,,
+1946-0002,1946,Fase única,,,1946-07-07,,Fluminense,Bonsucesso,5,1,,,,,,,RSSSF Brasil,ogol:4311033,,
+1946-0003,1946,Fase única,,,1946-07-07,,São Cristóvão,Madureira,,,,,awd,,,,RSSSF Brasil,ogol:4311034,,W.O.: vitória do São Cristóvão; pontos dados fora de campo; placar de campo 1-1; points awarded to São Cristóvão - Obs: O São Cristóvão ganhou os pontos porque o Madureira colocou em campo o jogador Geraldino Esteves (atacante) que estava irregular (sem exame médico) na Federação Metropolitana. Fontes: A Noite e Jornal dos Sports de 12 / 07 / 1946
+1946-0004,1946,Fase única,,,1946-07-07,,Canto do Rio,América-RJ,3,2,,,,,,,RSSSF Brasil,ogol:4311035,,
+1946-0005,1946,Fase única,,,1946-07-07,,Botafogo,Vasco,0,3,,,,,,,RSSSF Brasil,ogol:4311036,,
+1946-0006,1946,Fase única,,,1946-07-13,15:30,Vasco,Bangu,2,6,,,,,,,RSSSF Brasil,ogol:4311032,,
+1946-0007,1946,Fase única,,,1946-07-14,,Fluminense,Canto do Rio,5,0,,,,,,,RSSSF Brasil,ogol:4311030,,
 1946-0008,1946,Fase única,,,1946-07-14,,América-RJ,São Cristóvão,1,0,,,,,,,RSSSF Brasil,ogol:4311031,,
 1946-0009,1946,Fase única,,,1946-07-14,,Flamengo,Madureira,4,3,,,,,,,RSSSF Brasil,ogol:4311028,,
 1946-0010,1946,Fase única,,,1946-07-14,,Bonsucesso,Botafogo,0,1,,,,,,,RSSSF Brasil,ogol:4311029,,
@@ -5266,8 +5279,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1959-0126,1959,Fase única,,1,1959-12-13,,Bangu,Botafogo,4,1,,,,,,,RSSSF Brasil,ogol:4301502,,
 1959-0127,1959,Fase única,,1,1959-12-18,,Portuguesa-RJ,Vasco,1,4,,,,,,,RSSSF Brasil,ogol:4301500,,
 1959-0128,1959,Fase única,,1,1959-12-19,,Olaria,Bangu,0,2,,,,,,,RSSSF Brasil,ogol:4301499,,
-1959-0129,1959,Fase única,,1,1959-12-20,,Canto do Rio,Flamengo,0,1,,,,,,,ogol,ogol:4301498,,
-1959-0130,1959,Fase única,,1,1959-12-20,,Madureira,São Cristóvão,2,2,,,,,,,RSSSF Brasil,ogol:4301497,,match interrupted due to heavy rain
+1959-0129,1959,Fase única,,1,1959-12-20,,Madureira,São Cristóvão,2,2,,,,,,,RSSSF Brasil,ogol:4301497,,match interrupted due to heavy rain and concluded on 22/Dec
+1959-0130,1959,Fase única,,1,1959-12-20,,Canto do Rio,Flamengo,0,1,,,,,,,RSSSF Brasil,ogol:4301498,,
 1959-0131,1959,Fase única,,1,1959-12-20,,Botafogo,Fluminense,3,3,,,,,,,RSSSF Brasil,ogol:4301495,,
 1959-0132,1959,Fase única,,1,1959-12-20,,América-RJ,Bonsucesso,3,1,,,,,,,RSSSF Brasil,ogol:4301496,,
 1959-0133,1959,Fase única,,1,1959-12-20,,Botafogo,Bangu,2,0,,,,,,,RSSSF Brasil,ogol:4301494,,
@@ -6009,8 +6022,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1965-0009,1965,Fase única,,,1965-09-25,,Flamengo,Bangu,0,0,,,,,,,RSSSF Brasil,ogol:4297593,,
 1965-0010,1965,Fase única,,,1965-09-26,,Bonsucesso,América-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4297594,,
 1965-0011,1965,Fase única,,,1965-09-26,,Botafogo,Fluminense,1,1,,,,,,,RSSSF Brasil,ogol:4297595,,
-1965-0012,1965,Fase única,,,1965-10-02,,Portuguesa-RJ,Vasco,0,2,,,,,,,RSSSF Brasil,ogol:4297596,,"Obs: Inauguração do Estádio Luso-Brasileiro,"
-1965-0013,1965,Fase única,,,1965-10-09,,Flamengo,Vasco,2,1,,,,,,,ogol,ogol:4297597,,
+1965-0012,1965,Fase única,,,1965-10-02,,Portuguesa-RJ,Vasco,0,2,,,,,,,RSSSF Brasil,ogol:4297596,,"Obs: Inauguração do Estádio Luso-Brasileiro, Ilha do Governador, Rio de Janeiro (RJ)."
+1965-0013,1965,Fase única,,,1965-10-09,,Flamengo,Vasco,2,1,,,,,,,RSSSF Brasil,ogol:4297597,,
 1965-0014,1965,Fase única,,,1965-10-10,,Bangu,Portuguesa-RJ,2,0,,,,,,,RSSSF Brasil,ogol:4297598,,
 1965-0015,1965,Fase única,,,1965-10-10,,Fluminense,América-RJ,5,3,,,,,,,RSSSF Brasil,ogol:4297599,,
 1965-0016,1965,Fase única,,,1965-10-10,,Bonsucesso,Botafogo,0,2,,,,,,,RSSSF Brasil,ogol:4297600,,
@@ -6190,13 +6203,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1967-0040,1967,1º Turno,,,1967-10-15,,Portuguesa-RJ,Bangu,0,1,,,,,,,RSSSF Brasil,ogol:4297516,,
 1967-0041,1967,1º Turno,,,1967-10-15,,Olaria,Bonsucesso,2,1,,,,,,,RSSSF Brasil,ogol:4297517,,
 1967-0042,1967,1º Turno,,,1967-10-15,,Fluminense,América-RJ,2,1,,,,,,,RSSSF Brasil,ogol:4297515,,
-1967-0043,1967,1º Turno,,,1967-10-21,,Vasco,Fluminense,1,2,,,,,,,ogol,ogol:4297512,,
-1967-0044,1967,1º Turno,,,1967-10-21,,Olaria,América-RJ,0,1,,,,,,,RSSSF Brasil,ogol:4297511,,23 jogadores foram expulsos de campo
+1967-0043,1967,1º Turno,,,1967-10-21,,Olaria,América-RJ,0,1,,,,,,,RSSSF Brasil,ogol:4297511,,23 jogadores foram expulsos de campo aos 70 minutos de jogo; todos brigaram
+1967-0044,1967,1º Turno,,,1967-10-21,,Vasco,Fluminense,1,2,,,,,,,RSSSF Brasil,ogol:4297512,,
 1967-0045,1967,1º Turno,,,1967-10-21,,Portuguesa-RJ,Madureira,0,2,,,,,,,RSSSF Brasil,ogol:4297513,,
-1967-0046,1967,1º Turno,,,1967-10-22,,Flamengo,Botafogo,1,2,,,,,,,ogol,ogol:4297509,,
-1967-0047,1967,1º Turno,,,1967-10-22,,São Cristóvão,Bonsucesso,1,2,,,,,,,ogol,ogol:4297510,,
-1967-0048,1967,1º Turno,,,1967-10-25,,Campo Grande-RJ,Bangu,0,3,,,,,,,RSSSF Brasil,ogol:4297514,,Jogo suspenso no dia 21/0ct aos 18
-1967-0049,1967,1º Turno,,,1967-10-28,,Madureira,Campo Grande-RJ,1,1,,,,,,,ogol,ogol:4297508,,
+1967-0046,1967,1º Turno,,,1967-10-22,,Flamengo,Botafogo,1,2,,,,,,,RSSSF Brasil,ogol:4297509,,
+1967-0047,1967,1º Turno,,,1967-10-22,,São Cristóvão,Bonsucesso,1,2,,,,,,,RSSSF Brasil,ogol:4297510,,
+1967-0048,1967,1º Turno,,,1967-10-25,,Campo Grande-RJ,Bangu,0,3,,,,,,,RSSSF Brasil,ogol:4297514,,Jogo suspenso no dia 21/0ct aos 18 minutos por falta de energia. Os 72 minutos restantes foram jogados em 25/Oct.
+1967-0049,1967,1º Turno,,,1967-10-28,,Madureira,Campo Grande-RJ,1,1,,,,,,,RSSSF Brasil,ogol:4297508,,
 1967-0050,1967,1º Turno,,,1967-10-28,,Botafogo,América-RJ,1,0,,,,,,,RSSSF Brasil,ogol:4297507,,
 1967-0051,1967,1º Turno,,,1967-10-29,,São Cristóvão,Portuguesa-RJ,2,2,,,,,,,RSSSF Brasil,ogol:4297503,,
 1967-0052,1967,1º Turno,,,1967-10-29,,Bonsucesso,Vasco,2,1,,,,,,,RSSSF Brasil,ogol:4297504,,
@@ -6526,8 +6539,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1970-0094,1970,2º Turno,,,1970-09-20,,Campo Grande-RJ,Olaria,1,2,,,,,,,RSSSF Brasil,ogol:4295045,,
 1971-0001,1971,Primeira fase,,,1971-03-06,,Olaria,América-RJ,0,0,,,,,,,RSSSF Brasil,ogol:4294724,,
 1971-0002,1971,Primeira fase,,,1971-03-06,,Portuguesa-RJ,Fluminense,1,1,,,,,,,RSSSF Brasil,ogol:4294725,,
-1971-0003,1971,Primeira fase,,,1971-03-07,,Vasco,Bangu,1,0,,,,,,,ogol,ogol:4294723,,
-1971-0004,1971,Primeira fase,,,1971-03-07,,São Cristóvão,Bonsucesso,0,0,,,,,,,RSSSF Brasil,ogol:4294722,,points awarded to Bonsucesso due to
+1971-0003,1971,Primeira fase,,,1971-03-07,,São Cristóvão,Bonsucesso,,,,,awd,,,,RSSSF Brasil,ogol:4294722,,W.O.: vitória do Bonsucesso; pontos dados fora de campo; placar de campo 0-0; points awarded to Bonsucesso due to São Cristóvão have fielded eight ineligible players
+1971-0004,1971,Primeira fase,,,1971-03-07,,Vasco,Bangu,1,0,,,,,,,RSSSF Brasil,ogol:4294723,,
 1971-0005,1971,Primeira fase,,,1971-03-11,,Madureira,Flamengo,1,4,,,,,,,RSSSF Brasil,ogol:4294720,,
 1971-0006,1971,Primeira fase,,,1971-03-11,,Campo Grande-RJ,Botafogo,2,2,,,,,,,RSSSF Brasil,ogol:4294721,,
 1971-0007,1971,Primeira fase,,,1971-03-13,,Fluminense,América-RJ,0,0,,,,,,,RSSSF Brasil,ogol:4294719,,
@@ -11150,10 +11163,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0043,1999,1º Turno,,5,1999-03-28,,Itaperuna,Madureira,0,1,,,,,,,RSSSF Brasil,ogol:3472417,,
 1999-0044,1999,1º Turno,,5,1999-03-28,,Botafogo,Flamengo,0,1,,,,,,,RSSSF Brasil,ogol:3472414,,
 1999-0045,1999,1º Turno,,5,1999-03-28,,Olaria,Bangu,1,4,,,,,,,RSSSF Brasil,ogol:3472415,,
-1999-0046,1999,1º Turno,,,1999-03-31,,Bangu,Americano-RJ,2,2,,,,,,,ogol,ogol:3472410,,
-1999-0047,1999,1º Turno,,6,1999-03-31,,Fluminense,Itaperuna,5,0,,,,,,,RSSSF Brasil,ogol:3472413,,
-1999-0048,1999,1º Turno,,6,1999-03-31,,Madureira,Vasco,0,2,,,,,,,RSSSF Brasil,ogol:3472412,,
-1999-0049,1999,1º Turno,,6,1999-03-31,,Olaria,Botafogo,1,0,,,abd,,,,RSSSF Brasil,ogol:3472411,,abandoned at 1-0 in 77' due to light failure; Bangu         2-2 Americano       apparently finished or awarded 1-0
+1999-0046,1999,1º Turno,,6,1999-03-31,,Fluminense,Itaperuna,5,0,,,,,,,RSSSF Brasil,ogol:3472413,,
+1999-0047,1999,1º Turno,,6,1999-03-31,,Madureira,Vasco,0,2,,,,,,,RSSSF Brasil,ogol:3472412,,
+1999-0048,1999,1º Turno,,6,1999-03-31,,Olaria,Botafogo,1,0,,,abd,,,,RSSSF Brasil,ogol:3472411,,abandoned at 1-0 in 77' due to light failure; apparently finished or awarded 1-0
+1999-0049,1999,1º Turno,,6,1999-03-31,,Bangu,Americano-RJ,2,2,,,,,,,RSSSF Brasil,ogol:3472410,,
 1999-0050,1999,1º Turno,,6,1999-04-01,,Flamengo,Friburguense,3,1,,,,,,,RSSSF Brasil,ogol:3472409,,
 1999-0051,1999,1º Turno,,7,1999-04-03,,Botafogo,Bangu,2,1,,,,,,,RSSSF Brasil,ogol:3472407,,
 1999-0052,1999,1º Turno,,7,1999-04-03,,Madureira,Americano-RJ,1,2,,,,,,,RSSSF Brasil,ogol:3472408,,

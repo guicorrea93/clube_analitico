@@ -26,10 +26,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1917 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1918 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1919 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1920 | RSSSF + ogol | 4 | 13 (12) | 30 | 0 | 0 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1920 | RSSSF + ogol | 4 | 13 (12) | 29 | 0 | 1 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1921 | RSSSF | 5 | 6 (0) | 17 | 0 | 1 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1922 | RSSSF | 5 | 17 (0) | 82 | 0 | 1 / 0 | Ceará | RSSSF (classificação geral publicada) |
-| 1923 | RSSSF | 8 | 28 (0) | 115 | 1 | 1 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1923 | RSSSF | 8 | 29 (0) | 115 | 1 | 1 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1924 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1925 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1926 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -45,13 +45,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1936 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1937 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1938 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1939 | RSSSF | 7 | 36 (0) | 208 | 0 | 0 / 1 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1939 | RSSSF | 7 | 38 (0) | 222 | 0 | 0 / 1 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1940 | RSSSF | 7 | 47 (0) | 245 | 0 | 2 / 0 | Tramways | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1941 | RSSSF | 7 | 21 (0) | 111 | 0 | 1 / 0 | Ceará | RSSSF (classificação geral publicada) |
-| 1942 | RSSSF | 6 | 40 (0) | 204 | 0 | 0 / 1 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1942 | RSSSF | 6 | 41 (0) | 204 | 0 | 0 / 1 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1943 | RSSSF | 5 | 22 (0) | 100 | 0 | 3 / 0 | Maguari | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1944 | RSSSF | 6 | 22 (0) | 136 | 0 | 2 / 0 | Maguari | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1945 | RSSSF | 5 | 18 (0) | 84 | 0 | 0 / 2 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1945 | RSSSF | 5 | 20 (0) | 84 | 0 | 2 / 0 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1946 | RSSSF | 5 | 20 (0) | 100 | 0 | 1 / 0 | Fortaleza | RSSSF (classificação geral publicada) |
 | 1947 | RSSSF | 6 | 32 (0) | 164 | 0 | 0 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1948 | RSSSF | 8 | 55 (0) | 281 | 0 | 3 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -102,10 +102,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1993 | RSSSF | 10 | 132 (0) | 365 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF + ogol | 11 | 169 (168) | 410 | 0 | 2 / 6 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 12 | 193 (0) | 496 | 0 | 0 / 0 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1996 | RSSSF | 16 | 187 (0) | 550 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1996 | RSSSF | 16 | 189 (0) | 560 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 16 | 266 (0) | 785 | 0 | 0 / 4 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 11 | 75 (0) | 248 | 0 | 3 / 4 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF | 10 | 167 (0) | 489 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF | 10 | 168 (0) | 490 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 10 | 132 (0) | 340 | 0 | 3 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 10 | 102 (102) | 317 | 0 | 2 / 3 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 10 | 152 (151) | 492 | 476 | 1 / 5 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -113,7 +113,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2004 | RSSSF + ogol | 10 | 102 (102) | 312 | 285 | 2 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 10 | 102 (102) | 303 | 268 | 3 / 0 | Fortaleza | RSSSF (classificação geral publicada) |
 | 2006 | RSSSF + ogol | 10 | 96 (96) | 313 | 0 | 1 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 10 | 96 (96) | 323 | 0 | 2 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 10 | 96 (96) | 324 | 0 | 2 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 10 | 104 (104) | 334 | 0 | 2 / 3 | Fortaleza | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 10 | 105 (105) | 315 | 5 | 2 / 2 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF + ogol | 12 | 142 (142) | 432 | 0 | 1 / 4 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -130,7 +130,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2021 | RSSSF + ogol | 10 | 59 (59) | 181 | 181 | 2 / 3 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 10 | 65 (66) | 152 | 140 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 11 | 47 (47) | 132 | 62 | 1 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2024 | RSSSF + ogol | 10 | 47 (47) | 116 | 105 | 6 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2024 | RSSSF + ogol | 10 | 47 (47) | 116 | 114 | 6 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | ogol | 10 | 42 (42) | 117 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2026 | ogol | 10 | 43 (43) | 94 | 0 | 0 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
@@ -161,8 +161,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1920
 
-- tabela publicada x jogos — Segunda fase / -: Guarany de Fortaleza tabela [6, 4, 0, 2, 6, 5] jogos [5, 3, 0, 2, 6, 5] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — Segunda fase / -: Bangu-CE tabela [6, 0, 2, 4, 5, 8] jogos [5, 0, 2, 3, 5, 8] — a tabela conta 6 jogos e as fontes trazem 5
 - mando invertido no ogol — RSSSF Guarany de Fortaleza 1-0 Ceará, ogol Ceará 0-1 Guarany de Fortaleza (1920-09-19); fica a RSSSF
 - mando invertido no ogol — RSSSF Bangu-CE 2-3 Fortaleza, ogol Fortaleza 3-2 Bangu-CE (1920-09-26); fica a RSSSF
 - mando invertido no ogol — RSSSF Fortaleza 0-3 Guarany de Fortaleza, ogol Guarany de Fortaleza 3-0 Fortaleza (1920-10-10); fica a RSSSF
@@ -170,7 +168,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando invertido no ogol — RSSSF Ceará 1-3 Fortaleza, ogol Fortaleza 3-1 Ceará (1920-10-24); fica a RSSSF
 - mando invertido no ogol — RSSSF Bangu-CE 1-1 Ceará, ogol Ceará 1-1 Bangu-CE (1920-11-21); fica a RSSSF
 - jogo só no ogol, incluído em Second Stage: Ceará 0-0 Fortaleza (1920-10-28)
-- jogo só no ogol, incluído em Second Stage: Bangu-CE 0-1 Guarany de Fortaleza (1920-11-07)
 - só na RSSSF (não achado no ogol): Fortaleza 2-0 Guarany de Fortaleza (1920-12-12)
 - vice pela Wikipédia: Guarany de Fortaleza (Futebol Nacional (Guarany(F)) e Wikipédia (Guarany); o 2º da tabela é o Ceará)
 
@@ -200,7 +197,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Segunda fase / -: Flamengo-CE tabela [6, 1, 1, 4, 5, 18] jogos [6, 0, 1, 5, 5, 18] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Humaytá tabela [6, 1, 0, 5, 4, 20] jogos [6, 0, 1, 5, 4, 20] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / -: Botafogo-CE tabela [6, 0, 0, 6, 7, 14] jogos [5, 1, 1, 3, 7, 14] — a tabela conta 6 jogos e as fontes trazem 5
+- tabela publicada x jogos — Segunda fase / -: Botafogo-CE tabela [6, 0, 0, 6, 7, 14] jogos [6, 1, 1, 4, 7, 14] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Botafogo
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ceará
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cutuba
@@ -291,10 +288,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1939
 
-- tabela publicada x jogos — 2º Turno / -: Ceará tabela [11, 9, 2, 0, 38, 16] jogos [10, 8, 2, 0, 32, 15] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — 2º Turno / -: Maguari tabela [11, 4, 2, 5, 31, 32] jogos [10, 3, 2, 5, 26, 30] — a tabela conta 11 jogos e as fontes trazem 10
 - tabela publicada x jogos — 2º Turno / -: Fortaleza tabela [10, 3, 2, 5, 23, 32] jogos [10, 3, 2, 5, 22, 32] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Tramways tabela [11, 2, 2, 7, 24, 47] jogos [9, 2, 2, 5, 21, 36] — a tabela conta 11 jogos e as fontes trazem 9
 - jogo anulado ou cancelado fica de fora: Ceará 2-1 Tramways (1939-09-24) [jogo anulado]
 - jogo anulado ou cancelado fica de fora: Tramways 2-1 Maguari (1939-10-08) [jogo anulado]
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ceará
@@ -329,9 +323,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1942
 
-- tabela publicada x jogos — Fase única / -: Maguari tabela [14, 7, 0, 7, 39, 31] jogos [13, 6, 0, 7, 39, 31] — a tabela conta 14 jogos e as fontes trazem 13
 - tabela publicada x jogos — Fase única / -: América-CE tabela [12, 5, 0, 7, 21, 40] jogos [12, 4, 0, 8, 21, 40] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Penarol-CE tabela [13, 3, 3, 7, 22, 49] jogos [12, 3, 3, 6, 22, 49] — a tabela conta 13 jogos e as fontes trazem 12
 - tabela publicada x jogos — Fase única / -: Fortaleza tabela [14, 1, 3, 10, 21, 40] jogos [14, 2, 3, 9, 21, 40] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ceará
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Fortaleza
@@ -355,10 +347,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1945
 
-- tabela publicada x jogos — 1º Turno / -: Flamengo-CE tabela [4, 1, 1, 2, 5, 9] jogos [3, 0, 1, 2, 5, 9] — a tabela conta 4 jogos e as fontes trazem 3
-- tabela publicada x jogos — 1º Turno / -: Luso tabela [3, 0, 1, 2, 1, 3] jogos [2, 0, 1, 1, 1, 3] — a tabela conta 3 jogos e as fontes trazem 2
-- tabela publicada x jogos — 2º Turno / -: Ferroviário-CE tabela [4, 3, 0, 1, 7, 5] jogos [3, 2, 0, 1, 7, 5] — a tabela conta 4 jogos e as fontes trazem 3
-- tabela publicada x jogos — 2º Turno / -: Fortaleza tabela [4, 2, 0, 2, 10, 6] jogos [3, 2, 0, 1, 10, 6] — a tabela conta 4 jogos e as fontes trazem 3
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Fortaleza
 - Fortaleza — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fortaleza)
 
@@ -1474,20 +1462,18 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Maranguape x Quixadá (2006-01-28): RSSSF 3-0, ogol 1-1; fica o da RSSSF
 - placar diferente no ogol — Quixadá x Ferroviário-CE (2006-02-22): RSSSF 2-1, ogol 3-0; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 8 jogos (ex.: Maranguape x Ferroviário-CE, ogol 2006-01-19); fica a do ogol
-- jogo só no ogol, incluído em SEMIFINALS:: Ceará 4-0 Icasa (2006-03-30)
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Maranguape x Ferroviário-CE 2006-01-19 -> 2006-01-25, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 2007
 
-- tabela publicada x jogos — Fase final / -: Fortaleza tabela [22, 13, 5, 4, 40, 22] jogos [22, 13, 5, 4, 43, 24] — placar diverge entre RSSSF e ogol em Fortaleza x Itapipoca (0-0 x 1-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Fase final / -: Fortaleza tabela [22, 13, 5, 4, 40, 22] jogos [22, 14, 4, 4, 44, 24] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Icasa tabela [22, 12, 6, 4, 44, 25] jogos [22, 12, 6, 4, 50, 31] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Ceará tabela [20, 11, 4, 5, 35, 24] jogos [20, 11, 4, 5, 38, 28] — placar diverge entre RSSSF e ogol em Ceará x Guarani de Juazeiro (5-1 x 5-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Fase final / -: Itapipoca tabela [20, 10, 4, 6, 37, 29] jogos [20, 10, 5, 5, 37, 29] — placar diverge entre RSSSF e ogol em Fortaleza x Itapipoca (0-0 x 1-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Fase final / -: Itapipoca tabela [20, 10, 4, 6, 37, 29] jogos [20, 10, 4, 6, 37, 30] — há jogo do clube sem conferência no ogol
 - mando invertido no ogol — RSSSF Itapipoca 2-0 Guarani de Juazeiro, ogol Guarani de Juazeiro 0-2 Itapipoca (2007-03-31); fica a RSSSF
 - mando invertido no ogol — RSSSF Fortaleza 2-2 Icasa, ogol Icasa 2-2 Fortaleza (2007-04-29); fica a RSSSF
 - mando invertido no ogol — RSSSF Icasa 0-1 Fortaleza, ogol Fortaleza 1-0 Icasa (2007-05-06); fica a RSSSF
 - placar diferente no ogol — Ceará x Guarani de Juazeiro (2007-01-18): RSSSF 5-1, ogol 5-0; fica o da RSSSF
-- placar diferente no ogol — Fortaleza x Itapipoca (2007-04-22): RSSSF 0-0, ogol 1-0; fica o da RSSSF
 
 ### 2008
 
@@ -1523,8 +1509,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Atlético Cearense tabela [9, 1, 1, 7, 10, 22] jogos [18, 1, 1, 16, 20, 46] — a tabela conta 9 jogos e as fontes trazem 18
 - mando invertido no ogol — RSSSF Horizonte 1-3 Fortaleza, ogol Fortaleza 3-1 Horizonte (2008-04-20); fica a RSSSF
 - mando invertido no ogol — RSSSF Fortaleza 0-1 Horizonte, ogol Horizonte 1-0 Fortaleza (2008-04-27); fica a RSSSF
-- placar corrigido pelo ogol — Icasa x Ceará (2008-02-10): RSSSF 0-2, ogol 1-2; fica o do ogol, que fecha com a tabela publicada
-- jogo só no ogol, incluído em Stage Semifinals: Horizonte 1-3 Fortaleza (2008-02-11)
 
 ### 2009
 
@@ -1772,9 +1756,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2024
 
-- jogo só no ogol, incluído em FIRST STAGE:: Ceará 6-0 Atlético Cearense (2024-02-01)
-- jogo só no ogol, incluído em RELEGATION TOURNAMENT:: Barbalha 2-0 Atlético Cearense (2024-03-08)
-- jogo só no ogol, incluído em RELEGATION TOURNAMENT:: Caucaia 0-1 Atlético Cearense (2024-03-15)
 - jogo só no ogol, incluído em Final: Fortaleza 0-0 Ceará (2024-03-30)
 - jogo só no ogol, incluído em Final: Ceará 1-1 Fortaleza (2024-04-06)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Ceará

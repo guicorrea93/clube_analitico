@@ -65,7 +65,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1960 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1961 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1962 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1963 | RSSSF + ogol | 8 | 91 (91) | 319 | 0 | 2 / 5 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1963 | RSSSF + ogol | 8 | 91 (91) | 320 | 0 | 2 / 5 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1964 | RSSSF + ogol | 7 | 54 (54) | 171 | 0 | 3 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1965 | RSSSF + ogol | 6 | 48 (48) | 156 | 0 | 4 / 0 | Rio Negro-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1966 | RSSSF + ogol | 6 | 30 (30) | 89 | 0 | 1 / 0 | São Raimundo | RSSSF (classificação geral publicada) |
@@ -115,17 +115,17 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2010 | RSSSF + ogol | 10 | 70 (70) | 230 | 168 | 7 / 0 | Penarol-AM | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 9 | 80 (80) | 244 | 223 | 3 / 0 | Penarol-AM | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 10 | 104 (104) | 294 | 164 | 1 / 2 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 10 | 59 (59) | 174 | 103 | 6 / 0 | Princesa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 10 | 59 (59) | 174 | 119 | 6 / 0 | Princesa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 10 | 59 (59) | 169 | 169 | 4 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 10 | 96 (96) | 330 | 330 | 3 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2016 | RSSSF + ogol | 7 | 45 (45) | 121 | 119 | 1 / 0 | Fast-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2016 | RSSSF + ogol | 7 | 45 (45) | 122 | 122 | 1 / 0 | Fast-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 8 | 63 (63) | 182 | 182 | 4 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 8 | 39 (39) | 95 | 0 | 0 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 8 | 64 (64) | 149 | 147 | 3 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 8 | 44 (13) | 114 | 113 | 3 / 1 | Penarol-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 9 | 50 (50) | 167 | 123 | 2 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 12 | 80 (80) | 227 | 11 | 2 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2023 | RSSSF + ogol | 9 | 50 (50) | 107 | 70 | 2 / 0 | Amazonas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2023 | RSSSF + ogol | 9 | 50 (50) | 107 | 73 | 2 / 0 | Amazonas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 10 | 60 (60) | 159 | 0 | 4 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | ogol | 8 | 39 (39) | 95 | 0 | 0 / 0 | Amazonas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2026 | RSSSF + ogol | 8 | 39 (39) | 80 | 80 | 4 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -358,17 +358,16 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Fast-AM tabela [7, 5, 0, 2, 18, 14] jogos [8, 6, 0, 2, 18, 14] — a tabela conta 7 jogos e as fontes trazem 8
 - tabela publicada x jogos — Primeira fase / -: São Raimundo tabela [7, 5, 0, 2, 25, 18] jogos [8, 5, 0, 3, 25, 18] — a tabela conta 7 jogos e as fontes trazem 8
 - tabela publicada x jogos — Primeira fase / -: Fast-AM tabela [7, 5, 0, 2, 18, 14] jogos [8, 6, 0, 2, 18, 14] — a tabela conta 7 jogos e as fontes trazem 8
-- tabela publicada x jogos — Terceira fase / -: Rio Negro-AM tabela [7, 5, 1, 1, 15, 9] jogos [9, 5, 3, 1, 15, 9] — a tabela conta 7 jogos e as fontes trazem 9
-- tabela publicada x jogos — Terceira fase / -: América-AM tabela [7, 4, 3, 0, 25, 19] jogos [9, 4, 5, 0, 18, 9] — a tabela conta 7 jogos e as fontes trazem 9
+- tabela publicada x jogos — Terceira fase / -: Rio Negro-AM tabela [7, 5, 1, 1, 15, 9] jogos [9, 5, 2, 2, 15, 10] — a tabela conta 7 jogos e as fontes trazem 9
+- tabela publicada x jogos — Terceira fase / -: América-AM tabela [7, 4, 3, 0, 25, 19] jogos [9, 5, 4, 0, 19, 9] — a tabela conta 7 jogos e as fontes trazem 9
 - tabela publicada x jogos — Terceira fase / -: Nacional-AM tabela [7, 2, 5, 0, 20, 10] jogos [7, 2, 5, 0, 12, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Terceira fase / -: Fast-AM tabela [7, 2, 3, 2, 23, 22] jogos [7, 2, 3, 2, 15, 12] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Terceira fase / -: Rio Negro-AM tabela [7, 5, 1, 1, 15, 9] jogos [9, 5, 3, 1, 15, 9] — a tabela conta 7 jogos e as fontes trazem 9
-- tabela publicada x jogos — Terceira fase / -: América-AM tabela [7, 4, 3, 0, 25, 19] jogos [9, 4, 5, 0, 18, 9] — a tabela conta 7 jogos e as fontes trazem 9
+- tabela publicada x jogos — Terceira fase / -: Rio Negro-AM tabela [7, 5, 1, 1, 15, 9] jogos [9, 5, 2, 2, 15, 10] — a tabela conta 7 jogos e as fontes trazem 9
+- tabela publicada x jogos — Terceira fase / -: América-AM tabela [7, 4, 3, 0, 25, 19] jogos [9, 5, 4, 0, 19, 9] — a tabela conta 7 jogos e as fontes trazem 9
 - tabela publicada x jogos — Terceira fase / -: Nacional-AM tabela [7, 2, 5, 0, 20, 10] jogos [7, 2, 5, 0, 12, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Terceira fase / -: Fast-AM tabela [7, 2, 3, 2, 23, 22] jogos [7, 2, 3, 2, 15, 12] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Nacional-AM tabela [2, 1, 1, 0, 5, 3] jogos [3, 2, 1, 0, 8, 3] — a tabela conta 2 jogos e as fontes trazem 3
 - tabela publicada x jogos — Fase final / -: América-AM tabela [2, 1, 1, 0, 3, 2] jogos [3, 1, 1, 1, 3, 5] — a tabela conta 2 jogos e as fontes trazem 3
-- placar diferente no ogol — América-AM x Rio Negro-AM (1964-01-22): RSSSF 2-2, ogol 3-2; fica o da RSSSF
 - só na RSSSF (não achado no ogol): Auto Esporte-AM None-None Sul América (1964-01-11)
 
 ### 1964
@@ -840,10 +839,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando invertido no ogol — RSSSF Rio Negro-AM 1-3 Sul América, ogol Sul América 3-1 Rio Negro-AM (2013-03-02); fica a RSSSF
 - placar diferente no ogol — Tarumã x Sul América (2013-04-13): RSSSF 1-1, ogol 2-1; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Iranduba x Fast-AM, ogol 2013-03-04); fica a do ogol
-- jogo só no ogol, incluído em 1. Turno - First Phase:: Iranduba 1-6 Penarol-AM (2013-02-23)
-- jogo só no ogol, incluído em 1. Turno - First Phase:: Sul América 2-2 São Raimundo (2013-02-27)
-- jogo só no ogol, incluído em 1. Turno - First Phase:: Rio Negro-AM 1-0 Princesa (2013-02-27)
-- jogo só no ogol, incluído em 1. Turno - First Phase:: Sul América 0-4 Princesa (2013-03-09)
 
 ### 2014
 
@@ -857,7 +852,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2016
 
 - 3 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
-- placar diferente no ogol — Fast-AM x Rio Negro-AM (2016-10-19): RSSSF 1-1, ogol 2-1; fica o da RSSSF
 
 ### 2017
 
@@ -945,7 +939,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2023
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Amazonas x Manauara EC, ogol 2023-04-23); fica a do ogol
-- jogo só no ogol, incluído em FIRST STAGE:: Iranduba 1-2 Princesa (2023-01-29)
 
 ### 2024
 

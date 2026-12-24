@@ -20,6 +20,8 @@ from edicoes import LIGAS, PASTA_DADOS, TEMPORADAS, ano_de, liga_de, pagina_rsss
 
 rsssf.PASTA = PASTA_DADOS / "rsssfbrasil"
 rsssf.MODELO = "rj{ano}.htm"
+rsssf.NOTA_EM_COLUNA = True   # a nota que continua à direita dos jogos de baixo (revisão de 23/12, item 1)
+rsssf.PONTOS_NA_NOTA = True   # "match awarded as win of X", "points awarded to X": vitória sem gols de X (D-15)
 rsssf.PLACAR_X_ESPACADO = True
 rsssf.QUEBRA_BLOCOS = True   # <P>/<PRE>/<H2> sem <br>: o título de cada liga ficava colado no jogo
 
@@ -312,10 +314,73 @@ def sem_sumulas(jogos: list) -> list:
     return saida
 
 
+# correções de cada página da revisão de 23/12 (item 1), com o motivo
+_POR_PAGINA: list[tuple[str, list]] = [
+    # 1909 e 1910: quatro W.O. com a data na frente ("[Oct 03] América 0-wo Mangueira") que não eram lidos e faltavam no
+    # pacote (os outros W.O. dessas páginas vêm do ogol e do Futebol Nacional); o "WO" marca quem faltou (revisão de 23/12)
+    ("rj1909.htm", [(r"(?m)^[ \t]*(\[Oct 03\]|\[Oct 10\])[ \t]+(América|Fluminense) 0-wo Mangueira[ \t]*$",
+                     r"\1\n\2  awd  Mangueira  [W.O.: victory awarded to \2]", "W.O. com a data na frente")]),
+    ("rj1910.htm", [(r"(?m)^[ \t]*(\[Jul 24\])[ \t]+Riachuelo 0-wo Rio Cricket[ \t]+\[([^\]\n]*)\][ \t]*$",
+                     r"\1\nRiachuelo  awd  Rio Cricket  [W.O.: victory awarded to Riachuelo; \2]", "W.O. com a data na frente"),
+                    (r"(?m)^[ \t]*(\[Oct 30\])[ \t]+Rio Cricket 0-wo Riachuelo[ \t]+\[([^\]\n]*)\][ \t]*$",
+                     r"\1\nRio Cricket  awd  Riachuelo  [W.O.: victory awarded to Rio Cricket; \2]", "W.O. com a data na frente")]),
+    # revisão de 23/12, item 1: jogos que não eram lidos e faltavam. 1923: o local e o começo da observação ("Obs: ...")
+    # depois do jogo; 1928: a explicação dos pontos entre parênteses, com outro parêntese dentro; 1936: o desempate na linha do
+    # título
+    # (a observação diz que os pontos do Vasco x Andarahy e do Andarahy x São Cristóvão foram dados ao Vasco e ao São Cristóvão,
+    # e o recurso do Andarahy negado: vitória sem gols, D-15; no Andarahy x América o recurso foi aceito e o empate vale)
+    ("rj1923.htm", [(r"^([ \t]*\[Apr 15\][ \t]+)Vasco 1-1 Andarahy \((Rua General Severiano)\)\.",
+                     r"\1Vasco  awd  Andarahy  [W.O.: victory awarded to Vasco; pontos dados fora de campo (o Andarahy usou jogador "
+                     r"irregular); placar de campo 1-1; \2]" "\n", "pontos dados fora de campo"),
+                    (r"^([ \t]*\[Apr 22\][ \t]+)Andarahy 0-0 São Cristóvão \((Rua Prefeito Serzedello Corrêa)\)\.",
+                     r"\1Andarahy  awd  São Cristóvão  [W.O.: victory awarded to São Cristóvão; pontos dados fora de campo (o Andarahy "
+                     r"usou jogador irregular); placar de campo 0-0; \2]" "\n", "pontos dados fora de campo"),
+                    (r"^([ \t]*\[[A-Z][a-z]{2} \d{1,2}\][ \t]+[^\n(]*?\d-\d[^\n(]*?)[ \t]*\(([^()\n]*)\)\.[ \t]*(Obs:[^\n]*)$",
+                     r"\1  [\2]\n\3", "o local e a observação depois do jogo")]),
+    ("rj1928.htm", [(r"\((match awarded as win of América due to the fielding of an ineligible player by Botafogo) \(\*\)\)",
+                     r"[\1 (*)]", "explicação dos pontos entre parênteses")]),
+    ("rj1936.htm", [(r"^[ \t]*Tie-Break: 13/Sep (Vasco 2-0 São Cristóvão) \(Vasco classified\)[ \t]*$",
+                     r"Tie-Breaking Match\n[Sep 13] \1  [Vasco classified]", "o desempate na linha do título")]),
+]
+for _arq, _lista in _POR_PAGINA:
+    rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)
+
+
+# linhas com cara de jogo que não são jogo do campeonato: a coleta para em toda linha com placar que não lê (revisão de
+# 23/12, item 1); página -> [(padrão, motivo)]
+NAO_E_JOGO: dict[str, list[tuple[str, str]]] = {
+    "rj1908.htm": [(r"^\[[A-Z][a-z]{2} \d{1,2}\] \S.*? (?:0-wo|wo-0) ", "W.O. (o WO marca quem faltou): o jogo vem do ogol ou do Futebol Nacional, com o vencedor pela tabela publicada (D-59 A; conferido no pacote em 23/12/2026)")],
+    "rj1909.htm": [(r"^\[[A-Z][a-z]{2} \d{1,2}\] \S.*? (?:0-wo|wo-0) ", "W.O. (o WO marca quem faltou): o jogo vem do ogol ou do Futebol Nacional, com o vencedor pela tabela publicada (D-59 A; conferido no pacote em 23/12/2026)"),
+                   (r"^Obs\.: Caso a goleada", "observação")],
+    "rj1910.htm": [(r"^\[[A-Z][a-z]{2} \d{1,2}\] \S.*? (?:0-wo|wo-0) ", "W.O. (o WO marca quem faltou): o jogo vem do ogol ou do Futebol Nacional, com o vencedor pela tabela publicada (D-59 A; conferido no pacote em 23/12/2026)"),
+                   (r"^Rio Cricket 2-1 Haddock Lobo \(Rua", "o jogo vem do ogol (linha sem data, com o local entre parênteses; conferido no pacote em 23/12/2026)")],
+    "rj1915.htm": [(r"^\[[A-Z][a-z]{2} \d{1,2}\] \S.*? (?:0-wo|wo-0) ", "W.O. (o WO marca quem faltou): o jogo vem do ogol ou do Futebol Nacional, com o vencedor pela tabela publicada (D-59 A; conferido no pacote em 23/12/2026)")],
+    "rj1918.htm": [(r"^\[[A-Z][a-z]{2} \d{1,2}\] \S.*? \d+ x \d+ ", "os jogos desta página com o placar \" x \" vêm do "
+                    "ogol (conferidos no pacote em 23/12/2026; os que faltavam, em _X_FALTANDO)")],
+    "rj1944.htm": [(r"^\[[A-Z][a-z]{2} \d{1,2}\] \S.*? \d+ x \d+ ", "os jogos desta página com o placar \" x \" vêm do "
+                    "ogol (conferidos no pacote em 23/12/2026; os que faltavam, em _X_FALTANDO)")],
+    "rj1911.htm": [(r"^\[[A-Z][a-z]{2} \d{1,2}\] \S.*? \d+ x \d+ ", "Torneio Seletivo (fora) e jogos do Botafogo, que abandonou o "
+                    "campeonato (a página não os conta); os do campeonato vêm do ogol (conferidos em 23/12/2026)")],
+    "rj1913.htm": [(r"^\[[A-Z][a-z]{2} \d{1,2}\] \S.*? (?:0-wo|wo-0) ", "W.O. (o WO marca quem faltou): o jogo vem do ogol ou do Futebol Nacional, com o vencedor pela tabela publicada (D-59 A; conferido no pacote em 23/12/2026)"),
+                   (r"^Rio Cricket 2-3 São Cristóvão \(Rua", "o jogo vem do ogol (linha sem data, com o local entre parênteses; conferido no pacote em 23/12/2026)")],
+    "rj1914.htm": [(r"^\[[A-Z][a-z]{2} \d{1,2}\] \S.*? (?:0-wo|wo-0) ", "W.O. (o WO marca quem faltou): o jogo vem do ogol ou do Futebol Nacional, com o vencedor pela tabela publicada (D-59 A; conferido no pacote em 23/12/2026)"),
+                   (r"^Rio Cricket 1-2 São Cristóvão \(Rua", "o jogo vem do ogol (linha sem data, com o local entre parênteses; conferido no pacote em 23/12/2026)")],
+    "rj1912.htm": [(r"^São Cristóvão (?:1-1 América|0-1 Fluminense|3-0 Mangueira|0-3 Flamengo)\b", "o jogo vem do ogol (linha sem data, com o local entre parênteses; conferido no pacote em 23/12/2026)")],
+    "rj1916.htm": [(r"^(?:Andarahy 0-4 Flamengo|São Cristóvão 1-2 Fluminense) \(Rua", "o jogo vem do ogol (linha sem data, com o local entre parênteses; conferido no pacote em 23/12/2026)")],
+    "rj1942.htm": [(r"^segundo julgamento, quando o rubro-negro", "observação")],
+    "rj1959.htm": [(r"^apenas seis gols em 21 jogos", "observação")],
+    "rj1962.htm": [(r"^Fonte: Jornal dos Sports", "fonte")],
+    "rj1973.htm": [(r"^Tie-break match: 25/Jul[ \t]+Fluminense 1-0 Vasco", "o desempate do turno vem do ogol (conferido no pacote em 23/12/2026)")],
+}
+
+
 def ler(temporada: str):
     LIGA_ATUAL["liga"] = LIGA_DA_PAGINA.get(temporada) or (liga_de(temporada) if liga_de(temporada) != "Especial" else "")
     try:
         jogos, tabelas = rsssf.ler(ano_de(temporada), pagina_rsssf(temporada))
+        import edicoes
+        if temporada not in getattr(edicoes, "FUTEBOL_NACIONAL", {}):   # nos anos do Futebol Nacional (D-60) os jogos não vêm da página
+            rsssf.parar_se_perdeu(pagina_rsssf(temporada), jogos, NAO_E_JOGO)
     finally:
         LIGA_ATUAL["liga"] = ""
     for x in [*jogos, *tabelas]:
@@ -341,6 +406,85 @@ def _wo_1906(t: str) -> str:
 
 
 rsssf.CORRECOES.setdefault("rj1906.htm", []).insert(0, (_wo_1906, None, "W.O. \"0-WO\": o visitante não compareceu"))
+
+
+def _wo_quem_faltou(t: str) -> str:
+    """W.O. com quem faltou escrito na linha de baixo ou na nota ("Flamengo  0-WO Bangu  - (Laranjeiras)." / "O Bangu não
+    compareceu."; "Botafogo 0-WO A. A. Internacional (A. A. Internacional did not appear)."): nessas páginas o "WO" marca quem
+    faltou, ao contrário do leitor comum ("0-WO": vitória do visitante), e o pacote dava a vitória a quem faltou (1912:
+    Flamengo x Bangu, Rio Cricket x Mangueira; revisão de 23/12, item 1). Vira "A  awd  B  [W.O.: victory awarded to X]", com
+    o vencedor pelo nome de quem faltou."""
+    linhas = t.split("\n")
+    for i, l in enumerate(linhas):
+        m = re.match(r"^(?P<ini>[ \t]*(?:\[[^\]\n]*\][ \t]*|\d{1,2}/[A-Z][a-z]{2}[ \t]*[–-][ \t]*)?)(?P<a>[^\d\s].*?)[ \t]+"
+                     r"(?P<wo>0[ \t]*-[ \t]*WO|WO[ \t]*-[ \t]*0)[ \t]+(?P<b>[^()\n]+?)"
+                     r"(?:[ \t]*[–-])?[ \t]*(?:\((?P<nota>[^()\n]*)\)?)?\.?[ \t]*$", l, re.I)
+        if not m:
+            continue
+        b = re.sub(r"[ \t]*[–-][ \t]*$", "", m["b"]).strip()
+        seguinte = next((x for x in linhas[i + 1:i + 3] if x.strip()), "")
+        # (1907: "A.A. Internacional was suspended by LMSA for not showing up agains Botafogo": o Fluminense venceu; a tabela
+        # da página dá ao Internacional 5 derrotas em 6 jogos)
+        falta = re.search(r"(?i)(?:^|\b)O (.+?) não compareceu|(.+?) did not appear|(.+?) was suspended [^)]*not showing up",
+                          f"{m['nota'] or ''} {seguinte.strip()}")
+        if not falta:
+            continue
+        quem = rsssf.chave((falta[1] or falta[2] or falta[3]).strip())
+        if quem and (quem in rsssf.chave(m["a"]) or rsssf.chave(m["a"]) in quem):
+            venc = b
+        elif quem and (quem in rsssf.chave(b) or rsssf.chave(b) in quem):
+            venc = m["a"].strip()
+        else:
+            continue
+        ini = m["ini"].strip()   # a data fica numa linha só dela (o leitor não separa a data de um W.O. sem placar)
+        linhas[i] = (f"{ini}\n" if ini else "") + f"{m['a'].strip()}  awd  {b}  [W.O.: victory awarded to {venc}]"
+    return "\n".join(linhas)
+
+
+def _wo_carioca_1935(t: str) -> str:
+    """1935 (FMD): o Carioca abandonou o campeonato e os jogos que faltavam foram dados aos adversários ("Carioca abandoned
+    the championship; later matches awarded as lost"): "29/Dec  Madureira 0-WO Carioca", "12/Jan/1936 Olaria 0-WO Carioca",
+    "23/Jan/1936 Vasco 0-WO Carioca", "26/Jan/1936 São Cristóvão 0-WO Carioca" (o "WO" marca quem faltou). O leitor juntava
+    essas linhas à nota do jogo de cima, e o Vasco x Carioca faltava (revisão de 23/12, item 1)."""
+    def troca(m):
+        mes = {"Dec": "Dec", "Jan": "Jan"}[m[2]]
+        ano = f", {m[3]}" if m[3] else ""
+        return f"[{mes} {int(m[1])}{ano}]\n{m[4]}  awd  Carioca  [W.O.: victory awarded to {m[4]}]" + (f"\n{' ' * 37}{m[5]}" if m[5] else "")
+    return re.sub(r"(?m)^(\d{2})/(Dec|Jan)(?:/(\d{4}))?[ \t]+(Madureira|Olaria|Vasco|S\S{1,3}o Crist\S{1,3}v\S{1,3}o)[ \t]+0-WO[ \t]+Carioca[ \t]*(\S[^\n]*)?$",
+                  troca, t)
+
+
+rsssf.CORRECOES.setdefault("rj1935.htm", []).insert(0, (_wo_carioca_1935, None, "W.O. dos jogos do Carioca depois do abandono"))
+# 1931: "[Nov 29] São Cristóvão WOx0 América", "[Dec 27] SC Brasil WOx0 Flamengo" (o WO marca quem faltou: a tabela publicada
+# dá a vitória ao América, como o pacote; o SC Brasil x Flamengo de 27/12, o jogo refeito, faltava; revisão de 23/12, item 1)
+rsssf.CORRECOES.setdefault("rj1931.htm", []).append(
+    (r"(?m)^[ \t]*(\[[A-Z][a-z]{2} \d{1,2}\])[ \t]+(\S.*?)[ \t]+WOx0[ \t]+(\S.*?)[ \t]*$", r"\1\n\2  awd  \3  [W.O.: victory awarded to \3]",
+     "W.O. \"WOx0\" (o WO marca quem faltou)"))
+
+
+# jogos com o placar " x " e a data na frente que faltavam no pacote (o leitor comum só lê "5x2" ou "5-2"; os outros jogos dessas
+# páginas vêm do ogol): a prova eliminatória de 1906 e de 1917 e dois jogos de 1915 (revisão de 23/12, item 1)
+_X_FALTANDO = {   # página -> [(mandante, placar, visitante)], como estão na página depois da data
+    "rj1906.htm": [("Football & Athletic", "5 x 2", "Riachuelo")],
+    "rj1917.htm": [("Villa Isabel", "5 x 0", "Cattete")],
+}
+def _x_espacado(t: str) -> str:
+    """"[May 02] Flamengo 2 x 2 Rio Cricket  [General Severiano]": o placar " x " com espaços (o leitor comum só lê "2x2" ou
+    "2-2"). 1915: a página inteira, com os turnos da RSSSF (faltavam 2 jogos; ler só esses misturava as fases com as do ogol)."""
+    return re.sub(r"(?m)^([ \t]*\[[A-Z][a-z]{2} \d{1,2}\][ \t]+\S[^\n]*?[A-Za-zÀ-ú.)])[ \t]+(\d{1,2}) x (\d{1,2})[ \t]+(?=\S)",
+                  r"\1  \2-\3  ", t)
+
+
+rsssf.CORRECOES.setdefault("rj1915.htm", []).append((_x_espacado, None, "placar \" x \" com espaços"))
+for _arq, _jogos in _X_FALTANDO.items():
+    for _m, _p, _v in _jogos:
+        rsssf.CORRECOES.setdefault(_arq, []).append(
+            (r"(?m)^([ \t]*\[[A-Z][a-z]{2} \d{1,2}\][ \t]+" + re.escape(_m) + r")[ \t]+" + re.escape(_p) + r"[ \t]+(" + re.escape(_v) + r")\b",
+             r"\1  " + _p.replace(" x ", "-") + r"  \2", "placar \" x \" de um jogo que faltava"))
+
+
+for _a in (1907, 1912):   # (1906: _wo_1906; nos outros anos os W.O. já saem certos, pelo Futebol Nacional e a D-59 A)
+    rsssf.CORRECOES.setdefault(f"rj{_a}.htm", []).insert(0, (_wo_quem_faltou, None, "W.O. com quem faltou escrito na linha de baixo"))
 
 
 def _sem_cidade_maravilhosa(t: str) -> str:

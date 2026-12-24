@@ -1,196 +1,4 @@
 temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,zona
-1943,Fase regional,1,Pirambu,1,2,1,1,0,0,6,1,meio
-1943,Fase regional,1,Sergipe,2,2,1,1,0,0,5,1,meio
-1943,Fase regional,1,Paulistano-SE,3,2,1,1,0,0,4,3,meio
-1943,Fase regional,1,Riachuelo-SE,4,0,0,0,0,0,0,0,meio
-1943,Fase regional,1,Socialista,5,0,0,0,0,0,0,0,meio
-1943,Fase regional,1,Cotinguiba,6,0,1,0,0,1,3,4,meio
-1943,Fase regional,1,Vasco-SE,7,0,1,0,0,1,1,5,meio
-1943,Fase regional,1,Palestra-SE,8,0,1,0,0,1,1,6,meio
-1943,Fase regional,2,Pirambu,1,4,2,2,0,0,10,4,meio
-1943,Fase regional,2,Sergipe,2,4,2,2,0,0,6,1,meio
-1943,Fase regional,2,Cotinguiba,3,2,2,1,0,1,8,4,meio
-1943,Fase regional,2,Paulistano-SE,4,2,2,1,0,1,4,4,meio
-1943,Fase regional,2,Riachuelo-SE,5,0,0,0,0,0,0,0,meio
-1943,Fase regional,2,Socialista,6,0,0,0,0,0,0,0,meio
-1943,Fase regional,2,Vasco-SE,7,0,2,0,0,2,4,9,meio
-1943,Fase regional,2,Palestra-SE,8,0,2,0,0,2,1,11,meio
-1943,Fase regional,3,Sergipe,1,6,3,3,0,0,8,1,meio
-1943,Fase regional,3,Pirambu,2,5,3,2,1,0,11,5,meio
-1943,Fase regional,3,Cotinguiba,3,3,3,1,1,1,9,5,meio
-1943,Fase regional,3,Vasco-SE,4,2,3,1,0,2,10,12,meio
-1943,Fase regional,3,Paulistano-SE,5,2,3,1,0,2,7,10,meio
-1943,Fase regional,3,Riachuelo-SE,6,0,0,0,0,0,0,0,meio
-1943,Fase regional,3,Socialista,7,0,0,0,0,0,0,0,meio
-1943,Fase regional,3,Palestra-SE,8,0,3,0,0,3,1,13,meio
-1943,Fase regional,4,Pirambu,1,7,4,3,1,0,15,7,meio
-1943,Fase regional,4,Sergipe,2,6,4,3,0,1,9,3,meio
-1943,Fase regional,4,Cotinguiba,3,5,4,2,1,1,11,6,meio
-1943,Fase regional,4,Vasco-SE,4,4,4,2,0,2,13,14,meio
-1943,Fase regional,4,Paulistano-SE,5,2,4,1,0,3,9,14,meio
-1943,Fase regional,4,Riachuelo-SE,6,0,0,0,0,0,0,0,meio
-1943,Fase regional,4,Socialista,7,0,0,0,0,0,0,0,meio
-1943,Fase regional,4,Palestra-SE,8,0,4,0,0,4,3,16,meio
-1943,Fase regional,5,Sergipe,1,8,5,4,0,1,12,4,meio
-1943,Fase regional,5,Cotinguiba,2,7,5,3,1,1,16,7,meio
-1943,Fase regional,5,Pirambu,3,7,5,3,1,1,16,10,meio
-1943,Fase regional,5,Vasco-SE,4,4,5,2,0,3,14,19,meio
-1943,Fase regional,5,Paulistano-SE,5,2,5,1,0,4,13,19,meio
-1943,Fase regional,5,Palestra-SE,6,2,5,1,0,4,8,20,meio
-1943,Fase regional,5,Riachuelo-SE,7,0,0,0,0,0,0,0,meio
-1943,Fase regional,5,Socialista,8,0,0,0,0,0,0,0,meio
-1943,Fase regional,6,Sergipe,1,9,6,4,1,1,14,6,meio
-1943,Fase regional,6,Cotinguiba,2,7,6,3,1,2,17,9,meio
-1943,Fase regional,6,Pirambu,3,7,5,3,1,1,16,10,meio
-1943,Fase regional,6,Vasco-SE,4,5,6,2,1,3,16,21,meio
-1943,Fase regional,6,Paulistano-SE,5,4,6,2,0,4,15,20,meio
-1943,Fase regional,6,Palestra-SE,6,2,5,1,0,4,8,20,meio
-1943,Fase regional,6,Riachuelo-SE,7,0,0,0,0,0,0,0,meio
-1943,Fase regional,6,Socialista,8,0,0,0,0,0,0,0,meio
-1943,Fase regional,7,Sergipe,1,11,7,5,1,1,17,7,meio
-1943,Fase regional,7,Cotinguiba,2,9,7,4,1,2,22,9,meio
-1943,Fase regional,7,Pirambu,3,7,6,3,1,2,17,12,meio
-1943,Fase regional,7,Vasco-SE,4,7,7,3,1,3,18,22,meio
-1943,Fase regional,7,Paulistano-SE,5,4,7,2,0,5,16,23,meio
-1943,Fase regional,7,Palestra-SE,6,2,6,1,0,5,8,25,meio
-1943,Fase regional,7,Riachuelo-SE,7,0,0,0,0,0,0,0,meio
-1943,Fase regional,7,Socialista,8,0,0,0,0,0,0,0,meio
-1943,Fase regional,8,Sergipe,1,13,8,6,1,1,21,7,meio
-1943,Fase regional,8,Cotinguiba,2,9,8,4,1,3,24,15,meio
-1943,Fase regional,8,Pirambu,3,9,7,4,1,2,23,14,meio
-1943,Fase regional,8,Vasco-SE,4,7,8,3,1,4,20,25,meio
-1943,Fase regional,8,Paulistano-SE,5,6,8,3,0,5,19,25,meio
-1943,Fase regional,8,Palestra-SE,6,2,7,1,0,6,8,29,meio
-1943,Fase regional,8,Riachuelo-SE,7,0,0,0,0,0,0,0,meio
-1943,Fase regional,8,Socialista,8,0,0,0,0,0,0,0,meio
-1943,Fase regional,9,Sergipe,1,15,9,7,1,1,24,9,meio
-1943,Fase regional,9,Pirambu,2,11,8,5,1,2,28,15,meio
-1943,Fase regional,9,Cotinguiba,3,9,9,4,1,4,26,18,meio
-1943,Fase regional,9,Vasco-SE,4,9,9,4,1,4,26,26,meio
-1943,Fase regional,9,Paulistano-SE,5,6,9,3,0,6,20,30,meio
-1943,Fase regional,9,Palestra-SE,6,2,8,1,0,7,9,35,meio
-1943,Fase regional,9,Riachuelo-SE,7,0,0,0,0,0,0,0,meio
-1943,Fase regional,9,Socialista,8,0,0,0,0,0,0,0,meio
-1943,Fase regional,10,Sergipe,1,16,10,7,2,1,26,11,meio
-1943,Fase regional,10,Pirambu,2,12,9,5,2,2,30,17,meio
-1943,Fase regional,10,Vasco-SE,3,11,10,5,1,4,27,26,meio
-1943,Fase regional,10,Cotinguiba,4,9,10,4,1,5,26,19,meio
-1943,Fase regional,10,Paulistano-SE,5,7,10,3,1,6,23,33,meio
-1943,Fase regional,10,Palestra-SE,6,3,9,1,1,7,12,38,meio
-1943,Fase regional,10,Socialista,7,2,1,1,0,0,2,1,meio
-1943,Fase regional,10,Riachuelo-SE,8,0,1,0,0,1,1,2,meio
-1947,Fase regional,1,Vasco-SE,1,2,1,1,0,0,3,1,meio
-1947,Fase regional,1,Cotinguiba,2,2,1,1,0,0,2,0,meio
-1947,Fase regional,1,Palestra-SE,3,1,1,0,1,0,1,1,meio
-1947,Fase regional,1,Paulistano-SE,4,1,1,0,1,0,1,1,meio
-1947,Fase regional,1,Atlântico-SE,5,0,0,0,0,0,0,0,meio
-1947,Fase regional,1,Santa Cruz (Estância),6,0,0,0,0,0,0,0,meio
-1947,Fase regional,1,Pirambu,7,0,1,0,0,1,1,3,meio
-1947,Fase regional,1,Sergipe,8,0,1,0,0,1,0,2,meio
-1947,Fase regional,2,Vasco-SE,1,4,2,2,0,0,8,2,meio
-1947,Fase regional,2,Palestra-SE,2,3,2,1,1,0,3,2,meio
-1947,Fase regional,2,Cotinguiba,3,2,2,1,0,1,4,3,meio
-1947,Fase regional,2,Pirambu,4,2,2,1,0,1,4,5,meio
-1947,Fase regional,2,Paulistano-SE,5,1,1,0,1,0,1,1,meio
-1947,Fase regional,2,Atlântico-SE,6,0,0,0,0,0,0,0,meio
-1947,Fase regional,2,Sergipe,7,0,2,0,0,2,1,4,meio
-1947,Fase regional,2,Santa Cruz (Estância),8,0,1,0,0,1,1,5,meio
-1947,Fase regional,3,Cotinguiba,1,4,3,2,0,1,9,3,meio
-1947,Fase regional,3,Vasco-SE,2,4,2,2,0,0,8,2,meio
-1947,Fase regional,3,Pirambu,3,4,3,2,0,1,8,8,meio
-1947,Fase regional,3,Palestra-SE,4,3,3,1,1,1,6,6,meio
-1947,Fase regional,3,Paulistano-SE,5,1,1,0,1,0,1,1,meio
-1947,Fase regional,3,Atlântico-SE,6,0,0,0,0,0,0,0,meio
-1947,Fase regional,3,Sergipe,7,0,2,0,0,2,1,4,meio
-1947,Fase regional,3,Santa Cruz (Estância),8,0,2,0,0,2,1,10,meio
-1947,Fase regional,4,Cotinguiba,1,4,3,2,0,1,9,3,meio
-1947,Fase regional,4,Vasco-SE,2,4,2,2,0,0,8,2,meio
-1947,Fase regional,4,Pirambu,3,4,3,2,0,1,8,8,meio
-1947,Fase regional,4,Palestra-SE,4,3,3,1,1,1,6,6,meio
-1947,Fase regional,4,Paulistano-SE,5,1,1,0,1,0,1,1,meio
-1947,Fase regional,4,Atlântico-SE,6,0,0,0,0,0,0,0,meio
-1947,Fase regional,4,Sergipe,7,0,2,0,0,2,1,4,meio
-1947,Fase regional,4,Santa Cruz (Estância),8,0,2,0,0,2,1,10,meio
-1947,Fase regional,5,Palestra-SE,1,5,4,2,1,1,8,7,meio
-1947,Fase regional,5,Cotinguiba,2,4,3,2,0,1,9,3,meio
-1947,Fase regional,5,Vasco-SE,3,4,3,2,0,1,9,4,meio
-1947,Fase regional,5,Pirambu,4,4,4,2,0,2,11,14,meio
-1947,Fase regional,5,Sergipe,5,2,3,1,0,2,7,7,meio
-1947,Fase regional,5,Paulistano-SE,6,2,2,0,2,0,3,3,meio
-1947,Fase regional,5,Santa Cruz (Estância),7,1,3,0,1,2,3,12,meio
-1947,Fase regional,5,Atlântico-SE,8,0,0,0,0,0,0,0,meio
-1947,Fase regional,6,Cotinguiba,1,6,4,3,0,1,14,4,meio
-1947,Fase regional,6,Palestra-SE,2,5,5,2,1,2,9,12,meio
-1947,Fase regional,6,Sergipe,3,4,4,2,0,2,13,9,meio
-1947,Fase regional,6,Vasco-SE,4,4,4,2,0,2,13,9,meio
-1947,Fase regional,6,Pirambu,5,4,4,2,0,2,11,14,meio
-1947,Fase regional,6,Paulistano-SE,6,4,3,1,2,0,8,7,meio
-1947,Fase regional,6,Santa Cruz (Estância),7,1,3,0,1,2,3,12,meio
-1947,Fase regional,6,Atlântico-SE,8,0,1,0,0,1,2,6,meio
-1947,Fase regional,7,Cotinguiba,1,8,5,4,0,1,16,4,meio
-1947,Fase regional,7,Vasco-SE,2,6,5,3,0,2,16,10,meio
-1947,Fase regional,7,Pirambu,3,5,5,2,1,2,14,17,meio
-1947,Fase regional,7,Palestra-SE,4,5,5,2,1,2,9,12,meio
-1947,Fase regional,7,Sergipe,5,4,5,2,0,3,14,12,meio
-1947,Fase regional,7,Paulistano-SE,6,4,4,1,2,1,8,9,meio
-1947,Fase regional,7,Atlântico-SE,7,1,2,0,1,1,5,9,meio
-1947,Fase regional,7,Santa Cruz (Estância),8,1,3,0,1,2,3,12,meio
-1947,Fase regional,8,Cotinguiba,1,8,6,4,0,2,18,8,meio
-1947,Fase regional,8,Palestra-SE,2,7,6,3,1,2,13,13,meio
-1947,Fase regional,8,Pirambu,3,7,6,3,1,2,18,19,meio
-1947,Fase regional,8,Sergipe,4,6,6,3,0,3,18,14,meio
-1947,Fase regional,8,Vasco-SE,5,6,6,3,0,3,18,14,meio
-1947,Fase regional,8,Paulistano-SE,6,4,5,1,2,2,9,13,meio
-1947,Fase regional,8,Atlântico-SE,7,1,2,0,1,1,5,9,meio
-1947,Fase regional,8,Santa Cruz (Estância),8,1,3,0,1,2,3,12,meio
-1947,Fase regional,9,Cotinguiba,1,9,7,4,1,2,20,10,meio
-1947,Fase regional,9,Palestra-SE,2,9,7,4,1,2,16,13,meio
-1947,Fase regional,9,Vasco-SE,3,8,7,4,0,3,22,14,meio
-1947,Fase regional,9,Pirambu,4,8,7,3,2,2,20,21,meio
-1947,Fase regional,9,Sergipe,5,6,7,3,0,4,18,17,meio
-1947,Fase regional,9,Paulistano-SE,6,4,5,1,2,2,9,13,meio
-1947,Fase regional,9,Atlântico-SE,7,1,3,0,1,2,5,13,meio
-1947,Fase regional,9,Santa Cruz (Estância),8,1,3,0,1,2,3,12,meio
-1947,Fase regional,10,Cotinguiba,1,11,8,5,1,2,26,11,meio
-1947,Fase regional,10,Pirambu,2,10,8,4,2,2,24,22,meio
-1947,Fase regional,10,Palestra-SE,3,9,8,4,1,3,17,17,meio
-1947,Fase regional,10,Vasco-SE,4,8,7,4,0,3,22,14,meio
-1947,Fase regional,10,Sergipe,5,8,8,4,0,4,23,20,meio
-1947,Fase regional,10,Paulistano-SE,6,4,6,1,2,3,12,18,meio
-1947,Fase regional,10,Santa Cruz (Estância),7,1,3,0,1,2,3,12,meio
-1947,Fase regional,10,Atlântico-SE,8,1,4,0,1,3,6,19,meio
-1947,Fase regional,11,Cotinguiba,1,11,9,5,1,3,26,13,meio
-1947,Fase regional,11,Vasco-SE,2,10,8,5,0,3,24,14,meio
-1947,Fase regional,11,Pirambu,3,10,8,4,2,2,24,22,meio
-1947,Fase regional,11,Palestra-SE,4,9,9,4,1,4,19,20,meio
-1947,Fase regional,11,Sergipe,5,8,8,4,0,4,23,20,meio
-1947,Fase regional,11,Paulistano-SE,6,4,6,1,2,3,12,18,meio
-1947,Fase regional,11,Atlântico-SE,7,3,5,1,1,3,9,21,meio
-1947,Fase regional,11,Santa Cruz (Estância),8,1,3,0,1,2,3,12,meio
-1947,Fase regional,12,Vasco-SE,1,12,9,6,0,3,27,15,meio
-1947,Fase regional,12,Cotinguiba,2,11,9,5,1,3,26,13,meio
-1947,Fase regional,12,Pirambu,3,11,9,4,3,2,25,23,meio
-1947,Fase regional,12,Sergipe,4,9,9,4,1,4,24,21,meio
-1947,Fase regional,12,Palestra-SE,5,9,10,4,1,5,20,23,meio
-1947,Fase regional,12,Paulistano-SE,6,6,7,2,2,3,15,19,meio
-1947,Fase regional,12,Atlântico-SE,7,3,6,1,1,4,10,24,meio
-1947,Fase regional,12,Santa Cruz (Estância),8,1,3,0,1,2,3,12,meio
-1947,Fase regional,13,Vasco-SE,1,12,10,6,0,4,30,19,meio
-1947,Fase regional,13,Cotinguiba,2,11,10,5,1,4,27,15,meio
-1947,Fase regional,13,Sergipe,3,11,10,5,1,4,28,24,meio
-1947,Fase regional,13,Palestra-SE,4,11,11,5,1,5,22,24,meio
-1947,Fase regional,13,Pirambu,5,11,9,4,3,2,25,23,meio
-1947,Fase regional,13,Paulistano-SE,6,8,8,3,2,3,19,22,meio
-1947,Fase regional,13,Atlântico-SE,7,3,7,1,1,5,13,28,meio
-1947,Fase regional,13,Santa Cruz (Estância),8,1,3,0,1,2,3,12,meio
-1947,Fase regional,14,Sergipe,1,13,11,6,1,4,31,25,meio
-1947,Fase regional,14,Vasco-SE,2,12,11,6,0,5,31,22,meio
-1947,Fase regional,14,Cotinguiba,3,12,11,5,2,4,28,16,meio
-1947,Fase regional,14,Pirambu,4,12,10,4,4,2,26,24,meio
-1947,Fase regional,14,Palestra-SE,5,11,11,5,1,5,22,24,meio
-1947,Fase regional,14,Paulistano-SE,6,9,9,3,3,3,20,23,meio
-1947,Fase regional,14,Atlântico-SE,7,4,8,1,2,5,14,29,meio
-1947,Fase regional,14,Santa Cruz (Estância),8,1,3,0,1,2,3,12,meio
 1979,1º Turno - Fase final,1,Sergipe,1,2,1,1,0,0,3,0,meio
 1979,1º Turno - Fase final,1,Cotinguiba,2,1,1,0,1,0,0,0,meio
 1979,1º Turno - Fase final,1,Itabaiana,3,1,1,0,1,0,0,0,meio
@@ -2471,6 +2279,106 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2013,Segunda fase,18,Itabaiana,8,18,18,4,6,8,18,20,meio
 2013,Segunda fase,18,Boca Júnior-SE,9,18,18,4,6,8,18,27,meio
 2013,Segunda fase,18,América-SE,10,14,18,3,5,10,13,31,meio
+2015,Primeira fase,1,Estanciano,1,3,1,1,0,0,2,1,meio
+2015,Primeira fase,1,Lagarto,2,3,1,1,0,0,2,1,meio
+2015,Primeira fase,1,Confiança,3,3,1,1,0,0,1,0,meio
+2015,Primeira fase,1,Sergipe,4,3,1,1,0,0,1,0,meio
+2015,Primeira fase,1,Socorrense-SE,5,3,1,1,0,0,1,0,meio
+2015,Primeira fase,1,Amadense,6,0,1,0,0,1,1,2,meio
+2015,Primeira fase,1,Coritiba-SE,7,0,1,0,0,1,1,2,meio
+2015,Primeira fase,1,Boca Júnior-SE,8,0,1,0,0,1,0,1,meio
+2015,Primeira fase,1,Boquinhense,9,0,1,0,0,1,0,1,rebaixamento
+2015,Primeira fase,1,Itabaiana,10,0,1,0,0,1,0,1,rebaixamento
+2015,Primeira fase,2,Sergipe,1,6,2,2,0,0,3,1,meio
+2015,Primeira fase,2,Confiança,2,6,2,2,0,0,2,0,meio
+2015,Primeira fase,2,Estanciano,3,4,2,1,1,0,4,3,meio
+2015,Primeira fase,2,Socorrense-SE,4,4,2,1,1,0,1,0,meio
+2015,Primeira fase,2,Boquinhense,5,3,2,1,0,1,4,2,meio
+2015,Primeira fase,2,Lagarto,6,3,2,1,0,1,2,2,meio
+2015,Primeira fase,2,Boca Júnior-SE,7,1,2,0,1,1,2,3,meio
+2015,Primeira fase,2,Itabaiana,8,1,2,0,1,1,0,1,meio
+2015,Primeira fase,2,Amadense,9,0,2,0,0,2,2,4,rebaixamento
+2015,Primeira fase,2,Coritiba-SE,10,0,2,0,0,2,2,6,rebaixamento
+2015,Primeira fase,3,Confiança,1,9,3,3,0,0,6,0,meio
+2015,Primeira fase,3,Socorrense-SE,2,7,3,2,1,0,3,0,meio
+2015,Primeira fase,3,Boquinhense,3,6,3,2,0,1,6,3,meio
+2015,Primeira fase,3,Sergipe,4,6,3,2,0,1,4,3,meio
+2015,Primeira fase,3,Lagarto,5,4,3,1,1,1,4,4,meio
+2015,Primeira fase,3,Estanciano,6,4,3,1,1,1,4,5,meio
+2015,Primeira fase,3,Amadense,7,3,3,1,0,2,3,4,meio
+2015,Primeira fase,3,Itabaiana,8,2,3,0,2,1,2,3,meio
+2015,Primeira fase,3,Boca Júnior-SE,9,1,3,0,1,2,2,4,rebaixamento
+2015,Primeira fase,3,Coritiba-SE,10,0,3,0,0,3,2,10,rebaixamento
+2015,Primeira fase,4,Confiança,1,10,4,3,1,0,7,1,meio
+2015,Primeira fase,4,Socorrense-SE,2,10,4,3,1,0,5,0,meio
+2015,Primeira fase,4,Lagarto,3,7,4,2,1,1,5,4,meio
+2015,Primeira fase,4,Sergipe,4,7,4,2,1,1,5,4,meio
+2015,Primeira fase,4,Boquinhense,5,6,4,2,0,2,7,5,meio
+2015,Primeira fase,4,Itabaiana,6,5,4,1,2,1,5,4,meio
+2015,Primeira fase,4,Boca Júnior-SE,7,4,4,1,1,2,4,5,meio
+2015,Primeira fase,4,Estanciano,8,4,4,1,1,2,4,6,meio
+2015,Primeira fase,4,Amadense,9,3,4,1,0,3,3,6,rebaixamento
+2015,Primeira fase,4,Coritiba-SE,10,0,4,0,0,4,3,13,rebaixamento
+2015,Primeira fase,5,Confiança,1,11,5,3,2,0,8,2,meio
+2015,Primeira fase,5,Socorrense-SE,2,11,5,3,2,0,6,1,meio
+2015,Primeira fase,5,Itabaiana,3,8,5,2,2,1,7,5,meio
+2015,Primeira fase,5,Lagarto,4,8,5,2,2,1,6,5,meio
+2015,Primeira fase,5,Sergipe,5,8,5,2,2,1,6,5,meio
+2015,Primeira fase,5,Boquinhense,6,7,5,2,1,2,8,6,meio
+2015,Primeira fase,5,Amadense,7,6,5,2,0,3,8,7,meio
+2015,Primeira fase,5,Estanciano,8,5,5,1,2,2,5,7,meio
+2015,Primeira fase,5,Boca Júnior-SE,9,4,5,1,1,3,5,7,rebaixamento
+2015,Primeira fase,5,Coritiba-SE,10,0,5,0,0,5,4,18,rebaixamento
+2015,Primeira fase,6,Confiança,1,14,6,4,2,0,11,3,meio
+2015,Primeira fase,6,Socorrense-SE,2,14,6,4,2,0,7,1,meio
+2015,Primeira fase,6,Amadense,3,9,6,3,0,3,10,7,meio
+2015,Primeira fase,6,Itabaiana,4,9,6,2,3,1,8,6,meio
+2015,Primeira fase,6,Sergipe,5,9,6,2,3,1,7,6,meio
+2015,Primeira fase,6,Estanciano,6,8,6,2,2,2,7,7,meio
+2015,Primeira fase,6,Lagarto,7,8,6,2,2,2,6,7,meio
+2015,Primeira fase,6,Boquinhense,8,7,6,2,1,3,8,7,meio
+2015,Primeira fase,6,Boca Júnior-SE,9,4,6,1,1,4,6,10,rebaixamento
+2015,Primeira fase,6,Coritiba-SE,10,0,6,0,0,6,4,20,rebaixamento
+2015,Primeira fase,7,Confiança,1,14,7,4,2,1,11,4,meio
+2015,Primeira fase,7,Socorrense-SE,2,14,7,4,2,1,7,3,meio
+2015,Primeira fase,7,Itabaiana,3,12,7,3,3,1,10,6,meio
+2015,Primeira fase,7,Sergipe,4,12,7,3,3,1,8,6,meio
+2015,Primeira fase,7,Estanciano,5,11,7,3,2,2,11,9,meio
+2015,Primeira fase,7,Lagarto,6,11,7,3,2,2,7,7,meio
+2015,Primeira fase,7,Boquinhense,7,10,7,3,1,3,9,7,meio
+2015,Primeira fase,7,Amadense,8,9,7,3,0,4,10,8,meio
+2015,Primeira fase,7,Boca Júnior-SE,9,4,7,1,1,5,8,14,rebaixamento
+2015,Primeira fase,7,Coritiba-SE,10,0,7,0,0,7,4,21,rebaixamento
+2015,Primeira fase,8,Confiança,1,17,8,5,2,1,13,5,meio
+2015,Primeira fase,8,Estanciano,2,14,8,4,2,2,14,9,meio
+2015,Primeira fase,8,Lagarto,3,14,8,4,2,2,8,7,meio
+2015,Primeira fase,8,Socorrense-SE,4,14,8,4,2,2,7,6,meio
+2015,Primeira fase,8,Sergipe,5,13,8,3,4,1,10,8,meio
+2015,Primeira fase,8,Itabaiana,6,12,8,3,3,2,10,7,meio
+2015,Primeira fase,8,Boquinhense,7,11,8,3,2,3,11,9,meio
+2015,Primeira fase,8,Amadense,8,9,8,3,0,5,11,11,meio
+2015,Primeira fase,8,Boca Júnior-SE,9,7,8,2,1,5,11,15,rebaixamento
+2015,Primeira fase,8,Coritiba-SE,10,0,8,0,0,8,5,23,rebaixamento
+2015,Primeira fase,9,Confiança,1,18,9,5,3,1,15,7,meio
+2015,Primeira fase,9,Itabaiana,2,15,9,4,3,2,14,7,meio
+2015,Primeira fase,9,Estanciano,3,15,9,4,3,2,15,10,meio
+2015,Primeira fase,9,Lagarto,4,15,9,4,3,2,9,8,meio
+2015,Primeira fase,9,Boquinhense,5,14,9,4,2,3,12,9,meio
+2015,Primeira fase,9,Socorrense-SE,6,14,9,4,2,3,7,9,meio
+2015,Primeira fase,9,Sergipe,7,14,9,3,5,1,12,10,meio
+2015,Primeira fase,9,Amadense,8,12,9,4,0,5,14,11,meio
+2015,Primeira fase,9,Boca Júnior-SE,9,7,9,2,1,6,11,16,rebaixamento
+2015,Primeira fase,9,Coritiba-SE,10,0,9,0,0,9,5,27,rebaixamento
+2015,Primeira fase,10,Confiança,1,19,10,5,4,1,16,8,meio
+2015,Primeira fase,10,Estanciano,2,18,10,5,3,2,18,12,meio
+2015,Primeira fase,10,Itabaiana,3,16,10,4,4,2,14,7,meio
+2015,Primeira fase,10,Lagarto,4,16,10,4,4,2,10,9,meio
+2015,Primeira fase,10,Amadense,5,15,10,5,0,5,22,11,meio
+2015,Primeira fase,10,Boquinhense,6,15,10,4,3,3,13,10,meio
+2015,Primeira fase,10,Socorrense-SE,7,15,10,4,3,3,8,10,meio
+2015,Primeira fase,10,Sergipe,8,14,10,3,5,2,14,13,meio
+2015,Primeira fase,10,Boca Júnior-SE,9,8,10,2,2,6,11,16,rebaixamento
+2015,Primeira fase,10,Coritiba-SE,10,0,10,0,0,10,5,35,rebaixamento
 2017,Segunda fase,1,Dorense,1,3,1,1,0,0,4,0,meio
 2017,Segunda fase,1,Amadense,2,3,1,1,0,0,2,0,meio
 2017,Segunda fase,1,Estanciano,3,3,1,1,0,0,2,1,meio

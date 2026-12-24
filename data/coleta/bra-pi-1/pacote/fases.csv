@@ -36,7 +36,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1973,1,1º Turno,liga,,pontos_corridos,
 1973,2,2º Turno,liga,,pontos_corridos,
 1973,3,3º Turno,liga,,pontos_corridos,
-1973,4,Final,mata_mata,,ida_volta,
+1973,4,Final,mata_mata,,melhor_de_3,
 1974,1,Primeira fase,liga,,pontos_corridos,
 1974,2,Segunda fase,liga,,pontos_corridos,
 1974,3,Terceira fase,liga,,pontos_corridos,

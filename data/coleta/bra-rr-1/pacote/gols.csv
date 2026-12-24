@@ -182,38 +182,38 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1986-0026,Rio Negro-RR,Roberto,69,,normal,RSSSF
 1986-0026,Rio Negro-RR,Éder,81,,normal,RSSSF
 1986-0026,River-RR,Peteleco,17,,normal,RSSSF
-1986-0029,GAS,Nilisvan,,,penalti,RSSSF
-1986-0029,GAS,Toninho,,,normal,RSSSF
-1986-0029,Progresso-RR,Peu,27,,normal,RSSSF
-1986-0029,Progresso-RR,Peu,70,,normal,RSSSF
-1986-0029,Progresso-RR,Zé Maria,,,penalti,RSSSF
-1986-0032,Rio Negro-RR,Tevaldo,25,,penalti,RSSSF
-1986-0032,Baré,Júnior,35,,normal,RSSSF
-1986-0033,Atlético Roraima,Gílson,20,,normal,RSSSF
-1986-0033,Atlético Roraima,Jaminha,27,,normal,RSSSF
-1986-0033,Atlético Roraima,Dão,73,,normal,RSSSF
-1986-0033,GAS,Toinho;unknown dates,,,normal,RSSSF
-1986-0034,Progresso-RR,Neto,13,,normal,RSSSF
-1986-0037,GAS,Miúdo,80,,normal,RSSSF
-1986-0038,Progresso-RR,Peu,46,,normal,RSSSF
-1986-0038,Progresso-RR,Reinaldo,87,,normal,RSSSF
-1986-0038,Baré,Videlmar,9,,normal,RSSSF
-1986-0038,Baré,Júnior,70,,normal,RSSSF
-1986-0038,Baré,Júnior,72,,penalti,RSSSF
-1986-0039,Baré,Edmar,70,,normal,RSSSF
-1986-0039,Baré,Cabu,75,,normal,RSSSF
-1986-0040,Progresso-RR,Neto,12,,normal,RSSSF
-1986-0040,Atlético Roraima,Dão,40,,normal,RSSSF
-1986-0040,Atlético Roraima,William,65,,normal,RSSSF
-1986-0040,Atlético Roraima,William,70,,normal,RSSSF
-1986-0040,Atlético Roraima,Roberto,,,normal,RSSSF
-1986-0040,Atlético Roraima,Roberto,,,normal,RSSSF
-1986-0042,Náutico-RR,Baroco,65,,contra,RSSSF
-1986-0042,River-RR,Wilsinho og,,,normal,RSSSF
-1986-0043,Atlético Roraima,Roberto,60,,normal,RSSSF
-1986-0043,Atlético Roraima,Babá,90,5,normal,RSSSF
-1986-0043,Baré,Gilvandro,68,,normal,RSSSF
-1986-0043,Baré,Gilvandro,90,10,normal,RSSSF
+1986-0031,GAS,Nilisvan,,,penalti,RSSSF
+1986-0031,GAS,Toninho,,,normal,RSSSF
+1986-0031,Progresso-RR,Peu,27,,normal,RSSSF
+1986-0031,Progresso-RR,Peu,70,,normal,RSSSF
+1986-0031,Progresso-RR,Zé Maria,,,penalti,RSSSF
+1986-0035,Rio Negro-RR,Tevaldo,25,,penalti,RSSSF
+1986-0035,Baré,Júnior,35,,normal,RSSSF
+1986-0038,Atlético Roraima,Gílson,20,,normal,RSSSF
+1986-0038,Atlético Roraima,Jaminha,27,,normal,RSSSF
+1986-0038,Atlético Roraima,Dão,73,,normal,RSSSF
+1986-0038,GAS,Toinho;unknown dates,,,normal,RSSSF
+1986-0041,Progresso-RR,Neto,13,,normal,RSSSF
+1986-0045,GAS,Miúdo,80,,normal,RSSSF
+1986-0046,Progresso-RR,Peu,46,,normal,RSSSF
+1986-0046,Progresso-RR,Reinaldo,87,,normal,RSSSF
+1986-0046,Baré,Videlmar,9,,normal,RSSSF
+1986-0046,Baré,Júnior,70,,normal,RSSSF
+1986-0046,Baré,Júnior,72,,penalti,RSSSF
+1986-0049,Baré,Edmar,70,,normal,RSSSF
+1986-0049,Baré,Cabu,75,,normal,RSSSF
+1986-0050,Progresso-RR,Neto,12,,normal,RSSSF
+1986-0050,Atlético Roraima,Dão,40,,normal,RSSSF
+1986-0050,Atlético Roraima,William,65,,normal,RSSSF
+1986-0050,Atlético Roraima,William,70,,normal,RSSSF
+1986-0050,Atlético Roraima,Roberto,,,normal,RSSSF
+1986-0050,Atlético Roraima,Roberto,,,normal,RSSSF
+1986-0053,Náutico-RR,Baroco,65,,contra,RSSSF
+1986-0053,River-RR,Wilsinho og,,,normal,RSSSF
+1986-0054,Atlético Roraima,Roberto,60,,normal,RSSSF
+1986-0054,Atlético Roraima,Babá,90,5,normal,RSSSF
+1986-0054,Baré,Gilvandro,68,,normal,RSSSF
+1986-0054,Baré,Gilvandro,90,10,normal,RSSSF
 2004-0001,Atlético Roraima,Juliano,14,,normal,RSSSF
 2004-0001,River-RR,Marquinhos,64,,normal,RSSSF
 2004-0003,São Raimundo-RR,Branco,5,,normal,RSSSF
@@ -544,6 +544,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0040,Baré,Naílson,56,,normal,RSSSF
 2005-0040,São Raimundo-RR,Filho,38,,normal,RSSSF
 2005-0040,São Raimundo-RR,Dumbo,90,4,normal,RSSSF
+2005-0041,Atlético Roraima,Luiz Henrique,28,,normal,RSSSF
+2005-0041,Atlético Roraima,Luiz Henrique,31,,normal,RSSSF
+2005-0041,Atlético Roraima,Luiz Henrique,89,,normal,RSSSF
+2005-0041,Atlético Roraima,Marquinhos Pernambucano,91,,normal,RSSSF
+2005-0041,Baré,Betinho,4,,normal,RSSSF
+2005-0041,Baré,Betinho,73,,normal,RSSSF
+2005-0041,Baré,Batista,90,2,normal,RSSSF
+2005-0041,Baré,Marin�lson,98,,normal,RSSSF
 2005-0042,São Raimundo-RR,R�nei,12,,penalti,RSSSF
 2005-0042,Atlético Roraima,Rodrigo,52,,normal,RSSSF
 2006-0025,Náutico-RR,Binho,4,,normal,RSSSF
@@ -725,6 +733,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0012,São Raimundo-RR,Rafael Barros,29,,normal,RSSSF
 2015-0012,São Raimundo-RR,Thiago Amazonense,45,2,normal,RSSSF
 2015-0012,Baré,Rigoberto,46,,normal,RSSSF
+2015-0013,Náutico-RR,Alex,21,,normal,RSSSF
+2015-0013,Náutico-RR,Alex,85,,normal,RSSSF
+2015-0013,Náutico-RR,Robemar,76,,normal,RSSSF
 2015-0014,São Raimundo-RR,Thiago Amazonense,17,,normal,RSSSF
 2015-0014,São Raimundo-RR,Thiago Amazonense,66,,normal,RSSSF
 2015-0014,São Raimundo-RR,Rafael Barros,21,,normal,RSSSF

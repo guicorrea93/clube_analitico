@@ -66,13 +66,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1982 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1983 | RSSSF | 7 | 54 (0) | 109 | 0 | 2 / 0 | CEOV Operário | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1984 | RSSSF | 7 | 59 (0) | 123 | 0 | 5 / 0 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1985 | RSSSF | 7 | 82 (0) | 184 | 0 | 0 / 3 | CEOV Operário | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1986 | RSSSF | 7 | 69 (0) | 166 | 0 | 3 / 2 | CEOV Operário | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF | 7 | 86 (0) | 184 | 0 | 3 / 0 | CEOV Operário | RSSSF (classificação geral publicada) |
+| 1986 | RSSSF | 7 | 71 (0) | 166 | 0 | 5 / 0 | CEOV Operário | RSSSF (classificação geral publicada) |
 | 1987 | RSSSF | 8 | 68 (0) | 140 | 0 | 5 / 0 | CEOV Operário | RSSSF (classificação geral publicada) |
 | 1988 | RSSSF | 9 | 69 (0) | 113 | 0 | 0 / 2 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1990 | RSSSF | 12 | 116 (0) | 260 | 0 | 7 / 4 | Sinop | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1991 | RSSSF | 12 | 137 (0) | 294 | 0 | 4 / 2 | Dom Bosco-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1991 | RSSSF | 12 | 138 (0) | 294 | 0 | 4 / 2 | Dom Bosco-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1993 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1994 | RSSSF | 14 | 124 (0) | 270 | 0 | 2 / 7 | CEOV Operário | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -80,7 +80,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1996 | RSSSF | 9 | 67 (0) | 160 | 0 | 3 / 2 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 8 | 62 (0) | 164 | 0 | 2 / 0 | EC Operário-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 6 | 36 (0) | 99 | 0 | 1 / 2 | Sinop | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF | 12 | 111 (0) | 277 | 0 | 0 / 0 | Sinop | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF | 12 | 112 (0) | 277 | 0 | 0 / 0 | Sinop | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 9 | 99 (0) | 296 | 0 | 0 / 4 | Juventude-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF | 10 | 83 (0) | 232 | 0 | 0 / 2 | Juventude-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 12 | 54 (8) | 161 | 0 | 0 / 2 | EC Operário-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -483,17 +483,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1985
 
-- tabela publicada x jogos — Primeira fase / -: União-MT tabela [12, 3, 4, 5, 10, 12] jogos [11, 3, 4, 4, 10, 12] — a tabela conta 12 jogos e as fontes trazem 11
-- tabela publicada x jogos — Primeira fase / -: Atlético-MT tabela [12, 3, 2, 7, 10, 23] jogos [11, 2, 2, 7, 10, 23] — a tabela conta 12 jogos e as fontes trazem 11
-- tabela publicada x jogos — Segunda fase / -: Barra do Garças tabela [12, 8, 2, 2, 15, 6] jogos [11, 7, 2, 2, 15, 6] — a tabela conta 12 jogos e as fontes trazem 11
-- tabela publicada x jogos — Segunda fase / -: União-MT tabela [12, 7, 2, 3, 9, 5] jogos [11, 6, 2, 3, 9, 5] — a tabela conta 12 jogos e as fontes trazem 11
-- tabela publicada x jogos — Segunda fase / -: Mato Grosso EC tabela [12, 4, 1, 7, 16, 16] jogos [11, 3, 1, 7, 16, 16] — a tabela conta 12 jogos e as fontes trazem 11
-- tabela publicada x jogos — Segunda fase / -: Dom Bosco-MT tabela [12, 4, 0, 8, 11, 9] jogos [9, 4, 0, 5, 11, 9] — a tabela conta 12 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / -: Barra do Garças tabela [24, 11, 9, 4, 26, 11] jogos [23, 10, 9, 4, 26, 11] — a tabela conta 24 jogos e as fontes trazem 23
-- tabela publicada x jogos — Fase final / -: União-MT tabela [24, 10, 6, 8, 19, 17] jogos [22, 9, 6, 7, 19, 17] — a tabela conta 24 jogos e as fontes trazem 22
-- tabela publicada x jogos — Fase final / -: Dom Bosco-MT tabela [24, 10, 5, 9, 27, 16] jogos [21, 10, 5, 6, 27, 16] — a tabela conta 24 jogos e as fontes trazem 21
-- tabela publicada x jogos — Fase final / -: Mato Grosso EC tabela [24, 6, 1, 17, 28, 45] jogos [23, 5, 1, 17, 28, 45] — a tabela conta 24 jogos e as fontes trazem 23
-- tabela publicada x jogos — Fase final / -: Atlético-MT tabela [24, 3, 3, 18, 15, 56] jogos [23, 2, 3, 18, 15, 56] — a tabela conta 24 jogos e as fontes trazem 23
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Dom Bosco
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Mixto
 - Dom Bosco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Dom Bosco-MT)
@@ -501,12 +490,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1986
 
-- tabela publicada x jogos — 2º Turno / -: Mixto tabela [6, 4, 2, 0, 13, 7] jogos [5, 3, 2, 0, 13, 7] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — 2º Turno / -: Dom Bosco-MT tabela [6, 3, 1, 2, 7, 3] jogos [5, 2, 1, 2, 7, 3] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — 2º Turno / -: União-MT tabela [6, 1, 1, 4, 5, 8] jogos [4, 1, 1, 2, 5, 8] — a tabela conta 6 jogos e as fontes trazem 4
-- tabela publicada x jogos — Fase final / -: Mixto tabela [29, 12, 12, 5, 39, 26] jogos [28, 11, 12, 5, 39, 26] — a tabela conta 29 jogos e as fontes trazem 28
-- tabela publicada x jogos — Fase final / -: Dom Bosco-MT tabela [24, 9, 7, 8, 24, 19] jogos [23, 8, 7, 8, 24, 19] — a tabela conta 24 jogos e as fontes trazem 23
-- tabela publicada x jogos — Fase final / -: União-MT tabela [18, 6, 4, 8, 17, 20] jogos [16, 6, 4, 6, 17, 20] — a tabela conta 18 jogos e as fontes trazem 16
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Dom Bosco
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Mixto
 - Dom Bosco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Dom Bosco-MT)
@@ -582,8 +565,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1991
 
 - tabela publicada x jogos — Segunda fase / Repescagem Group: Dom Bosco-MT tabela [6, 6, 0, 0, 11, 2] jogos [6, 6, 0, 0, 13, 2] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / Repescagem Group: Gabirobense tabela [6, 2, 0, 4, 2, 8] jogos [5, 1, 0, 4, 2, 8] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — Segunda fase / Repescagem Group: Diamantinense tabela [6, 1, 0, 5, 4, 8] jogos [5, 1, 0, 4, 4, 10] — a tabela conta 6 jogos e as fontes trazem 5
+- tabela publicada x jogos — Segunda fase / Repescagem Group: Diamantinense tabela [6, 1, 0, 5, 4, 8] jogos [6, 1, 0, 5, 4, 10] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Terceira fase / -: Dom Bosco-MT tabela [10, 5, 2, 3, 15, 9] jogos [12, 6, 3, 3, 17, 10] — a tabela conta 10 jogos e as fontes trazem 12
 - tabela publicada x jogos — Terceira fase / -: União-MT tabela [10, 4, 4, 2, 12, 9] jogos [12, 4, 5, 3, 13, 11] — a tabela conta 10 jogos e as fontes trazem 12
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cáceres
@@ -969,7 +951,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Cacerense tabela [12, 1, 4, 7, 9, 23] jogos [13, 1, 4, 8, 9, 24] — a tabela conta 12 jogos e as fontes trazem 13
 - mando invertido no ogol — RSSSF Operário-MT 3-0 CRAC-MT, ogol CRAC-MT 0-3 Operário-MT (2009-02-04); fica a RSSSF
 - placar diferente no ogol — Cacerense x Araguaia (2009-03-19): RSSSF 2-2, ogol 1-1; fica o da RSSSF
-- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Luverdense
 
 ### 2010
 

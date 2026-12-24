@@ -25,18 +25,18 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1928 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1929 | RSSSF | 2 | 1 (0) | 10 | 0 | 0 / 0 | Caxias-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1930 | RSSSF | 4 | 3 (0) | 13 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1931 | RSSSF | 4 | 2 (0) | 8 | 0 | 0 / 0 | Lauro Müller | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1931 | RSSSF | 4 | 3 (0) | 8 | 0 | 0 / 0 | Lauro Müller | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1932 | RSSSF | 4 | 4 (0) | 30 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1933 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1934 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1935 | RSSSF | 5 | 8 (0) | 37 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1936 | RSSSF | 9 | 8 (0) | 38 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1937 | RSSSF | 6 | 13 (0) | 79 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1938 | RSSSF | 2 | 1 (0) | 2 | 0 | 0 / 0 | CIP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1936 | RSSSF | 5 | 7 (0) | 39 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1937 | RSSSF | 7 | 15 (0) | 90 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1938 | RSSSF | 4 | 7 (0) | 29 | 0 | 0 / 0 | CIP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1939 | RSSSF | 6 | 5 (0) | 29 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1940 | RSSSF | 6 | 5 (0) | 12 | 0 | 0 / 0 | Ypiranga-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1941 | RSSSF | 7 | 6 (0) | 27 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1942 | RSSSF | 4 | 3 (0) | 11 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1942 | RSSSF | 7 | 6 (0) | 27 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1943 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1944 | RSSSF | 5 | 8 (0) | 51 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1945 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -44,9 +44,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1948 | RSSSF | 4 | 13 (0) | 61 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1949 | RSSSF | 6 | 10 (0) | 57 | 0 | 0 / 0 | Olímpico-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1950 | RSSSF | 4 | 5 (0) | 19 | 0 | 0 / 0 | Carlos Renaux | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1951 | RSSSF | 8 | 12 (0) | 48 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1952 | RSSSF | 2 | 2 (0) | 10 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1953 | RSSSF | 5 | 8 (0) | 49 | 0 | 0 / 0 | Carlos Renaux | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1951 | RSSSF | 10 | 18 (0) | 74 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1952 | RSSSF | 10 | 18 (0) | 76 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1953 | RSSSF | 10 | 18 (0) | 93 | 0 | 0 / 0 | Carlos Renaux | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1954 | RSSSF | 10 | 19 (0) | 94 | 0 | 0 / 0 | Caxias-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1955 | RSSSF | 2 | 3 (0) | 10 | 0 | 0 / 0 | Caxias-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1956 | RSSSF | 5 | 4 (0) | 12 | 0 | 0 / 0 | Operário (Joinville) | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -66,7 +66,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1970 | RSSSF | 15 | 210 (0) | 501 | 0 | 0 / 0 | Ferroviário-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1971 | RSSSF | 13 | 147 (0) | 300 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1972 | RSSSF | 10 | 102 (0) | 220 | 0 | 1 / 1 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1973 | RSSSF | 10 | 134 (0) | 276 | 0 | 2 / 2 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1973 | RSSSF | 10 | 136 (0) | 276 | 0 | 2 / 2 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 | RSSSF | 12 | 95 (0) | 207 | 158 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 | RSSSF | 13 | 213 (0) | 498 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1976 | RSSSF | 14 | 208 (0) | 411 | 1 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -85,14 +85,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1989 | RSSSF | 12 | 258 (0) | 508 | 34 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 | RSSSF | 12 | 206 (0) | 408 | 96 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1991 | RSSSF | 14 | 332 (0) | 688 | 0 | 8 / 1 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1992 | RSSSF | 14 | 196 (0) | 389 | 0 | 0 / 0 | Brusque | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1992 | RSSSF | 14 | 202 (0) | 411 | 0 | 0 / 0 | Brusque | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 14 | 251 (0) | 555 | 0 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF | 14 | 263 (0) | 701 | 0 | 4 / 2 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 20 | 290 (0) | 804 | 0 | 6 / 2 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 10 | 105 (0) | 267 | 0 | 2 / 4 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 10 | 108 (0) | 312 | 0 | 1 / 2 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 10 | 115 (0) | 282 | 2 | 2 / 2 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF | 12 | 163 (0) | 526 | 0 | 3 / 3 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF | 12 | 164 (0) | 529 | 0 | 3 / 3 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 12 | 138 (0) | 400 | 0 | 2 / 3 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 13 | 162 (104) | 489 | 0 | 1 / 4 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 16 | 126 (90) | 398 | 0 | 1 / 6 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -101,8 +101,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2005 | RSSSF + ogol | 12 | 90 (90) | 271 | 268 | 4 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 12 | 90 (90) | 289 | 0 | 3 / 1 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 12 | 134 (134) | 433 | 422 | 2 / 1 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 12 | 134 (134) | 477 | 0 | 2 / 3 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 10 | 104 (104) | 325 | 0 | 8 / 0 | Avaí | RSSSF (classificação geral publicada) |
+| 2008 | RSSSF + ogol | 12 | 134 (134) | 478 | 0 | 2 / 3 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2009 | RSSSF + ogol | 10 | 104 (104) | 328 | 0 | 7 / 1 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF + ogol | 10 | 98 (98) | 309 | 309 | 3 / 3 | Avaí | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 10 | 98 (98) | 315 | 2 | 3 / 3 | Chapecoense | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 10 | 96 (96) | 323 | 0 | 6 / 0 | Avaí | RSSSF (classificação geral publicada) |
@@ -185,7 +185,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Lauro Müller
 - Caxias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caxias-SC)
 - Lauro Müller — clube que o ogol não tem; entra só pela RSSSF
-- vice pela Wikipédia: Caxias-SC (Futebol Nacional (Caxias) e Wikipédia (Caxias); o 2º da tabela é o Atlético-SC)
+- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Lauro Müller
 
 ### 1932
 
@@ -214,23 +214,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1936
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América/MAF
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Caxias
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Iris
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Luiz
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Tamandaré
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ypiranga
-- América/MAF — clube que o ogol não tem; entra só pela RSSSF
-- Caxias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caxias-SC)
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Iris — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Iris)
-- São Luiz — clube que o ogol não tem; entra só pela RSSSF
 - Tamandaré — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tamandaré)
-- Ypiranga — clube que o ogol não tem; entra só pela RSSSF
-- 5 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Figueirense 4-2 Iris
-- vencedor da final pelos jogos (Pery Ferroviário) diferente do campeão oficial (Figueirense); fica o oficial
-- vice pela Wikipédia: Iris (Futebol Nacional (Íris) e Wikipédia (Íris); o 2º da tabela é o Pery Ferroviário)
+- 4 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Figueirense 4-2 Iris
 
 ### 1937
 
@@ -242,15 +232,17 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Figueirense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Figueirense)
 - Iris — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Iris)
 - Tamandaré — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tamandaré)
-- 11 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Figueirense 10-2 Iris
+- 13 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Figueirense 10-2 Iris
 - vice pela Wikipédia: Caxias-SC (Futebol Nacional (Caxias) e Wikipédia (Caxias); o 2º da tabela é o Avaí)
 
 ### 1938
 
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atlético
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CIP
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Caxias
 - Atlético — clube que o ogol não tem; entra só pela RSSSF
 - CIP — clube que o ogol não tem; entra só pela RSSSF
+- Caxias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caxias-SC)
 
 ### 1939
 
@@ -278,7 +270,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Paysandu — clube que o ogol não tem; entra só pela RSSSF
 - Pery Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pery Ferroviário)
-- Ypiranga — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ypiranga-SC)
+- Ypiranga — clube que o ogol não tem; entra só pela RSSSF
 
 ### 1941
 
@@ -298,11 +290,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1942
 
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Barriga Verde
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Brusquense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Pery Ferroviário
 - América — clube que o ogol não tem; entra só pela RSSSF
+- Barriga Verde — clube que o ogol não tem; entra só pela RSSSF
 - Brusquense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brusquense)
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
+- Pery Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pery Ferroviário)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Avaí
 
 ### 1943
@@ -373,6 +369,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Duque de Caxias
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Estivadores
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ipiranga
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Olímpico
 - Aliados — clube que o ogol não tem; entra só pela RSSSF
 - América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (América-SC)
@@ -380,25 +377,49 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Duque de Caxias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Duque de Caxias-SC)
 - Estivadores — clube que o ogol não tem; entra só pela RSSSF
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
+- Ipiranga — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ipiranga-SC)
 - Olímpico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Olímpico-SC)
-- 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1952
 
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Aliados
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Dom Pedro II
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Duque de Caxias
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Estivadores
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): GRÊMIO
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ipiranga
+- Aliados — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Aliados)
 - América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (América-SC)
 - Carlos Renaux — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
+- Dom Pedro II — clube que o ogol não tem; entra só pela RSSSF
+- Duque de Caxias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Duque de Caxias-SC)
+- Estivadores — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Estivadores)
+- GRÊMIO — clube que o ogol não tem; entra só pela RSSSF
+- Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
+- Ipiranga — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ipiranga-SC)
 
 ### 1953
 
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Aliados
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Baependi
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Carlos Renaux
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cruzeiro
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Estivadores
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Grêmio
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Hercílio Luz
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): União
+- Aliados — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Aliados)
 - América — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (América-SC)
+- Baependi — clube que o ogol não tem; entra só pela RSSSF
 - Carlos Renaux — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
-- Grêmio — clube que o ogol não tem; entra só pela RSSSF
+- Cruzeiro — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cruzeiro-SC)
+- Estivadores — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Estivadores)
+- Grêmio — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Grêmio-SC)
+- Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - União — clube que o ogol não tem; entra só pela RSSSF
 
 ### 1954
@@ -414,7 +435,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Guaycurus
 - nome do Futebol Nacional sem clube no ogol (jogos dele ficam de fora): Lages FC
 - Atlético Operário — clube que o ogol não tem; entra só pelo Futebol Nacional
-- Baependi — clube que o ogol não tem; entra só pelo Futebol Nacional
+- Baependi — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Baependi)
 - Carlos Renaux — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Carlos Renaux)
 - Caxias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caxias-SC)
 - Cruzeiro — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cruzeiro-SC)
@@ -954,12 +975,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — 3º Turno / -: Caxias-SC tabela [8, 3, 4, 1, 12, 6] jogos [8, 3, 4, 1, 13, 7] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno / -: Próspera tabela [8, 3, 4, 1, 4, 3] jogos [8, 3, 4, 1, 6, 4] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 3º Turno / -: América-SC tabela [8, 3, 2, 3, 8, 10] jogos [7, 2, 2, 3, 8, 10] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — 3º Turno / -: Internacional-SC tabela [8, 3, 1, 4, 4, 8] jogos [7, 2, 1, 4, 5, 10] — a tabela conta 8 jogos e as fontes trazem 7
+- tabela publicada x jogos — 3º Turno / -: Internacional-SC tabela [8, 3, 1, 4, 4, 8] jogos [8, 3, 1, 4, 5, 10] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno / -: Figueirense tabela [8, 2, 2, 4, 6, 14] jogos [8, 2, 2, 4, 7, 15] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: Próspera tabela [26, 9, 11, 6, 19, 16] jogos [26, 9, 11, 6, 21, 17] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: América-SC tabela [26, 9, 6, 11, 26, 32] jogos [25, 8, 6, 11, 26, 32] — a tabela conta 26 jogos e as fontes trazem 25
-- tabela publicada x jogos — Primeira fase / -: Internacional-SC tabela [26, 8, 6, 12, 22, 34] jogos [25, 7, 6, 12, 23, 36] — a tabela conta 26 jogos e as fontes trazem 25
+- tabela publicada x jogos — Primeira fase / -: Internacional-SC tabela [26, 8, 6, 12, 22, 34] jogos [26, 8, 6, 12, 23, 36] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Caxias
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Figueirense
@@ -1498,7 +1517,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Tubarão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tubarão FC)
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Avaí x Brusque 1992-10-29 -> 1992-11-01, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
-- 2 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 8 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - vencedor da final pelos jogos (Criciúma) diferente do campeão oficial (Brusque); fica o oficial
 - vice pela Wikipédia: Avaí (Futebol Nacional (Avaí) e Wikipédia (Avaí); o 2º da tabela é o Criciúma)
 
@@ -1945,16 +1964,17 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / -: Hermann Aichinger tabela [11, 3, 3, 5, 16, 21] jogos [11, 3, 3, 5, 16, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Avaí tabela [11, 7, 3, 1, 31, 9] jogos [11, 7, 3, 1, 30, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Hermann Aichinger tabela [11, 3, 3, 5, 16, 21] jogos [11, 3, 3, 5, 16, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: Figueirense tabela [24, 15, 4, 5, 60, 34] jogos [24, 15, 4, 5, 61, 34] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: Criciúma tabela [24, 15, 6, 3, 56, 30] jogos [24, 15, 6, 3, 56, 31] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Avaí tabela [22, 14, 4, 4, 60, 20] jogos [22, 14, 4, 4, 59, 20] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Hermann Aichinger tabela [22, 6, 7, 9, 30, 38] jogos [22, 6, 7, 9, 30, 36] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - mando invertido no ogol — RSSSF Marcílio Dias 1-5 Criciúma, ogol Criciúma 5-1 Marcílio Dias (2008-02-27); fica a RSSSF
-- placar diferente no ogol — Criciúma x Figueirense (2008-05-04): RSSSF 3-1, ogol 3-2; fica o da RSSSF
-- vencedor da final pelos jogos (Criciúma) diferente do campeão oficial (Figueirense); fica o oficial
+- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Figueirense
 
 ### 2009
 
-- placar diferente no ogol — Avaí x Chapecoense (2009-05-03): RSSSF 3-1, ogol 6-1; fica o da RSSSF
-- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Avaí
+- tabela publicada x jogos — Fase final / -: Avaí tabela [26, 14, 6, 6, 43, 31] jogos [26, 14, 6, 6, 46, 31] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: Chapecoense tabela [26, 14, 5, 7, 49, 33] jogos [26, 14, 5, 7, 49, 36] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 
 ### 2010
 

@@ -96,7 +96,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1985 | RSSSF | 8 | 72 (0) | 131 | 0 | 0 / 5 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 | RSSSF | 8 | 69 (0) | 135 | 0 | 5 / 0 | Desportiva-ES | RSSSF (classificação geral publicada) |
 | 1987 | RSSSF | 8 | 92 (0) | 164 | 0 | 5 / 1 | Guarapari | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF | 10 | 50 (0) | 113 | 0 | 1 / 2 | Ibiraçu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF | 10 | 52 (0) | 113 | 0 | 1 / 2 | Ibiraçu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 10 | 99 (0) | 203 | 0 | 0 / 0 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 | RSSSF | 10 | 88 (0) | 192 | 2 | 0 / 0 | Colatina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1991 | RSSSF | 18 | 150 (0) | 326 | 0 | 2 / 0 | Muniz Freire | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -106,7 +106,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1995 | RSSSF | 18 | 210 (0) | 473 | 0 | 4 / 0 | Linhares EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 12 | 110 (0) | 272 | 0 | 4 / 5 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 12 | 138 (0) | 338 | 0 | 0 / 3 | Linhares EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF | 11 | 116 (0) | 267 | 0 | 2 / 1 | Linhares EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1998 | RSSSF | 11 | 122 (0) | 267 | 0 | 3 / 0 | Linhares EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 12 | 144 (0) | 325 | 0 | 4 / 0 | Serra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 12 | 148 (0) | 400 | 0 | 3 / 2 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF | 10 | 102 (0) | 283 | 70 | 1 / 7 | Alegrense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -511,11 +511,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / Grupo Sul: Rio Branco-ES tabela [8, 4, 3, 1, 9, 4] jogos [8, 4, 3, 1, 15, 6] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / Grupo Sul: Estrela do Norte tabela [8, 4, 1, 3, 6, 8] jogos [8, 4, 1, 3, 8, 8] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / Grupo Sul: Ordem e Progresso-ES tabela [7, 3, 2, 2, 9, 7] jogos [7, 3, 2, 2, 11, 13] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / Grupo Sul: Guarapari tabela [8, 1, 5, 2, 6, 5] jogos [7, 1, 4, 2, 6, 5] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — Primeira fase / Grupo Sul: Santo Antônio-ES tabela [7, 0, 3, 4, 1, 7] jogos [6, 0, 2, 4, 1, 9] — a tabela conta 7 jogos e as fontes trazem 6
+- tabela publicada x jogos — Primeira fase / Grupo Sul: Santo Antônio-ES tabela [7, 0, 3, 4, 1, 7] jogos [7, 0, 3, 4, 1, 9] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / Grupo Norte: Desportiva-ES tabela [8, 3, 2, 3, 5, 4] jogos [8, 3, 2, 3, 8, 5] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / Grupo Norte: Colatina tabela [8, 1, 4, 3, 4, 7] jogos [7, 1, 3, 3, 5, 10] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — Primeira fase / Grupo Norte: São Mateus tabela [8, 1, 3, 4, 5, 10] jogos [7, 1, 2, 4, 5, 10] — a tabela conta 8 jogos e as fontes trazem 7
+- tabela publicada x jogos — Primeira fase / Grupo Norte: Colatina tabela [8, 1, 4, 3, 4, 7] jogos [8, 1, 4, 3, 5, 10] — há jogo do clube sem conferência no ogol
 
 ### 1989
 
@@ -590,11 +588,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1998
 
-- tabela publicada x jogos — 2º Turno / -: Rio Branco-ES tabela [10, 5, 4, 1, 13, 8] jogos [9, 4, 4, 1, 13, 8] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno / -: Comercial de Alegre tabela [10, 3, 4, 3, 9, 9] jogos [9, 2, 4, 3, 9, 9] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno / -: Vitória-ES tabela [10, 3, 3, 4, 8, 15] jogos [9, 2, 3, 4, 8, 15] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno / -: Linhares EC tabela [10, 3, 2, 5, 8, 9] jogos [9, 3, 2, 4, 8, 9] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno / -: Estrela do Norte tabela [10, 1, 3, 6, 5, 12] jogos [8, 1, 3, 4, 5, 12] — a tabela conta 10 jogos e as fontes trazem 8
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Aracruz
 - Aracruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Aracruz)
 

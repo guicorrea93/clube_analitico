@@ -27,10 +27,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1980-0089,Sampaio Corrêa,Luís Carlos,54,,penalti,RSSSF
 1983-0099,Moto Club,Zé Roberto,24,,normal,RSSSF
 1983-0099,Moto Club,Antônio Carlos Maranhense,53,,normal,RSSSF
-1988-0004,Sampaio Corrêa,May,18,,normal,RSSSF
-1988-0036,Sampaio Corrêa,Aug,7,,normal,RSSSF
-1989-0124,Moto Club,Zé Roberto,8,,normal,RSSSF
-1989-0124,Moto Club,Lamartine,56,,normal,RSSSF
+1989-0125,Moto Club,Zé Roberto,8,,normal,RSSSF
+1989-0125,Moto Club,Lamartine,56,,normal,RSSSF
 1993-0001,Moto Club,Lobinho,,,normal,RSSSF
 1993-0001,Moto Club,Bacabal,,,normal,RSSSF
 1993-0001,Imperatriz,Bill,,,normal,RSSSF
@@ -91,89 +89,89 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1993-0085,Maranhão,Chita,,,normal,RSSSF
 1993-0088,Moto Club,Edmilson,,,normal,RSSSF
 1993-0088,Moto Club,Fuzuê,,,normal,RSSSF
-1993-0098,Americano-MA,Oliveira,,,normal,RSSSF
-1993-0098,Caxiense,Louro,,,normal,RSSSF
-1993-0108,Imperatriz,Bill,,,normal,RSSSF
-1993-0108,Imperatriz,Bill,,,normal,RSSSF
-1993-0108,Imperatriz,Arnaldo,,,normal,RSSSF
-1993-0108,Imperatriz,Edilson,,,normal,RSSSF
-1993-0109,Duque de Caxias-MA,Rildo,,,normal,RSSSF
-1993-0109,Caxiense,Rogério,,,normal,RSSSF
-1993-0109,Caxiense,Rogério,,,normal,RSSSF
-1993-0109,Caxiense,Rogério,,,normal,RSSSF
-1993-0110,Americano-MA,Bigodinho,,,normal,RSSSF
-1993-0110,Americano-MA,Expedito,,,normal,RSSSF
-1993-0119,Moto Club,Cícero,,,normal,RSSSF
-1993-0119,Moto Club,Lobinho,,,normal,RSSSF
-1993-0119,Caxiense,Louro,,,normal,RSSSF
-1993-0122,Moto Club,Lobinho,,,normal,RSSSF
-1993-0122,Moto Club,Fuzuê,,,normal,RSSSF
-1993-0122,Maranhão,?,,,normal,RSSSF
-1993-0123,Americano-MA,Oliveira,,,normal,RSSSF
-1993-0123,Americano-MA,Cabeça,,,normal,RSSSF
-1993-0123,Sampaio Corrêa,Luís Carlos,,,normal,RSSSF
-1993-0124,Imperatriz,César,,,normal,RSSSF
-1993-0125,Sampaio Corrêa,Alencar,,,normal,RSSSF
-1993-0126,Americano-MA,Cabeça,,,normal,RSSSF
-1993-0126,Americano-MA,Galvão,,,normal,RSSSF
-1993-0127,Imperatriz,Bill,,,normal,RSSSF
-1993-0127,Imperatriz,Batoré,,,normal,RSSSF
-1993-0130,Caxiense,Edilson,,,normal,RSSSF
-1993-0131,Imperatriz,Batoré,,,normal,RSSSF
-1993-0131,Imperatriz,João Carlos II,,,normal,RSSSF
-1993-0131,Americano-MA,Oliveira,,,normal,RSSSF
-1993-0131,Americano-MA,Sales,,,normal,RSSSF
-1993-0132,Sampaio Corrêa,Leonardo,,,normal,RSSSF
-1993-0132,Moto Club,Fuzuê,,,normal,RSSSF
-1993-0133,Caxiense,Rogério,,,normal,RSSSF
-1993-0135,Imperatriz,César,,,normal,RSSSF
-1993-0136,Maranhão,Luís Carlos,,,normal,RSSSF
-1993-0136,Moto Club,Fuzuê,,,normal,RSSSF
-1993-0137,Imperatriz,Biro-Biro,,,normal,RSSSF
-1993-0137,Imperatriz,Biro-Biro,,,normal,RSSSF
-1993-0137,Caxiense,Louro,,,normal,RSSSF
-1993-0138,Sampaio Corrêa,Agnaldo,,,normal,RSSSF
-1993-0138,Sampaio Corrêa,Agnaldo,,,normal,RSSSF
-1993-0138,Sampaio Corrêa,Luís Carlos,,,normal,RSSSF
-1993-0139,Sampaio Corrêa,Neném,,,normal,RSSSF
-1993-0139,Imperatriz,Amado,,,normal,RSSSF
-1993-0143,Maranhão,Luís Carlos,,,normal,RSSSF
-1993-0143,Maranhão,Luís Carlos,,,normal,RSSSF
-1993-0143,Maranhão,Álvaro,,,normal,RSSSF
-1993-0143,Sampaio Corrêa,Luis Carlos Guirre,,,normal,RSSSF
+1993-0099,Americano-MA,Oliveira,,,normal,RSSSF
+1993-0099,Caxiense,Louro,,,normal,RSSSF
+1993-0109,Imperatriz,Bill,,,normal,RSSSF
+1993-0109,Imperatriz,Bill,,,normal,RSSSF
+1993-0109,Imperatriz,Arnaldo,,,normal,RSSSF
+1993-0109,Imperatriz,Edilson,,,normal,RSSSF
+1993-0110,Duque de Caxias-MA,Rildo,,,normal,RSSSF
+1993-0110,Caxiense,Rogério,,,normal,RSSSF
+1993-0110,Caxiense,Rogério,,,normal,RSSSF
+1993-0110,Caxiense,Rogério,,,normal,RSSSF
+1993-0111,Americano-MA,Bigodinho,,,normal,RSSSF
+1993-0111,Americano-MA,Expedito,,,normal,RSSSF
+1993-0121,Moto Club,Cícero,,,normal,RSSSF
+1993-0121,Moto Club,Lobinho,,,normal,RSSSF
+1993-0121,Caxiense,Louro,,,normal,RSSSF
+1993-0124,Moto Club,Lobinho,,,normal,RSSSF
+1993-0124,Moto Club,Fuzuê,,,normal,RSSSF
+1993-0124,Maranhão,?,,,normal,RSSSF
+1993-0125,Americano-MA,Oliveira,,,normal,RSSSF
+1993-0125,Americano-MA,Cabeça,,,normal,RSSSF
+1993-0125,Sampaio Corrêa,Luís Carlos,,,normal,RSSSF
+1993-0126,Imperatriz,César,,,normal,RSSSF
+1993-0127,Sampaio Corrêa,Alencar,,,normal,RSSSF
+1993-0128,Americano-MA,Cabeça,,,normal,RSSSF
+1993-0128,Americano-MA,Galvão,,,normal,RSSSF
+1993-0129,Imperatriz,Bill,,,normal,RSSSF
+1993-0129,Imperatriz,Batoré,,,normal,RSSSF
+1993-0132,Caxiense,Edilson,,,normal,RSSSF
+1993-0133,Imperatriz,Batoré,,,normal,RSSSF
+1993-0133,Imperatriz,João Carlos II,,,normal,RSSSF
+1993-0133,Americano-MA,Oliveira,,,normal,RSSSF
+1993-0133,Americano-MA,Sales,,,normal,RSSSF
+1993-0134,Sampaio Corrêa,Leonardo,,,normal,RSSSF
+1993-0134,Moto Club,Fuzuê,,,normal,RSSSF
+1993-0135,Caxiense,Rogério,,,normal,RSSSF
+1993-0137,Imperatriz,César,,,normal,RSSSF
+1993-0138,Maranhão,Luís Carlos,,,normal,RSSSF
+1993-0138,Moto Club,Fuzuê,,,normal,RSSSF
+1993-0139,Imperatriz,Biro-Biro,,,normal,RSSSF
+1993-0139,Imperatriz,Biro-Biro,,,normal,RSSSF
+1993-0139,Caxiense,Louro,,,normal,RSSSF
+1993-0140,Sampaio Corrêa,Agnaldo,,,normal,RSSSF
+1993-0140,Sampaio Corrêa,Agnaldo,,,normal,RSSSF
+1993-0140,Sampaio Corrêa,Luís Carlos,,,normal,RSSSF
+1993-0141,Sampaio Corrêa,Neném,,,normal,RSSSF
+1993-0141,Imperatriz,Amado,,,normal,RSSSF
+1993-0145,Maranhão,Luís Carlos,,,normal,RSSSF
+1993-0145,Maranhão,Luís Carlos,,,normal,RSSSF
 1993-0145,Maranhão,Álvaro,,,normal,RSSSF
-1993-0145,Maranhão,Luís Carlos,,,normal,RSSSF
-1993-0145,Maranhão,Luís Carlos,,,normal,RSSSF
-1993-0145,Maranhão,Bosco,,,normal,RSSSF
-1993-0145,Maranhão,?,,,normal,RSSSF
-1993-0145,Americano-MA,?,,,normal,RSSSF
-1993-0146,Sampaio Corrêa,Ismael,,,normal,RSSSF
-1993-0147,Moto Club,Fuzuê,,,normal,RSSSF
-1993-0147,Maranhão,Jackson,,,normal,RSSSF
-1993-0149,Maranhão,Mano,,,normal,RSSSF
-1993-0149,Maranhão,Luís Carlos,,,normal,RSSSF
-1993-0150,Sampaio Corrêa,Joécio,,,normal,RSSSF
-1993-0150,Moto Club,Chita,,,normal,RSSSF
-1993-0151,Moto Club,Rildo,,,normal,RSSSF
-1993-0152,Maranhão,Álvaro,,,normal,RSSSF
-1993-0152,Sampaio Corrêa,Édson Barros,,,normal,RSSSF
-1993-0152,Sampaio Corrêa,Augusto,,,normal,RSSSF
-1993-0152,Sampaio Corrêa,Lelo,,,normal,RSSSF
-1993-0153,Maranhão,Álvaro,,,normal,RSSSF
-1993-0154,Imperatriz,Paulo César,,,normal,RSSSF
-1993-0155,Sampaio Corrêa,Luís Carlos,,,normal,RSSSF
+1993-0145,Sampaio Corrêa,Luis Carlos Guirre,,,normal,RSSSF
+1993-0148,Maranhão,Álvaro,,,normal,RSSSF
+1993-0148,Maranhão,Luís Carlos,,,normal,RSSSF
+1993-0148,Maranhão,Luís Carlos,,,normal,RSSSF
+1993-0148,Maranhão,Bosco,,,normal,RSSSF
+1993-0148,Maranhão,?,,,normal,RSSSF
+1993-0148,Americano-MA,?,,,normal,RSSSF
+1993-0149,Sampaio Corrêa,Ismael,,,normal,RSSSF
+1993-0150,Moto Club,Fuzuê,,,normal,RSSSF
+1993-0150,Maranhão,Jackson,,,normal,RSSSF
+1993-0152,Maranhão,Mano,,,normal,RSSSF
+1993-0152,Maranhão,Luís Carlos,,,normal,RSSSF
+1993-0153,Sampaio Corrêa,Joécio,,,normal,RSSSF
+1993-0153,Moto Club,Chita,,,normal,RSSSF
+1993-0154,Moto Club,Rildo,,,normal,RSSSF
 1993-0155,Maranhão,Álvaro,,,normal,RSSSF
-1993-0155,Maranhão,Nevada,,,normal,RSSSF
-1993-0155,Maranhão,Marcos,,,normal,RSSSF
-1993-0155,Maranhão,Hiltinho,,,normal,RSSSF
-1993-0159,Moto Club,Rildon,,,normal,RSSSF
-1993-0159,Moto Club,Mazinho,,,normal,RSSSF
-1993-0161,Moto Club,Chita,,,normal,RSSSF
-1993-0161,Moto Club,Fuzuê,,,normal,RSSSF
-1993-0161,Maranhão,Luís Carlos,,,normal,RSSSF
-1993-0162,Imperatriz,Bill,,,normal,RSSSF
-1993-0162,Imperatriz,Bill,,,normal,RSSSF
-1993-0162,Moto Club,Hélio Carioca,,,normal,RSSSF
+1993-0155,Sampaio Corrêa,Édson Barros,,,normal,RSSSF
+1993-0155,Sampaio Corrêa,Augusto,,,normal,RSSSF
+1993-0155,Sampaio Corrêa,Lelo,,,normal,RSSSF
+1993-0156,Maranhão,Álvaro,,,normal,RSSSF
+1993-0157,Imperatriz,Paulo César,,,normal,RSSSF
+1993-0158,Sampaio Corrêa,Luís Carlos,,,normal,RSSSF
+1993-0158,Maranhão,Álvaro,,,normal,RSSSF
+1993-0158,Maranhão,Nevada,,,normal,RSSSF
+1993-0158,Maranhão,Marcos,,,normal,RSSSF
+1993-0158,Maranhão,Hiltinho,,,normal,RSSSF
+1993-0162,Moto Club,Rildon,,,normal,RSSSF
+1993-0162,Moto Club,Mazinho,,,normal,RSSSF
+1993-0164,Moto Club,Chita,,,normal,RSSSF
+1993-0164,Moto Club,Fuzuê,,,normal,RSSSF
+1993-0164,Maranhão,Luís Carlos,,,normal,RSSSF
+1993-0165,Imperatriz,Bill,,,normal,RSSSF
+1993-0165,Imperatriz,Bill,,,normal,RSSSF
+1993-0165,Moto Club,Hélio Carioca,,,normal,RSSSF
 1994-0002,Moto Club,Pião,,,normal,RSSSF
 1994-0002,Moto Club,Pião,,,normal,RSSSF
 1994-0002,Moto Club,Pião,,,normal,RSSSF
@@ -246,47 +244,47 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0043,Maranhão,Dindô,,,normal,RSSSF
 1994-0043,Moto Club,Marcos,,,normal,RSSSF
 1994-0043,Moto Club,Zé Filho,,,normal,RSSSF
-1994-0048,Bacabal,Bigodinho,,,normal,RSSSF
-1994-0049,Caxiense,Lamartine,,,normal,RSSSF
-1994-0049,Caxiense,Mano,,,normal,RSSSF
-1994-0049,Tupan,Adão,,,normal,RSSSF
-1994-0051,Sampaio Corrêa,Piti,,,normal,RSSSF
-1994-0051,Imperatriz,Téo,,,normal,RSSSF
-1994-0054,Sampaio Corrêa,Ricardo,,,normal,RSSSF
-1994-0054,Sampaio Corrêa,Piti,,,normal,RSSSF
-1994-0054,Sampaio Corrêa,Valdo,,,normal,RSSSF
-1994-0054,Caxiense,Mauro,,,normal,RSSSF
-1994-0054,Caxiense,Mauro,,,normal,RSSSF
-1994-0055,Maranhão,Dindô,,,normal,RSSSF
-1994-0055,Maranhão,Reginaldo,,,normal,RSSSF
-1994-0055,Maranhão,Chita,,,normal,RSSSF
-1994-0057,Moto Club,Essinho,,,normal,RSSSF
-1994-0057,Moto Club,Palhinha,,,normal,RSSSF
-1994-0057,Sampaio Corrêa,Mael/PEN,,,normal,RSSSF
-1994-0059,Moto Club,Palhinha,,,normal,RSSSF
-1994-0059,Moto Club,Essinho,,,normal,RSSSF
-1994-0064,Moto Club,Essinho,,,normal,RSSSF
-1994-0064,Moto Club,Nagib,,,normal,RSSSF
-1994-0065,Porto Franco,Bill,,,normal,RSSSF
-1994-0065,Moto Club,Touro,,,normal,RSSSF
-1994-0066,Maranhão,Paulo César,,,normal,RSSSF
-1994-0066,Maranhão,Álvaro,,,normal,RSSSF
-1994-0066,Maranhão,Chita,,,normal,RSSSF
-1994-0066,Maranhão,Magu,,,normal,RSSSF
-1994-0066,Maranhão,Reginaldo,,,normal,RSSSF
-1994-0066,Maranhão,Léo,,,normal,RSSSF
-1994-0066,Sampaio Corrêa,Valdo,,,normal,RSSSF
-1994-0067,Sampaio Corrêa,Mael,,,normal,RSSSF
-1994-0067,Sampaio Corrêa,Mael,,,normal,RSSSF
-1994-0067,Sampaio Corrêa,Baíca,,,normal,RSSSF
-1994-0067,Sampaio Corrêa,Garrote,,,normal,RSSSF
-1994-0067,Moto Club,Essinho,,,normal,RSSSF
-1994-0067,Moto Club,Essinho,,,normal,RSSSF
-1994-0068,Porto Franco,Bill,,,normal,RSSSF
-1994-0068,Porto Franco,Bill,,,normal,RSSSF
-1994-0068,Caxiense,Lamartine,,,normal,RSSSF
-1994-0068,Caxiense,Lamartine,,,normal,RSSSF
-1994-0070,Maranhão,Jackson,,,normal,RSSSF
+1994-0049,Bacabal,Bigodinho,,,normal,RSSSF
+1994-0050,Caxiense,Lamartine,,,normal,RSSSF
+1994-0050,Caxiense,Mano,,,normal,RSSSF
+1994-0050,Tupan,Adão,,,normal,RSSSF
+1994-0052,Sampaio Corrêa,Piti,,,normal,RSSSF
+1994-0052,Imperatriz,Téo,,,normal,RSSSF
+1994-0055,Sampaio Corrêa,Ricardo,,,normal,RSSSF
+1994-0055,Sampaio Corrêa,Piti,,,normal,RSSSF
+1994-0055,Sampaio Corrêa,Valdo,,,normal,RSSSF
+1994-0055,Caxiense,Mauro,,,normal,RSSSF
+1994-0055,Caxiense,Mauro,,,normal,RSSSF
+1994-0056,Maranhão,Dindô,,,normal,RSSSF
+1994-0056,Maranhão,Reginaldo,,,normal,RSSSF
+1994-0056,Maranhão,Chita,,,normal,RSSSF
+1994-0058,Moto Club,Essinho,,,normal,RSSSF
+1994-0058,Moto Club,Palhinha,,,normal,RSSSF
+1994-0058,Sampaio Corrêa,Mael/PEN,,,normal,RSSSF
+1994-0061,Moto Club,Palhinha,,,normal,RSSSF
+1994-0061,Moto Club,Essinho,,,normal,RSSSF
+1994-0066,Moto Club,Essinho,,,normal,RSSSF
+1994-0066,Moto Club,Nagib,,,normal,RSSSF
+1994-0067,Porto Franco,Bill,,,normal,RSSSF
+1994-0067,Moto Club,Touro,,,normal,RSSSF
+1994-0068,Maranhão,Paulo César,,,normal,RSSSF
+1994-0068,Maranhão,Álvaro,,,normal,RSSSF
+1994-0068,Maranhão,Chita,,,normal,RSSSF
+1994-0068,Maranhão,Magu,,,normal,RSSSF
+1994-0068,Maranhão,Reginaldo,,,normal,RSSSF
+1994-0068,Maranhão,Léo,,,normal,RSSSF
+1994-0068,Sampaio Corrêa,Valdo,,,normal,RSSSF
+1994-0069,Sampaio Corrêa,Mael,,,normal,RSSSF
+1994-0069,Sampaio Corrêa,Mael,,,normal,RSSSF
+1994-0069,Sampaio Corrêa,Baíca,,,normal,RSSSF
+1994-0069,Sampaio Corrêa,Garrote,,,normal,RSSSF
+1994-0069,Moto Club,Essinho,,,normal,RSSSF
+1994-0069,Moto Club,Essinho,,,normal,RSSSF
+1994-0070,Porto Franco,Bill,,,normal,RSSSF
+1994-0070,Porto Franco,Bill,,,normal,RSSSF
+1994-0070,Caxiense,Lamartine,,,normal,RSSSF
+1994-0070,Caxiense,Lamartine,,,normal,RSSSF
+1994-0072,Maranhão,Jackson,,,normal,RSSSF
 2001-0141,Moto Club,Sidney,75,,normal,RSSSF
 2001-0141,Moto Club,Sidney,91,,normal,RSSSF
 2001-0141,Sampaio Corrêa,Carl�o,12,,normal,RSSSF
@@ -1903,7 +1901,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0028,Luminense,Quirino,,,normal,RSSSF
 2010-0029,Nacional-MA,Careca,52,,normal,RSSSF
 2010-0029,Nacional-MA,Adílio,65,,normal,RSSSF
-2010-0031,Sampaio Corrêa,Eloir,,,normal,RSSSF
+2010-0030,Sampaio Corrêa,Eloir,,,normal,RSSSF
 2010-0034,Nacional-MA,Careca,22,,normal,RSSSF
 2010-0034,Nacional-MA,Adílio,77,,normal,RSSSF
 2010-0034,Nacional-MA,Deca,,,contra,RSSSF
@@ -2401,25 +2399,25 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0013,Maranhão,Naôh,18,,normal,RSSSF
 2016-0013,Maranhão,Rogério,31,,normal,RSSSF
 2016-0013,Maranhão,Maurício,63,,normal,RSSSF
-2016-0014,Cordino,Rivelino,1,,normal,RSSSF
-2016-0014,Cordino,Ulisses,21,,normal,RSSSF
-2016-0014,Cordino,Ulisses,27,,normal,RSSSF
-2016-0014,Imperatriz,Everton,28,,normal,RSSSF
-2016-0014,Imperatriz,Cris,52,,normal,RSSSF
-2016-0014,Imperatriz,Rubens,90,3,normal,RSSSF
-2016-0015,Maranhão,Hélton,18,,normal,RSSSF
-2016-0015,Maranhão,Ratinho,56,,normal,RSSSF
-2016-0015,Maranhão,Gilliard,82,,normal,RSSSF
-2016-0016,Luminense,Montebele,44,,penalti,RSSSF
-2016-0016,Imperatriz,Otavio,60,,normal,RSSSF
-2016-0017,Cordino,Ulisses,36,,normal,RSSSF
-2016-0017,Cordino,Bruno Simões,40,,normal,RSSSF
-2016-0017,Maranhão,Hélton,41,,normal,RSSSF
-2016-0018,Cordino,Ulisses,3,,normal,RSSSF
-2016-0018,Cordino,Ulisses,35,,normal,RSSSF
-2016-0018,Cordino,Josivan,78,,normal,RSSSF
-2016-0019,Maranhão,Rômulo César,83,,normal,RSSSF
-2016-0019,Maranhão,André Luís,85,,normal,RSSSF
+2016-0015,Cordino,Rivelino,1,,normal,RSSSF
+2016-0015,Cordino,Ulisses,21,,normal,RSSSF
+2016-0015,Cordino,Ulisses,27,,normal,RSSSF
+2016-0015,Imperatriz,Everton,28,,normal,RSSSF
+2016-0015,Imperatriz,Cris,52,,normal,RSSSF
+2016-0015,Imperatriz,Rubens,90,3,normal,RSSSF
+2016-0016,Maranhão,Hélton,18,,normal,RSSSF
+2016-0016,Maranhão,Ratinho,56,,normal,RSSSF
+2016-0016,Maranhão,Gilliard,82,,normal,RSSSF
+2016-0017,Luminense,Montebele,44,,penalti,RSSSF
+2016-0017,Imperatriz,Otavio,60,,normal,RSSSF
+2016-0018,Cordino,Ulisses,36,,normal,RSSSF
+2016-0018,Cordino,Bruno Simões,40,,normal,RSSSF
+2016-0018,Maranhão,Hélton,41,,normal,RSSSF
+2016-0019,Cordino,Ulisses,3,,normal,RSSSF
+2016-0019,Cordino,Ulisses,35,,normal,RSSSF
+2016-0019,Cordino,Josivan,78,,normal,RSSSF
+2016-0020,Maranhão,Rômulo César,83,,normal,RSSSF
+2016-0020,Maranhão,André Luís,85,,normal,RSSSF
 2017-0001,Sampaio Corrêa,Henrique,23,,normal,RSSSF
 2017-0001,Sampaio Corrêa,Henrique,54,,normal,RSSSF
 2017-0002,Imperatriz,Chris,89,,normal,RSSSF

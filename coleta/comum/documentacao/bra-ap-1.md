@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 81, de 1944 a 2026; sem nenhum jogo: 1945, 1946, 1947, 1948, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1963, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1986, 1987, 1988, 1989, 1990.
-- **Jogos:** 1371; **gols:** 3903; **gols com autor:** 1434 (37%); **cartões:** 0.
+- **Jogos:** 1376; **gols:** 3903; **gols com autor:** 1434 (37%); **cartões:** 0.
 - **Clubes:** 26; **artilheiros:** 34 temporadas com artilheiro (44 linhas, com empates).
 - **Classificação final:** 44 temporadas; **rodada a rodada:** 20 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 580 linhas.
@@ -35,14 +35,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|
 | 1940s | 3 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 48 | 73% | 0% | 0% | 0% | 0% | 0% | 16% | 0.0 |
-| 1970s | 99 | 93% | 0% | 0% | 0% | 0% | 0% | 29% | 0.0 |
+| 1970s | 104 | 93% | 0% | 0% | 0% | 0% | 0% | 29% | 0.0 |
 | 1980s | 2 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 318 | 100% | 0% | 17% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 390 | 100% | 0% | 57% | 0% | 0% | 0% | 23% | 0.0 |
 | 2010s | 296 | 100% | 54% | 65% | 0% | 0% | 0% | 65% | 0.0 |
 | 2020s | 215 | 100% | 56% | 46% | 0% | 0% | 0% | 79% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 1149; Futebol Nacional: 222.
+**Fonte de cada jogo:** RSSSF Brasil: 1154; Futebol Nacional: 222.
 
 ## 5. Formato ao longo do tempo
 

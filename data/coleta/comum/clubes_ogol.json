@@ -16474,6 +16474,14 @@
    "bra-sc-1"
   ]
  },
+ "rs-sc1-barriga-verde": {
+  "clube": "Barriga Verde",
+  "uf": "SC",
+  "cidade": "Laguna",
+  "competicoes": [
+   "bra-sc-1"
+  ]
+ },
  "rs-sc1-bom-retiro": {
   "clube": "Bom Retiro",
   "uf": "SC",
@@ -16550,6 +16558,14 @@
   "clube": "Cruzeiro-SC",
   "uf": "SC",
   "cidade": "Joaçaba",
+  "competicoes": [
+   "bra-sc-1"
+  ]
+ },
+ "rs-sc1-dom-pedro-ii": {
+  "clube": "Dom Pedro II",
+  "uf": "SC",
+  "cidade": "Corupá",
   "competicoes": [
    "bra-sc-1"
   ]

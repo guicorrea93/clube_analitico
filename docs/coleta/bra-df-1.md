@@ -33,12 +33,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1967 | RSSSF | 6 | 30 (0) | 92 | 0 | 2 / 0 | Rabello-DF | RSSSF (classificação geral publicada) |
 | 1968 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1969 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1970 | RSSSF | 10 | 62 (0) | 171 | 167 | 0 / 1 | Grêmio Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1970 | RSSSF | 10 | 63 (0) | 171 | 167 | 0 / 1 | Grêmio Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1971 | RSSSF | 5 | 20 (0) | 49 | 49 | 1 / 0 | Colombo | RSSSF (classificação geral publicada) |
 | 1972 | RSSSF | 7 | 44 (0) | 117 | 115 | 0 / 0 | Serviço Gráfico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1973 | RSSSF | 10 | 78 (0) | 230 | 230 | 0 / 1 | CEUB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1974 | RSSSF | 7 | 30 (0) | 87 | 87 | 0 / 1 | Taguatinga | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1975 | RSSSF | 8 | 57 (0) | 175 | 168 | 0 / 1 | Sobradinho | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1973 | RSSSF | 10 | 84 (0) | 230 | 230 | 0 / 1 | CEUB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1974 | RSSSF | 7 | 31 (0) | 87 | 87 | 0 / 1 | Taguatinga | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1975 | RSSSF | 8 | 58 (0) | 175 | 168 | 0 / 1 | Sobradinho | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1976 | RSSSF | 8 | 67 (0) | 173 | 173 | 1 / 0 | Brasília | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF | 6 | 36 (0) | 92 | 92 | 1 / 0 | Brasília | RSSSF (classificação geral publicada) |
 | 1978 | RSSSF | 7 | 48 (0) | 106 | 106 | 3 / 0 | Brasília | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -51,7 +51,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1985 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1986 | RSSSF | 8 | 69 (0) | 162 | 0 | 0 / 2 | Sobradinho | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1987 | RSSSF | 8 | 92 (0) | 173 | 0 | 2 / 3 | Brasília | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF | 8 | 113 (0) | 215 | 0 | 0 / 2 | Tiradentes-DF | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF | 8 | 115 (0) | 215 | 0 | 0 / 2 | Tiradentes-DF | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 8 | 102 (0) | 202 | 0 | 1 / 6 | Taguatinga | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1991 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -77,8 +77,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2011 | RSSSF + ogol | 8 | 70 (70) | 189 | 0 | 5 / 0 | Brasiliense | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 12 | 80 (74) | 266 | 2 | 4 / 5 | Ceilândia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 12 | 76 (76) | 194 | 107 | 0 / 0 | Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2014 | RSSSF + ogol | 12 | 79 (80) | 169 | 167 | 0 / 1 | Luziânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2015 | RSSSF + ogol | 11 | 69 (69) | 146 | 143 | 4 / 1 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2014 | RSSSF + ogol | 12 | 80 (80) | 174 | 174 | 1 / 0 | Luziânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2015 | RSSSF + ogol | 11 | 69 (69) | 143 | 143 | 4 / 1 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 12 | 80 (80) | 158 | 156 | 0 / 0 | Luziânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 12 | 80 (80) | 208 | 208 | 8 / 0 | Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 12 | 80 (80) | 195 | 194 | 8 / 0 | Sobradinho | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -246,8 +246,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1970
 
-- tabela publicada x jogos — Fase final / -: Grêmio Brasiliense tabela [17, 10, 3, 4, 25, 18] jogos [16, 10, 3, 3, 25, 17] — a tabela conta 17 jogos e as fontes trazem 16
-- tabela publicada x jogos — Fase final / -: Coenge tabela [9, 4, 2, 3, 11, 12] jogos [8, 3, 2, 3, 10, 12] — a tabela conta 9 jogos e as fontes trazem 8
+- tabela publicada x jogos — Fase final / -: Grêmio Brasiliense tabela [17, 10, 3, 4, 25, 18] jogos [17, 10, 3, 4, 25, 17] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Coenge tabela [9, 4, 2, 3, 11, 12] jogos [9, 4, 2, 3, 10, 12] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Carioca
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Civilsan
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coenge
@@ -296,13 +296,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1973
 
-- tabela publicada x jogos — Fase final / -: CEUB tabela [20, 14, 3, 3, 41, 15] jogos [18, 12, 3, 3, 39, 15] — a tabela conta 20 jogos e as fontes trazem 18
-- tabela publicada x jogos — Fase final / -: Atlético (Brazlândia) tabela [17, 8, 3, 6, 26, 23] jogos [16, 7, 3, 6, 25, 23] — a tabela conta 17 jogos e as fontes trazem 16
-- tabela publicada x jogos — Fase final / -: Jaguar-DF tabela [17, 8, 2, 7, 20, 20] jogos [15, 6, 2, 7, 18, 20] — a tabela conta 17 jogos e as fontes trazem 15
-- tabela publicada x jogos — Fase final / -: Humaitá (Guará) tabela [17, 5, 7, 5, 27, 28] jogos [16, 5, 7, 4, 27, 27] — a tabela conta 17 jogos e as fontes trazem 16
-- tabela publicada x jogos — Fase final / -: Luziânia tabela [17, 3, 6, 8, 17, 26] jogos [16, 3, 6, 7, 17, 25] — a tabela conta 17 jogos e as fontes trazem 16
-- tabela publicada x jogos — Fase final / -: América (Sobradinho) tabela [17, 4, 2, 11, 18, 42] jogos [16, 3, 2, 11, 17, 42] — a tabela conta 17 jogos e as fontes trazem 16
-- tabela publicada x jogos — Fase final / -: Carioca-DF tabela [17, 2, 3, 12, 13, 34] jogos [13, 2, 3, 8, 13, 30] — a tabela conta 17 jogos e as fontes trazem 13
+- tabela publicada x jogos — Fase final / -: CEUB tabela [20, 14, 3, 3, 41, 15] jogos [20, 14, 3, 3, 39, 15] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Atlético (Brazlândia) tabela [17, 8, 3, 6, 26, 23] jogos [17, 8, 3, 6, 25, 23] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Jaguar-DF tabela [17, 8, 2, 7, 20, 20] jogos [17, 8, 2, 7, 18, 20] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Humaitá (Guará) tabela [17, 5, 7, 5, 27, 28] jogos [17, 5, 7, 5, 27, 27] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Luziânia tabela [17, 3, 6, 8, 17, 26] jogos [17, 3, 6, 8, 17, 25] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: América (Sobradinho) tabela [17, 4, 2, 11, 18, 42] jogos [17, 4, 2, 11, 17, 42] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Carioca-DF tabela [17, 2, 3, 12, 13, 34] jogos [17, 2, 3, 12, 13, 30] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CEUB
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Carioca
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Jaguar
@@ -323,8 +323,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: CEUB tabela [9, 4, 1, 4, 14, 8] jogos [9, 6, 1, 2, 17, 5] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Humaitá (Guará) tabela [9, 3, 2, 4, 8, 15] jogos [9, 3, 2, 4, 12, 17] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Relações Exteriores tabela [10, 3, 1, 6, 8, 22] jogos [10, 0, 2, 8, 7, 36] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Unidos de Sobradinho tabela [5, 0, 0, 5, 0, 5] jogos [5, 3, 0, 2, 12, 3] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Luziânia tabela [3, 0, 0, 3, 0, 6] jogos [3, 0, 2, 1, 2, 6] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Unidos de Sobradinho tabela [5, 0, 0, 5, 0, 5] jogos [6, 4, 0, 2, 12, 3] — a tabela conta 5 jogos e as fontes trazem 6
+- tabela publicada x jogos — Fase final / -: Luziânia tabela [3, 0, 0, 3, 0, 6] jogos [4, 0, 2, 2, 2, 6] — a tabela conta 3 jogos e as fontes trazem 4
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CEUB
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Jaguar
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Relações Exteriores
@@ -336,8 +336,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1975
 
-- tabela publicada x jogos — Fase final / -: Canarinho tabela [14, 5, 2, 7, 16, 23] jogos [13, 4, 2, 7, 15, 23] — a tabela conta 14 jogos e as fontes trazem 13
-- tabela publicada x jogos — Fase final / -: Humaitá (Guará) tabela [14, 1, 4, 9, 13, 38] jogos [13, 1, 4, 8, 13, 37] — a tabela conta 14 jogos e as fontes trazem 13
+- tabela publicada x jogos — Fase final / -: Canarinho tabela [14, 5, 2, 7, 16, 23] jogos [14, 5, 2, 7, 15, 23] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Humaitá (Guará) tabela [14, 1, 4, 9, 13, 38] jogos [14, 1, 4, 9, 13, 37] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CEUB
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CSU
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Canarinho
@@ -469,11 +469,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1988
 
 - tabela publicada x jogos — 1º Turno / -: Tiradentes-DF tabela [14, 8, 4, 2, 18, 6] jogos [14, 8, 5, 1, 18, 6] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 1º Turno / -: Ceilândia tabela [14, 6, 5, 3, 17, 8] jogos [13, 6, 5, 2, 17, 8] — a tabela conta 14 jogos e as fontes trazem 13
 - tabela publicada x jogos — 1º Turno / -: Brasília tabela [14, 5, 3, 6, 13, 13] jogos [14, 5, 3, 6, 13, 14] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 1º Turno / -: Planaltina tabela [14, 4, 5, 5, 10, 14] jogos [13, 3, 6, 4, 10, 14] — a tabela conta 14 jogos e as fontes trazem 13
-- tabela publicada x jogos — 1º Turno / -: Gama tabela [14, 3, 7, 4, 3, 8] jogos [13, 1, 8, 4, 3, 8] — a tabela conta 14 jogos e as fontes trazem 13
-- tabela publicada x jogos — 1º Turno / -: Guará tabela [14, 3, 4, 7, 12, 11] jogos [13, 2, 4, 7, 12, 11] — a tabela conta 14 jogos e as fontes trazem 13
+- tabela publicada x jogos — 1º Turno / -: Planaltina tabela [14, 4, 5, 5, 10, 14] jogos [14, 3, 6, 5, 10, 14] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 1º Turno / -: Gama tabela [14, 3, 7, 4, 3, 8] jogos [14, 2, 8, 4, 3, 8] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 1º Turno / -: Sobradinho tabela [14, 1, 3, 10, 3, 24] jogos [14, 1, 4, 9, 3, 24] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: Planaltina tabela [14, 3, 4, 7, 7, 15] jogos [14, 3, 4, 7, 8, 15] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: Ceilândia tabela [14, 1, 5, 8, 9, 19] jogos [14, 1, 5, 8, 9, 20] — há jogo do clube sem conferência no ogol
@@ -686,21 +684,20 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2014
 
-- tabela publicada x jogos — Primeira fase / -: Brasília tabela [11, 5, 5, 1, 14, 9] jogos [10, 4, 5, 1, 11, 7] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Primeira fase / -: Formosa tabela [11, 4, 1, 6, 16, 21] jogos [10, 4, 1, 5, 14, 18] — a tabela conta 11 jogos e as fontes trazem 10
 - jogo anulado ou cancelado fica de fora: Unaí - Brasiliense (2014-03-28) [W.O.: victory awarded to Brasiliense; Cancelled] (Unaí não compareceu (na verdade compareceu ao Estádio Frei Norberto, em Paracatu) em 28/03. Após liminar conseguiu o segundo jogo em 12/04, cancelado os jogos de ida e volta.)]
 - jogo anulado ou cancelado fica de fora: Brasiliense 1-0 Unaí (2014-03-30) [Cancelled] (Como o Unaí conseguiu na justiça o direito de jogar a primeira partida novamente, a segunda partida foi cancelada e reagendada para o dia 20/04.)]
 - placar diferente no ogol — Brasília x Luziânia (2014-03-17): RSSSF 0-0, ogol 3-2; fica o da RSSSF
-- jogo só no ogol, incluído em Quartas de final: Unaí EC 1-1 Brasiliense (2014-04-12)
+- só na RSSSF (não achado no ogol): Brasília 3-2 Formosa (2014-03-13)
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Brasília x Formosa (2014-01-18)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Luziânia
 
 ### 2015
 
+- tabela publicada x jogos — Primeira fase / -: Ceilândia tabela [10, 4, 4, 2, 14, 8] jogos [10, 4, 4, 2, 11, 8] — placar diverge entre RSSSF e ogol em Ceilândia x Unaí EC (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Primeira fase / -: Unaí EC tabela [10, 3, 3, 4, 11, 14] jogos [10, 3, 3, 4, 11, 11] — placar diverge entre RSSSF e ogol em Ceilândia x Unaí EC (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Primeira fase / -: Cruzeiro-DF tabela [10, 2, 3, 5, 7, 13] jogos [10, 2, 3, 5, 7, 10] — placar diverge entre RSSSF e ogol em Cruzeiro-DF x Santa Maria-DF (None-None x 0-3) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Primeira fase / -: Santa Maria-DF tabela [10, 1, 3, 6, 10, 16] jogos [10, 1, 3, 6, 7, 16] — placar diverge entre RSSSF e ogol em Cruzeiro-DF x Santa Maria-DF (None-None x 0-3) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - placar diferente no ogol — Brasília x Santa Maria-DF (2015-03-25): RSSSF 2-1, ogol 3-1; fica o da RSSSF
-- jogo só no ogol, incluído em First Phase: Ceilândia 3-0 Unaí EC (2015-01-25)
 
 ### 2016
 

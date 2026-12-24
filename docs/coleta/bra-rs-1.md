@@ -32,15 +32,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1928 | RSSSF | 14 | 15 (0) | 66 | 3 | 0 / 0 | Americano-RS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1929 | RSSSF | 5 | 4 (0) | 11 | 0 | 0 / 0 | Cruzeiro-RS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1930 | RSSSF | 6 | 4 (0) | 20 | 0 | 0 / 0 | Pelotas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1931 | RSSSF | 11 | 12 (0) | 51 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1931 | RSSSF | 12 | 13 (0) | 56 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1932 | RSSSF | 6 | 5 (0) | 31 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1933 | RSSSF | 11 | 9 (0) | 54 | 0 | 0 / 0 | São Paulo-RS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1934 | RSSSF | 14 | 12 (0) | 38 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1935 | RSSSF | 20 | 19 (0) | 111 | 0 | 0 / 0 | Farroupilha | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1936 | RSSSF | 9 | 8 (0) | 50 | 0 | 0 / 0 | Rio Grande | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1935 | RSSSF | 20 | 23 (0) | 126 | 0 | 0 / 0 | Farroupilha | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1936 | RSSSF | 11 | 12 (0) | 64 | 0 | 0 / 0 | Rio Grande | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1937 | RSSSF | 11 | 14 (0) | 63 | 0 | 0 / 0 | Grêmio Santanense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1938 | RSSSF | 11 | 13 (0) | 51 | 0 | 0 / 0 | Guarany de Bagé | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1939 | RSSSF | 10 | 16 (0) | 61 | 8 | 0 / 0 | FC Riograndense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1938 | RSSSF | 11 | 13 (0) | 52 | 0 | 0 / 0 | Guarany de Bagé | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1939 | RSSSF | 12 | 18 (0) | 68 | 8 | 0 / 0 | FC Riograndense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1940 | RSSSF | 12 | 10 (0) | 49 | 3 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1941 | RSSSF | 8 | 10 (0) | 63 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1942 | RSSSF | 7 | 7 (0) | 49 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -63,9 +63,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1959 | RSSSF | 4 | 12 (0) | 39 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1960 | RSSSF | 5 | 15 (0) | 65 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1961 | RSSSF | 12 | 132 (0) | 461 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1962 | RSSSF | 13 | 119 (0) | 320 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1963 | RSSSF | 12 | 130 (0) | 331 | 0 | 0 / 1 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1964 | RSSSF | 12 | 129 (0) | 341 | 0 | 1 / 2 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1962 | RSSSF | 13 | 122 (0) | 323 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1963 | RSSSF | 12 | 131 (0) | 332 | 0 | 0 / 1 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1964 | RSSSF | 12 | 131 (0) | 346 | 0 | 1 / 2 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1965 | RSSSF + ogol | 12 | 132 (132) | 346 | 0 | 1 / 0 | Grêmio | RSSSF (classificação geral publicada) |
 | 1966 | RSSSF | 12 | 131 (0) | 307 | 0 | 0 / 1 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1967 | RSSSF | 12 | 132 (0) | 309 | 0 | 0 / 1 | Grêmio | RSSSF (classificação geral publicada) |
@@ -75,7 +75,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1971 | RSSSF | 26 | 352 (0) | 818 | 0 | 1 / 3 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1972 | RSSSF | 25 | 200 (0) | 382 | 0 | 3 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1973 | RSSSF | 22 | 322 (0) | 609 | 0 | 1 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1974 | RSSSF | 16 | 177 (0) | 355 | 0 | 0 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1974 | RSSSF | 16 | 178 (0) | 358 | 0 | 0 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 | RSSSF | 33 | 327 (0) | 672 | 4 | 8 / 3 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1976 | RSSSF | 32 | 324 (0) | 699 | 0 | 6 / 3 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF + ogol | 24 | 311 (311) | 611 | 25 | 5 / 3 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -273,6 +273,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Lajeadense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Novo Hamburgo
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Taquarense
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vitoriense
 - Bagé — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Bagé)
 - Brasil — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brasil de Pelotas)
 - Grêmio — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Grêmio)
@@ -280,8 +281,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Lajeadense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Lajeadense)
 - Novo Hamburgo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - Taquarense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Taquarense)
+- Vitoriense — clube que o ogol não tem; entra só pela RSSSF
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Brasil de Pelotas x São Paulo-RS  -> 1931-11-22, Futebol Nacional (jogo sem data na página; BRARS1-005))
-- 6 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Juventude 5-0 Taquarense
+- 7 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: São Paulo-RS 5-0 Vitoriense
 
 ### 1932
 
@@ -309,7 +311,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Novo Hamburgo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - Universal — clube que o ogol não tem; entra só pela RSSSF
-- Vitoriense — clube que o ogol não tem; entra só pela RSSSF
+- Vitoriense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitoriense)
 - 5 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: São Paulo-RS 5-3 Vitoriense
 
 ### 1934
@@ -347,10 +349,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Osório de Dom Pedrito — clube que o ogol não tem; entra só pela RSSSF
 - SC Rio Branco — clube que o ogol não tem; entra só pela RSSSF
 - 12 datas corrigidas (datas_corrigidas.csv; ex.: Juventude x Nacional (São Leopoldo)  -> 1935-09-29, Futebol Nacional (jogo sem data na página; BRARS1-005))
-- 1 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 5 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Riograndense 3-1 Tamandaré (Cachoeira do Sul)
-- vencedor da final pelos jogos (Grêmio Santanense) diferente do campeão oficial (Farroupilha); fica o oficial
-- vice pela Wikipédia: Grêmio (Futebol Nacional e Wikipédia (Grêmio); o 2º da tabela é o Grêmio Santanense)
 
 ### 1936
 
@@ -358,13 +358,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cruzeiro PF
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Internacional
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Novo Hamburgo
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rio Branco
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rio Grande
 - Botafogo — clube que o ogol não tem; entra só pela RSSSF
 - Cruzeiro PF — clube que o ogol não tem; entra só pela RSSSF
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional)
 - Novo Hamburgo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
+- Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (SC Rio Branco-RS)
 - Rio Grande — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
-- 3 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Riograndense 5-2 Guarany (Cachoeira do Sul)
+- 7 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Rio Grande 2-1 Farroupilha
 
 ### 1937
 
@@ -389,18 +391,21 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Juventude — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventude)
 - Renner — clube que o ogol não tem; entra só pela RSSSF
 - 4 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Esportivo-RS 2-2 Juventude
-- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Guarany de Bagé
 
 ### 1939
 
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Gaúcho
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Novo Hamburgo
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Pelotas
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rio Branco
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Rio Branco - STV
 - Gaúcho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gaúcho)
+- Novo Hamburgo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
+- Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (SC Rio Branco-RS)
 - Rio Branco - STV — clube que o ogol não tem; entra só pela RSSSF
 - 5 datas corrigidas (datas_corrigidas.csv; ex.: Gaúcho x Riograndense (Cruz Alta)  -> 1939-09-24, Futebol Nacional (jogo sem data na página; BRARS1-005))
-- 5 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Rio Branco (Santa Vitória do Palmar) 0-4 FC Riograndense
+- 6 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: FC Riograndense 7-0 SC Rio Branco-RS
 
 ### 1940
 
@@ -630,15 +635,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Juventude — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventude)
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - 73 datas corrigidas (datas_corrigidas.csv; ex.: Internacional x Flamengo-RS  -> 1962-06-03, Futebol Nacional (jogo sem data na página; BRARS1-005))
-- 19 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
-- 27 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Pelotas 1-1 Aimoré
+- 20 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 29 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Cruzeiro-RS 1-0 Brasil de Pelotas
 
 ### 1963
 
 - tabela publicada x jogos — 2º Turno / -: Grêmio tabela [22, 18, 3, 1, 42, 12] jogos [21, 17, 3, 1, 41, 12] — a tabela conta 22 jogos e as fontes trazem 21
-- tabela publicada x jogos — 2º Turno / -: Aimoré tabela [22, 10, 4, 8, 27, 21] jogos [21, 9, 4, 8, 26, 21] — a tabela conta 22 jogos e as fontes trazem 21
 - tabela publicada x jogos — 2º Turno / -: Novo Hamburgo tabela [22, 7, 7, 8, 21, 28] jogos [22, 8, 6, 8, 21, 28] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Flamengo-RS tabela [22, 6, 7, 9, 29, 36] jogos [21, 6, 7, 8, 29, 35] — a tabela conta 22 jogos e as fontes trazem 21
 - tabela publicada x jogos — 2º Turno / -: Guarany de Bagé tabela [22, 4, 6, 12, 18, 32] jogos [21, 4, 6, 11, 18, 31] — a tabela conta 22 jogos e as fontes trazem 21
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): AIMORÉ
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Aimoré
@@ -663,15 +666,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - PELOTAS — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - RIO GRANDE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
 - 106 datas corrigidas (datas_corrigidas.csv; ex.: Grêmio x Pelotas  -> 1963-06-09, Futebol Nacional (jogo sem data na página; BRARS1-005))
-- 24 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 25 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1964
 
-- tabela publicada x jogos — 2º Turno / -: Brasil de Pelotas tabela [22, 11, 4, 7, 34, 29] jogos [21, 10, 4, 7, 31, 28] — a tabela conta 22 jogos e as fontes trazem 21
 - tabela publicada x jogos — 2º Turno / -: Aimoré tabela [22, 6, 6, 10, 30, 41] jogos [21, 6, 6, 9, 29, 39] — a tabela conta 22 jogos e as fontes trazem 21
-- tabela publicada x jogos — 2º Turno / -: Cruzeiro-RS tabela [22, 6, 4, 12, 22, 38] jogos [20, 5, 4, 11, 20, 36] — a tabela conta 22 jogos e as fontes trazem 20
-- tabela publicada x jogos — 2º Turno / -: Flamengo-RS tabela [22, 5, 5, 12, 28, 35] jogos [21, 4, 5, 12, 27, 35] — a tabela conta 22 jogos e as fontes trazem 21
-- tabela publicada x jogos — 2º Turno / -: Rio Grande tabela [22, 4, 6, 12, 21, 35] jogos [21, 4, 6, 11, 20, 32] — a tabela conta 22 jogos e as fontes trazem 21
+- tabela publicada x jogos — 2º Turno / -: Cruzeiro-RS tabela [22, 6, 4, 12, 22, 38] jogos [21, 5, 4, 12, 20, 37] — a tabela conta 22 jogos e as fontes trazem 21
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): AIMORÉ
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Aimoré
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): BRASIL
@@ -699,7 +699,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Pelotas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pelotas)
 - RIO GRANDE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
 - 102 datas corrigidas (datas_corrigidas.csv; ex.: Brasil de Pelotas x Guarany de Bagé  -> 1964-05-02, Futebol Nacional (jogo sem data na página; BRARS1-005))
-- 27 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 29 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1965
 
@@ -1040,7 +1040,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - NOVO HAMBURGO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Novo Hamburgo)
 - SÃO LUIZ — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Luiz)
 - 113 datas corrigidas (datas_corrigidas.csv; ex.: São José-RS x Riograndense  -> 1974-03-09, Futebol Nacional (jogo sem data na página; BRARS1-005))
-- 62 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 63 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Esportivo-RS 3-1 Caxias
 - campeão pela lista oficial, Internacional; o 1º pela soma dos jogos da última fase é Atlético-RS (desempate, jogo extra ou pontos tirados fora de campo)
 - vice pela Wikipédia: Grêmio (Futebol Nacional (Grêmio) e Wikipédia (Grêmio); o 2º da tabela é o Atlético-RS)
@@ -1278,8 +1278,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em 1. TURNO: Internacional 0-1 Novo Hamburgo (1985-09-29)
 - jogo só no ogol, incluído em 1. TURNO: Internacional 2-0 Grêmio (1985-10-20)
 - jogo só no ogol, incluído em 2. TURNO: Caxias 1-1 Internacional (1985-10-23)
-- jogo só no ogol, incluído em 2. TURNO: Pelotas 0-0 Caxias (1985-11-03)
-- jogo só no ogol, incluído em 2. TURNO: Aimoré 0-0 Santa Cruz-RS (1985-11-03)
 
 ### 1986
 
@@ -2349,7 +2347,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2016
 
-- jogo só no ogol, incluído em FIRST STAGE:: São José-RS 0-0 Internacional (2016-02-03)
+- sem ocorrências
 
 ### 2017
 

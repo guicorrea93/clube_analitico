@@ -55,6 +55,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1976-0013,Tiradentes-PI,Jorge Costa,62,,normal,RSSSF
 1976-0013,Tiradentes-PI,Jorge Costa,72,,penalti,RSSSF
 1976-0013,Piauí,Pila,78,,normal,RSSSF
+1976-0014,Flamengo-PI,Joãozinho,13,,normal,RSSSF
+1976-0014,Flamengo-PI,Décio Costa,93,,normal,RSSSF
+1976-0014,Flamengo-PI,Décio Costa,100,,normal,RSSSF
+1976-0014,Parnaíba,Sousa,81,,penalti,RSSSF
 1976-0015,Flamengo-PI,Décio Costa,7,,normal,RSSSF
 1976-0016,Tiradentes-PI,Oliveira,84,,normal,RSSSF
 1976-0016,Flamengo-PI,Décio Costa,78,,normal,RSSSF
@@ -186,6 +190,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1976-0057,Fluminense-PI,Antônio Wílson,38,,normal,RSSSF
 1976-0057,Fluminense-PI,Mário,52,,normal,RSSSF
 1976-0058,Piauí,Batistinha,58,,normal,RSSSF
+1976-0059,Piauí,Fernando,76,,normal,RSSSF
+1976-0059,Comercial-PI,Tião,77,,contra,RSSSF
+1976-0059,Comercial-PI,Luis Francisco,91,,normal,RSSSF
 1976-0060,Flamengo-PI,Décio Costa,7,,normal,RSSSF
 1976-0060,Flamengo-PI,Jorginho,42,,normal,RSSSF
 1976-0061,Flamengo-PI,Décio Costa,63,,normal,RSSSF
@@ -200,10 +207,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1976-0063,Parnaíba,Dema,69,,contra,RSSSF
 1976-0064,Flamengo-PI,Gringo,40,,penalti,RSSSF
 1976-0064,Parnaíba,Hélio Rocha,36,,normal,RSSSF
-1988-0006,Piauí,May,22,,normal,RSSSF
-1988-0006,Tiradentes-PI,victory awarded to Paissandu;May,22,,normal,RSSSF
-1988-0013,Parnaíba,May,21,,normal,RSSSF
-1988-0013,Paysandu-PI,victory awarded to Flamengo,,,normal,RSSSF
 2002-0001,Parnaíba,Marreca,,,normal,RSSSF
 2002-0001,Parnaíba,Marreca,,,normal,RSSSF
 2002-0001,Parnaíba,Totonho,,,normal,RSSSF
@@ -947,6 +950,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0081,Comercial-PI,Claudinho,83,,normal,RSSSF
 2010-0081,Barras,Cipó,40,,normal,RSSSF
 2010-0081,Barras,Isael,90,4,falta,RSSSF
+2010-0082,Flamengo-PI,Zuza,106,,normal,RSSSF
+2010-0082,Flamengo-PI,Roni,115,,normal,RSSSF
+2010-0082,Flamengo-PI,Laércio,25,,normal,RSSSF
+2010-0082,Flamengo-PI,Eduardo Igor ?,,,normal,RSSSF
+2010-0082,Picos,Davi,73,,falta,RSSSF
 2010-0083,Flamengo-PI,Antonio Carlos,38,,penalti,RSSSF
 2010-0083,Flamengo-PI,Antonio Carlos,85,,normal,RSSSF
 2010-0083,Comercial-PI,Alisson,23,,normal,RSSSF
@@ -1038,6 +1046,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0028,Caiçara,Douglas,90,,normal,RSSSF
 2014-0028,Parnaíba,Felipe Gabriel,30,,normal,RSSSF
 2014-0028,Parnaíba,Luciano,47,,normal,RSSSF
+2014-0029,Barras,Danilo Pitbull,23,,normal,RSSSF
+2014-0029,Piauí,Fabiano,119,,normal,RSSSF
+2014-0029,Piauí,Dênis,120,1,normal,RSSSF
+2014-0029,Piauí,Jorginho,,,normal,RSSSF
 2014-0030,Flamengo-PI,Marcinho,44,,normal,RSSSF
 2014-0030,Parnaíba,Léo Araújo,42,,normal,RSSSF
 2014-0030,Parnaíba,Fabinho,62,,normal,RSSSF
@@ -1122,6 +1134,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0059,River-PI,Rodolfo,75,,normal,RSSSF
 2014-0059,River-PI,Thiago Marabá,77,,normal,RSSSF
 2014-0059,River-PI,Esquerdinha,85,,falta,RSSSF
+2014-0060,4 de Julho,Pretinho,118,,penalti,RSSSF
 2014-0061,Parnaíba,Totonho,29,,normal,RSSSF
 2014-0061,River-PI,Thiago Marabá,47,,normal,RSSSF
 2014-0061,River-PI,Esquerdinha,82,,normal,RSSSF
@@ -1160,6 +1173,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0014,4 de Julho,Lira,71,,normal,RSSSF
 2015-0014,4 de Julho,Lira,83,,normal,RSSSF
 2015-0015,River-PI,Thiago Marabá,90,,normal,RSSSF
+2015-0016,Parnaíba,Didi,97,,normal,RSSSF
+2015-0016,Parnaíba,Lekão,120,,normal,RSSSF
 2015-0017,River-PI,Eduardo,13,,normal,RSSSF
 2015-0017,River-PI,Fabinho,41,,normal,RSSSF
 2015-0017,River-PI,Fabinho,46,,normal,RSSSF
@@ -1195,6 +1210,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0032,Parnaíba,Ramon,66,,normal,RSSSF
 2015-0033,River-PI,Eduardo,10,,normal,RSSSF
 2015-0033,Piauí,Ítalo,82,,normal,RSSSF
+2015-0034,Flamengo-PI,Augusto,33,,normal,RSSSF
+2015-0034,Flamengo-PI,Augusto,96,,normal,RSSSF
+2015-0034,Parnaíba,Renan,5,,normal,RSSSF
+2015-0034,Parnaíba,Lekão,120,1,normal,RSSSF
 2015-0035,River-PI,Amarildo,37,,normal,RSSSF
 2015-0035,River-PI,Tote,61,,normal,RSSSF
 2015-0035,River-PI,Rafinha,79,,normal,RSSSF

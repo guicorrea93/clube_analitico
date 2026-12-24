@@ -1,5 +1,5 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
-1923-0025,Fortaleza,Nov ??,,,normal,RSSSF
+1923-0026,Fortaleza,Nov ??,,,normal,RSSSF
 1974-0018,Ceará,Reinaldo,10,,normal,RSSSF
 1974-0018,Ceará,Reinaldo,89,,normal,RSSSF
 1974-0018,Tiradentes-CE,Ramos,71,,normal,RSSSF
@@ -2804,6 +2804,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0011,Fortaleza,Calebe,41,,normal,RSSSF
 2024-0011,Fortaleza,Thiago Galhardo,81,,normal,RSSSF
 2024-0011,Iguatu,Diego Viana,87,,normal,RSSSF
+2024-0012,Ceará,Erick Pulga,4,,normal,RSSSF
+2024-0012,Ceará,Erick Pulga,88,,normal,RSSSF
+2024-0012,Ceará,Aylon,8,,normal,RSSSF
+2024-0012,Ceará,David Ricardo,22,,normal,RSSSF
+2024-0012,Ceará,Guilherme Castilho,77,,normal,RSSSF
+2024-0012,Ceará,Guilherme Castilho,90,3,normal,RSSSF
 2024-0013,Barbalha,Jacó,61,,normal,RSSSF
 2024-0013,Maracanã,Matheus Matos,80,,normal,RSSSF
 2024-0013,Maracanã,Pio,89,,normal,RSSSF
@@ -2853,8 +2859,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0031,Atlético Cearense,Cadu,42,,normal,RSSSF
 2024-0031,Barbalha,Jacó,9,,normal,RSSSF
 2024-0031,Barbalha,Alan Victor,32,,normal,RSSSF
+2024-0032,Barbalha,Paulo Cajaiba,87,,normal,RSSSF
+2024-0032,Barbalha,Jean Silva,90,4,normal,RSSSF
 2024-0034,Barbalha,Alan Victor,31,,normal,RSSSF
 2024-0035,Horizonte,Claudivan,68,,normal,RSSSF
+2024-0036,Atlético Cearense,Adriélson,73,,normal,RSSSF
 2024-0037,Horizonte,Tico,55,,normal,RSSSF
 2024-0037,Horizonte,Tico,65,,normal,RSSSF
 2024-0037,Barbalha,Nino,76,,normal,RSSSF

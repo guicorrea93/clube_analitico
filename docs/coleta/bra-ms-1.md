@@ -29,7 +29,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1985 | RSSSF | 8 | 64 (0) | 152 | 0 | 4 / 1 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1987 | RSSSF | 8 | 67 (0) | 122 | 0 | 2 / 0 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF | 10 | 85 (0) | 148 | 0 | 0 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF | 10 | 90 (0) | 150 | 0 | 0 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1990 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1991 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -58,7 +58,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2014 | RSSSF + ogol | 14 | 98 (96) | 272 | 267 | 3 / 0 | CENE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 12 | 74 (74) | 207 | 207 | 10 / 0 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 12 | 74 (74) | 168 | 165 | 8 / 0 | 7 de Setembro-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2017 | RSSSF + ogol | 12 | 76 (76) | 207 | 204 | 10 / 0 | Corumbaense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2017 | RSSSF + ogol | 12 | 76 (76) | 207 | 207 | 10 / 0 | Corumbaense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 10 | 54 (54) | 125 | 121 | 10 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 12 | 80 (80) | 216 | 216 | 8 / 0 | Águia Negra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 10 | 59 (59) | 139 | 134 | 0 / 0 | Águia Negra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -329,7 +329,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de SERC x Comercial-MS na First Phase sempre na mesma ordem) — ogol Comercial-MS 0-0 SERC (2017-03-11)
 - mando invertido no ogol — RSSSF Comercial-MS 2-3 7 de Setembro-MS, ogol 7 de Setembro-MS 3-2 Comercial-MS (2017-04-09); fica a RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Operário-MS x União-MS, ogol 2017-01-28); fica a do ogol
-- jogo só no ogol, incluído em Disputa do 3º lugar: Operário-MS 2-1 7 de Setembro-MS (2017-05-03)
 
 ### 2018
 

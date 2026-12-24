@@ -54,7 +54,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1970 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1971 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1972 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1973 | RSSSF | 9 | 30 (0) | 113 | 16 | 0 / 1 | Amapá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1973 | RSSSF | 9 | 35 (0) | 113 | 16 | 0 / 1 | Amapá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 | RSSSF | 8 | 15 (0) | 45 | 0 | 0 / 0 | Macapá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 | RSSSF | 8 | 38 (0) | 134 | 81 | 2 / 2 | Amapá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1976 | RSSSF | 10 | 16 (0) | 48 | 0 | 3 / 0 | Ypiranga-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -225,7 +225,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1973
 
-- tabela publicada x jogos — Primeira fase / -: Ypiranga-AP tabela [5, 3, 1, 1, 9, 8] jogos [5, 3, 1, 1, 8, 7] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Guarany-AP tabela [7, 6, 0, 1, 18, 11] jogos [9, 6, 0, 3, 19, 13] — a tabela conta 7 jogos e as fontes trazem 9
+- tabela publicada x jogos — Primeira fase / -: Macapá tabela [6, 5, 0, 1, 18, 8] jogos [8, 7, 0, 1, 21, 9] — a tabela conta 6 jogos e as fontes trazem 8
+- tabela publicada x jogos — Primeira fase / -: Amapá tabela [7, 3, 2, 2, 14, 11] jogos [9, 5, 2, 2, 16, 12] — a tabela conta 7 jogos e as fontes trazem 9
+- tabela publicada x jogos — Primeira fase / -: Ypiranga-AP tabela [5, 3, 1, 1, 9, 8] jogos [7, 4, 1, 2, 9, 10] — a tabela conta 5 jogos e as fontes trazem 7
+- tabela publicada x jogos — Primeira fase / -: São José-AP tabela [6, 3, 0, 3, 10, 9] jogos [7, 4, 0, 3, 10, 9] — a tabela conta 6 jogos e as fontes trazem 7
+- tabela publicada x jogos — Primeira fase / -: Independente-AP tabela [5, 1, 0, 4, 4, 8] jogos [7, 1, 0, 6, 4, 8] — a tabela conta 5 jogos e as fontes trazem 7
+- tabela publicada x jogos — Primeira fase / -: Trem tabela [6, 1, 0, 5, 9, 18] jogos [8, 2, 0, 6, 9, 18] — a tabela conta 6 jogos e as fontes trazem 8
+- tabela publicada x jogos — Primeira fase / -: Treze de Setembro tabela [7, 0, 0, 7, 7, 23] jogos [8, 0, 0, 8, 7, 23] — a tabela conta 7 jogos e as fontes trazem 8
 - vencedor da final pelos jogos (Macapá) diferente do campeão oficial (Amapá); fica o oficial
 
 ### 1974

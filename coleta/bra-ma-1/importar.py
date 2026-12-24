@@ -331,6 +331,9 @@ def ler_rsssf(ano: int, mapa: dict[str, str], rs: list) -> list[Partida]:
         p = Partida(ano, j.fase, j.grupo, j.rodada, j.data, m, v, j.gm, j.gv, hora=j.hora or None, especial=j.especial,
                     estadio=j.estadio or None, publico=j.publico, fonte=fonte_rsssf(ano), gols_texto=j.gols, obs=j.nota, linha=j.linha)
         p.pen_m, p.pen_v = penaltis(f"{j.nota} {j.gols}")
+        if j.gm is None and j.especial == "emp":   # "[Tie]": empate de placar desconhecido (revisão de 23/12, item 1)
+            p.obs = "; ".join(x for x in ["placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)",
+                                          re.sub(r"^(?:score unknown;\s*)?draw;?\s*", "", j.nota or "").strip(" ;")] if x)
         if j.gm is None and j.especial in ("awd", "dns"):
             # W.O. sem placar ("A awd B [W.O.: victory awarded to A]"): vitória sem gols (D-15), pelo nome da própria página
             mw = re.search(r"awarded(?:\s+[\d-]+)?\s+to\s+(.+?)(?:[;,\]]|$)", j.nota or "")
@@ -363,6 +366,10 @@ def ler_rsssf(ano: int, mapa: dict[str, str], rs: list) -> list[Partida]:
 def campanha(partidas: list[Partida], so: set | None = None) -> dict[str, list[int]]:
     c: dict[str, list[int]] = defaultdict(lambda: [0] * 6)
     for p in partidas:
+        if p.gm is None and p.especial == "emp":   # empate de placar desconhecido: o empate conta, sem gols
+            for eu in (p.mandante, p.visitante):
+                c[eu][0] += 1; c[eu][2] += 1
+            continue
         if p.gm is None and p.especial in ("wo-m", "wo-v"):   # W.O. sem placar: vitória sem gols (wo_do_ogol)
             venc, perd = (p.mandante, p.visitante) if p.especial == "wo-m" else (p.visitante, p.mandante)
             c[venc][0] += 1; c[venc][1] += 1
@@ -553,7 +560,7 @@ def juntar_ogol(ano: int, partidas: list[Partida], og: list[dict], tabs: list[tu
             else:
                 log.append(f"{ano}: placar diferente no ogol — {nome(p.mandante)} x {nome(p.visitante)} ({p.data}): "
                            f"RSSSF {p.gm}-{p.gv}, ogol {alt[0]}-{alt[1]}; fica o da RSSSF")
-        elif p.gm is None and alt[0] is not None and p.especial not in ("wo-m", "wo-v"):
+        elif p.gm is None and alt[0] is not None and p.especial not in ("wo-m", "wo-v", "emp"):
             p.gm, p.gv = alt   # W.O. (e "bt", vitória sem placar conhecido) fica sem gols (D-15); o ogol grava 1-0
     if datas_trocadas:
         log.append(f"{ano}: data com dia e mês trocados na RSSSF em {len(datas_trocadas)} jogos (ex.: {nome(datas_trocadas[0].mandante)} x "

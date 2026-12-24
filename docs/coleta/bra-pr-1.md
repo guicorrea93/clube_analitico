@@ -19,30 +19,30 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 1915 | RSSSF | 6 | 26 (0) | 91 | 0 | 0 / 1 | Internacional-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1916 | RSSSF | 13 | 75 (0) | 296 | 0 | 0 / 5 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1915 | RSSSF | 6 | 27 (0) | 93 | 0 | 0 / 1 | Internacional-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1916 | RSSSF | 13 | 77 (0) | 298 | 0 | 0 / 5 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1917 | RSSSF | 7 | 29 (0) | 114 | 0 | 0 / 0 | América-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1918 | RSSSF | 6 | 28 (0) | 127 | 0 | 0 / 1 | Britânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1919 | RSSSF | 5 | 18 (0) | 49 | 0 | 0 / 1 | Britânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1920 | RSSSF | 7 | 33 (0) | 150 | 0 | 1 / 0 | Britânia | RSSSF (classificação geral publicada) |
 | 1921 | RSSSF | 8 | 47 (0) | 205 | 0 | 0 / 1 | Britânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1922 | RSSSF | 8 | 37 (0) | 173 | 0 | 0 / 1 | Britânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1923 | RSSSF | 8 | 32 (0) | 158 | 0 | 0 / 3 | Britânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1923 | RSSSF | 8 | 34 (0) | 160 | 0 | 0 / 3 | Britânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1924 | Futebol Nacional | 8 | 34 (0) | 148 | 0 | 0 / 0 | Palestra Itália | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1925 | RSSSF | 8 | 36 (0) | 165 | 0 | 1 / 2 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1926 | RSSSF | 7 | 25 (0) | 139 | 0 | 0 / 1 | Palestra Itália | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1927 | RSSSF | 6 | 23 (0) | 96 | 0 | 0 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1928 | RSSSF | 4 | 12 (0) | 49 | 0 | 1 / 0 | Britânia | RSSSF (classificação geral publicada) |
-| 1929 | RSSSF | 10 | 43 (0) | 227 | 0 | 0 / 1 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1929 | RSSSF | 10 | 45 (0) | 248 | 0 | 0 / 1 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1930 | RSSSF | 7 | 21 (0) | 110 | 0 | 0 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1931 | RSSSF | 10 | 47 (0) | 264 | 0 | 0 / 2 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1932 | RSSSF | 9 | 21 (0) | 134 | 0 | 1 / 1 | Palestra Itália | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1932 | RSSSF | 9 | 26 (0) | 151 | 0 | 2 / 0 | Palestra Itália | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1933 | RSSSF | 6 | 21 (0) | 81 | 0 | 1 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1934 | RSSSF | 7 | 33 (0) | 98 | 0 | 0 / 1 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1935 | RSSSF | 14 | 33 (0) | 143 | 0 | 0 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1936 | RSSSF | 11 | 47 (0) | 168 | 0 | 1 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1936 | RSSSF | 11 | 48 (0) | 168 | 0 | 1 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1937 | RSSSF | 11 | 49 (0) | 194 | 0 | 2 / 0 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1938 | RSSSF | 11 | 42 (0) | 186 | 0 | 0 / 1 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1938 | RSSSF | 11 | 43 (0) | 186 | 0 | 0 / 1 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1939 | RSSSF | 8 | 46 (0) | 210 | 0 | 2 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1940 | RSSSF | 7 | 41 (0) | 172 | 0 | 1 / 2 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1941 | RSSSF | 9 | 43 (0) | 179 | 0 | 2 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -55,7 +55,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1948 | RSSSF | 14 | 55 (0) | 263 | 0 | 0 / 1 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1949 | RSSSF | 7 | 42 (0) | 210 | 0 | 1 / 0 | Athletico-PR | RSSSF (classificação geral publicada) |
 | 1950 | RSSSF | 8 | 54 (0) | 198 | 0 | 0 / 1 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1951 | RSSSF | 9 | 67 (0) | 272 | 0 | 0 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1951 | RSSSF | 9 | 68 (0) | 272 | 0 | 0 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1952 | RSSSF | 10 | 86 (0) | 392 | 0 | 1 / 0 | Coritiba | RSSSF (classificação geral publicada) |
 | 1953 | RSSSF | 10 | 85 (0) | 354 | 0 | 1 / 5 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1954 | RSSSF | 10 | 107 (0) | 399 | 0 | 2 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -63,27 +63,27 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1956 | RSSSF | 13 | 156 (0) | 605 | 0 | 3 / 0 | Coritiba | RSSSF (classificação geral publicada) |
 | 1957 | RSSSF | 11 | 108 (0) | 449 | 0 | 3 / 0 | Coritiba | RSSSF (classificação geral publicada) |
 | 1958 | RSSSF | 11 | 110 (0) | 401 | 0 | 1 / 0 | Athletico-PR | RSSSF (classificação geral publicada) |
-| 1959 | RSSSF | 19 | 177 (0) | 681 | 0 | 1 / 5 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1960 | RSSSF | 25 | 313 (0) | 1073 | 0 | 1 / 4 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1961 | RSSSF | 37 | 434 (0) | 1443 | 0 | 2 / 9 | Comercial-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1962 | RSSSF | 38 | 441 (0) | 1585 | 0 | 3 / 8 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1963 | RSSSF | 35 | 390 (0) | 1347 | 0 | 3 / 5 | Grêmio Maringá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1964 | RSSSF | 36 | 360 (0) | 1169 | 0 | 3 / 6 | Grêmio Maringá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1959 | RSSSF | 19 | 194 (0) | 733 | 0 | 1 / 5 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1960 | RSSSF | 25 | 317 (0) | 1081 | 6 | 1 / 4 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1961 | RSSSF | 37 | 435 (0) | 1446 | 0 | 2 / 9 | Comercial-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1962 | RSSSF | 38 | 444 (0) | 1588 | 0 | 3 / 8 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1963 | RSSSF | 35 | 393 (0) | 1347 | 0 | 3 / 5 | Grêmio Maringá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1964 | RSSSF | 36 | 365 (0) | 1175 | 0 | 3 / 6 | Grêmio Maringá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1965 | RSSSF + ogol | 30 | 431 (2) | 1411 | 0 | 0 / 7 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1966 | RSSSF | 12 | 132 (0) | 360 | 0 | 1 / 0 | Ferroviário-PR | RSSSF (classificação geral publicada) |
 | 1967 | RSSSF + ogol | 12 | 136 (3) | 331 | 0 | 2 / 0 | Água Verde | RSSSF (classificação geral publicada) |
 | 1968 | RSSSF | 14 | 184 (0) | 489 | 0 | 0 / 2 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1969 | RSSSF | 14 | 167 (0) | 476 | 0 | 0 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1970 | RSSSF | 14 | 211 (0) | 556 | 4 | 0 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1971 | RSSSF | 20 | 236 (0) | 625 | 0 | 0 / 3 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1971 | RSSSF | 20 | 237 (0) | 630 | 0 | 0 / 3 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1972 | RSSSF | 15 | 268 (0) | 686 | 0 | 0 / 5 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1973 | RSSSF | 12 | 156 (0) | 354 | 0 | 0 / 2 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1973 | RSSSF | 12 | 160 (0) | 354 | 0 | 1 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 | RSSSF | 11 | 131 (0) | 285 | 0 | 0 / 2 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 | RSSSF | 12 | 166 (0) | 384 | 0 | 2 / 4 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1976 | RSSSF | 14 | 222 (0) | 593 | 0 | 13 / 4 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF | 16 | 205 (0) | 443 | 19 | 4 / 11 | Grêmio Maringá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF | 14 | 123 (0) | 253 | 0 | 6 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1979 | RSSSF | 18 | 348 (0) | 706 | 0 | 3 / 14 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1979 | RSSSF | 18 | 348 (0) | 708 | 0 | 3 / 14 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1980 | Futebol Nacional | 20 | 390 (0) | 836 | 0 | 0 / 0 | Colorado-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 | RSSSF | 13 | 165 (0) | 313 | 1 | 1 / 4 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 | RSSSF | 13 | 204 (0) | 408 | 5 | 2 / 5 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -96,7 +96,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1989 | RSSSF | 18 | 233 (0) | 486 | 0 | 1 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 | RSSSF | 22 | 273 (0) | 583 | 0 | 3 / 5 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1991 | RSSSF | 24 | 369 (0) | 751 | 0 | 3 / 7 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1992 | RSSSF | 20 | 232 (0) | 530 | 16 | 4 / 1 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1992 | RSSSF | 20 | 233 (0) | 534 | 16 | 4 / 1 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 20 | 281 (0) | 620 | 0 | 7 / 1 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF | 20 | 213 (0) | 505 | 0 | 0 / 0 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 21 | 297 (0) | 734 | 0 | 1 / 2 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -104,7 +104,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1997 | RSSSF | 21 | 236 (0) | 706 | 0 | 4 / 1 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 12 | 147 (0) | 407 | 0 | 1 / 4 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 12 | 85 (0) | 240 | 0 | 2 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF | 12 | 95 (0) | 299 | 0 | 2 / 2 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF | 12 | 96 (0) | 301 | 0 | 4 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 10 | 97 (97) | 350 | 0 | 2 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 8 | 56 (56) | 155 | 0 | 1 / 0 | Iraty | RSSSF (classificação geral publicada) |
 | 2002 Supercampeonato | RSSSF + ogol | 8 | 16 (16) | 46 | 0 | 2 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -123,7 +123,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2015 | RSSSF + ogol | 12 | 92 (92) | 208 | 208 | 8 / 1 | Operário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 12 | 80 (80) | 220 | 218 | 4 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 12 | 82 (80) | 187 | 187 | 9 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2018 | RSSSF + ogol | 12 | 74 (74) | 171 | 167 | 5 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2018 | RSSSF + ogol | 12 | 74 (74) | 171 | 171 | 5 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 12 | 74 (74) | 153 | 151 | 5 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 12 | 80 (80) | 200 | 155 | 1 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 12 | 80 (80) | 178 | 0 | 1 / 0 | Londrina | RSSSF (classificação geral publicada) |
@@ -140,8 +140,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / -: Internacional-PR tabela [10, 9, 0, 1, 26, 7] jogos [8, 7, 0, 1, 26, 7] — a tabela conta 10 jogos e as fontes trazem 8
 - tabela publicada x jogos — 2º Turno / -: Paraná SC tabela [10, 7, 1, 2, 18, 5] jogos [8, 5, 1, 2, 18, 5] — a tabela conta 10 jogos e as fontes trazem 8
 - tabela publicada x jogos — 2º Turno / -: América-PR tabela [10, 5, 1, 4, 15, 14] jogos [8, 3, 1, 4, 15, 14] — a tabela conta 10 jogos e as fontes trazem 8
-- tabela publicada x jogos — 2º Turno / -: Coritiba tabela [10, 3, 3, 4, 14, 12] jogos [8, 3, 2, 3, 13, 11] — a tabela conta 10 jogos e as fontes trazem 8
-- tabela publicada x jogos — 2º Turno / -: Rio Branco-PR tabela [10, 1, 2, 7, 8, 16] jogos [5, 1, 1, 3, 7, 15] — a tabela conta 10 jogos e as fontes trazem 5
+- tabela publicada x jogos — 2º Turno / -: Coritiba tabela [10, 3, 3, 4, 14, 12] jogos [9, 3, 3, 3, 14, 12] — a tabela conta 10 jogos e as fontes trazem 9
+- tabela publicada x jogos — 2º Turno / -: Rio Branco-PR tabela [10, 1, 2, 7, 8, 16] jogos [6, 1, 2, 3, 8, 16] — a tabela conta 10 jogos e as fontes trazem 6
 - tabela publicada x jogos — 2º Turno / -: Paranaguá tabela [10, 1, 1, 8, 12, 39] jogos [9, 1, 1, 7, 12, 39] — a tabela conta 10 jogos e as fontes trazem 9
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coritiba
@@ -158,17 +158,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1916
 
 - tabela publicada x jogos — 2º Turno / APSA: Coritiba tabela [12, 10, 0, 2, 38, 14] jogos [11, 9, 0, 2, 38, 14] — a tabela conta 12 jogos e as fontes trazem 11
-- tabela publicada x jogos — 2º Turno / APSA: Água Verde tabela [12, 9, 2, 1, 36, 14] jogos [12, 10, 1, 1, 39, 16] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / APSA: Palmeiras-PR tabela [12, 3, 5, 4, 19, 21] jogos [12, 3, 4, 5, 22, 25] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / APSA: Água Verde tabela [12, 9, 2, 1, 36, 14] jogos [13, 10, 2, 1, 40, 17] — a tabela conta 12 jogos e as fontes trazem 13
+- tabela publicada x jogos — 2º Turno / APSA: Palmeiras-PR tabela [12, 3, 5, 4, 19, 21] jogos [13, 3, 5, 5, 22, 25] — a tabela conta 12 jogos e as fontes trazem 13
 - tabela publicada x jogos — 2º Turno / APSA: Espartano tabela [12, 2, 3, 7, 14, 35] jogos [11, 1, 3, 7, 14, 35] — a tabela conta 12 jogos e as fontes trazem 11
-- tabela publicada x jogos — 2º Turno / APSA: Paraná SC tabela [12, 1, 3, 8, 13, 35] jogos [11, 1, 2, 8, 13, 35] — a tabela conta 12 jogos e as fontes trazem 11
-- tabela publicada x jogos — 2º Turno / APSA: Rio Branco-PR tabela [12, 1, 2, 9, 11, 21] jogos [9, 1, 1, 7, 10, 20] — a tabela conta 12 jogos e as fontes trazem 9
+- tabela publicada x jogos — 2º Turno / APSA: Rio Branco-PR tabela [12, 1, 2, 9, 11, 21] jogos [10, 1, 2, 7, 11, 21] — a tabela conta 12 jogos e as fontes trazem 10
 - tabela publicada x jogos — JOGO DESEMPATE / -: Coritiba tabela [13, 11, 0, 2, 39, 14] jogos [13, 11, 0, 2, 41, 15] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — JOGO DESEMPATE / -: Água Verde tabela [13, 9, 2, 2, 36, 15] jogos [13, 10, 1, 2, 39, 17] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — JOGO DESEMPATE / -: Palmeiras-PR tabela [12, 3, 5, 4, 19, 21] jogos [12, 3, 4, 5, 22, 25] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — JOGO DESEMPATE / -: Água Verde tabela [13, 9, 2, 2, 36, 15] jogos [14, 10, 2, 2, 40, 18] — a tabela conta 13 jogos e as fontes trazem 14
+- tabela publicada x jogos — JOGO DESEMPATE / -: Palmeiras-PR tabela [12, 3, 5, 4, 19, 21] jogos [13, 3, 5, 5, 22, 25] — a tabela conta 12 jogos e as fontes trazem 13
 - tabela publicada x jogos — JOGO DESEMPATE / -: Espartano tabela [12, 2, 3, 7, 14, 35] jogos [11, 1, 3, 7, 14, 35] — a tabela conta 12 jogos e as fontes trazem 11
-- tabela publicada x jogos — JOGO DESEMPATE / -: Paraná SC tabela [12, 1, 3, 8, 13, 35] jogos [11, 1, 2, 8, 13, 35] — a tabela conta 12 jogos e as fontes trazem 11
-- tabela publicada x jogos — JOGO DESEMPATE / -: Rio Branco-PR tabela [12, 1, 2, 9, 11, 21] jogos [9, 1, 1, 7, 10, 20] — a tabela conta 12 jogos e as fontes trazem 9
+- tabela publicada x jogos — JOGO DESEMPATE / -: Rio Branco-PR tabela [12, 1, 2, 9, 11, 21] jogos [10, 1, 2, 7, 11, 21] — a tabela conta 12 jogos e as fontes trazem 10
 - tabela publicada x jogos — 2º Turno / LSP: Britânia tabela [10, 8, 0, 2, 29, 10] jogos [11, 8, 0, 3, 29, 11] — a tabela conta 10 jogos e as fontes trazem 11
 - tabela publicada x jogos — 2º Turno / LSP: América de Paranaguá tabela [10, 8, 0, 2, 17, 12] jogos [11, 9, 0, 2, 19, 12] — a tabela conta 10 jogos e as fontes trazem 11
 - tabela publicada x jogos — 2º Turno / LSP: Internacional-PR tabela [10, 6, 1, 3, 36, 14] jogos [9, 6, 1, 2, 37, 11] — a tabela conta 10 jogos e as fontes trazem 9
@@ -296,18 +294,18 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1923
 
-- tabela publicada x jogos — 1º Turno / -: Coritiba tabela [13, 7, 5, 1, 1, 16] jogos [4, 3, 1, 0, 12, 4] — a tabela conta 13 jogos e as fontes trazem 4
-- tabela publicada x jogos — 1º Turno / -: Água Verde tabela [7, 4, 2, 1, 14, 8] jogos [5, 3, 2, 0, 14, 6] — a tabela conta 7 jogos e as fontes trazem 5
+- tabela publicada x jogos — 1º Turno / -: Coritiba tabela [13, 7, 5, 1, 1, 16] jogos [6, 5, 1, 0, 14, 4] — a tabela conta 13 jogos e as fontes trazem 6
+- tabela publicada x jogos — 1º Turno / -: Água Verde tabela [7, 4, 2, 1, 14, 8] jogos [6, 3, 2, 1, 14, 8] — a tabela conta 7 jogos e as fontes trazem 6
 - tabela publicada x jogos — 1º Turno / -: Campo Alegre tabela [7, 2, 0, 5, 8, 29] jogos [6, 1, 0, 5, 8, 29] — a tabela conta 7 jogos e as fontes trazem 6
 - tabela publicada x jogos — 1º Turno / -: Internacional-PR tabela [7, 1, 0, 6, 5, 13] jogos [4, 1, 0, 3, 5, 13] — a tabela conta 7 jogos e as fontes trazem 4
-- tabela publicada x jogos — 1º Turno / -: Universal-PR tabela [7, 1, 0, 6, 9, 40] jogos [6, 0, 0, 6, 6, 38] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — 2º Turno / -: Água Verde tabela [10, 5, 3, 2, 24, 17] jogos [8, 4, 3, 1, 24, 15] — a tabela conta 10 jogos e as fontes trazem 8
-- tabela publicada x jogos — 2º Turno / -: Coritiba tabela [10, 5, 1, 4, 18, 16] jogos [7, 3, 1, 3, 14, 13] — a tabela conta 10 jogos e as fontes trazem 7
-- tabela publicada x jogos — 2º Turno / -: Água Verde tabela [10, 5, 3, 2, 24, 17] jogos [8, 4, 3, 1, 24, 15] — a tabela conta 10 jogos e as fontes trazem 8
-- tabela publicada x jogos — 2º Turno / -: Coritiba tabela [10, 5, 1, 4, 18, 16] jogos [7, 3, 1, 3, 14, 13] — a tabela conta 10 jogos e as fontes trazem 7
+- tabela publicada x jogos — 1º Turno / -: Universal-PR tabela [7, 1, 0, 6, 9, 40] jogos [7, 0, 0, 7, 6, 38] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / -: Água Verde tabela [10, 5, 3, 2, 24, 17] jogos [9, 4, 3, 2, 24, 17] — a tabela conta 10 jogos e as fontes trazem 9
+- tabela publicada x jogos — 2º Turno / -: Coritiba tabela [10, 5, 1, 4, 18, 16] jogos [9, 5, 1, 3, 16, 13] — a tabela conta 10 jogos e as fontes trazem 9
+- tabela publicada x jogos — 2º Turno / -: Água Verde tabela [10, 5, 3, 2, 24, 17] jogos [9, 4, 3, 2, 24, 17] — a tabela conta 10 jogos e as fontes trazem 9
+- tabela publicada x jogos — 2º Turno / -: Coritiba tabela [10, 5, 1, 4, 18, 16] jogos [9, 5, 1, 3, 16, 13] — a tabela conta 10 jogos e as fontes trazem 9
 - tabela publicada x jogos — 2º Turno / -: Campo Alegre tabela [7, 2, 0, 5, 8, 29] jogos [6, 1, 0, 5, 8, 29] — a tabela conta 7 jogos e as fontes trazem 6
 - tabela publicada x jogos — 2º Turno / -: Internacional-PR tabela [7, 1, 0, 6, 5, 13] jogos [4, 1, 0, 3, 5, 13] — a tabela conta 7 jogos e as fontes trazem 4
-- tabela publicada x jogos — 2º Turno / -: Universal-PR tabela [7, 1, 0, 6, 9, 40] jogos [6, 0, 0, 6, 6, 38] — a tabela conta 7 jogos e as fontes trazem 6
+- tabela publicada x jogos — 2º Turno / -: Universal-PR tabela [7, 1, 0, 6, 9, 40] jogos [7, 0, 0, 7, 6, 38] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Britânia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Campo Alegre
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coritiba
@@ -383,10 +381,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — 2º Turno / -: Athletico-PR tabela [12, 10, 2, 0, 48, 11] jogos [13, 11, 2, 0, 58, 12] — a tabela conta 12 jogos e as fontes trazem 13
 - tabela publicada x jogos — 2º Turno / -: Palestra Itália tabela [12, 10, 0, 2, 57, 13] jogos [11, 9, 0, 2, 57, 13] — a tabela conta 12 jogos e as fontes trazem 11
-- tabela publicada x jogos — 2º Turno / -: Coritiba tabela [12, 6, 1, 5, 56, 32] jogos [10, 4, 1, 5, 36, 31] — a tabela conta 12 jogos e as fontes trazem 10
 - tabela publicada x jogos — 2º Turno / -: Bangu-PR tabela [12, 2, 1, 9, 11, 42] jogos [10, 2, 1, 7, 11, 42] — a tabela conta 12 jogos e as fontes trazem 10
-- tabela publicada x jogos — 2º Turno / -: Aquidaban-PR tabela [7, 0, 2, 5, 4, 43] jogos [6, 0, 2, 4, 3, 33] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — 2º Turno / -: Paranaense tabela [7, 0, 1, 6, 3, 36] jogos [6, 0, 1, 5, 3, 26] — a tabela conta 7 jogos e as fontes trazem 6
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Aquidaban
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bangu
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Brasil
@@ -437,7 +432,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1932
 
-- tabela publicada x jogos — Fase única / -: Palestra Itália tabela [8, 6, 1, 1, 26, 11] jogos [5, 3, 1, 1, 19, 8] — a tabela conta 8 jogos e as fontes trazem 5
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Britânia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coritiba
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Elite
@@ -818,36 +812,25 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1959
 
-- tabela publicada x jogos — Fase única / Southern Group: Coritiba tabela [20, 14, 5, 1, 59, 31] jogos [19, 13, 5, 1, 55, 29] — a tabela conta 20 jogos e as fontes trazem 19
-- tabela publicada x jogos — Fase única / Southern Group: Caramuru tabela [20, 13, 2, 5, 42, 25] jogos [19, 12, 2, 5, 38, 22] — a tabela conta 20 jogos e as fontes trazem 19
-- tabela publicada x jogos — Fase única / Southern Group: Guarani-PR tabela [20, 11, 4, 5, 46, 34] jogos [19, 10, 4, 5, 44, 33] — a tabela conta 20 jogos e as fontes trazem 19
-- tabela publicada x jogos — Fase única / Southern Group: Ferroviário-PR tabela [20, 10, 5, 5, 48, 36] jogos [19, 10, 5, 4, 47, 34] — a tabela conta 20 jogos e as fontes trazem 19
-- tabela publicada x jogos — Fase única / Southern Group: Athletico-PR tabela [20, 8, 5, 7, 43, 35] jogos [19, 8, 5, 6, 41, 31] — a tabela conta 20 jogos e as fontes trazem 19
-- tabela publicada x jogos — Fase única / Southern Group: Operário-PR tabela [20, 9, 2, 9, 58, 42] jogos [19, 9, 2, 8, 54, 38] — a tabela conta 20 jogos e as fontes trazem 19
+- tabela publicada x jogos — Fase única / Southern Group: Operário-PR tabela [20, 9, 2, 9, 58, 42] jogos [20, 9, 2, 9, 57, 42] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / Southern Group: Rio Branco-PR tabela [20, 8, 2, 10, 33, 41] jogos [20, 8, 2, 10, 33, 40] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Ferroviário-PR tabela [6, 4, 2, 0, 18, 5] jogos [8, 4, 2, 2, 20, 9] — a tabela conta 6 jogos e as fontes trazem 8
 - tabela publicada x jogos — Fase final / -: Coritiba tabela [6, 4, 1, 1, 22, 7] jogos [10, 8, 1, 1, 31, 10] — a tabela conta 6 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / Northern Group: Londrina tabela [7, 5, 1, 1, 22, 5] jogos [10, 8, 2, 0, 31, 7] — a tabela conta 7 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / Northern Group: Arapongas FC tabela [7, 5, 1, 1, 13, 7] jogos [12, 7, 2, 3, 21, 13] — a tabela conta 7 jogos e as fontes trazem 12
-- tabela publicada x jogos — Fase final / Northern Group: Mandaguari tabela [7, 4, 1, 2, 16, 10] jogos [10, 4, 1, 5, 18, 21] — a tabela conta 7 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / Northern Group: Nacional-PR tabela [7, 1, 6, 0, 9, 8] jogos [10, 4, 5, 1, 21, 10] — a tabela conta 7 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / Northern Group: Portuguesa Londrinense tabela [7, 2, 1, 4, 12, 15] jogos [11, 2, 4, 5, 19, 26] — a tabela conta 7 jogos e as fontes trazem 11
-- tabela publicada x jogos — Fase final / Northern Group: Comercial-PR tabela [7, 2, 1, 4, 7, 11] jogos [9, 1, 2, 6, 11, 24] — a tabela conta 7 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / Northern Group: Astorga tabela [7, 1, 1, 5, 6, 14] jogos [12, 1, 3, 8, 13, 32] — a tabela conta 7 jogos e as fontes trazem 12
-- tabela publicada x jogos — Fase final / Northern Group: Londrina tabela [7, 6, 1, 0, 22, 5] jogos [10, 8, 2, 0, 31, 7] — a tabela conta 7 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / Northern Group: Mandaguari tabela [7, 4, 1, 2, 12, 11] jogos [10, 4, 1, 5, 18, 21] — a tabela conta 7 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / Northern Group: Arapongas FC tabela [7, 3, 2, 2, 7, 6] jogos [12, 7, 2, 3, 21, 13] — a tabela conta 7 jogos e as fontes trazem 12
-- tabela publicada x jogos — Fase final / Northern Group: Nacional-PR tabela [7, 3, 2, 2, 17, 8] jogos [10, 4, 5, 1, 21, 10] — a tabela conta 7 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / Northern Group: Portuguesa Londrinense tabela [7, 1, 3, 3, 10, 15] jogos [11, 2, 4, 5, 19, 26] — a tabela conta 7 jogos e as fontes trazem 11
-- tabela publicada x jogos — Fase final / Northern Group: Comercial-PR tabela [7, 1, 3, 3, 9, 15] jogos [9, 1, 2, 6, 11, 24] — a tabela conta 7 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / Northern Group: Astorga tabela [7, 0, 2, 5, 5, 18] jogos [12, 1, 3, 8, 13, 32] — a tabela conta 7 jogos e as fontes trazem 12
-- tabela publicada x jogos — Fase final / Northern Group: Londrina tabela [14, 11, 2, 1, 44, 10] jogos [10, 8, 2, 0, 31, 7] — a tabela conta 14 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / Northern Group: Arapongas FC tabela [14, 8, 3, 3, 20, 13] jogos [12, 7, 2, 3, 21, 13] — a tabela conta 14 jogos e as fontes trazem 12
-- tabela publicada x jogos — Fase final / Northern Group: Mandaguari tabela [14, 8, 2, 4, 28, 21] jogos [10, 4, 1, 5, 18, 21] — a tabela conta 14 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / Northern Group: Nacional-PR tabela [14, 4, 8, 2, 26, 16] jogos [10, 4, 5, 1, 21, 10] — a tabela conta 14 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / Northern Group: Portuguesa Londrinense tabela [14, 3, 4, 7, 22, 30] jogos [11, 2, 4, 5, 19, 26] — a tabela conta 14 jogos e as fontes trazem 11
-- tabela publicada x jogos — Fase final / Northern Group: Comercial-PR tabela [14, 3, 4, 7, 16, 26] jogos [9, 1, 2, 6, 11, 24] — a tabela conta 14 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase final / Northern Group: Astorga tabela [14, 1, 3, 10, 11, 32] jogos [12, 1, 3, 8, 13, 32] — a tabela conta 14 jogos e as fontes trazem 12
+- tabela publicada x jogos — Fase final / Northern Group: Mandaguari tabela [7, 4, 1, 2, 16, 10] jogos [7, 3, 1, 3, 13, 13] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / Northern Group: Nacional-PR tabela [7, 1, 6, 0, 9, 8] jogos [7, 2, 5, 0, 7, 6] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / Northern Group: Londrina tabela [7, 6, 1, 0, 22, 5] jogos [14, 11, 2, 1, 44, 11] — a tabela conta 7 jogos e as fontes trazem 14
+- tabela publicada x jogos — Fase final / Northern Group: Mandaguari tabela [7, 4, 1, 2, 12, 11] jogos [14, 7, 2, 5, 25, 24] — a tabela conta 7 jogos e as fontes trazem 14
+- tabela publicada x jogos — Fase final / Northern Group: Arapongas FC tabela [7, 3, 2, 2, 7, 6] jogos [14, 9, 2, 3, 24, 14] — a tabela conta 7 jogos e as fontes trazem 14
+- tabela publicada x jogos — Fase final / Northern Group: Nacional-PR tabela [7, 3, 2, 2, 17, 8] jogos [14, 5, 7, 2, 24, 14] — a tabela conta 7 jogos e as fontes trazem 14
+- tabela publicada x jogos — Fase final / Northern Group: Portuguesa Londrinense tabela [7, 1, 3, 3, 10, 15] jogos [14, 3, 4, 7, 22, 30] — a tabela conta 7 jogos e as fontes trazem 14
+- tabela publicada x jogos — Fase final / Northern Group: Comercial-PR tabela [7, 1, 3, 3, 9, 15] jogos [14, 3, 3, 8, 16, 27] — a tabela conta 7 jogos e as fontes trazem 14
+- tabela publicada x jogos — Fase final / Northern Group: Astorga tabela [7, 0, 2, 5, 5, 18] jogos [14, 1, 3, 10, 13, 35] — a tabela conta 7 jogos e as fontes trazem 14
+- tabela publicada x jogos — Fase final / Northern Group: Londrina tabela [14, 11, 2, 1, 44, 10] jogos [14, 11, 2, 1, 44, 11] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / Northern Group: Arapongas FC tabela [14, 8, 3, 3, 20, 13] jogos [14, 9, 2, 3, 24, 14] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / Northern Group: Mandaguari tabela [14, 8, 2, 4, 28, 21] jogos [14, 7, 2, 5, 25, 24] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / Northern Group: Nacional-PR tabela [14, 4, 8, 2, 26, 16] jogos [14, 5, 7, 2, 24, 14] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / Northern Group: Comercial-PR tabela [14, 3, 4, 7, 16, 26] jogos [14, 3, 3, 8, 16, 27] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / Northern Group: Astorga tabela [14, 1, 3, 10, 11, 32] jogos [14, 1, 3, 10, 13, 35] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Astorga
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bloco Morgenau
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Britânia
@@ -874,26 +857,26 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1960
 
-- tabela publicada x jogos — 3º Turno / -: Coritiba tabela [7, 4, 2, 1, 18, 7] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — 3º Turno / -: Ferroviário-PR tabela [7, 4, 1, 2, 15, 8] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — 3º Turno / -: Operário-PR tabela [7, 3, 2, 2, 15, 9] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — 3º Turno / -: Água Verde tabela [7, 3, 2, 2, 9, 8] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — 3º Turno / -: Rio Branco-PR tabela [7, 3, 1, 3, 16, 15] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — 3º Turno / -: Iraty tabela [7, 3, 1, 3, 11, 23] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — 3º Turno / -: Athletico-PR tabela [7, 2, 1, 4, 12, 16] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — 3º Turno / -: Guarani-PR tabela [7, 0, 2, 5, 9, 19] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
+- tabela publicada x jogos — 3º Turno / -: Coritiba tabela [7, 4, 2, 1, 18, 7] jogos [32, 21, 7, 4, 96, 36] — a tabela conta 7 jogos e as fontes trazem 32
+- tabela publicada x jogos — 3º Turno / -: Ferroviário-PR tabela [7, 4, 1, 2, 15, 8] jogos [31, 13, 4, 14, 54, 50] — a tabela conta 7 jogos e as fontes trazem 31
+- tabela publicada x jogos — 3º Turno / -: Operário-PR tabela [7, 3, 2, 2, 15, 9] jogos [29, 10, 10, 9, 53, 43] — a tabela conta 7 jogos e as fontes trazem 29
+- tabela publicada x jogos — 3º Turno / -: Água Verde tabela [7, 3, 2, 2, 9, 8] jogos [31, 15, 12, 4, 57, 32] — a tabela conta 7 jogos e as fontes trazem 31
+- tabela publicada x jogos — 3º Turno / -: Rio Branco-PR tabela [7, 3, 1, 3, 16, 15] jogos [29, 12, 8, 9, 55, 43] — a tabela conta 7 jogos e as fontes trazem 29
+- tabela publicada x jogos — 3º Turno / -: Iraty tabela [7, 3, 1, 3, 11, 23] jogos [29, 12, 5, 12, 44, 60] — a tabela conta 7 jogos e as fontes trazem 29
+- tabela publicada x jogos — 3º Turno / -: Athletico-PR tabela [7, 2, 1, 4, 12, 16] jogos [29, 13, 6, 10, 54, 42] — a tabela conta 7 jogos e as fontes trazem 29
+- tabela publicada x jogos — 3º Turno / -: Guarani-PR tabela [7, 0, 2, 5, 9, 19] jogos [31, 16, 4, 11, 66, 53] — a tabela conta 7 jogos e as fontes trazem 31
 - tabela publicada x jogos — CLASSIFICAÇÃO DOS DOIS TURNOS / -: Gera tabela [22, 7, 6, 9, 28, 37] jogos [20, 6, 6, 8, 26, 35] — a tabela conta 22 jogos e as fontes trazem 20
 - tabela publicada x jogos — CLASSIFICAÇÃO DOS DOIS TURNOS / -: Paranavaí tabela [22, 7, 5, 10, 45, 42] jogos [21, 7, 5, 9, 45, 41] — a tabela conta 22 jogos e as fontes trazem 21
-- tabela publicada x jogos — 3º Turno / -: Mandaguari tabela [5, 2, 3, 0, 7, 4] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — 3º Turno / -: Nacional-PR tabela [5, 2, 3, 0, 9, 7] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — 3º Turno / -: Paranavaí tabela [5, 2, 3, 0, 11, 8] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — 3º Turno / -: Arapongas FC tabela [5, 2, 1, 2, 9, 7] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — 3º Turno / -: Comercial-PR tabela [5, 1, 2, 2, 8, 10] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — 3º Turno / -: Londrina tabela [5, 0, 0, 5, 2, 10] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Final / -: Mandaguari tabela [34, 16, 14, 4, 78, 32] jogos [32, 15, 13, 4, 72, 29] — a tabela conta 34 jogos e as fontes trazem 32
+- tabela publicada x jogos — 3º Turno / -: Mandaguari tabela [5, 2, 3, 0, 7, 4] jogos [35, 15, 14, 6, 73, 36] — a tabela conta 5 jogos e as fontes trazem 35
+- tabela publicada x jogos — 3º Turno / -: Nacional-PR tabela [5, 2, 3, 0, 9, 7] jogos [29, 14, 10, 5, 64, 38] — a tabela conta 5 jogos e as fontes trazem 29
+- tabela publicada x jogos — 3º Turno / -: Paranavaí tabela [5, 2, 3, 0, 11, 8] jogos [28, 9, 9, 10, 58, 54] — a tabela conta 5 jogos e as fontes trazem 28
+- tabela publicada x jogos — 3º Turno / -: Arapongas FC tabela [5, 2, 1, 2, 9, 7] jogos [27, 15, 3, 9, 47, 23] — a tabela conta 5 jogos e as fontes trazem 27
+- tabela publicada x jogos — 3º Turno / -: Comercial-PR tabela [5, 1, 2, 2, 8, 10] jogos [30, 16, 8, 6, 60, 34] — a tabela conta 5 jogos e as fontes trazem 30
+- tabela publicada x jogos — 3º Turno / -: Londrina tabela [5, 0, 0, 5, 2, 10] jogos [27, 15, 3, 9, 50, 30] — a tabela conta 5 jogos e as fontes trazem 27
+- tabela publicada x jogos — Final / -: Mandaguari tabela [34, 16, 14, 4, 78, 32] jogos [35, 15, 14, 6, 73, 36] — a tabela conta 34 jogos e as fontes trazem 35
 - tabela publicada x jogos — Final / -: Comercial-PR tabela [32, 17, 8, 7, 63, 37] jogos [30, 16, 8, 6, 60, 34] — a tabela conta 32 jogos e as fontes trazem 30
-- tabela publicada x jogos — Final / -: Nacional-PR tabela [31, 13, 13, 5, 69, 43] jogos [28, 13, 10, 5, 64, 38] — a tabela conta 31 jogos e as fontes trazem 28
-- tabela publicada x jogos — Final / -: Londrina tabela [29, 16, 4, 9, 55, 35] jogos [26, 15, 3, 8, 50, 30] — a tabela conta 29 jogos e as fontes trazem 26
+- tabela publicada x jogos — Final / -: Nacional-PR tabela [31, 13, 13, 5, 69, 43] jogos [29, 14, 10, 5, 64, 38] — a tabela conta 31 jogos e as fontes trazem 29
+- tabela publicada x jogos — Final / -: Londrina tabela [29, 16, 4, 9, 55, 35] jogos [27, 15, 3, 9, 50, 30] — a tabela conta 29 jogos e as fontes trazem 27
 - tabela publicada x jogos — Final / -: Paranavaí tabela [33, 10, 11, 12, 66, 64] jogos [28, 9, 9, 10, 58, 54] — a tabela conta 33 jogos e as fontes trazem 28
 - tabela publicada x jogos — Final / -: Gera tabela [24, 7, 7, 10, 32, 43] jogos [20, 6, 6, 8, 26, 35] — a tabela conta 24 jogos e as fontes trazem 20
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Apucarana
@@ -942,9 +925,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — duas primeiras partidas da decisão / -: Iraty tabela [28, 16, 4, 8, 47, 34] jogos [28, 15, 4, 9, 47, 34] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — duas primeiras partidas da decisão / -: Seleto tabela [28, 7, 6, 15, 37, 55] jogos [28, 7, 6, 15, 36, 54] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — duas primeiras partidas da decisão / -: Palestra Itália tabela [27, 3, 2, 22, 25, 71] jogos [27, 4, 2, 21, 25, 71] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE - 1º: Mandaguari tabela [13, 7, 6, 0, 20, 7] jogos [10, 4, 6, 0, 14, 6] — a tabela conta 13 jogos e as fontes trazem 10
+- tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE - 1º: Mandaguari tabela [13, 7, 6, 0, 20, 7] jogos [11, 5, 6, 0, 17, 6] — a tabela conta 13 jogos e as fontes trazem 11
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE - 1º: Paranavaí tabela [13, 7, 2, 4, 19, 12] jogos [11, 7, 2, 2, 18, 9] — a tabela conta 13 jogos e as fontes trazem 11
-- tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE - 1º: Nacional-PR tabela [11, 5, 2, 4, 15, 13] jogos [10, 5, 2, 3, 15, 10] — a tabela conta 11 jogos e as fontes trazem 10
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE - 2º: Comercial-PR tabela [10, 8, 2, 0, 18, 2] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE - 2º: Mandaguari tabela [10, 5, 4, 1, 14, 10] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE - 2º: Arapongas FC tabela [10, 5, 2, 3, 20, 13] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
@@ -957,9 +939,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE - 2º: Apucarana tabela [10, 2, 1, 7, 9, 20] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE - 2º: Nova Esperança tabela [10, 1, 2, 7, 5, 17] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE - FINAL: Comercial-PR tabela [21, 14, 5, 2, 43, 20] jogos [24, 16, 6, 2, 47, 22] — a tabela conta 21 jogos e as fontes trazem 24
-- tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE - FINAL: Mandaguari tabela [21, 10, 10, 1, 31, 16] jogos [25, 11, 11, 3, 33, 21] — a tabela conta 21 jogos e as fontes trazem 25
+- tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE - FINAL: Mandaguari tabela [21, 10, 10, 1, 31, 16] jogos [26, 12, 11, 3, 36, 21] — a tabela conta 21 jogos e as fontes trazem 26
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE - FINAL: Paranavaí tabela [21, 10, 6, 5, 30, 23] jogos [23, 10, 6, 7, 31, 26] — a tabela conta 21 jogos e as fontes trazem 23
-- tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE - FINAL: Nacional-PR tabela [21, 10, 4, 7, 30, 26] jogos [20, 9, 4, 7, 30, 23] — a tabela conta 21 jogos e as fontes trazem 20
+- tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE - FINAL: Nacional-PR tabela [21, 10, 4, 7, 30, 26] jogos [21, 9, 4, 8, 30, 26] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE - FINAL: Arapongas FC tabela [21, 9, 6, 6, 33, 28] jogos [21, 10, 6, 5, 33, 28] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE VELHO - 2º: Jacarezinho tabela [9, 8, 0, 1, 24, 7] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE VELHO - 2º: Santa Mariana tabela [9, 5, 1, 3, 29, 15] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
@@ -973,9 +955,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE VELHO - 2º: Cambaraense tabela [9, 0, 0, 9, 17, 43] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE VELHO - 2º: Pindorama-PR tabela [18, 7, 5, 6, 40, 44] jogos [18, 6, 6, 6, 40, 44] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — duas primeiras partidas da decisão / ZONA NORTE VELHO - 2º: Cambaraense tabela [18, 1, 3, 14, 26, 61] jogos [18, 1, 4, 13, 26, 61] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Mandaguari tabela [26, 12, 11, 3, 36, 21] jogos [25, 11, 11, 3, 33, 21] — a tabela conta 26 jogos e as fontes trazem 25
 - tabela publicada x jogos — Fase final / -: Iraty tabela [28, 16, 4, 8, 47, 34] jogos [28, 15, 4, 9, 47, 34] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Nacional-PR tabela [21, 10, 4, 7, 30, 26] jogos [20, 9, 4, 7, 30, 23] — a tabela conta 21 jogos e as fontes trazem 20
+- tabela publicada x jogos — Fase final / -: Nacional-PR tabela [21, 10, 4, 7, 30, 26] jogos [21, 9, 4, 8, 30, 26] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Arapongas FC tabela [21, 9, 6, 6, 33, 28] jogos [21, 10, 6, 5, 33, 28] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Pindorama-PR tabela [18, 7, 5, 6, 40, 44] jogos [18, 6, 6, 6, 40, 44] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Seleto tabela [28, 7, 6, 15, 37, 55] jogos [28, 7, 6, 15, 36, 54] — há jogo do clube sem conferência no ogol
@@ -1037,46 +1018,39 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Fase única / ZONA SUL - FINAL: Coritiba tabela [28, 19, 6, 3, 72, 34] jogos [31, 21, 6, 4, 76, 39] — a tabela conta 28 jogos e as fontes trazem 31
 - tabela publicada x jogos — Fase única / ZONA SUL - FINAL: Ferroviário-PR tabela [28, 16, 7, 5, 57, 28] jogos [31, 17, 7, 7, 62, 32] — a tabela conta 28 jogos e as fontes trazem 31
-- tabela publicada x jogos — Fase única / ZONA NORTE - 1º Turno: Paranavaí tabela [11, 6, 3, 2, 23, 10] jogos [10, 6, 3, 1, 22, 10] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase única / ZONA NORTE - 1º Turno: Nova Esperança tabela [11, 4, 0, 7, 17, 27] jogos [10, 3, 0, 7, 17, 26] — a tabela conta 11 jogos e as fontes trazem 10
+- tabela publicada x jogos — Fase única / ZONA NORTE - 1º Turno: Paranavaí tabela [11, 6, 3, 2, 23, 10] jogos [11, 6, 3, 2, 22, 10] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / ZONA NORTE - 1º Turno: Nova Esperança tabela [11, 4, 0, 7, 17, 27] jogos [11, 4, 0, 7, 17, 26] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / ZONA NORTE - 2º Turno: Mandaguari tabela [11, 6, 2, 3, 20, 11] jogos [10, 5, 2, 3, 19, 11] — a tabela conta 11 jogos e as fontes trazem 10
 - tabela publicada x jogos — Fase única / ZONA NORTE - 2º Turno: Grêmio Maringá tabela [11, 6, 1, 4, 21, 17] jogos [10, 5, 1, 4, 20, 17] — a tabela conta 11 jogos e as fontes trazem 10
 - tabela publicada x jogos — Fase única / ZONA NORTE - 2º Turno: Comercial-PR tabela [11, 3, 4, 4, 9, 11] jogos [10, 2, 4, 4, 8, 11] — a tabela conta 11 jogos e as fontes trazem 10
 - tabela publicada x jogos — Fase única / ZONA NORTE - 2º Turno: Paranavaí tabela [11, 5, 0, 6, 20, 20] jogos [10, 4, 0, 6, 19, 20] — a tabela conta 11 jogos e as fontes trazem 10
 - tabela publicada x jogos — Fase única / ZONA NORTE - 2º Turno: Cambé tabela [11, 3, 1, 7, 14, 26] jogos [10, 2, 1, 7, 13, 26] — a tabela conta 11 jogos e as fontes trazem 10
 - tabela publicada x jogos — Fase única / ZONA NORTE - 2º Turno: Astorga tabela [11, 0, 0, 11, 4, 23] jogos [6, 0, 0, 6, 4, 18] — a tabela conta 11 jogos e as fontes trazem 6
-- tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Londrina tabela [26, 17, 6, 3, 52, 27] jogos [25, 16, 6, 3, 50, 26] — a tabela conta 26 jogos e as fontes trazem 25
-- tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Apucarana tabela [26, 13, 8, 5, 54, 40] jogos [25, 13, 8, 4, 53, 38] — a tabela conta 26 jogos e as fontes trazem 25
 - tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Mandaguari tabela [22, 10, 7, 5, 38, 23] jogos [21, 9, 7, 5, 37, 23] — a tabela conta 22 jogos e as fontes trazem 21
-- tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Paranavaí tabela [22, 11, 3, 8, 43, 30] jogos [20, 10, 3, 7, 41, 30] — a tabela conta 22 jogos e as fontes trazem 20
+- tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Paranavaí tabela [22, 11, 3, 8, 43, 30] jogos [21, 10, 3, 8, 41, 30] — a tabela conta 22 jogos e as fontes trazem 21
 - tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Comercial-PR tabela [22, 9, 7, 6, 27, 20] jogos [21, 8, 7, 6, 26, 20] — a tabela conta 22 jogos e as fontes trazem 21
 - tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Grêmio Maringá tabela [22, 9, 5, 8, 43, 39] jogos [21, 8, 5, 8, 42, 39] — a tabela conta 22 jogos e as fontes trazem 21
 - tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Cambé tabela [22, 7, 5, 10, 31, 43] jogos [21, 6, 5, 10, 30, 43] — a tabela conta 22 jogos e as fontes trazem 21
-- tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Nova Esperança tabela [22, 5, 3, 14, 30, 48] jogos [21, 4, 3, 14, 30, 47] — a tabela conta 22 jogos e as fontes trazem 21
+- tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Nova Esperança tabela [22, 5, 3, 14, 30, 48] jogos [22, 5, 3, 14, 30, 47] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Astorga tabela [22, 1, 3, 18, 15, 51] jogos [17, 1, 3, 13, 15, 46] — a tabela conta 22 jogos e as fontes trazem 17
 - tabela publicada x jogos — Fase única / ZONA NORTE VELHO - 1º Turno: Santa Mariana tabela [10, 6, 1, 3, 16, 12] jogos [9, 5, 1, 3, 16, 12] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase única / ZONA NORTE VELHO - 1º Turno: Araucária tabela [10, 1, 2, 7, 8, 18] jogos [8, 0, 2, 6, 8, 18] — a tabela conta 10 jogos e as fontes trazem 8
-- tabela publicada x jogos — Fase única / ZONA NORTE VELHO - 1º Turno: Pindorama-PR tabela [10, 2, 0, 8, 8, 24] jogos [9, 2, 0, 7, 8, 24] — a tabela conta 10 jogos e as fontes trazem 9
+- tabela publicada x jogos — Fase única / ZONA NORTE VELHO - 1º Turno: Araucária tabela [10, 1, 2, 7, 8, 18] jogos [9, 1, 2, 6, 8, 18] — a tabela conta 10 jogos e as fontes trazem 9
 - tabela publicada x jogos — Fase única / ZONA NORTE VELHO - 2º Turno: Ribeirão Claro tabela [9, 5, 2, 2, 19, 10] jogos [8, 4, 2, 2, 18, 10] — a tabela conta 9 jogos e as fontes trazem 8
 - tabela publicada x jogos — Fase única / ZONA NORTE VELHO - 2º Turno: Tavorense tabela [9, 4, 1, 4, 12, 12] jogos [8, 4, 1, 3, 12, 11] — a tabela conta 9 jogos e as fontes trazem 8
 - tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Santa Mariana tabela [21, 13, 2, 6, 38, 27] jogos [20, 12, 2, 6, 38, 27] — a tabela conta 21 jogos e as fontes trazem 20
 - tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Ribeirão Claro tabela [19, 7, 4, 8, 32, 37] jogos [18, 6, 4, 8, 31, 37] — a tabela conta 19 jogos e as fontes trazem 18
 - tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Tavorense tabela [19, 7, 3, 9, 31, 34] jogos [18, 7, 3, 8, 31, 33] — a tabela conta 19 jogos e as fontes trazem 18
-- tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Araucária tabela [19, 3, 2, 14, 16, 45] jogos [17, 2, 2, 13, 16, 45] — a tabela conta 19 jogos e as fontes trazem 17
-- tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Pindorama-PR tabela [18, 3, 1, 14, 11, 43] jogos [17, 3, 1, 13, 11, 43] — a tabela conta 18 jogos e as fontes trazem 17
-- tabela publicada x jogos — Fase final / -: Londrina tabela [30, 20, 7, 3, 67, 35] jogos [29, 19, 7, 3, 65, 34] — a tabela conta 30 jogos e as fontes trazem 29
+- tabela publicada x jogos — Fase única / ZONA NORTE - FINAL: Araucária tabela [19, 3, 2, 14, 16, 45] jogos [18, 3, 2, 13, 16, 45] — a tabela conta 19 jogos e as fontes trazem 18
 - tabela publicada x jogos — Fase final / -: Santa Mariana tabela [21, 13, 2, 6, 38, 27] jogos [20, 12, 2, 6, 38, 27] — a tabela conta 21 jogos e as fontes trazem 20
-- tabela publicada x jogos — Fase final / -: Apucarana tabela [26, 13, 8, 5, 54, 40] jogos [25, 13, 8, 4, 53, 38] — a tabela conta 26 jogos e as fontes trazem 25
 - tabela publicada x jogos — Fase final / -: Mandaguari tabela [22, 10, 7, 5, 38, 23] jogos [21, 9, 7, 5, 37, 23] — a tabela conta 22 jogos e as fontes trazem 21
-- tabela publicada x jogos — Fase final / -: Paranavaí tabela [22, 11, 3, 8, 43, 30] jogos [20, 10, 3, 7, 41, 30] — a tabela conta 22 jogos e as fontes trazem 20
+- tabela publicada x jogos — Fase final / -: Paranavaí tabela [22, 11, 3, 8, 43, 30] jogos [21, 10, 3, 8, 41, 30] — a tabela conta 22 jogos e as fontes trazem 21
 - tabela publicada x jogos — Fase final / -: Comercial-PR tabela [22, 9, 7, 6, 27, 20] jogos [21, 8, 7, 6, 26, 20] — a tabela conta 22 jogos e as fontes trazem 21
 - tabela publicada x jogos — Fase final / -: Grêmio Maringá tabela [22, 9, 5, 8, 43, 39] jogos [21, 8, 5, 8, 42, 39] — a tabela conta 22 jogos e as fontes trazem 21
 - tabela publicada x jogos — Fase final / -: Ribeirão Claro tabela [19, 7, 4, 8, 32, 37] jogos [18, 6, 4, 8, 31, 37] — a tabela conta 19 jogos e as fontes trazem 18
 - tabela publicada x jogos — Fase final / -: Tavorense tabela [19, 7, 3, 9, 31, 34] jogos [18, 7, 3, 8, 31, 33] — a tabela conta 19 jogos e as fontes trazem 18
 - tabela publicada x jogos — Fase final / -: Cambé tabela [22, 7, 5, 10, 31, 43] jogos [21, 6, 5, 10, 30, 43] — a tabela conta 22 jogos e as fontes trazem 21
-- tabela publicada x jogos — Fase final / -: Nova Esperança tabela [22, 5, 3, 14, 30, 48] jogos [21, 4, 3, 14, 30, 47] — a tabela conta 22 jogos e as fontes trazem 21
-- tabela publicada x jogos — Fase final / -: Araucária tabela [19, 3, 2, 14, 16, 45] jogos [17, 2, 2, 13, 16, 45] — a tabela conta 19 jogos e as fontes trazem 17
-- tabela publicada x jogos — Fase final / -: Pindorama-PR tabela [18, 3, 1, 14, 11, 43] jogos [17, 3, 1, 13, 11, 43] — a tabela conta 18 jogos e as fontes trazem 17
+- tabela publicada x jogos — Fase final / -: Nova Esperança tabela [22, 5, 3, 14, 30, 48] jogos [22, 5, 3, 14, 30, 47] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Araucária tabela [19, 3, 2, 14, 16, 45] jogos [18, 3, 2, 13, 16, 45] — a tabela conta 19 jogos e as fontes trazem 18
 - tabela publicada x jogos — Fase final / -: Astorga tabela [22, 1, 3, 18, 15, 51] jogos [17, 1, 3, 13, 15, 46] — a tabela conta 22 jogos e as fontes trazem 17
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Apucarana
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Araucária
@@ -1141,15 +1115,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / Norte Velho: Cambará tabela [10, 9, 0, 1, 20, 7] jogos [8, 7, 0, 1, 20, 7] — a tabela conta 10 jogos e as fontes trazem 8
 - tabela publicada x jogos — 2º Turno / Norte Velho: Santa Mariana tabela [9, 4, 1, 4, 14, 9] jogos [7, 4, 1, 2, 14, 9] — a tabela conta 9 jogos e as fontes trazem 7
 - tabela publicada x jogos — 1º Turno / Norte Novo: Paranavaí tabela [9, 2, 4, 3, 12, 15] jogos [10, 2, 4, 4, 12, 19] — a tabela conta 9 jogos e as fontes trazem 10
-- tabela publicada x jogos — 2º Turno / Norte Novo: Arapongas FC tabela [10, 5, 3, 2, 19, 9] jogos [9, 5, 2, 2, 19, 9] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno / Norte Novo: Independente-PR tabela [10, 2, 4, 4, 12, 19] jogos [9, 2, 3, 4, 12, 19] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno / Norte Novo: Mandaguari tabela [10, 2, 3, 5, 9, 15] jogos [9, 2, 2, 5, 9, 15] — a tabela conta 10 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno / Norte Novo: Comercial-PR tabela [10, 0, 5, 5, 5, 12] jogos [7, 0, 2, 5, 5, 12] — a tabela conta 10 jogos e as fontes trazem 7
-- tabela publicada x jogos — 2º Turno / Norte Novo: Arapongas FC tabela [20, 8, 5, 7, 29, 23] jogos [19, 8, 4, 7, 29, 23] — a tabela conta 20 jogos e as fontes trazem 19
+- tabela publicada x jogos — 2º Turno / Norte Novo: Arapongas FC tabela [10, 5, 3, 2, 19, 9] jogos [10, 6, 2, 2, 19, 9] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / Norte Novo: Independente-PR tabela [10, 2, 4, 4, 12, 19] jogos [10, 3, 3, 4, 12, 19] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / Norte Novo: Mandaguari tabela [10, 2, 3, 5, 9, 15] jogos [10, 3, 2, 5, 9, 15] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / Norte Novo: Comercial-PR tabela [10, 0, 5, 5, 5, 12] jogos [10, 0, 2, 8, 5, 12] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / Norte Novo: Arapongas FC tabela [20, 8, 5, 7, 29, 23] jogos [20, 9, 4, 7, 29, 23] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / Norte Novo: Paranavaí tabela [19, 6, 7, 6, 27, 24] jogos [20, 6, 7, 7, 27, 28] — a tabela conta 19 jogos e as fontes trazem 20
-- tabela publicada x jogos — 2º Turno / Norte Novo: Mandaguari tabela [20, 7, 5, 8, 24, 26] jogos [19, 7, 4, 8, 24, 26] — a tabela conta 20 jogos e as fontes trazem 19
-- tabela publicada x jogos — 2º Turno / Norte Novo: Comercial-PR tabela [20, 4, 9, 7, 17, 24] jogos [17, 4, 6, 7, 17, 24] — a tabela conta 20 jogos e as fontes trazem 17
-- tabela publicada x jogos — 2º Turno / Norte Novo: Independente-PR tabela [20, 3, 7, 10, 27, 42] jogos [19, 3, 6, 10, 27, 42] — a tabela conta 20 jogos e as fontes trazem 19
+- tabela publicada x jogos — 2º Turno / Norte Novo: Mandaguari tabela [20, 7, 5, 8, 24, 26] jogos [20, 8, 4, 8, 24, 26] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / Norte Novo: Comercial-PR tabela [20, 4, 9, 7, 17, 24] jogos [20, 4, 6, 10, 17, 24] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / Norte Novo: Independente-PR tabela [20, 3, 7, 10, 27, 42] jogos [20, 4, 6, 10, 27, 42] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / Zona Sul: Água Verde tabela [14, 9, 2, 3, 40, 21] jogos [14, 8, 2, 4, 37, 24] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / Zona Sul: Rio Branco-PR tabela [14, 8, 3, 3, 34, 21] jogos [14, 8, 3, 3, 32, 21] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / Zona Sul: Coritiba tabela [13, 7, 1, 5, 26, 21] jogos [13, 7, 1, 5, 26, 19] — há jogo do clube sem conferência no ogol
@@ -1211,47 +1185,48 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1964
 
-- tabela publicada x jogos — Primeira fase / -: Água Verde tabela [9, 4, 3, 2, 18, 12] jogos [8, 4, 3, 1, 17, 10] — a tabela conta 9 jogos e as fontes trazem 8
-- tabela publicada x jogos — Primeira fase / -: Primavera-PR tabela [9, 3, 3, 3, 16, 18] jogos [8, 3, 2, 3, 14, 16] — a tabela conta 9 jogos e as fontes trazem 8
-- tabela publicada x jogos — Primeira fase / -: Seleto tabela [9, 3, 5, 1, 12, 7] jogos [8, 2, 5, 1, 10, 6] — a tabela conta 9 jogos e as fontes trazem 8
-- tabela publicada x jogos — Primeira fase / -: Palestra Itália tabela [9, 2, 2, 5, 11, 19] jogos [8, 2, 1, 5, 9, 17] — a tabela conta 9 jogos e as fontes trazem 8
-- tabela publicada x jogos — Primeira fase / -: Iraty tabela [8, 5, 0, 3, 12, 13] jogos [7, 4, 0, 3, 10, 12] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — Primeira fase / -: Caramuru tabela [8, 2, 0, 6, 7, 16] jogos [7, 2, 0, 5, 6, 14] — a tabela conta 8 jogos e as fontes trazem 7
+- tabela publicada x jogos — Primeira fase / -: Água Verde tabela [9, 4, 3, 2, 18, 12] jogos [9, 5, 3, 1, 17, 10] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Primavera-PR tabela [9, 3, 3, 3, 16, 18] jogos [9, 4, 2, 3, 14, 16] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Seleto tabela [9, 3, 5, 1, 12, 7] jogos [9, 2, 5, 2, 10, 6] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Palestra Itália tabela [9, 2, 2, 5, 11, 19] jogos [9, 2, 1, 6, 9, 17] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Iraty tabela [8, 5, 0, 3, 12, 13] jogos [8, 4, 0, 4, 10, 12] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Caramuru tabela [8, 2, 0, 6, 7, 16] jogos [8, 3, 0, 5, 6, 14] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: Seleto tabela [8, 6, 1, 1, 16, 7] jogos [13, 8, 3, 2, 19, 9] — a tabela conta 8 jogos e as fontes trazem 13
 - tabela publicada x jogos — 2º Turno / -: Água Verde tabela [8, 4, 1, 3, 13, 12] jogos [13, 5, 3, 5, 15, 15] — a tabela conta 8 jogos e as fontes trazem 13
-- tabela publicada x jogos — 2º Turno / -: Mandaguari tabela [12, 5, 3, 4, 12, 10] jogos [11, 5, 3, 3, 12, 9] — a tabela conta 12 jogos e as fontes trazem 11
-- tabela publicada x jogos — 2º Turno / -: Jandaia tabela [12, 2, 2, 8, 17, 26] jogos [11, 2, 2, 7, 16, 26] — a tabela conta 12 jogos e as fontes trazem 11
+- tabela publicada x jogos — 2º Turno / -: Mandaguari tabela [12, 5, 3, 4, 12, 10] jogos [12, 6, 3, 3, 12, 9] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / -: Cambé tabela [12, 5, 3, 4, 20, 18] jogos [13, 6, 3, 4, 25, 19] — a tabela conta 12 jogos e as fontes trazem 13
+- tabela publicada x jogos — 2º Turno / -: Jandaia tabela [12, 2, 2, 8, 17, 26] jogos [12, 2, 2, 8, 16, 26] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: Pindorama-PR tabela [6, 2, 0, 4, 5, 15] jogos [5, 1, 0, 4, 5, 15] — a tabela conta 6 jogos e as fontes trazem 5
 - tabela publicada x jogos — 2º Turno / -: Guarani (Bandeirantes) tabela [6, 1, 0, 5, 5, 23] jogos [5, 1, 0, 4, 5, 23] — a tabela conta 6 jogos e as fontes trazem 5
 - tabela publicada x jogos — Fase final / -: Grêmio Maringá tabela [33, 22, 6, 5, 47, 19] jogos [33, 22, 6, 5, 71, 25] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Seleto tabela [33, 12, 12, 9, 22, 15] jogos [32, 15, 12, 5, 49, 29] — a tabela conta 33 jogos e as fontes trazem 32
+- tabela publicada x jogos — Fase final / -: Seleto tabela [33, 12, 12, 9, 22, 15] jogos [33, 15, 12, 6, 49, 29] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Cambará tabela [18, 12, 2, 4, 19, 15] jogos [18, 12, 2, 4, 61, 19] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Água Verde tabela [30, 15, 9, 6, 19, 18] jogos [29, 14, 9, 6, 53, 35] — a tabela conta 30 jogos e as fontes trazem 29
+- tabela publicada x jogos — Fase final / -: Água Verde tabela [30, 15, 9, 6, 19, 18] jogos [30, 15, 9, 6, 53, 35] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Ribeirão Claro tabela [15, 8, 2, 5, 10, 18] jogos [15, 9, 2, 4, 44, 29] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: São Paulo-PR tabela [27, 12, 6, 9, 27, 23] jogos [27, 15, 6, 6, 45, 29] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Jacarezinho tabela [12, 8, 2, 2, 2, 4] jogos [12, 8, 2, 2, 46, 17] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Arapongas FC tabela [27, 15, 7, 5, 34, 20] jogos [27, 15, 7, 5, 59, 33] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Londrina tabela [25, 13, 8, 4, 31, 14] jogos [25, 13, 8, 4, 53, 29] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Cambé tabela [25, 13, 7, 5, 22, 24] jogos [25, 11, 7, 7, 50, 32] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Cambé tabela [25, 13, 7, 5, 22, 24] jogos [26, 12, 7, 7, 55, 33] — a tabela conta 25 jogos e as fontes trazem 26
 - tabela publicada x jogos — Fase final / -: Paranavaí tabela [25, 12, 8, 5, 24, 28] jogos [25, 11, 8, 6, 42, 40] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Athletico-PR tabela [25, 13, 5, 7, 19, 15] jogos [25, 14, 5, 6, 50, 29] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Primavera-PR tabela [25, 12, 6, 7, 17, 21] jogos [24, 11, 5, 8, 48, 42] — a tabela conta 25 jogos e as fontes trazem 24
+- tabela publicada x jogos — Fase final / -: Primavera-PR tabela [25, 12, 6, 7, 17, 21] jogos [25, 12, 5, 8, 48, 42] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Rio Branco-PR tabela [25, 12, 6, 7, 23, 22] jogos [25, 10, 6, 9, 49, 41] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Mandaguari tabela [26, 10, 7, 9, 19, 16] jogos [24, 12, 6, 6, 31, 22] — a tabela conta 26 jogos e as fontes trazem 24
+- tabela publicada x jogos — Fase final / -: Mandaguari tabela [26, 10, 7, 9, 19, 16] jogos [25, 13, 6, 6, 31, 22] — a tabela conta 26 jogos e as fontes trazem 25
 - tabela publicada x jogos — Fase final / -: Britânia tabela [25, 11, 5, 9, 14, 12] jogos [25, 10, 5, 10, 34, 35] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Nacional-PR tabela [25, 11, 5, 9, 14, 12] jogos [25, 11, 5, 9, 33, 22] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Caramuru tabela [8, 3, 0, 5, 2, 2] jogos [7, 2, 0, 5, 6, 14] — a tabela conta 8 jogos e as fontes trazem 7
+- tabela publicada x jogos — Fase final / -: Caramuru tabela [8, 3, 0, 5, 2, 2] jogos [8, 3, 0, 5, 6, 14] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: União Olímpico tabela [8, 3, 0, 5, 1, 0] jogos [8, 3, 0, 5, 16, 13] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: XV de Novembro tabela [12, 3, 3, 6, 4, 3] jogos [12, 3, 3, 6, 16, 29] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Guarani-PR tabela [35, 12, 2, 21, 7, 7] jogos [23, 7, 2, 14, 24, 49] — a tabela conta 35 jogos e as fontes trazem 23
 - tabela publicada x jogos — Fase final / -: Operário-PR tabela [24, 7, 3, 14, 6, 4] jogos [24, 7, 3, 14, 32, 48] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Iraty tabela [23, 8, 2, 13, 5, 3] jogos [22, 10, 2, 10, 29, 38] — a tabela conta 23 jogos e as fontes trazem 22
-- tabela publicada x jogos — Fase final / -: Comercial-PR tabela [13, 3, 3, 7, 5, 2] jogos [13, 2, 3, 8, 11, 17] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Iraty tabela [23, 8, 2, 13, 5, 3] jogos [23, 10, 2, 11, 29, 38] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Comercial-PR tabela [13, 3, 3, 7, 5, 2] jogos [14, 2, 3, 9, 12, 22] — a tabela conta 13 jogos e as fontes trazem 14
 - tabela publicada x jogos — Fase final / -: VII de Setembro tabela [12, 3, 1, 8, 4, 5] jogos [12, 2, 1, 9, 11, 36] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Palestra Itália tabela [9, 2, 2, 5, 11, 19] jogos [8, 2, 1, 5, 9, 17] — a tabela conta 9 jogos e as fontes trazem 8
+- tabela publicada x jogos — Fase final / -: Palestra Itália tabela [9, 2, 2, 5, 11, 19] jogos [9, 2, 1, 6, 9, 17] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Pindorama-PR tabela [12, 3, 0, 9, 5, 2] jogos [11, 2, 0, 9, 13, 38] — a tabela conta 12 jogos e as fontes trazem 11
 - tabela publicada x jogos — Fase final / -: Astorga tabela [25, 4, 4, 17, 14, 38] jogos [25, 2, 4, 19, 19, 61] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Jandaia tabela [25, 4, 4, 17, 17, 27] jogos [24, 3, 4, 17, 25, 65] — a tabela conta 25 jogos e as fontes trazem 24
+- tabela publicada x jogos — Fase final / -: Jandaia tabela [25, 4, 4, 17, 17, 27] jogos [25, 3, 4, 18, 25, 65] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Bela Vista (Bela Vista do Paraíso) tabela [25, 3, 2, 20, 14, 30] jogos [25, 3, 2, 20, 21, 66] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Estrela do Norte-PR tabela [25, 2, 4, 19, 18, 31] jogos [25, 3, 4, 18, 23, 55] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Astorga
@@ -2063,9 +2038,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / -: Água Verde tabela [16, 7, 5, 4, 34, 19] jogos [17, 8, 6, 3, 38, 18] — a tabela conta 16 jogos e as fontes trazem 17
 - tabela publicada x jogos — 2º Turno / -: Cascavel FC tabela [16, 5, 3, 8, 19, 28] jogos [17, 4, 5, 8, 17, 28] — a tabela conta 16 jogos e as fontes trazem 17
 - tabela publicada x jogos — 2º Turno / -: Caramuru tabela [16, 0, 5, 11, 11, 30] jogos [17, 0, 5, 12, 11, 32] — a tabela conta 16 jogos e as fontes trazem 17
-- tabela publicada x jogos — 2º Turno / -: Paranavaí tabela [16, 8, 4, 4, 24, 20] jogos [15, 8, 4, 3, 22, 17] — a tabela conta 16 jogos e as fontes trazem 15
 - tabela publicada x jogos — 2º Turno / -: Grêmio Maringá tabela [16, 9, 1, 6, 38, 19] jogos [17, 10, 1, 6, 41, 20] — a tabela conta 16 jogos e as fontes trazem 17
-- tabela publicada x jogos — 2º Turno / -: Jandaia tabela [16, 6, 6, 4, 32, 26] jogos [15, 5, 6, 4, 29, 24] — a tabela conta 16 jogos e as fontes trazem 15
 - tabela publicada x jogos — 2º Turno / -: Nacional-PR tabela [16, 6, 4, 6, 20, 27] jogos [17, 7, 4, 6, 24, 27] — a tabela conta 16 jogos e as fontes trazem 17
 - tabela publicada x jogos — 2º Turno / -: Cambé tabela [16, 2, 5, 9, 14, 39] jogos [17, 3, 5, 9, 15, 39] — a tabela conta 16 jogos e as fontes trazem 17
 - tabela publicada x jogos — 2º Turno / -: Coritiba tabela [18, 12, 5, 1, 31, 14] jogos [34, 20, 11, 3, 56, 24] — a tabela conta 18 jogos e as fontes trazem 34
@@ -2075,8 +2048,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / -: Athletico-PR tabela [17, 5, 6, 6, 21, 19] jogos [33, 16, 11, 6, 50, 34] — a tabela conta 17 jogos e as fontes trazem 33
 - tabela publicada x jogos — 2º Turno / -: Grêmio Maringá tabela [17, 4, 6, 7, 13, 17] jogos [34, 14, 7, 13, 54, 37] — a tabela conta 17 jogos e as fontes trazem 34
 - tabela publicada x jogos — 2º Turno / -: Pontagrossense tabela [17, 4, 6, 7, 12, 21] jogos [33, 9, 14, 10, 36, 38] — a tabela conta 17 jogos e as fontes trazem 33
-- tabela publicada x jogos — 2º Turno / -: Paranavaí tabela [18, 4, 2, 12, 20, 31] jogos [33, 12, 6, 15, 42, 48] — a tabela conta 18 jogos e as fontes trazem 33
-- tabela publicada x jogos — 2º Turno / -: Jandaia tabela [17, 2, 5, 10, 5, 28] jogos [32, 7, 11, 14, 34, 52] — a tabela conta 17 jogos e as fontes trazem 32
+- tabela publicada x jogos — 2º Turno / -: Paranavaí tabela [18, 4, 2, 12, 20, 31] jogos [34, 12, 6, 16, 44, 51] — a tabela conta 18 jogos e as fontes trazem 34
+- tabela publicada x jogos — 2º Turno / -: Jandaia tabela [17, 2, 5, 10, 5, 28] jogos [33, 8, 11, 14, 37, 54] — a tabela conta 17 jogos e as fontes trazem 33
 - tabela publicada x jogos — 2º Turno / -: Água Verde tabela [16, 3, 2, 11, 18, 31] jogos [33, 11, 8, 14, 56, 49] — a tabela conta 16 jogos e as fontes trazem 33
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Apucarana
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Astorga
@@ -2143,15 +2116,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1973
 
-- tabela publicada x jogos — 2º Turno / -: Pontagrossense tabela [22, 10, 6, 6, 26, 22] jogos [21, 9, 6, 6, 26, 22] — a tabela conta 22 jogos e as fontes trazem 21
-- tabela publicada x jogos — 2º Turno / -: Colorado-PR tabela [20, 8, 6, 6, 21, 6] jogos [17, 8, 6, 3, 21, 6] — a tabela conta 20 jogos e as fontes trazem 17
-- tabela publicada x jogos — 2º Turno / -: Iguaçu tabela [21, 6, 5, 10, 16, 25] jogos [20, 5, 5, 10, 16, 25] — a tabela conta 21 jogos e as fontes trazem 20
-- tabela publicada x jogos — 2º Turno / -: Pinheiros-PR tabela [22, 5, 5, 12, 20, 40] jogos [21, 4, 5, 12, 20, 40] — a tabela conta 22 jogos e as fontes trazem 21
-- tabela publicada x jogos — 2º Turno / -: Rio Branco-PR tabela [22, 5, 3, 14, 13, 38] jogos [20, 4, 3, 13, 13, 38] — a tabela conta 22 jogos e as fontes trazem 20
 - tabela publicada x jogos — 4º Turno / -: Coritiba tabela [10, 8, 2, 0, 13, 2] jogos [32, 27, 4, 1, 64, 10] — a tabela conta 10 jogos e as fontes trazem 32
 - tabela publicada x jogos — 4º Turno / -: Athletico-PR tabela [10, 3, 6, 1, 10, 8] jogos [32, 19, 10, 3, 55, 23] — a tabela conta 10 jogos e as fontes trazem 32
-- tabela publicada x jogos — 4º Turno / -: Pontagrossense tabela [10, 4, 2, 4, 12, 11] jogos [31, 13, 8, 10, 38, 33] — a tabela conta 10 jogos e as fontes trazem 31
-- tabela publicada x jogos — 4º Turno / -: Colorado-PR tabela [10, 4, 2, 4, 8, 8] jogos [27, 12, 8, 7, 29, 14] — a tabela conta 10 jogos e as fontes trazem 27
+- tabela publicada x jogos — 4º Turno / -: Pontagrossense tabela [10, 4, 2, 4, 12, 11] jogos [32, 14, 8, 10, 38, 33] — a tabela conta 10 jogos e as fontes trazem 32
+- tabela publicada x jogos — 4º Turno / -: Colorado-PR tabela [10, 4, 2, 4, 8, 8] jogos [30, 12, 8, 10, 29, 14] — a tabela conta 10 jogos e as fontes trazem 30
 - tabela publicada x jogos — 4º Turno / -: Londrina tabela [10, 2, 2, 6, 8, 12] jogos [32, 10, 8, 14, 36, 35] — a tabela conta 10 jogos e as fontes trazem 32
 - tabela publicada x jogos — 4º Turno / -: União Bandeirante tabela [10, 1, 2, 7, 4, 14] jogos [32, 10, 6, 16, 29, 37] — a tabela conta 10 jogos e as fontes trazem 32
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coritiba
@@ -2170,6 +2138,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Umuarama — clube que o ogol não tem; entra só pela RSSSF
 - 122 datas corrigidas (datas_corrigidas.csv; ex.: Iguaçu x Pontagrossense  -> 1973-04-22, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 - 28 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 4 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Rio Branco-PR None-None Colorado-PR
 
 ### 1974
 
@@ -2317,7 +2286,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 93 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Iguaçu  -> 1978-08-20, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 - 29 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Iguaçu None-None Rio Branco-PR
-- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Coritiba
 
 ### 1979
 
@@ -2325,11 +2293,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Umuarama tabela [17, 6, 2, 9, 16, 20] jogos [17, 6, 3, 8, 16, 20] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: Athletico-PR tabela [17, 8, 6, 3, 30, 13] jogos [17, 7, 7, 3, 30, 13] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: Umuarama tabela [17, 6, 2, 9, 16, 20] jogos [17, 6, 3, 8, 16, 20] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / -: Operário-PR tabela [17, 4, 10, 3, 19, 17] jogos [18, 4, 11, 3, 21, 19] — a tabela conta 17 jogos e as fontes trazem 18
-- tabela publicada x jogos — Segunda fase / -: Toledo FC tabela [17, 6, 4, 7, 16, 21] jogos [17, 6, 4, 7, 15, 20] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Segunda fase / -: Operário-PR tabela [17, 4, 10, 3, 19, 17] jogos [18, 4, 10, 4, 21, 21] — a tabela conta 17 jogos e as fontes trazem 18
+- tabela publicada x jogos — Segunda fase / -: Toledo FC tabela [17, 6, 4, 7, 16, 21] jogos [17, 7, 3, 7, 17, 20] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Rio Branco-PR tabela [17, 1, 8, 8, 7, 15] jogos [18, 1, 9, 8, 10, 18] — a tabela conta 17 jogos e as fontes trazem 18
-- tabela publicada x jogos — Segunda fase / -: Operário-PR tabela [17, 4, 10, 3, 19, 17] jogos [18, 4, 11, 3, 21, 19] — a tabela conta 17 jogos e as fontes trazem 18
-- tabela publicada x jogos — Segunda fase / -: Toledo FC tabela [17, 6, 4, 7, 16, 21] jogos [17, 6, 4, 7, 15, 20] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Segunda fase / -: Operário-PR tabela [17, 4, 10, 3, 19, 17] jogos [18, 4, 10, 4, 21, 21] — a tabela conta 17 jogos e as fontes trazem 18
+- tabela publicada x jogos — Segunda fase / -: Toledo FC tabela [17, 6, 4, 7, 16, 21] jogos [17, 7, 3, 7, 17, 20] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Rio Branco-PR tabela [17, 1, 8, 8, 7, 15] jogos [18, 1, 9, 8, 10, 18] — a tabela conta 17 jogos e as fontes trazem 18
 - tabela publicada x jogos — Segunda fase / -: Athletico-PR tabela [34, 16, 11, 7, 52, 26] jogos [34, 15, 12, 7, 52, 26] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Toledo FC tabela [34, 12, 9, 13, 34, 36] jogos [33, 12, 8, 13, 31, 33] — a tabela conta 34 jogos e as fontes trazem 33
@@ -2340,10 +2308,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Terceira fase / -: Athletico-PR tabela [7, 2, 4, 1, 11, 7] jogos [8, 3, 4, 1, 13, 7] — a tabela conta 7 jogos e as fontes trazem 8
 - tabela publicada x jogos — Terceira fase / -: Matsubara tabela [7, 0, 5, 2, 3, 5] jogos [8, 0, 5, 3, 3, 7] — a tabela conta 7 jogos e as fontes trazem 8
 - tabela publicada x jogos — Terceira fase / -: Athletico-PR tabela [41, 18, 15, 8, 63, 33] jogos [41, 17, 16, 8, 63, 33] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Terceira fase / -: Toledo FC tabela [42, 13, 13, 16, 43, 52] jogos [41, 12, 13, 16, 38, 49] — a tabela conta 42 jogos e as fontes trazem 41
+- tabela publicada x jogos — Terceira fase / -: Toledo FC tabela [42, 13, 13, 16, 43, 52] jogos [41, 13, 12, 16, 40, 49] — a tabela conta 42 jogos e as fontes trazem 41
 - tabela publicada x jogos — Fase final / -: Athletico-PR tabela [47, 19, 19, 9, 66, 35] jogos [47, 18, 20, 9, 66, 35] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Toledo FC tabela [42, 13, 13, 16, 43, 52] jogos [41, 12, 13, 16, 38, 49] — a tabela conta 42 jogos e as fontes trazem 41
-- tabela publicada x jogos — Fase final / -: Operário-PR tabela [35, 10, 13, 12, 37, 38] jogos [35, 10, 14, 11, 37, 36] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Toledo FC tabela [42, 13, 13, 16, 43, 52] jogos [41, 13, 12, 16, 40, 49] — a tabela conta 42 jogos e as fontes trazem 41
 - tabela publicada x jogos — Fase final / -: Umuarama tabela [34, 8, 10, 16, 26, 44] jogos [34, 8, 11, 15, 26, 44] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Rio Branco-PR tabela [34, 3, 13, 18, 14, 41] jogos [35, 3, 14, 18, 17, 44] — a tabela conta 34 jogos e as fontes trazem 35
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): 9 de Julho
@@ -2810,7 +2777,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Pato Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pato Branco)
 - UMUARAMA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Umuarama)
 - 191 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Platinense  -> 1992-06-14, Futebol Nacional (jogo sem data na página; BRAPR1-005))
-- 29 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 30 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - 12 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Cascavel 1-1 Batel
 
 ### 1993
@@ -3025,10 +2992,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2000
 
-- tabela publicada x jogos — Primeira fase / -: Operário-PR tabela [11, 2, 5, 4, 12, 17] jogos [10, 2, 4, 4, 11, 16] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Primeira fase / -: Batel tabela [11, 2, 1, 8, 11, 20] jogos [10, 2, 0, 8, 10, 19] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Primeira fase / -: Operário-PR tabela [11, 2, 5, 4, 12, 17] jogos [10, 2, 4, 4, 11, 16] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Primeira fase / -: Batel tabela [11, 2, 1, 8, 11, 20] jogos [10, 2, 0, 8, 10, 19] — a tabela conta 11 jogos e as fontes trazem 10
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Coritiba
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Francisco Beltrão
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Londrina
@@ -3073,7 +3036,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - jogo só no ogol, incluído em First Phase / Group B: Nacional-PR 2-0 Londrina (None)
 - jogo só no ogol, incluído em First Phase / Group B: J.Malucelli 2-0 Iraty (None)
-- jogo só no ogol, incluído em First Phase / Group A: Coritiba 2-1 Engenheiro Beltrão (2005-01-19)
 - jogo só no ogol, incluído em First Phase / Group A: Rio Branco-PR 0-2 Paraná (2005-02-05)
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Nacional-PR x Londrina  -> 2005-02-27, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 
@@ -3175,8 +3137,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2018
 
 - 6 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
-- jogo só no ogol, incluído em 1º Turno - Final: Coritiba 3-0 Rio Branco-PR (2018-02-25)
-- jogo só no ogol, incluído em 2º Turno - Final: Athletico-PR 1-0 Londrina (2018-03-29)
 
 ### 2019
 
@@ -3202,7 +3162,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2021
 
 - placar corrigido pelo ogol — Londrina x Cianorte (2021-03-21): RSSSF 0-3, ogol 3-3; fica o do ogol, que fecha com a tabela publicada
-- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Londrina
 
 ### 2022
 
@@ -3226,7 +3185,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2025
 
-- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Operário-PR
+- sem ocorrências
 
 ### 2026
 

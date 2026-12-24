@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 73, de 1946 a 2026; sem nenhum jogo: 1946, 1948, 1949, 1950, 1951, 1952, 1955, 1956, 1960, 1962, 1963, 1964, 1965, 1967, 1968, 1969, 1975, 1976, 1979, 1980, 1982, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994.
-- **Jogos:** 1000; **gols:** 3641; **gols com autor:** 1792 (49%); **cartões:** 0.
+- **Jogos:** 1011; **gols:** 3643; **gols com autor:** 1803 (49%); **cartões:** 0.
 - **Clubes:** 15; **artilheiros:** 38 temporadas com artilheiro (56 linhas, com empates).
 - **Classificação final:** 44 temporadas; **rodada a rodada:** 19 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 471 linhas.
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 80 tabelas fecham com os jogos e 16 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1986, 1999, 2000, 2004, 2005, 2006, 2012.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 85 tabelas fecham com os jogos e 11 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1999, 2000, 2004, 2005, 2006, 2012.
 - Temporadas sem tabela para conferir: 1946, 1948, 1949, 1950, 1951, 1952, 1954, 1955, 1956, 1960, 1962, 1963, 1964, 1965, 1967, 1968, 1969, 1970, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 2001, 2021, 2024, 2025.
 - Temporadas com menos jogos do que o ogol: nenhuma.
 
@@ -36,13 +36,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1950s | 12 | 100% | 0% | 0% | 0% | 0% | 0% | 98% | 0.0 |
 | 1960s | 18 | 6% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 22 | 64% | 0% | 41% | 0% | 0% | 0% | 78% | 0.0 |
-| 1980s | 82 | 94% | 0% | 52% | 0% | 0% | 0% | 54% | 0.0 |
+| 1980s | 93 | 92% | 0% | 58% | 0% | 0% | 0% | 54% | 0.0 |
 | 1990s | 100 | 100% | 0% | 18% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 316 | 100% | 6% | 78% | 0% | 0% | 0% | 26% | 0.0 |
-| 2010s | 223 | 100% | 73% | 80% | 0% | 0% | 0% | 60% | 0.0 |
+| 2010s | 223 | 100% | 73% | 80% | 0% | 0% | 0% | 61% | 0.0 |
 | 2020s | 227 | 100% | 57% | 54% | 0% | 0% | 0% | 97% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 871; Futebol Nacional: 128; ogol: 1.
+**Fonte de cada jogo:** RSSSF Brasil: 883; Futebol Nacional: 128.
 
 ## 5. Formato ao longo do tempo
 
