@@ -840,7 +840,8 @@ deram "-> OK" nas 30.
   decisão, D-31); o painel monta tabela, pódio, participantes e curiosidades a partir da classificação, e o gerador
   quebra. Pedido à revisão/coleta: dizer se a classificação dos grupos (tabelas publicadas) pode virar a classificação
   final, ou se a ncl-2 espera o painel aceitar competição só com jogos.
-- **Fora:** kir-1 (KIR1-001).
-- **Pendentes comigo (sem pressa):** bandeiras de Tuvalu, Tonga e Samoa Americana (não estão no acervo), escudos dos
+- **kir-1 (complemento da revisão, 24/12):** KIR1-001 corrigido pela coleta (193a0a7b) e reconferido; carregada e na
+  LIBERADAS (2017: Abemama 3º, Butaritari 4º no banco). Testes de carga OK; testar_telas 279 telas, 0 erro. 131 competições.
+- **Pendentes comigo (sem pressa):** bandeiras de Tuvalu, Tonga, Samoa Americana e Kiribati (não estão no acervo), escudos dos
   clubes novos (TGA1-004), campo neutro (TUVC-003).
 - Conferido: testar_telas 787 telas (as 31 da Oceania, bra-sp-2, bra-serie-c e duas de cada outra), 0 erro.
