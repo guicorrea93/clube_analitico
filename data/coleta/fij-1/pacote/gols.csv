@@ -61,6 +61,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0080,Rewa,Kamal Hassan,,,normal,RSSSF
 2007-0082,Rewa,Lorima Dau,,,normal,RSSSF
 2007-0082,Rewa,Posiano Kalisito,,,normal,RSSSF
+2008-0001,Labasa,Navin Reddy,44,,normal,RSSSF
+2008-0001,Labasa,Pita Bolaitoga,90,,normal,RSSSF
+2008-0004,Suva,Sedrick Dutt,2,,normal,RSSSF
+2008-0004,Suva,Sedrick Dutt,65,,normal,RSSSF
 2008-0009,Labasa,Pita Bolaitoga,,,normal,RSSSF
 2008-0014,Navua,Monit Chand,,,normal,RSSSF
 2008-0015,Nadi,Uraia Loki,5,,normal,RSSSF
@@ -75,6 +79,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0022,Suva,Ni Vanuatuan Seimata Chillia,,,normal,RSSSF
 2008-0026,Rewa,Lisala Veitikula,49,,normal,RSSSF
 2008-0034,Navua,Pranil Chand,,,penalti,RSSSF
+2008-0035,Ba FC,Maviliko Nakama,24,,normal,RSSSF
+2008-0035,Ba FC,Maviliko Nakama,90,,normal,RSSSF
+2008-0035,Ba FC,Malakai Tiwa,43,,normal,RSSSF
+2008-0035,Ba FC,Shamil Rao,46,,normal,RSSSF
 2008-0040,Rewa,Inoke Dakunivosa,85,,normal,RSSSF
 2008-0041,Nadi,Ili Gaunavou Junior,27,,normal,RSSSF
 2008-0047,Ba FC,Josaia Bukalidi,32,,normal,RSSSF
@@ -89,7 +97,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0054,Labasa,Roy Krishna,27,,normal,RSSSF
 2008-0054,Labasa,Shamal Kumar,,,penalti,RSSSF
 2008-0063,Rewa,Lisala Vetaukula,51,,normal,RSSSF
-2008-0063,Rewa,Marika Rodu ~,70,,normal,RSSSF
+2008-0063,Rewa,Marika Rodu,70,,normal,RSSSF
+2008-0064,Lautoka,Marika Madigi,8,,normal,RSSSF
+2008-0064,Lautoka,Marika Madigi,50,,normal,RSSSF
 2008-0069,Labasa,Taniela Waqa,,,penalti,RSSSF
 2008-0077,Navua,Thomas Vulivuli,,,normal,RSSSF
 2008-0077,Navua,Simione Maikali,,,normal,RSSSF

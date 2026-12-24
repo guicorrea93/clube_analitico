@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 612 (561 com placar); **gols:** 2522; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 70; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 81 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** sim; **último commit do pacote:** f6744817.
+- **No banco:** sim; **último commit do pacote:** c930d3c16.
 - **Observação da competição:** A copa nacional do Taiti e da Polinésia Francesa, da federação (FTF), desde 1938: "Coupe de Tahiti" nos anos 1960 e 1970, "Coupe de Polynésie", "Coupe Tahiti Nui" de 2010 a 2019 e "Coupe de Polynésie" de novo desde 2019/20. O campeão vai à Copa da França. Não houve em 1993; 2020 parou nas quartas (covid). Até 1998 quase só o campeão e a final.
 
 ## 2. Edições, fontes e regras
@@ -58,7 +58,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 29 | 93% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 4 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 9 | 6 | 17% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 11 | 237 | 70% | 0% | 0% | 5% | 1% | 0% | 0% | 0.0 |
+| 2000s | 11 | 237 | 76% | 0% | 0% | 5% | 1% | 0% | 0% | 0.0 |
 | 2010s | 10 | 143 | 97% | 0% | 0% | 55% | 4% | 0% | 0% | 0.0 |
 | 2020s | 6 | 144 | 100% | 0% | 0% | 84% | 1% | 0% | 0% | 0.0 |
 
@@ -354,17 +354,6 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 - A copa da FTF (Coupe de Tahiti / Coupe de Polynésie / Coupe Tahiti Nui), 1938-2026 pela lista principal da RSSSF (sem 1993; 2020 parou nas quartas: sem campeão, D-31); a Coupe de Tahiti paralela de 2001-2006 fica de fora.
 - Até 1998: 19 anos só com o campeão, os outros com a final (6 só com o vencedor); 1969/70 e 1970 completos; 1999-2026 o mata-mata da RSSSF, com lacunas em 2000-2002, 2011, 2012 e 2015.
 - 2016/17 a 2024/25 conferidos com o calendário da FTF (placar igual; 6 datas diferentes, vale a RSSSF; estádio e data completados pela FTF). Clubes da tah-1 e 38 só da copa (clubes_copa.py).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tah-copa.md`):
-
-- TAHC-001 (media) C datas (cabeçalho com intervalo) — 2005: RSSSF tahiti05 linhas 173 e 189: "Second Legs [Apr 9-11]" e "Second Legs [May 6-8]": o leitor não aceita o intervalo e o jogo herda a data de cima (o mesmo defeito do RC5-048) | SUGESTÃO: data vazia com observação "entre
-- TAHC-002 (media) A chaveamento (perdedor segue) — 2000: RSSSF tahiti00 linhas 105-111: "1/8 Final: Central Sport (Div 1) 2-1 AS Pirae" e "Cup Semifinals: Pirae 3-1 Manu Ura"; a Wikipédia es e en dão o Pirae campeão de 2000. A própria página se contradiz ("(Div 1)" pode indica
-- TAHC-003 (media) E clube duplicado — 1969/70; 1970: RSSSF tahiti69 linha 253 e tahiti70 linha 269: "[*] A.S.P.T. aka A.S. Postes"; a regra da própria coleta (clubes_copa.py, linha 5) diz "AS Postes" = AS PTT. Também apontado pelo agente da tah-2 (pedidos-oceania, recado d
-- TAHC-004 (media) C W.O. (vitória sem placar) — 1969/70; 1977; 1979; 1986; 1990; 1992; 1996; 2001-2014: RSSSF tahiticuphist ("bt" nas finais), tahiti07 linhas 344-372; Wikipédia es: "venció a" nas mesmas finais (vitória, não W.O.). É o CIV1-014 / LCA1-007 | SUGESTÃO: código próprio de "vitória sem placar", sem "W.O."; font
-- TAHC-005 (baixa) C datas (RSSSF x FTF) — 2016/17; 2019/20: FTF (tps.ftf.pf, a organizadora): 24/05/2017, 19/02/2020 e 28/02/2020; Wikipédia en "Tahiti Cup" (hat-tricks): "Vénus Tohie'a 10–0, 19 February 2020" (a 3ª fonte fica com a FTF) | SUGESTÃO: usar a data da FTF nos 6 jogos
-- TAHC-006 (baixa) D nome de fase — 2016/17; 2017/18; 2018/19; 2019/20; 2021; 2023; 2024: FTF 2016-2017: "1/8 FINALE" (01 a 05/02/2017: Teva 1-13 Temanava etc.); Wikipédia en: "round of 16, season 2016–17" | SUGESTÃO: "Oitavas de final" sempre que a fase tiver 8 jogos e vier logo antes das quartas; fonte: dat
-- TAHC-007 (baixa) D autores (lixo) — 2005: RSSSF tahiti05 linha 187: "[?, ?; ?, Walea Kalama (2)]" (autores desconhecidos marcados com "?") | SUGESTÃO: gols_texto "Walea Kalama (2) (Pirae); outros autores desconhecidos" ou vazio; fonte: https://www.rsssf.org/tabl
-- TAHC-008 (baixa) B classificação (edições só com a final ou só com o campeão) — 1938-1998: Regra que a coleta diz usar (D-31): edição só com o campeão tem uma linha só na classificação | SUGESTÃO: 1 linha (campeão) nas 19 só com o campeão e 2 (campeão e vice) nas 33 com a final, como a fij-copa; fonte: data/co
 
 ## 10. Arquivos e comandos
 

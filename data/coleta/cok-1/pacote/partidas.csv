@@ -2,14 +2,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1984-0001,1984,Semifinal,,,,,Matavera,Puaikura,0,2,,,,,,,RSSSF,rsssf:cook84:29,,
 1984-0002,1984,Semifinal,,,,,Titikaveka,Avatiu,4,1,,,,,,,RSSSF,rsssf:cook84:30,,
 1984-0003,1984,Final,,,,,Titikaveka,Puaikura,6,1,,,,,,,RSSSF,rsssf:cook84:33,,
-1998-99-0001,1998/99,Fase única,,,,,Tupapa Maraerenga,Matavera,4,2,,,,,,,RSSSF,rsssf:cook99:19,,
+1998-99-0001,1998/99,Fase única,,,,,Tupapa Maraerenga,Matavera,4,2,,,,,,,RSSSF,rsssf:cook99:19,,"data desconhecida (RSSSF: ""Early Jan"")"
 1998-99-0002,1998/99,Fase única,,,1999-01-15,,Matavera,Nikao Sokattak,2,1,,,,,,,RSSSF,rsssf:cook99:21,,
 1998-99-0003,1998/99,Fase única,,4,,,Puaikura,Matavera,4,0,,,,,,,RSSSF,rsssf:cook99:24,,
 1998-99-0004,1998/99,Fase única,,4,,,Avatiu,Tupapa Maraerenga,1,0,,,,,,,RSSSF,rsssf:cook99:25,,awd to Tupapa
-2000-0001,2000,Fase única,,,,,Nikao Sokattak,Avatiu B,1,1,,,,,,,RSSSF,rsssf:cook01:17,,
-2000-0002,2000,Fase única,,,,,Takuvaine,Avatiu B,2,0,,,,,,,RSSSF,rsssf:cook01:18,,
-2000-0003,2000,Fase única,,,,,Tupapa Maraerenga,Puaikura,3,0,,,,,,,RSSSF,rsssf:cook01:19,,
-2000-0004,2000,Fase única,,,,,Nikao Sokattak,Avatiu,6,2,,,,,,,RSSSF,rsssf:cook01:20,,
+2000-0001,2000,Fase única,,,,,Nikao Sokattak,Avatiu B,1,1,,,,,,,RSSSF,rsssf:cook01:17,,"data desconhecida (RSSSF: ""End of Nov"")"
+2000-0002,2000,Fase única,,,,,Takuvaine,Avatiu B,2,0,,,,,,,RSSSF,rsssf:cook01:18,,"data desconhecida (RSSSF: ""End of Nov"")"
+2000-0003,2000,Fase única,,,,,Tupapa Maraerenga,Puaikura,3,0,,,,,,,RSSSF,rsssf:cook01:19,,"data desconhecida (RSSSF: ""End of Nov"")"
+2000-0004,2000,Fase única,,,,,Nikao Sokattak,Avatiu,6,2,,,,,,,RSSSF,rsssf:cook01:20,,"data desconhecida (RSSSF: ""End of Nov"")"
 2000-0005,2000,Fase única,,,,,Titikaveka,Puaikura B,2,0,,,,,,,RSSSF,rsssf:cook01:22,,"data desconhecida (RSSSF: ""Dec"")"
 2000-0006,2000,Fase única,,,,,Titikaveka,Puaikura,1,2,,,,,,,RSSSF,rsssf:cook01:23,,"data desconhecida (RSSSF: ""Dec"")"
 2000-0007,2000,Fase única,,,,,Nikao Sokattak,Tupapa Maraerenga,1,3,,,,,,,RSSSF,rsssf:cook01:24,,"data desconhecida (RSSSF: ""Dec"")"
@@ -64,9 +64,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0001,2007,Fase única,,8,,,Tupapa Maraerenga,Titikaveka,9,0,,,,,,,RSSSF,rsssf:cook07:27,,
 2007-0002,2007,Fase única,,8,,,Nikao Sokattak,Matavera,7,0,,,,,,,RSSSF,rsssf:cook07:28,,
 2007-0003,2007,Fase única,,8,,,Avatiu,Puaikura,8,0,,,,,,,RSSSF,rsssf:cook07:29,,
-2007-0004,2007,Fase única,,9,2007-10-26,,Nikao Sokattak,Avatiu,1,2,,,,,,,RSSSF,rsssf:cook07:33,,
-2007-0005,2007,Fase única,,9,2007-10-26,,Tupapa Maraerenga,Matavera,2,0,,,,,,,RSSSF,rsssf:cook07:34,,
-2007-0006,2007,Fase única,,9,2007-10-26,,Titikaveka,Takuvaine,1,1,,,,,,,RSSSF,rsssf:cook07:35,,
+2007-0004,2007,Fase única,,9,2007-10-26,,Nikao Sokattak,Avatiu,1,2,,,,,,,RSSSF,rsssf:cook07:33,,data aproximada (RSSSF: de 26 a 28/10)
+2007-0005,2007,Fase única,,9,2007-10-26,,Tupapa Maraerenga,Matavera,2,0,,,,,,,RSSSF,rsssf:cook07:34,,data aproximada (RSSSF: de 26 a 28/10)
+2007-0006,2007,Fase única,,9,2007-10-26,,Titikaveka,Takuvaine,1,1,,,,,,,RSSSF,rsssf:cook07:35,,data aproximada (RSSSF: de 26 a 28/10)
 2008-0001,2008,Fase única,,1,2008-08-23,,Matavera,Tupapa Maraerenga,0,6,,,,,,,RSSSF,rsssf:cook08:17,,
 2008-0002,2008,Fase única,,1,2008-08-23,,Avatiu,Nikao Sokattak,1,3,,,,,,,RSSSF,rsssf:cook08:18,,
 2008-0003,2008,Fase única,,1,2008-08-23,,Titikaveka,Takuvaine,0,6,,,,,,,RSSSF,rsssf:cook08:19,,
@@ -88,9 +88,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0007,2009,Fase única,,3,2009-10-31,,Tupapa Maraerenga,Titikaveka,10,2,,,,,,,RSSSF,rsssf:cook09:49|ogol:7350213,,
 2009-0008,2009,Fase única,,3,2009-10-31,,Takuvaine,Puaikura,1,1,,,,,,,RSSSF,rsssf:cook09:50|ogol:7350214,,
 2009-0009,2009,Fase única,,3,2009-10-31,,Avatiu,Nikao Sokattak,0,1,,,,,,,RSSSF,rsssf:cook09:51|ogol:7350215,,
-2009-0010,2009,Fase única,,4,2009-11-04,,Nikao Sokattak,Titikaveka,7,0,,,,,,,RSSSF,rsssf:cook09:55|ogol:7350216,,
-2009-0011,2009,Fase única,,4,2009-11-04,,Matavera,Takuvaine,2,1,,,,,,,RSSSF,rsssf:cook09:56|ogol:7350217,,
-2009-0012,2009,Fase única,,4,2009-11-04,,Tupapa Maraerenga,Avatiu,1,0,,,,,,,RSSSF,rsssf:cook09:57|ogol:7350218,,
+2009-0010,2009,Fase única,,4,2009-11-04,,Nikao Sokattak,Titikaveka,7,0,,,,,,,RSSSF,rsssf:cook09:55|ogol:7350216,,data aproximada (RSSSF: de 4 a 7/11)
+2009-0011,2009,Fase única,,4,2009-11-04,,Matavera,Takuvaine,2,1,,,,,,,RSSSF,rsssf:cook09:56|ogol:7350217,,data aproximada (RSSSF: de 4 a 7/11)
+2009-0012,2009,Fase única,,4,2009-11-04,,Tupapa Maraerenga,Avatiu,1,0,,,,,,,RSSSF,rsssf:cook09:57|ogol:7350218,,data aproximada (RSSSF: de 4 a 7/11)
 2009-0013,2009,Fase única,,5,2009-11-14,,Titikaveka,Matavera,0,0,,,,,,,RSSSF,rsssf:cook09:61|ogol:7350219,,
 2009-0014,2009,Fase única,,5,2009-11-14,,Nikao Sokattak,Puaikura,6,1,,,,,,,RSSSF,rsssf:cook09:62|ogol:7350220,,
 2009-0015,2009,Fase única,,5,2009-11-14,,Tupapa Maraerenga,Takuvaine,3,1,,,,,,,RSSSF,rsssf:cook09:63|ogol:7350221,,

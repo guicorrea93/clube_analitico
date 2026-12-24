@@ -4093,61 +4093,61 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-97-0092,1996/97,Semifinal,,,1997-03-22,,Waitakere City,North Shore United,2,1,,,,,,,RSSSF,rsssf:nz97:394,,"data aproximada (Wikipédia en); corrigido: a página não dá a data; a Wikipédia en (""1996–97 National Summer Soccer League"", que só cita a RSSSF) põe 22/03/1997, o dia da outra semifinal"
 1996-97-0093,1996/97,Final preliminar,,,1997-03-28,,Central United,Waitakere City,1,3,,,,,,,RSSSF,rsssf:nz97:399,,"após prorrogação; FT 1-1; corrigido: data no título (""28 March 1997 - Preliminary Final"")"
 1996-97-0094,1996/97,Final,,,1997-04-06,,Napier City Rovers,Waitakere City,1,3,,,,,,,RSSSF,rsssf:nz97:406,,"corrigido: data da final no título (""6 April 1997 - Grand Final"")"
-1997-98-0001,1997/98,Fase de liga,,1,1997-11-01,,Lower Hutt City,Miramar Rangers,0,2,,,,,,,RSSSF,rsssf:nz98:35,,
-1997-98-0002,1997/98,Fase de liga,,1,1997-11-01,,Napier City Rovers,Waitakere City,3,3,,,,,,,RSSSF,rsssf:nz98:36,,
-1997-98-0003,1997/98,Fase de liga,,1,1997-11-01,,North Shore United,Melville United,2,3,,,,,,,RSSSF,rsssf:nz98:37,,
-1997-98-0004,1997/98,Fase de liga,,1,1997-11-01,,Woolston,Mount Wellington,2,2,,,,,,,RSSSF,rsssf:nz98:38,,
-1997-98-0005,1997/98,Fase de liga,,1,1997-11-01,,Nelson Suburbs,Team Otago,4,4,,,,,,,RSSSF,rsssf:nz98:39,,
-1997-98-0006,1997/98,Fase de liga,,2,1997-11-08,,Mount Wellington,Nelson Suburbs,1,0,,,,,,,RSSSF,rsssf:nz98:43,,
-1997-98-0007,1997/98,Fase de liga,,2,1997-11-08,,Team Otago,Napier City Rovers,2,3,,,,,,,RSSSF,rsssf:nz98:44,,
-1997-98-0008,1997/98,Fase de liga,,2,1997-11-08,,Miramar Rangers,Central United,1,0,,,,,,,RSSSF,rsssf:nz98:45,,
-1997-98-0009,1997/98,Fase de liga,,2,1997-11-08,,Melville United,Woolston,2,1,,,,,,,RSSSF,rsssf:nz98:46,,
-1997-98-0010,1997/98,Fase de liga,,2,1997-11-08,,Waitakere City,Lower Hutt City,2,3,,,,,,,RSSSF,rsssf:nz98:47,,
-1997-98-0011,1997/98,Fase de liga,,3,1997-11-15,,Lower Hutt City,Team Otago,2,2,,,,,,,RSSSF,rsssf:nz98:51,,
-1997-98-0012,1997/98,Fase de liga,,3,1997-11-15,,Central United,Waitakere City,4,0,,,,,,,RSSSF,rsssf:nz98:52,,
-1997-98-0013,1997/98,Fase de liga,,3,1997-11-15,,Napier City Rovers,Nelson Suburbs,4,1,,,,,,,RSSSF,rsssf:nz98:53,,
-1997-98-0014,1997/98,Fase de liga,,3,1997-11-15,,Melville United,Mount Wellington,2,4,,,,,,,RSSSF,rsssf:nz98:54,,
-1997-98-0015,1997/98,Fase de liga,,3,1997-11-15,,North Shore United,Miramar Rangers,4,1,,,,,,,RSSSF,rsssf:nz98:55,,
-1997-98-0016,1997/98,Fase de liga,,4,1997-11-22,,Mount Wellington,Napier City Rovers,3,4,,,,,,,RSSSF,rsssf:nz98:59,,
-1997-98-0017,1997/98,Fase de liga,,4,1997-11-22,,Team Otago,Central United,3,1,,,,,,,RSSSF,rsssf:nz98:60,,
-1997-98-0018,1997/98,Fase de liga,,4,1997-11-22,,Miramar Rangers,Woolston,2,2,,,,,,,RSSSF,rsssf:nz98:61,,
-1997-98-0019,1997/98,Fase de liga,,4,1997-11-22,,Nelson Suburbs,Lower Hutt City,2,0,,,,,,,RSSSF,rsssf:nz98:62,,
-1997-98-0020,1997/98,Fase de liga,,4,1997-11-22,,Waitakere City,North Shore United,0,0,,,,,,,RSSSF,rsssf:nz98:63,,
-1997-98-0021,1997/98,Fase de liga,,5,1997-11-29,,Lower Hutt City,Napier City Rovers,0,3,,,,,,,RSSSF,rsssf:nz98:67,,
-1997-98-0022,1997/98,Fase de liga,,5,1997-11-29,,Central United,Nelson Suburbs,0,2,,,,,,,RSSSF,rsssf:nz98:68,,
-1997-98-0023,1997/98,Fase de liga,,5,1997-11-29,,North Shore United,Team Otago,4,3,,,,,,,RSSSF,rsssf:nz98:69,,
-1997-98-0024,1997/98,Fase de liga,,5,1997-11-29,,Woolston,Waitakere City,2,2,,,,,,,RSSSF,rsssf:nz98:70,,
-1997-98-0025,1997/98,Fase de liga,,5,1997-11-29,,Melville United,Miramar Rangers,6,2,,,,,,,RSSSF,rsssf:nz98:71,,
-1997-98-0026,1997/98,Fase de liga,,6,1997-12-06,,Waitakere City,Melville United,2,0,,,,,,,RSSSF,rsssf:nz98:75,,
-1997-98-0027,1997/98,Fase de liga,,6,1997-12-06,,Napier City Rovers,Central United,6,3,,,,,,,RSSSF,rsssf:nz98:76,,
-1997-98-0028,1997/98,Fase de liga,,6,1997-12-06,,Mount Wellington,Lower Hutt City,1,2,,,,,,,RSSSF,rsssf:nz98:77,,
-1997-98-0029,1997/98,Fase de liga,,6,1997-12-06,,Team Otago,Woolston,1,2,,,,,,,RSSSF,rsssf:nz98:78,,
-1997-98-0030,1997/98,Fase de liga,,6,1997-12-06,,Nelson Suburbs,North Shore United,2,1,,,,,,,RSSSF,rsssf:nz98:79,,
-1997-98-0031,1997/98,Fase de liga,,7,1997-12-13,,North Shore United,Napier City Rovers,1,2,,,,,,,RSSSF,rsssf:nz98:83,,
-1997-98-0032,1997/98,Fase de liga,,7,1997-12-13,,Melville United,Team Otago,1,2,,,,,,,RSSSF,rsssf:nz98:84,,
-1997-98-0033,1997/98,Fase de liga,,7,1997-12-13,,Miramar Rangers,Mount Wellington,1,0,,,,,,,RSSSF,rsssf:nz98:85,,
-1997-98-0034,1997/98,Fase de liga,,7,1997-12-13,,Woolston,Nelson Suburbs,2,2,,,,,,,RSSSF,rsssf:nz98:86,,
-1997-98-0035,1997/98,Fase de liga,,7,1997-12-13,,Central United,Lower Hutt City,6,1,,,,,,,RSSSF,rsssf:nz98:87,,
-1997-98-0036,1997/98,Fase de liga,,8,1997-12-20,,Lower Hutt City,North Shore United,1,3,,,,,,,RSSSF,rsssf:nz98:91,,
-1997-98-0037,1997/98,Fase de liga,,8,1997-12-20,,Mount Wellington,Central United,2,3,,,,,,,RSSSF,rsssf:nz98:92,,
-1997-98-0038,1997/98,Fase de liga,,8,1997-12-20,,Napier City Rovers,Woolston,8,1,,,,,,,RSSSF,rsssf:nz98:93,,
-1997-98-0039,1997/98,Fase de liga,,8,1997-12-20,,Nelson Suburbs,Melville United,4,3,,,,,,,RSSSF,rsssf:nz98:94,,
-1997-98-0040,1997/98,Fase de liga,,8,1997-12-20,,Waitakere City,Miramar Rangers,2,2,,,,,,,RSSSF,rsssf:nz98:95,,
-1997-98-0041,1997/98,Fase de liga,,9,1998-01-10,,North Shore United,Central United,3,0,,,,,,,RSSSF,rsssf:nz98:99,,
-1997-98-0042,1997/98,Fase de liga,,9,1998-01-10,,Miramar Rangers,Team Otago,3,3,,,,,,,RSSSF,rsssf:nz98:100,,
-1997-98-0043,1997/98,Fase de liga,,9,1998-01-10,,Woolston,Lower Hutt City,6,4,,,,,,,RSSSF,rsssf:nz98:101,,
-1997-98-0044,1997/98,Fase de liga,,9,1998-01-10,,Melville United,Napier City Rovers,1,3,,,,,,,RSSSF,rsssf:nz98:102,,
-1997-98-0045,1997/98,Fase de liga,,9,1998-01-10,,Waitakere City,Mount Wellington,0,2,,,,,,,RSSSF,rsssf:nz98:103,,
-1997-98-0046,1997/98,Fase de liga,,10,1998-01-17,,North Shore United,Mount Wellington,3,2,,,,,,,RSSSF,rsssf:nz98:107,,
-1997-98-0047,1997/98,Fase de liga,,10,1998-01-17,,Lower Hutt City,Melville United,3,3,,,,,,,RSSSF,rsssf:nz98:108,,
-1997-98-0048,1997/98,Fase de liga,,10,1998-01-17,,Team Otago,Waitakere City,2,1,,,,,,,RSSSF,rsssf:nz98:109,,
-1997-98-0049,1997/98,Fase de liga,,10,1998-01-17,,Nelson Suburbs,Miramar Rangers,0,1,,,,,,,RSSSF,rsssf:nz98:110,,
-1997-98-0050,1997/98,Fase de liga,,10,1998-01-17,,Central United,Woolston,3,1,,,,,,,RSSSF,rsssf:nz98:111,,
-1997-98-0051,1997/98,Fase de liga,,11,1998-01-24,,Waitakere City,Nelson Suburbs,3,0,,,,,,,RSSSF,rsssf:nz98:115,,
-1997-98-0052,1997/98,Fase de liga,,11,1998-01-24,,Mount Wellington,Team Otago,1,2,,,,,,,RSSSF,rsssf:nz98:116,,
-1997-98-0053,1997/98,Fase de liga,,11,1998-01-24,,Miramar Rangers,Napier City Rovers,0,0,,,,,,,RSSSF,rsssf:nz98:117,,
-1997-98-0054,1997/98,Fase de liga,,11,1998-01-24,,Woolston,North Shore United,2,5,,,,,,,RSSSF,rsssf:nz98:118,,
-1997-98-0055,1997/98,Fase de liga,,11,1998-01-24,,Melville United,Central United,1,5,,,,,,,RSSSF,rsssf:nz98:119,,
+1997-98-0001,1997/98,Fase de liga,,1,1997-11-01,,Lower Hutt City,Miramar Rangers,0,2,,,,,,,RSSSF,rsssf:nz98:35,,data aproximada (RSSSF: de 1 a 2/11)
+1997-98-0002,1997/98,Fase de liga,,1,1997-11-01,,Napier City Rovers,Waitakere City,3,3,,,,,,,RSSSF,rsssf:nz98:36,,data aproximada (RSSSF: de 1 a 2/11)
+1997-98-0003,1997/98,Fase de liga,,1,1997-11-01,,North Shore United,Melville United,2,3,,,,,,,RSSSF,rsssf:nz98:37,,data aproximada (RSSSF: de 1 a 2/11)
+1997-98-0004,1997/98,Fase de liga,,1,1997-11-01,,Woolston,Mount Wellington,2,2,,,,,,,RSSSF,rsssf:nz98:38,,data aproximada (RSSSF: de 1 a 2/11)
+1997-98-0005,1997/98,Fase de liga,,1,1997-11-01,,Nelson Suburbs,Team Otago,4,4,,,,,,,RSSSF,rsssf:nz98:39,,data aproximada (RSSSF: de 1 a 2/11)
+1997-98-0006,1997/98,Fase de liga,,2,1997-11-08,,Mount Wellington,Nelson Suburbs,1,0,,,,,,,RSSSF,rsssf:nz98:43,,data aproximada (RSSSF: de 8 a 9/11)
+1997-98-0007,1997/98,Fase de liga,,2,1997-11-08,,Team Otago,Napier City Rovers,2,3,,,,,,,RSSSF,rsssf:nz98:44,,data aproximada (RSSSF: de 8 a 9/11)
+1997-98-0008,1997/98,Fase de liga,,2,1997-11-08,,Miramar Rangers,Central United,1,0,,,,,,,RSSSF,rsssf:nz98:45,,data aproximada (RSSSF: de 8 a 9/11)
+1997-98-0009,1997/98,Fase de liga,,2,1997-11-08,,Melville United,Woolston,2,1,,,,,,,RSSSF,rsssf:nz98:46,,data aproximada (RSSSF: de 8 a 9/11)
+1997-98-0010,1997/98,Fase de liga,,2,1997-11-08,,Waitakere City,Lower Hutt City,2,3,,,,,,,RSSSF,rsssf:nz98:47,,data aproximada (RSSSF: de 8 a 9/11)
+1997-98-0011,1997/98,Fase de liga,,3,1997-11-15,,Lower Hutt City,Team Otago,2,2,,,,,,,RSSSF,rsssf:nz98:51,,data aproximada (RSSSF: de 15 a 16/11)
+1997-98-0012,1997/98,Fase de liga,,3,1997-11-15,,Central United,Waitakere City,4,0,,,,,,,RSSSF,rsssf:nz98:52,,data aproximada (RSSSF: de 15 a 16/11)
+1997-98-0013,1997/98,Fase de liga,,3,1997-11-15,,Napier City Rovers,Nelson Suburbs,4,1,,,,,,,RSSSF,rsssf:nz98:53,,data aproximada (RSSSF: de 15 a 16/11)
+1997-98-0014,1997/98,Fase de liga,,3,1997-11-15,,Melville United,Mount Wellington,2,4,,,,,,,RSSSF,rsssf:nz98:54,,data aproximada (RSSSF: de 15 a 16/11)
+1997-98-0015,1997/98,Fase de liga,,3,1997-11-15,,North Shore United,Miramar Rangers,4,1,,,,,,,RSSSF,rsssf:nz98:55,,data aproximada (RSSSF: de 15 a 16/11)
+1997-98-0016,1997/98,Fase de liga,,4,1997-11-22,,Mount Wellington,Napier City Rovers,3,4,,,,,,,RSSSF,rsssf:nz98:59,,data aproximada (RSSSF: de 22 a 23/11)
+1997-98-0017,1997/98,Fase de liga,,4,1997-11-22,,Team Otago,Central United,3,1,,,,,,,RSSSF,rsssf:nz98:60,,data aproximada (RSSSF: de 22 a 23/11)
+1997-98-0018,1997/98,Fase de liga,,4,1997-11-22,,Miramar Rangers,Woolston,2,2,,,,,,,RSSSF,rsssf:nz98:61,,data aproximada (RSSSF: de 22 a 23/11)
+1997-98-0019,1997/98,Fase de liga,,4,1997-11-22,,Nelson Suburbs,Lower Hutt City,2,0,,,,,,,RSSSF,rsssf:nz98:62,,data aproximada (RSSSF: de 22 a 23/11)
+1997-98-0020,1997/98,Fase de liga,,4,1997-11-22,,Waitakere City,North Shore United,0,0,,,,,,,RSSSF,rsssf:nz98:63,,data aproximada (RSSSF: de 22 a 23/11)
+1997-98-0021,1997/98,Fase de liga,,5,1997-11-29,,Lower Hutt City,Napier City Rovers,0,3,,,,,,,RSSSF,rsssf:nz98:67,,data aproximada (RSSSF: de 29 a 30/11)
+1997-98-0022,1997/98,Fase de liga,,5,1997-11-29,,Central United,Nelson Suburbs,0,2,,,,,,,RSSSF,rsssf:nz98:68,,data aproximada (RSSSF: de 29 a 30/11)
+1997-98-0023,1997/98,Fase de liga,,5,1997-11-29,,North Shore United,Team Otago,4,3,,,,,,,RSSSF,rsssf:nz98:69,,data aproximada (RSSSF: de 29 a 30/11)
+1997-98-0024,1997/98,Fase de liga,,5,1997-11-29,,Woolston,Waitakere City,2,2,,,,,,,RSSSF,rsssf:nz98:70,,data aproximada (RSSSF: de 29 a 30/11)
+1997-98-0025,1997/98,Fase de liga,,5,1997-11-29,,Melville United,Miramar Rangers,6,2,,,,,,,RSSSF,rsssf:nz98:71,,data aproximada (RSSSF: de 29 a 30/11)
+1997-98-0026,1997/98,Fase de liga,,6,1997-12-06,,Waitakere City,Melville United,2,0,,,,,,,RSSSF,rsssf:nz98:75,,data aproximada (RSSSF: de 6 a 7/12)
+1997-98-0027,1997/98,Fase de liga,,6,1997-12-06,,Napier City Rovers,Central United,6,3,,,,,,,RSSSF,rsssf:nz98:76,,data aproximada (RSSSF: de 6 a 7/12)
+1997-98-0028,1997/98,Fase de liga,,6,1997-12-06,,Mount Wellington,Lower Hutt City,1,2,,,,,,,RSSSF,rsssf:nz98:77,,data aproximada (RSSSF: de 6 a 7/12)
+1997-98-0029,1997/98,Fase de liga,,6,1997-12-06,,Team Otago,Woolston,1,2,,,,,,,RSSSF,rsssf:nz98:78,,data aproximada (RSSSF: de 6 a 7/12)
+1997-98-0030,1997/98,Fase de liga,,6,1997-12-06,,Nelson Suburbs,North Shore United,2,1,,,,,,,RSSSF,rsssf:nz98:79,,data aproximada (RSSSF: de 6 a 7/12)
+1997-98-0031,1997/98,Fase de liga,,7,1997-12-13,,North Shore United,Napier City Rovers,1,2,,,,,,,RSSSF,rsssf:nz98:83,,data aproximada (RSSSF: de 13 a 14/12)
+1997-98-0032,1997/98,Fase de liga,,7,1997-12-13,,Melville United,Team Otago,1,2,,,,,,,RSSSF,rsssf:nz98:84,,data aproximada (RSSSF: de 13 a 14/12)
+1997-98-0033,1997/98,Fase de liga,,7,1997-12-13,,Miramar Rangers,Mount Wellington,1,0,,,,,,,RSSSF,rsssf:nz98:85,,data aproximada (RSSSF: de 13 a 14/12)
+1997-98-0034,1997/98,Fase de liga,,7,1997-12-13,,Woolston,Nelson Suburbs,2,2,,,,,,,RSSSF,rsssf:nz98:86,,data aproximada (RSSSF: de 13 a 14/12)
+1997-98-0035,1997/98,Fase de liga,,7,1997-12-13,,Central United,Lower Hutt City,6,1,,,,,,,RSSSF,rsssf:nz98:87,,data aproximada (RSSSF: de 13 a 14/12)
+1997-98-0036,1997/98,Fase de liga,,8,1997-12-20,,Lower Hutt City,North Shore United,1,3,,,,,,,RSSSF,rsssf:nz98:91,,data aproximada (RSSSF: de 20 a 21/12)
+1997-98-0037,1997/98,Fase de liga,,8,1997-12-20,,Mount Wellington,Central United,2,3,,,,,,,RSSSF,rsssf:nz98:92,,data aproximada (RSSSF: de 20 a 21/12)
+1997-98-0038,1997/98,Fase de liga,,8,1997-12-20,,Napier City Rovers,Woolston,8,1,,,,,,,RSSSF,rsssf:nz98:93,,data aproximada (RSSSF: de 20 a 21/12)
+1997-98-0039,1997/98,Fase de liga,,8,1997-12-20,,Nelson Suburbs,Melville United,4,3,,,,,,,RSSSF,rsssf:nz98:94,,data aproximada (RSSSF: de 20 a 21/12)
+1997-98-0040,1997/98,Fase de liga,,8,1997-12-20,,Waitakere City,Miramar Rangers,2,2,,,,,,,RSSSF,rsssf:nz98:95,,data aproximada (RSSSF: de 20 a 21/12)
+1997-98-0041,1997/98,Fase de liga,,9,1998-01-10,,North Shore United,Central United,3,0,,,,,,,RSSSF,rsssf:nz98:99,,data aproximada (RSSSF: de 10 a 11/01)
+1997-98-0042,1997/98,Fase de liga,,9,1998-01-10,,Miramar Rangers,Team Otago,3,3,,,,,,,RSSSF,rsssf:nz98:100,,data aproximada (RSSSF: de 10 a 11/01)
+1997-98-0043,1997/98,Fase de liga,,9,1998-01-10,,Woolston,Lower Hutt City,6,4,,,,,,,RSSSF,rsssf:nz98:101,,data aproximada (RSSSF: de 10 a 11/01)
+1997-98-0044,1997/98,Fase de liga,,9,1998-01-10,,Melville United,Napier City Rovers,1,3,,,,,,,RSSSF,rsssf:nz98:102,,data aproximada (RSSSF: de 10 a 11/01)
+1997-98-0045,1997/98,Fase de liga,,9,1998-01-10,,Waitakere City,Mount Wellington,0,2,,,,,,,RSSSF,rsssf:nz98:103,,data aproximada (RSSSF: de 10 a 11/01)
+1997-98-0046,1997/98,Fase de liga,,10,1998-01-17,,North Shore United,Mount Wellington,3,2,,,,,,,RSSSF,rsssf:nz98:107,,data aproximada (RSSSF: de 17 a 18/01)
+1997-98-0047,1997/98,Fase de liga,,10,1998-01-17,,Lower Hutt City,Melville United,3,3,,,,,,,RSSSF,rsssf:nz98:108,,data aproximada (RSSSF: de 17 a 18/01)
+1997-98-0048,1997/98,Fase de liga,,10,1998-01-17,,Team Otago,Waitakere City,2,1,,,,,,,RSSSF,rsssf:nz98:109,,data aproximada (RSSSF: de 17 a 18/01)
+1997-98-0049,1997/98,Fase de liga,,10,1998-01-17,,Nelson Suburbs,Miramar Rangers,0,1,,,,,,,RSSSF,rsssf:nz98:110,,data aproximada (RSSSF: de 17 a 18/01)
+1997-98-0050,1997/98,Fase de liga,,10,1998-01-17,,Central United,Woolston,3,1,,,,,,,RSSSF,rsssf:nz98:111,,data aproximada (RSSSF: de 17 a 18/01)
+1997-98-0051,1997/98,Fase de liga,,11,1998-01-24,,Waitakere City,Nelson Suburbs,3,0,,,,,,,RSSSF,rsssf:nz98:115,,data aproximada (RSSSF: de 24 a 25/01)
+1997-98-0052,1997/98,Fase de liga,,11,1998-01-24,,Mount Wellington,Team Otago,1,2,,,,,,,RSSSF,rsssf:nz98:116,,data aproximada (RSSSF: de 24 a 25/01)
+1997-98-0053,1997/98,Fase de liga,,11,1998-01-24,,Miramar Rangers,Napier City Rovers,0,0,,,,,,,RSSSF,rsssf:nz98:117,,data aproximada (RSSSF: de 24 a 25/01)
+1997-98-0054,1997/98,Fase de liga,,11,1998-01-24,,Woolston,North Shore United,2,5,,,,,,,RSSSF,rsssf:nz98:118,,data aproximada (RSSSF: de 24 a 25/01)
+1997-98-0055,1997/98,Fase de liga,,11,1998-01-24,,Melville United,Central United,1,5,,,,,,,RSSSF,rsssf:nz98:119,,data aproximada (RSSSF: de 24 a 25/01)
 1997-98-0056,1997/98,Fase de liga,,12,1998-01-31,,Team Otago,Nelson Suburbs,1,3,,,,,,,RSSSF,rsssf:nz98:123,,
 1997-98-0057,1997/98,Fase de liga,,12,1998-01-31,,Waitakere City,Napier City Rovers,9,5,,,,,,,RSSSF,rsssf:nz98:124,,
 1997-98-0058,1997/98,Fase de liga,,12,1998-01-31,,Mount Wellington,Woolston,1,1,,,,,,,RSSSF,rsssf:nz98:125,,
@@ -4163,46 +4163,46 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0068,1997/98,Fase de liga,,14,1998-02-08,,Miramar Rangers,North Shore United,3,1,,,,,,,RSSSF,rsssf:nz98:141,,played later
 1997-98-0069,1997/98,Fase de liga,,14,1998-02-08,,Nelson Suburbs,Napier City Rovers,1,2,,,,,,,RSSSF,rsssf:nz98:142,,
 1997-98-0070,1997/98,Fase de liga,,14,1998-02-08,,Waitakere City,Central United,3,4,,,,,,,RSSSF,rsssf:nz98:143,,
-1997-98-0071,1997/98,Fase de liga,,15,1998-02-14,,Lower Hutt City,Nelson Suburbs,2,1,,,,,,,RSSSF,rsssf:nz98:147,,
-1997-98-0072,1997/98,Fase de liga,,15,1998-02-14,,Central United,Team Otago,3,1,,,,,,,RSSSF,rsssf:nz98:148,,
-1997-98-0073,1997/98,Fase de liga,,15,1998-02-14,,Napier City Rovers,Mount Wellington,4,1,,,,,,,RSSSF,rsssf:nz98:149,,
-1997-98-0074,1997/98,Fase de liga,,15,1998-02-14,,North Shore United,Waitakere City,2,2,,,,,,,RSSSF,rsssf:nz98:150,,
-1997-98-0075,1997/98,Fase de liga,,15,1998-02-14,,Woolston,Miramar Rangers,2,4,,,,,,,RSSSF,rsssf:nz98:151,,
-1997-98-0076,1997/98,Fase de liga,,16,1998-02-21,,Team Otago,North Shore United,2,3,,,,,,,RSSSF,rsssf:nz98:155,,
-1997-98-0077,1997/98,Fase de liga,,16,1998-02-21,,Waitakere City,Woolston,2,1,,,,,,,RSSSF,rsssf:nz98:156,,
-1997-98-0078,1997/98,Fase de liga,,16,1998-02-21,,Napier City Rovers,Lower Hutt City,4,2,,,,,,,RSSSF,rsssf:nz98:157,,
-1997-98-0079,1997/98,Fase de liga,,16,1998-02-21,,Miramar Rangers,Melville United,2,2,,,,,,,RSSSF,rsssf:nz98:158,,
-1997-98-0080,1997/98,Fase de liga,,16,1998-02-21,,Nelson Suburbs,Central United,2,2,,,,,,,RSSSF,rsssf:nz98:159,,
+1997-98-0071,1997/98,Fase de liga,,15,1998-02-14,,Lower Hutt City,Nelson Suburbs,2,1,,,,,,,RSSSF,rsssf:nz98:147,,data aproximada (RSSSF: de 14 a 15/02)
+1997-98-0072,1997/98,Fase de liga,,15,1998-02-14,,Central United,Team Otago,3,1,,,,,,,RSSSF,rsssf:nz98:148,,data aproximada (RSSSF: de 14 a 15/02)
+1997-98-0073,1997/98,Fase de liga,,15,1998-02-14,,Napier City Rovers,Mount Wellington,4,1,,,,,,,RSSSF,rsssf:nz98:149,,data aproximada (RSSSF: de 14 a 15/02)
+1997-98-0074,1997/98,Fase de liga,,15,1998-02-14,,North Shore United,Waitakere City,2,2,,,,,,,RSSSF,rsssf:nz98:150,,data aproximada (RSSSF: de 14 a 15/02)
+1997-98-0075,1997/98,Fase de liga,,15,1998-02-14,,Woolston,Miramar Rangers,2,4,,,,,,,RSSSF,rsssf:nz98:151,,data aproximada (RSSSF: de 14 a 15/02)
+1997-98-0076,1997/98,Fase de liga,,16,1998-02-21,,Team Otago,North Shore United,2,3,,,,,,,RSSSF,rsssf:nz98:155,,data aproximada (RSSSF: de 21 a 22/02)
+1997-98-0077,1997/98,Fase de liga,,16,1998-02-21,,Waitakere City,Woolston,2,1,,,,,,,RSSSF,rsssf:nz98:156,,data aproximada (RSSSF: de 21 a 22/02)
+1997-98-0078,1997/98,Fase de liga,,16,1998-02-21,,Napier City Rovers,Lower Hutt City,4,2,,,,,,,RSSSF,rsssf:nz98:157,,data aproximada (RSSSF: de 21 a 22/02)
+1997-98-0079,1997/98,Fase de liga,,16,1998-02-21,,Miramar Rangers,Melville United,2,2,,,,,,,RSSSF,rsssf:nz98:158,,data aproximada (RSSSF: de 21 a 22/02)
+1997-98-0080,1997/98,Fase de liga,,16,1998-02-21,,Nelson Suburbs,Central United,2,2,,,,,,,RSSSF,rsssf:nz98:159,,data aproximada (RSSSF: de 21 a 22/02)
 1997-98-0081,1997/98,Fase de liga,,17,1998-02-28,,Lower Hutt City,Mount Wellington,1,1,,,,,,,RSSSF,rsssf:nz98:163,,
 1997-98-0082,1997/98,Fase de liga,,17,1998-02-28,,Central United,Napier City Rovers,4,3,,,,,,,RSSSF,rsssf:nz98:164,,
 1997-98-0083,1997/98,Fase de liga,,17,1998-02-28,,North Shore United,Nelson Suburbs,4,0,,,,,,,RSSSF,rsssf:nz98:165,,
 1997-98-0084,1997/98,Fase de liga,,17,1998-02-28,,Woolston,Team Otago,5,3,,,,,,,RSSSF,rsssf:nz98:166,,
 1997-98-0085,1997/98,Fase de liga,,17,1998-02-28,,Melville United,Waitakere City,4,5,,,,,,,RSSSF,rsssf:nz98:167,,
-1997-98-0086,1997/98,Fase de liga,,18,1998-03-07,,Lower Hutt City,Central United,0,3,,,,,,,RSSSF,rsssf:nz98:171,,
-1997-98-0087,1997/98,Fase de liga,,18,1998-03-07,,Mount Wellington,Miramar Rangers,0,3,,,,,,,RSSSF,rsssf:nz98:172,,
-1997-98-0088,1997/98,Fase de liga,,18,1998-03-07,,Napier City Rovers,North Shore United,4,0,,,,,,,RSSSF,rsssf:nz98:173,,
-1997-98-0089,1997/98,Fase de liga,,18,1998-03-07,,Team Otago,Melville United,4,1,,,,,,,RSSSF,rsssf:nz98:174,,
-1997-98-0090,1997/98,Fase de liga,,18,1998-03-07,,Nelson Suburbs,Woolston,4,4,,,,,,,RSSSF,rsssf:nz98:175,,
+1997-98-0086,1997/98,Fase de liga,,18,1998-03-07,,Lower Hutt City,Central United,0,3,,,,,,,RSSSF,rsssf:nz98:171,,data aproximada (RSSSF: de 7 a 8/03)
+1997-98-0087,1997/98,Fase de liga,,18,1998-03-07,,Mount Wellington,Miramar Rangers,0,3,,,,,,,RSSSF,rsssf:nz98:172,,data aproximada (RSSSF: de 7 a 8/03)
+1997-98-0088,1997/98,Fase de liga,,18,1998-03-07,,Napier City Rovers,North Shore United,4,0,,,,,,,RSSSF,rsssf:nz98:173,,data aproximada (RSSSF: de 7 a 8/03)
+1997-98-0089,1997/98,Fase de liga,,18,1998-03-07,,Team Otago,Melville United,4,1,,,,,,,RSSSF,rsssf:nz98:174,,data aproximada (RSSSF: de 7 a 8/03)
+1997-98-0090,1997/98,Fase de liga,,18,1998-03-07,,Nelson Suburbs,Woolston,4,4,,,,,,,RSSSF,rsssf:nz98:175,,data aproximada (RSSSF: de 7 a 8/03)
 1997-98-0091,1997/98,Fase de liga,,19,1998-03-14,,Central United,Mount Wellington,1,1,,,,,,,RSSSF,rsssf:nz98:179,,
 1997-98-0092,1997/98,Fase de liga,,19,1998-03-14,,North Shore United,Lower Hutt City,5,2,,,,,,,RSSSF,rsssf:nz98:180,,
 1997-98-0093,1997/98,Fase de liga,,19,1998-03-14,,Miramar Rangers,Waitakere City,1,2,,,,,,,RSSSF,rsssf:nz98:181,,
 1997-98-0094,1997/98,Fase de liga,,19,1998-03-14,,Woolston,Napier City Rovers,0,0,,,,,,,RSSSF,rsssf:nz98:182,,
 1997-98-0095,1997/98,Fase de liga,,19,1998-03-14,,Melville United,Nelson Suburbs,5,2,,,,,,,RSSSF,rsssf:nz98:183,,
-1997-98-0096,1997/98,Fase de liga,,20,1998-03-21,,Lower Hutt City,Woolston,1,0,,,,,,,RSSSF,rsssf:nz98:187,,
-1997-98-0097,1997/98,Fase de liga,,20,1998-03-21,,Team Otago,Miramar Rangers,2,7,,,,,,,RSSSF,rsssf:nz98:188,,
-1997-98-0098,1997/98,Fase de liga,,20,1998-03-21,,Central United,North Shore United,9,2,,,,,,,RSSSF,rsssf:nz98:189,,
-1997-98-0099,1997/98,Fase de liga,,20,1998-03-21,,Napier City Rovers,Melville United,5,1,,,,,,,RSSSF,rsssf:nz98:190,,
-1997-98-0100,1997/98,Fase de liga,,20,1998-03-21,,Mount Wellington,Waitakere City,2,2,,,,,,,RSSSF,rsssf:nz98:191,,
-1997-98-0101,1997/98,Fase de liga,,21,1998-03-28,,Mount Wellington,North Shore United,0,1,,,,,,,RSSSF,rsssf:nz98:195,,
-1997-98-0102,1997/98,Fase de liga,,21,1998-03-28,,Miramar Rangers,Nelson Suburbs,5,2,,,,,,,RSSSF,rsssf:nz98:196,,
-1997-98-0103,1997/98,Fase de liga,,21,1998-03-28,,Woolston,Central United,1,5,,,,,,,RSSSF,rsssf:nz98:197,,
-1997-98-0104,1997/98,Fase de liga,,21,1998-03-28,,Waitakere City,Team Otago,4,3,,,,,,,RSSSF,rsssf:nz98:198,,
-1997-98-0105,1997/98,Fase de liga,,21,1998-03-28,,Melville United,Lower Hutt City,4,2,,,,,,,RSSSF,rsssf:nz98:199,,
-1997-98-0106,1997/98,Fase de liga,,22,1998-04-04,,North Shore United,Woolston,1,2,,,,,,,RSSSF,rsssf:nz98:203,,
-1997-98-0107,1997/98,Fase de liga,,22,1998-04-04,,Team Otago,Mount Wellington,1,2,,,,,,,RSSSF,rsssf:nz98:204,,
-1997-98-0108,1997/98,Fase de liga,,22,1998-04-04,,Napier City Rovers,Miramar Rangers,1,1,,,,,,,RSSSF,rsssf:nz98:205,,
-1997-98-0109,1997/98,Fase de liga,,22,1998-04-04,,Nelson Suburbs,Waitakere City,4,2,,,,,,,RSSSF,rsssf:nz98:206,,
-1997-98-0110,1997/98,Fase de liga,,22,1998-04-04,,Central United,Melville United,2,1,,,,,,,RSSSF,rsssf:nz98:207,,
+1997-98-0096,1997/98,Fase de liga,,20,1998-03-21,,Lower Hutt City,Woolston,1,0,,,,,,,RSSSF,rsssf:nz98:187,,data aproximada (RSSSF: de 21 a 22/03)
+1997-98-0097,1997/98,Fase de liga,,20,1998-03-21,,Team Otago,Miramar Rangers,2,7,,,,,,,RSSSF,rsssf:nz98:188,,data aproximada (RSSSF: de 21 a 22/03)
+1997-98-0098,1997/98,Fase de liga,,20,1998-03-21,,Central United,North Shore United,9,2,,,,,,,RSSSF,rsssf:nz98:189,,data aproximada (RSSSF: de 21 a 22/03)
+1997-98-0099,1997/98,Fase de liga,,20,1998-03-21,,Napier City Rovers,Melville United,5,1,,,,,,,RSSSF,rsssf:nz98:190,,data aproximada (RSSSF: de 21 a 22/03)
+1997-98-0100,1997/98,Fase de liga,,20,1998-03-21,,Mount Wellington,Waitakere City,2,2,,,,,,,RSSSF,rsssf:nz98:191,,data aproximada (RSSSF: de 21 a 22/03)
+1997-98-0101,1997/98,Fase de liga,,21,1998-03-28,,Mount Wellington,North Shore United,0,1,,,,,,,RSSSF,rsssf:nz98:195,,data aproximada (RSSSF: de 28 a 29/03)
+1997-98-0102,1997/98,Fase de liga,,21,1998-03-28,,Miramar Rangers,Nelson Suburbs,5,2,,,,,,,RSSSF,rsssf:nz98:196,,data aproximada (RSSSF: de 28 a 29/03)
+1997-98-0103,1997/98,Fase de liga,,21,1998-03-28,,Woolston,Central United,1,5,,,,,,,RSSSF,rsssf:nz98:197,,data aproximada (RSSSF: de 28 a 29/03)
+1997-98-0104,1997/98,Fase de liga,,21,1998-03-28,,Waitakere City,Team Otago,4,3,,,,,,,RSSSF,rsssf:nz98:198,,data aproximada (RSSSF: de 28 a 29/03)
+1997-98-0105,1997/98,Fase de liga,,21,1998-03-28,,Melville United,Lower Hutt City,4,2,,,,,,,RSSSF,rsssf:nz98:199,,data aproximada (RSSSF: de 28 a 29/03)
+1997-98-0106,1997/98,Fase de liga,,22,1998-04-04,,North Shore United,Woolston,1,2,,,,,,,RSSSF,rsssf:nz98:203,,data aproximada (RSSSF: de 4 a 5/04)
+1997-98-0107,1997/98,Fase de liga,,22,1998-04-04,,Team Otago,Mount Wellington,1,2,,,,,,,RSSSF,rsssf:nz98:204,,data aproximada (RSSSF: de 4 a 5/04)
+1997-98-0108,1997/98,Fase de liga,,22,1998-04-04,,Napier City Rovers,Miramar Rangers,1,1,,,,,,,RSSSF,rsssf:nz98:205,,data aproximada (RSSSF: de 4 a 5/04)
+1997-98-0109,1997/98,Fase de liga,,22,1998-04-04,,Nelson Suburbs,Waitakere City,4,2,,,,,,,RSSSF,rsssf:nz98:206,,data aproximada (RSSSF: de 4 a 5/04)
+1997-98-0110,1997/98,Fase de liga,,22,1998-04-04,,Central United,Melville United,2,1,,,,,,,RSSSF,rsssf:nz98:207,,data aproximada (RSSSF: de 4 a 5/04)
 1997-98-0111,1997/98,Semifinal,,,,,Central United,North Shore United,4,0,,,,,,,RSSSF,rsssf:nz98:227,,
 1997-98-0112,1997/98,Final,,,1998-04-18,,Napier City Rovers,Central United,5,2,,,,,,,RSSSF,rsssf:nz98:230,,"corrigido: a página não dá a data; ultimatenzsoccer (""1998 Grand Final"", Jeremy Ruane): ""Grand Final at Park Island on April 18"" (a de 1994 não está em nenhuma fonte achada)"
 1999-0001,1999,Fase regional,North Island Soccer League,1,1999-03-14,,Central United,Manawatu AFC,6,0,,,,,,,RSSSF,rsssf:nz99:50,,
@@ -4484,8 +4484,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0088,2000,Fase de liga,,18,2000-08-13,,Nelson Suburbs,Napier City Rovers,3,3,,,,,,,RSSSF,rsssf:nz00:266,,
 2000-0089,2000,Fase de liga,,18,2000-08-13,,Waitakere City,Central United,1,4,,,,,,,RSSSF,rsssf:nz00:268,,
 2000-0090,2000,Fase de liga,,18,2000-08-13,,Manawatu AFC,Mount Wellington,3,0,,,,,,,RSSSF,rsssf:nz00:270,,
-2000-0091,2000,Semifinal,,,2000-08-27,,Napier City Rovers,Dunedin Technical,2,2,4,3,,,,,RSSSF,rsssf:nz00:313,,após prorrogação; *]    [4-3 pen
-2000-0092,2000,Semifinal,,,2000-08-27,,Mount Wellington,Manawatu AFC,3,0,,,,,,,RSSSF,rsssf:nz00:315,,*] Game replayed as the ref was unaware that the golden goal
+2000-0091,2000,Semifinal,,,2000-08-27,,Napier City Rovers,Dunedin Technical,2,2,4,3,,,,,RSSSF,rsssf:nz00:313,,após prorrogação; 4-3 pen; Game replayed as the ref was unaware that the golden goal rule should've been applied.
+2000-0092,2000,Semifinal,,,2000-08-27,,Mount Wellington,Manawatu AFC,3,0,,,,,,,RSSSF,rsssf:nz00:315,,
 2000-0093,2000,Semifinal,,,2000-08-31,,Napier City Rovers,Dunedin Technical,3,0,,,,,,,RSSSF,rsssf:nz00:322,,
 2000-0094,2000,Final,,,2000-09-03,,Mount Wellington,Napier City Rovers,0,0,2,4,,,,,RSSSF,rsssf:nz00:327,,após prorrogação; 2-4 pen
 2001-0001,2001,Fase de liga,,1,2001-04-01,,Miramar Rangers,Manawatu AFC,2,0,,,,,,,RSSSF,rsssf:nz01:40,,

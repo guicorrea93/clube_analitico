@@ -118,7 +118,8 @@ def ler(ano: int) -> tuple[list[Jogo], list[str]]:
     jogos: list[Jogo] = []
     sem_res: list[str] = []
     fase, md, ano_exp, local = "", None, None, ("", "")
-    nota_data = ""   # "data entre 9 e 11/04 (RSSSF)": o cabeçalho com intervalo (revisão de 23/12/2026, TAHC-001)
+    nota_data = ""   # "data aproximada (RSSSF: de 9 a 11/04)": o cabeçalho com intervalo (TAHC-001, RC5-167)
+    md_int = None    # o 1º dia do intervalo
     ult: Jogo | None = None
     pre = PREFIXO.get(ano)
     for ini, fim in trechos:
@@ -143,9 +144,10 @@ def ler(ano: int) -> tuple[list[Jogo], list[str]]:
                 continue
             if nt or re.match(r"^(First|Second) Legs?", s):
                 mi = re.search(r"\[(" + "|".join(MESES) + r")[a-z]*\.? (\d{1,2})\s*-\s*(\d{1,2})\]", s)
-                if mi:
-                    md, ano_exp = None, None
-                    nota_data = f"data entre {int(mi[2])} e {int(mi[3])}/{MESES[mi[1]]:02d} (RSSSF: \"{mi[0][1:-1]}\")"
+                if mi:   # o 1º dia, aproximado: a regra do leitor comum (revisão de 24/12/2026, RC5-167)
+                    md, ano_exp = (MESES[mi[1]], int(mi[2])), None
+                    md_int = md
+                    nota_data = f"data aproximada (RSSSF: de {int(mi[2])} a {int(mi[3])}/{MESES[mi[1]]:02d})"
                 continue
             if s.startswith("["):
                 if re.match(r"^\[(dates?\b|tba\b|(" + "|".join(MESES) + r")\b)", s):   # data que não serve ("[Mar ?]", "[Feb 15,16]")
@@ -181,7 +183,7 @@ def ler(ano: int) -> tuple[list[Jogo], list[str]]:
                 continue
             ult = Jogo(ano, pagina, n, fase, md, ano_exp, mj["a"].strip(), b, r, (mj["n"] or "").strip(),
                        estadio=local[0], cidade=local[1])
-            if nota_data and md is None:
+            if nota_data and (md is None or md == md_int):
                 ult.nota_data = nota_data
             jogos.append(ult)
     _anos(jogos, ANO_FINAL.get(ano, ano))

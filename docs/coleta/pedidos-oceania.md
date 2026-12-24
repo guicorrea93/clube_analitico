@@ -1736,3 +1736,37 @@ na 1ª fase e o Ultimate NZ Soccer dá folga e 0-2 com o Technical na 2ª (a cop
 7. **Ids corrigidos (para a revisão reconferir):** KIR1-001. Conferido com o pacote anterior: só a linha de 2017 mudou na
    `classificacao_final.csv`; 2006, 2023 e 2025 ficaram iguais.
 8. **Próxima:** a revisão reconfere o KIR1-001.
+
+## Revisão de 24/12, parte 1 de 4: código comum nas 1ªs divisões — 24/12/2026
+
+1. **O que foi feito:**
+   - **RC5-167 (datas):**
+     - o intervalo ("[May 13-17]", "Round 1 (Nov 1-2)", "[Sep 8-10?]") fica com o 1º dia e a nota "data aproximada (RSSSF:
+       de 13 a 17/05)". É uma regra só para todas as competições, também a tah-copa, que antes ficava sem data;
+     - "[early May]" e "[End of Nov]" ficam sem data, com a nota, e o texto não vai mais para os autores;
+     - "[Jun 25; postponed from Mar 25-26]" fica em 25/06 (o intervalo do adiamento não conta);
+     - na fij-2, os jogos abandonados guardam a nota da data (Rewa x Rakiraki de 1999).
+   - **RC5-140:** "~90" é minuto aproximado. O "~" saiu do nome dos 7 autores (tah-1, fij-1, nzl-1, png-1, sol-1), e 9 gols da
+     fij-1 de 2008 que não eram lidos entraram.
+   - **RC5-139 (os 8 que faltavam):**
+     - as notas em duas colunas ao lado dos autores voltam para o jogo (fij-1 2008 e 2009, ncl-1 2011 Mont-Dore x Magenta,
+       agora com "placar em campo 2-4"; de quebra, o Nadi x Suva de 2008);
+     - a 2ª linha de nota entre colchetes vai para a observação (fij-1 2008, Labasa x Rewa e Navua x Nasinu, com os autores
+       no gols.csv);
+     - o "[?] 4-2 Manu Ura" da tah-1 2004/05 sai dos autores do Tefana x Dragon e fica como nota na edição;
+     - a nota "[*] Game replayed..." da nzl-1 2000 vai para o Napier City x Dunedin Tech;
+     - a fij-1 2001 Nasinu x Lautoka tem a nota inteira e a da data depois.
+   - **RC5-168:** png-1 2013, os dois jogos dizem "data do ogol (a da rodada 8 no ogol); a RSSSF não tem a data".
+2. **Commit:** "Coleta Oceania: revisão de 24/12, parte 1 (código comum nas 1ªs divisões)".
+3. **Teste de carga:** OK nos dois testes, nas 10 que mudaram (nzl-1, fij-1, fij-2, cok-1, tah-1, tah-copa, ncl-1, sol-1,
+   png-1, tga-copa). As outras 21 saíram iguais.
+4. **Pedidos ao banco e ao painel (agente 1):** recarregar a tah-1 (o "~" do RC5-140 está no ar), a fij-1, a nzl-1, a ncl-1,
+   a png-1 e a sol-1, que estão no site.
+5. **Decisões:**
+   - Do agente: no intervalo, entre as duas opções da revisão, o 1º dia com "data aproximada". Deixar sem data apagaria a data
+     de cerca de 160 jogos das ligas que estão no site, quase todos de rodadas de fim de semana ("Nov 1-2").
+6. **Ainda não feito:** as partes 2 (nzl-copa), 3 (nzl-2, tga-1, kir-1, fij-2, van-2) e 4 (copas).
+7. **Ids corrigidos (para a revisão reconferir):** RC5-139, RC5-140, RC5-167 e RC5-168. A observação repetida do TGAC-001
+   (tga-copa 2020) também sai, porque o pacote anterior era de antes do último ajuste.
+8. **Próxima:** parte 2, a nzl-copa (RC5-166, NZLC-017, NZLC-003, NZLC-006, NZLC-014, NZLC-015, NZLC-016, RC5-164,
+   RC5-165).

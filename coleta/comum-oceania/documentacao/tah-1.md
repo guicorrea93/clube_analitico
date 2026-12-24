@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 2647 (2639 com placar); **gols:** 11748; **gols com autor:** 112 (1%); **cartões:** 0.
 - **Clubes:** 34; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 79 edições; **tabelas publicadas guardadas para conferência:** 413 linhas.
-- **No banco:** sim; **último commit do pacote:** 66d93b53.
+- **No banco:** sim; **último commit do pacote:** c930d3c16.
 - **Observação da competição:** 1ª divisão do Taiti (Polinésia Francesa) de 1948 a 2025/26, uma edição por título, como na lista de campeões da RSSSF: Division d'Honneur, Division Fédérale (2003/04) e Ligue 1 (2008/09). A maioria das edições até 1998 tem só o campeão; jogos em 1968 (parte), 1969-1971 e de 1998/99 em diante (parte até 2004/05; 2011/12 só com as tabelas). Pontuação de 4 pontos por vitória, 2 por empate e 1 por derrota na maior parte dos anos recentes; a classificação traz os pontos oficiais.
 
 ## 2. Edições, fontes e regras
@@ -231,7 +231,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2001/02: o Juventus abandonou o campeonato no meio da temporada; a página da RSSSF traz só parte dos jogos (muitos só com "venceu"/"perdeu", sem placar, que ficam de fora) e tabelas às vezes parciais
 - 2002/03: a página da RSSSF traz só parte dos jogos (muitos só com "venceu"/"perdeu", sem placar, que ficam de fora) e tabelas às vezes parciais
 - 2003/04: a página da RSSSF traz só parte dos jogos (muitos só com "venceu"/"perdeu", sem placar, que ficam de fora) e tabelas às vezes parciais
-- 2004/05: a página da RSSSF traz só parte dos jogos (muitos só com "venceu"/"perdeu", sem placar, que ficam de fora) e tabelas às vezes parciais
+- 2004/05: na 1ª rodada, a RSSSF dá um "[?] 4-2 Manu Ura" sem o nome do mandante: fica de fora (revisão de 24/12/2026, RC5-139); a página da RSSSF traz só parte dos jogos (muitos só com "venceu"/"perdeu", sem placar, que ficam de fora) e tabelas às vezes parciais
 - 2008/09: a seleção sub-20 do Taiti ("Tahiti U-20") jogou a fase regular no lugar de um clube
 - 2010/11: o playoff do título só tem a tabela na RSSSF
 - 2011/12: a RSSSF só tem as tabelas da fase regular e do playoff do título

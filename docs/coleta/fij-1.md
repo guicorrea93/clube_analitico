@@ -4,7 +4,7 @@ Gerado por `python coleta/fij-1/importar.py`. Pacote em `data/coleta/fij-1/pacot
 
 ## Resumo
 
-- 50 edições (1977 a 2026), 28 com jogos; 2175 jogos, 6719 gols, 191 com autor.
+- 50 edições (1977 a 2026), 28 com jogos; 2175 jogos, 6719 gols, 201 com autor.
 - Escopo aprovado pelo Guilherme em 24/11/2026, depois de pesquisa a fundo (docstrings de `coleta/fij-1/edicoes.py` e `coleta/fij-1/clubes_fij.py`):
   - a 1ª divisão é a liga dos distritos (desde 1977); ficam de fora o Inter-District Championship, o National Club Championship, a Club Franchise League (2004/05-2006), as copas, a 2ª divisão e as repescagens;
   - 2003 = Ba (os Olympians, 1º na tabela, ganharam um jogo no tribunal; o Ba recorreu à justiça, a final de desempate nunca foi jogada e a federação deu o título ao Ba em 2006); 2010 = Ba (o título dado ao Lautoka no tribunal foi revogado);
@@ -69,7 +69,7 @@ Gerado por `python coleta/fij-1/importar.py`. Pacote em `data/coleta/fij-1/pacot
 | 2005 | fase de grupos (10 clubes) + grupo do título (6 clubes) + grupo do rebaixamento (4 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 79 | 81 | 215 | 1 | Ba FC | Navua | grupos, depois o Super 6 (título) e o Pepsi 4 (rebaixamento) |
 | 2006 | pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 109 | 109 | 365 | 0 | Ba FC | Nadi |  |
 | 2007 | fase regular (10 clubes) + grupo do título (6 clubes) + grupo do rebaixamento (4 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 87 | 87 | 282 | 40 | Labasa | Lautoka |  |
-| 2008 | fase regular (10 clubes) + grupo do título (6 clubes) + grupo do rebaixamento (4 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 87 | 87 | 311 | 32 | Ba FC | Labasa |  |
+| 2008 | fase regular (10 clubes) + grupo do título (6 clubes) + grupo do rebaixamento (4 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 87 | 87 | 311 | 42 | Ba FC | Labasa |  |
 | 2009 | pontos corridos (10 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 90 | 90 | 280 | 54 | Lautoka | Navua |  |
 | 2010 | pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 110 | 110 | 381 | 43 | Ba FC | Lautoka |  |
 | 2011 | pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 110 | 110 | 306 | 0 | Ba FC | Labasa |  |

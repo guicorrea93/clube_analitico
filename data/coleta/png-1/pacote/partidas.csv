@@ -282,11 +282,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0029,2013,Fase regular,,8,2013-03-23,,FC Port Moresby,Hekari United,1,1,,,,,,,RSSSF,rsssf:png2012a:92|ogol:4316282,,
 2013-0030,2013,Fase regular,,8,2013-03-23,,Oro FC,Eastern Stars,1,1,,,,,,,RSSSF,rsssf:png2012a:93|ogol:4316283,,
 2013-0031,2013,Fase regular,,8,2013-03-23,,Tavur,Morobe United,0,2,,,,,,,RSSSF,rsssf:png2012a:94|ogol:4316281,,
-2013-0032,2013,Fase regular,,8,2013-03-23,,Welgris Highlanders,Besta PNG United,1,2,,,,,,,RSSSF,rsssf:png2012a:96|ogol:4316284,,"inferred; data desconhecida (RSSSF: ""date?"")"
+2013-0032,2013,Fase regular,,8,2013-03-23,,Welgris Highlanders,Besta PNG United,1,2,,,,,,,RSSSF,rsssf:png2012a:96|ogol:4316284,,"inferred; data do ogol (a da rodada 8 no ogol); a RSSSF não tem a data (""date?"")"
 2013-0033,2013,Fase regular,,9,2013-03-20,,Hekari United,Welgris Highlanders,3,1,,,,,,,RSSSF,rsssf:png2012a:100|ogol:4316285,,
 2013-0034,2013,Fase regular,,9,2013-03-30,,Morobe United,FC Port Moresby,0,1,,,,,,,RSSSF,rsssf:png2012a:102|ogol:4316286,,
 2013-0035,2013,Fase regular,,9,2013-04-01,,Eastern Stars,Tavur,2,1,,,,,,,RSSSF,rsssf:png2012a:104|ogol:4316287,,
-2013-0036,2013,Fase regular,,9,2013-03-30,,Oro FC,Besta PNG United,0,1,,,,,,,RSSSF,rsssf:png2012a:106|ogol:4316288,,"inferred; data desconhecida (RSSSF: ""date?"")"
+2013-0036,2013,Fase regular,,9,2013-03-30,,Oro FC,Besta PNG United,0,1,,,,,,,RSSSF,rsssf:png2012a:106|ogol:4316288,,"inferred; data do ogol (a da rodada 9 no ogol); a RSSSF não tem a data (""date?"")"
 2013-0037,2013,Fase regular,,10,2013-04-07,,Eastern Stars,FC Port Moresby,1,1,,,,,,,RSSSF,rsssf:png2012a:110,,
 2013-0038,2013,Fase regular,,10,2013-04-07,,Welgris Highlanders,Oro FC,1,2,,,,,,,RSSSF,rsssf:png2012a:111|ogol:4316289,,
 2013-0039,2013,Fase regular,,10,2013-04-07,,Tavur,Besta PNG United,2,1,,,,,,,RSSSF,rsssf:png2012a:112|ogol:4316290,,

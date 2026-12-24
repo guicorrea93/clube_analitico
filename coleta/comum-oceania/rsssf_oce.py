@@ -170,6 +170,8 @@ def _linha_de_data(l: str) -> bool:
     s = l.strip().strip("[]():").strip().rstrip("?").strip()
     if not s or len(s) > 40:
         return False
+    if re.search(r"[A-Za-z]\.?\s+\d{1,2}\s*[-–]\s*\d{1,2}\b", s):
+        return False   # intervalo ("[May 13-17]"): vai para _data_com_texto, sem data (revisão de 24/12/2026, RC5-167)
     if not achar_data(s):
         return False
     if re.search(r"\d\s*-\s*\d{1,2}\s+\S", s) and _jogo(l):
@@ -180,6 +182,17 @@ def _linha_de_data(l: str) -> bool:
 
 
 _MES_DIA = r"(?:[A-Za-z]{3,9}\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-z]{3,9}\.?)"
+
+
+def intervalo(s: str) -> tuple[tuple[int, int, None], str] | None:
+    """"Nov 1-2", "May 13-17", "Sep 8-10?" -> ((mês, 1º dia, None), "data aproximada (RSSSF: de 13 a 17/05)") (revisão de
+    24/12/2026, RC5-167)."""
+    rx = r"([A-Za-z]{3,9})\.?\s+(\d{1,2})\s*[-–]\s*(\d{1,2})\s*\??"
+    mi = re.fullmatch(rx, s.strip())
+    if not mi or not _mes(mi.group(1)) or not int(mi.group(2)) < int(mi.group(3)) <= 31:
+        return None
+    mes = _mes(mi.group(1))
+    return (mes, int(mi.group(2)), None), f"data aproximada (RSSSF: de {int(mi.group(2))} a {int(mi.group(3))}/{mes:02d})"
 
 
 def _data_com_texto(s: str) -> tuple[str, tuple[int, int, int | None] | None, str, str] | None:
@@ -203,9 +216,14 @@ def _data_com_texto(s: str) -> tuple[str, tuple[int, int, int | None] | None, st
     # data, com a nota (revisão de 23/12, RC5-138: antes herdava a data de cima e o texto ia para os autores do jogo de cima)
     if re.fullmatch(r"dates?\s*\??|dates?\s+unknown|\?", dentro, re.I) or (re.fullmatch(r"[A-Za-z]{3,9}\.?", dentro) and _mes(dentro)):
         return "zera", None, f"data desconhecida (RSSSF: \"{dentro}\")", ""
-    # intervalo: "[Apr 9-11]" (jogos de volta em dias diferentes; TAHC-001)
-    if (mi := re.fullmatch(r"([A-Za-z]{3,9})\.?\s+(\d{1,2})\s*[-–]\s*(\d{1,2})", dentro)) and _mes(mi.group(1)):
-        return "zera", None, f"data entre {mi.group(2)} e {mi.group(3)}/{_mes(mi.group(1)):02d} (RSSSF)", ""
+    # "[early May]", "[mid Jun]", "[late Oct]", "[end of Aug]": sem data, com a nota (revisão de 24/12/2026, RC5-167)
+    if (mp := re.fullmatch(r"(?:early|mid|late|end of|beginning of|start of)[\s-]+([A-Za-z]{3,9})\.?", dentro, re.I)) and \
+            _mes(mp.group(1)):
+        return "zera", None, f"data desconhecida (RSSSF: \"{dentro}\")", ""
+    # intervalo: "[Apr 9-11]", "[Nov 1-2]": o 1º dia, como data aproximada, com o intervalo na nota; uma regra só para todas as
+    # competições (revisão de 24/12/2026, RC5-167; TAHC-001)
+    if (mi := intervalo(dentro)):
+        return "intervalo", mi[0], mi[1], ""
     if (m := re.fullmatch(r"(" + _MES_DIA + r")\s+or\s+(\d{1,2})", dentro)) and (md := achar_data(m.group(1))):
         return "zera", None, f"data: {md[1]} ou {m.group(2)}/{md[0]:02d} (RSSSF)", ""
     if (re.fullmatch(r"[A-Za-z]{3,9}(?:/[A-Za-z]{3,9})?\s*\?", dentro) and _mes(dentro.split("/")[0].rstrip(" ?"))) or \
@@ -357,6 +375,37 @@ def _continuacao(linhas: list[str], i: int) -> list[str]:
     return []
 
 
+def _duas_colunas(linhas: list[str]) -> list[str]:
+    """Nota aberta na linha do jogo que continua à direita dos autores, nas linhas de baixo (revisão de 24/12/2026, RC5-139):
+        "Nasinu        awd Labasa                [awarded 2-0; originally 1-2,"
+        "  [Aldrine Kilua 1-0;                    Labasa fielded improperly"
+        "   Salesi Ravusua 1-2]                   Rajnesh Kumar Junior]"
+    O pedaço da direita (na coluna da nota) volta para a linha do jogo, que fica com a nota inteira; a da esquerda fica só com
+    os autores. Só quando a nota fecha nessas linhas e ao menos uma delas tem autores à esquerda."""
+    for i, l in enumerate(linhas):
+        if "[" not in l or "]" in l[l.rindex("["):] or not _jogo(l):
+            continue
+        col = l.rindex("[")
+        direita, mudar, fechou = [], {}, False
+        for k in range(i + 1, min(i + 5, len(linhas))):
+            t = linhas[k]
+            if not t.strip() or _jogo(t):
+                break
+            m = re.match(r"^(.*\S)\s{3,}(\S[^\[]*)$", t)   # o último bloco de espaços separa as colunas
+            if not m or m.start(2) < col - 6:
+                break
+            direita.append(m.group(2).strip())
+            mudar[k] = m.group(1).rstrip()
+            if "]" in m.group(2):
+                fechou = True
+                break
+        if fechou:
+            linhas[i] = l.rstrip() + " " + " ".join(direita)
+            for k, t in mudar.items():
+                linhas[k] = t
+    return linhas
+
+
 def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list[tuple[str, str]] | None = None,
         ignorar: list[str] | None = None) -> tuple[list[Jogo], list[Tabela]]:
     """Jogos e tabelas de um trecho de página. fases: [(regex do título, nome da fase)]: um título que casa muda a
@@ -383,6 +432,8 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         aberta.nota = (aberta.nota + " " + txt.split("]")[0].strip()).strip()
         aberta.nota_aberta = not fecha
         if fecha:
+            if id(aberta) in pend:   # a nota da data, depois do fim da nota do jogo
+                aberta.nota = (aberta.nota + "; " + pend.pop(id(aberta))).strip("; ")
             aberta = None
 
     def fixa_data(md: tuple[int, int, int | None]) -> str | None:
@@ -400,6 +451,8 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         except ValueError:
             return None
 
+    linhas = _duas_colunas(list(linhas))
+    pend: dict[int, str] = {}   # nota da data de um jogo com a nota aberta: entra depois do fim da nota (RC5-139)
     pular: set[int] = set()   # linhas de continuação dos autores, já juntadas à linha de cima
     for i, l in enumerate(linhas):
         if aberta is not None and i - aberta.linha > 4:
@@ -412,6 +465,20 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             continue
         if ignorar and any(re.search(p, s, re.I) for p in ignorar):
             continue
+        if (mk := re.match(r"^(\[\*+\])\s+(\S.*)$", s)) and (alvo := next((j for j in reversed(jogos) if mk.group(1) in j.texto), None)):
+            # "[*] Game replayed as the ref was unaware...": a nota de rodapé vai para o jogo marcado com "[*]", com as linhas de
+            # baixo até a linha vazia (revisão de 24/12/2026, RC5-139: antes ia para o jogo de cima)
+            txt = mk.group(2)
+            for k in range(i + 1, min(i + 4, len(linhas))):
+                t = linhas[k].strip()
+                if not t or t.startswith("[") or _jogo(linhas[k]):
+                    break
+                txt += " " + t
+                pular.add(k)
+            alvo.nota = "; ".join(x for x in (re.sub(r"^\*+\]?\s*\[?|^\[\*+\]\s*", "", alvo.nota).strip(), txt) if x)
+            continue
+        if re.match(r"^\[\?\]\s+\d{1,2}\s*-\s*\d{1,2}\s+\S", s):
+            continue   # "[?]   4-2 Manu Ura": jogo sem o nome de um dos times (não é autor do jogo de cima; RC5-139)
         if aberta is not None and not s.startswith("[") and re.search(r"\S\s{3,}\S", s) and not _jogo(l) and not linha_tabela(l):
             # "Tupapa Maraerenga   bye        originally 0-4]", "Final Table:      Wantoks to finish second": o pedaço da direita
             # continua a nota aberta; o da esquerda segue como linha comum
@@ -435,8 +502,8 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             elif cont and ult_jogo is not None:
                 ult_jogo.nota = (ult_jogo.nota + " " + cont.rstrip("]")).strip()
             data = fixa_data(md) if md else None
-            data_obs = "data aproximada (RSSSF)" if tipo == "aprox" else txt if tipo == "zera" else ""
-            nota_uma = txt if tipo != "zera" else ""
+            data_obs = "data aproximada (RSSSF)" if tipo == "aprox" else txt if tipo in ("zera", "intervalo") else ""
+            nota_uma = txt if tipo not in ("zera", "intervalo") else ""
             continue
         if ult_jogo is not None and s.startswith("[") and (i - ult_l) <= 2:
             if aberta is not None and (mc := re.match(r"^\[([^\[\]]*)\]\s{2,}(\S.*)$", s)):
@@ -444,7 +511,10 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                 s, l = "[" + mc.group(1) + "]", "[" + mc.group(1) + "]"
                 continua(mc.group(2))
             if _NOTA_KW.search(s):
-                ult_jogo.nota = (ult_jogo.nota + " " + s.strip("[] ")).strip()
+                if "]" not in s and (extra := _continuacao(linhas, i)):   # a nota segue nas linhas de baixo, até o "]" (RC5-139)
+                    s = s + " " + " ".join(extra)
+                    pular.update(range(i + 1, i + 1 + len(extra)))
+                ult_jogo.nota = (ult_jogo.nota + " " + s.strip("[] ").split("]")[0].strip()).strip()
                 ult_l = i
                 continue
             if (a := _autores(l)):
@@ -489,6 +559,11 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             elif fase.startswith("Desempate"):
                 fase = ""
             md = achar_data(resto)
+            # só o intervalo que abre o colchete ou o parêntese ("Round 1 (Nov 1-2)"): "[Jun 25; postponed from Mar 25-26]" é 25/06
+            if md and (mi := intervalo(re.split(r"[;,\])]", re.sub(r"^[\s.:\-]*[\[(]*", "", resto))[0])):
+                # "Round 3 [Sep 10-12]": o 1º dia, aproximado, como na linha de data (revisão de 24/12/2026, RC5-167)
+                data, data_obs, nota_uma = fixa_data(mi[0]), mi[1], ""
+                continue
             data = fixa_data(md) if md else None
             # "Round 5 [Jun 24?]": data aproximada (revisão de 23/12, FIJ2-010: antes saía como certa)
             data_obs, nota_uma = ("data aproximada (RSSSF)" if md and re.search(r"\d\s*\?", resto) else ""), ""
@@ -512,9 +587,12 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         if j:
             d = fixa_data(j["data"]) if j["data"] else data
             nota = j["nota"]
-            if not j["data"]:
+            depois = ""   # com a nota aberta, a nota da data só entra depois do fim dela (RC5-139: "...but Lautoka used; data
+            if not j["data"]:   # desconhecida (RSSSF: "Jun") an ineligible player")
                 for x in (nota_uma, data_obs if d or not data_obs.startswith("data aproximada") else ""):
-                    if x:
+                    if x and j["aberta"]:
+                        depois = (depois + "; " if depois else "") + x
+                    elif x:
                         nota = (nota + "; " if nota else "") + x
                 nota_uma = ""
             ult_jogo = Jogo(i, j["a"], j["b"], j["gm"], j["gv"], rodada, d, secao, fase, grupo, j["especial"], nota, j["local"],
@@ -522,6 +600,8 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             jogos.append(ult_jogo)
             if j["aberta"]:
                 aberta = ult_jogo
+                if depois:
+                    pend[id(ult_jogo)] = depois
             ult_l = i
             continue
         if aberta is not None and "[" not in s and (i - ult_l) <= 3:
@@ -535,6 +615,8 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                 rodada = rodada if re.match(r"^\[", s) else rodada
         ult_jogo = None
     for j in jogos:
+        if id(j) in pend:   # nota aberta que não fechou: a nota da data entra no fim
+            j.nota = (j.nota + "; " + pend.pop(id(j))).strip("; ")
         oficial(j)
     _continuados(jogos)
     return [j for j in jogos if j.especial != "duplicado"], tabelas
@@ -562,7 +644,7 @@ def _continuados(jogos: list[Jogo]) -> None:
 _MATA_MATA = {"Oitavas de final", "Quartas de final", "Semifinal", "Final", "Desempate do título", "Desempate do 2º lugar",
               "Desempate do rebaixamento"}
 _NOTA_KW = re.compile(r"suspend|abandon|award|won the points|annul|not played|replay|forfeit|walk ?over|deducted|lost the points|"
-                      r"interrupt|continued|postponed|finished at|played (at|on)|was given", re.I)
+                      r"interrupt|continued|postponed|finished at|played (at|on)|was given|protest|ineligible|fielded|fielding", re.I)
 
 
 def oficial(j: Jogo) -> None:

@@ -30,6 +30,7 @@ def _lado(txt: str, contagem: bool) -> list[tuple[str, int | None, int | None, s
     txt = re.sub(r"(\d'?)\s+(?=[A-Z][a-z]*\.?\s|[A-Z][a-z]+'?[a-z]+\s)(?!OG\b|Own\b)", r"\1, ", txt)
     for item in re.split(r"\s*[,;]\s*", txt):
         item = item.strip().strip(".").replace("(pen)", "pen").replace("+1)", "+1")
+        item = re.sub(r"\s*~\s*(?=\d)", " ", item).strip()   # "~90": minuto aproximado (revisão de 24/12/2026, RC5-140)
         if not item:
             continue
         if re.fullmatch(r"\(?pen\.?\)?", item, re.I) and out:   # "pen." sozinho: o gol anterior foi de pênalti

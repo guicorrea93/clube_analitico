@@ -263,7 +263,7 @@ def main() -> None:
             jogos, sem_res, fonte = finais_da_lista(ano, lista[ano]), [], "RSSSF (lista de campeões)"
         sem_res_todos += sem_res
         for j in jogos:   # a nota do cabeçalho com intervalo de datas (TAHC-001)
-            if getattr(j, "nota_data", "") and not j.data:
+            if getattr(j, "nota_data", ""):
                 j.obs.append(j.nota_data)
         ordem_fases = list(dict.fromkeys(j.fase for j in jogos))
         for f, prox in zip(ordem_fases, ordem_fases[1:]):

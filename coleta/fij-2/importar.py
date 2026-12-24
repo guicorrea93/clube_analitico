@@ -391,6 +391,10 @@ def ler_rsssf(e: Ed) -> tuple[list[J], list[T], list[str]]:
             if lugares[j.linha]:
                 x.estadio, x.cidade, x.publico = lugares[j.linha]
             nota = j.nota or ""
+            # as notas de data do leitor comum ficam também nos jogos abandonados e decididos fora de campo (RC5-167)
+            datas_obs = re.findall(r"data aproximada \(RSSSF(?:: [^)]*)?\)|data desconhecida \(RSSSF: [^)]*\)", nota)
+            for gerada in datas_obs:
+                nota = nota.replace(gerada, "").strip(" ;,")
             if "drw" in nota:
                 x.gm = x.gv = None
                 x.esp = "emp"
@@ -419,9 +423,7 @@ def ler_rsssf(e: Ed) -> tuple[list[J], list[T], list[str]]:
             nota = re.sub(r"\d+-\d+ pen", "", nota).strip(" ,;")
             if re.search(r"\baet\b|asdet", j.texto) or j.prorrogacao:
                 x.obs.append("na prorrogação" + (" (gol de ouro)" if "asdet" in j.texto else ""))
-            for gerada in re.findall(r"data aproximada \(RSSSF\)|data desconhecida \(RSSSF: [^)]*\)", nota):   # do leitor comum
-                x.obs.append(gerada)
-                nota = nota.replace(gerada, "").strip(" ;,")
+            x.obs += datas_obs   # do leitor comum
             if nota:
                 x.obs.append(f"RSSSF: \"{nota}\"")
             jogos.append(x)
@@ -686,8 +688,8 @@ def main() -> None:
                 no_dia[(j.mandante, j.data)] += 1
                 no_dia[(j.visitante, j.data)] += 1
         for j in jogos:
-            if j.data and "data aproximada (RSSSF)" in j.obs and (no_dia[(j.mandante, j.data)] > 1 or no_dia[(j.visitante, j.data)] > 1):
-                j.obs = [o for o in j.obs if o != "data aproximada (RSSSF)"] + [
+            if j.data and any(o.startswith("data aproximada (RSSSF") for o in j.obs) and (no_dia[(j.mandante, j.data)] > 1 or no_dia[(j.visitante, j.data)] > 1):
+                j.obs = [o for o in j.obs if not o.startswith("data aproximada (RSSSF")] + [
                     f"data desconhecida (RSSSF: \"{j.data[8:10]}/{j.data[5:7]}?\", o dia de outro jogo do clube)"]
                 j.data = None
         # partidas e gols

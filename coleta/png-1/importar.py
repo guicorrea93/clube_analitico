@@ -94,8 +94,13 @@ def montar(e: Edicao, cps: dict, wcp: dict) -> dict:
         cand = [x for x in og.get((j.mandante, j.visitante), []) if (x["gols_mandante"], x["gols_visitante"]) == (j.gm, j.gv)]
         if len(cand) == 1:
             j.ogol_id = cand[0]["id"]
-            if j.origem in ("rodadas", "ogol"):   # o jogo de fora da página (replay) leva a data do abandonado no ogol
-                j.data = j.data or cand[0]["data"]
+            if j.origem in ("rodadas", "ogol") and not j.data and cand[0]["data"][:4] != "0000":
+                # o jogo de fora da página (replay) leva a data do abandonado no ogol; o "[date?]" da RSSSF diz de onde veio a data
+                # (revisão de 24/12/2026, RC5-168)
+                j.data = cand[0]["data"]
+                j.nota = re.sub(r"data desconhecida \(RSSSF: \"([^\"]*)\"\)",
+                                lambda m: f"data do ogol (a da rodada {cand[0]['rodada']} no ogol); a RSSSF não tem a data (\"{m[1]}\")",
+                                j.nota or "")
     fin = [j for j in jogos if j.fase == FINAL]
     if not d["vice"] and fin:
         d["vice"] = fin[-1].visitante if fin[-1].mandante == d["campeao"] else fin[-1].mandante

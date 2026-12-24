@@ -375,11 +375,21 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    nos jogos com o clube duas vezes no dia. tga-2: cidades. Abertos: FIJ2-011, VAN2-004 (placar do ogol). Carga OK nas 9.
    **As 6 partes do parecer de 23/12 estão feitas**: falta a revisão reconferir e o agente 1 recarregar. Recado no fim de
    `docs/coleta/pedidos-oceania.md` ("Revisão de 23/12, parte 6").
-48. **KIR1-001, o pedido da revisão de 24/12 (o único item que segurava a kir-1 fora do site; feito em 24/12).** Na
+48. **KIR1-001, o pedido da revisão de 24/12 (o único item que segurava a kir-1 fora do site; feito em 24/12).** No GitHub (193a0a7b). Na
    classificação da kir-1, o vencedor da disputa do 3º (também por W.O.) fica em 3º antes dos pontos (D-02): 2017 passa a
    Abemama 3º e Butaritari 4º; 2006, 2023 e 2025 iguais (só a linha de 2017 mudou no pacote). Carga OK. O resto do parecer
    de 24/12 (médio e baixo) fica para quando o Guilherme mandar. Recado no fim de `docs/coleta/pedidos-oceania.md`
    ("Revisão de 24/12: KIR1-001").
+49. **O resto do parecer de 24/12, parte 1 de 4: código comum nas 1ªs divisões (ordem do Guilherme, 24/12).** RC5-167:
+   intervalo de datas ("[May 13-17]", "Round 1 (Nov 1-2)", "[Sep 8-10?]") = o 1º dia, com "data aproximada (RSSSF: de 13 a
+   17/05)", uma regra só (`rsssf_oce.intervalo`; também a tah-copa, que antes ficava sem data); "[early May]", "[End of Nov]"
+   sem data, com a nota; o intervalo de dentro de "[Jun 25; postponed from Mar 25-26]" não conta. RC5-140: "~90" = minuto
+   aproximado (o "~" saía no nome do autor; os 5 `autores.py`). RC5-139: `rsssf_oce._duas_colunas` (nota aberta que continua à
+   direita dos autores volta para a linha do jogo), nota de rodapé "[*]" no jogo marcado, "[?] 4-2 Manu Ura" fora dos autores
+   (nota na edição da tah-1), 2ª linha de nota entre colchetes com continuação, e a nota da data só depois do fim da nota aberta.
+   RC5-168: png-1 2013, a observação diz que a data é a da rodada do ogol. fij-2: as notas de data também nos abandonados.
+   Carga OK nas 10 que mudaram (nzl-1, fij-1, fij-2, cok-1, tah-1, tah-copa, ncl-1, sol-1, png-1, tga-copa). Recado no fim de
+   `docs/coleta/pedidos-oceania.md` ("Revisão de 24/12, parte 1").
 
 ### Decisões do Guilherme (23/11)
 
