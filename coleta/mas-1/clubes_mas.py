@@ -14,12 +14,17 @@ na Wikipédia em inglês (data/coleta/mas-1/wikipedia/clubes/, consulta de 16/12
   (desfeito em 2022); Kelantan = Kelantan FA (desfeito em 2024); ATM = Armed Forces;
 - Johor Darul Ta'zim = Johor FC = PKENJ ("founded in 1972 as PKENJ FC, renamed Johor FC in 1996", nome atual em 2013)
   ≠ Johor FA, o time estadual campeão de 1991 ("Johor"), que hoje é o Johor Darul Ta'zim II;
-- separados: Kelantan ≠ Kelantan Darul Naim (= Kelantan United, de 2016) ≠ Kelantan The Real Warriors; Sarawak (o
+- separados: Kelantan ≠ Kelantan The Real Warriors (= Kelantan United, de 2016, = Kelantan Darul Naim, 2024; juntos
+  pela decisão D-97 de 16/12/2026, MAS1-009: o artigo en "founded 2016 as MPKB-BRI UBeS FC, 2017 as Kelantan United
+  FC, 2024 as Kelantan Darul Naim FC, 2025 as Kelantan The Real Warriors FC", o transfermarkt com um clube só, verein
+  77911, e a RSSSF "Kelantan United FC were renamed Kelantan Darul Naim FC"); Sarawak (o
   time da federação, desfeito em 2021) ≠ Sarawak United (comprado pela federação em 2019) ≠ Kuching City; Melaka United
   ≠ Melaka FC (2022) ≠ Melaka Telekom; Brunei FA (o time da federação do Brunei) ≠ DPMM (que "replaced the Brunei
   representative team" em 2005); Singapore FA (até 1994) ≠ Lions XII (2012-2015); T-Team ≠ Terengganu; PKNS ≠ Selangor;
   PKNP ≠ Perak; Petaling Jaya City (= MIFA, 2004) ≠ Selangor MPPJ;
-- a confirmar: o "Air Force" de 1988 (a Força Aérea; o Armed Forces não joga nesse ano) fica separado do ATM.
+- o "Air Force" de 1988 é o ATM, com o nome da época (decisão D-96 de 16/12/2026, MAS1-010: o arquivo
+  malaysiafootball-dimos chama o 17º de 1988 de "ATM", com os mesmos números, e a RSSSF chama de "Air Force" também o
+  time da 2ª divisão de 1992 que o dimos dá como ATM).
 """
 from __future__ import annotations
 
@@ -38,7 +43,6 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Johor FA": ("Johor Bahru", "Johor", "MAS"),
     "Kedah Darul Aman": ("Alor Setar", "Kedah", "MAS"),
     "Kelantan": ("Kota Bharu", "Kelantan", "MAS"),
-    "Kelantan Darul Naim": ("Kota Bharu", "Kelantan", "MAS"),
     "Kelantan The Real Warriors": ("Kota Bharu", "Kelantan", "MAS"),
     "Kuala Lumpur City": ("Kuala Lumpur", "Kuala Lumpur", "MAS"),
     "Kuala Muda Naza": ("Sungai Petani", "Kedah", "MAS"),
@@ -60,7 +64,6 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "PKNS": ("Shah Alam", "Selangor", "MAS"),
     "Plus FC": ("Kuala Lumpur", "Kuala Lumpur", "MAS"),
     "Public Bank": ("Kuala Lumpur", "Kuala Lumpur", "MAS"),
-    "Royal Malaysian Air Force": ("Kuala Lumpur", "Kuala Lumpur", "MAS"),
     "Sabah": ("Kota Kinabalu", "Sabah", "MAS"),
     "Sarawak": ("Kuching", "Sarawak", "MAS"),
     "Sarawak United": ("Kuching", "Sarawak", "MAS"),
@@ -79,8 +82,8 @@ CLUBES: dict[str, tuple[str, str, str]] = {
 # parênteses ("JOHOR  (Joh)") e sem "fa"/"fc" no fim
 REGRAS: list[tuple[str, str]] = [
     (r"^(atm|armed forces)$", "ATM"),
-    (r"^air force$", "Royal Malaysian Air Force"),
-    (r"^brunei( ds)?$", "Brunei FA"),
+    (r"^air force$", "ATM"),   # decisão D-96 (MAS1-010)
+    (r"^brunei( ds| d s)?$", "Brunei FA"),   # "Brunei D.S." no arquivo dimos
     (r"^((brunei )?dpmm( brunei)?)$", "DPMM"),
     (r"^felda united$", "Felda United"),
     (r"^harimau muda a$", "Harimau Muda A"),
@@ -88,9 +91,8 @@ REGRAS: list[tuple[str, str]] = [
     (r"^(darul ta ?zim|johor darul ta ?zim|johor)( fc)?$", None),   # resolvido em clube() (Johor x Johor FC)
     (r"^kedah( darul aman)?$", "Kedah Darul Aman"),
     (r"^kelantan$", "Kelantan"),
-    (r"^kelantan (united|darul naim)$", "Kelantan Darul Naim"),
-    (r"^kelantan (trw|the real warriors)$", "Kelantan The Real Warriors"),
-    (r"^(federal te?re?ritory|wilayah perseketuan|kl|k lumpur|kuala l|kuala lumpur( city)?)$", "Kuala Lumpur City"),
+    (r"^kelantan (united|darul naim|trw|the real warriors)$", "Kelantan The Real Warriors"),   # decisão D-97 (MAS1-009)
+    (r"^(federal te?re?ritory|wilayah perse(ke|ku)tuan|kl|k lumpur|kuala l|kuala lumpur( city)?)$", "Kuala Lumpur City"),
     (r"^kuala muda( naza)?$", "Kuala Muda Naza"),
     (r"^kuching city$", "Kuching City"),
     (r"^((singapore )?lions ?xii)$", "Lions XII"),
@@ -102,7 +104,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^pbapp$", "PBAPP"),
     (r"^pdrm$", "PDRM"),
     (r"^(penang|pulau pinang)( e&o)?$", "Penang"),
-    (r"^perak( ii)?$", "Perak"),
+    (r"^perak( ii| d r)?$", "Perak"),   # "Perak D.R" (Darul Ridzuan) no arquivo dimos
     (r"^perlis$", "Perlis"),
     (r"^(petaling jaya( city)?|pj rangers|pj city)$", "Petaling Jaya City"),
     (r"^pknp$", "PKNP"),
@@ -118,7 +120,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^singapo?u?ra?e?$", "Singapore FA"),
     (r"^(sri )?pahaa?ng$", "Sri Pahang"),
     (r"^(pbdkt )?t ?team$", "T-Team"),   # "T–Team" (travessão some na normalização)
-    (r"^t?rengganu|^terengganu$", "Terengganu"),
+    (r"^t?rengganu|^tere?ng?ganu$", "Terengganu"),   # "Terenganu" no arquivo dimos
     (r"^uitm$", "UiTM"),
     (r"^(upb )?myteam$|^upb myteam$", "UPB-MyTeam"),
 ]

@@ -28,18 +28,23 @@ Campeão, vice e 3º: a lista da RSSSF (`malaychamp.html`). 2020 interrompida pe
 Cup, a Charity Shield, a 2ª divisão (Premier League) e a 3ª (FAM League), os campeonatos estaduais e a repescagem.
 
 **Fontes:** RSSSF (`data/coleta/mas-1/rsssf/`, pasta `tablesm/`: uma página por temporada, ver `ARQUIVO` no
-`ler_rsssf.py`; tabelas de todas, com só os pontos em 1987, 1990 e 1991 e só os 3 primeiros em 1982; jogos de 1989 (25
-conhecidos), 1994, 1995 e 1996 em parte, de 1997 a 2010 e de 2013 em diante; autores dos gols em vários anos antigos);
-ogol (competição "liga-malaia", jogos de 2009, 2010 e de 2013 a 2024/25: `data/coleta/mas-1/ogol/` e
-`data/cache/ogol-mas-1/`); Wikipédia em inglês (artigos das temporadas de 1989 em diante, com a tabela e a matriz de
-resultados, e os artigos dos clubes, em `data/coleta/mas-1/wikipedia/`). A ESPN não tem a liga; o transfermarkt não foi
-baixado.
+`ler_rsssf.py`; tabelas de todas, com só os pontos em 1987, 1989, 1990, 1991 e 1993 e só os 3 primeiros em 1982; jogos
+de 1989 (25 conhecidos), 1994, 1995 e 1996 em parte, de 1997 a 2010 e de 2013 em diante; autores dos gols em vários anos
+antigos); ogol (competição "liga-malaia", jogos de 2009, 2010 e de 2013 a 2024/25: `data/coleta/mas-1/ogol/` e
+`data/cache/ogol-mas-1/`; a hora passada do horário de Brasília para o da Malásia); Wikipédia em inglês (artigos das
+temporadas de 1989 em diante, com a tabela e a matriz de resultados, e os artigos dos clubes, em
+`data/coleta/mas-1/wikipedia/`); arquivo malaysiafootball-dimos (blog, `data/coleta/mas-1/dimos/`, `ler_dimos.py`):
+os jogos de 1987 e 1989 e a tabela de 1987, só onde fecham com a RSSSF (decisão D-98). Da revisão de 16/12/2026: o
+transfermarkt (datas de 15 jogos do ogol e os artilheiros de 2017 a 2022, `data/cache/tmart-mas-1/`), o Soccerway (o
+placar de 2001 e 3 datas de 2017 e 2019, `data/cache/sw-mas-1/`) e a Wikipédia em malaio (artilheiros). A ESPN não tem a
+liga.
 
 **Clubes:** {n_cl}, com o país (Singapore FA e Lions XII, de Singapura; Brunei FA e DPMM, do Brunei). Nome atual (ou o
 último), sem "FC"; os times estaduais com o nome do estado. Identidade pela regra D-29 a, pelos artigos dos clubes
 (motivos no `coleta/mas-1/clubes_mas.py`): a privatização dos times estaduais (2020-2021) é troca de nome (Kuala Lumpur
 City = Federal Territory; Sri Pahang = Pahang FA; Kedah Darul Aman = Kedah FA...); Johor Darul Ta'zim = Johor FC ≠
-Johor FA (campeão de 1991); separados: Kelantan ≠ Kelantan Darul Naim, Sarawak ≠ Sarawak United, Melaka United ≠
+Johor FA (campeão de 1991); Kelantan The Real Warriors = Kelantan Darul Naim = Kelantan United (D-97); o "Air Force" de
+1988 é o ATM (D-96); separados: Kelantan ≠ Kelantan The Real Warriors, Sarawak ≠ Sarawak United, Melaka United ≠
 Melaka FC ≠ Melaka Telekom, Brunei FA ≠ DPMM, Singapore FA ≠ Lions XII.
 
 **Regras:** placar oficial; jogo decidido fora de campo (`awd`) com o placar dado e o de campo na observação; jogo
@@ -47,9 +52,14 @@ abandonado sem placar dado fica de fora. A liga nunca teve mata-mata: o da pági
 o ogol não tem, do ogol nos outros anos; o ogol e a RSSSF são casados pelo par e pela data mais perto; onde o ogol
 discorda da RSSSF ou da matriz da Wikipédia, fica o placar que fecha a tabela da RSSSF; a data da RSSSF entra quando a do
 ogol é a do dia seguinte ou põe um clube em dois jogos no dia. Correções com prova em `coleta/mas-1/explicacoes.py`.
-Classificação: a tabela final da RSSSF (a da Wikipédia em 1989, 1990 e 1993, quando a RSSSF só tem os pontos), com o
-campeão e o vice em cima. Pontos por vitória tirados da tabela (1999: o empate decidido nos pênaltis vale 2 ou 1).
-Rebaixado: o marcado na tabela da RSSSF. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+Classificação: a tabela final da RSSSF; quando ela só tem os pontos, as vitórias, empates, derrotas e gols da
+Wikipédia (1989, 1990 e 1993) ou do arquivo dimos (1987), com os pontos, a ordem e as notas da RSSSF; o campeão e o vice
+em cima. Pontos por vitória tirados da tabela, ou da época quando a tabela não tem vitórias (2 em 1983 e de 1990 a 1992;
+1999: o empate decidido nos pênaltis vale 2 ou 1). Rebaixado: o marcado na tabela da RSSSF e, fora do padrão
+(repescagem, play-off, divisão da liga em 1989, queda que a RSSSF não marca), o que a fonte chama de queda, com o motivo
+na observação (D-18); as saídas sem queda (desistência, licença negada, expulsão) com a nota da fonte. Artilheiro: a soma
+dos gols com autor quando ao menos 95% dos gols têm autor; nas outras temporadas, só onde duas fontes dão o mesmo
+jogador e os mesmos gols (D-75).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.

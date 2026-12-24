@@ -1,17 +1,16 @@
 clube,regiao,cidade,pais,nomes_fonte
-ATM,Kuala Lumpur,Kuala Lumpur,MAS,ogol:ATM FA:2013-2015|rsssf:Armed Forces:1983-1987|rsssf:ATM:2013-2015
+ATM,Kuala Lumpur,Kuala Lumpur,MAS,ogol:ATM FA:2013-2015|rsssf:Armed Forces:1983-1987|rsssf:Air Force:1988|rsssf:ATM:2013-2015
 Brunei FA,Brunei-Muara,Bandar Seri Begawan,BRU,rsssf:Brunei:1983-2000|rsssf:BRUNEI (Bru):1995|rsssf:Brunei DS:1999
 DPMM,Brunei-Muara,Bandar Seri Begawan,BRU,rsssf:DPMM Brunei:2006|rsssf:DPMM FC (Brunei):2007|rsssf:Brunei DPMM FC:2025
 Felda United,Pahang,Jengka,MAS,ogol:Felda United:2013-2020|rsssf:Felda United FC (Kuala Lumpur):2011-2017|rsssf:Felda United FC:2019-2020
 Harimau Muda A,Kuala Lumpur,Kuala Lumpur,MAS,rsssf:Harimau Muda A:2011
 Imigresen,Kuala Lumpur,Kuala Lumpur,MAS,rsssf:Imigresen FC:2025
 Johor Darul Ta'zim,Johor,Johor Bahru,MAS,ogol:Johor FC:2009-2024|rsssf:Johor FC:2002-2012|rsssf:Darul Ta'zim FC (Johor):2013-2025
-Johor FA,Johor,Johor Bahru,MAS,ogol:Johor FA:2010|rsssf:Johor:1983-2010|rsssf:JOHOR  (Joh):1995|wikipedia:Johor:1989-1993
-Kedah Darul Aman,Kedah,Alor Setar,MAS,ogol:Kedah FA:2009-2021|ogol:Kedah Darul Aman:2022-2024|rsssf:Kedah:1983-2020|rsssf:KEDAH  (Ked):1995|rsssf:Kedah Darul Aman FC:2021-2024|wikipedia:Kedah:1989-1993
-Kelantan,Kelantan,Kota Bharu,MAS,ogol:Kelantan FA:2009-2023|rsssf:Kelantan:1983-2018|rsssf:KELANTAN    (Kel):1995|rsssf:Kelantan FC:2023|wikipedia:Kelantan:1989-1993
-Kelantan Darul Naim,Kelantan,Kota Bharu,MAS,ogol:Kelantan United:2023-2024|rsssf:Kelantan United FC:2023|rsssf:Kelantan Darul Naim FC:2024
-Kelantan The Real Warriors,Kelantan,Kota Bharu,MAS,rsssf:Kelantan The Real Warriors FC:2025
-Kuala Lumpur City,Kuala Lumpur,Kuala Lumpur,MAS,ogol:Kuala Lumpur:2010-2019|ogol:Kuala Lumpur City:2021-2024|rsssf:Federal Tereritory:1982|rsssf:Wilayah Perseketuan:1983|rsssf:Federal Territory:1984-1986|rsssf:Kuala Lumpur:1987-2019|rsssf:KL:1994|rsssf:K.LUMPUR    (KL):1995|rsssf:Kuala Lumpur City FC:2021-2025|wikipedia:Kuala Lumpur:1989-1993
+Johor FA,Johor,Johor Bahru,MAS,ogol:Johor FA:2010|rsssf:Johor:1983-2010|rsssf:JOHOR  (Joh):1995
+Kedah Darul Aman,Kedah,Alor Setar,MAS,ogol:Kedah FA:2009-2021|ogol:Kedah Darul Aman:2022-2024|rsssf:Kedah:1983-2020|rsssf:KEDAH  (Ked):1995|rsssf:Kedah Darul Aman FC:2021-2024
+Kelantan,Kelantan,Kota Bharu,MAS,ogol:Kelantan FA:2009-2023|rsssf:Kelantan:1983-2018|rsssf:KELANTAN    (Kel):1995|rsssf:Kelantan FC:2023
+Kelantan The Real Warriors,Kelantan,Kota Bharu,MAS,ogol:Kelantan United:2023-2024|rsssf:Kelantan United FC:2023|rsssf:Kelantan Darul Naim FC:2024|rsssf:Kelantan The Real Warriors FC:2025
+Kuala Lumpur City,Kuala Lumpur,Kuala Lumpur,MAS,ogol:Kuala Lumpur:2010-2019|ogol:Kuala Lumpur City:2021-2024|rsssf:Federal Tereritory:1982|rsssf:Wilayah Perseketuan:1983|rsssf:Federal Territory:1984-1986|rsssf:Kuala Lumpur:1987-2019|rsssf:KL:1994|rsssf:K.LUMPUR    (KL):1995|rsssf:Kuala Lumpur City FC:2021-2025
 Kuala Muda Naza,Kedah,Sungai Petani,MAS,ogol:Kuala Muda Naza:2009|rsssf:Kuala Muda FC (Kedah):2009
 Kuching City,Sarawak,Kuching,MAS,ogol:Kuching City:2023-2024|rsssf:Kuching City FC:2023-2025
 Lions XII,Singapura,Singapura,SGP,ogol:Singapore Lions XII:2013-2015|rsssf:Lions XII (Singapore):2012-2015
@@ -19,27 +18,26 @@ Melaka FC,Malacca,Malacca City,MAS,rsssf:Melaka FC:2025
 Melaka Telekom,Malacca,Malacca City,MAS,rsssf:Melaka Telekom:2003-2006|rsssf:Melaka Telekom (Melaka):2005
 Melaka United,Malacca,Malacca City,MAS,ogol:Melaka United:2017-2022|rsssf:Malacca:1983-1997|rsssf:MELAKA      (Mel):1995|rsssf:Melaka:2001-2006|rsssf:Melaka United FC:2017-2022
 NS Chempaka,Negeri Sembilan,Seremban,MAS,rsssf:NS Chempaka:2002
-Negeri Sembilan,Negeri Sembilan,Seremban,MAS,ogol:Negeri Sembilan FA:2009-2024|rsssf:Negeri Sembilan:1983-2018|rsssf:Negri Sembilan:1984-1998|rsssf:Negri:1994|rsssf:N.SEMBILAN  (NS):1995|rsssf:Negeri Sembilan NAZA (Paroi):2005|rsssf:Negeri Sembilan FC:2022-2025|wikipedia:Negeri Sembilan:1993
+Negeri Sembilan,Negeri Sembilan,Seremban,MAS,ogol:Negeri Sembilan FA:2009-2024|rsssf:Negeri Sembilan:1983-2018|rsssf:Negri Sembilan:1984-1998|rsssf:Negri:1994|rsssf:N.SEMBILAN  (NS):1995|rsssf:Negeri Sembilan NAZA (Paroi):2005|rsssf:Negeri Sembilan FC:2022-2025
 Olympic 2000,Kuala Lumpur,Kuala Lumpur,MAS,rsssf:Olympic-2000:1998
 PDRM,Kuala Lumpur,Kuala Lumpur,MAS,ogol:PDRM FA:2009-2024|rsssf:PDRM:2007-2020|rsssf:PDRM FC:2023-2025
 PKNP,Perak,Ipoh,MAS,ogol:PKNP FC:2018-2019|rsssf:PKNP FC (Perak):2018-2019
 PKNS,Selangor,Shah Alam,MAS,ogol:PKNS FC:2013-2018|rsssf:PKNS FC (Selangor):2012-2019
-Penang,Penang,George Town,MAS,ogol:Penang FA:2009-2019|ogol:Penang FC:2023-2024|rsssf:Penang:1982-2005|rsssf:PENANG      (Pen):1995|rsssf:Pulau Pinang E&O (Pulau Pinang):2005|rsssf:Pulau Pinang:2006-2017|rsssf:Penang FC:2021-2025|wikipedia:Pulau Pinang:1989-1993
-Perak,Perak,Ipoh,MAS,ogol:Perak FC:2009-2024|rsssf:Perak:1983-2020|rsssf:PERAK  (Prk):1995|rsssf:Perak (Ipoh):2005|rsssf:Perak FC:2021-2024|wikipedia:Perak:1990-1993
-Perlis,Perlis,Kangar,MAS,ogol:Perlis FA:2009-2010|rsssf:Perlis:1983-2011|rsssf:PERLIS  (Per):1995|rsssf:Perlis (Kangar):2005|wikipedia:Perlis:1990
+Penang,Penang,George Town,MAS,ogol:Penang FA:2009-2019|ogol:Penang FC:2023-2024|rsssf:Penang:1982-2005|rsssf:PENANG      (Pen):1995|rsssf:Pulau Pinang E&O (Pulau Pinang):2005|rsssf:Pulau Pinang:2006-2017|rsssf:Penang FC:2021-2025
+Perak,Perak,Ipoh,MAS,ogol:Perak FC:2009-2024|rsssf:Perak:1983-2020|rsssf:PERAK  (Prk):1995|rsssf:Perak (Ipoh):2005|rsssf:Perak FC:2021-2024
+Perlis,Perlis,Kangar,MAS,ogol:Perlis FA:2009-2010|rsssf:Perlis:1983-2011|rsssf:PERLIS  (Per):1995|rsssf:Perlis (Kangar):2005
 Petaling Jaya City,Selangor,Petaling Jaya,MAS,ogol:PJ Rangers:2019|ogol:Petaling Jaya City:2020-2022|rsssf:Petaling Jaya City FC:2019-2022
 Plus FC,Kuala Lumpur,Kuala Lumpur,MAS,ogol:Plus FC:2009-2010|rsssf:KL Plus FC:2009|rsssf:Plus FC (Kuala Lumpur):2010
 Public Bank,Kuala Lumpur,Kuala Lumpur,MAS,rsssf:Selangor Public Bank:2004-2005
-Royal Malaysian Air Force,Kuala Lumpur,Kuala Lumpur,MAS,rsssf:Air Force:1988
-Sabah,Sabah,Kota Kinabalu,MAS,ogol:Sabah FA:2019-2024|rsssf:Sabah:1983-2020|rsssf:SABAH  (Sab):1995|rsssf:Sabah FC:2021-2025|wikipedia:Sabah:1990
-Sarawak,Sarawak,Kuching,MAS,ogol:Sarawak FA:2014-2022|rsssf:Sarawak:1983-2017|rsssf:SARAWAK (Sar):1995|wikipedia:Sarawak:1989-1993
+Sabah,Sabah,Kota Kinabalu,MAS,ogol:Sabah FA:2019-2024|rsssf:Sabah:1983-2020|rsssf:SABAH  (Sab):1995|rsssf:Sabah FC:2021-2025
+Sarawak,Sarawak,Kuching,MAS,ogol:Sarawak FA:2014-2022|rsssf:Sarawak:1983-2017|rsssf:SARAWAK (Sar):1995
 Sarawak United,Sarawak,Kuching,MAS,rsssf:Sarawak United FC:2022
-Selangor,Selangor,Shah Alam,MAS,ogol:Selangor:2009-2024|rsssf:Selangor:1982-2020|rsssf:SELANGOR (Sel):1995|rsssf:Selangor (Bukit Jalil):2005|rsssf:Selangor FC:2021-2025|wikipedia:Selangor:1989-1990
+Selangor,Selangor,Shah Alam,MAS,ogol:Selangor:2009-2024|rsssf:Selangor:1982-2020|rsssf:SELANGOR (Sel):1995|rsssf:Selangor (Bukit Jalil):2005|rsssf:Selangor FC:2021-2025
 Selangor MPPJ,Selangor,Petaling Jaya,MAS,rsssf:Selangor MPPJ:2005|rsssf:Selangor MPPJ (Kelana Jaya):2005
 Sime Darby,Kuala Lumpur,Kuala Lumpur,MAS,ogol:Sime Darby FC:2014-2015|rsssf:Sime Darby FC (Kuala Lumpur):2014-2015
-Singapore FA,Singapura,Singapura,SGP,rsssf:Singapore:1985-1994|wikipedia:Singapura:1989|wikipedia:Singapore:1990
-Sri Pahang,Pahang,Kuantan,MAS,ogol:Pahang FA:2009-2019|ogol:Sri Pahang FC:2020-2024|rsssf:Pahang:1983-2015|rsssf:PAHANG (Pah):1995|rsssf:Pahang (Kuantan):2005|rsssf:Pahang FC:2016-2020|rsssf:Sri Pahang FC:2021-2024|wikipedia:Pahang:1989-1993
+Singapore FA,Singapura,Singapura,SGP,rsssf:Singapore:1985-1994
+Sri Pahang,Pahang,Kuantan,MAS,ogol:Pahang FA:2009-2019|ogol:Sri Pahang FC:2020-2024|rsssf:Pahang:1983-2015|rsssf:PAHANG (Pah):1995|rsssf:Pahang (Kuantan):2005|rsssf:Pahang FC:2016-2020|rsssf:Sri Pahang FC:2021-2024
 T-Team,Terengganu,Kuala Terengganu,MAS,ogol:PBDKT T-Team:2010-2017|rsssf:T-Team (Terengganu):2010|rsssf:PBDKT T-Team (Terengganu):2011-2017
-Terengganu,Terengganu,Kuala Terengganu,MAS,ogol:Terengganu FC:2009-2024|rsssf:Terengganu:1983-2016|rsssf:Trengganu:1984-1988|rsssf:TERENGGANU (Ter):1995|rsssf:Terengganu FC:2018-2025|wikipedia:Terengganu:1993
+Terengganu,Terengganu,Kuala Terengganu,MAS,ogol:Terengganu FC:2009-2024|rsssf:Terengganu:1983-2016|rsssf:Trengganu:1984-1988|rsssf:TERENGGANU (Ter):1995|rsssf:Terengganu FC:2018-2025
 UPB-MyTeam,Kuala Lumpur,Kuala Lumpur,MAS,ogol:UPB-MyTeam FC:2009|rsssf:UPB FC-MyTeam:2007|rsssf:UPB-MyTeam FC (Perak):2009
 UiTM,Selangor,Shah Alam,MAS,ogol:UiTM FC:2019-2021|rsssf:UiTM FC (Selangor):2020-2021

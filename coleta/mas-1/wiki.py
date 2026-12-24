@@ -18,6 +18,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 from clubes_mas import clube  # noqa: E402
+from explicacoes import WIKI_CORRIGE  # noqa: E402
 
 PASTA = AQUI.parent.parent / "data" / "coleta" / "mas-1" / "wikipedia" / "temporadas"
 
@@ -74,8 +75,12 @@ def tabela(tp: str) -> list[dict]:
     saida = []
     for i, cod in enumerate(ordem, 1):
         v, e, d = num("win", cod), num("draw", cod), num("loss", cod)
-        saida.append({"pos": i, "clube": nomes[cod][0], "nome": nomes[cod][1], "jogos": v + e + d, "v": v, "e": e, "d": d,
-                      "gp": num("gf", cod), "gc": num("ga", cod), "ajuste": num("adjust_points", cod)})
+        x = {"pos": i, "clube": nomes[cod][0], "nome": nomes[cod][1], "jogos": v + e + d, "v": v, "e": e, "d": d,
+             "gp": num("gf", cod), "gc": num("ga", cod), "ajuste": num("adjust_points", cod), "conserto": ""}
+        c = WIKI_CORRIGE.get((tp, x["clube"]))   # erro de digitação no artigo (explicacoes.WIKI_CORRIGE, com a prova)
+        if c:
+            x.update({k: v for k, v in c.items() if k != "motivo"}, conserto=c["motivo"])
+        saida.append(x)
     return saida
 
 

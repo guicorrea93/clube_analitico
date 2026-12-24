@@ -6,8 +6,11 @@
 - Jogos: da RSSSF até 2008 e de 2011 em diante onde o ogol não tem (muitas temporadas antigas em parte ou sem jogos) e do
   ogol em 2009, 2010 e de 2013 a 2024/25 (a RSSSF completa os jogos que faltam no ogol e confere os placares; a data da
   RSSSF entra quando a do ogol é a do dia seguinte). A liga nunca teve mata-mata (o da página é da Malaysia Cup).
-- Classificação: a tabela da RSSSF (a da Wikipédia quando a RSSSF só tem os pontos ou não tem a tabela inteira), com o
-  campeão e o vice da lista em cima.
+  Em 1987 e 1989, os jogos do arquivo malaysiafootball-dimos (ler_dimos.py), que refazem a tabela de todos os clubes
+  (decisão D-98; nas outras temporadas de 1986 a 1992 eles não fecham e ficam de fora, com a nota).
+- Classificação: a tabela da RSSSF; quando ela só tem os pontos, as vitórias, empates, derrotas e gols da Wikipédia
+  (1989, 1990, 1993) ou do arquivo dimos (1987), com os pontos, a ordem e as notas da RSSSF; o campeão e o vice da lista
+  em cima. Correções da revisão de 16/12/2026 (MAS1-001 a MAS1-022) em explicacoes.py, com a prova de cada uma.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol
   nos placares; os placares que ficam contra a matriz de resultados da Wikipédia.
 
@@ -28,7 +31,8 @@ sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_mas import CLUBES, clube  # noqa: E402
-from explicacoes import AWD, JOGO_CORRIGE, TABELA_RSSSF  # noqa: E402
+from explicacoes import (ARTILHEIROS, AWD, EDICAO_OBS, GRAFIA_AUTOR, JOGO_CORRIGE, LINHA, ORDEM,  # noqa: E402
+                         TABELA_RSSSF)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -45,6 +49,13 @@ TEXTO_TEMPORADA = {
     "2020": "temporada interrompida pela covid: 11 rodadas de 22, com a tabela do dia como final (Johor Darul Ta'zim "
             "campeão)",
 }
+# pontos por vitória das temporadas em que a tabela não tem vitórias e empates (ou tem o ponto da disputa de pênaltis,
+# 1999), pela época (revisão de 16/12/2026, MAS1-015): 1986 "NB: 3 points/win" (RSSSF malay86); 1987, a tabela do arquivo
+# malaysiafootball-dimos (V/E/D que dão 3 por vitória com os pontos da RSSSF); 1991, 2 por vitória (Wikipédia ms e dimos:
+# Johor 18 9 4 5 37-21 22); 1999, 3 e mais 1 ponto para quem ganhava os pênaltis do empate (RSSSF malay99)
+PV_EPOCA = {"1986": 3, "1987": 3, "1991": 2, "1999": 3}
+# número de clubes quando a tabela não tem todos (1982: a RSSSF dá os 16 participantes, só 3 com a posição; MAS1-015)
+NUM_CLUBES = {"1982": 16}
 
 
 def tabela(jogos: list[dict], pv: int) -> dict[str, dict]:
@@ -98,7 +109,86 @@ def tabela_da_wiki(tp: str) -> list[dict]:
     """A tabela da Wikipédia no formato das linhas da RSSSF (1997, quando a RSSSF não tem a página)."""
     return [{"pos": x["pos"], "nome": x["nome"], "clube": x["clube"], "jogos": x["jogos"], "v": x["v"], "e": x["e"],
              "d": x["d"], "gp": x["gp"], "gc": x["gc"], "pontos": 3 * x["v"] + x["e"] + x["ajuste"], "obs": "",
-             "secao": "tabela da Wikipédia"} for x in F.wiki_tabela(tp)]
+             "secao": "tabela da Wikipédia", "conserto": x["conserto"]} for x in F.wiki_tabela(tp)]
+
+
+def _calc_igual(calc: dict, x: dict) -> bool:
+    """A linha da tabela `x` (jogos, v, e, d, gp, gc, pontos; None = a fonte não tem) é a calculada dos jogos?"""
+    return bool(calc) and all(x.get(q) is None or calc[k] == x[q] for k, q in (
+        ("jogos", "jogos"), ("vitorias", "v"), ("empates", "e"), ("derrotas", "d"), ("gols_pro", "gp"),
+        ("gols_contra", "gc"), ("pontos", "pontos")))
+
+
+def tabela_do_dimos(tp: str, tab: list[dict], r: dict) -> list[dict]:
+    """A RSSSF só tem os pontos (1986: os jogos e os pontos; 1987 e 1991: só os pontos) e não há tabela na Wikipédia: as
+    vitórias, empates, derrotas e gols vêm da tabela do arquivo malaysiafootball-dimos, quando ela tem os mesmos clubes,
+    os mesmos pontos (e jogos) da RSSSF e fecha por dentro (gols pró = gols contra e vitórias = derrotas no total). Decisão
+    D-98 (MAS1-D3, MAS1-022): o blog só onde fecha com a RSSSF, com a fonte e um aviso."""
+    dt = {clube(x["nome"], tp): x for x in F.ler_dimos.tabela(int(tp))}
+    if not dt:
+        return tab
+    url = F.ler_dimos.URL[int(tp)]
+    soma = lambda k: sum(x[k] for x in dt.values())
+    mesmos = set(dt) == {x["clube"] for x in tab} and all(
+        dt[x["clube"]]["pontos"] == x["pontos"] and x.get("jogos") in (None, dt[x["clube"]]["jogos"]) for x in tab)
+    fecha = soma("gp") == soma("gc") and soma("v") == soma("d")
+    if not (mesmos and fecha):
+        motivo = ("os pontos ou os clubes diferem dos da RSSSF" if not mesmos else
+                  f"ela não fecha por dentro (gols pró {soma('gp')} e contra {soma('gc')}, vitórias {soma('v')} e derrotas "
+                  f"{soma('d')})")
+        r["obs"].append(f"a tabela do arquivo malaysiafootball-dimos ({url}) fica de fora: {motivo} (decisão D-98)")
+        return tab
+    r["fonte_tabela"] = "RSSSF e arquivo dimos"
+    r["obs"].append(f"tabela com os pontos e a ordem da RSSSF e as vitórias, empates, derrotas e gols do arquivo "
+                    f"malaysiafootball-dimos ({url}; blog, conferido com os pontos da RSSSF: decisão D-98)")
+    return [dict(x, **{k: dt[x["clube"]][k] for k in ("jogos", "v", "e", "d", "gp", "gc")}) for x in tab]
+
+
+def jogos_do_dimos(tp: str, tab: list[dict], pv: int | None, esperados: int | None, r: dict) -> list[dict]:
+    """Os jogos da fase de liga do arquivo malaysiafootball-dimos (1986 a 1992), quando eles são todos os da temporada e
+    refazem a tabela de todos os clubes (pontos, e vitórias, empates, derrotas e gols onde a tabela tem). Decisão D-98
+    (MAS1-D3, MAS1-022). O que não fecha fica de fora, com a nota."""
+    dj = F.dimos_jogos(tp)
+    if not dj or not tab or not pv:
+        return []
+    calc = tabela(dj, pv)
+    fecham = sum(_calc_igual(calc.get(x["clube"]), x) for x in tab)
+    url = F.ler_dimos.URL[int(tp)]
+    if esperados and len(dj) == esperados and fecham == len(tab):
+        r["obs"].append(f"jogos do arquivo malaysiafootball-dimos ({url}; blog, decisão D-98): os {len(dj)} jogos refazem a "
+                        f"tabela de todos os {len(tab)} clubes")
+        return dj
+    r["obs"].append(f"o arquivo malaysiafootball-dimos ({url}) tem {len(dj)} jogos da fase de liga" +
+                    (f" (de {esperados})" if esperados else "") + f", que refazem a tabela de {fecham} dos {len(tab)} "
+                    "clubes: ficam de fora (decisão D-98: o blog só onde fecha com a tabela)")
+    return []
+
+
+def conferir_dimos(liga: list[dict], rj: list[dict], r: dict) -> None:
+    """Os jogos conhecidos da RSSSF (1989, "Known Results") contra os do arquivo dimos: placar e mando."""
+    if not rj:
+        return
+    ok = dif = 0
+    por_par = defaultdict(list)
+    for j in liga:
+        por_par[frozenset((j["mandante"], j["visitante"]))].append(j)
+    for x in rj:
+        cands = por_par.get(frozenset((x["mandante"], x["visitante"])), [])
+        j = next((c for c in cands if c["data"] == x["data"]), None)
+        if j and (j["mandante"], j["gm"], j["gv"]) == (x["mandante"], x["gm"], x["gv"]):
+            ok += 1
+            continue
+        dif += 1
+        alvo = j or (cands[0] if len(cands) == 1 else None)
+        txt = f"{x['data']} {x['mandante']} {x['gm']}-{x['gv']} {x['visitante']} na RSSSF"
+        if alvo is not None:
+            alvo["obs"].append(f"a RSSSF dá {x['mandante']} {x['gm']}-{x['gv']} {x['visitante']} ({x['data']}); fica o do "
+                               "arquivo dimos, com o qual a tabela fecha")
+            txt += f" ({alvo['data']} {alvo['mandante']} {alvo['gm']}-{alvo['gv']} {alvo['visitante']} no arquivo dimos)"
+        r["difs"].append(txt)
+    r["conf"]["RSSSF"] = (ok, dif)
+    r["obs"].append(f"{ok} dos {ok + dif} jogos conhecidos da RSSSF iguais no arquivo dimos (data, mando e placar)" +
+                    (f"; {dif} diferente(s): fica o do dimos, com o qual a tabela fecha" if dif else ""))
 
 
 def edicao(of: dict) -> dict:
@@ -109,33 +199,57 @@ def edicao(of: dict) -> dict:
         r["obs"].append(TEXTO_TEMPORADA[tp])
     if tp in TABELA_RSSSF:
         r["obs"].append(TABELA_RSSSF[tp])
+    if tp in EDICAO_OBS:
+        r["obs"].append(EDICAO_OBS[tp])
     tabs = F.rsssf_tabelas(tp)
     tab = tabs[0] if tabs else []
     if not tab or all(x.get("v") is None for x in tab):
         w = tabela_da_wiki(tp)
-        if w and len(w) >= len(tab):
+        wd = {x["clube"]: x for x in w}
+        if tab and all(x.get("pontos") is not None for x in tab) and set(wd) == {x["clube"] for x in tab}:
+            # a RSSSF tem só os pontos e a Wikipédia tem a tabela dos mesmos clubes (1989, 1990, 1993): ficam os pontos, a
+            # ordem e as notas ("Relegated") da RSSSF e as vitórias, empates, derrotas e gols da Wikipédia. O módulo
+            # "sports table" da Wikipédia soma 3 por vitória, e em 1990 eram 2 (revisão de 16/12/2026, MAS1-002; antes a
+            # tabela inteira era a da Wikipédia, com o campeão Selangor abaixo do Singapore em pontos, e as marcas de queda
+            # de 1989 e 1990 ficavam para trás, MAS1-003)
+            tab = [dict(x, **{k: wd[x["clube"]][k] for k in ("jogos", "v", "e", "d", "gp", "gc")},
+                        conserto=wd[x["clube"]]["conserto"]) for x in tab]
+            r["fonte_tabela"] = "RSSSF e Wikipédia"
+            r["obs"].append("tabela com os pontos e a ordem da RSSSF e as vitórias, empates, derrotas e gols da Wikipédia en "
+                            "(a RSSSF só tem os pontos)")
+        elif w and len(w) >= len(tab):
             tab, r["fonte_tabela"] = w, "Wikipédia"
             r["obs"].append("tabela da Wikipédia (a RSSSF só tem os pontos ou não tem a tabela inteira)")
-    r["n"] = len(tab)
-    pv = pontos_vitoria(tab)
+        for x in tab:
+            if x.get("conserto"):
+                r["obs"].append(f"{x['clube']}: {x['conserto']}")
+    if tab and all(x.get("v") is None for x in tab) and tp.isdigit() and int(tp) in F.ler_dimos.URL:
+        tab = tabela_do_dimos(tp, tab, r)
+    r["n"] = NUM_CLUBES.get(tp, len(tab))
+    pv = pontos_vitoria(tab) or PV_EPOCA.get(tp)
     r["pv"] = pv
     rj = F.rsssf_jogos(tp)
     extra = [j for j in rj if j["fase"] != "Liga"]
     rj = [j for j in rj if j["fase"] == "Liga"]
     og = F.ogol(tp)
-    # correções com prova (explicacoes.py), antes de casar o ogol com a RSSSF (o mando trocado não casaria)
-    for j in og:
+    # correções com prova (explicacoes.py), antes de casar o ogol com a RSSSF (o mando trocado não casaria); valem para
+    # os jogos do ogol e, sem ogol na temporada, para os da RSSSF (2001, MAS1-006)
+    for j in (og or rj):
         c = JOGO_CORRIGE.get((tp, j["data"], j["mandante"], j["visitante"]))
         if c:
             muda = {k: v for k, v in c.items() if k in ("mandante", "visitante", "gm", "gv", "data")}
             r["obs"].append(f"{j['mandante']} x {j['visitante']} ({j['data']}): " + ("corrigido: " if muda else "divergência: ")
                             + c["motivo"])
-            j.update(muda, corrigido=bool(muda))
+            j.update(muda, corrigido=bool(muda), data_fixa="data" in muda)
             j["obs"].append(("corrigido: " if muda else "divergência: ") + c["motivo"])
     if tab and all(x["jogos"] for x in tab):
         r["esperados"] = sum(x["jogos"] for x in tab) // 2
     esperados = r["esperados"]
-    if og:
+    dimos = [] if og else jogos_do_dimos(tp, tab, pv, esperados, r)
+    if dimos:
+        liga, r["fonte_jogos"] = dimos, "arquivo dimos"
+        conferir_dimos(liga, rj, r)
+    elif og:
         liga, r["fonte_jogos"] = og, "ogol"
         if esperados and len(og) < esperados and rj:   # o jogo que falta (ou está sem placar) no ogol vem da RSSSF
             tem = {id(x) for x in casar(og, rj).values()}
@@ -213,7 +327,7 @@ def edicao(of: dict) -> dict:
         trocadas = 0
         for j in liga:
             x = idx.get(id(j))
-            if j["fonte"] != "ogol" or not j["data"] or not x or not x["data"]:
+            if j["fonte"] != "ogol" or not j["data"] or not x or not x["data"] or j.get("data_fixa"):
                 continue
             fora = not (f"{ini}-01-01" <= j["data"] <= f"{fim + (1 if ini == fim else 0)}-08-31")
             dias = abs((date.fromisoformat(x["data"]) - date.fromisoformat(j["data"])).days)
@@ -229,7 +343,7 @@ def edicao(of: dict) -> dict:
         trocadas = 0
         for j in liga:
             x = idx.get(id(j))
-            if j["fonte"] != "ogol" or not x or not x["data"] or x["data"] == j["data"]:
+            if j["fonte"] != "ogol" or not x or not x["data"] or x["data"] == j["data"] or j.get("data_fixa"):
                 continue
             dobra = any(dias_do_clube[(c, j["data"])] > 1 for c in (j["mandante"], j["visitante"]))
             livre = all(dias_do_clube[(c, x["data"])] == 0 for c in (j["mandante"], j["visitante"]))
@@ -309,6 +423,9 @@ def autores(j: dict) -> tuple[list[dict], str]:
     lados = (j["mandante"], j["visitante"])
     gols = [{"clube": lados[i], "jogador": re.sub(r"\s+", " ", nome).strip(" .,'"), "minuto": mi, "acrescimo": None,
              "tipo": tipo, "fonte": "RSSSF"} for i, lado in enumerate(a) for nome, mi, tipo in lado]
+    for g in gols:   # a mesma pessoa com duas grafias na RSSSF (explicacoes.GRAFIA_AUTOR; MAS1-011)
+        if g["jogador"] in GRAFIA_AUTOR:
+            g["jogador"] = GRAFIA_AUTOR[g["jogador"]][0]
     if len(gols) != j["gm"] + j["gv"] or sum(1 for g in gols if g["clube"] == j["mandante"]) != j["gm"]:
         return [], j["autores"].strip("[] ")
     for g in gols:
@@ -321,22 +438,36 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
     camp, vice = of["campeao"], of["vice"]
     fonte_pub = (lambda x: f"RSSSF ({F.ler_rsssf.ARQUIVO[tp][:-5]}: {x['secao'][:40]})") if r["fonte_tabela"] == "RSSSF" \
         else (lambda x: "Wikipédia (artigo da temporada)")
+    if r["fonte_tabela"] == "RSSSF e Wikipédia":   # MAS1-002
+        fonte_pub = lambda x: (f"RSSSF ({F.ler_rsssf.ARQUIVO[tp][:-5]}: pontos e ordem) e Wikipédia (artigo da temporada: "
+                               "vitórias, empates, derrotas e gols)")
+    elif r["fonte_tabela"] == "RSSSF e arquivo dimos":   # MAS1-022, D-98
+        fonte_pub = lambda x: (f"RSSSF ({F.ler_rsssf.ARQUIVO[tp][:-5]}: pontos e ordem) e arquivo malaysiafootball-dimos "
+                               f"({F.ler_dimos.URL[int(tp)].rsplit('/', 1)[-1][:-5]}: vitórias, empates, derrotas e gols)")
     pub = [{"fase": "Liga", "grupo": "", "posicao": x["pos"], "nome_fonte": x["nome"], "clube": x["clube"],
             "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"], "gols_pro": x["gp"],
             "gols_contra": x["gc"], "pontos": x["pontos"], "fonte": fonte_pub(x)} for x in tab]
-    obs_linha = {}
+    obs_linha = {c: o["observacao"] for (t, c), o in LINHA.items() if t == tp and o.get("observacao")}
     ordem = list(tab)
+    if tp in ORDEM:   # clubes fora de ordem na tabela da RSSSF (explicacoes.ORDEM; MAS1-014)
+        pos = {x["clube"]: ORDEM[tp]["pos"].get(x["clube"], x["pos"]) for x in ordem}
+        ordem = sorted(ordem, key=lambda x: pos[x["clube"]])
+        r["obs"].append(ORDEM[tp]["motivo"])
     topo = [c for c in (camp, vice) if c]
     if topo:
         ordem = sorted(ordem, key=lambda x: topo.index(x["clube"]) if x["clube"] in topo else len(topo))
     clf = []
     for i, x in enumerate(ordem, 1):
         ajuste = ""
-        if pv and tp != "1999" and x.get("v") is not None and x["pontos"] is not None and x["pontos"] != pv * x["v"] + x["e"]:
+        linha = LINHA.get((tp, x["clube"]), {})
+        if pv and tp != "1999" and x.get("v") is not None and x["pontos"] is not None and x["pontos"] != pv * x["v"] + x["e"] \
+                and not linha.get("sem_ajuste"):
             ajuste = x["pontos"] - (pv * x["v"] + x["e"])
             r["obs"].append(f"{x['clube']}: {ajuste:+d} ponto(s) na tabela ({r['fonte_tabela']}; punição ou bônus)")
         caiu = re.search(r"(?i)relegat", x.get("obs") or "") and not re.search(r"(?i)playoff", x.get("obs") or "")
         sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else ""
+        if "situacao" in linha and sit != "campeao":   # queda fora do padrão, com a prova (explicacoes.LINHA; D-18)
+            sit = linha["situacao"]
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
                     "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "ajuste_pontos": ajuste,
                     "situacao": sit, "fonte": r["fonte_tabela"] + (" (com o campeão e o vice da lista em cima)" if camp else ""),
@@ -360,6 +491,8 @@ def formato(tp: str, r: dict) -> str:
         s += " (sem jogos: só a tabela final)"
     elif tp == "2020":
         s += " (interrompida; jogos até a parada)"
+    elif r["fonte_jogos"] == "arquivo dimos":   # o aviso da decisão D-98
+        s += " (jogos do arquivo malaysiafootball-dimos, um blog, conferidos com a tabela da RSSSF)"
     elif r["esperados"] and n_liga < r["esperados"]:
         s += " (jogos incompletos)"
     return s
@@ -432,7 +565,7 @@ def main() -> None:
         for p in r["pub"]:
             pu_l.append(dict(p, temporada=tp))
             usados.add(p["clube"])
-            nomes_fonte[p["clube"]]["rsssf" if r["fonte_tabela"] == "RSSSF" else "wikipedia"].add((p["nome_fonte"], ini))
+            nomes_fonte[p["clube"]]["rsssf" if r["fonte_tabela"].startswith("RSSSF") else "wikipedia"].add((p["nome_fonte"], ini))
         if gols_ed and autores_ed >= 0.95 * gols_ed:
             por = defaultdict(Counter)
             for j in jogos:
@@ -445,6 +578,8 @@ def main() -> None:
                     if sum(c.values()) == topo:
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
                                      "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+        if not any(a["temporada"] == tp for a in ar_l):   # sem a soma dos autores: o artilheiro de duas fontes (D-75)
+            ar_l += [dict(a) for a in ARTILHEIROS if a["temporada"] == tp]
         n_liga = sum(1 for j in jogos if j["fase"] == "Liga")
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados"] or "") if n_liga else "",

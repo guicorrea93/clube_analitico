@@ -66,23 +66,23 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1986,Liga,,14,Malacca,Melaka United,15,,,,,,14,RSSSF (malay86: Regular Stage:)
 1986,Liga,,15,Perlis,Perlis,15,,,,,,13,RSSSF (malay86: Regular Stage:)
 1986,Liga,,16,Brunei,Brunei FA,15,,,,,,10,RSSSF (malay86: Regular Stage:)
-1987,Liga,,1,Pahang,Sri Pahang,,,,,,,38,RSSSF (malay87: Final Standings:)
-1987,Liga,,2,Kuala Lumpur,Kuala Lumpur City,,,,,,,33,RSSSF (malay87: Final Standings:)
-1987,Liga,,3,Singapore,Singapore FA,,,,,,,33,RSSSF (malay87: Final Standings:)
-1987,Liga,,4,Johor,Johor FA,,,,,,,32,RSSSF (malay87: Final Standings:)
-1987,Liga,,5,Terengganu,Terengganu,,,,,,,31,RSSSF (malay87: Final Standings:)
-1987,Liga,,6,Perlis,Perlis,,,,,,,29,RSSSF (malay87: Final Standings:)
-1987,Liga,,7,Kelantan,Kelantan,,,,,,,28,RSSSF (malay87: Final Standings:)
-1987,Liga,,8,Kedah,Kedah Darul Aman,,,,,,,28,RSSSF (malay87: Final Standings:)
-1987,Liga,,9,Selangor,Selangor,,,,,,,27,RSSSF (malay87: Final Standings:)
-1987,Liga,,10,Sabah,Sabah,,,,,,,19,RSSSF (malay87: Final Standings:)
-1987,Liga,,11,Perak,Perak,,,,,,,17,RSSSF (malay87: Final Standings:)
-1987,Liga,,12,Brunei,Brunei FA,,,,,,,17,RSSSF (malay87: Final Standings:)
-1987,Liga,,13,Penang,Penang,,,,,,,17,RSSSF (malay87: Final Standings:)
-1987,Liga,,14,Sarawak,Sarawak,,,,,,,16,RSSSF (malay87: Final Standings:)
-1987,Liga,,15,Armed Forces,ATM,,,,,,,11,RSSSF (malay87: Final Standings:)
-1987,Liga,,16,Negeri Sembilan,Negeri Sembilan,,,,,,,5,RSSSF (malay87: Final Standings:)
-1987,Liga,,17,Malacca,Melaka United,,,,,,,2,RSSSF (malay87: Final Standings:)
+1987,Liga,,1,Pahang,Sri Pahang,16,12,2,2,35,10,38,"RSSSF (malay87: pontos e ordem) e arquivo malaysiafootball-dimos (piala-malaysia-1987: vitórias, empates, derrotas e gols)"
+1987,Liga,,2,Kuala Lumpur,Kuala Lumpur City,16,10,3,3,37,13,33,"RSSSF (malay87: pontos e ordem) e arquivo malaysiafootball-dimos (piala-malaysia-1987: vitórias, empates, derrotas e gols)"
+1987,Liga,,3,Singapore,Singapore FA,16,11,0,5,35,15,33,"RSSSF (malay87: pontos e ordem) e arquivo malaysiafootball-dimos (piala-malaysia-1987: vitórias, empates, derrotas e gols)"
+1987,Liga,,4,Johor,Johor FA,16,10,2,4,33,13,32,"RSSSF (malay87: pontos e ordem) e arquivo malaysiafootball-dimos (piala-malaysia-1987: vitórias, empates, derrotas e gols)"
+1987,Liga,,5,Terengganu,Terengganu,16,9,4,3,27,13,31,"RSSSF (malay87: pontos e ordem) e arquivo malaysiafootball-dimos (piala-malaysia-1987: vitórias, empates, derrotas e gols)"
+1987,Liga,,6,Perlis,Perlis,16,9,2,5,22,16,29,"RSSSF (malay87: pontos e ordem) e arquivo malaysiafootball-dimos (piala-malaysia-1987: vitórias, empates, derrotas e gols)"
+1987,Liga,,7,Kelantan,Kelantan,16,8,4,4,32,16,28,"RSSSF (malay87: pontos e ordem) e arquivo malaysiafootball-dimos (piala-malaysia-1987: vitórias, empates, derrotas e gols)"
+1987,Liga,,8,Kedah,Kedah Darul Aman,16,7,7,2,22,9,28,"RSSSF (malay87: pontos e ordem) e arquivo malaysiafootball-dimos (piala-malaysia-1987: vitórias, empates, derrotas e gols)"
+1987,Liga,,9,Selangor,Selangor,16,8,3,5,30,12,27,"RSSSF (malay87: pontos e ordem) e arquivo malaysiafootball-dimos (piala-malaysia-1987: vitórias, empates, derrotas e gols)"
+1987,Liga,,10,Sabah,Sabah,16,5,4,7,17,30,19,"RSSSF (malay87: pontos e ordem) e arquivo malaysiafootball-dimos (piala-malaysia-1987: vitórias, empates, derrotas e gols)"
+1987,Liga,,11,Perak,Perak,16,4,5,7,22,31,17,"RSSSF (malay87: pontos e ordem) e arquivo malaysiafootball-dimos (piala-malaysia-1987: vitórias, empates, derrotas e gols)"
+1987,Liga,,12,Brunei,Brunei FA,16,4,5,7,14,28,17,"RSSSF (malay87: pontos e ordem) e arquivo malaysiafootball-dimos (piala-malaysia-1987: vitórias, empates, derrotas e gols)"
+1987,Liga,,13,Penang,Penang,16,5,2,9,18,34,17,"RSSSF (malay87: pontos e ordem) e arquivo malaysiafootball-dimos (piala-malaysia-1987: vitórias, empates, derrotas e gols)"
+1987,Liga,,14,Sarawak,Sarawak,16,5,1,10,16,32,16,"RSSSF (malay87: pontos e ordem) e arquivo malaysiafootball-dimos (piala-malaysia-1987: vitórias, empates, derrotas e gols)"
+1987,Liga,,15,Armed Forces,ATM,16,3,2,11,10,31,11,"RSSSF (malay87: pontos e ordem) e arquivo malaysiafootball-dimos (piala-malaysia-1987: vitórias, empates, derrotas e gols)"
+1987,Liga,,16,Negeri Sembilan,Negeri Sembilan,16,1,2,13,10,45,5,"RSSSF (malay87: pontos e ordem) e arquivo malaysiafootball-dimos (piala-malaysia-1987: vitórias, empates, derrotas e gols)"
+1987,Liga,,17,Malacca,Melaka United,16,0,2,14,11,43,2,"RSSSF (malay87: pontos e ordem) e arquivo malaysiafootball-dimos (piala-malaysia-1987: vitórias, empates, derrotas e gols)"
 1988,Liga,,1,Kuala Lumpur,Kuala Lumpur City,16,11,4,1,42,11,37,RSSSF (malay88: League Stage)
 1988,Liga,,2,Singapore,Singapore FA,16,9,6,1,31,5,33,RSSSF (malay88: League Stage)
 1988,Liga,,3,Kelantan,Kelantan,16,9,2,5,30,15,29,RSSSF (malay88: League Stage)
@@ -99,26 +99,26 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1988,Liga,,14,Perlis,Perlis,16,3,4,9,15,32,13,RSSSF (malay88: League Stage)
 1988,Liga,,15,Sabah,Sabah,16,3,2,11,12,38,11,RSSSF (malay88: League Stage)
 1988,Liga,,16,Brunei,Brunei FA,16,3,0,13,14,45,9,RSSSF (malay88: League Stage)
-1988,Liga,,17,Air Force,Royal Malaysian Air Force,16,0,4,12,9,40,4,RSSSF (malay88: League Stage)
-1989,Liga,,1,Selangor,Selangor,16,10,3,3,26,10,33,Wikipédia (artigo da temporada)
-1989,Liga,,2,Kuala Lumpur,Kuala Lumpur City,16,10,2,4,34,16,32,Wikipédia (artigo da temporada)
-1989,Liga,,3,Kedah,Kedah Darul Aman,16,8,4,4,22,16,28,Wikipédia (artigo da temporada)
-1989,Liga,,4,Pahang,Sri Pahang,16,8,3,5,26,17,27,Wikipédia (artigo da temporada)
-1989,Liga,,5,Johor,Johor FA,16,7,4,5,27,21,25,Wikipédia (artigo da temporada)
-1989,Liga,,6,Sarawak,Sarawak,16,6,3,7,18,42,21,Wikipédia (artigo da temporada)
-1989,Liga,,7,Singapura,Singapore FA,16,3,4,9,22,25,13,Wikipédia (artigo da temporada)
-1989,Liga,,8,Pulau Pinang,Penang,16,3,4,9,19,30,13,Wikipédia (artigo da temporada)
-1989,Liga,,9,Kelantan,Kelantan,16,2,3,11,8,26,9,Wikipédia (artigo da temporada)
-1990,Liga,,1,Selangor,Selangor,18,10,5,3,37,18,35,Wikipédia (artigo da temporada)
-1990,Liga,,2,Singapore,Singapore FA,18,11,3,4,35,16,36,Wikipédia (artigo da temporada)
-1990,Liga,,3,Perak,Perak,18,10,4,4,20,14,34,Wikipédia (artigo da temporada)
-1990,Liga,,4,Kuala Lumpur,Kuala Lumpur City,18,7,5,6,29,19,26,Wikipédia (artigo da temporada)
-1990,Liga,,5,Johor,Johor FA,18,8,3,7,31,23,27,Wikipédia (artigo da temporada)
-1990,Liga,,6,Kedah,Kedah Darul Aman,18,6,7,5,22,18,25,Wikipédia (artigo da temporada)
-1990,Liga,,7,Pahang,Sri Pahang,18,4,10,4,24,24,22,Wikipédia (artigo da temporada)
-1990,Liga,,8,Sabah,Sabah,18,7,1,10,16,20,22,Wikipédia (artigo da temporada)
-1990,Liga,,9,Perlis,Perlis,18,4,3,11,16,37,15,Wikipédia (artigo da temporada)
-1990,Liga,,10,Sarawak,Sarawak,18,1,3,14,17,58,6,Wikipédia (artigo da temporada)
+1988,Liga,,17,Air Force,ATM,16,0,4,12,9,40,4,RSSSF (malay88: League Stage)
+1989,Liga,,1,Selangor,Selangor,16,10,3,3,26,10,33,"RSSSF (malay89: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1989,Liga,,2,Kuala Lumpur,Kuala Lumpur City,16,10,2,4,34,16,32,"RSSSF (malay89: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1989,Liga,,3,Kedah,Kedah Darul Aman,16,8,4,4,22,16,28,"RSSSF (malay89: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1989,Liga,,4,Pahang,Sri Pahang,16,8,3,5,26,17,27,"RSSSF (malay89: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1989,Liga,,5,Johor,Johor FA,16,7,4,5,27,21,25,"RSSSF (malay89: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1989,Liga,,6,Sarawak,Sarawak,16,6,3,7,18,42,21,"RSSSF (malay89: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1989,Liga,,7,Singapore,Singapore FA,16,3,4,9,22,25,13,"RSSSF (malay89: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1989,Liga,,8,Penang,Penang,16,3,4,9,19,30,13,"RSSSF (malay89: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1989,Liga,,9,Kelantan,Kelantan,16,2,3,11,8,25,9,"RSSSF (malay89: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1990,Liga,,1,Selangor,Selangor,18,10,5,3,37,18,25,"RSSSF (malay90: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1990,Liga,,2,Singapore,Singapore FA,18,11,3,4,35,16,25,"RSSSF (malay90: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1990,Liga,,3,Perak,Perak,18,10,4,4,20,14,24,"RSSSF (malay90: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1990,Liga,,4,Johor,Johor FA,18,8,3,7,31,23,20,"RSSSF (malay90: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1990,Liga,,5,Kuala Lumpur,Kuala Lumpur City,18,7,5,6,29,19,19,"RSSSF (malay90: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1990,Liga,,6,Kedah,Kedah Darul Aman,18,6,7,5,22,18,19,"RSSSF (malay90: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1990,Liga,,7,Pahang,Sri Pahang,18,4,10,4,24,24,18,"RSSSF (malay90: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1990,Liga,,8,Sabah,Sabah,18,7,1,10,16,20,15,"RSSSF (malay90: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1990,Liga,,9,Perlis,Perlis,18,4,3,11,16,37,11,"RSSSF (malay90: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1990,Liga,,10,Sarawak,Sarawak,18,1,3,14,17,58,5,"RSSSF (malay90: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
 1991,Liga,,1,Johor,Johor FA,,,,,,,22,RSSSF (malay91: Final Standings:)
 1991,Liga,,2,Pahang,Sri Pahang,,,,,,,21,RSSSF (malay91: Final Standings:)
 1991,Liga,,3,Perak,Perak,,,,,,,20,RSSSF (malay91: Final Standings:)
@@ -139,16 +139,16 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1992,Liga,,8,Sabah,Sabah,18,5,6,7,19,26,16,RSSSF (malay92: Division One)
 1992,Liga,,9,Singapore,Singapore FA,18,4,5,9,21,24,13,RSSSF (malay92: Division One)
 1992,Liga,,10,Selangor,Selangor,18,3,6,9,18,27,12,RSSSF (malay92: Division One)
-1993,Liga,,1,Kedah,Kedah Darul Aman,18,13,4,1,38,13,43,Wikipédia (artigo da temporada)
-1993,Liga,,2,Sarawak,Sarawak,18,9,7,2,31,13,34,Wikipédia (artigo da temporada)
-1993,Liga,,3,Perak,Perak,18,9,7,2,3,13,34,Wikipédia (artigo da temporada)
-1993,Liga,,4,Pahang,Sri Pahang,18,8,6,4,33,26,30,Wikipédia (artigo da temporada)
-1993,Liga,,5,Johor,Johor FA,18,7,6,5,29,22,27,Wikipédia (artigo da temporada)
-1993,Liga,,6,Kelantan,Kelantan,18,5,4,9,31,34,19,Wikipédia (artigo da temporada)
-1993,Liga,,7,Pulau Pinang,Penang,18,5,4,9,15,29,19,Wikipédia (artigo da temporada)
-1993,Liga,,8,Terengganu,Terengganu,18,3,5,10,19,36,14,Wikipédia (artigo da temporada)
-1993,Liga,,9,Kuala Lumpur,Kuala Lumpur City,18,2,7,9,18,29,13,Wikipédia (artigo da temporada)
-1993,Liga,,10,Negeri Sembilan,Negeri Sembilan,18,3,2,13,24,46,11,Wikipédia (artigo da temporada)
+1993,Liga,,1,Kedah,Kedah Darul Aman,18,13,4,1,38,13,43,"RSSSF (malay93: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1993,Liga,,2,Sarawak,Sarawak,18,9,7,2,31,13,34,"RSSSF (malay93: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1993,Liga,,3,Perak,Perak,18,9,7,2,23,13,34,"RSSSF (malay93: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1993,Liga,,4,Pahang,Sri Pahang,18,8,6,4,33,26,30,"RSSSF (malay93: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1993,Liga,,5,Johor,Johor FA,18,7,6,5,29,22,27,"RSSSF (malay93: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1993,Liga,,6,Kelantan,Kelantan,18,5,4,9,31,34,19,"RSSSF (malay93: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1993,Liga,,7,Penang,Penang,18,5,4,9,15,29,19,"RSSSF (malay93: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1993,Liga,,8,Terengganu,Terengganu,18,3,5,10,19,36,14,"RSSSF (malay93: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1993,Liga,,9,Kuala Lumpur,Kuala Lumpur City,18,2,7,9,18,29,13,"RSSSF (malay93: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
+1993,Liga,,10,Negeri Sembilan,Negeri Sembilan,18,3,2,13,24,46,11,"RSSSF (malay93: pontos e ordem) e Wikipédia (artigo da temporada: vitórias, empates, derrotas e gols)"
 1994,Liga,,1,Kedah,Kedah Darul Aman,28,17,6,5,48,27,57,RSSSF (malay94: 13 Aug 94)
 1994,Liga,,2,Singapore,Singapore FA,27,17,5,5,63,27,56,RSSSF (malay94: 13 Aug 94)
 1994,Liga,,3,Sarawak,Sarawak,28,16,7,5,50,25,55,RSSSF (malay94: 13 Aug 94)
@@ -165,21 +165,21 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1994,Liga,,14,Perlis,Perlis,28,5,5,18,28,63,20,RSSSF (malay94: 13 Aug 94)
 1994,Liga,,15,Penang,Penang,28,4,7,17,25,64,19,RSSSF (malay94: 13 Aug 94)
 1994,Liga,,16,Brunei,Brunei FA,28,2,7,19,25,62,13,RSSSF (malay94: 13 Aug 94)
-1995,Liga,,1,PAHANG (Pah),Sri Pahang,28,,,,,,20,RSSSF (malay95: Final Table:)
-1995,Liga,,2,SELANGOR (Sel),Selangor,28,,,,,,15,RSSSF (malay95: Final Table:)
-1995,Liga,,3,SARAWAK (Sar),Sarawak,28,,,,,,15,RSSSF (malay95: Final Table:)
-1995,Liga,,4,KEDAH  (Ked),Kedah Darul Aman,28,,,,,,12,RSSSF (malay95: Final Table:)
-1995,Liga,,5,SABAH  (Sab),Sabah,28,,,,,,13,RSSSF (malay95: Final Table:)
-1995,Liga,,6,JOHOR  (Joh),Johor FA,28,,,,,,12,RSSSF (malay95: Final Table:)
-1995,Liga,,7,PERAK  (Prk),Perak,28,,,,,,12,RSSSF (malay95: Final Table:)
-1995,Liga,,8,TERENGGANU (Ter),Terengganu,28,,,,,,12,RSSSF (malay95: Final Table:)
-1995,Liga,,9,BRUNEI (Bru),Brunei FA,28,,,,,,10,RSSSF (malay95: Final Table:)
-1995,Liga,,10,PERLIS  (Per),Perlis,28,,,,,,9,RSSSF (malay95: Final Table:)
-1995,Liga,,11,N.SEMBILAN  (NS),Negeri Sembilan,28,,,,,,8,RSSSF (malay95: Final Table:)
-1995,Liga,,12,K.LUMPUR    (KL),Kuala Lumpur City,28,,,,,,6,RSSSF (malay95: Final Table:)
-1995,Liga,,13,MELAKA      (Mel),Melaka United,28,,,,,,7,RSSSF (malay95: Final Table:)
-1995,Liga,,14,PENANG      (Pen),Penang,28,,,,,,6,RSSSF (malay95: Final Table:)
-1995,Liga,,15,KELANTAN    (Kel),Kelantan,28,,,,,,5,RSSSF (malay95: Final Table:)
+1995,Liga,,1,PAHANG (Pah),Sri Pahang,28,20,5,3,46,23,65,RSSSF (malay95: Final Table:)
+1995,Liga,,2,SELANGOR (Sel),Selangor,28,15,9,4,58,34,54,RSSSF (malay95: Final Table:)
+1995,Liga,,3,SARAWAK (Sar),Sarawak,28,15,9,4,37,17,54,RSSSF (malay95: Final Table:)
+1995,Liga,,4,KEDAH  (Ked),Kedah Darul Aman,28,12,9,7,57,39,45,RSSSF (malay95: Final Table:)
+1995,Liga,,5,SABAH  (Sab),Sabah,28,13,5,10,60,45,44,RSSSF (malay95: Final Table:)
+1995,Liga,,6,JOHOR  (Joh),Johor FA,28,12,6,10,43,36,42,RSSSF (malay95: Final Table:)
+1995,Liga,,7,PERAK  (Prk),Perak,28,12,4,12,27,29,40,RSSSF (malay95: Final Table:)
+1995,Liga,,8,TERENGGANU (Ter),Terengganu,28,12,3,13,43,53,39,RSSSF (malay95: Final Table:)
+1995,Liga,,9,BRUNEI (Bru),Brunei FA,28,10,6,12,49,47,36,RSSSF (malay95: Final Table:)
+1995,Liga,,10,PERLIS  (Per),Perlis,28,9,5,14,37,46,32,RSSSF (malay95: Final Table:)
+1995,Liga,,11,N.SEMBILAN  (NS),Negeri Sembilan,28,8,6,14,31,45,30,RSSSF (malay95: Final Table:)
+1995,Liga,,12,K.LUMPUR    (KL),Kuala Lumpur City,28,6,10,12,29,36,28,RSSSF (malay95: Final Table:)
+1995,Liga,,13,MELAKA      (Mel),Melaka United,28,7,5,16,42,65,26,RSSSF (malay95: Final Table:)
+1995,Liga,,14,PENANG      (Pen),Penang,28,6,6,16,29,56,24,RSSSF (malay95: Final Table:)
+1995,Liga,,15,KELANTAN    (Kel),Kelantan,28,5,8,15,31,49,23,RSSSF (malay95: Final Table:)
 1996,Liga,,1,Sabah,Sabah,28,17,7,4,49,21,58,RSSSF (malay96: Final Table:)
 1996,Liga,,2,Kedah,Kedah Darul Aman,28,17,6,5,59,31,57,RSSSF (malay96: Final Table:)
 1996,Liga,,3,Negri Sembilan,Negeri Sembilan,28,17,6,5,46,23,57,RSSSF (malay96: Final Table:)
@@ -484,7 +484,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2020,Liga,,9,Melaka United FC,Melaka United,11,4,2,5,13,16,11,RSSSF (malay2020: Final Table:)
 2020,Liga,,10,Sabah,Sabah,11,2,3,6,12,24,9,RSSSF (malay2020: Final Table:)
 2020,Liga,,11,Felda United FC,Felda United,11,1,4,6,12,27,7,RSSSF (malay2020: Final Table:)
-2020,Liga,,12,PDRM,PDRM,11,,,,,,0,RSSSF (malay2020: Final Table:)
+2020,Liga,,12,PDRM,PDRM,11,0,2,9,5,29,-1,RSSSF (malay2020: Final Table:)
 2021,Liga,,1,Darul Ta'zim FC (Johor),Johor Darul Ta'zim,22,18,3,1,50,9,57,RSSSF (malay2021: Final Table:)
 2021,Liga,,2,Kedah Darul Aman FC,Kedah Darul Aman,22,13,4,5,44,28,43,RSSSF (malay2021: Final Table:)
 2021,Liga,,3,Penang FC,Penang,22,12,5,5,37,30,41,RSSSF (malay2021: Final Table:)
@@ -520,7 +520,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2023,Liga,,9,Negeri Sembilan FC,Negeri Sembilan,26,6,9,11,33,49,27,RSSSF (malay2023: Final Table:)
 2023,Liga,,10,Penang FC,Penang,26,6,6,14,29,50,24,RSSSF (malay2023: Final Table:)
 2023,Liga,,11,Perak FC,Perak,26,6,4,16,25,55,22,RSSSF (malay2023: Final Table:)
-2023,Liga,,12,Kelantan United FC,Kelantan Darul Naim,26,4,5,17,29,65,17,RSSSF (malay2023: Final Table:)
+2023,Liga,,12,Kelantan United FC,Kelantan The Real Warriors,26,4,5,17,29,65,17,RSSSF (malay2023: Final Table:)
 2023,Liga,,13,Kuching City FC,Kuching City,26,2,6,18,24,51,12,RSSSF (malay2023: Final Table:)
 2023,Liga,,14,Kelantan FC,Kelantan,26,2,2,22,29,121,8,RSSSF (malay2023: Final Table:)
 2024/25,Liga,,1,Darul Ta'zim FC (Johor),Johor Darul Ta'zim,24,23,1,0,90,8,70,RSSSF (malay2025: Final Table:)
@@ -535,7 +535,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2024/25,Liga,,10,Penang FC,Penang,24,6,8,10,31,38,26,RSSSF (malay2025: Final Table:)
 2024/25,Liga,,11,Kedah Darul Aman FC,Kedah Darul Aman,24,6,6,12,21,51,21,RSSSF (malay2025: Final Table:)
 2024/25,Liga,,12,Negeri Sembilan FC,Negeri Sembilan,24,4,4,16,23,49,16,RSSSF (malay2025: Final Table:)
-2024/25,Liga,,13,Kelantan Darul Naim FC,Kelantan Darul Naim,24,2,1,21,16,82,7,RSSSF (malay2025: Final Table:)
+2024/25,Liga,,13,Kelantan Darul Naim FC,Kelantan The Real Warriors,24,2,1,21,16,82,7,RSSSF (malay2025: Final Table:)
 2025/26,Liga,,1,Darul Ta'zim FC (Johor),Johor Darul Ta'zim,24,23,1,0,117,10,70,RSSSF (malay2026: Final Table:)
 2025/26,Liga,,2,Kuching City FC,Kuching City,24,16,5,3,45,14,53,RSSSF (malay2026: Final Table:)
 2025/26,Liga,,3,Selangor FC,Selangor,24,16,4,4,59,20,52,RSSSF (malay2026: Final Table:)

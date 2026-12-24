@@ -8,7 +8,9 @@ escrita ("1982", "2005/06").
 - rsssf_tabelas(tp): a tabela final da liga (a de mais jogos da página), com as notas entre colchetes tiradas da
   observação;
 - ogol(tp): jogos do calendário do ogol (2009, 2010 e 2013 a 2024/25; só a fase de liga, R1, R2...; sem os sem
-  placar). A edição do ogol de cada temporada sai do ano do primeiro jogo; com duas (há dois "2019"), a de mais jogos;
+  placar; a hora no horário da Malásia, MAS1-016). A edição do ogol de cada temporada sai do ano do primeiro jogo; com
+  duas (há dois "2019"), a de mais jogos;
+- dimos_jogos(tp): os jogos da fase de liga do arquivo malaysiafootball-dimos, 1986 a 1992 (ler_dimos.py; D-98);
 - wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
 """
 from __future__ import annotations
@@ -16,10 +18,15 @@ from __future__ import annotations
 import json
 import re
 import sys
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
+BRASILIA = ZoneInfo("America/Sao_Paulo")
+MALASIA = ZoneInfo("Asia/Kuala_Lumpur")
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
+import ler_dimos  # noqa: E402
 import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from clubes_mas import clube  # noqa: E402
@@ -120,6 +127,17 @@ def _ogol_bruto(tp: str) -> list[dict]:
     return json.loads((DADOS / "ogol" / f"{ed}.json").read_text(encoding="utf-8")) if ed else []
 
 
+def hora_local(data: str | None, hora: str | None) -> str | None:
+    """A hora do ogol (ogol.com.br, no horário de Brasília, com o horário de verão até 2019) no horário da Malásia
+    (UTC+8). Revisão de 16/12/2026 (MAS1-016): o jogo da noite em Kuala Lumpur (21:00) aparece às 10:00 no ogol; o
+    transfermarkt dá o JDT x Terengganu de 24/02/2023 às 14:00 da Europa central (13:00 UTC = 21:00 em Kuala Lumpur).
+    Quando a conta muda o dia, a hora fica vazia (é hora sem sentido no ogol, como 20:00 de Brasília)."""
+    if not data or not hora:
+        return None
+    local = datetime.fromisoformat(f"{data}T{hora}").replace(tzinfo=BRASILIA).astimezone(MALASIA)
+    return local.strftime("%H:%M") if local.date().isoformat() == data else None
+
+
 def ogol(tp: str) -> list[dict]:
     saida = []
     for o in _ogol_bruto(tp):
@@ -127,8 +145,8 @@ def ogol(tp: str) -> list[dict]:
             continue
         m, v = (OGOL_CORRIGE.get((tp, n), {}).get("clube") or _c(n, tp) for n in (o["mandante"], o["visitante"]))
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"],
-                           o["data"], "ogol", f"ogol:{o['id']}", hora=o.get("hora"), rodada=o.get("rodada"),
-                           secao=o.get("fase")))
+                           o["data"], "ogol", f"ogol:{o['id']}", hora=hora_local(o["data"], o.get("hora")),
+                           rodada=o.get("rodada"), secao=o.get("fase")))
     return saida
 
 
@@ -136,6 +154,15 @@ def ogol_sem_placar(tp: str) -> list[dict]:
     """Jogos do calendário do ogol sem placar (ADI adiado, DA decisão administrativa, SUSP suspenso, ANU anulado)."""
     return [dict(o, mandante=_c(o["mandante"], tp), visitante=_c(o["visitante"], tp)) for o in _ogol_bruto(tp)
             if re.match(r"^R\d+$", o.get("fase") or "") and o.get("gols_mandante") is None]
+
+
+def dimos_jogos(tp: str) -> list[dict]:
+    """Jogos da fase de liga do arquivo malaysiafootball-dimos (1986 a 1992; ler_dimos.py), com o nome de exibição."""
+    if not tp.isdigit() or int(tp) not in ler_dimos.URL:
+        return []
+    return [_novo(_c(j["mandante"], tp), _c(j["visitante"], tp), j["gm"], j["gv"], j["data"], "arquivo dimos",
+                  ler_dimos.URL[int(tp)].rsplit("/", 1)[-1][:-5], obs_fonte=j["linha"])
+            for j in ler_dimos.jogos(int(tp))]
 
 
 def wiki_tabela(tp: str) -> list[dict]:

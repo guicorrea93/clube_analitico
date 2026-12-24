@@ -707,7 +707,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0041,Melaka United,Arsyah Ayob,38,,normal,RSSSF
 2003-0042,Sarawak,Robert Eshun,16,,normal,RSSSF
 2003-0042,Kedah Darul Aman,Matar Diop,65,,normal,RSSSF
-2003-0043,Kelantan,Azmil Azali og,11,,normal,RSSSF
+2003-0043,Kelantan,Azmil Azali,11,,contra,RSSSF
 2003-0044,Terengganu,Tengku Adam Rosli,1,,normal,RSSSF
 2003-0044,Terengganu,Seidu Issifu,51,,normal,RSSSF
 2003-0044,Penang,S.Nanthakumar,78,,normal,RSSSF
@@ -840,7 +840,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0090,Melaka United,Fauzzi Kassim,10,,normal,RSSSF
 2003-0090,Selangor,D. Surendran,78,,normal,RSSSF
 2003-0091,Kedah Darul Aman,James William,90,,normal,RSSSF
-2003-0092,Johor Darul Ta'zim,Nazrul Erwan Makmor og,7,,normal,RSSSF
+2003-0092,Johor Darul Ta'zim,Nazrul Erwan Makmor,7,,contra,RSSSF
 2003-0092,Johor Darul Ta'zim,Jonathan Angelucci,50,,normal,RSSSF
 2003-0092,Johor Darul Ta'zim,Hairy Azly Mohamad,52,,normal,RSSSF
 2003-0092,Johor Darul Ta'zim,Hairy Azly Mohamad,68,,normal,RSSSF
@@ -884,7 +884,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0106,Perlis,Lamin Conteh Jr,12,,normal,RSSSF
 2003-0106,Perlis,Tengku Hazman Hassan,15,,normal,RSSSF
 2003-0107,Terengganu,Tengku Adam Rosli,79,,normal,RSSSF
-2003-0107,Terengganu,Reithuddin Emran og,89,,normal,RSSSF
+2003-0107,Terengganu,Reithuddin Emran,89,,contra,RSSSF
 2003-0107,Sabah,Zaykiel Leong,9,,normal,RSSSF
 2003-0107,Sabah,Zaykiel Leong,25,,normal,RSSSF
 2003-0108,Penang,S.Nanthakumar,38,,penalti,RSSSF
@@ -940,7 +940,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0124,Melaka United,Norizam Ali Hassan,59,,normal,RSSSF
 2003-0124,Kelantan,Worrawoot Srimaka,89,,normal,RSSSF
 2003-0127,Johor Darul Ta'zim,Henry Saimpon,31,,normal,RSSSF
-2003-0127,Johor Darul Ta'zim,Cristiano da Silva og,62,,normal,RSSSF
+2003-0127,Johor Darul Ta'zim,Cristiano da Silva,62,,contra,RSSSF
 2003-0127,Sri Pahang,Cristiano da Silva,65,,normal,RSSSF
 2003-0128,Melaka Telekom,Issac Kuffour,17,,normal,RSSSF
 2003-0128,Melaka Telekom,Nazzab Hidzan,89,,normal,RSSSF
@@ -979,7 +979,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0138,Kelantan,Fatrurazi Rozi,15,,normal,RSSSF
 2003-0138,Kelantan,Akmal Ahmad Tabarani,19,,normal,RSSSF
 2003-0138,Melaka Telekom,Hardi Jaafar,25,,normal,RSSSF
-2003-0138,Melaka Telekom,Shahrul Ezrain Shamsuddin og,57,,normal,RSSSF
+2003-0138,Melaka Telekom,Shahrul Ezrain Shamsuddin,57,,contra,RSSSF
 2003-0139,Johor Darul Ta'zim,Eddy Helmi Manan,33,,normal,RSSSF
 2003-0139,Johor Darul Ta'zim,Hairy Azly Mohamad,65,,normal,RSSSF
 2003-0140,Kelantan,Khairul Zal Azmie Zahinuden,44,,normal,RSSSF
@@ -1056,7 +1056,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0005,Sri Pahang,Lucas Cominelli,2,,normal,RSSSF
 2004-0005,Sri Pahang,Fernando Spinelli,30,,normal,RSSSF
 2004-0005,Sri Pahang,Rosdi Talib,59,,normal,RSSSF
-2004-0005,Sri Pahang,Indra Putra Mahayudin,71,,normal,RSSSF
+2004-0005,Sri Pahang,Indra Putra Mahayuddin,71,,normal,RSSSF
 2004-0005,Sabah,Keith Gumbs,39,,normal,RSSSF
 2004-0005,Sabah,Josiah Seton,70,,normal,RSSSF
 2004-0006,Public Bank,Milan Strelec,5,,normal,RSSSF
@@ -1202,17 +1202,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0052,Perak,Khalid Jamlus,63,,normal,RSSSF
 2004-0053,Perak,Frank Seator,34,,penalti,RSSSF
 2004-0053,Perak,Frank Seator,87,,normal,RSSSF
-2004-0053,Perak,Jonathan Bass og,90,,normal,RSSSF
+2004-0053,Perak,Jonathan Bass,90,,contra,RSSSF
 2004-0053,Sri Pahang,Hairuddin Omar,10,,normal,RSSSF
 2004-0053,Sri Pahang,Fadzli Saari,64,,normal,RSSSF
 2004-0054,Kedah Darul Aman,Rafdi Rashid,82,,normal,RSSSF
 2004-0054,Public Bank,Ivan Ziga,25,,normal,RSSSF
 2004-0054,Public Bank,Ivan Ziga,86,,normal,RSSSF
 2004-0054,Public Bank,Gustavo Fuentes,90,,normal,RSSSF
-2004-0055,Sabah,Bobby Chua og,30,,normal,RSSSF
+2004-0055,Sabah,Bobby Chua,30,,contra,RSSSF
 2004-0055,Sabah,Bobby Gonzales,53,,normal,RSSSF
 2004-0055,Sarawak,Fernando Manuel Co,73,,normal,RSSSF
-2004-0055,Sarawak,Reithuddin Emran og,90,,normal,RSSSF
+2004-0055,Sarawak,Reithuddin Emran,90,,contra,RSSSF
 2004-0056,Perlis,Yusri Che Lah,12,,normal,RSSSF
 2004-0056,Penang,Viatcheslav Melnikov,17,,normal,RSSSF
 2004-0057,Public Bank,Milan Strelec,66,,normal,RSSSF
@@ -1229,7 +1229,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0059,Perak,Frank Seator,90,4,normal,RSSSF
 2004-0060,Perlis,Yusri Che Lah,2,,normal,RSSSF
 2004-0060,Perlis,Yusri Che Lah,16,,normal,RSSSF
-2004-0060,Perlis,V.Thirumurugan og,75,,normal,RSSSF
+2004-0060,Perlis,V.Thirumurugan,75,,contra,RSSSF
 2004-0060,Perlis,Phillimon Chipeta,87,,normal,RSSSF
 2004-0061,Perak,Ricardo Silva,3,,normal,RSSSF
 2004-0061,Perak,Frank Seator,16,,normal,RSSSF
@@ -1541,8 +1541,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0080,Penang,Jose Barreto,67,,normal,RSSSF
 2005-0080,Selangor MPPJ,Ben Katanha,47,,normal,RSSSF
 2005-0080,Selangor MPPJ,Fabricio Franceschi,63,,normal,RSSSF
-2005-0080,Selangor MPPJ,Chee Wan Hoe og,63,,normal,RSSSF
-2005-0081,Selangor MPPJ,Leosmar Nascimento og,60,,normal,RSSSF
+2005-0080,Selangor MPPJ,Chee Wan Hoe,63,,contra,RSSSF
+2005-0081,Selangor MPPJ,Leosmar Nascimento,60,,contra,RSSSF
 2005-0082,Sri Pahang,Fadzli Saari,40,,normal,RSSSF
 2005-0083,Perlis,Zacharia Simukonda,46,,normal,RSSSF
 2005-0083,Perlis,Zacharia Simukonda,90,,normal,RSSSF

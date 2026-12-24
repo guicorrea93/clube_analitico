@@ -37,8 +37,13 @@ NOME_T = r"[A-Za-z'](?:[A-Za-z'.,&()/ -]|(?<=[A-Za-z0-9-])\d)*?(?:[A-Za-z.)']|(?
 TABELA_JP = re.compile(rf"^\s*(\d+)\.\s*({NOME_T})\s+(\d+)-(\d+)\s*$")
 # 1994: sem posição e sem traço nos gols ("Kedah      28 17  6  5 48 27  57"); a posição é a ordem das linhas
 TABELA_1994 = re.compile(rf"^({NOME_T})\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s*$")
+# 1995: com a posição, mas sem traço nos gols (" 1.PAHANG (Pah)        28   20  5   3   46  23  65"). Sem esta regra a
+# linha caía na TABELA_CURTA e o número de vitórias virava os pontos (revisão de 16/12/2026, MAS1-001; a Wikipédia ms dá
+# a mesma linha do campeão: 28 20 5 3 46 23 65)
+TABELA_1995 = re.compile(rf"^\s*(\d+)\.\s*({NOME_T})\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s*$")
 TABELA_PONTOS = re.compile(rf"^\s*(\d+)\.\s*({NOME_T})\s+(\d+)\s*(\D.*)?$")
-TABELA = re.compile(rf"^\s*(\d+)\.\s*({NOME_T})#?\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s*-\s*(\d+)\s+(\d+)\s*(.*)$")
+# os pontos podem ser negativos ("12.PDRM  11 0 2 9 5-29 -1 [-3]", 2020; revisão de 16/12/2026, MAS1-005)
+TABELA = re.compile(rf"^\s*(\d+)\.\s*({NOME_T})#?\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s*-\s*(\d+)\s+(-?\d+)\s*(.*)$")
 # tabelas incompletas dos anos 1977-1986: só jogos e pontos ("1.Al-Ahli  18   29  Champions") ou só a ordem
 TABELA_CURTA = re.compile(rf"^\s*(\d+)\.\s*({NOME_T})\s+(\d+)\s{{3,}}(\d+)\s*(\D.*)?$")
 TABELA_ORDEM = re.compile(rf"^\s*(\d+)\.\s*({NOME_T})\s*$")
@@ -159,11 +164,16 @@ def autores(texto_: str, gm: int, gv: int) -> tuple[list, list] | None:
             nome = parte.group(1).strip(" .'-")
             if not nome or nome.lower() in ("og", "pen"):
                 continue
+            # "Azmil Azali og 64": o "og" antes do minuto (2003 a 2005) é gol contra, e não parte do nome (revisão de
+            # 16/12/2026, MAS1-012)
+            og_antes = re.search(r"(?i)\s+(og|o\.g\.?)$", nome)
+            if og_antes:
+                nome = nome[:og_antes.start()].strip(" .'-")
             mins = re.findall(r"(\d+)(?:\+(\d+))?'?\s*(pen|PK|p|og|o\.g\.)?", parte.group(2))
             if not mins:   # "(og)" sem minuto
-                gols.append((nome, None, "contra" if "og" in parte.group(2) else "normal"))
+                gols.append((nome, None, "contra" if og_antes or "og" in parte.group(2) else "normal"))
             for mi, ac, tp in mins:
-                tipo = "contra" if tp and tp.lower().startswith("o") else "penalti" if tp else "normal"
+                tipo = "contra" if og_antes or (tp and tp.lower().startswith("o")) else "penalti" if tp else "normal"
                 gols.append((nome, int(mi) + int(ac or 0), tipo))
         saida.append(gols)
     return saida[0], saida[1]
@@ -213,6 +223,14 @@ def pagina(fim: str) -> dict:
             tabelas.append({"secao": secao, "bloco": bloco, "etapa": etapa, "pos": sum(1 for x in tabelas if x["secao"] == secao) + 1,
                             "nome": t94.group(1).strip(), "jogos": g[0], "v": g[1], "e": g[2], "d": g[3], "gp": g[4], "gc": g[5],
                             "pontos": g[6], "obs": "", "fora": fora})
+            continue
+        t95 = TABELA_1995.match(linha) if fim == "1995" else None
+        if t95:
+            g = [int(x) for x in t95.groups()[2:]]
+            tabelas.append({"secao": secao, "bloco": bloco, "etapa": etapa, "pos": int(t95.group(1)), "nome": t95.group(2).strip(),
+                            "jogos": g[0], "v": g[1], "e": g[2], "d": g[3], "gp": g[4], "gc": g[5], "pontos": g[6], "obs": "",
+                            "fora": fora})
+            viu_liga = viu_liga or not fora
             continue
         tj = None if t or artilheiros else TABELA_JP.match(linha) or TABELA_PONTOS.match(linha)
         if tj and not TABELA_CURTA.match(linha):

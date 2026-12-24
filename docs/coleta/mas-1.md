@@ -11,18 +11,23 @@ Campeão, vice e 3º: a lista da RSSSF (`malaychamp.html`). 2020 interrompida pe
 Cup, a Charity Shield, a 2ª divisão (Premier League) e a 3ª (FAM League), os campeonatos estaduais e a repescagem.
 
 **Fontes:** RSSSF (`data/coleta/mas-1/rsssf/`, pasta `tablesm/`: uma página por temporada, ver `ARQUIVO` no
-`ler_rsssf.py`; tabelas de todas, com só os pontos em 1987, 1990 e 1991 e só os 3 primeiros em 1982; jogos de 1989 (25
-conhecidos), 1994, 1995 e 1996 em parte, de 1997 a 2010 e de 2013 em diante; autores dos gols em vários anos antigos);
-ogol (competição "liga-malaia", jogos de 2009, 2010 e de 2013 a 2024/25: `data/coleta/mas-1/ogol/` e
-`data/cache/ogol-mas-1/`); Wikipédia em inglês (artigos das temporadas de 1989 em diante, com a tabela e a matriz de
-resultados, e os artigos dos clubes, em `data/coleta/mas-1/wikipedia/`). A ESPN não tem a liga; o transfermarkt não foi
-baixado.
+`ler_rsssf.py`; tabelas de todas, com só os pontos em 1987, 1989, 1990, 1991 e 1993 e só os 3 primeiros em 1982; jogos
+de 1989 (25 conhecidos), 1994, 1995 e 1996 em parte, de 1997 a 2010 e de 2013 em diante; autores dos gols em vários anos
+antigos); ogol (competição "liga-malaia", jogos de 2009, 2010 e de 2013 a 2024/25: `data/coleta/mas-1/ogol/` e
+`data/cache/ogol-mas-1/`; a hora passada do horário de Brasília para o da Malásia); Wikipédia em inglês (artigos das
+temporadas de 1989 em diante, com a tabela e a matriz de resultados, e os artigos dos clubes, em
+`data/coleta/mas-1/wikipedia/`); arquivo malaysiafootball-dimos (blog, `data/coleta/mas-1/dimos/`, `ler_dimos.py`):
+os jogos de 1987 e 1989 e a tabela de 1987, só onde fecham com a RSSSF (decisão D-98). Da revisão de 16/12/2026: o
+transfermarkt (datas de 15 jogos do ogol e os artilheiros de 2017 a 2022, `data/cache/tmart-mas-1/`), o Soccerway (o
+placar de 2001 e 3 datas de 2017 e 2019, `data/cache/sw-mas-1/`) e a Wikipédia em malaio (artilheiros). A ESPN não tem a
+liga.
 
-**Clubes:** 44, com o país (Singapore FA e Lions XII, de Singapura; Brunei FA e DPMM, do Brunei). Nome atual (ou o
+**Clubes:** 42, com o país (Singapore FA e Lions XII, de Singapura; Brunei FA e DPMM, do Brunei). Nome atual (ou o
 último), sem "FC"; os times estaduais com o nome do estado. Identidade pela regra D-29 a, pelos artigos dos clubes
 (motivos no `coleta/mas-1/clubes_mas.py`): a privatização dos times estaduais (2020-2021) é troca de nome (Kuala Lumpur
 City = Federal Territory; Sri Pahang = Pahang FA; Kedah Darul Aman = Kedah FA...); Johor Darul Ta'zim = Johor FC ≠
-Johor FA (campeão de 1991); separados: Kelantan ≠ Kelantan Darul Naim, Sarawak ≠ Sarawak United, Melaka United ≠
+Johor FA (campeão de 1991); Kelantan The Real Warriors = Kelantan Darul Naim = Kelantan United (D-97); o "Air Force" de
+1988 é o ATM (D-96); separados: Kelantan ≠ Kelantan The Real Warriors, Sarawak ≠ Sarawak United, Melaka United ≠
 Melaka FC ≠ Melaka Telekom, Brunei FA ≠ DPMM, Singapore FA ≠ Lions XII.
 
 **Regras:** placar oficial; jogo decidido fora de campo (`awd`) com o placar dado e o de campo na observação; jogo
@@ -30,27 +35,32 @@ abandonado sem placar dado fica de fora. A liga nunca teve mata-mata: o da pági
 o ogol não tem, do ogol nos outros anos; o ogol e a RSSSF são casados pelo par e pela data mais perto; onde o ogol
 discorda da RSSSF ou da matriz da Wikipédia, fica o placar que fecha a tabela da RSSSF; a data da RSSSF entra quando a do
 ogol é a do dia seguinte ou põe um clube em dois jogos no dia. Correções com prova em `coleta/mas-1/explicacoes.py`.
-Classificação: a tabela final da RSSSF (a da Wikipédia em 1989, 1990 e 1993, quando a RSSSF só tem os pontos), com o
-campeão e o vice em cima. Pontos por vitória tirados da tabela (1999: o empate decidido nos pênaltis vale 2 ou 1).
-Rebaixado: o marcado na tabela da RSSSF. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+Classificação: a tabela final da RSSSF; quando ela só tem os pontos, as vitórias, empates, derrotas e gols da
+Wikipédia (1989, 1990 e 1993) ou do arquivo dimos (1987), com os pontos, a ordem e as notas da RSSSF; o campeão e o vice
+em cima. Pontos por vitória tirados da tabela, ou da época quando a tabela não tem vitórias (2 em 1983 e de 1990 a 1992;
+1999: o empate decidido nos pênaltis vale 2 ou 1). Rebaixado: o marcado na tabela da RSSSF e, fora do padrão
+(repescagem, play-off, divisão da liga em 1989, queda que a RSSSF não marca), o que a fonte chama de queda, com o motivo
+na observação (D-18); as saídas sem queda (desistência, licença negada, expulsão) com a nota da fonte. Artilheiro: a soma
+dos gols com autor quando ao menos 95% dos gols têm autor; nas outras temporadas, só onde duas fontes dão o mesmo
+jogador e os mesmos gols (D-75).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 
-**Edições sem jogos:** 13 (1982, 1983, 1984, 1985, 1986, 1987, 1988, 1990, 1991, 1992, 1993, 2011, 2012).
+**Edições sem jogos:** 12 (1982, 1983, 1984, 1985, 1986, 1988, 1990, 1991, 1992, 1993, 2011, 2012).
 
-**Resumo:** 3880 jogos, 1596 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 4063 jogos, 1596 gols com autor; sem cartões (nenhuma fonte acessível os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
-| 1982 | 3 | 0 | 0 | 0 | nenhuma | Penang | Kuala Lumpur City |
+| 1982 | 16 | 0 | 0 | 0 | nenhuma | Penang | Kuala Lumpur City |
 | 1983 | 16 | 0 | 0 | 0 | nenhuma | Melaka United | Penang |
 | 1984 | 16 | 0 | 0 | 0 | nenhuma | Selangor | Sri Pahang |
 | 1985 | 16 | 0 | 0 | 0 | nenhuma | Singapore FA | Johor FA |
 | 1986 | 16 | 0 | 0 | 0 | nenhuma | Kuala Lumpur City | Singapore FA |
-| 1987 | 17 | 0 | 0 | 0 | nenhuma | Sri Pahang | Kuala Lumpur City |
+| 1987 | 17 | 136 | 391 | 0 | arquivo dimos | Sri Pahang | Kuala Lumpur City |
 | 1988 | 17 | 0 | 0 | 0 | nenhuma | Kuala Lumpur City | Singapore FA |
-| 1989 | 9 | 25 | 62 | 0 | RSSSF | Selangor | Kuala Lumpur City |
+| 1989 | 9 | 72 | 202 | 0 | arquivo dimos | Selangor | Kuala Lumpur City |
 | 1990 | 10 | 0 | 0 | 0 | nenhuma | Selangor | Singapore FA |
 | 1991 | 10 | 0 | 0 | 0 | nenhuma | Johor FA | Sri Pahang |
 | 1992 | 10 | 0 | 0 | 0 | nenhuma | Sri Pahang | Terengganu |
@@ -62,7 +72,7 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 | 1998 | 12 | 132 | 365 | 0 | RSSSF | Penang | Sri Pahang |
 | 1999 | 10 | 90 | 241 | 0 | RSSSF | Sri Pahang | Penang |
 | 2000 | 12 | 132 | 360 | 0 | RSSSF | Selangor | Penang |
-| 2001 | 12 | 132 | 361 | 0 | RSSSF | Penang | Terengganu |
+| 2001 | 12 | 132 | 362 | 0 | RSSSF | Penang | Terengganu |
 | 2002 | 14 | 182 | 492 | 488 | RSSSF | Perak | Selangor |
 | 2003 | 13 | 156 | 454 | 454 | RSSSF | Perak | Kedah Darul Aman |
 | 2004 | 8 | 84 | 271 | 271 | RSSSF | Sri Pahang | Public Bank |
@@ -92,9 +102,10 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 
 ### 1982
 
-- Formato: pontos corridos, 3 clubes (sem jogos: só a tabela final).
+- Formato: pontos corridos, 16 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
 - a liga era a fase de classificação da Malaysia Cup; a RSSSF só dá os 3 primeiros e os classificados (4º a 8º) e não tem os jogos.
+- 16 participantes: a RSSSF dá a ordem dos 3 primeiros e, sem ordem, os 5 que ficaram do 4º ao 8º (Malacca, Pahang, Perlis, Sabah e Terengganu) e os outros 8.
 
 ### 1983
 
@@ -110,60 +121,80 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 16 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
+- o Melaka foi suspenso no meio da temporada e os resultados dele foram anulados (RSSSF malay85); a tabela tem os outros 16.
 
 ### 1986
 
 - Formato: pontos corridos, 16 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
+- o Sabah desistiu em 18/03/1986, com 12 jogos feitos, e os resultados dele foram anulados (arquivo malaysiafootball-dimos, Piala Malaysia 1986); a tabela da RSSSF tem os outros 16.
+- a tabela do arquivo malaysiafootball-dimos (https://malaysiafootball-dimos.blogspot.com/2011/11/piala-malaysia-1986.html) fica de fora: os pontos ou os clubes diferem dos da RSSSF (decisão D-98).
+- o arquivo malaysiafootball-dimos (https://malaysiafootball-dimos.blogspot.com/2011/11/piala-malaysia-1986.html) tem 138 jogos da fase de liga (de 120), que refazem a tabela de 2 dos 16 clubes: ficam de fora (decisão D-98: o blog só onde fecha com a tabela).
 
 ### 1987
 
-- Formato: pontos corridos, 17 clubes (sem jogos: só a tabela final).
-- Jogos: nenhuma.
+- Formato: pontos corridos, 17 clubes (jogos do arquivo malaysiafootball-dimos, um blog, conferidos com a tabela da RSSSF).
+- Jogos: arquivo dimos.
+- tabela com os pontos e a ordem da RSSSF e as vitórias, empates, derrotas e gols do arquivo malaysiafootball-dimos (https://malaysiafootball-dimos.blogspot.com/2011/10/piala-malaysia-1987.html; blog, conferido com os pontos da RSSSF: decisão D-98).
+- jogos do arquivo malaysiafootball-dimos (https://malaysiafootball-dimos.blogspot.com/2011/10/piala-malaysia-1987.html; blog, decisão D-98): os 136 jogos refazem a tabela de todos os 17 clubes.
 
 ### 1988
 
 - Formato: pontos corridos, 17 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
+- o arquivo malaysiafootball-dimos (https://malaysiafootball-dimos.blogspot.com/2011/09/piala-malaysia-1988.html) tem 135 jogos da fase de liga (de 136), que refazem a tabela de 14 dos 17 clubes: ficam de fora (decisão D-98: o blog só onde fecha com a tabela).
 
 ### 1989
 
-- Formato: pontos corridos, 9 clubes (jogos incompletos).
-- Jogos: RSSSF.
-- tabela da Wikipédia (a RSSSF só tem os pontos ou não tem a tabela inteira).
+- Formato: pontos corridos, 9 clubes (jogos do arquivo malaysiafootball-dimos, um blog, conferidos com a tabela da RSSSF).
+- Jogos: arquivo dimos.
+- tabela com os pontos e a ordem da RSSSF e as vitórias, empates, derrotas e gols da Wikipédia en (a RSSSF só tem os pontos).
+- Kelantan: a Wikipédia en (e a tabela do arquivo malaysiafootball-dimos) dá 26 gols contra ao Kelantan; com 26 a soma dos gols contra (203) passa a dos gols pró (202) em 1, e os 72 jogos do dimos dão 25.
+- jogos do arquivo malaysiafootball-dimos (https://malaysiafootball-dimos.blogspot.com/2011/10/liga-semi-pro-1989.html; blog, decisão D-98): os 72 jogos refazem a tabela de todos os 9 clubes.
+- 23 dos 25 jogos conhecidos da RSSSF iguais no arquivo dimos (data, mando e placar); 2 diferente(s): fica o do dimos, com o qual a tabela fecha.
+- RSSSF: 23 placares iguais, 2 diferentes.
+- Diferenças: 1989-07-01 Kuala Lumpur City 3-0 Selangor na RSSSF (1989-07-01 Selangor 0-3 Kuala Lumpur City no arquivo dimos); 1989-07-05 Sri Pahang 2-0 Johor FA na RSSSF (1989-07-05 Sri Pahang 2-1 Johor FA no arquivo dimos).
 
 ### 1990
 
 - Formato: pontos corridos, 10 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
-- tabela da Wikipédia (a RSSSF só tem os pontos ou não tem a tabela inteira).
+- tabela com os pontos e a ordem da RSSSF (malay90) e as vitórias, empates, derrotas e gols da Wikipédia en; em 1990 a vitória valia 2 pontos (RSSSF, Wikipédia ms e arquivo malaysiafootball-dimos: Selangor 25, Singapore 25); o módulo da Wikipédia somava 3.
+- tabela com os pontos e a ordem da RSSSF e as vitórias, empates, derrotas e gols da Wikipédia en (a RSSSF só tem os pontos).
+- o arquivo malaysiafootball-dimos (https://malaysiafootball-dimos.blogspot.com/2011/10/liga-semi-pro-1990.html) tem 88 jogos da fase de liga (de 90), que refazem a tabela de 7 dos 10 clubes: ficam de fora (decisão D-98: o blog só onde fecha com a tabela).
 
 ### 1991
 
 - Formato: pontos corridos, 10 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
+- a tabela do arquivo malaysiafootball-dimos (https://malaysiafootball-dimos.blogspot.com/2011/12/liga-semi-pro-1991.html) fica de fora: ela não fecha por dentro (gols pró 239 e contra 245, vitórias 65 e derrotas 70) (decisão D-98).
+- o arquivo malaysiafootball-dimos (https://malaysiafootball-dimos.blogspot.com/2011/12/liga-semi-pro-1991.html) tem 88 jogos da fase de liga, que refazem a tabela de 5 dos 10 clubes: ficam de fora (decisão D-98: o blog só onde fecha com a tabela).
 
 ### 1992
 
 - Formato: pontos corridos, 10 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
+- o arquivo malaysiafootball-dimos (https://malaysiafootball-dimos.blogspot.com/2012/03/liga-semi-pro-1992.html) tem 91 jogos da fase de liga (de 90), que refazem a tabela de 7 dos 10 clubes: ficam de fora (decisão D-98: o blog só onde fecha com a tabela).
 
 ### 1993
 
 - Formato: pontos corridos, 10 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
-- tabela da Wikipédia (a RSSSF só tem os pontos ou não tem a tabela inteira).
+- tabela com os pontos e a ordem da RSSSF e as vitórias, empates, derrotas e gols da Wikipédia en (a RSSSF só tem os pontos).
+- Perak: a Wikipédia en dá 3 gols pró ao Perak (erro de digitação): com 23 a soma dos gols pró da tabela (261) fecha com a dos gols contra.
 
 ### 1994
 
 - Formato: pontos corridos, 16 clubes (jogos incompletos).
 - Jogos: RSSSF.
 - a tabela da RSSSF é a de 13/08/1994, com 27 ou 28 jogos de 30 (a temporada não tinha acabado); o campeão é o da lista (Singapore FA).
+- Artilheiro: Hashim Mustapha (Kelantan), 25.
 
 ### 1995
 
 - Formato: pontos corridos, 15 clubes (jogos incompletos).
 - Jogos: RSSSF.
+- Artilheiro: Scott Ollerenshaw (Sabah), 22.
 
 ### 1996
 
@@ -174,6 +205,7 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 15 clubes.
 - Jogos: RSSSF.
+- Artilheiro: Laszlo Repasi (Perak), 19.
 
 ### 1998
 
@@ -185,6 +217,7 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - o empate era decidido nos pênaltis, com um ponto a mais para quem ganhava (2 por empate com vitória nos pênaltis, 1 por empate com derrota); a tabela da RSSSF separa os dois empates ("2/ 3").
+- Artilheiro: Azman Adnan (Penang), 13.
 
 ### 2000
 
@@ -195,7 +228,8 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
-- Diferenças: tabela, Kelantan: RSSSF {'jogos': 22, 'vitorias': 11, 'empates': 5, 'derrotas': 6, 'gols_pro': 33, 'gols_contra': 21}, jogos {'jogos': 22, 'vitorias': 11, 'empates': 6, 'derrotas': 5, 'gols_pro': 33, 'gols_contra': 20}; tabela, Melaka United: RSSSF {'jogos': 22, 'vitorias': 6, 'empates': 4, 'derrotas': 12, 'gols_pro': 25, 'gols_contra': 38}, jogos {'jogos': 22, 'vitorias': 5, 'empates': 5, 'derrotas': 12, 'gols_pro': 24, 'gols_contra': 38}; tabela RSSSF x Wikipédia, Perlis: 22 9-4-9 31-31 x 22 9-4-9 31-21.
+- Melaka United x Kelantan (2001-07-14): corrigido: a lista de jogos da RSSSF (malay01) dá 1-1; o Soccerway dá 2-1, e com ele a tabela da RSSSF e a da Wikipédia en fecham para os dois clubes.
+- Diferenças: tabela RSSSF x Wikipédia, Perlis: 22 9-4-9 31-31 x 22 9-4-9 31-21.
 
 ### 2002
 
@@ -213,7 +247,7 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 8 clubes.
 - Jogos: RSSSF.
-- Artilheiro: Frank Seator (Perak), 14; Indra Putra Mahayuddin (Sri Pahang), 14.
+- Artilheiro: Indra Putra Mahayuddin (Sri Pahang), 15.
 
 ### 2005
 
@@ -243,6 +277,7 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
+- Kelantan x Plus FC (2009-01-03): corrigido: a RSSSF (malay09) e o transfermarkt dão 26/05/2009; o ogol dá 03/01/2009.
 - UPB-MyTeam x Kuala Muda Naza: placar da RSSSF (o ogol dá 1-2).
 - 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
 - RSSSF: 182 placares iguais, 0 diferentes.
@@ -253,6 +288,13 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
+- Selangor x Penang (2010-07-20): corrigido: a RSSSF (malay2010) e o transfermarkt dão 17/07/2010 (a rodada inteira); o ogol dá 20/07/2010.
+- Negeri Sembilan x Perak (2010-07-20): corrigido: a RSSSF (malay2010) e o transfermarkt dão 17/07/2010 (a rodada inteira); o ogol dá 20/07/2010.
+- Kuala Lumpur City x Kelantan (2010-07-20): corrigido: a RSSSF (malay2010) e o transfermarkt dão 17/07/2010 (a rodada inteira); o ogol dá 20/07/2010.
+- Plus FC x Kedah Darul Aman (2010-07-20): corrigido: a RSSSF (malay2010) e o transfermarkt dão 17/07/2010 (a rodada inteira); o ogol dá 20/07/2010.
+- Sri Pahang x Perlis (2010-07-20): corrigido: a RSSSF (malay2010) e o transfermarkt dão 17/07/2010 (a rodada inteira); o ogol dá 20/07/2010.
+- Terengganu x Johor FA (2010-07-20): corrigido: a RSSSF (malay2010) e o transfermarkt dão 17/07/2010 (a rodada inteira); o ogol dá 20/07/2010.
+- Johor Darul Ta'zim x T-Team (2010-07-20): corrigido: a RSSSF (malay2010) e o transfermarkt dão 17/07/2010 (a rodada inteira); o ogol dá 20/07/2010.
 - 7 data(s) da RSSSF no lugar das do ogol (jogo adiado que o ogol põe no dia de outro jogo do clube).
 - RSSSF: 181 placares iguais, 0 diferentes.
 - Wikipédia: 181 placares iguais, 0 diferentes.
@@ -271,6 +313,7 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
+- Perak 7º e PKNS 8º, pelos pontos (29 e 28) e pela Wikipédia en; a RSSSF inverte os dois.
 - RSSSF: 132 placares iguais, 0 diferentes.
 - Wikipédia: 132 placares iguais, 0 diferentes.
 
@@ -301,35 +344,44 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
+- Kelantan x Melaka United (2017-01-21): corrigido: a RSSSF (malay2017) e o transfermarkt dão 21/02/2017; o ogol dá 21/01/2017.
+- Kelantan x Johor Darul Ta'zim (2017-04-21): corrigido: a RSSSF (malay2017) e o transfermarkt dão 12/04/2017; o ogol dá 21/04/2017.
+- PKNS x Kedah Darul Aman (2017-05-09): corrigido: o ogol, o transfermarkt e o Soccerway (int.soccerway.com, super-league-2017) dão 09/05/2017; a RSSSF (malay2017) dá 10/05/2017: fica a data das três.
+- Sarawak x Selangor (2017-05-09): corrigido: o ogol, o transfermarkt e o Soccerway (int.soccerway.com, super-league-2017) dão 09/05/2017; a RSSSF (malay2017) dá 10/05/2017: fica a data das três.
+- Kedah Darul Aman x Johor Darul Ta'zim (2017-11-04): corrigido: a RSSSF (malay2017) e o transfermarkt dão 28/10/2017; o ogol dá 04/11/2017; o ogol dá 0-2 nesse dia, placar de outro jogo; fica o da RSSSF e do transfermarkt (0-0), com o qual a tabela da RSSSF fecha.
 - Kelantan x Kedah Darul Aman: placar da RSSSF (o ogol dá 1-0).
-- Kedah Darul Aman x Johor Darul Ta'zim: placar da RSSSF (o ogol dá 0-2).
-- 2 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
 - T-Team: -3 ponto(s) na tabela (RSSSF; punição ou bônus).
 - Kelantan: -3 ponto(s) na tabela (RSSSF; punição ou bônus).
 - RSSSF: 132 placares iguais, 0 diferentes.
 - Wikipédia: 129 placares iguais, 3 diferentes.
 - Diferenças: 2017-02-18 T-Team 2-2 PKNS (Wikipédia 2-1); 2017-07-11 T-Team 3-1 Kelantan (Wikipédia 1-3); 2017-07-26 Penang 2-0 Sri Pahang (Wikipédia 0-2).
+- Artilheiro: Mohammed Ghaddar (Kelantan), 23.
 
 ### 2018
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
-- PKNS x Kelantan: placar da RSSSF (o ogol dá 4-1).
+- PKNS x Kelantan (2018-03-17): corrigido: a RSSSF (malay2018) e o transfermarkt dão 09/03/2018; o ogol dá 17/03/2018; o ogol dá 4-1 nesse dia, placar de outro jogo; fica o da RSSSF e do transfermarkt (1-0), com o qual a tabela da RSSSF fecha.
 - 2 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
 - 1 data(s) da RSSSF no lugar das do ogol (jogo adiado que o ogol põe no dia de outro jogo do clube).
 - RSSSF: 132 placares iguais, 0 diferentes.
 - Wikipédia: 131 placares iguais, 1 diferentes.
 - Diferenças: 2018-06-26 Kedah Darul Aman 2-0 PKNS (Wikipédia 2-1).
+- Artilheiro: Rufino Segovia (Selangor), 19.
 
 ### 2019
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
-- PKNP x Perak: placar da RSSSF (o ogol dá 0-0).
-- 9 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
+- Johor Darul Ta'zim x PKNS (2019-04-20): corrigido: o ogol, o transfermarkt e o Soccerway (int.soccerway.com, super-league-2019) dão 20/04/2019; a RSSSF (malay2019) dá 19/04/2019: fica a data das três.
+- PKNP x Perak (2019-04-30): corrigido: a RSSSF (malay2019), o transfermarkt e o Soccerway dão 27/04/2019; o ogol dá 30/04/2019; o ogol dá 0-0 nesse dia, placar de outro jogo; fica o da RSSSF e do transfermarkt (0-4), com o qual a tabela da RSSSF fecha.
+- Petaling Jaya City x Perak (2019-06-16): corrigido: a RSSSF (malay2019), o transfermarkt e o Soccerway dão 14/06/2019; o ogol dá 16/06/2019.
+- Johor Darul Ta'zim x Petaling Jaya City (2019-07-10): corrigido: a RSSSF (malay2019), o transfermarkt e o Soccerway dão 16/07/2019; o ogol dá 10/07/2019.
+- 8 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
 - RSSSF: 132 placares iguais, 0 diferentes.
 - Wikipédia: 131 placares iguais, 1 diferentes.
 - Diferenças: 2019-02-22 Kuala Lumpur City 0-1 Terengganu (Wikipédia 1-0).
+- Artilheiro: Kpah Sherman (PKNS), 14.
 
 ### 2020
 
@@ -337,9 +389,11 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - Jogos: ogol.
 - temporada interrompida pela covid: 11 rodadas de 22, com a tabela do dia como final (Johor Darul Ta'zim campeão).
 - Melaka United: -3 ponto(s) na tabela (RSSSF; punição ou bônus).
+- PDRM: -3 ponto(s) na tabela (RSSSF; punição ou bônus).
 - RSSSF: 65 placares iguais, 0 diferentes.
 - Wikipédia: 64 placares iguais, 1 diferentes.
 - Diferenças: 2020-09-19 UiTM 2-1 Terengganu (Wikipédia 3-1).
+- Artilheiro: Ifedayo Olusegun (Selangor), 12.
 
 ### 2021
 
@@ -350,6 +404,7 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - RSSSF: 131 placares iguais, 0 diferentes.
 - Wikipédia: 131 placares iguais, 1 diferentes.
 - Diferenças: 2021-08-25 Petaling Jaya City 1-4 Kedah Darul Aman (Wikipédia 1-5).
+- Artilheiro: Ifedayo Olusegun (Selangor), 26.
 
 ### 2022
 
@@ -358,6 +413,7 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
 - RSSSF: 132 placares iguais, 0 diferentes.
 - Wikipédia: 132 placares iguais, 0 diferentes.
+- Artilheiro: Bergson da Silva (Johor Darul Ta'zim), 29.
 
 ### 2023
 
@@ -376,7 +432,8 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - Kedah Darul Aman: -3 ponto(s) na tabela (RSSSF; punição ou bônus).
 - RSSSF: 155 placares iguais, 0 diferentes.
 - Wikipédia: 154 placares iguais, 1 diferentes.
-- Diferenças: 2025-02-07 Kelantan Darul Naim 1-6 Penang (Wikipédia 0-3).
+- Diferenças: 2025-02-07 Kelantan The Real Warriors 1-6 Penang (Wikipédia 0-3).
+- Artilheiro: Bergson da Silva (Johor Darul Ta'zim), 32.
 
 ### 2025/26
 
