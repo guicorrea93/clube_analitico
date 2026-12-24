@@ -3214,3 +3214,50 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Eritreia (ERI).
+
+## Recado de fim de coleta — stp-1 — 24/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `stp-1` (Campeonato Santomense), 40 edições de 1975/76 a 2026, todas com campeão. São 41 jogos, todos da RSSSF: 40 das páginas de temporada e 1 da lista de campeões. Entre eles, nenhum decidido fora de campo, 1 abandonado com o resultado mantido (2009/10) e 2 decididos nos pênaltis (2004 e 2023). São 129 gols, 91 com autor; 0 cartões; 17 clubes, todos novos. Artilheiros em 12 anos, pela contagem dos gols com autor (só com 2 gols ou mais, como nas Comores). Fontes: RSSSF (a lista de campeões, com o placar da final e o vice; a fase nacional das páginas de temporada, que é a final, de 1979/80 a 2026); ogol (Liga São Tomé e Príncipe: as finais de 2013, 2016, 2018, 2019 e de 2021/22 a 2026, para conferir; 18 jogos casados); Wikipédia (a lista de campeões do artigo en, de 1977 a 2025, e o palmarès do fr para 2026: 2ª fonte do campeão).
+2. **Commit:** o deste recado (`Coleta São Tomé e Príncipe (stp-1): 40 edições, 41 jogos`).
+3. **Teste de carga:** `stp-1: 40 edições, 41 jogos, 17 clubes novos -> OK` (numa cópia do banco atual).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `stp-1`; **país novo: STP (São Tomé e Príncipe, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **a edição é só a fase nacional**, a final entre o campeão da ilha de São Tomé e o de Príncipe: jogo único até 2012 e ida e volta desde 2013. Não há tabela; a classificação tem 2 clubes, calculada com os jogos;
+   - **temporadas**: duas metades de 1975/76 a 1994/95 e em 2002/03, 2006/07, 2009/10 e 2021/22; ano civil no resto (1996, 1998 a 2001, 2004, 2011 a 2019, 2023 a 2026). Não há edição em 1982/83, 1986/87, 1991/92, 1997, 2002, 2005, 2006, 2008 e 2020;
+   - **2 pontos por vitória até 1994/95**, 3 de 1996 em diante (1996 e 1998 não têm tabela; fica o 3);
+   - **13 edições só com o campeão** (1975/76, 1976/77, 1977/78, 1978/79, 1980/81, 1985/86, 1987/88, 1989/90, 1990/91, 1992/93, 1993/94, 1994/95 e 1996). Em 1978/79 e 1980/81 também o vice da lista;
+   - **1998**: a final só está na lista da RSSSF; entra sem data e com o mando desconhecido (o campeão como mandante, com observação);
+   - **2004**: a final foi jogada em 16/04/2005 (o ano está escrito na página), na edição rotulada 2004;
+   - **2014**: o UDRA foi campeão pelo gol fora de casa (2-2 no agregado). **2023**: o 6 de Setembro foi campeão nos pênaltis (6-5), depois de dois 1-1. O painel não deve deduzir o campeão pelos pontos da classificação calculada, que nesses anos empata.
+5. **Decisões tomadas:** o escopo e as decisões do Guilherme (24/12, opção A em todas):
+   - a era colonial (1935 a 1974) fica de fora;
+   - só a fase nacional, sem as ligas das ilhas;
+   - 1975/76 (a edição experimental) entra, sem jogos;
+   - 1997 ("not awarded") fica de fora;
+   - as 13 edições sem final entram só com o campeão;
+   - os rótulos seguem a RSSSF;
+   - 2009/10 entra com o 3-1 da final abandonada aos 56' ("result stood"), como jogo normal com a nota;
+   - 1998 entra com a final da lista, sem data.
+
+   Identidade: um clube só para GD Sundy = FC Sundy = GD da Roça Sundy = Desportivo Sundy; FC Porto Real = Desportivo Porto Real Nova Geração (2014); Sport Operário e Benfica = Os Operários = Operário; Andorinha SC = Andorinhas SC; Bairros Unidos FC = Caixão Grande; Desportivo 6 de Setembro = Desportivo Militar 6 de Setembro; Agrosport = Monte Café (o nome do ogol). Para não confundir com clubes de outros países: "CD Guadalupe" (o Guadalupe da Costa Rica), "Santana FC" (o Santana do Amapá) e "Desportivo 1º de Maio" (o 1º de Maio de Angola).
+
+   Leitura:
+   - os autores com vírgula antes do minuto ("Lulu, 57, 87") e entre parênteses (2000) são lidos;
+   - "June 45" (2023) é o jogador June aos 45': o `autores.py` da stp-1 só toma por data um dia até 31;
+   - as escalações de 2026 saem do trecho.
+
+   Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:** a final de 13 edições (de 1975/76 a 1996 a RSSSF quase sempre só tem o campeão; em 1978/79 e 1980/81 só "bt", sem placar); a data e o mando da final de 1998; os autores dos gols de 38 dos 129 gols (as finais de 1981/82, 1984/85, 1998, 2002/03, 2006/07, 2009/10, 2018 e 2024 e a 1ª mão de 2023 vêm sem autores; em 2001 "[Kabagema]" para os dois gols da 1ª mão); os cartões. Fonte que resolveria: o arquivo da Federação Santomense de Futebol ou a imprensa de São Tomé.
+7. **Onde a revisão deve olhar primeiro:**
+   - 1975/76: só a RSSSF a conta; as Wikipédias começam em 1977;
+   - 1992/93: a Wikipédia pt dá o Operários também em 1992, e a nota da RSSSF diz que algumas fontes dão o Praia Cruz em 1992 e em 1997;
+   - 1998: o mando da final;
+   - 2004: a data em 2005;
+   - 2024: a 2ª mão é 23/10 na RSSSF e 26/10 no ogol;
+   - a identidade do Desportivo Porto Real Nova Geração (2014) com o FC Porto Real;
+   - os "artilheiros" pela contagem, que são os da final, não os da temporada.
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: São Tomé e Príncipe (STP).

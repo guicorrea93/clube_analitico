@@ -1,0 +1,32 @@
+[
+{
+"id": "7326580",
+"data": "2018-12-08",
+"hora": null,
+"mandante": "Porto Real",
+"visitante": "UDRA",
+"mandante_id": "93031",
+"visitante_id": "93019",
+"gols_mandante": 2,
+"gols_visitante": 2,
+"resultado": "2-2",
+"fase": "F",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2018-12-08-porto-real-udra/7326580"
+},
+{
+"id": "7326581",
+"data": "2018-12-15",
+"hora": null,
+"mandante": "UDRA",
+"visitante": "Porto Real",
+"mandante_id": "93019",
+"visitante_id": "93031",
+"gols_mandante": 2,
+"gols_visitante": 1,
+"resultado": "2-1",
+"fase": "F",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2018-12-15-udra-porto-real/7326581"
+}
+]

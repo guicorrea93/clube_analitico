@@ -1,0 +1,32 @@
+[
+{
+"id": "3665909",
+"data": "2013-11-09",
+"hora": null,
+"mandante": "Porto Real",
+"visitante": "Sp. Praia Cruz",
+"mandante_id": "93031",
+"visitante_id": "65744",
+"gols_mandante": 0,
+"gols_visitante": 2,
+"resultado": "0-2",
+"fase": "F",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2013-11-09-porto-real-sp-praia-cruz/3665909"
+},
+{
+"id": "3665910",
+"data": "2013-11-16",
+"hora": null,
+"mandante": "Sp. Praia Cruz",
+"visitante": "Porto Real",
+"mandante_id": "65744",
+"visitante_id": "93031",
+"gols_mandante": 3,
+"gols_visitante": 0,
+"resultado": "3-0",
+"fase": "F",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2013-11-16-sp-praia-cruz-porto-real/3665910"
+}
+]

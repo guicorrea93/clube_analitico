@@ -125,7 +125,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 48 | — | 179 | Maurício (MRI) | `mri-1` | pronto |
 | 49 | — | 180 | Chade (CHA) | `cha-1` | pronto |
 | 50 | — | 186 | Eritreia (ERI) | `eri-1` | pronto |
-| 51 | — | 194 | São Tomé e Príncipe (STP) | `stp-1` |  |
+| 51 | — | 194 | São Tomé e Príncipe (STP) | `stp-1` | pronto |
 | 52 | — | 195 | Djibuti (DJI) | `dji-1` |  |
 | 53 | — | 199 | Somália (SOM) | `som-1` |  |
 | 54 | — | 205 | Seicheles (SEY) | `sey-1` |  |
@@ -181,7 +181,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `ssd-1` Sul-Sudanês | 10 (2013–2025/26) | 493 | 49 | "Coleta Sudão do Sul (ssd-1)..." (24/12; teste OK) | sim (24/12) |
 | `mri-1` Mauriciano | 82 (1935–2025/26) | 2.767 | 51 | "Coleta Maurício (mri-1)..." (24/12; teste OK) | sim (24/12) |
 | `cha-1` Chadiano | 34 (1961/62–2025/26) | 393 | 54 | "Coleta Chade (cha-1)..." (24/12; teste OK) | sim (24/12) |
-| `eri-1` Eritreu | 25 (1994/95–2025/26) | 338 | 46 | pronto em 24/12, sem commit (teste de carga OK) | não |
+| `eri-1` Eritreu | 25 (1994/95–2025/26) | 338 | 46 | "Coleta Eritreia (eri-1)..." (24/12; teste OK) | sim (24/12) |
+| `stp-1` Santomense | 40 (1975/76–2026) | 41 | 17 | pronto em 24/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -366,6 +367,11 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     edições, todas com campeão; a era colonial, os títulos "as part of Ethiopia", 1994, 2015-18 e 2020-22 fora; rótulos
     como as páginas da RSSSF; 2006 só com o campeão nacional, o Al-Nasr de Keren; de 2024 em diante, só o Eritrean Club
     Championship; o Red Sea é o Key Baher do `eth-1`). Pacote pronto em 24/12 (teste de carga OK; recado no fim de
+    `docs/coleta/pedidos-africa.md`); no GitHub (2c37ed7c).
+13al. `stp-1` (São Tomé e Príncipe): escopo aprovado pelo Guilherme em 24/12, opção A em todas as decisões (1975/76 a
+    2026, 40 edições, todas com campeão; a era colonial, 1997 e os anos sem disputa fora; só a fase nacional, a final
+    entre os campeões de São Tomé e de Príncipe; 1975/76 experimental dentro; de 1975/76 a 1996, 13 edições só com o
+    campeão; rótulos da RSSSF). Pacote pronto em 24/12 (teste de carga OK; recado no fim de
     `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
@@ -624,6 +630,53 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**São Tomé e Príncipe (`stp-1`):**
+- **Escopo (pesquisa de 24/12; o Guilherme aprovou em 24/12, opção A em todas as decisões):** a fase nacional do campeonato (a final entre o campeão da ilha de São Tomé e o de Príncipe) desde a independência, como a lista da RSSSF (`tabless/saotomechamp.html`, "since independence", "Number of Titles (40)", "includes 1975/76"): 40 edições, de 1975/76 a 2026, todas com campeão.
+  - Rótulos como a lista: duas metades de 1975/76 a 1994/95 e em 2002/03, 2006/07, 2009/10 e 2021/22; ano civil no resto.
+  - Fora: a era colonial (1935 a 1974); os anos sem disputa (1982/83, 1986/87, 1991/92, 2002, 2005, 2006, 2008 e 2020); 1997 ("not awarded"); as ligas das ilhas, a Taça Nacional, a Supertaça e os torneios.
+- **Decisões do Guilherme (24/12, opção A em todas):**
+  - a era colonial fica de fora;
+  - só a fase nacional;
+  - 1975/76 (experimental) entra, sem jogos;
+  - 1997 fica de fora;
+  - as 13 edições sem final só com o campeão (e o vice da lista em 1978/79 e 1980/81);
+  - rótulos da RSSSF;
+  - 2009/10 com o 3-1 da final abandonada ("result stood");
+  - 1998 com a final da lista, sem data;
+  - um clube só para os vários nomes (decisão 9).
+- **Leitura:**
+  - trechos pela seção da página (`ler_rsssf.secao` e `FIM_SEMPRE`): começa depois do "Campeonato Nacional" sozinho na linha ou do "21st National Championship" (2001), ou na "Final [...]" do topo (2002/03, 2004 e 2006/07); acaba na liga de São Tomé ou de Príncipe, na 2ª divisão, na Taça, na Supertaça ou nos torneios;
+  - uma fase só, "Final" (`FASES`: "Final", "First Leg", "Second Leg", "National Title Playoff");
+  - nas edições de duas metades, as datas vão para o ano do fim; o ano escrito na página fica (2004: 16/04/2005);
+  - 1998 pela lista (`EXTRAS`, sem data, com o campeão como mandante e o mando desconhecido na observação);
+  - as edições sem jogos entram por não ter trecho;
+  - 2 pontos por vitória até 1994/95, 3 de 1996 em diante;
+  - o artilheiro pela contagem só entra com 2 gols ou mais (como nas Comores).
+- **Casos especiais (`explicacoes.py`):**
+  - 2009/10: a final foi abandonada aos 56' a 3-1 e o resultado valeu: entra como jogo normal, com a nota;
+  - 2014: título pelo gol fora (2-2 no agregado);
+  - 2023: título nos pênaltis (6-5);
+  - 2024: a 2ª mão é 23/10 na RSSSF e 26/10 no ogol (fica a da RSSSF);
+  - 2001: "[Kabagema]" para os dois gols da 1ª mão (fica em gols_texto).
+- **Identidade** (ver `clubes_stp.py`):
+  - GD Sundy = FC Sundy = GD da Roça Sundy = Desportivo (de) Sundy;
+  - FC Porto Real = Desportivo Porto Real Nova Geração (2014);
+  - Sport Operário e Benfica = Os Operários = Operário(s);
+  - Andorinha SC = Andorinhas SC;
+  - Bairros Unidos FC = Caixão Grande;
+  - Desportivo 6 de Setembro = Desportivo Militar 6 de Setembro;
+  - Agrosport = Agro-Sport = Monte Café (ogol);
+  - a região é a ilha;
+  - nomes distintos por colisão: "CD Guadalupe" (crc-1), "Santana FC" (bra-ap-1) e "Desportivo 1º de Maio" (ang-1).
+- **ogol** ("Liga São Tomé e Príncipe", `ogol.com.br/competicao/liga-sao-tome-e-principe`; o seletor vem da página da edição 2026, `/edicao/campeonato-santomense-2026/207868`):
+  - rótulos pelo ano civil ("2009" = 2009/10, "2022" = 2021/22: `_OGOL_ROTULO`);
+  - só tem jogos da final de 2013 em diante, menos 2014, 2015 e 2017: 18 jogos, todos casados, sem mando trocado e sem placar diferente;
+  - de 2024 a 2026 o calendário traz também a liga de São Tomé (cerca de 190 jogos);
+  - a 2ª mão de 2023 vem com a data 0000-00-00.
+- **Wikipédia:**
+  - a lista "Since independence" do artigo en "São Tomé and Príncipe Championship" (rótulo pelo ano do fim; de 1977 a 2025) e o palmarès do fr "Championnat de Sao Tomé-et-Principe de football" para 2026: 2ª fonte do campeão, bate em 39 de 39 (1975/76 não está em nenhuma);
+  - sem artigos de temporada (tratam das ligas das ilhas) e sem lista de artilheiros.
 
 **Eritreia (`eri-1`):**
 - **Escopo (pesquisa de 24/12; o Guilherme aprovou em 24/12, opção A em todas as decisões):**
@@ -2011,6 +2064,24 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (São Tomé e Príncipe):**
+- **Lista e páginas:**
+  - a lista é `tabless/saotomechamp.html`: vale o bloco "since independence" até "Number of Titles (40)"; o bloco "before independence" (a era colonial) fica de fora;
+  - a lista dá o campeão e o vice com a ilha entre colchetes e o placar da final do ponto de vista do campeão, não do mandante (em 1984/85 a lista diz "Praia Cruz 2-0 Porto Real" e a página, "Porto Real 0-2 Praia Cruz"); "bt" é só o vencedor;
+  - as páginas são `saotome76` a `saotome99`, `saotome00` a `saotome09` e `saotome2011` a `saotome2026` (a `saotome09` é a 2009/10 e a `saotome2022`, a 2021/22); 77, 78, 91 a 93, 96, 98, 02, 05, 07, 08, 2010, 2021 e 2027 dão 404;
+  - `saotome83` e `saotome2020`, fora da lista, só têm torneios e taças;
+  - a `saotome76` só tem um jogo da liga de São Tomé e o campeão.
+- **Começo e fim da fase nacional:**
+  - começa no "Campeonato Nacional" sozinho na linha (de 2009/10 em diante o topo tem antes um índice, "Campeonato Nacional | Taça Nacional | ...", que não conta), no "21st National Championship" (2001, perto da linha 309, depois da liga de São Tomé) ou na "Final [...]" do topo (2002/03, 2004 e 2006/07, sem título);
+  - em 1988/89, 1999 e 2000 a fase nacional vem depois das ligas das ilhas;
+  - acaba em "São Tomé Championship", "Campeonato de São Tomé", "Second level", "Taça Nacional", "Supertaça" ou "Cup Tournaments".
+- **Outras leituras:**
+  - a ilha também vem entre colchetes nos jogos ("Inter Bom-Bom [São Tomé]", 2000): o leitor comum a tomava por nota e ela vira parênteses;
+  - os autores vêm com vírgula entre o nome e o minuto ("Lulu, 57, 87; Chinho, 55", 1988/89; 1999) e, em 2000, entre parênteses na linha de baixo;
+  - em 2026 a escalação vem logo depois dos autores ("1º de Maio:    Safu, Tó, ...", continuando recuada) e sai do trecho, como os árbitros;
+  - "First Leg"/"Second Leg" sem título "Final" de 2013 em diante, e "National Title Playoff (one leg)" em 1999, são a final;
+  - na final de 2009/10, "[abandoned at 3-1 in 56'; Vitória walked off, result stood]" é lido com o 3-1 valendo.
 
 **RSSSF (Eritreia):**
 - A lista (`eritchamp.html`) tem três blocos: "before independence", "as part of Ethiopia" e "since independence". Ela

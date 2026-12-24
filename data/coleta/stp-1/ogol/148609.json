@@ -1,0 +1,32 @@
+[
+{
+"id": "7732002",
+"data": "2019-12-15",
+"hora": null,
+"mandante": "Monte Café",
+"visitante": "Operários",
+"mandante_id": "99037",
+"visitante_id": "93021",
+"gols_mandante": 4,
+"gols_visitante": 1,
+"resultado": "4-1",
+"fase": "F",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2019-12-15-monte-cafe-operarios/7732002"
+},
+{
+"id": "7732003",
+"data": "2019-12-21",
+"hora": null,
+"mandante": "Operários",
+"visitante": "Monte Café",
+"mandante_id": "93021",
+"visitante_id": "99037",
+"gols_mandante": 0,
+"gols_visitante": 0,
+"resultado": "0-0",
+"fase": "F",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2019-12-21-operarios-monte-cafe/7732003"
+}
+]

@@ -1,0 +1,92 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+1979-80-0001,CD Guadalupe,Carlinhos,25,,normal,RSSSF
+1979-80-0001,CD Guadalupe,Horácio,32,,normal,RSSSF
+1979-80-0001,CD Guadalupe,Horácio,54,,normal,RSSSF
+1979-80-0001,CD Guadalupe,Aurélio,40,,normal,RSSSF
+1979-80-0001,CD Guadalupe,Aurélio,42,,normal,RSSSF
+1979-80-0001,GD Sundy,Maurício,66,,penalti,RSSSF
+1983-84-0001,Andorinha SC,Horácio,48,,normal,RSSSF
+1983-84-0001,Andorinha SC,Nando Neto,79,,normal,RSSSF
+1983-84-0001,Andorinha SC,Lulia,89,,normal,RSSSF
+1988-89-0001,Vitória Riboque,Lulu,57,,normal,RSSSF
+1988-89-0001,Vitória Riboque,Lulu,87,,normal,RSSSF
+1988-89-0001,GD Sundy,Chinho,55,,normal,RSSSF
+1999-0001,Sporting Praia Cruz,Jordão,2,,normal,RSSSF
+1999-0001,Sporting Praia Cruz,Bana,19,,normal,RSSSF
+1999-0001,Sporting Praia Cruz,Bolo,63,,normal,RSSSF
+1999-0001,Sporting Praia Cruz,Rui Águas,80,,normal,RSSSF
+1999-0001,FC Porto Real,Nene,70,,normal,RSSSF
+1999-0001,FC Porto Real,Puli,75,,normal,RSSSF
+2000-0001,Inter Bombom,Vermelho,8,,normal,RSSSF
+2000-0001,Inter Bombom,Gimboa,20,,normal,RSSSF
+2000-0001,Inter Bombom,Gimboa,62,,normal,RSSSF
+2000-0001,Inter Bombom,Gimboa,71,,normal,RSSSF
+2000-0001,GD Sundy,Pepe Emi,89,,normal,RSSSF
+2000-0002,GD Sundy,Zinho,36,,normal,RSSSF
+2000-0002,GD Sundy,Chino,84,,normal,RSSSF
+2000-0002,Inter Bombom,Ndê,72,,normal,RSSSF
+2001-0002,Bairros Unidos FC,Ni,,,contra,RSSSF
+2001-0002,Bairros Unidos FC,Adilson,,,normal,RSSSF
+2001-0002,Bairros Unidos FC,Adilson,,,normal,RSSSF
+2001-0002,Bairros Unidos FC,Beto,,,normal,RSSSF
+2001-0002,GD Sundy,Eni,,,normal,RSSSF
+2001-0002,GD Sundy,Eni,,,normal,RSSSF
+2004-0001,Sport Operário e Benfica,Emy,21,,normal,RSSSF
+2004-0001,Sport Operário e Benfica,Emy,56,,normal,RSSSF
+2004-0001,UDESCAI,Nelson,33,,normal,RSSSF
+2004-0001,UDESCAI,Vava,78,,normal,RSSSF
+2011-0001,Sporting do Príncipe,Artur,,,normal,RSSSF
+2011-0001,Sporting do Príncipe,Artur,,,normal,RSSSF
+2012-0001,Sporting do Príncipe,Remy Lima,85,,normal,RSSSF
+2012-0001,Sporting do Príncipe,Remy Lima,118,,normal,RSSSF
+2012-0001,Sporting do Príncipe,Rany,119,,normal,RSSSF
+2012-0001,Sporting Praia Cruz,Jair,89,,penalti,RSSSF
+2013-0001,Sporting Praia Cruz,Jujú,30,,normal,RSSSF
+2013-0001,Sporting Praia Cruz,Jujú,53,,normal,RSSSF
+2013-0002,Sporting Praia Cruz,Pingunho,17,,normal,RSSSF
+2013-0002,Sporting Praia Cruz,Naí,43,,normal,RSSSF
+2013-0002,Sporting Praia Cruz,Jair,73,,penalti,RSSSF
+2014-0001,FC Porto Real,Jeice Ananias,,,normal,RSSSF
+2014-0001,FC Porto Real,Joy,,,penalti,RSSSF
+2014-0001,UDRA,Agi,,,normal,RSSSF
+2014-0002,UDRA,Agi,2,,normal,RSSSF
+2015-0001,Sporting Praia Cruz,Jair,38,,normal,RSSSF
+2015-0001,Sporting Praia Cruz,Zé,40,,normal,RSSSF
+2015-0001,Sporting Praia Cruz,Zé,65,,normal,RSSSF
+2015-0001,Sporting Praia Cruz,Jaty,87,,normal,RSSSF
+2015-0001,Sporting do Príncipe,Artur,15,,normal,RSSSF
+2015-0001,Sporting do Príncipe,Tó,46,,normal,RSSSF
+2015-0002,Sporting do Príncipe,Abel,46,,normal,RSSSF
+2015-0002,Sporting do Príncipe,Maiêê,,,penalti,RSSSF
+2015-0002,Sporting Praia Cruz,Jaty,90,,normal,RSSSF
+2016-0001,Sporting do Príncipe,Artur,,,normal,RSSSF
+2016-0001,Sporting Praia Cruz,Zé Varela,,,normal,RSSSF
+2016-0001,Sporting Praia Cruz,Dimaria,,,normal,RSSSF
+2016-0002,Sporting Praia Cruz,Kapito,35,,normal,RSSSF
+2016-0002,Sporting Praia Cruz,Jair,102,,normal,RSSSF
+2016-0002,Sporting do Príncipe,Joyce,47,,normal,RSSSF
+2016-0002,Sporting do Príncipe,Elias,55,,normal,RSSSF
+2017-0001,UDRA,Janine,34,,normal,RSSSF
+2017-0001,UDRA,Janine,37,,normal,RSSSF
+2017-0002,Sport Operário e Benfica,Cáte,22,,normal,RSSSF
+2017-0002,UDRA,Tavarinho,7,,normal,RSSSF
+2017-0002,UDRA,Janine,54,,normal,RSSSF
+2017-0002,UDRA,Vando,56,,normal,RSSSF
+2019-0001,Agrosport,Lucas,6,,normal,RSSSF
+2019-0001,Agrosport,Cley,15,,normal,RSSSF
+2019-0001,Agrosport,Cley,44,,normal,RSSSF
+2019-0001,Agrosport,Samuel,90,,normal,RSSSF
+2019-0001,Sport Operário e Benfica,Lacer,11,,normal,RSSSF
+2021-22-0001,Sport Operário e Benfica,Artur Amoço,73,,normal,RSSSF
+2021-22-0001,Desportivo 6 de Setembro,Tinho,43,,normal,RSSSF
+2021-22-0002,Desportivo 6 de Setembro,Luciano,58,,normal,RSSSF
+2021-22-0002,Sport Operário e Benfica,Agostinho Silva,7,,normal,RSSSF
+2021-22-0002,Sport Operário e Benfica,Agostinho Silva,20,,normal,RSSSF
+2023-0002,Sport Operário e Benfica,Guiome,1,,normal,RSSSF
+2023-0002,Desportivo 6 de Setembro,June,45,,normal,RSSSF
+2025-0001,Sport Operário e Benfica,Artur Amoço,41,,normal,RSSSF
+2026-0001,Desportivo 6 de Setembro,Adérito,,,normal,RSSSF
+2026-0001,Desportivo 6 de Setembro,Walton,,,normal,RSSSF
+2026-0002,Desportivo 1º de Maio,Rogelinho,,,normal,RSSSF
+2026-0002,Desportivo 1º de Maio,Jaymilson,,,normal,RSSSF
+2026-0002,Desportivo 1º de Maio,Jaymilson,,,normal,RSSSF

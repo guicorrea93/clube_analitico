@@ -1,0 +1,32 @@
+[
+{
+"id": "9977475",
+"data": "0000-00-00",
+"hora": null,
+"mandante": "Operários",
+"visitante": "6 De Setembro",
+"mandante_id": "93021",
+"visitante_id": "68009",
+"gols_mandante": 1,
+"gols_visitante": 1,
+"resultado": "1-1 (5-6 Pen.)",
+"fase": "F",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/0000-00-00-operarios-6-de-setembro/9977475"
+},
+{
+"id": "9977474",
+"data": "2023-10-28",
+"hora": null,
+"mandante": "6 De Setembro",
+"visitante": "Operários",
+"mandante_id": "68009",
+"visitante_id": "93021",
+"gols_mandante": 1,
+"gols_visitante": 1,
+"resultado": "1-1",
+"fase": "F",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2023-10-28-6-de-setembro-operarios/9977474"
+}
+]

@@ -1,0 +1,42 @@
+id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
+1979-80-0001,1979/80,Final,,,1980-06-08,,CD Guadalupe,GD Sundy,5,1,,,,,,,RSSSF,rsssf:saotome80:22,,
+1981-82-0001,1981/82,Final,,,1982-12-22,,Sporting Praia Cruz,FC Porto Real,2,0,,,,,,,RSSSF,rsssf:saotome82:23,,
+1983-84-0001,1983/84,Final,,,1984-05-27,,Andorinha SC,FC Porto Real,3,0,,,,,,,RSSSF,rsssf:saotome84:22,,
+1984-85-0001,1984/85,Final,,,1985-10-06,,FC Porto Real,Sporting Praia Cruz,0,2,,,,,,,RSSSF,rsssf:saotome85:22,,
+1988-89-0001,1988/89,Final,,,1989-03-18,,Vitória Riboque,GD Sundy,2,1,,,,,,,RSSSF,rsssf:saotome89:56,,
+1998-0001,1998,Final,,,,,Sport Operário e Benfica,Vitória Riboque,2,1,,,,,,,RSSSF,rsssf:saotomechamp:73,,"final só na lista de campeões da RSSSF (""2-1""), sem data; mando desconhecido (a lista põe o campeão primeiro)"
+1999-0001,1999,Final,,,1999-09-18,,Sporting Praia Cruz,FC Porto Real,4,2,,,,,,,RSSSF,rsssf:saotome99:48,,
+2000-0001,2000,Final,,,2000-09-30,,Inter Bombom,GD Sundy,4,1,,,,,,,RSSSF,rsssf:saotome00:149,,
+2000-0002,2000,Final,,,2000-10-07,,GD Sundy,Inter Bombom,2,1,,,,,,,RSSSF,rsssf:saotome00:153,,
+2001-0001,2001,Final,,,2001-12-15,,GD Sundy,Bairros Unidos FC,0,2,,,,,,,RSSSF,rsssf:saotome01:315,Kabagema,
+2001-0002,2001,Final,,,2001-12-21,,Bairros Unidos FC,GD Sundy,4,2,,,,,,,RSSSF,rsssf:saotome01:319,,
+2002-03-0001,2002/03,Final,,,2003-06-08,,Inter Bombom,Desportivo 1º de Maio,4,1,,,,,,,RSSSF,rsssf:saotome03:20,,
+2004-0001,2004,Final,,,2005-04-16,,Sport Operário e Benfica,UDESCAI,2,2,5,4,,,,,RSSSF,rsssf:saotome04:17,,aet; 5-4 pen
+2006-07-0001,2006/07,Final,,,2007-05-12,,Sporting Praia Cruz,UDAPB,4,2,,,,,,,RSSSF,rsssf:saotome06:17,,
+2009-10-0001,2009/10,Final,,,2010-03-06,,GD Sundy,Vitória Riboque,3,1,,,,,,,RSSSF,rsssf:saotome09:26,,"abandoned at 3-1 in 56'; Vitória walked off, result stood"
+2011-0001,2011,Final,,,2011-12-21,,Sporting do Príncipe,Vitória Riboque,2,1,,,,,,,RSSSF,rsssf:saotome2011:26,,
+2012-0001,2012,Final,,,2012-11-03,,Sporting do Príncipe,Sporting Praia Cruz,3,1,,,,,,,RSSSF,rsssf:saotome2012:27,,aet
+2013-0001,2013,Final,,,2013-11-09,,FC Porto Real,Sporting Praia Cruz,0,2,,,,,,,RSSSF,rsssf:saotome2013:28 ogol:3665909,,
+2013-0002,2013,Final,,,2013-11-16,,Sporting Praia Cruz,FC Porto Real,3,0,,,,,,,RSSSF,rsssf:saotome2013:32 ogol:3665910,,
+2014-0001,2014,Final,,,2014-12-13,,FC Porto Real,UDRA,2,1,,,,,,,RSSSF,rsssf:saotome2014:31,,
+2014-0002,2014,Final,,,2014-12-17,,UDRA,FC Porto Real,1,0,,,,,,,RSSSF,rsssf:saotome2014:35,,
+2015-0001,2015,Final,,,2015-11-15,,Sporting Praia Cruz,Sporting do Príncipe,4,2,,,,,,,RSSSF,rsssf:saotome2015:29,,
+2015-0002,2015,Final,,,2015-11-21,,Sporting do Príncipe,Sporting Praia Cruz,2,1,,,,,,,RSSSF,rsssf:saotome2015:33,,
+2016-0001,2016,Final,,,2016-12-14,,Sporting do Príncipe,Sporting Praia Cruz,1,2,,,,,,,RSSSF,rsssf:saotome2016:31 ogol:5567153,,
+2016-0002,2016,Final,,,2016-12-20,,Sporting Praia Cruz,Sporting do Príncipe,2,2,,,,,,,RSSSF,rsssf:saotome2016:35 ogol:5567154,,aet
+2017-0001,2017,Final,,,2017-11-19,,UDRA,Sport Operário e Benfica,2,0,,,,,,,RSSSF,rsssf:saotome2017:29,,
+2017-0002,2017,Final,,,2017-11-26,,Sport Operário e Benfica,UDRA,1,3,,,,,,,RSSSF,rsssf:saotome2017:33,,
+2018-0001,2018,Final,,,2018-12-08,,FC Porto Real,UDRA,2,2,,,,,,,RSSSF,rsssf:saotome2018:29 ogol:7326580,,
+2018-0002,2018,Final,,,2018-12-15,,UDRA,FC Porto Real,2,1,,,,,,,RSSSF,rsssf:saotome2018:32 ogol:7326581,,
+2019-0001,2019,Final,,,2019-12-15,,Agrosport,Sport Operário e Benfica,4,1,,,,,,,RSSSF,rsssf:saotome2019:29 ogol:7732002,,
+2019-0002,2019,Final,,,2019-12-21,,Sport Operário e Benfica,Agrosport,0,0,,,,,,,RSSSF,rsssf:saotome2019:33 ogol:7732003,,
+2021-22-0001,2021/22,Final,,,2022-07-24,,Sport Operário e Benfica,Desportivo 6 de Setembro,1,1,,,,,,,RSSSF,rsssf:saotome2022:29 ogol:9389112,,
+2021-22-0002,2021/22,Final,,,2022-07-31,,Desportivo 6 de Setembro,Sport Operário e Benfica,1,2,,,,,,,RSSSF,rsssf:saotome2022:33 ogol:9389113,,
+2023-0001,2023,Final,,,2023-10-28,,Desportivo 6 de Setembro,Sport Operário e Benfica,1,1,,,,,,,RSSSF,rsssf:saotome2023:29 ogol:9977474,,
+2023-0002,2023,Final,,,2023-11-04,,Sport Operário e Benfica,Desportivo 6 de Setembro,1,1,5,6,,,,,RSSSF,rsssf:saotome2023:32 ogol:9977475,,"aet, 5-6 pen"
+2024-0001,2024,Final,,,2024-10-19,,FC Porto Real,Agrosport,0,1,,,,,,,RSSSF,rsssf:saotome2024:29 ogol:10551107,,
+2024-0002,2024,Final,,,2024-10-23,,Agrosport,FC Porto Real,2,1,,,,,,,RSSSF,rsssf:saotome2024:32 ogol:10551108,,
+2025-0001,2025,Final,,,2025-09-13,,Vitória Riboque,Sport Operário e Benfica,0,1,,,,,,,RSSSF,rsssf:saotome2025:29 ogol:11436319,,
+2025-0002,2025,Final,,,2025-09-20,,Sport Operário e Benfica,Vitória Riboque,0,0,,,,,,,RSSSF,rsssf:saotome2025:33 ogol:11436320,,
+2026-0001,2026,Final,,,2026-11-17,,Desportivo 1º de Maio,Desportivo 6 de Setembro,0,2,,,,,,,RSSSF,rsssf:saotome2026:29 ogol:12859095,,
+2026-0002,2026,Final,,,2026-11-22,,Desportivo 6 de Setembro,Desportivo 1º de Maio,0,3,,,,,,,RSSSF,rsssf:saotome2026:38 ogol:12859096,,

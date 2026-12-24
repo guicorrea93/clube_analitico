@@ -1,0 +1,32 @@
+[
+{
+"id": "9389112",
+"data": "2022-07-24",
+"hora": null,
+"mandante": "Operários",
+"visitante": "6 De Setembro",
+"mandante_id": "93021",
+"visitante_id": "68009",
+"gols_mandante": 1,
+"gols_visitante": 1,
+"resultado": "1-1",
+"fase": "F",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2022-07-24-operarios-6-de-setembro/9389112"
+},
+{
+"id": "9389113",
+"data": "2022-07-31",
+"hora": null,
+"mandante": "6 De Setembro",
+"visitante": "Operários",
+"mandante_id": "68009",
+"visitante_id": "93021",
+"gols_mandante": 1,
+"gols_visitante": 2,
+"resultado": "1-2",
+"fase": "F",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2022-07-31-6-de-setembro-operarios/9389113"
+}
+]

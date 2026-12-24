@@ -1,0 +1,32 @@
+[
+{
+"id": "5567153",
+"data": "2016-12-14",
+"hora": null,
+"mandante": "Sp. do Príncipe",
+"visitante": "Sp. Praia Cruz",
+"mandante_id": "82440",
+"visitante_id": "65744",
+"gols_mandante": 1,
+"gols_visitante": 2,
+"resultado": "1-2",
+"fase": "F",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2016-12-14-sp-do-principe-sp-praia-cruz/5567153"
+},
+{
+"id": "5567154",
+"data": "2016-12-20",
+"hora": null,
+"mandante": "Sp. Praia Cruz",
+"visitante": "Sp. do Príncipe",
+"mandante_id": "65744",
+"visitante_id": "82440",
+"gols_mandante": 2,
+"gols_visitante": 2,
+"resultado": "2-2",
+"fase": "F",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2016-12-20-sp-praia-cruz-sp-do-principe/5567154"
+}
+]

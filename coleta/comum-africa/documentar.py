@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1", "lbr-1", "eth-1", "les-1", "cta-1", "ssd-1", "mri-1", "cha-1", "eri-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1", "lbr-1", "eth-1", "les-1", "cta-1", "ssd-1", "mri-1", "cha-1", "eri-1", "stp-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi", "lbr-1": "lbr", "eth-1": "eth", "les-1": "les", "cta-1": "cta", "ssd-1": "ssd", "mri-1": "mri", "cha-1": "cha", "eri-1": "eri"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi", "lbr-1": "lbr", "eth-1": "eth", "les-1": "les", "cta-1": "cta", "ssd-1": "ssd", "mri-1": "mri", "cha-1": "cha", "eri-1": "eri", "stp-1": "stp"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -1092,6 +1092,27 @@ PENDENCIAS: dict[str, list[str]] = {
         " Edaga Hamus, Geza Banda (com o \"Geza Banda Centro\"), Akria e Akrai, Maitemenai, Adi Kieh, e o \"Anseba\" de "
         "2025 e 2025/26 com o Anseba Sports Club. Separados o Denden (Asmara) e o Denden de Keren, e o \"Asmara\" "
         "(2004/05) e o Asmara Brewery. O \"Debub\" e o \"Gash-Barka\" de 2025 têm nome de região. O ogol não tem a liga.",
+    ],
+    "stp-1": [
+        "1975/76 a 1978/79, 1980/81, 1985/86, 1987/88, 1989/90, 1990/91, 1992/93, 1993/94, 1994/95 e 1996 só com o "
+        "campeão (13 edições; o vice da lista em 1978/79 e 1980/81, só com \"bt\"): a RSSSF não tem a final (não há "
+        "página, ou a página só traz os campeões das ilhas ou a liga de São Tomé). 1998 só com a final da lista "
+        "(2-1), sem data e sem o mando. Fonte que resolveria: o arquivo da Federação Santomense de Futebol ou a "
+        "imprensa de São Tomé.",
+        "Decisões do Guilherme (24/12, opção A em todas): a era colonial (1935 a 1974) fora; só a fase nacional, sem "
+        "as ligas das ilhas; 1975/76 (experimental) dentro, sem jogos; 1997 (\"not awarded\") fora; as 13 edições sem "
+        "final só com o campeão; rótulos da RSSSF; 2009/10 com o 3-1 da final abandonada (\"result stood\"); 1998 com a"
+        " final da lista, sem data; um clube só para os vários nomes de Sundy, Porto Real, Operários, Andorinha, "
+        "Bairros Unidos, 6 de Setembro e Agrosport.",
+        "Campeões a conferir: 1975/76 só na RSSSF (as Wikipédias en, fr e pt começam em 1977); a Wikipédia pt põe o "
+        "Operários campeão em 1992 (sem disputa para a RSSSF, a en e a fr); a nota da RSSSF diz que algumas fontes "
+        "dão o Praia Cruz em 1992 e em 1997.",
+        "Datas e mando: 2004 com a final em 16/04/2005; 2024 com a 2ª mão em 23/10 (RSSSF) ou 26/10 (ogol); 1998 sem "
+        "data e com o mando desconhecido. O ogol só tem as finais de 2013, 2016, 2018, 2019 e de 2021/22 a 2026 (18 "
+        "jogos, todos casados).",
+        "Artilheiros pela contagem dos gols com autor (2 gols ou mais, como nas Comores) em 12 anos: são os da final,"
+        " não os da temporada. Autores dos gols em 91 dos 129 gols (em 2001, \"Kabagema\" para os dois gols da 1ª mão);"
+        " cartões, nenhum.",
     ],
 }
 

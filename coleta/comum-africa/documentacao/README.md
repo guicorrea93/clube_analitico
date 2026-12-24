@@ -55,7 +55,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Sul-Sudanês | 10 (2013–2025/26) | 0 | 493 | 7 | 0 | 49 | 7 / 0 | não | 50806483 | 0 | [ssd-1](ssd-1.md) |
 | Campeonato Mauriciano | 82 (1935–2025/26) | 55 | 2767 | 1360 | 0 | 51 | 19 / 5 | não | 54ed1447 | 0 | [mri-1](mri-1.md) |
 | Campeonato Chadiano | 34 (1961/62–2025/26) | 23 | 393 | 7 | 0 | 54 | 8 / 0 | não | 9789ccf5 | 0 | [cha-1](cha-1.md) |
-| Campeonato Eritreu | 25 (1994/95–2025/26) | 13 | 338 | 17 | 0 | 46 | 1 / 1 | não | — | 0 | [eri-1](eri-1.md) |
+| Campeonato Eritreu | 25 (1994/95–2025/26) | 13 | 338 | 17 | 0 | 46 | 1 / 1 | não | 2c37ed7c | 0 | [eri-1](eri-1.md) |
+| Campeonato Santomense | 40 (1975/76–2026) | 13 | 41 | 91 | 0 | 17 | 0 / 0 | não | — | 0 | [stp-1](stp-1.md) |
 
 ## Pendências de todas as competições
 
@@ -317,6 +318,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **eri-1:** Tabelas conferidas com a soma dos jogos: 2004/05 e os dois grupos de 2025/26, os grupos fechando. Em 2004/05 a tabela não fecha consigo mesma (516 gols pró e 515 contra), e 6 linhas diferem só nos gols, sem terceira fonte. 1995/96 e 1996/97 são tabelas dos jogos conhecidos: a de 1995/96 fecha em 8 das 9 linhas (o Awet tem 2 gols a mais), a de 1996/97 em todas. Em 2008 a linha do Al-Tahrir não soma (22 jogos, 21 resultados), a do Mdlaw Megbi tem 1 ponto a menos, e o Ghedem e o Hintsa jogam com o Tesfa fora da tabela. Ficam sem vice 1995/96, 1996/97, 2006/07 e 2018/19 (tabelas do meio do campeonato). As Wikipédias fr e pt dão o Adulis em 2006 (a RSSSF e a en: Al-Nasr de Keren).
 - **eri-1:** Artilheiros: nenhum ano (COD1-009: só os de duas fontes; a RSSSF dá o de 2025, sem outra fonte). Autores dos gols só em 3 jogos de 2025/26; cartões, nenhum. Faltam 2 jogos dos grupos de 2025/26, sem resultado na página ("unk").
 - **eri-1:** Identidade a conferir: Key Baher = Red Sea = Keih Bahri e Asmara Brewery = Brewery = Asmara Bira/Berra/Beer, os mesmos clubes do eth-1. Pelas notas: Al-Tahrir = Police; Awet = Eritrea Shoe Factories; Food Factory = F.P.; Kinfi = Air Force = Haile Ayer; Mdlaw Megbi = Megbi; Al-Nasr de Keren = Alneser. Juntados pela grafia: Edaga Hamus, Geza Banda (com o "Geza Banda Centro"), Akria e Akrai, Maitemenai, Adi Kieh, e o "Anseba" de 2025 e 2025/26 com o Anseba Sports Club. Separados o Denden (Asmara) e o Denden de Keren, e o "Asmara" (2004/05) e o Asmara Brewery. O "Debub" e o "Gash-Barka" de 2025 têm nome de região. O ogol não tem a liga.
+- **stp-1:** 1975/76 a 1978/79, 1980/81, 1985/86, 1987/88, 1989/90, 1990/91, 1992/93, 1993/94, 1994/95 e 1996 só com o campeão (13 edições; o vice da lista em 1978/79 e 1980/81, só com "bt"): a RSSSF não tem a final (não há página, ou a página só traz os campeões das ilhas ou a liga de São Tomé). 1998 só com a final da lista (2-1), sem data e sem o mando. Fonte que resolveria: o arquivo da Federação Santomense de Futebol ou a imprensa de São Tomé.
+- **stp-1:** Decisões do Guilherme (24/12, opção A em todas): a era colonial (1935 a 1974) fora; só a fase nacional, sem as ligas das ilhas; 1975/76 (experimental) dentro, sem jogos; 1997 ("not awarded") fora; as 13 edições sem final só com o campeão; rótulos da RSSSF; 2009/10 com o 3-1 da final abandonada ("result stood"); 1998 com a final da lista, sem data; um clube só para os vários nomes de Sundy, Porto Real, Operários, Andorinha, Bairros Unidos, 6 de Setembro e Agrosport.
+- **stp-1:** Campeões a conferir: 1975/76 só na RSSSF (as Wikipédias en, fr e pt começam em 1977); a Wikipédia pt põe o Operários campeão em 1992 (sem disputa para a RSSSF, a en e a fr); a nota da RSSSF diz que algumas fontes dão o Praia Cruz em 1992 e em 1997.
+- **stp-1:** Datas e mando: 2004 com a final em 16/04/2005; 2024 com a 2ª mão em 23/10 (RSSSF) ou 26/10 (ogol); 1998 sem data e com o mando desconhecido. O ogol só tem as finais de 2013, 2016, 2018, 2019 e de 2021/22 a 2026 (18 jogos, todos casados).
+- **stp-1:** Artilheiros pela contagem dos gols com autor (2 gols ou mais, como nas Comores) em 12 anos: são os da final, não os da temporada. Autores dos gols em 91 dos 129 gols (em 2001, "Kabagema" para os dois gols da 1ª mão); cartões, nenhum.
 
 ## Próximas competições
 
