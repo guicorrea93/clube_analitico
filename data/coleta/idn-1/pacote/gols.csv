@@ -17,7 +17,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199092-0009,Krama Yudha Tiga Berlian,Makmun Adnan,19,,normal,RSSSF
 199092-0009,Krama Yudha Tiga Berlian,Peri Sandria,77,,normal,RSSSF
 199092-0010,Deltras,Rubiyanto,83,,normal,RSSSF
-199092-0010,Petrokimia Putra,Neng Syaifullah,84,,normal,RSSSF
+199092-0010,Gresik United,Neng Syaifullah,84,,normal,RSSSF
 199092-0012,Pelita Jaya,Bambang Nurdiansyah,5,,normal,RSSSF
 199092-0012,Pelita Jaya,Bambang Nurdiansyah,6,,normal,RSSSF
 199092-0012,Pelita Jaya,Alexander Saununu,89,,normal,RSSSF
@@ -51,7 +51,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199092-0033,Arema,Mecky Tata,67,,normal,RSSSF
 199092-0033,Arema,Mecky Tata,73,,normal,RSSSF
 199092-0033,Arema,Joko Slamet,81,,normal,RSSSF
-199092-0034,Petrokimia Putra,Neng Syaifullah,74,,normal,RSSSF
+199092-0034,Gresik United,Neng Syaifullah,74,,normal,RSSSF
 199092-0036,Assyabaab,Mustaqim,78,,normal,RSSSF
 199092-0037,Semen Padang,Ricky Darman,40,,normal,RSSSF
 199092-0037,Semen Padang,Taufik Yunus,80,,normal,RSSSF
@@ -60,9 +60,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199092-0041,Arseto,Yunus Muchtar,31,,normal,RSSSF
 199092-0043,Medan Jaya,Lasdi Arman,36,,normal,RSSSF
 199092-0044,Putra Samarinda,Andi Alfian,60,,normal,RSSSF
-199092-0044,Petrokimia Putra,Fahri,24,,normal,RSSSF
-199092-0044,Petrokimia Putra,Kekey Zakaria,19,,normal,RSSSF
-199092-0044,Petrokimia Putra,Neng Syaifullah,48,,normal,RSSSF
+199092-0044,Gresik United,Fahri,24,,normal,RSSSF
+199092-0044,Gresik United,Kekey Zakaria,19,,normal,RSSSF
+199092-0044,Gresik United,Neng Syaifullah,48,,normal,RSSSF
 199092-0045,Bontang,Rasito Amsya,69,,normal,RSSSF
 199092-0045,Bontang,Martinus Konyol,72,,normal,RSSSF
 199092-0045,Bontang,Agus Udin,80,,normal,RSSSF
@@ -72,21 +72,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199092-0047,Aceh Putra,Tarmizi,76,,normal,RSSSF
 199092-0047,Aceh Putra,A Gamal,82,,normal,RSSSF
 199092-0047,Pelita Jaya,Iwan Setiawan,1,,normal,RSSSF
-199092-0048,Petrokimia Putra,Lutfi,6,,normal,RSSSF
-199092-0055,Petrokimia Putra,Willem Burger,1,,normal,RSSSF
-199092-0055,Petrokimia Putra,Willem Burger,32,,normal,RSSSF
-199092-0055,Petrokimia Putra,Ibrahim,34,,normal,RSSSF
-199092-0055,Petrokimia Putra,Yusuf Mardani,49,,normal,RSSSF
-199092-0055,Petrokimia Putra,Kekey Zakaria,89,,normal,RSSSF
+199092-0048,Gresik United,Lutfi,6,,normal,RSSSF
+199092-0055,Gresik United,Willem Burger,1,,normal,RSSSF
+199092-0055,Gresik United,Willem Burger,32,,normal,RSSSF
+199092-0055,Gresik United,Ibrahim,34,,normal,RSSSF
+199092-0055,Gresik United,Yusuf Mardani,49,,normal,RSSSF
+199092-0055,Gresik United,Kekey Zakaria,89,,normal,RSSSF
 199092-0055,BPD Jateng,Imran Amrullah,69,,normal,RSSSF
 199092-0057,Arema,Joko Slamet,20,,normal,RSSSF
-199092-0058,Petrokimia Putra,Deny Krisyanto,28,,normal,RSSSF
+199092-0058,Gresik United,Deny Krisyanto,28,,normal,RSSSF
 199092-0059,Assyabaab,Yongki Kastanya,24,,normal,RSSSF
 199092-0059,BPD Jateng,Widiantoro,55,,normal,RSSSF
 199092-0063,Pelita Jaya,Bambang Nurdiasyah,33,,normal,RSSSF
 199092-0065,Assyabaab,Putut Wijanarko,53,,normal,RSSSF
 199092-0065,Assyabaab,M Alhadad,63,,normal,RSSSF
-199092-0066,Petrokimia Putra,Neng Syaifullah,31,,normal,RSSSF
+199092-0066,Gresik United,Neng Syaifullah,31,,normal,RSSSF
 199092-0067,Bandung Raya,Dadang Kurnia,39,,normal,RSSSF
 199092-0067,Bandung Raya,Dadang Kurnia,81,,normal,RSSSF
 199092-0067,Mitra Kukar,Syamsul Arifin,2,,normal,RSSSF
@@ -102,7 +102,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199092-0072,Bandung Raya,Yance Srinay,17,,normal,RSSSF
 199092-0072,Bandung Raya,Dadang Kurnia,59,,normal,RSSSF
 199092-0075,Aceh Putra,Bahtiar,77,,normal,RSSSF
-199092-0077,Petrokimia Putra,Neng Syaifullah,47,,normal,RSSSF
+199092-0077,Gresik United,Neng Syaifullah,47,,normal,RSSSF
 199092-0078,Bontang,Dasrul Bahri,88,,normal,RSSSF
 199092-0079,Pelita Jaya,Maman Suryaman,62,,normal,RSSSF
 199092-0079,Pelita Jaya,Hambali,75,,normal,RSSSF
@@ -214,15 +214,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199092-0152,Krama Yudha Tiga Berlian,Peri Sandria,18,,normal,RSSSF
 199092-0152,Krama Yudha Tiga Berlian,Peri Sandria,51,,normal,RSSSF
 199092-0152,Krama Yudha Tiga Berlian,Toyo Hartono,64,,normal,RSSSF
-199092-0153,Petrokimia Putra,Kekey Zakaria,55,,normal,RSSSF
+199092-0153,Gresik United,Kekey Zakaria,55,,normal,RSSSF
 199092-0155,Mataram Putra,Agusman Riyadi,1,,normal,RSSSF
 199092-0156,BPD Jateng,Joko Sutrisno,21,,normal,RSSSF
 199092-0156,Mitra Kukar,Hendri Susilo,12,,normal,RSSSF
 199092-0156,Mitra Kukar,Mustaqim,75,,normal,RSSSF
 199092-0157,Gajah Mungkur Muria Tama,Rubiyanto,61,,normal,RSSSF
 199092-0158,Arema,Singgih Pitono,25,,normal,RSSSF
-199092-0159,Petrokimia Putra,Neng Syaifullah,32,,normal,RSSSF
-199092-0159,Petrokimia Putra,Encang Ibrahim,55,,normal,RSSSF
+199092-0159,Gresik United,Neng Syaifullah,32,,normal,RSSSF
+199092-0159,Gresik United,Encang Ibrahim,55,,normal,RSSSF
 199092-0159,Krama Yudha Tiga Berlian,Arizona Hamdi,72,,normal,RSSSF
 199092-0160,Barito Putera,Jalil Jamaludin,43,,penalti,RSSSF
 199092-0160,Bontang,Agus Udin,40,,normal,RSSSF
@@ -270,8 +270,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199092-0174,Bontang,Ali Sunan,81,,normal,RSSSF
 199092-0174,Bontang,Agus Udin,55,,normal,RSSSF
 199092-0174,Bontang,Rasito Amsya,88,,normal,RSSSF
-199092-0175,Petrokimia Putra,Kekey Zakaria,7,,normal,RSSSF
-199092-0175,Petrokimia Putra,Ferrel Raymond Hattu,58,,normal,RSSSF
+199092-0175,Gresik United,Kekey Zakaria,7,,normal,RSSSF
+199092-0175,Gresik United,Ferrel Raymond Hattu,58,,normal,RSSSF
 199092-0175,Assyabaab,Yoyok Sugeng,53,,normal,RSSSF
 199092-0175,Assyabaab,Putut Wijanarko,75,,normal,RSSSF
 199092-0177,Bontang,Dasrul Bahri,16,,normal,RSSSF
@@ -314,17 +314,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199092-0200,Arseto,Sugianto,61,,normal,RSSSF
 199092-0202,Mataram Putra,Agusman Riyadi,36,,normal,RSSSF
 199092-0202,Putra Samarinda,Abdul Rauf Haci,72,,normal,RSSSF
-199092-0204,Petrokimia Putra,Willem Burger,6,,normal,RSSSF
-199092-0204,Petrokimia Putra,Ferrel Raymond Hattu,50,,normal,RSSSF
-199092-0204,Petrokimia Putra,Gunung Ginting,88,,normal,RSSSF
+199092-0204,Gresik United,Willem Burger,6,,normal,RSSSF
+199092-0204,Gresik United,Ferrel Raymond Hattu,50,,normal,RSSSF
+199092-0204,Gresik United,Gunung Ginting,88,,normal,RSSSF
 199092-0205,Deltras,Abunawas,60,,normal,RSSSF
 199092-0206,Bandung Raya,Toni Abdullah,30,,normal,RSSSF
 199092-0208,Bentoel Galatama,Misnadi Amrizal Pribadi,74,,normal,RSSSF
 199092-0209,Mataram Putra,Jianto,41,,contra,RSSSF
 199092-0210,Bontang,Dasrul Bahri,22,,normal,RSSSF
 199092-0211,Gajah Mungkur Muria Tama,Suhadi Bonding,35,,normal,RSSSF
-199092-0211,Petrokimia Putra,Fachri Husaini,21,,normal,RSSSF
-199092-0211,Petrokimia Putra,Gunung Ginting,25,,normal,RSSSF
+199092-0211,Gresik United,Fachri Husaini,21,,normal,RSSSF
+199092-0211,Gresik United,Gunung Ginting,25,,normal,RSSSF
 199092-0212,Mitra Kukar,Hanafing,15,,normal,RSSSF
 199092-0212,Mitra Kukar,Abdul Muksin,38,,normal,RSSSF
 199092-0212,Mitra Kukar,Mulyono,66,,normal,RSSSF
@@ -336,7 +336,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199092-0215,Assyabaab,Prapto Wijayanto,86,,normal,RSSSF
 199092-0216,BPD Jateng,Hengky Siegers,41,,normal,RSSSF
 199092-0216,BPD Jateng,Daniel Sirey,72,,normal,RSSSF
-199092-0216,Petrokimia Putra,Willem Burger,55,,normal,RSSSF
+199092-0216,Gresik United,Willem Burger,55,,normal,RSSSF
 199092-0217,Arema,Mecky Tata,6,,normal,RSSSF
 199092-0217,Arema,Singgih Pitono,7,,normal,RSSSF
 199092-0217,Arema,Aji Santosa,75,,normal,RSSSF
@@ -348,7 +348,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199092-0219,Putra Samarinda,Nurdin Labenu,69,,normal,RSSSF
 199092-0220,Mataram Putra,Rudi Suyani,38,,normal,RSSSF
 199092-0220,Mataram Putra,Rudi Suyani,83,,normal,RSSSF
-199092-0220,Petrokimia Putra,Willem Burger,12,,normal,RSSSF
+199092-0220,Gresik United,Willem Burger,12,,normal,RSSSF
 199092-0221,BPD Jateng,Imran Amrullah,18,,normal,RSSSF
 199092-0222,Gajah Mungkur Muria Tama,Sutamto,37,,normal,RSSSF
 199092-0222,Gajah Mungkur Muria Tama,Sutarjo,52,,normal,RSSSF
@@ -397,9 +397,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199092-0245,Arseto,Sugiarto,16,,normal,RSSSF
 199092-0245,Arseto,Bachrun Halik,56,,normal,RSSSF
 199092-0246,Mitra Kukar,Abdullah Muslim,38,,normal,RSSSF
-199092-0246,Petrokimia Putra,Neng Syaifullah,8,,normal,RSSSF
-199092-0246,Petrokimia Putra,Neng Syaifullah,69,,normal,RSSSF
-199092-0246,Petrokimia Putra,Rubiyanto,44,,normal,RSSSF
+199092-0246,Gresik United,Neng Syaifullah,8,,normal,RSSSF
+199092-0246,Gresik United,Neng Syaifullah,69,,normal,RSSSF
+199092-0246,Gresik United,Rubiyanto,44,,normal,RSSSF
 199092-0247,BPD Jateng,Aries Sanyakit,77,,normal,RSSSF
 199092-0248,Pelita Jaya,Bambang Nurdiansyah,82,,normal,RSSSF
 199092-0249,Aceh Putra,Mulyadi,21,,normal,RSSSF
@@ -408,8 +408,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199092-0250,Bandung Raya,Nyangnyang,56,,penalti,RSSSF
 199092-0251,Arseto,Ricky Yakobi,62,,normal,RSSSF
 199092-0252,Bontang,Dasrul Bahri,18,,normal,RSSSF
-199092-0253,Petrokimia Putra,Neng Syaifullah,23,,normal,RSSSF
-199092-0253,Petrokimia Putra,Jaya Hartono,41,,normal,RSSSF
+199092-0253,Gresik United,Neng Syaifullah,23,,normal,RSSSF
+199092-0253,Gresik United,Jaya Hartono,41,,normal,RSSSF
 199092-0254,Mitra Kukar,Syamsul Arifin,82,,normal,RSSSF
 199092-0254,Pelita Jaya,Bambang Nurdiansyah,25,,normal,RSSSF
 199092-0254,Pelita Jaya,Tiastono Taufik,42,,normal,RSSSF
@@ -435,7 +435,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199092-0267,Pelita Jaya,Tiastono Taufik,61,,normal,RSSSF
 199092-0267,Assyabaab,Putut Wijanarko,38,,penalti,RSSSF
 199092-0268,Warna Agung,Athmadi Latif,66,,normal,RSSSF
-199092-0268,Petrokimia Putra,Ferrel Raymond Hattu,27,,normal,RSSSF
+199092-0268,Gresik United,Ferrel Raymond Hattu,27,,normal,RSSSF
 199092-0269,Barito Putera,Joko Rianto,64,,normal,RSSSF
 199092-0271,Arema,Mecky Tata,8,,normal,RSSSF
 199092-0271,Arseto,Ricky Yakobi,33,,normal,RSSSF
@@ -462,7 +462,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199092-0282,Arema,Maryanto,16,,normal,RSSSF
 199092-0282,Arema,Mahmudiana,66,,normal,RSSSF
 199092-0282,Bentoel Galatama,Misnadi Amrizal Pribadi,66,,normal,RSSSF
-199092-0283,Petrokimia Putra,Fachri Husaini,1,,normal,RSSSF
+199092-0283,Gresik United,Fachri Husaini,1,,normal,RSSSF
 199092-0283,Barito Putera,Joko Haryanto,36,,normal,RSSSF
 199092-0284,Semen Padang,Maskur Rauf,9,,normal,RSSSF
 199092-0284,Semen Padang,Maskur Rauf,87,,normal,RSSSF
@@ -510,9 +510,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199092-0308,Assyabaab,Putut Wijanarko,21,,normal,RSSSF
 199092-0308,Assyabaab,Putut Wijanarko,58,,normal,RSSSF
 199092-0308,Semen Padang,Anton Sonevile,69,,normal,RSSSF
-199092-0309,Petrokimia Putra,Yusuf Mardani,36,,normal,RSSSF
-199092-0309,Petrokimia Putra,Ferrel Raymond Hattu,37,,normal,RSSSF
-199092-0309,Petrokimia Putra,Gunung Ginting,69,,normal,RSSSF
+199092-0309,Gresik United,Yusuf Mardani,36,,normal,RSSSF
+199092-0309,Gresik United,Ferrel Raymond Hattu,37,,normal,RSSSF
+199092-0309,Gresik United,Gunung Ginting,69,,normal,RSSSF
 199092-0309,Medan Jaya,Ansyari Lubis,51,,normal,RSSSF
 199092-0310,Putra Samarinda,Arif Kamarudin,88,,normal,RSSSF
 199092-0311,Bontang,Dasrul Bahri,87,,normal,RSSSF
@@ -552,7 +552,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199092-0338,Arema,Singgih Pitono,55,,normal,RSSSF
 199092-0338,Arema,Singgih Pitono,69,,normal,RSSSF
 199092-0338,Mitra Kukar,Joko Susilo,22,,normal,RSSSF
-199092-0339,Petrokimia Putra,Hamdani Lubis,1,,normal,RSSSF
+199092-0339,Gresik United,Hamdani Lubis,1,,normal,RSSSF
 199092-0339,Deltras,Kadek Swartama,44,,normal,RSSSF
 199092-0340,Bontang,Mansyur,13,,normal,RSSSF
 199092-0341,Arseto,Nasrul Kotto,14,,normal,RSSSF
@@ -582,7 +582,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199092-0354,Arema,Mecky Tata,87,,normal,RSSSF
 199092-0355,Mataram Putra,Agusman Riyadi,18,,normal,RSSSF
 199092-0360,Bontang,Dasrul Bahri,25,,normal,RSSSF
-199092-0360,Petrokimia Putra,Willem Burger,64,,normal,RSSSF
+199092-0360,Gresik United,Willem Burger,64,,normal,RSSSF
 199092-0361,Bontang,Agus Udin,17,,normal,RSSSF
 199092-0361,Bontang,Syamsudin Fatah,30,,normal,RSSSF
 199092-0361,Bontang,Ali Sunan,36,,normal,RSSSF
@@ -630,7 +630,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0019,Bontang,Joko Haryanto,27,,normal,RSSSF
 2001-0019,Bontang,Joko Haryanto,38,,normal,RSSSF
 2001-0019,Persipura Jayapura,Eduard Ivakdalam,60,,normal,RSSSF
-2001-0022,Petrokimia Putra,Gatot Indra,67,,normal,RSSSF
+2001-0022,Gresik United,Gatot Indra,67,,normal,RSSSF
 2001-0022,Persema Malang,Andy Sutrisno,82,,normal,RSSSF
 2001-0023,Persebaya Surabaya,Rahel Tuasalamony,26,,normal,RSSSF
 2001-0023,Persebaya Surabaya,Rahel Tuasalamony,47,,normal,RSSSF
@@ -654,16 +654,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0030,Persma Manado,Alfanus Asa,70,,normal,RSSSF
 2001-0031,PSM Makassar,Fouda Ntsama,51,,normal,RSSSF
 2001-0032,Persipura Jayapura,Anthon Youwe,37,,normal,RSSSF
-2001-0032,Petrokimia Putra,Zaenal Ichwan,68,,normal,RSSSF
-2001-0032,Petrokimia Putra,Zaenal Ichwan,89,,normal,RSSSF
+2001-0032,Gresik United,Zaenal Ichwan,68,,normal,RSSSF
+2001-0032,Gresik United,Zaenal Ichwan,89,,normal,RSSSF
 2001-0033,Barito Putera,Bambang Harsoyo,60,,normal,RSSSF
 2001-0034,Persema Malang,Jean Michael Babouaken,90,,normal,RSSSF
 2001-0035,Persma Manado,Alfanus Assa,22,,normal,RSSSF
 2001-0035,Persma Manado,Arifin Adrian,49,,normal,RSSSF
 2001-0035,Persma Manado,Fecky Lasut,74,,normal,RSSSF
-2001-0035,Petrokimia Putra,Zaenal Ichwan,39,,normal,RSSSF
-2001-0035,Petrokimia Putra,Zaenal Ichwan,42,,normal,RSSSF
-2001-0035,Petrokimia Putra,Gatot Indra,67,,normal,RSSSF
+2001-0035,Gresik United,Zaenal Ichwan,39,,normal,RSSSF
+2001-0035,Gresik United,Zaenal Ichwan,42,,normal,RSSSF
+2001-0035,Gresik United,Gatot Indra,67,,normal,RSSSF
 2001-0036,Persipura Jayapura,Epa Maniani,55,,normal,RSSSF
 2001-0037,Arema,Ahmad Junaedi,59,,normal,RSSSF
 2001-0039,Barito Putera,Bambang Harsoyo,7,,normal,RSSSF
@@ -673,7 +673,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0042,PSM Makassar,Kurniawan Dwi Yulianto,3,,normal,RSSSF
 2001-0042,PSM Makassar,Kurniawan Dwi Yulianto,35,,normal,RSSSF
 2001-0042,PSM Makassar,Fouda Ntsama,77,,normal,RSSSF
-2001-0042,Petrokimia Putra,Zainal Ichwan,53,,normal,RSSSF
+2001-0042,Gresik United,Zainal Ichwan,53,,normal,RSSSF
 2001-0043,Arema,Joko Susilo,59,,normal,RSSSF
 2001-0044,Deltras,Jefri Dwi Hadi,90,,normal,RSSSF
 2001-0044,Deltras,Misnadi Amrizal,90,2,normal,RSSSF
@@ -688,7 +688,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0045,Barito Putera,Bambang Harsoyo,68,,normal,RSSSF
 2001-0045,Persijap Jepara,Gunawan,65,,normal,RSSSF
 2001-0046,Persema Malang,Berta Yuana,58,,normal,RSSSF
-2001-0047,Petrokimia Putra,Zainal Ichwan,30,,normal,RSSSF
+2001-0047,Gresik United,Zainal Ichwan,30,,normal,RSSSF
 2001-0048,Persebaya Surabaya,Uston Nawawi,57,,normal,RSSSF
 2001-0049,Pelita Jaya,Seto Nurdiyantoro,33,,normal,RSSSF
 2001-0049,Pelita Jaya,Asep Dayat,52,,normal,RSSSF
@@ -701,9 +701,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0052,Arema,Ahmad Junaedi,70,,normal,RSSSF
 2001-0054,PSS Sleman,Mohammad Ansori,21,,normal,RSSSF
 2001-0054,PSS Sleman,Fajar Listiyantoro,51,,normal,RSSSF
-2001-0055,Petrokimia Putra,Zainal Ichwan,15,,normal,RSSSF
-2001-0055,Petrokimia Putra,Zainal Ichwan,24,,normal,RSSSF
-2001-0055,Petrokimia Putra,Eko Budi Santoso,29,,normal,RSSSF
+2001-0055,Gresik United,Zainal Ichwan,15,,normal,RSSSF
+2001-0055,Gresik United,Zainal Ichwan,24,,normal,RSSSF
+2001-0055,Gresik United,Eko Budi Santoso,29,,normal,RSSSF
 2001-0055,Bontang,Supriansyah,66,,normal,RSSSF
 2001-0056,Persebaya Surabaya,Agung Setyabudi,6,,normal,RSSSF
 2001-0056,Persebaya Surabaya,Reinold Pietersz,35,,normal,RSSSF
@@ -766,8 +766,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0076,PSS Sleman,M. Iksan,65,,normal,RSSSF
 2001-0077,Persema Malang,Jean Michael Babouaken,46,,normal,RSSSF
 2001-0077,Barito Putera,Bako Sadissou,64,,normal,RSSSF
-2001-0078,Petrokimia Putra,Sasi Kirono,70,,penalti,RSSSF
-2001-0078,Petrokimia Putra,Gatot Indra,74,,normal,RSSSF
+2001-0078,Gresik United,Sasi Kirono,70,,penalti,RSSSF
+2001-0078,Gresik United,Gatot Indra,74,,normal,RSSSF
 2001-0078,Pelita Jaya,Aples Tecuari,81,,normal,RSSSF
 2001-0079,Arema,Kuncoro,49,,normal,RSSSF
 2001-0080,Deltras,Fernando Guajardo,22,,normal,RSSSF
@@ -780,8 +780,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0084,Deltras,Nus Yadera,40,,normal,RSSSF
 2001-0084,Deltras,Misnadi Amrizal,81,,normal,RSSSF
 2001-0085,PSS Sleman,M. Iksan,14,,normal,RSSSF
-2001-0086,Petrokimia Putra,Sasi Kirono,15,,normal,RSSSF
-2001-0086,Petrokimia Putra,Gatot Indra,38,,normal,RSSSF
+2001-0086,Gresik United,Sasi Kirono,15,,normal,RSSSF
+2001-0086,Gresik United,Gatot Indra,38,,normal,RSSSF
 2001-0086,Persijap Jepara,Adi Pranugraha,67,,normal,RSSSF
 2001-0086,Persijap Jepara,Adi Pranugraha,73,,normal,RSSSF
 2001-0087,Arema,Ahmad Junaedi,32,,normal,RSSSF
@@ -833,12 +833,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0110,Barito Putera,Bako Sadissou,62,,penalti,RSSSF
 2001-0110,Persipura Jayapura,Eduard Ivakdalam,20,,normal,RSSSF
 2001-0111,Persijap Jepara,Adi Pranugroho,44,,normal,RSSSF
-2001-0111,Petrokimia Putra,Gatot Indra,21,,normal,RSSSF
+2001-0111,Gresik United,Gatot Indra,21,,normal,RSSSF
 2001-0112,Bontang,Khaifar,5,,normal,RSSSF
 2001-0112,Bontang,Mansyur,77,,normal,RSSSF
-2001-0114,Petrokimia Putra,Gatot Indra,33,,normal,RSSSF
-2001-0114,Petrokimia Putra,Jacksen F Tiago,59,,normal,RSSSF
-2001-0114,Petrokimia Putra,M. Jainal Ichwan,75,,normal,RSSSF
+2001-0114,Gresik United,Gatot Indra,33,,normal,RSSSF
+2001-0114,Gresik United,Jacksen F Tiago,59,,normal,RSSSF
+2001-0114,Gresik United,M. Jainal Ichwan,75,,normal,RSSSF
 2001-0114,PSS Sleman,M. Ekhsan,7,,normal,RSSSF
 2001-0115,PSM Makassar,Carlos de Mello,54,,normal,RSSSF
 2001-0115,PSM Makassar,Ortisan Salosa,79,,normal,RSSSF
@@ -850,8 +850,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0120,Arema,Ahmad Junaedi,22,,normal,RSSSF
 2001-0120,Arema,Ahmad Junaedi,51,,normal,RSSSF
 2001-0120,Arema,Ahmad Junaedi,64,,normal,RSSSF
-2001-0120,Petrokimia Putra,Gatot Indra,43,,normal,RSSSF
-2001-0120,Petrokimia Putra,M. Zainal Ichwan,75,,normal,RSSSF
+2001-0120,Gresik United,Gatot Indra,43,,normal,RSSSF
+2001-0120,Gresik United,M. Zainal Ichwan,75,,normal,RSSSF
 2001-0121,PSS Sleman,Fajar Listyantoro,11,,normal,RSSSF
 2001-0121,PSS Sleman,M Nasir,89,,normal,RSSSF
 2001-0122,Persijap Jepara,Anjar,13,,normal,RSSSF
@@ -911,11 +911,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0141,Deltras,Isdiantono,83,,normal,RSSSF
 2001-0141,Pelita Jaya,Haryanto Prasetyo,56,,normal,RSSSF
 2001-0141,Pelita Jaya,Asep Dayat,76,,normal,RSSSF
-2001-0143,Petrokimia Putra,Jacksen F Tiago,5,,normal,RSSSF
-2001-0143,Petrokimia Putra,Gatot Indra,34,,normal,RSSSF
-2001-0143,Petrokimia Putra,Agus Indra Kurniawan,58,,normal,RSSSF
-2001-0143,Petrokimia Putra,Zaenal Ichwan,71,,normal,RSSSF
-2001-0143,Petrokimia Putra,Sony Kurniawan,83,,normal,RSSSF
+2001-0143,Gresik United,Jacksen F Tiago,5,,normal,RSSSF
+2001-0143,Gresik United,Gatot Indra,34,,normal,RSSSF
+2001-0143,Gresik United,Agus Indra Kurniawan,58,,normal,RSSSF
+2001-0143,Gresik United,Zaenal Ichwan,71,,normal,RSSSF
+2001-0143,Gresik United,Sony Kurniawan,83,,normal,RSSSF
 2001-0143,Persipura Jayapura,Ridwan Bauw,20,,normal,RSSSF
 2001-0144,Persema Malang,Ekbang Farfait,20,,normal,RSSSF
 2001-0144,Persema Malang,M. Amin Zakaria,51,,normal,RSSSF
@@ -931,7 +931,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0147,Persebaya Surabaya,Uston Nawawi,64,,normal,RSSSF
 2001-0147,Persebaya Surabaya,Andy Kopouw,73,,normal,RSSSF
 2001-0147,Persebaya Surabaya,Roni Pereirra,82,,normal,RSSSF
-2001-0148,Petrokimia Putra,Sasi Kirono,22,,penalti,RSSSF
+2001-0148,Gresik United,Sasi Kirono,22,,penalti,RSSSF
 2001-0149,Persema Malang,Jaime Rojas,17,,normal,RSSSF
 2001-0149,Persema Malang,Amin Zakaria,28,,normal,RSSSF
 2001-0149,Persema Malang,Andy Sutrisno,50,,normal,RSSSF
@@ -941,8 +941,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0150,Persebaya Surabaya,Rony Periera,16,,normal,RSSSF
 2001-0150,Persebaya Surabaya,Agung Setyabudi,49,,normal,RSSSF
 2001-0150,Persebaya Surabaya,Uston Nawawi,56,,penalti,RSSSF
-2001-0151,Petrokimia Putra,Jacksen F Tiago,20,,normal,RSSSF
-2001-0151,Petrokimia Putra,Jacksen F Tiago,34,,normal,RSSSF
+2001-0151,Gresik United,Jacksen F Tiago,20,,normal,RSSSF
+2001-0151,Gresik United,Jacksen F Tiago,34,,normal,RSSSF
 2001-0152,Persema Malang,Jamie Rojas,90,,penalti,RSSSF
 2001-0152,PSM Makassar,Miro Baldo Bento,1,,normal,RSSSF
 2001-0152,PSM Makassar,Miro Baldo Bento,29,,normal,RSSSF
@@ -967,7 +967,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0159,PSM Makassar,Iswadi,77,,normal,RSSSF
 2001-0160,Barito Putera,Bako Sadissou,45,,penalti,RSSSF
 2001-0160,Barito Putera,Bako Sadissou,89,,penalti,RSSSF
-2001-0160,Petrokimia Putra,M. Jainal Ichwan,77,,normal,RSSSF
+2001-0160,Gresik United,M. Jainal Ichwan,77,,normal,RSSSF
 2001-0161,PSS Sleman,M. Zaenuri,61,,normal,RSSSF
 2001-0161,PSS Sleman,M. Ekhsan,85,,normal,RSSSF
 2001-0161,Bontang,Ridwan Salam,32,,normal,RSSSF
@@ -981,12 +981,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0165,Pelita Jaya,Indriyanto Nugroho,56,,normal,RSSSF
 2001-0165,Pelita Jaya,Seto Nurdiantoro,77,,normal,RSSSF
 2001-0165,Bontang,Marthen Tao,15,,normal,RSSSF
-2001-0167,Petrokimia Putra,M. Zainal Ichwan,13,,normal,RSSSF
+2001-0167,Gresik United,M. Zainal Ichwan,13,,normal,RSSSF
 2001-0167,Persebaya Surabaya,Sugiantoro,75,,normal,RSSSF
 2001-0168,Persema Malang,Andi Sutrisno,35,,normal,RSSSF
 2001-0168,Persema Malang,Carlos Vega,57,,normal,RSSSF
-2001-0168,Petrokimia Putra,Gatot Indra,70,,normal,RSSSF
-2001-0168,Petrokimia Putra,Gatot Indra,76,,normal,RSSSF
+2001-0168,Gresik United,Gatot Indra,70,,normal,RSSSF
+2001-0168,Gresik United,Gatot Indra,76,,normal,RSSSF
 2001-0170,PSPS Pekanbaru,Alain Mabenda,26,,normal,RSSSF
 2001-0170,PSPS Pekanbaru,Alain Mabenda,87,,normal,RSSSF
 2001-0170,Persikota Tangerang,I Komang Mariawan,3,,normal,RSSSF
@@ -1432,8 +1432,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0366,Persija Jakarta,Imran Nahumarury,3,,normal,RSSSF
 2001-0366,Persija Jakarta,Bambang Pamungkas,42,,normal,RSSSF
 2001-0366,Persija Jakarta,Bambang Pamungkas,47,,normal,RSSSF
-2002-0001,Petrokimia Putra,Widodo C. Putra,17,,normal,RSSSF
-2002-0001,Petrokimia Putra,Yance Katehonang,27,,penalti,RSSSF
+2002-0001,Gresik United,Widodo C. Putra,17,,normal,RSSSF
+2002-0001,Gresik United,Yance Katehonang,27,,penalti,RSSSF
 2002-0002,Persema Malang,Sutamto,64,,penalti,RSSSF
 2002-0002,Persema Malang,M. Amin Zakaria,74,,normal,RSSSF
 2002-0002,Persipura Jayapura,Eduard Ivak Dalam,11,,normal,RSSSF
@@ -1450,8 +1450,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0006,Bontang,Pujo Sumedi,10,,normal,RSSSF
 2002-0006,Barito Putera,Isnan Ali,4,,normal,RSSSF
 2002-0006,Barito Putera,Bako Sadissou,65,,normal,RSSSF
-2002-0007,Petrokimia Putra,Widodo C. Putra,6,,normal,RSSSF
-2002-0007,Petrokimia Putra,M. Jainal Ichwan,87,,normal,RSSSF
+2002-0007,Gresik United,Widodo C. Putra,6,,normal,RSSSF
+2002-0007,Gresik United,M. Jainal Ichwan,87,,normal,RSSSF
 2002-0008,Persema Malang,Puji Purnawan,16,,normal,RSSSF
 2002-0008,Persema Malang,Andy Sutrisno,69,,normal,RSSSF
 2002-0008,PSM Makassar,Ariel Gutierrez,26,,normal,RSSSF
@@ -1468,8 +1468,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0011,Persijatim,Mardiansyah,49,,normal,RSSSF
 2002-0011,Persijatim,Hari Salisburi,41,,normal,RSSSF
 2002-0013,PSIS Semarang,Khusnul Yakin,79,,normal,RSSSF
-2002-0014,Petrokimia Putra,Widodo C. Putra,48,,normal,RSSSF
-2002-0014,Petrokimia Putra,Jainal Ichwan,89,,normal,RSSSF
+2002-0014,Gresik United,Widodo C. Putra,48,,normal,RSSSF
+2002-0014,Gresik United,Jainal Ichwan,89,,normal,RSSSF
 2002-0015,PSS Sleman,M. Eksan,21,,normal,RSSSF
 2002-0015,PSS Sleman,Seto Nurdiantoro,51,,normal,RSSSF
 2002-0015,PSS Sleman,Fajar Listiantoro,89,,normal,RSSSF
@@ -1497,7 +1497,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0022,Persebaya Surabaya,Andry Budiyanto,50,,normal,RSSSF
 2002-0022,Persebaya Surabaya,Uston Nawawi,81,,normal,RSSSF
 2002-0023,Deltras,Solikin,60,,normal,RSSSF
-2002-0023,Petrokimia Putra,You Eloi,40,,normal,RSSSF
+2002-0023,Gresik United,You Eloi,40,,normal,RSSSF
 2002-0024,Barito Putera,Bako Sadissou,34,,normal,RSSSF
 2002-0024,Barito Putera,Bako Sadissou,39,,normal,RSSSF
 2002-0024,Barito Putera,Bako Sadissou,65,,normal,RSSSF
@@ -1523,9 +1523,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0029,Persema Malang,Amin Zakaria,75,,normal,RSSSF
 2002-0030,Barito Putera,Bako Sadissou,60,,normal,RSSSF
 2002-0030,Barito Putera,Nasrin Ambon,80,,normal,RSSSF
-2002-0030,Petrokimia Putra,Widodo Cahyono Putro,5,,normal,RSSSF
+2002-0030,Gresik United,Widodo Cahyono Putro,5,,normal,RSSSF
 2002-0031,PSS Sleman,Seto Nurdiyantoro,70,,normal,RSSSF
-2002-0031,Petrokimia Putra,Jainal Ichwan,78,,normal,RSSSF
+2002-0031,Gresik United,Jainal Ichwan,78,,normal,RSSSF
 2002-0033,Persijatim,Alejandro,8,,normal,RSSSF
 2002-0033,Persijatim,Cukup Ageng,24,,normal,RSSSF
 2002-0033,Persijatim,Haryanto Prasetyo,69,,normal,RSSSF
@@ -1540,8 +1540,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0035,PSM Makassar,Rodrigo Araya,55,,penalti,RSSSF
 2002-0036,Bontang,Mansyur,90,,normal,RSSSF
 2002-0037,Persema Malang,Frank Bobmanual,7,,normal,RSSSF
-2002-0038,Petrokimia Putra,Yao Eloi Wilfried,28,,normal,RSSSF
-2002-0038,Petrokimia Putra,Samuel Cebli,44,,normal,RSSSF
+2002-0038,Gresik United,Yao Eloi Wilfried,28,,normal,RSSSF
+2002-0038,Gresik United,Samuel Cebli,44,,normal,RSSSF
 2002-0038,PSIS Semarang,Khusnul Yakin,7,,normal,RSSSF
 2002-0039,Deltras,Christiano,21,,penalti,RSSSF
 2002-0039,Deltras,Solikin,26,,normal,RSSSF
@@ -1564,11 +1564,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0043,Persipura Jayapura,Eduard Ivakdalam,76,,normal,RSSSF
 2002-0044,PSM Makassar,Yusrifar Jafar,43,,normal,RSSSF
 2002-0044,Barito Putera,Sofyan Marhan,42,,normal,RSSSF
-2002-0045,Petrokimia Putra,Jainal Ichwan,10,,normal,RSSSF
-2002-0045,Petrokimia Putra,Jainal Ichwan,68,,normal,RSSSF
-2002-0045,Petrokimia Putra,Jainal Ichwan,89,,normal,RSSSF
-2002-0045,Petrokimia Putra,Widodo C. Putro,85,,normal,RSSSF
-2002-0045,Petrokimia Putra,Widodo C. Putro,90,,normal,RSSSF
+2002-0045,Gresik United,Jainal Ichwan,10,,normal,RSSSF
+2002-0045,Gresik United,Jainal Ichwan,68,,normal,RSSSF
+2002-0045,Gresik United,Jainal Ichwan,89,,normal,RSSSF
+2002-0045,Gresik United,Widodo C. Putro,85,,normal,RSSSF
+2002-0045,Gresik United,Widodo C. Putro,90,,normal,RSSSF
 2002-0045,Persedikab Kediri,Fatchul,88,,normal,RSSSF
 2002-0046,Persema Malang,Frank Bob Manuel,19,,normal,RSSSF
 2002-0046,Persema Malang,Andi Sutrisno,72,,normal,RSSSF
@@ -1580,9 +1580,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0049,PSM Makassar,Miro Baldo Bento,48,,normal,RSSSF
 2002-0049,PSM Makassar,Joseph Lewono,51,,penalti,RSSSF
 2002-0049,Deltras,Misnadi Amrizal Pribadi,40,,normal,RSSSF
-2002-0050,Petrokimia Putra,Yan Iloi Wilfried,22,,normal,RSSSF
-2002-0050,Petrokimia Putra,Samuel Celbi,33,,normal,RSSSF
-2002-0050,Petrokimia Putra,Jainal Ichwan,77,,normal,RSSSF
+2002-0050,Gresik United,Yan Iloi Wilfried,22,,normal,RSSSF
+2002-0050,Gresik United,Samuel Celbi,33,,normal,RSSSF
+2002-0050,Gresik United,Jainal Ichwan,77,,normal,RSSSF
 2002-0051,Persema Malang,Amin Zakaria,15,,normal,RSSSF
 2002-0051,Persema Malang,Frank Bob Manuel,65,,penalti,RSSSF
 2002-0051,Persedikab Kediri,Iwan Sucipto,88,,normal,RSSSF
@@ -1601,7 +1601,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0057,PSIS Semarang,Nurul Huda,61,,normal,RSSSF
 2002-0058,Persebaya Surabaya,Iswandi Dai,5,,normal,RSSSF
 2002-0058,Persebaya Surabaya,Khairil Anwar,78,,normal,RSSSF
-2002-0058,Petrokimia Putra,Gatot Indra,76,,normal,RSSSF
+2002-0058,Gresik United,Gatot Indra,76,,normal,RSSSF
 2002-0059,Bontang,Ridwan Salam,20,,normal,RSSSF
 2002-0059,Bontang,Ridwan Salam,43,,normal,RSSSF
 2002-0060,Persijatim,Haryanto Prasetyo,61,,normal,RSSSF
@@ -1618,8 +1618,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0064,Persema Malang,Bamidele Manuel,59,,penalti,RSSSF
 2002-0065,Bontang,Marthen Tao,21,,normal,RSSSF
 2002-0065,Bontang,Marthen Tao,75,,normal,RSSSF
-2002-0065,Petrokimia Putra,Yao Eloi,78,,normal,RSSSF
-2002-0065,Petrokimia Putra,Yao Eloi,90,,normal,RSSSF
+2002-0065,Gresik United,Yao Eloi,78,,normal,RSSSF
+2002-0065,Gresik United,Yao Eloi,90,,normal,RSSSF
 2002-0066,Persipura Jayapura,Andi Kopouw,53,,normal,RSSSF
 2002-0066,Persipura Jayapura,Victor Pulanda,70,,normal,RSSSF
 2002-0066,Persipura Jayapura,Ferry Youwe,83,,normal,RSSSF
@@ -1628,9 +1628,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0072,Persipura Jayapura,Chris Leo Yarangga,18,,penalti,RSSSF
 2002-0072,Persipura Jayapura,Andi Kapouw,25,,normal,RSSSF
 2002-0072,Persipura Jayapura,Andi Kapouw,90,,normal,RSSSF
-2002-0072,Petrokimia Putra,Jainal Ichwan,33,,normal,RSSSF
-2002-0072,Petrokimia Putra,Sony Kurniawan,34,,normal,RSSSF
-2002-0072,Petrokimia Putra,You Eloi,54,,normal,RSSSF
+2002-0072,Gresik United,Jainal Ichwan,33,,normal,RSSSF
+2002-0072,Gresik United,Sony Kurniawan,34,,normal,RSSSF
+2002-0072,Gresik United,You Eloi,54,,normal,RSSSF
 2002-0073,PSM Makassar,Miro Baldo Bento,72,,penalti,RSSSF
 2002-0074,Deltras,Jean M. Babouaken,13,,normal,RSSSF
 2002-0074,Deltras,Jean M. Babouaken,58,,normal,RSSSF
@@ -1643,13 +1643,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0078,Barito Putera,Bako Sadissou,80,,normal,RSSSF
 2002-0079,Persipura Jayapura,Ronny Wabia,20,,penalti,RSSSF
 2002-0079,Persipura Jayapura,Nixon Nuboba,22,,normal,RSSSF
-2002-0080,Petrokimia Putra,Yao Eloi,32,,normal,RSSSF
-2002-0080,Petrokimia Putra,Yao Eloi,48,,normal,RSSSF
+2002-0080,Gresik United,Yao Eloi,32,,normal,RSSSF
+2002-0080,Gresik United,Yao Eloi,48,,normal,RSSSF
 2002-0080,Persema Malang,Berta Yuwana,67,,normal,RSSSF
 2002-0081,Persijatim,Mardiansyah,88,,normal,RSSSF
 2002-0082,Persedikab Kediri,Gomes De Oliveira,52,,normal,RSSSF
-2002-0084,Petrokimia Putra,Yao Eloi,41,,normal,RSSSF
-2002-0084,Petrokimia Putra,Jainal Ichwan,50,,normal,RSSSF
+2002-0084,Gresik United,Yao Eloi,41,,normal,RSSSF
+2002-0084,Gresik United,Jainal Ichwan,50,,normal,RSSSF
 2002-0085,Persema Malang,Frank Bob Manuel,32,,normal,RSSSF
 2002-0085,Barito Putera,Bako Sadissou,10,,normal,RSSSF
 2002-0086,PSS Sleman,Seto Nurdiyantoro,62,,normal,RSSSF
@@ -1661,7 +1661,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0088,Persebaya Surabaya,Firman Basuki,88,,normal,RSSSF
 2002-0089,Bontang,Marthen Tao,3,,normal,RSSSF
 2002-0089,Bontang,Oum Luc Junior,37,,normal,RSSSF
-2002-0090,Petrokimia Putra,Widodo Cahyono Putra,56,,normal,RSSSF
+2002-0090,Gresik United,Widodo Cahyono Putra,56,,normal,RSSSF
 2002-0090,Barito Putera,Indra Kurniawan,53,,normal,RSSSF
 2002-0091,Persema Malang,Bamidile Bob Manuel,47,,penalti,RSSSF
 2002-0092,PSS Sleman,M. Eksan,8,,normal,RSSSF
@@ -1684,8 +1684,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0096,Persipura Jayapura,Chris Yarangga,88,,normal,RSSSF
 2002-0097,PSM Makassar,Rodrigo Araya,11,,normal,RSSSF
 2002-0097,PSM Makassar,Joseph Lewono,32,,normal,RSSSF
-2002-0098,Petrokimia Putra,Samuel Celbi,42,,normal,RSSSF
-2002-0098,Petrokimia Putra,Yao Eloi,55,,normal,RSSSF
+2002-0098,Gresik United,Samuel Celbi,42,,normal,RSSSF
+2002-0098,Gresik United,Yao Eloi,55,,normal,RSSSF
 2002-0098,PSS Sleman,Dwi Prasetya,57,,normal,RSSSF
 2002-0099,Persema Malang,Frank Bob Manuel,16,,normal,RSSSF
 2002-0099,PSIS Semarang,Arilson de Oliviera,87,,normal,RSSSF
@@ -1703,8 +1703,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0103,PSM Makassar,Joseph Lewono,45,,penalti,RSSSF
 2002-0104,PSS Sleman,Seto Nurdiyantoro,25,,normal,RSSSF
 2002-0105,PSIS Semarang,Arilson de Oliveira,37,,penalti,RSSSF
-2002-0105,Petrokimia Putra,Yao Eloi,31,,normal,RSSSF
-2002-0105,Petrokimia Putra,Yao Eloi,71,,normal,RSSSF
+2002-0105,Gresik United,Yao Eloi,31,,normal,RSSSF
+2002-0105,Gresik United,Yao Eloi,71,,normal,RSSSF
 2002-0106,Barito Putera,Bako Sadissou,78,,penalti,RSSSF
 2002-0107,Persedikab Kediri,Surani,35,,normal,RSSSF
 2002-0107,Deltras,Jean M. Babouaken,43,,penalti,RSSSF
@@ -1712,8 +1712,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0108,Persema Malang,M. Amin Zakaria,28,,normal,RSSSF
 2002-0109,Persedikab Kediri,Surani,12,,penalti,RSSSF
 2002-0109,Persedikab Kediri,Musikan,68,,penalti,RSSSF
-2002-0109,Petrokimia Putra,Denny Ariyanto,29,,contra,RSSSF
-2002-0109,Petrokimia Putra,Widodo C. Putro,48,,normal,RSSSF
+2002-0109,Gresik United,Denny Ariyanto,29,,contra,RSSSF
+2002-0109,Gresik United,Widodo C. Putro,48,,normal,RSSSF
 2002-0110,Deltras,Jean Babouaken,34,,normal,RSSSF
 2002-0110,Deltras,Christianto,65,,normal,RSSSF
 2002-0110,Deltras,Christianto,79,,normal,RSSSF
@@ -1727,8 +1727,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0113,Bontang,Syafruddin AR,67,,normal,RSSSF
 2002-0113,Bontang,Ponario Astaman,73,,normal,RSSSF
 2002-0114,Persijatim,Mardiansyah,7,,normal,RSSSF
-2002-0114,Petrokimia Putra,Dwi Joko,43,,normal,RSSSF
-2002-0114,Petrokimia Putra,Yance Katehokang,73,,normal,RSSSF
+2002-0114,Gresik United,Dwi Joko,43,,normal,RSSSF
+2002-0114,Gresik United,Yance Katehokang,73,,normal,RSSSF
 2002-0115,Persema Malang,Bamidelle F. Manuel,8,,normal,RSSSF
 2002-0115,Persema Malang,Bertha Yuwana,85,,normal,RSSSF
 2002-0116,Deltras,Christiano,30,,normal,RSSSF
@@ -1742,9 +1742,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0120,Persipura Jayapura,Chris Yarangga,62,,normal,RSSSF
 2002-0120,Persipura Jayapura,Andy Kopouw,84,,normal,RSSSF
 2002-0120,Persijatim,Alejandro,7,,normal,RSSSF
-2002-0122,Petrokimia Putra,Jainal Ichwan,21,,penalti,RSSSF
-2002-0122,Petrokimia Putra,Yance Katehonang,59,,normal,RSSSF
-2002-0122,Petrokimia Putra,Agus Indra Kurniawan,80,,normal,RSSSF
+2002-0122,Gresik United,Jainal Ichwan,21,,penalti,RSSSF
+2002-0122,Gresik United,Yance Katehonang,59,,normal,RSSSF
+2002-0122,Gresik United,Agus Indra Kurniawan,80,,normal,RSSSF
 2002-0123,Persema Malang,Bamidelle Frank Manuel,36,,penalti,RSSSF
 2002-0123,Persema Malang,Andi Sutrisno,81,,normal,RSSSF
 2002-0123,Bontang,Marthen Tao,39,,normal,RSSSF
@@ -1764,7 +1764,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0127,PSM Makassar,Rahman Marasabessy,54,,normal,RSSSF
 2002-0127,PSM Makassar,Miro Baldo Bento,79,,normal,RSSSF
 2002-0127,Persijatim,Hari Salisburi,22,,normal,RSSSF
-2002-0128,Petrokimia Putra,Luciano Da Silva Lacerda,10,,normal,RSSSF
+2002-0128,Gresik United,Luciano Da Silva Lacerda,10,,normal,RSSSF
 2002-0128,Bontang,Marthen Tao,38,,normal,RSSSF
 2002-0128,Bontang,Mansyur,75,,normal,RSSSF
 2002-0129,Persema Malang,Andy Sutrisno,19,,normal,RSSSF
@@ -2087,9 +2087,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0264,Persipura Jayapura,Eduard Ivakdalam,14,,normal,RSSSF
 2002-0264,Persita Tangerang,Ilham Jayakusuma,3,,normal,RSSSF
 2002-0264,Persita Tangerang,Zaenal Arief,45,,normal,RSSSF
-2002-0265,Petrokimia Putra,Yance Kathehokang,39,,normal,RSSSF
-2002-0265,Petrokimia Putra,Yance Kathehokang,43,,normal,RSSSF
-2002-0265,Petrokimia Putra,Aries Budi Prasetya,51,,normal,RSSSF
+2002-0265,Gresik United,Yance Kathehokang,39,,normal,RSSSF
+2002-0265,Gresik United,Yance Kathehokang,43,,normal,RSSSF
+2002-0265,Gresik United,Aries Budi Prasetya,51,,normal,RSSSF
 2002-0266,Persita Tangerang,Ilham Jayakusuma,88,,normal,RSSSF
 2002-0267,Persipura Jayapura,Trevord Duaramury,89,,normal,RSSSF
 2002-0268,Persita Tangerang,Anthony Jonnah Ballah,71,,normal,RSSSF
@@ -2114,12 +2114,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0276,Persita Tangerang,Olinga Atangana,20,,normal,RSSSF
 2002-0276,Persita Tangerang,Ilham Jayakesuma,62,,normal,RSSSF
 2002-0277,Semen Padang,Kusdiyanto,33,,normal,RSSSF
-2002-0277,Petrokimia Putra,M. Jainal Ichwan,64,,normal,RSSSF
+2002-0277,Gresik United,M. Jainal Ichwan,64,,normal,RSSSF
 2002-0278,Persita Tangerang,Ilham Jayakesuma,1,,normal,RSSSF
-2002-0278,Petrokimia Putra,Samuel Celbi,73,,normal,RSSSF
-2002-0278,Petrokimia Putra,Yao Eloi,90,3,normal,RSSSF
-2003-0001,Petrokimia Putra,Zainal Ichwan,16,,normal,RSSSF
-2003-0001,Petrokimia Putra,Widodo C. Putra,52,,normal,RSSSF
+2002-0278,Gresik United,Samuel Celbi,73,,normal,RSSSF
+2002-0278,Gresik United,Yao Eloi,90,3,normal,RSSSF
+2003-0001,Gresik United,Zainal Ichwan,16,,normal,RSSSF
+2003-0001,Gresik United,Widodo C. Putra,52,,normal,RSSSF
 2003-0002,Barito Putera,Yao Eloi,33,,normal,RSSSF
 2003-0002,Barito Putera,Yao Eloi,76,,normal,RSSSF
 2003-0002,Persik Kediri,Musikan,22,,normal,RSSSF
@@ -2133,7 +2133,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0007,Pelita Jaya,Allerson de Oliviera,41,,normal,RSSSF
 2003-0007,PSS Sleman,Anton Hermawan,74,,normal,RSSSF
 2003-0010,Semen Padang,Masperi Kasim,53,,normal,RSSSF
-2003-0011,Petrokimia Putra,Zainal Ichwan,22,,normal,RSSSF
+2003-0011,Gresik United,Zainal Ichwan,22,,normal,RSSSF
 2003-0013,Deltras,Sutaji,74,,normal,RSSSF
 2003-0014,Perseden Denpasar,Gbeneme Friday,69,,normal,RSSSF
 2003-0014,Perseden Denpasar,Gbeneme Friday,84,,normal,RSSSF
@@ -2146,7 +2146,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0018,Persita Tangerang,Sam Dee Garmojay,89,,normal,RSSSF
 2003-0019,Bontang,Marthen Tao,69,,normal,RSSSF
 2003-0019,Bontang,Zulkifli,86,,normal,RSSSF
-2003-0019,Petrokimia Putra,Gatot Indra,25,,normal,RSSSF
+2003-0019,Gresik United,Gatot Indra,25,,normal,RSSSF
 2003-0021,Persipura Jayapura,Bako Sadissou,22,,normal,RSSSF
 2003-0021,Persipura Jayapura,Chris Yarangga,72,,normal,RSSSF
 2003-0021,Persipura Jayapura,Chris Yarangga,89,,normal,RSSSF
@@ -2165,8 +2165,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0027,Bontang,Marthen Tao,11,,normal,RSSSF
 2003-0028,Deltras,Michael Adolfo,22,,normal,RSSSF
 2003-0028,Deltras,Budi Sudarsono,29,,normal,RSSSF
-2003-0028,Petrokimia Putra,Zainal Ichwan,34,,normal,RSSSF
-2003-0028,Petrokimia Putra,Danilo Fernando,42,,normal,RSSSF
+2003-0028,Gresik United,Zainal Ichwan,34,,normal,RSSSF
+2003-0028,Gresik United,Danilo Fernando,42,,normal,RSSSF
 2003-0029,Persita Tangerang,Giman Nurjaman,20,,normal,RSSSF
 2003-0029,Persita Tangerang,Ilham Jayakesuma,35,,normal,RSSSF
 2003-0029,Persita Tangerang,Sam Dee Garmojay,42,,normal,RSSSF
@@ -2190,12 +2190,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0038,Persijatim,Imam Riyadi,29,,normal,RSSSF
 2003-0039,Persikota Tangerang,Francis Yonga,27,,normal,RSSSF
 2003-0039,Persikota Tangerang,Josep Lewono,60,,normal,RSSSF
-2003-0040,Petrokimia Putra,Agus Indra Kurniawan,25,,normal,RSSSF
-2003-0040,Petrokimia Putra,Widodo Cahyono Putro,64,,normal,RSSSF
+2003-0040,Gresik United,Agus Indra Kurniawan,25,,normal,RSSSF
+2003-0040,Gresik United,Widodo Cahyono Putro,64,,normal,RSSSF
 2003-0040,Persipura Jayapura,Eduard Ivakdalam,90,,normal,RSSSF
 2003-0042,PSIS Semarang,German Osorio,8,,normal,RSSSF
 2003-0042,PSIS Semarang,German Osorio,60,,normal,RSSSF
-2003-0047,Petrokimia Putra,Rodrigo Santos,25,,normal,RSSSF
+2003-0047,Gresik United,Rodrigo Santos,25,,normal,RSSSF
 2003-0047,PSM Makassar,Christian Gonzales,30,,normal,RSSSF
 2003-0047,PSM Makassar,Ortisan Salosa,34,,normal,RSSSF
 2003-0048,Barito Putera,Pablo Garcia,53,,normal,RSSSF
@@ -2235,9 +2235,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0061,Persita Tangerang,Anthony Jommah Ballah,7,,normal,RSSSF
 2003-0061,Persita Tangerang,Sam Dee Garmojay,30,,normal,RSSSF
 2003-0062,Perseden Denpasar,Komang Adnyana,53,,normal,RSSSF
-2003-0062,Petrokimia Putra,Sasi Kirono,13,,normal,RSSSF
-2003-0062,Petrokimia Putra,Sasi Kirono,41,,normal,RSSSF
-2003-0062,Petrokimia Putra,Gatot Indra,90,,normal,RSSSF
+2003-0062,Gresik United,Sasi Kirono,13,,normal,RSSSF
+2003-0062,Gresik United,Sasi Kirono,41,,normal,RSSSF
+2003-0062,Gresik United,Gatot Indra,90,,normal,RSSSF
 2003-0064,Semen Padang,Achmad Noval,75,,normal,RSSSF
 2003-0065,Pelita Jaya,Aliyudin,65,,normal,RSSSF
 2003-0065,Pelita Jaya,Aliyudin,73,,normal,RSSSF
@@ -2251,7 +2251,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0069,Persija Jakarta,Emanuel Ayuk,37,,normal,RSSSF
 2003-0070,Semen Padang,Carlos Renato Elias,84,,normal,RSSSF
 2003-0071,Arema,Bayu Andra,47,,normal,RSSSF
-2003-0071,Petrokimia Putra,Aris Budi Prasetyo,12,,normal,RSSSF
+2003-0071,Gresik United,Aris Budi Prasetyo,12,,normal,RSSSF
 2003-0072,PSDS Deli Serdang,Chaerul Sofyan,60,,normal,RSSSF
 2003-0072,PSDS Deli Serdang,Susanto,85,,normal,RSSSF
 2003-0072,PSS Sleman,Marcelo Braga,41,,normal,RSSSF
@@ -2287,7 +2287,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0089,PSDS Deli Serdang,Chaerul Sofyan,52,,normal,RSSSF
 2003-0089,PSDS Deli Serdang,Irfan Tanjung,32,,normal,RSSSF
 2003-0089,PSDS Deli Serdang,Agwa Aliba Jules,45,,normal,RSSSF
-2003-0090,Petrokimia Putra,Sasi Kirono,67,,normal,RSSSF
+2003-0090,Gresik United,Sasi Kirono,67,,normal,RSSSF
 2003-0090,Persija Jakarta,Emmanuel Ayuk,37,,normal,RSSSF
 2003-0090,Persija Jakarta,Ellie Aiboy,52,,normal,RSSSF
 2003-0091,Barito Putera,George Nicholas Djone,87,,normal,RSSSF
@@ -2316,8 +2316,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0102,Bontang,Marthen Tao,73,,normal,RSSSF
 2003-0102,Bontang,Nobon KS,85,,normal,RSSSF
 2003-0102,PSPS Pekanbaru,Kurniawan D. Yulianto,81,,normal,RSSSF
-2003-0103,Petrokimia Putra,Widodo C. Putra,33,,normal,RSSSF
-2003-0103,Petrokimia Putra,Fabiano Guarilha,56,,normal,RSSSF
+2003-0103,Gresik United,Widodo C. Putra,33,,normal,RSSSF
+2003-0103,Gresik United,Fabiano Guarilha,56,,normal,RSSSF
 2003-0103,Pelita Jaya,M. Ridwan,73,,normal,RSSSF
 2003-0104,PSIS Semarang,Julio Lopez,36,,normal,RSSSF
 2003-0104,PSIS Semarang,Julio Lopez,44,,normal,RSSSF
@@ -2352,8 +2352,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0115,Persikota Tangerang,Supriyono,20,,normal,RSSSF
 2003-0115,Persikota Tangerang,Francis Yonga,50,,normal,RSSSF
 2003-0115,Persikota Tangerang,Mardiansyah,53,,normal,RSSSF
-2003-0115,Petrokimia Putra,Sasi Kirono,44,,penalti,RSSSF
-2003-0115,Petrokimia Putra,Widodo C. Putra,57,,normal,RSSSF
+2003-0115,Gresik United,Sasi Kirono,44,,penalti,RSSSF
+2003-0115,Gresik United,Widodo C. Putra,57,,normal,RSSSF
 2003-0117,PSPS Pekanbaru,Ade Bayo Gbadebo,63,,normal,RSSSF
 2003-0117,PSPS Pekanbaru,Erol FX. Iba,77,,normal,RSSSF
 2003-0117,PSPS Pekanbaru,Kurniawan D. Yulianto,89,,normal,RSSSF
@@ -2381,7 +2381,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0125,Persikota Tangerang,Mardiansyah,86,,normal,RSSSF
 2003-0126,Persib Bandung,M. Yusuf,13,,normal,RSSSF
 2003-0126,Persib Bandung,Asep Dayat,85,,normal,RSSSF
-2003-0126,Petrokimia Putra,Danilo Fernando,53,,normal,RSSSF
+2003-0126,Gresik United,Danilo Fernando,53,,normal,RSSSF
 2003-0127,PSPS Pekanbaru,Rahmat Rivai,36,,normal,RSSSF
 2003-0127,PSPS Pekanbaru,Agusrianto,74,,normal,RSSSF
 2003-0127,PSPS Pekanbaru,Kurniawan D. Yulianto,88,,normal,RSSSF
@@ -2409,8 +2409,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0139,PSM Makassar,Christian Gonzales,14,,normal,RSSSF
 2003-0139,PSM Makassar,Christian Gonzales,48,,normal,RSSSF
 2003-0139,PSS Sleman,Marcelo Braga,89,,normal,RSSSF
-2003-0140,Petrokimia Putra,Widodo C. Putra,57,,normal,RSSSF
-2003-0140,Petrokimia Putra,Danilo Fernando,81,,normal,RSSSF
+2003-0140,Gresik United,Widodo C. Putra,57,,normal,RSSSF
+2003-0140,Gresik United,Danilo Fernando,81,,normal,RSSSF
 2003-0140,Semen Padang,Nico Susanto,37,,normal,RSSSF
 2003-0140,Semen Padang,Dwi Prio Utomo,68,,normal,RSSSF
 2003-0142,Perseden Denpasar,Yan Kaunang,13,,normal,RSSSF
@@ -2472,9 +2472,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0159,PSPS Pekanbaru,Uston Nawawi,3,,normal,RSSSF
 2003-0159,PSPS Pekanbaru,Erol FX. Iba,73,,normal,RSSSF
 2003-0159,PSPS Pekanbaru,Ade Bayo Gbadebo,87,,normal,RSSSF
-2003-0159,Petrokimia Putra,Agus Indra,44,,normal,RSSSF
-2003-0159,Petrokimia Putra,Gatot Indra,84,,normal,RSSSF
-2003-0159,Petrokimia Putra,Danilo Fernando,89,,normal,RSSSF
+2003-0159,Gresik United,Agus Indra,44,,normal,RSSSF
+2003-0159,Gresik United,Gatot Indra,84,,normal,RSSSF
+2003-0159,Gresik United,Danilo Fernando,89,,normal,RSSSF
 2003-0160,PSIS Semarang,Julio Lopez,86,,normal,RSSSF
 2003-0160,Semen Padang,Dwi Prio Utomo,85,,normal,RSSSF
 2003-0160,Semen Padang,Kusdianto,87,,normal,RSSSF
@@ -2494,7 +2494,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0168,Persita Tangerang,Zaenal Arif,39,,normal,RSSSF
 2003-0170,Persib Bandung,Dicky Firasat,70,,normal,RSSSF
 2003-0170,Persik Kediri,Ebi Sukore,44,,normal,RSSSF
-2003-0171,Petrokimia Putra,Danilo Fernando,33,,normal,RSSSF
+2003-0171,Gresik United,Danilo Fernando,33,,normal,RSSSF
 2003-0171,PSS Sleman,Marcello Braga,13,,normal,RSSSF
 2003-0171,PSS Sleman,Marcello Braga,52,,normal,RSSSF
 2003-0173,Arema,M. Arif,48,,normal,RSSSF
@@ -2536,9 +2536,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0190,Persik Kediri,Bamidele Frank Bob Manuel,89,,normal,RSSSF
 2003-0190,Persik Kediri,Solekan,75,,normal,RSSSF
 2003-0191,PSIS Semarang,Eko Purjianto,46,,normal,RSSSF
-2003-0191,Petrokimia Putra,Danilo Fernando,21,,normal,RSSSF
-2003-0191,Petrokimia Putra,Agus Indra Kurniawan,57,,normal,RSSSF
-2003-0191,Petrokimia Putra,Sasi Kirono,81,,normal,RSSSF
+2003-0191,Gresik United,Danilo Fernando,21,,normal,RSSSF
+2003-0191,Gresik United,Agus Indra Kurniawan,57,,normal,RSSSF
+2003-0191,Gresik United,Sasi Kirono,81,,normal,RSSSF
 2003-0192,PSPS Pekanbaru,Kurniawan Dwi Yulianto,66,,normal,RSSSF
 2003-0193,Persik Kediri,Harianto,31,,normal,RSSSF
 2003-0193,Persik Kediri,Musikan,38,,normal,RSSSF
@@ -2585,8 +2585,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0207,Deltras,Andre Budianto,78,,penalti,RSSSF
 2003-0207,Perseden Denpasar,Gbeneme Friday,6,,normal,RSSSF
 2003-0208,Persija Jakarta,Bambang Pamungkas,48,,normal,RSSSF
-2003-0210,Petrokimia Putra,Eko Wahyu,79,,normal,RSSSF
-2003-0210,Petrokimia Putra,Aris Budi Prasetya,87,,normal,RSSSF
+2003-0210,Gresik United,Eko Wahyu,79,,normal,RSSSF
+2003-0210,Gresik United,Aris Budi Prasetya,87,,normal,RSSSF
 2003-0210,Bontang,Camara,67,,normal,RSSSF
 2003-0211,Deltras,Budi Sudarsono,35,,penalti,RSSSF
 2003-0212,Arema,Charles Horiq,36,,normal,RSSSF
@@ -2609,7 +2609,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0218,Persipura Jayapura,Eduard Ivak Dalam,23,,normal,RSSSF
 2003-0219,Pelita Jaya,Purwanto,33,,normal,RSSSF
 2003-0219,Pelita Jaya,Purwanto,58,,normal,RSSSF
-2003-0220,Petrokimia Putra,Rivaldo Costa,18,,normal,RSSSF
+2003-0220,Gresik United,Rivaldo Costa,18,,normal,RSSSF
 2003-0220,Deltras,Andi Sutrisno,76,,normal,RSSSF
 2003-0221,Bontang,Camara,1,,normal,RSSSF
 2003-0222,Persik Kediri,Musikan,21,,penalti,RSSSF
@@ -2663,7 +2663,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0239,Deltras,Michel Adolfo,75,,normal,RSSSF
 2003-0240,Persipura Jayapura,Jimmi Suparno,79,,normal,RSSSF
 2003-0241,PSM Makassar,Oscar Aravena,57,,normal,RSSSF
-2003-0241,Petrokimia Putra,Fernando Danilo,11,,normal,RSSSF
+2003-0241,Gresik United,Fernando Danilo,11,,normal,RSSSF
 2003-0242,PSPS Pekanbaru,Moses Nyeman,57,,normal,RSSSF
 2003-0242,PSS Sleman,Seto Nurdiantoro,77,,normal,RSSSF
 2003-0243,PSDS Deli Serdang,M. Irfan Tanjung,7,,normal,RSSSF
@@ -2682,10 +2682,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0246,PSM Makassar,Oscar Avarena,35,,normal,RSSSF
 2003-0246,PSM Makassar,Oscar Avarena,69,,normal,RSSSF
 2003-0247,Barito Putera,M. Nasrin,27,,normal,RSSSF
-2003-0250,Petrokimia Putra,Rivaldo Costa,10,,normal,RSSSF
-2003-0250,Petrokimia Putra,Rivaldo Costa,27,,normal,RSSSF
-2003-0250,Petrokimia Putra,Rivaldo Costa,41,,normal,RSSSF
-2003-0250,Petrokimia Putra,Agus Indra K,49,,normal,RSSSF
+2003-0250,Gresik United,Rivaldo Costa,10,,normal,RSSSF
+2003-0250,Gresik United,Rivaldo Costa,27,,normal,RSSSF
+2003-0250,Gresik United,Rivaldo Costa,41,,normal,RSSSF
+2003-0250,Gresik United,Agus Indra K,49,,normal,RSSSF
 2003-0250,Perseden Denpasar,Miro B. Bento,77,,penalti,RSSSF
 2003-0251,PSS Sleman,Marcello B,25,,penalti,RSSSF
 2003-0251,PSS Sleman,Moh. Eksan,35,,normal,RSSSF
@@ -2706,7 +2706,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0257,Persija Jakarta,Fabio Vigo,15,,normal,RSSSF
 2003-0257,Persija Jakarta,Bambang Pamungkas,76,,penalti,RSSSF
 2003-0257,Persija Jakarta,Ellie Aiboy,77,,normal,RSSSF
-2003-0258,Petrokimia Putra,Dwi Joko,89,,normal,RSSSF
+2003-0258,Gresik United,Dwi Joko,89,,normal,RSSSF
 2003-0258,Arema,Charles Horiq,86,,normal,RSSSF
 2003-0259,Persijatim,Ayok Berty,36,,normal,RSSSF
 2003-0259,Persijatim,Rochi Putiray,44,,normal,RSSSF
@@ -2773,7 +2773,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0292,Persija Jakarta,Ismed Sofyan,18,,normal,RSSSF
 2003-0292,Persija Jakarta,Ismed Sofyan,90,,normal,RSSSF
 2003-0292,Persija Jakarta,Bambang Pamungkas,53,,normal,RSSSF
-2003-0292,Petrokimia Putra,Widodo C. Putra,63,,normal,RSSSF
+2003-0292,Gresik United,Widodo C. Putra,63,,normal,RSSSF
 2003-0294,Persib Bandung,Suladi,89,,normal,RSSSF
 2003-0294,Arema,Charles Ishorik,31,,normal,RSSSF
 2003-0295,Persikota Tangerang,Gendut Dony,1,,normal,RSSSF
@@ -2802,7 +2802,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0303,Barito Putera,Novianto,57,,normal,RSSSF
 2003-0303,Barito Putera,Lourival Lima,89,,normal,RSSSF
 2003-0303,Persikota Tangerang,Supriyono,35,,normal,RSSSF
-2003-0304,Petrokimia Putra,Jainal Ichwan,58,,normal,RSSSF
+2003-0304,Gresik United,Jainal Ichwan,58,,normal,RSSSF
 2003-0304,Persib Bandung,Imral Usman,44,,normal,RSSSF
 2003-0306,Arema,Stanly Mamuaja,27,,normal,RSSSF
 2003-0306,Arema,Aji Santoso,42,,penalti,RSSSF
@@ -2824,9 +2824,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0310,Persipura Jayapura,Sadissou Bako,82,,normal,RSSSF
 2003-0312,PSIS Semarang,Khusnul Yakin,70,,normal,RSSSF
 2003-0321,PSDS Deli Serdang,Ivan Asenjo,63,,normal,RSSSF
-2003-0321,Petrokimia Putra,M. Jaenal Ichwan,39,,normal,RSSSF
-2003-0321,Petrokimia Putra,M. Jaenal Ichwan,71,,normal,RSSSF
-2003-0321,Petrokimia Putra,Nyema Sicolins,83,,normal,RSSSF
+2003-0321,Gresik United,M. Jaenal Ichwan,39,,normal,RSSSF
+2003-0321,Gresik United,M. Jaenal Ichwan,71,,normal,RSSSF
+2003-0321,Gresik United,Nyema Sicolins,83,,normal,RSSSF
 2003-0322,Semen Padang,C. Renato Ellias,3,,normal,RSSSF
 2003-0322,Semen Padang,Kusdiyanto,22,,normal,RSSSF
 2003-0322,Semen Padang,Nico Susanto,85,,normal,RSSSF
@@ -2877,7 +2877,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0346,Persipura Jayapura,Ebanda Timothe,73,,normal,RSSSF
 2003-0347,Persib Bandung,Imral Usman,25,,normal,RSSSF
 2003-0348,Arema,Simamo Basile,77,,normal,RSSSF
-2003-0350,Petrokimia Putra,Sasi Kirono,52,,normal,RSSSF
+2003-0350,Gresik United,Sasi Kirono,52,,normal,RSSSF
 2003-0350,PSPS Pekanbaru,Komang Mariawan,55,,normal,RSSSF
 2003-0350,PSPS Pekanbaru,Kurniawan Dwi Yulianto,58,,normal,RSSSF
 2003-0354,Persija Jakarta,Bambang Pamungkas,11,,normal,RSSSF
@@ -2888,8 +2888,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0356,Persikota Tangerang,Gendut Doni,70,,normal,RSSSF
 2003-0356,Persikota Tangerang,Gendut Doni,75,,normal,RSSSF
 2003-0356,Persikota Tangerang,H. Nurcholis,56,,normal,RSSSF
-2003-0359,Petrokimia Putra,Danilo Fernando,25,,normal,RSSSF
-2003-0359,Petrokimia Putra,M Jainal Ichwan,50,,normal,RSSSF
+2003-0359,Gresik United,Danilo Fernando,25,,normal,RSSSF
+2003-0359,Gresik United,M Jainal Ichwan,50,,normal,RSSSF
 2003-0359,Persita Tangerang,Ilham Jayakesuma,81,,normal,RSSSF
 2003-0359,Persita Tangerang,Musriza Edi,82,,normal,RSSSF
 2003-0361,Persik Kediri,Bamidele Frank Bob Manuel,12,,normal,RSSSF
@@ -2899,7 +2899,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0362,PSS Sleman,Seto Nurdiyantoro,12,,normal,RSSSF
 2003-0362,PSS Sleman,Deca Dos Santos,38,,normal,RSSSF
 2003-0362,PSS Sleman,Anderson Da Silva,54,,normal,RSSSF
-2003-0362,Petrokimia Putra,M Zaenal Ichwan,65,,normal,RSSSF
+2003-0362,Gresik United,M Zaenal Ichwan,65,,normal,RSSSF
 2003-0363,Persijatim,Imam Riyadi,90,5,penalti,RSSSF
 2003-0363,Barito Putera,Hendri Gunawan,13,,normal,RSSSF
 2003-0364,Persita Tangerang,Ilham Jayakesuma,20,,normal,RSSSF
@@ -3653,7 +3653,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0001,Persebaya Surabaya,Mat Halil,60,,normal,RSSSF
 2005-0001,Persebaya Surabaya,Fabio Marcos,75,,penalti,RSSSF
 2005-0001,Persebaya Surabaya,Fabio Marcos,83,,normal,RSSSF
-2005-0001,Petrokimia Putra,Mulyani Hadi Kifayah,38,,normal,RSSSF
+2005-0001,Gresik United,Mulyani Hadi Kifayah,38,,normal,RSSSF
 2005-0002,Persipura Jayapura,Jack Komboy,69,,normal,RSSSF
 2005-0002,Persipura Jayapura,Korinus Fingkreuw,80,,normal,RSSSF
 2005-0003,Bontang,Camara Fode,37,,normal,RSSSF
@@ -3669,14 +3669,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0009,Persik Kediri,Christian Gonzales,44,,normal,RSSSF
 2005-0011,Pelita Jaya,Bamidele Bob Manuel,72,,normal,RSSSF
 2005-0011,Pelita Jaya,Benben Berlian,87,,normal,RSSSF
-2005-0012,Petrokimia Putra,Heri Purnomo,8,,normal,RSSSF
-2005-0012,Petrokimia Putra,Adrián Colombo,36,,normal,RSSSF
-2005-0012,Petrokimia Putra,Adrián Colombo,62,,penalti,RSSSF
+2005-0012,Gresik United,Heri Purnomo,8,,normal,RSSSF
+2005-0012,Gresik United,Adrián Colombo,36,,normal,RSSSF
+2005-0012,Gresik United,Adrián Colombo,62,,penalti,RSSSF
 2005-0013,Persegi,Fachrudin,12,,normal,RSSSF
 2005-0013,Persegi,Fachrudin,74,,normal,RSSSF
 2005-0013,Persijap Jepara,Niane Namadon,10,,normal,RSSSF
 2005-0014,Persiba Balikpapan,German Jesus,83,,normal,RSSSF
-2005-0015,Petrokimia Putra,Adrián Colombo,50,,normal,RSSSF
+2005-0015,Gresik United,Adrián Colombo,50,,normal,RSSSF
 2005-0015,Persijap Jepara,Miro Baldo Bento,5,,normal,RSSSF
 2005-0015,Persijap Jepara,Miro Baldo Bento,52,,normal,RSSSF
 2005-0015,Persijap Jepara,Jimmy Suparno,13,,normal,RSSSF
@@ -3703,13 +3703,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0025,Persibom Bolaang Mongondow,Julianhar,25,,penalti,RSSSF
 2005-0025,Persibom Bolaang Mongondow,Arifin Andrian,62,,normal,RSSSF
 2005-0026,Persmin Minahasa,Ndolar Blaise,41,,normal,RSSSF
-2005-0026,Petrokimia Putra,Christian Olivares,61,,normal,RSSSF
+2005-0026,Gresik United,Christian Olivares,61,,normal,RSSSF
 2005-0028,Persela Lamongan,Amzar Reza,35,,normal,RSSSF
 2005-0029,Persebaya Surabaya,Fabio Marcos,29,,normal,RSSSF
 2005-0029,Persmin Minahasa,Sunday M. Seah,77,,normal,RSSSF
 2005-0030,Persipura Jayapura,Georges Christian Lenglolo,89,,normal,RSSSF
-2005-0031,Petrokimia Putra,Adrian Colombo,33,,penalti,RSSSF
-2005-0031,Petrokimia Putra,Basuki,87,,penalti,RSSSF
+2005-0031,Gresik United,Adrian Colombo,33,,penalti,RSSSF
+2005-0031,Gresik United,Basuki,87,,penalti,RSSSF
 2005-0031,PSM Makassar,Osvaldo Moreno,19,,normal,RSSSF
 2005-0031,PSM Makassar,Osvaldo Moreno,45,,normal,RSSSF
 2005-0031,PSM Makassar,Ahmad Junaidi,75,,normal,RSSSF
@@ -3724,7 +3724,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0034,Persipura Jayapura,Lessy,43,,normal,RSSSF
 2005-0034,Persipura Jayapura,Ian Kabes,78,,normal,RSSSF
 2005-0034,Persipura Jayapura,Eduard Ivakdalam,89,,normal,RSSSF
-2005-0035,Petrokimia Putra,Musa Isa Eroje,51,,normal,RSSSF
+2005-0035,Gresik United,Musa Isa Eroje,51,,normal,RSSSF
 2005-0035,Persela Lamongan,Oscar Aravena,46,,normal,RSSSF
 2005-0036,Persik Kediri,Harianto,19,,normal,RSSSF
 2005-0036,Persik Kediri,Aldo Jamud,30,,normal,RSSSF
@@ -3766,8 +3766,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0049,Persijap Jepara,Miro Baldo Bento,56,,normal,RSSSF
 2005-0049,Persik Kediri,Christian Gonzales,57,,normal,RSSSF
 2005-0050,Bontang,Camara Fode,90,,normal,RSSSF
-2005-0050,Petrokimia Putra,Adrian Colombo,63,,normal,RSSSF
-2005-0050,Petrokimia Putra,Wahyu Wahab,78,,normal,RSSSF
+2005-0050,Gresik United,Adrian Colombo,63,,normal,RSSSF
+2005-0050,Gresik United,Wahyu Wahab,78,,normal,RSSSF
 2005-0051,Persiba Balikpapan,Marcelo Braga,27,,normal,RSSSF
 2005-0051,Persiba Balikpapan,German Jesus,52,,normal,RSSSF
 2005-0051,Persiba Balikpapan,German Jesus,61,,normal,RSSSF
@@ -3818,9 +3818,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0075,PSM Makassar,Edi Musriza,29,,normal,RSSSF
 2005-0075,PSM Makassar,Ronald Fagundez,41,,normal,RSSSF
 2005-0076,Persipura Jayapura,Lenglolo,53,,normal,RSSSF
-2005-0077,Petrokimia Putra,Wahyu Wahab,12,,normal,RSSSF
-2005-0077,Petrokimia Putra,"Cristian ""Chico"" Olivares",43,,normal,RSSSF
-2005-0077,Petrokimia Putra,Jalaludin,83,,normal,RSSSF
+2005-0077,Gresik United,Wahyu Wahab,12,,normal,RSSSF
+2005-0077,Gresik United,"Cristian ""Chico"" Olivares",43,,normal,RSSSF
+2005-0077,Gresik United,Jalaludin,83,,normal,RSSSF
 2005-0077,Persema Malang,M.Kamri,90,,normal,RSSSF
 2005-0078,Persegi,Wayan Kartadnya,33,,normal,RSSSF
 2005-0078,Persegi,Andry Budianto,82,,normal,RSSSF
@@ -3835,7 +3835,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0081,Persela Lamongan,Kleber Dos Santos,75,,normal,RSSSF
 2005-0081,Persebaya Surabaya,Rahel Tuasalamony,21,,normal,RSSSF
 2005-0081,Persebaya Surabaya,Uston Nawawi,90,,normal,RSSSF
-2005-0082,Petrokimia Putra,Basuki,53,,normal,RSSSF
+2005-0082,Gresik United,Basuki,53,,normal,RSSSF
 2005-0082,Persik Kediri,Aldo Jamud,44,,normal,RSSSF
 2005-0083,Persegi,Nehemiah Salossa,90,2,normal,RSSSF
 2005-0084,Bontang,I Komang Mariawan,1,,normal,RSSSF
@@ -3877,21 +3877,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0099,Bontang,Camara Fode,80,,normal,RSSSF
 2005-0100,Pelita Jaya,Oliveira,33,,normal,RSSSF
 2005-0100,Pelita Jaya,Mignioni,47,,normal,RSSSF
-2005-0100,Petrokimia Putra,Adrian Colombo,8,,normal,RSSSF
-2005-0100,Petrokimia Putra,Yuthajak U,86,,normal,RSSSF
+2005-0100,Gresik United,Adrian Colombo,8,,normal,RSSSF
+2005-0100,Gresik United,Yuthajak U,86,,normal,RSSSF
 2005-0101,Persijap Jepara,Miro Baldo Bento,60,,normal,RSSSF
 2005-0101,Persegi,Alvin Kie,25,,normal,RSSSF
 2005-0102,PSM Makassar,Fernando,75,,normal,RSSSF
 2005-0103,Persijap Jepara,Arilson de Oliveira,12,,normal,RSSSF
 2005-0103,Persijap Jepara,Evaldo Silva,70,,normal,RSSSF
-2005-0103,Petrokimia Putra,Adrian Colombo,70,,normal,RSSSF
+2005-0103,Gresik United,Adrian Colombo,70,,normal,RSSSF
 2005-0104,Pelita Jaya,Purwanto,81,,normal,RSSSF
 2005-0105,PSM Makassar,Junior Lima,53,,normal,RSSSF
 2005-0107,Persipura Jayapura,Boaz Salossa,29,,normal,RSSSF
 2005-0107,Persipura Jayapura,Eduard Ivakdalam,43,,normal,RSSSF
 2005-0107,Persipura Jayapura,Victor Sergio,56,,normal,RSSSF
-2005-0108,Petrokimia Putra,Yutthachak Uraphom,32,,normal,RSSSF
-2005-0108,Petrokimia Putra,Jose Carlos Da Silva,84,,normal,RSSSF
+2005-0108,Gresik United,Yutthachak Uraphom,32,,normal,RSSSF
+2005-0108,Gresik United,Jose Carlos Da Silva,84,,normal,RSSSF
 2005-0109,Persegi,Alvin Kie,18,,normal,RSSSF
 2005-0109,Persegi,Alvin Kie,22,,normal,RSSSF
 2005-0109,Persegi,Javier Rocha,79,,penalti,RSSSF
@@ -3910,7 +3910,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0115,Persema Malang,Paolo Vivar,49,,penalti,RSSSF
 2005-0115,PSM Makassar,Abanda Herman,37,,normal,RSSSF
 2005-0115,PSM Makassar,Osvaldo Moreno,54,,normal,RSSSF
-2005-0116,Petrokimia Putra,"Wahyu ""Zidane"" Wahab",64,,normal,RSSSF
+2005-0116,Gresik United,"Wahyu ""Zidane"" Wahab",64,,normal,RSSSF
 2005-0117,Persiba Balikpapan,Yopie Rayar,10,,normal,RSSSF
 2005-0117,Persiba Balikpapan,Sebastian Emilio Balbi,55,,normal,RSSSF
 2005-0118,Persik Kediri,Christian Gonzales,36,,normal,RSSSF
@@ -3923,8 +3923,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0122,PSM Makassar,Junior Lima,52,,normal,RSSSF
 2005-0122,PSM Makassar,Syamsul Chaeruddin,58,,normal,RSSSF
 2005-0122,PSM Makassar,Osvaldo Moreno,89,,normal,RSSSF
-2005-0122,Petrokimia Putra,Yuthachak Usaphrom,36,,normal,RSSSF
-2005-0122,Petrokimia Putra,Ridwansyah,79,,normal,RSSSF
+2005-0122,Gresik United,Yuthachak Usaphrom,36,,normal,RSSSF
+2005-0122,Gresik United,Ridwansyah,79,,normal,RSSSF
 2005-0123,Persela Lamongan,Kleber Santos,80,,normal,RSSSF
 2005-0123,Persegi,Fachrudin,35,,normal,RSSSF
 2005-0124,Persik Kediri,Christian Gonzales,11,,normal,RSSSF
@@ -3971,7 +3971,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0145,Persegi,Javier Roca,79,,normal,RSSSF
 2005-0145,Persegi,Kono,58,,normal,RSSSF
 2005-0145,Persiba Balikpapan,Marcelo Braga,41,,normal,RSSSF
-2005-0146,Petrokimia Putra,Jose Carlos da Silva,18,,normal,RSSSF
+2005-0146,Gresik United,Jose Carlos da Silva,18,,normal,RSSSF
 2005-0146,Bontang,Mansyur,54,,normal,RSSSF
 2005-0147,Persik Kediri,Cristiano de Oliviera,44,,normal,RSSSF
 2005-0147,Persik Kediri,Christian Gonzales,62,,penalti,RSSSF
@@ -3986,8 +3986,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0153,Persela Lamongan,Frederico Jose Freitas de Assis,77,,normal,RSSSF
 2005-0153,PSM Makassar,Irsyad Aras,73,,normal,RSSSF
 2005-0154,Persijap Jepara,Paitoon Thiabma,86,,normal,RSSSF
-2005-0155,Petrokimia Putra,Jose Carlos,33,,normal,RSSSF
-2005-0155,Petrokimia Putra,Christian Olivares,43,,normal,RSSSF
+2005-0155,Gresik United,Jose Carlos,33,,normal,RSSSF
+2005-0155,Gresik United,Christian Olivares,43,,normal,RSSSF
 2005-0155,Persipura Jayapura,Korinus Fingkrew,5,,normal,RSSSF
 2005-0156,Persegi,Ariel Lencinas,37,,normal,RSSSF
 2005-0157,Persmin Minahasa,Jorge Toledo,61,,normal,RSSSF
@@ -4005,7 +4005,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0160,Persibom Bolaang Mongondow,Julio Capreta,53,,normal,RSSSF
 2005-0161,Persegi,Fachrudin,4,,normal,RSSSF
 2005-0161,Persegi,Basri Badusalam,47,,normal,RSSSF
-2005-0161,Petrokimia Putra,Yuthachak,17,,normal,RSSSF
+2005-0161,Gresik United,Yuthachak,17,,normal,RSSSF
 2005-0162,Persiba Balikpapan,Bima Sakti,39,,normal,RSSSF
 2005-0162,Persiba Balikpapan,Marcello Braga,71,,normal,RSSSF
 2005-0162,Persiba Balikpapan,Martin Sarandon,74,,normal,RSSSF
@@ -4034,7 +4034,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0174,Persema Malang,Paolo Vivar,42,,penalti,RSSSF
 2005-0174,Persema Malang,Raul Reyes,56,,normal,RSSSF
 2005-0174,Persema Malang,Dodit Fitrio,73,,normal,RSSSF
-2005-0174,Petrokimia Putra,Adrian Colombo,79,,normal,RSSSF
+2005-0174,Gresik United,Adrian Colombo,79,,normal,RSSSF
 2005-0175,Persema Malang,Dodit Fitrio,29,,normal,RSSSF
 2005-0176,Persebaya Surabaya,Leonardo Gutierrez,53,,normal,RSSSF
 2005-0176,Persebaya Surabaya,Michel Adolfo,58,,normal,RSSSF

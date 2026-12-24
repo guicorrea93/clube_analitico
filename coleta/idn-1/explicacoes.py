@@ -71,7 +71,7 @@ TABELA_RSSSF: dict = {
                "28/10/1979 e em 20/01/1980) e outros cinco jogos, com o mando trocado; fica o mando da matriz de resultados "
                "da Wikipédia, que bate com a RSSSF nos 169 placares",
     "1990/92": "cinco pares com os dois jogos no mesmo mando na lista da RSSSF (BPD Jateng x Mataram Putra, Bentoel Galatama x "
-               "Petrokimia Putra, Bontang x Petrokimia Putra, Deltras x Mitra Kukar, Gajah Mungkur Muria Tama x Arseto): um "
+               "Gresik United, Bontang x Gresik United, Deltras x Mitra Kukar, Gajah Mungkur Muria Tama x Arseto): um "
                "deles deve ter o mando trocado ou ter sido em campo neutro; sem outra fonte, ficam como na RSSSF (a tabela "
                "fecha com os jogos); o Barito Putra joga duas vezes em 24/02/1991 (Pelita Jaya 0-0 e Bandung Raya 0-1): uma "
                "das datas está errada, sem fonte que diga qual",

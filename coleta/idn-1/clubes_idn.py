@@ -38,18 +38,37 @@ nome ou a fundação antiga é o mesmo clube (1):
   PS TNI (2015) = PS TIRA (Bantul, 2018) = TIRA-Persikabo (Bogor, 2019, a fusão com o Persikabo de 1973, que manteve a
   vaga e o clube do PS TIRA) = Persikabo 1973 (2020); Gresik United = Persegres Gresik United (2016-2017); Persepam Madura
   Utama = Persepam Madura United (2013-2014);
+- fusão que continua um clube (regra 4): Gresik United = Petrokimia Putra (Gresik, 20/05/1988; "Petrokimia (Gresik)" em
+  2005, o campeão de 2002): em dezembro de 2005 o Petrokimia "meleburkan diri dengan Persegres Gresik menjadi ... Gresik
+  United" (a id, "PS Petrokimia Putra Gresik"; a liga, ligaindonesia.com de 22/11/2005, "Petrokimia-Persegres Merger",
+  web.archive.org/web/20141204190651/...), e o Gresik United assume a história do Petrokimia: a id "Gresik United FC"
+  diz "founded 20 Mei 1988 sebagai Petrokimia Gresik" e começa a história no Petrokimia, com o título de 2002; a en,
+  "The club was founded as Petrokimia Putra Gresik, which was established on 20 May 1988", conta em Honours "Liga
+  Indonesia Premier Division Champions (1): 2002"; o apelido "Kebo Giras" é o do Petrokimia. A frase "established to
+  replace" os dois e o infobox da en com "2005" ficam como contraponto; a RSSSF conta os dois à parte (decisão do
+  Guilherme de 24/12/2026). O Persegres Gresik continua à parte (o Gresik United não assume a história dele);
 - outro clube (compra de vaga ou de franquia, refundação): Krama Yudha Tiga Berlian ≠ Yanita Utama (RSSSF: "replaced
   champions Yanita Utama, who had been dissolved"); Sriwijaya (Palembang, fundado em 23/10/2004, quando o governo de
-  Sumatra do Sul comprou o Persijatim Solo) ≠ Persijatim (a confirmar: o artigo do Sriwijaya diz "historically founded in
-  1976 as Persijatim"); Bali United (fundado em 14/02/2015, com a compra do Putra Samarinda e a mudança para Gianyar) ≠
-  Putra Samarinda (a confirmar); Madura United (2016, com a compra do Persipasi Bandung Raya e a mudança para Pamekasan:
-  "the current form of the club was established on 10 January 2016") ≠ Pelita Jaya (a confirmar); Borneo Samarinda
+  Sumatra do Sul comprou o Persijatim Solo) ≠ Persijatim (o artigo do Sriwijaya diz "historically founded in 1976 as
+  Persijatim"; conferido em 24/12/2026: a en, "founded on 23 October 2004 ... after the Government of South Sumatra ...
+  bought the debt-ridden Persijatim Solo FC", e a id, "dibeli oleh Pemerintah Provinsi Sumatera Selatan dan diganti
+  namanya": dono novo, cidade nova e fundação nova, regra 2); Bali United (fundado em 14/02/2015, com a compra do Putra
+  Samarinda e a mudança para Gianyar) ≠ Putra Samarinda (conferido em 24/12/2026: a en, "established on 14 February 2015
+  following the acquisition of Putra Samarinda", "sold the club to businessman Pieter Tanuri", e a id, "diambil alih"
+  com a empresa nova PT Bali Bintang Sejahtera: dono, empresa e cidade novos, regra 2); Madura United (2016, com a
+  compra do Persipasi Bandung Raya e a mudança para Pamekasan: "the current form of the club was established on 10
+  January 2016") ≠ Pelita Jaya (conferido em 24/12/2026: a id diz que em 10/01/2016 o dono do Persipasi Bandung Raya
+  "menjual lisensi klubnya" (vendeu a licença do clube) a Achsanul Qosasi: compra de vaga, regra 2; o artigo en conta
+  os 3 títulos da Galatama do Pelita no Madura, a linhagem que o clube reivindica); Borneo Samarinda
   (Pusamania Borneo, 2014, com a vaga comprada do Perseba Bangkalan) ≠ Putra Samarinda; Bhayangkara (a facção que comprou
   o Persikubar em 2010 e jogou a ISL de 2014 e 2015 como "Persebaya"; Bonek FC, Surabaya United, Bhayangkara Surabaya
   United em 2016) ≠ Persebaya Surabaya (o de 1927, reconhecido pela PSSI em 2017); Persikabo 1973 (o PS TNI comprou o
-  Persiram Raja Ampat em 2016) ≠ Persiram Raja Ampat; Persikabo Bogor (o de 1973, até 2007 na 1ª divisão) ≠ Persikabo
-  1973; Gresik United (fundado em 02/12/2005 pela fusão do Petrokimia Putra com o Persegres, "established to replace"
-  os dois) ≠ Petrokimia Putra ≠ Persegres Gresik (a confirmar); Persiba Bantul ≠ Persiba Balikpapan.
+  Persiram Raja Ampat em 2016; conferido em 24/12/2026: a id, "guna mendapatkan lisensi klub sepak bola profesional,
+  klub PS TNI secara resmi mengakuisisi Persiram Raja Ampat" (para ter a licença profissional, o PS TNI, fundado em
+  2015, comprou o Persiram), e a en, "acquired Persiram Raja Ampat ... for a cost of 17 billion rupiah": compra de
+  vaga, regra 2) ≠ Persiram Raja Ampat; Persikabo Bogor (o de 1973, até 2007 na 1ª divisão) ≠ Persikabo
+  1973; Gresik United (a fusão de 2005 do Petrokimia Putra com o Persegres, que continua o Petrokimia) ≠ Persegres
+  Gresik; Persiba Bantul ≠ Persiba Balikpapan.
 """
 from __future__ import annotations
 
@@ -91,7 +110,6 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Pusri": ("Palembang", "Sumatra do Sul", "IDN"),
     "Lampung Putra": ("Bandar Lampung", "Lampung", "IDN"),
     "Bandung Raya": ("Bandung", "Java Ocidental", "IDN"),
-    "Petrokimia Putra": ("Gresik", "Java Oriental", "IDN"),
     "Bontang": ("Bontang", "Kalimantan Oriental", "IDN"),
     "BPD Jateng": ("Semarang", "Java Central", "IDN"),
     "Barito Putera": ("Banjarmasin", "Kalimantan do Sul", "IDN"),
@@ -202,7 +220,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^pusri( palembang)?$", "Pusri"),
     (r"^lampung putra$", "Lampung Putra"),
     (r"^(mastrans )?bandung raya$", "Bandung Raya"),
-    (r"^petrokimia( p| putra( putra)?)?$", "Petrokimia Putra"),
+    (r"^petrokimia( p| putra( putra)?)?$", "Gresik United"),   # a fusão de 2005 continua o Petrokimia (24/12/2026)
     (r"^(pkt( bontang)*|pupuk kaltim|pupuk k|bontang( pkt)?)$", "Bontang"),
     (r"^(b ?p ?d jateng|bpd jawa tengah)$", "BPD Jateng"),
     (r"^((ps )?barito( p| putra| putera)?)$", "Barito Putera"),

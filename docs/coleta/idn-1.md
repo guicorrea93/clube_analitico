@@ -8,7 +8,7 @@ Indonesia (13, de 1994/95 a 2007), a Indonesia Super League (7, de 2008/09 a 201
 (edição não oficial, `oficial` = "não", sem contar título, como a D-53 B do Japão) e a Liga 1, Super League desde 2025/26
 (9, de 2017 a 2025/26). 2011/12: vale a ISL (Sriwijaya, como a RSSSF); a LPI (Semen Padang campeão) fica só na
 observação. Sem campeão: 1997/98 (interrompida em 25/05/1998), 2015 (abandonada) e 2020 (anulada), com a tabela da parada.
-Campeão e vice: a lista da RSSSF. Títulos (sem 2016): Persib Bandung 5, Persipura Jayapura 4, Mitra Kukar 3, Pelita Jaya 3, Yanita Utama 2, Krama Yudha Tiga Berlian 2, Arema 2, Persebaya Surabaya 2, PSM Makassar 2, Persija Jakarta 2, Persik Kediri 2, Sriwijaya 2, Bali United 2, Warna Agung 1, Arseto 1, Bandung Raya 1, PSIS Semarang 1, Petrokimia Putra 1, Bhayangkara 1.
+Campeão e vice: a lista da RSSSF. Títulos (sem 2016): Persib Bandung 5, Persipura Jayapura 4, Mitra Kukar 3, Pelita Jaya 3, Yanita Utama 2, Krama Yudha Tiga Berlian 2, Arema 2, Persebaya Surabaya 2, PSM Makassar 2, Persija Jakarta 2, Persik Kediri 2, Sriwijaya 2, Bali United 2, Warna Agung 1, Arseto 1, Bandung Raya 1, PSIS Semarang 1, Gresik United 1, Bhayangkara 1.
 
 **Fora do pacote:** a Perserikatan amadora (1951 a 1993/94, das seleções das cidades, que corria ao lado da Galatama), a LPI
 rebelde (2011, 2011/12 e 2013), a Piala Liga, as copas, a 2ª divisão e as repescagens; 2026/27 (em andamento).
@@ -21,7 +21,7 @@ Cahaya Kita; 2010/11 e 2011/12 só com a tabela; várias Galatamas só com a tab
 2008/09 em diante, a matriz de resultados; os artigos dos clubes, em `data/coleta/idn-1/wikipedia/clubes/`, e os da
 Wikipédia em indonésio para três clubes da Galatama).
 
-**Clubes:** 102, todos da Indonésia. Nome do artigo do clube na Wikipédia em inglês, sem "F.C." e sem o patrocinador
+**Clubes:** 101, todos da Indonésia. Nome do artigo do clube na Wikipédia em inglês, sem "F.C." e sem o patrocinador
 ("Persib Bandung", "PSM Makassar", "Arema", "Bali United"); os da Galatama como a RSSSF. Identidade pela regra D-29 a,
 pelos artigos dos clubes e pelas notas da RSSSF, conferida casando as tabelas da RSSSF com as da Wikipédia pelos números
 (motivos no `coleta/idn-1/clubes_idn.py`): mudança de cidade, o mesmo clube: Mitra Kukar = NIAC Mitra (Surabaya) = Mitra
@@ -30,10 +30,11 @@ Utama; Deltras = Gelora Dewata; Pelita Jaya = Pelita Bakrie = Pelita Solo = Peli
 Persijatim = Jakarta FC = Persijatim Solo FC; Badak Lampung = Perseru Serui; Bhayangkara (Surabaya, Bekasi, Jakarta,
 Bandar Lampung); troca de nome: Bontang = Pupuk Kaltim; Putra Samarinda = Putra Mahakam = Persisam Putra; Arema = Arema
 Indonesia = Arema Cronus; Persikabo 1973 = PS TNI = PS TIRA = TIRA-Persikabo; outro clube: Sriwijaya ≠ Persijatim, Bali
-United ≠ Putra Samarinda, Madura United ≠ Pelita Jaya (a compra seguida de nome e fundação novos; a confirmar); Borneo
+United ≠ Putra Samarinda, Madura United ≠ Pelita Jaya (a compra seguida de nome e fundação novos; conferido em 24/12/2026); Borneo
 Samarinda; Bhayangkara ≠ Persebaya Surabaya (a ISL de 2014 e 2015 chama o Bhayangkara de "Persebaya"); Persikabo 1973 ≠
-Persiram Raja Ampat ≠ Persikabo Bogor; Krama Yudha Tiga Berlian ≠ Yanita Utama; Gresik United ≠ Petrokimia Putra ≠
-Persegres Gresik; Persiba Bantul ≠ Persiba Balikpapan.
+Persiram Raja Ampat ≠ Persikabo Bogor; Krama Yudha Tiga Berlian ≠ Yanita Utama; fusão: Gresik United = Petrokimia
+Putra (a fusão de 2005 com o Persegres continua o Petrokimia, o campeão de 2002: o clube conta a fundação de 1988 e o
+título; decisão do Guilherme de 24/12/2026) ≠ Persegres Gresik; Persiba Bantul ≠ Persiba Balikpapan.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem o resultado mantido fica de fora (o
 complemento, "[remaining 35']", entra com o placar final); anulado fica de fora. Temporadas de tabela única: os jogos da
@@ -69,14 +70,14 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 | 1990/92 | 20 | 361 | 681 | 588 | RSSSF | Arseto | Bontang |
 | 1992/93 | 17 | 0 | 0 | 0 | nenhuma | Arema | Bontang |
 | 1993/94 | 17 | 7 | 10 | 6 | RSSSF | Pelita Jaya | Deltras |
-| 1994/95 | 34 | 558 | 1416 | 1 | RSSSF | Persib Bandung | Petrokimia Putra |
+| 1994/95 | 34 | 558 | 1416 | 1 | RSSSF | Persib Bandung | Gresik United |
 | 1995/96 | 31 | 21 | 54 | 2 | RSSSF | Bandung Raya | PSM Makassar |
 | 1996/97 | 33 | 21 | 66 | 4 | RSSSF | Persebaya Surabaya | Bandung Raya |
 | 1997/98 | 31 | 0 | 0 | 0 | RSSSF | — | — |
 | 1998/99 | 28 | 153 | 364 | 3 | RSSSF | PSIS Semarang | Persebaya Surabaya |
 | 1999/00 | 28 | 379 | 909 | 5 | RSSSF | PSM Makassar | Bontang |
 | 2001 | 28 | 366 | 870 | 823 | RSSSF | Persija Jakarta | PSM Makassar |
-| 2002 | 24 | 278 | 721 | 686 | RSSSF | Petrokimia Putra | Persita Tangerang |
+| 2002 | 24 | 278 | 721 | 686 | RSSSF | Gresik United | Persita Tangerang |
 | 2003 | 20 | 380 | 993 | 837 | RSSSF | Persik Kediri | PSM Makassar |
 | 2004 | 18 | 306 | 713 | 693 | RSSSF | Persebaya Surabaya | PSM Makassar |
 | 2005 | 28 | 377 | 882 | 846 | RSSSF | Persipura Jayapura | Persija Jakarta |
@@ -178,7 +179,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - Formato: pontos corridos, 20 clubes.
 - Jogos: RSSSF.
 - de 11/11/1990 a fevereiro de 1992; o Krama Yudha Tiga Berlian foi suspenso por três anos em 27/06/1991 e dissolvido em 08/07/1991, depois de 19 jogos (fica na tabela com eles).
-- cinco pares com os dois jogos no mesmo mando na lista da RSSSF (BPD Jateng x Mataram Putra, Bentoel Galatama x Petrokimia Putra, Bontang x Petrokimia Putra, Deltras x Mitra Kukar, Gajah Mungkur Muria Tama x Arseto): um deles deve ter o mando trocado ou ter sido em campo neutro; sem outra fonte, ficam como na RSSSF (a tabela fecha com os jogos); o Barito Putra joga duas vezes em 24/02/1991 (Pelita Jaya 0-0 e Bandung Raya 0-1): uma das datas está errada, sem fonte que diga qual.
+- cinco pares com os dois jogos no mesmo mando na lista da RSSSF (BPD Jateng x Mataram Putra, Bentoel Galatama x Gresik United, Bontang x Gresik United, Deltras x Mitra Kukar, Gajah Mungkur Muria Tama x Arseto): um deles deve ter o mando trocado ou ter sido em campo neutro; sem outra fonte, ficam como na RSSSF (a tabela fecha com os jogos); o Barito Putra joga duas vezes em 24/02/1991 (Pelita Jaya 0-0 e Bandung Raya 0-1): uma das datas está errada, sem fonte que diga qual.
 
 ### 1992/93
 
@@ -273,7 +274,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - Bontang: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Tabelas dos grupos x Wikipédia: 4 tabela(s) conferida(s), 0 linha(s) diferente(s).
-- Diferenças: tabela, Primeira fase Grupo Oeste, Persijatim: RSSSF {'jogos': 26, 'vitorias': 14, 'empates': 4, 'derrotas': 8, 'gols_pro': 49, 'gols_contra': 27}, jogos {'jogos': 26, 'vitorias': 14, 'empates': 4, 'derrotas': 8, 'gols_pro': 49, 'gols_contra': 28}; tabela, Primeira fase Grupo Oeste, PSPS Pekanbaru: RSSSF {'jogos': 26, 'vitorias': 13, 'empates': 6, 'derrotas': 7, 'gols_pro': 41, 'gols_contra': 36}, jogos {'jogos': 26, 'vitorias': 13, 'empates': 6, 'derrotas': 7, 'gols_pro': 40, 'gols_contra': 36}; tabela, Primeira fase Grupo Oeste, Semen Padang: RSSSF {'jogos': 26, 'vitorias': 11, 'empates': 11, 'derrotas': 4, 'gols_pro': 38, 'gols_contra': 20}, jogos {'jogos': 26, 'vitorias': 11, 'empates': 11, 'derrotas': 4, 'gols_pro': 38, 'gols_contra': 19}; tabela, Primeira fase Grupo Oeste, Persiraja Banda Aceh: RSSSF {'jogos': 26, 'vitorias': 12, 'empates': 2, 'derrotas': 12, 'gols_pro': 31, 'gols_contra': 33}, jogos {'jogos': 26, 'vitorias': 12, 'empates': 2, 'derrotas': 12, 'gols_pro': 32, 'gols_contra': 32}; tabela, Primeira fase Grupo Oeste, Medan Jaya: RSSSF {'jogos': 26, 'vitorias': 4, 'empates': 4, 'derrotas': 18, 'gols_pro': 19, 'gols_contra': 59}, jogos {'jogos': 26, 'vitorias': 4, 'empates': 4, 'derrotas': 18, 'gols_pro': 19, 'gols_contra': 60}; tabela, Primeira fase Grupo Leste, Pelita Jaya: RSSSF {'jogos': 26, 'vitorias': 12, 'empates': 9, 'derrotas': 5, 'gols_pro': 31, 'gols_contra': 18}, jogos {'jogos': 26, 'vitorias': 12, 'empates': 9, 'derrotas': 5, 'gols_pro': 30, 'gols_contra': 17}; tabela, Primeira fase Grupo Leste, Persipura Jayapura: RSSSF {'jogos': 26, 'vitorias': 11, 'empates': 7, 'derrotas': 8, 'gols_pro': 37, 'gols_contra': 24}, jogos {'jogos': 26, 'vitorias': 11, 'empates': 7, 'derrotas': 8, 'gols_pro': 37, 'gols_contra': 26}; tabela, Primeira fase Grupo Leste, Barito Putera: RSSSF {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 22, 'gols_contra': 35}, jogos {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 22, 'gols_contra': 34}; tabela, Primeira fase Grupo Leste, Petrokimia Putra: RSSSF {'jogos': 26, 'vitorias': 8, 'empates': 7, 'derrotas': 11, 'gols_pro': 27, 'gols_contra': 38}, jogos {'jogos': 26, 'vitorias': 8, 'empates': 7, 'derrotas': 11, 'gols_pro': 26, 'gols_contra': 37}; tabela, Primeira fase Grupo Leste, Putra Samarinda: RSSSF {'jogos': 26, 'vitorias': 8, 'empates': 4, 'derrotas': 14, 'gols_pro': 28, 'gols_contra': 42}, jogos {'jogos': 26, 'vitorias': 8, 'empates': 4, 'derrotas': 14, 'gols_pro': 29, 'gols_contra': 42}.
+- Diferenças: tabela, Primeira fase Grupo Oeste, Persijatim: RSSSF {'jogos': 26, 'vitorias': 14, 'empates': 4, 'derrotas': 8, 'gols_pro': 49, 'gols_contra': 27}, jogos {'jogos': 26, 'vitorias': 14, 'empates': 4, 'derrotas': 8, 'gols_pro': 49, 'gols_contra': 28}; tabela, Primeira fase Grupo Oeste, PSPS Pekanbaru: RSSSF {'jogos': 26, 'vitorias': 13, 'empates': 6, 'derrotas': 7, 'gols_pro': 41, 'gols_contra': 36}, jogos {'jogos': 26, 'vitorias': 13, 'empates': 6, 'derrotas': 7, 'gols_pro': 40, 'gols_contra': 36}; tabela, Primeira fase Grupo Oeste, Semen Padang: RSSSF {'jogos': 26, 'vitorias': 11, 'empates': 11, 'derrotas': 4, 'gols_pro': 38, 'gols_contra': 20}, jogos {'jogos': 26, 'vitorias': 11, 'empates': 11, 'derrotas': 4, 'gols_pro': 38, 'gols_contra': 19}; tabela, Primeira fase Grupo Oeste, Persiraja Banda Aceh: RSSSF {'jogos': 26, 'vitorias': 12, 'empates': 2, 'derrotas': 12, 'gols_pro': 31, 'gols_contra': 33}, jogos {'jogos': 26, 'vitorias': 12, 'empates': 2, 'derrotas': 12, 'gols_pro': 32, 'gols_contra': 32}; tabela, Primeira fase Grupo Oeste, Medan Jaya: RSSSF {'jogos': 26, 'vitorias': 4, 'empates': 4, 'derrotas': 18, 'gols_pro': 19, 'gols_contra': 59}, jogos {'jogos': 26, 'vitorias': 4, 'empates': 4, 'derrotas': 18, 'gols_pro': 19, 'gols_contra': 60}; tabela, Primeira fase Grupo Leste, Pelita Jaya: RSSSF {'jogos': 26, 'vitorias': 12, 'empates': 9, 'derrotas': 5, 'gols_pro': 31, 'gols_contra': 18}, jogos {'jogos': 26, 'vitorias': 12, 'empates': 9, 'derrotas': 5, 'gols_pro': 30, 'gols_contra': 17}; tabela, Primeira fase Grupo Leste, Persipura Jayapura: RSSSF {'jogos': 26, 'vitorias': 11, 'empates': 7, 'derrotas': 8, 'gols_pro': 37, 'gols_contra': 24}, jogos {'jogos': 26, 'vitorias': 11, 'empates': 7, 'derrotas': 8, 'gols_pro': 37, 'gols_contra': 26}; tabela, Primeira fase Grupo Leste, Barito Putera: RSSSF {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 22, 'gols_contra': 35}, jogos {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 22, 'gols_contra': 34}; tabela, Primeira fase Grupo Leste, Gresik United: RSSSF {'jogos': 26, 'vitorias': 8, 'empates': 7, 'derrotas': 11, 'gols_pro': 27, 'gols_contra': 38}, jogos {'jogos': 26, 'vitorias': 8, 'empates': 7, 'derrotas': 11, 'gols_pro': 26, 'gols_contra': 37}; tabela, Primeira fase Grupo Leste, Putra Samarinda: RSSSF {'jogos': 26, 'vitorias': 8, 'empates': 4, 'derrotas': 14, 'gols_pro': 28, 'gols_contra': 42}, jogos {'jogos': 26, 'vitorias': 8, 'empates': 4, 'derrotas': 14, 'gols_pro': 29, 'gols_contra': 42}.
 - Artilheiro: Bambang Pamungkas (Persija Jakarta), 24.
 
 ### 2001
