@@ -7,7 +7,8 @@ temporada é a da lista de campeões da RSSSF ("2003", "1997/98"). Cópia adapta
   gols ("awarded 0-0 win to X"; "+:-" na tabela de confrontos) fica sem placar, com o vencedor;
 - rsssf_tabelas(tp): a tabela final da liga (a de mais jogos da página; a "Table before winter break" tem menos), com as
   notas entre colchetes tiradas da observação;
-- ogol(tp): jogos do calendário do ogol (de 2012 em diante; só a liga; sem os sem placar);
+- ogol(tp): jogos do calendário do ogol (de 2012 em diante; só a liga; sem os sem placar), sem a hora (a do ogol
+  é a de Brasília e não há fonte da hora local para conferir);
 - wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
 """
 from __future__ import annotations
@@ -213,8 +214,12 @@ def ogol(tp: str) -> list[dict]:
         if not FASE_OGOL.match(o.get("fase") or "") or o.get("gols_mandante") is None:
             continue
         m, v = (OGOL_CORRIGE.get((tp, n), {}).get("clube") or _c(n, tp) for n in (o["mandante"], o["visitante"]))
+        # Sem a hora do ogol (24/12/2026, como a uzb-1, UZB1-020): ela é a de Brasília, não a local, e não há fonte da
+        # hora local para conferir a conversão. O transfermarkt não tem a liga; o Soccerway de 2012 só tem a hora-padrão
+        # (15:00 na Europa Central nos 144 jogos) e bate com a conversão em 13 dos 32 jogos com hora. Volta quando houver
+        # fonte com a hora local conferida.
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"],
-                           o["data"], "ogol", f"ogol:{o['id']}", hora=o.get("hora"), rodada=o.get("rodada"),
+                           o["data"], "ogol", f"ogol:{o['id']}", hora=None, rodada=o.get("rodada"),
                            secao=o.get("fase")))
     return saida
 
