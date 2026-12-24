@@ -1,0 +1,53 @@
+kir-1: 431 -> 433 jogos; mudanças por campo: {'observacao': 11, 'novo': 21, 'resultado_especial': 4, 'fase': 1, 'data': 1, 'gols_mandante': 3, 'gols_visitante': 3, 'sumiu': 19}
+  NOVO ('2006', 'Betio Town Council', 'Teraina') Fase de grupos 2006-08-31 26-4  | 
+  resultado_especial: ('2006', 'Makin', 'Nikunau') 2006-08-31 | 'awd' -> 'wo'
+  fase: ('2006', 'Makin', 'Nikunau') 2006-09-02 | 'Fase de grupos' -> 'Desempate (jogo repetido)'
+  NOVO ('2006', 'Tarawa Urban Council', 'Tabiteuea South') Fase de grupos 2006-08-31 19-2  | 
+  resultado_especial: ('2006', 'Tarawa Urban Council 2', 'Butaritari') 2006-09-08 | 'wo' -> 'vit_m'
+  data: ('2013', 'Betio Town Council', 'Arorae') 2013-10-03 | '2013-10-03' -> ''
+  resultado_especial: ('2013', 'Betio Town Council', 'Arorae') 2013-10-03 | 'wo' -> 'vit_m'
+  resultado_especial: ('2017', 'Abemama', 'Butaritari') 2017-09-09 | 'awd' -> 'wo'
+  gols_mandante: ('2023', 'Maiana', 'Kiritimati') 2023-11-11 | '' -> '3'
+  gols_visitante: ('2023', 'Maiana', 'Kiritimati') 2023-11-11 | '' -> '0'
+  SUMIU ('2025', 'Bikenibeu Boys', 'Tarawa Urban Council') Fase de grupos 2025-10-14 1-1 
+  NOVO ('2025', 'Bikenibeu Boys', 'Teinainano Urban Council FC') Fase de grupos 2025-10-14 1-1  | 
+  SUMIU ('2025', 'DJ Joren Trading', 'Tarawa Urban Council') Fase de grupos 2025-10-15 1-0 
+  NOVO ('2025', 'DJ Joren Trading', 'Teinainano Urban Council FC') Fase de grupos 2025-10-15 1-0  | 
+  SUMIU ('2025', 'Development of Kiribati', 'Tarawa Urban Council') Fase de grupos 2025-10-21 1-1 
+  NOVO ('2025', 'Development of Kiribati', 'Teinainano Urban Council FC') Fase de grupos 2025-10-21 1-1  | 
+  SUMIU ('2025', 'Kawai ae Boou', 'Marakei') Fase de grupos 2025-10-17 3-4 
+  NOVO ('2025', 'Kawai ae Boou', 'Marakei FC') Fase de grupos 2025-10-17 3-4  | 
+  gols_mandante: ('2025', 'Kawai ae Boou', 'Tarawaitea') 2025-10-22 | '' -> '2'
+  gols_visitante: ('2025', 'Kawai ae Boou', 'Tarawaitea') 2025-10-22 | '' -> '0'
+  SUMIU ('2025', 'Keangini Makin', 'Nonouti') Fase de grupos 2025-10-11 1-1 
+  NOVO ('2025', 'Keangini Makin', 'Nonouti FC') Fase de grupos 2025-10-11 1-1  | 
+  SUMIU ('2025', 'Liema', 'Nonouti') Fase de grupos 2025-10-14 2-1 
+  NOVO ('2025', 'Liema', 'Nonouti FC') Fase de grupos 2025-10-14 2-1  | 
+  SUMIU ('2025', 'M&A Enterprise', 'Tarawa Urban Council') Fase de grupos 2025-10-25 0-9 
+  NOVO ('2025', 'M&A Enterprise', 'Teinainano Urban Council FC') Fase de grupos 2025-10-25 0-9  | 
+  SUMIU ('2025', 'Marakei', 'SB Rainbow') Fase de grupos 2025-10-21 0-3 
+  SUMIU ('2025', 'Marakei', 'St. Rabaere') Fase de grupos 2025-10-13 2-2 
+  SUMIU ('2025', 'Marakei', 'Tarawaitea') Fase de grupos 2025-10-14 6-0 
+  SUMIU ('2025', 'Marakei', 'Tekinati II') Fase de grupos 2025-10-23 1-1 
+  NOVO ('2025', 'Marakei FC', 'SB Rainbow') Fase de grupos 2025-10-21 0-3  | 
+  NOVO ('2025', 'Marakei FC', 'St. Rabaere') Fase de grupos 2025-10-13 2-2  | 
+  NOVO ('2025', 'Marakei FC', 'Tarawaitea') Fase de grupos 2025-10-14 6-0  | 
+  NOVO ('2025', 'Marakei FC', 'Tekinati II') Fase de grupos 2025-10-23 1-1  | 
+  SUMIU ('2025', 'Nemat', 'Tarawa Urban Council') Fase de grupos 2025-10-18 4-1 
+  NOVO ('2025', 'Nemat', 'Teinainano Urban Council FC') Fase de grupos 2025-10-18 4-1  | 
+  SUMIU ('2025', 'Nonouti', 'Nooto') Fase de grupos 2025-10-16 4-1 
+  SUMIU ('2025', 'Nonouti', 'SB II') Fase de grupos 2025-10-18 2-0 
+  SUMIU ('2025', 'Nonouti', 'St. Rabaere') Oitavas de final 2025-10-28 2-1 
+  NOVO ('2025', 'Nonouti FC', 'Nooto') Fase de grupos 2025-10-16 4-1  | 
+  NOVO ('2025', 'Nonouti FC', 'SB II') Fase de grupos 2025-10-18 2-0  | 
+  NOVO ('2025', 'Nonouti FC', 'St. Rabaere') Oitavas de final 2025-10-28 2-1  | 
+  gols_mandante: ('2025', 'Nooto', 'SB II') 2025-10-24 | '' -> '0'
+  gols_visitante: ('2025', 'Nooto', 'SB II') 2025-10-24 | '' -> '2'
+  SUMIU ('2025', 'Tekinati I', 'Nonouti') Quartas de final 2025-10-30 3-0 
+  NOVO ('2025', 'Tekinati I', 'Nonouti FC') Quartas de final 2025-10-30 3-0  | 
+  SUMIU ('2025', 'Tekinati I', 'Tarawa Urban Council') Fase de grupos 2025-10-22 4-1 
+  NOVO ('2025', 'Tekinati I', 'Teinainano Urban Council FC') Fase de grupos 2025-10-22 4-1  | 
+  SUMIU ('2025', 'Waterfront', 'Marakei') Oitavas de final 2025-10-27 3-2 
+  NOVO ('2025', 'Waterfront', 'Marakei FC') Oitavas de final 2025-10-27 3-2  | 
+  SUMIU ('2025', 'Waterfront', 'Nonouti') Fase de grupos 2025-10-24 1-2 
+  NOVO ('2025', 'Waterfront', 'Nonouti FC') Fase de grupos 2025-10-24 1-2  | 

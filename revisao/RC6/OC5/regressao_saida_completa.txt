@@ -1,0 +1,479 @@
+
+######## cok-copa
+edições 45 -> 45; jogos 104 -> 103; classificação 126 -> 148; clubes 8 -> 8; artilheiros 0 -> 0; gols 0 -> 0
+resultado_especial antes {'': 95, 'wo': 5, 'emp': 3, 'abd': 1} | agora {'': 96, 'vit_m': 3, 'emp': 3, 'abd': 1}
+  1950: cls 0->1
+  1978: cls 0->1
+  1979: cls 0->1
+  1980: cls 0->1
+  1981: cls 0->1
+  1982: cls 0->1
+  1983: cls 0->1
+  1984: vice 'Puaikura'->''; jogos 1->0; gols 7->0; cls 2->1; datas_vazias 1->0
+  1985: cls 0->1
+  1991: cls 0->1
+  1992: cls 0->1
+  1993: cls 0->1
+  1994: cls 0->1
+  1995: cls 0->1
+  1996: cls 0->1
+  1997: cls 0->1
+  1998/99: esp {'wo': 1}->{'vit_m': 1}
+  2000: cls 0->2
+  2001: cls 0->2
+  2004: cls 0->2
+  2005: cls 0->1
+  2007: esp {'wo': 1}->{'vit_m': 1}
+  2008: cls 0->1
+  2011: gols 5->15; placar_vazio 4->2; esp {'wo': 3, 'emp': 1}->{'vit_m': 1, 'emp': 1}
+  2013: datas_vazias 6->3
+  2017: datas_vazias 6->5
+  jogos 1984 ['Puaikura', 'Titikaveka']: 1 -> 0
+    1998/99 - Avatiu x Tupapa Maraerenga [Final]: resultado_especial 'wo'->'vit_m'
+    2007 - Nikao Sokattak x Tupapa Maraerenga [Final]: resultado_especial 'wo'->'vit_m'
+    2011 2011-12-10 Nikao Sokattak x Titikaveka [Semifinal]: gols_mandante ''->'4'; gols_visitante ''->'0'; resultado_especial 'wo'->''; gols_texto ''->'Teariki Mateariki, Jonathan Rowe, John Bartilard 2'; obs mudou
+    2011 2011-12-17 Nikao Sokattak x Tupapa Maraerenga [Final]: gols_texto 'Romeo Keu'->'Jonathon Rowe'; obs mudou
+    2011 - Titikaveka x Puaikura [Quartas de final]: resultado_especial 'wo'->'vit_m'
+    2011 2011-12-10 Takuvaine x Tupapa Maraerenga [Semifinal]: gols_mandante ''->'1'; gols_visitante ''->'5'; resultado_especial 'wo'->''; gols_texto ''->'Ronnie Sakai; Campbell Best 2, Twin Tiro, Temaeva Smith, Steven Hiro'; obs mudou
+    2013 2013-12-06 Matavera x Tupapa Maraerenga [Semifinal]: data ''->'2013-12-06'; obs mudou
+    2013 2013-12-07 Puaikura x Nikao Sokattak [Semifinal]: data ''->'2013-12-07'; obs mudou
+    2013 2013-12-14 Tupapa Maraerenga x Puaikura [Final]: data ''->'2013-12-14'; obs mudou
+    2016 2016-12-17 Puaikura x Avatiu [Final]: data '2016-12-16'->'2016-12-17'; obs mudou
+    2016 2016-12-21 Puaikura x Avatiu [Final]: obs mudou
+    2017 2017-12-16 Puaikura x Takuvaine [Final]: data ''->'2017-12-16'; obs mudou
+    2024 2024-12-14 Tupapa Maraerenga x Nikao Sokattak [Final]: obs mudou
+  edição 1984 formato mudou
+  edição 1984 observacao mudou
+  edição 2016 observacao mudou
+
+######## tah-copa
+edições 82 -> 82; jogos 612 -> 612; classificação 554 -> 639; clubes 71 -> 70; artilheiros 0 -> 0; gols 0 -> 0
+resultado_especial antes {'': 559, 'abd': 2, 'wo': 47, 'awd': 3, 'n/p': 1} | agora {'': 559, 'abd': 2, 'vit_v': 16, 'vit_m': 31, 'awd': 3, 'n/p': 1}
+  1938: cls 0->1
+  1945: cls 0->1
+  1946: cls 0->1
+  1947: cls 0->2
+  1948: cls 0->2
+  1949: cls 0->2
+  1950: cls 0->2
+  1951: cls 0->2
+  1952: cls 0->2
+  1953: cls 0->2
+  1954: cls 0->2
+  1955: cls 0->2
+  1956: cls 0->2
+  1957: cls 0->2
+  1958: cls 0->2
+  1959: cls 0->2
+  1960: cls 0->2
+  1961: cls 0->2
+  1962: cls 0->2
+  1963: cls 0->2
+  1964: cls 0->2
+  1965: cls 0->2
+  1966: cls 0->2
+  1967: cls 0->2
+  1968: cls 0->2
+  1969/70: esp {'wo': 1, 'abd': 1}->{'vit_v': 1, 'abd': 1}
+  1971: cls 0->1
+  1972: cls 0->1
+  1973: cls 0->1
+  1974: cls 0->1
+  1975: cls 0->1
+  1976: cls 0->1
+  1977: cls 0->2; esp {'wo': 1}->{'vit_m': 1}
+  1978: cls 0->1
+  1979: cls 0->2; esp {'wo': 1}->{'vit_m': 1}
+  1980: cls 0->1
+  1981: cls 0->1
+  1982: cls 0->1
+  1983: cls 0->1
+  1984: cls 0->2
+  1985: cls 0->2
+  1986: cls 0->2; esp {'wo': 1}->{'vit_m': 1}
+  1987: cls 0->1
+  1988: cls 0->2
+  1989: cls 0->1
+  1990: cls 0->2; esp {'wo': 1}->{'vit_m': 1}
+  1991: cls 0->1
+  1992: cls 0->2; esp {'wo': 1}->{'vit_m': 1}
+  1994: cls 0->1
+  1995: cls 0->2
+  1996: cls 0->2; esp {'wo': 1}->{'vit_m': 1}
+  1997: cls 0->2
+  1998: cls 0->1
+  2001: esp {'wo': 1}->{'vit_m': 1}
+  2002: esp {'wo': 4}->{'vit_m': 4}
+  2003: esp {'wo': 4}->{'vit_m': 2, 'vit_v': 2}
+  2004: esp {'wo': 2}->{'vit_m': 2}
+  2005: datas_vazias 0->4
+  2006: esp {'wo': 6}->{'vit_v': 4, 'vit_m': 2}
+  2007: esp {'wo': 15}->{'vit_m': 9, 'vit_v': 6}
+  2011/12: esp {'wo': 4}->{'vit_v': 2, 'vit_m': 2}
+  2013: esp {'awd': 1, 'wo': 2, 'n/p': 1}->{'awd': 1, 'vit_m': 2, 'n/p': 1}
+  2014: esp {'wo': 2}->{'vit_v': 1, 'vit_m': 1}
+  2022: terceiro 'AS Pueu'->'AS Taravao AC'
+  clubes sumidos: ['ASPT']
+  jogos 1969/70 ['AS PTT', "Z'Alamort"]: 0 -> 1
+    1969/70 1969-12-18 AS Tautira x AS Pirae [Primeira fase preliminar]: resultado_especial 'wo'->'vit_v'
+  jogos 1969/70 ['ASPT', "Z'Alamort"]: 1 -> 0
+  jogos 1970 ['AS Excelsior', 'AS PTT']: 0 -> 1
+  jogos 1970 ['AS Excelsior', 'ASPT']: 1 -> 0
+  jogos 1970 ['AS PTT', "Z'Alamort"]: 0 -> 1
+  jogos 1970 ['ASPT', "Z'Alamort"]: 1 -> 0
+    1977 - Central Sport x AS Pirae [Final]: resultado_especial 'wo'->'vit_m'
+    1979 - Central Sport x AS Pirae [Final]: resultado_especial 'wo'->'vit_m'
+    1986 - AS PTT x AS Pirae [Final]: resultado_especial 'wo'->'vit_m'
+    1990 - AS Vénus x AS Pirae [Final]: resultado_especial 'wo'->'vit_m'
+    1992 - AS Vénus x AS Pirae [Final]: resultado_especial 'wo'->'vit_m'
+    1996 - AS Pirae x AS Dragon [Final]: resultado_especial 'wo'->'vit_m'
+    2001 - AS Fei Pi x AS Papara [Dezesseis-avos de final]: resultado_especial 'wo'->'vit_m'
+    2002 - AS Tamarii Punaruu x AS Jeunes Tahitiens [2ª fase]: resultado_especial 'wo'->'vit_m'
+    2002 - AS Otesse x AS Mataiea [2ª fase]: resultado_especial 'wo'->'vit_m'
+    2002 - AS Taravao AC x AS Papara [2ª fase]: resultado_especial 'wo'->'vit_m'
+    2002 - AS Vairao x AS Vaiotaha [2ª fase]: resultado_especial 'wo'->'vit_m'
+    2003 - AS Tiare Hinano x AS Arue [Quartas de final]: resultado_especial 'wo'->'vit_m'; obs mudou
+    2003 - AS Tefana x AS Manu-Ura [Quartas de final]: resultado_especial 'wo'->'vit_v'; obs mudou
+    2003 2003-05-13 AS Manu-Ura x AS Tiare Hinano [Semifinal]: resultado_especial 'wo'->'vit_m'
+    2003 - AS PTT x AS Pirae [Quartas de final]: resultado_especial 'wo'->'vit_v'; obs mudou
+    2003 - AS Tamarii Faa'a x Central Sport [Quartas de final]: obs mudou
+    2004 2004-04-20 AS Dragon x AS Excelsior [Semifinal]: resultado_especial 'wo'->'vit_m'
+    2004 2004-04-20 AS Manu-Ura x AS Pirae [Semifinal]: resultado_especial 'wo'->'vit_m'
+    2005 - AS Tefana x AS Manu-Ura [Semifinal]: data '2005-04-22'->''; mandante 'AS Manu-Ura'->'AS Tefana'; visitante 'AS Tefana'->'AS Manu-Ura'; gols_mandante '1'->'3'; gols_visitante '0'->'2'; penaltis_mandante ''->'2'; penaltis_visitante ''->'4'; gols_texto 'Patrick Diake 61'->''; obs mudou
+    2005 2005-04-22 AS Manu-Ura x AS Tefana [Semifinal]: data '2005-04-24'->'2005-04-22'; mandante 'AS Tefana'->'AS Manu-Ura'; visitante 'AS Manu-Ura'->'AS Tefana'; gols_mandante '3'->'1'; gols_visitante '2'->'0'; penaltis_mandante '2'->''; penaltis_visitante '4'->''; gols_texto ''->'Patrick Diake 61'
+    2005 - AS Tiare Anani x AS Pirae [Quartas de final]: data '2005-02-25'->''; mandante 'AS Pirae'->'AS Tiare Anani'; visitante 'AS Tiare Anani'->'AS Pirae'; gols_mandante '6'->'2'; gols_visitante '1'->'3'; obs mudou
+    2005 2005-02-25 AS Pirae x AS Tiare Anani [Quartas de final]: mandante 'AS Tiare Anani'->'AS Pirae'; visitante 'AS Pirae'->'AS Tiare Anani'; gols_mandante '2'->'6'; gols_visitante '3'->'1'
+    2005 - AS Pirae x AS Tiare Tahiti [Semifinal]: data '2005-04-24'->''; mandante 'AS Tiare Tahiti'->'AS Pirae'; visitante 'AS Pirae'->'AS Tiare Tahiti'; gols_mandante '2'->'1'; gols_visitante '3'->'1'; gols_texto '?, ?; ?, Walea Kalama (2)'->''; obs mudou
+    2005 2005-04-24 AS Tiare Tahiti x AS Pirae [Semifinal]: mandante 'AS Pirae'->'AS Tiare Tahiti'; visitante 'AS Tiare Tahiti'->'AS Pirae'; gols_mandante '1'->'2'; gols_visitante '1'->'3'; gols_texto ''->'; Walea Kalama (2)'
+    2005 - AS Tamarii Faa'a x AS Tiare Tahiti [Quartas de final]: data '2005-02-25'->''; mandante 'AS Tiare Tahiti'->"AS Tamarii Faa'a"; visitante "AS Tamarii Faa'a"->'AS Tiare Tahiti'; gols_mandante '4'->'3'; obs mudou
+    2005 2005-02-25 AS Tiare Tahiti x AS Tamarii Faa'a [Quartas de final]: mandante "AS Tamarii Faa'a"->'AS Tiare Tahiti'; visitante 'AS Tiare Tahiti'->"AS Tamarii Faa'a"; gols_mandante '3'->'4'
+    2006 2006-02-10 AS Aorai x AS Roniu [Dezesseis-avos de final]: resultado_especial 'wo'->'vit_v'
+    2006 2006-02-11 AS Arearii x Central Sport [Dezesseis-avos de final]: resultado_especial 'wo'->'vit_v'
+    2006 - AS Mira x AS Dragon [Oitavas de final]: obs mudou
+    2006 2006-02-10 AS Dragon x AS Vénus [Dezesseis-avos de final]: resultado_especial 'wo'->'vit_m'
+    2006 2006-02-11 AS Samine x AS Manu-Ura [Dezesseis-avos de final]: resultado_especial 'wo'->'vit_v'
+    2006 - Central Sport x AS Manu-Ura [Oitavas de final]: obs mudou
+    2006 - AS Tiare Hinano x AS Pirae [Oitavas de final]: obs mudou
+    2006 2006-02-11 AS Poumaka x AS Tefana [Dezesseis-avos de final]: resultado_especial 'wo'->'vit_v'
+    2006 - AS Tohiea x AS Roniu [Oitavas de final]: obs mudou
+    2006 - AS Tapuhute x AS Tamarii Faa'a [Oitavas de final]: obs mudou
+    2006 - AS Tiare Tahiti x AS Tamarii Temanava [Oitavas de final]: obs mudou
+    2006 2006-02-12 AS Tamarii Temanava x AS Vaiotaha [Dezesseis-avos de final]: resultado_especial 'wo'->'vit_m'
+    2006 - AS Tiare Anani x AS Taravao AC [Oitavas de final]: obs mudou
+    2006 - AS Tearaa x AS Tefana [Oitavas de final]: obs mudou
+    2007 2007-02-11 AS Vaiotaha x AS Aorai [1ª fase]: resultado_especial 'wo'->'vit_v'
+    2007 2007-02-10 AS Arearii x AS Tiare Anani [1ª fase]: resultado_especial 'wo'->'vit_v'
+    2007 2007-02-10 AS Arue x AS Naiki [1ª fase]: resultado_especial 'wo'->'vit_m'
+    2007 2007-02-09 AS Excelsior x AS Mataiea [1ª fase]: resultado_especial 'wo'->'vit_m'
+    2007 2007-02-11 AS Tiare Tahiti x AS Jeunes Tahitiens [1ª fase]: resultado_especial 'wo'->'vit_v'
+    2007 - AS Jeunes Tahitiens x Central Sport [2ª fase]: resultado_especial 'wo'->'vit_m'
+    2007 2007-02-10 AS Maire Nui x AS Samine [1ª fase]: resultado_especial 'wo'->'vit_v'
+    2007 2007-02-11 AS Tiarei x AS Mapua Ura [1ª fase]: resultado_especial 'wo'->'vit_v'
+    2007 2007-02-11 AS Mira x AS Vaihi [1ª fase]: resultado_especial 'wo'->'vit_m'
+    2007 2007-02-11 AS Olympic Mahina x AS Papenoo [1ª fase]: resultado_especial 'wo'->'vit_v'
+    2007 2007-02-10 AS Roniu x AS Tapuhute [1ª fase]: resultado_especial 'wo'->'vit_m'
+    2007 2007-02-09 Central Sport x AS Tamarii Punaruu [1ª fase]: resultado_especial 'wo'->'vit_m'
+    2007 2007-02-11 AS Tohiea x AS Tearaa [1ª fase]: resultado_especial 'wo'->'vit_m'
+    2007 2007-02-11 AS Tiare Hinano x AS Vaiari Nui [1ª fase]: resultado_especial 'wo'->'vit_m'
+    2007 - AS Vénus x AS Tiare Hinano [2ª fase]: resultado_especial 'wo'->'vit_m'
+    2011/12 2011-11-06 AS Tapuhute x AS Aorai [1ª fase]: resultado_especial 'wo'->'vit_m'
+    2011/12 2011-11-05 AS Tiare Anani x AS Excelsior [1ª fase]: resultado_especial 'wo'->'vit_v'
+    2011/12 2011-11-06 AS Tamarii Temanava x AS Jeunes Tahitiens [1ª fase]: resultado_especial 'wo'->'vit_m'
+    2011/12 2012-04-21 Central Sport x AS Tefana [Quartas de final]: resultado_especial 'wo'->'vit_v'
+    2013 2013-02-21 AS Dragon x AS Tamarii Punaruu [Quartas de final]: resultado_especial 'wo'->'vit_m'
+    2013 2013-02-10 AS Tamarii Punaruu x AS Tapuhute [Oitavas de final]: resultado_especial 'wo'->'vit_m'
+    2014 2014-02-14 AS Vaiete x AS Tamarii Temanava [Fase preliminar - 1ª fase]: resultado_especial 'wo'->'vit_v'
+    2014 2014-02-16 AS Tiare Tahiti x Central Sport [Fase preliminar - 1ª fase]: resultado_especial 'wo'->'vit_m'
+    2016/17 2017-02-05 AS Aorai x AS Jeunes Tahitiens [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2016/17 2017-02-04 AS Arue x AS Vénus [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2016/17 2017-05-24 AS Tamarii Temanava x AS Dragon [Semifinal]: data '2017-05-25'->'2017-05-24'; obs mudou
+    2016/17 2017-02-05 AS Tiare Hinano x AS Dragon [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2016/17 2017-02-01 AS Manu-Ura x AS Taiarapu [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2016/17 2017-02-05 AS Tiare Tahiti x AS Mira [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2016/17 2017-02-05 AS Olympic Mahina x AS Tefana [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2016/17 2017-02-01 Central Sport x AS Pirae [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2016/17 2017-02-04 AS Teva FC x AS Tamarii Temanava [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2016/17 2017-05-24 AS Tefana x Central Sport [Semifinal]: data '2017-05-25'->'2017-05-24'; obs mudou
+    2017/18 2017-10-27 AS Aorai x AS Vénus [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2017/18 2017-10-27 AS Pirae x AS Dragon [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2017/18 2017-10-28 AS Jeunes Tahitiens x AS Excelsior [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2017/18 2017-10-27 AS Manu-Ura x AS Olympic Mahina [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2017/18 2017-10-29 AS Tiare Tahiti x AS Papenoo [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2017/18 2017-10-29 AS Tiare Hinano x AS Taiarapu [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2017/18 2017-10-27 AS Tamarii Punaruu x AS Tefana [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2017/18 2017-10-28 AS Tamarii Temanava x AS Tiare Anani [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2018/19 2018-11-09 AS Olympic Mahina x AS Arue [Oitavas de final]: fase '1ª fase'->'Oitavas de final'
+    2018/19 2019-03-05 AS Tamarii Temanava x AS Dragon [Oitavas de final]: fase '1ª fase'->'Oitavas de final'
+    2018/19 2018-11-10 AS Excelsior x AS Taiarapu [Oitavas de final]: fase '1ª fase'->'Oitavas de final'
+    2018/19 2018-11-10 AS Jeunes Tahitiens x AS Manu-Ura [Oitavas de final]: fase '1ª fase'->'Oitavas de final'
+    2018/19 2018-11-10 AS Mira x AS Tiare Hinano [Oitavas de final]: fase '1ª fase'->'Oitavas de final'
+    2018/19 2019-03-05 AS Tiare Tahiti x AS Pirae [Oitavas de final]: fase '1ª fase'->'Oitavas de final'
+    2018/19 2018-11-09 AS Tamarii Punaruu x AS Tefana [Oitavas de final]: fase '1ª fase'->'Oitavas de final'
+    2018/19 2018-11-10 AS Vénus x Central Sport [Oitavas de final]: fase '1ª fase'->'Oitavas de final'
+    2019/20 2019-12-22 AS Tiare Tahiti x AS Dragon [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2019/20 2020-02-28 AS Jeunes Tahitiens x AS Mataiea [Quartas de final]: data '2020-02-24'->'2020-02-28'; obs mudou
+    2019/20 2019-12-21 AS Jeunes Tahitiens x AS Samine [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2019/20 2020-01-11 Central Sport x AS Mahitoa [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2019/20 2019-12-21 AS Manu-Ura x AS Vénus [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2019/20 2019-12-22 AS Mataiea x AS Tamarii Temanava [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2019/20 2019-12-21 AS Pirae x AS Mira [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2019/20 2020-02-19 AS Tiare Tahiti x AS Pirae [Quartas de final]: data '2020-02-20'->'2020-02-19'; obs mudou
+    2019/20 2019-12-22 AS Tamarii Punaruu x AS Taravao AC [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2019/20 2020-02-28 Central Sport x AS Taravao AC [Quartas de final]: data '2020-02-24'->'2020-02-28'; obs mudou
+    2019/20 2019-12-22 AS Tiare Hinano x AS Tohiea [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2019/20 2020-02-19 AS Vénus x AS Tohiea [Quartas de final]: data '2020-02-20'->'2020-02-19'; obs mudou
+    2021 2021-05-13 AS Arue x AS Taiarapu [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2021 2021-05-15 AS Tiare Tahiti x AS Dragon [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+  jogos 2021 ['AS Excelsior', 'AS Pueu']: 1 -> 0
+  jogos 2021 ['AS Excelsior', 'AS Taravao AC']: 0 -> 1
+    2021 2021-05-15 AS Tamarii Punaruu x AS Jeunes Tahitiens [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2021 2021-05-13 AS Pirae x AS Mira [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2021 2021-05-13 AS Tearaa x AS Olympic Mahina [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+  jogos 2021 ['AS Pueu', 'AS Tamarii Punaruu']: 1 -> 0
+  jogos 2021 ['AS Pueu', 'AS Tiare Anani']: 1 -> 0
+  jogos 2021 ['AS Tamarii Punaruu', 'AS Taravao AC']: 0 -> 1
+    2021 2021-05-13 AS Tapuhute x AS Tefana [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+  jogos 2021 ['AS Taravao AC', 'AS Tiare Anani']: 0 -> 1
+    2021 2021-05-14 AS Vénus x Central Sport [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+  jogos 2022 ['AS Jeunesse Marquisienne', 'AS Pueu']: 1 -> 0
+  jogos 2022 ['AS Jeunesse Marquisienne', 'AS Taravao AC']: 0 -> 1
+  jogos 2022 ['AS Mataiea', 'AS Pueu']: 1 -> 0
+  jogos 2022 ['AS Mataiea', 'AS Taravao AC']: 0 -> 1
+  jogos 2022 ['AS Pueu', 'AS Vaiete']: 1 -> 0
+  jogos 2022 ['AS Pueu', 'AS Vénus']: 1 -> 0
+  jogos 2022 ['AS Taravao AC', 'AS Vaiete']: 0 -> 1
+  jogos 2022 ['AS Taravao AC', 'AS Vénus']: 0 -> 1
+    2023 2023-04-11 Central Sport x AS Dragon [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2023 2023-04-06 AS Tefana x AS Hitiaa [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2023 2023-04-09 AS Tamarii Temanava x AS Manu-Ura [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2023 2023-04-06 AS Olympic Mahina x AS Vénus [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2023 2023-04-08 AS Papenoo x AS Tohiea [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+  jogos 2023 ['AS Pirae', 'AS Pueu']: 1 -> 0
+  jogos 2023 ['AS Pirae', 'AS Taravao AC']: 0 -> 1
+    2023 2023-04-08 AS Taiarapu x AS Tapuhute [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2023 2023-04-09 AS Tiare Tahiti x AS Tamarii Punaruu [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+  jogos 2024 ['AS Dragon', 'AS Pueu']: 1 -> 0
+  jogos 2024 ['AS Dragon', 'AS Taravao AC']: 0 -> 1
+  jogos 2024 ['AS Excelsior', 'AS Pueu']: 1 -> 0
+  jogos 2024 ['AS Excelsior', 'AS Taravao AC']: 0 -> 1
+    2024 2024-05-08 AS Jeunes Tahitiens x Central Sport [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2024 2024-05-08 AS Mira x AS Papenoo [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2024 2024-05-08 AS Tamarii Temanava x AS Olympic Mahina [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2024 2024-04-03 AS Tefana x AS Pirae [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2024 2024-05-09 AS Tohiea x AS Tamarii Punaruu [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2024 2024-05-08 AS Tiare Hinano x AS Tiare Anani [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+    2024 2024-05-09 AS Tiare Tahiti x AS Vénus [Oitavas de final]: fase '2ª fase'->'Oitavas de final'
+  jogos 2025 ['AS Pirae', 'AS Pueu']: 1 -> 0
+  jogos 2025 ['AS Pirae', 'AS Taravao AC']: 0 -> 1
+  jogos 2026 ['AS Pueu', 'AS Saint-Étienne (Ua Pou)']: 1 -> 0
+  jogos 2026 ['AS Pueu', 'AS Tiare Tahiti']: 1 -> 0
+  jogos 2026 ['AS Pueu', 'AS Vénus']: 1 -> 0
+  jogos 2026 ['AS Saint-Étienne (Ua Pou)', 'AS Taravao AC']: 0 -> 1
+  jogos 2026 ['AS Taravao AC', 'AS Tiare Tahiti']: 0 -> 1
+  jogos 2026 ['AS Taravao AC', 'AS Vénus']: 0 -> 1
+  edição 2000 formato mudou
+  edição 2000 observacao mudou
+  edição 2001 formato mudou
+  edição 2002 formato mudou
+  edição 2005 formato mudou
+  edição 2011 formato mudou
+  edição 2011/12 formato mudou
+  edição 2014 formato mudou
+  edição 2015 formato mudou
+  edição 2018/19 formato mudou
+
+######## ncl-copa
+edições 71 -> 71; jogos 549 -> 549; classificação 517 -> 605; clubes 112 -> 112; artilheiros 0 -> 0; gols 0 -> 0
+resultado_especial antes {'': 525, 'wo': 18, 'awd': 4, 'abd': 2} | agora {'': 525, 'vit_m': 6, 'awd': 4, 'vit_v': 11, 'abd': 2, 'wo': 1}
+  1954: cls 0->2
+  1956: cls 0->2
+  1957: cls 0->2
+  1958: cls 0->2
+  1959: cls 0->2
+  1960: cls 0->2
+  1961: cls 0->2
+  1962: cls 0->2
+  1963: cls 0->2
+  1964: cls 0->2
+  1965: cls 0->2
+  1966: cls 0->2
+  1967: cls 0->2
+  1968: cls 0->2
+  1969: cls 0->2
+  1970: cls 0->2
+  1971: cls 0->2
+  1972: cls 0->2
+  1973: cls 0->2
+  1974: cls 0->2
+  1975: cls 0->2
+  1976: cls 0->2
+  1977: cls 0->2
+  1978: cls 0->2
+  1979: cls 0->2
+  1980: cls 0->2
+  1981: cls 0->2
+  1982: cls 0->2
+  1983: cls 0->2
+  1984: cls 0->2
+  1985: cls 0->2
+  1986: cls 0->2
+  1987: cls 0->2
+  1988: cls 0->2
+  1989: cls 0->2
+  1990: cls 0->2
+  1991: cls 0->2
+  1992: cls 0->2
+  1993: cls 0->2
+  1994: cls 0->2
+  1995: cls 0->2
+  1996: cls 0->2
+  1997: cls 0->2
+  1998: cls 0->2
+  1999: esp {'wo': 1, 'awd': 1}->{'vit_m': 1, 'awd': 1}
+  2001: esp {'wo': 2}->{'vit_v': 1, 'vit_m': 1}
+  2002: esp {'wo': 2}->{'vit_v': 2}
+  2010: datas_vazias 1->0
+  2011: esp {'wo': 6}->{'vit_v': 5, 'vit_m': 1}
+  2012: esp {'wo': 3}->{'vit_m': 2, 'vit_v': 1}
+  2013: esp {'wo': 4}->{'wo': 1, 'vit_v': 2, 'vit_m': 1}
+  clubes sumidos: ['AS Wet']
+  clubes novos: ['ES Wetr']
+  clube AS Wetr: Îles Loyauté/Lifou -> Sud/
+  clube Croix Bleue: Sud/Nouméa -> Nord/Ponérihouen
+    1985 1985-11-03 CA Saint-Louis x AS Kunié [Final]: obs mudou
+    1988 1988-10-16 Wé-Luécilla x CA Saint-Louis [Final]: obs mudou
+    1999 - Gaïtcha FC x JS Tiéta [Oitavas de final]: resultado_especial 'wo'->'vit_m'
+    2001 2001-08-25 US Pénélo-Cuaden x AS Magenta [Oitavas de final]: resultado_especial 'wo'->'vit_v'
+    2001 2001-08-25 JS Traput x CS Nékoué [Oitavas de final]: resultado_especial 'wo'->'vit_m'
+    2002 - AS Lössi x ASLN Kouaoua [Dezesseis-avos de final]: resultado_especial 'wo'->'vit_v'
+  jogos 2002 ['AS Mont-Dore', 'AS Wet']: 1 -> 0
+  jogos 2002 ['AS Mont-Dore', 'AS Wetr']: 0 -> 1
+    2002 - CS Traput x USC Nouméa [Dezesseis-avos de final]: resultado_especial 'wo'->'vit_v'
+  jogos 2004/05 ['AS Wet', 'Gaïtcha FC']: 1 -> 0
+  jogos 2004/05 ['AS Wetr', 'Gaïtcha FC']: 0 -> 1
+  jogos 2008/09 ['AS Wetr', 'Gaïtcha FC']: 1 -> 0
+  jogos 2008/09 ['ES Wetr', 'Gaïtcha FC']: 0 -> 1
+    2010 2010-08-14 AS Magenta x Gaïtcha FC [Final]: data ''->'2010-08-14'; obs mudou
+    2011 2011-07-16 AS Lössi x AS Magenta [Semifinal]: resultado_especial 'wo'->'vit_v'
+    2011 - AS Lössi x Hienghène Sport [Quartas de final]: resultado_especial 'wo'->'vit_m'
+    2011 - AS Mont-Dore x AS Magenta [Quartas de final]: resultado_especial 'wo'->'vit_v'
+    2011 - AS Qanono x Thio Sport [Quartas de final]: resultado_especial 'wo'->'vit_v'
+    2011 - AS Tiga Sport x Gaïtcha FC [Quartas de final]: resultado_especial 'wo'->'vit_v'
+    2011 2011-07-16 Thio Sport x Gaïtcha FC [Semifinal]: resultado_especial 'wo'->'vit_v'
+    2012 2012-07-14 AS Grand Nord x Gaïtcha FC [Oitavas de final]: resultado_especial 'wo'->'vit_v'
+  jogos 2012 ['AS Qanono', 'AS Wet']: 1 -> 0
+  jogos 2012 ['AS Qanono', 'AS Wetr']: 0 -> 1
+    2012 2012-07-14 JS Baco x AS Tiga Sport [Oitavas de final]: resultado_especial 'wo'->'vit_m'
+    2012 2012-07-14 Hienghène Sport x ES Maréenne [Oitavas de final]: resultado_especial 'wo'->'vit_m'
+    2013 2013-07-13 AS Goa x Gaïtcha FC [Dezesseis-avos de final]: resultado_especial 'wo'->'vit_v'
+    2013 2013-07-13 SC Ponérihouen x AS Tiga Sport [Dezesseis-avos de final]: resultado_especial 'wo'->'vit_v'
+    2013 2013-07-13 Saint Jean-Baptiste Nathalo x ASC Boulouparis [Dezesseis-avos de final]: resultado_especial 'wo'->'vit_m'
+  edição 1991 observacao mudou
+  edição 2010 formato mudou
+
+######## tga-copa
+edições 18 -> 18; jogos 55 -> 55; classificação 36 -> 58; clubes 32 -> 32; artilheiros 0 -> 0; gols 0 -> 0
+resultado_especial antes {'wo': 3, 'awd': 4, '': 45, 'emp': 3} | agora {'vit_m': 2, 'awd': 4, '': 45, 'wo': 1, 'emp': 3}
+  1981: cls 0->1
+  1982: cls 0->1
+  1983: cls 0->1
+  1984: cls 0->1
+  1985: cls 0->2; esp {'wo': 1}->{'vit_m': 1}
+  1986: cls 0->1
+  1987: cls 0->1
+  1988: cls 0->2; datas_vazias 1->0
+  1989: cls 0->1
+  1994: cls 0->2
+  1998: cls 0->2
+  1999: cls 0->2
+  2002: cls 0->2; esp {'wo': 1}->{'vit_m': 1}
+  2003: cls 0->1
+  2024/25: cls 0->2
+    1985 - Ngele'ia x Houmakelikao [Final]: resultado_especial 'wo'->'vit_m'
+    1988 1988-08-06 Ngele'ia x Navutoka [Final]: data ''->'1988-08-06'
+    2002 2002-10-26 Ngele'ia x Ma'ufanga [Final]: resultado_especial 'wo'->'vit_m'
+    2020 2020-11-28 Lotoha'apai United x Nukuhetulu [Oitavas de final]: penaltis_mandante '5'->'4'; penaltis_visitante '4'->'5'; obs mudou
+  edição 2009 formato mudou
+  edição 2011 formato mudou
+  edição 2020 formato mudou
+
+######## sam-copa
+edições 9 -> 9; jogos 58 -> 58; classificação 21 -> 30; clubes 22 -> 22; artilheiros 0 -> 0; gols 0 -> 0
+resultado_especial antes {'awd': 7, '': 43, 'wo': 8} | agora {'awd': 7, '': 43, 'vit_m': 2, 'vit_v': 3, 'wo': 3}
+  1997: cls 0->2
+  1998: cls 0->1
+  1999: esp {'wo': 5, 'awd': 1}->{'vit_m': 2, 'vit_v': 3, 'awd': 1}
+  2002: cls 0->1
+  2010/11: cls 0->2
+  2012/13: cls 0->2
+  2014: cls 0->1
+    1999 - Moata'a x Fa'atoia United [Quartas de final]: resultado_especial 'wo'->'vit_m'
+    1999 - Vaitoloa x Maagao [Quartas de final]: resultado_especial 'wo'->'vit_v'
+    1999 1999-12-08 Moata'a x Moaula United [Final]: resultado_especial 'wo'->'vit_v'
+    1999 - Togafuafua x Moaula United [Quartas de final]: resultado_especial 'wo'->'vit_v'
+    1999 - Vaivase-Tai x Sogi [Quartas de final]: resultado_especial 'wo'->'vit_m'
+  edição 1999 formato mudou
+  edição 2005 formato mudou
+
+######## asa-copa
+edições 4 -> 4; jogos 17 -> 17; classificação 15 -> 21; clubes 16 -> 16; artilheiros 0 -> 0; gols 0 -> 0
+resultado_especial antes {'': 16, 'awd': 1} | agora {'': 16, 'awd': 1}
+  2012: cls 0->2
+  2013: cls 0->2
+  2014: cls 0->2; datas_vazias 1->0
+    2013 2013-12-14 FC SKBC x Taputimu Youth [Final]: estadio ''->'Pago Park'; cidade ''->'Pago Pago'; gols_texto ''->'Gun Kang 3 (pên.)'; obs mudou
+    2014 2014-11-29 Utulei Youth x Lion Heart [Final]: data ''->'2014-11-29'; obs mudou
+
+######## tuv-copa
+edições 28 -> 28; jogos 86 -> 86; classificação 45 -> 79; clubes 8 -> 8; artilheiros 2 -> 0; gols 0 -> 0
+resultado_especial antes {'': 82, 'awd': 2, 'wo': 2} | agora {'': 82, 'awd': 2, 'vit_m': 2}
+  1988: cls 0->2
+  1990: cls 0->2
+  1998: cls 0->2
+  1999: cls 0->2
+  2000: cls 0->2
+  2001: cls 0->2
+  2002: cls 0->2
+  2003: cls 0->2
+  2004: cls 0->2
+  2005: cls 0->2
+  2006: cls 0->2
+  2007: cls 0->2
+  2008: cls 0->2
+  2009: cls 0->2
+  2010: cls 0->2
+  2011: cls 0->2
+  2015: cls 0->2
+  2020: esp {'wo': 1}->{'vit_m': 1}
+  2023: esp {'wo': 1}->{'vit_m': 1}
+    2020 2020-10-10 Tofaga x Manu Laeva [Final]: resultado_especial 'wo'->'vit_m'
+    2023 2023-09-30 Ha'apai United x Tofaga [Final]: resultado_especial 'wo'->'vit_m'
+  artilheiro saiu: ('2020', 'Kelesoma', "Ha'apai United", '5')
+  artilheiro saiu: ('2020', 'Nathan', 'Nauti', '5')
+  edição 2012 formato mudou
+  edição 2018 formato mudou
+  edição 2022 formato mudou
+
+######## fij-copa
+edições 35 -> 35; jogos 518 -> 518; classificação 268 -> 268; clubes 14 -> 14; artilheiros 0 -> 0; gols 0 -> 0
+resultado_especial antes {'wo': 3, '': 511, 'emp': 2, 'awd': 2} | agora {'vit_m': 2, '': 511, 'emp': 2, 'awd': 2, 'vit_v': 1}
+  1991: esp {'wo': 1}->{'vit_m': 1}
+  2011: esp {'wo': 2}->{'vit_v': 1, 'vit_m': 1}
+    1991 - Ba FC x Nasinu [Semifinal]: resultado_especial 'wo'->'vit_m'
+    2011 2011-06-13 Labasa x Lautoka [Semifinal]: resultado_especial 'wo'->'vit_m'
+    2011 2011-06-10 Navua x Labasa [Fase de grupos]: resultado_especial 'wo'->'vit_v'
+  edição 1991 formato mudou
+  edição 1992 formato mudou
+  edição 1995 formato mudou
+  edição 1996 formato mudou
+  edição 1997 formato mudou
+  edição 1998 formato mudou
+  edição 1999 formato mudou
+  edição 2002 formato mudou
+  edição 2011 formato mudou
+  edição 2013 formato mudou
+
+######## sol-copa
+edições 2 -> 2; jogos 24 -> 24; classificação 16 -> 16; clubes 8 -> 8; artilheiros 0 -> 0; gols 0 -> 0
+resultado_especial antes {'': 24} | agora {'': 24}
+    2012 2012-08-08 KOSSA x Koloale [Quartas de final]: obs mudou

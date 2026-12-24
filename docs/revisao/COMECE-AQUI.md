@@ -97,9 +97,9 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
 
 ## 4. Números do `achados.csv` (23/12/2026)
 
-- 2958 achados: 1190 abertos (132 altos, 471 médios, 587 baixos), 1336 corrigidos, 432 `nao-e-erro`.
+- 2966 achados: 1100 abertos (127 altos, 436 médios, 537 baixos), 1433 corrigidos, 433 `nao-e-erro`.
 - Abertos por quem corrige: banco e painel 107, Brasil 172, CONCACAF 182, África 186, Europa 48,
-  América do Sul 270, Oceania 116, Ásia 109.
+  América do Sul 270, Oceania 26, Ásia 109.
 - "Corrigido" quer dizer certo no pacote; se a nota termina em "banco/site: falta recarga", o banco e o site ainda não têm.
 
 Números de 03/12 (4ª rodada):
@@ -150,6 +150,7 @@ Números de 03/12 (4ª rodada):
    pendências; seção 14; roteiro em revisao/RC6/brutos/brief-sul-23-12.md). CONCACAF revisada em 24/12 (1ª revisão das
    21 ligas novas, inclusive nca-1, e reconferência de 56be6d25; seção 15; roteiro em revisao/RC6/brutos/brief-cc-24-12.md;
    cuidado: um revisor que lança subagentes e devolve cedo deixa os subagentes vivos: não relance sem ver ListAgents).
+   Oceania: as 6 partes do parecer de 23/12 reconferidas em 24/12 (seção 16; 97 de 116 corrigidos; só o KIR1-001 alto).
    Decisões até D-226, todas respondidas.
    Primeira revisão: roteiro `revisao/rodada4/briefing-revisao-v4.md` (modelo `civ-1.md`); juntar com
    `python -I revisao/RC6/consolidar_novas.py <SCRATCH> <PREFIXO>`.

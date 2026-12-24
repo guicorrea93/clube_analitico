@@ -1,0 +1,481 @@
+===== fij-2 =====
+total: edições 26 -> 26; jogos 526 -> 526; gols 1617 -> 1617; datas vazias 35 -> 36; fora da janela 0 -> 0
+  2023: vazias 0->1
+  [partidas] linhas 526 -> 526; saíram 0; entraram 0; mudaram: data 1, observacao 5
+     data ('2023', 'rsssf:fiji2023:359'): '2023-06-24' -> ''
+     observacao ('2009', 'rsssf:fiji09:902'): 'decidido fora de campo; placar em campo 1-1' -> 'decidido fora de campo; placar em campo 1-1 (Vatukoula fielded ineligible players)'
+     observacao ('2006', 'rsssf:fiji06:794'): 'decidido fora de campo; placar em campo 0-0' -> 'decidido fora de campo; placar em campo 0-0 (Lami fielded unregistered player)'
+     observacao ('2019', 'wiki:sl2019:TAN-NTA'): 'matriz de resultados da Wikipédia (sem data); decidido fora de campo; placar em campo 0-1 (matriz da Wikipédia; a tabela da RSSSF e a da própria Wikipédia contam 3-0 para o Tailevu Naitasiri; o motivo não aparece)' -> 'matriz de resultados da Wikipéd
+     observacao ('2025', 'plataforma:2025-vanua-levu:Match 30'): 'decidido fora de campo; placar em campo 1-1 (a tabela da RSSSF e a da plataforma contam 3-0 para o Seaqaqa; o motivo não aparece)' -> 'placar da tabela oficial (3-0 para o Seaqaqa, na tabela da RSSSF e na da plataforma), motivo não pu
+     observacao ('2023', 'rsssf:fiji2023:359'): 'data aproximada (RSSSF)' -> 'data desconhecida (RSSSF: "24/06?", o dia de outro jogo do clube)'
+  [edicoes] linhas 26 -> 26; saíram 0; entraram 0; mudaram: observacao 1
+     observacao 2018: 'a RSSSF só diz "Promoted: Nasinu" (fiji2018, linha 163) e a Wikipédia dá o Nasinu como vencedor de Viti Levu e promovido; a final (se houve) não é conhecida; acesso: o Nasinu subiu' -> 'a RSSSF só diz "Promoted: Nasinu" (fiji2018, linha 163) e a Wikipédia dá o Nasinu como venc
+  varreduras: 28 em 23/12 -> 27 hoje; novos 0:
+    (saiu) 2 jogos no mesmo dia: 2023 2023-06-24 Taveuni: Dreketi 0-0 Taveuni (Primeira fase); Nadogo 1-0 Taveuni (Primeira fase)
+===== ncl-2 =====
+total: edições 21 -> 21; jogos 1288 -> 1287; gols 6499 -> 6497; datas vazias 117 -> 117; fora da janela 0 -> 0
+  2002/03: clubes -['AS Wet'] +['AS Wetr']
+  2003/04: clubes -['AS Wet'] +['AS Wetr']
+  2004/05: clubes -['AS Wet'] +['AS Wetr']
+  2005/06: clubes -['AS Wet'] +['AS Wetr']
+  2006/07: clubes -['AS Wet'] +['AS Wetr']
+  2007/08: jogos 121->120; gols 738->736; clubes -['AS Wet', 'Thio Sport'] +['AS Wetr']
+  2009: clubes -['AS Wet'] +['AS Wetr']
+  2010: clubes -['AS Wet'] +['AS Wetr']
+  2026: clubes -['CS Nengone'] +['ES Nengone']
+  [partidas] linhas 1288 -> 1287; saíram 1; entraram 0; mudaram: id 57, mandante 58, observacao 19, resultado_especial 64, visitante 56
+     saíram (amostra): [('2007/08', 'rsssf:newcal08:758')]
+     id ('2007/08', 'rsssf:newcal08:841'): '2007-08-0091' -> '2007-08-0090'
+     id ('2007/08', 'rsssf:newcal08:810'): '2007-08-0080' -> '2007-08-0079'
+     id ('2007/08', 'rsssf:newcal08:766'): '2007-08-0068' -> '2007-08-0067'
+     id ('2007/08', 'rsssf:newcal08:898'): '2007-08-0117' -> '2007-08-0116'
+     id ('2007/08', 'rsssf:newcal08:895'): '2007-08-0116' -> '2007-08-0115'
+     id ('2007/08', 'rsssf:newcal08:870'): '2007-08-0107' -> '2007-08-0106'
+     mandante ('2004/05', 'rsssf:newcal05:505'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2005/06', 'rsssf:newcal06:595'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2004/05', 'rsssf:newcal05:463'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2007/08', 'rsssf:newcal08:810'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2005/06', 'rsssf:newcal06:529'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2002/03', 'rsssf:newcal03:577'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2009', 'rsssf:newcal2009:523'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2010', 'rsssf:newcal2010:446'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2006/07', 'rsssf:newcal07:439'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2005/06', 'rsssf:newcal06:554'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2007/08', 'rsssf:newcal08:836'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2009', 'rsssf:newcal2009:538'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2009', 'rsssf:newcal2009:500'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2007/08', 'rsssf:newcal08:871'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2005/06', 'rsssf:newcal06:514'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2006/07', 'rsssf:newcal07:444'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2004/05', 'rsssf:newcal05:448'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2004/05', 'rsssf:newcal05:520'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2009', 'rsssf:newcal2009:552'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2009', 'rsssf:newcal2009:463'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2010', 'rsssf:newcal2010:479'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2003/04', 'rsssf:newcal04:577'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2002/03', 'rsssf:newcal03:625'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2003/04', 'rsssf:newcal04:464'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2003/04', 'rsssf:newcal04:556'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2006/07', 'rsssf:newcal07:435'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2026', 'rsssf:newcal2026:492'): 'CS Nengone' -> 'ES Nengone'
+     mandante ('2005/06', 'rsssf:newcal06:581'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2006/07', 'rsssf:newcal07:475'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2004/05', 'rsssf:newcal05:472'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2006/07', 'rsssf:newcal07:548'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2002/03', 'rsssf:newcal03:635'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2009', 'rsssf:newcal2009:509'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2007/08', 'rsssf:newcal08:892'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2007/08', 'rsssf:newcal08:749'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2003/04', 'rsssf:newcal04:583'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2010', 'rsssf:newcal2010:464'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2009', 'rsssf:newcal2009:557'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2006/07', 'rsssf:newcal07:484'): 'AS Wet' -> 'AS Wetr'
+     mandante ('2009', 'rsssf:newcal2009:564'): 'AS Wet' -> 'AS Wetr'
+     observacao ('2004/05', 'rsssf:newcal05:444'): '' -> 'data aproximada (RSSSF)'
+     observacao ('2004/05', 'rsssf:newcal05:576'): '' -> 'data aproximada (RSSSF)'
+     observacao ('2002', 'rsssf:newcal02:542'): '' -> 'data aproximada (RSSSF)'
+     observacao ('2004/05', 'rsssf:newcal05:578'): '' -> 'data aproximada (RSSSF)'
+     observacao ('2005/06', 'rsssf:newcal06:641'): '' -> 'data aproximada (RSSSF)'
+     observacao ('2006/07', 'rsssf:newcal07:518'): 'vitória do AS Wet sem placar conhecido (a RSSSF diz só quem venceu, com "?")' -> 'vitória do AS Wetr sem placar conhecido (a RSSSF diz só quem venceu, com "?")'
+     resultado_especial ('2003/04', 'rsssf:newcal04:503'): 'wo' -> 'vit_m'
+     resultado_especial ('2006/07', 'rsssf:newcal07:568'): 'wo' -> 'vit_m'
+     resultado_especial ('2005/06', 'rsssf:newcal06:568'): 'wo' -> 'vit_v'
+     resultado_especial ('2007/08', 'rsssf:newcal08:766'): 'wo' -> 'vit_m'
+     resultado_especial ('2004/05', 'rsssf:newcal05:584'): 'wo' -> 'vit_v'
+     resultado_especial ('2005/06', 'rsssf:newcal06:534'): 'wo' -> 'vit_v'
+     visitante ('2004/05', 'rsssf:newcal05:409'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2003/04', 'rsssf:newcal04:505'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2006/07', 'rsssf:newcal07:589'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2004/05', 'rsssf:newcal05:533'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2003/04', 'rsssf:newcal04:553'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2026', 'rsssf:newcal2026:507'): 'CS Nengone' -> 'ES Nengone'
+     visitante ('2005/06', 'rsssf:newcal06:566'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2002/03', 'rsssf:newcal03:614'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2009', 'rsssf:newcal2009:441'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2007/08', 'rsssf:newcal08:765'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2007/08', 'rsssf:newcal08:784'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2007/08', 'rsssf:newcal08:884'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2006/07', 'rsssf:newcal07:518'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2026', 'rsssf:newcal2026:467'): 'CS Nengone' -> 'ES Nengone'
+     visitante ('2006/07', 'rsssf:newcal07:497'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2006/07', 'rsssf:newcal07:492'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2004/05', 'rsssf:newcal05:528'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2009', 'rsssf:newcal2009:542'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2009', 'rsssf:newcal2009:473'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2006/07', 'rsssf:newcal07:462'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2026', 'rsssf:newcal2026:501'): 'CS Nengone' -> 'ES Nengone'
+     visitante ('2005/06', 'rsssf:newcal06:525'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2009', 'rsssf:newcal2009:527'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2010', 'rsssf:newcal2010:454'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2003/04', 'rsssf:newcal04:533'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2003/04', 'rsssf:newcal04:567'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2026', 'rsssf:newcal2026:516'): 'CS Nengone' -> 'ES Nengone'
+     visitante ('2005/06', 'rsssf:newcal06:510'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2005/06', 'rsssf:newcal06:548'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2002/03', 'rsssf:newcal03:608'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2007/08', 'rsssf:newcal08:789'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2003/04', 'rsssf:newcal04:498'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2007/08', 'rsssf:newcal08:842'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2010', 'rsssf:newcal2010:470'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2003/04', 'rsssf:newcal04:512'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2009', 'rsssf:newcal2009:452'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2007/08', 'rsssf:newcal08:902'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2004/05', 'rsssf:newcal05:483'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2006/07', 'rsssf:newcal07:535'): 'AS Wet' -> 'AS Wetr'
+     visitante ('2005/06', 'rsssf:newcal06:612'): 'AS Wet' -> 'AS Wetr'
+  [edicoes] linhas 21 -> 21; saíram 0; entraram 0; mudaram: formato 1, num_clubes 1, observacao 1
+     formato 2007/08: "jogos incompletos: Promotion d'Honneur em 2 grupos (PH Nord 10, PH Sud 11 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota" -> "jogos incompletos: Promotion d'Honneur em 2 grupos (PH Nord 10, PH Sud 10 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota"
+     num_clubes 2007/08: '21' -> '20'
+     observacao 2007/08: 'PH Nord: campeão Hienghène Sport (sem tabela final; o RS Koumac virou AS Grand Nord); PH Sud: 1º e promovido AS Mouli (Mouli Sport), AS Wet rebaixado; a PH Sud só tem o topo da tabela final; sem campeão: não houve decisão entre os grupos (D-31)' -> 'PH Nord: campeão Hienghè
+  [tabelas_publicadas] linhas 267 -> 267; saíram 0; entraram 0; mudaram: clube 6
+     clube ('2005/06', "Promotion d'Honneur", 'PH Sud', 'AS Wet'): 'AS Wet' -> 'AS Wetr'
+     clube ('2004/05', "Promotion d'Honneur", 'PH Sud', 'AS Wet'): 'AS Wet' -> 'AS Wetr'
+     clube ('2026', "Promotion d'Honneur", 'PH Maré', 'ES Nengone'): 'CS Nengone' -> 'ES Nengone'
+     clube ('2002/03', "Promotion d'Honneur", 'PH Sud', 'AS Wet'): 'AS Wet' -> 'AS Wetr'
+     clube ('2009', "Promotion d'Honneur", 'PH Sud', 'AS Wetr'): 'AS Wet' -> 'AS Wetr'
+     clube ('2003/04', "Promotion d'Honneur", 'PH Sud', 'AS Wet'): 'AS Wet' -> 'AS Wetr'
+  [clubes] linhas 108 -> 107; saíram 2; entraram 1; mudaram: cidade 1, nomes_fonte 2, regiao 1
+     saíram (amostra): ['AS Wet', 'CS Nengone']
+     entraram (amostra): ['ES Nengone']
+     cidade AS Wetr: 'Lifou' -> ''
+     nomes_fonte AS Wetr: 'rsssf:AS Wetr:2026|rsssf:Wetr:2023' -> 'rsssf:AS Wet:2002-2009|rsssf:AS Wetr:2009-2026|rsssf:Wet:2002-2003|rsssf:Wetr:2010-2023'
+     nomes_fonte Thio Sport: 'rsssf:AS Thio Sport:2004-2010|rsssf:Thio:2002-2010|rsssf:Thio Sport:2002-2007|rsssf:Thio Sports:2017-2026' -> 'rsssf:AS Thio Sport:2004-2010|rsssf:Thio:2002-2010|rsssf:Thio Sport:2002-2004|rsssf:Thio Sports:2017-2026'
+     regiao AS Wetr: 'Îles Loyauté' -> 'Sud'
+  [conferencia] linhas 21 -> 21; saíram 0; entraram 0; mudaram: gols 1, jogos 1, observacao 1
+     gols 2007/08: '738' -> '736'
+     jogos 2007/08: '121' -> '120'
+     observacao 2002/03: 'PH Nord (tabela final (newcal03:503)): ASLN Kouaoua: jogos 5 4-0-1 19-10 x tabela 17 14-0-3 57-23; CS Nékoué: jogos 3 3-0-0 10-5 x tabela 15 9-3-3 56-33; Voh Sport: jogos 2 0-1-1 3-7 x tabela 16 7-5-4 52-40; JS Amoa: jogos 3 2-0-1 9-9 x tabela 16 7-4-5 42-41; US Gélima: jog
+  varreduras: 1 em 23/12 -> 1 hoje; novos 0:
+===== van-2 =====
+total: edições 17 -> 17; jogos 1011 -> 1067; gols 3201 -> 3385; datas vazias 8 -> 8; fora da janela 0 -> 0
+  2011/12: jogos 0->56; gols 0->184
+  [partidas] linhas 1011 -> 1067; saíram 0; entraram 56; mudaram: resultado_especial 4
+     entraram: temporadas Counter({'2011/12': 56})
+     resultado_especial ('2009/10', 'rsssf:vanuatu09:240'): 'wo' -> 'vit_m'
+     resultado_especial ('2018/19', 'rsssf:vanuatu2019:171'): 'wo' -> 'vit_v'
+     resultado_especial ('2009/10', 'rsssf:vanuatu09:242'): 'wo' -> 'vit_m'
+     resultado_especial ('2009/10', 'rsssf:vanuatu09:273'): 'wo' -> 'vit_v'
+  [edicoes] linhas 17 -> 17; saíram 0; entraram 0; mudaram: formato 1, observacao 1
+     formato 2011/12: 'só a tabela final (sem jogos): pontos corridos (turno e returno, 8 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota' -> 'pontos corridos (turno e returno, 8 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota'
+     observacao 2011/12: 'os 5 primeiros foram ao campeonato nacional de 2012; a RSSSF só tem a tabela final' -> 'os 5 primeiros foram ao campeonato nacional de 2012; os 56 jogos são do ogol (a RSSSF só tem a tabela final), conferidos com ela (VAN2-002)'
+  [classificacao_final] linhas 145 -> 145; saíram 0; entraram 0; mudaram: observacao 3, posicao 2, situacao 1
+     observacao ('2022/23', 'Mauriki'): '' -> 'a RSSSF lista o Erakor Golden Star (26 pontos) à frente do Mauriki (27), sem punição; os jogos fecham com os pontos (revisão de 23/12/2026, VAN2-003)'
+     observacao ('2012/13', 'Seveners United'): '' -> 'jogou a 2ª divisão de Port Vila em 2013/14 (RSSSF vanuatu2014: "PVFA Lik - Fes Divisen"); a página de 2012/13 não diz como caiu (talvez na repescagem, como em 2009/10)'
+     observacao ('2022/23', 'Erakor Golden Star'): '' -> 'a RSSSF lista o Erakor Golden Star (26 pontos) à frente do Mauriki (27), sem punição; os jogos fecham com os pontos (revisão de 23/12/2026, VAN2-003)'
+     posicao ('2022/23', 'Mauriki'): '8' -> '7'
+     posicao ('2022/23', 'Erakor Golden Star'): '7' -> '8'
+     situacao ('2012/13', 'Seveners United'): '' -> 'rebaixado'
+  [conferencia] linhas 17 -> 17; saíram 0; entraram 0; mudaram: gols 1, jogos 1, jogos_esperados 1, observacao 1, tabelas_conferidas 1, tabelas_divergentes 1
+     gols 2011/12: '0' -> '184'
+     jogos 2011/12: '0' -> '56'
+     jogos_esperados 2011/12: '0' -> '56'
+     observacao 2011/12: 'campeão Amicale (lista da RSSSF: Amicale FC; 1º da tabela final da página); a RSSSF só tem a tabela final' -> 'campeão Amicale (lista da RSSSF: Amicale FC; 1º da tabela final da página); os jogos são do ogol; a tabela da RSSSF difere em 1 gol no Spirit 08 e no Teouma Academ
+     tabelas_conferidas 2011/12: '0' -> '1'
+     tabelas_divergentes 2011/12: '0' -> '1'
+  varreduras: 0 em 23/12 -> 0 hoje; novos 0:
+===== tah-2 =====
+total: edições 31 -> 31; jogos 1995 -> 1995; gols 8715 -> 8715; datas vazias 86 -> 86; fora da janela 0 -> 0
+  [partidas] linhas 1995 -> 1995; saíram 0; entraram 0; mudaram: data 1, observacao 1
+     data ('2008/09', 'rsssf:tahiti09:797'): '2008-09-14' -> '2008-10-29'
+     observacao ('2009/10', 'rsssf:tahiti2010:803'): 'abandonado; não vale na tabela; RSSSF: abandoned at 1-0 at half-time' -> 'abandonado; não vale na tabela; RSSSF: abandoned at 1-0 at half-time due to unplayable pitch'
+  [classificacao_final] linhas 214 -> 214; saíram 0; entraram 0; mudaram: situacao 18
+     situacao ('2005/06', 'AS Vairao'): 'vice' -> 'acesso'
+     situacao ('2022/23', 'AS Papenoo'): 'vice' -> 'acesso'
+     situacao ('2015/16', 'AS Arue'): 'vice' -> 'acesso'
+     situacao ('2001/02', 'AS Fei Pi'): 'vice' -> 'acesso'
+     situacao ('2012/13', 'AS Excelsior'): 'vice' -> 'acesso'
+     situacao ('2014/15', 'AS Aorai'): 'vice' -> 'acesso'
+  varreduras: 0 em 23/12 -> 0 hoje; novos 0:
+===== asa-2 =====
+total: edições 4 -> 4; jogos 102 -> 102; gols 448 -> 448; datas vazias 0 -> 0; fora da janela 0 -> 0
+  2015: nclas 5->4
+  [partidas] linhas 102 -> 102; saíram 0; entraram 0; mudaram: observacao 1, resultado_especial 1
+     observacao ('2015', 'rsssf:amsamoa2015:117'): 'vitória do Green Bay sem placar conhecido (a RSSSF diz só quem venceu)' -> 'W.O. a favor do Green Bay; provável W.O.: a RSSSF dá só o vencedor ("lt"), e o Vaitogi United foi excluído depois de dois W.O. (ASA2-003)'
+     resultado_especial ('2015', 'rsssf:amsamoa2015:138'): 'wo' -> 'vit_m'
+  [edicoes] linhas 4 -> 4; saíram 0; entraram 0; mudaram: observacao 1
+     observacao 2015: 'Divisão 2 da FFAS Senior League, 5 clubes (o Pago Youth e o Tafuna Jets voltaram depois de ficar fora em 2014); Tafuna Jets e Vaitogi United excluídos depois de 2 W.O. (os jogos do Tafuna Jets foram anulados); em 2016 as duas divisões viraram uma liga só (FFAS National League)
+  [classificacao_final] linhas 25 -> 24; saíram 1; entraram 0; mudaram: 
+     saíram (amostra): [('2015', 'Tafuna Jets')]
+  [tabelas_publicadas] linhas 25 -> 24; saíram 1; entraram 0; mudaram: 
+     saíram (amostra): [('2015', 'Fase única', '', 'Tafuna Jets')]
+  varreduras: 0 em 23/12 -> 0 hoje; novos 0:
+===== tga-2 =====
+total: edições 6 -> 6; jogos 61 -> 61; gols 228 -> 228; datas vazias 15 -> 15; fora da janela 0 -> 0
+  [partidas] linhas 61 -> 61; saíram 0; entraram 0; mudaram: resultado_especial 3
+     resultado_especial ('2021', 'rsssf:tonga2021:357'): 'wo' -> 'vit_v'
+     resultado_especial ('2021', 'rsssf:tonga2021:356'): 'wo' -> 'vit_v'
+     resultado_especial ('2021', 'rsssf:tonga2021:363'): 'wo' -> 'vit_m'
+  [clubes] linhas 35 -> 35; saíram 0; entraram 0; mudaram: cidade 2
+     cidade Fua'amotu: '' -> "Fua'amotu"
+     cidade Longolongo: '' -> "Nuku'alofa"
+  varreduras: 0 em 23/12 -> 0 hoje; novos 0:
+===== sam-2 =====
+total: edições 13 -> 13; jogos 288 -> 288; gols 1373 -> 1373; datas vazias 0 -> 0; fora da janela 0 -> 0
+  [partidas] linhas 288 -> 288; saíram 0; entraram 0; mudaram: gols_texto 7, observacao 17
+     gols_texto ('2010/11', 'rsssf:samoa2011:460'): 'dates?' -> ''
+     gols_texto ('2010/11', 'rsssf:samoa2011:532'): 'date?' -> ''
+     gols_texto ('2010/11', 'rsssf:samoa2011:410'): 'date?' -> ''
+     gols_texto ('2010/11', 'rsssf:samoa2011:423'): 'date?' -> ''
+     gols_texto ('2010/11', 'rsssf:samoa2011:495'): 'date?' -> ''
+     gols_texto ('2010/11', 'rsssf:samoa2011:519'): 'date?' -> ''
+     observacao ('2010/11', 'rsssf:samoa2011:287'): '' -> 'a RSSSF põe o Adidas B em dois jogos neste dia: data duvidosa'
+     observacao ('2010/11', 'rsssf:samoa2011:525'): '' -> 'a RSSSF põe o Vaiala e o Lupe ole Soaga em dois jogos neste dia: data duvidosa'
+     observacao ('2010/11', 'rsssf:samoa2011:277'): '' -> 'a RSSSF põe o Leauvaa em dois jogos neste dia: data duvidosa'
+     observacao ('2010/11', 'rsssf:samoa2011:478'): '' -> "a RSSSF põe o Fa'atoia United em dois jogos neste dia: data duvidosa"
+     observacao ('2010/11', 'rsssf:samoa2011:472'): '' -> 'a RSSSF põe o Vaimoso em dois jogos neste dia: data duvidosa'
+     observacao ('2010/11', 'rsssf:samoa2011:527'): '' -> "a RSSSF põe o Moata'a B em dois jogos neste dia: data duvidosa"
+  varreduras: 10 em 23/12 -> 10 hoje; novos 0:
+===== tah-1 =====
+total: edições 79 -> 79; jogos 2647 -> 2647; gols 11748 -> 11748; datas vazias 115 -> 124; fora da janela 0 -> 0
+  2001/02: vazias 17->19
+  2005/06: vazias 0->2
+  2006/07: vazias 13->17
+  2014/15: vazias 0->1
+  2020/21: clubes -['AS Pueu'] +['AS Taravao AC']
+  2021/22: clubes -['AS Pueu'] +['AS Taravao AC']
+  2022/23: clubes -['AS Pueu'] +['AS Taravao AC']
+  2023/24: clubes -['AS Pueu'] +['AS Taravao AC']
+  2024/25: clubes -['AS Pueu'] +['AS Taravao AC']
+  2025/26: clubes -['AS Pueu'] +['AS Taravao AC']
+  [partidas] linhas 2647 -> 2647; saíram 0; entraram 0; mudaram: data 9, gols_texto 6, mandante 67, observacao 54, visitante 65
+     data ('2005/06', 'rsssf:tahiti06:117'): '2005-12-09' -> ''
+     data ('2005/06', 'rsssf:tahiti06:130'): '2005-12-18' -> ''
+     data ('2006/07', 'rsssf:tahiti07:94'): '2006-11-02' -> ''
+     data ('2014/15', 'rsssf:tahiti2015:197'): '2015-01-24' -> ''
+     data ('2001/02', 'rsssf:tahiti02:33'): '2001-12-09' -> ''
+     data ('2006/07', 'rsssf:tahiti07:85'): '2006-10-23' -> ''
+     data ('2006/07', 'rsssf:tahiti07:93'): '2006-11-02' -> ''
+     data ('2001/02', 'rsssf:tahiti02:32'): '2001-12-09' -> ''
+     data ('2006/07', 'rsssf:tahiti07:84'): '2006-10-23' -> ''
+     gols_texto ('2014/15', 'rsssf:tahiti2015:195'): 'date?' -> ''
+     gols_texto ('2007/08', 'rsssf:tahiti08:161'): '' -> 'Taufa Neuffer 75'
+     gols_texto ('2005/06', 'rsssf:tahiti06:128'): 'date?' -> ''
+     gols_texto ('2006/07', 'rsssf:tahiti07:91'): 'dates?' -> ''
+     gols_texto ('2005/06', 'rsssf:tahiti06:115'): 'date?' -> ''
+     gols_texto ('2006/07', 'rsssf:tahiti07:82'): 'date ?' -> ''
+     mandante ('2023/24', 'rsssf:tahiti2024:120|ogol:10092905'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2023/24', 'rsssf:tahiti2024:356'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2024/25', 'rsssf:tahiti2025:68'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2024/25', 'rsssf:tahiti2025:194'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2020/21', 'rsssf:tahiti2021:208'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2022/23', 'rsssf:tahiti2023:307'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2022/23', 'rsssf:tahiti2023:293'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2022/23', 'rsssf:tahiti2023:103'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2024/25', 'rsssf:tahiti2025:120'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2023/24', 'rsssf:tahiti2024:138|ogol:10092917'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2022/23', 'rsssf:tahiti2023:301'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2020/21', 'rsssf:tahiti2021:198'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2025/26', 'rsssf:tahiti2026:378'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2023/24', 'rsssf:tahiti2024:344'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2023/24', 'rsssf:tahiti2024:360'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2024/25', 'rsssf:tahiti2025:318'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2024/25', 'rsssf:tahiti2025:238'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2021/22', 'rsssf:tahiti2022:268'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2022/23', 'rsssf:tahiti2023:161'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2023/24', 'rsssf:tahiti2024:157|ogol:10092932'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2020/21', 'rsssf:tahiti2021:143'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2025/26', 'rsssf:tahiti2026:354'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2024/25', 'rsssf:tahiti2025:258'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2020/21', 'rsssf:tahiti2021:274'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2021/22', 'rsssf:tahiti2022:146'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2025/26', 'rsssf:tahiti2026:374'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2022/23', 'rsssf:tahiti2023:314'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2025/26', 'rsssf:tahiti2026:316'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2022/23', 'rsssf:tahiti2023:139'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2022/23', 'rsssf:tahiti2023:62'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2020/21', 'rsssf:tahiti2021:298'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2021/22', 'rsssf:tahiti2022:249'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2020/21', 'rsssf:tahiti2021:159'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2021/22', 'rsssf:tahiti2022:165'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2025/26', 'rsssf:tahiti2026:98'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2025/26', 'rsssf:tahiti2026:135'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2025/26', 'rsssf:tahiti2026:363'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2023/24', 'rsssf:tahiti2024:98'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2024/25', 'rsssf:tahiti2025:115'): 'AS Pueu' -> 'AS Taravao AC'
+     mandante ('2024/25', 'rsssf:tahiti2025:214'): 'AS Pueu' -> 'AS Taravao AC'
+     observacao ('2002/03', 'rsssf:tahiti03:250'): '' -> 'data aproximada (RSSSF)'
+     observacao ('2017/18', 'rsssf:tahiti2018:255'): 'decidido fora de campo' -> 'decidido fora de campo; awarded 0-3, Punaruu forfeited'
+     observacao ('2022/23', 'rsssf:tahiti2023:133'): 'decidido fora de campo' -> 'decidido fora de campo; awarded 3-0; Olympic forfeited'
+     observacao ('2006/07', 'rsssf:tahiti07:40'): '' -> 'data aproximada (RSSSF)'
+     observacao ('1968', 'rsssf:tahiti68:23'): '' -> 'data desconhecida (RSSSF: "dates?")'
+     observacao ('2012/13', 'rsssf:tahiti2013:249'): 'decidido fora de campo' -> 'decidido fora de campo; awarded 0-3, forfait Roniu'
+     visitante ('2023/24', 'rsssf:tahiti2024:168|ogol:10092934'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2022/23', 'rsssf:tahiti2023:110'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2021/22', 'rsssf:tahiti2022:76'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2020/21', 'rsssf:tahiti2021:81'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2022/23', 'rsssf:tahiti2023:150'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2024/25', 'rsssf:tahiti2025:60'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2024/25', 'rsssf:tahiti2025:108'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2022/23', 'rsssf:tahiti2023:353'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2023/24', 'rsssf:tahiti2024:302|ogol:10092972'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2021/22', 'rsssf:tahiti2022:106'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2023/24', 'rsssf:tahiti2024:150|ogol:10092925'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2024/25', 'rsssf:tahiti2025:278'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2022/23', 'rsssf:tahiti2023:343'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2023/24', 'rsssf:tahiti2024:128|ogol:10092910'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2020/21', 'rsssf:tahiti2021:121'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2024/25', 'rsssf:tahiti2025:297'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2020/21', 'rsssf:tahiti2021:104'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2021/22', 'rsssf:tahiti2022:89'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2023/24', 'rsssf:tahiti2024:307'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2022/23', 'rsssf:tahiti2023:69'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2023/24', 'rsssf:tahiti2024:323|ogol:10092983'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2022/23', 'rsssf:tahiti2023:335'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2024/25', 'rsssf:tahiti2025:203'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2023/24', 'rsssf:tahiti2024:86|ogol:10092887'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2022/23', 'rsssf:tahiti2023:84'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2021/22', 'rsssf:tahiti2022:131'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2024/25', 'rsssf:tahiti2025:77'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2025/26', 'rsssf:tahiti2026:347'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2025/26', 'rsssf:tahiti2026:330'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2020/21', 'rsssf:tahiti2021:290'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2024/25', 'rsssf:tahiti2025:125'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2025/26', 'rsssf:tahiti2026:57'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2022/23', 'rsssf:tahiti2023:331'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2023/24', 'rsssf:tahiti2024:66|ogol:10092878'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2021/22', 'rsssf:tahiti2022:255'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2021/22', 'rsssf:tahiti2022:116'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2020/21', 'rsssf:tahiti2021:265'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2020/21', 'rsssf:tahiti2021:279'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2022/23', 'rsssf:tahiti2023:321'): 'AS Pueu' -> 'AS Taravao AC'
+     visitante ('2024/25', 'rsssf:tahiti2025:226'): 'AS Pueu' -> 'AS Taravao AC'
+  [classificacao_final] linhas 346 -> 346; saíram 6; entraram 6; mudaram: 
+     saíram (amostra): [('2020/21', 'AS Pueu'), ('2021/22', 'AS Pueu'), ('2022/23', 'AS Pueu'), ('2023/24', 'AS Pueu'), ('2024/25', 'AS Pueu'), ('2025/26', 'AS Pueu')]
+     entraram (amostra): [('2020/21', 'AS Taravao AC'), ('2021/22', 'AS Taravao AC'), ('2022/23', 'AS Taravao AC'), ('2023/24', 'AS Taravao AC'), ('2024/25', 'AS Taravao AC'), ('2025/26', 'AS Taravao AC')]
+  [tabelas_publicadas] linhas 413 -> 413; saíram 0; entraram 0; mudaram: clube 10
+     clube ('2021/22', 'Fase única', '', 'AS Pueu'): 'AS Pueu' -> 'AS Taravao AC'
+     clube ('2022/23', 'Fase regular', '', 'AS Pueu'): 'AS Pueu' -> 'AS Taravao AC'
+     clube ('2025/26', 'Grupo do rebaixamento', '', 'AS Pueu'): 'AS Pueu' -> 'AS Taravao AC'
+     clube ('2025/26', 'Fase regular', '', 'AS Pueu'): 'AS Pueu' -> 'AS Taravao AC'
+     clube ('2023/24', 'Fase regular', '', 'AS Pueu'): 'AS Pueu' -> 'AS Taravao AC'
+     clube ('2020/21', 'Playoff do título', '', 'AS Pueu'): 'AS Pueu' -> 'AS Taravao AC'
+     clube ('2020/21', 'Fase regular', '', 'AS Pueu'): 'AS Pueu' -> 'AS Taravao AC'
+     clube ('2024/25', 'Fase única', '', 'AS Pueu'): 'AS Pueu' -> 'AS Taravao AC'
+     clube ('2022/23', 'Grupo do rebaixamento', '', 'AS Pueu'): 'AS Pueu' -> 'AS Taravao AC'
+     clube ('2023/24', 'Grupo do rebaixamento', '', 'AS Pueu'): 'AS Pueu' -> 'AS Taravao AC'
+  [clubes] linhas 35 -> 34; saíram 1; entraram 0; mudaram: nomes_fonte 1
+     saíram (amostra): ['AS Pueu']
+     nomes_fonte AS Taravao AC: 'rsssf:AS TAC:2006|rsssf:AS Tac:2005|rsssf:AS Taravao AC:2005-2019|rsssf:TAC:2007-2019' -> 'ogol:AS Pueu:2023|rsssf:AS Pueu:2020-2025|rsssf:AS TAC:2006|rsssf:AS Tac:2005|rsssf:AS Taravao AC:2005-2019|rsssf:Pueu:2020-2025|rsssf:TAC:2007-2019'
+  varreduras: 5 em 23/12 -> 3 hoje; novos 0:
+    (saiu) 2 jogos no mesmo dia: 2001/02 2001-12-09 AS Dragon: AS Pirae 6-0 AS Dragon (Fase regular); AS Dragon 2-0 AS Manu-Ura (Fase regular)
+    (saiu) 2 jogos no mesmo dia: 2001/02 2001-12-09 AS Pirae: AS Vénus 1-1 AS Pirae (Fase regular); AS Pirae 6-0 AS Dragon (Fase regular)
+===== ncl-1 =====
+total: edições 76 -> 76; jogos 2473 -> 2473; gols 9960 -> 9963; datas vazias 14 -> 17; fora da janela 0 -> 0
+  2002/03: vazias 0->2
+  2004/05: gols 438->441
+  2011: vazias 0->1
+  [partidas] linhas 2473 -> 2473; saíram 0; entraram 0; mudaram: data 3, gols_mandante 2, gols_texto 5, gols_visitante 2, observacao 60, resultado_especial 1
+     data ('2002/03', 'rsssf:newcal03:112'): '2002-11-30' -> ''
+     data ('2011', 'rsssf:newcal2011:168'): '2011-04-16' -> ''
+     data ('2002/03', 'rsssf:newcal03:131'): '2002-12-14' -> ''
+     gols_mandante ('2004/05', 'rsssf:newcal05:180'): '3' -> '2'
+     gols_mandante ('2004/05', 'rsssf:newcal05:179'): '' -> '3'
+     gols_texto ('2002/03', 'rsssf:newcal03:110'): 'date?' -> ''
+     gols_texto ('2007/08', 'rsssf:newcal08:49'): 'Marius Mapou 45+2; Michel Hméun 66]       loss to Mont-Dore who fielded a' -> 'Marius Mapou 45+2; Michel Hméun 66'
+     gols_texto ('2011', 'rsssf:newcal2011:166'): 'date?' -> ''
+     gols_texto ('2011', 'rsssf:newcal2011:139'): 'Gorendiawé 14, 40, 86, Ixoée 79]          originally 0-4' -> 'Gorendiawé 14, 40, 86, Ixoée 79'
+     gols_texto ('2002/03', 'rsssf:newcal03:129'): 'Apr' -> ''
+     gols_visitante ('2004/05', 'rsssf:newcal05:180'): '2' -> '1'
+     gols_visitante ('2004/05', 'rsssf:newcal05:179'): '' -> '2'
+     observacao ('2023', 'rsssf:newcal2023:199'): 'decidido fora de campo' -> 'placar em campo 1-1; awarded 3-0; abandoned at 1-1 in 63\' due to "tensions"'
+     observacao ('2011', 'rsssf:newcal2011:122'): 'decidido fora de campo' -> 'decidido fora de campo; awarded 2-0 to Mont-Dore; Sinedo 53, Poatinda 67, 90'
+     observacao ('2002/03', 'rsssf:newcal03:112'): '' -> 'data desconhecida (RSSSF: "date?")'
+     observacao ('2017', 'rsssf:newcal2017:188'): 'ineligible player]' -> ''
+     observacao ('2013', 'rsssf:newcal2013:164'): 'decidido fora de campo' -> 'placar em campo 2-2; awarded 3-0; originally 2-2; ineligible player Gaïtcha; Gaïtcha 1 point deducted'
+     observacao ('2017', 'rsssf:newcal2017:168'): 'decidido fora de campo' -> 'placar em campo 3-2; awarded 0-3, originally 3-2; Tiga fielded ineligible player'
+     resultado_especial ('2004/05', 'rsssf:newcal05:180'): 'awd' -> ''
+  [clubes] linhas 63 -> 63; saíram 0; entraram 0; mudaram: cidade 2, regiao 2
+     cidade AS Wetr: 'Lifou' -> ''
+     cidade Croix Bleue: 'Nouméa' -> 'Ponérihouen'
+     regiao AS Wetr: 'Îles Loyauté' -> 'Sud'
+     regiao Croix Bleue: 'Sud' -> 'Nord'
+  [conferencia] linhas 76 -> 76; saíram 0; entraram 0; mudaram: gols 1
+     gols 2004/05: '438' -> '441'
+  varreduras: 4 em 23/12 -> 3 hoje; novos 0:
+    (saiu) 2 jogos no mesmo dia: 2002/03 2002-12-14 AS Magenta: AS Mont-Dore 2-3 AS Magenta (Fase regional); AS Magenta 3-0 Olympique Nouméa (Fase regional)
+===== fij-1 =====
+total: edições 50 -> 50; jogos 2175 -> 2175; gols 6719 -> 6719; datas vazias 11 -> 14; fora da janela 0 -> 0
+  2001: vazias 0->3
+  [partidas] linhas 2175 -> 2175; saíram 0; entraram 0; mudaram: data 5, gols_texto 4, observacao 31, resultado_especial 1
+     data ('2010', 'rsssf:fiji2010:216'): '2010-05-01' -> '2010-05-02'
+     data ('2001', 'rsssf:fiji01:52'): '2001-02-24' -> ''
+     data ('2001', 'rsssf:fiji01:51'): '2001-02-24' -> ''
+     data ('2010', 'rsssf:fiji2010:219'): '2010-05-01' -> '2010-05-02'
+     data ('2001', 'rsssf:fiji01:143'): '2001-06-16' -> ''
+     gols_texto ('2010', 'rsssf:fiji2010:228'): 'Abbu Zahid 84; Ratu Veresa Toma 40]     originally 1-1; Rewa used player' -> 'Abbu Zahid 84; Ratu Veresa Toma 40'
+     gols_texto ('2001', 'rsssf:fiji01:49'): 'dates unknown' -> ''
+     gols_texto ('2009', 'rsssf:fiji09:327'): 'Simione Tamanisau (2)]                Navua fielded ineligible player' -> 'Simione Tamanisau (2)'
+     gols_texto ('2010', 'rsssf:fiji2010:213'): 'Alvin Avinesh 50]                       following 5 injuries; they had May 2]                                    not taken any reserve players;' -> ''
+     observacao ('2006', 'rsssf:fiji06:78'): 'decidido fora de campo' -> 'placar em campo 2-2; awarded 2-0 to Nadroga, originally 2-2'
+     observacao ('2010', 'rsssf:fiji2010:228'): 'awarded 2-0 on Mar 11, 2011;; corrigido: Lautoka 1-1 Rewa: dado 2-0 ao Lautoka em 11/03/2011 e revogado em 10/07/2011 (o título voltou ao Ba); vale o 1-1, que é o que a tabela conta' -> 'awarded 2-0 on Mar 11, 2011; originally 1-1; Rewa used player wi
+     observacao ('2010', 'rsssf:fiji2010:216'): 'result stood]' -> ''
+     observacao ('2010', 'rsssf:fiji2010:212'): "abandoned at 3-0 in 51' after" -> "abandoned at 3-0 in 51' after Nasinu had only 6 players left following 5 injuries; they had not taken any reserve players; result stood"
+     observacao ('2001', 'rsssf:fiji01:52'): '' -> 'data desconhecida (RSSSF: "dates unknown")'
+     observacao ('1999', 'rsssf:fiji99:98'): '' -> 'awd for Labasa'
+     resultado_especial ('2004', 'rsssf:fiji04:245'): 'awd' -> 'wo'
+  [conferencia] linhas 50 -> 50; saíram 0; entraram 0; mudaram: gols_com_autor 2
+     gols_com_autor 2010: '42' -> '43'
+     gols_com_autor 2001: '1' -> '0'
+  [gols] 191 -> 191; partidas com nº de gols mudado 2: [('2001-0057', (1, 0)), ('2010-0047', (0, 1))]
+  varreduras: 46 em 23/12 -> 45 hoje; novos 0:
+    (saiu) 2 jogos no mesmo dia: 2001 2001-06-16 Lautoka: Lautoka 1-0 Navua (Fase única); Nasinu 2-0 Lautoka (Fase única)
+===== png-1 =====
+total: edições 19 -> 19; jogos 1337 -> 1337; gols 4704 -> 4704; datas vazias 1 -> 1; fora da janela 0 -> 0
+  [partidas] linhas 1337 -> 1337; saíram 0; entraram 0; mudaram: data 1, observacao 46
+     data ('2013', 'rsssf:png2012a:106|ogol:4316288'): '2013-04-01' -> '2013-03-30'
+     observacao ('2014', 'rsssf:png2014:152'): "abandoned at 0-3 in 70' due to; corrigido: a final foi abandonada aos 70' com 0-3 (violência da torcida); o resultado ficou e o Hekari United foi o campeão (lista de campeões da RSSSF)" -> "abandoned at 0-3 in 70' due to crowd violence; corrigido: a fi
+     observacao ('2023', 'rsssf:png2023:158'): 'jogo não disputado: placar dado pela federação' -> 'jogo não disputado: placar dado pela federação; not played; awarded 3-0'
+     observacao ('2023', 'rsssf:png2023:90'): 'jogo não disputado: placar dado pela federação' -> 'jogo não disputado: placar dado pela federação; not played; awarded 3-0'
+     observacao ('2010/11', 'rsssf:png2011:114'): 'jogo não disputado: placar dado pela federação' -> 'placar em campo 3-0; awarded 0-3; originally 3-0; Gigira used ineligible player'
+     observacao ('2023', 'rsssf:png2023:109'): 'jogo não disputado: placar dado pela federação' -> "placar em campo 0-2; awarded 0-3; abandoned at 0-2 in 70' due to attack against linesman by Wawens players"
+     observacao ('2018', 'rsssf:png2018:108'): 'jogo não disputado: placar dado pela federação' -> 'jogo não disputado: placar dado pela federação; awarded 3-0'
+  varreduras: 5 em 23/12 -> 5 hoje; novos 0:
+===== cok-1 =====
+total: edições 53 -> 53; jogos 817 -> 817; gols 3679 -> 3679; datas vazias 20 -> 20; fora da janela 0 -> 0
+  [partidas] linhas 817 -> 817; saíram 0; entraram 0; mudaram: gols_texto 1, observacao 17
+     gols_texto ('2000', 'rsssf:cook01:20'): 'Dec' -> ''
+     observacao ('2013', 'rsssf:cook2013:109'): 'jogo não disputado: placar dado pela federação' -> 'jogo não disputado: placar dado pela federação; awarded 3-0, Takuvaine dns'
+     observacao ('2015', 'rsssf:cook2015:66'): 'placar em campo 3-5' -> 'placar em campo 3-5; awarded 3-0; originally 3-5'
+     observacao ('2013', 'rsssf:cook2013:36'): 'jogo não disputado: placar dado pela federação' -> 'jogo não disputado: placar dado pela federação; awarded 0-3, Matavera dns'
+     observacao ('2006', 'rsssf:cook06a:40'): '' -> 'data aproximada (RSSSF)'
+     observacao ('2000', 'rsssf:cook01:23'): '' -> 'data desconhecida (RSSSF: "Dec")'
+     observacao ('2000', 'rsssf:cook01:27'): '' -> 'data desconhecida (RSSSF: "Dec")'
+  varreduras: 0 em 23/12 -> 0 hoje; novos 0:
+===== sam-1 =====
+total: edições 36 -> 36; jogos 1451 -> 1451; gols 7306 -> 7306; datas vazias 39 -> 39; fora da janela 0 -> 0
+  [partidas] linhas 1451 -> 1451; saíram 0; entraram 0; mudaram: gols_texto 1, observacao 110
+     gols_texto ('2001', 'rsssf:samoa01:18'): 'Sep' -> ''
+     observacao ('2025', 'rsssf:samoa2025a:248'): 'jogo não disputado: placar dado pela federação' -> 'jogo não disputado: placar dado pela federação; awarded 3-0, USP dns'
+     observacao ('2019', 'rsssf:samoa2019:124'): 'placar em campo 1-0' -> 'placar em campo 1-0; awarded 0-3, originally 1-0'
+     observacao ('2005', 'rsssf:samoa05:88'): '' -> 'data aproximada (RSSSF)'
+     observacao ('2023', 'rsssf:samoa2024:232'): 'jogo não disputado: placar dado pela federação' -> 'jogo não disputado: placar dado pela federação; awarded 0-3'
+     observacao ('2026', 'rsssf:samoa2026:205'): 'jogo não disputado: placar dado pela federação' -> 'jogo não disputado: placar dado pela federação; awarded 0-3'
+     observacao ('2018', 'rsssf:samoa2018:131'): 'jogo não disputado: placar dado pela federação' -> 'jogo não disputado: placar dado pela federação; awarded 3-0'
+  varreduras: 1 em 23/12 -> 1 hoje; novos 0:
+===== van-1 =====
+total: edições 16 -> 16; jogos 259 -> 259; gols 1230 -> 1230; datas vazias 0 -> 0; fora da janela 1 -> 1
+  [partidas] linhas 259 -> 259; saíram 0; entraram 0; mudaram: observacao 2
+     observacao ('2016', 'rsssf:vanuatu2017:155'): 'jogo não disputado: placar dado pela federação' -> 'jogo não disputado: placar dado pela federação; awarded 3-0, Rainbow forfeited'
+     observacao ('2016', 'rsssf:vanuatu2017:160'): 'jogo não disputado: placar dado pela federação' -> 'jogo não disputado: placar dado pela federação; awarded 3-0, Rainbow forfeited'
+  varreduras: 0 em 23/12 -> 0 hoje; novos 0:
+===== sol-1 =====
+total: edições 25 -> 25; jogos 1464 -> 1464; gols 5857 -> 5857; datas vazias 3 -> 3; fora da janela 0 -> 0
+  [partidas] linhas 1464 -> 1464; saíram 0; entraram 0; mudaram: observacao 30
+     observacao ('2013/14', 'rsssf:solom2013:111'): 'jogo não disputado: placar dado pela federação' -> 'jogo não disputado: placar dado pela federação; awarded 0-3; Marist disqualified'
+     observacao ('2013/14', 'rsssf:solom2013:59|ogol:3571105'): 'placar em campo 0-0' -> 'placar em campo 0-0; awarded 3-0; originally 0-0'
+     observacao ('2025', 'rsssf:solom2025:185|ogol:11479006'): 'placar em campo 1-0' -> 'placar em campo 1-0; awarded 3-0, originally 1-0'
+     observacao ('2013/14', 'rsssf:solom2013:44|ogol:3571099'): 'placar em campo 2-2' -> 'placar em campo 2-2; awarded 0-3; originally 2-2'
+     observacao ('2013/14', 'rsssf:solom2013:49|ogol:3571100'): 'placar em campo 0-1' -> 'placar em campo 0-1; awarded 0-3; originally 0-1'
+     observacao ('2025', 'rsssf:solom2025:215|ogol:11924712'): '' -> 'match postponed on Sep 28 due to weather conditions and not refixtured but awarded as 0-0 in the standings'
+  varreduras: 6 em 23/12 -> 6 hoje; novos 0:
+===== nzl-1 =====
+total: edições 56 -> 56; jogos 7849 -> 7849; gols 27683 -> 27683; datas vazias 3875 -> 3875; fora da janela 0 -> 0
+  [partidas] linhas 7849 -> 7849; saíram 0; entraram 0; mudaram: gols_texto 1, observacao 9
+     gols_texto ('2006/07', 'rsssf:nz07:72'): "Grant Young 87']                    originally 0-1; Auckland fielded" -> "Grant Young 87'"
+     observacao ('2017/18', 'rsssf:nz2018:117'): "ineligible player (Micah Lea'alafa)]" -> ''
+     observacao ('2017/18', 'rsssf:nz2018:116'): 'decidido fora de campo; awarded 0-3; originally 3-1, Auckland fielded' -> "placar em campo 3-1; awarded 0-3; originally 3-1, Auckland fielded ineligible player (Micah Lea'alafa)"
+     observacao ('2013/14', 'rsssf:nz2014:95'): 'decidido fora de campo; awarded 3-0, originally 1-3' -> 'placar em campo 1-3; awarded 3-0, originally 1-3'
+     observacao ('2019/20', 'rsssf:nz2020:45'): 'Southern fielded ineligible player]' -> ''
+     observacao ('2019/20', 'rsssf:nz2020:44'): 'decidido fora de campo; awarded 0-3; originally 4-0,' -> 'placar em campo 4-0; awarded 0-3; originally 4-0, Southern fielded ineligible player'
+     observacao ('2018/19', 'rsssf:nz2019:192'): 'of terrorist attack in Christchurch]' -> ''
+  varreduras: 7 em 23/12 -> 7 hoje; novos 0:

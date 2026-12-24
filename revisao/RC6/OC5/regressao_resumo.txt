@@ -1,0 +1,32 @@
+RC6/OC5 — regressão das 9 copas da Oceania (24/12/2026): pacote de 80eeaa61 (1ª revisão de 23/12) x pacote atual
+(depois de 66d93b53 parte 1, f6744817 parte 5 e c930d3c1 parte 6). Scripts: regressao.py (saída completa em
+regressao_saida_completa.txt), checar_vit.py, checar_classif_minima.py, varreduras.py (saídas *_saida.txt).
+
+Nenhuma copa está no site nem em painel/dados/ (nenhum painel/dados/<slug>-copa.js).
+
+cok-copa: 45 edições; jogos 104 -> 103 (1984 sai: D-169); classificação 126 -> 148 (classificação mínima, COKC-008).
+  wo 5 -> vit_m 3 + 2 semifinais de 2011 com placar (COKC-001/002); datas 2013/2016/2017 (COKC-004/005); autor 2011
+  (COKC-006); nota 2024 (COKC-007). Tudo explicado. Só a 2007 fica com gols 0-0 na classificação (OC5-N01).
+tah-copa: 82 edições; 612 jogos iguais; classificação 554 -> 639 (TAHC-008); wo 47 -> vit_m 31 + vit_v 16 (TAHC-004);
+  2005 voltas sem data (TAHC-001); ASPT -> AS PTT (TAHC-003); 6 datas FTF (TAHC-005); 56 jogos "Oitavas de final"
+  (TAHC-006); "?" fora (TAHC-007); obs 2000 (TAHC-002); AS Pueu 2020/21+ -> AS Taravao AC, 3º de 2022 (TAH2-002, parte 6);
+  formato "jogos incompletos:" no começo (parte 1). Tudo explicado.
+ncl-copa: 71 edições; 549 jogos iguais; classificação 517 -> 605 (NCLC-005); wo 18 -> vit 17 + 1 W.O. de verdade
+  (NCLC-004); AS Wet -> AS Wetr (Sud), ES Wetr à parte (D-171, NCLC-007); Croix Bleue Nord/Ponérihouen (NCLC-002);
+  final 2010 com data (NCLC-003); obs 1985/1988 (NCLC-006); obs 1991 (NCLC-001). Tudo explicado. Falta 2003/04 "awd".
+tga-copa: 18 edições; 55 jogos; classificação 36 -> 58 (TGAC-005 e classificação mínima); wo 3 -> vit_m 2 + w/o 2009;
+  1988 com data (TGAC-003); pênaltis 2020 invertidos (D-170). Tudo explicado.
+sam-copa: classificação 21 -> 30 (SAMC-002 e mínima); 1999 wo 5 -> vit 5 (SAMC-001). Explicado.
+asa-copa: classificação 15 -> 21 (mínima); 2013 estádio/autores, 2014 data (ASAC-001/002). Explicado.
+tuv-copa: classificação 45 -> 79 (mínima); finais 2020/2023 vit_m (TUVC-002); artilheiros 2 -> 0 (TUVC-001). Explicado.
+fij-copa: 518 jogos e 268 linhas iguais; wo 3 -> vit 3 (FIJC-001); só o formato com "jogos incompletos" na frente.
+sol-copa: só a nota do KOSSA (SOLC-001).
+
+Campeões e vices: nenhum trocado (só o vice de 1984 da cok-copa sai, pela D-169). Nenhum jogo sumido sem explicação,
+nenhuma data perdida sem explicação (as 4 de 2005 da tah-copa saem pelo TAHC-001), nenhum clube duplicado novo.
+Finais vit_m/vit_v: vencedor = campeão em todas (12), placar vazio em todas.
+Varreduras: tah-copa 9 -> 0 (os repetidos de 2005 sumiram); fij-copa 125 casos de clube com 2 jogos no dia, todos já
+existentes (torneio concentrado; FIJC-002); nada novo nas outras.
+Classificação mínima: igual em todas, menos a cok-copa 2007 (OC5-N01). tuv-copa 2018 com 1 linha e jogos: nao-e-erro (TUVC-005).
+Documentação desatualizada: tuv-copa (artilheiros 2020, "wo") e tah-copa (ASPT) (OC5-N02).
+TGAC-002: Wayback da TFA archives-285 (19/07/2019) dá 2-2 depois da prorrogação e pênaltis para o Marist (4-3 = 2-2 + 2-1).

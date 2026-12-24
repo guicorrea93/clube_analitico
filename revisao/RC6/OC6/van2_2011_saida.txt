@@ -1,0 +1,19 @@
+jogos 56 datas 2011-09-29 2012-03-17 sem data 0
+fontes Counter({'ogol': 56}) obs Counter({'': 55, 'corrigido: o ogol dá 4-0; a tabela da RSSSF conta 3-0 (o Spi': 1})
+1 Amicale tabela [14, 12, 1, 1, 50, 4, 37] jogos [14, 12, 1, 1, 50, 4, 37] OK 
+2 Tafea tabela [14, 11, 0, 3, 35, 8, 33] jogos [14, 11, 0, 3, 35, 8, 33] OK 
+3 Shepherds United tabela [14, 7, 2, 5, 25, 24, 23] jogos [14, 7, 2, 5, 25, 24, 23] OK 
+4 Tupuji Imere tabela [14, 5, 3, 6, 14, 27, 18] jogos [14, 5, 3, 6, 14, 27, 18] OK 
+5 Seveners United tabela [14, 4, 4, 6, 15, 24, 16] jogos [14, 4, 4, 6, 15, 24, 16] OK 
+6 Spirit 08 tabela [14, 4, 3, 7, 18, 20, 15] jogos [14, 4, 3, 7, 19, 20, 15] DIFERE 
+7 Ifira Black Bird tabela [14, 3, 1, 10, 13, 40, 10] jogos [14, 3, 1, 10, 13, 40, 10] OK 
+8 Teouma Academy tabela [14, 2, 2, 10, 13, 36, 8] jogos [14, 2, 2, 10, 13, 37, 8] DIFERE "Relegated: Teouma Academy" (nota da RSSSF)
+clubes nos jogos fora da tabela: set()
+Spirit x Teouma: 2011-11-26 Spirit 08 4-0 Teouma Academy esp='' gt='' obs='corrigido: o ogol dá 4-0; a tabela da RSSSF conta 3-0 (o Spirit 08 com 18 gols pró e o Teouma com 36 contra)'
+clube 2x no mesmo dia: []
+--- 2018/19 Tupuji x Galaxy (pacote)
+  2018-12-02 ABM Galaxy 5-0 Tupuji Imere esp='' gt='' obs=''
+  2019-02-09 Tupuji Imere - ABM Galaxy esp='vit_v' gt='' obs='vitória do ABM Galaxy sem placar conhecido (a RSSSF diz só quem venceu; a tabela conta o jogo sem os gols); data aproximada (RSSSF)'
+  ogol revisao/VAN2\ogol_133644.csv 6893622,2018-12-01,,ABM Galaxy,Tupuji Imere,238870,27825,5,0,5-0,R6,6,https://www.ogol.com.br/jogo/2018-12-01-abm-galaxy-tupuji-imere/6893622
+  ogol revisao/VAN2\ogol_133644.csv 6893651,2019-03-30,,Tupuji Imere,ABM Galaxy,27825,238870,0,1,0-1,R14,14,https://www.ogol.com.br/jogo/2019-03-30-tupuji-imere-abm-galaxy/6893651
+  ogol revisao/VAN2\ogol_160459.csv 8395021,2019-11-16,,ABM Galaxy,Tupuji Imere,238870,27825,2,0,2-0,C,,https://www.ogol.com.br/jogo/2019-11-16-abm-galaxy-tupuji-imere/8395021

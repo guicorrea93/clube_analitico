@@ -1,0 +1,181 @@
+1923 clubes novos: ['Wellington United', 'Western Suburbs'] | clubes sumidos: ['Diamond', 'Hospital']
+1924 clubes novos: ['Wellington United', 'Western Suburbs'] | clubes sumidos: ['Diamond', 'Hospital']
+1925 clubes novos: ['Wellington United', 'Western Suburbs'] | clubes sumidos: ['Diamond', 'Hospital']
+1926 terceiro: 'Hospital' -> 'Western Suburbs' | clubes novos: ['Western Suburbs'] | clubes sumidos: ['Hospital']
+1927 clubes novos: ['Wellington United', 'Western Suburbs'] | clubes sumidos: ['Diamond', 'Hospital']
+1928 clubes novos: ['Wellington United', 'Western Suburbs'] | clubes sumidos: ['Diamond', 'Hospital']
+1929 terceiro: 'Auckland Thistle' -> 'Christchurch Thistle' | clubes novos: ['Western Suburbs'] | clubes sumidos: ['Hospital']
+1931 campeao: 'Tramurewa' -> 'Manurewa' | clubes novos: ['Manurewa'] | clubes sumidos: ['Tramurewa']
+1932 clubes novos: ['Manurewa', 'Western Suburbs'] | clubes sumidos: ['Hospital', 'Tramurewa']
+1933 clubes novos: ['Western Suburbs'] | clubes sumidos: ['Hospital']
+1935 campeao: 'Hospital' -> 'Western Suburbs' | clubes novos: ['Western Suburbs'] | clubes sumidos: ['Hospital']
+1936 clubes novos: ['Western Suburbs'] | clubes sumidos: ['Hospital']
+1940 clubes novos: ['Western Suburbs'] | clubes sumidos: ['Hospital']
+1952 campeao: '' -> 'North Shore United' | co: '' -> 'Western AFC' | terceiro: '' -> 'Seatoun' | cf: 0 -> 9
+1962 clubes novos: ['New Plymouth Rangers'] | clubes sumidos: ['New Plymouth Old Boys']
+1964 clubes novos: ['New Plymouth Rangers'] | clubes sumidos: ['New Plymouth Old Boys']
+1965 gols: 590 -> 588 | cf: 101 -> 102 | especiais: {'n/p': 1} -> {'wo': 1, 'n/p': 1} | clubes novos: ['New Plymouth Rangers', 'Wellington United (1964-1967)'] | clubes sumidos: ['New Plymouth Old Boys']
+1966 cf: 90 -> 92 | clubes novos: ['New Plymouth Rangers', 'Wellington United (1964-1967)', 'Western Suburbs (Wanganui)'] | clubes sumidos: ['New Plymouth Old Boys']
+1967 gols: 456 -> 454 | cf: 93 -> 95 | especiais: {} -> {'wo': 1} | clubes novos: ['New Plymouth Rangers', 'Wellington United (1964-1967)', 'Western Suburbs (Wanganui)'] | clubes sumidos: ['New Plymouth Old Boys']
+1968 cf: 89 -> 90 | clubes novos: ['New Plymouth Rangers', 'Western Suburbs (Wanganui)'] | clubes sumidos: ['New Plymouth Old Boys']
+1969 gols: 384 -> 382 | cf: 88 -> 89 | especiais: {} -> {'wo': 1} | clubes novos: ['New Plymouth Rangers', "Shamrock (Hawke's Bay)"] | clubes sumidos: ['New Plymouth Old Boys']
+1970 gols: 471 -> 463 | especiais: {} -> {'wo': 4} | clubes novos: ['New Plymouth Rangers'] | clubes sumidos: ['New Plymouth Old Boys']
+1971 gols: 392 -> 388 | cf: 96 -> 95 | especiais: {} -> {'wo': 2} | clubes novos: ['New Plymouth Rangers'] | clubes sumidos: ['New Plymouth Old Boys', 'Waterside Karori']
+1972 clubes novos: ['New Plymouth Rangers'] | clubes sumidos: ['New Plymouth Old Boys']
+1973 clubes novos: ['New Plymouth Rangers'] | clubes sumidos: ['New Plymouth Old Boys']
+1976 gols: 638 -> 636 | especiais: {} -> {'wo': 1} | clubes novos: ['New Plymouth Rangers'] | clubes sumidos: ['New Plymouth Old Boys']
+1977 gols: 598 -> 596 | especiais: {} -> {'wo': 1} | clubes novos: ['New Plymouth Rangers'] | clubes sumidos: ['New Plymouth Old Boys']
+1978 gols: 603 -> 602 | clubes novos: ['New Plymouth Rangers'] | clubes sumidos: ['New Plymouth Old Boys']
+1979 gols: 514 -> 512 | cf: 131 -> 132 | especiais: {'wo': 4} -> {'wo': 5} | clubes novos: ['New Plymouth Rangers', 'Porirua City'] | clubes sumidos: ['New Plymouth Old Boys']
+1980 gols: 551 -> 547 | especiais: {} -> {'wo': 2} | clubes novos: ['New Plymouth Rangers'] | clubes sumidos: ['New Plymouth Old Boys']
+1985 gols: 559 -> 557 | especiais: {'wo': 1} -> {'wo': 2} | clubes novos: ['New Plymouth Rangers'] | clubes sumidos: ['New Plymouth Old Boys']
+1986 clubes novos: ['New Plymouth Rangers', 'Waikato United'] | clubes sumidos: ['AFC Waikato', 'New Plymouth Old Boys']
+1987 gols: 531 -> 520 | especiais: {'wo': 1} -> {'wo': 5, 'vit_m': 1} | clubes novos: ['New Plymouth Rangers', 'Waikato United'] | clubes sumidos: ['AFC Waikato', 'New Plymouth Old Boys']
+1988 clubes novos: ['New Plymouth Rangers'] | clubes sumidos: ['New Plymouth Old Boys']
+1989 clubes novos: ['Rangers (New Plymouth)'] | clubes sumidos: ['New Plymouth Old Boys']
+1990 clubes novos: ['New Plymouth Rangers'] | clubes sumidos: ['New Plymouth Old Boys']
+1991 clubes novos: ['New Plymouth Rangers'] | clubes sumidos: ['New Plymouth Old Boys']
+1992 sem_data: 140 -> 139 | clubes novos: ['New Plymouth Rangers'] | clubes sumidos: ['New Plymouth Old Boys']
+1993 clubes novos: ['New Plymouth Rangers'] | clubes sumidos: ['New Plymouth Old Boys']
+1998 cf: 132 -> 131 | clubes sumidos: ['Western Subrubs']
+1999 cf: 131 -> 132 | clubes novos: ['Eastern Suburbs (Whangarei)']
+2001 gols: 576 -> 574 | especiais: {} -> {'wo': 1}
+2002 gols: 544 -> 528 | especiais: {'wo': 1} -> {'wo': 9}
+2004 cf: 134 -> 133 | clubes novos: ['Mad Hatters'] | clubes sumidos: ['Madhatters', 'Marist Palm. North']
+2005 jogos: 127 -> 128 | sem_data: 112 -> 113 | especiais: {} -> {'wo': 1, 'awd': 1} | clubes novos: ['Royal Navy (Auckland)'] | clubes sumidos: ['Petone Wests']
+2008 cf: 131 -> 132 | especiais: {} -> {'awd': 1} | clubes novos: ['Western (Taranaki)']
+2009 cf: 129 -> 130 | clubes novos: ['Western (Taranaki)']
+2011 clubes novos: ['Nelson United'] | clubes sumidos: ['FC Nelson']
+2012 clubes novos: ['Nelson United'] | clubes sumidos: ['FC Nelson']
+2013 gols: 612 -> 607 | especiais: {'wo': 1} -> {'awd': 1, 'wo': 1} | clubes novos: ['Nelson United'] | clubes sumidos: ['FC Nelson']
+2014 cf: 127 -> 126 | clubes novos: ['Nelson United'] | clubes sumidos: ['FC Nelson', 'Northern Heart']
+2015 especiais: {} -> {'awd': 1} | clubes novos: ['Nelson United'] | clubes sumidos: ['FC Nelson']
+2016 clubes novos: ['Nelson United'] | clubes sumidos: ['FC Nelson']
+2017 clubes novos: ['Nelson United'] | clubes sumidos: ['FC Nelson']
+2018 clubes novos: ['Nelson United'] | clubes sumidos: ['FC Nelson']
+2019 cf: 132 -> 133 | especiais: {} -> {'awd': 1} | clubes novos: ['Central SC (Blenheim)', 'Nelson United'] | clubes sumidos: ['FC Nelson']
+2021 especiais: {'wo': 1} -> {'awd': 1, 'wo': 1} | clubes novos: ['Nelson United'] | clubes sumidos: ['FC Nelson']
+2022 cf: 130 -> 129 | sem_data: 3 -> 2 | especiais: {'wo': 1} -> {'wo': 1, 'awd': 1} | clubes novos: ['Nelson United'] | clubes sumidos: ['FC Nelson', 'Island Bay United Marist']
+2023 gols: 622 -> 619 | cf: 129 -> 130 | sem_data: 6 -> 5 | fora: 4 -> 0 | especiais: {} -> {'wo': 1} | clubes novos: ['Central SC (Blenheim)', 'Nelson United'] | clubes sumidos: ['FC Nelson']
+2024 sem_data: 3 -> 2 | clubes novos: ['Nelson United'] | clubes sumidos: ['FC Nelson']
+2025 cf: 121 -> 122 | clubes novos: ['Central SC (Blenheim)', 'Nelson United'] | clubes sumidos: ['FC Nelson']
+2026 clubes novos: ['Nelson United'] | clubes sumidos: ['FC Nelson']
+clubes.csv novos: ['Central SC (Blenheim)', 'Eastern Suburbs (Whangarei)', 'Rangers (New Plymouth)', 'Wellington United (1964-1967)', 'Western (Taranaki)', 'Western Suburbs (Wanganui)']
+clubes.csv sumidos: ['AFC Waikato', 'Diamond', 'FC Nelson', 'Hospital', 'Island Bay United Marist', 'Madhatters', 'Marist Palm. North', 'New Plymouth Old Boys', 'Northern Heart', 'Petone Wests', 'Tramurewa', 'Western Subrubs']
+jogos só no antigo: []
+jogos só no atual: [('2005/rsssf:nz05:384', '2005-0001', 'Royal Navy (Auckland)', 'Three Kings United')]
+campos mudados (jogos): {'mandante': 80, 'visitante': 70, 'observacao': 126, 'fase': 1, 'grupo': 705, 'gols_mandante': 33, 'gols_visitante': 33, 'resultado_especial': 39, 'data': 8, 'gols_texto': 112}
+MUDOU 1929-0004 fase 'Final' -> 'Fase regional' | Auckland Thistle x Auckland YMCA
+MUDOU 1965-0018 gols_mandante '2' -> '' | Greerton Rovers x Kawerau Town
+MUDOU 1965-0018 gols_visitante '0' -> '' | Greerton Rovers x Kawerau Town
+MUDOU 1965-0018 resultado_especial '' -> 'wo' | Greerton Rovers x Kawerau Town
+MUDOU 1967-0019 gols_mandante '2' -> '' | Celtic (Christchurch) x University of Canterbury
+MUDOU 1967-0019 gols_visitante '0' -> '' | Celtic (Christchurch) x University of Canterbury
+MUDOU 1967-0019 resultado_especial '' -> 'wo' | Celtic (Christchurch) x University of Canterbury
+MUDOU 1969-0030 gols_mandante '2' -> '' | Christchurch Technical x Woolston
+MUDOU 1969-0030 gols_visitante '0' -> '' | Christchurch Technical x Woolston
+MUDOU 1969-0030 resultado_especial '' -> 'wo' | Christchurch Technical x Woolston
+MUDOU 1970-0023 gols_mandante '2' -> '' | Kiwi United x Winchester
+MUDOU 1970-0023 gols_visitante '0' -> '' | Kiwi United x Winchester
+MUDOU 1970-0023 resultado_especial '' -> 'wo' | Kiwi United x Winchester
+MUDOU 1970-0028 gols_mandante '2' -> '' | Nelson United x Nelson City
+MUDOU 1970-0028 gols_visitante '0' -> '' | Nelson United x Nelson City
+MUDOU 1970-0028 resultado_especial '' -> 'wo' | Nelson United x Nelson City
+MUDOU 1970-0056 gols_mandante '2' -> '' | Nelson United x Richmond Athletic
+MUDOU 1970-0056 gols_visitante '0' -> '' | Nelson United x Richmond Athletic
+MUDOU 1970-0056 resultado_especial '' -> 'wo' | Nelson United x Richmond Athletic
+MUDOU 1970-0064 gols_mandante '2' -> '' | Wanganui East Athletic x Wanganui City
+MUDOU 1970-0064 gols_visitante '0' -> '' | Wanganui East Athletic x Wanganui City
+MUDOU 1970-0064 resultado_especial '' -> 'wo' | Wanganui East Athletic x Wanganui City
+MUDOU 1971-0013 gols_mandante '2' -> '' | North Shore United x Auckland University
+MUDOU 1971-0013 gols_visitante '0' -> '' | North Shore United x Auckland University
+MUDOU 1971-0013 resultado_especial '' -> 'wo' | North Shore United x Auckland University
+MUDOU 1971-0076 gols_mandante '2' -> '' | Nelson United x Gisborne Thistle
+MUDOU 1971-0076 gols_visitante '0' -> '' | Nelson United x Gisborne Thistle
+MUDOU 1971-0076 resultado_especial '' -> 'wo' | Nelson United x Gisborne Thistle
+MUDOU 1976-0058 gols_mandante '2' -> '' | Glen Carron x Linton Army
+MUDOU 1976-0058 gols_visitante '0' -> '' | Glen Carron x Linton Army
+MUDOU 1976-0058 resultado_especial '' -> 'wo' | Glen Carron x Linton Army
+MUDOU 1977-0123 gols_mandante '0' -> '' | Stokes Valley x Wellington United
+MUDOU 1977-0123 gols_visitante '2' -> '' | Stokes Valley x Wellington United
+MUDOU 1977-0123 resultado_especial '' -> 'wo' | Stokes Valley x Wellington United
+MUDOU 1978-0041 gols_mandante '2' -> '' | Taupo x ATG
+MUDOU 1978-0041 gols_visitante '0' -> '' | Taupo x ATG
+MUDOU 1978-0041 resultado_especial '' -> 'wo' | Taupo x ATG
+MUDOU 1978-0121 gols_mandante '' -> '1' | Mount Wellington x Courier Rangers
+MUDOU 1978-0121 gols_visitante '' -> '0' | Mount Wellington x Courier Rangers
+MUDOU 1978-0121 resultado_especial 'wo' -> '' | Mount Wellington x Courier Rangers
+MUDOU 1979-0048 gols_mandante '2' -> '' | Gisborne City x Hastings City
+MUDOU 1979-0048 gols_visitante '0' -> '' | Gisborne City x Hastings City
+MUDOU 1979-0048 resultado_especial '' -> 'wo' | Gisborne City x Hastings City
+MUDOU 1980-0012 gols_mandante '2' -> '' | Mangere Town x Franklin High School Old Boys
+MUDOU 1980-0012 gols_visitante '0' -> '' | Mangere Town x Franklin High School Old Boys
+MUDOU 1980-0012 resultado_especial '' -> 'wo' | Mangere Town x Franklin High School Old Boys
+MUDOU 1980-0033 gols_mandante '0' -> '' | Arakura x Victoria University
+MUDOU 1980-0033 gols_visitante '2' -> '' | Arakura x Victoria University
+MUDOU 1980-0033 resultado_especial '' -> 'wo' | Arakura x Victoria University
+MUDOU 1985-0044 gols_mandante '2' -> '' | Burwood x Hornby United
+MUDOU 1985-0044 gols_visitante '0' -> '' | Burwood x Hornby United
+MUDOU 1985-0044 resultado_especial '' -> 'wo' | Burwood x Hornby United
+MUDOU 1987-0002 gols_mandante '2' -> '' | Wellington Marist x Newlands Paparangi
+MUDOU 1987-0002 gols_visitante '0' -> '' | Wellington Marist x Newlands Paparangi
+MUDOU 1987-0002 resultado_especial '' -> 'wo' | Wellington Marist x Newlands Paparangi
+MUDOU 1987-0021 gols_mandante '0' -> '' | Wellington WMC x Porirua City
+MUDOU 1987-0021 gols_visitante '2' -> '' | Wellington WMC x Porirua City
+MUDOU 1987-0021 resultado_especial '' -> 'wo' | Wellington WMC x Porirua City
+MUDOU 1987-0056 gols_mandante '1' -> '' | Massey University x Red Sox
+MUDOU 1987-0056 gols_visitante '2' -> '' | Massey University x Red Sox
+MUDOU 1987-0056 resultado_especial '' -> 'vit_m' | Massey University x Red Sox
+MUDOU 1987-0080 gols_mandante '2' -> '' | Waihopai x Nomads United
+MUDOU 1987-0080 gols_visitante '0' -> '' | Waihopai x Nomads United
+MUDOU 1987-0080 resultado_especial '' -> 'wo' | Waihopai x Nomads United
+MUDOU 1987-0093 gols_mandante '2' -> '' | Massey University x Wellington United
+MUDOU 1987-0093 gols_visitante '0' -> '' | Massey University x Wellington United
+MUDOU 1987-0093 resultado_especial '' -> 'wo' | Massey University x Wellington United
+MUDOU 1992-0141 data '' -> '1992-09-27' | Miramar Rangers x Waikato United
+MUDOU 2001-0004 gols_mandante '2' -> '' | Papatoetoe x St Peter's College
+MUDOU 2001-0004 gols_visitante '0' -> '' | Papatoetoe x St Peter's College
+MUDOU 2001-0004 resultado_especial '' -> 'wo' | Papatoetoe x St Peter's College
+MUDOU 2002-0005 gols_mandante '0' -> '' | Sacred Heart College x Mangere United
+MUDOU 2002-0005 gols_visitante '2' -> '' | Sacred Heart College x Mangere United
+MUDOU 2002-0005 resultado_especial '' -> 'wo' | Sacred Heart College x Mangere United
+MUDOU 2002-0012 gols_mandante '2' -> '' | Waitaki Boys High School x Roxburgh School
+MUDOU 2002-0012 gols_visitante '0' -> '' | Waitaki Boys High School x Roxburgh School
+MUDOU 2002-0012 resultado_especial '' -> 'wo' | Waitaki Boys High School x Roxburgh School
+MUDOU 2002-0016 gols_mandante '0' -> '' | Whakatane High School x Ngaruawahia United
+MUDOU 2002-0016 gols_visitante '2' -> '' | Whakatane High School x Ngaruawahia United
+MUDOU 2002-0016 resultado_especial '' -> 'wo' | Whakatane High School x Ngaruawahia United
+MUDOU 2002-0017 gols_mandante '0' -> '' | Whangarei Boys High School x Central Brown
+MUDOU 2002-0017 gols_visitante '2' -> '' | Whangarei Boys High School x Central Brown
+MUDOU 2002-0017 resultado_especial '' -> 'wo' | Whangarei Boys High School x Central Brown
+MUDOU 2002-0021 gols_mandante '2' -> '' | Gisborne Thistle x Gisborne Boys High School
+MUDOU 2002-0021 gols_visitante '0' -> '' | Gisborne Thistle x Gisborne Boys High School
+MUDOU 2002-0021 resultado_especial '' -> 'wo' | Gisborne Thistle x Gisborne Boys High School
+MUDOU 2002-0024 gols_mandante '2' -> '' | Hawera x Feilding Boys High School
+MUDOU 2002-0024 gols_visitante '0' -> '' | Hawera x Feilding Boys High School
+MUDOU 2002-0024 resultado_especial '' -> 'wo' | Hawera x Feilding Boys High School
+MUDOU 2002-0047 gols_mandante '2' -> '' | Greerton Rovers x Dispensary Bar
+MUDOU 2002-0047 gols_visitante '0' -> '' | Greerton Rovers x Dispensary Bar
+MUDOU 2002-0047 resultado_especial '' -> 'wo' | Greerton Rovers x Dispensary Bar
+MUDOU 2002-0056 gols_mandante '0' -> '' | Mount Roskill Grammar x Papatoetoe
+MUDOU 2002-0056 gols_visitante '2' -> '' | Mount Roskill Grammar x Papatoetoe
+MUDOU 2002-0056 resultado_especial '' -> 'wo' | Mount Roskill Grammar x Papatoetoe
+MUDOU 2005-0096 resultado_especial '' -> 'awd' | Western Suburbs x Petone
+MUDOU 2008-0087 resultado_especial '' -> 'awd' | NZ Celtic Supporters x North Shore United
+MUDOU 2013-0021 gols_mandante '4' -> '' | University of Canterbury x FC Twenty 11
+MUDOU 2013-0021 gols_visitante '1' -> '' | University of Canterbury x FC Twenty 11
+MUDOU 2013-0021 resultado_especial '' -> 'awd' | University of Canterbury x FC Twenty 11
+MUDOU 2015-0052 resultado_especial '' -> 'awd' | Te Puke United x Onehunga-Mangere United
+MUDOU 2019-0087 resultado_especial '' -> 'awd' | West End x Mosgiel
+MUDOU 2021-0075 resultado_especial '' -> 'awd' | West Hamilton United x Northern Rovers
+MUDOU 2022-0068 resultado_especial '' -> 'awd' | Marist Palmerston North x Island Bay United
+MUDOU 2022-0128 data '' -> '2022-09-11' | Auckland City x Eastern Suburbs
+MUDOU 2023-0060 gols_mandante '3' -> '' | West Auckland x Papakura City
+MUDOU 2023-0060 gols_visitante '0' -> '' | West Auckland x Papakura City
+MUDOU 2023-0060 resultado_especial '' -> 'wo' | West Auckland x Papakura City
+MUDOU 2023-0123 data '2022-07-29' -> '2023-07-29' | Hamilton Wanderers x Christchurch United
+MUDOU 2023-0124 data '2022-07-29' -> '2023-07-29' | Melville United x Western Springs
+MUDOU 2023-0125 data '2022-07-29' -> '2023-07-29' | Roslyn-Wakari x Waterside Karori
+MUDOU 2023-0126 data '2022-07-29' -> '2023-07-29' | Wellington Olympic x Eastern Suburbs
+MUDOU 2023-0129 data '' -> '2023-09-10' | Christchurch United x Melville United
+MUDOU 2024-0127 data '' -> '2024-09-07' | Auckland City x Wellington Olympic

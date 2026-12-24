@@ -1,0 +1,11 @@
+tuv-1: 183 -> 183 jogos; mudanças por campo: {'resultado_especial': 10, 'observacao': 5}
+  resultado_especial: ('2006', 'Lakena United', 'Tamanuku')  | 'wo' -> 'vit_m'
+  resultado_especial: ('2022', 'Tamanuku', 'Tofaga')  | 'wo' -> 'vit_m'
+  resultado_especial: ('2022', 'Tofaga', 'Vaoloa')  | 'wo' -> 'vit_m'
+  resultado_especial: ('2026', "Ha'apai United", 'Niutao')  | 'wo' -> 'vit_m'
+  resultado_especial: ('2026', 'Manu Laeva', 'Niutao')  | 'wo' -> 'vit_m'
+  resultado_especial: ('2026', 'Manu Laeva', 'Tofaga')  | 'wo' -> 'vit_m'
+  resultado_especial: ('2026', 'Nauti', "Ha'apai United")  | 'wo' -> 'vit_m'
+  resultado_especial: ('2026', 'Nauti', 'Lakena United')  | 'wo' -> 'vit_m'
+  resultado_especial: ('2026', 'Tamanuku', 'Lakena United')  | 'wo' -> 'vit_m'
+  resultado_especial: ('2026', 'Tamanuku', 'Manu Laeva')  | 'wo' -> 'vit_m'

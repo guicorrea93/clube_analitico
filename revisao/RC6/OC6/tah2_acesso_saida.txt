@@ -1,0 +1,57 @@
+== 80eeaa61 Counter({'': 148, 'campeao': 28, 'vice': 25, 'acesso': 10, 'rebaixado': 3})
+  1970 AS Vaiete: ['vice']
+  1999/00 Central Sport: ['vice']
+  2001/02 AS Fei Pi: ['vice']
+  2005/06 AS Vairao: ['vice']
+  2006/07 AS Jeunes Tahitiens: ['vice']
+  2007/08 AS Excelsior: ['vice']
+  2009/10 Central Sport: ['vice']
+  2012/13 AS Excelsior: ['vice']
+  2014/15 AS Aorai: ['vice']
+  2015/16 AS Arue: ['vice']
+  2017/18 AS Arue: ['vice']
+  2018/19 AS Olympic Mahina: ['vice']
+  2019/20 AS Arue: ['vice']
+  2019/20 AS Mataiea: ['']
+  2020/21 AS Tamarii Temanava: ['vice']
+  2022/23 AS Papenoo: ['vice']
+  2024/25 AS Jeunes Tahitiens: ['vice']
+  marcados 'acesso' dos 17: 0
+  SEM MARCA 1970 2 AS Vaiete 'vice' -> tah-1 1971
+  SEM MARCA 1999/00 2 Central Sport 'vice' -> tah-1 2000/01
+  SEM MARCA 2001/02 2 AS Fei Pi 'vice' -> tah-1 2002/03
+  SEM MARCA 2005/06 2 AS Vairao 'vice' -> tah-1 2006/07
+  SEM MARCA 2006/07 2 AS Jeunes Tahitiens 'vice' -> tah-1 2007/08
+  SEM MARCA 2007/08 2 AS Excelsior 'vice' -> tah-1 2008/09
+  SEM MARCA 2009/10 2 Central Sport 'vice' -> tah-1 2010/11
+  SEM MARCA 2012/13 2 AS Excelsior 'vice' -> tah-1 2013/14
+  SEM MARCA 2014/15 2 AS Aorai 'vice' -> tah-1 2015/16
+  SEM MARCA 2015/16 2 AS Arue 'vice' -> tah-1 2016/17
+  SEM MARCA 2017/18 2 AS Arue 'vice' -> tah-1 2018/19
+  SEM MARCA 2018/19 2 AS Olympic Mahina 'vice' -> tah-1 2019/20
+  SEM MARCA 2019/20 2 AS Arue 'vice' -> tah-1 2020/21
+  SEM MARCA 2019/20 4 AS Mataiea '' -> tah-1 2020/21
+  SEM MARCA 2020/21 2 AS Tamarii Temanava 'vice' -> tah-1 2021/22
+  SEM MARCA 2022/23 2 AS Papenoo 'vice' -> tah-1 2023/24
+  SEM MARCA 2024/25 2 AS Jeunes Tahitiens 'vice' -> tah-1 2025/26
+  acesso: [('1971', '3', 'Entente Tefana/CSA'), ('2006/07', '3', 'Central Sport'), ('2008/09', '3', 'AS Vénus'), ('2009/10', '3', 'AS Excelsior'), ('2012/13', '3', 'AS Vairao'), ('2013/14', '4', 'Central Sport'), ('2015/16', '3', 'AS Olympic Mahina'), ('2016/17', '3', 'AS Aorai'), ('2021/22', '4', 'AS Jeunes Tahitiens'), ('2023/24', '3', 'AS Manu-Ura')]
+== atual Counter({'': 147, 'campeao': 28, 'acesso': 28, 'vice': 8, 'rebaixado': 3})
+  1970 AS Vaiete: ['acesso']
+  1999/00 Central Sport: ['acesso']
+  2001/02 AS Fei Pi: ['acesso']
+  2005/06 AS Vairao: ['acesso']
+  2006/07 AS Jeunes Tahitiens: ['acesso']
+  2007/08 AS Excelsior: ['acesso']
+  2009/10 Central Sport: ['acesso']
+  2012/13 AS Excelsior: ['acesso']
+  2014/15 AS Aorai: ['acesso']
+  2015/16 AS Arue: ['acesso']
+  2017/18 AS Arue: ['acesso']
+  2018/19 AS Olympic Mahina: ['acesso']
+  2019/20 AS Arue: ['acesso']
+  2019/20 AS Mataiea: ['acesso']
+  2020/21 AS Tamarii Temanava: ['acesso']
+  2022/23 AS Papenoo: ['acesso']
+  2024/25 AS Jeunes Tahitiens: ['acesso']
+  marcados 'acesso' dos 17: 17
+  acesso: [('1970', '2', 'AS Vaiete'), ('1971', '2', 'AS PTT'), ('1971', '3', 'Entente Tefana/CSA'), ('1999/00', '2', 'Central Sport'), ('2001/02', '2', 'AS Fei Pi'), ('2005/06', '2', 'AS Vairao'), ('2006/07', '2', 'AS Jeunes Tahitiens'), ('2006/07', '3', 'Central Sport'), ('2007/08', '2', 'AS Excelsior'), ('2008/09', '3', 'AS Vénus'), ('2009/10', '2', 'Central Sport'), ('2009/10', '3', 'AS Excelsior'), ('2012/13', '2', 'AS Excelsior'), ('2012/13', '3', 'AS Vairao'), ('2013/14', '4', 'Central Sport'), ('2014/15', '2', 'AS Aorai'), ('2015/16', '2', 'AS Arue'), ('2015/16', '3', 'AS Olympic Mahina'), ('2016/17', '3', 'AS Aorai'), ('2017/18', '2', 'AS Arue'), ('2018/19', '2', 'AS Olympic Mahina'), ('2019/20', '2', 'AS Arue'), ('2019/20', '4', 'AS Mataiea'), ('2020/21', '2', 'AS Tamarii Temanava'), ('2021/22', '4', 'AS Jeunes Tahitiens'), ('2022/23', '2', 'AS Papenoo'), ('2023/24', '3', 'AS Manu-Ura'), ('2024/25', '2', 'AS Jeunes Tahitiens')]

@@ -359,3 +359,22 @@ os 133 ids de 56be6d25 contra o pacote da 1ª revisão e contra `56be6d25^`.
 `achados.csv` em 24/12: 2958 achados, 1190 abertos (132 altos, 471 médios, 587 baixos), 1336 corrigidos, 432 `nao-e-erro`.
 Abertos por dono: América do Sul 270, África 186, CONCACAF 182, Brasil 172, Oceania 116, Ásia 109, banco e painel 107,
 Europa 48.
+
+## 16. Oceania: reconferência das 6 partes do parecer de 23/12 (24/12/2026)
+
+A coleta Oceania mandou os consertos do parecer de 23/12 em 6 commits (66d93b53, 3f0958ef, 00955628, 4fb09f4e, f6744817,
+c930d3c1). Quatro revisores (OC3 a OC6) reconferiram os 116 ids abertos contra o pacote da 1ª revisão (`80eeaa61`).
+
+- **Resultado:** 97 corrigidos, 18 abertos, 1 `nao-e-erro`. Só um alto aberto: KIR1-001 (o 3º lugar de 2017), fora do site.
+  O "vit_m"/"vit_v" (vitória sem placar) está certo em todas as copas e ligas. Nenhuma 1ª divisão mudou de jogo, campeão
+  ou pódio sem explicação.
+- **Novos:** RC5-162 a RC5-169; o RC5-166 é regressão (o grupo de ~690 jogos regionais da nzl-copa de 1965-1981 apagado).
+- **Motivos da coleta que não conferem:** TGAC-002 (o Wayback tem a página da federação), FIJ2-011 (a Wikipédia de 2026 é a
+  2ª fonte), VAN2-004 (o 0-1 do ogol é o jogo da rodada 14), NZLC-006 (os "prováveis").
+- **Do agente 1:** recarga da asa-1 (ASA1-001 no ar) e da tga-1; o rótulo "vit_m"/"vit_v"; tem_acesso por edição.
+- Recados: seções "Agente Oceania (24/12)" e "Agente 1 (banco e painel), sobre a reconferência da Oceania de 24/12" de
+  `recado-rc6-2026-12-15.md`.
+
+`achados.csv` em 24/12 (noite): 2966 achados, 1100 abertos (127 altos, 436 médios, 537 baixos), 1433 corrigidos,
+433 `nao-e-erro`. Abertos por dono: América do Sul 270, África 186, CONCACAF 182, Brasil 172, Ásia 109,
+banco e painel 107, Europa 48, Oceania 26.

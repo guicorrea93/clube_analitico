@@ -1,0 +1,92 @@
+
+######## nzl-2
+edições 57 -> 57; jogos 20670 -> 20670; linhas classif 31 -> 26
+  1971: terceiro: 'Western Suburbs' -> 'Waterside'; ncl: 4 -> 3; formato: 'ligas regionais (Northern 10, Central 10, Southern 10 clubes) + playoff de acesso à NSL (4 clubes)' -> 'ligas regionais (Northern 10, Central 10, Southern 10 clubes) + playoff de acesso à NSL (3 clubes)'
+  1973: vice: 'Caversham' -> 'Christchurch Rangers'; terceiro: 'Christchurch Rangers' -> 'Waterside'; ncl: 4 -> 3; formato: 'ligas regionais (Northern 11, Central 10, Southern 10 clubes) + playoff de acesso à NSL (4 clubes)' -> 'ligas regionais (Northern 11, Central 10, Southern 10 clubes) + playoff de acesso à NSL (3 clubes)'
+  1974: vice: 'Wellington United' -> 'Porirua United'; terceiro: 'Porirua United' -> 'Eden'; ncl: 4 -> 3; formato: 'ligas regionais (Northern 10, Central 10, Southern Norte 8, Southern Sul 8 clubes) + playoff da Southern League (4 clubes) + playoff de acesso à NSL (4 clubes)' -> 'ligas regionais (Northern 10, Central 10, Southern Norte 8, Southern Sul 8 clubes) + playoff da Southern League (4 clubes) + playoff de acesso à NSL (3 clubes)'
+  1975: vice: 'Wellington City' -> 'Christchurch Rangers'; terceiro: 'Christchurch Rangers' -> 'Manurewa'; ncl: 4 -> 3; formato: 'ligas regionais (Northern 10, Central 10, Southern 10 clubes) + playoff de acesso à NSL (4 clubes)' -> 'ligas regionais (Northern 10, Central 10, Southern 10 clubes) + playoff de acesso à NSL (3 clubes)'
+  2000: sem_data: 532 -> 290
+  2001: sem_data: 534 -> 327
+  2002: terceiro: 'Waitakere City' -> 'Glenfield Rovers'; ncl: 4 -> 3; sem_data: 516 -> 189; formato: 'ligas regionais (Northern 12, Capital 10, Central Federation 10, Mainland 12, Football South 9 clubes) + finais de zona + série de acesso (4 clubes)' -> 'ligas regionais (Northern 12, Capital 10, Central Federation 10, Mainland 12, Football South 9 clubes) + finais de zona + série de acesso (3 clubes)'
+  2003: sem_data: 474 -> 193
+  2004: sem_data: 542 -> 213
+  2005: sem_data: 402 -> 158
+  clubes sumidos: ['Gisborne City Marist', 'Naenae Old Boys', 'New Plymouth Old Boys']
+  clubes novos: ['Naenae']
+  clubes.csv sumidos: ['FC Nelson', 'FC Nelson B', 'Gisborne City Marist', 'Naenae Old Boys', 'New Plymouth Old Boys', 'Rangers AFC Blenheim']
+  clubes.csv novos: ['Blenheim Rangers', 'Naenae', 'Nelson United B']
+ varreduras (atual):
+  2 jogos no dia: 2001-08-31 North Shore United -> Playoff de acesso|North Shore United 2-0 Caversham; Playoff de acesso|Wellington United 0-2 North Shore United
+  2 jogos no dia: 2001-08-31 Caversham -> Playoff de acesso|North Shore United 2-0 Caversham; Playoff de acesso|Wellington United 5-0 Caversham
+  2 jogos no dia: 2001-08-31 Wellington United -> Playoff de acesso|Wellington United 5-0 Caversham; Playoff de acesso|Wellington United 0-2 North Shore United
+
+######## asa-1
+edições 30 -> 30; jogos 958 -> 1068; linhas classif 212 -> 214
+  edições sumidas: ['1997', '2000', '2005']
+  edições novas: ['1996/97', '1999/2000', '2004/05']
+  2025: jogos: 0 -> 110; gols: 0 -> 855; formato: 'só a tabela final (sem jogos); 3 pontos por vitória' -> 'pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota'
+  NOVA 1996/97: campeao='Pago Eagles' vice='' co='' jogos=2 gols=4 ncl=1
+  NOVA 1999/2000: campeao='PanSa' vice='' co='Wild Wild West' jogos=1 gols=1 ncl=2
+  NOVA 2004/05: campeao='PanSa' vice='Konica Machine' co='' jogos=2 gols=4 ncl=3
+  SUMIU 1997: campeao='Pago Eagles' vice='' co='' jogos=2 gols=4 ncl=1
+  SUMIU 2000: campeao='' vice='' co='' jogos=1 gols=1 ncl=0
+  SUMIU 2005: campeao='PanSa' vice='Konica Machine' co='' jogos=2 gols=4 ncl=3
+  clubes sumidos: []
+  clubes novos: ['Wild Wild West']
+  clubes.csv sumidos: []
+  clubes.csv novos: ['Wild Wild West']
+ varreduras (atual):
+
+######## tga-1
+edições 43 -> 43; jogos 201 -> 237; linhas classif 126 -> 129
+  1971/72: campeao: '' -> "Kolofo'ou"; co: '' -> "Veitongo / Ngele'ia"; terceiro: '' -> "Ngele'ia"; ncl: 0 -> 3
+  2023: jogos: 4 -> 40; gols: 34 -> 237; formato: 'jogos incompletos: semifinais + 3º lugar + final; 3 pontos por vitória, 1 por empate e 0 por derrota' -> 'jogos incompletos: semifinais + 3º lugar + final + fase regular; 3 pontos por vitória, 1 por empate e 0 por derrota'; especial: {} -> {'awd': 1}
+  clubes sumidos: []
+  clubes novos: []
+  clubes.csv sumidos: []
+  clubes.csv novos: []
+ varreduras (atual):
+
+######## tuv-1
+edições 35 -> 35; jogos 183 -> 183; linhas classif 100 -> 100
+  2005: formato: 'pontos corridos (turno único); 3 pontos por vitória (jogos incompletos)' -> 'jogos incompletos: pontos corridos (turno único); 3 pontos por vitória'
+  2006: formato: 'dois grupos e final (jogos incompletos: só a final)' -> 'jogos incompletos (só a final): dois grupos e final'; especial: {'wo': 1} -> {'vit_m': 1}
+  2019: formato: 'pontos corridos (turno único); 3 pontos por vitória (jogos incompletos)' -> 'jogos incompletos: pontos corridos (turno único); 3 pontos por vitória'
+  2021: formato: 'pontos corridos (turno único); 3 pontos por vitória (jogos incompletos)' -> 'jogos incompletos: pontos corridos (turno único); 3 pontos por vitória'
+  2022: formato: 'pontos corridos (turno único); 3 pontos por vitória (jogos incompletos)' -> 'jogos incompletos: pontos corridos (turno único); 3 pontos por vitória'; especial: {'wo': 2} -> {'vit_m': 2}
+  2026: formato: 'pontos corridos (turno único); 3 pontos por vitória (jogos incompletos)' -> 'jogos incompletos: pontos corridos (turno único); 3 pontos por vitória'; especial: {'wo': 7, 'emp': 2} -> {'vit_m': 7, 'emp': 2}
+  clubes sumidos: []
+  clubes novos: []
+  clubes.csv sumidos: []
+  clubes.csv novos: []
+ varreduras (atual):
+
+######## kir-1
+edições 17 -> 17; jogos 431 -> 433; linhas classif 168 -> 189
+  2006: jogos: 70 -> 72; gols: 407 -> 458; especial: {'awd': 1, 'wo': 1} -> {'wo': 1, 'vit_m': 1}
+  2010: ncl: 16 -> 22; pv: '' -> '3'; formato: 'grupos e mata-mata (jogos incompletos)' -> 'jogos incompletos: grupos e mata-mata'
+  2013: sem_data: 0 -> 1; especial: {'n/p': 1, 'wo': 1} -> {'n/p': 1, 'vit_m': 1}
+  2017: especial: {'awd': 1} -> {'wo': 1}
+  2019: ncl: 8 -> 23; pv: '' -> '3'; formato: 'grupos e mata-mata (jogos incompletos)' -> 'jogos incompletos: grupos e mata-mata'
+  2023: gols: 403 -> 406
+  2025: gols: 336 -> 340
+  clubes sumidos: []
+  clubes novos: ['Marakei FC', 'Nonouti FC', 'Teinainano Urban Council FC']
+  clubes.csv sumidos: []
+  clubes.csv novos: ['Marakei FC', 'Nonouti FC', 'Teinainano Urban Council FC']
+ varreduras (atual):
+
+######## nzl-1
+edições 56 -> 56; jogos 7849 -> 7849; linhas classif 759 -> 759
+  clubes sumidos: []
+  clubes novos: []
+  clubes.csv sumidos: []
+  clubes.csv novos: []
+ varreduras (atual):
+  2 jogos no dia: 1999-05-15 Nelson Suburbs -> Fase regional|Caversham 2-4 Nelson Suburbs; Fase regional|Dunedin Technical 1-1 Nelson Suburbs
+  2 jogos no dia: 1999-05-15 Dunedin Technical -> Fase regional|Northern Hearts 1-3 Dunedin Technical; Fase regional|Dunedin Technical 1-1 Nelson Suburbs
+  2 jogos no dia: 1999-05-29 Northern Hearts -> Fase regional|Marlborough 1-2 Northern Hearts; Fase regional|Nelson Suburbs 6-1 Northern Hearts
+  2 jogos no dia: 1999-06-05 Dunedin Technical -> Fase regional|Southland 0-5 Dunedin Technical; Fase regional|Dunedin Technical 8-1 Marlborough
+  2 jogos no dia: 1999-06-05 Marlborough -> Fase regional|Caversham 4-1 Marlborough; Fase regional|Dunedin Technical 8-1 Marlborough
+  2 jogos no dia: 1999-07-17 Caversham -> Fase regional|Nelson Suburbs 3-1 Caversham; Fase regional|Marlborough 2-5 Caversham
+  2 jogos no dia: 1999-08-08 Dunedin Technical -> Fase regional|Nelson Suburbs 2-3 Dunedin Technical; Fase regional|Marlborough 0-2 Dunedin Technical
