@@ -406,14 +406,21 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     de 24/12"); 32 ligas regeradas, cada diferença conferida na página; nenhuma tabela passou a divergir e duas passaram
     a fechar. **Parte 3 feita:** os achados da revisão (186 da coleta da África) corrigidos por um multiagente de 9
     agentes, um por liga (civ, lby, cgo, zam, gui, mtn, bot, sen) e um para os espalhados (egy, gha, cod, tun, cmr): 179
-    corrigidos ou já resolvidos, 4 sem fonte (CIV1-013, MTN1-011, SEN1-017, CMR1-004) e os 3 do "vit_m" feitos à parte
-    em todas as ligas; também o `_LINHA_TAB` comum. As pendências de cada liga estão no `documentar.py`. **Ficam para
-    depois** (sugestões dos agentes ao comum, que cada liga já contornou): a nota em duas colunas com autores na coluna
-    da esquerda (RC5-122: rsa-1 2006/07 e tan-1 2007/08 ainda com o defeito); "Championship Final" sem data no
-    `_MATA_SEM_DATA` (LBY1-017); intervalo no mesmo mês ("[May 16-29]"), "[between Feb 26 and Mar 9]", "[inferred,
-    before Jun 28]" e "[ppd]" como cabeçalho sem dia (BOT1-006); "Week N" como rodada (zam-1); "played <data>" na nota
-    como data (CIV1-012); a ordem dos eliminados pela D-02 nas ligas que ainda usam a posição no grupo (CIV1-019). Fora
-    da África: o `futebol/carregar_pacotes.py` só renomeia o país quando o nome é igual ao código (BOT1-013, agente 1).
+    corrigidos ou já resolvidos, 4 sem fonte (CIV1-013, MTN1-011, SEN1-017, CMR1-004) e os 3 do "vit_m" feitos à parte;
+    no GitHub e7c6e094 em todas as ligas; também o `_LINHA_TAB` comum. As pendências de cada liga estão no
+    `documentar.py`. **Ficam para depois** (sugestões dos agentes ao comum, que cada liga já contornou): a nota em duas
+    colunas com autores na coluna da esquerda (RC5-122: rsa-1 2006/07 e tan-1 2007/08 ainda com o defeito);
+    "Championship Final" sem data no `_MATA_SEM_DATA` (LBY1-017); intervalo no mesmo mês ("[May 16-29]"), "[between Feb
+    26 and Mar 9]", "[inferred, before Jun 28]" e "[ppd]" como cabeçalho sem dia (BOT1-006); "Week N" como rodada
+    (zam-1); "played <data>" na nota como data (CIV1-012); a ordem dos eliminados pela D-02 nas ligas que ainda usam a
+    posição no grupo (CIV1-019). Fora da África: o `futebol/carregar_pacotes.py` só renomeia o país quando o nome é
+    igual ao código (BOT1-013, agente 1). **Parte 4 feita (24/12), sem mudança nos dados:** o CAS do Sudão 2026 ainda
+    não decidiu (as notícias de nov/2026 só falam da decisão do comitê de recursos, que deu o título ao Al-Hilal, e do
+    recurso do Al-Merrikh: o pacote segue com o Al-Hilal; conferir de novo); a 3ª fonte do CMR1-004 não existe na web
+    (worldfootball.net recusa, o Soccerway não tem os jogos); a página moz2025 da RSSSF é a mesma do pacote (atualizada
+    em 21/03/2026); a cafr2026 (Super Ligue da `cta-1`) ainda não existe; os escudos (EGY1-009, MAR1-008, ALG1-006,
+    TUN1-004) e o aviso do Sudão no site (RC5-104) são do agente 1. **Parte 5 feita:** recado ao agente de revisão no
+    fim do `pedidos-africa.md` (1ª revisão das 33 ligas novas e reconferência das partes 1 a 3).
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)

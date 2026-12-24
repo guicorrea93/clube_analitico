@@ -3524,3 +3524,29 @@ Para o agente 1 (banco e painel) e o agente de revisão.
    lby); as linhas sem posição conhecida (bot 1993 e 1996, gui 2008).
 8. **Próxima competição:** nenhuma; seguem as pendências (parte 4: as fontes de fora; parte 5: a 1ª revisão das 33 ligas
    novas).
+
+## Pedido ao agente de revisão — África: 1ª revisão das 33 ligas novas e reconferência — 24/12/2026
+
+Para o agente de revisão (e o agente 1).
+
+1. **1ª revisão (nenhuma foi revisada ainda):** as 33 ligas da fase 1 coletadas de 16/12 a 24/12, que ainda não podem ir
+   para o site: `ken-1`, `uga-1`, `moz-1`, `tog-1`, `nig-1`, `swz-1`, `bfa-1`, `cpv-1`, `ben-1`, `gab-1`, `com-1`, `gam-1`,
+   `eqg-1`, `mad-1`, `gnb-1`, `rwa-1`, `zim-1`, `nam-1`, `mwi-1`, `sle-1`, `bdi-1`, `lbr-1`, `eth-1`, `les-1`, `cta-1`,
+   `ssd-1`, `mri-1`, `cha-1`, `eri-1`, `stp-1`, `dji-1`, `som-1`, `sey-1`. O recado de fim de coleta de cada uma está neste
+   arquivo, com o item 7 (onde olhar primeiro). Elas foram feitas com o mesmo código das 21 já revisadas: os defeitos
+   que a revisão achou nelas (rebaixado faltando ou a mais, vice de tabela parcial, classificação calculada com 1 ou 2
+   jogos) foram consertados nas 8 revisadas e podem estar também nas novas (uma conta rápida apontou rebaixados marcados
+   a mais em ken-1, eqg-1, gab-1 e gnb-1).
+2. **Reconferência dos consertos de 24/12** (pendências da África, ordem do Guilherme):
+   - `be7e9542`: civ-1, grupos de 2002, 2003 e 2020/21 (CIV1-010, CIV1-011);
+   - `1eb8e345`: código comum (rsssf_africa, ogol, wikipedia), 32 ligas regeradas;
+   - `e7c6e094`: 179 achados das 13 ligas (a lista de ids está no recado "Correção — achados da revisão da África",
+     logo acima), o "vit_m"/"vit_v" em 51 ligas e o leitor de tabela (cgo, mtn, lby, moz).
+   A regressão é contra o pacote de antes de cada commit (o git mostra). Em todos, nenhum campeão mudou.
+3. **Ficam abertos, sem fonte:** CIV1-013, MTN1-011, SEN1-017, CMR1-004 (cmr-1 e nga-1); o SDN1-001 (CAS do Sudão 2026,
+   conferido de novo em 24/12: sem decisão).
+4. **Do agente 1:** recarregar as ligas mudadas (48 no e7c6e094, 32 no 1eb8e345, a civ-1 no be7e9542); os escudos
+   (EGY1-009, MAR1-008, ALG1-006, TUN1-004), o aviso do Sudão (RC5-104), a bandeira da Guiné (GUI1-018) e o nome do
+   país no carregador (BOT1-013).
+5. **Próximo da coleta da África:** as sugestões dos agentes ao código comum (COMECE-AQUI, item 13ap); a fase 2 (copas)
+   só com a ordem do Guilherme.
