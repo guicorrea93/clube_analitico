@@ -49,7 +49,8 @@ e a data da RSSSF quando a do ogol é a do dia seguinte. Correções com prova e
 desempate: o do título de 1979/80 (Al-Sadd 1-0 Al-Arabi) e o do rebaixamento de 2010/11 (Al-Ahli 1-0 Al-Siliya), em
 fases próprias. Classificação: a tabela da RSSSF, com o campeão em cima. Pontos por vitória tirados da tabela: 2 até
 1991/92 e 3 de 1995/96 em diante; diferenças em `ajuste_pontos`. Rebaixado: o marcado na tabela da RSSSF (e o perdedor
-do desempate). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+do desempate). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor. Hora: a do Catar (o ogol
+dá a de Brasília; conferida com o transfermarkt, 95% iguais em UTC).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (temporadas com os jogos todos); os placares do ogol
 contra os da RSSSF; o campeão em duas fontes.

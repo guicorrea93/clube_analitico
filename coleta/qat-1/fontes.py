@@ -5,7 +5,8 @@
   o de desempate do rebaixamento de 2010/11 ("Playoff against Relegation", entre os dois últimos);
 - rsssf_tabelas(fim): a tabela final da liga (a primeira da página; as de baixo são a repetição, a do meio do
   campeonato e as das copas), com a cidade entre colchetes tirada da observação;
-- ogol(fim): jogos do calendário do ogol (2008/09 em diante; só a fase de liga, R1, R2...; sem os jogos sem placar).
+- ogol(fim): jogos do calendário do ogol (2008/09 em diante; só a fase de liga, R1, R2...; sem os jogos sem placar),
+  com a hora passada para a do Catar (hora_local, comum-asia/ogol.py).
 """
 from __future__ import annotations
 
@@ -15,12 +16,21 @@ import sys
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI.parent / "comum-asia"))
 sys.path.insert(0, str(AQUI))
 import ler_rsssf  # noqa: E402
 from clubes_qat import clube  # noqa: E402
 from explicacoes import OGOL_CORRIGE  # noqa: E402
+from ogol import hora_local  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "qat-1"
+# Hora: o ogol dá a de Brasília (com o horário de verão de antes de 2019); vai no fuso do Catar (hora_local, +5 ou +6 h).
+# Conferida em 24/12/2026 com o transfermarkt (data/cache/tm-qat-1/, hora da Europa Central, 2011/12 a 2025/26): dos
+# 1.894 jogos casados com hora nas duas fontes, 1.796 (95%) dão a mesma hora em UTC (0 lidos como hora local); os outros
+# 98 diferem quase sempre em 1 h, perto da troca do horário de verão. Ex.: 2023/24 Al-Wakrah x Muaither, ogol 12:30,
+# transfermarkt 5:30 PM, 18:30 em Doha. A hora padrão do ogol (meia-noite de Lisboa, 20:00 a 22:00 de Brasília em
+# 2008/09) cai de madrugada no Catar e fica vazia.
+FUSO = "Asia/Qatar"
 FASE_DA_SECAO = {"championship playoff": "Desempate do título", "playoff against relegation": "Desempate do rebaixamento"}
 
 
@@ -101,7 +111,8 @@ def ogol(fim: int) -> list[dict]:
             continue
         m, v = (OGOL_CORRIGE.get((fim, n), {}).get("clube") or _c(n, fim) for n in (o["mandante"], o["visitante"]))
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"],
-                           o["data"], "ogol", f"ogol:{o['id']}", hora=o.get("hora"), rodada=o.get("rodada"),
+                           o["data"], "ogol", f"ogol:{o['id']}", hora=hora_local(o["data"], o.get("hora"), FUSO),
+                           rodada=o.get("rodada"),
                            secao=o.get("fase")))
     return saida
 
