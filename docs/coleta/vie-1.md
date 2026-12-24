@@ -19,17 +19,19 @@ ogol (competição "liga-vietnamita", jogos de 2009 em diante, `data/coleta/vie-
 Wikipédia em inglês (artigos das temporadas, com a tabela e, de 2011 em diante, a matriz de resultados; os artigos dos
 clubes, em `data/coleta/vie-1/wikipedia/`).
 
-**Clubes:** 58, todos do Vietnã. Nome em vietnamita, com os acentos e sem o patrocinador do ano (os nomes mudam
+**Clubes:** 60, todos do Vietnã. Nome em vietnamita, com os acentos e sem o patrocinador do ano (os nomes mudam
 quase todo ano: "TCDK.SLNA", "DPM.Nam Dinh", "XM Vicem Hải Phòng"), com o ano de fundação quando dois clubes têm o mesmo
 nome. Identidade pela regra D-29 a, pelos artigos dos clubes e pelas tabelas dos artigos das temporadas, casadas com a
 da RSSSF pelos números (motivos no `coleta/vie-1/clubes_vie.py`): Thành phố Hồ Chí Minh = Cảng Sài Gòn = Công An TP Hồ
 Chí Minh de 2025/26; Thể Công-Viettel = Quân Đội = Viettel; Hà Nội = Hà Nội T&T; Hà Nội (1956) = Tổng cục Đường sắt =
-Hà Nội ACB; Thanh Hóa = Halida = Lam Sơn = FLC = Đông Á Thanh Hóa (a confirmar); separados: Công An Hà Nội (1956) ≠
+Hà Nội ACB; Thanh Hóa = Halida = Lam Sơn = FLC = Đông Á Thanh Hóa (conferido em 24/12/2026); separados: Công An Hà Nội (1956) ≠
 Công An Hà Nội (refundado em 2008; a RSSSF conta juntos), Khánh Hòa (1976) ≠ Khánh Hòa, Công An TP Hồ Chí Minh (1979)
 ≠ Vissai Ninh Bình ≠ Ninh Bình, Hòa Phát Hà Nội ≠ Hà Nội (1956), Sài Gòn ≠ Hà Nội, Than Quảng Ninh (1956, extinto
 em 1991) ≠ Than Quảng Ninh (refundado em 1994). Dos anos 80: Bình Định = Công Nhân Nghĩa Bình; Khánh Hòa (1976) = Phú
-Khánh; Nam Định = Công Nghiệp Hà Nam Ninh; Bình Dương = Sông Bé; Đà Nẵng = Quảng Nam-Đà Nẵng; Thanh Hóa = Công An
-Thanh Hóa (o artigo da temporada liga ao Thanh Hóa).
+Khánh; Nam Định = Công Nghiệp Hà Nam Ninh; Bình Dương = Sông Bé; Đà Nẵng = Quảng Nam-Đà Nẵng; Công An Thanh Hóa (o
+time da polícia, de 1986 a 1993/94, extinto em 1994) ≠ Thanh Hóa (refundado em 2000 por outro dono; o artigo da
+temporada liga um ao outro); Quân Khu 4 (2009, de Vinh) ≠ Navibank Sài Gòn (o banco recebeu o time e o levou para a
+Cidade de Ho Chi Minh). Os dois separados por decisão do Guilherme de 24/12/2026.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem o resultado mantido fica de fora;
 jogos anulados (o clube que desistiu ou foi excluído: 1999/00, 2013, 2014) ficam de fora. Jogos: a RSSSF; o ogol em
@@ -172,7 +174,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Tiền Giang: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Công An Quảng Nam-Đà Nẵng: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Than Quảng Ninh (1956): -4 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- Thanh Hóa: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
+- Công An Thanh Hóa: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Điện Hải Phòng: -4 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Quân Khu 3: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Long An: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).

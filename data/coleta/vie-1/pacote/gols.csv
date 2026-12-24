@@ -1300,7 +1300,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0017,Thanh Hóa,William Olajide Ahmed,81,,normal,RSSSF
 2009-0017,Sông Lam Nghệ An,Nguyen Trong Hoang,5,,normal,RSSSF
 2009-0017,Sông Lam Nghệ An,Nguyen Ngoc Anh,22,,normal,RSSSF
-2009-0018,Navibank Sài Gòn,Lazaro,23,,normal,RSSSF
+2009-0018,Quân Khu 4,Lazaro,23,,normal,RSSSF
 2009-0019,Thành phố Hồ Chí Minh,Ngu Chi Thang,41,,normal,RSSSF
 2009-0019,Khánh Hòa (1976),Jonathan Quartey,38,,normal,RSSSF
 2009-0019,Khánh Hòa (1976),Jonathan Quartey,66,,normal,RSSSF
@@ -1311,8 +1311,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0021,Hà Nội,Cao Sy Cuong,45,,normal,RSSSF
 2009-0021,Hà Nội,Valdinei G. dos Santos,62,,normal,RSSSF
 2009-0022,Bình Dương,Robson De Lima,12,,normal,RSSSF
-2009-0022,Navibank Sài Gòn,Mota,20,,normal,RSSSF
-2009-0022,Navibank Sài Gòn,Lazaro,76,,normal,RSSSF
+2009-0022,Quân Khu 4,Mota,20,,normal,RSSSF
+2009-0022,Quân Khu 4,Lazaro,76,,normal,RSSSF
 2009-0023,Hà Nội,Laerte Junior,86,,normal,RSSSF
 2009-0024,Đà Nẵng,Vo Hoang Quang,86,,normal,RSSSF
 2009-0025,Hoàng Anh Gia Lai,Thonglao,33,,normal,RSSSF
@@ -1333,8 +1333,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0030,Đà Nẵng,Almeida Jose De Emidio,72,,normal,RSSSF
 2009-0030,Đà Nẵng,Almeida Jose De Emidio,84,,normal,RSSSF
 2009-0030,Đà Nẵng,Rafael Marques,86,,normal,RSSSF
-2009-0030,Navibank Sài Gòn,Lazaro,35,,normal,RSSSF
-2009-0030,Navibank Sài Gòn,Lazaro,90,,normal,RSSSF
+2009-0030,Quân Khu 4,Lazaro,35,,normal,RSSSF
+2009-0030,Quân Khu 4,Lazaro,90,,normal,RSSSF
 2009-0031,Đồng Tháp,Nguyen Minh Phuong,26,,normal,RSSSF
 2009-0031,Long An,Timothy Anjembe,89,,normal,RSSSF
 2009-0032,Nam Định,Le Ngoc Lung,73,,normal,RSSSF
@@ -1357,9 +1357,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0040,Long An,Nguyen Viet Thang,49,,normal,RSSSF
 2009-0040,Bình Dương,Philani,56,,normal,RSSSF
 2009-0040,Bình Dương,Philani,59,,normal,RSSSF
-2009-0041,Navibank Sài Gòn,Lazaro,12,,normal,RSSSF
-2009-0041,Navibank Sài Gòn,Lazaro,25,,normal,RSSSF
-2009-0041,Navibank Sài Gòn,Mota,39,,normal,RSSSF
+2009-0041,Quân Khu 4,Lazaro,12,,normal,RSSSF
+2009-0041,Quân Khu 4,Lazaro,25,,normal,RSSSF
+2009-0041,Quân Khu 4,Mota,39,,normal,RSSSF
 2009-0041,Nam Định,Honest Amaobi,87,,normal,RSSSF
 2009-0041,Nam Định,Philip Okoro,90,2,normal,RSSSF
 2009-0042,Bình Dương,Nguyen Vu Phong,49,,normal,RSSSF
@@ -1379,8 +1379,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0047,Long An,Tshamala Kabanga,11,,normal,RSSSF
 2009-0047,Đà Nẵng,Merlo Gaston,6,,normal,RSSSF
 2009-0047,Đà Nẵng,Rafael Marques,85,,normal,RSSSF
-2009-0048,Navibank Sài Gòn,Lazaro,9,,normal,RSSSF
-2009-0048,Navibank Sài Gòn,Moses,51,,normal,RSSSF
+2009-0048,Quân Khu 4,Lazaro,9,,normal,RSSSF
+2009-0048,Quân Khu 4,Moses,51,,normal,RSSSF
 2009-0048,Hoàng Anh Gia Lai,A. Huynh,75,,normal,RSSSF
 2009-0049,Bình Dương,Fabiano,53,,normal,RSSSF
 2009-0049,Bình Dương,Nguyen Hoang Vuong,70,,normal,RSSSF
@@ -1400,7 +1400,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0054,Đồng Tháp,Vu Anh Tuan,87,,normal,RSSSF
 2009-0055,Khánh Hòa (1976),Mustapha Essuman,8,,normal,RSSSF
 2009-0056,Sông Lam Nghệ An,Tran Dinh Dong,86,,normal,RSSSF
-2009-0058,Navibank Sài Gòn,Lazaro,87,,normal,RSSSF
+2009-0058,Quân Khu 4,Lazaro,87,,normal,RSSSF
 2009-0059,Đà Nẵng,Almeida Jose De Emidio,90,3,normal,RSSSF
 2009-0060,Thanh Hóa,Alejandro Insaurrale,7,,normal,RSSSF
 2009-0060,Thanh Hóa,Rogelio Andermatten,27,,normal,RSSSF

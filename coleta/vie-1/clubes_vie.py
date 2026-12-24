@@ -14,29 +14,51 @@ dos artigos das temporadas (o artigo ligado a cada linha, casado com a tabela da
 campeões da RSSSF (rsssf/vietchamp.html):
 - troca de nome, o mesmo clube: Thành phố Hồ Chí Minh = Cảng Sài Gòn (até 2009; "Thép Miền Nam-Cảng Sài Gòn" de 2005 a
   2008) = Công An TP Hồ Chí Minh de 2025/26 (o artigo: "Cảng Sài Gòn between 1975 and 2009, and Hồ Chí Minh City between
-  2009 and 2025"; em 2025 a polícia ficou com o clube e trocou o nome: a confirmar); Thể Công-Viettel = Quân Đội =
+  2009 and 2025"; em 2025 a polícia ficou com o clube e trocou o nome. Confirmado em 24/12/2026: a Wikipédia vi
+  "Câu lạc bộ bóng đá Công an Thành phố Hồ Chí Minh (1975)" diz que o clube "mang tính kế thừa pháp lý từ CLB TP.HCM"
+  (é o sucessor legal do CLB TP.HCM) e cita a Tuổi Trẻ de 14/07/2025, "VFF đồng ý đổi tên 3 CLB bóng đá của TP.HCM" (a
+  VFF aprovou a troca de nome); o "CLB TP.HCM (2025)" de hoje é o antigo Bà Rịa-Vũng Tàu); Thể Công-Viettel = Quân Đội =
   Câu lạc bộ Quân đội = Viettel (em 2009 vendeu a vaga da 1ª divisão ao Thanh Hóa e recomeçou da 3ª divisão em 2012,
   com a história e os títulos: o vendedor continua); Hà Nội = Hà Nội T&T (2006); Hà Nội (1956) = Tổng cục Đường sắt =
   Đường sắt Việt Nam = LG-ACB = Hà Nội ACB (o artigo "Hà Nội F.C. (1956)": "can be traced back to the Railway Authority
-  football club"; em 2012 jogou na vaga do Hòa Phát, que se fundiu a ele: a RSSSF chama de "Hòa Phát (Hà Nội)" em 2012);
+  football club"; em 2012 jogou na vaga do Hòa Phát, que se fundiu a ele: a RSSSF chama de "Hòa Phát (Hà Nội)" em 2012.
+  Confirmado em 24/12/2026 pela Wikipédia vi "Câu lạc bộ bóng đá Hà Nội (1956)": no fim de 2011 a empresa do Hà Nội ACB
+  "tiếp quản" (assumiu) o Hòa Phát, que o dono tinha desfeito, jogou com a vaga dele e passou a se chamar CLB Hà Nội;
+  o elenco antigo foi para o time B, o "Trẻ Hà Nội". É a fusão em que fica a história do Hà Nội ACB, regra 4);
   Công An TP Hồ Chí Minh (1979) = Ngân hàng Đông Á (2002 a 2004; "2002 (become Dong A Bank)"); Hải Phòng = Công An Hải
   Phòng (até 2002) = Thép Việt-Úc, Mitsustar, Xi măng, Vicem Hải Phòng; Thanh Hóa = Halida/Xi măng Công Thanh Thanh Hóa
   (o clube de 1962) = Lam Sơn/FLC/Đông Á Thanh Hóa (o atual entrou em 2010 na vaga do Viettel e o de 1962 se fundiu a
-  ele, que fica com a história: "founded 1962"; a confirmar); Bình Dương = Becamex Bình Dương = Becamex TP Hồ Chí Minh
+  ele, que fica com a história: "founded 1962". Confirmado em 24/12/2026 pela Wikipédia vi "Câu lạc bộ bóng đá Thanh
+  Hóa": em 18/01/2010 a província "giải tán" (desfez) o Thanh Hóa e o "sáp nhập" (fundiu) ao Lam Sơn Thanh Hóa, que
+  tinha a vaga do Viettel; o clube conta a fundação de 1962 e voltou ao nome antigo, regra 4); Bình Dương = Becamex
+  Bình Dương = Becamex TP Hồ Chí Minh
   (2025/26); Bình Định = Pisico, Boss, Hoa Lâm, Topenland, Quy Nhơn Bình Định; Nam Định = Công nghiệp Hà Nam Ninh e os
   nomes de patrocinador (Sông Đà, Mikado, Đạm Phú Mỹ, Megastar, Dược Nam Hà, Thép Xanh); Long An = Gạch Đồng Tâm Long An
   = Đồng Tâm Long An; Đồng Tháp = Delta, Cao su (TĐCS) Đồng Tháp; Đà Nẵng = Quảng Nam-Đà Nẵng = SHB Đà Nẵng; Huế =
-  Thừa Thiên Huế = Huda Huế; Navibank Sài Gòn = Quân Khu 4 (2009; "formerly known as Quân Khu 4", sem dizer de venda: a
-  confirmar); Quảng Nam = QNK Quảng Nam; Khánh Hòa = Sanna Khánh Hòa;
+  Thừa Thiên Huế = Huda Huế; Quảng Nam = QNK Quảng Nam; Khánh Hòa = Sanna Khánh Hòa;
 - separados: Công An Hà Nội (1956) ≠ Công An Hà Nội (o de 1956 foi extinto em 2002, "sold their participation slot to
-  Vietnam Airlines", e refundado em 2008 como Công An Nhân Dân, o de hoje: a RSSSF conta os três títulos juntos);
+  Vietnam Airlines", e refundado em 2008 como Công An Nhân Dân, o de hoje: a RSSSF conta os três títulos juntos;
+  confirmado em 24/12/2026 pela Wikipédia vi "Câu lạc bộ bóng đá Công an Hà Nội": "Năm 2002, đội bị giải thể" (em 2002 o
+  time foi extinto), "bị giải thể hoàn toàn" (extinto de todo), e "tái lập" (refundado) em 2022 com a vaga do Công An
+  Nhân Dân, o clube de 2008 que a polícia de Hanói assumiu e renomeou);
   Hàng Không Việt Nam (2003, na vaga comprada do Công An Hà Nội) ≠ os dois; Khánh Hòa (1976, o Khatoco, extinto em 2012
   depois de vender a vaga ao Hải Phòng) ≠ Khánh Hòa (o Sanna, de 2013); Công An TP Hồ Chí Minh (1979) ≠ Vissai Ninh Bình
   (o clube foi comprado e levado para Ninh Bình em 2007: "bought by… VinaKansai cement company and moved to Ninh Bình")
   ≠ Ninh Bình (2025/26, o antigo Phù Đổng) ≠ Công An TP Hồ Chí Minh de 2025/26 (o Thành phố Hồ Chí Minh); Hòa Phát Hà
   Nội (até 2011) ≠ Hà Nội (1956); Sài Gòn (de 2016: o Hà Nội que se mudou para a Cidade de Ho Chi Minh em abril de 2016,
   o antigo time B do Thể Công) ≠ Hà Nội ≠ Xuân Thành Sài Gòn ≠ Navibank Sài Gòn; Hồng Lĩnh Hà Tĩnh (de 2019, o Hà Nội B
-  levado para Hà Tĩnh) ≠ Hà Nội; PVF-CAND ≠ Công An Hà Nội.
+  levado para Hà Tĩnh) ≠ Hà Nội; PVF-CAND ≠ Công An Hà Nội;
+  Công An Thanh Hóa (1986 a 1993/94) ≠ Thanh Hóa (2007 em diante): o artigo da temporada liga o Công An Thanh Hóa ao
+  Thanh Hóa, mas a Wikipédia vi "Đội bóng đá Công an Thanh Hóa" diz que o time era da polícia da província, foi fundado
+  em 1947 e "bị giải thể vào năm 1994" (extinto em 1994, depois de cair em 1993/94), e a vi "Câu lạc bộ bóng đá Thanh
+  Hóa" diz "Năm 2000, Sở thể dục thể thao đã tái lập Đội bóng đá Thanh Hóa" (refundado em 2000 por outro dono, o órgão
+  de esportes, na 3ª divisão): dois artigos, refundação = outro clube (decisão do Guilherme de 24/12/2026);
+  Quân Khu 4 (2009, de Vinh, Nghệ An) ≠ Navibank Sài Gòn (2010 a 2012; "formerly known as Quân Khu 4"): a Thể thao & Văn
+  hóa de 27/10/2009 ("QK4 được chuyển giao và mang tên mới NaviBank–Sài Gòn ở mùa 2010", web.archive.org/web/
+  20091029232359/...) diz que o banco Nam Việt "tiếp nhận toàn bộ đội 1 QK4" (recebeu todo o time principal) e que "cái
+  tên QK4 biến mất" (o nome sumiu); na vi, o Quân Khu 4 vai de 1998 a 2009 e o Navibank é fundado em 2009, com a sede
+  levada de Vinh para a Cidade de Ho Chi Minh: dono e cidade novos = outro clube (decisão do Guilherme de 24/12/2026).
+  O ogol de 2010 e 2011 ainda diz "Quan Khu 4": essas temporadas são do Navibank.
 """
 from __future__ import annotations
 
@@ -71,6 +93,8 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Long An": ("Tân An", "Long An", "VIE"),
     "Nam Định": ("Nam Định", "Nam Định", "VIE"),
     "Navibank Sài Gòn": ("Thành phố Hồ Chí Minh", "Thành phố Hồ Chí Minh", "VIE"),
+    "Quân Khu 4": ("Vinh", "Nghệ An", "VIE"),
+    "Công An Thanh Hóa": ("Thanh Hóa", "Thanh Hóa", "VIE"),
     "Ninh Bình": ("Ninh Bình", "Ninh Bình", "VIE"),
     "PVF-CAND": ("Hưng Yên", "Hưng Yên", "VIE"),
     "Quân Khu Thủ Đô": ("Hà Nội", "Hà Nội", "VIE"),
@@ -165,7 +189,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^tay ninh$", "Tây Ninh"),
     (r"^tien giang$", "Tiền Giang"),
     # os de 1986 a 1996 (Wikipédia)
-    (r"^(cong an|ca) thanh hoa$", "Thanh Hóa"),   # o artigo da temporada liga ao Thanh Hóa
+    (r"^(cong an|ca) thanh hoa$", "Công An Thanh Hóa"),   # o artigo da temporada liga ao Thanh Hóa (outro clube)
     (r"^cong nghiep tp hcm$", "Sở Công nghiệp TP Hồ Chí Minh"),
     (r"^cn xay dung ha noi$", "Công Nhân Xây Dựng Hà Nội"),
     (r"^song lam nghe tinh$", "Sông Lam Nghệ An"),
@@ -229,5 +253,16 @@ def clube(nome: str, tp: str | None = None) -> str | None:
         return c
     for rx, c in REGRAS:
         if re.search(rx, k):
-            return c
+            return _separado(c, tp)
     return None
+
+
+def _separado(c: str, tp: str | None) -> str:
+    """Os clubes separados pela temporada (decisão do Guilherme de 24/12/2026): o Thanh Hóa antes da refundação de 2000
+    é o Công An Thanh Hóa (extinto em 1994); o Navibank Sài Gòn de 2009 é o Quân Khu 4."""
+    tp = tp or ""
+    if c == "Thanh Hóa" and tp and tp < "2000":
+        return "Công An Thanh Hóa"
+    if c == "Navibank Sài Gòn" and tp == "2009":
+        return "Quân Khu 4"
+    return c

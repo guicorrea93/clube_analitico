@@ -44,6 +44,9 @@ AWD_SEM_GOLS: set = set()
 # rodadas da RSSSF com a data repetida de outra (fica sem a data): temporada -> {rodada: motivo}
 SEM_DATA_RODADA: dict = {}
 # o vice da lista de campeões da RSSSF trocado por outra fonte: temporada -> (vice, motivo)
+# 1991 conferido em 24/12/2026: o Vietnamnet de 01/11/2004 ("Giải VĐQG 1991", web.archive.org/web/20051110073728/
+# http://thethao.vietnamnet.vn/lichsu/vlegue/2004/10/336484/) dá "Bán kết: Công an Hải Phòng 2-2 Hải Quan (8/9 pen)"
+# e "Chung kết: Hải Quan 2-2 Quảng Nam Đà Nẵng (3/2 pen)": o vice é o Quảng Nam-Đà Nẵng.
 VICE: dict = {
     "1991": ("Đà Nẵng", "a lista da RSSSF dá a final Hải Quan 2-0 Công an (Hải Phòng), e a página dela de 1991 é confusa "
                         "(\"Quang Nam (?!)\", \"Winners: Quang Nam\" na segunda fase); a Wikipédia dá a final em 9/6/1991, "
