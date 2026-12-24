@@ -3,19 +3,43 @@
 De cada jogo: data e hora, mandante, visitante, placar, fase ou rodada ("R12" = 12ª rodada) e o link do jogo.
 As páginas baixadas ficam em data/cache/ogol_<slug>/ (rodar de novo não baixa outra vez).
 
-Uso como biblioteca: calendario(id_edicao, cache) -> list[dict]
+Uso como biblioteca: calendario(id_edicao, cache) -> list[dict]; hora_local(data, hora, fuso) -> str | None
 """
 from __future__ import annotations
 
 import html
 import re
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import time
 
 from baixar import pegar
 
 BASE = "https://www.ogol.com.br"
+
+BRASILIA = ZoneInfo("America/Sao_Paulo")
+
+
+def hora_local(data: str | None, hora: str | None, fuso: str, minimo: int = 10, maximo: int = 23) -> str | None:
+    """A hora de um jogo do ogol.com.br, que mostra a hora de Brasília (com o horário de verão de antes de 2019), no fuso
+    da liga (nome do tzdata, como "Asia/Dhaka"). Revisão de 16/12/2026 (THA1-012, MAS1-016, AUS1-013, CHN1-013): o ogol
+    dá o jogo da noite de Bangcoc às 09:00; conferido com o transfermarkt e o Soccerway nessas ligas (98% iguais em UTC).
+
+    Fica vazia (None) quando não é uma hora de jogo: sem hora, "00:00" (o ogol sem hora), a conta muda o dia (a hora
+    padrão do ogol, que cai de madrugada no fuso local) ou a hora local fica fora de minimo..maximo (inclusive).
+    Antes de usar numa liga, conferir uma amostra com uma fonte da hora local (transfermarkt, Soccerway, Wikipédia):
+    em algumas ligas o ogol não segue a regra (a uzb-1 ficou sem hora, UZB1-020)."""
+    if not data or not hora or hora == "00:00" or not re.fullmatch(r"\d{1,2}:\d{2}", hora):
+        return None
+    try:
+        t = datetime.fromisoformat(f"{data}T{int(hora[:-3]):02d}:{hora[-2:]}").replace(tzinfo=BRASILIA).astimezone(ZoneInfo(fuso))
+    except ValueError:
+        return None
+    if t.date().isoformat() != data or not minimo <= t.hour <= maximo:
+        return None
+    return t.strftime("%H:%M")
 
 
 def _texto(v: str) -> str:
