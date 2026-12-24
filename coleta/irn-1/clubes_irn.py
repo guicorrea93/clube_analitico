@@ -15,10 +15,15 @@ pelos artigos dos clubes na Wikipédia em inglês (data/coleta/irn-1/wikipedia/c
   pela regra nova D-29 a: mudança de cidade do mesmo clube = mesmo clube; CIDADE_POR_ANO);
 - Saba Battery (Tehran) até 2007/08 e Saba Qom de 2008/09 em diante (mudou para Qom em 2008 e trocou de nome);
 - Esteghlal Rasht = Taj Rasht (1960) = Abouzar Rasht (1975): troca de nome em Rasht; vendeu a vaga ao Pegah em 2002 e foi
-  desfeito: o Pegah Gilan (2002) é outro clube, e o Damash Gilan é o Pegah com outro nome (2008);
+  desfeito: o Pegah Gilan (2002) é outro clube, e o Damash Gilan é o Pegah com outro nome (2008). Confirmado em
+  24/12/2026 pelo Hamshahri ("آشنایی با باشگاه داماش گیلان", 25/10/2007, a fonte do artigo do Damash): o Pegah "foi
+  fundado com a compra da vaga (امتیاز) do Esteghlal Rasht", que foi dissolvido depois de 2001/02;
 - Esteghlal Ahvaz = Taj Ahvaz (troca de nome em 1979);
 - Foolad ≠ Jonoob Ahvaz: o Foolad tomou o lugar do Jonoob Ahvaz, desfeito em 1995 (a RSSSF escreve "Jonoob were renamed
-  Foolad"; o artigo do Foolad diz que ele ocupou a vaga);
+  Foolad"; o artigo do Foolad diz que ele ocupou a vaga). Confirmado em 24/12/2026 pelo Hamshahri ("آشنایی با باشگاه
+  فولاد خوزستان", 20/10/2008, a fonte da Wikipédia fa, que diz o contrário): o Jonoob "vendeu a licença (پروانه) ao
+  Foolad em 1374 (1995)", o Foolad existia desde 1365 (1986) nas ligas de Ahvaz e "a dissolução do Jonoob" o pôs na 2ª
+  divisão no lugar dele;
 - Nassaji Mazandaran = Nassaji Shahi (Shahi é o nome antigo de Qaem Shahr);
 - Shahr Khodro = Padideh (Mashhad, troca de nome em 2019); o Padideh comprou o Mes Sarcheshmeh e mudou de Kerman para
   Mashhad em 2013: o Mes Sarcheshmeh fica separado;
