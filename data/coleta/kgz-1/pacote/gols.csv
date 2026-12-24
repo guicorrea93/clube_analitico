@@ -3637,7 +3637,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0002,Nur-Batken,Timur Talipov,86,,penalti,RSSSF
 2022-0003,Ilbirs,Mirlan Bekberdinov,87,,penalti,RSSSF
 2022-0003,Dordoi Bishkek,Maxim Focşa,90,5,normal,RSSSF
-2022-0004,Alga Bishkek,Temirbolot Tapayev,77,,normal,RSSSF
+2022-0004,Alga (2010),Temirbolot Tapayev,77,,normal,RSSSF
 2022-0005,Neftchi Kochkor-Ata,Ahlidin Israilov,34,,normal,RSSSF
 2022-0005,Neftchi Kochkor-Ata,Eldar Moldojunusov,40,,penalti,RSSSF
 2022-0005,Neftchi Kochkor-Ata,Eldar Moldojunusov,45,,normal,RSSSF
@@ -3653,22 +3653,22 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0009,Abdysh-Ata Kant,Dadaxon Yusupov,59,,normal,RSSSF
 2022-0009,Abdysh-Ata Kant,Danila Sokirçenko,70,,normal,RSSSF
 2022-0009,Abdysh-Ata Kant,Arlen Şarşenbekov,73,,normal,RSSSF
-2022-0009,Alga Bishkek,Kadırbek Şaarbekov,17,,normal,RSSSF
+2022-0009,Alga (2010),Kadırbek Şaarbekov,17,,normal,RSSSF
 2022-0010,Ilbirs,Ermek Kenjebayev,66,,normal,RSSSF
 2022-0011,Alay Osh,Emmanuel Yaghr,34,,normal,RSSSF
 2022-0012,Neftchi Kochkor-Ata,Tursunali Rustamov,27,,normal,RSSSF
 2022-0013,Ilbirs,Marlen Murzahmatov,44,,normal,RSSSF
 2022-0013,Ilbirs,Ermek Kenjebayev,50,,normal,RSSSF
 2022-0013,Ilbirs,Mirlan Bekberdinov,83,,normal,RSSSF
-2022-0013,Alga Bishkek,Mirlan Murzayev,60,,normal,RSSSF
+2022-0013,Alga (2010),Mirlan Murzayev,60,,normal,RSSSF
 2022-0014,Kaganat,Bektur Amangeldiyev,5,,contra,RSSSF
 2022-0014,Kaganat,Shoxruhbek Muratov,45,,normal,RSSSF
 2022-0014,Dordoi Bishkek,Joel Kojo,23,,normal,RSSSF
 2022-0014,Dordoi Bishkek,Joel Kojo,32,,normal,RSSSF
 2022-0014,Dordoi Bishkek,Bekjan Sagınbayev,30,,normal,RSSSF
 2022-0015,Nur-Batken,Keldibek Talantbek uulu,61,,normal,RSSSF
-2022-0016,Alga Bishkek,Aydar Mambetaliyev,41,,normal,RSSSF
-2022-0016,Alga Bishkek,Temirbolot Tapayev,88,,normal,RSSSF
+2022-0016,Alga (2010),Aydar Mambetaliyev,41,,normal,RSSSF
+2022-0016,Alga (2010),Temirbolot Tapayev,88,,normal,RSSSF
 2022-0017,Nur-Batken,Şerzot Şakirov,75,,normal,RSSSF
 2022-0017,Dordoi Bishkek,Joel Kojo,10,,normal,RSSSF
 2022-0017,Dordoi Bishkek,Maxim Focşa,26,,normal,RSSSF
@@ -3681,23 +3681,23 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0021,Neftchi Kochkor-Ata,Eldar Moldojunusov,70,,normal,RSSSF
 2022-0021,Neftchi Kochkor-Ata,Adilet Kanıbekov,77,,normal,RSSSF
 2022-0022,Dordoi Bishkek,Joel Kojo,38,,normal,RSSSF
-2022-0022,Alga Bishkek,Mirlan Murzayev,68,,penalti,RSSSF
+2022-0022,Alga (2010),Mirlan Murzayev,68,,penalti,RSSSF
 2022-0023,Kaganat,Almaz Smatov,64,,normal,RSSSF
 2022-0023,Kaganat,Sayidjamol Davlatjonov,70,,normal,RSSSF
 2022-0024,Nur-Batken,Sultanbek Momunov,85,,normal,RSSSF
 2022-0025,Kyrgyzaltyn,Jenişbek Sıdıkov,62,,normal,RSSSF
 2022-0025,Kaganat,Nurlan Rıspayev,63,,normal,RSSSF
 2022-0025,Kaganat,Shoxruh Muratov,89,,normal,RSSSF
-2022-0026,Alga Bishkek,Bekzat Kenjebekov,45,,normal,RSSSF
+2022-0026,Alga (2010),Bekzat Kenjebekov,45,,normal,RSSSF
 2022-0026,Neftchi Kochkor-Ata,Adilet Kanıbekov,12,,normal,RSSSF
 2022-0027,Nur-Batken,Timur Talipov,6,,normal,RSSSF
 2022-0027,Nur-Batken,Murolimjon Ahmedov,59,,penalti,RSSSF
 2022-0028,Abdysh-Ata Kant,Ernist Batırkanov,63,,normal,RSSSF
 2022-0029,Alay Osh,Manas Karipov,90,4,normal,RSSSF
 2022-0029,Ilbirs,Ermek Kenjebayev,82,,normal,RSSSF
-2022-0030,Alga Bishkek,Temirbolot Tapayev,6,,normal,RSSSF
-2022-0030,Alga Bishkek,Kadırbek Şaarbekov,45,,normal,RSSSF
-2022-0030,Alga Bishkek,Kadırbek Şaarbekov,53,,normal,RSSSF
+2022-0030,Alga (2010),Temirbolot Tapayev,6,,normal,RSSSF
+2022-0030,Alga (2010),Kadırbek Şaarbekov,45,,normal,RSSSF
+2022-0030,Alga (2010),Kadırbek Şaarbekov,53,,normal,RSSSF
 2022-0030,Nur-Batken,Dilşodbek Umurzakov,19,,normal,RSSSF
 2022-0030,Nur-Batken,Dilşodbek Umurzakov,57,,normal,RSSSF
 2022-0030,Nur-Batken,Alan Koroyev,40,,normal,RSSSF
@@ -3714,8 +3714,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0034,Alay Osh,Nurdoolot Stalbekov,5,,normal,RSSSF
 2022-0034,Alay Osh,Dinmuhamed Taalaybekov,70,,normal,RSSSF
 2022-0034,Alay Osh,Sırgabolot Orozbek uulu,87,,normal,RSSSF
-2022-0035,Alga Bishkek,Kadırbek Şaarbekov,41,,normal,RSSSF
-2022-0035,Alga Bishkek,Anton Zemlyanuhin,56,,normal,RSSSF
+2022-0035,Alga (2010),Kadırbek Şaarbekov,41,,normal,RSSSF
+2022-0035,Alga (2010),Anton Zemlyanuhin,56,,normal,RSSSF
 2022-0036,Dordoi Bishkek,Rıskeldi Artıkbayev,16,,normal,RSSSF
 2022-0036,Alay Osh,Emmanuel Yaghr,46,,normal,RSSSF
 2022-0036,Alay Osh,Dmitriy Ostrovskiy,84,,normal,RSSSF
@@ -3740,9 +3740,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0047,Dordoi Bishkek,Abay Bokoleyev,31,,penalti,RSSSF
 2022-0047,Dordoi Bishkek,Bekjan Sagınbayev,75,,normal,RSSSF
 2022-0047,Dordoi Bishkek,Ernaz Abilov,85,,normal,RSSSF
-2022-0049,Alga Bishkek,Aydar Mambetaliyev,65,,normal,RSSSF
-2022-0049,Alga Bishkek,Kadırbek Şaarbekov,72,,normal,RSSSF
-2022-0049,Alga Bishkek,Kutman Kadırbekov,90,,normal,RSSSF
+2022-0049,Alga (2010),Aydar Mambetaliyev,65,,normal,RSSSF
+2022-0049,Alga (2010),Kadırbek Şaarbekov,72,,normal,RSSSF
+2022-0049,Alga (2010),Kutman Kadırbekov,90,,normal,RSSSF
 2022-0049,Kaganat,Sayidjamol Davlatjonov,27,,normal,RSSSF
 2022-0049,Kaganat,Sayidjamol Davlatjonov,44,,normal,RSSSF
 2022-0049,Kaganat,Almaz Smatov,40,,normal,RSSSF
@@ -3774,13 +3774,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0058,Alay Osh,Manas Karipov,63,,normal,RSSSF
 2022-0059,Ilbirs,Ermek Kenjebayev,61,,penalti,RSSSF
 2022-0059,Nur-Batken,Azamat Omuraliyev,35,,normal,RSSSF
-2022-0060,Alga Bishkek,Raul Djalilov,37,,normal,RSSSF
-2022-0060,Alga Bishkek,Raul Djalilov,83,,normal,RSSSF
+2022-0060,Alga (2010),Raul Djalilov,37,,normal,RSSSF
+2022-0060,Alga (2010),Raul Djalilov,83,,normal,RSSSF
 2022-0060,Nur-Batken,Sheroz Jalolov,63,,normal,RSSSF
-2022-0061,Alga Bishkek,Çıngız Idrisov,46,,normal,RSSSF
-2022-0061,Alga Bishkek,Anton Zemlyanuhin,63,,normal,RSSSF
-2022-0061,Alga Bishkek,Anton Zemlyanuhin,76,,normal,RSSSF
-2022-0061,Alga Bishkek,Temirbolot Tapayev,70,,normal,RSSSF
+2022-0061,Alga (2010),Çıngız Idrisov,46,,normal,RSSSF
+2022-0061,Alga (2010),Anton Zemlyanuhin,63,,normal,RSSSF
+2022-0061,Alga (2010),Anton Zemlyanuhin,76,,normal,RSSSF
+2022-0061,Alga (2010),Temirbolot Tapayev,70,,normal,RSSSF
 2022-0061,Kyrgyzaltyn,Temirlan Tilençiyev,90,3,normal,RSSSF
 2022-0062,Abdysh-Ata Kant,Magamed Uzdenov,44,,normal,RSSSF
 2022-0062,Abdysh-Ata Kant,Islam Mejitov,63,,normal,RSSSF
@@ -3790,8 +3790,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0064,Talant,Jazıbay Abdukaimov,90,5,normal,RSSSF
 2022-0064,Neftchi Kochkor-Ata,Azamat Abdullayev,36,,normal,RSSSF
 2022-0064,Neftchi Kochkor-Ata,Eldar Moldojunusov,48,,penalti,RSSSF
-2022-0065,Alga Bishkek,Aydar Mambetaliyev,73,,normal,RSSSF
-2022-0065,Alga Bishkek,Andrey Doljenko,76,,normal,RSSSF
+2022-0065,Alga (2010),Aydar Mambetaliyev,73,,normal,RSSSF
+2022-0065,Alga (2010),Andrey Doljenko,76,,normal,RSSSF
 2022-0065,Ilbirs,Çıngız Subanov,45,,contra,RSSSF
 2022-0066,Neftchi Kochkor-Ata,Eldar Moldojunusov,46,,normal,RSSSF
 2022-0066,Dordoi Bishkek,Islam Şamşiyev,88,,normal,RSSSF
@@ -3812,9 +3812,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0069,Talant,Anton Polev,19,,normal,RSSSF
 2022-0069,Talant,Suleyman Djumabekov,73,,penalti,RSSSF
 2022-0069,Talant,Jazıbay Abdukaimov,76,,penalti,RSSSF
-2022-0069,Alga Bishkek,Kadırbek Şaarbekov,5,,normal,RSSSF
-2022-0069,Alga Bishkek,Muhammad Karimov,46,,normal,RSSSF
-2022-0069,Alga Bishkek,Temirbolot Tapayev,90,5,normal,RSSSF
+2022-0069,Alga (2010),Kadırbek Şaarbekov,5,,normal,RSSSF
+2022-0069,Alga (2010),Muhammad Karimov,46,,normal,RSSSF
+2022-0069,Alga (2010),Temirbolot Tapayev,90,5,normal,RSSSF
 2022-0070,Alay Osh,Emmanuel Yaghr,28,,normal,RSSSF
 2022-0070,Alay Osh,Dinmuhamed Taalaybekov,60,,normal,RSSSF
 2022-0070,Alay Osh,Nurdoolot Stalbekov,83,,normal,RSSSF
@@ -3869,12 +3869,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0088,Neftchi Kochkor-Ata,Timur Majidov,59,,normal,RSSSF
 2022-0088,Neftchi Kochkor-Ata,Abror Kıdıraliyev,76,,normal,RSSSF
 2022-0088,Neftchi Kochkor-Ata,Sardor Sulaymanov,90,3,normal,RSSSF
-2022-0090,Alga Bishkek,Raul Djalilov,23,,normal,RSSSF
-2022-0090,Alga Bishkek,Raul Djalilov,47,,normal,RSSSF
-2022-0090,Alga Bishkek,Çıngız Subanov,44,,normal,RSSSF
+2022-0090,Alga (2010),Raul Djalilov,23,,normal,RSSSF
+2022-0090,Alga (2010),Raul Djalilov,47,,normal,RSSSF
+2022-0090,Alga (2010),Çıngız Subanov,44,,normal,RSSSF
 2022-0092,Dordoi Bishkek,Tursunali Rustamov,10,,penalti,RSSSF
-2022-0092,Alga Bishkek,Andrey Doljenko,81,,normal,RSSSF
-2022-0092,Alga Bishkek,Bekzat Kenjebekov,90,5,normal,RSSSF
+2022-0092,Alga (2010),Andrey Doljenko,81,,normal,RSSSF
+2022-0092,Alga (2010),Bekzat Kenjebekov,90,5,normal,RSSSF
 2022-0093,Kaganat,Sayidjamol Davlatjonov,89,,normal,RSSSF
 2022-0094,Alay Osh,Emmanuel Yaghr,23,,normal,RSSSF
 2022-0094,Alay Osh,Emmanuel Yaghr,90,3,normal,RSSSF
@@ -3894,16 +3894,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0101,Alay Osh,Dmitriy Ostrovskiy,64,,normal,RSSSF
 2022-0101,Alay Osh,Baktıyar Duyşobekov,82,,normal,RSSSF
 2022-0102,Ilbirs,Elzar Melisbek uulu,14,,normal,RSSSF
-2022-0102,Alga Bishkek,Adil Kadırjanov,62,,penalti,RSSSF
-2022-0102,Alga Bishkek,Andrey Doljenko,90,1,normal,RSSSF
+2022-0102,Alga (2010),Adil Kadırjanov,62,,penalti,RSSSF
+2022-0102,Alga (2010),Andrey Doljenko,90,1,normal,RSSSF
 2022-0103,Dordoi Bishkek,Cephas Doku,84,,normal,RSSSF
 2022-0103,Talant,Suleyman Djumabekov,72,,penalti,RSSSF
 2022-0103,Talant,Suleyman Djumabekov,78,,normal,RSSSF
 2022-0105,Nur-Batken,Sultanbek Momunov,59,,normal,RSSSF
 2022-0105,Nur-Batken,Nodirbek Ibragimov,66,,normal,RSSSF
 2022-0106,Kaganat,Nursultan Toktonaliyev,79,,normal,RSSSF
-2022-0107,Alga Bishkek,Amangeldi Samat uulu,61,,contra,RSSSF
-2022-0107,Alga Bishkek,Adil Kadırjanov,65,,penalti,RSSSF
+2022-0107,Alga (2010),Amangeldi Samat uulu,61,,contra,RSSSF
+2022-0107,Alga (2010),Adil Kadırjanov,65,,penalti,RSSSF
 2022-0108,Talant,Suleyman Djumabekov,62,,normal,RSSSF
 2022-0109,Dordoi Bishkek,Takuya Matsunaga,90,3,normal,RSSSF
 2022-0110,Alay Osh,Manas Karipov,14,,normal,RSSSF
@@ -3913,8 +3913,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0111,Nur-Batken,Şohjahon Satihonov,52,,normal,RSSSF
 2022-0111,Nur-Batken,Azamat Omuraliyev,54,,normal,RSSSF
 2022-0111,Nur-Batken,Suxrob Rahmonov,79,,normal,RSSSF
-2022-0112,Alga Bishkek,Temirlan Keneşov,56,,normal,RSSSF
-2022-0112,Alga Bishkek,Raul Djalilov,71,,normal,RSSSF
+2022-0112,Alga (2010),Temirlan Keneşov,56,,normal,RSSSF
+2022-0112,Alga (2010),Raul Djalilov,71,,normal,RSSSF
 2022-0113,Abdysh-Ata Kant,Ernist Batırkanov,34,,normal,RSSSF
 2022-0113,Abdysh-Ata Kant,Ernist Batırkanov,46,,normal,RSSSF
 2022-0113,Abdysh-Ata Kant,Mirbek Ahmataliyev,90,3,normal,RSSSF
@@ -3938,10 +3938,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0118,Abdysh-Ata Kant,Mirbek Ahmataliyev,82,,normal,RSSSF
 2022-0118,Ilbirs,Baybol Ermekov,15,,normal,RSSSF
 2022-0118,Ilbirs,Baybol Ermekov,86,,normal,RSSSF
-2022-0119,Alga Bishkek,Raul Djalilov,26,,normal,RSSSF
-2022-0119,Alga Bishkek,Temirlan Keneşov,63,,normal,RSSSF
-2022-0119,Alga Bishkek,Kadırbek Şaarbekov,81,,normal,RSSSF
-2022-0119,Alga Bishkek,Andrey Doljenko,85,,normal,RSSSF
+2022-0119,Alga (2010),Raul Djalilov,26,,normal,RSSSF
+2022-0119,Alga (2010),Temirlan Keneşov,63,,normal,RSSSF
+2022-0119,Alga (2010),Kadırbek Şaarbekov,81,,normal,RSSSF
+2022-0119,Alga (2010),Andrey Doljenko,85,,normal,RSSSF
 2022-0120,Kyrgyzaltyn,Aydar Alımkulov,58,,normal,RSSSF
 2022-0120,Kaganat,Hasan Yo'ldoshev,31,,normal,RSSSF
 2022-0120,Kaganat,Hasan Yo'ldoshev,80,,normal,RSSSF
@@ -3960,8 +3960,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0126,Dordoi Bishkek,Joel Kojo,10,,normal,RSSSF
 2022-0126,Dordoi Bishkek,Joel Kojo,20,,normal,RSSSF
 2022-0126,Kyrgyzaltyn,Irıskeldi Işenbek uulu,50,,normal,RSSSF
-2022-0127,Alga Bishkek,Kadırbek Şaarbekov,3,,normal,RSSSF
-2022-0127,Alga Bishkek,Raul Djalilov,14,,normal,RSSSF
+2022-0127,Alga (2010),Kadırbek Şaarbekov,3,,normal,RSSSF
+2022-0127,Alga (2010),Raul Djalilov,14,,normal,RSSSF
 2022-0127,Abdysh-Ata Kant,Mykhailo Kaluhin,39,,normal,RSSSF
 2022-0127,Abdysh-Ata Kant,Ernist Batırkanov,45,,normal,RSSSF
 2022-0127,Abdysh-Ata Kant,Atay Djumaşev,55,,penalti,RSSSF
@@ -3981,8 +3981,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0132,Abdysh-Ata Kant,Ernist Batırkanov,39,,normal,RSSSF
 2022-0132,Abdysh-Ata Kant,Atay Djumaşev,47,,normal,RSSSF
 2022-0132,Abdysh-Ata Kant,Atay Djumaşev,86,,normal,RSSSF
-2022-0133,Alga Bishkek,Raul Djalilov,10,,normal,RSSSF
-2022-0133,Alga Bishkek,Andrey Doljenko,69,,normal,RSSSF
+2022-0133,Alga (2010),Raul Djalilov,10,,normal,RSSSF
+2022-0133,Alga (2010),Andrey Doljenko,69,,normal,RSSSF
 2022-0133,Neftchi Kochkor-Ata,Esenbek Uson uulu,12,,normal,RSSSF
 2022-0134,Dordoi Bishkek,Joel Kojo,34,,normal,RSSSF
 2022-0134,Dordoi Bishkek,Joel Kojo,56,,normal,RSSSF
@@ -4007,7 +4007,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0011,Dordoi Bishkek,Volodymyr Zajimenko,28,,normal,RSSSF
 2025-0011,Dordoi Bishkek,Vladyslav Kobyljanśkyj,48,,normal,RSSSF
 2025-0011,Dordoi Bishkek,Kimi Merk,65,,normal,RSSSF
-2025-0011,Alga Bishkek,Egemen Karbasov,85,,normal,RSSSF
+2025-0011,Alga (2010),Egemen Karbasov,85,,normal,RSSSF
 2025-0013,Kyrgyzaltyn,Nurbol Baktıbekov,12,,normal,RSSSF
 2025-0013,Kyrgyzaltyn,Nurbol Baktıbekov,90,,normal,RSSSF
 2025-0013,Bishkek City,Julinho Colares,56,,normal,RSSSF
@@ -4020,7 +4020,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0016,AsiaGoal,Arsen Şarşenbekov,72,,penalti,RSSSF
 2025-0016,Ilbirs,Kayrat Kanatov,58,,normal,RSSSF
 2025-0016,Ilbirs,Arlen İmerov,90,6,normal,RSSSF
-2025-0017,Alga Bishkek,Irıskeldi Madanov,17,,normal,RSSSF
+2025-0017,Alga (2010),Irıskeldi Madanov,17,,normal,RSSSF
 2025-0017,Neftchi Kochkor-Ata,Eldar Moldojunusov,35,,normal,RSSSF
 2025-0017,Neftchi Kochkor-Ata,Eldar Taştemirov,68,,normal,RSSSF
 2025-0018,Talant,Anton Polev,89,,normal,RSSSF
@@ -4050,9 +4050,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0027,Talant,Jazıbay Abdukaimov,68,,normal,RSSSF
 2025-0028,OshMU,Andrey Sidorov,2,,normal,RSSSF
 2025-0028,OshMU,Richard Romário,89,,normal,RSSSF
-2025-0028,Alga Bishkek,Irıskeldi Madanov,64,,normal,RSSSF
-2025-0028,Alga Bishkek,Sultan Bokoleyev,90,6,normal,RSSSF
-2025-0029,Alga Bishkek,Baybol Ermekov,36,,penalti,RSSSF
+2025-0028,Alga (2010),Irıskeldi Madanov,64,,normal,RSSSF
+2025-0028,Alga (2010),Sultan Bokoleyev,90,6,normal,RSSSF
+2025-0029,Alga (2010),Baybol Ermekov,36,,penalti,RSSSF
 2025-0029,Alay Osh,Ramin Ähmädov,45,,penalti,RSSSF
 2025-0029,Alay Osh,Ramin Ähmädov,65,,penalti,RSSSF
 2025-0030,Abdysh-Ata Kant,Riquelme Silva,7,,normal,RSSSF
@@ -4094,8 +4094,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0045,Bishkek City,Cristiano Santos,29,,normal,RSSSF
 2025-0045,Neftchi Kochkor-Ata,Eldar Moldojunusov,79,,penalti,RSSSF
 2025-0046,Talant,Jazıbay Abdukaimov,90,5,normal,RSSSF
-2025-0046,Alga Bishkek,Vladyslav Pryljopa,70,,normal,RSSSF
-2025-0046,Alga Bishkek,Predrag Kašćelan,90,4,normal,RSSSF
+2025-0046,Alga (2010),Vladyslav Pryljopa,70,,normal,RSSSF
+2025-0046,Alga (2010),Predrag Kašćelan,90,4,normal,RSSSF
 2025-0047,AsiaGoal,Arlen Şarşenbekov,36,,normal,RSSSF
 2025-0047,OshMU,Richard Romário,11,,normal,RSSSF
 2025-0047,OshMU,Richard Romário,70,,normal,RSSSF
@@ -4116,7 +4116,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0053,Abdysh-Ata Kant,Danin Talović,59,,normal,RSSSF
 2025-0054,Dordoi Bishkek,Kimi Merk,72,,normal,RSSSF
 2025-0054,Kyrgyzaltyn,Aydar Mambetaliyev,90,2,normal,RSSSF
-2025-0055,Alga Bishkek,Argen Emilbekov,63,,normal,RSSSF
+2025-0055,Alga (2010),Argen Emilbekov,63,,normal,RSSSF
 2025-0056,Neftchi Kochkor-Ata,Abrorbek Askarov,30,,normal,RSSSF
 2025-0056,Neftchi Kochkor-Ata,Eldar Moldojunusov,90,2,penalti,RSSSF
 2025-0056,Neftchi Kochkor-Ata,Alexej Kozlov,90,6,normal,RSSSF
@@ -4143,14 +4143,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0063,Bishkek City,Bektur Abdıvaliyev,17,,normal,RSSSF
 2025-0063,Bishkek City,Anton Zemlyanuxin,76,,penalti,RSSSF
 2025-0063,Bishkek City,Cristiano Santos,79,,normal,RSSSF
-2025-0063,Alga Bishkek,Irıskeldi Madanov,83,,normal,RSSSF
+2025-0063,Alga (2010),Irıskeldi Madanov,83,,normal,RSSSF
 2025-0064,OshMU,Arman Altaev,36,,normal,RSSSF
 2025-0064,OshMU,Richard Romário,90,3,normal,RSSSF
 2025-0065,Bars Issyk-Kul,Kayrat Jırgalbek-uulu,11,,normal,RSSSF
 2025-0066,Abdysh-Ata Kant,Harun Karić,4,,normal,RSSSF
 2025-0066,Abdysh-Ata Kant,Erbol Atabayev,69,,penalti,RSSSF
 2025-0066,Abdysh-Ata Kant,Muhammed Sanneh,78,,normal,RSSSF
-2025-0067,Alga Bishkek,Irıskeldi Madanov,90,4,normal,RSSSF
+2025-0067,Alga (2010),Irıskeldi Madanov,90,4,normal,RSSSF
 2025-0067,FC Uzgen,Javohir Sohibov,27,,normal,RSSSF
 2025-0067,FC Uzgen,Kuduret İskandarbekov,82,,normal,RSSSF
 2025-0068,Dordoi Bishkek,Vladyslav Kobyljanśkyj,47,,normal,RSSSF
@@ -4160,7 +4160,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0070,Alay Osh,Akramjon Umarov,24,,normal,RSSSF
 2025-0070,Alay Osh,Kayrat Izakov,84,,normal,RSSSF
 2025-0070,Muras United,Atay Jumaşev,49,,normal,RSSSF
-2025-0071,Alga Bishkek,Argen Emilbekov,49,,normal,RSSSF
+2025-0071,Alga (2010),Argen Emilbekov,49,,normal,RSSSF
 2025-0072,Ilbirs,Arlen İmerov,50,,normal,RSSSF
 2025-0072,Ilbirs,Amantur İsakov,77,,normal,RSSSF
 2025-0072,Neftchi Kochkor-Ata,Baktıyar Düyşöbekov,85,,normal,RSSSF
@@ -4188,7 +4188,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0080,Neftchi Kochkor-Ata,Eldar Moldojunusov,8,,normal,RSSSF
 2025-0080,Muras United,Charbel Gomez,72,,normal,RSSSF
 2025-0080,Muras United,Oleh Marčuk,81,,normal,RSSSF
-2025-0082,Alga Bishkek,Emir Ernisov,90,4,penalti,RSSSF
+2025-0082,Alga (2010),Emir Ernisov,90,4,penalti,RSSSF
 2025-0082,Bars Issyk-Kul,Dmitrij Velikorodnyj,38,,normal,RSSSF
 2025-0082,Bars Issyk-Kul,Farxat Musabekov,66,,normal,RSSSF
 2025-0083,Alay Osh,İldar Äläkbärov,32,,normal,RSSSF
@@ -4210,8 +4210,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0089,OshMU,Mihail Gubanov,56,,normal,RSSSF
 2025-0089,OshMU,Richard Romário,74,,normal,RSSSF
 2025-0089,Ilbirs,Erbol Bakirdinov,89,,normal,RSSSF
-2025-0090,Alga Bishkek,Sultan Bokoleyev,54,,normal,RSSSF
-2025-0090,Alga Bishkek,Irıskeldi Madanov,72,,normal,RSSSF
+2025-0090,Alga (2010),Sultan Bokoleyev,54,,normal,RSSSF
+2025-0090,Alga (2010),Irıskeldi Madanov,72,,normal,RSSSF
 2025-0090,Ilbirs,Mustafa Seyitkaziyev,45,,normal,RSSSF
 2025-0091,Dordoi Bishkek,Süyüntbek Mamıraliyev,42,,normal,RSSSF
 2025-0091,Dordoi Bishkek,Baktay Talaybek-uulu,49,,contra,RSSSF
@@ -4266,12 +4266,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0107,Bishkek City,Argen Emilbekov,78,,normal,RSSSF
 2025-0108,OshMU,Richard Romário,59,,normal,RSSSF
 2025-0108,Bars Issyk-Kul,Bekjan Sagınbayev,65,,normal,RSSSF
-2025-0109,Alga Bishkek,Andrija Milić,2,,normal,RSSSF
-2025-0109,Alga Bishkek,Nurbol Baktıbekov,15,,normal,RSSSF
-2025-0109,Alga Bishkek,Jurij Senyćkyj,51,,normal,RSSSF
-2025-0109,Alga Bishkek,Nikita M. Meĺnikov,56,,normal,RSSSF
-2025-0109,Alga Bishkek,Nikita M. Meĺnikov,72,,normal,RSSSF
-2025-0109,Alga Bishkek,Bektur Abdıvaliyev,82,,normal,RSSSF
+2025-0109,Alga (2010),Andrija Milić,2,,normal,RSSSF
+2025-0109,Alga (2010),Nurbol Baktıbekov,15,,normal,RSSSF
+2025-0109,Alga (2010),Jurij Senyćkyj,51,,normal,RSSSF
+2025-0109,Alga (2010),Nikita M. Meĺnikov,56,,normal,RSSSF
+2025-0109,Alga (2010),Nikita M. Meĺnikov,72,,normal,RSSSF
+2025-0109,Alga (2010),Bektur Abdıvaliyev,82,,normal,RSSSF
 2025-0110,Alay Osh,Roman Jalovenko,14,,normal,RSSSF
 2025-0110,Alay Osh,Pavel D. Baranov,18,,normal,RSSSF
 2025-0110,Alay Osh,Olexij Zinkevyč,49,,normal,RSSSF
@@ -4333,7 +4333,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0126,Alay Osh,Olexij Zinkevyč,79,,normal,RSSSF
 2025-0127,AsiaGoal,Arsen Şarşenbekov,35,,normal,RSSSF
 2025-0127,AsiaGoal,Maksat Jakıpaliyev,68,,normal,RSSSF
-2025-0127,Alga Bishkek,Temur Mustafin,63,,normal,RSSSF
+2025-0127,Alga (2010),Temur Mustafin,63,,normal,RSSSF
 2025-0128,OshMU,Asilbek Aysarov,4,,normal,RSSSF
 2025-0128,OshMU,Richard Romário,90,9,normal,RSSSF
 2025-0129,FC Uzgen,Orxan Ä. Äliyev,53,,normal,RSSSF
@@ -4345,7 +4345,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0130,Abdysh-Ata Kant,Riquelme Silva,44,,penalti,RSSSF
 2025-0130,Abdysh-Ata Kant,Muhammed Sanneh,70,,normal,RSSSF
 2025-0131,Ilbirs,Mustafa Seyitkaziyev,6,,normal,RSSSF
-2025-0131,Alga Bishkek,Mate Kvirkvia,48,,normal,RSSSF
+2025-0131,Alga (2010),Mate Kvirkvia,48,,normal,RSSSF
 2025-0132,Bars Issyk-Kul,Harun Karić,41,,normal,RSSSF
 2025-0132,Bars Issyk-Kul,Mirlan Murzayev,58,,normal,RSSSF
 2025-0133,Dordoi Bishkek,Süyüntbek Mamıraliyev,34,,normal,RSSSF
@@ -4360,8 +4360,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0137,Bishkek City,Alen Kurtalić,54,,normal,RSSSF
 2025-0138,Bars Issyk-Kul,Harun Karić,20,,normal,RSSSF
 2025-0138,Bars Issyk-Kul,Mirlan Murzayev,30,,normal,RSSSF
-2025-0139,Alga Bishkek,Mirlan Bekberdinov,51,,normal,RSSSF
-2025-0139,Alga Bishkek,Anton Polev,58,,contra,RSSSF
+2025-0139,Alga (2010),Mirlan Bekberdinov,51,,normal,RSSSF
+2025-0139,Alga (2010),Anton Polev,58,,contra,RSSSF
 2025-0139,Talant,Azer Kozić,35,,normal,RSSSF
 2025-0140,Dordoi Bishkek,Ernist Batırkanov,15,,normal,RSSSF
 2025-0141,Dordoi Bishkek,Ernist Batırkanov,9,,normal,RSSSF
@@ -4382,7 +4382,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0146,Muras United,Charbel Gomez,90,3,normal,RSSSF
 2025-0146,Bishkek City,Kenan Dervišagić,12,,normal,RSSSF
 2025-0147,Alay Osh,Olexij Zinkevyč,34,,normal,RSSSF
-2025-0147,Alga Bishkek,Jurij Senyćkyj,85,,normal,RSSSF
+2025-0147,Alga (2010),Jurij Senyćkyj,85,,normal,RSSSF
 2025-0148,OshMU,Richard Romário,74,,penalti,RSSSF
 2025-0148,Abdysh-Ata Kant,Jevgenij Kozlov,15,,normal,RSSSF
 2025-0148,Abdysh-Ata Kant,Jevgenij Kozlov,18,,normal,RSSSF
@@ -4406,7 +4406,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0152,Muras United,Maksat Alıgulov,90,4,normal,RSSSF
 2025-0153,OshMU,Sherzod Qodirov,32,,normal,RSSSF
 2025-0154,Talant,Jaroslav Šapovalov,57,,normal,RSSSF
-2025-0155,Alga Bishkek,Vladyslav Chomutov,43,,normal,RSSSF
+2025-0155,Alga (2010),Vladyslav Chomutov,43,,normal,RSSSF
 2025-0155,Dordoi Bishkek,Ernist Batırkanov,41,,normal,RSSSF
 2025-0155,Dordoi Bishkek,Volodymyr Zajimenko,85,,normal,RSSSF
 2025-0155,Dordoi Bishkek,Olexij Lobov,90,1,normal,RSSSF
@@ -4447,7 +4447,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0170,FC Uzgen,Mihail Titow,47,,normal,RSSSF
 2025-0170,FC Uzgen,Izzatilla Abdullayev,52,,normal,RSSSF
 2025-0171,Neftchi Kochkor-Ata,Eldar Taştemirov,39,,normal,RSSSF
-2025-0171,Alga Bishkek,Esenbek Üsön-uulu,4,,contra,RSSSF
+2025-0171,Alga (2010),Esenbek Üsön-uulu,4,,contra,RSSSF
 2025-0172,Muras United,Amir Japarov,73,,normal,RSSSF
 2025-0172,Muras United,Dzianis Jaskovič,85,,normal,RSSSF
 2025-0172,Talant,Arlen Beksulov,44,,normal,RSSSF
@@ -4494,8 +4494,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0005,Bishkek City,Vladislav Mikušin,15,,normal,RSSSF
 2026-0005,Bars Issyk-Kul,Valeriy Kiçin,30,,normal,RSSSF
 2026-0005,Bars Issyk-Kul,Temur Chogadze,82,,penalti,RSSSF
-2026-0006,Alga Bishkek,Volodymyr Zajimenko,57,,normal,RSSSF
-2026-0006,Alga Bishkek,Kimi Merk,89,,normal,RSSSF
+2026-0006,Alga (2010),Volodymyr Zajimenko,57,,normal,RSSSF
+2026-0006,Alga (2010),Kimi Merk,89,,normal,RSSSF
 2026-0006,Talant,Nurmuhammad Toshpo'latov,60,,normal,RSSSF
 2026-0007,Kyrgyzaltyn,Hibiki Mochizuki,31,,normal,RSSSF
 2026-0007,FC Uzgen,Orxan Ä. Äliyev,23,,normal,RSSSF
@@ -4505,9 +4505,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0008,FC Toktogul,İsxak Irısbekov,59,,normal,RSSSF
 2026-0008,Ilbirs,Iĺja Karpuk,14,,penalti,RSSSF
 2026-0008,Ilbirs,Iĺja Karpuk,64,,normal,RSSSF
-2026-0009,Alga Bishkek,Olexij Zinkevyč,14,,normal,RSSSF
-2026-0009,Alga Bishkek,Kai Merk,50,,normal,RSSSF
-2026-0009,Alga Bishkek,Jevhen Terzi,52,,normal,RSSSF
+2026-0009,Alga (2010),Olexij Zinkevyč,14,,normal,RSSSF
+2026-0009,Alga (2010),Kai Merk,50,,normal,RSSSF
+2026-0009,Alga (2010),Jevhen Terzi,52,,normal,RSSSF
 2026-0010,Talant,Andrij Karvaćkyj,13,,normal,RSSSF
 2026-0010,Talant,Vladimir Kobaxidze,26,,normal,RSSSF
 2026-0010,Talant,David Polanco,59,,normal,RSSSF
@@ -4535,8 +4535,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0019,Muras United,Erbol Atabayev,90,1,normal,RSSSF
 2026-0020,FC Uzgen,Ramin Ähmädov,14,,normal,RSSSF
 2026-0020,FC Uzgen,Ramin Ähmädov,59,,normal,RSSSF
-2026-0020,Alga Bishkek,Volodymyr Zajimenko,27,,normal,RSSSF
-2026-0020,Alga Bishkek,Vladyslav Chomutov,90,,normal,RSSSF
+2026-0020,Alga (2010),Volodymyr Zajimenko,27,,normal,RSSSF
+2026-0020,Alga (2010),Vladyslav Chomutov,90,,normal,RSSSF
 2026-0021,AsiaGoal,Nikolaj Prudnikov,27,,normal,RSSSF
 2026-0021,Talant,David Polanco,90,2,normal,RSSSF
 2026-0022,Muras United,Erbol Atabayev,62,,penalti,RSSSF
@@ -4558,8 +4558,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0028,OshMU,Andrey Sidorov,11,,normal,RSSSF
 2026-0029,Ilbirs,Amantur İsakov,78,,normal,RSSSF
 2026-0029,Ilbirs,Iĺja Karpuk,90,7,penalti,RSSSF
-2026-0029,Alga Bishkek,Vladyslav Chomutov,65,,normal,RSSSF
-2026-0029,Alga Bishkek,Igor Alves,89,,normal,RSSSF
+2026-0029,Alga (2010),Vladyslav Chomutov,65,,normal,RSSSF
+2026-0029,Alga (2010),Igor Alves,89,,normal,RSSSF
 2026-0030,FC Uzgen,Murad Gadžimagomedov,14,,contra,RSSSF
 2026-0030,FC Uzgen,İldar Äläkbärov,70,,normal,RSSSF
 2026-0030,FC Uzgen,İldar Äläkbärov,75,,normal,RSSSF
@@ -4580,8 +4580,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0036,Asia Talas,Aleksejs Saveļjevs,56,,normal,RSSSF
 2026-0036,Asia Talas,Atay Jumaşev,67,,normal,RSSSF
 2026-0036,Asia Talas,Mykola Ahapov,89,,normal,RSSSF
-2026-0037,Alga Bishkek,Kai Merk,18,,normal,RSSSF
-2026-0037,Alga Bishkek,Igor Alves,37,,normal,RSSSF
+2026-0037,Alga (2010),Kai Merk,18,,normal,RSSSF
+2026-0037,Alga (2010),Igor Alves,37,,normal,RSSSF
 2026-0037,Neftchi Kochkor-Ata,Dastanbek Toktosunov,80,,normal,RSSSF
 2026-0038,Kyrgyzaltyn,Zaxriddin Abdilajonov,11,,normal,RSSSF
 2026-0038,Kyrgyzaltyn,Islam Aĺsultanov,73,,normal,RSSSF
@@ -4603,9 +4603,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0042,Bars Issyk-Kul,Temur Chogadze,55,,normal,RSSSF
 2026-0044,Muras United,Azim Azarov,81,,normal,RSSSF
 2026-0044,Muras United,Jevhen Leščynśkyj,90,4,normal,RSSSF
-2026-0045,Alga Bishkek,Olexij Zinkevyč,25,,normal,RSSSF
-2026-0045,Alga Bishkek,Olexij Zinkevyč,33,,normal,RSSSF
-2026-0045,Alga Bishkek,Kai Merk,40,,normal,RSSSF
+2026-0045,Alga (2010),Olexij Zinkevyč,25,,normal,RSSSF
+2026-0045,Alga (2010),Olexij Zinkevyč,33,,normal,RSSSF
+2026-0045,Alga (2010),Kai Merk,40,,normal,RSSSF
 2026-0046,Asia Talas,Lado Odishvili,86,,normal,RSSSF
 2026-0047,Alay Osh,Garrett Kelly,52,,penalti,RSSSF
 2026-0047,Bishkek City,Nurislam Oruntayev,7,,normal,RSSSF
@@ -4622,8 +4622,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0050,Bars Issyk-Kul,Beka Kavtaradze,81,,normal,RSSSF
 2026-0051,Dordoi Bishkek,Tamirlan Džamalutdinov,4,,normal,RSSSF
 2026-0051,Dordoi Bishkek,Süyüntbek Mamıraliyev,40,,normal,RSSSF
-2026-0052,Alga Bishkek,Olexij Zinkevyč,20,,normal,RSSSF
-2026-0052,Alga Bishkek,Igor Alves,71,,normal,RSSSF
+2026-0052,Alga (2010),Olexij Zinkevyč,20,,normal,RSSSF
+2026-0052,Alga (2010),Igor Alves,71,,normal,RSSSF
 2026-0053,Muras United,Erbol Atabayev,43,,normal,RSSSF
 2026-0053,Muras United,Nursultan Toktonaliyev,47,,normal,RSSSF
 2026-0054,Asia Talas,Maksat Alıgulov,11,,normal,RSSSF
@@ -4652,8 +4652,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0063,Neftchi Kochkor-Ata,Mixeil Ergemlidze,16,,normal,RSSSF
 2026-0063,Neftchi Kochkor-Ata,Sobit Sindarov,77,,penalti,RSSSF
 2026-0063,Bishkek City,Nurislam Oruntayev,61,,normal,RSSSF
-2026-0064,Alga Bishkek,Olexij Zinkevyč,52,,normal,RSSSF
-2026-0064,Alga Bishkek,Bohdan Potalov,79,,contra,RSSSF
+2026-0064,Alga (2010),Olexij Zinkevyč,52,,normal,RSSSF
+2026-0064,Alga (2010),Bohdan Potalov,79,,contra,RSSSF
 2026-0064,Asia Talas,Akaki Shulaia,21,,normal,RSSSF
 2026-0064,Asia Talas,Maksat Alıgulov,90,,normal,RSSSF
 2026-0065,Alay Osh,Nikita M. Meĺnikov,32,,normal,RSSSF
@@ -4673,8 +4673,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0072,FC Uzgen,Ramin Ähmädov,12,,normal,RSSSF
 2026-0072,FC Uzgen,Orxan Ä. Äliyev,88,,penalti,RSSSF
 2026-0073,AsiaGoal,Alex Radžabov,54,,normal,RSSSF
-2026-0073,Alga Bishkek,Olexij Zinkevyč,40,,penalti,RSSSF
-2026-0073,Alga Bishkek,Artem Bilyj,90,13,normal,RSSSF
+2026-0073,Alga (2010),Olexij Zinkevyč,40,,penalti,RSSSF
+2026-0073,Alga (2010),Artem Bilyj,90,13,normal,RSSSF
 2026-0074,Bishkek City,Bayastan Bökönov,58,,normal,RSSSF
 2026-0074,Bishkek City,Elmirbek Kubanıçbekov,90,1,normal,RSSSF
 2026-0075,Muras United,Alimardon Şükürov,34,,normal,RSSSF
@@ -4704,9 +4704,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0082,Asia Talas,Maksat Alıgulov,77,,normal,RSSSF
 2026-0082,Asia Talas,Akaki Shulaia,17,,normal,RSSSF
 2026-0082,AsiaGoal,Arsen Şarşenbekov,30,,normal,RSSSF
-2026-0083,Alga Bishkek,Kai Merk,54,,normal,RSSSF
-2026-0083,Alga Bishkek,Kai Merk,81,,normal,RSSSF
-2026-0083,Alga Bishkek,Kimi Merk,74,,normal,RSSSF
+2026-0083,Alga (2010),Kai Merk,54,,normal,RSSSF
+2026-0083,Alga (2010),Kai Merk,81,,normal,RSSSF
+2026-0083,Alga (2010),Kimi Merk,74,,normal,RSSSF
 2026-0083,Bishkek City,Ruslan Roziyev,56,,normal,RSSSF
 2026-0084,Neftchi Kochkor-Ata,Sobit Sindarov,32,,normal,RSSSF
 2026-0084,Bars Issyk-Kul,Mirlan Murzayev,28,,normal,RSSSF
@@ -4725,9 +4725,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0089,Alay Osh,Doniyor Ismoilov,4,,normal,RSSSF
 2026-0089,Alay Osh,Abbosbek Abdug'afforov,40,,normal,RSSSF
 2026-0090,Muras United,Hlib Hračov,85,,normal,RSSSF
-2026-0090,Alga Bishkek,Kai Merk,45,,normal,RSSSF
-2026-0090,Alga Bishkek,Kimi Merk,59,,normal,RSSSF
-2026-0090,Alga Bishkek,Igor Alves,87,,normal,RSSSF
+2026-0090,Alga (2010),Kai Merk,45,,normal,RSSSF
+2026-0090,Alga (2010),Kimi Merk,59,,normal,RSSSF
+2026-0090,Alga (2010),Igor Alves,87,,normal,RSSSF
 2026-0091,Bars Issyk-Kul,Ayzar Akmatov,16,,normal,RSSSF
 2026-0091,Bars Issyk-Kul,Temur Chogadze,25,,normal,RSSSF
 2026-0091,Bars Issyk-Kul,Albert Torras,49,,normal,RSSSF
@@ -4756,9 +4756,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0098,OshMU,Uladzimir Masloŭski,31,,normal,RSSSF
 2026-0098,OshMU,Uladzimir Masloŭski,54,,normal,RSSSF
 2026-0099,Bishkek City,Iskak Zamirbekov,44,,normal,RSSSF
-2026-0100,Alga Bishkek,Dzmitryj Biassmiertny,22,,normal,RSSSF
-2026-0100,Alga Bishkek,Igor Alves,67,,normal,RSSSF
-2026-0100,Alga Bishkek,Kai Merk,69,,normal,RSSSF
+2026-0100,Alga (2010),Dzmitryj Biassmiertny,22,,normal,RSSSF
+2026-0100,Alga (2010),Igor Alves,67,,normal,RSSSF
+2026-0100,Alga (2010),Kai Merk,69,,normal,RSSSF
 2026-0100,Bars Issyk-Kul,Said Daciyev,33,,normal,RSSSF
 2026-0101,Neftchi Kochkor-Ata,Dastanbek Toktosunov,32,,penalti,RSSSF
 2026-0101,Dordoi Bishkek,Ernist Batırkanov,16,,normal,RSSSF
@@ -4779,7 +4779,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0105,Kyrgyzaltyn,Azamat Omuraliyev,47,,normal,RSSSF
 2026-0105,Dordoi Bishkek,Ermin Imamović,33,,contra,RSSSF
 2026-0105,Dordoi Bishkek,David Polanco,61,,normal,RSSSF
-2026-0106,Alga Bishkek,Paul Ejeh,90,6,normal,RSSSF
+2026-0106,Alga (2010),Paul Ejeh,90,6,normal,RSSSF
 2026-0107,Muras United,Erbol Atabayev,47,,normal,RSSSF
 2026-0107,AsiaGoal,Raul Jalilov,90,2,normal,RSSSF
 2026-0108,Talant,Pavel D. Baranov,40,,normal,RSSSF
@@ -4798,7 +4798,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0112,Asia Talas,Maksat Alıgulov,68,,normal,RSSSF
 2026-0113,OshMU,Andrey Sidorov,7,,normal,RSSSF
 2026-0113,OshMU,Uladzimir Masloŭski,90,5,normal,RSSSF
-2026-0115,Alga Bishkek,Olexij Zinkevyč,24,,normal,RSSSF
+2026-0115,Alga (2010),Olexij Zinkevyč,24,,normal,RSSSF
 2026-0115,Dordoi Bishkek,Ernist Batırkanov,4,,normal,RSSSF
 2026-0116,Bishkek City,Amir Japarov,72,,contra,RSSSF
 2026-0116,Muras United,Erbol Atabayev,10,,normal,RSSSF
@@ -4851,11 +4851,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0126,Talant,Vladimir Kobaxidze,90,6,normal,RSSSF
 2026-0126,Kyrgyzaltyn,Eldiyar Sardarbekov,63,,normal,RSSSF
 2026-0127,Dordoi Bishkek,Andrij Karvaćkyj,52,,normal,RSSSF
-2026-0127,Alga Bishkek,Dzmitryj Biassmiertny,44,,normal,RSSSF
-2026-0127,Alga Bishkek,Monir Abdeselam,85,,normal,RSSSF
+2026-0127,Alga (2010),Dzmitryj Biassmiertny,44,,normal,RSSSF
+2026-0127,Alga (2010),Monir Abdeselam,85,,normal,RSSSF
 2026-0128,Abdysh-Ata Kant,Enock Sakala Jr,50,,normal,RSSSF
 2026-0128,Asia Talas,Mykola Ahapov,35,,normal,RSSSF
-2026-0131,Alga Bishkek,Kimi Merk,46,,normal,RSSSF
+2026-0131,Alga (2010),Kimi Merk,46,,normal,RSSSF
 2026-0131,Abdysh-Ata Kant,Nurlan Sarıkbayev,13,,normal,RSSSF
 2026-0132,Ilbirs,Iĺja Karpuk,16,,normal,RSSSF
 2026-0132,Ilbirs,Iĺja Karpuk,58,,normal,RSSSF
@@ -4884,7 +4884,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0138,Asia Talas,Olawale Tanimowo,27,,normal,RSSSF
 2026-0140,Bars Issyk-Kul,Bekjan Sagınbayev,10,,normal,RSSSF
 2026-0140,Bars Issyk-Kul,Albert Torras,90,4,normal,RSSSF
-2026-0140,Alga Bishkek,Monir Abdeselam,83,,penalti,RSSSF
+2026-0140,Alga (2010),Monir Abdeselam,83,,penalti,RSSSF
 2026-0141,FC Toktogul,Papuna Phoniava,13,,normal,RSSSF
 2026-0141,FC Toktogul,İsxak Irısbekov,90,5,normal,RSSSF
 2026-0141,FC Toktogul,Mirbek Akmataliyev,90,14,normal,RSSSF
@@ -4960,9 +4960,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0161,Alay Osh,Garrett Kelly,39,,penalti,RSSSF
 2026-0161,Alay Osh,Nikita M. Meĺnikov,40,,normal,RSSSF
 2026-0162,Bishkek City,Riquelme Sousa Silva,85,,normal,RSSSF
-2026-0162,Alga Bishkek,Dzmitryj Biassmiertny,50,,normal,RSSSF
-2026-0162,Alga Bishkek,Paul Ejeh,57,,normal,RSSSF
-2026-0162,Alga Bishkek,Paul Ejeh,60,,normal,RSSSF
+2026-0162,Alga (2010),Dzmitryj Biassmiertny,50,,normal,RSSSF
+2026-0162,Alga (2010),Paul Ejeh,57,,normal,RSSSF
+2026-0162,Alga (2010),Paul Ejeh,60,,normal,RSSSF
 2026-0163,FC Toktogul,Solomon Kvirkvelia,86,,normal,RSSSF
 2026-0163,FC Toktogul,Levan Eloshvili,89,,normal,RSSSF
 2026-0163,OshMU,Samandar Sulaymanov,90,7,normal,RSSSF
@@ -4994,7 +4994,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0171,Neftchi Kochkor-Ata,Jurij Gavrilov,7,,normal,RSSSF
 2026-0171,Neftchi Kochkor-Ata,Andrei Cobeţ,36,,normal,RSSSF
 2026-0171,Neftchi Kochkor-Ata,Mixeil Ergemlidze,79,,normal,RSSSF
-2026-0171,Alga Bishkek,Monir Abdeselam,29,,normal,RSSSF
+2026-0171,Alga (2010),Monir Abdeselam,29,,normal,RSSSF
 2026-0172,FC Uzgen,Ramin Ähmädov,8,,normal,RSSSF
 2026-0172,FC Uzgen,Sirojiddin Astankulov,27,,normal,RSSSF
 2026-0172,FC Uzgen,Mihail Titow,45,,normal,RSSSF
@@ -5010,8 +5010,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0174,Bars Issyk-Kul,Kayrat Jırgalbek uulu,90,,normal,RSSSF
 2026-0175,Bishkek City,Bayastan Bökönov,44,,normal,RSSSF
 2026-0176,Asia Talas,Bakıtbek Mirzalim uulu,48,,normal,RSSSF
-2026-0176,Alga Bishkek,Volodymyr Zajimenko,4,,normal,RSSSF
-2026-0176,Alga Bishkek,Kimi Merk,90,3,normal,RSSSF
+2026-0176,Alga (2010),Volodymyr Zajimenko,4,,normal,RSSSF
+2026-0176,Alga (2010),Kimi Merk,90,3,normal,RSSSF
 2026-0177,Dordoi Bishkek,Dmytro Semeniv,82,,normal,RSSSF
 2026-0177,Dordoi Bishkek,Oleh Marčuk,85,,normal,RSSSF
 2026-0177,OshMU,Sherzod Qodirov,23,,normal,RSSSF
@@ -5048,9 +5048,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0189,Bars Issyk-Kul,Temur Chogadze,48,,normal,RSSSF
 2026-0189,Bars Issyk-Kul,Argen Jumatayev,57,,normal,RSSSF
 2026-0189,Bars Issyk-Kul,Kadırbek Şaarbekov,84,,normal,RSSSF
-2026-0190,Alga Bishkek,Dmytro Bilonoh,6,,normal,RSSSF
-2026-0190,Alga Bishkek,Dmytro Bilonoh,48,,normal,RSSSF
-2026-0190,Alga Bishkek,Kai Merk,30,,normal,RSSSF
+2026-0190,Alga (2010),Dmytro Bilonoh,6,,normal,RSSSF
+2026-0190,Alga (2010),Dmytro Bilonoh,48,,normal,RSSSF
+2026-0190,Alga (2010),Kai Merk,30,,normal,RSSSF
 2026-0190,AsiaGoal,Bayel Tentimişev,19,,normal,RSSSF
 2026-0190,AsiaGoal,Arsen Omarov,70,,normal,RSSSF
 2026-0191,FC Uzgen,Sirojiddin Astankulov,18,,normal,RSSSF
@@ -5072,9 +5072,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0197,Bars Issyk-Kul,Albert Torras,11,,normal,RSSSF
 2026-0197,Bars Issyk-Kul,Kayrat Jırgalbek uulu,55,,normal,RSSSF
 2026-0197,Bars Issyk-Kul,Haymenn Bah-Traoré,85,,normal,RSSSF
-2026-0198,Alga Bishkek,Kai Merk,13,,normal,RSSSF
-2026-0198,Alga Bishkek,Igor Alves,88,,penalti,RSSSF
-2026-0198,Alga Bishkek,Igor Alves,90,,normal,RSSSF
+2026-0198,Alga (2010),Kai Merk,13,,normal,RSSSF
+2026-0198,Alga (2010),Igor Alves,88,,penalti,RSSSF
+2026-0198,Alga (2010),Igor Alves,90,,normal,RSSSF
 2026-0198,Muras United,Mark Kurita,23,,normal,RSSSF
 2026-0198,Muras United,Thomas Agyepong,45,,normal,RSSSF
 2026-0199,Neftchi Kochkor-Ata,Kanat Akmatov,48,,contra,RSSSF
@@ -5090,12 +5090,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0203,Muras United,Alimardon Şükürov,8,,penalti,RSSSF
 2026-0203,Muras United,Irıskeldi Madanov,90,1,normal,RSSSF
 2026-0203,Talant,Pavel D. Baranov,56,,normal,RSSSF
-2026-0204,Alga Bishkek,Kimi Merk,2,,normal,RSSSF
-2026-0204,Alga Bishkek,Kimi Merk,47,,normal,RSSSF
-2026-0204,Alga Bishkek,Kimi Merk,56,,normal,RSSSF
-2026-0204,Alga Bishkek,Kimi Merk,65,,normal,RSSSF
-2026-0204,Alga Bishkek,Kimi Merk,82,,normal,RSSSF
-2026-0204,Alga Bishkek,Dmytro Bilonoh,46,,normal,RSSSF
+2026-0204,Alga (2010),Kimi Merk,2,,normal,RSSSF
+2026-0204,Alga (2010),Kimi Merk,47,,normal,RSSSF
+2026-0204,Alga (2010),Kimi Merk,56,,normal,RSSSF
+2026-0204,Alga (2010),Kimi Merk,65,,normal,RSSSF
+2026-0204,Alga (2010),Kimi Merk,82,,normal,RSSSF
+2026-0204,Alga (2010),Dmytro Bilonoh,46,,normal,RSSSF
 2026-0205,AsiaGoal,Temirbolot Tapayev,34,,normal,RSSSF
 2026-0205,AsiaGoal,Nikolaj Prudnikov,88,,normal,RSSSF
 2026-0205,FC Uzgen,Ramin Ähmädov,65,,normal,RSSSF
@@ -5113,7 +5113,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0208,Muras United,Marlen Murzaxmatov,46,,normal,RSSSF
 2026-0209,Bars Issyk-Kul,Albert Torras,49,,normal,RSSSF
 2026-0210,Alay Osh,Nikita M. Meĺnikov,59,,normal,RSSSF
-2026-0210,Alga Bishkek,Kimi Merk,40,,normal,RSSSF
+2026-0210,Alga (2010),Kimi Merk,40,,normal,RSSSF
 2026-0211,FC Uzgen,Mihail Titow,84,,normal,RSSSF
 2026-0212,AsiaGoal,Aziz Sıdıkov,25,,normal,RSSSF
 2026-0212,AsiaGoal,Kaito Imai,32,,normal,RSSSF
@@ -5124,7 +5124,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0213,Bishkek City,Vladislav Mikušin,87,,normal,RSSSF
 2026-0214,Ilbirs,Iĺja Karpuk,54,,normal,RSSSF
 2026-0214,Kyrgyzaltyn,İsxak Najimidinov,33,,normal,RSSSF
-2026-0215,Alga Bishkek,Dzmitryj Biassmiertny,68,,normal,RSSSF
+2026-0215,Alga (2010),Dzmitryj Biassmiertny,68,,normal,RSSSF
 2026-0216,Bars Issyk-Kul,Albert Torras,7,,normal,RSSSF
 2026-0216,Bars Issyk-Kul,Albert Torras,57,,normal,RSSSF
 2026-0216,Bars Issyk-Kul,Kayrat Jırgalbek uulu,75,,normal,RSSSF
@@ -5146,9 +5146,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0224,Dordoi Bishkek,Yasin Hamed,49,,normal,RSSSF
 2026-0224,Dordoi Bishkek,Ernist Batırkanov,60,,normal,RSSSF
 2026-0224,Dordoi Bishkek,Oleh Marčuk,67,,normal,RSSSF
-2026-0225,Alga Bishkek,Kimi Merk,29,,normal,RSSSF
-2026-0225,Alga Bishkek,Kai Merk,90,,normal,RSSSF
-2026-0225,Alga Bishkek,Dmytro Bilonoh,90,5,normal,RSSSF
+2026-0225,Alga (2010),Kimi Merk,29,,normal,RSSSF
+2026-0225,Alga (2010),Kai Merk,90,,normal,RSSSF
+2026-0225,Alga (2010),Dmytro Bilonoh,90,5,normal,RSSSF
 2026-0226,Asia Talas,Altay Raimbekov,21,,contra,RSSSF
 2026-0226,Asia Talas,Mykola Ahapov,36,,normal,RSSSF
 2026-0226,Asia Talas,Olawale Tanimowo,63,,normal,RSSSF
@@ -5189,7 +5189,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0236,Bishkek City,Esenbek Üsön uulu,18,,normal,RSSSF
 2026-0237,Talant,Adilet Döölötkeldiyev,75,,normal,RSSSF
 2026-0237,Talant,Pavel D. Baranov,79,,normal,RSSSF
-2026-0237,Alga Bishkek,Artem Bilyj,15,,normal,RSSSF
+2026-0237,Alga (2010),Artem Bilyj,15,,normal,RSSSF
 2026-0238,FC Uzgen,Sirojiddin Astankulov,40,,normal,RSSSF
 2026-0238,FC Uzgen,İldar Äläkbärov,43,,normal,RSSSF
 2026-0238,FC Uzgen,Nurbolot Irısbekov,90,2,normal,RSSSF

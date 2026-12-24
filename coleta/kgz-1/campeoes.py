@@ -7,7 +7,8 @@ que jogavam as divisões soviéticas) fica de fora.
 A lista não tem o vice (vem da tabela; importar.py). Nenhum ano ficou sem campeão. A contagem da RSSSF ("Number of
 Championships (35; since 1992)"): Dordoy 13 (com o Dordoy-Dinamo Naryn), Alay 4, Alga 4 (com o SKA-PVO), Abdish-Ata 3,
 CAG-Dinamo 3 (com o Dinamo e o CAG-Dinamo-MVD), Bars 2, Kant-Oil 2 e 1 para o Alga-RIIF, o Jashtyk Ak Altyn, o
-Metallurg Kadamjay e o Neftchi.
+Metallurg Kadamjay e o Neftchi. O título de 1993 do Alga-RIIF (o time principal do Alga) conta para o Alga Bishkek
+(decisão do Guilherme de 24/12/2026; clubes_kgz.py).
 
 Uso como biblioteca: lista() -> [{"temporada": "1992", "campeao", "co_campeao", "vice": None, "placar": "",
 "sem_campeao": ""}]; para conferir: python coleta/kgz-1/campeoes.py

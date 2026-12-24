@@ -31,7 +31,7 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_kgz import CLUBES, clube  # noqa: E402
-from explicacoes import ARTILHEIRO, AWD, AWD_SEM_GOLS, JOGO_CORRIGE, TABELA_RSSSF, VICE  # noqa: E402
+from explicacoes import ARTILHEIRO, AWD, AWD_SEM_GOLS, JOGO_CORRIGE, TABELA_RSSSF, VICE, notas_clube  # noqa: E402
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -59,7 +59,8 @@ TEXTO_TEMPORADA: dict = {
             "tabela final conta; o Semetei x Alai Osh (1-1) foi anulado (RSSSF: \"Annuled results\") e o W.O. ficou no "
             "lugar",
     "1993": "o Alga se dividiu em Alga e Alga-RIIF durante a temporada (RSSSF: \"Alga Bishkek split in Alga and "
-            "Alga-RIIF, only to be rejoint again in 1994\"): os dois jogaram a liga, e o Alga-RIIF foi o campeão",
+            "Alga-RIIF, only to be rejoint again in 1994\"): os dois jogaram a liga; o Alga-RIIF, o time principal, foi o "
+            "campeão e fica no Alga Bishkek, e o outro é o Alga (1993), 5º (decisão do Guilherme de 24/12/2026)",
     "1994": "muitos jogos dados, sobretudo contra o Kokart e o Uchkun (RSSSF); a tabela final conta 3-0 nos W.O. (a "
             "RSSSF dá à parte os \"real goals\", sem eles, que são os da tabela da Wikipédia); o SKA Dostuk, o Ysyk-Kol e o "
             "Maksat desistiram antes do campeonato",
@@ -589,7 +590,7 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
                     "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "ajuste_pontos": ajuste,
                     "situacao": sit, "fonte": r["fonte_tabela"] + (" (com o campeão da lista em cima)" if camp else ""),
-                    "observacao": obs_linha.get(x["clube"], "")})
+                    "observacao": "; ".join(n for n in (obs_linha.get(x["clube"], ""), *notas_clube(tp, x["clube"])) if n)})
     return clf, pub
 
 

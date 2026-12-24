@@ -38,13 +38,15 @@ confrontos, sem datas; de 1997 em diante as rodadas, com a data de 1998 em diant
 **Clubes:** {n_cl}, todos do Quirguistão. Nome na grafia inglesa da Wikipédia (Dordoi, Alay, Abdysh-Ata), com a cidade
 quando o nome sozinho é genérico ou já existe em outro país (Neftchi Kochkor-Ata, Energetik Kara-Kul, Lokomotiv
 Jalal-Abad). Identidade pela regra D-29 a, pelos artigos dos clubes ("Name history"), pelas notas de troca de nome da
-RSSSF e pela contagem de títulos da RSSSF (motivos no `coleta/kgz-1/clubes_kgz.py`): Alga Bishkek = Alga-PVO = SKA-PVO =
-SKA-Shoro = Shoro-SKA = Alga (de 2010; a confirmar: o clube acabou em 2005 e voltou em 2010); Dordoi Bishkek = Dordoy
+RSSSF e pela contagem de títulos da RSSSF (motivos no `coleta/kgz-1/clubes_kgz.py`): Alga Bishkek = Alga-RIIF (1993, o
+time principal, campeão) = Alga-PVO = SKA-PVO = SKA-Shoro = Shoro-SKA, de 1992 a 2005; refundações, outro clube (decisão
+do Guilherme de 24/12/2026, com a nota nos dois): Alga (2010), recriado em 2010, e Ala-Too (2012), revivido como time B do
+Dordoi, ≠ Ala-Too Naryn (1992); o Alga (1993) é o segundo time do Alga em 1993; Dordoi Bishkek = Dordoy
 Naryn = Dordoy-Dinamo Naryn; Dinamo Bishkek = Dinamo-Oil = CAG-Dinamo-MVD = CAG-Dinamo = Erkin Farm = Dinamo-Polyot =
 Dinamo MVD (2012); Alay Osh = Alai Osh (1992 a 1995) ≠ Dinamo-UVD Osh (Dinamo Osh, Dinamo-Alay) ≠ SKA-Alay Osh (Alai
 Gulcha); Kyrgyzaltyn = KVT Khimik = KVT Dinamo = Bakay = Jayil Baatyr = Khimik = Kara-Balta; FC Jalal-Abad = Kokart =
-Dinamo Jalal-Abad = Dinamo KPK = Kambar-Ata; Shakhtyor Kyzyl-Kiya = Semetey; separados: Alga-RIIF (1993, como a RSSSF;
-a Wikipédia conta o título de 1993 para o Alga), Metallurg Kadamjay ≠ Semetey, OshMU ≠ Aldiyer Kurshab, Zhashtyk Osh ≠
+Dinamo Jalal-Abad = Dinamo KPK = Kambar-Ata; Shakhtyor Kyzyl-Kiya = Semetey; separados: Metallurg Kadamjay ≠ Semetey,
+OshMU ≠ Aldiyer Kurshab, Zhashtyk Osh ≠
 Zhashtyk-Ak-Altyn, Lokomotiv Jalal-Abad ≠ FC Jalal-Abad.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; os W.O. da tabela de confrontos ("+:-") como 3-0, como

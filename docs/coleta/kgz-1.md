@@ -7,7 +7,7 @@ independência, da lista de campeões da RSSSF, `kyrgchamp.html`). Em fases, pel
 fase), 1998 (zonas Norte e Sul e fase final), 2003 (zonas Norte e Sul e grupo final), 2006 (grupos A e B e fase final),
 2009 (fase regular e grupo do título) e 2013 e 2014 (primeira fase e grupos do título e do rebaixamento, com os pontos
 somados). Desempates do título numa fase própria: 1996, 2006, 2008 e 2009 (jogo de ouro) e 2005 (play-off). Campeão: a
-lista da RSSSF; o vice, da tabela. Títulos: Dordoi Bishkek 13, Alga Bishkek 4, Alay Osh 4, Dinamo Bishkek 3, Abdysh-Ata Kant 3, Kant-Oil Kant 2, Bars Issyk-Kul 2, Alga-RIIF Bishkek 1, Metallurg Kadamjay 1, Zhashtyk-Ak-Altyn Kara-Suu 1, Neftchi Kochkor-Ata 1.
+lista da RSSSF; o vice, da tabela. Títulos: Dordoi Bishkek 13, Alga Bishkek 5, Alay Osh 4, Dinamo Bishkek 3, Abdysh-Ata Kant 3, Kant-Oil Kant 2, Bars Issyk-Kul 2, Metallurg Kadamjay 1, Zhashtyk-Ak-Altyn Kara-Suu 1, Neftchi Kochkor-Ata 1.
 
 **Fora do pacote:** o campeonato da RSS Quirguiz (1934 a 1991: um torneio regional, sem os clubes que jogavam as
 divisões soviéticas), a copa, a supercopa, a 2ª divisão (First League / Uluttuk Liga) e a repescagem.
@@ -18,16 +18,18 @@ confrontos, sem datas; de 1997 em diante as rodadas, com a data de 1998 em diant
 `data/coleta/kgz-1/ogol/` e `data/cache/ogol-kgz-1/`); Wikipédia em inglês (artigos das temporadas, com a tabela e, em
 2009, 2011 e de 2013 a 2025, a matriz de resultados; os artigos dos clubes, em `data/coleta/kgz-1/wikipedia/`).
 
-**Clubes:** 70, todos do Quirguistão. Nome na grafia inglesa da Wikipédia (Dordoi, Alay, Abdysh-Ata), com a cidade
+**Clubes:** 72, todos do Quirguistão. Nome na grafia inglesa da Wikipédia (Dordoi, Alay, Abdysh-Ata), com a cidade
 quando o nome sozinho é genérico ou já existe em outro país (Neftchi Kochkor-Ata, Energetik Kara-Kul, Lokomotiv
 Jalal-Abad). Identidade pela regra D-29 a, pelos artigos dos clubes ("Name history"), pelas notas de troca de nome da
-RSSSF e pela contagem de títulos da RSSSF (motivos no `coleta/kgz-1/clubes_kgz.py`): Alga Bishkek = Alga-PVO = SKA-PVO =
-SKA-Shoro = Shoro-SKA = Alga (de 2010; a confirmar: o clube acabou em 2005 e voltou em 2010); Dordoi Bishkek = Dordoy
+RSSSF e pela contagem de títulos da RSSSF (motivos no `coleta/kgz-1/clubes_kgz.py`): Alga Bishkek = Alga-RIIF (1993, o
+time principal, campeão) = Alga-PVO = SKA-PVO = SKA-Shoro = Shoro-SKA, de 1992 a 2005; refundações, outro clube (decisão
+do Guilherme de 24/12/2026, com a nota nos dois): Alga (2010), recriado em 2010, e Ala-Too (2012), revivido como time B do
+Dordoi, ≠ Ala-Too Naryn (1992); o Alga (1993) é o segundo time do Alga em 1993; Dordoi Bishkek = Dordoy
 Naryn = Dordoy-Dinamo Naryn; Dinamo Bishkek = Dinamo-Oil = CAG-Dinamo-MVD = CAG-Dinamo = Erkin Farm = Dinamo-Polyot =
 Dinamo MVD (2012); Alay Osh = Alai Osh (1992 a 1995) ≠ Dinamo-UVD Osh (Dinamo Osh, Dinamo-Alay) ≠ SKA-Alay Osh (Alai
 Gulcha); Kyrgyzaltyn = KVT Khimik = KVT Dinamo = Bakay = Jayil Baatyr = Khimik = Kara-Balta; FC Jalal-Abad = Kokart =
-Dinamo Jalal-Abad = Dinamo KPK = Kambar-Ata; Shakhtyor Kyzyl-Kiya = Semetey; separados: Alga-RIIF (1993, como a RSSSF;
-a Wikipédia conta o título de 1993 para o Alga), Metallurg Kadamjay ≠ Semetey, OshMU ≠ Aldiyer Kurshab, Zhashtyk Osh ≠
+Dinamo Jalal-Abad = Dinamo KPK = Kambar-Ata; Shakhtyor Kyzyl-Kiya = Semetey; separados: Metallurg Kadamjay ≠ Semetey,
+OshMU ≠ Aldiyer Kurshab, Zhashtyk Osh ≠
 Zhashtyk-Ak-Altyn, Lokomotiv Jalal-Abad ≠ FC Jalal-Abad.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; os W.O. da tabela de confrontos ("+:-") como 3-0, como
@@ -50,7 +52,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
 | 1992 | 12 | 132 | 457 | 0 | RSSSF | Alga Bishkek | Orto-Nur Sokuluk |
-| 1993 | 17 | 272 | 1009 | 0 | RSSSF | Alga-RIIF Bishkek | Ak-Maral Tokmak |
+| 1993 | 17 | 272 | 1009 | 0 | RSSSF | Alga Bishkek | Ak-Maral Tokmak |
 | 1994 | 14 | 182 | 612 | 0 | RSSSF | Kant-Oil Kant | Shakhtyor Kyzyl-Kiya |
 | 1995 | 16 | 168 | 480 | 0 | RSSSF | Kant-Oil Kant | RUOR-Guardia Bishkek |
 | 1996 | 12 | 133 | 410 | 1 | RSSSF | Metallurg Kadamjay | RUOR-Guardia Bishkek |
@@ -69,7 +71,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 | 2009 | 9 | 85 | 276 | 5 | RSSSF | Dordoi Bishkek | Abdysh-Ata Kant |
 | 2010 | 6 | 60 | 201 | 0 | RSSSF | Neftchi Kochkor-Ata | Dordoi Bishkek |
 | 2011 | 6 | 50 | 155 | 0 | RSSSF | Dordoi Bishkek | Neftchi Kochkor-Ata |
-| 2012 | 8 | 112 | 363 | 0 | RSSSF | Dordoi Bishkek | Alga Bishkek |
+| 2012 | 8 | 112 | 363 | 0 | RSSSF | Dordoi Bishkek | Alga (2010) |
 | 2013 | 8 | 80 | 268 | 0 | RSSSF | Alay Osh | Dordoi Bishkek |
 | 2014 | 8 | 80 | 271 | 0 | RSSSF | Dordoi Bishkek | Abdysh-Ata Kant |
 | 2015 | 6 | 60 | 196 | 0 | RSSSF | Alay Osh | Dordoi Bishkek |
@@ -77,7 +79,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 | 2017 | 6 | 60 | 177 | 0 | RSSSF | Alay Osh | Abdysh-Ata Kant |
 | 2018 | 8 | 112 | 426 | 0 | RSSSF | Dordoi Bishkek | Alay Osh |
 | 2019 | 8 | 112 | 368 | 0 | RSSSF | Dordoi Bishkek | Alay Osh |
-| 2020 | 8 | 56 | 142 | 0 | RSSSF | Dordoi Bishkek | Alga Bishkek |
+| 2020 | 8 | 56 | 142 | 0 | RSSSF | Dordoi Bishkek | Alga (2010) |
 | 2021 | 8 | 112 | 329 | 0 | RSSSF | Dordoi Bishkek | Abdysh-Ata Kant |
 | 2022 | 10 | 135 | 360 | 360 | RSSSF | Abdysh-Ata Kant | Alay Osh |
 | 2023 | 10 | 135 | 383 | 0 | RSSSF | Abdysh-Ata Kant | Alay Osh |
@@ -98,7 +100,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 17 clubes.
 - Jogos: RSSSF.
-- o Alga se dividiu em Alga e Alga-RIIF durante a temporada (RSSSF: "Alga Bishkek split in Alga and Alga-RIIF, only to be rejoint again in 1994"): os dois jogaram a liga, e o Alga-RIIF foi o campeão.
+- o Alga se dividiu em Alga e Alga-RIIF durante a temporada (RSSSF: "Alga Bishkek split in Alga and Alga-RIIF, only to be rejoint again in 1994"): os dois jogaram a liga; o Alga-RIIF, o time principal, foi o campeão e fica no Alga Bishkek, e o outro é o Alga (1993), 5º (decisão do Guilherme de 24/12/2026).
 - 272 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
 
 ### 1994
@@ -224,7 +226,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - o ogol troca os placares dos dois jogos entre o Abdysh-Ata e o Alga (5-0 em casa e 0-3 fora; a RSSSF dá 3-0 e 0-5, que fecham a tabela); a tabela da Wikipédia dá 43 gols pró ao Dordoy, e a da RSSSF 49 (que fecha).
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 46 placares iguais, 2 diferentes.
-- Diferenças: 2010-09-12 Abdysh-Ata Kant 3-0 Alga Bishkek (ogol 5-0); 2010-09-05 Alga Bishkek 0-5 Abdysh-Ata Kant (ogol 0-3); tabela RSSSF x Wikipédia, Dordoi Bishkek: 20 13-3-4 49-18 x 20 13-3-4 43-18.
+- Diferenças: 2010-09-12 Abdysh-Ata Kant 3-0 Alga (2010) (ogol 5-0); 2010-09-05 Alga (2010) 0-5 Abdysh-Ata Kant (ogol 0-3); tabela RSSSF x Wikipédia, Dordoi Bishkek: 20 13-3-4 49-18 x 20 13-3-4 43-18.
 
 ### 2011
 
@@ -234,7 +236,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - a tabela da Wikipédia conta os 10 jogos restantes do Isik-Köl, que desistiu, como vitórias por 3-0 dos adversários (20 jogos por clube); a RSSSF só conta os jogos disputados ("their record remained valid"): fica a RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 47 placares iguais, 3 diferentes.
-- Diferenças: 2011-06-11 Alga Bishkek 0-4 Dordoi Bishkek (ogol 2-4); 2011-09-08 Abdysh-Ata Kant 1-0 Neftchi Kochkor-Ata (ogol 1-2); 2011-10-11 Neftchi Kochkor-Ata 2-1 Abdysh-Ata Kant (ogol 0-1); tabela RSSSF x Wikipédia, Dordoi Bishkek: 18 13-3-2 48-12 x 20 15-3-2 54-12; tabela RSSSF x Wikipédia, Neftchi Kochkor-Ata: 18 10-5-3 26-14 x 20 12-5-3 32-14; tabela RSSSF x Wikipédia, Abdysh-Ata Kant: 18 8-4-6 31-24 x 20 10-4-6 37-24; tabela RSSSF x Wikipédia, Alga Bishkek: 18 5-5-8 23-36 x 20 7-5-8 29-36; tabela RSSSF x Wikipédia, Alay Osh: 18 3-3-12 19-36 x 20 5-3-12 25-36; tabela RSSSF x Wikipédia, Issyk-Kul Karakol: 10 1-0-9 8-33 x 20 1-0-19 8-63.
+- Diferenças: 2011-06-11 Alga (2010) 0-4 Dordoi Bishkek (ogol 2-4); 2011-09-08 Abdysh-Ata Kant 1-0 Neftchi Kochkor-Ata (ogol 1-2); 2011-10-11 Neftchi Kochkor-Ata 2-1 Abdysh-Ata Kant (ogol 0-1); tabela RSSSF x Wikipédia, Dordoi Bishkek: 18 13-3-2 48-12 x 20 15-3-2 54-12; tabela RSSSF x Wikipédia, Neftchi Kochkor-Ata: 18 10-5-3 26-14 x 20 12-5-3 32-14; tabela RSSSF x Wikipédia, Abdysh-Ata Kant: 18 8-4-6 31-24 x 20 10-4-6 37-24; tabela RSSSF x Wikipédia, Alga (2010): 18 5-5-8 23-36 x 20 7-5-8 29-36; tabela RSSSF x Wikipédia, Alay Osh: 18 3-3-12 19-36 x 20 5-3-12 25-36; tabela RSSSF x Wikipédia, Issyk-Kul Karakol: 10 1-0-9 8-33 x 20 1-0-19 8-63.
 
 ### 2012
 
@@ -242,11 +244,11 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - o FC-95 era a seleção sub-17 (jogadores nascidos em 1995 ou depois).
 - FC-95 x Dordoi Bishkek (2012-09-04): mando do ogol (a RSSSF repete o mando do outro jogo do par).
-- Ala-Too Naryn x Alga Bishkek (2012-10-12): mando do ogol (a RSSSF repete o mando do outro jogo do par).
+- Ala-Too (2012) x Alga (2010) (2012-10-12): mando do ogol (a RSSSF repete o mando do outro jogo do par).
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - Kyrgyzaltyn x Abdysh-Ata Kant: data do ogol (2012-09-16; a RSSSF dá 2012-10-30).
 - ogol: 91 placares iguais, 2 diferentes.
-- Diferenças: 2012-09-17 Dinamo Bishkek 2-1 Alga Bishkek (ogol 6-0); 2012-09-19 Abdysh-Ata Kant 6-0 FC-95 (ogol 1-2).
+- Diferenças: 2012-09-17 Dinamo Bishkek 2-1 Alga (2010) (ogol 6-0); 2012-09-19 Abdysh-Ata Kant 6-0 FC-95 (ogol 1-2).
 
 ### 2013
 
@@ -280,7 +282,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - o ogol inverte os placares dos dois Kyrgyzaltyn (Kara-Balta) x Alga (1-2 e 1-2; a RSSSF dá 2-1 e 2-1, que fecham a tabela); a tabela da Wikipédia dá 15 gols contra ao Dordoy, e a da RSSSF 18.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 58 placares iguais, 2 diferentes.
-- Diferenças: 2017-05-20 Kyrgyzaltyn 2-1 Alga Bishkek (ogol 1-2); 2017-10-14 Alga Bishkek 2-1 Kyrgyzaltyn (ogol 1-2); tabela RSSSF x Wikipédia, Dordoi Bishkek: 20 10-5-5 34-18 x 20 10-5-5 34-15.
+- Diferenças: 2017-05-20 Kyrgyzaltyn 2-1 Alga (2010) (ogol 1-2); 2017-10-14 Alga (2010) 2-1 Kyrgyzaltyn (ogol 1-2); tabela RSSSF x Wikipédia, Dordoi Bishkek: 20 10-5-5 34-18 x 20 10-5-5 34-15.
 
 ### 2018
 
@@ -316,7 +318,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - a tabela da Wikipédia tem outros números no Abdysh-Ata e no Alay; fica a da RSSSF, que fecha com os jogos.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 110 placares iguais, 1 diferentes.
-- Diferenças: 2021-10-17 Alga Bishkek 4-1 Kyrgyzaltyn (ogol 3-0); tabela RSSSF x Wikipédia, Abdysh-Ata Kant: 28 16-9-3 65-33 x 28 17-8-3 66-31; tabela RSSSF x Wikipédia, Alay Osh: 28 13-8-7 47-37 x 28 13-7-8 45-38.
+- Diferenças: 2021-10-17 Alga (2010) 4-1 Kyrgyzaltyn (ogol 3-0); tabela RSSSF x Wikipédia, Abdysh-Ata Kant: 28 16-9-3 65-33 x 28 17-8-3 66-31; tabela RSSSF x Wikipédia, Alay Osh: 28 13-8-7 47-37 x 28 13-7-8 45-38.
 
 ### 2022
 
@@ -333,7 +335,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - a tabela da Wikipédia tem 1 gol de diferença no Ilbirs e no OshMU; fica a da RSSSF, que fecha com os jogos.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 133 placares iguais, 1 diferentes.
-- Diferenças: 2023-10-21 Alga Bishkek 2-1 Dordoi Bishkek (ogol 1-2); tabela RSSSF x Wikipédia, Ilbirs: 27 7-5-15 32-53 x 27 7-5-15 31-53; tabela RSSSF x Wikipédia, OshMU: 27 6-5-16 29-53 x 27 6-5-16 29-52.
+- Diferenças: 2023-10-21 Alga (2010) 2-1 Dordoi Bishkek (ogol 1-2); tabela RSSSF x Wikipédia, Ilbirs: 27 7-5-15 32-53 x 27 7-5-15 31-53; tabela RSSSF x Wikipédia, OshMU: 27 6-5-16 29-53 x 27 6-5-16 29-52.
 
 ### 2024
 
@@ -355,7 +357,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 177 placares iguais, 0 diferentes.
 - Wikipédia: 158 placares iguais, 24 diferentes.
-- Diferenças: 2025-03-04 Dordoi Bishkek 0-0 OshMU (Wikipédia 2-1); 2025-03-04 Neftchi Kochkor-Ata 0-2 Alay Osh (Wikipédia 2-0); 2025-03-05 Talant 3-0 Bars Issyk-Kul (Wikipédia 0-3); 2025-03-06 Alga Bishkek 0-4 Muras United (Wikipédia 2-0); 2025-03-11 Dordoi Bishkek 3-1 Alga Bishkek (Wikipédia 1-1); 2025-03-12 Ilbirs 0-0 Talant (Wikipédia 1-2); 2025-03-26 OshMU 0-1 Alay Osh (Wikipédia 1-0); 2025-03-28 FC Uzgen 3-0 Kyrgyzaltyn (Wikipédia 0-3); 2025-04-03 Abdysh-Ata Kant 2-1 Neftchi Kochkor-Ata (Wikipédia 1-2); 2025-04-05 Ilbirs 3-2 Bishkek City (Wikipédia 2-3); 2025-04-11 Alga Bishkek 1-2 Alay Osh (Wikipédia 2-1); 2025-04-13 Bishkek City 0-1 Muras United (Wikipédia 1-0); 2025-04-18 Ilbirs 0-2 Kyrgyzaltyn (Wikipédia 2-0); 2025-04-19 Muras United 2-1 FC Uzgen (Wikipédia 1-0); 2025-04-20 Alga Bishkek 0-1 Abdysh-Ata Kant (Wikipédia 1-0); 2025-04-26 Talant 1-2 Alga Bishkek (Wikipédia 2-1); 2025-05-01 Muras United 2-1 Bars Issyk-Kul (Wikipédia 1-2); 2025-05-02 OshMU 3-0 Bishkek City (Wikipédia 0-3); 2025-06-21 FC Uzgen 2-0 AsiaGoal (Wikipédia 1-2); 2025-09-23 Ilbirs 1-1 Alga Bishkek (Wikipédia 2-0); 2025-07-31 FC Uzgen 2-0 Talant (Wikipédia 2-1); 2025-08-02 Bishkek City 2-3 AsiaGoal (Wikipédia 0-1); 2025-08-08 Neftchi Kochkor-Ata 2-0 Ilbirs (Wikipédia 2-2); 2025-08-23 OshMU 1-0 FC Uzgen (Wikipédia 2-0).
+- Diferenças: 2025-03-04 Dordoi Bishkek 0-0 OshMU (Wikipédia 2-1); 2025-03-04 Neftchi Kochkor-Ata 0-2 Alay Osh (Wikipédia 2-0); 2025-03-05 Talant 3-0 Bars Issyk-Kul (Wikipédia 0-3); 2025-03-06 Alga (2010) 0-4 Muras United (Wikipédia 2-0); 2025-03-11 Dordoi Bishkek 3-1 Alga (2010) (Wikipédia 1-1); 2025-03-12 Ilbirs 0-0 Talant (Wikipédia 1-2); 2025-03-26 OshMU 0-1 Alay Osh (Wikipédia 1-0); 2025-03-28 FC Uzgen 3-0 Kyrgyzaltyn (Wikipédia 0-3); 2025-04-03 Abdysh-Ata Kant 2-1 Neftchi Kochkor-Ata (Wikipédia 1-2); 2025-04-05 Ilbirs 3-2 Bishkek City (Wikipédia 2-3); 2025-04-11 Alga (2010) 1-2 Alay Osh (Wikipédia 2-1); 2025-04-13 Bishkek City 0-1 Muras United (Wikipédia 1-0); 2025-04-18 Ilbirs 0-2 Kyrgyzaltyn (Wikipédia 2-0); 2025-04-19 Muras United 2-1 FC Uzgen (Wikipédia 1-0); 2025-04-20 Alga (2010) 0-1 Abdysh-Ata Kant (Wikipédia 1-0); 2025-04-26 Talant 1-2 Alga (2010) (Wikipédia 2-1); 2025-05-01 Muras United 2-1 Bars Issyk-Kul (Wikipédia 1-2); 2025-05-02 OshMU 3-0 Bishkek City (Wikipédia 0-3); 2025-06-21 FC Uzgen 2-0 AsiaGoal (Wikipédia 1-2); 2025-09-23 Ilbirs 1-1 Alga (2010) (Wikipédia 2-0); 2025-07-31 FC Uzgen 2-0 Talant (Wikipédia 2-1); 2025-08-02 Bishkek City 2-3 AsiaGoal (Wikipédia 0-1); 2025-08-08 Neftchi Kochkor-Ata 2-0 Ilbirs (Wikipédia 2-2); 2025-08-23 OshMU 1-0 FC Uzgen (Wikipédia 2-0).
 - Artilheiro: Richard Romário (OshMU), 19.
 
 ### 2026

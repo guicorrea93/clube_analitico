@@ -32,6 +32,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 import ler_rsssf as L  # noqa: E402
+from explicacoes import notas_clube  # noqa: E402
 
 _FIM = r"(?i)^(topscorers:?|top scorers:?|cup( final:?)?|kyrgyzstan cup \d{4}|cup \d{4}|after the season.*|promotion.*)$"
 FASES: dict[str, list[dict]] = {
@@ -224,7 +225,7 @@ def classificacao(tp: str, of: dict, tabs: list, r: dict, I) -> list[dict]:
                     "ajuste_pontos": ajuste or "", "situacao": "campeao" if camp and c == camp else "rebaixado" if caiu else "",
                     "fonte": "RSSSF (" + ("a tabela final do grupo, que soma as duas fases" if any(f.get("acumulada") for f in FASES[tp])
                                           else "as fases somadas") + "; a ordem pela fase alcançada)",
-                    "observacao": notas.get(c, "")})
+                    "observacao": "; ".join(n for n in (notas.get(c, ""), *notas_clube(tp, c)) if n)})
     r["obs"].append("classificação: a última fase primeiro (pela posição no grupo), depois os eliminados nas fases de antes; "
                     + ("os números são os da tabela final do grupo (com a primeira fase)" if any(f.get("acumulada") for f in FASES[tp])
                        else "os números somam as fases"))

@@ -13,6 +13,7 @@
   com a divergência.
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada (a chave
   "temporada/assunto" para uma segunda nota).
+- NOTA_CLUBE, OBS_LINHA: notas de todas as linhas de um clube e de uma linha da classificação (notas_clube junta as duas).
 """
 from __future__ import annotations
 
@@ -109,3 +110,30 @@ TABELA_RSSSF: dict = {
             "fielded a suspended player\"), e a tabela da RSSSF conta a vitória sem os gols; a da Wikipédia conta 3-0; o "
             "ogol dá os dois Talant x Asia Talas com o mando trocado (o mesmo resultado)",
 }
+# refundação, dois clubes (D-29 a 2; como o Kokand 1912 do uzb-1, D-135 a; decisão do Guilherme de 24/12/2026): a nota
+# nos dois
+_ALGA = ("o Alga de hoje, o Alga (2010), se diz o mesmo clube do Alga Bishkek (fundado em 1947; Wikipédias en e ru), mas "
+         "o clube foi dissolvido em 2006 e recriado em 2010 (\"История футбольных клубов\": \"расформирован\", "
+         "\"воссоздан\"; Wikipédia ru: \"прекратил существование\", \"был возрождён\"): dois cadastros pela regra da "
+         "refundação (D-29 a; decisão do Guilherme de 24/12/2026)")
+_ALA_TOO = ("o Ala-Too (2012) se dizia o mesmo clube do Ala-Too Naryn de 1992, mas o clube foi dissolvido depois de 1992 e "
+            "\"revived in 2012 as a farm club to Dordoi Bishkek\" (Wikipédias en e ru): dois cadastros pela regra da "
+            "refundação (D-29 a; decisão do Guilherme de 24/12/2026)")
+NOTA_CLUBE = {
+    "Alga Bishkek": _ALGA, "Alga (2010)": _ALGA,
+    "Ala-Too Naryn": _ALA_TOO, "Ala-Too (2012)": _ALA_TOO,
+    "Alga (1993)": "o segundo time do Alga em 1993 (RSSSF: \"Alga Bishkek split in Alga and Alga-RIIF\"; a \"История "
+                   "футбольных клубов\" o põe num bloco à parte, «Алга» (1993)); o time principal, o Alga-RIIF, é o Alga "
+                   "Bishkek (decisão do Guilherme de 24/12/2026)",
+}
+OBS_LINHA = {
+    ("1993", "Alga Bishkek"): "com o nome Alga-RIIF, o time principal do Alga (\"История футбольных клубов\": \"1993 "
+                              "Высшая лига (17) 1 «Алга-РИИФ»\" na linha do clube; Wikipédia ru: \"первая команда в том "
+                              "году называлась «Алга»-РИИФ\"); a RSSSF conta o título à parte (decisão do Guilherme de "
+                              "24/12/2026)",
+}
+
+
+def notas_clube(tp: str, c: str) -> list[str]:
+    """As notas de uma linha da classificação: a da linha (OBS_LINHA) e a do clube (NOTA_CLUBE)."""
+    return [n for n in (OBS_LINHA.get((tp, c)), NOTA_CLUBE.get(c)) if n]

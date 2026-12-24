@@ -19,25 +19,32 @@ lista de campeões da RSSSF (kyrgchamp.html: "Dordoy Bishkek [includes Dordoy-Di
 SKA-PVO Bishkek]", "CAG-Dinamo Bishkek [includes Dinamo, CAG-Dinamo-MVD]", "Alga-RIIF Bishkek [split of Alga Bishkek;
 rejoined in 1994]"):
 - troca de nome, o mesmo clube:
-  - Alga Bishkek = Alga-PVO (1996 e 1997) = SKA-PVO (1998 a 2003) = SKA-Shoro (2004) = Shoro-SKA (2005) = Alga (de 2010
-    em diante): o artigo "FC Alga Bishkek" conta a linha inteira (fundado em 1947 como Zenit Frunze; "At the end of the
-    2005 season, the club, now called FC SKA-Shoro Bishkek, folded ... In 2010 the club was again reformed, this time
-    under their previous name"), a RSSSF dá os quatro títulos ao Alga ("includes SKA-PVO") e a Wikipédia conta 32
-    temporadas do Alga; a confirmar: pela D-29 a, a volta de 2010 pode ser uma refundação (outro clube, como o Kokand
-    1912 do uzb-1), mas o clube, a RSSSF e a lista da federação contam a mesma história; o Aviator-AAL de 2007 ("reformed
-    as FC Aviator AAL") teve os jogos anulados e não entra;
+  - Alga Bishkek = Alga-RIIF (1993, o time principal) = Alga-PVO (1996 e 1997) = SKA-PVO (1998 a 2003) = SKA-Shoro
+    (2004) = Shoro-SKA (2005): o artigo "FC Alga Bishkek" (fundado em 1947 como Zenit Frunze) e a RSSSF ("includes
+    SKA-PVO"); o Aviator-AAL de 2007 ("reformed as FC Aviator AAL") teve os jogos anulados e não entra. O Alga-RIIF de
+    1993 é o Alga (decisão do Guilherme de 24/12/2026): a "История футбольных клубов" (lena-dvorkina.narod.ru,
+    Kyrgyz.html, cópia do Archive de 2016) põe o título de 1993 na linha do clube de 1947 ("1993 Высшая лига (17) 1
+    «Алга-РИИФ»") e diz "1994 — команды «Алга-РИИФ» и «Алга» вновь объединились"; a Wikipédia ru: "первая команда в
+    том году называлась «Алга»-РИИФ"; o "Alga Bishkek" 5º de 1993 era o segundo time (o Alga (1993), abaixo). A volta
+    de 2010 é outro clube (refundação, abaixo);
   - Dordoi Bishkek = Dordoy-Zhashtyk-SKIF (1998, jogos anulados) = Dordoy/Dordoi Naryn (1999 a 2003) = Dordoy-Dinamo
     Naryn (2004 a 2010; mandava os jogos em Bishkek) = Dordoy (Bishkek), de 2011 em diante (o artigo "FC Dordoi Bishkek":
     "1997: Founded as FC Dordoi Naryn ... 2004: Renamed FC Dordoi-Dynamo Naryn"; a RSSSF: 13 títulos);
   - Dinamo Bishkek = Dinamo-Oil (1996) = CAG-Dinamo-MVD (1998: "Dinamo Bishkek TO CAG-Dinamo-MVD") = CAG-Dinamo (1999)
     = Erkin Farm (2001) = Dinamo/Erkin Farm (2002) = Dinamo-Polyot (2003, com o Polyot) = Dinamo MVD (2012): o artigo
     "FC Dinamo MVD Bishkek" tem a linha toda e a Wikipédia conta 10 temporadas (1995 a 2003 e 2012); a RSSSF dá ao
-    Erkin Farm a nota "actually, a completely new team was created" (o elenco novo; o clube, o mesmo; a confirmar);
+    Erkin Farm a nota "actually, a completely new team was created" (o elenco novo; o clube, o mesmo). Confirmado em
+    24/12/2026 pela "История футбольных клубов" (lena-dvorkina.narod.ru, Kyrgyz.html, cópia do Archive de 2016): o
+    clube «Динамо-Полет» (Бишкек) 1995-2003 tem os nomes Dinamo, Dinamo-Oil, CAG-Dinamo-MVD, «Эркин Фарм» (2001) e
+    Dinamo-Polet, e os títulos de 1997 a 1999 (a mesma fonte põe o «Динамо МВД» de 2012 num bloco à parte);
   - Alay Osh = Alai Osh (1992 a 1995) = Alay (de 2003 em diante): o artigo "FC Alay" (fundado em 1960) e a contagem de
     28 temporadas da Wikipédia (sem as do Dinamo-Alay, que ela conta para o Dinamo-UVD);
   - Dinamo-UVD Osh = Dinamo Osh (1995) = Dinamo-Alay Osh (1996 a 2001, a fusão com o Alai Osh, que fica com a história
     do Dinamo: o artigo "FC Dinamo-UVD Osh", "1993: Founded as FC Dinamo Osh. 1996: Merged with Alay Osh") = Dinamo UVD
-    (2002 e 2003); a confirmar: a RSSSF de 1994 diz "Alay-Osh-Pirim renamed into Dinamo Osh";
+    (2002 e 2003); a RSSSF de 1994 diz "Alay-Osh-Pirim renamed into Dinamo Osh", mas o Dinamo Osh é outro clube:
+    confirmado em 24/12/2026 pela "История футбольных клубов" (lena-dvorkina.narod.ru, Kyrgyz.html, cópia do Archive de
+    2016), que dá ao «Динамо-УВД» (Ош) jogos no campeonato desde 1993 e põe o «Алай-Ошпирим» (Гульча) de 1994 na linha
+    do Alai Gulcha, que volta a se chamar «Алай» (Гульча) em 1995 (o mesmo ano do Dinamo Osh na 1ª divisão);
   - SKA-Alay Osh = Alai Gulcha (1992) = Alai Gulchu (1993) = Alai-Oshpirim Gulcha (1994) = Alai Gulcha (1995) = Alay
     Gul'cha (1996 e 1997) = SKA-Alay (1998): o artigo "FC SKA-Alay Osh";
   - Kyrgyzaltyn = KVT Khimik Kara-Balta (1992 a 1996) = KVT Dinamo (1997 a 2000) = Bakay (2001) = Jayil Baatyr (2003 a
@@ -68,19 +75,28 @@ rejoined in 1994]"):
   - Issyk-Kul Karakol = Ysyk-Kol Karakol (1993) = Issyk-Kul (2000) = Kol Tor (2003) = Isik-Köl (2011);
   - FC Uzgen = Kara-Shoro Ozgon (2002 e 2003) = Dostuk Özgön (2006) = FC Özgön (2025 e 2026): o artigo "FC Uzgen";
   - Sher Bishkek = Sher-Ak-Dan (2006); Abdysh-Ata-99 = Abdish-Ata-FShM (2007) = Abdish-Ata-91 (2008), o 2º time do
-    Abdysh-Ata; Polyot Bishkek = Sverdlovsky ROVD SK (1998); Dordoi-Plaza = Plaza (2009; a confirmar); Ak-Bula Aravan =
+    Abdysh-Ata; Polyot Bishkek = Sverdlovsky ROVD SK (1998); Dordoi-Plaza = Plaza (2009; confirmado em 24/12/2026 pela
+    Wikipédia em russo, "Дордой-Плаза": "2007-2008 — Дордой-Плаза. 2009 — Плаза", "в 2009 году клуб был переименован в
+    «Плазу»"); Ak-Bula Aravan =
     Druzhba (2002: "Druzhba renamed Ak Bula Aravan during the season");
   - Kaganat = Akademija Osh (2018) = Akademija-Lider (2019): o artigo "FC Kaganat" ("founded in 2018 ... Akademija Osh
     was split into two clubs, FC Kaganat and FC Lider"); o Lider-Çempion de 2020 fica à parte;
   - KG United = FC-96 (2013, a seleção sub-17 de 1996) = Manas (de maio de 2013 a 2014, "representing Talas region"):
     o artigo "KG United"; FC-95 = Issyk-Kol (de maio de 2013: "FC-95 were renamed Issyk-Kol (representing Issyk-Kol
-    region)"), a seleção de base de 1995, que não é o Issyk-Kul Karakol;
-  - Ala-Too Naryn (1992 e de 2012 a 2016: "revived in 2012 as a farm club to Dordoi Bishkek"; a Wikipédia conta 6
-    temporadas; a confirmar, como o Alga).
+    region)"), a seleção de base de 1995, que não é o Issyk-Kul Karakol.
+- refundação, outro clube (D-29 a 2; como o Kokand 1912 do uzb-1, D-135 a; decisão do Guilherme de 24/12/2026); o clube
+  de depois se diz o mesmo, e a nota vai na classificação dos dois (explicacoes.NOTA_CLUBE):
+  - Alga Bishkek (1992 a 2005) ≠ Alga (2010), de 2010 em diante: o clube foi dissolvido em 2006 e recriado em 2010 ("История
+    футбольных клубов": "2006 — ... футбольный клуб был расформирован ... 2010 — футбольный клуб воссоздан"; Wikipédia
+    ru: "После сезона 2005 года он прекратил существование ... В начале 2010 года клуб был возрождён под старым
+    названием «Алга»"; en: "folded ... In 2010 the club was again reformed");
+  - Ala-Too Naryn (1992) ≠ Ala-Too (2012), de 2012 a 2016: "disbanding at the end of the season ... revived in 2012 as a
+    farm club to Dordoi Bishkek" (Wikipédia en) e "был расформирован ... В 2012 году «Ала-Тоо» снова был возрождён, на
+    этот раз фактически как фарм-клуб «Дордоя»" (Wikipédia ru); o ogol chama o time de 2012 e 2013 de "FK Plaza".
 - separados:
-  - Alga-RIIF Bishkek (1993) ≠ Alga Bishkek: os dois jogaram a 1ª divisão de 1993 ("Alga Bishkek split into Alga and
-    Alga-RIIF") e a RSSSF dá o título de 1993 ao Alga-RIIF à parte; a Wikipédia conta esse título para o Alga (a
-    confirmar);
+  - Alga (1993) ≠ Alga Bishkek: o segundo time do Alga em 1993, 5º ("Alga Bishkek split into Alga and Alga-RIIF"; a
+    "История футбольных клубов" o põe num bloco à parte, «Алга» (1993), "создана в результате разделения команды
+    «Алга»"; decisão do Guilherme de 24/12/2026);
   - Metallurg Kadamjay (1996) ≠ Semetey ("Metallurg ... is completely new club, but ... 90% of its players are former
     players of Semetey");
   - Lokomotiv Jalal-Abad (2007, fundado em 2007) ≠ FC Jalal-Abad; Zhashtyk Osh (1997) ≠ Zhashtyk-Ak-Altyn;
@@ -105,11 +121,13 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Ak-Maral Tokmak": ("Tokmok", "Chuy", "KGZ"),
     "Ak-Zhol Aravan": ("Aravan", "Osh", "KGZ"),
     "Al Fagir Aravan": ("Aravan", "Osh", "KGZ"),
+    "Ala-Too (2012)": ("Naryn", "Naryn", "KGZ"),
     "Ala-Too Naryn": ("Naryn", "Naryn", "KGZ"),
     "Alay Osh": ("Osh", "Osh", "KGZ"),
     "Aldiyer Kurshab": ("Kurshab", "Osh", "KGZ"),
+    "Alga (1993)": ("Bishkek", "Bishkek", "KGZ"),
+    "Alga (2010)": ("Bishkek", "Bishkek", "KGZ"),
     "Alga Bishkek": ("Bishkek", "Bishkek", "KGZ"),
-    "Alga-RIIF Bishkek": ("Bishkek", "Bishkek", "KGZ"),
     "Asia Talas": ("Talas", "Talas", "KGZ"),
     "AsiaGoal": ("Bishkek", "Bishkek", "KGZ"),
     "Ata-Spor": ("Sokuluk", "Chuy", "KGZ"),
@@ -181,7 +199,7 @@ CID = r"(?: (?:bishkek|biskek|osh|os|kant|kara balta|karabalta|naryn|narin|karak
 # espaço) -> clube; as que dependem da temporada ficam em _pela_temporada
 REGRAS: list[tuple[str, str]] = [
     (rf"^(alga|alga pvo|ska pvo|ska shoro|shoro ska|aviator aal){CID}$", "Alga Bishkek"),
-    (rf"^alga riif{CID}$", "Alga-RIIF Bishkek"),
+    (rf"^alga riif{CID}$", "Alga Bishkek"),   # o time principal de 1993 (decisão de 24/12/2026)
     (rf"^(dordoy|dordoi|dordoy din|dordoy dinamo|dordoi dinamo|dordoi dynamo|dordoy zhashtyk skif){CID}$", "Dordoi Bishkek"),
     (rf"^(dinamo|dinamo b|dinamo oil|cag dinamo mvd|cag dinamo|erkin farm|dinamo ef|dinamo erkin farm|dinamo polyot|"
      rf"dinamo mvd|dynamo oil)( bishkek)?$", "Dinamo Bishkek"),
@@ -280,7 +298,9 @@ def _pela_temporada(k: str, tp: str | None) -> str | None:
     if k in ("manas",) and ano in (2013, 2014):   # o FC-96 com o nome novo (o KG United)
         return "KG United"
     if k == "plaza" and ano in (2012, 2013):   # o ogol chama o Ala-Too (Naryn) de 2012 e 2013 de "FK Plaza" (código 71493)
-        return "Ala-Too Naryn"
+        return "Ala-Too (2012)"
+    if k in ("alga", "alga bishkek") and ano == 1993:   # o "Alga Bishkek" 5º de 1993: o segundo time (o Alga-RIIF é o Alga)
+        return "Alga (1993)"
     if k == "dinamo uvd" and ano == 2000:   # as rodadas de 2000 chamam o Dinamo KPK Jalal-Abad de "Dinamo UVD"
         return "FC Jalal-Abad"
     if k == "zhashtyk" and ano == 1997:   # o Zhashtyk Osh; de 1998 em diante, "Zhashtyk" é o Zhashtyk-Ak-Altyn
@@ -294,6 +314,10 @@ def _pela_temporada(k: str, tp: str | None) -> str | None:
     return None
 
 
+# refundação (decisão do Guilherme de 24/12/2026): clube de antes -> (1º ano do refundado, refundado)
+REFUNDADO = {"Alga Bishkek": (2010, "Alga (2010)"), "Ala-Too Naryn": (2012, "Ala-Too (2012)")}
+
+
 def clube(nome: str, tp: str | None = None) -> str | None:
     """Nome de exibição da grafia `nome` na temporada `tp`."""
     k = chave(nome)
@@ -302,5 +326,8 @@ def clube(nome: str, tp: str | None = None) -> str | None:
         return c
     for rx, c in REGRAS:
         if re.search(rx, k):
+            ano = int(tp[:4]) if tp and tp[:4].isdigit() else 0
+            if c in REFUNDADO and ano >= REFUNDADO[c][0]:
+                return REFUNDADO[c][1]
             return c
     return None
