@@ -845,3 +845,39 @@ deram "-> OK" nas 30.
 - **Pendentes comigo (sem pressa):** bandeiras de Tuvalu, Tonga, Samoa Americana e Kiribati (não estão no acervo), escudos dos
   clubes novos (TGA1-004), campo neutro (TUVC-003).
 - Conferido: testar_telas 787 telas (as 31 da Oceania, bra-sp-2, bra-serie-c e duas de cada outra), 0 erro.
+
+## Agente 1 (24/12/2026): conferência da revisão da Oceania e do site inteiro
+
+**Consertar primeiro (altos):**
+- **RC5-176 (bra-serie-c):** `SO_ACESSO_DA_FONTE = {"bra-serie-c"}` no gerador: nela, a edição sem marca "acesso" não
+  deduz subida pela divisão do ano seguinte (vale o que a fonte diz, o campeão), como no SC-006. As outras seguem
+  deduzindo (bra-sp-2 2000: Botafogo-SP). Os dados das duas não separam os casos (as edições sem acesso só têm campeão
+  e vice), por isso a regra é por competição. 1981, 1987, 1988, 1990, 1992 e 2000 voltam a ter só o campeão. RC5-179
+  (1987, "acesso" só em quem subiu) segue com a coleta Brasil.
+- **RC5-178 (cro-1):** os jogos e a classificação rodada a rodada das edições de pontos corridos agora se ligam pela
+  edição, não pelo ano de início (`fato_partida` e `fato_classificacao_rodada` com `edicao_nacional_id`). cro-1 1992:
+  132 jogos; 1992/93: 240.
+- **nca-1:** fora da LIBERADAS; `painel/dados/nca-1.js` apagado.
+
+**Recargas** (pelo pacote do commit, não da pasta: arg-1, arg-2, per-1 e outros têm mudança local sem commit da
+coleta): CONCACAF crc, cuw, gua, guy, hai, hon, jam, mex, pan, pur, slv, sur, tri, usa (56be6d253) e cub, lca, atg,
+vin (fora do site); América do Sul arg-1, arg-2, chi-1, col-1, per-1, ven-1 (3a80a2e98), chi-copa, par-copa
+(2c8553c87), col-copa, ecu-copa, ven-copa (b3df63f79), arg-3 e per-2 (fora do site). As 31 "-> OK". dom-1 espera o
+RC5-155; as outras esperam a sua reconferência.
+
+**Depois (médios e baixos):**
+- **RC5-170:** `movimentos()` também conta quem jogou a divisão (os jogos) sem estar na classificação final dela,
+  menos nas fases que misturam divisões (desempate, barragem, playoff, repescagem, rebaixamento, acesso, promoção: sem
+  isso a Fiorentina de 2004/05 "vinha" da Serie A pelo desempate de 2003/04). tah-2 1999/00 Central Sport: subiu.
+- **RC5-177 / RC5-171:** quando a competição pula o ano vizinho, o clube achado numa divisão desse ano vale esse ano
+  (bra-serie-c 1988 União São João: Série B 1989); quem não é achado fica com a edição vizinha, como antes (sem isso a
+  arg-1 2019/20 e a uru-1 1929 ficavam "—", porque em 2020 e 1930 o banco só tem as divisões de baixo).
+  Mudam 50 competições, nenhum valor conhecido vira "—"; conferidos à mão ita-1, bel-1, bra-sp-1 (voltaram iguais),
+  hun-1, bra-serie-b (Ponte Preta 1971 veio do Robertão 1970), bra-serie-c, sur-1, arg-1.
+- **RC5-172:** AS Wetr com a cidade vazia no banco (os 3 pacotes vazios; corrigido à mão, o carregador mantém o valor
+  velho quando o pacote vem vazio, de propósito).
+- **RC5-173:** "Confronto mais repetido" some com 1 jogo; "Maior freguesia" some com menos de 2 jogos.
+- **RC5-174:** no celular, "vitória s/ placar"; no computador, "vitória (placar desconhecido)".
+- **RC5-175:** edição só com jogos sem placar: "N jogos sem placar (fora das contas)" no lugar de "só a tabela final".
+- Conferido: testar_telas 821 telas (as recarregadas, cro-1, Séries B e C, tah-2, nzl-2, copas e duas de cada outra),
+  0 erro. 130 competições no site.
