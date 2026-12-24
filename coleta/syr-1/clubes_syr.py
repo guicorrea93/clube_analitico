@@ -5,7 +5,8 @@ Nome de exibição: o nome do clube na grafia da RSSSF (a fonte das 55 edições
 clube mudou de nome (a tabela da RSSSF de 2025/26: Homs Al-Fidaa, Al-Ahli de Damasco); com a cidade, em português,
 quando o nome já é de um clube de outro país no banco ou nos pacotes (Al-Jaish de Damasco, Al-Shorta de Damasco,
 Al-Wahda de Damasco, Al-Ittihad de Alepo, Al-Ahli de Damasco, Al-Jazira de Hasaka, Al-Arabi de
-Sweida, Al-Sahel de Tartus) ou de outro clube da Síria (Al-Shorta de Alepo). Sem a cidade conhecida, o Al-Nasr de
+Sweida, Al-Sahel de Tartus) ou de outro clube da Síria (Al-Shorta de Alepo); "Alepo" é a forma portuguesa (Wikipédia
+em português, "Alepo"; conferido em 24/12/2026). Sem a cidade conhecida, o Al-Nasr de
 1976/77 a 1979/80 leva o país: "Al-Nasr (Síria)". As grafias variam muito (Hottin, Hottine; Teshrin, Teshrine,
 Tishreen; Al-Shorta, Al-Shourta; Al-Foutoua, Al-Futuwa, Al-Fotuwa; Al-Horriya, Al-Hurriya; Jabala, Jabla, Jableh;
 Al-Nwa'ir, Al-Nawair; Al-Sho'ola, Al-Shouleh, Al-Shoala, Al-Shoulah): a chave tira o "Al-", os apóstrofos, o
@@ -49,8 +50,12 @@ Al-Soori]") e pelos artigos dos clubes na Wikipédia em inglês (data/coleta/syr
 - refundação, outro clube: Barada (1967/68 a 1969/70, os 2 títulos) ≠ Barada (1992) (1995/96): a RSSSF diz em syr72
   que o Barada "were dissolved" depois de 1969/70, e o artigo da Wikipédia, que o clube "dissolved in 1972, but was later
   reestablished in 1992"; pela D-29 a, a refundação é outro clube (como o Kokand 1912 do Uzbequistão). A lista de
-  campeões da RSSSF põe os títulos no "Barada (Damascus) [temporarily known as Thowra]", sem dizer de quem são hoje (a
-  confirmar);
+  campeões da RSSSF põe os títulos no "Barada (Damascus) [temporarily known as Thowra]", sem dizer de quem são hoje.
+  Confirmado em 24/12/2026 pelo site do clube (baradaclub.net, "بردى شيخ الأندية السورية", cópia do Archive de
+  20/12/2017): a licença do Barada foi cancelada em 1972 pela lei 38 e ele entrou na fusão do Al-Thawra (com Al-Fityan,
+  Suriya, Al-Nidaa e Al-Midan); o clube "voltou à luz em 1992 com o mesmo nome" ("التأسيس الثاني", a 2ª fundação). É
+  refundação: os 2 títulos ficam no Barada (1926); a Wikipédia em árabe ("نادي بردى") diz o mesmo ("تم حل الفريق في
+  عام 1972 ... تم إعادة تأسيسه لاحقًا في عام 1992");
 - separados: Al-Shorta de Damasco ≠ Al-Shorta de Alepo (syrfound: "Al-Shourta SC - Aleppo (dissolved 2002)"; jogaram
   juntos de 1993/94 a 1995/96 e de 1998/99 a 2000/01); Al-Arabi de Sweida (1986/87) ≠ Al-Horriya; Umayya (Idlib, 1991/92
   em diante) ≠ Al-Taliya; Al-Sahel de Tartus ≠ Hottin; Al-Nasr (Síria) (1976/77 a 1979/80), sem a cidade.
