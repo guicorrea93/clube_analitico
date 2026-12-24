@@ -282,8 +282,10 @@ campeões da RSSSF (rsssf/cambodchamp.html, que conta os títulos juntos onde di
   Phumin (2000, "= Royal Cambodian Armed Forces") = RCAF/"Army" (2005-2007) = National Defense Ministry (2008-2019) =
   Tiffy Army (2020-2025, patrocínio) = RCAF (2025/26). O artigo do clube: "Originally founded in 1982 as Ministry of
   Defence, the team changed its name to Royal Cambodian Armed Forces ... in 1993 and renamed again in 2008"; a RSSSF
-  conta os 3 títulos do Ministry of Defense à parte (pelo nome). O Red Eagle de 2007 ("team from National Defense
-  Ministry", RSSSF) é outro time;
+  conta os 3 títulos do Ministry of Defense à parte (pelo nome). Conferido em 24/12/2026: a lista de campeões da
+  Wikipédia khmer ("លីគកំពូលកម្ពុជា") liga os títulos de 1985, 1986 e 1993 ("ក្រសួងការពារជាតិ F.C.") ao artigo do
+  clube ("កម្ពុជាអាមី F.C.", o Tiffy Army), e esse artigo conta o título de 1993 como dele. O Red Eagle de 2007
+  ("team from National Defense Ministry", RSSSF) é outro time;
 - Preah Khan Reach Svay Rieng = Preah Khan Reach (1997, Phnom Penh) = Royal Sword (2007-2010) = Svay Rieng (2013-2015);
   em maio de 2013 o clube se mudou para Svay Rieng (regra 1; a RSSSF conta os 5 títulos juntos, com o de 2013);
 - Boeung Ket = Boeung Ket Rubber Field (2008, Kampong Cham) = Boeung Ket Angkor (2015); mudou para Kandal em 2018 e para
@@ -330,7 +332,7 @@ provada com os clubes de hoje: um cadastro cada.
 - 1982 a 1999 e 2002 só com o campeão: nenhuma fonte acessível tem vice, tabela ou jogos (a RSSSF diz "1966-82 not known" e só lista os campeões); resolveria o arquivo da federação (FFC) ou jornais cambojanos da época (Réalités Cambodgiennes, Cambodge Soir).
 - 2005 a 2008 com jogos e tabelas parciais (30, 22, 24 e 75 jogos; 2005 só o topo da tabela, 2006 só a tabela da 4ª rodada de 9, 2007 só jogos, saldo e pontos; 2008 com os gols de jogos sem placar faltando) e 2000 sem os jogos da primeira fase; resolveriam os arquivos do Cambodge Soir, do Phnom Penh Post e do nationalradio.com citados pela RSSSF.
 - Mando não confiável em 2008 e 2009 (RSSSF) e em 2011 (ogol): o mesmo mandante nos dois turnos em 20, 33 e 20 pares; em 2014 o ogol inverte o mando de 31 jogos (fica o da RSSSF); resolveria uma matriz de resultados (Soccerway ou os boletins da FFC).
-- Identidades a confirmar: Kampong Cham (2019) = campeão de 1988 (Kampong Cham Province); Ministry of Defense (1985, 1986, 1993) = Royal Cambodian Armed Forces (o artigo do clube diz que sim; a RSSSF conta à parte); Chhlam Samuth x Wat Phnom (o ogol usa o mesmo código); um histórico oficial da FFC ou dos clubes resolveria.
+- Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Kampong Cham (2019) x Kampong Cham Province (campeão de 1988); Chhlam Samuth x Wat Phnom (ex-Spark).
 
 ## 10. Arquivos e comandos
 

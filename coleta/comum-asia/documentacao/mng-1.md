@@ -391,8 +391,8 @@ e com a tabela da Wikipédia pelos números:
 - Os anos de 1955 a 1995 têm só o campeão (e o pódio em 5 anos): a RSSSF não tem as tabelas e diz 'not known' para 1956-63, 1986 e 1991-93; os jornais mongóis da época (Novosti Mongolii, Unen) ou a MFF poderiam completar.
 - De 1996 e de 1998 a 2002 só os três primeiros, e de 2004 e 2005 só o mata-mata; a fonte da RSSSF (mujweb.cz/maramara, de Hans Schöggl) ou o arquivo da MFF poderiam dar as tabelas.
 - Sem data: 1997, 2003 e 2006 inteiros, as semifinais de 2005, a final de 1989 e um jogo de 2009 (data da RSSSF errada); o mando de 1997, 2003 e 2008 não é conhecido (a lista repete a ordem do 1º turno). A Wikipédia em mongol ou o site da MFF poderiam resolver.
-- Identidade a confirmar: Darkhan (1968 e 2005/06), Zamchin (1978 e 2006) e Udriin Od = Ordiin-Od = Odriin-Od; ITR Bank (1997) x ITI Bank-Bars (1999). Os artigos dos clubes na Wikipédia em mongol poderiam decidir.
 - 2008: a RSSSF dá -3 pontos ao Ulaanbaataryn Unaganuud e +3 ao Mazaalaynuud sem motivo (talvez o 3-1 da 12ª rodada dado ao Mazaalaynuud); sem cartões e com poucos autores de gol fora de 2003 em todas as temporadas.
+- Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Darkhan; Zamchin; Udriin Od (Ordiin-Od, Odriin-Od); ITR Bank; ITI Bank-Bars.
 
 ## 10. Arquivos e comandos
 

@@ -408,8 +408,10 @@ RSSSF e pelas tabelas dos artigos das temporadas:
   - Sagesse = Al-Hikma = La Sagesse = Cercle de la Sagesse (1962/63): "Sagesse Sports Club, known as Hekmeh in Arabic
     ... founded in 1943 as Cercle de la Sagesse";
   - Shabab Al-Bourj = Al-Irshad (2007/08): "founded in 1967 as Al Irshad SC, and changed their name to Shabab El Bourj
-    SC in 2017"; o artigo da temporada 2007/08 liga o "Al-Irshad" a ele (a confirmar: a Wikipédia distingue o Al
-    Irshad de Chehim, e a RSSSF não diz a cidade). O Shabab Al-Bourj e o Al-Bourj (Bourj FC, de 1967, do mesmo bairro)
+    SC in 2017"; o artigo da temporada 2007/08 liga o "Al-Irshad" a ele. Confirmado em 24/12/2026: o outro Al-Irshad,
+    o de Chehim, não pode ser o de 2007/08 (Wikipédia en "Al Irshad Club Chehim" e ar "الإرشاد شحيم": "receiving their
+    official license on 9 November 2009", campeão da 5ª divisão em 2012/13); a Wikipédia ar "نادي شباب البرج" confirma
+    "تأسس النادي عام 1967 تحت اسم الإرشاد". O Shabab Al-Bourj e o Al-Bourj (Bourj FC, de 1967, do mesmo bairro)
     são clubes diferentes;
   - Shabab Baalbek = Al-Nabi Sheet (2014/15 a 2017/18) = Bekaa SC (2018/19): "Founded in 1986 as Nabi Chit Sport Club,
     the club was known as Bekaa Sport Club between 2018 and 2020 ... changed its name to Shabab Baalbek SC on 7 June
@@ -418,7 +420,8 @@ RSSSF e pelas tabelas dos artigos das temporadas:
   - Sporting Club Beirut = AC Sporting (a RSSSF de 2021/22 escreve "Sporting Club Beirut");
   - Al-Akha'a Al-Ahli = Akhaa Ahli Aley (a fusão de 1990 do Akhaa com o Ahli, de Aley, antes da 1ª participação);
   - Shabiba Mazraa = "Jeunesse sportive" da tabela de 1962/63 do jornal Le Jour (o artigo: "Al Shabiba Mazraa Beirut,
-    also historically known as Cercle de la Jeunesse Catholique in French"; Shabiba é "juventude"; a confirmar);
+    also historically known as Cercle de la Jeunesse Catholique in French"; Shabiba é "juventude"). Confirmado em
+    24/12/2026: o mesmo artigo dá o nome francês do clube, "Jeunesse Sportive de Mazraa";
   - Racing Beirut = Racing Club.
 - vaga comprada ou transferida, clubes diferentes:
   - Tripoli SC ≠ Olympic Beirut: "Prior to the 2005–06 season, Koleilat sold the club's license to former national team
@@ -458,7 +461,7 @@ RSSSF e pelas tabelas dos artigos das temporadas:
 - 2010/11 e 2011/12 sem as datas (jogos da matriz da Wikipédia; a RSSSF só tem a tabela) e 2011/12 com 9 jogos a menos, mais 1997/98 sem as rodadas 24 a 26: Kooora ou os jornais da época (An-Nahar, As-Safir).
 - O mando de 68 pares de 1987/88 a 2021/22, em que a lista da RSSSF põe o mesmo clube na frente nos dois jogos: só uma matriz de resultados ou a escala da federação resolveria (Kooora).
 - Autores de gol só em 1987/88 e de 1998/99 a 2007/08; nas outras temporadas, só o artilheiro da RSSSF: Kooora ou a federação.
-- De 1934/35 a 1972/73 só o campeão (e 1962/63 só jogos e pontos): as tabelas sairiam dos jornais Le Jour e L'Orient ou do livro de Sakr (1992), citado pela Wikipédia; a confirmar também o Al-Irshad de 2007/08 (= Shabab Al-Bourj?) e a Jeunesse sportive de 1962/63 (= Shabiba Mazraa?).
+- De 1934/35 a 1972/73 só o campeão (e 1962/63 só jogos e pontos): as tabelas sairiam dos jornais Le Jour e L'Orient ou do livro de Sakr (1992), citado pela Wikipédia.
 
 ## 10. Arquivos e comandos
 

@@ -304,7 +304,12 @@ dele). Do agente, pelos artigos dos clubes na Wikipédia em inglês (data/coleta
   2010 a 2017;
 - separados: Krung Thai Bank ≠ BG Pathum United (o Bangkok Glass "took over the league position and assets of Krung
   Thai Bank" em 2009: compra da vaga); Police United ≠ Police Tero (em 2017 o Police United foi desfeito e juntado ao BEC Tero, que
-  continuou com a história dele); Khon Kaen (2005) ≠ Khon Kaen United (2014); Chiangmai FC (1999) ≠ Chiangmai United
+  continuou com a história dele); Sriracha (2009 e 2011) é um clube só, o de Sriracha (Chonburi), embora a en tenha dois
+  artigos com a mesma fundação (Thawiwatthana e Nakhon Ratchasima United): conferido em 24/12/2026 pela th "สโมสรฟุตบอล
+  ศรีราชา", que dá as duas temporadas da Thai League ao Sriracha, o fim do time em 2557 (2014) e, na seção "ขายสิทธิ์
+  ให้ทวีวัฒนา เอฟซี", a venda do direito de jogar ao Thawiwatthana em 2558 (2015), que depois passou ao Pattaya City e
+  ao Nakhon Ratchasima United; os dois são outros clubes (venda da vaga, regra 2) e nenhum jogou a 1ª divisão; Khon Kaen
+  (2005) ≠ Khon Kaen United (2014); Chiangmai FC (1999) ≠ Chiangmai United
   (2015); Rayong (2009) ≠ PTT Rayong; Saraburi (2015) é outro clube, não o Osotspa de Saraburi.
 ```
 
@@ -322,7 +327,6 @@ dele). Do agente, pelos artigos dos clubes na Wikipédia em inglês (data/coleta
 - Sem os jogos em 1997 (a RSSSF não tem a página e o ogol não tem os jogos; tabela da Wikipédia) e 1998 (só a tabela); jogos incompletos em 1996/97 (43 "known results" e a fase final), 1999 (primeiras rodadas) e 2001/02 (falta um BEC Tero Sasana x Bangkok Bank). Fonte que resolveria: o arquivo da federação (fathailand.org), o Siam Sport ou o thaileague.co.th.
 - Tabelas que não fecham ou divergem: 1996/97 (a RSSSF repete na linha do Air Force United os números do Royal Thai Army e avisa; ficam os da Wikipédia en e th, 48-35, que também não fecham; THA1-018); 1 gol de diferença entre a tabela da RSSSF e a da Wikipédia em 2004/05, 2008, 2011 e 2016.
 - Sem 2ª fonte: o mando do Police United x BG de 10/10/2012 (só o Soccerway dá o outro; THA1-007), o motivo do -3 do Customs em 2008 (THA1-017) e os artilheiros de 1997, 2010, 2011 e 2025/26 (THA1-021).
-- Identidade a confirmar: o Sriracha (2009 e 2011) tem dois artigos na Wikipédia (Thawiwatthana-Sriracha e Nakhon Ratchasima United) com a mesma fundação.
 - Autores dos gols só em poucos jogos da RSSSF; sem cartões, estádio e público. Fonte que resolveria: o site da liga (thaileague.co.th) ou o FBref.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tha-1.md`):

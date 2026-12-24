@@ -321,8 +321,8 @@ Uso: clube(nome, temporada) -> nome de exibição ou None; CLUBES[exibição] = 
 - A liga de Cabul (1946 a 2011) tem só o campeão em 18 das 22 edições, de fonte secundária ([Grü 07]). Há o pódio de 1984, a tabela de 2007 e 3 jogos soltos de 2006 e 2010. Os anos 'not known' (1956 a 1982, 1985 a 1994, 1996, 1999 a 2002) ficaram sem edição. O Kabul New Times e os jornais persas citados na Wikipédia (avapress, 8am) resolveriam parte.
 - A Champions League de 2021 só tem 5 placares (3 jogos sem placar), o campeão e o vice (este pela Wikipédia). Os relatórios da federação (aff.org.af) ou da Ariana News/Tolo News resolveriam a tabela e os jogos.
 - Autores dos gols só em 2012 (2 jogos), 2014, 2015, 2018 (final), 2020 e 2024 (30 jogos), pelas caixas da Wikipédia e pela RSSSF. Faltam 2013, 2016 a 2019, 2022 e de 2024/25 em diante. O site da Afghan Premier League (arquivado) e a Sofascore resolveriam.
-- A identidade de três clubes fica a confirmar: Shiva = Shiwa (vice de 1984); o Toofan Herat (o Sarrafan renomeado em 2026) à parte do Toofan Harirod da APL; o Ariana Khost (2026) à parte do Ariana de Cabul. Os artigos dos clubes ou a imprensa afegã decidiriam.
 - O ogol não tem 2021 nem de 2024 em diante, e em 2016 e 2017 só tem o mata-mata. A ACL de 2026 não tem artigo na Wikipédia: a ACL de 2024/25 a 2026 fica só com a RSSSF (mais a Wikipédia em 2024/25 e 2025).
+- Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Shiva (vice de 1984, "Shiwa") = Shiva Kabul FC (2007); Toofan Herat (= Sarrafan, 2024/25 a 2026) x Toofan Harirod (franquia da APL); Ariana Khost (2026) x Ariana de Cabul (1946 a 1955).
 
 ## 10. Arquivos e comandos
 

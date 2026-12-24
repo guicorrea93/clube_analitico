@@ -112,7 +112,7 @@ Foto de 25/11/2026, fixa (não muda depois). Depois da fase 1, a fase 2 (copas) 
 Guilherme:** a fase 2 (copas) só começa com ordem dele (pedido de 23/12: "vamos aguardar um pouco antes de seguir").
 Pendências que voltam sozinhas: Sri Lanka 2026 e Iêmen 2025/26 entram quando acabarem (seção 2 e recados).
 
-**24/12/2026: pendências (ordem do Guilherme: "vamos fazer todas as pendencias, mas só começar a fase 2 quando eu mandar").** Feito: os 107 achados abertos da 1ª revisão de 16/12 (`tha-1`, `mas-1`, `aus-1`, `uzb-1`, `chn-1`; seções "Correções da revisão de 16/12" no fim de `docs/coleta/pedidos-asia.md`). Feito também (24/12): a hora do ogol nas 17 ligas que a tinham na hora de Brasília (função comum `ogol.hora_local`, 7b1de6b5; seção "Hora do ogol nas ligas da Ásia" no fim de `docs/coleta/pedidos-asia.md`). Falta: as pendências de fonte de `documentar.PENDENCIAS` e os "a confirmar" de identidade. Fora da coleta: a 1ª revisão de `qat-1`, `irq-1`, `jor-1`, `vie-1` e das 33 ligas do multiagente; a carga das 37 ligas que não estão no banco (agente 1).
+**24/12/2026: pendências (ordem do Guilherme: "vamos fazer todas as pendencias, mas só começar a fase 2 quando eu mandar").** Feito: os 107 achados abertos da 1ª revisão de 16/12 (`tha-1`, `mas-1`, `aus-1`, `uzb-1`, `chn-1`; seções "Correções da revisão de 16/12" no fim de `docs/coleta/pedidos-asia.md`). Feito também (24/12): a hora do ogol nas 17 ligas que a tinham na hora de Brasília (função comum `ogol.hora_local`, 7b1de6b5; seção "Hora do ogol nas ligas da Ásia" no fim de `docs/coleta/pedidos-asia.md`). Feito também (24/12): as identidades "a confirmar" de 38 ligas (seção "Identidades a confirmar" no fim de `docs/coleta/pedidos-asia.md`; as que ficaram sem fonte estão em `documentar.PENDENCIAS`). Falta: as pendências de fonte de `documentar.PENDENCIAS`, em lotes de 7 ligas. Fora da coleta: a 1ª revisão de `qat-1`, `irq-1`, `jor-1`, `vie-1` e das 33 ligas do multiagente; a carga das 37 ligas que não estão no banco (agente 1).
 
 | # | Federação | Pontos | Slug | Estado |
 |---|---|---|---|---|
@@ -1588,6 +1588,27 @@ pacotes não mudaram.
 
 ## 7. Decisões do Guilherme já tomadas
 
+- 24/12, identidades "a confirmar" (as 21 mudanças propostas pela pesquisa, todas aprovadas; prova na docstring do
+  `clubes_<pais>.py`):
+  - Quirguistão: Alga Bishkek (1992-2005) ≠ Alga (2010), refundação; o Alga-RIIF de 1993 é o Alga (título de 1993
+    para o Alga Bishkek, que fica com 5); o "Alga" 5º de 1993 é o Alga (1993), o segundo time; Ala-Too Naryn (1992)
+    ≠ Ala-Too (2012).
+  - Tajiquistão: Istaravshan ≠ Istaravshan (2017) e Hulbuk Vose ≠ Hulbuk (2005), refundações (os vices de 1995 e
+    1997 com os antigos); Saikhun de Khodjent = Saykhun Chkalovsk.
+  - Turcomenistão: Khazar Türkmenbaşy (1992-1993) ≠ Şagadam; Balkan (1997/98) = Arlan Nebit-Dag, agora "Balkan
+    Nebit-Dag".
+  - China: o Beijing Youth de 1961-1963 é o Beijing Youth, não o Guoan (o Guoan fica com 6 títulos; o de 1963 vai
+    para o Beijing Youth); Henan = Henan FC.
+  - Taipé Chinesa: Taipei PEC = Tainan City (o vice de 2010 vai para o Tainan City); Jing-feng ≠ Ming Chuan; o
+    Hanchuang de 2009 = Ming Chuan.
+  - Indonésia: Petrokimia Putra = Gresik United (a fusão de 2005 ficou com a história do Petrokimia; título de 2002 e
+    vice de 1994/95 para o Gresik United); o Persegres segue à parte.
+  - Vietnã: Công An Thanh Hóa (1986-1991) ≠ Thanh Hóa; Quân Khu 4 (2009) ≠ Navibank Sài Gòn.
+  - Brunei: 2017/18 e 2018/19 do Bakes (comprou o Najip), não do Najip I-Team.
+  - Butão: Phuentsholing FC (2012/13, 2013) ≠ Phuentsholing City (2017).
+  - Palestina: o Al-Bireh Group de 1976/77 = Mosaset Al-Bireh.
+  - Iêmen: a cidade no nome dos clubes da fase regional de 2019/20 (Al-Ain de Abyan, Al-Intilaq de Lahij, Al-Fath de
+    Dhamar, Al-Tadamun de Al-Qaida); o Al-Nasr de 2019/20 = Al-Nasir de Al-Dhale.
 - 24/12, correções da 1ª revisão de 16/12 (as recomendações do agente):
   - Tailândia: o clube da Força Aérea (Royal Thai Air Force / Air Force Central, 1996/97 a 2018) se chama **Air Force
     United**, o último nome, e não "Royal Thai Air Force" (D-90), para não confundir com o Royal Thai Air Force F.C.

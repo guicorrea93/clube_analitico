@@ -89,33 +89,27 @@ PENDENCIAS: dict[str, list[str]] = {
         "RSSSF em 2008/09 e 2009/10 (a tabela fecha com o ogol): listados em cada edição.",
     ],
     "irn-1": [
-        "1973/74-1997/98 (17 temporadas) sem os jogos da fase de liga: a RSSSF só tem a tabela (1978/79 sem os gols; 1994/95 "
-        "com 2 linhas sem vitórias, empates e derrotas) e o ogol só tem jogos de 2005/06 em diante. Nos anos de grupos e "
-        "mata-mata (1970/71, 1971/72, 1989/90, 1992/93, 1994/95) só os jogos do mata-mata; a semifinal Pas Tehran x Tractor "
-        "de 1992/93 sem placares. Fonte que resolveria: o arquivo da federação iraniana ou os jornais da época (Keyhan "
-        "Varzeshi).",
-        "2010/11 e 2011/12: a RSSSF não tem os jogos; com as correções do transfermarkt e da Wikipédia en, sobram 2 clubes "
-        "com 1 gol de diferença em cada temporada (2010/11: Zob Ahan e Naft Tehran, cujos jogos batem nas 3 fontes); "
-        "2010/11 Rah Ahan x Shahrdari Tabriz com mando e placar diferentes nas 3 fontes. 1998/99: a tabela oficial não "
-        "fecha com os resultados (a própria RSSSF avisa).",
+        "1973/74-1997/98 (17 temporadas) sem os jogos da fase de liga: a RSSSF só tem a tabela (1978/79 sem os gols; "
+        "1994/95 com 2 linhas sem vitórias, empates e derrotas) e o ogol só tem jogos de 2005/06 em diante. Nos anos de "
+        "grupos e mata-mata (1970/71, 1971/72, 1989/90, 1992/93, 1994/95) só os jogos do mata-mata; a semifinal Pas "
+        "Tehran x Tractor de 1992/93 sem placares. Fonte que resolveria: o arquivo da federação iraniana ou os jornais da "
+        "época (Keyhan Varzeshi).",
+        "2010/11 e 2011/12: a RSSSF não tem os jogos; com as correções do transfermarkt e da Wikipédia en, sobram 2 "
+        "clubes com 1 gol de diferença em cada temporada (2010/11: Zob Ahan e Naft Tehran, cujos jogos batem nas 3 "
+        "fontes); 2010/11 Rah Ahan x Shahrdari Tabriz com mando e placar diferentes nas 3 fontes. 1998/99: a tabela "
+        "oficial não fecha com os resultados (a própria RSSSF avisa).",
         "Autores dos gols só onde a RSSSF tem (1999/00 a 2005/06, completos em 2001/02, 2004/05 e 2005/06; 2002/03 com "
-        "11%); 2006/07 em diante sem autores nem cartões; público só em 1999/00 e 2000/01. Fonte que resolveria: o site da "
-        "liga (iranleague.ir), o Varzesh3 ou o FBref.",
-        "Identidade: Foolad ≠ Jonoob Ahvaz e Damash Gilan ≠ Esteghlal Rasht pela vaga (os artigos da Wikipédia divergem "
-        "entre si).",
+        "11%); 2006/07 em diante sem autores nem cartões; público só em 1999/00 e 2000/01. Fonte que resolveria: o site "
+        "da liga (iranleague.ir), o Varzesh3 ou o FBref.",
     ],
     "qat-1": [
-        "Identidade: o Al-Oruba, campeão não oficial de 1966/67 a 1970/71, fica separado do Qatar SC (decisão do "
-        "Guilherme de 15/12/2026, D-29 a), como a RSSSF (títulos à parte) e o artigo do clube (a fusão com o Al-Nasour em "
-        "1972 fez um clube novo, o Al-Esteqlal); a Wikipédia en (\"Qatar Stars League\") dá os 5 títulos ao Qatar SC.",
         "Só o campeão em 26 edições (1963/64 a 1978/79, 1980/81 a 1982/83, 1985/86 a 1990/91, 1992/93, 1994/95): a RSSSF "
-        "não tem a página "
-        "da temporada; 1979/80 só com o jogo de desempate do título; 1993/94 só com os dois primeiros. Sem os jogos "
-        "também em 1983/84, 1984/85, 1991/92, 1995/96, 1997/98, 2010/11 e 2011/12 (estas duas vêm do ogol) e 1996/97 com "
-        "4 rodadas. Fonte que resolveria: o arquivo da federação (qfa.qa) ou o site da liga (qsl.qa).",
-        "Mando não confiável onde a RSSSF repete o mandante nos dois jogos do par (2001/02, 2002/03, 2003/04, 2006/07 e "
-        "1 confronto em outros anos; muitos clubes dividem estádio). 2003/04: 1 gol a mais do Al-Sadd contra o Al-Khor "
-        "nos jogos da RSSSF (a tabela e a Wikipédia en dão 1 a menos). 2010/11: Al-Sadd x Al-Sailiya com a data errada no "
+        "não tem a página da temporada; 1979/80 só com o jogo de desempate do título; 1993/94 só com os dois primeiros. "
+        "Sem os jogos também em 1983/84, 1984/85, 1991/92, 1995/96, 1997/98, 2010/11 e 2011/12 (estas duas vêm do ogol) e "
+        "1996/97 com 4 rodadas. Fonte que resolveria: o arquivo da federação (qfa.qa) ou o site da liga (qsl.qa).",
+        "Mando não confiável onde a RSSSF repete o mandante nos dois jogos do par (2001/02, 2002/03, 2003/04, 2006/07 e 1 "
+        "confronto em outros anos; muitos clubes dividem estádio). 2003/04: 1 gol a mais do Al-Sadd contra o Al-Khor nos "
+        "jogos da RSSSF (a tabela e a Wikipédia en dão 1 a menos). 2010/11: Al-Sadd x Al-Sailiya com a data errada no "
         "ogol (2 jogos dos dois clubes no mesmo dia).",
         "Autores dos gols só onde a RSSSF tem (1996/97 em parte e 1999/00 a 2005/06); 2006/07 em diante sem autores nem "
         "cartões; o transfermarkt não foi baixado (as datas do ogol só são conferidas com a RSSSF). Os artilheiros que a "
@@ -131,8 +125,6 @@ PENDENCIAS: dict[str, list[str]] = {
         "entre a tabela da RSSSF e a da Wikipédia em 2004/05, 2008, 2011 e 2016.",
         "Sem 2ª fonte: o mando do Police United x BG de 10/10/2012 (só o Soccerway dá o outro; THA1-007), o motivo do -3 "
         "do Customs em 2008 (THA1-017) e os artilheiros de 1997, 2010, 2011 e 2025/26 (THA1-021).",
-        "Identidade a confirmar: o Sriracha (2009 e 2011) tem dois artigos na Wikipédia (Thawiwatthana-Sriracha e Nakhon "
-        "Ratchasima United) com a mesma fundação.",
         "Autores dos gols só em poucos jogos da RSSSF; sem cartões, estádio e público. Fonte que resolveria: o site da "
         "liga (thaileague.co.th) ou o FBref.",
     ],
@@ -145,7 +137,6 @@ PENDENCIAS: dict[str, list[str]] = {
         "Diferenças com a matriz da Wikipédia em 2005 (28 placares, provavelmente o mando trocado em um dos dois), "
         "listadas na edição; os mandos repetidos de 1997 e 1998 só têm a RSSSF (MAS1-018); o artilheiro de 2023 fica de "
         "fora (as fontes dão 22 e 23).",
-        "Identidade a confirmar: o Johor FA (campeão de 1991) é hoje o Johor Darul Ta'zim II, o time B do JDT.",
         "Autores dos gols só nos jogos da RSSSF que os têm (o transfermarkt não tem autores antes de 2017); sem cartões, "
         "estádio e público. Fonte que resolveria: o site da Malaysian Football League (malaysianfootballleague.com) ou o "
         "FBref.",
@@ -170,7 +161,6 @@ PENDENCIAS: dict[str, list[str]] = {
         "Sem 3ª fonte: os placares de 3 jogos em que a RSSSF e a ru divergem (UZB1-016), a ordem da RSSSF nos empates sem "
         "o regulamento da época (UZB1-017), o Lokomotiv x Bunyodkor de 2017 (três datas) e o artilheiro de 2003 (25 x "
         "26).",
-        "Identidade a confirmar: o Kimyogar Olmaliq (1992) separado do OKMK.",
         "Autores dos gols só nos jogos da RSSSF que os têm (quase nenhum de 2010 a 2021); sem cartões e estádio. Fonte "
         "que resolveria: o site da PFL (pfl.uz) ou o FBref.",
     ],
@@ -179,8 +169,6 @@ PENDENCIAS: dict[str, list[str]] = {
         "e 1956; 1993 quase todos); classificação parcial em 1953 (só o pódio da Wikipédia), 1961 (só o grupo final), "
         "1963 (sem o 11º e o 12º); 1976 e 1983 sem classificação. Fonte que resolveria: o arquivo da CFA ou o Zhongguo "
         "Zuqiu Yundongshi (citado pela RSSSF).",
-        "Identidade a confirmar (1951-1993): o Beijing Youth de 1961 a 1963 como o Beijing (Guoan); o Shanghai como o "
-        "Shanghai Shenhua; Henan e Hebei (seleções de província) separados do Henan FC e do Hebei FC.",
         "Sem 3ª fonte: o Chongqing x Shandong de 1999 (0-0 no ogol, 0-1 na RSSSF, sem data); o artilheiro de 2002 só com "
         "o Li Jinyu (o Tiago tem 16 na en e 11 na zh).",
         "2020: a classificação sai das disputas de colocação (a RSSSF não dá a tabela final).",
@@ -209,11 +197,10 @@ PENDENCIAS: dict[str, list[str]] = {
         "(JFA) ou o kooora.com.",
         "Jogos de 1980 a 1990 sem data (só a tabela de confrontos da RSSSF); 2011/12 da matriz da Wikipédia, sem data e "
         "com 2 jogos a menos; 2012/13, a rodada 15 sem data (a RSSSF repete a da 14).",
-        "Identidade a confirmar: Shabab Al-Ordon = Al-Qadisiya (o clube é de 2002, \"originated from\" o Al-Qadisiya; a "
-        "RSSSF conta os dois títulos sob um só nome); pares com o mesmo mando nos dois jogos em 1998 a 2006/07 (como na "
-        "RSSSF).",
         "Diferenças da tabela da RSSSF com os jogos dela (1984: Al-Nasr e Ain Karem; 1998: Shabab Al-Hussein, 13 jogos "
         "com 3-4-5), sem outra fonte.",
+        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
+        "Shabab Al-Ordon; Al-Qadisiya (Amman, 1968).",
     ],
     "vie-1": [
         "1980 a 1996 com pouco: 1980 a 1985 pela RSSSF (os jogos dos grupos sem data; a tabela agregada dela não fecha "
@@ -225,9 +212,6 @@ PENDENCIAS: dict[str, list[str]] = {
         "rodada): as duas com a tabela da Wikipédia (fonte VFF). 2011 e 2012 sem os jogos na RSSSF (só a tabela): os do "
         "ogol, conferidos com a matriz da Wikipédia. Fonte que resolveria: o arquivo da VFF (vff.org.vn) ou o "
         "bongdaplus/vnexpress.",
-        "Identidade a confirmar: Thành phố Hồ Chí Minh = Cảng Sài Gòn = Công An TP Hồ Chí Minh de 2025/26; Thanh Hóa = o "
-        "clube de 1962 (o atual entrou em 2010 na vaga do Viettel); Navibank Sài Gòn = Quân Khu 4; Hà Nội (1956) na vaga "
-        "do Hòa Phát em 2012. Separados contra a RSSSF: Công An Hà Nội (1956) ≠ Công An Hà Nội (refundado em 2008).",
         "Diferenças de 1 gol entre a tabela da RSSSF e os jogos em 2003 (Ngân hàng Đông Á) e 2012 (4 clubes); 2008, o "
         "Sông Lam Nghệ An com 3 gols contra a mais na tabela (punição); 1999/00, os dois Đà Nẵng x Công An Hà Nội (1956) "
         "com o mesmo mando (como na RSSSF). Autores só de 2004 a 2007 e em parte de 2009.",
@@ -239,13 +223,14 @@ PENDENCIAS: dict[str, list[str]] = {
         "2003: o Singapore Armed Forces x Tampines Rovers adiado (\"p-p\", 13/08) não tem placar na RSSSF (pela tabela, "
         "1-3); 2005: o Home United 3-2 Balestier Khalsa (31/05) é 3-3 nas tabelas da RSSSF e da Wikipédia; o Straits "
         "Times da época resolveria os dois.",
-        "Lion City Sailors = Police SA (título de 1985) a confirmar: o artigo do clube conta a história desde 1945, mas a "
-        "RSSSF conta o título à parte e há uma Police SA amadora na SFL de hoje; o mesmo vale, em menor grau, para Tiong "
-        "Bahru CSC = Tanjong Pagar United e Balestier United = Balestier Khalsa.",
         "Autores dos gols só de 2002 a 2009 (cheios em 2002 a 2005 e em 2008) e na final de 1996; sem cartões; os autores "
         "de 2010 em diante estariam nos boletins do site da liga (spl.sg) ou no Soccerway/transfermarkt.",
         "2011 com as datas do ogol (a RSSSF não tem os jogos), que às vezes grava o dia seguinte nos jogos da noite; o "
         "transfermarkt (comum-asia/transfermarkt.py) daria as datas certas.",
+        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
+        "Lion City Sailors (Home United, Police FC) x Police SA (campeão de 1985); Tanjong Pagar United (Tiong Bahru "
+        "United) x Tiong Bahru CSC (campeão de 1983 e 1987); Balestier Khalsa (Balestier Central) x Balestier United "
+        "(1989-1995).",
     ],
     "idn-1": [
         "Galatama: a RSSSF só tem a tabela final de 1982/83, 1984, 1985, 1986/87, 1987/88, 1988/89, 1990 e 1992/93; de "
@@ -258,9 +243,6 @@ PENDENCIAS: dict[str, list[str]] = {
         "1999/00: 10 clubes com 1 gol de diferença entre os jogos e a tabela da RSSSF (igual à da Wikipédia); os mandos "
         "repetidos de 1990/92 e de 1994/95 e as datas duplicadas de 24/02/1991 e 29/11/1998 também precisam de uma "
         "terceira fonte (imprensa da época).",
-        "Identidades a confirmar: Sriwijaya ≠ Persijatim, Bali United ≠ Putra Samarinda, Madura United ≠ Pelita Jaya, "
-        "Persikabo 1973 ≠ Persiram Raja Ampat e Gresik United ≠ Petrokimia Putra; sem cartões em todas as edições "
-        "(nenhuma fonte acessível os tem).",
     ],
     "cam-1": [
         "1982 a 1999 e 2002 só com o campeão: nenhuma fonte acessível tem vice, tabela ou jogos (a RSSSF diz \"1966-82 not "
@@ -273,9 +255,8 @@ PENDENCIAS: dict[str, list[str]] = {
         "Mando não confiável em 2008 e 2009 (RSSSF) e em 2011 (ogol): o mesmo mandante nos dois turnos em 20, 33 e 20 "
         "pares; em 2014 o ogol inverte o mando de 31 jogos (fica o da RSSSF); resolveria uma matriz de resultados "
         "(Soccerway ou os boletins da FFC).",
-        "Identidades a confirmar: Kampong Cham (2019) = campeão de 1988 (Kampong Cham Province); Ministry of Defense "
-        "(1985, 1986, 1993) = Royal Cambodian Armed Forces (o artigo do clube diz que sim; a RSSSF conta à parte); Chhlam "
-        "Samuth x Wat Phnom (o ogol usa o mesmo código); um histórico oficial da FFC ou dos clubes resolveria.",
+        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
+        "Kampong Cham (2019) x Kampong Cham Province (campeão de 1988); Chhlam Samuth x Wat Phnom (ex-Spark).",
     ],
     "oma-1": [
         "2025/26: só o ogol tem os jogos. Dois jogos foram corrigidos pelo Sportytrader e pelo Sportradar, e 5 mandos "
@@ -289,8 +270,8 @@ PENDENCIAS: dict[str, list[str]] = {
         "As 15 temporadas sem página na RSSSF (1975/76 a 1982/83, 1984/85, 1986/87, 1988/89 a 1990/91, 1992/93 e 1993/94) "
         "têm só o campeão. As tabelas de 1987/88, 1991/92, 1995/96 e 1997/98 não têm jogos, e a de 1997/98 tem erro na "
         "linha do Al-Oruba. Faltaria o arquivo da Oman Football Association.",
-        "A confirmar com o Guilherme: Muscat = Rowi, Ahli Sidab = Al-Ahli e Nizwa = Nazwa (fusões que o projeto trata "
-        "como continuidade, mas que a RSSSF conta à parte). Falta ainda a cidade do Al-Bashaer.",
+        "Falta a cidade do Al-Bashaer. (Muscat = Rowi, Ahli Sidab = Al-Ahli e Nizwa = Nazwa confirmados em 24/12: jornal "
+        "Al-Jazirah de 2006, site da federação e Oman Daily; docstring do clubes_oma.py.)",
     ],
     "kuw-1": [
         "Sem jogos (só a tabela final): 1961/62 a 1982/83, 1992/93, 1994/95 e 1997/98 e as primeiras fases de 1991/92, "
@@ -306,13 +287,8 @@ PENDENCIAS: dict[str, list[str]] = {
         "Autores dos gols só de 1999/2000 a 2005/06 (quase nenhum em 2002/03); sem cartões. A RSSSF não tem os de outras "
         "temporadas e o ogol não os mostra no calendário; as fichas de jogo do ogol (de 2004/05 em diante) ou o "
         "kooora.com resolveriam.",
-        "A confirmar: o Al-Tadamon de depois da falência de 2015/16 como o mesmo clube; o artigo da Wikipédia em árabe ou "
-        "o site do clube diriam se houve refundação.",
     ],
     "bhr-1": [
-        "Al-Najma x Al-Arabi (campeão de 1974/75): o título conta para o Al-Najma pela linhagem do artigo em árabe do "
-        "clube (jornal Al-Ayam, 2023) e do artigo da liga em inglês, mas a RSSSF lista o 'Al-Arabi' à parte; uma fonte da "
-        "federação (BFA) ou o kooora confirmariam.",
         "2011/12: faltam 4 dos 90 jogos (Al-Hidd x Manama Club, Al-Hidd x Al-Ahli, Al-Hala x Al-Ahli, Al-Hala x East "
         "Riffa), porque a RSSSF só tem a tabela e a matriz da Wikipédia tem um placar que não fecha; o kooora ou o goalzz "
         "da época resolveriam.",
@@ -322,16 +298,14 @@ PENDENCIAS: dict[str, list[str]] = {
         "lista de clubes do Ministério da Juventude e Esportes do Bahrein dariam a cidade.",
         "Pontos sem explicação na RSSSF: Qalali com +1 na 1ª fase de 1999/00 e Al-Muharraq com +4 em 2007/08 (a Wikipédia "
         "copia com '?'); a imprensa da época explicaria.",
+        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
+        "Al-Nasr (Bahrein); Al-Khaleej (Bahrein).",
     ],
     "tkm-1": [
         "Faltam jogos em 1995, 2000 e 2001 (só há a tabela final), em 1996 (4 de 127), 1997/98 (80, sem a tabela final), "
         "1998/99 (52 de 144) e em 2002, 2004, 2006 e 2008 (143/144, 121/180, 80/112, 85/110). O ogol não tem jogos antes "
         "de 2012; resolveriam as fontes russas (footballfacts.ru, KLISF, ru.wikipedia, 'Чемпионат Туркменистана по "
         "футболу') ou a imprensa turcomena da época.",
-        "Identidade a confirmar: Şagadam = Khazar Krasnovodsk/Türkmenbaşy (a RSSSF de 1993 tem os dois, em divisões "
-        "diferentes; o artigo do Şagadam conta o Hazar na história do clube); Pagtaçy Çärjew = Hlopkovik Chardzhou "
-        "(1994); o 'Balkan' da fase preliminar de 1997/98 ficou como um clube à parte. Resolveriam os artigos da "
-        "ru.wikipedia ou o site da federação (ff.gov.tm).",
         "1992: a tabela de confrontos dá 3 gols a menos ao Nebitçi do que a tabela final (três casas com 1 gol a menos, "
         "sem saber quais); 2003: um dos três Asudalyk x Şagadam com o Asudalyk em casa deve ter o mando trocado. "
         "Resolveria um jornal da época ou o KLISF.",
@@ -351,8 +325,8 @@ PENDENCIAS: dict[str, list[str]] = {
         "de 2009/10 também está em aberto (1-1 ou 0-3). Os relatórios da HKFA ou os jornais da época resolveriam.",
         "As datas de três jogos da tabela de confrontos de 1996/97 estão erradas, e 2010/11 está sem datas. As súmulas da "
         "HKFA resolveriam.",
-        "Identidades a confirmar com a HKFA ou com os clubes: Sun Hei = Michelotti = Voicelink; Metro Gallery separado do "
-        "Fourway Rangers; o Po Chai Pills de 2000/01; os três Xiangxue Pharmaceutical; o país CHN do R&F (Hong Kong).",
+        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
+        "Po Chai Pills; Lai Sun.",
     ],
     "lib-1": [
         "2025/26: faltam 5 jogos da fase regular (Racing x Safa, Safa x Shabab Al-Sahel, Shabab Al-Sahel x Al-Ansar, "
@@ -365,8 +339,7 @@ PENDENCIAS: dict[str, list[str]] = {
         "Autores de gol só em 1987/88 e de 1998/99 a 2007/08; nas outras temporadas, só o artilheiro da RSSSF: Kooora ou "
         "a federação.",
         "De 1934/35 a 1972/73 só o campeão (e 1962/63 só jogos e pontos): as tabelas sairiam dos jornais Le Jour e "
-        "L'Orient ou do livro de Sakr (1992), citado pela Wikipédia; a confirmar também o Al-Irshad de 2007/08 (= Shabab "
-        "Al-Bourj?) e a Jeunesse sportive de 1962/63 (= Shabiba Mazraa?).",
+        "L'Orient ou do livro de Sakr (1992), citado pela Wikipédia.",
     ],
     "ind-1": [
         "Autores de 2009/10 em diante (I-League e ISL) e cartões de todas as edições: a RSSSF não tem. Resolveriam as "
@@ -391,9 +364,6 @@ PENDENCIAS: dict[str, list[str]] = {
         "fonte com os jogos, como o klisf.info ou a imprensa de 1995 e 1996, diria quais casas estão erradas.",
         "Mando incerto em uns 15 pares de ligas de 2 turnos (1997, 2002, 2003, 2008, 2013), em que a lista da RSSSF põe o "
         "mesmo clube em casa nos dois jogos. Não há outra fonte de mando para esses anos.",
-        "Identidade a confirmar com fonte do clube ou da federação (kfu.kg): a volta do Alga em 2010 e do Ala-Too em 2012 "
-        "(refundação ou o mesmo clube), o Erkin Farm de 2001 no Dinamo Bishkek, e o Dinamo Osh de 1995 (o Alai-Oshpirim "
-        "renomeado, pela RSSSF, ou um clube novo, pela Wikipédia).",
     ],
     "tjk-1": [
         "De 1992 a 1996 só a tabela final, e de 1997 a 2003 e em 2006 só parte dos jogos (a RSSSF tem os \"Known "
@@ -402,9 +372,6 @@ PENDENCIAS: dict[str, list[str]] = {
         "Pamir) e têm 3 datas erradas; uma segunda fonte com os jogos (fft.tj, transfermarkt) resolveria.",
         "Autores dos gols quase só em 2000, 2022, 2025 e 2026 (e em parte de 2004, 2005, 2007 e 2008); os boletins da "
         "federação (fft.tj) ou o transfermarkt teriam os outros anos; sem cartões em nenhuma fonte.",
-        "Identidades a confirmar: o Pamir Dushanbe de 1992 a 1995 separado do CSKA Pamir (a Wikipédia junta os dois e dá "
-        "a ele os 2 títulos), o Istaravshan e o Hulbuk Vose um clube só apesar das paradas, Khuja Karim = Safarbek "
-        "Karimov e Umed = Samar-Umed; os artigos da Wikipédia em russo e tajique ou a federação resolveriam.",
     ],
     "ban-1": [
         "Só o campeão em 29 edições da liga de Dhaka (1949 a 1961, 1967, 1968, 1970 e 1973 a 1983) e só a tabela de 1984 "
@@ -443,9 +410,6 @@ PENDENCIAS: dict[str, list[str]] = {
         "fonte da RSSSF) ou os jornais de Taiwan (United Daily News, China Times).",
         "O mando de 2005 a 2013 é a ordem da lista da RSSSF: os jogos eram em sede fixa por rodada, e em 2023 o ogol "
         "troca o mando de 24 jogos. Uma fonte de mando e estádio por jogo (os boletins da CTFA) resolveria.",
-        "Identidades a confirmar: Jing-feng = Ming Chuan (1989 a 1993); o Tainan City de 2012 a 2014 = Taiwan Steel (ou o "
-        "Taipei PEC renomeado); Taipei County Hanchuang ≠ Ming Chuan; Air Source = Hang Yuan. Resolveriam a Wikipédia em "
-        "chinês (zh) dos clubes e a CTFA.",
         "O ogol não tem 1983 a 2008, 2010 e 2015/16, e em 2013 dá o mesmo código ao Taichung City e aos Taipei City "
         "Dragons; em 2010 e 2015/16 só a RSSSF e a Wikipédia conferem.",
     ],
@@ -460,9 +424,6 @@ PENDENCIAS: dict[str, list[str]] = {
         "dias da rodada; 2010/11 (pela matriz da Wikipédia) também sem data. O ogol não tem esses anos; o kooora teria.",
         "O mando da lista da RSSSF repete o mesmo clube nos dois jogos do par em 78 casos (1985/86 a 2003/04, 1995/96, "
         "2013 e 2014); sem matriz de resultados nesses anos, não há como conferir.",
-        "Identidade a confirmar com o Guilherme: Barada (1926) ≠ Barada (1992) (refundação pela Wikipédia; a RSSSF dá os "
-        "títulos ao clube de hoje, \"temporarily known as Thowra\"); e a cidade em português (Al-Ittihad de Alepo, e não de "
-        "Aleppo).",
     ],
     "mya-1": [
         "Premier League de Rangum: 1995/96, 1996/97, 1997/98, 1998/99, 2000/01 e 2001/02 só com o campeão, e 2006/07 só "
@@ -476,8 +437,9 @@ PENDENCIAS: dict[str, list[str]] = {
         "Autores: só de 2013 em diante, pelas caixas da Wikipédia (2015 quase sem autores). 2009/10 a 2012 estão sem "
         "autores; a imprensa ou o arquivo do themnl.com dariam. 2016-08-13 Ayeyawady United 3-1 Zeyar Shwe Myay: a RSSSF "
         "dá 3-1; o ogol e a Wikipédia dão 2-1.",
-        "Identidade a confirmar: Myawady (2009) x Tatmadaw x Mawyawadi; Banner x Myanmar Railways (\"renamed or merged "
-        "into MRT\", 2006); Royal FC (1999/00) x Royal Eleven (2007/08).",
+        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
+        "Myawady x Tatmadaw (e Ministry of Defence); Banner x Myanmar Railways (MRT); Royal FC (Mianmar) (1999/00) x "
+        "Royal Eleven (2007/08).",
     ],
     "mng-1": [
         "Os anos de 1955 a 1995 têm só o campeão (e o pódio em 5 anos): a RSSSF não tem as tabelas e diz 'not known' para "
@@ -487,19 +449,15 @@ PENDENCIAS: dict[str, list[str]] = {
         "Sem data: 1997, 2003 e 2006 inteiros, as semifinais de 2005, a final de 1989 e um jogo de 2009 (data da RSSSF "
         "errada); o mando de 1997, 2003 e 2008 não é conhecido (a lista repete a ordem do 1º turno). A Wikipédia em "
         "mongol ou o site da MFF poderiam resolver.",
-        "Identidade a confirmar: Darkhan (1968 e 2005/06), Zamchin (1978 e 2006) e Udriin Od = Ordiin-Od = Odriin-Od; ITR "
-        "Bank (1997) x ITI Bank-Bars (1999). Os artigos dos clubes na Wikipédia em mongol poderiam decidir.",
         "2008: a RSSSF dá -3 pontos ao Ulaanbaataryn Unaganuud e +3 ao Mazaalaynuud sem motivo (talvez o 3-1 da 12ª "
         "rodada dado ao Mazaalaynuud); sem cartões e com poucos autores de gol fora de 2003 em todas as temporadas.",
+        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
+        "Darkhan; Zamchin; Udriin Od (Ordiin-Od, Odriin-Od); ITR Bank; ITI Bank-Bars.",
     ],
     "bhu-1": [
         "De 1996 a 2000, em 2002, 2004 e 2006 só há o campeão, e em 2003, 2005, 2007 e 2008 a tabela é sem os gols ou "
         "parcial, com 5 a 10 jogos. Resolveriam o arquivo do jornal Kuensel (kuenselonline.com) ou o arquivo da federação "
         "(bhutanfootball.org).",
-        "Identidade a confirmar: Tensung = Royal Bhutan Army (a lista de fundação da RSSSF de 2022 traz os dois "
-        "separados); Phuentsholing City = Phuentsholing FC (a lista de fundação dá 2017 ao City); Samtse de 2024 e 2025 = "
-        "o de 2012/13 (o quadro da Wikipédia diz '2023 (refounded)', sem fonte); Druk United de 2003 = o de 2014 "
-        "('revived 2009'). Resolveriam o diretório de clubes da BFF ou a Kuensel.",
         "Sem autores dos gols e sem cartões de 2009 a 2026: a RSSSF não os dá e o ogol só tem os placares. As fichas de "
         "jogo do ogol, do soccerway ou do Facebook da BFF/BPL resolveriam.",
         "1986, 2009 e 2010: o mando não é conhecido (todos os jogos em Thimphu, e a lista da RSSSF põe o mesmo clube na "
@@ -507,6 +465,8 @@ PENDENCIAS: dict[str, list[str]] = {
         "resolveria.",
         "O ogol não tem a National League de 2014 e está incompleto em 2017, 2018, 2019 e 2021; o 2016 tem o Paro United "
         "x Druk United em 03/06, um mês antes da 1ª rodada (a RSSSF dá o mesmo dia, e não há terceira fonte).",
+        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
+        "Samtse FC (2012/13) = Samtse FC (2024, 2025); Samtse FC (2001) à parte.",
     ],
     "prk-1": [
         "2013: faltam 7 dos 45 jogos (3 sem resultado conhecido e 4 só com o vencedor provável); os boletins da KCNA e do "
@@ -520,9 +480,6 @@ PENDENCIAS: dict[str, list[str]] = {
         "2017/18: o placar do Sobaeksu x Ryomyong da 8ª rodada (0-1 na RSSSF, 0-2 na matriz da Wikipédia) e as datas "
         "exatas (a RSSSF só dá os dois dias do fim de semana; 10 jogos vêm da matriz, sem data); os boletins da KCNA de "
         "2017-2018 (\"Result of 2017-2018 DPRK Premier Football League\") resolveriam.",
-        "Identidade a confirmar: o Chandongcha campeão de 1989 é o Chadongcha de Chongjin (mesmo nome em coreano e mesma "
-        "cidade, mas nenhuma fonte liga os dois de forma explícita); a Wikipédia em coreano ou a enciclopédia da KBS "
-        "sobre o futebol do Norte poderiam confirmar.",
     ],
     "mdv-1": [
         "Autores dos gols só onde há fonte: RSSSF de 2001 a 2004 e de 2007 a 2009, e caixas da Wikipédia em 2015, 2017, "
@@ -533,10 +490,10 @@ PENDENCIAS: dict[str, list[str]] = {
         "jornal da época (Haveeru) ou a FAM resolveriam.",
         "O ogol só tem jogos de 2017 em diante, e 2018 incompleto (34 de 73); de 2000 a 2016 não há uma segunda fonte "
         "para os placares, fora a tabela e a matriz da Wikipédia de 2007 em diante.",
-        "A confirmar a identidade de Thoddoo FC = Kalhaidhoo ZJ (renomeado e mudou de ilha) e de Mahibadhoo ZG = "
-        "Mahibadhoo ZJ; a FAM ou os artigos dos clubes em divehi resolveriam.",
         "Diferenças que ficaram com a RSSSF: o Victory de 2014 (8-2-9 na Wikipédia), 4 placares das caixas de 2018 e o "
         "Eagles x Maziya de 2023 (0-0 no ogol); um relatório de jogo resolveria.",
+        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
+        "Thoddoo FC (2010) = Kalhaidhoo ZJ (2008, 2009); Mahibadhoo ZG (2004) = Mahibadhoo ZJ (2006).",
     ],
     "ple-1": [
         "2005/06 só tem as 7 primeiras rodadas e fica sem campeão (\"not known, possibly abandoned\"). O fim da temporada e "
@@ -548,11 +505,10 @@ PENDENCIAS: dict[str, list[str]] = {
         "De 1976/77 a 1997 e em 2006/07 só há o campeão ou os primeiros colocados. As tabelas completas poderiam vir da "
         "fonte [Kha 13] da RSSSF (Issam Khalidi) ou da imprensa da época (al-Fajr). A Wikipédia dá números sem fonte para "
         "1981/82, 1984, 1985/86 e 1997.",
-        "Identidade a confirmar (artigos em árabe da Wikipédia ou o site da federação): o Silwan campeão de 1976/77 x o "
-        "Silwan fundado em 1992; o Al-Bireh Group de 1976/77 x o Mosaset Al-Bireh; o Shabab Azzaririya de 1981/82; o "
-        "Al-Islam de 2005/06 como Islami Bethlehem.",
         "Nenhuma fonte tem os autores dos gols nem os cartões; o kooora.com tem as súmulas das temporadas recentes. Em "
         "2009/10 o Jabal Al-Mukaber x Hilal Al-Quds tem o mesmo mando nos dois turnos, sem outra fonte para decidir.",
+        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
+        "Shabab Azzaririya (1981/82); Islami Bethlehem = 'Al-Islam' (2005/06).",
     ],
     "bru-1": [
         "As tabelas de 2002 são parciais: a RSSSF não tem 9 dos 56 jogos da 1ª fase nem 9 dos 28 da 2ª (um deles, Army x "
@@ -561,9 +517,6 @@ PENDENCIAS: dict[str, list[str]] = {
         "1984 a 1993 têm só o campeão: não há vice, tabela nem jogos do playoff entre os campeões distritais. A fonte da "
         "RSSSF é [Grü 07]; um arquivo do Borneo Bulletin ou da Pelita Brunei resolveria. A final da President's Cup de "
         "1984 (ABDB 1-0 Belait District) está só na observação.",
-        "Identidades a confirmar (clubes_bru.py): Kasuka de 2002 a 2007/08 = o de 2016 em diante (reformed in 2014; o "
-        "ogol dá outro código); Najip I-Team x Bakes (compra de 2018, a RSSSF diz renamed). Os sites dos clubes ou da "
-        "FABD (the-fabd.com) resolveriam.",
         "Autores dos gols só em 2007/08 e 2009/10 (701 de 822 gols), da RSSSF. As outras temporadas não têm autores em "
         "nenhuma das fontes baixadas. Os relatórios de jogo da FABD (2023 em diante) ou o Borneo Bulletin poderiam "
         "completar.",
@@ -579,11 +532,10 @@ PENDENCIAS: dict[str, list[str]] = {
         "O mando de 37 pares de 2004, 2005, 2008, 2014 e 2015 não é conhecido (a RSSSF põe o mesmo clube na frente nos "
         "dois jogos; a matriz da Wikipédia de 2004 não fecha com a tabela do próprio artigo); uma súmula oficial ou o "
         "soccerway resolveriam.",
-        "Identidades a confirmar: Vientiane FC = Vientiane Capital (o escopo separava os dois), Vientiane Municipality x "
-        "Vientiane FC, CSC Champa x SHB Vientiane, Savannakhet FC de 2025/26 x Savan United, Luang Prabang FC x Luang "
-        "Prabang United e a data de fundação do Lanexang United; a LFF ou os artigos em lao dos clubes resolveriam.",
         "Não há autores de gol fora de 3 jogos de 2003 e 1 de 2010, nem cartões; as caixas de jogo da Wikipédia não "
         "existem para a liga e o ogol não foi aberto jogo a jogo.",
+        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
+        "Vientiane Municipality x Vientiane FC; Education Team (1995) x Education Ministry (2003).",
     ],
     "mac-1": [
         "De 1984/85 a 1998/99 só há o campeão (a RSSSF não tem a página do ano): a imprensa de Macau (Jornal Tribuna de "
@@ -596,8 +548,6 @@ PENDENCIAS: dict[str, list[str]] = {
         "Autores só em 2007/08, 2009, parte de 2005 e 2011 (RSSSF) e nas caixas da Wikipédia de 2014 a 2016; cartões "
         "nenhum: os PDFs de jogo da AFM (macaufa.com/pdf/<ano>/match_info, citados nas caixas de 2014) dariam autores e "
         "cartões de 2014 em diante.",
-        "Identidade a confirmar: as seleções de base de 2006 a 2011 e o MFA Development como um clube só; o Leng Ngan de "
-        "1992/93 = o de 2000/01; a página do Leng Ngan, do Hap Kuan e do Wa Seng não existe na Wikipédia em inglês.",
     ],
     "afg-1": [
         "A liga de Cabul (1946 a 2011) tem só o campeão em 18 das 22 edições, de fonte secundária ([Grü 07]). Há o pódio "
@@ -609,19 +559,16 @@ PENDENCIAS: dict[str, list[str]] = {
         "Autores dos gols só em 2012 (2 jogos), 2014, 2015, 2018 (final), 2020 e 2024 (30 jogos), pelas caixas da "
         "Wikipédia e pela RSSSF. Faltam 2013, 2016 a 2019, 2022 e de 2024/25 em diante. O site da Afghan Premier League "
         "(arquivado) e a Sofascore resolveriam.",
-        "A identidade de três clubes fica a confirmar: Shiva = Shiwa (vice de 1984); o Toofan Herat (o Sarrafan renomeado "
-        "em 2026) à parte do Toofan Harirod da APL; o Ariana Khost (2026) à parte do Ariana de Cabul. Os artigos dos "
-        "clubes ou a imprensa afegã decidiriam.",
         "O ogol não tem 2021 nem de 2024 em diante, e em 2016 e 2017 só tem o mata-mata. A ACL de 2026 não tem artigo na "
         "Wikipédia: a ACL de 2024/25 a 2026 fica só com a RSSSF (mais a Wikipédia em 2024/25 e 2025).",
+        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
+        "Shiva (vice de 1984, \"Shiwa\") = Shiva Kabul FC (2007); Toofan Herat (= Sarrafan, 2024/25 a 2026) x Toofan "
+        "Harirod (franquia da APL); Ariana Khost (2026) x Ariana de Cabul (1946 a 1955).",
     ],
     "nep-1": [
         "As 29 edições de 1954/55 a 1998 sem tabela (só o campeão) e as tabelas de 1981/82 (só o pódio) e 1985 (só os 4 "
         "primeiros): os arquivos da ANFA ou dos jornais nepaleses (The Rising Nepal, Gorkhapatra, Kathmandu Post) "
         "resolveriam.",
-        "Identidade a confirmar: a \"Police Force\" de 1955/56 e 1956/57 e o \"Army XI\" de 1957/58 entram como Nepal Police "
-        "Club e Tribhuvan Army Club (a Wikipédia junta, a RSSSF conta à parte). O Annapurna Club fica separado do "
-        "Ranipokhari (a Wikipédia cita uma fusão sem fonte). O site da ANFA ou a história dos clubes resolveria.",
         "1997: a tabela da RSSSF não fecha nos pontos do Three Star (24 com 8-3-0) e do Friends Club (15 com 7-1-3), e a "
         "causa não é conhecida. Os jogos de 1997 (ou outra fonte da tabela) resolveriam.",
         "2000: os jogos estão sem a data (a RSSSF dá só o intervalo de cada rodada), e 7 jogos têm os autores "
@@ -629,6 +576,9 @@ PENDENCIAS: dict[str, list[str]] = {
         "Wikipédia resolveriam.",
         "2023: o caso Jawalakhel x Three Star (3-0 dado em 2025, revogado pelo Tribunal de Patan em 25/02/2026) foi "
         "mandado julgar de novo pela ANFA. Se sair decisão nova, rever o placar e a tabela (explicacoes.CAMPO).",
+        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
+        "\"Police Force\" (1955/56, 1956/57) = Nepal Police Club (Mahendra Police Club); Annapurna Club (títulos de 1977 e "
+        "1982) x Ranipokhari Corner Team.",
     ],
     "tls-1": [
         "Autores de gol só em 2021 (52 de 52). De 2016 a 2019 e em 2023, 2025 e 2026 nenhuma fonte acessível tem os "
@@ -654,6 +604,9 @@ PENDENCIAS: dict[str, list[str]] = {
         "placar de New Young's x Air Force e um de Navy x Don Bosco a confirmar na imprensa local.",
         "Autores de gol só em 140 gols (as finais e o mata-mata na RSSSF; 2021 pelas caixas da Wikipédia); faltam o York "
         "SC de 1996 (Kandy ou Colombo) e a cidade do Sunny Mount e do Serendib.",
+        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
+        "\"York\" de 1996 = York SC (Kandy); Sunny Mount SC (1985, 1988, 1989) e Serendib SC (1985): cidade; Navy, Don "
+        "Bosco, Air Force, New Young's (2011/12).",
     ],
     "yem-1": [
         "A 2025/26, suspensa desde 04/10/2026 pela volta da guerra, ficou fora (decisão do Guilherme): entra quando "
@@ -668,9 +621,8 @@ PENDENCIAS: dict[str, list[str]] = {
         "2002/03: o Al-Ahli de Hodeida x Al-Ahli de Sanaa da 15ª rodada vem 0-1, e a tabela da RSSSF só fecha com 1-0. "
         "Ficou a lista. Os autores dos gols de 2002/03 estão incompletos (103 de 314), e não há autores antes de 2002/03 "
         "nem depois de 2005.",
-        "Identidade a confirmar: o Al-Samoun (Shihr) de 1990/91 a 1991/92 = o Samoon de 2023/24; o Al-Salam do grupo de "
-        "Mukalla de 2019/20 = o Al-Salam de Al-Garfa. As cidades do Al-Ain, Al-Intilaq, Al-Fath e Al-Tadamun \"(Iêmen)\", "
-        "da fase regional de 2019/20, também faltam. As páginas dos clubes no kooora resolveriam.",
+        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
+        "Al-Samoon (Al-Samoun de 1990/91 e 1991/92; Samoon de 2023/24).",
     ],
     "pak-1": [
         "De 1948 a 1991, 28 edições só com o campeão e o vice e 3 só com a final da lista (1975-1, 1982, 1995); os "
@@ -683,8 +635,9 @@ PENDENCIAS: dict[str, list[str]] = {
         "tabela; o ogol só o campeão).",
         "Autores de gols só até 2009 (RSSSF) e nas fichas da Wikipédia; de 2010 a 2021/22 nenhum (a RSSSF quase não dá e "
         "o ogol só tem o calendário de 2018/19 e 2021/22, sem os eventos baixados).",
-        "Identidade a confirmar: o Karachi Greens de 1984 como Karachi B (nenhum dos dois times de Karachi foi finalista) "
-        "e os segundos times \"B\" das seleções de 1997 a 2003 (regra do agente).",
+        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
+        "Karachi Greens (1984) como Karachi B; Karachi Blues como Karachi; Segundos times \"B\" das seleções de 1997 a 2003 "
+        "(as \"Green\": Punjab B, Sindh B, Balochistan B, NWFP B).",
     ],
     "gum-1": [
         "De 1990 a 1997 só há o campeão, e de 1998 e 1999 o campeão e o vice, sem o placar da final geral: a RSSSF não "
@@ -693,13 +646,12 @@ PENDENCIAS: dict[str, list[str]] = {
         "De 2000 a 2006 os dados são falhos: muitos jogos sem placar na RSSSF (bt, lt, drw, w/o; a fase regular da Spring "
         "de 2002 sem nenhum placar; a Spring de 2000 só com o campeão) e tabelas parciais ou presumidas; o Pacific Daily "
         "News e as notas da GFA resolveriam.",
-        "Identidades a confirmar: Tigers FC (Guam) como um clube só de 2002-2006 e 2024; University of Guam = Tumon FC "
-        "University of Guam (2024); Anderson Bombers = Wild Bill's II (a RSSSF de 2007/08 chama o Big Navy de Wild Bill's "
-        "II); Carpet Masters como sucessor do Tumon Taivon (deixado à parte).",
         "Autores dos gols só nas finais de 2017/18 e de 2024; os PDFs de estatísticas da GFA (citados pela Wikipédia, no "
         "Web Archive) dariam os autores e os artilheiros, inclusive o de 2026, que nenhuma fonte tem.",
         "O ogol não tem jogos de 2015/16, 2016/17 e 2019/20 e tem só 28 dos 60 jogos de 2025: a conferência dessas "
         "edições ficou só com a Wikipédia (até 2019/20).",
+        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
+        "Tigers FC (Guam): 2002 a 2006 x 2024; Anderson Bombers x Wild Bill's II; Carpet Masters x Tumon Taivon.",
     ],
     "nmi-1": [
         "Jogos incompletos em 2010 (36 de 56), 2011, 2013/14 (55 de 84), 2016 Fall, 2021 Fall, 2022 Spring (8 de 14), "
@@ -713,9 +665,9 @@ PENDENCIAS: dict[str, list[str]] = {
         "Artilheiros sem edição certa: Martin Jambor (Tan Holdings, 14, \"2016\") e Sunjoon Tenorio (MP United, 15, \"2018\") "
         "na Wikipédia, sem dizer se Spring ou Fall; Masatoshi Otsuka (2007) sem o número. O artigo \"Marianas Soccer "
         "League 1\" e as fontes dele resolveriam.",
-        "Identidade a confirmar: se o Men's Development Team 1 de 2025 é o Development Team de 2024 e 2026, se o Korean "
-        "One de 2006/07 é outro clube que o KFAS, e se o Wild Bill's deve aparecer com o nome sem patrocinador "
-        "(Independents FC); um artigo da NMIFA ou dos jornais sobre os clubes resolveria.",
+        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
+        "Marianas Development Team (2024, 2026) x Men's Development Team 1 (2025); Korean One (2006/07) x KFAS (Korean FA "
+        "/ FC Arirang); Wild Bill's x Independents (nome de exibição); Inter Godfather's (2011).",
     ],
 }
 

@@ -444,7 +444,7 @@ conferidas casando a tabela da RSSSF com os jogos e com a tabela da Wikipédia p
 - 1985, 1992/93, 1993/94 e 1994 só com as tabelas; 1981, 1991, 1997-1 e 1997-2 sem a fase de grupos; 1983 e 1984 com fichas sem placar ("N/A"): a RSSSF e a Wikipédia não têm mais.
 - 2004: 51 jogos sem data (pela matriz de resultados da Wikipédia) e a tabela da RSSSF não fecha em 4 clubes (Navy 2-0 KPT ou 1-1; os gols de Naka x Mardan); 2005 sem o segundo PTCL x WAPDA; 2011 sem os jogos (a RSSSF só tem a tabela; o ogol só o campeão).
 - Autores de gols só até 2009 (RSSSF) e nas fichas da Wikipédia; de 2010 a 2021/22 nenhum (a RSSSF quase não dá e o ogol só tem o calendário de 2018/19 e 2021/22, sem os eventos baixados).
-- Identidade a confirmar: o Karachi Greens de 1984 como Karachi B (nenhum dos dois times de Karachi foi finalista) e os segundos times "B" das seleções de 1997 a 2003 (regra do agente).
+- Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Karachi Greens (1984) como Karachi B; Karachi Blues como Karachi; Segundos times "B" das seleções de 1997 a 2003 (as "Green": Punjab B, Sindh B, Balochistan B, NWFP B).
 
 ## 10. Arquivos e comandos
 

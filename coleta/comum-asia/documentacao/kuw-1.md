@@ -23,7 +23,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Fontes:** RSSSF (`data/coleta/kuw-1/rsssf/`, pasta `tablesk/`: uma página por temporada, duas por década de 1961/62 a 1978/79; a tabela final em todas, as rodadas com as datas de 1983/84 em diante, menos 1992/93, 1994/95, 1997/98, 2010/11, 2011/12, 2025/26 e as primeiras fases de 1991/92, 1993/94, 1995/96 e 1996/97; os autores dos gols de 1999/2000 a 2005/06); ogol (competição "liga-do-kuwait", jogos de 2004/05 em diante, `data/coleta/kuw-1/ogol/` e `data/cache/ogol-kuw-1/`); Wikipédia em inglês (artigos das temporadas, com a tabela de 1961/62 a 1973/74 e de 1983/84 em diante e a matriz de resultados em 2012/13, 2024/25 e 2025/26; os artigos dos clubes, em `data/coleta/kuw-1/wikipedia/`).
 
-**Clubes:** 19, todos do Kuwait. Nome na grafia da Wikipédia em inglês, com a cidade quando o nome árabe é comum (Al-Arabi de Kuwait City, Al-Qadsia de Kuwait City, Al-Nasr de Jleeb Al-Shuyoukh, Al-Shabab de Ahmadi, Al-Yarmouk de Mishref, Al-Tadamon de Farwaniya, Al-Sahel de Abu Halifa, Al-Shorta de Kuwait City). Identidade pela regra D-29 a, pelos artigos dos clubes e pelas tabelas dos artigos das temporadas, casadas com a da RSSSF pelos números (motivos no `coleta/kuw-1/clubes_kuw.py`): Al-Arabi = Al-Uruba; Al-Qadsia = Al-Jazira; Al-Jahra = Al-Shuhada (renomeados antes da liga); o Al-Tadamon da falência de 2015/16 continua o mesmo (a confirmar); os times de colégio, de faculdade e da polícia de 1961/62 a 1963/64 (Thanwit Al-Shoike, Thanwit Kifan, Al-Kalia Al-Saneia, Al-Shorta) são clubes à parte.
+**Clubes:** 19, todos do Kuwait. Nome na grafia da Wikipédia em inglês, com a cidade quando o nome árabe é comum (Al-Arabi de Kuwait City, Al-Qadsia de Kuwait City, Al-Nasr de Jleeb Al-Shuyoukh, Al-Shabab de Ahmadi, Al-Yarmouk de Mishref, Al-Tadamon de Farwaniya, Al-Sahel de Abu Halifa, Al-Shorta de Kuwait City). Identidade pela regra D-29 a, pelos artigos dos clubes e pelas tabelas dos artigos das temporadas, casadas com a da RSSSF pelos números (motivos no `coleta/kuw-1/clubes_kuw.py`): Al-Arabi = Al-Uruba; Al-Qadsia = Al-Jazira; Al-Jahra = Al-Shuhada (renomeados antes da liga); o Al-Tadamon da falência de 2015/16 continua o mesmo (jogou as copas daquela temporada); os times de colégio, de faculdade e da polícia de 1961/62 a 1963/64 (Thanwit Al-Shoike, Thanwit Kifan, Al-Kalia Al-Saneia, Al-Shorta) são clubes à parte.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2015/16: um 0-3 dado aos dois clubes); jogo abandonado sem o resultado mantido fica de fora (o resto do jogo, quando jogado depois, entra com o placar final). Jogos: a RSSSF; o ogol em 2010/11, 2011/12 e 2025/26 (a RSSSF só tem as tabelas) e para conferir. Correções com prova em `coleta/kuw-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, o mata-mata e depois cada fase, pela posição no grupo (os números somam as fases de grupos), ou as tabelas finais dos grupos do título e do rebaixamento (2022/23 a 2025/26). Pontos por vitória tirados da tabela (2 até 1982/83, 3 depois). Rebaixado: o marcado na tabela ou na página. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor. Hora (só em 2025/26): a do Kuwait (o ogol dá a de Brasília; conferida com o Soccerway, 102 de 102 iguais em UTC).
 
@@ -355,7 +355,10 @@ campeões da RSSSF (rsssf/kuwchamp.html):
 - o Al-Tadamon "went bankrupt" (RSSSF 2015/16: a liga teve 13 clubes, sem ele; Wikipédia: "bankruptcy, did not
   compete") e voltou em 2016/17 marcado "[N]"
   (novo na 1ª divisão, como o Burgan): nenhuma fonte fala em refundação nem em clube novo (a Wikipédia dá a fundação de
-  1965 e a mesma sede, Farwaniya): o mesmo clube (a confirmar);
+  1965 e a mesma sede, Farwaniya): o mesmo clube. Confirmado em 24/12/2026: na mesma temporada de 2015/16 o
+  Al-Tadamon jogou a Copa da Federação (grupo B, 6 jogos) e a Copa do Emir (Tadamon 0-1 Burgan, 21/10/2015) na
+  página da RSSSF (kuw2016.html): o clube seguiu existindo, só saiu da liga; o artigo ar ("نادي التضامن
+  (الكويت)") dá a fundação de 1965, o registro nº 37 e o estatuto renovado em 1995, sem refundação;
 - o Al-Shabab de 1964/65 e 1965/66 (rebaixado em 1965/66, de volta em 1974/75) é o de Ahmadi (fundado em 1963; o artigo
   da temporada 1964/65 liga a linha dele ao "Al-Shabab SC (Al Ahmadi)"; a RSSSF dá a cidade "[Ahmadi]" de 1999/2000 em
   diante e o nome não muda): o mesmo clube;
@@ -386,7 +389,6 @@ nomes dados por estas regras.
 - 1995/96: da segunda fase a RSSSF só tem 12 dos 30 jogos (rodadas 7 a 10, sem data, com os autores abreviados); 1999/2000: a 14ª rodada do grupo do rebaixamento repete a 7ª; 2001/02: falta 1 gol do Al-Sahel nos jogos (a tabela dá 15, os jogos 14). Uma terceira fonte com os jogos (goalzz.com, citada pela RSSSF, ou o arquivo da KFA) resolveria.
 - Mandos repetidos sem segunda fonte (o par com os dois jogos com o mesmo mando na lista da RSSSF) em 1998/99, 1999/2000, 2000/01, 2018/19 e no grupo do rebaixamento de 2022/23; o ogol só cobre de 2004/05 em diante e, em 2018/19 e 2022/23, só parte da temporada.
 - Autores dos gols só de 1999/2000 a 2005/06 (quase nenhum em 2002/03); sem cartões. A RSSSF não tem os de outras temporadas e o ogol não os mostra no calendário; as fichas de jogo do ogol (de 2004/05 em diante) ou o kooora.com resolveriam.
-- A confirmar: o Al-Tadamon de depois da falência de 2015/16 como o mesmo clube; o artigo da Wikipédia em árabe ou o site do clube diriam se houve refundação.
 
 ## 10. Arquivos e comandos
 

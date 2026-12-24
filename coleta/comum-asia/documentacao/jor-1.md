@@ -320,8 +320,8 @@ artigos dos clubes na Wikipédia em inglês (data/coleta/jor-1/wikipedia/clubes/
 
 - Só o campeão de 1944 a 1966 (nenhuma fonte tem as tabelas) e em 1992/93 e 1994/95 (as tabelas da Wikipédia estão sem fonte e a de 1993/94 contradiz a RSSSF); 1993/94 só com os dois primeiros; 1970 a 1979, 1991/92, 1995/96, 1996/97, 1997 e 2010/11 só com a tabela (sem os jogos). Fonte que resolveria: o arquivo da federação jordaniana (JFA) ou o kooora.com.
 - Jogos de 1980 a 1990 sem data (só a tabela de confrontos da RSSSF); 2011/12 da matriz da Wikipédia, sem data e com 2 jogos a menos; 2012/13, a rodada 15 sem data (a RSSSF repete a da 14).
-- Identidade a confirmar: Shabab Al-Ordon = Al-Qadisiya (o clube é de 2002, "originated from" o Al-Qadisiya; a RSSSF conta os dois títulos sob um só nome); pares com o mesmo mando nos dois jogos em 1998 a 2006/07 (como na RSSSF).
 - Diferenças da tabela da RSSSF com os jogos dela (1984: Al-Nasr e Ain Karem; 1998: Shabab Al-Hussein, 13 jogos com 3-4-5), sem outra fonte.
+- Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Shabab Al-Ordon; Al-Qadisiya (Amman, 1968).
 
 ## 10. Arquivos e comandos
 

@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 - **Edições:** 35, de 1992 a 2026; 0 sem jogos.
 - **Jogos:** 4200 (4173 com placar); **gols:** 13731; **gols com autor:** 5205 (38%); **cartões:** 0.
-- **Clubes:** 70; **artilheiros:** 5 edições com artilheiro (8 linhas, com empates).
+- **Clubes:** 72; **artilheiros:** 5 edições com artilheiro (8 linhas, com empates).
 - **Classificação final:** 35 edições; **tabelas publicadas guardadas para conferência:** 414 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 55d8eb18.
+- **No banco:** ainda não; **último commit do pacote:** 284f9b16.
 - **Observação da competição:** Top Liga / Premier League / Jogorku Liga, a liga nacional desde a independência, em 1992; o campeonato da RSS Quirguiz (1934 a 1991), um torneio regional sem os clubes das divisões soviéticas, não entra
 
 ## 2. Edições, fontes e regras
@@ -19,11 +19,11 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 ```
 
-**Edições:** 35. Escopo aprovado pelo Guilherme em 23/12/2026 (opção A: de 1992 a 2026, as 35 edições da liga desde a independência, da lista de campeões da RSSSF, `kyrgchamp.html`). Em fases, pelo `parte2.py`: 1995 (zonas A e B e segunda fase), 1998 (zonas Norte e Sul e fase final), 2003 (zonas Norte e Sul e grupo final), 2006 (grupos A e B e fase final), 2009 (fase regular e grupo do título) e 2013 e 2014 (primeira fase e grupos do título e do rebaixamento, com os pontos somados). Desempates do título numa fase própria: 1996, 2006, 2008 e 2009 (jogo de ouro) e 2005 (play-off). Campeão: a lista da RSSSF; o vice, da tabela. Títulos: Dordoi Bishkek 13, Alga Bishkek 4, Alay Osh 4, Dinamo Bishkek 3, Abdysh-Ata Kant 3, Kant-Oil Kant 2, Bars Issyk-Kul 2, Alga-RIIF Bishkek 1, Metallurg Kadamjay 1, Zhashtyk-Ak-Altyn Kara-Suu 1, Neftchi Kochkor-Ata 1.
+**Edições:** 35. Escopo aprovado pelo Guilherme em 23/12/2026 (opção A: de 1992 a 2026, as 35 edições da liga desde a independência, da lista de campeões da RSSSF, `kyrgchamp.html`). Em fases, pelo `parte2.py`: 1995 (zonas A e B e segunda fase), 1998 (zonas Norte e Sul e fase final), 2003 (zonas Norte e Sul e grupo final), 2006 (grupos A e B e fase final), 2009 (fase regular e grupo do título) e 2013 e 2014 (primeira fase e grupos do título e do rebaixamento, com os pontos somados). Desempates do título numa fase própria: 1996, 2006, 2008 e 2009 (jogo de ouro) e 2005 (play-off). Campeão: a lista da RSSSF; o vice, da tabela. Títulos: Dordoi Bishkek 13, Alga Bishkek 5, Alay Osh 4, Dinamo Bishkek 3, Abdysh-Ata Kant 3, Kant-Oil Kant 2, Bars Issyk-Kul 2, Metallurg Kadamjay 1, Zhashtyk-Ak-Altyn Kara-Suu 1, Neftchi Kochkor-Ata 1.
 
 **Fontes:** RSSSF (`data/coleta/kgz-1/rsssf/`, pasta `tablesk/`: uma página por temporada; de 1992 a 1996 a tabela de confrontos, sem datas; de 1997 em diante as rodadas, com a data de 1998 em diante quase sempre, e os autores de 1997 a 2009, em 2022 e em 2025 e 2026); ogol (competição "liga-quirguizistao", id 1528, jogos em 2010 a 2013 e de 2016 em diante; `data/coleta/kgz-1/ogol/` e `data/cache/ogol-kgz-1/`); Wikipédia em inglês (artigos das temporadas, com a tabela e, em 2009, 2011 e de 2013 a 2025, a matriz de resultados; os artigos dos clubes, em `data/coleta/kgz-1/wikipedia/`).
 
-**Clubes:** 70, todos do Quirguistão. Nome na grafia inglesa da Wikipédia (Dordoi, Alay, Abdysh-Ata), com a cidade quando o nome sozinho é genérico ou já existe em outro país (Neftchi Kochkor-Ata, Energetik Kara-Kul, Lokomotiv Jalal-Abad). Identidade pela regra D-29 a, pelos artigos dos clubes ("Name history"), pelas notas de troca de nome da RSSSF e pela contagem de títulos da RSSSF (motivos no `coleta/kgz-1/clubes_kgz.py`): Alga Bishkek = Alga-PVO = SKA-PVO = SKA-Shoro = Shoro-SKA = Alga (de 2010; a confirmar: o clube acabou em 2005 e voltou em 2010); Dordoi Bishkek = Dordoy Naryn = Dordoy-Dinamo Naryn; Dinamo Bishkek = Dinamo-Oil = CAG-Dinamo-MVD = CAG-Dinamo = Erkin Farm = Dinamo-Polyot = Dinamo MVD (2012); Alay Osh = Alai Osh (1992 a 1995) ≠ Dinamo-UVD Osh (Dinamo Osh, Dinamo-Alay) ≠ SKA-Alay Osh (Alai Gulcha); Kyrgyzaltyn = KVT Khimik = KVT Dinamo = Bakay = Jayil Baatyr = Khimik = Kara-Balta; FC Jalal-Abad = Kokart = Dinamo Jalal-Abad = Dinamo KPK = Kambar-Ata; Shakhtyor Kyzyl-Kiya = Semetey; separados: Alga-RIIF (1993, como a RSSSF; a Wikipédia conta o título de 1993 para o Alga), Metallurg Kadamjay ≠ Semetey, OshMU ≠ Aldiyer Kurshab, Zhashtyk Osh ≠ Zhashtyk-Ak-Altyn, Lokomotiv Jalal-Abad ≠ FC Jalal-Abad.
+**Clubes:** 72, todos do Quirguistão. Nome na grafia inglesa da Wikipédia (Dordoi, Alay, Abdysh-Ata), com a cidade quando o nome sozinho é genérico ou já existe em outro país (Neftchi Kochkor-Ata, Energetik Kara-Kul, Lokomotiv Jalal-Abad). Identidade pela regra D-29 a, pelos artigos dos clubes ("Name history"), pelas notas de troca de nome da RSSSF e pela contagem de títulos da RSSSF (motivos no `coleta/kgz-1/clubes_kgz.py`): Alga Bishkek = Alga-RIIF (1993, o time principal, campeão) = Alga-PVO = SKA-PVO = SKA-Shoro = Shoro-SKA, de 1992 a 2005; refundações, outro clube (decisão do Guilherme de 24/12/2026, com a nota nos dois): Alga (2010), recriado em 2010, e Ala-Too (2012), revivido como time B do Dordoi, ≠ Ala-Too Naryn (1992); o Alga (1993) é o segundo time do Alga em 1993; Dordoi Bishkek = Dordoy Naryn = Dordoy-Dinamo Naryn; Dinamo Bishkek = Dinamo-Oil = CAG-Dinamo-MVD = CAG-Dinamo = Erkin Farm = Dinamo-Polyot = Dinamo MVD (2012); Alay Osh = Alai Osh (1992 a 1995) ≠ Dinamo-UVD Osh (Dinamo Osh, Dinamo-Alay) ≠ SKA-Alay Osh (Alai Gulcha); Kyrgyzaltyn = KVT Khimik = KVT Dinamo = Bakay = Jayil Baatyr = Khimik = Kara-Balta; FC Jalal-Abad = Kokart = Dinamo Jalal-Abad = Dinamo KPK = Kambar-Ata; Shakhtyor Kyzyl-Kiya = Semetey; separados: Metallurg Kadamjay ≠ Semetey, OshMU ≠ Aldiyer Kurshab, Zhashtyk Osh ≠ Zhashtyk-Ak-Altyn, Lokomotiv Jalal-Abad ≠ FC Jalal-Abad.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; os W.O. da tabela de confrontos ("+:-") como 3-0, como as tabelas contam (menos na primeira fase de 1995, em que a tabela não conta os gols: o jogo fica sem placar, com o vencedor); a vitória dada sem gols ("awarded 0-0 win", 2026; "awarded a 0-0 loss", 2007) e o resultado sem placar ("bt", 1998) ficam sem placar, com o vencedor na observação; a derrota dada aos dois (1994, 2004) fica sem placar. Jogos: a RSSSF, com o ogol completando o que falta (2018 e 2026, um jogo cada) e o mando do ogol onde a lista da RSSSF repete o mando do par (5 jogos, em 2012, 2024 e 2026). Correções com prova em `coleta/kgz-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, a fase alcançada. Pontos por vitória tirados da tabela (2 até 1994, 3 desde 1995). Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
 
@@ -140,7 +140,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Observações das edições:**
 
 - 1992: os jogos são os da tabela de confrontos da RSSSF (sem a data); os W.O. ("+:-") entram como 3-0, como a tabela final conta; o Semetei x Alai Osh (1-1) foi anulado (RSSSF: "Annuled results") e o W.O. ficou no lugar; 132 jogo(s) só na tabela de confrontos da RSSSF (sem a data)
-- 1993: o Alga se dividiu em Alga e Alga-RIIF durante a temporada (RSSSF: "Alga Bishkek split in Alga and Alga-RIIF, only to be rejoint again in 1994"): os dois jogaram a liga, e o Alga-RIIF foi o campeão; 272 jogo(s) só na tabela de confrontos da RSSSF (sem a data)
+- 1993: o Alga se dividiu em Alga e Alga-RIIF durante a temporada (RSSSF: "Alga Bishkek split in Alga and Alga-RIIF, only to be rejoint again in 1994"): os dois jogaram a liga; o Alga-RIIF, o time principal, foi o campeão e fica no Alga Bishkek, e o outro é o Alga (1993), 5º (decisão do Guilherme de 24/12/2026); 272 jogo(s) só na tabela de confrontos da RSSSF (sem a data)
 - 1994: muitos jogos dados, sobretudo contra o Kokart e o Uchkun (RSSSF); a tabela final conta 3-0 nos W.O. (a RSSSF dá à parte os "real goals", sem eles, que são os da tabela da Wikipédia); o SKA Dostuk, o Ysyk-Kol e o Maksat desistiram antes do campeonato; a tabela da Wikipédia traz os "real goals" da RSSSF (sem os gols dos W.O.); fica a tabela principal da RSSSF, que conta 3-0 nos W.O. e fecha com os jogos; 182 jogo(s) só na tabela de confrontos da RSSSF (sem a data)
 - 1995: na primeira fase, as tabelas das zonas não contam os gols dos W.O. ("+:-"): esses jogos ficam sem placar, com o vencedor; na segunda fase contam 3-0; a segunda fase não leva os pontos da primeira; na Zona B, a tabela de confrontos dá uma vitória a mais ao Alai Gulcha (o SKA-Alay) e uma a menos ao Dinamo Osh (1 gol de diferença para cada um): um dos dois jogos do par (Alai Gulcha 3-2 Dinamo Osh, Dinamo Osh 0-1 Alai Gulcha) deve ter o placar invertido, sem dizer qual; ficam os confrontos; classificação: a última fase primeiro (pela posição no grupo), depois os eliminados nas fases de antes; os números somam as fases
 - 1996: o título foi decidido no jogo de ouro (Metallurg 1-0 AiK), depois do empate em 56 pontos; o Metallurg Kadamjay era um clube novo, com 90% dos jogadores do Semetey (RSSSF); os W.O. entram como 3-0; a tabela de confrontos não fecha com a tabela final em 5 clubes (SKA-Alay, Rotor e Alga com uma vitória a mais, Neftchi com duas a menos e Dinamo-Manas-SKIF com uma a menos, e os gols de 2 a 5): casas trocadas, sem dizer quais; sem outra fonte (a Wikipédia só tem a tabela), ficam os confrontos; 132 jogo(s) só na tabela de confrontos da RSSSF (sem a data)
@@ -159,7 +159,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2009: o título foi decidido no jogo de ouro entre o Dordoy-Dinamo e o Abdish-Ata, empatados em 11 pontos no grupo do título; classificação: a última fase primeiro (pela posição no grupo), depois os eliminados nas fases de antes; os números somam as fases
 - 2010: o Alay desistiu (fica fora da tabela), e o 3º turno previsto foi cancelado (RSSSF); o ogol troca os placares dos dois jogos entre o Abdysh-Ata e o Alga (5-0 em casa e 0-3 fora; a RSSSF dá 3-0 e 0-5, que fecham a tabela); a tabela da Wikipédia dá 43 gols pró ao Dordoy, e a da RSSSF 49 (que fecha); jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2011: o Isik-Köl desistiu depois do 1º turno, e os jogos dele continuaram valendo ("their record remained valid"); a tabela da Wikipédia conta os 10 jogos restantes do Isik-Köl, que desistiu, como vitórias por 3-0 dos adversários (20 jogos por clube); a RSSSF só conta os jogos disputados ("their record remained valid"): fica a RSSSF; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
-- 2012: o FC-95 era a seleção sub-17 (jogadores nascidos em 1995 ou depois); FC-95 x Dordoi Bishkek (2012-09-04): mando do ogol (a RSSSF repete o mando do outro jogo do par); Ala-Too Naryn x Alga Bishkek (2012-10-12): mando do ogol (a RSSSF repete o mando do outro jogo do par); jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; Kyrgyzaltyn x Abdysh-Ata Kant: data do ogol (2012-09-16; a RSSSF dá 2012-10-30)
+- 2012: o FC-95 era a seleção sub-17 (jogadores nascidos em 1995 ou depois); FC-95 x Dordoi Bishkek (2012-09-04): mando do ogol (a RSSSF repete o mando do outro jogo do par); Ala-Too (2012) x Alga (2010) (2012-10-12): mando do ogol (a RSSSF repete o mando do outro jogo do par); jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; Kyrgyzaltyn x Abdysh-Ata Kant: data do ogol (2012-09-16; a RSSSF dá 2012-10-30)
 - 2013: o FC-95 e o FC-96, seleções de base, passaram a se chamar Issyk-Kol e Manas em 13 de maio; classificação: a última fase primeiro (pela posição no grupo), depois os eliminados nas fases de antes; os números são os da tabela final do grupo (com a primeira fase)
 - 2014: classificação: a última fase primeiro (pela posição no grupo), depois os eliminados nas fases de antes; os números são os da tabela final do grupo (com a primeira fase)
 - 2016: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
@@ -179,13 +179,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Títulos:**
 
 - Dordoi Bishkek: 13
-- Alga Bishkek: 4
+- Alga Bishkek: 5
 - Alay Osh: 4
 - Dinamo Bishkek: 3
 - Abdysh-Ata Kant: 3
 - Kant-Oil Kant: 2
 - Bars Issyk-Kul: 2
-- Alga-RIIF Bishkek: 1
 - Metallurg Kadamjay: 1
 - Zhashtyk-Ak-Altyn Kara-Suu: 1
 - Neftchi Kochkor-Ata: 1
@@ -195,7 +194,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Edição | Campeão | Vice |
 |---|---|---|
 | 1992 | Alga Bishkek | Orto-Nur Sokuluk |
-| 1993 | Alga-RIIF Bishkek | Ak-Maral Tokmak |
+| 1993 | Alga Bishkek | Ak-Maral Tokmak |
 | 1994 | Kant-Oil Kant | Shakhtyor Kyzyl-Kiya |
 | 1995 | Kant-Oil Kant | RUOR-Guardia Bishkek |
 | 1996 | Metallurg Kadamjay | RUOR-Guardia Bishkek |
@@ -214,7 +213,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2009 | Dordoi Bishkek | Abdysh-Ata Kant |
 | 2010 | Neftchi Kochkor-Ata | Dordoi Bishkek |
 | 2011 | Dordoi Bishkek | Neftchi Kochkor-Ata |
-| 2012 | Dordoi Bishkek | Alga Bishkek |
+| 2012 | Dordoi Bishkek | Alga (2010) |
 | 2013 | Alay Osh | Dordoi Bishkek |
 | 2014 | Dordoi Bishkek | Abdysh-Ata Kant |
 | 2015 | Alay Osh | Dordoi Bishkek |
@@ -222,7 +221,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2017 | Alay Osh | Abdysh-Ata Kant |
 | 2018 | Dordoi Bishkek | Alay Osh |
 | 2019 | Dordoi Bishkek | Alay Osh |
-| 2020 | Dordoi Bishkek | Alga Bishkek |
+| 2020 | Dordoi Bishkek | Alga (2010) |
 | 2021 | Dordoi Bishkek | Abdysh-Ata Kant |
 | 2022 | Abdysh-Ata Kant | Alay Osh |
 | 2023 | Abdysh-Ata Kant | Alay Osh |
@@ -295,25 +294,32 @@ lista de campeões da RSSSF (kyrgchamp.html: "Dordoy Bishkek [includes Dordoy-Di
 SKA-PVO Bishkek]", "CAG-Dinamo Bishkek [includes Dinamo, CAG-Dinamo-MVD]", "Alga-RIIF Bishkek [split of Alga Bishkek;
 rejoined in 1994]"):
 - troca de nome, o mesmo clube:
-  - Alga Bishkek = Alga-PVO (1996 e 1997) = SKA-PVO (1998 a 2003) = SKA-Shoro (2004) = Shoro-SKA (2005) = Alga (de 2010
-    em diante): o artigo "FC Alga Bishkek" conta a linha inteira (fundado em 1947 como Zenit Frunze; "At the end of the
-    2005 season, the club, now called FC SKA-Shoro Bishkek, folded ... In 2010 the club was again reformed, this time
-    under their previous name"), a RSSSF dá os quatro títulos ao Alga ("includes SKA-PVO") e a Wikipédia conta 32
-    temporadas do Alga; a confirmar: pela D-29 a, a volta de 2010 pode ser uma refundação (outro clube, como o Kokand
-    1912 do uzb-1), mas o clube, a RSSSF e a lista da federação contam a mesma história; o Aviator-AAL de 2007 ("reformed
-    as FC Aviator AAL") teve os jogos anulados e não entra;
+  - Alga Bishkek = Alga-RIIF (1993, o time principal) = Alga-PVO (1996 e 1997) = SKA-PVO (1998 a 2003) = SKA-Shoro
+    (2004) = Shoro-SKA (2005): o artigo "FC Alga Bishkek" (fundado em 1947 como Zenit Frunze) e a RSSSF ("includes
+    SKA-PVO"); o Aviator-AAL de 2007 ("reformed as FC Aviator AAL") teve os jogos anulados e não entra. O Alga-RIIF de
+    1993 é o Alga (decisão do Guilherme de 24/12/2026): a "История футбольных клубов" (lena-dvorkina.narod.ru,
+    Kyrgyz.html, cópia do Archive de 2016) põe o título de 1993 na linha do clube de 1947 ("1993 Высшая лига (17) 1
+    «Алга-РИИФ»") e diz "1994 — команды «Алга-РИИФ» и «Алга» вновь объединились"; a Wikipédia ru: "первая команда в
+    том году называлась «Алга»-РИИФ"; o "Alga Bishkek" 5º de 1993 era o segundo time (o Alga (1993), abaixo). A volta
+    de 2010 é outro clube (refundação, abaixo);
   - Dordoi Bishkek = Dordoy-Zhashtyk-SKIF (1998, jogos anulados) = Dordoy/Dordoi Naryn (1999 a 2003) = Dordoy-Dinamo
     Naryn (2004 a 2010; mandava os jogos em Bishkek) = Dordoy (Bishkek), de 2011 em diante (o artigo "FC Dordoi Bishkek":
     "1997: Founded as FC Dordoi Naryn ... 2004: Renamed FC Dordoi-Dynamo Naryn"; a RSSSF: 13 títulos);
   - Dinamo Bishkek = Dinamo-Oil (1996) = CAG-Dinamo-MVD (1998: "Dinamo Bishkek TO CAG-Dinamo-MVD") = CAG-Dinamo (1999)
     = Erkin Farm (2001) = Dinamo/Erkin Farm (2002) = Dinamo-Polyot (2003, com o Polyot) = Dinamo MVD (2012): o artigo
     "FC Dinamo MVD Bishkek" tem a linha toda e a Wikipédia conta 10 temporadas (1995 a 2003 e 2012); a RSSSF dá ao
-    Erkin Farm a nota "actually, a completely new team was created" (o elenco novo; o clube, o mesmo; a confirmar);
+    Erkin Farm a nota "actually, a completely new team was created" (o elenco novo; o clube, o mesmo). Confirmado em
+    24/12/2026 pela "История футбольных клубов" (lena-dvorkina.narod.ru, Kyrgyz.html, cópia do Archive de 2016): o
+    clube «Динамо-Полет» (Бишкек) 1995-2003 tem os nomes Dinamo, Dinamo-Oil, CAG-Dinamo-MVD, «Эркин Фарм» (2001) e
+    Dinamo-Polet, e os títulos de 1997 a 1999 (a mesma fonte põe o «Динамо МВД» de 2012 num bloco à parte);
   - Alay Osh = Alai Osh (1992 a 1995) = Alay (de 2003 em diante): o artigo "FC Alay" (fundado em 1960) e a contagem de
     28 temporadas da Wikipédia (sem as do Dinamo-Alay, que ela conta para o Dinamo-UVD);
   - Dinamo-UVD Osh = Dinamo Osh (1995) = Dinamo-Alay Osh (1996 a 2001, a fusão com o Alai Osh, que fica com a história
     do Dinamo: o artigo "FC Dinamo-UVD Osh", "1993: Founded as FC Dinamo Osh. 1996: Merged with Alay Osh") = Dinamo UVD
-    (2002 e 2003); a confirmar: a RSSSF de 1994 diz "Alay-Osh-Pirim renamed into Dinamo Osh";
+    (2002 e 2003); a RSSSF de 1994 diz "Alay-Osh-Pirim renamed into Dinamo Osh", mas o Dinamo Osh é outro clube:
+    confirmado em 24/12/2026 pela "История футбольных клубов" (lena-dvorkina.narod.ru, Kyrgyz.html, cópia do Archive de
+    2016), que dá ao «Динамо-УВД» (Ош) jogos no campeonato desde 1993 e põe o «Алай-Ошпирим» (Гульча) de 1994 na linha
+    do Alai Gulcha, que volta a se chamar «Алай» (Гульча) em 1995 (o mesmo ano do Dinamo Osh na 1ª divisão);
   - SKA-Alay Osh = Alai Gulcha (1992) = Alai Gulchu (1993) = Alai-Oshpirim Gulcha (1994) = Alai Gulcha (1995) = Alay
     Gul'cha (1996 e 1997) = SKA-Alay (1998): o artigo "FC SKA-Alay Osh";
   - Kyrgyzaltyn = KVT Khimik Kara-Balta (1992 a 1996) = KVT Dinamo (1997 a 2000) = Bakay (2001) = Jayil Baatyr (2003 a
@@ -344,19 +350,28 @@ rejoined in 1994]"):
   - Issyk-Kul Karakol = Ysyk-Kol Karakol (1993) = Issyk-Kul (2000) = Kol Tor (2003) = Isik-Köl (2011);
   - FC Uzgen = Kara-Shoro Ozgon (2002 e 2003) = Dostuk Özgön (2006) = FC Özgön (2025 e 2026): o artigo "FC Uzgen";
   - Sher Bishkek = Sher-Ak-Dan (2006); Abdysh-Ata-99 = Abdish-Ata-FShM (2007) = Abdish-Ata-91 (2008), o 2º time do
-    Abdysh-Ata; Polyot Bishkek = Sverdlovsky ROVD SK (1998); Dordoi-Plaza = Plaza (2009; a confirmar); Ak-Bula Aravan =
+    Abdysh-Ata; Polyot Bishkek = Sverdlovsky ROVD SK (1998); Dordoi-Plaza = Plaza (2009; confirmado em 24/12/2026 pela
+    Wikipédia em russo, "Дордой-Плаза": "2007-2008 — Дордой-Плаза. 2009 — Плаза", "в 2009 году клуб был переименован в
+    «Плазу»"); Ak-Bula Aravan =
     Druzhba (2002: "Druzhba renamed Ak Bula Aravan during the season");
   - Kaganat = Akademija Osh (2018) = Akademija-Lider (2019): o artigo "FC Kaganat" ("founded in 2018 ... Akademija Osh
     was split into two clubs, FC Kaganat and FC Lider"); o Lider-Çempion de 2020 fica à parte;
   - KG United = FC-96 (2013, a seleção sub-17 de 1996) = Manas (de maio de 2013 a 2014, "representing Talas region"):
     o artigo "KG United"; FC-95 = Issyk-Kol (de maio de 2013: "FC-95 were renamed Issyk-Kol (representing Issyk-Kol
-    region)"), a seleção de base de 1995, que não é o Issyk-Kul Karakol;
-  - Ala-Too Naryn (1992 e de 2012 a 2016: "revived in 2012 as a farm club to Dordoi Bishkek"; a Wikipédia conta 6
-    temporadas; a confirmar, como o Alga).
+    region)"), a seleção de base de 1995, que não é o Issyk-Kul Karakol.
+- refundação, outro clube (D-29 a 2; como o Kokand 1912 do uzb-1, D-135 a; decisão do Guilherme de 24/12/2026); o clube
+  de depois se diz o mesmo, e a nota vai na classificação dos dois (explicacoes.NOTA_CLUBE):
+  - Alga Bishkek (1992 a 2005) ≠ Alga (2010), de 2010 em diante: o clube foi dissolvido em 2006 e recriado em 2010 ("История
+    футбольных клубов": "2006 — ... футбольный клуб был расформирован ... 2010 — футбольный клуб воссоздан"; Wikipédia
+    ru: "После сезона 2005 года он прекратил существование ... В начале 2010 года клуб был возрождён под старым
+    названием «Алга»"; en: "folded ... In 2010 the club was again reformed");
+  - Ala-Too Naryn (1992) ≠ Ala-Too (2012), de 2012 a 2016: "disbanding at the end of the season ... revived in 2012 as a
+    farm club to Dordoi Bishkek" (Wikipédia en) e "был расформирован ... В 2012 году «Ала-Тоо» снова был возрождён, на
+    этот раз фактически как фарм-клуб «Дордоя»" (Wikipédia ru); o ogol chama o time de 2012 e 2013 de "FK Plaza".
 - separados:
-  - Alga-RIIF Bishkek (1993) ≠ Alga Bishkek: os dois jogaram a 1ª divisão de 1993 ("Alga Bishkek split into Alga and
-    Alga-RIIF") e a RSSSF dá o título de 1993 ao Alga-RIIF à parte; a Wikipédia conta esse título para o Alga (a
-    confirmar);
+  - Alga (1993) ≠ Alga Bishkek: o segundo time do Alga em 1993, 5º ("Alga Bishkek split into Alga and Alga-RIIF"; a
+    "История футбольных клубов" o põe num bloco à parte, «Алга» (1993), "создана в результате разделения команды
+    «Алга»"; decisão do Guilherme de 24/12/2026);
   - Metallurg Kadamjay (1996) ≠ Semetey ("Metallurg ... is completely new club, but ... 90% of its players are former
     players of Semetey");
   - Lokomotiv Jalal-Abad (2007, fundado em 2007) ≠ FC Jalal-Abad; Zhashtyk Osh (1997) ≠ Zhashtyk-Ak-Altyn;
@@ -383,7 +398,6 @@ rejoined in 1994]"):
 - Os autores dos gols faltam em 1992 a 1996, em 2003 (liga) e de 2010 a 2021, 2023 e 2024: a RSSSF não os publica. O ogol tem os jogos de 2010 a 2013 e de 2016 em diante, mas o calendário não traz autores; as fichas dos jogos do ogol ou o kpl.kg resolveriam.
 - 1996 e a Zona B de 1995: a tabela de confrontos da RSSSF não fecha com a tabela final (casas trocadas). Só outra fonte com os jogos, como o klisf.info ou a imprensa de 1995 e 1996, diria quais casas estão erradas.
 - Mando incerto em uns 15 pares de ligas de 2 turnos (1997, 2002, 2003, 2008, 2013), em que a lista da RSSSF põe o mesmo clube em casa nos dois jogos. Não há outra fonte de mando para esses anos.
-- Identidade a confirmar com fonte do clube ou da federação (kfu.kg): a volta do Alga em 2010 e do Ala-Too em 2012 (refundação ou o mesmo clube), o Erkin Farm de 2001 no Dinamo Bishkek, e o Dinamo Osh de 1995 (o Alai-Oshpirim renomeado, pela RSSSF, ou um clube novo, pela Wikipédia).
 
 ## 10. Arquivos e comandos
 

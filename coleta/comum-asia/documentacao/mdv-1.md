@@ -273,8 +273,10 @@ de cada clube de 2001 a 2016; os números conferidos com os das tabelas da RSSSF
   - Hiriyaa (Hinnavaru, 2005) ≠ Haspress Club (Hinnavaru, 2001): a tabela histórica (à parte);
   - os times de ilha da Minivan Championship (AA. Maalhos, DH. Kudahuvadhoo, SH. Milandhoo e GDH. Thinadhoo em 2017;
     B. Fehendhoo e TH. Thimarafushi em 2018) são as seleções das ilhas (a Wikipédia liga o artigo da ilha), à parte dos
-    clubes da ilha que jogaram antes (o GDH. Thinadhoo ≠ Thinadhoo ZC; a confirmar), menos os que têm o artigo de clube
-    (Foakaidhoo FC, Nilandhoo SC);
+    clubes da ilha que jogaram antes, menos os que têm o artigo de clube (Foakaidhoo FC, Nilandhoo SC). GDH. Thinadhoo ≠
+    Thinadhoo ZC, confirmado em 24/12/2026 pela RSSSF: em 2017, "Zone 7: GDH. Thinadhoo [aka Thinadhoo Sports]"
+    (maled2017.html); em 2008, o Thinadhoo Sports e o Thinadhoo Zuvaanunge Club disputam a mesma zona 7 (maled08.html:
+    "Thinadhoo TIMFES 5-2 Thinadhoo Sports"; "Thinadhoo Zuvaanunge Club qualified automatically"): dois clubes;
   - New Radiant de 2025/26: o mesmo New Radiant (1979), que voltou da suspensão de 2019 na vaga do Super United Sports,
     falido (a RSSSF: "New Radiant SC replaced Super United Sports, who went bankrupt"); a vaga não muda o clube.
 
@@ -295,8 +297,8 @@ País: todos MDV.
 - Autores dos gols só onde há fonte: RSSSF de 2001 a 2004 e de 2007 a 2009, e caixas da Wikipédia em 2015, 2017, 2023 e 2025/26. Faltam 2000, 2005, 2006, 2010 a 2014, 2016, 2018, 2019/20, 2020/21 e 2022 (as caixas de 2016, 2018 e 2019/20 estão sem os gols); os relatórios de jogo do Sun Online, do Maldives Soccer e do adhadhu.com, ligados nas caixas, resolveriam.
 - 2000 tem só os 22 jogos conhecidos da RSSSF (um 23º sem placar), e o número de jogos da liga não é conhecido; um jornal da época (Haveeru) ou a FAM resolveriam.
 - O ogol só tem jogos de 2017 em diante, e 2018 incompleto (34 de 73); de 2000 a 2016 não há uma segunda fonte para os placares, fora a tabela e a matriz da Wikipédia de 2007 em diante.
-- A confirmar a identidade de Thoddoo FC = Kalhaidhoo ZJ (renomeado e mudou de ilha) e de Mahibadhoo ZG = Mahibadhoo ZJ; a FAM ou os artigos dos clubes em divehi resolveriam.
 - Diferenças que ficaram com a RSSSF: o Victory de 2014 (8-2-9 na Wikipédia), 4 placares das caixas de 2018 e o Eagles x Maziya de 2023 (0-0 no ogol); um relatório de jogo resolveria.
+- Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Thoddoo FC (2010) = Kalhaidhoo ZJ (2008, 2009); Mahibadhoo ZG (2004) = Mahibadhoo ZJ (2006).
 
 ## 10. Arquivos e comandos
 

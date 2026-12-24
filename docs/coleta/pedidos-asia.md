@@ -2610,3 +2610,70 @@ Pendência achada nas correções de 16/12 (THA1-012, MAS1-016, AUS1-013, CHN1-0
 - A liga não está no banco: não precisa recarregar.
 
 **Ao agente 1:** recarregar `qat-1` (a única das 17 que está no banco); as outras entram com a hora certa na primeira carga. **À revisão:** na 1ª revisão destas ligas, a hora já está na hora local (ou vazia, com o motivo).
+
+## Identidades "a confirmar" — 24/12/2026
+
+Pesquisa das identidades de clube "a confirmar" de 38 ligas (ordem do Guilherme de 24/12): 119 itens, 58 confirmados como estão, 40 sem fonte (ficam como estão; onde se procurou está na docstring do `clubes_<pais>.py`) e 21 mudanças, todas aprovadas pelo Guilherme em 24/12 antes de aplicar (seção 7 do COMECE-AQUI da comum-asia). As pendências de identidade do `documentar.py` agora só listam as sem fonte. Nenhum placar, data ou jogo mudou; teste de carga OK em todas.
+
+Commits: `bhr-1` d32f49e9, `bhu-1` b7d433aa, `bru-1` 84be72e3, `cam-1` c78cbd60, `chn-1` 99440780, `gum-1` e4ff65cf, `hkg-1` 1ddf0279, `idn-1` 7cbfc973, `irn-1` c3f9443e, `kgz-1` 284f9b16, `kuw-1` 1d466290, `lao-1` 54071840, `lib-1` 88c3e128, `mac-1` d788282b, `mas-1` 5bfbc562, `mdv-1` 77def250, `mya-1` 2abacb8a, `nep-1` 07fb18ec, `oma-1` f1ca0c10, `phi-1` 7f4ab02c, `ple-1` e1a130d1, `prk-1` 85b4c000, `qat-1` d6e0574f, `syr-1` 2147a325, `tha-1` eef408c9, `tjk-1` eb950908, `tkm-1` eeb5c62f, `tpe-1` 38392df2, `uzb-1` 7f65a6b2, `vie-1` b7db7574, `yem-1` 1fe1ecae.
+
+### Identidades — Butão (`bhu-1`) — b7d433aa
+- Phuentsholing FC ≠ Phuentsholing City: dois clubes (antes, um só). O Phuentsholing FC fica com 2012/13 (5º) e 2013 (6º); o Phuentsholing City fica só com 2017 (6º).
+- Prova: o Daily Bhutan de 19/08/2017 diz "Phuentsholing City entered the league for the first time". Batem com isso a lista de fundação da RSSSF (2012 e 2017) e o diretório da BFF de 2014 ("Year of Estb: 2012"). A Wikipédia e o ogol (78593) juntam os dois, sem fonte: isso fica numa nota.
+- Efeito: os clubes passam de 49 para 50. Nenhum título nem vice muda. Nenhum jogo, placar ou data muda. Decisão do Guilherme de 24/12/2026.
+- A liga não está no banco: não há recarga.
+
+### Identidades — Brunei (`bru-1`) — 84be72e3
+- Najip I-Team ≠ Bakes: a separação continua, mas a fronteira passa para 2017. Prova: a federação (the-fabd.com/team/bakes-fc/, Web Archive de 07/07/2022) diz que o BAKES comprou o Najip 'just before the start of the season' e que 'continued to play under the banner of Najip FC for two seasons before BAKES FC was approved last year' (o texto é de 2021). Efeito: 2017/18 (9º, 'Najip') e 2018/19 (10º, 'Najip-Bakes') passam ao Bakes. O Najip I-Team fica com 2012/13 a 2016 (4 temporadas) e o Bakes com 2017/18 a 2023 (5 temporadas). Nenhum título ou vice muda, e os clubes continuam 43. Decisão do Guilherme de 24/12/2026.
+
+### Identidades — China (`chn-1`) — 99440780
+- **Beijing Youth separado do Beijing Guoan (1961 a 1963).** Prova: a RSSSF (chinachamp) conta o 'Beijing' com 5 títulos e o 'Beijing Youth' com 1, à parte. O artigo en do Guoan dá 5 títulos, sem 1963 ('the youth team'). As listas de campeões en e zh (北京青年) também contam os dois à parte. Em 1960 os dois jogaram o mesmo campeonato. Efeito: o Beijing Guoan cai de 7 para 6 títulos. O Beijing Youth ganha o título de 1963 e as linhas de 1961 (4º) e 1962 (12º). Vices e número de clubes não mudam.
+- **Henan (seleção da província) juntado ao Henan FC.** Prova: o artigo en do Henan FC diz 'originally known as Henan Provincial team and was founded in 1958'. A zh 河南足球俱乐部 diz '前身为河南省足球队'. É o mesmo caso do Shanghai = Shenhua. Efeito: o Henan FC ganha 6 temporadas (1973, 1974, 1977, 1986, 1988 e 1990). Títulos e vices não mudam. O pacote passa de 135 para 134 clubes.
+- A liga não está no banco: nada a recarregar.
+
+### Identidades — Indonésia (`idn-1`) — 7cbfc973
+- Petrokimia Putra (1988 a 2005) = Gresik United: a fusão de dezembro de 2005 com o Persegres continua o Petrokimia (regra 4). Prova: a id 'PS Petrokimia Putra Gresik' ('meleburkan diri dengan Persegres Gresik menjadi ... Gresik United'). A liga diz o mesmo no ligaindonesia.com de 22/11/2005, 'Petrokimia-Persegres Merger'. A id 'Gresik United FC' diz 'founded 20 Mei 1988 sebagai Petrokimia Gresik', e a en conta o título de 2002 em Honours. A RSSSF conta os dois à parte, e isso fica como contraponto. Efeito: o título de 2002 e o vice de 1994/95 passam ao Gresik United, que vai de 0 para 1 título e de 0 para 1 vice. Clubes: 102 para 101. O Persegres Gresik continua separado. Decisão do Guilherme de 24/12/2026.
+
+### Identidades — Quirguistão (`kgz-1`) — 284f9b16
+- **Alga Bishkek ≠ Alga (2010):** o clube foi dissolvido em 2006 e recriado em 2010 ("История футбольных клубов": "расформирован", "2010 — футбольный клуб воссоздан"; Wikipédia ru: "прекратил существование", "был возрождён"). É refundação (D-29 a 2, como o Kokand 1912). A nota vai nos dois. Efeito: o Alga (2010) fica com 17 temporadas, os vices de 2012 e 2020 e nenhum título. O Alga Bishkek fica com 1992 a 2005.
+- **Alga-RIIF = Alga Bishkek; o 5º de 1993 é o Alga (1993):** a "История футбольных клубов" põe o título de 1993 na linha do clube de 1947 ("1993 Высшая лига (17) 1 «Алга-РИИФ»") e o «Алга» (1993) num bloco à parte. A Wikipédia ru diz o mesmo. Efeito: o Alga Bishkek fica com 5 títulos (1992, 1993, 2000, 2001, 2002) e 6 vices. Sai o Alga-RIIF e entra o Alga (1993), com 1 temporada, sem título.
+- **Ala-Too Naryn (1992) ≠ Ala-Too (2012):** "disbanding at the end of the season ... revived in 2012 as a farm club to Dordoi Bishkek" (Wikipédias en e ru). A nota vai nos dois. Efeito: 1 + 5 temporadas, sem título nem vice.
+- Liga fora do banco: não há recarga a pedir.
+
+### Identidades — Palestina (`ple-1`) — e1a130d1
+- O 'Al-Bireh Group' (4º de 1976/77) passa a ser o Mosaset Al-Bireh (antes, era um clube à parte).
+- Prova: a página do clube na federação (pfa-club7.html) e a Wikipédia em árabe. A "مجموعة البيرة الأولى" (Primeiro Grupo de Al-Bireh, de 1964) se fundiu ao Al-Bireh Al-Ahli em 1976 com o nome de hoje. A federação conta a história da "Group" como a do clube, e o 1964 da RSSSF é o ano dela. Pela D-29 a, a fusão continua a Group.
+- Efeito: o Mosaset passa de 15 para 16 temporadas, e a primeira é a de 1976/77, em 4º. Os clubes passam de 35 para 34. Nenhum título nem vice muda. Nenhum jogo muda. Decisão do Guilherme de 24/12/2026.
+- Fora desta mudança: o relatório ainda diz "(a confirmar)" no Silwan, que a pesquisa já confirmou na docstring. Não mexi.
+- A liga não está no banco: não há recarga.
+
+### Identidades — Tajiquistão (`tjk-1`) — eb950908
+- **Istaravshan (1992-2013) ≠ Istaravshan (2017):** "в конце 2013 года прекратил существование из-за банкротства ... В 2017 году клуб вновь вернулся" (Wikipédia ru). O clube deixou de existir por falência, a vaga foi para o Daleron e ele voltou em 2017. É refundação, como o Kokand e o Pamir. A nota vai nos dois. Efeito: 9 + 7 temporadas. O vice de 1995 fica com o antigo, e nenhum título muda.
+- **Hulbuk Vose (1993-1999) ≠ Hulbuk (2005):** "at the end of the 1999 season, the club was dissolved. It was reactivated in 2005" (Wikipédias en e tg). O footballfacts diz "Ликвидирован" em 2000. A nota vai nos dois. Efeito: 7 + 1 temporadas. O vice de 1997 fica com o antigo.
+- **Saikhun Khodjent = Saykhun Chkalovsk:** "1992 — «Сайхун» (Худжанд). 1993-1995 — «Сайхун» (Чкаловск)" (Wikipédia ru). A "История футбольных клубов" traz um clube só. É o mesmo clube, com a cidade de cada época (D-29 a 1): Khujand em 1992, na observação. Efeito: 4 temporadas, um clube a menos.
+- Liga fora do banco: não há recarga a pedir.
+
+### Identidades — Turcomenistão (`tkm-1`) — eeb5c62f
+- **Khazar Türkmenbaşy (1992 e 1993) ≠ Şagadam:** a RSSSF de 1993 tem no mesmo ano o Khazar (7º da 1ª divisão) e o Shagadam (7º da 2ª), com as trocas de nome separadas. Para 1994 ela diz que o Khazar "disappeared" e foi "replaced by ... Shagadam". A "История футбольных клубов" traz dois clubes. Dois times no mesmo ano não são troca de nome. A nota vai nos dois, porque as Wikipédias põem o Hazar na história do Şagadam. Efeito: o Şagadam fica com 30 temporadas e o título de 2002, e o Khazar com 2 temporadas. Nenhum título nem vice muda.
+- **Balkan (1997/98) = Arlan Nebit-Dag, agora 'Balkan Nebit-Dag':** a "История футбольных клубов" traz o bloco «Балкан» (Небит-Даг) 1992-1998, com os nomes «Арлан», «Шазада» e «Балкан». A RSSSF de 1993 diz "Arlan Nebit-Dag to Shazada Nebit-Dag to Balkan Nebit-Dag". Não é o Nebitçi/FC Balkan. Efeito: 3 temporadas (1992, 1993, 1997/98), sem título nem vice, e um clube a menos.
+- Liga fora do banco: não há recarga a pedir.
+
+### Identidades — Taipé Chinesa (`tpe-1`) — 38392df2
+- **Jing-feng separado do Ming Chuan University.** Prova: a própria RSSSF tem dúvida ('apparently later called Ming Chuan', 'renamed Ming Chuan?'). A zh 銘傳大學足球隊 diz '男子隊成立於1992年': o time masculino do Ming Chuan não existia em 1989, e nenhuma fonte liga os dois. Efeito: o clube novo 'Jing-feng' fica com 1989, 1991, 1992 e 1993, e o Ming Chuan começa em 1994. Títulos e vices não mudam.
+- **Taipei PEC juntado ao Tainan City (nome de exibição Tainan City).** Prova: a zh de 2012 e de 2013 liga o 台南市 ao 臺北市立體育學院 e ao 臺北市立大學, com o mesmo técnico (Lo Chih-tsung). A zh do Taiwan Steel dá o time de 2017 com base no 臺北市立大學 e o patrocínio do 鴻鑫, o mesmo do Hun Sing de 2008. O artigo en diz que os jogadores vinham do campus de Tianmu e que o Taiwan Steel 'acquired the club'. O ogol usa o mesmo código (89126) para 2009 e para 2012 a 2026. Fica contra: o artigo en diz 'was established' em 2017. Efeito: o Tainan City ganha as 12 temporadas de 1983 a 2011 e o vice de 2010 (0 para 1). Os 6 títulos não mudam. A cidade de cada época vai na observação (D-29 a 1): Taipei de 1983 a 2007 e em 2010 e 2011; condado de Tainan em 2008 e 2009. Para 2010 e 2011, a zh chama o time de 北體.
+- **Hanchuang de 2009 passa para o Ming Chuan University.** Prova: a zh 企業足球聯賽 liga o '悍創 Bros' de 2008 ao 銘傳大學足球隊, com sede em Guishan, o campus do Ming Chuan. A zh de 2009 liga o '北縣悍創' ao Ming Chuan. A RSSSF diz 'Taipei Bros were renamed Taipei County Hanchuang', e a Wikipédia en redireciona o Hanchuang para o Ming Chuan. Fica contra: a RSSSF de 2010 diz 'readmitted ... after last entering in 2008'. Efeito: o Ming Chuan ganha 2009 (5º). O Taipei County fica só com 2010, como o time do condado. A repescagem de 2009 está fora do escopo. Títulos, vices e número de clubes não mudam.
+- O pacote fica com 37 clubes: entra o Jing-feng, sai o Taipei PEC. A liga não está no banco: nada a recarregar.
+
+### Identidades — Vietnã (`vie-1`) — b7db7574
+- Công An Thanh Hóa ≠ Thanh Hóa: separados. Prova: a vi 'Đội bóng đá Công an Thanh Hóa' diz que o time era da polícia da província, foi fundado em 1947 e 'bị giải thể vào năm 1994'. A vi 'Câu lạc bộ bóng đá Thanh Hóa' diz que o órgão de esportes refundou o Thanh Hóa em 2000 ('tái lập'). Refundação é outro clube (D-29 a). Efeito: o Công An Thanh Hóa fica com 1986, 1987, 1989, 1990, 1991 e 1993/94. São 6 temporadas, porque em 1990 e 1993/94 a Wikipédia também diz 'Công An Thanh Hóa'. O Thanh Hóa fica com 2007 em diante, e os vices de 2017 e 2018 não mudam.
+- Quân Khu 4 ≠ Navibank Sài Gòn: separados. Prova: a Thể thao & Văn hóa de 27/10/2009 diz que o banco Nam Việt 'tiếp nhận toàn bộ đội 1 QK4' e que 'cái tên QK4 biến mất'. Na vi, o QK4 vai de 1998 a 2009, e o Navibank é fundado em 2009 e levado de Vinh para a Cidade de Ho Chi Minh. Dono e cidade novos é outro clube. Efeito: o Quân Khu 4 fica só com 2009, e o Navibank com 2010 a 2012, onde ficam também o 'Quan Khu 4' do ogol de 2010 e 2011. Nenhum título ou vice muda.
+- Clubes: 58 para 60. Decisão do Guilherme de 24/12/2026.
+
+### Identidades — Iêmen (`yem-1`) — 1fe1ecae
+- Os clubes "(Iêmen)" da fase regional de 2019/20 ganham a cidade no nome: Al-Ain de Abyan, Al-Intilaq de Lahij, Al-Fath de Dhamar e Al-Tadamun de Al-Qaida (Al-Qa'idah, Ibb). O Al-Jazaa passa de Hadramaut a Al-Mahra.
+- Prova: o YemSport, que é a fonte da RSSSF (t.asp?id=212, cópias do Archive de 2021), põe a cidade no nome ("العين أبين", "الإنطلاق لحج", "فتح ذمار", "تضامن القاعدة", "الجزع المهرة"). Os jogos batem com a RSSSF.
+- O "Al-Nasr (Aden)" do grupo Aden 2 de 2019/20 é o Al-Nasir de Al-Dhale. O YemSport dá "نصر الضالع" (Wahda Aden 4-1 Nasr Al-Dhale, 05/08/2019) e nenhum Nasr de Áden.
+- Efeito: o Al-Nasr de Áden sai, e os clubes passam de 52 para 51. O Al-Nasir ganha 2019/20 (3 jogos, 0-1-2). Só 2019/20 muda. Nenhum título, vice, jogo ou placar muda. Decisão do Guilherme de 24/12/2026.
+- A liga não está no banco: não há recarga.
+
+**Ao agente 1:** nenhuma das 11 ligas com mudança está no banco; entram com as identidades certas na primeira carga. **À revisão:** na 1ª revisão, os pontos de identidade decididos em 24/12 estão na docstring de cada `clubes_<pais>.py`.

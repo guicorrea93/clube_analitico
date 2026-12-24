@@ -384,7 +384,7 @@ Uso: clube(nome, temporada) -> nome de exibição ou None; CLUBES[exibição] = 
 - 2013 Spring e 2016 Spring estão sem jogos: só os 2 primeiros da tabela final e a tabela de 21/04, e 2016 Spring sem vice. 2010, 2011, 2021 Fall e 2023 Fall estão só com o topo da classificação. Os jornais de Saipan (Saipan Tribune, Marianas Variety) dariam a tabela final.
 - 2011: falta confirmar se o título é o da Division A (o que a RSSSF marca) ou o da Cup/Fall League de dezembro, que o Marianas Variety de 19/12/2011 chama de "men's league title"; os dois são do Inter Godfather's.
 - Artilheiros sem edição certa: Martin Jambor (Tan Holdings, 14, "2016") e Sunjoon Tenorio (MP United, 15, "2018") na Wikipédia, sem dizer se Spring ou Fall; Masatoshi Otsuka (2007) sem o número. O artigo "Marianas Soccer League 1" e as fontes dele resolveriam.
-- Identidade a confirmar: se o Men's Development Team 1 de 2025 é o Development Team de 2024 e 2026, se o Korean One de 2006/07 é outro clube que o KFAS, e se o Wild Bill's deve aparecer com o nome sem patrocinador (Independents FC); um artigo da NMIFA ou dos jornais sobre os clubes resolveria.
+- Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Marianas Development Team (2024, 2026) x Men's Development Team 1 (2025); Korean One (2006/07) x KFAS (Korean FA / FC Arirang); Wild Bill's x Independents (nome de exibição); Inter Godfather's (2011).
 
 ## 10. Arquivos e comandos
 

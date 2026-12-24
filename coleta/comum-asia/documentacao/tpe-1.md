@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 1229 (1229 com placar); **gols:** 4514; **gols com autor:** 143 (3%); **cartões:** 67.
 - **Clubes:** 37; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 41 edições; **tabelas publicadas guardadas para conferência:** 217 linhas.
-- **No banco:** ainda não; **último commit do pacote:** acd8cbbb.
+- **No banco:** ainda não; **último commit do pacote:** 38392df2.
 - **Observação da competição:** 1ª divisão de Taipé Chinesa (Taiwan) desde 1983: National Football League (1983-2005), Fubon Enterprise Football League (2006-2008), Intercity Football League / City A-League / National Urban League (2009-2015/16) e Taiwan Football Premier League (2017 em diante); de 1983 a 2004 só os quatro primeiros, a lista dos participantes ou a tabela final
 
 ## 2. Edições, fontes e regras
@@ -23,7 +23,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Fontes:** RSSSF (`data/coleta/tpe-1/rsssf/`, pasta `tablest/`: as 28 páginas que a lista de campeões liga; o trecho da liga de cada página em `ler_rsssf.TRECHO`); ogol (competição "liga-taipe", id 745, jogos de 2009, de 2011 a 2014 e de 2017 em diante; a edição pelas datas dos jogos, porque o rótulo do seletor erra nas antigas; `data/coleta/tpe-1/ogol/` e `data/cache/ogol-tpe-1/`); Wikipédia em inglês (artigos das temporadas: tabelas, matrizes de resultados e, de 2005 a 2007, as caixas de jogo com os autores dos gols, os cartões e o estádio; os artigos dos clubes, em `data/coleta/tpe-1/wikipedia/clubes/`).
 
-**Clubes:** 37, todos de Taipé Chinesa. Nome sem o patrocinador (Tatung, Taipower, Tainan City, Hang Yuan, AC Taipei, Taichung Rock), nenhum repetido em outro país. Identidade pela regra D-29 a (motivos no `coleta/tpe-1/clubes_tpe.py`): Tatung = Ta Tung = Taiwan Shihu / Leopard Cat (2022 a 2024/25); Taipower = Taiwan Power Company; Flying Camel = Fei To; National Sports Training Center = Lu Kuang (Army) = Fubon Financial (2006) = Chateau Kenting (2007) = NSTC; National Taiwan University of Sport = Taiwan PEC (o college provincial de educação física de Taichung) = Molten Tso I = Chia Cheng Hsin = Kaohsiung Yaoti (o campeão de 2009) = Hasus TSU = TSU = Taichung City (2013) = Taiwan University; Taipei PEC = Hun Sing = Tainan County (2009) = Taipei PEC asics / Hung H; Ming Chuan University = Jing-feng (a confirmar) = Bros (2008); Tainan City = Taiwan Steel (o de 2012 a 2014 incluído, a confirmar); Hang Yuan = Air Source Development / Utilities = Fujen University; Taipei Red Lions = FC Taicheng; Taipei Elite = Taipei Flight Skywalkers = Taipei Tianlong (outro clube: assumiu a licença dos Red Lions em 2021); separados: Taipei County (Hanchuang, 2009 e 2010), Taichung City (2015/16), China Steel e Fubon Financial (a seleção sub-23).
+**Clubes:** 37, todos de Taipé Chinesa. Nome sem o patrocinador (Tatung, Taipower, Tainan City, Hang Yuan, AC Taipei, Taichung Rock), nenhum repetido em outro país. Identidade pela regra D-29 a (motivos no `coleta/tpe-1/clubes_tpe.py`): Tatung = Ta Tung = Taiwan Shihu / Leopard Cat (2022 a 2024/25); Taipower = Taiwan Power Company; Flying Camel = Fei To; National Sports Training Center = Lu Kuang (Army) = Fubon Financial (2006) = Chateau Kenting (2007) = NSTC; National Taiwan University of Sport = Taiwan PEC (o college provincial de educação física de Taichung) = Molten Tso I = Chia Cheng Hsin = Kaohsiung Yaoti (o campeão de 2009) = Hasus TSU = TSU = Taichung City (2013) = Taiwan University; Tainan City = Taipei PEC = Hun Sing = Tainan County (2009) = Taipei PEC asics / Hung H = Taiwan Steel (a cidade de cada época na observação: Taipei, o condado de Tainan em 2008 e 2009, Tainan de 2012 em diante); Ming Chuan University = Bros (2008) = Taipei County Hanchuang (2009); Hang Yuan = Air Source Development / Utilities = Fujen University; Taipei Red Lions = FC Taicheng; Taipei Elite = Taipei Flight Skywalkers = Taipei Tianlong (outro clube: assumiu a licença dos Red Lions em 2021); separados: Jing-feng (1989 a 1993), Taipei County (2010), Taichung City (2015/16), China Steel e Fubon Financial (a seleção sub-23). Decisões do Guilherme de 24/12/2026 (Tainan City, Jing-feng, Hanchuang).
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2008, 2018, 2020); o jogo abandonado fica de fora e o jogo de novo entra (2025/26), ou entra o resultado do jogo terminado em outro dia (2020). Jogos: a RSSSF (as rodadas, com a data e, em 2006 a 2008, o estádio). O mando é a ordem da lista da RSSSF: nas temporadas antigas os jogos eram em sede fixa por rodada e a lista põe às vezes o mesmo clube na frente nos dois jogos do par (2005: três jogos com o mando da caixa da Wikipédia). Correções com prova em `coleta/tpe-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, a regra de cada uma (`parte2.py`). Pontos por vitória tirados da tabela (2 em 1985 e 1994, 3 de 1997 em diante). Rebaixado: o marcado na tabela ou na lista de participantes. Autores dos gols: só os das caixas de jogo da Wikipédia de 2005 a 2007, nos jogos em que os gols dos dois lados estão todos lá (nomes como o artigo os escreve, muitos em caracteres chineses); artilheiro só quando ao menos 95% dos gols têm autor.
 
@@ -143,7 +143,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2006: Fubon Enterprise Football League, com 4 clubes em três turnos; Tatung e Taipower empataram em 18 pontos: título do Tatung no confronto direto (RSSSF: "[3 2 0 1 6-2 6]" e "[3 1 0 2 2-6 3]"); o China Steel era a seleção sub-23 (olímpica) de Taipé Chinesa e o Fubon Financial, o time do National Sports Training Center (o antigo Lukuang), pelos artigos da Wikipédia; a tabela da Wikipédia dá 11 gols contra ao Taipower (a RSSSF, 10); as caixas de jogo da própria Wikipédia somam 10, como os jogos da RSSSF; caixas de jogo da Wikipédia: 18 jogos casados; autores dos gols completos em 11; os nomes dos jogadores como o artigo os escreve (muitos em caracteres chineses)
 - 2007: 4 clubes em dois turnos (o 1º em Fongshan em janeiro, o 2º em Taipei em abril, com a pausa para a seleção olímpica); o Chateau Kenting era o time do National Sports Training Center e o Fubon Financial, a seleção sub-23 (Wikipédia); 4 jogo(s) com o mando trocado na matriz da Wikipédia (fica o da RSSSF); caixas de jogo da Wikipédia: 12 jogos casados; autores dos gols completos em 12; os nomes dos jogadores como o artigo os escreve (muitos em caracteres chineses); em 2 dos 6 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade)
 - 2008: o Fubon Financial era a seleção sub-23 de Taipé Chinesa (RSSSF: "[Taiwan U-23]"); Taipower e Tatung empataram em 35 pontos: título do Taipower pelo saldo (28 x 23); a tabela da Wikipédia dá 31 gols pró ao Molten Tso I (a RSSSF, 32) e 15 jogos ao NSTC (são 14); a matriz de resultados da Wikipédia (53 dos 56 jogos) bate com a RSSSF; 26 jogo(s) com o mando trocado na matriz da Wikipédia (fica o da RSSSF); em 28 dos 28 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade)
-- 2009: Intercity Football League, 1ª divisão pela primeira vez (Division A, 6 clubes em três turnos); o classificatório de janeiro, a repescagem e a Division B ficam fora; Kaohsiung Yaoti e Kaohsiung County Taipower empataram em 34 pontos: título do Yaoti (venceu dois dos três jogos entre eles); o ogol tem 9 placares diferentes da RSSSF (e datas de outras rodadas); fica a RSSSF, que fecha a tabela final dela e a da Wikipédia; 4 jogo(s) com o mando trocado no ogol (fica o da RSSSF); 1 data(s) do ogol a mais de um dia da da RSSSF (fica a da RSSSF); em 8 dos 15 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade); 9 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia); ogol: o ogol põe o nome atual do código 89126 (Tainan City) no Tainan County de 2009, que a RSSSF diz ser o Hun Sing (o time do Taipei Physical Education College) com o nome do condado ("Hun Sing were renamed Tainan County") e que em 2010 virou o Taipei PEC asics; os 15 jogos casam com os do Tainan County da RSSSF
+- 2009: Intercity Football League, 1ª divisão pela primeira vez (Division A, 6 clubes em três turnos); o classificatório de janeiro, a repescagem e a Division B ficam fora; Kaohsiung Yaoti e Kaohsiung County Taipower empataram em 34 pontos: título do Yaoti (venceu dois dos três jogos entre eles); o ogol tem 9 placares diferentes da RSSSF (e datas de outras rodadas); fica a RSSSF, que fecha a tabela final dela e a da Wikipédia; 4 jogo(s) com o mando trocado no ogol (fica o da RSSSF); 1 data(s) do ogol a mais de um dia da da RSSSF (fica a da RSSSF); em 8 dos 15 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade); 9 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia); ogol: o ogol põe o nome atual do código 89126 (Tainan City) no Tainan County de 2009, que a RSSSF diz ser o Hun Sing (o time do Taipei Physical Education College) com o nome do condado ("Hun Sing were renamed Tainan County") e que em 2010 virou o Taipei PEC asics; os 15 jogos casam com os do Tainan County da RSSSF; é o mesmo clube do Tainan City de hoje (decisão do Guilherme de 24/12/2026)
 - 2010: City A-League: primeira fase com 9 clubes (a "Intermediate Round" 1 e 2, de 1º e 8/5, no lugar da 4ª rodada) e a fase final dos 6 primeiros, com os números da primeira; o Ming Chuan, o I-Shou University e o NSTC voltaram à liga (RSSSF); classificação: a fase final (1º ao 6º, com os jogos das duas fases) e depois a primeira fase
 - 2011: Taipower e Tatung empataram em 30 pontos: título do Taipower pelo saldo (36 x 29); rodadas fora de ordem na RSSSF; a tabela da Wikipédia dá 27 gols pró ao NSTC e 72 contra ao Hualien County (a RSSSF, 28 e 73): o Hualien 1-10 NSTC de 27/08 da RSSSF, que o ogol confirma (os 42 jogos do ogol batem com a RSSSF); em 8 dos 21 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade)
 - 2012: Taipower e Tatung empataram em 27 pontos: título do Taipower no confronto direto (RSSSF: "[2 1 0 1 2-1 3]" e "[2 1 0 1 1-2 3]"; os dois ganharam um jogo, e o Taipower fez 2-1 no saldo); 1 data(s) do ogol a mais de um dia da da RSSSF (fica a da RSSSF); em 21 dos 21 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade); 1 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia)
@@ -201,7 +201,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2007 | Taipower | National Sports Training Center |
 | 2008 | Taipower | Tatung |
 | 2009 | National Taiwan University of Sport | Taipower |
-| 2010 | Taipower | Taipei PEC |
+| 2010 | Taipower | Tainan City |
 | 2011 | Taipower | Tatung |
 | 2012 | Taipower | Tatung |
 | 2013 | Tatung | Taipower |
@@ -217,7 +217,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024 | Tainan City | Taichung Futuro |
 | 2025/26 | Tainan City | Hang Yuan |
 
-**Rebaixados marcados na classificação:** 23 em 16 edições (só onde a tabela publicada marca a queda); quem mais caiu: National Taiwan University of Sport (4), Thunderbird (4), Ming Chuan University (4), Ching Wen (2), Taipei PEC (2).
+**Rebaixados marcados na classificação:** 23 em 16 edições (só onde a tabela publicada marca a queda); quem mais caiu: National Taiwan University of Sport (4), Thunderbird (4), Ming Chuan University (3), Ching Wen (2), Tainan City (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -254,7 +254,7 @@ Taipower               1-0 Tatung»: a nota do jogo abandonado (Taiwan Steel x M
 
 ### Jogos do ogol corrigidos (com a prova) (`OGOL_CORRIGE`, 2)
 
-- **2009 · Tainan City:** [clube = Taipei PEC] o ogol põe o nome atual do código 89126 (Tainan City) no Tainan County de 2009, que a RSSSF diz ser o Hun Sing (o time do Taipei Physical Education College) com o nome do condado ("Hun Sing were renamed Tainan County") e que em 2010 virou o Taipei PEC asics; os 15 jogos casam com os do Tainan County da RSSSF
+- **2009 · Tainan City:** [clube = Tainan City] o ogol põe o nome atual do código 89126 (Tainan City) no Tainan County de 2009, que a RSSSF diz ser o Hun Sing (o time do Taipei Physical Education College) com o nome do condado ("Hun Sing were renamed Tainan County") e que em 2010 virou o Taipei PEC asics; os 15 jogos casam com os do Tainan County da RSSSF; é o mesmo clube do Tainan City de hoje (decisão do Guilherme de 24/12/2026)
 - **2019 · Taichung City:** [clube = Taipei Red Lions] o ogol de 2019 chama de "Taichung City" (o código 92662, o do Taichung City de 2013 e 2014) o 8º clube, que a RSSSF chama de Taipei Red Lion (FC Taicheng renomeado): os 21 jogos casam com os do Taipei Red Lion (1-0 Ming Chuan em 14/04, 1-2 Taipower em 28/04...)
 
 ### Identidade dos clubes
@@ -266,7 +266,8 @@ Identidade dos clubes da liga de Taipé Chinesa (Taiwan): cada grafia de cada fo
 campeões) aponta para um clube.
 
 Nome de exibição: o nome do clube sem o patrocinador (Tatung, Taipower, Hang Yuan, AC Taipei, Tainan City, Taichung
-Rock), na grafia da Wikipédia em inglês. Nenhum nome existe em outro país nem no banco (consulta de 23/12/2026). Os
+Rock), na grafia da Wikipédia em inglês. Nenhum nome existe em outro país nem no banco (consulta de 23/12/2026; o
+Jing-feng, de 24/12/2026). Os
 nomes de patrocinador e de época ficam nos nomes_fonte do clubes.csv.
 
 Identidade (regra D-29 a: troca de nome na mesma cidade é o mesmo clube; a compra ou a transferência da vaga e a
@@ -301,26 +302,42 @@ para a outra (quem fica, quem sobe):
   primeiros de 2013 são os seis que ficam em 2014 (com a Taiwan Sports University no lugar do Taichung City). A RSSSF
   conta a "Taiwan College of Physical Education" à parte da "TSU [formerly Hasus, Kaohsiung Yaoti]" no top-4. Em 2024 o
   time passou a vaga da 2ª divisão ao Taichung Rock (outro clube).
-- Taipei PEC (Taipei Physical Education College; 1983, "Taipei Athletic College" em 1985) = Hun Sing (2008, "team of
-  Taipei Physical Education College") = Tainan County (2009, "Hun Sing were renamed Tainan County") = Taipei PEC asics
-  (2010, "Tainan County were renamed Taipei PEC asics") = Taipei PEC Hung H (2011). A RSSSF conta "Taipei PEC (Tainan
-  County)" como um clube.
-- Ming Chuan University = Jing-feng (1989 a 1993; a RSSSF: "apparently later called Ming Chuan", "renamed Ming Chuan?";
-  em 1994 o Ming Chuan ocupa o lugar do Jing-feng; a confirmar) = Bros (Enterprise de 2008: "team of Ming Chuan
-  University", RSSSF; "Bros: Ming Chuan University football team", Wikipédia).
-- Taipei County (2010) = Taipei County Hanchuang (2009; "Taipei Bros were renamed Taipei County Hanchuang"; ficou na 1ª
-  divisão pela repescagem de 2009 e é o "Taipei County" de 2010): clube à parte do Ming Chuan University (a RSSSF de 2010:
-  o Ming Chuan "readmitted to the league after last entering in 2008", e os dois jogam em 2010). A Wikipédia redireciona
-  "Taipei County Hanchuang FC" para o artigo do Ming Chuan (a confirmar).
-- Tainan City = Taiwan Steel (2019 em diante; "Tainan City TSG"; o artigo: "joined the Taiwan Football Premier League,
-  under the name Tainan City in 2017 ... Taiwan Steel Group acquired the club and renamed it ... in 2019"; a RSSSF:
-  "Taiwan Steel [aka TSG Tainan City; formerly Tainan City]"). O Tainan City de 2012 a 2014 (e dos classificatórios de
-  2015 e 2016) fica o mesmo clube (o mesmo nome e a mesma cidade, sem interrupção; a confirmar: o artigo dá a fundação em
-  2016, e o Tainan City de 2012 ocupa o lugar do Taipei PEC de 2011, que representava o condado de Tainan).
+- Tainan City = Taipei PEC (Taipei Physical Education College; 1983, "Taipei Athletic College" em 1985) = Hun Sing
+  (2008, "team of Taipei Physical Education College") = Tainan County (2009, "Hun Sing were renamed Tainan County") =
+  Taipei PEC asics (2010, "Tainan County were renamed Taipei PEC asics") = Taipei PEC Hung H (2011) = Tainan City (2012
+  em diante) = Taiwan Steel (2019 em diante; "Tainan City TSG"; a RSSSF: "Taiwan Steel [aka TSG Tainan City; formerly
+  Tainan City]"). Um clube só, com o nome de exibição Tainan City (decisão do Guilherme de 24/12/2026): a Wikipédia em
+  chinês liga o "台南市" de 2012 ao 臺北市立體育學院 (o Taipei PEC) e o de 2013 ao 臺北市立大學 (a universidade que
+  absorveu o PEC em 2013), com o mesmo técnico (Lo Chih-tsung, 羅智聰, o campeão de 2020 e 2021); o artigo zh do
+  Taiwan Steel (臺南市台灣鋼鐵足球隊) dá o time de 2017 com base no do 臺北市立大學 e o patrocínio do 鴻鑫, o mesmo do
+  "Hun Sing"/"南縣鴻鑫" de 2008 e do "北體鴻鑫" de 2011; o artigo en: "most of the players came from Tianmu Campus,
+  University of Taipei", e o Taiwan Steel "acquired the club" em 2019 (a compra do clube, não da vaga); o ogol usa o
+  mesmo código (89126) para o Tainan County de 2009 e o Tainan City de 2012 a 2026. Fica contra: o artigo en diz que o
+  clube "was established" para a liga de 2017; a RSSSF conta o "Taipei PEC (Tainan County)" à parte no top-4. A cidade
+  de cada época vai na observação da classificação (explicacoes.CIDADE_EPOCA, D-29 a 1): Taipei (1983 a 2007, e 2010 e
+  2011, como Taipei PEC asics / Hung H, o "北體"), o condado de Tainan (2008 e 2009) e Tainan de 2012 em diante (o
+  condado se juntou à cidade em dezembro de 2010).
+- Jing-feng (1989, 1991 a 1993) é outro clube, separado do Ming Chuan University (decisão do Guilherme de 24/12/2026):
+  a RSSSF tem dúvida ("apparently later called Ming Chuan", "renamed Ming Chuan?"), e a Wikipédia em chinês
+  (銘傳大學足球隊) diz "男子隊成立於1992年": o time masculino do Ming Chuan não existia em 1989, quando o Jing-feng já
+  jogava a 1ª divisão. Nenhuma fonte liga os dois; o nome chinês do Jing-feng não aparece. O Ming Chuan começa em 1994.
+- Ming Chuan University = Bros (Enterprise de 2008: "team of Ming Chuan University", RSSSF; "Bros: Ming Chuan University
+  football team", Wikipédia) = Taipei Bros / Taipei County Hanchuang (2009; "Taipei Bros were renamed Taipei County
+  Hanchuang"; decisão do Guilherme de 24/12/2026): a Wikipédia em chinês liga o "悍創 Bros" de 2008 (sede em Guishan,
+  Taoyuan, o campus do Ming Chuan) e o "北縣悍創" de 2009 ao 銘傳大學足球隊, e a Wikipédia en redireciona "Taipei County
+  Hanchuang FC" para o artigo do Ming Chuan. Fica contra: a RSSSF de 2010 diz que o Ming Chuan foi "readmitted to the
+  league after last entering in 2008", e o ogol dá códigos diferentes ao Taipei Bros de 2009 (32968) e ao Ming Chuan de
+  2011 em diante (67953).
+- Taipei County (2010): o time do condado, outro clube (a Wikipédia em chinês de 2010 dá o "台北縣" com outro técnico,
+  蔡文漳; o do Ming Chuan é 高庸), que joga em 2010 ao lado do Ming Chuan.
 - Hang Yuan = Air Source Development (2013) = Air Source Utilities (2014, 2015/16) = Fujen University (2016/17) = Hang
   Yuen FC (2018 em diante): o artigo, "The club was previously known as Air Source Development ... For the newly revamped
   2017 Taiwan Football Premier League, Air Source Development changed their name to Hang Yuan F.C. and enlisted the help
-  of Fu Jen Catholic University" (航源 é Air Source); a RSSSF: "Hang Yuen FC [formerly Fujen University]".
+  of Fu Jen Catholic University" (航源 é Air Source); a RSSSF: "Hang Yuen FC [formerly Fujen University]". Confirmado em
+  24/12/2026: a Wikipédia em chinês (航源足球隊) diz que desde 2017 o 航源 forma o "航源FC" junto com o time da
+  universidade Fu Jen (o mesmo clube, com outro elenco), e o ogol usa o mesmo código (84158) para o Air Source de 2013 e
+  2014 e o Hang Yuen de 2018 em diante. A nota da RSSSF de 2017 ("Air Source Utilities ceded (or returned) their place
+  to Fujen Catholic University") fica contra, mas a própria RSSSF diz depois "Fujen University were renamed Hang Yuen FC".
 - Taipei Red Lions = FC Taicheng (2018) = Taipei Red Lion (2019, 2020); Taipei Elite = Taipei Flight Skywalkers (2021) =
   Taipei Tianlong / Taipei Dragons (2023): outro clube ("formed in 2021 after the Zhanyi Group took over the license of
   Red Lions ... relaunch the club as a new entity"; a transferência da vaga, D-29 a). A RSSSF diz "Taipei Red Lion were
@@ -345,7 +362,6 @@ para a outra (quem fica, quem sobe):
 - Autores dos gols só de 2005 a 2007, das caixas de jogo da Wikipédia (143 de 319 gols; completos em 2007), muitos nomes em caracteres chineses sem romanização. Nenhuma página da RSSSF tem autores; resolveria o site da CTFA (ctfa.com.tw, os boletins da TFPL) ou o Soccerway.
 - De 1983 a 2004 não há jogos. 1984, 1998, 1999, 2001/02, 2002/03 e 2004 só têm o top-4; 1983, 1986 a 1993, 1995 e 1996 só têm o top-4 e a lista dos participantes, sem pontos. Resolveriam o site de Michael Chen (em chinês, fonte da RSSSF) ou os jornais de Taiwan (United Daily News, China Times).
 - O mando de 2005 a 2013 é a ordem da lista da RSSSF: os jogos eram em sede fixa por rodada, e em 2023 o ogol troca o mando de 24 jogos. Uma fonte de mando e estádio por jogo (os boletins da CTFA) resolveria.
-- Identidades a confirmar: Jing-feng = Ming Chuan (1989 a 1993); o Tainan City de 2012 a 2014 = Taiwan Steel (ou o Taipei PEC renomeado); Taipei County Hanchuang ≠ Ming Chuan; Air Source = Hang Yuan. Resolveriam a Wikipédia em chinês (zh) dos clubes e a CTFA.
 - O ogol não tem 1983 a 2008, 2010 e 2015/16, e em 2013 dá o mesmo código ao Taichung City e aos Taipei City Dragons; em 2010 e 2015/16 só a RSSSF e a Wikipédia conferem.
 
 ## 10. Arquivos e comandos

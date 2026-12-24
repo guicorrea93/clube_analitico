@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 - **Edições:** 43, de 1979/80 a 2025/26; 9 sem jogos.
 - **Jogos:** 8893 (8893 com placar); **gols:** 23084; **gols com autor:** 6637 (29%); **cartões:** 0.
-- **Clubes:** 102; **artilheiros:** 14 edições com artilheiro (15 linhas, com empates).
+- **Clubes:** 101; **artilheiros:** 14 edições com artilheiro (15 linhas, com empates).
 - **Classificação final:** 43 edições; **tabelas publicadas guardadas para conferência:** 956 linhas.
-- **No banco:** ainda não; **último commit do pacote:** c7b491d3.
+- **No banco:** ainda não; **último commit do pacote:** 7cbfc973.
 - **Observação da competição:** a liga nacional de clubes desde 1979/80: a Galatama (semiprofissional, 1979/80 a 1993/94), a Liga Indonesia (1994/95 a 2007), a Indonesia Super League (2008/09 a 2015), o Torabika Soccer Championship de 2016 (não oficial) e a Liga 1/Super League (2017 em diante); a Perserikatan amadora (1951-1994) e a LPI rebelde (2011-2013) não entram
 
 ## 2. Edições, fontes e regras
@@ -32,11 +32,11 @@ cada uma, o trecho da página que é da liga e a janela das datas sem ano.
   ("1979/80": de março de 1979 a maio de 1980; depois de passar por janeiro, março a maio são de 1980).
 ```
 
-**Edições:** 43. Escopo aprovado pelo Guilherme em 23/12/2026 (opção A: de 1979/80 a 2025/26, as 43 edições da lista de campeões da RSSSF, `indochamp.html`): a Galatama (13, de 1979/80 a 1993/94, a liga semiprofissional de clubes), a Liga Indonesia (13, de 1994/95 a 2007), a Indonesia Super League (7, de 2008/09 a 2015), o Torabika Soccer Championship de 2016 (edição não oficial, `oficial` = "não", sem contar título, como a D-53 B do Japão) e a Liga 1, Super League desde 2025/26 (9, de 2017 a 2025/26). 2011/12: vale a ISL (Sriwijaya, como a RSSSF); a LPI (Semen Padang campeão) fica só na observação. Sem campeão: 1997/98 (interrompida em 25/05/1998), 2015 (abandonada) e 2020 (anulada), com a tabela da parada. Campeão e vice: a lista da RSSSF. Títulos (sem 2016): Persib Bandung 5, Persipura Jayapura 4, Mitra Kukar 3, Pelita Jaya 3, Yanita Utama 2, Krama Yudha Tiga Berlian 2, Arema 2, Persebaya Surabaya 2, PSM Makassar 2, Persija Jakarta 2, Persik Kediri 2, Sriwijaya 2, Bali United 2, Warna Agung 1, Arseto 1, Bandung Raya 1, PSIS Semarang 1, Petrokimia Putra 1, Bhayangkara 1.
+**Edições:** 43. Escopo aprovado pelo Guilherme em 23/12/2026 (opção A: de 1979/80 a 2025/26, as 43 edições da lista de campeões da RSSSF, `indochamp.html`): a Galatama (13, de 1979/80 a 1993/94, a liga semiprofissional de clubes), a Liga Indonesia (13, de 1994/95 a 2007), a Indonesia Super League (7, de 2008/09 a 2015), o Torabika Soccer Championship de 2016 (edição não oficial, `oficial` = "não", sem contar título, como a D-53 B do Japão) e a Liga 1, Super League desde 2025/26 (9, de 2017 a 2025/26). 2011/12: vale a ISL (Sriwijaya, como a RSSSF); a LPI (Semen Padang campeão) fica só na observação. Sem campeão: 1997/98 (interrompida em 25/05/1998), 2015 (abandonada) e 2020 (anulada), com a tabela da parada. Campeão e vice: a lista da RSSSF. Títulos (sem 2016): Persib Bandung 5, Persipura Jayapura 4, Mitra Kukar 3, Pelita Jaya 3, Yanita Utama 2, Krama Yudha Tiga Berlian 2, Arema 2, Persebaya Surabaya 2, PSM Makassar 2, Persija Jakarta 2, Persik Kediri 2, Sriwijaya 2, Bali United 2, Warna Agung 1, Arseto 1, Bandung Raya 1, PSIS Semarang 1, Gresik United 1, Bhayangkara 1.
 
 **Fontes:** RSSSF (`data/coleta/idn-1/rsssf/`, pasta `tablesi/`: uma página por temporada, com a tabela e as rodadas com as datas; os autores na Galatama 1990/92, nas fases finais e de 2001 a 2009/10; a página de 1980/82 só com os jogos do Cahaya Kita; 2010/11 e 2011/12 só com a tabela; várias Galatamas só com a tabela final); ogol (competição "liga-indonesia", id 629: jogos em 2008/09, 2009/10 e de 2017 em diante, `data/coleta/idn-1/ogol/` e `data/cache/ogol-idn-1/`); Wikipédia em inglês (artigos das temporadas, com as tabelas dos grupos e, em 1979/80, 2004, de 2008/09 em diante, a matriz de resultados; os artigos dos clubes, em `data/coleta/idn-1/wikipedia/clubes/`, e os da Wikipédia em indonésio para três clubes da Galatama).
 
-**Clubes:** 102, todos da Indonésia. Nome do artigo do clube na Wikipédia em inglês, sem "F.C." e sem o patrocinador ("Persib Bandung", "PSM Makassar", "Arema", "Bali United"); os da Galatama como a RSSSF. Identidade pela regra D-29 a, pelos artigos dos clubes e pelas notas da RSSSF, conferida casando as tabelas da RSSSF com as da Wikipédia pelos números (motivos no `coleta/idn-1/clubes_idn.py`): mudança de cidade, o mesmo clube: Mitra Kukar = NIAC Mitra (Surabaya) = Mitra Surabaya; Mataram Putra = Perkesa '78 = Perkesa Mataram = Mataram Indocement = Indocement Cirebon; Yanita Utama = Jaka Utama; Deltras = Gelora Dewata; Pelita Jaya = Pelita Bakrie = Pelita Solo = Pelita Krakatau Steel = Pelita Bandung Raya; Persijatim = Jakarta FC = Persijatim Solo FC; Badak Lampung = Perseru Serui; Bhayangkara (Surabaya, Bekasi, Jakarta, Bandar Lampung); troca de nome: Bontang = Pupuk Kaltim; Putra Samarinda = Putra Mahakam = Persisam Putra; Arema = Arema Indonesia = Arema Cronus; Persikabo 1973 = PS TNI = PS TIRA = TIRA-Persikabo; outro clube: Sriwijaya ≠ Persijatim, Bali United ≠ Putra Samarinda, Madura United ≠ Pelita Jaya (a compra seguida de nome e fundação novos; a confirmar); Borneo Samarinda; Bhayangkara ≠ Persebaya Surabaya (a ISL de 2014 e 2015 chama o Bhayangkara de "Persebaya"); Persikabo 1973 ≠ Persiram Raja Ampat ≠ Persikabo Bogor; Krama Yudha Tiga Berlian ≠ Yanita Utama; Gresik United ≠ Petrokimia Putra ≠ Persegres Gresik; Persiba Bantul ≠ Persiba Balikpapan.
+**Clubes:** 101, todos da Indonésia. Nome do artigo do clube na Wikipédia em inglês, sem "F.C." e sem o patrocinador ("Persib Bandung", "PSM Makassar", "Arema", "Bali United"); os da Galatama como a RSSSF. Identidade pela regra D-29 a, pelos artigos dos clubes e pelas notas da RSSSF, conferida casando as tabelas da RSSSF com as da Wikipédia pelos números (motivos no `coleta/idn-1/clubes_idn.py`): mudança de cidade, o mesmo clube: Mitra Kukar = NIAC Mitra (Surabaya) = Mitra Surabaya; Mataram Putra = Perkesa '78 = Perkesa Mataram = Mataram Indocement = Indocement Cirebon; Yanita Utama = Jaka Utama; Deltras = Gelora Dewata; Pelita Jaya = Pelita Bakrie = Pelita Solo = Pelita Krakatau Steel = Pelita Bandung Raya; Persijatim = Jakarta FC = Persijatim Solo FC; Badak Lampung = Perseru Serui; Bhayangkara (Surabaya, Bekasi, Jakarta, Bandar Lampung); troca de nome: Bontang = Pupuk Kaltim; Putra Samarinda = Putra Mahakam = Persisam Putra; Arema = Arema Indonesia = Arema Cronus; Persikabo 1973 = PS TNI = PS TIRA = TIRA-Persikabo; outro clube: Sriwijaya ≠ Persijatim, Bali United ≠ Putra Samarinda, Madura United ≠ Pelita Jaya (a compra seguida de nome e fundação novos; conferido em 24/12/2026); Borneo Samarinda; Bhayangkara ≠ Persebaya Surabaya (a ISL de 2014 e 2015 chama o Bhayangkara de "Persebaya"); Persikabo 1973 ≠ Persiram Raja Ampat ≠ Persikabo Bogor; Krama Yudha Tiga Berlian ≠ Yanita Utama; fusão: Gresik United = Petrokimia Putra (a fusão de 2005 com o Persegres continua o Petrokimia, o campeão de 2002: o clube conta a fundação de 1988 e o título; decisão do Guilherme de 24/12/2026) ≠ Persegres Gresik; Persiba Bantul ≠ Persiba Balikpapan.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem o resultado mantido fica de fora (o complemento, "[remaining 35']", entra com o placar final); anulado fica de fora. Temporadas de tabela única: os jogos da RSSSF (o ogol confere; o ogol é a base onde a RSSSF tem menos jogos, 2009/10 e 2019); 2010/11 e 2011/12 com os jogos da matriz da Wikipédia, sem a data. Temporadas em fases: as fases da página da RSSSF (`coleta/idn-1/parte2.py`), com a tabela de confrontos completando as rodadas (1998/99). Correções com prova em `coleta/idn-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, a final, o 3º lugar e as semifinais e depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos (os números somam as tabelas das fases de grupos). Pontos por vitória tirados da tabela (2 até 1993/94, menos 1986/87 e 1987/88, e a fase final de 1993/94; 3 depois). Rebaixado: o marcado na tabela. Artilheiro: o que a RSSSF publica (o de todas as fases, `explicacoes.ARTILHEIRO_RSSSF`; 1982/83, 1993/94 a 1997/98, 1999/00 a 2005, 2007 e 2008/09); nas outras, a soma dos gols com autor quando ao menos 95% dos gols têm autor.
 
@@ -179,7 +179,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1986/87: o empate fora valia 2 pontos e o de casa 1 (RSSSF: "away draws yielded 2 points, home draws 1 point"): os pontos a mais de cada clube são os empates fora (entre parênteses na tabela da RSSSF); a RSSSF observa que os números do Tunas Inti e do NIAC Mitra somam 17 jogos; Arseto: +4 ponto(s) na tabela (RSSSF; punição ou bônus); Mitra Kukar: +1 ponto(s) na tabela (RSSSF; punição ou bônus); Makassar Utama: +2 ponto(s) na tabela (RSSSF; punição ou bônus); Semen Padang: +1 ponto(s) na tabela (RSSSF; punição ou bônus); Warna Agung: +3 ponto(s) na tabela (RSSSF; punição ou bônus)
 - 1987/88: Bandung Raya: -1 ponto(s) na tabela (RSSSF; punição ou bônus)
 - 1990: de 7 de janeiro a 4 de agosto de 1990
-- 1990/92: de 11/11/1990 a fevereiro de 1992; o Krama Yudha Tiga Berlian foi suspenso por três anos em 27/06/1991 e dissolvido em 08/07/1991, depois de 19 jogos (fica na tabela com eles); cinco pares com os dois jogos no mesmo mando na lista da RSSSF (BPD Jateng x Mataram Putra, Bentoel Galatama x Petrokimia Putra, Bontang x Petrokimia Putra, Deltras x Mitra Kukar, Gajah Mungkur Muria Tama x Arseto): um deles deve ter o mando trocado ou ter sido em campo neutro; sem outra fonte, ficam como na RSSSF (a tabela fecha com os jogos); o Barito Putra joga duas vezes em 24/02/1991 (Pelita Jaya 0-0 e Bandung Raya 0-1): uma das datas está errada, sem fonte que diga qual
+- 1990/92: de 11/11/1990 a fevereiro de 1992; o Krama Yudha Tiga Berlian foi suspenso por três anos em 27/06/1991 e dissolvido em 08/07/1991, depois de 19 jogos (fica na tabela com eles); cinco pares com os dois jogos no mesmo mando na lista da RSSSF (BPD Jateng x Mataram Putra, Bentoel Galatama x Gresik United, Bontang x Gresik United, Deltras x Mitra Kukar, Gajah Mungkur Muria Tama x Arseto): um deles deve ter o mando trocado ou ter sido em campo neutro; sem outra fonte, ficam como na RSSSF (a tabela fecha com os jogos); o Barito Putra joga duas vezes em 24/02/1991 (Pelita Jaya 0-0 e Bandung Raya 0-1): uma das datas está errada, sem fonte que diga qual
 - 1992/93: Semen Padang: -2 ponto(s) na tabela (RSSSF; punição ou bônus); Putra Samarinda: -2 ponto(s) na tabela (RSSSF; punição ou bônus)
 - 1993/94: a última Galatama: dois grupos regionais (vitória valia 2 pontos), a fase final em turno único com os dois primeiros de cada (vitória valia 3) e a final; primeira fase, grupo oeste: só a tabela (a RSSSF não tem os jogos); primeira fase, grupo leste: só a tabela (a RSSSF não tem os jogos); Bontang: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus); classificação: campeão e vice pela final, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)
 - 1994/95: primeira Liga Indonesia (a Galatama e a Perserikatan juntas): dois grupos regionais de 17, o "8 Besar" em dois grupos de 4, semifinais e final; os dois Persib x Bandung Raya vêm com o Persib em casa (1-1 em 08/01/1995 e 0-0 em 25/06/1995): sem outra fonte, ficam como na RSSSF; a tabela da Wikipédia dá 1 gol a menos contra o PSIR e 1 a menos a favor do PSIM do que a da RSSSF (que fecha com os jogos, com o PSIM 2-0 PSIR dado, "awarded 2-0"); primeira fase, grupo oeste: 271 dos 272 jogos na RSSSF; Persija Jakarta: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus); PSIR Rembang: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus); classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)
@@ -232,7 +232,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Arseto: 1
 - Bandung Raya: 1
 - PSIS Semarang: 1
-- Petrokimia Putra: 1
+- Gresik United: 1
 - Bhayangkara: 1
 - Sem campeão: 1997/98, 2015, 2020
 
@@ -253,14 +253,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990/92 | Arseto | Bontang |
 | 1992/93 | Arema | Bontang |
 | 1993/94 | Pelita Jaya | Deltras |
-| 1994/95 | Persib Bandung | Petrokimia Putra |
+| 1994/95 | Persib Bandung | Gresik United |
 | 1995/96 | Bandung Raya | PSM Makassar |
 | 1996/97 | Persebaya Surabaya | Bandung Raya |
 | 1997/98 | — | — |
 | 1998/99 | PSIS Semarang | Persebaya Surabaya |
 | 1999/00 | PSM Makassar | Bontang |
 | 2001 | Persija Jakarta | PSM Makassar |
-| 2002 | Petrokimia Putra | Persita Tangerang |
+| 2002 | Gresik United | Persita Tangerang |
 | 2003 | Persik Kediri | PSM Makassar |
 | 2004 | Persebaya Surabaya | PSM Makassar |
 | 2005 | Persipura Jayapura | Persija Jakarta |
@@ -361,7 +361,7 @@ PKT         1-1 Persiba»: o PSM 1-0 Persipura aparece em 08/11 e em 13/12/1998 
 ### Linhas da tabela da RSSSF que não fecham com os jogos (e a prova) (`TABELA_RSSSF`, 11)
 
 - **1979/80:** a lista da RSSSF não diz o mando: os dois Sari Bumi Raya x Jayakarta vêm com o Sari Bumi Raya em casa (0-2 em 28/10/1979 e em 20/01/1980) e outros cinco jogos, com o mando trocado; fica o mando da matriz de resultados da Wikipédia, que bate com a RSSSF nos 169 placares
-- **1990/92:** cinco pares com os dois jogos no mesmo mando na lista da RSSSF (BPD Jateng x Mataram Putra, Bentoel Galatama x Petrokimia Putra, Bontang x Petrokimia Putra, Deltras x Mitra Kukar, Gajah Mungkur Muria Tama x Arseto): um deles deve ter o mando trocado ou ter sido em campo neutro; sem outra fonte, ficam como na RSSSF (a tabela fecha com os jogos); o Barito Putra joga duas vezes em 24/02/1991 (Pelita Jaya 0-0 e Bandung Raya 0-1): uma das datas está errada, sem fonte que diga qual
+- **1990/92:** cinco pares com os dois jogos no mesmo mando na lista da RSSSF (BPD Jateng x Mataram Putra, Bentoel Galatama x Gresik United, Bontang x Gresik United, Deltras x Mitra Kukar, Gajah Mungkur Muria Tama x Arseto): um deles deve ter o mando trocado ou ter sido em campo neutro; sem outra fonte, ficam como na RSSSF (a tabela fecha com os jogos); o Barito Putra joga duas vezes em 24/02/1991 (Pelita Jaya 0-0 e Bandung Raya 0-1): uma das datas está errada, sem fonte que diga qual
 - **1994/95:** os dois Persib x Bandung Raya vêm com o Persib em casa (1-1 em 08/01/1995 e 0-0 em 25/06/1995): sem outra fonte, ficam como na RSSSF; a tabela da Wikipédia dá 1 gol a menos contra o PSIR e 1 a menos a favor do PSIM do que a da RSSSF (que fecha com os jogos, com o PSIM 2-0 PSIR dado, "awarded 2-0")
 - **1998/99:** grupo A: o PSP x Persiraja foi dado ao PSP por 3-0 ("PSP awd Persiraja [awarded 3-0; Persiraja deducted 3 points]"); a tabela da RSSSF (igual à da Wikipédia) conta os gols do 3-0, mas põe o jogo como empate (PSP 1-5-4 e 8 pontos, Persiraja 1-4-5): fica o placar dado, e a classificação é a da tabela; o PSM joga duas vezes em 29/11/1998 (Persipura 2-1 e Persiba 2-1): uma das datas está errada, sem fonte que diga qual
 - **1999/00:** os jogos da RSSSF não fecham a tabela dela em 10 clubes, sempre por 1 gol (a tabela da Wikipédia é igual à da RSSSF): placares errados na lista, que nenhuma fonte acessível corrige (o ogol não tem os jogos, a Wikipédia não tem a matriz); ficam os jogos e a tabela da RSSSF
@@ -417,18 +417,37 @@ nome ou a fundação antiga é o mesmo clube (1):
   PS TNI (2015) = PS TIRA (Bantul, 2018) = TIRA-Persikabo (Bogor, 2019, a fusão com o Persikabo de 1973, que manteve a
   vaga e o clube do PS TIRA) = Persikabo 1973 (2020); Gresik United = Persegres Gresik United (2016-2017); Persepam Madura
   Utama = Persepam Madura United (2013-2014);
+- fusão que continua um clube (regra 4): Gresik United = Petrokimia Putra (Gresik, 20/05/1988; "Petrokimia (Gresik)" em
+  2005, o campeão de 2002): em dezembro de 2005 o Petrokimia "meleburkan diri dengan Persegres Gresik menjadi ... Gresik
+  United" (a id, "PS Petrokimia Putra Gresik"; a liga, ligaindonesia.com de 22/11/2005, "Petrokimia-Persegres Merger",
+  web.archive.org/web/20141204190651/...), e o Gresik United assume a história do Petrokimia: a id "Gresik United FC"
+  diz "founded 20 Mei 1988 sebagai Petrokimia Gresik" e começa a história no Petrokimia, com o título de 2002; a en,
+  "The club was founded as Petrokimia Putra Gresik, which was established on 20 May 1988", conta em Honours "Liga
+  Indonesia Premier Division Champions (1): 2002"; o apelido "Kebo Giras" é o do Petrokimia. A frase "established to
+  replace" os dois e o infobox da en com "2005" ficam como contraponto; a RSSSF conta os dois à parte (decisão do
+  Guilherme de 24/12/2026). O Persegres Gresik continua à parte (o Gresik United não assume a história dele);
 - outro clube (compra de vaga ou de franquia, refundação): Krama Yudha Tiga Berlian ≠ Yanita Utama (RSSSF: "replaced
   champions Yanita Utama, who had been dissolved"); Sriwijaya (Palembang, fundado em 23/10/2004, quando o governo de
-  Sumatra do Sul comprou o Persijatim Solo) ≠ Persijatim (a confirmar: o artigo do Sriwijaya diz "historically founded in
-  1976 as Persijatim"); Bali United (fundado em 14/02/2015, com a compra do Putra Samarinda e a mudança para Gianyar) ≠
-  Putra Samarinda (a confirmar); Madura United (2016, com a compra do Persipasi Bandung Raya e a mudança para Pamekasan:
-  "the current form of the club was established on 10 January 2016") ≠ Pelita Jaya (a confirmar); Borneo Samarinda
+  Sumatra do Sul comprou o Persijatim Solo) ≠ Persijatim (o artigo do Sriwijaya diz "historically founded in 1976 as
+  Persijatim"; conferido em 24/12/2026: a en, "founded on 23 October 2004 ... after the Government of South Sumatra ...
+  bought the debt-ridden Persijatim Solo FC", e a id, "dibeli oleh Pemerintah Provinsi Sumatera Selatan dan diganti
+  namanya": dono novo, cidade nova e fundação nova, regra 2); Bali United (fundado em 14/02/2015, com a compra do Putra
+  Samarinda e a mudança para Gianyar) ≠ Putra Samarinda (conferido em 24/12/2026: a en, "established on 14 February 2015
+  following the acquisition of Putra Samarinda", "sold the club to businessman Pieter Tanuri", e a id, "diambil alih"
+  com a empresa nova PT Bali Bintang Sejahtera: dono, empresa e cidade novos, regra 2); Madura United (2016, com a
+  compra do Persipasi Bandung Raya e a mudança para Pamekasan: "the current form of the club was established on 10
+  January 2016") ≠ Pelita Jaya (conferido em 24/12/2026: a id diz que em 10/01/2016 o dono do Persipasi Bandung Raya
+  "menjual lisensi klubnya" (vendeu a licença do clube) a Achsanul Qosasi: compra de vaga, regra 2; o artigo en conta
+  os 3 títulos da Galatama do Pelita no Madura, a linhagem que o clube reivindica); Borneo Samarinda
   (Pusamania Borneo, 2014, com a vaga comprada do Perseba Bangkalan) ≠ Putra Samarinda; Bhayangkara (a facção que comprou
   o Persikubar em 2010 e jogou a ISL de 2014 e 2015 como "Persebaya"; Bonek FC, Surabaya United, Bhayangkara Surabaya
   United em 2016) ≠ Persebaya Surabaya (o de 1927, reconhecido pela PSSI em 2017); Persikabo 1973 (o PS TNI comprou o
-  Persiram Raja Ampat em 2016) ≠ Persiram Raja Ampat; Persikabo Bogor (o de 1973, até 2007 na 1ª divisão) ≠ Persikabo
-  1973; Gresik United (fundado em 02/12/2005 pela fusão do Petrokimia Putra com o Persegres, "established to replace"
-  os dois) ≠ Petrokimia Putra ≠ Persegres Gresik (a confirmar); Persiba Bantul ≠ Persiba Balikpapan.
+  Persiram Raja Ampat em 2016; conferido em 24/12/2026: a id, "guna mendapatkan lisensi klub sepak bola profesional,
+  klub PS TNI secara resmi mengakuisisi Persiram Raja Ampat" (para ter a licença profissional, o PS TNI, fundado em
+  2015, comprou o Persiram), e a en, "acquired Persiram Raja Ampat ... for a cost of 17 billion rupiah": compra de
+  vaga, regra 2) ≠ Persiram Raja Ampat; Persikabo Bogor (o de 1973, até 2007 na 1ª divisão) ≠ Persikabo
+  1973; Gresik United (a fusão de 2005 do Petrokimia Putra com o Persegres, que continua o Petrokimia) ≠ Persegres
+  Gresik; Persiba Bantul ≠ Persiba Balikpapan.
 ```
 
 ## 8. O que não deu para coletar
@@ -446,7 +465,6 @@ nome ou a fundação antiga é o mesmo clube (1):
 - Liga Indonesia: sem os jogos das primeiras fases de 1993/94, 1995/96, 1996/97 e 1997/98 (só as tabelas dos grupos). Resolveriam a Wikipédia em indonésio ou o arquivo da PT Liga Indonesia.
 - ISL 2010/11 e 2011/12 sem as datas, e 2010/11 com 195 dos 210 jogos: a RSSSF só tem a tabela, o ogol não tem os jogos e os que entraram vêm da matriz da Wikipédia. Resolveriam o transfermarkt ou o worldfootball.
 - 1999/00: 10 clubes com 1 gol de diferença entre os jogos e a tabela da RSSSF (igual à da Wikipédia); os mandos repetidos de 1990/92 e de 1994/95 e as datas duplicadas de 24/02/1991 e 29/11/1998 também precisam de uma terceira fonte (imprensa da época).
-- Identidades a confirmar: Sriwijaya ≠ Persijatim, Bali United ≠ Putra Samarinda, Madura United ≠ Pelita Jaya, Persikabo 1973 ≠ Persiram Raja Ampat e Gresik United ≠ Petrokimia Putra; sem cartões em todas as edições (nenhuma fonte acessível os tem).
 
 ## 10. Arquivos e comandos
 

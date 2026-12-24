@@ -23,7 +23,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Fontes:** RSSSF (`data/coleta/hkg-1/rsssf/`, pasta `tablesh/`: as 98 páginas de temporada que a lista de campeões liga; a tabela, as tabelas de confrontos de 1963/64 e de 1995/96 a 1999/2000 e as rodadas com as datas de 2000/01 em diante; sem autores de gols na liga); ogol (competição "premier-league-hong-kong", id 535, jogos de 2008/09 em diante, menos 2010/11, `data/coleta/hkg-1/ogol/` e `data/cache/ogol-hkg-1/`); Wikipédia em inglês (a lista de campeões; os artigos das temporadas: a tabela, a matriz de resultados de 2008/09 em diante e as caixas de jogo, "football box", com os autores dos gols, o estádio e o público, de 2004/05 em diante, em parte; os artigos dos clubes, em `data/coleta/hkg-1/wikipedia/clubes/`).
 
-**Clubes:** 122. Nome sem o patrocinador, com "(Hong Kong)" quando o nome é genérico ou já é de um clube de outro país (Police, Army, Rangers, Royal Navy, Royal Air Force, Royal Engineers, Eastern, Citizen...). Antes da guerra cada regimento e cada navio é um clube. Identidade pela regra D-29 a (motivos no `coleta/hkg-1/clubes_hkg.py`): Sun Hei = Michelotti = Voicelink = Golden (a ligação com o Michelotti a confirmar); Double Flower = Instant-Dict; Sea Bee = Ernest Borel; Po Chai Pills = Lai Sun; Rangers (Hong Kong) = Buler/Bulova/Biu Chun Rangers (o clube de 1958); Fourway Rangers (Fourway Athletics, 2008/09 a 2011/12) ≠ Rangers; Metro Gallery (Yokohama FC Hong Kong, YFCMD, Dreams Metro Gallery; a compra da vaga do Fourway em 2012) ≠ Fourway Rangers; Hong Kong Pegasus = TSW/Sun Pegasus; Tai Po = Wofoo Tai Po; Southern District = Royal/KC Southern; Resources Capital = Tai Chung; Dreams (Hong Kong) = Biu Chun Glory Sky ≠ Hong Kong Sapling (2011/12); os três times chineses "Xiangxue Pharmaceutical" (2001/02, 2002/03 e 2003/04, 2004/05) são clubes à parte. Os times de clubes da China continental levam o país CHN.
+**Clubes:** 122. Nome sem o patrocinador, com "(Hong Kong)" quando o nome é genérico ou já é de um clube de outro país (Police, Army, Rangers, Royal Navy, Royal Air Force, Royal Engineers, Eastern, Citizen...). Antes da guerra cada regimento e cada navio é um clube. Identidade pela regra D-29 a (motivos no `coleta/hkg-1/clubes_hkg.py`): Sun Hei = Michelotti = Voicelink = Golden (o Michelotti confirmado na Wikipédia zh); Double Flower = Instant-Dict; Sea Bee = Ernest Borel; Po Chai Pills = Lai Sun; Rangers (Hong Kong) = Buler/Bulova/Biu Chun Rangers (o clube de 1958); Fourway Rangers (Fourway Athletics, 2008/09 a 2011/12) ≠ Rangers; Metro Gallery (Yokohama FC Hong Kong, YFCMD, Dreams Metro Gallery; a compra da vaga do Fourway em 2012) ≠ Fourway Rangers; Hong Kong Pegasus = TSW/Sun Pegasus; Tai Po = Wofoo Tai Po; Southern District = Royal/KC Southern; Resources Capital = Tai Chung; Dreams (Hong Kong) = Biu Chun Glory Sky ≠ Hong Kong Sapling (2011/12); os três times chineses "Xiangxue Pharmaceutical" (2001/02, 2002/03 e 2003/04, 2004/05) são clubes à parte. Os times de clubes da China continental levam o país CHN.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogos anulados ficam de fora (2009/10, 2013/14 e 2019/20, os de quem foi excluído ou desistiu); jogo abandonado e jogado de novo: fica o novo. Jogos: a RSSSF; o ogol em 2011/12 (conferido com as caixas de jogo da Wikipédia); a matriz da Wikipédia em 2010/11 (sem a data). Correções com prova em `coleta/hkg-1/explicacoes.py` (placares virados nas tabelas de confrontos de 1997/98 e 1999/2000 e na rodada 7 de 2000/01, que fecham as tabelas da RSSSF). Classificação: a tabela final da RSSSF, com o campeão e o vice da lista em cima; nas temporadas em fases, a final e os grupos (parte2.py). Pontos por vitória tirados da tabela (2 até 1986/87, 3 de 1987/88 em diante; em 1987/88 e 1988/89 o empate decidido nos pênaltis valia 2 pontos ao vencedor, que ficam em `ajuste_pontos`). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
 
@@ -564,9 +564,11 @@ inglês (data/coleta/hkg-1/wikipedia/clubes/, consulta de 23/12/2026) e pelas ta
     mesmo clube (a confirmar: nenhuma fonte diz se é o dos anos 80);
   - Sun Hei = Michelotti (1991/92 e 1992/93) = Voicelink (1993/94) = Golden (1994/95 a 1998/99) = Xiangxue Sun Hei =
     Convoy Sun Hei = Sunray Cave JC Sun Hei (a RSSSF: "Michelotti become Voicelink", "Voicelink become Golden"; o artigo
-    do Sun Hei: "Sun Hei entered the Hong Kong First Division under the name Golden in the 1994–95 season"; a ligação com o
-    Michelotti fica a confirmar: o artigo do Sea Bee diz que o Voicelink usou a vaga do Ernest Borel, o que a RSSSF e a
-    tabela da Wikipédia de 1992/93, com o Ernest Borel e o Voicelink juntos, não confirmam);
+    do Sun Hei: "Sun Hei entered the Hong Kong First Division under the name Golden in the 1994–95 season"). A ligação
+    com o Michelotti foi confirmada em 24/12/2026: a Wikipédia em chinês de 1993/94 diz "依波路宣佈退出甲組 ... 米芝路易名聲控通"
+    (o Ernest Borel saiu da 1ª divisão; o Michelotti passou a se chamar Voicelink), e a de 1994/95, "聲控通易名好易通" (o
+    Voicelink virou Golden). O artigo do Sea Bee, que dá o Voicelink na vaga do Ernest Borel, fica contra as duas fontes
+    (data/cache/ident-hkg-1/);
   - Rangers (Hong Kong) = Uhlsport Rangers = Buler Rangers = Bulova Rangers = Biu Chun Rangers / BC Rangers (de 2012/13
     em diante) = Lee Man Rangers (2016/17) (o artigo: o clube de 1958, com os nomes de cada época; de 2009/10 a 2011/12 o
     Rangers jogou a 2ª divisão como Ongood, Biu Chun e Kam Fung);
@@ -587,13 +589,18 @@ inglês (data/coleta/hkg-1/wikipedia/clubes/, consulta de 23/12/2026) e pelas ta
     Rangers;
   - Metro Gallery (Yokohama FC Hong Kong, 2012/13 e 2013/14; YFCMD, 2014/15; Dreams Metro Gallery, 2015/16): "Yokohama
     F.C. purchased the Hong Kong Football Association membership of the team" (compra da vaga do Fourway Rangers: outro
-    clube; o artigo conta um clube só, a confirmar);
+    clube). Confirmado em 24/12/2026 pela Wikipédia em chinês (騰翱足球會): o Yokohama FC comprou a vaga que sobrou do Biu
+    Chun Rangers e a "借用" (alugou) sem prazo por 400 mil dólares de Hong Kong, com uma empresa nova e o elenco do Sham
+    Shui Po; a vaga do Rangers original voltou ao Rangers;
   - Hong Kong Sapling (2011/12; "dissolved in 2012") ≠ Dreams (Hong Kong) (o Sapling refeito em 2016: refundação);
   - Tuen Mun Progoal (2008/09 e 2009/10; "borrowed the entities of Shek Kip Mei") ≠ Workable ≠ Tuen Mun (2010/11 a
     2012/13, o Tuen Mun SA);
   - os três times chineses com o nome do patrocinador Xiangxue Pharmaceutical (o artigo: "the name of several teams
     from mainland China"): o clube juvenil de Zhaoqing de 2001/02, o time B do Guangzhou de 2002/03 e 2003/04 e o time B
-    do Hunan Shoking de 2004/05; o Xiangxue Eisiti de 2008/09 (o time B do Shenzhen) é outro;
+    do Hunan Shoking de 2004/05; o Xiangxue Eisiti de 2008/09 (o time B do Shenzhen) é outro. Confirmado em 24/12/2026:
+    o artigo descreve os três ("Guangdong Mingfeng, a youth football club from Zhaoqing ... replaced by the reserve team
+    of Guangzhou F.C. ... the reserve team of another Chinese football club Hunan Shoking"), e a Wikipédia em chinês do
+    广东名峰 diz que o clube de Zhaoqing jogou 2001/02 com o nome "香雪制葯";
   - Sunray Cave (2003/04 e 2004/05, o time B do Guangzhou Rizhiquan) ≠ Lanwa (2005/06 a 2007/08, "a direct replacement
     for Sunray Cave", clube de Dongguan) ≠ Sun Hei (que só usou o patrocinador Sunray Cave de 2011/12 a 2013/14);
   - Seiko ≠ Bulova; Eastern (Hong Kong) ≠ Eastern District; South China ≠ South China B (decisão do Guilherme de
@@ -602,8 +609,12 @@ inglês (data/coleta/hkg-1/wikipedia/clubes/, consulta de 23/12/2026) e pelas ta
     Artillery; Little Sai Wan (a RSSSF: "aka R.A.F. Sai Wan") ≠ Royal Air Force (Hong Kong); Army (Hong Kong) (1948/49
     em diante, "all regimental teams combined into Army") ≠ os regimentos.
 - País: os times de clubes da China continental levam o país CHN (Xiangxue Pharmaceutical, Nancheng Real Estate, Lanwa,
-  Sunray Cave, Xiangxue Eisiti e R&F (Hong Kong), o time satélite do Guangzhou, baseado em Guangzhou; a confirmar); os
-  times de seleção (Hong Kong 08, a olímpica; Hong Kong U-23) e os outros, HKG.
+  Sunray Cave, Xiangxue Eisiti e R&F (Hong Kong), o time satélite do Guangzhou, baseado em Guangzhou); os times de
+  seleção (Hong Kong 08, a olímpica; Hong Kong U-23) e os outros, HKG. O R&F foi confirmado em 24/12/2026: o artigo
+  ("based in Guangzhou, China ... a satellite team of Chinese Super League side Guangzhou City") e a Wikipédia em chinês
+  (富力R&F: "唯一一支在港超作賽的香港境外球隊", o único time de fora de Hong Kong na liga, e "中國足球協會旗下球隊", filiado à
+  federação chinesa). Os outros têm a mesma prova nos artigos: Lanwa ("Chinese ... club located in Dongguan"), Nancheng
+  ("founded ... by the Dongguan City Sports Bureau ... as a foreign team"), Xiangxue Eisiti ("a Chinese football team").
 ```
 
 ## 8. O que não deu para coletar
@@ -621,7 +632,7 @@ inglês (data/coleta/hkg-1/wikipedia/clubes/, consulta de 23/12/2026) e pelas ta
 - Faltam os autores dos gols antes de 2004/05 e em parte de 2004/05, 2006/07, 2011/12, 2013/14 e 2023/24. 2016/17, 2024/25 e 2025/26 ficam sem nenhum, porque a Wikipédia não tem caixas de jogo. As súmulas da HKFA (hkfa.com) resolveriam, e trariam os cartões.
 - Cinco tabelas não fecham com os jogos (1995/96, 1996/97, 1997/98, 1998/99 e 2010/11). O Tai Chung x South China de 2009/10 também está em aberto (1-1 ou 0-3). Os relatórios da HKFA ou os jornais da época resolveriam.
 - As datas de três jogos da tabela de confrontos de 1996/97 estão erradas, e 2010/11 está sem datas. As súmulas da HKFA resolveriam.
-- Identidades a confirmar com a HKFA ou com os clubes: Sun Hei = Michelotti = Voicelink; Metro Gallery separado do Fourway Rangers; o Po Chai Pills de 2000/01; os três Xiangxue Pharmaceutical; o país CHN do R&F (Hong Kong).
+- Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Po Chai Pills; Lai Sun.
 
 ## 10. Arquivos e comandos
 

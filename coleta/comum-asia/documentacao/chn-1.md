@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 - **Edições:** 67, de 1951 a 2026; 30 sem jogos.
 - **Jogos:** 6945 (6945 com placar); **gols:** 18577; **gols com autor:** 4950 (27%); **cartões:** 0.
-- **Clubes:** 135; **artilheiros:** 9 edições com artilheiro (12 linhas, com empates).
+- **Clubes:** 134; **artilheiros:** 9 edições com artilheiro (12 linhas, com empates).
 - **Classificação final:** 65 edições; **tabelas publicadas guardadas para conferência:** 1386 linhas.
-- **No banco:** ainda não; **último commit do pacote:** abc0ee78.
+- **No banco:** ainda não; **último commit do pacote:** 99440780.
 - **Observação da competição:** Jia-A League (1994-2003) e Chinese Super League (2004 em diante); de 1951 a 1993 (amador e semiprofissional) na parte 2
 
 ## 2. Edições, fontes e regras
@@ -19,11 +19,11 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 ```
 
-**Edições:** 67, de 1951 a 2026 (escopo aprovado pelo Guilherme em 16/12/2026, opção C, em duas partes). Parte 1: a era profissional, de 1994 a 2026 (Jia-A League até 2003, Chinese Super League de 2004 em diante), pontos corridos em turno e returno (vitória valendo 2 pontos em 1994), 2020 e 2021 (covid) com duas fases. Parte 2: as eras amadora e semiprofissional, de 1951 a 1993 (`historico.py`): torneios em fases de 1951 a 1977 (grupos em cidades-sede, grupo final e grupos de colocação), liga de 1978 em diante, com seleções de região e de província, unidades do exército, institutos de esporte e a seleção B; anos sem campeonato não entram. Campeão: a lista da RSSSF (`chinachamp.html`); vice: a lista de campeões da Wikipédia (1951 a 1986) ou o 2º da classificação. Sem campeão: 1966 e 1976 (não terminados), 1983 (Jogos Nacionais: só os vencedores dos grupos norte e sul) e 2003 (título do Shanghai Shenhua cassado em 2013 por manipulação de resultados). Títulos: Liaoning Whowin 8, Dalian Shide 8, Guangzhou FC 8, Beijing Guoan 7, Bayi 5, Shandong Taishan 5, Shanghai Port 4, Shanghai Shenhua 3, North East China 2, Tianjin Jinmen Tiger 2, Central Sports Institute 1, Beijing Youth B 1, Beijing Sports Institute 1, Yanbian Funde 1, Guangdong Hongyuan 1, China B 1, Shenzhen FC 1, Changchun Yatai 1, Jiangsu FC 1, Wuhan Three Towns 1, Dalian Yingbo 1.
+**Edições:** 67, de 1951 a 2026 (escopo aprovado pelo Guilherme em 16/12/2026, opção C, em duas partes). Parte 1: a era profissional, de 1994 a 2026 (Jia-A League até 2003, Chinese Super League de 2004 em diante), pontos corridos em turno e returno (vitória valendo 2 pontos em 1994), 2020 e 2021 (covid) com duas fases. Parte 2: as eras amadora e semiprofissional, de 1951 a 1993 (`historico.py`): torneios em fases de 1951 a 1977 (grupos em cidades-sede, grupo final e grupos de colocação), liga de 1978 em diante, com seleções de região e de província, unidades do exército, institutos de esporte e a seleção B; anos sem campeonato não entram. Campeão: a lista da RSSSF (`chinachamp.html`); vice: a lista de campeões da Wikipédia (1951 a 1986) ou o 2º da classificação. Sem campeão: 1966 e 1976 (não terminados), 1983 (Jogos Nacionais: só os vencedores dos grupos norte e sul) e 2003 (título do Shanghai Shenhua cassado em 2013 por manipulação de resultados). Títulos: Liaoning Whowin 8, Dalian Shide 8, Guangzhou FC 8, Beijing Guoan 6, Bayi 5, Shandong Taishan 5, Shanghai Port 4, Shanghai Shenhua 3, North East China 2, Tianjin Jinmen Tiger 2, Central Sports Institute 1, Beijing Youth B 1, Beijing Youth 1, Beijing Sports Institute 1, Yanbian Funde 1, Guangdong Hongyuan 1, China B 1, Shenzhen FC 1, Changchun Yatai 1, Jiangsu FC 1, Wuhan Three Towns 1, Dalian Yingbo 1.
 
 **Fontes:** ogol (competição "china-super-league", id 117: jogos de todas as temporadas menos 2002 e 2003; 1998 e 1999 sem as datas; `data/coleta/chn-1/ogol/` e `data/cache/ogol-chn-1/`); RSSSF (`data/coleta/chn-1/rsssf/`, pasta `tablesc/`: uma página por temporada de 1990 a 2025, com a tabela e, menos em 2011 e 2025, os jogos, com os autores dos gols de 2001 a 2010; `chinahist.html`, as tabelas de 1951 a 1989, com poucos jogos); Wikipédia em inglês (lista de campeões, artigos das temporadas com a tabela e, em várias, a matriz de resultados, e os artigos dos clubes, em `data/coleta/chn-1/wikipedia/`).
 
-**Clubes:** 135, todos da China. Nome atual (ou o último), na grafia da Wikipédia em inglês; de 1951 a 1993, os times sem clube herdeiro com o nome da RSSSF (as seleções de província, as unidades do exército, os institutos, os times B e de juventude). O time de antes de 1994 só é o clube de hoje quando o artigo dele tem o nome naquela época (Liaoning, Tianjin, Shandong, Hubei, Jilin, Sichuan, Guangdong, Guangzhou, Dalian, Jiangsu, Shanghai, Beijing, August 1st/Army = Bayi). Homônimos com a cidade: Air Force de Beijing e Navy de Beijing. Os nomes de patrocínio mudam quase todo ano; a identidade segue a regra D-29 a, pelos artigos dos clubes e pelo código do clube no ogol (motivos no `coleta/chn-1/clubes_chn.py`): mudança de cidade é o mesmo clube (Beijing Chengfeng = Shanghai Pudong/International = Xi'an e Shaanxi Chanba = Guizhou e Beijing Renhe; Guangzhou City = Shenyang Ginde = Changsha Ginde = Guangzhou R&F; Chongqing Liangjiang Athletic = Wuhan Qianwei = Chongqing Lifan...); separados: Dalian Shide ≠ Dalian Professional ≠ Dalian Yingbo, Guangzhou FC ≠ Guangzhou City ≠ Guangzhou Matsunichi, Qingdao Hainiu ≠ Qingdao FC ≠ Qingdao West Coast.
+**Clubes:** 134, todos da China. Nome atual (ou o último), na grafia da Wikipédia em inglês; de 1951 a 1993, os times sem clube herdeiro com o nome da RSSSF (as seleções de província, as unidades do exército, os institutos, os times B e de juventude). O time de antes de 1994 só é o clube de hoje quando o artigo dele tem o nome naquela época (Liaoning, Tianjin, Shandong, Hubei, Jilin, Sichuan, Guangdong, Guangzhou, Dalian, Jiangsu, Shanghai, Beijing, Henan, August 1st/Army = Bayi); o Beijing Youth (campeão de 1963) é outro clube, à parte do Beijing Guoan (decisões do Guilherme de 24/12/2026). Homônimos com a cidade: Air Force de Beijing e Navy de Beijing. Os nomes de patrocínio mudam quase todo ano; a identidade segue a regra D-29 a, pelos artigos dos clubes e pelo código do clube no ogol (motivos no `coleta/chn-1/clubes_chn.py`): mudança de cidade é o mesmo clube (Beijing Chengfeng = Shanghai Pudong/International = Xi'an e Shaanxi Chanba = Guizhou e Beijing Renhe; Guangzhou City = Shenyang Ginde = Changsha Ginde = Guangzhou R&F; Chongqing Liangjiang Athletic = Wuhan Qianwei = Chongqing Lifan...); separados: Dalian Shide ≠ Dalian Professional ≠ Dalian Yingbo, Guangzhou FC ≠ Guangzhou City ≠ Guangzhou Matsunichi, Qingdao Hainiu ≠ Qingdao FC ≠ Qingdao West Coast.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado e o de campo na observação (2008: o Wuhan Guanggu, excluído, com todos os jogos dados por 0-3; os que não foram jogados ficam sem data); jogo abandonado sem placar dado fica de fora. Jogos: do ogol, com a RSSSF completando os que faltam; 2002 e 2003 (o ogol não tem) e 2020 e 2021 (o ogol não separa as fases) pela RSSSF; o ogol e a RSSSF são casados pelo par e pela data mais perto; onde a RSSSF e a matriz da Wikipédia dão o mesmo placar e o ogol outro, fica o das duas; onde o ogol discorda de uma delas só, fica o placar que fecha a tabela da RSSSF; a data da RSSSF entra quando a do ogol é a do dia seguinte, falta (1998 e 1999, com o mesmo placar) ou põe um clube em dois jogos no dia; os autores e o público da RSSSF entram também nos jogos do ogol (mesmo placar). Correções com prova em `coleta/chn-1/explicacoes.py`: mando, data e placar do ogol contra duas fontes (RSSSF, transfermarkt, Soccerway; revisão de 16/12/2026). Hora: a de Pequim, passada da hora de Brasília do ogol (com o horário de verão); vazia de 1994 a 1999, em 2005 e onde o ogol tem a hora padrão. Classificação: a tabela final da RSSSF (a da Wikipédia em 2026, com as punições do início da temporada), com o campeão em cima; 2020 pelas disputas de colocação; 2021 pelas tabelas da segunda fase; empatados pelo confronto direto (2014). Rebaixado: o marcado na tabela ("Relegated", "Demoted"; 2026 pela Wikipédia) e as quedas que a tabela final não marca (2000, 2003, 2021); quem caiu em campo e ficou na liga fica sem a marca, com a nota (D-18 d). Na observação de cada linha: o motivo das punições, as saídas da liga (desfeito, fundido, excluído), os resultados cassados pela CFA em 2013 (D-157 A) e a cidade de cada época (D-29 a 1). Artilheiro: a lista publicada onde duas fontes se conferem e a soma erra (2001, 2002, 2005, 2009; D-75 A); nas outras, a soma dos gols com autor quando ao menos 95% dos gols têm autor.
 
@@ -203,7 +203,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Liaoning Whowin: 8
 - Dalian Shide: 8
 - Guangzhou FC: 8
-- Beijing Guoan: 7
+- Beijing Guoan: 6
 - Bayi: 5
 - Shandong Taishan: 5
 - Shanghai Port: 4
@@ -212,6 +212,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Tianjin Jinmen Tiger: 2
 - Central Sports Institute: 1
 - Beijing Youth B: 1
+- Beijing Youth: 1
 - Beijing Sports Institute: 1
 - Yanbian Funde: 1
 - Guangdong Hongyuan: 1
@@ -237,7 +238,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960 | Tianjin Jinmen Tiger | Liaoning Whowin |
 | 1961 | Shanghai Shenhua | Bayi |
 | 1962 | Shanghai Shenhua | Bayi |
-| 1963 | Beijing Guoan | Liaoning Whowin |
+| 1963 | Beijing Youth | Liaoning Whowin |
 | 1964 | Beijing Sports Institute | Shanghai Shenhua |
 | 1965 | Yanbian Funde | Bayi |
 | 1966 | — | — |
@@ -407,7 +408,7 @@ cada um) e pelo código do clube no ogol (o mesmo código passa por todos os nom
   2025); Shanghai Port = Shanghai East Asia = SIPG; Shandong Taishan = Jinan Taishan = Shandong Luneng; Tianjin Jinmen
   Tiger = Tianjin FC/Samsung/Lifei = Tianjin TEDA; Shenzhen FC = Feiyada = Ping'an = Jianlibao = Kingway = Shangqingyin
   = Xiangxue = Ruby (desfeito em 2024); Zhejiang FC = Zhejiang Greentown/Lucheng = Hangzhou Greentown; Henan FC =
-  Henan Construction/Jianye/Siwu = Henan Songshan Longmen; Jiangsu FC = Jiangsu Maint = Sainty = Suning (desfeito em
+  Henan (a seleção da província, 1973 a 1990) = Henan Construction/Jianye/Siwu = Henan Songshan Longmen; Jiangsu FC = Jiangsu Maint = Sainty = Suning (desfeito em
   2021); Sichuan First City = Sichuan Quanxing = Dahe = Guancheng; Wuhan Optics Valley = Wuhan Yaqi/Hongtao K/
   Hongjinlong/Huanghelou/Guanggu; Wuhan Yangtze River = Wuhan Zall = Wuhan FC; Qingdao Hainiu = Etsong Hainiu =
   Qingdao Beer/Hademen/Beilaite/Zhongneng/Jonoon; Cangzhou Mighty Lions = Shijiazhuang Yongchang/Ever Bright; Tianjin
@@ -437,7 +438,6 @@ cada um) e pelo código do clube no ogol (o mesmo código passa por todos os nom
 ## 9. Pendências e próximos passos
 
 - De 1951 a 1992 quase sem jogos (a RSSSF só tem as tabelas; finais, desempates e jogos de colocação em 1953, 1955 e 1956; 1993 quase todos); classificação parcial em 1953 (só o pódio da Wikipédia), 1961 (só o grupo final), 1963 (sem o 11º e o 12º); 1976 e 1983 sem classificação. Fonte que resolveria: o arquivo da CFA ou o Zhongguo Zuqiu Yundongshi (citado pela RSSSF).
-- Identidade a confirmar (1951-1993): o Beijing Youth de 1961 a 1963 como o Beijing (Guoan); o Shanghai como o Shanghai Shenhua; Henan e Hebei (seleções de província) separados do Henan FC e do Hebei FC.
 - Sem 3ª fonte: o Chongqing x Shandong de 1999 (0-0 no ogol, 0-1 na RSSSF, sem data); o artilheiro de 2002 só com o Li Jinyu (o Tiago tem 16 na en e 11 na zh).
 - 2020: a classificação sai das disputas de colocação (a RSSSF não dá a tabela final).
 - Autores dos gols só de 2001 a 2010 (a RSSSF de 1994 a 2000 e de 2011 em diante não tem); sem cartões e estádio. Fonte que resolveria: o site da CSL (csl-china.com), o sina.com.cn ou o FBref.

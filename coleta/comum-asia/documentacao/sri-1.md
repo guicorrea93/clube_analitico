@@ -350,6 +350,7 @@ Uso: clube(nome, temporada) -> nome de exibição ou None; CLUBES[exibição] = 
 - Jogos parciais e tabelas parciais em 1996, 1998/99, 2000/01, 2001/02, 2002 e 2003; 8 jogos de 2005/06 só com o vencedor ou o empate. O arquivo do Daily News e do Sunday Times do Sri Lanka resolveria.
 - 2011/12: os jogos do ogol não fecham a tabela da RSSSF em 4 clubes (Navy, Don Bosco, Air Force, New Young's). Um placar de New Young's x Air Force e um de Navy x Don Bosco a confirmar na imprensa local.
 - Autores de gol só em 140 gols (as finais e o mata-mata na RSSSF; 2021 pelas caixas da Wikipédia); faltam o York SC de 1996 (Kandy ou Colombo) e a cidade do Sunny Mount e do Serendib.
+- Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "York" de 1996 = York SC (Kandy); Sunny Mount SC (1985, 1988, 1989) e Serendib SC (1985): cidade; Navy, Don Bosco, Air Force, New Young's (2011/12).
 
 ## 10. Arquivos e comandos
 

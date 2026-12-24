@@ -23,7 +23,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Fontes:** RSSSF (`data/coleta/oma-1/rsssf/`, pasta `tableso/`: 36 páginas de temporada, com a tabela; os jogos com a data de 1998/99 em diante, 4 rodadas em 1996/97; os autores em 1998/99, 1999/00, 2001/02 e em parte de 2003/04, 2004/05 e 2008/09); ogol (competição "liga-oma", id 3360; jogos de 2016/17 em diante, `data/coleta/oma-1/ogol/` e `data/cache/ogol-oma-1/`); Wikipédia em inglês (artigos das temporadas, com a tabela e, de 2003/04 a 2016/17 e em 2024/25, a matriz de resultados; os artigos dos clubes, em `data/coleta/oma-1/wikipedia/`); Sportytrader e Sportradar (dois jogos de 2025/26, `explicacoes.JOGO_CORRIGE`).
 
-**Clubes:** 40, todos de Omã. Nome na grafia da Wikipédia em inglês, sem "SC"/"Club", com a cidade quando o nome é também de um clube de outro país (Al-Nasr de Salalah, Al-Ittihad de Salalah, Al-Oruba de Sur, Al-Wahda de Sur, Al-Shabab de Barka, Al-Nahda de Buraimi, Al-Salam de Sohar, Al-Shorta de Muscat, Al-Bashaer de Omã). Identidade pela regra D-29 a (motivos no `coleta/oma-1/clubes_oma.py`): Salalah = Al-Hilal (renomeado em 2010; a nota da RSSSF de 2010/11, "Al-Itihad were renamed Salalah", está errada) e o Al-Ittihad de Salalah é outro clube; Muscat = Rowi/Ruwi (fusão com o Al-Bustan no meio de 2003/04; o Muscat fica com a história do Ruwi); Ahli Sidab = Al-Ahli (fusão com o Sidab em 2004; fica com o título de 1981/82); Nizwa = o "Nazwa" de 2002/03 (fusão com o Barkat Al-Moz); Al-Nahda de Buraimi (fusão de 2003 do Buraimi com o Mehdha) separado do Buraimi; a confirmar: Muscat = Rowi, Ahli Sidab = Al-Ahli, Nizwa = Nazwa.
+**Clubes:** 40, todos de Omã. Nome na grafia da Wikipédia em inglês, sem "SC"/"Club", com a cidade quando o nome é também de um clube de outro país (Al-Nasr de Salalah, Al-Ittihad de Salalah, Al-Oruba de Sur, Al-Wahda de Sur, Al-Shabab de Barka, Al-Nahda de Buraimi, Al-Salam de Sohar, Al-Shorta de Muscat, Al-Bashaer de Omã). Identidade pela regra D-29 a (motivos no `coleta/oma-1/clubes_oma.py`): Salalah = Al-Hilal (renomeado em 2010; a nota da RSSSF de 2010/11, "Al-Itihad were renamed Salalah", está errada) e o Al-Ittihad de Salalah é outro clube; Muscat = Rowi/Ruwi (fusão com o Al-Bustan no meio de 2003/04; o Muscat fica com a história do Ruwi); Ahli Sidab = Al-Ahli (fusão com o Sidab em 2004; fica com o título de 1981/82); Nizwa = o "Nazwa" de 2002/03 (fusão com o Barkat Al-Moz); Al-Nahda de Buraimi (fusão de 2003 do Buraimi com o Mehdha) separado do Buraimi; confirmados em 24/12: Muscat = Rowi, Ahli Sidab = Al-Ahli, Nizwa = Nazwa.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem placar dado fica de fora ("abd" com a "[replay]" depois, 2014/15). Jogos: a RSSSF (as rodadas, com a data); o ogol em 2025/26 e para conferir; a matriz da Wikipédia em 2010/11 e 2011/12 (sem jogos na RSSSF nem no ogol), sem a data. O mando dos pares que a lista da RSSSF dá com o mesmo clube na frente: pela matriz da Wikipédia ou pelo ogol, quando eles têm o jogo. Os desempates (1994/95, 2011/12, 2012/13 do título; 1998/99 do 2º lugar) e a decisão de 1975/76 em fases próprias. Correções com prova em `coleta/oma-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; 1985/86 em fases (`parte2.py`, só as tabelas). Pontos por vitória tirados da tabela (2 até 1991/92, 3 desde 1994/95). Rebaixado: o marcado na tabela (e o excluído, Dhofar 2023/24). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
 
@@ -320,10 +320,17 @@ das páginas da RSSSF e pela lista de campeões da RSSSF (rsssf/omanchamp.html):
   to form Muscat during the season", o mesmo time na tabela, "Muscat (formerly Rowi)"; a Wikipédia dá ao Muscat os
   títulos do Ruwi de 1977/78 e 2002/03; a lista da RSSSF conta os dois à parte: "does not include titles of Rowi").
   O Al-Bustan fica separado. Ahli Sidab = Al-Ahli (Muscat) (fusão do Al-Ahli com o Sidab em 18/04/2004; a Wikipédia dá
-  ao Ahli Sidab o título do Al-Ahli de 1981/82 e o vice de 1983/84); o Sidab (Sedab, Sadab) fica separado. A
-  confirmar com o Guilherme (a RSSSF conta à parte);
+  ao Ahli Sidab o título do Al-Ahli de 1981/82 e o vice de 1983/84); o Sidab (Sedab, Sadab) fica separado. A RSSSF
+  conta à parte. Confirmado em 24/12/2026 que os novos ficaram com a história: o jornal Al-Jazirah (27/08/2006,
+  "فريق مسقط العماني في سطور") diz que o Muscat nasceu em 15/02/2004 da fusão do Rowi com o Bustan e põe nas
+  conquistas dele a liga de 1977 e a de 2002 (as do Rowi); a página do Ahli Sidab no site da federação (ofa.om,
+  clubs.aspx?id=26, cópia do Archive de 01/06/2023) fala das conquistas "antes e depois da fusão" e lista as Copas do
+  Sultão de 1972, 1982, 1983, 1984 e 1988 (as do Al-Ahli);
 - fusão em que o nome fica: Nizwa (2002/03: "Nazwa are a merger of Nazwa and Barkat Al-Moz") = o Nizwa de 2020/21
-  (o mesmo artigo da Wikipédia); a confirmar;
+  (o mesmo artigo da Wikipédia). Confirmado em 24/12/2026: o Nizwa Club é de 1970 (RSSSF, tableso/omanfound.html); o
+  jornal Oman Daily (omandaily.om, artigos 1207361 e 1217465, lidos pela busca: o site não abre daqui) diz que o
+  Nizwa de hoje é a fusão de 2002 com o Barkat Al-Moz, ainda em vigor (sócios pedem desfazê-la); o Barkat Al-Moz
+  nunca jogou a 1ª divisão;
 - clube novo de fusão: Al-Nahda de Buraimi (2003: "amalgamation of Buraimi and Mehdha"; a lista da RSSSF diz "Al-Nahda
   (Nizwa)", mas o clube é de Al-Buraimi, como a Wikipédia e a nota da RSSSF de 2003/04): o Buraimi (1995/96 e 1997/98)
   fica separado; Al-Salam de Sohar (2002: "merger of Shenas and Lowa");
@@ -349,7 +356,7 @@ das páginas da RSSSF e pela lista de campeões da RSSSF (rsssf/omanchamp.html):
 - 2010/11: os jogos vêm só da matriz da Wikipédia, que não fecha a tabela da RSSSF em 3 clubes (Al-Oruba de Sur, Ahli Sidab, Al-Tali'aa). Uma terceira fonte com os jogos (goalzz/soccerway arquivados) resolveria.
 - De 1998/99 a 2002/03 ficam 32 pares com o mesmo mando nos dois jogos (19 em 2002/03), e não há matriz nem ogol nessas temporadas. 2001/02 tem só 58 dos 90 jogos e a tabela final só dos 3 primeiros. Faltaria uma fonte da época (jornais omanenses, Times of Oman).
 - As 15 temporadas sem página na RSSSF (1975/76 a 1982/83, 1984/85, 1986/87, 1988/89 a 1990/91, 1992/93 e 1993/94) têm só o campeão. As tabelas de 1987/88, 1991/92, 1995/96 e 1997/98 não têm jogos, e a de 1997/98 tem erro na linha do Al-Oruba. Faltaria o arquivo da Oman Football Association.
-- A confirmar com o Guilherme: Muscat = Rowi, Ahli Sidab = Al-Ahli e Nizwa = Nazwa (fusões que o projeto trata como continuidade, mas que a RSSSF conta à parte). Falta ainda a cidade do Al-Bashaer.
+- Falta a cidade do Al-Bashaer. (Muscat = Rowi, Ahli Sidab = Al-Ahli e Nizwa = Nazwa confirmados em 24/12: jornal Al-Jazirah de 2006, site da federação e Oman Daily; docstring do clubes_oma.py.)
 
 ## 10. Arquivos e comandos
 

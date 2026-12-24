@@ -23,7 +23,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Fontes:** RSSSF (`data/coleta/nep-1/rsssf/`, pasta `tablesn/`: a lista de campeões, as páginas de temporada que ela liga e a lista de datas de fundação dos clubes, `nepalfound.html`); a temporada de cada página vem do rótulo da lista ("Nepal 2003/04" é a liga de 2003; "Nepal 1996/97" é a de 1997; ver `ler_rsssf.ARQUIVO`); ogol (competição "liga-nepal", id 2036: jogos só de 2018/19 em diante, com os rótulos deslocados, "2017/18" = 2018/19; `fontes.OGOL_EDICAO`; `data/coleta/nep-1/ogol/` e `data/cache/ogol-nep-1/`); Wikipédia em inglês (o artigo da liga, com a lista de campeões e os artilheiros; os artigos das temporadas, com a tabela, de 2005/06, 2010, 2011, 2012/13, 2013/14, 2018/19, 2019/20, 2021/22 e 2023, e a matriz de resultados de 2021/22 e 2023; os artigos dos clubes em `data/coleta/nep-1/wikipedia/clubes/`).
 
-**Clubes:** 34, todos do Nepal (país novo: NEP). Nome atual sem o patrocínio (Yeti, Iceberg, Mahindra, Nabil, NIB, Samsung, Kathmandu Mall). Identidade pela regra D-29 a (motivos no `coleta/nep-1/clubes_nep.py`): Nepal Police Club = Mahendra Police Club = "Police Force" (1955/56 e 1956/57; a confirmar: a RSSSF conta à parte, a Wikipédia junta, e o clube fica com 5 títulos); Tribhuvan Army Club = Nepal Army Club = "Army XI" (1957/58; "founded as Army XI Club", lista de fundação da RSSSF; a confirmar); Sankata Club = Sankata Boys (Sports) Club = Sankata Kathmandu Mall; APF FC = Nepal Armed Police Force = Gyanendra APF Team; Himalayan Sherpa Club = Yeti Himalayan Sherpa; Madhyapur Youth Association = Iceberg MYA; Bansbari Club = Mahindra Bansbari; FC Khumaltar = Khumaltar Youth Club; Naxal Yuwa Mandal = Naxal Youth Alliance. À parte: o Annapurna Club (campeão de 1977 e 1982) do Ranipokhari; o Friends Union (1967/68) do Friends Club (de 1972); o Brigade Boys Club do Boys Sports Club.
+**Clubes:** 34, todos do Nepal (país novo: NEP). Nome atual sem o patrocínio (Yeti, Iceberg, Mahindra, Nabil, NIB, Samsung, Kathmandu Mall). Identidade pela regra D-29 a (motivos no `coleta/nep-1/clubes_nep.py`): Nepal Police Club = Mahendra Police Club = "Police Force" (1955/56 e 1956/57; a confirmar: a RSSSF conta à parte, a Wikipédia junta, e o clube fica com 5 títulos); Tribhuvan Army Club = Nepal Army Club = "Army XI" (1957/58; "founded as Army XI Club", lista de fundação da RSSSF); Sankata Club = Sankata Boys (Sports) Club = Sankata Kathmandu Mall; APF FC = Nepal Armed Police Force = Gyanendra APF Team; Himalayan Sherpa Club = Yeti Himalayan Sherpa; Madhyapur Youth Association = Iceberg MYA; Bansbari Club = Mahindra Bansbari; FC Khumaltar = Khumaltar Youth Club; Naxal Yuwa Mandal = Naxal Youth Alliance. À parte: o Annapurna Club (campeão de 1977 e 1982) do Ranipokhari; o Friends Union (1967/68) do Friends Club (de 1972); o Brigade Boys Club do Boys Sports Club.
 
 **Regras:** placar oficial; o jogo dado de 2023 com o placar de campo (decisão do Guilherme); o jogo interrompido e completado no dia seguinte (2010, Friends Club x New Road Team) entra uma vez, com o placar final; jogos abandonados e jogados de novo ("abd") fora, na observação. Jogos: a RSSSF, com a data (em 2000 só o intervalo de cada rodada; os jogos ficam sem a data). O mando: o da lista da RSSSF (a liga é jogada no Dasharath, e a lista às vezes põe o mesmo clube na frente nos dois jogos do par). Classificação: a tabela final da RSSSF, com o campeão em cima; nas edições em fases, a Super League e depois os outros pela primeira fase. Pontos por vitória: 3 em todas as edições com a tabela (a de 1981/82 não diz). Artilheiro: o publicado (a lista "Topscorers" da RSSSF de 2000 a 2005/06; a lista de campeões da Wikipédia depois).
 
@@ -286,7 +286,9 @@ Os casos (decisões do agente pela D-29 a):
 - Tribhuvan Army Club = Nepal Army Club (2011 a 2019/20) = "Army XI" (1957/58): "Nepal Army Club (Kathmandu) [founded as
   Army XI Club; later called Tribhuvan Army Club]", 1951 (lista de fundação); "[*] Nepal Army Club reverted to their former
   name Tribhuvan Army Club" (RSSSF 2021/22); a Wikipédia liga o "Army XI" ao artigo do Nepal Army F.C. A lista de campeões
-  da RSSSF conta o Army XI à parte (1): a confirmar. "Tribhuwan Army Club" (2006/07) é grafia.
+  da RSSSF conta o Army XI à parte (1), mas só lista o nome da época. Confirmado em 24/12/2026: a lista de fundação diz
+  com todas as letras que o Nepal Army Club foi "founded as Army XI Club" (troca de nome, D-29 a 3). "Tribhuwan Army
+  Club" (2006/07) é grafia.
 - Sankata Club = Sankata Boys Sports Club = Sankata Boys Club (os títulos de 1980, 1983 e 1985) = SBSC Sankata (1985) =
   Sankata Kathmandu Mall Club (2010, "[*2] Sankata Boys Sports Club were renamed Sankata Kathmandu Mall Club") = "Sankata
   Badge SC" (2000, a tabela; nos jogos, "Sankata"); hoje Sankata FC (Wikipédia).
@@ -317,8 +319,9 @@ Os casos (decisões do agente pela D-29 a):
 - Brigade Boys Club ≠ Boys Sports Club: a lista de fundação diz "Brigade Boys Club (Lalitpur) [founded as Boys Sport
   Club]", de 1987, mas o Boys Sports Club (Kathmandu, 1979) jogou a A-Division de 1985 a 2003 enquanto o Brigade Boys
   jogava a B-Division (2000: 3º da B, com o Boys Sports na A): são dois clubes.
-- Boudha FC: o de 2005/06 e o de 2011 a 2012/13 são o mesmo (o mesmo nome, de Kathmandu); a lista de fundação dá 2011, a
-  confirmar.
+- Boudha FC: o de 2005/06 e o de 2011 a 2012/13 são o mesmo (o mesmo nome, de Kathmandu). A lista de fundação dá 2011,
+  mas o clube já existia: confirmado em 24/12/2026 pelo The Himalayan Times de 14/12/2008 ("Boudha FC promoted": "Boudha
+  Football Club got promoted to the upper Division", "Boudha are back into the top flight after three years").
 - FC Khumaltar = Khumaltar Youth Club (2023; "known until 2023 as Khumaltar Youth Club", Wikipédia).
 - Os excluídos de 2018/19 sem jogos (Far Western, Jagadamba Lumbini, Jhapa XI, Morang FC) ficam fora do pacote.
 Nome de exibição: o nome atual sem o patrocínio, com o "Club" ou o "FC" quando faz parte do nome ("Three Star Club",
@@ -339,10 +342,10 @@ Uso: clube(nome, temporada) -> nome de exibição ou None; CLUBES[exibição] = 
 ## 9. Pendências e próximos passos
 
 - As 29 edições de 1954/55 a 1998 sem tabela (só o campeão) e as tabelas de 1981/82 (só o pódio) e 1985 (só os 4 primeiros): os arquivos da ANFA ou dos jornais nepaleses (The Rising Nepal, Gorkhapatra, Kathmandu Post) resolveriam.
-- Identidade a confirmar: a "Police Force" de 1955/56 e 1956/57 e o "Army XI" de 1957/58 entram como Nepal Police Club e Tribhuvan Army Club (a Wikipédia junta, a RSSSF conta à parte). O Annapurna Club fica separado do Ranipokhari (a Wikipédia cita uma fusão sem fonte). O site da ANFA ou a história dos clubes resolveria.
 - 1997: a tabela da RSSSF não fecha nos pontos do Three Star (24 com 8-3-0) e do Friends Club (15 com 7-1-3), e a causa não é conhecida. Os jogos de 1997 (ou outra fonte da tabela) resolveriam.
 - 2000: os jogos estão sem a data (a RSSSF dá só o intervalo de cada rodada), e 7 jogos têm os autores incompletos. Faltam os autores de 2005/06 a 2023 (menos o 8-9 de 2006): o goalnepal.com ou as caixas de jogo da Wikipédia resolveriam.
 - 2023: o caso Jawalakhel x Three Star (3-0 dado em 2025, revogado pelo Tribunal de Patan em 25/02/2026) foi mandado julgar de novo pela ANFA. Se sair decisão nova, rever o placar e a tabela (explicacoes.CAMPO).
+- Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "Police Force" (1955/56, 1956/57) = Nepal Police Club (Mahendra Police Club); Annapurna Club (títulos de 1977 e 1982) x Ranipokhari Corner Team.
 
 ## 10. Arquivos e comandos
 

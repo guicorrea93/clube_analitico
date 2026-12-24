@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 694 (694 com placar); **gols:** 2804; **gols com autor:** 5 (0%); **cartões:** 0.
 - **Clubes:** 21; **artilheiros:** 8 edições com artilheiro (8 linhas, com empates).
 - **Classificação final:** 8 edições; **tabelas publicadas guardadas para conferência:** 81 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 8b6bf073.
+- **No banco:** ainda não; **último commit do pacote:** 7f4ab02c.
 - **Observação da competição:** Philippines Football League (PFL), a liga nacional profissional, desde 2017 (8 edições até 2025/26; 2021 não houve); a UFL (liga de Manila, 2009/10 a 2016), a lista antiga de campeões nacionais (1911 a 2014/15) e as copas não entram
 
 ## 2. Edições, fontes e regras
@@ -23,7 +23,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Fontes:** RSSSF (`data/coleta/phi-1/rsssf/`, pasta `tablesp/`: uma página por temporada, `phil2017.html` a `phil2026.html`; a de 2022/23 é a `phil2022.html`, a de 2024/25 a `phil2025.html` e a de 2025/26 a `phil2026.html`); ogol (competição "Liga Filipina", que junta a UFL e a PFL; edições "2023" = 2022/23 e "2026" = 2025/26; jogos de 2018, 2019, 2020, 2024, 2024/25, 2025/26 e só o mata-mata de 2017; a de 2022/23 vazia; `data/coleta/phi-1/ogol/` e `data/cache/ogol-phi-1/`); Wikipédia em inglês (os artigos da liga, das temporadas, com a matriz de resultados e a tabela, às vezes num modelo à parte, e dos clubes, em `data/coleta/phi-1/wikipedia/`). A ESPN não tem a liga.
 
-**Clubes:** 21, todos novos no banco, com o país PHI (novo). Nome sem o patrocinador, o último usado na PFL (motivos no `coleta/phi-1/clubes_phi.py`); "Loyola (Filipinas)", "Philippine Air Force" e "Philippine Army" porque "Loyola", "Air Force" e "Army" já são de clubes de outros países no banco. Identidade pela regra D-29 a, pelos artigos dos clubes e pelas notas da RSSSF: United City = Ceres-Negros (vendido em 2020 com a história; a RSSSF soma os 4 títulos); Kaya-Iloilo = Kaya FC Makati; Loyola (Filipinas) = Meralco Manila (o artigo "F.C. Meralco Manila" é o do Loyola); Global Cebu = Global = Global Makati; Aguilas-UMak = Davao Aguilas; Mendiola 1991 = Valenzuela PB-Mendiola; Maharlika = Maharlika Manila = Maharlika Taguig; Cebu FC = Dynamic Herb Cebu; separados (a confirmar): Azkals Development Team (2020 e 2022/23) e Philippine Youth National Team (2024/25), os dois times de base da federação. A cidade de cada época vai na observação do clube (`clubes.csv`).
+**Clubes:** 21, todos novos no banco, com o país PHI (novo). Nome sem o patrocinador, o último usado na PFL (motivos no `coleta/phi-1/clubes_phi.py`); "Loyola (Filipinas)", "Philippine Air Force" e "Philippine Army" porque "Loyola", "Air Force" e "Army" já são de clubes de outros países no banco. Identidade pela regra D-29 a, pelos artigos dos clubes e pelas notas da RSSSF: United City = Ceres-Negros (vendido em 2020 com a história; a RSSSF soma os 4 títulos); Kaya-Iloilo = Kaya FC Makati; Loyola (Filipinas) = Meralco Manila (o artigo "F.C. Meralco Manila" é o do Loyola); Global Cebu = Global = Global Makati; Aguilas-UMak = Davao Aguilas; Mendiola 1991 = Valenzuela PB-Mendiola; Maharlika = Maharlika Manila = Maharlika Taguig; Cebu FC = Dynamic Herb Cebu; separados: Azkals Development Team (2020 e 2022/23, um clube da federação) e Philippine Youth National Team (2024/25, a seleção de base; a Wikipédia: "similar to the previous Azkals Development Team"). A cidade de cada época vai na observação do clube (`clubes.csv`).
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2020: um empate dado, "awarded 0-0"); 2019: os 6 jogos que o Global Cebu não jogou entram como dados 0-3, como a RSSSF presume e as tabelas da RSSSF e da Wikipédia contam; 2022/23: os 6 jogos do ADT dados no dia da saída dele ficam com a data marcada; o jogo abandonado de 2017 fica de fora e o jogo de novo entra. Correções com prova em `coleta/phi-1/explicacoes.py` (só o texto da página: notas partidas em duas linhas); 2024/25: o mando de 5 jogos pelo ogol e pela matriz da Wikipédia, que concordam contra a RSSSF (`importar.mando_ogol_wiki`). Classificação: a tabela final da RSSSF, com o campeão em cima; 2017 pela Final Series e pela fase regular; 2025/26 pelos dois grupos; 2022/23 com o ADT e o United City no fim, fora da classificação ("-." na RSSSF). Pontos por vitória: 3. Sem rebaixamento (a PFL não tem divisão de baixo). Artilheiro: o 1º da tabela "Top goalscorers" do artigo de cada temporada na Wikipédia (em 2024 igual ao da RSSSF).
 
@@ -205,7 +205,11 @@ da RSSSF (rsssf/philchamp.html):
 - separados: o Azkals Development Team (2020 e 2022/23, o time de base da federação; "-." na tabela de 2022/23) e o
   Philippine Youth National Team (2024/25, a seleção de base da federação que o artigo da temporada chama de "PFF
   Developmental Team"): a RSSSF diz que "it is yet to be confirmed whether Philippine Youth National Team is a
-  continuation of the Azkals Development Team"; ficam dois clubes até alguma fonte confirmar (a confirmar).
+  continuation of the Azkals Development Team"; ficam dois clubes. Confirmado em 24/12/2026: o ADT era um clube
+  (fundado em 2020, "managed similar to a professional club") que saiu da PFL em 23/05/2023; o artigo da temporada de
+  2024/25 diz que a liga anunciou "the participation of the Philippine national youth team as the PFF Developmental
+  Team, similar to the previous Azkals Development Team", e o artigo da seleção sub-20 diz que ela jogou a PFL de
+  2024/25 como "PFF Youth National Team" (a seleção, e não o clube de 2020).
 
 País: todos PHI (nenhum convidado de fora na PFL).
 ```

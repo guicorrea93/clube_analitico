@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 - **Edições:** 35, de 1992 a 2026; 5 sem jogos.
 - **Jogos:** 2944 (2941 com placar); **gols:** 8925; **gols com autor:** 1415 (16%); **cartões:** 0.
-- **Clubes:** 56; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
+- **Clubes:** 57; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 35 edições; **tabelas publicadas guardadas para conferência:** 417 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 85890856.
+- **No banco:** ainda não; **último commit do pacote:** eb950908.
 - **Observação da competição:** Higher League (Ligai Olii Tojikiston), a liga nacional desde a independência, em 1992; o campeonato da RSS Tajique (1937 a 1991), uma liga regional sem os clubes das divisões soviéticas, não entra
 
 ## 2. Edições, fontes e regras
@@ -23,7 +23,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Fontes:** RSSSF (`data/coleta/tjk-1/rsssf/`, pasta `tablest/`: uma página por temporada; de 1992 a 1996 só a tabela; de 1997 a 2003 e em 2006 a tabela e parte dos jogos; 2004 e 2005 com os jogos todos, 2004 sem as datas; de 2007 em diante os jogos com a data, menos 2011, só com a tabela; autores em parte de 2000, 2004, 2005, 2007 e 2008 e quase todos em 2022, 2025 e 2026); ogol (competição "liga-tajiquistao", jogos de 2011 em diante; `data/coleta/tjk-1/ogol/` e `data/cache/ogol-tjk-1/`); Wikipédia em inglês (artigos das temporadas, com a tabela e, em 2009, 2012 e de 2014 em diante, a matriz de resultados; os artigos dos clubes, em `data/coleta/tjk-1/wikipedia/`).
 
-**Clubes:** 56, todos do Tajiquistão. Nome na grafia inglesa da Wikipédia, sem patrocinador, com a cidade quando o nome sozinho é genérico ou já existe (Pakhtakor Proletarsk, Dinamo Dushanbe, CSKA Dushanbe, Zarafshon Panjakent). Identidade pela regra D-29 a, pelos artigos dos clubes, pelas notas de troca de nome da RSSSF e pelas tabelas da Wikipédia (motivos no `coleta/tjk-1/clubes_tjk.py`): Vakhsh Bokhtar = Stroitel = Nuri Vakhsh = Khatlon (2018 a 2023); FK Khujand = Khodjent = Mekhnat Hojent; Ravshan Kulob = Ansol = Olimp-Ansol; Hosilot Farkhor = Khosilot Parkhar = SKA Hatlon Farhor; Panjsher Balkh = SKA-Panjsher = Pyanjsher Kolkhozabad; Varzob = BDA; Parvoz = Aviator; Barkchi Hisor = Energetik Dushanbe = Barki Tajik; CSKA Pamir Dushanbe = SKA Pamir = CSKA/SSKA/KMVA Pomir = KMVA; Hulbuk Vose = Khulbuk = Ranjbar Vose; Istaravshan = Istravshan Ura-Tyube = FK Uroteppa. Separados: o Pamir Dushanbe de 1992 a 1995 (campeão em 1992 e 1995; dissolvido em 1996, e o CSKA Pamir foi recriado em 1997: refundação, outro clube; a Wikipédia dá os 2 títulos ao CSKA Pamir, a confirmar); o CSKA Dushanbe (SKA Dushanbe) ≠ CSKA Pamir; Daleron-Uroteppa ≠ Istaravshan; Lokomotiv Dushanbe (1999, 2000) ≠ Lokomotiv-Pamir (2020); Dushanbe-83 ≠ Eskhata Khujand; Oriyono ≠ Dinamo Dushanbe.
+**Clubes:** 57, todos do Tajiquistão. Nome na grafia inglesa da Wikipédia, sem patrocinador, com a cidade quando o nome sozinho é genérico ou já existe (Pakhtakor Proletarsk, Dinamo Dushanbe, CSKA Dushanbe, Zarafshon Panjakent). Identidade pela regra D-29 a, pelos artigos dos clubes, pelas notas de troca de nome da RSSSF e pelas tabelas da Wikipédia (motivos no `coleta/tjk-1/clubes_tjk.py`): Vakhsh Bokhtar = Stroitel = Nuri Vakhsh = Khatlon (2018 a 2023); FK Khujand = Khodjent = Mekhnat Hojent; Ravshan Kulob = Ansol = Olimp-Ansol; Hosilot Farkhor = Khosilot Parkhar = SKA Hatlon Farhor; Panjsher Balkh = SKA-Panjsher = Pyanjsher Kolkhozabad; Varzob = BDA; Parvoz = Aviator; Barkchi Hisor = Energetik Dushanbe = Barki Tajik; CSKA Pamir Dushanbe = SKA Pamir = CSKA/SSKA/KMVA Pomir = KMVA; Hulbuk Vose = Khulbuk = Ranjbar Vose (1993 a 1999); Istaravshan = Istravshan Ura-Tyube = FK Uroteppa (1992 a 2013); Saykhun Chkalovsk = Saikhun Khodjent (1992, em Khujand; a cidade de cada época na observação). Refundações, outro clube (decisão do Guilherme de 24/12/2026, com a nota nos dois): Istaravshan (2017), que voltou depois da falência de 2013, e Hulbuk (2005), reativado depois da dissolução de 1999. Separados: o Pamir Dushanbe de 1992 a 1995 (campeão em 1992 e 1995; dissolvido em 1996, e o CSKA Pamir foi recriado em 1997: refundação, outro clube; a Wikipédia dá os 2 títulos ao CSKA Pamir; confirmado separado em 24/12/2026); o CSKA Dushanbe (SKA Dushanbe) ≠ CSKA Pamir; Daleron-Uroteppa ≠ Istaravshan; Lokomotiv Dushanbe (1999, 2000) ≠ Lokomotiv-Pamir (2020); Dushanbe-83 ≠ Eskhata Khujand; Oriyono ≠ Dinamo Dushanbe.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; a derrota dada aos dois (1999, 2004 e 2012) fica sem placar e conta derrota para os dois. Jogos: a RSSSF quando tem todos (fecha a tabela final); o ogol em 2011, a temporada em que a RSSSF só tem a tabela. Correções com prova em `coleta/tjk-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; em 2022 e 2023, os grupos do título e do rebaixamento (com os pontos das duas fases). Pontos por vitória tirados da tabela (2 até 1994, 3 desde 1995). Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor e a temporada tem todos os jogos.
 
@@ -207,7 +207,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 | Istiqlol | Vakhsh Bokhtar |
 | 2026 | Istiqlol | Regar-TadAZ |
 
-**Rebaixados marcados na classificação:** 29 em 19 edições (só onde a tabela publicada marca a queda); quem mais caiu: Istaravshan (3), Hosilot Farkhor (2), Panjsher Balkh (2), Kuktosh Rudaki (2), Orzu Shahrinav (1).
+**Rebaixados marcados na classificação:** 29 em 19 edições (só onde a tabela publicada marca a queda); quem mais caiu: Hosilot Farkhor (2), Panjsher Balkh (2), Kuktosh Rudaki (2), Istaravshan (2017) (2), Orzu Shahrinav (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -247,8 +247,8 @@ Regar-TadAZ»: a data "[Oct 15" da 12ª rodada sem o "]": a leitura tomava a lin
 
 ### Jogos do ogol corrigidos (com a prova) (`OGOL_CORRIGE`, 2)
 
-- **2014 · Istaravshan:** [clube = Daleron-Uroteppa] o ogol dá o mesmo código (314221) ao Daleron-Uroteppa de 2014 e 2015 e ao Istaravshan (2019 em diante) e chama os dois de "Istaravshan"; a RSSSF ("Daleron-Öroteppa Istaravshan") e a Wikipédia (o artigo "FK Daleron-Uroteppa": formado pelos jogadores que saíram do FK Istaravshan, ficou com a vaga dele na liga) o separam (clubes_tjk.py)
-- **2015 · Istaravshan:** [clube = Daleron-Uroteppa] o ogol dá o mesmo código (314221) ao Daleron-Uroteppa de 2014 e 2015 e ao Istaravshan (2019 em diante) e chama os dois de "Istaravshan"; a RSSSF ("Daleron-Öroteppa Istaravshan") e a Wikipédia (o artigo "FK Daleron-Uroteppa": formado pelos jogadores que saíram do FK Istaravshan, ficou com a vaga dele na liga) o separam (clubes_tjk.py)
+- **2014 · Istaravshan:** [clube = Daleron-Uroteppa] o ogol dá o mesmo código (314221) ao Daleron-Uroteppa de 2014 e 2015 e ao Istaravshan (2017), de 2019 em diante, e chama os dois de "Istaravshan"; a RSSSF ("Daleron-Öroteppa Istaravshan") e a Wikipédia (o artigo "FK Daleron-Uroteppa": formado pelos jogadores que saíram do FK Istaravshan, ficou com a vaga dele na liga) o separam (clubes_tjk.py)
+- **2015 · Istaravshan:** [clube = Daleron-Uroteppa] o ogol dá o mesmo código (314221) ao Daleron-Uroteppa de 2014 e 2015 e ao Istaravshan (2017), de 2019 em diante, e chama os dois de "Istaravshan"; a RSSSF ("Daleron-Öroteppa Istaravshan") e a Wikipédia (o artigo "FK Daleron-Uroteppa": formado pelos jogadores que saíram do FK Istaravshan, ficou com a vaga dele na liga) o separam (clubes_tjk.py)
 
 ### Identidade dos clubes
 
@@ -292,19 +292,17 @@ tabelas da Wikipédia (casado com a tabela da RSSSF pelos números) e pelo códi
     to its current name in 2005"), e as tabelas da Wikipédia de 2002 a 2005 ligam o "Ansol Kulob" ao Ravshan;
     ≠ Ravshan Zafarobod (2022, outro clube, de Zafarobod);
   - Istaravshan = Istravshan Ura-Tyube (1992 a 1999) = Istravshan Uroteppa (2003) = FK Uroteppa (2004: "Istravshan
-    Uroteppa renamed FK Uroteppa") = Istaravshan (2012 e 2013, e de 2019 em diante): o artigo "FC Istaravshan" dá os nomes
-    em sequência ("1992–1995: Istaravshan; 1999: Istaravshan; 2004: Uroteppa; 2009–: Istaravshan") e diz que o clube
-    "was folded in 2013, but has since reformed"; a confirmar (fechou depois de 2013 e voltou em 2019);
-    ≠ Daleron-Uroteppa (2014 e 2015: "formed of the players who left FK Istaravshan", que "were awarded their place in
-    the Tajik League" quando o Istaravshan fechou; vaga transferida, outro clube);
+    Uroteppa renamed FK Uroteppa") = Istaravshan (2012 e 2013): o artigo "FC Istaravshan" dá os nomes em sequência
+    ("1992–1995: Istaravshan; 1999: Istaravshan; 2004: Uroteppa; 2009–: Istaravshan"); a volta de 2017 é outro clube
+    (refundação, abaixo); ≠ Daleron-Uroteppa (2014 e 2015: "formed of the players who left FK Istaravshan", que "were
+    awarded their place in the Tajik League" quando o Istaravshan fechou; vaga transferida, outro clube);
   - Panjsher Balkh = SKA-Panjsher/"SKA Pyanjsher" (1997; nos jogos de 1997, também só "SKA") = Panjsher/Pyanjsher
     Kolkhozabad = Pandzhsher (Dzhaloliddin Balkh) = Panjsher (Balx): Kolkhozabad passou a se chamar Jaloliddin Balkhi
     (Balkh); o artigo "FC Panjshir" ("made their debut in the Tajik League under the name SKA-Panjsher. From 1998 to 2003
     the club used the name Panjsher");
-  - Hulbuk Vose = Khulbuk Vose (1993 a 1996) = Ranjbar Vose/Vosse (1997 a 1999) = FC Hulbuk (2025): o artigo "FC Hulbuk"
-    ("founded in the town of Vose in 1992 ... In 1997, the club changed its name to Randzhbar Vose ... at the end of the
-    1999 season, the club was dissolved. It was reactivated in 2005 under its historical name"); a confirmar (a parada
-    de 2000 a 2004); ≠ Fayzkand Hulbuk (de 2020 a 2023, outro clube);
+  - Hulbuk Vose = Khulbuk Vose (1993 a 1996) = Ranjbar Vose/Vosse (1997 a 1999): o artigo "FC Hulbuk" ("founded in the
+    town of Vose in 1992 ... In 1997, the club changed its name to Randzhbar Vose"); o FC Hulbuk de 2025 é outro clube
+    (refundação, abaixo); ≠ Fayzkand Hulbuk (de 2020 a 2023, outro clube);
   - Varzob Dushanbe = BDA Dushanbe (2002 a 2004): o artigo "Varzob Dushanbe" ("Formed in 1996 as Varzob Dushanbe, the
     club changed to their current name [BDA] in 2001"), e as tabelas da Wikipédia de 2002 a 2004 ligam o BDA a ele;
   - Parvoz Bobojon Ghafurov = Aviator Chkalovsk (2003) = Aviator Bobojon Gafurov (2004: "Aviator relocated from Chkalovsk
@@ -332,16 +330,43 @@ tabelas da Wikipédia (casado com a tabela da RSSSF pelos números) e pelo códi
     RSSSF dá "Bokhtar Pyanj" e a tabela "Bakhtiyer Pyanj", o mesmo clube; Pyandzh = Pyanj = Panj);
   - Khuja Karim Gozimalik = Khoja Karimov Gazimalik (1998) = Khuja Karim Gazimalik/Gozimalik (1999 a 2002) = Safarbek
     Karim Gozimalik (2003) = Safarbek Karimov Gozimalik (2004: "Safarbek Karimov is owned by the President of Tajikistan
-    Football Federation Huja Karimov"); a confirmar (a mesma cidade e o mesmo dono, sem nota de troca de nome);
-  - Umed Dushanbe = Samar-Umed Dushanbe (2003); a confirmar (o mesmo nome, com o do patrocinador na frente);
+    Football Federation Huja Karimov"); confirmado em 24/12/2026 pela "История футбольных клубов"
+    (lena-dvorkina.narod.ru, Tajik.html, cópia do Archive de 13/08/2016): um clube só, «Сафарбек Каримов» (Гозималик)
+    1998-2004, com o nome «Худжа Каримов» de 1998 a 2002 e «Сафарбек Каримов» em 2003 e 2004;
+  - Umed Dushanbe = Samar-Umed Dushanbe (2003); confirmado em 24/12/2026 pela Wikipédia em tajique ("Самар-Умед"):
+    "Соли 2003 номи худро ба «Самар-Умед» Душанбе иваз кард" (em 2003 trocou o nome para Samar-Umed);
   - Hima Dushanbe = HIMA Dushanbe; Saroykamar Panj = FK Saroy-Kamar; Guardia Dushanbe = Gvardia (Wikipédia 2009);
     Khayr Vahdat = Xayr Vahdat; Kuktosh Rudaki = Köktosh (Rödaki) = Kuktoş (Rudaki); Eskhata Khujand = Esxata Xujand;
     Dushanbe-83 = Duşanbe-83 (2020) = Duşanbe (2021).
+- mudança de cidade, o mesmo clube (D-29 a 1, com a cidade de cada época na observação da classificação,
+  explicacoes.CIDADE_EPOCA):
+  - Saykhun Chkalovsk = Saikhun Khodjent (1992, em Khujand) = Saykhun Chkalovsk (1993 a 1995, na vizinha Chkalovsk):
+    decisão do Guilherme de 24/12/2026, pela Wikipédia ru ("Сайхун (футбольный клуб)": "Клуб основан не позднее 1992
+    года, в котором представлял Худжанд ... В 1993-1995 годах представлял соседний Чкаловск"; "1992 — «Сайхун»
+    (Худжанд). 1993-1995 — «Сайхун» (Чкаловск)") e pela "История футбольных клубов" (Tajik.html), que traz um clube
+    só, «Сайхун» (Чкаловск) 1992-1995 ("1992 — по данным rsssf команда представляла Худжанд").
+- refundação, outro clube (D-29 a 2; como o Kokand 1912 do uzb-1, D-135 a, e o Pamir Dushanbe, abaixo; decisão do
+  Guilherme de 24/12/2026); o clube de hoje se diz o mesmo, e a nota vai na classificação dos dois
+  (explicacoes.NOTA_CLUBE):
+  - Istaravshan (1992 a 2013) ≠ Istaravshan (2017), de 2019 em diante: a Wikipédia ru ("Истаравшан (футбольный
+    клуб)") diz "в конце 2013 года прекратил существование из-за банкротства. Место «Истаравшана» в чемпионате
+    Таджикистана было передано землякам из «Далерон-Уротеппа» ... В 2017 году клуб вновь вернулся" (deixou de existir
+    por falência, a vaga foi para o Daleron e o clube voltou em 2017); o artigo en: "was folded in 2013, but has since
+    reformed";
+  - Hulbuk Vose (1993 a 1999) ≠ Hulbuk (2005), o FC Hulbuk de 2025: as Wikipédias en ("FC Hulbuk": "at the end of the
+    1999 season, the club was dissolved. It was reactivated in 2005 under its historical name") e tg ("Ҳулбук": "Пас аз
+    анҷоми мавсими соли 1999, бошгоҳ барҳам дода шуд ... соли 2005 ... дубора фаъол шуд"; "2000: барҳам хурда буд")
+    e o footballfacts do Ranjbar ("Ликвидирован" em 2000).
 - separados:
   - Pamir Dushanbe (1992 a 1995, campeão em 1992 e 1995) ≠ CSKA Pamir Dushanbe: a RSSSF de 1996 diz que o Pamir "does not
     exist anymore, all players moved to Uzbekistan", e o artigo do CSKA Pamir diz que o clube "was dissolved" e "was
     recreated" em 1997 pelo Ministério da Defesa (refundação, outro clube pela D-29 a); a lista de campeões da RSSSF conta
-    os 2 títulos do "Pomir Dushanbe" à parte; a Wikipédia dá os 2 títulos ao CSKA Pamir (fica a confirmar);
+    os 2 títulos do "Pomir Dushanbe" à parte; a Wikipédia dá os 2 títulos ao CSKA Pamir. Confirmado separado em
+    24/12/2026 pela "История футбольных клубов" (lena-dvorkina.narod.ru, Tajik.html, cópia do Archive de 13/08/2016):
+    "1996 — футбольный клуб расформирован, ведущие игроки переехали в Узбекистан; 1998 — футбольный клуб воссоздан при
+    спонсорстве Министерства обороны под названием ФК «СКА ПВО Памир»" (dissolvido e recriado: refundação, como o
+    Kokand 1912). As Wikipédias em russo e em tajique contam a mesma linha sem a palavra "dissolvido" ("на грани
+    распада", à beira do fim), mas sem fonte na seção; os 2 títulos ficam com o Pamir Dushanbe;
   - CSKA Dushanbe (SKA Dushanbe 1995 e 1996, "former D2"; CSKA Dushanbe de 2004 a 2006) ≠ CSKA Pamir Dushanbe: em 2005 e
     2006 os dois jogaram a liga; o artigo "CSKA Dushanbe" diz que ele "was merged into CSKA Pamir Dushanbe" depois de 2006
     (a fusão ficou com a história do CSKA Pamir); as tabelas da Wikipédia ligam o "SKA Dushanbe" de 1995 e 1996 ao CSKA
@@ -351,8 +376,6 @@ tabelas da Wikipédia (casado com a tabela da RSSSF pelos números) e pelo códi
     merging with Pamir in 2017 to become Lokomotiv-Pamir" (refundação e fusão com outro nome: outro clube);
   - Dushanbe-83 ≠ Eskhata Khujand: o artigo do Eskhata diz "formerly known as FC Dushanbe-83", mas em 2021 os dois
     jogaram a liga (a RSSSF tem "Duşanbe (Duşanbe)" e "Esxata (Xuçand)" na mesma tabela);
-  - Saikhun Khodjent (1992) ≠ Saykhun Chkalovsk (1993 a 1995): a Wikipédia liga as linhas a artigos diferentes, e a cidade
-    é outra (a confirmar);
   - Pakhtakor Proletarsk (1992 a 1996) ≠ Pakhtakor Dushanbe (1994 a 1996) ≠ Pakhtakor Kabadian (1997; nos jogos de 1997,
     só "Pakhtakor"); Farrukh Hisor (2002 e 2003) ≠ Shodmon Hisor, sem fonte que ligue os dois;
   - Daleron-Uroteppa ≠ Istaravshan; Fayzkand Hulbuk ≠ Hulbuk Vose; Ravshan Zafarobod ≠ Ravshan Kulob; Sardor Tursunzoda
@@ -373,7 +396,6 @@ tabelas da Wikipédia (casado com a tabela da RSSSF pelos números) e pelo códi
 - De 1992 a 1996 só a tabela final, e de 1997 a 2003 e em 2006 só parte dos jogos (a RSSSF tem os "Known results"); jornais da época (Varzish Sport) ou o arquivo da federação (fft.tj) completariam.
 - 2011: os jogos são os do ogol, que não fecham a tabela da RSSSF em 3 clubes (Energetik, Khayr Vahdat, CSKA Pamir) e têm 3 datas erradas; uma segunda fonte com os jogos (fft.tj, transfermarkt) resolveria.
 - Autores dos gols quase só em 2000, 2022, 2025 e 2026 (e em parte de 2004, 2005, 2007 e 2008); os boletins da federação (fft.tj) ou o transfermarkt teriam os outros anos; sem cartões em nenhuma fonte.
-- Identidades a confirmar: o Pamir Dushanbe de 1992 a 1995 separado do CSKA Pamir (a Wikipédia junta os dois e dá a ele os 2 títulos), o Istaravshan e o Hulbuk Vose um clube só apesar das paradas, Khuja Karim = Safarbek Karimov e Umed = Samar-Umed; os artigos da Wikipédia em russo e tajique ou a federação resolveriam.
 
 ## 10. Arquivos e comandos
 

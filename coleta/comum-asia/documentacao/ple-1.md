@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 - **Edições:** 26, de 1976/77 a 2023/24; 11 sem jogos.
 - **Jogos:** 1902 (1902 com placar); **gols:** 5341; **gols com autor:** 0 (0%); **cartões:** 0.
-- **Clubes:** 35; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 34; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 26 edições; **tabelas publicadas guardadas para conferência:** 250 linhas.
-- **No banco:** ainda não; **último commit do pacote:** ac6cfb3b.
+- **No banco:** ainda não; **último commit do pacote:** e1a130d1.
 - **Observação da competição:** a liga da Cisjordânia (West Bank Premier League, a que dá a vaga na AFC), de 1976/77 a 2023/24, pela lista de campeões da RSSSF; as temporadas antigas (até 1997 e 2006/07) só com o campeão ou os primeiros; 1986/87, 2005/06 e 2023/24 sem campeão; a liga de Gaza, o "Palestine Championship" de 1996 a 2002 e o campeonato do Mandato não entram
 
 ## 2. Edições, fontes e regras
@@ -23,7 +23,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Fontes:** RSSSF (`data/coleta/ple-1/rsssf/`, pasta `tablesp/`: a lista de campeões, a lista das datas de fundação `palesfound.html` e as páginas que a lista liga, com a temporada pelo título: `pales2019.html` é a 2018/19, `pales06.html` a 2005/06; a liga é o trecho da página entre o título dela e o da seção seguinte, `ler_rsssf.trecho`); ogol (competição "liga-da-palestina", id 2999: a liga da Cisjordânia; jogos em 2014/15 e de 2017/18 a 2023/24, só para conferir; `data/coleta/ple-1/ogol/` e `data/cache/ogol-ple-1/`); Wikipédia em inglês (o artigo da liga, os artigos das temporadas, com a tabela de 2008/09 a 2021/22 e de 2023/24, sem matriz de resultados; os artigos dos clubes, em `data/coleta/ple-1/wikipedia/clubes/`). Nenhuma fonte tem os autores dos gols nem os cartões.
 
-**Clubes:** 35, todos com o país PLE (os de Jerusalém Oriental também). Nome do artigo da Wikipédia em inglês, com o nome da cidade na grafia da RSSSF ("Al-Khalil", "Tulkarm"); sem artigo, o nome da RSSSF. Identidade pela regra D-29 a (motivos no `coleta/ple-1/clubes_ple.py`): - Shabab Al-Dhahiriya = Al-Thahriyeh (RSSSF, 2 títulos) = Shabab Al Thahrea (ogol) = Shabab Azthahiryya (1986/87); - Taraji Wadi Al-Nes = Wadi Al-Neiss (RSSSF, ogol, 3 títulos) = Wadi Al-Nes; - Markaz Shabab Al-Am'ari = Shabab Al-Am'ari (RSSSF, 2 títulos) = "Shabab al-Amaari" (1997); - Markaz Balata = Markaz ash-Shabab al Ijtima'i [Balata] (1981/82) = "Shabab Balata"; - Markaz Tulkarm (o centro da juventude, 2 títulos) e Thaqafi Tulkarm (o clube cultural) são clubes diferentes; Shabab Al-Khalil (6 títulos) e Ahli Al-Khalil também; Hilal Al-Quds, Jabal Al-Mukaber e Silwan, os três de Jerusalém Oriental, também; - Mosaset Al-Bireh = Al-Bireh (RSSSF, ogol) = Al-Bireh Institute e Shabab Al-Bireh (Wikipédia) = Mu'assassat al-Bireh (1981/82); o "Al-Bireh Group" de 1976/77 fica à parte (a confirmar); - Islami Bethlehem = Islamic Club of Bethlehem = "Al-Islam" (2005/06; a confirmar); Hittin Nablus = Majmoo'at Hittin (1984); Duwwara = Shabab Dura (Wikipédia); Al-Quwaat Al-Falistinia = Palestinian Forces; - Silwan: o campeão de 1976/77 e o Silwan de hoje são o mesmo clube pela lista de campeões, embora a lista de fundação dê 1992 (a confirmar); o "Shabab Azzaririya" de 1981/82 fica à parte (pode ser o Shabab Al-Dhahiriya; a confirmar).
+**Clubes:** 34, todos com o país PLE (os de Jerusalém Oriental também). Nome do artigo da Wikipédia em inglês, com o nome da cidade na grafia da RSSSF ("Al-Khalil", "Tulkarm"); sem artigo, o nome da RSSSF. Identidade pela regra D-29 a (motivos no `coleta/ple-1/clubes_ple.py`): - Shabab Al-Dhahiriya = Al-Thahriyeh (RSSSF, 2 títulos) = Shabab Al Thahrea (ogol) = Shabab Azthahiryya (1986/87); - Taraji Wadi Al-Nes = Wadi Al-Neiss (RSSSF, ogol, 3 títulos) = Wadi Al-Nes; - Markaz Shabab Al-Am'ari = Shabab Al-Am'ari (RSSSF, 2 títulos) = "Shabab al-Amaari" (1997); - Markaz Balata = Markaz ash-Shabab al Ijtima'i [Balata] (1981/82) = "Shabab Balata"; - Markaz Tulkarm (o centro da juventude, 2 títulos) e Thaqafi Tulkarm (o clube cultural) são clubes diferentes; Shabab Al-Khalil (6 títulos) e Ahli Al-Khalil também; Hilal Al-Quds, Jabal Al-Mukaber e Silwan, os três de Jerusalém Oriental, também; - Mosaset Al-Bireh = Al-Bireh (RSSSF, ogol) = Al-Bireh Institute e Shabab Al-Bireh (Wikipédia) = Mu'assassat al-Bireh (1981/82) = "Al-Bireh Group" (1976/77: o "Primeiro Grupo de Al-Bireh", de 1964, que a fusão de 1976 continua; decisão do Guilherme de 24/12/2026); - Islami Bethlehem = Islamic Club of Bethlehem = "Al-Islam" (2005/06; a confirmar); Hittin Nablus = Majmoo'at Hittin (1984); Duwwara = Shabab Dura (Wikipédia); Al-Quwaat Al-Falistinia = Palestinian Forces; - Silwan: o campeão de 1976/77 e o Silwan de hoje são o mesmo clube pela lista de campeões, embora a lista de fundação dê 1992 (a confirmar); o "Shabab Azzaririya" de 1981/82 fica à parte (pode ser o Shabab Al-Dhahiriya; a confirmar).
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado, também sobre o placar de campo do ogol (o ogol erra o campeão de 2018/19 por isso); jogos anulados e abandonados sem o resultado mantido ficam fora, e o jogo de novo entra; o resto de um jogo abandonado, jogado em outro dia, entra com o placar final. Jogos: a RSSSF; o ogol confere. Correções com prova em `coleta/ple-1/explicacoes.py` (`CONSERTA_TEXTO`: as notas dos jogos dados que continuam na linha de baixo; `OGOL_DIVERGE`: os placares em que o ogol diverge e fica a RSSSF; `TABELA_RSSSF`: as diferenças das tabelas da Wikipédia). Classificação: a tabela final da RSSSF, com o campeão em cima; nas edições antigas, os clubes que a página dá, sem números (só os pontos de 1976/77). Pontos por vitória: 3 em todas as temporadas com tabela.
 
@@ -270,15 +270,21 @@ casando a tabela da RSSSF com os jogos, com a tabela da Wikipédia e com os jogo
   Jerusalém Oriental (o artigo dá 1996; joga em Al-Ram).
 - Silwan = Silwan SC = Salwan (2005/06): o clube do bairro de Silwan, em Jerusalém Oriental, campeão de 1976/77 (a lista
   de campeões conta o título do "Silwan" de 1976/77 e o mesmo nome sobe da 2ª divisão em 2014/15). A lista de fundação
-  dá 1992 ("Nadi Silwan ... 1992"), depois do título de 1976/77: pode ser uma refundação, mas nenhuma fonte diz que é
-  outro clube; fica um clube só (a confirmar).
+  dá 1992 ("Nadi Silwan ... 1992"), depois do título de 1976/77. Confirmado um clube só em 24/12/2026: a Wikipédia em
+  árabe ("نادي سلوان", com a PalSport) dá a fundação em 13/10/1965, em Jerusalém, e a história seguida até hoje, com
+  "1977م: أهم الإنجازات وهي الفوز ببطولة الدوري الفلسطيني" (o título de 1976/77); o 1992 da RSSSF não é refundação.
 - Mosaset Al-Bireh = Al-Bireh/Al-Birah (RSSSF, ogol) = Al-Bireh Institute/Institution, Shabab Al-Bireh Institute e
   Shabab Al-Bireh (a Wikipédia, na linha do Al-Bireh da RSSSF, conforme o ano) = "Mu'assassat al-Bireh" (1981/82;
   "mu'assasa" é "instituição"): o clube de Al-Bireh, ao lado de Ramallah. O nome é o do artigo da liga na Wikipédia
   ("Mosaset Al-Bireh Club", 9º de 2021/22, a linha do Al-Bireh da RSSSF). A lista de fundação da RSSSF dá um "Shabab
-  Al-Bireh 1964 Ramallah", que pode ser o mesmo clube com o nome curto (a Wikipédia usa os dois nomes na mesma linha; a
-  confirmar). O "Al-Bireh Group (Al-Bireh)", 4º de 1976/77 (a Wikipédia: "Al-Beireh Group"), fica à parte, sem ligação
-  conhecida ("group" é "majmu'a", não "mu'assasa"; a confirmar).
+  Al-Bireh 1964 Ramallah", o mesmo clube com o nome curto (confirmado em 24/12/2026: o nome árabe é "مؤسسة شباب
+  البيرة", Mu'assasat Shabab al-Bireh, e a Wikipédia em árabe, com a página do clube na federação, pfa.ps, cópia do
+  Archive de 02/05/2011, dá 1964 como o ano da "مجموعة البيرة الأولى", que se fundiu ao Al-Bireh Al-Ahli em 1976 com o
+  nome de hoje). O "Al-Bireh Group (Al-Bireh)", 4º de 1976/77 (a Wikipédia: "Al-Beireh Group"), é o mesmo clube: é a
+  "مجموعة البيرة الأولى" ("o Primeiro Grupo de Al-Bireh", de 1964) antes ou na hora da fusão de 1976. A federação
+  (pfa-club7.html) conta a história da "Group" como a do clube, e o 1964 da lista de fundação da RSSSF é o ano dela.
+  Pela D-29 a, a fusão continua a "Group", porque o clube novo fica com a história dela. Decisão do Guilherme de
+  24/12/2026 (antes, um clube à parte).
 - Duwwara = Shabab Dura (a Wikipédia de 2014/15 a 2016/17, na linha do Duwwara da RSSSF, com os mesmos números) = Duwwara
   SC: o clube de Dura, perto de Hebron (o artigo do Shabab Dura: fundado em 1943).
 - Ahli Al-Khalil = Ahli Al-Khaleel (2005/06, Wikipédia) = Al-Ahli Al-Khalil (2008/09): o Al-Ahli de Hebron (o artigo:
@@ -320,8 +326,8 @@ casando a tabela da RSSSF com os jogos, com a tabela da Wikipédia e com os jogo
 - 2005/06 só tem as 7 primeiras rodadas e fica sem campeão ("not known, possibly abandoned"). O fim da temporada e o campeão que o ogol e a Wikipédia dão (Markaz Tulkarm) poderiam sair do kooora.com ou do arquivo da federação (pfa.ps).
 - 2010/11 e 2011/12 só têm a tabela final da RSSSF: nem o ogol nem a Wikipédia têm os jogos. As rodadas poderiam vir do kooora.com ou do goalzz. Em 2011/12 elas também decidiriam a divergência Jabal Al-Mukaber x Thaqafi Tulkarm com a Wikipédia.
 - De 1976/77 a 1997 e em 2006/07 só há o campeão ou os primeiros colocados. As tabelas completas poderiam vir da fonte [Kha 13] da RSSSF (Issam Khalidi) ou da imprensa da época (al-Fajr). A Wikipédia dá números sem fonte para 1981/82, 1984, 1985/86 e 1997.
-- Identidade a confirmar (artigos em árabe da Wikipédia ou o site da federação): o Silwan campeão de 1976/77 x o Silwan fundado em 1992; o Al-Bireh Group de 1976/77 x o Mosaset Al-Bireh; o Shabab Azzaririya de 1981/82; o Al-Islam de 2005/06 como Islami Bethlehem.
 - Nenhuma fonte tem os autores dos gols nem os cartões; o kooora.com tem as súmulas das temporadas recentes. Em 2009/10 o Jabal Al-Mukaber x Hilal Al-Quds tem o mesmo mando nos dois turnos, sem outra fonte para decidir.
+- Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Shabab Azzaririya (1981/82); Islami Bethlehem = 'Al-Islam' (2005/06).
 
 ## 10. Arquivos e comandos
 

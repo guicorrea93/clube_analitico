@@ -276,7 +276,10 @@ Os casos (decisões do agente pela D-29 a):
   dois na 2ª divisão, fora). O "Tumon FC University of Guam" de 2024 ("Tumon UOG") é o mesmo clube: a University of
   Guam ganhou a Amateur Soccer League de 2022/23, e "all clubs ... admitted to new G-League for 2024" (RSSSF 2022/23); a
   Wikipédia põe os "UOG Tritons", com os 4 títulos, entre os 15 clubes de 2024, e a RSSSF dá o "Tumon FC University of
-  Guam" no lugar (em 2025 o time joga a Lagu Division como "Tumon FC"; a troca de nome não muda o clube).
+  Guam" no lugar (em 2025 o time joga a Lagu Division como "Tumon FC"; a troca de nome não muda o clube). Confirmado
+  em 24/12/2026: o site da universidade (uog.edu, notícias de 30/01/2025) chama o time dela de "UOG Tumon Tritons"
+  ("The UOG Tumon Tritons defeated Crushers FC 7-2 in the Guam Football Association Futsal League"), e a lista de
+  clubes da GFA tem o "Tumon FC UOG Tritons" com o contato do atletismo da UOG.
 - Tumon Soccer Club = Tumon Taivon (campeão de 1994, "Tumon Taivon (Tamuning)") = CSX Tumon Club (2000; "CSX" é o
   patrocínio): a RSSSF conta os 2 títulos juntos ("2 Tumon Taivon (includes Tumon SC)"). Os Carpet Masters, de Tamuning,
   "possibly successors of former champions Tumon Taivon" (RSSSF 2003): sem prova, à parte.
@@ -352,9 +355,9 @@ Uso: clube(nome, temporada) -> nome de exibição ou None; CLUBES[exibição] = 
 
 - De 1990 a 1997 só há o campeão, e de 1998 e 1999 o campeão e o vice, sem o placar da final geral: a RSSSF não tem as páginas; o arquivo do Pacific Daily News (o jornal de Guam) ou o site antigo da GFA (guamfa.com no Web Archive) poderia dar as tabelas e as finais.
 - De 2000 a 2006 os dados são falhos: muitos jogos sem placar na RSSSF (bt, lt, drw, w/o; a fase regular da Spring de 2002 sem nenhum placar; a Spring de 2000 só com o campeão) e tabelas parciais ou presumidas; o Pacific Daily News e as notas da GFA resolveriam.
-- Identidades a confirmar: Tigers FC (Guam) como um clube só de 2002-2006 e 2024; University of Guam = Tumon FC University of Guam (2024); Anderson Bombers = Wild Bill's II (a RSSSF de 2007/08 chama o Big Navy de Wild Bill's II); Carpet Masters como sucessor do Tumon Taivon (deixado à parte).
 - Autores dos gols só nas finais de 2017/18 e de 2024; os PDFs de estatísticas da GFA (citados pela Wikipédia, no Web Archive) dariam os autores e os artilheiros, inclusive o de 2026, que nenhuma fonte tem.
 - O ogol não tem jogos de 2015/16, 2016/17 e 2019/20 e tem só 28 dos 60 jogos de 2025: a conferência dessas edições ficou só com a Wikipédia (até 2019/20).
+- Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Tigers FC (Guam): 2002 a 2006 x 2024; Anderson Bombers x Wild Bill's II; Carpet Masters x Tumon Taivon.
 
 ## 10. Arquivos e comandos
 

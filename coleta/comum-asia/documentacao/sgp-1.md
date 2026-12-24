@@ -396,9 +396,9 @@ Cubs AUS. O Sporting Afrique (2006, jogadores de quatro países africanos) fica 
 
 - 1975 a 1978, 1980, 1981, 1987, 1988 e 1990 ficaram só com o campeão (e o vice da Wikipédia de 1975 a 1981), e 1993 e 1995 só com os primeiros colocados; as tabelas finais estão no Straits Times (NewspaperSG, eresources.nlb.gov.sg), citado pela Wikipédia, e no fórum GIFFA.
 - 2003: o Singapore Armed Forces x Tampines Rovers adiado ("p-p", 13/08) não tem placar na RSSSF (pela tabela, 1-3); 2005: o Home United 3-2 Balestier Khalsa (31/05) é 3-3 nas tabelas da RSSSF e da Wikipédia; o Straits Times da época resolveria os dois.
-- Lion City Sailors = Police SA (título de 1985) a confirmar: o artigo do clube conta a história desde 1945, mas a RSSSF conta o título à parte e há uma Police SA amadora na SFL de hoje; o mesmo vale, em menor grau, para Tiong Bahru CSC = Tanjong Pagar United e Balestier United = Balestier Khalsa.
 - Autores dos gols só de 2002 a 2009 (cheios em 2002 a 2005 e em 2008) e na final de 1996; sem cartões; os autores de 2010 em diante estariam nos boletins do site da liga (spl.sg) ou no Soccerway/transfermarkt.
 - 2011 com as datas do ogol (a RSSSF não tem os jogos), que às vezes grava o dia seguinte nos jogos da noite; o transfermarkt (comum-asia/transfermarkt.py) daria as datas certas.
+- Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Lion City Sailors (Home United, Police FC) x Police SA (campeão de 1985); Tanjong Pagar United (Tiong Bahru United) x Tiong Bahru CSC (campeão de 1983 e 1987); Balestier Khalsa (Balestier Central) x Balestier United (1989-1995).
 
 ## 10. Arquivos e comandos
 

@@ -23,7 +23,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Fontes:** RSSSF (`data/coleta/lao-1/rsssf/`, pasta `tablesl/`: a lista de campeões e as 28 páginas de temporada do escopo; a temporada sai do título, em `rsssf/paginas.json`; `laos08.html` é a "League 2008" e `laos2025.html` a 2024/25); ogol (competição "liga-do-laos", id 2303; jogos em 2013, 2014, 2015, de 2017 a 2020 e de 2023 em diante; o rótulo do seletor é o ano em que a temporada termina, "2024" = 2024/25 e "2026" = 2025/26; `fontes.OGOL_EDICAO`; `data/coleta/lao-1/ogol/` e `data/cache/ogol-lao-1/`); Wikipédia em inglês (o artigo da liga, com a lista de campeões copiada da RSSSF; os artigos das temporadas, com a tabela em 2004, 2005, de 2012 a 2020 e de 2022 a 2025/26 e a matriz em 2004, 2019, 2020 e 2025/26; os artigos dos clubes, em `data/coleta/lao-1/wikipedia/clubes/`).
 
-**Clubes:** 56, todos de Laos (país novo: LAO). Nome sem o patrocinador (FC Chanthabouly, e não Lao Toyota; Viengchanh, e não Mazda Laos GB); com o "(Laos)" onde o nome já existe no banco (Eastern Star (Laos), Education Ministry (Laos)). Identidade pela regra D-29 a (motivos no `coleta/lao-1/clubes_lao.py`): Lao Army = Army = Army FC; Bank of Laos = Bank = Banks; Yotha = MCTPC = Telecom and Transportation = MPWT; Lao Police = National Public Security = MPS = Police; Vientiane FC = Vientiane Capital (a confirmar); Ministry of Information and Culture = National Radio = Lao Journalists' Association; Lanexang United = Lao Lane Xang = Laolangxang = Lanexang Intra; FC Chanthabouly = Lao Toyota; National University of Laos = NUoL/NUOL; Pheuanphatthana = Friends Development; Savan United = Savannakhet FC (2014) = Savan FC; SHB Vientiane = SHB Champasak; Champasak Avenir = IDSEA Champasak United = Champasak FC; Viengchanh = Mazda Laos GB; Master 7 = BIS Master. À parte: Vientiane Municipality (2000 a 2003), CSC Champa (2016; a RSSSF diz que é o SHB, a Wikipédia que o SHB se desfez), Savannakhet FC (2025/26), TIP Savan, Vientiane United, Vientiane FT, Luang Prabang United (2018) e Luang Prabang FC (2022 em diante), Education Team (1995) e as seleções de província (Savannakhet Province, Pakse, Sayaboury Province, Khammouan Province, Champasak Province).
+**Clubes:** 56, todos de Laos (país novo: LAO). Nome sem o patrocinador (FC Chanthabouly, e não Lao Toyota; Viengchanh, e não Mazda Laos GB); com o "(Laos)" onde o nome já existe no banco (Eastern Star (Laos), Education Ministry (Laos)). Identidade pela regra D-29 a (motivos no `coleta/lao-1/clubes_lao.py`): Lao Army = Army = Army FC; Bank of Laos = Bank = Banks; Yotha = MCTPC = Telecom and Transportation = MPWT; Lao Police = National Public Security = MPS = Police; Vientiane FC = Vientiane Capital; Ministry of Information and Culture = National Radio = Lao Journalists' Association; Lanexang United = Lao Lane Xang = Laolangxang = Lanexang Intra; FC Chanthabouly = Lao Toyota; National University of Laos = NUoL/NUOL; Pheuanphatthana = Friends Development; Savan United = Savannakhet FC (2014) = Savan FC; SHB Vientiane = SHB Champasak; Champasak Avenir = IDSEA Champasak United = Champasak FC; Viengchanh = Mazda Laos GB; Master 7 = BIS Master. À parte: Vientiane Municipality (2000 a 2003), CSC Champa (2016; a RSSSF diz que é o SHB, a Wikipédia e o ZNews de 20/03/2016 que o SHB parou depois de 2015), Savannakhet FC (2025/26), TIP Savan, Vientiane United, Vientiane FT, Luang Prabang United (2018) e Luang Prabang FC (2022 em diante), Education Team (1995) e as seleções de província (Savannakhet Province, Pakse, Sayaboury Province, Khammouan Province, Champasak Province).
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2005: National University x Na Video, 0-3); jogo abandonado e jogado de novo (2014, 2017) ou terminado no dia seguinte (2019) com o placar final, e o abandonado fora; resultados sem placar ("bt", "lt", "-", "abd") e de adversário desconhecido (2008: "MIC/Ezra") fora dos jogos, na observação da edição; data incerta ("[Oct 23?]", "[Jan 5,6]", "[Jun 6-14?]") deixa o jogo sem a data, com o texto na observação. O mando: o da lista da RSSSF; nos pares em que ela põe o mesmo clube na frente nos dois jogos (2004, 2005, 2013 a 2015), o mando do ogol quando ele tem o jogo com o mesmo placar (3 jogos), senão a ordem da RSSSF, com a nota. Classificação: a tabela final da RSSSF, com o campeão em cima. Pontos por vitória: 3. Artilheiro: o publicado (RSSSF em 2004, 2005 e 2010; Wikipédia em 2015, 2016, 2020 e de 2022 em diante).
 
@@ -295,18 +295,22 @@ Os casos:
 - Vientiane FC = Vientiane Capital (2010, 2011; "aka Nakhon Luang"): a RSSSF chama o mesmo clube de "Vientiane FC" nos
   jogos de 2011 e de "Vientiane Capital" na tabela final; o clube de 2010 ("Vientiane Capital") é o de 2011 e o de
   2012 ("Vientiane FC"); o artigo da Wikipédia "Vientiane F.C." é o do "Vientiane Capital Football Club", com os títulos
-  de 2005 e 2006, e o do Mazda GB diz "the historical Vientiane F.C. (also known as Vientiane Capital)". Decisão do
-  agente, a confirmar (o escopo aprovado separava os dois, "confira com a regra D-29 a").
+  de 2005 e 2006, e o do Mazda GB diz "the historical Vientiane F.C. (also known as Vientiane Capital)". Confirmado em
+  24/12/2026: o artigo "Vientiane F.C." é o do "Vientiane Capital Football Club" (fundado em 1990, da federação de
+  futebol de Vientiane) e conta os títulos de 2005 e 2006, ganhos como "Vientiane FC"; o blog Lao Football Fanclub
+  (calendário de 2010) chama o clube de "Vientiane Capital" (data/cache/ident-lao-1/).
 - Vientiane Municipality (2000 a 2003) fica à parte, como o escopo aprovado: era também a seleção da capital nos Jogos
   Nacionais de 2000. Pela lista de clubes, ele é o único de 2003 que falta em 2004, quando entra o Vientiane FC (a
-  RSSSF não diz que é o mesmo; a confirmar).
+  RSSSF não diz que é o mesmo; sem fonte em 24/12/2026: a RSSSF, a Wikipédia e o blog Lao Football Fanclub não ligam
+  os dois. O Vientiane Capital FC diz "founded 1990", o que deixa a dúvida aberta).
 - Ministry of Information and Culture (MIC, 2008) = Lao Journalists' Association (LJA, 2005 a 2006/07) = National Radio
   (2002, 2003): "Lao Journalists' Association FC are a new name for National Radio FC" (RSSSF 2005), "MIC new name for
   Lao Journalists' Association (LJA)" (RSSSF 2008).
 - Lanexang United = Lao Lane Xang (2011) = Lao Lanexang (2012) = Laolangxang (2013) = Lanexang Intra (2014) = Lane Xang
   Intra (ogol): "Laolangxang were renamed Lanexang Intra FC" (RSSSF 2014), "Lanexang Intra FC were renamed Lanexang
   United FC" (RSSSF 2015); a Wikipédia liga "Lao Lane Xang FC" ao artigo do Lanexang United nas tabelas de 2012 a 2014
-  (o artigo diz "founded 2014": a confirmar).
+  (o artigo diz "founded 2014"). Confirmado em 24/12/2026 pela lista de fundação da RSSSF (laosfound.html, de
+  18/03/2025): "2005 Lanexang United FC (Vientiane) [founded as Lao Lanexang FC]"; o 2014 é o ano do nome Lanexang Intra.
 - FC Chanthabouly = Lao Toyota (2014 a 2020): "Lao Toyota FC were renamed FC Chanthabouly" (RSSSF 2021); decisão (4).
   Nome sem o patrocinador (Toyota).
 - National University of Laos = National University (2002 a 2005/06) = NUoL (2008) = NUOL (2016, 2017): o time da
@@ -317,11 +321,16 @@ Os casos:
   were renamed Savan United FC" (RSSSF 2016). O ogol dá ao Savannakhet de 2014 e 2015 o mesmo código (83422) do TIP Savan
   de 2017 e do Savannakhet FC de 2025/26, e outro (224615) ao Savan United de 2017 e 2018: fica a RSSSF.
 - Savannakhet FC (2025/26) é outro clube: novo na liga ("[N]", RSSSF), do grupo Zelos. A Wikipédia liga o "Savan FC"
-  de 2014 ao artigo dele (a confirmar). TIP Savan (2017, "[N]") também é outro.
+  de 2014 ao artigo dele. Confirmado em 24/12/2026 pela lista de fundação da RSSSF (laosfound.html), que tem duas
+  entradas: "1993 Savannakhet FC (Savannakhet)" e "2010 Savan United FC (Savannakhet) [founded as Savannakhet FC]"; o
+  artigo do Savannakhet Zelos dá "founded 1993", e não 2010. TIP Savan (2017, "[N]"; "2014 Tip Savan FC" na mesma lista)
+  também é outro.
 - SHB Vientiane = SHB Champasak (2013, 2014): "SHB Champasak were relocated to Vientiane" (RSSSF 2015). O CSC Champa de
   2016 é outro clube: a RSSSF diz que o SHB "apparently returned to Champasak and were renamed CSC Champa FC", mas o
   artigo da Wikipédia diz que o SHB Vientiane se desfez em 2016 ("withdrew from the 2016 Lao Premier League and
-  dissolved") e o do CSC Champa diz "founded 2016" (a confirmar). Nome com o do dono (o banco SHB), como nas fontes.
+  dissolved") e o do CSC Champa diz "founded 2016". Confirmado em 24/12/2026 pelo ZNews de 20/03/2016 (fonte do
+  artigo): "CLB SHB Vientiane (tiền thân là SHB Champasak) đã không còn duy trì hoạt động sau khi mùa bóng 2015 kết thúc"
+  (o SHB parou depois de 2015). Nome com o do dono (o banco SHB), como nas fontes.
 - Champasak Avenir = IDSEA Champasak United (2015 a 2017; "Idsea Champasak" e "Champasak United" no ogol) = Champasak FC
   (2022 a 2024/25): o artigo da Wikipédia conta a história desde 2015 ("established in 2015 ... rebranded to Champasak
   Avenir in 2025"); "Champasak FC were renamed Champasak Avenir FC" (RSSSF 2025/26).
@@ -331,7 +340,8 @@ Os casos:
   de 2018 a 2024/25 (o "BIS" entrou com o novo dono).
 - Luang Prabang FC (Luangprabang FC, 2022 em diante) ≠ Luang Prabang United (2018): o artigo da Wikipédia diz que o
   Luang Prabang FC foi fundado em 2022 pela província; o ogol usa o nome e o código do Luang Prabang United (231238) nas
-  duas fases (a confirmar).
+  duas fases. Confirmado em 24/12/2026: o site do clube (luangprabangfc.com) diz "Founded in 2022", e a lista de
+  fundação da RSSSF dá "2018 Luang Prabang United FC".
 - Vientiane United (2017) e Vientiane FT (2020) são clubes à parte ("[N]" na RSSSF); o ogol chama os dois de "Vientiane"
   (código 46313).
 - Eastern Star (Laos) = Eastern Star Bilingual (School) FC: "(Laos)" porque o nome já existe no banco.
@@ -361,8 +371,8 @@ Uso: clube(nome, temporada) -> nome de exibição ou None; CLUBES[exibição] = 
 - De 1990 a 2003 só há o campeão (às vezes o vice ou a final): nem a RSSSF, nem a Wikipédia, nem o ogol têm tabela ou jogos; jornais laosianos (Vientiane Times) ou a federação (LFF) resolveriam.
 - 2002, 2003, 2005/06, 2006/07, 2008, 2010, 2011 e 2012 têm só parte dos jogos (de 3 a 18) e, de 2002 a 2008, nenhuma tabela final; os blogs citados pela RSSSF (Lao Football Fanclub, laofootball.blogspot.com, Kanlagna FC) e o arquivo do Vientiane Times poderiam completar.
 - O mando de 37 pares de 2004, 2005, 2008, 2014 e 2015 não é conhecido (a RSSSF põe o mesmo clube na frente nos dois jogos; a matriz da Wikipédia de 2004 não fecha com a tabela do próprio artigo); uma súmula oficial ou o soccerway resolveriam.
-- Identidades a confirmar: Vientiane FC = Vientiane Capital (o escopo separava os dois), Vientiane Municipality x Vientiane FC, CSC Champa x SHB Vientiane, Savannakhet FC de 2025/26 x Savan United, Luang Prabang FC x Luang Prabang United e a data de fundação do Lanexang United; a LFF ou os artigos em lao dos clubes resolveriam.
 - Não há autores de gol fora de 3 jogos de 2003 e 1 de 2010, nem cartões; as caixas de jogo da Wikipédia não existem para a liga e o ogol não foi aberto jogo a jogo.
+- Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Vientiane Municipality x Vientiane FC; Education Team (1995) x Education Ministry (2003).
 
 ## 10. Arquivos e comandos
 

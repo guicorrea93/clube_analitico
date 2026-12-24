@@ -307,10 +307,14 @@ Wikipédia):
   under-23 players", criado em 2005), na mesma vaga da 1ª divisão desde 2006 ("Macao U-18 team to enter first division up
   to 2009 when the team is to take part in the 5th East Asian Games", a RSSSF de 2006; "Macao U-23 [*1] aka MFA
   Development Team", a de 2011); a geração subiu de categoria a cada ano (sub-18, sub-19, sub-21, sub-23), e o ogol dá um
-  time só ("MFA Development", de 2007/08 a 2017).
+  time só ("MFA Development", de 2007/08 a 2017). Confirmado em 24/12/2026 pela Wikipédia em chinês (澳門發展隊, "由澳門足球
+  總會建立", criado pela federação): a tabela de temporadas do clube começa em 2008 com os números do Macao U-21 da RSSSF
+  de 2007/08 (7º, 14 jogos, 4-1-9, 20-35, 13 pontos) e segue com o Macao U-23 de 2009 (3º, 24 pontos) e de 2010 e 2011;
+  2006 e 2007 ficam pela nota da RSSSF de 2006 (o mesmo time até os Jogos da Ásia Oriental de 2009).
 - os campeões de 1984/85 a 1998/99 que não jogam de 1999/00 em diante (Wa Seng, Hap Kuan, Negro Rubro) entram só com o
   nome da lista; o Leng Ngan, campeão de 1992/93, é o mesmo Leng Ngan da 1ª divisão de 2000/01 (o mesmo nome; a RSSSF
-  de 1999/00 o dá promovido da 2ª divisão).
+  de 1999/00 o dá promovido da 2ª divisão). Confirmado em 24/12/2026 pela Wikipédia em chinês (凌雁足球會): o clube de
+  Macau que existe hoje (na liga de reservas de 2023) é o que "曾在1993年奪得甲組聯賽的冠軍頭銜" (foi campeão em 1993).
 
 País: todos MAC (o código da FIFA).
 ```
@@ -330,7 +334,6 @@ País: todos MAC (o código da FIFA).
 - 2001/02, 2002/03 e 2003/04 têm só 34, 13 e 21 dos 56 jogos, muitos sem placar, e 2003/04 não tem a tabela final (vice pela Wikipédia em português, a confirmar); a mesma imprensa resolveria.
 - Números da RSSSF a confirmar: 2006 (um gol a mais num dos dois jogos Polícia x sub-18), Polícia 2000/01 (20 pontos para 6-5-3) e Sporting de Macau 2024 (9 pontos para 3-3-11, os jogos dão 12); os relatórios de jogo da AFM (macaufa.com) resolveriam.
 - Autores só em 2007/08, 2009, parte de 2005 e 2011 (RSSSF) e nas caixas da Wikipédia de 2014 a 2016; cartões nenhum: os PDFs de jogo da AFM (macaufa.com/pdf/<ano>/match_info, citados nas caixas de 2014) dariam autores e cartões de 2014 em diante.
-- Identidade a confirmar: as seleções de base de 2006 a 2011 e o MFA Development como um clube só; o Leng Ngan de 1992/93 = o de 2000/01; a página do Leng Ngan, do Hap Kuan e do Wa Seng não existe na Wikipédia em inglês.
 
 ## 10. Arquivos e comandos
 

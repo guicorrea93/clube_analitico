@@ -268,7 +268,9 @@ quando o novo fica com a história dele). Do agente, pelos artigos dos clubes na
   Chirchiq de 2000 e 2001 (ru "Кимёгар (футбольный клуб, Чирчик)": fundado em 1953 como Khimik, "Kimyogar" de 1992 a
   2008; em 1992 jogava a Segunda Liga, ao mesmo tempo que o Chirchiq FK jogava a Oliy Liga). Antes um clube só;
 - separados: Kimyogar Olmaliq (1992) ≠ OKMK (D-135 d, UZB1-027: o Kimyogar de Olmaliq foi extinto em 1994 e o AGMK
-  fundado em 2004 "como sucessor", Wikipédia ru; a RSSSF de 2007 dá "Olmaliq FK 1992- KIMYOGAR Olmaliq"); Zarafshon
+  fundado em 2004 "como sucessor", Wikipédia ru; a RSSSF de 2007 dá "Olmaliq FK 1992- KIMYOGAR Olmaliq"; conferido em
+  24/12/2026: "Кимёгар ... существовавший в 1990-1994 годах" e "АГМК был основан в 2004 году ... как преемник
+  расформированных в 1994 и 1988 годах"; dez anos sem time: outro clube); Zarafshon
   Navoiy (1965) ≠ Qizilqum (Zarafshon, hoje em Navoiy); Yangiyer ≠ Guliston; Turon Yaypan (2017) ≠ Orol Nukus ("Turon"
   de 2000 e 2001); Uz-Dong-Joo ≠ Andijon;
 - o "FK Guliston" de 2000 fica no Guliston (D-135 c, UZB1-025): a RSSSF de 1999 diz que o Yangiyer "mudou para Guliston
@@ -290,7 +292,6 @@ quando o novo fica com a história dele). Do agente, pelos artigos dos clubes na
 - 90 jogos sem data, da matriz da Wikipédia ru (1996 3, 1997 64, 1999 1, 2000 10, 2001 12; D-136); em 2000 ficam 5 diferenças de 1 gol entre a tabela da RSSSF e os jogos (os dela e os da ru); o ogol só tem jogos de 2008 em diante. Fonte que resolveria: o arquivo da PFL (pfl.uz), o Sport-Express ou o football.uz.
 - Sem a hora dos jogos: a do ogol não é a hora local e saiu (UZB1-020, decisão do Guilherme de 24/12); volta com uma fonte da hora local conferida.
 - Sem 3ª fonte: os placares de 3 jogos em que a RSSSF e a ru divergem (UZB1-016), a ordem da RSSSF nos empates sem o regulamento da época (UZB1-017), o Lokomotiv x Bunyodkor de 2017 (três datas) e o artilheiro de 2003 (25 x 26).
-- Identidade a confirmar: o Kimyogar Olmaliq (1992) separado do OKMK.
 - Autores dos gols só nos jogos da RSSSF que os têm (quase nenhum de 2010 a 2021); sem cartões e estádio. Fonte que resolveria: o site da PFL (pfl.uz) ou o FBref.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/uzb-1.md`):

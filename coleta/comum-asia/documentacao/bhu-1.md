@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 - **Edições:** 32, de 1986 a 2026; 8 sem jogos.
 - **Jogos:** 1077 (1077 com placar); **gols:** 4825; **gols com autor:** 31 (1%); **cartões:** 0.
-- **Clubes:** 49; **artilheiros:** 8 edições com artilheiro (8 linhas, com empates).
+- **Clubes:** 50; **artilheiros:** 8 edições com artilheiro (8 linhas, com empates).
 - **Classificação final:** 25 edições; **tabelas publicadas guardadas para conferência:** 178 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 264383a9.
+- **No banco:** ainda não; **último commit do pacote:** b7d433aa.
 - **Observação da competição:** a A-Division de Thimphu (1986 e de 1996 a 2011, a 1ª divisão de fato) e a liga nacional (National League de 2012/13 a 2018, Premier League de 2019 em diante); de 1987 a 1995 não há edição; de 1996 a 2008 e em 2011 só o campeão ou dados parciais
 
 ## 2. Edições, fontes e regras
@@ -23,7 +23,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Fontes:** RSSSF (`data/coleta/bhu-1/rsssf/`, pasta `tablesb/`: as 29 páginas de temporada que a lista de campeões liga e a lista de datas de fundação dos clubes, `bhutanfound.html`); ogol (competição "liga-butanesa", id 2084, jogos em 2010, 2012/13, 2013 e de 2015 em diante; os rótulos do seletor estão deslocados e a edição de cada temporada sai das datas, `fontes.OGOL_EDICAO`; `data/coleta/bhu-1/ogol/` e `data/cache/ogol-bhu-1/`); Wikipédia em inglês (artigos das temporadas, com a tabela de 1986 a 2022, menos 1996 a 2000, 2002, 2004 e 2006; 2023 não tem artigo e o de 2026 redireciona para o da liga; os artigos dos clubes, em `data/coleta/bhu-1/wikipedia/clubes/`).
 
-**Clubes:** 49, todos do Butão. Nome sem o "FC", menos onde ele diferencia (Paro FC, Thimphu FC, Samtse FC, FC Tertons, FC Takin, FC Gelephu). Identidade pela regra D-29 a (motivos no `coleta/bhu-1/clubes_bhu.py`): Druk Pol = Royal Bhutan Police (1986); Tensung = Royal Bhutan Army ("later renamed Tensung FC", RSSSF; a confirmar); Thimphu City = Zimdra; Drukpa = Namlha; Phuentsholing City = Phuentsholing FC (2012/13, 2013; a confirmar); Druk United de 2003 = o de 2014 em diante ("revived 2009"; a confirmar); RIHS = Health School (1986). Clubes à parte: o Paro FC, o Thimphu FC e o Samtse da Super League de 2001 ("(2001)": o Paro FC é de 2018, o Thimphu FC de 2015 e o Samtse FC de 2012); o Thimphu FC promovido em 2026 ("(2026)": o de 2015 foi dissolvido em 2019, e o ogol dá outro código); o Phuentsholing United (2018).
+**Clubes:** 50, todos do Butão. Nome sem o "FC", menos onde ele diferencia (Paro FC, Thimphu FC, Samtse FC, FC Tertons, FC Takin, FC Gelephu). Identidade pela regra D-29 a (motivos no `coleta/bhu-1/clubes_bhu.py`): Druk Pol = Royal Bhutan Police (1986); Tensung = Royal Bhutan Army ("later renamed Tensung FC" e "formerly Royal Bhutan Army", RSSSF); Thimphu City = Zimdra; Drukpa = Namlha; Druk United de 2003 = o de 2014 em diante ("revived 2009": inatividade, sem refundação); RIHS = Health School (1986). Clubes à parte: o Paro FC, o Thimphu FC e o Samtse da Super League de 2001 ("(2001)": o Paro FC é de 2018, o Thimphu FC de 2015 e o Samtse FC de 2012); o Thimphu FC promovido em 2026 ("(2026)": o de 2015 foi dissolvido em 2019, e o ogol dá outro código); o Phuentsholing FC (2012/13, 2013; fundado em 2012) e o Phuentsholing City (2017: "entered the league for the first time", Daily Bhutan; decisão do Guilherme de 24/12/2026; a Wikipédia e o ogol juntam os dois); o Phuentsholing United (2018).
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2009: 1; 2016: 5, os do Bhutan Clearing, que abandonou; 2024: 1); jogo interrompido e completado em outro dia com o placar final (2024 e 2025); resultados sem placar ("bt", "lt", "drw", "-") fora dos jogos, na observação da edição. Jogos: a RSSSF (com a data; o ano pela temporada: a 2012/13 de dezembro a fevereiro, a 2022 de agosto a janeiro). O mando: o da lista da RSSSF (em 2009 e 2010 todos os jogos em Thimphu, e a lista põe o mesmo clube na frente nos dois jogos de vários pares). Classificação: a tabela final da RSSSF, com o campeão em cima; em 2001, o mata-mata e depois a fase de grupos. Pontos por vitória: 2 em 1986, 3 depois. Artilheiro: o publicado (RSSSF em 2007 e 2016; o quadro do artigo da Wikipédia em 2015, 2017, 2019, 2021, 2022 e 2024).
 
@@ -135,7 +135,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2010: todos os jogos em Thimphu; a lista da RSSSF (e o ogol) põe o mesmo clube na frente nos dois jogos de 19 pares: o mando não é conhecido; o ogol dá Druk Stars 1-12 Druk Athletic (01/07; a RSSSF 12-1, que fecha a tabela) e as datas um dia antes das da RSSSF em todos os 42 jogos; fica a RSSSF
 - 2011: turno único ("played as single round robin due to planned National League which eventually was cancelled"); a RSSSF e a Wikipédia só têm a ordem de chegada, sem os números
 - 2012/13: 1ª National League, de dezembro de 2012 a fevereiro de 2013: os 3 primeiros da A-Division de Thimphu de 2012 e 3 clubes dos distritos; o ogol não tem 3 jogos e dá 1-1 em Thimphu City x Ugyen Academy (23/12/2012; a RSSSF 0-1, que fecha a tabela); fica a RSSSF
-- 2013: a National League de setembro a novembro de 2013 (a segunda edição do ano, depois da 2012/13); o ogol dá outros placares em 4 jogos (Druk Pol 2-2 Thimphu City, Phuentsholing City 0-0 Yeedzin, Druk Pol 0-4 Ugyen Academy, Phuentsholing City 1-0 Thimphu City; a RSSSF 1-1, 1-10, 0-5 e 1-2, que fecham a tabela); a tabela da Wikipédia dá 15-17 de gols ao Druk Pol (a RSSSF 26-18, que os jogos confirmam, com o 15-1 no Phuentsholing City); fica a RSSSF; Thimphu City x Druk Pol: corrigido: mando do ogol (Thimphu City 3-3 Druk Pol FC, 03/11/2013): a lista da RSSSF põe o Druk Pol na frente nos dois jogos do par (o outro, 1-1 em 28/09, o ogol também dá com o Druk Pol em casa); o empate não muda a tabela
+- 2013: a National League de setembro a novembro de 2013 (a segunda edição do ano, depois da 2012/13); o ogol dá outros placares em 4 jogos (Druk Pol 2-2 Thimphu City, Phuentsholing FC 0-0 Yeedzin, Druk Pol 0-4 Ugyen Academy, Phuentsholing FC 1-0 Thimphu City; a RSSSF 1-1, 1-10, 0-5 e 1-2, que fecham a tabela); a tabela da Wikipédia dá 15-17 de gols ao Druk Pol (a RSSSF 26-18, que os jogos confirmam, com o 15-1 no Phuentsholing FC); fica a RSSSF; Thimphu City x Druk Pol: corrigido: mando do ogol (Thimphu City 3-3 Druk Pol FC, 03/11/2013): a lista da RSSSF põe o Druk Pol na frente nos dois jogos do par (o outro, 1-1 em 28/09, o ogol também dá com o Druk Pol em casa); o empate não muda a tabela
 - 2015: a tabela da Wikipédia dá 26-11 ao Thimphu City e 11-37 ao Bhutan Clearing (a RSSSF 27-11 e 11-38, que os jogos da RSSSF e do ogol confirmam: os 30 placares são iguais); fica a RSSSF
 - 2016: o Bhutan Clearing abandonou no meio do turno ("apparently withdrew at the halfway stage"): os 5 jogos do returno foram dados 3-0 aos adversários; a tabela da Wikipédia conta a vitória dada ao Ugyen Academy sobre o Paro United (0-3), que a RSSSF diz que foi revogada ("1-1 [award of 0-3 revoked]"), e tem outros gols em 3 clubes; os 25 placares jogados batem com o ogol; fica a RSSSF
 - 2017: o ogol só tem 20 dos 30 jogos, com datas diferentes em 13
@@ -216,7 +216,7 @@ Registradas em `coleta/bhu-1/explicacoes.py`; cada uma também aparece no relat�
 
 - **2010:** o ogol dá Druk Stars 1-12 Druk Athletic (01/07; a RSSSF 12-1, que fecha a tabela) e as datas um dia antes das da RSSSF em todos os 42 jogos; fica a RSSSF
 - **2012/13:** o ogol não tem 3 jogos e dá 1-1 em Thimphu City x Ugyen Academy (23/12/2012; a RSSSF 0-1, que fecha a tabela); fica a RSSSF
-- **2013:** o ogol dá outros placares em 4 jogos (Druk Pol 2-2 Thimphu City, Phuentsholing City 0-0 Yeedzin, Druk Pol 0-4 Ugyen Academy, Phuentsholing City 1-0 Thimphu City; a RSSSF 1-1, 1-10, 0-5 e 1-2, que fecham a tabela); a tabela da Wikipédia dá 15-17 de gols ao Druk Pol (a RSSSF 26-18, que os jogos confirmam, com o 15-1 no Phuentsholing City); fica a RSSSF
+- **2013:** o ogol dá outros placares em 4 jogos (Druk Pol 2-2 Thimphu City, Phuentsholing FC 0-0 Yeedzin, Druk Pol 0-4 Ugyen Academy, Phuentsholing FC 1-0 Thimphu City; a RSSSF 1-1, 1-10, 0-5 e 1-2, que fecham a tabela); a tabela da Wikipédia dá 15-17 de gols ao Druk Pol (a RSSSF 26-18, que os jogos confirmam, com o 15-1 no Phuentsholing FC); fica a RSSSF
 - **2015:** a tabela da Wikipédia dá 26-11 ao Thimphu City e 11-37 ao Bhutan Clearing (a RSSSF 27-11 e 11-38, que os jogos da RSSSF e do ogol confirmam: os 30 placares são iguais); fica a RSSSF
 - **2016:** a tabela da Wikipédia conta a vitória dada ao Ugyen Academy sobre o Paro United (0-3), que a RSSSF diz que foi revogada ("1-1 [award of 0-3 revoked]"), e tem outros gols em 3 clubes; os 25 placares jogados batem com o ogol; fica a RSSSF
 - **2017:** o ogol só tem 20 dos 30 jogos, com datas diferentes em 13
@@ -249,7 +249,9 @@ Os casos:
   (RSSSF, lista de campeões); o artigo da Wikipédia conta o 4º lugar de 1986 como do Drukpol. É o time da polícia.
 - Tensung = Royal Bhutan Army (1986, 2003 a 2009) = RBA FC: "Royal Bhutan Army later renamed Tensung FC" (RSSSF, lista
   de campeões, 3/10/2026); a Wikipédia diz que o Tensung "is the football section of the Royal Bhutan Army". A lista de
-  fundação da RSSSF de 2022 traz os dois em linhas separadas (1996 e 2003): fica a nota mais nova, a confirmar.
+  fundação da RSSSF de 2022 traz os dois em linhas separadas (1996 e 2003): fica a nota mais nova. Confirmado em
+  24/12/2026 por outra página e outro autor da RSSSF (bhutan2017.html, Karel Stokkermans): "Promoted: Phuensum FC,
+  Tensung FC (formerly Royal Bhutan Army)".
 - Thimphu City = Zimdra FC (2011, 2012/13): "Zimdra FC were renamed Thimphu City FC" (RSSSF 2013); a lista de fundação
   diz "[founded as Zimdra FC]"; o código do ogol é o mesmo (75631).
 - Drukpa = Namlha FC (2023): "Namlha FC were renamed Drukpa FC" (RSSSF 2026); o ogol dá o mesmo código (274147).
@@ -258,10 +260,15 @@ Os casos:
 - RIHS = Health School (1986): "Royal Institute of Health and Sciences FC [RIHS; aka Health School]", fundado em 1986
   (lista de fundação).
 - Druk United: o de 2003 e o de 2014 em diante são o mesmo clube ("[revived 2009 after prolonged inactivity]", lista de
-  fundação; o artigo da Wikipédia conta os dois períodos). A confirmar.
-- Phuentsholing City = Phuentsholing FC (2012/13, 2013): o artigo da Wikipédia do Phuentsholing City conta o 5º lugar
-  de 2012/13 como dele, e o ogol dá o mesmo código (78593). A lista de fundação da RSSSF diz 2012 para o Phuentsholing FC
-  e 2017 para o Phuentsholing City (a confirmar).
+  fundação; o artigo da Wikipédia conta os dois períodos e dá "2002" e "2009 (revived)"). Confirmado em 24/12/2026: as
+  duas fontes falam em inatividade e volta do mesmo clube, sem dissolução nem refundação (como o Hafia da D-116; o
+  Kokand da D-135 ficou à parte porque "deixou de existir").
+- Phuentsholing FC (2012/13, 2013) ≠ Phuentsholing City (2017): dois clubes. O Daily Bhutan de 19/08/2017 ("It was
+  raining goals!") diz "Phuentsholing City entered the league for the first time and replaced Bhutan Clearing FC". Bate
+  com a lista de fundação da RSSSF (2012 Phuentsholing FC; 2017 Phuentsholing City FC) e com o diretório da federação
+  (BFF) de 2014 ("Phuentsholing Football Club ... Year of Estb: 2012"); as páginas da RSSSF de 2012 e 2013 dizem
+  "Phuentsholing FC". O artigo da Wikipédia do Phuentsholing City conta o 5º lugar de 2012/13 como dele, e o ogol dá o
+  mesmo código (78593): os dois juntam os clubes, sem fonte. Decisão do Guilherme de 24/12/2026 (antes, um clube só).
 - Phuentsholing United (2018, 2019) é outro clube: fundado em 2018 (Wikipedia, com a Kuensel), embora o ogol use o mesmo
   código do Phuentsholing City. Phuentsholing Heroes (2024) também é outro.
 - Samtse FC: o de 2012/13 e o de 2024 e 2025 são o mesmo (código 69743 no ogol; a Wikipédia diz "2023 (refounded)" no
@@ -295,10 +302,10 @@ Uso: clube(nome, temporada) -> nome de exibição ou None; CLUBES[exibição] = 
 ## 9. Pendências e próximos passos
 
 - De 1996 a 2000, em 2002, 2004 e 2006 só há o campeão, e em 2003, 2005, 2007 e 2008 a tabela é sem os gols ou parcial, com 5 a 10 jogos. Resolveriam o arquivo do jornal Kuensel (kuenselonline.com) ou o arquivo da federação (bhutanfootball.org).
-- Identidade a confirmar: Tensung = Royal Bhutan Army (a lista de fundação da RSSSF de 2022 traz os dois separados); Phuentsholing City = Phuentsholing FC (a lista de fundação dá 2017 ao City); Samtse de 2024 e 2025 = o de 2012/13 (o quadro da Wikipédia diz '2023 (refounded)', sem fonte); Druk United de 2003 = o de 2014 ('revived 2009'). Resolveriam o diretório de clubes da BFF ou a Kuensel.
 - Sem autores dos gols e sem cartões de 2009 a 2026: a RSSSF não os dá e o ogol só tem os placares. As fichas de jogo do ogol, do soccerway ou do Facebook da BFF/BPL resolveriam.
 - 1986, 2009 e 2010: o mando não é conhecido (todos os jogos em Thimphu, e a lista da RSSSF põe o mesmo clube na frente nos dois jogos de 19 pares em 2009 e em 2010); 1986 também não tem as datas. A Kuensel da época resolveria.
 - O ogol não tem a National League de 2014 e está incompleto em 2017, 2018, 2019 e 2021; o 2016 tem o Paro United x Druk United em 03/06, um mês antes da 1ª rodada (a RSSSF dá o mesmo dia, e não há terceira fonte).
+- Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Samtse FC (2012/13) = Samtse FC (2024, 2025); Samtse FC (2001) à parte.
 
 ## 10. Arquivos e comandos
 

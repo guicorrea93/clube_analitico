@@ -280,7 +280,11 @@ fica com a história dele). Decisões do escopo (Guilherme, 02/12/2026): Al-Duha
   "Al-Ittifaq [Markheya]");
 - Al-Oruba ≠ Qatar SC (decisão do Guilherme de 15/12/2026, D-29 a): em 1972 o Al-Oruba e o Al-Nasour se juntaram
   num clube novo, o Al-Esteqlal, que não ficou com a história de nenhum dos dois (a RSSSF conta os 5 títulos não
-  oficiais do Al-Oruba à parte dos do Qatar SC; a Wikipédia en, "Qatar Stars League", os dá ao Qatar SC);
+  oficiais do Al-Oruba à parte dos do Qatar SC; a Wikipédia en, "Qatar Stars League", os dá ao Qatar SC).
+  Confirmado em 24/12/2026 pela lista de fundações da RSSSF (tablesq/qatfound.html): o Al-Nasour "later renamed
+  Al-Sharar and Nadi Qatar (Qatar SC); merged with Al-Orouba to form Al-Esteqlal in 1972", e o Al-Esteqlal
+  "reverted to name of Qatar SC in 1981" (a linha que segue é a do Al-Nasour); o artigo en do Al-Oruba dá
+  "dissolved 1972";
 - Al-Maref: desfeito em 1966/67 (RSSSF qatchamp).
 ```
 
@@ -295,7 +299,6 @@ fica com a história dele). Decisões do escopo (Guilherme, 02/12/2026): Al-Duha
 
 ## 9. Pendências e próximos passos
 
-- Identidade: o Al-Oruba, campeão não oficial de 1966/67 a 1970/71, fica separado do Qatar SC (decisão do Guilherme de 15/12/2026, D-29 a), como a RSSSF (títulos à parte) e o artigo do clube (a fusão com o Al-Nasour em 1972 fez um clube novo, o Al-Esteqlal); a Wikipédia en ("Qatar Stars League") dá os 5 títulos ao Qatar SC.
 - Só o campeão em 26 edições (1963/64 a 1978/79, 1980/81 a 1982/83, 1985/86 a 1990/91, 1992/93, 1994/95): a RSSSF não tem a página da temporada; 1979/80 só com o jogo de desempate do título; 1993/94 só com os dois primeiros. Sem os jogos também em 1983/84, 1984/85, 1991/92, 1995/96, 1997/98, 2010/11 e 2011/12 (estas duas vêm do ogol) e 1996/97 com 4 rodadas. Fonte que resolveria: o arquivo da federação (qfa.qa) ou o site da liga (qsl.qa).
 - Mando não confiável onde a RSSSF repete o mandante nos dois jogos do par (2001/02, 2002/03, 2003/04, 2006/07 e 1 confronto em outros anos; muitos clubes dividem estádio). 2003/04: 1 gol a mais do Al-Sadd contra o Al-Khor nos jogos da RSSSF (a tabela e a Wikipédia en dão 1 a menos). 2010/11: Al-Sadd x Al-Sailiya com a data errada no ogol (2 jogos dos dois clubes no mesmo dia).
 - Autores dos gols só onde a RSSSF tem (1996/97 em parte e 1999/00 a 2005/06); 2006/07 em diante sem autores nem cartões; o transfermarkt não foi baixado (as datas do ogol só são conferidas com a RSSSF). Os artilheiros que a RSSSF publica ("Topscorers") não foram lidos. Fonte que resolveria: o site da liga (qsl.qa) ou o FBref.

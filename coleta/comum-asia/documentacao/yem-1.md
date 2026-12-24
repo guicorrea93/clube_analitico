@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 - **Edições:** 26, de 1990/91 a 2023/24; 1 sem jogos.
 - **Jogos:** 2524 (2524 com placar); **gols:** 6068; **gols com autor:** 862 (14%); **cartões:** 0.
-- **Clubes:** 52; **artilheiros:** 20 edições com artilheiro (20 linhas, com empates).
+- **Clubes:** 51; **artilheiros:** 20 edições com artilheiro (20 linhas, com empates).
 - **Classificação final:** 26 edições; **tabelas publicadas guardadas para conferência:** 398 linhas.
-- **No banco:** ainda não; **último commit do pacote:** ec9feac4.
+- **No banco:** ainda não; **último commit do pacote:** 1fe1ecae.
 - **Observação da competição:** liga do Iêmen unificado desde 1990/91 (Yemeni League; Excellent League; Yemen League Division One); sem liga em 1992/93, 1995/96, de 2015 a 2019 (guerra civil), em 2020/21, 2022/23 e 2024/25; 2014/15 abandonada (sem campeão); 2019/20 é o YFA Tournament; 2025/26 suspensa desde 04/10/2026 (fora). Antes da unificação (fora do pacote), pela lista da RSSSF: Iêmen do Norte (1978/79 a 1989/90) — Al-Wahda de Sanaa 1978/79, Al-Zohra 1979/80, Al-Ahli de Sanaa 1980/81, 1982/83, 1983/84 e 1987/88, Al-Sha'ab de Sanaa 1981/82, Al-Ahli de Taiz 1985/86 (a Wikipédia dá o Al-Shorta de Sanaa), Al-Yarmuk Al-Rawda (Al-Yarmouk) 1988/89 e 1989/90; Iêmen do Sul (1970/71 a 1989/90) — Al-Tilal 1970/71, 1976/77, 1979/80, 1981/82, 1982/83 e 1986/87, Shabab Al-Jeel 1974/75, Al-Wahda de Áden 1975/76, 1987/88 e 1988/89, Shabab Al-Jeel e Al-Ahli de Hodeida divididos em 1978/79, Al-Shorta de Áden 1983/84, Al-Shula 1989/90 (a RSSSF põe os clubes de Hodeida, do Norte, na coluna do Sul em 1974/75 e 1978/79; a Wikipédia deixa em branco)
 
 ## 2. Edições, fontes e regras
@@ -23,7 +23,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Fontes:** RSSSF (`data/coleta/yem-1/rsssf/`, pasta `tablesy/`: a lista de campeões e as 26 páginas de temporada, de `yemen91.html` a `yemen2024.html`; a `yemen2022.html` é a liga de 2021); ogol (competição "campeonato-do-iemen", id 3339: jogos só na final de 1999/2000, na final de 2019/20, em 2021, rótulo "2020/21", e em 2023/24; as outras edições vêm vazias; em `data/coleta/yem-1/ogol/` e `data/cache/ogol-yem-1/`); Wikipédia em inglês (o artigo da liga, com os campeões, vices, 3º e artilheiros; os artigos das temporadas, com a tabela, parcial em 1998-99, 2000-01 e 2002; os artigos dos clubes, em `data/coleta/yem-1/wikipedia/clubes/`).
 
-**Clubes:** 52, todos do Iêmen. Nome da RSSSF, com hífen no "Al-"; com a cidade em português quando o nome se repete no país ou já existe em outro país (Al-Ahli de Sanaa, de Taiz, de Hodeida e de Ghayl Ba Wazir; Al-Wahda de Sanaa e de Áden; Al-Sha'ab de Ibb e de Sanaa; Al-Hilal de Hodeida; Al-Ittihad de Ibb; Al-Taliya de Taiz e de Lahij; Al-Shorta, Al-Minaa e Al-Nasr de Áden...); com o país quando a cidade não é conhecida (os clubes da fase regional de 2019/20: Al-Ain, Al-Intilaq, Al-Fath e Al-Tadamun "(Iêmen)"). Identidade pela regra D-29 a (motivos no `coleta/yem-1/clubes_yem.py`): Al-Yarmuk Al-Rawda = Al-Yarmouk (Sanaa); Al-Shula = Al-Shoala = Shula; 22 May = May 22; Al-Tadamun Hadramaut = Al-Tadamon (Mukalla); Al-Samoon = Al-Samoun (Shihr) (a confirmar); Al-Salam de Al-Garfa = o Al-Salam do grupo de Mukalla de 2019/20 (a confirmar); separados: Al-Ahli de Hodeida ≠ Al-Hilal de Hodeida (a Wikipédia liga o primeiro ao artigo do segundo em quatro temporadas, um erro: os dois estão na tabela de 2000/01), Al-Mukalla ≠ Al-Sha'ab Hadramaut.
+**Clubes:** 51, todos do Iêmen. Nome da RSSSF, com hífen no "Al-"; com a cidade em português quando o nome se repete no país ou já existe em outro país (Al-Ahli de Sanaa, de Taiz, de Hodeida e de Ghayl Ba Wazir; Al-Wahda de Sanaa e de Áden; Al-Sha'ab de Ibb e de Sanaa; Al-Hilal de Hodeida; Al-Ittihad de Ibb; Al-Taliya de Taiz e de Lahij; Al-Shorta, Al-Minaa de Áden...); os clubes da fase regional de 2019/20 com a cidade que o YemSport (a fonte da RSSSF) põe no nome (Al-Ain de Abyan, Al-Intilaq de Lahij, Al-Fath de Dhamar, Al-Tadamun de Al-Qaida; decisão do Guilherme de 24/12/2026). Identidade pela regra D-29 a (motivos no `coleta/yem-1/clubes_yem.py`): Al-Yarmuk Al-Rawda = Al-Yarmouk (Sanaa); Al-Shula = Al-Shoala = Shula; 22 May = May 22; Al-Tadamun Hadramaut = Al-Tadamon (Mukalla); Al-Samoon = Al-Samoun (Shihr) (a confirmar); Al-Salam de Al-Garfa = o Al-Salam do grupo de Mukalla de 2019/20 (confirmado pelo YemSport); Al-Nasir de Al-Dhale = o "Al-Nasr (Aden)" da RSSSF no grupo Aden 2 de 2019/20 (o YemSport: "Nasr Al-Dhale"; decisão do Guilherme de 24/12/2026); separados: Al-Ahli de Hodeida ≠ Al-Hilal de Hodeida (a Wikipédia liga o primeiro ao artigo do segundo em quatro temporadas, um erro: os dois estão na tabela de 2000/01), Al-Mukalla ≠ Al-Sha'ab Hadramaut.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogos anulados e de clubes excluídos ficam de fora, e o excluído sai da tabela. Jogos: a RSSSF; o ogol só confere. O mando é o da lista da RSSSF; quando ela põe o mesmo clube em casa nos dois jogos do par, fica a lista, com a nota (não há matriz de resultados). Correções com prova em `coleta/yem-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, a final, o 3º lugar, os semifinalistas e depois cada fase (os números somam as tabelas das fases de grupos). Pontos por vitória tirados da tabela (2 até 1993/94, 3 depois). Rebaixado: o marcado na tabela (e os da repescagem de 1999/2000 e 2021). Artilheiro: o publicado pela RSSSF (1991/92 a 1996/97 e 1999/2000) ou pela lista de campeões da Wikipédia (até 2011/12).
 
@@ -235,8 +235,9 @@ dentro do país (Al-Ahli, Al-Wahda, Al-Sha'ab, Al-Taliya, Al-Tadamun) e com outr
 Al-Ittihad, Al-Shabab, Al-Shorta, Al-Minaa, Al-Majd, Al-Najma, Al-Nasr, Al-Salam, Al-Rasheed, Al-Taawun, Al-Urooba,
 Al-Ain, Al-Intilaq, Al-Fath já estão no banco ou nos pacotes): esses levam a cidade em português, "Al-Ahli de Sanaa",
 "Al-Wahda de Áden", "Al-Sha'ab de Ibb", "Al-Hilal de Hodeida". Os nomes que já dizem a região ficam como são
-("Al-Sha'ab Hadramaut", "Al-Tadamun Hadramaut", "Hassan Abyan"). Sem a cidade conhecida, o país: "Al-Ain (Iêmen)",
-"Al-Intilaq (Iêmen)", "Al-Fath (Iêmen)", "Al-Tadamun (Iêmen)" (clubes que só aparecem na fase regional de 2019/20).
+("Al-Sha'ab Hadramaut", "Al-Tadamun Hadramaut", "Hassan Abyan"). Os clubes que só aparecem na fase regional de
+2019/20 levam a cidade que o YemSport (a fonte da RSSSF) põe no nome: "Al-Ain de Abyan", "Al-Intilaq de Lahij", "Al-Fath
+de Dhamar", "Al-Tadamun de Al-Qaida" (antes "(Iêmen)", sem a cidade; decisão do Guilherme de 24/12/2026).
 
 As páginas abreviam muito, com a cidade numa letra: "Wahda S" (Sanaa) e "Wahda A" (Áden), "Sha'ab I" (Ibb), "Sha'ab M"
 ou "Sha'ab H" (Hadramaut, de Mukalla), "Sha'ab S" (Sanaa), "Ahli H" (Hodeida), "Ahli T" (Taiz), "Shabab B" (Al-Bayda),
@@ -265,14 +266,25 @@ pelos números:
   - Al-Samoon = Al-Samoun (Shihr) (1990/91, 1991/92) = Samoon (2023/24): o mesmo nome, de Hadramaut (a confirmar: a
     Wikipédia liga a um artigo de desambiguação, "Samaon");
   - Al-Salam de Al-Garfa = Salam (al-Garfa) (2009/10, 2023/24) = Al-Salam do grupo de Mukalla da fase regional de
-    2019/20 (o grupo de Hadramaut, com o Al-Shibam; a confirmar);
+    2019/20 (o grupo de Hadramaut, com o Al-Shibam). Confirmado em 24/12/2026 pelo YemSport, a fonte da RSSSF
+    (yemsport.com/t.asp?id=212, cópias do Archive de 2021): o "تجمع المكلا" tem o "سلام الغرفة" (Salam Al-Garfa) e
+    os jogos dele (2-1 no Al-Jazaa em 20/09/2019, 0-3 com o Sha'ab Hadramaut);
   - Al-Ahli de Hodeida = Al-Ahly (Hudayda) (2019/20);
+  - Al-Nasir de Al-Dhale = Al-Nasir (al-Dalaa) (2007) = "Al-Nasr (Aden)" do grupo Aden 2 da fase regional de 2019/20:
+    o YemSport (t.asp?id=212, cópias do Archive de 2021) dá "نصر الضالع" (Nasr Al-Dhale) na lista e nos jogos do grupo
+    (Wahda Aden 4-1 Nasr Al-Dhale, 05/08/2019) e nenhum Nasr de Áden; a lista de fundação da RSSSF tem "1945 Al-Nassr
+    SC (Ad-Dali)". Decisão do Guilherme de 24/12/2026 (antes, um "Al-Nasr de Áden" à parte);
+- as cidades da fase regional de 2019/20, pelo YemSport (t.asp?id=212&S=0 e &S=-2, em data/cache/ident-yem-1/): "العين
+  أبين" (Al-Ain de Abyan, grupo Aden 2), "الإنطلاق لحج" (Al-Intilaq de Lahij, grupo Aden 1), "فتح ذمار" (Al-Fath de
+  Dhamar, grupo Sanaa 2; a RSSSF yemenfound tem "1970 Fath (Dhamar)"), "تضامن القاعدة" (Al-Tadamun de Al-Qaida, de
+  Al-Qa'idah, grupo de Ibb) e "الجزع المهرة" (o Al-Jazaa, de Al-Mahra, no grupo de Mukalla); os jogos batem com a RSSSF
+  (Shamsan 4-0 Intilaq, 22 May 7-1 Fath, Ittihad Ibb 3-1 Tadamun). Decisão do Guilherme de 24/12/2026;
 - separados (os dois na mesma tabela): Al-Ahli de Hodeida ≠ Al-Hilal de Hodeida (os dois em 2000/01 e no grupo de
   Hudaydah de 2019/20; a Wikipédia de 1983-84, 1994-95, 1997-98 e 1999-2000 liga o "Al-Ahli Hudayda" ao artigo do
   Al-Hilal Al-Sahili, um erro, e o ogol de 2021 chama o Al-Hilal de "Al Ahli Hudayda"); Al-Mukalla ≠ Al-Sha'ab
   Hadramaut (1990/91); Al-Wahda de Sanaa ≠ Al-Wahda de Áden; Al-Sha'ab de Ibb ≠ Al-Sha'ab de Sanaa ≠ Al-Sha'ab
   Hadramaut; Al-Ahli de Sanaa ≠ de Taiz ≠ de Hodeida ≠ de Ghayl Ba Wazir; Al-Taliya de Taiz ≠ Al-Taliya de Lahij;
-  Al-Tadamun Hadramaut ≠ Al-Tadamun de Shabwa ≠ Al-Tadamun (Iêmen) (o do grupo de Ibb de 2019/20); Shabab Al-Jeel
+  Al-Tadamun Hadramaut ≠ Al-Tadamun de Shabwa ≠ Al-Tadamun de Al-Qaida (o do grupo de Ibb de 2019/20); Shabab Al-Jeel
   (Hodeida) ≠ Al-Jeel Al-Saeid (Abyan) ≠ Al-Shabab de Hodeida (1990/91) ≠ Al-Shabab de Al-Bayda;
 - nenhuma compra de vaga ou refundação conhecida entre os clubes do pacote.
 ```
@@ -292,7 +304,7 @@ pelos números:
 - Edições sem os jogos: só as tabelas nos grupos de 1990/91, de 1991/92 a 1997/98, em 2010/11, em 2011/12 e nas duas fases de grupos de 2019/20. Faltam ainda 43 jogos de 1998/99, 121 de 2000/01 e 15 de 2002, sem resultado na RSSSF. O yemsport.com (a fonte da RSSSF) ou o kooora.com resolveriam.
 - Sem a data de cada jogo, só o intervalo dos dias da rodada: a maior parte de 1998/99, 1999/2000, 2002/03 e 2003/04. Há também 44 pares com o mesmo mandante nos dois jogos na lista da RSSSF (28 só em 2002/03), sem matriz de resultados para decidir o mando. O kooora resolveria.
 - 2002/03: o Al-Ahli de Hodeida x Al-Ahli de Sanaa da 15ª rodada vem 0-1, e a tabela da RSSSF só fecha com 1-0. Ficou a lista. Os autores dos gols de 2002/03 estão incompletos (103 de 314), e não há autores antes de 2002/03 nem depois de 2005.
-- Identidade a confirmar: o Al-Samoun (Shihr) de 1990/91 a 1991/92 = o Samoon de 2023/24; o Al-Salam do grupo de Mukalla de 2019/20 = o Al-Salam de Al-Garfa. As cidades do Al-Ain, Al-Intilaq, Al-Fath e Al-Tadamun "(Iêmen)", da fase regional de 2019/20, também faltam. As páginas dos clubes no kooora resolveriam.
+- Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Al-Samoon (Al-Samoun de 1990/91 e 1991/92; Samoon de 2023/24).
 
 ## 10. Arquivos e comandos
 

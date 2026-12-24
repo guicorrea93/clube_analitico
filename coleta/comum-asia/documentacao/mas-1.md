@@ -301,7 +301,11 @@ na Wikipédia em inglês (data/coleta/mas-1/wikipedia/clubes/, consulta de 16/12
   Negeri Sembilan = Negeri Sembilan FA ("NAZA" em 2005/06); Terengganu = Terengganu FA; Melaka United = Malacca FA
   (desfeito em 2022); Kelantan = Kelantan FA (desfeito em 2024); ATM = Armed Forces;
 - Johor Darul Ta'zim = Johor FC = PKENJ ("founded in 1972 as PKENJ FC, renamed Johor FC in 1996", nome atual em 2013)
-  ≠ Johor FA, o time estadual campeão de 1991 ("Johor"), que hoje é o Johor Darul Ta'zim II;
+  ≠ Johor FA, o time estadual campeão de 1991 ("Johor"), que hoje é o Johor Darul Ta'zim II (conferido em 24/12/2026:
+  a en do JDT II, "Origins as Johor FA (1955–2013)", "claimed the top-flight league title in 1991", "the historic Johor
+  FA state team was rebranded as Johor Darul Ta'zim II F.C." em 2014, e "Club's names: 1955–2006 Johor Football
+  Association ... 2014–present Johor Darul Ta'zim II"; a en do JDT não conta o título de 1991 e fala do "former Johor
+  FA" que ganhou a dobradinha);
 - separados: Kelantan ≠ Kelantan The Real Warriors (= Kelantan United, de 2016, = Kelantan Darul Naim, 2024; juntos
   pela decisão D-97 de 16/12/2026, MAS1-009: o artigo en "founded 2016 as MPKB-BRI UBeS FC, 2017 as Kelantan United
   FC, 2024 as Kelantan Darul Naim FC, 2025 as Kelantan The Real Warriors FC", o transfermarkt com um clube só, verein
@@ -328,7 +332,6 @@ na Wikipédia em inglês (data/coleta/mas-1/wikipedia/clubes/, consulta de 16/12
 
 - Sem os jogos de 1982 a 1986, 1988, 1990 a 1993, 2011 e 2012: a RSSSF só tem as tabelas, e o arquivo dimos (1986, 1988, 1990 a 1992) e as fontes únicas de 2011 (Soccerway) e 2012 (transfermarkt) não fecham com a tabela da RSSSF e ficam fora (D-98; decisão do Guilherme de 24/12); 1994, 1995 e 1996 com parte dos jogos; 1982 só com os 3 primeiros; 1991 só com os pontos. Fonte que resolveria: o arquivo da FAM (fam.org.my), o New Straits Times (arquivo) ou o Utusan.
 - Diferenças com a matriz da Wikipédia em 2005 (28 placares, provavelmente o mando trocado em um dos dois), listadas na edição; os mandos repetidos de 1997 e 1998 só têm a RSSSF (MAS1-018); o artilheiro de 2023 fica de fora (as fontes dão 22 e 23).
-- Identidade a confirmar: o Johor FA (campeão de 1991) é hoje o Johor Darul Ta'zim II, o time B do JDT.
 - Autores dos gols só nos jogos da RSSSF que os têm (o transfermarkt não tem autores antes de 2017); sem cartões, estádio e público. Fonte que resolveria: o site da Malaysian Football League (malaysianfootballleague.com) ou o FBref.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/mas-1.md`):
