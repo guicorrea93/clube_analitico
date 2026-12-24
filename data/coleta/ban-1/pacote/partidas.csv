@@ -1658,138 +1658,138 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200910-0154,2009/10,Liga,,26,2010-06-03,,Farashganj SC,Arambagh KS,0,0,,,,,,,RSSSF,bang2010,,
 200910-0155,2009/10,Liga,,26,2010-06-04,,Rahmatganj MFS,Abahani de Chittagong,5,1,,,,,,,RSSSF,bang2010,,
 200910-0156,2009/10,Liga,,26,2010-06-05,,Beanibazar SC,Muktijoddha Sangsad KC,2,3,,,,,,,RSSSF,bang2010,,
-201011-0001,2010/11,Liga,,1,2010-12-27,21:00,Abahani de Dhaka,Dhanmondi SC,0,0,,,,,,,ogol,ogol:11784793,,
-201011-0002,2010/11,Liga,,1,2010-12-28,21:00,Mohammedan de Dhaka,Abahani de Chittagong,1,0,,,,,,,ogol,ogol:11784794,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0003,2010/11,Liga,,1,2010-12-29,21:00,Feni SC,Mohammedan de Chittagong,1,2,,,,,,,ogol,ogol:11784795,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0004,2010/11,Liga,,1,2010-12-30,21:00,Sheikh Russel KC,Farashganj SC,1,0,,,,,,,ogol,ogol:11784796,,
-201011-0005,2010/11,Liga,,1,2010-12-30,21:00,Muktijoddha Sangsad KC,Brothers Union,2,0,,,,,,,ogol,ogol:11784797,,
-201011-0006,2010/11,Liga,,1,2011-01-01,21:00,Arambagh KS,Rahmatganj MFS,1,2,,,,,,,ogol,ogol:11784798,,
-201011-0007,2010/11,Liga,,2,2011-01-02,21:00,Abahani de Dhaka,Abahani de Chittagong,1,0,,,,,,,ogol,ogol:11784799,,
-201011-0008,2010/11,Liga,,2,2011-01-03,21:00,Mohammedan de Chittagong,Sheikh Russel KC,0,3,,,,,,,ogol,ogol:11784800,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0009,2010/11,Liga,,2,2011-01-03,21:00,Farashganj SC,Mohammedan de Dhaka,0,1,,,,,,,ogol,ogol:11784801,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0010,2010/11,Liga,,2,2011-01-04,21:00,Rahmatganj MFS,Feni SC,1,1,,,,,,,ogol,ogol:11784802,,
-201011-0011,2010/11,Liga,,2,2011-01-05,21:00,Brothers Union,Arambagh KS,0,0,,,,,,,ogol,ogol:11784803,,
-201011-0012,2010/11,Liga,,2,2011-01-06,21:00,Dhanmondi SC,Muktijoddha Sangsad KC,2,0,,,,,,,ogol,ogol:11784804,,
-201011-0013,2010/11,Liga,,3,2011-01-07,21:00,Abahani de Dhaka,Farashganj SC,0,1,,,,,,,ogol,ogol:11784805,,
-201011-0014,2010/11,Liga,,3,2011-01-08,21:00,Mohammedan de Dhaka,Mohammedan de Chittagong,2,1,,,,,,,ogol,ogol:11784806,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0015,2010/11,Liga,,3,2011-01-09,21:00,Feni SC,Brothers Union,0,0,,,,,,,ogol,ogol:11784807,,
-201011-0016,2010/11,Liga,,3,2011-01-09,21:00,Sheikh Russel KC,Rahmatganj MFS,1,0,,,,,,,ogol,ogol:11784808,,
-201011-0017,2010/11,Liga,,3,2011-01-10,21:00,Abahani de Chittagong,Dhanmondi SC,1,1,,,,,,,ogol,ogol:11784809,,
-201011-0018,2010/11,Liga,,3,2011-01-10,21:00,Arambagh KS,Muktijoddha Sangsad KC,0,1,,,,,,,ogol,ogol:11784810,,
-201011-0019,2010/11,Liga,,4,2011-01-13,21:00,Mohammedan de Chittagong,Abahani de Dhaka,1,2,,,,,,,ogol,ogol:11784811,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0020,2010/11,Liga,,4,2011-01-14,21:00,Rahmatganj MFS,Mohammedan de Dhaka,2,0,,,,,,,ogol,ogol:11784812,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0021,2010/11,Liga,,4,2011-01-15,21:00,Brothers Union,Sheikh Russel KC,2,2,,,,,,,ogol,ogol:11784813,,
-201011-0022,2010/11,Liga,,4,2011-01-16,21:00,Muktijoddha Sangsad KC,Feni SC,2,1,,,,,,,ogol,ogol:11784814,,
-201011-0023,2010/11,Liga,,4,2011-01-17,21:00,Dhanmondi SC,Arambagh KS,0,1,,,,,,,ogol,ogol:11784815,,
-201011-0024,2010/11,Liga,,4,2011-01-18,21:00,Farashganj SC,Abahani de Chittagong,1,0,,,,,,,ogol,ogol:11784816,,
-201011-0025,2010/11,Liga,,5,2011-01-21,21:00,Abahani de Dhaka,Rahmatganj MFS,4,1,,,,,,,ogol,ogol:11784817,,
-201011-0026,2010/11,Liga,,5,2011-01-22,21:00,Mohammedan de Dhaka,Brothers Union,0,2,,,,,,,ogol,ogol:11784818,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0027,2010/11,Liga,,5,2011-01-23,21:00,Feni SC,Arambagh KS,0,0,,,,,,,ogol,ogol:11784819,,
-201011-0028,2010/11,Liga,,5,2011-01-23,21:00,Abahani de Chittagong,Mohammedan de Chittagong,1,1,,,,,,,ogol,ogol:11784820,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0029,2010/11,Liga,,5,2011-01-24,21:00,Sheikh Russel KC,Muktijoddha Sangsad KC,0,3,,,,,,,ogol,ogol:11784821,,
-201011-0030,2010/11,Liga,,5,2011-01-25,21:00,Farashganj SC,Dhanmondi SC,0,2,,,,,,,ogol,ogol:11784822,,
-201011-0031,2010/11,Liga,,6,2011-01-27,21:00,Brothers Union,Abahani de Dhaka,0,1,,,,,,,ogol,ogol:11784823,,
-201011-0032,2010/11,Liga,,6,2011-01-28,21:00,Muktijoddha Sangsad KC,Mohammedan de Dhaka,1,0,,,,,,,ogol,ogol:11784824,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0033,2010/11,Liga,,6,2011-01-29,21:00,Arambagh KS,Sheikh Russel KC,1,1,,,,,,,ogol,ogol:11784825,,
-201011-0034,2010/11,Liga,,6,2011-01-30,21:00,Dhanmondi SC,Feni SC,1,0,,,,,,,ogol,ogol:11784826,,
-201011-0035,2010/11,Liga,,6,2011-01-31,21:00,Mohammedan de Chittagong,Farashganj SC,2,1,,,,,,,ogol,ogol:11784827,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0036,2010/11,Liga,,6,2011-01-31,21:00,Rahmatganj MFS,Abahani de Chittagong,1,0,,,,,,,ogol,ogol:11784828,,
-201011-0037,2010/11,Liga,,7,2011-02-03,21:00,Abahani de Dhaka,Muktijoddha Sangsad KC,0,0,,,,,,,ogol,ogol:11784829,,
-201011-0038,2010/11,Liga,,7,2011-02-04,21:00,Mohammedan de Dhaka,Arambagh KS,4,1,,,,,,,ogol,ogol:11784830,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0039,2010/11,Liga,,7,2011-02-05,21:00,Mohammedan de Chittagong,Dhanmondi SC,0,2,,,,,,,ogol,ogol:11784831,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0040,2010/11,Liga,,7,2011-02-05,21:00,Sheikh Russel KC,Feni SC,3,0,,,,,,,ogol,ogol:11784832,,
-201011-0041,2010/11,Liga,,7,2011-02-06,21:00,Abahani de Chittagong,Brothers Union,0,2,,,,,,,ogol,ogol:11784833,,
-201011-0042,2010/11,Liga,,7,2011-02-06,21:00,Farashganj SC,Rahmatganj MFS,0,1,,,,,,,ogol,ogol:11784834,,
-201011-0043,2010/11,Liga,,8,2011-02-09,21:00,Feni SC,Mohammedan de Dhaka,2,2,,,,,,,ogol,ogol:11784835,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0044,2010/11,Liga,,8,2011-02-09,21:00,Arambagh KS,Abahani de Dhaka,1,2,,,,,,,ogol,ogol:11784836,,
-201011-0045,2010/11,Liga,,8,2011-02-10,21:00,Dhanmondi SC,Sheikh Russel KC,0,0,,,,,,,ogol,ogol:11784837,,
-201011-0046,2010/11,Liga,,8,2011-02-11,21:00,Muktijoddha Sangsad KC,Abahani de Chittagong,3,2,,,,,,,ogol,ogol:11784838,,
-201011-0047,2010/11,Liga,,8,2011-02-12,21:00,Brothers Union,Farashganj SC,1,1,,,,,,,ogol,ogol:11784839,,
-201011-0048,2010/11,Liga,,8,2011-02-13,21:00,Rahmatganj MFS,Mohammedan de Chittagong,2,1,,,,,,,ogol,ogol:11784857,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0049,2010/11,Liga,,9,2011-02-27,20:00,Abahani de Dhaka,Feni SC,3,1,,,,,,,ogol,ogol:11784840,,
-201011-0050,2010/11,Liga,,9,2011-02-28,20:00,Abahani de Chittagong,Arambagh KS,1,2,,,,,,,ogol,ogol:11784841,,
-201011-0051,2010/11,Liga,,9,2011-02-28,20:00,Mohammedan de Dhaka,Sheikh Russel KC,0,1,,,,,,,ogol,ogol:11784842,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0052,2010/11,Liga,,9,2011-03-01,20:00,Mohammedan de Chittagong,Brothers Union,1,0,,,,,,,ogol,ogol:11784843,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0053,2010/11,Liga,,9,2011-03-01,20:00,Farashganj SC,Muktijoddha Sangsad KC,0,5,,,,,,,ogol,ogol:11784844,,
-201011-0054,2010/11,Liga,,9,2011-03-02,20:00,Rahmatganj MFS,Dhanmondi SC,1,2,,,,,,,ogol,ogol:11784845,,
-201011-0055,2010/11,Liga,,10,2011-03-03,20:00,Abahani de Chittagong,Feni SC,1,1,,,,,,,ogol,ogol:11784846,,
-201011-0056,2010/11,Liga,,10,2011-03-05,20:00,Sheikh Russel KC,Abahani de Dhaka,0,2,,,,,,,ogol,ogol:11784847,,
-201011-0057,2010/11,Liga,,10,2011-03-06,20:00,Arambagh KS,Farashganj SC,0,0,,,,,,,ogol,ogol:11784848,,
-201011-0058,2010/11,Liga,,10,2011-03-06,20:00,Dhanmondi SC,Mohammedan de Dhaka,1,0,,,,,,,ogol,ogol:11784849,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0059,2010/11,Liga,,10,2011-03-11,20:00,Brothers Union,Rahmatganj MFS,5,2,,,,,,,ogol,ogol:11784850,,
-201011-0060,2010/11,Liga,,10,2011-03-12,20:00,Muktijoddha Sangsad KC,Mohammedan de Chittagong,6,0,,,,,,,ogol,ogol:11784851,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0061,2010/11,Liga,,11,2011-03-13,20:00,Abahani de Chittagong,Sheikh Russel KC,1,1,,,,,,,ogol,ogol:11784852,,
-201011-0062,2010/11,Liga,,11,2011-03-13,20:00,Abahani de Dhaka,Mohammedan de Dhaka,1,0,,,,,,,ogol,ogol:11784853,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0063,2010/11,Liga,,11,2011-03-14,20:00,Farashganj SC,Feni SC,2,2,,,,,,,ogol,ogol:11784854,,
-201011-0064,2010/11,Liga,,11,2011-03-15,20:00,Rahmatganj MFS,Muktijoddha Sangsad KC,1,5,,,,,,,ogol,ogol:11784855,,
-201011-0065,2010/11,Liga,,11,2011-03-15,20:00,Brothers Union,Dhanmondi SC,1,2,,,,,,,ogol,ogol:11784856,,
-201011-0066,2010/11,Liga,,11,2011-03-16,20:00,Mohammedan de Chittagong,Arambagh KS,0,1,,,,,,,ogol,ogol:11784858,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0067,2010/11,Liga,,12,2011-04-27,19:00,Dhanmondi SC,Abahani de Dhaka,3,1,,,,,,,ogol,ogol:11784859,,
-201011-0068,2010/11,Liga,,12,2011-04-28,19:00,Abahani de Chittagong,Mohammedan de Dhaka,0,2,,,,,,,ogol,ogol:11784860,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0069,2010/11,Liga,,12,2011-04-29,19:00,Mohammedan de Chittagong,Feni SC,0,3,,,,,,,ogol,ogol:11784861,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0070,2010/11,Liga,,12,2011-04-29,19:00,Farashganj SC,Sheikh Russel KC,0,2,,,,,,,ogol,ogol:11784862,,
-201011-0071,2010/11,Liga,,12,2011-04-30,19:00,Rahmatganj MFS,Arambagh KS,0,4,,,,,,,ogol,ogol:11784863,,
-201011-0072,2010/11,Liga,,12,2011-05-02,19:00,Brothers Union,Muktijoddha Sangsad KC,1,4,,,,,,,ogol,ogol:11784864,,
-201011-0073,2010/11,Liga,,13,2011-05-03,19:00,Abahani de Chittagong,Abahani de Dhaka,0,2,,,,,,,ogol,ogol:11784865,,
-201011-0074,2010/11,Liga,,14,2011-05-03,19:00,Mohammedan de Chittagong,Mohammedan de Dhaka,2,2,,,,,,,ogol,ogol:11784871,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0075,2010/11,Liga,,13,2011-05-04,19:00,Feni SC,Rahmatganj MFS,2,1,,,,,,,ogol,ogol:11784866,,
-201011-0076,2010/11,Liga,,13,2011-05-05,19:00,Arambagh KS,Brothers Union,2,3,,,,,,,ogol,ogol:11784867,,
-201011-0077,2010/11,Liga,,13,2011-05-06,19:00,Muktijoddha Sangsad KC,Dhanmondi SC,1,1,,,,,,,ogol,ogol:11784868,,
-201011-0078,2010/11,Liga,,13,2011-05-07,19:00,Mohammedan de Dhaka,Farashganj SC,1,1,,,,,,,ogol,ogol:11784869,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0079,2010/11,Liga,,13,2011-05-07,19:00,Sheikh Russel KC,Mohammedan de Chittagong,2,1,,,,,,,ogol,ogol:11784870,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0080,2010/11,Liga,,14,2011-05-09,19:00,Brothers Union,Feni SC,2,0,,,,,,,ogol,ogol:11784872,,
-201011-0081,2010/11,Liga,,14,2011-05-09,19:00,Muktijoddha Sangsad KC,Arambagh KS,3,0,,,,,,,ogol,ogol:11784873,,
-201011-0082,2010/11,Liga,,14,2011-05-10,19:00,Farashganj SC,Abahani de Dhaka,2,4,,,,,,,ogol,ogol:11784874,,
-201011-0083,2010/11,Liga,,14,2011-05-10,19:00,Rahmatganj MFS,Sheikh Russel KC,2,2,,,,,,,ogol,ogol:11784875,,
-201011-0084,2010/11,Liga,,14,2011-05-11,19:00,Dhanmondi SC,Abahani de Chittagong,6,0,,,,,,,ogol,ogol:11784876,,
-201011-0085,2010/11,Liga,,15,2011-05-13,19:00,Abahani de Dhaka,Mohammedan de Chittagong,2,0,,,,,,,ogol,ogol:11784877,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0086,2010/11,Liga,,15,2011-05-13,19:00,Mohammedan de Dhaka,Rahmatganj MFS,3,1,,,,,,,ogol,ogol:11784878,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0087,2010/11,Liga,,15,2011-05-14,19:00,Sheikh Russel KC,Brothers Union,4,0,,,,,,,ogol,ogol:11784879,,
-201011-0088,2010/11,Liga,,15,2011-05-14,19:00,Feni SC,Muktijoddha Sangsad KC,0,2,,,,,,,ogol,ogol:11784880,,
-201011-0089,2010/11,Liga,,15,2011-05-15,19:00,Abahani de Chittagong,Farashganj SC,0,1,,,,,,,ogol,ogol:11784881,,
-201011-0090,2010/11,Liga,,15,2011-05-15,19:00,Arambagh KS,Dhanmondi SC,0,2,,,,,,,ogol,ogol:11784882,,
-201011-0091,2010/11,Liga,,16,2011-05-16,19:00,Rahmatganj MFS,Abahani de Dhaka,1,0,,,,,,,ogol,ogol:11784883,,
-201011-0092,2010/11,Liga,,16,2011-05-18,19:00,Brothers Union,Mohammedan de Dhaka,3,1,,,,,,,ogol,ogol:11784884,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0093,2010/11,Liga,,16,2011-05-19,19:00,Mohammedan de Chittagong,Abahani de Chittagong,0,0,,,,,,,ogol,ogol:11784885,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0094,2010/11,Liga,,16,2011-05-19,19:00,Arambagh KS,Feni SC,1,1,,,,,,,ogol,ogol:11784886,,
-201011-0095,2010/11,Liga,,16,2011-05-21,19:00,Muktijoddha Sangsad KC,Sheikh Russel KC,0,1,,,,,,,ogol,ogol:11784887,,
-201011-0096,2010/11,Liga,,16,2011-05-22,19:00,Dhanmondi SC,Farashganj SC,2,1,,,,,,,ogol,ogol:11784888,,
-201011-0097,2010/11,Liga,,17,2011-05-23,19:00,Abahani de Chittagong,Rahmatganj MFS,1,3,,,,,,,ogol,ogol:11784889,,
-201011-0098,2010/11,Liga,,17,2011-05-24,19:00,Mohammedan de Dhaka,Muktijoddha Sangsad KC,2,2,,,,,,,ogol,ogol:11784890,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0099,2010/11,Liga,,17,2011-05-25,19:00,Sheikh Russel KC,Arambagh KS,3,1,,,,,,,ogol,ogol:11784891,,
-201011-0100,2010/11,Liga,,17,2011-05-26,19:00,Feni SC,Dhanmondi SC,0,0,,,,,,,ogol,ogol:11784892,,
-201011-0101,2010/11,Liga,,17,2011-05-26,19:00,Farashganj SC,Mohammedan de Chittagong,0,0,,,,,,,ogol,ogol:11784893,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0102,2010/11,Liga,,17,2011-05-27,19:00,Abahani de Dhaka,Brothers Union,1,0,,,,,,,ogol,ogol:11784894,,
-201011-0103,2010/11,Liga,,18,2011-05-28,19:00,Feni SC,Sheikh Russel KC,1,2,,,,,,,ogol,ogol:11784895,,
-201011-0104,2010/11,Liga,,18,2011-05-28,19:00,Arambagh KS,Mohammedan de Dhaka,0,0,,,,,,,ogol,ogol:11784896,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0105,2010/11,Liga,,18,2011-05-28,19:00,Brothers Union,Abahani de Chittagong,3,1,,,,,,,ogol,ogol:11784897,,
-201011-0106,2010/11,Liga,,18,2011-05-30,19:00,Dhanmondi SC,Mohammedan de Chittagong,4,0,,,,,,,ogol,ogol:11784898,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0107,2010/11,Liga,,18,2011-06-01,19:00,Rahmatganj MFS,Farashganj SC,2,2,,,,,,,ogol,ogol:11784899,,
-201011-0108,2010/11,Liga,,18,2011-06-02,19:00,Muktijoddha Sangsad KC,Abahani de Dhaka,1,1,,,,,,,ogol,ogol:11784900,,
-201011-0109,2010/11,Liga,,19,2011-06-04,19:00,Mohammedan de Dhaka,Feni SC,3,2,,,,,,,ogol,ogol:11784901,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0110,2010/11,Liga,,19,2011-06-06,19:00,Mohammedan de Chittagong,Rahmatganj MFS,2,1,,,,,,,ogol,ogol:11784902,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0111,2010/11,Liga,,19,2011-06-06,19:00,Sheikh Russel KC,Dhanmondi SC,0,1,,,,,,,ogol,ogol:11784903,,
-201011-0112,2010/11,Liga,,19,2011-06-06,19:00,Farashganj SC,Brothers Union,2,1,,,,,,,ogol,ogol:11784904,,
-201011-0113,2010/11,Liga,,19,2011-06-07,19:00,Abahani de Chittagong,Muktijoddha Sangsad KC,0,3,,,,,,,ogol,ogol:11784905,,
-201011-0114,2010/11,Liga,,19,2011-06-08,19:00,Abahani de Dhaka,Arambagh KS,2,1,,,,,,,ogol,ogol:11784906,,
-201011-0115,2010/11,Liga,,20,2011-06-10,19:00,Sheikh Russel KC,Mohammedan de Dhaka,0,1,,,,,,,ogol,ogol:11784907,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0116,2010/11,Liga,,20,2011-06-11,19:00,Dhanmondi SC,Rahmatganj MFS,5,2,,,,,,,ogol,ogol:11784908,,
-201011-0117,2010/11,Liga,,20,2011-06-14,19:00,Brothers Union,Mohammedan de Chittagong,1,1,,,,,,,ogol,ogol:11784909,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0118,2010/11,Liga,,20,2011-06-15,19:00,Arambagh KS,Abahani de Chittagong,4,0,,,,,,,ogol,ogol:11784910,,
-201011-0119,2010/11,Liga,,20,2011-06-15,19:00,Muktijoddha Sangsad KC,Farashganj SC,1,1,,,,,,,ogol,ogol:11784911,,
-201011-0120,2010/11,Liga,,20,2011-06-16,19:00,Feni SC,Abahani de Dhaka,1,1,,,,,,,ogol,ogol:11784912,,
-201011-0121,2010/11,Liga,,21,2011-06-16,19:00,Mohammedan de Dhaka,Dhanmondi SC,1,3,,,,,,,ogol,ogol:11784913,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0122,2010/11,Liga,,21,2011-06-17,19:00,Rahmatganj MFS,Brothers Union,1,2,,,,,,,ogol,ogol:11784914,,
-201011-0123,2010/11,Liga,,21,2011-06-19,19:00,Feni SC,Abahani de Chittagong,1,0,,,,,,,ogol,ogol:11784915,,
-201011-0124,2010/11,Liga,,21,2011-06-20,19:00,Farashganj SC,Arambagh KS,0,2,,,,,,,ogol,ogol:11784916,,
-201011-0125,2010/11,Liga,,21,2011-06-20,19:00,Mohammedan de Chittagong,Muktijoddha Sangsad KC,1,2,,,,,,,ogol,ogol:11784917,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0126,2010/11,Liga,,21,2011-06-21,19:00,Abahani de Dhaka,Sheikh Russel KC,0,1,,,,,,,ogol,ogol:11784918,,
-201011-0127,2010/11,Liga,,22,2011-06-22,19:00,Dhanmondi SC,Brothers Union,2,2,,,,,,,ogol,ogol:11784919,,
-201011-0128,2010/11,Liga,,22,2011-06-24,19:00,Feni SC,Farashganj SC,2,1,,,,,,,ogol,ogol:11784920,,
-201011-0129,2010/11,Liga,,22,2011-06-24,19:00,Sheikh Russel KC,Abahani de Chittagong,5,0,,,,,,,ogol,ogol:11784921,,
-201011-0130,2010/11,Liga,,22,2011-06-24,19:00,Mohammedan de Dhaka,Abahani de Dhaka,0,0,,,,,,,ogol,ogol:11784922,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
-201011-0131,2010/11,Liga,,22,2011-06-25,19:00,Muktijoddha Sangsad KC,Rahmatganj MFS,5,1,,,,,,,ogol,ogol:11784923,,
-201011-0132,2010/11,Liga,,22,2011-06-25,19:00,Arambagh KS,Mohammedan de Chittagong,3,2,,,,,,,ogol,ogol:11784924,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0001,2010/11,Liga,,1,2010-12-27,,Abahani de Dhaka,Dhanmondi SC,0,0,,,,,,,ogol,ogol:11784793,,
+201011-0002,2010/11,Liga,,1,2010-12-28,,Mohammedan de Dhaka,Abahani de Chittagong,1,0,,,,,,,ogol,ogol:11784794,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0003,2010/11,Liga,,1,2010-12-29,,Feni SC,Mohammedan de Chittagong,1,2,,,,,,,ogol,ogol:11784795,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0004,2010/11,Liga,,1,2010-12-30,,Sheikh Russel KC,Farashganj SC,1,0,,,,,,,ogol,ogol:11784796,,
+201011-0005,2010/11,Liga,,1,2010-12-30,,Muktijoddha Sangsad KC,Brothers Union,2,0,,,,,,,ogol,ogol:11784797,,
+201011-0006,2010/11,Liga,,1,2011-01-01,,Arambagh KS,Rahmatganj MFS,1,2,,,,,,,ogol,ogol:11784798,,
+201011-0007,2010/11,Liga,,2,2011-01-02,,Abahani de Dhaka,Abahani de Chittagong,1,0,,,,,,,ogol,ogol:11784799,,
+201011-0008,2010/11,Liga,,2,2011-01-03,,Mohammedan de Chittagong,Sheikh Russel KC,0,3,,,,,,,ogol,ogol:11784800,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0009,2010/11,Liga,,2,2011-01-03,,Farashganj SC,Mohammedan de Dhaka,0,1,,,,,,,ogol,ogol:11784801,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0010,2010/11,Liga,,2,2011-01-04,,Rahmatganj MFS,Feni SC,1,1,,,,,,,ogol,ogol:11784802,,
+201011-0011,2010/11,Liga,,2,2011-01-05,,Brothers Union,Arambagh KS,0,0,,,,,,,ogol,ogol:11784803,,
+201011-0012,2010/11,Liga,,2,2011-01-06,,Dhanmondi SC,Muktijoddha Sangsad KC,2,0,,,,,,,ogol,ogol:11784804,,
+201011-0013,2010/11,Liga,,3,2011-01-07,,Abahani de Dhaka,Farashganj SC,0,1,,,,,,,ogol,ogol:11784805,,
+201011-0014,2010/11,Liga,,3,2011-01-08,,Mohammedan de Dhaka,Mohammedan de Chittagong,2,1,,,,,,,ogol,ogol:11784806,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0015,2010/11,Liga,,3,2011-01-09,,Feni SC,Brothers Union,0,0,,,,,,,ogol,ogol:11784807,,
+201011-0016,2010/11,Liga,,3,2011-01-09,,Sheikh Russel KC,Rahmatganj MFS,1,0,,,,,,,ogol,ogol:11784808,,
+201011-0017,2010/11,Liga,,3,2011-01-10,,Abahani de Chittagong,Dhanmondi SC,1,1,,,,,,,ogol,ogol:11784809,,
+201011-0018,2010/11,Liga,,3,2011-01-10,,Arambagh KS,Muktijoddha Sangsad KC,0,1,,,,,,,ogol,ogol:11784810,,
+201011-0019,2010/11,Liga,,4,2011-01-13,,Mohammedan de Chittagong,Abahani de Dhaka,1,2,,,,,,,ogol,ogol:11784811,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0020,2010/11,Liga,,4,2011-01-14,,Rahmatganj MFS,Mohammedan de Dhaka,2,0,,,,,,,ogol,ogol:11784812,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0021,2010/11,Liga,,4,2011-01-15,,Brothers Union,Sheikh Russel KC,2,2,,,,,,,ogol,ogol:11784813,,
+201011-0022,2010/11,Liga,,4,2011-01-16,,Muktijoddha Sangsad KC,Feni SC,2,1,,,,,,,ogol,ogol:11784814,,
+201011-0023,2010/11,Liga,,4,2011-01-17,,Dhanmondi SC,Arambagh KS,0,1,,,,,,,ogol,ogol:11784815,,
+201011-0024,2010/11,Liga,,4,2011-01-18,,Farashganj SC,Abahani de Chittagong,1,0,,,,,,,ogol,ogol:11784816,,
+201011-0025,2010/11,Liga,,5,2011-01-21,,Abahani de Dhaka,Rahmatganj MFS,4,1,,,,,,,ogol,ogol:11784817,,
+201011-0026,2010/11,Liga,,5,2011-01-22,,Mohammedan de Dhaka,Brothers Union,0,2,,,,,,,ogol,ogol:11784818,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0027,2010/11,Liga,,5,2011-01-23,,Feni SC,Arambagh KS,0,0,,,,,,,ogol,ogol:11784819,,
+201011-0028,2010/11,Liga,,5,2011-01-23,,Abahani de Chittagong,Mohammedan de Chittagong,1,1,,,,,,,ogol,ogol:11784820,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0029,2010/11,Liga,,5,2011-01-24,,Sheikh Russel KC,Muktijoddha Sangsad KC,0,3,,,,,,,ogol,ogol:11784821,,
+201011-0030,2010/11,Liga,,5,2011-01-25,,Farashganj SC,Dhanmondi SC,0,2,,,,,,,ogol,ogol:11784822,,
+201011-0031,2010/11,Liga,,6,2011-01-27,,Brothers Union,Abahani de Dhaka,0,1,,,,,,,ogol,ogol:11784823,,
+201011-0032,2010/11,Liga,,6,2011-01-28,,Muktijoddha Sangsad KC,Mohammedan de Dhaka,1,0,,,,,,,ogol,ogol:11784824,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0033,2010/11,Liga,,6,2011-01-29,,Arambagh KS,Sheikh Russel KC,1,1,,,,,,,ogol,ogol:11784825,,
+201011-0034,2010/11,Liga,,6,2011-01-30,,Dhanmondi SC,Feni SC,1,0,,,,,,,ogol,ogol:11784826,,
+201011-0035,2010/11,Liga,,6,2011-01-31,,Mohammedan de Chittagong,Farashganj SC,2,1,,,,,,,ogol,ogol:11784827,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0036,2010/11,Liga,,6,2011-01-31,,Rahmatganj MFS,Abahani de Chittagong,1,0,,,,,,,ogol,ogol:11784828,,
+201011-0037,2010/11,Liga,,7,2011-02-03,,Abahani de Dhaka,Muktijoddha Sangsad KC,0,0,,,,,,,ogol,ogol:11784829,,
+201011-0038,2010/11,Liga,,7,2011-02-04,,Mohammedan de Dhaka,Arambagh KS,4,1,,,,,,,ogol,ogol:11784830,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0039,2010/11,Liga,,7,2011-02-05,,Mohammedan de Chittagong,Dhanmondi SC,0,2,,,,,,,ogol,ogol:11784831,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0040,2010/11,Liga,,7,2011-02-05,,Sheikh Russel KC,Feni SC,3,0,,,,,,,ogol,ogol:11784832,,
+201011-0041,2010/11,Liga,,7,2011-02-06,,Abahani de Chittagong,Brothers Union,0,2,,,,,,,ogol,ogol:11784833,,
+201011-0042,2010/11,Liga,,7,2011-02-06,,Farashganj SC,Rahmatganj MFS,0,1,,,,,,,ogol,ogol:11784834,,
+201011-0043,2010/11,Liga,,8,2011-02-09,,Feni SC,Mohammedan de Dhaka,2,2,,,,,,,ogol,ogol:11784835,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0044,2010/11,Liga,,8,2011-02-09,,Arambagh KS,Abahani de Dhaka,1,2,,,,,,,ogol,ogol:11784836,,
+201011-0045,2010/11,Liga,,8,2011-02-10,,Dhanmondi SC,Sheikh Russel KC,0,0,,,,,,,ogol,ogol:11784837,,
+201011-0046,2010/11,Liga,,8,2011-02-11,,Muktijoddha Sangsad KC,Abahani de Chittagong,3,2,,,,,,,ogol,ogol:11784838,,
+201011-0047,2010/11,Liga,,8,2011-02-12,,Brothers Union,Farashganj SC,1,1,,,,,,,ogol,ogol:11784839,,
+201011-0048,2010/11,Liga,,8,2011-02-13,,Rahmatganj MFS,Mohammedan de Chittagong,2,1,,,,,,,ogol,ogol:11784857,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0049,2010/11,Liga,,9,2011-02-27,,Abahani de Dhaka,Feni SC,3,1,,,,,,,ogol,ogol:11784840,,
+201011-0050,2010/11,Liga,,9,2011-02-28,,Abahani de Chittagong,Arambagh KS,1,2,,,,,,,ogol,ogol:11784841,,
+201011-0051,2010/11,Liga,,9,2011-02-28,,Mohammedan de Dhaka,Sheikh Russel KC,0,1,,,,,,,ogol,ogol:11784842,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0052,2010/11,Liga,,9,2011-03-01,,Mohammedan de Chittagong,Brothers Union,1,0,,,,,,,ogol,ogol:11784843,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0053,2010/11,Liga,,9,2011-03-01,,Farashganj SC,Muktijoddha Sangsad KC,0,5,,,,,,,ogol,ogol:11784844,,
+201011-0054,2010/11,Liga,,9,2011-03-02,,Rahmatganj MFS,Dhanmondi SC,1,2,,,,,,,ogol,ogol:11784845,,
+201011-0055,2010/11,Liga,,10,2011-03-03,,Abahani de Chittagong,Feni SC,1,1,,,,,,,ogol,ogol:11784846,,
+201011-0056,2010/11,Liga,,10,2011-03-05,,Sheikh Russel KC,Abahani de Dhaka,0,2,,,,,,,ogol,ogol:11784847,,
+201011-0057,2010/11,Liga,,10,2011-03-06,,Arambagh KS,Farashganj SC,0,0,,,,,,,ogol,ogol:11784848,,
+201011-0058,2010/11,Liga,,10,2011-03-06,,Dhanmondi SC,Mohammedan de Dhaka,1,0,,,,,,,ogol,ogol:11784849,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0059,2010/11,Liga,,10,2011-03-11,,Brothers Union,Rahmatganj MFS,5,2,,,,,,,ogol,ogol:11784850,,
+201011-0060,2010/11,Liga,,10,2011-03-12,,Muktijoddha Sangsad KC,Mohammedan de Chittagong,6,0,,,,,,,ogol,ogol:11784851,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0061,2010/11,Liga,,11,2011-03-13,,Abahani de Chittagong,Sheikh Russel KC,1,1,,,,,,,ogol,ogol:11784852,,
+201011-0062,2010/11,Liga,,11,2011-03-13,,Abahani de Dhaka,Mohammedan de Dhaka,1,0,,,,,,,ogol,ogol:11784853,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0063,2010/11,Liga,,11,2011-03-14,,Farashganj SC,Feni SC,2,2,,,,,,,ogol,ogol:11784854,,
+201011-0064,2010/11,Liga,,11,2011-03-15,,Rahmatganj MFS,Muktijoddha Sangsad KC,1,5,,,,,,,ogol,ogol:11784855,,
+201011-0065,2010/11,Liga,,11,2011-03-15,,Brothers Union,Dhanmondi SC,1,2,,,,,,,ogol,ogol:11784856,,
+201011-0066,2010/11,Liga,,11,2011-03-16,,Mohammedan de Chittagong,Arambagh KS,0,1,,,,,,,ogol,ogol:11784858,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0067,2010/11,Liga,,12,2011-04-27,,Dhanmondi SC,Abahani de Dhaka,3,1,,,,,,,ogol,ogol:11784859,,
+201011-0068,2010/11,Liga,,12,2011-04-28,,Abahani de Chittagong,Mohammedan de Dhaka,0,2,,,,,,,ogol,ogol:11784860,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0069,2010/11,Liga,,12,2011-04-29,,Mohammedan de Chittagong,Feni SC,0,3,,,,,,,ogol,ogol:11784861,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0070,2010/11,Liga,,12,2011-04-29,,Farashganj SC,Sheikh Russel KC,0,2,,,,,,,ogol,ogol:11784862,,
+201011-0071,2010/11,Liga,,12,2011-04-30,,Rahmatganj MFS,Arambagh KS,0,4,,,,,,,ogol,ogol:11784863,,
+201011-0072,2010/11,Liga,,12,2011-05-02,,Brothers Union,Muktijoddha Sangsad KC,1,4,,,,,,,ogol,ogol:11784864,,
+201011-0073,2010/11,Liga,,13,2011-05-03,,Abahani de Chittagong,Abahani de Dhaka,0,2,,,,,,,ogol,ogol:11784865,,
+201011-0074,2010/11,Liga,,14,2011-05-03,,Mohammedan de Chittagong,Mohammedan de Dhaka,2,2,,,,,,,ogol,ogol:11784871,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0075,2010/11,Liga,,13,2011-05-04,,Feni SC,Rahmatganj MFS,2,1,,,,,,,ogol,ogol:11784866,,
+201011-0076,2010/11,Liga,,13,2011-05-05,,Arambagh KS,Brothers Union,2,3,,,,,,,ogol,ogol:11784867,,
+201011-0077,2010/11,Liga,,13,2011-05-06,,Muktijoddha Sangsad KC,Dhanmondi SC,1,1,,,,,,,ogol,ogol:11784868,,
+201011-0078,2010/11,Liga,,13,2011-05-07,,Mohammedan de Dhaka,Farashganj SC,1,1,,,,,,,ogol,ogol:11784869,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0079,2010/11,Liga,,13,2011-05-07,,Sheikh Russel KC,Mohammedan de Chittagong,2,1,,,,,,,ogol,ogol:11784870,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0080,2010/11,Liga,,14,2011-05-09,,Brothers Union,Feni SC,2,0,,,,,,,ogol,ogol:11784872,,
+201011-0081,2010/11,Liga,,14,2011-05-09,,Muktijoddha Sangsad KC,Arambagh KS,3,0,,,,,,,ogol,ogol:11784873,,
+201011-0082,2010/11,Liga,,14,2011-05-10,,Farashganj SC,Abahani de Dhaka,2,4,,,,,,,ogol,ogol:11784874,,
+201011-0083,2010/11,Liga,,14,2011-05-10,,Rahmatganj MFS,Sheikh Russel KC,2,2,,,,,,,ogol,ogol:11784875,,
+201011-0084,2010/11,Liga,,14,2011-05-11,,Dhanmondi SC,Abahani de Chittagong,6,0,,,,,,,ogol,ogol:11784876,,
+201011-0085,2010/11,Liga,,15,2011-05-13,,Abahani de Dhaka,Mohammedan de Chittagong,2,0,,,,,,,ogol,ogol:11784877,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0086,2010/11,Liga,,15,2011-05-13,,Mohammedan de Dhaka,Rahmatganj MFS,3,1,,,,,,,ogol,ogol:11784878,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0087,2010/11,Liga,,15,2011-05-14,,Sheikh Russel KC,Brothers Union,4,0,,,,,,,ogol,ogol:11784879,,
+201011-0088,2010/11,Liga,,15,2011-05-14,,Feni SC,Muktijoddha Sangsad KC,0,2,,,,,,,ogol,ogol:11784880,,
+201011-0089,2010/11,Liga,,15,2011-05-15,,Abahani de Chittagong,Farashganj SC,0,1,,,,,,,ogol,ogol:11784881,,
+201011-0090,2010/11,Liga,,15,2011-05-15,,Arambagh KS,Dhanmondi SC,0,2,,,,,,,ogol,ogol:11784882,,
+201011-0091,2010/11,Liga,,16,2011-05-16,,Rahmatganj MFS,Abahani de Dhaka,1,0,,,,,,,ogol,ogol:11784883,,
+201011-0092,2010/11,Liga,,16,2011-05-18,,Brothers Union,Mohammedan de Dhaka,3,1,,,,,,,ogol,ogol:11784884,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0093,2010/11,Liga,,16,2011-05-19,,Mohammedan de Chittagong,Abahani de Chittagong,0,0,,,,,,,ogol,ogol:11784885,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0094,2010/11,Liga,,16,2011-05-19,,Arambagh KS,Feni SC,1,1,,,,,,,ogol,ogol:11784886,,
+201011-0095,2010/11,Liga,,16,2011-05-21,,Muktijoddha Sangsad KC,Sheikh Russel KC,0,1,,,,,,,ogol,ogol:11784887,,
+201011-0096,2010/11,Liga,,16,2011-05-22,,Dhanmondi SC,Farashganj SC,2,1,,,,,,,ogol,ogol:11784888,,
+201011-0097,2010/11,Liga,,17,2011-05-23,,Abahani de Chittagong,Rahmatganj MFS,1,3,,,,,,,ogol,ogol:11784889,,
+201011-0098,2010/11,Liga,,17,2011-05-24,,Mohammedan de Dhaka,Muktijoddha Sangsad KC,2,2,,,,,,,ogol,ogol:11784890,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0099,2010/11,Liga,,17,2011-05-25,,Sheikh Russel KC,Arambagh KS,3,1,,,,,,,ogol,ogol:11784891,,
+201011-0100,2010/11,Liga,,17,2011-05-26,,Feni SC,Dhanmondi SC,0,0,,,,,,,ogol,ogol:11784892,,
+201011-0101,2010/11,Liga,,17,2011-05-26,,Farashganj SC,Mohammedan de Chittagong,0,0,,,,,,,ogol,ogol:11784893,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0102,2010/11,Liga,,17,2011-05-27,,Abahani de Dhaka,Brothers Union,1,0,,,,,,,ogol,ogol:11784894,,
+201011-0103,2010/11,Liga,,18,2011-05-28,,Feni SC,Sheikh Russel KC,1,2,,,,,,,ogol,ogol:11784895,,
+201011-0104,2010/11,Liga,,18,2011-05-28,,Arambagh KS,Mohammedan de Dhaka,0,0,,,,,,,ogol,ogol:11784896,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0105,2010/11,Liga,,18,2011-05-28,,Brothers Union,Abahani de Chittagong,3,1,,,,,,,ogol,ogol:11784897,,
+201011-0106,2010/11,Liga,,18,2011-05-30,,Dhanmondi SC,Mohammedan de Chittagong,4,0,,,,,,,ogol,ogol:11784898,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0107,2010/11,Liga,,18,2011-06-01,,Rahmatganj MFS,Farashganj SC,2,2,,,,,,,ogol,ogol:11784899,,
+201011-0108,2010/11,Liga,,18,2011-06-02,,Muktijoddha Sangsad KC,Abahani de Dhaka,1,1,,,,,,,ogol,ogol:11784900,,
+201011-0109,2010/11,Liga,,19,2011-06-04,,Mohammedan de Dhaka,Feni SC,3,2,,,,,,,ogol,ogol:11784901,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0110,2010/11,Liga,,19,2011-06-06,,Mohammedan de Chittagong,Rahmatganj MFS,2,1,,,,,,,ogol,ogol:11784902,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0111,2010/11,Liga,,19,2011-06-06,,Sheikh Russel KC,Dhanmondi SC,0,1,,,,,,,ogol,ogol:11784903,,
+201011-0112,2010/11,Liga,,19,2011-06-06,,Farashganj SC,Brothers Union,2,1,,,,,,,ogol,ogol:11784904,,
+201011-0113,2010/11,Liga,,19,2011-06-07,,Abahani de Chittagong,Muktijoddha Sangsad KC,0,3,,,,,,,ogol,ogol:11784905,,
+201011-0114,2010/11,Liga,,19,2011-06-08,,Abahani de Dhaka,Arambagh KS,2,1,,,,,,,ogol,ogol:11784906,,
+201011-0115,2010/11,Liga,,20,2011-06-10,,Sheikh Russel KC,Mohammedan de Dhaka,0,1,,,,,,,ogol,ogol:11784907,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0116,2010/11,Liga,,20,2011-06-11,,Dhanmondi SC,Rahmatganj MFS,5,2,,,,,,,ogol,ogol:11784908,,
+201011-0117,2010/11,Liga,,20,2011-06-14,,Brothers Union,Mohammedan de Chittagong,1,1,,,,,,,ogol,ogol:11784909,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0118,2010/11,Liga,,20,2011-06-15,,Arambagh KS,Abahani de Chittagong,4,0,,,,,,,ogol,ogol:11784910,,
+201011-0119,2010/11,Liga,,20,2011-06-15,,Muktijoddha Sangsad KC,Farashganj SC,1,1,,,,,,,ogol,ogol:11784911,,
+201011-0120,2010/11,Liga,,20,2011-06-16,,Feni SC,Abahani de Dhaka,1,1,,,,,,,ogol,ogol:11784912,,
+201011-0121,2010/11,Liga,,21,2011-06-16,,Mohammedan de Dhaka,Dhanmondi SC,1,3,,,,,,,ogol,ogol:11784913,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0122,2010/11,Liga,,21,2011-06-17,,Rahmatganj MFS,Brothers Union,1,2,,,,,,,ogol,ogol:11784914,,
+201011-0123,2010/11,Liga,,21,2011-06-19,,Feni SC,Abahani de Chittagong,1,0,,,,,,,ogol,ogol:11784915,,
+201011-0124,2010/11,Liga,,21,2011-06-20,,Farashganj SC,Arambagh KS,0,2,,,,,,,ogol,ogol:11784916,,
+201011-0125,2010/11,Liga,,21,2011-06-20,,Mohammedan de Chittagong,Muktijoddha Sangsad KC,1,2,,,,,,,ogol,ogol:11784917,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0126,2010/11,Liga,,21,2011-06-21,,Abahani de Dhaka,Sheikh Russel KC,0,1,,,,,,,ogol,ogol:11784918,,
+201011-0127,2010/11,Liga,,22,2011-06-22,,Dhanmondi SC,Brothers Union,2,2,,,,,,,ogol,ogol:11784919,,
+201011-0128,2010/11,Liga,,22,2011-06-24,,Feni SC,Farashganj SC,2,1,,,,,,,ogol,ogol:11784920,,
+201011-0129,2010/11,Liga,,22,2011-06-24,,Sheikh Russel KC,Abahani de Chittagong,5,0,,,,,,,ogol,ogol:11784921,,
+201011-0130,2010/11,Liga,,22,2011-06-24,,Mohammedan de Dhaka,Abahani de Dhaka,0,0,,,,,,,ogol,ogol:11784922,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+201011-0131,2010/11,Liga,,22,2011-06-25,,Muktijoddha Sangsad KC,Rahmatganj MFS,5,1,,,,,,,ogol,ogol:11784923,,
+201011-0132,2010/11,Liga,,22,2011-06-25,,Arambagh KS,Mohammedan de Chittagong,3,2,,,,,,,ogol,ogol:11784924,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
 201213-0001,2012/13,Liga,,1,2012-11-13,,Abahani de Dhaka,Feni SC,3,0,,,,,,,RSSSF,bang2013,,
 201213-0002,2012/13,Liga,,1,2012-11-14,,Team BJMC,Dhanmondi SC,2,3,,,,,,,RSSSF,bang2013,,
 201213-0003,2012/13,Liga,,1,2012-11-14,,Mohammedan de Dhaka,Brothers Union,3,0,,,,,,,RSSSF,bang2013,,

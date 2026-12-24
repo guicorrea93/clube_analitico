@@ -27,13 +27,22 @@ from collections import defaultdict
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI.parent / "comum-asia"))
 sys.path.insert(0, str(AQUI))
 import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from clubes_ban import clube  # noqa: E402
 from explicacoes import ANULADOS_RSSSF, OGOL_CORRIGE, RETOMADA, SEM_DATA_RODADA  # noqa: E402
+from ogol import hora_local  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "ban-1"
+# Hora: o ogol dá a de Brasília; vai no fuso de Bangladesh (hora_local). Conferida em 24/12/2026. Hora de verdade: a da
+# 2015 do ogol bate com as caixas de jogo da Wikipédia (2014-15.txt, hora BDST) em 23 de 25 jogos casados depois da
+# conversão (0 antes). A 2010/11 (a única com o ogol no pacote) NÃO tem hora de verdade: os 132 jogos estão às 21:00,
+# 20:00 ou 19:00 de Brasília, que são todos meia-noite da Europa Central (mudam com o horário de verão do Brasil, em
+# 20/02/2011, e com o da Europa, em 27/03/2011; Bangladesh não tinha horário de verão). É a hora padrão do ogol: cai
+# às 04:00 ou 05:00 do dia seguinte em Daca e o hora_local a deixa vazia. Antes ela ia como se fosse a local.
+FUSO = "Asia/Dhaka"
 # clubes com todos os jogos anulados que a página não marca um a um (nenhum em Bangladesh)
 ANULADOS: dict = {}
 # o rótulo do ogol -> a temporada (o ogol usa sempre dois anos); None: a edição do ogol fica de fora ("2015/16" tem os
@@ -269,8 +278,8 @@ def ogol(tp: str) -> list[dict]:
         else:
             m, v = (OGOL_CORRIGE.get((tp, n), {}).get("clube") or _c(n, tp) for n in (o["mandante"], o["visitante"]))
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"],
-                           o["data"], "ogol", f"ogol:{o['id']}", hora=o.get("hora"), rodada=o.get("rodada"),
-                           secao=o.get("fase"), obs=obs))
+                           o["data"], "ogol", f"ogol:{o['id']}", hora=hora_local(o["data"], o.get("hora"), FUSO),
+                           rodada=o.get("rodada"), secao=o.get("fase"), obs=obs))
     return saida
 
 
