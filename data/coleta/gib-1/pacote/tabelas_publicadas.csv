@@ -11,23 +11,23 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1993/94,Liga,,2,Manchester Utd,Manchester 62,15,9,4,2,34,15,22,https://www.rsssf.org/tablesg/gib94.html
 1993/94,Liga,,3,Glacis Utd,Glacis United,15,6,1,8,26,25,13,https://www.rsssf.org/tablesg/gib94.html
 1993/94,Liga,,4,St. Theresia,St Theresa's,15,6,1,8,27,36,13,https://www.rsssf.org/tablesg/gib94.html
-1993/94,Liga,,5,St. Joseph,St Joseph's,15,6,1,8,32,43,13,https://www.rsssf.org/tablesg/gib94.html
+1993/94,Liga,,5,St. Joseph,St Joseph's (Gibraltar),15,6,1,8,32,43,13,https://www.rsssf.org/tablesg/gib94.html
 1993/94,Liga,,6,Sheffield,Sheffield (Gibraltar),15,2,1,12,17,45,5,https://www.rsssf.org/tablesg/gib94.html
 1994/95,Liga,,1,Manchester United,Manchester 62,15,8,5,2,36,15,21,https://www.rsssf.org/tablesg/gib95.html
 1994/95,Liga,,2,Glacis United,Glacis United,15,7,5,3,31,14,19,https://www.rsssf.org/tablesg/gib95.html
 1994/95,Liga,,3,St.Theresas,St Theresa's,15,7,4,4,29,25,18,https://www.rsssf.org/tablesg/gib95.html
 1994/95,Liga,,4,Lincoln,Lincoln Red Imps,15,5,4,6,19,23,14,https://www.rsssf.org/tablesg/gib95.html
-1994/95,Liga,,5,St.Joseph's,St Joseph's,15,4,3,8,24,33,11,https://www.rsssf.org/tablesg/gib95.html
+1994/95,Liga,,5,St.Joseph's,St Joseph's (Gibraltar),15,4,3,8,24,33,11,https://www.rsssf.org/tablesg/gib95.html
 1994/95,Liga,,6,Combined Services,Combined Services,15,3,1,11,19,48,7,https://www.rsssf.org/tablesg/gib95.html
 1998/99,Liga,,1,Manchester United,Manchester 62,12,9,2,1,49,6,29,https://www.rsssf.org/tablesg/gib99.html
 1998/99,Liga,,2,Glacis United,Glacis United,11,8,1,2,38,17,25,https://www.rsssf.org/tablesg/gib99.html
 1998/99,Liga,,3,Lincoln,Lincoln Red Imps,13,7,2,3,33,16,23,https://www.rsssf.org/tablesg/gib99.html
-1998/99,Liga,,4,St Joseph's,St Joseph's,11,5,1,5,41,31,16,https://www.rsssf.org/tablesg/gib99.html
+1998/99,Liga,,4,St Joseph's,St Joseph's (Gibraltar),11,5,1,5,41,31,16,https://www.rsssf.org/tablesg/gib99.html
 1998/99,Liga,,5,Combined Services,Combined Services,10,2,0,8,20,35,6,https://www.rsssf.org/tablesg/gib99.html
 1998/99,Liga,,6,St Theresas,St Theresa's,11,0,0,11,6,79,0,https://www.rsssf.org/tablesg/gib99.html
 1999/00,Liga,,1,Glacis United,Glacis United,20,15,2,3,61,22,47,https://www.rsssf.org/tablesg/gib00.html
 1999/00,Liga,,2,Manchester United,Manchester 62,20,12,2,6,45,34,38,https://www.rsssf.org/tablesg/gib00.html
-1999/00,Liga,,3,St Joseph's,St Joseph's,20,10,4,6,63,55,34,https://www.rsssf.org/tablesg/gib00.html
+1999/00,Liga,,3,St Joseph's,St Joseph's (Gibraltar),20,10,4,6,63,55,34,https://www.rsssf.org/tablesg/gib00.html
 1999/00,Liga,,4,Lincoln,Lincoln Red Imps,20,9,1,10,54,41,28,https://www.rsssf.org/tablesg/gib00.html
 1999/00,Liga,,5,Gibraltar United,Gibraltar United,20,6,6,8,46,43,24,https://www.rsssf.org/tablesg/gib00.html
 1999/00,Liga,,6,Lions,Lions Gibraltar,20,0,1,19,17,91,1,https://www.rsssf.org/tablesg/gib00.html
@@ -35,12 +35,12 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2000/01,Liga,,2,Manchester Eurobet,Manchester 62,24,16,6,2,64,19,54,https://www.rsssf.org/tablesg/gib01.html
 2000/01,Liga,,3,Glacis United,Glacis United,24,15,6,3,64,16,51,https://www.rsssf.org/tablesg/gib01.html
 2000/01,Liga,,4,Gibraltar United,Gibraltar United,24,10,5,9,54,33,35,https://www.rsssf.org/tablesg/gib01.html
-2000/01,Liga,,5,St.Joseph's FC,St Joseph's,24,7,2,15,44,73,23,https://www.rsssf.org/tablesg/gib01.html
+2000/01,Liga,,5,St.Joseph's FC,St Joseph's (Gibraltar),24,7,2,15,44,73,23,https://www.rsssf.org/tablesg/gib01.html
 2000/01,Liga,,6,Lions FC,Lions Gibraltar,24,4,1,19,29,96,13,https://www.rsssf.org/tablesg/gib01.html
 2000/01,Liga,,7,Pegasus FC,Europa Pegasus,24,2,1,21,28,93,7,https://www.rsssf.org/tablesg/gib01.html
 2001/02,Liga,,1,Gibraltar United Straits Overseas FC,Gibraltar United,21,16,3,2,60,21,51,https://www.rsssf.org/tablesg/gib02.html
 2001/02,Liga,,2,Lincoln ABG FC,Lincoln Red Imps,21,14,3,4,66,32,45,https://www.rsssf.org/tablesg/gib02.html
-2001/02,Liga,,3,St. Joseph's FC,St Joseph's,21,13,1,7,49,30,40,https://www.rsssf.org/tablesg/gib02.html
+2001/02,Liga,,3,St. Joseph's FC,St Joseph's (Gibraltar),21,13,1,7,49,30,40,https://www.rsssf.org/tablesg/gib02.html
 2001/02,Liga,,4,Glacis United FC,Glacis United,21,12,3,6,34,17,39,https://www.rsssf.org/tablesg/gib02.html
 2001/02,Liga,,5,Manchester United Eurobet FC,Manchester 62,21,8,6,7,32,33,30,https://www.rsssf.org/tablesg/gib02.html
 2001/02,Liga,,6,Rock Wolves FC,Rock Wolves,21,3,7,11,24,39,16,https://www.rsssf.org/tablesg/gib02.html
@@ -49,18 +49,18 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2002/03,Liga,,1,Newcastle FC,Lincoln Red Imps,15,9,3,3,56,24,30,https://www.rsssf.org/tablesg/gib03.html
 2002/03,Liga,,2,Manchester United,Manchester 62,15,8,3,4,42,24,27,https://www.rsssf.org/tablesg/gib03.html
 2002/03,Liga,,3,Glacis United,Glacis United,15,8,1,6,37,22,25,https://www.rsssf.org/tablesg/gib03.html
-2002/03,Liga,,4,St. Joseph's FC,St Joseph's,15,8,1,6,40,29,25,https://www.rsssf.org/tablesg/gib03.html
+2002/03,Liga,,4,St. Joseph's FC,St Joseph's (Gibraltar),15,8,1,6,40,29,25,https://www.rsssf.org/tablesg/gib03.html
 2002/03,Liga,,5,Gibraltar United,Gibraltar United,15,6,3,6,29,33,21,https://www.rsssf.org/tablesg/gib03.html
 2002/03,Liga,,6,Lions FC,Lions Gibraltar,15,0,1,14,7,79,1,https://www.rsssf.org/tablesg/gib03.html
 2003/04,Liga,,1,Newcastle FC,Lincoln Red Imps,15,11,2,2,54,17,35,https://www.rsssf.org/tablesg/gib04.html
 2003/04,Liga,,2,Gibraltar United,Gibraltar United,15,9,4,2,39,18,31,https://www.rsssf.org/tablesg/gib04.html
 2003/04,Liga,,3,Glacis United,Glacis United,15,7,4,4,30,24,25,https://www.rsssf.org/tablesg/gib04.html
 2003/04,Liga,,4,Manchester United,Manchester 62,15,6,3,6,37,24,21,https://www.rsssf.org/tablesg/gib04.html
-2003/04,Liga,,5,St. Joseph's FC,St Joseph's,15,4,3,8,33,36,15,https://www.rsssf.org/tablesg/gib04.html
+2003/04,Liga,,5,St. Joseph's FC,St Joseph's (Gibraltar),15,4,3,8,33,36,15,https://www.rsssf.org/tablesg/gib04.html
 2003/04,Liga,,6,Lions FC,Lions Gibraltar,15,0,0,15,6,80,0,https://www.rsssf.org/tablesg/gib04.html
 2004/05,Liga,,1,Newcastle FC,Lincoln Red Imps,15,12,1,2,47,11,37,https://www.rsssf.org/tablesg/gib05.html
 2004/05,Liga,,2,Glacis United,Glacis United,15,11,3,1,32,11,36,https://www.rsssf.org/tablesg/gib05.html
-2004/05,Liga,,3,St. Joseph's FC,St Joseph's,15,7,2,6,28,23,23,https://www.rsssf.org/tablesg/gib05.html
+2004/05,Liga,,3,St. Joseph's FC,St Joseph's (Gibraltar),15,7,2,6,28,23,23,https://www.rsssf.org/tablesg/gib05.html
 2004/05,Liga,,4,Manchester United,Manchester 62,15,5,2,8,29,19,17,https://www.rsssf.org/tablesg/gib05.html
 2004/05,Liga,,5,Gibraltar United,Gibraltar United,15,2,2,11,15,37,8,https://www.rsssf.org/tablesg/gib05.html
 2004/05,Liga,,6,St. Theresas FC,St Theresa's,15,2,2,11,16,66,8,https://www.rsssf.org/tablesg/gib05.html
@@ -68,26 +68,26 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2005/06,Liga,,2,Manchester United,Manchester 62,16,7,4,5,29,22,25,https://www.rsssf.org/tablesg/gib06.html
 2005/06,Liga,,3,Gibraltar United,Gibraltar United,16,4,4,8,18,29,16,https://www.rsssf.org/tablesg/gib06.html
 2005/06,Liga,,4,Glacis United,Glacis United,15,3,4,8,12,28,13,https://www.rsssf.org/tablesg/gib06.html
-2005/06,Liga,,5,St. Joseph's FC,St Joseph's,15,3,3,9,13,27,12,https://www.rsssf.org/tablesg/gib06.html
+2005/06,Liga,,5,St. Joseph's FC,St Joseph's (Gibraltar),15,3,3,9,13,27,12,https://www.rsssf.org/tablesg/gib06.html
 2006/07,Liga,,1,Newcastle FC,Lincoln Red Imps,16,10,4,2,34,17,34,https://www.rsssf.org/tablesg/gib07.html
 2006/07,Liga,,2,Manchester United,Manchester 62,16,8,4,4,25,22,28,https://www.rsssf.org/tablesg/gib07.html
 2006/07,Liga,,3,Glacis United,Glacis United,16,6,3,7,22,27,21,https://www.rsssf.org/tablesg/gib07.html
-2006/07,Liga,,4,St. Joseph's FC,St Joseph's,16,4,3,9,15,20,15,https://www.rsssf.org/tablesg/gib07.html
+2006/07,Liga,,4,St. Joseph's FC,St Joseph's (Gibraltar),16,4,3,9,15,20,15,https://www.rsssf.org/tablesg/gib07.html
 2006/07,Liga,,5,Gibraltar United,Gibraltar United,16,3,4,9,16,26,13,https://www.rsssf.org/tablesg/gib07.html
 2007/08,Liga,,1,Lincoln FC,Lincoln Red Imps,16,11,5,0,48,17,38,https://www.rsssf.org/tablesg/gib08.html
 2007/08,Liga,,2,Gibraltar United FC,Gibraltar United,16,5,7,4,23,21,22,https://www.rsssf.org/tablesg/gib08.html
 2007/08,Liga,,3,Glacis United FC,Glacis United,16,4,6,6,20,29,18,https://www.rsssf.org/tablesg/gib08.html
-2007/08,Liga,,4,Saint Joseph's FC,St Joseph's,16,4,3,9,18,34,15,https://www.rsssf.org/tablesg/gib08.html
+2007/08,Liga,,4,Saint Joseph's FC,St Joseph's (Gibraltar),16,4,3,9,18,34,15,https://www.rsssf.org/tablesg/gib08.html
 2007/08,Liga,,5,Manchester United FC,Manchester 62,16,2,7,7,20,28,13,https://www.rsssf.org/tablesg/gib08.html
 2008/09,Liga,,1,Lincoln FC,Lincoln Red Imps,12,10,1,1,41,16,31,https://www.rsssf.org/tablesg/gib09.html
 2008/09,Liga,,2,Shamrock 101,Shamrock 101,12,7,2,3,24,19,23,https://www.rsssf.org/tablesg/gib09.html
 2008/09,Liga,,3,Glacis United FC,Glacis United,12,6,1,5,27,22,19,https://www.rsssf.org/tablesg/gib09.html
-2008/09,Liga,,4,Saint Joseph's FC,St Joseph's,12,6,1,5,25,22,19,https://www.rsssf.org/tablesg/gib09.html
+2008/09,Liga,,4,Saint Joseph's FC,St Joseph's (Gibraltar),12,6,1,5,25,22,19,https://www.rsssf.org/tablesg/gib09.html
 2008/09,Liga,,5,PwC Laguna,PwC Laguna,12,3,4,5,22,23,13,https://www.rsssf.org/tablesg/gib09.html
 2008/09,Liga,,6,Gibraltar United FC,Gibraltar United,12,2,2,8,13,28,8,https://www.rsssf.org/tablesg/gib09.html
 2008/09,Liga,,7,Manchester United FC,Manchester 62,12,2,1,9,11,33,7,https://www.rsssf.org/tablesg/gib09.html
 2009/10,Liga,,1,Lincoln FC,Lincoln Red Imps,18,17,1,0,67,12,52,https://www.rsssf.org/tablesg/gib2010.html
-2009/10,Liga,,2,Saint Joseph's FC,St Joseph's,18,8,5,5,37,31,29,https://www.rsssf.org/tablesg/gib2010.html
+2009/10,Liga,,2,Saint Joseph's FC,St Joseph's (Gibraltar),18,8,5,5,37,31,29,https://www.rsssf.org/tablesg/gib2010.html
 2009/10,Liga,,3,Gibraltar United FC,Gibraltar United,18,8,3,7,20,32,27,https://www.rsssf.org/tablesg/gib2010.html
 2009/10,Liga,,4,Glacis United FC,Glacis United,17,5,6,6,30,30,21,https://www.rsssf.org/tablesg/gib2010.html
 2009/10,Liga,,5,Manchester United FC,Manchester 62,18,4,7,7,28,39,19,https://www.rsssf.org/tablesg/gib2010.html
@@ -97,28 +97,28 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2010/11,Liga,,2,Glacis United FC,Glacis United,20,10,6,4,36,32,36,https://www.rsssf.org/tablesg/gib2011.html
 2010/11,Liga,,3,Manchester United FC,Manchester 62,20,8,3,9,34,31,27,https://www.rsssf.org/tablesg/gib2011.html
 2010/11,Liga,,4,Gibraltar United FC,Gibraltar United,20,7,2,11,31,40,23,https://www.rsssf.org/tablesg/gib2011.html
-2010/11,Liga,,5,Saint Joseph's FC,St Joseph's,20,6,4,10,27,43,22,https://www.rsssf.org/tablesg/gib2011.html
+2010/11,Liga,,5,Saint Joseph's FC,St Joseph's (Gibraltar),20,6,4,10,27,43,22,https://www.rsssf.org/tablesg/gib2011.html
 2010/11,Liga,,6,Lynx FC,Lynx,20,3,1,16,18,50,10,https://www.rsssf.org/tablesg/gib2011.html
 2011/12,Liga,,1,Lincoln,Lincoln Red Imps,20,17,3,0,82,18,54,https://en.wikipedia.org/wiki/2011–12_Gibraltar_Premier_Division
-2011/12,Liga,,2,St Joseph's,St Joseph's,20,10,8,2,54,23,38,https://en.wikipedia.org/wiki/2011–12_Gibraltar_Premier_Division
+2011/12,Liga,,2,St Joseph's,St Joseph's (Gibraltar),20,10,8,2,54,23,38,https://en.wikipedia.org/wiki/2011–12_Gibraltar_Premier_Division
 2011/12,Liga,,3,Manchester United,Manchester 62,20,9,4,7,35,31,31,https://en.wikipedia.org/wiki/2011–12_Gibraltar_Premier_Division
 2011/12,Liga,,4,Glacis United,Glacis United,20,7,4,9,43,43,25,https://en.wikipedia.org/wiki/2011–12_Gibraltar_Premier_Division
 2011/12,Liga,,5,Lions Gibraltar,Lions Gibraltar,20,4,6,10,28,40,18,https://en.wikipedia.org/wiki/2011–12_Gibraltar_Premier_Division
 2011/12,Liga,,6,SJ Athletic Corinthians,SJ Athletic Corinthians,20,0,1,19,15,102,1,https://en.wikipedia.org/wiki/2011–12_Gibraltar_Premier_Division
 2011/12,Liga,,1,Lincoln FC,Lincoln Red Imps,20,17,3,0,82,18,54,https://www.rsssf.org/tablesg/gib2012.html
-2011/12,Liga,,2,Saint Joseph's FC,St Joseph's,20,10,8,2,54,23,38,https://www.rsssf.org/tablesg/gib2012.html
+2011/12,Liga,,2,Saint Joseph's FC,St Joseph's (Gibraltar),20,10,8,2,54,23,38,https://www.rsssf.org/tablesg/gib2012.html
 2011/12,Liga,,3,Manchester United FC,Manchester 62,20,9,4,7,35,31,31,https://www.rsssf.org/tablesg/gib2012.html
 2011/12,Liga,,4,Glacis FC,Glacis United,20,7,4,9,43,43,25,https://www.rsssf.org/tablesg/gib2012.html
 2011/12,Liga,,5,Lions Gibraltar,Lions Gibraltar,20,4,6,10,28,40,18,https://www.rsssf.org/tablesg/gib2012.html
 2011/12,Liga,,6,SJ Athletic Corinthians,SJ Athletic Corinthians,20,0,1,19,15,102,1,https://www.rsssf.org/tablesg/gib2012.html
 2012/13,Liga,,1,Lincoln,Lincoln Red Imps,15,13,2,0,68,13,41,https://en.wikipedia.org/wiki/2012–13_Gibraltar_Premier_Division
-2012/13,Liga,,2,St Joseph's,St Joseph's,15,10,0,5,43,20,30,https://en.wikipedia.org/wiki/2012–13_Gibraltar_Premier_Division
+2012/13,Liga,,2,St Joseph's,St Joseph's (Gibraltar),15,10,0,5,43,20,30,https://en.wikipedia.org/wiki/2012–13_Gibraltar_Premier_Division
 2012/13,Liga,,3,Manchester United,Manchester 62,15,7,2,6,22,31,23,https://en.wikipedia.org/wiki/2012–13_Gibraltar_Premier_Division
 2012/13,Liga,,4,Lynx,Lynx,15,4,2,9,18,42,14,https://en.wikipedia.org/wiki/2012–13_Gibraltar_Premier_Division
 2012/13,Liga,,5,Lions Gibraltar,Lions Gibraltar,15,3,2,10,24,41,11,https://en.wikipedia.org/wiki/2012–13_Gibraltar_Premier_Division
 2012/13,Liga,,6,Glacis United,Glacis United,15,3,2,10,20,47,11,https://en.wikipedia.org/wiki/2012–13_Gibraltar_Premier_Division
 2012/13,Liga,,1,Lincoln FC,Lincoln Red Imps,15,13,2,0,68,13,41,https://www.rsssf.org/tablesg/gib2013.html
-2012/13,Liga,,2,Saint Joseph's FC,St Joseph's,15,10,0,5,43,20,30,https://www.rsssf.org/tablesg/gib2013.html
+2012/13,Liga,,2,Saint Joseph's FC,St Joseph's (Gibraltar),15,10,0,5,43,20,30,https://www.rsssf.org/tablesg/gib2013.html
 2012/13,Liga,,3,Manchester United FC,Manchester 62,15,7,2,6,22,31,23,https://www.rsssf.org/tablesg/gib2013.html
 2012/13,Liga,,4,Lynx FC,Lynx,15,4,2,9,17,42,14,https://www.rsssf.org/tablesg/gib2013.html
 2012/13,Liga,,5,Lions Gibraltar FC,Lions Gibraltar,15,3,2,10,24,41,11,https://www.rsssf.org/tablesg/gib2013.html
@@ -129,7 +129,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2013/14,Liga,,4,Europa FC,Europa (Gibraltar),14,5,4,5,31,20,19,https://en.wikipedia.org/wiki/2013–14_Gibraltar_Premier_Division
 2013/14,Liga,,5,Glacis United,Glacis United,14,6,1,7,18,32,19,https://en.wikipedia.org/wiki/2013–14_Gibraltar_Premier_Division
 2013/14,Liga,,6,Lions Gibraltar,Lions Gibraltar,14,4,2,8,23,33,14,https://en.wikipedia.org/wiki/2013–14_Gibraltar_Premier_Division
-2013/14,Liga,,7,St Joseph's,St Joseph's,14,4,1,9,20,29,13,https://en.wikipedia.org/wiki/2013–14_Gibraltar_Premier_Division
+2013/14,Liga,,7,St Joseph's,St Joseph's (Gibraltar),14,4,1,9,20,29,13,https://en.wikipedia.org/wiki/2013–14_Gibraltar_Premier_Division
 2013/14,Liga,,8,Gibraltar Phoenix,Gibraltar Phoenix,14,0,0,14,9,94,0,https://en.wikipedia.org/wiki/2013–14_Gibraltar_Premier_Division
 2013/14,Liga,,1,Lincoln FC,Lincoln Red Imps,14,11,3,0,66,6,36,https://www.rsssf.org/tablesg/gib2014.html
 2013/14,Liga,,2,Manchester 62 FC,Manchester 62,14,9,3,2,37,10,30,https://www.rsssf.org/tablesg/gib2014.html
@@ -137,12 +137,12 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2013/14,Liga,,4,College Europa,Europa (Gibraltar),14,5,4,5,31,20,19,https://www.rsssf.org/tablesg/gib2014.html
 2013/14,Liga,,5,Glacis United,Glacis United,14,6,1,7,18,32,19,https://www.rsssf.org/tablesg/gib2014.html
 2013/14,Liga,,6,Lions Gibraltar FC,Lions Gibraltar,14,4,2,8,23,33,14,https://www.rsssf.org/tablesg/gib2014.html
-2013/14,Liga,,7,Saint Joseph's FC,St Joseph's,14,4,1,9,23,30,13,https://www.rsssf.org/tablesg/gib2014.html
+2013/14,Liga,,7,Saint Joseph's FC,St Joseph's (Gibraltar),14,4,1,9,23,30,13,https://www.rsssf.org/tablesg/gib2014.html
 2013/14,Liga,,8,Gib Phoenix,Gibraltar Phoenix,14,0,0,14,9,94,0,https://www.rsssf.org/tablesg/gib2014.html
 2014/15,Liga,,1,Lincoln Red Imps,Lincoln Red Imps,21,19,1,1,80,12,58,https://en.wikipedia.org/wiki/2014–15_Gibraltar_Premier_Division
 2014/15,Liga,,2,College Europa,Europa (Gibraltar),21,12,6,3,42,14,42,https://en.wikipedia.org/wiki/2014–15_Gibraltar_Premier_Division
 2014/15,Liga,,3,Lynx,Lynx,21,10,8,3,36,18,38,https://en.wikipedia.org/wiki/2014–15_Gibraltar_Premier_Division
-2014/15,Liga,,4,St Joseph's,St Joseph's,21,12,2,7,36,18,38,https://en.wikipedia.org/wiki/2014–15_Gibraltar_Premier_Division
+2014/15,Liga,,4,St Joseph's,St Joseph's (Gibraltar),21,12,2,7,36,18,38,https://en.wikipedia.org/wiki/2014–15_Gibraltar_Premier_Division
 2014/15,Liga,,5,Manchester 62,Manchester 62,21,7,6,8,22,25,27,https://en.wikipedia.org/wiki/2014–15_Gibraltar_Premier_Division
 2014/15,Liga,,6,Glacis United,Glacis United,21,4,3,14,14,50,15,https://en.wikipedia.org/wiki/2014–15_Gibraltar_Premier_Division
 2014/15,Liga,,7,Britannia XI,Britannia XI,21,2,3,16,13,67,9,https://en.wikipedia.org/wiki/2014–15_Gibraltar_Premier_Division
@@ -150,14 +150,14 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2014/15,Liga,,1,Lincoln FC,Lincoln Red Imps,21,19,1,1,80,12,58,https://www.rsssf.org/tablesg/gib2015.html
 2014/15,Liga,,2,College Europa,Europa (Gibraltar),21,12,6,3,42,14,42,https://www.rsssf.org/tablesg/gib2015.html
 2014/15,Liga,,3,Lynx FC,Lynx,21,10,8,3,36,18,38,https://www.rsssf.org/tablesg/gib2015.html
-2014/15,Liga,,3,Saint Joseph's FC,St Joseph's,21,12,2,7,36,18,38,https://www.rsssf.org/tablesg/gib2015.html
+2014/15,Liga,,3,Saint Joseph's FC,St Joseph's (Gibraltar),21,12,2,7,36,18,38,https://www.rsssf.org/tablesg/gib2015.html
 2014/15,Liga,,5,Manchester 62 FC,Manchester 62,21,7,6,8,22,25,27,https://www.rsssf.org/tablesg/gib2015.html
 2014/15,Liga,,6,Glacis United,Glacis United,21,4,3,14,14,50,15,https://www.rsssf.org/tablesg/gib2015.html
 2014/15,Liga,,7,FC Britannia XI,Britannia XI,21,2,3,16,13,67,9,https://www.rsssf.org/tablesg/gib2015.html
 2014/15,Liga,,8,Lions Gibraltar FC,Lions Gibraltar,21,1,5,15,9,48,8,https://www.rsssf.org/tablesg/gib2015.html
 2015/16,Liga,,1,Lincoln Red Imps,Lincoln Red Imps,27,25,1,1,130,9,76,https://en.wikipedia.org/wiki/2015–16_Gibraltar_Premier_Division
 2015/16,Liga,,2,Europa FC,Europa (Gibraltar),27,21,2,4,82,18,65,https://en.wikipedia.org/wiki/2015–16_Gibraltar_Premier_Division
-2015/16,Liga,,3,St Joseph's,St Joseph's,27,14,3,10,50,37,45,https://en.wikipedia.org/wiki/2015–16_Gibraltar_Premier_Division
+2015/16,Liga,,3,St Joseph's,St Joseph's (Gibraltar),27,14,3,10,50,37,45,https://en.wikipedia.org/wiki/2015–16_Gibraltar_Premier_Division
 2015/16,Liga,,4,Lions Gibraltar,Lions Gibraltar,27,14,3,10,49,44,45,https://en.wikipedia.org/wiki/2015–16_Gibraltar_Premier_Division
 2015/16,Liga,,5,Lynx,Lynx,27,11,2,14,37,40,35,https://en.wikipedia.org/wiki/2015–16_Gibraltar_Premier_Division
 2015/16,Liga,,6,Manchester 62,Manchester 62,27,9,5,13,41,49,32,https://en.wikipedia.org/wiki/2015–16_Gibraltar_Premier_Division
@@ -167,7 +167,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2015/16,Liga,,10,Angels,Angels,27,3,0,24,20,107,9,https://en.wikipedia.org/wiki/2015–16_Gibraltar_Premier_Division
 2015/16,Liga,,1,Lincoln FC,Lincoln Red Imps,27,25,1,1,130,9,76,https://www.rsssf.org/tablesg/gib2016.html
 2015/16,Liga,,2,Europa FC,Europa (Gibraltar),27,21,2,4,82,18,65,https://www.rsssf.org/tablesg/gib2016.html
-2015/16,Liga,,3,Saint Joseph's FC,St Joseph's,27,14,3,10,50,37,45,https://www.rsssf.org/tablesg/gib2016.html
+2015/16,Liga,,3,Saint Joseph's FC,St Joseph's (Gibraltar),27,14,3,10,50,37,45,https://www.rsssf.org/tablesg/gib2016.html
 2015/16,Liga,,4,Lions Gibraltar FC,Lions Gibraltar,27,14,3,10,49,44,45,https://www.rsssf.org/tablesg/gib2016.html
 2015/16,Liga,,5,Lynx FC,Lynx,27,11,2,14,37,40,35,https://www.rsssf.org/tablesg/gib2016.html
 2015/16,Liga,,6,Manchester 62 FC,Manchester 62,27,9,5,13,41,49,32,https://www.rsssf.org/tablesg/gib2016.html
@@ -177,7 +177,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2015/16,Liga,,10,Angels FC,Angels,27,3,0,24,20,107,9,https://www.rsssf.org/tablesg/gib2016.html
 2016/17,Liga,,1,Europa FC,Europa (Gibraltar),27,24,1,2,93,18,73,https://en.wikipedia.org/wiki/2016–17_Gibraltar_Premier_Division
 2016/17,Liga,,2,Lincoln Red Imps,Lincoln Red Imps,27,23,3,1,100,16,72,https://en.wikipedia.org/wiki/2016–17_Gibraltar_Premier_Division
-2016/17,Liga,,3,St Joseph's,St Joseph's,27,16,6,5,53,18,54,https://en.wikipedia.org/wiki/2016–17_Gibraltar_Premier_Division
+2016/17,Liga,,3,St Joseph's,St Joseph's (Gibraltar),27,16,6,5,53,18,54,https://en.wikipedia.org/wiki/2016–17_Gibraltar_Premier_Division
 2016/17,Liga,,4,Glacis United,Glacis United,27,12,8,7,42,34,44,https://en.wikipedia.org/wiki/2016–17_Gibraltar_Premier_Division
 2016/17,Liga,,5,Mons Calpe,Mons Calpe,27,13,3,11,44,35,42,https://en.wikipedia.org/wiki/2016–17_Gibraltar_Premier_Division
 2016/17,Liga,,6,Lynx,Lynx,27,8,4,15,34,45,28,https://en.wikipedia.org/wiki/2016–17_Gibraltar_Premier_Division
@@ -187,7 +187,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2016/17,Liga,,10,Europa Point,Europa Point,27,2,2,23,13,120,8,https://en.wikipedia.org/wiki/2016–17_Gibraltar_Premier_Division
 2016/17,Liga,,1,Europa FC,Europa (Gibraltar),27,24,1,2,93,18,73,https://www.rsssf.org/tablesg/gib2017.html
 2016/17,Liga,,2,Lincoln FC,Lincoln Red Imps,27,23,3,1,100,16,72,https://www.rsssf.org/tablesg/gib2017.html
-2016/17,Liga,,3,Saint Joseph's FC,St Joseph's,27,16,6,5,53,18,54,https://www.rsssf.org/tablesg/gib2017.html
+2016/17,Liga,,3,Saint Joseph's FC,St Joseph's (Gibraltar),27,16,6,5,53,18,54,https://www.rsssf.org/tablesg/gib2017.html
 2016/17,Liga,,4,Glacis United,Glacis United,27,12,8,7,42,34,44,https://www.rsssf.org/tablesg/gib2017.html
 2016/17,Liga,,5,Mons Calpe SC,Mons Calpe,27,13,3,11,44,35,42,https://www.rsssf.org/tablesg/gib2017.html
 2016/17,Liga,,6,Lynx FC,Lynx,27,8,4,15,34,45,28,https://www.rsssf.org/tablesg/gib2017.html
@@ -197,7 +197,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2016/17,Liga,,10,Europa Point FC,Europa Point,27,2,2,23,13,120,8,https://www.rsssf.org/tablesg/gib2017.html
 2017/18,Liga,,1,Lincoln Red Imps,Lincoln Red Imps,27,21,2,4,71,19,65,https://en.wikipedia.org/wiki/2017–18_Gibraltar_Premier_Division
 2017/18,Liga,,2,Europa FC,Europa (Gibraltar),27,19,3,5,67,20,60,https://en.wikipedia.org/wiki/2017–18_Gibraltar_Premier_Division
-2017/18,Liga,,3,St Joseph's,St Joseph's,27,17,3,7,53,30,54,https://en.wikipedia.org/wiki/2017–18_Gibraltar_Premier_Division
+2017/18,Liga,,3,St Joseph's,St Joseph's (Gibraltar),27,17,3,7,53,30,54,https://en.wikipedia.org/wiki/2017–18_Gibraltar_Premier_Division
 2017/18,Liga,,4,Gibraltar United,Gibraltar United,27,16,5,6,45,27,53,https://en.wikipedia.org/wiki/2017–18_Gibraltar_Premier_Division
 2017/18,Liga,,5,Mons Calpe,Mons Calpe,27,14,2,11,48,35,44,https://en.wikipedia.org/wiki/2017–18_Gibraltar_Premier_Division
 2017/18,Liga,,6,Gibraltar Phoenix,Gibraltar Phoenix,27,8,6,13,34,47,30,https://en.wikipedia.org/wiki/2017–18_Gibraltar_Premier_Division
@@ -207,7 +207,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2017/18,Liga,,10,Manchester 62,Manchester 62,27,0,7,20,20,88,7,https://en.wikipedia.org/wiki/2017–18_Gibraltar_Premier_Division
 2017/18,Liga,,1,Lincoln FC,Lincoln Red Imps,27,21,2,4,71,19,65,https://www.rsssf.org/tablesg/gib2018.html
 2017/18,Liga,,2,Europa FC,Europa (Gibraltar),27,19,3,5,67,20,60,https://www.rsssf.org/tablesg/gib2018.html
-2017/18,Liga,,3,Saint Joseph's FC,St Joseph's,27,17,3,7,53,30,54,https://www.rsssf.org/tablesg/gib2018.html
+2017/18,Liga,,3,Saint Joseph's FC,St Joseph's (Gibraltar),27,17,3,7,53,30,54,https://www.rsssf.org/tablesg/gib2018.html
 2017/18,Liga,,4,Gibraltar United FC,Gibraltar United,27,16,5,6,45,27,53,https://www.rsssf.org/tablesg/gib2018.html
 2017/18,Liga,,5,Mons Calpe SC,Mons Calpe,27,14,2,11,48,35,44,https://www.rsssf.org/tablesg/gib2018.html
 2017/18,Liga,,6,Gibraltar Phoenix FC,Gibraltar Phoenix,27,8,6,13,34,47,30,https://www.rsssf.org/tablesg/gib2018.html
@@ -217,7 +217,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2017/18,Liga,,10,Manchester 62 FC,Manchester 62,27,0,7,20,20,88,7,https://www.rsssf.org/tablesg/gib2018.html
 2018/19,Liga,,1,Lincoln Red Imps,Lincoln Red Imps,27,21,3,3,84,19,66,https://en.wikipedia.org/wiki/2018–19_Gibraltar_Premier_Division
 2018/19,Liga,,2,Europa FC,Europa (Gibraltar),27,20,4,3,84,20,64,https://en.wikipedia.org/wiki/2018–19_Gibraltar_Premier_Division
-2018/19,Liga,,3,St Joseph's,St Joseph's,27,17,4,6,69,29,55,https://en.wikipedia.org/wiki/2018–19_Gibraltar_Premier_Division
+2018/19,Liga,,3,St Joseph's,St Joseph's (Gibraltar),27,17,4,6,69,29,55,https://en.wikipedia.org/wiki/2018–19_Gibraltar_Premier_Division
 2018/19,Liga,,4,Mons Calpe,Mons Calpe,27,15,4,8,63,29,49,https://en.wikipedia.org/wiki/2018–19_Gibraltar_Premier_Division
 2018/19,Liga,,5,Gibraltar Phoenix,Gibraltar Phoenix,27,13,4,10,42,34,43,https://en.wikipedia.org/wiki/2018–19_Gibraltar_Premier_Division
 2018/19,Liga,,6,Gibraltar United,Gibraltar United,27,11,6,10,48,37,39,https://en.wikipedia.org/wiki/2018–19_Gibraltar_Premier_Division
@@ -227,7 +227,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2018/19,Liga,,10,Boca Gibraltar,Boca Gibraltar,27,2,1,24,13,129,7,https://en.wikipedia.org/wiki/2018–19_Gibraltar_Premier_Division
 2018/19,Liga,,1,Lincoln FC,Lincoln Red Imps,27,21,3,3,84,19,66,https://www.rsssf.org/tablesg/gib2019.html
 2018/19,Liga,,2,Europa FC,Europa (Gibraltar),27,20,4,3,84,20,64,https://www.rsssf.org/tablesg/gib2019.html
-2018/19,Liga,,3,Saint Joseph's FC,St Joseph's,27,17,4,6,69,29,55,https://www.rsssf.org/tablesg/gib2019.html
+2018/19,Liga,,3,Saint Joseph's FC,St Joseph's (Gibraltar),27,17,4,6,69,29,55,https://www.rsssf.org/tablesg/gib2019.html
 2018/19,Liga,,4,Mons Calpe SC,Mons Calpe,27,15,4,8,63,29,49,https://www.rsssf.org/tablesg/gib2019.html
 2018/19,Liga,,5,Gibraltar Phoenix FC,Gibraltar Phoenix,27,13,4,10,42,34,43,https://www.rsssf.org/tablesg/gib2019.html
 2018/19,Liga,,6,Gibraltar United FC,Gibraltar United,27,11,6,10,48,37,39,https://www.rsssf.org/tablesg/gib2019.html
@@ -237,7 +237,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2018/19,Liga,,10,FC Boca Juniors,Boca Gibraltar,27,2,1,24,13,129,7,https://www.rsssf.org/tablesg/gib2019.html
 2020/21,Fase regular,,1,Europa,Europa (Gibraltar),10,9,1,0,44,5,28,https://en.wikipedia.org/wiki/2020–21_Gibraltar_National_League
 2020/21,Fase regular,,2,Lincoln Red Imps,Lincoln Red Imps,10,8,1,1,33,7,25,https://en.wikipedia.org/wiki/2020–21_Gibraltar_National_League
-2020/21,Fase regular,,3,St Joseph's,St Joseph's,10,7,1,2,49,11,22,https://en.wikipedia.org/wiki/2020–21_Gibraltar_National_League
+2020/21,Fase regular,,3,St Joseph's,St Joseph's (Gibraltar),10,7,1,2,49,11,22,https://en.wikipedia.org/wiki/2020–21_Gibraltar_National_League
 2020/21,Fase regular,,4,Lynx,Lynx,10,6,1,3,26,10,19,https://en.wikipedia.org/wiki/2020–21_Gibraltar_National_League
 2020/21,Fase regular,,5,Mons Calpe,Mons Calpe,10,6,1,3,21,13,19,https://en.wikipedia.org/wiki/2020–21_Gibraltar_National_League
 2020/21,Fase regular,,6,Lions Gibraltar,Lions Gibraltar,10,4,3,3,12,10,15,https://en.wikipedia.org/wiki/2020–21_Gibraltar_National_League
@@ -248,7 +248,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2020/21,Fase regular,,11,College 1975,College 1975,10,0,0,10,8,60,0,https://en.wikipedia.org/wiki/2020–21_Gibraltar_National_League
 2020/21,Fase regular,,1,Europa FC,Europa (Gibraltar),10,9,1,0,44,5,28,https://www.rsssf.org/tablesg/gib2021.html
 2020/21,Fase regular,,2,Lincoln FC,Lincoln Red Imps,10,8,1,1,33,7,25,https://www.rsssf.org/tablesg/gib2021.html
-2020/21,Fase regular,,3,Saint Joseph's FC,St Joseph's,10,7,1,2,49,11,22,https://www.rsssf.org/tablesg/gib2021.html
+2020/21,Fase regular,,3,Saint Joseph's FC,St Joseph's (Gibraltar),10,7,1,2,49,11,22,https://www.rsssf.org/tablesg/gib2021.html
 2020/21,Fase regular,,4,Lynx FC,Lynx,10,6,1,3,26,10,19,https://www.rsssf.org/tablesg/gib2021.html
 2020/21,Fase regular,,5,Mons Calpe SC,Mons Calpe,10,6,1,3,21,13,19,https://www.rsssf.org/tablesg/gib2021.html
 2020/21,Fase regular,,6,Lions Gibraltar FC,Lions Gibraltar,10,4,3,3,12,10,15,https://www.rsssf.org/tablesg/gib2021.html
@@ -259,13 +259,13 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2020/21,Fase regular,,11,College 1975 FC,College 1975,10,0,0,10,8,60,0,https://www.rsssf.org/tablesg/gib2021.html
 2020/21,Grupo do título,,1,Lincoln Red Imps,Lincoln Red Imps,20,15,3,2,62,13,48,https://en.wikipedia.org/wiki/2020–21_Gibraltar_National_League
 2020/21,Grupo do título,,2,Europa,Europa (Gibraltar),20,15,2,3,66,14,47,https://en.wikipedia.org/wiki/2020–21_Gibraltar_National_League
-2020/21,Grupo do título,,3,St Joseph's,St Joseph's,20,14,3,3,71,20,45,https://en.wikipedia.org/wiki/2020–21_Gibraltar_National_League
+2020/21,Grupo do título,,3,St Joseph's,St Joseph's (Gibraltar),20,14,3,3,71,20,45,https://en.wikipedia.org/wiki/2020–21_Gibraltar_National_League
 2020/21,Grupo do título,,4,Mons Calpe,Mons Calpe,20,10,2,8,36,35,32,https://en.wikipedia.org/wiki/2020–21_Gibraltar_National_League
 2020/21,Grupo do título,,5,Lynx,Lynx,20,8,2,10,36,40,26,https://en.wikipedia.org/wiki/2020–21_Gibraltar_National_League
 2020/21,Grupo do título,,6,Lions Gibraltar,Lions Gibraltar,20,4,4,12,13,33,16,https://en.wikipedia.org/wiki/2020–21_Gibraltar_National_League
 2020/21,Grupo do título,,1,Lincoln FC,Lincoln Red Imps,20,15,3,2,62,13,48,https://www.rsssf.org/tablesg/gib2021.html
 2020/21,Grupo do título,,2,Europa FC,Europa (Gibraltar),20,15,2,3,66,14,47,https://www.rsssf.org/tablesg/gib2021.html
-2020/21,Grupo do título,,3,Saint Joseph's FC,St Joseph's,20,14,3,3,71,20,45,https://www.rsssf.org/tablesg/gib2021.html
+2020/21,Grupo do título,,3,Saint Joseph's FC,St Joseph's (Gibraltar),20,14,3,3,71,20,45,https://www.rsssf.org/tablesg/gib2021.html
 2020/21,Grupo do título,,4,Mons Calpe SC,Mons Calpe,20,10,2,8,36,35,32,https://www.rsssf.org/tablesg/gib2021.html
 2020/21,Grupo do título,,5,Lynx FC,Lynx,20,8,2,10,36,40,26,https://www.rsssf.org/tablesg/gib2021.html
 2020/21,Grupo do título,,6,Lions Gibraltar FC,Lions Gibraltar,20,4,4,12,13,33,16,https://www.rsssf.org/tablesg/gib2021.html
@@ -281,7 +281,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2020/21,Grupo inferior,,11,Europa Point FC,Europa Point,18,1,0,17,10,73,3,https://www.rsssf.org/tablesg/gib2021.html
 2021/22,Fase regular,,1,Lincoln Red Imps,Lincoln Red Imps,10,10,0,0,40,5,30,https://en.wikipedia.org/wiki/2021–22_Gibraltar_National_League
 2021/22,Fase regular,,2,Europa,Europa (Gibraltar),10,9,0,1,36,7,27,https://en.wikipedia.org/wiki/2021–22_Gibraltar_National_League
-2021/22,Fase regular,,3,St Joseph's,St Joseph's,10,7,1,2,25,9,22,https://en.wikipedia.org/wiki/2021–22_Gibraltar_National_League
+2021/22,Fase regular,,3,St Joseph's,St Joseph's (Gibraltar),10,7,1,2,25,9,22,https://en.wikipedia.org/wiki/2021–22_Gibraltar_National_League
 2021/22,Fase regular,,4,Glacis United,Glacis United,10,6,1,3,26,14,19,https://en.wikipedia.org/wiki/2021–22_Gibraltar_National_League
 2021/22,Fase regular,,5,Mons Calpe,Mons Calpe,10,5,1,4,25,13,16,https://en.wikipedia.org/wiki/2021–22_Gibraltar_National_League
 2021/22,Fase regular,,6,Bruno's Magpies,Magpies,10,4,2,4,18,15,14,https://en.wikipedia.org/wiki/2021–22_Gibraltar_National_League
@@ -292,7 +292,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2021/22,Fase regular,,11,Lions Gibraltar,Lions Gibraltar,10,0,1,9,6,36,1,https://en.wikipedia.org/wiki/2021–22_Gibraltar_National_League
 2021/22,Fase regular,,1,Lincoln FC,Lincoln Red Imps,10,10,0,0,40,5,30,https://www.rsssf.org/tablesg/gib2022.html
 2021/22,Fase regular,,2,Europa FC,Europa (Gibraltar),10,9,0,1,36,7,27,https://www.rsssf.org/tablesg/gib2022.html
-2021/22,Fase regular,,3,Saint Joseph's FC,St Joseph's,10,7,1,2,25,9,22,https://www.rsssf.org/tablesg/gib2022.html
+2021/22,Fase regular,,3,Saint Joseph's FC,St Joseph's (Gibraltar),10,7,1,2,25,9,22,https://www.rsssf.org/tablesg/gib2022.html
 2021/22,Fase regular,,4,Glacis United,Glacis United,10,6,1,3,26,14,19,https://www.rsssf.org/tablesg/gib2022.html
 2021/22,Fase regular,,5,Mons Calpe SC,Mons Calpe,10,5,1,4,25,13,16,https://www.rsssf.org/tablesg/gib2022.html
 2021/22,Fase regular,,6,FC Bruno's Magpies,Magpies,10,4,2,4,18,15,14,https://www.rsssf.org/tablesg/gib2022.html
@@ -303,13 +303,13 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2021/22,Fase regular,,11,Lions Gibraltar FC,Lions Gibraltar,10,0,1,9,6,36,1,https://www.rsssf.org/tablesg/gib2022.html
 2021/22,Grupo do título,,1,Lincoln Red Imps,Lincoln Red Imps,20,19,1,0,65,17,58,https://en.wikipedia.org/wiki/2021–22_Gibraltar_National_League
 2021/22,Grupo do título,,2,Europa,Europa (Gibraltar),20,15,2,3,57,21,47,https://en.wikipedia.org/wiki/2021–22_Gibraltar_National_League
-2021/22,Grupo do título,,3,St Joseph's,St Joseph's,20,11,2,7,45,27,35,https://en.wikipedia.org/wiki/2021–22_Gibraltar_National_League
+2021/22,Grupo do título,,3,St Joseph's,St Joseph's (Gibraltar),20,11,2,7,45,27,35,https://en.wikipedia.org/wiki/2021–22_Gibraltar_National_League
 2021/22,Grupo do título,,4,Bruno's Magpies,Magpies,20,10,3,7,36,25,33,https://en.wikipedia.org/wiki/2021–22_Gibraltar_National_League
 2021/22,Grupo do título,,5,Glacis United,Glacis United,20,7,1,12,32,36,22,https://en.wikipedia.org/wiki/2021–22_Gibraltar_National_League
 2021/22,Grupo do título,,6,Mons Calpe,Mons Calpe,20,6,2,12,34,36,20,https://en.wikipedia.org/wiki/2021–22_Gibraltar_National_League
 2021/22,Grupo do título,,1,Lincoln FC,Lincoln Red Imps,20,19,1,0,65,17,58,https://www.rsssf.org/tablesg/gib2022.html
 2021/22,Grupo do título,,2,Europa FC,Europa (Gibraltar),20,15,2,3,57,21,47,https://www.rsssf.org/tablesg/gib2022.html
-2021/22,Grupo do título,,3,Saint Joseph's FC,St Joseph's,20,11,2,7,45,27,35,https://www.rsssf.org/tablesg/gib2022.html
+2021/22,Grupo do título,,3,Saint Joseph's FC,St Joseph's (Gibraltar),20,11,2,7,45,27,35,https://www.rsssf.org/tablesg/gib2022.html
 2021/22,Grupo do título,,4,FC Bruno's Magpies,Magpies,20,10,3,7,36,25,33,https://www.rsssf.org/tablesg/gib2022.html
 2021/22,Grupo do título,,5,Glacis United,Glacis United,20,7,1,12,32,36,22,https://www.rsssf.org/tablesg/gib2022.html
 2021/22,Grupo do título,,6,Mons Calpe SC,Mons Calpe,20,6,2,12,34,36,20,https://www.rsssf.org/tablesg/gib2022.html
@@ -326,7 +326,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2022/23,Fase regular,,1,Europa,Europa (Gibraltar),10,8,1,1,34,4,25,https://en.wikipedia.org/wiki/2022–23_Gibraltar_Football_League
 2022/23,Fase regular,,2,Lincoln Red Imps,Lincoln Red Imps,10,8,1,1,36,8,25,https://en.wikipedia.org/wiki/2022–23_Gibraltar_Football_League
 2022/23,Fase regular,,3,Bruno's Magpies,Magpies,10,8,1,1,24,5,25,https://en.wikipedia.org/wiki/2022–23_Gibraltar_Football_League
-2022/23,Fase regular,,4,St Joseph's,St Joseph's,10,6,1,3,26,10,19,https://en.wikipedia.org/wiki/2022–23_Gibraltar_Football_League
+2022/23,Fase regular,,4,St Joseph's,St Joseph's (Gibraltar),10,6,1,3,26,10,19,https://en.wikipedia.org/wiki/2022–23_Gibraltar_Football_League
 2022/23,Fase regular,,5,Lynx,Lynx,10,6,1,3,19,9,19,https://en.wikipedia.org/wiki/2022–23_Gibraltar_Football_League
 2022/23,Fase regular,,6,Glacis United,Glacis United,10,4,0,6,14,20,12,https://en.wikipedia.org/wiki/2022–23_Gibraltar_Football_League
 2022/23,Fase regular,,7,Lions Gibraltar,Lions Gibraltar,10,3,2,5,11,20,11,https://en.wikipedia.org/wiki/2022–23_Gibraltar_Football_League
@@ -338,7 +338,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2022/23,Fase regular,,2,Lincoln FC,Lincoln Red Imps,10,8,1,1,36,8,25,https://www.rsssf.org/tablesg/gib2023.html
 2022/23,Fase regular,,3,FC Bruno's Magpies,Magpies,10,8,1,1,24,5,25,https://www.rsssf.org/tablesg/gib2023.html
 2022/23,Fase regular,,4,Lynx FC,Lynx,10,6,1,3,18,10,19,https://www.rsssf.org/tablesg/gib2023.html
-2022/23,Fase regular,,5,Saint Joseph's FC,St Joseph's,10,5,2,3,25,12,17,https://www.rsssf.org/tablesg/gib2023.html
+2022/23,Fase regular,,5,Saint Joseph's FC,St Joseph's (Gibraltar),10,5,2,3,25,12,17,https://www.rsssf.org/tablesg/gib2023.html
 2022/23,Fase regular,,6,Glacis United,Glacis United,10,4,0,6,12,20,12,https://www.rsssf.org/tablesg/gib2023.html
 2022/23,Fase regular,,7,Mons Calpe SC,Mons Calpe,10,3,2,5,9,13,11,https://www.rsssf.org/tablesg/gib2023.html
 2022/23,Fase regular,,8,Lions Gibraltar FC,Lions Gibraltar,10,3,2,5,11,20,11,https://www.rsssf.org/tablesg/gib2023.html
@@ -349,13 +349,13 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2022/23,Grupo do título,,2,Europa,Europa (Gibraltar),20,14,2,4,48,15,44,https://en.wikipedia.org/wiki/2022–23_Gibraltar_Football_League
 2022/23,Grupo do título,,3,Bruno's Magpies,Magpies,20,11,4,5,39,18,37,https://en.wikipedia.org/wiki/2022–23_Gibraltar_Football_League
 2022/23,Grupo do título,,4,Lynx,Lynx,20,10,3,7,33,29,33,https://en.wikipedia.org/wiki/2022–23_Gibraltar_Football_League
-2022/23,Grupo do título,,5,St Joseph's,St Joseph's,20,10,2,8,36,25,32,https://en.wikipedia.org/wiki/2022–23_Gibraltar_Football_League
+2022/23,Grupo do título,,5,St Joseph's,St Joseph's (Gibraltar),20,10,2,8,36,25,32,https://en.wikipedia.org/wiki/2022–23_Gibraltar_Football_League
 2022/23,Grupo do título,,6,Glacis United,Glacis United,20,4,1,15,19,49,13,https://en.wikipedia.org/wiki/2022–23_Gibraltar_Football_League
 2022/23,Grupo do título,,1,Lincoln FC,Lincoln Red Imps,20,17,1,2,68,14,52,https://www.rsssf.org/tablesg/gib2023.html
 2022/23,Grupo do título,,2,Europa FC,Europa (Gibraltar),20,14,2,4,48,15,44,https://www.rsssf.org/tablesg/gib2023.html
 2022/23,Grupo do título,,3,FC Bruno's Magpies,Magpies,20,11,4,5,39,18,37,https://www.rsssf.org/tablesg/gib2023.html
 2022/23,Grupo do título,,4,Lynx FC,Lynx,20,10,3,7,33,29,33,https://www.rsssf.org/tablesg/gib2023.html
-2022/23,Grupo do título,,5,Saint Joseph's FC,St Joseph's,20,9,3,8,35,27,30,https://www.rsssf.org/tablesg/gib2023.html
+2022/23,Grupo do título,,5,Saint Joseph's FC,St Joseph's (Gibraltar),20,9,3,8,35,27,30,https://www.rsssf.org/tablesg/gib2023.html
 2022/23,Grupo do título,,6,Glacis United,Glacis United,20,4,1,15,19,49,13,https://www.rsssf.org/tablesg/gib2023.html
 2022/23,Grupo inferior,,1,Mons Calpe,Mons Calpe,18,9,1,8,26,26,28,https://en.wikipedia.org/wiki/2022–23_Gibraltar_Football_League
 2022/23,Grupo inferior,,2,Manchester 62,Manchester 62,18,9,1,8,34,30,28,https://en.wikipedia.org/wiki/2022–23_Gibraltar_Football_League
@@ -368,7 +368,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2022/23,Grupo inferior,,10,College 1975 FC,College 1975,18,2,3,13,19,51,9,https://www.rsssf.org/tablesg/gib2023.html
 2022/23,Grupo inferior,,11,Europa Point FC,Europa Point,18,1,4,13,12,65,7,https://www.rsssf.org/tablesg/gib2023.html
 2023/24,Fase regular,,1,Lincoln Red Imps,Lincoln Red Imps,20,17,1,2,63,12,52,https://en.wikipedia.org/wiki/2023–24_Gibraltar_Football_League
-2023/24,Fase regular,,2,St Joseph's,St Joseph's,20,16,2,2,49,15,50,https://en.wikipedia.org/wiki/2023–24_Gibraltar_Football_League
+2023/24,Fase regular,,2,St Joseph's,St Joseph's (Gibraltar),20,16,2,2,49,15,50,https://en.wikipedia.org/wiki/2023–24_Gibraltar_Football_League
 2023/24,Fase regular,,3,FCB Magpies,Magpies,20,13,3,4,52,28,42,https://en.wikipedia.org/wiki/2023–24_Gibraltar_Football_League
 2023/24,Fase regular,,4,Mons Calpe,Mons Calpe,20,8,5,7,31,28,29,https://en.wikipedia.org/wiki/2023–24_Gibraltar_Football_League
 2023/24,Fase regular,,5,Manchester 62,Manchester 62,20,9,1,10,39,41,28,https://en.wikipedia.org/wiki/2023–24_Gibraltar_Football_League
@@ -379,7 +379,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2023/24,Fase regular,,10,Lions Gibraltar,Lions Gibraltar,20,3,4,13,16,50,13,https://en.wikipedia.org/wiki/2023–24_Gibraltar_Football_League
 2023/24,Fase regular,,11,College 1975,College 1975,20,3,2,15,21,65,11,https://en.wikipedia.org/wiki/2023–24_Gibraltar_Football_League
 2023/24,Fase regular,,1,Lincoln FC,Lincoln Red Imps,20,17,1,2,63,12,52,https://www.rsssf.org/tablesg/gib2024.html
-2023/24,Fase regular,,2,Saint Joseph's FC,St Joseph's,20,16,2,2,49,15,50,https://www.rsssf.org/tablesg/gib2024.html
+2023/24,Fase regular,,2,Saint Joseph's FC,St Joseph's (Gibraltar),20,16,2,2,49,15,50,https://www.rsssf.org/tablesg/gib2024.html
 2023/24,Fase regular,,3,FC Bruno's Magpies,Magpies,20,13,3,4,52,28,42,https://www.rsssf.org/tablesg/gib2024.html
 2023/24,Fase regular,,4,Mons Calpe SC,Mons Calpe,20,8,5,7,31,28,29,https://www.rsssf.org/tablesg/gib2024.html
 2023/24,Fase regular,,5,Manchester 62 FC,Manchester 62,20,9,1,10,39,41,28,https://www.rsssf.org/tablesg/gib2024.html
@@ -390,18 +390,18 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2023/24,Fase regular,,10,Lions Gibraltar FC,Lions Gibraltar,20,3,4,13,16,50,13,https://www.rsssf.org/tablesg/gib2024.html
 2023/24,Fase regular,,11,College 1975 FC,College 1975,20,3,2,15,21,65,11,https://www.rsssf.org/tablesg/gib2024.html
 2023/24,Grupo do título,,1,Lincoln Red Imps,Lincoln Red Imps,25,21,2,2,86,15,65,https://en.wikipedia.org/wiki/2023–24_Gibraltar_Football_League
-2023/24,Grupo do título,,2,St Joseph's,St Joseph's,25,20,3,2,62,16,63,https://en.wikipedia.org/wiki/2023–24_Gibraltar_Football_League
+2023/24,Grupo do título,,2,St Joseph's,St Joseph's (Gibraltar),25,20,3,2,62,16,63,https://en.wikipedia.org/wiki/2023–24_Gibraltar_Football_League
 2023/24,Grupo do título,,3,FCB Magpies,Magpies,25,14,4,7,55,36,46,https://en.wikipedia.org/wiki/2023–24_Gibraltar_Football_League
 2023/24,Grupo do título,,4,Europa Point,Europa Point,25,10,5,10,32,31,35,https://en.wikipedia.org/wiki/2023–24_Gibraltar_Football_League
 2023/24,Grupo do título,,5,Mons Calpe,Mons Calpe,25,9,6,10,37,39,33,https://en.wikipedia.org/wiki/2023–24_Gibraltar_Football_League
 2023/24,Grupo do título,,6,Manchester 62,Manchester 62,25,9,2,14,44,64,29,https://en.wikipedia.org/wiki/2023–24_Gibraltar_Football_League
 2023/24,Grupo do título,,1,Lincoln FC,Lincoln Red Imps,25,21,2,2,86,15,65,https://www.rsssf.org/tablesg/gib2024.html
-2023/24,Grupo do título,,2,Saint Joseph's FC,St Joseph's,25,20,3,2,62,16,63,https://www.rsssf.org/tablesg/gib2024.html
+2023/24,Grupo do título,,2,Saint Joseph's FC,St Joseph's (Gibraltar),25,20,3,2,62,16,63,https://www.rsssf.org/tablesg/gib2024.html
 2023/24,Grupo do título,,3,FC Bruno's Magpies,Magpies,25,14,4,7,55,36,46,https://www.rsssf.org/tablesg/gib2024.html
 2023/24,Grupo do título,,4,Europa Point FC,Europa Point,25,10,5,10,32,31,35,https://www.rsssf.org/tablesg/gib2024.html
 2023/24,Grupo do título,,5,Mons Calpe SC,Mons Calpe,25,9,6,10,37,39,33,https://www.rsssf.org/tablesg/gib2024.html
 2023/24,Grupo do título,,6,Manchester 62 FC,Manchester 62,25,9,2,14,44,64,29,https://www.rsssf.org/tablesg/gib2024.html
-2024/25,Fase regular,,1,St Joseph's,St Joseph's,20,17,3,0,53,13,54,https://en.wikipedia.org/wiki/2024–25_Gibraltar_Football_League
+2024/25,Fase regular,,1,St Joseph's,St Joseph's (Gibraltar),20,17,3,0,53,13,54,https://en.wikipedia.org/wiki/2024–25_Gibraltar_Football_League
 2024/25,Fase regular,,2,Lincoln Red Imps,Lincoln Red Imps,20,16,3,1,57,7,51,https://en.wikipedia.org/wiki/2024–25_Gibraltar_Football_League
 2024/25,Fase regular,,3,Europa,Europa (Gibraltar),20,13,4,3,49,19,43,https://en.wikipedia.org/wiki/2024–25_Gibraltar_Football_League
 2024/25,Fase regular,,4,FCB Magpies,Magpies,20,11,1,8,48,28,34,https://en.wikipedia.org/wiki/2024–25_Gibraltar_Football_League
@@ -412,7 +412,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2024/25,Fase regular,,9,Lynx,Lynx,20,5,2,13,25,51,17,https://en.wikipedia.org/wiki/2024–25_Gibraltar_Football_League
 2024/25,Fase regular,,10,Mons Calpe,Mons Calpe,20,4,1,15,23,54,13,https://en.wikipedia.org/wiki/2024–25_Gibraltar_Football_League
 2024/25,Fase regular,,11,Europa Point,Europa Point,20,0,4,16,14,70,4,https://en.wikipedia.org/wiki/2024–25_Gibraltar_Football_League
-2024/25,Fase regular,,1,Saint Joseph's FC,St Joseph's,20,17,3,0,53,13,54,https://www.rsssf.org/tablesg/gib2025.html
+2024/25,Fase regular,,1,Saint Joseph's FC,St Joseph's (Gibraltar),20,17,3,0,53,13,54,https://www.rsssf.org/tablesg/gib2025.html
 2024/25,Fase regular,,2,Lincoln FC,Lincoln Red Imps,20,16,3,1,57,7,51,https://www.rsssf.org/tablesg/gib2025.html
 2024/25,Fase regular,,3,Europa FC,Europa (Gibraltar),20,13,4,3,49,19,43,https://www.rsssf.org/tablesg/gib2025.html
 2024/25,Fase regular,,4,Manchester 62 FC,Manchester 62,20,10,4,6,45,28,34,https://www.rsssf.org/tablesg/gib2025.html
@@ -424,19 +424,19 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2024/25,Fase regular,,10,Mons Calpe SC,Mons Calpe,20,4,1,15,23,54,13,https://www.rsssf.org/tablesg/gib2025.html
 2024/25,Fase regular,,11,Europa Point FC,Europa Point,20,0,4,16,14,70,4,https://www.rsssf.org/tablesg/gib2025.html
 2024/25,Grupo do título,,1,Lincoln Red Imps,Lincoln Red Imps,25,21,3,1,68,7,66,https://en.wikipedia.org/wiki/2024–25_Gibraltar_Football_League
-2024/25,Grupo do título,,2,St Joseph's,St Joseph's,25,21,3,1,65,15,66,https://en.wikipedia.org/wiki/2024–25_Gibraltar_Football_League
+2024/25,Grupo do título,,2,St Joseph's,St Joseph's (Gibraltar),25,21,3,1,65,15,66,https://en.wikipedia.org/wiki/2024–25_Gibraltar_Football_League
 2024/25,Grupo do título,,3,Europa,Europa (Gibraltar),25,16,4,5,60,29,52,https://en.wikipedia.org/wiki/2024–25_Gibraltar_Football_League
 2024/25,Grupo do título,,4,Manchester 62,Manchester 62,25,12,4,9,49,34,40,https://en.wikipedia.org/wiki/2024–25_Gibraltar_Football_League
 2024/25,Grupo do título,,5,FCB Magpies,Magpies,25,12,1,12,52,38,37,https://en.wikipedia.org/wiki/2024–25_Gibraltar_Football_League
 2024/25,Grupo do título,,6,Lions Gibraltar,Lions Gibraltar,25,8,4,13,35,49,28,https://en.wikipedia.org/wiki/2024–25_Gibraltar_Football_League
 2024/25,Grupo do título,,1,Lincoln FC,Lincoln Red Imps,25,21,3,1,68,7,66,https://www.rsssf.org/tablesg/gib2025.html
-2024/25,Grupo do título,,2,Saint Joseph's FC,St Joseph's,25,21,3,1,65,15,66,https://www.rsssf.org/tablesg/gib2025.html
+2024/25,Grupo do título,,2,Saint Joseph's FC,St Joseph's (Gibraltar),25,21,3,1,65,15,66,https://www.rsssf.org/tablesg/gib2025.html
 2024/25,Grupo do título,,3,Europa FC,Europa (Gibraltar),25,16,4,5,60,29,52,https://www.rsssf.org/tablesg/gib2025.html
 2024/25,Grupo do título,,4,Manchester 62 FC,Manchester 62,25,12,4,9,49,34,40,https://www.rsssf.org/tablesg/gib2025.html
 2024/25,Grupo do título,,5,FC Bruno's Magpies,Magpies,25,12,1,12,52,38,37,https://www.rsssf.org/tablesg/gib2025.html
 2024/25,Grupo do título,,6,Lions Gibraltar FC,Lions Gibraltar,25,8,4,13,35,49,28,https://www.rsssf.org/tablesg/gib2025.html
 2025/26,Fase regular,,1,Lincoln Red Imps,Lincoln Red Imps,22,19,2,1,79,14,59,https://en.wikipedia.org/wiki/2025–26_Gibraltar_Football_League
-2025/26,Fase regular,,2,St Joseph's,St Joseph's,22,19,1,2,90,10,58,https://en.wikipedia.org/wiki/2025–26_Gibraltar_Football_League
+2025/26,Fase regular,,2,St Joseph's,St Joseph's (Gibraltar),22,19,1,2,90,10,58,https://en.wikipedia.org/wiki/2025–26_Gibraltar_Football_League
 2025/26,Fase regular,,3,Mons Calpe,Mons Calpe,22,15,1,6,55,24,46,https://en.wikipedia.org/wiki/2025–26_Gibraltar_Football_League
 2025/26,Fase regular,,4,Europa,Europa (Gibraltar),22,15,1,6,44,16,46,https://en.wikipedia.org/wiki/2025–26_Gibraltar_Football_League
 2025/26,Fase regular,,5,Lions Gibraltar,Lions Gibraltar,22,12,2,8,47,34,38,https://en.wikipedia.org/wiki/2025–26_Gibraltar_Football_League
@@ -448,7 +448,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2025/26,Fase regular,,11,Hound Dogs,Hound Dogs,22,1,5,16,10,66,8,https://en.wikipedia.org/wiki/2025–26_Gibraltar_Football_League
 2025/26,Fase regular,,12,Manchester 62,Manchester 62,22,6,1,15,29,77,7,https://en.wikipedia.org/wiki/2025–26_Gibraltar_Football_League
 2025/26,Fase regular,,1,Lincoln FC,Lincoln Red Imps,22,19,2,1,79,14,59,https://www.rsssf.org/tablesg/gib2026.html
-2025/26,Fase regular,,2,Saint Joseph's FC,St Joseph's,22,19,1,2,90,10,58,https://www.rsssf.org/tablesg/gib2026.html
+2025/26,Fase regular,,2,Saint Joseph's FC,St Joseph's (Gibraltar),22,19,1,2,90,10,58,https://www.rsssf.org/tablesg/gib2026.html
 2025/26,Fase regular,,3,Europa FC,Europa (Gibraltar),22,15,1,6,44,16,46,https://www.rsssf.org/tablesg/gib2026.html
 2025/26,Fase regular,,4,Mons Calpe SC,Mons Calpe,22,15,1,6,55,24,46,https://www.rsssf.org/tablesg/gib2026.html
 2025/26,Fase regular,,5,Lions Gibraltar FC,Lions Gibraltar,22,12,2,8,47,34,38,https://www.rsssf.org/tablesg/gib2026.html
@@ -460,13 +460,13 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2025/26,Fase regular,,11,FC Hound Dogs,Hound Dogs,22,1,5,16,10,66,8,https://www.rsssf.org/tablesg/gib2026.html
 2025/26,Fase regular,,12,Manchester 62 FC,Manchester 62,22,6,1,15,29,77,7,https://www.rsssf.org/tablesg/gib2026.html
 2025/26,Grupo do título,,1,Lincoln Red Imps,Lincoln Red Imps,27,23,3,1,89,17,72,https://en.wikipedia.org/wiki/2025–26_Gibraltar_Football_League
-2025/26,Grupo do título,,2,St Joseph's,St Joseph's,27,20,3,4,96,17,63,https://en.wikipedia.org/wiki/2025–26_Gibraltar_Football_League
+2025/26,Grupo do título,,2,St Joseph's,St Joseph's (Gibraltar),27,20,3,4,96,17,63,https://en.wikipedia.org/wiki/2025–26_Gibraltar_Football_League
 2025/26,Grupo do título,,3,Europa,Europa (Gibraltar),27,18,2,7,54,20,56,https://en.wikipedia.org/wiki/2025–26_Gibraltar_Football_League
 2025/26,Grupo do título,,4,Mons Calpe,Mons Calpe,27,18,1,8,66,35,55,https://en.wikipedia.org/wiki/2025–26_Gibraltar_Football_League
 2025/26,Grupo do título,,5,Lions Gibraltar,Lions Gibraltar,27,13,4,10,53,44,43,https://en.wikipedia.org/wiki/2025–26_Gibraltar_Football_League
 2025/26,Grupo do título,,6,Lynx,Lynx,27,10,4,13,38,45,34,https://en.wikipedia.org/wiki/2025–26_Gibraltar_Football_League
 2025/26,Grupo do título,,1,Lincoln FC,Lincoln Red Imps,27,23,3,1,89,17,72,https://www.rsssf.org/tablesg/gib2026.html
-2025/26,Grupo do título,,2,Saint Joseph's FC,St Joseph's,27,20,3,4,96,17,63,https://www.rsssf.org/tablesg/gib2026.html
+2025/26,Grupo do título,,2,Saint Joseph's FC,St Joseph's (Gibraltar),27,20,3,4,96,17,63,https://www.rsssf.org/tablesg/gib2026.html
 2025/26,Grupo do título,,3,Europa FC,Europa (Gibraltar),27,18,2,7,54,20,56,https://www.rsssf.org/tablesg/gib2026.html
 2025/26,Grupo do título,,4,Mons Calpe SC,Mons Calpe,27,18,1,8,66,35,55,https://www.rsssf.org/tablesg/gib2026.html
 2025/26,Grupo do título,,5,Lions Gibraltar FC,Lions Gibraltar,27,13,4,10,53,44,43,https://www.rsssf.org/tablesg/gib2026.html

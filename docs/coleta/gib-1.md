@@ -101,7 +101,7 @@ Gerado por `python coleta/gib-1/importar.py`. Pacote em `data/coleta/gib-1/pacot
 | 1992/93 | — | 0 | 0 | 0 | 0 / 0 | Lincoln Red Imps | — |
 | 1993/94 | 6 | 0 | 0 | 0 | 0 / 0 | Lincoln Red Imps | — |
 | 1994/95 | 6 | 0 | 0 | 0 | 0 / 0 | Manchester 62 | — |
-| 1995/96 | — | 0 | 0 | 0 | 0 / 0 | St Joseph's | — |
+| 1995/96 | — | 0 | 0 | 0 | 0 / 0 | St Joseph's (Gibraltar) | — |
 | 1996/97 | — | 0 | 0 | 0 | 0 / 0 | Glacis United | — |
 | 1997/98 | — | 0 | 0 | 0 | 0 / 0 | St Theresa's | — |
 | 1998/99 | 6 | 0 | 0 | 0 | 0 / 0 | Manchester 62 | — |
@@ -303,7 +303,7 @@ Gerado por `python coleta/gib-1/importar.py`. Pacote em `data/coleta/gib-1/pacot
 ### 1952/53
 
 - a página da RSSSF (gib53.html) só tem os 2 primeiros jogos (rodadas 1 e 2, com o público) e o campeão; os 2 jogos entram no pacote, sem a classificação
-- 2 jogos da RSSSF: Britannia XI 5-0 St Joseph's (1952-10-04); St Joseph's 3-1 Gibraltar United (1952-10-10)
+- 2 jogos da RSSSF: Britannia XI 5-0 St Joseph's (Gibraltar) (1952-10-04); St Joseph's (Gibraltar) 3-1 Gibraltar United (1952-10-10)
 
 ### 1953/54
 

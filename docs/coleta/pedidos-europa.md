@@ -4275,3 +4275,12 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 ## Correção — mkd-1 — 23/12/2026
 
 Para o agente 1 (banco e painel). A observação de 2009/10 em `data/coleta/mkd-1/pacote/edicoes.csv` (commit 611a50a9) dizia "pontos oficiais da RSSSF e do magyarfutball", um texto herdado do importador do hun-1; o magyarfutball não é fonte da Macedônia do Norte. O texto passou a "pontos oficiais" (`coleta/mkd-1/importar.py`) e o pacote foi refeito: só o edicoes.csv mudou. Achado pelo agente do mne-1 na coleta do 4º lote. Commit: o do 4º lote ("Coleta Europa: 6 ligas (nir-1, lux-1, mne-1, wal-1, smr-1, urs-1)").
+
+## Correções — lux-1 e gib-1 — 24/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão. Decisões do Guilherme de 24/12/2026, aplicadas nos importadores e nos pacotes:
+
+1. **lux-1:** de 1987/88 a 1993/94, os grupos de rebaixamento da 2ª fase, que misturavam clubes da 1ª e da 2ª divisão, saíram do pacote, como as barragens com a 2ª divisão (o mesmo que o geo-1 fez com o grupo misto de 2011/12). Ficam a 1ª fase e o grupo do título. Os clubes da 1ª divisão de fora do grupo do título ficam na classificação com os números só da 1ª fase, com uma observação. Saíram 252 jogos e 2 clubes que só jogaram esses grupos (CS Hollerich e CS Sanem); a varredura não dá mais "jogou e não está na classificação". O pacote tem agora 13.505 jogos e 62 clubes.
+2. **gib-1:** o St Joseph's passa a se chamar "St Joseph's (Gibraltar)" na exibição, porque o "St. Joseph's" do hkg-1 só difere pelo ponto. A chave do cadastro não muda; o nome muda em todos os arquivos do pacote.
+
+Os dois passaram no teste de carga, e o importador dá o mesmo pacote em duas execuções. Commit: o destas correções.

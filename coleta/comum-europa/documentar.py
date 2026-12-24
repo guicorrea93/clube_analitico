@@ -1342,8 +1342,8 @@ REVISAO: dict[str, list[str]] = {
         "62. O Europa é um clube só desde 1925, com o College Cosmos e o College Europa, contra a versão do "
         "artigo do College 1975. O Lions FC é o Lions Gibraltar, e o Gibraltar United fica separado. O Britannia "
         "FC é o Britannia XI, o Pegasus é o Europa Pegasus e o Chief Construction e o Chief Constructor são um "
-        "clube só. Para não repetir nome de outro país, ficam \"Europa (Gibraltar)\", \"Sheffield (Gibraltar)\" "
-        "e \"Gibraltar FC\".",
+        "clube só. Para não repetir nome de outro país, ficam \"Europa (Gibraltar)\", \"Sheffield (Gibraltar)\", "
+        "\"St Joseph's (Gibraltar)\" (24/12/2026) e \"Gibraltar FC\".",
     ],
     "and-1": [
         "Base: a matriz da Wikipédia em todas as temporadas com jogos (1996/97 a 2025/26), fase a fase. A rodada "
@@ -1493,8 +1493,9 @@ REVISAO: dict[str, list[str]] = {
         "Hollerich. Os rótulos da matriz da RSSSF foram corrigidos em 1946/47 (US Dudelange e Progrès trocados), "
         "em 1996/97 (Aris e Avenir trocados) e na fase final de 1993/94 (rótulos deslocados).",
         "De 1987/88 a 1993/94, o grupo do título começa com a metade dos pontos da 1ª fase, sem arredondar. Os "
-        "grupos de rebaixamento têm clubes da 2ª divisão: eles entram nos jogos, mas não na classificação. A "
-        "classificação traz os outros clubes da 1ª divisão pela 1ª fase. De 1999/2000 a 2005/06, os grupos "
+        "grupos de rebaixamento, com clubes da 2ª divisão, ficam fora do pacote como as barragens (decisão do "
+        "Guilherme, 24/12/2026, como o grupo misto do geo-1). A classificação traz os outros clubes da 1ª divisão "
+        "pela 1ª fase, com os números só dela. De 1999/2000 a 2005/06, os grupos "
         "acumulam a 1ª fase, e os dois de rebaixamento são juntados pelos pontos acumulados. A 1914/15 (cinco "
         "séries e o mata-mata do título) e a 1944/45 (Coupe de la Libération) têm a classificação do mata-mata "
         "(D-02). São 16 desempates na fase \"Desempate\": 1910/11, 1911/12 (W.O.), 1930/31, 1931/32, 1936/37 (os "

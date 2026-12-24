@@ -2,20 +2,20 @@
 
 Gerado por `python coleta/lux-1/importar.py`. Pacote em `data/coleta/lux-1/pacote/`.
 
-**Edições:** 111, de 1909/10 a 2025/26: os títulos da lista da RSSSF (luxchamp.html, "111"). Ficam de fora 1912/13 e 1940/41 a 1943/44 (não disputados; a Gauliga Moselland, liga alemã da ocupação, também), 2019/20 (abandonada pela covid, sem campeão, como no gib-1), as barragens com a 2ª divisão e 2026/27.
+**Edições:** 111, de 1909/10 a 2025/26: os títulos da lista da RSSSF (luxchamp.html, "111"). Ficam de fora 1912/13 e 1940/41 a 1943/44 (não disputados; a Gauliga Moselland, liga alemã da ocupação, também), 2019/20 (abandonada pela covid, sem campeão, como no gib-1), as barragens com a 2ª divisão (e, de 1987/88 a 1993/94, os grupos de rebaixamento com a 2ª divisão: decisão do Guilherme, 24/12/2026) e 2026/27.
 
-**Total:** 13757 jogos (5100 com data, 5546 com rodada), 48323 gols (2720 com autor), 64 clubes. Sem a ESPN e sem o football-data: sem cartões.
+**Total:** 13505 jogos (5100 com data, 5546 com rodada), 47497 gols (2720 com autor), 62 clubes. Sem a ESPN e sem o football-data: sem cartões.
 
 **Fontes:**
 - RSSSF (tablesl): a matriz de resultados e as tabelas de 1910/11 a 1998/99 (luxhist.html: a base dos jogos até 1998/99, com os W.O. pelas notas "NB:" e os placares dados "0a3"), as páginas de temporada (lux1911.html a lux1916.html: as rodadas datadas dos primeiros anos; lux97.html a lux2026.html: as rodadas, com a data desde 1996/97, os autores dos gols de alguns anos e as tabelas), a lista de campeões (luxchamp.html) e os desempates, o mata-mata de 1914/15 e a Coupe de la Libération de 1944/45 (luxhist.html);
 - Wikipédia (en): a matriz de resultados (a 2ª fonte do placar até 1998/99, a base dos jogos de 1999/2000 a 2025/26), as tabelas (ordem oficial, ajustes, notas, os pontos de partida das fases finais de 1987/88 a 1993/94) e as chaves ({{OneLegResult}}) das finais e dos mata-matas;
 - ogol (zerozero: "liga-luxemburguesa"): data, hora, rodada e o código dos jogos desde 2006/07, casados pelo par e pelo placar; calendários em `data/cache/ogol-lux-1/`; a 2019/20 e a 2026/27, para saber quem caiu em 2018/19 e em 2025/26.
 
-**Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Placar da base diferente da outra fonte: fica o que fecha melhor com as tabelas da fase; no empate, o das mais fontes; a base incompleta ganha os jogos que faltam pela outra fonte quando eles cabem na tabela. Até 1998/99 a base é a matriz da RSSSF e a matriz da Wikipédia é a 2ª fonte; desde 1999/2000 a base é a matriz da Wikipédia, e o mando das rodadas da RSSSF vale sobre o dela. W.O.: `resultado_especial` "awd", com o placar do pacote (3-0 quando não houve jogo) e os gols de campo que as tabelas contam (as notas da RSSSF: "goal records unchanged", "awarded 0-0 win"). Os clubes que desistiram ou foram excluídos com os resultados anulados (1910/11, 1911/12, 1913/14) ficam fora das tabelas e do pacote, como na tabela oficial. De 1987/88 a 1993/94 o grupo do título começa com a metade dos pontos da 1ª fase (sem arredondar), e os grupos de rebaixamento têm clubes da 2ª divisão: a classificação da 1ª divisão traz o grupo do título e depois os outros pela 1ª fase; com meio ponto, pontos e ajuste_pontos ficam vazios, com o valor na observação. De 1999/2000 a 2005/06 os grupos acumulam os jogos e os pontos da 1ª fase. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo (D-18); até 1914/15 as fontes não dão rebaixamento em campo: em 1910/11 o Racing saiu antes do início em protesto e voltou em 1911/12 (RSSSF, lux1911.html e lux1912.html); depois de 1912/13 (sem campeonato), os clubes escolheram a divisão em que jogariam em 1913/14 (RSSSF, lux1914.html: "clubs were free to register for the division in which they wished to compete"); em 1914/15 a liga foi em séries regionais por causa da guerra (lux1915.html). Quem saiu da liga nesses anos não caiu em campo. Pontos: 2 por vitória até 1994/95, 3 desde 1995/96. Os desempates depois da tabela entre clubes da 1ª divisão ficam na fase "Desempate", fora dos números da liga; 1914/15 e 1944/45, em mata-mata, têm a classificação do mata-mata (o campeão, o vice, depois a fase alcançada; D-02).
+**Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Placar da base diferente da outra fonte: fica o que fecha melhor com as tabelas da fase; no empate, o das mais fontes; a base incompleta ganha os jogos que faltam pela outra fonte quando eles cabem na tabela. Até 1998/99 a base é a matriz da RSSSF e a matriz da Wikipédia é a 2ª fonte; desde 1999/2000 a base é a matriz da Wikipédia, e o mando das rodadas da RSSSF vale sobre o dela. W.O.: `resultado_especial` "awd", com o placar do pacote (3-0 quando não houve jogo) e os gols de campo que as tabelas contam (as notas da RSSSF: "goal records unchanged", "awarded 0-0 win"). Os clubes que desistiram ou foram excluídos com os resultados anulados (1910/11, 1911/12, 1913/14) ficam fora das tabelas e do pacote, como na tabela oficial. De 1987/88 a 1993/94 o grupo do título começa com a metade dos pontos da 1ª fase (sem arredondar), e os grupos de rebaixamento, com clubes da 2ª divisão, ficam fora do pacote como as barragens (como no geo-1): a classificação da 1ª divisão traz o grupo do título e depois os outros pela 1ª fase, com os números só da 1ª fase; com meio ponto, pontos e ajuste_pontos ficam vazios, com o valor na observação. De 1999/2000 a 2005/06 os grupos acumulam os jogos e os pontos da 1ª fase. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo (D-18); até 1914/15 as fontes não dão rebaixamento em campo: em 1910/11 o Racing saiu antes do início em protesto e voltou em 1911/12 (RSSSF, lux1911.html e lux1912.html); depois de 1912/13 (sem campeonato), os clubes escolheram a divisão em que jogariam em 1913/14 (RSSSF, lux1914.html: "clubs were free to register for the division in which they wished to compete"); em 1914/15 a liga foi em séries regionais por causa da guerra (lux1915.html). Quem saiu da liga nesses anos não caiu em campo. Pontos: 2 por vitória até 1994/95, 3 desde 1995/96. Os desempates depois da tabela entre clubes da 1ª divisão ficam na fase "Desempate", fora dos números da liga; 1914/15 e 1944/45, em mata-mata, têm a classificação do mata-mata (o campeão, o vice, depois a fase alcançada; D-02).
 
-**Formatos:** pontos corridos quase sempre (4 a 16 clubes). Cinco séries e o mata-mata do título em 1914/15; a Coupe de la Libération em 1944/45; 1ª fase, grupo do título e grupos de rebaixamento de 1987/88 a 1993/94 (com a 2ª divisão) e de 1999/2000 a 2005/06.
+**Formatos:** pontos corridos quase sempre (4 a 16 clubes). Cinco séries e o mata-mata do título em 1914/15; a Coupe de la Libération em 1944/45; 1ª fase e grupo do título de 1987/88 a 1993/94 (os grupos de rebaixamento, com a 2ª divisão, ficam fora); 1ª fase, grupo do título e grupos de rebaixamento de 1999/2000 a 2005/06.
 
-**Desempate:** o critério calculado que reproduz a ordem oficial (saldo em 143 tabelas, confronto direto em 5, média de gols em 2).
+**Desempate:** o critério calculado que reproduz a ordem oficial (saldo em 134 tabelas, confronto direto em 5, média de gols em 2).
 
 | Temporada | Clubes | Jogos | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Punições |
 |---|---|---|---|---|---|---|---|
@@ -92,11 +92,11 @@ Gerado por `python coleta/lux-1/importar.py`. Pacote em `data/coleta/lux-1/pacot
 | 1984/85 | 12 | 132 | 461 | 0 | 2 / 0 | Jeunesse Esch | — |
 | 1985/86 | 12 | 132 | 473 | 0 | 2 / 0 | Avenir Beggen | — |
 | 1986/87 | 12 | 132 | 453 | 0 | 2 / 0 | Jeunesse Esch | — |
-| 1987/88 | 12 | 156 | 505 | 0 | 5 / 1 | Jeunesse Esch | — |
-| 1988/89 | 10 | 180 | 577 | 0 | 8 / 0 | Spora Luxembourg | — |
-| 1989/90 | 10 | 180 | 584 | 0 | 8 / 0 | Union Luxembourg | — |
-| 1990/91 | 10 | 180 | 532 | 0 | 8 / 0 | Union Luxembourg | — |
-| 1991/92 | 10 | 180 | 585 | 0 | 8 / 0 | Union Luxembourg | — |
+| 1987/88 | 12 | 144 | 471 | 0 | 3 / 1 | Jeunesse Esch | — |
+| 1988/89 | 10 | 120 | 376 | 0 | 4 / 0 | Spora Luxembourg | — |
+| 1989/90 | 10 | 120 | 367 | 0 | 4 / 0 | Union Luxembourg | — |
+| 1990/91 | 10 | 120 | 374 | 0 | 4 / 0 | Union Luxembourg | — |
+| 1991/92 | 10 | 120 | 369 | 0 | 4 / 0 | Union Luxembourg | — |
 | 1992/93 | 10 | 120 | 391 | 0 | 4 / 0 | Avenir Beggen | — |
 | 1993/94 | 10 | 120 | 370 | 0 | 3 / 1 | Avenir Beggen | — |
 | 1994/95 | 12 | 132 | 476 | 0 | 2 / 0 | Jeunesse Esch | — |
@@ -579,6 +579,7 @@ Gerado por `python coleta/lux-1/importar.py`. Pacote em `data/coleta/lux-1/pacot
 
 - a liga passou de 12 para 10 clubes em 1988/89: o Aris (3º do grupo de rebaixamento, "consolidated" na RSSSF) e o Jeunesse Wasserbillig (2º, "prom") ficaram na 2ª divisão (a RSSSF põe os dois na fase de rebaixamento de 1988/89 como clubes da Ehrenpromotion); pela regra (rebaixado = quem não está na seguinte), o Aris caiu
 - matriz de resultados da Wikipédia (2ª fonte do placar): 156 de 156 jogos da base com par nela
+- o grupo de rebaixamento com a 2ª divisão (12 jogos) fora do pacote, como as barragens com a 2ª divisão (decisão do Guilherme, 24/12/2026)
 - tabela (Grupo do título) da Wikipédia x jogos — Union Luxembourg tabela [6, 3, 1, 2, 10, 6, 7] jogos [6, 3, 1, 2, 11, 7, 7] (a tabela da RSSSF fecha com os jogos)
 - tabela (Grupo do título) da Wikipédia x jogos — Spora Luxembourg tabela [6, 0, 0, 6, 2, 16, 0] jogos [6, 0, 0, 6, 3, 17, 0] (a tabela da RSSSF fecha com os jogos)
 - rebaixados (Alliance Dudelange, Aris Bonnevoie, Rumelange) diferentes da marca das tabelas (Alliance Dudelange, Rumelange)
@@ -589,11 +590,13 @@ Gerado por `python coleta/lux-1/importar.py`. Pacote em `data/coleta/lux-1/pacot
 - matriz de resultados da Wikipédia (2ª fonte do placar): 180 de 180 jogos da base com par nela
 - placar diferente — Progrès Niederkorn x Swift Hesperange (sem data): matriz da RSSSF 0-1, Wikipédia 1-1 (fica a matriz, que fecha melhor com as tabelas)
 - placar diferente — Fola Esch x Oberkorn (sem data): matriz da RSSSF 0-1, Wikipédia 0-2 (fica a matriz, que fecha melhor com as tabelas)
+- os grupos de rebaixamento com a 2ª divisão (60 jogos) fora do pacote, como as barragens com a 2ª divisão (decisão do Guilherme, 24/12/2026)
 - meio ponto na fase final (Jeunesse Esch, Red Boys Differdange, Grevenmacher): pontos e ajuste_pontos vazios, com o valor na observação da linha (o banco só guarda pontos inteiros, como no chn-1)
 
 ### 1989/90
 
 - matriz de resultados da Wikipédia (2ª fonte do placar): 180 de 180 jogos da base com par nela
+- os grupos de rebaixamento com a 2ª divisão (60 jogos) fora do pacote, como as barragens com a 2ª divisão (decisão do Guilherme, 24/12/2026)
 - meio ponto na fase final (Union Luxembourg, Avenir Beggen, Jeunesse Esch, Grevenmacher): pontos e ajuste_pontos vazios, com o valor na observação da linha (o banco só guarda pontos inteiros, como no chn-1)
 
 ### 1990/91
@@ -602,13 +605,14 @@ Gerado por `python coleta/lux-1/importar.py`. Pacote em `data/coleta/lux-1/pacot
 - placar diferente — Aris Bonnevoie x Progrès Niederkorn (sem data): matriz da RSSSF 0-1, Wikipédia 0-3 (fica a matriz, que fecha melhor com as tabelas)
 - placar diferente — Swift Hesperange x Aris Bonnevoie (sem data): matriz da RSSSF 4-0, Wikipédia 2-1 (fica a matriz, que fecha melhor com as tabelas)
 - placar diferente — Swift Hesperange x Fola Esch (sem data): matriz da RSSSF 2-1, Wikipédia 3-3 (fica a matriz, que fecha melhor com as tabelas)
-- nenhum critério calculado reproduz a ordem oficial (Grupo de rebaixamento · A); o mais próximo (saldo) difere em 2 posições (ex.: ['Red Boys Differdange', 'Jeunesse Wasserbillig'])
+- os grupos de rebaixamento com a 2ª divisão (60 jogos) fora do pacote, como as barragens com a 2ª divisão (decisão do Guilherme, 24/12/2026)
 - meio ponto na fase final (Spora Luxembourg, Swift Hesperange): pontos e ajuste_pontos vazios, com o valor na observação da linha (o banco só guarda pontos inteiros, como no chn-1)
 
 ### 1991/92
 
 - matriz de resultados da Wikipédia (2ª fonte do placar): 180 de 180 jogos da base com par nela
 - placar diferente — Jeunesse Esch x Swift Hesperange (sem data): matriz da RSSSF 3-1, Wikipédia 6-0 (fica a matriz, que fecha melhor com as tabelas)
+- os grupos de rebaixamento com a 2ª divisão (60 jogos) fora do pacote, como as barragens com a 2ª divisão (decisão do Guilherme, 24/12/2026)
 - meio ponto na fase final (Spora Luxembourg, Aris Bonnevoie): pontos e ajuste_pontos vazios, com o valor na observação da linha (o banco só guarda pontos inteiros, como no chn-1)
 
 ### 1992/93
@@ -621,6 +625,7 @@ Gerado por `python coleta/lux-1/importar.py`. Pacote em `data/coleta/lux-1/pacot
 - placar diferente — Avenir Beggen x Fola Esch (sem data): matriz da RSSSF 1-2, Wikipédia 0-0 (fica a matriz, que fecha melhor com as tabelas)
 - placar diferente — Avenir Beggen x Spora Luxembourg (sem data): matriz da RSSSF 3-0, Wikipédia 1-2 (fica a matriz, que fecha melhor com as tabelas)
 - placar diferente — Fola Esch x Grevenmacher (sem data): matriz da RSSSF 3-2, Wikipédia 2-3 (fica a matriz, que fecha melhor com as tabelas)
+- os grupos de rebaixamento com a 2ª divisão (0 jogos) fora do pacote, como as barragens com a 2ª divisão (decisão do Guilherme, 24/12/2026)
 - meio ponto na fase final (Avenir Beggen, Union Luxembourg, Grevenmacher, Fola Esch): pontos e ajuste_pontos vazios, com o valor na observação da linha (o banco só guarda pontos inteiros, como no chn-1)
 
 ### 1993/94
@@ -631,6 +636,7 @@ Gerado por `python coleta/lux-1/importar.py`. Pacote em `data/coleta/lux-1/pacot
 - matriz de resultados da Wikipédia (2ª fonte do placar): 120 de 120 jogos da base com par nela
 - placar diferente — Spora Luxembourg x Fola Esch (sem data): matriz da RSSSF 1-0, Wikipédia 3-0 (fica a matriz, que fecha melhor com as tabelas)
 - placar diferente — Spora Luxembourg x Red Boys Differdange (sem data): matriz da RSSSF 3-0, Wikipédia 2-1 (fica a matriz, que fecha melhor com as tabelas)
+- os grupos de rebaixamento com a 2ª divisão (0 jogos) fora do pacote, como as barragens com a 2ª divisão (decisão do Guilherme, 24/12/2026)
 - tabela (Grupo do título) da Wikipédia x jogos — Avenir Beggen tabela [10, 7, 1, 2, 15, 5, 15] jogos [10, 7, 1, 2, 28, 12, 15] (a tabela da RSSSF fecha com os jogos)
 - tabela (Grupo do título) da Wikipédia x jogos — Grevenmacher tabela [10, 5, 1, 4, 11, 9, 11] jogos [10, 5, 1, 4, 12, 13, 11] (a tabela da RSSSF fecha com os jogos)
 - tabela (Grupo do título) da Wikipédia x jogos — Union Luxembourg tabela [10, 5, 2, 3, 12, 8, 12] jogos [10, 5, 2, 3, 12, 12, 12] (a tabela da RSSSF fecha com os jogos)
@@ -920,5 +926,4 @@ Gerado por `python coleta/lux-1/importar.py`. Pacote em `data/coleta/lux-1/pacot
 - **Rodadas antes de 1996/97:** não há (a matriz não tem rodada), salvo as dos primeiros anos.
 - **Autores dos gols:** só onde as rodadas da RSSSF os dão (2004/05 a 2009/10); as fichas do ogol não foram baixadas. Artilheiros: só desde 1987/88 (luxtops.html).
 - **1944/45:** as séries regionais não têm os jogos nas fontes (só a colocação de quem se classificou).
-- **Os grupos de rebaixamento de 1992/93 e 1993/94:** só as tabelas (nem a RSSSF nem a Wikipédia têm os jogos).
 - **Cartões, estádio, público e árbitro:** não há fonte em lote.

@@ -62,8 +62,8 @@ def era_rsssf(t: str) -> bool:
 # finalround starts with half of the points conceded in the regular competition": RSSSF, luxhist.html; "adjust_points" na
 # Wikipédia): regulamento, não punição
 METADE: set = {f"{a}/{str(a + 1)[-2:]}" for a in range(1987, 1994)}
-# o grupo de rebaixamento (1987/88 a 1993/94) com clubes da 2ª divisão: os pontos começam do zero, e os clubes da 2ª divisão
-# não entram na classificação da 1ª
+# o grupo de rebaixamento (1987/88 a 1993/94) com clubes da 2ª divisão: é uma barragem e fica fora do pacote, como o grupo
+# misto do geo-1 (decisão do Guilherme, 24/12/2026); a classificação da 1ª divisão fica com os números da 1ª fase
 GRUPO_COM_2A: set = set(METADE)
 
 # W.O. ("awd" na matriz da RSSSF), pelas notas dela (luxhist.html, "NB:"): (temporada, mandante, visitante) -> (gols do
@@ -1337,7 +1337,8 @@ def formato_edicao(t: str, etapas: list[dict], jogos: list[dict], pts) -> str:
         txt += " e ".join(partes)
         if t in METADE:
             txt += ("; o grupo do título começa com a metade dos pontos da 1ª fase, sem arredondar (meio ponto, quando há, "
-                    "fica na observação da linha); os grupos de rebaixamento têm clubes da 2ª divisão e começam do zero")
+                    "fica na observação da linha); os outros clubes jogaram depois os grupos de rebaixamento com a 2ª divisão, fora do "
+                    "pacote como as barragens")
         else:
             txt += "; os pontos e os jogos da 1ª fase continuam nos grupos (tabelas acumuladas)"
     else:
@@ -1522,6 +1523,13 @@ def main() -> None:
                 j = _jogo(m, v, gm, gv, fase, grupo, fonte="RSSSF")
                 j["obs"] = "; ".join(x for x in (obs, "sem data; local não informado (a ordem é a da RSSSF)") if x)
                 extra.append(j)
+        if t in GRUPO_COM_2A:   # o grupo de rebaixamento com a 2ª divisão é uma barragem: fora do pacote, como no geo-1
+            fora = [e for e in etapas if e["fase"] == "Grupo de rebaixamento"]
+            if fora:
+                etapas = [e for e in etapas if e not in fora]
+                ocorr[t].append(f"{'os grupos' if len(fora) > 1 else 'o grupo'} de rebaixamento com a 2ª divisão "
+                                f"({sum(len(e['jogos']) for e in fora)} jogos) fora do pacote, como as barragens com a "
+                                "2ª divisão (decisão do Guilherme, 24/12/2026)")
         jogos = [j for e in etapas for j in e["jogos"]] + des + extra
         conf_ol = conferir_onelegs(t, W, jogos, ocorr[t]) if W["onelegs"] else (0, 0)
         for j in jogos:
@@ -1749,14 +1757,9 @@ def main() -> None:
                                    "ajuste_pontos: regulamento, não punição)")
                 else:
                     pontos_l, aj = int(oficial[c]), int(oficial[c]) - p
-            elif t in METADE and any(e["fase"] == "Grupo de rebaixamento" for e in etapas):
-                reb_c = [e for e in etapas if e["fase"] == "Grupo de rebaixamento" and c in {y["clube"] for y in
-                                                                                             e["tb"]["ativos"]}]
-                if reb_c and reb_c[0]["sem_jogos"]:
-                    obs.append("só os jogos da 1ª fase: o grupo de rebaixamento (com a 2ª divisão) só tem a tabela nas fontes")
-                elif reb_c:
-                    obs.append("os pontos de todos os jogos da temporada (o grupo de rebaixamento, com a 2ª divisão, começou "
-                               "do zero)")
+            elif t in GRUPO_COM_2A:
+                obs.append("só os jogos da 1ª fase: depois, o grupo de rebaixamento com a 2ª divisão, fora do pacote como as "
+                           "barragens")
             tab["classificacao_final"].append({
                 "temporada": t, "posicao": pos, "clube": clubes.exibicao(c), "jogos": j_, "vitorias": v_, "empates": e_,
                 "derrotas": d_, "gols_pro": gp, "gols_contra": gc, "pontos": pontos_l, "ajuste_pontos": aj,
@@ -1900,7 +1903,8 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "Gerado por `python coleta/lux-1/importar.py`. Pacote em `data/coleta/lux-1/pacote/`.", "",
         f"**Edições:** {len(linhas)}, de 1909/10 a 2025/26: os títulos da lista da RSSSF (luxchamp.html, \"111\"). Ficam de "
         "fora 1912/13 e 1940/41 a 1943/44 (não disputados; a Gauliga Moselland, liga alemã da ocupação, também), 2019/20 "
-        "(abandonada pela covid, sem campeão, como no gib-1), as barragens com a 2ª divisão e 2026/27.", "",
+        "(abandonada pela covid, sem campeão, como no gib-1), as barragens com a 2ª divisão (e, de 1987/88 a 1993/94, os "
+        "grupos de rebaixamento com a 2ª divisão: decisão do Guilherme, 24/12/2026) e 2026/27.", "",
         f"**Total:** {jogos} jogos ({com_data} com data, {com_rodada} com rodada), {gols} gols ({autores} com autor), "
         f"{len(tab['clubes'])} clubes. Sem a ESPN e sem o football-data: sem cartões.", "",
         "**Fontes:**",
@@ -1923,8 +1927,9 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "placar do pacote (3-0 quando não houve jogo) e os gols de campo que as tabelas contam (as notas da RSSSF: \"goal "
         "records unchanged\", \"awarded 0-0 win\"). Os clubes que desistiram ou foram excluídos com os resultados anulados "
         "(1910/11, 1911/12, 1913/14) ficam fora das tabelas e do pacote, como na tabela oficial. De 1987/88 a 1993/94 o "
-        "grupo do título começa com a metade dos pontos da 1ª fase (sem arredondar), e os grupos de rebaixamento têm "
-        "clubes da 2ª divisão: a classificação da 1ª divisão traz o grupo do título e depois os outros pela 1ª fase; com "
+        "grupo do título começa com a metade dos pontos da 1ª fase (sem arredondar), e os grupos de rebaixamento, com "
+        "clubes da 2ª divisão, ficam fora do pacote como as barragens (como no geo-1): a classificação da 1ª divisão traz o "
+        "grupo do título e depois os outros pela 1ª fase, com os números só da 1ª fase; com "
         "meio ponto, pontos e ajuste_pontos ficam vazios, com o valor na observação. De 1999/2000 a 2005/06 os grupos "
         "acumulam os jogos e os pontos da 1ª fase. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, "
         f"depois de buscar o motivo (D-18); {SEM_REBAIXAMENTO_TXT}. Pontos: 2 por vitória até 1994/95, 3 desde 1995/96. "
@@ -1932,8 +1937,8 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "1914/15 e 1944/45, em mata-mata, têm a classificação do mata-mata (o campeão, o vice, depois a fase alcançada; "
         "D-02).", "",
         "**Formatos:** pontos corridos quase sempre (4 a 16 clubes). Cinco séries e o mata-mata do título em 1914/15; a "
-        "Coupe de la Libération em 1944/45; 1ª fase, grupo do título e grupos de rebaixamento de 1987/88 a 1993/94 (com a "
-        "2ª divisão) e de 1999/2000 a 2005/06.", "",
+        "Coupe de la Libération em 1944/45; 1ª fase e grupo do título de 1987/88 a 1993/94 (os grupos de rebaixamento, "
+        "com a 2ª divisão, ficam fora); 1ª fase, grupo do título e grupos de rebaixamento de 1999/2000 a 2005/06.", "",
         f"**Desempate:** o critério calculado que reproduz a ordem oficial (saldo em {cr['saldo']} tabelas, confronto direto "
         f"em {cr['confronto']}, média de gols em {cr['media']}).", "",
         "| Temporada | Clubes | Jogos | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Punições |",
@@ -1969,7 +1974,6 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "- **Autores dos gols:** só onde as rodadas da RSSSF os dão (2004/05 a 2009/10); as fichas do ogol não foram "
         "baixadas. Artilheiros: só desde 1987/88 (luxtops.html).",
         "- **1944/45:** as séries regionais não têm os jogos nas fontes (só a colocação de quem se classificou).",
-        "- **Os grupos de rebaixamento de 1992/93 e 1993/94:** só as tabelas (nem a RSSSF nem a Wikipédia têm os jogos).",
         "- **Cartões, estádio, público e árbitro:** não há fonte em lote.",
     ]
     RELATORIO.parent.mkdir(parents=True, exist_ok=True)

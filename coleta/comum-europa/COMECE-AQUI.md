@@ -619,7 +619,8 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    2013/14, o ogol ("liga-gibraltina/2631", pelo `OGOL_ID` de edicoes.py), com os grupos "Grupo do título" e "Grupo
    inferior" desde 2020/21 e os autores dos gols das fichas do ogol desde 2017/18 (`baixar.py fichas`). O cadastro é o
    `coleta/comum-europa/clubes_gib.py`: o Europa é um clube só desde 1925, o Lions FC é o Lions Gibraltar, e ficam
-   "Europa (Gibraltar)", "Sheffield (Gibraltar)" e "Gibraltar FC". As notas novas das tabelas foram para o MANUAL do
+   "Europa (Gibraltar)", "Sheffield (Gibraltar)", "St Joseph's (Gibraltar)" (24/12/2026) e "Gibraltar FC". As notas novas
+   das tabelas foram para o MANUAL do
    notas_wiki.py. O importador veio do da kvx-1. O recado está no fim de `docs/coleta/pedidos-europa.md`.
 
    **Andorra (`and-1`), pronta em 23/12/2026 (opção B e identidade 1, aprovadas pelo Guilherme):** são as 32 edições da
@@ -702,7 +703,8 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    as rodadas da RSSSF e o ogol desde 2006/07 ("liga-luxemburguesa", pelos ids em `OGOL_ID`). O importador veio do
    mlt-1: `casar`, `aplicar_externo` e `resolver_placares`. Ele ganhou a matriz da RSSSF como base (`blocos_rsssf`, com
    `TROCA_MATRIZ` e `ROTULOS_MATRIZ`), a metade dos pontos sem arredondar de 1987/88 a 1993/94 (`METADE`; o meio ponto
-   fica vazio, com o valor na observação) e os grupos de rebaixamento com a 2ª divisão (`GRUPO_COM_2A`). Tem também os
+   fica vazio, com o valor na observação) e os grupos de rebaixamento com a 2ª divisão (`GRUPO_COM_2A`; fora do pacote,
+   como as barragens, desde 24/12/2026). Tem também os
    desempates em `DESEMPATES`, o mata-mata de 1914/15 e de 1944/45 (`JOGOS_1915`, `JOGOS_1945`, D-02) e o campeão pela
    federação de 1924/25. O cadastro está em `coleta/comum-europa/clubes_lux.py`, com a exceção aprovada: o Alliance e o
    US Dudelange, e o Chiers e o Racing Rodange, ficam separados pelo nome. Os redirecionamentos estão em

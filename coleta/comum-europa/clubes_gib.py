@@ -27,8 +27,9 @@ Identidade (Guilherme, 23/12/2026, identidade 1): um clube por artigo da Wikipé
   Fortress Royal Engineers (os militares dos primeiros anos), St Theresa's, Sheffield, Combined Services, Rock Wolves,
   Shamrock 101, PwC Laguna e SJ Athletic Corinthians.
 Nome de exibição repetido noutro país: o Europa fica "Europa (Gibraltar)" (o CE Europa de Barcelona, do esp-1, tem o mesmo
-nome) e o Sheffield fica "Sheffield (Gibraltar)" (o nome do clube inglês); o Gibraltar F.C. fica "Gibraltar FC" (sem a
-sigla, seria o nome do próprio país).
+nome), o Sheffield fica "Sheffield (Gibraltar)" (o nome do clube inglês) e o St Joseph's fica "St Joseph's (Gibraltar)"
+(o St. Joseph's do hkg-1 só difere pelo ponto: decisão do Guilherme, 24/12/2026); o Gibraltar F.C. fica "Gibraltar FC"
+(sem a sigla, seria o nome do próprio país).
 
 Nas fontes sem link: OGOL (código do ogol -> chave) e PADROES (nome normalizado -> chave; a RSSSF escreve "Gib Utd",
 "Gibraltar U.", "Man Eurobet", "Newcastle U.", "St.Joseph's FC", "St. Theresia", "Lincoln United").
@@ -48,7 +49,8 @@ CLUBES: dict[str, list] = {c: ["Gibraltar", G] for c in (
 )}
 
 # nome de exibição diferente da chave (o mesmo nome noutro país, ou o nome do país)
-EXIBICAO = {"Europa": "Europa (Gibraltar)", "Sheffield": "Sheffield (Gibraltar)", "Gibraltar": "Gibraltar FC"}
+EXIBICAO = {"Europa": "Europa (Gibraltar)", "Sheffield": "Sheffield (Gibraltar)", "St Joseph's": "St Joseph's (Gibraltar)",
+            "Gibraltar": "Gibraltar FC"}
 
 # alvo do link da Wikipédia (como está nas tabelas e nas matrizes das temporadas) -> chave
 LINKS = {
