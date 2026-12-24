@@ -237,8 +237,10 @@ def main() -> None:
                     x["d"] += 1
                 x["gp"] += a or 0
                 x["gc"] += b or 0
+        # o vencedor da disputa do 3º (também por W.O.) fica em 3º, antes dos pontos (D-02; revisão de 24/12/2026, KIR1-001)
+        t3 = [x[5] for x in lista_jogos if x[0] == T3 and x[5] and x[4] not in ("n/p", "abd")]
         if len(fases) > 1:
-            ordem = sorted(s, key=lambda c: (c != camp, c != vice, -s[c]["fase"], -(3 * s[c]["v"] + s[c]["e"]),
+            ordem = sorted(s, key=lambda c: (c != camp, c != vice, -s[c]["fase"], c not in t3, -(3 * s[c]["v"] + s[c]["e"]),
                                              -(s[c]["gp"] - s[c]["gc"]), -s[c]["gp"], c))
             for k, c in enumerate(ordem, 1):
                 x = s[c]

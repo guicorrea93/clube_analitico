@@ -1721,3 +1721,18 @@ na 1ª fase e o Ultimate NZ Soccer dá folga e 0-2 com o Technical na 2ª (a cop
    - **abertos:** FIJ2-011 e VAN2-004 (o placar do ogol).
 8. **Próxima:** as 6 partes do parecer estão feitas. Falta a revisão reconferir os ids das partes 1 a 6, que estão nos
    recados acima, e o agente 1 recarregar o banco.
+
+## Revisão de 24/12: KIR1-001 — 24/12/2026
+
+1. **O que foi feito:** **KIR1-001 (alto, kir-1, 2017).** A disputa do 3º contava como semifinal, e o desempate era pelo
+   saldo. Agora o vencedor da disputa do 3º (também por W.O.) fica em 3º antes dos pontos, pela D-02
+   (`coleta/kir-1/importar.py`, na ordem da classificação). 2017 passa a Abemama 3º e Butaritari 4º.
+2. **Commit:** "Coleta Oceania: KIR1-001 (kir-1, o 3º de 2017)".
+3. **Teste de carga:** OK nos dois (`coleta/comum-oceania/testar_carga.py` e `coleta/comum/testar_carga.py`), com o banco
+   de teste apagado no fim. 17 edições, 433 jogos.
+4. **Pedidos ao banco e ao painel (agente 1):** a kir-1 pode ir para o site junto com as outras, depois da reconferência.
+5. **Decisões:** nenhuma nova (D-02).
+6. **Ainda não feito:** o resto do parecer de 24/12 (médio e baixo) fica para quando o Guilherme mandar.
+7. **Ids corrigidos (para a revisão reconferir):** KIR1-001. Conferido com o pacote anterior: só a linha de 2017 mudou na
+   `classificacao_final.csv`; 2006, 2023 e 2025 ficaram iguais.
+8. **Próxima:** a revisão reconfere o KIR1-001.

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 433 (427 com placar); **gols:** 2079; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 53; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 17 edições; **tabelas publicadas guardadas para conferência:** 155 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 4fb09f4e.
+- **No banco:** ainda não; **último commit do pacote:** 4fb09f4e0.
 - **Observação da competição:** O campeonato nacional de Kiribati (Te Runga, desde 1984): torneio entre as seleções das ilhas e dos conselhos de Tarawa, com grupos e mata-mata, parte dos Jogos Nacionais. Uma edição por título da lista da RSSSF (17). Em 2025 jogado por clubes.
 
 ## 2. Edições, fontes e regras
@@ -192,14 +192,6 @@ Regras no próprio `coleta/kir-1/importar.py` (sem arquivo de clubes à parte; o
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/kir-1.md`):
 
 - KIR1-001 (alta) B classificação / C W.O. — 2006, 2017, 2023, 2025: a RSSSF dá o vencedor e às vezes o placar dado: kiri2017 "Abemama w/o Butaritari [Butaritari dns]" (o Abemama é o 3º); kiri06 "Makin w/o Nikunau" (a tabela do grupo conta a vitória do Makin); kiri2023 "Maiana awd Kiritim
-- KIR1-002 (media) C jogos que faltam — 2006: kiri06: "Tarawa Urban Council 1 19-2 (!)   Tabiteuea South" e "Betio Town Council     26-4 (!)   Teraina"; as tabelas dos grupos contam os dois jogos (TUC 1 42-5; BTC 41-11; Tabiteuea South 7-42; Teraina 8-48). O "(!)" d
-- KIR1-003 (media) C jogo repetido — 2006: kiri06 põe o jogo num bloco à parte, ""Rematches" [Sep 2]"; a tabela final do grupo C (Makin 5 4 0 1 22-7) não conta o 9-1 | SUGESTÃO: fase própria que comece por "Desempate" (fora da tabela, regra 2.2 do plano) ou só na
-- KIR1-004 (media) B classificação incompleta — 2010, 2019: kiri2010 tem as tabelas finais dos 4 grupos com os 22 times (V, E, D e pontos; algumas linhas sem os gols: o leitor comum não lê linha sem gols); kiri2019 lista os 23 participantes dos 4 grupos (sem placares) | SUGESTÃO:
-- KIR1-005 (media) F aviso de edição incompleta — 2010, 2019: o painel só marca a edição como incompleta com formato que COMEÇA por "jogos incompletos" (gerar_dashboard_v2.py, coluna incompleta; plano de coleta, "Fonte fraca") | SUGESTÃO: "jogos incompletos: grupos e mata-mata"; me
-- KIR1-006 (media) E identidade 2025 / decisão — 2025: kiri2025: "NB: both finalists from Tarawa atoll; DJ Joren Trading = Tarawa Urban Council = TUC; SB Rainbow = Betio Town Council = BTC"; o DJ Joren é o "formerly Lyke It", clube de Tarawa; o Teinainano Urban Council FC é 
-- KIR1-007 (baixa) B pontuação — 1984, 2010, 2019: as tabelas de kiri2010 usam 3-1-0 (Marakei 4 1 0 = 13); as outras edições com jogos têm 3 no pacote | SUGESTÃO: pontos_vitoria 3 em 2010 e 2019 (1984 só a final: pode ficar vazio); mexer em: coleta/kir-1/importar.py (edi
-- KIR1-008 (baixa) C data herdada — 2013: kiri2013: "Semifinals [Oct 3]" e depois "Third Place Match" sem data; a final é "[Oct 5]" | SUGESTÃO: 3º lugar sem data, com "data desconhecida (entre 03 e 05/10)" na observação; mexer em: coleta/kir-1/importar.py (CORRI
-- KIR1-009 (baixa) C W.O. que não houve — 2006, 2013: kiri06 "Tarawa Urban Council 2  bt  Butaritari"; kiri2013 "Betio Town Council  bt  Arorae": vitória sem placar, não W.O. (CIV1-014, LCA1-007; o mesmo na tuv-1) | SUGESTÃO: o mesmo tratamento do TUV1-003; mexer em: coleta
 - KIR1-010 (baixa) C notas perdidas — 2004, 2013, 2019, 2025: a RSSSF diz: 2004 "[by default]"; 2013 "[result inferred from footage]"; 2019 "[Makin on pen]" (o jogo fica empatado sem quem passou); 2025 "[as reported on match sheet; included as 5-3 in reported standings]" e "...as 7
 
 ## 10. Arquivos e comandos

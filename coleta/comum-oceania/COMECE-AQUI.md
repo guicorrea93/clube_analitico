@@ -365,7 +365,7 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    PTT; tuv-copa sem o artilheiro de 2020 (D-75); documentar.py: a ficha das copas. Abertos: TGAC-002 (tongafootball.to
    fora do ar) e FIJC-002 (pede imprensa). Carga OK nas 9. Recado no fim de `docs/coleta/pedidos-oceania.md` ("Revisão de
    23/12, parte 5").
-47. **Correções da revisão de 23/12, parte 6 de 6: as 2ªs divisões (ordem do Guilherme, 23/12; feito em 24/12).** tah-2:
+47. **Correções da revisão de 23/12, parte 6 de 6: as 2ªs divisões (ordem do Guilherme, 23/12; feito em 24/12).** No GitHub (c930d3c1). tah-2:
    "acesso" em todo promovido (`importar.subiu`: está na tah-1 do ano seguinte e não na deste); o AS Pueu de 2020 em diante =
    AS Taravao AC (tah-1, tah-copa). ncl-2: sai o jogo do Thio Sport de 2007/08; ES Nengone à parte (D-173); Thuahaïck
    separados (D-172). van-2: Seveners United rebaixado em 2012/13 (D-174); 2011/12 com os 56 jogos do ogol
@@ -375,6 +375,11 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    nos jogos com o clube duas vezes no dia. tga-2: cidades. Abertos: FIJ2-011, VAN2-004 (placar do ogol). Carga OK nas 9.
    **As 6 partes do parecer de 23/12 estão feitas**: falta a revisão reconferir e o agente 1 recarregar. Recado no fim de
    `docs/coleta/pedidos-oceania.md` ("Revisão de 23/12, parte 6").
+48. **KIR1-001, o pedido da revisão de 24/12 (o único item que segurava a kir-1 fora do site; feito em 24/12).** Na
+   classificação da kir-1, o vencedor da disputa do 3º (também por W.O.) fica em 3º antes dos pontos (D-02): 2017 passa a
+   Abemama 3º e Butaritari 4º; 2006, 2023 e 2025 iguais (só a linha de 2017 mudou no pacote). Carga OK. O resto do parecer
+   de 24/12 (médio e baixo) fica para quando o Guilherme mandar. Recado no fim de `docs/coleta/pedidos-oceania.md`
+   ("Revisão de 24/12: KIR1-001").
 
 ### Decisões do Guilherme (23/11)
 
