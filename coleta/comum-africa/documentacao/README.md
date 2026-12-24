@@ -59,7 +59,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Santomense | 40 (1975/76–2026) | 13 | 41 | 91 | 0 | 17 | 0 / 0 | não | 2290997cb | 0 | [stp-1](stp-1.md) |
 | Campeonato Djibutiano | 36 (1987–2025/26) | 12 | 1421 | 0 | 0 | 48 | 15 / 0 | não | d8210e61c | 0 | [dji-1](dji-1.md) |
 | Campeonato Somali | 48 (1967–2025/26) | 33 | 1313 | 4 | 0 | 33 | 15 / 0 | não | 4a6ec72d7 | 0 | [som-1](som-1.md) |
-| Campeonato Seichelense | 46 (1979–2025/26) | 17 | 2708 | 580 | 0 | 44 | 22 / 1 | não | — | 0 | [sey-1](sey-1.md) |
+| Campeonato Seichelense | 46 (1979–2025/26) | 17 | 2708 | 580 | 0 | 44 | 22 / 1 | não | 48c091f30 | 0 | [sey-1](sey-1.md) |
 
 ## Pendências de todas as competições
 

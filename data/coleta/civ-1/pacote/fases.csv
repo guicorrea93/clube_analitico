@@ -32,7 +32,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 2017/18,1,Fase única,liga,,pontos_corridos,
 2018/19,1,Fase única,liga,,pontos_corridos,
 2019/20,1,Fase única,liga,,pontos_corridos,
-2020/21,1,Primeira fase,liga,,pontos_corridos,
+2020/21,1,Primeira fase,grupos,2,pontos_corridos,
 2020/21,2,Fase final,liga,,pontos_corridos,
 2021/22,1,Fase única,liga,,pontos_corridos,
 2022/23,1,Fase única,liga,,pontos_corridos,

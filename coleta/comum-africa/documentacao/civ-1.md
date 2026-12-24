@@ -132,7 +132,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2004 a 2010: pontos corridos
 - 2011 a 2012: sem jogos (só a tabela final)
 - 2012/13 a 2019/20: pontos corridos
-- 2020/21: pontos corridos + fase final
+- 2020/21: 2 grupos + fase final
 - 2021/22 a 2025/26: pontos corridos
 
 **Fases e grupos de cada edição com mais de uma fase:**
@@ -143,7 +143,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2000: Primeira fase (grupos, 2 grupos); Desempate do 2º lugar (mata_mata, jogo_unico); Fase final (liga)
 - 2002: Primeira fase (grupos, 2 grupos); Fase final (liga)
 - 2003: Primeira fase (grupos, 2 grupos); Fase final (liga)
-- 2020/21: Primeira fase (liga); Fase final (liga)
+- 2020/21: Primeira fase (grupos, 2 grupos); Fase final (liga)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 

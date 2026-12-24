@@ -3435,3 +3435,22 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Seicheles (SEY).
+
+## Correção — civ-1 (grupos de 2002, 2003 e 2020/21) — 24/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** no `coleta/civ-1/ler_rsssf.py`, o ajuste `GRUPO_PELA_TABELA` (os jogos ficam com o grupo das
+   tabelas) não agia: estava fora do laço dos jogos. Agora age em 2002, 2003 e 2020/21. Mudam só os grupos de 161
+   jogos; edições, campeões, jogos, gols e classificações ficam iguais.
+   - 2002: os jogos passam de "A"/"B" a "1"/"2", como as tabelas publicadas;
+   - 2003: os 4 jogos do grupo B da 7ª rodada saem do grupo A (CIV1-011);
+   - 2020/21: os jogos ficam nos grupos A e B; a 1ª fase passa a "grupos" (2) e o formato a "2 grupos + fase final"
+     (CIV1-010).
+2. **Commit:** o deste recado (`civ-1: grupos de 2002, 2003 e 2020/21 pela tabela (CIV1-010, CIV1-011)`).
+3. **Teste de carga:** `civ-1: 67 edições, 5007 jogos, 0 clubes novos -> OK` (numa cópia do banco, que já tem a civ-1).
+4. **Pedidos ao banco e ao painel:** recarregar a `civ-1`.
+5. **Decisões tomadas:** nenhuma nova; é o que a revisão sugeriu.
+6. **O que não deu para coletar:** nada novo.
+7. **Onde a revisão deve olhar primeiro:** CIV1-010 e CIV1-011 (reconferir).
+8. **Próxima competição:** nenhuma; seguem as pendências (parte 2: o código comum).

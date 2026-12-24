@@ -75,7 +75,7 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 | 2017/18 | 14 | 183 (183) | 362 | 0 | 1 / 0 | ASEC Mimosas | pontos corridos |
 | 2018/19 | 14 | 182 (182) | 393 | 0 | 1 / 0 | SOA | pontos corridos |
 | 2019/20 | 14 | 140 (140) | 311 | 0 | 1 / 0 | Racing Club d'Abidjan | pontos corridos |
-| 2020/21 | 14 | 97 (97) | 184 | 0 | 3 / 0 | ASEC Mimosas | pontos corridos + fase final |
+| 2020/21 | 14 | 97 (97) | 184 | 0 | 3 / 0 | ASEC Mimosas | 2 grupos + fase final |
 | 2021/22 | 14 | 183 (183) | 391 | 0 | 1 / 0 | ASEC Mimosas | pontos corridos |
 | 2022/23 | 16 | 242 (242) | 505 | 0 | 1 / 0 | ASEC Mimosas | pontos corridos |
 | 2023/24 | 16 | 241 (241) | 516 | 0 | 1 / 0 | FC San-Pédro | pontos corridos |

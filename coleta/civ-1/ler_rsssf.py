@@ -297,10 +297,10 @@ def ler(e: Edicao) -> tuple[list[rsssf_africa.Jogo], list[rsssf_africa.Tabela]]:
         j, t = rsssf_africa.ler(trecho, e.ano_inicio, e.ano_fim, fases=e.fases + FASES)
         for x in j:
             x.texto = f"{pagina}:{x.linha}"
-        if pagina in AUTORES_EM_COLUNA:
-            _autores_em_coluna(j, pagina)
             if e.temporada in GRUPO_PELA_TABELA and x.fase == "":
                 x.grupo = ""   # a conferência tira o grupo das tabelas (cada clube está num grupo só)
+        if pagina in AUTORES_EM_COLUNA:
+            _autores_em_coluna(j, pagina)
         for i, m, v, gm, gv in voltas:   # o jogo de volta, com a fase e o grupo do de ida
             ida = next((x for x in j if x.linha == i), None)
             j.append(rsssf_africa.Jogo(linha=i, mandante=m, visitante=v, gm=gm, gv=gv, fase=ida.fase if ida else "",

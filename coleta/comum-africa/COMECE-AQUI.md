@@ -8,7 +8,7 @@ Para o agente de coleta da África (países da CAF) que for continuar este traba
 
 Este arquivo diz o que já foi feito, como e de onde continuar.
 
-Última atualização: 25/11/2026 (plano único de coleta).
+Última atualização: 24/12/2026 (fase 1 concluída; pendências por ordem do Guilherme).
 
 ## 1. Regras da casa (combinadas com o Guilherme)
 
@@ -390,9 +390,18 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     a 2025/26: 45 campeões, com o título dividido de 2002 (La Passe campeão, St Michel United co-campeão), e a 2020/21
     sem campeão (abandonada). Ficam fora o 1976, 1993, a transição de 2019 e a 2026/27. A era da regionalização (1982 a
     1992) entra; de 1979 a 1996 não há jogos, e de 2020/21 a 2022/23 entram os grupos, a fase final e os playoffs de
-    baixo. Pacote pronto em 24/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push
-    com o ok do Guilherme. **Com ela, a fase 1 está concluída (24/12): as 54 federações da CAF têm a 1ª divisão.** A
-    fase 2 (copas nacionais) só começa com a ordem do Guilherme.
+    baixo. Pacote pronto em 24/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub
+    (48c091f3). **Com ela, a fase 1 está concluída (24/12): as 54 federações da CAF têm a 1ª divisão.** A fase 2 (copas
+    nacionais) só começa com a ordem do Guilherme.
+13ap. **Pendências (ordem do Guilherme em 24/12: fazer todas; a fase 2 só quando ele mandar).** Em 5 partes, cada uma
+    com o ok para o commit: (1) o defeito da `civ-1`; (2) o conserto do código comum, com a prova de que as 54 ligas
+    ficam iguais ou melhores; (3) os achados da revisão das 8 ligas revisadas, os 26 altos primeiro; (4) o que depende
+    de fonte de fora (CAS do Sudão 2026, CMR1-004, escudos, `moz-1` 2025, Super Ligue da `cta-1`); (5) a documentação e
+    o recado ao agente de revisão para a 1ª revisão das 33 ligas novas (`ken-1` em diante). **Parte 1 feita:** no
+    `coleta/civ-1/ler_rsssf.py` o bloco do `GRUPO_PELA_TABELA` estava dentro do `if pagina in AUTORES_EM_COLUNA` e fora
+    do laço dos jogos (só mexia no último jogo da página). Com ele no lugar, 2002, 2003 e 2020/21 ficam com o grupo das
+    tabelas (CIV1-010 e CIV1-011); 2020/21 passa a "2 grupos + fase final". A `moz-1` e a `ken-1` têm o mesmo erro de
+    lugar, mas o conjunto delas é vazio (sem efeito); as outras 8 ligas com o conjunto preenchido estavam certas.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
