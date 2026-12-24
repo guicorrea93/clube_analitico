@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 1421 (1407 com placar); **gols:** 4607; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 48; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 36 edições; **tabelas publicadas guardadas para conferência:** 166 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** d8210e61c.
 - **Observação da competição:** Campeonato nacional do Djibuti (Championnat National de 1ère Division, Djibouti Premier League) de 1987 a 2025/26, como a lista de campeões da RSSSF: 36 campeões. 1989, 1990, 1992 e 1993 não foram disputados. A Super Ligue de 2017 a 2019 (pós-temporada entre os 5 primeiros) fica de fora. Até 2010/11 quase só o campeão, o topo da tabela e alguns jogos.
 
 ## 2. Edições, fontes e regras

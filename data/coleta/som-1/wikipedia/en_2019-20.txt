@@ -1,0 +1,117 @@
+{{Infobox football league season
+| image            = 
+| name             = [[Somali First Division]]
+| season           = 2020
+| champions        = 
+| promoted         = 
+| relegated        = 
+| relegation       = 
+| continental_cup1 = [[2020–21 CAF Champions League|Champions League]]
+| continental_cup1_qualifiers = 
+| top_goalscorer   = 
+| biggest_home_win = 
+| biggest_away_win = 
+| highest_scoring  = 
+| matches          = 
+| goals            = 
+| longest_winning_run = 
+| longest_unbeaten_run = 
+| longest_winless_run = 
+| longest_losing_run = 
+| prev_season = [[2019 Somali First Division|2019]]
+| next_season = [[2021 Somali First Division|2021]]
+| updated    = 
+}}
+The '''2020 Somali First Division''' is the 47th season of the [[Somali First Division]], the top-tier [[association football|football]] league in [[Somalia]]. The season started on 25 December 2019.<ref>[https://www.rsssf.org/tabless/soma2020.html Somalia 2020], RSSSF.com</ref>
+
+==Teams==
+{| class="wikitable sortable"
+|-
+! Team
+! Location
+! Stadium
+! Capacity
+|-
+| [[Dekedaha FC|Dekedaha]] || [[Mogadishu]] || [[Banadir Stadium]] || 20,000
+|-
+| [[Elman FC|Elman]] || Mogadishu || Banadir Stadium || 20,000
+|-
+| [[Gaadiidka FC|Gaadiidka]] || Mogadishu || Banadir Stadium || 20,000
+|-
+| [[Heegan FC|Heegan]] || Mogadishu || Banadir Stadium || 20,000
+|-
+| [[Horseed FC|Horseed]] || Mogadishu || Banadir Stadium || 20,000
+|-
+| [[Jazeera Sports Club|Jazeera]] || Mogadishu || Banadir Stadium || 20,000
+|-
+| [[Midnimo FC|Midnimo]] || Mogadishu || Banadir Stadium || 20,000
+|-
+| [[Mogadishu City Club|Mogadishu City]] || Mogadishu || [[Mogadishu Stadium]] || 60,000
+|-
+| [[Raadsan]] || Mogadishu || Banadir Stadium || 20,000
+|-
+| [[Rajo FC|Rajo]] || Mogadishu || Banadir Stadium || 20,000
+|}
+
+==Standings==
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://www.soccerway.com/somalia/national-league-2019-2020/standings/ Soccerway]
+
+<!--Update team positions here-->
+|team1=MOG |team2=DEK |team3=ELM |team4=HOR |team5=HEE |team6=GAA |team7=MID |team8=RAA |team9=RAJ |team10=JAZ
+
+|result1=CL |result9=REL |result10=REL
+
+<!--Update team results here and then (if needed) positions above. Dont forget to update the date (update parameter)-->
+|update=complete
+|win_DEK=10|draw_DEK=5 |loss_DEK=3 |gf_DEK=21|ga_DEK=16 <!-- Dekedaha -->
+|win_ELM=10|draw_ELM=4 |loss_ELM=4 |gf_ELM=43|ga_ELM=23 <!-- Elman -->
+|win_GAA=6 |draw_GAA=4 |loss_GAA=8 |gf_GAA=32|ga_GAA=25 <!-- Gaadiidka -->
+|win_HEE=10|draw_HEE=3 |loss_HEE=5 |gf_HEE=34|ga_HEE=21 <!-- Heegan -->
+|win_HOR=9 |draw_HOR=7 |loss_HOR=2 |gf_HOR=32|ga_HOR=12 <!-- Horseed -->
+|win_JAZ=1 |draw_JAZ=4 |loss_JAZ=13|gf_JAZ=19|ga_JAZ=44 <!-- Jazeera -->
+|win_MID=5 |draw_MID=7 |loss_MID=6 |gf_MID=20|ga_MID=26 <!-- Midnimo -->
+|win_MOG=10|draw_MOG=6 |loss_MOG=2 |gf_MOG=42|ga_MOG=15 <!-- Mogadishu City -->
+|win_RAA=4 |draw_RAA=4 |loss_RAA=10|gf_RAA=28|ga_RAA=40 <!-- Raadsan -->
+|win_RAJ=2 |draw_RAJ=2 |loss_RAJ=14|gf_RAJ=16|ga_RAJ=65 <!-- Rajo -->
+
+<!--Team definitions (shown in league table)-->
+|name_DEK=[[Dekedaha FC|Dekedaha]]
+|name_ELM=[[Elman FC|Elman]]
+|name_GAA=[[Gaadiidka FC|Gaadiidka]]
+|name_HEE=[[Heegan FC|Heegan]]
+|name_HOR=[[Horseed FC|Horseed]]
+|name_JAZ=[[Jazeera Sports Club|Jazeera]]
+|name_MID=[[Midnimo FC|Midnimo]]
+|name_MOG=[[Mogadishu City Club|Mogadishu City]]
+|name_RAA=[[Raadsan SC|Raadsan]]
+|name_RAJ=[[Rajo FC|Rajo]]
+
+<!--Team status-->
+|status_MOG=C
+|status_JAZ=R
+|status_RAJ=R
+
+<!--Table settings and rules-->
+|show_limit=3
+|class_rules =1) Points; 2) Goal difference; 3) Goals scored;
+
+|res_col_header=QR
+|col_CL=green1 |text_CL=Qualification to [[2020–21 CAF Champions League]]
+|col_REL=red1  |text_REL=Relegation to 2021 [[Somali Second Division]]
+
+}}</onlyinclude>
+
+==References==
+{{reflist}}
+
+==External links==
+*{{usurped|1=[https://web.archive.org/web/20081005095945/http://www.somsoccer.com/english/ Somali Football Federation]}}
+
+{{Somali First Division}}
+{{2019–20 in African football (CAF)}}
+
+{{DEFAULTSORT:2019-20 Somali First Division}}
+[[Category:2019–20 in African association football leagues|Somalia]]
+[[Category:Somali First Division]]
+[[Category:2020 in Somali sport|Football]]

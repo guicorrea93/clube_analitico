@@ -127,7 +127,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 50 | — | 186 | Eritreia (ERI) | `eri-1` | pronto |
 | 51 | — | 194 | São Tomé e Príncipe (STP) | `stp-1` | pronto |
 | 52 | — | 195 | Djibuti (DJI) | `dji-1` | pronto |
-| 53 | — | 199 | Somália (SOM) | `som-1` |  |
+| 53 | — | 199 | Somália (SOM) | `som-1` | pronto |
 | 54 | — | 205 | Seicheles (SEY) | `sey-1` |  |
 
 | Competição | Edições | Jogos | Clubes | Commit do pacote | No banco |
@@ -183,7 +183,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `cha-1` Chadiano | 34 (1961/62–2025/26) | 393 | 54 | "Coleta Chade (cha-1)..." (24/12; teste OK) | sim (24/12) |
 | `eri-1` Eritreu | 25 (1994/95–2025/26) | 338 | 46 | "Coleta Eritreia (eri-1)..." (24/12; teste OK) | sim (24/12) |
 | `stp-1` Santomense | 40 (1975/76–2026) | 41 | 17 | "Coleta São Tomé e Príncipe (stp-1)..." (24/12; teste OK) | sim (24/12) |
-| `dji-1` Djibutiano | 36 (1987–2025/26) | 1.421 | 48 | pronto em 24/12, sem commit (teste de carga OK) | não |
+| `dji-1` Djibutiano | 36 (1987–2025/26) | 1.421 | 48 | "Coleta Djibuti (dji-1)..." (24/12; teste OK) | sim (24/12) |
+| `som-1` Somali | 48 (1967–2025/26) | 1.313 | 33 | pronto em 24/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -379,7 +380,11 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     2019. Rótulos da RSSSF ("1996" e depois "1996/97"); de 1994 a 1999/00 só o campeão; até 2010/11 quase só o topo da
     tabela e alguns jogos; CDE = AS Arta/Solar7 e FNS = FNP; o FC Arta separado; 2024/25 com o jogo combinado como
     derrota para os dois. Pacote pronto em 24/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`);
-    commit e push com o ok do Guilherme.
+    no GitHub (d8210e61).
+13an. `som-1` (Somália): escopo aprovado pelo Guilherme em 24/12, opção A em todas as decisões. São 48 edições de 1967 a
+    2025/26, todas com campeão. Ficam fora a era colonial, a tutela da ONU, 1961-66, 1974/75 e 2008/09. De 1967 a 2002,
+    em 2007 e em 2009/10 só o campeão; 2003 só com a tabela final; 2004/06 é uma edição só. Pacote pronto em 24/12
+    (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -637,6 +642,64 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Somália (`som-1`):**
+- **Escopo (pesquisa de 24/12; o Guilherme aprovou em 24/12, opção A em todas as decisões):**
+  - o campeonato nacional desde 1967 (First Division, Somali Football League, Somali Premier League), como a lista da
+    RSSSF (`tabless/somachamp.html`, "48 (since 1967); possibly 2 missing"): 48 edições, todas com campeão;
+  - temporadas: os rótulos da lista (ano civil de 1967 a 1971, duas metades de 1971/72 a 1980/81, ano civil de 1982 a
+    2003); o "2004-06" vira 2004/06; dali em diante, como a lista (`ROTULO_LISTA`);
+  - fora: as copas, a 2ª e a 3ª divisões, os torneios entre estados e regiões e as ligas de Puntland e de Jubbaland.
+- **Decisões do Guilherme (24/12, opção A):**
+  - ficam de fora a era colonial italiana (1933 a 1946/47) e a tutela da ONU (1950/51 a 1959/60);
+  - 2002 (sem liga "própria") entra só com o campeão, o Elman;
+  - 2004/06 é uma edição só, com os jogos e a tabela final;
+  - 2008/09 ("not known") fica de fora;
+  - 2003 entra só com a tabela final e 2009/10 só com o campeão (os resultados soltos ficam de fora);
+  - Mogadishu City Club = Conis = Banaadir Telecom = Banaadir SC = Mogadishu Municipality;
+  - o Heegan e o Somali Police são clubes separados;
+  - o play-off do título de 2021 entra como W.O. do Horseed.
+- Cobertura das edições:
+  - de 1967 a 2002, em 2007 e em 2009/10, só o campeão da lista;
+  - 2003 pela classificação incompleta (`parcial`): a página dá os pontos e, entre colchetes, a campanha sem os gols
+    ("[14 11  3  0 ?]"), e o `ler_rsssf.linhas` leva isso ao formato da tabela;
+  - 2004/06 em dois trechos (2004 e 2006), sem a tabela repetida do topo e sem o amistoso do Elman de maio de 2006; a
+    tabela da interrupção fica fora (`TABELAS_FORA`);
+  - de 2011 em diante, o trecho começa no último título "First Division" ou "Somali Premier League" dos 40 primeiros
+    e acaba nas copas e nas divisões de baixo;
+  - 2 pontos por vitória até 1994 (convenção; nesses anos só há o campeão) e 3 depois.
+- Casos especiais:
+  - 2011 e 2014/15: no play-off do rebaixamento, o perdedor cai (`SITUACAO_FIXA`);
+  - 2014/15: um jogo anulado e não refeito;
+  - 2021: na tabela, o MCC vem sem o número da posição (`CONSERTA_TEXTO`); o play-off do título, um "awd" sem placar,
+    vira W.O. pelo vencedor citado na nota;
+  - 2022: três desistências (`ANULA_CLUBE`); o 3-0 dado ao Jeenyo foi anulado (`CORRIGE`);
+  - 2004/06: o GASCO desistiu (`ANULA_CLUBE`); a data "[Nov 4?, 2006]" saía em 2004 (`CORRIGE`);
+  - 2025/26: a rodada 20 tem "Feb" no lugar de "Jul" (`CONSERTA_TEXTO`).
+- Identidade pelas notas das páginas ("were renamed", "returned to their former denomination", "reverted to their former
+  name", "aka"; ver `clubes_som.py`):
+  - Dekedda = Ports Authority = Ports FC;
+  - Sahafi Hotel = SITT Daallo = Sahafi FC;
+  - LLPP Jeenyo = Lavori Publici = Jeenyo United = Jeenyo FC;
+  - Gasko = GASCO = Kesco;
+  - Badbaado = Muqdisho FC (o "Muqdisho FC" de 2015/16, que não é o MCC);
+  - Jazeera SC = Mogadishu United = KIGS SC;
+  - Madbacadda = National Printing Agency (pelo nome somali, o ogol e a Wikipédia en; a conferir);
+  - separados: o Marine Club (1984) e o Dekedda; o Dalsan (2003) e o Horseed;
+  - nomes com cidade ou país: Marine Club (Mogadíscio) e Alba (Somália).
+- ogol ("Liga Somália", `ogol.com.br/competicao/liga-somalia/2871`):
+  - o menu vem da edição 2023/24 (187295), e a ligação edição -> id fica em `edicoes.OGOL_ID`;
+  - só têm jogos 2013/14, 2018, 2019, 2019/20, 2021, 2022 e de 2023/24 a 2025/26 (882 casados);
+  - a 2024/25 vem um ano antes (`outras_fontes.OGOL_ANO_A_MAIS`);
+  - o 3º passo do casamento usa o par de clubes, em qualquer data, para pegar as datas de marcação do ogol;
+  - o ogol troca o mando em 2 jogos e tem 29 placares diferentes no returno de 2023/24 (`EXPLICACOES`);
+  - a "2020" (154181), que está na competição de Comores, é uma cópia da 2019/20 e fica fora.
+- Wikipédia:
+  - a lista "Previous winners" do artigo en "Somali First Division" é a 2ª fonte do campeão e bate nas 48 edições (com
+    "Gaadiikdka" em 2022 e 2025/26);
+  - as tabelas dos artigos de temporada em francês ("Foot classement", lidas por `wiki_tabelas._foot_classement`) são a
+    3ª fonte;
+  - o artigo pt não serve (rótulos deslocados).
 
 **Djibuti (`dji-1`):**
 - **Escopo (pesquisa de 24/12; o Guilherme aprovou em 24/12, opção A em todas as decisões):** a 1ª divisão (Championnat
@@ -2109,6 +2172,30 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Somália):**
+- A lista `tabless/somachamp.html` tem três blocos: "as Italian colony", "as UN trust area" e "since independence". O
+  `campeoes()` lê do terceiro até "Number of Titles"; o "2004-06" vira 2004/06. No fim vem o Inter-State Championship,
+  que fica fora.
+- Páginas de temporada que faltam ou não servem:
+  - de 1967 a 2001 não há página; dão 404 soma67 a soma01, soma05, soma06, soma08, soma09 e soma2014;
+  - a soma02 e a soma07 não têm a liga;
+  - a soma2010 (2009/10) só tem os resultados do Feynuus;
+  - a soma2023 só tem o torneio regional e as copas.
+- De 2011 em diante, o topo da página repete os títulos num índice ("First Division", "General Da'ud Cup", "Super
+  Cup"...) e depois põe a liga de novo: vale o último título dos 40 primeiros. A liga acaba:
+  - nas copas: General Da'ud Cup, Super Cup, One Day Cup, Independence Cup;
+  - na 2ª e na 3ª divisões: "Second Division", "Third Division" e "Division One" (em 2019 e 2020, a 2ª divisão se chama
+    "Division One");
+  - nos torneios regionais.
+  O "Championship Playoff" de 2021 é da liga: não pode encerrar o trecho.
+- Formatos estranhos:
+  - 2003: a tabela traz os pontos e a campanha entre colchetes, sem os gols ("36  Champions  [14 11  3  0 ?]");
+  - 2004/06: "[date? (2004)]" virava nota dos jogos; com o "?" depois do dia ("[Nov 4?, 2006]"), o leitor perde o ano;
+  - 2021: o "awd" sem placar ("[awarded to Horseed, MCC dns]") vira W.O. pelo nome citado na nota; o empatado em 1º vem
+    sem o número da posição;
+  - 2018: "[Mar 30}", com chave no lugar do colchete;
+  - 2025/26: "Feb" no lugar de "Jul" na rodada 20.
 
 **RSSSF (Djibuti):**
 - A 1ª divisão começa no título "Championnat National de 1ère Division" (2002/03 a 2007/08), "Championship" (2008/09 a

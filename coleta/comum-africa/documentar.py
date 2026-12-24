@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1", "lbr-1", "eth-1", "les-1", "cta-1", "ssd-1", "mri-1", "cha-1", "eri-1", "stp-1", "dji-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1", "lbr-1", "eth-1", "les-1", "cta-1", "ssd-1", "mri-1", "cha-1", "eri-1", "stp-1", "dji-1", "som-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi", "lbr-1": "lbr", "eth-1": "eth", "les-1": "les", "cta-1": "cta", "ssd-1": "ssd", "mri-1": "mri", "cha-1": "cha", "eri-1": "eri", "stp-1": "stp", "dji-1": "dji"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi", "lbr-1": "lbr", "eth-1": "eth", "les-1": "les", "cta-1": "cta", "ssd-1": "ssd", "mri-1": "mri", "cha-1": "cha", "eri-1": "eri", "stp-1": "stp", "dji-1": "dji", "som-1": "som"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -1139,6 +1139,28 @@ PENDENCIAS: dict[str, list[str]] = {
         " o \"Kartileh FC (aka Sheraton Hôtel (?))\" de 2007/08; separados o FC Kartileh e o AS Kartileh/UCIG, o "
         "Fratacci e o AS Barwaqo, o OCDE (1991) e o CDE, o ONED e o ONEAD. O ogol chama o Horizon Djibouti de 2013/14"
         " de \"Onead\", troca o mando em 4 jogos e dá datas e placares (0-0) diferentes, sobretudo em 2023/24.",
+    ],
+    "som-1": [
+        "1967 a 2002, 2007 e 2009/10 só com o campeão da lista da RSSSF: de 1967 a 2001 não há página de temporada; "
+        "2002 não teve liga \"própria\" (o Elman é campeão pela vaga na Kagame Cup); 2007 e 2009/10 só têm copas ou os "
+        "resultados do Feynuus. 2003 só com a tabela final, sem os gols. Fonte que resolveria: o arquivo da Somali "
+        "Football Federation (SFF) ou a imprensa de Mogadíscio (Hiiraan Online, Goobjoog).",
+        "Decisões do Guilherme (24/12, opção A em todas): ficam fora a era colonial (1933 a 1946/47) e a tutela da "
+        "ONU (1950/51 a 1959/60). 2002 entra só com o campeão. 2004/06 é uma edição só (38 jogos e a tabela final). "
+        "2008/09 (\"not known\") fica fora. 2003 entra só com a tabela e 2009/10 só com o campeão. O Mogadishu City "
+        "Club inclui o Mogadishu Municipality; o Heegan e o Somali Police ficam separados; o play-off do título de "
+        "2021 é W.O. do Horseed.",
+        "2022: o Midnimo, o Raadsan e o Jeenyo desistiram (jogos anulados; ficam no fim da classificação). O ogol "
+        "diverge da RSSSF em três pontos: 29 placares do returno de 2023/24 (vários impossíveis), a 2024/25 com as "
+        "datas um ano antes e o mando trocado em 2 jogos (2024/25 e 2025/26). Fica a RSSSF, que fecha com as tabelas.",
+        "Sem artilheiros: a Wikipédia en só tem 2023/24 e 2024/25, sem 2ª fonte (COD1-009). Autores dos gols só em 2 "
+        "jogos de 2004/06; nenhum cartão; nenhum vice de 1967 a 2002.",
+        "Identidade a conferir: Mogadishu City Club = Conis = Banaadir Telecom = Banaadir SC = Mogadishu "
+        "Municipality; Dekedda = Ports Authority = Ports FC (o Marine Club de 1984, \"related to Dekadaha?\", fica "
+        "separado); Sahafi Hotel = SITT Daallo = Sahafi FC; LLPP Jeenyo = Lavori Publici = Jeenyo United; Gasko = "
+        "GASCO = Kesco; Badbaado = Muqdisho FC; Jazeera SC = Mogadishu United = KIGS SC. Madbacadda = National "
+        "Printing Agency vem do nome somali, do ogol e da Wikipédia en (a RSSSF não liga os dois). O Dalsan de 2003 "
+        "(\"[Horseed?]\") fica separado do Horseed.",
     ],
 }
 

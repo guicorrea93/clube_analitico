@@ -57,7 +57,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Chadiano | 34 (1961/62–2025/26) | 23 | 393 | 7 | 0 | 54 | 8 / 0 | não | 9789ccf55 | 0 | [cha-1](cha-1.md) |
 | Campeonato Eritreu | 25 (1994/95–2025/26) | 13 | 338 | 17 | 0 | 46 | 1 / 1 | não | 2c37ed7c1 | 0 | [eri-1](eri-1.md) |
 | Campeonato Santomense | 40 (1975/76–2026) | 13 | 41 | 91 | 0 | 17 | 0 / 0 | não | 2290997cb | 0 | [stp-1](stp-1.md) |
-| Campeonato Djibutiano | 36 (1987–2025/26) | 12 | 1421 | 0 | 0 | 48 | 15 / 0 | não | — | 0 | [dji-1](dji-1.md) |
+| Campeonato Djibutiano | 36 (1987–2025/26) | 12 | 1421 | 0 | 0 | 48 | 15 / 0 | não | d8210e61c | 0 | [dji-1](dji-1.md) |
+| Campeonato Somali | 48 (1967–2025/26) | 33 | 1313 | 4 | 0 | 33 | 15 / 0 | não | — | 0 | [som-1](som-1.md) |
 
 ## Pendências de todas as competições
 
@@ -329,6 +330,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **dji-1:** 2009/10 com o vice (AS Ali Sabieh) pela "Top Final (?) Table" da página, com 17 jogos; 2019/20 parada de março a julho de 2020 (as rodadas 13 a 18 de 29/07 a 05/09); 2022/23 com 9 clubes (a Police Nationale desistiu antes de começar); 2025/26 com três 0-3 por não comparecimento e -3 pontos para o AS Arta/Solar7 e a Garde Républicaine.
 - **dji-1:** Artilheiros com duas fontes em 3 anos (COD1-009: 2008/09, 2009/10 e 2013/14; 1988 pelo ACPM, fora do pacote; 2002/03 e 2011/12 divergem; os de 2018/19 a 2023/24 só na Wikipédia); autores dos gols, nenhum; cartões, nenhum.
 - **dji-1:** Identidade a conferir: CDE = AS Arta/Solar7 (decisão A); FC Arta separado; SID = Poste de Djibouti; Garde Républicaine = Guelleh Batal; Total = Jeunesse Espoir; AS Espérance Sportive Djibouti = Bahache/Université; ACS Hayableh = Académie CS/CNSS; SDC Group = Hôpital de Balbala; FC Kartileh = Al-Gamil (2003/04, 2004/05) e o "Kartileh FC (aka Sheraton Hôtel (?))" de 2007/08; separados o FC Kartileh e o AS Kartileh/UCIG, o Fratacci e o AS Barwaqo, o OCDE (1991) e o CDE, o ONED e o ONEAD. O ogol chama o Horizon Djibouti de 2013/14 de "Onead", troca o mando em 4 jogos e dá datas e placares (0-0) diferentes, sobretudo em 2023/24.
+- **som-1:** 1967 a 2002, 2007 e 2009/10 só com o campeão da lista da RSSSF: de 1967 a 2001 não há página de temporada; 2002 não teve liga "própria" (o Elman é campeão pela vaga na Kagame Cup); 2007 e 2009/10 só têm copas ou os resultados do Feynuus. 2003 só com a tabela final, sem os gols. Fonte que resolveria: o arquivo da Somali Football Federation (SFF) ou a imprensa de Mogadíscio (Hiiraan Online, Goobjoog).
+- **som-1:** Decisões do Guilherme (24/12, opção A em todas): ficam fora a era colonial (1933 a 1946/47) e a tutela da ONU (1950/51 a 1959/60). 2002 entra só com o campeão. 2004/06 é uma edição só (38 jogos e a tabela final). 2008/09 ("not known") fica fora. 2003 entra só com a tabela e 2009/10 só com o campeão. O Mogadishu City Club inclui o Mogadishu Municipality; o Heegan e o Somali Police ficam separados; o play-off do título de 2021 é W.O. do Horseed.
+- **som-1:** 2022: o Midnimo, o Raadsan e o Jeenyo desistiram (jogos anulados; ficam no fim da classificação). O ogol diverge da RSSSF em três pontos: 29 placares do returno de 2023/24 (vários impossíveis), a 2024/25 com as datas um ano antes e o mando trocado em 2 jogos (2024/25 e 2025/26). Fica a RSSSF, que fecha com as tabelas.
+- **som-1:** Sem artilheiros: a Wikipédia en só tem 2023/24 e 2024/25, sem 2ª fonte (COD1-009). Autores dos gols só em 2 jogos de 2004/06; nenhum cartão; nenhum vice de 1967 a 2002.
+- **som-1:** Identidade a conferir: Mogadishu City Club = Conis = Banaadir Telecom = Banaadir SC = Mogadishu Municipality; Dekedda = Ports Authority = Ports FC (o Marine Club de 1984, "related to Dekadaha?", fica separado); Sahafi Hotel = SITT Daallo = Sahafi FC; LLPP Jeenyo = Lavori Publici = Jeenyo United; Gasko = GASCO = Kesco; Badbaado = Muqdisho FC; Jazeera SC = Mogadishu United = KIGS SC. Madbacadda = National Printing Agency vem do nome somali, do ogol e da Wikipédia en (a RSSSF não liga os dois). O Dalsan de 2003 ("[Horseed?]") fica separado do Horseed.
 
 ## Próximas competições
 

@@ -3309,3 +3309,64 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Djibouti (DJI).
+
+## Recado de fim de coleta — som-1 — 24/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `som-1` (Campeonato Somali), 48 edições de 1967 a 2025/26, todas com campeão; 1.313 jogos
+   (todos da RSSSF; 6 não jogados ou anulados, 2 por W.O. ou só com o vencedor, 1 decidido fora de campo, 1 abandonado);
+   3.990 gols, 4 com autor; 0 cartões; 33 clubes, todos novos; nenhum artilheiro (nenhum ano tem duas fontes, como pede
+   o COD1-009). Fontes: RSSSF (a lista de campeões, sem vice; as páginas de temporada: 2003 só com a tabela final sem
+   os gols, 2004/06 e de 2011 a 2025/26 com todos os jogos que a página traz), ogol (Liga Somália: 882 jogos casados
+   em 2013/14, 2018, 2019, 2019/20, 2021, 2022 e de 2023/24 a 2025/26, para conferir), Wikipédia (a lista de campeões
+   do artigo en "Somali First Division" como 2ª fonte do campeão; os artigos de temporada em francês como 3ª fonte das
+   tabelas).
+2. **Commit:** o deste recado (`Coleta Somália (som-1): 48 edições, 1.313 jogos`).
+3. **Teste de carga:** `som-1: 48 edições, 1313 jogos, 33 clubes novos -> OK` (numa cópia do banco de 16/12).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `som-1`; **país novo: SOM (Somália, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas**: os rótulos da lista da RSSSF. Ano civil de 1967 a 1971; duas metades de 1971/72 a 1980/81, sem a
+     1974/75; ano civil de 1982 a 2003; **2004/06** é uma edição só (de setembro de 2004 a novembro de 2006); depois
+     2007, 2009/10, 2011, 2012, de 2013/14 a 2016/17, 2018, 2019, 2019/20, 2021, 2022 e de 2023/24 a 2025/26. A "1971"
+     e a "1971/72" são edições diferentes. Não há edição de 1961-66, 1974/75, 1991-93, 1996-97, 2008/09 nem 2026/27;
+   - **2 pontos por vitória até 1994** (convenção, porque nesses anos só há o campeão) e 3 de 1995 em diante;
+   - **32 edições só com o campeão** (de 1967 a 2002, 2007 e 2009/10). 2002 não teve liga "própria": o Elman é campeão
+     pela vaga na Kagame Cup. 2003 só tem a classificação incompleta (pontos e campanha, sem os gols);
+   - play-off do rebaixamento em 2011 e 2014/15 e **play-off do título em 2021** (W.O. a favor do Horseed, campeão; o
+     Mogadishu City Club é o vice);
+   - 2022: o Midnimo, o Raadsan e o Jeenyo desistiram (ficam no fim da classificação, com 0 jogos e o motivo).
+     2004/06: o GASCO desistiu antes de jogar (mesmo tratamento).
+5. **Decisões tomadas:**
+   - escopo e decisões do Guilherme (24/12, opção A em todas): começa em 1967 (a era colonial e a tutela da ONU ficam de
+     fora); 2002 só com o campeão; 2004/06 numa edição só; 2008/09 fora; 2003 só com a tabela e 2009/10 só com o campeão;
+     Mogadishu City Club = Conis = Banaadir Telecom = Banaadir SC = Mogadishu Municipality; Heegan e Somali Police
+     separados; o play-off de 2021 como W.O.;
+   - pela regra de sempre, identidade pelas notas das páginas ("were renamed", "returned to their former denomination",
+     "reverted to their former name", "aka"): Dekedda = Ports Authority = Ports FC; Sahafi Hotel = SITT Daallo = Sahafi
+     FC; LLPP Jeenyo = Lavori Publici = Jeenyo United; Gasko = GASCO = Kesco; Badbaado = Muqdisho FC; Jazeera SC =
+     Mogadishu United = KIGS SC. Ficam separados o Marine Club e o Dekedda, e o Dalsan e o Horseed;
+   - decisão minha: o Madbacadda FC é o National Printing Agency, campeão de 1983. Base: o nome somali ("aka Madbacadda
+     Qaranka"), o ogol e a Wikipédia en;
+   - nomes com cidade ou país: Marine Club (Mogadíscio) e Alba (Somália);
+   - consertos: as datas do ogol da 2024/25 (um ano antes) foram corrigidas só para casar os jogos; na página de
+     2025/26, as datas da rodada 20 tinham "Feb" no lugar de "Jul".
+   Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:** os jogos e as tabelas de 1967 a 2002, de 2007 e de 2009/10 (a RSSSF não tem página
+   de 1967 a 2001; as de 2002, 2007 e 2009/10 só têm resultados soltos ou copas); os gols de 2003; o campeão de 1961-66,
+   1974/75 e 2008/09 (para 2008/09, a en e o ogol dão o Banaadir, sem fonte); os vices de 1967 a 2002; os artilheiros
+   (a en só tem 2023/24 e 2024/25, sem 2ª fonte); quase todos os autores dos gols, os cartões e a cidade de 11 clubes.
+   Fontes que resolveriam: o arquivo da Somali Football Federation (SFF), a imprensa de Mogadíscio (Hiiraan Online,
+   Goobjoog) ou o site footballsomalia.so.
+7. **Onde a revisão deve olhar primeiro:**
+   - a identidade de três clubes: o Madbacadda (= National Printing Agency?), o Marine Club x o Dekedda (a RSSSF diz
+     "related to Dekadaha?") e o Dalsan de 2003 ("[Horseed?]");
+   - 2004/06: 38 jogos e a tabela final; a rodada 14 talvez não tenha sido jogada; datas com "?";
+   - 2021: o play-off do título por W.O.;
+   - 2022: as três desistências;
+   - 2023/24: o ogol tem 29 placares diferentes no returno, vários impossíveis;
+   - 2024/25: o ogol dá as datas um ano antes;
+   - de 1999 a 2003: a RSSSF avisa que os títulos do Elman podem ser de 1997, 1999, 2001 e 2003.
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Somália (SOM).
