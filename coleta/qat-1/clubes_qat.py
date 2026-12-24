@@ -14,7 +14,11 @@ fica com a história dele). Decisões do escopo (Guilherme, 02/12/2026): Al-Duha
   "Al-Ittifaq [Markheya]");
 - Al-Oruba ≠ Qatar SC (decisão do Guilherme de 15/12/2026, D-29 a): em 1972 o Al-Oruba e o Al-Nasour se juntaram
   num clube novo, o Al-Esteqlal, que não ficou com a história de nenhum dos dois (a RSSSF conta os 5 títulos não
-  oficiais do Al-Oruba à parte dos do Qatar SC; a Wikipédia en, "Qatar Stars League", os dá ao Qatar SC);
+  oficiais do Al-Oruba à parte dos do Qatar SC; a Wikipédia en, "Qatar Stars League", os dá ao Qatar SC).
+  Confirmado em 24/12/2026 pela lista de fundações da RSSSF (tablesq/qatfound.html): o Al-Nasour "later renamed
+  Al-Sharar and Nadi Qatar (Qatar SC); merged with Al-Orouba to form Al-Esteqlal in 1972", e o Al-Esteqlal
+  "reverted to name of Qatar SC in 1981" (a linha que segue é a do Al-Nasour); o artigo en do Al-Oruba dá
+  "dissolved 1972";
 - Al-Maref: desfeito em 1966/67 (RSSSF qatchamp).
 """
 from __future__ import annotations
