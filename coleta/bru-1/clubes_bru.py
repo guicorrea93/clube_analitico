@@ -24,14 +24,21 @@ Os casos:
   national championship playoffs ... in 1987 and 1993" (Wikipedia).
 - Kasuka: o de 2002 a 2007/08 e o de 2016 em diante são o mesmo clube ("founded in 1993", "Reformation (2014-present)":
   o artigo da Wikipédia conta uma história só, de Kampong Sungai Kedayan). O ogol dá outro código (227139) ao de agora,
-  mas não tem os jogos de antes. A confirmar. A RSSSF põe "(Tutong)" de 2004 a 2007/08 e "(Brunei-Muara district)" em
-  2002.
-- Najip I-Team = Najip FC = Najip = Najip-Bakes FC (2018/19). Bakes (2020 em diante) é outro clube: o BAKES FC (fundado
-  em 2005 como PSUT-KHEDN, do Ministério do Interior) comprou o Najip ("an offer to purchase Najip FC ... taking on 40%
-  of the players. The acquisition made it possible for BAKES to join the Super League"; "the name change was not
-  approved until 2020", Wikipedia, BAKES FC): compra da vaga = outro clube (D-29 a). A RSSSF diz só "Najip I-Team were
-  renamed Najip-Bakes" e "Najip-Bakes were renamed Bakes"; a Wikipédia de 2018/19 ainda chama de "Najip FC", e o ogol dá
-  outro código ao Bakes (258650 contra 98650). A confirmar.
+  mas não tem os jogos de antes. Confirmado em 24/12/2026 pelo perfil do clube na federação (the-fabd.com/team/kasuka-fc,
+  no Web Archive de 10/12/2022): "Kasuka FC was established in 1993 ... remained in Brunei's top flight until the
+  2007-08 season. They reformed in 2014 and made their way back into the Brunei Super League in 2016"; a FABD conta uma
+  história só (a volta à atividade, sem clube novo). A RSSSF põe "(Tutong)" de 2004 a 2007/08 e "(Brunei-Muara
+  district)" em 2002.
+- Najip I-Team = Najip FC = Najip (2012/13 a 2016). Bakes (2017/18 em diante; "Najip" em 2017/18 e "Najip-Bakes FC" em
+  2018/19) é outro clube: o BAKES FC (fundado em 2005 como PSUT-KHEDN, do Ministério do Interior) comprou o Najip
+  ("an offer to purchase Najip FC ... taking on 40% of the players. The acquisition made it possible for BAKES to join
+  the Super League"; "the name change was not approved until 2020", Wikipedia, BAKES FC): compra da vaga = outro clube
+  (D-29 a). A RSSSF diz só "Najip I-Team were renamed Najip-Bakes" e "Najip-Bakes were renamed Bakes"; o ogol dá outro
+  código ao Bakes (258650 contra 98650). A compra foi em 2017, antes de 2017/18: a federação (the-fabd.com/team/
+  bakes-fc/, no Web Archive de 07/07/2022) diz que o dono do BAKES "was offered to buy Najip FC ... they voted to buy it
+  over", "it paved the way for BAKES FC to enter the Super League ... just before the start of the season. They
+  continued to play under the banner of Najip FC for two seasons before BAKES FC was approved last year" (texto de 2021):
+  2017/18 e 2018/19 são do Bakes, com o nome Najip (decisão do Guilherme de 24/12/2026).
 - IKLS-MB5 = IKLS = IKLS FC: "IKLS were renamed IKLS-MB5" (RSSSF 2020), depois da fusão com o Mulaut Ban 5 FC em 2017 (o
   clube ficou com a história do IKLS, Wikipedia). O Mulaut FC de 2002 e 2003 é outro clube.
 - Majra United = Majra FC = Majra (2007/08 a 2014).
@@ -146,7 +153,7 @@ REGRAS: dict[str, object] = {
     "muarastars": "Muara Stars",
     "mulaut": "Mulaut",
     "nbt": "NBT",
-    "najip": "Najip I-Team", "najipiteam": "Najip I-Team", "najipbakes": "Najip I-Team",
+    "najipbakes": "Bakes",
     "panchormurai": "Panchor Murai", "pancurmurai": "Panchor Murai",
     "persatuanakse": "Persatuan AKSE",
     "pesaka": "Pesaka",
@@ -165,6 +172,9 @@ REGRAS: dict[str, object] = {
     "dpmm": lambda tp: "DPMM II" if tp in ("2020", "2024/25") else "DPMM",   # o ogol chama o time B de "DPMM FC"
     "kualabelait": lambda tp: "Kuala Belait (1988)" if tp == "1988" else "Kuala Belait FC",
     "akse": lambda tp: "Persatuan AKSE" if tp < "2012" else "AKSE Bersatu",
+    # o BAKES comprou o Najip em 2017 e jogou 2017/18 e 2018/19 com o nome dele (decisão do Guilherme de 24/12/2026)
+    "najip": lambda tp: "Bakes" if tp >= "2017" else "Najip I-Team",
+    "najipiteam": lambda tp: "Bakes" if tp >= "2017" else "Najip I-Team",
 }
 
 
@@ -191,5 +201,6 @@ if __name__ == "__main__":
     import sys
     sys.stdout.reconfigure(encoding="utf-8")
     exib = {r for r in REGRAS.values() if isinstance(r, str)} | {"DPMM", "DPMM II", "Kuala Belait (1988)",
-                                                                  "Kuala Belait FC", "Persatuan AKSE", "AKSE Bersatu"}
+                                                                  "Kuala Belait FC", "Persatuan AKSE", "AKSE Bersatu",
+                                                                  "Najip I-Team", "Bakes"}
     print("sem CLUBES:", exib - set(CLUBES), "| sem regra:", set(CLUBES) - exib)

@@ -38,9 +38,9 @@ MS ABDB = Brunei Armed Forces FC = Army = Armed Forces = ABDB (o time das Força
 PDB = Police Forces (2002); Wijaya = Wijaya United; Kota Ranger = Kota Rangers (o campeão de 1987 e 1993, antigo
 Perkota); Indera = Indera FC = Indera SC; IKLS-MB5 = IKLS (fusão de 2017 com o Mulaut Ban 5, que ficou com a história
 do IKLS); BSRC = Brunei Shell FC; Kuala Belait FC = Kuala Belait FT (fundado em 2019); Majra United = Majra FC;
-Panchor Murai = Pancur Murai; Kasuka de 2002 a 2007/08 = o de 2016 em diante ("reformed in 2014"; a confirmar). Clubes
-à parte: Najip I-Team (até 2018/19, com o nome "Najip-Bakes") e Bakes (2020 em diante: o BAKES FC comprou o Najip; a
-confirmar); Persatuan AKSE (2003) e AKSE Bersatu (2023 em diante, fusão de 2012 que fez um clube novo); DPMM e DPMM II
+Panchor Murai = Pancur Murai; Kasuka de 2002 a 2007/08 = o de 2016 em diante ("reformed in 2014"; a FABD conta uma história só). Clubes
+à parte: Najip I-Team (até 2016) e Bakes (2017/18 em diante: o BAKES FC comprou o Najip em 2017 e jogou duas
+temporadas com o nome dele, "Najip" e "Najip-Bakes"; a federação, decisão do Guilherme de 24/12/2026); Persatuan AKSE (2003) e AKSE Bersatu (2023 em diante, fusão de 2012 que fez um clube novo); DPMM e DPMM II
 (o segundo time: "DPMM FC B" em 2020, "DPMM FC II" em 2024/25); Kuala Belait (1988) e Kuala Belait FC; Brunei Muara
 (1985/86); Tabuan Muda (a seleção sub-21/sub-23, como clube do Brunei).
 
@@ -263,7 +263,7 @@ lista do artigo "Brunei Super League".
 
 - Formato: pontos corridos, 11 clubes, turno e returno.
 - Jogos: RSSSF.
-- a Super League de abril de 2017 a fevereiro de 2018; o Tabuan Muda é a seleção sub-18.
+- a Super League de abril de 2017 a fevereiro de 2018; o Tabuan Muda é a seleção sub-18; o Bakes jogou como "Najip" (comprou o clube antes da temporada).
 - o ogol dá os 110 placares da RSSSF; o Jerudong 0-5 Tabuan Muda da 8ª rodada está no ogol com o ano errado (20/01/2017; a RSSSF 20/01/2018).
 - ogol: 110 jogos com placar; 109 placares iguais, 0 diferentes, 0 com o mando trocado, 1 jogos da RSSSF sem par no ogol, 1 só no ogol; 0 datas diferentes.
 - Wikipédia: 11 linhas da tabela iguais às da RSSSF.
@@ -274,7 +274,7 @@ lista do artigo "Brunei Super League".
 
 - Formato: pontos corridos, 10 clubes, turno e returno.
 - Jogos: RSSSF.
-- a Super League de outubro de 2018 a abril de 2019; o Kota Ranger x MS ABDB de 30/04/2019 foi abandonado com 1-0 no intervalo, por causa dos raios, e não foi completado nem remarcado ("match not completed nor refixtured"): os dois ficam com 17 jogos; o Najip I-Team jogou como "Najip-Bakes".
+- a Super League de outubro de 2018 a abril de 2019; o Kota Ranger x MS ABDB de 30/04/2019 foi abandonado com 1-0 no intervalo, por causa dos raios, e não foi completado nem remarcado ("match not completed nor refixtured"): os dois ficam com 17 jogos; o Bakes jogou como "Najip-Bakes".
 - o ogol dá os 89 placares da RSSSF e, em 55 jogos, a data do primeiro jogo da rodada (1 ou 2 dias antes); ele tem também um Kota Ranger 0-0 MS ABDB em 24/03/2019, e a Wikipédia conta esse jogo como vitória do Kota Ranger (18 jogos para os dois: MS ABDB 15-1-2, 40-13; Kota Ranger 11-2-5, 50-30); a RSSSF diz que o jogo, de 30/04/2019, foi abandonado com 1-0 no intervalo e não foi completado nem remarcado, e a tabela dela (17 jogos para os dois) fecha com os jogos; fica a RSSSF.
 - sem placar na RSSSF, fora dos jogos (abandonado, "abd"): Lun Bawang x Wijaya (2019-03-10) [abandoned at 0-1 in 57' due to heavy rain]; Kota Ranger x MS ABDB (2019-04-30) [abandoned at 1-0 at half-time due to lightning; match not completed nor refixtured].
 - a lista da RSSSF põe o mesmo clube na frente nos dois jogos de 1 par(es) (Lun Bawang x Kota Ranger): o mando desses jogos não é conhecido (a liga joga em poucos estádios).

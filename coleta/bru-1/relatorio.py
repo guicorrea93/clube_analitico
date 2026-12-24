@@ -55,9 +55,9 @@ MS ABDB = Brunei Armed Forces FC = Army = Armed Forces = ABDB (o time das Força
 PDB = Police Forces (2002); Wijaya = Wijaya United; Kota Ranger = Kota Rangers (o campeão de 1987 e 1993, antigo
 Perkota); Indera = Indera FC = Indera SC; IKLS-MB5 = IKLS (fusão de 2017 com o Mulaut Ban 5, que ficou com a história
 do IKLS); BSRC = Brunei Shell FC; Kuala Belait FC = Kuala Belait FT (fundado em 2019); Majra United = Majra FC;
-Panchor Murai = Pancur Murai; Kasuka de 2002 a 2007/08 = o de 2016 em diante ("reformed in 2014"; a confirmar). Clubes
-à parte: Najip I-Team (até 2018/19, com o nome "Najip-Bakes") e Bakes (2020 em diante: o BAKES FC comprou o Najip; a
-confirmar); Persatuan AKSE (2003) e AKSE Bersatu (2023 em diante, fusão de 2012 que fez um clube novo); DPMM e DPMM II
+Panchor Murai = Pancur Murai; Kasuka de 2002 a 2007/08 = o de 2016 em diante ("reformed in 2014"; a FABD conta uma história só). Clubes
+à parte: Najip I-Team (até 2016) e Bakes (2017/18 em diante: o BAKES FC comprou o Najip em 2017 e jogou duas
+temporadas com o nome dele, "Najip" e "Najip-Bakes"; a federação, decisão do Guilherme de 24/12/2026); Persatuan AKSE (2003) e AKSE Bersatu (2023 em diante, fusão de 2012 que fez um clube novo); DPMM e DPMM II
 (o segundo time: "DPMM FC B" em 2020, "DPMM FC II" em 2024/25); Kuala Belait (1988) e Kuala Belait FC; Brunei Muara
 (1985/86); Tabuan Muda (a seleção sub-21/sub-23, como clube do Brunei).
 

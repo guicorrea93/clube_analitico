@@ -87,10 +87,11 @@ TEXTO_TEMPORADA = {
             "enter\" (RSSSF)",
     "2016": "o returno foi cancelado (\"second half of season cancelled due to time constraints\"; a NFABD decidiu em "
             "setembro): vale a tabela do turno, de 9 jogos; ninguém caiu; o Tabuan Muda é a seleção sub-21",
-    "2017/18": "a Super League de abril de 2017 a fevereiro de 2018; o Tabuan Muda é a seleção sub-18",
+    "2017/18": "a Super League de abril de 2017 a fevereiro de 2018; o Tabuan Muda é a seleção sub-18; o Bakes jogou "
+               "como \"Najip\" (comprou o clube antes da temporada)",
     "2018/19": "a Super League de outubro de 2018 a abril de 2019; o Kota Ranger x MS ABDB de 30/04/2019 foi abandonado "
                "com 1-0 no intervalo, por causa dos raios, e não foi completado nem remarcado (\"match not completed nor "
-               "refixtured\"): os dois ficam com 17 jogos; o Najip I-Team jogou como \"Najip-Bakes\"",
+               "refixtured\"): os dois ficam com 17 jogos; o Bakes jogou como \"Najip-Bakes\"",
     "2020": "abandonada, sem campeão (decisão do Guilherme de 23/12/2026): a liga parou depois de 2 rodadas pela pandemia de "
             "covid-19 e foi cancelada em 19/09/2020; a tabela é a do abandono; o Lun Bawang não se inscreveu; o DPMM II "
             "é o segundo time do DPMM (\"DPMM FC B\")",
