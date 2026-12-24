@@ -1,6 +1,6 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
 1985-0001,1985,Final,,,,,Ngele'ia,Houmakelikao,,,,,vit_m,,,,RSSSF,rsssf:tonga85:36,,vitória do Ngele'ia sem placar conhecido (a RSSSF diz só quem venceu)
-1988-0001,1988,Final,,,,,Ngele'ia,Navutoka,,,,,awd,,,,RSSSF,rsssf:tonga88:20,,3-3 em campo; a taça foi dada ao Ngele'ia porque o Navutoka se recusou a jogar a prorrogação
+1988-0001,1988,Final,,,1988-08-06,,Ngele'ia,Navutoka,,,,,awd,,,,RSSSF,rsssf:tonga88:20,,3-3 em campo; a taça foi dada ao Ngele'ia porque o Navutoka se recusou a jogar a prorrogação
 1994-0001,1994,Final,,,,,Navutoka,Ngele'ia,1,0,,,,,,,RSSSF,rsssf:tonga94:15,Uame Toluta'u 80,
 1998-0001,1998,Final,,,,,Veitongo,Halapili,5,2,,,,,,,RSSSF,rsssf:tonga98:32,,
 1999-0001,1999,Final,,,,,Lotoha'apai United,Navutoka,3,1,,,,,,,RSSSF,rsssf:tonga99:24,,
@@ -41,7 +41,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0021,2020,Oitavas de final,,,2020-11-28,,Veitongo,Halafuoleva,20,1,,,,,,,RSSSF,rsssf:tonga2020:273,,
 2020-0022,2020,Oitavas de final,,,2020-11-28,,Longoteme,Marist (Tonga),8,1,,,,,,,RSSSF,rsssf:tonga2020:274,,
 2020-0023,2020,Oitavas de final,,,2020-11-28,,Ha'amoko United,Toloa,7,1,,,,,,,RSSSF,rsssf:tonga2020:275,,
-2020-0024,2020,Oitavas de final,,,2020-11-28,,Lotoha'apai United,Nukuhetulu,,,5,4,emp,,,,RSSSF,rsssf:tonga2020:276,,empate sem placar conhecido (a RSSSF diz só que foi empate)
+2020-0024,2020,Oitavas de final,,,2020-11-28,,Lotoha'apai United,Nukuhetulu,,,4,5,emp,,,,RSSSF,rsssf:tonga2020:276,,"empate sem placar conhecido (a RSSSF diz só que foi empate); empate sem placar conhecido; o Nukuhetulu passou nos pênaltis: a RSSSF escreve 5-4 para o Lotoha'apai, mas o Nukuhetulu jogou as quartas e a disputa de 5º a 8º (D-170)"
 2020-0025,2020,Oitavas de final,,,2020-11-28,,Folaha,Houmakelikao,2,0,,,,,,,RSSSF,rsssf:tonga2020:277,,
 2020-0026,2020,Oitavas de final,,,2020-11-28,,Popua,Kolomotu'a,,,11,10,emp,,,,RSSSF,rsssf:tonga2020:278,,empate sem placar conhecido (a RSSSF diz só que foi empate)
 2020-0027,2020,Oitavas de final,,,2020-11-28,,Navutoka,Fahefa,3,0,,,,,,,RSSSF,rsssf:tonga2020:279,,

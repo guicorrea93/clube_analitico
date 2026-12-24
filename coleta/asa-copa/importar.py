@@ -46,8 +46,13 @@ EDICOES = {2010: ("amsamoa2010", (199, 220)), 2012: ("amsamoa2012", (133, 135)),
            2014: (None, None)}
 FINAL_2014 = {"m": "Utulei Youth", "v": "Lion Heart", "gm": 2, "gv": 1, "estadio": "Pago Park", "cidade": "Pago Pago",
               "gols_texto": "Utulei Youth: Samuelu e um gol contra; Lion Heart: Kome",
-              "obs": "final pelo site da federação (ffas.as, archives-557); a FFAS dá \"sábado, 28/11\", mas o sábado foi 29/11: "
-                     "a data fica vazia; o Lion Heart foi direto à final pelo sorteio (o melhor dos 3 grupos)"}
+              "data": "2014-11-29",
+              "obs": "final pelo site da federação (ffas.as, archives-557); a FFAS escreve \"sábado, 28/11\", mas as legendas das "
+                     "fotos (Samoa News, 05/12/2014) e o calendário dão sábado, 29/11 (ASAC-001); o Lion Heart foi direto à "
+                     "final pelo sorteio (o melhor dos 3 grupos)"}
+# ASAC-002: a final de 2013 pelo Samoa News (17/12/2013, FFAS Media): placar e data iguais aos da RSSSF
+FINAL_2013 = {"estadio": "Pago Park", "cidade": "Pago Pago", "gols_texto": "Gun Kang 3 (pên.)",
+              "obs": "estádio e autores pelo Samoa News (17/12/2013): o Gun Kang fez os 3 gols do SKBC, de pênalti"}
 OBS = {
     2010: "mata-mata com 15 clubes (1ª fase, quartas, semifinais e final, no Kananafou)",
     2012: "a RSSSF tem só a final; houve uma fase de grupos antes (Samoa News), sem os resultados",
@@ -140,11 +145,14 @@ def main() -> None:
             jogos, fonte = ler(ano), "RSSSF"
         else:
             f = FINAL_2014
-            jogos = [{"fase": FI, "data": None, "estadio": f["estadio"], "cidade": f["cidade"], "nome_m": f["m"],
+            jogos = [{"fase": FI, "data": f.get("data"), "estadio": f["estadio"], "cidade": f["cidade"], "nome_m": f["m"],
                       "nome_v": f["v"], "m": clube(f["m"], ano), "v": clube(f["v"], ano), "gm": f["gm"], "gv": f["gv"],
                       "pm": None, "pv": None, "esp": "", "gols_texto": f["gols_texto"], "obs": [f["obs"]], "linha": 0,
                       "pagina": "ffas-archives-557"}]
             fonte = "FFAS (ffas.as)"
+        if ano == 2013:
+            jogos[-1].update({k: v for k, v in FINAL_2013.items() if k != "obs"})
+            jogos[-1]["obs"].append(FINAL_2013["obs"])
         fin = jogos[-1]
         camp = venc(fin)
         vice = fin["v"] if camp == fin["m"] else fin["m"]

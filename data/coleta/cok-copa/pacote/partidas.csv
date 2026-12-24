@@ -1,5 +1,4 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
-1984-0001,1984,Final,,,,,Titikaveka,Puaikura,6,1,,,,,,,RSSSF,rsssf:cook84:34,,
 1998-0001,1998/99,Semifinal,,,,,Nikao Sokattak,Avatiu,0,5,,,,,,,RSSSF,rsssf:cook99:52,,
 1998-0002,1998/99,Semifinal,,,,,Puaikura B,Tupapa Maraerenga,1,3,,,,,,,RSSSF,rsssf:cook99:53,,
 1998-0003,1998/99,Final,,,,,Avatiu,Tupapa Maraerenga,,,,,vit_m,,,,RSSSF,rsssf:cook99:56,,vitória do Avatiu sem placar conhecido (a RSSSF diz só quem venceu)
@@ -23,18 +22,18 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0001,2011,Quartas de final,,,,,Titikaveka,Puaikura,,,,,vit_m,,,,RSSSF,rsssf:cook2011:149,,vitória do Titikaveka sem placar conhecido (a RSSSF diz só quem venceu)
 2011-0002,2011,Quartas de final,,,,,Nikao Sokattak,Matavera,,,,,emp,,,,RSSSF,rsssf:cook2011:150,,empate sem placar conhecido (a RSSSF diz só que foi empate); o Nikao Sokattak venceu nos pênaltis (placar dos pênaltis desconhecido)
 2011-0003,2011,Quartas de final,,,,,Takuvaine,Avatiu,3,1,,,,,,,RSSSF,rsssf:cook2011:151,,
-2011-0004,2011,Semifinal,,,2011-12-10,,Nikao Sokattak,Titikaveka,,,,,vit_m,,,,RSSSF,rsssf:cook2011:155,,vitória do Nikao Sokattak sem placar conhecido (a RSSSF diz só quem venceu)
-2011-0005,2011,Semifinal,,,2011-12-10,,Takuvaine,Tupapa Maraerenga,,,,,vit_v,,,,RSSSF,rsssf:cook2011:156,,vitória do Tupapa Maraerenga sem placar conhecido (a RSSSF diz só quem venceu)
-2011-0006,2011,Final,,,2011-12-17,,Nikao Sokattak,Tupapa Maraerenga,1,0,,,,,,,RSSSF,rsssf:cook2011:159,Romeo Keu,
+2011-0004,2011,Semifinal,,,2011-12-10,,Nikao Sokattak,Titikaveka,4,0,,,,,,,RSSSF,rsssf:cook2011:155,"Teariki Mateariki, Jonathan Rowe, John Bartilard 2","placar do Cook Islands News (12/12/2011: ""Nikao Sokattak 4 vs Titikaveka 0"", no Victoria Park); a RSSSF só dá o vencedor (COKC-001)"
+2011-0005,2011,Semifinal,,,2011-12-10,,Takuvaine,Tupapa Maraerenga,1,5,,,,,,,RSSSF,rsssf:cook2011:156,"Ronnie Sakai; Campbell Best 2, Twin Tiro, Temaeva Smith, Steven Hiro","placar do Cook Islands News (12/12/2011: ""Tupapa 5 vs Takuvaine 1"", na Matavera School); a RSSSF só dá o vencedor (COKC-001)"
+2011-0006,2011,Final,,,2011-12-17,,Nikao Sokattak,Tupapa Maraerenga,1,0,,,,,,,RSSSF,rsssf:cook2011:159,Jonathon Rowe,"o autor do gol pelo Cook Islands News (19/12/2011: ""an unmarked Jonathon Rowe to nod the ball""); a RSSSF dá Romeo Keu, o capitão (COKC-006)"
 2012-0001,2012,Semifinal,,,2012-12-08,,Nikao Sokattak,Takuvaine,3,0,,,,,,,RSSSF,rsssf:cook2012:156,,
 2012-0002,2012,Semifinal,,,2012-12-08,,Tupapa Maraerenga,Puaikura,6,0,,,,,,,RSSSF,rsssf:cook2012:157,,
 2012-0003,2012,Final,,,2012-12-15,,Nikao Sokattak,Tupapa Maraerenga,1,1,3,2,,,,,RSSSF,rsssf:cook2012:160,,
 2013-0001,2013,1ª fase,,,,,Tupapa Maraerenga,Takuvaine,2,1,,,,,,,RSSSF,rsssf:cook2013:163,,
 2013-0002,2013,1ª fase,,,,,Matavera,Avatiu,5,2,,,,,,,RSSSF,rsssf:cook2013:164,,
 2013-0003,2013,1ª fase,,,,,Nikao Sokattak,Titikaveka,4,0,,,,,,,RSSSF,rsssf:cook2013:165,,
-2013-0004,2013,Semifinal,,,,,Matavera,Tupapa Maraerenga,0,5,,,,,,,RSSSF,rsssf:cook2013:169,,
-2013-0005,2013,Semifinal,,,,,Puaikura,Nikao Sokattak,2,1,,,,,,,RSSSF,rsssf:cook2013:170,,
-2013-0006,2013,Final,,,,,Tupapa Maraerenga,Puaikura,2,1,,,,,,,RSSSF,rsssf:cook2013:173,,
+2013-0004,2013,Semifinal,,,2013-12-06,,Matavera,Tupapa Maraerenga,0,5,,,,,,,RSSSF,rsssf:cook2013:169,,"data do Cook Islands News (09/12/2013: ""on Friday"") (COKC-005)"
+2013-0005,2013,Semifinal,,,2013-12-07,,Puaikura,Nikao Sokattak,2,1,,,,,,,RSSSF,rsssf:cook2013:170,,"data do Cook Islands News (09/12/2013: ""on Saturday"") (COKC-005)"
+2013-0006,2013,Final,,,2013-12-14,,Tupapa Maraerenga,Puaikura,2,1,,,,,,,RSSSF,rsssf:cook2013:173,,"data do Cook Islands News (09/12/2013: ""on Saturday December 14"") (COKC-005)"
 2014-0001,2014,Semifinal,,,2014-12-06,,Takuvaine,Puaikura,2,1,,,,,,,RSSSF,rsssf:cook2014:167,,
 2014-0002,2014,Semifinal,,,2014-12-06,,Tupapa Maraerenga,Nikao Sokattak,4,0,,,,,,,RSSSF,rsssf:cook2014:168,,
 2014-0003,2014,Final,,,2014-12-13,,Takuvaine,Tupapa Maraerenga,0,0,3,2,,,,,RSSSF,rsssf:cook2014:171,,
@@ -49,14 +48,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0003,2016,1ª fase,,,,,Tupapa Maraerenga,Matavera,2,0,,,,,,,RSSSF,rsssf:cook2016:167,,
 2016-0004,2016,Semifinal,,,2016-12-09,,Avatiu,Tupapa Maraerenga,3,2,,,,,,,RSSSF,rsssf:cook2016:171,,
 2016-0005,2016,Semifinal,,,2016-12-09,,Puaikura,Takuvaine,2,1,,,,,,,RSSSF,rsssf:cook2016:172,,
-2016-0006,2016,Final,,,2016-12-16,,Puaikura,Avatiu,,,,,abd,,,,RSSSF,rsssf:cook2016:175,,"abandonado no 1º tempo com 1-0, pelo mau tempo; jogado de novo em 21/12"
-2016-0007,2016,Final,,,2016-12-21,,Puaikura,Avatiu,6,2,,,,,,,RSSSF,rsssf:cook2016:178,,final repetida (a de 16/12 foi abandonada pelo mau tempo)
+2016-0006,2016,Final,,,2016-12-17,,Puaikura,Avatiu,,,,,abd,,,,RSSSF,rsssf:cook2016:175,,"abandonado aos 30 minutos com 1-0, pelo mau tempo, e jogado de novo em 21/12; data do Cook Islands News (19 e 20/12/2016: ""on Saturday""); a RSSSF dá 16/12 (COKC-004)"
+2016-0007,2016,Final,,,2016-12-21,,Puaikura,Avatiu,6,2,,,,,,,RSSSF,rsssf:cook2016:178,,final repetida (a de 17/12 foi abandonada pelo mau tempo)
 2017-0001,2017,1ª fase,,,,,Nikao Sokattak,Avatiu,7,1,,,,,,,RSSSF,rsssf:cook2017:163,,
 2017-0002,2017,1ª fase,,,,,Takuvaine,Matavera,2,0,,,,,,,RSSSF,rsssf:cook2017:164,,
 2017-0003,2017,1ª fase,,,,,Puaikura,Titikaveka,,,5,4,emp,,,,RSSSF,rsssf:cook2017:165,,empate sem placar conhecido (a RSSSF diz só que foi empate)
 2017-0004,2017,Semifinal,,,,,Puaikura,Tupapa Maraerenga,2,1,,,,,,,RSSSF,rsssf:cook2017:169,,
 2017-0005,2017,Semifinal,,,,,Takuvaine,Nikao Sokattak,3,1,,,,,,,RSSSF,rsssf:cook2017:170,,também publicado como 3-0
-2017-0006,2017,Final,,,,,Puaikura,Takuvaine,2,1,,,,,,,RSSSF,rsssf:cook2017:173,,
+2017-0006,2017,Final,,,2017-12-16,,Puaikura,Takuvaine,2,1,,,,,,,RSSSF,rsssf:cook2017:173,,"data do Cook Islands News (18/12/2017: ""on Saturday"") (COKC-005)"
 2018-0001,2018,Quartas de final,,,2018-11-30,,Matavera,Puaikura,0,1,,,,,,,RSSSF,rsssf:cook2018:196,,
 2018-0002,2018,Quartas de final,,,2018-12-01,,Tupapa Maraerenga,Titikaveka,1,1,4,2,,,,,RSSSF,rsssf:cook2018:198,,
 2018-0003,2018,Quartas de final,,,2018-12-01,,Avatiu,Nikao Sokattak,1,5,,,,,,,RSSSF,rsssf:cook2018:199,,
@@ -92,7 +91,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0002,2024,1ª fase,,,2024-11-30,,Puaikura,Titikaveka,5,2,,,,,,,RSSSF,rsssf:cook2024:147,,
 2024-0003,2024,Semifinal,,,2024-12-07,,Tupapa Maraerenga,Puaikura,3,1,,,,,,,RSSSF,rsssf:cook2024:152,,
 2024-0004,2024,Semifinal,,,2024-12-07,,Nikao Sokattak,Matavera,,,4,3,emp,,,,RSSSF,rsssf:cook2024:153,,empate sem placar conhecido (a RSSSF diz só que foi empate)
-2024-0005,2024,Final,,,2024-12-14,,Tupapa Maraerenga,Nikao Sokattak,3,3,4,3,,,,,RSSSF,rsssf:cook2024:156,,
+2024-0005,2024,Final,,,2024-12-14,,Tupapa Maraerenga,Nikao Sokattak,3,3,4,3,,,,,RSSSF,rsssf:cook2024:156,,o Cook Islands News (20/12/2024) diz que a final foi numa quarta-feira (18/12); fica a data da RSSSF (COKC-007)
 2025-0001,2025,1ª fase,,,2025-11-01,,Matavera,Titikaveka,2,0,,,,,,,RSSSF,rsssf:cook2025:144,,
 2025-0002,2025,1ª fase,,,2025-11-01,,Avatiu,Puaikura,2,1,,,,,,,RSSSF,rsssf:cook2025:145,,
 2025-0003,2025,Semifinal,,,2025-11-08,,Tupapa Maraerenga,Avatiu,2,1,,,,,,,RSSSF,rsssf:cook2025:150,,

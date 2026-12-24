@@ -93,7 +93,7 @@ Gerado por `python coleta/ncl-copa/importar.py`. Pacote em `data/coleta/ncl-copa
 
 - 1956: o vice é a seleção da ilha de Ouvéa ("Ouvéa (island selection)" na RSSSF; "JS Ouvéa" na Wikipédia em francês).
 - 1964: a RSSSF marca esta final com dúvida: segundo Dick Saihu (Facebook), a final de 1964 foi USC Nouméa bt Pôms de Mou (Lifou).
-- 1991: o campeão aparece como "AS Magenta Le Nickel", fusão temporária do AS Magenta e do AS Le Nickel (a RSSSF conta o título para o Magenta).
+- 1991: o vice aparece como "AS Magenta Le Nickel", fusão temporária do AS Magenta e do AS Le Nickel (contado como AS Magenta).
 - 2004: a RSSSF dá os resultados dos 16-avos como "unofficial" em parte (a zona norte).
 - 2010: a RSSSF só tem a final ("1/8 Finals not known", e também as quartas e as semifinais).
 - 2011: 6 jogos das quartas e semifinais só com o vencedor ("bt"/"lt" na RSSSF).

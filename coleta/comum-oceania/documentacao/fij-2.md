@@ -256,10 +256,22 @@ Registradas em `coleta/fij-2/explicacoes.py`; cada uma também aparece no relat�
 
 ### Identidade dos clubes
 
-Regras em `coleta/fij-2/clubes_fij.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
+Regras em `coleta/fij-1/clubes_fij.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
 
 ```
+Identidade dos times de Fiji (fij-1): os times da liga são as associações dos distritos; cada grafia vira um time, com
+cidade e ilha (região).
 
+Decisões aprovadas pelo Guilherme em 24/11/2026 (pesquisa em docs/coleta/fij-1.md):
+- nome do distrito puro, como a RSSSF e a própria liga escrevem ("Nadi", "Lautoka", "Rewa", "Tailevu Naitasiri"...); só o
+  "Ba FC" leva o "FC" (o nome curto demais se confunde com outras coisas, como a sigla da Bahia);
+- nenhum distrito mudou de identidade: "FC", "FA" e "Football Association" são formas do mesmo nome; "Tailevu-Naitasiri",
+  "Tailevu/Naitasiri" = Tailevu Naitasiri; Tailevu North (Northland Tailevu) é outro time e não jogou a 1ª divisão;
+- seleções de base que jogaram a liga: "Fiji Olympians" (a seleção olímpica: um time só, 1998-2006, como "Olympians",
+  "U-21", "U-23" ou "Fiji U-20" nas páginas), "Fiji U-20" (2010) e "Fiji Youth Teams" (2011: a RSSSF soma numa linha a
+  campanha de várias seleções de base).
+
+Uso: clube(nome, ano) -> nome de exibição (ou None).
 ```
 
 ## 8. O que não deu para coletar

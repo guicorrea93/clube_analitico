@@ -4,7 +4,8 @@ e os que só jogam a copa (EXTRA), com cidade e província.
 Ordem: ANTES (regras que separam o que a ncl-1 juntaria pelo nome sem prefixo), depois a ncl-1, depois REGRAS (grafias
 dos clubes da copa). Decisões do agente (16/12/2026), sem fonte que ligue os clubes:
 - "AC Thio" (2000, 2002) é outro clube que o Thio Sport (em 2002 os dois jogaram a mesma rodada);
-- "CS Traput" (zona Sul) é outro clube que o JS Traput (Lifou); "AS Wet" (zona Sul) é outro que o AS Wetr (Lifou);
+- "CS Traput" (zona Sul) é outro clube que o JS Traput (Lifou); o "AS Wet" (zona Sul) é o AS Wetr, da Grande Terre ("AS Wet [aka AS Wetr]" na RSSSF de 2007/08: D-171, 23/12/2026); o "ES
+  Wetr" da liga de Lifou (2009) é outro clube;
 - "US Yaté" (2023) separado do UAC Yaté (1973-1974); "US Gélima" (2003 em diante) separado da USL Gélima (1977-1982);
 - "FC Auteuil-Dumbéa" (2016) separado do FC Auteuil e do Dumbéa FC; "Païta FC", "AS Païta" e "US Païta 2000" separados;
 - "AS Magenta Le Nickel" (1991, fusão temporária) = AS Magenta (a RSSSF conta o título para o Magenta; a ncl-1 já trata o
@@ -30,7 +31,7 @@ EXTRA: dict[str, tuple[str, str]] = {
     "AC Canala": ("Canala", N), "AC Thio": ("Thio", S), "AJN Gouaro": ("Bourail", S), "AJS Koindé": ("La Foa", S),
     "AO Népoui": ("Poya", N), "AS Emo Bélep": ("Bélep", N), "AS Goa": ("Ponérihouen", N), "AS Nakéty": ("Canala", N),
     "AS Paolo": ("Koné", N), "AS Ponoz": ("Lifou", IL), "AS Tchambouène": ("", N), "AS Watiwe": ("Touho", N),
-    "AS Wet": ("", S), "ASC Boulouparis": ("Boulouparis", S), "Béthel Sport": ("Lifou", IL), "CMO La Foa": ("La Foa", S),
+    "ES Wetr": ("Lifou", IL), "ASC Boulouparis": ("Boulouparis", S), "Béthel Sport": ("Lifou", IL), "CMO La Foa": ("La Foa", S),
     "CO Main Noire": ("Poindimié", N), "CS Nengone": ("Maré", IL), "CS Traput": ("", S), "Coq d'Or": ("", ""),
     "Djemeu Sport": ("Touho", N), "Drehu AC": ("Lifou", IL), "ES Houaïlou": ("Houaïlou", N), "ES Maréenne": ("Maré", IL),
     "Entente du Nord": ("", N), "Entente du Sud": ("", S), "Espadons de Bélep": ("Bélep", N),
@@ -50,7 +51,8 @@ CLUBES = {**clubes_ncl.CLUBES, **EXTRA}
 ANTES: list[tuple[str, str, int, int]] = [
     (r"^ac thio$", "AC Thio", 1900, 2100),
     (r"^cs traput$", "CS Traput", 1900, 2100),
-    (r"^(as )?wet$", "AS Wet", 1900, 2100),
+    (r"^(as )?wet$", "AS Wetr", 1900, 2100),   # D-171
+    (r"^(es|entente) wetr$", "ES Wetr", 1900, 2100),   # o da liga de Lifou, à parte (D-171; NCLC-007)
     (r"^us yate$", "US Yaté", 1900, 2100),
     (r"^us gelima$", "US Gélima", 1900, 2100),
     (r"^(fc )?auteuil dumbea$", "FC Auteuil-Dumbéa", 1900, 2100),

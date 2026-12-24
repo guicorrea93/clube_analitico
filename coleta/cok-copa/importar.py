@@ -44,17 +44,38 @@ TEMPORADA = {1998: "1998/99"}
 CORRIGE: dict[tuple, dict] = {
     (2016, "Puaikura", "abd", "Avatiu"): {"especial": "abd", "obs": "abandonado no 1º tempo com 1-0, pelo mau tempo; jogado "
                                                                      "de novo em 21/12"},
-    (2016, "Puaikura", "6-2", "Avatiu"): {"obs": "final repetida (a de 16/12 foi abandonada pelo mau tempo)"},
+    (2016, "Puaikura", "6-2", "Avatiu"): {"obs": "final repetida (a de 17/12 foi abandonada pelo mau tempo)"},
+    # revisão de 23/12/2026, pelo Cook Islands News (chave: página e linha da RSSSF)
+    ("cook2011", 155): {"gm": 4, "gv": 0, "especial": "", "gols_texto": "Teariki Mateariki, Jonathan Rowe, John Bartilard 2",
+                        "obs": "placar do Cook Islands News (12/12/2011: \"Nikao Sokattak 4 vs Titikaveka 0\", no Victoria Park); a RSSSF "
+                               "só dá o vencedor (COKC-001)"},
+    ("cook2011", 156): {"gm": 1, "gv": 5, "especial": "", "gols_texto": "Ronnie Sakai; Campbell Best 2, Twin Tiro, Temaeva Smith, "
+                                                                        "Steven Hiro",
+                        "obs": "placar do Cook Islands News (12/12/2011: \"Tupapa 5 vs Takuvaine 1\", na Matavera School); a RSSSF só "
+                               "dá o vencedor (COKC-001)"},
+    ("cook2011", 159): {"gols_texto": "Jonathon Rowe",
+                        "obs": "o autor do gol pelo Cook Islands News (19/12/2011: \"an unmarked Jonathon Rowe to nod the ball\"); a RSSSF "
+                               "dá Romeo Keu, o capitão (COKC-006)"},
+    ("cook2013", 169): {"data": "2013-12-06", "obs": "data do Cook Islands News (09/12/2013: \"on Friday\") (COKC-005)"},
+    ("cook2013", 170): {"data": "2013-12-07", "obs": "data do Cook Islands News (09/12/2013: \"on Saturday\") (COKC-005)"},
+    ("cook2013", 173): {"data": "2013-12-14", "obs": "data do Cook Islands News (09/12/2013: \"on Saturday December 14\") (COKC-005)"},
+    ("cook2016", 175): {"especial": "abd", "data": "2016-12-17",
+                        "obs": "abandonado aos 30 minutos com 1-0, pelo mau tempo, e jogado de novo em 21/12; data do Cook Islands News "
+                               "(19 e 20/12/2016: \"on Saturday\"); a RSSSF dá 16/12 (COKC-004)"},
+    ("cook2017", 173): {"data": "2017-12-16", "obs": "data do Cook Islands News (18/12/2017: \"on Saturday\") (COKC-005)"},
+    ("cook2024", 156): {"obs": "o Cook Islands News (20/12/2024) diz que a final foi numa quarta-feira (18/12); fica a data da RSSSF "
+                               "(COKC-007)"},
 }
 TRADUZ = {"also reported 3-0": "também publicado como 3-0", "(no extra time)": "sem prorrogação"}
 OBS = {
-    1984: "a RSSSF tem só a final",
+    1984: "só o campeão: a RSSSF dá a final da copa (Titikaveka 6-1 Arorangi) igual à final da Round Cup (cok-1), sem "
+          "data; parece o mesmo jogo, que fica só na cok-1 (D-169, 23/12/2026)",
     1985: "o campeão aparece como Arorangi FC, hoje Puaikura (a RSSSF soma os títulos)",
     1998: "a RSSSF chama a edição de \"Cup 1998/99\"; o Arorangi B (time reserva) jogou a semifinal",
     1999: "\"officially 1999 edition\" (RSSSF); a final foi em 29/01/2000",
     2006: "a RSSSF não tem as semifinais",
     2011: "3 jogos só com o vencedor (\"bt\"/\"lt\" na RSSSF)",
-    2016: "a final de 16/12 foi abandonada no 1º tempo (1-0) pelo mau tempo e repetida em 21/12",
+    2016: "a final de 17/12 (16/12 na RSSSF) foi abandonada no 1º tempo (1-0) pelo mau tempo e repetida em 21/12",
     2018: "o Titikaveka passou às semifinais como melhor perdedor das quartas",
     2025: "a Wikipédia em inglês (\"2025 Cook Islands Cup\") dá outra 1ª fase (Puaikura 1-0 Titikaveka, Avatiu 1-2 "
           "Matavera) e o Puaikura na semifinal; vale a RSSSF",
@@ -71,7 +92,7 @@ def clube(nome: str, ano: int) -> str:
 
 
 def resolver(j: L.Jogo) -> None:
-    c = CORRIGE.get((j.ano, j.nome_m, j.res, j.nome_v), {})
+    c = CORRIGE.get((j.pagina, j.linha)) or CORRIGE.get((j.ano, j.nome_m, j.res, j.nome_v), {})
     j.mandante, j.visitante = clube(j.nome_m, j.ano), clube(j.nome_v, j.ano)
     nota = j.nota.replace("[", " ").replace("]", " ").strip()
     aet = bool(re.search(r"\baet\b", nota))
@@ -91,8 +112,11 @@ def resolver(j: L.Jogo) -> None:
         j.obs.append("empate sem placar conhecido (a RSSSF diz só que foi empate)")
     if c:
         resto = ""
-        if "especial" in c:
-            j.especial = c["especial"]
+        for k in ("especial", "gm", "gv", "data", "gols_texto"):
+            if k in c:
+                setattr(j, k, c[k])
+        if "gm" in c:   # o placar da outra fonte no lugar do "bt"/"lt"
+            j.vencedor = None
         j.obs = [c["obs"]]
     elif resto:
         assert resto in TRADUZ, (j.ano, j.nome_m, j.nome_v, resto)

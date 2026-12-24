@@ -323,9 +323,8 @@ def main() -> None:
                      3 if GR in ordem else "", rsssf_oce.formato_incompleto(formato), camp, vice, "", "RSSSF", obs, ""])
         co_l.append([ano, len(jogos), "", conf, div, gols, 0, f"sem resultado na RSSSF: {len(sem)} jogos" if sem else ""])
         resumo.append((ano, len(jogos), gols, camp, vice or "-", formato))
-    # 2020: artilheiros da Divisão A ("Topscorers: 5 Kelesoma (Nanumaga) and Nathan (Funafuti)")
-    for jog, ilha in (("Kelesoma", "Nanumaga"), ("Nathan", "Funafuti")):
-        ar_l.append([2020, jog, clube(ilha), 5, "RSSSF (tuvalu2020)"])
+    # 2020: a linha "Topscorers: 5 Kelesoma (Nanumaga) and Nathan (Funafuti)" é fonte única e não bate com os autores dos
+    # jogos da mesma página (Kelesoma 6): fica fora (D-75; revisão de 23/12/2026, TUVC-001); os autores ficam no gols_texto
     _csv("edicoes.csv", ["temporada", "ano_inicio", "ano_fim", "nome_oficial", "num_clubes", "pontos_vitoria", "formato",
                          "campeao", "vice", "co_campeao", "fontes", "observacao", "oficial"], ed_l)
     _csv("fases.csv", ["temporada", "ordem", "fase", "tipo", "num_grupos", "formato_serie", "criterio"], fa_l)

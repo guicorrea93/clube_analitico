@@ -82,15 +82,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Número de clubes:**
 
-- 1965 a 1968:  clubes
+- 1965 a 1968: sem a informação (só o campeão ou só a final)
 - 1969: 7 clubes
 - 1970 a 1971: 8 clubes
-- 1985 a 2001/02:  clubes
+- 1985 a 2001/02: sem a informação (só o campeão ou só a final)
 - 2002/03: 12 clubes
-- 2003/04 a 2004/05:  clubes
+- 2003/04 a 2004/05: sem a informação (só o campeão ou só a final)
 - 2005/06 a 2007/08: 12 clubes
 - 2008/09 a 2009/10: 10 clubes
-- 2011/12:  clubes
+- 2011/12: sem a informação (só o campeão ou só a final)
 - 2012/13: 8 clubes
 - 2013/14 a 2015/16: 9 clubes
 - 2016/17 a 2017/18: 8 clubes
@@ -105,9 +105,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Pontos por vitória:**
 
-- 1965 a 1968: 
+- 1965 a 1968: não se aplica (mata-mata ou sem tabela)
 - 1969 a 1971: 3
-- 1985 a 2004/05: 
+- 1985 a 2004/05: não se aplica (mata-mata ou sem tabela)
 - 2005/06 a 2006/07: 4
 - 2007/08: 3
 - 2008/09 a 2025/26: 4

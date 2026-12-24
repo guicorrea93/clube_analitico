@@ -47,7 +47,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2010s | 4 | 17 | 94% | 0% | 0% | 47% | 6% | 0% | 0% | 0.0 |
+| 2010s | 4 | 17 | 100% | 0% | 0% | 53% | 12% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
 
@@ -56,11 +56,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Número de clubes:**
 
 - 2010: 15 clubes
-- 2012 a 2014:  clubes
+- 2012 a 2014: sem a informação (só o campeão ou só a final)
 
 **Pontos por vitória:**
 
-- 2010 a 2014: 
+- 2010 a 2014: não se aplica (mata-mata ou sem tabela)
 
 **Nome oficial:**
 
@@ -116,10 +116,25 @@ Registradas em `coleta/asa-copa/explicacoes.py`; cada uma também aparece no rel
 
 ### Identidade dos clubes
 
-Regras em `coleta/asa-copa/clubes_asa.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
+Regras em `coleta/asa-1/clubes_asa.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
 
 ```
+Identidade dos clubes da Samoa Americana (asa-1): todos de Tutuila (a ilha principal); cada grafia da RSSSF vira um
+clube, com a vila (cidade) e a ilha (região).
 
+Decisões aprovadas pelo Guilherme em 15/12/2026, depois de pesquisa a fundo (RSSSF, Wikipédia, ogol):
+- times B (e "2") são clubes separados: Pago Youth B, Lion Heart B, Atu'u Broncos B, Vaiala Tongan B, Tafuna Jets B
+  ("Tafuna Jets 2" em 2007, "Tafuna Jets B" em 2010); o time A fica com o nome do clube ("Pago Youth A" = Pago Youth);
+- "Konica" ganha o país entre parênteses ("Konica (Samoa Americana)", o Konica FC campeão de 2007), porque há um Konica
+  em Samoa (sam-1); o Konica Machine (campeão de 1999; "Konica" em 2000 e 2005, "Konika Machine" em 1996/97) e o Konica
+  Airbase (2007) são outros clubes, como na lista de campeões da RSSSF (que conta Konica FC e Konica Machine FC à parte);
+- "PanSa" = PanSa Soccer Club = PanSa SC = Pansa Men's = PanSa East; "Pago Youth" = Pago Youth A = Pago Pago Youth
+  (2004/05); "Fagatogo" (2008) = Fagatogo Blue; "Fagasa Youth" = Fagasa CCCAS Youth; o Tupulaga Fagasa (2024, novo na
+  liga pela RSSSF) é outro clube; "Utulei" (2002) = Utulei Youth; "Kiwi Soccers" (Faga'alu) não é o Kiwi de Samoa;
+- o "Pago Boys" do ogol de 2013 é o Pago Youth B da RSSSF (mesmos jogos); o Pago Boys de 1996/97 é anterior ao Pago Youth
+  (fundado em 2002) e fica como outro clube.
+
+Uso: clube(nome, ano) -> nome de exibição (ou None).
 ```
 
 ## 8. O que não deu para coletar

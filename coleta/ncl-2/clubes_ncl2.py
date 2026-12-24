@@ -5,7 +5,7 @@ Ordem: ANTES (regras que vêm antes da copa, por grafia e ano), depois a copa, d
 (23/12/2026), sem fonte que ligue os clubes:
 - "AS Wet" e "AS Wetr" da PH Sud até 2010 = "AS Wet" (a separação da ncl-copa: zona Sul x Lifou; a RSSSF de 2007/08
   escreve "AS Wet [aka AS Wetr]" e a de 2009-2010 "AS Wetr"); de 2013 em diante o AS Wetr é o de Lifou (Super Ligue até
-  2023, PH Sud em 2026). Ponto para a revisão: o AS Wet da copa e da PH pode ser o próprio AS Wetr;
+  2023, PH Sud em 2026). Pela D-171 (23/12/2026), um clube só: "AS Wetr", da Grande Terre;
 - "AS Auteuil" de 2007/08 (um jogo) = FC Auteuil (o mesmo time no mesmo grupo; a tabela só tem o FC Auteuil); o AS
   Auteuil até 2005/06 e o FC Auteuil de 2007/08 em diante ficam separados, como na ncl-1;
 - "FC Thuahaïck" (2008/09-2010) separado do "SC Thuahaïck" da copa (2004-2005): nenhuma fonte liga os dois;
@@ -60,7 +60,7 @@ CLUBES = {**clubes_copa.CLUBES, **EXTRA}
 
 # (regex sobre chave(nome limpo), nome, ano inicial, ano final); vêm antes da copa
 ANTES: list[tuple[str, str, int, int]] = [
-    (r"^(as )?wetr?$", "AS Wet", 1900, 2012),
+    (r"^(as )?wetr?$", "AS Wetr", 1900, 2012),   # D-171: o AS Wet é o AS Wetr, da Grande Terre
     (r"^(as |fc )?auteuil$", "FC Auteuil", 2007, 2100),
     (r"^(fc )?thuahaick$", "FC Thuahaïck", 2008, 2100),
     (r"^fregate nakety$", "Frégate Nakéty", 1900, 2100),

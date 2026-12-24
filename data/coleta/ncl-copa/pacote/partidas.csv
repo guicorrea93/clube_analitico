@@ -33,10 +33,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1982-0001,1982,Final,,,,,USL Gélima,JS Baco,1,1,3,0,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
 1983-0001,1983,Final,,,,,AS Païta,Croix Bleue,2,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
 1984-0001,1984,Final,,,,,JS Baco,AS Kunié,2,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
-1985-0001,1985,Final,,,1985-11-03,,CA Saint-Louis,AS Kunié,3,1,,,,Stade PLGC,Nouméa,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1985-0001,1985,Final,,,1985-11-03,,CA Saint-Louis,AS Kunié,3,1,,,,Stade PLGC,Nouméa,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,data: RSSSF newcal85
 1986-0001,1986,Final,,,,,CA Saint-Louis,AS 6e km,3,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
 1987-0001,1987,Final,,,,,JS Baco,AS Kunié,2,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
-1988-0001,1988,Final,,,1988-10-16,,Wé-Luécilla,CA Saint-Louis,1,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
+1988-0001,1988,Final,,,1988-10-16,,Wé-Luécilla,CA Saint-Louis,1,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,data: RSSSF newcal88
 1989-0001,1989,Final,,,,,AS Frégate,JS Baco,3,2,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
 1990-0001,1990,Final,,,,,CA Saint-Louis,Entente Gélima,1,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
 1991-0001,1991,Final,,,,,JS Baco,AS Magenta,3,1,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
@@ -94,7 +94,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0015,2001,Final,,,2001-10-13,,AS Magenta,AS Mont-Dore,4,3,,,,,,,RSSSF,rsssf:newcal01:717,,
 2002-0001,2002,Dezesseis-avos de final,,,,,AS Lössi,ASLN Kouaoua,,,,,vit_v,,,,RSSSF,rsssf:newcal02:349,,adiado; data desconhecida (RSSSF); vitória do ASLN Kouaoua sem placar conhecido (a RSSSF diz só quem venceu)
 2002-0002,2002,Dezesseis-avos de final,,,,,CS Traput,USC Nouméa,,,,,vit_v,,,,RSSSF,rsssf:newcal02:350,,adiado; data desconhecida (RSSSF); vitória do USC Nouméa sem placar conhecido (a RSSSF diz só quem venceu)
-2002-0003,2002,Dezesseis-avos de final,,,2002-06-21,,AS Mont-Dore,AS Wet,2,0,,,,,,,RSSSF,rsssf:newcal02:335,,
+2002-0003,2002,Dezesseis-avos de final,,,2002-06-21,,AS Mont-Dore,AS Wetr,2,0,,,,,,,RSSSF,rsssf:newcal02:335,,
 2002-0004,2002,Dezesseis-avos de final,,,2002-06-21,,AS Magenta,CA Saint-Louis,2,1,,,,,,,RSSSF,rsssf:newcal02:336,,
 2002-0005,2002,Dezesseis-avos de final,,,2002-06-22,,AO Népoui,JS Ouvéa,1,2,,,,,,,RSSSF,rsssf:newcal02:338,,
 2002-0006,2002,Dezesseis-avos de final,,,2002-06-22,,ACB Poya,Stade Koniambo,5,5,1,3,,,,,RSSSF,rsssf:newcal02:339,,depois da prorrogação
@@ -184,7 +184,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0006,2004/05,Dezesseis-avos de final,,,,,JS Baco,US Gélima,5,2,,,,,,,RSSSF,rsssf:newcal05:352,,
 2005-0007,2004/05,Dezesseis-avos de final,,,,,AS Auteuil,RC Poindimié,2,1,,,,,,,RSSSF,rsssf:newcal05:353,,
 2005-0008,2004/05,Dezesseis-avos de final,,,,,AS Magenta,SC Thuahaïck,11,1,,,,,,,RSSSF,rsssf:newcal05:354,,
-2005-0009,2004/05,Dezesseis-avos de final,,,,,Gaïtcha FC,AS Wet,4,1,,,,,,,RSSSF,rsssf:newcal05:355,,
+2005-0009,2004/05,Dezesseis-avos de final,,,,,Gaïtcha FC,AS Wetr,4,1,,,,,,,RSSSF,rsssf:newcal05:355,,
 2005-0010,2004/05,Dezesseis-avos de final,,,2005-04-02,,RS Koumac,SC Ponérihouen,3,5,,,,,,,RSSSF,rsssf:newcal05:358,,
 2005-0011,2004/05,Dezesseis-avos de final,,,2005-04-02,,AS Mont-Dore,Thio Sport,2,2,4,2,,,,,RSSSF,rsssf:newcal05:359,,depois da prorrogação
 2005-0012,2004/05,Dezesseis-avos de final,,,2005-04-02,,AS Témala-Ouélisse,AS Kunié,1,2,,,,,,,RSSSF,rsssf:newcal05:360,,depois da prorrogação
@@ -250,7 +250,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0014,2007/08,Semifinal,,,2008-04-12,,AS Magenta,AS Lössi,1,2,,,,,,,RSSSF,rsssf:newcal08:544,,
 2008-0015,2007/08,Final,,,2008-05-03,,AS Mont-Dore,AS Lössi,3,0,,,,Stade Numa-Daly,Nouméa,3500,RSSSF,rsssf:newcal08:547,"Ramon Djamali 1, Marius Mapou 34, Dominique Sawa 77",
 2009-0001,2008/09,Oitavas de final,,,2009-02-12,,AS Tiga Sport,AS Mont-Dore,2,10,,,,,,,RSSSF,rsssf:newcal09:611,,
-2009-0002,2008/09,Oitavas de final,,,2009-02-14,,AS Wetr,Gaïtcha FC,0,5,,,,,,,RSSSF,rsssf:newcal09:613,,
+2009-0002,2008/09,Oitavas de final,,,2009-02-14,,ES Wetr,Gaïtcha FC,0,5,,,,,,,RSSSF,rsssf:newcal09:613,,
 2009-0003,2008/09,Oitavas de final,,,2009-02-14,,AS Magenta,AS Lössi,3,1,,,,,,,RSSSF,rsssf:newcal09:614,,
 2009-0004,2008/09,Oitavas de final,,,2009-02-14,,AS Kunié,JS Maré,3,1,,,,,,,RSSSF,rsssf:newcal09:615,,
 2009-0005,2008/09,Oitavas de final,,,2009-02-14,,AS Mouli,AS Poum,3,1,,,,,,,RSSSF,rsssf:newcal09:616,,
@@ -265,7 +265,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0014,2008/09,Semifinal,,,2009-05-23,,Thio Sport,AS Magenta,0,2,,,,,,,RSSSF,rsssf:newcal09:630,"Fabrice Wacapo 42, 63",
 2009-0015,2008/09,Semifinal,,,2009-05-23,,AS Mouli,AS Mont-Dore,3,4,,,,,,,RSSSF,rsssf:newcal09:632,"Johan Gnavit 44, Gwenaël Poulawa 52, Marcel Mindia 90; Rémy Matao 15og, 90+2og, Georges Wadrenges 58, Ramon Djamali 87",
 2009-0016,2008/09,Final,,,2009-05-30,,AS Magenta,AS Mont-Dore,3,3,2,4,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal09:637,"Marius Bako 35, Pierre Wajoka 74, Philippe Kokone 120; Francis Watrone 65, Georges Wadrengess 90+1, 99pen",depois da prorrogação
-2010-0001,2010,Final,,,,,AS Magenta,Gaïtcha FC,2,1,,,,,,,RSSSF,rsssf:newcal2010:353,,
+2010-0001,2010,Final,,,2010-08-14,,AS Magenta,Gaïtcha FC,2,1,,,,,,,RSSSF,rsssf:newcal2010:353,,"data de Les Nouvelles Calédoniennes (12/08/2010: ""En s'imposant samedi""; 16/08: ""Samedi, Pierre Wajoka a remporté sa huitième Coupe"")"
 2011-0001,2011,Oitavas de final,,,2011-06-15,,AS Kunié,AS Magenta,1,3,,,,,,,RSSSF,rsssf:newcal2011:268,,
 2011-0002,2011,Oitavas de final,,,2011-06-18,,Hienghène Sport,ASC Boulouparis,9,0,,,,,,,RSSSF,rsssf:newcal2011:270,,
 2011-0003,2011,Oitavas de final,,,2011-06-18,,AS Goa,AS Lössi,2,5,,,,,,,RSSSF,rsssf:newcal2011:271,,
@@ -281,7 +281,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0013,2011,Semifinal,,,2011-07-16,,Thio Sport,Gaïtcha FC,,,,,vit_v,,,,RSSSF,rsssf:newcal2011:285,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu)
 2011-0014,2011,Semifinal,,,2011-07-16,,AS Lössi,AS Magenta,,,,,vit_v,,,,RSSSF,rsssf:newcal2011:286,,vitória do AS Magenta sem placar conhecido (a RSSSF diz só quem venceu)
 2011-0015,2011,Final,,,2011-07-30,,Gaïtcha FC,AS Magenta,2,0,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal2011:289,"Wajoka 1, Hmuzo 36",
-2012-0001,2012,Oitavas de final,,,2012-07-14,,AS Wet,AS Qanono,0,1,,,,,,,RSSSF,rsssf:newcal2012:287,,
+2012-0001,2012,Oitavas de final,,,2012-07-14,,AS Wetr,AS Qanono,0,1,,,,,,,RSSSF,rsssf:newcal2012:287,,
 2012-0002,2012,Oitavas de final,,,2012-07-14,,FC Bélep,AS Kunié,2,0,,,,,,,RSSSF,rsssf:newcal2012:288,,
 2012-0003,2012,Oitavas de final,,,2012-07-14,,JS Baco,AS Tiga Sport,,,,,vit_m,,,,RSSSF,rsssf:newcal2012:289,,vitória do JS Baco sem placar conhecido (a RSSSF diz só quem venceu)
 2012-0004,2012,Oitavas de final,,,2012-07-14,,AS Grand Nord,Gaïtcha FC,,,,,vit_v,,,,RSSSF,rsssf:newcal2012:290,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu)

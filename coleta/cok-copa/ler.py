@@ -16,7 +16,7 @@ MESES = {m: k for k, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov
 
 # ano da lista -> (página, [(linha inicial, linha final)] inclusive)
 TRECHOS: dict[int, tuple[str, list[tuple[int, int]]]] = {
-    1984: ("cook84", [(33, 34)]), 1998: ("cook99", [(51, 56)]), 1999: ("cook00", [(20, 21)]), 2002: ("cook03", [(69, 70)]),
+    1998: ("cook99", [(51, 56)]), 1999: ("cook00", [(20, 21)]), 2002: ("cook03", [(69, 70)]),
     2003: ("cook04", [(28, 29)]), 2006: ("cook06a", [(82, 90)]), 2007: ("cook07", [(58, 59)]), 2009: ("cook09", [(89, 90)]),
     2010: ("cook2010", [(154, 166)]), 2011: ("cook2011", [(148, 160)]), 2012: ("cook2012", [(155, 160)]),
     2013: ("cook2013", [(162, 173)]), 2014: ("cook2014", [(166, 171)]), 2015: ("cook2015", [(163, 174)]),

@@ -6,7 +6,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 - **Edições:** 82, de 1938 a 2026; 19 sem jogos.
 - **Jogos:** 612 (561 com placar); **gols:** 2522; **gols com autor:** 0 (0%); **cartões:** 0.
-- **Clubes:** 71; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 70; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 81 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
 - **No banco:** sim; **último commit do pacote:** 66d93b53.
 - **Observação da competição:** A copa nacional do Taiti e da Polinésia Francesa, da federação (FTF), desde 1938: "Coupe de Tahiti" nos anos 1960 e 1970, "Coupe de Polynésie", "Coupe Tahiti Nui" de 2010 a 2019 e "Coupe de Polynésie" de novo desde 2019/20. O campeão vai à Copa da França. Não houve em 1993; 2020 parou nas quartas (covid). Até 1998 quase só o campeão e a final.
@@ -58,7 +58,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 29 | 93% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 4 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 9 | 6 | 17% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 11 | 237 | 71% | 0% | 0% | 5% | 1% | 0% | 0% | 0.0 |
+| 2000s | 11 | 237 | 70% | 0% | 0% | 5% | 1% | 0% | 0% | 0.0 |
 | 2010s | 10 | 143 | 97% | 0% | 0% | 55% | 4% | 0% | 0% | 0.0 |
 | 2020s | 6 | 144 | 100% | 0% | 0% | 84% | 1% | 0% | 0% | 0.0 |
 
@@ -68,9 +68,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Número de clubes:**
 
-- 1938 a 1968:  clubes
+- 1938 a 1968: sem a informação (só o campeão ou só a final)
 - 1969/70 a 1970: 25 clubes
-- 1971 a 1998:  clubes
+- 1971 a 1998: sem a informação (só o campeão ou só a final)
 - 1999: 2 clubes
 - 2000: 9 clubes
 - 2001: 10 clubes
@@ -100,7 +100,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Pontos por vitória:**
 
-- 1938 a 2026: 
+- 1938 a 2026: não se aplica (mata-mata ou sem tabela)
 
 **Nome oficial:**
 
@@ -143,7 +143,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2013: mata-mata, a partir de: fase preliminar
 - 2014: jogos incompletos: mata-mata, a partir de: fase preliminar - 1ª fase
 - 2015: jogos incompletos: mata-mata, a partir de: quartas de final
-- 2015/16 a 2026: mata-mata, a partir de: 1ª fase
+- 2015/16 a 2017/18: mata-mata, a partir de: 1ª fase
+- 2018/19: mata-mata, a partir de: oitavas de final
+- 2019/20 a 2026: mata-mata, a partir de: 1ª fase
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -165,14 +167,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2014: Fase preliminar - 1ª fase (mata_mata, jogo_unico); Fase preliminar - 2ª fase (mata_mata, jogo_unico); Fase preliminar - quartas de final (mata_mata, jogo_unico); Fase preliminar - semifinal (mata_mata, jogo_unico); Fase preliminar - final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2015: Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2015/16: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 2016/17: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 2017/18: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 2018/19: 1ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 2019/20: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico)
-- 2021: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2016/17: 1ª fase (mata_mata, jogo_unico); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2017/18: 1ª fase (mata_mata, jogo_unico); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2018/19: Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2019/20: 1ª fase (mata_mata, jogo_unico); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico)
+- 2021: 1ª fase (mata_mata, jogo_unico); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2022: 1ª fase (mata_mata, jogo_unico); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 2023: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 2024: 1ª fase (mata_mata, jogo_unico); 2ª fase (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2023: 1ª fase (mata_mata, jogo_unico); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2024: 1ª fase (mata_mata, jogo_unico); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2025: 1ª fase (mata_mata, jogo_unico); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2026: 1ª fase (mata_mata, jogo_unico); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 
@@ -187,7 +189,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1966: a final foi em dezembro de 1965 (RSSSF)
 - 1968: a final também aparece como 4-1 (RSSSF)
 - 1969/70: a edição 1969/70 (final em 08/02/1970); jogos de desempate repetidos depois de empate
-- 2000: a RSSSF tem só parte dos jogos e dois "Tiaré" diferentes nos 16-avos (um do Taiti, outro de Mooréa): os dois jogos com "Tiaré" ficam de fora
+- 2000: a RSSSF tem só parte dos jogos e dois "Tiaré" diferentes nos 16-avos (um do Taiti, outro de Mooréa): os dois jogos com "Tiaré" ficam de fora; a RSSSF põe o AS Pirae perdendo nas oitavas ("Central Sport (Div 1) 2-1 AS Pirae") e jogando a semifinal e a final, que ganhou (contradição da página; TAHC-002)
 - 2001: a RSSSF põe o Pirae perdendo nas oitavas (2-1 para o Juventus) e jogando a semifinal ("apparently Pirae progressed after all?!"); a Wikipédia em francês dá a final 2-1 (a RSSSF, 2-2 e 6-5 nos pênaltis); a RSSSF chama esta copa de "Coupe de Tahiti 2001" na página do ano e de Coupe de Polynésie na lista
 - 2002: de 2001 a 2006 houve também uma "Coupe de Tahiti" de outubro a dezembro (fica de fora)
 - 2003: de 2001 a 2006 houve também uma "Coupe de Tahiti" de outubro a dezembro (fica de fora)

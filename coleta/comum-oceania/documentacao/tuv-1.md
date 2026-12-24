@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 183 (170 com placar); **gols:** 811; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 13; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 35 edições; **tabelas publicadas guardadas para conferência:** 75 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 66d93b53.
+- **No banco:** ainda não; **último commit do pacote:** 4fb09f4e.
 - **Observação da competição:** 1ª divisão de Tuvalu (não filiado à OFC nem à FIFA): o torneio de liga de 1980 a 1990 e a A-Division desde 2001, jogada em Funafuti por clubes que representam as ilhas (Nauti = Funafuti, Tofaga = Vaitupu...). Uma edição por título da lista da RSSSF; jogos completos em 2011-2014, 2020 e 2023.
 
 ## 2. Edições, fontes e regras
@@ -61,29 +61,29 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Número de clubes:**
 
-- 1980 a 2004:  clubes
+- 1980 a 2004: sem a informação (só o campeão ou só a final)
 - 2005: 8 clubes
-- 2006 a 2010:  clubes
+- 2006 a 2010: sem a informação (só o campeão ou só a final)
 - 2011: 7 clubes
 - 2012: 8 clubes
 - 2013: 6 clubes
 - 2014: 8 clubes
-- 2015 a 2018:  clubes
+- 2015 a 2018: sem a informação (só o campeão ou só a final)
 - 2019: 9 clubes
 - 2020 a 2021: 8 clubes
-- 2022:  clubes
+- 2022: sem a informação (só o campeão ou só a final)
 - 2023: 6 clubes
 - 2026: 7 clubes
 
 **Pontos por vitória:**
 
-- 1980 a 2004: 
+- 1980 a 2004: não se aplica (mata-mata ou sem tabela)
 - 2005: 3
-- 2006 a 2010: 
+- 2006 a 2010: não se aplica (mata-mata ou sem tabela)
 - 2011 a 2014: 3
-- 2015 a 2018: 
+- 2015 a 2018: não se aplica (mata-mata ou sem tabela)
 - 2019 a 2021: 3
-- 2022: 
+- 2022: não se aplica (mata-mata ou sem tabela)
 - 2023 a 2026: 3
 
 **Nome oficial:**
@@ -195,10 +195,10 @@ Registradas em `coleta/tuv-1/explicacoes.py`; cada uma também aparece no relat�
 
 ### Identidade dos clubes
 
-Regras em `coleta/tuv-1/clubes_tuv.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
+Regras no próprio `coleta/tuv-1/importar.py` (sem arquivo de clubes à parte; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
 
 ```
-
+(sem docstring)
 ```
 
 ## 8. O que não deu para coletar

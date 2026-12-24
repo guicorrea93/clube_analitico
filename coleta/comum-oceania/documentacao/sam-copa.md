@@ -58,18 +58,18 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Número de clubes:**
 
-- 1997 a 1998:  clubes
+- 1997 a 1998: sem a informação (só o campeão ou só a final)
 - 1999: 9 clubes
-- 2002:  clubes
+- 2002: sem a informação (só o campeão ou só a final)
 - 2005: 18 clubes
 - 2009/10: 12 clubes
-- 2010/11 a 2014:  clubes
+- 2010/11 a 2014: sem a informação (só o campeão ou só a final)
 
 **Pontos por vitória:**
 
-- 1997 a 2005: 
+- 1997 a 2005: não se aplica (mata-mata ou sem tabela)
 - 2009/10: 3
-- 2010/11 a 2014: 
+- 2010/11 a 2014: não se aplica (mata-mata ou sem tabela)
 
 **Nome oficial:**
 
@@ -149,10 +149,26 @@ Registradas em `coleta/sam-copa/explicacoes.py`; cada uma também aparece no rel
 
 ### Identidade dos clubes
 
-Regras em `coleta/sam-copa/clubes_sam.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
+Regras em `coleta/sam-1/clubes_sam.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
 
 ```
+Identidade dos clubes de Samoa (sam-1): todos de Upolu; cada grafia da RSSSF vira um clube, com a vila (cidade) e a ilha
+(região).
 
+Decisões aprovadas pelo Guilherme em 02/12/2026, depois de pesquisa a fundo (RSSSF, Wikipédia, ogol):
+- "Kiwi" = Kiwi SC = Vailima Kiwi FC (Malifa; um código só no ogol);
+- "Sogi" = Gold Star (Sogi) = Goldstar Sogi FC = Sogi SC;
+- "Lepea" = Strickland Brothers (Lepea) = Strickland Brothers Lepea = Lepea SC/FC; e o Tuanaimoto Breeze, campeão de 2005,
+  é o Lepea com outro nome (Wikipédia e nota da RSSSF de 2004: "Lepea apparently renamed Tuanaimato Breeze");
+- "Lupe ole Soaga" (Lupe o le Soaga, Lupe Ole Soaga; Magiagi); "Moaula United" (Moaula, Mouala, Moaula FC); "Moata'a"
+  (Moataa); "Fa'atoia United" (Faatoia, Faiatoia); "Vaivase-Tai" (Vaivasetai, Vaivase FC; o Vaivase-Uta é outro clube);
+  "Vaitele-Uta" (BSL Vaitele Uta); "Lotopa" (Lotopa Rams em 2026); "Togafuafua" (Saints, SC, FC); "Sinamoga" (OSM
+  Sinamoga); "One Way Wind" (Moamoa Roosters por alguns meses em 2016; sem ligação com o Moamoa de 1999-2008);
+- "Titavi" (2000: o combinado de elite, como clube) e "Samoa U-20" (a seleção sub-20, na liga de 2000);
+- homônimos de outros países já no banco: "Central United (Samoa)" (AST Central United; o Central United é da Nova
+  Zelândia) e "Cruz Azul (Samoa)" (o Cruz Azul é do México); cidade desconhecida nos dois.
+
+Uso: clube(nome, ano) -> nome de exibição (ou None).
 ```
 
 ## 8. O que não deu para coletar

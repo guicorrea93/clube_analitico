@@ -58,6 +58,9 @@ CORRIGE: dict[tuple, dict] = {
                                                    "jogado de novo em 27/02"},
     (2013, "Manu Ura", "4-3", "Temanava"): {"obs": "jogo repetido (o de 19/02 foi anulado)"},
 }
+# a fase de 8 confrontos logo antes das quartas é sempre "Oitavas de final" (a FTF: "1/8 FINALE"; antes "2ª fase" ou "1ª
+# fase" em alguns anos; revisão de 23/12/2026, TAHC-006)
+OITAVAS_DE = ("1ª fase", "2ª fase")
 TRADUZ = {"no extra time": "sem prorrogação", "replay": ""}
 WIKI_NOMES = {"AS Venus": "AS Vénus", "AS Temanava": "Temanava", "CAICT": "C.A.I.C.T.", "Tiare": "Tiare Tahiti",
               "Tiare H.": "Tiare Hinano", "Tiare H": "Tiare Hinano", "Teva": "Teva FC"}
@@ -67,7 +70,8 @@ OBS = {
     1968: "a final também aparece como 4-1 (RSSSF)",
     1969: "a edição 1969/70 (final em 08/02/1970); jogos de desempate repetidos depois de empate",
     2000: "a RSSSF tem só parte dos jogos e dois \"Tiaré\" diferentes nos 16-avos (um do Taiti, outro de Mooréa): os dois "
-          "jogos com \"Tiaré\" ficam de fora",
+          "jogos com \"Tiaré\" ficam de fora; a RSSSF põe o AS Pirae perdendo nas oitavas (\"Central Sport (Div 1) 2-1 AS "
+          "Pirae\") e jogando a semifinal e a final, que ganhou (contradição da página; TAHC-002)",
     2001: "a RSSSF põe o Pirae perdendo nas oitavas (2-1 para o Juventus) e jogando a semifinal (\"apparently Pirae "
           "progressed after all?!\"); a Wikipédia em francês dá a final 2-1 (a RSSSF, 2-2 e 6-5 nos pênaltis); a RSSSF "
           "chama esta copa de \"Coupe de Tahiti 2001\" na página do ano e de Coupe de Polynésie na lista",
@@ -222,8 +226,9 @@ def conferir_ftf(ano: int, jogos: list[L.Jogo], difs: list[str]) -> int:
             if not j.data:
                 j.data = d
                 j.obs.append("data da FTF")
-            elif j.data != d:
-                difs.append(f"{ano}, {j.fase}: {j.mandante} x {j.visitante}: data RSSSF {j.data}, FTF {d}")
+            elif j.data != d:   # vale a data da FTF, a organizadora (revisão de 23/12/2026, TAHC-005)
+                j.obs.append(f"data da FTF; a RSSSF dá {j.data[8:10]}/{j.data[5:7]}")
+                j.data = d
             if not j.estadio and x["estadio"]:   # "Pater" -> "Stade Pater", como a RSSSF escreve
                 e = re.sub(r"\b(De|Du|La)\b", lambda m: m[0].lower(), x["estadio"])
                 j.estadio = e if re.match(r"(Stade|Parc|Ctf)\b", e) else f"Stade {e}"
@@ -257,6 +262,16 @@ def main() -> None:
         else:
             jogos, sem_res, fonte = finais_da_lista(ano, lista[ano]), [], "RSSSF (lista de campeões)"
         sem_res_todos += sem_res
+        for j in jogos:   # a nota do cabeçalho com intervalo de datas (TAHC-001)
+            if getattr(j, "nota_data", "") and not j.data:
+                j.obs.append(j.nota_data)
+        ordem_fases = list(dict.fromkeys(j.fase for j in jogos))
+        for f, prox in zip(ordem_fases, ordem_fases[1:]):
+            if f in OITAVAS_DE and prox == "Quartas de final" and len({frozenset((j.mandante, j.visitante)) for j in jogos
+                                                                         if j.fase == f}) == 8:
+                for j in jogos:
+                    if j.fase == f:
+                        j.fase = "Oitavas de final"
         ordem_fases = list(dict.fromkeys(j.fase for j in jogos))
         ida_volta = set()
         for f in ordem_fases:

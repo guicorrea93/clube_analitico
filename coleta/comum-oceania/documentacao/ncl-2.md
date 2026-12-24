@@ -6,7 +6,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 - **Edições:** 21, de 2002 a 2026; 2 sem jogos.
 - **Jogos:** 1288 (1171 com placar); **gols:** 6499; **gols com autor:** 0 (0%); **cartões:** 0.
-- **Clubes:** 108; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 107; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 0 edições; **tabelas publicadas guardadas para conferência:** 267 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 66d93b53.
 - **Observação da competição:** 2º nível da Nova Caledônia, abaixo da Division d'Honneur / Super Ligue: a Promotion d'Honneur, sempre regional e em paralelo (PH Nord e PH Sud da Grande Terre, ou a PH Grande Terre única em 2013-2015; desde 2012 o Championnat des Îles entre os campeões das PH de Lifou, Maré e Ouvéa), que aqui são os grupos de uma edição por temporada, de 2002 a 2026 (sem 2011, 2012, 2021, 2024 e 2025), com a barragem com a Super Ligue quando houve. Sem campeão (não há decisão entre os grupos): o 1º de cada um está na tabela do grupo. Jogos e tabelas da RSSSF; muitas edições com parte dos jogos ou só os promovidos. Pontuação de 4 pontos por vitória, 2 por empate e 1 por derrota.
@@ -218,7 +218,7 @@ Ordem: ANTES (regras que vêm antes da copa, por grafia e ano), depois a copa, d
 (23/12/2026), sem fonte que ligue os clubes:
 - "AS Wet" e "AS Wetr" da PH Sud até 2010 = "AS Wet" (a separação da ncl-copa: zona Sul x Lifou; a RSSSF de 2007/08
   escreve "AS Wet [aka AS Wetr]" e a de 2009-2010 "AS Wetr"); de 2013 em diante o AS Wetr é o de Lifou (Super Ligue até
-  2023, PH Sud em 2026). Ponto para a revisão: o AS Wet da copa e da PH pode ser o próprio AS Wetr;
+  2023, PH Sud em 2026). Pela D-171 (23/12/2026), um clube só: "AS Wetr", da Grande Terre;
 - "AS Auteuil" de 2007/08 (um jogo) = FC Auteuil (o mesmo time no mesmo grupo; a tabela só tem o FC Auteuil); o AS
   Auteuil até 2005/06 e o FC Auteuil de 2007/08 em diante ficam separados, como na ncl-1;
 - "FC Thuahaïck" (2008/09-2010) separado do "SC Thuahaïck" da copa (2004-2005): nenhuma fonte liga os dois;

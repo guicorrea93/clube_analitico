@@ -53,6 +53,9 @@ CORRIGE: dict[tuple, dict] = {
     (2026, "Trio Sport", "abd", "ASC Boulouparis"): {"especial": "abd", "obs": "abandonado no intervalo com 0-1; jogado de "
                                                                                "novo em 22/07"},
     (2026, "Trio Sport", "1-2", "ASC Boulouparis"): {"obs": "jogo repetido (o de 18/07 foi abandonado no intervalo)"},
+    # NCLC-003: a final de 2010 no sábado 14/08 (Les Nouvelles Calédoniennes, 12 e 16/08/2010)
+    ("newcal2010", 353): {"data": "2010-08-14", "obs": "data de Les Nouvelles Calédoniennes (12/08/2010: \"En s'imposant "
+                                                      "samedi\"; 16/08: \"Samedi, Pierre Wajoka a remporté sa huitième Coupe\")"},
 }
 TRADUZ = {"also reported 0-4": "também publicado como 0-4", "also reported 9-2": "também publicado como 9-2",
           "forfeit Espadons": "W.O.: o Espadons de Bélep não compareceu"}
@@ -68,8 +71,8 @@ OBS = {
     1955: None,
     1956: "o vice é a seleção da ilha de Ouvéa (\"Ouvéa (island selection)\" na RSSSF; \"JS Ouvéa\" na Wikipédia em francês)",
     1964: OBS_1964,
-    1991: "o campeão aparece como \"AS Magenta Le Nickel\", fusão temporária do AS Magenta e do AS Le Nickel (a RSSSF conta "
-          "o título para o Magenta)",
+    1991: "o vice aparece como \"AS Magenta Le Nickel\", fusão temporária do AS Magenta e do AS Le Nickel (contado como AS "
+          "Magenta)",
     2004: "a RSSSF dá os resultados dos 16-avos como \"unofficial\" em parte (a zona norte)",
     2010: "a RSSSF só tem a final (\"1/8 Finals not known\", e também as quartas e as semifinais)",
     2011: "6 jogos das quartas e semifinais só com o vencedor (\"bt\"/\"lt\" na RSSSF)",
@@ -82,7 +85,7 @@ def temporada(ano: int) -> str:
 
 
 def resolver(j: L.Jogo) -> None:
-    c = CORRIGE.get((j.ano, j.nome_m, j.res, j.nome_v), {})
+    c = CORRIGE.get((j.pagina, j.linha)) or CORRIGE.get((j.ano, j.nome_m, j.res, j.nome_v), {})
     j.mandante, j.visitante = C.clube(j.nome_m, j.ano), C.clube(j.nome_v, j.ano)
     assert j.mandante and j.visitante, (j.ano, j.nome_m, j.nome_v)
     nota = j.nota
@@ -112,7 +115,7 @@ def resolver(j: L.Jogo) -> None:
             resto = ""
     if c:
         resto = ""
-        for k in ("especial", "gm", "gv"):
+        for k in ("especial", "gm", "gv", "data"):
             if k in c:
                 setattr(j, k, c[k])
         if c.get("vencedor"):
@@ -144,6 +147,7 @@ def finais_da_lista(ano: int, f: list[dict]) -> list[L.Jogo]:
         j = L.Jogo(ano, "newcalcuphist", 0, FI, None, x["m"], x["v"], f"{x['gm']}-{x['gv']}", f"[{x['nota']}]" if x["nota"] else "")
         if ano in LISTA_EXTRA and k == 0:
             j.data, j.estadio, j.cidade = LISTA_EXTRA[ano]
+            j.obs.append(f"data: RSSSF newcal{ano % 100:02d}")   # a data não é da lista de finais (NCLC-006)
         j.nota = j.nota.replace("[?]", "")
         resolver(j)
         if len(f) > 1:

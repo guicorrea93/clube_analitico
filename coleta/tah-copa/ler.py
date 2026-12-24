@@ -118,6 +118,7 @@ def ler(ano: int) -> tuple[list[Jogo], list[str]]:
     jogos: list[Jogo] = []
     sem_res: list[str] = []
     fase, md, ano_exp, local = "", None, None, ("", "")
+    nota_data = ""   # "data entre 9 e 11/04 (RSSSF)": o cabeçalho com intervalo (revisão de 23/12/2026, TAHC-001)
     ult: Jogo | None = None
     pre = PREFIXO.get(ano)
     for ini, fim in trechos:
@@ -138,8 +139,13 @@ def ler(ano: int) -> tuple[list[Jogo], list[str]]:
             if m:
                 md, ano_exp = (MESES[m[1]], int(m[2])), (int(m[3]) if m[3] else None)
                 local = _local(m[4])
+                nota_data = ""
                 continue
             if nt or re.match(r"^(First|Second) Legs?", s):
+                mi = re.search(r"\[(" + "|".join(MESES) + r")[a-z]*\.? (\d{1,2})\s*-\s*(\d{1,2})\]", s)
+                if mi:
+                    md, ano_exp = None, None
+                    nota_data = f"data entre {int(mi[2])} e {int(mi[3])}/{MESES[mi[1]]:02d} (RSSSF: \"{mi[0][1:-1]}\")"
                 continue
             if s.startswith("["):
                 if re.match(r"^\[(dates?\b|tba\b|(" + "|".join(MESES) + r")\b)", s):   # data que não serve ("[Mar ?]", "[Feb 15,16]")
@@ -153,7 +159,9 @@ def ler(ano: int) -> tuple[list[Jogo], list[str]]:
                         s = ls[k - 1].strip()
                         txt += " " + s
                         k += 1
-                    ult.gols_texto = (ult.gols_texto + " " + txt.rstrip("] ")).strip()
+                    txt = "; ".join(", ".join(x.strip() for x in lado.split(",") if x.strip() not in ("?", ""))
+                                   for lado in txt.rstrip("] ").split(";"))   # "?" = autor desconhecido (TAHC-007)
+                    ult.gols_texto = (ult.gols_texto + " " + txt).strip()
                 continue
             s2 = _NIVEL.sub("", s)
             cont = None
@@ -173,6 +181,8 @@ def ler(ano: int) -> tuple[list[Jogo], list[str]]:
                 continue
             ult = Jogo(ano, pagina, n, fase, md, ano_exp, mj["a"].strip(), b, r, (mj["n"] or "").strip(),
                        estadio=local[0], cidade=local[1])
+            if nota_data and md is None:
+                ult.nota_data = nota_data
             jogos.append(ult)
     _anos(jogos, ANO_FINAL.get(ano, ano))
     return jogos, sem_res

@@ -83,18 +83,18 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Pontos por vitória:**
 
-- 1979 a 1983: 
+- 1979 a 1983: não se aplica (mata-mata ou sem tabela)
 - 1984 a 1985: 2
-- 1997 a 1998: 
+- 1997 a 1998: não se aplica (mata-mata ou sem tabela)
 - 1999 a 2000: 2
 - 2001: 3
 - 2002: 2
 - 2003 a 2005: 3
-- 2006: 
+- 2006: não se aplica (mata-mata ou sem tabela)
 - 2007 a 2010/11: 3
-- 2011/12: 
+- 2011/12: não se aplica (mata-mata ou sem tabela)
 - 2012/13: 3
-- 2013/14: 
+- 2013/14: não se aplica (mata-mata ou sem tabela)
 - 2014/15 a 2026: 3
 
 **Nome oficial:**

@@ -349,7 +349,7 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    rodada da RSSSF em 1.630 jogos das ligas regionais de 2000-2005 (`coleta/nzl-2/datas_rsssf.py`: só o de mesmo mando e
    placar); quem subiu para a NSL em 1977-1982 e 1987-1990. Leitor comum: "[?]" = data desconhecida. Carga OK (nzl-2,
    nzl-copa, nzl-1). Recado no fim de `docs/coleta/pedidos-oceania.md` ("Revisão de 23/12, parte 3").
-45. **Correções da revisão de 23/12, parte 4 de 6: kir-1, asa-1, tga-1 e tuv-1 (ordem do Guilherme, 23/12).** asa-1:
+45. **Correções da revisão de 23/12, parte 4 de 6: kir-1, asa-1, tga-1 e tuv-1 (ordem do Guilherme, 23/12).** No GitHub (4fb09f4e). asa-1:
    temporadas com a barra ("1996/97", "1999/2000", "2004/05"; `edicoes.LISTA` liga ao ano da lista de campeões), 1999/2000
    com dois campeões (D-167), 2025 com os 110 jogos da plataforma da federação (Comet). tga-1: 1971/72 com três campeões
    (D-168; `co_campeao` "Veitongo / Ngele'ia"), 2023 com os 36 jogos da plataforma. kir-1: "(!)" depois do placar, o jogo
@@ -357,6 +357,14 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    de 2025 à parte (D-175), "Final Table:" não é a final, nome com número nas tabelas, notas da RSSSF. tuv-1: artilheiro de
    2019 (D-75) e "defaulted". Leitor comum novo: `plataforma_comet.py` (páginas em `data/coleta/<slug>/plataforma/`). Carga
    OK nas quatro. Recado no fim de `docs/coleta/pedidos-oceania.md` ("Revisão de 23/12, parte 4").
+46. **Correções da revisão de 23/12, parte 5 de 6: as copas (ordem do Guilherme, 23/12; feito em 24/12).** D-169 (cok-copa
+   1984 só com o campeão), D-170 (tga-copa 2020: o Nukuhetulu nos pênaltis), D-171 (AS Wet = AS Wetr, da Grande Terre, na
+   ncl-copa, ncl-1 e ncl-2; o ES Wetr de Lifou à parte). O CORRIGE da cok-copa, tga-copa e ncl-copa aceita também a chave
+   (página, linha) e os campos data, placar e autores. Cook Islands News (2011, 2013, 2016, 2017, 2024), Les Nouvelles
+   Calédoniennes (2010), Samoa News (2013, 2014); tah-copa: intervalo de datas, a data da FTF, "Oitavas de final", ASPT = AS
+   PTT; tuv-copa sem o artilheiro de 2020 (D-75); documentar.py: a ficha das copas. Abertos: TGAC-002 (tongafootball.to
+   fora do ar) e FIJC-002 (pede imprensa). Carga OK nas 9. Recado no fim de `docs/coleta/pedidos-oceania.md` ("Revisão de
+   23/12, parte 5").
 
 ### Decisões do Guilherme (23/11)
 

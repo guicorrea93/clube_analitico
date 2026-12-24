@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 433 (427 com placar); **gols:** 2079; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 53; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 17 edições; **tabelas publicadas guardadas para conferência:** 155 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 66d93b53.
+- **No banco:** ainda não; **último commit do pacote:** 4fb09f4e.
 - **Observação da competição:** O campeonato nacional de Kiribati (Te Runga, desde 1984): torneio entre as seleções das ilhas e dos conselhos de Tarawa, com grupos e mata-mata, parte dos Jogos Nacionais. Uma edição por título da lista da RSSSF (17). Em 2025 jogado por clubes.
 
 ## 2. Edições, fontes e regras
@@ -60,9 +60,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Número de clubes:**
 
 - 1984: 2 clubes
-- 1987 a 2002:  clubes
+- 1987 a 2002: sem a informação (só o campeão ou só a final)
 - 2004 a 2006: 23 clubes
-- 2009:  clubes
+- 2009: sem a informação (só o campeão ou só a final)
 - 2010: 22 clubes
 - 2013: 19 clubes
 - 2017: 20 clubes
@@ -71,9 +71,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Pontos por vitória:**
 
-- 1984 a 2002: 
+- 1984 a 2002: não se aplica (mata-mata ou sem tabela)
 - 2004 a 2006: 3
-- 2009: 
+- 2009: não se aplica (mata-mata ou sem tabela)
 - 2010 a 2025: 3
 
 **Nome oficial:**
@@ -170,10 +170,10 @@ Registradas em `coleta/kir-1/explicacoes.py`; cada uma também aparece no relat�
 
 ### Identidade dos clubes
 
-Regras em `coleta/kir-1/clubes_kir.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
+Regras no próprio `coleta/kir-1/importar.py` (sem arquivo de clubes à parte; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
 
 ```
-
+(sem docstring)
 ```
 
 ## 8. O que não deu para coletar

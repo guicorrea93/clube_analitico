@@ -139,13 +139,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0014,2002/03,Promotion d'Honneur,PH Nord,17,2003-04-06,,Stade Koniambo,US Gélima,2,3,,,,,,,RSSSF,rsssf:newcal03:490,,
 2002-03-0015,2002/03,Promotion d'Honneur,PH Sud,7,2003-01-25,,US Païta 2000,JS Ny,,,,,n/p,,,,RSSSF,rsssf:newcal03:573,,"não jogado; RSSSF: [postponed matches, rescheduled]"
 2002-03-0016,2002/03,Promotion d'Honneur,PH Sud,7,2003-01-25,,ESN,CA Saint-Louis,2,2,,,,,,,RSSSF,rsssf:newcal03:574,,
-2002-03-0017,2002/03,Promotion d'Honneur,PH Sud,11,,,AS Wet,CMO La Foa,2,2,,,,,,,RSSSF,rsssf:newcal03:577,,
+2002-03-0017,2002/03,Promotion d'Honneur,PH Sud,11,,,AS Wetr,CMO La Foa,2,2,,,,,,,RSSSF,rsssf:newcal03:577,,
 2002-03-0018,2002/03,Promotion d'Honneur,PH Sud,11,,,Gaïtcha FC,CA Saint-Louis,0,3,,,,,,,RSSSF,rsssf:newcal03:578,,
 2002-03-0019,2002/03,Promotion d'Honneur,PH Sud,11,,,AS Païta,ESN,1,2,,,,,,,RSSSF,rsssf:newcal03:579,,
 2002-03-0020,2002/03,Promotion d'Honneur,PH Sud,11,,,Thio Sport,US Païta 2000,4,0,,,,,,,RSSSF,rsssf:newcal03:580,,
 2002-03-0021,2002/03,Promotion d'Honneur,PH Sud,11,,,JS Ny,AS Lössi,2,0,,,,,,,RSSSF,rsssf:newcal03:581,,
 2002-03-0022,2002/03,Promotion d'Honneur,PH Sud,13,2003-02-08,,Gaïtcha FC,JS Ny,,,,,vit_m,,,,RSSSF,rsssf:newcal03:584,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [4-0?]
-2002-03-0023,2002/03,Promotion d'Honneur,PH Sud,13,2003-02-08,,AS Wet,US Païta 2000,,,,,vit_m,,,,RSSSF,rsssf:newcal03:585,,vitória do AS Wet sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [1-0?]
+2002-03-0023,2002/03,Promotion d'Honneur,PH Sud,13,2003-02-08,,AS Wetr,US Païta 2000,,,,,vit_m,,,,RSSSF,rsssf:newcal03:585,,vitória do AS Wetr sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [1-0?]
 2002-03-0024,2002/03,Promotion d'Honneur,PH Sud,13,2003-02-08,,AS Païta,AS Lössi,1,4,,,,,,,RSSSF,rsssf:newcal03:586,,
 2002-03-0025,2002/03,Promotion d'Honneur,PH Sud,13,2003-02-08,,CMO La Foa,CA Saint-Louis,,,,,vit_v,,,,RSSSF,rsssf:newcal03:587,,vitória do CA Saint-Louis sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [1-5?; 0-4?]
 2002-03-0026,2002/03,Promotion d'Honneur,PH Sud,13,2003-02-08,,Thio Sport,ESN,3,0,,,,,,,RSSSF,rsssf:newcal03:588,,
@@ -153,41 +153,41 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0028,2002/03,Promotion d'Honneur,PH Sud,9,2003-02-12,,AS Lössi,US Païta 2000,3,0,,,,,,,RSSSF,rsssf:newcal03:593,,RSSSF: [played in Mar]; data aproximada (RSSSF)
 2002-03-0029,2002/03,Promotion d'Honneur,PH Sud,9,2003-02-12,,CA Saint-Louis,JS Ny,,,,,vit_v,,,,RSSSF,rsssf:newcal03:594,,vitória do JS Ny sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [1-4?; 0-3?; 2-5?]; data aproximada (RSSSF)
 2002-03-0030,2002/03,Promotion d'Honneur,PH Sud,9,2003-02-12,,Thio Sport,AS Païta,0,0,,,,,,,RSSSF,rsssf:newcal03:595,,data aproximada (RSSSF)
-2002-03-0031,2002/03,Promotion d'Honneur,PH Sud,9,2003-02-12,,Gaïtcha FC,AS Wet,,,,,vit_m,,,,RSSSF,rsssf:newcal03:596,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [5-0?]; data aproximada (RSSSF)
+2002-03-0031,2002/03,Promotion d'Honneur,PH Sud,9,2003-02-12,,Gaïtcha FC,AS Wetr,,,,,vit_m,,,,RSSSF,rsssf:newcal03:596,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [5-0?]; data aproximada (RSSSF)
 2002-03-0032,2002/03,Promotion d'Honneur,PH Sud,7,,,US Païta 2000,JS Ny,,,,,vit_v,,,,RSSSF,rsssf:newcal03:600,,"vitória do JS Ny sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [0-10?, 2-12?]; data desconhecida (RSSSF: ""Feb?"")"
 2002-03-0033,2002/03,Promotion d'Honneur,PH Sud,12,2003-02-15,,AS Lössi,Gaïtcha FC,1,2,,,,,,,RSSSF,rsssf:newcal03:604,,
 2002-03-0034,2002/03,Promotion d'Honneur,PH Sud,12,2003-02-15,,US Païta 2000,CMO La Foa,1,5,,,,,,,RSSSF,rsssf:newcal03:605,,
 2002-03-0035,2002/03,Promotion d'Honneur,PH Sud,12,2003-02-15,,JS Ny,Thio Sport,4,3,,,,,,,RSSSF,rsssf:newcal03:606,,
-2002-03-0036,2002/03,Promotion d'Honneur,PH Sud,12,2003-02-16,,ESN,AS Wet,1,1,,,,,,,RSSSF,rsssf:newcal03:608,,
+2002-03-0036,2002/03,Promotion d'Honneur,PH Sud,12,2003-02-16,,ESN,AS Wetr,1,1,,,,,,,RSSSF,rsssf:newcal03:608,,
 2002-03-0037,2002/03,Promotion d'Honneur,PH Sud,12,2003-02-16,,CA Saint-Louis,AS Païta,5,2,,,,,,,RSSSF,rsssf:newcal03:609,,
 2002-03-0038,2002/03,Promotion d'Honneur,PH Sud,14,2003-02-22,,AS Lössi,Thio Sport,2,2,,,,,,,RSSSF,rsssf:newcal03:613,,
-2002-03-0039,2002/03,Promotion d'Honneur,PH Sud,14,2003-02-22,,CA Saint-Louis,AS Wet,5,4,,,,,,,RSSSF,rsssf:newcal03:614,,
+2002-03-0039,2002/03,Promotion d'Honneur,PH Sud,14,2003-02-22,,CA Saint-Louis,AS Wetr,5,4,,,,,,,RSSSF,rsssf:newcal03:614,,
 2002-03-0040,2002/03,Promotion d'Honneur,PH Sud,14,2003-02-22,,CMO La Foa,Gaïtcha FC,3,7,,,,,,,RSSSF,rsssf:newcal03:615,,
 2002-03-0041,2002/03,Promotion d'Honneur,PH Sud,14,2003-02-22,,JS Ny,AS Païta,13,3,,,,,,,RSSSF,rsssf:newcal03:616,,
 2002-03-0042,2002/03,Promotion d'Honneur,PH Sud,14,2003-02-23,,US Païta 2000,ESN,0,1,,,,,,,RSSSF,rsssf:newcal03:618,,
 2002-03-0043,2002/03,Promotion d'Honneur,PH Sud,14,2003-02-23,,CA Saint-Louis,AS Lössi,3,1,,,,,,,RSSSF,rsssf:newcal03:621,,
-2002-03-0044,2002/03,Promotion d'Honneur,PH Sud,15,2003-03-08,,AS Wet,JS Ny,4,4,,,,,,,RSSSF,rsssf:newcal03:625,,
+2002-03-0044,2002/03,Promotion d'Honneur,PH Sud,15,2003-03-08,,AS Wetr,JS Ny,4,4,,,,,,,RSSSF,rsssf:newcal03:625,,
 2002-03-0045,2002/03,Promotion d'Honneur,PH Sud,15,2003-03-08,,ESN,AS Lössi,3,0,,,,,,,RSSSF,rsssf:newcal03:626,,
 2002-03-0046,2002/03,Promotion d'Honneur,PH Sud,15,2003-03-08,,US Païta 2000,CA Saint-Louis,4,2,,,,,,,RSSSF,rsssf:newcal03:627,,
 2002-03-0047,2002/03,Promotion d'Honneur,PH Sud,15,2003-03-08,,Thio Sport,CMO La Foa,1,1,,,,,,,RSSSF,rsssf:newcal03:628,,
 2002-03-0048,2002/03,Promotion d'Honneur,PH Sud,15,2003-04-05,,AS Païta,Gaïtcha FC,1,8,,,,,,,RSSSF,rsssf:newcal03:630,,
 2002-03-0049,2002/03,Promotion d'Honneur,PH Sud,16,2003-03-29,,CA Saint-Louis,ESN,3,0,,,,,,,RSSSF,rsssf:newcal03:633,,
 2002-03-0050,2002/03,Promotion d'Honneur,PH Sud,16,2003-03-29,,Gaïtcha FC,Thio Sport,3,3,,,,,,,RSSSF,rsssf:newcal03:634,,
-2002-03-0051,2002/03,Promotion d'Honneur,PH Sud,16,2003-03-29,,AS Wet,AS Païta,2,1,,,,,,,RSSSF,rsssf:newcal03:635,,
+2002-03-0051,2002/03,Promotion d'Honneur,PH Sud,16,2003-03-29,,AS Wetr,AS Païta,2,1,,,,,,,RSSSF,rsssf:newcal03:635,,
 2002-03-0052,2002/03,Promotion d'Honneur,PH Sud,16,2003-03-29,,CMO La Foa,AS Lössi,1,2,,,,,,,RSSSF,rsssf:newcal03:636,,
 2002-03-0053,2002/03,Promotion d'Honneur,PH Sud,16,2003-03-29,,JS Ny,US Païta 2000,6,2,,,,,,,RSSSF,rsssf:newcal03:637,,
 2002-03-0054,2002/03,Promotion d'Honneur,PH Sud,17,2003-04-05,,AS Lössi,CA Saint-Louis,2,6,,,,,,,RSSSF,rsssf:newcal03:641,,
 2002-03-0055,2002/03,Promotion d'Honneur,PH Sud,17,2003-04-05,,ESN,JS Ny,6,3,,,,,,,RSSSF,rsssf:newcal03:642,,
 2003-04-0001,2003/04,Promotion d'Honneur,PH Sud,1,2003-10-18,,CMO La Foa,ASC Boulouparis,2,3,,,,,,,RSSSF,rsssf:newcal04:462,,
 2003-04-0002,2003/04,Promotion d'Honneur,PH Sud,1,2003-10-18,,AS Lössi,ESN,4,5,,,,,,,RSSSF,rsssf:newcal04:463,,
-2003-04-0003,2003/04,Promotion d'Honneur,PH Sud,1,2003-10-18,,AS Wet,JS Ouvéa,2,2,,,,,,,RSSSF,rsssf:newcal04:464,,
+2003-04-0003,2003/04,Promotion d'Honneur,PH Sud,1,2003-10-18,,AS Wetr,JS Ouvéa,2,2,,,,,,,RSSSF,rsssf:newcal04:464,,
 2003-04-0004,2003/04,Promotion d'Honneur,PH Sud,1,2003-10-18,,CA Saint-Louis,Thio Sport,2,2,,,,,,,RSSSF,rsssf:newcal04:465,,
 2003-04-0005,2003/04,Promotion d'Honneur,PH Sud,2,,,CS Traput,CA Saint-Louis,1,1,,,,,,,RSSSF,rsssf:newcal04:469,,
-2003-04-0006,2003/04,Promotion d'Honneur,PH Sud,2,,,AS Wet,AS Lössi,5,1,,,,,,,RSSSF,rsssf:newcal04:470,,
+2003-04-0006,2003/04,Promotion d'Honneur,PH Sud,2,,,AS Wetr,AS Lössi,5,1,,,,,,,RSSSF,rsssf:newcal04:470,,
 2003-04-0007,2003/04,Promotion d'Honneur,PH Sud,5,,,Thio Sport,ASC Boulouparis,3,1,,,,,,,RSSSF,rsssf:newcal04:473,,RSSSF: [1st loss Boulouparis]
 2003-04-0008,2003/04,Promotion d'Honneur,PH Sud,6,,,AS Lössi,CA Saint-Louis,3,2,,,,,,,RSSSF,rsssf:newcal04:476,,
 2003-04-0009,2003/04,Promotion d'Honneur,PH Sud,7,,,AS Lössi,ASC Boulouparis,6,1,,,,,,,RSSSF,rsssf:newcal04:479,,
-2003-04-0010,2003/04,Promotion d'Honneur,PH Sud,7,,,AS Wet,Thio Sport,2,2,,,,,,,RSSSF,rsssf:newcal04:480,,
+2003-04-0010,2003/04,Promotion d'Honneur,PH Sud,7,,,AS Wetr,Thio Sport,2,2,,,,,,,RSSSF,rsssf:newcal04:480,,
 2003-04-0011,2003/04,Promotion d'Honneur,PH Sud,7,,,JS Ouvéa,CS Traput,2,2,,,,,,,RSSSF,rsssf:newcal04:481,,
 2003-04-0012,2003/04,Promotion d'Honneur,PH Sud,7,,,CA Saint-Louis,JS Maré,3,0,,,,,,,RSSSF,rsssf:newcal04:482,,
 2003-04-0013,2003/04,Promotion d'Honneur,PH Sud,7,,,CMO La Foa,ESN,3,2,,,,,,,RSSSF,rsssf:newcal04:483,,RSSSF: [probably 2-3 or awarded to ESN]
@@ -198,29 +198,29 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0018,2003/04,Promotion d'Honneur,PH Sud,9,2004-01-17,,Thio Sport,ESN,8,0,,,,,,,RSSSF,rsssf:newcal04:495,,
 2003-04-0019,2003/04,Promotion d'Honneur,PH Sud,9,2004-01-17,,AS Lössi,JS Maré,4,4,,,,,,,RSSSF,rsssf:newcal04:496,,
 2003-04-0020,2003/04,Promotion d'Honneur,PH Sud,9,2004-01-17,,CA Saint-Louis,JS Ouvéa,3,0,,,,,,,RSSSF,rsssf:newcal04:497,,
-2003-04-0021,2003/04,Promotion d'Honneur,PH Sud,9,2004-01-17,,CMO La Foa,AS Wet,1,1,,,,,,,RSSSF,rsssf:newcal04:498,,RSSSF: [first points La Foa after 8 losses?!]
+2003-04-0021,2003/04,Promotion d'Honneur,PH Sud,9,2004-01-17,,CMO La Foa,AS Wetr,1,1,,,,,,,RSSSF,rsssf:newcal04:498,,RSSSF: [first points La Foa after 8 losses?!]
 2003-04-0022,2003/04,Promotion d'Honneur,PH Sud,10,2004-01-24,,ASC Boulouparis,CMO La Foa,,,,,vit_m,,,,RSSSF,rsssf:newcal04:503,,vitória do ASC Boulouparis sem placar conhecido (a RSSSF diz só quem venceu)
 2003-04-0023,2003/04,Promotion d'Honneur,PH Sud,10,2004-01-24,,ESN,AS Lössi,1,3,,,,,,,RSSSF,rsssf:newcal04:504,,
-2003-04-0024,2003/04,Promotion d'Honneur,PH Sud,10,2004-01-24,,JS Ouvéa,AS Wet,1,4,,,,,,,RSSSF,rsssf:newcal04:505,,
+2003-04-0024,2003/04,Promotion d'Honneur,PH Sud,10,2004-01-24,,JS Ouvéa,AS Wetr,1,4,,,,,,,RSSSF,rsssf:newcal04:505,,
 2003-04-0025,2003/04,Promotion d'Honneur,PH Sud,10,2004-01-24,,Thio Sport,CA Saint-Louis,,,,,wo,,,,RSSSF,rsssf:newcal04:506,,"W.O.: vitória do CA Saint-Louis sem placar; RSSSF: [forfait Thio, forgot licenses]"
 2003-04-0026,2003/04,Promotion d'Honneur,PH Sud,10,2004-01-24,,CS Traput,JS Maré,4,0,,,,,,,RSSSF,rsssf:newcal04:507,,
 2003-04-0027,2003/04,Promotion d'Honneur,PH Sud,11,2004-01-31,,ESN,ASC Boulouparis,0,0,,,,,,,RSSSF,rsssf:newcal04:510,,
 2003-04-0028,2003/04,Promotion d'Honneur,PH Sud,11,2004-01-31,,CA Saint-Louis,CS Traput,2,2,,,,,,,RSSSF,rsssf:newcal04:511,,
-2003-04-0029,2003/04,Promotion d'Honneur,PH Sud,11,2004-01-31,,AS Lössi,AS Wet,2,2,,,,,,,RSSSF,rsssf:newcal04:512,,
+2003-04-0029,2003/04,Promotion d'Honneur,PH Sud,11,2004-01-31,,AS Lössi,AS Wetr,2,2,,,,,,,RSSSF,rsssf:newcal04:512,,
 2003-04-0030,2003/04,Promotion d'Honneur,PH Sud,11,2004-01-31,,Thio Sport,JS Maré,7,2,,,,,,,RSSSF,rsssf:newcal04:513,,
 2003-04-0031,2003/04,Promotion d'Honneur,PH Sud,12,2004-02-21,,CA Saint-Louis,ESN,,,,,vit_m,,,,RSSSF,rsssf:newcal04:532,,vitória do CA Saint-Louis sem placar conhecido (a RSSSF diz só quem venceu)
-2003-04-0032,2003/04,Promotion d'Honneur,PH Sud,12,2004-02-21,,ASC Boulouparis,AS Wet,,,,,vit_m,,,,RSSSF,rsssf:newcal04:533,,vitória do ASC Boulouparis sem placar conhecido (a RSSSF diz só quem venceu)
+2003-04-0032,2003/04,Promotion d'Honneur,PH Sud,12,2004-02-21,,ASC Boulouparis,AS Wetr,,,,,vit_m,,,,RSSSF,rsssf:newcal04:533,,vitória do ASC Boulouparis sem placar conhecido (a RSSSF diz só quem venceu)
 2003-04-0033,2003/04,Promotion d'Honneur,PH Sud,13,,,JS Maré,ASC Boulouparis,2,6,,,,,,,RSSSF,rsssf:newcal04:536,,
 2003-04-0034,2003/04,Promotion d'Honneur,PH Sud,13,,,ESN,CS Traput,1,4,,,,,,,RSSSF,rsssf:newcal04:537,,
 2003-04-0035,2003/04,Promotion d'Honneur,PH Sud,13,,,Thio Sport,JS Ouvéa,1,3,,,,,,,RSSSF,rsssf:newcal04:539,,
-2003-04-0036,2003/04,Promotion d'Honneur,PH Sud,13,2004-03-13,,CA Saint-Louis,AS Wet,15,0,,,,,,,RSSSF,rsssf:newcal04:541,,
+2003-04-0036,2003/04,Promotion d'Honneur,PH Sud,13,2004-03-13,,CA Saint-Louis,AS Wetr,15,0,,,,,,,RSSSF,rsssf:newcal04:541,,
 2003-04-0037,2003/04,Promotion d'Honneur,PH Sud,13,2004-03-13,,CMO La Foa,JS Ouvéa,5,3,,,,,,,RSSSF,rsssf:newcal04:544,,
 2003-04-0038,2003/04,Promotion d'Honneur,PH Sud,14,2004-04-03,,ASC Boulouparis,Thio Sport,2,5,,,,,,,RSSSF,rsssf:newcal04:548,,
 2003-04-0039,2003/04,Promotion d'Honneur,PH Sud,14,2004-04-03,,CA Saint-Louis,CMO La Foa,3,2,,,,,,,RSSSF,rsssf:newcal04:549,,
 2003-04-0040,2003/04,Promotion d'Honneur,PH Sud,14,2004-04-03,,JS Ouvéa,AS Lössi,5,3,,,,,,,RSSSF,rsssf:newcal04:550,,
 2003-04-0041,2003/04,Promotion d'Honneur,PH Sud,14,2004-04-03,,JS Maré,ESN,7,1,,,,,,,RSSSF,rsssf:newcal04:551,,
-2003-04-0042,2003/04,Promotion d'Honneur,PH Sud,14,2004-05-08,,CS Traput,AS Wet,0,1,,,,,,,RSSSF,rsssf:newcal04:553,,
-2003-04-0043,2003/04,Promotion d'Honneur,PH Sud,15,2004-04-10,,AS Wet,ESN,7,0,,,,,,,RSSSF,rsssf:newcal04:556,,
+2003-04-0042,2003/04,Promotion d'Honneur,PH Sud,14,2004-05-08,,CS Traput,AS Wetr,0,1,,,,,,,RSSSF,rsssf:newcal04:553,,
+2003-04-0043,2003/04,Promotion d'Honneur,PH Sud,15,2004-04-10,,AS Wetr,ESN,7,0,,,,,,,RSSSF,rsssf:newcal04:556,,
 2003-04-0044,2003/04,Promotion d'Honneur,PH Sud,15,2004-04-10,,JS Ouvéa,ASC Boulouparis,2,6,,,,,,,RSSSF,rsssf:newcal04:557,,
 2003-04-0045,2003/04,Promotion d'Honneur,PH Sud,15,2004-04-10,,CA Saint-Louis,AS Lössi,,,,,wo,,,,RSSSF,rsssf:newcal04:558,,W.O.: vitória do CA Saint-Louis sem placar; RSSSF: [Lössi forfeited]
 2003-04-0046,2003/04,Promotion d'Honneur,PH Sud,15,2004-04-10,,CMO La Foa,JS Maré,8,4,,,,,,,RSSSF,rsssf:newcal04:559,,
@@ -228,16 +228,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0048,2003/04,Promotion d'Honneur,PH Sud,16,2004-04-24,,CS Traput,JS Ouvéa,6,3,,,,,,,RSSSF,rsssf:newcal04:564,,
 2003-04-0049,2003/04,Promotion d'Honneur,PH Sud,16,2004-04-24,,ESN,CMO La Foa,3,3,,,,,,,RSSSF,rsssf:newcal04:565,,
 2003-04-0050,2003/04,Promotion d'Honneur,PH Sud,16,2004-04-24,,ASC Boulouparis,AS Lössi,3,0,,,,,,,RSSSF,rsssf:newcal04:566,,
-2003-04-0051,2003/04,Promotion d'Honneur,PH Sud,16,2004-04-24,,Thio Sport,AS Wet,8,2,,,,,,,RSSSF,rsssf:newcal04:567,,
+2003-04-0051,2003/04,Promotion d'Honneur,PH Sud,16,2004-04-24,,Thio Sport,AS Wetr,8,2,,,,,,,RSSSF,rsssf:newcal04:567,,
 2003-04-0052,2003/04,Promotion d'Honneur,PH Sud,16,2004-04-25,,CA Saint-Louis,JS Maré,6,2,,,,,,,RSSSF,rsssf:newcal04:569,,
 2003-04-0053,2003/04,Promotion d'Honneur,PH Sud,17,2004-05-01,,ESN,JS Ouvéa,3,7,,,,,,,RSSSF,rsssf:newcal04:573,,
 2003-04-0054,2003/04,Promotion d'Honneur,PH Sud,17,2004-05-01,,CA Saint-Louis,ASC Boulouparis,3,0,,,,,,,RSSSF,rsssf:newcal04:574,,
 2003-04-0055,2003/04,Promotion d'Honneur,PH Sud,17,2004-05-01,,CMO La Foa,Thio Sport,1,8,,,,,,,RSSSF,rsssf:newcal04:575,,
-2003-04-0056,2003/04,Promotion d'Honneur,PH Sud,17,2004-05-02,,AS Wet,JS Maré,1,3,,,,,,,RSSSF,rsssf:newcal04:577,,
+2003-04-0056,2003/04,Promotion d'Honneur,PH Sud,17,2004-05-02,,AS Wetr,JS Maré,1,3,,,,,,,RSSSF,rsssf:newcal04:577,,
 2003-04-0057,2003/04,Promotion d'Honneur,PH Sud,17,2004-05-02,,AS Lössi,CS Traput,2,2,,,,,,,RSSSF,rsssf:newcal04:578,,
 2003-04-0058,2003/04,Promotion d'Honneur,PH Sud,18,,,CA Saint-Louis,JS Ouvéa,4,3,,,,,,,RSSSF,rsssf:newcal04:581,,
 2003-04-0059,2003/04,Promotion d'Honneur,PH Sud,18,,,CS Traput,ASC Boulouparis,0,0,,,,,,,RSSSF,rsssf:newcal04:582,,
-2003-04-0060,2003/04,Promotion d'Honneur,PH Sud,18,,,AS Wet,CMO La Foa,2,3,,,,,,,RSSSF,rsssf:newcal04:583,,
+2003-04-0060,2003/04,Promotion d'Honneur,PH Sud,18,,,AS Wetr,CMO La Foa,2,3,,,,,,,RSSSF,rsssf:newcal04:583,,
 2003-04-0061,2003/04,Promotion d'Honneur,PH Sud,18,,,JS Maré,AS Lössi,1,6,,,,,,,RSSSF,rsssf:newcal04:584,,
 2003-04-0062,2003/04,Promotion d'Honneur,PH Sud,18,,,Thio Sport,ESN,9,0,,,,,,,RSSSF,rsssf:newcal04:585,,
 2003-04-0063,2003/04,Promotion d'Honneur,PH Nord,1,,,AS Méhoué,FC Koh,0,5,,,,,,,RSSSF,rsssf:newcal04:604,,
@@ -289,7 +289,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0109,2003/04,Promotion d'Honneur,PH Nord,18,,,RS Koumac,FC Koh,1,1,,,,,,,RSSSF,rsssf:newcal04:721,,
 2003-04-0110,2003/04,Promotion d'Honneur,PH Nord,18,,,JS Amoa,AS Méhoué,7,2,,,,,,,RSSSF,rsssf:newcal04:722,,
 2003-04-0111,2003/04,Promotion d'Honneur,PH Nord,18,,,Stade Koniambo,AO Népoui,4,3,,,,,,,RSSSF,rsssf:newcal04:723,,
-2004-05-0001,2004/05,Promotion d'Honneur,PH Sud,1,2004-08-28,,ASC Boulouparis,AS Wet,0,2,,,,,,,RSSSF,rsssf:newcal05:409,,
+2004-05-0001,2004/05,Promotion d'Honneur,PH Sud,1,2004-08-28,,ASC Boulouparis,AS Wetr,0,2,,,,,,,RSSSF,rsssf:newcal05:409,,
 2004-05-0002,2004/05,Promotion d'Honneur,PH Sud,1,2004-08-28,,CS Traput,JS Maré,0,4,,,,,,,RSSSF,rsssf:newcal05:410,,
 2004-05-0003,2004/05,Promotion d'Honneur,PH Sud,1,2004-08-28,,UF Païta,Thio Sport,0,3,,,awd,,,,RSSSF,rsssf:newcal05:411,,"W.O. / decisão fora de campo: placar dado 0-3; RSSSF: [awarded 0-3, forfait Païta]"
 2004-05-0004,2004/05,Promotion d'Honneur,PH Sud,1,2004-08-28,,ESN,Olympique Nouméa,1,6,,,,,,,RSSSF,rsssf:newcal05:412,,
@@ -297,20 +297,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0006,2004/05,Promotion d'Honneur,PH Sud,2,2004-09-04,,JS Maré,AS Kunié,1,2,,,,,,,RSSSF,rsssf:newcal05:416,,
 2004-05-0007,2004/05,Promotion d'Honneur,PH Sud,2,2004-09-04,,AS Lössi,ASC Boulouparis,3,3,,,,,,,RSSSF,rsssf:newcal05:417,,
 2004-05-0008,2004/05,Promotion d'Honneur,PH Sud,2,2004-09-04,,Olympique Nouméa,UF Païta,,,,,vit_m,,,,RSSSF,rsssf:newcal05:418,,vitória do Olympique Nouméa sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [by 2 goals]
-2004-05-0009,2004/05,Promotion d'Honneur,PH Sud,2,2004-09-04,,AS Wet,CS Traput,,,,,vit_m,,,,RSSSF,rsssf:newcal05:419,,vitória do AS Wet sem placar conhecido (a RSSSF diz só quem venceu)
+2004-05-0009,2004/05,Promotion d'Honneur,PH Sud,2,2004-09-04,,AS Wetr,CS Traput,,,,,vit_m,,,,RSSSF,rsssf:newcal05:419,,vitória do AS Wetr sem placar conhecido (a RSSSF diz só quem venceu)
 2004-05-0010,2004/05,Promotion d'Honneur,PH Sud,2,2004-09-04,,Thio Sport,ESN,5,0,,,,,,,RSSSF,rsssf:newcal05:420,,
 2004-05-0011,2004/05,Promotion d'Honneur,PH Sud,3,2004-09-11,,CS Traput,Thio Sport,1,12,,,,,,,RSSSF,rsssf:newcal05:423,,
 2004-05-0012,2004/05,Promotion d'Honneur,PH Sud,3,2004-09-11,,UF Païta,JS Maré,3,4,,,,,,,RSSSF,rsssf:newcal05:424,,
-2004-05-0013,2004/05,Promotion d'Honneur,PH Sud,3,2004-09-11,,AS Kunié,AS Wet,3,2,,,,,,,RSSSF,rsssf:newcal05:425,,
+2004-05-0013,2004/05,Promotion d'Honneur,PH Sud,3,2004-09-11,,AS Kunié,AS Wetr,3,2,,,,,,,RSSSF,rsssf:newcal05:425,,
 2004-05-0014,2004/05,Promotion d'Honneur,PH Sud,3,2004-09-11,,ASC Boulouparis,ESN,5,2,,,,,,,RSSSF,rsssf:newcal05:426,,
 2004-05-0015,2004/05,Promotion d'Honneur,PH Sud,3,2004-09-11,,Olympique Nouméa,AS Lössi,2,1,,,,,,,RSSSF,rsssf:newcal05:427,,
 2004-05-0016,2004/05,Promotion d'Honneur,PH Sud,4,2004-09-18,,Thio Sport,AS Kunié,4,1,,,,,,,RSSSF,rsssf:newcal05:430,,
 2004-05-0017,2004/05,Promotion d'Honneur,PH Sud,4,2004-09-18,,AS Lössi,UF Païta,9,1,,,,,,,RSSSF,rsssf:newcal05:431,,
-2004-05-0018,2004/05,Promotion d'Honneur,PH Sud,4,2004-09-18,,AS Wet,Olympique Nouméa,0,3,,,,,,,RSSSF,rsssf:newcal05:432,,
+2004-05-0018,2004/05,Promotion d'Honneur,PH Sud,4,2004-09-18,,AS Wetr,Olympique Nouméa,0,3,,,,,,,RSSSF,rsssf:newcal05:432,,
 2004-05-0019,2004/05,Promotion d'Honneur,PH Sud,4,2004-09-18,,ESN,CS Traput,3,4,,,,,,,RSSSF,rsssf:newcal05:433,,
 2004-05-0020,2004/05,Promotion d'Honneur,PH Sud,4,2004-09-18,,JS Maré,ASC Boulouparis,2,4,,,,,,,RSSSF,rsssf:newcal05:434,,
 2004-05-0021,2004/05,Promotion d'Honneur,PH Sud,5,2004-09-25,,AS Kunié,ESN,8,3,,,,,,,RSSSF,rsssf:newcal05:437,,
-2004-05-0022,2004/05,Promotion d'Honneur,PH Sud,5,2004-09-25,,UF Païta,AS Wet,3,4,,,,,,,RSSSF,rsssf:newcal05:438,,
+2004-05-0022,2004/05,Promotion d'Honneur,PH Sud,5,2004-09-25,,UF Païta,AS Wetr,3,4,,,,,,,RSSSF,rsssf:newcal05:438,,
 2004-05-0023,2004/05,Promotion d'Honneur,PH Sud,5,2004-09-25,,JS Maré,AS Lössi,2,3,,,,,,,RSSSF,rsssf:newcal05:439,,
 2004-05-0024,2004/05,Promotion d'Honneur,PH Sud,5,2004-09-25,,CS Traput,Olympique Nouméa,6,1,,,,,,,RSSSF,rsssf:newcal05:440,,
 2004-05-0025,2004/05,Promotion d'Honneur,PH Sud,5,2004-09-25,,ASC Boulouparis,Thio Sport,1,3,,,,,,,RSSSF,rsssf:newcal05:441,,
@@ -318,8 +318,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0027,2004/05,Promotion d'Honneur,PH Sud,6,2004-10-09,,Olympique Nouméa,ASC Boulouparis,2,1,,,,,,,RSSSF,rsssf:newcal05:445,,data aproximada (RSSSF)
 2004-05-0028,2004/05,Promotion d'Honneur,PH Sud,6,2004-10-09,,Thio Sport,JS Maré,4,4,,,,,,,RSSSF,rsssf:newcal05:446,,data aproximada (RSSSF)
 2004-05-0029,2004/05,Promotion d'Honneur,PH Sud,6,2004-10-09,,CS Traput,AS Kunié,4,2,,,,,,,RSSSF,rsssf:newcal05:447,,data aproximada (RSSSF)
-2004-05-0030,2004/05,Promotion d'Honneur,PH Sud,6,2004-10-09,,AS Wet,AS Lössi,0,3,,,,,,,RSSSF,rsssf:newcal05:448,,data aproximada (RSSSF)
-2004-05-0031,2004/05,Promotion d'Honneur,PH Sud,7,2004-10-16,,JS Maré,AS Wet,5,0,,,,,,,RSSSF,rsssf:newcal05:452,,
+2004-05-0030,2004/05,Promotion d'Honneur,PH Sud,6,2004-10-09,,AS Wetr,AS Lössi,0,3,,,,,,,RSSSF,rsssf:newcal05:448,,data aproximada (RSSSF)
+2004-05-0031,2004/05,Promotion d'Honneur,PH Sud,7,2004-10-16,,JS Maré,AS Wetr,5,0,,,,,,,RSSSF,rsssf:newcal05:452,,
 2004-05-0032,2004/05,Promotion d'Honneur,PH Sud,7,2004-10-16,,AS Lössi,ESN,3,0,,,,,,,RSSSF,rsssf:newcal05:453,,
 2004-05-0033,2004/05,Promotion d'Honneur,PH Sud,7,2004-10-16,,ASC Boulouparis,CS Traput,2,1,,,,,,,RSSSF,rsssf:newcal05:454,,
 2004-05-0034,2004/05,Promotion d'Honneur,PH Sud,7,2004-10-16,,Thio Sport,Olympique Nouméa,5,4,,,,,,,RSSSF,rsssf:newcal05:455,,
@@ -327,53 +327,53 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0036,2004/05,Promotion d'Honneur,PH Sud,8,2004-10-30,,CS Traput,AS Lössi,1,2,,,,,,,RSSSF,rsssf:newcal05:460,,
 2004-05-0037,2004/05,Promotion d'Honneur,PH Sud,8,2004-10-30,,Olympique Nouméa,AS Kunié,2,3,,,,,,,RSSSF,rsssf:newcal05:461,,
 2004-05-0038,2004/05,Promotion d'Honneur,PH Sud,8,2004-10-30,,ESN,JS Maré,0,0,,,,,,,RSSSF,rsssf:newcal05:462,,
-2004-05-0039,2004/05,Promotion d'Honneur,PH Sud,8,2004-10-30,,AS Wet,Thio Sport,3,3,,,,,,,RSSSF,rsssf:newcal05:463,,
+2004-05-0039,2004/05,Promotion d'Honneur,PH Sud,8,2004-10-30,,AS Wetr,Thio Sport,3,3,,,,,,,RSSSF,rsssf:newcal05:463,,
 2004-05-0040,2004/05,Promotion d'Honneur,PH Sud,8,2004-10-30,,UF Païta,ASC Boulouparis,1,4,,,,,,,RSSSF,rsssf:newcal05:464,,
 2004-05-0041,2004/05,Promotion d'Honneur,PH Sud,9,2004-11-06,,ASC Boulouparis,AS Kunié,1,3,,,,,,,RSSSF,rsssf:newcal05:468,,
 2004-05-0042,2004/05,Promotion d'Honneur,PH Sud,9,2004-11-06,,Thio Sport,AS Lössi,3,0,,,,,,,RSSSF,rsssf:newcal05:469,,
 2004-05-0043,2004/05,Promotion d'Honneur,PH Sud,9,2004-11-07,,JS Maré,Olympique Nouméa,1,0,,,,,,,RSSSF,rsssf:newcal05:471,,
-2004-05-0044,2004/05,Promotion d'Honneur,PH Sud,9,2004-11-07,,AS Wet,ESN,9,0,,,,,,,RSSSF,rsssf:newcal05:472,,
+2004-05-0044,2004/05,Promotion d'Honneur,PH Sud,9,2004-11-07,,AS Wetr,ESN,9,0,,,,,,,RSSSF,rsssf:newcal05:472,,
 2004-05-0045,2004/05,Promotion d'Honneur,PH Sud,9,2004-11-07,,CS Traput,UF Païta,6,2,,,,,,,RSSSF,rsssf:newcal05:473,,
 2004-05-0046,2004/05,Promotion d'Honneur,PH Sud,10,2004-11-13,,AS Lössi,AS Kunié,2,1,,,,,,,RSSSF,rsssf:newcal05:476,,
-2004-05-0047,2004/05,Promotion d'Honneur,PH Sud,10,2004-11-13,,AS Wet,ASC Boulouparis,1,2,,,,,,,RSSSF,rsssf:newcal05:477,,
+2004-05-0047,2004/05,Promotion d'Honneur,PH Sud,10,2004-11-13,,AS Wetr,ASC Boulouparis,1,2,,,,,,,RSSSF,rsssf:newcal05:477,,
 2004-05-0048,2004/05,Promotion d'Honneur,PH Sud,10,2004-11-13,,Olympique Nouméa,ESN,3,1,,,,,,,RSSSF,rsssf:newcal05:478,,
 2004-05-0049,2004/05,Promotion d'Honneur,PH Sud,10,2004-11-13,,JS Maré,CS Traput,2,4,,,,,,,RSSSF,rsssf:newcal05:479,,
 2004-05-0050,2004/05,Promotion d'Honneur,PH Sud,10,2004-11-13,,Thio Sport,UF Païta,7,0,,,,,,,RSSSF,rsssf:newcal05:480,,
-2004-05-0051,2004/05,Promotion d'Honneur,PH Sud,11,2004-11-27,,CS Traput,AS Wet,2,2,,,,,,,RSSSF,rsssf:newcal05:483,,
+2004-05-0051,2004/05,Promotion d'Honneur,PH Sud,11,2004-11-27,,CS Traput,AS Wetr,2,2,,,,,,,RSSSF,rsssf:newcal05:483,,
 2004-05-0052,2004/05,Promotion d'Honneur,PH Sud,11,2004-11-27,,ESN,Thio Sport,0,12,,,,,,,RSSSF,rsssf:newcal05:484,,
 2004-05-0053,2004/05,Promotion d'Honneur,PH Sud,11,2004-11-27,,AS Kunié,JS Maré,2,0,,,,,,,RSSSF,rsssf:newcal05:485,,
 2004-05-0054,2004/05,Promotion d'Honneur,PH Sud,11,2004-11-27,,ASC Boulouparis,AS Lössi,1,0,,,,,,,RSSSF,rsssf:newcal05:487,,
 2004-05-0055,2004/05,Promotion d'Honneur,PH Sud,12,2004-12-04,,Thio Sport,CS Traput,3,0,,,,,,,RSSSF,rsssf:newcal05:490,,
-2004-05-0056,2004/05,Promotion d'Honneur,PH Sud,12,2004-12-04,,AS Wet,AS Kunié,0,5,,,,,,,RSSSF,rsssf:newcal05:491,,
+2004-05-0056,2004/05,Promotion d'Honneur,PH Sud,12,2004-12-04,,AS Wetr,AS Kunié,0,5,,,,,,,RSSSF,rsssf:newcal05:491,,
 2004-05-0057,2004/05,Promotion d'Honneur,PH Sud,12,2004-12-04,,AS Lössi,Olympique Nouméa,4,2,,,,,,,RSSSF,rsssf:newcal05:492,,
 2004-05-0058,2004/05,Promotion d'Honneur,PH Sud,12,2004-12-04,,JS Maré,UF Païta,3,1,,,,,,,RSSSF,rsssf:newcal05:493,,
 2004-05-0059,2004/05,Promotion d'Honneur,PH Sud,12,2004-12-04,,ESN,ASC Boulouparis,3,4,,,,,,,RSSSF,rsssf:newcal05:494,,
 2004-05-0060,2004/05,Promotion d'Honneur,PH Sud,13,2004-12-11,,AS Kunié,Thio Sport,1,1,,,,,,,RSSSF,rsssf:newcal05:497,,
 2004-05-0061,2004/05,Promotion d'Honneur,PH Sud,13,2004-12-11,,UF Païta,AS Lössi,2,4,,,,,,,RSSSF,rsssf:newcal05:498,,
 2004-05-0062,2004/05,Promotion d'Honneur,PH Sud,13,2004-12-11,,CS Traput,ESN,3,2,,,,,,,RSSSF,rsssf:newcal05:499,,
-2004-05-0063,2004/05,Promotion d'Honneur,PH Sud,13,2004-12-11,,Olympique Nouméa,AS Wet,1,1,,,,,,,RSSSF,rsssf:newcal05:500,,
+2004-05-0063,2004/05,Promotion d'Honneur,PH Sud,13,2004-12-11,,Olympique Nouméa,AS Wetr,1,1,,,,,,,RSSSF,rsssf:newcal05:500,,
 2004-05-0064,2004/05,Promotion d'Honneur,PH Sud,13,2004-12-11,,ASC Boulouparis,JS Maré,5,2,,,,,,,RSSSF,rsssf:newcal05:501,,
 2004-05-0065,2004/05,Promotion d'Honneur,PH Sud,14,,,ESN,AS Kunié,0,9,,,,,,,RSSSF,rsssf:newcal05:504,,
-2004-05-0066,2004/05,Promotion d'Honneur,PH Sud,14,,,AS Wet,UF Païta,6,3,,,,,,,RSSSF,rsssf:newcal05:505,,
+2004-05-0066,2004/05,Promotion d'Honneur,PH Sud,14,,,AS Wetr,UF Païta,6,3,,,,,,,RSSSF,rsssf:newcal05:505,,
 2004-05-0067,2004/05,Promotion d'Honneur,PH Sud,14,,,Olympique Nouméa,CS Traput,4,0,,,,,,,RSSSF,rsssf:newcal05:506,,
 2004-05-0068,2004/05,Promotion d'Honneur,PH Sud,14,,,Thio Sport,ASC Boulouparis,4,1,,,,,,,RSSSF,rsssf:newcal05:507,,
 2004-05-0069,2004/05,Promotion d'Honneur,PH Sud,15,2005-02-05,,UF Païta,ESN,5,3,,,,,,,RSSSF,rsssf:newcal05:511,,
 2004-05-0070,2004/05,Promotion d'Honneur,PH Sud,15,2005-02-05,,ASC Boulouparis,Olympique Nouméa,3,2,,,,,,,RSSSF,rsssf:newcal05:512,,
-2004-05-0071,2004/05,Promotion d'Honneur,PH Sud,15,2005-02-05,,AS Lössi,AS Wet,4,1,,,,,,,RSSSF,rsssf:newcal05:513,,
+2004-05-0071,2004/05,Promotion d'Honneur,PH Sud,15,2005-02-05,,AS Lössi,AS Wetr,4,1,,,,,,,RSSSF,rsssf:newcal05:513,,
 2004-05-0072,2004/05,Promotion d'Honneur,PH Sud,15,2005-02-05,,JS Maré,Thio Sport,1,5,,,,,,,RSSSF,rsssf:newcal05:514,,
 2004-05-0073,2004/05,Promotion d'Honneur,PH Sud,15,2005-02-05,,AS Kunié,CS Traput,2,1,,,,,,,RSSSF,rsssf:newcal05:515,,
 2004-05-0074,2004/05,Promotion d'Honneur,PH Sud,16,2005-02-12,,CS Traput,ASC Boulouparis,0,2,,,,,,,RSSSF,rsssf:newcal05:518,,
 2004-05-0075,2004/05,Promotion d'Honneur,PH Sud,16,2005-02-12,,Olympique Nouméa,Thio Sport,1,3,,,,,,,RSSSF,rsssf:newcal05:519,,
-2004-05-0076,2004/05,Promotion d'Honneur,PH Sud,16,2005-02-12,,AS Wet,JS Maré,1,3,,,,,,,RSSSF,rsssf:newcal05:520,,
+2004-05-0076,2004/05,Promotion d'Honneur,PH Sud,16,2005-02-12,,AS Wetr,JS Maré,1,3,,,,,,,RSSSF,rsssf:newcal05:520,,
 2004-05-0077,2004/05,Promotion d'Honneur,PH Sud,16,2005-02-12,,ESN,AS Lössi,0,15,,,,,,,RSSSF,rsssf:newcal05:521,,
 2004-05-0078,2004/05,Promotion d'Honneur,PH Sud,16,2005-02-12,,UF Païta,AS Kunié,6,3,,,,,,,RSSSF,rsssf:newcal05:522,,
 2004-05-0079,2004/05,Promotion d'Honneur,PH Sud,17,2005-02-19,,ASC Boulouparis,UF Païta,5,4,,,,,,,RSSSF,rsssf:newcal05:525,,
 2004-05-0080,2004/05,Promotion d'Honneur,PH Sud,17,2005-02-19,,AS Lössi,CS Traput,2,1,,,,,,,RSSSF,rsssf:newcal05:526,,
 2004-05-0081,2004/05,Promotion d'Honneur,PH Sud,17,2005-02-19,,JS Maré,ESN,6,1,,,,,,,RSSSF,rsssf:newcal05:527,,
-2004-05-0082,2004/05,Promotion d'Honneur,PH Sud,17,2005-02-19,,Thio Sport,AS Wet,6,1,,,,,,,RSSSF,rsssf:newcal05:528,,
+2004-05-0082,2004/05,Promotion d'Honneur,PH Sud,17,2005-02-19,,Thio Sport,AS Wetr,6,1,,,,,,,RSSSF,rsssf:newcal05:528,,
 2004-05-0083,2004/05,Promotion d'Honneur,PH Sud,17,2005-02-19,,AS Kunié,Olympique Nouméa,1,1,,,,,,,RSSSF,rsssf:newcal05:529,,
 2004-05-0084,2004/05,Promotion d'Honneur,PH Sud,18,2005-02-26,,AS Kunié,ASC Boulouparis,2,0,,,,,,,RSSSF,rsssf:newcal05:532,,
-2004-05-0085,2004/05,Promotion d'Honneur,PH Sud,18,2005-02-26,,ESN,AS Wet,4,4,,,,,,,RSSSF,rsssf:newcal05:533,,
+2004-05-0085,2004/05,Promotion d'Honneur,PH Sud,18,2005-02-26,,ESN,AS Wetr,4,4,,,,,,,RSSSF,rsssf:newcal05:533,,
 2004-05-0086,2004/05,Promotion d'Honneur,PH Sud,18,2005-02-26,,AS Lössi,Thio Sport,,,,,abd,,,,RSSSF,rsssf:newcal05:534,,abandonado; não vale na tabela; RSSSF: [abandoned at 1-2 in 74']
 2004-05-0087,2004/05,Promotion d'Honneur,PH Sud,18,2005-02-26,,Olympique Nouméa,JS Maré,3,4,,,,,,,RSSSF,rsssf:newcal05:535,,
 2004-05-0088,2004/05,Promotion d'Honneur,PH Sud,18,2005-02-26,,UF Païta,CS Traput,2,3,,,,,,,RSSSF,rsssf:newcal05:536,,
@@ -421,9 +421,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0001,2005/06,Promotion d'Honneur,PH Sud,1,2005-09-10,,AS Lössi,CA Saint-Louis,5,0,,,,,,,RSSSF,rsssf:newcal06:507,,
 2005-06-0002,2005/06,Promotion d'Honneur,PH Sud,1,2005-09-10,,AS Tiga Sport,Gaïtcha FC,3,2,,,,,,,RSSSF,rsssf:newcal06:508,,
 2005-06-0003,2005/06,Promotion d'Honneur,PH Sud,1,2005-09-10,,Olympique Nouméa,JS Ny,3,6,,,,,,,RSSSF,rsssf:newcal06:509,,
-2005-06-0004,2005/06,Promotion d'Honneur,PH Sud,1,2005-09-10,,ASC Boulouparis,AS Wet,2,4,,,,,,,RSSSF,rsssf:newcal06:510,,
+2005-06-0004,2005/06,Promotion d'Honneur,PH Sud,1,2005-09-10,,ASC Boulouparis,AS Wetr,2,4,,,,,,,RSSSF,rsssf:newcal06:510,,
 2005-06-0005,2005/06,Promotion d'Honneur,PH Sud,1,2005-09-10,,AS Auteuil,AS Kunié,2,4,,,,,,,RSSSF,rsssf:newcal06:511,,
-2005-06-0006,2005/06,Promotion d'Honneur,PH Sud,2,2005-09-17,,AS Wet,Olympique Nouméa,3,0,,,awd,,,,RSSSF,rsssf:newcal06:514,,"W.O. / decisão fora de campo: placar dado 3-0; RSSSF: [awarded 3-0, forfait Olympique]"
+2005-06-0006,2005/06,Promotion d'Honneur,PH Sud,2,2005-09-17,,AS Wetr,Olympique Nouméa,3,0,,,awd,,,,RSSSF,rsssf:newcal06:514,,"W.O. / decisão fora de campo: placar dado 3-0; RSSSF: [awarded 3-0, forfait Olympique]"
 2005-06-0007,2005/06,Promotion d'Honneur,PH Sud,2,2005-09-17,,Gaïtcha FC,AS Auteuil,6,2,,,,,,,RSSSF,rsssf:newcal06:515,,
 2005-06-0008,2005/06,Promotion d'Honneur,PH Sud,2,2005-09-17,,CA Saint-Louis,ASC Boulouparis,1,1,,,,,,,RSSSF,rsssf:newcal06:516,,
 2005-06-0009,2005/06,Promotion d'Honneur,PH Sud,2,2005-09-17,,AS Kunié,AS Tiga Sport,1,1,,,,,,,RSSSF,rsssf:newcal06:517,,
@@ -432,23 +432,23 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0012,2005/06,Promotion d'Honneur,PH Sud,3,2005-09-24,,Gaïtcha FC,JS Ny,3,3,,,,,,,RSSSF,rsssf:newcal06:522,,
 2005-06-0013,2005/06,Promotion d'Honneur,PH Sud,3,2005-09-24,,Olympique Nouméa,CA Saint-Louis,3,3,,,,,,,RSSSF,rsssf:newcal06:523,,
 2005-06-0014,2005/06,Promotion d'Honneur,PH Sud,3,2005-09-24,,AS Lössi,AS Tiga Sport,4,2,,,,,,,RSSSF,rsssf:newcal06:524,,
-2005-06-0015,2005/06,Promotion d'Honneur,PH Sud,3,2005-09-24,,AS Auteuil,AS Wet,3,2,,,,,,,RSSSF,rsssf:newcal06:525,,
-2005-06-0016,2005/06,Promotion d'Honneur,PH Sud,4,2005-10-08,,AS Wet,AS Lössi,2,4,,,,,,,RSSSF,rsssf:newcal06:529,,
+2005-06-0015,2005/06,Promotion d'Honneur,PH Sud,3,2005-09-24,,AS Auteuil,AS Wetr,3,2,,,,,,,RSSSF,rsssf:newcal06:525,,
+2005-06-0016,2005/06,Promotion d'Honneur,PH Sud,4,2005-10-08,,AS Wetr,AS Lössi,2,4,,,,,,,RSSSF,rsssf:newcal06:529,,
 2005-06-0017,2005/06,Promotion d'Honneur,PH Sud,4,2005-10-08,,CA Saint-Louis,Gaïtcha FC,0,2,,,,,,,RSSSF,rsssf:newcal06:530,,
 2005-06-0018,2005/06,Promotion d'Honneur,PH Sud,4,2005-10-08,,AS Tiga Sport,ASC Boulouparis,6,1,,,,,,,RSSSF,rsssf:newcal06:531,,
 2005-06-0019,2005/06,Promotion d'Honneur,PH Sud,4,2005-10-08,,JS Ny,AS Auteuil,4,3,,,,,,,RSSSF,rsssf:newcal06:532,,RSSSF: [inferred]
 2005-06-0020,2005/06,Promotion d'Honneur,PH Sud,4,,,AS Kunié,Olympique Nouméa,,,,,vit_v,,,,RSSSF,rsssf:newcal06:534,,"vitória do Olympique Nouméa sem placar conhecido (a RSSSF diz só quem venceu); data desconhecida (RSSSF: ""later"")"
 2005-06-0021,2005/06,Promotion d'Honneur,PH Sud,5,2005-10-15,,AS Lössi,AS Kunié,3,1,,,,,,,RSSSF,rsssf:newcal06:537,,
 2005-06-0022,2005/06,Promotion d'Honneur,PH Sud,5,2005-10-15,,Olympique Nouméa,AS Tiga Sport,4,4,,,,,,,RSSSF,rsssf:newcal06:538,,
-2005-06-0023,2005/06,Promotion d'Honneur,PH Sud,5,2005-10-15,,AS Wet,JS Ny,3,5,,,,,,,RSSSF,rsssf:newcal06:539,,
+2005-06-0023,2005/06,Promotion d'Honneur,PH Sud,5,2005-10-15,,AS Wetr,JS Ny,3,5,,,,,,,RSSSF,rsssf:newcal06:539,,
 2005-06-0024,2005/06,Promotion d'Honneur,PH Sud,5,2005-10-15,,AS Auteuil,CA Saint-Louis,,,,,vit_v,,,,RSSSF,rsssf:newcal06:540,,vitória do CA Saint-Louis sem placar conhecido (a RSSSF diz só quem venceu)
 2005-06-0025,2005/06,Promotion d'Honneur,PH Sud,5,2005-10-15,,ASC Boulouparis,Gaïtcha FC,0,0,,,,,,,RSSSF,rsssf:newcal06:541,,
 2005-06-0026,2005/06,Promotion d'Honneur,PH Sud,6,2005-11-05,,AS Tiga Sport,AS Auteuil,3,1,,,,,,,RSSSF,rsssf:newcal06:545,,
 2005-06-0027,2005/06,Promotion d'Honneur,PH Sud,6,2005-11-05,,Gaïtcha FC,AS Lössi,1,0,,,,,,,RSSSF,rsssf:newcal06:546,,
 2005-06-0028,2005/06,Promotion d'Honneur,PH Sud,6,2005-11-05,,CA Saint-Louis,JS Ny,,,,,vit_v,,,,RSSSF,rsssf:newcal06:547,,vitória do JS Ny sem placar conhecido (a RSSSF diz só quem venceu)
-2005-06-0029,2005/06,Promotion d'Honneur,PH Sud,6,2005-11-05,,AS Kunié,AS Wet,,,,,vit_m,,,,RSSSF,rsssf:newcal06:548,,vitória do AS Kunié sem placar conhecido (a RSSSF diz só quem venceu)
+2005-06-0029,2005/06,Promotion d'Honneur,PH Sud,6,2005-11-05,,AS Kunié,AS Wetr,,,,,vit_m,,,,RSSSF,rsssf:newcal06:548,,vitória do AS Kunié sem placar conhecido (a RSSSF diz só quem venceu)
 2005-06-0030,2005/06,Promotion d'Honneur,PH Sud,6,,,ASC Boulouparis,Olympique Nouméa,,,,,emp,,,,RSSSF,rsssf:newcal06:550,,"empate sem placar conhecido (a RSSSF diz só que foi empate); data desconhecida (RSSSF: ""later"")"
-2005-06-0031,2005/06,Promotion d'Honneur,PH Sud,7,2005-11-12,,AS Wet,CA Saint-Louis,,,,,vit_v,,,,RSSSF,rsssf:newcal06:554,,vitória do CA Saint-Louis sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [Saint-Louis scored 6 goals]
+2005-06-0031,2005/06,Promotion d'Honneur,PH Sud,7,2005-11-12,,AS Wetr,CA Saint-Louis,,,,,vit_v,,,,RSSSF,rsssf:newcal06:554,,vitória do CA Saint-Louis sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [Saint-Louis scored 6 goals]
 2005-06-0032,2005/06,Promotion d'Honneur,PH Sud,7,2005-11-12,,Olympique Nouméa,AS Auteuil,,,,,vit_v,,,,RSSSF,rsssf:newcal06:555,,vitória do AS Auteuil sem placar conhecido (a RSSSF diz só quem venceu)
 2005-06-0033,2005/06,Promotion d'Honneur,PH Sud,7,2005-11-12,,AS Kunié,Gaïtcha FC,1,2,,,,,,,RSSSF,rsssf:newcal06:556,,
 2005-06-0034,2005/06,Promotion d'Honneur,PH Sud,7,2005-11-12,,JS Ny,AS Tiga Sport,4,2,,,,,,,RSSSF,rsssf:newcal06:557,,
@@ -456,32 +456,32 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0036,2005/06,Promotion d'Honneur,PH Sud,8,2005-11-19,,AS Auteuil,AS Lössi,0,10,,,,,,,RSSSF,rsssf:newcal06:563,,
 2005-06-0037,2005/06,Promotion d'Honneur,PH Sud,8,2005-11-19,,ASC Boulouparis,JS Ny,,,,,vit_v,,,,RSSSF,rsssf:newcal06:564,,vitória do JS Ny sem placar conhecido (a RSSSF diz só quem venceu)
 2005-06-0038,2005/06,Promotion d'Honneur,PH Sud,8,2005-11-19,,Gaïtcha FC,Olympique Nouméa,,,,,vit_m,,,,RSSSF,rsssf:newcal06:565,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu)
-2005-06-0039,2005/06,Promotion d'Honneur,PH Sud,8,2005-11-19,,AS Tiga Sport,AS Wet,,,,,vit_m,,,,RSSSF,rsssf:newcal06:566,,vitória do AS Tiga Sport sem placar conhecido (a RSSSF diz só quem venceu)
+2005-06-0039,2005/06,Promotion d'Honneur,PH Sud,8,2005-11-19,,AS Tiga Sport,AS Wetr,,,,,vit_m,,,,RSSSF,rsssf:newcal06:566,,vitória do AS Tiga Sport sem placar conhecido (a RSSSF diz só quem venceu)
 2005-06-0040,2005/06,Promotion d'Honneur,PH Sud,8,2006-02-26,,CA Saint-Louis,AS Kunié,,,,,vit_v,,,,RSSSF,rsssf:newcal06:568,,vitória do AS Kunié sem placar conhecido (a RSSSF diz só quem venceu)
 2005-06-0041,2005/06,Promotion d'Honneur,PH Sud,9,2005-11-26,,AS Lössi,Olympique Nouméa,6,0,,,,,,,RSSSF,rsssf:newcal06:571,,
-2005-06-0042,2005/06,Promotion d'Honneur,PH Sud,9,2005-11-26,,AS Wet,Gaïtcha FC,3,5,,,,,,,RSSSF,rsssf:newcal06:572,,
+2005-06-0042,2005/06,Promotion d'Honneur,PH Sud,9,2005-11-26,,AS Wetr,Gaïtcha FC,3,5,,,,,,,RSSSF,rsssf:newcal06:572,,
 2005-06-0043,2005/06,Promotion d'Honneur,PH Sud,9,2005-11-26,,CA Saint-Louis,AS Tiga Sport,6,2,,,,,,,RSSSF,rsssf:newcal06:573,,
 2005-06-0044,2005/06,Promotion d'Honneur,PH Sud,9,2005-11-26,,ASC Boulouparis,AS Auteuil,12,2,,,,,,,RSSSF,rsssf:newcal06:574,,
 2005-06-0045,2005/06,Promotion d'Honneur,PH Sud,9,2005-11-26,,JS Ny,AS Kunié,,,,,vit_m,,,,RSSSF,rsssf:newcal06:575,,vitória do JS Ny sem placar conhecido (a RSSSF diz só quem venceu)
 2005-06-0046,2005/06,Promotion d'Honneur,PH Sud,10,2006-03-04,,CA Saint-Louis,AS Lössi,3,6,,,,,,,RSSSF,rsssf:newcal06:578,,
 2005-06-0047,2005/06,Promotion d'Honneur,PH Sud,10,2006-03-04,,Gaïtcha FC,AS Tiga Sport,4,2,,,,,,,RSSSF,rsssf:newcal06:579,,
 2005-06-0048,2005/06,Promotion d'Honneur,PH Sud,10,2006-03-04,,JS Ny,Olympique Nouméa,10,3,,,,,,,RSSSF,rsssf:newcal06:580,,
-2005-06-0049,2005/06,Promotion d'Honneur,PH Sud,10,2006-03-04,,AS Wet,ASC Boulouparis,3,4,,,,,,,RSSSF,rsssf:newcal06:581,,
+2005-06-0049,2005/06,Promotion d'Honneur,PH Sud,10,2006-03-04,,AS Wetr,ASC Boulouparis,3,4,,,,,,,RSSSF,rsssf:newcal06:581,,
 2005-06-0050,2005/06,Promotion d'Honneur,PH Sud,10,2006-03-04,,AS Kunié,AS Auteuil,,,,,n/p,,,,RSSSF,rsssf:newcal06:582,,anulado (placar em campo 3-2); não vale na tabela; RSSSF: [annulled]
-2005-06-0051,2005/06,Promotion d'Honneur,PH Sud,11,2006-03-18,,Olympique Nouméa,AS Wet,3,5,,,,,,,RSSSF,rsssf:newcal06:585,,
+2005-06-0051,2005/06,Promotion d'Honneur,PH Sud,11,2006-03-18,,Olympique Nouméa,AS Wetr,3,5,,,,,,,RSSSF,rsssf:newcal06:585,,
 2005-06-0052,2005/06,Promotion d'Honneur,PH Sud,11,2006-03-18,,AS Auteuil,Gaïtcha FC,,,,,n/p,,,,RSSSF,rsssf:newcal06:586,,"anulado; não vale na tabela; RSSSF: [awarded 0-3, forfait Auteuil; later annulled]"
 2005-06-0053,2005/06,Promotion d'Honneur,PH Sud,11,2006-03-18,,ASC Boulouparis,CA Saint-Louis,2,1,,,,,,,RSSSF,rsssf:newcal06:587,,
 2005-06-0054,2005/06,Promotion d'Honneur,PH Sud,11,2006-03-18,,AS Lössi,JS Ny,8,1,,,,,,,RSSSF,rsssf:newcal06:589,,
 2005-06-0055,2005/06,Promotion d'Honneur,PH Sud,12,2006-03-25,,AS Kunié,ASC Boulouparis,1,1,,,,,,,RSSSF,rsssf:newcal06:593,,
-2005-06-0056,2005/06,Promotion d'Honneur,PH Sud,12,2006-04-01,,AS Wet,AS Auteuil,,,,,n/p,,,,RSSSF,rsssf:newcal06:595,,anulado (placar em campo 7-3); não vale na tabela; RSSSF: [annulled]
+2005-06-0056,2005/06,Promotion d'Honneur,PH Sud,12,2006-04-01,,AS Wetr,AS Auteuil,,,,,n/p,,,,RSSSF,rsssf:newcal06:595,,anulado (placar em campo 7-3); não vale na tabela; RSSSF: [annulled]
 2005-06-0057,2005/06,Promotion d'Honneur,PH Sud,12,2006-04-01,,AS Tiga Sport,AS Lössi,0,6,,,,,,,RSSSF,rsssf:newcal06:596,,
 2005-06-0058,2005/06,Promotion d'Honneur,PH Sud,12,2006-04-01,,JS Ny,Gaïtcha FC,5,5,,,,,,,RSSSF,rsssf:newcal06:597,,
 2005-06-0059,2005/06,Promotion d'Honneur,PH Sud,13,2006-04-08,,Gaïtcha FC,CA Saint-Louis,1,1,,,,,,,RSSSF,rsssf:newcal06:602,,
-2005-06-0060,2005/06,Promotion d'Honneur,PH Sud,13,2006-04-08,,AS Lössi,AS Wet,6,1,,,,,,,RSSSF,rsssf:newcal06:603,,
+2005-06-0060,2005/06,Promotion d'Honneur,PH Sud,13,2006-04-08,,AS Lössi,AS Wetr,6,1,,,,,,,RSSSF,rsssf:newcal06:603,,
 2005-06-0061,2005/06,Promotion d'Honneur,PH Sud,13,2006-04-08,,AS Auteuil,JS Ny,,,,,n/p,,,,RSSSF,rsssf:newcal06:604,,anulado; não vale na tabela; RSSSF: [annulled]
 2005-06-0062,2005/06,Promotion d'Honneur,PH Sud,13,2006-04-08,,Olympique Nouméa,AS Kunié,,,,,vit_v,,,,RSSSF,rsssf:newcal06:605,,vitória do AS Kunié sem placar conhecido (a RSSSF diz só quem venceu)
 2005-06-0063,2005/06,Promotion d'Honneur,PH Sud,14,2006-04-15,,AS Kunié,AS Lössi,3,3,,,,,,,RSSSF,rsssf:newcal06:610,,
-2005-06-0064,2005/06,Promotion d'Honneur,PH Sud,14,2006-04-15,,JS Ny,AS Wet,4,1,,,,,,,RSSSF,rsssf:newcal06:612,,
+2005-06-0064,2005/06,Promotion d'Honneur,PH Sud,14,2006-04-15,,JS Ny,AS Wetr,4,1,,,,,,,RSSSF,rsssf:newcal06:612,,
 2005-06-0065,2005/06,Promotion d'Honneur,PH Sud,14,2006-04-15,,Gaïtcha FC,ASC Boulouparis,5,3,,,,,,,RSSSF,rsssf:newcal06:614,,
 2005-06-0066,2005/06,Promotion d'Honneur,PH Sud,15,2006-04-22,,AS Auteuil,AS Tiga Sport,,,,,n/p,,,,RSSSF,rsssf:newcal06:617,,anulado; não vale na tabela; RSSSF: [annulled]
 2005-06-0067,2005/06,Promotion d'Honneur,PH Sud,15,2006-04-22,,Olympique Nouméa,ASC Boulouparis,3,3,,,,,,,RSSSF,rsssf:newcal06:618,,
@@ -538,43 +538,43 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0001,2006/07,Promotion d'Honneur,PH Sud,1,2006-11-04,,Gaïtcha FC,CA Saint-Louis,1,1,,,,,,,RSSSF,rsssf:newcal07:432,,
 2006-07-0002,2006/07,Promotion d'Honneur,PH Sud,1,2006-11-04,,JS Maré,JS Ny,3,6,,,,,,,RSSSF,rsssf:newcal07:433,,
 2006-07-0003,2006/07,Promotion d'Honneur,PH Sud,1,2006-11-04,,ASC Boulouparis,AS Mouli,4,1,,,,,,,RSSSF,rsssf:newcal07:434,,
-2006-07-0004,2006/07,Promotion d'Honneur,PH Sud,1,2006-11-04,,AS Wet,Olympique Nouméa,,,,,n/p,,,,RSSSF,rsssf:newcal07:435,,"anulado; não vale na tabela; RSSSF: [annulled, originally 5-4]"
+2006-07-0004,2006/07,Promotion d'Honneur,PH Sud,1,2006-11-04,,AS Wetr,Olympique Nouméa,,,,,n/p,,,,RSSSF,rsssf:newcal07:435,,"anulado; não vale na tabela; RSSSF: [annulled, originally 5-4]"
 2006-07-0005,2006/07,Promotion d'Honneur,PH Sud,1,2006-11-04,,AS Kunié,AS Tiga Sport,,,,,n/p,,,,RSSSF,rsssf:newcal07:436,,"anulado; não vale na tabela; RSSSF: [annulled, originally forfeit Tiga]"
 2006-07-0006,2006/07,Promotion d'Honneur,PH Sud,1,2006-12-16,,AS Kunié,AS Tiga Sport,4,2,,,,,,,RSSSF,rsssf:newcal07:438,,
-2006-07-0007,2006/07,Promotion d'Honneur,PH Sud,1,2006-12-16,,AS Wet,Olympique Nouméa,5,4,,,,,,,RSSSF,rsssf:newcal07:439,,RSSSF: [3-2?]
+2006-07-0007,2006/07,Promotion d'Honneur,PH Sud,1,2006-12-16,,AS Wetr,Olympique Nouméa,5,4,,,,,,,RSSSF,rsssf:newcal07:439,,RSSSF: [3-2?]
 2006-07-0008,2006/07,Promotion d'Honneur,PH Sud,2,2006-11-11,,AS Mouli,Gaïtcha FC,4,2,,,,,,,RSSSF,rsssf:newcal07:443,,
-2006-07-0009,2006/07,Promotion d'Honneur,PH Sud,2,2006-11-11,,AS Wet,ASC Boulouparis,6,2,,,,,,,RSSSF,rsssf:newcal07:444,,
+2006-07-0009,2006/07,Promotion d'Honneur,PH Sud,2,2006-11-11,,AS Wetr,ASC Boulouparis,6,2,,,,,,,RSSSF,rsssf:newcal07:444,,
 2006-07-0010,2006/07,Promotion d'Honneur,PH Sud,2,2006-11-11,,CA Saint-Louis,AS Tiga Sport,2,1,,,,,,,RSSSF,rsssf:newcal07:445,,
 2006-07-0011,2006/07,Promotion d'Honneur,PH Sud,2,2006-11-11,,Olympique Nouméa,JS Maré,3,3,,,,,,,RSSSF,rsssf:newcal07:446,,
 2006-07-0012,2006/07,Promotion d'Honneur,PH Sud,3,2006-11-18,,AS Mouli,JS Ny,2,3,,,,,,,RSSSF,rsssf:newcal07:452,,RSSSF: [inferred]
-2006-07-0013,2006/07,Promotion d'Honneur,PH Sud,3,2006-11-18,,AS Wet,JS Maré,1,2,,,,,,,RSSSF,rsssf:newcal07:453,,
+2006-07-0013,2006/07,Promotion d'Honneur,PH Sud,3,2006-11-18,,AS Wetr,JS Maré,1,2,,,,,,,RSSSF,rsssf:newcal07:453,,
 2006-07-0014,2006/07,Promotion d'Honneur,PH Sud,3,2006-11-18,,AS Kunié,CA Saint-Louis,0,1,,,,,,,RSSSF,rsssf:newcal07:454,,
 2006-07-0015,2006/07,Promotion d'Honneur,PH Sud,3,2007-01-20,,ASC Boulouparis,Olympique Nouméa,,,,,n/p,,,,RSSSF,rsssf:newcal07:456,,não jogado
 2006-07-0016,2006/07,Promotion d'Honneur,PH Sud,3,2007-02-17,,AS Tiga Sport,Gaïtcha FC,,,,,vit_v,,,,RSSSF,rsssf:newcal07:458,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [by 2 goals]
-2006-07-0017,2006/07,Promotion d'Honneur,PH Sud,4,2006-11-25,,AS Kunié,AS Wet,4,5,,,,,,,RSSSF,rsssf:newcal07:462,,
+2006-07-0017,2006/07,Promotion d'Honneur,PH Sud,4,2006-11-25,,AS Kunié,AS Wetr,4,5,,,,,,,RSSSF,rsssf:newcal07:462,,
 2006-07-0018,2006/07,Promotion d'Honneur,PH Sud,4,2006-12-16,,JS Maré,ASC Boulouparis,,,,,vit_v,,,,RSSSF,rsssf:newcal07:464,,vitória do ASC Boulouparis sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [by 4 goals]
 2006-07-0019,2006/07,Promotion d'Honneur,PH Sud,4,2007-01-20,,CA Saint-Louis,AS Mouli,3,3,,,,,,,RSSSF,rsssf:newcal07:466,,
 2006-07-0020,2006/07,Promotion d'Honneur,PH Sud,5,2006-12-02,,Olympique Nouméa,CA Saint-Louis,0,1,,,,,,,RSSSF,rsssf:newcal07:472,,
 2006-07-0021,2006/07,Promotion d'Honneur,PH Sud,5,2006-12-02,,JS Maré,Gaïtcha FC,2,1,,,,,,,RSSSF,rsssf:newcal07:473,,
 2006-07-0022,2006/07,Promotion d'Honneur,PH Sud,5,2006-12-02,,AS Mouli,AS Tiga Sport,3,1,,,,,,,RSSSF,rsssf:newcal07:474,,
-2006-07-0023,2006/07,Promotion d'Honneur,PH Sud,5,2006-12-02,,AS Wet,JS Ny,2,2,,,,,,,RSSSF,rsssf:newcal07:475,,RSSSF: [inferred; 0-0?; reported 2-1]
+2006-07-0023,2006/07,Promotion d'Honneur,PH Sud,5,2006-12-02,,AS Wetr,JS Ny,2,2,,,,,,,RSSSF,rsssf:newcal07:475,,RSSSF: [inferred; 0-0?; reported 2-1]
 2006-07-0024,2006/07,Promotion d'Honneur,PH Sud,5,2006-12-02,,ASC Boulouparis,AS Kunié,1,1,,,,,,,RSSSF,rsssf:newcal07:476,,
 2006-07-0025,2006/07,Promotion d'Honneur,PH Sud,7,2007-02-03,,Olympique Nouméa,AS Kunié,1,6,,,,,,,RSSSF,rsssf:newcal07:481,,
 2006-07-0026,2006/07,Promotion d'Honneur,PH Sud,7,2007-02-03,,Gaïtcha FC,JS Ny,4,1,,,,,,,RSSSF,rsssf:newcal07:482,,
 2006-07-0027,2006/07,Promotion d'Honneur,PH Sud,7,2007-02-03,,AS Mouli,JS Maré,8,2,,,,,,,RSSSF,rsssf:newcal07:483,,
-2006-07-0028,2006/07,Promotion d'Honneur,PH Sud,7,2007-02-03,,AS Wet,AS Tiga Sport,3,2,,,,,,,RSSSF,rsssf:newcal07:484,,
+2006-07-0028,2006/07,Promotion d'Honneur,PH Sud,7,2007-02-03,,AS Wetr,AS Tiga Sport,3,2,,,,,,,RSSSF,rsssf:newcal07:484,,
 2006-07-0029,2006/07,Promotion d'Honneur,PH Sud,7,2007-02-03,,ASC Boulouparis,CA Saint-Louis,2,2,,,,,,,RSSSF,rsssf:newcal07:485,,
 2006-07-0030,2006/07,Promotion d'Honneur,PH Sud,8,2007-02-10,,AS Tiga Sport,JS Maré,7,2,,,,,,,RSSSF,rsssf:newcal07:488,,
 2006-07-0031,2006/07,Promotion d'Honneur,PH Sud,8,2007-02-10,,Olympique Nouméa,AS Mouli,3,8,,,,,,,RSSSF,rsssf:newcal07:489,,
 2006-07-0032,2006/07,Promotion d'Honneur,PH Sud,8,2007-02-10,,Gaïtcha FC,AS Kunié,3,3,,,,,,,RSSSF,rsssf:newcal07:490,,
 2006-07-0033,2006/07,Promotion d'Honneur,PH Sud,8,2007-02-10,,JS Ny,ASC Boulouparis,8,2,,,,,,,RSSSF,rsssf:newcal07:491,,
-2006-07-0034,2006/07,Promotion d'Honneur,PH Sud,8,2007-02-10,,CA Saint-Louis,AS Wet,1,2,,,,,,,RSSSF,rsssf:newcal07:492,,
+2006-07-0034,2006/07,Promotion d'Honneur,PH Sud,8,2007-02-10,,CA Saint-Louis,AS Wetr,1,2,,,,,,,RSSSF,rsssf:newcal07:492,,
 2006-07-0035,2006/07,Promotion d'Honneur,PH Sud,9,2007-02-24,,JS Maré,AS Kunié,4,3,,,,,,,RSSSF,rsssf:newcal07:495,,
 2006-07-0036,2006/07,Promotion d'Honneur,PH Sud,9,2007-02-24,,Olympique Nouméa,AS Tiga Sport,2,2,,,,,,,RSSSF,rsssf:newcal07:496,,
-2006-07-0037,2006/07,Promotion d'Honneur,PH Sud,9,2007-02-24,,AS Mouli,AS Wet,3,0,,,,,,,RSSSF,rsssf:newcal07:497,,
+2006-07-0037,2006/07,Promotion d'Honneur,PH Sud,9,2007-02-24,,AS Mouli,AS Wetr,3,0,,,,,,,RSSSF,rsssf:newcal07:497,,
 2006-07-0038,2006/07,Promotion d'Honneur,PH Sud,9,2007-02-24,,CA Saint-Louis,JS Ny,3,2,,,,,,,RSSSF,rsssf:newcal07:498,,
 2006-07-0039,2006/07,Promotion d'Honneur,PH Sud,9,2007-02-24,,ASC Boulouparis,Gaïtcha FC,3,4,,,,,,,RSSSF,rsssf:newcal07:499,,
-2006-07-0040,2006/07,Promotion d'Honneur,PH Sud,10,2007-03-03,,Olympique Nouméa,AS Wet,,,,,vit_v,,,,RSSSF,rsssf:newcal07:518,,"vitória do AS Wet sem placar conhecido (a RSSSF diz só quem venceu, com ""?"")"
+2006-07-0040,2006/07,Promotion d'Honneur,PH Sud,10,2007-03-03,,Olympique Nouméa,AS Wetr,,,,,vit_v,,,,RSSSF,rsssf:newcal07:518,,"vitória do AS Wetr sem placar conhecido (a RSSSF diz só quem venceu, com ""?"")"
 2006-07-0041,2006/07,Promotion d'Honneur,PH Sud,10,2007-03-03,,AS Mouli,ASC Boulouparis,,,,,n/p,,,,RSSSF,rsssf:newcal07:519,,não jogado
 2006-07-0042,2006/07,Promotion d'Honneur,PH Sud,10,2007-03-03,,JS Ny,JS Maré,,,,,emp,,,,RSSSF,rsssf:newcal07:520,,"empate sem placar conhecido (a RSSSF diz só que foi empate, com ""?"")"
 2006-07-0043,2006/07,Promotion d'Honneur,PH Sud,11,2007-03-10,,Gaïtcha FC,AS Mouli,4,3,,,,,,,RSSSF,rsssf:newcal07:525,,
@@ -583,18 +583,18 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0046,2006/07,Promotion d'Honneur,PH Sud,11,2007-03-10,,AS Kunié,JS Ny,3,3,,,,,,,RSSSF,rsssf:newcal07:528,,
 2006-07-0047,2006/07,Promotion d'Honneur,PH Sud,12,2007-03-17,,Olympique Nouméa,ASC Boulouparis,1,4,,,,,,,RSSSF,rsssf:newcal07:533,,
 2006-07-0048,2006/07,Promotion d'Honneur,PH Sud,12,2007-03-17,,AS Tiga Sport,Gaïtcha FC,2,4,,,,,,,RSSSF,rsssf:newcal07:534,,
-2006-07-0049,2006/07,Promotion d'Honneur,PH Sud,12,2007-03-17,,JS Maré,AS Wet,2,4,,,,,,,RSSSF,rsssf:newcal07:535,,
+2006-07-0049,2006/07,Promotion d'Honneur,PH Sud,12,2007-03-17,,JS Maré,AS Wetr,2,4,,,,,,,RSSSF,rsssf:newcal07:535,,
 2006-07-0050,2006/07,Promotion d'Honneur,PH Sud,12,2007-03-17,,JS Ny,AS Mouli,4,1,,,,,,,RSSSF,rsssf:newcal07:536,,
 2006-07-0051,2006/07,Promotion d'Honneur,PH Sud,12,2007-03-17,,CA Saint-Louis,AS Kunié,3,5,,,,,,,RSSSF,rsssf:newcal07:537,,
-2006-07-0052,2006/07,Promotion d'Honneur,PH Sud,13,2007-03-24,,AS Wet,AS Kunié,1,4,,,,,,,RSSSF,rsssf:newcal07:548,,
+2006-07-0052,2006/07,Promotion d'Honneur,PH Sud,13,2007-03-24,,AS Wetr,AS Kunié,1,4,,,,,,,RSSSF,rsssf:newcal07:548,,
 2006-07-0053,2006/07,Promotion d'Honneur,PH Sud,13,2007-03-24,,Olympique Nouméa,Gaïtcha FC,1,2,,,,,,,RSSSF,rsssf:newcal07:549,,
 2006-07-0054,2006/07,Promotion d'Honneur,PH Sud,13,2007-03-24,,AS Mouli,CA Saint-Louis,,,,,vit_m,,,,RSSSF,rsssf:newcal07:550,,vitória do AS Mouli sem placar conhecido (a RSSSF diz só quem venceu)
 2006-07-0055,2006/07,Promotion d'Honneur,PH Sud,13,2007-03-24,,AS Tiga Sport,JS Ny,4,4,,,,,,,RSSSF,rsssf:newcal07:551,,
-2006-07-0056,2006/07,Promotion d'Honneur,PH Sud,15,2007-04-07,,AS Wet,Gaïtcha FC,0,1,,,,,,,RSSSF,rsssf:newcal07:563,,
+2006-07-0056,2006/07,Promotion d'Honneur,PH Sud,15,2007-04-07,,AS Wetr,Gaïtcha FC,0,1,,,,,,,RSSSF,rsssf:newcal07:563,,
 2006-07-0057,2006/07,Promotion d'Honneur,PH Sud,15,2007-04-07,,Olympique Nouméa,JS Ny,2,4,,,,,,,RSSSF,rsssf:newcal07:564,,
 2006-07-0058,2006/07,Promotion d'Honneur,PH Sud,16,2007-04-14,,JS Ny,Gaïtcha FC,,,,,vit_m,,,,RSSSF,rsssf:newcal07:568,,vitória do JS Ny sem placar conhecido (a RSSSF diz só quem venceu)
-2006-07-0059,2006/07,Promotion d'Honneur,PH Sud,16,2007-04-14,,AS Tiga Sport,AS Wet,2,1,,,,,,,RSSSF,rsssf:newcal07:570,,
-2006-07-0060,2006/07,Promotion d'Honneur,PH Sud,14,2007-06-02,,JS Ny,AS Wet,4,1,,,,,,,RSSSF,rsssf:newcal07:589,,
+2006-07-0059,2006/07,Promotion d'Honneur,PH Sud,16,2007-04-14,,AS Tiga Sport,AS Wetr,2,1,,,,,,,RSSSF,rsssf:newcal07:570,,
+2006-07-0060,2006/07,Promotion d'Honneur,PH Sud,14,2007-06-02,,JS Ny,AS Wetr,4,1,,,,,,,RSSSF,rsssf:newcal07:589,,
 2006-07-0061,2006/07,Promotion d'Honneur,PH Sud,14,2007-06-02,,Gaïtcha FC,JS Maré,9,0,,,,,,,RSSSF,rsssf:newcal07:590,,
 2006-07-0062,2006/07,Promotion d'Honneur,PH Sud,14,2007-06-02,,AS Tiga Sport,AS Mouli,3,10,,,,,,,RSSSF,rsssf:newcal07:591,,
 2006-07-0063,2006/07,Promotion d'Honneur,PH Sud,14,2007-06-02,,CA Saint-Louis,Olympique Nouméa,9,0,,,,,,,RSSSF,rsssf:newcal07:592,,
@@ -725,26 +725,26 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0058,2007/08,Promotion d'Honneur,PH Nord,15,2008-03-29,,SC Ponérihouen,AS Grand Nord,12,2,,,,,,,RSSSF,rsssf:newcal08:725,,
 2007-08-0059,2007/08,Promotion d'Honneur,PH Nord,15,2008-05-17,,US Gélima,AS Grand Nord,6,5,,,,,,,RSSSF,rsssf:newcal08:729,,
 2007-08-0060,2007/08,Promotion d'Honneur,PH Sud,4,2007-09-29,,AS Kunié,JS Maré,2,2,,,,,,,RSSSF,rsssf:newcal08:746,,
-2007-08-0061,2007/08,Promotion d'Honneur,PH Sud,,2007-10-07,,AS Wet,FC Auteuil,0,2,,,,,,,RSSSF,rsssf:newcal08:749,,
+2007-08-0061,2007/08,Promotion d'Honneur,PH Sud,,2007-10-07,,AS Wetr,FC Auteuil,0,2,,,,,,,RSSSF,rsssf:newcal08:749,,
 2007-08-0062,2007/08,Promotion d'Honneur,PH Sud,,2007-10-13,,AS Kunié,ASC Boulouparis,2,1,,,,,,,RSSSF,rsssf:newcal08:752,,
-2007-08-0063,2007/08,Promotion d'Honneur,PH Sud,,2007-10-16,,AS Wet,AS Tiga Sport,1,2,,,,,,,RSSSF,rsssf:newcal08:755,,
-2007-08-0064,2007/08,Promotion d'Honneur,PH Sud,,2007-10-20,,AS Wet,Thio Sport,2,0,,,,,,,RSSSF,rsssf:newcal08:758,,RSSSF: [?]
-2007-08-0065,2007/08,Promotion d'Honneur,PH Sud,,2007-10-27,,AS Wet,JS Maré,1,0,,,,,,,RSSSF,rsssf:newcal08:761,,RSSSF: [?]
+2007-08-0063,2007/08,Promotion d'Honneur,PH Sud,,2007-10-16,,AS Wetr,AS Tiga Sport,1,2,,,,,,,RSSSF,rsssf:newcal08:755,,
+2007-08-0064,2007/08,Promotion d'Honneur,PH Sud,,2007-10-20,,AS Wetr,Thio Sport,2,0,,,,,,,RSSSF,rsssf:newcal08:758,,RSSSF: [?]
+2007-08-0065,2007/08,Promotion d'Honneur,PH Sud,,2007-10-27,,AS Wetr,JS Maré,1,0,,,,,,,RSSSF,rsssf:newcal08:761,,RSSSF: [?]
 2007-08-0066,2007/08,Promotion d'Honneur,PH Sud,9,2007-11-03,,AS Mouli,FC Auteuil,5,3,,,,,,,RSSSF,rsssf:newcal08:764,,
-2007-08-0067,2007/08,Promotion d'Honneur,PH Sud,9,2007-11-03,,CA Saint-Louis,AS Wet,,,,,vit_m,,,,RSSSF,rsssf:newcal08:765,,vitória do CA Saint-Louis sem placar conhecido (a RSSSF diz só quem venceu)
+2007-08-0067,2007/08,Promotion d'Honneur,PH Sud,9,2007-11-03,,CA Saint-Louis,AS Wetr,,,,,vit_m,,,,RSSSF,rsssf:newcal08:765,,vitória do CA Saint-Louis sem placar conhecido (a RSSSF diz só quem venceu)
 2007-08-0068,2007/08,Promotion d'Honneur,PH Sud,9,2007-11-03,,USC Nouméa,JS Ny,,,,,vit_m,,,,RSSSF,rsssf:newcal08:766,,vitória do USC Nouméa sem placar conhecido (a RSSSF diz só quem venceu)
 2007-08-0069,2007/08,Promotion d'Honneur,PH Sud,1,2007-11-17,,AS Mouli,JS Ny,4,6,,,,,,,RSSSF,rsssf:newcal08:780,,
 2007-08-0070,2007/08,Promotion d'Honneur,PH Sud,1,2007-11-17,,FC Auteuil,AS Tiga Sport,4,3,,,,,,,RSSSF,rsssf:newcal08:781,,
 2007-08-0071,2007/08,Promotion d'Honneur,PH Sud,1,2007-11-17,,CA Saint-Louis,JS Maré,1,3,,,,,,,RSSSF,rsssf:newcal08:782,,
 2007-08-0072,2007/08,Promotion d'Honneur,PH Sud,1,2007-11-17,,USC Nouméa,ASC Boulouparis,4,1,,,,,,,RSSSF,rsssf:newcal08:783,,
-2007-08-0073,2007/08,Promotion d'Honneur,PH Sud,1,2007-11-17,,AS Kunié,AS Wet,3,1,,,,,,,RSSSF,rsssf:newcal08:784,,
+2007-08-0073,2007/08,Promotion d'Honneur,PH Sud,1,2007-11-17,,AS Kunié,AS Wetr,3,1,,,,,,,RSSSF,rsssf:newcal08:784,,
 2007-08-0074,2007/08,Promotion d'Honneur,PH Sud,7,2007-11-24,,FC Auteuil,AS Kunié,0,1,,,,,,,RSSSF,rsssf:newcal08:787,,
 2007-08-0075,2007/08,Promotion d'Honneur,PH Sud,7,2007-11-24,,USC Nouméa,JS Maré,2,2,,,,,,,RSSSF,rsssf:newcal08:788,,
-2007-08-0076,2007/08,Promotion d'Honneur,PH Sud,7,2007-11-24,,JS Ny,AS Wet,5,4,,,,,,,RSSSF,rsssf:newcal08:789,,
+2007-08-0076,2007/08,Promotion d'Honneur,PH Sud,7,2007-11-24,,JS Ny,AS Wetr,5,4,,,,,,,RSSSF,rsssf:newcal08:789,,
 2007-08-0077,2007/08,Promotion d'Honneur,PH Sud,7,2007-11-24,,AS Mouli,AS Tiga Sport,5,1,,,,,,,RSSSF,rsssf:newcal08:790,,
 2007-08-0078,2007/08,Promotion d'Honneur,PH Sud,7,2007-11-24,,ASC Boulouparis,CA Saint-Louis,1,3,,,,,,,RSSSF,rsssf:newcal08:791,,
 2007-08-0079,2007/08,Promotion d'Honneur,PH Sud,7,2007-12-01,,JS Ny,AS Kunié,6,1,,,,,,,RSSSF,rsssf:newcal08:794,,
-2007-08-0080,2007/08,Promotion d'Honneur,PH Sud,10,2007-12-08,,AS Wet,AS Kunié,0,4,,,,,,,RSSSF,rsssf:newcal08:810,,
+2007-08-0080,2007/08,Promotion d'Honneur,PH Sud,10,2007-12-08,,AS Wetr,AS Kunié,0,4,,,,,,,RSSSF,rsssf:newcal08:810,,
 2007-08-0081,2007/08,Promotion d'Honneur,PH Sud,10,2007-12-08,,JS Maré,CA Saint-Louis,5,3,,,,,,,RSSSF,rsssf:newcal08:811,,
 2007-08-0082,2007/08,Promotion d'Honneur,PH Sud,10,2007-12-08,,AS Tiga Sport,FC Auteuil,7,1,,,,,,,RSSSF,rsssf:newcal08:812,,
 2007-08-0083,2007/08,Promotion d'Honneur,PH Sud,10,2007-12-08,,ASC Boulouparis,USC Nouméa,2,4,,,,,,,RSSSF,rsssf:newcal08:813,,
@@ -752,19 +752,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0085,2007/08,Promotion d'Honneur,PH Sud,11,2008-01-26,,AS Tiga Sport,CA Saint-Louis,2,4,,,,,,,RSSSF,rsssf:newcal08:833,,
 2007-08-0086,2007/08,Promotion d'Honneur,PH Sud,11,2008-01-26,,AS Kunié,JS Ny,3,1,,,,,,,RSSSF,rsssf:newcal08:834,,
 2007-08-0087,2007/08,Promotion d'Honneur,PH Sud,11,2008-01-26,,JS Maré,FC Auteuil,2,2,,,,,,,RSSSF,rsssf:newcal08:835,,
-2007-08-0088,2007/08,Promotion d'Honneur,PH Sud,11,2008-01-26,,AS Wet,USC Nouméa,1,5,,,,,,,RSSSF,rsssf:newcal08:836,,
+2007-08-0088,2007/08,Promotion d'Honneur,PH Sud,11,2008-01-26,,AS Wetr,USC Nouméa,1,5,,,,,,,RSSSF,rsssf:newcal08:836,,
 2007-08-0089,2007/08,Promotion d'Honneur,PH Sud,11,2008-01-26,,ASC Boulouparis,AS Mouli,6,2,,,,,,,RSSSF,rsssf:newcal08:837,,
 2007-08-0090,2007/08,Promotion d'Honneur,PH Sud,12,2008-02-02,,JS Maré,AS Kunié,5,3,,,,,,,RSSSF,rsssf:newcal08:840,,
 2007-08-0091,2007/08,Promotion d'Honneur,PH Sud,12,2008-02-02,,USC Nouméa,CA Saint-Louis,3,0,,,,,,,RSSSF,rsssf:newcal08:841,,
-2007-08-0092,2007/08,Promotion d'Honneur,PH Sud,12,2008-02-02,,AS Mouli,AS Wet,10,1,,,,,,,RSSSF,rsssf:newcal08:842,,RSSSF: [also reporeted 10-2]
+2007-08-0092,2007/08,Promotion d'Honneur,PH Sud,12,2008-02-02,,AS Mouli,AS Wetr,10,1,,,,,,,RSSSF,rsssf:newcal08:842,,RSSSF: [also reporeted 10-2]
 2007-08-0093,2007/08,Promotion d'Honneur,PH Sud,12,2008-02-02,,JS Ny,AS Tiga Sport,4,4,,,,,,,RSSSF,rsssf:newcal08:844,,
 2007-08-0094,2007/08,Promotion d'Honneur,PH Sud,13,2008-03-15,,ASC Boulouparis,FC Auteuil,8,1,,,,,,,RSSSF,rsssf:newcal08:848,,
-2007-08-0095,2007/08,Promotion d'Honneur,PH Sud,14,2008-02-09,,FC Auteuil,AS Wet,4,0,,,,,,,RSSSF,rsssf:newcal08:851,,
+2007-08-0095,2007/08,Promotion d'Honneur,PH Sud,14,2008-02-09,,FC Auteuil,AS Wetr,4,0,,,,,,,RSSSF,rsssf:newcal08:851,,
 2007-08-0096,2007/08,Promotion d'Honneur,PH Sud,14,2008-02-09,,AS Tiga Sport,ASC Boulouparis,6,3,,,,,,,RSSSF,rsssf:newcal08:852,,
 2007-08-0097,2007/08,Promotion d'Honneur,PH Sud,14,2008-02-09,,JS Maré,JS Ny,2,2,,,,,,,RSSSF,rsssf:newcal08:853,,
 2007-08-0098,2007/08,Promotion d'Honneur,PH Sud,14,2008-02-09,,AS Kunié,USC Nouméa,2,4,,,,,,,RSSSF,rsssf:newcal08:854,,
 2007-08-0099,2007/08,Promotion d'Honneur,PH Sud,14,2008-02-09,,CA Saint-Louis,AS Mouli,3,4,,,,,,,RSSSF,rsssf:newcal08:855,,
-2007-08-0100,2007/08,Promotion d'Honneur,PH Sud,15,,,AS Wet,AS Tiga Sport,3,4,,,,,,,RSSSF,rsssf:newcal08:858,,
+2007-08-0100,2007/08,Promotion d'Honneur,PH Sud,15,,,AS Wetr,AS Tiga Sport,3,4,,,,,,,RSSSF,rsssf:newcal08:858,,
 2007-08-0101,2007/08,Promotion d'Honneur,PH Sud,15,,,USC Nouméa,FC Auteuil,1,1,,,,,,,RSSSF,rsssf:newcal08:859,,
 2007-08-0102,2007/08,Promotion d'Honneur,PH Sud,15,2008-03-15,,AS Mouli,JS Maré,7,4,,,,,,,RSSSF,rsssf:newcal08:861,,
 2007-08-0103,2007/08,Promotion d'Honneur,PH Sud,15,2008-03-15,,JS Ny,CA Saint-Louis,8,3,,,,,,,RSSSF,rsssf:newcal08:862,,
@@ -772,12 +772,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0105,2007/08,Promotion d'Honneur,PH Sud,16,,,JS Maré,USC Nouméa,0,5,,,,,,,RSSSF,rsssf:newcal08:868,,
 2007-08-0106,2007/08,Promotion d'Honneur,PH Sud,16,,,AS Tiga Sport,AS Mouli,2,6,,,,,,,RSSSF,rsssf:newcal08:869,,
 2007-08-0107,2007/08,Promotion d'Honneur,PH Sud,16,,,CA Saint-Louis,ASC Boulouparis,2,0,,,,,,,RSSSF,rsssf:newcal08:870,,
-2007-08-0108,2007/08,Promotion d'Honneur,PH Sud,16,,,AS Wet,JS Ny,2,10,,,,,,,RSSSF,rsssf:newcal08:871,,
+2007-08-0108,2007/08,Promotion d'Honneur,PH Sud,16,,,AS Wetr,JS Ny,2,10,,,,,,,RSSSF,rsssf:newcal08:871,,
 2007-08-0109,2007/08,Promotion d'Honneur,PH Sud,11,2008-03-29,,AS Mouli,USC Nouméa,2,0,,,,,,,RSSSF,rsssf:newcal08:882,,
 2007-08-0110,2007/08,Promotion d'Honneur,PH Sud,11,2008-03-29,,JS Maré,AS Tiga Sport,4,11,,,,,,,RSSSF,rsssf:newcal08:883,,
-2007-08-0111,2007/08,Promotion d'Honneur,PH Sud,11,2008-03-29,,ASC Boulouparis,AS Wet,11,3,,,,,,,RSSSF,rsssf:newcal08:884,,
+2007-08-0111,2007/08,Promotion d'Honneur,PH Sud,11,2008-03-29,,ASC Boulouparis,AS Wetr,11,3,,,,,,,RSSSF,rsssf:newcal08:884,,
 2007-08-0112,2007/08,Promotion d'Honneur,PH Sud,17,2008-04-05,,AS Mouli,AS Kunié,6,3,,,,,,,RSSSF,rsssf:newcal08:891,,
-2007-08-0113,2007/08,Promotion d'Honneur,PH Sud,17,2008-04-05,,AS Wet,JS Maré,3,9,,,,,,,RSSSF,rsssf:newcal08:892,,
+2007-08-0113,2007/08,Promotion d'Honneur,PH Sud,17,2008-04-05,,AS Wetr,JS Maré,3,9,,,,,,,RSSSF,rsssf:newcal08:892,,
 2007-08-0114,2007/08,Promotion d'Honneur,PH Sud,17,2008-04-05,,USC Nouméa,AS Tiga Sport,3,1,,,,,,,RSSSF,rsssf:newcal08:893,,
 2007-08-0115,2007/08,Promotion d'Honneur,PH Sud,17,2008-04-05,,JS Ny,ASC Boulouparis,2,3,,,,,,,RSSSF,rsssf:newcal08:894,,
 2007-08-0116,2007/08,Promotion d'Honneur,PH Sud,17,2008-04-05,,CA Saint-Louis,FC Auteuil,2,3,,,,,,,RSSSF,rsssf:newcal08:895,,
@@ -785,7 +785,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0118,2007/08,Promotion d'Honneur,PH Sud,18,2008-04-12,,JS Maré,ASC Boulouparis,9,2,,,,,,,RSSSF,rsssf:newcal08:899,,
 2007-08-0119,2007/08,Promotion d'Honneur,PH Sud,18,2008-04-12,,USC Nouméa,JS Ny,8,3,,,,,,,RSSSF,rsssf:newcal08:900,,
 2007-08-0120,2007/08,Promotion d'Honneur,PH Sud,18,2008-04-12,,AS Kunié,AS Tiga Sport,4,5,,,,,,,RSSSF,rsssf:newcal08:901,,
-2007-08-0121,2007/08,Promotion d'Honneur,PH Sud,18,2008-04-12,,CA Saint-Louis,AS Wet,3,2,,,,,,,RSSSF,rsssf:newcal08:902,,
+2007-08-0121,2007/08,Promotion d'Honneur,PH Sud,18,2008-04-12,,CA Saint-Louis,AS Wetr,3,2,,,,,,,RSSSF,rsssf:newcal08:902,,
 2008-09-0001,2008/09,Promotion d'Honneur,PH Nord,1,2008-11-08,,ES Houaïlou,ACB Poya,6,2,,,,,,,RSSSF,rsssf:newcal09:713,,
 2008-09-0002,2008/09,Promotion d'Honneur,PH Nord,1,2008-11-08,,US Gélima,AS Grand Nord,3,0,,,awd,,,,RSSSF,rsssf:newcal09:714,,"W.O. / decisão fora de campo: placar dado 3-0; RSSSF: [awarded 3-0, forfait Grand Nord]"
 2008-09-0003,2008/09,Promotion d'Honneur,PH Nord,1,2008-11-08,,Entente Gélima,ASL Nickel Népoui,6,5,,,,,,,RSSSF,rsssf:newcal09:715,,
@@ -1034,53 +1034,53 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0058,2009,Promotion d'Honneur,PH Sud,2,2009-07-31,,Ravel'sport,FC Auteuil,3,5,,,,,,,RSSSF,rsssf:newcal2009:438,,
 2009-0059,2009,Promotion d'Honneur,PH Sud,2,2009-07-31,,AS Tiga Sport,ASC Boulouparis,4,2,,,,,,,RSSSF,rsssf:newcal2009:439,,
 2009-0060,2009,Promotion d'Honneur,PH Sud,2,2009-07-31,,USC Nouméa,CA Saint-Louis,0,1,,,,,,,RSSSF,rsssf:newcal2009:440,,
-2009-0061,2009,Promotion d'Honneur,PH Sud,2,2009-07-31,,JS Ny,AS Wet,4,4,,,,,,,RSSSF,rsssf:newcal2009:441,,
+2009-0061,2009,Promotion d'Honneur,PH Sud,2,2009-07-31,,JS Ny,AS Wetr,4,4,,,,,,,RSSSF,rsssf:newcal2009:441,,
 2009-0062,2009,Promotion d'Honneur,PH Sud,3,2009-08-07,,AS Kunié,AS Tiga Sport,3,2,,,,,,,RSSSF,rsssf:newcal2009:444,,
 2009-0063,2009,Promotion d'Honneur,PH Sud,3,2009-08-07,,ASC Boulouparis,USC Nouméa,4,2,,,,,,,RSSSF,rsssf:newcal2009:445,,
 2009-0064,2009,Promotion d'Honneur,PH Sud,3,2009-08-07,,CA Saint-Louis,Ravel'sport,3,0,,,awd,,,,RSSSF,rsssf:newcal2009:446,,"W.O. / decisão fora de campo: placar dado 3-0; RSSSF: [awarded 3-0, Ravel forfeited]"
-2009-0065,2009,Promotion d'Honneur,PH Sud,3,2009-08-07,,FC Auteuil,AS Wet,2,4,,,,,,,RSSSF,rsssf:newcal2009:447,,
+2009-0065,2009,Promotion d'Honneur,PH Sud,3,2009-08-07,,FC Auteuil,AS Wetr,2,4,,,,,,,RSSSF,rsssf:newcal2009:447,,
 2009-0066,2009,Promotion d'Honneur,PH Sud,3,2009-08-07,,FC Thuahaïck,JS Ny,11,2,,,,,,,RSSSF,rsssf:newcal2009:448,,RSSSF: [also reported 11-1]
-2009-0067,2009,Promotion d'Honneur,PH Sud,5,2009-08-22,,CA Saint-Louis,AS Wet,3,1,,,,,,,RSSSF,rsssf:newcal2009:452,,
+2009-0067,2009,Promotion d'Honneur,PH Sud,5,2009-08-22,,CA Saint-Louis,AS Wetr,3,1,,,,,,,RSSSF,rsssf:newcal2009:452,,
 2009-0068,2009,Promotion d'Honneur,PH Sud,5,2009-08-22,,FC Thuahaïck,AS Tiga Sport,1,5,,,,,,,RSSSF,rsssf:newcal2009:453,,
 2009-0069,2009,Promotion d'Honneur,PH Sud,5,2009-08-22,,JS Ny,USC Nouméa,3,3,,,,,,,RSSSF,rsssf:newcal2009:454,,
 2009-0070,2009,Promotion d'Honneur,PH Sud,5,2009-08-22,,ASC Boulouparis,FC Auteuil,3,2,,,,,,,RSSSF,rsssf:newcal2009:455,,
 2009-0071,2009,Promotion d'Honneur,PH Sud,5,2009-11-11,,AS Kunié,Ravel'sport,1,1,,,,,,,RSSSF,rsssf:newcal2009:457,,
 2009-0072,2009,Promotion d'Honneur,PH Sud,6,2009-08-29,,CA Saint-Louis,ASC Boulouparis,2,2,,,,,,,RSSSF,rsssf:newcal2009:461,,
 2009-0073,2009,Promotion d'Honneur,PH Sud,6,2009-08-29,,Ravel'sport,JS Ny,1,3,,,,,,,RSSSF,rsssf:newcal2009:462,,
-2009-0074,2009,Promotion d'Honneur,PH Sud,6,2009-08-29,,AS Wet,AS Tiga Sport,1,2,,,,,,,RSSSF,rsssf:newcal2009:463,,
+2009-0074,2009,Promotion d'Honneur,PH Sud,6,2009-08-29,,AS Wetr,AS Tiga Sport,1,2,,,,,,,RSSSF,rsssf:newcal2009:463,,
 2009-0075,2009,Promotion d'Honneur,PH Sud,6,2009-08-29,,FC Auteuil,AS Kunié,2,4,,,,,,,RSSSF,rsssf:newcal2009:464,,
 2009-0076,2009,Promotion d'Honneur,PH Sud,6,,,USC Nouméa,FC Thuahaïck,,,,,vit_m,,,,RSSSF,rsssf:newcal2009:466,,"vitória do USC Nouméa sem placar conhecido (a RSSSF diz só quem venceu); data desconhecida (RSSSF: ""date?"")"
 2009-0077,2009,Promotion d'Honneur,PH Sud,7,2009-09-05,,FC Thuahaïck,Ravel'sport,2,4,,,,,,,RSSSF,rsssf:newcal2009:469,,
 2009-0078,2009,Promotion d'Honneur,PH Sud,7,2009-09-05,,AS Tiga Sport,USC Nouméa,0,0,,,,,,,RSSSF,rsssf:newcal2009:470,,
 2009-0079,2009,Promotion d'Honneur,PH Sud,7,2009-09-05,,AS Kunié,CA Saint-Louis,1,0,,,,,,,RSSSF,rsssf:newcal2009:471,,RSSSF: [also reported 2-0]
 2009-0080,2009,Promotion d'Honneur,PH Sud,7,2009-09-05,,JS Ny,FC Auteuil,1,3,,,,,,,RSSSF,rsssf:newcal2009:472,,
-2009-0081,2009,Promotion d'Honneur,PH Sud,7,2009-09-05,,ASC Boulouparis,AS Wet,3,1,,,,,,,RSSSF,rsssf:newcal2009:473,,
-2009-0082,2009,Promotion d'Honneur,PH Sud,8,2009-09-12,,AS Wet,USC Nouméa,2,2,,,,,,,RSSSF,rsssf:newcal2009:477,,
+2009-0081,2009,Promotion d'Honneur,PH Sud,7,2009-09-05,,ASC Boulouparis,AS Wetr,3,1,,,,,,,RSSSF,rsssf:newcal2009:473,,
+2009-0082,2009,Promotion d'Honneur,PH Sud,8,2009-09-12,,AS Wetr,USC Nouméa,2,2,,,,,,,RSSSF,rsssf:newcal2009:477,,
 2009-0083,2009,Promotion d'Honneur,PH Sud,8,2009-09-12,,CA Saint-Louis,JS Ny,0,0,,,,,,,RSSSF,rsssf:newcal2009:478,,
 2009-0084,2009,Promotion d'Honneur,PH Sud,8,2009-09-12,,Ravel'sport,AS Tiga Sport,4,0,,,,,,,RSSSF,rsssf:newcal2009:479,,
 2009-0085,2009,Promotion d'Honneur,PH Sud,8,2009-09-12,,ASC Boulouparis,AS Kunié,0,1,,,,,,,RSSSF,rsssf:newcal2009:480,,
 2009-0086,2009,Promotion d'Honneur,PH Sud,8,2009-12-02,,FC Auteuil,FC Thuahaïck,2,2,,,,,,,RSSSF,rsssf:newcal2009:482,,data aproximada (RSSSF)
-2009-0087,2009,Promotion d'Honneur,PH Sud,9,2009-09-19,,AS Kunié,AS Wet,6,0,,,,,,,RSSSF,rsssf:newcal2009:485,,
+2009-0087,2009,Promotion d'Honneur,PH Sud,9,2009-09-19,,AS Kunié,AS Wetr,6,0,,,,,,,RSSSF,rsssf:newcal2009:485,,
 2009-0088,2009,Promotion d'Honneur,PH Sud,9,2009-09-19,,FC Thuahaïck,CA Saint-Louis,1,0,,,,,,,RSSSF,rsssf:newcal2009:486,,RSSSF: [also reported 2-1]
 2009-0089,2009,Promotion d'Honneur,PH Sud,9,2009-09-19,,AS Tiga Sport,FC Auteuil,1,0,,,,,,,RSSSF,rsssf:newcal2009:487,,
 2009-0090,2009,Promotion d'Honneur,PH Sud,9,2009-09-19,,USC Nouméa,Ravel'sport,3,1,,,,,,,RSSSF,rsssf:newcal2009:488,,
 2009-0091,2009,Promotion d'Honneur,PH Sud,9,2009-09-19,,JS Ny,ASC Boulouparis,2,1,,,,,,,RSSSF,rsssf:newcal2009:489,,
-2009-0092,2009,Promotion d'Honneur,PH Sud,10,2009-09-26,,Ravel'sport,AS Wet,3,1,,,,,,,RSSSF,rsssf:newcal2009:492,,
+2009-0092,2009,Promotion d'Honneur,PH Sud,10,2009-09-26,,Ravel'sport,AS Wetr,3,1,,,,,,,RSSSF,rsssf:newcal2009:492,,
 2009-0093,2009,Promotion d'Honneur,PH Sud,10,2009-09-26,,FC Thuahaïck,ASC Boulouparis,2,4,,,,,,,RSSSF,rsssf:newcal2009:493,,
 2009-0094,2009,Promotion d'Honneur,PH Sud,10,2009-09-26,,AS Tiga Sport,CA Saint-Louis,2,1,,,,,,,RSSSF,rsssf:newcal2009:494,,
 2009-0095,2009,Promotion d'Honneur,PH Sud,10,2009-09-26,,USC Nouméa,FC Auteuil,8,0,,,,,,,RSSSF,rsssf:newcal2009:495,,
 2009-0096,2009,Promotion d'Honneur,PH Sud,10,2009-09-26,,JS Ny,AS Kunié,1,6,,,,,,,RSSSF,rsssf:newcal2009:496,,
 2009-0097,2009,Promotion d'Honneur,PH Sud,11,2009-10-03,,FC Thuahaïck,AS Kunié,0,8,,,,,,,RSSSF,rsssf:newcal2009:499,,
-2009-0098,2009,Promotion d'Honneur,PH Sud,11,2009-10-03,,AS Wet,JS Ny,13,2,,,,,,,RSSSF,rsssf:newcal2009:500,,
+2009-0098,2009,Promotion d'Honneur,PH Sud,11,2009-10-03,,AS Wetr,JS Ny,13,2,,,,,,,RSSSF,rsssf:newcal2009:500,,
 2009-0099,2009,Promotion d'Honneur,PH Sud,11,2009-10-03,,FC Auteuil,Ravel'sport,2,6,,,,,,,RSSSF,rsssf:newcal2009:501,,
 2009-0100,2009,Promotion d'Honneur,PH Sud,11,2009-10-03,,CA Saint-Louis,USC Nouméa,1,5,,,,,,,RSSSF,rsssf:newcal2009:502,,
 2009-0101,2009,Promotion d'Honneur,PH Sud,11,2009-10-03,,ASC Boulouparis,AS Tiga Sport,2,1,,,,,,,RSSSF,rsssf:newcal2009:503,,
 2009-0102,2009,Promotion d'Honneur,PH Sud,12,2009-10-10,,AS Tiga Sport,AS Kunié,1,2,,,,,,,RSSSF,rsssf:newcal2009:506,,
 2009-0103,2009,Promotion d'Honneur,PH Sud,12,2009-10-10,,USC Nouméa,ASC Boulouparis,5,0,,,,,,,RSSSF,rsssf:newcal2009:507,,
 2009-0104,2009,Promotion d'Honneur,PH Sud,12,2009-10-10,,Ravel'sport,CA Saint-Louis,4,1,,,,,,,RSSSF,rsssf:newcal2009:508,,
-2009-0105,2009,Promotion d'Honneur,PH Sud,12,2009-10-10,,AS Wet,FC Auteuil,3,3,,,,,,,RSSSF,rsssf:newcal2009:509,,
+2009-0105,2009,Promotion d'Honneur,PH Sud,12,2009-10-10,,AS Wetr,FC Auteuil,3,3,,,,,,,RSSSF,rsssf:newcal2009:509,,
 2009-0106,2009,Promotion d'Honneur,PH Sud,12,2009-10-10,,JS Ny,FC Thuahaïck,10,7,,,,,,,RSSSF,rsssf:newcal2009:510,,
-2009-0107,2009,Promotion d'Honneur,PH Sud,13,2009-10-17,,FC Thuahaïck,AS Wet,2,7,,,,,,,RSSSF,rsssf:newcal2009:513,,
+2009-0107,2009,Promotion d'Honneur,PH Sud,13,2009-10-17,,FC Thuahaïck,AS Wetr,2,7,,,,,,,RSSSF,rsssf:newcal2009:513,,
 2009-0108,2009,Promotion d'Honneur,PH Sud,13,2009-10-17,,CA Saint-Louis,FC Auteuil,4,1,,,,,,,RSSSF,rsssf:newcal2009:514,,
 2009-0109,2009,Promotion d'Honneur,PH Sud,13,2009-10-17,,AS Kunié,USC Nouméa,2,2,,,,,,,RSSSF,rsssf:newcal2009:515,,
 2009-0110,2009,Promotion d'Honneur,PH Sud,13,2009-10-17,,JS Ny,AS Tiga Sport,1,4,,,,,,,RSSSF,rsssf:newcal2009:516,,
@@ -1088,9 +1088,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0112,2009,Promotion d'Honneur,PH Sud,14,2009-10-24,,AS Tiga Sport,FC Thuahaïck,8,0,,,,,,,RSSSF,rsssf:newcal2009:520,,
 2009-0113,2009,Promotion d'Honneur,PH Sud,14,2009-10-24,,Ravel'sport,AS Kunié,1,1,,,,,,,RSSSF,rsssf:newcal2009:521,,
 2009-0114,2009,Promotion d'Honneur,PH Sud,14,2009-10-24,,USC Nouméa,JS Ny,3,4,,,,,,,RSSSF,rsssf:newcal2009:522,,
-2009-0115,2009,Promotion d'Honneur,PH Sud,14,2009-10-24,,AS Wet,CA Saint-Louis,0,3,,,awd,,,,RSSSF,rsssf:newcal2009:523,,"W.O. / decisão fora de campo: placar dado 0-3; RSSSF: [awarded 0-3, forfait Wetr]"
+2009-0115,2009,Promotion d'Honneur,PH Sud,14,2009-10-24,,AS Wetr,CA Saint-Louis,0,3,,,awd,,,,RSSSF,rsssf:newcal2009:523,,"W.O. / decisão fora de campo: placar dado 0-3; RSSSF: [awarded 0-3, forfait Wetr]"
 2009-0116,2009,Promotion d'Honneur,PH Sud,14,2009-10-24,,FC Auteuil,ASC Boulouparis,1,0,,,,,,,RSSSF,rsssf:newcal2009:524,,
-2009-0117,2009,Promotion d'Honneur,PH Sud,15,2009-10-31,,AS Tiga Sport,AS Wet,2,0,,,,,,,RSSSF,rsssf:newcal2009:527,,
+2009-0117,2009,Promotion d'Honneur,PH Sud,15,2009-10-31,,AS Tiga Sport,AS Wetr,2,0,,,,,,,RSSSF,rsssf:newcal2009:527,,
 2009-0118,2009,Promotion d'Honneur,PH Sud,15,2009-10-31,,FC Thuahaïck,USC Nouméa,2,8,,,,,,,RSSSF,rsssf:newcal2009:528,,
 2009-0119,2009,Promotion d'Honneur,PH Sud,15,2009-10-31,,AS Kunié,FC Auteuil,4,2,,,,,,,RSSSF,rsssf:newcal2009:529,,
 2009-0120,2009,Promotion d'Honneur,PH Sud,15,2009-10-31,,JS Ny,Ravel'sport,5,5,,,,,,,RSSSF,rsssf:newcal2009:530,,
@@ -1099,23 +1099,23 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0123,2009,Promotion d'Honneur,PH Sud,16,2009-11-07,,CA Saint-Louis,AS Kunié,1,3,,,,,,,RSSSF,rsssf:newcal2009:535,,
 2009-0124,2009,Promotion d'Honneur,PH Sud,16,2009-11-07,,FC Auteuil,JS Ny,5,2,,,,,,,RSSSF,rsssf:newcal2009:536,,
 2009-0125,2009,Promotion d'Honneur,PH Sud,16,2009-11-07,,USC Nouméa,AS Tiga Sport,1,2,,,,,,,RSSSF,rsssf:newcal2009:537,,
-2009-0126,2009,Promotion d'Honneur,PH Sud,16,2009-11-07,,AS Wet,ASC Boulouparis,2,2,,,,,,,RSSSF,rsssf:newcal2009:538,,
-2009-0127,2009,Promotion d'Honneur,PH Sud,17,2009-11-14,,USC Nouméa,AS Wet,4,0,,,,,,,RSSSF,rsssf:newcal2009:542,,
+2009-0126,2009,Promotion d'Honneur,PH Sud,16,2009-11-07,,AS Wetr,ASC Boulouparis,2,2,,,,,,,RSSSF,rsssf:newcal2009:538,,
+2009-0127,2009,Promotion d'Honneur,PH Sud,17,2009-11-14,,USC Nouméa,AS Wetr,4,0,,,,,,,RSSSF,rsssf:newcal2009:542,,
 2009-0128,2009,Promotion d'Honneur,PH Sud,17,2009-11-14,,AS Tiga Sport,Ravel'sport,0,0,,,,,,,RSSSF,rsssf:newcal2009:543,,
 2009-0129,2009,Promotion d'Honneur,PH Sud,17,2009-11-14,,FC Thuahaïck,FC Auteuil,2,5,,,,,,,RSSSF,rsssf:newcal2009:544,,
 2009-0130,2009,Promotion d'Honneur,PH Sud,17,2009-11-14,,JS Ny,CA Saint-Louis,4,2,,,,,,,RSSSF,rsssf:newcal2009:545,,
 2009-0131,2009,Promotion d'Honneur,PH Sud,17,2009-12-12,,AS Kunié,ASC Boulouparis,3,0,,,awd,,,,RSSSF,rsssf:newcal2009:547,,"W.O. / decisão fora de campo: placar dado 3-0; RSSSF: [awarded 3-0, Boulouparis forfeited]"
 2009-0132,2009,Promotion d'Honneur,PH Sud,18,2009-11-21,,FC Auteuil,AS Tiga Sport,1,4,,,,,,,RSSSF,rsssf:newcal2009:550,,
 2009-0133,2009,Promotion d'Honneur,PH Sud,18,2009-11-21,,CA Saint-Louis,FC Thuahaïck,2,2,,,,,,,RSSSF,rsssf:newcal2009:551,,
-2009-0134,2009,Promotion d'Honneur,PH Sud,18,2009-11-21,,AS Wet,AS Kunié,1,2,,,,,,,RSSSF,rsssf:newcal2009:552,,
+2009-0134,2009,Promotion d'Honneur,PH Sud,18,2009-11-21,,AS Wetr,AS Kunié,1,2,,,,,,,RSSSF,rsssf:newcal2009:552,,
 2009-0135,2009,Promotion d'Honneur,PH Sud,18,2009-11-21,,Ravel'sport,USC Nouméa,1,2,,,,,,,RSSSF,rsssf:newcal2009:553,,
 2009-0136,2009,Promotion d'Honneur,PH Sud,18,2009-11-21,,ASC Boulouparis,JS Ny,5,4,,,,,,,RSSSF,rsssf:newcal2009:554,,
-2009-0137,2009,Promotion d'Honneur,PH Sud,1,2009-11-28,,AS Wet,Ravel'sport,4,1,,,,,,,RSSSF,rsssf:newcal2009:557,,
+2009-0137,2009,Promotion d'Honneur,PH Sud,1,2009-11-28,,AS Wetr,Ravel'sport,4,1,,,,,,,RSSSF,rsssf:newcal2009:557,,
 2009-0138,2009,Promotion d'Honneur,PH Sud,1,2009-11-28,,ASC Boulouparis,FC Thuahaïck,4,2,,,,,,,RSSSF,rsssf:newcal2009:558,,
 2009-0139,2009,Promotion d'Honneur,PH Sud,1,2009-11-28,,CA Saint-Louis,AS Tiga Sport,1,2,,,,,,,RSSSF,rsssf:newcal2009:559,,
 2009-0140,2009,Promotion d'Honneur,PH Sud,1,2009-11-28,,FC Auteuil,USC Nouméa,2,2,,,,,,,RSSSF,rsssf:newcal2009:560,,
 2009-0141,2009,Promotion d'Honneur,PH Sud,1,2009-11-28,,AS Kunié,JS Ny,3,0,,,awd,,,,RSSSF,rsssf:newcal2009:561,,"W.O. / decisão fora de campo: placar dado 3-0; RSSSF: [awarded 3-0, Ny forfeited]"
-2009-0142,2009,Promotion d'Honneur,PH Sud,4,2009-12-05,,AS Wet,FC Thuahaïck,4,1,,,,,,,RSSSF,rsssf:newcal2009:564,,
+2009-0142,2009,Promotion d'Honneur,PH Sud,4,2009-12-05,,AS Wetr,FC Thuahaïck,4,1,,,,,,,RSSSF,rsssf:newcal2009:564,,
 2009-0143,2009,Promotion d'Honneur,PH Sud,4,2009-12-05,,FC Auteuil,CA Saint-Louis,1,8,,,,,,,RSSSF,rsssf:newcal2009:565,,
 2009-0144,2009,Promotion d'Honneur,PH Sud,4,2009-12-05,,USC Nouméa,AS Kunié,2,2,,,,,,,RSSSF,rsssf:newcal2009:566,,
 2009-0145,2009,Promotion d'Honneur,PH Sud,4,2009-12-05,,AS Tiga Sport,JS Ny,3,0,,,awd,,,,RSSSF,rsssf:newcal2009:567,,"W.O. / decisão fora de campo: placar dado 3-0; RSSSF: [awarded 3-0, Ny forfeited]"
@@ -1133,33 +1133,33 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0011,2010,Promotion d'Honneur,PH Nord,3,2010-03-27,,FC Koh,RC Poindimié,4,4,,,,,,,RSSSF,rsssf:newcal2010:405,,
 2010-0012,2010,Promotion d'Honneur,PH Nord,3,2010-03-27,,ACB Poya,AS Témala-Ouélisse,0,1,,,,,,,RSSSF,rsssf:newcal2010:406,,
 2010-0013,2010,Promotion d'Honneur,PH Sud,1,2010-02-26,,FC Bélep,USC Nouméa,2,4,,,,,,,RSSSF,rsssf:newcal2010:445,,
-2010-0014,2010,Promotion d'Honneur,PH Sud,1,2010-02-26,,AS Wet,FC Thuahaïck,,,,,n/p,,,,RSSSF,rsssf:newcal2010:446,,anulado (placar em campo 4-2); não vale na tabela; RSSSF: [annulled]
+2010-0014,2010,Promotion d'Honneur,PH Sud,1,2010-02-26,,AS Wetr,FC Thuahaïck,,,,,n/p,,,,RSSSF,rsssf:newcal2010:446,,anulado (placar em campo 4-2); não vale na tabela; RSSSF: [annulled]
 2010-0015,2010,Promotion d'Honneur,PH Sud,1,2010-02-27,,CA Saint-Louis,Thio Sport,0,11,,,,,,,RSSSF,rsssf:newcal2010:448,,
 2010-0016,2010,Promotion d'Honneur,PH Sud,1,2010-02-27,,FC Auteuil,AS Tiga Sport,3,11,,,,,,,RSSSF,rsssf:newcal2010:449,,
 2010-0017,2010,Promotion d'Honneur,PH Sud,1,2010-03-10,,ASC Boulouparis,Ravel'sport,,,,,vit_m,,,,RSSSF,rsssf:newcal2010:451,,vitória do ASC Boulouparis sem placar conhecido (a RSSSF diz só quem venceu); data aproximada (RSSSF)
-2010-0018,2010,Promotion d'Honneur,PH Sud,2,2010-03-06,,Thio Sport,AS Wet,4,2,,,,,,,RSSSF,rsssf:newcal2010:454,,
+2010-0018,2010,Promotion d'Honneur,PH Sud,2,2010-03-06,,Thio Sport,AS Wetr,4,2,,,,,,,RSSSF,rsssf:newcal2010:454,,
 2010-0019,2010,Promotion d'Honneur,PH Sud,2,2010-03-06,,FC Thuahaïck,ASC Boulouparis,,,,,n/p,,,,RSSSF,rsssf:newcal2010:455,,anulado (placar em campo 0-2); não vale na tabela; RSSSF: [annulled]
 2010-0020,2010,Promotion d'Honneur,PH Sud,2,2010-03-06,,Ravel'sport,FC Bélep,1,6,,,,,,,RSSSF,rsssf:newcal2010:456,,
 2010-0021,2010,Promotion d'Honneur,PH Sud,2,2010-03-06,,AS Tiga Sport,CA Saint-Louis,6,0,,,,,,,RSSSF,rsssf:newcal2010:457,,
 2010-0022,2010,Promotion d'Honneur,PH Sud,2,2010-03-06,,USC Nouméa,FC Auteuil,3,2,,,,,,,RSSSF,rsssf:newcal2010:458,,
 2010-0023,2010,Promotion d'Honneur,PH Sud,3,2010-03-13,,Thio Sport,FC Thuahaïck,,,,,n/p,,,,RSSSF,rsssf:newcal2010:462,,anulado (placar em campo 16-1); não vale na tabela; RSSSF: [annulled]
 2010-0024,2010,Promotion d'Honneur,PH Sud,3,2010-03-13,,FC Bélep,ASC Boulouparis,0,2,,,,,,,RSSSF,rsssf:newcal2010:463,,
-2010-0025,2010,Promotion d'Honneur,PH Sud,3,2010-03-13,,AS Wet,AS Tiga Sport,1,3,,,,,,,RSSSF,rsssf:newcal2010:464,,
+2010-0025,2010,Promotion d'Honneur,PH Sud,3,2010-03-13,,AS Wetr,AS Tiga Sport,1,3,,,,,,,RSSSF,rsssf:newcal2010:464,,
 2010-0026,2010,Promotion d'Honneur,PH Sud,3,2010-03-14,,CA Saint-Louis,USC Nouméa,0,2,,,,,,,RSSSF,rsssf:newcal2010:466,,
 2010-0027,2010,Promotion d'Honneur,PH Sud,3,2010-03-14,,FC Auteuil,Ravel'sport,7,1,,,,,,,RSSSF,rsssf:newcal2010:467,,
-2010-0028,2010,Promotion d'Honneur,PH Sud,4,2010-03-20,,USC Nouméa,AS Wet,1,2,,,,,,,RSSSF,rsssf:newcal2010:470,,
+2010-0028,2010,Promotion d'Honneur,PH Sud,4,2010-03-20,,USC Nouméa,AS Wetr,1,2,,,,,,,RSSSF,rsssf:newcal2010:470,,
 2010-0029,2010,Promotion d'Honneur,PH Sud,4,2010-03-20,,AS Tiga Sport,FC Thuahaïck,,,,,n/p,,,,RSSSF,rsssf:newcal2010:471,,anulado (placar em campo 9-2); não vale na tabela; RSSSF: [annulled]
 2010-0030,2010,Promotion d'Honneur,PH Sud,4,2010-03-20,,Ravel'sport,CA Saint-Louis,0,3,,,,,,,RSSSF,rsssf:newcal2010:472,,
 2010-0031,2010,Promotion d'Honneur,PH Sud,4,2010-03-20,,FC Bélep,FC Auteuil,2,1,,,,,,,RSSSF,rsssf:newcal2010:473,,
 2010-0032,2010,Promotion d'Honneur,PH Sud,4,2010-03-20,,ASC Boulouparis,Thio Sport,0,5,,,,,,,RSSSF,rsssf:newcal2010:474,,
 2010-0033,2010,Promotion d'Honneur,PH Sud,5,2010-03-27,,FC Thuahaïck,USC Nouméa,,,,,n/p,,,,RSSSF,rsssf:newcal2010:478,,anulado (placar em campo 2-9); não vale na tabela; RSSSF: [annulled]
-2010-0034,2010,Promotion d'Honneur,PH Sud,5,2010-03-27,,AS Wet,Ravel'sport,4,1,,,,,,,RSSSF,rsssf:newcal2010:479,,
+2010-0034,2010,Promotion d'Honneur,PH Sud,5,2010-03-27,,AS Wetr,Ravel'sport,4,1,,,,,,,RSSSF,rsssf:newcal2010:479,,
 2010-0035,2010,Promotion d'Honneur,PH Sud,5,2010-03-27,,Thio Sport,AS Tiga Sport,3,2,,,,,,,RSSSF,rsssf:newcal2010:480,,
 2010-0036,2010,Promotion d'Honneur,PH Sud,5,2010-03-28,,CA Saint-Louis,FC Bélep,1,2,,,,,,,RSSSF,rsssf:newcal2010:482,,
 2010-0037,2010,Promotion d'Honneur,PH Sud,5,2010-03-28,,FC Auteuil,ASC Boulouparis,1,1,,,,,,,RSSSF,rsssf:newcal2010:483,,
 2010-0038,2010,Promotion d'Honneur,PH Sud,6,2010-04-03,,ASC Boulouparis,AS Tiga Sport,0,6,,,,,,,RSSSF,rsssf:newcal2010:490,,
 2010-0039,2010,Promotion d'Honneur,PH Sud,6,2010-04-03,,USC Nouméa,Thio Sport,3,2,,,,,,,RSSSF,rsssf:newcal2010:491,,
-2010-0040,2010,Promotion d'Honneur,PH Sud,6,2010-04-03,,FC Bélep,AS Wet,2,2,,,,,,,RSSSF,rsssf:newcal2010:492,,
+2010-0040,2010,Promotion d'Honneur,PH Sud,6,2010-04-03,,FC Bélep,AS Wetr,2,2,,,,,,,RSSSF,rsssf:newcal2010:492,,
 2010-0041,2010,Promotion d'Honneur,PH Sud,6,2010-04-11,,FC Auteuil,CA Saint-Louis,3,2,,,,,,,RSSSF,rsssf:newcal2010:494,,
 2014-0001,2014,Promotion d'Honneur,Championnat des Îles,,,,ES Wacaélé,FC Lito,3,1,,,,,,,RSSSF,rsssf:newcal2014:372,,final
 2016-0001,2016,Promotion d'Honneur,Championnat des Îles,,2016-11-12,,Trio Kedeigne,Étoile de Banoutr,2,0,,,,,,,RSSSF,rsssf:newcal2016:486,,semifinal

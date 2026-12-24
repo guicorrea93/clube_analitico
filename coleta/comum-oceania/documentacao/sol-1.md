@@ -74,7 +74,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Pontos por vitória:**
 
-- 2000 a 2002: 
+- 2000 a 2002: não se aplica (mata-mata ou sem tabela)
 - 2003 a 2025: 3
 
 **Nome oficial:**

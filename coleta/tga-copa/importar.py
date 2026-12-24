@@ -73,6 +73,14 @@ CORRIGE: dict[tuple, dict] = {
                                                           "pênaltis: o 4-3 da RSSSF pode incluir os pênaltis"},
     (2020, "Ha'ateiho", "awd", "Fasi & Afi"): {"especial": "awd", "gm": None, "gv": None, "vencedor": None,
                                                "obs": "derrota dada aos dois (\"awarded 0-3 loss against both\")"},
+    # revisão de 23/12/2026 (chave: página e linha da RSSSF)
+    # D-170: o Nukuhetulu passou nas oitavas de 2020 (joga as quartas, a semifinal de 5º-8º e o jogo do 5º lugar)
+    ("tonga2020", 276): {"pm": 4, "pv": 5, "vencedor": "v",
+                         "obs": "o Nukuhetulu passou nos pênaltis: a RSSSF escreve 5-4 para o "
+                                "Lotoha'apai, mas o Nukuhetulu jogou as quartas e a disputa de 5º a 8º (D-170)"},
+    # TGAC-003: a data está na própria linha da RSSSF ("6- 8-1988 Ngele'ia 3-3 Navutoka")
+    ("tonga88", 20): {"especial": "awd", "gm": None, "gv": None, "vencedor": "m", "data": "1988-08-06",
+                      "obs": "3-3 em campo; a taça foi dada ao Ngele'ia porque o Navutoka se recusou a jogar a prorrogação"},
 }
 OBS = {
     1981: "só o campeão (lista da RSSSF)", 1982: "só o campeão (lista da RSSSF)", 1983: "só o campeão (lista da RSSSF)",
@@ -174,7 +182,7 @@ def ler(ano: int) -> tuple[list[dict], list[str]]:
 
 
 def resolver(j: dict) -> None:
-    c = CORRIGE.get((j["ano"], j["nome_m"], j["res"], j["nome_v"]), {})
+    c = CORRIGE.get((j["pagina"], j["linha"])) or CORRIGE.get((j["ano"], j["nome_m"], j["res"], j["nome_v"]), {})
     j["m"], j["v"] = clube(j["nome_m"], j["ano"]), clube(j["nome_v"], j["ano"])
     j.update({"gm": None, "gv": None, "pm": None, "pv": None, "esp": "", "venc": None, "obs": []})
     nota = j["nota"].replace("[", " ").replace("]", " ")
@@ -195,7 +203,7 @@ def resolver(j: dict) -> None:
         j["esp"], j["gm"], j["gv"] = "awd", int(ma[1]), int(ma[2])
         j["obs"].append(f"W.O.: o {clube(ma[3], j['ano'])} não compareceu; placar dado {j['gm']}-{j['gv']}")
     if c:
-        for k, kk in (("especial", "esp"), ("gm", "gm"), ("gv", "gv")):
+        for k, kk in (("especial", "esp"), ("gm", "gm"), ("gv", "gv"), ("pm", "pm"), ("pv", "pv"), ("data", "data")):
             if k in c:
                 j[kk] = c[k]
         if "vencedor" in c:

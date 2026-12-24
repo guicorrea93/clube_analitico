@@ -6,8 +6,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1981,1,Avatiu,,,,,,,,,campeao,só o campeão (lista de campeões),
 1982,1,Avatiu,,,,,,,,,campeao,só o campeão (lista de campeões),
 1983,1,Nikao Sokattak,,,,,,,,,campeao,só o campeão (lista de campeões),
-1984,1,Titikaveka,1,1,0,0,6,1,3,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
-1984,2,Puaikura,1,0,0,1,1,6,0,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1984,1,Titikaveka,,,,,,,,,campeao,só o campeão (lista de campeões),
 1985,1,Puaikura,,,,,,,,,campeao,só o campeão (lista de campeões),
 1991,1,Takuvaine,,,,,,,,,campeao,só o campeão (lista de campeões),
 1992,1,Avatiu,,,,,,,,,campeao,só o campeão (lista de campeões),
@@ -51,10 +50,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2010,5,Takuvaine,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 2010,6,Avatiu,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 2010,7,Puaikura,1,0,0,1,1,8,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
-2011,1,Nikao Sokattak,3,2,1,0,1,0,7,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
-2011,2,Tupapa Maraerenga,2,1,0,1,0,1,3,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
-2011,3,Takuvaine,2,1,0,1,3,1,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
-2011,4,Titikaveka,2,1,0,1,0,0,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2011,1,Nikao Sokattak,3,2,1,0,5,0,7,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2011,2,Tupapa Maraerenga,2,1,0,1,5,2,3,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2011,3,Takuvaine,2,1,0,1,4,6,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
+2011,4,Titikaveka,2,1,0,1,0,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
 2011,5,Matavera,1,0,1,0,0,0,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 2011,6,Puaikura,1,0,0,1,0,0,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 2011,7,Avatiu,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final

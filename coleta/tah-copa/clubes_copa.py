@@ -26,7 +26,7 @@ chave = clubes_tah.chave
 
 T, M = "Tahiti", "Mooréa"
 EXTRA: dict[str, tuple[str, str]] = {
-    "ASPT": ("", T), "ASTG": ("", T), "AS Arearii": ("Rurutu", "Austrais"), "AS Hitiaa": ("Hitiaa", T),
+    "ASTG": ("", T), "AS Arearii": ("Rurutu", "Austrais"), "AS Hitiaa": ("Hitiaa", T),
     "AS Jeunesse Marquisienne": ("Taiohae", "Marquesas"), "AS Mahaena": ("Mahaena", T), "AS Mahitoa": ("", T),
     "AS Maire Nui": ("", T), "AS Mapua Ura": ("", T), "AS Naiki": ("", T), "AS Otesse": ("", T),
     "AS Poumaka": ("", "Marquesas"), "AS Saint-Étienne (Ua Pou)": ("Hakahau", "Marquesas"), "AS Samine": ("Uturoa", "Raiatea"),
@@ -41,7 +41,8 @@ CLUBES = {**clubes_tah.CLUBES, **EXTRA}
 
 # (regex sobre chave(nome) sem "as " e sem os parênteses, nome, ano inicial, ano final); antes da tah-1
 REGRAS: list[tuple[str, str, int, int]] = [
-    (r"^a s p t$", "ASPT", 1900, 2100), (r"^a s t g$", "ASTG", 1900, 2100),
+    (r"^a s p t$", "AS PTT", 1900, 2100),   # "A.S.P.T. aka A.S. Postes" (RSSSF tahiti69 e tahiti70; TAHC-003)
+    (r"^a s t g$", "ASTG", 1900, 2100),
     (r"^c a i c t$", "CAICT", 1900, 2100), (r"^marine$", "Marine", 1900, 2100),
     (r"^ent tefana c s a$", "Entente Tefana/CSA", 1900, 2100),
     (r"^paea$", "AS Manu-Ura", 1969, 1971), (r"^papeari$", "Papeari", 1900, 1999),

@@ -4,7 +4,7 @@ Gerado por `python coleta/tah-copa/importar.py`. Pacote em `data/coleta/tah-copa
 
 ## Resumo
 
-- 82 edições (1938 a 2026; não houve em 1993; 2020 sem campeão), 612 jogos, 2522 gols, 71 clubes (38 que só jogam a copa).
+- 82 edições (1938 a 2026; não houve em 1993; 2020 sem campeão), 612 jogos, 2522 gols, 70 clubes (37 que só jogam a copa).
 - Escopo aprovado pelo Guilherme em 16/12/2026 (docstring de `coleta/tah-copa/importar.py`): a copa da FTF pela lista principal da RSSSF; até 1998 quase só o campeão e a final; 1969/70, 1970 e 1999-2026 com o mata-mata das páginas de temporada; a "Coupe de Tahiti" paralela de 2001 a 2006 fica de fora.
 
 ## Fontes
@@ -91,7 +91,7 @@ Gerado por `python coleta/tah-copa/importar.py`. Pacote em `data/coleta/tah-copa
 | 2015/16 | 18 | 70 | AS Dragon | AS Vénus | mata-mata, a partir de: 1ª fase |
 | 2016/17 | 19 | 97 | AS Tefana | AS Tamarii Temanava | mata-mata, a partir de: 1ª fase |
 | 2017/18 | 19 | 108 | AS Dragon | AS Vénus | mata-mata, a partir de: 1ª fase |
-| 2018/19 | 15 | 75 | AS Vénus | AS Tefana | mata-mata, a partir de: 1ª fase |
+| 2018/19 | 15 | 75 | AS Vénus | AS Tefana | mata-mata, a partir de: oitavas de final |
 | 2019/20 | 21 | 128 | - | - | mata-mata, a partir de: 1ª fase |
 | 2021 | 23 | 92 | AS Vénus | AS Pirae | mata-mata, a partir de: 1ª fase |
 | 2022 | 24 | 117 | AS Vénus | AS Dragon | mata-mata, a partir de: 1ª fase |
@@ -106,7 +106,7 @@ Gerado por `python coleta/tah-copa/importar.py`. Pacote em `data/coleta/tah-copa
 - 1966: a final foi em dezembro de 1965 (RSSSF).
 - 1968: a final também aparece como 4-1 (RSSSF).
 - 1969: a edição 1969/70 (final em 08/02/1970); jogos de desempate repetidos depois de empate.
-- 2000: a RSSSF tem só parte dos jogos e dois "Tiaré" diferentes nos 16-avos (um do Taiti, outro de Mooréa): os dois jogos com "Tiaré" ficam de fora.
+- 2000: a RSSSF tem só parte dos jogos e dois "Tiaré" diferentes nos 16-avos (um do Taiti, outro de Mooréa): os dois jogos com "Tiaré" ficam de fora; a RSSSF põe o AS Pirae perdendo nas oitavas ("Central Sport (Div 1) 2-1 AS Pirae") e jogando a semifinal e a final, que ganhou (contradição da página; TAHC-002).
 - 2001: a RSSSF põe o Pirae perdendo nas oitavas (2-1 para o Juventus) e jogando a semifinal ("apparently Pirae progressed after all?!"); a Wikipédia em francês dá a final 2-1 (a RSSSF, 2-2 e 6-5 nos pênaltis); a RSSSF chama esta copa de "Coupe de Tahiti 2001" na página do ano e de Coupe de Polynésie na lista.
 - 2004: a Wikipédia em francês põe como final de 2004 a da outra copa (Tefana 1-1 Pirae, 5-4 nos pênaltis); vale a lista da RSSSF (Dragon 1-0 Manu Ura).
 - 2010: a RSSSF põe as oitavas em 9 e 10 de outubro, antes da 2ª fase (novembro): ficam sem data.
@@ -138,12 +138,7 @@ Gerado por `python coleta/tah-copa/importar.py`. Pacote em `data/coleta/tah-copa
 
 ## Conferência (lista da RSSSF, Wikipédia e FTF)
 
-- 2017, Semifinal: AS Tamarii Temanava x AS Dragon: data RSSSF 2017-05-25, FTF 2017-05-24
-- 2017, Semifinal: AS Tefana x Central Sport: data RSSSF 2017-05-25, FTF 2017-05-24
-- 2020, Quartas de final: AS Vénus x AS Tohiea: data RSSSF 2020-02-20, FTF 2020-02-19
-- 2020, Quartas de final: AS Tiare Tahiti x AS Pirae: data RSSSF 2020-02-20, FTF 2020-02-19
-- 2020, Quartas de final: Central Sport x AS Taravao AC: data RSSSF 2020-02-24, FTF 2020-02-28
-- 2020, Quartas de final: AS Jeunes Tahitiens x AS Mataiea: data RSSSF 2020-02-24, FTF 2020-02-28
+- Tudo bate.
 
 ## O que não deu para coletar
 

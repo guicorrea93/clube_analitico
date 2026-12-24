@@ -4,8 +4,8 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 ## 1. O que temos
 
-- **Edições:** 45, de 1950 a 2026; 17 sem jogos.
-- **Jogos:** 104 (95 com placar); **gols:** 384; **gols com autor:** 0 (0%); **cartões:** 0.
+- **Edições:** 45, de 1950 a 2026; 18 sem jogos.
+- **Jogos:** 103 (96 com placar); **gols:** 387; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 8; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 45 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 66d93b53.
@@ -51,10 +51,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1950s | 1 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 2 | 0 | — | — | — | — | — | — | — | — |
-| 1980s | 6 | 1 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 6 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 9 | 4 | 25% | 0% | 0% | 0% | 25% | 0% | 0% | 0.0 |
 | 2000s | 10 | 10 | 60% | 0% | 0% | 0% | 20% | 0% | 0% | 0.0 |
-| 2010s | 10 | 54 | 67% | 0% | 0% | 6% | 6% | 0% | 0% | 0.0 |
+| 2010s | 10 | 54 | 74% | 0% | 0% | 6% | 6% | 0% | 0% | 0.0 |
 | 2020s | 7 | 35 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
@@ -63,11 +63,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Número de clubes:**
 
-- 1950 a 1997:  clubes
+- 1950 a 1997: sem a informação (só o campeão ou só a final)
 - 1998/99: 4 clubes
-- 1999 a 2005:  clubes
+- 1999 a 2005: sem a informação (só o campeão ou só a final)
 - 2006: 6 clubes
-- 2007 a 2009:  clubes
+- 2007 a 2009: sem a informação (só o campeão ou só a final)
 - 2010 a 2011: 7 clubes
 - 2012: 4 clubes
 - 2013: 7 clubes
@@ -77,7 +77,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Pontos por vitória:**
 
-- 1950 a 2026: 
+- 1950 a 2026: não se aplica (mata-mata ou sem tabela)
 
 **Nome oficial:**
 
@@ -85,9 +85,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Formato** (fases na ordem, do edicoes.csv):
 
-- 1950 a 1983: só o campeão (lista da RSSSF)
-- 1984: só a final
-- 1985 a 1997: só o campeão (lista da RSSSF)
+- 1950 a 1997: só o campeão (lista da RSSSF)
 - 1998/99: mata-mata, a partir de: semifinal
 - 1999 a 2004: só a final
 - 2005: só o campeão (lista da RSSSF)
@@ -128,18 +126,18 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 28 edições
-- só o campeão: 17 edições
+- calculada: 27 edições
+- só o campeão: 18 edições
 
 **Observações das edições:**
 
-- 1984: a RSSSF tem só a final
+- 1984: só o campeão: a RSSSF dá a final da copa (Titikaveka 6-1 Arorangi) igual à final da Round Cup (cok-1), sem data; parece o mesmo jogo, que fica só na cok-1 (D-169, 23/12/2026)
 - 1985: o campeão aparece como Arorangi FC, hoje Puaikura (a RSSSF soma os títulos)
 - 1998/99: a RSSSF chama a edição de "Cup 1998/99"; o Arorangi B (time reserva) jogou a semifinal
 - 1999: "officially 1999 edition" (RSSSF); a final foi em 29/01/2000
 - 2006: a RSSSF não tem as semifinais
 - 2011: 3 jogos só com o vencedor ("bt"/"lt" na RSSSF)
-- 2016: a final de 16/12 foi abandonada no 1º tempo (1-0) pelo mau tempo e repetida em 21/12
+- 2016: a final de 17/12 (16/12 na RSSSF) foi abandonada no 1º tempo (1-0) pelo mau tempo e repetida em 21/12
 - 2018: o Titikaveka passou às semifinais como melhor perdedor das quartas
 - 2025: a Wikipédia em inglês ("2025 Cook Islands Cup") dá outra 1ª fase (Puaikura 1-0 Titikaveka, Avatiu 1-2 Matavera) e o Puaikura na semifinal; vale a RSSSF
 
@@ -166,7 +164,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1981 | Avatiu | — |
 | 1982 | Avatiu | — |
 | 1983 | Nikao Sokattak | — |
-| 1984 | Titikaveka | Puaikura |
+| 1984 | Titikaveka | — |
 | 1985 | Puaikura | — |
 | 1991 | Takuvaine | — |
 | 1992 | Avatiu | — |
@@ -217,17 +215,30 @@ Registradas em `coleta/cok-copa/explicacoes.py`; cada uma também aparece no rel
 
 ### Identidade dos clubes
 
-Regras em `coleta/cok-copa/clubes_cok.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
+Regras em `coleta/cok-1/clubes_cok.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
 
 ```
+Identidade dos clubes das Ilhas Cook (cok-1): todos de Rarotonga; cada grafia da RSSSF vira um clube, com a vila (cidade)
+e a ilha (região).
 
+Decisões aprovadas pelo Guilherme em 02/12/2026, depois de pesquisa a fundo (RSSSF, Wikipédia, ogol, federação):
+- "Puaikura" = Arorangi FC (renomeado em 2013; a RSSSF soma os títulos: "Puaikura FC [includes Arorangi FC]"; em 2001 a
+  página usa os dois nomes);
+- "Nikao Sokattak" (Nikao, Sokattack, Sokattack Nikao, Nikao Sokattack);
+- "Tupapa Maraerenga" (Tupapa, Tupapa FC);
+- "Matavera" = Matavera-Ngatangiia (o nome desde 2019; mesmo código no ogol);
+- Avatiu, Takuvaine, Titikaveka; "PTC Coconuts" (campeão de 1995) é clube à parte;
+- times B: em 2000 a liga teve times A e B de Nikao, Avatiu e Arorangi; os A são o próprio clube, e os B entram como clubes à
+  parte, só nesse ano ("Nikao Sokattak B", "Avatiu B", "Puaikura B").
+
+Uso: clube(nome, ano) -> nome de exibição (ou None).
 ```
 
 ## 8. O que não deu para coletar
 
-- **Edições sem jogos** (17): 1950, 1978, 1979, 1980, 1981, 1982, 1983, 1985, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 2005, 2008.
-- **Décadas com menos da metade dos gols com autor:** 1980s, 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Edições sem jogos** (18): 1950, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 2005, 2008.
+- **Décadas com menos da metade dos gols com autor:** 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos

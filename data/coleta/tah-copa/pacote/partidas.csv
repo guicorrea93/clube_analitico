@@ -27,7 +27,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1969-0003,1969/70,Primeira fase preliminar,,,1969-12-14,,AS Mataiea,AS Vairao,13,0,,,,,,,RSSSF,rsssf:tahiti69:187,,
 1969-0004,1969/70,Primeira fase preliminar,,,1969-12-14,,AS Pueu,AS Papenoo,2,0,,,,,,,RSSSF,rsssf:tahiti69:188,,
 1969-0005,1969/70,Primeira fase preliminar,,,1969-12-18,,AS Tautira,AS Pirae,,,,,vit_v,,,,RSSSF,rsssf:tahiti69:190,,vitória do AS Pirae sem placar conhecido (a RSSSF diz só quem venceu)
-1969-0006,1969/70,Segunda fase preliminar,,,1969-12-21,,Z'Alamort,ASPT,3,1,,,,,,,RSSSF,rsssf:tahiti69:194,,
+1969-0006,1969/70,Segunda fase preliminar,,,1969-12-21,,Z'Alamort,AS PTT,3,1,,,,,,,RSSSF,rsssf:tahiti69:194,,
 1969-0007,1969/70,Segunda fase preliminar,,,1969-12-21,,AS Vaiete,AS Mataiea,7,1,,,,,,,RSSSF,rsssf:tahiti69:195,,
 1969-0008,1969/70,Segunda fase preliminar,,,1969-12-21,,AS Pirae,Papeari,,,,,abd,,,,RSSSF,rsssf:tahiti69:196,,abandonado com 2-1; jogado de novo em 28/12
 1969-0009,1969/70,Segunda fase preliminar,,,1969-12-21,,AS Racing,AS Pueu,4,1,,,,,,,RSSSF,rsssf:tahiti69:197,,
@@ -50,7 +50,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1969-0026,1969/70,Final,,,1970-02-08,,AS Tamarii Punaruu,AS Arue,4,2,,,,,,,RSSSF,rsssf:tahiti69:232,"Anthony Tumahai 65, 90, 3-2, 4-2; Huoitu Bellais 80pen, 89",depois da prorrogação
 1970-0001,1970,Fase preliminar,,,1970-02-28,,AS Pirae,AS Mahaena,8,1,,,,,,,RSSSF,rsssf:tahiti70:195,,
 1970-0002,1970,Fase preliminar,,,1970-02-28,,AS Aorai,AS Papenoo,6,4,,,,,,,RSSSF,rsssf:tahiti70:196,,
-1970-0003,1970,Fase preliminar,,,1970-03-01,,ASPT,Z'Alamort,5,4,,,,,,,RSSSF,rsssf:tahiti70:198,,
+1970-0003,1970,Fase preliminar,,,1970-03-01,,AS PTT,Z'Alamort,5,4,,,,,,,RSSSF,rsssf:tahiti70:198,,
 1970-0004,1970,Fase preliminar,,,1970-03-01,,AS Manu-Ura,ASTG,3,3,,,,,,,RSSSF,rsssf:tahiti70:199,,depois da prorrogação; empate; o jogo foi repetido
 1970-0005,1970,Fase preliminar,,,1970-03-01,,AS Vaiete,Papeari,3,3,,,,,,,RSSSF,rsssf:tahiti70:200,,depois da prorrogação; empate; o jogo foi repetido
 1970-0006,1970,Fase preliminar,,,1970-03-01,,AS Tautira,AS Mataiea,0,1,,,,,,,RSSSF,rsssf:tahiti70:201,,
@@ -61,7 +61,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1970-0011,1970,Fase preliminar,,,1970-04-09,,ASTG,AS Manu-Ura,3,0,,,,,,,RSSSF,rsssf:tahiti70:208,,jogo repetido (o primeiro terminou empatado)
 1970-0012,1970,Oitavas de final,,,1970-04-11,,AS Fei Pi,AS Aorai,6,1,,,,,,,RSSSF,rsssf:tahiti70:212,,
 1970-0013,1970,Oitavas de final,,,1970-04-11,,AS Arue,AS Dragon,2,0,,,,,,,RSSSF,rsssf:tahiti70:213,,
-1970-0014,1970,Oitavas de final,,,1970-04-12,,AS Excelsior,ASPT,3,2,,,,,,,RSSSF,rsssf:tahiti70:215,,depois da prorrogação
+1970-0014,1970,Oitavas de final,,,1970-04-12,,AS Excelsior,AS PTT,3,2,,,,,,,RSSSF,rsssf:tahiti70:215,,depois da prorrogação
 1970-0015,1970,Oitavas de final,,,1970-04-12,,Central Sport,AS Pirae,8,0,,,,,,,RSSSF,rsssf:tahiti70:216,,
 1970-0016,1970,Oitavas de final,,,1970-04-12,,AS Jeunes Tahitiens,Entente Tefana/CSA,0,3,,,,,,,RSSSF,rsssf:tahiti70:217,,
 1970-0017,1970,Oitavas de final,,,1970-04-12,,AS Vénus,ASTG,2,2,,,,,,,RSSSF,rsssf:tahiti70:218,,depois da prorrogação; empate; o jogo foi repetido
@@ -131,10 +131,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0019,2003,Oitavas de final,,,2003-03-21,,AS Tamarii Faa'a,AS Mira,2,1,,,,,,,RSSSF,rsssf:tahiti03:416,,
 2003-0020,2003,Oitavas de final,,,2003-03-21,,AS Pirae,AS Vaiari Nui,11,0,,,,,,,RSSSF,rsssf:tahiti03:417,,
 2003-0021,2003,Oitavas de final,,,,,AS Manu-Ura,AS Fei Pi,2,1,,,,,,,RSSSF,rsssf:tahiti03:419,,
-2003-0022,2003,Quartas de final,,,,,AS Tiare Hinano,AS Arue,,,,,vit_m,,,,RSSSF,rsssf:tahiti03:422,,vitória do AS Tiare Hinano sem placar conhecido (a RSSSF diz só quem venceu)
-2003-0023,2003,Quartas de final,,,,,AS PTT,AS Pirae,,,,,vit_v,,,,RSSSF,rsssf:tahiti03:423,,vitória do AS Pirae sem placar conhecido (a RSSSF diz só quem venceu)
-2003-0024,2003,Quartas de final,,,,,AS Tefana,AS Manu-Ura,,,,,vit_v,,,,RSSSF,rsssf:tahiti03:424,,vitória do AS Manu-Ura sem placar conhecido (a RSSSF diz só quem venceu)
-2003-0025,2003,Quartas de final,,,,,AS Tamarii Faa'a,Central Sport,4,2,,,,,,,RSSSF,rsssf:tahiti03:425,,
+2003-0022,2003,Quartas de final,,,,,AS Tiare Hinano,AS Arue,,,,,vit_m,,,,RSSSF,rsssf:tahiti03:422,,"vitória do AS Tiare Hinano sem placar conhecido (a RSSSF diz só quem venceu); data entre 23 e 27/04 (RSSSF: ""Apr 23-27"")"
+2003-0023,2003,Quartas de final,,,,,AS PTT,AS Pirae,,,,,vit_v,,,,RSSSF,rsssf:tahiti03:423,,"vitória do AS Pirae sem placar conhecido (a RSSSF diz só quem venceu); data entre 23 e 27/04 (RSSSF: ""Apr 23-27"")"
+2003-0024,2003,Quartas de final,,,,,AS Tefana,AS Manu-Ura,,,,,vit_v,,,,RSSSF,rsssf:tahiti03:424,,"vitória do AS Manu-Ura sem placar conhecido (a RSSSF diz só quem venceu); data entre 23 e 27/04 (RSSSF: ""Apr 23-27"")"
+2003-0025,2003,Quartas de final,,,,,AS Tamarii Faa'a,Central Sport,4,2,,,,,,,RSSSF,rsssf:tahiti03:425,,"data entre 23 e 27/04 (RSSSF: ""Apr 23-27"")"
 2003-0026,2003,Semifinal,,,2003-05-13,,AS Manu-Ura,AS Tiare Hinano,,,,,vit_m,,,,RSSSF,rsssf:tahiti03:428,,vitória do AS Manu-Ura sem placar conhecido (a RSSSF diz só quem venceu)
 2003-0027,2003,Semifinal,,,2003-05-13,,AS Pirae,AS Tamarii Faa'a,2,1,,,,,,,RSSSF,rsssf:tahiti03:429,,
 2003-0028,2003,Final,,,,,AS Manu-Ura,AS Pirae,0,0,4,3,,,,,RSSSF,rsssf:tahiti03:432,,depois da prorrogação
@@ -157,12 +157,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0002,2005,Quartas de final,,,2005-02-25,,AS Manu-Ura,AS Tearaa,3,2,,,,,,,RSSSF,rsssf:tahiti05:170,,
 2005-0003,2005,Quartas de final,,,2005-02-25,,AS Pirae,AS Tiare Anani,6,1,,,,,,,RSSSF,rsssf:tahiti05:171,,
 2005-0004,2005,Quartas de final,,,2005-02-25,,AS Tiare Tahiti,AS Tamarii Faa'a,4,1,,,,,,,RSSSF,rsssf:tahiti05:172,,
-2005-0005,2005,Quartas de final,,,2005-02-25,,AS Tiare Anani,AS Pirae,2,3,,,,,,,RSSSF,rsssf:tahiti05:177,,
-2005-0006,2005,Quartas de final,,,2005-02-25,,AS Tamarii Faa'a,AS Tiare Tahiti,3,1,,,,,,,RSSSF,rsssf:tahiti05:178,,
+2005-0005,2005,Quartas de final,,,,,AS Tiare Anani,AS Pirae,2,3,,,,,,,RSSSF,rsssf:tahiti05:177,,"data entre 9 e 11/04 (RSSSF: ""Apr 9-11"")"
+2005-0006,2005,Quartas de final,,,,,AS Tamarii Faa'a,AS Tiare Tahiti,3,1,,,,,,,RSSSF,rsssf:tahiti05:178,,"data entre 9 e 11/04 (RSSSF: ""Apr 9-11"")"
 2005-0007,2005,Semifinal,,,2005-04-22,,AS Manu-Ura,AS Tefana,1,0,,,,,,,RSSSF,rsssf:tahiti05:184,Patrick Diake 61,
-2005-0008,2005,Semifinal,,,2005-04-24,,AS Tiare Tahiti,AS Pirae,2,3,,,,,,,RSSSF,rsssf:tahiti05:187,"?, ?; ?, Walea Kalama (2)",
-2005-0009,2005,Semifinal,,,2005-04-24,,AS Pirae,AS Tiare Tahiti,1,1,,,,,,,RSSSF,rsssf:tahiti05:191,,
-2005-0010,2005,Semifinal,,,2005-04-24,,AS Tefana,AS Manu-Ura,3,2,2,4,,,,,RSSSF,rsssf:tahiti05:192,,
+2005-0008,2005,Semifinal,,,2005-04-24,,AS Tiare Tahiti,AS Pirae,2,3,,,,,,,RSSSF,rsssf:tahiti05:187,; Walea Kalama (2),
+2005-0009,2005,Semifinal,,,,,AS Pirae,AS Tiare Tahiti,1,1,,,,,,,RSSSF,rsssf:tahiti05:191,,"data entre 6 e 8/05 (RSSSF: ""May 6-8"")"
+2005-0010,2005,Semifinal,,,,,AS Tefana,AS Manu-Ura,3,2,2,4,,,,,RSSSF,rsssf:tahiti05:192,,"data entre 6 e 8/05 (RSSSF: ""May 6-8"")"
 2005-0011,2005,Final,,,2005-05-13,,AS Manu-Ura,AS Pirae,1,2,,,,Stade de Punaruu,,,RSSSF,rsssf:tahiti05:195,,
 2006-0001,2006,Dezesseis-avos de final,,,2006-02-09,,AS Taravao AC,AS Papara,4,0,,,,,,,RSSSF,rsssf:tahiti06:392,,
 2006-0002,2006,Dezesseis-avos de final,,,2006-02-09,,AS Tamarii Faa'a,AS Tamarii Punaruu,2,1,,,,,,,RSSSF,rsssf:tahiti06:393,,
@@ -172,14 +172,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0006,2006,Dezesseis-avos de final,,,2006-02-11,,AS Poumaka,AS Tefana,,,,,vit_v,,,,RSSSF,rsssf:tahiti06:399,,vitória do AS Tefana sem placar conhecido (a RSSSF diz só quem venceu)
 2006-0007,2006,Dezesseis-avos de final,,,2006-02-11,,AS Samine,AS Manu-Ura,,,,,vit_v,,,,RSSSF,rsssf:tahiti06:400,,vitória do AS Manu-Ura sem placar conhecido (a RSSSF diz só quem venceu)
 2006-0008,2006,Dezesseis-avos de final,,,2006-02-12,,AS Tamarii Temanava,AS Vaiotaha,,,,,vit_m,,,,RSSSF,rsssf:tahiti06:402,,vitória do AS Tamarii Temanava sem placar conhecido (a RSSSF diz só quem venceu)
-2006-0009,2006,Oitavas de final,,,,,AS Tohiea,AS Roniu,0,3,,,,,,,RSSSF,rsssf:tahiti06:405,,
-2006-0010,2006,Oitavas de final,,,,,AS Mira,AS Dragon,1,3,,,,,,,RSSSF,rsssf:tahiti06:406,,
-2006-0011,2006,Oitavas de final,,,,,AS Tiare Hinano,AS Pirae,0,2,,,,,,,RSSSF,rsssf:tahiti06:407,,
-2006-0012,2006,Oitavas de final,,,,,AS Tiare Tahiti,AS Tamarii Temanava,2,3,,,,,,,RSSSF,rsssf:tahiti06:408,,
-2006-0013,2006,Oitavas de final,,,,,AS Tiare Anani,AS Taravao AC,3,1,,,,,,,RSSSF,rsssf:tahiti06:409,,
-2006-0014,2006,Oitavas de final,,,,,AS Tearaa,AS Tefana,0,5,,,,,,,RSSSF,rsssf:tahiti06:410,,
-2006-0015,2006,Oitavas de final,,,,,AS Tapuhute,AS Tamarii Faa'a,0,6,,,,,,,RSSSF,rsssf:tahiti06:411,,
-2006-0016,2006,Oitavas de final,,,,,Central Sport,AS Manu-Ura,0,4,,,,,,,RSSSF,rsssf:tahiti06:412,,
+2006-0009,2006,Oitavas de final,,,,,AS Tohiea,AS Roniu,0,3,,,,,,,RSSSF,rsssf:tahiti06:405,,"data entre 24 e 26/02 (RSSSF: ""Feb 24-26"")"
+2006-0010,2006,Oitavas de final,,,,,AS Mira,AS Dragon,1,3,,,,,,,RSSSF,rsssf:tahiti06:406,,"data entre 24 e 26/02 (RSSSF: ""Feb 24-26"")"
+2006-0011,2006,Oitavas de final,,,,,AS Tiare Hinano,AS Pirae,0,2,,,,,,,RSSSF,rsssf:tahiti06:407,,"data entre 24 e 26/02 (RSSSF: ""Feb 24-26"")"
+2006-0012,2006,Oitavas de final,,,,,AS Tiare Tahiti,AS Tamarii Temanava,2,3,,,,,,,RSSSF,rsssf:tahiti06:408,,"data entre 24 e 26/02 (RSSSF: ""Feb 24-26"")"
+2006-0013,2006,Oitavas de final,,,,,AS Tiare Anani,AS Taravao AC,3,1,,,,,,,RSSSF,rsssf:tahiti06:409,,"data entre 24 e 26/02 (RSSSF: ""Feb 24-26"")"
+2006-0014,2006,Oitavas de final,,,,,AS Tearaa,AS Tefana,0,5,,,,,,,RSSSF,rsssf:tahiti06:410,,"data entre 24 e 26/02 (RSSSF: ""Feb 24-26"")"
+2006-0015,2006,Oitavas de final,,,,,AS Tapuhute,AS Tamarii Faa'a,0,6,,,,,,,RSSSF,rsssf:tahiti06:411,,"data entre 24 e 26/02 (RSSSF: ""Feb 24-26"")"
+2006-0016,2006,Oitavas de final,,,,,Central Sport,AS Manu-Ura,0,4,,,,,,,RSSSF,rsssf:tahiti06:412,,"data entre 24 e 26/02 (RSSSF: ""Feb 24-26"")"
 2006-0017,2006,Quartas de final,,,2006-04-04,,AS Pirae,AS Tiare Anani,13,0,,,,,,,RSSSF,rsssf:tahiti06:417,,
 2006-0018,2006,Quartas de final,,,2006-04-04,,AS Tamarii Faa'a,AS Tamarii Temanava,1,3,,,,,,,RSSSF,rsssf:tahiti06:418,,
 2006-0019,2006,Quartas de final,,,2006-04-04,,AS Tefana,AS Dragon,1,2,,,,,,,RSSSF,rsssf:tahiti06:419,,
@@ -397,33 +397,33 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0002,2016/17,1ª fase,,,2016-11-05,,AS Tamarii Punaruu,AS Teva FC,2,2,3,4,,Stade Pater,,,RSSSF,rsssf:tahiti2017:516,,
 2017-0003,2016/17,1ª fase,,,2016-11-06,,AS Tiare Tahiti,AS Excelsior,5,0,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2017:518,,
 2017-0004,2016/17,1ª fase,,,2016-11-06,,AS Tiare Hinano,AS Papenoo,3,0,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2017:519,,
-2017-0005,2016/17,2ª fase,,,2017-02-01,,AS Manu-Ura,AS Taiarapu,1,1,4,3,,Stade Pater,,,RSSSF,rsssf:tahiti2017:523,,
-2017-0006,2016/17,2ª fase,,,2017-02-01,,Central Sport,AS Pirae,3,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2017:524,,
-2017-0007,2016/17,2ª fase,,,2017-02-04,,AS Teva FC,AS Tamarii Temanava,1,13,,,,Stade Pater,,,RSSSF,rsssf:tahiti2017:526,,
-2017-0008,2016/17,2ª fase,,,2017-02-04,,AS Arue,AS Vénus,2,2,3,4,,Stade Pater,,,RSSSF,rsssf:tahiti2017:527,,
-2017-0009,2016/17,2ª fase,,,2017-02-05,,AS Aorai,AS Jeunes Tahitiens,5,1,,,,Stade Pater,,,RSSSF,rsssf:tahiti2017:529,,
-2017-0010,2016/17,2ª fase,,,2017-02-05,,AS Olympic Mahina,AS Tefana,0,2,,,,Stade Pater,,,RSSSF,rsssf:tahiti2017:530,,
-2017-0011,2016/17,2ª fase,,,2017-02-05,,AS Tiare Tahiti,AS Mira,4,0,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2017:531,,
-2017-0012,2016/17,2ª fase,,,2017-02-05,,AS Tiare Hinano,AS Dragon,2,3,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2017:532,,
+2017-0005,2016/17,Oitavas de final,,,2017-02-01,,AS Manu-Ura,AS Taiarapu,1,1,4,3,,Stade Pater,,,RSSSF,rsssf:tahiti2017:523,,
+2017-0006,2016/17,Oitavas de final,,,2017-02-01,,Central Sport,AS Pirae,3,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2017:524,,
+2017-0007,2016/17,Oitavas de final,,,2017-02-04,,AS Teva FC,AS Tamarii Temanava,1,13,,,,Stade Pater,,,RSSSF,rsssf:tahiti2017:526,,
+2017-0008,2016/17,Oitavas de final,,,2017-02-04,,AS Arue,AS Vénus,2,2,3,4,,Stade Pater,,,RSSSF,rsssf:tahiti2017:527,,
+2017-0009,2016/17,Oitavas de final,,,2017-02-05,,AS Aorai,AS Jeunes Tahitiens,5,1,,,,Stade Pater,,,RSSSF,rsssf:tahiti2017:529,,
+2017-0010,2016/17,Oitavas de final,,,2017-02-05,,AS Olympic Mahina,AS Tefana,0,2,,,,Stade Pater,,,RSSSF,rsssf:tahiti2017:530,,
+2017-0011,2016/17,Oitavas de final,,,2017-02-05,,AS Tiare Tahiti,AS Mira,4,0,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2017:531,,
+2017-0012,2016/17,Oitavas de final,,,2017-02-05,,AS Tiare Hinano,AS Dragon,2,3,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2017:532,,
 2017-0013,2016/17,Quartas de final,,,2017-05-21,,AS Tamarii Temanava,AS Aorai,2,0,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2017:535,,
 2017-0014,2016/17,Quartas de final,,,2017-05-21,,AS Tiare Tahiti,AS Dragon,2,5,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2017:536,,
 2017-0015,2016/17,Quartas de final,,,2017-05-21,,AS Tefana,AS Vénus,4,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2017:537,,
 2017-0016,2016/17,Quartas de final,,,2017-05-21,,Central Sport,AS Manu-Ura,5,4,,,,Stade Pater,,,RSSSF,rsssf:tahiti2017:538,,
-2017-0017,2016/17,Semifinal,,,2017-05-25,,AS Tamarii Temanava,AS Dragon,1,1,5,4,,Stade Pater,,,RSSSF,rsssf:tahiti2017:541,,depois da prorrogação
-2017-0018,2016/17,Semifinal,,,2017-05-25,,AS Tefana,Central Sport,5,2,,,,Stade Pater,,,RSSSF,rsssf:tahiti2017:542,,
+2017-0017,2016/17,Semifinal,,,2017-05-24,,AS Tamarii Temanava,AS Dragon,1,1,5,4,,Stade Pater,,,RSSSF,rsssf:tahiti2017:541,,depois da prorrogação; data da FTF; a RSSSF dá 25/05
+2017-0018,2016/17,Semifinal,,,2017-05-24,,AS Tefana,Central Sport,5,2,,,,Stade Pater,,,RSSSF,rsssf:tahiti2017:542,,data da FTF; a RSSSF dá 25/05
 2017-0019,2016/17,Final,,,2017-06-03,,AS Tamarii Temanava,AS Tefana,4,4,3,4,,Stade Pater,,,RSSSF,rsssf:tahiti2017:545,,depois da prorrogação
 2018-0001,2017/18,1ª fase,,,2017-09-30,,AS Taiarapu,AS Papara,18,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2018:436,,
 2018-0002,2017/18,1ª fase,,,2017-09-30,,Central Sport,AS Tefana,1,3,,,,Stade Pater,,,RSSSF,rsssf:tahiti2018:437,,
 2018-0003,2017/18,1ª fase,,,2017-09-30,,AS Pirae,AS Vaiete,13,0,,,,Ctf (Ftf),,,RSSSF,rsssf:tahiti2018:438,,
 2018-0004,2017/18,1ª fase,,,2017-09-30,,AS Tiare Hinano,AS Arue,4,1,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2018:439,,
-2018-0005,2017/18,2ª fase,,,2017-10-27,,AS Aorai,AS Vénus,0,5,,,,Stade de Mahina,,,RSSSF,rsssf:tahiti2018:444,,
-2018-0006,2017/18,2ª fase,,,2017-10-27,,AS Pirae,AS Dragon,2,2,3,4,,Stade de Mahina,,,RSSSF,rsssf:tahiti2018:445,,
-2018-0007,2017/18,2ª fase,,,2017-10-27,,AS Tamarii Punaruu,AS Tefana,1,6,,,,Stade Paea,,,RSSSF,rsssf:tahiti2018:446,,
-2018-0008,2017/18,2ª fase,,,2017-10-27,,AS Manu-Ura,AS Olympic Mahina,2,2,3,5,,Stade Paea,,,RSSSF,rsssf:tahiti2018:447,,
-2018-0009,2017/18,2ª fase,,,2017-10-28,,AS Tamarii Temanava,AS Tiare Anani,3,0,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2018:449,,
-2018-0010,2017/18,2ª fase,,,2017-10-28,,AS Jeunes Tahitiens,AS Excelsior,3,1,,,,Ctf (Ftf),,,RSSSF,rsssf:tahiti2018:450,,
-2018-0011,2017/18,2ª fase,,,2017-10-29,,AS Tiare Hinano,AS Taiarapu,1,0,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2018:452,,
-2018-0012,2017/18,2ª fase,,,2017-10-29,,AS Tiare Tahiti,AS Papenoo,0,0,2,4,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2018:453,,
+2018-0005,2017/18,Oitavas de final,,,2017-10-27,,AS Aorai,AS Vénus,0,5,,,,Stade de Mahina,,,RSSSF,rsssf:tahiti2018:444,,
+2018-0006,2017/18,Oitavas de final,,,2017-10-27,,AS Pirae,AS Dragon,2,2,3,4,,Stade de Mahina,,,RSSSF,rsssf:tahiti2018:445,,
+2018-0007,2017/18,Oitavas de final,,,2017-10-27,,AS Tamarii Punaruu,AS Tefana,1,6,,,,Stade Paea,,,RSSSF,rsssf:tahiti2018:446,,
+2018-0008,2017/18,Oitavas de final,,,2017-10-27,,AS Manu-Ura,AS Olympic Mahina,2,2,3,5,,Stade Paea,,,RSSSF,rsssf:tahiti2018:447,,
+2018-0009,2017/18,Oitavas de final,,,2017-10-28,,AS Tamarii Temanava,AS Tiare Anani,3,0,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2018:449,,
+2018-0010,2017/18,Oitavas de final,,,2017-10-28,,AS Jeunes Tahitiens,AS Excelsior,3,1,,,,Ctf (Ftf),,,RSSSF,rsssf:tahiti2018:450,,
+2018-0011,2017/18,Oitavas de final,,,2017-10-29,,AS Tiare Hinano,AS Taiarapu,1,0,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2018:452,,
+2018-0012,2017/18,Oitavas de final,,,2017-10-29,,AS Tiare Tahiti,AS Papenoo,0,0,2,4,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2018:453,,
 2018-0013,2017/18,Quartas de final,,,2018-01-24,,AS Olympic Mahina,AS Dragon,1,7,,,,Stade de Mahina,,,RSSSF,rsssf:tahiti2018:457,,
 2018-0014,2017/18,Quartas de final,,,2018-02-18,,AS Vénus,AS Papenoo,6,2,,,,Stade de Mahina,,,RSSSF,rsssf:tahiti2018:459,,
 2018-0015,2017/18,Quartas de final,,,2018-02-18,,AS Tiare Hinano,AS Tefana,0,3,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2018:460,,
@@ -431,14 +431,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0017,2017/18,Semifinal,,,2018-05-12,,AS Dragon,AS Jeunes Tahitiens,3,2,,,,Stade Pater,,,RSSSF,rsssf:tahiti2018:464,,
 2018-0018,2017/18,Semifinal,,,2018-05-12,,AS Tefana,AS Vénus,5,5,2,3,,Stade Pater,,,RSSSF,rsssf:tahiti2018:465,,
 2018-0019,2017/18,Final,,,2018-05-26,,AS Dragon,AS Vénus,2,2,4,2,,Stade Pater,,,RSSSF,rsssf:tahiti2018:468,,
-2019-0001,2018/19,1ª fase,,,2018-11-09,,AS Olympic Mahina,AS Arue,1,3,,,,Stade Pater,,,RSSSF,rsssf:tahiti2019:410,,
-2019-0002,2018/19,1ª fase,,,2018-11-09,,AS Tamarii Punaruu,AS Tefana,1,7,,,,Stade Pater,,,RSSSF,rsssf:tahiti2019:411,,
-2019-0003,2018/19,1ª fase,,,2018-11-10,,AS Mira,AS Tiare Hinano,1,0,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2019:413,,
-2019-0004,2018/19,1ª fase,,,2018-11-10,,AS Excelsior,AS Taiarapu,1,3,,,,Stade Pater,,,RSSSF,rsssf:tahiti2019:414,,
-2019-0005,2018/19,1ª fase,,,2018-11-10,,AS Vénus,Central Sport,3,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2019:415,,
-2019-0006,2018/19,1ª fase,,,2018-11-10,,AS Jeunes Tahitiens,AS Manu-Ura,0,5,,,,Stade Pater,,,RSSSF,rsssf:tahiti2019:416,,
-2019-0007,2018/19,1ª fase,,,2019-03-05,,AS Tiare Tahiti,AS Pirae,1,3,,,,Stade Pater,,,RSSSF,rsssf:tahiti2019:418,,
-2019-0008,2018/19,1ª fase,,,2019-03-05,,AS Tamarii Temanava,AS Dragon,3,2,,,,Stade Pater,,,RSSSF,rsssf:tahiti2019:419,,
+2019-0001,2018/19,Oitavas de final,,,2018-11-09,,AS Olympic Mahina,AS Arue,1,3,,,,Stade Pater,,,RSSSF,rsssf:tahiti2019:410,,
+2019-0002,2018/19,Oitavas de final,,,2018-11-09,,AS Tamarii Punaruu,AS Tefana,1,7,,,,Stade Pater,,,RSSSF,rsssf:tahiti2019:411,,
+2019-0003,2018/19,Oitavas de final,,,2018-11-10,,AS Mira,AS Tiare Hinano,1,0,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2019:413,,
+2019-0004,2018/19,Oitavas de final,,,2018-11-10,,AS Excelsior,AS Taiarapu,1,3,,,,Stade Pater,,,RSSSF,rsssf:tahiti2019:414,,
+2019-0005,2018/19,Oitavas de final,,,2018-11-10,,AS Vénus,Central Sport,3,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2019:415,,
+2019-0006,2018/19,Oitavas de final,,,2018-11-10,,AS Jeunes Tahitiens,AS Manu-Ura,0,5,,,,Stade Pater,,,RSSSF,rsssf:tahiti2019:416,,
+2019-0007,2018/19,Oitavas de final,,,2019-03-05,,AS Tiare Tahiti,AS Pirae,1,3,,,,Stade Pater,,,RSSSF,rsssf:tahiti2019:418,,
+2019-0008,2018/19,Oitavas de final,,,2019-03-05,,AS Tamarii Temanava,AS Dragon,3,2,,,,Stade Pater,,,RSSSF,rsssf:tahiti2019:419,,
 2019-0009,2018/19,Quartas de final,,,2019-03-16,,AS Tefana,AS Arue,7,1,,,,Stade Pater,,,RSSSF,rsssf:tahiti2019:423,,
 2019-0010,2018/19,Quartas de final,,,2019-03-16,,AS Vénus,AS Tamarii Temanava,8,2,,,,Stade Pater,,,RSSSF,rsssf:tahiti2019:424,,
 2019-0011,2018/19,Quartas de final,,,2019-03-16,,AS Pirae,AS Mira,6,3,,,,Stade Pater,,,RSSSF,rsssf:tahiti2019:425,,
@@ -455,18 +455,18 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0007,2019/20,1ª fase,,,2019-11-11,,AS Tohiea,AS Olympic Mahina,4,2,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2020:305,,
 2020-0008,2019/20,1ª fase,,,2019-12-17,,AS Tiare Anani,AS Manu-Ura,1,5,,,,Stade Pater,,,RSSSF,rsssf:tahiti2020:307,,
 2020-0009,2019/20,1ª fase,,,2019-12-17,,AS Papara,AS Pirae,0,23,,,,Stade Pater,,,RSSSF,rsssf:tahiti2020:308,,
-2020-0010,2019/20,2ª fase,,,2019-12-21,,AS Manu-Ura,AS Vénus,0,1,,,,Stade Pater,,,RSSSF,rsssf:tahiti2020:312,,
-2020-0011,2019/20,2ª fase,,,2019-12-21,,AS Pirae,AS Mira,7,1,,,,Stade Pater,,,RSSSF,rsssf:tahiti2020:313,,
-2020-0012,2019/20,2ª fase,,,2019-12-21,,AS Jeunes Tahitiens,AS Samine,5,1,,,,Stade Pater,,,RSSSF,rsssf:tahiti2020:314,,
-2020-0013,2019/20,2ª fase,,,2019-12-22,,AS Mataiea,AS Tamarii Temanava,1,0,,,,Stade Maatea,,,RSSSF,rsssf:tahiti2020:316,,
-2020-0014,2019/20,2ª fase,,,2019-12-22,,AS Tiare Tahiti,AS Dragon,3,3,4,2,,Stade Pater,,,RSSSF,rsssf:tahiti2020:317,,
-2020-0015,2019/20,2ª fase,,,2019-12-22,,AS Tiare Hinano,AS Tohiea,0,3,,,,Stade Maatea,,,RSSSF,rsssf:tahiti2020:318,,
-2020-0016,2019/20,2ª fase,,,2019-12-22,,AS Tamarii Punaruu,AS Taravao AC,0,4,,,,Stade Pater,,,RSSSF,rsssf:tahiti2020:319,,
-2020-0017,2019/20,2ª fase,,,2020-01-11,,Central Sport,AS Mahitoa,11,1,,,,Stade Pater,,,RSSSF,rsssf:tahiti2020:321,,
-2020-0018,2019/20,Quartas de final,,,2020-02-20,,AS Vénus,AS Tohiea,10,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2020:325,,
-2020-0019,2019/20,Quartas de final,,,2020-02-20,,AS Tiare Tahiti,AS Pirae,3,1,,,,Stade Pater,,,RSSSF,rsssf:tahiti2020:326,,
-2020-0020,2019/20,Quartas de final,,,2020-02-24,,Central Sport,AS Taravao AC,2,2,3,5,,Stade Pater,,,RSSSF,rsssf:tahiti2020:328,,
-2020-0021,2019/20,Quartas de final,,,2020-02-24,,AS Jeunes Tahitiens,AS Mataiea,5,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2020:329,,
+2020-0010,2019/20,Oitavas de final,,,2019-12-21,,AS Manu-Ura,AS Vénus,0,1,,,,Stade Pater,,,RSSSF,rsssf:tahiti2020:312,,
+2020-0011,2019/20,Oitavas de final,,,2019-12-21,,AS Pirae,AS Mira,7,1,,,,Stade Pater,,,RSSSF,rsssf:tahiti2020:313,,
+2020-0012,2019/20,Oitavas de final,,,2019-12-21,,AS Jeunes Tahitiens,AS Samine,5,1,,,,Stade Pater,,,RSSSF,rsssf:tahiti2020:314,,
+2020-0013,2019/20,Oitavas de final,,,2019-12-22,,AS Mataiea,AS Tamarii Temanava,1,0,,,,Stade Maatea,,,RSSSF,rsssf:tahiti2020:316,,
+2020-0014,2019/20,Oitavas de final,,,2019-12-22,,AS Tiare Tahiti,AS Dragon,3,3,4,2,,Stade Pater,,,RSSSF,rsssf:tahiti2020:317,,
+2020-0015,2019/20,Oitavas de final,,,2019-12-22,,AS Tiare Hinano,AS Tohiea,0,3,,,,Stade Maatea,,,RSSSF,rsssf:tahiti2020:318,,
+2020-0016,2019/20,Oitavas de final,,,2019-12-22,,AS Tamarii Punaruu,AS Taravao AC,0,4,,,,Stade Pater,,,RSSSF,rsssf:tahiti2020:319,,
+2020-0017,2019/20,Oitavas de final,,,2020-01-11,,Central Sport,AS Mahitoa,11,1,,,,Stade Pater,,,RSSSF,rsssf:tahiti2020:321,,
+2020-0018,2019/20,Quartas de final,,,2020-02-19,,AS Vénus,AS Tohiea,10,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2020:325,,data da FTF; a RSSSF dá 20/02
+2020-0019,2019/20,Quartas de final,,,2020-02-19,,AS Tiare Tahiti,AS Pirae,3,1,,,,Stade Pater,,,RSSSF,rsssf:tahiti2020:326,,data da FTF; a RSSSF dá 20/02
+2020-0020,2019/20,Quartas de final,,,2020-02-28,,Central Sport,AS Taravao AC,2,2,3,5,,Stade Pater,,,RSSSF,rsssf:tahiti2020:328,,data da FTF; a RSSSF dá 24/02
+2020-0021,2019/20,Quartas de final,,,2020-02-28,,AS Jeunes Tahitiens,AS Mataiea,5,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2020:329,,data da FTF; a RSSSF dá 24/02
 2021-0001,2021,1ª fase,,,2021-04-09,,AS Tefana,AS Mataiea,3,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2021:875,,
 2021-0002,2021,1ª fase,,,2021-04-10,,AS Dragon,AS Manu-Ura,7,4,,,,Stade Pater,,,RSSSF,rsssf:tahiti2021:877,,
 2021-0003,2021,1ª fase,,,2021-04-10,,AS Tiare Anani,AS Pueu,1,7,,,,Stade Pater,,,RSSSF,rsssf:tahiti2021:878,,
@@ -475,14 +475,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0006,2021,1ª fase,,,2021-04-11,,AS Tamarii Temanava,AS Olympic Mahina,1,2,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2021:882,,
 2021-0007,2021,1ª fase,,,2021-04-11,,AS Vénus,AS Tiare Hinano,4,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2021:883,,
 2021-0008,2021,1ª fase,,,2021-04-11,,AS Arue,AS Papenoo,1,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2021:884,,
-2021-0009,2021,2ª fase,,,2021-05-13,,AS Tearaa,AS Olympic Mahina,0,4,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2021:896,,
-2021-0010,2021,2ª fase,,,2021-05-13,,AS Tapuhute,AS Tefana,0,1,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2021:897,,
-2021-0011,2021,2ª fase,,,2021-05-13,,AS Pirae,AS Mira,7,2,,,,Stade Pater,,,RSSSF,rsssf:tahiti2021:898,,
-2021-0012,2021,2ª fase,,,2021-05-13,,AS Arue,AS Taiarapu,2,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2021:899,,
-2021-0013,2021,2ª fase,,,2021-05-14,,AS Vénus,Central Sport,5,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2021:901,,
-2021-0014,2021,2ª fase,,,2021-05-15,,AS Tiare Tahiti,AS Dragon,2,3,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2021:903,,depois da prorrogação
-2021-0015,2021,2ª fase,,,2021-05-15,,AS Excelsior,AS Pueu,0,3,,,,Stade Pater,,,RSSSF,rsssf:tahiti2021:904,,
-2021-0016,2021,2ª fase,,,2021-05-15,,AS Tamarii Punaruu,AS Jeunes Tahitiens,1,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2021:905,,
+2021-0009,2021,Oitavas de final,,,2021-05-13,,AS Tearaa,AS Olympic Mahina,0,4,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2021:896,,
+2021-0010,2021,Oitavas de final,,,2021-05-13,,AS Tapuhute,AS Tefana,0,1,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2021:897,,
+2021-0011,2021,Oitavas de final,,,2021-05-13,,AS Pirae,AS Mira,7,2,,,,Stade Pater,,,RSSSF,rsssf:tahiti2021:898,,
+2021-0012,2021,Oitavas de final,,,2021-05-13,,AS Arue,AS Taiarapu,2,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2021:899,,
+2021-0013,2021,Oitavas de final,,,2021-05-14,,AS Vénus,Central Sport,5,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2021:901,,
+2021-0014,2021,Oitavas de final,,,2021-05-15,,AS Tiare Tahiti,AS Dragon,2,3,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2021:903,,depois da prorrogação
+2021-0015,2021,Oitavas de final,,,2021-05-15,,AS Excelsior,AS Pueu,0,3,,,,Stade Pater,,,RSSSF,rsssf:tahiti2021:904,,
+2021-0016,2021,Oitavas de final,,,2021-05-15,,AS Tamarii Punaruu,AS Jeunes Tahitiens,1,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2021:905,,
 2021-0017,2021,Quartas de final,,,2021-05-28,,AS Vénus,AS Olympic Mahina,3,1,,,,Stade de Mahina,,,RSSSF,rsssf:tahiti2021:909,,depois da prorrogação
 2021-0018,2021,Quartas de final,,,2021-05-28,,AS Tefana,AS Arue,3,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2021:910,,
 2021-0019,2021,Quartas de final,,,2021-05-29,,AS Pueu,AS Tamarii Punaruu,0,1,,,,Stade Pater,,,RSSSF,rsssf:tahiti2021:912,,
@@ -525,14 +525,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0009,2023,1ª fase,,,2023-02-12,,AS Taiarapu,AS Tiare Hinano,4,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2023:922,,
 2023-0010,2023,1ª fase,,,2023-02-12,,AS Mataiea,AS Tapuhute,1,3,,,,Stade Pater,,,RSSSF,rsssf:tahiti2023:923,,
 2023-0011,2023,1ª fase,,,2023-02-18,,Team Faehiri,AS Vénus,0,4,,,,Stade Hanavave,,,RSSSF,rsssf:tahiti2023:925,,
-2023-0012,2023,2ª fase,,,2023-04-06,,AS Tefana,AS Hitiaa,13,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2023:934,,
-2023-0013,2023,2ª fase,,,2023-04-06,,AS Olympic Mahina,AS Vénus,0,2,,,,Stade Pater,,,RSSSF,rsssf:tahiti2023:935,,
-2023-0014,2023,2ª fase,,,2023-04-08,,AS Taiarapu,AS Tapuhute,2,4,,,,Stade Pater,,,RSSSF,rsssf:tahiti2023:937,,
-2023-0015,2023,2ª fase,,,2023-04-08,,AS Papenoo,AS Tohiea,1,3,,,,Stade Pater,,,RSSSF,rsssf:tahiti2023:938,,
-2023-0016,2023,2ª fase,,,2023-04-09,,AS Tamarii Temanava,AS Manu-Ura,1,2,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2023:940,,
-2023-0017,2023,2ª fase,,,2023-04-09,,AS Tiare Tahiti,AS Tamarii Punaruu,2,3,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2023:941,,
-2023-0018,2023,2ª fase,,,2023-04-11,,Central Sport,AS Dragon,1,1,5,4,,Stade Pater,,,RSSSF,rsssf:tahiti2023:943,,sem prorrogação
-2023-0019,2023,2ª fase,,,2023-04-11,,AS Pirae,AS Pueu,3,2,,,,Stade Pater,,,RSSSF,rsssf:tahiti2023:944,,
+2023-0012,2023,Oitavas de final,,,2023-04-06,,AS Tefana,AS Hitiaa,13,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2023:934,,
+2023-0013,2023,Oitavas de final,,,2023-04-06,,AS Olympic Mahina,AS Vénus,0,2,,,,Stade Pater,,,RSSSF,rsssf:tahiti2023:935,,
+2023-0014,2023,Oitavas de final,,,2023-04-08,,AS Taiarapu,AS Tapuhute,2,4,,,,Stade Pater,,,RSSSF,rsssf:tahiti2023:937,,
+2023-0015,2023,Oitavas de final,,,2023-04-08,,AS Papenoo,AS Tohiea,1,3,,,,Stade Pater,,,RSSSF,rsssf:tahiti2023:938,,
+2023-0016,2023,Oitavas de final,,,2023-04-09,,AS Tamarii Temanava,AS Manu-Ura,1,2,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2023:940,,
+2023-0017,2023,Oitavas de final,,,2023-04-09,,AS Tiare Tahiti,AS Tamarii Punaruu,2,3,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2023:941,,
+2023-0018,2023,Oitavas de final,,,2023-04-11,,Central Sport,AS Dragon,1,1,5,4,,Stade Pater,,,RSSSF,rsssf:tahiti2023:943,,sem prorrogação
+2023-0019,2023,Oitavas de final,,,2023-04-11,,AS Pirae,AS Pueu,3,2,,,,Stade Pater,,,RSSSF,rsssf:tahiti2023:944,,
 2023-0020,2023,Quartas de final,,,2023-06-24,,AS Tamarii Punaruu,AS Manu-Ura,1,2,,,,Stade Pater,,,RSSSF,rsssf:tahiti2023:948,,
 2023-0021,2023,Quartas de final,,,2023-06-24,,AS Tefana,Central Sport,2,2,2,4,,Stade Pater,,,RSSSF,rsssf:tahiti2023:949,,sem prorrogação
 2023-0022,2023,Quartas de final,,,2023-06-25,,AS Tohiea,AS Pirae,1,3,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2023:951,,
@@ -550,14 +550,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0008,2024,1ª fase,,,2024-02-17,,Team Faehiri,AS Pirae,1,10,,,,Stade Hanavave,,,RSSSF,rsssf:tahiti2024:1072,,
 2024-0009,2024,1ª fase,,,2024-02-24,,Team Mato,AS Tamarii Punaruu,0,5,,,,Stade Vaiharo,,,RSSSF,rsssf:tahiti2024:1074,,
 2024-0010,2024,1ª fase,,,2024-02-24,,AS Jeunesse Marquisienne,AS Vénus,1,3,,,,Stade Patoa,,,RSSSF,rsssf:tahiti2024:1075,,
-2024-0011,2024,2ª fase,,,2024-04-03,,AS Tefana,AS Pirae,1,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2024:1085,,
-2024-0012,2024,2ª fase,,,2024-05-08,,AS Mira,AS Papenoo,9,0,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2024:1087,,
-2024-0013,2024,2ª fase,,,2024-05-08,,AS Tiare Hinano,AS Tiare Anani,8,1,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2024:1088,,
-2024-0014,2024,2ª fase,,,2024-05-08,,AS Tamarii Temanava,AS Olympic Mahina,4,2,,,,Stade Maatea,,,RSSSF,rsssf:tahiti2024:1089,,
-2024-0015,2024,2ª fase,,,2024-05-08,,AS Pueu,AS Dragon,0,3,,,,Stade Punaruu,,,RSSSF,rsssf:tahiti2024:1090,,
-2024-0016,2024,2ª fase,,,2024-05-08,,AS Jeunes Tahitiens,Central Sport,1,2,,,,Stade Punaruu,,,RSSSF,rsssf:tahiti2024:1091,,
-2024-0017,2024,2ª fase,,,2024-05-09,,AS Tohiea,AS Tamarii Punaruu,0,1,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2024:1093,,
-2024-0018,2024,2ª fase,,,2024-05-09,,AS Tiare Tahiti,AS Vénus,1,1,4,5,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2024:1094,,
+2024-0011,2024,Oitavas de final,,,2024-04-03,,AS Tefana,AS Pirae,1,0,,,,Stade Pater,,,RSSSF,rsssf:tahiti2024:1085,,
+2024-0012,2024,Oitavas de final,,,2024-05-08,,AS Mira,AS Papenoo,9,0,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2024:1087,,
+2024-0013,2024,Oitavas de final,,,2024-05-08,,AS Tiare Hinano,AS Tiare Anani,8,1,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2024:1088,,
+2024-0014,2024,Oitavas de final,,,2024-05-08,,AS Tamarii Temanava,AS Olympic Mahina,4,2,,,,Stade Maatea,,,RSSSF,rsssf:tahiti2024:1089,,
+2024-0015,2024,Oitavas de final,,,2024-05-08,,AS Pueu,AS Dragon,0,3,,,,Stade Punaruu,,,RSSSF,rsssf:tahiti2024:1090,,
+2024-0016,2024,Oitavas de final,,,2024-05-08,,AS Jeunes Tahitiens,Central Sport,1,2,,,,Stade Punaruu,,,RSSSF,rsssf:tahiti2024:1091,,
+2024-0017,2024,Oitavas de final,,,2024-05-09,,AS Tohiea,AS Tamarii Punaruu,0,1,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2024:1093,,
+2024-0018,2024,Oitavas de final,,,2024-05-09,,AS Tiare Tahiti,AS Vénus,1,1,4,5,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2024:1094,,
 2024-0019,2024,Quartas de final,,,2024-05-20,,AS Mira,AS Tefana,0,2,,,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2024:1097,,
 2024-0020,2024,Quartas de final,,,2024-05-20,,AS Tiare Hinano,AS Tamarii Temanava,3,3,4,3,,Stade Afareaitu,,,RSSSF,rsssf:tahiti2024:1098,,depois da prorrogação
 2024-0021,2024,Quartas de final,,,2024-05-20,,AS Dragon,Central Sport,1,0,,,,Stade Punaruu,,,RSSSF,rsssf:tahiti2024:1099,,

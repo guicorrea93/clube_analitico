@@ -23,6 +23,7 @@ Gerado por `python coleta/sol-copa/importar.py`. Pacote em `data/coleta/sol-copa
 
 - 2011, Western United x Malaita Kingz: 2-2 e 0-0: o Western United passou pelos gols fora.
 - 2012, Real Kakamora x Malaita Kingz: 4-0 e 1-4: o Real Kakamora passou no agregado (5-4).
+- 2012, KOSSA x Koloale: 1-4 e 0-3 (4-4): o KOSSA passou pelos gols fora (SOLC-001).
 - 2011, final: Solomon Warriors 1-1 Koloale, depois da prorrogação, 4-2 nos pênaltis.
 
 ## O que não deu para coletar

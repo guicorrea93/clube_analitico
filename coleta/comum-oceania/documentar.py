@@ -469,9 +469,11 @@ def ficha(slug: str, no_banco: set[str], commits: dict[str, str]) -> tuple[str, 
 
     # ---- 5. formato
     out += ["## 5. Formato do campeonato ao longo do tempo", "", "**Número de clubes:**", ""]
-    out += [f"- {a if a == b else a + ' a ' + b}: {v} clubes" for v, a, b in faixas(ed, lambda e: e["num_clubes"])]
+    out += [f"- {a if a == b else a + ' a ' + b}: " + (f"{v} clubes" if v else "sem a informação (só o campeão ou só a final)")
+            for v, a, b in faixas(ed, lambda e: e["num_clubes"])]
     out += ["", "**Pontos por vitória:**", ""]
-    out += [f"- {a if a == b else a + ' a ' + b}: {v}" for v, a, b in faixas(ed, lambda e: e["pontos_vitoria"])]
+    out += [f"- {a if a == b else a + ' a ' + b}: " + (f"{v}" if v else "não se aplica (mata-mata ou sem tabela)")
+            for v, a, b in faixas(ed, lambda e: e["pontos_vitoria"])]
     out += ["", "**Nome oficial:**", ""]
     out += [f"- {a if a == b else a + ' a ' + b}: {v}" for v, a, b in faixas(ed, lambda e: re.sub(r"\d{4}(/\d{2,4})?", "<ano>", e["nome_oficial"]))]
     out += ["", "**Formato** (fases na ordem, do edicoes.csv):", ""]
@@ -531,9 +533,14 @@ def ficha(slug: str, no_banco: set[str], commits: dict[str, str]) -> tuple[str, 
             else:
                 out.append(f"- **{texto_chave(k)}:** {texto_correcao(x)}")
         out.append("")
-    clu = docstring(slug, f"clubes_{PAIS[slug]}")
-    out += ["### Identidade dos clubes", "", f"Regras em `coleta/{slug}/clubes_{PAIS[slug]}.py` (docstring abaixo; os nomes de "
-            "cada fonte estão na coluna `nomes_fonte` do clubes.csv).", "", "```", clu, "```", ""]
+    pasta_cl = slug
+    if not (RAIZ / "coleta" / slug / f"clubes_{PAIS[slug]}.py").exists() and (RAIZ / "coleta" / f"{slug[:3]}-1" / f"clubes_{PAIS[slug]}.py").exists():
+        pasta_cl = f"{slug[:3]}-1"   # a copa usa as regras da 1ª divisão (cok-copa, sam-copa, asa-copa, tga-copa, tuv-copa)
+    clu = docstring(pasta_cl, f"clubes_{PAIS[slug]}")
+    regra = (f"Regras em `coleta/{pasta_cl}/clubes_{PAIS[slug]}.py` (docstring abaixo" if clu else
+             f"Regras no próprio `coleta/{slug}/importar.py` (sem arquivo de clubes à parte")
+    out += ["### Identidade dos clubes", "", regra + "; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).", "",
+            "```", clu or "(sem docstring)", "```", ""]
 
     # ---- 8. o que não deu para coletar
     out += ["## 8. O que não deu para coletar", ""]

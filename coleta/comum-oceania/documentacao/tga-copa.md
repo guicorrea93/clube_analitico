@@ -49,7 +49,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1980s | 9 | 2 | 0% | 0% | 0% | 0% | 0% | 0% | — | 0.0 |
+| 1980s | 9 | 2 | 50% | 0% | 0% | 0% | 0% | 0% | — | 0.0 |
 | 1990s | 3 | 3 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 3 | 4 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 1 | 10 | 80% | 0% | 70% | 0% | 0% | 0% | 0% | 0.0 |
@@ -61,16 +61,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Número de clubes:**
 
-- 1981 a 2009:  clubes
+- 1981 a 2009: sem a informação (só o campeão ou só a final)
 - 2011: 14 clubes
 - 2020: 22 clubes
-- 2024/25:  clubes
+- 2024/25: sem a informação (só o campeão ou só a final)
 
 **Pontos por vitória:**
 
-- 1981 a 2009: 
+- 1981 a 2009: não se aplica (mata-mata ou sem tabela)
 - 2011 a 2020: 3
-- 2024/25: 
+- 2024/25: não se aplica (mata-mata ou sem tabela)
 
 **Nome oficial:**
 
@@ -172,10 +172,29 @@ Registradas em `coleta/tga-copa/explicacoes.py`; cada uma também aparece no rel
 
 ### Identidade dos clubes
 
-Regras em `coleta/tga-copa/clubes_tga.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
+Regras em `coleta/tga-1/clubes_tga.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
 
 ```
+Identidade dos clubes de Tonga (tga-1): todos de Tongatapu (a ilha principal); cada grafia da RSSSF vira um clube, com a
+vila (cidade) e a ilha (região).
 
+Decisões aprovadas pelo Guilherme em 15/12/2026, depois de pesquisa a fundo (RSSSF, Wikipédia, ogol):
+- Lotoha'apai: um clube só, com o nome atual "Lotoha'apai United" (SC Lotoha'apai, Loto Ha'apai FC, Lotoha'apai SC,
+  "Loto Ha'apai FC (Veitongo)" na lista de campeões: o clube é da vila de Veitongo, fundado em 1970); separado do Veitongo
+  FC (os dois jogam a mesma liga em 2019, 2021-2023); o "Lotoha'apai Dragon" (2003) é outro clube;
+- times da mesma vila: Kolofo'ou No.1 = Kolofo'ou e Kolofo'ou No.2 = Kolofo'ou B (o Kolofo'ou United, 1984-85, é outro
+  clube); Veitongo A, No.1 e I = Veitongo (o II, 1977/78, seria o Veitongo B); Houmakelikao B e Navutoka B (1990) separados;
+  Ha'ateiho No.1, Mu'a No.1, Peau Ma'a No.1 e Langi Leka No.1 (1970/71, Divisão A) = o clube (os No.2 jogavam a
+  Divisão B, fora);
+- Ngele'ia = "Ngele'ia (Kolofou)" = Ngele'ia FC = Ngele'ia Warlords; Navutoka = "Nautoka" (2002, 2003: erro de
+  digitação); 'Ahau = Ahi 'o Ulakai = "Ahi 'o Ulakai (Ahau)" = Ahi-'o-Ulakai; Ha'amoko United = Ha'amoko United Youth
+  (2013); Marist = Marist FC = Marist Prems ("Marist FC (Ma'ufanga)" na lista de campeões), separado do Folaha (Kauvai,
+  "Folaha Marist Kauvai"); Fasi moe Afi = Fasi & Afi; Kolomotu'a = 'Ikale Kolomotu'a; Halafuoleva = Halafualeva;
+  Fahefa = Hihifo Gents (2021);
+- homônimos ganham o país entre parênteses: "Marist (Tonga)" (há um Marist nas Ilhas Salomão, sol-1) e "Satellite
+  (Tonga)" (1985; há um Satellite FC na Costa do Marfim).
+
+Uso: clube(nome, ano) -> nome de exibição (ou None).
 ```
 
 ## 8. O que não deu para coletar

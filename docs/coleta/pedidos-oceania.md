@@ -1604,3 +1604,61 @@ na 1ª fase e o Ultimate NZ Soccer dá folga e 0-2 com o Technical na 2ª (a cop
    - **para o agente 1:** ASA1-006 e TGA1-004.
 8. **Próxima:** a parte 5, as copas (tah-copa, ncl-copa, cok-copa, tga-copa, tuv-copa, fij-copa, sam-copa, asa-copa e
    sol-copa).
+
+## Revisão de 23/12, parte 5 de 6: as copas — 24/12/2026
+
+1. **O que foi feito:**
+   - **cok-copa:**
+     - **D-169 (COKC-003):** 1984 só com o campeão; o jogo 6-1 fica só na cok-1;
+     - **COKC-001:** as semifinais de 2011 com o placar e os autores do Cook Islands News (4-0 e 1-5), não mais "bt"/"lt";
+     - **COKC-004 a 007:** a final abandonada de 2016 em 17/12; as datas das semifinais e da final de 2013 e da final de
+       2017; o autor da final de 2011 (Jonathon Rowe; a RSSSF dá Romeo Keu); a nota da final de 2024 (o jornal diz quarta,
+       18/12; fica a data da RSSSF).
+   - **tga-copa:**
+     - **D-170 (TGAC-001):** nas oitavas de 2020, o Nukuhetulu passa nos pênaltis (4-5), com a nota;
+     - **TGAC-003:** a final de 1988 em 06/08/1988.
+   - **tah-copa:**
+     - **TAHC-001:** o cabeçalho com intervalo ("Second Legs [Apr 9-11]") deixa o jogo sem data, com a nota. Isso vale para
+       2005, e também para 2003 e 2006;
+     - **TAHC-002:** a observação de 2000 explica a contradição da página;
+     - **TAHC-003:** ASPT = AS PTT;
+     - **TAHC-005:** as 6 datas da FTF, a organizadora, com a da RSSSF na observação;
+     - **TAHC-006:** a fase de 8 confrontos antes das quartas passa a ser sempre "Oitavas de final" (56 jogos);
+     - **TAHC-007:** os "?" saem dos autores.
+   - **ncl-copa (e ncl-1, ncl-2):**
+     - **D-171 (NCL2-001, NCLC-007):** um clube só, "AS Wetr", da Grande Terre (zona Sul). O "AS Wet" da PH Sud e da copa
+       entra nele; o "ES Wetr" da liga de Lifou (2009) fica à parte;
+     - **NCLC-002:** o Croix Bleue é de Ponérihouen (Nord);
+     - **NCLC-003:** a final de 2010 em 14/08/2010 (Les Nouvelles Calédoniennes);
+     - **NCLC-006:** "data: RSSSF newcal88" (e newcal85) na observação;
+     - **NCLC-001:** 1991, "o vice aparece como AS Magenta Le Nickel".
+   - **asa-copa:** **ASAC-001**, a final de 2014 em 29/11/2014; **ASAC-002**, a final de 2013 com o estádio e os autores
+     (Samoa News).
+   - **sol-copa:** **SOLC-001**, a nota dos gols fora nas quartas de 2012.
+   - **tuv-copa:** **TUVC-001**, sai o artilheiro de 2020, que tem uma fonte só e que a própria página contradiz (D-75).
+   - **documentar.py (COKC-009):** a ficha das copas não deixa mais linhas vazias e lê as regras de clubes da 1ª divisão.
+2. **Commit:** "Coleta Oceania: revisão de 23/12, parte 5 (copas)".
+3. **Teste de carga:** OK nas 9 (tah-copa, ncl-copa, cok-copa, tga-copa, tuv-copa, asa-copa, sol-copa, ncl-1, ncl-2).
+   - O aviso de mata-mata ainda dá 12 casos na tah-copa e 3 na cok-copa. Todos estão explicados na observação da edição:
+     a contradição da página em 2000 e 2001, as semifinais que faltam em 2006 e o melhor perdedor de 2018.
+4. **Pedidos ao banco e ao painel (agente 1):**
+   - recarregar a **ncl-1** (AS Wetr na zona Sul; Croix Bleue em Ponérihouen), que está no site, e as copas quando entrarem;
+   - **TUVC-003 (campo neutro nas finais):** é dele.
+5. **Decisões:**
+   - Do Guilherme (23/12): D-169, D-170 e D-171, pela recomendação.
+   - Do agente:
+     - na tah-copa, a data da FTF vale sobre a da RSSSF (a revisão sugeriu);
+     - a ficha das copas usa as regras da 1ª divisão do país.
+6. **Ainda não feito:**
+   - **TGAC-002:** a final de 2011 da copa de Tonga (o 4-3 pode ser dos pênaltis). O site da federação (tongafootball.to)
+     continua fora do ar: erro de DNS em 24/12, como no dia da revisão. Fica a nota que já existe.
+   - **FIJC-002:** as semifinais e a final da Copa de Fiji no mesmo dia. É o que a RSSSF escreve, e a revisão pediu para
+     conferir na imprensa antes de mexer.
+   - **COKC-007:** a final de 2024. Só uma fonte contra outra; fica a data da RSSSF, com a nota.
+7. **Ids corrigidos (para a revisão reconferir):**
+   - **completos:** COKC-001, 003, 004, 005, 006, 009; TGAC-001, 003; TAHC-001, 002, 003, 005, 006, 007; NCLC-001, 002, 003,
+     006, 007; NCL2-001; ASAC-001, 002; SOLC-001; TUVC-001;
+   - **só a nota:** COKC-007;
+   - **abertos:** TGAC-002 (o site fora do ar) e FIJC-002 (pede imprensa);
+   - **para o agente 1:** TUVC-003.
+8. **Próxima:** a parte 6, as 2ªs divisões (tah-2, ncl-2, van-2, fij-2, asa-2, sam-2 e tga-2).

@@ -4,7 +4,7 @@ Gerado por `python coleta/cok-copa/importar.py`. Pacote em `data/coleta/cok-copa
 
 ## Resumo
 
-- 45 edições (as com campeão conhecido: 1950, 1978-1985, 1991-2026), 104 jogos, 384 gols, 8 clubes (os da cok-1).
+- 45 edições (as com campeão conhecido: 1950, 1978-1985, 1991-2026), 103 jogos, 387 gols, 8 clubes (os da cok-1).
 - Escopo aprovado pelo Guilherme em 16/12/2026 (docstring de `coleta/cok-copa/importar.py`).
 
 ## Fontes
@@ -23,7 +23,7 @@ Gerado por `python coleta/cok-copa/importar.py`. Pacote em `data/coleta/cok-copa
 | 1981 | 0 | 0 | Avatiu | - | só o campeão (lista da RSSSF) |
 | 1982 | 0 | 0 | Avatiu | - | só o campeão (lista da RSSSF) |
 | 1983 | 0 | 0 | Nikao Sokattak | - | só o campeão (lista da RSSSF) |
-| 1984 | 1 | 7 | Titikaveka | Puaikura | só a final |
+| 1984 | 0 | 0 | Titikaveka | - | só o campeão (lista da RSSSF) |
 | 1985 | 0 | 0 | Puaikura | - | só o campeão (lista da RSSSF) |
 | 1991 | 0 | 0 | Takuvaine | - | só o campeão (lista da RSSSF) |
 | 1992 | 0 | 0 | Avatiu | - | só o campeão (lista da RSSSF) |
@@ -45,7 +45,7 @@ Gerado por `python coleta/cok-copa/importar.py`. Pacote em `data/coleta/cok-copa
 | 2008 | 0 | 0 | Nikao Sokattak | - | só o campeão (lista da RSSSF) |
 | 2009 | 1 | 1 | Tupapa Maraerenga | Nikao Sokattak | só a final |
 | 2010 | 6 | 28 | Nikao Sokattak | Tupapa Maraerenga | mata-mata, a partir de: quartas de final |
-| 2011 | 6 | 5 | Nikao Sokattak | Tupapa Maraerenga | mata-mata, a partir de: quartas de final |
+| 2011 | 6 | 15 | Nikao Sokattak | Tupapa Maraerenga | mata-mata, a partir de: quartas de final |
 | 2012 | 3 | 11 | Nikao Sokattak | Tupapa Maraerenga | mata-mata, a partir de: semifinal |
 | 2013 | 6 | 25 | Tupapa Maraerenga | Puaikura | mata-mata, a partir de: 1ª fase |
 | 2014 | 3 | 7 | Takuvaine | Tupapa Maraerenga | mata-mata, a partir de: semifinal |
@@ -64,13 +64,13 @@ Gerado por `python coleta/cok-copa/importar.py`. Pacote em `data/coleta/cok-copa
 
 ## Decisões
 
-- 1984: a RSSSF tem só a final.
+- 1984: só o campeão: a RSSSF dá a final da copa (Titikaveka 6-1 Arorangi) igual à final da Round Cup (cok-1), sem data; parece o mesmo jogo, que fica só na cok-1 (D-169, 23/12/2026).
 - 1985: o campeão aparece como Arorangi FC, hoje Puaikura (a RSSSF soma os títulos).
 - 1998: a RSSSF chama a edição de "Cup 1998/99"; o Arorangi B (time reserva) jogou a semifinal.
 - 1999: "officially 1999 edition" (RSSSF); a final foi em 29/01/2000.
 - 2006: a RSSSF não tem as semifinais.
 - 2011: 3 jogos só com o vencedor ("bt"/"lt" na RSSSF).
-- 2016: a final de 16/12 foi abandonada no 1º tempo (1-0) pelo mau tempo e repetida em 21/12.
+- 2016: a final de 17/12 (16/12 na RSSSF) foi abandonada no 1º tempo (1-0) pelo mau tempo e repetida em 21/12.
 - 2018: o Titikaveka passou às semifinais como melhor perdedor das quartas.
 - 2025: a Wikipédia em inglês ("2025 Cook Islands Cup") dá outra 1ª fase (Puaikura 1-0 Titikaveka, Avatiu 1-2 Matavera) e o Puaikura na semifinal; vale a RSSSF.
 

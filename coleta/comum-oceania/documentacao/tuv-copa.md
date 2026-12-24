@@ -6,7 +6,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 - **Edições:** 28, de 1988 a 2024; 4 sem jogos.
 - **Jogos:** 86 (84 com placar); **gols:** 333; **gols com autor:** 0 (0%); **cartões:** 0.
-- **Clubes:** 8; **artilheiros:** 1 edições com artilheiro (2 linhas, com empates).
+- **Clubes:** 8; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 28 edições; **tabelas publicadas guardadas para conferência:** 28 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 66d93b53.
 - **Observação da competição:** A copa do dia da independência de Tuvalu (1º de outubro), jogada em Funafuti desde 1988 pelos clubes que representam as ilhas; só a Divisão A (primeiros times). Desde 2020 os times jogam com o nome da ilha (Funafuti = Nauti, Vaitupu = Tofaga, Nanumea = Lakena United, Nukulaelae = Manu Laeva...): aqui contam para o clube. Títulos pela lista da RSSSF, que separa as ilhas: Nauti 7, Lakena United 6, Tofaga 5, Manu Laeva 4, Vaitupu 2, Haapai 1, Nanumea 1, Nukulaelae 1, Tamanuku 1; somados por clube: Lakena United 7, Nauti 7, Tofaga 7, Manu Laeva 5, Ha'apai United 1, Tamanuku 1. Quase só finais; grupos e mata-mata em 2012, 2013 e 2020-2023.
@@ -72,27 +72,27 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Número de clubes:**
 
-- 1988 a 2011:  clubes
+- 1988 a 2011: sem a informação (só o campeão ou só a final)
 - 2012: 8 clubes
 - 2013: 6 clubes
-- 2015 a 2017:  clubes
+- 2015 a 2017: sem a informação (só o campeão ou só a final)
 - 2018: 8 clubes
-- 2019:  clubes
+- 2019: sem a informação (só o campeão ou só a final)
 - 2020: 8 clubes
 - 2021 a 2023: 7 clubes
-- 2024:  clubes
+- 2024: sem a informação (só o campeão ou só a final)
 
 **Pontos por vitória:**
 
-- 1988 a 2011: 
+- 1988 a 2011: não se aplica (mata-mata ou sem tabela)
 - 2012 a 2013: 3
-- 2015 a 2017: 
+- 2015 a 2017: não se aplica (mata-mata ou sem tabela)
 - 2018: 3
-- 2019: 
+- 2019: não se aplica (mata-mata ou sem tabela)
 - 2020 a 2021: 3
-- 2022: 
+- 2022: não se aplica (mata-mata ou sem tabela)
 - 2023: 3
-- 2024: 
+- 2024: não se aplica (mata-mata ou sem tabela)
 
 **Nome oficial:**
 
@@ -222,10 +222,10 @@ Registradas em `coleta/tuv-copa/explicacoes.py`; cada uma também aparece no rel
 
 ### Identidade dos clubes
 
-Regras em `coleta/tuv-copa/clubes_tuv.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
+Regras no próprio `coleta/tuv-copa/importar.py` (sem arquivo de clubes à parte; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
 
 ```
-
+(sem docstring)
 ```
 
 ## 8. O que não deu para coletar

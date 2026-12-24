@@ -42,6 +42,7 @@ EDICOES = {
 NOTAS = {   # (temporada, mandante, visitante) da volta -> nota do confronto
     (2011, "Western United", "Malaita Kingz"): "2-2 e 0-0: o Western United passou pelos gols fora",
     (2012, "Real Kakamora", "Malaita Kingz"): "4-0 e 1-4: o Real Kakamora passou no agregado (5-4)",
+    (2012, "KOSSA", "Koloale"): "1-4 e 0-3 (4-4): o KOSSA passou pelos gols fora (SOLC-001)",
 }
 OBS = {
     2011: "o Solomon Warriors ganhou a vaga no playoff da Liga dos Campeões da OFC 2011 contra o Koloale, campeão da liga",

@@ -63,11 +63,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Número de clubes:**
 
-- 1954 a 1998:  clubes
+- 1954 a 1998: sem a informação (só o campeão ou só a final)
 - 1999 a 2001: 16 clubes
 - 2002 a 2004/05: 29 clubes
 - 2005/06 a 2008/09: 16 clubes
-- 2010:  clubes
+- 2010: sem a informação (só o campeão ou só a final)
 - 2011 a 2012: 16 clubes
 - 2013: 32 clubes
 - 2014 a 2019: 16 clubes
@@ -79,7 +79,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Pontos por vitória:**
 
-- 1954 a 2026: 
+- 1954 a 2026: não se aplica (mata-mata ou sem tabela)
 
 **Nome oficial:**
 
@@ -138,7 +138,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1956: o vice é a seleção da ilha de Ouvéa ("Ouvéa (island selection)" na RSSSF; "JS Ouvéa" na Wikipédia em francês)
 - 1964: a RSSSF marca esta final com dúvida: segundo Dick Saihu (Facebook), a final de 1964 foi USC Nouméa bt Pôms de Mou (Lifou)
-- 1991: o campeão aparece como "AS Magenta Le Nickel", fusão temporária do AS Magenta e do AS Le Nickel (a RSSSF conta o título para o Magenta)
+- 1991: o vice aparece como "AS Magenta Le Nickel", fusão temporária do AS Magenta e do AS Le Nickel (contado como AS Magenta)
 - 1999: só a fase nacional; as eliminatórias das províncias ficam de fora
 - 2000: só a fase nacional; as eliminatórias das províncias ficam de fora
 - 2001: só a fase nacional; as eliminatórias das províncias ficam de fora
@@ -293,7 +293,8 @@ e os que só jogam a copa (EXTRA), com cidade e província.
 Ordem: ANTES (regras que separam o que a ncl-1 juntaria pelo nome sem prefixo), depois a ncl-1, depois REGRAS (grafias
 dos clubes da copa). Decisões do agente (16/12/2026), sem fonte que ligue os clubes:
 - "AC Thio" (2000, 2002) é outro clube que o Thio Sport (em 2002 os dois jogaram a mesma rodada);
-- "CS Traput" (zona Sul) é outro clube que o JS Traput (Lifou); "AS Wet" (zona Sul) é outro que o AS Wetr (Lifou);
+- "CS Traput" (zona Sul) é outro clube que o JS Traput (Lifou); o "AS Wet" (zona Sul) é o AS Wetr, da Grande Terre ("AS Wet [aka AS Wetr]" na RSSSF de 2007/08: D-171, 23/12/2026); o "ES
+  Wetr" da liga de Lifou (2009) é outro clube;
 - "US Yaté" (2023) separado do UAC Yaté (1973-1974); "US Gélima" (2003 em diante) separado da USL Gélima (1977-1982);
 - "FC Auteuil-Dumbéa" (2016) separado do FC Auteuil e do Dumbéa FC; "Païta FC", "AS Païta" e "US Païta 2000" separados;
 - "AS Magenta Le Nickel" (1991, fusão temporária) = AS Magenta (a RSSSF conta o título para o Magenta; a ncl-1 já trata o

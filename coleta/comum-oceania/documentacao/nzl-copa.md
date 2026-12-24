@@ -157,7 +157,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Pontos por vitória:**
 
-- 1923 a 2026: 
+- 1923 a 2026: não se aplica (mata-mata ou sem tabela)
 
 **Nome oficial:**
 

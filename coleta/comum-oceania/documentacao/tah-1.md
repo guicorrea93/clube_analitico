@@ -102,9 +102,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Pontos por vitória:**
 
-- 1948 a 1968: 
+- 1948 a 1968: não se aplica (mata-mata ou sem tabela)
 - 1969 a 1971: 3
-- 1972 a 1998: 
+- 1972 a 1998: não se aplica (mata-mata ou sem tabela)
 - 1998/99 a 2002/03: 3
 - 2003/04 a 2006/07: 4
 - 2007/08: 3

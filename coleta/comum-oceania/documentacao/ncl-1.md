@@ -109,7 +109,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Pontos por vitória:**
 
-- 1950 a 1998: 
+- 1950 a 1998: não se aplica (mata-mata ou sem tabela)
 - 1999 a 2026: 4
 
 **Nome oficial:**
