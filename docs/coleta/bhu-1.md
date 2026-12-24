@@ -34,13 +34,15 @@ datas, `fontes.OGOL_EDICAO`; `data/coleta/bhu-1/ogol/` e `data/cache/ogol-bhu-1/
 temporadas, com a tabela de 1986 a 2022, menos 1996 a 2000, 2002, 2004 e 2006; 2023 não tem artigo e o de 2026
 redireciona para o da liga; os artigos dos clubes, em `data/coleta/bhu-1/wikipedia/clubes/`).
 
-**Clubes:** 49, todos do Butão. Nome sem o "FC", menos onde ele diferencia (Paro FC, Thimphu FC, Samtse FC, FC
+**Clubes:** 50, todos do Butão. Nome sem o "FC", menos onde ele diferencia (Paro FC, Thimphu FC, Samtse FC, FC
 Tertons, FC Takin, FC Gelephu). Identidade pela regra D-29 a (motivos no `coleta/bhu-1/clubes_bhu.py`): Druk Pol =
-Royal Bhutan Police (1986); Tensung = Royal Bhutan Army ("later renamed Tensung FC", RSSSF; a confirmar); Thimphu City =
-Zimdra; Drukpa = Namlha; Phuentsholing City = Phuentsholing FC (2012/13, 2013; a confirmar); Druk United de 2003 = o de
-2014 em diante ("revived 2009"; a confirmar); RIHS = Health School (1986). Clubes à parte: o Paro FC, o Thimphu FC e o
-Samtse da Super League de 2001 ("(2001)": o Paro FC é de 2018, o Thimphu FC de 2015 e o Samtse FC de 2012); o Thimphu FC
-promovido em 2026 ("(2026)": o de 2015 foi dissolvido em 2019, e o ogol dá outro código); o Phuentsholing United (2018).
+Royal Bhutan Police (1986); Tensung = Royal Bhutan Army ("later renamed Tensung FC" e "formerly Royal Bhutan Army", RSSSF); Thimphu City =
+Zimdra; Drukpa = Namlha; Druk United de 2003 = o de 2014 em diante ("revived 2009": inatividade, sem refundação); RIHS =
+Health School (1986). Clubes à parte: o Paro FC, o Thimphu FC e o Samtse da Super League de 2001 ("(2001)": o Paro FC é
+de 2018, o Thimphu FC de 2015 e o Samtse FC de 2012); o Thimphu FC promovido em 2026 ("(2026)": o de 2015 foi dissolvido
+em 2019, e o ogol dá outro código); o Phuentsholing FC (2012/13, 2013; fundado em 2012) e o Phuentsholing City (2017:
+"entered the league for the first time", Daily Bhutan; decisão do Guilherme de 24/12/2026; a Wikipédia e o ogol juntam
+os dois); o Phuentsholing United (2018).
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2009: 1; 2016: 5, os do Bhutan Clearing, que abandonou;
 2024: 1); jogo interrompido e completado em outro dia com o placar final (2024 e 2025); resultados sem placar ("bt",
@@ -244,11 +246,11 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol (
 - Formato: pontos corridos, 6 clubes.
 - Jogos: RSSSF.
 - a National League de setembro a novembro de 2013 (a segunda edição do ano, depois da 2012/13).
-- o ogol dá outros placares em 4 jogos (Druk Pol 2-2 Thimphu City, Phuentsholing City 0-0 Yeedzin, Druk Pol 0-4 Ugyen Academy, Phuentsholing City 1-0 Thimphu City; a RSSSF 1-1, 1-10, 0-5 e 1-2, que fecham a tabela); a tabela da Wikipédia dá 15-17 de gols ao Druk Pol (a RSSSF 26-18, que os jogos confirmam, com o 15-1 no Phuentsholing City); fica a RSSSF.
+- o ogol dá outros placares em 4 jogos (Druk Pol 2-2 Thimphu City, Phuentsholing FC 0-0 Yeedzin, Druk Pol 0-4 Ugyen Academy, Phuentsholing FC 1-0 Thimphu City; a RSSSF 1-1, 1-10, 0-5 e 1-2, que fecham a tabela); a tabela da Wikipédia dá 15-17 de gols ao Druk Pol (a RSSSF 26-18, que os jogos confirmam, com o 15-1 no Phuentsholing FC); fica a RSSSF.
 - Thimphu City x Druk Pol: corrigido: mando do ogol (Thimphu City 3-3 Druk Pol FC, 03/11/2013): a lista da RSSSF põe o Druk Pol na frente nos dois jogos do par (o outro, 1-1 em 28/09, o ogol também dá com o Druk Pol em casa); o empate não muda a tabela.
 - ogol: 30 jogos; 26 placares iguais, 4 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 2 datas diferentes.
 - Wikipédia: 5 linhas da tabela iguais às da RSSSF.
-- Diferenças: 2013-09-28 Druk Pol 1-1 Thimphu City (ogol 2-2); 2013-10-20 Phuentsholing City 1-10 Yeedzin (ogol 0-0); 2013-11-23 Druk Pol 0-5 Ugyen Academy (ogol 0-4); 2013-11-23 Phuentsholing City 1-2 Thimphu City (ogol 1-0); tabela RSSSF x Wikipédia, Druk Pol: (10, 2, 5, 3, 26, 18) x (10, 2, 5, 3, 15, 17).
+- Diferenças: 2013-09-28 Druk Pol 1-1 Thimphu City (ogol 2-2); 2013-10-20 Phuentsholing FC 1-10 Yeedzin (ogol 0-0); 2013-11-23 Druk Pol 0-5 Ugyen Academy (ogol 0-4); 2013-11-23 Phuentsholing FC 1-2 Thimphu City (ogol 1-0); tabela RSSSF x Wikipédia, Druk Pol: (10, 2, 5, 3, 26, 18) x (10, 2, 5, 3, 15, 17).
 
 ### 2014
 

@@ -11,7 +11,9 @@ Os casos:
   (RSSSF, lista de campeões); o artigo da Wikipédia conta o 4º lugar de 1986 como do Drukpol. É o time da polícia.
 - Tensung = Royal Bhutan Army (1986, 2003 a 2009) = RBA FC: "Royal Bhutan Army later renamed Tensung FC" (RSSSF, lista
   de campeões, 3/10/2026); a Wikipédia diz que o Tensung "is the football section of the Royal Bhutan Army". A lista de
-  fundação da RSSSF de 2022 traz os dois em linhas separadas (1996 e 2003): fica a nota mais nova, a confirmar.
+  fundação da RSSSF de 2022 traz os dois em linhas separadas (1996 e 2003): fica a nota mais nova. Confirmado em
+  24/12/2026 por outra página e outro autor da RSSSF (bhutan2017.html, Karel Stokkermans): "Promoted: Phuensum FC,
+  Tensung FC (formerly Royal Bhutan Army)".
 - Thimphu City = Zimdra FC (2011, 2012/13): "Zimdra FC were renamed Thimphu City FC" (RSSSF 2013); a lista de fundação
   diz "[founded as Zimdra FC]"; o código do ogol é o mesmo (75631).
 - Drukpa = Namlha FC (2023): "Namlha FC were renamed Drukpa FC" (RSSSF 2026); o ogol dá o mesmo código (274147).
@@ -20,10 +22,15 @@ Os casos:
 - RIHS = Health School (1986): "Royal Institute of Health and Sciences FC [RIHS; aka Health School]", fundado em 1986
   (lista de fundação).
 - Druk United: o de 2003 e o de 2014 em diante são o mesmo clube ("[revived 2009 after prolonged inactivity]", lista de
-  fundação; o artigo da Wikipédia conta os dois períodos). A confirmar.
-- Phuentsholing City = Phuentsholing FC (2012/13, 2013): o artigo da Wikipédia do Phuentsholing City conta o 5º lugar
-  de 2012/13 como dele, e o ogol dá o mesmo código (78593). A lista de fundação da RSSSF diz 2012 para o Phuentsholing FC
-  e 2017 para o Phuentsholing City (a confirmar).
+  fundação; o artigo da Wikipédia conta os dois períodos e dá "2002" e "2009 (revived)"). Confirmado em 24/12/2026: as
+  duas fontes falam em inatividade e volta do mesmo clube, sem dissolução nem refundação (como o Hafia da D-116; o
+  Kokand da D-135 ficou à parte porque "deixou de existir").
+- Phuentsholing FC (2012/13, 2013) ≠ Phuentsholing City (2017): dois clubes. O Daily Bhutan de 19/08/2017 ("It was
+  raining goals!") diz "Phuentsholing City entered the league for the first time and replaced Bhutan Clearing FC". Bate
+  com a lista de fundação da RSSSF (2012 Phuentsholing FC; 2017 Phuentsholing City FC) e com o diretório da federação
+  (BFF) de 2014 ("Phuentsholing Football Club ... Year of Estb: 2012"); as páginas da RSSSF de 2012 e 2013 dizem
+  "Phuentsholing FC". O artigo da Wikipédia do Phuentsholing City conta o 5º lugar de 2012/13 como dele, e o ogol dá o
+  mesmo código (78593): os dois juntam os clubes, sem fonte. Decisão do Guilherme de 24/12/2026 (antes, um clube só).
 - Phuentsholing United (2018, 2019) é outro clube: fundado em 2018 (Wikipedia, com a Kuensel), embora o ogol use o mesmo
   código do Phuentsholing City. Phuentsholing Heroes (2024) também é outro.
 - Samtse FC: o de 2012/13 e o de 2024 e 2025 são o mesmo (código 69743 no ogol; a Wikipédia diz "2023 (refounded)" no
@@ -76,6 +83,7 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Paro Rinpung": ("Paro", "Paro", "BHU"),
     "Paro United": ("Paro", "Paro", "BHU"),
     "Phuentsholing City": ("Phuentsholing", "Chukha", "BHU"),
+    "Phuentsholing FC": ("Phuentsholing", "Chukha", "BHU"),
     "Phuentsholing Heroes": ("Phuentsholing", "Chukha", "BHU"),
     "Phuentsholing United": ("Phuentsholing", "Chukha", "BHU"),
     "Public Works Department": ("Thimphu", "Thimphu", "BHU"),
@@ -152,7 +160,7 @@ REGRAS: dict[str, object] = {
     "thimpu": lambda tp: "Thimphu FC (2001)" if tp < "2012" else None,
     "samtse": lambda tp: "Samtse FC (2001)" if tp == "2001" else "Samtse FC",
     "samste": lambda tp: "Samtse FC",
-    "phuentsholing": lambda tp: "Phuentsholing City" if tp in ("2012/13", "2013") else None,
+    "phuentsholing": lambda tp: "Phuentsholing FC" if tp in ("2012/13", "2013") else None,
 }
 
 

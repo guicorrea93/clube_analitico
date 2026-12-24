@@ -27,10 +27,10 @@ TABELA_RSSSF: dict = {
             "das da RSSSF em todos os 42 jogos; fica a RSSSF",
     "2012/13": "o ogol não tem 3 jogos e dá 1-1 em Thimphu City x Ugyen Academy (23/12/2012; a RSSSF 0-1, que fecha a "
                "tabela); fica a RSSSF",
-    "2013": "o ogol dá outros placares em 4 jogos (Druk Pol 2-2 Thimphu City, Phuentsholing City 0-0 Yeedzin, Druk Pol "
-            "0-4 Ugyen Academy, Phuentsholing City 1-0 Thimphu City; a RSSSF 1-1, 1-10, 0-5 e 1-2, que fecham a tabela); "
+    "2013": "o ogol dá outros placares em 4 jogos (Druk Pol 2-2 Thimphu City, Phuentsholing FC 0-0 Yeedzin, Druk Pol "
+            "0-4 Ugyen Academy, Phuentsholing FC 1-0 Thimphu City; a RSSSF 1-1, 1-10, 0-5 e 1-2, que fecham a tabela); "
             "a tabela da Wikipédia dá 15-17 de gols ao Druk Pol (a RSSSF 26-18, que os jogos confirmam, com o 15-1 no "
-            "Phuentsholing City); fica a RSSSF",
+            "Phuentsholing FC); fica a RSSSF",
     "2015": "a tabela da Wikipédia dá 26-11 ao Thimphu City e 11-37 ao Bhutan Clearing (a RSSSF 27-11 e 11-38, que os "
             "jogos da RSSSF e do ogol confirmam: os 30 placares são iguais); fica a RSSSF",
     "2016": "a tabela da Wikipédia conta a vitória dada ao Ugyen Academy sobre o Paro United (0-3), que a RSSSF diz que "

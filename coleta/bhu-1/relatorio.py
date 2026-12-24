@@ -53,11 +53,13 @@ redireciona para o da liga; os artigos dos clubes, em `data/coleta/bhu-1/wikiped
 
 **Clubes:** {n_cl}, todos do Butão. Nome sem o "FC", menos onde ele diferencia (Paro FC, Thimphu FC, Samtse FC, FC
 Tertons, FC Takin, FC Gelephu). Identidade pela regra D-29 a (motivos no `coleta/bhu-1/clubes_bhu.py`): Druk Pol =
-Royal Bhutan Police (1986); Tensung = Royal Bhutan Army ("later renamed Tensung FC", RSSSF; a confirmar); Thimphu City =
-Zimdra; Drukpa = Namlha; Phuentsholing City = Phuentsholing FC (2012/13, 2013; a confirmar); Druk United de 2003 = o de
-2014 em diante ("revived 2009"; a confirmar); RIHS = Health School (1986). Clubes à parte: o Paro FC, o Thimphu FC e o
-Samtse da Super League de 2001 ("(2001)": o Paro FC é de 2018, o Thimphu FC de 2015 e o Samtse FC de 2012); o Thimphu FC
-promovido em 2026 ("(2026)": o de 2015 foi dissolvido em 2019, e o ogol dá outro código); o Phuentsholing United (2018).
+Royal Bhutan Police (1986); Tensung = Royal Bhutan Army ("later renamed Tensung FC" e "formerly Royal Bhutan Army", RSSSF); Thimphu City =
+Zimdra; Drukpa = Namlha; Druk United de 2003 = o de 2014 em diante ("revived 2009": inatividade, sem refundação); RIHS =
+Health School (1986). Clubes à parte: o Paro FC, o Thimphu FC e o Samtse da Super League de 2001 ("(2001)": o Paro FC é
+de 2018, o Thimphu FC de 2015 e o Samtse FC de 2012); o Thimphu FC promovido em 2026 ("(2026)": o de 2015 foi dissolvido
+em 2019, e o ogol dá outro código); o Phuentsholing FC (2012/13, 2013; fundado em 2012) e o Phuentsholing City (2017:
+"entered the league for the first time", Daily Bhutan; decisão do Guilherme de 24/12/2026; a Wikipédia e o ogol juntam
+os dois); o Phuentsholing United (2018).
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2009: 1; 2016: 5, os do Bhutan Clearing, que abandonou;
 2024: 1); jogo interrompido e completado em outro dia com o placar final (2024 e 2025); resultados sem placar ("bt",
