@@ -306,6 +306,24 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
+**Etapa 2 (Europa), bloco 5: feito em 24/12/2026, ainda sem commit** (o Guilherme dá o "sim"). **Com ele, a UEFA está
+completa na 1ª passada:** 1.594 competições e 81 partes, em 60 códigos de país (55 federações de hoje e YUG, URS, TCH, GDR,
+SAA).
+- Frentes (workflow `docs/inventario/workflow-europa-bloco5.js`): Macedônia do Norte e Albânia, Belarus e Lituânia,
+  Gibraltar, Andorra e Malta, Estônia e Geórgia, Irlanda do Norte (com a Irish League e a Irish Cup de toda a ilha antes de
+  1921), Luxemburgo e Montenegro, País de Gales e San Marino (14 países).
+- 7 arquivos: `mkd-alb`, `blr-ltu`, `gib-and-mlt`, `est-geo`, `nir`, `lux-mne` e `wal-smr` (242 linhas depois das saídas).
+  Por país (competições / partes): Macedônia do Norte 12/0 (com o campeonato de Skopje de srb-yug.csv), Albânia 7/0,
+  Belarus 31/0, Lituânia 9/5, Gibraltar 9/0, Andorra 4/0, Malta 28/0, Estônia 11/1, Geórgia 11/0, Irlanda do Norte 39/0,
+  Luxemburgo 10/0, Montenegro 11/0 (com Cetinje), País de Gales 49/0, San Marino 5/0. As 14 ligas principais ganharam o slug.
+- Total do inventário: 2.756 linhas, com 2.534 competições e 222 partes. Páginas: UEFA 4,2 MB (perto do limite de 5 MB:
+  se crescer na revisão, dividir a UEFA em duas páginas), CONMEBOL 2,1 MB.
+- Decisões da junção e as 98 dúvidas (ainda não revistas) em `duvidas.md`, "Etapa 2, Europa, bloco 5". A conferência não
+  achou repetidas; os campeonatos antigos da Estônia e da Lituânia viraram partes, e saíram uma liga amadora lituana e uma
+  copa de caridade de Belfast.
+
+**Próximo passo:** revisar as dúvidas do bloco 5 e depois a etapa 3 (CONCACAF), com o mesmo desenho.
+
 **Etapa 2 (Europa), bloco 4: feito em 24/12/2026.** No GitHub: f9e3e02fc. A revisão das dúvidas está descrita abaixo.
 - Frentes (workflow `docs/inventario/workflow-europa-bloco4.js`): Sérvia e Iugoslávia, Rússia e URSS, Islândia e Irlanda,
   Armênia e Letônia, Bósnia e Kosovo, Finlândia e Cazaquistão, Liechtenstein, Moldávia e Faroé (15 países). O corte de
@@ -324,9 +342,9 @@ contas e acusa erro de JavaScript e rolagem lateral.
   sênior irlandesas (amadoras, sem acesso) e duas repetidas da Bósnia; as fases antigas que davam título (Finlândia,
   Letônia, Bósnia dos anos 1990, Iugoslávia 1945) viraram partes.
 
-**Próximo passo:** o bloco 5 (o resto da UEFA, com os recados da revisão do bloco 4: Macedônia do Norte, Albânia,
+O bloco 5 (o resto da UEFA) recebeu os recados da revisão do bloco 4 no recorte: Macedônia do Norte, Albânia,
 Belarus, Lituânia, Gibraltar, Andorra, Malta, Estônia, Geórgia, Irlanda do Norte, Luxemburgo, Montenegro, País de Gales,
-San Marino).
+San Marino.
 
 **Etapa 2 (Europa), bloco 3: feito em 24/12/2026.** No GitHub: b5e3b158. A revisão das dúvidas está descrita abaixo.
 - Antes do bloco, a página foi dividida: índice `inventario.html` e uma página por confederação (seção 5.4).

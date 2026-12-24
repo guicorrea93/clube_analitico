@@ -419,6 +419,26 @@ PARTES = {"BRA": [
      "Turno único entre os vencedores das zonas da 2ª divisão (2003-2010), da PFL, para apontar o vencedor geral do 3º nível; "
      "é uma fase final da divisão, não uma copa à parte.", False),
 ],
+    # Europa, bloco 5 (24/12/2026)
+    "EST": [
+    ("", "Eesti meistrivõistlused jalgpallis (1921-1940)", "Meistriliiga",
+     "Campeonato estoniano da EJL de 1921 a 1940, antes da ocupação soviética. Não houve unificação formal, mas a RSSSF conta "
+     "os títulos na mesma lista de campeões da Estônia, e o pacote est-1 já os tem como edições.", True),
+],
+    "LTU": [
+    ("", "Lietuvos futbolo pirmenybės", "A lyga",
+     "Campeonato lituano de 1922 a 1943. Não houve unificação formal, mas a RSSSF conta os títulos de 1922 a 1940 como da "
+     "Lituânia, e o pacote ltu-1 já tem essas edições (até 1938-39).", True),
+    ("", "Lietuvos futbolo lyga (1990)", "A lyga",
+     "Campeonato lituano de 1990, o primeiro fora da liga soviética; a RSSSF o conta entre os títulos da Lituânia "
+     "independente, e o pacote ltu-1 o tem como edição.", True),
+    ("KU", "Kauno apygardos pirmenybės", "Lietuvos futbolo pirmenybės",
+     "Grupo regional da apygarda de Kaunas no campeonato lituano (1924-1930): o campeão ia ao torneio final do título.", False, ""),
+    ("KL", "Klaipėdos apygardos pirmenybės", "Lietuvos futbolo pirmenybės",
+     "Grupo regional da apygarda de Klaipėda no campeonato lituano (1924-1930): o campeão ia ao torneio final do título.", False, ""),
+    ("SA", "Šiaulių apygardos pirmenybės", "Lietuvos futbolo pirmenybės",
+     "Grupo regional da apygarda de Šiauliai no campeonato lituano (1925-1930): o campeão ia ao torneio final do título.", False, ""),
+],
 }
 
 # turnos cujo pai não é a 1ª divisão da subdivisão (ou a 1ª nacional): (UF ou "", turno) -> nome do pai
