@@ -17,14 +17,22 @@ from functools import lru_cache
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI.parent / "comum-asia"))
 sys.path.insert(0, str(AQUI))
 import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from clubes_ind import clube  # noqa: E402
 from edicoes import POR_TP, anos  # noqa: E402
 from explicacoes import OGOL_CORRIGE  # noqa: E402
+from ogol import hora_local  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "ind-1"
+# Hora: o ogol dá a de Brasília; vai no fuso da Índia (hora_local, +8h30). Conferida em 24/12/2026 com as caixas de
+# jogo dos artigos das temporadas 2025/26 dos clubes na Wikipédia (data/cache/wiki-ind-1/, hora IST): dos 40 jogos
+# casados, 39 dão a mesma hora (0 lidos como hora local); o outro é Kerala Blasters x Chennaiyin (07/03/2026: ogol
+# 19:30, Wikipédia 17:00). Ex.: Mohun Bagan x Kerala Blasters, 14/02/2026, ogol 08:30, Wikipédia 17:00. Só a ISL de
+# 2025/26 tem hora no ogol; fica 17:00 ou 19:30.
+FUSO = "Asia/Kolkata"
 GRUPO = re.compile(r"(?i)^group ([A-Z])\b")
 
 
@@ -146,7 +154,8 @@ def ogol(tp: str) -> list[dict]:
         m = OGOL_CORRIGE.get((tp, o["mandante"]), {}).get("clube") or _c(o["mandante"], tp, o.get("mandante_id"))
         v = OGOL_CORRIGE.get((tp, o["visitante"]), {}).get("clube") or _c(o["visitante"], tp, o.get("visitante_id"))
         saida.append(novo(m, v, o["gols_mandante"], o["gols_visitante"], o["data"], "ogol", f"ogol:{o['id']}",
-                          hora=o.get("hora"), rodada=o.get("rodada"), fase_ogol=o.get("fase") or "",
+                          hora=hora_local(o["data"], o.get("hora"), FUSO), rodada=o.get("rodada"),
+                          fase_ogol=o.get("fase") or "",
                           nome_m=o["mandante"], nome_v=o["visitante"],
                           resultado=o.get("resultado") or ""))
     return saida
