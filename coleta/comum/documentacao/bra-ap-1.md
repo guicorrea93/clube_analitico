@@ -205,7 +205,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 8 no total; quem mais teve: Santos-AP (3), Cristal (2), Macapá (1), Ypiranga-AP (1), São Paulo-AP (1).
+**Rebaixamentos:** 10 no total; quem mais teve: Cristal (3), Macapá (3), Santos-AP (2), Ypiranga-AP (1), São Paulo-AP (1).
 
 **Punições em pontos:**
 

@@ -907,6 +907,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em First Phase: CSE 2-0 Bom Jesus-AL (2006-01-29)
 - jogo só no ogol, incluído em First Phase: ASA 1-1 Coruripe (2006-01-29)
 - 18 datas corrigidas (datas_corrigidas.csv; ex.: Coruripe x CRB 2006-02-12 -> 2006-02-11, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
+- rebaixados pela regra escrita na página (os últimos da classificação final): Bom Jesus-AL
 
 ### 2007
 
@@ -1142,10 +1143,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Semifinal: CRB 2-0 Coruripe (2018-03-25)
 - jogo só no ogol, incluído em Final: CSA 0-1 CRB (2018-04-01)
 - jogo só no ogol, incluído em Final: CRB 0-2 CSA (2018-04-08)
+- rebaixados pela regra escrita na página (os últimos da classificação final): CSE, Santa Rita
 
 ### 2019
 
-- sem ocorrências
+- rebaixados pela regra escrita na página (os últimos da classificação final): Dimensão Saúde
 
 ### 2020
 
@@ -1216,7 +1218,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2026
 
-- sem ocorrências
+- rebaixados pelo nome escrito no texto da página: CSE
 
 ## Identidade dos clubes
 

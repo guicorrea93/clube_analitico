@@ -1511,6 +1511,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em FIRST STAGE: Estanciano 1-3 Confiança (2016-04-30)
 - jogo só no ogol, incluído em Final: Sergipe 1-0 Itabaiana (2016-05-05)
 - jogo só no ogol, incluído em Final: Itabaiana 1-1 Sergipe (2016-05-07)
+- rebaixados pela regra escrita na página (os últimos da classificação final): Guarany-SE, Socorrense-SE
 
 ### 2017
 
@@ -1568,14 +1569,16 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 3 datas corrigidas (datas_corrigidas.csv; ex.: Itabaiana x Boca Júnior-SE 2018-03-07 -> 2018-02-17, Futebol Nacional (dois jogos do confronto no mesmo dia); jogo da 1ª fase com a data do da 2ª (ogol))
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Sergipe
+- rebaixados pela regra escrita na página (os últimos da classificação final): Amadense, Socorrense-SE
 
 ### 2019
 
-- sem ocorrências
+- rebaixados pela regra escrita na página (os últimos da classificação final): Guarany-SE, Olímpico-SE
 
 ### 2020
 
-- sem ocorrências
+- "os dois últimos são rebaixad" na página, mas Lagarto joga a edição seguinte: não marcado
+- "os dois últimos são rebaixad" na página, mas América de Pedrinhas joga a edição seguinte: não marcado
 
 ### 2021
 
@@ -1627,6 +1630,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Primeira fase / -: Atlético Gloriense tabela [10, 4, 3, 3, 14, 11] jogos [10, 4, 3, 3, 11, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Maruinense tabela [10, 0, 1, 9, 3, 33] jogos [10, 0, 1, 9, 3, 30] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- rebaixados pelo nome escrito no texto da página: Boca Júnior-SE, Maruinense
 
 ### 2023
 
@@ -1641,7 +1645,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2025
 
-- sem ocorrências
+- rebaixados pela regra escrita na página (os últimos da classificação final): AD Carmópolis
 
 ### 2026
 
@@ -1653,6 +1657,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Falcon FC tabela [9, 4, 0, 5, 11, 15] jogos [9, 3, 2, 4, 8, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Sergipe tabela [9, 3, 2, 4, 10, 11] jogos [9, 6, 2, 1, 13, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Dorense tabela [9, 2, 2, 5, 7, 12] jogos [9, 2, 1, 6, 9, 23] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- rebaixados pela regra escrita na página (os últimos da classificação final): Desportiva Aracaju, Dorense
 
 ## Identidade dos clubes
 

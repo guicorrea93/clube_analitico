@@ -351,6 +351,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - 1 fases corrigidas (fases_corrigidas.csv, RSSSF (o último da 1ª divisão contra o campeão da 2ª: "Palmeiras promovido para a 1ª Divisão e Carioca rebaixado"; BRARJ1-007))
 - 1 placares corrigidos (placares_corrigidos.csv, Futebol Nacional (WO-0: O Andarahy não compareceu; D-59 A, BRARJ1-010))
 - campeão pela lista oficial, Fluminense; o 1º pela soma dos jogos da última fase é Palmeiras-RJ (desempate, jogo extra ou pontos tirados fora de campo)
+- rebaixados pelo nome escrito no texto da página: Carioca FC
 
 ### 1920
 
@@ -2786,10 +2787,13 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 ### 2014
 
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Flamengo
+- rebaixados pela regra escrita na página (os últimos da classificação final): Audax Rio, Duque de Caxias
 
 ### 2015
 
-- sem ocorrências
+- "Os dois últimos da 1ª Fase são rebaixad" na página, mas Tigres do Brasil joga a edição seguinte: não marcado
+- rebaixados pelo nome escrito no texto da página: Nova Iguaçu
+- rebaixados pela regra escrita na página (os últimos da classificação final): Barra Mansa
 
 ### 2016
 
@@ -2858,6 +2862,10 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - jogo só no ogol, incluído em Final: Vasco 0-1 Botafogo (2018-04-08)
 - 54 fases corrigidas (fases_corrigidas.csv, Futebol Nacional (fase do jogo; BRARJ1-004))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Botafogo
+- "Bottom 2 are relegated" na página, mas América-RJ joga a edição seguinte: não marcado
+- "Bottom 2 are relegated" na página, mas Resende joga a edição seguinte: não marcado
+- "Os 2 últimos são rebaixad" na página, mas América-RJ joga a edição seguinte: não marcado
+- "Os 2 últimos são rebaixad" na página, mas Resende joga a edição seguinte: não marcado
 
 ### 2019
 
@@ -2912,6 +2920,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 ### 2023
 
 - campeão pela lista oficial, Fluminense; o 1º pela soma dos jogos da última fase é Botafogo (desempate, jogo extra ou pontos tirados fora de campo)
+- rebaixados pelo nome escrito no texto da página: Resende
 
 ### 2024
 

@@ -121,7 +121,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 18 no total; quem mais teve: Palmas (3), São José-TO (2), Interporto (2), Tocantins Miracema (2), Gurupi (2), Tubarão-TO (1), Araguaína (1), Paraíso (1).
+**Rebaixamentos:** 28 no total; quem mais teve: Palmas (5), São José-TO (2), Interporto (2), Paraíso (2), Tocantins Miracema (2), Guaraí (2), Gurupi (2), Juventude-TO (1).
 
 **Punições em pontos:**
 

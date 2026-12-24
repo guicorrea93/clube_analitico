@@ -9,7 +9,8 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; páginas do Internet Archive conferidas com o site; revisão de 23/12, itens 1 e 4 (linhas não lidas, pênaltis e
+Última atualização: 24/12/2026 (revisão de 23/12, item 2: rebaixados pelo texto da página; seção 6, "Rebaixados pelo
+texto da página"). Antes: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; páginas do Internet Archive conferidas com o site; revisão de 23/12, itens 1 e 4 (linhas não lidas, pênaltis e
 prorrogação; seção 6, "Linhas que o leitor não lê"); seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
@@ -904,8 +905,9 @@ herdada do jogo de cima).
   decide em `VICES_MANUAIS` (nome, motivo), `VICE_PELA_WIKI` ou `VICE_PELA_TABELA` (temporada -> motivo); o Futebol
   Nacional (`revisao/BRA`, `BRB`, `BRC`: `fn_resumo.json`) desempata. Na mesma fase, a ordem segue os pontos da última
   fase que o clube jogou (D-02).
-- **`pacote.py`:** "vice" só para o vice (o de `VICES_MANUAIS` incluído), "campeao" para os co-campeões; rebaixado só com
-  "Relegated" (não "Relegation Stage").
+- **`pacote.py`:** "vice" só para o vice (o de `VICES_MANUAIS` incluído), "campeao" para os co-campeões; rebaixado pela
+  marca "Relegated" (não "Relegation Stage"), pelos nomes e pela regra escritos no texto da página
+  (`coleta/comum/rebaixamento.py`; seção 6, "Rebaixados pelo texto da página").
 - **`coleta/comum/rsssf.py`:** a virada de ano vale sempre (e volta quando a página recomeça no fim do ano anterior); ano
   de 2 dígitos pelo século mais perto; `conferir_data` corrige o ano fora da temporada e esvazia a data que não existe;
   jogo "(cancelled)"/"(anulado ...)" sai; W.O. "0-WO" sem gols ("awd", D-59); `sem_repetidos` tira o mesmo jogo lido
@@ -1039,6 +1041,27 @@ No Carioca, o "WO" marca quem faltou ("Flamengo 0-WO Bangu" / "O Bangu não comp
 - `rsssf.NOTA_EM_COLUNA` devolve à linha certa a nota que continua à direita dos jogos de baixo (antes, os jogos sumiam
   dentro dela).
 - `rsssf.PONTOS_NA_NOTA` transforma "match awarded as win of X" e "points awarded to X" em vitória sem gols de X (D-15).
+
+**Rebaixados pelo texto da página (revisão de 23/12, item 2)**
+
+Antes, o pacote só marcava "rebaixado" quem tinha "Relegated" na linha da tabela. Agora `coleta/comum/rebaixamento.py`
+(`calcular`, chamado no `gravar` dos 26 `pacote.py`; o Paulista tira os rebaixados da A2) decide por edição:
+1. **Rebaixamento cancelado:** "Relegation was cancelled", "não houve rebaixamento" na página, ou "1996 Relegation was
+   cancelled" na página do ano seguinte. Ninguém cai, nem os marcados "Relegated" (ES 1996, AP 2007). Não vale quando a
+   frase é de um clube que desistiu (RO 2013: o cancelamento é só do Moto Clube; o Ji-Paraná cai).
+2. **Nomes escritos no texto:** "Picos e Corisabbá rebaixados", "*** São Mateus relegated ***", "X, Y e Z foram
+   rebaixados". Caem mesmo que joguem o ano seguinte (fica como a página). O nome não passa de uma linha para outra.
+   "Rebaixados para o Grupo B" é troca de grupo da 1ª divisão e não conta (PR 1994).
+3. **Regra escrita:** "bottom 2 are relegated", "the last 2 will be relegated", "os dois últimos são rebaixados", "a pior
+   equipe é rebaixada". Caem os N últimos da classificação final, só quando as marcas e os nomes não chegam a N, e só os
+   que não jogam a edição seguinte (o log diz "não marcado" e o motivo).
+4. **Regra por grupo:** "os dois piores de cada grupo". Caem os N últimos de cada grupo da 1ª fase, pela tabela publicada
+   do grupo ou, sem ela, pelos jogos do grupo na ordem da classificação final. O filtro do ano seguinte vale aqui também.
+
+O log de cada estado (`docs/coleta/bra-<uf>-1.md`, no ano) diz de onde veio cada rebaixado: "pelo nome escrito", "pela
+regra escrita", "rebaixamento cancelado" ou "não marcado". **Cuidado:** o filtro do ano seguinte deixa de fora quem caiu
+e voltou logo (a 2ª divisão no fim do mesmo ano, ou a 1ª divisão aumentada). Exemplos: AC 2018 e 2019, TO 2016 e 2024.
+Esses casos ficaram para a revisão decidir.
 
 ## 7. Decisões do Guilherme já tomadas
 

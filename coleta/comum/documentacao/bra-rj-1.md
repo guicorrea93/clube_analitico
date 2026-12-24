@@ -222,7 +222,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 49 no total; quem mais teve: América-RJ (5), Bonsucesso (4), Cabofriense (4), São Cristóvão (3), Olaria (3), Volta Redonda (3), Itaperuna (3), Friburguense (3).
+**Rebaixamentos:** 55 no total; quem mais teve: América-RJ (5), Bonsucesso (4), Cabofriense (4), São Cristóvão (3), Olaria (3), Volta Redonda (3), Itaperuna (3), Friburguense (3).
 
 **Punições em pontos:**
 

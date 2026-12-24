@@ -1446,6 +1446,10 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - Íbis — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Íbis)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Paulistano-PE x Santo Amaro-PE 1986-04-20 -> 1986-04-23, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Santa Cruz
+- "bottom club are relegated" na página, mas Sete de Setembro-PE joga a edição seguinte: não marcado
+- "bottom club are relegated" na página, mas Sete de Setembro-PE joga a edição seguinte: não marcado
+- "bottom club are relegated" na página, mas Sete de Setembro-PE joga a edição seguinte: não marcado
+- "bottom club are relegated" na página, mas Sete de Setembro-PE joga a edição seguinte: não marcado
 
 ### 1987
 
@@ -1941,11 +1945,16 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 ### 2019
 
 - 7 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
+- rebaixados pela regra escrita na página (os últimos da classificação final): América-PE, Flamengo-PE
 
 ### 2020
 
 - 4 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
 - mando invertido no ogol — RSSSF Petrolina 1-1 Vitória das Tabocas, ogol Vitória das Tabocas 1-1 Petrolina (2020-08-01); fica a RSSSF
+- "os dois 
+últimos são rebaixad" na página, mas Retrô FC joga a edição seguinte: não marcado
+- "os dois 
+últimos são rebaixad" na página, mas Central joga a edição seguinte: não marcado
 
 ### 2021
 
@@ -2041,6 +2050,9 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - jogo só no ogol, incluído em Semifinal: Retrô FC 3-1 Salgueiro (2023-04-08)
 - jogo só no ogol, incluído em Final: Retrô FC 1-2 Sport (2023-04-15)
 - jogo só no ogol, incluído em Final: Sport 2-0 Retrô FC (2023-04-22)
+- "bottom 4 are relegated" na página, mas Afogados da Ingazeira joga a edição seguinte: não marcado
+- "os 4 últimos são rebaixad" na página, mas Afogados da Ingazeira joga a edição seguinte: não marcado
+- rebaixados pela regra escrita na página (os últimos da classificação final): Belo Jardim, Caruaru City, Íbis
 
 ### 2024
 
@@ -2056,7 +2068,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 2026
 
-- sem ocorrências
+- rebaixados pelo nome escrito no texto da página: Jaguar
 
 ## Identidade dos clubes
 

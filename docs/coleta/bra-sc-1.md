@@ -1328,6 +1328,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
+- rebaixados pelo nome escrito no texto da página: Blumenau, Juventus de Rio do Sul, Paysandu-SC
 
 ### 1986
 
@@ -1348,6 +1349,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
 - vice pela Wikipédia: Marcílio Dias (Futebol Nacional (Marcílio Dias) e Wikipédia (Marcílio Dias); o 2º da tabela é o Joinville)
+- rebaixados pelo nome escrito no texto da página: Figueirense
 
 ### 1987
 
@@ -1422,6 +1424,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - PRÓSPERA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
 - 2 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- rebaixados pelo nome escrito no texto da página: Internacional-SC
 
 ### 1989
 
@@ -1472,6 +1475,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
+- rebaixados pelo nome escrito no texto da página: Caçadorense
 
 ### 1991
 
@@ -2067,6 +2071,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2015
 
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Figueirense
+- "Os dois últimos são rebaixad" na página, mas Metropolitano joga a edição seguinte: não marcado
+- "Os dois últimos são rebaixad" na página, mas Criciúma joga a edição seguinte: não marcado
 
 ### 2016
 
@@ -2112,6 +2118,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em SECOND STAGE:: Internacional-SC 2-0 Avaí (2016-04-24)
 - jogo só no ogol, incluído em Final: Joinville 0-1 Chapecoense (2016-05-01)
 - jogo só no ogol, incluído em Final: Chapecoense 1-1 Joinville (2016-05-08)
+- "Os 2 últimos no geral são rebaixad" na página, mas Avaí joga a edição seguinte: não marcado
+- rebaixados pela regra escrita na página (os últimos da classificação final): Camboriú
 
 ### 2017
 
@@ -2120,10 +2128,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2018
 
 - 1 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
+- rebaixados pela regra escrita na página (os últimos da classificação final): Concórdia, Internacional-SC
 
 ### 2019
 
 - 3 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
+- rebaixados pela regra escrita na página (os últimos da classificação final): Hercílio Luz, Metropolitano
 
 ### 2020
 
@@ -2187,6 +2197,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Semifinal: Hercílio Luz 2-1 Criciúma (2023-03-30)
 - jogo só no ogol, incluído em Final: Criciúma 1-0 Brusque (2023-04-01)
 - jogo só no ogol, incluído em Final: Brusque 0-1 Criciúma (2023-04-08)
+- rebaixados pela regra escrita na página (os últimos da classificação final): Atlético Catarinense, Camboriú
 
 ### 2024
 
@@ -2290,6 +2301,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Terceira fase / -: Camboriú tabela [2, 0, 1, 1, 1, 4] jogos [3, 1, 1, 1, 2, 4] — a tabela conta 2 jogos e as fontes trazem 3
 - 2 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
 - vice pela Wikipédia: Chapecoense (Futebol Nacional (Chapecoense) e Wikipédia (Chapecoense); o 2º da tabela é o Criciúma)
+- rebaixados pelo nome escrito no texto da página: Carlos Renaux, Figueirense, Joinville
 
 ## Identidade dos clubes
 

@@ -2377,6 +2377,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
 - Londrina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Londrina)
 - 8 datas corrigidas (datas_corrigidas.csv; ex.: Grêmio Maringá x Londrina 1981-11-02 -> 1981-11-22, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
+- "O último
+colocado será rebaixad" na página, mas União Beltrão joga a edição seguinte: não marcado
 
 ### 1982
 
@@ -2524,6 +2526,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Londrina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Londrina)
 - Pato Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pato Branco)
 - campeão pela lista oficial, Athletico-PR; o 1º pela soma dos jogos da última fase é Cascavel (desempate, jogo extra ou pontos tirados fora de campo)
+- rebaixados pelo nome escrito no texto da página: Pato Branco
 
 ### 1986
 
@@ -2779,6 +2782,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 191 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Platinense  -> 1992-06-14, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 - 30 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - 12 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Cascavel 1-1 Batel
+- "Os quatro piores disputam um Quadrangular para dec" na página, mas Batel joga a edição seguinte: não marcado
+- "Os quatro piores disputam um Quadrangular para dec" na página, mas Foz do Iguaçu EC joga a edição seguinte: não marcado
+- rebaixados pela regra escrita na página (os últimos da classificação final): Comercial-PR
 
 ### 1993
 
@@ -2832,6 +2838,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paraná — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paraná)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
 - vice pela Wikipédia: Londrina (Futebol Nacional (Londrina) e Wikipédia (Londrina); o 2º da tabela é o Coritiba)
+- "Grêmio Maringá e Toledo foram rebaixados" na página é troca de grupo da 1ª divisão: não marcado
+- rebaixados pelo nome escrito no texto da página: Iguaçu, Operário-PR
 
 ### 1995
 
@@ -2873,6 +2881,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paranavaí — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paranavaí)
 - Ponta Grossa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ponta Grossa)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
+- rebaixados pelo nome escrito no texto da página: Apucarana
 
 ### 1996
 
@@ -3165,11 +3174,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2022
 
-- sem ocorrências
+- rebaixados pela regra escrita na página (os últimos da classificação final): União Beltrão
 
 ### 2023
 
-- sem ocorrências
+- rebaixados pela regra escrita na página (os últimos da classificação final): Foz do Iguaçu, Rio Branco-PR
 
 ### 2024
 

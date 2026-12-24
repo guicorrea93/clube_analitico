@@ -213,7 +213,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 37 no total; quem mais teve: Guarany (4), Maranguape (4), Quixadá (3), Atlético Cearense (3), Tiradentes-CE (3), Itapipoca (2), Itapajé (2), Boa Viagem (2).
+**Rebaixamentos:** 43 no total; quem mais teve: Guarany (4), Tiradentes-CE (4), Maranguape (4), Quixadá (3), Crato (3), Atlético Cearense (3), Guarani de Juazeiro (3), Itapipoca (2).
 
 **Punições em pontos:**
 

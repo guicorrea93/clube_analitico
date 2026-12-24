@@ -236,7 +236,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 19 no total; quem mais teve: Vila Rica (3), Tiradentes-PA (3), Ananindeua (2), Vênus-PA (2), Pedreira-PA (1), Pinheirense (1), Bragantino-PA (1), São Francisco-PA (1).
+**Rebaixamentos:** 31 no total; quem mais teve: Vila Rica (3), Tiradentes-PA (3), Independente Tucuruí (3), Bragantino-PA (2), Ananindeua (2), São Francisco-PA (2), Vênus-PA (2), Pedreira-PA (1).
 
 **Punições em pontos:**
 

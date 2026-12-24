@@ -93,6 +93,13 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
     nomes_fonte: dict[str, dict[str, list[int]]] = defaultdict(lambda: defaultdict(list))
     usados: set[str] = set()
     artilheiros_rsssf = artilheiros()
+    # rebaixados pela marca "Relegated", pela regra e pelos nomes escritos no texto da página, e o rebaixamento
+    # cancelado (revisão de 23/12, item 2; coleta/comum/rebaixamento.py)
+    import rebaixamento
+    import rsssf_df1
+    from edicoes import ano_de as _ano_de, pagina_rsssf as _pagina
+    _txt = lambda t: rsssf.texto(_ano_de(t), _pagina(t)) if rsssf_df1.tem_pagina(t) else ""
+    rebaixamento.calcular(edicoes, _txt, rebaixados_rsssf, nome, log)
     for ano, e in edicoes.items():
         ps = e["partidas"]
         pref = "fn" if str(ano) in edicoes_fn.FUTEBOL_NACIONAL else "rsssf"   # D-60: nomes do Futebol Nacional
@@ -324,6 +331,8 @@ def formato(desenho: list[str]) -> str:
 
 
 def rebaixados_rsssf(e: dict) -> set[str]:
+    if "_rebaixados" in e:   # marcas, regra e nomes do texto da página (rebaixamento.calcular)
+        return e["_rebaixados"]
     saida = set()
     for tb, linhas, nome_id in e["tabs"]:
         for r in tb.linhas:

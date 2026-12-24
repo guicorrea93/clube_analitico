@@ -197,7 +197,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** nenhum marcado no pacote.
+**Rebaixamentos:** 1 no total; quem mais teve: Atlético Roraima (1).
 
 **Punições em pontos:**
 

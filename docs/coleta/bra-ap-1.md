@@ -375,7 +375,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2007
 
-- sem ocorrências
+- rebaixamento cancelado (página da RSSSF): ninguém cai (as marcas "Relegated" de Santos-AP, São Paulo-AP saem)
 
 ### 2008
 
@@ -475,6 +475,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo cancelado ou anulado fica de fora (Futebol Nacional): Oratório 1-0 Independente (2024-04-12) [Cancelado] [Abuda 74]
 - jogo cancelado ou anulado fica de fora (Futebol Nacional): Independente 2-2 Oratório (2024-04-18) [Cancelado] [Balão Marabá 21p, Elielton 38 | Abuda 56p, Néverton 83]
 - jogo cancelado ou anulado fica de fora (Futebol Nacional): Trem 1-1 Santos (2024-04-20) [Cancelado] [Tácio 40 | Dock 45+2]
+- rebaixados pela regra escrita na página (os últimos da classificação final): Macapá, São Paulo-AP
 
 ### 2025
 
@@ -483,6 +484,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2026
 
 - 1 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
+- rebaixados pelo nome escrito no texto da página: Cristal, Macapá
 
 ## Identidade dos clubes
 

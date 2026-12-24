@@ -512,10 +512,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - 1 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
 - jogo só no ogol, incluído em Semifinal: Atlético-AC 1-2 Galvez EC (2015-06-17)
+- rebaixados pela regra escrita na página (os últimos da classificação final): Náuas
 
 ### 2016
 
 - jogos do Futebol Nacional (45): a página do Futebol Nacional para na 1ª rodada (6 jogos); o Futebol Nacional tem 45 (D-60)
+- rebaixados pela regra escrita na página (os últimos da classificação final): Amax
 
 ### 2017
 
@@ -525,10 +527,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - 6 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
 - mando invertido no ogol — RSSSF Atlético-AC 0-1 Rio Branco-AC, ogol Rio Branco-AC 1-0 Atlético-AC (2018-04-01); fica a RSSSF
+- "O pior time no somatório geral é rebaixad" na página, mas São Francisco FC-AC joga a edição seguinte: não marcado
 
 ### 2019
 
 - 6 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
+- "Os 2 últimos colocados serão rebaixad" na página, mas São Francisco FC-AC joga a edição seguinte: não marcado
+- "Os 2 últimos colocados serão rebaixad" na página, mas Náuas joga a edição seguinte: não marcado
 
 ### 2020
 
@@ -550,6 +555,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2024
 
 - jogos do Futebol Nacional (41): a página do Futebol Nacional só traz o regulamento e 2 jogos; o Futebol Nacional tem 41 (D-60)
+- "Os dois piores de cada grupo serão rebaixad" na página, mas Plácido de Castro joga a edição seguinte: não marcado
+- rebaixados pela regra por grupo escrita na página (os últimos de cada grupo da 1ª fase): Andirá-AC, Atlético-AC, Náuas
 
 ### 2025
 
@@ -559,6 +566,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - 1 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
 - jogo só no ogol, incluído em Disputa do 3º lugar: Galvez EC 3-1 SC Humaitá (2026-03-21)
+- rebaixados pelo nome escrito no texto da página: ADESG, São Francisco FC-AC
 
 ## Identidade dos clubes
 

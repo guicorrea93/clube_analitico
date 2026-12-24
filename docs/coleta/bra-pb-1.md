@@ -1306,15 +1306,17 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2017
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Internacional-PB x Treze, ogol 2017-04-10); fica a do ogol
+- rebaixados pela regra escrita na página (os últimos da classificação final): Internacional-PB, Serra Branca-PB
 
 ### 2018
 
 - jogo do ogol ignorado — o ogol traz Desportiva Guarabira x Campinense de 04/02 duas vezes (0-3 e 0-2); a RSSSF e o Futebol Nacional dão 0-2 (o jogo 5879385 fica)
 - só na RSSSF (não achado no ogol): Campinense 3-0 Desportiva Guarabira (2018-01-09)
+- rebaixados pelo nome escrito no texto da página: Auto Esporte, Desportiva Guarabira
 
 ### 2019
 
-- sem ocorrências
+- regra de rebaixamento por grupo na página ("O último colocado de cada grupo será rebaixad"), sem as tabelas dos grupos: não aplicada
 
 ### 2020
 
@@ -1335,6 +1337,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Semifinal: Botafogo-PB 0-0 Campinense (2021-06-03)
 - jogo só no ogol, incluído em Final: Campinense 1-0 Sousa (2021-06-17)
 - jogo só no ogol, incluído em Final: Sousa 0-0 Campinense (2021-06-20)
+- rebaixados pela regra escrita na página (os últimos da classificação final): Perilima
 
 ### 2022
 
@@ -1366,7 +1369,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2024
 
-- sem ocorrências
+- "Bottom 2 are relegated" na página, mas Pombal EC joga a edição seguinte: não marcado
+- "Os 2 últimos colocados são rebaixad" na página, mas Pombal EC joga a edição seguinte: não marcado
 
 ### 2025
 
@@ -1424,7 +1428,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2026
 
-- sem ocorrências
+- rebaixados pelo nome escrito no texto da página: Confiança-PB, Pombal EC
 
 ## Identidade dos clubes
 

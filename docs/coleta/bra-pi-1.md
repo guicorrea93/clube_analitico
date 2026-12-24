@@ -778,6 +778,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / -: Caiçara tabela [7, 1, 1, 5, 4, 21] jogos [7, 1, 1, 5, 4, 15] — placar diverge entre RSSSF e ogol em Caiçara x River-PI (None-None x 0-3) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - só na RSSSF (não achado no ogol): Altos 3-1 River-PI (2016-05-26)
 - campeão pela lista oficial, River-PI; o 1º pela soma dos jogos da última fase é Altos (desempate, jogo extra ou pontos tirados fora de campo)
+- rebaixados pela regra escrita na página (os últimos da classificação final): Caiçara, Corisabbá
 
 ### 2017
 
@@ -795,7 +796,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2020
 
-- sem ocorrências
+- rebaixados pela regra escrita na página (os últimos da classificação final): Piauí, Timon-PI
 
 ### 2021
 
@@ -811,10 +812,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Parnaíba x Ferroviário-PI, ogol 2023-03-01); fica a do ogol
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, River-PI
+- rebaixados pela regra escrita na página (os últimos da classificação final): Comercial-PI, Ferroviário-PI
 
 ### 2024
 
-- sem ocorrências
+- rebaixados pelo nome escrito no texto da página: Corisabbá, Picos
 
 ### 2025
 
@@ -859,7 +861,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2026
 
-- sem ocorrências
+- rebaixados pelo nome escrito no texto da página: Parnaíba
 
 ## Identidade dos clubes
 

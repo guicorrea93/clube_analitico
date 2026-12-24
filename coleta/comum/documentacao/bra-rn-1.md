@@ -231,7 +231,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 10 no total; quem mais teve: Potyguar Seridoense (3), Racing-RN (1), Potiguar (1), Atlético Piranhas (1), Potengi (1), Pauferrense (1), São Gonçalo-RN (1), Centenário Pauferrense (1).
+**Rebaixamentos:** 12 no total; quem mais teve: Potyguar Seridoense (3), Racing-RN (1), Potiguar (1), Atlético Piranhas (1), Potengi (1), Pauferrense (1), São Gonçalo-RN (1), Centenário Pauferrense (1).
 
 **Punições em pontos:**
 

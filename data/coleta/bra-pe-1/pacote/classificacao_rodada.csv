@@ -3899,8 +3899,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,1,Sport,6,0,1,0,0,1,2,3,meio
 2019,Primeira fase,1,Náutico,7,0,1,0,0,1,1,2,meio
 2019,Primeira fase,1,Petrolina,8,0,1,0,0,1,0,1,meio
-2019,Primeira fase,1,América-PE,9,0,1,0,0,1,0,3,meio
-2019,Primeira fase,1,Vitória das Tabocas,10,0,1,0,0,1,1,6,meio
+2019,Primeira fase,1,América-PE,9,0,1,0,0,1,0,3,rebaixamento
+2019,Primeira fase,1,Vitória das Tabocas,10,0,1,0,0,1,1,6,rebaixamento
 2019,Primeira fase,2,Central,1,6,2,2,0,0,5,3,meio
 2019,Primeira fase,2,Afogados da Ingazeira,2,6,2,2,0,0,3,1,meio
 2019,Primeira fase,2,Santa Cruz,3,4,2,1,1,0,4,1,meio
@@ -3909,8 +3909,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,2,Náutico,6,3,2,1,0,1,6,2,meio
 2019,Primeira fase,2,Sport,7,3,2,1,0,1,4,3,meio
 2019,Primeira fase,2,América-PE,8,0,2,0,0,2,1,5,meio
-2019,Primeira fase,2,Petrolina,9,0,2,0,0,2,0,6,meio
-2019,Primeira fase,2,Vitória das Tabocas,10,0,2,0,0,2,1,8,meio
+2019,Primeira fase,2,Petrolina,9,0,2,0,0,2,0,6,rebaixamento
+2019,Primeira fase,2,Vitória das Tabocas,10,0,2,0,0,2,1,8,rebaixamento
 2019,Primeira fase,3,Central,1,9,3,3,0,0,6,3,meio
 2019,Primeira fase,3,Santa Cruz,2,7,3,2,1,0,8,2,meio
 2019,Primeira fase,3,Salgueiro,3,6,3,2,0,1,12,7,meio
@@ -3919,8 +3919,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,3,Flamengo-PE,6,4,3,1,1,1,7,7,meio
 2019,Primeira fase,3,Náutico,7,3,3,1,0,2,7,5,meio
 2019,Primeira fase,3,América-PE,8,1,3,0,1,2,1,5,meio
-2019,Primeira fase,3,Petrolina,9,1,3,0,1,2,0,6,meio
-2019,Primeira fase,3,Vitória das Tabocas,10,0,3,0,0,3,1,9,meio
+2019,Primeira fase,3,Petrolina,9,1,3,0,1,2,0,6,rebaixamento
+2019,Primeira fase,3,Vitória das Tabocas,10,0,3,0,0,3,1,9,rebaixamento
 2019,Primeira fase,4,Central,1,12,4,4,0,0,8,3,meio
 2019,Primeira fase,4,Santa Cruz,2,10,4,3,1,0,10,3,meio
 2019,Primeira fase,4,Sport,3,9,4,3,0,1,9,4,meio
@@ -3929,8 +3929,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,4,Náutico,6,6,4,2,0,2,9,5,meio
 2019,Primeira fase,4,Flamengo-PE,7,4,4,1,1,2,7,9,meio
 2019,Primeira fase,4,América-PE,8,1,4,0,1,3,1,7,meio
-2019,Primeira fase,4,Petrolina,9,1,4,0,1,3,1,8,meio
-2019,Primeira fase,4,Vitória das Tabocas,10,0,4,0,0,4,1,11,meio
+2019,Primeira fase,4,Petrolina,9,1,4,0,1,3,1,8,rebaixamento
+2019,Primeira fase,4,Vitória das Tabocas,10,0,4,0,0,4,1,11,rebaixamento
 2019,Primeira fase,5,Central,1,13,5,4,1,0,9,4,meio
 2019,Primeira fase,5,Sport,2,12,5,4,0,1,12,4,meio
 2019,Primeira fase,5,Salgueiro,3,10,5,3,1,1,16,9,meio
@@ -3939,8 +3939,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,5,Afogados da Ingazeira,6,8,5,2,2,1,7,8,meio
 2019,Primeira fase,5,Flamengo-PE,7,4,5,1,1,3,9,13,meio
 2019,Primeira fase,5,Vitória das Tabocas,8,3,5,1,0,4,2,11,meio
-2019,Primeira fase,5,América-PE,9,1,5,0,1,4,1,8,meio
-2019,Primeira fase,5,Petrolina,10,1,5,0,1,4,1,11,meio
+2019,Primeira fase,5,América-PE,9,1,5,0,1,4,1,8,rebaixamento
+2019,Primeira fase,5,Petrolina,10,1,5,0,1,4,1,11,rebaixamento
 2019,Primeira fase,6,Salgueiro,1,13,6,4,1,1,19,9,meio
 2019,Primeira fase,6,Santa Cruz,2,13,6,4,1,1,11,5,meio
 2019,Primeira fase,6,Central,3,13,6,4,1,1,9,5,meio
@@ -3949,8 +3949,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,6,Afogados da Ingazeira,6,8,6,2,2,2,8,11,meio
 2019,Primeira fase,6,Flamengo-PE,7,5,6,1,2,3,10,14,meio
 2019,Primeira fase,6,Vitória das Tabocas,8,4,6,1,1,4,3,12,meio
-2019,Primeira fase,6,Petrolina,9,4,6,1,1,4,2,11,meio
-2019,Primeira fase,6,América-PE,10,1,6,0,1,5,1,11,meio
+2019,Primeira fase,6,Petrolina,9,4,6,1,1,4,2,11,rebaixamento
+2019,Primeira fase,6,América-PE,10,1,6,0,1,5,1,11,rebaixamento
 2019,Primeira fase,7,Central,1,16,7,5,1,1,11,6,meio
 2019,Primeira fase,7,Náutico,2,15,7,5,0,2,17,8,meio
 2019,Primeira fase,7,Sport,3,15,7,5,0,2,15,6,meio
@@ -3959,8 +3959,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,7,Afogados da Ingazeira,6,8,7,2,2,3,9,14,meio
 2019,Primeira fase,7,Vitória das Tabocas,7,7,7,2,1,4,6,12,meio
 2019,Primeira fase,7,Petrolina,8,7,7,2,1,4,4,11,meio
-2019,Primeira fase,7,Flamengo-PE,9,5,7,1,2,4,10,16,meio
-2019,Primeira fase,7,América-PE,10,1,7,0,1,6,2,13,meio
+2019,Primeira fase,7,Flamengo-PE,9,5,7,1,2,4,10,16,rebaixamento
+2019,Primeira fase,7,América-PE,10,1,7,0,1,6,2,13,rebaixamento
 2019,Primeira fase,8,Sport,1,18,8,6,0,2,19,6,meio
 2019,Primeira fase,8,Náutico,2,18,8,6,0,2,18,8,meio
 2019,Primeira fase,8,Santa Cruz,3,16,8,5,1,2,12,8,meio
@@ -3969,8 +3969,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,8,Afogados da Ingazeira,6,11,8,3,2,3,11,15,meio
 2019,Primeira fase,8,Vitória das Tabocas,7,8,8,2,2,4,6,12,meio
 2019,Primeira fase,8,Petrolina,8,8,8,2,2,4,4,11,meio
-2019,Primeira fase,8,Flamengo-PE,9,5,8,1,2,5,11,18,meio
-2019,Primeira fase,8,América-PE,10,1,8,0,1,7,2,14,meio
+2019,Primeira fase,8,Flamengo-PE,9,5,8,1,2,5,11,18,rebaixamento
+2019,Primeira fase,8,América-PE,10,1,8,0,1,7,2,14,rebaixamento
 2019,Primeira fase,9,Sport,1,21,9,7,0,2,21,7,meio
 2019,Primeira fase,9,Náutico,2,19,9,6,1,2,18,8,meio
 2019,Primeira fase,9,Santa Cruz,3,17,9,5,2,2,12,8,meio
@@ -3979,8 +3979,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,9,Afogados da Ingazeira,6,12,9,3,3,3,13,17,meio
 2019,Primeira fase,9,Vitória das Tabocas,7,9,9,2,3,4,8,14,meio
 2019,Primeira fase,9,Flamengo-PE,8,8,9,2,2,5,13,19,meio
-2019,Primeira fase,9,Petrolina,9,8,9,2,2,5,5,13,meio
-2019,Primeira fase,9,América-PE,10,1,9,0,1,8,3,16,meio
+2019,Primeira fase,9,Petrolina,9,8,9,2,2,5,5,13,rebaixamento
+2019,Primeira fase,9,América-PE,10,1,9,0,1,8,3,16,rebaixamento
 2020,Primeira fase,1,Santa Cruz,1,3,1,1,0,0,3,0,meio
 2020,Primeira fase,1,Retrô FC,2,3,1,1,0,0,2,0,meio
 2020,Primeira fase,1,Afogados da Ingazeira,3,3,1,1,0,0,2,1,meio
@@ -4258,7 +4258,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,1,Sport,5,1,1,0,1,0,2,2,meio
 2026,Primeira fase,1,Maguary-PE,6,0,1,0,0,1,0,2,meio
 2026,Primeira fase,1,Decisão,7,0,1,0,0,1,0,3,meio
-2026,Primeira fase,1,Vitória das Tabocas,8,0,1,0,0,1,0,4,meio
+2026,Primeira fase,1,Vitória das Tabocas,8,0,1,0,0,1,0,4,rebaixamento
 2026,Primeira fase,2,Náutico,1,6,2,2,0,0,4,1,meio
 2026,Primeira fase,2,Santa Cruz,2,4,2,1,1,0,4,1,meio
 2026,Primeira fase,2,Sport,3,4,2,1,1,0,4,2,meio
@@ -4266,7 +4266,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,2,Jaguar,5,2,2,0,2,0,3,3,meio
 2026,Primeira fase,2,Maguary-PE,6,1,2,0,1,1,1,3,meio
 2026,Primeira fase,2,Vitória das Tabocas,7,1,2,0,1,1,1,5,meio
-2026,Primeira fase,2,Decisão,8,0,2,0,0,2,1,5,meio
+2026,Primeira fase,2,Decisão,8,0,2,0,0,2,1,5,rebaixamento
 2026,Primeira fase,3,Náutico,1,9,3,3,0,0,8,1,meio
 2026,Primeira fase,3,Santa Cruz,2,7,3,2,1,0,5,1,meio
 2026,Primeira fase,3,Retrô FC,3,4,3,1,1,1,5,3,meio
@@ -4274,7 +4274,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,3,Decisão,5,3,3,1,0,2,3,5,meio
 2026,Primeira fase,3,Jaguar,6,2,3,0,2,1,3,5,meio
 2026,Primeira fase,3,Maguary-PE,7,2,3,0,2,1,2,4,meio
-2026,Primeira fase,3,Vitória das Tabocas,8,1,3,0,1,2,1,6,meio
+2026,Primeira fase,3,Vitória das Tabocas,8,1,3,0,1,2,1,6,rebaixamento
 2026,Primeira fase,4,Náutico,1,12,4,4,0,0,12,1,meio
 2026,Primeira fase,4,Sport,2,7,4,2,1,1,9,6,meio
 2026,Primeira fase,4,Retrô FC,3,7,4,2,1,1,6,3,meio
@@ -4282,7 +4282,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,4,Maguary-PE,5,5,4,1,2,1,4,4,meio
 2026,Primeira fase,4,Decisão,6,3,4,1,0,3,3,10,meio
 2026,Primeira fase,4,Jaguar,7,2,4,0,2,2,3,9,meio
-2026,Primeira fase,4,Vitória das Tabocas,8,1,4,0,1,3,1,8,meio
+2026,Primeira fase,4,Vitória das Tabocas,8,1,4,0,1,3,1,8,rebaixamento
 2026,Primeira fase,5,Náutico,1,15,5,5,0,0,16,1,meio
 2026,Primeira fase,5,Sport,2,10,5,3,1,1,12,6,meio
 2026,Primeira fase,5,Retrô FC,3,8,5,2,2,1,7,4,meio
@@ -4290,7 +4290,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,5,Decisão,5,6,5,2,0,3,7,13,meio
 2026,Primeira fase,5,Maguary-PE,6,5,5,1,2,2,7,8,meio
 2026,Primeira fase,5,Jaguar,7,3,5,0,3,2,4,10,meio
-2026,Primeira fase,5,Vitória das Tabocas,8,1,5,0,1,4,1,11,meio
+2026,Primeira fase,5,Vitória das Tabocas,8,1,5,0,1,4,1,11,rebaixamento
 2026,Primeira fase,6,Náutico,1,15,6,5,0,1,16,2,meio
 2026,Primeira fase,6,Sport,2,11,6,3,2,1,13,7,meio
 2026,Primeira fase,6,Retrô FC,3,11,6,3,2,1,8,4,meio
@@ -4298,7 +4298,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,6,Decisão,5,6,6,2,0,4,7,17,meio
 2026,Primeira fase,6,Maguary-PE,6,6,6,1,3,2,8,9,meio
 2026,Primeira fase,6,Vitória das Tabocas,7,4,6,1,1,4,5,11,meio
-2026,Primeira fase,6,Jaguar,8,3,6,0,3,3,4,16,meio
+2026,Primeira fase,6,Jaguar,8,3,6,0,3,3,4,16,rebaixamento
 2026,Primeira fase,7,Náutico,1,18,7,6,0,1,19,4,meio
 2026,Primeira fase,7,Sport,2,14,7,4,2,1,15,8,meio
 2026,Primeira fase,7,Retrô FC,3,11,7,3,2,2,8,5,meio
@@ -4306,4 +4306,4 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,7,Decisão,5,9,7,3,0,4,8,17,meio
 2026,Primeira fase,7,Maguary-PE,6,9,7,2,3,2,10,10,meio
 2026,Primeira fase,7,Vitória das Tabocas,7,4,7,1,1,5,7,14,meio
-2026,Primeira fase,7,Jaguar,8,3,7,0,3,4,5,18,meio
+2026,Primeira fase,7,Jaguar,8,3,7,0,3,4,5,18,rebaixamento

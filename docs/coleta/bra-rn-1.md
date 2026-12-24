@@ -1088,6 +1088,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / -: Coríntians-RN tabela [7, 2, 0, 5, 12, 17] jogos [20, 6, 5, 9, 29, 39] — a tabela conta 7 jogos e as fontes trazem 20
 - tabela publicada x jogos — Segunda fase / -: Baraúnas tabela [7, 1, 1, 5, 9, 15] jogos [22, 6, 10, 6, 26, 28] — a tabela conta 7 jogos e as fontes trazem 22
 - placar diferente no ogol — ABC x Coríntians-RN (2014-03-26): RSSSF 4-1, ogol 3-0; fica o da RSSSF
+- rebaixados pelo nome escrito no texto da página: ASSU
 
 ### 2015
 
@@ -1118,6 +1119,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - jogos do ogol: a página da RSSSF tem 41 dos 58 jogos
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, ABC
+- "O pior time no somatório geral é rebaixad" na página, mas Palmeira do Potengi joga a edição seguinte: não marcado
 
 ### 2021
 
@@ -1144,7 +1146,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2026
 
-- sem ocorrências
+- rebaixados pelo nome escrito no texto da página: Globo FC
 
 ## Identidade dos clubes
 

@@ -1441,7 +1441,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,1,Fluminense-BA,7,1,1,0,1,0,0,0,meio
 2019,Primeira fase,1,Jacuipense,8,0,1,0,0,1,1,2,meio
 2019,Primeira fase,1,Jacobina,9,0,1,0,0,1,0,1,meio
-2019,Primeira fase,1,Vitória da Conquista,10,0,1,0,0,1,0,1,meio
+2019,Primeira fase,1,Vitória da Conquista,10,0,1,0,0,1,0,1,rebaixamento
 2019,Primeira fase,2,Bahia de Feira,1,6,2,2,0,0,5,1,meio
 2019,Primeira fase,2,Vitória,2,6,2,2,0,0,3,1,meio
 2019,Primeira fase,2,Bahia,3,4,2,1,1,0,7,1,meio
@@ -1451,7 +1451,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,2,Juazeirense,7,1,2,0,1,1,3,9,meio
 2019,Primeira fase,2,Jacobina,8,0,2,0,0,2,1,3,meio
 2019,Primeira fase,2,Jacuipense,9,0,2,0,0,2,1,4,meio
-2019,Primeira fase,2,Vitória da Conquista,10,0,2,0,0,2,0,4,meio
+2019,Primeira fase,2,Vitória da Conquista,10,0,2,0,0,2,0,4,rebaixamento
 2019,Primeira fase,3,Bahia de Feira,1,9,3,3,0,0,7,1,meio
 2019,Primeira fase,3,Vitória,2,7,3,2,1,0,4,2,meio
 2019,Primeira fase,3,Fluminense-BA,3,5,3,1,2,0,3,1,meio
@@ -1461,7 +1461,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,3,Juazeirense,7,2,3,0,2,1,4,10,meio
 2019,Primeira fase,3,Jacobina,8,1,3,0,1,2,2,4,meio
 2019,Primeira fase,3,Jacuipense,9,1,3,0,1,2,2,5,meio
-2019,Primeira fase,3,Vitória da Conquista,10,1,3,0,1,2,2,6,meio
+2019,Primeira fase,3,Vitória da Conquista,10,1,3,0,1,2,2,6,rebaixamento
 2019,Primeira fase,4,Bahia de Feira,1,10,4,3,1,0,9,3,meio
 2019,Primeira fase,4,Vitória,2,10,4,3,1,0,8,2,meio
 2019,Primeira fase,4,Bahia,3,5,4,1,2,1,8,4,meio
@@ -1471,7 +1471,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,4,Vitória da Conquista,7,4,4,1,1,2,4,7,meio
 2019,Primeira fase,4,Atlético-BA,8,4,4,0,4,0,9,9,meio
 2019,Primeira fase,4,Jacobina,9,2,4,0,2,2,4,6,meio
-2019,Primeira fase,4,Jacuipense,10,1,4,0,1,3,3,7,meio
+2019,Primeira fase,4,Jacuipense,10,1,4,0,1,3,3,7,rebaixamento
 2019,Primeira fase,5,Bahia de Feira,1,11,5,3,2,0,11,5,meio
 2019,Primeira fase,5,Vitória,2,11,5,3,2,0,10,4,meio
 2019,Primeira fase,5,Bahia,3,8,5,2,2,1,11,4,meio
@@ -1481,7 +1481,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,5,Juazeirense,7,5,5,1,2,2,5,11,meio
 2019,Primeira fase,5,Jacuipense,8,4,5,1,1,3,4,7,meio
 2019,Primeira fase,5,Atlético-BA,9,4,5,0,4,1,9,10,meio
-2019,Primeira fase,5,Jacobina,10,2,5,0,2,3,4,9,meio
+2019,Primeira fase,5,Jacobina,10,2,5,0,2,3,4,9,rebaixamento
 2019,Primeira fase,6,Vitória,1,12,6,3,3,0,11,5,meio
 2019,Primeira fase,6,Bahia,2,11,6,3,2,1,14,5,meio
 2019,Primeira fase,6,Bahia de Feira,3,11,6,3,2,1,12,8,meio
@@ -1491,7 +1491,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,6,Jequié,7,6,6,1,3,2,7,11,meio
 2019,Primeira fase,6,Juazeirense,8,6,6,1,3,2,6,12,meio
 2019,Primeira fase,6,Jacobina,9,5,6,1,2,3,7,11,meio
-2019,Primeira fase,6,Jacuipense,10,4,6,1,1,4,6,10,meio
+2019,Primeira fase,6,Jacuipense,10,4,6,1,1,4,6,10,rebaixamento
 2019,Primeira fase,7,Vitória,1,12,7,3,3,1,12,7,meio
 2019,Primeira fase,7,Bahia de Feira,2,12,7,3,3,1,14,10,meio
 2019,Primeira fase,7,Bahia,3,11,7,3,2,2,14,6,meio
@@ -1501,7 +1501,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,7,Juazeirense,7,9,7,2,3,2,8,12,meio
 2019,Primeira fase,7,Jacuipense,8,7,7,2,1,4,7,10,meio
 2019,Primeira fase,7,Jequié,9,7,7,1,4,2,9,13,meio
-2019,Primeira fase,7,Jacobina,10,5,7,1,2,4,7,13,meio
+2019,Primeira fase,7,Jacobina,10,5,7,1,2,4,7,13,rebaixamento
 2019,Primeira fase,8,Bahia de Feira,1,15,8,4,3,1,16,10,meio
 2019,Primeira fase,8,Vitória da Conquista,2,13,8,4,1,3,11,12,meio
 2019,Primeira fase,8,Vitória,3,13,8,3,4,1,12,7,meio
@@ -1511,7 +1511,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,8,Fluminense-BA,7,9,8,2,3,3,6,8,meio
 2019,Primeira fase,8,Juazeirense,8,9,8,2,3,3,9,14,meio
 2019,Primeira fase,8,Jequié,9,7,8,1,4,3,10,15,meio
-2019,Primeira fase,8,Jacobina,10,5,8,1,2,5,7,15,meio
+2019,Primeira fase,8,Jacobina,10,5,8,1,2,5,7,15,rebaixamento
 2019,Primeira fase,9,Bahia de Feira,1,16,9,4,4,1,18,12,meio
 2019,Primeira fase,9,Atlético-BA,2,16,9,4,4,1,19,14,meio
 2019,Primeira fase,9,Bahia,3,15,9,4,3,2,19,6,meio
@@ -1521,7 +1521,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,9,Jacuipense,7,10,9,3,1,5,11,14,meio
 2019,Primeira fase,9,Juazeirense,8,10,9,2,4,3,11,16,meio
 2019,Primeira fase,9,Jacobina,9,8,9,2,2,5,9,16,meio
-2019,Primeira fase,9,Jequié,10,7,9,1,4,4,10,20,meio
+2019,Primeira fase,9,Jequié,10,7,9,1,4,4,10,20,rebaixamento
 2020,Primeira fase,1,Bahia de Feira,1,3,1,1,0,0,4,1,meio
 2020,Primeira fase,1,Vitória,2,3,1,1,0,0,1,0,meio
 2020,Primeira fase,1,Atlético-BA,3,1,1,0,1,0,2,2,meio
@@ -1531,7 +1531,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2020,Primeira fase,1,Bahia,7,1,1,0,1,0,1,1,meio
 2020,Primeira fase,1,Juazeirense,8,1,1,0,1,0,1,1,meio
 2020,Primeira fase,1,Jacobina,9,0,1,0,0,1,0,1,meio
-2020,Primeira fase,1,Doce Mel,10,0,1,0,0,1,1,4,meio
+2020,Primeira fase,1,Doce Mel,10,0,1,0,0,1,1,4,rebaixamento
 2020,Primeira fase,2,Jacuipense,1,4,2,1,1,0,6,3,meio
 2020,Primeira fase,2,Bahia,2,4,2,1,1,0,3,1,meio
 2020,Primeira fase,2,Atlético-BA,3,4,2,1,1,0,4,3,meio
@@ -1541,7 +1541,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2020,Primeira fase,2,Juazeirense,7,2,2,0,2,0,2,2,meio
 2020,Primeira fase,2,Jacobina,8,1,2,0,1,1,1,2,meio
 2020,Primeira fase,2,Vitória da Conquista,9,1,2,0,1,1,2,4,meio
-2020,Primeira fase,2,Doce Mel,10,0,2,0,0,2,2,6,meio
+2020,Primeira fase,2,Doce Mel,10,0,2,0,0,2,2,6,rebaixamento
 2020,Primeira fase,3,Bahia,1,7,3,2,1,0,4,1,meio
 2020,Primeira fase,3,Jacuipense,2,5,3,1,2,0,7,4,meio
 2020,Primeira fase,3,Fluminense-BA,3,5,3,1,2,0,5,4,meio
@@ -1551,7 +1551,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2020,Primeira fase,3,Juazeirense,7,3,3,0,3,0,4,4,meio
 2020,Primeira fase,3,Vitória da Conquista,8,2,3,0,2,1,2,4,meio
 2020,Primeira fase,3,Jacobina,9,1,3,0,1,2,1,3,meio
-2020,Primeira fase,3,Doce Mel,10,1,3,0,1,2,3,7,meio
+2020,Primeira fase,3,Doce Mel,10,1,3,0,1,2,3,7,rebaixamento
 2020,Primeira fase,4,Atlético-BA,1,8,4,2,2,0,6,3,meio
 2020,Primeira fase,4,Bahia,2,8,4,2,2,0,5,2,meio
 2020,Primeira fase,4,Vitória,3,8,4,2,2,0,7,5,meio
@@ -1561,7 +1561,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2020,Primeira fase,4,Juazeirense,7,4,4,0,4,0,6,6,meio
 2020,Primeira fase,4,Vitória da Conquista,8,2,4,0,2,2,3,6,meio
 2020,Primeira fase,4,Doce Mel,9,2,4,0,2,2,5,9,meio
-2020,Primeira fase,4,Jacobina,10,1,4,0,1,3,1,5,meio
+2020,Primeira fase,4,Jacobina,10,1,4,0,1,3,1,5,rebaixamento
 2020,Primeira fase,5,Bahia,1,11,5,3,2,0,8,3,meio
 2020,Primeira fase,5,Vitória,2,11,5,3,2,0,9,6,meio
 2020,Primeira fase,5,Fluminense-BA,3,9,5,2,3,0,13,8,meio
@@ -1571,7 +1571,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2020,Primeira fase,5,Bahia de Feira,7,5,5,1,2,2,6,7,meio
 2020,Primeira fase,5,Vitória da Conquista,8,3,5,0,3,2,3,6,meio
 2020,Primeira fase,5,Doce Mel,9,2,5,0,2,3,8,16,meio
-2020,Primeira fase,5,Jacobina,10,1,5,0,1,4,2,8,meio
+2020,Primeira fase,5,Jacobina,10,1,5,0,1,4,2,8,rebaixamento
 2020,Primeira fase,6,Bahia,1,14,6,4,2,0,10,4,meio
 2020,Primeira fase,6,Vitória,2,11,6,3,2,1,10,8,meio
 2020,Primeira fase,6,Juazeirense,3,10,6,2,4,0,12,9,meio
@@ -1581,7 +1581,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2020,Primeira fase,6,Atlético-BA,7,8,6,2,2,2,7,8,meio
 2020,Primeira fase,6,Vitória da Conquista,8,4,6,0,4,2,3,6,meio
 2020,Primeira fase,6,Doce Mel,9,3,6,0,3,3,8,16,meio
-2020,Primeira fase,6,Jacobina,10,1,6,0,1,5,2,11,meio
+2020,Primeira fase,6,Jacobina,10,1,6,0,1,5,2,11,rebaixamento
 2020,Primeira fase,7,Bahia,1,15,7,4,3,0,10,4,meio
 2020,Primeira fase,7,Jacuipense,2,12,7,3,3,1,13,7,meio
 2020,Primeira fase,7,Bahia de Feira,3,11,7,3,2,2,10,7,meio
@@ -1591,7 +1591,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2020,Primeira fase,7,Fluminense-BA,7,9,7,2,3,2,17,15,meio
 2020,Primeira fase,7,Vitória da Conquista,8,7,7,1,4,2,6,8,meio
 2020,Primeira fase,7,Doce Mel,9,4,7,0,4,3,8,16,meio
-2020,Primeira fase,7,Jacobina,10,1,7,0,1,6,2,12,meio
+2020,Primeira fase,7,Jacobina,10,1,7,0,1,6,2,12,rebaixamento
 2020,Primeira fase,8,Jacuipense,1,15,8,4,3,1,15,8,meio
 2020,Primeira fase,8,Bahia,2,15,8,4,3,1,10,5,meio
 2020,Primeira fase,8,Atlético-BA,3,14,8,4,2,2,10,9,meio
@@ -1601,7 +1601,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2020,Primeira fase,8,Fluminense-BA,7,9,8,2,3,3,18,17,meio
 2020,Primeira fase,8,Doce Mel,8,7,8,1,4,3,12,16,meio
 2020,Primeira fase,8,Vitória da Conquista,9,7,8,1,4,3,6,11,meio
-2020,Primeira fase,8,Jacobina,10,1,8,0,1,7,2,16,meio
+2020,Primeira fase,8,Jacobina,10,1,8,0,1,7,2,16,rebaixamento
 2020,Primeira fase,9,Bahia,1,18,9,5,3,1,12,5,meio
 2020,Primeira fase,9,Atlético-BA,2,17,9,5,2,2,11,9,meio
 2020,Primeira fase,9,Juazeirense,3,16,9,4,4,1,19,12,meio
@@ -1611,7 +1611,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2020,Primeira fase,9,Vitória da Conquista,7,10,9,2,4,3,9,12,meio
 2020,Primeira fase,9,Fluminense-BA,8,9,9,2,3,4,18,19,meio
 2020,Primeira fase,9,Doce Mel,9,8,9,1,5,3,14,18,meio
-2020,Primeira fase,9,Jacobina,10,1,9,0,1,8,3,19,meio
+2020,Primeira fase,9,Jacobina,10,1,9,0,1,8,3,19,rebaixamento
 2021,Primeira fase,1,Juazeirense,1,3,1,1,0,0,2,1,meio
 2021,Primeira fase,1,Atlético-BA,2,3,1,1,0,0,1,0,meio
 2021,Primeira fase,1,Vitória da Conquista,3,3,1,1,0,0,1,0,meio
@@ -1800,8 +1800,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2024,Primeira fase,1,Juazeirense,6,1,1,0,1,0,0,0,meio
 2024,Primeira fase,1,Itabuna-BA,7,0,1,0,0,1,1,2,meio
 2024,Primeira fase,1,Bahia,8,0,1,0,0,1,0,1,meio
-2024,Primeira fase,1,Jacuipense,9,0,1,0,0,1,0,1,meio
-2024,Primeira fase,1,Jacobina,10,0,1,0,0,1,1,6,meio
+2024,Primeira fase,1,Jacuipense,9,0,1,0,0,1,0,1,rebaixamento
+2024,Primeira fase,1,Jacobina,10,0,1,0,0,1,1,6,rebaixamento
 2024,Primeira fase,2,Vitória,1,6,2,2,0,0,2,0,meio
 2024,Primeira fase,2,Barcelona de Ilhéus,2,4,2,1,1,0,2,0,meio
 2024,Primeira fase,2,Atlético-BA,3,4,2,1,1,0,5,4,meio
@@ -1810,8 +1810,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2024,Primeira fase,2,Jequié,6,3,2,1,0,1,1,2,meio
 2024,Primeira fase,2,Bahia,7,1,2,0,1,1,3,4,meio
 2024,Primeira fase,2,Itabuna-BA,8,1,2,0,1,1,2,3,meio
-2024,Primeira fase,2,Jacobina,9,1,2,0,1,1,2,7,meio
-2024,Primeira fase,2,Jacuipense,10,0,2,0,0,2,1,3,meio
+2024,Primeira fase,2,Jacobina,9,1,2,0,1,1,2,7,rebaixamento
+2024,Primeira fase,2,Jacuipense,10,0,2,0,0,2,1,3,rebaixamento
 2024,Primeira fase,3,Barcelona de Ilhéus,1,7,3,2,1,0,4,1,meio
 2024,Primeira fase,3,Juazeirense,2,7,3,2,1,0,4,1,meio
 2024,Primeira fase,3,Vitória,3,6,3,2,0,1,3,2,meio
@@ -1820,8 +1820,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2024,Primeira fase,3,Atlético-BA,6,4,3,1,1,1,7,7,meio
 2024,Primeira fase,3,Jacuipense,7,3,3,1,0,2,4,5,meio
 2024,Primeira fase,3,Jequié,8,3,3,1,0,2,1,4,meio
-2024,Primeira fase,3,Itabuna-BA,9,2,3,0,2,1,3,4,meio
-2024,Primeira fase,3,Jacobina,10,1,3,0,1,2,2,12,meio
+2024,Primeira fase,3,Itabuna-BA,9,2,3,0,2,1,3,4,rebaixamento
+2024,Primeira fase,3,Jacobina,10,1,3,0,1,2,2,12,rebaixamento
 2024,Primeira fase,4,Vitória,1,9,4,3,0,1,6,2,meio
 2024,Primeira fase,4,Bahia,2,7,4,2,1,1,10,4,meio
 2024,Primeira fase,4,Barcelona de Ilhéus,3,7,4,2,1,1,4,2,meio
@@ -1830,8 +1830,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2024,Primeira fase,4,Itabuna-BA,6,5,4,1,2,1,6,5,meio
 2024,Primeira fase,4,Bahia de Feira,7,4,4,1,1,2,7,5,meio
 2024,Primeira fase,4,Atlético-BA,8,4,4,1,1,2,7,9,meio
-2024,Primeira fase,4,Jacobina,9,4,4,1,1,2,3,12,meio
-2024,Primeira fase,4,Jacuipense,10,3,4,1,0,3,5,8,meio
+2024,Primeira fase,4,Jacobina,9,4,4,1,1,2,3,12,rebaixamento
+2024,Primeira fase,4,Jacuipense,10,3,4,1,0,3,5,8,rebaixamento
 2024,Primeira fase,5,Bahia,1,10,5,3,1,1,12,4,meio
 2024,Primeira fase,5,Vitória,2,9,5,3,0,2,6,3,meio
 2024,Primeira fase,5,Jequié,3,9,5,3,0,2,4,4,meio
@@ -1840,8 +1840,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2024,Primeira fase,5,Jacobina,6,7,5,2,1,2,4,12,meio
 2024,Primeira fase,5,Jacuipense,7,6,5,2,0,3,6,8,meio
 2024,Primeira fase,5,Itabuna-BA,8,6,5,1,3,1,7,6,meio
-2024,Primeira fase,5,Bahia de Feira,9,4,5,1,1,3,7,6,meio
-2024,Primeira fase,5,Atlético-BA,10,4,5,1,1,3,7,10,meio
+2024,Primeira fase,5,Bahia de Feira,9,4,5,1,1,3,7,6,rebaixamento
+2024,Primeira fase,5,Atlético-BA,10,4,5,1,1,3,7,10,rebaixamento
 2024,Primeira fase,6,Bahia,1,13,6,4,1,1,17,4,meio
 2024,Primeira fase,6,Juazeirense,2,11,6,3,2,1,8,7,meio
 2024,Primeira fase,6,Vitória,3,10,6,3,1,2,6,3,meio
@@ -1850,8 +1850,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2024,Primeira fase,6,Jacobina,6,8,6,2,2,2,4,12,meio
 2024,Primeira fase,6,Jacuipense,7,6,6,2,0,4,6,9,meio
 2024,Primeira fase,6,Itabuna-BA,8,6,6,1,3,2,7,11,meio
-2024,Primeira fase,6,Bahia de Feira,9,5,6,1,2,3,9,8,meio
-2024,Primeira fase,6,Atlético-BA,10,4,6,1,1,4,9,13,meio
+2024,Primeira fase,6,Bahia de Feira,9,5,6,1,2,3,9,8,rebaixamento
+2024,Primeira fase,6,Atlético-BA,10,4,6,1,1,4,9,13,rebaixamento
 2024,Primeira fase,7,Juazeirense,1,14,7,4,2,1,10,8,meio
 2024,Primeira fase,7,Bahia,2,13,7,4,1,2,19,7,meio
 2024,Primeira fase,7,Vitória,3,13,7,4,1,2,9,5,meio
@@ -1860,8 +1860,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2024,Primeira fase,7,Jacuipense,6,9,7,3,0,4,7,9,meio
 2024,Primeira fase,7,Jacobina,7,8,7,2,2,3,5,14,meio
 2024,Primeira fase,7,Atlético-BA,8,7,7,2,1,4,11,14,meio
-2024,Primeira fase,7,Itabuna-BA,9,6,7,1,3,3,7,12,meio
-2024,Primeira fase,7,Bahia de Feira,10,5,7,1,2,4,10,10,meio
+2024,Primeira fase,7,Itabuna-BA,9,6,7,1,3,3,7,12,rebaixamento
+2024,Primeira fase,7,Bahia de Feira,10,5,7,1,2,4,10,10,rebaixamento
 2024,Primeira fase,8,Bahia,1,16,8,5,1,2,21,8,meio
 2024,Primeira fase,8,Vitória,2,16,8,5,1,2,12,5,meio
 2024,Primeira fase,8,Barcelona de Ilhéus,3,16,8,5,1,2,7,4,meio
@@ -1870,8 +1870,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2024,Primeira fase,8,Jacobina,6,11,8,3,2,3,7,15,meio
 2024,Primeira fase,8,Jacuipense,7,9,8,3,0,5,8,11,meio
 2024,Primeira fase,8,Atlético-BA,8,7,8,2,1,5,11,17,meio
-2024,Primeira fase,8,Itabuna-BA,9,6,8,1,3,4,8,14,meio
-2024,Primeira fase,8,Bahia de Feira,10,5,8,1,2,5,10,11,meio
+2024,Primeira fase,8,Itabuna-BA,9,6,8,1,3,4,8,14,rebaixamento
+2024,Primeira fase,8,Bahia de Feira,10,5,8,1,2,5,10,11,rebaixamento
 2024,Primeira fase,9,Bahia,1,19,9,6,1,2,23,8,meio
 2024,Primeira fase,9,Vitória,2,19,9,6,1,2,14,5,meio
 2024,Primeira fase,9,Barcelona de Ilhéus,3,16,9,5,1,3,7,5,meio
@@ -1880,8 +1880,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2024,Primeira fase,9,Jacobina,6,12,9,3,3,3,7,15,meio
 2024,Primeira fase,9,Atlético-BA,7,10,9,3,1,5,12,17,meio
 2024,Primeira fase,9,Jacuipense,8,9,9,3,0,6,8,13,meio
-2024,Primeira fase,9,Bahia de Feira,9,8,9,2,2,5,15,12,meio
-2024,Primeira fase,9,Itabuna-BA,10,6,9,1,3,5,8,16,meio
+2024,Primeira fase,9,Bahia de Feira,9,8,9,2,2,5,15,12,rebaixamento
+2024,Primeira fase,9,Itabuna-BA,10,6,9,1,3,5,8,16,rebaixamento
 2025,Primeira fase,1,Porto-BA,1,3,1,1,0,0,2,0,meio
 2025,Primeira fase,1,Juazeirense,2,3,1,1,0,0,1,0,meio
 2025,Primeira fase,1,Atlético-BA,3,1,1,0,1,0,2,2,meio

@@ -214,7 +214,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 27 no total; quem mais teve: Central (3), Petrolina (3), Cabense (2), Vera Cruz-PE (2), Vitória das Tabocas (2), Porto-PE (2), Intercontinental (1), AGA (1).
+**Rebaixamentos:** 33 no total; quem mais teve: Central (3), Petrolina (3), Cabense (2), Belo Jardim (2), Vera Cruz-PE (2), Vitória das Tabocas (2), América-PE (2), Porto-PE (2).
 
 **Punições em pontos:**
 

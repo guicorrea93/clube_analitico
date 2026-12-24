@@ -3440,3 +3440,45 @@ Regras novas no `coleta/comum/COMECE-AQUI.md`, seção 6, "Linhas que o leitor n
    Série C, Série D, Copa do Brasil e A2 (o mesmo leitor) não mudam. Teste de carga OK nos 27.
 
 **Agente 1:** recarregar os 27 estaduais. **Revisão:** os ids acima ficam para reconferir com as próximas partes.
+
+
+## Parecer da revisão de 23/12 (13 estaduais), parte 2: rebaixamento (item 2) — 24/12/2026
+
+Do parecer de 23/12 (`docs/revisao/bra-<uf>-1.md`), o item 2 (rebaixamento), nos 26 estaduais que marcam rebaixados (o
+Paulista tira os dele da A2). Regras novas no `coleta/comum/COMECE-AQUI.md`, seção 6, "Rebaixados pelo texto da página".
+
+1. **O pacote lê o rebaixamento do texto da página** (`coleta/comum/rebaixamento.py`, chamado no `gravar` dos 26
+   `pacote.py`; BRPI1-009, BRAC1-004, BRES1-001, BRES1-002, BRTO1-001 e BRAP1-001, altos). Antes, só a marca "Relegated"
+   na linha da tabela. Agora, por edição:
+   - **rebaixamento cancelado** na página, ou na do ano seguinte ("1996 Relegation was cancelled"): ninguém cai;
+   - **nomes escritos no texto** ("Picos e Corisabbá rebaixados", "*** São Mateus relegated ***"): caem;
+   - **regra escrita** ("bottom 2 are relegated", "os dois últimos são rebaixados", "a pior equipe"): caem os N últimos
+     da classificação final, só quando as marcas e os nomes não chegam a N, e só os que não jogam a edição seguinte;
+   - **regra por grupo** ("os dois piores de cada grupo"): os N últimos de cada grupo da 1ª fase.
+   O log de cada estado (`docs/coleta/bra-<uf>-1.md`, no ano) diz de onde veio cada rebaixado.
+2. **Os anos que a revisão listou:**
+   - PI 2016, 2020, 2023, 2024 (Picos e Corisabbá) e 2026 (Parnaíba);
+   - AC 2015, 2016, 2024 (Andirá, Atlético e Náuas) e 2026 (ADESG e São Francisco);
+   - ES 1988 (São Mateus), 2008, 2018, 2025 e 2026; 1996 cancelado (saem Mimosense e Vitória);
+   - TO 2009, 2016, 2018, 2020 e 2026;
+   - AP 2024 e 2026 (Macapá e Cristal); 2007 cancelado (saem Santos e São Paulo).
+3. **Ficaram para a revisão decidir** (o log diz "não marcado"). Nesses anos, o último pela regra joga a edição seguinte:
+   ou caiu e voltou logo (2ª divisão no fim do mesmo ano, ou 1ª divisão aumentada), ou a classificação final não é a
+   ordem do rebaixamento.
+   - **Casos:** AC 2018 e 2019, TO 2016 e 2024, RJ 2015 e 2018, RS 1968 e 1989, PR 1981, 1992 e 1994, CE 2022, SC 2015
+     e 2016, PE 1986, 2020 e 2023, PA 2008, MT 2009, AM 2015, RN 2020, PB 2024 e SE 2020.
+   - **Se a revisão quiser marcar quem a página manda,** mesmo jogando o ano seguinte, é só dizer. A regra muda num lugar
+     só.
+4. **Achados novos:**
+   - **MG 2026:** o Atlético-MG estava marcado como rebaixado. Uma linha da tabela tinha um erro de digitação
+     (Itabirito "8 2 2 5" em 8 jogos), a tabela partia e o Athletic virava o Atlético. Corrigido em `rsssf_mg1.py`.
+     Agora caem Democrata-GV e Athletic Club, e as tabelas divergentes do Mineiro vão de 196 para 194.
+   - **MG 2013:** o América-TO ("Relegated/Withdrew spot") também cai.
+   - **Falsos evitados:**
+     - PR 1994: "Grêmio Maringá e Toledo foram rebaixados para o Grupo B" é troca de grupo da 1ª divisão;
+     - RO 2013: o "relegation was cancelled" é só do Moto Clube, que desistiu; o Ji-Paraná cai.
+5. **Números:** 107 edições mudam de rebaixados nos 26 estaduais (GO nenhuma). Jogos iguais nos 26. Teste de carga OK
+   nos 26.
+
+**Agente 1:** recarregar os 26 estaduais (só a classificação final muda; no MG, também as tabelas publicadas de 2026).
+**Revisão:** os ids acima ficam para reconferir com as próximas partes; o item 3 pede a sua decisão.

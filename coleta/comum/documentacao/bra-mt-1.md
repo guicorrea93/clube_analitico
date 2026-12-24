@@ -210,7 +210,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 27 no total; quem mais teve: Sinop (4), Cacerense (3), Sorriso EC (2), Dom Bosco-MT (2), Mato Grosso EC (2), EC Primavera-MT (2), Nova Ubiratã (1), Nova Xavantina (1).
+**Rebaixamentos:** 37 no total; quem mais teve: Sinop (4), Operário-MT (4), Dom Bosco-MT (3), Cacerense (3), Sorriso EC (2), Ação (2), Mato Grosso EC (2), EC Primavera-MT (2).
 
 **Punições em pontos:**
 

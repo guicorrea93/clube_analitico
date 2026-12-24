@@ -201,7 +201,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 40 no total; quem mais teve: Braz FC (3), Luziânia (3), Formosa (3), Dom Pedro (3), Brasília (3), Sobradinho (3), Bandeirante-DF (2), Planaltina (2).
+**Rebaixamentos:** 46 no total; quem mais teve: Luziânia (4), Brasília (4), Braz FC (3), Formosa (3), Dom Pedro (3), Sobradinho (3), Bandeirante-DF (2), Planaltina (2).
 
 **Punições em pontos:**
 

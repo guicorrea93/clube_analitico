@@ -225,7 +225,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 21 no total; quem mais teve: Fluminense-BA (2), Catuense (2), Itabuna-BA (2), Itapagipe (1), Guarany-BA (1), SMTC (1), Eunápolis (1), Ypiranga-BA (1).
+**Rebaixamentos:** 28 no total; quem mais teve: Itabuna-BA (3), Fluminense-BA (2), Catuense (2), Jacobina (2), Itapagipe (1), Guarany-BA (1), SMTC (1), Eunápolis (1).
 
 **Punições em pontos:**
 

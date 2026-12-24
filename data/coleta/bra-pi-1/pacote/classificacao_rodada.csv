@@ -1825,56 +1825,56 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2016,1º Turno,1,Altos,4,1,1,0,1,0,1,1,meio
 2016,1º Turno,1,Caiçara,5,1,1,0,1,0,1,1,meio
 2016,1º Turno,1,Parnaíba,6,1,1,0,1,0,1,1,meio
-2016,1º Turno,1,River-PI,7,1,1,0,1,0,1,1,meio
-2016,1º Turno,1,Corisabbá,8,0,1,0,0,1,0,2,meio
+2016,1º Turno,1,River-PI,7,1,1,0,1,0,1,1,rebaixamento
+2016,1º Turno,1,Corisabbá,8,0,1,0,0,1,0,2,rebaixamento
 2016,1º Turno,2,Flamengo-PI,1,4,2,1,1,0,2,0,meio
 2016,1º Turno,2,Piauí,2,4,2,1,1,0,3,2,meio
 2016,1º Turno,2,Picos,3,4,2,1,1,0,3,2,meio
 2016,1º Turno,2,Altos,4,2,2,0,2,0,1,1,meio
 2016,1º Turno,2,Parnaíba,5,2,2,0,2,0,1,1,meio
 2016,1º Turno,2,Caiçara,6,1,2,0,1,1,1,2,meio
-2016,1º Turno,2,River-PI,7,1,2,0,1,1,1,2,meio
-2016,1º Turno,2,Corisabbá,8,1,2,0,1,1,0,2,meio
+2016,1º Turno,2,River-PI,7,1,2,0,1,1,1,2,rebaixamento
+2016,1º Turno,2,Corisabbá,8,1,2,0,1,1,0,2,rebaixamento
 2016,1º Turno,3,Picos,1,7,3,2,1,0,7,2,meio
 2016,1º Turno,3,Flamengo-PI,2,7,3,2,1,0,4,0,meio
 2016,1º Turno,3,River-PI,3,4,3,1,1,1,2,2,meio
 2016,1º Turno,3,Piauí,4,4,3,1,1,1,3,4,meio
 2016,1º Turno,3,Altos,5,3,3,0,3,0,4,4,meio
 2016,1º Turno,3,Parnaíba,6,3,3,0,3,0,4,4,meio
-2016,1º Turno,3,Caiçara,7,1,3,0,1,2,1,3,meio
-2016,1º Turno,3,Corisabbá,8,1,3,0,1,2,0,6,meio
+2016,1º Turno,3,Caiçara,7,1,3,0,1,2,1,3,rebaixamento
+2016,1º Turno,3,Corisabbá,8,1,3,0,1,2,0,6,rebaixamento
 2016,1º Turno,4,Flamengo-PI,1,10,4,3,1,0,6,1,meio
 2016,1º Turno,4,Picos,2,8,4,2,2,0,8,3,meio
 2016,1º Turno,4,River-PI,3,7,4,2,1,1,4,2,meio
 2016,1º Turno,4,Parnaíba,4,6,4,1,3,0,6,5,meio
 2016,1º Turno,4,Piauí,5,4,4,1,1,2,4,6,meio
 2016,1º Turno,4,Altos,6,4,4,0,4,0,5,5,meio
-2016,1º Turno,4,Caiçara,7,1,4,0,1,3,2,5,meio
-2016,1º Turno,4,Corisabbá,8,1,4,0,1,3,0,8,meio
+2016,1º Turno,4,Caiçara,7,1,4,0,1,3,2,5,rebaixamento
+2016,1º Turno,4,Corisabbá,8,1,4,0,1,3,0,8,rebaixamento
 2016,1º Turno,5,Picos,1,11,5,3,2,0,9,3,meio
 2016,1º Turno,5,Flamengo-PI,2,10,5,3,1,1,6,2,meio
 2016,1º Turno,5,River-PI,3,10,5,3,1,1,5,2,meio
 2016,1º Turno,5,Altos,4,7,5,1,4,0,7,5,meio
 2016,1º Turno,5,Parnaíba,5,6,5,1,3,1,6,6,meio
 2016,1º Turno,5,Caiçara,6,4,5,1,1,3,4,6,meio
-2016,1º Turno,5,Piauí,7,4,5,1,1,3,4,8,meio
-2016,1º Turno,5,Corisabbá,8,1,5,0,1,4,1,10,meio
+2016,1º Turno,5,Piauí,7,4,5,1,1,3,4,8,rebaixamento
+2016,1º Turno,5,Corisabbá,8,1,5,0,1,4,1,10,rebaixamento
 2016,1º Turno,6,Picos,1,12,6,3,3,0,9,3,meio
 2016,1º Turno,6,Flamengo-PI,2,11,6,3,2,1,6,2,meio
 2016,1º Turno,6,River-PI,3,11,6,3,2,1,5,2,meio
 2016,1º Turno,6,Parnaíba,4,9,6,2,3,1,11,6,meio
 2016,1º Turno,6,Altos,5,8,6,1,5,0,7,5,meio
 2016,1º Turno,6,Piauí,6,5,6,1,2,3,4,8,meio
-2016,1º Turno,6,Caiçara,7,4,6,1,1,4,4,11,meio
-2016,1º Turno,6,Corisabbá,8,2,6,0,2,4,1,10,meio
+2016,1º Turno,6,Caiçara,7,4,6,1,1,4,4,11,rebaixamento
+2016,1º Turno,6,Corisabbá,8,2,6,0,2,4,1,10,rebaixamento
 2016,1º Turno,7,Picos,1,13,7,3,4,0,12,6,meio
 2016,1º Turno,7,Flamengo-PI,2,12,7,3,3,1,6,2,meio
 2016,1º Turno,7,River-PI,3,11,7,3,2,2,5,3,meio
 2016,1º Turno,7,Altos,4,11,7,2,5,0,8,5,meio
 2016,1º Turno,7,Parnaíba,5,10,7,2,4,1,11,6,meio
 2016,1º Turno,7,Piauí,6,8,7,2,2,3,5,8,meio
-2016,1º Turno,7,Caiçara,7,5,7,1,2,4,7,14,meio
-2016,1º Turno,7,Corisabbá,8,2,7,0,2,5,1,11,meio
+2016,1º Turno,7,Caiçara,7,5,7,1,2,4,7,14,rebaixamento
+2016,1º Turno,7,Corisabbá,8,2,7,0,2,5,1,11,rebaixamento
 2017,1º Turno,1,Altos,1,3,1,1,0,0,3,2,meio
 2017,1º Turno,1,Flamengo-PI,2,3,1,1,0,0,1,0,meio
 2017,1º Turno,1,Picos,3,1,1,0,1,0,2,2,meio
@@ -2039,112 +2039,112 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2020,Primeira fase,1,4 de Julho,4,1,1,0,1,0,1,1,meio
 2020,Primeira fase,1,Piauí,5,1,1,0,1,0,1,1,meio
 2020,Primeira fase,1,River-PI,6,0,1,0,0,1,1,2,meio
-2020,Primeira fase,1,Timon-PI,7,0,1,0,0,1,1,2,meio
-2020,Primeira fase,1,Parnaíba,8,0,1,0,0,1,0,2,meio
+2020,Primeira fase,1,Timon-PI,7,0,1,0,0,1,1,2,rebaixamento
+2020,Primeira fase,1,Parnaíba,8,0,1,0,0,1,0,2,rebaixamento
 2020,Primeira fase,2,Altos,1,6,2,2,0,0,4,1,meio
 2020,Primeira fase,2,Picos,2,6,2,2,0,0,4,2,meio
 2020,Primeira fase,2,Flamengo-PI,3,3,2,1,0,1,2,2,meio
 2020,Primeira fase,2,4 de Julho,4,2,2,0,2,0,2,2,meio
 2020,Primeira fase,2,Piauí,5,2,2,0,2,0,2,2,meio
 2020,Primeira fase,2,River-PI,6,1,2,0,1,1,2,3,meio
-2020,Primeira fase,2,Parnaíba,7,1,2,0,1,1,1,3,meio
-2020,Primeira fase,2,Timon-PI,8,0,2,0,0,2,2,4,meio
+2020,Primeira fase,2,Parnaíba,7,1,2,0,1,1,1,3,rebaixamento
+2020,Primeira fase,2,Timon-PI,8,0,2,0,0,2,2,4,rebaixamento
 2020,Primeira fase,3,Altos,1,9,3,3,0,0,6,2,meio
 2020,Primeira fase,3,Picos,2,7,3,2,1,0,4,2,meio
 2020,Primeira fase,3,Flamengo-PI,3,4,3,1,1,1,4,4,meio
 2020,Primeira fase,3,Parnaíba,4,4,3,1,1,1,2,3,meio
 2020,Primeira fase,3,4 de Julho,5,3,3,0,3,0,2,2,meio
 2020,Primeira fase,3,Piauí,6,2,3,0,2,1,3,4,meio
-2020,Primeira fase,3,Timon-PI,7,1,3,0,1,2,4,6,meio
-2020,Primeira fase,3,River-PI,8,1,3,0,1,2,2,4,meio
+2020,Primeira fase,3,Timon-PI,7,1,3,0,1,2,4,6,rebaixamento
+2020,Primeira fase,3,River-PI,8,1,3,0,1,2,2,4,rebaixamento
 2020,Primeira fase,4,Altos,1,10,4,3,1,0,6,2,meio
 2020,Primeira fase,4,Picos,2,8,4,2,2,0,4,2,meio
 2020,Primeira fase,4,Parnaíba,3,7,4,2,1,1,3,3,meio
 2020,Primeira fase,4,4 de Julho,4,6,4,1,3,0,7,2,meio
 2020,Primeira fase,4,Flamengo-PI,5,5,4,1,2,1,4,4,meio
 2020,Primeira fase,4,Piauí,6,2,4,0,2,2,3,5,meio
-2020,Primeira fase,4,River-PI,7,2,4,0,2,2,2,4,meio
-2020,Primeira fase,4,Timon-PI,8,1,4,0,1,3,4,11,meio
+2020,Primeira fase,4,River-PI,7,2,4,0,2,2,2,4,rebaixamento
+2020,Primeira fase,4,Timon-PI,8,1,4,0,1,3,4,11,rebaixamento
 2020,Primeira fase,5,Altos,1,13,5,4,1,0,7,2,meio
 2020,Primeira fase,5,Picos,2,11,5,3,2,0,7,3,meio
 2020,Primeira fase,5,Parnaíba,3,10,5,3,1,1,4,3,meio
 2020,Primeira fase,5,4 de Julho,4,9,5,2,3,0,10,2,meio
 2020,Primeira fase,5,Flamengo-PI,5,5,5,1,2,2,4,7,meio
 2020,Primeira fase,5,River-PI,6,2,5,0,2,3,2,5,meio
-2020,Primeira fase,5,Piauí,7,2,5,0,2,3,4,8,meio
-2020,Primeira fase,5,Timon-PI,8,1,5,0,1,4,4,12,meio
+2020,Primeira fase,5,Piauí,7,2,5,0,2,3,4,8,rebaixamento
+2020,Primeira fase,5,Timon-PI,8,1,5,0,1,4,4,12,rebaixamento
 2020,Primeira fase,6,Altos,1,14,6,4,2,0,9,4,meio
 2020,Primeira fase,6,Picos,2,14,6,4,2,0,8,3,meio
 2020,Primeira fase,6,4 de Julho,3,12,6,3,3,0,12,3,meio
 2020,Primeira fase,6,Parnaíba,4,11,6,3,2,1,6,5,meio
 2020,Primeira fase,6,Flamengo-PI,5,5,6,1,2,3,4,8,meio
 2020,Primeira fase,6,Timon-PI,6,4,6,1,1,4,7,13,meio
-2020,Primeira fase,6,River-PI,7,2,6,0,2,4,3,7,meio
-2020,Primeira fase,6,Piauí,8,2,6,0,2,4,5,11,meio
+2020,Primeira fase,6,River-PI,7,2,6,0,2,4,3,7,rebaixamento
+2020,Primeira fase,6,Piauí,8,2,6,0,2,4,5,11,rebaixamento
 2020,Primeira fase,7,Altos,1,15,7,4,3,0,10,5,meio
 2020,Primeira fase,7,Parnaíba,2,14,7,4,2,1,8,5,meio
 2020,Primeira fase,7,Picos,3,14,7,4,2,1,8,5,meio
 2020,Primeira fase,7,4 de Julho,4,13,7,3,4,0,13,4,meio
 2020,Primeira fase,7,River-PI,5,5,7,1,2,4,8,8,meio
 2020,Primeira fase,7,Piauí,6,5,7,1,2,4,8,13,meio
-2020,Primeira fase,7,Flamengo-PI,7,5,7,1,2,4,6,11,meio
-2020,Primeira fase,7,Timon-PI,8,4,7,1,1,5,8,18,meio
+2020,Primeira fase,7,Flamengo-PI,7,5,7,1,2,4,6,11,rebaixamento
+2020,Primeira fase,7,Timon-PI,8,4,7,1,1,5,8,18,rebaixamento
 2020,Primeira fase,8,Altos,1,18,8,5,3,0,14,6,meio
 2020,Primeira fase,8,Picos,2,17,8,5,2,1,9,5,meio
 2020,Primeira fase,8,4 de Julho,3,16,8,4,4,0,15,4,meio
 2020,Primeira fase,8,Parnaíba,4,15,8,4,3,1,10,7,meio
 2020,Primeira fase,8,Flamengo-PI,5,6,8,1,3,4,8,13,meio
 2020,Primeira fase,8,River-PI,6,5,8,1,2,5,8,9,meio
-2020,Primeira fase,8,Piauí,7,5,8,1,2,5,8,15,meio
-2020,Primeira fase,8,Timon-PI,8,4,8,1,1,6,9,22,meio
+2020,Primeira fase,8,Piauí,7,5,8,1,2,5,8,15,rebaixamento
+2020,Primeira fase,8,Timon-PI,8,4,8,1,1,6,9,22,rebaixamento
 2020,Primeira fase,9,Picos,1,20,9,6,2,1,12,6,meio
 2020,Primeira fase,9,Altos,2,18,9,5,3,1,15,8,meio
 2020,Primeira fase,9,4 de Julho,3,17,9,4,5,0,17,6,meio
 2020,Primeira fase,9,Parnaíba,4,16,9,4,4,1,12,9,meio
 2020,Primeira fase,9,Flamengo-PI,5,9,9,2,3,4,10,14,meio
 2020,Primeira fase,9,River-PI,6,8,9,2,2,5,11,9,meio
-2020,Primeira fase,9,Piauí,7,5,9,1,2,6,8,18,meio
-2020,Primeira fase,9,Timon-PI,8,4,9,1,1,7,10,25,meio
+2020,Primeira fase,9,Piauí,7,5,9,1,2,6,8,18,rebaixamento
+2020,Primeira fase,9,Timon-PI,8,4,9,1,1,7,10,25,rebaixamento
 2020,Primeira fase,10,Altos,1,21,10,6,3,1,17,8,meio
 2020,Primeira fase,10,Picos,2,20,10,6,2,2,12,7,meio
 2020,Primeira fase,10,4 de Julho,3,20,10,5,5,0,18,6,meio
 2020,Primeira fase,10,Parnaíba,4,16,10,4,4,2,13,11,meio
 2020,Primeira fase,10,Flamengo-PI,5,12,10,3,3,4,13,15,meio
 2020,Primeira fase,10,River-PI,6,11,10,3,2,5,13,10,meio
-2020,Primeira fase,10,Piauí,7,5,10,1,2,7,8,20,meio
-2020,Primeira fase,10,Timon-PI,8,4,10,1,1,8,11,28,meio
+2020,Primeira fase,10,Piauí,7,5,10,1,2,7,8,20,rebaixamento
+2020,Primeira fase,10,Timon-PI,8,4,10,1,1,8,11,28,rebaixamento
 2020,Primeira fase,11,4 de Julho,1,23,11,6,5,0,21,6,meio
 2020,Primeira fase,11,Altos,2,22,11,6,4,1,17,8,meio
 2020,Primeira fase,11,Picos,3,21,11,6,3,2,12,7,meio
 2020,Primeira fase,11,Parnaíba,4,19,11,5,4,2,14,11,meio
 2020,Primeira fase,11,River-PI,5,14,11,4,2,5,14,10,meio
 2020,Primeira fase,11,Flamengo-PI,6,12,11,3,3,5,13,16,meio
-2020,Primeira fase,11,Piauí,7,5,11,1,2,8,8,21,meio
-2020,Primeira fase,11,Timon-PI,8,4,11,1,1,9,11,31,meio
+2020,Primeira fase,11,Piauí,7,5,11,1,2,8,8,21,rebaixamento
+2020,Primeira fase,11,Timon-PI,8,4,11,1,1,9,11,31,rebaixamento
 2020,Primeira fase,12,Picos,1,24,12,7,3,2,17,7,meio
 2020,Primeira fase,12,4 de Julho,2,24,12,6,6,0,21,6,meio
 2020,Primeira fase,12,Altos,3,23,12,6,5,1,18,9,meio
 2020,Primeira fase,12,Parnaíba,4,19,12,5,4,3,16,14,meio
 2020,Primeira fase,12,River-PI,5,15,12,4,3,5,15,11,meio
 2020,Primeira fase,12,Flamengo-PI,6,13,12,3,4,5,13,16,meio
-2020,Primeira fase,12,Timon-PI,7,7,12,2,1,9,14,33,meio
-2020,Primeira fase,12,Piauí,8,5,12,1,2,9,8,26,meio
+2020,Primeira fase,12,Timon-PI,7,7,12,2,1,9,14,33,rebaixamento
+2020,Primeira fase,12,Piauí,8,5,12,1,2,9,8,26,rebaixamento
 2020,Primeira fase,13,Picos,1,27,13,8,3,2,19,8,meio
 2020,Primeira fase,13,4 de Julho,2,27,13,7,6,0,23,7,meio
 2020,Primeira fase,13,Altos,3,24,13,6,6,1,18,9,meio
 2020,Primeira fase,13,Parnaíba,4,20,13,5,5,3,16,14,meio
 2020,Primeira fase,13,River-PI,5,15,13,4,3,6,16,13,meio
 2020,Primeira fase,13,Flamengo-PI,6,13,13,3,4,6,14,18,meio
-2020,Primeira fase,13,Timon-PI,7,10,13,3,1,9,16,34,meio
-2020,Primeira fase,13,Piauí,8,5,13,1,2,10,9,28,meio
+2020,Primeira fase,13,Timon-PI,7,10,13,3,1,9,16,34,rebaixamento
+2020,Primeira fase,13,Piauí,8,5,13,1,2,10,9,28,rebaixamento
 2020,Primeira fase,14,Picos,1,30,14,9,3,2,22,8,meio
 2020,Primeira fase,14,4 de Julho,2,27,14,7,6,1,23,9,meio
 2020,Primeira fase,14,Altos,3,27,14,7,6,1,20,9,meio
 2020,Primeira fase,14,Parnaíba,4,20,14,5,5,4,16,17,meio
 2020,Primeira fase,14,River-PI,5,16,14,4,4,6,17,14,meio
 2020,Primeira fase,14,Flamengo-PI,6,13,14,3,4,7,17,22,meio
-2020,Primeira fase,14,Timon-PI,7,11,14,3,2,9,17,35,meio
-2020,Primeira fase,14,Piauí,8,8,14,2,2,10,13,31,meio
+2020,Primeira fase,14,Timon-PI,7,11,14,3,2,9,17,35,rebaixamento
+2020,Primeira fase,14,Piauí,8,8,14,2,2,10,13,31,rebaixamento
 2021,Primeira fase,1,Fluminense-PI,1,3,1,1,0,0,2,1,meio
 2021,Primeira fase,1,Parnaíba,2,3,1,1,0,0,1,0,meio
 2021,Primeira fase,1,Tiradentes-PI,3,3,1,1,0,0,1,0,meio
@@ -2264,7 +2264,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,1,Parnaíba,5,1,1,0,1,0,2,2,meio
 2026,Primeira fase,1,Corisabbá,6,0,1,0,0,1,1,2,meio
 2026,Primeira fase,1,Oeirense,7,0,1,0,0,1,1,2,meio
-2026,Primeira fase,1,Piauí,8,0,1,0,0,1,0,1,meio
+2026,Primeira fase,1,Piauí,8,0,1,0,0,1,0,1,rebaixamento
 2026,Primeira fase,2,Teresina EC,1,4,2,1,1,0,3,2,meio
 2026,Primeira fase,2,Altos,2,4,2,1,1,0,2,1,meio
 2026,Primeira fase,2,Corisabbá,3,3,2,1,0,1,3,3,meio
@@ -2272,7 +2272,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,2,Oeirense,5,3,2,1,0,1,2,2,meio
 2026,Primeira fase,2,Piauí,6,3,2,1,0,1,2,2,meio
 2026,Primeira fase,2,Parnaíba,7,1,2,0,1,1,3,4,meio
-2026,Primeira fase,2,Atlético Piauiense,8,1,2,0,1,1,2,3,meio
+2026,Primeira fase,2,Atlético Piauiense,8,1,2,0,1,1,2,3,rebaixamento
 2026,Primeira fase,3,Teresina EC,1,7,3,2,1,0,4,2,meio
 2026,Primeira fase,3,Piauí,2,6,3,2,0,1,3,2,meio
 2026,Primeira fase,3,Altos,3,5,3,1,2,0,4,3,meio
@@ -2280,7 +2280,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,3,Fluminense-PI,5,4,3,1,1,1,5,5,meio
 2026,Primeira fase,3,Oeirense,6,3,3,1,0,2,2,3,meio
 2026,Primeira fase,3,Corisabbá,7,3,3,1,0,2,3,6,meio
-2026,Primeira fase,3,Parnaíba,8,1,3,0,1,2,3,5,meio
+2026,Primeira fase,3,Parnaíba,8,1,3,0,1,2,3,5,rebaixamento
 2026,Primeira fase,4,Atlético Piauiense,1,7,4,2,1,1,9,4,meio
 2026,Primeira fase,4,Fluminense-PI,2,7,4,2,1,1,6,5,meio
 2026,Primeira fase,4,Teresina EC,3,7,4,2,1,1,4,3,meio
@@ -2288,7 +2288,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,4,Piauí,5,6,4,2,0,2,4,6,meio
 2026,Primeira fase,4,Altos,6,6,4,1,3,0,4,3,meio
 2026,Primeira fase,4,Corisabbá,7,3,4,1,0,3,4,9,meio
-2026,Primeira fase,4,Parnaíba,8,2,4,0,2,2,3,5,meio
+2026,Primeira fase,4,Parnaíba,8,2,4,0,2,2,3,5,rebaixamento
 2026,Primeira fase,5,Oeirense,1,9,5,3,0,2,7,5,meio
 2026,Primeira fase,5,Piauí,2,9,5,3,0,2,6,6,meio
 2026,Primeira fase,5,Atlético Piauiense,3,8,5,2,2,1,9,4,meio
@@ -2296,7 +2296,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,5,Teresina EC,5,7,5,2,1,2,4,5,meio
 2026,Primeira fase,5,Altos,6,7,5,1,4,0,4,3,meio
 2026,Primeira fase,5,Corisabbá,7,4,5,1,1,3,5,10,meio
-2026,Primeira fase,5,Parnaíba,8,2,5,0,2,3,4,7,meio
+2026,Primeira fase,5,Parnaíba,8,2,5,0,2,3,4,7,rebaixamento
 2026,Primeira fase,6,Piauí,1,12,6,4,0,2,8,7,meio
 2026,Primeira fase,6,Atlético Piauiense,2,11,6,3,2,1,10,4,meio
 2026,Primeira fase,6,Fluminense-PI,3,11,6,3,2,1,11,6,meio
@@ -2304,7 +2304,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,6,Oeirense,5,9,6,3,0,3,8,7,meio
 2026,Primeira fase,6,Teresina EC,6,7,6,2,1,3,4,6,meio
 2026,Primeira fase,6,Corisabbá,7,4,6,1,1,4,6,13,meio
-2026,Primeira fase,6,Parnaíba,8,2,6,0,2,4,4,11,meio
+2026,Primeira fase,6,Parnaíba,8,2,6,0,2,4,4,11,rebaixamento
 2026,Primeira fase,7,Atlético Piauiense,1,14,7,4,2,1,13,5,meio
 2026,Primeira fase,7,Piauí,2,13,7,4,1,2,8,7,meio
 2026,Primeira fase,7,Fluminense-PI,3,11,7,3,2,2,12,9,meio
@@ -2312,4 +2312,4 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,7,Oeirense,5,10,7,3,1,3,8,7,meio
 2026,Primeira fase,7,Teresina EC,6,8,7,2,2,3,5,7,meio
 2026,Primeira fase,7,Corisabbá,7,5,7,1,2,4,6,13,meio
-2026,Primeira fase,7,Parnaíba,8,3,7,0,3,4,5,12,meio
+2026,Primeira fase,7,Parnaíba,8,3,7,0,3,4,5,12,rebaixamento

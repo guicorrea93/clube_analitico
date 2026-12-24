@@ -5568,8 +5568,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2017,Primeira fase,1,Sousa,6,1,1,0,1,0,0,0,meio
 2017,Primeira fase,1,Auto Esporte,7,0,1,0,0,1,1,2,meio
 2017,Primeira fase,1,Internacional-PB,8,0,1,0,0,1,1,2,meio
-2017,Primeira fase,1,Atlético-PB,9,0,1,0,0,1,0,1,meio
-2017,Primeira fase,1,Serrano-PB,10,0,1,0,0,1,1,4,meio
+2017,Primeira fase,1,Atlético-PB,9,0,1,0,0,1,0,1,rebaixamento
+2017,Primeira fase,1,Serrano-PB,10,0,1,0,0,1,1,4,rebaixamento
 2017,Primeira fase,2,CSP,1,6,2,2,0,0,3,1,meio
 2017,Primeira fase,2,Campinense,2,4,2,1,1,0,5,2,meio
 2017,Primeira fase,2,Botafogo-PB,3,3,2,1,0,1,2,2,meio
@@ -5578,8 +5578,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2017,Primeira fase,2,Treze,6,3,2,1,0,1,1,1,meio
 2017,Primeira fase,2,Serrano-PB,7,3,2,1,0,1,3,5,meio
 2017,Primeira fase,2,Sousa,8,2,2,0,2,0,1,1,meio
-2017,Primeira fase,2,Serra Branca-PB,9,1,2,0,1,1,0,1,meio
-2017,Primeira fase,2,Auto Esporte,10,0,2,0,0,2,2,4,meio
+2017,Primeira fase,2,Serra Branca-PB,9,1,2,0,1,1,0,1,rebaixamento
+2017,Primeira fase,2,Auto Esporte,10,0,2,0,0,2,2,4,rebaixamento
 2017,Primeira fase,3,Atlético-PB,1,6,3,2,0,1,3,1,meio
 2017,Primeira fase,3,CSP,2,6,3,2,0,1,5,4,meio
 2017,Primeira fase,3,Botafogo-PB,3,6,3,2,0,1,3,2,meio
@@ -5588,8 +5588,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2017,Primeira fase,3,Campinense,6,4,3,1,1,1,5,4,meio
 2017,Primeira fase,3,Internacional-PB,7,3,3,1,0,2,2,3,meio
 2017,Primeira fase,3,Serra Branca-PB,8,2,3,0,2,1,1,2,meio
-2017,Primeira fase,3,Sousa,9,2,3,0,2,1,1,2,meio
-2017,Primeira fase,3,Auto Esporte,10,1,3,0,1,2,3,5,meio
+2017,Primeira fase,3,Sousa,9,2,3,0,2,1,1,2,rebaixamento
+2017,Primeira fase,3,Auto Esporte,10,1,3,0,1,2,3,5,rebaixamento
 2017,Primeira fase,4,Botafogo-PB,1,9,4,3,0,1,6,3,meio
 2017,Primeira fase,4,Atlético-PB,2,7,4,2,1,1,3,1,meio
 2017,Primeira fase,4,Treze,3,7,4,2,1,1,2,1,meio
@@ -5598,8 +5598,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2017,Primeira fase,4,Campinense,6,5,4,1,2,1,5,4,meio
 2017,Primeira fase,4,Internacional-PB,7,4,4,1,1,2,2,3,meio
 2017,Primeira fase,4,Serra Branca-PB,8,3,4,0,3,1,1,2,meio
-2017,Primeira fase,4,Sousa,9,3,4,0,3,1,1,2,meio
-2017,Primeira fase,4,Auto Esporte,10,2,4,0,2,2,3,5,meio
+2017,Primeira fase,4,Sousa,9,3,4,0,3,1,1,2,rebaixamento
+2017,Primeira fase,4,Auto Esporte,10,2,4,0,2,2,3,5,rebaixamento
 2017,Primeira fase,5,Botafogo-PB,1,12,5,4,0,1,8,4,meio
 2017,Primeira fase,5,Atlético-PB,2,10,5,3,1,1,4,1,meio
 2017,Primeira fase,5,Serrano-PB,3,10,5,3,1,1,7,7,meio
@@ -5608,8 +5608,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2017,Primeira fase,5,Campinense,6,6,5,1,3,1,6,5,meio
 2017,Primeira fase,5,Internacional-PB,7,5,5,1,2,2,2,3,meio
 2017,Primeira fase,5,Serra Branca-PB,8,3,5,0,3,2,1,3,meio
-2017,Primeira fase,5,Sousa,9,3,5,0,3,2,1,3,meio
-2017,Primeira fase,5,Auto Esporte,10,2,5,0,2,3,4,7,meio
+2017,Primeira fase,5,Sousa,9,3,5,0,3,2,1,3,rebaixamento
+2017,Primeira fase,5,Auto Esporte,10,2,5,0,2,3,4,7,rebaixamento
 2017,Primeira fase,6,Botafogo-PB,1,15,6,5,0,1,10,5,meio
 2017,Primeira fase,6,Atlético-PB,2,11,6,3,2,1,5,2,meio
 2017,Primeira fase,6,Treze,3,11,6,3,2,1,5,3,meio
@@ -5618,8 +5618,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2017,Primeira fase,6,CSP,6,8,6,2,2,2,7,8,meio
 2017,Primeira fase,6,Campinense,7,6,6,1,3,2,6,6,meio
 2017,Primeira fase,6,Auto Esporte,8,5,6,1,2,3,6,8,meio
-2017,Primeira fase,6,Serra Branca-PB,9,3,6,0,3,3,2,5,meio
-2017,Primeira fase,6,Sousa,10,3,6,0,3,3,2,5,meio
+2017,Primeira fase,6,Serra Branca-PB,9,3,6,0,3,3,2,5,rebaixamento
+2017,Primeira fase,6,Sousa,10,3,6,0,3,3,2,5,rebaixamento
 2017,Primeira fase,7,Botafogo-PB,1,15,7,5,0,2,11,7,meio
 2017,Primeira fase,7,Treze,2,12,7,3,3,1,6,4,meio
 2017,Primeira fase,7,Atlético-PB,3,11,7,3,2,2,5,3,meio
@@ -5628,8 +5628,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2017,Primeira fase,7,Campinense,6,9,7,2,3,2,8,7,meio
 2017,Primeira fase,7,Auto Esporte,7,8,7,2,2,3,7,8,meio
 2017,Primeira fase,7,CSP,8,8,7,2,2,3,7,9,meio
-2017,Primeira fase,7,Serra Branca-PB,9,6,7,1,3,3,3,5,meio
-2017,Primeira fase,7,Sousa,10,3,7,0,3,4,3,7,meio
+2017,Primeira fase,7,Serra Branca-PB,9,6,7,1,3,3,3,5,rebaixamento
+2017,Primeira fase,7,Sousa,10,3,7,0,3,4,3,7,rebaixamento
 2017,Primeira fase,8,Botafogo-PB,1,18,8,6,0,2,12,7,meio
 2017,Primeira fase,8,Atlético-PB,2,14,8,4,2,2,6,3,meio
 2017,Primeira fase,8,Campinense,3,12,8,3,3,2,11,7,meio
@@ -5638,8 +5638,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2017,Primeira fase,8,Serrano-PB,6,11,8,3,2,3,9,11,meio
 2017,Primeira fase,8,Auto Esporte,7,9,8,2,3,3,7,8,meio
 2017,Primeira fase,8,CSP,8,8,8,2,2,4,7,11,meio
-2017,Primeira fase,8,Sousa,9,6,8,1,3,4,5,7,meio
-2017,Primeira fase,8,Serra Branca-PB,10,6,8,1,3,4,3,8,meio
+2017,Primeira fase,8,Sousa,9,6,8,1,3,4,5,7,rebaixamento
+2017,Primeira fase,8,Serra Branca-PB,10,6,8,1,3,4,3,8,rebaixamento
 2017,Primeira fase,9,Botafogo-PB,1,21,9,7,0,2,13,7,meio
 2017,Primeira fase,9,Campinense,2,15,9,4,3,2,12,7,meio
 2017,Primeira fase,9,Atlético-PB,3,15,9,4,3,2,6,3,meio
@@ -5648,8 +5648,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2017,Primeira fase,9,Treze,6,12,9,3,3,3,7,7,meio
 2017,Primeira fase,9,Serrano-PB,7,11,9,3,2,4,11,15,meio
 2017,Primeira fase,9,Sousa,8,9,9,2,3,4,9,9,meio
-2017,Primeira fase,9,CSP,9,8,9,2,2,5,7,12,meio
-2017,Primeira fase,9,Serra Branca-PB,10,6,9,1,3,5,3,9,meio
+2017,Primeira fase,9,CSP,9,8,9,2,2,5,7,12,rebaixamento
+2017,Primeira fase,9,Serra Branca-PB,10,6,9,1,3,5,3,9,rebaixamento
 2017,Primeira fase,10,Botafogo-PB,1,22,10,7,1,2,14,8,meio
 2017,Primeira fase,10,Campinense,2,18,10,5,3,2,14,8,meio
 2017,Primeira fase,10,Atlético-PB,3,16,10,4,4,2,6,3,meio
@@ -5658,8 +5658,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2017,Primeira fase,10,Treze,6,13,10,3,4,3,7,7,meio
 2017,Primeira fase,10,Serrano-PB,7,11,10,3,2,5,12,17,meio
 2017,Primeira fase,10,Sousa,8,10,10,2,4,4,11,11,meio
-2017,Primeira fase,10,CSP,9,8,10,2,2,6,7,13,meio
-2017,Primeira fase,10,Serra Branca-PB,10,7,10,1,4,5,5,11,meio
+2017,Primeira fase,10,CSP,9,8,10,2,2,6,7,13,rebaixamento
+2017,Primeira fase,10,Serra Branca-PB,10,7,10,1,4,5,5,11,rebaixamento
 2017,Primeira fase,11,Botafogo-PB,1,25,11,8,1,2,16,9,meio
 2017,Primeira fase,11,Campinense,2,21,11,6,3,2,16,9,meio
 2017,Primeira fase,11,Auto Esporte,3,18,11,5,3,3,11,9,meio
@@ -5668,8 +5668,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2017,Primeira fase,11,Internacional-PB,6,15,11,3,6,2,8,7,meio
 2017,Primeira fase,11,Serrano-PB,7,11,11,3,2,6,12,18,meio
 2017,Primeira fase,11,Sousa,8,10,11,2,4,5,12,13,meio
-2017,Primeira fase,11,CSP,9,8,11,2,2,7,7,16,meio
-2017,Primeira fase,11,Serra Branca-PB,10,8,11,1,5,5,7,13,meio
+2017,Primeira fase,11,CSP,9,8,11,2,2,7,7,16,rebaixamento
+2017,Primeira fase,11,Serra Branca-PB,10,8,11,1,5,5,7,13,rebaixamento
 2017,Primeira fase,12,Botafogo-PB,1,28,12,9,1,2,20,10,meio
 2017,Primeira fase,12,Campinense,2,22,12,6,4,2,16,9,meio
 2017,Primeira fase,12,Auto Esporte,3,19,12,5,4,3,12,10,meio
@@ -5678,8 +5678,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2017,Primeira fase,12,Internacional-PB,6,16,12,3,7,2,9,8,meio
 2017,Primeira fase,12,Serrano-PB,7,14,12,4,2,6,13,18,meio
 2017,Primeira fase,12,Sousa,8,10,12,2,4,6,13,17,meio
-2017,Primeira fase,12,Serra Branca-PB,9,9,12,1,6,5,8,14,meio
-2017,Primeira fase,12,CSP,10,8,12,2,2,8,7,17,meio
+2017,Primeira fase,12,Serra Branca-PB,9,9,12,1,6,5,8,14,rebaixamento
+2017,Primeira fase,12,CSP,10,8,12,2,2,8,7,17,rebaixamento
 2017,Primeira fase,13,Botafogo-PB,1,28,13,9,1,3,20,11,meio
 2017,Primeira fase,13,Campinense,2,25,13,7,4,2,21,12,meio
 2017,Primeira fase,13,Auto Esporte,3,19,13,5,4,4,15,15,meio
@@ -5688,8 +5688,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2017,Primeira fase,13,Serrano-PB,6,17,13,5,2,6,16,20,meio
 2017,Primeira fase,13,Internacional-PB,7,16,13,3,7,3,11,11,meio
 2017,Primeira fase,13,CSP,8,11,13,3,2,8,8,17,meio
-2017,Primeira fase,13,Sousa,9,11,13,2,5,6,13,17,meio
-2017,Primeira fase,13,Serra Branca-PB,10,10,13,1,7,5,8,14,meio
+2017,Primeira fase,13,Sousa,9,11,13,2,5,6,13,17,rebaixamento
+2017,Primeira fase,13,Serra Branca-PB,10,10,13,1,7,5,8,14,rebaixamento
 2017,Primeira fase,14,Botafogo-PB,1,31,14,10,1,3,23,11,meio
 2017,Primeira fase,14,Campinense,2,26,14,7,5,2,21,12,meio
 2017,Primeira fase,14,Auto Esporte,3,19,14,5,4,5,15,18,meio
@@ -5698,8 +5698,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2017,Primeira fase,14,Atlético-PB,6,18,14,4,6,4,8,7,meio
 2017,Primeira fase,14,Internacional-PB,7,16,14,3,7,4,12,13,meio
 2017,Primeira fase,14,CSP,8,14,14,4,2,8,10,18,meio
-2017,Primeira fase,14,Sousa,9,14,14,3,5,6,15,18,meio
-2017,Primeira fase,14,Serra Branca-PB,10,11,14,1,8,5,10,16,meio
+2017,Primeira fase,14,Sousa,9,14,14,3,5,6,15,18,rebaixamento
+2017,Primeira fase,14,Serra Branca-PB,10,11,14,1,8,5,10,16,rebaixamento
 2017,Primeira fase,15,Botafogo-PB,1,34,15,11,1,3,24,11,meio
 2017,Primeira fase,15,Campinense,2,29,15,8,5,2,24,13,meio
 2017,Primeira fase,15,Treze,3,22,15,5,7,3,13,8,meio
@@ -5708,8 +5708,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2017,Primeira fase,15,Serrano-PB,6,18,15,5,3,7,18,23,meio
 2017,Primeira fase,15,Sousa,7,17,15,4,5,6,16,18,meio
 2017,Primeira fase,15,Internacional-PB,8,16,15,3,7,5,13,16,meio
-2017,Primeira fase,15,CSP,9,14,15,4,2,9,10,20,meio
-2017,Primeira fase,15,Serra Branca-PB,10,11,15,1,8,6,10,18,meio
+2017,Primeira fase,15,CSP,9,14,15,4,2,9,10,20,rebaixamento
+2017,Primeira fase,15,Serra Branca-PB,10,11,15,1,8,6,10,18,rebaixamento
 2017,Primeira fase,16,Botafogo-PB,1,37,16,12,1,3,26,12,meio
 2017,Primeira fase,16,Campinense,2,29,16,8,5,3,25,15,meio
 2017,Primeira fase,16,Treze,3,23,16,5,8,3,13,8,meio
@@ -5718,8 +5718,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2017,Primeira fase,16,Sousa,6,20,16,5,5,6,19,20,meio
 2017,Primeira fase,16,Serrano-PB,7,19,16,5,4,7,18,23,meio
 2017,Primeira fase,16,CSP,8,17,16,5,2,9,12,20,meio
-2017,Primeira fase,16,Internacional-PB,9,16,16,3,7,6,15,19,meio
-2017,Primeira fase,16,Serra Branca-PB,10,11,16,1,8,7,10,20,meio
+2017,Primeira fase,16,Internacional-PB,9,16,16,3,7,6,15,19,rebaixamento
+2017,Primeira fase,16,Serra Branca-PB,10,11,16,1,8,7,10,20,rebaixamento
 2017,Primeira fase,17,Botafogo-PB,1,40,17,13,1,3,29,12,meio
 2017,Primeira fase,17,Campinense,2,32,17,9,5,3,27,15,meio
 2017,Primeira fase,17,Treze,3,26,17,6,8,3,15,8,meio
@@ -5728,8 +5728,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2017,Primeira fase,17,Auto Esporte,6,22,17,6,4,7,17,22,meio
 2017,Primeira fase,17,Sousa,7,20,17,5,5,7,21,23,meio
 2017,Primeira fase,17,CSP,8,17,17,5,2,10,12,22,meio
-2017,Primeira fase,17,Internacional-PB,9,16,17,3,7,7,16,21,meio
-2017,Primeira fase,17,Serra Branca-PB,10,11,17,1,8,8,10,23,meio
+2017,Primeira fase,17,Internacional-PB,9,16,17,3,7,7,16,21,rebaixamento
+2017,Primeira fase,17,Serra Branca-PB,10,11,17,1,8,8,10,23,rebaixamento
 2017,Primeira fase,18,Botafogo-PB,1,40,18,13,1,4,29,13,meio
 2017,Primeira fase,18,Campinense,2,35,18,10,5,3,29,16,meio
 2017,Primeira fase,18,Treze,3,29,18,7,8,3,16,8,meio
@@ -5738,8 +5738,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2017,Primeira fase,18,Serrano-PB,6,22,18,6,4,8,22,29,meio
 2017,Primeira fase,18,Sousa,7,21,18,5,6,7,22,24,meio
 2017,Primeira fase,18,CSP,8,18,18,5,3,10,13,23,meio
-2017,Primeira fase,18,Internacional-PB,9,16,18,3,7,8,16,28,meio
-2017,Primeira fase,18,Serra Branca-PB,10,11,18,1,8,9,11,25,meio
+2017,Primeira fase,18,Internacional-PB,9,16,18,3,7,8,16,28,rebaixamento
+2017,Primeira fase,18,Serra Branca-PB,10,11,18,1,8,9,11,25,rebaixamento
 2018,Primeira fase,1,Campinense,1,3,1,1,0,0,3,0,meio
 2018,Primeira fase,1,Botafogo-PB,2,3,1,1,0,0,2,1,meio
 2018,Primeira fase,1,Treze,3,3,1,1,0,0,2,1,meio
@@ -5748,8 +5748,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,1,Sousa,6,1,1,0,1,0,0,0,meio
 2018,Primeira fase,1,Auto Esporte,7,0,1,0,0,1,1,2,meio
 2018,Primeira fase,1,Serrano-PB,8,0,1,0,0,1,1,2,meio
-2018,Primeira fase,1,Nacional-PB,9,0,1,0,0,1,0,1,meio
-2018,Primeira fase,1,Desportiva Guarabira,10,0,1,0,0,1,0,3,meio
+2018,Primeira fase,1,Nacional-PB,9,0,1,0,0,1,0,1,rebaixamento
+2018,Primeira fase,1,Desportiva Guarabira,10,0,1,0,0,1,0,3,rebaixamento
 2018,Primeira fase,2,Campinense,1,6,2,2,0,0,5,1,meio
 2018,Primeira fase,2,Botafogo-PB,2,4,2,1,1,0,3,2,meio
 2018,Primeira fase,2,Treze,3,4,2,1,1,0,2,1,meio
@@ -5758,8 +5758,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,2,Desportiva Guarabira,6,3,2,1,0,1,1,3,meio
 2018,Primeira fase,2,CSP,7,2,2,0,2,0,1,1,meio
 2018,Primeira fase,2,Nacional-PB,8,1,2,0,1,1,0,1,meio
-2018,Primeira fase,2,Sousa,9,1,2,0,1,1,0,1,meio
-2018,Primeira fase,2,Auto Esporte,10,0,2,0,0,2,1,3,meio
+2018,Primeira fase,2,Sousa,9,1,2,0,1,1,0,1,rebaixamento
+2018,Primeira fase,2,Auto Esporte,10,0,2,0,0,2,1,3,rebaixamento
 2018,Primeira fase,3,Campinense,1,9,3,3,0,0,7,1,meio
 2018,Primeira fase,3,Serrano-PB,2,6,3,2,0,1,4,3,meio
 2018,Primeira fase,3,Botafogo-PB,3,5,3,1,2,0,4,3,meio
@@ -5768,8 +5768,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,3,Sousa,6,4,3,1,1,1,2,2,meio
 2018,Primeira fase,3,Atlético-PB,7,3,3,1,0,2,3,4,meio
 2018,Primeira fase,3,Desportiva Guarabira,8,3,3,1,0,2,2,5,meio
-2018,Primeira fase,3,CSP,9,2,3,0,2,1,1,3,meio
-2018,Primeira fase,3,Auto Esporte,10,0,3,0,0,3,2,5,meio
+2018,Primeira fase,3,CSP,9,2,3,0,2,1,1,3,rebaixamento
+2018,Primeira fase,3,Auto Esporte,10,0,3,0,0,3,2,5,rebaixamento
 2018,Primeira fase,4,Campinense,1,12,4,4,0,0,10,1,meio
 2018,Primeira fase,4,Botafogo-PB,2,8,4,2,2,0,8,4,meio
 2018,Primeira fase,4,Nacional-PB,3,7,4,2,1,1,4,3,meio
@@ -5778,8 +5778,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,4,Serrano-PB,6,6,4,2,0,2,4,6,meio
 2018,Primeira fase,4,Treze,7,5,4,1,2,1,4,4,meio
 2018,Primeira fase,4,Desportiva Guarabira,8,3,4,1,0,3,3,9,meio
-2018,Primeira fase,4,CSP,9,2,4,0,2,2,2,5,meio
-2018,Primeira fase,4,Auto Esporte,10,0,4,0,0,4,3,7,meio
+2018,Primeira fase,4,CSP,9,2,4,0,2,2,2,5,rebaixamento
+2018,Primeira fase,4,Auto Esporte,10,0,4,0,0,4,3,7,rebaixamento
 2018,Primeira fase,5,Campinense,1,12,5,4,0,1,10,2,meio
 2018,Primeira fase,5,Botafogo-PB,2,11,5,3,2,0,10,4,meio
 2018,Primeira fase,5,Nacional-PB,3,10,5,3,1,1,6,3,meio
@@ -5788,8 +5788,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,5,Atlético-PB,6,6,5,2,0,3,5,7,meio
 2018,Primeira fase,5,Serrano-PB,7,6,5,2,0,3,4,8,meio
 2018,Primeira fase,5,CSP,8,5,5,1,2,2,4,6,meio
-2018,Primeira fase,5,Desportiva Guarabira,9,4,5,1,1,3,4,10,meio
-2018,Primeira fase,5,Auto Esporte,10,0,5,0,0,5,4,9,meio
+2018,Primeira fase,5,Desportiva Guarabira,9,4,5,1,1,3,4,10,rebaixamento
+2018,Primeira fase,5,Auto Esporte,10,0,5,0,0,5,4,9,rebaixamento
 2018,Primeira fase,6,Campinense,1,15,6,5,0,1,12,2,meio
 2018,Primeira fase,6,Nacional-PB,2,13,6,4,1,1,7,3,meio
 2018,Primeira fase,6,Botafogo-PB,3,12,6,3,3,0,11,5,meio
@@ -5798,8 +5798,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,6,CSP,6,8,6,2,2,2,5,6,meio
 2018,Primeira fase,6,Serrano-PB,7,7,6,2,1,3,5,9,meio
 2018,Primeira fase,6,Atlético-PB,8,6,6,2,0,4,5,8,meio
-2018,Primeira fase,6,Desportiva Guarabira,9,4,6,1,1,4,4,12,meio
-2018,Primeira fase,6,Auto Esporte,10,0,6,0,0,6,4,10,meio
+2018,Primeira fase,6,Desportiva Guarabira,9,4,6,1,1,4,4,12,rebaixamento
+2018,Primeira fase,6,Auto Esporte,10,0,6,0,0,6,4,10,rebaixamento
 2018,Primeira fase,7,Campinense,1,16,7,5,1,1,13,3,meio
 2018,Primeira fase,7,Treze,2,14,7,4,2,1,7,4,meio
 2018,Primeira fase,7,Nacional-PB,3,13,7,4,1,2,7,4,meio
@@ -5808,8 +5808,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,7,CSP,6,9,7,2,3,2,8,9,meio
 2018,Primeira fase,7,Atlético-PB,7,7,7,2,1,4,6,9,meio
 2018,Primeira fase,7,Serrano-PB,8,7,7,2,1,4,5,11,meio
-2018,Primeira fase,7,Desportiva Guarabira,9,5,7,1,2,4,4,12,meio
-2018,Primeira fase,7,Auto Esporte,10,1,7,0,1,6,4,10,meio
+2018,Primeira fase,7,Desportiva Guarabira,9,5,7,1,2,4,4,12,rebaixamento
+2018,Primeira fase,7,Auto Esporte,10,1,7,0,1,6,4,10,rebaixamento
 2018,Primeira fase,8,Campinense,1,19,8,6,1,1,15,3,meio
 2018,Primeira fase,8,Nacional-PB,2,16,8,5,1,2,8,4,meio
 2018,Primeira fase,8,Botafogo-PB,3,16,8,4,4,0,18,10,meio
@@ -5818,8 +5818,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,8,Serrano-PB,6,10,8,3,1,4,7,12,meio
 2018,Primeira fase,8,CSP,7,9,8,2,3,3,8,11,meio
 2018,Primeira fase,8,Atlético-PB,8,7,8,2,1,5,6,10,meio
-2018,Primeira fase,8,Desportiva Guarabira,9,5,8,1,2,5,4,13,meio
-2018,Primeira fase,8,Auto Esporte,10,1,8,0,1,7,5,12,meio
+2018,Primeira fase,8,Desportiva Guarabira,9,5,8,1,2,5,4,13,rebaixamento
+2018,Primeira fase,8,Auto Esporte,10,1,8,0,1,7,5,12,rebaixamento
 2018,Primeira fase,9,Campinense,1,20,9,6,2,1,15,3,meio
 2018,Primeira fase,9,Botafogo-PB,2,19,9,5,4,0,23,10,meio
 2018,Primeira fase,9,Sousa,3,17,9,5,2,2,10,6,meio
@@ -5828,8 +5828,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,9,CSP,6,12,9,3,3,3,10,11,meio
 2018,Primeira fase,9,Serrano-PB,7,11,9,3,2,4,7,12,meio
 2018,Primeira fase,9,Atlético-PB,8,8,9,2,2,5,8,12,meio
-2018,Primeira fase,9,Desportiva Guarabira,9,5,9,1,2,6,4,18,meio
-2018,Primeira fase,9,Auto Esporte,10,2,9,0,2,7,7,14,meio
+2018,Primeira fase,9,Desportiva Guarabira,9,5,9,1,2,6,4,18,rebaixamento
+2018,Primeira fase,9,Auto Esporte,10,2,9,0,2,7,7,14,rebaixamento
 2018,Primeira fase,10,Campinense,1,23,10,7,2,1,17,3,meio
 2018,Primeira fase,10,Botafogo-PB,2,22,10,6,4,0,27,11,meio
 2018,Primeira fase,10,Sousa,3,20,10,6,2,2,12,6,meio
@@ -5838,8 +5838,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,10,CSP,6,13,10,3,4,3,11,12,meio
 2018,Primeira fase,10,Serrano-PB,7,11,10,3,2,5,7,13,meio
 2018,Primeira fase,10,Atlético-PB,8,8,10,2,2,6,9,16,meio
-2018,Primeira fase,10,Desportiva Guarabira,9,5,10,1,2,7,4,20,meio
-2018,Primeira fase,10,Auto Esporte,10,3,10,0,3,7,8,15,meio
+2018,Primeira fase,10,Desportiva Guarabira,9,5,10,1,2,7,4,20,rebaixamento
+2018,Primeira fase,10,Auto Esporte,10,3,10,0,3,7,8,15,rebaixamento
 2019,Primeira fase,1,Botafogo-PB,1,3,1,1,0,0,4,1,meio
 2019,Primeira fase,1,Atlético-PB,2,3,1,1,0,0,3,0,meio
 2019,Primeira fase,1,Treze,3,3,1,1,0,0,3,0,meio
@@ -6138,8 +6138,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,1,Esporte de Patos,6,1,1,0,1,0,1,1,meio
 2026,Primeira fase,1,Atlético-PB,7,0,1,0,0,1,0,2,meio
 2026,Primeira fase,1,Serra Branca-PB,8,0,1,0,0,1,0,2,meio
-2026,Primeira fase,1,Confiança-PB,9,0,1,0,0,1,0,3,meio
-2026,Primeira fase,1,Pombal EC,10,0,1,0,0,1,0,3,meio
+2026,Primeira fase,1,Confiança-PB,9,0,1,0,0,1,0,3,rebaixamento
+2026,Primeira fase,1,Pombal EC,10,0,1,0,0,1,0,3,rebaixamento
 2026,Primeira fase,2,Nacional-PB,1,6,2,2,0,0,5,1,meio
 2026,Primeira fase,2,Treze,2,6,2,2,0,0,4,1,meio
 2026,Primeira fase,2,Botafogo-PB,3,4,2,1,1,0,2,1,meio
@@ -6148,8 +6148,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,2,Serra Branca-PB,6,3,2,1,0,1,2,3,meio
 2026,Primeira fase,2,Atlético-PB,7,3,2,1,0,1,1,2,meio
 2026,Primeira fase,2,Esporte de Patos,8,1,2,0,1,1,1,2,meio
-2026,Primeira fase,2,Pombal EC,9,0,2,0,0,2,1,5,meio
-2026,Primeira fase,2,Confiança-PB,10,0,2,0,0,2,0,4,meio
+2026,Primeira fase,2,Pombal EC,9,0,2,0,0,2,1,5,rebaixamento
+2026,Primeira fase,2,Confiança-PB,10,0,2,0,0,2,0,4,rebaixamento
 2026,Primeira fase,3,Nacional-PB,1,7,3,2,1,0,9,5,meio
 2026,Primeira fase,3,Treze,2,6,3,2,0,1,5,3,meio
 2026,Primeira fase,3,Serra Branca-PB,3,6,3,2,0,1,4,3,meio
@@ -6158,8 +6158,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,3,Sousa,6,4,3,1,1,1,5,3,meio
 2026,Primeira fase,3,Campinense,7,4,3,1,1,1,5,4,meio
 2026,Primeira fase,3,Esporte de Patos,8,1,3,0,1,2,1,4,meio
-2026,Primeira fase,3,Confiança-PB,9,1,3,0,1,2,4,8,meio
-2026,Primeira fase,3,Pombal EC,10,1,3,0,1,2,3,7,meio
+2026,Primeira fase,3,Confiança-PB,9,1,3,0,1,2,4,8,rebaixamento
+2026,Primeira fase,3,Pombal EC,10,1,3,0,1,2,3,7,rebaixamento
 2026,Primeira fase,4,Serra Branca-PB,1,9,4,3,0,1,5,3,meio
 2026,Primeira fase,4,Botafogo-PB,2,8,4,2,2,0,7,2,meio
 2026,Primeira fase,4,Nacional-PB,3,8,4,2,2,0,9,5,meio
@@ -6168,8 +6168,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,4,Atlético-PB,6,6,4,2,0,2,3,4,meio
 2026,Primeira fase,4,Campinense,7,5,4,1,2,1,7,6,meio
 2026,Primeira fase,4,Esporte de Patos,8,2,4,0,2,2,1,4,meio
-2026,Primeira fase,4,Confiança-PB,9,2,4,0,2,2,6,10,meio
-2026,Primeira fase,4,Pombal EC,10,1,4,0,1,3,3,11,meio
+2026,Primeira fase,4,Confiança-PB,9,2,4,0,2,2,6,10,rebaixamento
+2026,Primeira fase,4,Pombal EC,10,1,4,0,1,3,3,11,rebaixamento
 2026,Primeira fase,5,Treze,1,9,5,3,0,2,7,5,meio
 2026,Primeira fase,5,Serra Branca-PB,2,9,5,3,0,2,6,6,meio
 2026,Primeira fase,5,Atlético-PB,3,9,5,3,0,2,4,4,meio
@@ -6178,8 +6178,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,5,Botafogo-PB,6,8,5,2,2,1,8,6,meio
 2026,Primeira fase,5,Sousa,7,7,5,2,1,2,7,5,meio
 2026,Primeira fase,5,Esporte de Patos,8,5,5,1,2,2,2,4,meio
-2026,Primeira fase,5,Pombal EC,9,4,5,1,1,3,6,12,meio
-2026,Primeira fase,5,Confiança-PB,10,2,5,0,2,3,6,11,meio
+2026,Primeira fase,5,Pombal EC,9,4,5,1,1,3,6,12,rebaixamento
+2026,Primeira fase,5,Confiança-PB,10,2,5,0,2,3,6,11,rebaixamento
 2026,Primeira fase,6,Serra Branca-PB,1,12,6,4,0,2,8,6,meio
 2026,Primeira fase,6,Campinense,2,11,6,3,2,1,12,7,meio
 2026,Primeira fase,6,Sousa,3,10,6,3,1,2,9,6,meio
@@ -6188,8 +6188,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,6,Nacional-PB,6,9,6,2,3,1,9,6,meio
 2026,Primeira fase,6,Botafogo-PB,7,9,6,2,3,1,8,6,meio
 2026,Primeira fase,6,Pombal EC,8,7,6,2,1,3,7,12,meio
-2026,Primeira fase,6,Esporte de Patos,9,5,6,1,2,3,2,5,meio
-2026,Primeira fase,6,Confiança-PB,10,2,6,0,2,4,6,13,meio
+2026,Primeira fase,6,Esporte de Patos,9,5,6,1,2,3,2,5,rebaixamento
+2026,Primeira fase,6,Confiança-PB,10,2,6,0,2,4,6,13,rebaixamento
 2026,Primeira fase,7,Campinense,1,14,7,4,2,1,13,7,meio
 2026,Primeira fase,7,Serra Branca-PB,2,12,7,4,0,3,8,7,meio
 2026,Primeira fase,7,Botafogo-PB,3,12,7,3,3,1,10,6,meio
@@ -6198,8 +6198,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,7,Nacional-PB,6,10,7,2,4,1,10,7,meio
 2026,Primeira fase,7,Treze,7,9,7,3,0,4,7,8,meio
 2026,Primeira fase,7,Esporte de Patos,8,8,7,2,2,3,4,6,meio
-2026,Primeira fase,7,Pombal EC,9,8,7,2,2,3,8,13,meio
-2026,Primeira fase,7,Confiança-PB,10,2,7,0,2,5,7,15,meio
+2026,Primeira fase,7,Pombal EC,9,8,7,2,2,3,8,13,rebaixamento
+2026,Primeira fase,7,Confiança-PB,10,2,7,0,2,5,7,15,rebaixamento
 2026,Primeira fase,8,Campinense,1,15,8,4,3,1,14,8,meio
 2026,Primeira fase,8,Botafogo-PB,2,15,8,4,3,1,12,6,meio
 2026,Primeira fase,8,Serra Branca-PB,3,13,8,4,1,3,10,9,meio
@@ -6208,8 +6208,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,8,Nacional-PB,6,11,8,2,5,1,12,9,meio
 2026,Primeira fase,8,Atlético-PB,7,10,8,3,1,4,6,9,meio
 2026,Primeira fase,8,Esporte de Patos,8,8,8,2,2,4,5,9,meio
-2026,Primeira fase,8,Pombal EC,9,8,8,2,2,4,10,16,meio
-2026,Primeira fase,8,Confiança-PB,10,5,8,1,2,5,10,17,meio
+2026,Primeira fase,8,Pombal EC,9,8,8,2,2,4,10,16,rebaixamento
+2026,Primeira fase,8,Confiança-PB,10,5,8,1,2,5,10,17,rebaixamento
 2026,Primeira fase,9,Botafogo-PB,1,16,9,4,4,1,13,7,meio
 2026,Primeira fase,9,Campinense,2,15,9,4,3,2,14,9,meio
 2026,Primeira fase,9,Sousa,3,15,9,4,3,2,13,8,meio
@@ -6218,5 +6218,5 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,9,Treze,6,12,9,4,0,5,11,11,meio
 2026,Primeira fase,9,Esporte de Patos,7,11,9,3,2,4,6,9,meio
 2026,Primeira fase,9,Atlético-PB,8,10,9,3,1,5,6,11,meio
-2026,Primeira fase,9,Confiança-PB,9,8,9,2,2,5,12,17,meio
-2026,Primeira fase,9,Pombal EC,10,8,9,2,2,5,10,18,meio
+2026,Primeira fase,9,Confiança-PB,9,8,9,2,2,5,12,17,rebaixamento
+2026,Primeira fase,9,Pombal EC,10,8,9,2,2,5,10,18,rebaixamento

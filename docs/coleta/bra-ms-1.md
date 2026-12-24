@@ -319,6 +319,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2015
 
 - placar diferente no ogol — 7 de Setembro-MS x Naviraiense (2015-03-11): RSSSF 2-2, ogol 1-1; fica o da RSSSF
+- rebaixados pela regra escrita na página (os últimos da classificação final): CENE, Ubiratan
 
 ### 2016
 
@@ -346,11 +347,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2019
 
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Águia Negra
+- rebaixados pela regra escrita na página (os últimos da classificação final): Novoperário, Operário de Dourados, URSO Mundo Novo, União-MS
 
 ### 2020
 
 - jogos do Futebol Nacional (59): a página do Futebol Nacional tem 45 dos 55 jogos do Futebol Nacional (D-60; atualizada em 15/3/2020, antes da parada pela pandemia)
 - jogo cancelado ou anulado fica de fora (Futebol Nacional): Operário - Aquidauanense (2020-12-06) [Cancelado] [O Operário foi eliminado por utilizar um jogador irregular]
+- rebaixados pela regra escrita na página (os últimos da classificação final): Nova Andradina, Pontaporanense
 
 ### 2021
 
@@ -366,10 +369,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - jogos do Futebol Nacional (54): a página do Futebol Nacional tem 40 dos 54 jogos do Futebol Nacional (D-60; só a 1ª fase, atualizada em 20/3/2023)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Costa Rica EC
+- rebaixados pela regra escrita na página (os últimos da classificação final): Comercial-MS, Operário de Dourados
 
 ### 2024
 
-- sem ocorrências
+- rebaixados pelo nome escrito no texto da página: Novoperário, Náutico-MS
 
 ### 2025
 
@@ -378,6 +382,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2026
 
 - placar diferente no ogol — Operário-MS x Corumbaense (2026-03-18): RSSSF 2-1, ogol 1-0; fica o da RSSSF
+- rebaixados pelo nome escrito no texto da página: Costa Rica EC, Águia Negra
 
 ## Identidade dos clubes
 

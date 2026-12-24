@@ -803,6 +803,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Rio Grande — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
 - 159 datas corrigidas (datas_corrigidas.csv; ex.: Gaúcho x São José-RS  -> 1968-02-04, Futebol Nacional (jogo sem data na página; BRARS1-005))
 - 9 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- "Os dois
+
+últimos são rebaixad" na página, mas São Paulo-RS joga a edição seguinte: não marcado
+- rebaixados pela regra escrita na página (os últimos da classificação final): Riograndense
 
 ### 1969
 
@@ -1211,6 +1215,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em FASE FINAL: Internacional 2-1 Grêmio (1981-11-04)
 - jogo só no ogol, incluído em FASE FINAL: Novo Hamburgo 1-1 Internacional (1981-11-25)
 - jogo só no ogol, incluído em FASE FINAL: Grêmio 1-1 Internacional (1981-11-29)
+- rebaixados pelo nome escrito no texto da página: São Gabriel
 
 ### 1982
 
@@ -1515,6 +1520,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 - vencedor da final pelos jogos (Juventude) diferente do campeão oficial (Grêmio); fica o oficial
 - vice pela Wikipédia: Internacional (Futebol Nacional (Internacional) e Wikipédia (Internacional-RS); o 2º da tabela é o Juventude)
+- "The Last two are relegated" na página, mas Passo Fundo joga a edição seguinte: não marcado
+- rebaixados pela regra escrita na página (os últimos da classificação final): Inter de Santa Maria
 
 ### 1990
 
@@ -2278,6 +2285,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Veranópolis x Santa Cruz-RS (2007-03-25): RSSSF 3-1, ogol 2-1; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 8 jogos (ex.: Novo Hamburgo x Glória, ogol 2007-03-04); fica a do ogol
 - 8 datas corrigidas (datas_corrigidas.csv; ex.: Canoas x Gaúcho 2007-03-04 -> 2007-03-03, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
+- regra de rebaixamento por grupo na página ("os dois últimos de cada grupo são rebaixad"), sem as tabelas dos grupos: não aplicada
 
 ### 2008
 
@@ -2360,7 +2368,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2019
 
-- sem ocorrências
+- rebaixados pela regra escrita na página (os últimos da classificação final): Avenida, Veranópolis
 
 ### 2020
 

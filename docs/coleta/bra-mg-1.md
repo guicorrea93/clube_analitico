@@ -139,7 +139,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 2023 | RSSSF + ogol | 12 | 59 (66) | 145 | 145 | 1 / 6 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 12 | 60 (66) | 168 | 157 | 5 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | RSSSF + ogol | 12 | 54 (60) | 118 | 115 | 6 / 0 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2026 | RSSSF + ogol | 12 | 53 (59) | 126 | 126 | 6 / 2 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2026 | RSSSF + ogol | 12 | 53 (59) | 126 | 126 | 6 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
 
@@ -1418,7 +1418,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 
 ### 2013
 
-- sem ocorrências
+- rebaixados pela regra escrita na página (os últimos da classificação final): América T.O.
 
 ### 2014
 
@@ -1529,8 +1529,6 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 ### 2026
 
 - Troféu Inconfidência (do 5º ao 8º da 1ª fase): torneio à parte, fica fora; o calendário do ogol traz os jogos dele junto com os do campeonato (rsssf_mg1.ANOS_A_PARTE)
-- tabela publicada x jogos — Primeira fase / Grupo C: Atlético-MG tabela [8, 1, 4, 3, 7, 13] jogos [1, 1, 0, 0, 7, 2] — a tabela conta 8 jogos e as fontes trazem 1
-- tabela publicada x jogos — Primeira fase / Grupo C: Atlético-MG tabela [8, 1, 4, 3, 7, 13] jogos [1, 1, 0, 0, 7, 2] — a tabela conta 8 jogos e as fontes trazem 1
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Tombense 0-1 URT (2026-02-20)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Uberlândia 1-1 North Esporte Clube (2026-02-21)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: URT 3-1 Tombense (2026-02-28)

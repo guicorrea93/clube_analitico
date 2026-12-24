@@ -1649,6 +1649,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2014
 
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Ceará
+- rebaixados pela regra escrita na página (os últimos da classificação final): Crato, Ferroviário-CE, Tiradentes-CE
 
 ### 2015
 
@@ -1678,7 +1679,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2019
 
-- sem ocorrências
+- rebaixados pela regra escrita na página (os últimos da classificação final): Guarani de Juazeiro, Iguatu
 
 ### 2020
 
@@ -1721,6 +1722,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Final: Fortaleza 4-0 Caucaia (2022-04-24)
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Crato x Ferroviário (2022-02-19)
 - 1 placares corrigidos (placares_corrigidos.csv, Futebol Nacional e ogol dão 0-5; os cinco autores da página são do Fortaleza (BRACE1-005))
+- "Os dois últimos colocados da primeira fase são reb" na página, mas Atlético Cearense joga a edição seguinte: não marcado
+- rebaixados pela regra escrita na página (os últimos da classificação final): Crato
 
 ### 2023
 

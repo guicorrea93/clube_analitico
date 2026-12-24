@@ -848,6 +848,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - mando invertido no ogol — RSSSF Princesa 0-1 Nacional-AM, ogol Nacional-AM 1-0 Princesa (2015-06-13); fica a RSSSF
 - mando invertido no ogol — RSSSF Nacional-AM 2-1 Princesa, ogol Princesa 1-2 Nacional-AM (2015-06-20); fica a RSSSF
+- "as duas últimas são rebaixad" na página, mas Rio Negro-AM joga a edição seguinte: não marcado
+- rebaixados pela regra escrita na página (os últimos da classificação final): Operário-AM
 
 ### 2016
 
@@ -865,6 +867,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2019
 
 - 6 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
+- rebaixados pela regra escrita na página (os últimos da classificação final): Rio Negro-AM, Sul América
 
 ### 2020
 
@@ -989,6 +992,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2026
 
 - 11 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
+- rebaixados pelo nome escrito no texto da página: São Raimundo
 
 ## Identidade dos clubes
 

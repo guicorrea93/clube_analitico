@@ -298,7 +298,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 17 no total; quem mais teve: Oeiras AC (3), Caiçara (2), Picos (2), Corisabbá (2), Flamengo-PI (2), Rio Negro-PI (1), Auto Esporte-PI (1), 4 de Julho (1).
+**Rebaixamentos:** 26 no total; quem mais teve: Corisabbá (4), Caiçara (3), Oeiras AC (3), Picos (3), Comercial-PI (2), Flamengo-PI (2), Piauí (2), Rio Negro-PI (1).
 
 **Punições em pontos:**
 

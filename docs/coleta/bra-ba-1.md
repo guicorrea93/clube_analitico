@@ -1722,6 +1722,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Torneio de rebaixamento: Catuense 1-0 Camaçariense (2006-05-21)
 - jogo só no ogol, incluído em Final: Colo Colo-BA 4-3 Vitória (2006-05-25)
 - jogo só no ogol, incluído em Final: Vitória 2-4 Colo Colo-BA (2006-05-28)
+- rebaixados pelo nome escrito no texto da página: Camaçariense
 
 ### 2007
 
@@ -1816,14 +1817,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Primeira fase / -: Vitória tabela [9, 7, 1, 1, 19, 9] jogos [9, 7, 1, 1, 19, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Bahia tabela [9, 6, 2, 1, 21, 6] jogos [9, 6, 2, 1, 18, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- rebaixados pela regra escrita na página (os últimos da classificação final): Atlântico-BA
 
 ### 2019
 
-- sem ocorrências
+- rebaixados pela regra escrita na página (os últimos da classificação final): Jequié
 
 ### 2020
 
-- sem ocorrências
+- rebaixados pela regra escrita na página (os últimos da classificação final): Jacobina
 
 ### 2021
 
@@ -1882,6 +1884,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Semifinal: Jacuipense 1-0 Barcelona de Ilhéus (2022-03-31)
 - jogo só no ogol, incluído em Final: Atlético-BA 1-1 Jacuipense (2022-04-03)
 - jogo só no ogol, incluído em Final: Jacuipense 0-2 Atlético-BA (2022-04-10)
+- rebaixados pela regra escrita na página (os últimos da classificação final): UNIRB
 
 ### 2023
 
@@ -1889,7 +1892,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2024
 
-- sem ocorrências
+- rebaixados pela regra escrita na página (os últimos da classificação final): Bahia de Feira, Itabuna-BA
 
 ### 2025
 

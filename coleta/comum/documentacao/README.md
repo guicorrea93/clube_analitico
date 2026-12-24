@@ -12,7 +12,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Paulista | 135 (1902–2026) | 21849 | 6430 | 0 | 112 | 222 / 120 | sim (135 edições, 21849 jogos) | 4 | [bra-sp-1](bra-sp-1.md) |
 | Campeonato Paulista Série A2 | 80 (1947–2026) | 9214 | 4563 | 0 | 184 | 135 / 30 | sim (80 edições, 9214 jogos) | 5 | [bra-sp-2](bra-sp-2.md) |
 | Campeonato Carioca | 129 (1906–2026) | 14087 | 3399 | 0 | 84 | 233 / 113 | sim (129 edições, 14074 jogos) | 3 | [bra-rj-1](bra-rj-1.md) |
-| Campeonato Mineiro | 113 (1915–2026) | 11518 | 24324 | 0 | 96 | 285 / 196 | sim (113 edições, 11518 jogos) | 4 | [bra-mg-1](bra-mg-1.md) |
+| Campeonato Mineiro | 113 (1915–2026) | 11518 | 24324 | 0 | 96 | 285 / 194 | sim (113 edições, 11518 jogos) | 4 | [bra-mg-1](bra-mg-1.md) |
 | Campeonato Gaúcho | 107 (1918–2026) | 12887 | 4187 | 0 | 119 | 199 / 127 | sim (107 edições, 12869 jogos) | 5 | [bra-rs-1](bra-rs-1.md) |
 | Campeonato Paranaense | 113 (1915–2026) | 14560 | 2494 | 0 | 144 | 212 / 199 | sim (113 edições, 14505 jogos) | 7 | [bra-pr-1](bra-pr-1.md) |
 | Campeonato Cearense | 112 (1915–2026) | 8605 | 2888 | 0 | 57 | 185 / 91 | sim (112 edições, 8596 jogos) | 6 | [bra-ce-1](bra-ce-1.md) |

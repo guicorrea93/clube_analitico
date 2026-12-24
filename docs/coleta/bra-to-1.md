@@ -145,6 +145,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 ### 2009
 
 - jogos do Futebol Nacional (102): a RSSSF para no fim da 1ª fase (81 placares, 18 deles os 0-3 dados contra o Ipiranga, sem a 2ª fase, as semifinais e a final); o Futebol Nacional tem 84 jogos e 18 W.O. (D-60)
+- rebaixados pela regra escrita na página (os últimos da classificação final): Ipiranga-TO, Juventude-TO, Kaburé, Tocantins-TO
 
 ### 2010
 
@@ -174,7 +175,8 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 2016
 
-- sem ocorrências
+- "as duas últimas são rebaixad" na página, mas Tocantinópolis joga a edição seguinte: não marcado
+- rebaixados pela regra escrita na página (os últimos da classificação final): Palmas
 
 ### 2017
 
@@ -191,6 +193,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - tabela publicada x jogos — Primeira fase / -: Paraíso tabela [12, 1, 2, 9, 4, 22] jogos [12, 1, 2, 9, 4, 7] — placar diverge entre RSSSF e ogol em Paraíso x Gurupi (0-0 x None-None) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 5 jogos (ex.: Interporto x Paraíso, ogol 2018-05-02); fica a do ogol
 - 5 datas corrigidas (datas_corrigidas.csv; ex.: Interporto x Paraíso 2018-05-02 -> 2018-05-09, página da RSSSF e Futebol Nacional (W.O., 09/05/2018); o ogol dá 02/05, o dia do Tocantinópolis 1-1 Interporto)
+- rebaixados pela regra escrita na página (os últimos da classificação final): Paraíso
 
 ### 2019
 
@@ -198,7 +201,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 2020
 
-- sem ocorrências
+- rebaixados pela regra escrita na página (os últimos da classificação final): Atlético Cerrado, Sparta-TO
 
 ### 2021
 
@@ -239,6 +242,10 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 ### 2024
 
 - jogos do Futebol Nacional (34): a RSSSF só tem a tabela da 1ª fase, sem placares (página atualizada em 14/01/2024, antes do campeonato); o Futebol Nacional tem 34 jogos (D-60)
+- "bottom 2 are relegated" na página, mas Bela Vista-TO joga a edição seguinte: não marcado
+- "bottom 2 are relegated" na página, mas Batalhão joga a edição seguinte: não marcado
+- "os 2 últimos são rebaixad" na página, mas Bela Vista-TO joga a edição seguinte: não marcado
+- "os 2 últimos são rebaixad" na página, mas Batalhão joga a edição seguinte: não marcado
 
 ### 2025
 
@@ -250,7 +257,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 2026
 
-- sem ocorrências
+- rebaixados pelo nome escrito no texto da página: Guaraí, Palmas
 
 ## Identidade dos clubes
 

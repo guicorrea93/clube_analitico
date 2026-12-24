@@ -1464,6 +1464,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando invertido no ogol — RSSSF Águia 1-2 São Raimundo-PA, ogol São Raimundo-PA 2-1 Águia (2008-06-01); fica a RSSSF
 - mando invertido no ogol — RSSSF Pedreira-PA 0-3 São Raimundo-PA, ogol São Raimundo-PA 3-0 Pedreira-PA (2008-06-07); fica a RSSSF
 - mando invertido no ogol — RSSSF Paysandu 2-3 Remo, ogol Remo 3-2 Paysandu (2008-06-22); fica a RSSSF
+- "bottom 2 are relegated" na página, mas Bragantino-PA joga a edição seguinte: não marcado
 
 ### 2009
 
@@ -1619,18 +1620,19 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em FIRST STAGE:: Remo 3-0 Castanhal (2021-05-16)
 - jogo só no ogol, incluído em Final: Tuna Luso 4-2 Paysandu (2021-05-16)
 - jogo só no ogol, incluído em Final: Paysandu 4-1 Tuna Luso (2021-05-23)
+- rebaixados pela regra escrita na página (os últimos da classificação final): Carajás, Gavião Kyikatejê
 
 ### 2022
 
-- sem ocorrências
+- rebaixados pelo nome escrito no texto da página: Amazônia Independente, Paragominas
 
 ### 2023
 
-- sem ocorrências
+- rebaixados pelo nome escrito no texto da página: Independente Tucuruí, Itupiranga
 
 ### 2024
 
-- sem ocorrências
+- rebaixados pelo nome escrito no texto da página: Canaã FC, Tapajós
 
 ### 2025
 
@@ -1691,10 +1693,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Final: Paysandu 2-3 Remo (2025-05-08)
 - jogo só no ogol, incluído em Final: Remo 0-1 Paysandu (2025-05-11)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Remo
+- rebaixados pela regra escrita na página (os últimos da classificação final): Caeté, Independente Tucuruí
 
 ### 2026
 
 - 6 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
+- rebaixados pelo nome escrito no texto da página: Bragantino-PA, São Francisco-PA
 
 ## Identidade dos clubes
 

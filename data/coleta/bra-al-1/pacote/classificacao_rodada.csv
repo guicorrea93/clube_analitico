@@ -2113,7 +2113,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,1,Murici,5,1,1,0,1,0,0,0,meio
 2019,Primeira fase,1,CEO,6,0,1,0,0,1,1,2,meio
 2019,Primeira fase,1,CSA,7,0,1,0,0,1,0,1,meio
-2019,Primeira fase,1,Coruripe,8,0,1,0,0,1,0,1,meio
+2019,Primeira fase,1,Coruripe,8,0,1,0,0,1,0,1,rebaixamento
 2019,Primeira fase,2,CRB,1,6,2,2,0,0,3,0,meio
 2019,Primeira fase,2,CSA,2,3,2,1,0,1,3,1,meio
 2019,Primeira fase,2,Coruripe,3,3,2,1,0,1,3,2,meio
@@ -2121,7 +2121,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,2,Jaciobá,5,3,2,1,0,1,2,4,meio
 2019,Primeira fase,2,ASA,6,2,2,0,2,0,2,2,meio
 2019,Primeira fase,2,CEO,7,1,2,0,1,1,3,4,meio
-2019,Primeira fase,2,Murici,8,1,2,0,1,1,0,2,meio
+2019,Primeira fase,2,Murici,8,1,2,0,1,1,0,2,rebaixamento
 2019,Primeira fase,3,CRB,1,9,3,3,0,0,5,1,meio
 2019,Primeira fase,3,CSA,2,6,3,2,0,1,5,2,meio
 2019,Primeira fase,3,Coruripe,3,6,3,2,0,1,6,4,meio
@@ -2129,7 +2129,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,3,Dimensão Saúde,5,3,3,1,0,2,3,5,meio
 2019,Primeira fase,3,Jaciobá,6,3,3,1,0,2,3,6,meio
 2019,Primeira fase,3,ASA,7,2,3,0,2,1,4,5,meio
-2019,Primeira fase,3,Murici,8,1,3,0,1,2,1,4,meio
+2019,Primeira fase,3,Murici,8,1,3,0,1,2,1,4,rebaixamento
 2019,Primeira fase,4,CRB,1,10,4,3,1,0,5,1,meio
 2019,Primeira fase,4,Coruripe,2,9,4,3,0,1,8,5,meio
 2019,Primeira fase,4,CSA,3,7,4,2,1,1,5,2,meio
@@ -2137,7 +2137,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,4,Dimensão Saúde,5,4,4,1,1,2,5,7,meio
 2019,Primeira fase,4,Jaciobá,6,3,4,1,0,3,4,8,meio
 2019,Primeira fase,4,ASA,7,3,4,0,3,1,6,7,meio
-2019,Primeira fase,4,Murici,8,1,4,0,1,3,2,7,meio
+2019,Primeira fase,4,Murici,8,1,4,0,1,3,2,7,rebaixamento
 2019,Primeira fase,5,CSA,1,10,5,3,1,1,6,2,meio
 2019,Primeira fase,5,CRB,2,10,5,3,1,1,5,2,meio
 2019,Primeira fase,5,Coruripe,3,9,5,3,0,2,8,7,meio
@@ -2145,7 +2145,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,5,Jaciobá,5,6,5,2,0,3,7,8,meio
 2019,Primeira fase,5,ASA,6,6,5,1,3,1,7,7,meio
 2019,Primeira fase,5,Murici,7,4,5,1,1,3,4,7,meio
-2019,Primeira fase,5,Dimensão Saúde,8,4,5,1,1,3,5,10,meio
+2019,Primeira fase,5,Dimensão Saúde,8,4,5,1,1,3,5,10,rebaixamento
 2019,Primeira fase,6,CSA,1,13,6,4,1,1,9,3,meio
 2019,Primeira fase,6,CRB,2,13,6,4,1,1,8,2,meio
 2019,Primeira fase,6,Coruripe,3,10,6,3,1,2,10,9,meio
@@ -2153,7 +2153,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,6,CEO,5,8,6,2,2,2,10,9,meio
 2019,Primeira fase,6,ASA,6,6,6,1,3,2,8,10,meio
 2019,Primeira fase,6,Murici,7,4,6,1,1,4,5,11,meio
-2019,Primeira fase,6,Dimensão Saúde,8,4,6,1,1,4,5,13,meio
+2019,Primeira fase,6,Dimensão Saúde,8,4,6,1,1,4,5,13,rebaixamento
 2019,Primeira fase,7,CRB,1,16,7,5,1,1,11,2,meio
 2019,Primeira fase,7,CSA,2,14,7,4,2,1,10,4,meio
 2019,Primeira fase,7,Coruripe,3,11,7,3,2,2,11,10,meio
@@ -2161,7 +2161,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,7,CEO,5,8,7,2,2,3,10,12,meio
 2019,Primeira fase,7,Murici,6,7,7,2,1,4,6,11,meio
 2019,Primeira fase,7,ASA,7,7,7,1,4,2,9,11,meio
-2019,Primeira fase,7,Dimensão Saúde,8,4,7,1,1,5,5,14,meio
+2019,Primeira fase,7,Dimensão Saúde,8,4,7,1,1,5,5,14,rebaixamento
 2020,Primeira fase,1,CSA,1,3,1,1,0,0,1,0,meio
 2020,Primeira fase,1,Murici,2,3,1,1,0,0,1,0,meio
 2020,Primeira fase,1,CSE,3,1,1,0,1,0,1,1,meio
@@ -2337,7 +2337,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,1,Murici Sport,5,1,1,0,1,0,0,0,meio
 2026,Primeira fase,1,CSE,6,0,1,0,0,1,0,1,meio
 2026,Primeira fase,1,Cruzeiro-AL,7,0,1,0,0,1,0,1,meio
-2026,Primeira fase,1,Coruripe,8,0,1,0,0,1,0,3,meio
+2026,Primeira fase,1,Coruripe,8,0,1,0,0,1,0,3,rebaixamento
 2026,Primeira fase,2,CSA,1,6,2,2,0,0,5,0,meio
 2026,Primeira fase,2,CRB,2,6,2,2,0,0,4,2,meio
 2026,Primeira fase,2,ASA,3,4,2,1,1,0,4,2,meio
@@ -2345,7 +2345,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,2,Murici Sport,5,1,2,0,1,1,2,3,meio
 2026,Primeira fase,2,CSE,6,1,2,0,1,1,1,2,meio
 2026,Primeira fase,2,Coruripe,7,1,2,0,1,1,1,4,meio
-2026,Primeira fase,2,Cruzeiro-AL,8,0,2,0,0,2,2,5,meio
+2026,Primeira fase,2,Cruzeiro-AL,8,0,2,0,0,2,2,5,rebaixamento
 2026,Primeira fase,3,CRB,1,9,3,3,0,0,5,2,meio
 2026,Primeira fase,3,CSA,2,7,3,2,1,0,5,0,meio
 2026,Primeira fase,3,ASA,3,5,3,1,2,0,4,2,meio
@@ -2353,7 +2353,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,3,Cruzeiro-AL,5,3,3,1,0,2,4,6,meio
 2026,Primeira fase,3,Penedense,6,3,3,1,0,2,1,3,meio
 2026,Primeira fase,3,CSE,7,1,3,0,1,2,2,4,meio
-2026,Primeira fase,3,Coruripe,8,1,3,0,1,2,1,5,meio
+2026,Primeira fase,3,Coruripe,8,1,3,0,1,2,1,5,rebaixamento
 2026,Primeira fase,4,CRB,1,12,4,4,0,0,6,2,meio
 2026,Primeira fase,4,CSA,2,10,4,3,1,0,6,0,meio
 2026,Primeira fase,4,ASA,3,8,4,2,2,0,6,2,meio
@@ -2361,7 +2361,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,4,Murici Sport,5,4,4,1,1,2,3,4,meio
 2026,Primeira fase,4,Cruzeiro-AL,6,3,4,1,0,3,4,7,meio
 2026,Primeira fase,4,Penedense,7,3,4,1,0,3,1,5,meio
-2026,Primeira fase,4,Coruripe,8,1,4,0,1,3,1,7,meio
+2026,Primeira fase,4,Coruripe,8,1,4,0,1,3,1,7,rebaixamento
 2026,Primeira fase,5,CRB,1,13,5,4,1,0,7,3,meio
 2026,Primeira fase,5,CSA,2,11,5,3,2,0,7,1,meio
 2026,Primeira fase,5,ASA,3,11,5,3,2,0,8,3,meio
@@ -2369,7 +2369,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,5,CSE,5,4,5,1,1,3,5,6,meio
 2026,Primeira fase,5,Penedense,6,4,5,1,1,3,2,6,meio
 2026,Primeira fase,5,Cruzeiro-AL,7,3,5,1,0,4,4,9,meio
-2026,Primeira fase,5,Coruripe,8,2,5,0,2,3,2,8,meio
+2026,Primeira fase,5,Coruripe,8,2,5,0,2,3,2,8,rebaixamento
 2026,Primeira fase,6,ASA,1,14,6,4,2,0,11,3,meio
 2026,Primeira fase,6,CSA,2,14,6,4,2,0,8,1,meio
 2026,Primeira fase,6,CRB,3,13,6,4,1,1,7,6,meio
@@ -2377,7 +2377,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,6,Cruzeiro-AL,5,6,6,2,0,4,6,10,meio
 2026,Primeira fase,6,Penedense,6,5,6,1,2,3,2,6,meio
 2026,Primeira fase,6,CSE,7,4,6,1,1,4,5,7,meio
-2026,Primeira fase,6,Coruripe,8,2,6,0,2,4,3,10,meio
+2026,Primeira fase,6,Coruripe,8,2,6,0,2,4,3,10,rebaixamento
 2026,Primeira fase,7,ASA,1,17,7,5,2,0,13,3,meio
 2026,Primeira fase,7,CSA,2,17,7,5,2,0,10,1,meio
 2026,Primeira fase,7,CRB,3,13,7,4,1,2,8,8,meio
@@ -2385,4 +2385,4 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,7,Cruzeiro-AL,5,6,7,2,0,5,6,12,meio
 2026,Primeira fase,7,Coruripe,6,5,7,1,2,4,5,11,meio
 2026,Primeira fase,7,Penedense,7,5,7,1,2,4,2,8,meio
-2026,Primeira fase,7,CSE,8,4,7,1,1,5,6,10,meio
+2026,Primeira fase,7,CSE,8,4,7,1,1,5,6,10,rebaixamento

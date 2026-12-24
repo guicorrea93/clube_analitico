@@ -514,6 +514,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / Grupo Sul: Santo Antônio-ES tabela [7, 0, 3, 4, 1, 7] jogos [7, 0, 3, 4, 1, 9] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / Grupo Norte: Desportiva-ES tabela [8, 3, 2, 3, 5, 4] jogos [8, 3, 2, 3, 8, 5] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / Grupo Norte: Colatina tabela [8, 1, 4, 3, 4, 7] jogos [8, 1, 4, 3, 5, 10] — há jogo do clube sem conferência no ogol
+- rebaixados pelo nome escrito no texto da página: São Mateus
 
 ### 1989
 
@@ -576,6 +577,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Linhares EC tabela [3, 1, 2, 0, 6, 3] jogos [23, 12, 8, 3, 44, 15] — a tabela conta 3 jogos e as fontes trazem 23
 - tabela publicada x jogos — Fase final / -: Alfredo Chaves tabela [3, 0, 2, 1, 3, 5] jogos [23, 11, 5, 7, 35, 31] — a tabela conta 3 jogos e as fontes trazem 23
 - tabela publicada x jogos — Fase final / -: Rio Pardo-ES tabela [3, 0, 1, 2, 2, 6] jogos [22, 10, 3, 9, 23, 28] — a tabela conta 3 jogos e as fontes trazem 22
+- rebaixamento cancelado (página da RSSSF): ninguém cai (as marcas "Relegated" de Mimosense, Vitória-ES saem)
 
 ### 1997
 
@@ -669,6 +671,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2008
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 3 jogos (ex.: Serra x Linhares FC, ogol 2008-03-01); fica a do ogol
+- rebaixados pela regra escrita na página (os últimos da classificação final): CTE Colatina
 
 ### 2009
 
@@ -726,6 +729,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando invertido no ogol — RSSSF Desportiva-ES 1-1 Vitória-ES, ogol Vitória-ES 1-1 Desportiva-ES (2018-03-10); fica a RSSSF
 - placar corrigido pelo ogol — São Mateus x Serra (2018-02-03): RSSSF 0-0, ogol 0-2; fica o do ogol, que fecha com a tabela publicada
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Serra
+- rebaixados pela regra escrita na página (os últimos da classificação final): Doze, São Mateus
 
 ### 2019
 
@@ -762,11 +766,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em FIRST STAGE:: Rio Branco de Venda Nova 1-1 Vitória-ES (2025-01-29)
 - jogo só no ogol, incluído em FIRST STAGE:: Rio Branco de Venda Nova 1-0 Capixaba (2025-02-05)
 - jogo só no ogol, incluído em Quartas de Final (jogos de volta): Rio Branco-ES 2-1 Capixaba (2025-03-07)
+- rebaixados pela regra escrita na página (os últimos da classificação final): Jaguaré, Nova Venécia FC
 
 ### 2026
 
 - jogo só no ogol, incluído em Semifinal: Vilavelhense 1-2 Serra (2026-03-07)
 - jogo só no ogol, incluído em Semifinal: Porto Vitória 0-4 Vitória-ES (2026-03-08)
+- rebaixados pela regra escrita na página (os últimos da classificação final): Capixaba, Rio Branco de Venda Nova
 
 ## Identidade dos clubes
 

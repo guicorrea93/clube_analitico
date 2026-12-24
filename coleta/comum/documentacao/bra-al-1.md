@@ -226,7 +226,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 28 no total; quem mais teve: CSE (3), Penedense (3), Zumbi (2), Sporting FC (2), União-AL (2), Coruripe (2), CEO (2), Jaciobá (2).
+**Rebaixamentos:** 33 no total; quem mais teve: CSE (5), Penedense (3), Zumbi (2), Sporting FC (2), Bom Jesus-AL (2), Santa Rita (2), União-AL (2), Coruripe (2).
 
 **Punições em pontos:**
 

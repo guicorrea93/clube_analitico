@@ -127,6 +127,10 @@ for _arq, _lista in {
     "mg2005.htm": [(r"^URT(\s+0-4\s+)URT[ \t]*$", r"URT\1Ipatinga",
                     "semifinal: a página escreve \"URT 0-4 URT\"; o adversário era o Ipatinga (ogol; volta Ipatinga 2-2 URT)")],
     "mg2021.htm": [(r"^\[Feb 29\]", "[Feb 27]", "1ª rodada: \"Feb 29\" não existe em 2021; o ogol dá 27/02/2021 para os três jogos")],
+    "mg2026.htm": [(r"^(3\.Itabirito\s+8\s+2\s+)2(\s+5\s+10-17\s+7)", r"\g<1>1\2",
+                    "grupo C: a linha do Itabirito traz 2 empates (2 + 2 + 5 = 9 jogos em 8); com 7 pontos é 1 empate. "
+                    "Sem ela a tabela partia e o Athletic virava o Atlético, marcado como rebaixado (revisão de 23/12, "
+                    "item 2)")],
 }.items():
     rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)
 

@@ -727,8 +727,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2022,Primeira fase,1,CEOV Operário,6,0,1,0,0,1,0,1,meio
 2022,Primeira fase,1,Sorriso FC,7,0,1,0,0,1,0,1,meio
 2022,Primeira fase,1,União-MT,8,0,1,0,0,1,0,1,meio
-2022,Primeira fase,1,Sport Sinop,9,0,1,0,0,1,0,2,meio
-2022,Primeira fase,1,Ação,10,0,1,0,0,1,0,3,meio
+2022,Primeira fase,1,Sport Sinop,9,0,1,0,0,1,0,2,rebaixamento
+2022,Primeira fase,1,Ação,10,0,1,0,0,1,0,3,rebaixamento
 2022,Primeira fase,2,Cuiabá,1,6,2,2,0,0,5,1,meio
 2022,Primeira fase,2,Dom Bosco-MT,2,6,2,2,0,0,3,1,meio
 2022,Primeira fase,2,Academia-MT,3,6,2,2,0,0,2,0,meio
@@ -737,8 +737,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2022,Primeira fase,2,Sport Sinop,6,3,2,1,0,1,2,2,meio
 2022,Primeira fase,2,CEOV Operário,7,0,2,0,0,2,1,3,meio
 2022,Primeira fase,2,União-MT,8,0,2,0,0,2,1,3,meio
-2022,Primeira fase,2,Sorriso FC,9,0,2,0,0,2,0,3,meio
-2022,Primeira fase,2,Ação,10,0,2,0,0,2,0,4,meio
+2022,Primeira fase,2,Sorriso FC,9,0,2,0,0,2,0,3,rebaixamento
+2022,Primeira fase,2,Ação,10,0,2,0,0,2,0,4,rebaixamento
 2022,Primeira fase,3,Dom Bosco-MT,1,9,3,3,0,0,5,2,meio
 2022,Primeira fase,3,Academia-MT,2,9,3,3,0,0,4,1,meio
 2022,Primeira fase,3,Nova Mutum,3,7,3,2,1,0,2,0,meio
@@ -747,8 +747,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2022,Primeira fase,3,Sport Sinop,6,4,3,1,1,1,2,2,meio
 2022,Primeira fase,3,CEOV Operário,7,3,3,1,0,2,3,3,meio
 2022,Primeira fase,3,União-MT,8,0,3,0,0,3,2,5,meio
-2022,Primeira fase,3,Ação,9,0,3,0,0,3,1,6,meio
-2022,Primeira fase,3,Sorriso FC,10,0,3,0,0,3,0,5,meio
+2022,Primeira fase,3,Ação,9,0,3,0,0,3,1,6,rebaixamento
+2022,Primeira fase,3,Sorriso FC,10,0,3,0,0,3,0,5,rebaixamento
 2022,Primeira fase,4,Dom Bosco-MT,1,10,4,3,1,0,6,3,meio
 2022,Primeira fase,4,Cuiabá,2,9,4,3,0,1,9,5,meio
 2022,Primeira fase,4,Academia-MT,3,9,4,3,0,1,4,2,meio
@@ -757,8 +757,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2022,Primeira fase,4,Sport Sinop,6,7,4,2,1,1,3,2,meio
 2022,Primeira fase,4,CEOV Operário,7,3,4,1,0,3,4,5,meio
 2022,Primeira fase,4,União-MT,8,3,4,1,0,3,4,6,meio
-2022,Primeira fase,4,Ação,9,1,4,0,1,3,2,7,meio
-2022,Primeira fase,4,Sorriso FC,10,1,4,0,1,3,1,6,meio
+2022,Primeira fase,4,Ação,9,1,4,0,1,3,2,7,rebaixamento
+2022,Primeira fase,4,Sorriso FC,10,1,4,0,1,3,1,6,rebaixamento
 2022,Primeira fase,5,Cuiabá,1,12,5,4,0,1,10,5,meio
 2022,Primeira fase,5,Academia-MT,2,12,5,4,0,1,5,2,meio
 2022,Primeira fase,5,Luverdense,3,10,5,3,1,1,6,3,meio
@@ -767,8 +767,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2022,Primeira fase,5,Nova Mutum,6,8,5,2,2,1,6,5,meio
 2022,Primeira fase,5,CEOV Operário,7,3,5,1,0,4,4,6,meio
 2022,Primeira fase,5,União-MT,8,3,5,1,0,4,5,8,meio
-2022,Primeira fase,5,Ação,9,2,5,0,2,3,4,9,meio
-2022,Primeira fase,5,Sorriso FC,10,1,5,0,1,4,1,7,meio
+2022,Primeira fase,5,Ação,9,2,5,0,2,3,4,9,rebaixamento
+2022,Primeira fase,5,Sorriso FC,10,1,5,0,1,4,1,7,rebaixamento
 2022,Primeira fase,6,Cuiabá,1,15,6,5,0,1,14,5,meio
 2022,Primeira fase,6,Sport Sinop,2,13,6,4,1,1,6,3,meio
 2022,Primeira fase,6,Academia-MT,3,12,6,4,0,2,5,6,meio
@@ -777,8 +777,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2022,Primeira fase,6,Nova Mutum,6,9,6,2,3,1,7,6,meio
 2022,Primeira fase,6,União-MT,7,6,6,2,0,4,7,9,meio
 2022,Primeira fase,6,CEOV Operário,8,4,6,1,1,4,4,6,meio
-2022,Primeira fase,6,Ação,9,2,6,0,2,4,4,10,meio
-2022,Primeira fase,6,Sorriso FC,10,1,6,0,1,5,2,9,meio
+2022,Primeira fase,6,Ação,9,2,6,0,2,4,4,10,rebaixamento
+2022,Primeira fase,6,Sorriso FC,10,1,6,0,1,5,2,9,rebaixamento
 2022,Primeira fase,7,Cuiabá,1,18,7,6,0,1,18,5,meio
 2022,Primeira fase,7,Sport Sinop,2,16,7,5,1,1,9,5,meio
 2022,Primeira fase,7,Luverdense,3,14,7,4,2,1,9,3,meio
@@ -787,8 +787,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2022,Primeira fase,7,União-MT,6,9,7,3,0,4,8,9,meio
 2022,Primeira fase,7,Nova Mutum,7,9,7,2,3,2,7,7,meio
 2022,Primeira fase,7,CEOV Operário,8,4,7,1,1,5,6,9,meio
-2022,Primeira fase,7,Sorriso FC,9,4,7,1,1,5,5,11,meio
-2022,Primeira fase,7,Ação,10,2,7,0,2,5,6,13,meio
+2022,Primeira fase,7,Sorriso FC,9,4,7,1,1,5,5,11,rebaixamento
+2022,Primeira fase,7,Ação,10,2,7,0,2,5,6,13,rebaixamento
 2022,Primeira fase,8,Cuiabá,1,19,8,6,1,1,19,6,meio
 2022,Primeira fase,8,Luverdense,2,17,8,5,2,1,12,3,meio
 2022,Primeira fase,8,Sport Sinop,3,17,8,5,2,1,10,6,meio
@@ -797,8 +797,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2022,Primeira fase,8,Dom Bosco-MT,6,12,8,3,3,2,7,9,meio
 2022,Primeira fase,8,Nova Mutum,7,9,8,2,3,3,8,9,meio
 2022,Primeira fase,8,CEOV Operário,8,7,8,2,1,5,8,10,meio
-2022,Primeira fase,8,Sorriso FC,9,4,8,1,1,6,5,14,meio
-2022,Primeira fase,8,Ação,10,2,8,0,2,6,7,15,meio
+2022,Primeira fase,8,Sorriso FC,9,4,8,1,1,6,5,14,rebaixamento
+2022,Primeira fase,8,Ação,10,2,8,0,2,6,7,15,rebaixamento
 2022,Primeira fase,9,Cuiabá,1,22,9,7,1,1,23,6,meio
 2022,Primeira fase,9,Luverdense,2,20,9,6,2,1,13,3,meio
 2022,Primeira fase,9,Sport Sinop,3,18,9,5,3,1,12,8,meio
@@ -807,8 +807,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2022,Primeira fase,9,União-MT,6,12,9,4,0,5,10,11,meio
 2022,Primeira fase,9,Nova Mutum,7,12,9,3,3,3,10,9,meio
 2022,Primeira fase,9,CEOV Operário,8,10,9,3,1,5,11,12,meio
-2022,Primeira fase,9,Sorriso FC,9,4,9,1,1,7,5,18,meio
-2022,Primeira fase,9,Ação,10,2,9,0,2,7,9,18,meio
+2022,Primeira fase,9,Sorriso FC,9,4,9,1,1,7,5,18,rebaixamento
+2022,Primeira fase,9,Ação,10,2,9,0,2,7,9,18,rebaixamento
 2023,Primeira fase,1,Cuiabá,1,3,1,1,0,0,4,1,meio
 2023,Primeira fase,1,CEOV Operário,2,3,1,1,0,0,2,0,meio
 2023,Primeira fase,1,Nova Mutum,3,3,1,1,0,0,1,0,meio
@@ -907,8 +907,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,1,Chapada,6,1,1,0,1,0,0,0,meio
 2026,Primeira fase,1,Primavera AC,7,1,1,0,1,0,0,0,meio
 2026,Primeira fase,1,Cuiabá,8,0,1,0,0,1,0,1,meio
-2026,Primeira fase,1,Mixto,9,0,1,0,0,1,0,1,meio
-2026,Primeira fase,1,Operário-MT,10,0,1,0,0,1,0,2,meio
+2026,Primeira fase,1,Mixto,9,0,1,0,0,1,0,1,rebaixamento
+2026,Primeira fase,1,Operário-MT,10,0,1,0,0,1,0,2,rebaixamento
 2026,Primeira fase,2,União-MT,1,6,2,2,0,0,4,0,meio
 2026,Primeira fase,2,Luverdense,2,6,2,2,0,0,3,0,meio
 2026,Primeira fase,2,CEOV Operário,3,3,2,1,0,1,2,1,meio
@@ -917,8 +917,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,2,Sport Sinop,6,2,2,0,2,0,1,1,meio
 2026,Primeira fase,2,Primavera AC,7,2,2,0,2,0,0,0,meio
 2026,Primeira fase,2,Chapada,8,1,2,0,1,1,0,2,meio
-2026,Primeira fase,2,Nova Mutum,9,1,2,0,1,1,1,4,meio
-2026,Primeira fase,2,Operário-MT,10,0,2,0,0,2,0,4,meio
+2026,Primeira fase,2,Nova Mutum,9,1,2,0,1,1,1,4,rebaixamento
+2026,Primeira fase,2,Operário-MT,10,0,2,0,0,2,0,4,rebaixamento
 2026,Primeira fase,3,União-MT,1,7,3,2,1,0,4,0,meio
 2026,Primeira fase,3,Luverdense,2,7,3,2,1,0,3,0,meio
 2026,Primeira fase,3,CEOV Operário,3,6,3,2,0,1,3,1,meio
@@ -927,8 +927,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,3,Cuiabá,6,4,3,1,1,1,1,1,meio
 2026,Primeira fase,3,Primavera AC,7,3,3,0,3,0,0,0,meio
 2026,Primeira fase,3,Sport Sinop,8,2,3,0,2,1,1,2,meio
-2026,Primeira fase,3,Nova Mutum,9,2,3,0,2,1,1,4,meio
-2026,Primeira fase,3,Operário-MT,10,0,3,0,0,3,1,7,meio
+2026,Primeira fase,3,Nova Mutum,9,2,3,0,2,1,1,4,rebaixamento
+2026,Primeira fase,3,Operário-MT,10,0,3,0,0,3,1,7,rebaixamento
 2026,Primeira fase,4,União-MT,1,8,4,2,2,0,4,0,meio
 2026,Primeira fase,4,Mixto,2,7,4,2,1,1,4,1,meio
 2026,Primeira fase,4,Chapada,3,7,4,2,1,1,5,3,meio
@@ -937,8 +937,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,4,Sport Sinop,6,5,4,1,2,1,2,2,meio
 2026,Primeira fase,4,Cuiabá,7,4,4,1,1,2,1,2,meio
 2026,Primeira fase,4,Primavera AC,8,4,4,0,4,0,2,2,meio
-2026,Primeira fase,4,Nova Mutum,9,3,4,0,3,1,3,6,meio
-2026,Primeira fase,4,Operário-MT,10,1,4,0,1,3,1,7,meio
+2026,Primeira fase,4,Nova Mutum,9,3,4,0,3,1,3,6,rebaixamento
+2026,Primeira fase,4,Operário-MT,10,1,4,0,1,3,1,7,rebaixamento
 2026,Primeira fase,5,CEOV Operário,1,9,5,3,0,2,6,4,meio
 2026,Primeira fase,5,União-MT,2,9,5,2,3,0,4,0,meio
 2026,Primeira fase,5,Mixto,3,8,5,2,2,1,4,1,meio
@@ -947,8 +947,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,5,Sport Sinop,6,6,5,1,3,1,2,2,meio
 2026,Primeira fase,5,Cuiabá,7,5,5,1,2,2,3,4,meio
 2026,Primeira fase,5,Primavera AC,8,5,5,0,5,0,2,2,meio
-2026,Primeira fase,5,Nova Mutum,9,3,5,0,3,2,4,9,meio
-2026,Primeira fase,5,Operário-MT,10,2,5,0,2,3,1,7,meio
+2026,Primeira fase,5,Nova Mutum,9,3,5,0,3,2,4,9,rebaixamento
+2026,Primeira fase,5,Operário-MT,10,2,5,0,2,3,1,7,rebaixamento
 2026,Primeira fase,6,Mixto,1,11,6,3,2,1,8,2,meio
 2026,Primeira fase,6,Luverdense,2,11,6,3,2,1,4,2,meio
 2026,Primeira fase,6,CEOV Operário,3,9,6,3,0,3,7,8,meio
@@ -957,8 +957,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,6,Cuiabá,6,8,6,2,2,2,5,5,meio
 2026,Primeira fase,6,Primavera AC,7,8,6,1,5,0,4,3,meio
 2026,Primeira fase,6,Sport Sinop,8,6,6,1,3,2,2,3,meio
-2026,Primeira fase,6,Nova Mutum,9,6,6,1,3,2,7,11,meio
-2026,Primeira fase,6,Operário-MT,10,2,6,0,2,4,2,9,meio
+2026,Primeira fase,6,Nova Mutum,9,6,6,1,3,2,7,11,rebaixamento
+2026,Primeira fase,6,Operário-MT,10,2,6,0,2,4,2,9,rebaixamento
 2026,Primeira fase,7,Mixto,1,14,7,4,2,1,12,2,meio
 2026,Primeira fase,7,Luverdense,2,14,7,4,2,1,5,2,meio
 2026,Primeira fase,7,Cuiabá,3,11,7,3,2,2,7,6,meio
@@ -967,8 +967,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,7,Sport Sinop,6,9,7,2,3,2,4,4,meio
 2026,Primeira fase,7,Chapada,7,8,7,2,2,3,9,9,meio
 2026,Primeira fase,7,Primavera AC,8,8,7,1,5,1,4,7,meio
-2026,Primeira fase,7,Nova Mutum,9,6,7,1,3,3,8,13,meio
-2026,Primeira fase,7,Operário-MT,10,2,7,0,2,5,3,11,meio
+2026,Primeira fase,7,Nova Mutum,9,6,7,1,3,3,8,13,rebaixamento
+2026,Primeira fase,7,Operário-MT,10,2,7,0,2,5,3,11,rebaixamento
 2026,Primeira fase,8,Mixto,1,15,8,4,3,1,12,2,meio
 2026,Primeira fase,8,Luverdense,2,14,8,4,2,2,5,3,meio
 2026,Primeira fase,8,CEOV Operário,3,13,8,4,1,3,8,8,meio
@@ -977,8 +977,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,8,União-MT,6,10,8,2,4,2,7,5,meio
 2026,Primeira fase,8,Sport Sinop,7,10,8,2,4,2,4,4,meio
 2026,Primeira fase,8,Nova Mutum,8,9,8,2,3,3,11,14,meio
-2026,Primeira fase,8,Primavera AC,9,9,8,1,6,1,5,8,meio
-2026,Primeira fase,8,Operário-MT,10,2,8,0,2,6,4,14,meio
+2026,Primeira fase,8,Primavera AC,9,9,8,1,6,1,5,8,rebaixamento
+2026,Primeira fase,8,Operário-MT,10,2,8,0,2,6,4,14,rebaixamento
 2026,Primeira fase,9,Luverdense,1,17,9,5,2,2,7,3,meio
 2026,Primeira fase,9,Mixto,2,15,9,4,3,2,13,4,meio
 2026,Primeira fase,9,CEOV Operário,3,14,9,4,2,3,9,9,meio
@@ -987,5 +987,5 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,9,Nova Mutum,6,12,9,3,3,3,13,15,meio
 2026,Primeira fase,9,Chapada,7,11,9,3,2,4,12,13,meio
 2026,Primeira fase,9,União-MT,8,10,9,2,4,3,7,7,meio
-2026,Primeira fase,9,Primavera AC,9,10,9,1,7,1,6,9,meio
-2026,Primeira fase,9,Operário-MT,10,5,9,1,2,6,5,14,meio
+2026,Primeira fase,9,Primavera AC,9,10,9,1,7,1,6,9,rebaixamento
+2026,Primeira fase,9,Operário-MT,10,5,9,1,2,6,5,14,rebaixamento

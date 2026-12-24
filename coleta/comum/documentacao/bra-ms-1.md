@@ -157,7 +157,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 27 no total; quem mais teve: União-MS (3), Maracaju (2), Pantanal (2), Aquidauanense (2), Misto (2), Corumbaense (2), Moreninhas (1), Ivinhema AC (1).
+**Rebaixamentos:** 41 no total; quem mais teve: União-MS (4), Novoperário (3), Maracaju (2), Pantanal (2), Aquidauanense (2), Misto (2), Corumbaense (2), Operário de Dourados (2).
 
 **Punições em pontos:**
 

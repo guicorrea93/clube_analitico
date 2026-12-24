@@ -231,7 +231,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 29 no total; quem mais teve: Brusque (3), Marcílio Dias (3), Juventus Jaraguá (3), Imbituba (2), Próspera (2), Sombrio (1), Tupy-SC (1), Jaraguá-SC (1).
+**Rebaixamentos:** 45 no total; quem mais teve: Brusque (3), Marcílio Dias (3), Juventus Jaraguá (3), Camboriú (3), Figueirense (2), Internacional-SC (2), Imbituba (2), Próspera (2).
 
 **Punições em pontos:**
 

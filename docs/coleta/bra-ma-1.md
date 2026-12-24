@@ -1343,6 +1343,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Semifinal: Imperatriz 4-0 São José-MA (2018-03-24)
 - jogo só no ogol, incluído em Final: Moto Club 3-0 Imperatriz (2018-04-06)
 - jogo só no ogol, incluído em Final: Imperatriz 2-1 Moto Club (2018-04-08)
+- rebaixados pela regra escrita na página (os últimos da classificação final): Bacabal
 
 ### 2019
 
@@ -1350,7 +1351,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2020
 
-- sem ocorrências
+- rebaixados pela regra escrita na página (os últimos da classificação final): Cordino, Maranhão
 
 ### 2021
 
@@ -1365,6 +1366,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — IAPE x Cordino (2022-04-10): RSSSF 1-0, ogol 0-3; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: IAPE x Cordino, ogol 2022-04-10); fica a do ogol
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: IAPE x Cordino 2022-04-10 -> 2022-03-16, Futebol Nacional (dois jogos do confronto no mesmo dia); 1ª fase do 2º turno)
+- rebaixados pelo nome escrito no texto da página: Juventude-MA, Tuntum
 
 ### 2023
 
@@ -1380,6 +1382,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo anulado ou cancelado fica de fora: Tuntum 1-0 Maranhão (2024-04-07) [Cancelled]  (Tuntum lost 6 points na 1ª Fase e seus jogos na Semifinal foram anulados)]
 - jogo anulado ou cancelado fica de fora: Maranhão 2-1 Tuntum (2024-04-11) [Cancelled][Pen 6-5]  (Tuntum lost 6 points na 1ª Fase e seus jogos na Semifinal foram anulados)]
 - jogo anulado ou cancelado fica de fora: Sampaio Corrêa 3-3 Maranhão (2024-04-16) [Cancelled]  (O Tuntum lost 6 points na 1ª Fase e seus jogos na Semifinal foram anulados. Consequentemente a final também pois uma nova semifinal será disputada)]
+- rebaixados pelo nome escrito no texto da página: Chapadinha, Cordino
 
 ### 2025
 
@@ -1455,6 +1458,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - adversário diferente no ogol — RSSSF Sampaio Corrêa 1-1 Luminense, ogol Sampaio Corrêa 1-1 Luminense (2026-01-25); fica a RSSSF
 - adversário diferente no ogol — RSSSF ITZ Sport 0-2 Luminense, ogol ITZ Sport 0-2 Luminense (2026-01-28); fica a RSSSF
 - adversário diferente no ogol — RSSSF Maranhão 1-0 Luminense, ogol Maranhão 1-0 Luminense (2026-02-01); fica a RSSSF
+- rebaixados pelo nome escrito no texto da página: ITZ Sport, Tuntum
 
 ## Identidade dos clubes
 

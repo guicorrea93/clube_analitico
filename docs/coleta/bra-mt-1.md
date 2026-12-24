@@ -951,6 +951,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Cacerense tabela [12, 1, 4, 7, 9, 23] jogos [13, 1, 4, 8, 9, 24] — a tabela conta 12 jogos e as fontes trazem 13
 - mando invertido no ogol — RSSSF Operário-MT 3-0 CRAC-MT, ogol CRAC-MT 0-3 Operário-MT (2009-02-04); fica a RSSSF
 - placar diferente no ogol — Cacerense x Araguaia (2009-03-19): RSSSF 2-2, ogol 1-1; fica o da RSSSF
+- "os 2 últimos de cada grupo são rebaixad" na página, mas Sinop joga a edição seguinte: não marcado
+- "os 2 últimos de cada grupo são rebaixad" na página, mas Cáceres joga a edição seguinte: não marcado
+- "os 2 últimos de cada grupo são rebaixad" na página, mas Cacerense joga a edição seguinte: não marcado
 
 ### 2010
 
@@ -1008,6 +1011,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Luverdense x Chapada (2016-02-28): RSSSF 4-0, ogol 0-0; fica o da RSSSF
 - placar diferente no ogol — Cacerense x Luverdense (2016-03-06): RSSSF 2-1, ogol 1-0; fica o da RSSSF
 - placar diferente no ogol — União-MT x Araguaia (2016-03-06): RSSSF 2-0, ogol 1-0; fica o da RSSSF
+- rebaixados pelo nome escrito no texto da página: Chapada, Operário-MT
 
 ### 2017
 
@@ -1032,6 +1036,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Juara tabela [9, 1, 1, 7, 8, 21] jogos [9, 1, 1, 7, 8, 18] — placar diverge entre RSSSF e ogol em AA Araguaia x Juara (4-2 x 4-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - placar diferente no ogol — AA Araguaia x Juara (2019-03-20): RSSSF 4-2, ogol 4-0; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: CEOV Operário x Mixto, ogol 2019-03-28); fica a do ogol
+- rebaixados pela regra escrita na página (os últimos da classificação final): Juara, Operário-MT
 
 ### 2020
 
@@ -1049,7 +1054,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2022
 
-- sem ocorrências
+- rebaixados pelo nome escrito no texto da página: Ação, Sorriso FC
 
 ### 2023
 
@@ -1116,6 +1121,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Primeira fase / Grupo 3/4: Mixto 0-1 Luverdense (2024-03-30)
 - jogo só no ogol, incluído em Primeira fase / Grupo 3/4: Luverdense 1-1 Mixto (2024-04-05)
 - jogo só no ogol, incluído em Final: União-MT 0-1 Cuiabá (2024-04-06)
+- rebaixados pela regra escrita na página (os últimos da classificação final): AA Araguaia, Dom Bosco-MT
 
 ### 2025
 
@@ -1172,6 +1178,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2026
 
 - 2 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
+- rebaixados pelo nome escrito no texto da página: Operário-MT, Primavera AC
 
 ## Identidade dos clubes
 

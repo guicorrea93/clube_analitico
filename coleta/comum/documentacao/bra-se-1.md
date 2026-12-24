@@ -217,7 +217,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 50 no total; quem mais teve: América-SE (4), Maruinense (4), Propriá (4), Pirambu (4), Lagarto EC (3), Estanciano (3), Riachuelo-SE (3), Santa Cruz (Estância) (2).
+**Rebaixamentos:** 61 no total; quem mais teve: Maruinense (5), América-SE (4), Propriá (4), Pirambu (4), Lagarto EC (3), Estanciano (3), Olímpico-SE (3), Riachuelo-SE (3).
 
 **Punições em pontos:**
 

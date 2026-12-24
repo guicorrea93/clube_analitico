@@ -2232,7 +2232,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2016,Primeira fase,1,Internacional-SC,7,0,1,0,0,1,1,2,meio
 2016,Primeira fase,1,Avaí,8,0,1,0,0,1,0,1,meio
 2016,Primeira fase,1,Camboriú,9,0,1,0,0,1,0,1,meio
-2016,Primeira fase,1,Guarani-SC,10,0,1,0,0,1,0,1,meio
+2016,Primeira fase,1,Guarani-SC,10,0,1,0,0,1,0,1,rebaixamento
 2016,Primeira fase,2,Chapecoense,1,6,2,2,0,0,3,1,meio
 2016,Primeira fase,2,Figueirense,2,4,2,1,1,0,3,2,meio
 2016,Primeira fase,2,Joinville,3,4,2,1,1,0,2,1,meio
@@ -2242,7 +2242,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2016,Primeira fase,2,Internacional-SC,7,1,2,0,1,1,2,3,meio
 2016,Primeira fase,2,Brusque,8,1,2,0,1,1,1,2,meio
 2016,Primeira fase,2,Guarani-SC,9,1,2,0,1,1,1,2,meio
-2016,Primeira fase,2,Camboriú,10,0,2,0,0,2,0,2,meio
+2016,Primeira fase,2,Camboriú,10,0,2,0,0,2,0,2,rebaixamento
 2016,Primeira fase,3,Chapecoense,1,7,3,2,1,0,4,2,meio
 2016,Primeira fase,3,Criciúma,2,7,3,2,1,0,3,1,meio
 2016,Primeira fase,3,Avaí,3,4,3,1,1,1,5,2,meio
@@ -2252,7 +2252,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2016,Primeira fase,3,Metropolitano,7,4,3,1,1,1,3,6,meio
 2016,Primeira fase,3,Brusque,8,2,3,0,2,1,3,4,meio
 2016,Primeira fase,3,Guarani-SC,9,2,3,0,2,1,2,3,meio
-2016,Primeira fase,3,Camboriú,10,1,3,0,1,2,1,3,meio
+2016,Primeira fase,3,Camboriú,10,1,3,0,1,2,1,3,rebaixamento
 2016,Primeira fase,4,Chapecoense,1,10,4,3,1,0,6,3,meio
 2016,Primeira fase,4,Internacional-SC,2,7,4,2,1,1,7,4,meio
 2016,Primeira fase,4,Criciúma,3,7,4,2,1,1,3,4,meio
@@ -2262,7 +2262,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2016,Primeira fase,4,Metropolitano,7,5,4,1,2,1,3,6,meio
 2016,Primeira fase,4,Avaí,8,4,4,1,1,2,6,4,meio
 2016,Primeira fase,4,Guarani-SC,9,3,4,0,3,1,4,5,meio
-2016,Primeira fase,4,Camboriú,10,1,4,0,1,3,1,4,meio
+2016,Primeira fase,4,Camboriú,10,1,4,0,1,3,1,4,rebaixamento
 2016,Primeira fase,5,Chapecoense,1,13,5,4,1,0,8,3,meio
 2016,Primeira fase,5,Criciúma,2,10,5,3,1,1,5,4,meio
 2016,Primeira fase,5,Internacional-SC,3,8,5,2,2,1,8,5,meio
@@ -2272,7 +2272,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2016,Primeira fase,5,Brusque,7,5,5,1,2,2,4,6,meio
 2016,Primeira fase,5,Joinville,8,5,5,1,2,2,3,5,meio
 2016,Primeira fase,5,Guarani-SC,9,3,5,0,3,2,6,8,meio
-2016,Primeira fase,5,Camboriú,10,2,5,0,2,3,2,5,meio
+2016,Primeira fase,5,Camboriú,10,2,5,0,2,3,2,5,rebaixamento
 2016,Primeira fase,6,Chapecoense,1,16,6,5,1,0,9,3,meio
 2016,Primeira fase,6,Internacional-SC,2,11,6,3,2,1,10,6,meio
 2016,Primeira fase,6,Criciúma,3,11,6,3,2,1,5,4,meio
@@ -2282,7 +2282,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2016,Primeira fase,6,Joinville,7,6,6,1,3,2,6,8,meio
 2016,Primeira fase,6,Figueirense,8,5,6,1,2,3,6,9,meio
 2016,Primeira fase,6,Guarani-SC,9,4,6,0,4,2,6,8,meio
-2016,Primeira fase,6,Camboriú,10,3,6,0,3,3,5,8,meio
+2016,Primeira fase,6,Camboriú,10,3,6,0,3,3,5,8,rebaixamento
 2016,Primeira fase,7,Chapecoense,1,19,7,6,1,0,12,3,meio
 2016,Primeira fase,7,Criciúma,2,14,7,4,2,1,10,7,meio
 2016,Primeira fase,7,Internacional-SC,3,12,7,3,3,1,12,8,meio
@@ -2292,7 +2292,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2016,Primeira fase,7,Joinville,7,7,7,1,4,2,8,10,meio
 2016,Primeira fase,7,Figueirense,8,5,7,1,2,4,6,10,meio
 2016,Primeira fase,7,Guarani-SC,9,4,7,0,4,3,6,9,meio
-2016,Primeira fase,7,Camboriú,10,3,7,0,3,4,8,13,meio
+2016,Primeira fase,7,Camboriú,10,3,7,0,3,4,8,13,rebaixamento
 2016,Primeira fase,8,Chapecoense,1,20,8,6,2,0,12,3,meio
 2016,Primeira fase,8,Criciúma,2,17,8,5,2,1,13,7,meio
 2016,Primeira fase,8,Internacional-SC,3,15,8,4,3,1,15,9,meio
@@ -2302,7 +2302,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2016,Primeira fase,8,Joinville,7,8,8,1,5,2,8,10,meio
 2016,Primeira fase,8,Figueirense,8,6,8,1,3,4,6,10,meio
 2016,Primeira fase,8,Guarani-SC,9,4,8,0,4,4,7,11,meio
-2016,Primeira fase,8,Camboriú,10,4,8,0,4,4,8,13,meio
+2016,Primeira fase,8,Camboriú,10,4,8,0,4,4,8,13,rebaixamento
 2016,Primeira fase,9,Chapecoense,1,23,9,7,2,0,13,3,meio
 2016,Primeira fase,9,Avaí,2,17,9,5,2,2,15,8,meio
 2016,Primeira fase,9,Criciúma,3,17,9,5,2,2,13,8,meio
@@ -2312,7 +2312,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2016,Primeira fase,9,Metropolitano,7,8,9,2,2,5,7,17,meio
 2016,Primeira fase,9,Joinville,8,8,9,1,5,3,8,11,meio
 2016,Primeira fase,9,Camboriú,9,7,9,1,4,4,14,14,meio
-2016,Primeira fase,9,Guarani-SC,10,4,9,0,4,5,8,17,meio
+2016,Primeira fase,9,Guarani-SC,10,4,9,0,4,5,8,17,rebaixamento
 2017,1º Turno,1,Brusque,1,3,1,1,0,0,2,1,meio
 2017,1º Turno,1,Chapecoense,2,3,1,1,0,0,2,1,meio
 2017,1º Turno,1,Avaí,3,3,1,1,0,0,1,0,meio
@@ -2501,8 +2501,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,1,Atlético Tubarão,6,0,1,0,0,1,1,2,meio
 2018,Primeira fase,1,Brusque,7,0,1,0,0,1,1,2,meio
 2018,Primeira fase,1,Avaí,8,0,1,0,0,1,0,1,meio
-2018,Primeira fase,1,Concórdia,9,0,1,0,0,1,0,1,meio
-2018,Primeira fase,1,Criciúma,10,0,1,0,0,1,0,1,meio
+2018,Primeira fase,1,Concórdia,9,0,1,0,0,1,0,1,rebaixamento
+2018,Primeira fase,1,Criciúma,10,0,1,0,0,1,0,1,rebaixamento
 2018,Primeira fase,2,Chapecoense,1,6,2,2,0,0,3,0,meio
 2018,Primeira fase,2,Figueirense,2,6,2,2,0,0,3,1,meio
 2018,Primeira fase,2,Hercílio Luz,3,4,2,1,1,0,2,1,meio
@@ -2511,8 +2511,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,2,Avaí,6,3,2,1,0,1,2,2,meio
 2018,Primeira fase,2,Internacional-SC,7,3,2,1,0,1,1,2,meio
 2018,Primeira fase,2,Brusque,8,1,2,0,1,1,1,2,meio
-2018,Primeira fase,2,Atlético Tubarão,9,0,2,0,0,2,2,4,meio
-2018,Primeira fase,2,Concórdia,10,0,2,0,0,2,0,3,meio
+2018,Primeira fase,2,Atlético Tubarão,9,0,2,0,0,2,2,4,rebaixamento
+2018,Primeira fase,2,Concórdia,10,0,2,0,0,2,0,3,rebaixamento
 2018,Primeira fase,3,Figueirense,1,9,3,3,0,0,4,1,meio
 2018,Primeira fase,3,Chapecoense,2,7,3,2,1,0,3,0,meio
 2018,Primeira fase,3,Joinville,3,6,3,2,0,1,7,3,meio
@@ -2521,8 +2521,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,3,Hercílio Luz,6,4,3,1,1,1,2,2,meio
 2018,Primeira fase,3,Concórdia,7,3,3,1,0,2,3,5,meio
 2018,Primeira fase,3,Internacional-SC,8,3,3,1,0,2,1,6,meio
-2018,Primeira fase,3,Brusque,9,1,3,0,1,2,1,3,meio
-2018,Primeira fase,3,Atlético Tubarão,10,0,3,0,0,3,4,7,meio
+2018,Primeira fase,3,Brusque,9,1,3,0,1,2,1,3,rebaixamento
+2018,Primeira fase,3,Atlético Tubarão,10,0,3,0,0,3,4,7,rebaixamento
 2018,Primeira fase,4,Chapecoense,1,10,4,3,1,0,4,0,meio
 2018,Primeira fase,4,Figueirense,2,10,4,3,1,0,7,4,meio
 2018,Primeira fase,4,Avaí,3,7,4,2,1,1,6,5,meio
@@ -2531,8 +2531,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,4,Brusque,6,4,4,1,1,2,5,5,meio
 2018,Primeira fase,4,Hercílio Luz,7,4,4,1,1,2,3,4,meio
 2018,Primeira fase,4,Criciúma,8,4,4,1,1,2,2,4,meio
-2018,Primeira fase,4,Atlético Tubarão,9,3,4,1,0,3,7,7,meio
-2018,Primeira fase,4,Concórdia,10,3,4,1,0,3,5,9,meio
+2018,Primeira fase,4,Atlético Tubarão,9,3,4,1,0,3,7,7,rebaixamento
+2018,Primeira fase,4,Concórdia,10,3,4,1,0,3,5,9,rebaixamento
 2018,Primeira fase,5,Chapecoense,1,13,5,4,1,0,6,1,meio
 2018,Primeira fase,5,Figueirense,2,13,5,4,1,0,10,6,meio
 2018,Primeira fase,5,Joinville,3,9,5,3,0,2,9,5,meio
@@ -2541,8 +2541,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,5,Concórdia,6,6,5,2,0,3,7,9,meio
 2018,Primeira fase,5,Internacional-SC,7,6,5,2,0,3,5,10,meio
 2018,Primeira fase,5,Hercílio Luz,8,4,5,1,1,3,4,6,meio
-2018,Primeira fase,5,Criciúma,9,4,5,1,1,3,3,6,meio
-2018,Primeira fase,5,Atlético Tubarão,10,3,5,1,0,4,8,9,meio
+2018,Primeira fase,5,Criciúma,9,4,5,1,1,3,3,6,rebaixamento
+2018,Primeira fase,5,Atlético Tubarão,10,3,5,1,0,4,8,9,rebaixamento
 2018,Primeira fase,6,Figueirense,1,16,6,5,1,0,11,6,meio
 2018,Primeira fase,6,Chapecoense,2,13,6,4,1,1,6,2,meio
 2018,Primeira fase,6,Avaí,3,10,6,3,1,2,7,7,meio
@@ -2551,8 +2551,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,6,Brusque,6,8,6,2,2,2,7,6,meio
 2018,Primeira fase,6,Hercílio Luz,7,7,6,2,1,3,5,6,meio
 2018,Primeira fase,6,Internacional-SC,8,6,6,2,0,4,6,12,meio
-2018,Primeira fase,6,Atlético Tubarão,9,4,6,1,1,4,8,9,meio
-2018,Primeira fase,6,Criciúma,10,4,6,1,1,4,3,7,meio
+2018,Primeira fase,6,Atlético Tubarão,9,4,6,1,1,4,8,9,rebaixamento
+2018,Primeira fase,6,Criciúma,10,4,6,1,1,4,3,7,rebaixamento
 2018,Primeira fase,7,Figueirense,1,17,7,5,2,0,12,7,meio
 2018,Primeira fase,7,Chapecoense,2,16,7,5,1,1,8,2,meio
 2018,Primeira fase,7,Joinville,3,12,7,4,0,3,10,6,meio
@@ -2561,8 +2561,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,7,Brusque,6,8,7,2,2,3,7,8,meio
 2018,Primeira fase,7,Hercílio Luz,7,8,7,2,2,3,6,7,meio
 2018,Primeira fase,7,Internacional-SC,8,7,7,2,1,4,8,14,meio
-2018,Primeira fase,7,Atlético Tubarão,9,5,7,1,2,4,9,10,meio
-2018,Primeira fase,7,Criciúma,10,5,7,1,2,4,5,9,meio
+2018,Primeira fase,7,Atlético Tubarão,9,5,7,1,2,4,9,10,rebaixamento
+2018,Primeira fase,7,Criciúma,10,5,7,1,2,4,5,9,rebaixamento
 2018,Primeira fase,8,Figueirense,1,18,8,5,3,0,12,7,meio
 2018,Primeira fase,8,Chapecoense,2,17,8,5,2,1,8,2,meio
 2018,Primeira fase,8,Avaí,3,14,8,4,2,2,11,9,meio
@@ -2571,8 +2571,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,8,Hercílio Luz,6,9,8,2,3,3,8,9,meio
 2018,Primeira fase,8,Atlético Tubarão,7,8,8,2,2,4,12,11,meio
 2018,Primeira fase,8,Brusque,8,8,8,2,2,4,8,11,meio
-2018,Primeira fase,8,Criciúma,9,8,8,2,2,4,7,10,meio
-2018,Primeira fase,8,Internacional-SC,10,7,8,2,1,5,9,17,meio
+2018,Primeira fase,8,Criciúma,9,8,8,2,2,4,7,10,rebaixamento
+2018,Primeira fase,8,Internacional-SC,10,7,8,2,1,5,9,17,rebaixamento
 2018,Primeira fase,9,Figueirense,1,21,9,6,3,0,14,8,meio
 2018,Primeira fase,9,Chapecoense,2,20,9,6,2,1,9,2,meio
 2018,Primeira fase,9,Avaí,3,14,9,4,2,3,11,10,meio
@@ -2581,8 +2581,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,9,Concórdia,6,10,9,3,1,5,12,15,meio
 2018,Primeira fase,9,Hercílio Luz,7,10,9,2,4,3,8,9,meio
 2018,Primeira fase,9,Atlético Tubarão,8,9,9,2,3,4,13,12,meio
-2018,Primeira fase,9,Criciúma,9,9,9,2,3,4,7,10,meio
-2018,Primeira fase,9,Internacional-SC,10,7,9,2,1,6,9,18,meio
+2018,Primeira fase,9,Criciúma,9,9,9,2,3,4,7,10,rebaixamento
+2018,Primeira fase,9,Internacional-SC,10,7,9,2,1,6,9,18,rebaixamento
 2018,Primeira fase,10,Figueirense,1,24,10,7,3,0,15,8,meio
 2018,Primeira fase,10,Chapecoense,2,23,10,7,2,1,12,2,meio
 2018,Primeira fase,10,Avaí,3,17,10,5,2,3,14,12,meio
@@ -2591,8 +2591,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,10,Brusque,6,11,10,3,2,5,10,13,meio
 2018,Primeira fase,10,Concórdia,7,10,10,3,1,6,12,18,meio
 2018,Primeira fase,10,Hercílio Luz,8,10,10,2,4,4,8,10,meio
-2018,Primeira fase,10,Criciúma,9,9,10,2,3,5,7,11,meio
-2018,Primeira fase,10,Internacional-SC,10,7,10,2,1,7,11,21,meio
+2018,Primeira fase,10,Criciúma,9,9,10,2,3,5,7,11,rebaixamento
+2018,Primeira fase,10,Internacional-SC,10,7,10,2,1,7,11,21,rebaixamento
 2018,Primeira fase,11,Figueirense,1,25,11,7,4,0,15,8,meio
 2018,Primeira fase,11,Chapecoense,2,24,11,7,3,1,12,2,meio
 2018,Primeira fase,11,Avaí,3,20,11,6,2,3,16,12,meio
@@ -2601,8 +2601,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,11,Atlético Tubarão,6,13,11,3,4,4,14,12,meio
 2018,Primeira fase,11,Criciúma,7,12,11,3,3,5,12,13,meio
 2018,Primeira fase,11,Concórdia,8,10,11,3,1,7,14,23,meio
-2018,Primeira fase,11,Hercílio Luz,9,10,11,2,4,5,9,12,meio
-2018,Primeira fase,11,Internacional-SC,10,8,11,2,2,7,11,21,meio
+2018,Primeira fase,11,Hercílio Luz,9,10,11,2,4,5,9,12,rebaixamento
+2018,Primeira fase,11,Internacional-SC,10,8,11,2,2,7,11,21,rebaixamento
 2018,Primeira fase,12,Chapecoense,1,27,12,8,3,1,13,2,meio
 2018,Primeira fase,12,Figueirense,2,26,12,7,5,0,16,9,meio
 2018,Primeira fase,12,Avaí,3,20,12,6,2,4,16,13,meio
@@ -2611,8 +2611,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,12,Brusque,6,15,12,4,3,5,13,15,meio
 2018,Primeira fase,12,Hercílio Luz,7,13,12,3,4,5,10,12,meio
 2018,Primeira fase,12,Criciúma,8,12,12,3,3,6,12,14,meio
-2018,Primeira fase,12,Concórdia,9,10,12,3,1,8,16,26,meio
-2018,Primeira fase,12,Internacional-SC,10,9,12,2,3,7,12,22,meio
+2018,Primeira fase,12,Concórdia,9,10,12,3,1,8,16,26,rebaixamento
+2018,Primeira fase,12,Internacional-SC,10,9,12,2,3,7,12,22,rebaixamento
 2018,Primeira fase,13,Chapecoense,1,30,13,9,3,1,14,2,meio
 2018,Primeira fase,13,Figueirense,2,27,13,7,6,0,17,10,meio
 2018,Primeira fase,13,Avaí,3,21,13,6,3,4,17,14,meio
@@ -2621,8 +2621,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,13,Brusque,6,16,13,4,4,5,14,16,meio
 2018,Primeira fase,13,Criciúma,7,13,13,3,4,6,13,15,meio
 2018,Primeira fase,13,Hercílio Luz,8,13,13,3,4,6,11,15,meio
-2018,Primeira fase,13,Internacional-SC,9,12,13,3,3,7,15,23,meio
-2018,Primeira fase,13,Concórdia,10,11,13,3,2,8,17,27,meio
+2018,Primeira fase,13,Internacional-SC,9,12,13,3,3,7,15,23,rebaixamento
+2018,Primeira fase,13,Concórdia,10,11,13,3,2,8,17,27,rebaixamento
 2018,Primeira fase,14,Chapecoense,1,33,14,10,3,1,16,2,meio
 2018,Primeira fase,14,Figueirense,2,30,14,8,6,0,18,10,meio
 2018,Primeira fase,14,Avaí,3,22,14,6,4,4,18,15,meio
@@ -2631,8 +2631,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,14,Brusque,6,17,14,4,5,5,15,17,meio
 2018,Primeira fase,14,Criciúma,7,14,14,3,5,6,14,16,meio
 2018,Primeira fase,14,Hercílio Luz,8,14,14,3,5,6,14,18,meio
-2018,Primeira fase,14,Internacional-SC,9,12,14,3,3,8,15,24,meio
-2018,Primeira fase,14,Concórdia,10,12,14,3,3,8,18,28,meio
+2018,Primeira fase,14,Internacional-SC,9,12,14,3,3,8,15,24,rebaixamento
+2018,Primeira fase,14,Concórdia,10,12,14,3,3,8,18,28,rebaixamento
 2018,Primeira fase,15,Chapecoense,1,36,15,11,3,1,18,2,meio
 2018,Primeira fase,15,Figueirense,2,30,15,8,6,1,18,11,meio
 2018,Primeira fase,15,Avaí,3,22,15,6,4,5,19,17,meio
@@ -2641,8 +2641,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,15,Criciúma,6,17,15,4,5,6,16,17,meio
 2018,Primeira fase,15,Brusque,7,17,15,4,5,6,17,20,meio
 2018,Primeira fase,15,Hercílio Luz,8,14,15,3,5,7,14,20,meio
-2018,Primeira fase,15,Internacional-SC,9,13,15,3,4,8,15,24,meio
-2018,Primeira fase,15,Concórdia,10,13,15,3,4,8,18,28,meio
+2018,Primeira fase,15,Internacional-SC,9,13,15,3,4,8,15,24,rebaixamento
+2018,Primeira fase,15,Concórdia,10,13,15,3,4,8,18,28,rebaixamento
 2018,Primeira fase,16,Chapecoense,1,37,16,11,4,1,20,4,meio
 2018,Primeira fase,16,Figueirense,2,33,16,9,6,1,19,11,meio
 2018,Primeira fase,16,Joinville,3,24,16,7,3,6,20,17,meio
@@ -2651,8 +2651,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,16,Criciúma,6,20,16,5,5,6,18,18,meio
 2018,Primeira fase,16,Brusque,7,18,16,4,6,6,19,22,meio
 2018,Primeira fase,16,Hercílio Luz,8,14,16,3,5,8,14,21,meio
-2018,Primeira fase,16,Internacional-SC,9,13,16,3,4,9,16,26,meio
-2018,Primeira fase,16,Concórdia,10,13,16,3,4,9,18,29,meio
+2018,Primeira fase,16,Internacional-SC,9,13,16,3,4,9,16,26,rebaixamento
+2018,Primeira fase,16,Concórdia,10,13,16,3,4,9,18,29,rebaixamento
 2018,Primeira fase,17,Chapecoense,1,40,17,12,4,1,23,6,meio
 2018,Primeira fase,17,Figueirense,2,33,17,9,6,2,21,14,meio
 2018,Primeira fase,17,Joinville,3,24,17,7,3,7,20,18,meio
@@ -2661,8 +2661,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,17,Criciúma,6,23,17,6,5,6,19,18,meio
 2018,Primeira fase,17,Brusque,7,19,17,4,7,6,19,22,meio
 2018,Primeira fase,17,Hercílio Luz,8,17,17,4,5,8,16,22,meio
-2018,Primeira fase,17,Internacional-SC,9,16,17,4,4,9,17,26,meio
-2018,Primeira fase,17,Concórdia,10,13,17,3,4,10,19,31,meio
+2018,Primeira fase,17,Internacional-SC,9,16,17,4,4,9,17,26,rebaixamento
+2018,Primeira fase,17,Concórdia,10,13,17,3,4,10,19,31,rebaixamento
 2018,Primeira fase,18,Chapecoense,1,41,18,12,5,1,25,8,meio
 2018,Primeira fase,18,Figueirense,2,36,18,10,6,2,24,14,meio
 2018,Primeira fase,18,Atlético Tubarão,3,26,18,7,5,6,26,21,meio
@@ -2671,8 +2671,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2018,Primeira fase,18,Avaí,6,24,18,6,6,6,22,21,meio
 2018,Primeira fase,18,Brusque,7,20,18,4,8,6,20,23,meio
 2018,Primeira fase,18,Hercílio Luz,8,17,18,4,5,9,16,23,meio
-2018,Primeira fase,18,Internacional-SC,9,17,18,4,5,9,18,27,meio
-2018,Primeira fase,18,Concórdia,10,13,18,3,4,11,19,34,meio
+2018,Primeira fase,18,Internacional-SC,9,17,18,4,5,9,18,27,rebaixamento
+2018,Primeira fase,18,Concórdia,10,13,18,3,4,11,19,34,rebaixamento
 2019,Primeira fase,1,Avaí,1,3,1,1,0,0,4,0,meio
 2019,Primeira fase,1,Chapecoense,2,3,1,1,0,0,1,0,meio
 2019,Primeira fase,1,Figueirense,3,3,1,1,0,0,1,0,meio
@@ -2681,8 +2681,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,1,Brusque,6,1,1,0,1,0,1,1,meio
 2019,Primeira fase,1,Joinville,7,1,1,0,1,0,1,1,meio
 2019,Primeira fase,1,Criciúma,8,0,1,0,0,1,0,1,meio
-2019,Primeira fase,1,Marcílio Dias,9,0,1,0,0,1,0,1,meio
-2019,Primeira fase,1,Metropolitano,10,0,1,0,0,1,0,4,meio
+2019,Primeira fase,1,Marcílio Dias,9,0,1,0,0,1,0,1,rebaixamento
+2019,Primeira fase,1,Metropolitano,10,0,1,0,0,1,0,4,rebaixamento
 2019,Primeira fase,2,Figueirense,1,6,2,2,0,0,3,0,meio
 2019,Primeira fase,2,Avaí,2,4,2,1,1,0,5,1,meio
 2019,Primeira fase,2,Chapecoense,3,4,2,1,1,0,1,0,meio
@@ -2691,8 +2691,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,2,Brusque,6,2,2,0,2,0,2,2,meio
 2019,Primeira fase,2,Joinville,7,2,2,0,2,0,2,2,meio
 2019,Primeira fase,2,Atlético Tubarão,8,1,2,0,1,1,2,4,meio
-2019,Primeira fase,2,Metropolitano,9,1,2,0,1,1,0,4,meio
-2019,Primeira fase,2,Marcílio Dias,10,0,2,0,0,2,1,3,meio
+2019,Primeira fase,2,Metropolitano,9,1,2,0,1,1,0,4,rebaixamento
+2019,Primeira fase,2,Marcílio Dias,10,0,2,0,0,2,1,3,rebaixamento
 2019,Primeira fase,3,Figueirense,1,9,3,3,0,0,5,1,meio
 2019,Primeira fase,3,Avaí,2,7,3,2,1,0,8,1,meio
 2019,Primeira fase,3,Chapecoense,3,7,3,2,1,0,2,0,meio
@@ -2701,8 +2701,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,3,Joinville,6,3,3,0,3,0,2,2,meio
 2019,Primeira fase,3,Brusque,7,2,3,0,2,1,3,4,meio
 2019,Primeira fase,3,Hercílio Luz,8,2,3,0,2,1,3,6,meio
-2019,Primeira fase,3,Metropolitano,9,2,3,0,2,1,0,4,meio
-2019,Primeira fase,3,Atlético Tubarão,10,1,3,0,1,2,2,6,meio
+2019,Primeira fase,3,Metropolitano,9,2,3,0,2,1,0,4,rebaixamento
+2019,Primeira fase,3,Atlético Tubarão,10,1,3,0,1,2,2,6,rebaixamento
 2019,Primeira fase,4,Figueirense,1,12,4,4,0,0,6,1,meio
 2019,Primeira fase,4,Chapecoense,2,10,4,3,1,0,4,1,meio
 2019,Primeira fase,4,Avaí,3,7,4,2,1,1,8,2,meio
@@ -2711,8 +2711,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,4,Marcílio Dias,6,4,4,1,1,2,4,4,meio
 2019,Primeira fase,4,Brusque,7,3,4,0,3,1,4,5,meio
 2019,Primeira fase,4,Joinville,8,3,4,0,3,1,3,4,meio
-2019,Primeira fase,4,Metropolitano,9,2,4,0,2,2,0,8,meio
-2019,Primeira fase,4,Atlético Tubarão,10,1,4,0,1,3,2,7,meio
+2019,Primeira fase,4,Metropolitano,9,2,4,0,2,2,0,8,rebaixamento
+2019,Primeira fase,4,Atlético Tubarão,10,1,4,0,1,3,2,7,rebaixamento
 2019,Primeira fase,5,Figueirense,1,13,5,4,1,0,7,2,meio
 2019,Primeira fase,5,Chapecoense,2,11,5,3,2,0,7,4,meio
 2019,Primeira fase,5,Avaí,3,7,5,2,1,2,8,3,meio
@@ -2721,8 +2721,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,5,Hercílio Luz,6,6,5,1,3,1,7,6,meio
 2019,Primeira fase,5,Brusque,7,6,5,1,3,1,5,5,meio
 2019,Primeira fase,5,Joinville,8,4,5,0,4,1,3,4,meio
-2019,Primeira fase,5,Metropolitano,9,3,5,0,3,2,1,9,meio
-2019,Primeira fase,5,Atlético Tubarão,10,2,5,0,2,3,5,10,meio
+2019,Primeira fase,5,Metropolitano,9,3,5,0,3,2,1,9,rebaixamento
+2019,Primeira fase,5,Atlético Tubarão,10,2,5,0,2,3,5,10,rebaixamento
 2019,Primeira fase,6,Figueirense,1,14,6,4,2,0,9,4,meio
 2019,Primeira fase,6,Chapecoense,2,14,6,4,2,0,9,5,meio
 2019,Primeira fase,6,Avaí,3,10,6,3,1,2,11,3,meio
@@ -2731,8 +2731,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,6,Criciúma,6,6,6,2,0,4,3,7,meio
 2019,Primeira fase,6,Hercílio Luz,7,6,6,1,3,2,8,8,meio
 2019,Primeira fase,6,Joinville,8,5,6,0,5,1,5,6,meio
-2019,Primeira fase,6,Metropolitano,9,3,6,0,3,3,2,11,meio
-2019,Primeira fase,6,Atlético Tubarão,10,2,6,0,2,4,5,11,meio
+2019,Primeira fase,6,Metropolitano,9,3,6,0,3,3,2,11,rebaixamento
+2019,Primeira fase,6,Atlético Tubarão,10,2,6,0,2,4,5,11,rebaixamento
 2019,Primeira fase,7,Figueirense,1,17,7,5,2,0,12,5,meio
 2019,Primeira fase,7,Chapecoense,2,17,7,5,2,0,12,7,meio
 2019,Primeira fase,7,Avaí,3,13,7,4,1,2,14,4,meio
@@ -2741,8 +2741,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,7,Brusque,6,9,7,2,3,2,8,8,meio
 2019,Primeira fase,7,Hercílio Luz,7,6,7,1,3,3,9,11,meio
 2019,Primeira fase,7,Joinville,8,6,7,0,6,1,6,7,meio
-2019,Primeira fase,7,Metropolitano,9,3,7,0,3,4,2,13,meio
-2019,Primeira fase,7,Atlético Tubarão,10,2,7,0,2,5,6,14,meio
+2019,Primeira fase,7,Metropolitano,9,3,7,0,3,4,2,13,rebaixamento
+2019,Primeira fase,7,Atlético Tubarão,10,2,7,0,2,5,6,14,rebaixamento
 2019,Primeira fase,8,Figueirense,1,18,8,5,3,0,12,5,meio
 2019,Primeira fase,8,Chapecoense,2,18,8,5,3,0,12,7,meio
 2019,Primeira fase,8,Avaí,3,14,8,4,2,2,14,4,meio
@@ -2751,8 +2751,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,8,Criciúma,6,9,8,3,0,5,6,9,meio
 2019,Primeira fase,8,Joinville,7,9,8,1,6,1,8,8,meio
 2019,Primeira fase,8,Hercílio Luz,8,6,8,1,3,4,9,13,meio
-2019,Primeira fase,8,Metropolitano,9,6,8,1,3,4,4,14,meio
-2019,Primeira fase,8,Atlético Tubarão,10,2,8,0,2,6,7,16,meio
+2019,Primeira fase,8,Metropolitano,9,6,8,1,3,4,4,14,rebaixamento
+2019,Primeira fase,8,Atlético Tubarão,10,2,8,0,2,6,7,16,rebaixamento
 2019,Primeira fase,9,Figueirense,1,19,9,5,4,0,12,5,meio
 2019,Primeira fase,9,Chapecoense,2,18,9,5,3,1,12,8,meio
 2019,Primeira fase,9,Avaí,3,17,9,5,2,2,15,4,meio
@@ -2761,8 +2761,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,9,Criciúma,6,12,9,4,0,5,9,10,meio
 2019,Primeira fase,9,Joinville,7,9,9,1,6,2,10,11,meio
 2019,Primeira fase,9,Hercílio Luz,8,6,9,1,3,5,10,16,meio
-2019,Primeira fase,9,Metropolitano,9,6,9,1,3,5,5,20,meio
-2019,Primeira fase,9,Atlético Tubarão,10,5,9,1,2,6,10,18,meio
+2019,Primeira fase,9,Metropolitano,9,6,9,1,3,5,5,20,rebaixamento
+2019,Primeira fase,9,Atlético Tubarão,10,5,9,1,2,6,10,18,rebaixamento
 2019,Primeira fase,10,Avaí,1,20,10,6,2,2,18,4,meio
 2019,Primeira fase,10,Figueirense,2,20,10,5,5,0,13,6,meio
 2019,Primeira fase,10,Marcílio Dias,3,18,10,5,3,2,12,6,meio
@@ -2771,8 +2771,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,10,Brusque,6,13,10,3,4,3,14,10,meio
 2019,Primeira fase,10,Joinville,7,12,10,2,6,2,11,11,meio
 2019,Primeira fase,10,Hercílio Luz,8,7,10,1,4,5,11,17,meio
-2019,Primeira fase,10,Atlético Tubarão,9,6,10,1,3,6,11,19,meio
-2019,Primeira fase,10,Metropolitano,10,6,10,1,3,6,5,23,meio
+2019,Primeira fase,10,Atlético Tubarão,9,6,10,1,3,6,11,19,rebaixamento
+2019,Primeira fase,10,Metropolitano,10,6,10,1,3,6,5,23,rebaixamento
 2019,Primeira fase,11,Avaí,1,23,11,7,2,2,21,4,meio
 2019,Primeira fase,11,Figueirense,2,23,11,6,5,0,15,7,meio
 2019,Primeira fase,11,Chapecoense,3,21,11,6,3,2,14,11,meio
@@ -2781,8 +2781,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,11,Criciúma,6,14,11,4,2,5,11,12,meio
 2019,Primeira fase,11,Joinville,7,12,11,2,6,3,11,14,meio
 2019,Primeira fase,11,Hercílio Luz,8,7,11,1,4,6,11,18,meio
-2019,Primeira fase,11,Atlético Tubarão,9,6,11,1,3,7,12,21,meio
-2019,Primeira fase,11,Metropolitano,10,6,11,1,3,7,6,25,meio
+2019,Primeira fase,11,Atlético Tubarão,9,6,11,1,3,7,12,21,rebaixamento
+2019,Primeira fase,11,Metropolitano,10,6,11,1,3,7,6,25,rebaixamento
 2019,Primeira fase,12,Figueirense,1,26,12,7,5,0,17,7,meio
 2019,Primeira fase,12,Chapecoense,2,24,12,7,3,2,15,11,meio
 2019,Primeira fase,12,Avaí,3,23,12,7,2,3,21,5,meio
@@ -2791,8 +2791,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,12,Criciúma,6,14,12,4,2,6,11,13,meio
 2019,Primeira fase,12,Joinville,7,13,12,2,7,3,12,15,meio
 2019,Primeira fase,12,Hercílio Luz,8,10,12,2,4,6,12,18,meio
-2019,Primeira fase,12,Atlético Tubarão,9,7,12,1,4,7,12,21,meio
-2019,Primeira fase,12,Metropolitano,10,7,12,1,4,7,7,26,meio
+2019,Primeira fase,12,Atlético Tubarão,9,7,12,1,4,7,12,21,rebaixamento
+2019,Primeira fase,12,Metropolitano,10,7,12,1,4,7,7,26,rebaixamento
 2019,Primeira fase,13,Figueirense,1,27,13,7,6,0,17,7,meio
 2019,Primeira fase,13,Avaí,2,24,13,7,3,3,21,5,meio
 2019,Primeira fase,13,Chapecoense,3,24,13,7,3,3,16,13,meio
@@ -2801,8 +2801,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,13,Criciúma,6,17,13,5,2,6,12,13,meio
 2019,Primeira fase,13,Joinville,7,16,13,3,7,3,14,16,meio
 2019,Primeira fase,13,Hercílio Luz,8,10,13,2,4,7,13,21,meio
-2019,Primeira fase,13,Metropolitano,9,10,13,2,4,7,10,27,meio
-2019,Primeira fase,13,Atlético Tubarão,10,7,13,1,4,8,12,22,meio
+2019,Primeira fase,13,Metropolitano,9,10,13,2,4,7,10,27,rebaixamento
+2019,Primeira fase,13,Atlético Tubarão,10,7,13,1,4,8,12,22,rebaixamento
 2019,Primeira fase,14,Figueirense,1,30,14,8,6,0,18,7,meio
 2019,Primeira fase,14,Avaí,2,27,14,8,3,3,24,6,meio
 2019,Primeira fase,14,Chapecoense,3,25,14,7,4,3,16,13,meio
@@ -2811,8 +2811,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,14,Criciúma,6,18,14,5,3,6,12,13,meio
 2019,Primeira fase,14,Joinville,7,17,14,3,8,3,15,17,meio
 2019,Primeira fase,14,Hercílio Luz,8,11,14,2,5,7,14,22,meio
-2019,Primeira fase,14,Metropolitano,9,10,14,2,4,8,10,28,meio
-2019,Primeira fase,14,Atlético Tubarão,10,8,14,1,5,8,12,22,meio
+2019,Primeira fase,14,Metropolitano,9,10,14,2,4,8,10,28,rebaixamento
+2019,Primeira fase,14,Atlético Tubarão,10,8,14,1,5,8,12,22,rebaixamento
 2019,Primeira fase,15,Avaí,1,30,15,9,3,3,26,6,meio
 2019,Primeira fase,15,Figueirense,2,30,15,8,6,1,18,8,meio
 2019,Primeira fase,15,Chapecoense,3,28,15,8,4,3,19,15,meio
@@ -2821,8 +2821,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,15,Joinville,6,20,15,4,8,3,16,17,meio
 2019,Primeira fase,15,Criciúma,7,18,15,5,3,7,12,15,meio
 2019,Primeira fase,15,Metropolitano,8,13,15,3,4,8,11,28,meio
-2019,Primeira fase,15,Hercílio Luz,9,11,15,2,5,8,16,25,meio
-2019,Primeira fase,15,Atlético Tubarão,10,11,15,2,5,8,13,22,meio
+2019,Primeira fase,15,Hercílio Luz,9,11,15,2,5,8,16,25,rebaixamento
+2019,Primeira fase,15,Atlético Tubarão,10,11,15,2,5,8,13,22,rebaixamento
 2019,Primeira fase,16,Avaí,1,33,16,10,3,3,28,6,meio
 2019,Primeira fase,16,Chapecoense,2,31,16,9,4,3,21,15,meio
 2019,Primeira fase,16,Figueirense,3,31,16,8,7,1,19,9,meio
@@ -2831,8 +2831,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,16,Brusque,6,20,16,5,5,6,16,15,meio
 2019,Primeira fase,16,Joinville,7,20,16,4,8,4,16,18,meio
 2019,Primeira fase,16,Metropolitano,8,13,16,3,4,9,11,29,meio
-2019,Primeira fase,16,Hercílio Luz,9,12,16,2,6,8,17,26,meio
-2019,Primeira fase,16,Atlético Tubarão,10,11,16,2,5,9,13,24,meio
+2019,Primeira fase,16,Hercílio Luz,9,12,16,2,6,8,17,26,rebaixamento
+2019,Primeira fase,16,Atlético Tubarão,10,11,16,2,5,9,13,24,rebaixamento
 2019,Primeira fase,17,Avaí,1,36,17,11,3,3,32,6,meio
 2019,Primeira fase,17,Chapecoense,2,32,17,9,5,3,24,18,meio
 2019,Primeira fase,17,Figueirense,3,32,17,8,8,1,22,12,meio
@@ -2841,8 +2841,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,17,Brusque,6,20,17,5,5,7,16,19,meio
 2019,Primeira fase,17,Joinville,7,20,17,4,8,5,16,19,meio
 2019,Primeira fase,17,Atlético Tubarão,8,14,17,3,5,9,15,24,meio
-2019,Primeira fase,17,Metropolitano,9,13,17,3,4,10,11,31,meio
-2019,Primeira fase,17,Hercílio Luz,10,13,17,2,7,8,19,28,meio
+2019,Primeira fase,17,Metropolitano,9,13,17,3,4,10,11,31,rebaixamento
+2019,Primeira fase,17,Hercílio Luz,10,13,17,2,7,8,19,28,rebaixamento
 2019,Primeira fase,18,Avaí,1,39,18,12,3,3,34,7,meio
 2019,Primeira fase,18,Chapecoense,2,32,18,9,5,4,25,20,meio
 2019,Primeira fase,18,Figueirense,3,32,18,8,8,2,22,13,meio
@@ -2851,8 +2851,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2019,Primeira fase,18,Brusque,6,20,18,5,5,8,17,21,meio
 2019,Primeira fase,18,Joinville,7,20,18,4,8,6,16,20,meio
 2019,Primeira fase,18,Atlético Tubarão,8,17,18,4,5,9,16,24,meio
-2019,Primeira fase,18,Metropolitano,9,16,18,4,4,10,13,32,meio
-2019,Primeira fase,18,Hercílio Luz,10,13,18,2,7,9,19,29,meio
+2019,Primeira fase,18,Metropolitano,9,16,18,4,4,10,13,32,rebaixamento
+2019,Primeira fase,18,Hercílio Luz,10,13,18,2,7,9,19,29,rebaixamento
 2020,Primeira fase,1,Criciúma,1,3,1,1,0,0,2,1,meio
 2020,Primeira fase,1,Joinville,2,3,1,1,0,0,1,0,meio
 2020,Primeira fase,1,Marcílio Dias,3,3,1,1,0,0,1,0,meio
@@ -3084,9 +3084,9 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,1,Brusque,7,1,1,0,1,0,1,1,meio
 2026,Primeira fase,1,Chapecoense,8,1,1,0,1,0,1,1,meio
 2026,Primeira fase,1,Joinville,9,0,1,0,0,1,2,3,meio
-2026,Primeira fase,1,Barra-SC,10,0,1,0,0,1,1,2,meio
-2026,Primeira fase,1,Carlos Renaux,11,0,1,0,0,1,0,1,meio
-2026,Primeira fase,1,Criciúma,12,0,1,0,0,1,0,2,meio
+2026,Primeira fase,1,Barra-SC,10,0,1,0,0,1,1,2,rebaixamento
+2026,Primeira fase,1,Carlos Renaux,11,0,1,0,0,1,0,1,rebaixamento
+2026,Primeira fase,1,Criciúma,12,0,1,0,0,1,0,2,rebaixamento
 2026,Primeira fase,2,Figueirense,1,6,2,2,0,0,4,2,meio
 2026,Primeira fase,2,Camboriú,2,4,2,1,1,0,4,2,meio
 2026,Primeira fase,2,Brusque,3,4,2,1,1,0,2,1,meio
@@ -3096,9 +3096,9 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,2,Barra-SC,7,3,2,1,0,1,2,2,meio
 2026,Primeira fase,2,Criciúma,8,3,2,1,0,1,2,3,meio
 2026,Primeira fase,2,Santa Catarina,9,2,2,0,2,0,2,2,meio
-2026,Primeira fase,2,Chapecoense,10,1,2,0,1,1,1,3,meio
-2026,Primeira fase,2,Joinville,11,0,2,0,0,2,2,4,meio
-2026,Primeira fase,2,Carlos Renaux,12,0,2,0,0,2,0,2,meio
+2026,Primeira fase,2,Chapecoense,10,1,2,0,1,1,1,3,rebaixamento
+2026,Primeira fase,2,Joinville,11,0,2,0,0,2,2,4,rebaixamento
+2026,Primeira fase,2,Carlos Renaux,12,0,2,0,0,2,0,2,rebaixamento
 2026,Primeira fase,3,Camboriú,1,7,3,2,1,0,5,2,meio
 2026,Primeira fase,3,Brusque,2,7,3,2,1,0,4,2,meio
 2026,Primeira fase,3,Figueirense,3,6,3,2,0,1,5,4,meio
@@ -3108,9 +3108,9 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,3,Chapecoense,7,4,3,1,1,1,3,4,meio
 2026,Primeira fase,3,Criciúma,8,4,3,1,1,1,2,3,meio
 2026,Primeira fase,3,Marcílio Dias,9,3,3,1,0,2,2,2,meio
-2026,Primeira fase,3,Barra-SC,10,3,3,1,0,2,2,3,meio
-2026,Primeira fase,3,Joinville,11,1,3,0,1,2,2,4,meio
-2026,Primeira fase,3,Carlos Renaux,12,0,3,0,0,3,0,3,meio
+2026,Primeira fase,3,Barra-SC,10,3,3,1,0,2,2,3,rebaixamento
+2026,Primeira fase,3,Joinville,11,1,3,0,1,2,2,4,rebaixamento
+2026,Primeira fase,3,Carlos Renaux,12,0,3,0,0,3,0,3,rebaixamento
 2026,Primeira fase,4,Brusque,1,10,4,3,1,0,5,2,meio
 2026,Primeira fase,4,Avaí,2,9,4,3,0,1,6,3,meio
 2026,Primeira fase,4,Camboriú,3,8,4,2,2,0,6,3,meio
@@ -3120,9 +3120,9 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,4,Figueirense,7,6,4,2,0,2,5,6,meio
 2026,Primeira fase,4,Concórdia,8,4,4,1,1,2,3,5,meio
 2026,Primeira fase,4,Marcílio Dias,9,3,4,1,0,3,2,3,meio
-2026,Primeira fase,4,Barra-SC,10,3,4,1,0,3,2,4,meio
-2026,Primeira fase,4,Carlos Renaux,11,1,4,0,1,3,1,4,meio
-2026,Primeira fase,4,Joinville,12,1,4,0,1,3,3,7,meio
+2026,Primeira fase,4,Barra-SC,10,3,4,1,0,3,2,4,rebaixamento
+2026,Primeira fase,4,Carlos Renaux,11,1,4,0,1,3,1,4,rebaixamento
+2026,Primeira fase,4,Joinville,12,1,4,0,1,3,3,7,rebaixamento
 2026,Primeira fase,5,Brusque,1,11,5,3,2,0,6,3,meio
 2026,Primeira fase,5,Avaí,2,10,5,3,1,1,7,4,meio
 2026,Primeira fase,5,Criciúma,3,10,5,3,1,1,7,5,meio
@@ -3132,9 +3132,9 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,5,Concórdia,7,7,5,2,1,2,4,5,meio
 2026,Primeira fase,5,Barra-SC,8,6,5,2,0,3,3,4,meio
 2026,Primeira fase,5,Figueirense,9,6,5,2,0,3,5,7,meio
-2026,Primeira fase,5,Carlos Renaux,10,4,5,1,1,3,2,4,meio
-2026,Primeira fase,5,Marcílio Dias,11,3,5,1,0,4,2,4,meio
-2026,Primeira fase,5,Joinville,12,1,5,0,1,4,3,8,meio
+2026,Primeira fase,5,Carlos Renaux,10,4,5,1,1,3,2,4,rebaixamento
+2026,Primeira fase,5,Marcílio Dias,11,3,5,1,0,4,2,4,rebaixamento
+2026,Primeira fase,5,Joinville,12,1,5,0,1,4,3,8,rebaixamento
 2026,Primeira fase,6,Santa Catarina,1,12,6,3,3,0,10,5,meio
 2026,Primeira fase,6,Brusque,2,12,6,3,3,0,9,6,meio
 2026,Primeira fase,6,Chapecoense,3,11,6,3,2,1,11,5,meio
@@ -3144,6 +3144,6 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2026,Primeira fase,6,Camboriú,7,9,6,2,3,1,8,6,meio
 2026,Primeira fase,6,Figueirense,8,7,6,2,1,3,6,8,meio
 2026,Primeira fase,6,Concórdia,9,7,6,2,1,3,5,10,meio
-2026,Primeira fase,6,Marcílio Dias,10,6,6,2,0,4,6,6,meio
-2026,Primeira fase,6,Carlos Renaux,11,4,6,1,1,4,4,8,meio
-2026,Primeira fase,6,Joinville,12,1,6,0,1,5,3,14,meio
+2026,Primeira fase,6,Marcílio Dias,10,6,6,2,0,4,6,6,rebaixamento
+2026,Primeira fase,6,Carlos Renaux,11,4,6,1,1,4,4,8,rebaixamento
+2026,Primeira fase,6,Joinville,12,1,6,0,1,5,3,14,rebaixamento

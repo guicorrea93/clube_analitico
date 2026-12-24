@@ -2461,8 +2461,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2014,Primeira fase,1,Fluminense,12,0,1,0,0,1,2,3,meio
 2014,Primeira fase,1,Macaé,13,0,1,0,0,1,2,3,meio
 2014,Primeira fase,1,Friburguense,14,0,1,0,0,1,1,2,meio
-2014,Primeira fase,1,Audax Rio,15,0,1,0,0,1,0,1,meio
-2014,Primeira fase,1,Duque de Caxias,16,0,1,0,0,1,0,1,meio
+2014,Primeira fase,1,Audax Rio,15,0,1,0,0,1,0,1,rebaixamento
+2014,Primeira fase,1,Duque de Caxias,16,0,1,0,0,1,0,1,rebaixamento
 2014,Primeira fase,2,Flamengo,1,6,2,2,0,0,2,0,meio
 2014,Primeira fase,2,Cabofriense,2,4,2,1,1,0,3,2,meio
 2014,Primeira fase,2,Bangu,3,4,2,1,1,0,2,1,meio
@@ -2477,8 +2477,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2014,Primeira fase,2,Fluminense,12,1,2,0,1,1,3,4,meio
 2014,Primeira fase,2,Macaé,13,1,2,0,1,1,3,4,meio
 2014,Primeira fase,2,Audax Rio,14,1,2,0,1,1,0,1,meio
-2014,Primeira fase,2,Volta Redonda,15,1,2,0,1,1,0,1,meio
-2014,Primeira fase,2,Duque de Caxias,16,0,2,0,0,2,0,2,meio
+2014,Primeira fase,2,Volta Redonda,15,1,2,0,1,1,0,1,rebaixamento
+2014,Primeira fase,2,Duque de Caxias,16,0,2,0,0,2,0,2,rebaixamento
 2014,Primeira fase,3,Cabofriense,1,7,3,2,1,0,5,3,meio
 2014,Primeira fase,3,Flamengo,2,7,3,2,1,0,4,2,meio
 2014,Primeira fase,3,Vasco,3,5,3,1,2,0,8,2,meio
@@ -2493,8 +2493,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2014,Primeira fase,3,Bonsucesso,12,3,3,0,3,0,1,1,meio
 2014,Primeira fase,3,Botafogo,13,2,3,0,2,1,2,3,meio
 2014,Primeira fase,3,Audax Rio,14,2,3,0,2,1,0,1,meio
-2014,Primeira fase,3,Duque de Caxias,15,1,3,0,1,2,2,4,meio
-2014,Primeira fase,3,Volta Redonda,16,1,3,0,1,2,2,7,meio
+2014,Primeira fase,3,Duque de Caxias,15,1,3,0,1,2,2,4,rebaixamento
+2014,Primeira fase,3,Volta Redonda,16,1,3,0,1,2,2,7,rebaixamento
 2014,Primeira fase,4,Flamengo,1,10,4,3,1,0,6,2,meio
 2014,Primeira fase,4,Vasco,2,8,4,2,2,0,12,2,meio
 2014,Primeira fase,4,Boavista-RJ,3,8,4,2,2,0,3,1,meio
@@ -2509,8 +2509,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2014,Primeira fase,4,Bonsucesso,12,4,4,0,4,0,2,2,meio
 2014,Primeira fase,4,Madureira,13,3,4,1,0,3,4,9,meio
 2014,Primeira fase,4,Friburguense,14,3,4,1,0,3,2,10,meio
-2014,Primeira fase,4,Duque de Caxias,15,2,4,0,2,2,3,5,meio
-2014,Primeira fase,4,Audax Rio,16,2,4,0,2,2,0,5,meio
+2014,Primeira fase,4,Duque de Caxias,15,2,4,0,2,2,3,5,rebaixamento
+2014,Primeira fase,4,Audax Rio,16,2,4,0,2,2,0,5,rebaixamento
 2014,Primeira fase,5,Flamengo,1,13,5,4,1,0,11,4,meio
 2014,Primeira fase,5,Vasco,2,11,5,3,2,0,13,2,meio
 2014,Primeira fase,5,Fluminense,3,10,5,3,1,1,8,5,meio
@@ -2525,8 +2525,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2014,Primeira fase,5,Macaé,12,4,5,1,1,3,9,10,meio
 2014,Primeira fase,5,Friburguense,13,4,5,1,1,3,3,11,meio
 2014,Primeira fase,5,Bonsucesso,14,4,5,0,4,1,2,4,meio
-2014,Primeira fase,5,Duque de Caxias,15,2,5,0,2,3,4,7,meio
-2014,Primeira fase,5,Audax Rio,16,2,5,0,2,3,0,8,meio
+2014,Primeira fase,5,Duque de Caxias,15,2,5,0,2,3,4,7,rebaixamento
+2014,Primeira fase,5,Audax Rio,16,2,5,0,2,3,0,8,rebaixamento
 2014,Primeira fase,6,Flamengo,1,16,6,5,1,0,16,6,meio
 2014,Primeira fase,6,Vasco,2,14,6,4,2,0,15,3,meio
 2014,Primeira fase,6,Fluminense,3,13,6,4,1,1,11,6,meio
@@ -2541,8 +2541,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2014,Primeira fase,6,Volta Redonda,12,5,6,1,2,3,5,10,meio
 2014,Primeira fase,6,Friburguense,13,5,6,1,2,3,5,13,meio
 2014,Primeira fase,6,Bonsucesso,14,4,6,0,4,2,2,6,meio
-2014,Primeira fase,6,Duque de Caxias,15,2,6,0,2,4,4,10,meio
-2014,Primeira fase,6,Audax Rio,16,2,6,0,2,4,1,11,meio
+2014,Primeira fase,6,Duque de Caxias,15,2,6,0,2,4,4,10,rebaixamento
+2014,Primeira fase,6,Audax Rio,16,2,6,0,2,4,1,11,rebaixamento
 2014,Primeira fase,7,Fluminense,1,16,7,5,1,1,14,6,meio
 2014,Primeira fase,7,Flamengo,2,16,7,5,1,1,16,9,meio
 2014,Primeira fase,7,Vasco,3,15,7,4,3,0,16,4,meio
@@ -2557,8 +2557,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2014,Primeira fase,7,Volta Redonda,12,6,7,1,3,3,5,10,meio
 2014,Primeira fase,7,Bangu,13,5,7,1,2,4,5,9,meio
 2014,Primeira fase,7,Bonsucesso,14,5,7,0,5,2,3,7,meio
-2014,Primeira fase,7,Audax Rio,15,3,7,0,3,4,1,11,meio
-2014,Primeira fase,7,Duque de Caxias,16,2,7,0,2,5,5,14,meio
+2014,Primeira fase,7,Audax Rio,15,3,7,0,3,4,1,11,rebaixamento
+2014,Primeira fase,7,Duque de Caxias,16,2,7,0,2,5,5,14,rebaixamento
 2014,Primeira fase,8,Fluminense,1,19,8,6,1,1,18,7,meio
 2014,Primeira fase,8,Flamengo,2,19,8,6,1,1,18,10,meio
 2014,Primeira fase,8,Cabofriense,3,16,8,5,1,2,12,9,meio
@@ -2573,8 +2573,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2014,Primeira fase,8,Bangu,12,8,8,2,2,4,6,9,meio
 2014,Primeira fase,8,Resende,13,8,8,1,5,2,13,11,meio
 2014,Primeira fase,8,Bonsucesso,14,5,8,0,5,3,3,8,meio
-2014,Primeira fase,8,Audax Rio,15,3,8,0,3,5,1,14,meio
-2014,Primeira fase,8,Duque de Caxias,16,2,8,0,2,6,6,16,meio
+2014,Primeira fase,8,Audax Rio,15,3,8,0,3,5,1,14,rebaixamento
+2014,Primeira fase,8,Duque de Caxias,16,2,8,0,2,6,6,16,rebaixamento
 2014,Primeira fase,9,Fluminense,1,22,9,7,1,1,19,7,meio
 2014,Primeira fase,9,Flamengo,2,22,9,7,1,1,20,10,meio
 2014,Primeira fase,9,Cabofriense,3,19,9,6,1,2,13,9,meio
@@ -2589,8 +2589,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2014,Primeira fase,9,Bangu,12,8,9,2,2,5,6,11,meio
 2014,Primeira fase,9,Resende,13,8,9,1,5,3,14,14,meio
 2014,Primeira fase,9,Audax Rio,14,6,9,1,3,5,3,15,meio
-2014,Primeira fase,9,Duque de Caxias,15,5,9,1,2,6,9,17,meio
-2014,Primeira fase,9,Bonsucesso,16,5,9,0,5,4,3,9,meio
+2014,Primeira fase,9,Duque de Caxias,15,5,9,1,2,6,9,17,rebaixamento
+2014,Primeira fase,9,Bonsucesso,16,5,9,0,5,4,3,9,rebaixamento
 2014,Primeira fase,10,Flamengo,1,25,10,8,1,1,23,10,meio
 2014,Primeira fase,10,Fluminense,2,22,10,7,1,2,19,10,meio
 2014,Primeira fase,10,Cabofriense,3,22,10,7,1,2,15,10,meio
@@ -2605,8 +2605,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2014,Primeira fase,10,Macaé,12,9,10,2,3,5,13,16,meio
 2014,Primeira fase,10,Duque de Caxias,13,8,10,2,2,6,10,17,meio
 2014,Primeira fase,10,Resende,14,8,10,1,5,4,14,17,meio
-2014,Primeira fase,10,Bonsucesso,15,8,10,1,5,4,6,9,meio
-2014,Primeira fase,10,Audax Rio,16,6,10,1,3,6,3,16,meio
+2014,Primeira fase,10,Bonsucesso,15,8,10,1,5,4,6,9,rebaixamento
+2014,Primeira fase,10,Audax Rio,16,6,10,1,3,6,3,16,rebaixamento
 2014,Primeira fase,11,Flamengo,1,28,11,9,1,1,25,11,meio
 2014,Primeira fase,11,Fluminense,2,23,11,7,2,2,20,11,meio
 2014,Primeira fase,11,Cabofriense,3,23,11,7,2,2,16,11,meio
@@ -2621,8 +2621,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2014,Primeira fase,11,Bangu,12,12,11,3,3,5,10,14,meio
 2014,Primeira fase,11,Bonsucesso,13,11,11,2,5,4,11,12,meio
 2014,Primeira fase,11,Resende,14,9,11,1,6,4,16,19,meio
-2014,Primeira fase,11,Duque de Caxias,15,8,11,2,2,7,10,19,meio
-2014,Primeira fase,11,Audax Rio,16,6,11,1,3,7,6,21,meio
+2014,Primeira fase,11,Duque de Caxias,15,8,11,2,2,7,10,19,rebaixamento
+2014,Primeira fase,11,Audax Rio,16,6,11,1,3,7,6,21,rebaixamento
 2014,Primeira fase,12,Flamengo,1,31,12,10,1,1,27,11,meio
 2014,Primeira fase,12,Fluminense,2,26,12,8,2,2,25,12,meio
 2014,Primeira fase,12,Vasco,3,24,12,7,3,2,25,9,meio
@@ -2637,8 +2637,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2014,Primeira fase,12,Macaé,12,13,12,3,4,5,15,16,meio
 2014,Primeira fase,12,Bonsucesso,13,11,12,2,5,5,11,14,meio
 2014,Primeira fase,12,Resende,14,9,12,1,6,5,16,21,meio
-2014,Primeira fase,12,Duque de Caxias,15,8,12,2,2,8,11,21,meio
-2014,Primeira fase,12,Audax Rio,16,7,12,1,4,7,8,23,meio
+2014,Primeira fase,12,Duque de Caxias,15,8,12,2,2,8,11,21,rebaixamento
+2014,Primeira fase,12,Audax Rio,16,7,12,1,4,7,8,23,rebaixamento
 2014,Primeira fase,13,Flamengo,1,34,13,11,1,1,29,11,meio
 2014,Primeira fase,13,Fluminense,2,27,13,8,3,2,27,14,meio
 2014,Primeira fase,13,Vasco,3,25,13,7,4,2,26,10,meio
@@ -2653,8 +2653,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2014,Primeira fase,13,Macaé,12,13,13,3,4,6,17,19,meio
 2014,Primeira fase,13,Bonsucesso,13,12,13,2,6,5,12,15,meio
 2014,Primeira fase,13,Resende,14,12,13,2,6,5,19,23,meio
-2014,Primeira fase,13,Duque de Caxias,15,9,13,2,3,8,13,23,meio
-2014,Primeira fase,13,Audax Rio,16,8,13,1,5,7,11,26,meio
+2014,Primeira fase,13,Duque de Caxias,15,9,13,2,3,8,13,23,rebaixamento
+2014,Primeira fase,13,Audax Rio,16,8,13,1,5,7,11,26,rebaixamento
 2014,Primeira fase,14,Flamengo,1,35,14,11,2,1,31,13,meio
 2014,Primeira fase,14,Fluminense,2,28,14,8,4,2,28,15,meio
 2014,Primeira fase,14,Vasco,3,26,14,7,5,2,27,11,meio
@@ -2669,8 +2669,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2014,Primeira fase,14,Madureira,12,15,14,4,3,7,19,23,meio
 2014,Primeira fase,14,Bonsucesso,13,15,14,3,6,5,14,16,meio
 2014,Primeira fase,14,Resende,14,12,14,2,6,6,19,24,meio
-2014,Primeira fase,14,Audax Rio,15,11,14,2,5,7,13,26,meio
-2014,Primeira fase,14,Duque de Caxias,16,9,14,2,3,9,14,27,meio
+2014,Primeira fase,14,Audax Rio,15,11,14,2,5,7,13,26,rebaixamento
+2014,Primeira fase,14,Duque de Caxias,16,9,14,2,3,9,14,27,rebaixamento
 2014,Primeira fase,15,Flamengo,1,38,15,12,2,1,36,16,meio
 2014,Primeira fase,15,Fluminense,2,31,15,9,4,2,31,16,meio
 2014,Primeira fase,15,Vasco,3,29,15,8,5,2,31,11,meio
@@ -2685,8 +2685,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2014,Primeira fase,15,Madureira,12,15,15,4,3,8,19,24,meio
 2014,Primeira fase,15,Bonsucesso,13,15,15,3,6,6,15,18,meio
 2014,Primeira fase,15,Resende,14,15,15,3,6,6,20,24,meio
-2014,Primeira fase,15,Audax Rio,15,11,15,2,5,8,13,27,meio
-2014,Primeira fase,15,Duque de Caxias,16,9,15,2,3,10,14,31,meio
+2014,Primeira fase,15,Audax Rio,15,11,15,2,5,8,13,27,rebaixamento
+2014,Primeira fase,15,Duque de Caxias,16,9,15,2,3,10,14,31,rebaixamento
 2015,Primeira fase,1,Vasco,1,3,1,1,0,0,2,0,meio
 2015,Primeira fase,1,Fluminense,2,3,1,1,0,0,2,1,meio
 2015,Primeira fase,1,Botafogo,3,3,1,1,0,0,1,0,meio
@@ -2701,8 +2701,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,1,Friburguense,12,0,1,0,0,1,1,2,meio
 2015,Primeira fase,1,Barra Mansa,13,0,1,0,0,1,0,1,meio
 2015,Primeira fase,1,Boavista-RJ,14,0,1,0,0,1,0,1,meio
-2015,Primeira fase,1,Bonsucesso,15,0,1,0,0,1,0,1,meio
-2015,Primeira fase,1,Cabofriense,16,0,1,0,0,1,0,2,meio
+2015,Primeira fase,1,Bonsucesso,15,0,1,0,0,1,0,1,rebaixamento
+2015,Primeira fase,1,Cabofriense,16,0,1,0,0,1,0,2,rebaixamento
 2015,Primeira fase,2,Fluminense,1,6,2,2,0,0,6,2,meio
 2015,Primeira fase,2,Vasco,2,6,2,2,0,0,4,0,meio
 2015,Primeira fase,2,Flamengo,3,4,2,1,1,0,5,1,meio
@@ -2717,8 +2717,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,2,Cabofriense,12,1,2,0,1,1,1,3,meio
 2015,Primeira fase,2,Madureira,13,1,2,0,1,1,1,3,meio
 2015,Primeira fase,2,Nova Iguaçu,14,1,2,0,1,1,2,5,meio
-2015,Primeira fase,2,Bonsucesso,15,0,2,0,0,2,0,3,meio
-2015,Primeira fase,2,Barra Mansa,16,0,2,0,0,2,0,5,meio
+2015,Primeira fase,2,Bonsucesso,15,0,2,0,0,2,0,3,rebaixamento
+2015,Primeira fase,2,Barra Mansa,16,0,2,0,0,2,0,5,rebaixamento
 2015,Primeira fase,3,Fluminense,1,9,3,3,0,0,8,3,meio
 2015,Primeira fase,3,Botafogo,2,7,3,2,1,0,7,2,meio
 2015,Primeira fase,3,Flamengo,3,7,3,2,1,0,7,2,meio
@@ -2733,8 +2733,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,3,Boavista-RJ,12,1,3,0,1,2,1,3,meio
 2015,Primeira fase,3,Nova Iguaçu,13,1,3,0,1,2,3,7,meio
 2015,Primeira fase,3,Cabofriense,14,1,3,0,1,2,2,6,meio
-2015,Primeira fase,3,Barra Mansa,15,0,3,0,0,3,1,7,meio
-2015,Primeira fase,3,Bonsucesso,16,0,3,0,0,3,0,7,meio
+2015,Primeira fase,3,Barra Mansa,15,0,3,0,0,3,1,7,rebaixamento
+2015,Primeira fase,3,Bonsucesso,16,0,3,0,0,3,0,7,rebaixamento
 2015,Primeira fase,4,Fluminense,1,12,4,4,0,0,11,3,meio
 2015,Primeira fase,4,Flamengo,2,10,4,3,1,0,12,3,meio
 2015,Primeira fase,4,Botafogo,3,10,4,3,1,0,10,2,meio
@@ -2749,8 +2749,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,4,Nova Iguaçu,12,1,4,0,1,3,4,9,meio
 2015,Primeira fase,4,Boavista-RJ,13,1,4,0,1,3,1,6,meio
 2015,Primeira fase,4,Barra Mansa,14,1,4,0,1,3,1,7,meio
-2015,Primeira fase,4,Bonsucesso,15,1,4,0,1,3,0,7,meio
-2015,Primeira fase,4,Cabofriense,16,1,4,0,1,3,3,11,meio
+2015,Primeira fase,4,Bonsucesso,15,1,4,0,1,3,0,7,rebaixamento
+2015,Primeira fase,4,Cabofriense,16,1,4,0,1,3,3,11,rebaixamento
 2015,Primeira fase,5,Flamengo,1,13,5,4,1,0,14,3,meio
 2015,Primeira fase,5,Botafogo,2,13,5,4,1,0,13,2,meio
 2015,Primeira fase,5,Volta Redonda,3,13,5,4,1,0,10,5,meio
@@ -2765,8 +2765,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,5,Tigres do Brasil,12,3,5,0,3,2,3,9,meio
 2015,Primeira fase,5,Barra Mansa,13,2,5,0,2,3,2,8,meio
 2015,Primeira fase,5,Bonsucesso,14,2,5,0,2,3,1,8,meio
-2015,Primeira fase,5,Nova Iguaçu,15,1,5,0,1,4,6,12,meio
-2015,Primeira fase,5,Boavista-RJ,16,1,5,0,1,4,1,8,meio
+2015,Primeira fase,5,Nova Iguaçu,15,1,5,0,1,4,6,12,rebaixamento
+2015,Primeira fase,5,Boavista-RJ,16,1,5,0,1,4,1,8,rebaixamento
 2015,Primeira fase,6,Botafogo,1,16,6,5,1,0,15,3,meio
 2015,Primeira fase,6,Flamengo,2,14,6,4,2,0,15,4,meio
 2015,Primeira fase,6,Vasco,3,14,6,4,2,0,10,2,meio
@@ -2781,8 +2781,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,6,Tigres do Brasil,12,4,6,0,4,2,3,9,meio
 2015,Primeira fase,6,Barra Mansa,13,3,6,0,3,3,3,9,meio
 2015,Primeira fase,6,Bonsucesso,14,3,6,0,3,3,1,8,meio
-2015,Primeira fase,6,Nova Iguaçu,15,1,6,0,1,5,7,14,meio
-2015,Primeira fase,6,Boavista-RJ,16,1,6,0,1,5,1,9,meio
+2015,Primeira fase,6,Nova Iguaçu,15,1,6,0,1,5,7,14,rebaixamento
+2015,Primeira fase,6,Boavista-RJ,16,1,6,0,1,5,1,9,rebaixamento
 2015,Primeira fase,7,Botafogo,1,19,7,6,1,0,16,3,meio
 2015,Primeira fase,7,Vasco,2,17,7,5,2,0,12,2,meio
 2015,Primeira fase,7,Fluminense,3,15,7,5,0,2,13,6,meio
@@ -2797,8 +2797,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,7,Barra Mansa,12,4,7,0,4,3,5,11,meio
 2015,Primeira fase,7,Tigres do Brasil,13,4,7,0,4,3,3,10,meio
 2015,Primeira fase,7,Bonsucesso,14,4,7,0,4,3,1,8,meio
-2015,Primeira fase,7,Boavista-RJ,15,2,7,0,2,5,1,9,meio
-2015,Primeira fase,7,Nova Iguaçu,16,1,7,0,1,6,7,18,meio
+2015,Primeira fase,7,Boavista-RJ,15,2,7,0,2,5,1,9,rebaixamento
+2015,Primeira fase,7,Nova Iguaçu,16,1,7,0,1,6,7,18,rebaixamento
 2015,Primeira fase,8,Vasco,1,20,8,6,2,0,13,2,meio
 2015,Primeira fase,8,Botafogo,2,19,8,6,1,1,17,6,meio
 2015,Primeira fase,8,Fluminense,3,18,8,6,0,2,16,7,meio
@@ -2813,8 +2813,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,8,Resende,12,6,8,1,3,4,4,10,meio
 2015,Primeira fase,8,Barra Mansa,13,4,8,0,4,4,5,12,meio
 2015,Primeira fase,8,Bonsucesso,14,4,8,0,4,4,1,9,meio
-2015,Primeira fase,8,Boavista-RJ,15,2,8,0,2,6,3,13,meio
-2015,Primeira fase,8,Nova Iguaçu,16,2,8,0,2,6,7,18,meio
+2015,Primeira fase,8,Boavista-RJ,15,2,8,0,2,6,3,13,rebaixamento
+2015,Primeira fase,8,Nova Iguaçu,16,2,8,0,2,6,7,18,rebaixamento
 2015,Primeira fase,9,Vasco,1,23,9,7,2,0,14,2,meio
 2015,Primeira fase,9,Botafogo,2,22,9,7,1,1,20,6,meio
 2015,Primeira fase,9,Fluminense,3,21,9,7,0,2,19,7,meio
@@ -2829,8 +2829,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,9,Resende,12,6,9,1,3,5,4,11,meio
 2015,Primeira fase,9,Barra Mansa,13,4,9,0,4,5,6,14,meio
 2015,Primeira fase,9,Bonsucesso,14,4,9,0,4,5,1,12,meio
-2015,Primeira fase,9,Boavista-RJ,15,3,9,0,3,6,3,13,meio
-2015,Primeira fase,9,Nova Iguaçu,16,3,9,0,3,6,7,18,meio
+2015,Primeira fase,9,Boavista-RJ,15,3,9,0,3,6,3,13,rebaixamento
+2015,Primeira fase,9,Nova Iguaçu,16,3,9,0,3,6,7,18,rebaixamento
 2015,Primeira fase,10,Vasco,1,26,10,8,2,0,19,3,meio
 2015,Primeira fase,10,Botafogo,2,25,10,8,1,1,23,6,meio
 2015,Primeira fase,10,Flamengo,3,23,10,7,2,1,22,7,meio
@@ -2845,8 +2845,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,10,Boavista-RJ,12,6,10,1,3,6,6,14,meio
 2015,Primeira fase,10,Resende,13,6,10,1,3,6,4,14,meio
 2015,Primeira fase,10,Barra Mansa,14,4,10,0,4,6,7,17,meio
-2015,Primeira fase,10,Bonsucesso,15,4,10,0,4,6,1,13,meio
-2015,Primeira fase,10,Nova Iguaçu,16,3,10,0,3,7,8,23,meio
+2015,Primeira fase,10,Bonsucesso,15,4,10,0,4,6,1,13,rebaixamento
+2015,Primeira fase,10,Nova Iguaçu,16,3,10,0,3,7,8,23,rebaixamento
 2015,Primeira fase,11,Botafogo,1,28,11,9,1,1,24,6,meio
 2015,Primeira fase,11,Madureira,2,26,11,8,2,1,22,5,meio
 2015,Primeira fase,11,Flamengo,3,26,11,8,2,1,24,8,meio
@@ -2861,8 +2861,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,11,Tigres do Brasil,12,8,11,1,5,5,6,17,meio
 2015,Primeira fase,11,Bonsucesso,13,7,11,1,4,6,5,13,meio
 2015,Primeira fase,11,Barra Mansa,14,7,11,1,4,6,9,18,meio
-2015,Primeira fase,11,Boavista-RJ,15,6,11,1,3,7,6,18,meio
-2015,Primeira fase,11,Nova Iguaçu,16,3,11,0,3,8,9,25,meio
+2015,Primeira fase,11,Boavista-RJ,15,6,11,1,3,7,6,18,rebaixamento
+2015,Primeira fase,11,Nova Iguaçu,16,3,11,0,3,8,9,25,rebaixamento
 2015,Primeira fase,12,Botafogo,1,29,12,9,2,1,25,7,meio
 2015,Primeira fase,12,Flamengo,2,29,12,9,2,1,26,9,meio
 2015,Primeira fase,12,Vasco,3,29,12,9,2,1,22,6,meio
@@ -2877,8 +2877,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,12,Cabofriense,12,8,12,2,2,8,11,23,meio
 2015,Primeira fase,12,Bonsucesso,13,8,12,1,5,6,6,14,meio
 2015,Primeira fase,12,Barra Mansa,14,8,12,1,5,6,10,19,meio
-2015,Primeira fase,12,Boavista-RJ,15,6,12,1,3,8,7,20,meio
-2015,Primeira fase,12,Nova Iguaçu,16,6,12,1,3,8,10,25,meio
+2015,Primeira fase,12,Boavista-RJ,15,6,12,1,3,8,7,20,rebaixamento
+2015,Primeira fase,12,Nova Iguaçu,16,6,12,1,3,8,10,25,rebaixamento
 2015,Primeira fase,13,Flamengo,1,32,13,10,2,1,28,9,meio
 2015,Primeira fase,13,Botafogo,2,30,13,9,3,1,26,8,meio
 2015,Primeira fase,13,Madureira,3,30,13,9,3,1,24,6,meio
@@ -2893,8 +2893,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,13,Tigres do Brasil,12,9,13,1,6,6,7,19,meio
 2015,Primeira fase,13,Bonsucesso,13,8,13,1,5,7,6,16,meio
 2015,Primeira fase,13,Barra Mansa,14,8,13,1,5,7,12,23,meio
-2015,Primeira fase,13,Nova Iguaçu,15,7,13,1,4,8,10,25,meio
-2015,Primeira fase,13,Boavista-RJ,16,6,13,1,3,9,9,24,meio
+2015,Primeira fase,13,Nova Iguaçu,15,7,13,1,4,8,10,25,rebaixamento
+2015,Primeira fase,13,Boavista-RJ,16,6,13,1,3,9,9,24,rebaixamento
 2015,Primeira fase,14,Flamengo,1,35,14,11,2,1,31,9,meio
 2015,Primeira fase,14,Botafogo,2,33,14,10,3,1,30,9,meio
 2015,Primeira fase,14,Vasco,3,30,14,9,3,2,27,12,meio
@@ -2909,8 +2909,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,14,Tigres do Brasil,12,10,14,1,7,6,9,21,meio
 2015,Primeira fase,14,Cabofriense,13,9,14,2,3,9,11,26,meio
 2015,Primeira fase,14,Barra Mansa,14,8,14,1,5,8,13,26,meio
-2015,Primeira fase,14,Boavista-RJ,15,7,14,1,4,9,11,26,meio
-2015,Primeira fase,14,Nova Iguaçu,16,7,14,1,4,9,10,26,meio
+2015,Primeira fase,14,Boavista-RJ,15,7,14,1,4,9,11,26,rebaixamento
+2015,Primeira fase,14,Nova Iguaçu,16,7,14,1,4,9,10,26,rebaixamento
 2015,Primeira fase,15,Botafogo,1,36,15,11,3,1,31,9,meio
 2015,Primeira fase,15,Flamengo,2,36,15,11,3,1,31,9,meio
 2015,Primeira fase,15,Vasco,3,33,15,10,3,2,31,13,meio
@@ -2925,8 +2925,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,15,Bonsucesso,12,11,15,2,5,8,8,18,meio
 2015,Primeira fase,15,Tigres do Brasil,13,11,15,1,8,6,10,22,meio
 2015,Primeira fase,15,Barra Mansa,14,9,15,1,6,8,14,27,meio
-2015,Primeira fase,15,Boavista-RJ,15,8,15,1,5,9,12,27,meio
-2015,Primeira fase,15,Nova Iguaçu,16,8,15,1,5,9,10,26,meio
+2015,Primeira fase,15,Boavista-RJ,15,8,15,1,5,9,12,27,rebaixamento
+2015,Primeira fase,15,Nova Iguaçu,16,8,15,1,5,9,10,26,rebaixamento
 2016,Primeira fase,1,Vasco,1,3,1,1,0,0,4,1,meio
 2016,Primeira fase,1,Volta Redonda,2,3,1,1,0,0,3,1,meio
 2016,Primeira fase,1,Botafogo,3,3,1,1,0,0,2,0,meio
@@ -3834,7 +3834,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2023,1º Turno,1,Volta Redonda,9,1,1,0,1,0,0,0,meio
 2023,1º Turno,1,Botafogo,10,0,1,0,0,1,0,1,meio
 2023,1º Turno,1,Resende,11,0,1,0,0,1,0,2,meio
-2023,1º Turno,1,Portuguesa-RJ,12,0,1,0,0,1,1,4,meio
+2023,1º Turno,1,Portuguesa-RJ,12,0,1,0,0,1,1,4,rebaixamento
 2023,1º Turno,2,Fluminense,1,6,2,2,0,0,3,0,meio
 2023,1º Turno,2,Flamengo,2,4,2,1,1,0,4,1,meio
 2023,1º Turno,2,Bangu,3,4,2,1,1,0,3,2,meio
@@ -3846,7 +3846,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2023,1º Turno,2,Boavista-RJ,9,1,2,0,1,1,2,3,meio
 2023,1º Turno,2,Volta Redonda,10,1,2,0,1,1,1,2,meio
 2023,1º Turno,2,Nova Iguaçu,11,1,2,0,1,1,0,1,meio
-2023,1º Turno,2,Resende,12,0,2,0,0,2,0,3,meio
+2023,1º Turno,2,Resende,12,0,2,0,0,2,0,3,rebaixamento
 2023,1º Turno,3,Fluminense,1,9,3,3,0,0,4,0,meio
 2023,1º Turno,3,Flamengo,2,7,3,2,1,0,9,1,meio
 2023,1º Turno,3,Bangu,3,7,3,2,1,0,4,2,meio
@@ -3858,7 +3858,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2023,1º Turno,3,Portuguesa-RJ,9,3,3,1,0,2,2,5,meio
 2023,1º Turno,3,Madureira,10,2,3,0,2,1,0,1,meio
 2023,1º Turno,3,Boavista-RJ,11,1,3,0,1,2,3,5,meio
-2023,1º Turno,3,Nova Iguaçu,12,1,3,0,1,2,0,6,meio
+2023,1º Turno,3,Nova Iguaçu,12,1,3,0,1,2,0,6,rebaixamento
 2023,1º Turno,4,Fluminense,1,10,4,3,1,0,5,1,meio
 2023,1º Turno,4,Flamengo,2,8,4,2,2,0,10,2,meio
 2023,1º Turno,4,Vasco,3,8,4,2,2,0,5,1,meio
@@ -3870,7 +3870,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2023,1º Turno,4,Resende,9,3,4,1,0,3,3,9,meio
 2023,1º Turno,4,Boavista-RJ,10,2,4,0,2,2,4,6,meio
 2023,1º Turno,4,Madureira,11,2,4,0,2,2,0,3,meio
-2023,1º Turno,4,Nova Iguaçu,12,2,4,0,2,2,1,7,meio
+2023,1º Turno,4,Nova Iguaçu,12,2,4,0,2,2,1,7,rebaixamento
 2023,1º Turno,5,Flamengo,1,11,5,3,2,0,11,2,meio
 2023,1º Turno,5,Volta Redonda,2,10,5,3,1,1,11,6,meio
 2023,1º Turno,5,Fluminense,3,10,5,3,1,1,5,2,meio
@@ -3882,7 +3882,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2023,1º Turno,5,Nova Iguaçu,9,5,5,1,2,2,2,7,meio
 2023,1º Turno,5,Portuguesa-RJ,10,4,5,1,1,3,2,7,meio
 2023,1º Turno,5,Resende,11,4,5,1,1,3,3,9,meio
-2023,1º Turno,5,Boavista-RJ,12,2,5,0,2,3,4,8,meio
+2023,1º Turno,5,Boavista-RJ,12,2,5,0,2,3,4,8,rebaixamento
 2023,1º Turno,6,Flamengo,1,14,6,4,2,0,12,2,meio
 2023,1º Turno,6,Volta Redonda,2,13,6,4,1,1,12,6,meio
 2023,1º Turno,6,Vasco,3,11,6,3,2,1,11,3,meio
@@ -3894,7 +3894,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2023,1º Turno,6,Nova Iguaçu,9,6,6,1,3,2,2,7,meio
 2023,1º Turno,6,Portuguesa-RJ,10,5,6,1,2,3,3,8,meio
 2023,1º Turno,6,Resende,11,4,6,1,1,4,3,14,meio
-2023,1º Turno,6,Boavista-RJ,12,2,6,0,2,4,4,9,meio
+2023,1º Turno,6,Boavista-RJ,12,2,6,0,2,4,4,9,rebaixamento
 2023,1º Turno,7,Flamengo,1,17,7,5,2,0,14,2,meio
 2023,1º Turno,7,Vasco,2,14,7,4,2,1,13,3,meio
 2023,1º Turno,7,Botafogo,3,13,7,4,1,2,9,4,meio
@@ -3906,7 +3906,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2023,1º Turno,7,Audax Rio,9,6,7,1,3,3,5,9,meio
 2023,1º Turno,7,Nova Iguaçu,10,6,7,1,3,3,2,9,meio
 2023,1º Turno,7,Resende,11,4,7,1,1,5,3,16,meio
-2023,1º Turno,7,Boavista-RJ,12,2,7,0,2,5,4,13,meio
+2023,1º Turno,7,Boavista-RJ,12,2,7,0,2,5,4,13,rebaixamento
 2023,1º Turno,8,Flamengo,1,20,8,6,2,0,17,3,meio
 2023,1º Turno,8,Botafogo,2,16,8,5,1,2,11,4,meio
 2023,1º Turno,8,Fluminense,3,16,8,5,1,2,10,3,meio
@@ -3918,7 +3918,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2023,1º Turno,8,Portuguesa-RJ,9,9,8,2,3,3,7,10,meio
 2023,1º Turno,8,Nova Iguaçu,10,7,8,1,4,3,3,10,meio
 2023,1º Turno,8,Resende,11,4,8,1,1,6,3,17,meio
-2023,1º Turno,8,Boavista-RJ,12,2,8,0,2,6,6,16,meio
+2023,1º Turno,8,Boavista-RJ,12,2,8,0,2,6,6,16,rebaixamento
 2023,1º Turno,9,Flamengo,1,23,9,7,2,0,18,3,meio
 2023,1º Turno,9,Fluminense,2,19,9,6,1,2,13,3,meio
 2023,1º Turno,9,Vasco,3,17,9,5,2,2,17,6,meio
@@ -3930,7 +3930,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2023,1º Turno,9,Madureira,9,9,9,2,3,4,5,8,meio
 2023,1º Turno,9,Portuguesa-RJ,10,9,9,2,3,4,7,13,meio
 2023,1º Turno,9,Resende,11,4,9,1,1,7,3,18,meio
-2023,1º Turno,9,Boavista-RJ,12,2,9,0,2,7,7,20,meio
+2023,1º Turno,9,Boavista-RJ,12,2,9,0,2,7,7,20,rebaixamento
 2023,1º Turno,10,Flamengo,1,23,10,7,2,1,18,4,meio
 2023,1º Turno,10,Fluminense,2,22,10,7,1,2,18,3,meio
 2023,1º Turno,10,Vasco,3,20,10,6,2,2,18,6,meio
@@ -3942,7 +3942,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2023,1º Turno,10,Nova Iguaçu,9,10,10,2,4,4,4,11,meio
 2023,1º Turno,10,Madureira,10,9,10,2,3,5,5,14,meio
 2023,1º Turno,10,Boavista-RJ,11,5,10,1,2,7,8,20,meio
-2023,1º Turno,10,Resende,12,4,10,1,1,8,3,20,meio
+2023,1º Turno,10,Resende,12,4,10,1,1,8,3,20,rebaixamento
 2023,1º Turno,11,Fluminense,1,25,11,8,1,2,20,4,meio
 2023,1º Turno,11,Vasco,2,23,11,7,2,2,20,6,meio
 2023,1º Turno,11,Flamengo,3,23,11,7,2,2,19,6,meio
@@ -3954,7 +3954,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2023,1º Turno,11,Bangu,9,12,11,3,3,5,6,17,meio
 2023,1º Turno,11,Madureira,10,9,11,2,3,6,5,18,meio
 2023,1º Turno,11,Boavista-RJ,11,6,11,1,3,7,11,23,meio
-2023,1º Turno,11,Resende,12,4,11,1,1,9,3,22,meio
+2023,1º Turno,11,Resende,12,4,11,1,1,9,3,22,rebaixamento
 2024,1º Turno,1,Flamengo,1,3,1,1,0,0,4,0,meio
 2024,1º Turno,1,Vasco,2,3,1,1,0,0,2,0,meio
 2024,1º Turno,1,Nova Iguaçu,3,3,1,1,0,0,2,1,meio

@@ -232,7 +232,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 79 no total; quem mais teve: Nacional-PR (4), Toledo (4), Rio Branco-PR (3), Operário-PR (3), Paranavaí (3), Iguaçu (3), Cascavel CR (3), Paraná (3).
+**Rebaixamentos:** 87 no total; quem mais teve: Rio Branco-PR (4), Nacional-PR (4), Operário-PR (4), Iguaçu (4), Toledo (4), Paranavaí (3), Pato Branco (3), Cascavel CR (3).
 
 **Punições em pontos:**
 

@@ -220,7 +220,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 63 no total; quem mais teve: Avenida (5), Novo Hamburgo (4), Brasil de Pelotas (4), Esportivo-RS (4), Glória (3), Gaúcho (2), São Paulo-RS (2), Ypiranga-RS (2).
+**Rebaixamentos:** 68 no total; quem mais teve: Avenida (6), Novo Hamburgo (4), Brasil de Pelotas (4), Esportivo-RS (4), Glória (3), Riograndense (2), Gaúcho (2), São Paulo-RS (2).
 
 **Punições em pontos:**
 

@@ -293,7 +293,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 42 no total; quem mais teve: Estrela do Norte (4), Vitória-ES (3), São Mateus (3), Rio Branco de Venda Nova (2), Desportiva-ES (2), Cachoeiro (2), Pinheiros-ES (2), Serra (2).
+**Rebaixamentos:** 48 no total; quem mais teve: São Mateus (5), Estrela do Norte (4), Rio Branco de Venda Nova (3), Desportiva-ES (2), Cachoeiro (2), Vitória-ES (2), Pinheiros-ES (2), CTE Colatina (2).
 
 **Punições em pontos:**
 

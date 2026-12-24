@@ -223,7 +223,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 14 no total; quem mais teve: Ji-Paraná (3), Cruzeiro-RO (2), União Cacoalense (2), Genus (2), CAV (1), Grêmio (Pimenta Bueno) (1), Shallon (1), Pimentense (1).
+**Rebaixamentos:** 16 no total; quem mais teve: Ji-Paraná (3), Cruzeiro-RO (2), União Cacoalense (2), Pimentense (2), Genus (2), CAV (1), Grêmio (Pimenta Bueno) (1), Shallon (1).
 
 **Punições em pontos:**
 

@@ -238,7 +238,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 13 no total; quem mais teve: Tocantins-MA (1), Expressinho (1), Falcão (1), Lago Verde (1), Caxiense (1), Luminense (1), Chapadinha (1), Moto Club (1).
+**Rebaixamentos:** 22 no total; quem mais teve: Cordino (3), Chapadinha (2), Bacabal (2), Tuntum (2), Tocantins-MA (1), Expressinho (1), Falcão (1), Lago Verde (1).
 
 **Punições em pontos:**
 

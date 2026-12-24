@@ -225,7 +225,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 6 no total; quem mais teve: Rio Negro-AM (2), Libermorro (1), Holanda-AM (1), CDC da Amazônia (1), ASA-AM (1).
+**Rebaixamentos:** 10 no total; quem mais teve: Rio Negro-AM (3), Libermorro (1), Holanda-AM (1), CDC da Amazônia (1), ASA-AM (1), Operário-AM (1), Sul América (1), São Raimundo (1).
 
 **Punições em pontos:**
 

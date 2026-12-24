@@ -239,7 +239,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 5 no total; quem mais teve: Vasco da Gama-AC (1), Andirá-AC (1), Independência (1), Alto Acre (1), Náuas (1).
+**Rebaixamentos:** 12 no total; quem mais teve: Náuas (3), Andirá-AC (2), Vasco da Gama-AC (1), Independência (1), Alto Acre (1), Amax (1), Atlético-AC (1), ADESG (1).
 
 **Punições em pontos:**
 

@@ -7801,7 +7801,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2013,Primeira fase,1,Villa Nova-MG,8,1,1,0,1,0,1,1,meio
 2013,Primeira fase,1,América-MG,9,0,1,0,0,1,1,2,meio
 2013,Primeira fase,1,Nacional-MG,10,0,1,0,0,1,1,2,meio
-2013,Primeira fase,1,Tombense,11,0,1,0,0,1,1,2,meio
+2013,Primeira fase,1,Tombense,11,0,1,0,0,1,1,2,rebaixamento
 2013,Primeira fase,1,América T.O.,12,0,1,0,0,1,0,2,rebaixamento
 2013,Primeira fase,2,Atlético-MG,1,6,2,2,0,0,5,1,meio
 2013,Primeira fase,2,Cruzeiro,2,4,2,1,1,0,2,0,meio
@@ -7813,7 +7813,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2013,Primeira fase,2,Tupi,8,2,2,0,2,0,1,1,meio
 2013,Primeira fase,2,Villa Nova-MG,9,2,2,0,2,0,1,1,meio
 2013,Primeira fase,2,América-MG,10,1,2,0,1,1,1,2,meio
-2013,Primeira fase,2,Nacional-MG,11,1,2,0,1,1,1,2,meio
+2013,Primeira fase,2,Nacional-MG,11,1,2,0,1,1,1,2,rebaixamento
 2013,Primeira fase,2,América T.O.,12,0,2,0,0,2,1,4,rebaixamento
 2013,Primeira fase,3,Cruzeiro,1,7,3,2,1,0,4,1,meio
 2013,Primeira fase,3,Atlético-MG,2,6,3,2,0,1,6,3,meio
@@ -7825,7 +7825,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2013,Primeira fase,3,América T.O.,8,3,3,1,0,2,2,4,meio
 2013,Primeira fase,3,Araxá,9,3,3,1,0,2,2,5,meio
 2013,Primeira fase,3,Caldense,10,2,3,0,2,1,1,2,meio
-2013,Primeira fase,3,Guarani-MG,11,2,3,0,2,1,1,2,meio
+2013,Primeira fase,3,Guarani-MG,11,2,3,0,2,1,1,2,rebaixamento
 2013,Primeira fase,3,Nacional-MG,12,1,3,0,1,2,1,3,rebaixamento
 2013,Primeira fase,4,Cruzeiro,1,10,4,3,1,0,7,2,meio
 2013,Primeira fase,4,Atlético-MG,2,9,4,3,0,1,9,4,meio
@@ -7837,7 +7837,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2013,Primeira fase,4,Nacional-MG,8,4,4,1,1,2,5,3,meio
 2013,Primeira fase,4,Boa Esporte,9,4,4,1,1,2,4,6,meio
 2013,Primeira fase,4,Araxá,10,3,4,1,0,3,2,7,meio
-2013,Primeira fase,4,América T.O.,11,3,4,1,0,3,2,8,meio
+2013,Primeira fase,4,América T.O.,11,3,4,1,0,3,2,8,rebaixamento
 2013,Primeira fase,4,Guarani-MG,12,2,4,0,2,2,2,5,rebaixamento
 2013,Primeira fase,5,Cruzeiro,1,13,5,4,1,0,10,4,meio
 2013,Primeira fase,5,Atlético-MG,2,12,5,4,0,1,11,4,meio
@@ -7849,7 +7849,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2013,Primeira fase,5,Nacional-MG,8,5,5,1,2,2,6,4,meio
 2013,Primeira fase,5,Boa Esporte,9,4,5,1,1,3,5,8,meio
 2013,Primeira fase,5,Araxá,10,3,5,1,0,4,4,10,meio
-2013,Primeira fase,5,América T.O.,11,3,5,1,0,4,2,10,meio
+2013,Primeira fase,5,América T.O.,11,3,5,1,0,4,2,10,rebaixamento
 2013,Primeira fase,5,Guarani-MG,12,2,5,0,2,3,3,7,rebaixamento
 2013,Primeira fase,6,Cruzeiro,1,16,6,5,1,0,14,5,meio
 2013,Primeira fase,6,Atlético-MG,2,15,6,5,0,1,16,6,meio
@@ -7861,7 +7861,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2013,Primeira fase,6,América-MG,8,6,6,1,3,2,6,9,meio
 2013,Primeira fase,6,Guarani-MG,9,5,6,1,2,3,7,8,meio
 2013,Primeira fase,6,Boa Esporte,10,4,6,1,1,4,6,12,meio
-2013,Primeira fase,6,Araxá,11,3,6,1,0,5,4,12,meio
+2013,Primeira fase,6,Araxá,11,3,6,1,0,5,4,12,rebaixamento
 2013,Primeira fase,6,América T.O.,12,3,6,1,0,5,3,14,rebaixamento
 2013,Primeira fase,7,Cruzeiro,1,19,7,6,1,0,16,6,meio
 2013,Primeira fase,7,Atlético-MG,2,18,7,6,0,1,19,7,meio
@@ -7873,7 +7873,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2013,Primeira fase,7,Boa Esporte,8,7,7,2,1,4,7,12,meio
 2013,Primeira fase,7,Caldense,9,7,7,1,4,2,5,5,meio
 2013,Primeira fase,7,Guarani-MG,10,5,7,1,2,4,7,12,meio
-2013,Primeira fase,7,Araxá,11,3,7,1,0,6,4,13,meio
+2013,Primeira fase,7,Araxá,11,3,7,1,0,6,4,13,rebaixamento
 2013,Primeira fase,7,América T.O.,12,3,7,1,0,6,4,16,rebaixamento
 2013,Primeira fase,8,Cruzeiro,1,22,8,7,1,0,20,8,meio
 2013,Primeira fase,8,Atlético-MG,2,21,8,7,0,1,23,8,meio
@@ -7885,7 +7885,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2013,Primeira fase,8,Guarani-MG,8,8,8,2,2,4,8,12,meio
 2013,Primeira fase,8,Boa Esporte,9,8,8,2,2,4,8,13,meio
 2013,Primeira fase,8,Caldense,10,8,8,1,5,2,6,6,meio
-2013,Primeira fase,8,Araxá,11,3,8,1,0,7,4,16,meio
+2013,Primeira fase,8,Araxá,11,3,8,1,0,7,4,16,rebaixamento
 2013,Primeira fase,8,América T.O.,12,3,8,1,0,7,5,19,rebaixamento
 2013,Primeira fase,9,Cruzeiro,1,25,9,8,1,0,24,9,meio
 2013,Primeira fase,9,Atlético-MG,2,24,9,8,0,1,27,8,meio
@@ -7897,7 +7897,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2013,Primeira fase,9,Nacional-MG,8,8,9,2,2,5,11,12,meio
 2013,Primeira fase,9,Guarani-MG,9,8,9,2,2,5,11,16,meio
 2013,Primeira fase,9,Boa Esporte,10,8,9,2,2,5,8,17,meio
-2013,Primeira fase,9,Araxá,11,6,9,2,0,7,7,18,meio
+2013,Primeira fase,9,Araxá,11,6,9,2,0,7,7,18,rebaixamento
 2013,Primeira fase,9,América T.O.,12,6,9,2,0,7,7,20,rebaixamento
 2013,Primeira fase,10,Cruzeiro,1,28,10,9,1,0,29,9,meio
 2013,Primeira fase,10,Atlético-MG,2,24,10,8,0,2,28,10,meio
@@ -7909,7 +7909,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2013,Primeira fase,10,Guarani-MG,8,11,10,3,2,5,14,18,meio
 2013,Primeira fase,10,Boa Esporte,9,11,10,3,2,5,11,17,meio
 2013,Primeira fase,10,Nacional-MG,10,8,10,2,2,6,11,17,meio
-2013,Primeira fase,10,Araxá,11,6,10,2,0,8,9,21,meio
+2013,Primeira fase,10,Araxá,11,6,10,2,0,8,9,21,rebaixamento
 2013,Primeira fase,10,América T.O.,12,6,10,2,0,8,7,23,rebaixamento
 2013,Primeira fase,11,Cruzeiro,1,31,11,10,1,0,31,9,meio
 2013,Primeira fase,11,Atlético-MG,2,27,11,9,0,2,30,11,meio
@@ -7921,7 +7921,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2013,Primeira fase,11,América-MG,8,12,11,3,3,5,14,18,meio
 2013,Primeira fase,11,Nacional-MG,9,11,11,3,2,6,13,18,meio
 2013,Primeira fase,11,Boa Esporte,10,11,11,3,2,6,12,19,meio
-2013,Primeira fase,11,América T.O.,11,7,11,2,1,8,8,24,meio
+2013,Primeira fase,11,América T.O.,11,7,11,2,1,8,8,24,rebaixamento
 2013,Primeira fase,11,Araxá,12,6,11,2,0,9,10,23,rebaixamento
 2015,Primeira fase,1,Caldense,1,3,1,1,0,0,6,1,meio
 2015,Primeira fase,1,Atlético-MG,2,3,1,1,0,0,2,0,meio

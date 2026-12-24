@@ -581,10 +581,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2022
 
 - tabela publicada x jogos — 1º Turno / -: Real Ariquemes tabela [5, 0, 4, 1, 0, 10] jogos [11, 6, 3, 2, 15, 9] — a tabela conta 5 jogos e as fontes trazem 11
+- rebaixados pelo nome escrito no texto da página: Pimentense
 
 ### 2023
 
 - jogos do Futebol Nacional (36): a página do Futebol Nacional (atualizada em 13/03/2023, só a 1ª fase até a 4ª rodada) tem 12 dos 36 jogos do Futebol Nacional (D-60)
+- rebaixados pela regra escrita na página (os últimos da classificação final): Rondoniense
 
 ### 2024
 

@@ -224,7 +224,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 32 no total; quem mais teve: Auto Esporte (4), Atlético-PB (3), Nacional de Cabedelo (2), Santa Cruz-PB (2), Perilima (2), Desportiva Guarabira (2), Queimadense (2), Esporte de Patos (2).
+**Rebaixamentos:** 39 no total; quem mais teve: Auto Esporte (5), Perilima (3), Desportiva Guarabira (3), Atlético-PB (3), Nacional de Cabedelo (2), Santa Cruz-PB (2), Internacional-PB (2), Queimadense (2).
 
 **Punições em pontos:**
 

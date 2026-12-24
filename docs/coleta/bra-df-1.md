@@ -702,6 +702,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2016
 
 - jogos do Futebol Nacional (80): a página do Futebol Nacional só tem a 1ª rodada (8 jogos); o Futebol Nacional tem 80
+- rebaixados pela regra escrita na página (os últimos da classificação final): Cruzeiro-DF, SESP Brasília
 
 ### 2017
 
@@ -726,6 +727,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2022
 
 - jogos do Futebol Nacional (59): a página do Futebol Nacional para na 1ª rodada da 2ª fase, sem a final (48 jogos); o Futebol Nacional tem 59
+- rebaixados pela regra escrita na página (os últimos da classificação final): Luziânia, Unaí EC
 
 ### 2023
 
@@ -792,6 +794,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2026
 
 - 1 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
+- rebaixados pelo nome escrito no texto da página: ARUC, Brasília
 
 ## Identidade dos clubes
 
