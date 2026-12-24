@@ -35,19 +35,17 @@ tabelas da Wikipédia (casado com a tabela da RSSSF pelos números) e pelo códi
     to its current name in 2005"), e as tabelas da Wikipédia de 2002 a 2005 ligam o "Ansol Kulob" ao Ravshan;
     ≠ Ravshan Zafarobod (2022, outro clube, de Zafarobod);
   - Istaravshan = Istravshan Ura-Tyube (1992 a 1999) = Istravshan Uroteppa (2003) = FK Uroteppa (2004: "Istravshan
-    Uroteppa renamed FK Uroteppa") = Istaravshan (2012 e 2013, e de 2019 em diante): o artigo "FC Istaravshan" dá os nomes
-    em sequência ("1992–1995: Istaravshan; 1999: Istaravshan; 2004: Uroteppa; 2009–: Istaravshan") e diz que o clube
-    "was folded in 2013, but has since reformed"; a confirmar (fechou depois de 2013 e voltou em 2019);
-    ≠ Daleron-Uroteppa (2014 e 2015: "formed of the players who left FK Istaravshan", que "were awarded their place in
-    the Tajik League" quando o Istaravshan fechou; vaga transferida, outro clube);
+    Uroteppa renamed FK Uroteppa") = Istaravshan (2012 e 2013): o artigo "FC Istaravshan" dá os nomes em sequência
+    ("1992–1995: Istaravshan; 1999: Istaravshan; 2004: Uroteppa; 2009–: Istaravshan"); a volta de 2017 é outro clube
+    (refundação, abaixo); ≠ Daleron-Uroteppa (2014 e 2015: "formed of the players who left FK Istaravshan", que "were
+    awarded their place in the Tajik League" quando o Istaravshan fechou; vaga transferida, outro clube);
   - Panjsher Balkh = SKA-Panjsher/"SKA Pyanjsher" (1997; nos jogos de 1997, também só "SKA") = Panjsher/Pyanjsher
     Kolkhozabad = Pandzhsher (Dzhaloliddin Balkh) = Panjsher (Balx): Kolkhozabad passou a se chamar Jaloliddin Balkhi
     (Balkh); o artigo "FC Panjshir" ("made their debut in the Tajik League under the name SKA-Panjsher. From 1998 to 2003
     the club used the name Panjsher");
-  - Hulbuk Vose = Khulbuk Vose (1993 a 1996) = Ranjbar Vose/Vosse (1997 a 1999) = FC Hulbuk (2025): o artigo "FC Hulbuk"
-    ("founded in the town of Vose in 1992 ... In 1997, the club changed its name to Randzhbar Vose ... at the end of the
-    1999 season, the club was dissolved. It was reactivated in 2005 under its historical name"); a confirmar (a parada
-    de 2000 a 2004); ≠ Fayzkand Hulbuk (de 2020 a 2023, outro clube);
+  - Hulbuk Vose = Khulbuk Vose (1993 a 1996) = Ranjbar Vose/Vosse (1997 a 1999): o artigo "FC Hulbuk" ("founded in the
+    town of Vose in 1992 ... In 1997, the club changed its name to Randzhbar Vose"); o FC Hulbuk de 2025 é outro clube
+    (refundação, abaixo); ≠ Fayzkand Hulbuk (de 2020 a 2023, outro clube);
   - Varzob Dushanbe = BDA Dushanbe (2002 a 2004): o artigo "Varzob Dushanbe" ("Formed in 1996 as Varzob Dushanbe, the
     club changed to their current name [BDA] in 2001"), e as tabelas da Wikipédia de 2002 a 2004 ligam o BDA a ele;
   - Parvoz Bobojon Ghafurov = Aviator Chkalovsk (2003) = Aviator Bobojon Gafurov (2004: "Aviator relocated from Chkalovsk
@@ -75,16 +73,43 @@ tabelas da Wikipédia (casado com a tabela da RSSSF pelos números) e pelo códi
     RSSSF dá "Bokhtar Pyanj" e a tabela "Bakhtiyer Pyanj", o mesmo clube; Pyandzh = Pyanj = Panj);
   - Khuja Karim Gozimalik = Khoja Karimov Gazimalik (1998) = Khuja Karim Gazimalik/Gozimalik (1999 a 2002) = Safarbek
     Karim Gozimalik (2003) = Safarbek Karimov Gozimalik (2004: "Safarbek Karimov is owned by the President of Tajikistan
-    Football Federation Huja Karimov"); a confirmar (a mesma cidade e o mesmo dono, sem nota de troca de nome);
-  - Umed Dushanbe = Samar-Umed Dushanbe (2003); a confirmar (o mesmo nome, com o do patrocinador na frente);
+    Football Federation Huja Karimov"); confirmado em 24/12/2026 pela "История футбольных клубов"
+    (lena-dvorkina.narod.ru, Tajik.html, cópia do Archive de 13/08/2016): um clube só, «Сафарбек Каримов» (Гозималик)
+    1998-2004, com o nome «Худжа Каримов» de 1998 a 2002 e «Сафарбек Каримов» em 2003 e 2004;
+  - Umed Dushanbe = Samar-Umed Dushanbe (2003); confirmado em 24/12/2026 pela Wikipédia em tajique ("Самар-Умед"):
+    "Соли 2003 номи худро ба «Самар-Умед» Душанбе иваз кард" (em 2003 trocou o nome para Samar-Umed);
   - Hima Dushanbe = HIMA Dushanbe; Saroykamar Panj = FK Saroy-Kamar; Guardia Dushanbe = Gvardia (Wikipédia 2009);
     Khayr Vahdat = Xayr Vahdat; Kuktosh Rudaki = Köktosh (Rödaki) = Kuktoş (Rudaki); Eskhata Khujand = Esxata Xujand;
     Dushanbe-83 = Duşanbe-83 (2020) = Duşanbe (2021).
+- mudança de cidade, o mesmo clube (D-29 a 1, com a cidade de cada época na observação da classificação,
+  explicacoes.CIDADE_EPOCA):
+  - Saykhun Chkalovsk = Saikhun Khodjent (1992, em Khujand) = Saykhun Chkalovsk (1993 a 1995, na vizinha Chkalovsk):
+    decisão do Guilherme de 24/12/2026, pela Wikipédia ru ("Сайхун (футбольный клуб)": "Клуб основан не позднее 1992
+    года, в котором представлял Худжанд ... В 1993-1995 годах представлял соседний Чкаловск"; "1992 — «Сайхун»
+    (Худжанд). 1993-1995 — «Сайхун» (Чкаловск)") e pela "История футбольных клубов" (Tajik.html), que traz um clube
+    só, «Сайхун» (Чкаловск) 1992-1995 ("1992 — по данным rsssf команда представляла Худжанд").
+- refundação, outro clube (D-29 a 2; como o Kokand 1912 do uzb-1, D-135 a, e o Pamir Dushanbe, abaixo; decisão do
+  Guilherme de 24/12/2026); o clube de hoje se diz o mesmo, e a nota vai na classificação dos dois
+  (explicacoes.NOTA_CLUBE):
+  - Istaravshan (1992 a 2013) ≠ Istaravshan (2017), de 2019 em diante: a Wikipédia ru ("Истаравшан (футбольный
+    клуб)") diz "в конце 2013 года прекратил существование из-за банкротства. Место «Истаравшана» в чемпионате
+    Таджикистана было передано землякам из «Далерон-Уротеппа» ... В 2017 году клуб вновь вернулся" (deixou de existir
+    por falência, a vaga foi para o Daleron e o clube voltou em 2017); o artigo en: "was folded in 2013, but has since
+    reformed";
+  - Hulbuk Vose (1993 a 1999) ≠ Hulbuk (2005), o FC Hulbuk de 2025: as Wikipédias en ("FC Hulbuk": "at the end of the
+    1999 season, the club was dissolved. It was reactivated in 2005 under its historical name") e tg ("Ҳулбук": "Пас аз
+    анҷоми мавсими соли 1999, бошгоҳ барҳам дода шуд ... соли 2005 ... дубора фаъол шуд"; "2000: барҳам хурда буд")
+    e o footballfacts do Ranjbar ("Ликвидирован" em 2000).
 - separados:
   - Pamir Dushanbe (1992 a 1995, campeão em 1992 e 1995) ≠ CSKA Pamir Dushanbe: a RSSSF de 1996 diz que o Pamir "does not
     exist anymore, all players moved to Uzbekistan", e o artigo do CSKA Pamir diz que o clube "was dissolved" e "was
     recreated" em 1997 pelo Ministério da Defesa (refundação, outro clube pela D-29 a); a lista de campeões da RSSSF conta
-    os 2 títulos do "Pomir Dushanbe" à parte; a Wikipédia dá os 2 títulos ao CSKA Pamir (fica a confirmar);
+    os 2 títulos do "Pomir Dushanbe" à parte; a Wikipédia dá os 2 títulos ao CSKA Pamir. Confirmado separado em
+    24/12/2026 pela "История футбольных клубов" (lena-dvorkina.narod.ru, Tajik.html, cópia do Archive de 13/08/2016):
+    "1996 — футбольный клуб расформирован, ведущие игроки переехали в Узбекистан; 1998 — футбольный клуб воссоздан при
+    спонсорстве Министерства обороны под названием ФК «СКА ПВО Памир»" (dissolvido e recriado: refundação, como o
+    Kokand 1912). As Wikipédias em russo e em tajique contam a mesma linha sem a palavra "dissolvido" ("на грани
+    распада", à beira do fim), mas sem fonte na seção; os 2 títulos ficam com o Pamir Dushanbe;
   - CSKA Dushanbe (SKA Dushanbe 1995 e 1996, "former D2"; CSKA Dushanbe de 2004 a 2006) ≠ CSKA Pamir Dushanbe: em 2005 e
     2006 os dois jogaram a liga; o artigo "CSKA Dushanbe" diz que ele "was merged into CSKA Pamir Dushanbe" depois de 2006
     (a fusão ficou com a história do CSKA Pamir); as tabelas da Wikipédia ligam o "SKA Dushanbe" de 1995 e 1996 ao CSKA
@@ -94,8 +119,6 @@ tabelas da Wikipédia (casado com a tabela da RSSSF pelos números) e pelo códi
     merging with Pamir in 2017 to become Lokomotiv-Pamir" (refundação e fusão com outro nome: outro clube);
   - Dushanbe-83 ≠ Eskhata Khujand: o artigo do Eskhata diz "formerly known as FC Dushanbe-83", mas em 2021 os dois
     jogaram a liga (a RSSSF tem "Duşanbe (Duşanbe)" e "Esxata (Xuçand)" na mesma tabela);
-  - Saikhun Khodjent (1992) ≠ Saykhun Chkalovsk (1993 a 1995): a Wikipédia liga as linhas a artigos diferentes, e a cidade
-    é outra (a confirmar);
   - Pakhtakor Proletarsk (1992 a 1996) ≠ Pakhtakor Dushanbe (1994 a 1996) ≠ Pakhtakor Kabadian (1997; nos jogos de 1997,
     só "Pakhtakor"); Farrukh Hisor (2002 e 2003) ≠ Shodmon Hisor, sem fonte que ligue os dois;
   - Daleron-Uroteppa ≠ Istaravshan; Fayzkand Hulbuk ≠ Hulbuk Vose; Ravshan Zafarobod ≠ Ravshan Kulob; Sardor Tursunzoda
@@ -127,8 +150,10 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Guardia Dushanbe": ("Dushanbe", "Dushanbe", "TJK"),
     "Hima Dushanbe": ("Dushanbe", "Dushanbe", "TJK"),
     "Hosilot Farkhor": ("Farkhor", "Khatlon", "TJK"),
+    "Hulbuk (2005)": ("Vose", "Khatlon", "TJK"),
     "Hulbuk Vose": ("Vose", "Khatlon", "TJK"),
     "Istaravshan": ("Istaravshan", "Sughd", "TJK"),
+    "Istaravshan (2017)": ("Istaravshan", "Sughd", "TJK"),
     "Istiqlol": ("Dushanbe", "Dushanbe", "TJK"),
     "Javonon": ("", "", "TJK"),
     "Kand Kanibadam": ("Konibodom", "Sughd", "TJK"),
@@ -151,7 +176,6 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Ravshan Zafarobod": ("Zafarobod", "Sughd", "TJK"),
     "Regar-TadAZ": ("Tursunzoda", DRS, "TJK"),
     "Saddam Sarband": ("Sarband", "Khatlon", "TJK"),
-    "Saikhun Khodjent": ("Khujand", "Sughd", "TJK"),
     "Sardor Tursunzoda": ("Tursunzoda", DRS, "TJK"),
     "Saroykamar Panj": ("Panj", "Khatlon", "TJK"),
     "Saykhun Chkalovsk": ("Chkalovsk (Buston)", "Sughd", "TJK"),
@@ -202,7 +226,7 @@ REGRAS: list[tuple[str, str]] = [
     (rf"^(oriyon|oriyono|orieno){CID}$", "Oriyono Dushanbe"),
     (rf"^(sitora|khitora){CID}$", "Sitora Dushanbe"),
     (rf"^sokhibkor{CID}$", "Sokhibkor Dushanbe"),
-    (rf"^saikhun{CID}$", "Saikhun Khodjent"),
+    (rf"^saikhun{CID}$", "Saykhun Chkalovsk"),   # 1992, em Khujand (decisão de 24/12/2026)
     (rf"^saykhun{CID}$", "Saykhun Chkalovsk"),
     (rf"^pakhtakor proletarsk$", "Pakhtakor Proletarsk"),
     (rf"^pakhtakor dushanbe$", "Pakhtakor Dushanbe"),
@@ -266,6 +290,10 @@ def _pela_temporada(k: str, tp: str | None) -> str | None:
     return None
 
 
+# refundação (decisão do Guilherme de 24/12/2026): clube de antes -> (1º ano do refundado, refundado)
+REFUNDADO = {"Istaravshan": (2017, "Istaravshan (2017)"), "Hulbuk Vose": (2005, "Hulbuk (2005)")}
+
+
 def clube(nome: str, tp: str | None = None) -> str | None:
     """Nome de exibição da grafia `nome` na temporada `tp`."""
     k = chave(nome)
@@ -274,5 +302,8 @@ def clube(nome: str, tp: str | None = None) -> str | None:
         return c
     for rx, c in REGRAS:
         if re.search(rx, k):
+            ano = int(tp[:4]) if tp and tp[:4].isdigit() else 0
+            if c in REFUNDADO and ano >= REFUNDADO[c][0]:
+                return REFUNDADO[c][1]
             return c
     return None

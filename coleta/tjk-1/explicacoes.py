@@ -11,6 +11,8 @@
   com a divergência.
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada (a chave
   "temporada/assunto" para uma segunda nota).
+- NOTA_CLUBE, CIDADE_EPOCA: notas de todas as linhas de um clube e a cidade de cada época (D-29 a 1), na observação da
+  classificação (notas_clube junta as duas).
 """
 from __future__ import annotations
 
@@ -39,8 +41,8 @@ CONSERTA_TEXTO: dict = {
 # os jogos dados que a página não lista um a um: temporada -> {"clube" (o que perdeu todos), "pro", "contra" (o placar
 # dado, do lado dele), "nota" (o texto da RSSSF), "motivo"}
 DADOS_SEM_LISTA: dict = {}
-_DALERON = ("o ogol dá o mesmo código (314221) ao Daleron-Uroteppa de 2014 e 2015 e ao Istaravshan (2019 em diante) e chama "
-            "os dois de \"Istaravshan\"; a RSSSF (\"Daleron-Öroteppa Istaravshan\") e a Wikipédia (o artigo \"FK "
+_DALERON = ("o ogol dá o mesmo código (314221) ao Daleron-Uroteppa de 2014 e 2015 e ao Istaravshan (2017), de 2019 em "
+            "diante, e chama os dois de \"Istaravshan\"; a RSSSF (\"Daleron-Öroteppa Istaravshan\") e a Wikipédia (o artigo \"FK "
             "Daleron-Uroteppa\": formado pelos jogadores que saíram do FK Istaravshan, ficou com a vaga dele na liga) o "
             "separam (clubes_tjk.py)")
 OGOL_CORRIGE: dict = {
@@ -88,3 +90,30 @@ TABELA_RSSSF: dict = {
     "2026": "a Wikipédia põe o Ravshan Kulob em 6º, o Vakhsh em 7º e o Barkchi em 8º (os três com 30 pontos); a RSSSF os "
             "ordena pelo confronto direto (Vakhsh 7, Barkchi 5, Ravshan 4 pontos entre eles): fica a ordem da RSSSF",
 }
+# refundação, dois clubes (D-29 a 2; como o Kokand 1912 do uzb-1, D-135 a, e o Pamir Dushanbe; decisão do Guilherme de
+# 24/12/2026): a nota nos dois
+_ISTARAVSHAN = ("o Istaravshan de hoje, o Istaravshan (2017), se diz o mesmo clube do Istaravshan de 1992 a 2013 (o artigo "
+                "\"FC Istaravshan\"), mas o clube deixou de existir por falência no fim de 2013 e voltou em 2017 (Wikipédia "
+                "ru: \"прекратил существование из-за банкротства\", \"В 2017 году клуб вновь вернулся\"; a vaga foi para o "
+                "Daleron-Uroteppa): dois cadastros pela regra da refundação (D-29 a; decisão do Guilherme de 24/12/2026)")
+_HULBUK = ("o Hulbuk de hoje, o Hulbuk (2005), se diz o mesmo clube do Hulbuk Vose de 1993 a 1999 (o artigo \"FC Hulbuk\"), "
+           "mas o clube foi dissolvido no fim de 1999 e reativado em 2005 (Wikipédias en e tg: \"the club was dissolved. It "
+           "was reactivated in 2005\"; footballfacts: \"Ликвидирован\" em 2000): dois cadastros pela regra da refundação "
+           "(D-29 a; decisão do Guilherme de 24/12/2026)")
+NOTA_CLUBE = {"Istaravshan": _ISTARAVSHAN, "Istaravshan (2017)": _ISTARAVSHAN, "Hulbuk Vose": _HULBUK,
+              "Hulbuk (2005)": _HULBUK}
+# D-29 a 1: cidade de cada época (o clubes.csv tem a última): clube -> [(de, até, cidade, prova)]
+CIDADE_EPOCA = {
+    "Saykhun Chkalovsk": [(1992, 1992, "Khujand", "RSSSF 1992: \"Saikhun Khodjent\"; Wikipédia ru \"Сайхун\": \"1992 — "
+                                                  "«Сайхун» (Худжанд). 1993-1995 — «Сайхун» (Чкаловск)\"; o mesmo clube, "
+                                                  "decisão do Guilherme de 24/12/2026")],
+}
+
+
+def notas_clube(tp: str, c: str) -> list[str]:
+    """As notas de uma linha da classificação: a do clube (NOTA_CLUBE) e a cidade da época (CIDADE_EPOCA)."""
+    a = int(tp[:4]) if tp[:4].isdigit() else 0
+    notas = [NOTA_CLUBE[c]] if c in NOTA_CLUBE else []
+    notas += [f"cidade do clube nesta temporada: {cid} ({prova})" for de, ate, cid, prova in CIDADE_EPOCA.get(c, [])
+              if de <= a <= ate]
+    return notas

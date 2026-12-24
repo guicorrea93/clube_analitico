@@ -25,6 +25,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 import ler_rsssf as L  # noqa: E402
+from explicacoes import notas_clube  # noqa: E402
 
 SF1, SF2 = "Fase regular", "Fase final"
 GT, GR = "Grupo do título", "Grupo do rebaixamento"
@@ -153,7 +154,7 @@ def edicao(of: dict, I) -> dict:
                          "derrotas": x["d"], "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"],
                          "ajuste_pontos": ajuste or "", "situacao": "campeao" if x["clube"] == camp else "rebaixado" if caiu else "",
                          "fonte": "RSSSF (a tabela final do grupo, com os pontos das duas fases)",
-                         "observacao": grupo.lower()})
+                         "observacao": "; ".join([grupo.lower(), *notas_clube(tp, x["clube"])])})
     if camp and r["clf"] and r["clf"][0]["clube"] != camp:
         r["difs"].append(f"o campeão da lista ({camp}) não é o 1º do grupo do título ({r['clf'][0]['clube']})")
     n1, n2 = len(finais[1][2]), len(finais[2][2])
