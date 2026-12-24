@@ -5,6 +5,7 @@
 - OGOL_CORRIGE: clubes com o nome errado no calendário do ogol: chave (temporada, nome no ogol) -> {"clube", "motivo"}.
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada.
 - DATA_CORRIGE: datas da RSSSF trocadas por outra fonte: chave (temporada, mandante, visitante) -> (data, motivo).
+- CIDADE_EPOCA: a cidade de cada época (D-29 a 1), na observação da classificação: clube -> [(de, até, cidade, prova)].
 """
 from __future__ import annotations
 
@@ -31,11 +32,11 @@ CONSERTA_TEXTO: dict = {
 }
 OGOL_CORRIGE: dict = {
     ("2009", "Tainan City"): {
-        "clube": "Taipei PEC",
+        "clube": "Tainan City",
         "motivo": "o ogol põe o nome atual do código 89126 (Tainan City) no Tainan County de 2009, que a RSSSF diz ser o "
                   "Hun Sing (o time do Taipei Physical Education College) com o nome do condado (\"Hun Sing were renamed "
                   "Tainan County\") e que em 2010 virou o Taipei PEC asics; os 15 jogos casam com os do Tainan County da "
-                  "RSSSF"},
+                  "RSSSF; é o mesmo clube do Tainan City de hoje (decisão do Guilherme de 24/12/2026)"},
     ("2019", "Taichung City"): {
         "clube": "Taipei Red Lions",
         "motivo": "o ogol de 2019 chama de \"Taichung City\" (o código 92662, o do Taichung City de 2013 e 2014) o 8º clube, "
@@ -43,6 +44,15 @@ OGOL_CORRIGE: dict = {
                   "(1-0 Ming Chuan em 14/04, 1-2 Taipower em 28/04...)"},
 }
 DATA_CORRIGE: dict = {}
+# o Tainan City foi o Taipei PEC (decisão do Guilherme de 24/12/2026; provas no clubes_tpe.py)
+CIDADE_EPOCA: dict = {
+    "Tainan City": [(1983, 2007, "Taipei", "o Taipei Physical Education College (RSSSF)"),
+                    (2008, 2009, "condado de Tainan", "Hun Sing em 2008 (\"南縣鴻鑫\" na Intercity de 2008, ligado ao "
+                                                      "臺北市立體育學院: lista de campeões da Wikipédia zh) e Tainan "
+                                                      "County em 2009 (RSSSF: \"Hun Sing were renamed Tainan County\")"),
+                    (2010, 2011, "Taipei", "Taipei PEC asics e Taipei PEC Hung H (\"北體Asics\" e \"北體鴻鑫\", "
+                                           "Wikipédia zh 2010 e 2011)")],
+}
 # notas da RSSSF sobre a própria tabela, e as diferenças que ficam com as outras fontes (por que fica o placar da RSSSF):
 # temporada (ou "temporada/assunto") -> texto. Em todas as temporadas com jogos a tabela calculada dos jogos da RSSSF é
 # igual à tabela final da RSSSF, e de 2018 em diante a tabela final da RSSSF é igual à da Wikipédia (a da federação).

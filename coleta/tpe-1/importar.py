@@ -36,7 +36,7 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_tpe import CLUBES, clube  # noqa: E402
-from explicacoes import CONSERTA_TEXTO, DATA_CORRIGE, OGOL_CORRIGE, TABELA_RSSSF  # noqa: E402
+from explicacoes import CIDADE_EPOCA, CONSERTA_TEXTO, DATA_CORRIGE, OGOL_CORRIGE, TABELA_RSSSF  # noqa: E402
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -545,6 +545,10 @@ def main() -> None:
         for c in r["clf"]:
             if c["clube"] in SUB23 and not c["observacao"]:
                 c["observacao"] = SUB23[c["clube"]]
+            for de, ate, cidade, prova in CIDADE_EPOCA.get(c["clube"], []):   # D-29 a 1
+                if de <= ini <= ate:
+                    c["observacao"] = "; ".join(x for x in (c["observacao"], f"cidade do clube nesta temporada: {cidade} "
+                                                                             f"({prova})") if x)
             cf_l.append(dict(c, temporada=tp))
             usados.add(c["clube"])
         for p in r["pub"]:

@@ -36,12 +36,13 @@ Taichung Rock), nenhum repetido em outro país. Identidade pela regra D-29 a (mo
 Tatung = Ta Tung = Taiwan Shihu / Leopard Cat (2022 a 2024/25); Taipower = Taiwan Power Company; Flying Camel = Fei To;
 National Sports Training Center = Lu Kuang (Army) = Fubon Financial (2006) = Chateau Kenting (2007) = NSTC; National
 Taiwan University of Sport = Taiwan PEC (o college provincial de educação física de Taichung) = Molten Tso I = Chia Cheng
-Hsin = Kaohsiung Yaoti (o campeão de 2009) = Hasus TSU = TSU = Taichung City (2013) = Taiwan University; Taipei PEC = Hun
-Sing = Tainan County (2009) = Taipei PEC asics / Hung H; Ming Chuan University = Jing-feng (a confirmar) = Bros (2008);
-Tainan City = Taiwan Steel (o de 2012 a 2014 incluído, a confirmar); Hang Yuan = Air Source Development / Utilities =
-Fujen University; Taipei Red Lions = FC Taicheng; Taipei Elite = Taipei Flight Skywalkers = Taipei Tianlong (outro clube:
-assumiu a licença dos Red Lions em 2021); separados: Taipei County (Hanchuang, 2009 e 2010), Taichung City (2015/16),
-China Steel e Fubon Financial (a seleção sub-23).
+Hsin = Kaohsiung Yaoti (o campeão de 2009) = Hasus TSU = TSU = Taichung City (2013) = Taiwan University; Tainan City =
+Taipei PEC = Hun Sing = Tainan County (2009) = Taipei PEC asics / Hung H = Taiwan Steel (a cidade de cada época na
+observação: Taipei, o condado de Tainan em 2008 e 2009, Tainan de 2012 em diante); Ming Chuan University = Bros (2008) =
+Taipei County Hanchuang (2009); Hang Yuan = Air Source Development / Utilities = Fujen University; Taipei Red Lions = FC
+Taicheng; Taipei Elite = Taipei Flight Skywalkers = Taipei Tianlong (outro clube: assumiu a licença dos Red Lions em
+2021); separados: Jing-feng (1989 a 1993), Taipei County (2010), Taichung City (2015/16), China Steel e Fubon Financial
+(a seleção sub-23). Decisões do Guilherme de 24/12/2026 (Tainan City, Jing-feng, Hanchuang).
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2008, 2018, 2020); o jogo abandonado fica de fora e o
 jogo de novo entra (2025/26), ou entra o resultado do jogo terminado em outro dia (2020). Jogos: a RSSSF (as rodadas, com
@@ -89,7 +90,7 @@ matriz de resultados da Wikipédia e os das caixas de jogo.
 | 2007 | 4 | 12 | 41 | 41 | RSSSF | Taipower | National Sports Training Center |
 | 2008 | 8 | 56 | 157 | 0 | RSSSF | Taipower | Tatung |
 | 2009 | 6 | 45 | 166 | 0 | RSSSF | National Taiwan University of Sport | Taipower |
-| 2010 | 9 | 51 | 204 | 0 | RSSSF | Taipower | Taipei PEC |
+| 2010 | 9 | 51 | 204 | 0 | RSSSF | Taipower | Tainan City |
 | 2011 | 7 | 42 | 210 | 0 | RSSSF | Taipower | Tatung |
 | 2012 | 7 | 42 | 165 | 0 | RSSSF | Taipower | Tatung |
 | 2013 | 8 | 56 | 250 | 0 | RSSSF | Tatung | Taipower |
@@ -278,10 +279,10 @@ matriz de resultados da Wikipédia e os das caixas de jogo.
 - 1 data(s) do ogol a mais de um dia da da RSSSF (fica a da RSSSF).
 - em 8 dos 15 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade).
 - 9 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia).
-- ogol: o ogol põe o nome atual do código 89126 (Tainan City) no Tainan County de 2009, que a RSSSF diz ser o Hun Sing (o time do Taipei Physical Education College) com o nome do condado ("Hun Sing were renamed Tainan County") e que em 2010 virou o Taipei PEC asics; os 15 jogos casam com os do Tainan County da RSSSF.
+- ogol: o ogol põe o nome atual do código 89126 (Tainan City) no Tainan County de 2009, que a RSSSF diz ser o Hun Sing (o time do Taipei Physical Education College) com o nome do condado ("Hun Sing were renamed Tainan County") e que em 2010 virou o Taipei PEC asics; os 15 jogos casam com os do Tainan County da RSSSF; é o mesmo clube do Tainan City de hoje (decisão do Guilherme de 24/12/2026).
 - Wikipédia (tabela): 6 iguais, 0 diferentes.
 - ogol: 36 iguais, 9 diferentes.
-- Diferenças: 2009-10-10 National Taiwan University of Sport 1-0 Taipower (ogol 0-1, 2009-10-09); 2009-10-31 Taipei County 2-3 National Taiwan University of Sport (ogol 0-0, 2009-10-20); 2009-10-31 Kaohsiung City 2-7 Taipower (ogol 0-5, 2009-10-20); 2009-09-12 Taipei County 8-1 Kaohsiung City (ogol 1-2, 2009-06-19); 2009-07-01 Taipei PEC 0-0 Tatung (ogol 2-1, 2009-10-20); 2009-09-19 National Taiwan University of Sport 4-1 Tatung (ogol com o mando trocado, Tatung 4-1 National Taiwan University of Sport, 2009-09-18); 2009-09-26 Tatung 2-3 Taipower (ogol com o mando trocado, Taipower 2-3 Tatung, 2009-09-25); 2009-10-10 Kaohsiung City 0-2 Tatung (ogol com o mando trocado, Tatung 0-2 Kaohsiung City, 2009-10-09); 2009-10-03 Kaohsiung City 0-4 Taipei PEC (ogol com o mando trocado, Taipei PEC 8-1 Kaohsiung City, 2009-07-10).
+- Diferenças: 2009-10-10 National Taiwan University of Sport 1-0 Taipower (ogol 0-1, 2009-10-09); 2009-10-31 Ming Chuan University 2-3 National Taiwan University of Sport (ogol 0-0, 2009-10-20); 2009-10-31 Kaohsiung City 2-7 Taipower (ogol 0-5, 2009-10-20); 2009-09-12 Ming Chuan University 8-1 Kaohsiung City (ogol 1-2, 2009-06-19); 2009-07-01 Tainan City 0-0 Tatung (ogol 2-1, 2009-10-20); 2009-09-19 National Taiwan University of Sport 4-1 Tatung (ogol com o mando trocado, Tatung 4-1 National Taiwan University of Sport, 2009-09-18); 2009-09-26 Tatung 2-3 Taipower (ogol com o mando trocado, Taipower 2-3 Tatung, 2009-09-25); 2009-10-10 Kaohsiung City 0-2 Tatung (ogol com o mando trocado, Tatung 0-2 Kaohsiung City, 2009-10-09); 2009-10-03 Kaohsiung City 0-4 Tainan City (ogol com o mando trocado, Tainan City 8-1 Kaohsiung City, 2009-07-10).
 
 ### 2010
 

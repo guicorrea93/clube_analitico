@@ -55,12 +55,13 @@ Taichung Rock), nenhum repetido em outro país. Identidade pela regra D-29 a (mo
 Tatung = Ta Tung = Taiwan Shihu / Leopard Cat (2022 a 2024/25); Taipower = Taiwan Power Company; Flying Camel = Fei To;
 National Sports Training Center = Lu Kuang (Army) = Fubon Financial (2006) = Chateau Kenting (2007) = NSTC; National
 Taiwan University of Sport = Taiwan PEC (o college provincial de educação física de Taichung) = Molten Tso I = Chia Cheng
-Hsin = Kaohsiung Yaoti (o campeão de 2009) = Hasus TSU = TSU = Taichung City (2013) = Taiwan University; Taipei PEC = Hun
-Sing = Tainan County (2009) = Taipei PEC asics / Hung H; Ming Chuan University = Jing-feng (a confirmar) = Bros (2008);
-Tainan City = Taiwan Steel (o de 2012 a 2014 incluído, a confirmar); Hang Yuan = Air Source Development / Utilities =
-Fujen University; Taipei Red Lions = FC Taicheng; Taipei Elite = Taipei Flight Skywalkers = Taipei Tianlong (outro clube:
-assumiu a licença dos Red Lions em 2021); separados: Taipei County (Hanchuang, 2009 e 2010), Taichung City (2015/16),
-China Steel e Fubon Financial (a seleção sub-23).
+Hsin = Kaohsiung Yaoti (o campeão de 2009) = Hasus TSU = TSU = Taichung City (2013) = Taiwan University; Tainan City =
+Taipei PEC = Hun Sing = Tainan County (2009) = Taipei PEC asics / Hung H = Taiwan Steel (a cidade de cada época na
+observação: Taipei, o condado de Tainan em 2008 e 2009, Tainan de 2012 em diante); Ming Chuan University = Bros (2008) =
+Taipei County Hanchuang (2009); Hang Yuan = Air Source Development / Utilities = Fujen University; Taipei Red Lions = FC
+Taicheng; Taipei Elite = Taipei Flight Skywalkers = Taipei Tianlong (outro clube: assumiu a licença dos Red Lions em
+2021); separados: Jing-feng (1989 a 1993), Taipei County (2010), Taichung City (2015/16), China Steel e Fubon Financial
+(a seleção sub-23). Decisões do Guilherme de 24/12/2026 (Tainan City, Jing-feng, Hanchuang).
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2008, 2018, 2020); o jogo abandonado fica de fora e o
 jogo de novo entra (2025/26), ou entra o resultado do jogo terminado em outro dia (2020). Jogos: a RSSSF (as rodadas, com
