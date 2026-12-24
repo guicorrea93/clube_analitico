@@ -10,7 +10,7 @@ e grupos de colocação), liga de 1978 em diante, com seleções de região e de
 de esporte e a seleção B; anos sem campeonato não entram. Campeão: a lista da RSSSF (`chinachamp.html`); vice: a lista de
 campeões da Wikipédia (1951 a 1986) ou o 2º da classificação. Sem campeão: 1966 e 1976 (não terminados), 1983 (Jogos
 Nacionais: só os vencedores dos grupos norte e sul) e 2003 (título do Shanghai Shenhua cassado em 2013 por manipulação de
-resultados). Títulos: Liaoning Whowin 8, Dalian Shide 8, Guangzhou FC 8, Beijing Guoan 7, Bayi 5, Shandong Taishan 5, Shanghai Port 4, Shanghai Shenhua 3, North East China 2, Tianjin Jinmen Tiger 2, Central Sports Institute 1, Beijing Youth B 1, Beijing Sports Institute 1, Yanbian Funde 1, Guangdong Hongyuan 1, China B 1, Shenzhen FC 1, Changchun Yatai 1, Jiangsu FC 1, Wuhan Three Towns 1, Dalian Yingbo 1.
+resultados). Títulos: Liaoning Whowin 8, Dalian Shide 8, Guangzhou FC 8, Beijing Guoan 6, Bayi 5, Shandong Taishan 5, Shanghai Port 4, Shanghai Shenhua 3, North East China 2, Tianjin Jinmen Tiger 2, Central Sports Institute 1, Beijing Youth B 1, Beijing Youth 1, Beijing Sports Institute 1, Yanbian Funde 1, Guangdong Hongyuan 1, China B 1, Shenzhen FC 1, Changchun Yatai 1, Jiangsu FC 1, Wuhan Three Towns 1, Dalian Yingbo 1.
 
 **Fora do pacote:** a copa (FA Cup), a supercopa, a 2ª e a 3ª divisão (Jia-B, China League One e Two), a repescagem e o
 jogo das estrelas (2006).
@@ -21,11 +21,12 @@ sem as datas; `data/coleta/chn-1/ogol/` e `data/cache/ogol-chn-1/`); RSSSF (`dat
 gols de 2001 a 2010; `chinahist.html`, as tabelas de 1951 a 1989, com poucos jogos); Wikipédia em inglês (lista de campeões, artigos das temporadas com a tabela e, em várias, a matriz
 de resultados, e os artigos dos clubes, em `data/coleta/chn-1/wikipedia/`).
 
-**Clubes:** 135, todos da China. Nome atual (ou o último), na grafia da Wikipédia em inglês; de 1951 a 1993, os times
+**Clubes:** 134, todos da China. Nome atual (ou o último), na grafia da Wikipédia em inglês; de 1951 a 1993, os times
 sem clube herdeiro com o nome da RSSSF (as seleções de província, as unidades do exército, os institutos, os times B e
 de juventude). O time de antes de 1994 só é o clube de hoje quando o artigo dele tem o nome naquela época (Liaoning,
-Tianjin, Shandong, Hubei, Jilin, Sichuan, Guangdong, Guangzhou, Dalian, Jiangsu, Shanghai, Beijing, August 1st/Army =
-Bayi). Homônimos com a cidade: Air Force de Beijing e Navy de Beijing. Os nomes de patrocínio
+Tianjin, Shandong, Hubei, Jilin, Sichuan, Guangdong, Guangzhou, Dalian, Jiangsu, Shanghai, Beijing, Henan, August
+1st/Army = Bayi); o Beijing Youth (campeão de 1963) é outro clube, à parte do Beijing Guoan (decisões do Guilherme de
+24/12/2026). Homônimos com a cidade: Air Force de Beijing e Navy de Beijing. Os nomes de patrocínio
 mudam quase todo ano; a identidade segue a regra D-29 a, pelos artigos dos clubes e pelo código do clube no ogol (motivos
 no `coleta/chn-1/clubes_chn.py`): mudança de cidade é o mesmo clube (Beijing Chengfeng = Shanghai Pudong/International =
 Xi'an e Shaanxi Chanba = Guizhou e Beijing Renhe; Guangzhou City = Shenyang Ginde = Changsha Ginde = Guangzhou R&F;
@@ -71,7 +72,7 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 | 1960 | 25 | 0 | 0 | 0 | nenhuma | Tianjin Jinmen Tiger | Liaoning Whowin |
 | 1961 | 32 | 0 | 0 | 0 | nenhuma | Shanghai Shenhua | Bayi |
 | 1962 | 29 | 0 | 0 | 0 | nenhuma | Shanghai Shenhua | Bayi |
-| 1963 | 42 | 0 | 0 | 0 | nenhuma | Beijing Guoan | Liaoning Whowin |
+| 1963 | 42 | 0 | 0 | 0 | nenhuma | Beijing Youth | Liaoning Whowin |
 | 1964 | 12 | 0 | 0 | 0 | nenhuma | Beijing Sports Institute | Shanghai Shenhua |
 | 1965 | 12 | 0 | 0 | 0 | nenhuma | Yanbian Funde | Bayi |
 | 1966 | 10 | 0 | 0 | 0 | nenhuma | — | — |

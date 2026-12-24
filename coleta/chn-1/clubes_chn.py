@@ -22,7 +22,7 @@ cada um) e pelo código do clube no ogol (o mesmo código passa por todos os nom
   2025); Shanghai Port = Shanghai East Asia = SIPG; Shandong Taishan = Jinan Taishan = Shandong Luneng; Tianjin Jinmen
   Tiger = Tianjin FC/Samsung/Lifei = Tianjin TEDA; Shenzhen FC = Feiyada = Ping'an = Jianlibao = Kingway = Shangqingyin
   = Xiangxue = Ruby (desfeito em 2024); Zhejiang FC = Zhejiang Greentown/Lucheng = Hangzhou Greentown; Henan FC =
-  Henan Construction/Jianye/Siwu = Henan Songshan Longmen; Jiangsu FC = Jiangsu Maint = Sainty = Suning (desfeito em
+  Henan (a seleção da província, 1973 a 1990) = Henan Construction/Jianye/Siwu = Henan Songshan Longmen; Jiangsu FC = Jiangsu Maint = Sainty = Suning (desfeito em
   2021); Sichuan First City = Sichuan Quanxing = Dahe = Guancheng; Wuhan Optics Valley = Wuhan Yaqi/Hongtao K/
   Hongjinlong/Huanghelou/Guanggu; Wuhan Yangtze River = Wuhan Zall = Wuhan FC; Qingdao Hainiu = Etsong Hainiu =
   Qingdao Beer/Hademen/Beilaite/Zhongneng/Jonoon; Cangzhou Mighty Lions = Shijiazhuang Yongchang/Ever Bright; Tianjin
@@ -135,7 +135,6 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Hebei": ("Shijiazhuang", "Hebei", "CHN"),
     "Hebei Youth": ("Shijiazhuang", "Hebei", "CHN"),
     "Heilongjiang": ("Harbin", "Heilongjiang", "CHN"),
-    "Henan": ("Zhengzhou", "Henan", "CHN"),
     "Hunan": ("Changsha", "Hunan", "CHN"),
     "Inner Mongolia": ("Hohhot", "Inner Mongolia", "CHN"),
     "Ji'nan Army Unit": ("Jinan", "Shandong", "CHN"),
@@ -288,7 +287,6 @@ NOMES_ANTIGOS = {
     "Hebei",
     "Hebei Youth",
     "Heilongjiang",
-    "Henan",
     "Hunan",
     "Inner Mongolia",
     "Ji'nan Army Unit",
@@ -342,13 +340,25 @@ NOMES_ANTIGOS = {
 
 # 1951 a 1993: chave -> nome de exibição; o clube de hoje só quando o artigo dele tem o nome naquela época (a lista de
 # nomes do artigo ou o link da lista de campeões da Wikipédia): Liaoning, Tianjin, Shandong, Hubei, Jilin (e Changchun,
-# 1957-1958), Sichuan, Guangdong, Guangzhou, Dalian, Jiangsu, Shanghai (o link da lista de campeões é o do Shanghai
+# 1957-1958), Sichuan, Guangdong, Guangzhou, Dalian, Jiangsu, Henan, Shanghai (o link da lista de campeões é o do Shanghai
 # Shenhua; a RSSSF conta os títulos do "Shanghai" para o Shenhua), Beijing, Army/August 1st (Bayi) e Shenyang (de 1986 em
-# diante, o Guangzhou City). O "Beijing Youth" é o Beijing (Guoan) de 1961 a 1963 (o artigo: "1961-1964: Beijing Youth";
-# em 1960 e de 1973 em diante há os dois); o "Locomotive" é o "Railways" de 1951 a 1954 e o "Beijing Railways" de 1962
+# diante, o Guangzhou City). O "Beijing Youth" é outro clube, separado do Beijing Guoan, em todas as temporadas (1960 a
+# 1963, 1973, 1974 e 1977; decisão do Guilherme de 24/12/2026): a RSSSF (chinachamp) conta o "Beijing" com 5 títulos
+# (1957, 1958, 1973, 1982, 1984) e o "Beijing Youth" com 1, à parte; o artigo en do Guoan dá 5 títulos, sem 1963 ("the
+# youth team" ganhou 1963); as listas de campeões en e zh contam o "Beijing Youth"/"北京青年" à parte do "Beijing"/"北京";
+# em 1960 os dois jogaram o mesmo campeonato. Só a lista de nomes do artigo en ("1961-1964: Beijing Youth") ligava os
+# dois. O "Henan" (a seleção da província, 1973 a 1990) é o Henan FC (decisão do Guilherme de 24/12/2026): o artigo en
+# do Henan FC, "originally known as Henan Provincial team and was founded in 1958 ... became professional on August 27,
+# 1994", com os títulos do "semi-professional Henan Provincial team period"; a zh 河南足球俱乐部: "前身为河南省足球队"
+# (o mesmo caso do Shanghai = Shanghai Shenhua). O "Locomotive" é o "Railways" de 1951 a 1954 e o "Beijing Railways" de 1962
 # (RSSSF: "Locomotive were called Beijing Railways"); em 1962, o "Liaoning Workers" é o 1st Ministry Machine Building e o
 # "Liaoning B" o Chemicals (RSSSF); o "Beijing Sports Institute" (a seleção, 1956 a 1965) e o "National Team" (1973), que
 # não concorriam à colocação, separados.
+# Conferido em 24/12/2026 (data/cache/ident-chn-1/): Shanghai = Shanghai Shenhua (a RSSSF conta "Shanghai Shenhua
+# [includes Shanghai] 3"; o artigo en: "On 10 December 1993, the club was reorganized to become a completely professional
+# football club"; a lista en de campeões dá 1961 e 1962 ao Shenhua). O Hebei (seleção da província) fica separado do
+# Hebei FC: o artigo en e o zh dão a fundação do Hebei FC em 28/05/2010 ("河北中基，成立于2010年5月28日"), pela empresa
+# Zhongji com a federação da província, e em 2011 os jogadores da federação saíram para um time à parte.
 ANTIGAS: list[tuple[str, str]] = [
     (r"^(army|august (1st|first)( (army|999))?)$", "Bayi"),
     (r"^(august 1st youth)$", "Bayi Youth"),
@@ -364,6 +374,7 @@ ANTIGAS: list[tuple[str, str]] = [
     (r"^guangzhou( apollo)?$", "Guangzhou FC"),
     (r"^dalian( (hualu|pearl))?$", "Dalian Shide"),
     (r"^jiangsu$", "Jiangsu FC"),
+    (r"^henan$", "Henan FC"),   # a seleção da província (decisão do Guilherme de 24/12/2026)
     (r"^shanghai( agfa)?$", "Shanghai Shenhua"),
     (r"^(locomotive( railways)?|railways|beijing railways)$", "Locomotive"),
     (r"^1st ministry (m bdg|machine building)$", "1st Ministry Machine Building"),
@@ -392,8 +403,6 @@ def clube(nome: str, tp: str | None = None) -> str | None:
     k = chave(nome)
     if tp and int(tp[:4]) <= 1993:
         a = int(tp[:4])
-        if k == "beijing youth":
-            return "Beijing Guoan" if 1961 <= a <= 1963 else "Beijing Youth"
         if k == "shenyang":
             return "Guangzhou City" if a >= 1986 else "Shenyang"
         if a == 1962 and k == "liaoning workers":
