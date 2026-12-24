@@ -15,7 +15,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Fontes:**
 
-- ogol (zerozero: "liga-albanesa"): base dos jogos desde 1997/98, com data, hora e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-alb-1/`; a 2026/27, para saber quem caiu em 2025/26;
+- ogol (zerozero: "liga-albanesa"): base dos jogos desde 1997/98, com data, hora (a do ogol, que vem no horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-alb-1/`; a 2026/27, para saber quem caiu em 2025/26;
 - Wikipédia (en): a matriz de resultados de todas as temporadas (base dos jogos de 1930 a 1996/97; depois, conferência jogo a jogo), as tabelas (ordem oficial, punições, notas, os bônus de 1989/90 e 1995/96) e as fichas das decisões;
 - RSSSF (tablesa, uma página por temporada): as tabelas (a conferência), a matriz de 1930 a 1949 e de 2011/12 (o 3º placar e o mando), as rodadas com a data desde 1994/95 (de 1994/95 a 1996/97, a rodada e a data dos jogos da matriz; depois, voto na conferência), os autores dos gols de 1999/00 a 2008/09, as decisões depois da tabela (finais, desempates, Final Four), o artilheiro (as 13 temporadas cuja página o traz) e a lista de campeões (albachamp.html).
 
@@ -238,6 +238,7 @@ Registradas em `coleta/alb-1/importar.py`; cada uma também aparece no relatóri
 - 1950: a Wikipédia só tem a tabela final, acumulada (16 jogos). A RSSSF tem a da 1ª fase e as dos dois grupos finais, por isso a tabela dela não é conferida nesse ano.
 - Artilheiro só nas 13 temporadas cuja página da RSSSF o traz.
 - Fora do escopo (decisão do Guilherme, 23/12/2026): os torneios da ocupação italiana (1939, 1940 e 1942), a 1948/49 anulada (alba49.html), as barragens com a 2ª divisão e 2026/27.
+- A hora do ogol, que vem no horário de Brasília, vai para a hora local em hora_ogol (fuso.hora_local); a que cai depois da meia-noite local fica sem hora, com aviso na temporada.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

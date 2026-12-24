@@ -6,13 +6,15 @@ Gerado por `python coleta/nor-1/importar.py`. Pacote em `data/coleta/nor-1/pacot
 
 **Total:** 12368 jogos, 38461 gols, 14836 gols com autor, 11952 cartões, 128 clubes.
 
+**Hora:** a hora local de Oslo (PE-T1), em 4631 jogos: 4140 pela ESPN (em UTC, convertida), 0 pelo football-data (horário de Londres, convertido) e 491 pelo ogol (horário de Brasília, convertido). Fica sem hora a do ogol que, convertida, cai em outro dia (194 jogos) e a das temporadas em que ela dá 1 hora a mais que a do transfermarkt em quase todos os jogos (2000, 2002, 2003, 2007: 381 jogos); os dois casos estão nas ocorrências da temporada.
+
 **Fontes:**
 - Wikipédia (en): tabela de cada fase (ordem oficial, punições), matriz de resultados (base dos jogos de 1948/49 a 1960/61, conferência depois), mata-mata da Norgesserien e finais da Hovedserien;
 - Wikipédia (no): a matriz do único grupo da Norgesserien que tem os jogos (Distrito V, grupo B);
-- ogol (zerozero): base dos jogos desde 1961/62, com data, hora e rodada; calendários em `data/cache/ogol-nor-1/`;
+- ogol (zerozero): base dos jogos desde 1961/62, com data, hora (no horário de Brasília, convertida) e rodada; calendários em `data/cache/ogol-nor-1/`;
 - RSSSF: página de cada temporada desde 1998 (tabela, placares e autores dos gols de 1999 a 2005), lista de campeões e de artilheiros;
 - football-data: placar e hora desde 2012;
-- ESPN (liga `nor.1`): estádio, público, gols e cartões nas temporadas que ela cobre (30 clubes casados por votação, pela data e pelo placar).
+- ESPN (liga `nor.1`): hora, estádio, público, gols e cartões nas temporadas que ela cobre (30 clubes casados por votação, pela data e pelo placar).
 
 **Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (Wikipédia; na Norgesserien, o mata-mata e depois a posição no grupo; na Hovedserien, a final e depois a posição no grupo). Pontos 2-1-0 até 1986 e 3-1-0 depois; em 1987, o empate ia para os pênaltis (2 pontos ao vencedor, 1 ao perdedor). Rebaixado = clube que não está na 1ª divisão na temporada seguinte (na Norgesserien, a marca da tabela).
 
@@ -326,7 +328,7 @@ Gerado por `python coleta/nor-1/importar.py`. Pacote em `data/coleta/nor-1/pacot
 
 ### 1997
 
-- sem ocorrências
+- 2 jogos ficam sem hora: a do ogol (horário de Brasília), convertida para a de Oslo, cai no dia seguinte (hora desconhecida no ogol) — Lillestrøm x Rosenborg (1997-04-19, 20:00 de Brasília); Kongsvinger x Viking (1997-10-12, 21:00 de Brasília)
 
 ### 1998
 
@@ -345,6 +347,7 @@ Gerado por `python coleta/nor-1/importar.py`. Pacote em `data/coleta/nor-1/pacot
 - RSSSF — Odd x Bodø/Glimt: ogol 2-2, RSSSF 4-0
 - RSSSF — Viking x Start: ogol 3-0, RSSSF 4-0
 - RSSSF — Odd x Viking: ogol 2-3, RSSSF 2-1
+- jogos sem hora: a do ogol, convertida para a de Oslo, dá 1 hora a mais que a do transfermarkt em 9 de 9 jogos conferidos (PE-T1)
 
 ### 2001
 
@@ -359,6 +362,7 @@ Gerado por `python coleta/nor-1/importar.py`. Pacote em `data/coleta/nor-1/pacot
 - RSSSF — Lyn x Stabæk: ogol 2-0, RSSSF 2-2
 - RSSSF — Stabæk x Odd: ogol 1-0, RSSSF 0-2
 - RSSSF — Vålerenga x Odd: ogol 2-0, RSSSF 1-0
+- jogos sem hora: a do ogol, convertida para a de Oslo, dá 1 hora a mais que a do transfermarkt em 8 de 8 jogos conferidos (PE-T1)
 
 ### 2003
 
@@ -369,6 +373,7 @@ Gerado por `python coleta/nor-1/importar.py`. Pacote em `data/coleta/nor-1/pacot
 - RSSSF — Bodø/Glimt x Aalesund: ogol 0-2, RSSSF 3-0
 - RSSSF — Tromsø x Bodø/Glimt: ogol 3-3, RSSSF 0-3
 - RSSSF — Rosenborg x Bodø/Glimt: ogol 5-4, RSSSF 3-1
+- jogos sem hora: a do ogol, convertida para a de Oslo, dá 1 hora a mais que a do transfermarkt em 180 de 182 jogos conferidos (PE-T1)
 
 ### 2004
 
@@ -379,10 +384,11 @@ Gerado por `python coleta/nor-1/importar.py`. Pacote em `data/coleta/nor-1/pacot
 - RSSSF — Stabæk x Brann: ogol 2-1, RSSSF 1-3
 - RSSSF — Lyn x Lillestrøm: ogol 1-1, RSSSF 1-0
 - RSSSF — Brann x Lyn: ogol 5-1, RSSSF 4-1
+- 165 jogos ficam sem hora: a do ogol (horário de Brasília), convertida para a de Oslo, cai no dia seguinte (hora desconhecida no ogol) — Lillestrøm x Fredrikstad (2004-04-12, 20:00 de Brasília); Molde x Lyn (2004-04-12, 20:00 de Brasília); Odd x Stabæk (2004-04-12, 20:00 de Brasília); Rosenborg x Brann (2004-04-12, 20:00 de Brasília); Sogndal x HamKam (2004-04-12, 20:00 de Brasília); Tromsø x Viking (2004-04-12, 20:00 de Brasília); Vålerenga x Bodø/Glimt (2004-04-13, 20:00 de Brasília); Bodø/Glimt x Odd (2004-04-18, 20:00 de Brasília); e mais 157
 
 ### 2005
 
-- sem ocorrências
+- 27 jogos ficam sem hora: a do ogol (horário de Brasília), convertida para a de Oslo, cai no dia seguinte (hora desconhecida no ogol) — Aalesund x Odd (2005-04-17, 20:00 de Brasília); Bodø/Glimt x Rosenborg (2005-04-17, 20:00 de Brasília); Fredrikstad x Viking (2005-04-17, 20:00 de Brasília); Lillestrøm x Lyn (2005-04-17, 20:00 de Brasília); Molde x Start (2005-04-17, 20:00 de Brasília); Tromsø x HamKam (2005-04-17, 20:00 de Brasília); Vålerenga x Brann (2005-04-17, 20:00 de Brasília); Molde x Brann (2005-07-23, 20:00 de Brasília); e mais 19
 
 ### 2006
 
@@ -393,6 +399,7 @@ Gerado por `python coleta/nor-1/importar.py`. Pacote em `data/coleta/nor-1/pacot
 - placar diferente na matriz da Wikipédia — Vålerenga x Strømsgodset: ogol 0-0; Wikipédia 1-1
 - tabela da RSSSF x jogos — Viking tabela [26, 13, 6, 7, 50, 40, 47] jogos [26, 14, 5, 7, 50, 40, 47] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Lillestrøm tabela [26, 13, 7, 6, 47, 28, 44] jogos [26, 12, 8, 6, 47, 28, 44] (a tabela da Wikipédia fecha com os jogos)
+- jogos sem hora: a do ogol, convertida para a de Oslo, dá 1 hora a mais que a do transfermarkt em 148 de 182 jogos conferidos (PE-T1)
 
 ### 2008
 

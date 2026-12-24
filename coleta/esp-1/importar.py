@@ -34,15 +34,16 @@ sys.path.insert(0, str(AQUI.parent / "comum-europa"))
 sys.path.insert(0, str(AQUI))
 import clubes_esp as clubes  # noqa: E402
 from edicoes import DADOS, RAIZ, TEMPORADAS, nome_oficial, rsssf_url, temporada, wiki_titulo  # noqa: E402
+from fuso import hora_local, mudou_dia  # noqa: E402
 from pacote import gravar  # noqa: E402
 from nomes_jogadores import nome_jogador  # noqa: E402
 import notas_wiki  # noqa: E402
 from rsssf_esp import LINHA, ler as ler_rsssf, texto as texto_rsssf  # noqa: E402
 from wiki_tabela import limpar, tabelas as wiki_tabelas  # noqa: E402
 
-LONDRES = ZoneInfo("Europe/London")
 MADRI = ZoneInfo("Europe/Madrid")
-CANARIAS = ZoneInfo("Atlantic/Canary")
+PACIFICO = ZoneInfo("America/Los_Angeles")   # a ESPN marca 00:00 do Pacífico (07:00 ou 08:00 UTC) quando não tem a hora
+CANARIOS = ("UD Las Palmas", "CD Tenerife")   # em casa, a hora local é a das Canárias
 PACOTE = DADOS / "pacote"
 SO_FD = (2025,)   # temporadas que o engsoccerdata não tem: base pelo football-data
 RELATORIO = RAIZ / "docs" / "coleta" / "esp-1.md"
@@ -190,8 +191,13 @@ def faixa(anos) -> str:
     return f"{a[0]}-{a[-1]}" if a[0] != a[-1] else f"{a[0]}"
 
 
-def fuso(mandante: str) -> ZoneInfo:
-    return CANARIAS if mandante in ("UD Las Palmas", "CD Tenerife") else MADRI
+def hora_jogo(data: str, hora: str, fonte: str, mandante: str) -> str | None:
+    """Hora local do jogo (PE-T1): a de Madri, pelo fuso.hora_local; nos jogos em casa do Las Palmas e do Tenerife, a das
+    Canárias, que fica 1 hora atrás de Madri o ano todo (as duas mudam de horário nos mesmos dias)."""
+    h = hora_local(data, hora, fonte, "esp-1")
+    if h and mandante in CANARIOS:
+        h = f"{(int(h[:2]) - 1) % 24:02d}{h[2:]}"
+    return h
 
 
 def nome_rs(x: dict, a: int) -> str | None:
@@ -743,14 +749,21 @@ def main() -> None:
             pid = f"{a}-{i:04d}"
             o, e, x = j.get("ogol"), j.get("espn"), j.get("fd")
             hora = None
-            tz = fuso(j["m"])
             if x and x.get("Time"):   # o football-data dá a hora do Reino Unido
-                d = datetime.fromisoformat(f"{data_fd(x['Date'])}T{x['Time']}").replace(tzinfo=LONDRES).astimezone(tz)
-                hora = d.strftime("%H:%M")
-            elif e:
-                local = e["utc"].astimezone(tz)
-                if local.date().isoformat() == j["data"]:
-                    hora = local.strftime("%H:%M")
+                hora = hora_jogo(data_fd(x["Date"]), x["Time"], "football-data", j["m"])
+                if mudou_dia(data_fd(x["Date"]), x["Time"], "football-data", "esp-1"):
+                    ocorr[a].append(f"hora do football-data que passa da meia-noite em Madri: {j['m']} x {j['v']} "
+                                    f"({j['data']} {hora})")
+            elif e and e["data"] == j["data"]:   # a ESPN dá a hora em UTC; a data local (Madri) tem de ser a do jogo
+                if e["utc"].astimezone(PACIFICO).strftime("%H:%M") != "00:00":
+                    hora = hora_jogo(e["data_hora"][:10], e["data_hora"][11:16], "espn", j["m"])
+                else:   # hora falsa da ESPN (09:00 em Madri): fica a do ogol, quando é de jogo (11:00 ou mais, mesmo dia)
+                    h = o and o.get("hora") and hora_jogo(o["data"], o["hora"], "ogol", j["m"])
+                    if h and h >= "11:00" and not mudou_dia(o["data"], o["hora"], "ogol", "esp-1"):
+                        hora = h
+                    ocorr[a].append(f"hora da ESPN sem valor (00:00 do Pacífico, {e['data_hora']}) em {j['m']} x {j['v']} "
+                                    f"({j['data']}): " + (f"fica a do ogol ({o['hora']} de Brasília = {hora} local)" if hora
+                                                          else "sem hora (a do ogol também não é de jogo)"))
             ids = [f"ogol:{o['id']}"] if o else []
             if e:
                 ids.append(f"espn:{e['id']}")

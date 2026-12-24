@@ -7,7 +7,7 @@ Gerado por `python coleta/fro-1/importar.py`. Pacote em `data/coleta/fro-1/pacot
 **Total:** 5703 jogos (5093 com data, 5276 com rodada), 19248 gols (10002 com autor), 32 clubes. Sem a ESPN e sem o football-data (não têm a liga): sem cartões.
 
 **Fontes:**
-- ogol (zerozero: "liga-ilhas-faroe"): base dos jogos desde 2005, com data, hora e rodada (as edições de antes vêm vazias ou com poucos jogos); calendários em `data/cache/ogol-fro-1/`. O ogol troca a página da competição por outra: a lista de edições só vale com o canonical dela (`baixar.py`);
+- ogol (zerozero: "liga-ilhas-faroe"): base dos jogos desde 2005, com data, hora (convertida do horário de Brasília para a hora local) e rodada (as edições de antes vêm vazias ou com poucos jogos); calendários em `data/cache/ogol-fro-1/`. O ogol troca a página da competição por outra: a lista de edições só vale com o canonical dela (`baixar.py`);
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1947 a 2004; depois, conferência jogo a jogo), as tabelas (ordem oficial, notas) e os confrontos de 1942 a 1946 ({{TwoLegResult}}, {{OneLegResult}}: o vencedor dos W.O. e a conferência);
 - RSSSF: a farhist.html (os jogos do torneio de 1942 a 1946, as tabelas dos grupos sem os jogos e as tabelas finais até 1999), a página de cada temporada desde 1947 (tablesf/far47.html a far2026.html: as tabelas desde 2000, os jogos rodada a rodada com a data e, nas páginas revisadas por Denis Polsinelli, os autores dos gols; nos anos sem o ogol, a rodada, a data, os W.O. e o 3º placar dos jogos da matriz; nos do ogol, voto na conferência; em 1993, 2011 e 2012, só a matriz), a lista de campeões (farchamp.html) e a de artilheiros (fartops.html, desde 1980).
 
@@ -537,6 +537,7 @@ Gerado por `python coleta/fro-1/importar.py`. Pacote em `data/coleta/fro-1/pacot
 
 ### 2009
 
+- 1 jogo do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: HB Tórshavn x Víkingur Gøta (2009-04-26, 20:00 no ogol)
 - ÍF Fuglafjørður x B68 Toftir (3-2): fica 2009-04-26, a data da RSSSF; o ogol dá 2009-06-21, o dia de outro jogo de um dos dois clubes
 - 5 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: AB Argir x NSÍ Runavík, ogol 2009-08-08, RSSSF 2009-08-09)
 - placar diferente na matriz da Wikipédia — B36 Tórshavn x KÍ Klaksvík: ogol 1-0, 3-0; Wikipédia 1-0, 2-0
@@ -574,6 +575,7 @@ Gerado por `python coleta/fro-1/importar.py`. Pacote em `data/coleta/fro-1/pacot
 
 ### 2013
 
+- 3 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: ÍF Fuglafjørður x EB/Streymur (2013-05-24, 20:00 no ogol); EB/Streymur x Víkingur Gøta (2013-06-15, 20:00 no ogol); NSÍ Runavík x 07 Vestur (2013-06-15, 20:00 no ogol)
 - placar diferente na matriz da Wikipédia — AB Argir x 07 Vestur: ogol 2-0; Wikipédia 0-0
 - placar diferente na matriz da Wikipédia — EB/Streymur x TB Tvøroyri: ogol 2-2, 3-0; Wikipédia 2-2, 3-1
 
@@ -620,7 +622,7 @@ Gerado por `python coleta/fro-1/importar.py`. Pacote em `data/coleta/fro-1/pacot
 
 ### 2020
 
-- sem ocorrências
+- 1 jogo do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: ÍF Fuglafjørður x HB Tórshavn (2020-07-04, 20:00 no ogol)
 
 ### 2021
 
@@ -639,6 +641,7 @@ Gerado por `python coleta/fro-1/importar.py`. Pacote em `data/coleta/fro-1/pacot
 
 ### 2023
 
+- 2 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: B36 Tórshavn x ÍF Fuglafjørður (2023-09-01, 19:00 no ogol); KÍ Klaksvík x ÍF Fuglafjørður (2023-09-30, 19:00 no ogol)
 - 2 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: B36 Tórshavn x ÍF Fuglafjørður, ogol 2023-09-01, RSSSF 2023-09-02)
 - placar diferente na matriz da Wikipédia — AB Argir x ÍF Fuglafjørður: ogol 2-0; Wikipédia 1-0
 
@@ -666,5 +669,5 @@ Gerado por `python coleta/fro-1/importar.py`. Pacote em `data/coleta/fro-1/pacot
 
 - **Datas:** jogos sem data em 1943, 1968, 1975, 1977, 1988 e 1991 a 1998 (só alguns em 1943, 1968, 1975, 1977, 1988 e 1997 a 1998): a RSSSF não traz as datas de 1991 a 1996 (1991 e 1995: os jogos sem o dia; 1992 e 1994: só a tabela; 1993: só a matriz; 1996: as rodadas sem o dia) nem as de parte das rodadas de 1997 e 1998; nos outros anos, um jogo da matriz sem par nas rodadas da RSSSF (e o W.O. sem jogo de 1943); o ogol só começa em 2005. Nos grupos de 1943, 1945 e 1946, nem os jogos (só as tabelas da RSSSF).
 - **Autores dos gols:** só nas páginas da RSSSF que os trazem; nenhum autor em 1942 a 1961, 1991 a 2003 e 2011 a 2018; poucos em 1962 a 1968 e 1970 a 1971. O "N.N." da RSSSF (autor desconhecido) entra como gol sem o nome.
-- **Hora:** só a do ogol, desde 2005 (guardada como vem, sem converter o fuso).
+- **Hora:** só a do ogol, desde 2005, na hora local (o ogol dá a de Brasília; convertida pelo fuso das Ilhas Faroé).
 - **Cartões:** a ESPN e o football-data não têm a liga; o faroesoccer.com (a base da federação) bloqueia o acesso.

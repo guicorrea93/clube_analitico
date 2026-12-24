@@ -17,10 +17,10 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 - Wikipédia (en): tabela de cada fase (ordem oficial, punições), matriz de resultados (base dos jogos de 1948/49 a 1960/61, conferência depois), mata-mata da Norgesserien e finais da Hovedserien;
 - Wikipédia (no): a matriz do único grupo da Norgesserien que tem os jogos (Distrito V, grupo B);
-- ogol (zerozero): base dos jogos desde 1961/62, com data, hora e rodada; calendários em `data/cache/ogol-nor-1/`;
+- ogol (zerozero): base dos jogos desde 1961/62, com data, hora (no horário de Brasília, convertida) e rodada; calendários em `data/cache/ogol-nor-1/`;
 - RSSSF: página de cada temporada desde 1998 (tabela, placares e autores dos gols de 1999 a 2005), lista de campeões e de artilheiros;
 - football-data: placar e hora desde 2012;
-- ESPN (liga `nor.1`): estádio, público, gols e cartões nas temporadas que ela cobre (30 clubes casados por votação, pela data e pelo placar).
+- ESPN (liga `nor.1`): hora, estádio, público, gols e cartões nas temporadas que ela cobre (30 clubes casados por votação, pela data e pelo placar).
 
 **Regras da importação:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (Wikipédia; na Norgesserien, o mata-mata e depois a posição no grupo; na Hovedserien, a final e depois a posição no grupo). Pontos 2-1-0 até 1986 e 3-1-0 depois; em 1987, o empate ia para os pênaltis (2 pontos ao vencedor, 1 ao perdedor). Rebaixado = clube que não está na 1ª divisão na temporada seguinte (na Norgesserien, a marca da tabela).
 
@@ -46,7 +46,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 1236 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 1320 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 1570 | 100% | 1% | 100% | 0% | 0% | 0% | 0% | 5% | 0.0 |
-| 2000s | 1878 | 100% | 72% | 100% | 22% | 22% | 0% | 0% | 62% | 0.6 |
+| 2000s | 1878 | 100% | 41% | 100% | 22% | 22% | 0% | 0% | 62% | 0.6 |
 | 2010s | 2400 | 100% | 100% | 100% | 95% | 83% | 0% | 0% | 93% | 2.6 |
 | 2020s | 1440 | 100% | 100% | 100% | 100% | 99% | 0% | 0% | 100% | 3.2 |
 
@@ -165,6 +165,7 @@ Registradas em `coleta/nor-1/importar.py`; cada uma também aparece no relatóri
 - Norgesserien (1937/38, 1938/39, 1947/48): só um grupo por temporada tem os jogos (Distrito V, grupo B, na Wikipédia em norueguês); os outros ficam com a tabela publicada.
 - Sem datas e rodadas até 1960/61 (só matrizes e tabelas do mata-mata). Autores dos gols e cartões só com a ESPN (2008-2025) e, para os gols, com as páginas da RSSSF (1999-2003 e 2005); antes, nenhuma fonte em lote.
 - Fora do escopo (decisão do Guilherme, 25/11/2026): Prøveligaen de 1914-16, 1939/40 (interrompida) e a copa (fase 2); 2026 entra quando a temporada terminar.
+- Hora local de Oslo (PE-T1): a da ESPN desde 2008; antes, a do ogol convertida do horário de Brasília. Fica sem hora em 2000, 2002, 2003 e 2007, porque o ogol dá 1 hora a mais que o transfermarkt, e nos jogos em que a hora do ogol cai no dia seguinte (194, quase todos de 2004 e 2005).
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

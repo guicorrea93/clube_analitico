@@ -6,6 +6,8 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 
 **Total:** 13465 jogos, 40239 gols, 46 clubes. Sem autores dos gols e cartões (sem ESPN e sem football-data para Chipre).
 
+**Hora:** a hora local do jogo, no horário de Nicósia (`Asia/Nicosia`; PE-T1): 4253 pelo ogol (no horário de Brasília), convertidas por `coleta/comum-europa/fuso.py`. A ESPN vem na frente; depois, o ogol; depois, o football-data. 316 horas do ogol ficam de fora (316 passam da meia-noite no horário local): é a marca de hora desconhecida do ogol.
+
 **Fontes:**
 - Wikipédia (en): tabelas e matriz de resultados (base dos jogos até 1995/96, conferência depois);
 - ogol (zerozero): base dos jogos desde 1996/97, com data, hora e rodada; calendários em `data/cache/ogol-cyp-1/`;
@@ -529,10 +531,12 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 ### 2004/05
 
 - 181 jogos para 14 clubes (esperados 182)
+- hora do ogol que passa da meia-noite no horário de Nicósia (a marca de hora desconhecida do ogol), fica sem hora: 181 jogos
 
 ### 2005/06
 
 - APEP x Omonia Nicosia (2006-05-06): fica 0-5 pela matriz da Wikipédia; o ogol dá 0-3, que fecha pior com as tabelas
+- hora do ogol que passa da meia-noite no horário de Nicósia (a marca de hora desconhecida do ogol), fica sem hora: 129 jogos
 
 ### 2006/07
 
@@ -608,10 +612,11 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 - placar diferente na matriz da Wikipédia — APOEL x APEP: ogol 4-1; Wikipédia 3-1
 - placar diferente na matriz da Wikipédia — APOEL x Apollon Limassol: ogol 0-2, 3-2; Wikipédia 1-1, 3-2
 - placar diferente na matriz da Wikipédia — Apollon Limassol x APOEL: ogol 1-1, 1-2; Wikipédia 2-0, 1-2
+- hora do ogol que passa da meia-noite no horário de Nicósia (a marca de hora desconhecida do ogol), fica sem hora: AEL Limassol x APOP Kinyras (2010-04-10, 20:00 no ogol); AEL Limassol x Enosis Paralimni (2010-05-01, 20:00 no ogol)
 
 ### 2010/11
 
-- sem ocorrências
+- hora do ogol que passa da meia-noite no horário de Nicósia (a marca de hora desconhecida do ogol), fica sem hora: AEL Limassol x Apollon Limassol (2011-04-02, 20:00 no ogol); AEK Larnaca x APOEL (2011-04-03, 20:00 no ogol); Alki Larnaca x AEP Paphos (2011-04-09, 20:00 no ogol)
 
 ### 2011/12
 
@@ -660,6 +665,7 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 ### 2022/23
 
 - 181 jogos para 14 clubes (esperados 182)
+- hora do ogol que passa da meia-noite no horário de Nicósia (a marca de hora desconhecida do ogol), fica sem hora: Omonia Nicosia x Nea Salamina (2022-10-18, 20:00 no ogol)
 
 ### 2023/24
 

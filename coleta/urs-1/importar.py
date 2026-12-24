@@ -20,7 +20,9 @@ import json
 import re
 import sys
 from collections import Counter, defaultdict
+from datetime import date, datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-europa"))
@@ -413,6 +415,72 @@ class Nomes:
         raise SystemExit(f"{self.t}: nome da RSSSF sem clube: {nome!r}")
 
 
+# ------------------------------------------------------------------ hora local (PE-T1)
+# A hora do pacote é a local (decisão do Guilherme, 24/12/2026). O ogol mostra a hora no horário de Brasília, mas nos jogos
+# soviéticos ela foi guardada como a hora local do jogo lida no relógio da Europa Ocidental do ogol: os jogos sem hora têm
+# a meia-noite do dia seguinte nesse relógio (19:00, 20:00, 21:00 ou 22:00 em Brasília, conforme os horários de verão),
+# e esse relógio é o de Madri de 1970 a 1988 e o de Lisboa em 1989 e 1990 (o que explica mais meias-noites na temporada:
+# relogio_ogol). A hora local é a de Brasília passada de volta para esse relógio: 19:00 é a hora mais comum em todas as
+# cidades, de Kyiv a Tashkent e Almaty (a hora de cada cidade, como o ogol a guarda). O fuso.hora_local (Brasília ->
+# Moscou) daria 21:00 a 22:00 em Moscou, 23:00 em Tashkent e meia-noite em Almaty: não serve para esta liga.
+BRASILIA = ZoneInfo("America/Sao_Paulo")
+RELOGIOS = ("Europe/Madrid", "Europe/Paris", "Europe/Lisbon")
+HORA_OGOL: dict[str, set] = {"meia-noite": set(), "madrugada": set()}   # códigos do ogol sem hora, pelo motivo
+RELOGIO_TEMPORADA: dict[str, str] = {}
+
+
+def _meia_noite(data: str, hora: str, z: str) -> bool:
+    d = date.fromisoformat(data) + timedelta(days=1)
+    b = datetime(d.year, d.month, d.day, tzinfo=ZoneInfo(z)).astimezone(BRASILIA)
+    return (b.date().isoformat(), b.strftime("%H:%M")) == (data, hora[:5])
+
+
+def relogio_ogol(t: str, brutos: list[dict]) -> str:
+    """O relógio do ogol na temporada: o que explica mais jogos com a meia-noite do dia seguinte (no empate, a ordem de
+    RELOGIOS)."""
+    n = Counter()
+    for j in brutos:
+        d = data_ogol(j["data"], ano_inicio(t), ano_civil=True)
+        if d and j.get("hora"):
+            for z in RELOGIOS:
+                n[z] += _meia_noite(d, j["hora"], z)
+    z = max(RELOGIOS, key=lambda z: (n[z], -RELOGIOS.index(z)))
+    if n[z]:   # (1980 e 1991 não têm meia-noite nenhuma: ficam fora da conta do relatório)
+        RELOGIO_TEMPORADA[t] = z
+    return z
+
+
+def hora_ogol(oid: str, data: str | None, hora: str | None, relogio: str) -> str | None:
+    """A hora local do jogo: a do ogol (Brasília) no relógio dele; None sem data, sem hora, com a meia-noite dos jogos sem
+    hora (em qualquer dos relógios, ou "00:00") ou com a hora local de madrugada (23:00 a 05:59: a meia-noite do relógio
+    de antes da troca do horário de verão)."""
+    if not hora or not data:
+        return None
+    if hora[:5] == "00:00" or any(_meia_noite(data, hora, z) for z in RELOGIOS):
+        HORA_OGOL["meia-noite"].add(oid)
+        return None
+    local = datetime.fromisoformat(f"{data}T{hora[:5]}").replace(tzinfo=BRASILIA).astimezone(ZoneInfo(relogio))
+    if local.hour >= 23 or local.hour < 6:
+        HORA_OGOL["madrugada"].add(oid)
+        return None
+    return local.strftime("%H:%M")
+
+
+def hora_texto(tab: dict) -> str:
+    """O parágrafo da hora no relatório (PE-T1)."""
+    ids = [i[5:] for x in tab["partidas"] for i in (x["fonte_id"] or "").split("|") if i.startswith("ogol:")]
+    n = {k: sum(1 for i in ids if i in v) for k, v in HORA_OGOL.items()}
+    rel = Counter(RELOGIO_TEMPORADA.values())
+    return (f"**Hora:** a hora local do jogo (PE-T1), em {sum(1 for x in tab['partidas'] if x['hora'])} jogos de 1970 a "
+            f"1990, pelo ogol: ele mostra a hora em Brasília, guardada como a hora local lida no relógio da Europa "
+            f"Ocidental dele (o de Madri em {rel['Europe/Madrid']} temporadas, o de Paris em {rel['Europe/Paris']} e o de "
+            f"Lisboa em {rel['Europe/Lisbon']}, pelos jogos sem hora, que ele marca com a meia-noite do dia seguinte); a "
+            f"hora local é a de Brasília passada de volta para esse relógio. É a hora de cada cidade (19:00 é a mais "
+            f"comum de Kyiv a Tashkent e Almaty), não a de Moscou. {n['meia-noite']} jogos com a meia-noite do ogol (sem "
+            f"hora) e {n['madrugada']} com a hora local de madrugada (a meia-noite do relógio na véspera da troca do "
+            f"horário de verão) ficam sem hora; 1980 e 1991 não têm hora no ogol.")
+
+
 # ------------------------------------------------------------------ ogol (3ª fonte, 1970 a 1991)
 def carregar_ogol(t: str) -> list[dict]:
     if ano_inicio(t) < OGOL_DESDE or t == "1976 outono":
@@ -421,12 +489,15 @@ def carregar_ogol(t: str) -> list[dict]:
     if not arq.exists():
         return []
     res = []
-    for j in json.loads(arq.read_text(encoding="utf-8")):
+    brutos = json.loads(arq.read_text(encoding="utf-8"))
+    relogio = relogio_ogol(t, brutos)
+    for j in brutos:
         m, v = clubes.ogol(j["mandante_id"]), clubes.ogol(j["visitante_id"])
         if m is None or v is None:
             raise SystemExit(f"{t}: código do ogol sem cadastro: {j['mandante_id']} {j['mandante']} / {j['visitante_id']} "
                              f"{j['visitante']}")
-        res.append(dict(j, m=m, v=v, data=data_ogol(j["data"], ano_inicio(t), ano_civil=True)))
+        data = data_ogol(j["data"], ano_inicio(t), ano_civil=True)
+        res.append(dict(j, m=m, v=v, data=data, hora=hora_ogol(str(j["id"]), data, j.get("hora"), relogio)))
     return res
 
 
@@ -1330,6 +1401,7 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "a 1935, as barragens com a 1ª Liga (1960, 1961, 1985 e 1990), as divisões de baixo e a Copa.", "",
         f"**Total:** {jogos} jogos ({com_data} com data, {com_rodada} com rodada, {com_hora} com hora, {com_pub} com público), "
         f"{gols} gols ({autores} com autor), {len(tab['clubes'])} clubes.", "",
+        hora_texto(tab), "",
         "**Fontes:**",
         "- RSSSF: a página de cada temporada (tabless/su36.html a su91.html; cp1252 até 1977 e UTF-16 desde 1978), só a "
         "seção da 1ª divisão (\"First Level\"), jogo a jogo, com a rodada, o dia e o mês (o ano vem da temporada), os "
@@ -1337,7 +1409,7 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "campeões (tablesu/ussrchamp.html) e a de artilheiros (tablesu/ussrtops.html).",
         "- Wikipédia (en): a tabela e a matriz de resultados de cada temporada (\"1936 Soviet Top League\" a \"1991 Soviet "
         "Top League\"), com o limite de empates em adjust_points e os links dos clubes (identidade).",
-        "- ogol (\"liga-sovietica/1539\"): o calendário de 1970 a 1991 (a 3ª fonte: a hora, como o ogol dá, e o código "
+        "- ogol (\"liga-sovietica/1539\"): o calendário de 1970 a 1991 (a 3ª fonte: a hora, passada para a hora local, e o código "
         "do jogo; a data e o placar conferidos com a RSSSF). As edições de 1936 a 1969 estão vazias e a de 1976 só tem a "
         "primavera. A ESPN e o football-data não têm a liga.", "",
         "**Regras:** cada tabela publicada (a da Wikipédia e a da RSSSF, casadas pelo nome e pelos números) é comparada com "
@@ -1381,7 +1453,8 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "da temporada (`Nomes` no importador); no ogol, pelo código (`OGOL`).",
         "- Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.", "",
         "## O que não deu para coletar", "",
-        "- **Hora:** só de 1970 a 1991 (menos o outono de 1976), pelo ogol, como ele dá (sem converter o fuso).",
+        "- **Hora:** só de 1970 a 1990 (menos o outono de 1976 e 1980, que o ogol dá sem hora; 1991 também vem sem hora), "
+        "pelo ogol, na hora local de cada cidade; de 1986 a 1988 quase todos os jogos estão sem hora no ogol.",
         "- **Público:** o da RSSSF, que falta em várias temporadas dos anos 1940 a 1962.",
         "- **Autores dos gols:** os da RSSSF, quando o número de autores fecha com o placar; sem cartões e árbitros.",
         "- **Jogos dos desistentes de 1952 (CDSA) e 1953 (MVO):** as fontes só têm a linha deles na tabela; os jogos, "

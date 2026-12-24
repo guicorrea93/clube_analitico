@@ -47,7 +47,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 2760 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 2532 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 2649 | 1% | 0% | 1% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 2296 | 100% | 80% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 2296 | 100% | 56% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 2190 | 100% | 98% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 1188 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -235,6 +235,7 @@ Registradas em `coleta/hun-1/importar.py`; cada uma também aparece no relatóri
 - Fase nacional da era amadora (1908/09, 1922/23 a 1925/26) pela RSSSF, sem data e sem mando, fora dos números da liga (D-72): os clubes do interior jogam só essa fase e não estão na classificação.
 - Diferenças entre as fontes sem 3ª fonte, anotadas na edição: 1905, 1912/13, 1917/18, 1918/19 e 1922/23 (um jogo ou um gol) e os gols do artilheiro em 1905, 1917/18 e 1933/34 (fica a RSSSF).
 - Fora do escopo (decisão do Guilherme, 09/12/2026): 1914 e 1915 (não oficiais), 1944 e 1956 (abandonados), os campeonatos regionais do interior antes de 1926 e 2026/27 (em andamento).
+- A hora é a local de Budapeste, pelo ogol (no horário de Brasília, convertida), desde 2004/05; de 2000/01 a 2002/03 o ogol só dá a marca de hora desconhecida e esses jogos ficam sem hora.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

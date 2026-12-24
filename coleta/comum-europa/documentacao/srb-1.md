@@ -15,7 +15,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Fontes:**
 
-- ogol (zerozero: "liga-jugoslava", "liga-servia-e-montenegro" e "liga-servia"): base dos jogos em 1999/00 e desde 2003/04, com data, hora e rodada (as outras edições vêm vazias); calendários em `data/cache/ogol-srb-1/`;
+- ogol (zerozero: "liga-jugoslava", "liga-servia-e-montenegro" e "liga-servia"): base dos jogos em 1999/00 e desde 2003/04, com data, hora (no horário de Brasília; no pacote, a hora local da Sérvia) e rodada (as outras edições vêm vazias); calendários em `data/cache/ogol-srb-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1992/93 a 1998/99 e de 2000/01 a 2002/03, sem datas; depois, conferência jogo a jogo) e as tabelas (ordem oficial, punições, bônus, notas);
 - RSSSF: a página de cada temporada (tablesj/joeg93.html a joeg06.html, tabless/serv07.html a serv2026.html): as tabelas e, de 1995/96 a 2002/03, os jogos rodada a rodada (a rodada e a data dos jogos da matriz, e o 3º placar quando a matriz não fecha com as tabelas; desde 1999/00, voto na conferência do ogol); a lista de campeões (joegchamp.html) e a de artilheiros (joegtops.html).
 
@@ -37,9 +37,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 2850 | 30% | 0% | 49% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 2466 | 100% | 43% | 99% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 2466 | 100% | 37% | 99% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 2624 | 100% | 96% | 91% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 1860 | 100% | 100% | 85% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 1860 | 100% | 99% | 85% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 
 ## 5. Formato do campeonato ao longo do tempo
 

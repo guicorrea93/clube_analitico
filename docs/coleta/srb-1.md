@@ -4,10 +4,10 @@ Gerado por `python coleta/srb-1/importar.py`. Pacote em `data/coleta/srb-1/pacot
 
 **Edições:** 34, de 1992/93 a 2025/26: a liga do país depois da dissolução da Iugoslávia. A Primeira Liga da RF Iugoslávia (1992/93 a 2001/02), a da Sérvia e Montenegro (2002/03 a 2004/05), a SuperLiga da Sérvia e Montenegro (2005/06) e a SuperLiga da Sérvia (desde 2006/07). Os clubes de Montenegro jogaram até 2005/06 (país MNE). Ficam de fora a liga iugoslava de 1923 a 1991/92 (a competição seguinte, yug-1), as barragens com a 2ª divisão e 2026/27.
 
-**Total:** 9800 jogos (7783 com data, 7826 com rodada), 24879 gols, 65 clubes. Sem a ESPN e sem o football-data (não têm a liga sérvia): sem autores dos gols nem cartões.
+**Total:** 9800 jogos (7783 com data, 5258 com a hora local, 7826 com rodada), 24879 gols, 65 clubes. Sem a ESPN e sem o football-data (não têm a liga sérvia): sem autores dos gols nem cartões.
 
 **Fontes:**
-- ogol (zerozero: "liga-jugoslava", "liga-servia-e-montenegro" e "liga-servia"): base dos jogos em 1999/00 e desde 2003/04, com data, hora e rodada (as outras edições vêm vazias); calendários em `data/cache/ogol-srb-1/`;
+- ogol (zerozero: "liga-jugoslava", "liga-servia-e-montenegro" e "liga-servia"): base dos jogos em 1999/00 e desde 2003/04, com data, hora (no horário de Brasília; no pacote, a hora local da Sérvia) e rodada (as outras edições vêm vazias); calendários em `data/cache/ogol-srb-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1992/93 a 1998/99 e de 2000/01 a 2002/03, sem datas; depois, conferência jogo a jogo) e as tabelas (ordem oficial, punições, bônus, notas);
 - RSSSF: a página de cada temporada (tablesj/joeg93.html a joeg06.html, tabless/serv07.html a serv2026.html): as tabelas e, de 1995/96 a 2002/03, os jogos rodada a rodada (a rodada e a data dos jogos da matriz, e o 3º placar quando a matriz não fecha com as tabelas; desde 1999/00, voto na conferência do ogol); a lista de campeões (joegchamp.html) e a de artilheiros (joegtops.html).
 
@@ -161,6 +161,7 @@ Gerado por `python coleta/srb-1/importar.py`. Pacote em `data/coleta/srb-1/pacot
 - placar diferente na matriz da Wikipédia — Železnik x Smederevo: ogol 0-1; Wikipédia 0-0
 - placar diferente na matriz da Wikipédia — Železnik x Sutjeska Nikšić: ogol 1-0; Wikipédia 5-0
 - Železnik não está na temporada seguinte, mas não caiu: fundiu-se com o Voždovac em 28/06/2005, e o Voždovac ficou com a vaga dele na 1ª divisão (Wikipédia, artigo do FK Voždovac: "merged with Voždovac... Voždovac gained access to the 2005–06 First League")
+- 122 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Hajduk Beograd x Smederevo (2004-08-07, 20:00 no ogol); Red Star Belgrade x Borac Čačak (2004-08-07, 20:00 no ogol); Zemun x Budućnost Podgorica (2004-08-07, 20:00 no ogol); Zeta x Radnički Beograd (2004-08-07, 20:00 no ogol); Čukarički x Hajduk Kula (2004-08-07, 20:00 no ogol); e mais 117
 
 ### 2005/06
 
@@ -169,6 +170,7 @@ Gerado por `python coleta/srb-1/importar.py`. Pacote em `data/coleta/srb-1/pacot
 - Budućnost Banatski Dvor não está na temporada seguinte, mas não caiu: fundiu-se com o Banat Zrenjanin em junho de 2006, e o Banat ficou com a vaga na SuperLiga (Wikipédia, artigo do FK Banat Zrenjanin: "founded in June 2006 by the merger of Budućnost Banatski Dvor and Proleter Zrenjanin"; RSSSF)
 - Budućnost Podgorica não está na temporada seguinte, mas não caiu: com a independência de Montenegro (junho de 2006), foi para a 1ª divisão montenegrina (tabela da Wikipédia: "Qualification for Montenegrin First League")
 - Jedinstvo Bijelo Polje não está na temporada seguinte, mas não caiu: com a independência de Montenegro (junho de 2006), foi para a 1ª divisão montenegrina (tabela da Wikipédia: "Qualification for Montenegrin First League")
+- 18 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Hajduk Kula x Red Star Belgrade (2005-08-06, 20:00 no ogol); Javor Ivanjica x Obilić (2005-08-06, 20:00 no ogol); OFK Beograd x Rad (2005-08-06, 20:00 no ogol); Partizan x Jedinstvo Bijelo Polje (2005-08-06, 20:00 no ogol); Smederevo x Budućnost Podgorica (2005-08-06, 20:00 no ogol); e mais 13
 
 ### 2006/07
 
@@ -212,7 +214,7 @@ Gerado por `python coleta/srb-1/importar.py`. Pacote em `data/coleta/srb-1/pacot
 
 ### 2013/14
 
-- sem ocorrências
+- 4 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Donji Srem x Radnički Kragujevac (2014-03-29, 21:00 no ogol); Javor Ivanjica x Novi Pazar (2014-03-29, 21:00 no ogol); Red Star Belgrade x Voždovac (2014-03-29, 21:00 no ogol); Sloboda Užice x Rad (2014-03-29, 21:00 no ogol)
 
 ### 2014/15
 
@@ -224,6 +226,7 @@ Gerado por `python coleta/srb-1/importar.py`. Pacote em `data/coleta/srb-1/pacot
 - Metalac Gornji Milanovac x OFK Beograd: data corrigida para 2016-04-10 (o ogol dá 16/04/2016, o dia do Metalac x OFK Beograd do play-out; a RSSSF dá a 30ª rodada em 10/04/2016, como os outros jogos dela no ogol)
 - Metalac Gornji Milanovac x OFK Beograd: placar corrigido para 1-1 (o ogol repete no play-out o Metalac 3-1 OFK Beograd da 30ª rodada; a RSSSF dá Metalac 1-1 OFK Beograd, como a matriz da Wikipédia)
 - Borac Čačak x Red Star Belgrade: data corrigida para 2016-04-10 (o ogol dá 18/05/2016, o dia do Borac x Red Star do play-off; a RSSSF dá a 30ª rodada em 10/04/2016, como os outros jogos dela no ogol)
+- 1 jogo com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Mladost Lučani x Spartak Subotica (2016-04-28, 20:00 no ogol)
 
 ### 2016/17
 
@@ -258,10 +261,12 @@ Gerado por `python coleta/srb-1/importar.py`. Pacote em `data/coleta/srb-1/pacot
 ### 2022/23
 
 - tabela da RSSSF x jogos — Kolubara tabela [37, 11, 8, 18, 28, 57, 32] jogos [37, 11, 8, 18, 28, 57, 35] (a tabela da Wikipédia fecha com os jogos)
+- 2 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Red Star Belgrade x Čukarički (2023-04-30, 21:00 no ogol); Radnički Kragujevac x Red Star Belgrade (2023-05-20, 21:00 no ogol)
 
 ### 2023/24
 
 - Radnički Kragujevac x Red Star Belgrade (2023-10-08): fica 0-3 pela matriz da Wikipédia; o ogol dá 3-4, que fecha pior com as tabelas
+- 19 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Vojvodina x Radnički Niš (2023-08-19, 21:00 no ogol); TSC x IMT (2023-08-26, 21:00 no ogol); Voždovac x TSC (2023-10-21, 21:00 no ogol); Vojvodina x Mladost Lučani (2024-02-10, 21:00 no ogol); Red Star Belgrade x Partizan (2024-04-19, 19:00 no ogol); e mais 14
 
 ### 2024/25
 

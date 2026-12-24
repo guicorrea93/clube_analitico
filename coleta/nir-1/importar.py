@@ -28,6 +28,7 @@ sys.path.insert(0, str(AQUI))
 sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia, no fim da busca
 import clubes_nir as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
+import fuso  # noqa: E402
 import notas_wiki  # noqa: E402
 import wiki_gre  # noqa: E402
 from edicoes import (DADOS, GRUPOS, INTERROMPIDA, OGOL_DESDE, PROXIMA, RAIZ, TEMPORADAS, ano_fim, ano_inicio,  # noqa: E402
@@ -41,6 +42,50 @@ from wiki_tabela import tabelas as wiki_tabelas  # noqa: E402
 PACOTE = DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / "nir-1.md"
 OSLO = ZoneInfo("Europe/London")   # fuso de Belfast (o nome vem do importador do nor-1): a data local dos jogos da ESPN
+SLUG = "nir-1"
+# PE-T1 (Guilherme, 24/12/2026): a hora do pacote é a local (Belfast). O ogol dá a hora no horário de Brasília: vai para o
+# fuso da liga pelo fuso.hora_local. Nos jogos sem hora, o ogol mostra a meia-noite do dia seguinte na Europa Central ou em
+# Lisboa, no horário de Brasília (19:00, 20:00, 21:00 ou 22:00, conforme os horários de verão): esses ficam sem hora.
+BRASILIA = ZoneInfo("America/Sao_Paulo")
+MEIA_NOITE_OGOL: set = set()   # códigos do ogol com a meia-noite no lugar da hora
+OUTRO_DIA: dict[str, dict] = defaultdict(dict)   # temporada -> {código do ogol: aviso}, a hora local noutro dia
+
+
+def meia_noite_ogol(data: str, hora: str) -> bool:
+    d = date.fromisoformat(data[:10]) + timedelta(days=1)
+    for z in ("Europe/Paris", "Europe/Madrid", "Europe/Lisbon"):
+        b = datetime(d.year, d.month, d.day, tzinfo=ZoneInfo(z)).astimezone(BRASILIA)
+        if (b.date().isoformat(), b.strftime("%H:%M")) == (data[:10], hora[:5]):
+            return True
+    return False
+
+
+def hora_ogol(t: str, oid: str, data: str | None, hora: str | None) -> str | None:
+    """A hora do ogol (Brasília) na hora local da liga; None sem data, sem hora ou com a meia-noite dos jogos sem hora."""
+    if not hora or not data:
+        return None
+    try:
+        date.fromisoformat(data[:10])
+    except ValueError:
+        return None
+    if meia_noite_ogol(data, hora):
+        MEIA_NOITE_OGOL.add(oid)
+        return None
+    local = fuso.hora_local(data, hora, "ogol", SLUG)
+    if fuso.mudou_dia(data, hora, "ogol", SLUG):   # (não é a hora de um jogo do dia: fica sem hora, com o aviso)
+        OUTRO_DIA[t][oid] = (f"hora do ogol noutro dia (ogol:{oid}, {data}): {hora} em Brasília é {local} do dia seguinte "
+                             f"na hora local; o jogo fica sem hora")
+        return None
+    return local
+
+
+def outro_dia(t: str, tab: dict) -> list[str]:
+    """Os avisos da hora local noutro dia, dos jogos da temporada que estão no pacote."""
+    ids = {i[5:] for x in tab["partidas"] if x["temporada"] == t for i in (x["fonte_id"] or "").split("|")
+           if i.startswith("ogol:")}
+    return [a for i, a in sorted(OUTRO_DIA.get(t, {}).items()) if i in ids]
+
+
 DOIS, TRES = (2, 1, 0), (3, 1, 0)
 PENALTIS: set = set()
 # desde 2008/09: 33 rodadas e depois o split em dois grupos de 6 (Section A e Section B), 5 rodadas, com os pontos
@@ -459,6 +504,7 @@ def carregar_ogol(t: str) -> list[dict]:
         if m is None or v is None:
             raise SystemExit(f"{t}: clube do ogol sem cadastro: {o['mandante']} ({o['mandante_id']}) x "
                              f"{o['visitante']} ({o['visitante_id']})")
+        hora = hora_ogol(t, str(o["id"]), o["data"], o.get("hora"))   # (no dia que o ogol dá, antes das correções)
         corr = CORRIGE_OGOL.get(str(o["id"]))
         if corr:
             o_q = "data" if (corr[1], corr[2]) == (o["gols_mandante"], o["gols_visitante"]) else "placar"
@@ -473,7 +519,7 @@ def carregar_ogol(t: str) -> list[dict]:
         rod = CORRIGE_RODADA.get(str(o["id"]))
         if corr:   # (o placar só muda quando o motivo diz)
             ob = f"{o_q} corrigid{'a' if o_q == 'data' else 'o'}: {corr[3]}"
-        res.append({"data": o["data"], "hora": o.get("hora") or None, "m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"],
+        res.append({"data": o["data"], "hora": hora, "m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"],
                     "gm": o["gols_mandante"], "gv": o["gols_visitante"],
                     "rodada": rod[0] if rod else int(r.group(1)) if r else None,
                     "fonte": "ogol", "fonte_id": f"ogol:{o['id']}", "ogol": o, "fase": "Liga", "grupo": None,
@@ -2201,7 +2247,8 @@ def main() -> None:
             d_ogol_ = dist_total_()
             # ---- mando trocado pelo ogol (HUN1-007): o jogo do ogol que não está na matriz da Wikipédia e cujo par invertido
             # está, com os mesmos gols de cada clube (ou o mesmo placar escrito), fica com o mando da matriz
-            for par in {frozenset((j["m"], j["v"])) for j in jogos if j["fonte"] == "ogol"}:
+            # (os pares em ordem fixa: o conjunto mudava a ordem das ocorrências de uma execução para outra)
+            for par in sorted({frozenset((j["m"], j["v"])) for j in jogos if j["fonte"] == "ogol"}, key=sorted):
                 js_par = [j for j in jogos if j["fonte"] == "ogol" and j["fase"] in ("Liga", "Fase regular") and not j["especial"]
                           and frozenset((j["m"], j["v"])) == par and j["gm"] is not None and not j.get("mando_certo")]
                 if len(par) != 2 or not js_par:
@@ -3004,8 +3051,7 @@ def main() -> None:
             if j["fonte"] != "ogol":
                 for lado in ("m", "v"):
                     nomes[j[lado]][f"{'rsssf' if j['fonte'] == 'RSSSF' else 'wikipedia'}:{j['n' + lado]}"].add(t)
-            # (a hora é só a do ogol, como ele a dá, sem converter o fuso, como nas outras ligas; a da ESPN, em UTC, ficaria
-            # noutro fuso na mesma coluna)
+            # (a hora é a do ogol, já na hora local de Belfast: hora_ogol, PE-T1)
             hora = j["hora"]
             fontes = [j["fonte"]] + (["football-data"] if x else []) + (["ESPN"] if e else [])
             ids = ([j["fonte_id"]] if j["fonte_id"] else []) + ([f"espn:{e['id']}"] if e else [])
@@ -3185,6 +3231,18 @@ def main() -> None:
     relatorio(linhas_rel, ocorr, tab, criterios, mapa_espn)
 
 
+def hora_texto(tab: dict) -> str:
+    """O parágrafo da hora no relatório (PE-T1)."""
+    ids = [i[5:] for x in tab["partidas"] for i in (x["fonte_id"] or "").split("|") if i.startswith("ogol:")]
+    n_meia = sum(1 for i in ids if i in MEIA_NOITE_OGOL)
+    outro = sum(len(outro_dia(t, tab)) for t in sorted(OUTRO_DIA))
+    return (f"**Hora:** a hora local de Belfast (PE-T1), em {sum(1 for x in tab['partidas'] if x['hora'])} jogos: a do ogol, "
+            f"que vem no horário de Brasília, passada para o fuso da liga (`coleta/comum-europa/fuso.py`). {n_meia} jogos "
+            f"do ogol sem hora (o ogol mostra a meia-noite do dia seguinte na Europa Central, de 19:00 a 22:00 em Brasília) "
+            f"ficam sem hora. " + (f"{outro} jogos com a hora local noutro dia ficam sem hora (nas ocorrências da temporada)." if outro else
+                                    "Nenhum jogo muda de dia com a conversão."))
+
+
 def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
     jogos = len(tab["partidas"])
     gols = sum(int(x["gols_mandante"] or 0) + int(x["gols_visitante"] or 0) for x in tab["partidas"])
@@ -3209,6 +3267,7 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         f"{sum(v for k, v in fontes_gols.items() if k.startswith('RSSSF'))} da página da RSSSF de 2004/05; "
         f"{fontes_gols.get('Wikipédia', 0)} das fichas dos desempates na Wikipédia); {len(tab['cartoes'])} cartões (ESPN). "
         f"{fecham} das {len(linhas)} temporadas fecham inteiras com as tabelas publicadas.", "",
+        hora_texto(tab), "",
         "**Fontes:**",
         "- ogol (zerozero: \"liga-norte-irlandesa/264\"): base dos jogos desde 2003/04, com data, hora e rodada (as edições "
         "de antes vêm vazias); as edições pelo id (a página da competição não tem o seletor); calendários em "
@@ -3247,7 +3306,7 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         out.append(f"| {t} | {n} | {j} | {g} | {au} | {ok} / {dv} | {camp} | {pun or '—'} |")
     out += ["", "## Conferência e ocorrências, temporada a temporada", ""]
     for t, *_ in sorted(linhas, key=lambda x: TEMPORADAS_ORDEM[x[0]]):
-        out += [f"### {t}", ""] + [f"- {o}" for o in ocorr.get(t, []) or ["sem ocorrências"]] + [""]
+        out += [f"### {t}", ""] + [f"- {o}" for o in ocorr.get(t, []) + outro_dia(t, tab) or ["sem ocorrências"]] + [""]
     out += [
         "## Identidade dos clubes", "",
         "- Cadastro em `coleta/comum-europa/clubes_nir.py` (identidade 1, Guilherme, 23/12/2026): um clube por artigo da "

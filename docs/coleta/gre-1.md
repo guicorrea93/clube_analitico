@@ -13,6 +13,8 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - engsoccerdata e football-data: conferência de placar de 1994/95 em diante; hora, árbitro e estatísticas do football-data;
 - ESPN (liga `gre.1`): hora, estádio, público, gols e cartões com minuto, nas temporadas que ela cobre.
 
+**Hora:** a hora local de Atenas (PE-T1): a do football-data (no horário de Londres) e, sem ela, a da ESPN (em UTC), convertidas. A hora do ogol (no horário de Brasília) não entra: onde a ESPN permite conferir, ela erra 1 hora em parte das temporadas.
+
 **Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (Wikipédia; sem ela, RSSSF). Pontos: 3 por vitória, 2 por empate e 1 por derrota até 1972/73; 2-1-0 de 1973/74 a 1991/92; 3-1-0 desde 1992/93 (`pontos_vitoria` traz o da vitória; o sistema 3-2-1 vai na observação da edição). Jogos-desempate (título, 3º lugar) entram na fase "Desempate", fora da tabela. Play-off europeu de 2007/08 a 2016/17: fora da classificação. Desde 2019/20, a classificação final é a ordem dos grupos do play-off, com os números de todos os jogos e o ajuste (metade dos pontos no play-off europeu, punições) em `ajuste_pontos`. Rebaixado = clube que não está na 1ª divisão na temporada seguinte (os cipriotas voltaram à liga deles).
 
 **Desempate:** para cada temporada, o critério calculado que reproduz a ordem oficial (confronto direto em 49, saldo em 9, vitórias em 1, média de gols em 8).

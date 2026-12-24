@@ -13,6 +13,8 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - engsoccerdata e football-data: conferência de placar de 1995/96 em diante; hora e estatísticas do football-data;
 - ESPN (liga `bel.1`): hora, estádio, público, gols e cartões com minuto, nas temporadas que ela cobre.
 
+**Hora:** a hora local de Bruxelas (PE-T1): a do football-data (no horário de Londres) e, sem ela, a da ESPN (em UTC), convertidas. A hora do ogol (no horário de Brasília) não entra: onde a ESPN permite conferir, ela erra 1 hora em parte das temporadas.
+
 **Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (Wikipédia; sem ela, RSSSF). Nos play-offs (2009/10+), a classificação final é a do play-off do título, depois os outros clubes pela fase regular e o play-off de rebaixamento; os pontos são os oficiais (a metade da fase regular, arredondada para cima, mais os do play-off) e a diferença para a soma de todos os jogos fica em `ajuste_pontos`. 2 pontos por vitória até 1994/95, 3 a partir de 1995/96. Rebaixado = clube que não está na 1ª divisão na temporada seguinte.
 
 **Desempate:** para cada temporada, o critério calculado que reproduz a ordem oficial (vitórias em 90, saldo em 17, confronto direto em 5, média de gols em 6).

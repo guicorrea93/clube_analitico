@@ -7,7 +7,7 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 **Total:** 5719 jogos (4824 com data, 5123 com rodada), 15700 gols, 120 clubes, 35 gols com autor (o mata-mata de 1990, pela Wikipédia em lituano). Sem a ESPN e sem o football-data (não têm a liga lituana): sem cartões. De 1922 a 1938/39, só as tabelas finais e os placares das finais, dos desempates e dos jogos regionais sem tabela.
 
 **Fontes:**
-- ogol (zerozero, "liga-lituana"): base dos jogos desde 2005, com data, hora e rodada (as edições de 1990 a 2004 vêm vazias; 2007 sem a rodada, que fica a da RSSSF); calendários em `data/cache/ogol-ltu-1/`;
+- ogol (zerozero, "liga-lituana"): base dos jogos desde 2005, com data, hora (a do ogol, que vem no horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada (as edições de 1990 a 2004 vêm vazias; 2007 sem a rodada, que fica a da RSSSF); calendários em `data/cache/ogol-ltu-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1991 a 2004, sem datas; depois, conferência jogo a jogo) e as tabelas (ordem oficial, punições, notas); antes da guerra, as tabelas (cópia da RSSSF), conferidas com a RSSSF; Wikipédia (lt): o mata-mata de 1990 ("1990 m. Lietuvos futbolo lyga");
 - RSSSF: as tabelas finais e os placares das finais de 1922 a 1938/39 (tablesl/litohist.html), a página de cada temporada (lito90.html a lito99b.html, lito00.html a lito09.html, lito2010.html a lito2026.html: as tabelas; os jogos rodada a rodada de 1991, 1991/92, 1995/96, 1996/97 e de 1997/98 a 2026, menos 2011, 2012 e 2025, com a rodada e a data dos jogos da matriz e o voto na conferência do ogol; o mata-mata de 1991 e o jogo extra de 1994/95), a lista de campeões (litochamp.html) e a de artilheiros (litotops.html).
 
@@ -306,6 +306,7 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 
 ### 2005
 
+- 180 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - as trocas pela matriz da Wikipédia (mando e placar) não melhoram a conferência com a tabela dela: ficam os placares do ogol
 - placar diferente na matriz da Wikipédia — Sūduva x Vėtra: ogol 2-0, 2-2; Wikipédia 1-1, 2-0
 - placar diferente na matriz da Wikipédia — Vėtra x Sūduva: ogol 1-0, 1-1; Wikipédia 1-0, 2-2
@@ -317,11 +318,13 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 ### 2006
 
 - a Wikipédia marca o Šilutė como rebaixado (perdeu a barragem com o Interas nos pênaltis), mas ele ficou na 1ª divisão porque o Alytis Alytus, que tinha subido, desistiu (RSSSF, lito06.html: "Šilutė remained at the top level")
+- 180 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - rebaixados (Nevėžis) diferentes da marca da Wikipédia (Nevėžis, Šilutė)
 
 ### 2007
 
 - rodada do ogol errada (vai de 1 a 12): fica a da RSSSF em 179 de 179 jogos (o mesmo par e o mesmo placar)
+- 76 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - as trocas pela matriz da Wikipédia (mando e placar) não melhoram a conferência com a tabela dela: ficam os placares do ogol
 - Vėtra x Interas Visaginas: o ogol não tem o jogo; entra 3-0 pela matriz da Wikipédia, com a data e a rodada da RSSSF (2007-11-04)
 - 1 jogos que entraram pela matriz da Wikipédia (ou anulados) com a data e a rodada da RSSSF (o mesmo par e o mesmo placar)

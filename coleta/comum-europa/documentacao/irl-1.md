@@ -15,10 +15,10 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Fontes:**
 
-- ogol (zerozero: "liga-rep-irlanda-116"): base dos jogos desde 1996/97, com data, hora e rodada (as edições de antes vêm vazias); as edições pelo id, porque o ogol dá o rótulo do ano do fim ("1997" = 1996/97) e repete "2003" (2002/03 e 2003); calendários em `data/cache/ogol-irl-1/`;
+- ogol (zerozero: "liga-rep-irlanda-116"): base dos jogos desde 1996/97, com data, hora (convertida do horário de Brasília para a hora local) e rodada (as edições de antes vêm vazias); as edições pelo id, porque o ogol dá o rótulo do ano do fim ("1997" = 1996/97) e repete "2003" (2002/03 e 2003); calendários em `data/cache/ogol-irl-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1921/22 a 1995/96, sem datas; depois, conferência jogo a jogo, com a trava do isr-1) e as tabelas (ordem oficial, punições, notas); os jogos extras pelo título (1961/62, 1970/71 e o triangular de 1992/93) pelo texto e pelas fichas dos artigos;
 - RSSSF: as tabelas finais de 1921/22 a 2006 (tablesi/ierhist.html) e as páginas das temporadas que existem (ier49, ier67, ier94 a ier09, ier2010 a ier2025; a de 2026 ainda não existe): conferência das tabelas e, nas rodadas, voto na conferência do ogol e a rodada dos jogos de 1995/96; os jogos anulados do Dublin City em 2006 (n/p); a lista de campeões (ierchamp.html) e a de artilheiros (iertops.html);
-- football-data (/new/IRL.csv, 2012 a 2026): voto nos placares e a hora; os jogos anulados do Monaghan United em 2012 (n/p); ESPN (irl.1, consulta de um dia, de 2009 a 2025; nada em 2008 e 2026): autores dos gols (só de 2009 a 2016 e em parte de 2021), hora, estádio e público.
+- football-data (/new/IRL.csv, 2012 a 2026): voto nos placares e a hora (a de Londres, convertida para a hora local); os jogos anulados do Monaghan United em 2012 (n/p); ESPN (irl.1, consulta de um dia, de 2009 a 2025; nada em 2008 e 2026): autores dos gols (só de 2009 a 2016 e em parte de 2021), hora, estádio e público.
 
 **Regras da importação:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números, e só com o mesmo número de jogos) é comparada com a tabela calculada dos jogos. Placar do ogol diferente da matriz da Wikipédia: as trocas pela matriz só ficam quando melhoram a conferência da temporada inteira. Matriz que não fecha com as duas tabelas (que concordam entre si): a classificação fica com os números publicados (observação na linha). Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo; até 1983/84 a liga não tinha rebaixamento (os clubes eram eleitos), e ninguém fica como rebaixado. Pontos: 2 por vitória, menos 1981/82 (pontos por mando: vitória em casa 3, fora 4; empate em casa 1, fora 2; o ponto a mais de fora em `ajuste_pontos`), 1982/83 (3 por vitória) e desde 1993/94 (3 por vitória).
 
@@ -44,8 +44,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 1329 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 1995 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 1942 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 1977 | 41% | 40% | 50% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 1847 | 100% | 80% | 100% | 10% | 0% | 0% | 0% | 6% | 0.0 |
+| 1990s | 1977 | 41% | 0% | 50% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 1847 | 100% | 65% | 100% | 10% | 0% | 0% | 0% | 6% | 0.0 |
 | 2010s | 1889 | 100% | 100% | 100% | 94% | 0% | 0% | 0% | 54% | 0.0 |
 | 2020s | 1170 | 100% | 100% | 100% | 83% | 0% | 0% | 0% | 5% | 0.0 |
 
@@ -209,6 +209,7 @@ Registradas em `coleta/irl-1/importar.py`; cada uma também aparece no relatóri
 - 1950/51 fica sem os jogos, porque a matriz da Wikipédia é cópia da de 1949/50: só a tabela final. O Dublin City (2006) e o Monaghan United (2012) desistiram no meio da temporada e tiveram os jogos anulados. Os jogos anulados deles entram sem placar (n/p), com o placar de campo na observação, fora das tabelas (decisão do Guilherme, 24/12/2026). Os 17 do Dublin City vêm das rodadas da RSSSF (ier06.html), com rodada e data. Os 14 do Monaghan vêm do football-data (data e hora), conferidos com a matriz da RSSSF (ier2012.html). Os dois clubes ficam no fim da classificação, sem números.
 - 12 temporadas da matriz não fecham com as duas tabelas publicadas, que concordam entre si: 1935/36, 1942/43, 1944/45, 1945/46, 1948/49, 1949/50, 1955/56, 1963/64, 1969/70, 1981/82, 1992/93 e 1994/95. Quase sempre é um ou dois gols, e ficam os números publicados. Em outras 13, só uma das tabelas tem erro de digitação. Em 1961/62, 1971/72 e 1972/73, a RSSSF conta como vitória o jogo com os pontos passados.
 - Fora do escopo (decisão do Guilherme, 22/12/2026): a Irish League de antes de 1921 (a da Irlanda do Norte, nir-1), as barragens com a First Division e 2027.
+- Sem hora de 1996/97 a 2000/01 e em parte de 2005 e 2006: o ogol só tem a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília). Desde 2009, a hora local vem do ogol, conferida com a ESPN e o football-data.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

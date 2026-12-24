@@ -35,6 +35,7 @@ sys.path.insert(0, str(AQUI.parent / "comum-europa"))
 sys.path.insert(0, str(AQUI))
 sys.path.append(str(AQUI.parent / "gre-1"))   # leitor das fichas da Wikipédia, no fim da busca
 import clubes_pol as clubes  # noqa: E402
+import fuso  # noqa: E402
 import casar_tabela  # noqa: E402
 import notas_wiki  # noqa: E402
 import rsssf_pol as rsssf  # noqa: E402
@@ -49,6 +50,18 @@ PACOTE = DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / "pol-1.md"
 URL_HIST = "https://www.rsssf.org/tablesp/polhist.html"
 DOIS, TRES = (2, 1, 0), (3, 1, 0)
+N_HORA: Counter = Counter()   # de onde veio a hora local (PE-T1), para o relatório
+# a hora do ogol só entra (onde o 90minut não tem) desde esta temporada: antes, convertida, ela dá 1 hora a mais que
+# a do 90minut em quase todos os jogos de 1999/00 a 2003/04, e o transfermarkt fica com o 90minut (385 de 396 jogos
+# de 2001/02 e 2003/04 iguais ao 90minut; o ogol, 1 hora a mais em 339 de 396); conferência de 24/12/2026, PE-T1
+HORA_OGOL_DESDE = "2004/05"
+
+
+def aviso_hora_fora(fora: list[str], cidade: str) -> str:
+    """Ocorrência da temporada (PE-T1): os jogos em que a hora do ogol, convertida, cai em outro dia; ficam sem hora."""
+    return (f"{len(fora)} {'jogo fica' if len(fora) == 1 else 'jogos ficam'} sem hora: a do ogol (horário de Brasília), "
+            f"convertida para a de {cidade}, cai no dia seguinte (hora desconhecida no ogol) — " + "; ".join(fora[:8])
+            + (f"; e mais {len(fora) - 8}" if len(fora) > 8 else ""))
 
 # torneios: (índice da seção da RSSSF, fase, grupo) e as fichas da Wikipédia (título da seção -> fase, grupo)
 ESPEC_TORNEIO = {
@@ -268,7 +281,8 @@ def carregar_ogol(t: str) -> list[dict]:
         corr = CORRIGE_OGOL.get(str(o["id"]))
         if corr:
             o = dict(o, data=corr[0], gols_mandante=corr[1], gols_visitante=corr[2])
-        res.append({"data": o["data"], "hora": o.get("hora") or None, "m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"],
+        res.append({"data": o["data"], "hora": None, "hora_ogol": o.get("hora") or None, "m": m, "v": v, "nm": o["mandante"],
+                    "nv": o["visitante"],
                     "gm": o["gols_mandante"], "gv": o["gols_visitante"], "rodada": int(r.group(1)) if r else None,
                     "fonte": "ogol", "fonte_id": f"ogol:{o['id']}", "ogol": o, "fase": "Liga", "grupo": None,
                     "etapa": o["fase"] or "", **({"obs": f"data e placar corrigidos: {corr[3]}"} if corr else {})})
@@ -783,7 +797,7 @@ def aplicar_90minut(t: str, jogos: list[dict], ocorr: list[str], nomes) -> None:
         casados += 1
         nomes[j["m"]][f"90minut:{x['m']}"].add(t)
         nomes[j["v"]][f"90minut:{x['v']}"].add(t)
-        j["hora"] = j.get("hora") or x["hora"]
+        j["hora"] = (x["hora"] and x["hora"].zfill(5)) or j.get("hora")   # hora local polonesa ("9:30" -> "09:30")
         j["publico"] = x["publico"]
         if x["data"] and x["data"] != j["data"] and (not j["data"] or ano_inicio(t) <= ano_inicio(DATAS_90MINUT_ATE)):
             if j["data"]:
@@ -1182,7 +1196,22 @@ def main() -> None:
             jogos.sort(key=lambda j: (j["data"] or "9999", j["rodada"] or 0, j["m"]))
         gols_ano = 0
         rot_id = t.replace("/", "-")
+        fora = []
         for i, j in enumerate(jogos, 1):
+            # hora local de Varsóvia (PE-T1): a do 90minut; sem ela, a do ogol, que vem no horário de Brasília, convertida
+            # (sem o 00:00 do ogol, hora desconhecida, e sem a hora que, convertida, cai em outro dia)
+            if j["hora"]:
+                N_HORA["90minut"] += 1
+            elif j.get("hora_ogol") and j["hora_ogol"] != "00:00" and ano_inicio(t) < ano_inicio(HORA_OGOL_DESDE):
+                N_HORA["ogol antigo"] += 1
+            elif j.get("hora_ogol") and j["hora_ogol"] != "00:00":
+                d_og = j["ogol"]["data"]
+                if fuso.mudou_dia(d_og, j["hora_ogol"], "ogol", "pol-1"):
+                    N_HORA["outro dia"] += 1
+                    fora.append(f"{j['m']} x {j['v']} ({d_og}, {j['hora_ogol']} de Brasília)")
+                else:
+                    j["hora"] = fuso.hora_local(d_og, j["hora_ogol"], "ogol", "pol-1")
+                    N_HORA["ogol"] += 1
             for lado in ("m", "v"):
                 if not j["fonte"].startswith("ogol"):   # "ogol + 90minut" também
                     nomes[j[lado]][f"{'rsssf' if 'RSSSF' in j['fonte'] else 'wikipedia'}:{j['n' + lado]}"].add(t)
@@ -1196,6 +1225,8 @@ def main() -> None:
                 "_derrota_dois": bool(j.get("dois"))})
             gols_ano += (j["gm"] or 0) + (j["gv"] or 0)
 
+        if fora:
+            ocorr[t].append(aviso_hora_fora(fora, "Varsóvia"))
         # ---- classificação rodada a rodada (liga ou fase regular do ogol)
         reg = [j for j in jogos if j["fase"] in ("Liga", "Fase regular") and j["rodada"]]
         if reg and len(reg) == len([j for j in jogos if j["fase"] in ("Liga", "Fase regular")]):
@@ -1293,12 +1324,20 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "regionais em 1921-1926, 1946 e 1947; liga de 1927 a 1938 e desde 1948; 1962 só com a primavera).", "",
         f"**Total:** {jogos} jogos, {gols} gols, {len(tab['clubes'])} clubes. Sem autores dos gols e cartões; público do "
         "90minut onde ele tem.", "",
+        f"**Hora:** a hora local de Varsóvia (PE-T1), em {N_HORA['90minut'] + N_HORA['ogol']} jogos: {N_HORA['90minut']} "
+        f"pelo 90minut, que dá a hora local, e {N_HORA['ogol']} pelo ogol, que vem no horário de Brasília e entra "
+        f"convertida. Sem hora: o 00:00 do ogol (hora desconhecida, nos jogos dos anos 1960), a hora do ogol "
+        f"que, convertida, cai em outro dia ({N_HORA['outro dia']} jogos, nas ocorrências da temporada) e a do ogol antes "
+        f"de {HORA_OGOL_DESDE} ({N_HORA['ogol antigo']} jogos sem o 90minut), que dá 1 hora a mais que a do 90minut e a "
+        "do transfermarkt em quase todos os jogos.", "",
         "**Fontes:**",
         "- RSSSF (polhist.html): matriz dos torneios (base dos jogos de 1921-1926, 1946 e 1947), tabela e matriz de cada "
         "temporada até 2000/01 (conferência), final de 1922 e play-offs de 1962; lista de campeões e de artilheiros;",
         "- Wikipédia (en): tabela de cada fase (ordem oficial, punições, bônus), matriz de resultados (base dos jogos de 1927 "
         "a 1962, conferência depois), fichas das finais de 1923, do desempate de 1925 e do mata-mata de 1946;",
-        "- ogol (zerozero): base dos jogos desde 1962/63, com data, hora e rodada; calendários em `data/cache/ogol-pol-1/`;",
+        "- ogol (zerozero): base dos jogos desde 1962/63, com data, hora (no horário de Brasília, convertida) e rodada; "
+        "calendários em `data/cache/ogol-pol-1/`;",
+        "- 90minut.pl: data (até 2005/06), hora local e público de cada jogo;",
         "- football-data: conferência dos placares desde 2012/13.", "",
         "**Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a "
         "oficial (Wikipédia; nos torneios, o grupo final ou a final e depois a posição no grupo; em 1962, os play-offs de "

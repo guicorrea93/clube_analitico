@@ -28,6 +28,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-europa"))
 sys.path.insert(0, str(AQUI))
+from fuso import hora_local, mudou_dia  # noqa: E402  (PE-T1: hora local)
 sys.path.append(str(AQUI.parent / "gre-1"))   # seções da Wikipédia, no fim da busca
 import clubes_mlt as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
@@ -453,12 +454,45 @@ def nome_rs_curto(nome: str, cs: set, t: str) -> set:
 
 
 # ------------------------------------------------------------------ ogol
+HORA_AVISOS: dict[str, list[str]] = defaultdict(list)   # (PE-T1) os jogos do ogol que ficam sem hora
+
+
+def hora_ogol(t: str, lista: list) -> list:
+    """A hora do ogol, que vem no horário de Brasília, na hora local (PE-T1, 24/12/2026; fuso.hora_local). A que
+    cai depois da meia-noite, no dia seguinte, fica sem hora (como no rus-1): é a que o ogol dá ao jogo sem horário (da
+    meia-noite às 4 da manhã na hora local; nenhum jogo começa nessa hora). A data não muda; em parte desses jogos, a
+    certa é a do dia seguinte (alb-1 2023/24, pelo transfermarkt), e o relatório avisa."""
+    res, n, cedo = [], 0, 0
+    for o in lista:
+        if isinstance(o, dict) and o.get("hora"):
+            # (só os jogos com placar entram na conta do aviso; os sem placar não vão para o pacote)
+            jogado = o.get("gols_mandante") is not None and o.get("resultado") not in ("ADI", "ANU", "DA")
+            if mudou_dia(o.get("data"), o["hora"], "ogol", "mlt-1"):
+                n += jogado
+                o = dict(o, hora=None)
+            else:
+                h = hora_local(o.get("data"), o["hora"], "ogol", "mlt-1")
+                if h and h < "08:00":   # (antes das 8 da manhã: erro do ogol, como nos 5 de 2015/16 do gib-1)
+                    cedo += jogado
+                    h = None
+                o = dict(o, hora=h)
+        res.append(o)
+    if n:
+        HORA_AVISOS[t].append(f"{n} jogo{'s' if n > 1 else ''} do ogol com a hora (de Brasília) depois da meia-noite na "
+                              f"hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): fica{'m' if n > 1 else ''} "
+                              "sem hora, com a data do ogol, que pode estar um dia antes")
+    if cedo:
+        HORA_AVISOS[t].append(f"{cedo} jogo{'s' if cedo > 1 else ''} do ogol com a hora antes das 8 da manhã na hora local "
+                              f"(um erro do ogol): fica{'m' if cedo > 1 else ''} sem hora")
+    return res
+
+
 def carregar_ogol(t: str) -> list[dict]:
     arq = DADOS / "ogol" / f"mlt1_{t.replace('/', '-')}.json"
     if not arq.exists():
         return []
     res = []
-    for o in json.loads(arq.read_text(encoding="utf-8")):
+    for o in hora_ogol(t, json.loads(arq.read_text(encoding="utf-8"))):
         m = clubes.ogol(o["mandante_id"], t) or clubes.esd(o["mandante"], t)
         v = clubes.ogol(o["visitante_id"], t) or clubes.esd(o["visitante"], t)
         res.append({"m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"], "gm": o["gols_mandante"],
@@ -1053,7 +1087,7 @@ def decisoes(t: str, W: dict, cs: set, rs_dec: list[dict], ogol_dec: list[dict],
                 if j["pen"]:
                     j["pen"] = (j["pen"][1], j["pen"][0])
             j["data"] = j["data"] or fi["data"]
-            # (a hora da ficha é a local; a do pacote é a do ogol, sem converter o fuso, como nas outras ligas)
+            # (a hora da ficha é a local; a do pacote é a do ogol, convertida de Brasília para a de Malta: hora_ogol)
             j["fonte"] += " + Wikipédia (ficha)"
             if fi["pen"] and not j["pen"]:
                 j["pen"] = fi["pen"] if fi["m"] == j["m"] else (fi["pen"][1], fi["pen"][0])
@@ -1279,6 +1313,7 @@ def main() -> None:
         casar_rs_tabela(t, etapas, pts, ocorr[t])
         # ---- ogol (desde 2008/09): data, hora, rodada e código; os jogos sem placar (não disputados) ficam de fora
         og = carregar_ogol(t) if TEMPORADAS_ORDEM[t] >= TEMPORADAS_ORDEM[OGOL_DESDE] else []
+        ocorr[t].extend(HORA_AVISOS.get(t, []))
         if og:
             sem_cad = [o for o in og if o["m"] is None or o["v"] is None]
             for o in sem_cad:
@@ -1765,8 +1800,10 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "- Wikipédia (en): a matriz de resultados de todas as temporadas e as tabelas com os jogos das fases finais (base dos "
         "jogos), as tabelas (ordem oficial, ajustes, notas, a classificação agregada de 2024/25 e 2025/26) e as fichas das "
         "decisões; em 1933/34, a tabela de confrontos do artigo;",
-        "- ogol (zerozero: \"liga-maltesa/513\"): data, hora, rodada e o código dos jogos desde 2008/09 (as edições de antes "
-        "vêm vazias), casados pelo par e pelo placar em cada fase; calendários em `data/cache/ogol-mlt-1/`; a 2026/27, para "
+        "- ogol (zerozero: \"liga-maltesa/513\"): data, hora (a do ogol, que vem no horário de Brasília, convertida "
+        "para a local; a que cai no dia seguinte fica sem hora), rodada e o código dos jogos desde 2008/09 (as "
+        "edições de antes vêm vazias), casados pelo par e pelo placar em cada fase; calendários em "
+        "`data/cache/ogol-mlt-1/`; a 2026/27, para "
         "saber quem caiu em 2025/26;",
         "- RSSSF (tablesm): as tabelas finais de 1909/10 a 1998/99 e os desempates (malthist.html); as páginas de temporada "
         "desde 1992/93 (as tabelas; as rodadas de 1995/96 a 2024/25, com a data desde 1998/99 e sem 2010/11 e 2011/12, que "

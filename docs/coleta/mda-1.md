@@ -7,7 +7,7 @@ Gerado por `python coleta/mda-1/importar.py`. Pacote em `data/coleta/mda-1/pacot
 **Total:** 5365 jogos (3914 com data, 4464 com rodada), 14174 gols (4260 com o autor, pelas rodadas da RSSSF), 52 clubes. Sem a ESPN e sem o football-data (não têm a liga moldava): sem cartões.
 
 **Fontes:**
-- ogol (zerozero, "liga-moldava"): base dos jogos desde 2007/08, com data, hora (a do ogol, sem converter) e rodada; as edições de 1992 a 2006/07 vêm vazias. Os rótulos são o ano do fim até 2014/15 e há dois "2017" (2016/17 e o outono de 2017): o baixador usa o id de cada edição (`OGOL_ID` em edicoes.py). Em 2008/09, 2010/11 e 2014/15 o calendário do ogol para em março: o resto vem da matriz da Wikipédia, com a data e a rodada das rodadas da RSSSF. Calendários em `data/cache/ogol-mda-1/`;
+- ogol (zerozero, "liga-moldava"): base dos jogos desde 2007/08, com data, hora (convertida do horário de Brasília para a hora local) e rodada; as edições de 1992 a 2006/07 vêm vazias. Os rótulos são o ano do fim até 2014/15 e há dois "2017" (2016/17 e o outono de 2017): o baixador usa o id de cada edição (`OGOL_ID` em edicoes.py). Em 2008/09, 2010/11 e 2014/15 o calendário do ogol para em março: o resto vem da matriz da Wikipédia, com a data e a rodada das rodadas da RSSSF. Calendários em `data/cache/ogol-mda-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1992 a 2006/07 e, desde 2022/23, das duas fases, com a data e a hora do ogol pelo par e pelo placar; nas outras, conferência jogo a jogo) e as tabelas (ordem oficial, punições, notas); os jogos de ouro de 2015/16 e 2016/17, das fichas;
 - RSSSF: a página de cada temporada (tablesm/mold92.html a mold2026.html; 2017 = mold2017a, 2020/21 = mold2020): as tabelas e, desde 1995/96, os jogos rodada a rodada (a rodada, a data desde 1996/97, o 3º placar quando a matriz não fecha com as tabelas, `casar_rsssf`, e os autores dos gols quando a conta fecha com o placar: de 1997/98 a 2008/09 e desde 2022/23); desde 2007/08, voto na conferência do ogol; a lista de campeões (moldchamp.html) e a de artilheiros (moldtops.html). As páginas misturam UTF-8, entidades e bytes ISO-8859-2: `texto_rsssf` lê os três.
 
@@ -266,6 +266,7 @@ Gerado por `python coleta/mda-1/importar.py`. Pacote em `data/coleta/mda-1/pacot
 
 ### 2021/22
 
+- 10 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Milsami Orhei x Petrocub Hîncești (2021-07-24, 21:00 no ogol); FC Florești x Sfîntul Gheorghe (2022-03-13, 21:00 no ogol); FC Bălți x FC Florești (2022-03-19, 21:00 no ogol); Petrocub Hîncești x FC Florești (2022-04-03, 21:00 no ogol); FC Florești x Zimbru Chișinău (2022-04-09, 21:00 no ogol); e mais 5
 - FC Florești x Sfîntul Gheorghe (2022-03-13): DA no ogol; fica 0-3 pela matriz da Wikipédia
 - FC Bălți x FC Florești (2022-03-19): DA no ogol; fica 3-0 pela matriz da Wikipédia
 - Petrocub Hîncești x FC Florești (2022-04-03): DA no ogol; fica 3-0 pela matriz da Wikipédia
@@ -287,6 +288,7 @@ Gerado por `python coleta/mda-1/importar.py`. Pacote em `data/coleta/mda-1/pacot
 
 ### 2023/24
 
+- 1 jogo do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Dacia Buiucani x Milsami Orhei (2024-04-13, 21:00 no ogol)
 - RSSSF rodada a rodada: 86 de 86 jogos da matriz com a rodada (86 com a data)
 
 ### 2024/25

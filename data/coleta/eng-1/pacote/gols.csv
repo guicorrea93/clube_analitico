@@ -151,7 +151,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0059,Aston Villa,Juan Pablo Angel,15,,normal,ESPN
 2001-0059,Southampton,Marians Pahars,45,,normal,ESPN
 2001-0059,Aston Villa,Moustapha Hadji,79,,normal,ESPN
-2001-0060,Newcastle, Nolberto Solano,33,,normal,ESPN
+2001-0060,Newcastle,Nolberto Solano,33,,normal,ESPN
 2001-0061,Sunderland,Kevin Phillips,77,,normal,ESPN
 2001-0061,Sunderland,Jody Craddock,83,,normal,ESPN
 2001-0062,Charlton,Jonatan Johansson,45,,normal,ESPN
@@ -184,7 +184,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0069,Leeds,Mark Venus,86,,contra,ESPN
 2001-0070,Liverpool,John Arne Riise,3,,normal,ESPN
 2001-0070,Liverpool,Danny Murphy,86,,normal,ESPN
-2001-0071,Newcastle, Nolberto Solano,41,,normal,ESPN
+2001-0071,Newcastle,Nolberto Solano,41,,normal,ESPN
 2001-0071,Newcastle,Laurent Robert,62,,normal,ESPN
 2001-0071,Newcastle,Alan Shearer,72,,normal,ESPN
 2001-0071,Newcastle,Craig Bellamy,84,,normal,ESPN
@@ -259,7 +259,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0095,Liverpool,Jamie Redknapp,14,,normal,ESPN
 2001-0095,Liverpool,Michael Owen,43,,normal,ESPN
 2001-0096,Newcastle,Craig Bellamy,19,,normal,ESPN
-2001-0096,Newcastle, Nolberto Solano,49,,normal,ESPN
+2001-0096,Newcastle,Nolberto Solano,49,,normal,ESPN
 2001-0096,Everton,David Weir,51,,normal,ESPN
 2001-0096,Newcastle,Clarence Acuna,86,,normal,ESPN
 2001-0097,Fulham,Steed Malbranque,25,,normal,ESPN
@@ -392,7 +392,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0153,Leeds,Harry Kewell,55,,normal,ESPN
 2001-0153,Leeds,Harry Kewell,62,,normal,ESPN
 2001-0153,Blackburn,Henning Berg,83,,normal,ESPN
-2001-0154,Newcastle, Nolberto Solano,20,,normal,ESPN
+2001-0154,Newcastle,Nolberto Solano,20,,normal,ESPN
 2001-0157,Manchester United,Ole Gunnar Solskjaer,6,,normal,ESPN
 2001-0157,Manchester United,Roy Keane,10,,normal,ESPN
 2001-0157,Manchester United,Ole Gunnar Solskjaer,58,,normal,ESPN
@@ -443,7 +443,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0172,Leeds,Ian Harte,56,,normal,ESPN
 2001-0172,Newcastle,Robbie Elliott,59,,normal,ESPN
 2001-0172,Newcastle,Alan Shearer,71,,penalti,ESPN
-2001-0172,Newcastle, Nolberto Solano,90,,normal,ESPN
+2001-0172,Newcastle,Nolberto Solano,90,,normal,ESPN
 2001-0173,Leicester,Muzzy Izzet,43,,normal,ESPN
 2001-0173,West Ham,Paolo Di Canio,74,,penalti,ESPN
 2001-0174,Manchester United,Ruud van Nistelrooy,1,,normal,ESPN
@@ -813,8 +813,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0310,Newcastle,Carl Cort,15,,normal,ESPN
 2001-0310,Everton,Niclas Alexandersson,34,,normal,ESPN
 2001-0310,Newcastle,Andy O'Brien,59,,normal,ESPN
-2001-0310,Newcastle, Nolberto Solano,71,,normal,ESPN
-2001-0310,Newcastle, Nolberto Solano,73,,normal,ESPN
+2001-0310,Newcastle,Nolberto Solano,71,,normal,ESPN
+2001-0310,Newcastle,Nolberto Solano,73,,normal,ESPN
 2001-0310,Newcastle,Olivier Bernard,88,,normal,ESPN
 2001-0311,Arsenal,Patrick Vieira,2,,normal,ESPN
 2001-0311,Arsenal,Dennis Bergkamp,4,,normal,ESPN
@@ -1024,7 +1024,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0010,Newcastle,Lomana Tresor LuaLua,61,,normal,ESPN
 2002-0010,Newcastle,Lomana Tresor LuaLua,72,,normal,ESPN
 2002-0010,Newcastle,Alan Shearer,76,,normal,ESPN
-2002-0010,Newcastle, Nolberto Solano,86,,normal,ESPN
+2002-0010,Newcastle,Nolberto Solano,86,,normal,ESPN
 2002-0011,Chelsea,William Gallas,3,,normal,ESPN
 2002-0011,Manchester United,David Beckham,26,,normal,ESPN
 2002-0011,Chelsea,Boudewijn Zenden,45,1,normal,ESPN
@@ -1166,7 +1166,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0066,Everton,Kevin Campbell,66,,normal,ESPN
 2002-0066,Aston Villa,Dion Dublin,85,,normal,ESPN
 2002-0067,Blackburn,Garry Flitcroft,24,,normal,ESPN
-2002-0069,Newcastle, Nolberto Solano,34,,normal,ESPN
+2002-0069,Newcastle,Nolberto Solano,34,,normal,ESPN
 2002-0069,Newcastle,Shola Ameobi,90,1,normal,ESPN
 2002-0070,Southampton,Wayne Bridge,82,,normal,ESPN
 2002-0070,Bolton,Youri Djorkaeff,90,3,normal,ESPN
@@ -1454,7 +1454,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0182,Chelsea,Frank Lampard,57,,normal,ESPN
 2002-0183,Leeds,Harry Kewell,74,,normal,ESPN
 2002-0183,Southampton,Fabrice Fernandes,89,,normal,ESPN
-2002-0184,Newcastle, Nolberto Solano,8,,normal,ESPN
+2002-0184,Newcastle,Nolberto Solano,8,,normal,ESPN
 2002-0184,Newcastle,Craig Bellamy,70,,normal,ESPN
 2002-0185,West Bromwich,Daniele Dichio,27,,normal,ESPN
 2002-0185,West Bromwich,Jason Koumas,33,,normal,ESPN
@@ -1739,7 +1739,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0292,Blackburn,Damien Duff,22,,normal,ESPN
 2002-0292,Blackburn,Tugay Kerimoglu,52,,normal,ESPN
 2002-0293,Newcastle,Alan Shearer,33,,normal,ESPN
-2002-0293,Newcastle, Nolberto Solano,49,,normal,ESPN
+2002-0293,Newcastle,Nolberto Solano,49,,normal,ESPN
 2002-0295,Fulham,Louis Saha,44,,normal,ESPN
 2002-0295,Fulham,Michael Svensson,52,,contra,ESPN
 2002-0295,Southampton,James Beattie,81,,normal,ESPN
@@ -1770,7 +1770,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0303,Manchester United,Ruud van Nistelrooy,90,,normal,ESPN
 2002-0304,Charlton,Jonatan Johansson,26,,normal,ESPN
 2002-0304,Middlesbrough,Chris Malcolm,57,,normal,ESPN
-2002-0305,Newcastle, Nolberto Solano,24,,normal,ESPN
+2002-0305,Newcastle,Nolberto Solano,24,,normal,ESPN
 2002-0305,Blackburn,Damien Duff,54,,normal,ESPN
 2002-0305,Newcastle,Laurent Robert,61,,normal,ESPN
 2002-0305,Newcastle,Jermaine Jenas,85,,normal,ESPN
@@ -1896,7 +1896,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0345,Manchester City,Marc-Vivien Foe,36,,normal,ESPN
 2002-0345,Manchester City,Robbie Fowler,38,,normal,ESPN
 2002-0345,Manchester City,Marc-Vivien Foe,80,,normal,ESPN
-2002-0346,Newcastle, Nolberto Solano,37,,normal,ESPN
+2002-0346,Newcastle,Nolberto Solano,37,,normal,ESPN
 2002-0346,Aston Villa,Dion Dublin,69,,normal,ESPN
 2002-0347,West Bromwich,Daniele Dichio,24,,normal,ESPN
 2002-0347,Tottenham,Robbie Keane,45,1,normal,ESPN
@@ -1926,7 +1926,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0355,Blackburn,Andrew Cole,69,,normal,ESPN
 2002-0355,Blackburn,Andy Todd,78,,normal,ESPN
 2002-0355,Leeds,Alan Smith,90,2,normal,ESPN
-2002-0356,Newcastle, Nolberto Solano,42,,penalti,ESPN
+2002-0356,Newcastle,Nolberto Solano,42,,penalti,ESPN
 2002-0357,Liverpool,Michael Owen,15,,normal,ESPN
 2002-0357,Liverpool,Milan Baros,47,,normal,ESPN
 2002-0357,Liverpool,Michael Owen,49,,normal,ESPN
@@ -1955,7 +1955,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0365,Middlesbrough,Massimo Maccarone,51,,normal,ESPN
 2002-0365,Tottenham,Jamie Redknapp,60,,normal,ESPN
 2002-0365,Middlesbrough,Massimo Maccarone,75,,normal,ESPN
-2002-0366,Newcastle,Hugo Miguel Ferreira Viana,42,,normal,ESPN
+2002-0366,Newcastle,Hugo Viana,42,,normal,ESPN
 2002-0368,West Ham,Paolo Di Canio,71,,normal,ESPN
 2002-0369,Leeds,Harry Kewell,5,,normal,ESPN
 2002-0369,Arsenal,Thierry Henry,31,,normal,ESPN
@@ -1999,7 +1999,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0380,Newcastle,Jermaine Jenas,43,,normal,ESPN
 2002-0380,West Bromwich,Scott Dobie,57,,normal,ESPN
 2002-0380,West Bromwich,Scott Dobie,72,,normal,ESPN
-2002-0380,Newcastle,Hugo Miguel Ferreira Viana,80,,normal,ESPN
+2002-0380,Newcastle,Hugo Viana,80,,normal,ESPN
 2003-0001,Arsenal,Thierry Henry,34,,penalti,ESPN
 2003-0001,Arsenal,Robert Pires,58,,normal,ESPN
 2003-0001,Everton,Tomasz Radzinski,84,,normal,ESPN
@@ -3228,7 +3228,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0088,Newcastle,Craig Bellamy,39,,normal,ESPN
 2004-0088,Charlton,Andy O'Brien,51,,contra,ESPN
 2004-0089,Portsmouth,Yakubu Ayegbeni,63,,normal,ESPN
-2004-0090,Aston Villa, Nolberto Solano,29,,normal,ESPN
+2004-0090,Aston Villa,Nolberto Solano,29,,normal,ESPN
 2004-0090,Aston Villa,Lee Hendrie,75,,normal,ESPN
 2004-0091,Chelsea,Eidur Gudjohnsen,37,,normal,ESPN
 2004-0091,Chelsea,Eidur Gudjohnsen,38,,normal,ESPN
@@ -3288,7 +3288,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0109,Norwich,Damien Francis,46,,normal,ESPN
 2004-0110,Aston Villa,Peter Whittingham,18,,normal,ESPN
 2004-0110,Aston Villa,Juan Pablo Angel,25,,normal,ESPN
-2004-0110,Aston Villa, Nolberto Solano,40,,normal,ESPN
+2004-0110,Aston Villa,Nolberto Solano,40,,normal,ESPN
 2004-0111,Chelsea,Arjen Robben,72,,normal,ESPN
 2004-0112,Arsenal,Thierry Henry,63,,normal,ESPN
 2004-0112,Crystal Palace,Aki Riihilahti,65,,normal,ESPN
@@ -3376,7 +3376,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0138,Birmingham,David Dunn,45,1,normal,ESPN
 2004-0138,Blackburn,Steven Reid,57,,normal,ESPN
 2004-0138,Blackburn,Paul Gallagher,63,,normal,ESPN
-2004-0139,Aston Villa, Nolberto Solano,57,,normal,ESPN
+2004-0139,Aston Villa,Nolberto Solano,57,,normal,ESPN
 2004-0140,Birmingham,Clinton Morrison,9,,normal,ESPN
 2004-0140,Norwich,Darren Huckerby,64,,normal,ESPN
 2004-0141,Portsmouth,Arjan De Zeeuw,45,1,normal,ESPN
@@ -3406,7 +3406,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0150,Arsenal,Thierry Henry,80,,normal,ESPN
 2004-0150,Arsenal,Thierry Henry,86,,normal,ESPN
 2004-0151,Liverpool,Harry Kewell,16,,normal,ESPN
-2004-0151,Aston Villa, Nolberto Solano,44,,normal,ESPN
+2004-0151,Aston Villa,Nolberto Solano,44,,normal,ESPN
 2004-0152,Tottenham,Robbie Keane,56,,normal,ESPN
 2004-0153,Chelsea,Frank Lampard,63,,normal,ESPN
 2004-0153,Chelsea,Didier Drogba,69,,normal,ESPN
@@ -3531,7 +3531,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0199,Tottenham,Jermain Defoe,54,,normal,ESPN
 2004-0199,Crystal Palace,Andrew Johnson,79,,normal,ESPN
 2004-0200,Arsenal,Patrick Vieira,45,1,normal,ESPN
-2004-0201,Aston Villa, Nolberto Solano,88,,normal,ESPN
+2004-0201,Aston Villa,Nolberto Solano,88,,normal,ESPN
 2004-0202,West Bromwich,Zoltan Gera,13,,normal,ESPN
 2004-0202,Bolton,El-Hadji Diouf,85,,normal,ESPN
 2004-0203,Arsenal,Freddie Ljungberg,35,,normal,ESPN
@@ -3584,7 +3584,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0220,Southampton,Liam Rosenior,71,,contra,ESPN
 2004-0221,Aston Villa,Liam Ridgewell,9,,normal,ESPN
 2004-0221,Aston Villa,Lee Hendrie,27,,normal,ESPN
-2004-0221,Aston Villa, Nolberto Solano,76,,normal,ESPN
+2004-0221,Aston Villa,Nolberto Solano,76,,normal,ESPN
 2004-0222,Bolton,Stelios Giannakopoulos,41,,normal,ESPN
 2004-0223,Charlton,Talal El Karkouri,9,,normal,ESPN
 2004-0223,Birmingham,Mario Melchiot,55,,normal,ESPN
@@ -3706,7 +3706,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0267,Crystal Palace,Andrew Johnson,63,,penalti,ESPN
 2004-0267,Arsenal,Thierry Henry,77,,normal,ESPN
 2004-0269,Everton,Leon Osman,17,,normal,ESPN
-2004-0269,Aston Villa, Nolberto Solano,46,,normal,ESPN
+2004-0269,Aston Villa,Nolberto Solano,46,,normal,ESPN
 2004-0269,Everton,Tim Cahill,48,,normal,ESPN
 2004-0269,Everton,Leon Osman,67,,normal,ESPN
 2004-0270,Crystal Palace,Andrew Johnson,41,,penalti,ESPN
@@ -3844,7 +3844,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0325,Southampton,Kevin Phillips,4,,normal,ESPN
 2004-0325,Southampton,Peter Crouch,13,,normal,ESPN
 2004-0325,Aston Villa,Carlton Cole,55,,normal,ESPN
-2004-0325,Aston Villa, Nolberto Solano,70,,normal,ESPN
+2004-0325,Aston Villa,Nolberto Solano,70,,normal,ESPN
 2004-0325,Aston Villa,Steven Davis,72,,normal,ESPN
 2004-0326,Bolton,Stelios Giannakopoulos,25,,normal,ESPN
 2004-0326,Southampton,Kevin Phillips,69,,normal,ESPN
@@ -4343,7 +4343,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0151,Chelsea,John Terry,67,,normal,ESPN
 2005-0152,Liverpool,Fernando Morientes,72,,normal,ESPN
 2005-0152,Liverpool,Fernando Morientes,77,,normal,ESPN
-2005-0153,Newcastle, Nolberto Solano,82,,normal,ESPN
+2005-0153,Newcastle,Nolberto Solano,82,,normal,ESPN
 2005-0154,West Bromwich,Diomansy Kamara,5,,normal,ESPN
 2005-0154,West Bromwich,Kevin Campbell,61,,normal,ESPN
 2005-0155,Everton,James McFadden,7,,normal,ESPN
@@ -4375,7 +4375,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0162,Birmingham,Jiri Jarosik,76,,normal,ESPN
 2005-0163,Portsmouth,Svetoslav Todorov,56,,normal,ESPN
 2005-0164,Newcastle,Michael Owen,5,,normal,ESPN
-2005-0164,West Ham, Nolberto Solano,20,,contra,ESPN
+2005-0164,West Ham,Nolberto Solano,20,,contra,ESPN
 2005-0164,Newcastle,Michael Owen,43,,normal,ESPN
 2005-0164,Newcastle,Alan Shearer,66,,normal,ESPN
 2005-0164,West Ham,Marlon Harewood,73,,penalti,ESPN
@@ -4475,7 +4475,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0199,Sunderland,Liam Lawrence,7,,normal,ESPN
 2005-0199,Fulham,Collins John,43,,normal,ESPN
 2005-0199,Fulham,Collins John,61,,normal,ESPN
-2005-0200,Newcastle, Nolberto Solano,27,,normal,ESPN
+2005-0200,Newcastle,Nolberto Solano,27,,normal,ESPN
 2005-0200,Middlesbrough,Yakubu Ayegbeni,54,,normal,ESPN
 2005-0200,Middlesbrough,Jimmy Floyd Hasselbaink,87,,normal,ESPN
 2005-0200,Newcastle,Lee Clark,90,3,normal,ESPN
@@ -4630,8 +4630,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0261,Blackburn,Morten Pedersen,18,,normal,ESPN
 2005-0263,Chelsea,Frank Lampard,65,,normal,ESPN
 2005-0263,Chelsea,Arjen Robben,78,,normal,ESPN
-2005-0264,Newcastle, Nolberto Solano,64,,normal,ESPN
-2005-0264,Newcastle, Nolberto Solano,76,,normal,ESPN
+2005-0264,Newcastle,Nolberto Solano,64,,normal,ESPN
+2005-0264,Newcastle,Nolberto Solano,76,,normal,ESPN
 2005-0265,Fulham,Heidar Helguson,22,,normal,ESPN
 2005-0265,Bolton,Heidar Helguson,45,1,contra,ESPN
 2005-0265,Bolton,Kevin Nolan,68,,normal,ESPN
@@ -4644,7 +4644,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0269,Arsenal,Thierry Henry,77,,normal,ESPN
 2005-0269,Arsenal,Cesc Fàbregas,86,,normal,ESPN
 2005-0271,Middlesbrough,Mark Viduka,45,,normal,ESPN
-2005-0272,Newcastle, Nolberto Solano,34,,normal,ESPN
+2005-0272,Newcastle,Nolberto Solano,34,,normal,ESPN
 2005-0272,Newcastle,Alan Shearer,45,,normal,ESPN
 2005-0272,Newcastle,Shola Ameobi,70,,normal,ESPN
 2005-0272,Bolton,Kevin Davies,72,,normal,ESPN
@@ -4860,7 +4860,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0349,Bolton,Jared Francisco Echavarria Borgetti,31,,normal,ESPN
 2005-0349,Charlton,Darren Bent,76,,penalti,ESPN
 2005-0349,Bolton,Kevin Davies,89,,normal,ESPN
-2005-0351,Newcastle, Nolberto Solano,30,,normal,ESPN
+2005-0351,Newcastle,Nolberto Solano,30,,normal,ESPN
 2005-0351,Newcastle,Shola Ameobi,40,,penalti,ESPN
 2005-0351,Newcastle,Shola Ameobi,90,1,normal,ESPN
 2005-0352,Sunderland,Tommy Miller,70,,normal,ESPN
@@ -5497,7 +5497,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0234,West Ham,Carlton Cole,18,,normal,ESPN
 2006-0234,West Ham,Marlon Harewood,22,,normal,ESPN
 2006-0234,Newcastle,James Milner,45,1,normal,ESPN
-2006-0234,Newcastle, Nolberto Solano,53,,penalti,ESPN
+2006-0234,Newcastle,Nolberto Solano,53,,penalti,ESPN
 2006-0235,Charlton,Amdy Faye,79,,normal,ESPN
 2006-0236,Reading,Shane Long,44,,normal,ESPN
 2006-0236,Reading,Ulises De la Cruz,50,,normal,ESPN
@@ -5560,7 +5560,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0260,Manchester United,Darren Fletcher,82,,normal,ESPN
 2006-0261,Liverpool,Craig Bellamy,6,,normal,ESPN
 2006-0261,Newcastle,Obafemi Martins,26,,normal,ESPN
-2006-0261,Newcastle, Nolberto Solano,70,,penalti,ESPN
+2006-0261,Newcastle,Nolberto Solano,70,,penalti,ESPN
 2006-0262,Portsmouth,Pedro Mendes,5,,normal,ESPN
 2006-0262,Manchester City,Bernardo Corradi,62,,normal,ESPN
 2006-0262,Portsmouth,Kanu,81,,normal,ESPN
@@ -6177,7 +6177,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0118,West Ham,Matthew Etherington,51,,normal,ESPN
 2007-0118,West Ham,Eddie Lewis,55,,contra,ESPN
 2007-0118,West Ham,Lee Bowyer,59,,normal,ESPN
-2007-0118,West Ham, Nolberto Solano,69,,normal,ESPN
+2007-0118,West Ham,Nolberto Solano,69,,normal,ESPN
 2007-0119,Liverpool,Fernando Torres,81,,normal,ESPN
 2007-0119,Liverpool,Steven Gerrard,85,,penalti,ESPN
 2007-0120,Sunderland,Danny Higginbotham,52,,normal,ESPN
@@ -6370,7 +6370,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0186,Tottenham,Robbie Keane,62,,normal,ESPN
 2007-0186,Tottenham,Tom Huddlestone,71,,normal,ESPN
 2007-0186,Tottenham,Jermain Defoe,90,,normal,ESPN
-2007-0187,West Ham, Nolberto Solano,42,,normal,ESPN
+2007-0187,West Ham,Nolberto Solano,42,,normal,ESPN
 2007-0187,Reading,Dave Kitson,60,,normal,ESPN
 2007-0188,Wigan,Ryan Taylor,65,,normal,ESPN
 2007-0189,Manchester City,Darius Vassell,27,,normal,ESPN
@@ -6538,7 +6538,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0260,Arsenal,Theo Walcott,50,,normal,ESPN
 2007-0260,Arsenal,Theo Walcott,55,,normal,ESPN
 2007-0260,Birmingham,James McFadden,90,5,penalti,ESPN
-2007-0261,West Ham, Nolberto Solano,87,,normal,ESPN
+2007-0261,West Ham,Nolberto Solano,87,,normal,ESPN
 2007-0262,Middlesbrough,Tuncay Sanli,9,,normal,ESPN
 2007-0262,Liverpool,Fernando Torres,28,,normal,ESPN
 2007-0262,Liverpool,Fernando Torres,29,,normal,ESPN
@@ -6858,7 +6858,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0377,Arsenal,Theo Walcott,24,,normal,ESPN
 2007-0378,Liverpool,Andriy Voronin,69,,normal,ESPN
 2007-0378,Liverpool,Fernando Torres,74,,normal,ESPN
-2007-0379,West Ham, Nolberto Solano,8,,normal,ESPN
+2007-0379,West Ham,Nolberto Solano,8,,normal,ESPN
 2007-0379,Aston Villa,Ashley Young,14,,normal,ESPN
 2007-0379,Aston Villa,Gareth Barry,58,,normal,ESPN
 2007-0379,West Ham,Dean Ashton,88,,normal,ESPN
@@ -14223,7 +14223,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0059,Manchester United,Anthony Martial,50,,normal,ESPN
 2015-0059,Manchester United,Juan Mata,68,,normal,ESPN
 2015-0059,Southampton,Graziano Pellè,86,,normal,ESPN
-2015-0060,Tottenham,Son Heung-Min,68,,normal,ESPN
+2015-0060,Tottenham,Son Heung-min,68,,normal,ESPN
 2015-0061,Leicester,Jamie Vardy,13,,normal,ESPN
 2015-0061,Arsenal,Theo Walcott,18,,normal,ESPN
 2015-0061,Arsenal,Alexis Sánchez,33,,normal,ESPN
@@ -14566,7 +14566,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0185,Norwich,Dieumerci Mbokani,87,,normal,ESPN
 2015-0186,Tottenham,Erik Lamela,17,,normal,ESPN
 2015-0186,Watford,Odion Ighalo,41,,normal,ESPN
-2015-0186,Tottenham,Son Heung-Min,89,,normal,ESPN
+2015-0186,Tottenham,Son Heung-min,89,,normal,ESPN
 2015-0187,West Bromwich,Darren Fletcher,78,,normal,ESPN
 2015-0188,Southampton,Carl Jenkinson,13,,contra,ESPN
 2015-0188,West Ham,Michail Antonio,69,,normal,ESPN
@@ -15021,7 +15021,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0355,Liverpool,Christian Benteke,65,,normal,ESPN
 2015-0355,Swansea,André Ayew,67,,normal,ESPN
 2015-0356,Tottenham,Harry Kane,35,,normal,ESPN
-2015-0356,Tottenham,Son Heung-Min,44,,normal,ESPN
+2015-0356,Tottenham,Son Heung-min,44,,normal,ESPN
 2015-0356,Chelsea,Gary Cahill,58,,normal,ESPN
 2015-0356,Chelsea,Eden Hazard,83,,normal,ESPN
 2015-0357,West Bromwich,Salomón Rondón,16,,normal,ESPN
@@ -15050,7 +15050,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0365,Arsenal,Olivier Giroud,10,,normal,ESPN
 2015-0365,Manchester City,Kevin De Bruyne,51,,normal,ESPN
 2015-0365,Arsenal,Alexis Sánchez,68,,normal,ESPN
-2015-0366,Tottenham,Son Heung-Min,16,,normal,ESPN
+2015-0366,Tottenham,Son Heung-min,16,,normal,ESPN
 2015-0366,Southampton,Steven Davis,31,,normal,ESPN
 2015-0366,Southampton,Steven Davis,72,,normal,ESPN
 2015-0367,West Ham,Diafra Sakho,10,,normal,ESPN
@@ -15193,8 +15193,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0036,Crystal Palace,Christian Benteke,16,,normal,ESPN
 2016-0036,Middlesbrough,Daniel Ayala,38,,normal,ESPN
 2016-0036,Crystal Palace,Wilfried Zaha,47,,normal,ESPN
-2016-0037,Tottenham,Son Heung-Min,41,,normal,ESPN
-2016-0037,Tottenham,Son Heung-Min,56,,normal,ESPN
+2016-0037,Tottenham,Son Heung-min,41,,normal,ESPN
+2016-0037,Tottenham,Son Heung-min,56,,normal,ESPN
 2016-0037,Tottenham,Dele Alli,59,,normal,ESPN
 2016-0037,Tottenham,Harry Kane,70,,normal,ESPN
 2016-0038,West Ham,Michail Antonio,5,,normal,ESPN
@@ -15261,8 +15261,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0054,Manchester United,Marcus Rashford,40,,normal,ESPN
 2016-0054,Manchester United,Paul Pogba,42,,normal,ESPN
 2016-0054,Leicester,Demarai Gray,59,,normal,ESPN
-2016-0055,Tottenham,Son Heung-Min,7,,normal,ESPN
-2016-0055,Tottenham,Son Heung-Min,23,,normal,ESPN
+2016-0055,Tottenham,Son Heung-min,7,,normal,ESPN
+2016-0055,Tottenham,Son Heung-min,23,,normal,ESPN
 2016-0055,Middlesbrough,Ben Gibson,65,,normal,ESPN
 2016-0056,Stoke City,Joe Allen,73,,normal,ESPN
 2016-0056,West Bromwich,Salomón Rondón,90,1,normal,ESPN
@@ -15478,7 +15478,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0134,Sunderland,Jermain Defoe,77,,normal,ESPN
 2016-0134,Leicester,Shinji Okazaki,80,,normal,ESPN
 2016-0135,Tottenham,Harry Kane,39,,penalti,ESPN
-2016-0135,Tottenham,Son Heung-Min,45,1,normal,ESPN
+2016-0135,Tottenham,Son Heung-min,45,1,normal,ESPN
 2016-0135,Tottenham,Harry Kane,49,,normal,ESPN
 2016-0135,Tottenham,Christian Eriksen,70,,normal,ESPN
 2016-0135,Tottenham,Christian Eriksen,90,2,normal,ESPN
@@ -15611,7 +15611,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0180,Southampton,Virgil van Dijk,2,,normal,ESPN
 2016-0180,Tottenham,Dele Alli,19,,normal,ESPN
 2016-0180,Tottenham,Harry Kane,52,,normal,ESPN
-2016-0180,Tottenham,Son Heung-Min,85,,normal,ESPN
+2016-0180,Tottenham,Son Heung-min,85,,normal,ESPN
 2016-0180,Tottenham,Dele Alli,87,,normal,ESPN
 2016-0181,Hull City,Michael Dawson,6,,normal,ESPN
 2016-0181,Everton,David Marshall,45,1,contra,ESPN
@@ -15717,7 +15717,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0214,Manchester City,Leroy Sané,49,,normal,ESPN
 2016-0214,Manchester City,Kevin De Bruyne,54,,normal,ESPN
 2016-0214,Tottenham,Dele Alli,58,,normal,ESPN
-2016-0214,Tottenham,Son Heung-Min,77,,normal,ESPN
+2016-0214,Tottenham,Son Heung-min,77,,normal,ESPN
 2016-0215,West Ham,Andy Carroll,9,,normal,ESPN
 2016-0215,Middlesbrough,Cristhian Stuani,27,,normal,ESPN
 2016-0215,West Ham,Andy Carroll,43,,normal,ESPN
@@ -15909,7 +15909,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0283,Tottenham,Dele Alli,33,,penalti,ESPN
 2016-0283,Southampton,James Ward-Prowse,52,,normal,ESPN
 2016-0284,Tottenham,Eric Dier,66,,normal,ESPN
-2016-0284,Tottenham,Son Heung-Min,77,,normal,ESPN
+2016-0284,Tottenham,Son Heung-min,77,,normal,ESPN
 2016-0285,Chelsea,Cesc Fàbregas,5,,normal,ESPN
 2016-0285,Crystal Palace,Wilfried Zaha,9,,normal,ESPN
 2016-0285,Crystal Palace,Christian Benteke,11,,normal,ESPN
@@ -15956,7 +15956,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0302,Southampton,James Ward-Prowse,85,,normal,ESPN
 2016-0303,Swansea,Wayne Routledge,11,,normal,ESPN
 2016-0303,Tottenham,Dele Alli,88,,normal,ESPN
-2016-0303,Tottenham,Son Heung-Min,90,1,normal,ESPN
+2016-0303,Tottenham,Son Heung-min,90,1,normal,ESPN
 2016-0303,Tottenham,Christian Eriksen,90,4,normal,ESPN
 2016-0304,Chelsea,Adam Smith,17,,contra,ESPN
 2016-0304,Chelsea,Eden Hazard,20,,normal,ESPN
@@ -15971,8 +15971,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0307,Liverpool,Roberto Firmino,72,,normal,ESPN
 2016-0308,Tottenham,Dele Alli,33,,normal,ESPN
 2016-0308,Tottenham,Eric Dier,39,,normal,ESPN
-2016-0308,Tottenham,Son Heung-Min,44,,normal,ESPN
-2016-0308,Tottenham,Son Heung-Min,54,,normal,ESPN
+2016-0308,Tottenham,Son Heung-min,44,,normal,ESPN
+2016-0308,Tottenham,Son Heung-min,54,,normal,ESPN
 2016-0309,Southampton,Jordy Clasie,25,,normal,ESPN
 2016-0310,West Ham,Cheikhou Kouyaté,44,,normal,ESPN
 2016-0311,Everton,Tom Davies,1,,normal,ESPN
@@ -16007,7 +16007,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0318,West Ham,James Collins,47,,normal,ESPN
 2016-0318,Sunderland,Fabio Borini,90,,normal,ESPN
 2016-0319,Tottenham,Mousa Dembélé,16,,normal,ESPN
-2016-0319,Tottenham,Son Heung-Min,19,,normal,ESPN
+2016-0319,Tottenham,Son Heung-min,19,,normal,ESPN
 2016-0319,Tottenham,Harry Kane,48,,normal,ESPN
 2016-0319,Tottenham,Vincent Janssen,90,2,normal,ESPN
 2016-0320,Watford,Étienne Capoue,42,,normal,ESPN
@@ -16125,10 +16125,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0368,Manchester City,Yaya Touré,57,,normal,ESPN
 2016-0368,West Bromwich,Hal Robson-Kanu,87,,normal,ESPN
 2016-0370,Tottenham,Harry Kane,25,,normal,ESPN
-2016-0370,Tottenham,Son Heung-Min,36,,normal,ESPN
+2016-0370,Tottenham,Son Heung-min,36,,normal,ESPN
 2016-0370,Leicester,Ben Chilwell,59,,normal,ESPN
 2016-0370,Tottenham,Harry Kane,63,,normal,ESPN
-2016-0370,Tottenham,Son Heung-Min,71,,normal,ESPN
+2016-0370,Tottenham,Son Heung-min,71,,normal,ESPN
 2016-0370,Tottenham,Harry Kane,88,,normal,ESPN
 2016-0370,Tottenham,Harry Kane,90,2,normal,ESPN
 2016-0371,Arsenal,Héctor Bellerín,8,,normal,ESPN
@@ -16400,7 +16400,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0089,Everton,Oumar Niasse,90,3,normal,ESPN
 2017-0089,Arsenal,Alexis Sánchez,90,5,normal,ESPN
 2017-0090,Tottenham,Harry Kane,4,,normal,ESPN
-2017-0090,Tottenham,Son Heung-Min,12,,normal,ESPN
+2017-0090,Tottenham,Son Heung-min,12,,normal,ESPN
 2017-0090,Liverpool,Mohamed Salah,24,,normal,ESPN
 2017-0090,Tottenham,Dele Alli,45,3,normal,ESPN
 2017-0090,Tottenham,Harry Kane,56,,normal,ESPN
@@ -16450,7 +16450,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0109,Manchester City,Sergio Agüero,50,,penalti,ESPN
 2017-0109,Arsenal,Alexandre Lacazette,65,,normal,ESPN
 2017-0109,Manchester City,Gabriel Jesus,74,,normal,ESPN
-2017-0110,Tottenham,Son Heung-Min,64,,normal,ESPN
+2017-0110,Tottenham,Son Heung-min,64,,normal,ESPN
 2017-0111,Bournemouth,Callum Wilson,26,,normal,ESPN
 2017-0111,Bournemouth,Callum Wilson,31,,normal,ESPN
 2017-0111,Bournemouth,Harry Arter,70,,normal,ESPN
@@ -16558,7 +16558,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0146,Stoke City,Xherdan Shaqiri,36,,normal,ESPN
 2017-0146,Stoke City,Mame Biram Diouf,40,,normal,ESPN
 2017-0147,Watford,Christian Kabasele,13,,normal,ESPN
-2017-0147,Tottenham,Son Heung-Min,25,,normal,ESPN
+2017-0147,Tottenham,Son Heung-min,25,,normal,ESPN
 2017-0149,Bournemouth,Ryan Fraser,42,,normal,ESPN
 2017-0149,Southampton,Charlie Austin,61,,normal,ESPN
 2017-0150,West Ham,Angelo Ogbonna,44,,normal,ESPN
@@ -16578,7 +16578,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0154,Leicester,Ayoze Pérez,86,,contra,ESPN
 2017-0155,Swansea,Wilfried Bony,81,,normal,ESPN
 2017-0156,Tottenham,Ryan Shawcross,21,,contra,ESPN
-2017-0156,Tottenham,Son Heung-Min,53,,normal,ESPN
+2017-0156,Tottenham,Son Heung-min,53,,normal,ESPN
 2017-0156,Tottenham,Harry Kane,54,,normal,ESPN
 2017-0156,Tottenham,Harry Kane,65,,normal,ESPN
 2017-0156,Tottenham,Christian Eriksen,74,,normal,ESPN
@@ -16611,7 +16611,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0168,Manchester City,David Silva,52,,normal,ESPN
 2017-0168,Manchester City,Sergio Agüero,85,,normal,ESPN
 2017-0169,Tottenham,Sèrge Aurier,40,,normal,ESPN
-2017-0169,Tottenham,Son Heung-Min,87,,normal,ESPN
+2017-0169,Tottenham,Son Heung-min,87,,normal,ESPN
 2017-0171,Arsenal,Mesut Özil,23,,normal,ESPN
 2017-0173,Chelsea,Marcos Alonso,45,3,falta,ESPN
 2017-0174,Crystal Palace,Christian Benteke,19,,normal,ESPN
@@ -16694,7 +16694,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0196,Tottenham,Harry Kane,22,,normal,ESPN
 2017-0196,Tottenham,Harry Kane,39,,normal,ESPN
 2017-0196,Tottenham,Dele Alli,49,,normal,ESPN
-2017-0196,Tottenham,Son Heung-Min,51,,normal,ESPN
+2017-0196,Tottenham,Son Heung-min,51,,normal,ESPN
 2017-0196,Southampton,Sofiane Boufal,64,,normal,ESPN
 2017-0196,Tottenham,Harry Kane,67,,normal,ESPN
 2017-0196,Southampton,Dusan Tadic,82,,normal,ESPN
@@ -16753,7 +16753,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0219,Chelsea,Marcos Alonso,84,,normal,ESPN
 2017-0219,Arsenal,Héctor Bellerín,90,2,normal,ESPN
 2017-0220,West Ham,Pedro Obiang,70,,normal,ESPN
-2017-0220,Tottenham,Son Heung-Min,84,,normal,ESPN
+2017-0220,Tottenham,Son Heung-min,84,,normal,ESPN
 2017-0222,Crystal Palace,Bakary Sako,21,,normal,ESPN
 2017-0223,West Ham,Mark Noble,25,,normal,ESPN
 2017-0223,Huddersfield,Joe Lolley,40,,normal,ESPN
@@ -16762,7 +16762,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0223,West Ham,Manuel Lanzini,61,,normal,ESPN
 2017-0224,Swansea,Jordan Ayew,60,,normal,ESPN
 2017-0224,Newcastle,Joselu,68,,normal,ESPN
-2017-0225,Tottenham,Son Heung-Min,26,,normal,ESPN
+2017-0225,Tottenham,Son Heung-min,26,,normal,ESPN
 2017-0225,Tottenham,Harry Kane,47,,normal,ESPN
 2017-0225,Tottenham,Harry Kane,59,,normal,ESPN
 2017-0225,Tottenham,Christian Eriksen,81,,normal,ESPN
@@ -16937,8 +16937,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0285,Swansea,Andy King,48,,normal,ESPN
 2017-0285,Swansea,Jordan Ayew,63,,penalti,ESPN
 2017-0285,West Ham,Michail Antonio,78,,normal,ESPN
-2017-0286,Tottenham,Son Heung-Min,27,,normal,ESPN
-2017-0286,Tottenham,Son Heung-Min,54,,normal,ESPN
+2017-0286,Tottenham,Son Heung-min,27,,normal,ESPN
+2017-0286,Tottenham,Son Heung-min,54,,normal,ESPN
 2017-0287,Watford,Troy Deeney,77,,normal,ESPN
 2017-0288,Brighton,Lewis Dunk,7,,normal,ESPN
 2017-0288,Brighton,Glenn Murray,26,,normal,ESPN
@@ -16970,8 +16970,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0297,Burnley,Chris Wood,81,,normal,ESPN
 2017-0298,Bournemouth,Junior Stanislas,7,,normal,ESPN
 2017-0298,Tottenham,Dele Alli,35,,normal,ESPN
-2017-0298,Tottenham,Son Heung-Min,62,,normal,ESPN
-2017-0298,Tottenham,Son Heung-Min,87,,normal,ESPN
+2017-0298,Tottenham,Son Heung-min,62,,normal,ESPN
+2017-0298,Tottenham,Son Heung-min,87,,normal,ESPN
 2017-0298,Tottenham,Sèrge Aurier,90,1,normal,ESPN
 2017-0299,Arsenal,Shkodran Mustafi,8,,normal,ESPN
 2017-0299,Arsenal,Pierre-Emerick Aubameyang,59,,normal,ESPN
@@ -17526,7 +17526,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0123,Fulham,Aleksandar Mitrovic,63,,normal,ESPN
 2018-0125,Tottenham,Dele Alli,8,,normal,ESPN
 2018-0125,Tottenham,Harry Kane,16,,normal,ESPN
-2018-0125,Tottenham,Son Heung-Min,54,,normal,ESPN
+2018-0125,Tottenham,Son Heung-min,54,,normal,ESPN
 2018-0125,Chelsea,Olivier Giroud,85,,normal,ESPN
 2018-0126,Liverpool,Mohamed Salah,67,,normal,ESPN
 2018-0126,Liverpool,Trent Alexander-Arnold,76,,falta,ESPN
@@ -17601,7 +17601,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0148,Manchester United,Jesse Lingard,69,,normal,ESPN
 2018-0149,Tottenham,Harry Kane,9,,normal,ESPN
 2018-0149,Tottenham,Lucas Moura,51,,normal,ESPN
-2018-0149,Tottenham,Son Heung-Min,55,,normal,ESPN
+2018-0149,Tottenham,Son Heung-min,55,,normal,ESPN
 2018-0149,Southampton,Charlie Austin,90,3,normal,ESPN
 2018-0150,Chelsea,Ruben Loftus-Cheek,18,,normal,ESPN
 2018-0150,Wolverhampton,Raúl Jiménez,59,,normal,ESPN
@@ -17615,7 +17615,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0154,Cardiff,Callum Paterson,74,,normal,ESPN
 2018-0155,Chelsea,N'Golo Kanté,45,,normal,ESPN
 2018-0155,Chelsea,David Luiz,78,,normal,ESPN
-2018-0156,Tottenham,Son Heung-Min,45,1,normal,ESPN
+2018-0156,Tottenham,Son Heung-min,45,1,normal,ESPN
 2018-0156,Tottenham,Dele Alli,58,,normal,ESPN
 2018-0157,Manchester United,Ashley Young,13,,normal,ESPN
 2018-0157,Manchester United,Juan Mata,28,,normal,ESPN
@@ -17689,12 +17689,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0179,Watford,Troy Deeney,30,,penalti,ESPN
 2018-0179,Watford,Gerard Deulofeu,87,,normal,ESPN
 2018-0180,Everton,Theo Walcott,21,,normal,ESPN
-2018-0180,Tottenham,Son Heung-Min,27,,normal,ESPN
+2018-0180,Tottenham,Son Heung-min,27,,normal,ESPN
 2018-0180,Tottenham,Dele Alli,35,,normal,ESPN
 2018-0180,Tottenham,Harry Kane,42,,normal,ESPN
 2018-0180,Tottenham,Christian Eriksen,48,,normal,ESPN
 2018-0180,Everton,Gylfi Sigurdsson,51,,normal,ESPN
-2018-0180,Tottenham,Son Heung-Min,61,,normal,ESPN
+2018-0180,Tottenham,Son Heung-min,61,,normal,ESPN
 2018-0180,Tottenham,Harry Kane,74,,normal,ESPN
 2018-0181,Arsenal,Pierre-Emerick Aubameyang,7,,normal,ESPN
 2018-0181,Brighton,Jürgen Locadia,35,,normal,ESPN
@@ -17718,10 +17718,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0187,Manchester United,Paul Pogba,78,,normal,ESPN
 2018-0187,Huddersfield,Mathias Jørgensen,88,,normal,ESPN
 2018-0188,Tottenham,Christian Eriksen,16,,normal,ESPN
-2018-0188,Tottenham,Son Heung-Min,23,,normal,ESPN
+2018-0188,Tottenham,Son Heung-min,23,,normal,ESPN
 2018-0188,Tottenham,Lucas Moura,35,,normal,ESPN
 2018-0188,Tottenham,Harry Kane,61,,normal,ESPN
-2018-0188,Tottenham,Son Heung-Min,70,,normal,ESPN
+2018-0188,Tottenham,Son Heung-min,70,,normal,ESPN
 2018-0189,Chelsea,Eden Hazard,45,1,normal,ESPN
 2018-0189,Watford,Roberto Pereyra,45,3,normal,ESPN
 2018-0189,Chelsea,Eden Hazard,58,,penalti,ESPN
@@ -17762,7 +17762,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0201,Arsenal,Pierre-Emerick Aubameyang,83,,normal,ESPN
 2018-0202,Tottenham,Harry Kane,3,,normal,ESPN
 2018-0202,Tottenham,Christian Eriksen,12,,normal,ESPN
-2018-0202,Tottenham,Son Heung-Min,26,,normal,ESPN
+2018-0202,Tottenham,Son Heung-min,26,,normal,ESPN
 2018-0203,Leicester,Jamie Vardy,58,,normal,ESPN
 2018-0204,Watford,Troy Deeney,14,,normal,ESPN
 2018-0204,Watford,Troy Deeney,27,,normal,ESPN
@@ -17866,7 +17866,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0239,Crystal Palace,Wilfried Zaha,41,,normal,ESPN
 2018-0239,Southampton,James Ward-Prowse,77,,normal,ESPN
 2018-0240,Watford,Craig Cathcart,38,,normal,ESPN
-2018-0240,Tottenham,Son Heung-Min,80,,normal,ESPN
+2018-0240,Tottenham,Son Heung-min,80,,normal,ESPN
 2018-0240,Tottenham,Fernando Llorente,87,,normal,ESPN
 2018-0242,Southampton,Nathan Redmond,55,,normal,ESPN
 2018-0242,Burnley,Ashley Barnes,90,4,penalti,ESPN
@@ -17883,7 +17883,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0246,Everton,André Gomes,27,,normal,ESPN
 2018-0246,Wolverhampton,Raúl Jiménez,45,,normal,ESPN
 2018-0246,Wolverhampton,Leander Dendoncker,66,,normal,ESPN
-2018-0247,Tottenham,Son Heung-Min,83,,normal,ESPN
+2018-0247,Tottenham,Son Heung-min,83,,normal,ESPN
 2018-0248,Manchester United,Marcus Rashford,9,,normal,ESPN
 2018-0249,Manchester City,Sergio Agüero,1,,normal,ESPN
 2018-0249,Arsenal,Laurent Koscielny,11,,normal,ESPN
@@ -17921,7 +17921,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0260,Tottenham,Davinson Sánchez,33,,normal,ESPN
 2018-0260,Tottenham,Christian Eriksen,63,,normal,ESPN
 2018-0260,Leicester,Jamie Vardy,76,,normal,ESPN
-2018-0260,Tottenham,Son Heung-Min,90,1,normal,ESPN
+2018-0260,Tottenham,Son Heung-min,90,1,normal,ESPN
 2018-0261,Newcastle,Isaac Hayden,56,,normal,ESPN
 2018-0261,Wolverhampton,Willy Boly,90,5,normal,ESPN
 2018-0262,Watford,Gerard Deulofeu,18,,normal,ESPN
@@ -18085,7 +18085,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0317,Chelsea,Olivier Giroud,38,,normal,ESPN
 2018-0317,Chelsea,Eden Hazard,60,,normal,ESPN
 2018-0317,Chelsea,Ruben Loftus-Cheek,63,,normal,ESPN
-2018-0318,Tottenham,Son Heung-Min,55,,normal,ESPN
+2018-0318,Tottenham,Son Heung-min,55,,normal,ESPN
 2018-0318,Tottenham,Christian Eriksen,80,,normal,ESPN
 2018-0319,Manchester City,Kevin De Bruyne,6,,normal,ESPN
 2018-0319,Manchester City,Leroy Sané,44,,normal,ESPN
@@ -18384,9 +18384,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0044,Norwich,Teemu Pukki,50,,normal,ESPN
 2019-0044,Manchester City,Rodri,88,,normal,ESPN
 2019-0045,Southampton,Moussa Djenepo,66,,normal,ESPN
-2019-0046,Tottenham,Son Heung-Min,10,,normal,ESPN
+2019-0046,Tottenham,Son Heung-min,10,,normal,ESPN
 2019-0046,Tottenham,Patrick van Aanholt,21,,contra,ESPN
-2019-0046,Tottenham,Son Heung-Min,23,,normal,ESPN
+2019-0046,Tottenham,Son Heung-min,23,,normal,ESPN
 2019-0046,Tottenham,Erik Lamela,42,,normal,ESPN
 2019-0047,Chelsea,Fikayo Tomori,31,,normal,ESPN
 2019-0047,Chelsea,Tammy Abraham,34,,normal,ESPN
@@ -18585,7 +18585,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0116,Everton,Tom Davies,4,,normal,ESPN
 2019-0116,Southampton,Danny Ings,50,,normal,ESPN
 2019-0116,Everton,Richarlison,75,,normal,ESPN
-2019-0117,Tottenham,Son Heung-Min,58,,normal,ESPN
+2019-0117,Tottenham,Son Heung-min,58,,normal,ESPN
 2019-0117,Sheffield United,George Baldock,78,,normal,ESPN
 2019-0118,Liverpool,Fabinho,6,,normal,ESPN
 2019-0118,Liverpool,Mohamed Salah,13,,normal,ESPN
@@ -18618,7 +18618,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0127,Burnley,Chris Wood,53,,normal,ESPN
 2019-0127,Burnley,Ashley Barnes,82,,penalti,ESPN
 2019-0127,Burnley,James Tarkowski,88,,normal,ESPN
-2019-0128,Tottenham,Son Heung-Min,36,,normal,ESPN
+2019-0128,Tottenham,Son Heung-min,36,,normal,ESPN
 2019-0128,Tottenham,Lucas Moura,43,,normal,ESPN
 2019-0128,Tottenham,Harry Kane,49,,normal,ESPN
 2019-0128,West Ham,Michail Antonio,73,,normal,ESPN
@@ -18705,7 +18705,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0153,Manchester City,Nicolás Otamendi,85,,normal,ESPN
 2019-0154,Tottenham,Harry Kane,5,,normal,ESPN
 2019-0154,Tottenham,Lucas Moura,9,,normal,ESPN
-2019-0154,Tottenham,Son Heung-Min,32,,normal,ESPN
+2019-0154,Tottenham,Son Heung-min,32,,normal,ESPN
 2019-0154,Tottenham,Harry Kane,54,,normal,ESPN
 2019-0154,Tottenham,Moussa Sissoko,74,,normal,ESPN
 2019-0156,Leicester,Jamie Vardy,20,,normal,ESPN
@@ -18918,7 +18918,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0237,Burnley,Jay Rodríguez,56,,normal,ESPN
 2019-0238,Tottenham,Dele Alli,38,,normal,ESPN
 2019-0238,Norwich,Teemu Pukki,70,,penalti,ESPN
-2019-0238,Tottenham,Son Heung-Min,79,,normal,ESPN
+2019-0238,Tottenham,Son Heung-min,79,,normal,ESPN
 2019-0239,Liverpool,Jordan Henderson,8,,normal,ESPN
 2019-0239,Wolverhampton,Raúl Jiménez,51,,normal,ESPN
 2019-0239,Liverpool,Roberto Firmino,84,,normal,ESPN
@@ -18948,7 +18948,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0248,Brighton,Pascal Gross,75,,normal,ESPN
 2019-0248,Brighton,Glenn Murray,79,,normal,ESPN
 2019-0250,Tottenham,Steven Bergwijn,63,,normal,ESPN
-2019-0250,Tottenham,Son Heung-Min,71,,normal,ESPN
+2019-0250,Tottenham,Son Heung-min,71,,normal,ESPN
 2019-0251,Watford,Abdoulaye Doucouré,19,,normal,ESPN
 2019-0251,Brighton,Adrian Mariappa,78,,contra,ESPN
 2019-0252,Everton,Bernard,18,,normal,ESPN
@@ -18968,9 +18968,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0257,Arsenal,Alexandre Lacazette,90,5,normal,ESPN
 2019-0258,Aston Villa,Toby Alderweireld,9,,contra,ESPN
 2019-0258,Tottenham,Toby Alderweireld,27,,normal,ESPN
-2019-0258,Tottenham,Son Heung-Min,45,2,normal,ESPN
+2019-0258,Tottenham,Son Heung-min,45,2,normal,ESPN
 2019-0258,Aston Villa,Björn Engels,53,,normal,ESPN
-2019-0258,Tottenham,Son Heung-Min,90,4,normal,ESPN
+2019-0258,Tottenham,Son Heung-min,90,4,normal,ESPN
 2019-0259,Manchester United,Anthony Martial,45,,normal,ESPN
 2019-0259,Manchester United,Harry Maguire,66,,normal,ESPN
 2019-0260,Manchester City,Rodri,30,,normal,ESPN
@@ -19200,7 +19200,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0347,Aston Villa,Trézéguet,45,4,normal,ESPN
 2019-0347,Aston Villa,Trézéguet,59,,normal,ESPN
 2019-0348,Arsenal,Alexandre Lacazette,16,,normal,ESPN
-2019-0348,Tottenham,Son Heung-Min,19,,normal,ESPN
+2019-0348,Tottenham,Son Heung-min,19,,normal,ESPN
 2019-0348,Tottenham,Toby Alderweireld,81,,normal,ESPN
 2019-0349,Wolverhampton,Raúl Jiménez,45,2,penalti,ESPN
 2019-0349,Wolverhampton,Leander Dendoncker,46,,normal,ESPN
@@ -19218,7 +19218,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0354,Manchester City,David Silva,6,,falta,ESPN
 2019-0354,Manchester City,Gabriel Jesus,39,,normal,ESPN
 2019-0354,Bournemouth,David Brooks,88,,normal,ESPN
-2019-0355,Tottenham,Son Heung-Min,27,,normal,ESPN
+2019-0355,Tottenham,Son Heung-min,27,,normal,ESPN
 2019-0355,Newcastle,Matt Ritchie,56,,normal,ESPN
 2019-0355,Tottenham,Harry Kane,60,,normal,ESPN
 2019-0355,Tottenham,Harry Kane,90,,normal,ESPN
@@ -19348,10 +19348,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0015,Brighton,Neal Maupay,7,,normal,ESPN
 2020-0015,Brighton,Aaron Connolly,83,,normal,ESPN
 2020-0016,Southampton,Danny Ings,32,,normal,ESPN
-2020-0016,Tottenham,Son Heung-Min,45,2,normal,ESPN
-2020-0016,Tottenham,Son Heung-Min,47,,normal,ESPN
-2020-0016,Tottenham,Son Heung-Min,64,,normal,ESPN
-2020-0016,Tottenham,Son Heung-Min,73,,normal,ESPN
+2020-0016,Tottenham,Son Heung-min,45,2,normal,ESPN
+2020-0016,Tottenham,Son Heung-min,47,,normal,ESPN
+2020-0016,Tottenham,Son Heung-min,64,,normal,ESPN
+2020-0016,Tottenham,Son Heung-min,73,,normal,ESPN
 2020-0016,Tottenham,Harry Kane,82,,normal,ESPN
 2020-0016,Southampton,Danny Ings,90,,penalti,ESPN
 2020-0017,Aston Villa,Ezri Konsa,63,,normal,ESPN
@@ -19428,9 +19428,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0035,West Ham,Jarrod Bowen,83,,normal,ESPN
 2020-0036,Manchester United,Bruno Fernandes,2,,penalti,ESPN
 2020-0036,Tottenham,Tanguy Ndombele,4,,normal,ESPN
-2020-0036,Tottenham,Son Heung-Min,7,,normal,ESPN
+2020-0036,Tottenham,Son Heung-min,7,,normal,ESPN
 2020-0036,Tottenham,Harry Kane,30,,normal,ESPN
-2020-0036,Tottenham,Son Heung-Min,37,,normal,ESPN
+2020-0036,Tottenham,Son Heung-min,37,,normal,ESPN
 2020-0036,Tottenham,Sèrge Aurier,51,,normal,ESPN
 2020-0036,Tottenham,Harry Kane,79,,penalti,ESPN
 2020-0037,Southampton,Moussa Djenepo,41,,normal,ESPN
@@ -19457,7 +19457,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0044,Aston Villa,Ross Barkley,90,1,normal,ESPN
 2020-0045,Fulham,Ademola Lookman,77,,normal,ESPN
 2020-0045,Sheffield United,Billy Sharp,85,,penalti,ESPN
-2020-0046,Tottenham,Son Heung-Min,1,,normal,ESPN
+2020-0046,Tottenham,Son Heung-min,1,,normal,ESPN
 2020-0046,Tottenham,Harry Kane,8,,normal,ESPN
 2020-0046,Tottenham,Harry Kane,16,,normal,ESPN
 2020-0046,West Ham,Fabián Balbuena,82,,normal,ESPN
@@ -19482,7 +19482,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0056,Newcastle,Jacob Murphy,89,,falta,ESPN
 2020-0057,Brighton,Jake Livermore,40,,contra,ESPN
 2020-0057,West Bromwich,Karlan Grant,83,,normal,ESPN
-2020-0058,Tottenham,Son Heung-Min,76,,normal,ESPN
+2020-0058,Tottenham,Son Heung-min,76,,normal,ESPN
 2020-0059,Wolverhampton,Rayan Aït-Nouri,18,,normal,ESPN
 2020-0059,Wolverhampton,Daniel Podence,27,,normal,ESPN
 2020-0060,Chelsea,Hakim Ziyech,26,,normal,ESPN
@@ -19543,7 +19543,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0080,Manchester United,Bruno Fernandes,56,,penalti,ESPN
 2020-0081,Chelsea,Federico Fernández,10,,contra,ESPN
 2020-0081,Chelsea,Tammy Abraham,65,,normal,ESPN
-2020-0082,Tottenham,Son Heung-Min,5,,normal,ESPN
+2020-0082,Tottenham,Son Heung-min,5,,normal,ESPN
 2020-0082,Tottenham,Giovani Lo Celso,65,,normal,ESPN
 2020-0083,Everton,Dominic Calvert-Lewin,1,,normal,ESPN
 2020-0083,Fulham,Bobby De Cordova-Reid,15,,normal,ESPN
@@ -19601,7 +19601,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0104,Leicester,Ayoze Pérez,24,,normal,ESPN
 2020-0104,Sheffield United,Oliver McBurnie,26,,normal,ESPN
 2020-0104,Leicester,Jamie Vardy,90,,normal,ESPN
-2020-0105,Tottenham,Son Heung-Min,13,,normal,ESPN
+2020-0105,Tottenham,Son Heung-min,13,,normal,ESPN
 2020-0105,Tottenham,Harry Kane,45,1,normal,ESPN
 2020-0106,Crystal Palace,Darnell Furlong,8,,contra,ESPN
 2020-0106,West Bromwich,Conor Gallagher,30,,normal,ESPN
@@ -19648,7 +19648,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0123,Everton,Richarlison,21,,normal,ESPN
 2020-0123,Everton,Mason Holgate,72,,normal,ESPN
 2020-0124,Liverpool,Mohamed Salah,26,,normal,ESPN
-2020-0124,Tottenham,Son Heung-Min,33,,normal,ESPN
+2020-0124,Tottenham,Son Heung-min,33,,normal,ESPN
 2020-0124,Liverpool,Roberto Firmino,90,,normal,ESPN
 2020-0125,Crystal Palace,Christian Benteke,34,,normal,ESPN
 2020-0125,West Ham,Sébastien Haller,55,,normal,ESPN
@@ -19739,7 +19739,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0159,Crystal Palace,Jeff Schlupp,4,,normal,ESPN
 2020-0159,Crystal Palace,Eberechi Eze,45,6,normal,ESPN
 2020-0160,Tottenham,Harry Kane,29,,penalti,ESPN
-2020-0160,Tottenham,Son Heung-Min,43,,normal,ESPN
+2020-0160,Tottenham,Son Heung-min,43,,normal,ESPN
 2020-0160,Tottenham,Toby Alderweireld,50,,normal,ESPN
 2020-0161,Arsenal,Kieran Tierney,23,,normal,ESPN
 2020-0161,Arsenal,Bukayo Saka,28,,normal,ESPN
@@ -19900,7 +19900,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0222,Sheffield United,Antonio Rüdiger,55,,contra,ESPN
 2020-0222,Chelsea,Jorginho,58,,penalti,ESPN
 2020-0223,Tottenham,Harry Kane,54,,normal,ESPN
-2020-0223,Tottenham,Son Heung-Min,58,,normal,ESPN
+2020-0223,Tottenham,Son Heung-min,58,,normal,ESPN
 2020-0225,Leeds,Jack Harrison,3,,normal,ESPN
 2020-0225,Leeds,Patrick Bamford,52,,normal,ESPN
 2020-0227,Burnley,Jóhann Gudmundsson,5,,normal,ESPN
@@ -20107,7 +20107,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0306,Arsenal,Alexandre Lacazette,33,,normal,ESPN
 2020-0306,Arsenal,Gabriel Martinelli,71,,normal,ESPN
 2020-0306,Arsenal,Alexandre Lacazette,85,,normal,ESPN
-2020-0307,Tottenham,Son Heung-Min,40,,normal,ESPN
+2020-0307,Tottenham,Son Heung-min,40,,normal,ESPN
 2020-0307,Manchester United,Fred,57,,normal,ESPN
 2020-0307,Manchester United,Edinson Cavani,79,,normal,ESPN
 2020-0307,Manchester United,Mason Greenwood,90,6,normal,ESPN
@@ -20139,7 +20139,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0316,Leeds,Diego Llorente,87,,normal,ESPN
 2020-0318,Southampton,Danny Ings,30,,normal,ESPN
 2020-0318,Tottenham,Gareth Bale,60,,normal,ESPN
-2020-0318,Tottenham,Son Heung-Min,90,,penalti,ESPN
+2020-0318,Tottenham,Son Heung-min,90,,penalti,ESPN
 2020-0319,Aston Villa,John McGinn,1,,normal,ESPN
 2020-0319,Manchester City,Phil Foden,22,,normal,ESPN
 2020-0319,Manchester City,Rodri,40,,normal,ESPN
@@ -20178,7 +20178,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0335,Tottenham,Gareth Bale,36,,normal,ESPN
 2020-0335,Tottenham,Gareth Bale,61,,normal,ESPN
 2020-0335,Tottenham,Gareth Bale,69,,normal,ESPN
-2020-0335,Tottenham,Son Heung-Min,77,,normal,ESPN
+2020-0335,Tottenham,Son Heung-min,77,,normal,ESPN
 2020-0336,Burnley,Chris Wood,19,,penalti,ESPN
 2020-0336,West Ham,Michail Antonio,21,,normal,ESPN
 2020-0336,West Ham,Michail Antonio,29,,normal,ESPN
@@ -20191,7 +20191,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0338,Leicester,Marc Albrighton,80,,normal,ESPN
 2020-0338,Leicester,Kelechi Iheanacho,87,,normal,ESPN
 2020-0339,Leeds,Stuart Dallas,13,,normal,ESPN
-2020-0339,Tottenham,Son Heung-Min,25,,normal,ESPN
+2020-0339,Tottenham,Son Heung-min,25,,normal,ESPN
 2020-0339,Leeds,Patrick Bamford,42,,normal,ESPN
 2020-0339,Leeds,Rodrigo,84,,normal,ESPN
 2020-0340,Liverpool,Sadio Mané,31,,normal,ESPN
@@ -20349,7 +20349,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0009,West Ham,Saïd Benrahma,53,,normal,ESPN
 2021-0009,West Ham,Tomás Soucek,63,,normal,ESPN
 2021-0009,West Ham,Michail Antonio,66,,normal,ESPN
-2021-0010,Tottenham,Son Heung-Min,55,,normal,ESPN
+2021-0010,Tottenham,Son Heung-min,55,,normal,ESPN
 2021-0011,Aston Villa,Danny Ings,45,3,normal,ESPN
 2021-0011,Aston Villa,Anwar El Ghazi,62,,penalti,ESPN
 2021-0012,Brighton,Shane Duffy,10,,normal,ESPN
@@ -20399,7 +20399,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0027,Crystal Palace,Conor Gallagher,70,,normal,ESPN
 2021-0028,Burnley,Chris Wood,61,,normal,ESPN
 2021-0028,Leeds,Patrick Bamford,86,,normal,ESPN
-2021-0029,Tottenham,Son Heung-Min,42,,falta,ESPN
+2021-0029,Tottenham,Son Heung-min,42,,falta,ESPN
 2021-0030,Manchester United,Mason Greenwood,80,,normal,ESPN
 2021-0031,Arsenal,Pierre-Emerick Aubameyang,66,,normal,ESPN
 2021-0032,Brighton,Leandro Trossard,90,,normal,ESPN
@@ -20470,7 +20470,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0058,Arsenal,Emile Smith Rowe,12,,normal,ESPN
 2021-0058,Arsenal,Pierre-Emerick Aubameyang,27,,normal,ESPN
 2021-0058,Arsenal,Bukayo Saka,34,,normal,ESPN
-2021-0058,Tottenham,Son Heung-Min,79,,normal,ESPN
+2021-0058,Tottenham,Son Heung-min,79,,normal,ESPN
 2021-0059,Wolverhampton,Raúl Jiménez,61,,normal,ESPN
 2021-0060,Crystal Palace,Wilfried Zaha,45,2,penalti,ESPN
 2021-0060,Brighton,Neal Maupay,90,5,normal,ESPN
@@ -20522,7 +20522,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0079,Newcastle,Callum Wilson,2,,normal,ESPN
 2021-0079,Tottenham,Tanguy Ndombele,17,,normal,ESPN
 2021-0079,Tottenham,Harry Kane,22,,normal,ESPN
-2021-0079,Tottenham,Son Heung-Min,45,3,normal,ESPN
+2021-0079,Tottenham,Son Heung-min,45,3,normal,ESPN
 2021-0079,Newcastle,Eric Dier,89,,contra,ESPN
 2021-0080,Arsenal,Pierre-Emerick Aubameyang,8,,normal,ESPN
 2021-0080,Crystal Palace,Christian Benteke,50,,normal,ESPN
@@ -20701,7 +20701,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0138,Arsenal,Martin Ødegaard,54,,normal,ESPN
 2021-0138,Manchester United,Cristiano Ronaldo,70,,penalti,ESPN
 2021-0139,Tottenham,Sergi Canós,12,,contra,ESPN
-2021-0139,Tottenham,Son Heung-Min,65,,normal,ESPN
+2021-0139,Tottenham,Son Heung-min,65,,normal,ESPN
 2021-0140,Newcastle,Callum Wilson,40,,normal,ESPN
 2021-0141,Southampton,Armando Broja,29,,normal,ESPN
 2021-0141,Brighton,Neal Maupay,90,8,normal,ESPN
@@ -20725,7 +20725,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0147,Manchester United,Fred,77,,normal,ESPN
 2021-0148,Tottenham,Lucas Moura,10,,normal,ESPN
 2021-0148,Tottenham,Davinson Sánchez,67,,normal,ESPN
-2021-0148,Tottenham,Son Heung-Min,77,,normal,ESPN
+2021-0148,Tottenham,Son Heung-min,77,,normal,ESPN
 2021-0149,Arsenal,Martin Ødegaard,45,2,normal,ESPN
 2021-0149,Everton,Richarlison,80,,normal,ESPN
 2021-0149,Everton,Demarai Gray,90,2,normal,ESPN
@@ -20785,7 +20785,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0168,Tottenham,Harry Kane,13,,normal,ESPN
 2021-0168,Liverpool,Diogo Jota,35,,normal,ESPN
 2021-0168,Liverpool,Andy Robertson,69,,normal,ESPN
-2021-0168,Tottenham,Son Heung-Min,74,,normal,ESPN
+2021-0168,Tottenham,Son Heung-min,74,,normal,ESPN
 2021-0170,Aston Villa,Reece James,28,,contra,ESPN
 2021-0170,Chelsea,Jorginho,34,,penalti,ESPN
 2021-0170,Chelsea,Romelu Lukaku,56,,normal,ESPN
@@ -20808,7 +20808,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0173,Arsenal,Emile Smith Rowe,90,1,normal,ESPN
 2021-0174,Tottenham,Harry Kane,32,,normal,ESPN
 2021-0174,Tottenham,Lucas Moura,34,,normal,ESPN
-2021-0174,Tottenham,Son Heung-Min,74,,normal,ESPN
+2021-0174,Tottenham,Son Heung-min,74,,normal,ESPN
 2021-0175,Southampton,Mohamed Elyounoussi,8,,normal,ESPN
 2021-0175,West Ham,Michail Antonio,49,,normal,ESPN
 2021-0175,Southampton,James Ward-Prowse,61,,penalti,ESPN
@@ -20940,7 +20940,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0221,Crystal Palace,Wilfried Zaha,60,,normal,ESPN
 2021-0222,Tottenham,Jan Bednarek,18,,contra,ESPN
 2021-0222,Southampton,Armando Broja,23,,normal,ESPN
-2021-0222,Tottenham,Son Heung-Min,70,,normal,ESPN
+2021-0222,Tottenham,Son Heung-min,70,,normal,ESPN
 2021-0222,Southampton,Mohamed Elyounoussi,80,,normal,ESPN
 2021-0222,Southampton,Ché Adams,82,,normal,ESPN
 2021-0223,Liverpool,Diogo Jota,34,,normal,ESPN
@@ -21024,7 +21024,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0254,Tottenham,Matt Doherty,10,,normal,ESPN
 2021-0254,Tottenham,Dejan Kulusevski,15,,normal,ESPN
 2021-0254,Tottenham,Harry Kane,27,,normal,ESPN
-2021-0254,Tottenham,Son Heung-Min,85,,normal,ESPN
+2021-0254,Tottenham,Son Heung-min,85,,normal,ESPN
 2021-0256,West Ham,Tomás Soucek,59,,normal,ESPN
 2021-0257,Leicester,James Maddison,82,,normal,ESPN
 2021-0257,Leicester,Jamie Vardy,90,,normal,ESPN
@@ -21058,7 +21058,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0266,Arsenal,Gabriel Martinelli,52,,normal,ESPN
 2021-0266,Watford,Moussa Sissoko,87,,normal,ESPN
 2021-0267,Tottenham,Michael Keane,14,,contra,ESPN
-2021-0267,Tottenham,Son Heung-Min,17,,normal,ESPN
+2021-0267,Tottenham,Son Heung-min,17,,normal,ESPN
 2021-0267,Tottenham,Harry Kane,37,,normal,ESPN
 2021-0267,Tottenham,Sergio Reguilón,46,,normal,ESPN
 2021-0267,Tottenham,Harry Kane,55,,normal,ESPN
@@ -21113,9 +21113,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0287,Leicester,James Maddison,33,,falta,ESPN
 2021-0287,Brentford,Yoane Wissa,85,,normal,ESPN
 2021-0288,Tottenham,Kurt Zouma,9,,contra,ESPN
-2021-0288,Tottenham,Son Heung-Min,24,,normal,ESPN
+2021-0288,Tottenham,Son Heung-min,24,,normal,ESPN
 2021-0288,West Ham,Saïd Benrahma,35,,normal,ESPN
-2021-0288,Tottenham,Son Heung-Min,88,,normal,ESPN
+2021-0288,Tottenham,Son Heung-min,88,,normal,ESPN
 2021-0290,Manchester City,Kevin De Bruyne,5,,normal,ESPN
 2021-0290,Manchester City,Ilkay Gündogan,25,,normal,ESPN
 2021-0291,Chelsea,Antonio Rüdiger,48,,normal,ESPN
@@ -21135,7 +21135,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0296,Newcastle,Fabian Schär,39,,falta,ESPN
 2021-0296,Tottenham,Ben Davies,43,,normal,ESPN
 2021-0296,Tottenham,Matt Doherty,48,,normal,ESPN
-2021-0296,Tottenham,Son Heung-Min,54,,normal,ESPN
+2021-0296,Tottenham,Son Heung-min,54,,normal,ESPN
 2021-0296,Tottenham,Emerson Royal,63,,normal,ESPN
 2021-0296,Tottenham,Steven Bergwijn,83,,normal,ESPN
 2021-0297,West Ham,Aaron Cresswell,32,,falta,ESPN
@@ -21153,10 +21153,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0301,Brighton,Leandro Trossard,28,,normal,ESPN
 2021-0301,Brighton,Enock Mwepu,66,,normal,ESPN
 2021-0301,Arsenal,Martin Ødegaard,89,,normal,ESPN
-2021-0302,Tottenham,Son Heung-Min,3,,normal,ESPN
+2021-0302,Tottenham,Son Heung-min,3,,normal,ESPN
 2021-0302,Tottenham,Dejan Kulusevski,50,,normal,ESPN
-2021-0302,Tottenham,Son Heung-Min,66,,normal,ESPN
-2021-0302,Tottenham,Son Heung-Min,71,,normal,ESPN
+2021-0302,Tottenham,Son Heung-min,66,,normal,ESPN
+2021-0302,Tottenham,Son Heung-min,71,,normal,ESPN
 2021-0303,Everton,Anthony Gordon,27,,normal,ESPN
 2021-0304,Chelsea,Marcos Alonso,8,,normal,ESPN
 2021-0304,Chelsea,Mason Mount,16,,normal,ESPN
@@ -21252,8 +21252,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0338,Brighton,Yves Bissouma,86,,normal,ESPN
 2021-0339,Everton,Richarlison,46,,normal,ESPN
 2021-0340,Tottenham,Harry Kane,22,,normal,ESPN
-2021-0340,Tottenham,Son Heung-Min,60,,normal,ESPN
-2021-0340,Tottenham,Son Heung-Min,79,,normal,ESPN
+2021-0340,Tottenham,Son Heung-min,60,,normal,ESPN
+2021-0340,Tottenham,Son Heung-min,79,,normal,ESPN
 2021-0340,Leicester,Kelechi Iheanacho,90,1,normal,ESPN
 2021-0341,Arsenal,Rob Holding,38,,normal,ESPN
 2021-0341,West Ham,Jarrod Bowen,45,,normal,ESPN
@@ -21277,7 +21277,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0346,Wolverhampton,Francisco Trincão,79,,normal,ESPN
 2021-0346,Wolverhampton,Conor Coady,90,7,normal,ESPN
 2021-0347,Crystal Palace,Wilfried Zaha,31,,penalti,ESPN
-2021-0348,Tottenham,Son Heung-Min,56,,normal,ESPN
+2021-0348,Tottenham,Son Heung-min,56,,normal,ESPN
 2021-0348,Liverpool,Luis Díaz,74,,normal,ESPN
 2021-0349,Arsenal,Eddie Nketiah,5,,normal,ESPN
 2021-0349,Arsenal,Eddie Nketiah,10,,normal,ESPN
@@ -21311,7 +21311,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0357,Manchester City,Raheem Sterling,84,,normal,ESPN
 2021-0358,Tottenham,Harry Kane,22,,penalti,ESPN
 2021-0358,Tottenham,Harry Kane,37,,normal,ESPN
-2021-0358,Tottenham,Son Heung-Min,47,,normal,ESPN
+2021-0358,Tottenham,Son Heung-min,47,,normal,ESPN
 2021-0359,Aston Villa,Ollie Watkins,69,,normal,ESPN
 2021-0359,Crystal Palace,Jeff Schlupp,81,,normal,ESPN
 2021-0360,Everton,Dominic Calvert-Lewin,10,,normal,ESPN
@@ -21385,8 +21385,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0380,Tottenham,Dejan Kulusevski,16,,normal,ESPN
 2021-0380,Tottenham,Harry Kane,32,,normal,ESPN
 2021-0380,Tottenham,Dejan Kulusevski,64,,normal,ESPN
-2021-0380,Tottenham,Son Heung-Min,70,,normal,ESPN
-2021-0380,Tottenham,Son Heung-Min,75,,normal,ESPN
+2021-0380,Tottenham,Son Heung-min,70,,normal,ESPN
+2021-0380,Tottenham,Son Heung-min,75,,normal,ESPN
 2022-0001,Arsenal,Gabriel Martinelli,20,,normal,ESPN
 2022-0001,Arsenal,Marc Guéhi,85,,contra,ESPN
 2022-0002,Bournemouth,Jefferson Lerma,2,,normal,ESPN
@@ -21575,9 +21575,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0064,Tottenham,Eric Dier,21,,normal,ESPN
 2022-0064,Leicester,James Maddison,41,,normal,ESPN
 2022-0064,Tottenham,Rodrigo Bentancur,47,,normal,ESPN
-2022-0064,Tottenham,Son Heung-Min,73,,normal,ESPN
-2022-0064,Tottenham,Son Heung-Min,84,,normal,ESPN
-2022-0064,Tottenham,Son Heung-Min,86,,normal,ESPN
+2022-0064,Tottenham,Son Heung-min,73,,normal,ESPN
+2022-0064,Tottenham,Son Heung-min,84,,normal,ESPN
+2022-0064,Tottenham,Son Heung-min,86,,normal,ESPN
 2022-0065,Manchester City,Jack Grealish,1,,normal,ESPN
 2022-0065,Manchester City,Erling Haaland,16,,normal,ESPN
 2022-0065,Manchester City,Phil Foden,69,,normal,ESPN
@@ -21881,7 +21881,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0173,Tottenham,Harry Kane,48,,normal,ESPN
 2022-0173,Tottenham,Harry Kane,53,,normal,ESPN
 2022-0173,Tottenham,Matt Doherty,68,,normal,ESPN
-2022-0173,Tottenham,Son Heung-Min,72,,normal,ESPN
+2022-0173,Tottenham,Son Heung-min,72,,normal,ESPN
 2022-0174,Leeds,Wilfried Gnonto,27,,normal,ESPN
 2022-0174,West Ham,Lucas Paquetá,45,1,penalti,ESPN
 2022-0174,West Ham,Gianluca Scamacca,46,,normal,ESPN
@@ -22013,7 +22013,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0230,Manchester United,Marcus Rashford,56,,normal,ESPN
 2022-0230,Manchester United,Jadon Sancho,61,,normal,ESPN
 2022-0231,Tottenham,Emerson Royal,56,,normal,ESPN
-2022-0231,Tottenham,Son Heung-Min,72,,normal,ESPN
+2022-0231,Tottenham,Son Heung-min,72,,normal,ESPN
 2022-0232,Wolverhampton,Pablo Sarabia,23,,normal,ESPN
 2022-0232,Fulham,Manor Solomon,64,,normal,ESPN
 2022-0233,Manchester City,Julián Álvarez,15,,normal,ESPN
@@ -22081,7 +22081,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0256,Chelsea,Mateo Kovacic,78,,normal,ESPN
 2022-0257,Tottenham,Harry Kane,19,,normal,ESPN
 2022-0257,Tottenham,Harry Kane,35,,penalti,ESPN
-2022-0257,Tottenham,Son Heung-Min,62,,normal,ESPN
+2022-0257,Tottenham,Son Heung-min,62,,normal,ESPN
 2022-0257,Nottingham Forest,Joe Worrall,81,,normal,ESPN
 2022-0258,Arsenal,Gabriel Magalhães,21,,normal,ESPN
 2022-0258,Arsenal,Gabriel Martinelli,26,,normal,ESPN
@@ -22183,7 +22183,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0292,Manchester City,Erling Haaland,68,,normal,ESPN
 2022-0292,Southampton,Sékou Mara,72,,normal,ESPN
 2022-0292,Manchester City,Julián Álvarez,75,,penalti,ESPN
-2022-0293,Tottenham,Son Heung-Min,10,,normal,ESPN
+2022-0293,Tottenham,Son Heung-min,10,,normal,ESPN
 2022-0293,Brighton,Lewis Dunk,34,,normal,ESPN
 2022-0293,Tottenham,Harry Kane,79,,normal,ESPN
 2022-0294,Wolverhampton,Matheus Nunes,31,,normal,ESPN
@@ -22213,7 +22213,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0300,Leicester,Kelechi Iheanacho,75,,normal,ESPN
 2022-0301,Crystal Palace,Eberechi Eze,54,,normal,ESPN
 2022-0301,Crystal Palace,Eberechi Eze,68,,normal,ESPN
-2022-0302,Tottenham,Son Heung-Min,14,,normal,ESPN
+2022-0302,Tottenham,Son Heung-min,14,,normal,ESPN
 2022-0302,Bournemouth,Matías Viña,38,,normal,ESPN
 2022-0302,Bournemouth,Dominic Solanke,51,,normal,ESPN
 2022-0302,Tottenham,Arnaut Danjuma,88,,normal,ESPN
@@ -22291,7 +22291,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0324,Manchester United,Jadon Sancho,7,,normal,ESPN
 2022-0324,Manchester United,Marcus Rashford,44,,normal,ESPN
 2022-0324,Tottenham,Pedro Porro,56,,normal,ESPN
-2022-0324,Tottenham,Son Heung-Min,79,,normal,ESPN
+2022-0324,Tottenham,Son Heung-min,79,,normal,ESPN
 2022-0325,Nottingham Forest,Danilo Santos,45,1,normal,ESPN
 2022-0325,Brentford,Ivan Toney,82,,falta,ESPN
 2022-0325,Brentford,Josh Dasilva,90,4,normal,ESPN
@@ -22320,7 +22320,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0330,Liverpool,Luis Díaz,5,,normal,ESPN
 2022-0330,Liverpool,Mohamed Salah,15,,penalti,ESPN
 2022-0330,Tottenham,Harry Kane,40,,normal,ESPN
-2022-0330,Tottenham,Son Heung-Min,77,,normal,ESPN
+2022-0330,Tottenham,Son Heung-min,77,,normal,ESPN
 2022-0330,Tottenham,Richarlison,90,3,normal,ESPN
 2022-0330,Liverpool,Diogo Jota,90,4,normal,ESPN
 2022-0331,Manchester United,Bruno Fernandes,39,,normal,ESPN
@@ -22569,11 +22569,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0032,Brighton,Evan Ferguson,70,,normal,ESPN
 2023-0032,Newcastle,Callum Wilson,90,2,normal,ESPN
 2023-0033,Burnley,Lyle Foster,4,,normal,ESPN
-2023-0033,Tottenham,Son Heung-Min,16,,normal,ESPN
+2023-0033,Tottenham,Son Heung-min,16,,normal,ESPN
 2023-0033,Tottenham,Cristian Romero,45,2,normal,ESPN
 2023-0033,Tottenham,James Maddison,54,,normal,ESPN
-2023-0033,Tottenham,Son Heung-Min,63,,normal,ESPN
-2023-0033,Tottenham,Son Heung-Min,66,,normal,ESPN
+2023-0033,Tottenham,Son Heung-min,63,,normal,ESPN
+2023-0033,Tottenham,Son Heung-min,66,,normal,ESPN
 2023-0033,Burnley,Josh Brownhill,90,4,normal,ESPN
 2023-0034,Nottingham Forest,Anthony Elanga,48,,normal,ESPN
 2023-0035,Manchester City,Julián Álvarez,31,,normal,ESPN
@@ -22632,9 +22632,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0054,Manchester City,Phil Foden,7,,normal,ESPN
 2023-0054,Manchester City,Erling Haaland,14,,normal,ESPN
 2023-0055,Arsenal,Cristian Romero,26,,contra,ESPN
-2023-0055,Tottenham,Son Heung-Min,42,,normal,ESPN
+2023-0055,Tottenham,Son Heung-min,42,,normal,ESPN
 2023-0055,Arsenal,Bukayo Saka,54,,penalti,ESPN
-2023-0055,Tottenham,Son Heung-Min,55,,normal,ESPN
+2023-0055,Tottenham,Son Heung-min,55,,normal,ESPN
 2023-0056,Bournemouth,Dominic Solanke,25,,normal,ESPN
 2023-0056,Brighton,Milos Kerkez,45,2,contra,ESPN
 2023-0056,Brighton,Kaoru Mitoma,46,,normal,ESPN
@@ -22669,7 +22669,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0063,Crystal Palace,Joachim Andersen,25,,normal,ESPN
 2023-0064,Newcastle,Miguel Almirón,14,,normal,ESPN
 2023-0064,Newcastle,Alexander Isak,76,,penalti,ESPN
-2023-0065,Tottenham,Son Heung-Min,36,,normal,ESPN
+2023-0065,Tottenham,Son Heung-min,36,,normal,ESPN
 2023-0065,Liverpool,Cody Gakpo,45,4,normal,ESPN
 2023-0065,Tottenham,Joël Matip,90,6,contra,ESPN
 2023-0066,West Ham,Jarrod Bowen,24,,normal,ESPN
@@ -22742,10 +22742,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0089,West Ham,Jarrod Bowen,56,,normal,ESPN
 2023-0089,Aston Villa,Ollie Watkins,74,,normal,ESPN
 2023-0089,Aston Villa,Leon Bailey,89,,normal,ESPN
-2023-0090,Tottenham,Son Heung-Min,36,,normal,ESPN
+2023-0090,Tottenham,Son Heung-min,36,,normal,ESPN
 2023-0090,Tottenham,James Maddison,54,,normal,ESPN
 2023-0091,Tottenham,Joel Ward,53,,contra,ESPN
-2023-0091,Tottenham,Son Heung-Min,66,,normal,ESPN
+2023-0091,Tottenham,Son Heung-min,66,,normal,ESPN
 2023-0091,Crystal Palace,Jordan Ayew,90,4,normal,ESPN
 2023-0092,Burnley,Charlie Taylor,11,,normal,ESPN
 2023-0092,Bournemouth,Antoine Semenyo,22,,normal,ESPN
@@ -22905,8 +22905,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0138,Fulham,Bobby De Cordova-Reid,80,,normal,ESPN
 2023-0138,Liverpool,Wataru Endo,87,,normal,ESPN
 2023-0138,Liverpool,Trent Alexander-Arnold,88,,normal,ESPN
-2023-0139,Tottenham,Son Heung-Min,6,,normal,ESPN
-2023-0139,Manchester City,Son Heung-Min,9,,contra,ESPN
+2023-0139,Tottenham,Son Heung-min,6,,normal,ESPN
+2023-0139,Manchester City,Son Heung-min,9,,contra,ESPN
 2023-0139,Manchester City,Phil Foden,31,,normal,ESPN
 2023-0139,Tottenham,Giovani Lo Celso,69,,normal,ESPN
 2023-0139,Manchester City,Jack Grealish,81,,normal,ESPN
@@ -22968,7 +22968,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0160,Tottenham,Destiny Udogie,26,,normal,ESPN
 2023-0160,Tottenham,Richarlison,38,,normal,ESPN
 2023-0160,Tottenham,Richarlison,60,,normal,ESPN
-2023-0160,Tottenham,Son Heung-Min,85,,penalti,ESPN
+2023-0160,Tottenham,Son Heung-min,85,,penalti,ESPN
 2023-0160,Newcastle,Joelinton,90,1,normal,ESPN
 2023-0161,Tottenham,Richarlison,45,2,normal,ESPN
 2023-0161,Tottenham,Dejan Kulusevski,65,,normal,ESPN
@@ -23006,7 +23006,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0175,Nottingham Forest,Chris Wood,74,,normal,ESPN
 2023-0175,Bournemouth,Dominic Solanke,90,4,normal,ESPN
 2023-0176,Tottenham,Richarlison,9,,normal,ESPN
-2023-0176,Tottenham,Son Heung-Min,18,,normal,ESPN
+2023-0176,Tottenham,Son Heung-min,18,,normal,ESPN
 2023-0176,Everton,André Gomes,82,,normal,ESPN
 2023-0177,West Ham,Jarrod Bowen,72,,normal,ESPN
 2023-0177,West Ham,Mohammed Kudus,78,,normal,ESPN
@@ -23078,7 +23078,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0195,Fulham,Raúl Jiménez,29,,normal,ESPN
 2023-0195,Fulham,Bobby De Cordova-Reid,59,,normal,ESPN
 2023-0196,Tottenham,Pape Matar Sarr,9,,normal,ESPN
-2023-0196,Tottenham,Son Heung-Min,71,,normal,ESPN
+2023-0196,Tottenham,Son Heung-min,71,,normal,ESPN
 2023-0196,Tottenham,Richarlison,80,,normal,ESPN
 2023-0196,Bournemouth,Alex Scott,84,,normal,ESPN
 2023-0197,Liverpool,Mohamed Salah,49,,normal,ESPN
@@ -23328,7 +23328,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0265,Crystal Palace,Eberechi Eze,59,,falta,ESPN
 2023-0265,Tottenham,Timo Werner,77,,normal,ESPN
 2023-0265,Tottenham,Cristian Romero,80,,normal,ESPN
-2023-0265,Tottenham,Son Heung-Min,88,,normal,ESPN
+2023-0265,Tottenham,Son Heung-min,88,,normal,ESPN
 2023-0266,Bournemouth,Justin Kluivert,13,,normal,ESPN
 2023-0266,Bournemouth,Antoine Semenyo,88,,normal,ESPN
 2023-0267,Manchester United,Marcus Rashford,8,,normal,ESPN
@@ -23357,7 +23357,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0273,Fulham,Alex Iwobi,90,8,normal,ESPN
 2023-0274,Tottenham,James Maddison,50,,normal,ESPN
 2023-0274,Tottenham,Brennan Johnson,53,,normal,ESPN
-2023-0274,Tottenham,Son Heung-Min,90,1,normal,ESPN
+2023-0274,Tottenham,Son Heung-min,90,1,normal,ESPN
 2023-0274,Tottenham,Timo Werner,90,4,normal,ESPN
 2023-0275,Brighton,Andrew Omobamidele,29,,contra,ESPN
 2023-0276,Manchester City,John Stones,23,,normal,ESPN
@@ -23416,7 +23416,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0290,Fulham,Rodrigo Muniz,90,3,normal,ESPN
 2023-0291,Luton,Tahith Chong,3,,normal,ESPN
 2023-0291,Tottenham,Issa Kaboré,51,,contra,ESPN
-2023-0291,Tottenham,Son Heung-Min,86,,normal,ESPN
+2023-0291,Tottenham,Son Heung-min,86,,normal,ESPN
 2023-0292,Brighton,Danny Welbeck,2,,normal,ESPN
 2023-0292,Liverpool,Luis Díaz,27,,normal,ESPN
 2023-0292,Liverpool,Mohamed Salah,65,,normal,ESPN
@@ -23598,7 +23598,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0346,Arsenal,Bukayo Saka,27,,normal,ESPN
 2023-0346,Arsenal,Kai Havertz,38,,normal,ESPN
 2023-0346,Tottenham,Cristian Romero,64,,normal,ESPN
-2023-0346,Tottenham,Son Heung-Min,87,,penalti,ESPN
+2023-0346,Tottenham,Son Heung-min,87,,penalti,ESPN
 2023-0347,Chelsea,Trevoh Chalobah,24,,normal,ESPN
 2023-0347,Chelsea,Nicolas Jackson,72,,normal,ESPN
 2023-0348,Everton,Dominic Calvert-Lewin,24,,penalti,ESPN
@@ -23632,7 +23632,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0356,Liverpool,Cody Gakpo,50,,normal,ESPN
 2023-0356,Liverpool,Harvey Elliott,59,,normal,ESPN
 2023-0356,Tottenham,Richarlison,72,,normal,ESPN
-2023-0356,Tottenham,Son Heung-Min,77,,normal,ESPN
+2023-0356,Tottenham,Son Heung-min,77,,normal,ESPN
 2023-0357,Crystal Palace,Michael Olise,12,,normal,ESPN
 2023-0357,Crystal Palace,Jean-Philippe Mateta,40,,normal,ESPN
 2023-0357,Crystal Palace,Tyrick Mitchell,58,,normal,ESPN
@@ -23755,9 +23755,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0015,Manchester City,Erling Haaland,88,,normal,ESPN
 2024-0016,Nottingham Forest,Morgan Gibbs-White,70,,normal,ESPN
 2024-0017,Tottenham,Yves Bissouma,14,,normal,ESPN
-2024-0017,Tottenham,Son Heung-Min,25,,normal,ESPN
+2024-0017,Tottenham,Son Heung-min,25,,normal,ESPN
 2024-0017,Tottenham,Cristian Romero,71,,normal,ESPN
-2024-0017,Tottenham,Son Heung-Min,77,,normal,ESPN
+2024-0017,Tottenham,Son Heung-min,77,,normal,ESPN
 2024-0018,Bournemouth,Marcus Tavernier,37,,normal,ESPN
 2024-0018,Newcastle,Anthony Gordon,77,,normal,ESPN
 2024-0019,Liverpool,Luis Díaz,13,,normal,ESPN
@@ -23939,7 +23939,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0077,Tottenham,Dejan Kulusevski,36,,normal,ESPN
 2024-0077,Tottenham,Yves Bissouma,52,,normal,ESPN
 2024-0077,Tottenham,Alphonse Areola,55,,contra,ESPN
-2024-0077,Tottenham,Son Heung-Min,60,,normal,ESPN
+2024-0077,Tottenham,Son Heung-min,60,,normal,ESPN
 2024-0078,Liverpool,Mohamed Salah,29,,penalti,ESPN
 2024-0078,Chelsea,Nicolas Jackson,48,,normal,ESPN
 2024-0078,Liverpool,Curtis Jones,51,,normal,ESPN
@@ -24162,7 +24162,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0148,Chelsea,Cole Palmer,61,,penalti,ESPN
 2024-0148,Chelsea,Enzo Fernández,73,,normal,ESPN
 2024-0148,Chelsea,Cole Palmer,84,,penalti,ESPN
-2024-0148,Tottenham,Son Heung-Min,90,6,normal,ESPN
+2024-0148,Tottenham,Son Heung-min,90,6,normal,ESPN
 2024-0149,West Ham,Tomás Soucek,54,,normal,ESPN
 2024-0149,Wolverhampton,Matt Doherty,69,,normal,ESPN
 2024-0149,West Ham,Jarrod Bowen,72,,normal,ESPN
@@ -24191,7 +24191,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0157,Manchester United,Bruno Fernandes,88,,penalti,ESPN
 2024-0157,Manchester United,Amad Diallo,90,,normal,ESPN
 2024-0158,Tottenham,James Maddison,1,,normal,ESPN
-2024-0158,Tottenham,Son Heung-Min,12,,normal,ESPN
+2024-0158,Tottenham,Son Heung-min,12,,normal,ESPN
 2024-0158,Tottenham,Dejan Kulusevski,14,,normal,ESPN
 2024-0158,Tottenham,Pape Matar Sarr,25,,normal,ESPN
 2024-0158,Tottenham,James Maddison,45,5,normal,ESPN
@@ -24325,7 +24325,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0203,Fulham,Alex Iwobi,51,,normal,ESPN
 2024-0203,West Ham,Lucas Paquetá,67,,normal,ESPN
 2024-0203,Fulham,Alex Iwobi,78,,normal,ESPN
-2024-0204,Tottenham,Son Heung-Min,25,,normal,ESPN
+2024-0204,Tottenham,Son Heung-min,25,,normal,ESPN
 2024-0204,Arsenal,Dominic Solanke,40,,contra,ESPN
 2024-0204,Arsenal,Leandro Trossard,44,,normal,ESPN
 2024-0205,Aston Villa,Ollie Watkins,51,,normal,ESPN
@@ -24554,7 +24554,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0280,Bournemouth,Marcus Tavernier,42,,normal,ESPN
 2024-0280,Bournemouth,Evanilson,65,,normal,ESPN
 2024-0280,Tottenham,Pape Matar Sarr,67,,normal,ESPN
-2024-0280,Tottenham,Son Heung-Min,84,,penalti,ESPN
+2024-0280,Tottenham,Son Heung-min,84,,penalti,ESPN
 2024-0281,Newcastle,Bruno Guimarães,63,,normal,ESPN
 2024-0282,Bournemouth,Vitaly Janelt,17,,contra,ESPN
 2024-0282,Brentford,Yoane Wissa,30,,normal,ESPN

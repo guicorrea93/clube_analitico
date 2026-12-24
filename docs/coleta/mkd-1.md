@@ -7,7 +7,7 @@ Gerado por `python coleta/mkd-1/importar.py`. Pacote em `data/coleta/mkd-1/pacot
 **Total:** 6492 jogos (5202 com data, 5310 com rodada), 17308 gols, 47 clubes. Gols com autor: 6029, os das rodadas da RSSSF de 2000/01 a 2014/15 (quando a conta fecha com o placar) e os da ficha da barragem de 1993/94. Sem a ESPN e sem o football-data (não têm a liga macedônia): sem cartões.
 
 **Fontes:**
-- ogol (zerozero: "liga-macedonia"): base dos jogos desde 2005/06, com data, hora e rodada (de 1992/93 a 2004/05 as edições vêm vazias; o mesmo slug tem a liga da república iugoslava, fora do escopo); em 2010/11 sem as datas ("0000-00-00", que vêm da RSSSF); em 2014/15 (só as rodadas 1 a 18) e 2015/16 (três turnos e grupos), a base é a matriz, com as datas do ogol; calendários em `data/cache/ogol-mkd-1/`;
+- ogol (zerozero: "liga-macedonia"): base dos jogos desde 2005/06, com data, hora (a do ogol, que vem no horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada (de 1992/93 a 2004/05 as edições vêm vazias; o mesmo slug tem a liga da república iugoslava, fora do escopo); em 2010/11 sem as datas ("0000-00-00", que vêm da RSSSF); em 2014/15 (só as rodadas 1 a 18) e 2015/16 (três turnos e grupos), a base é a matriz, com as datas do ogol; calendários em `data/cache/ogol-mkd-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1992/93 a 2004/05, 2014/15 e 2015/16; depois, conferência jogo a jogo), as tabelas (ordem oficial, punições, notas), a ficha da barragem de 1993/94 e os artilheiros (a ficha do artigo e a tabela "Top goalscorers");
 - RSSSF: a página de cada temporada (tablesf/fyrom93.html a fyrom2019.html, tablesn/nmkd2020.html a nmkd2026.html): as tabelas e, desde 1997/98, os jogos rodada a rodada (a rodada, a data, o 3º placar e os autores dos gols dos jogos da matriz; na era do ogol, voto na conferência, a data que falta e os autores); a lista de campeões (fyromchamp.html) e a de artilheiros (fyromtops.html).
 
@@ -169,6 +169,7 @@ Gerado por `python coleta/mkd-1/importar.py`. Pacote em `data/coleta/mkd-1/pacot
 
 ### 2005/06
 
+- 197 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - Bregalnica Štip x Cementarnica 55 (2006-03-21): fica 2-1 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 1-0, que fecha pior com as tabelas
 - 182 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Vëllazërimi 77 x Vardar, ogol 2005-08-05, RSSSF 2005-08-07)
 - Belasica x Renova: o ogol não tem o jogo; entra 0-2 pela matriz da Wikipédia, sem data
@@ -176,6 +177,7 @@ Gerado por `python coleta/mkd-1/importar.py`. Pacote em `data/coleta/mkd-1/pacot
 
 ### 2006/07
 
+- 192 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - 177 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Pelister x Makedonija G.P., ogol 2006-08-05, RSSSF 2006-08-06)
 - placar diferente na matriz da Wikipédia — Bregalnica Štip x Pelister: ogol 0-0, 0-4; Wikipédia 0-4, 0-1
 - placar diferente na matriz da Wikipédia — Napredok x Vardar: ogol 1-3; Wikipédia 1-3, 5-3
@@ -195,6 +197,7 @@ Gerado por `python coleta/mkd-1/importar.py`. Pacote em `data/coleta/mkd-1/pacot
 
 - o Bashkimi (1947) foi dissolvido antes do início (RSSSF, fyrom09.html: "Baškimi (Kumanovo) were dissolved"): a liga teve 11 clubes, em três turnos (30 jogos cada)
 - Milano Kumanovë: o ogol põe o Milano de Kumanovo na página do FK Kumanovo (código 9797), que não jogou a 1ª divisão nessas temporadas; a Wikipédia (KF Milano Kumanovë) e a RSSSF ("Milano (Kumanovo)") dão o Milano
+- 9 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - 18 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Milano Kumanovë x Metalurg Skopje, ogol 2008-08-03, RSSSF 2008-08-06)
 - placar diferente na matriz da Wikipédia — Milano Kumanovë x Pelister: ogol 3-1, 4-1; Wikipédia 3-0, 4-1
 

@@ -4,12 +4,14 @@ Gerado por `python coleta/urs-1/importar.py`. Pacote em `data/coleta/urs-1/pacot
 
 **Edições:** 54, de 1936 a 1991 (escopo A e identidade 1, Guilherme, 23/12/2026): os 54 títulos "National First Division" da lista de campeões da RSSSF (1936 primavera, 1936 outono, 1937 a 1940, 1945 a 1975, 1976 primavera, 1976 outono e 1977 a 1991), com todas as fases da 1ª divisão (as duas fases de 1960, 1961, 1962 e 1969; os desempates pelo título de 1964 e 1970 e o de permanência de 1964, na fase "Desempate"). Ficam de fora o 1941 (abandonado pela guerra, "unofficial" na RSSSF), 1942 a 1944 (não jogados), os torneios de seleções de 1922 a 1935, as barragens com a 1ª Liga (1960, 1961, 1985 e 1990), as divisões de baixo e a Copa.
 
-**Total:** 12296 jogos (12296 com data, 12292 com rodada, 5333 com hora, 9498 com público), 31307 gols (31249 com autor), 64 clubes.
+**Total:** 12296 jogos (12296 com data, 12292 com rodada, 1779 com hora, 9498 com público), 31307 gols (31249 com autor), 64 clubes.
+
+**Hora:** a hora local do jogo (PE-T1), em 1779 jogos de 1970 a 1990, pelo ogol: ele mostra a hora em Brasília, guardada como a hora local lida no relógio da Europa Ocidental dele (o de Madri em 17 temporadas, o de Paris em 1 e o de Lisboa em 2, pelos jogos sem hora, que ele marca com a meia-noite do dia seguinte); a hora local é a de Brasília passada de volta para esse relógio. É a hora de cada cidade (19:00 é a mais comum de Kyiv a Tashkent e Almaty), não a de Moscou. 3244 jogos com a meia-noite do ogol (sem hora) e 4 com a hora local de madrugada (a meia-noite do relógio na véspera da troca do horário de verão) ficam sem hora; 1980 e 1991 não têm hora no ogol.
 
 **Fontes:**
 - RSSSF: a página de cada temporada (tabless/su36.html a su91.html; cp1252 até 1977 e UTF-16 desde 1978), só a seção da 1ª divisão ("First Level"), jogo a jogo, com a rodada, o dia e o mês (o ano vem da temporada), os autores dos gols com o minuto e o público, e as tabelas (leitor `coleta/urs-1/rsssf_urs.py`); a lista de campeões (tablesu/ussrchamp.html) e a de artilheiros (tablesu/ussrtops.html).
 - Wikipédia (en): a tabela e a matriz de resultados de cada temporada ("1936 Soviet Top League" a "1991 Soviet Top League"), com o limite de empates em adjust_points e os links dos clubes (identidade).
-- ogol ("liga-sovietica/1539"): o calendário de 1970 a 1991 (a 3ª fonte: a hora, como o ogol dá, e o código do jogo; a data e o placar conferidos com a RSSSF). As edições de 1936 a 1969 estão vazias e a de 1976 só tem a primavera. A ESPN e o football-data não têm a liga.
+- ogol ("liga-sovietica/1539"): o calendário de 1970 a 1991 (a 3ª fonte: a hora, passada para a hora local, e o código do jogo; a data e o placar conferidos com a RSSSF). As edições de 1936 a 1969 estão vazias e a de 1976 só tem a primavera. A ESPN e o football-data não têm a liga.
 
 **Regras:** cada tabela publicada (a da Wikipédia e a da RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Placar da RSSSF diferente da matriz da Wikipédia: fica o da matriz só quando fecha melhor com as tabelas, e as trocas só ficam se melhoram a fase inteira (trava do isr-1). Rebaixado = clube que não está na temporada seguinte, depois de buscar o motivo (D-18); em 1940 (antes da guerra) e 1991 (a última), pela marca das tabelas. Pontos: 3-2-1 em 1936 e 1937; 2-1-0 depois; em 1973, o empate vale 0 e o vencedor dos pênaltis ganha 1 (em ajuste_pontos); de 1978 a 1988, o limite de empates (8 em 1978 e 1979, 10 depois) tira o ponto dos empates além do limite (ajuste_pontos negativo, pelo adjust_points da Wikipédia, conferido com os pontos da RSSSF; na classificação rodada a rodada, o desconto entra a partir do empate além do limite). Desistentes no meio da temporada (1940, 1952, 1953, 1990): os jogos anulados ficam como n/p, fora das tabelas, quando as fontes os trazem. Temporadas com duas fases: a ordem pelos grupos de colocação da 2ª fase (D-02), com os números da 2ª fase como as tabelas publicadas os contam (D-74 A). Critério de desempate: o que reproduz a ordem publicada (confronto direto em 8, média de gols em 10, nenhum reproduz em 3, saldo de gols em 42, vitórias em 5 fases).
 
@@ -344,7 +346,7 @@ Gerado por `python coleta/urs-1/importar.py`. Pacote em `data/coleta/urs-1/pacot
 
 ## O que não deu para coletar
 
-- **Hora:** só de 1970 a 1991 (menos o outono de 1976), pelo ogol, como ele dá (sem converter o fuso).
+- **Hora:** só de 1970 a 1990 (menos o outono de 1976 e 1980, que o ogol dá sem hora; 1991 também vem sem hora), pelo ogol, na hora local de cada cidade; de 1986 a 1988 quase todos os jogos estão sem hora no ogol.
 - **Público:** o da RSSSF, que falta em várias temporadas dos anos 1940 a 1962.
 - **Autores dos gols:** os da RSSSF, quando o número de autores fecha com o placar; sem cartões e árbitros.
 - **Jogos dos desistentes de 1952 (CDSA) e 1953 (MVO):** as fontes só têm a linha deles na tabela; os jogos, anulados, ficam de fora.

@@ -41,14 +41,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1900s | 710 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1910s | 1428 | 99% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1920s | 1899 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1930s | 1716 | 100% | 67% | 67% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1940s | 1772 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1950s | 1822 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 1824 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1930s | 1716 | 100% | 13% | 67% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1940s | 1772 | 100% | 27% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1950s | 1822 | 100% | 39% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 1824 | 100% | 60% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 1883 | 100% | 71% | 98% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 2187 | 100% | 100% | 92% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 1880 | 100% | 100% | 56% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 1806 | 100% | 90% | 94% | 37% | 0% | 0% | 0% | 33% | 1.6 |
+| 2000s | 1806 | 100% | 87% | 94% | 37% | 0% | 0% | 0% | 33% | 1.6 |
 | 2010s | 1782 | 100% | 100% | 100% | 97% | 45% | 0% | 0% | 63% | 2.9 |
 | 2020s | 1224 | 100% | 100% | 95% | 85% | 79% | 0% | 0% | 83% | 4.1 |
 
@@ -242,6 +242,7 @@ Registradas em `coleta/sui-1/importar.py`; cada uma também aparece no relatóri
 - Até 1932/33, as tabelas publicadas (Wikipédia, quase sempre cópia da RSSSF) divergem da lista de jogos da RSSSF em alguns gols em várias temporadas, e em alguns jogos refeitos que a RSSSF não lista (1905/06, 1915/16): os jogos ficam como na lista, com a divergência no relatório.
 - Sem rodadas até 1932/33 (só a data); autores dos gols e cartões só onde a ESPN cobre.
 - Fora do escopo (decisão do Guilherme, 27/11/2026): 1897/98 (não oficial), 1922/23 (título não dado) e o grupo de acesso e rebaixamento com clubes da 2ª divisão (1987/88 a 2002/03).
+- A hora é a local de Zurique (PE-T1): pela ESPN e pelo ogol (no horário de Brasília, convertida) desde 1970/71; até 1969/70 o ogol já dá a hora local e ela fica como vem. De 1933/34 a 1967/68 só um terço dos jogos tem hora, porque o ogol põe 00:00, 23:00 ou 01:00 (a marca de hora desconhecida) nos outros.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

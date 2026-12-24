@@ -19,7 +19,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 - Wikipédia (en): a matriz de resultados (duas por artigo até 2016/17, a dos 1º e 2º turnos e a do 3º; uma com dois jogos por par desde 2017/18), para a conferência jogo a jogo; as tabelas (ordem oficial, punições, notas) e os artilheiros (a ficha do artigo e a tabela "Top goalscorers");
 - RSSSF: a página de cada temporada (tablesm/monteg07.html, monteg08.html, monteg09.html e monteg2010.html a monteg2026.html): as tabelas e, em 18 das 20 (todas menos 2011/12 e 2025/26), os jogos rodada a rodada, com a data (o 3º placar na conferência, os W.O. com o motivo e o placar de campo, e os autores dos gols de 2006/07 e da 1ª rodada de 2007/08); a lista de campeões (montegchamp.html) e a de artilheiros (montegtops.html).
 
-**Regras da importação:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Placar do ogol diferente da matriz da Wikipédia: as trocas pela matriz só ficam quando melhoram a conferência da temporada inteira (trava do isr-1), e o voto da RSSSF é o jogo da mesma rodada (na liga de três turnos, o par tem dois jogos com o mesmo mando); o jogo do ogol diferente da RSSSF da mesma rodada e da matriz, que concordam, fica como elas se a tabela não piora. W.O. das rodadas da RSSSF ("awd"): o jogo do ogol do mesmo par e da mesma rodada fica com o placar dado, marcado como decidido fora de campo, com o motivo e o placar de campo na observação. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo (o Čelik, que desistiu em 2014, não caiu). Pontos: 3 por vitória. A hora é a que o ogol dá, sem converter o fuso.
+**Regras da importação:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Placar do ogol diferente da matriz da Wikipédia: as trocas pela matriz só ficam quando melhoram a conferência da temporada inteira (trava do isr-1), e o voto da RSSSF é o jogo da mesma rodada (na liga de três turnos, o par tem dois jogos com o mesmo mando); o jogo do ogol diferente da RSSSF da mesma rodada e da matriz, que concordam, fica como elas se a tabela não piora. W.O. das rodadas da RSSSF ("awd"): o jogo do ogol do mesmo par e da mesma rodada fica com o placar dado, marcado como decidido fora de campo, com o motivo e o placar de campo na observação. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo (o Čelik, que desistiu em 2014, não caiu). Pontos: 3 por vitória.
 
 **Desempate:** o critério calculado que reproduz a ordem oficial (saldo em 14 tabelas, confronto direto em 6, número de vitórias em 0).
 
@@ -36,7 +36,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2000s | 792 | 100% | 47% | 100% | 0% | 0% | 0% | 0% | 23% | 0.0 |
+| 2000s | 792 | 100% | 43% | 100% | 0% | 0% | 0% | 0% | 23% | 0.0 |
 | 2010s | 1901 | 100% | 92% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 1080 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -131,7 +131,7 @@ Registradas em `coleta/mne-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
-- Os autores dos gols só existem em 2006/07 (403 dos 414 gols; 2 jogos em que a RSSSF escreve os autores com erro ficaram sem eles) e na 1ª rodada de 2007/08 (13 gols). Não há cartões: a ESPN e o football-data não têm a liga, e a Wikipédia só traz autores nas barragens, que ficaram fora do escopo. Falta a hora em 2006/07 e em parte das temporadas de 2007/08 a 2012/13, porque o ogol não a dá.
+- Os autores dos gols só existem em 2006/07 (403 dos 414 gols; 2 jogos em que a RSSSF escreve os autores com erro ficaram sem eles) e na 1ª rodada de 2007/08 (13 gols). Não há cartões: a ESPN e o football-data não têm a liga, e a Wikipédia só traz autores nas barragens, que ficaram fora do escopo. A hora é a local de Podgorica, a do ogol passada do horário de Brasília (PE-T1). Falta em 2006/07 e em parte das temporadas de 2007/08 a 2012/13, porque o ogol não a dá; em 2008/09, 36 jogos que o ogol marca com a meia-noite (sem hora) ficam sem hora.
 - Em 2011/12 e 2025/26 a RSSSF só tem a tabela final, então os jogos foram conferidos só com a matriz da Wikipédia. Em 2008/09 as duas tabelas publicadas não concordam entre si nos gols de 7 clubes, e cada uma fecha com uma parte dos jogos; ficaram os placares do ogol, sem uma 4ª fonte jogo a jogo para desempatar. Em 2006/07, 2012/13 e 2024/25 uma das tabelas diverge e a outra fecha com os jogos: a Wikipédia não tem a punição do Zeta, erra gols do Budućnost e do Lovćen e não conta o W.O. de 2025.
 - Ficaram fora do escopo, por decisão do Guilherme em 23/12/2026: as ligas regionais e da república na Iugoslávia (1922 a 2005/06), a fase na Sérvia e Montenegro (que está no srb-1), as barragens com a 2ª divisão e 2026/27.
 

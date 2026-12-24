@@ -4,10 +4,10 @@ Gerado por `python coleta/aze-1/importar.py`. Pacote em `data/coleta/aze-1/pacot
 
 **Edições:** 33: a liga do Azerbaijão independente com campeão, a Top League de 1992 a 2006/07 e a Premier League desde 2007/08. Ficam de fora 2001/02 (abandonado, com os resultados anulados), 2002/03 (não houve), os campeonatos da república soviética do Azerbaijão (1928 a 1991, abaixo da liga soviética), as barragens com a 2ª divisão e 2026/27.
 
-**Total:** 5937 jogos (3742 com data), 15254 gols, 55 clubes. Sem a ESPN e sem o football-data (não têm a liga azerbaijana): sem autores dos gols nem cartões.
+**Total:** 5937 jogos (3742 com data, 2443 com a hora local), 15254 gols, 55 clubes. Sem a ESPN e sem o football-data (não têm a liga azerbaijana): sem autores dos gols nem cartões.
 
 **Fontes:**
-- ogol (zerozero, "premyer-liqasi"): base dos jogos desde 2003/04, com data, hora e rodada; calendários em `data/cache/ogol-aze-1/` (as edições de antes vêm vazias);
+- ogol (zerozero, "premyer-liqasi"): base dos jogos desde 2003/04, com data, hora (no horário de Brasília; no pacote, a hora local do Azerbaijão) e rodada; calendários em `data/cache/ogol-aze-1/` (as edições de antes vêm vazias);
 - Wikipédia (en): matriz de resultados (base dos jogos de 1992 a 2000/01, sem datas; depois, conferência jogo a jogo), tabelas (ordem oficial, punições, notas), as fichas das semifinais e da final de 1993 e a lista de campeões do artigo da liga (com os artilheiros);
 - RSSSF: a página de cada temporada (tablesa/azerYY.html; a tabela, conferida com a da Wikipédia) e a lista de campeões (azerchamp.html).
 
@@ -337,9 +337,9 @@ Gerado por `python coleta/aze-1/importar.py`. Pacote em `data/coleta/aze-1/pacot
 
 ### 2007/08
 
+- Neftçi Bakı x FK Bakı (2007-10-20): fica FK Bakı 5-1 Neftçi Bakı (mando e placar da matriz da Wikipédia); o ogol dá Neftçi Bakı 5-1 FK Bakı
 - Simurq Zaqatala x Neftçi Bakı (2007-10-28): fica Neftçi Bakı 2-1 Simurq Zaqatala (mando da matriz da Wikipédia); o ogol dá Simurq Zaqatala 1-2 Neftçi Bakı
 - Neftçi Bakı x Simurq Zaqatala (2008-04-19): fica Simurq Zaqatala 0-0 Neftçi Bakı (mando da matriz da Wikipédia); o ogol dá Neftçi Bakı 0-0 Simurq Zaqatala
-- Neftçi Bakı x FK Bakı (2007-10-20): fica FK Bakı 5-1 Neftçi Bakı (mando e placar da matriz da Wikipédia); o ogol dá Neftçi Bakı 5-1 FK Bakı
 - FK Bakı x Viləş Masallı (2007-09-15): fica 2-1 pela matriz da Wikipédia; o ogol dá 1-2, que fecha pior com as tabelas
 - Gənclərbirliyi Sumqayıt x Xəzər Lənkəran (2007-09-23): fica 1-2 pela matriz da Wikipédia; o ogol dá 0-1, que fecha pior com as tabelas
 - Simurq Zaqatala x ABN Bərdə (2008-02-23): fica 3-1 pela matriz da Wikipédia; o ogol dá 3-0, que fecha pior com as tabelas
@@ -349,6 +349,7 @@ Gerado por `python coleta/aze-1/importar.py`. Pacote em `data/coleta/aze-1/pacot
 - placar diferente na matriz da Wikipédia — Qarabağ x Simurq Zaqatala: ogol 2-2; Wikipédia 2-0
 - placar diferente na matriz da Wikipédia — Standard Sumqayıt x Gənclərbirliyi Sumqayıt: ogol 3-2; Wikipédia 3-1
 - Viləş Masallı não está na temporada seguinte, mas não caiu: desistiu de 2008/09 em 08/07/2008, por problemas financeiros e de competição (Wikipédia, 2008/09)
+- 9 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Xəzər Lənkəran x Qarabağ (2007-08-26, 20:00 no ogol); Xəzər Lənkəran x Turan Tovuz (2007-09-16, 20:00 no ogol); Xəzər Lənkəran x Qəbələ (2007-09-30, 20:00 no ogol); Xəzər Lənkəran x Standard Sumqayıt (2007-10-28, 21:00 no ogol); Xəzər Lənkəran x Neftçi Bakı (2007-11-10, 22:00 no ogol); e mais 4
 
 ### 2008/09
 
@@ -436,12 +437,13 @@ Gerado por `python coleta/aze-1/importar.py`. Pacote em `data/coleta/aze-1/pacot
 - Araz-Naxçıvan: o Araz-Naxçıvan desistiu da liga em 03/11/2014 (oficialmente em 17/11/2014), alegando arbitragens tendenciosas; os resultados dele foram anulados e ele saiu da tabela (Wikipédia); o ogol não tem os jogos dele, e ele fica no fim da classificação, sem números
 - Sumqayıt x Qarabağ (2014-08-10): fica 3-0 pela matriz da Wikipédia; o ogol dá 0-3, que fecha pior com as tabelas
 - Simurq Zaqatala não está na temporada seguinte, mas não caiu: recusou-se a disputar 2015/16 por problemas financeiros e foi substituído pelo Rəvan Bakı (Wikipédia, 21/06/2015)
+- 1 jogo com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Şüvəlan x Neftçi Bakı (2015-02-24, 20:00 no ogol)
 
 ### 2015/16
 
-- Rəvan Bakı x Neftçi Bakı (2016-02-05): fica Neftçi Bakı 1-1 Rəvan Bakı (mando da matriz da Wikipédia); o ogol dá Rəvan Bakı 1-1 Neftçi Bakı
 - Qarabağ x Rəvan Bakı (2015-08-15): fica Rəvan Bakı 1-2 Qarabağ (mando da matriz da Wikipédia); o ogol dá Qarabağ 2-1 Rəvan Bakı
 - Rəvan Bakı x Qarabağ (2015-10-28): fica Qarabağ 1-0 Rəvan Bakı (mando da matriz da Wikipédia); o ogol dá Rəvan Bakı 0-1 Qarabağ
+- Rəvan Bakı x Neftçi Bakı (2016-02-05): fica Neftçi Bakı 1-1 Rəvan Bakı (mando da matriz da Wikipédia); o ogol dá Rəvan Bakı 1-1 Neftçi Bakı
 - Qəbələ x Neftçi Bakı (2016-05-04): fica 2-2 pela matriz da Wikipédia; o ogol dá 1-1, que fecha pior com as tabelas
 - Rəvan Bakı não está na temporada seguinte, mas não caiu: teve a licença para 2016/17 negada, e nenhum clube da 2ª divisão ficou com a vaga (Wikipédia, 13/06/2016)
 
@@ -452,10 +454,10 @@ Gerado por `python coleta/aze-1/importar.py`. Pacote em `data/coleta/aze-1/pacot
 
 ### 2017/18
 
-- Şamaxı x Neftçi Bakı (2018-03-10): fica Neftçi Bakı 3-2 Şamaxı (mando da matriz da Wikipédia); o ogol dá Şamaxı 2-3 Neftçi Bakı
-- Qəbələ x Kəpəz (2017-11-25): fica Kəpəz 1-6 Qəbələ (mando da matriz da Wikipédia); o ogol dá Qəbələ 6-1 Kəpəz
 - Kəpəz x Şamaxı (2017-09-09): fica Şamaxı 3-2 Kəpəz (mando da matriz da Wikipédia); o ogol dá Kəpəz 2-3 Şamaxı
 - Şamaxı x Kəpəz (2018-04-07): fica Kəpəz 1-1 Şamaxı (mando da matriz da Wikipédia); o ogol dá Şamaxı 1-1 Kəpəz
+- Şamaxı x Neftçi Bakı (2018-03-10): fica Neftçi Bakı 3-2 Şamaxı (mando da matriz da Wikipédia); o ogol dá Şamaxı 2-3 Neftçi Bakı
+- Qəbələ x Kəpəz (2017-11-25): fica Kəpəz 1-6 Qəbələ (mando da matriz da Wikipédia); o ogol dá Qəbələ 6-1 Kəpəz
 
 ### 2018/19
 
@@ -514,7 +516,7 @@ Gerado por `python coleta/aze-1/importar.py`. Pacote em `data/coleta/aze-1/pacot
 
 ### 2023/24
 
-- sem ocorrências
+- 14 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Araz-Naxçıvan x Neftçi Bakı (2023-09-14, 19:00 no ogol); Kəpəz x Səbail (2023-09-14, 19:00 no ogol); Turan Tovuz x Qəbələ (2023-09-14, 19:00 no ogol); Neftçi Bakı x Sumqayıt (2023-11-09, 20:00 no ogol); Turan Tovuz x Sabah Bakı (2023-11-09, 20:00 no ogol); e mais 9
 
 ### 2024/25
 

@@ -7,7 +7,7 @@ Gerado por `python coleta/kvx-1/importar.py`. Pacote em `data/coleta/kvx-1/pacot
 **Total:** 4904 jogos (4453 com data, 4904 com rodada), 12519 gols, 39 clubes. Gols com autor: 1159, os das rodadas da RSSSF de 2003/04 a 2006/07 (só nos jogos em que os autores batem com o placar). Sem a ESPN e sem o football-data (não têm a liga): sem cartões.
 
 **Fontes:**
-- ogol (zerozero: "liga-kosovo"): base dos jogos desde 2016/17, com data, hora e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-kvx-1/`;
+- ogol (zerozero: "liga-kosovo"): base dos jogos desde 2016/17, com data, hora (convertida do horário de Brasília para a hora local) e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-kvx-1/`;
 - Wikipédia (en): os artigos de temporada desde 2007/08 ("2007–08 Football Superleague of Kosovo"...): a matriz de resultados (base dos jogos de 2007/08 a 2015/16; depois, conferência jogo a jogo), as tabelas (ordem oficial, punições, notas) e os artilheiros (a ficha do artigo e a tabela "Top goalscorers"); não há artigo antes de 2007/08;
 - RSSSF: a página de cada temporada (tablesk/kosovo97.html, kosovo00.html a kosovo09.html, kosovo2010.html a kosovo2026.html; não há página de 1991/92 a 1995/96), lida por `coleta/kvx-1/rsssf_kvx.py`: as tabelas e os jogos rodada a rodada (de 2001/02 a 2006/07, a base dos jogos, com os autores dos gols de 2003/04 a 2006/07; de 2007/08 a 2015/16, a rodada, a data e o 3º placar dos jogos da matriz; desde 2016/17, os W.O., o jogo que o ogol não tem, o voto na conferência e as datas); a lista de campeões (kosovochamp.html).
 

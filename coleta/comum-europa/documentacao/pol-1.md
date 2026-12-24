@@ -17,7 +17,8 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 - RSSSF (polhist.html): matriz dos torneios (base dos jogos de 1921-1926, 1946 e 1947), tabela e matriz de cada temporada até 2000/01 (conferência), final de 1922 e play-offs de 1962; lista de campeões e de artilheiros;
 - Wikipédia (en): tabela de cada fase (ordem oficial, punições, bônus), matriz de resultados (base dos jogos de 1927 a 1962, conferência depois), fichas das finais de 1923, do desempate de 1925 e do mata-mata de 1946;
-- ogol (zerozero): base dos jogos desde 1962/63, com data, hora e rodada; calendários em `data/cache/ogol-pol-1/`;
+- ogol (zerozero): base dos jogos desde 1962/63, com data, hora (no horário de Brasília, convertida) e rodada; calendários em `data/cache/ogol-pol-1/`;
+- 90minut.pl: data (até 2005/06), hora local e público de cada jogo;
 - football-data: conferência dos placares desde 2012/13.
 
 **Regras da importação:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (Wikipédia; nos torneios, o grupo final ou a final e depois a posição no grupo; em 1962, os play-offs de classificação). Pontos 2-1-0 até 1994/95 e 3-1-0 depois; bônus de 1986/87 a 1989/90 e pontos da fase regular divididos por dois de 2013/14 a 2019/20, em `ajuste_pontos`. Rebaixado = clube que não está na 1ª divisão na temporada seguinte (em 1938, a marca da tabela).
@@ -216,7 +217,7 @@ Registradas em `coleta/pol-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
-- Sem datas de 1921 a 1926, 1946 e 1947 e sem rodadas até 1962 (só as matrizes de resultados da Wikipédia e da RSSSF, fora as fichas das finais e do mata-mata de 1946); de 1927 em diante, data, hora e público do 90minut (até 2005/06 a data dele vale sobre a do ogol: POL1-003, POL1-004). Sem autores dos gols e cartões em toda a liga (sem ESPN; o football-data não traz cartões da Polônia).
+- Sem datas de 1921 a 1926, 1946 e 1947 e sem rodadas até 1962 (só as matrizes de resultados da Wikipédia e da RSSSF, fora as fichas das finais e do mata-mata de 1946); de 1927 em diante, data, hora local e público do 90minut (até 2005/06 a data dele vale sobre a do ogol: POL1-003, POL1-004); sem o 90minut, a hora do ogol entra convertida do horário de Brasília, só desde 2004/05, porque antes ela dá 1 hora a mais (PE-T1). Sem autores dos gols e cartões em toda a liga (sem ESPN; o football-data não traz cartões da Polônia).
 - Artilheiros de 1934, 1950 e 1981/82 pelo bloco da temporada na RSSSF (polhist) e pela Wikipédia polonesa, que concordam (a lista poltops erra por 1 gol; POL1-006); 1932 segue pela RSSSF, sem 3ª fonte.
 - Grupo final de 1926 sem os jogos em nenhuma fonte (RSSSF, Wikipédia em inglês e em polonês): fica a tabela publicada.
 - 9 temporadas antigas em que a matriz não fecha com as tabelas (que concordam entre si): a classificação fica com os números publicados.

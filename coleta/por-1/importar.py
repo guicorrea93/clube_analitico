@@ -5,12 +5,14 @@ par mandante x visitante, que é único na temporada (turno e returno), com:
   RSSSF          tabela final e matriz de resultados de 1934/35 a 2004/05 (porthist*.html: conferência jogo a jogo); tabela
                  final das temporadas seguintes; listas de campeões e de artilheiros;
   engsoccerdata  1994/95-2024/25: conferência de placar;
-  football-data  1994/95-2025/26: conferência de placar; hora (2019/20+), árbitro e estatísticas por time;
-  ESPN           2006/07+: hora, estádio, público, gols e cartões com minuto (clubes casados pelo código da ESPN);
+  football-data  1994/95-2025/26: conferência de placar; hora (2019/20+, no horário do Reino Unido), árbitro e estatísticas
+                 por time;
+  ESPN           2006/07+: hora (UTC), estádio, público, gols e cartões com minuto (clubes casados pelo código da ESPN);
   Wikipédia      tabela final de cada temporada (ordem oficial, punições, marca de rebaixamento).
 
 Regras: o placar é o do ogol; jogo decidido fora de campo entra com o resultado oficial (TRIBUNAL, com o motivo da ficha do
-ogol). Os gols da ESPN só entram quando a soma bate com o placar.
+ogol). Os gols da ESPN só entram quando a soma bate com o placar. Hora local (PE-T1): football-data, ESPN ou ogol (horário
+de Brasília, de 1996/97 em diante), convertidos por coleta/comum-europa/fuso.py; Açores nos jogos em casa do Santa Clara.
 
 Uso: python coleta/por-1/importar.py
 """
@@ -38,10 +40,18 @@ import rsssf_gols  # noqa: E402
 import transfermarkt  # noqa: E402
 from rsssf_por import ler as ler_hist  # noqa: E402
 from wiki_tabela import limpar, tabelas as wiki_tabelas  # noqa: E402
+import fuso  # noqa: E402
 
-LONDRES = ZoneInfo("Europe/London")
-LISBOA = ZoneInfo("Europe/Lisbon")
+SLUG = "por-1"
+LISBOA = fuso.fuso(SLUG)   # hora local portuguesa (Europe/Lisbon)
 ACORES = ZoneInfo("Atlantic/Azores")   # jogos em casa do Santa Clara (Ponta Delgada): hora local dos Açores
+N_HORA: Counter = Counter()   # de onde veio a hora de cada jogo (PE-T1), para o relatório
+# temporadas em que a hora do ogol entra (está no horário de Brasília, conferida): de 1996/97 a 2004/05 com o calendário do
+# transfermarkt (1.180 de 1.259 jogos iguais) e de 2006/07 a 2017/18 com a ESPN (2.901 de 2.950 iguais). Em 2005/06 o
+# transfermarkt dá 1 hora a mais em 114 jogos, como na fra-1 de 2005/06 a 2008/09, em que a ESPN e o ogol concordam contra
+# ele. Antes de 1996/97 o transfermarkt quase não tem hora, e a que tem (1935/36 a 1953/54, 49 jogos) dá 2 a 5 horas a menos
+# que o ogol convertido: ali o ogol traz a hora local, não a de Brasília. Nessas temporadas o jogo fica sem hora
+OGOL_HORA = range(1996, 2100)
 PACOTE = DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / "por-1.md"
 FD = range(1994, 2026)
@@ -213,6 +223,75 @@ def data_fd(s: str) -> str:
     d, m, y = s.split("/")
     y = int(y) + (2000 if len(y) == 2 and int(y) < 50 else 1900 if len(y) == 2 else 0)
     return f"{y:04d}-{int(m):02d}-{int(d):02d}"
+
+
+def _local(data: str, hora: str, fonte: str, acores: bool) -> datetime:
+    """A hora da fonte no fuso do jogo: o de Lisboa (o mesmo de fuso.hora_local) ou, nos jogos em casa do Santa Clara, o dos
+    Açores."""
+    d = datetime.fromisoformat(f"{data[:10]}T{hora[:5]}").replace(tzinfo=ZoneInfo(fuso.FUSO_FONTE[fonte]))
+    return d.astimezone(ACORES if acores else LISBOA)
+
+
+def _hora_espn(j: dict, e: dict | None, acores: bool) -> str | None:
+    """Hora da ESPN (UTC) no fuso do jogo, quando cai no dia do jogo."""
+    if e:
+        local = e["utc"].astimezone(ACORES if acores else LISBOA)
+        if local.date().isoformat() == j["data"]:
+            return local.strftime("%H:%M")
+    return None
+
+
+def _hora_ogol(a: int, j: dict, o: dict | None, acores: bool) -> tuple[str | None, str | None]:
+    """Hora do ogol (horário de Brasília) no fuso do jogo, quando o ogol dá o mesmo dia, nas temporadas de OGOL_HORA. O
+    "00:00" do ogol é hora desconhecida: cru (03:00-05:00 em Lisboa) ou já convertido para Brasília (meia-noite ou depois
+    em Lisboa, no dia seguinte; ou 23:00 na noite em que acaba o horário de verão europeu, quando a conversão não passa da
+    meia-noite); nos dois casos fica sem hora."""
+    if not (o and o.get("hora") and o["hora"][:5] != "00:00" and j["data"] and o["data"] == j["data"]):
+        return None, None
+    if (fuso.mudou_dia(o["data"], o["hora"], "ogol", SLUG)
+            or fuso.hora_local(o["data"], o["hora"], "ogol", SLUG) >= "23:00"):
+        return None, "ogol, 00:00"
+    if a not in OGOL_HORA:
+        return None, "ogol, fora de Brasília"
+    return _local(o["data"], o["hora"], "ogol", acores).strftime("%H:%M"), "ogol"
+
+
+def hora_jogo(a: int, j: dict, o: dict | None, e: dict | None, x: dict | None) -> tuple[str | None, str | None]:
+    """Hora local (Lisboa) do jogo e a fonte dela (PE-T1, com coleta/comum-europa/fuso.py): a do football-data (que vem no
+    horário do Reino Unido), menos quando a ESPN e o ogol concordam contra ela (duas fontes contra uma); senão a da ESPN
+    (UTC), quando cai no dia do jogo; senão a do ogol (horário de Brasília; ver _hora_ogol). Nos jogos em casa do Santa Clara,
+    a hora dos Açores."""
+    acores = j["m"] == "Santa Clara"
+    h_es = _hora_espn(j, e, acores)
+    if x and x.get("Time"):
+        d = data_fd(x["Date"])
+        h = _local(d, x["Time"], "football-data", acores)
+        if not acores and h.strftime("%H:%M") != fuso.hora_local(d, x["Time"], "football-data", SLUG):
+            raise SystemExit(f"conversão diferente da do fuso.py: {j['m']} x {j['v']} {d} {x['Time']}")
+        h_fd = h.strftime("%H:%M")
+        if h_es and h_es != h_fd and h_es == _hora_ogol(a, j, o, acores)[0]:
+            return h_es, "ESPN, contra o football-data"
+        return h_fd, "football-data, outro dia" if h.date().isoformat() != d else "football-data"
+    if h_es:
+        return h_es, "ESPN"
+    return _hora_ogol(a, j, o, acores)
+
+
+def ocorr_hora(n: Counter, ocorr_a: list) -> None:
+    """Ocorrências da temporada sobre a hora (PE-T1)."""
+    if n["ogol, 00:00"]:
+        ocorr_a.append(f"{n['ogol, 00:00']} jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na "
+                       "noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de "
+                       "Brasília): ficam sem hora")
+    if n["ogol, fora de Brasília"]:
+        ocorr_a.append(f"{n['ogol, fora de Brasília']} jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi "
+                       "conferida de 1996/97 em diante; ver as regras): ficam sem hora")
+    if n["ESPN, contra o football-data"]:
+        ocorr_a.append(f"{n['ESPN, contra o football-data']} jogos com a hora do football-data diferente da ESPN e do ogol, que "
+                       "concordam entre si: fica a da ESPN")
+    if n["football-data, outro dia"]:
+        ocorr_a.append(f"{n['football-data, outro dia']} jogos com a hora do football-data que passa da meia-noite em Lisboa: "
+                       "a data fica a do jogo")
 
 
 def minuto(s: str | None) -> tuple[int | None, int | None]:
@@ -780,18 +859,12 @@ def main() -> None:
         rs_gols = gols_rsssf(a, jogos) if 1999 <= a <= 2005 else {}
         jogos.sort(key=lambda j: (j["data"] or "9999", j["rodada"] or 0, j["m"]))
         gols_ano = autor_ano = 0
+        n_hora = Counter()
         for i, j in enumerate(jogos, 1):
             pid = f"{a}-{i:04d}"
             o, e, x = j.get("ogol"), j.get("espn"), j.get("fd")
-            fuso = ACORES if j["m"] == "Santa Clara" else LISBOA
-            hora = None
-            if x and x.get("Time"):   # o football-data dá a hora do Reino Unido
-                d = datetime.fromisoformat(f"{data_fd(x['Date'])}T{x['Time']}").replace(tzinfo=LONDRES).astimezone(fuso)
-                hora = d.strftime("%H:%M")
-            elif e:
-                local = e["utc"].astimezone(fuso)
-                if local.date().isoformat() == j["data"]:
-                    hora = local.strftime("%H:%M")
+            hora, fonte_hora = hora_jogo(a, j, o, e, x)
+            n_hora[fonte_hora] += 1
             ids = [f"ogol:{o['id']}"] if o else []
             if e:
                 ids.append(f"espn:{e['id']}")
@@ -870,6 +943,8 @@ def main() -> None:
                     tab["estatisticas"].append({"partida_id": pid, "clube": clubes.exibicao(c), "chutes": num(f"{s}S"),
                                                 "chutes_alvo": num(f"{s}ST"), "faltas": num(f"{s}F"), "escanteios": num(f"{s}C"),
                                                 "amarelos": num(f"{s}Y"), "vermelhos": num(f"{s}R"), "fonte": "football-data.co.uk"})
+        ocorr_hora(n_hora, ocorr[a])
+        N_HORA.update(n_hora)
 
         # ---- classificação rodada a rodada
         sem_rodada = [j for j in jogos if not j["rodada"]]
@@ -1019,19 +1094,28 @@ def relatorio(linhas, ocorr, tab, mapa_espn, criterios) -> None:
         f"**Edições:** {len(linhas)}, de 1934/35 a 2025/26: Campeonato da Liga (1934/35 a 1937/38, experimental; os títulos "
         "contam hoje entre os da 1ª divisão), Primeira Divisão (1938/39 a 1998/99) e Primeira Liga.", "",
         f"**Total:** {jogos} jogos, {gols} gols, {len(tab['gols'])} gols com autor (ESPN), {len(tab['cartoes'])} cartões, "
-        f"{len(tab['clubes'])} clubes.", "",
+        f"{len(tab['clubes'])} clubes. {sum(1 for x in tab['partidas'] if x['hora'])} jogos com hora local: "
+        f"{N_HORA['football-data']} pelo football-data, {N_HORA['ESPN'] + N_HORA['ESPN, contra o football-data']} pela ESPN e {N_HORA['ogol']} pelo ogol.", "",
         "**Fontes:**",
-        "- ogol (zerozero): base dos jogos de todas as temporadas, com a rodada oficial; ficha dos jogos decididos fora de campo; "
+        "- ogol (zerozero): base dos jogos de todas as temporadas, com a rodada oficial; hora (no horário de Brasília) dos jogos "
+        "sem football-data e sem ESPN, de 1996/97 em diante; ficha dos jogos decididos fora de campo; "
         "calendários guardados em `data/cache/ogol-por-1/` para os escudos;",
         "- RSSSF: tabela final e matriz de resultados de 1934/35 a 2004/05 (conferência jogo a jogo), tabela final das temporadas "
         "seguintes, lista de campeões e de artilheiros (com o clube);",
         "- engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): conferência de placar de 1994/95 a 2024/25;",
-        "- football-data.co.uk: de 1994/95 em diante confere o placar; hora (2019/20+), árbitro e estatísticas por time;",
-        "- ESPN (liga `por.1`): hora, estádio, público, gols e cartões com minuto e jogador, nas temporadas que ela cobre;",
+        "- football-data.co.uk: de 1994/95 em diante confere o placar; hora (2019/20+, no horário do Reino Unido), árbitro e "
+        "estatísticas por time;",
+        "- ESPN (liga `por.1`): hora (UTC), estádio, público, gols e cartões com minuto e jogador, nas temporadas que ela cobre;",
         "- Wikipédia (en): tabela final de cada temporada (ordem oficial, punições e marca de rebaixamento).", "",
         "**Regras:** o placar é o do ogol; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols "
         "pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando "
-        "a soma bate com o placar. Hora local (Lisboa; Açores nos jogos em casa do Santa Clara). Rebaixado = clube que não está na "
+        "a soma bate com o placar. Hora local (decisão PE-T1; Lisboa, e Açores nos jogos em casa do Santa Clara): a do "
+        "football-data, que vem no horário do Reino Unido; senão a da ESPN, em UTC, quando cai no dia do jogo; senão a do ogol, "
+        "que vem no horário de Brasília, quando o ogol dá o mesmo dia; todas convertidas com `coleta/comum-europa/fuso.py`. O "
+        "00:00 do ogol é hora desconhecida e fica sem hora (cru, ou já convertido para Brasília, quando passa da meia-noite em "
+        "Lisboa). A hora do ogol só entra de 1996/97 em diante, onde foi conferida (com o transfermarkt e com a ESPN); antes, o "
+        "transfermarkt quase não tem hora, e a que tem (1935/36 a 1953/54) mostra que o ogol traz a hora local, não a de "
+        "Brasília. Rebaixado = clube que não está na "
         "1ª divisão na temporada seguinte (até 1944/45 não havia rebaixamento: os participantes saíam dos campeonatos "
         "regionais). 2 pontos por vitória até 1994/95, 3 a partir de 1995/96. Placar diferente em outra fonte numa temporada "
         "em que as tabelas publicadas fecham com o ogol é erro da outra fonte e fica só anotado; quando a outra fonte e as "

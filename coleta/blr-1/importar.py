@@ -29,6 +29,7 @@ from zoneinfo import ZoneInfo
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-europa"))
 sys.path.insert(0, str(AQUI))
+from fuso import hora_local, mudou_dia  # noqa: E402  (PE-T1: hora local)
 sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia, no fim da busca
 import clubes_blr as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
@@ -551,11 +552,41 @@ def ler_wiki(t: str) -> dict:
     return {"tbs": tbs, "blocos": blocos, "texto": txt, "ident": ident, "caminho": caminho, "t": t}
 
 
+def hora_ogol(t: str, lista: list) -> list:
+    """A hora do ogol, que vem no horário de Brasília, na hora local (PE-T1, 24/12/2026; fuso.hora_local). A que
+    cai depois da meia-noite, no dia seguinte, fica sem hora (como no rus-1): é a que o ogol dá ao jogo sem horário (da
+    meia-noite às 4 da manhã na hora local; nenhum jogo começa nessa hora). A data não muda; em parte desses jogos, a
+    certa é a do dia seguinte (alb-1 2023/24, pelo transfermarkt), e o relatório avisa."""
+    res, n, cedo = [], 0, 0
+    for o in lista:
+        if isinstance(o, dict) and o.get("hora"):
+            # (só os jogos com placar entram na conta do aviso; os sem placar não vão para o pacote)
+            jogado = o.get("gols_mandante") is not None and o.get("resultado") not in ("ADI", "ANU", "DA")
+            if mudou_dia(o.get("data"), o["hora"], "ogol", "blr-1"):
+                n += jogado
+                o = dict(o, hora=None)
+            else:
+                h = hora_local(o.get("data"), o["hora"], "ogol", "blr-1")
+                if h and h < "08:00":   # (antes das 8 da manhã: erro do ogol, como nos 5 de 2015/16 do gib-1)
+                    cedo += jogado
+                    h = None
+                o = dict(o, hora=h)
+        res.append(o)
+    if n:
+        OGOL_AVISOS[t].append(f"{n} jogo{'s' if n > 1 else ''} do ogol com a hora (de Brasília) depois da meia-noite na "
+                              f"hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): fica{'m' if n > 1 else ''} "
+                              "sem hora, com a data do ogol, que pode estar um dia antes")
+    if cedo:
+        OGOL_AVISOS[t].append(f"{cedo} jogo{'s' if cedo > 1 else ''} do ogol com a hora antes das 8 da manhã na hora local "
+                              f"(um erro do ogol): fica{'m' if cedo > 1 else ''} sem hora")
+    return res
+
+
 def carregar_ogol(t: str) -> list[dict]:
     res = []
     fora_an = {c for c, _ in FORA_ANULADOS.get(t, [])}
     n_fora = Counter()
-    for o in json.loads((DADOS / "ogol" / f"blr1_{t.replace('/', '-')}.json").read_text(encoding="utf-8")):
+    for o in hora_ogol(t, json.loads((DADOS / "ogol" / f"blr1_{t.replace('/', '-')}.json").read_text(encoding="utf-8"))):
         # (os jogos do clube com os resultados anulados ficam fora, como na tabela oficial: FORA_ANULADOS)
         c_fora = fora_an & {clubes.ogol(o["mandante_id"], t), clubes.ogol(o["visitante_id"], t)}
         if c_fora:
@@ -2213,7 +2244,7 @@ def main() -> None:
             d_ogol_ = dist_total_()
             # ---- mando trocado pelo ogol (HUN1-007): o jogo do ogol que não está na matriz da Wikipédia e cujo par invertido
             # está, com os mesmos gols de cada clube (ou o mesmo placar escrito), fica com o mando da matriz
-            for par in {frozenset((j["m"], j["v"])) for j in jogos if j["fonte"] == "ogol"}:
+            for par in dict.fromkeys(frozenset((j["m"], j["v"])) for j in jogos if j["fonte"] == "ogol"):
                 js_par = [j for j in jogos if j["fonte"] == "ogol" and j["fase"] in ("Liga", "Fase regular") and not j["especial"]
                           and frozenset((j["m"], j["v"])) == par and j["gm"] is not None and not j.get("mando_certo")]
                 if len(par) != 2 or not js_par:
@@ -3213,8 +3244,9 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         f"rodadas da RSSSF e, nos dois desempates, pelas fichas da Wikipédia), {len(tab['clubes'])} clubes. Sem a ESPN e sem o "
         "football-data (não têm a liga bielorrussa): sem cartões.", "",
         "**Fontes:**",
-        "- ogol (zerozero, \"liga-bielorrussa\"): base dos jogos desde 1999, com data, hora (a do ogol, sem converter) e rodada; "
-        "as edições de 1992 a 1998 vêm vazias (e há uma \"1995\" só para 1994/95 e o outono de 1995). Calendários em "
+        "- ogol (zerozero, \"liga-bielorrussa\"): base dos jogos desde 1999, com data, hora (a do ogol, que vem no "
+        "horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada; as edições "
+        "de 1992 a 1998 vêm vazias (e há uma \"1995\" só para 1994/95 e o outono de 1995). Calendários em "
         "`data/cache/ogol-blr-1/`;",
         "- Wikipédia (en): a matriz de resultados (base dos jogos de 1992 a 1998; nas outras, conferência jogo a jogo; em 2025 "
         "o placar vem com o sinal de menos, \"0−1\") e as tabelas (ordem oficial, punições, notas); os desempates de 2002 e "

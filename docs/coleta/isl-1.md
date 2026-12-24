@@ -7,7 +7,7 @@ Gerado por `python coleta/isl-1/importar.py`. Pacote em `data/coleta/isl-1/pacot
 **Total:** 6538 jogos (6247 com data, 6012 com rodada), 20527 gols (10215 com autor), 32 clubes. Sem a ESPN e sem o football-data (não têm a liga islandesa): sem cartões.
 
 **Fontes:**
-- ogol (zerozero: "liga-islandesa"): base dos jogos em 1955, 1956 e desde 1970, com data, hora e rodada (as outras edições vêm vazias); calendários em `data/cache/ogol-isl-1/`;
+- ogol (zerozero: "liga-islandesa"): base dos jogos em 1955, 1956 e desde 1970, com data, hora (convertida do horário de Brasília para a hora local) e rodada (as outras edições vêm vazias); calendários em `data/cache/ogol-isl-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1912 a 1954 e de 1957 a 1969; depois, conferência jogo a jogo), as tabelas (ordem oficial, punições, notas), as fichas dos desempates e da final de 1953 e os {{OneLegResult}} de 1929;
 - RSSSF: a ijshist.html (as tabelas de 1912 a 1998, os desempates e os jogos de 1929), a página de cada temporada desde 1955 (tablesi/ijs55.html a ijs2026.html: as tabelas desde 1999, os jogos rodada a rodada com a data e os autores dos gols, de 1982 a 2010 e desde 2019; nos anos sem o ogol, a rodada, a data e o 3º placar dos jogos da matriz; nos do ogol, voto na conferência), a lista de campeões (ijschamp.html) e a de artilheiros (ijstops.html).
 
@@ -461,6 +461,7 @@ Gerado por `python coleta/isl-1/importar.py`. Pacote em `data/coleta/isl-1/pacot
 
 ### 1970
 
+- 55 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: KR x ÍB Akureyri (1970-05-23, 20:00 no ogol); Víkingur Reykjavík x ÍA (1970-05-24, 20:00 no ogol); ÍBV x Valur (1970-05-24, 20:00 no ogol); Keflavík x Fram (1970-05-25, 20:00 no ogol); KR x Víkingur Reykjavík (1970-05-29, 20:00 no ogol); e mais 50
 - 1 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga): Fram 3-2 Keflavík (1970-09-04)
 
 ### 1971
@@ -617,6 +618,7 @@ Gerado por `python coleta/isl-1/importar.py`. Pacote em `data/coleta/isl-1/pacot
 
 ### 1993
 
+- 9 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Þór Akureyri x ÍA (1993-06-07, 19:00 no ogol); Þór Akureyri x Fylkir (1993-06-20, 19:00 no ogol); Þór Akureyri x Keflavík (1993-07-01, 19:00 no ogol); Þór Akureyri x FH (1993-07-22, 19:00 no ogol); Þór Akureyri x KR (1993-07-29, 19:00 no ogol); e mais 4
 - placar diferente na matriz da Wikipédia — Valur x Fylkir: ogol 4-2; Wikipédia 4-3
 
 ### 1994
@@ -659,6 +661,7 @@ Gerado por `python coleta/isl-1/importar.py`. Pacote em `data/coleta/isl-1/pacot
 
 ### 2002
 
+- 32 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: KR x ÍA (2002-05-24, 20:00 no ogol); Fram x ÍBV (2002-05-28, 20:00 no ogol); KA x Þór Akureyri (2002-05-30, 20:00 no ogol); Grindavík x ÍBV (2002-06-01, 20:00 no ogol); ÍA x FH (2002-06-01, 20:00 no ogol); e mais 27
 - 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: ÍBV x Þór Akureyri, ogol 2002-08-25, RSSSF 2002-08-24)
 
 ### 2003
@@ -671,6 +674,7 @@ Gerado por `python coleta/isl-1/importar.py`. Pacote em `data/coleta/isl-1/pacot
 
 ### 2005
 
+- 24 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Valur x Grindavík (2005-05-16, 20:00 no ogol); ÍA x Þróttur Reykjavík (2005-05-16, 20:00 no ogol); Fram x ÍBV (2005-05-16, 20:00 no ogol); Keflavík x FH (2005-05-16, 20:00 no ogol); Fylkir x KR (2005-05-17, 20:00 no ogol); e mais 19
 - FH x Þróttur Reykjavík (2005-06-11): fica 3-1 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 5-2, que fecha pior com as tabelas
 - 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Valur x Fylkir, ogol 2005-07-26, RSSSF 2005-07-27)
 
@@ -705,7 +709,7 @@ Gerado por `python coleta/isl-1/importar.py`. Pacote em `data/coleta/isl-1/pacot
 
 ### 2011
 
-- sem ocorrências
+- 1 jogo do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Þór Akureyri x Fylkir (2011-09-15, 20:00 no ogol)
 
 ### 2012
 
@@ -713,10 +717,12 @@ Gerado por `python coleta/isl-1/importar.py`. Pacote em `data/coleta/isl-1/pacot
 
 ### 2013
 
+- 1 jogo do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: ÍBV x Fylkir (2013-06-02, 20:00 no ogol)
 - 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: ÍA x KR, ogol 2013-09-26, RSSSF 2013-09-25)
 
 ### 2014
 
+- 2 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Víkingur Reykjavík x Stjarnan (2014-09-19, 20:00 no ogol); FH x KR (2014-09-19, 20:00 no ogol)
 - 3 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Fylkir x Fram, ogol 2014-07-14, RSSSF 2014-07-13)
 
 ### 2015

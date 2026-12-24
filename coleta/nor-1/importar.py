@@ -37,6 +37,7 @@ sys.path.insert(0, str(AQUI))
 sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia, no fim da busca
 sys.path.append(str(AQUI.parent / "cze-1"))   # leitor das páginas de temporada da RSSSF (mesmo formato)
 import clubes_nor as clubes  # noqa: E402
+import fuso  # noqa: E402
 import notas_wiki  # noqa: E402
 import rebaixados as rebaixados_m  # noqa: E402
 import rsssf_cze as rsssf  # noqa: E402
@@ -50,9 +51,21 @@ from wiki_tabela import tabelas as wiki_tabelas  # noqa: E402
 PACOTE = DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / "nor-1.md"
 OSLO = ZoneInfo("Europe/Oslo")
-LONDRES = ZoneInfo("Europe/London")
 DOIS, TRES = (2, 1, 0), (3, 1, 0)
 PENALTIS = {"1987"}   # empate decidido nos pênaltis: 2 pontos ao vencedor, 1 ao perdedor
+N_HORA: Counter = Counter()   # de onde veio a hora local (PE-T1), para o relatório
+# temporadas em que a hora do ogol, convertida, dá 1 hora a mais que a do transfermarkt (calendário da temporada,
+# horário da Europa Central) em quase todos os jogos: fica sem hora (conferência de 24/12/2026, PE-T1). Nas outras
+# temporadas conferidas, o ogol bate: 1998 (21 de 21), 2004 (16 de 17), 2005 (141 de 154), 2006 (182 de 182), 2011
+# (232 de 239) com o transfermarkt; desde 2008, 97% com a ESPN
+HORA_OGOL_ERRADA = {"2000": "9 de 9", "2002": "8 de 8", "2003": "180 de 182", "2007": "148 de 182"}
+
+
+def aviso_hora_fora(fora: list[str], cidade: str) -> str:
+    """Ocorrência da temporada (PE-T1): os jogos em que a hora do ogol, convertida, cai em outro dia; ficam sem hora."""
+    return (f"{len(fora)} {'jogo fica' if len(fora) == 1 else 'jogos ficam'} sem hora: a do ogol (horário de Brasília), "
+            f"convertida para a de {cidade}, cai no dia seguinte (hora desconhecida no ogol) — " + "; ".join(fora[:8])
+            + (f"; e mais {len(fora) - 8}" if len(fora) > 8 else ""))
 
 FASES_KO = {"Preliminary round": "Preliminar", "Quarter-finals": "Quartas de final", "Semi-finals": "Semifinal",
             "Final": "Final"}
@@ -933,19 +946,35 @@ def main() -> None:
             jogos.sort(key=lambda j: (ORDEM_FASES.get(j["fase"], 50), j["grupo"] or "", j["m"], j["v"]))
         gols_ano = autor_ano = 0
         rot_id = t.replace("/", "-")
+        fora = []
         for i, j in enumerate(jogos, 1):
             pid = f"{rot_id}-{i:04d}"
             e, x = j.get("espn"), j.get("fd")
             if j["fonte"] != "ogol":
                 for lado in ("m", "v"):
                     nomes[j[lado]][f"wikipedia:{j['n' + lado]}"].add(t)
-            hora = j["hora"]
-            if not hora and x and x.get("hora"):
-                hora = datetime.fromisoformat(f"{x['data']}T{x['hora']}").replace(tzinfo=LONDRES).astimezone(OSLO).strftime("%H:%M")
-            elif not hora and e:
+            # hora local de Oslo (PE-T1): a da ESPN (UTC) quando cai no mesmo dia; senão, a do football-data (Londres);
+            # senão, a do ogol, que vem no horário de Brasília (sem o 00:00, hora desconhecida, e sem a hora que, convertida,
+            # cai em outro dia)
+            hora = None
+            if e:
                 local = e["utc"].astimezone(OSLO)
                 if local.date().isoformat() == j["data"]:
                     hora = local.strftime("%H:%M")
+                    N_HORA["ESPN"] += 1
+            if not hora and x and x.get("hora"):
+                hora = fuso.hora_local(x["data"], x["hora"], "football-data", "nor-1")
+                N_HORA["football-data"] += 1
+            if not hora and j["hora"] and j["hora"] != "00:00" and j.get("ogol"):
+                d_og = j["ogol"]["data"]
+                if t in HORA_OGOL_ERRADA:
+                    N_HORA["ogol errado"] += 1
+                elif fuso.mudou_dia(d_og, j["hora"], "ogol", "nor-1"):
+                    N_HORA["outro dia"] += 1
+                    fora.append(f"{j['m']} x {j['v']} ({d_og}, {j['hora']} de Brasília)")
+                else:
+                    hora = fuso.hora_local(d_og, j["hora"], "ogol", "nor-1")
+                    N_HORA["ogol"] += 1
             fontes = [j["fonte"]] + (["football-data"] if x else []) + (["ESPN"] if e else [])
             ids = ([j["fonte_id"]] if j["fonte_id"] else []) + ([f"espn:{e['id']}"] if e else [])
             obs = j["obs"]
@@ -991,6 +1020,11 @@ def main() -> None:
                                             "acrescimo": ac, "tipo": tipo, "fonte": "RSSSF"})
                 autor_ano += j["gm"] + j["gv"]
 
+        if fora:
+            ocorr[t].append(aviso_hora_fora(fora, "Oslo"))
+        if t in HORA_OGOL_ERRADA:
+            ocorr[t].append(f"jogos sem hora: a do ogol, convertida para a de Oslo, dá 1 hora a mais que a do transfermarkt "
+                            f"em {HORA_OGOL_ERRADA[t]} jogos conferidos (PE-T1)")
         # ---- classificação rodada a rodada (era do ogol)
         if era_ogol and jogos and all(j["rodada"] for j in jogos):
             e0 = etapas[0]
@@ -1072,15 +1106,22 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "Hovedserien, 1. divisjon, Tippeligaen e Eliteserien).", "",
         f"**Total:** {jogos} jogos, {gols} gols, {len(tab['gols'])} gols com autor, {len(tab['cartoes'])} cartões, "
         f"{len(tab['clubes'])} clubes.", "",
+        f"**Hora:** a hora local de Oslo (PE-T1), em {N_HORA['ESPN'] + N_HORA['football-data'] + N_HORA['ogol']} jogos: "
+        f"{N_HORA['ESPN']} pela ESPN (em UTC, convertida), {N_HORA['football-data']} pelo football-data (horário de "
+        f"Londres, convertido) e {N_HORA['ogol']} pelo ogol (horário de Brasília, convertido). Fica sem hora a do ogol que, "
+        f"convertida, cai em outro dia ({N_HORA['outro dia']} jogos) e a das temporadas em que ela dá 1 hora a mais que a "
+        f"do transfermarkt em quase todos os jogos ({', '.join(HORA_OGOL_ERRADA)}: {N_HORA['ogol errado']} jogos); os "
+        "dois casos estão nas ocorrências da temporada.", "",
         "**Fontes:**",
         "- Wikipédia (en): tabela de cada fase (ordem oficial, punições), matriz de resultados (base dos jogos de 1948/49 a "
         "1960/61, conferência depois), mata-mata da Norgesserien e finais da Hovedserien;",
         "- Wikipédia (no): a matriz do único grupo da Norgesserien que tem os jogos (Distrito V, grupo B);",
-        "- ogol (zerozero): base dos jogos desde 1961/62, com data, hora e rodada; calendários em `data/cache/ogol-nor-1/`;",
+        "- ogol (zerozero): base dos jogos desde 1961/62, com data, hora (no horário de Brasília, convertida) e rodada; "
+        "calendários em `data/cache/ogol-nor-1/`;",
         "- RSSSF: página de cada temporada desde 1998 (tabela, placares e autores dos gols de 1999 a 2005), lista de "
         "campeões e de artilheiros;",
         "- football-data: placar e hora desde 2012;",
-        f"- ESPN (liga `nor.1`): estádio, público, gols e cartões nas temporadas que ela cobre ({len(mapa_espn)} clubes casados "
+        f"- ESPN (liga `nor.1`): hora, estádio, público, gols e cartões nas temporadas que ela cobre ({len(mapa_espn)} clubes casados "
         "por votação, pela data e pelo placar).", "",
         "**Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a "
         "oficial (Wikipédia; na Norgesserien, o mata-mata e depois a posição no grupo; na Hovedserien, a final e depois a "

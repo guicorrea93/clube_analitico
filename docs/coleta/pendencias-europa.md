@@ -70,8 +70,8 @@ RSSSF concordam, e o Valletta x Hibernians de 2009/10, em que a nota da própria
 fin-1 (32 nomes curtos na exibição); PE-T5 no mkd-1 (a observação do Vardar de 2010/11); PE-09 no bih-1 (os 7 de 1994/95
 não caíram); PE-24 no irl-1 (31 jogos anulados como n/p: 17 do Dublin City em 2006, 14 do Monaghan em 2012); PE-29 no
 ltu-1 (o Sakalas Šiauliai com chave própria; o Kareda de 2000 não caiu, D-18); PE-31 no lux-1 (21 jogos de 1909/10);
-PE-44 no smr-1 (o vencedor do play-off do 2º lugar na observação de 2022/23 a 2025/26). Falta a PE-T1 (hora local), que
-mexe em todas as ligas, e a PE-23 (etapa 4).
+PE-44 no smr-1 (o vencedor do play-off do 2º lugar na observação de 2022/23 a 2025/26). A PE-T1 (hora local) foi
+aplicada depois (seção 3a); falta a PE-23 (etapa 4).
 
 51 itens (os que já estão nas regras da seção 2 ficaram só lá); a etapa 3 os junta com a recomendação em cada um.
 
@@ -256,6 +256,46 @@ mexe em todas as ligas, e a PE-23 (etapa 4).
    entre 'HAŠK' (a sociedade) e 'NK HAŠK' (o clube); o 'HAŠK Mladost' de 1933 também entra nele. **Recomendação:**
    manter como está.
 
+## 3a. PE-T1, a hora local (aplicada em 24/12/2026)
+
+Oito agentes, um por grupo de ligas, converteram a hora nas 58 ligas com o módulo novo `coleta/comum-europa/fuso.py`:
+198228 horas mudaram, em 48 ligas. Ficaram iguais bel-1, eng-1, gdr-1, ger-1, gre-1, ita-1, rus-1, tch-1, tur-1, yug-1:
+as que já convertiam a ESPN e o football-data e não usavam a hora do ogol, e as que não têm hora. Cada liga foi
+conferida com outra fonte de hora local (ESPN convertida de UTC, football-data, transfermarkt ou as fichas da
+Wikipédia), o importador rodou duas vezes com o mesmo resultado e o teste de carga passou. O número de jogos, gols,
+clubes e linhas de classificação não mudou (só o swe-1 perdeu o jogo da PE-52).
+Junto foram: as mudanças comuns da seção 4b (o `_consertar` do `nomes_jogadores.py` e o `calendario()` do
+`transfermarkt.py`), as decisões PE-52 a PE-54, a grafia "Son Heung-min" no eng-1 e o conserto da ordem do relatório que
+dependia de um conjunto (o laço da troca de mando) em 28 importadores. As regras que a conversão ensinou (hora
+desconhecida do ogol, temporadas antigas na hora local, erros de 1 hora, fusos dentro do país) estão na docstring do
+`fuso.py`.
+**Decisões novas da hora local** (para o Guilherme):
+
+- **PE-55, encher a hora onde ela falta:** o ogol tem uma hora com cara de jogo em jogos que hoje estão sem hora (cerca
+   de 4.600 no eng-1, 6.240 no ger-1, 2.909 no bel-1, 1.571 no tur-1 e 610 no gre-1, quase todos antes da ESPN). Os
+   agentes não as puseram, porque onde dá para conferir o ogol erra 1 hora em parte das temporadas (gre-1 2008/09: 28%
+   iguais à ESPN). **Recomendação:** pôr só nas temporadas em que o ogol bate com outra fonte em 95% ou mais dos jogos
+   conferidos (etapa 4).
+- **PE-56, fuso dentro do país:** o esp-1 guarda a hora das Canárias nos jogos do Las Palmas e do Tenerife, o por-1 a
+   dos Açores nos do Santa Clara e o urs-1 a de cada cidade, em vez de um fuso só por liga. **Recomendação:** manter (é
+   a hora local de verdade do jogo); a docstring do `fuso.py` já diz.
+- **PE-57, ordem das fontes de hora:** cada liga tem a sua (rus-1: ESPN, depois ogol; isr-1: ogol, depois ESPN; fra-1,
+   por-1, ned-1 e sco-1: football-data, a não ser que a ESPN e o ogol concordem contra ele). **Recomendação:** uma ordem
+   só, como na PE-T2: duas fontes que concordam valem contra uma; sem isso, ESPN, depois football-data, depois ogol.
+   Aplicar quando a liga for refeita por outro motivo.
+
+**Achados da hora local para a revisão:**
+
+- **Data dos jogos com a hora desconhecida:** em parte deles, a data do ogol está 1 dia antes (alb-1 2023/24, pelo
+   transfermarkt; ltu-1 2005, 1ª rodada). São cerca de 3 mil jogos no 3º lote; conferir a data.
+- **Horas isoladas a conferir:** fra-1 Olympique de Marseille x Metz (17/02/2002, 09:00 só pela ESPN); bul-1 três jogos
+   de 30/09/2012 às 23:00 (o transfermarkt dá 17:00); mkd-1 quatro jogos de 15/03/2026 às 10:00; and-1 três jogos de
+   2023/24 às 10:00 e 10:30; geo-1 2024 (14 jogos diferentes do transfermarkt); mda-1 julho de 2017 (14 jogos com 1 hora
+   de diferença); aut-1 151 jogos de 1924 a 1964/65 às 09:00-09:30 (ou 13:00 se o ogol estiver em Brasília); sui-1
+   1969/70 (temporada mista).
+- **esp-1:** o Osasuna x Athletic Bilbao de 29/08/2004 está com o estádio "Estadio de la Cerámica, Villarreal", dado
+   pela ESPN (o Osasuna joga no El Sadar).
+
 ## 4. Achados da revisão abertos para a coleta Europa
 
 Eram 48 abertos em 24/12/2026. **Etapa 2 (24/12/2026, 4 agentes):** 41 corrigidos, 2 não são erro, 2 precisam de decisão
@@ -317,7 +357,7 @@ e 3 ficaram para depois (seção 5). O texto completo de cada um está no recado
 - **RC5-132** (baixa, tur-1; ger-1; por-1, tur-1 1932-1949; ger-1 1971/72, 1975/76 e outras; por-1 2000/01): D texto da
    fonte no lugar do nome do jogador — **corrigido**.
 
-**Decisões novas da etapa 2** (para o Guilherme):
+**Decisões novas da etapa 2** (respondidas em 24/12/2026: o Guilherme aprovou as três recomendações):
 
 - **PE-52 (swe-1, SWE1-012):** a copa de 1915 tem um "Sleipner 1-3 IFK Stockholm" na 1ª eliminatória cuja ficha copia a
    do jogo de 06/09/1914 (mesmo dia, placar e local), impossível em 1915. Opções: A) tirar o jogo; B) manter como IF

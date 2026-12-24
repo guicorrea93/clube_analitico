@@ -4,11 +4,11 @@ Gerado por `python coleta/bul-1/importar.py`. Pacote em `data/coleta/bul-1/pacot
 
 **Edições:** 100: os 100 títulos da RSSSF, de 1924/25 a 2025/26. O mata-mata entre os campeões regionais (Campeonato Estatal e Campeonato da República: 1924/25 a 1936/37 e 1940/41 a 1947/48), a Divisão Nacional (1937/38 a 1939/40) e a A Group (desde 1948/49; A PFG, depois Primeira Liga), com os campeonatos de ano civil de 1950 a 1958. Ficam de fora 1923/24 e 1943/44 (não terminaram), 1926/27 (não houve), 1949/50 (abandonado), as barragens com a 2ª divisão e 2026/27.
 
-**Total:** 17773 jogos (6215 com data), 47723 gols, 137 clubes. Sem a ESPN e sem o football-data (não têm a liga búlgara): sem autores dos gols nem cartões (só os das fichas das finais do mata-mata, na Wikipédia).
+**Total:** 17773 jogos (6215 com data, 5159 com a hora local), 47723 gols, 137 clubes. Sem a ESPN e sem o football-data (não têm a liga búlgara): sem autores dos gols nem cartões (só os das fichas das finais do mata-mata, na Wikipédia).
 
 **Fontes:**
 - RSSSF: a página única bulghist.html (o mata-mata, com os jogos, e as tabelas até 1992), a página de cada temporada (tablesb/bulgYY.html: as datas do mata-mata até 1936/37 e as tabelas desde 1992/93), a lista de campeões (bulgchamp.html) e a de artilheiros (bulgtops.html, desde 1948/49);
-- ogol (zerozero, "liga-bulgara"): base dos jogos desde 1999/00, com data, hora e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-bul-1/`;
+- ogol (zerozero, "liga-bulgara"): base dos jogos desde 1999/00, com data, hora (no horário de Brasília; no pacote, a hora local da Bulgária) e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-bul-1/`;
 - Wikipédia (en): os confrontos do mata-mata (os clubes pelos links) e as fichas das finais (data, mando, estádio, árbitro, gols); a matriz de resultados (base dos jogos de 1937/38 a 1998/99, sem datas; depois, conferência jogo a jogo) e as tabelas (ordem oficial, punições, notas).
 
 **Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Placar do ogol diferente da matriz da Wikipédia: as trocas pela matriz só ficam quando melhoram a conferência da temporada inteira. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo (fusão, desistência, dissolução e exclusão viram "não caiu"). Pontos: 2 por vitória até 1992/93, 3 desde 1993/94; de 1984/85 a 1986/87 o 0-0 não deu ponto (aqui, empate sem ponto).
@@ -580,6 +580,7 @@ Gerado por `python coleta/bul-1/importar.py`. Pacote em `data/coleta/bul-1/pacot
 - Levski Sofia x Volov Shumen (2000-03-05): fica 3-0 pela matriz da Wikipédia; o ogol dá 30-0, que fecha pior com as tabelas
 - Volov Shumen x Lokomotiv Sofia (2000-03-11): fica 1-1 pela matriz da Wikipédia; o ogol dá 1-0, que fecha pior com as tabelas
 - Spartak Varna x Lokomotiv Sofia (2000-03-25): fica 2-1 pela matriz da Wikipédia; o ogol dá 2-0, que fecha pior com as tabelas
+- 240 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Levski Sofia x Chernomorets Burgas (1999-08-06, 20:00 no ogol); Naftex Burgas x CSKA Sofia (1999-08-06, 20:00 no ogol); Belasitsa Petrich x Dobrudzha Dobrich (1999-08-07, 20:00 no ogol); Beroe Stara Zagora x Botev Plovdiv (1999-08-07, 20:00 no ogol); Velbazhd Kyustendil x Minyor Pernik (1999-08-07, 20:00 no ogol); e mais 235
 
 ### 2000/01
 
@@ -587,6 +588,7 @@ Gerado por `python coleta/bul-1/importar.py`. Pacote em `data/coleta/bul-1/pacot
 - tabela da Wikipédia x jogos — Hebar Pazardzhik tabela [26, 7, 5, 14, 38, 55, 26] jogos [26, 7, 5, 14, 39, 55, 26] (a tabela da RSSSF fecha com os jogos)
 - Velbazhd Kyustendil não está na temporada seguinte, mas não caiu: "fundiu-se" com o Lokomotiv Plovdiv, que ficou com a vaga dele na 1ª divisão (RSSSF)
 - Hebar Pazardzhik não está na temporada seguinte, mas não caiu: "fundiu-se" com o Belasitsa Petrich, que ficou com a vaga dele na 1ª divisão (RSSSF)
+- 170 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Beroe Stara Zagora x Levski Sofia (2000-08-05, 19:00 no ogol); Botev Plovdiv x Hebar Pazardzhik (2000-08-05, 19:00 no ogol); Cherno More Varna x Chernomorets Burgas (2000-08-05, 19:00 no ogol); Lokomotiv Sofia x Minyor Pernik (2000-08-05, 19:00 no ogol); Naftex Burgas x Spartak Varna (2000-08-05, 19:00 no ogol); e mais 165
 
 ### 2001/02
 
@@ -695,12 +697,14 @@ Gerado por `python coleta/bul-1/importar.py`. Pacote em `data/coleta/bul-1/pacot
 
 - Nesebar x Belasitsa Petrich (2005-05-21): fica 2-3 pela matriz da Wikipédia; o ogol dá 1-3, que fecha pior com as tabelas
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 2 posições (ex.: ['Rodopa Smolyan', 'Pirin Blagoevgrad'])
+- 28 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Levski Sofia x Slavia Sofia (2004-08-06, 20:00 no ogol); Rodopa Smolyan x CSKA Sofia (2004-08-06, 20:00 no ogol); Belasitsa Petrich x Spartak Varna (2004-08-07, 20:00 no ogol); Litex Lovech x Lokomotiv Sofia (2004-08-07, 20:00 no ogol); Marek Dupnitsa x Beroe Stara Zagora (2004-08-07, 20:00 no ogol); e mais 23
 
 ### 2005/06
 
 - Pirin Blagoevgrad: excluído depois de dois jogos por não acertar as dívidas, com os resultados anulados (Wikipédia: "their results were annulled"); o ogol não tem os jogos dele, e ele fica no fim da classificação, sem números
 - Naftex Burgas x Vihren Sandanski (2005-11-19): fica 1-0 pela matriz da Wikipédia; o ogol dá 3-1, que fecha pior com as tabelas
 - artilheiro por dois clubes na temporada (Vihren/CSKA Sofia): fica o primeiro, Vihren
+- 7 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Belasitsa Petrich x Naftex Burgas (2005-08-06, 20:00 no ogol); Botev Plovdiv x CSKA Sofia (2005-08-06, 20:00 no ogol); Litex Lovech x Pirin 1922 Blagoevgrad (2005-08-06, 20:00 no ogol); Lokomotiv Sofia x Marek Dupnitsa (2005-08-06, 20:00 no ogol); Rodopa Smolyan x Cherno More Varna (2005-08-06, 20:00 no ogol); e mais 2
 
 ### 2006/07
 
@@ -715,10 +719,11 @@ Gerado por `python coleta/bul-1/importar.py`. Pacote em `data/coleta/bul-1/pacot
 
 - Pirin 1922 Blagoevgrad x Spartak Varna (2007-10-20): fica 1-2 pela matriz da Wikipédia; o ogol dá 0-2, que fecha pior com as tabelas
 - Marek Dupnitsa x Belasitsa Petrich (2008-05-10): fica 0-3 pela matriz da Wikipédia; o ogol dá 1-1, que fecha pior com as tabelas
+- 9 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Slavia Sofia x Marek Dupnitsa (2008-03-19, 20:00 no ogol); Levski Sofia x Belasitsa Petrich (2008-03-21, 20:00 no ogol); Litex Lovech x Spartak Varna (2008-03-21, 20:00 no ogol); Vihren Sandanski x Vidima-Rakovski Sevlievo (2008-03-21, 20:00 no ogol); Botev Plovdiv x Slavia Sofia (2008-03-22, 20:00 no ogol); e mais 4
 
 ### 2008/09
 
-- sem ocorrências
+- 1 jogo com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: PSFC Chernomorets Burgas x Levski Sofia (2008-11-05, 22:00 no ogol)
 
 ### 2009/10
 
@@ -741,6 +746,7 @@ Gerado por `python coleta/bul-1/importar.py`. Pacote em `data/coleta/bul-1/pacot
 - Botev Plovdiv x Etar 1924 Veliko Tarnovo (2013-05-25): DA no ogol; fica 3-0 pela matriz da Wikipédia
 - tabela da Wikipédia x jogos — PSFC Chernomorets Burgas tabela [30, 14, 5, 11, 32, 28, 47] jogos [30, 14, 5, 11, 32, 29, 47]
 - tabela da Wikipédia x jogos — Slavia Sofia tabela [30, 12, 6, 12, 39, 35, 42] jogos [30, 12, 6, 12, 40, 35, 42]
+- 1 jogo com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Beroe Stara Zagora x Montana (2012-09-30, 19:00 no ogol)
 
 ### 2013/14
 
@@ -763,6 +769,7 @@ Gerado por `python coleta/bul-1/importar.py`. Pacote em `data/coleta/bul-1/pacot
 - placar diferente na matriz da Wikipédia — Lyubimets x Beroe Stara Zagora: ogol 1-2; Wikipédia 1-2, 0-4
 - placar diferente na matriz da Wikipédia — Lyubimets x PSFC Chernomorets Burgas: ogol 1-2; Wikipédia 1-2, 0-4
 - ... e mais 13 pares com placar diferente na matriz da Wikipédia
+- 4 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Levski Sofia x Lokomotiv Plovdiv (2014-07-19, 21:00 no ogol); Beroe Stara Zagora x Cherno More Varna (2014-07-19, 21:00 no ogol); Litex Lovech x CSKA Sofia (2014-07-19, 21:00 no ogol); Botev Plovdiv x Lokomotiv Sofia (2014-07-19, 21:00 no ogol)
 
 ### 2014/15
 
@@ -946,6 +953,7 @@ Gerado por `python coleta/bul-1/importar.py`. Pacote em `data/coleta/bul-1/pacot
 - placar diferente na matriz da Wikipédia — Pirin Blagoevgrad x Botev Vratsa: ogol 0-1; Wikipédia 0-1, 1-2
 - placar diferente na matriz da Wikipédia — Pirin Blagoevgrad x SFC Etar Veliko Tarnovo: ogol 2-1; Wikipédia 2-1, 2-2
 - placar diferente na matriz da Wikipédia — Pirin Blagoevgrad x Hebar Pazardzhik: ogol 1-1; Wikipédia 1-1, 0-0
+- 1 jogo com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Cherno More Varna x Krumovgrad (2024-05-25, 21:00 no ogol)
 
 ### 2024/25
 

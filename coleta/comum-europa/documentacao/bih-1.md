@@ -15,7 +15,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Fontes:**
 
-- ogol (zerozero: "liga-bosnia"): base dos jogos desde 2002/03, com data, hora e rodada (2000/01 e 2001/02 vêm vazias; antes, não há edição); calendários em `data/cache/ogol-bih-1/`;
+- ogol (zerozero: "liga-bosnia"): base dos jogos desde 2002/03, com data, hora (convertida do horário de Brasília para a hora local) e rodada (2000/01 e 2001/02 vêm vazias; antes, não há edição); calendários em `data/cache/ogol-bih-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1995/96 a 2001/02; depois, conferência jogo a jogo), os quadros de resultados com data (1994/95 e os grupos do play-off de 1999/00), as fichas (o play-off de 1997/98 e a final de 1999/00, com autores dos gols, estádio, público e árbitro), as tabelas (ordem oficial, punições, notas) e os artilheiros (a ficha do artigo e a tabela "Top goalscorers");
 - RSSSF: a página de cada temporada (tablesb/bih95.html a bih09.html, bih2010.html a bih2026.html): as tabelas e os jogos rodada a rodada (de 1995/96 a 2001/02, a rodada e a data dos jogos da matriz, e o 3º placar quando a matriz não fecha com as tabelas; desde 2002/03, voto na conferência do ogol e conferência das datas); a lista de campeões (bihchamp.html).
 
@@ -37,9 +37,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 1293 | 63% | 0% | 95% | 1% | 0% | 0% | 0% | 1% | 0.0 |
-| 2000s | 2762 | 100% | 68% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 2762 | 100% | 14% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 2154 | 100% | 88% | 94% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 1170 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 1170 | 100% | 99% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 
 ## 5. Formato do campeonato ao longo do tempo
 
@@ -167,6 +167,7 @@ Registradas em `coleta/bih-1/importar.py`; cada uma também aparece no relatóri
 - 1995/96: a matriz da Wikipédia e as rodadas da RSSSF dão os mesmos placares, mas não fecham com as tabelas publicadas (iguais entre si) nos gols de 7 clubes; ficam os números publicados. 1994/95: a RSSSF inverte o mando de 17 jogos e dá outro placar a Natron x Sloboda (3-1 para o Sloboda, contra 3-4 na Wikipédia); fica a Wikipédia, que dá as datas.
 - Artilheiros: faltam os de 1994/95, 1998/99 e 1999/00 (os artigos não têm), e o clube dos de 2000/01 e 2001/02 (só a ficha do artigo, sem a tabela).
 - Fora do escopo (decisão do Guilherme, 22/12/2026): as ligas da Herceg-Bosna e da Republika Srpska (1993/94 a 2001/02, sem os jogos nas fontes), o play-off da Intertoto de 1999/00, as barragens com a 2ª divisão e 2026/27.
+- Sem hora de 2002/03 a 2007/08: o ogol só tem a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília). Depois, a hora local, convertida do horário de Brasília.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

@@ -4,17 +4,17 @@ Gerado por `python coleta/ned-1/importar.py`. Pacote em `data/coleta/ned-1/pacot
 
 **Edições:** 138, de 1888/89 a 2025/26. Até 1955/56, o campeonato tinha ligas regionais e uma fase final entre os campeões regionais: entram a fase final (jogos da matriz da RSSSF, sem data; datados em 1954/55 e 1955/56) e o campeão oficial (lista da RSSSF), com os participantes da fase final na classificação. De 1888/89 a 1896/97 e onde a página não traz a fase final legível, só o campeão e a tabela da Eerste Klasse, sem jogos. 1944/45 sem campeonato. Desde 1956/57, a Eredivisie completa.
 
-**Total:** 21878 jogos, 68087 gols, 23019 gols com autor (ESPN), 24431 cartões, 93 clubes.
+**Total:** 21878 jogos, 68087 gols, 23019 gols com autor (ESPN), 24431 cartões, 93 clubes. 7570 jogos com hora local de Amsterdã: 2064 pelo football-data, 5502 pela ESPN e 4 pelo ogol.
 
 **Fontes:**
 - engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): base dos jogos, 1956/57-2024/25;
-- football-data.co.uk: de 1993/94 em diante confere o placar; hora (2019/20+), árbitro e estatísticas por time;
-- ogol: rodada oficial de cada jogo e conferência de placar (só os jogos de rodada: os play-offs da mesma edição ficam de fora); base de 2025/26, que o engsoccerdata não traz; calendários guardados em `data/cache/ogol-ned-1/` para os escudos (com 2026/27, baixado só para saber quem caiu em 2025/26);
-- ESPN (liga `ned.1`, 2001/02+): hora, estádio, público, gols e cartões com minuto e jogador;
+- football-data.co.uk: de 1993/94 em diante confere o placar; hora (2019/20+, no horário do Reino Unido), árbitro e estatísticas por time;
+- ogol: rodada oficial de cada jogo e conferência de placar (só os jogos de rodada: os play-offs da mesma edição ficam de fora); hora (no horário de Brasília) dos jogos sem football-data e sem ESPN, de 2001/02 em diante; base de 2025/26, que o engsoccerdata não traz; calendários guardados em `data/cache/ogol-ned-1/` para os escudos (com 2026/27, baixado só para saber quem caiu em 2025/26);
+- ESPN (liga `ned.1`, 2001/02+): hora (UTC), estádio, público, gols e cartões com minuto e jogador;
 - RSSSF: matriz de resultados e tabela final de 1956/57 a 2003/04 (conferência jogo a jogo), tabela final das temporadas seguintes, lista de campeões e de artilheiros (com o clube);
 - Wikipédia (en): tabela final de cada temporada (ordem oficial e punições).
 
-**Regras:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local (Amsterdã). Rebaixado = clube que não está na 1ª divisão na temporada seguinte (inclui quem caiu na nacompetitie). 2 pontos por vitória até 1994/95, 3 a partir de 1995/96. Placar diferente no ogol, no football-data ou na ESPN numa temporada em que as tabelas publicadas fecham com a base é erro da outra fonte e fica só anotado; quando a outra fonte e a tabela publicada concordam contra a base, o placar é corrigido (CORRECOES, TRIBUNAL e INVERTIDOS em `importar.py`, com o motivo).
+**Regras:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local de Amsterdã (decisão PE-T1): a do football-data, que vem no horário do Reino Unido; senão a da ESPN, em UTC, quando cai no dia do jogo; senão a do ogol, que vem no horário de Brasília, quando o ogol dá o mesmo dia; todas convertidas com `coleta/comum-europa/fuso.py`. O 00:00 do ogol é hora desconhecida e fica sem hora (cru, ou já convertido para Brasília, quando passa da meia-noite em Amsterdã). A hora do ogol só entra de 2001/02 em diante: ali ela foi conferida com a do football-data e a da ESPN (6.325 de 6.600 jogos iguais); antes, o ogol quase não tem hora. Rebaixado = clube que não está na 1ª divisão na temporada seguinte (inclui quem caiu na nacompetitie). 2 pontos por vitória até 1994/95, 3 a partir de 1995/96. Placar diferente no ogol, no football-data ou na ESPN numa temporada em que as tabelas publicadas fecham com a base é erro da outra fonte e fica só anotado; quando a outra fonte e a tabela publicada concordam contra a base, o placar é corrigido (CORRECOES, TRIBUNAL e INVERTIDOS em `importar.py`, com o motivo).
 
 **Desempate:** para cada temporada, o critério calculado que reproduz a ordem oficial (confronto direto em 18, saldo de gols em 52, média de gols em 0); é ele que ordena a classificação rodada a rodada.
 
@@ -744,6 +744,7 @@ Gerado por `python coleta/ned-1/importar.py`. Pacote em `data/coleta/ned-1/pacot
 
 - temporada cancelada em abril de 2020 pela pandemia de covid-19, depois de 25 ou 26 rodadas (232 de 306 jogos): sem campeão, sem rebaixamento e sem acesso; a classificação é a do momento da parada
 - título não atribuído (temporada cancelada (covid-19): a federação não deu o título); Ajax estava em 1º
+- 1 jogos com a hora do football-data diferente da ESPN e do ogol, que concordam entre si: fica a da ESPN
 
 ### 2020/21
 
@@ -753,6 +754,7 @@ Gerado por `python coleta/ned-1/importar.py`. Pacote em `data/coleta/ned-1/pacot
 
 - gols da ESPN não batem com o placar — AZ Alkmaar 1-1 NEC Nijmegen: ESPN 2-2 (descartados)
 - gols da ESPN não batem com o placar — Vitesse 0-1 Sparta Rotterdam: ESPN 0-2 (descartados)
+- 1 jogos com a hora do football-data diferente da ESPN e do ogol, que concordam entre si: fica a da ESPN
 
 ### 2022/23
 
@@ -765,7 +767,7 @@ Gerado por `python coleta/ned-1/importar.py`. Pacote em `data/coleta/ned-1/pacot
 
 ### 2024/25
 
-- sem ocorrências
+- 1 jogos com a hora do football-data diferente da ESPN e do ogol, que concordam entre si: fica a da ESPN
 
 ### 2025/26
 
@@ -773,6 +775,7 @@ Gerado por `python coleta/ned-1/importar.py`. Pacote em `data/coleta/ned-1/pacot
 - a base não fecha nesta temporada (0 jogos): montada pelo calendário do ogol (306 jogos), com 0 jogos da base
 - 306 jogos só no ogol, que entram com o placar do ogol: Fortuna Sittard 2-2 Go Ahead Eagles (2025-08-08); NEC Nijmegen 5-0 Excelsior Rotterdam (2025-08-09); Feyenoord 2-0 NAC Breda (2025-08-09); Heerenveen 1-1 Volendam (2025-08-09); PSV 6-1 Sparta Rotterdam (2025-08-09); PEC Zwolle 1-0 Twente (2025-08-10) ...
 - ESPN com 305 de 306 jogos (ex. sem ESPN: NAC Breda x Heerenveen, 2026-05-11)
+- 1 jogos com a hora do football-data diferente da ESPN e do ogol, que concordam entre si: fica a da ESPN
 
 ## Identidade dos clubes
 

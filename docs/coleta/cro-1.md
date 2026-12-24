@@ -6,6 +6,8 @@ Gerado por `python coleta/cro-1/importar.py`. Pacote em `data/coleta/cro-1/pacot
 
 **Total:** 7010 jogos, 18487 gols, 41 clubes. Sem autores dos gols e cartões (nem a ESPN nem o football-data cobrem a liga).
 
+**Hora:** a hora local do jogo, no horário de Zagreb (`Europe/Zagreb`; PE-T1): 4829 pelo ogol (no horário de Brasília), convertidas por `coleta/comum-europa/fuso.py`. A ESPN vem na frente; depois, o ogol; depois, o football-data. 147 horas do ogol ficam de fora (143 passam da meia-noite no horário local e 4 caem antes das 08:00 ou depois das 22:59): é a marca de hora desconhecida do ogol.
+
 **Fontes:**
 - ogol (zerozero): base dos jogos em todas as temporadas, com data, hora e rodada; calendários em `data/cache/ogol-cro-1/`;
 - Wikipédia (en): tabelas (ordem oficial, punições, pontos dos grupos finais) e matriz de resultados (conferência);
@@ -123,6 +125,7 @@ Gerado por `python coleta/cro-1/importar.py`. Pacote em `data/coleta/cro-1/pacot
 ### 2004/05
 
 - 14 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Međimurje x Hajduk Split, ogol 2004-08-07, RSSSF 2004-08-08)
+- hora do ogol que passa da meia-noite no horário de Zagreb (a marca de hora desconhecida do ogol), fica sem hora: 135 jogos
 
 ### 2005/06
 
@@ -138,6 +141,7 @@ Gerado por `python coleta/cro-1/importar.py`. Pacote em `data/coleta/cro-1/pacot
 ### 2007/08
 
 - 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Inter Zaprešić x Rijeka, ogol 2008-03-28, RSSSF 2008-03-27)
+- hora do ogol que passa da meia-noite no horário de Zagreb (a marca de hora desconhecida do ogol), fica sem hora: Inter Zaprešić x Dinamo Zagreb (2007-08-04, 20:00 no ogol); Međimurje x Varaždin (2007-08-04, 20:00 no ogol); Osijek x Rijeka (2007-08-04, 20:00 no ogol); Zadar x Šibenik (2007-08-04, 20:00 no ogol)
 
 ### 2008/09
 
@@ -162,10 +166,13 @@ Gerado por `python coleta/cro-1/importar.py`. Pacote em `data/coleta/cro-1/pacot
 - tabela da Wikipédia x jogos — Varaždin tabela [24, 2, 3, 19, 16, 52, 8] jogos [30, 2, 3, 25, 16, 70, 8] (a tabela da RSSSF fecha com os jogos)
 - NK Zagreb à frente de Cibalia (mesmos pontos): tabela oficial da liga (https://hnl.hr/povijest/rezultati-i-poretci/?sid=21): 5º NK Zagreb, 6º Cibalia, pelo confronto direto (4 a 1 pontos); a Wikipédia en põe pelo saldo geral
 - rebaixados (Karlovac, Lučko, Varaždin, Šibenik) diferentes da marca da Wikipédia (Karlovac, Lučko, Šibenik)
+- hora do ogol que passa da meia-noite no horário de Zagreb (a marca de hora desconhecida do ogol), fica sem hora: RNK Split x Slaven Belupo (2011-07-31, 19:00 no ogol); Zadar x Hajduk Split (2011-08-01, 21:00 no ogol); Šibenik x Varaždin (2011-08-01, 20:00 no ogol)
 
 ### 2012/13
 
 - 5 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: NK Zagreb x RNK Split, ogol 2012-09-22, RSSSF 2012-09-21)
+- hora do ogol que passa da meia-noite no horário de Zagreb (a marca de hora desconhecida do ogol), fica sem hora: Rijeka x Hajduk Split (2012-09-01, 20:00 no ogol)
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: NK Zagreb x Cibalia (2012-08-31, 18:00 no ogol); Lokomotiva Zagreb x Dinamo Zagreb (2012-09-01, 18:00 no ogol); RNK Split x Inter Zaprešić (2012-09-01, 18:00 no ogol); Zadar x Istra 1961 (2012-09-01, 18:00 no ogol)
 - artilheiro Leon Benko: 18 gols (18 pela lista oficial da HNS, pela Wikipédia en ("18 goals") e hr ("18 golova") e pelo transfermarkt (18 gols em 30 jogos); a RSSSF dá 19 (CRO1-009))
 
 ### 2013/14

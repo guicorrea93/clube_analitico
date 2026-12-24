@@ -427,7 +427,8 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    rodada dos grupos finais de 2011/12 (`RODADA_RSSSF`), a data dos jogos remarcados até 2006 e as notas dos resultados
    dados fora de campo (`awd_rsssf`). Desde 2024/25 a RSSSF escreve os nomes com diacríticos (PADROES do clubes_rus.py).
    A ESPN ("rus.1", desde 2007) dá os autores dos gols, os cartões e a hora; a hora do ogol vem no horário de Brasília e
-   é convertida para a de Moscou. O importador veio do da srb-1. Recado no fim de `docs/coleta/pedidos-europa.md`.
+   é convertida para a de Moscou (fuso.py); a meia-noite que o ogol põe quando não tem a hora fica sem hora. O
+   importador veio do da srb-1. Recado no fim de `docs/coleta/pedidos-europa.md`.
 
    **Islândia (`isl-1`), pronta em 22/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** os 115 títulos de
    1912 a 2026 (Íslandsmót até 1954, 1. deild de 1955 a 1996, Úrvalsdeild de 1997 a 2021, Besta deild karla desde 2022).
@@ -636,29 +637,30 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    entra só com o campeão; 1995/96 entra só com a tabela final (`montar_antigas`, como no kvx-1). Nas 30 temporadas com
    jogos, a base é a matriz da Wikipédia, fase a fase (a fase regular e os grupos do título e do rebaixamento de 2000/01
    a 2021/22). A rodada e a data vêm das rodadas da RSSSF (`rodadas_rsssf`, que lê os formatos "A 0-4 B" e "A - B 4-2" e
-   as notas em várias linhas; `casar_rsssf`). Desde 2008/09, a data, a hora e a rodada vêm do ogol pelo par e pelo
-   placar (`casar_ogol`), e o placar do ogol só fica quando fecha melhor com as tabelas (`testar_ogol`). O mando
-   invertido na matriz fica com o do ogol quando a RSSSF o confirma. Os jogos repetidos na matriz de 2025/26 saem, e os
-   grupos de 2017/18, que o artigo não tem, vêm do ogol. Os anulados (`FORA_ANULADOS`: Benito 1999/2000, Pas de la Casa
-   2025/26) ficam fora, e a derrota para os dois de 2024/25 está em `DERROTA_DOIS`. O cadastro `clubes_and.py` traz os
-   padrões com faixa de temporadas para os nomes curtos que mudam de clube. As páginas da RSSSF vêm em cp1252 ou UTF-8.
-   As notas novas das tabelas foram para o MANUAL do notas_wiki.py. O importador veio do do mda-1. Recado no fim de
-   `docs/coleta/pedidos-europa.md`.
+   as notas em várias linhas; `casar_rsssf`). Desde 2008/09, a data, a hora (convertida para a local em `hora_ogol`) e a
+   rodada vêm do ogol pelo par e pelo placar (`casar_ogol`), e o placar do ogol só fica quando fecha melhor com as
+   tabelas (`testar_ogol`). O mando invertido na matriz fica com o do ogol quando a RSSSF o confirma. Os jogos repetidos
+   na matriz de 2025/26 saem, e os grupos de 2017/18, que o artigo não tem, vêm do ogol. Os anulados (`FORA_ANULADOS`:
+   Benito 1999/2000, Pas de la Casa 2025/26) ficam fora, e a derrota para os dois de 2024/25 está em `DERROTA_DOIS`. O
+   cadastro `clubes_and.py` traz os padrões com faixa de temporadas para os nomes curtos que mudam de clube. As páginas
+   da RSSSF vêm em cp1252 ou UTF-8. As notas novas das tabelas foram para o MANUAL do notas_wiki.py. O importador veio
+   do do mda-1. Recado no fim de `docs/coleta/pedidos-europa.md`.
 
    **Malta (`mlt-1`), pronta em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** são as 111 edições de
    1909/10 a 2025/26, os títulos da RSSSF (maltchamp.html), sem 1910/11, 1915/16 e 1940/41 a 1943/44, que não foram
    disputados. A base é a matriz da Wikipédia de cada fase, com as tabelas com `show_matches` nas fases finais. A data,
-   a hora e a rodada vêm do ogol desde 2008/09 e das rodadas da RSSSF de 1995/96 a 2007/08, casadas par a par (`casar`,
-   `aplicar_externo` e `resolver_placares` no importador). No ogol, a liga é a `liga-maltesa/513`, e as edições vão pelo
-   id (`OGOL_ID` em edicoes.py), porque a página não tem o seletor. O mando da matriz só muda quando o ogol e a RSSSF
-   concordam com a outra casa; com uma fonte só contra, fica o da matriz, com a observação (`REGRA_MANDO`, PE-T2,
-   decisão do Guilherme, 24/12/2026). A nota da própria matriz conta como a base: em 2009/10, Valletta x Hibernians
-   (`CORRECAO_JOGO`). As páginas da RSSSF usam o ano do fim (malt2025.html = 2024/25) e são lidas por
-   `coleta/mlt-1/rsssf_mlt.py`, que cobre a malthist, as rodadas, a matriz de 1993/94 e as datas sem mando de 1992/93. A
-   metade dos pontos de 1999/2000 a 2015/16 é regulamento (`METADE`, com os pontos oficiais da última fase). Os dois
-   turnos de 2024/25 e 2025/26 viram as fases "1º Turno - ..." e "2º Turno - ...", com a Final Four e a classificação
-   agregada. O importador é novo, com funções copiadas do alb-1. As notas novas das tabelas foram para o MANUAL do
-   notas_wiki.py. O recado está no fim de `docs/coleta/pedidos-europa.md`.
+   a hora (a do ogol, convertida do horário de Brasília para o de Malta em `hora_ogol`) e a rodada vêm do ogol desde
+   2008/09 e das rodadas da RSSSF de 1995/96 a 2007/08, casadas par a par (`casar`, `aplicar_externo` e
+   `resolver_placares` no importador). No ogol, a liga é a `liga-maltesa/513`, e as edições vão pelo id (`OGOL_ID` em
+   edicoes.py), porque a página não tem o seletor. O mando da matriz só muda quando o ogol e a RSSSF concordam com a
+   outra casa; com uma fonte só contra, fica o da matriz, com a observação (`REGRA_MANDO`, PE-T2, decisão do Guilherme,
+   24/12/2026). A nota da própria matriz conta como a base: em 2009/10, Valletta x Hibernians (`CORRECAO_JOGO`). As
+   páginas da RSSSF usam o ano do fim (malt2025.html = 2024/25) e são lidas por `coleta/mlt-1/rsssf_mlt.py`, que cobre a
+   malthist, as rodadas, a matriz de 1993/94 e as datas sem mando de 1992/93. A metade dos pontos de 1999/2000 a 2015/16
+   é regulamento (`METADE`, com os pontos oficiais da última fase). Os dois turnos de 2024/25 e 2025/26 viram as fases
+   "1º Turno - ..." e "2º Turno - ...", com a Final Four e a classificação agregada. O importador é novo, com funções
+   copiadas do alb-1. As notas novas das tabelas foram para o MANUAL do notas_wiki.py. O recado está no fim de
+   `docs/coleta/pedidos-europa.md`.
 
    **Estônia (`est-1`), pronta em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** são as 55 edições
    "Republic of Estonia" da RSSSF, de 1921 a 2026: o mata-mata de 1921 a 1928 (em 1928, só a final do Liiduklass), a
@@ -739,15 +741,15 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    **País de Gales (`wal-1`), pronto em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** são as 34
    edições de 1992/93 a 2025/26, os títulos "League of Wales" da RSSSF (walchamp.html), com os nomes League of Wales,
    Welsh Premier League e Cymru Premier; os artigos da Wikipédia mudam de título com o nome da liga (`wiki_titulo` em
-   edicoes.py). A base é a matriz da Wikipédia. A data, a hora e a rodada vêm do ogol (a `liga-pais-de-gales/248`,
-   edições pelo id em `OGOL_ID`, usadas só em 1993/94 e desde 1999/00) e das rodadas da RSSSF, casadas par a par com as
-   funções do mlt-1. As páginas da RSSSF usam o ano do fim (wal2025.html = 2024/25) e são lidas por
-   `coleta/wal-1/rsssf_wal.py`, que também cobre os jogos por data de 1995/96 e a matriz de 1997/98. Os autores dos gols
-   vêm da RSSSF e da ESPN ("wal.1", de 2010/11 a 2024/25). O mando da matriz só muda quando o ogol e a RSSSF concordam
-   entre si. Desde 2010/11 há a fase regular e o split, com os pontos acumulados; 2019/20 está como INTERROMPIDA, pela
-   média de pontos por jogo. O cadastro `clubes_wal.py` junta o TNS num clube só e separa o Inter Cardiff (1990-2000) do
-   Cardiff Met. As notas novas das tabelas foram para o MANUAL do notas_wiki.py. O recado está no fim de
-   `docs/coleta/pedidos-europa.md`.
+   edicoes.py). A base é a matriz da Wikipédia. A data, a hora (a de Brasília passada para a hora local) e a rodada vêm
+   do ogol (a `liga-pais-de-gales/248`, edições pelo id em `OGOL_ID`, usadas só em 1993/94 e desde 1999/00) e das
+   rodadas da RSSSF, casadas par a par com as funções do mlt-1. As páginas da RSSSF usam o ano do fim (wal2025.html =
+   2024/25) e são lidas por `coleta/wal-1/rsssf_wal.py`, que também cobre os jogos por data de 1995/96 e a matriz de
+   1997/98. Os autores dos gols vêm da RSSSF e da ESPN ("wal.1", de 2010/11 a 2024/25). O mando da matriz só muda quando
+   o ogol e a RSSSF concordam entre si. Desde 2010/11 há a fase regular e o split, com os pontos acumulados; 2019/20
+   está como INTERROMPIDA, pela média de pontos por jogo. O cadastro `clubes_wal.py` junta o TNS num clube só e separa o
+   Inter Cardiff (1990-2000) do Cardiff Met. As notas novas das tabelas foram para o MANUAL do notas_wiki.py. O recado
+   está no fim de `docs/coleta/pedidos-europa.md`.
 
    **San Marino (`smr-1`), pronta em 23/12/2026 (opção A e identidade 1, aprovadas pelo Guilherme):** são as 41
    temporadas de 1985/86 a 2025/26, os títulos da lista de campeões da RSSSF, cada uma com as fases que decidem o
@@ -756,13 +758,13 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    fases (2018/19 e 2019/20, esta interrompida); e a liga e o play-off (2020/21 e 2021/22). As páginas da RSSSF
    (tabless/sanmYY.html e sanmYYYY.html, com formatos que mudam com o autor) são lidas por `coleta/smr-1/rsssf_smr.py`.
    A base de cada fase de liga é a fonte completa que fecha melhor com as tabelas (`jogos_liga`), quase sempre a RSSSF.
-   O play-off vem da RSSSF (`jogos_playoff`), com a data, o estádio e o árbitro das fichas da Wikipédia e a hora do ogol
-   ("liga-sao-marino", só em 2008/09, 2012/13 e desde 2018/19). O cadastro `clubes_smr.py` tem a exceção do Juvenes e do
-   Dogana, separados até a fusão de 2000, e o San Marino Academy U-22 com chave própria; "Aurora" e "Cosmos" ganham
-   "(San Marino)" na exibição. As notas novas das tabelas foram para o MANUAL do notas_wiki.py. O importador foi escrito
-   do zero, com as regras do and-1 e do est-1. O recado está no fim de `docs/coleta/pedidos-europa.md`. De 2022/23 a
-   2025/26, o vice é o 2º da liga, e o vencedor do play-off do 2º lugar fica na observação da edição
-   (`PLAYOFF_2O_LUGAR`, PE-44, decisão do Guilherme, 24/12/2026).
+   O play-off vem da RSSSF (`jogos_playoff`), com a data, o estádio e o árbitro das fichas da Wikipédia e a hora do
+   ogol, passada para a hora local ("liga-sao-marino", só em 2008/09, 2012/13 e desde 2018/19). O cadastro
+   `clubes_smr.py` tem a exceção do Juvenes e do Dogana, separados até a fusão de 2000, e o San Marino Academy U-22 com
+   chave própria; "Aurora" e "Cosmos" ganham "(San Marino)" na exibição. As notas novas das tabelas foram para o MANUAL
+   do notas_wiki.py. O importador foi escrito do zero, com as regras do and-1 e do est-1. O recado está no fim de
+   `docs/coleta/pedidos-europa.md`. De 2022/23 a 2025/26, o vice é o 2º da liga, e o vencedor do play-off do 2º lugar
+   fica na observação da edição (`PLAYOFF_2O_LUGAR`, PE-44, decisão do Guilherme, 24/12/2026).
 
    **URSS (`urs-1`), pronta em 23/12/2026 (escopo A e identidade 1, aprovados pelo Guilherme):** são as 54 edições da
    lista de campeões da RSSSF ("National First Division"), de 1936 a 1991, com duas edições em 1936 e em 1976 ("1936
@@ -772,14 +774,15 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    `coleta/urs-1/rsssf_urs.py`: ela pega só a seção "(First Level)", e as páginas vêm em cp1252 até 1977 e em UTF-16
    desde 1978. A RSSSF é conferida com a matriz e a tabela da Wikipédia em `conferir_matriz`, com a trava do isr-1, o
    mando invertido, o mando repetido da RSSSF e o "–:+" da matriz. O ogol entra como 3ª fonte de 1970 a 1991 em
-   `casar_ogol` e `relatar_ogol`, com a hora e o código do jogo. Os nomes curtos das rodadas ("Dinamo K", "SKA R/D", "Kr
-   Sovetov Kb") são resolvidos entre os clubes da fase pela classe `Nomes`. As regras próprias estão no importador: os
-   "Awarded" da RSSSF viram W.O. sem gols quando as tabelas os contam assim (`resolver_dados`); a 2ª fase de 1960, 1961,
-   1962 e 1969 leva os jogos da 1ª pela regra que reproduz o número de jogos das tabelas (`levar`); e há os desistentes
-   com os jogos anulados (`RETIRADOS`), os pênaltis de 1973 e o limite de empates de 1978 a 1988 em `ajuste_pontos`. Os
-   redirecionamentos dos links estão em `data/coleta/urs-1/wikipedia/_redirecionamentos.json` e o cadastro em
-   `coleta/comum-europa/clubes_urs.py`, com `POR_TEMPORADA` para os dois Zenit de 1938. As notas novas das tabelas foram
-   para o MANUAL do notas_wiki.py. O importador veio do do yug-1. O recado está no fim de
+   `casar_ogol` e `relatar_ogol`, com a hora (a hora local que ele guarda no relógio de Madri ou de Lisboa, passada de
+   volta de Brasília: `relogio_ogol`, `hora_ogol`) e o código do jogo. Os nomes curtos das rodadas ("Dinamo K", "SKA
+   R/D", "Kr Sovetov Kb") são resolvidos entre os clubes da fase pela classe `Nomes`. As regras próprias estão no
+   importador: os "Awarded" da RSSSF viram W.O. sem gols quando as tabelas os contam assim (`resolver_dados`); a 2ª fase
+   de 1960, 1961, 1962 e 1969 leva os jogos da 1ª pela regra que reproduz o número de jogos das tabelas (`levar`); e há
+   os desistentes com os jogos anulados (`RETIRADOS`), os pênaltis de 1973 e o limite de empates de 1978 a 1988 em
+   `ajuste_pontos`. Os redirecionamentos dos links estão em `data/coleta/urs-1/wikipedia/_redirecionamentos.json` e o
+   cadastro em `coleta/comum-europa/clubes_urs.py`, com `POR_TEMPORADA` para os dois Zenit de 1938. As notas novas das
+   tabelas foram para o MANUAL do notas_wiki.py. O importador veio do do yug-1. O recado está no fim de
    `docs/coleta/pedidos-europa.md`.
 
    **A 1ª divisão da Europa está completa** (23/12/2026): todas as federações da tabela acima que têm liga própria (o
@@ -988,6 +991,11 @@ falências. É melhor que as cores da tabela; o Holandês confere com ela. A pun
 em `adjust_points_X` (o leitor comum lê os dois).
 
 **football-data:** a hora é a do Reino Unido; converta para a local (o Santa Clara joga nos Açores).
+
+**ogol, hora:** vem no horário de Brasília só onde o ogol tem a hora de verdade. O 00:00 é hora desconhecida, às vezes
+já convertido (20:00 a 22:00 de Brasília, ou 23:00 local na noite em que acaba o horário de verão). Nas temporadas
+antigas, o ogol pode trazer a hora local sem converter (Portugal 1935-1954, França 1946-1951) ou 1 hora a mais (França
+1997/98 e 1998/99). Confira cada temporada com outra fonte (ESPN, transfermarkt) antes de usar.
 
 **ESPN:**
 - Cobertura começa em anos diferentes: 2001/02 na maioria; 2006/07 em Portugal.

@@ -30,6 +30,7 @@ sys.path.insert(0, str(AQUI.parent / "comum-europa"))
 sys.path.insert(0, str(AQUI))
 import clubes_eng  # noqa: E402
 from edicoes import DADOS, RAIZ, TEMPORADAS, nome_oficial, temporada, wiki_titulo  # noqa: E402
+from fuso import hora_local, mudou_dia  # noqa: E402
 from pacote import gravar  # noqa: E402
 import notas_wiki  # noqa: E402
 import bdfutbol  # noqa: E402
@@ -607,11 +608,14 @@ def main() -> None:
         for i, j in enumerate(jogos, 1):
             pid = f"{a}-{i:04d}"
             o, e, x = j.get("ogol"), j.get("espn"), j.get("fd")
+            # hora local de Londres (PE-T1): a do football-data (já no horário do Reino Unido) ou a da ESPN (UTC)
             hora = None
             if x and x.get("Time"):
-                hora = x["Time"]
+                hora = hora_local(data_fd(x["Date"]), x["Time"], "football-data", "eng-1")
             elif e and e["data"] == j["data"]:
-                hora = e["hora_local"]
+                hora = hora_local(e["data_hora"][:10], e["data_hora"][11:16], "espn", "eng-1")
+                if mudou_dia(e["data_hora"][:10], e["data_hora"][11:16], "espn", "eng-1"):
+                    ocorr[a].append(f"hora da ESPN que passa da meia-noite em Londres: {j['m']} x {j['v']} ({j['data']} {hora})")
             ids = [f"ogol:{o['id']}"] if o else []
             if e:
                 ids.append(f"espn:{e['id']}")

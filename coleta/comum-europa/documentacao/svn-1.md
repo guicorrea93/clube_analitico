@@ -15,7 +15,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Fontes:**
 
-- ogol (zerozero, "liga-eslovena"): base dos jogos, com data, hora e rodada; calendários em `data/cache/ogol-svn-1/`;
+- ogol (zerozero, "liga-eslovena"): base dos jogos, com data, hora (no horário de Brasília; no pacote, a hora local da Eslovênia) e rodada; calendários em `data/cache/ogol-svn-1/`;
 - Wikipédia (en): matriz de resultados (conferência jogo a jogo) e tabelas (ordem oficial, punições, notas);
 - RSSSF: a página de cada temporada (tabless/slovYY.html; a tabela, conferida com a da Wikipédia), a lista de campeões (slovchamp.html) e a de artilheiros (slovtops.html).
 
@@ -37,7 +37,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 2142 | 87% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 1856 | 97% | 48% | 97% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 1856 | 97% | 43% | 97% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 1800 | 100% | 99% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 1062 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 

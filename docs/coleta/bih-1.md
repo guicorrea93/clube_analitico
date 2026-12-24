@@ -7,7 +7,7 @@ Gerado por `python coleta/bih-1/importar.py`. Pacote em `data/coleta/bih-1/pacot
 **Total:** 7379 jogos (6882 com data, 7195 com rodada), 18869 gols, 61 clubes. Gols com autor: 22, só os das fichas da Wikipédia do play-off de 1997/98 e 1999/00. Sem a ESPN e sem o football-data (não têm a liga bósnia): sem cartões.
 
 **Fontes:**
-- ogol (zerozero: "liga-bosnia"): base dos jogos desde 2002/03, com data, hora e rodada (2000/01 e 2001/02 vêm vazias; antes, não há edição); calendários em `data/cache/ogol-bih-1/`;
+- ogol (zerozero: "liga-bosnia"): base dos jogos desde 2002/03, com data, hora (convertida do horário de Brasília para a hora local) e rodada (2000/01 e 2001/02 vêm vazias; antes, não há edição); calendários em `data/cache/ogol-bih-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1995/96 a 2001/02; depois, conferência jogo a jogo), os quadros de resultados com data (1994/95 e os grupos do play-off de 1999/00), as fichas (o play-off de 1997/98 e a final de 1999/00, com autores dos gols, estádio, público e árbitro), as tabelas (ordem oficial, punições, notas) e os artilheiros (a ficha do artigo e a tabela "Top goalscorers");
 - RSSSF: a página de cada temporada (tablesb/bih95.html a bih09.html, bih2010.html a bih2026.html): as tabelas e os jogos rodada a rodada (de 1995/96 a 2001/02, a rodada e a data dos jogos da matriz, e o 3º placar quando a matriz não fecha com as tabelas; desde 2002/03, voto na conferência do ogol e conferência das datas); a lista de campeões (bihchamp.html).
 
@@ -151,6 +151,7 @@ Gerado por `python coleta/bih-1/importar.py`. Pacote em `data/coleta/bih-1/pacot
 ### 2002/03
 
 - Žepče x Jedinstvo Bihać: placar corrigido para 4-0 (o ogol dá Žepče 3-0 Jedinstvo Bihać na 12ª rodada; a matriz da Wikipédia e as rodadas da RSSSF dão 4-0, e a tabela da RSSSF fecha com 4-0 (só a da Wikipédia fecha com 3-0))
+- 380 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Sarajevo x Posušje (2002-08-04, 19:00 no ogol); Rudar Ugljevik x Borac Banja Luka (2002-08-04, 19:00 no ogol); Kozara Gradiška x Orašje (2002-08-04, 19:00 no ogol); Mladost Gacko x Brotnjo (2002-08-04, 19:00 no ogol); Žepče x Željezničar Sarajevo (2002-08-04, 19:00 no ogol); e mais 375
 - Glasinac Sokolac x Budućnost Banovići (2002-08-04): fica 2-1 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 1-1, que fecha pior com as tabelas
 - Brotnjo x Kozara Gradiška (2002-08-10): fica 4-2 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 4-0, que fecha pior com as tabelas
 - Čelik Zenica x Bosna Visoko (2003-04-12): fica 4-0 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 1-0, que fecha pior com as tabelas
@@ -169,6 +170,7 @@ Gerado por `python coleta/bih-1/importar.py`. Pacote em `data/coleta/bih-1/pacot
 - Travnik: o ogol chama de "Novi Travnik" (código 109149) o clube de Travnik dessas temporadas; a Wikipédia e a RSSSF dão o NK Travnik, e o NK Novi Travnik nunca jogou a Premijer Liga (o código 1809, "Travnik", começa em 2008/09)
 - Posušje x Čelik Zenica: data corrigida para 2003-10-26 (o ogol dá 01/10/2003, o dia da 9ª rodada, em que o Posušje e o Čelik também jogaram; a RSSSF dá a 12ª rodada em 25 e 26/10/2003 e este jogo no dia 26)
 - Zrinjski Mostar x Žepče: data corrigida para 2003-10-26 (o ogol dá 01/10/2003, o dia da 9ª rodada, em que o Žepče também jogou; a RSSSF dá este jogo da 12ª rodada em 26/10/2003)
+- 238 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Travnik x Posušje (2003-08-02, 19:00 no ogol); Orašje x Čelik Zenica (2003-08-02, 19:00 no ogol); Sarajevo x Leotar (2003-08-02, 19:00 no ogol); Glasinac Sokolac x Modriča (2003-08-03, 19:00 no ogol); Rudar Ugljevik x Široki Brijeg (2003-08-03, 19:00 no ogol); e mais 233
 - Modriča x Posušje (2003-11-01): fica 2-0 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 0-0, que fecha pior com as tabelas
 - Žepče x Leotar (2003-11-02): fica 1-0 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 1-2, que fecha pior com as tabelas
 - Rudar Ugljevik x Žepče (2004-05-08): fica 3-0 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 4-0, que fecha pior com as tabelas
@@ -177,6 +179,7 @@ Gerado por `python coleta/bih-1/importar.py`. Pacote em `data/coleta/bih-1/pacot
 ### 2004/05
 
 - Travnik: o ogol chama de "Novi Travnik" (código 109149) o clube de Travnik dessas temporadas; a Wikipédia e a RSSSF dão o NK Travnik, e o NK Novi Travnik nunca jogou a Premijer Liga (o código 1809, "Travnik", começa em 2008/09)
+- 240 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Željezničar Sarajevo x Sloboda Tuzla (2004-08-07, 19:00 no ogol); Široki Brijeg x Budućnost Banovići (2004-08-07, 19:00 no ogol); Leotar x Slavija Sarajevo (2004-08-07, 19:00 no ogol); Modriča x Čelik Zenica (2004-08-07, 19:00 no ogol); Orašje x Travnik (2004-08-07, 19:00 no ogol); e mais 235
 - Sarajevo x Orašje (2004-11-27): fica 3-1 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 5-1, que fecha pior com as tabelas
 - Orašje x Modriča (2005-04-09): fica 1-1 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 0-1, que fecha pior com as tabelas
 - 129 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Široki Brijeg x Budućnost Banovići, ogol 2004-08-07, RSSSF 2004-08-08)
@@ -188,6 +191,7 @@ Gerado por `python coleta/bih-1/importar.py`. Pacote em `data/coleta/bih-1/pacot
 ### 2005/06
 
 - Travnik: o ogol chama de "Novi Travnik" (código 109149) o clube de Travnik dessas temporadas; a Wikipédia e a RSSSF dão o NK Travnik, e o NK Novi Travnik nunca jogou a Premijer Liga (o código 1809, "Travnik", começa em 2008/09)
+- 231 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Posušje x Sarajevo (2005-08-13, 19:00 no ogol); Leotar x Travnik (2005-08-13, 19:00 no ogol); Jedinstvo Bihać x Modriča (2005-08-13, 19:00 no ogol); Orašje x Čelik Zenica (2005-08-13, 19:00 no ogol); Željezničar Sarajevo x Sloboda Tuzla (2005-08-13, 19:00 no ogol); e mais 226
 - Leotar x Radnik Bijeljina (2005-10-01): fica 1-3 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 1-2, que fecha pior com as tabelas
 - Sloboda Tuzla x Leotar (2005-11-19): fica 1-0 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 1-4, que fecha pior com as tabelas
 - 10 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Žepče x Orašje, ogol 2005-10-15, RSSSF 2005-10-16)
@@ -203,6 +207,7 @@ Gerado por `python coleta/bih-1/importar.py`. Pacote em `data/coleta/bih-1/pacot
 
 - Travnik: o ogol chama de "Novi Travnik" (código 109149) o clube de Travnik dessas temporadas; a Wikipédia e a RSSSF dão o NK Travnik, e o NK Novi Travnik nunca jogou a Premijer Liga (o código 1809, "Travnik", começa em 2008/09)
 - Čelik Zenica x Modriča: placar corrigido para 0-1 (o ogol dá Čelik Zenica 0-2 Modriča na 30ª rodada; a matriz da Wikipédia e as rodadas da RSSSF dão 0-1, e a tabela da RSSSF fecha com 0-1 (só a da Wikipédia fecha com 0-2))
+- 240 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Zrinjski Mostar x Radnik Bijeljina (2006-08-05, 19:00 no ogol); Sloboda Tuzla x Široki Brijeg (2006-08-05, 19:00 no ogol); Posušje x Željezničar Sarajevo (2006-08-05, 19:00 no ogol); Čelik Zenica x Slavija Sarajevo (2006-08-05, 19:00 no ogol); Sarajevo x Jedinstvo Bihać (2006-08-05, 19:00 no ogol); e mais 235
 - Orašje x Zrinjski Mostar (2007-04-07): fica 3-0, decidido fora de campo (nota da matriz da Wikipédia); o ogol dá 3-2
 - 211 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Zrinjski Mostar x Radnik Bijeljina, ogol 2006-08-05, RSSSF 2006-08-06)
 - placar diferente na matriz da Wikipédia — Orašje x Jedinstvo Bihać: ogol 4-0; Wikipédia 5-0
@@ -217,6 +222,7 @@ Gerado por `python coleta/bih-1/importar.py`. Pacote em `data/coleta/bih-1/pacot
 
 - Travnik: o ogol chama de "Novi Travnik" (código 109149) o clube de Travnik dessas temporadas; a Wikipédia e a RSSSF dão o NK Travnik, e o NK Novi Travnik nunca jogou a Premijer Liga (o código 1809, "Travnik", começa em 2008/09)
 - Jedinstvo Bihać x Leotar: data corrigida para 2007-09-29 (o ogol dá 22/09/2007, o dia da 7ª rodada, em que o Jedinstvo e o Leotar também jogaram; a RSSSF dá a 8ª rodada, com este jogo, em 29/09/2007)
+- 184 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Jedinstvo Bihać x Leotar (2007-09-29, 19:00 no ogol); Slavija Sarajevo x Travnik (2007-09-29, 19:00 no ogol); Modriča x Posušje (2007-09-29, 19:00 no ogol); Čelik Zenica x Željezničar Sarajevo (2007-09-29, 19:00 no ogol); Sarajevo x Žepče (2007-09-29, 19:00 no ogol); e mais 179
 - Travnik x Laktaši (2008-02-23): fica 5-1 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 2-1, que fecha pior com as tabelas
 - 138 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Posušje x Leotar, ogol 2007-08-04, RSSSF 2007-08-05)
 - placar diferente na matriz da Wikipédia — Slavija Sarajevo x Leotar: ogol 4-2; Wikipédia 3-0
@@ -254,6 +260,7 @@ Gerado por `python coleta/bih-1/importar.py`. Pacote em `data/coleta/bih-1/pacot
 
 ### 2011/12
 
+- 1 jogo do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Široki Brijeg x Željezničar Sarajevo (2011-08-08, 23:00 no ogol)
 - Borac Banja Luka x Željezničar Sarajevo (2011-09-24): DA no ogol; fica 0-3 pela matriz da Wikipédia
 - Zvijezda Gradačac x Široki Brijeg (2011-08-13): fica 0-2 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 0-1, que fecha pior com as tabelas
 - 2 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Široki Brijeg x Željezničar Sarajevo, ogol 2011-08-08, RSSSF 2011-08-07)
@@ -265,6 +272,7 @@ Gerado por `python coleta/bih-1/importar.py`. Pacote em `data/coleta/bih-1/pacot
 
 ### 2013/14
 
+- 5 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Čelik Zenica x Vitez (2014-08-01, 19:00 no ogol); Slavija Sarajevo x Zrinjski Mostar (2014-08-01, 19:00 no ogol); Široki Brijeg x Radnik Bijeljina (2014-08-01, 19:00 no ogol); Sarajevo x Zvijezda Gradačac (2014-08-01, 19:00 no ogol); Olimpik x Željezničar Sarajevo (2014-08-01, 19:00 no ogol)
 - 15 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Radnik Bijeljina x Čelik Zenica, ogol 2013-10-05, RSSSF 2013-10-06)
 - placar diferente na matriz da Wikipédia — Čelik Zenica x Slavija Sarajevo: ogol 3-1; Wikipédia 2-0
 - placar diferente na matriz da Wikipédia — Radnik Bijeljina x Zvijezda Gradačac: ogol 1-0; Wikipédia 1-1
@@ -322,6 +330,7 @@ Gerado por `python coleta/bih-1/importar.py`. Pacote em `data/coleta/bih-1/pacot
 
 ### 2021/22
 
+- 3 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Velež Mostar x Tuzla City (2023-05-12, 19:00 no ogol); Borac Banja Luka x Velež Mostar (2023-05-19, 19:00 no ogol); Velež Mostar x Sarajevo (2023-05-26, 19:00 no ogol)
 - Velež Mostar x Borac Banja Luka (2021-09-21): DA no ogol; fica 0-3 pela matriz da Wikipédia
 - Sarajevo x Posušje (2022-03-20): fica 6-0 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 3-1, que fecha pior com as tabelas
 - Borac Banja Luka x Leotar: o ogol dá 2023-03-18 (fora da temporada); fica 2022-03-18, o mesmo dia e mês no ano da temporada (perto dos outros jogos da rodada 23)
@@ -338,10 +347,12 @@ Gerado por `python coleta/bih-1/importar.py`. Pacote em `data/coleta/bih-1/pacot
 
 ### 2022/23
 
+- 1 jogo do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Sarajevo x Sloga Doboj (2023-04-07, 19:00 no ogol)
 - 6 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Leotar x Borac Banja Luka, ogol 2022-11-12, RSSSF 2022-11-14)
 
 ### 2023/24
 
+- 4 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Zvijezda 09 x Borac Banja Luka (2023-12-01, 20:00 no ogol); GOŠK Gabela x Sloga Doboj (2024-05-25, 19:00 no ogol); Posušje x Zvijezda 09 (2024-05-25, 19:00 no ogol); Tuzla City x Velež Mostar (2024-05-25, 19:00 no ogol)
 - 2 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Široki Brijeg x Željezničar Sarajevo, ogol 2024-02-25, RSSSF 2024-02-26)
 
 ### 2024/25

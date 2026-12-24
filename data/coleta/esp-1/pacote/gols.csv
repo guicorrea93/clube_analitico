@@ -155,7 +155,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0065,Málaga,Kizito Musampa,6,,normal,ESPN
 2001-0065,Celta,Valery Karpin,9,,normal,ESPN
 2001-0065,Málaga,Julio Dely Valdes,45,,normal,ESPN
-2001-0067,Betis,Henrique Pataco Joao Tomas,80,,penalti,ESPN
+2001-0067,Betis,João Tomás,80,,penalti,ESPN
 2001-0068,Real Sociedad,Igor Gabilondo,30,,normal,ESPN
 2001-0068,Real Sociedad,Georgi Demetradze,33,,normal,ESPN
 2001-0068,Sevilla,Moisés Xavier García,53,,normal,ESPN
@@ -298,7 +298,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0127,Málaga,Julio Dely Valdes,17,,normal,ESPN
 2001-0127,Málaga,Ariel Zarate,45,,normal,ESPN
 2001-0127,Osasuna,Mojarro Ivan Rosado,90,,normal,ESPN
-2001-0128,Betis,Henrique Pataco Joao Tomas,53,,normal,ESPN
+2001-0128,Betis,João Tomás,53,,normal,ESPN
 2001-0128,Betis,Gabriel Amato,59,,penalti,ESPN
 2001-0129,Valladolid,Cuauhtemoc Blanco,21,,penalti,ESPN
 2001-0129,Valladolid,Fernando Fernandez,70,,normal,ESPN
@@ -392,7 +392,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0166,Celta,Gustavo Lopez,76,,normal,ESPN
 2001-0167,Málaga,Dario Silva,32,,normal,ESPN
 2001-0167,Deportivo La Coruña,Noureddine Naybet,77,,normal,ESPN
-2001-0168,Betis,Henrique Pataco Joao Tomas,45,,penalti,ESPN
+2001-0168,Betis,João Tomás,45,,penalti,ESPN
 2001-0170,Barcelona,Patrick Kluivert,38,,normal,ESPN
 2001-0171,Las Palmas,Luis Tevenet,11,,normal,ESPN
 2001-0171,Tenerife,Tomas Olias,50,,contra,ESPN
@@ -481,7 +481,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0203,Celta,Henrique Catanha,71,,normal,ESPN
 2001-0204,Deportivo La Coruña,Ignacio Nacho Gonzalez,65,,contra,ESPN
 2001-0205,Espanyol,Juan Francisco Palencia,78,,normal,ESPN
-2001-0205,Betis,Henrique Pataco Joao Tomas,87,,normal,ESPN
+2001-0205,Betis,João Tomás,87,,normal,ESPN
 2001-0206,Mallorca,Albert Luque,35,,normal,ESPN
 2001-0206,Mallorca,Vicente Engonga,70,,penalti,ESPN
 2001-0206,Mallorca,Roberto Losada,90,,normal,ESPN
@@ -855,8 +855,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0346,Espanyol,Tamudo,24,,normal,ESPN
 2001-0346,Espanyol,Juan Francisco Palencia,76,,normal,ESPN
 2001-0346,Villarreal,Rodolfo Arruabarrena,88,,normal,ESPN
-2001-0348,Betis,Henrique Pataco Joao Tomas,43,,normal,ESPN
-2001-0348,Betis,Henrique Pataco Joao Tomas,46,,normal,ESPN
+2001-0348,Betis,João Tomás,43,,normal,ESPN
+2001-0348,Betis,João Tomás,46,,normal,ESPN
 2001-0348,Betis,Benjamín,59,,penalti,ESPN
 2001-0349,Valladolid,Jorge Tote,64,,normal,ESPN
 2001-0350,Valencia,Aldo Duscher,69,,contra,ESPN
@@ -887,7 +887,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0356,Deportivo La Coruña,Gonzalez Fran,76,,normal,ESPN
 2001-0356,Málaga,Julio Dely Valdes,80,,penalti,ESPN
 2001-0357,Betis,Benjamín,8,,normal,ESPN
-2001-0357,Betis,Henrique Pataco Joao Tomas,52,,normal,ESPN
+2001-0357,Betis,João Tomás,52,,normal,ESPN
 2001-0357,Betis,Gabriel Amato,80,,normal,ESPN
 2001-0357,Mallorca,Albert Luque,90,,normal,ESPN
 2001-0358,Rayo Vallecano,Roberto Peragon,16,,normal,ESPN
@@ -2985,7 +2985,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0008,Zaragoza,Alvaro,22,,normal,ESPN
 2004-0008,Zaragoza,Sávio,62,,normal,ESPN
 2004-0008,Zaragoza,Alvaro,79,,normal,ESPN
-2004-0009,Sevilla,Renato ,47,,normal,ESPN
+2004-0009,Sevilla,Renato,47,,normal,ESPN
 2004-0010,Valencia,Carlos Marchena,26,,normal,ESPN
 2004-0010,Valencia,Rubén Baraja,38,,normal,ESPN
 2004-0010,Villarreal,Diego Forlán,77,,normal,ESPN
@@ -3042,7 +3042,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0029,Zaragoza,Sávio,57,,normal,ESPN
 2004-0029,Zaragoza,David Villa,69,,normal,ESPN
 2004-0029,Albacete,Rubén Castro,89,,normal,ESPN
-2004-0030,Sevilla,Renato ,20,,normal,ESPN
+2004-0030,Sevilla,Renato,20,,normal,ESPN
 2004-0030,Sevilla,Júlio Baptista,46,,normal,ESPN
 2004-0030,Sevilla,Júlio Baptista,53,,normal,ESPN
 2004-0031,Real Madrid,David Beckham,60,,normal,ESPN
@@ -3431,7 +3431,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0192,Barcelona,Samuel Eto'o,7,,normal,ESPN
 2004-0192,Barcelona,Ronaldinho,73,,normal,ESPN
 2004-0192,Barcelona,Deco,76,,normal,ESPN
-2004-0193,Sevilla,Renato ,36,,normal,ESPN
+2004-0193,Sevilla,Renato,36,,normal,ESPN
 2004-0193,Sevilla,Antonio Ramiro Perez,45,,normal,ESPN
 2004-0194,Deportivo La Coruña,João Paulo,9,,normal,ESPN
 2004-0194,Espanyol,Fredson,15,,normal,ESPN
@@ -4789,7 +4789,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0359,Racing Santander,Sergio Matabuena,90,2,normal,ESPN
 2005-0360,Barcelona,Daniel Jarque,19,,contra,ESPN
 2005-0360,Barcelona,Ronaldinho,51,,normal,ESPN
-2005-0361,Sevilla,Renato ,18,,normal,ESPN
+2005-0361,Sevilla,Renato,18,,normal,ESPN
 2005-0361,Sevilla,Fernando Sales,90,,normal,ESPN
 2005-0362,Valencia,David Villa,11,,penalti,ESPN
 2005-0362,Atlético de Madrid,Maxi Rodríguez,20,,normal,ESPN
@@ -5177,7 +5177,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0141,Athletic Bilbao,Javi Martínez,8,,normal,ESPN
 2006-0141,Athletic Bilbao,Javi Martínez,90,2,normal,ESPN
 2006-0142,Mallorca,Bosko Jankovic,17,,normal,ESPN
-2006-0142,Racing Santander,Rubén ,64,,normal,ESPN
+2006-0142,Racing Santander,Rubén,64,,normal,ESPN
 2006-0142,Racing Santander,Javier Balboa,88,,normal,ESPN
 2006-0143,Valencia,Miguel Angel Angulo,42,,normal,ESPN
 2006-0144,Atlético de Madrid,Maniche,24,,normal,ESPN
@@ -5207,7 +5207,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0152,Levante,Nino,90,3,normal,ESPN
 2006-0154,Espanyol,Tamudo,74,,normal,ESPN
 2006-0155,Betis,Marcos Assuncao,64,,penalti,ESPN
-2006-0156,Racing Santander,Rubén ,49,,normal,ESPN
+2006-0156,Racing Santander,Rubén,49,,normal,ESPN
 2006-0156,Racing Santander,Gonzalo Colsa,64,,normal,ESPN
 2006-0156,Villarreal,Marquitos,87,,normal,ESPN
 2006-0157,Recreativo Huelva,Florent Sinama-Pongolle,35,,normal,ESPN
@@ -5242,7 +5242,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0170,Barcelona,Javier Saviola,60,,normal,ESPN
 2006-0170,Espanyol,Tamudo,65,,normal,ESPN
 2006-0170,Espanyol,Francisco Rufete,90,1,normal,ESPN
-2006-0171,Valencia,Hugo Miguel Ferreira Viana,52,,normal,ESPN
+2006-0171,Valencia,Hugo Viana,52,,normal,ESPN
 2006-0171,Valencia,Fernando Morientes,56,,normal,ESPN
 2006-0171,Valencia,Roberto Ayala,79,,normal,ESPN
 2006-0172,Villarreal,Diego Forlán,71,,normal,ESPN
@@ -5576,7 +5576,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0320,Sevilla,Javier Chevantón,53,,normal,ESPN
 2006-0320,Espanyol,Coro,60,,normal,ESPN
 2006-0320,Sevilla,José Martí,74,,normal,ESPN
-2006-0321,Valencia,Hugo Miguel Ferreira Viana,39,,normal,ESPN
+2006-0321,Valencia,Hugo Viana,39,,normal,ESPN
 2006-0321,Deportivo La Coruña,Sebastián Taborda,69,,normal,ESPN
 2006-0321,Valencia,David Silva,74,,normal,ESPN
 2006-0322,Barcelona,Andrés Iniesta,47,,normal,ESPN
@@ -5650,7 +5650,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0344,Barcelona,Lionel Messi,80,,normal,ESPN
 2006-0344,Barcelona,Andrés Iniesta,90,,normal,ESPN
 2006-0345,Deportivo La Coruña,Rodolfo Bodipo,72,,normal,ESPN
-2006-0345,Sevilla,Renato ,76,,normal,ESPN
+2006-0345,Sevilla,Renato,76,,normal,ESPN
 2006-0345,Sevilla,Frédéric Kanouté,83,,normal,ESPN
 2006-0346,Espanyol,Coro,4,,normal,ESPN
 2006-0346,Getafe,Francisco Casquero,8,,normal,ESPN
@@ -6200,7 +6200,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0166,Osasuna,Hector Font,9,,normal,ESPN
 2007-0166,Osasuna,Jaroslav Plasil,47,,normal,ESPN
 2007-0166,Mallorca,Daniel Güiza,49,,normal,ESPN
-2007-0166,Osasuna,Hugo Miguel Ferreira Viana,90,4,normal,ESPN
+2007-0166,Osasuna,Hugo Viana,90,4,normal,ESPN
 2007-0167,Real Madrid,Júlio Baptista,36,,normal,ESPN
 2007-0168,Deportivo La Coruña,Sergio González Soriano,85,,penalti,ESPN
 2007-0170,Recreativo Huelva,Javier Camuñas,37,,normal,ESPN
@@ -6598,7 +6598,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0313,Deportivo La Coruña,Sergio González Soriano,64,,penalti,ESPN
 2007-0313,Deportivo La Coruña,Filipe Luís,79,,normal,ESPN
 2007-0314,Osasuna,Martin Astudillo,31,,normal,ESPN
-2007-0316,Sevilla,Renato ,43,,normal,ESPN
+2007-0316,Sevilla,Renato,43,,normal,ESPN
 2007-0316,Mallorca,Daniel Güiza,47,,normal,ESPN
 2007-0316,Sevilla,Frédéric Kanouté,66,,normal,ESPN
 2007-0316,Sevilla,Dani Alves,76,,normal,ESPN
@@ -6683,8 +6683,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0347,Racing Santander,David Gutierrez de Coz,36,,contra,ESPN
 2007-0347,Racing Santander,Jorge López,46,,normal,ESPN
 2007-0347,Racing Santander,Pedro Munitis,58,,normal,ESPN
-2007-0348,Sevilla,Renato ,9,,normal,ESPN
-2007-0348,Sevilla,Renato ,40,,normal,ESPN
+2007-0348,Sevilla,Renato,9,,normal,ESPN
+2007-0348,Sevilla,Renato,40,,normal,ESPN
 2007-0349,Betis,David Odonkor,44,,normal,ESPN
 2007-0349,Almería,Rubén Pulido,47,,normal,ESPN
 2007-0350,Villarreal,Nihat Kahveci,37,,normal,ESPN
@@ -6701,7 +6701,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0353,Mallorca,Óscar Trejo,90,3,normal,ESPN
 2007-0354,Sevilla,Federico Fazio,29,,normal,ESPN
 2007-0354,Sevilla,Federico Fazio,65,,normal,ESPN
-2007-0354,Sevilla,Renato ,90,2,normal,ESPN
+2007-0354,Sevilla,Renato,90,2,normal,ESPN
 2007-0355,Betis,Mark González,51,,penalti,ESPN
 2007-0355,Valladolid,Víctor Fernández,63,,normal,ESPN
 2007-0356,Real Madrid,Raúl,13,,normal,ESPN
@@ -6933,7 +6933,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0059,Málaga,Duda,48,,normal,ESPN
 2008-0059,Málaga,Eliseu,63,,normal,ESPN
 2008-0060,Sevilla,Frédéric Kanouté,26,,normal,ESPN
-2008-0060,Sevilla,Renato ,40,,normal,ESPN
+2008-0060,Sevilla,Renato,40,,normal,ESPN
 2008-0060,Sevilla,Adriano,76,,normal,ESPN
 2008-0060,Sevilla,Javier Chevantón,81,,normal,ESPN
 2008-0061,Real Madrid,Ruud van Nistelrooy,1,,normal,ESPN
@@ -7011,7 +7011,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0086,Deportivo La Coruña,Riki,60,,normal,ESPN
 2008-0086,Deportivo La Coruña,Ángel Lafita,79,,normal,ESPN
 2008-0086,Deportivo La Coruña,Ángel Lafita,87,,normal,ESPN
-2008-0087,Sevilla,Renato ,19,,normal,ESPN
+2008-0087,Sevilla,Renato,19,,normal,ESPN
 2008-0087,Sevilla,Jesús Navas,24,,normal,ESPN
 2008-0087,Valladolid,Jonathan Sesma Gonzalez,44,,normal,ESPN
 2008-0087,Valladolid,Fabián Canobbio,51,,normal,ESPN
@@ -7192,7 +7192,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0140,Sevilla,Frédéric Kanouté,39,,normal,ESPN
 2008-0140,Real Madrid,Gonzalo Higuaín,67,,normal,ESPN
 2008-0140,Real Madrid,Fernando Gago,69,,normal,ESPN
-2008-0140,Sevilla,Renato ,85,,normal,ESPN
+2008-0140,Sevilla,Renato,85,,normal,ESPN
 2008-0141,Barcelona,Samuel Eto'o,83,,normal,ESPN
 2008-0141,Barcelona,Lionel Messi,90,1,normal,ESPN
 2008-0142,Espanyol,Roman Martinez,28,,normal,ESPN
@@ -7214,7 +7214,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0147,Valladolid,Pedro López,25,,normal,ESPN
 2008-0147,Valladolid,Pedro León,56,,normal,ESPN
 2008-0148,Recreativo Huelva,Adrián Colunga,84,,normal,ESPN
-2008-0149,Sevilla,Renato ,45,1,normal,ESPN
+2008-0149,Sevilla,Renato,45,1,normal,ESPN
 2008-0150,Racing Santander,Ezequiel Garay,33,,falta,ESPN
 2008-0150,Almería,Santiago Acasiete,62,,normal,ESPN
 2008-0151,Atlético de Madrid,Maxi Rodríguez,7,,normal,ESPN
@@ -7274,7 +7274,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0170,Almería,Corona,35,,falta,ESPN
 2008-0171,Deportivo La Coruña,Rodolfo Bodipo,34,,normal,ESPN
 2008-0171,Sevilla,Luis Fabiano,51,,normal,ESPN
-2008-0171,Sevilla,Renato ,78,,normal,ESPN
+2008-0171,Sevilla,Renato,78,,normal,ESPN
 2008-0171,Sevilla,Diego Capel,90,3,normal,ESPN
 2008-0172,Valencia,Rubén Baraja,1,,normal,ESPN
 2008-0172,Valencia,David Villa,10,,normal,ESPN
@@ -7309,7 +7309,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0181,Barcelona,Samuel Eto'o,41,,normal,ESPN
 2008-0181,Barcelona,Thierry Henry,82,,normal,ESPN
 2008-0181,Barcelona,Samuel Eto'o,86,,penalti,ESPN
-2008-0182,Sevilla,Renato ,82,,normal,ESPN
+2008-0182,Sevilla,Renato,82,,normal,ESPN
 2008-0183,Valencia,David Villa,2,,normal,ESPN
 2008-0183,Athletic Bilbao,Igor Gabilondo,18,,normal,ESPN
 2008-0183,Valencia,Fernando Morientes,30,,normal,ESPN
@@ -7531,7 +7531,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0259,Valladolid,Henok Goitom,48,,normal,ESPN
 2008-0259,Recreativo Huelva,Javier Camuñas,87,,normal,ESPN
 2008-0260,Sevilla,Frédéric Kanouté,5,,normal,ESPN
-2008-0260,Sevilla,Renato ,62,,normal,ESPN
+2008-0260,Sevilla,Renato,62,,normal,ESPN
 2008-0260,Almería,Álvaro Negredo,70,,penalti,ESPN
 2008-0261,Real Madrid,Arjen Robben,22,,normal,ESPN
 2008-0261,Real Madrid,Gabriel Heinze,34,,normal,ESPN
@@ -7733,7 +7733,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0329,Mallorca,Gonzalo Castro,76,,normal,ESPN
 2008-0329,Recreativo Huelva,Javier Camuñas,81,,normal,ESPN
 2008-0329,Mallorca,Alhassane Keita,90,1,normal,ESPN
-2008-0330,Sevilla,Renato ,16,,normal,ESPN
+2008-0330,Sevilla,Renato,16,,normal,ESPN
 2008-0330,Real Madrid,Raúl,45,,normal,ESPN
 2008-0330,Real Madrid,Raúl,63,,normal,ESPN
 2008-0330,Real Madrid,Raúl,66,,normal,ESPN
@@ -7975,7 +7975,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0039,Deportivo La Coruña,Riki,79,,normal,ESPN
 2009-0040,Sporting de Gijón,Diego Castro,29,,normal,ESPN
 2009-0040,Zaragoza,Abel Aguilar,54,,normal,ESPN
-2009-0041,Sevilla,Renato ,5,,falta,ESPN
+2009-0041,Sevilla,Renato,5,,falta,ESPN
 2009-0041,Sevilla,Álvaro Negredo,21,,normal,ESPN
 2009-0041,Sevilla,Frédéric Kanouté,45,2,normal,ESPN
 2009-0041,Sevilla,Jesús Navas,75,,normal,ESPN
@@ -8015,7 +8015,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0056,Athletic Bilbao,Iker Muniain,77,,normal,ESPN
 2009-0057,Sevilla,Jesús Navas,33,,normal,ESPN
 2009-0057,Real Madrid,Pepe,48,,normal,ESPN
-2009-0057,Sevilla,Renato ,66,,normal,ESPN
+2009-0057,Sevilla,Renato,66,,normal,ESPN
 2009-0058,Mallorca,José Martí,12,,penalti,ESPN
 2009-0058,Sporting de Gijón,Luis Morán,59,,normal,ESPN
 2009-0058,Sporting de Gijón,Miguel de las Cuevas,64,,normal,ESPN
@@ -8132,7 +8132,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0101,Barcelona,Dani Alves,54,,normal,ESPN
 2009-0101,Athletic Bilbao,Gaizka Toquero,63,,normal,ESPN
 2009-0102,Sevilla,Diego Perotti,32,,normal,ESPN
-2009-0102,Sevilla,Renato ,48,,normal,ESPN
+2009-0102,Sevilla,Renato,48,,normal,ESPN
 2009-0102,Tenerife,Nino,75,,normal,ESPN
 2009-0103,Atlético de Madrid,Sergio Agüero,3,,normal,ESPN
 2009-0103,Deportivo La Coruña,Diego Colotto,21,,normal,ESPN
@@ -8272,7 +8272,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0149,Valladolid,Haris Medunjanin,90,,normal,ESPN
 2009-0150,Villarreal,Joseba Llorente,50,,normal,ESPN
 2009-0150,Villarreal,Giuseppe Rossi,72,,normal,ESPN
-2009-0151,Sevilla,Renato ,44,,normal,ESPN
+2009-0151,Sevilla,Renato,44,,normal,ESPN
 2009-0151,Atlético de Madrid,Ivica Dragutinovic,48,,contra,ESPN
 2009-0151,Atlético de Madrid,Antonio López,90,4,normal,ESPN
 2009-0152,Barcelona,Pedro,7,,normal,ESPN
@@ -8488,7 +8488,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0235,Almería,Fernando Soriano,29,,normal,ESPN
 2009-0235,Almería,Albert Crusat,67,,normal,ESPN
 2009-0236,Valladolid,Alberto Bueno,49,,normal,ESPN
-2009-0236,Mallorca,Rubén ,69,,normal,ESPN
+2009-0236,Mallorca,Rubén,69,,normal,ESPN
 2009-0236,Mallorca,Julio Álvarez,83,,normal,ESPN
 2009-0238,Sporting de Gijón,Miguel de las Cuevas,18,,normal,ESPN
 2009-0238,Osasuna,Javad Nekounam,39,,penalti,ESPN
@@ -8704,7 +8704,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0317,Racing Santander,Mohamed Tchite,37,,penalti,ESPN
 2009-0317,Racing Santander,Mohamed Tchite,51,,penalti,ESPN
 2009-0317,Racing Santander,Manuel Arana,90,2,normal,ESPN
-2009-0318,Mallorca,Rubén ,13,,normal,ESPN
+2009-0318,Mallorca,Rubén,13,,normal,ESPN
 2009-0318,Zaragoza,Humberto Suazo,22,,normal,ESPN
 2009-0319,Almería,Albert Crusat,14,,normal,ESPN
 2009-0319,Real Madrid,Cristiano Ronaldo,27,,normal,ESPN
@@ -8728,7 +8728,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0329,Racing Santander,Mohamed Tchite,44,,normal,ESPN
 2009-0329,Racing Santander,Mohamed Tchite,58,,penalti,ESPN
 2009-0329,Xerez,Victor Sánchez,73,,normal,ESPN
-2009-0330,Mallorca,Rubén ,36,,normal,ESPN
+2009-0330,Mallorca,Rubén,36,,normal,ESPN
 2009-0330,Mallorca,Alhassane Keita,90,1,normal,ESPN
 2009-0331,Barcelona,Jeffrén Suárez,14,,normal,ESPN
 2009-0331,Barcelona,Thierry Henry,24,,normal,ESPN
@@ -8893,7 +8893,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0002,Sevilla,Abdoulay Konko,12,,normal,ESPN
 2010-0002,Sevilla,Álvaro Negredo,28,,penalti,ESPN
 2010-0002,Sevilla,Abdoulay Konko,62,,normal,ESPN
-2010-0002,Sevilla,Renato ,88,,normal,ESPN
+2010-0002,Sevilla,Renato,88,,normal,ESPN
 2010-0003,Valencia,Aritz Aduriz,9,,normal,ESPN
 2010-0003,Málaga,Sebastián Fernández,45,,normal,ESPN
 2010-0003,Valencia,Joaquín,70,,normal,ESPN
@@ -9798,7 +9798,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0336,Málaga,Júlio Baptista,76,,normal,ESPN
 2010-0337,Racing Santander,Markus Rosenberg,13,,normal,ESPN
 2010-0337,Racing Santander,Kennedy Bakircioglu,43,,falta,ESPN
-2010-0338,Sevilla,Renato ,58,,normal,ESPN
+2010-0338,Sevilla,Renato,58,,normal,ESPN
 2010-0339,Getafe,Pedro Ríos,31,,normal,ESPN
 2010-0339,Villarreal,Cani,61,,normal,ESPN
 2010-0339,Villarreal,Giuseppe Rossi,74,,normal,ESPN
@@ -9996,7 +9996,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0023,Málaga,Pablo Caceres,39,,contra,ESPN
 2011-0024,Sevilla,Frédéric Kanouté,53,,normal,ESPN
 2011-0025,Valencia,Roberto Soldado,30,,normal,ESPN
-2011-0026,Betis,Beñat ,7,,falta,ESPN
+2011-0026,Betis,Beñat,7,,falta,ESPN
 2011-0026,Betis,Ignacio Pérez Santamaría,13,,normal,ESPN
 2011-0026,Athletic Bilbao,Óscar de Marcos,38,,normal,ESPN
 2011-0026,Betis,Salva Sevilla,45,1,penalti,ESPN
@@ -10029,7 +10029,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0040,Betis,Roque Santa Cruz,7,,normal,ESPN
 2011-0040,Betis,Salva Sevilla,12,,penalti,ESPN
 2011-0040,Zaragoza,Efraín Juárez,36,,normal,ESPN
-2011-0040,Betis,Beñat ,47,,penalti,ESPN
+2011-0040,Betis,Beñat,47,,penalti,ESPN
 2011-0040,Betis,Roque Santa Cruz,49,,normal,ESPN
 2011-0040,Zaragoza,Juankar,77,,normal,ESPN
 2011-0040,Zaragoza,Juankar,79,,normal,ESPN
@@ -10381,7 +10381,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0182,Racing Santander,Cristhian Stuani,14,,normal,ESPN
 2011-0182,Getafe,Jaime Gavilan,26,,normal,ESPN
 2011-0182,Getafe,Miku Fedor,83,,normal,ESPN
-2011-0183,Betis,Beñat ,26,,falta,ESPN
+2011-0183,Betis,Beñat,26,,falta,ESPN
 2011-0183,Sevilla,Álvaro Negredo,41,,normal,ESPN
 2011-0184,Atlético de Madrid,Radamel Falcao,3,,penalti,ESPN
 2011-0184,Atlético de Madrid,Adrián,47,,normal,ESPN
@@ -10746,7 +10746,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0303,Rayo Vallecano,Tito,79,,normal,ESPN
 2011-0304,Betis,Roque Santa Cruz,35,,normal,ESPN
 2011-0304,Betis,Rubén Castro,38,,normal,ESPN
-2011-0304,Betis,Beñat ,59,,normal,ESPN
+2011-0304,Betis,Beñat,59,,normal,ESPN
 2011-0304,Villarreal,Marco Ruben,90,4,penalti,ESPN
 2011-0305,Zaragoza,Carlos Reina Aranda,30,,normal,ESPN
 2011-0305,Barcelona,Carles Puyol,36,,normal,ESPN
@@ -10899,8 +10899,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0357,Mallorca,Gonzalo Castro,62,,normal,ESPN
 2011-0358,Zaragoza,Edua Oriol,11,,normal,ESPN
 2011-0359,Sevilla,Álvaro Negredo,5,,normal,ESPN
-2011-0359,Betis,Beñat ,43,,normal,ESPN
-2011-0359,Betis,Beñat ,90,3,normal,ESPN
+2011-0359,Betis,Beñat,43,,normal,ESPN
+2011-0359,Betis,Beñat,90,3,normal,ESPN
 2011-0360,Valencia,Aritz Aduriz,77,,normal,ESPN
 2011-0360,Valencia,Jonas,83,,normal,ESPN
 2011-0360,Valencia,Aritz Aduriz,87,,normal,ESPN
@@ -10966,7 +10966,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0003,Getafe,Alexis,50,,normal,ESPN
 2012-0004,Betis,Rubén Castro,7,,normal,ESPN
 2012-0004,Betis,Jorge Molina,26,,normal,ESPN
-2012-0004,Betis,Beñat ,31,,normal,ESPN
+2012-0004,Betis,Beñat,31,,normal,ESPN
 2012-0004,Athletic Bilbao,Óscar de Marcos,47,,normal,ESPN
 2012-0004,Athletic Bilbao,Mikel San José,67,,normal,ESPN
 2012-0004,Athletic Bilbao,Mikel San José,76,,normal,ESPN
@@ -11238,7 +11238,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0098,Espanyol,Diego Colotto,77,,normal,ESPN
 2012-0100,Betis,Jorge Molina,59,,normal,ESPN
 2012-0100,Getafe,Diego Castro,68,,normal,ESPN
-2012-0100,Betis,Beñat ,74,,falta,ESPN
+2012-0100,Betis,Beñat,74,,falta,ESPN
 2012-0100,Betis,Rubén Castro,76,,normal,ESPN
 2012-0100,Getafe,Pedro León,90,,normal,ESPN
 2012-0100,Betis,Salva Sevilla,90,3,normal,ESPN
@@ -11317,7 +11317,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0122,Málaga,Isco,90,2,normal,ESPN
 2012-0123,Rayo Vallecano,Léo Baptistão,87,,normal,ESPN
 2012-0123,Rayo Vallecano,Andrija Delibasic,90,,normal,ESPN
-2012-0124,Betis,Beñat ,17,,normal,ESPN
+2012-0124,Betis,Beñat,17,,normal,ESPN
 2012-0125,Valladolid,Manucho,63,,normal,ESPN
 2012-0126,Athletic Bilbao,Óscar de Marcos,23,,normal,ESPN
 2012-0126,Deportivo La Coruña,Abel Aguilar,52,,normal,ESPN
@@ -11435,7 +11435,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0168,Málaga,Roque Santa Cruz,72,,normal,ESPN
 2012-0168,Málaga,Roque Santa Cruz,76,,normal,ESPN
 2012-0168,Real Madrid,Karim Benzema,82,,normal,ESPN
-2012-0169,Betis,Beñat ,5,,falta,ESPN
+2012-0169,Betis,Beñat,5,,falta,ESPN
 2012-0169,Mallorca,Víctor Casadesús,30,,normal,ESPN
 2012-0169,Mallorca,Javier Moreno,47,,penalti,ESPN
 2012-0170,Barcelona,Xavi,43,,normal,ESPN
@@ -11770,7 +11770,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0287,Deportivo La Coruña,Carlos Marchena,48,,normal,ESPN
 2012-0287,Deportivo La Coruña,Riki,60,,normal,ESPN
 2012-0287,Mallorca,Emilio Nsue,86,,normal,ESPN
-2012-0288,Valladolid,Rubén ,11,,contra,ESPN
+2012-0288,Valladolid,Rubén,11,,contra,ESPN
 2012-0288,Osasuna,Enrique Sola,50,,normal,ESPN
 2012-0288,Osasuna,Enrique Sola,60,,normal,ESPN
 2012-0288,Osasuna,Miguel de las Cuevas,69,,normal,ESPN
@@ -12168,7 +12168,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0039,Celta,Charles,14,,normal,ESPN
 2013-0039,Athletic Bilbao,Mikel San José,18,,normal,ESPN
 2013-0039,Athletic Bilbao,Andoni Iraola,61,,normal,ESPN
-2013-0039,Athletic Bilbao,Beñat ,68,,normal,ESPN
+2013-0039,Athletic Bilbao,Beñat,68,,normal,ESPN
 2013-0039,Celta,Santi Mina,79,,normal,ESPN
 2013-0041,Osasuna,Emiliano Armenteros,16,,normal,ESPN
 2013-0041,Osasuna,Oriol Riera,48,,normal,ESPN
@@ -13421,7 +13421,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0123,Espanyol,Felipe Caicedo,19,,normal,ESPN
 2014-0123,Espanyol,Sergio García,34,,normal,ESPN
 2014-0124,Athletic Bilbao,Mikel San José,36,,normal,ESPN
-2014-0124,Athletic Bilbao,Beñat ,90,,falta,ESPN
+2014-0124,Athletic Bilbao,Beñat,90,,falta,ESPN
 2014-0124,Getafe,Ángel Lafita,90,1,normal,ESPN
 2014-0125,Real Madrid,Karim Benzema,18,,normal,ESPN
 2014-0125,Real Madrid,Gareth Bale,83,,normal,ESPN
@@ -14062,7 +14062,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0370,Málaga,Sergi Darder,90,,normal,ESPN
 2014-0371,Athletic Bilbao,Aritz Aduriz,25,,penalti,ESPN
 2014-0371,Athletic Bilbao,Andoni Iraola,28,,normal,ESPN
-2014-0371,Athletic Bilbao,Beñat ,36,,falta,ESPN
+2014-0371,Athletic Bilbao,Beñat,36,,falta,ESPN
 2014-0371,Athletic Bilbao,Aritz Aduriz,60,,normal,ESPN
 2014-0372,Espanyol,Sergio García,23,,penalti,ESPN
 2014-0372,Celta,Hugo Mallo,38,,normal,ESPN
@@ -14858,7 +14858,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0277,Barcelona,Lionel Messi,41,,normal,ESPN
 2015-0277,Barcelona,Lionel Messi,76,,penalti,ESPN
 2015-0277,Barcelona,Luis Suárez,84,,normal,ESPN
-2015-0278,Athletic Bilbao,Beñat ,27,,falta,ESPN
+2015-0278,Athletic Bilbao,Beñat,27,,falta,ESPN
 2015-0278,Athletic Bilbao,Óscar de Marcos,59,,normal,ESPN
 2015-0279,Atlético de Madrid,Antoine Griezmann,24,,normal,ESPN
 2015-0279,Valencia,Denis Cheryshev,28,,normal,ESPN
@@ -15535,7 +15535,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0134,Granada,Andreas Pereira,27,,normal,ESPN
 2016-0134,Granada,David Lombán,56,,normal,ESPN
 2016-0134,Sevilla,Wissam Ben Yedder,90,5,penalti,ESPN
-2016-0135,Athletic Bilbao,Beñat ,42,,falta,ESPN
+2016-0135,Athletic Bilbao,Beñat,42,,falta,ESPN
 2016-0135,Athletic Bilbao,Iñaki Williams,55,,normal,ESPN
 2016-0135,Eibar,Sergi Enrich,70,,normal,ESPN
 2016-0135,Athletic Bilbao,Iker Muniain,90,1,normal,ESPN
@@ -18165,7 +18165,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0340,Sevilla,Munir El Haddadi,62,,normal,ESPN
 2018-0340,Sevilla,Wissam Ben Yedder,69,,normal,ESPN
 2018-0340,Sevilla,Bryan Gil,86,,normal,ESPN
-2018-0341,Athletic Bilbao,Beñat ,41,,falta,ESPN
+2018-0341,Athletic Bilbao,Beñat,41,,falta,ESPN
 2018-0341,Alavés,Borja Bastón,45,,normal,ESPN
 2018-0342,Atlético de Madrid,Joaquín,66,,contra,ESPN
 2018-0344,Barcelona,Lionel Messi,62,,normal,ESPN

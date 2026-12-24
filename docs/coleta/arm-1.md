@@ -7,7 +7,7 @@ Gerado por `python coleta/arm-1/importar.py`. Pacote em `data/coleta/arm-1/pacot
 **Total:** 4772 jogos (3373 com data, 3666 com rodada), 14619 gols, 44 clubes. Sem a ESPN e sem o football-data (não têm a liga armênia): sem autores dos gols nem cartões.
 
 **Fontes:**
-- ogol (zerozero, "liga-armenia"): base dos jogos desde 2007, com data, hora e rodada (as edições de 1993 a 2006 vêm vazias, e 1992 não está no seletor); calendários em `data/cache/ogol-arm-1/`. A página da competição não traz o seletor de edições: o baixador usa a de uma edição;
+- ogol (zerozero, "liga-armenia"): base dos jogos desde 2007, com data, hora (convertida do horário de Brasília para a hora local) e rodada (as edições de 1993 a 2006 vêm vazias, e 1992 não está no seletor); calendários em `data/cache/ogol-arm-1/`. A página da competição não traz o seletor de edições: o baixador usa a de uma edição;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1992 a 2006, sem datas; depois, conferência jogo a jogo) e as tabelas (ordem oficial, punições, notas); em 2005, os dois jogos do grupo de rebaixamento vêm de "OneLegResult"; o jogo-desempate de 2008, da ficha "Decision game";
 - RSSSF: a página de cada temporada (tablesa/arme92.html a arme09.html, arme95/arme96/arme97/arme97b para 1995 a 1997, arme2010.html a arme2026.html): as tabelas e, de 1996/97 a 2006, os jogos rodada a rodada (a rodada e a data dos jogos da matriz, e o 3º placar quando a matriz não fecha com as tabelas: `casar_rsssf`); desde 2007, voto na conferência do ogol; os jogos anulados (1999, 2001, 2020/21, 2021/22) com o placar de campo; a lista de campeões (armechamp.html) e a de artilheiros (armetops.html).
 
@@ -211,15 +211,16 @@ Gerado por `python coleta/arm-1/importar.py`. Pacote em `data/coleta/arm-1/pacot
 
 ### 2010
 
-- Pyunik x Kilikia (2010-05-05): fica Kilikia 0-3 Pyunik (mando da matriz da Wikipédia); o ogol dá Pyunik 3-0 Kilikia
-- Kilikia x Pyunik (2010-07-03): fica Pyunik 4-2 Kilikia (mando da matriz da Wikipédia); o ogol dá Kilikia 2-4 Pyunik
 - Gandzasar Kapan x Pyunik (2010-06-26): fica Pyunik 0-1 Gandzasar Kapan (mando da matriz da Wikipédia); o ogol dá Gandzasar Kapan 1-0 Pyunik
 - Pyunik x Gandzasar Kapan (2010-09-14): fica Gandzasar Kapan 0-3 Pyunik (mando da matriz da Wikipédia); o ogol dá Pyunik 3-0 Gandzasar Kapan
+- Pyunik x Kilikia (2010-05-05): fica Kilikia 0-3 Pyunik (mando da matriz da Wikipédia); o ogol dá Pyunik 3-0 Kilikia
+- Kilikia x Pyunik (2010-07-03): fica Pyunik 4-2 Kilikia (mando da matriz da Wikipédia); o ogol dá Kilikia 2-4 Pyunik
 - Impuls x Kilikia (2010-06-13): fica 0-3 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 2-3, que fecha pior com as tabelas
 - Kilikia não está na temporada seguinte, mas não caiu: dissolvido depois da temporada, o que salvou o Shirak da queda (RSSSF, arme2010.html: "Kilikia were dissolved after the season, saving Shirak from relegation"; Wikipédia: "Kilikia decided not to participate in 2011")
 
 ### 2011
 
+- 2 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Mika x Shirak (2011-07-24, 17:00 no ogol); Ararat Yerevan x Urartu (2011-07-24, 17:00 no ogol)
 - Pyunik x Impuls (2011-09-18): fica 2-2 pela matriz da Wikipédia; o ogol dá 1-0, que fecha pior com as tabelas
 - tabela da Wikipédia x jogos — Gandzasar Kapan tabela [28, 12, 10, 6, 31, 18, 46] jogos [28, 12, 10, 6, 31, 16, 46]
 - tabela da Wikipédia x jogos — Shirak tabela [28, 6, 7, 15, 27, 42, 25] jogos [28, 6, 7, 15, 25, 42, 25]
@@ -325,6 +326,7 @@ Gerado por `python coleta/arm-1/importar.py`. Pacote em `data/coleta/arm-1/pacot
 
 ### 2021/22
 
+- 9 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Pyunik x Sevan (2022-04-04, 19:00 no ogol); Sevan x Ararat-Armenia (2022-04-09, 19:00 no ogol); Noah x Sevan (2022-04-13, 19:00 no ogol); Noravank x Sevan (2022-04-24, 19:00 no ogol); Ararat Yerevan x Sevan (2022-04-28, 19:00 no ogol); e mais 4
 - Sevan x Alashkert (2021-11-17): "ANU" no ogol, sem o jogo anulado na RSSSF (não houve: depois da saída do Sevan): fora do pacote
 - BKMA Yerevan x Sevan (2021-11-26): "ANU" no ogol, sem o jogo anulado na RSSSF (não houve: depois da saída do Sevan): fora do pacote
 - Sevan x Pyunik (2021-12-03): "ANU" no ogol, sem o jogo anulado na RSSSF (não houve: depois da saída do Sevan): fora do pacote

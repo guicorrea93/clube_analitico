@@ -43,7 +43,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 1950 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 1964 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 1836 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 1927 | 97% | 57% | 97% | 0% | 0% | 0% | 0% | 4% | 0.0 |
+| 2000s | 1927 | 97% | 41% | 97% | 0% | 0% | 0% | 0% | 4% | 0.0 |
 | 2010s | 2006 | 100% | 99% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 1475 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -235,6 +235,7 @@ Registradas em `coleta/cyp-1/importar.py`; cada uma também aparece no relatóri
 - Sem autores dos gols e cartões: nenhuma fonte em lote cobre Chipre (sem ESPN e sem football-data). Sem datas e rodadas até 1995/96 (só a matriz da Wikipédia).
 - Matrizes antigas incompletas (anos 1930 a 1950 e algumas depois): a classificação fica com os números publicados quando a matriz não fecha (observação na linha).
 - Fora do escopo (decisão do Guilherme, 27/11/2026): os campeonatos não oficiais de 1931/32 a 1933/34 e as temporadas sem campeão (1941/42 a 1943/44, 1958/59, 1963/64 e 2019/20).
+- A hora é a local de Nicósia, pelo ogol (no horário de Brasília, convertida), desde 2005/06; 2004/05 fica sem hora e 2005/06 só com 53 de 182, porque o ogol dá a marca de hora desconhecida.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

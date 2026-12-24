@@ -10,7 +10,7 @@ Gerado por `python coleta/est-1/importar.py`. Pacote em `data/coleta/est-1/pacot
 - Wikipédia em estoniano: os jogos do mata-mata de 1921 a 1928 ("1924. aasta Eesti jalgpalli meistrivõistluste 1. klass", pelo interlink do artigo em inglês), com a data, o estádio, o público, o árbitro e os autores dos gols (`coleta/est-1/wiki_et.py`); em 1928, só a final do Liiduklass;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1929 a 1998, sem datas; desde 1999, conferência jogo a jogo do ogol) e as tabelas (ordem oficial, punições, notas); o desempate Flora 5-2 Norma de 1993/94, pela ficha;
 - RSSSF: a esthist.html (as tabelas de 1929 a 1939/40 e os jogos do mata-mata, para conferir), as tabelas de resultados de 1992 a 1996/97 (base de 1992, com cada jogo uma vez; 3º placar de 1992/93 a 1996/97), as rodadas desde 1997/98 (a rodada, a data e os autores dos gols quando a conta fecha com o placar; o voto na conferência do ogol), as tabelas dos play-offs de 2020 e 2021, a lista de campeões (estchamp.html) e a de artilheiros (esttops.html). O encoding varia de página para página (UTF-16, UTF-8, cp1252): `texto_rsssf` lê os três;
-- ogol (zerozero, "liga-estoniana"): base dos jogos desde 1999, com data, hora (a do ogol, sem converter) e rodada; as edições de antes vêm vazias. Calendários em `data/cache/ogol-est-1/`.
+- ogol (zerozero, "liga-estoniana"): base dos jogos desde 1999, com data, hora (a do ogol, que vem no horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada; as edições de antes vêm vazias. Calendários em `data/cache/ogol-est-1/`.
 
 **Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Placar do ogol diferente da matriz da Wikipédia: as trocas pela matriz só ficam quando melhoram a conferência da temporada inteira (trava do isr-1). Placar da matriz diferente da RSSSF (anos sem ogol): fica a RSSSF só quando fecha melhor com as tabelas. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo (D-18: fusão, desistência, dissolução, exclusão e desclassificação não são queda; `NAO_REBAIXADOS`, com a fonte). Pontos: 2 por vitória até 1993/94; 3 desde 1994/95.
 
@@ -238,6 +238,7 @@ Gerado por `python coleta/est-1/importar.py`. Pacote em `data/coleta/est-1/pacot
 
 ### 1999
 
+- 112 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - Levadia Tallinn x Eesti Põlevkivi Jõhvi (1999-10-27): fica 3-0 (W.O.: o Eesti Põlevkivi não apareceu (nota da matriz da Wikipédia: "The victory was awarded to Levadia, as the Eesti Põlevkivi Jõhvi did not show up"))
 - Levadia Tallinn x TVMK (1999-06-30): W.O., fica 0-3 sem os gols nas tabelas; o ogol dá 0-1
 - Levadia Tallinn x Eesti Põlevkivi Jõhvi (1999-10-27): W.O., fica 3-0 sem os gols nas tabelas
@@ -246,6 +247,7 @@ Gerado por `python coleta/est-1/importar.py`. Pacote em `data/coleta/est-1/pacot
 
 ### 2000
 
+- 112 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - Narva Trans x Viljandi Tulevik: placar corrigido para 2-0 (o ogol dá Narva Trans 3-0 Viljandi Tulevik (12ª rodada); a RSSSF (est00.html) dá 2-0, que fecha com as tabelas da Wikipédia e da RSSSF)
 - as trocas pela matriz da Wikipédia (mando e placar) não melhoram a conferência com a tabela dela: ficam os placares do ogol
 - placar diferente na matriz da Wikipédia — TVMK x Narva Trans: ogol 1-1, 1-2; Wikipédia 1-2, 0-2
@@ -254,6 +256,7 @@ Gerado por `python coleta/est-1/importar.py`. Pacote em `data/coleta/est-1/pacot
 
 ### 2001
 
+- 112 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - Levadia II x Levadia II (2001-04-16): fica Levadia Tallinn no lugar do Levadia II (o ogol põe o mesmo Levadia dos dois lados do clássico; a RSSSF (est01.html, 3ª rodada) dá Levadia Tallinn 1-4 Levadia Maardu)
 - Levadia Tallinn x Levadia Tallinn (2001-07-07): fica Levadia II no lugar do Levadia Tallinn (o ogol põe o mesmo Levadia dos dois lados do clássico; a RSSSF (est01.html, 12ª rodada) dá Levadia Maardu 6-2 Levadia Tallinn)
 - Levadia II x Levadia II (2001-08-11): fica Levadia Tallinn no lugar do Levadia II (o ogol põe o mesmo Levadia dos dois lados do clássico; a RSSSF (est01.html, 17ª rodada) dá Levadia Tallinn 2-0 Levadia Maardu)
@@ -262,6 +265,7 @@ Gerado por `python coleta/est-1/importar.py`. Pacote em `data/coleta/est-1/pacot
 
 ### 2002
 
+- 112 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - Levadia Tallinn x Levadia Tallinn (2002-04-27): fica Levadia II no lugar do Levadia Tallinn (o ogol põe o mesmo Levadia dos dois lados do clássico; a RSSSF (est02.html, 5ª rodada) dá Levadia Maardu 6-2 Levadia Tallinn)
 - Levadia II x Levadia II (2002-06-09): fica Levadia Tallinn no lugar do Levadia II (o ogol põe o mesmo Levadia dos dois lados do clássico; a RSSSF (est02.html, 10ª rodada) dá Levadia Tallinn 0-3 Levadia Maardu)
 - Levadia Tallinn x Levadia Tallinn (2002-08-05): fica Levadia II no lugar do Levadia Tallinn (o ogol põe o mesmo Levadia dos dois lados do clássico; a RSSSF (est02.html, 17ª rodada) dá Levadia Maardu 2-0 Levadia Tallinn)
@@ -309,6 +313,7 @@ Gerado por `python coleta/est-1/importar.py`. Pacote em `data/coleta/est-1/pacot
 ### 2008
 
 - o TVMK terminou em 3º em campo, mas a federação o pôs em 10º por falta de licença (nota da tabela da Wikipédia; a RSSSF dá o mesmo 10º lugar): por isso nenhum critério reproduz a ordem só pelos números
+- 1 jogo do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): fica sem hora, com a data do ogol, que pode estar um dia antes
 - Levadia Tallinn x Flora (Tallinn) (2008-06-14): fica 2-2 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 1-1, que fecha pior com as tabelas
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 7 posições (ex.: ['Narva Trans', 'Nõmme Kalju'])
 - TVMK não está na temporada seguinte, mas não caiu: ficou sem licença para 2009 por problemas financeiros e foi posto em 10º na tabela oficial, embora tenha terminado em 3º em campo (Wikipédia: "the Estonian Football Association decided not to grant TVMK a license ... the club itself was dropped to 10th place"; RSSSF, est08.html: 10º, "Relegated"); o rebaixamento à força não é queda em campo (D-18)

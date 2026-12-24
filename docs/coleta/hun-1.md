@@ -6,6 +6,8 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 **Total:** 24015 jogos, 75847 gols, 114 clubes. Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga). Sem datas antes de 2000/01 (o ogol só tem os jogos desde então).
 
+**Hora:** a hora local do jogo, no horário de Budapeste (`Europe/Budapest`; PE-T1): 4609 pelo ogol (no horário de Brasília), convertidas por `coleta/comum-europa/fuso.py`. A ESPN vem na frente; depois, o ogol; depois, o football-data. 575 horas do ogol ficam de fora (574 passam da meia-noite no horário local e 1 cai antes das 08:00 ou depois das 22:59): é a marca de hora desconhecida do ogol.
+
 **Fontes:**
 - Wikipédia (en): matriz de resultados de cada temporada (base dos jogos até 1999/00 e em 2000/01 e 2001/02, cujas fases o ogol não separa), tabelas (ordem oficial, punições) e confrontos de colocação de 1970;
 - ogol (zerozero): base dos jogos desde 2002/03, com data, hora e rodada; datas de 2000/01 e 2001/02; calendários em `data/cache/ogol-hun-1/`;
@@ -642,15 +644,18 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 - Újpest e Győri ETO empatados com 40 pontos: a Wikipédia e a RSSSF põem o Újpest em 4º, o magyarfutball o Győri ETO; fica a ordem das duas
 - Debrecen (11º) caiu em campo e ficou na NB I com a licença do BKV Előre, que subiu e desistiu (magyarfutball, RSSSF); o Haladás (7º do grupo A) caiu para a 2ª fase da NB I/B e voltou no mesmo ano, por isso está em 2001/02
 - rebaixados (Nagykanizsa, Nyíregyháza, Pécsi MFC, Tatabánya) diferentes da marca da Wikipédia (Haladás, Nagykanizsa, Nyíregyháza, Pécsi MFC, Tatabánya)
+- hora do ogol que passa da meia-noite no horário de Budapeste (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 2001/02
 
 - Haladás x Győri ETO: 0-3 decidido fora de campo (0-3 dado pela federação; em campo, 0-0 (o Haladás escalou seis estrangeiros, e só cinco eram permitidos; RSSSF: "Haladás awd Györ [awarded 0-3; originally 0-0]", e nota da matriz da Wikipédia))
+- hora do ogol que passa da meia-noite no horário de Budapeste (a marca de hora desconhecida do ogol), fica sem hora: 198 jogos
 
 ### 2002/03
 
 - 2 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Dunaújváros FC x Honvéd, ogol 2003-04-16, RSSSF 2003-09-14)
 - placar diferente na matriz da Wikipédia — Zalaegerszeg x Békéscsaba: ogol 3-0, 4-2; Wikipédia 4-2, 3-2
+- hora do ogol que passa da meia-noite no horário de Budapeste (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 2003/04
 
@@ -663,11 +668,13 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 ### 2004/05
 
 - 7 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Pécsi MFC x Honvéd, ogol 2004-08-14, RSSSF 2004-08-15)
+- hora do ogol que passa da meia-noite no horário de Budapeste (a marca de hora desconhecida do ogol), fica sem hora: 93 jogos
 
 ### 2005/06
 
 - 4 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Diósgyőr x Videoton, ogol 2005-08-07, RSSSF 2005-08-06)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Tatabánya', 'Ferencváros'])
+- hora do ogol que passa da meia-noite no horário de Budapeste (a marca de hora desconhecida do ogol), fica sem hora: 15 jogos
 
 ### 2006/07
 
@@ -709,7 +716,7 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 2012/13
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: Paks x Videoton (2012-09-29, 18:30 no ogol)
 
 ### 2013/14
 
@@ -728,6 +735,7 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 - Debrecen x Ferencváros (2015-08-22): fica 0-3 pela matriz da Wikipédia; o ogol dá 1-2, que fecha pior com as tabelas
 - 13 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: MTK x Honvéd, ogol 2015-10-23, RSSSF 2015-10-24)
 - placar diferente na matriz da Wikipédia — Debrecen x MTK: ogol 1-0, 3-1; Wikipédia 3-1, 3-1
+- hora do ogol que passa da meia-noite no horário de Budapeste (a marca de hora desconhecida do ogol), fica sem hora: MTK x Honvéd (2015-10-23, 20:00 no ogol)
 
 ### 2016/17
 
@@ -766,7 +774,7 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 2022/23
 
-- sem ocorrências
+- hora do ogol que passa da meia-noite no horário de Budapeste (a marca de hora desconhecida do ogol), fica sem hora: Debrecen x Újpest (2023-05-27, 21:00 no ogol); Puskás Akadémia x Honvéd (2023-05-27, 21:00 no ogol); Vasas x Videoton (2023-05-27, 21:00 no ogol)
 
 ### 2023/24
 

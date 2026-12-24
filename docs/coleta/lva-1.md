@@ -7,7 +7,7 @@ Gerado por `python coleta/lva-1/importar.py`. Pacote em `data/coleta/lva-1/pacot
 **Total:** 4957 jogos (4003 com data, 4149 com rodada), 14569 gols, 82 clubes. Sem a ESPN e sem o football-data (não têm a liga letã): sem autores dos gols nem cartões. De 1922 a 1939/40, só as tabelas finais (sem os jogos da liga).
 
 **Fontes:**
-- ogol (zerozero, "liga-leta"): base dos jogos desde 2005, com data, hora e rodada (as edições de 1992 a 2004 vêm vazias; 2008 só com a 1ª fase; de 2005 a 2007 a rodada do ogol vai de 1 a 12 e fica a da RSSSF); calendários em `data/cache/ogol-lva-1/`;
+- ogol (zerozero, "liga-leta"): base dos jogos desde 2005, com data, hora (convertida do horário de Brasília para a hora local) e rodada (as edições de 1992 a 2004 vêm vazias; 2008 só com a 1ª fase; de 2005 a 2007 a rodada do ogol vai de 1 a 12 e fica a da RSSSF); calendários em `data/cache/ogol-lva-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1992 a 2004 e dos grupos finais de 2008, sem datas; depois, conferência jogo a jogo) e as tabelas (ordem oficial, punições, notas); antes da guerra, só as tabelas (cópia da RSSSF);
 - RSSSF: as tabelas finais de 1921 a 1996 (tablesl/lethist.html), a página de cada temporada (let91.html a let09.html, let2010.html a let2026.html: as tabelas; as matrizes de 1991, base dos jogos dele; os jogos rodada a rodada de 1996 a 2026, menos 2011, 2012 e 2025, com a rodada e a data dos jogos da matriz de 1996 a 2004 e de 2008 e o voto na conferência do ogol), a lista de campeões (letchamp.html) e a de artilheiros (lettops.html).
 
@@ -245,17 +245,20 @@ Gerado por `python coleta/lva-1/importar.py`. Pacote em `data/coleta/lva-1/pacot
 ### 2005
 
 - rodada do ogol errada (vai de 1 a 12): fica a da RSSSF em 110 de 110 jogos (o mesmo par e o mesmo placar)
+- 110 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Dinaburg x Daugava Rīga (2003) (2005-04-09, 19:00 no ogol); Liepājas Metalurgs x Olimps (2005-04-09, 19:00 no ogol); FK Rīga x Ventspils (2005-04-09, 19:00 no ogol); Venta x Skonto (2005-04-09, 19:00 no ogol); FK Rīga x Liepājas Metalurgs (2005-04-15, 19:00 no ogol); e mais 105
 - Ventspils x Dinaburg: o ogol não tem o jogo; entra 3-1 pela matriz da Wikipédia, sem data
 - Olimps x Daugava Rīga (2003): o ogol não tem o jogo; entra 1-1 pela matriz da Wikipédia, sem data
 
 ### 2006
 
 - rodada do ogol errada (vai de 1 a 12): fica a da RSSSF em 111 de 111 jogos (o mesmo par e o mesmo placar)
+- 111 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Daugava Rīga (2003) x Daugava Daugavpils (2006-04-07, 19:00 no ogol); FK Rīga x Ventspils (2006-04-07, 19:00 no ogol); Dinaburg x Dižvanagi (2006-04-07, 19:00 no ogol); Skonto x Liepājas Metalurgs (2006-04-08, 19:00 no ogol); Liepājas Metalurgs x Daugava Rīga (2003) (2006-04-14, 19:00 no ogol); e mais 106
 - Dinaburg x Daugava Daugavpils: o ogol não tem o jogo; entra 1-0 pela matriz da Wikipédia, sem data
 
 ### 2007
 
 - rodada do ogol errada (vai de 1 a 12): fica a da RSSSF em 112 de 112 jogos (o mesmo par e o mesmo placar)
+- 39 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Liepājas Metalurgs x Daugava Daugavpils (2007-04-06, 19:00 no ogol); Daugava Rīga (2003) x Dinaburg (2007-04-06, 19:00 no ogol); FK Rīga x Ventspils (2007-04-06, 19:00 no ogol); Skonto x Olimps (2007-04-06, 19:00 no ogol); Olimps x Daugava Rīga (2003) (2007-04-13, 19:00 no ogol); e mais 34
 
 ### 2008
 
@@ -271,6 +274,7 @@ Gerado por `python coleta/lva-1/importar.py`. Pacote em `data/coleta/lva-1/pacot
 
 - o Dinaburg, excluído em 7/10/2009, fica em 9º (último) na tabela oficial, com os pontos dos jogos que fez e as derrotas por W.O. depois da exclusão; por isso nenhum critério reproduz a ordem só pelos números
 - Skonto x Daugava Rīga (2003): data corrigida para 2009-04-04 (o ogol dá Skonto 3-0 Daugava Rīga (2003) em 27/05/2009, o dia do jogo de volta (0-3, 12ª rodada); a RSSSF dá o 3-0 na 3ª rodada, em 04/04/2009)
+- 1 jogo do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: RFS x Ventspils (2009-06-30, 20:00 no ogol)
 - Dinaburg x Olimps (2009-11-01): fica 0-3 (W.O. depois da exclusão do Dinaburg (RSSSF, let09.html: "awarded 3-0, Dinaburg excluded", com o Olimps/RFS como mandante; o mando fica o do ogol e da matriz da Wikipédia))
 - as trocas pela matriz da Wikipédia (mando e placar) não melhoram a conferência com a tabela dela: ficam os placares do ogol
 - nota de W.O. da RSSSF sem um jogo do ogol: ['Olimps'] x ['Dinaburg'] [awarded 3-0, Dinaburg excluded]
@@ -314,6 +318,7 @@ Gerado por `python coleta/lva-1/importar.py`. Pacote em `data/coleta/lva-1/pacot
 - Ventspils x Liepājas Metalurgs: data corrigida para 2013-06-26 (o ogol dá à 12ª rodada de 2013 a data da 10ª (16/06/2013), em que os clubes já jogavam; a RSSSF dá 26/06/2013)
 - Daugava Rīga (2003) x Spartaks Jūrmala: data corrigida para 2013-06-26 (o ogol dá à 12ª rodada de 2013 a data da 10ª (16/06/2013), em que os clubes já jogavam; a RSSSF dá 26/06/2013)
 - Jelgava x Daugava Daugavpils: data corrigida para 2013-06-27 (o ogol dá à 12ª rodada de 2013 a data da 10ª (16/06/2013), em que os clubes já jogavam; a RSSSF dá 27/06/2013)
+- 2 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Skonto x Daugava Daugavpils (2013-08-03, 22:00 no ogol); Metta x Jelgava (2013-08-03, 00:00 no ogol)
 - RSSSF — Augšdaugavas NSS x Liepājas Metalurgs: ogol 1-2, 2-10, RSSSF 1-3
 - Liepājas Metalurgs não está na temporada seguinte, mas não caiu: dissolvido depois de 2013, com a falência do patrocinador, e substituído pelo FK Liepāja (RSSSF, let2014.html: "SK Liepājas Metalurgs were replaced by FK Liepāja"; Wikipédia, artigo do clube)
 

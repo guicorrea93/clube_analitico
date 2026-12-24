@@ -29,7 +29,8 @@ def calendario(texto: str) -> list[dict]:
         d = re.search(r'class="hide-for-small">[^<]*<a href="[^"]*datum/(\d{4}-\d{2}-\d{2})', tr)
         if d:
             data = d.group(1)
-        m = re.search(r'class="ergebnis-link" id="(\d+)"[^>]*>\s*(\d+):(\d+)\s*<', tr)
+        m = (re.search(r'class="ergebnis-link" id="(\d+)"[^>]*>\s*(\d+):(\d+)\s*<', tr)   # (o link "Match preview" tem a
+             or re.search(r'<a [^>]*href="[^"]*/spielbericht/(\d+)"[^>]*>\s*(\d+):(\d+)\s*<', tr))   # ficha no href)
         if not m:
             continue
         times = re.findall(r'<a title="([^"]+)" href="[^"]*/spielplan/verein/', tr)   # mandante primeiro, visitante por último

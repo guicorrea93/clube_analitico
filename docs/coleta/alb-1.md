@@ -7,7 +7,7 @@ Gerado por `python coleta/alb-1/importar.py`. Pacote em `data/coleta/alb-1/pacot
 **Total:** 13820 jogos (5828 com data, 6263 com rodada), 33206 gols (3909 com autor), 47 clubes. Sem a ESPN e sem o football-data (não têm a liga albanesa): sem cartões.
 
 **Fontes:**
-- ogol (zerozero: "liga-albanesa"): base dos jogos desde 1997/98, com data, hora e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-alb-1/`; a 2026/27, para saber quem caiu em 2025/26;
+- ogol (zerozero: "liga-albanesa"): base dos jogos desde 1997/98, com data, hora (a do ogol, que vem no horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-alb-1/`; a 2026/27, para saber quem caiu em 2025/26;
 - Wikipédia (en): a matriz de resultados de todas as temporadas (base dos jogos de 1930 a 1996/97; depois, conferência jogo a jogo), as tabelas (ordem oficial, punições, notas, os bônus de 1989/90 e 1995/96) e as fichas das decisões;
 - RSSSF (tablesa, uma página por temporada): as tabelas (a conferência), a matriz de 1930 a 1949 e de 2011/12 (o 3º placar e o mando), as rodadas com a data desde 1994/95 (de 1994/95 a 1996/97, a rodada e a data dos jogos da matriz; depois, voto na conferência), os autores dos gols de 1999/00 a 2008/09, as decisões depois da tabela (finais, desempates, Final Four), o artilheiro (as 13 temporadas cuja página o traz) e a lista de campeões (albachamp.html).
 
@@ -677,6 +677,7 @@ Gerado por `python coleta/alb-1/importar.py`. Pacote em `data/coleta/alb-1/pacot
 
 ### 2008/09
 
+- 2 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - Lushnja x Apolonia (2009-04-11): fica 2-1 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 2-0, que fecha pior com as tabelas
 - 42 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Dinamo City x Elbasani, ogol 2008-09-20, RSSSF 2008-09-21)
 
@@ -792,6 +793,7 @@ Gerado por `python coleta/alb-1/importar.py`. Pacote em `data/coleta/alb-1/pacot
 
 ### 2023/24
 
+- 4 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - decisão Vllaznia x Skënderbeu: a ficha da Wikipédia dá Skënderbeu 3-2 Vllaznia; fica a RSSSF (2-3)
 - decisão Egnatia x Partizani Tirana: a ficha da Wikipédia dá Partizani Tirana 0-1 Egnatia; fica a RSSSF (1-0)
 - 4 jogo(s) depois da tabela (fora dos números da liga): semifinal Partizani Tirana 1-0 Skënderbeu (2024-05-17); semifinal Egnatia 0-0 Vllaznia (2024-05-19); disputa do 3º lugar Vllaznia 2-3 Skënderbeu (2024-05-24); final Egnatia 1-0 Partizani Tirana (2024-05-26)

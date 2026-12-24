@@ -1712,7 +1712,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0318,Betis,David Rivas,54,,amarelo,ESPN
 2001-0318,Rayo Vallecano,Juan Antonio Bolo,89,,amarelo,ESPN
 2001-0318,Rayo Vallecano,Sergio Corino,90,,amarelo,ESPN
-2001-0318,Betis,Henrique Pataco Joao Tomas,90,,amarelo,ESPN
+2001-0318,Betis,João Tomás,90,,amarelo,ESPN
 2001-0319,Zaragoza,Saenz Jose Ignacio,16,,amarelo,ESPN
 2001-0319,Valladolid,Sanz Luis Garcia,19,,amarelo,ESPN
 2001-0319,Valladolid,Alberto Marcos,29,,amarelo,ESPN
@@ -2753,7 +2753,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0135,Racing Santander,Mehdi Nafti,57,,amarelo,ESPN
 2002-0135,Celta,Saenz Jose Ignacio,76,,amarelo,ESPN
 2002-0136,Rayo Vallecano,Jorge Azkoitia,25,,amarelo,ESPN
-2002-0136,Betis,Henrique Pataco Joao Tomas,38,,amarelo,ESPN
+2002-0136,Betis,João Tomás,38,,amarelo,ESPN
 2002-0136,Betis,Fernando Fernandez,45,,amarelo,ESPN
 2002-0136,Betis,Antonio Ito,61,,amarelo,ESPN
 2002-0136,Betis,Luis Fernández,83,,amarelo,ESPN
@@ -3290,7 +3290,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0242,Valladolid,Juan Pena,56,,amarelo,ESPN
 2002-0242,Valladolid,Andrés Olivera,87,,amarelo,ESPN
 2002-0243,Racing Santander,Francisco Javier Garcia Guerrero,56,,amarelo,ESPN
-2002-0243,Real Madrid,Rubén ,59,,amarelo,ESPN
+2002-0243,Real Madrid,Rubén,59,,amarelo,ESPN
 2002-0243,Racing Santander,Javier Pineda,64,,amarelo,ESPN
 2002-0243,Racing Santander,Neru,73,,amarelo,ESPN
 2002-0244,Atlético de Madrid,Demetrio Albertini,4,,amarelo,ESPN
@@ -4572,7 +4572,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0108,Murcia,Juan Esnaider,65,,amarelo,ESPN
 2003-0108,Murcia,Valero Juanma,69,,amarelo,ESPN
 2003-0109,Real Madrid,Gutí,10,,amarelo,ESPN
-2003-0109,Real Madrid,Rubén ,21,,amarelo,ESPN
+2003-0109,Real Madrid,Rubén,21,,amarelo,ESPN
 2003-0109,Sevilla,Darío Silva,26,,amarelo,ESPN
 2003-0109,Real Madrid,Francisco Pavón,29,,amarelo,ESPN
 2003-0109,Sevilla,Esteban,33,,amarelo,ESPN
@@ -6078,7 +6078,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0008,Getafe,Sergio Sánchez,90,,amarelo,ESPN
 2004-0009,Albacete,Laurent Viaud,48,,amarelo,ESPN
 2004-0009,Sevilla,Darío Silva,52,,amarelo,ESPN
-2004-0009,Albacete,Rubén ,56,,amarelo,ESPN
+2004-0009,Albacete,Rubén,56,,amarelo,ESPN
 2004-0009,Albacete,Miguel Buadés,74,,amarelo,ESPN
 2004-0009,Sevilla,José Martí,80,,amarelo,ESPN
 2004-0009,Albacete,Miguel Buadés,84,,vermelho,ESPN
@@ -6283,7 +6283,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0051,Valencia,David Navarro,50,,amarelo,ESPN
 2004-0052,Atlético de Madrid,Barjuan Sergi,59,,amarelo,ESPN
 2004-0053,Albacete,Miguel Buadés,8,,amarelo,ESPN
-2004-0053,Albacete,Rubén ,29,,amarelo,ESPN
+2004-0053,Albacete,Rubén,29,,amarelo,ESPN
 2004-0053,Espanyol,Álex Fernández,36,,amarelo,ESPN
 2004-0053,Albacete,Galvez Gaspar,39,,amarelo,ESPN
 2004-0053,Espanyol,Antonio Ito,45,,amarelo,ESPN
@@ -6497,7 +6497,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0090,Zaragoza,Generelo,79,,amarelo,ESPN
 2004-0090,Sevilla,Javi Navarro,84,,amarelo,ESPN
 2004-0090,Sevilla,José Martí,85,,amarelo,ESPN
-2004-0091,Albacete,Rubén ,23,,amarelo,ESPN
+2004-0091,Albacete,Rubén,23,,amarelo,ESPN
 2004-0091,Betis,Capi,24,,amarelo,ESPN
 2004-0091,Albacete,Sanchez Jaime,35,,amarelo,ESPN
 2004-0091,Betis,Arzu,38,,amarelo,ESPN
@@ -6799,7 +6799,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0150,Valencia,Pablo Aimar,87,,amarelo,ESPN
 2004-0151,Levante,Barbadilla Jesule,21,,amarelo,ESPN
 2004-0151,Albacete,Miguel Buadés,23,,amarelo,ESPN
-2004-0151,Albacete,Rubén ,32,,amarelo,ESPN
+2004-0151,Albacete,Rubén,32,,amarelo,ESPN
 2004-0151,Levante,Vladimir Manchev,32,,amarelo,ESPN
 2004-0151,Albacete,Galvez Gaspar,41,,amarelo,ESPN
 2004-0151,Levante,Ian Harte,51,,amarelo,ESPN
@@ -6904,7 +6904,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0171,Athletic Bilbao,Luis Prieto,68,,amarelo,ESPN
 2004-0171,Athletic Bilbao,Ander Murillo,81,,amarelo,ESPN
 2004-0172,Getafe,Ángel Vivar Dorado,2,,amarelo,ESPN
-2004-0172,Sevilla,Renato ,56,,amarelo,ESPN
+2004-0172,Sevilla,Renato,56,,amarelo,ESPN
 2004-0172,Getafe,Mario Cotelo,56,,amarelo,ESPN
 2004-0172,Getafe,Gabi,73,,amarelo,ESPN
 2004-0172,Sevilla,Ariza Makukula,78,,amarelo,ESPN
@@ -7221,7 +7221,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0229,Racing Santander,Gerardo Torrado,50,,amarelo,ESPN
 2004-0229,Racing Santander,Francisco Javier Garcia Guerrero,70,,amarelo,ESPN
 2004-0230,Sevilla,Aitor Ocio,24,,amarelo,ESPN
-2004-0230,Sevilla,Renato ,55,,amarelo,ESPN
+2004-0230,Sevilla,Renato,55,,amarelo,ESPN
 2004-0230,Villarreal,Gonzalo Rodríguez,72,,amarelo,ESPN
 2004-0230,Villarreal,Rodolfo Arruabarrena,73,,amarelo,ESPN
 2004-0230,Sevilla,Esteban,85,,amarelo,ESPN
@@ -8096,7 +8096,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0025,Osasuna,Raúl García,22,,amarelo,ESPN
 2005-0025,Sevilla,Kepa,40,,amarelo,ESPN
 2005-0025,Osasuna,Javier Flaño,72,,amarelo,ESPN
-2005-0025,Sevilla,Renato ,75,,amarelo,ESPN
+2005-0025,Sevilla,Renato,75,,amarelo,ESPN
 2005-0025,Osasuna,Rafael Clavero,76,,vermelho,ESPN
 2005-0025,Osasuna,Josetxo Romero Urtasun,76,,amarelo,ESPN
 2005-0025,Sevilla,Dani Alves,82,,amarelo,ESPN
@@ -9495,7 +9495,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0267,Alavés,Josu Sarriegi,36,,amarelo,ESPN
 2005-0267,Alavés,Santiago Carpintero,39,,amarelo,ESPN
 2005-0267,Alavés,Galvez Gaspar,42,,amarelo,ESPN
-2005-0267,Sevilla,Renato ,49,,amarelo,ESPN
+2005-0267,Sevilla,Renato,49,,amarelo,ESPN
 2005-0267,Sevilla,Javi Navarro,65,,amarelo,ESPN
 2005-0267,Sevilla,Jordi Lopez,66,,amarelo,ESPN
 2005-0267,Alavés,David Coromina,71,,amarelo,ESPN
@@ -9665,7 +9665,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0290,Atlético de Madrid,Luis Perea,76,,amarelo,ESPN
 2005-0290,Atlético de Madrid,Martin Petrov,79,,vermelho,ESPN
 2005-0290,Atlético de Madrid,Luis Perea,83,,vermelho,ESPN
-2005-0290,Sevilla,Renato ,85,,amarelo,ESPN
+2005-0290,Sevilla,Renato,85,,amarelo,ESPN
 2005-0291,Osasuna,Iñaki Muñoz,13,,amarelo,ESPN
 2005-0291,Athletic Bilbao,Ander Murillo,24,,amarelo,ESPN
 2005-0291,Osasuna,Raúl García,50,,amarelo,ESPN
@@ -10028,7 +10028,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0356,Mallorca,Juan Arango,81,,amarelo,ESPN
 2005-0356,Valencia,Roberto Ayala,84,,amarelo,ESPN
 2005-0356,Mallorca,Jonás Gutiérrez,89,,amarelo,ESPN
-2005-0356,Valencia,Hugo Miguel Ferreira Viana,90,1,amarelo,ESPN
+2005-0356,Valencia,Hugo Viana,90,1,amarelo,ESPN
 2005-0357,Getafe,Cosmin Contra,21,,amarelo,ESPN
 2005-0357,Getafe,Fernando Nano,37,,amarelo,ESPN
 2005-0357,Sevilla,Dani Alves,54,,amarelo,ESPN
@@ -10124,7 +10124,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0377,Villarreal,Rodolfo Arruabarrena,66,,amarelo,ESPN
 2005-0378,Valencia,Edu,10,,amarelo,ESPN
 2005-0378,Osasuna,Francisco Puñal,66,,amarelo,ESPN
-2005-0378,Valencia,Hugo Miguel Ferreira Viana,86,,amarelo,ESPN
+2005-0378,Valencia,Hugo Viana,86,,amarelo,ESPN
 2005-0379,Sevilla,Javier Saviola,31,,amarelo,ESPN
 2005-0379,Real Madrid,Sergio Ramos,34,,amarelo,ESPN
 2005-0379,Real Madrid,Cicinho,49,,amarelo,ESPN
@@ -10210,7 +10210,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0011,Atlético de Madrid,Fernando Torres,76,,amarelo,ESPN
 2006-0011,Atlético de Madrid,Fernando Torres,76,,vermelho,ESPN
 2006-0012,Osasuna,Iñaki Muñoz,30,,amarelo,ESPN
-2006-0013,Racing Santander,Rubén ,15,,amarelo,ESPN
+2006-0013,Racing Santander,Rubén,15,,amarelo,ESPN
 2006-0013,Racing Santander,Pablo Pinillos,25,,amarelo,ESPN
 2006-0013,Racing Santander,Pedro Munitis,38,,amarelo,ESPN
 2006-0013,Racing Santander,Victor Vitolo,71,,amarelo,ESPN
@@ -10260,7 +10260,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0024,Celta,Borja Oubina,56,,amarelo,ESPN
 2006-0024,Espanyol,Albert Riera,72,,amarelo,ESPN
 2006-0024,Espanyol,Moises Hurtado,75,,amarelo,ESPN
-2006-0025,Racing Santander,Rubén ,14,,amarelo,ESPN
+2006-0025,Racing Santander,Rubén,14,,amarelo,ESPN
 2006-0025,Racing Santander,Christian Alvarez,26,,amarelo,ESPN
 2006-0025,Barcelona,Gianluca Zambrotta,38,,amarelo,ESPN
 2006-0025,Barcelona,Samuel Eto'o,62,,amarelo,ESPN
@@ -10407,7 +10407,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0045,Racing Santander,Felipe Melo,51,,amarelo,ESPN
 2006-0045,Celta,Diego Placente,60,,amarelo,ESPN
 2006-0045,Racing Santander,Antonio Tomás,62,,amarelo,ESPN
-2006-0045,Racing Santander,Rubén ,64,,amarelo,ESPN
+2006-0045,Racing Santander,Rubén,64,,amarelo,ESPN
 2006-0045,Racing Santander,Luis Fernández,72,,amarelo,ESPN
 2006-0045,Racing Santander,Juanjo,75,,amarelo,ESPN
 2006-0045,Racing Santander,Nikola Zigic,81,,amarelo,ESPN
@@ -10455,7 +10455,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0053,Racing Santander,Felipe Melo,64,,amarelo,ESPN
 2006-0053,Osasuna,Ludovic Delporte,86,,amarelo,ESPN
 2006-0053,Racing Santander,Nikola Zigic,89,,amarelo,ESPN
-2006-0053,Racing Santander,Rubén ,90,2,amarelo,ESPN
+2006-0053,Racing Santander,Rubén,90,2,amarelo,ESPN
 2006-0053,Osasuna,Enrique Corrales,90,3,amarelo,ESPN
 2006-0054,Celta,Borja Oubina,31,,amarelo,ESPN
 2006-0054,Valencia,Roberto Ayala,45,2,amarelo,ESPN
@@ -10468,9 +10468,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0054,Celta,Jesus Lopez,90,1,amarelo,ESPN
 2006-0054,Valencia,Jaime Gavilan,90,4,vermelho,ESPN
 2006-0055,Sevilla,Luis Fabiano,25,,amarelo,ESPN
-2006-0055,Sevilla,Renato ,26,,amarelo,ESPN
+2006-0055,Sevilla,Renato,26,,amarelo,ESPN
 2006-0055,Sevilla,Julien Escudé,27,,amarelo,ESPN
-2006-0055,Sevilla,Renato ,28,,amarelo,ESPN
+2006-0055,Sevilla,Renato,28,,amarelo,ESPN
 2006-0055,Sevilla,Antonio Puerta,31,,amarelo,ESPN
 2006-0055,Sevilla,Antonio Puerta,31,,amarelo,ESPN
 2006-0055,Barcelona,Thiago Motta,70,,amarelo,ESPN
@@ -10576,7 +10576,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0072,Gimnàstic,Juan,36,,amarelo,ESPN
 2006-0072,Gimnàstic,Mingo,39,,amarelo,ESPN
 2006-0073,Valencia,Mario Regueiro,32,,amarelo,ESPN
-2006-0073,Racing Santander,Rubén ,34,,amarelo,ESPN
+2006-0073,Racing Santander,Rubén,34,,amarelo,ESPN
 2006-0073,Racing Santander,Antonio Tomás,37,,amarelo,ESPN
 2006-0073,Racing Santander,Pedro Munitis,43,,amarelo,ESPN
 2006-0073,Racing Santander,Victor Vitolo,74,,amarelo,ESPN
@@ -11046,7 +11046,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0155,Gimnàstic,Juan,69,,amarelo,ESPN
 2006-0155,Gimnàstic,Anibal Matellan,80,,amarelo,ESPN
 2006-0155,Gimnàstic,Angel Morales,81,,amarelo,ESPN
-2006-0156,Racing Santander,Rubén ,58,,amarelo,ESPN
+2006-0156,Racing Santander,Rubén,58,,amarelo,ESPN
 2006-0156,Villarreal,Enrique Alvarez Sanjuan,71,,amarelo,ESPN
 2006-0156,Racing Santander,Christian Alvarez,88,,amarelo,ESPN
 2006-0157,Real Madrid,David Beckham,25,,amarelo,ESPN
@@ -11198,7 +11198,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0180,Osasuna,Raúl García,90,6,vermelho,ESPN
 2006-0181,Sevilla,Christian Poulsen,25,,amarelo,ESPN
 2006-0181,Villarreal,Josemi,25,,amarelo,ESPN
-2006-0181,Sevilla,Renato ,42,,amarelo,ESPN
+2006-0181,Sevilla,Renato,42,,amarelo,ESPN
 2006-0181,Sevilla,Dani Alves,54,,amarelo,ESPN
 2006-0181,Sevilla,Javi Navarro,66,,amarelo,ESPN
 2006-0181,Sevilla,Julien Escudé,79,,amarelo,ESPN
@@ -11226,7 +11226,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0186,Mallorca,Angelos Basinas,67,,amarelo,ESPN
 2006-0186,Real Madrid,Mahamadou Diarra,67,,amarelo,ESPN
 2006-0187,Betis,Jorge Wagner,4,,amarelo,ESPN
-2006-0187,Racing Santander,Rubén ,11,,amarelo,ESPN
+2006-0187,Racing Santander,Rubén,11,,amarelo,ESPN
 2006-0187,Betis,Fernando Vega,13,,amarelo,ESPN
 2006-0187,Racing Santander,Pablo Pinillos,29,,amarelo,ESPN
 2006-0187,Racing Santander,Gonzalo Colsa,32,,amarelo,ESPN
@@ -11386,7 +11386,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0215,Racing Santander,Victor Vitolo,77,,amarelo,ESPN
 2006-0216,Getafe,Fabio Celestini,27,,amarelo,ESPN
 2006-0216,Valencia,Raúl Albiol,63,,amarelo,ESPN
-2006-0216,Valencia,Hugo Miguel Ferreira Viana,71,,amarelo,ESPN
+2006-0216,Valencia,Hugo Viana,71,,amarelo,ESPN
 2006-0216,Getafe,David Cortés,71,,amarelo,ESPN
 2006-0216,Getafe,Francisco Casquero,73,,amarelo,ESPN
 2006-0217,Osasuna,Carlos Cuéllar,40,,amarelo,ESPN
@@ -11611,7 +11611,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0254,Osasuna,Raúl García,78,,amarelo,ESPN
 2006-0254,Osasuna,Enrique Corrales,81,,amarelo,ESPN
 2006-0254,Valencia,Carlos Marchena,83,,amarelo,ESPN
-2006-0254,Valencia,Hugo Miguel Ferreira Viana,84,,amarelo,ESPN
+2006-0254,Valencia,Hugo Viana,84,,amarelo,ESPN
 2006-0255,Celta,Pablo García,31,,amarelo,ESPN
 2006-0255,Athletic Bilbao,Exposito,35,,amarelo,ESPN
 2006-0255,Celta,Pablo García,62,,vermelho,ESPN
@@ -11660,7 +11660,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0263,Barcelona,Deco,67,,amarelo,ESPN
 2006-0264,Racing Santander,Lionel Scaloni,16,,amarelo,ESPN
 2006-0264,Valencia,David Navarro,38,,amarelo,ESPN
-2006-0264,Valencia,Hugo Miguel Ferreira Viana,89,,amarelo,ESPN
+2006-0264,Valencia,Hugo Viana,89,,amarelo,ESPN
 2006-0264,Valencia,Asier Del Horno,90,,amarelo,ESPN
 2006-0265,Deportivo La Coruña,Joan Capdevila,21,,amarelo,ESPN
 2006-0265,Deportivo La Coruña,Javier Arizmendi,35,,vermelho,ESPN
@@ -11920,13 +11920,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0307,Celta,Nenê,59,,amarelo,ESPN
 2006-0307,Celta,Iriney Santos Da Silva,63,,amarelo,ESPN
 2006-0307,Zaragoza,Ewerthon,76,,amarelo,ESPN
-2006-0308,Racing Santander,Rubén ,12,,amarelo,ESPN
+2006-0308,Racing Santander,Rubén,12,,amarelo,ESPN
 2006-0308,Racing Santander,Victor Vitolo,15,,amarelo,ESPN
 2006-0308,Recreativo Huelva,Mario,22,,amarelo,ESPN
 2006-0308,Racing Santander,Nikola Zigic,29,,amarelo,ESPN
 2006-0308,Racing Santander,Lionel Scaloni,42,,amarelo,ESPN
 2006-0308,Recreativo Huelva,César Arzo,63,,amarelo,ESPN
-2006-0308,Racing Santander,Rubén ,77,,vermelho,ESPN
+2006-0308,Racing Santander,Rubén,77,,vermelho,ESPN
 2006-0309,Athletic Bilbao,Josu Sarriegi,44,,amarelo,ESPN
 2006-0309,Athletic Bilbao,Andoni Iraola,45,2,amarelo,ESPN
 2006-0309,Athletic Bilbao,Fernando Amorebieta,51,,amarelo,ESPN
@@ -11946,7 +11946,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0312,Recreativo Huelva,Dani Bautista,57,,amarelo,ESPN
 2006-0312,Valencia,David Albelda,69,,amarelo,ESPN
 2006-0312,Valencia,David Silva,70,,amarelo,ESPN
-2006-0312,Valencia,Hugo Miguel Ferreira Viana,85,,amarelo,ESPN
+2006-0312,Valencia,Hugo Viana,85,,amarelo,ESPN
 2006-0313,Real Madrid,Fabio Cannavaro,11,,amarelo,ESPN
 2006-0313,Athletic Bilbao,Ander Murillo,17,,amarelo,ESPN
 2006-0313,Athletic Bilbao,Ismael Urzaiz,69,,amarelo,ESPN
@@ -12102,7 +12102,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0339,Mallorca,Fernando Navarro,39,,amarelo,ESPN
 2006-0339,Racing Santander,Nikola Zigic,39,,amarelo,ESPN
 2006-0339,Mallorca,Víctor,65,,amarelo,ESPN
-2006-0339,Racing Santander,Rubén ,67,,amarelo,ESPN
+2006-0339,Racing Santander,Rubén,67,,amarelo,ESPN
 2006-0339,Racing Santander,Victor Vitolo,90,3,amarelo,ESPN
 2006-0340,Valencia,Roberto Ayala,3,,amarelo,ESPN
 2006-0340,Zaragoza,Pablo Aimar,7,,amarelo,ESPN
@@ -12274,7 +12274,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0366,Real Sociedad,Darko Kovacevic,34,,amarelo,ESPN
 2006-0366,Real Sociedad,Inigo Diaz de Cerio,39,,amarelo,ESPN
 2006-0366,Racing Santander,Christian Fernández,39,,amarelo,ESPN
-2006-0366,Racing Santander,Rubén ,42,,amarelo,ESPN
+2006-0366,Racing Santander,Rubén,42,,amarelo,ESPN
 2006-0366,Racing Santander,Antonio Tomás,53,,amarelo,ESPN
 2006-0366,Racing Santander,Armengot Pablo Alfaro,76,,amarelo,ESPN
 2006-0366,Racing Santander,Javier Balboa,82,,amarelo,ESPN
@@ -12544,7 +12544,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0040,Espanyol,Luis Garcia,56,,amarelo,ESPN
 2007-0040,Sevilla,Jesús Navas,62,,amarelo,ESPN
 2007-0040,Espanyol,Pablo Zabaleta,85,,amarelo,ESPN
-2007-0040,Sevilla,Renato ,90,3,amarelo,ESPN
+2007-0040,Sevilla,Renato,90,3,amarelo,ESPN
 2007-0041,Atlético de Madrid,Giourkas Seitaridis,28,,amarelo,ESPN
 2007-0041,Atlético de Madrid,Sergio Agüero,33,,amarelo,ESPN
 2007-0041,Athletic Bilbao,Aritz Aduriz,41,,amarelo,ESPN
@@ -14404,7 +14404,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0363,Osasuna,Nacho Monreal,44,,amarelo,ESPN
 2007-0363,Osasuna,Josetxo Romero Urtasun,49,,amarelo,ESPN
 2007-0363,Murcia,Inigo Velez,51,,amarelo,ESPN
-2007-0363,Osasuna,Hugo Miguel Ferreira Viana,65,,amarelo,ESPN
+2007-0363,Osasuna,Hugo Viana,65,,amarelo,ESPN
 2007-0363,Murcia,Enrique De Lucas,65,,amarelo,ESPN
 2007-0363,Murcia,David Gutierrez de Coz,90,,amarelo,ESPN
 2007-0364,Mallorca,Juan Arango,23,,amarelo,ESPN
@@ -14464,7 +14464,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0375,Zaragoza,Sergio García,48,,amarelo,ESPN
 2007-0375,Zaragoza,Albert Celades,55,,amarelo,ESPN
 2007-0375,Mallorca,Jose Carlos de Araujo Nunes,71,,amarelo,ESPN
-2007-0376,Osasuna,Hugo Miguel Ferreira Viana,75,,amarelo,ESPN
+2007-0376,Osasuna,Hugo Viana,75,,amarelo,ESPN
 2007-0376,Osasuna,Ricardo Lopez Felipe,77,,amarelo,ESPN
 2007-0376,Racing Santander,Iván Bolado,86,,amarelo,ESPN
 2007-0376,Osasuna,Juanfran,88,,amarelo,ESPN
@@ -14619,7 +14619,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0028,Sporting de Gijón,Raúl Cámara,7,,amarelo,ESPN
 2008-0028,Sporting de Gijón,Carmelo González,41,,amarelo,ESPN
 2008-0028,Sporting de Gijón,Gerard Autet Serrabasa,57,,vermelho,ESPN
-2008-0029,Málaga,Pablo ,21,,amarelo,ESPN
+2008-0029,Málaga,Pablo,21,,amarelo,ESPN
 2008-0029,Málaga,Ivan Cuadrado,27,,amarelo,ESPN
 2008-0029,Málaga,Jesús Gámez,31,,amarelo,ESPN
 2008-0029,Almería,Mané,61,,amarelo,ESPN
@@ -15257,7 +15257,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0140,Real Madrid,Fernando Gago,65,,amarelo,ESPN
 2008-0140,Sevilla,Fernando Navarro,68,,amarelo,ESPN
 2008-0140,Real Madrid,Arjen Robben,77,,vermelho,ESPN
-2008-0140,Sevilla,Renato ,78,,amarelo,ESPN
+2008-0140,Sevilla,Renato,78,,amarelo,ESPN
 2008-0140,Real Madrid,Gutí,89,,amarelo,ESPN
 2008-0141,Real Madrid,Christoph Metzelder,22,,amarelo,ESPN
 2008-0141,Real Madrid,Sergio Ramos,28,,amarelo,ESPN
@@ -15306,7 +15306,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0148,Osasuna,Jaroslav Plasil,15,,amarelo,ESPN
 2008-0148,Recreativo Huelva,César Arzo,76,,amarelo,ESPN
 2008-0148,Osasuna,Oier,78,,amarelo,ESPN
-2008-0149,Sevilla,Renato ,31,,amarelo,ESPN
+2008-0149,Sevilla,Renato,31,,amarelo,ESPN
 2008-0149,Villarreal,Joseba Llorente,34,,amarelo,ESPN
 2008-0149,Villarreal,Joseba Llorente,53,,vermelho,ESPN
 2008-0149,Sevilla,Andrés Palop,55,,amarelo,ESPN
@@ -17050,7 +17050,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0041,Athletic Bilbao,Fernando Amorebieta,45,1,amarelo,ESPN
 2009-0041,Athletic Bilbao,Fernando Amorebieta,55,,vermelho,ESPN
 2009-0041,Athletic Bilbao,Eneko Bóveda,61,,amarelo,ESPN
-2009-0041,Sevilla,Renato ,65,,amarelo,ESPN
+2009-0041,Sevilla,Renato,65,,amarelo,ESPN
 2009-0042,Málaga,Nabil Baha,17,,amarelo,ESPN
 2009-0042,Barcelona,Eric Abidal,32,,amarelo,ESPN
 2009-0042,Málaga,Duda,68,,amarelo,ESPN
@@ -17697,7 +17697,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0155,Valladolid,Nauzet,63,,amarelo,ESPN
 2009-0155,Valladolid,Antonio Barragán,64,,amarelo,ESPN
 2009-0155,Getafe,Roberto Soldado,88,,amarelo,ESPN
-2009-0156,Mallorca,Rubén ,10,,amarelo,ESPN
+2009-0156,Mallorca,Rubén,10,,amarelo,ESPN
 2009-0156,Mallorca,Aritz Aduriz,12,,amarelo,ESPN
 2009-0156,Mallorca,Borja Valero,20,,amarelo,ESPN
 2009-0156,Athletic Bilbao,Mikel San José,31,,amarelo,ESPN
@@ -18072,7 +18072,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0218,Valladolid,César Arzo,86,,amarelo,ESPN
 2009-0219,Osasuna,Jon Echaide,44,,amarelo,ESPN
 2009-0219,Osasuna,Nacho Monreal,53,,amarelo,ESPN
-2009-0219,Sevilla,Renato ,61,,amarelo,ESPN
+2009-0219,Sevilla,Renato,61,,amarelo,ESPN
 2009-0219,Osasuna,Javier Calleja,63,,amarelo,ESPN
 2009-0220,Tenerife,Ricardinho,61,,amarelo,ESPN
 2009-0220,Tenerife,Pablo Sicilia,68,,amarelo,ESPN
@@ -18098,7 +18098,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0223,Mallorca,José Martí,36,,amarelo,ESPN
 2009-0223,Sevilla,Luis Fabiano,41,,amarelo,ESPN
 2009-0223,Mallorca,Iván Ramis,45,2,vermelho,ESPN
-2009-0223,Mallorca,Rubén ,54,,amarelo,ESPN
+2009-0223,Mallorca,Rubén,54,,amarelo,ESPN
 2009-0223,Sevilla,Didier Zokora,90,,vermelho,ESPN
 2009-0223,Mallorca,Jose Carlos de Araujo Nunes,90,2,amarelo,ESPN
 2009-0224,Tenerife,José Antonio Culebras,17,,vermelho,ESPN
@@ -19260,7 +19260,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0047,Sevilla,Mouhamadou Dabo,64,,amarelo,ESPN
 2010-0047,Hércules,Abel Aguilar,87,,amarelo,ESPN
 2010-0048,Real Sociedad,Antoine Griezmann,34,,amarelo,ESPN
-2010-0048,Mallorca,Rubén ,40,,amarelo,ESPN
+2010-0048,Mallorca,Rubén,40,,amarelo,ESPN
 2010-0048,Mallorca,Iván Ramis,56,,amarelo,ESPN
 2010-0048,Real Sociedad,David Zurutuza,73,,amarelo,ESPN
 2010-0049,Racing Santander,Francisco Jesus Perez Malia,42,,amarelo,ESPN
@@ -19811,8 +19811,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0134,Sporting de Gijón,Alberto Lora,69,,amarelo,ESPN
 2010-0134,Espanyol,Javier Moreno,79,,amarelo,ESPN
 2010-0135,Getafe,Derek Boateng,12,,amarelo,ESPN
-2010-0135,Mallorca,Rubén ,63,,amarelo,ESPN
-2010-0135,Mallorca,Rubén ,63,,vermelho,ESPN
+2010-0135,Mallorca,Rubén,63,,amarelo,ESPN
+2010-0135,Mallorca,Rubén,63,,vermelho,ESPN
 2010-0136,Málaga,Sandro Silva,51,,amarelo,ESPN
 2010-0137,Athletic Bilbao,Mikel San José,24,,amarelo,ESPN
 2010-0137,Real Sociedad,Xabi Prieto,25,,amarelo,ESPN
@@ -20758,7 +20758,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0305,Hércules,David Cortés,35,,amarelo,ESPN
 2010-0305,Hércules,Abel Aguilar,41,,amarelo,ESPN
 2010-0305,Hércules,Royston Drenthe,73,,amarelo,ESPN
-2010-0305,Espanyol,Isaías ,89,,amarelo,ESPN
+2010-0305,Espanyol,Isaías,89,,amarelo,ESPN
 2010-0306,Málaga,Eliseu,35,,amarelo,ESPN
 2010-0306,Deportivo La Coruña,Laure,39,,amarelo,ESPN
 2010-0306,Deportivo La Coruña,Andrés Guardado,42,,amarelo,ESPN
@@ -20955,7 +20955,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0337,Racing Santander,Medhi Lacen,90,4,amarelo,ESPN
 2010-0338,Sevilla,Romaric,12,,amarelo,ESPN
 2010-0338,Almería,Hernán Bernardello,27,,amarelo,ESPN
-2010-0338,Sevilla,Renato ,42,,amarelo,ESPN
+2010-0338,Sevilla,Renato,42,,amarelo,ESPN
 2010-0338,Almería,Michael Jakobsen,52,,vermelho,ESPN
 2010-0338,Almería,Pablo Piatti,74,,amarelo,ESPN
 2010-0338,Sevilla,Gary Medel,74,,amarelo,ESPN
@@ -21015,7 +21015,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0348,Barcelona,Pedro,62,,amarelo,ESPN
 2010-0348,Espanyol,Luis Garcia,62,,amarelo,ESPN
 2010-0348,Espanyol,Carlos Kameni,63,,amarelo,ESPN
-2010-0348,Espanyol,Isaías ,85,,amarelo,ESPN
+2010-0348,Espanyol,Isaías,85,,amarelo,ESPN
 2010-0349,Mallorca,José Martí,63,,amarelo,ESPN
 2010-0349,Villarreal,Mubarak Wakaso,90,1,amarelo,ESPN
 2010-0350,Zaragoza,Javier Paredes,22,,amarelo,ESPN
@@ -21230,7 +21230,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0021,Barcelona,David Villa,36,,amarelo,ESPN
 2011-0021,Osasuna,Roland Lamah,44,,amarelo,ESPN
 2011-0021,Osasuna,Raúl García,48,,amarelo,ESPN
-2011-0021,Osasuna,Rubén ,59,,amarelo,ESPN
+2011-0021,Osasuna,Rubén,59,,amarelo,ESPN
 2011-0021,Osasuna,Ibrahima Baldé,74,,amarelo,ESPN
 2011-0021,Osasuna,David Timor,82,,amarelo,ESPN
 2011-0021,Osasuna,Damiá,83,,amarelo,ESPN
@@ -21253,7 +21253,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0026,Athletic Bilbao,Óscar de Marcos,45,1,amarelo,ESPN
 2011-0026,Athletic Bilbao,Carlos Gurpegi,51,,amarelo,ESPN
 2011-0026,Athletic Bilbao,Fernando Amorebieta,53,,amarelo,ESPN
-2011-0026,Betis,Beñat ,72,,amarelo,ESPN
+2011-0026,Betis,Beñat,72,,amarelo,ESPN
 2011-0026,Betis,Mario,75,,amarelo,ESPN
 2011-0026,Athletic Bilbao,Iker Muniain,75,,amarelo,ESPN
 2011-0026,Betis,Mario,75,,vermelho,ESPN
@@ -21479,7 +21479,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0064,Valencia,Adil Rami,90,6,vermelho,ESPN
 2011-0065,Real Madrid,Pepe,24,,amarelo,ESPN
 2011-0065,Betis,Salva Sevilla,60,,amarelo,ESPN
-2011-0065,Betis,Beñat ,65,,amarelo,ESPN
+2011-0065,Betis,Beñat,65,,amarelo,ESPN
 2011-0065,Betis,Momo,86,,amarelo,ESPN
 2011-0066,Levante,José Barkero,17,,amarelo,ESPN
 2011-0066,Levante,Nano,21,,amarelo,ESPN
@@ -21615,7 +21615,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0089,Athletic Bilbao,Borja Ekiza,80,,amarelo,ESPN
 2011-0089,Atlético de Madrid,Paulo Assunção,81,,amarelo,ESPN
 2011-0089,Atlético de Madrid,Eduardo Salvio,86,,amarelo,ESPN
-2011-0090,Betis,Beñat ,55,,amarelo,ESPN
+2011-0090,Betis,Beñat,55,,amarelo,ESPN
 2011-0090,Espanyol,Javi López,64,,amarelo,ESPN
 2011-0090,Espanyol,Walter Pandiani,76,,amarelo,ESPN
 2011-0090,Espanyol,Dátolo,78,,amarelo,ESPN
@@ -21759,7 +21759,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0115,Rayo Vallecano,Jordi Figueras,54,,amarelo,ESPN
 2011-0115,Rayo Vallecano,Javi Fuego,58,,amarelo,ESPN
 2011-0115,Osasuna,Miguel Flaño,65,,amarelo,ESPN
-2011-0115,Osasuna,Rubén ,86,,amarelo,ESPN
+2011-0115,Osasuna,Rubén,86,,amarelo,ESPN
 2011-0115,Rayo Vallecano,Michu,89,,amarelo,ESPN
 2011-0115,Osasuna,David Timor,90,1,amarelo,ESPN
 2011-0115,Rayo Vallecano,Alejandro Arribas,90,3,amarelo,ESPN
@@ -21834,7 +21834,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0126,Racing Santander,Toño,57,,amarelo,ESPN
 2011-0126,Mallorca,Pedro Bigas,85,,vermelho,ESPN
 2011-0127,Betis,Casto,22,,amarelo,ESPN
-2011-0127,Betis,Beñat ,28,,amarelo,ESPN
+2011-0127,Betis,Beñat,28,,amarelo,ESPN
 2011-0127,Real Sociedad,Mikel González,52,,amarelo,ESPN
 2011-0127,Real Sociedad,Antoine Griezmann,58,,amarelo,ESPN
 2011-0127,Betis,Iriney Santos Da Silva,74,,amarelo,ESPN
@@ -22079,7 +22079,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0169,Sporting de Gijón,Carmelo González,70,,amarelo,ESPN
 2011-0169,Sporting de Gijón,Alberto Botía,79,,amarelo,ESPN
 2011-0169,Sporting de Gijón,Luis Morán,84,,amarelo,ESPN
-2011-0169,Betis,Beñat ,90,1,amarelo,ESPN
+2011-0169,Betis,Beñat,90,1,amarelo,ESPN
 2011-0169,Sporting de Gijón,Carmelo González,90,4,vermelho,ESPN
 2011-0170,Villarreal,Bruno,22,,amarelo,ESPN
 2011-0170,Villarreal,Cani,22,,amarelo,ESPN
@@ -22159,7 +22159,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0183,Sevilla,Federico Fazio,25,,amarelo,ESPN
 2011-0183,Betis,Isidoro,59,,amarelo,ESPN
 2011-0183,Sevilla,Federico Fazio,69,,vermelho,ESPN
-2011-0183,Betis,Beñat ,71,,amarelo,ESPN
+2011-0183,Betis,Beñat,71,,amarelo,ESPN
 2011-0183,Betis,Ignacio Pérez Santamaría,78,,amarelo,ESPN
 2011-0183,Betis,Rubén Castro,90,,amarelo,ESPN
 2011-0184,Real Sociedad,Vadim Demidov,2,,amarelo,ESPN
@@ -22352,7 +22352,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0213,Betis,Iriney Santos Da Silva,47,,amarelo,ESPN
 2011-0213,Betis,Jorge Molina,49,,amarelo,ESPN
 2011-0213,Athletic Bilbao,Jon Aurtenetxe,49,,amarelo,ESPN
-2011-0213,Betis,Beñat ,60,,amarelo,ESPN
+2011-0213,Betis,Beñat,60,,amarelo,ESPN
 2011-0213,Athletic Bilbao,Javi Martínez,64,,vermelho,ESPN
 2011-0213,Betis,Nélson,71,,amarelo,ESPN
 2011-0213,Betis,Roque Santa Cruz,90,3,amarelo,ESPN
@@ -22457,7 +22457,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0230,Zaragoza,Antonio Galdeano Benitez,45,2,amarelo,ESPN
 2011-0230,Betis,Rubén Castro,64,,amarelo,ESPN
 2011-0230,Betis,José Cañas,66,,amarelo,ESPN
-2011-0230,Betis,Beñat ,85,,amarelo,ESPN
+2011-0230,Betis,Beñat,85,,amarelo,ESPN
 2011-0230,Zaragoza,Paulo da Silva,90,2,amarelo,ESPN
 2011-0231,Levante,Juanfran,13,,amarelo,ESPN
 2011-0231,Espanyol,Vladimir Weiss,51,,amarelo,ESPN
@@ -23174,7 +23174,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0338,Real Sociedad,Gorka Elustondo,90,1,amarelo,ESPN
 2011-0339,Betis,José Cañas,11,,amarelo,ESPN
 2011-0339,Valencia,David Albelda,17,,amarelo,ESPN
-2011-0339,Betis,Beñat ,20,,amarelo,ESPN
+2011-0339,Betis,Beñat,20,,amarelo,ESPN
 2011-0339,Betis,Chechu Dorado,57,,vermelho,ESPN
 2011-0339,Valencia,Ricardo Costa,68,,amarelo,ESPN
 2011-0339,Betis,Jorge Molina,89,,vermelho,ESPN
@@ -23287,7 +23287,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0358,Levante,Valdo,90,1,amarelo,ESPN
 2011-0358,Zaragoza,Luis Garcia,90,1,amarelo,ESPN
 2011-0358,Levante,Xavi Torres,90,3,amarelo,ESPN
-2011-0359,Betis,Beñat ,33,,amarelo,ESPN
+2011-0359,Betis,Beñat,33,,amarelo,ESPN
 2011-0359,Sevilla,Álvaro Negredo,39,,amarelo,ESPN
 2011-0359,Sevilla,Federico Fazio,45,2,amarelo,ESPN
 2011-0359,Sevilla,Piotr Trochowski,71,,amarelo,ESPN
@@ -23365,7 +23365,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0369,Betis,Antonio Amaya,13,,amarelo,ESPN
 2011-0369,Betis,Paulão,43,,amarelo,ESPN
 2011-0369,Sporting de Gijón,Ayoze Garcia Perez,46,,amarelo,ESPN
-2011-0369,Betis,Nono ,52,,amarelo,ESPN
+2011-0369,Betis,Nono,52,,amarelo,ESPN
 2011-0369,Sporting de Gijón,Nacho Cases,82,,amarelo,ESPN
 2011-0370,Valencia,Antonio Barragán,9,,amarelo,ESPN
 2011-0370,Valencia,Adil Rami,41,,amarelo,ESPN
@@ -23377,7 +23377,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0370,Villarreal,Borja Valero,90,3,amarelo,ESPN
 2011-0371,Barcelona,Dani Alves,32,,amarelo,ESPN
 2011-0371,Barcelona,Dani Alves,53,,vermelho,ESPN
-2011-0371,Betis,Beñat ,80,,amarelo,ESPN
+2011-0371,Betis,Beñat,80,,amarelo,ESPN
 2011-0371,Betis,José Cañas,90,,amarelo,ESPN
 2011-0372,Real Sociedad,Daniel Estrada,47,,amarelo,ESPN
 2011-0372,Real Sociedad,Carlos Vela,53,,amarelo,ESPN
@@ -23441,7 +23441,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0003,Sevilla,Manu,78,,amarelo,ESPN
 2012-0004,Betis,Rubén Castro,44,,amarelo,ESPN
 2012-0004,Athletic Bilbao,Mikel San José,49,,amarelo,ESPN
-2012-0004,Betis,Beñat ,57,,amarelo,ESPN
+2012-0004,Betis,Beñat,57,,amarelo,ESPN
 2012-0004,Athletic Bilbao,Aritz Aduriz,90,2,amarelo,ESPN
 2012-0005,Real Sociedad,Xabi Prieto,34,,amarelo,ESPN
 2012-0005,Barcelona,Javier Mascherano,39,,amarelo,ESPN
@@ -23492,7 +23492,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0013,Betis,Salvador,36,,amarelo,ESPN
 2012-0013,Rayo Vallecano,Jose Casado,37,,amarelo,ESPN
 2012-0013,Rayo Vallecano,Tito,43,,amarelo,ESPN
-2012-0013,Betis,Beñat ,54,,amarelo,ESPN
+2012-0013,Betis,Beñat,54,,amarelo,ESPN
 2012-0013,Rayo Vallecano,Piti,59,,amarelo,ESPN
 2012-0013,Betis,Jonathan,67,,amarelo,ESPN
 2012-0013,Betis,Ignacio Pérez Santamaría,70,,amarelo,ESPN
@@ -23668,13 +23668,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0041,Granada,Toño,45,,amarelo,ESPN
 2012-0041,Granada,Borja Gómez,72,,amarelo,ESPN
 2012-0042,Espanyol,Sergio Tejera,26,,amarelo,ESPN
-2012-0042,Betis,Beñat ,29,,amarelo,ESPN
+2012-0042,Betis,Beñat,29,,amarelo,ESPN
 2012-0042,Espanyol,Mubarak Wakaso,45,1,amarelo,ESPN
 2012-0042,Betis,Rubén Pérez,46,,amarelo,ESPN
 2012-0042,Espanyol,Javi López,52,,amarelo,ESPN
 2012-0042,Betis,Nélson,57,,amarelo,ESPN
 2012-0042,Espanyol,Mubarak Wakaso,66,,vermelho,ESPN
-2012-0042,Betis,Nono ,71,,amarelo,ESPN
+2012-0042,Betis,Nono,71,,amarelo,ESPN
 2012-0042,Espanyol,Cristhian Stuani,78,,amarelo,ESPN
 2012-0042,Betis,Salvador,89,,amarelo,ESPN
 2012-0042,Betis,Casto,90,1,amarelo,ESPN
@@ -23723,11 +23723,11 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0050,Betis,Nélson,3,,amarelo,ESPN
 2012-0050,Atlético de Madrid,Juanfran,23,,amarelo,ESPN
 2012-0050,Betis,Damien Perquis,47,,vermelho,ESPN
-2012-0050,Betis,Beñat ,47,,amarelo,ESPN
+2012-0050,Betis,Beñat,47,,amarelo,ESPN
 2012-0050,Atlético de Madrid,Cristian Rodríguez,53,,amarelo,ESPN
 2012-0050,Betis,Joel Campbell,62,,amarelo,ESPN
 2012-0050,Betis,Joel Campbell,77,,vermelho,ESPN
-2012-0050,Betis,Nono ,86,,amarelo,ESPN
+2012-0050,Betis,Nono,86,,amarelo,ESPN
 2012-0050,Atlético de Madrid,Raúl García,89,,amarelo,ESPN
 2012-0051,Betis,Casto,10,,vermelho,ESPN
 2012-0051,Málaga,Jesús Gámez,56,,amarelo,ESPN
@@ -23797,7 +23797,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0062,Rayo Vallecano,Nickie Nielsen,90,,amarelo,ESPN
 2012-0063,Betis,Álex Martínez,25,,amarelo,ESPN
 2012-0063,Real Sociedad,Antoine Griezmann,26,,amarelo,ESPN
-2012-0063,Betis,Beñat ,42,,amarelo,ESPN
+2012-0063,Betis,Beñat,42,,amarelo,ESPN
 2012-0063,Betis,Mario,54,,amarelo,ESPN
 2012-0063,Betis,Salvador,77,,amarelo,ESPN
 2012-0063,Real Sociedad,Daniel Estrada,79,,amarelo,ESPN
@@ -24011,12 +24011,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0094,Atlético de Madrid,Miranda,87,,amarelo,ESPN
 2012-0094,Atlético de Madrid,Radamel Falcao,88,,amarelo,ESPN
 2012-0094,Valencia,Ricardo Costa,90,,vermelho,ESPN
-2012-0095,Osasuna,Rubén ,17,,amarelo,ESPN
+2012-0095,Osasuna,Rubén,17,,amarelo,ESPN
 2012-0095,Valladolid,Víctor Pérez,21,,amarelo,ESPN
 2012-0095,Valladolid,Manucho,40,,amarelo,ESPN
 2012-0095,Osasuna,Emiliano Armenteros,45,1,amarelo,ESPN
 2012-0095,Valladolid,Juan Ángel Neira,53,,amarelo,ESPN
-2012-0095,Osasuna,Rubén ,76,,vermelho,ESPN
+2012-0095,Osasuna,Rubén,76,,vermelho,ESPN
 2012-0096,Mallorca,Javier Arizmendi,18,,amarelo,ESPN
 2012-0096,Mallorca,Pedro Geromel,38,,amarelo,ESPN
 2012-0096,Deportivo La Coruña,Pizzi,86,,amarelo,ESPN
@@ -24039,10 +24039,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0099,Sevilla,Gary Medel,71,,amarelo,ESPN
 2012-0099,Levante,Obafemi Martins,90,3,amarelo,ESPN
 2012-0100,Getafe,Rafa,20,,amarelo,ESPN
-2012-0100,Betis,Beñat ,38,,amarelo,ESPN
+2012-0100,Betis,Beñat,38,,amarelo,ESPN
 2012-0100,Getafe,Abdelaziz Barrada,73,,amarelo,ESPN
 2012-0100,Betis,José Cañas,81,,amarelo,ESPN
-2012-0100,Betis,Adrián ,90,,amarelo,ESPN
+2012-0100,Betis,Adrián,90,,amarelo,ESPN
 2012-0100,Betis,Rubén Castro,90,1,amarelo,ESPN
 2012-0101,Granada,Brayan Angulo,27,,amarelo,ESPN
 2012-0101,Granada,Borja Gómez,31,,amarelo,ESPN
@@ -24198,11 +24198,11 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0123,Mallorca,Tomás Pina,71,,amarelo,ESPN
 2012-0123,Mallorca,Ximo Navarro,83,,amarelo,ESPN
 2012-0124,Betis,Salva Sevilla,41,,amarelo,ESPN
-2012-0124,Betis,Adrián ,54,,amarelo,ESPN
+2012-0124,Betis,Adrián,54,,amarelo,ESPN
 2012-0124,Real Madrid,Pepe,56,,amarelo,ESPN
 2012-0124,Real Madrid,Sergio Ramos,71,,amarelo,ESPN
 2012-0124,Betis,José Cañas,72,,amarelo,ESPN
-2012-0124,Betis,Beñat ,77,,amarelo,ESPN
+2012-0124,Betis,Beñat,77,,amarelo,ESPN
 2012-0125,Granada,Pape Diakhate,30,,amarelo,ESPN
 2012-0125,Granada,Borja Gómez,44,,amarelo,ESPN
 2012-0125,Valladolid,Óscar,45,1,amarelo,ESPN
@@ -24271,8 +24271,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0137,Betis,Salva Sevilla,61,,amarelo,ESPN
 2012-0137,Deportivo La Coruña,Abel Aguilar,77,,amarelo,ESPN
 2012-0137,Betis,Rubén Pérez,82,,amarelo,ESPN
-2012-0137,Betis,Beñat ,88,,amarelo,ESPN
-2012-0137,Betis,Adrián ,90,3,amarelo,ESPN
+2012-0137,Betis,Beñat,88,,amarelo,ESPN
+2012-0137,Betis,Adrián,90,3,amarelo,ESPN
 2012-0137,Betis,Chechu Dorado,90,4,amarelo,ESPN
 2012-0138,Espanyol,Simão,48,,amarelo,ESPN
 2012-0138,Espanyol,Javi López,66,,amarelo,ESPN
@@ -24457,7 +24457,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0169,Mallorca,Víctor Casadesús,25,,amarelo,ESPN
 2012-0169,Mallorca,Giovani Dos Santos,44,,amarelo,ESPN
 2012-0169,Betis,Ignacio Pérez Santamaría,64,,amarelo,ESPN
-2012-0169,Betis,Beñat ,76,,amarelo,ESPN
+2012-0169,Betis,Beñat,76,,amarelo,ESPN
 2012-0169,Betis,Javier Chica,88,,amarelo,ESPN
 2012-0169,Mallorca,Javier Moreno,90,2,amarelo,ESPN
 2012-0170,Valladolid,Alberto Bueno,26,,amarelo,ESPN
@@ -24471,7 +24471,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0171,Zaragoza,Javier Paredes,45,2,amarelo,ESPN
 2012-0171,Betis,Nosa Igiebor,50,,amarelo,ESPN
 2012-0171,Zaragoza,Hélder Postiga,52,,amarelo,ESPN
-2012-0171,Betis,Beñat ,71,,amarelo,ESPN
+2012-0171,Betis,Beñat,71,,amarelo,ESPN
 2012-0171,Zaragoza,Terry Thomas,81,,amarelo,ESPN
 2012-0171,Betis,Ignacio Pérez Santamaría,88,,amarelo,ESPN
 2012-0171,Zaragoza,Abraham,90,1,amarelo,ESPN
@@ -24538,7 +24538,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0181,Athletic Bilbao,Ander Herrera,73,,amarelo,ESPN
 2012-0181,Rayo Vallecano,Alejandro Domínguez,76,,amarelo,ESPN
 2012-0181,Rayo Vallecano,Alejandro Gálvez,89,,vermelho,ESPN
-2012-0182,Osasuna,Rubén ,12,,amarelo,ESPN
+2012-0182,Osasuna,Rubén,12,,amarelo,ESPN
 2012-0182,Osasuna,Oier,45,,amarelo,ESPN
 2012-0182,Osasuna,Emiliano Armenteros,57,,amarelo,ESPN
 2012-0182,Real Madrid,Kaká,60,,amarelo,ESPN
@@ -24633,7 +24633,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0197,Osasuna,Francisco Puñal,37,,amarelo,ESPN
 2012-0197,Deportivo La Coruña,André Santos,47,,amarelo,ESPN
 2012-0197,Osasuna,Alejandro Arribas,90,1,amarelo,ESPN
-2012-0197,Osasuna,Rubén ,90,3,amarelo,ESPN
+2012-0197,Osasuna,Rubén,90,3,amarelo,ESPN
 2012-0198,Zaragoza,Maurizio Lanzaro,45,1,amarelo,ESPN
 2012-0198,Zaragoza,Antonio Galdeano Benitez,45,1,amarelo,ESPN
 2012-0198,Zaragoza,Abraham,60,,amarelo,ESPN
@@ -24648,7 +24648,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0200,Athletic Bilbao,Gorka Iraizoz,1,,amarelo,ESPN
 2012-0200,Athletic Bilbao,Carlos Gurpegi,9,,amarelo,ESPN
 2012-0200,Betis,Joel Campbell,14,,amarelo,ESPN
-2012-0200,Betis,Beñat ,21,,amarelo,ESPN
+2012-0200,Betis,Beñat,21,,amarelo,ESPN
 2012-0200,Betis,Antonio Amaya,56,,amarelo,ESPN
 2012-0200,Betis,José Cañas,65,,amarelo,ESPN
 2012-0200,Betis,Rubén Pérez,71,,amarelo,ESPN
@@ -24698,9 +24698,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0207,Málaga,Wilfredo Caballero,66,,amarelo,ESPN
 2012-0207,Málaga,Diego Lugano,69,,amarelo,ESPN
 2012-0207,Málaga,Martín Demichelis,71,,vermelho,ESPN
-2012-0208,Betis,Adrián ,3,,amarelo,ESPN
+2012-0208,Betis,Adrián,3,,amarelo,ESPN
 2012-0208,Betis,Jorge Molina,27,,amarelo,ESPN
-2012-0208,Betis,Beñat ,30,,amarelo,ESPN
+2012-0208,Betis,Beñat,30,,amarelo,ESPN
 2012-0208,Rayo Vallecano,Lass Bangoura,41,,amarelo,ESPN
 2012-0208,Rayo Vallecano,Jordi Amat,47,,amarelo,ESPN
 2012-0208,Betis,Joel Campbell,60,,amarelo,ESPN
@@ -24726,7 +24726,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0211,Valladolid,Carlos Peña,81,,amarelo,ESPN
 2012-0212,Celta,Roberto Lago,10,,amarelo,ESPN
 2012-0212,Celta,Mario Bermejo,33,,amarelo,ESPN
-2012-0212,Osasuna,Rubén ,59,,amarelo,ESPN
+2012-0212,Osasuna,Rubén,59,,amarelo,ESPN
 2012-0212,Celta,Toni Dovale,83,,amarelo,ESPN
 2012-0212,Osasuna,Damiá,85,,amarelo,ESPN
 2012-0213,Espanyol,Raul Baena,37,,amarelo,ESPN
@@ -24801,7 +24801,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0223,Levante,José Barkero,62,,amarelo,ESPN
 2012-0223,Málaga,Júlio Baptista,64,,amarelo,ESPN
 2012-0223,Levante,David Navarro,90,,amarelo,ESPN
-2012-0224,Osasuna,Rubén ,18,,amarelo,ESPN
+2012-0224,Osasuna,Rubén,18,,amarelo,ESPN
 2012-0224,Mallorca,Tomás Pina,22,,amarelo,ESPN
 2012-0224,Osasuna,Francisco Silva,34,,amarelo,ESPN
 2012-0224,Mallorca,Pedro Geromel,35,,amarelo,ESPN
@@ -24970,7 +24970,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0249,Betis,Juankar,60,,amarelo,ESPN
 2012-0249,Málaga,Ignacio Camacho,62,,vermelho,ESPN
 2012-0250,Osasuna,Raoul Loé,65,,amarelo,ESPN
-2012-0250,Osasuna,Rubén ,76,,amarelo,ESPN
+2012-0250,Osasuna,Rubén,76,,amarelo,ESPN
 2012-0251,Getafe,Alexis,32,,amarelo,ESPN
 2012-0251,Zaragoza,Glenn Loovens,50,,amarelo,ESPN
 2012-0251,Getafe,Borja,51,,amarelo,ESPN
@@ -25024,7 +25024,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0258,Málaga,Jérémy Toulalan,86,,amarelo,ESPN
 2012-0259,Real Sociedad,Carlos Martínez,36,,amarelo,ESPN
 2012-0259,Betis,Joel Campbell,37,,amarelo,ESPN
-2012-0259,Betis,Beñat ,42,,amarelo,ESPN
+2012-0259,Betis,Beñat,42,,amarelo,ESPN
 2012-0259,Betis,Ángel López,61,,amarelo,ESPN
 2012-0259,Betis,José Cañas,72,,amarelo,ESPN
 2012-0259,Betis,Javier Chica,90,1,amarelo,ESPN
@@ -25035,9 +25035,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0261,Osasuna,Damiá,41,,amarelo,ESPN
 2012-0261,Osasuna,Emiliano Armenteros,52,,amarelo,ESPN
 2012-0261,Betis,Juankar,57,,amarelo,ESPN
-2012-0261,Betis,Beñat ,69,,amarelo,ESPN
+2012-0261,Betis,Beñat,69,,amarelo,ESPN
 2012-0261,Betis,Paulão,72,,amarelo,ESPN
-2012-0261,Betis,Nono ,76,,amarelo,ESPN
+2012-0261,Betis,Nono,76,,amarelo,ESPN
 2012-0261,Osasuna,Alejandro Arribas,83,,amarelo,ESPN
 2012-0261,Osasuna,Francisco Silva,90,,vermelho,ESPN
 2012-0262,Barcelona,Carles Puyol,70,,amarelo,ESPN
@@ -25196,7 +25196,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0289,Athletic Bilbao,Ander Herrera,84,,amarelo,ESPN
 2012-0289,Granada,Íñigo López,89,,amarelo,ESPN
 2012-0290,Getafe,Borja,18,,amarelo,ESPN
-2012-0290,Betis,Beñat ,53,,amarelo,ESPN
+2012-0290,Betis,Beñat,53,,amarelo,ESPN
 2012-0290,Getafe,Xavi Torres,75,,amarelo,ESPN
 2012-0290,Betis,Antonio Amaya,76,,amarelo,ESPN
 2012-0290,Betis,José Cañas,88,,amarelo,ESPN
@@ -25266,7 +25266,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0300,Athletic Bilbao,Aymeric Laporte,78,,amarelo,ESPN
 2012-0300,Athletic Bilbao,Aymeric Laporte,80,,vermelho,ESPN
 2012-0300,Sevilla,Diego Perotti,89,,amarelo,ESPN
-2012-0301,Betis,Beñat ,6,,amarelo,ESPN
+2012-0301,Betis,Beñat,6,,amarelo,ESPN
 2012-0301,Betis,Antonio Amaya,30,,amarelo,ESPN
 2012-0301,Betis,Javier Chica,30,,amarelo,ESPN
 2012-0301,Sevilla,Federico Fazio,53,,amarelo,ESPN
@@ -25664,7 +25664,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0366,Málaga,Manuel Iturra,56,,amarelo,ESPN
 2012-0366,Deportivo La Coruña,Juan Domínguez,67,,amarelo,ESPN
 2012-0367,Zaragoza,Abraham,15,,amarelo,ESPN
-2012-0367,Betis,Adrián ,31,,amarelo,ESPN
+2012-0367,Betis,Adrián,31,,amarelo,ESPN
 2012-0367,Betis,Antonio Amaya,33,,amarelo,ESPN
 2012-0367,Zaragoza,Cristian Sapunaru,36,,amarelo,ESPN
 2012-0367,Zaragoza,Terry Thomas,51,,amarelo,ESPN
@@ -25704,7 +25704,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0375,Betis,Rubén Pérez,40,,amarelo,ESPN
 2012-0375,Levante,Pedro Ríos,42,,amarelo,ESPN
 2012-0375,Levante,Héctor Rodas,87,,amarelo,ESPN
-2012-0375,Betis,Nono ,90,,amarelo,ESPN
+2012-0375,Betis,Nono,90,,amarelo,ESPN
 2012-0375,Betis,Casto,90,2,amarelo,ESPN
 2012-0376,Mallorca,Pedro Geromel,50,,amarelo,ESPN
 2012-0376,Mallorca,Javier Moreno,80,,amarelo,ESPN
@@ -25865,7 +25865,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0026,Espanyol,Abraham Gonzalez,90,1,amarelo,ESPN
 2013-0027,Athletic Bilbao,Carlos Gurpegi,21,,amarelo,ESPN
 2013-0027,Real Madrid,Sami Khedira,29,,amarelo,ESPN
-2013-0027,Athletic Bilbao,Beñat ,67,,amarelo,ESPN
+2013-0027,Athletic Bilbao,Beñat,67,,amarelo,ESPN
 2013-0028,Atlético de Madrid,Arda Turan,25,,amarelo,ESPN
 2013-0028,Atlético de Madrid,Mario Suárez,54,,amarelo,ESPN
 2013-0028,Real Sociedad,David Zurutuza,65,,amarelo,ESPN
@@ -26290,7 +26290,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0107,Athletic Bilbao,Aritz Aduriz,82,,amarelo,ESPN
 2013-0107,Elche,Domingo Cisma,86,,amarelo,ESPN
 2013-0107,Athletic Bilbao,Aymeric Laporte,88,,amarelo,ESPN
-2013-0107,Athletic Bilbao,Beñat ,90,3,amarelo,ESPN
+2013-0107,Athletic Bilbao,Beñat,90,3,amarelo,ESPN
 2013-0108,Atlético de Madrid,Juanfran,34,,amarelo,ESPN
 2013-0108,Granada,Allan Nyom,45,1,amarelo,ESPN
 2013-0108,Atlético de Madrid,Filipe Luís,65,,amarelo,ESPN
@@ -26361,7 +26361,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0118,Granada,Brayan Angulo,70,,amarelo,ESPN
 2013-0118,Granada,Pape Diakhate,86,,amarelo,ESPN
 2013-0119,Betis,Juankar,35,,amarelo,ESPN
-2013-0119,Betis,Nono ,48,,amarelo,ESPN
+2013-0119,Betis,Nono,48,,amarelo,ESPN
 2013-0119,Málaga,Vitorino Antunes,49,,amarelo,ESPN
 2013-0119,Málaga,Fernando Tissone,75,,amarelo,ESPN
 2013-0120,Villarreal,Jaume Costa,28,,amarelo,ESPN
@@ -26383,7 +26383,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0122,Málaga,Marcos Angeleri,88,,amarelo,ESPN
 2013-0123,Levante,Pedro López,11,,amarelo,ESPN
 2013-0123,Athletic Bilbao,Aymeric Laporte,42,,amarelo,ESPN
-2013-0123,Athletic Bilbao,Beñat ,43,,amarelo,ESPN
+2013-0123,Athletic Bilbao,Beñat,43,,amarelo,ESPN
 2013-0123,Levante,Andreas Ivanschitz,60,,amarelo,ESPN
 2013-0123,Levante,David Barral,63,,amarelo,ESPN
 2013-0123,Athletic Bilbao,Óscar de Marcos,68,,amarelo,ESPN
@@ -26417,7 +26417,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0127,Sevilla,Vicente Iborra,88,,amarelo,ESPN
 2013-0128,Barcelona,Víctor Valdés,19,,amarelo,ESPN
 2013-0128,Betis,Juankar,55,,amarelo,ESPN
-2013-0128,Betis,Nono ,66,,amarelo,ESPN
+2013-0128,Betis,Nono,66,,amarelo,ESPN
 2013-0128,Betis,Xavi Torres,76,,amarelo,ESPN
 2013-0128,Barcelona,Dani Alves,90,1,amarelo,ESPN
 2013-0129,Valladolid,Diego Mariño,4,,amarelo,ESPN
@@ -26479,7 +26479,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0139,Betis,Álvaro Vadillo,34,,amarelo,ESPN
 2013-0139,Betis,Paulão,36,,amarelo,ESPN
 2013-0139,Betis,Paulão,42,,vermelho,ESPN
-2013-0139,Betis,Nono ,45,2,amarelo,ESPN
+2013-0139,Betis,Nono,45,2,amarelo,ESPN
 2013-0139,Sevilla,José Antonio Reyes,45,2,amarelo,ESPN
 2013-0139,Betis,Xavi Torres,51,,amarelo,ESPN
 2013-0139,Betis,Javier Matilla,90,2,amarelo,ESPN
@@ -26540,7 +26540,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0149,Rayo Vallecano,Joaquin Larrivey,29,,amarelo,ESPN
 2013-0149,Rayo Vallecano,Jonathan Viera,55,,amarelo,ESPN
 2013-0149,Betis,Salva Sevilla,57,,amarelo,ESPN
-2013-0149,Betis,Nono ,78,,amarelo,ESPN
+2013-0149,Betis,Nono,78,,amarelo,ESPN
 2013-0149,Betis,Chuli,80,,amarelo,ESPN
 2013-0149,Rayo Vallecano,Tito,90,,amarelo,ESPN
 2013-0150,Valencia,Andrés Guardado,10,,amarelo,ESPN
@@ -26758,10 +26758,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0188,Levante,Pedro Ríos,81,,amarelo,ESPN
 2013-0188,Málaga,Duda,90,4,amarelo,ESPN
 2013-0188,Málaga,Duda,90,4,amarelo,ESPN
-2013-0189,Betis,Nono ,22,,amarelo,ESPN
+2013-0189,Betis,Nono,22,,amarelo,ESPN
 2013-0189,Osasuna,Miguel de las Cuevas,29,,amarelo,ESPN
 2013-0189,Betis,Lolo Reyes,35,,amarelo,ESPN
-2013-0189,Betis,Nono ,38,,vermelho,ESPN
+2013-0189,Betis,Nono,38,,vermelho,ESPN
 2013-0189,Betis,Jordi Figueras,47,,amarelo,ESPN
 2013-0189,Osasuna,Andrés Fernández,60,,vermelho,ESPN
 2013-0189,Betis,Antonio Amaya,72,,amarelo,ESPN
@@ -26821,7 +26821,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0200,Athletic Bilbao,Ander Herrera,87,,amarelo,ESPN
 2013-0201,Betis,Salva Sevilla,33,,amarelo,ESPN
 2013-0201,Celta,Michael Krohn-Dehli,60,,amarelo,ESPN
-2013-0201,Betis,Nono ,65,,amarelo,ESPN
+2013-0201,Betis,Nono,65,,amarelo,ESPN
 2013-0201,Betis,Rubén Castro,81,,amarelo,ESPN
 2013-0201,Celta,Fabián Orellana,86,,amarelo,ESPN
 2013-0201,Betis,Cedrick,90,1,vermelho,ESPN
@@ -27006,7 +27006,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0237,Getafe,Juan Valera,68,,amarelo,ESPN
 2013-0237,Real Madrid,Luka Modric,75,,amarelo,ESPN
 2013-0237,Real Madrid,Ángel Di María,77,,amarelo,ESPN
-2013-0238,Betis,Nono ,11,,amarelo,ESPN
+2013-0238,Betis,Nono,11,,amarelo,ESPN
 2013-0238,Betis,Antonio Amaya,27,,amarelo,ESPN
 2013-0238,Granada,Allan Nyom,29,,amarelo,ESPN
 2013-0238,Granada,Piti,31,,amarelo,ESPN
@@ -27233,7 +27233,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0276,Elche,Alberto Botía,57,,amarelo,ESPN
 2013-0276,Betis,Jordi Figueras,67,,amarelo,ESPN
 2013-0276,Betis,Javier Chica,73,,amarelo,ESPN
-2013-0276,Betis,Nono ,76,,amarelo,ESPN
+2013-0276,Betis,Nono,76,,amarelo,ESPN
 2013-0276,Elche,Rubén Pérez,82,,amarelo,ESPN
 2013-0276,Elche,Coro,90,4,amarelo,ESPN
 2013-0277,Osasuna,Alejandro Arribas,48,,amarelo,ESPN
@@ -27558,7 +27558,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0336,Betis,Léo Baptistão,63,,amarelo,ESPN
 2013-0336,Rayo Vallecano,Alejandro Gálvez,66,,amarelo,ESPN
 2013-0336,Rayo Vallecano,Anaitz Arbilla,69,,amarelo,ESPN
-2013-0336,Betis,Nono ,85,,amarelo,ESPN
+2013-0336,Betis,Nono,85,,amarelo,ESPN
 2013-0337,Sevilla,Daniel Carriço,10,,amarelo,ESPN
 2013-0337,Sevilla,Fernando Navarro,79,,amarelo,ESPN
 2013-0338,Almería,Verza,12,,amarelo,ESPN
@@ -27790,7 +27790,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0379,Elche,Sergio Mantecón,73,,amarelo,ESPN
 2013-0379,Sevilla,Vicente Iborra,75,,amarelo,ESPN
 2013-0380,Athletic Bilbao,Erik Morán,17,,amarelo,ESPN
-2013-0380,Athletic Bilbao,Beñat ,32,,amarelo,ESPN
+2013-0380,Athletic Bilbao,Beñat,32,,amarelo,ESPN
 2013-0380,Athletic Bilbao,Mikel Balenziaga,35,,amarelo,ESPN
 2013-0380,Athletic Bilbao,Aymeric Laporte,56,,amarelo,ESPN
 2013-0380,Almería,Ramon Azeez,74,,amarelo,ESPN
@@ -29346,7 +29346,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0261,Deportivo La Coruña,Ivan Cavaleiro,22,,amarelo,ESPN
 2014-0261,Deportivo La Coruña,Luisinho,27,,amarelo,ESPN
 2014-0261,Valencia,Rodrigo,44,,amarelo,ESPN
-2014-0262,Athletic Bilbao,Beñat ,15,,amarelo,ESPN
+2014-0262,Athletic Bilbao,Beñat,15,,amarelo,ESPN
 2014-0262,Celta,Augusto Fernández,16,,amarelo,ESPN
 2014-0262,Celta,Michael Krohn-Dehli,20,,amarelo,ESPN
 2014-0262,Celta,Fabián Orellana,23,,amarelo,ESPN
@@ -29485,7 +29485,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0284,Sevilla,Vitolo,67,,amarelo,ESPN
 2014-0284,Athletic Bilbao,Guillermo Fernandez,69,,amarelo,ESPN
 2014-0284,Sevilla,Éver Banega,71,,amarelo,ESPN
-2014-0284,Athletic Bilbao,Beñat ,74,,amarelo,ESPN
+2014-0284,Athletic Bilbao,Beñat,74,,amarelo,ESPN
 2014-0285,Almería,Mauro dos Santos,18,,amarelo,ESPN
 2014-0285,Almería,Verza,28,,amarelo,ESPN
 2014-0285,Almería,Sebastian Dubarbier,45,1,amarelo,ESPN
@@ -29569,7 +29569,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0298,Athletic Bilbao,Mikel Balenziaga,10,,amarelo,ESPN
 2014-0298,Athletic Bilbao,Aritz Aduriz,32,,amarelo,ESPN
 2014-0298,Valencia,André Gomes,36,,amarelo,ESPN
-2014-0298,Athletic Bilbao,Beñat ,80,,amarelo,ESPN
+2014-0298,Athletic Bilbao,Beñat,80,,amarelo,ESPN
 2014-0298,Athletic Bilbao,Carlos Gurpegi,80,,amarelo,ESPN
 2014-0298,Valencia,Nicolás Otamendi,82,,vermelho,ESPN
 2014-0298,Valencia,Diego Alves,83,,amarelo,ESPN
@@ -29644,7 +29644,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0312,Athletic Bilbao,Xabier Etxeita,27,,amarelo,ESPN
 2014-0312,Getafe,Alexis,32,,amarelo,ESPN
 2014-0312,Getafe,Emiliano Velázquez,44,,vermelho,ESPN
-2014-0312,Athletic Bilbao,Beñat ,52,,amarelo,ESPN
+2014-0312,Athletic Bilbao,Beñat,52,,amarelo,ESPN
 2014-0312,Getafe,Pedro León,88,,amarelo,ESPN
 2014-0312,Getafe,Roberto Lago,90,2,amarelo,ESPN
 2014-0313,Atlético de Madrid,Koke,9,,amarelo,ESPN
@@ -29994,7 +29994,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0001,Sevilla,Steven N'Zonzi,47,,amarelo,ESPN
 2015-0001,Málaga,Arthur Boka,64,,amarelo,ESPN
 2015-0001,Sevilla,Steven N'Zonzi,69,,vermelho,ESPN
-2015-0001,Sevilla,Mariano ,76,,amarelo,ESPN
+2015-0001,Sevilla,Mariano,76,,amarelo,ESPN
 2015-0001,Sevilla,Beto,80,,amarelo,ESPN
 2015-0002,Atlético de Madrid,Juanfran,57,,amarelo,ESPN
 2015-0002,Atlético de Madrid,Fernando Torres,84,,amarelo,ESPN
@@ -30248,7 +30248,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0043,Real Sociedad,Rubén Pardo,90,3,amarelo,ESPN
 2015-0044,Real Madrid,Cristiano Ronaldo,52,,amarelo,ESPN
 2015-0044,Real Madrid,Pepe,57,,amarelo,ESPN
-2015-0044,Athletic Bilbao,Beñat ,64,,amarelo,ESPN
+2015-0044,Athletic Bilbao,Beñat,64,,amarelo,ESPN
 2015-0044,Athletic Bilbao,Óscar de Marcos,66,,amarelo,ESPN
 2015-0044,Real Madrid,Toni Kroos,78,,amarelo,ESPN
 2015-0044,Athletic Bilbao,Ibai Gómez,81,,amarelo,ESPN
@@ -30343,7 +30343,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0058,Levante,Zouhair Feddal,46,,amarelo,ESPN
 2015-0058,Levante,Toño,73,,amarelo,ESPN
 2015-0059,Real Sociedad,Asier Illarramendi,8,,amarelo,ESPN
-2015-0059,Athletic Bilbao,Beñat ,37,,amarelo,ESPN
+2015-0059,Athletic Bilbao,Beñat,37,,amarelo,ESPN
 2015-0059,Real Sociedad,Rubén Pardo,52,,amarelo,ESPN
 2015-0059,Athletic Bilbao,Raúl García,68,,amarelo,ESPN
 2015-0059,Real Sociedad,Iñigo Martínez,70,,amarelo,ESPN
@@ -30443,7 +30443,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0075,Málaga,Raúl Albentosa,88,,amarelo,ESPN
 2015-0076,Deportivo La Coruña,Lucas Pérez,62,,amarelo,ESPN
 2015-0076,Athletic Bilbao,Aymeric Laporte,65,,amarelo,ESPN
-2015-0076,Athletic Bilbao,Beñat ,75,,amarelo,ESPN
+2015-0076,Athletic Bilbao,Beñat,75,,amarelo,ESPN
 2015-0076,Deportivo La Coruña,Sidnei,85,,amarelo,ESPN
 2015-0077,Las Palmas,Mubarak Wakaso,22,,amarelo,ESPN
 2015-0077,Getafe,Santiago Vergini,49,,amarelo,ESPN
@@ -30627,7 +30627,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0107,Athletic Bilbao,Carlos Gurpegi,56,,amarelo,ESPN
 2015-0107,Espanyol,Felipe Caicedo,56,,amarelo,ESPN
 2015-0107,Espanyol,Juan Rafael Fuentes,60,,amarelo,ESPN
-2015-0107,Athletic Bilbao,Beñat ,73,,amarelo,ESPN
+2015-0107,Athletic Bilbao,Beñat,73,,amarelo,ESPN
 2015-0107,Espanyol,Javi López,86,,amarelo,ESPN
 2015-0107,Espanyol,Mamadou Sylla,90,3,amarelo,ESPN
 2015-0108,Atlético de Madrid,Yannick Carrasco,32,,amarelo,ESPN
@@ -30783,7 +30783,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0130,Valencia,Aymen Abdennour,20,,amarelo,ESPN
 2015-0130,Valencia,João Cancelo,35,,vermelho,ESPN
 2015-0130,Valencia,Javi Fuego,57,,amarelo,ESPN
-2015-0130,Sevilla,Mariano ,71,,amarelo,ESPN
+2015-0130,Sevilla,Mariano,71,,amarelo,ESPN
 2015-0130,Valencia,Javi Fuego,78,,vermelho,ESPN
 2015-0130,Sevilla,Vitolo,84,,amarelo,ESPN
 2015-0131,Deportivo La Coruña,Cani,10,,amarelo,ESPN
@@ -30953,7 +30953,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0160,Athletic Bilbao,Mikel San José,24,,amarelo,ESPN
 2015-0160,Athletic Bilbao,Aymeric Laporte,52,,amarelo,ESPN
 2015-0160,Celta,Gustavo Cabral,65,,amarelo,ESPN
-2015-0160,Athletic Bilbao,Beñat ,69,,amarelo,ESPN
+2015-0160,Athletic Bilbao,Beñat,69,,amarelo,ESPN
 2015-0160,Athletic Bilbao,Gorka Iraizoz,80,,amarelo,ESPN
 2015-0160,Celta,Théo Bongonda,83,,amarelo,ESPN
 2015-0160,Celta,Nemanja Radoja,87,,amarelo,ESPN
@@ -31047,7 +31047,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0174,Deportivo La Coruña,Fernando Navarro,90,3,amarelo,ESPN
 2015-0175,Granada,Édgar Méndez,43,,amarelo,ESPN
 2015-0175,Sevilla,Adil Rami,56,,amarelo,ESPN
-2015-0175,Sevilla,Mariano ,59,,amarelo,ESPN
+2015-0175,Sevilla,Mariano,59,,amarelo,ESPN
 2015-0175,Sevilla,Adil Rami,86,,vermelho,ESPN
 2015-0175,Granada,Isaac Success,89,,amarelo,ESPN
 2015-0176,Real Sociedad,Carlos Martínez,19,,amarelo,ESPN
@@ -31244,7 +31244,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0211,Getafe,Emiliano Velázquez,76,,amarelo,ESPN
 2015-0211,Athletic Bilbao,Mikel San José,79,,amarelo,ESPN
 2015-0211,Athletic Bilbao,Mikel Balenziaga,79,,amarelo,ESPN
-2015-0211,Athletic Bilbao,Beñat ,90,,amarelo,ESPN
+2015-0211,Athletic Bilbao,Beñat,90,,amarelo,ESPN
 2015-0211,Getafe,Cala,90,2,vermelho,ESPN
 2015-0212,Betis,Molinero,36,,amarelo,ESPN
 2015-0212,Real Sociedad,Rubén Pardo,58,,amarelo,ESPN
@@ -31422,7 +31422,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0246,Athletic Bilbao,Aritz Aduriz,65,,amarelo,ESPN
 2015-0246,Athletic Bilbao,Iker Muniain,65,,amarelo,ESPN
 2015-0246,Real Sociedad,Aritz Elustondo,87,,amarelo,ESPN
-2015-0246,Athletic Bilbao,Beñat ,90,,amarelo,ESPN
+2015-0246,Athletic Bilbao,Beñat,90,,amarelo,ESPN
 2015-0246,Athletic Bilbao,Óscar de Marcos,90,3,amarelo,ESPN
 2015-0246,Real Sociedad,Gerónimo Rulli,90,4,amarelo,ESPN
 2015-0247,Villarreal,Samu Castillejo,62,,amarelo,ESPN
@@ -31545,7 +31545,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0266,Málaga,Charles,77,,amarelo,ESPN
 2015-0266,Valencia,Pablo Piatti,90,2,amarelo,ESPN
 2015-0267,Eibar,Dani García,10,,amarelo,ESPN
-2015-0267,Sevilla,Mariano ,15,,amarelo,ESPN
+2015-0267,Sevilla,Mariano,15,,amarelo,ESPN
 2015-0267,Eibar,Lillo,48,,amarelo,ESPN
 2015-0267,Eibar,Aleksandar Pantic,78,,amarelo,ESPN
 2015-0267,Eibar,Lillo,88,,vermelho,ESPN
@@ -31734,7 +31734,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0297,Athletic Bilbao,Iñigo Lekue,84,,amarelo,ESPN
 2015-0297,Espanyol,Hernán Pérez,86,,amarelo,ESPN
 2015-0297,Espanyol,Pau López,90,3,amarelo,ESPN
-2015-0297,Athletic Bilbao,Beñat ,90,6,amarelo,ESPN
+2015-0297,Athletic Bilbao,Beñat,90,6,amarelo,ESPN
 2015-0298,Real Madrid,Raphaël Varane,26,,amarelo,ESPN
 2015-0298,Real Madrid,Casemiro,54,,amarelo,ESPN
 2015-0298,Sevilla,José Antonio Reyes,57,,amarelo,ESPN
@@ -31810,7 +31810,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0309,Real Sociedad,Mikel Oyarzabal,26,,amarelo,ESPN
 2015-0309,Sevilla,Adil Rami,28,,amarelo,ESPN
 2015-0309,Real Sociedad,Bergara,50,,amarelo,ESPN
-2015-0309,Sevilla,Mariano ,52,,amarelo,ESPN
+2015-0309,Sevilla,Mariano,52,,amarelo,ESPN
 2015-0309,Sevilla,José Antonio Reyes,63,,amarelo,ESPN
 2015-0309,Real Sociedad,Bergara,68,,vermelho,ESPN
 2015-0309,Real Sociedad,Gerónimo Rulli,75,,amarelo,ESPN
@@ -32012,7 +32012,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0348,Sevilla,José Antonio Reyes,66,,amarelo,ESPN
 2015-0348,Betis,Heiko Westermann,79,,amarelo,ESPN
 2015-0348,Sevilla,Sergio Escudero,82,,amarelo,ESPN
-2015-0348,Sevilla,Mariano ,89,,amarelo,ESPN
+2015-0348,Sevilla,Mariano,89,,amarelo,ESPN
 2015-0349,Villarreal,Tomás Pina,32,,amarelo,ESPN
 2015-0349,Real Sociedad,Carlos Vela,51,,amarelo,ESPN
 2015-0349,Villarreal,Mario,69,,amarelo,ESPN
@@ -32258,7 +32258,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0017,Athletic Bilbao,Ander Iturraspe,56,,amarelo,ESPN
 2016-0017,Barcelona,Sergi Roberto,59,,amarelo,ESPN
 2016-0017,Athletic Bilbao,Javier Eraso,62,,amarelo,ESPN
-2016-0017,Athletic Bilbao,Beñat ,83,,amarelo,ESPN
+2016-0017,Athletic Bilbao,Beñat,83,,amarelo,ESPN
 2016-0017,Athletic Bilbao,Mikel Balenziaga,89,,amarelo,ESPN
 2016-0018,Alavés,Deyverson,27,,amarelo,ESPN
 2016-0018,Sporting de Gijón,Moi Gómez,66,,amarelo,ESPN
@@ -32303,7 +32303,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0027,Athletic Bilbao,Raúl García,19,,amarelo,ESPN
 2016-0027,Athletic Bilbao,Mikel San José,67,,amarelo,ESPN
 2016-0027,Deportivo La Coruña,Celso Borges,70,,amarelo,ESPN
-2016-0027,Athletic Bilbao,Beñat ,71,,amarelo,ESPN
+2016-0027,Athletic Bilbao,Beñat,71,,amarelo,ESPN
 2016-0027,Deportivo La Coruña,Raúl Albentosa,90,,amarelo,ESPN
 2016-0028,Eibar,Asier Riesgo,32,,vermelho,ESPN
 2016-0028,Granada,Andreas Pereira,82,,amarelo,ESPN
@@ -32347,7 +32347,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0035,Las Palmas,Mauricio Lemos,71,,amarelo,ESPN
 2016-0036,Athletic Bilbao,Raúl García,19,,amarelo,ESPN
 2016-0036,Valencia,José Gayà,23,,amarelo,ESPN
-2016-0036,Athletic Bilbao,Beñat ,27,,amarelo,ESPN
+2016-0036,Athletic Bilbao,Beñat,27,,amarelo,ESPN
 2016-0036,Valencia,Dani Parejo,66,,amarelo,ESPN
 2016-0036,Athletic Bilbao,Markel Susaeta,74,,amarelo,ESPN
 2016-0036,Valencia,João Cancelo,77,,amarelo,ESPN
@@ -32440,7 +32440,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0052,Sevilla,Gabriel Mercado,56,,amarelo,ESPN
 2016-0052,Sevilla,Salvatore Sirigu,88,,vermelho,ESPN
 2016-0052,Athletic Bilbao,Iñaki Williams,90,3,amarelo,ESPN
-2016-0052,Sevilla,Mariano ,90,3,amarelo,ESPN
+2016-0052,Sevilla,Mariano,90,3,amarelo,ESPN
 2016-0053,Real Sociedad,Aritz Elustondo,24,,vermelho,ESPN
 2016-0053,Real Sociedad,Iñigo Martínez,26,,amarelo,ESPN
 2016-0053,Real Sociedad,Carlos Vela,29,,amarelo,ESPN
@@ -32506,7 +32506,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0065,Alavés,Raúl García,78,,amarelo,ESPN
 2016-0065,Alavés,Manu García,82,,amarelo,ESPN
 2016-0065,Alavés,Édgar Méndez,89,,amarelo,ESPN
-2016-0065,Sevilla,Mariano ,90,6,amarelo,ESPN
+2016-0065,Sevilla,Mariano,90,6,amarelo,ESPN
 2016-0066,Barcelona,Sergio Busquets,45,,amarelo,ESPN
 2016-0066,Celta,Hugo Mallo,63,,amarelo,ESPN
 2016-0066,Barcelona,Gerard Piqué,74,,amarelo,ESPN
@@ -32656,7 +32656,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0089,Sevilla,Samir Nasri,45,1,amarelo,ESPN
 2016-0089,Atlético de Madrid,Koke,62,,amarelo,ESPN
 2016-0089,Atlético de Madrid,Koke,77,,vermelho,ESPN
-2016-0089,Sevilla,Mariano ,81,,amarelo,ESPN
+2016-0089,Sevilla,Mariano,81,,amarelo,ESPN
 2016-0090,Villarreal,Cédric Bakambu,48,,amarelo,ESPN
 2016-0090,Villarreal,Roberto Soriano,56,,amarelo,ESPN
 2016-0090,Las Palmas,Roque Mesa,62,,amarelo,ESPN
@@ -32784,7 +32784,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0109,Barcelona,Neymar,10,,amarelo,ESPN
 2016-0109,Sevilla,Adil Rami,26,,amarelo,ESPN
 2016-0109,Barcelona,Sergi Roberto,44,,amarelo,ESPN
-2016-0109,Sevilla,Mariano ,50,,amarelo,ESPN
+2016-0109,Sevilla,Mariano,50,,amarelo,ESPN
 2016-0109,Barcelona,Lucas Digne,66,,amarelo,ESPN
 2016-0109,Sevilla,Steven N'Zonzi,82,,amarelo,ESPN
 2016-0109,Barcelona,Lionel Messi,83,,amarelo,ESPN
@@ -32874,7 +32874,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0129,Alavés,Zouhair Feddal,56,,amarelo,ESPN
 2016-0129,Alavés,Aleksandar Pantic,66,,amarelo,ESPN
 2016-0130,Athletic Bilbao,Aymeric Laporte,31,,amarelo,ESPN
-2016-0130,Athletic Bilbao,Beñat ,38,,amarelo,ESPN
+2016-0130,Athletic Bilbao,Beñat,38,,amarelo,ESPN
 2016-0130,Las Palmas,Roque Mesa,55,,amarelo,ESPN
 2016-0130,Las Palmas,Marko Livaja,58,,amarelo,ESPN
 2016-0130,Athletic Bilbao,Yeray,65,,amarelo,ESPN
@@ -32976,7 +32976,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0145,Las Palmas,David García,75,,amarelo,ESPN
 2016-0145,Las Palmas,Marko Livaja,82,,amarelo,ESPN
 2016-0146,Celta,Iago Aspas,41,,amarelo,ESPN
-2016-0146,Sevilla,Mariano ,48,,amarelo,ESPN
+2016-0146,Sevilla,Mariano,48,,amarelo,ESPN
 2016-0146,Sevilla,Franco Vázquez,52,,amarelo,ESPN
 2016-0146,Sevilla,Vitolo,55,,amarelo,ESPN
 2016-0146,Celta,Pablo Hernández,79,,amarelo,ESPN
@@ -33100,7 +33100,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0171,Athletic Bilbao,Aritz Aduriz,65,,amarelo,ESPN
 2016-0171,Leganés,Rubén Pérez,67,,amarelo,ESPN
 2016-0171,Athletic Bilbao,Raúl García,69,,amarelo,ESPN
-2016-0171,Athletic Bilbao,Beñat ,80,,amarelo,ESPN
+2016-0171,Athletic Bilbao,Beñat,80,,amarelo,ESPN
 2016-0171,Leganés,Pablo Insua,89,,amarelo,ESPN
 2016-0172,Villarreal,Manu Trigueros,79,,amarelo,ESPN
 2016-0173,Las Palmas,Roque Mesa,2,,amarelo,ESPN
@@ -33353,7 +33353,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0221,Eibar,Anaitz Arbilla,62,,amarelo,ESPN
 2016-0221,Eibar,Fran Rico,65,,amarelo,ESPN
 2016-0221,Sevilla,Sergio Escudero,66,,amarelo,ESPN
-2016-0221,Sevilla,Mariano ,69,,amarelo,ESPN
+2016-0221,Sevilla,Mariano,69,,amarelo,ESPN
 2016-0221,Eibar,Ander Capa,84,,amarelo,ESPN
 2016-0222,Sporting de Gijón,Mikel Vesga,57,,amarelo,ESPN
 2016-0222,Atlético de Madrid,Thomas Partey,72,,amarelo,ESPN
@@ -33519,7 +33519,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0247,Atlético de Madrid,Diego Godín,74,,amarelo,ESPN
 2016-0247,Deportivo La Coruña,Álex Bergantiños,88,,amarelo,ESPN
 2016-0248,Sevilla,Stevan Jovetic,37,,amarelo,ESPN
-2016-0248,Sevilla,Mariano ,69,,amarelo,ESPN
+2016-0248,Sevilla,Mariano,69,,amarelo,ESPN
 2016-0248,Athletic Bilbao,Markel Susaeta,70,,amarelo,ESPN
 2016-0248,Sevilla,Gabriel Mercado,75,,amarelo,ESPN
 2016-0248,Sevilla,Samir Nasri,84,,amarelo,ESPN
@@ -33547,7 +33547,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0253,Espanyol,Diego López,28,,amarelo,ESPN
 2016-0253,Villarreal,Álvaro González,54,,amarelo,ESPN
 2016-0253,Espanyol,Óscar Duarte,66,,amarelo,ESPN
-2016-0254,Athletic Bilbao,Beñat ,48,,amarelo,ESPN
+2016-0254,Athletic Bilbao,Beñat,48,,amarelo,ESPN
 2016-0254,Málaga,Pablo Fornals,67,,amarelo,ESPN
 2016-0254,Málaga,Keko,72,,amarelo,ESPN
 2016-0254,Málaga,Juankar,74,,amarelo,ESPN
@@ -33580,7 +33580,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0258,Sevilla,Matías Kranevitter,31,,amarelo,ESPN
 2016-0258,Sevilla,Vicente Iborra,68,,amarelo,ESPN
 2016-0258,Sevilla,Vitolo,73,,amarelo,ESPN
-2016-0258,Sevilla,Mariano ,83,,amarelo,ESPN
+2016-0258,Sevilla,Mariano,83,,amarelo,ESPN
 2016-0258,Alavés,Theo Hernández,87,,amarelo,ESPN
 2016-0259,Deportivo La Coruña,Carles Gil,21,,amarelo,ESPN
 2016-0259,Deportivo La Coruña,Florin Andone,33,,amarelo,ESPN
@@ -33644,7 +33644,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0268,Athletic Bilbao,Aymeric Laporte,50,,amarelo,ESPN
 2016-0268,Real Sociedad,Iñigo Martínez,50,,amarelo,ESPN
 2016-0268,Athletic Bilbao,Mikel San José,68,,amarelo,ESPN
-2016-0268,Athletic Bilbao,Beñat ,73,,amarelo,ESPN
+2016-0268,Athletic Bilbao,Beñat,73,,amarelo,ESPN
 2016-0268,Real Sociedad,Yuri Berchiche,77,,amarelo,ESPN
 2016-0268,Athletic Bilbao,Kepa Arrizabalaga,79,,amarelo,ESPN
 2016-0268,Athletic Bilbao,Mikel Balenziaga,90,,amarelo,ESPN
@@ -33760,7 +33760,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0287,Sporting de Gijón,Fernando Amorebieta,61,,amarelo,ESPN
 2016-0287,Sevilla,Samir Nasri,75,,amarelo,ESPN
 2016-0287,Sporting de Gijón,Xavi Torres,78,,amarelo,ESPN
-2016-0287,Sevilla,Mariano ,83,,amarelo,ESPN
+2016-0287,Sevilla,Mariano,83,,amarelo,ESPN
 2016-0288,Valencia,Martín Montoya,7,,amarelo,ESPN
 2016-0288,Deportivo La Coruña,Joselu,16,,amarelo,ESPN
 2016-0288,Valencia,Aymen Abdennour,50,,amarelo,ESPN
@@ -33820,7 +33820,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0298,Las Palmas,Jesé,90,4,amarelo,ESPN
 2016-0299,Valencia,Fabián Orellana,22,,amarelo,ESPN
 2016-0299,Celta,Théo Bongonda,30,,amarelo,ESPN
-2016-0300,Athletic Bilbao,Beñat ,22,,amarelo,ESPN
+2016-0300,Athletic Bilbao,Beñat,22,,amarelo,ESPN
 2016-0300,Athletic Bilbao,Aymeric Laporte,25,,amarelo,ESPN
 2016-0300,Villarreal,Cédric Bakambu,53,,amarelo,ESPN
 2016-0300,Villarreal,Roberto Soriano,53,,amarelo,ESPN
@@ -34147,7 +34147,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0361,Valencia,Fabián Orellana,59,,amarelo,ESPN
 2016-0361,Valencia,Álvaro Medrán,81,,amarelo,ESPN
 2016-0361,Valencia,Martín Montoya,85,,amarelo,ESPN
-2016-0362,Athletic Bilbao,Beñat ,29,,amarelo,ESPN
+2016-0362,Athletic Bilbao,Beñat,29,,amarelo,ESPN
 2016-0362,Leganés,Alexander Szymanowski,35,,amarelo,ESPN
 2016-0362,Leganés,Alberto Bueno,39,,amarelo,ESPN
 2016-0362,Leganés,Rubén Pérez,44,,amarelo,ESPN
@@ -34349,7 +34349,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0024,Sevilla,Sergio Escudero,3,,amarelo,ESPN
 2017-0024,Eibar,José Ángel,30,,amarelo,ESPN
 2017-0025,Valencia,Martín Montoya,35,,amarelo,ESPN
-2017-0026,Athletic Bilbao,Beñat ,21,,amarelo,ESPN
+2017-0026,Athletic Bilbao,Beñat,21,,amarelo,ESPN
 2017-0026,Girona,Pedro Alcalá,24,,amarelo,ESPN
 2017-0026,Girona,Álex Granell,27,,amarelo,ESPN
 2017-0026,Girona,Bernardo Espinosa,40,,amarelo,ESPN
@@ -35458,7 +35458,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0234,Las Palmas,Jonathan Viera,90,4,amarelo,ESPN
 2017-0235,Atlético de Madrid,Ángel Correa,17,,amarelo,ESPN
 2017-0235,Atlético de Madrid,Diego Costa,36,,amarelo,ESPN
-2017-0235,Athletic Bilbao,Beñat ,40,,amarelo,ESPN
+2017-0235,Athletic Bilbao,Beñat,40,,amarelo,ESPN
 2017-0235,Atlético de Madrid,Filipe Luís,62,,amarelo,ESPN
 2017-0235,Athletic Bilbao,Unai Núñez,71,,amarelo,ESPN
 2017-0236,Villarreal,Víctor Ruiz,7,,amarelo,ESPN
@@ -36091,7 +36091,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0360,Sevilla,Guido Pizarro,69,,amarelo,ESPN
 2017-0360,Real Madrid,Sergio Ramos,83,,amarelo,ESPN
 2017-0360,Sevilla,Sergio Escudero,90,5,amarelo,ESPN
-2017-0361,Athletic Bilbao,Beñat ,27,,amarelo,ESPN
+2017-0361,Athletic Bilbao,Beñat,27,,amarelo,ESPN
 2017-0361,Alavés,Guillermo Maripán,32,,amarelo,ESPN
 2017-0361,Athletic Bilbao,Enric Saborit,34,,amarelo,ESPN
 2017-0361,Alavés,Munir El Haddadi,35,,amarelo,ESPN
@@ -36311,7 +36311,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0031,Athletic Bilbao,Dani García,60,,amarelo,ESPN
 2018-0031,Athletic Bilbao,Ander Capa,68,,amarelo,ESPN
 2018-0031,Athletic Bilbao,Yuri Berchiche,72,,amarelo,ESPN
-2018-0031,Athletic Bilbao,Beñat ,78,,amarelo,ESPN
+2018-0031,Athletic Bilbao,Beñat,78,,amarelo,ESPN
 2018-0031,Real Madrid,Dani Carvajal,85,,amarelo,ESPN
 2018-0031,Real Madrid,Lucas Vázquez,87,,amarelo,ESPN
 2018-0031,Athletic Bilbao,Unai Simón,90,2,amarelo,ESPN
@@ -36399,7 +36399,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0048,Athletic Bilbao,Markel Susaeta,38,,amarelo,ESPN
 2018-0048,Athletic Bilbao,Yeray,40,,amarelo,ESPN
 2018-0048,Athletic Bilbao,Markel Susaeta,45,,vermelho,ESPN
-2018-0048,Athletic Bilbao,Beñat ,45,1,amarelo,ESPN
+2018-0048,Athletic Bilbao,Beñat,45,1,amarelo,ESPN
 2018-0048,Athletic Bilbao,Yuri Berchiche,50,,amarelo,ESPN
 2018-0048,Betis,Sergio Canales,53,,amarelo,ESPN
 2018-0048,Betis,Sidnei,70,,amarelo,ESPN
@@ -36729,7 +36729,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0111,Levante,José Campaña,76,,amarelo,ESPN
 2018-0111,Levante,Oier Olazábal,88,,amarelo,ESPN
 2018-0112,Atlético de Madrid,Diego Costa,38,,amarelo,ESPN
-2018-0112,Athletic Bilbao,Beñat ,49,,amarelo,ESPN
+2018-0112,Athletic Bilbao,Beñat,49,,amarelo,ESPN
 2018-0112,Atlético de Madrid,Vitolo,66,,amarelo,ESPN
 2018-0112,Atlético de Madrid,Nikola Kalinic,66,,amarelo,ESPN
 2018-0112,Atlético de Madrid,Antonio Adán,66,,amarelo,ESPN
@@ -36944,7 +36944,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0149,Real Madrid,Dani Ceballos,39,,amarelo,ESPN
 2018-0149,Huesca,Xabier Etxeita,42,,amarelo,ESPN
 2018-0149,Huesca,Pablo Insua,80,,amarelo,ESPN
-2018-0150,Athletic Bilbao,Beñat ,55,,amarelo,ESPN
+2018-0150,Athletic Bilbao,Beñat,55,,amarelo,ESPN
 2018-0150,Athletic Bilbao,Unai Núñez,78,,amarelo,ESPN
 2018-0150,Athletic Bilbao,Ander Capa,81,,amarelo,ESPN
 2018-0150,Girona,Juanpe,83,,amarelo,ESPN
@@ -37217,7 +37217,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0198,Betis,Lorenzo Morón,66,,amarelo,ESPN
 2018-0198,Girona,Jonás Ramalho,83,,amarelo,ESPN
 2018-0199,Villarreal,Ramiro Funes Mori,37,,amarelo,ESPN
-2018-0199,Athletic Bilbao,Beñat ,40,,amarelo,ESPN
+2018-0199,Athletic Bilbao,Beñat,40,,amarelo,ESPN
 2018-0199,Villarreal,Vicente Iborra,54,,amarelo,ESPN
 2018-0199,Villarreal,Mario,57,,amarelo,ESPN
 2018-0199,Villarreal,Álvaro González,62,,amarelo,ESPN
@@ -37460,7 +37460,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0241,Espanyol,Alfa Semedo,80,,amarelo,ESPN
 2018-0242,Athletic Bilbao,Yeray,13,,amarelo,ESPN
 2018-0242,Eibar,Pape Diop,45,1,amarelo,ESPN
-2018-0242,Athletic Bilbao,Beñat ,55,,amarelo,ESPN
+2018-0242,Athletic Bilbao,Beñat,55,,amarelo,ESPN
 2018-0242,Eibar,Paulo Oliveira,58,,amarelo,ESPN
 2018-0242,Eibar,Charles,77,,amarelo,ESPN
 2018-0242,Athletic Bilbao,Iñigo Martínez,83,,amarelo,ESPN
@@ -37665,7 +37665,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0281,Girona,Juanpe,72,,amarelo,ESPN
 2018-0281,Athletic Bilbao,Iñigo Martínez,80,,amarelo,ESPN
 2018-0281,Girona,Portu,80,,amarelo,ESPN
-2018-0281,Athletic Bilbao,Beñat ,84,,amarelo,ESPN
+2018-0281,Athletic Bilbao,Beñat,84,,amarelo,ESPN
 2018-0282,Alavés,Tomás Pina,50,,amarelo,ESPN
 2018-0282,Atlético de Madrid,Thomas Lemar,55,,amarelo,ESPN
 2018-0282,Alavés,Manu García,56,,amarelo,ESPN
@@ -38075,7 +38075,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0360,Huesca,Cristian Rivera,85,,amarelo,ESPN
 2018-0361,Celta,Ryad Boudebouz,24,,amarelo,ESPN
 2018-0361,Celta,Néstor Araujo,36,,amarelo,ESPN
-2018-0361,Athletic Bilbao,Beñat ,45,,amarelo,ESPN
+2018-0361,Athletic Bilbao,Beñat,45,,amarelo,ESPN
 2018-0361,Athletic Bilbao,Iker Muniain,61,,amarelo,ESPN
 2018-0361,Celta,Wesley Hoedt,64,,amarelo,ESPN
 2018-0361,Athletic Bilbao,Ander Capa,87,,amarelo,ESPN
@@ -40927,7 +40927,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0154,Real Sociedad,Igor Zubeldia,67,,amarelo,ESPN
 2020-0154,Athletic Bilbao,Iñigo Martínez,81,,amarelo,ESPN
 2020-0154,Athletic Bilbao,Ander Capa,84,,amarelo,ESPN
-2020-0155,Osasuna,Rubén ,8,,vermelho,ESPN
+2020-0155,Osasuna,Rubén,8,,vermelho,ESPN
 2020-0155,Alavés,Tomás Pina,37,,amarelo,ESPN
 2020-0155,Alavés,Deyverson,40,,amarelo,ESPN
 2020-0155,Osasuna,Jonathan Calleri,41,,amarelo,ESPN
@@ -48147,7 +48147,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0039,Sevilla,Isaac Romero,90,4,amarelo,ESPN
 2024-0040,Leganés,Juan Cruz,11,,amarelo,ESPN
 2024-0040,Leganés,Valentin Rosier,37,,amarelo,ESPN
-2024-0040,Betis,Adrián ,41,,amarelo,ESPN
+2024-0040,Betis,Adrián,41,,amarelo,ESPN
 2024-0041,Alavés,Abdel Abqar,29,,amarelo,ESPN
 2024-0041,Espanyol,Marash Kumbulla,48,,amarelo,ESPN
 2024-0041,Espanyol,Omar El Hilali,54,,amarelo,ESPN
@@ -48533,7 +48533,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0108,Atlético de Madrid,Koke,67,,amarelo,ESPN
 2024-0108,Betis,Romain Perraud,75,,amarelo,ESPN
 2024-0108,Betis,Aitor Ruibal,83,,amarelo,ESPN
-2024-0108,Betis,Adrián ,88,,amarelo,ESPN
+2024-0108,Betis,Adrián,88,,amarelo,ESPN
 2024-0108,Betis,,88,,amarelo,ESPN
 2024-0109,Osasuna,Aimar Oroz,16,,amarelo,ESPN
 2024-0109,Osasuna,Sergio Herrera,45,3,amarelo,ESPN
@@ -49444,7 +49444,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0286,Villarreal,Sergi Cardona,78,,amarelo,ESPN
 2024-0286,Villarreal,Santi Comesaña,80,,amarelo,ESPN
 2024-0286,Villarreal,Luiz Júnior,82,,amarelo,ESPN
-2024-0287,Betis,Adrián ,36,,amarelo,ESPN
+2024-0287,Betis,Adrián,36,,amarelo,ESPN
 2024-0287,Sevilla,Pepe Carmona,36,,amarelo,ESPN
 2024-0287,Betis,Isco,56,,amarelo,ESPN
 2024-0287,Sevilla,Loïc Badé,85,,amarelo,ESPN
@@ -51163,7 +51163,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2025-0277,Mallorca,Zito Luvumbo,90,4,amarelo,ESPN
 2025-0278,Betis,Cucho Hernández,61,,amarelo,ESPN
 2025-0278,Celta,Marcos Alonso,62,,amarelo,ESPN
-2025-0278,Betis,Adrián ,62,,amarelo,ESPN
+2025-0278,Betis,Adrián,62,,amarelo,ESPN
 2025-0278,Celta,Óscar Mingueza,82,,amarelo,ESPN
 2025-0278,Betis,Antony,90,2,amarelo,ESPN
 2025-0278,Celta,Ilaix Moriba,90,2,amarelo,ESPN

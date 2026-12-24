@@ -15,7 +15,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Fontes:**
 
-- ogol (zerozero: "liga-kosovo"): base dos jogos desde 2016/17, com data, hora e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-kvx-1/`;
+- ogol (zerozero: "liga-kosovo"): base dos jogos desde 2016/17, com data, hora (convertida do horário de Brasília para a hora local) e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-kvx-1/`;
 - Wikipédia (en): os artigos de temporada desde 2007/08 ("2007–08 Football Superleague of Kosovo"...): a matriz de resultados (base dos jogos de 2007/08 a 2015/16; depois, conferência jogo a jogo), as tabelas (ordem oficial, punições, notas) e os artilheiros (a ficha do artigo e a tabela "Top goalscorers"); não há artigo antes de 2007/08;
 - RSSSF: a página de cada temporada (tablesk/kosovo97.html, kosovo00.html a kosovo09.html, kosovo2010.html a kosovo2026.html; não há página de 1991/92 a 1995/96), lida por `coleta/kvx-1/rsssf_kvx.py`: as tabelas e os jogos rodada a rodada (de 2001/02 a 2006/07, a base dos jogos, com os autores dos gols de 2003/04 a 2006/07; de 2007/08 a 2015/16, a rodada, a data e o 3º placar dos jogos da matriz; desde 2016/17, os W.O., o jogo que o ogol não tem, o voto na conferência e as datas); a lista de campeões (kosovochamp.html).
 
@@ -140,7 +140,7 @@ Registradas em `coleta/kvx-1/importar.py`; cada uma também aparece no relatóri
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
 - 1991/92 a 1995/96: só o campeão (a RSSSF não tem página, o ogol tem as edições vazias e a Wikipédia não tem artigo). 1996/97, 1999/00 e 2000/01: só a tabela final da RSSSF, sem outra fonte para conferir (e a 14ª rodada de 1999/00); os números de 1996/97 não fecham, como a própria RSSSF anota.
-- Sem data nas rodadas de mais de um dia de 2001/02 a 2015/16 (a RSSSF dá a data da rodada; a Wikipédia não tem datas); hora só desde 2016/17 (ogol). Autores dos gols só nas rodadas da RSSSF de 2003/04 a 2006/07, em parte; sem cartões (a ESPN e o football-data não têm a liga).
+- Sem data nas rodadas de mais de um dia de 2001/02 a 2015/16 (a RSSSF dá a data da rodada; a Wikipédia não tem datas); hora só desde 2016/17 (a do ogol, convertida do horário de Brasília para a hora local). Autores dos gols só nas rodadas da RSSSF de 2003/04 a 2006/07, em parte; sem cartões (a ESPN e o football-data não têm a liga).
 - 2010/11: a RSSSF (tabela e rodadas) e a Wikipédia (tabela e matriz) discordam em 3 jogos (Ballkani x Ferizaj, Liria x Drenica, Ballkani x Trepça), sem 3ª fonte; fica a Wikipédia.
 - Fora do escopo (decisão do Guilherme, 23/12/2026): 1997/98 (abandonada; a tabela "Most titles" do artigo da liga dá o título à Besa, e isso fica só como nota), 1998/99 (não disputada), a liga provincial iugoslava (1945 a 1990/91), as barragens com a Liga e Parë e 2026/27.
 

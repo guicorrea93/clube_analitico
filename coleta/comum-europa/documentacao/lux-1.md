@@ -46,7 +46,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 1320 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 1308 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 1308 | 22% | 0% | 53% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 1736 | 96% | 26% | 98% | 0% | 0% | 0% | 0% | 48% | 0.0 |
+| 2000s | 1736 | 96% | 15% | 98% | 0% | 0% | 0% | 0% | 48% | 0.0 |
 | 2010s | 1638 | 100% | 90% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 1440 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -210,6 +210,7 @@ Registradas em `coleta/lux-1/importar.py`; cada uma também aparece no relatóri
 - A 1909/10 tem os 21 jogos conhecidos entre os 6 que terminaram, das rodadas da RSSSF (lux1910.html, com as datas; decisão do Guilherme, 24/12/2026). Dois deles não têm placar ("bt", vit_m), e um é W.O. Eles não fecham com a tabela final da RSSSF (26 jogos, sem os gols), e a classificação fica com ela. Os grupos de rebaixamento de 1992/93 e 1993/94 só têm as tabelas. Na 1944/45, as séries regionais não têm os jogos. De 1987/88 a 1993/94, 20 clubes do grupo do título têm meio ponto nos pontos oficiais. Nesses casos, pontos e ajuste_pontos ficam vazios, com o valor na observação, como no chn-1.
 - Em 1921/22, as duas matrizes são iguais e ficam a 2 gols das duas tabelas no Red Boys e no Tricolore Muhlenweg. Em 1924/25, o Spora é campeão pela federação, como na RSSSF e na Wikipédia, mas a classificação usa os números dos jogos: o Stade fica em 2º, também com 21 pontos, sem o ponto a menos que o livro da federação lhe dá.
 - Ficam fora do escopo, por decisão do Guilherme em 23/12/2026: 1912/13 e 1940/41 a 1943/44 (não disputados; a Gauliga Moselland, liga alemã da ocupação, também fica fora), 2019/20 (abandonada, sem campeão), as barragens com a 2ª divisão e 2026/27. Fica fora também o desempate pelo 2º lugar do grupo A de 1990/91, entre o Red Boys e o Jeunesse Wasserbillig, que é da 2ª divisão.
+- A hora (desde 2006/07, pelo ogol) é a local de Luxemburgo, passada do horário de Brasília (PE-T1); 2006/07 fica sem hora, porque o ogol só tem a meia-noite que marca os jogos sem hora.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

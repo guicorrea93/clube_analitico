@@ -15,7 +15,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Fontes:**
 
-- ogol (zerozero, "premyer-liqasi"): base dos jogos desde 2003/04, com data, hora e rodada; calendários em `data/cache/ogol-aze-1/` (as edições de antes vêm vazias);
+- ogol (zerozero, "premyer-liqasi"): base dos jogos desde 2003/04, com data, hora (no horário de Brasília; no pacote, a hora local do Azerbaijão) e rodada; calendários em `data/cache/ogol-aze-1/` (as edições de antes vêm vazias);
 - Wikipédia (en): matriz de resultados (base dos jogos de 1992 a 2000/01, sem datas; depois, conferência jogo a jogo), tabelas (ordem oficial, punições, notas), as fichas das semifinais e da final de 1993 e a lista de campeões do artigo da liga (com os artilheiros);
 - RSSSF: a página de cada temporada (tablesa/azerYY.html; a tabela, conferida com a da Wikipédia) e a lista de campeões (azerchamp.html).
 
@@ -39,7 +39,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 1986 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1493 | 88% | 18% | 87% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 1496 | 98% | 82% | 96% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 962 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 962 | 100% | 99% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 
 ## 5. Formato do campeonato ao longo do tempo
 

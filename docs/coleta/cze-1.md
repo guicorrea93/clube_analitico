@@ -4,10 +4,10 @@ Gerado por `python coleta/cze-1/importar.py`. Pacote em `data/coleta/cze-1/pacot
 
 **Edições:** 33, de 1993/94 a 2025/26 (a liga da República Tcheca). A liga tchecoslovaca e a do Protetorado ficam na competição da Tchecoslováquia.
 
-**Total:** 8234 jogos, 21097 gols, 7247 gols com autor (RSSSF, 1998/99 a 2011/12), 35 clubes. Sem cartões (nenhuma fonte em lote cobre a Tchéquia).
+**Total:** 8234 jogos (5542 com a hora local, de Praga), 21097 gols, 7247 gols com autor (RSSSF, 1998/99 a 2011/12), 35 clubes. Sem cartões (nenhuma fonte em lote cobre a Tchéquia).
 
 **Fontes:**
-- ogol (zerozero): base dos jogos, com data e rodada; o clube pelo código do ogol; calendários em `data/cache/ogol-cze-1/` para os escudos;
+- ogol (zerozero): base dos jogos, com data, hora e rodada; o clube pelo código do ogol; calendários em `data/cache/ogol-cze-1/` para os escudos. A hora do ogol vem no horário de Brasília e entra convertida para a de Praga (PE-T1); fica sem hora o 00:00 do ogol e a hora que, convertida, cai em outro dia (12 jogos, nas ocorrências da temporada);
 - Wikipédia (en): tabelas da fase regular e dos grupos (ordem oficial, punições), matriz de resultados (conferência e placar dos jogos decididos fora de campo);
 - RSSSF: tabela final e jogos de cada temporada (conferência; autores dos gols de 1998/99 a 2011/12), lista de campeões e de artilheiros.
 
@@ -115,6 +115,7 @@ Gerado por `python coleta/cze-1/importar.py`. Pacote em `data/coleta/cze-1/pacot
 
 - tabela da RSSSF da fase regular não encontrada na página da temporada
 - 9 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
+- 11 jogos ficam sem hora: a do ogol (horário de Brasília), convertida para a de Praga, cai no dia seguinte (hora desconhecida no ogol) — Slavia Praga x Příbram (2004-11-13, 22:00 de Brasília); Slovácko x Baník Ostrava (2004-11-13, 22:00 de Brasília); Zbrojovka Brno x Sparta Praga (2004-11-13, 22:00 de Brasília); Dynamo České Budějovice x Slovan Liberec (2004-11-27, 22:00 de Brasília); Opava x Zlín (2004-11-27, 22:00 de Brasília); Slovácko x Mladá Boleslav (2004-11-27, 22:00 de Brasília); Teplice x Sparta Praga (2004-11-27, 22:00 de Brasília); Sparta Praga x Drnovice (2004-12-03, 22:00 de Brasília); e mais 3
 
 ### 2005/06
 
@@ -165,6 +166,7 @@ Gerado por `python coleta/cze-1/importar.py`. Pacote em `data/coleta/cze-1/pacot
 
 - placar diferente na matriz da Wikipédia — Slavia Praga x Teplice: ogol 2-1; Wikipédia 2-0 (RSSSF = ogol)
 - placar diferente na matriz da Wikipédia — Slavia Praga x Viktoria Plzeň: ogol 1-0; Wikipédia 2-1 (RSSSF = ogol)
+- 1 jogo fica sem hora: a do ogol (horário de Brasília), convertida para a de Praga, cai no dia seguinte (hora desconhecida no ogol) — FK Dukla Praga x Příbram (2017-05-05, 20:00 de Brasília)
 
 ### 2017/18
 

@@ -17,7 +17,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 - RSSSF: a página de cada temporada (tabless/su36.html a su91.html; cp1252 até 1977 e UTF-16 desde 1978), só a seção da 1ª divisão ("First Level"), jogo a jogo, com a rodada, o dia e o mês (o ano vem da temporada), os autores dos gols com o minuto e o público, e as tabelas (leitor `coleta/urs-1/rsssf_urs.py`); a lista de campeões (tablesu/ussrchamp.html) e a de artilheiros (tablesu/ussrtops.html).
 - Wikipédia (en): a tabela e a matriz de resultados de cada temporada ("1936 Soviet Top League" a "1991 Soviet Top League"), com o limite de empates em adjust_points e os links dos clubes (identidade).
-- ogol ("liga-sovietica/1539"): o calendário de 1970 a 1991 (a 3ª fonte: a hora, como o ogol dá, e o código do jogo; a data e o placar conferidos com a RSSSF). As edições de 1936 a 1969 estão vazias e a de 1976 só tem a primavera. A ESPN e o football-data não têm a liga.
+- ogol ("liga-sovietica/1539"): o calendário de 1970 a 1991 (a 3ª fonte: a hora, passada para a hora local, e o código do jogo; a data e o placar conferidos com a RSSSF). As edições de 1936 a 1969 estão vazias e a de 1976 só tem a primavera. A ESPN e o football-data não têm a liga.
 
 **Regras da importação:** cada tabela publicada (a da Wikipédia e a da RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Placar da RSSSF diferente da matriz da Wikipédia: fica o da matriz só quando fecha melhor com as tabelas, e as trocas só ficam se melhoram a fase inteira (trava do isr-1). Rebaixado = clube que não está na temporada seguinte, depois de buscar o motivo (D-18); em 1940 (antes da guerra) e 1991 (a última), pela marca das tabelas. Pontos: 3-2-1 em 1936 e 1937; 2-1-0 depois; em 1973, o empate vale 0 e o vencedor dos pênaltis ganha 1 (em ajuste_pontos); de 1978 a 1988, o limite de empates (8 em 1978 e 1979, 10 depois) tira o ponto dos empates além do limite (ajuste_pontos negativo, pelo adjust_points da Wikipédia, conferido com os pontos da RSSSF; na classificação rodada a rodada, o desconto entra a partir do empate além do limite). Desistentes no meio da temporada (1940, 1952, 1953, 1990): os jogos anulados ficam como n/p, fora das tabelas, quando as fontes os trazem. Temporadas com duas fases: a ordem pelos grupos de colocação da 2ª fase (D-02), com os números da 2ª fase como as tabelas publicadas os contam (D-74 A). Critério de desempate: o que reproduz a ordem publicada (confronto direto em 8, média de gols em 10, nenhum reproduz em 3, saldo de gols em 42, vitórias em 5 fases).
 
@@ -38,9 +38,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1940s | 1084 | 100% | 0% | 100% | 0% | 54% | 0% | 0% | 100% | 0.0 |
 | 1950s | 1569 | 100% | 0% | 100% | 0% | 20% | 0% | 0% | 100% | 0.0 |
 | 1960s | 3322 | 100% | 0% | 100% | 0% | 69% | 0% | 0% | 100% | 0.0 |
-| 1970s | 2500 | 100% | 95% | 100% | 0% | 100% | 0% | 0% | 100% | 0.0 |
-| 1980s | 2796 | 100% | 100% | 100% | 0% | 100% | 0% | 0% | 100% | 0.0 |
-| 1990s | 397 | 100% | 40% | 100% | 0% | 100% | 0% | 0% | 100% | 0.0 |
+| 1970s | 2500 | 100% | 42% | 100% | 0% | 100% | 0% | 0% | 100% | 0.0 |
+| 1980s | 2796 | 100% | 23% | 100% | 0% | 100% | 0% | 0% | 100% | 0.0 |
+| 1990s | 397 | 100% | 20% | 100% | 0% | 100% | 0% | 0% | 100% | 0.0 |
 
 ## 5. Formato do campeonato ao longo do tempo
 
@@ -169,7 +169,7 @@ Registradas em `coleta/urs-1/importar.py`; cada uma também aparece no relatóri
 
 ## 8. O que não deu para coletar
 
-- **Hora:** só de 1970 a 1991 (menos o outono de 1976), pelo ogol, como ele dá (sem converter o fuso).
+- **Hora:** só de 1970 a 1990 (menos o outono de 1976 e 1980, que o ogol dá sem hora; 1991 também vem sem hora), pelo ogol, na hora local de cada cidade; de 1986 a 1988 quase todos os jogos estão sem hora no ogol.
 - **Público:** o da RSSSF, que falta em várias temporadas dos anos 1940 a 1962.
 - **Autores dos gols:** os da RSSSF, quando o número de autores fecha com o placar; sem cartões e árbitros.
 - **Jogos dos desistentes de 1952 (CDSA) e 1953 (MVO):** as fontes só têm a linha deles na tabela; os jogos, anulados, ficam de fora.
@@ -180,7 +180,7 @@ Registradas em `coleta/urs-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
-- Hora só de 1970 a 1990, pelo ogol, como ele dá, sem converter o fuso; o ogol não tem a hora de 1991 nem os jogos do outono de 1976, e as edições de 1936 a 1969 vêm vazias. O público é o da RSSSF, que falta em 1940, de 1949 a 1953 e de 1955 a 1962, e em parte de 1954. Os autores dos gols são os da RSSSF (31.249 dos 31.307 gols), só quando a soma fecha com o placar; não há cartões, árbitros nem estádios.
+- Hora só de 1970 a 1990 (menos 1980), pelo ogol, na hora local de cada cidade (PE-T1): o ogol guarda a hora local no relógio de Madri (Lisboa em 1989 e 1990) e a mostra em Brasília, e o importador a passa de volta; os 3554 jogos que o ogol marca com a meia-noite ou com 00:00 ficam sem hora, e o ogol não tem a hora de 1991 nem os jogos do outono de 1976, e as edições de 1936 a 1969 vêm vazias. O público é o da RSSSF, que falta em 1940, de 1949 a 1953 e de 1955 a 1962, e em parte de 1954. Os autores dos gols são os da RSSSF (31.249 dos 31.307 gols), só quando a soma fecha com o placar; não há cartões, árbitros nem estádios.
 - Os jogos dos desistentes de 1952 (o CDSA, 3 jogos) e de 1953 (o MVO, 6 jogos) não estão em nenhuma fonte: só a linha deles na tabela da RSSSF. Ficam de fora, como ficaram fora das tabelas oficiais. Os 20 jogos do Lokomotiv Tbilisi em 1940 e o do Žalgiris em 1990 entram como n/p, com o placar de campo na observação.
 - A matriz da Wikipédia de 1980 não serve de conferência: 91 placares diferentes da RSSSF, e o ogol fica do lado da RSSSF em todos. Em 1938, 1960, 1983 e 1985 uma das duas tabelas publicadas tem erro de digitação; a outra fecha com os jogos.
 - Fora do escopo (decisão do Guilherme, 23/12/2026): o 1941 (abandonado pela guerra), 1942 a 1944 (não jogados), os torneios de seleções de cidades e repúblicas de 1922 a 1935, as barragens com a 1ª Liga (1960, 1961, 1985 e 1990), as divisões de baixo e a Copa.

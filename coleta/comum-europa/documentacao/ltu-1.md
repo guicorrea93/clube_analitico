@@ -15,7 +15,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Fontes:**
 
-- ogol (zerozero, "liga-lituana"): base dos jogos desde 2005, com data, hora e rodada (as edições de 1990 a 2004 vêm vazias; 2007 sem a rodada, que fica a da RSSSF); calendários em `data/cache/ogol-ltu-1/`;
+- ogol (zerozero, "liga-lituana"): base dos jogos desde 2005, com data, hora (a do ogol, que vem no horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada (as edições de 1990 a 2004 vêm vazias; 2007 sem a rodada, que fica a da RSSSF); calendários em `data/cache/ogol-ltu-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1991 a 2004, sem datas; depois, conferência jogo a jogo) e as tabelas (ordem oficial, punições, notas); antes da guerra, as tabelas (cópia da RSSSF), conferidas com a RSSSF; Wikipédia (lt): o mata-mata de 1990 ("1990 m. Lietuvos futbolo lyga");
 - RSSSF: as tabelas finais e os placares das finais de 1922 a 1938/39 (tablesl/litohist.html), a página de cada temporada (lito90.html a lito99b.html, lito00.html a lito09.html, lito2010.html a lito2026.html: as tabelas; os jogos rodada a rodada de 1991, 1991/92, 1995/96, 1996/97 e de 1997/98 a 2026, menos 2011, 2012 e 2025, com a rodada e a data dos jogos da matriz e o voto na conferência do ogol; o mata-mata de 1991 e o jogo extra de 1994/95), a lista de campeões (litochamp.html) e a de artilheiros (litotops.html).
 
@@ -39,7 +39,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1920s | 12 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1930s | 18 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 1535 | 45% | 1% | 67% | 0% | 0% | 1% | 0% | 1% | 0.0 |
-| 2000s | 1492 | 100% | 48% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 1492 | 100% | 19% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 1541 | 99% | 94% | 96% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 1121 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -247,6 +247,7 @@ Registradas em `coleta/ltu-1/importar.py`; cada uma também aparece no relatóri
 - Os autores dos gols só existem no mata-mata de 1990 (Wikipédia em lituano) e no jogo extra de 1994/95 (RSSSF). Não há cartões: a ESPN e o football-data não têm a liga. A RSSSF traz os autores nas rodadas de algumas temporadas desde 2004 (vistos em 2004, 2006, 2022 e 2026), mas eles não foram lidos.
 - Em 1992/93, no grupo de rebaixamento, a matriz da Wikipédia dá Neris 1-1 Kareda, e as duas tabelas fecham com uma vitória de 2-1 do Neris. A RSSSF dessa temporada só tem as tabelas, então não há 3ª fonte jogo a jogo: ficam os jogos da matriz e os pontos oficiais, com a diferença em ajuste_pontos. Nas outras divergências, uma das tabelas tem um erro e a outra fecha com os jogos. A da RSSSF erra em 1992/93 (o FBK Kaunas no grupo do título), 1993/94, 1994/95, 1996/97 e 2001. A da Wikipédia erra em 1927 (o 3º da zona do interior de Klaipėda), 1928 (os pontos da mesma zona) e 1932 (os gols sofridos do Sveikata Kybartai).
 - Ficam fora do escopo, por decisão do Guilherme em 23/12/2026: 1939/40 (abandonada), 1941 e 1943/44 (incompletas), 1942 e 1942/43 (guerra), a liga da RSS da Lituânia (1945-1989), o grupo B de 1996/97 (2º nível pela RSSSF), as barragens com a I Lyga e 2027.
+- A hora é a do ogol convertida para a de Vilnius. Em 2005 e 2006, e em 76 jogos de 2007, ela cai depois da meia-noite local, é a do jogo sem horário, e fica sem hora. Na 1ª rodada de 2005, a data do ogol pode estar 1 dia antes (a Wikipédia dá o início em 12/04).
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

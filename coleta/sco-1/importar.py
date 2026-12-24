@@ -6,12 +6,14 @@ marca "POff" e "POut" sem número, ficam com a rodada pela ordem de jogos de cad
   RSSSF          tabela final de 1890/91 a 1998/99 (scothist.html) e da página de cada temporada depois; listas de campeões e
                  de artilheiros;
   engsoccerdata  1994/95-2024/25: conferência de placar;
-  football-data  1994/95-2025/26: conferência de placar; hora (2019/20+), árbitro e estatísticas por time;
-  ESPN           hora, estádio, público, gols e cartões com minuto (clubes casados pelo código da ESPN);
+  football-data  1994/95-2025/26: conferência de placar; hora (2019/20+, no horário do Reino Unido), árbitro e estatísticas
+                 por time;
+  ESPN           hora (UTC), estádio, público, gols e cartões com minuto (clubes casados pelo código da ESPN);
   Wikipédia      tabela final de cada temporada (ordem oficial, punições) e lista oficial de rebaixados (caixa "relegated").
 
 Regras: o placar é o do ogol; jogo decidido fora de campo entra com o resultado oficial (TRIBUNAL). Os gols da ESPN só
-entram quando a soma bate com o placar.
+entram quando a soma bate com o placar. Hora local do Reino Unido (PE-T1): football-data, ESPN ou ogol (horário de Brasília,
+de 2000/01 em diante), convertidos por coleta/comum-europa/fuso.py.
 
 Uso: python coleta/sco-1/importar.py
 """
@@ -26,7 +28,6 @@ from collections import Counter, defaultdict
 from itertools import combinations
 from datetime import date, datetime, timedelta
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-europa"))
@@ -39,7 +40,15 @@ from datas import data_ogol  # noqa: E402
 from rsssf_sco import ler as ler_hist  # noqa: E402
 from wiki_tabela import limpar, resultados as wiki_resultados, tabelas as wiki_tabelas  # noqa: E402
 
-LONDRES = ZoneInfo("Europe/London")   # hora local escocesa
+import fuso  # noqa: E402
+
+SLUG = "sco-1"
+LONDRES = fuso.fuso(SLUG)   # hora local escocesa (Europe/London)
+N_HORA: Counter = Counter()   # de onde veio a hora de cada jogo (PE-T1), para o relatório
+# temporadas em que a hora do ogol entra (no horário de Brasília): de 2000/01 em diante. De 2001/02 em diante ela foi
+# conferida com a do football-data e da ESPN (5.536 de 5.619 jogos iguais); 2000/01 só tem a hora do ogol, que dá as 15:00
+# de sábado da Escócia na maioria dos jogos. Antes, o ogol quase só tem o 00:00 (hora desconhecida)
+OGOL_HORA = range(2000, 2100)
 PACOTE = DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / "sco-1.md"
 FD = range(1994, 2026)
@@ -138,6 +147,63 @@ def data_fd(s: str) -> str:
     d, m, y = s.split("/")
     y = int(y) + (2000 if len(y) == 2 and int(y) < 50 else 1900 if len(y) == 2 else 0)
     return f"{y:04d}-{int(m):02d}-{int(d):02d}"
+
+
+def _hora_espn(j: dict, e: dict | None) -> str | None:
+    """Hora da ESPN (UTC) no fuso do jogo, quando cai no dia do jogo."""
+    if e:
+        local = e["utc"].astimezone(LONDRES)
+        if local.date().isoformat() == j["data"]:
+            return local.strftime("%H:%M")
+    return None
+
+
+def _hora_ogol(a: int, j: dict, o: dict | None) -> tuple[str | None, str | None]:
+    """Hora do ogol (horário de Brasília) no fuso do jogo, quando o ogol dá o mesmo dia, nas temporadas de OGOL_HORA. O
+    "00:00" do ogol é hora desconhecida: cru (03:00-05:00 no Reino Unido) ou já convertido para Brasília (meia-noite ou depois
+    no Reino Unido, no dia seguinte; ou 23:00 na noite em que acaba o horário de verão europeu, quando a conversão não passa da
+    meia-noite); nos dois casos fica sem hora."""
+    if not (o and o.get("hora") and o["hora"][:5] != "00:00" and j["data"] and o["data"] == j["data"]):
+        return None, None
+    if (fuso.mudou_dia(o["data"], o["hora"], "ogol", SLUG)
+            or fuso.hora_local(o["data"], o["hora"], "ogol", SLUG) >= "23:00"):
+        return None, "ogol, 00:00"
+    if a not in OGOL_HORA:
+        return None, "ogol, fora de Brasília"
+    return fuso.hora_local(o["data"], o["hora"], "ogol", SLUG), "ogol"
+
+
+def hora_jogo(a: int, j: dict, o: dict | None, e: dict | None, x: dict | None) -> tuple[str | None, str | None]:
+    """Hora local (Reino Unido) do jogo e a fonte dela (PE-T1, com coleta/comum-europa/fuso.py): a do football-data (que vem no
+    horário do Reino Unido), menos quando a ESPN e o ogol concordam contra ela (duas fontes contra uma); senão a da ESPN
+    (UTC), quando cai no dia do jogo; senão a do ogol (horário de Brasília; ver _hora_ogol)."""
+    h_es = _hora_espn(j, e)
+    if x and x.get("Time"):
+        d = data_fd(x["Date"])
+        h_fd = fuso.hora_local(d, x["Time"], "football-data", SLUG)
+        if h_es and h_es != h_fd and h_es == _hora_ogol(a, j, o)[0]:
+            return h_es, "ESPN, contra o football-data"
+        return h_fd, "football-data, outro dia" if fuso.mudou_dia(d, x["Time"], "football-data", SLUG) else "football-data"
+    if h_es:
+        return h_es, "ESPN"
+    return _hora_ogol(a, j, o)
+
+
+def ocorr_hora(n: Counter, ocorr_a: list) -> None:
+    """Ocorrências da temporada sobre a hora (PE-T1)."""
+    if n["ogol, 00:00"]:
+        ocorr_a.append(f"{n['ogol, 00:00']} jogos com a hora do ogol à meia-noite no Reino Unido ou depois, ou às 23:00 na "
+                       "noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de "
+                       "Brasília): ficam sem hora")
+    if n["ogol, fora de Brasília"]:
+        ocorr_a.append(f"{n['ogol, fora de Brasília']} jogos com hora só no ogol, antes de 2000/01 (a hora do ogol só foi "
+                       "conferida de 2000/01 em diante; ver as regras): ficam sem hora")
+    if n["ESPN, contra o football-data"]:
+        ocorr_a.append(f"{n['ESPN, contra o football-data']} jogos com a hora do football-data diferente da ESPN e do ogol, que "
+                       "concordam entre si: fica a da ESPN")
+    if n["football-data, outro dia"]:
+        ocorr_a.append(f"{n['football-data, outro dia']} jogos com a hora do football-data que passa da meia-noite no Reino Unido: "
+                       "a data fica a do jogo")
 
 
 def minuto(s: str | None) -> tuple[int | None, int | None]:
@@ -906,18 +972,12 @@ def main() -> None:
         # ---- partidas, gols, cartões, estatísticas
         jogos.sort(key=lambda j: (j["data"] or "9999", j["rodada"] or 0, j["m"]))
         gols_ano = autor_ano = 0
+        n_hora = Counter()
         for i, j in enumerate(jogos, 1):
             pid = f"{a}-{i:04d}"
             o, e, x = j.get("ogol"), j.get("espn"), j.get("fd")
-            fuso = LONDRES
-            hora = None
-            if x and x.get("Time"):   # o football-data dá a hora do Reino Unido
-                d = datetime.fromisoformat(f"{data_fd(x['Date'])}T{x['Time']}").replace(tzinfo=LONDRES).astimezone(fuso)
-                hora = d.strftime("%H:%M")
-            elif e:
-                local = e["utc"].astimezone(fuso)
-                if local.date().isoformat() == j["data"]:
-                    hora = local.strftime("%H:%M")
+            hora, fonte_hora = hora_jogo(a, j, o, e, x)
+            n_hora[fonte_hora] += 1
             ids = [f"ogol:{o['id']}"] if o else []
             if e:
                 ids.append(f"espn:{e['id']}")
@@ -977,6 +1037,8 @@ def main() -> None:
                     tab["estatisticas"].append({"partida_id": pid, "clube": clubes.exibicao(c), "chutes": num(f"{s}S"),
                                                 "chutes_alvo": num(f"{s}ST"), "faltas": num(f"{s}F"), "escanteios": num(f"{s}C"),
                                                 "amarelos": num(f"{s}Y"), "vermelhos": num(f"{s}R"), "fonte": "football-data.co.uk"})
+        ocorr_hora(n_hora, ocorr[a])
+        N_HORA.update(n_hora)
 
         # ---- classificação rodada a rodada
         sem_rodada = [j for j in jogos if not j["rodada"]]
@@ -1088,15 +1150,18 @@ def relatorio(linhas, ocorr, tab, mapa_espn, criterios) -> None:
         "Division (1975/76-1997/98), Scottish Premier League (1998/99-2012/13) e Scottish Premiership. Sem 1939/40-1945/46 "
         "(guerra: o campeonato de 1939/40 parou na 5ª rodada e os seguintes foram ligas regionais não oficiais).", "",
         f"**Total:** {jogos} jogos, {gols} gols, {len(tab['gols'])} gols com autor (ESPN), {len(tab['cartoes'])} cartões, "
-        f"{len(tab['clubes'])} clubes.", "",
+        f"{len(tab['clubes'])} clubes. {sum(1 for x in tab['partidas'] if x['hora'])} jogos com hora local do Reino Unido: "
+        f"{N_HORA['football-data']} pelo football-data, {N_HORA['ESPN'] + N_HORA['ESPN, contra o football-data']} pela ESPN e {N_HORA['ogol']} pelo ogol.", "",
         "**Fontes:**",
-        "- ogol (zerozero): base dos jogos de todas as temporadas, com a rodada oficial; calendários guardados em "
+        "- ogol (zerozero): base dos jogos de todas as temporadas, com a rodada oficial; hora (no horário de Brasília) dos "
+        "jogos sem football-data e sem ESPN, de 2000/01 em diante; calendários guardados em "
         "`data/cache/ogol-sco-1/` para os escudos (com 2026/27, baixado só para saber quem caiu em 2025/26);",
         "- RSSSF: tabela final de 1890/91 a 1998/99 (scothist.html) e da página de cada temporada depois; lista de campeões e de "
         "artilheiros (com o clube);",
         "- engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): conferência de placar de 1994/95 a 2024/25;",
-        "- football-data.co.uk: de 1994/95 em diante confere o placar; hora (2019/20+), árbitro e estatísticas por time;",
-        "- ESPN (liga `sco.1`): hora, estádio, público, gols e cartões com minuto e jogador, nas temporadas que ela cobre;",
+        "- football-data.co.uk: de 1994/95 em diante confere o placar; hora (2019/20+, no horário do Reino Unido), árbitro e "
+        "estatísticas por time;",
+        "- ESPN (liga `sco.1`): hora (UTC), estádio, público, gols e cartões com minuto e jogador, nas temporadas que ela cobre;",
         "- Wikipédia (en): tabela final de cada temporada (ordem oficial e punições) e lista oficial de rebaixados;",
         "- fitbastats.com (resultados de cada clube por temporada): data dos jogos que o ogol tem sem o dia (1890/91 e "
         "1894/95) e dos jogos em que o ogol põe um clube em 2 jogos no mesmo dia (SCO1-001, SCO1-002).", "",
@@ -1104,7 +1169,14 @@ def relatorio(linhas, ocorr, tab, mapa_espn, criterios) -> None:
         "pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). O mesmo par se enfrenta 2, "
         "3 ou 4 vezes por temporada: as outras fontes são casadas pelo par e pela data mais próxima. Desde 2000/01 a liga se "
         "divide em dois grupos de 6 depois da 33ª rodada; na classificação rodada a rodada, o grupo de cima fica nas 6 primeiras "
-        "posições a partir da 34ª. Gols da ESPN só entram quando a soma bate com o placar. Hora local (Reino Unido). Rebaixado = "
+        "posições a partir da 34ª. Gols da ESPN só entram quando a soma bate com o placar. Hora local do Reino Unido "
+        "(decisão PE-T1): a do football-data, que vem no horário do "
+        "Reino Unido; senão a da ESPN, em UTC, quando cai no dia do jogo; senão a do ogol, que vem no horário de Brasília, "
+        "quando o ogol dá o mesmo dia; todas convertidas com `coleta/comum-europa/fuso.py`. O 00:00 do ogol é hora "
+        "desconhecida e fica sem hora (cru, ou já convertido para Brasília, quando passa da meia-noite no Reino Unido). A hora do "
+        "ogol só entra de 2000/01 em diante: de 2001/02 em diante ela foi conferida com a do football-data e a da ESPN "
+        "(5.536 de 5.619 jogos iguais); 2000/01 só tem a do ogol, que dá as 15:00 de sábado na maioria dos jogos; antes, "
+        "o ogol quase só tem o 00:00. Rebaixado = "
         "clube que não está na 1ª divisão na temporada seguinte; até 1920/21 não havia rebaixamento (os últimos pediam reeleição "
         "à liga). 2 pontos por vitória até 1993/94, 3 a partir de 1994/95.", "",
         f"**Desempate:** para cada temporada, o critério calculado que reproduz a ordem oficial (confronto direto em "

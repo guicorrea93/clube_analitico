@@ -6,6 +6,8 @@ Gerado por `python coleta/wal-1/importar.py`. Pacote em `data/coleta/wal-1/pacot
 
 **Total:** 8963 jogos (7327 com data, 6923 com rodada), 28192 gols (11603 com autor: 3248 da RSSSF e 8355 da ESPN), 44 clubes. Sem cartões.
 
+**Hora:** a hora local do País de Gales (PE-T1), em 5208 jogos: a do ogol, que vem no horário de Brasília, passada para o fuso da liga (`coleta/comum-europa/fuso.py`). 935 jogos do ogol sem hora (o ogol mostra a meia-noite do dia seguinte na Europa Central, de 19:00 a 21:00 em Brasília; quase todos de 1999/2000 a 2001/02) ficam sem hora. Nenhum jogo muda de dia com a conversão.
+
 **Fontes:**
 - Wikipédia (en): a matriz de resultados de cada temporada (desde 2010/11, a da fase regular e as dos dois grupos do split; em 2019/20 só a da fase regular), base dos jogos; a tabela da temporada (ordem oficial, ajustes, notas; desde 2010/11 com os pontos acumulados, os 6 primeiros no grupo do título);
 - ogol (zerozero: "liga-pais-de-gales/248"): data, hora, rodada e o código dos jogos de 1993/94 e desde 1999/00 (as edições de 1994/95 a 1998/99 vêm vazias e a de 1992/93 sem datas), casados pelo par e pelo placar em cada fase; calendários em `data/cache/ogol-wal-1/`; a 2026/27, para saber quem caiu em 2025/26;

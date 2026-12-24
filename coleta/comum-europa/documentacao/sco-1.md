@@ -15,15 +15,15 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Fontes:**
 
-- ogol (zerozero): base dos jogos de todas as temporadas, com a rodada oficial; calendários guardados em `data/cache/ogol-sco-1/` para os escudos (com 2026/27, baixado só para saber quem caiu em 2025/26);
+- ogol (zerozero): base dos jogos de todas as temporadas, com a rodada oficial; hora (no horário de Brasília) dos jogos sem football-data e sem ESPN, de 2000/01 em diante; calendários guardados em `data/cache/ogol-sco-1/` para os escudos (com 2026/27, baixado só para saber quem caiu em 2025/26);
 - RSSSF: tabela final de 1890/91 a 1998/99 (scothist.html) e da página de cada temporada depois; lista de campeões e de artilheiros (com o clube);
 - engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): conferência de placar de 1994/95 a 2024/25;
-- football-data.co.uk: de 1994/95 em diante confere o placar; hora (2019/20+), árbitro e estatísticas por time;
-- ESPN (liga `sco.1`): hora, estádio, público, gols e cartões com minuto e jogador, nas temporadas que ela cobre;
+- football-data.co.uk: de 1994/95 em diante confere o placar; hora (2019/20+, no horário do Reino Unido), árbitro e estatísticas por time;
+- ESPN (liga `sco.1`): hora (UTC), estádio, público, gols e cartões com minuto e jogador, nas temporadas que ela cobre;
 - Wikipédia (en): tabela final de cada temporada (ordem oficial e punições) e lista oficial de rebaixados;
 - fitbastats.com (resultados de cada clube por temporada): data dos jogos que o ogol tem sem o dia (1890/91 e 1894/95) e dos jogos em que o ogol põe um clube em 2 jogos no mesmo dia (SCO1-001, SCO1-002).
 
-**Regras da importação:** o placar é o do ogol; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). O mesmo par se enfrenta 2, 3 ou 4 vezes por temporada: as outras fontes são casadas pelo par e pela data mais próxima. Desde 2000/01 a liga se divide em dois grupos de 6 depois da 33ª rodada; na classificação rodada a rodada, o grupo de cima fica nas 6 primeiras posições a partir da 34ª. Gols da ESPN só entram quando a soma bate com o placar. Hora local (Reino Unido). Rebaixado = clube que não está na 1ª divisão na temporada seguinte; até 1920/21 não havia rebaixamento (os últimos pediam reeleição à liga). 2 pontos por vitória até 1993/94, 3 a partir de 1994/95.
+**Regras da importação:** o placar é o do ogol; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). O mesmo par se enfrenta 2, 3 ou 4 vezes por temporada: as outras fontes são casadas pelo par e pela data mais próxima. Desde 2000/01 a liga se divide em dois grupos de 6 depois da 33ª rodada; na classificação rodada a rodada, o grupo de cima fica nas 6 primeiras posições a partir da 34ª. Gols da ESPN só entram quando a soma bate com o placar. Hora local do Reino Unido (decisão PE-T1): a do football-data, que vem no horário do Reino Unido; senão a da ESPN, em UTC, quando cai no dia do jogo; senão a do ogol, que vem no horário de Brasília, quando o ogol dá o mesmo dia; todas convertidas com `coleta/comum-europa/fuso.py`. O 00:00 do ogol é hora desconhecida e fica sem hora (cru, ou já convertido para Brasília, quando passa da meia-noite no Reino Unido). A hora do ogol só entra de 2000/01 em diante: de 2001/02 em diante ela foi conferida com a do football-data e a da ESPN (5.536 de 5.619 jogos iguais); 2000/01 só tem a do ogol, que dá as 15:00 de sábado na maioria dos jogos; antes, o ogol quase só tem o 00:00. Rebaixado = clube que não está na 1ª divisão na temporada seguinte; até 1920/21 não havia rebaixamento (os últimos pediam reeleição à liga). 2 pontos por vitória até 1993/94, 3 a partir de 1994/95.
 
 **Desempate:** para cada temporada, o critério calculado que reproduz a ordem oficial (confronto direto em 58, saldo de gols em 54, média de gols em 11); é ele que ordena a classificação rodada a rodada.
 
@@ -51,7 +51,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 2430 | 100% | 0% | 46% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 1968 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 2052 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 2280 | 100% | 90% | 100% | 90% | 89% | 100% | 100% | 90% | 3.0 |
+| 2000s | 2280 | 100% | 100% | 100% | 90% | 89% | 100% | 100% | 90% | 3.0 |
 | 2010s | 2231 | 100% | 100% | 100% | 100% | 100% | 90% | 100% | 99% | 3.7 |
 | 2020s | 1368 | 100% | 100% | 100% | 87% | 71% | 100% | 100% | 87% | 3.4 |
 
@@ -242,6 +242,7 @@ Registradas em `coleta/sco-1/importar.py`; cada uma também aparece no relatóri
 - Datas: o ogol grava o ano "0000" nos jogos antigos; o ano sai da temporada, e os 86 sem dia nem mês vêm do fitbastats (2 de 1890/91 ficam sem data: Abercorn x Cowlairs e Cambuslang x Abercorn, clubes sem página lá).
 - Três placares em que duas fontes concordam contra outras duas (1891/92, 1924/25, 1938/39): fica o do ogol até um jornal da época decidir (SCO1-007).
 - 1938/39 (D-62): caem Queen's Park e Raith Rovers; St Johnstone, Ayr United, Albion Rovers e Arbroath só ficaram fora da Divisão A na reorganização de 1946.
+- Hora (PE-T1): de 2000/01 em diante, na hora do Reino Unido. 2000/01 vem só do ogol, sem uma 2ª fonte. Antes, o ogol só tem o 00:00 (hora desconhecida).
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

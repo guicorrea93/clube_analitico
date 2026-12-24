@@ -16,7 +16,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 **Fontes:**
 
 - Wikipédia (fi): os artigos da era de copa ("Jalkapallon suomenmestaruuskilpailut 1908" a 1929, 1942, 1945 a 1947; "Jalkapallon cup-kilpailu 1940"), com as tabelas de cada rodada, as chaves ({{4RoundBracket-Byes}}, {{Turnauspuu16}}) e as fichas ({{Jalkapallo-ottelu}}: data, estádio, público, árbitro, autores dos gols), e as ligas internas da SPL de 1945 a 1947 (tabela e matriz {{Fb r}}); leitor `coleta/fin-1/wiki_fi.py`;
-- ogol (zerozero: "liga-finlandesa"): base dos jogos em 1991, 1992, 2000, 2001 e desde 2003, com data, hora e rodada (as outras edições vêm vazias); calendários em `data/cache/ogol-fin-1/`;
+- ogol (zerozero: "liga-finlandesa"): base dos jogos em 1991, 1992, 2000, 2001 e desde 2003, com data, hora (convertida do horário de Brasília para a hora local) e rodada (as outras edições vêm vazias); calendários em `data/cache/ogol-fin-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1930 a 1990 e de 1993 a 1999 e 2002; depois, conferência jogo a jogo) e as tabelas (ordem oficial, punições, notas);
 - RSSSF: a finhist.html (as tabelas de 1930 a 2019, os desempates, o mata-mata do título de 1984, 1985 e 1990, as semifinais e as finais da era de copa e as ligas internas da SPL), a página de cada temporada de 1993 a 2025 (tablesf/fin93.html a fin2025.html: as tabelas e, desde 1998, os jogos rodada a rodada, com os autores dos gols de 1999 a 2001 e de 2004 a 2006; nos anos sem o ogol, a rodada, a data e o 3º placar dos jogos da matriz; nos do ogol, voto na conferência) e a lista de campeões (finchamp.html); leitor `coleta/fin-1/rsssf_fin.py`;
 - football-data (FIN.csv, desde 2012): 3ª fonte dos placares e das datas.
@@ -48,7 +48,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 1399 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 1511 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 1674 | 35% | 0% | 41% | 0% | 0% | 0% | 0% | 9% | 0.0 |
-| 2000s | 1804 | 100% | 59% | 75% | 0% | 0% | 0% | 0% | 50% | 0.0 |
+| 2000s | 1804 | 100% | 48% | 75% | 0% | 0% | 0% | 0% | 50% | 0.0 |
 | 2010s | 1928 | 100% | 100% | 88% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 1134 | 100% | 100% | 81% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -301,6 +301,7 @@ Registradas em `coleta/fin-1/importar.py`; cada uma também aparece no relatóri
 - Nove temporadas de matriz (1951, 1953, 1958, 1963, 1971, 1973, 1987, 1989 e 1994) e a liga interna da SPL de 1946/47: a matriz não fecha com as tabelas da Wikipédia e da RSSSF, que concordam entre si. A matriz da Wikipédia em finlandês é igual à inglesa, então não serve de 3ª fonte. Ficam os números publicados, com a observação na linha.
 - Era de copa (1908 a 1929, 1940, 1942 e a copa de 1945): em 5 das 72 semifinais e finais, a RSSSF dá outro placar ou não traz o jogo anulado ou o empate antes do jogo extra (1909, 1911, 1913, 1918 e 1929). Fica a Wikipédia em finlandês, que cita os jornais da época. O mando no mata-mata nem sempre é informado (fica a ordem do artigo). Em 1945, 'Visa' e 'T. Yritys' vêm sem link e ficam com o nome do artigo.
 - Fora do escopo (decisão do Guilherme, 23/12/2026): 1914 e 1943 (não houve), os grupos de acesso e rebaixamento com a 2ª divisão (1979 a 1983, 1993 e 2002), as barragens, o play-off da vaga europeia (desde 2019), as ligas do TUL, a liga interna da SPL de 1947/48 e 2027 ('2026/27' no ogol). Em 1943/44, os jogos anulados do MKV e do TPV também ficam fora.
+- Sem hora em 2004 (e em parte de 2005): o ogol só tem a hora que ele põe quando não a tem. Nos outros anos do ogol, a hora local, convertida do horário de Brasília (conferida com o football-data desde 2012).
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

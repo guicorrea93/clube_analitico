@@ -48,7 +48,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 1860 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 2168 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 1846 | 99% | 58% | 78% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 1980 | 100% | 60% | 100% | 40% | 0% | 0% | 0% | 83% | 1.1 |
+| 2000s | 1980 | 100% | 56% | 100% | 40% | 0% | 0% | 0% | 83% | 1.1 |
 | 2010s | 2180 | 100% | 100% | 54% | 87% | 45% | 0% | 0% | 60% | 2.5 |
 | 2020s | 1158 | 100% | 100% | 51% | 83% | 94% | 0% | 0% | 99% | 3.8 |
 
@@ -213,6 +213,7 @@ Registradas em `coleta/den-1/importar.py`; cada uma também aparece no relatóri
 - Sem os jogos das ligas de Copenhague (até 1927), da liga de 1928/29 a 1939/40 e das séries da guerra: só as tabelas (Wikipédia e RSSSF). 1928/29 só pela RSSSF (a Wikipédia não tem o artigo).
 - Sem datas até 1944/45 e sem rodadas até 1990; de 1945/46 a 1990, data (e público, nos primeiros anos) do haslund.info quando o placar é o mesmo da matriz da Wikipédia (27 jogos sem data; em 1990 as linhas do AGF e do B 1903 no haslund têm outros placares). Autores dos gols e cartões só com a ESPN (desde 2006/07; quase sem lances de 2011/12 a 2013/14) e, para os gols, com as páginas da RSSSF.
 - Fora do escopo (decisão do Guilherme, 25/11/2026): Copenhague de 1889 a 1912, 1914/15 (suspenso), 1927/28 (sem campeão) e 2026/27 (em andamento).
+- A hora é a local de Copenhague (PE-T1): pela ESPN desde 2006/07 e pelo ogol (no horário de Brasília, convertida) desde 1991; não há hora antes de 1991, e 2004/05 fica com 127 de 198, porque o ogol dá a marca de hora desconhecida.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

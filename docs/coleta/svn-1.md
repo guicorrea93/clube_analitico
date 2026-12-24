@@ -4,10 +4,10 @@ Gerado por `python coleta/svn-1/importar.py`. Pacote em `data/coleta/svn-1/pacot
 
 **Edições:** 35: a PrvaLiga da Eslovênia independente, de 1991/92 a 2025/26. Ficam de fora a liga da república da Eslovênia na Iugoslávia (1920 a 1991, regional, abaixo da 1ª divisão iugoslava), as barragens com a 2ª divisão e 2026/27.
 
-**Total:** 6860 jogos (6527 com data), 18835 gols, 47 clubes. Sem a ESPN e sem o football-data (não têm a liga eslovena): sem autores dos gols nem cartões.
+**Total:** 6860 jogos (6527 com data, 3643 com a hora local), 18835 gols, 47 clubes. Sem a ESPN e sem o football-data (não têm a liga eslovena): sem autores dos gols nem cartões.
 
 **Fontes:**
-- ogol (zerozero, "liga-eslovena"): base dos jogos, com data, hora e rodada; calendários em `data/cache/ogol-svn-1/`;
+- ogol (zerozero, "liga-eslovena"): base dos jogos, com data, hora (no horário de Brasília; no pacote, a hora local da Eslovênia) e rodada; calendários em `data/cache/ogol-svn-1/`;
 - Wikipédia (en): matriz de resultados (conferência jogo a jogo) e tabelas (ordem oficial, punições, notas);
 - RSSSF: a página de cada temporada (tabless/slovYY.html; a tabela, conferida com a da Wikipédia), a lista de campeões (slovchamp.html) e a de artilheiros (slovtops.html).
 
@@ -189,10 +189,11 @@ Gerado por `python coleta/svn-1/importar.py`. Pacote em `data/coleta/svn-1/pacot
 - Olimpija Ljubljana (1945) não está na temporada seguinte, mas não caiu: dissolvido no meio da temporada por problemas financeiros e excluído da liga (Wikipédia: "were dissolved during the season due to the financial problems, and then were excluded from the league")
 - NK Mura não está na temporada seguinte, mas não caiu: dissolvido no meio da temporada por problemas financeiros e excluído da liga (Wikipédia: "were dissolved during the season due to the financial problems, and then were excluded from the league")
 - Ljubljana não está na temporada seguinte, mas não caiu: dissolvido no meio da temporada por problemas financeiros e excluído da liga (Wikipédia: "were dissolved during the season due to the financial problems, and then were excluded from the league")
+- 77 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Celje x Drava Ptuj (2004-07-30, 20:00 no ogol); Koper x ND Gorica (2004-07-31, 20:00 no ogol); Ljubljana x Zagorje (2004-08-01, 20:00 no ogol); Maribor x NK Mura (2004-08-01, 20:00 no ogol); NK Primorje x Bela Krajina (2004-08-01, 20:00 no ogol); e mais 72
 
 ### 2005/06
 
-- sem ocorrências
+- 15 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Celje x Maribor (2005-07-24, 20:00 no ogol); Domžale x Nafta Lendava (2005-07-24, 20:00 no ogol); Drava Ptuj x Rudar Velenje (2005-07-24, 20:00 no ogol); Koper x NK Primorje (2005-07-24, 20:00 no ogol); ND Gorica x Bela Krajina (2005-07-24, 20:00 no ogol); e mais 10
 
 ### 2006/07
 
@@ -255,6 +256,7 @@ Gerado por `python coleta/svn-1/importar.py`. Pacote em `data/coleta/svn-1/pacot
 ### 2020/21
 
 - Maribor x Aluminij (2020-08-23): DA no ogol; fica 3-0 pela matriz da Wikipédia
+- 1 jogo com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Maribor x Aluminij (2020-08-23, 20:00 no ogol)
 
 ### 2021/22
 

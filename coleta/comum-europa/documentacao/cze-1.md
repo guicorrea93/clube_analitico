@@ -15,7 +15,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Fontes:**
 
-- ogol (zerozero): base dos jogos, com data e rodada; o clube pelo código do ogol; calendários em `data/cache/ogol-cze-1/` para os escudos;
+- ogol (zerozero): base dos jogos, com data, hora e rodada; o clube pelo código do ogol; calendários em `data/cache/ogol-cze-1/` para os escudos. A hora do ogol vem no horário de Brasília e entra convertida para a de Praga (PE-T1); fica sem hora o 00:00 do ogol e a hora que, convertida, cai em outro dia (12 jogos, nas ocorrências da temporada);
 - Wikipédia (en): tabelas da fase regular e dos grupos (ordem oficial, punições), matriz de resultados (conferência e placar dos jogos decididos fora de campo);
 - RSSSF: tabela final e jogos de cada temporada (conferência; autores dos gols de 1998/99 a 2011/12), lista de campeões e de artilheiros.
 
@@ -37,7 +37,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 1680 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 27% | 0.0 |
-| 2000s | 2400 | 100% | 59% | 100% | 0% | 0% | 0% | 0% | 96% | 0.0 |
+| 2000s | 2400 | 100% | 58% | 100% | 0% | 0% | 0% | 0% | 96% | 0.0 |
 | 2010s | 2467 | 100% | 99% | 97% | 0% | 0% | 0% | 0% | 9% | 0.0 |
 | 2020s | 1687 | 100% | 100% | 91% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 

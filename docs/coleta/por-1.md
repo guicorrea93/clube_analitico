@@ -4,17 +4,17 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 
 **Edições:** 92, de 1934/35 a 2025/26: Campeonato da Liga (1934/35 a 1937/38, experimental; os títulos contam hoje entre os da 1ª divisão), Primeira Divisão (1938/39 a 1998/99) e Primeira Liga.
 
-**Total:** 20978 jogos, 59544 gols, 19532 gols com autor (ESPN), 30915 cartões, 73 clubes.
+**Total:** 20978 jogos, 59544 gols, 19532 gols com autor (ESPN), 30915 cartões, 73 clubes. 7323 jogos com hora local: 2140 pelo football-data, 3443 pela ESPN e 1740 pelo ogol.
 
 **Fontes:**
-- ogol (zerozero): base dos jogos de todas as temporadas, com a rodada oficial; ficha dos jogos decididos fora de campo; calendários guardados em `data/cache/ogol-por-1/` para os escudos;
+- ogol (zerozero): base dos jogos de todas as temporadas, com a rodada oficial; hora (no horário de Brasília) dos jogos sem football-data e sem ESPN, de 1996/97 em diante; ficha dos jogos decididos fora de campo; calendários guardados em `data/cache/ogol-por-1/` para os escudos;
 - RSSSF: tabela final e matriz de resultados de 1934/35 a 2004/05 (conferência jogo a jogo), tabela final das temporadas seguintes, lista de campeões e de artilheiros (com o clube);
 - engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): conferência de placar de 1994/95 a 2024/25;
-- football-data.co.uk: de 1994/95 em diante confere o placar; hora (2019/20+), árbitro e estatísticas por time;
-- ESPN (liga `por.1`): hora, estádio, público, gols e cartões com minuto e jogador, nas temporadas que ela cobre;
+- football-data.co.uk: de 1994/95 em diante confere o placar; hora (2019/20+, no horário do Reino Unido), árbitro e estatísticas por time;
+- ESPN (liga `por.1`): hora (UTC), estádio, público, gols e cartões com minuto e jogador, nas temporadas que ela cobre;
 - Wikipédia (en): tabela final de cada temporada (ordem oficial, punições e marca de rebaixamento).
 
-**Regras:** o placar é o do ogol; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local (Lisboa; Açores nos jogos em casa do Santa Clara). Rebaixado = clube que não está na 1ª divisão na temporada seguinte (até 1944/45 não havia rebaixamento: os participantes saíam dos campeonatos regionais). 2 pontos por vitória até 1994/95, 3 a partir de 1995/96. Placar diferente em outra fonte numa temporada em que as tabelas publicadas fecham com o ogol é erro da outra fonte e fica só anotado; quando a outra fonte e as tabelas publicadas concordam contra o ogol, o placar é corrigido (CORRECOES e TRIBUNAL em `importar.py`, com o motivo).
+**Regras:** o placar é o do ogol; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local (decisão PE-T1; Lisboa, e Açores nos jogos em casa do Santa Clara): a do football-data, que vem no horário do Reino Unido; senão a da ESPN, em UTC, quando cai no dia do jogo; senão a do ogol, que vem no horário de Brasília, quando o ogol dá o mesmo dia; todas convertidas com `coleta/comum-europa/fuso.py`. O 00:00 do ogol é hora desconhecida e fica sem hora (cru, ou já convertido para Brasília, quando passa da meia-noite em Lisboa). A hora do ogol só entra de 1996/97 em diante, onde foi conferida (com o transfermarkt e com a ESPN); antes, o transfermarkt quase não tem hora, e a que tem (1935/36 a 1953/54) mostra que o ogol traz a hora local, não a de Brasília. Rebaixado = clube que não está na 1ª divisão na temporada seguinte (até 1944/45 não havia rebaixamento: os participantes saíam dos campeonatos regionais). 2 pontos por vitória até 1994/95, 3 a partir de 1995/96. Placar diferente em outra fonte numa temporada em que as tabelas publicadas fecham com o ogol é erro da outra fonte e fica só anotado; quando a outra fonte e as tabelas publicadas concordam contra o ogol, o placar é corrigido (CORRECOES e TRIBUNAL em `importar.py`, com o motivo).
 
 **Desempate:** para cada temporada, o critério calculado que reproduz a ordem oficial (confronto direto em 81, confronto direto aplicado de novo entre os que seguem empatados em 3, o mesmo com saldo e gols fora de casa no confronto em 6, saldo de gols em 1, média de gols em 1); é ele que ordena a classificação rodada a rodada.
 
@@ -117,21 +117,22 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 
 ### 1934/35
 
-- sem ocorrências
+- 9 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1935/36
 
 - placar diferente na matriz da RSSSF — Porto x Boavista (1936-04-26): ogol 4-0, RSSSF 3-0 (a RSSSF troca o mando dos dois jogos do par)
 - placar diferente na matriz da RSSSF — Boavista x Porto (1936-04-23): ogol 0-3, RSSSF 0-4 (a RSSSF troca o mando dos dois jogos do par)
 - as tabelas publicadas (RSSSF e Wikipédia) fecham com o ogol: nos 2 jogos em que a matriz da RSSSF difere, fica o ogol
+- 22 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1936/37
 
-- sem ocorrências
+- 6 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1937/38
 
-- sem ocorrências
+- 1 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1938/39
 
@@ -143,21 +144,22 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 
 ### 1940/41
 
-- sem ocorrências
+- 4 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1941/42
 
-- sem ocorrências
+- 2 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1942/43
 
-- sem ocorrências
+- 1 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1943/44
 
 - placar diferente na matriz da RSSSF — Vitória de Setúbal x Vitória de Guimarães (1944-01-02): ogol 5-3, RSSSF 8-0 (a RSSSF troca o mando dos dois jogos do par)
 - placar diferente na matriz da RSSSF — Vitória de Guimarães x Vitória de Setúbal (1944-03-05): ogol 0-8, RSSSF 3-5 (a RSSSF troca o mando dos dois jogos do par)
 - as tabelas publicadas (RSSSF e Wikipédia) fecham com o ogol: nos 2 jogos em que a matriz da RSSSF difere, fica o ogol
+- 2 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1944/45
 
@@ -177,16 +179,18 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF Porto, Wikipédia Belenenses); fica a da Wikipédia
 - SL Elvas não está na temporada seguinte, mas não foi rebaixado: terminou em 10º; em 1947 fundiu-se com o Elvas FC no O Elvas CAD, que ficou com o lugar na 1ª divisão
+- 6 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1947/48
 
 - a tabela da Wikipédia erra gols, vitórias ou empates de algum clube; a da RSSSF fecha com os jogos (Atlético CP)
 - tabela publicada x jogos (Wikipédia) — Atlético CP tabela [26, 11, 3, 12, 56, 61, 25] jogos [26, 11, 4, 11, 69, 62, 26]
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
+- 3 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1948/49
 
-- sem ocorrências
+- 1 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1949/50
 
@@ -194,21 +198,22 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 
 ### 1950/51
 
-- sem ocorrências
+- 16 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1951/52
 
 - placar diferente na matriz da RSSSF — Sporting x Benfica (1952-03-02): ogol 3-2, RSSSF 2-3 (a RSSSF troca o mando dos dois jogos do par)
 - placar diferente na matriz da RSSSF — Benfica x Sporting (1951-11-18): ogol 3-2, RSSSF 2-3 (a RSSSF troca o mando dos dois jogos do par)
 - as tabelas publicadas (RSSSF e Wikipédia) fecham com o ogol: nos 2 jogos em que a matriz da RSSSF difere, fica o ogol
+- 5 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1952/53
 
-- sem ocorrências
+- 10 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1953/54
 
-- sem ocorrências
+- 1 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1954/55
 
@@ -216,11 +221,12 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 
 ### 1955/56
 
-- sem ocorrências
+- 2 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1956/57
 
-- sem ocorrências
+- 1 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 2 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1957/58
 
@@ -228,11 +234,11 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 
 ### 1958/59
 
-- sem ocorrências
+- 12 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1959/60
 
-- sem ocorrências
+- 7 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1960/61
 
@@ -243,11 +249,12 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 
 ### 1961/62
 
-- sem ocorrências
+- 1 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 1 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1962/63
 
-- sem ocorrências
+- 1 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 1963/64
 
@@ -257,7 +264,7 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 
 ### 1964/65
 
-- sem ocorrências
+- 2 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1965/66
 
@@ -266,6 +273,8 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 - placar diferente na matriz da RSSSF — Lusitano de Évora x Beira-Mar (1966-01-16): ogol 1-1, RSSSF 2-2
 - placar diferente na matriz da RSSSF — Barreirense x Beira-Mar (1966-02-06): ogol 2-2, RSSSF 1-1
 - as tabelas publicadas (RSSSF e Wikipédia) fecham com o ogol: nos 4 jogos em que a matriz da RSSSF difere, fica o ogol
+- 3 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 6 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1966/67
 
@@ -273,31 +282,37 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 
 ### 1967/68
 
-- sem ocorrências
+- 3 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 13 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1968/69
 
-- sem ocorrências
+- 7 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1969/70
 
-- sem ocorrências
+- 76 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 12 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1970/71
 
-- sem ocorrências
+- 104 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 29 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1971/72
 
-- sem ocorrências
+- 197 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 41 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1972/73
 
-- sem ocorrências
+- 211 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 20 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1973/74
 
-- sem ocorrências
+- 213 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 25 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1974/75
 
@@ -306,51 +321,67 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 - placar diferente na matriz da RSSSF — CUF x Vitória de Setúbal (1975-01-19): ogol 1-1, RSSSF 0-2
 - as tabelas publicadas (RSSSF e Wikipédia) fecham com o ogol: nos 2 jogos em que a matriz da RSSSF difere, fica o ogol
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF Oriental de Lisboa, Wikipédia Académica); fica a da Wikipédia
+- 173 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 65 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1975/76
 
 - resultado decidido fora de campo: Atlético CP x Sporting fica 3-0 (ogol IC) — derrota do Sporting por invasão de campo (ficha do ogol: 3-0); a matriz da RSSSF traz 3-0
+- 186 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 45 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1976/77
 
-- sem ocorrências
+- 182 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 55 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1977/78
 
-- sem ocorrências
+- 169 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 64 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1978/79
 
-- sem ocorrências
+- 166 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 68 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1979/80
 
 - 1 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
+- 182 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 57 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1980/81
 
 - placar corrigido: Benfica x Espinho de 2-0 para 2-1 — o ogol e a matriz da RSSSF trazem 2-0; o transfermarkt e as matrizes das Wikipédias pt e en, 2-1 (os totais não mudam)
 - placar corrigido: Espinho x Benfica de 3-0 para 2-0 — o ogol e a matriz da RSSSF trazem 3-0; a ficha do ogol lista só 2 gols (Vitorino Belinha 2', Carlos Coelho 59'), como o transfermarkt e as Wikipédias pt e en
+- 180 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 59 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1981/82
 
-- sem ocorrências
+- 166 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 65 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1982/83
 
-- sem ocorrências
+- 146 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 93 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1983/84
 
-- sem ocorrências
+- 167 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 56 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1984/85
 
-- sem ocorrências
+- 186 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 52 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1985/86
 
-- sem ocorrências
+- 144 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 96 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1986/87
 
@@ -363,18 +394,24 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 - tabela publicada x jogos (Wikipédia) — Braga tabela [30, 10, 6, 14, 32, 34, 26] jogos [30, 10, 5, 15, 32, 34, 25]
 - ordem da Wikipédia pt nas posições 9º Académica, 10º Portimonense, 11º Braga, 12º Rio Ave, 13º Marítimo: a derrota dada a Braga e Benfica muda os pontos do Braga
 - ordem diferente entre RSSSF e Wikipédia em 5 posições (ex.: RSSSF Braga, Wikipédia Académica); fica a da Wikipédia
+- 119 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 121 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1987/88
 
-- sem ocorrências
+- 299 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 78 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1988/89
 
-- sem ocorrências
+- 6 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 374 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1989/90
 
 - resultado decidido fora de campo: Nacional da Madeira x Belenenses fica 3-0 (ogol DA) — o Belenenses escalou irregularmente o avançado Macaé e perdeu por 3-0 (ficha do ogol; matriz da RSSSF)
+- 2 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 277 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1990/91
 
@@ -383,20 +420,26 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 - tabela publicada x jogos (Wikipédia) — Marítimo tabela [38, 14, 6, 18, 46, 47, 34] jogos [38, 12, 10, 16, 37, 48, 34]
 - tabela publicada x jogos (Wikipédia) — Farense tabela [38, 12, 10, 16, 37, 48, 34] jogos [38, 14, 6, 18, 46, 47, 34]
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
+- 219 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 103 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1991/92
 
-- sem ocorrências
+- 288 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 1992/93
 
 - a tabela da Wikipédia erra gols, vitórias ou empates de algum clube; a da RSSSF fecha com os jogos (Porto: 57 gols pró; os jogos dão 59)
 - tabela publicada x jogos (Wikipédia) — Porto tabela [34, 24, 6, 4, 57, 17, 54] jogos [34, 24, 6, 4, 59, 17, 54]
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
+- 277 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 4 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1993/94
 
 - 1 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
+- 283 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 1 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1994/95
 
@@ -409,6 +452,7 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 - tabela publicada x jogos (RSSSF) — Sporting tabela [34, 22, 9, 3, 57, 22, 53] jogos [34, 23, 9, 2, 59, 21, 55]
 - tabela publicada x jogos (RSSSF) — Benfica tabela [34, 22, 5, 7, 61, 28, 49] jogos [34, 21, 5, 8, 60, 30, 47]
 - tabela publicada x jogos (Wikipédia) — Benfica tabela [34, 21, 5, 8, 61, 28, 47] jogos [34, 21, 5, 8, 60, 30, 47]
+- 305 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 1995/96
 
@@ -418,14 +462,17 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 - tabela publicada x jogos (Wikipédia) — Benfica tabela [34, 22, 7, 5, 56, 25, 73] jogos [34, 22, 7, 5, 57, 27, 73]
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
 - a ordem da RSSSF não sai de nenhum critério de desempate e a da Wikipédia sai: fica a da Wikipédia
+- 32 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 273 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1996/97
 
-- sem ocorrências
+- 33 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 1997/98
 
 - 3 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
+- 33 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 1998/99
 
@@ -433,30 +480,36 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 - 1 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
 - tabela publicada x jogos (Wikipédia) — Académica tabela [34, 4, 9, 21, 30, 70, 21] jogos [34, 4, 9, 21, 30, 71, 21]
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
+- 23 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 1999/00
 
 - 6 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
+- 22 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 2000/01
 
 - 6 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
+- 245 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 2001/02
 
 - 3 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
+- 129 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 2002/03
 
 - 1 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
+- 230 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 2003/04
 
 - 1 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
+- 26 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 2004/05
 
-- sem ocorrências
+- 32 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 2005/06
 
@@ -464,6 +517,7 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 - o Belenenses terminou em 15º, na zona de rebaixamento, e ficou na 1ª divisão: o Gil Vicente foi rebaixado no lugar dele (caso Mateus, jogador inscrito irregularmente)
 - 1 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
 - fica a ordem da RSSSF: 13º Naval e 14º Académica (39 pontos, com o Belenenses): confronto direto entre os três (Naval 7, Académica 5, Belenenses 4), como na RSSSF e na Wikipédia pt (revisão PT-005, decisão D-19 c)
+- 28 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 2006/07
 
@@ -653,6 +707,7 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 - tabela publicada x jogos (Wikipédia) — Paços de Ferreira tabela [34, 11, 6, 17, 35, 51, 39] jogos [34, 11, 6, 17, 36, 52, 39]
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
 - rebaixados: pela temporada seguinte ['Desportivo das Aves', 'Vitória de Setúbal']; marca da Wikipédia ['Vitória de Setúbal']
+- 1 jogos com a hora do football-data diferente da ESPN e do ogol, que concordam entre si: fica a da ESPN
 
 ### 2020/21
 
@@ -662,6 +717,7 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 
 - ESPN com 305 de 306 jogos (ex. sem ESPN: Belenenses SAD x Benfica, 2021-11-27)
 - Moreirense perdeu o play-off de manutenção (contra um clube da 2ª divisão) e foi rebaixado
+- 1 jogos com a hora do football-data diferente da ESPN e do ogol, que concordam entre si: fica a da ESPN
 
 ### 2022/23
 

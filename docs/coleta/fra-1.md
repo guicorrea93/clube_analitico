@@ -4,17 +4,17 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 
 **Edições:** 88, de 1932/33 a 2025/26 (Division 1 até 2001/02, Ligue 1 depois). Sem 1939/40-1944/45 (campeonatos de guerra, não reconhecidos).
 
-**Total:** 30466 jogos, 84818 gols, 22613 gols com autor (ESPN), 35434 cartões, 78 clubes.
+**Total:** 30466 jogos, 84818 gols, 22613 gols com autor (ESPN), 35434 cartões, 78 clubes. 9266 jogos com hora local de Paris: 2336 pelo football-data, 6763 pela ESPN e 167 pelo ogol.
 
 **Fontes:**
 - engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): base dos jogos, 1932/33-2024/25, menos 1937/38, 1994/95 e 2025/26 (que vêm do ogol) e 1932/33 (errada);
-- football-data.co.uk: de 1993/94 em diante confere o placar; hora (2019/20+) e estatísticas por time (os arquivos da França não trazem árbitro);
-- ogol: rodada oficial de cada jogo e conferência de placar; completa as temporadas em que a base falha; calendários guardados em `data/cache/ogol-fra-1/` para os escudos;
-- ESPN (liga `fra.1`, 2001/02+): hora, estádio, público, gols e cartões com minuto e jogador;
+- football-data.co.uk: de 1993/94 em diante confere o placar; hora (2019/20+, no horário do Reino Unido) e estatísticas por time (os arquivos da França não trazem árbitro);
+- ogol: rodada oficial de cada jogo e conferência de placar; hora (no horário de Brasília) dos jogos sem football-data e sem ESPN, em 1996/97 e de 2001/02 em diante; completa as temporadas em que a base falha; calendários guardados em `data/cache/ogol-fra-1/` para os escudos;
+- ESPN (liga `fra.1`, 2001/02+): hora (UTC), estádio, público, gols e cartões com minuto e jogador;
 - RSSSF: matriz de resultados e tabela final de 1932/33 a 1997/98 (conferência jogo a jogo), tabela final das temporadas seguintes e lista de artilheiros (com o clube);
 - Wikipédia (en): tabela final de cada temporada (ordem oficial e punições) e lista de campeões (com os gols do artilheiro).
 
-**Regras:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local (Paris). Rebaixado = clube que não está na 1ª divisão na temporada seguinte. 2 pontos por vitória até 1993/94 (menos 1988/89, que teve 3), 3 a partir de 1994/95 (de 1973/74 a 1975/76, 1 ponto a mais para quem marcava 3 gols ou mais no jogo). Placar diferente no ogol, no football-data ou na ESPN numa temporada em que as tabelas publicadas fecham com a base é erro da outra fonte e fica só anotado; quando a outra fonte e a tabela publicada concordam contra a base, o placar é corrigido (CORRECOES, TRIBUNAL e INVERTIDOS em `importar.py`, com o motivo).
+**Regras:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local de Paris (decisão PE-T1): a do football-data, que vem no horário do Reino Unido; senão a da ESPN, em UTC, quando cai no dia do jogo; senão a do ogol, que vem no horário de Brasília, quando o ogol dá o mesmo dia; todas convertidas por `coleta/comum-europa/fuso.py`. O 00:00 do ogol é hora desconhecida e fica sem hora (cru, ou já convertido para Brasília, quando passa da meia-noite em Paris). A hora do ogol só entra em 1996/97 e de 2001/02 em diante, onde foi conferida (com o transfermarkt e com a ESPN); em 1997/98 e 1998/99 ela dá 1 hora a mais que o transfermarkt e que a Wikipédia fr, e antes de 1951 não está no horário de Brasília. Rebaixado = clube que não está na 1ª divisão na temporada seguinte. 2 pontos por vitória até 1993/94 (menos 1988/89, que teve 3), 3 a partir de 1994/95 (de 1973/74 a 1975/76, 1 ponto a mais para quem marcava 3 gols ou mais no jogo). Placar diferente no ogol, no football-data ou na ESPN numa temporada em que as tabelas publicadas fecham com a base é erro da outra fonte e fica só anotado; quando a outra fonte e a tabela publicada concordam contra a base, o placar é corrigido (CORRECOES, TRIBUNAL e INVERTIDOS em `importar.py`, com o motivo).
 
 **Desempate:** para cada temporada, o critério calculado que reproduz a ordem oficial (confronto direto em 0, saldo de gols em 64, média de gols em 24); é ele que ordena a classificação rodada a rodada.
 
@@ -256,6 +256,7 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 - tabela publicada x jogos (RSSSF) — RC Lens tabela [38, 12, 7, 19, 66, 72, 31] jogos [38, 12, 7, 19, 67, 72, 31]
 - tabela publicada x jogos (RSSSF) — Le Havre AC tabela [38, 9, 7, 22, 45, 85, 25] jogos [38, 9, 7, 22, 44, 83, 25]
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF Girondins Bordeaux, Wikipédia RC Lens); fica a da Wikipédia
+- 6 jogos com hora só no ogol, fora das temporadas em que ela foi conferida (1996/97 e de 2001/02 em diante; ver as regras): ficam sem hora
 
 ### 1947/48
 
@@ -267,10 +268,12 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 
 - 1 datas corrigidas: o transfermarkt e o ogol concordam contra a base (lista em data/coleta/fra-1/correcoes/datas.csv)
 - data diferente no ogol em 1 jogos (ex.: SR Colmar x OGC Nice: base 1949-04-14, ogol 1949-04-15); fica a da base
+- 10 jogos com a hora do ogol à meia-noite de Paris ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 1 jogos com a data do transfermarkt e do ogol 1 ou 2 dias diferente da base: fica a base (decisão PE-53; lista na seção "Datas com 1 ou 2 dias de diferença")
 
 ### 1949/50
 
-- sem ocorrências
+- 2 jogos com a hora do ogol à meia-noite de Paris ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 1950/51
 
@@ -278,6 +281,8 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 - 4 datas corrigidas: o transfermarkt e o ogol concordam contra a base (lista em data/coleta/fra-1/correcoes/datas.csv)
 - placar diferente na matriz da RSSSF — Lille OSC x Toulouse FC (1937): base 1-2, RSSSF 2-0
 - placar diferente na matriz da RSSSF — Toulouse FC (1937) x Lille OSC: base 0-2, RSSSF 2-1
+- 16 jogos com a hora do ogol à meia-noite de Paris ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 5 jogos com hora só no ogol, fora das temporadas em que ela foi conferida (1996/97 e de 2001/02 em diante; ver as regras): ficam sem hora
 
 ### 1951/52
 
@@ -288,6 +293,7 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 - tabela publicada x jogos (RSSSF) — Racing Club de France tabela [34, 12, 6, 16, 60, 71, 30] jogos [34, 13, 5, 16, 60, 71, 31]
 - tabela publicada x jogos (RSSSF) — Olympique Marseille tabela [34, 9, 10, 15, 52, 76, 28] jogos [34, 9, 9, 16, 52, 76, 27]
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF Olympique Marseille, Wikipédia Stade Rennes); fica a da Wikipédia
+- 2 jogos com a data do transfermarkt e do ogol 1 ou 2 dias diferente da base: fica a base (decisão PE-53; lista na seção "Datas com 1 ou 2 dias de diferença")
 
 ### 1952/53
 
@@ -304,6 +310,8 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 - tabela publicada x jogos (Wikipédia) — FC Sete tabela [34, 6, 10, 18, 38, 70, 22] jogos [34, 6, 10, 18, 38, 71, 22]
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
 - ordem pelo critério da época: pela média de gols, a regra da época, Nancy (50/65 = 0,769) fica à frente do Metz (45/59 = 0,763), como na Wikipédia fr; a RSSSF põe o Metz em 12º
+- 1 jogos com a hora do ogol à meia-noite de Paris ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
+- 3 jogos com a data do transfermarkt e do ogol 1 ou 2 dias diferente da base: fica a base (decisão PE-53; lista na seção "Datas com 1 ou 2 dias de diferença")
 
 ### 1954/55
 
@@ -319,6 +327,7 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 - tabela publicada x jogos (Wikipédia) — Olympique Marseille tabela [34, 16, 8, 10, 55, 49, 40] jogos [34, 16, 8, 10, 54, 49, 40]
 - tabela publicada x jogos (Wikipédia) — FC Nancy (1935) tabela [34, 13, 6, 15, 51, 61, 32] jogos [34, 13, 6, 15, 51, 60, 32]
 - ordem diferente entre RSSSF e Wikipédia em 4 posições (ex.: RSSSF Racing Club de France, Wikipédia Olympique Marseille); fica a da Wikipédia
+- 3 jogos com a data do transfermarkt e do ogol 1 ou 2 dias diferente da base: fica a base (decisão PE-53; lista na seção "Datas com 1 ou 2 dias de diferença")
 
 ### 1956/57
 
@@ -347,6 +356,7 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 
 - data diferente no ogol em 8 jogos (ex.: RC Lens x AS Monaco: base 1960-08-21, ogol 1960-08-20); fica a da base
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF Stade Rennes, Wikipédia OGC Nice); fica a da Wikipédia
+- 8 jogos com a data do transfermarkt e do ogol 1 ou 2 dias diferente da base: fica a base (decisão PE-53; lista na seção "Datas com 1 ou 2 dias de diferença")
 
 ### 1961/62
 
@@ -373,6 +383,7 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 - a tabela da RSSSF tem erro de digitação em um clube (gols ou V-E-D que não somam); a da Wikipédia fecha com os jogos
 - data diferente no ogol em 1 jogos (ex.: Lille OSC x Valenciennes FC: base 1966-04-23, ogol 1966-04-24); fica a da base
 - tabela publicada x jogos (RSSSF) — OGC Nice tabela [38, 16, 14, 18, 66, 59, 36] jogos [38, 16, 4, 18, 66, 59, 36]
+- 1 jogos com a data do transfermarkt e do ogol 1 ou 2 dias diferente da base: fica a base (decisão PE-53; lista na seção "Datas com 1 ou 2 dias de diferença")
 
 ### 1966/67
 
@@ -381,6 +392,7 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 ### 1967/68
 
 - data diferente no ogol em 6 jogos (ex.: AS Aixoise x AS Saint-Etienne: base 1968-02-17, ogol 1968-02-18); fica a da base
+- 6 jogos com a data do transfermarkt e do ogol 1 ou 2 dias diferente da base: fica a base (decisão PE-53; lista na seção "Datas com 1 ou 2 dias de diferença")
 
 ### 1968/69
 
@@ -398,6 +410,7 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 
 - 10 datas corrigidas: o transfermarkt e o ogol concordam contra a base (lista em data/coleta/fra-1/correcoes/datas.csv)
 - data diferente no ogol em 1 jogos (ex.: Angers SCO x Olympique Lyon: base 1970-11-12, ogol 1970-10-12); fica a da base
+- 379 jogos com a hora do ogol à meia-noite de Paris ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 1971/72
 
@@ -405,6 +418,7 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 - placar diferente na matriz da RSSSF — OGC Nice x Lille OSC: base 3-1, RSSSF 3-0
 - tabela publicada x jogos (RSSSF) — OGC Nice tabela [38, 15, 12, 11, 58, 43, 42] jogos [38, 15, 12, 11, 58, 44, 42]
 - tabela publicada x jogos (RSSSF) — Lille OSC tabela [38, 8, 10, 20, 42, 68, 26] jogos [38, 8, 10, 20, 43, 68, 26]
+- 380 jogos com a hora do ogol à meia-noite de Paris ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 1972/73
 
@@ -426,11 +440,13 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 - tabela publicada x jogos (Wikipédia) — Stade Reims tabela [38, 17, 8, 13, 67, 49, 47] jogos [38, 17, 8, 13, 68, 49, 47]
 - tabela publicada x jogos (Wikipédia) — Troyes AF tabela [38, 9, 16, 13, 48, 55, 37] jogos [38, 9, 16, 13, 48, 54, 37]
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
+- 379 jogos com a hora do ogol à meia-noite de Paris ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 1976/77
 
 - data diferente no ogol em 1 jogos (ex.: Paris Saint-Germain x FC Metz: base 1976-11-20, ogol 1976-11-21); fica a da base
 - ordem diferente entre RSSSF e Wikipédia em 4 posições (ex.: RSSSF OGC Nice, Wikipédia Olympique Lyon); fica a da Wikipédia
+- 1 jogos com a data do transfermarkt e do ogol 1 ou 2 dias diferente da base: fica a base (decisão PE-53; lista na seção "Datas com 1 ou 2 dias de diferença")
 
 ### 1977/78
 
@@ -462,6 +478,7 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 - placar diferente na matriz da RSSSF — Paris Saint-Germain x Stade Laval: base 1-2, RSSSF 3-2
 - placar diferente na matriz da RSSSF — Stade Reims x Olympique Marseille: base 0-1, RSSSF 0-0
 - placar diferente na matriz da RSSSF — Stade Reims x Paris FC: base 0-2, RSSSF 1-2
+- 1 jogos com a data do transfermarkt e do ogol 1 ou 2 dias diferente da base: fica a base (decisão PE-53; lista na seção "Datas com 1 ou 2 dias de diferença")
 
 ### 1979/80
 
@@ -474,6 +491,7 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 ### 1980/81
 
 - data diferente no ogol em 6 jogos (ex.: AS Monaco x Olympique Lyon: base 1980-12-06, ogol 1980-12-07); fica a da base
+- 6 jogos com a data do transfermarkt e do ogol 1 ou 2 dias diferente da base: fica a base (decisão PE-53; lista na seção "Datas com 1 ou 2 dias de diferença")
 
 ### 1981/82
 
@@ -685,6 +703,7 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 - tabela publicada x jogos (Wikipédia) — Olympique Marseille tabela [38, 22, 10, 6, 71, 36, 53] jogos [38, 22, 9, 7, 71, 36, 53]
 - tabela publicada x jogos (Wikipédia) — Valenciennes FC tabela [38, 9, 12, 17, 42, 56, 29] jogos [38, 9, 11, 18, 42, 56, 29]
 - título não atribuído (lista de campeões da Wikipédia); Olympique de Marseille terminou em 1º
+- 1 jogos com hora só no ogol, fora das temporadas em que ela foi conferida (1996/97 e de 2001/02 em diante; ver as regras): ficam sem hora
 
 ### 1993/94
 
@@ -1130,7 +1149,7 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 
 ### 1995/96
 
-- sem ocorrências
+- 4 jogos com hora só no ogol, fora das temporadas em que ela foi conferida (1996/97 e de 2001/02 em diante; ver as regras): ficam sem hora
 
 ### 1996/97
 
@@ -1169,19 +1188,24 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 - placar diferente na matriz da RSSSF — OGC Nice x Stade Rennes: base 3-1, RSSSF 0-1
 - placar diferente na matriz da RSSSF — OGC Nice x RC Strasbourg: base 1-1, RSSSF 3-1
 - placar diferente na matriz da RSSSF — RC Strasbourg x Stade Rennes: base 3-0, RSSSF 0-1
+- 39 jogos com a data do transfermarkt e do ogol 1 ou 2 dias diferente da base: fica a base (decisão PE-53; lista na seção "Datas com 1 ou 2 dias de diferença")
 
 ### 1997/98
 
 - 1 datas corrigidas: o transfermarkt e o ogol concordam contra a base (lista em data/coleta/fra-1/correcoes/datas.csv)
 - data diferente no ogol em 26 jogos (ex.: Toulouse FC x Stade Rennes: base 1997-08-01, ogol 1997-08-02); fica a da base
+- 277 jogos com hora só no ogol, fora das temporadas em que ela foi conferida (1996/97 e de 2001/02 em diante; ver as regras): ficam sem hora
+- 26 jogos com a data do transfermarkt e do ogol 1 ou 2 dias diferente da base: fica a base (decisão PE-53; lista na seção "Datas com 1 ou 2 dias de diferença")
 
 ### 1998/99
 
 - data diferente no ogol em 2 jogos (ex.: Stade Rennes x AJ Auxerre: base 1998-08-07, ogol 1998-08-08); fica a da base
+- 215 jogos com hora só no ogol, fora das temporadas em que ela foi conferida (1996/97 e de 2001/02 em diante; ver as regras): ficam sem hora
+- 2 jogos com a data do transfermarkt e do ogol 1 ou 2 dias diferente da base: fica a base (decisão PE-53; lista na seção "Datas com 1 ou 2 dias de diferença")
 
 ### 1999/00
 
-- sem ocorrências
+- 1 jogos com hora só no ogol, fora das temporadas em que ela foi conferida (1996/97 e de 2001/02 em diante; ver as regras): ficam sem hora
 
 ### 2000/01
 
@@ -1189,6 +1213,7 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 - resultado do tribunal: FC Metz x Stade Rennes fica 0-2 (base 2-2) — o Metz escalou o goleiro Mondragón irregularmente: 0-2 para o Rennes (RSSSF)
 - placar diferente no football-data — AS Saint-Etienne x Toulouse FC: base 0-0, football-data 1-0
 - placar diferente no football-data — FC Metz x Stade Rennes: base 0-2, football-data 2-2
+- 2 jogos com a hora do ogol à meia-noite de Paris ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 2001/02
 
@@ -1421,6 +1446,113 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 - a base não fecha nesta temporada (0 jogos): montada pelo calendário do ogol (306 jogos), com 0 jogos da base
 - 306 jogos só no ogol, que entram com o placar do ogol: Stade Rennes 1-0 Olympique Marseille (2025-08-15); RC Lens 0-1 Olympique Lyon (2025-08-16); AS Monaco 3-1 Le Havre AC (2025-08-16); OGC Nice 0-1 Toulouse FC (2025-08-16); Stade Brest 3-3 Lille OSC (2025-08-17); AJ Auxerre 1-0 FC Lorient (2025-08-17) ...
 - ESPN com 305 de 306 jogos (ex. sem ESPN: FC Nantes x Toulouse FC, 2026-05-17)
+- 1 jogos com a hora do football-data diferente da ESPN e do ogol, que concordam entre si: fica a da ESPN
+
+## Datas com 1 ou 2 dias de diferença
+
+Nos 99 jogos abaixo, de 1948/49 a 1998/99, o transfermarkt e o ogol concordam entre si numa data 1 ou 2 dias diferente da base (engsoccerdata). A data fica a da base (decisão PE-53 do Guilherme, 24/12/2026; revisão FR-009): a 3ª fonte tentada, os artigos de temporada dos clubes na Wikipédia fr, casa só 6 jogos e fica com o transfermarkt e o ogol em 3, com a base em 2 e com nenhum dos dois em 1; o site oficial (ligue1.fr) não tem as fichas. Lista em `data/coleta/fra-1/correcoes/datas_1_2_dias.csv`.
+
+| Temporada | Jogo | Base | transfermarkt | ogol | 3ª fonte |
+|---|---|---|---|---|---|
+| 1948/49 | Colmar x Nice | 1949-04-14 | 1949-04-15 | 1949-04-15 | — |
+| 1951/52 | Nîmes x Saint-Étienne | 1952-01-27 | 1952-01-26 | 1952-01-26 | — |
+| 1951/52 | Rennes x Saint-Étienne | 1952-03-30 | 1952-03-29 | 1952-03-29 | — |
+| 1953/54 | Stade Français x Strasbourg | 1953-11-22 | 1953-11-21 | 1953-11-21 | — |
+| 1953/54 | Saint-Étienne x CO Roubaix-Tourcoing | 1954-01-31 | 1954-01-30 | 1954-01-30 | — |
+| 1953/54 | Saint-Étienne x Nice | 1954-03-11 | 1954-03-10 | 1954-03-10 | — |
+| 1955/56 | Saint-Étienne x Monaco | 1956-04-02 | 1956-04-01 | 1956-04-01 | — |
+| 1955/56 | Nîmes x Strasbourg | 1956-05-20 | 1956-05-19 | 1956-05-19 | — |
+| 1955/56 | Racing Paris x Sedan | 1956-06-03 | 1956-06-02 | 1956-06-02 | — |
+| 1960/61 | Lens x Monaco | 1960-08-21 | 1960-08-20 | 1960-08-20 | — |
+| 1960/61 | Limoges x FC Nancy (1935) | 1960-08-21 | 1960-08-20 | 1960-08-20 | — |
+| 1960/61 | Racing Paris x Le Havre | 1960-08-21 | 1960-08-20 | 1960-08-20 | — |
+| 1960/61 | Rouen x Lyon | 1960-09-03 | 1960-09-04 | 1960-09-04 | — |
+| 1960/61 | Monaco x Rouen | 1960-09-10 | 1960-09-11 | 1960-09-11 | — |
+| 1960/61 | Stade Français x Nice | 1960-09-17 | 1960-09-18 | 1960-09-18 | — |
+| 1960/61 | Monaco x Lens | 1960-12-24 | 1960-12-25 | 1960-12-25 | — |
+| 1960/61 | Reims x Nice | 1961-06-03 | 1961-06-04 | 1961-06-04 | — |
+| 1965/66 | Lille x Valenciennes | 1966-04-23 | 1966-04-24 | 1966-04-24 | — |
+| 1967/68 | Aix-en-Provence x Saint-Étienne | 1968-02-17 | 1968-02-18 | 1968-02-18 | — |
+| 1967/68 | Angers x Sochaux | 1968-02-17 | 1968-02-18 | 1968-02-18 | — |
+| 1967/68 | Lille x Bordeaux | 1968-02-17 | 1968-02-18 | 1968-02-18 | — |
+| 1967/68 | Lyon x Metz | 1968-02-17 | 1968-02-18 | 1968-02-18 | — |
+| 1967/68 | Rennes x Sedan | 1968-02-17 | 1968-02-18 | 1968-02-18 | — |
+| 1967/68 | Valenciennes x Olympique de Marseille | 1968-02-17 | 1968-02-18 | 1968-02-18 | — |
+| 1976/77 | PSG x Metz | 1976-11-20 | 1976-11-21 | 1976-11-21 | — |
+| 1978/79 | Bastia x Lille | 1979-05-25 | 1979-05-26 | 1979-05-26 | — |
+| 1980/81 | Monaco x Lyon | 1980-12-06 | 1980-12-07 | 1980-12-07 | — |
+| 1980/81 | Strasbourg x Valenciennes | 1980-12-14 | 1980-12-13 | 1980-12-13 | — |
+| 1980/81 | Bordeaux x Nîmes | 1981-01-24 | 1981-01-25 | 1981-01-25 | — |
+| 1980/81 | PSG x Monaco | 1981-01-24 | 1981-01-25 | 1981-01-25 | — |
+| 1980/81 | Nancy x Lens | 1981-01-24 | 1981-01-25 | 1981-01-25 | — |
+| 1980/81 | Nice x Laval | 1981-01-24 | 1981-01-25 | 1981-01-25 | — |
+| 1996/97 | Nantes x Monaco | 1996-08-11 | 1996-08-09 | 1996-08-09 | Wikipédia fr (Saison 1996-1997 du FC Nantes): 1996-08-10 |
+| 1996/97 | Olympique de Marseille x Lyon | 1996-08-11 | 1996-08-10 | 1996-08-10 | — |
+| 1996/97 | Caen x Lens | 1996-08-11 | 1996-08-10 | 1996-08-10 | — |
+| 1996/97 | Bastia x Rennes | 1996-08-11 | 1996-08-10 | 1996-08-10 | — |
+| 1996/97 | Nancy x Cannes | 1996-08-11 | 1996-08-10 | 1996-08-10 | — |
+| 1996/97 | Nice x Auxerre | 1996-08-11 | 1996-08-10 | 1996-08-10 | — |
+| 1996/97 | Strasbourg x PSG | 1996-08-11 | 1996-08-10 | 1996-08-10 | — |
+| 1996/97 | Bordeaux x Le Havre | 1996-08-11 | 1996-08-10 | 1996-08-10 | — |
+| 1996/97 | Lille x Metz | 1996-08-11 | 1996-08-10 | 1996-08-10 | — |
+| 1996/97 | Guingamp x Montpellier | 1996-08-11 | 1996-08-10 | 1996-08-10 | — |
+| 1996/97 | Monaco x Montpellier | 1996-08-17 | 1996-08-15 | 1996-08-15 | — |
+| 1996/97 | Lens x Nancy | 1996-08-17 | 1996-08-16 | 1996-08-16 | — |
+| 1996/97 | Auxerre x Lille | 1996-08-17 | 1996-08-16 | 1996-08-16 | — |
+| 1996/97 | PSG x Caen | 1996-08-17 | 1996-08-16 | 1996-08-16 | — |
+| 1996/97 | Bastia x Guingamp | 1996-08-17 | 1996-08-16 | 1996-08-16 | — |
+| 1996/97 | Le Havre x Olympique de Marseille | 1996-08-17 | 1996-08-16 | 1996-08-16 | — |
+| 1996/97 | Cannes x Nantes | 1996-08-17 | 1996-08-16 | 1996-08-16 | Wikipédia fr (Saison 1996-1997 du FC Nantes): 1996-08-16 |
+| 1996/97 | Metz x Bordeaux | 1996-08-17 | 1996-08-16 | 1996-08-16 | — |
+| 1996/97 | Lyon x Strasbourg | 1996-08-17 | 1996-08-16 | 1996-08-16 | — |
+| 1996/97 | Rennes x Nice | 1996-08-17 | 1996-08-16 | 1996-08-16 | — |
+| 1996/97 | Lens x Montpellier | 1996-08-28 | 1996-08-26 | 1996-08-26 | — |
+| 1996/97 | PSG x Nantes | 1996-08-28 | 1996-08-26 | 1996-08-26 | Wikipédia fr (Saison 1996-1997 du FC Nantes): 1996-08-28 |
+| 1996/97 | Bastia x Lille | 1996-08-28 | 1996-08-26 | 1996-08-26 | — |
+| 1996/97 | Cannes x Monaco | 1996-08-28 | 1996-08-26 | 1996-08-26 | — |
+| 1996/97 | Metz x Strasbourg | 1996-08-28 | 1996-08-26 | 1996-08-26 | — |
+| 1996/97 | Lyon x Nancy | 1996-08-28 | 1996-08-26 | 1996-08-26 | — |
+| 1996/97 | Nice x Guingamp | 1996-08-28 | 1996-08-26 | 1996-08-26 | — |
+| 1996/97 | Rennes x Bordeaux | 1996-08-28 | 1996-08-26 | 1996-08-26 | — |
+| 1996/97 | Le Havre x Caen | 1996-08-28 | 1996-08-26 | 1996-08-26 | — |
+| 1996/97 | Le Havre x Lens | 1996-10-01 | 1996-10-02 | 1996-10-02 | — |
+| 1996/97 | Metz x PSG | 1996-10-12 | 1996-10-11 | 1996-10-11 | — |
+| 1996/97 | Auxerre x Lens | 1996-10-12 | 1996-10-11 | 1996-10-11 | — |
+| 1996/97 | Bastia x Monaco | 1996-10-12 | 1996-10-11 | 1996-10-11 | — |
+| 1996/97 | Strasbourg x Guingamp | 1996-10-12 | 1996-10-11 | 1996-10-11 | — |
+| 1996/97 | Bordeaux x Nancy | 1996-10-12 | 1996-10-11 | 1996-10-11 | — |
+| 1996/97 | Le Havre x Lyon | 1996-10-12 | 1996-10-11 | 1996-10-11 | — |
+| 1996/97 | Lille x Nantes | 1996-10-12 | 1996-10-11 | 1996-10-11 | Wikipédia fr (Saison 1996-1997 du FC Nantes): 1996-10-12 |
+| 1996/97 | Olympique de Marseille x Caen | 1996-10-12 | 1996-10-11 | 1996-10-11 | — |
+| 1996/97 | Nice x Montpellier | 1996-10-12 | 1996-10-11 | 1996-10-11 | — |
+| 1997/98 | Toulouse x Rennes | 1997-08-01 | 1997-08-02 | 1997-08-02 | — |
+| 1997/98 | Bordeaux x Monaco | 1997-08-01 | 1997-08-02 | 1997-08-02 | — |
+| 1997/98 | Rennes x Lyon | 1997-08-08 | 1997-08-07 | 1997-08-07 | — |
+| 1997/98 | Auxerre x PSG | 1997-08-08 | 1997-08-07 | 1997-08-07 | — |
+| 1997/98 | Metz x Bordeaux | 1997-08-09 | 1997-08-08 | 1997-08-08 | — |
+| 1997/98 | Olympique de Marseille x Nantes | 1997-08-09 | 1997-08-08 | 1997-08-08 | Wikipédia fr (Saison 1997-1998 du FC Nantes): 1997-08-08 |
+| 1997/98 | Bastia x Guingamp | 1997-08-09 | 1997-08-08 | 1997-08-08 | — |
+| 1997/98 | Cannes x Toulouse | 1997-08-09 | 1997-08-08 | 1997-08-08 | — |
+| 1997/98 | Strasbourg x Lens | 1997-08-09 | 1997-08-08 | 1997-08-08 | — |
+| 1997/98 | Le Havre x Montpellier | 1997-08-09 | 1997-08-08 | 1997-08-08 | — |
+| 1997/98 | Monaco x Châteauroux | 1997-08-09 | 1997-08-08 | 1997-08-08 | — |
+| 1997/98 | PSG x Olympique de Marseille | 1997-11-09 | 1997-11-08 | 1997-11-08 | — |
+| 1997/98 | Le Havre x Lens | 1997-12-06 | 1997-12-05 | 1997-12-05 | — |
+| 1997/98 | Rennes x Bordeaux | 1997-12-06 | 1997-12-05 | 1997-12-05 | — |
+| 1997/98 | Strasbourg x Guingamp | 1997-12-06 | 1997-12-05 | 1997-12-05 | — |
+| 1997/98 | Bastia x Toulouse | 1997-12-07 | 1997-12-06 | 1997-12-06 | — |
+| 1997/98 | Olympique de Marseille x Montpellier | 1997-12-07 | 1997-12-06 | 1997-12-06 | — |
+| 1997/98 | Metz x Monaco | 1997-12-19 | 1997-12-18 | 1997-12-18 | — |
+| 1997/98 | Le Havre x Nantes | 1997-12-19 | 1997-12-18 | 1997-12-18 | — |
+| 1997/98 | Nantes x Lens | 1998-01-11 | 1998-01-10 | 1998-01-10 | — |
+| 1997/98 | Nantes x Guingamp | 1998-01-24 | 1998-01-25 | 1998-01-25 | — |
+| 1997/98 | Lyon x Auxerre | 1998-01-24 | 1998-01-25 | 1998-01-25 | — |
+| 1997/98 | Cannes x Nantes | 1998-02-05 | 1998-02-04 | 1998-02-04 | Wikipédia fr (Saison 1997-1998 du FC Nantes): 1998-02-04 |
+| 1997/98 | Le Havre x Châteauroux | 1998-02-05 | 1998-02-04 | 1998-02-04 | — |
+| 1997/98 | Lyon x Nantes | 1998-03-07 | 1998-03-06 | 1998-03-06 | — |
+| 1997/98 | Metz x Olympique de Marseille | 1998-03-07 | 1998-03-06 | 1998-03-06 | — |
+| 1998/99 | Rennes x Auxerre | 1998-08-07 | 1998-08-08 | 1998-08-08 | — |
+| 1998/99 | Auxerre x Olympique de Marseille | 1998-12-03 | 1998-12-04 | 1998-12-04 | — |
 
 ## Identidade dos clubes
 

@@ -4,12 +4,12 @@ Gerado por `python coleta/and-1/importar.py`. Pacote em `data/coleta/and-1/pacot
 
 **Edições:** 32, de 1994/95 a 2025/26: a lista inteira de campeões da RSSSF (andochamp.html), os 32 títulos da Primera Divisió (opção B e identidade 1, Guilherme, 23/12/2026). 1994/95 é o título amador de antes da liga da FAF, que a federação reconhece: só o campeão (FC Santa Coloma). 1995/96, a 1ª temporada da FAF: só a tabela final. Desde 1996/97, os jogos. Ficam de fora a barragem com a Segona Divisió (Partit de Promoció) e 2026/27.
 
-**Total:** 2810 jogos (2705 com data, 1472 com hora, 2730 com rodada), 10044 gols, nenhum com o autor, 31 clubes. Sem a ESPN e sem o football-data (não têm a liga andorrana): sem cartões.
+**Total:** 2810 jogos (2705 com data, 1466 com hora, 2730 com rodada), 10044 gols, nenhum com o autor, 31 clubes. Sem a ESPN e sem o football-data (não têm a liga andorrana): sem cartões.
 
 **Fontes:**
 - Wikipédia (en): a matriz de resultados de cada fase (a base dos jogos de 1996/97 a 2025/26) e as tabelas (ordem oficial, punições, notas); a ficha e a tabela "Top scorers" dos artigos para os artilheiros (só desde 2011/12: antes os artigos não os trazem);
 - RSSSF: a página de cada temporada (tablesa/ando96.html a ando09.html, ando2010.html a ando2026.html): as tabelas de cada fase e os jogos rodada a rodada (a rodada e a data, `casar_rsssf`: em 1996/97 a data da rodada quando a página a dá, em 1997/98 só as rodadas 12 a 22, desde 1998/99 todas; 2011/12 só com as tabelas cruzadas e 2025/26 só com a tabela, sem as rodadas); o 3º placar, quando a matriz não fecha com as tabelas; a lista de campeões (andochamp.html) e as tabelas de 1995/96 a 1998/99 (andohist.html). Páginas em cp1252 (as antigas) ou UTF-8;
-- ogol (zerozero, "liga-andorra"): desde 2008/09, a data, a hora (a do ogol, sem converter) e a rodada, pelo par e pelo placar (`casar_ogol`), e a conferência dos placares; em 2008/09 e 2009/10 o ogol só tem a 1ª fase, e as edições de 1995/96 a 2007/08 vêm vazias. Em 2017/18 o artigo da Wikipédia não tem as matrizes dos grupos finais: os 24 jogos deles vêm do ogol. Calendários em `data/cache/ogol-and-1/`.
+- ogol (zerozero, "liga-andorra"): desde 2008/09, a data, a hora (a do ogol, que vem no horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e a rodada, pelo par e pelo placar (`casar_ogol`), e a conferência dos placares; em 2008/09 e 2009/10 o ogol só tem a 1ª fase, e as edições de 1995/96 a 2007/08 vêm vazias. Em 2017/18 o artigo da Wikipédia não tem as matrizes dos grupos finais: os 24 jogos deles vêm do ogol. Calendários em `data/cache/ogol-and-1/`.
 
 **Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. A matriz é a base também nos anos do ogol (como no mda-1 desde 2022/23), porque o ogol não separa as fases (a 1ª fase em três turnos de 2016/17 a 2021/22; os grupos finais como "POff" e "POut", sem rodada). Placar diferente: fica o da RSSSF (`casar_rsssf`) ou o do ogol (`testar_ogol`) só quando fecha melhor com as tabelas. Mando invertido na matriz: fica o do ogol quando as rodadas da RSSSF o confirmam (2022/23, 2023/24); com a RSSSF ao contrário da matriz e sem o ogol (1996/97, 2001/02, 2003/04), fica o da matriz, com a rodada e a data da RSSSF. Jogo a mais na matriz (2025/26, as células repetidas): sai quando o ogol tem a fase inteira sem ele e as tabelas fecham sem ele. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo (D-18: fusão, desistência, dissolução e exclusão não são queda; `NAO_REBAIXADOS`, com a fonte); até 1998/99 não havia rebaixamento (a Segona Divisió é de 1999). Os resultados anulados (1999/00 CE Benito, 2025/26 Pas de la Casa) ficam fora do pacote, como na tabela oficial (`FORA_ANULADOS`), com a nota na edição. 2024/25 Penya Encarnada x Atlètic Club: derrota para os dois (`DERROTA_DOIS`), com os 3 gols contra de cada um, que as tabelas contam. 3 pontos por vitória em todas as edições.
 
@@ -160,6 +160,7 @@ Gerado por `python coleta/and-1/importar.py`. Pacote em `data/coleta/and-1/pacot
 
 ### 2012/13
 
+- 3 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - ogol: 77 jogos da matriz com o mesmo par e placar no ogol (data, hora e rodada do ogol), 3 pelo par só
 - placar diferente no ogol — Encamp x Principat (2012-12-16): ogol 3-0, matriz da Wikipédia 1-6
 - placar diferente no ogol — FC Santa Coloma x Engordany (2013-01-13): ogol 2-0, matriz da Wikipédia 2-1
@@ -170,6 +171,7 @@ Gerado por `python coleta/and-1/importar.py`. Pacote em `data/coleta/and-1/pacot
 
 ### 2013/14
 
+- 3 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - ogol: 80 jogos da matriz com o mesmo par e placar no ogol (data, hora e rodada do ogol), 0 pelo par só
 - RSSSF rodada a rodada: 80 de 80 jogos da matriz com a rodada (80 com a data)
 

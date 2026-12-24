@@ -15,7 +15,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Fontes:**
 
-- ogol (zerozero): base dos jogos, com data, hora e rodada; calendários em `data/cache/ogol-ukr-1/` (a primavera de 1992 é a edição "1991/92" do ogol);
+- ogol (zerozero): base dos jogos, com data, hora (no horário de Brasília; no pacote, a hora local da Ucrânia) e rodada; calendários em `data/cache/ogol-ukr-1/` (a primavera de 1992 é a edição "1991/92" do ogol);
 - Wikipédia (en): matriz de resultados (conferência jogo a jogo e os jogos que o ogol não tem), tabelas (ordem oficial, punições, notas) e a lista de campeões ("List of Ukrainian football champions", com os artilheiros);
 - RSSSF: a página de cada temporada (tableso/oekrYY.html; a tabela, conferida com a da Wikipédia), a final e a disputa do 3º lugar de 1992 e a lista de campeões (oekrchamp.html).
 
@@ -37,7 +37,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 2300 | 100% | 0% | 92% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 2284 | 100% | 62% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 2284 | 100% | 59% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 2075 | 99% | 98% | 99% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 1285 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 

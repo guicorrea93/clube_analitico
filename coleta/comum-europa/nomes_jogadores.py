@@ -10,6 +10,7 @@ ficam com uma grafia só, a de mais letras acentuadas; DOIS_JOGADORES guarda as 
 """
 from __future__ import annotations
 
+import html
 import re
 import unicodedata
 from collections import Counter, defaultdict
@@ -120,6 +121,8 @@ NOMES_JOGADORES = {
     'de Lemos Faria Marco Paulo': 'Marco Paulo',
     # RC5-044: grafias que sobram depois de consertar os caracteres do cp1252 (o "(" da RSSSF do por-1)
     '(Meyong': 'Meyong',
+    # a grafia da Wikipédia; a ESPN dá "Son Heung-Min", e a regra RC4-015 a levava para o artilheiro (24/12/2026)
+    'Son Heung-Min': 'Son Heung-min',
 }
 
 # RC5-044: caracteres de controle do cp1252 lidos como latin-1 nas fichas do ogol e na RSSSF ("Salihamidić",
@@ -129,6 +132,13 @@ _APOSTROFOS = str.maketrans({"’": "'", "´": "'", "`": "'", "‘": "'"})
 
 
 def _consertar(nome: str) -> str:
+    if "&" in nome:   # entidades HTML da ESPN ("&#304;Brahim"): a letra que vem depois é resto da caixa alta (RC5-131)
+        nome = html.unescape(re.sub(r"(&#?\w+;)([A-Z])(?=[a-z])", lambda m: m.group(1) + m.group(2).lower(), nome))
+    if re.search(r"[ÂÃ][\x80-\xbf]", nome):   # UTF-8 lido como latin-1 ("SuÃ¡rez" -> "Suárez"; RC5-131)
+        try:
+            nome = nome.encode("latin-1").decode("utf-8")
+        except (UnicodeEncodeError, UnicodeDecodeError):
+            pass
     s = "".join(_CP1252.get(c, c) for c in nome).translate(_APOSTROFOS)
     return re.sub(r"\s+", " ", s).strip()
 

@@ -4,18 +4,18 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 
 **Edições:** 129, de 1890/91 a 2025/26: Scottish Football League e Division One (até 1974/75), Premier Division (1975/76-1997/98), Scottish Premier League (1998/99-2012/13) e Scottish Premiership. Sem 1939/40-1945/46 (guerra: o campeonato de 1939/40 parou na 5ª rodada e os seguintes foram ligas regionais não oficiais).
 
-**Total:** 33076 jogos, 105133 gols, 14565 gols com autor (ESPN), 19812 cartões, 46 clubes.
+**Total:** 33076 jogos, 105133 gols, 14565 gols com autor (ESPN), 19812 cartões, 46 clubes. 5878 jogos com hora local do Reino Unido: 1546 pelo football-data, 4094 pela ESPN e 238 pelo ogol.
 
 **Fontes:**
-- ogol (zerozero): base dos jogos de todas as temporadas, com a rodada oficial; calendários guardados em `data/cache/ogol-sco-1/` para os escudos (com 2026/27, baixado só para saber quem caiu em 2025/26);
+- ogol (zerozero): base dos jogos de todas as temporadas, com a rodada oficial; hora (no horário de Brasília) dos jogos sem football-data e sem ESPN, de 2000/01 em diante; calendários guardados em `data/cache/ogol-sco-1/` para os escudos (com 2026/27, baixado só para saber quem caiu em 2025/26);
 - RSSSF: tabela final de 1890/91 a 1998/99 (scothist.html) e da página de cada temporada depois; lista de campeões e de artilheiros (com o clube);
 - engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): conferência de placar de 1994/95 a 2024/25;
-- football-data.co.uk: de 1994/95 em diante confere o placar; hora (2019/20+), árbitro e estatísticas por time;
-- ESPN (liga `sco.1`): hora, estádio, público, gols e cartões com minuto e jogador, nas temporadas que ela cobre;
+- football-data.co.uk: de 1994/95 em diante confere o placar; hora (2019/20+, no horário do Reino Unido), árbitro e estatísticas por time;
+- ESPN (liga `sco.1`): hora (UTC), estádio, público, gols e cartões com minuto e jogador, nas temporadas que ela cobre;
 - Wikipédia (en): tabela final de cada temporada (ordem oficial e punições) e lista oficial de rebaixados;
 - fitbastats.com (resultados de cada clube por temporada): data dos jogos que o ogol tem sem o dia (1890/91 e 1894/95) e dos jogos em que o ogol põe um clube em 2 jogos no mesmo dia (SCO1-001, SCO1-002).
 
-**Regras:** o placar é o do ogol; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). O mesmo par se enfrenta 2, 3 ou 4 vezes por temporada: as outras fontes são casadas pelo par e pela data mais próxima. Desde 2000/01 a liga se divide em dois grupos de 6 depois da 33ª rodada; na classificação rodada a rodada, o grupo de cima fica nas 6 primeiras posições a partir da 34ª. Gols da ESPN só entram quando a soma bate com o placar. Hora local (Reino Unido). Rebaixado = clube que não está na 1ª divisão na temporada seguinte; até 1920/21 não havia rebaixamento (os últimos pediam reeleição à liga). 2 pontos por vitória até 1993/94, 3 a partir de 1994/95.
+**Regras:** o placar é o do ogol; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). O mesmo par se enfrenta 2, 3 ou 4 vezes por temporada: as outras fontes são casadas pelo par e pela data mais próxima. Desde 2000/01 a liga se divide em dois grupos de 6 depois da 33ª rodada; na classificação rodada a rodada, o grupo de cima fica nas 6 primeiras posições a partir da 34ª. Gols da ESPN só entram quando a soma bate com o placar. Hora local do Reino Unido (decisão PE-T1): a do football-data, que vem no horário do Reino Unido; senão a da ESPN, em UTC, quando cai no dia do jogo; senão a do ogol, que vem no horário de Brasília, quando o ogol dá o mesmo dia; todas convertidas com `coleta/comum-europa/fuso.py`. O 00:00 do ogol é hora desconhecida e fica sem hora (cru, ou já convertido para Brasília, quando passa da meia-noite no Reino Unido). A hora do ogol só entra de 2000/01 em diante: de 2001/02 em diante ela foi conferida com a do football-data e a da ESPN (5.536 de 5.619 jogos iguais); 2000/01 só tem a do ogol, que dá as 15:00 de sábado na maioria dos jogos; antes, o ogol quase só tem o 00:00. Rebaixado = clube que não está na 1ª divisão na temporada seguinte; até 1920/21 não havia rebaixamento (os últimos pediam reeleição à liga). 2 pontos por vitória até 1993/94, 3 a partir de 1994/95.
 
 **Desempate:** para cada temporada, o critério calculado que reproduz a ordem oficial (confronto direto em 58, saldo de gols em 54, média de gols em 11); é ele que ordena a classificação rodada a rodada.
 
@@ -760,6 +760,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 ### 1986/87
 
 - placar diferente na matriz da Wikipédia — Aberdeen x Clydebank: ogol 1-1, 5-0; Wikipédia 1-1, 4-0
+- 1 jogos com a hora do ogol à meia-noite no Reino Unido ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 1987/88
 
@@ -796,10 +797,11 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 - placar diferente na matriz da Wikipédia — Dundee United x Aberdeen: ogol 1-4, 2-2; Wikipédia 2-2, 3-0
 - placar diferente na matriz da Wikipédia — Dundee United x Airdrieonians: ogol 0-0, 3-0; Wikipédia 0-0, 1-4
 - placar diferente na matriz da Wikipédia — St Johnstone x Dundee: ogol 1-1, 4-4; Wikipédia 1-1, 4-0
+- 27 jogos com a hora do ogol à meia-noite no Reino Unido ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 1993/94
 
-- sem ocorrências
+- 1 jogos com a hora do ogol à meia-noite no Reino Unido ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 1994/95
 
@@ -830,7 +832,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 
 ### 1998/99
 
-- sem ocorrências
+- 69 jogos com a hora do ogol à meia-noite no Reino Unido ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 1999/00
 
@@ -869,7 +871,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 
 ### 2005/06
 
-- sem ocorrências
+- 1 jogos com a hora do ogol à meia-noite no Reino Unido ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 2006/07
 
@@ -1033,6 +1035,7 @@ Gerado por `python coleta/sco-1/importar.py`. Pacote em `data/coleta/sco-1/pacot
 - placar diferente na matriz da Wikipédia — St Mirren x Hibernian: ogol 0-0, 2-2, 3-0; Wikipédia 2-2
 - placar diferente na matriz da Wikipédia — St Mirren x Rangers: ogol 2-1, 2-2; Wikipédia 2-2
 - matriz da Wikipédia com 30 placares (ogol 228 jogos)
+- 1 jogos com a hora do football-data diferente da ESPN e do ogol, que concordam entre si: fica a da ESPN
 
 ### 2025/26
 

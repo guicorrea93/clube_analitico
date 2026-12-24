@@ -451,6 +451,7 @@ Gerado por `python coleta/esp-1/importar.py`. Pacote em `data/coleta/esp-1/pacot
 
 - ESPN com 375 de 380 jogos (ex. sem ESPN: UD Las Palmas x Espanyol Barcelona, 2001-10-14)
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF Athletic Bilbao, Wikipédia Sevilla FC); fica a da Wikipédia
+- hora da ESPN sem valor (00:00 do Pacífico, 2001-10-07T07:00Z) em Valencia CF x Villarreal CF (2001-10-07): sem hora (a do ogol também não é de jogo)
 - artilheiro: contagem oficial da liga Diego Tristán com 20 gols; o Pichichi (Marca) deu Diego Tristán com 21 gols. Fica a contagem oficial
 
 ### 2002/03
@@ -472,6 +473,18 @@ Gerado por `python coleta/esp-1/importar.py`. Pacote em `data/coleta/esp-1/pacot
 - placar corrigido: CA Osasuna x Albacete de 4-2 para 3-2 — o engsoccerdata traz 4-2; ogol, football-data, ESPN e as tabelas da RSSSF e da Wikipédia trazem 3-2
 - Real Madrid x Real Sociedad: começou em 12/12/2004 e foi suspenso aos 88 minutos, com 1-1 (ameaça de bomba); completado em 05/01/2005
 - ESPN com 378 de 380 jogos (ex. sem ESPN: Real Sociedad x FC Barcelona, 2005-05-28)
+- hora da ESPN sem valor (00:00 do Pacífico, 2004-08-28T07:00Z) em Atletico Madrid x Malaga CF (2004-08-28): fica a do ogol (15:00 de Brasília = 20:00 local)
+- hora da ESPN sem valor (00:00 do Pacífico, 2004-08-28T07:00Z) em CD Numancia x Real Betis (2004-08-28): fica a do ogol (15:00 de Brasília = 20:00 local)
+- hora da ESPN sem valor (00:00 do Pacífico, 2004-08-28T07:00Z) em Espanyol Barcelona x Deportivo La Coruna (2004-08-28): fica a do ogol (17:00 de Brasília = 22:00 local)
+- hora da ESPN sem valor (00:00 do Pacífico, 2004-08-29T07:00Z) em CA Osasuna x Athletic Bilbao (2004-08-29): fica a do ogol (14:30 de Brasília = 19:30 local)
+- hora da ESPN sem valor (00:00 do Pacífico, 2004-08-29T07:00Z) em RCD Mallorca x Real Madrid (2004-08-29): fica a do ogol (14:30 de Brasília = 19:30 local)
+- hora da ESPN sem valor (00:00 do Pacífico, 2004-08-29T07:00Z) em Racing Santander x FC Barcelona (2004-08-29): fica a do ogol (16:30 de Brasília = 21:30 local)
+- hora da ESPN sem valor (00:00 do Pacífico, 2004-08-29T07:00Z) em Real Sociedad x Levante UD (2004-08-29): fica a do ogol (14:30 de Brasília = 19:30 local)
+- hora da ESPN sem valor (00:00 do Pacífico, 2004-08-29T07:00Z) em Real Zaragoza x Getafe CF (2004-08-29): fica a do ogol (14:30 de Brasília = 19:30 local)
+- hora da ESPN sem valor (00:00 do Pacífico, 2004-08-29T07:00Z) em Sevilla FC x Albacete (2004-08-29): fica a do ogol (14:30 de Brasília = 19:30 local)
+- hora da ESPN sem valor (00:00 do Pacífico, 2004-12-19T08:00Z) em Villarreal CF x Malaga CF (2004-12-19): fica a do ogol (14:00 de Brasília = 17:00 local)
+- hora da ESPN sem valor (00:00 do Pacífico, 2005-01-16T08:00Z) em CA Osasuna x Valencia CF (2005-01-16): fica a do ogol (14:00 de Brasília = 17:00 local)
+- hora da ESPN sem valor (00:00 do Pacífico, 2005-02-06T08:00Z) em Albacete x Real Zaragoza (2005-02-06): fica a do ogol (14:00 de Brasília = 17:00 local)
 - gols da ESPN não batem com o placar — Villarreal CF 3-2 Atletico Madrid: ESPN 2-2 (descartados)
 - gols da ESPN não batem com o placar — Espanyol Barcelona 1-3 Sevilla FC: ESPN 2-3 (descartados)
 - gols da ESPN não batem com o placar — Albacete 1-2 Malaga CF: ESPN 1-3 (descartados)

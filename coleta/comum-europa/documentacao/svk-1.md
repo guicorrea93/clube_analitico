@@ -15,7 +15,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Fontes:**
 
-- ogol (zerozero, "liga-eslovaca"): base dos jogos desde 2002/03, com data, hora e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-svk-1/`;
+- ogol (zerozero, "liga-eslovaca"): base dos jogos desde 2002/03, com data, hora (no horário de Brasília; no pacote, a hora local da Eslováquia) e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-svk-1/`;
 - Wikipédia (en): matriz de resultados (base dos jogos de 1993/94 a 2001/02, sem datas; depois, conferência jogo a jogo) e tabelas (ordem oficial, punições, notas);
 - RSSSF: a página de cada temporada (tabless/slowYY.html; a tabela, conferida com a da Wikipédia), a lista de campeões (slowchamp.html) e a de artilheiros (slowtops.html).
 
@@ -37,7 +37,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 1536 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 1862 | 81% | 59% | 81% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 1862 | 81% | 55% | 81% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 1902 | 100% | 97% | 92% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 1164 | 100% | 100% | 73% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 

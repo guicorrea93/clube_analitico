@@ -15,7 +15,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Fontes:**
 
-- ogol (zerozero, "liga-cazaque"): base dos jogos desde 2007, com data, hora (a que o ogol dá, sem converter o fuso) e rodada (as edições de 1992 a 2006 vêm vazias); calendários em `data/cache/ogol-kaz-1/`. 2020: os jogos "ANU" (a tabela cancelada pela covid e os 2 do Ertis) ficam fora; 2024: os 26 "ANU" do FK Aksu, que não jogou, também (`ANU_FORA`);
+- ogol (zerozero, "liga-cazaque"): base dos jogos desde 2007, com data, hora (convertida do horário de Brasília para a hora local) e rodada (as edições de 1992 a 2006 vêm vazias); calendários em `data/cache/ogol-kaz-1/`. 2020: os jogos "ANU" (a tabela cancelada pela covid e os 2 do Ertis) ficam fora; 2024: os 26 "ANU" do FK Aksu, que não jogou, também (`ANU_FORA`);
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1992 a 2006, sem datas; depois, conferência jogo a jogo) e as tabelas (ordem oficial, punições, notas); as fichas dos jogos de ouro; em 2010 e 2011, a tabela da 2ª fase vem inteira, com a linha que separa os grupos ("split6"), e o importador a divide nos dois grupos;
 - RSSSF: a página de cada temporada (tablesk/kaz92.html a kaz09.html, kaz2010.html a kaz2026.html, umas em UTF-16): as tabelas; de 1992 a 1994, as matrizes ("Crosstable"), como 3ª fonte dos placares da matriz da Wikipédia (`casar_cruzada`); de 1997 a 2006, os jogos rodada a rodada (a rodada e a data dos jogos da matriz, e o 3º placar quando a matriz não fecha com as tabelas: `casar_rsssf`); desde 2007, o voto na conferência do ogol e os resultados dados fora de campo ("awd", "Technical result"); a lista de campeões (kazchamp.html). Não há lista de artilheiros da liga.
 
@@ -210,7 +210,7 @@ Registradas em `coleta/kaz-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
-- Sem datas de 1992 a 1999: o ogol não tem os jogos, a matriz da Wikipédia não tem datas e a RSSSF não dá o dia. De 1992 a 1996 não há nem as rodadas. 1997 não tem as rodadas 13, 14 e 20, e 1999 só tem as rodadas 1 a 11, 31 e 32. Em 2000, 2001, 2004 e 2006 a RSSSF tem só parte das rodadas. Sem hora antes de 2007, e a de depois é a que o ogol dá, sem converter o fuso.
+- Sem datas de 1992 a 1999: o ogol não tem os jogos, a matriz da Wikipédia não tem datas e a RSSSF não dá o dia. De 1992 a 1996 não há nem as rodadas. 1997 não tem as rodadas 13, 14 e 20, e 1999 só tem as rodadas 1 a 11, 31 e 32. Em 2000, 2001, 2004 e 2006 a RSSSF tem só parte das rodadas. Sem hora antes de 2007; a de depois é a do ogol, convertida do horário de Brasília para a hora local (a de Almaty); 4 jogos com a hora que o ogol põe quando não a tem ficam sem hora.
 - Autores dos gols só de 2000 a 2007 e de 2022 a 2026 (rodadas da RSSSF) e nos 3 jogos de ouro (fichas da Wikipédia). Não há cartões: a ESPN e o football-data não têm a liga. As rodadas de 1997 a 1999 têm os autores em outro formato ("Antonov'54"), que ficou sem leitor. A RSSSF não tem a lista de artilheiros da liga.
 - Matrizes que não fecham com as tabelas, sem 3ª fonte jogo a jogo: 1996, 1999, 2006 e a 2ª fase de 2002, além de um gol em 1992, 1994 e 1998. Nesses clubes, a classificação fica com os números publicados. Em 2011, Aktobe x Astana (10/09) tem 1-0 no ogol e na matriz, mas as duas tabelas contam um empate.
 - Fora do escopo (decisão do Guilherme, 23/12/2026): o campeonato da RSS Cazaque (1936 a 1991), as barragens com a 1ª Liga e 2027.

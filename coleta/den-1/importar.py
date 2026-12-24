@@ -35,7 +35,6 @@ import unicodedata
 from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-europa"))
@@ -43,6 +42,7 @@ sys.path.insert(0, str(AQUI))
 sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia, no fim da busca
 sys.path.append(str(AQUI.parent / "cze-1"))   # leitor das páginas de temporada da RSSSF (mesmo formato)
 import clubes_den as clubes  # noqa: E402
+import fuso  # noqa: E402
 import notas_wiki  # noqa: E402
 import rebaixados as rebaixados_m  # noqa: E402
 import rsssf_cze as rsssf  # noqa: E402
@@ -55,8 +55,66 @@ from wiki_tabela import tabelas as wiki_tabelas  # noqa: E402
 
 PACOTE = DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / "den-1.md"
-OSLO = ZoneInfo("Europe/Copenhagen")
-LONDRES = ZoneInfo("Europe/London")
+LOCAL = fuso.fuso("den-1")   # fuso dos jogos (FUSO_LIGA de coleta/comum-europa/fuso.py)
+# hora (PE-T1): de onde veio a hora local de cada jogo, a conferência entre as fontes e as horas do ogol que ficam de fora
+N_HORA: Counter = Counter()
+CONF_HORA: Counter = Counter()
+MARCAS: dict = defaultdict(list)   # (temporada, "dia" ou "fora") -> jogos
+OGOL_HORA_LOCAL: set = set()   # temporadas em que o ogol já dá a hora local (nenhuma nesta liga)
+
+
+def hora_ogol(data: str | None, hora: str | None, t: str, jogo: str) -> str | None:
+    """Hora local pela hora do ogol, ou None. O ogol dá a hora no horário de Brasília (conferido com a ESPN).
+    Fora de 08:00-22:59 locais, ou em outro dia, é a marca de hora desconhecida do ogol (o 00:00 de Lisboa, que ele mostra
+    como 19:00 a 22:00 de Brasília, ou o 00:00 das temporadas antigas): fica sem hora, contada em MARCAS."""
+    if not data or not hora:
+        return None
+    if t in OGOL_HORA_LOCAL:
+        local = hora[:5]
+    elif fuso.mudou_dia(data, hora, "ogol", "den-1"):
+        MARCAS[(t, "dia")].append(f"{jogo} ({data}, {hora[:5]} no ogol)")
+        return None
+    else:
+        local = fuso.hora_local(data, hora, "ogol", "den-1")
+    if not local or not "08:00" <= local < "23:00":
+        MARCAS[(t, "fora")].append(f"{jogo} ({data}, {hora[:5]} no ogol)")
+        return None
+    return local
+
+
+def contar_hora(hora_e: str | None, hora_o: str | None, hora_f: str | None) -> None:
+    N_HORA["espn" if hora_e else "ogol" if hora_o else "football-data" if hora_f else "sem"] += 1
+    for (a, ha), (b, hb) in ((("ogol", hora_o), ("ESPN", hora_e)), (("football-data", hora_f), ("ESPN", hora_e)),
+                             (("ogol", hora_o), ("football-data", hora_f))):
+        if ha and hb:
+            CONF_HORA[(a, b, ha == hb)] += 1
+
+
+def texto_hora() -> str:
+    """Parágrafo do relatório sobre a hora."""
+    de = [f"{N_HORA[k]} {txt}" for k, txt in (("espn", "pela ESPN (em UTC)"), ("ogol", "pelo ogol (no horário de Brasília)"),
+                                             ("football-data", "pelo football-data (no horário do Reino Unido)"))
+          if N_HORA[k]]
+    conf = []
+    for a, b in (("ogol", "ESPN"), ("football-data", "ESPN"), ("ogol", "football-data")):
+        n = CONF_HORA[(a, b, True)] + CONF_HORA[(a, b, False)]
+        if n:
+            conf.append(f"{a} e {b} dão a mesma hora em {CONF_HORA[(a, b, True)]} de {n} jogos")
+    dia = sum(len(v) for (t, k), v in MARCAS.items() if k == "dia")
+    fora = sum(len(v) for (t, k), v in MARCAS.items() if k == "fora")
+    txt = (f"**Hora:** a hora local do jogo, no horário de Copenhague (`{LOCAL.key}`; PE-T1): "
+           f"{', '.join(de) or 'nenhuma'}, convertidas por `coleta/comum-europa/fuso.py`. A ESPN vem na frente; depois, o "
+           f"ogol; depois, o football-data.")
+    if conf:
+        txt += f" Conferência: {'; '.join(conf)}."
+    if dia or fora:
+        partes = [f"{dia} {'passa' if dia == 1 else 'passam'} da meia-noite no horário local"] if dia else []
+        partes += [f"{fora} {'cai' if fora == 1 else 'caem'} antes das 08:00 ou depois das 22:59"] if fora else []
+        txt += (f" {dia + fora} horas do ogol ficam de fora ({' e '.join(partes)}): é a marca de hora desconhecida do "
+                f"ogol.")
+    return txt
+
+
 DOIS, TRES = (2, 1, 0), (3, 1, 0)
 PENALTIS: set = set()
 URL_HIST = "https://www.rsssf.org/tablesd/denhist.html"
@@ -296,7 +354,7 @@ def carregar_espn() -> dict[str, list[dict]]:
             if j["situacao"] not in ("STATUS_FULL_TIME", "STATUS_FINAL"):
                 continue
             utc = datetime.fromisoformat(j["data_hora"].replace("Z", "+00:00"))
-            jogos.append(dict(j, data=utc.astimezone(OSLO).date().isoformat(), utc=utc, gm=int(j["gols_mandante"]),
+            jogos.append(dict(j, data=utc.astimezone(LOCAL).date().isoformat(), utc=utc, gm=int(j["gols_mandante"]),
                               gv=int(j["gols_visitante"])))
         if jogos:
             res[arq.stem[5:].replace("-", "/")] = jogos
@@ -1318,13 +1376,22 @@ def main() -> None:
             if j["fonte"] != "ogol":
                 for lado in ("m", "v"):
                     nomes[j[lado]][f"wikipedia:{j['n' + lado]}"].add(t)
-            hora = j["hora"]
-            if not hora and x and x.get("hora"):
-                hora = datetime.fromisoformat(f"{x['data']}T{x['hora']}").replace(tzinfo=LONDRES).astimezone(OSLO).strftime("%H:%M")
-            elif not hora and e:
-                local = e["utc"].astimezone(OSLO)
+            # hora local (PE-T1, coleta/comum-europa/fuso.py): a da ESPN (UTC) quando casa no mesmo dia; senão, a do ogol
+            # (hora_ogol); senão, a do football-data (horário do Reino Unido)
+            hora_e = hora_o = hora_f = None
+            if e:
+                local = e["utc"].astimezone(LOCAL)
                 if local.date().isoformat() == j["data"]:
-                    hora = local.strftime("%H:%M")
+                    hora_e = local.strftime("%H:%M")
+            if j["hora"]:
+                hora_o = hora_ogol(j["data"], j["hora"], t, f"{j['m']} x {j['v']}")
+            if x and x.get("hora") and x.get("data"):
+                hora_f = fuso.hora_local(x["data"], x["hora"], "football-data", "den-1")
+                if fuso.mudou_dia(x["data"], x["hora"], "football-data", "den-1"):
+                    ocorr[t].append(f"hora do football-data que passa da meia-noite no horário de Copenhague: "
+                                    f"{j['m']} x {j['v']} ({x['data']} {x['hora']} no Reino Unido)")
+            hora = hora_e or hora_o or hora_f
+            contar_hora(hora_e, hora_o, hora_f)
             fontes = [j["fonte"]] + (["football-data"] if x else []) + (["ESPN"] if e else [])
             ids = ([j["fonte_id"]] if j["fonte_id"] else []) + ([f"espn:{e['id']}"] if e else [])
             obs = j["obs"]
@@ -1430,6 +1497,12 @@ def main() -> None:
                            "jogo único; empate, jogo extra"}
         for k, f in enumerate(sorted(fases_ed, key=lambda f: ORDEM_FASES.get(f, 50)), 1):
             tab["fases"].append({"ordem": k, **fases_ed[f]})
+        for tipo, txt in (("dia", "passa da meia-noite no horário de Copenhague"),
+                          ("fora", "cai antes das 08:00 ou depois das 22:59 no horário local")):
+            js_m = MARCAS.get((t, tipo), [])
+            if js_m:
+                ocorr[t].append(f"hora do ogol que {txt} (a marca de hora desconhecida do ogol), fica sem hora: "
+                                + (f"{len(js_m)} jogos" if len(js_m) > 5 else "; ".join(js_m)))
         tab["conferencia"].append({"temporada": t, "jogos": len(jogos), "jogos_esperados": None, "tabelas_conferidas": conferidas,
                                    "tabelas_divergentes": divergentes, "gols": gols_ano, "gols_com_autor": autor_ano,
                                    "observacao": f"campeão {clubes.exibicao(campeao)}; lista da RSSSF: {nome_rs or '—'}"})
@@ -1459,6 +1532,7 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         f"**Edições:** {len(linhas)}, de 1912/13 a 2025/26: os 112 títulos que a federação reconhece.", "",
         f"**Total:** {jogos} jogos, {gols} gols, {len(tab['gols'])} gols com autor, {len(tab['cartoes'])} cartões, "
         f"{len(tab['clubes'])} clubes.", "",
+        texto_hora(), "",
         "**Fontes:**",
         "- Wikipédia (en): tabelas, matriz de resultados (base dos jogos de 1945/46 a 1990), mata-mata da "
         "Landsfodboldturneringen e do torneio da guerra;",

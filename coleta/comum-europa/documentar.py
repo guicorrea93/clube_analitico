@@ -67,14 +67,20 @@ LIMITES: dict[str, list[str]] = {
     "fra-1": [
         "Autores dos gols e cartões antes de 2001/02: jogo a jogo (ficha do ogol).",
         "Datas dos 356 jogos dos anos 1930 que nenhuma fonte tem.",
-        "Revisão FR-009: 99 jogos (1948/49-1998/99) em que o transfermarkt e o ogol diferem da base por 1 ou 2 dias; só os 41 de "
-        "3 dias ou mais foram corrigidos. Os outros só com o jornal (L'Équipe na Gallica), jogo a jogo.",
+        "Revisão FR-009 (decisão PE-53, 24/12/2026): nos 99 jogos de 1948/49 a 1998/99 em que o transfermarkt e o "
+        "ogol diferem da base por 1 ou 2 dias, fica a data da base. A lista, com a 3ª fonte quando há (6 jogos, "
+        "nos artigos de temporada da Wikipédia fr), está no relatório (seção \"Datas com 1 ou 2 dias de "
+        "diferença\") e em data/coleta/fra-1/correcoes/datas_1_2_dias.csv. Só o jornal (L'Équipe na Gallica) "
+        "decidiria, jogo a jogo.",
         "Revisão FR-017: 4 pares de jogos em que a Wikipédia fr e o pari-et-gagne.com dão outro mando ou placar (1935/36, "
         "1937/38, 1945/46, 1950/51); fontes divididas (em 1937/38 o ogol e a RSSSF ficam com a base); fica a base (anotado em "
         "EXPLICACOES). Só o jornal da época decidiria.",
         "Revisão FR-005: a vitória do Marseille sobre o Bordeaux em 27/10/1946 (0-0 no tribunal) vem das tabelas das Wikipédias "
         "e fecha com elas; só o L'Équipe de 28/10/1946 decidiria.",
         "Árbitro: os arquivos do football-data da França não trazem (revisão FR-022); seria jogo a jogo pelo transfermarkt.",
+        "Hora (PE-T1, hora de Paris): só em 1996/97 e de 2001/02 em diante. Em 1997/98 e 1998/99 o ogol dá 1 hora "
+        "a mais que o transfermarkt e a Wikipédia fr. Antes, o ogol quase só tem o 00:00 (hora desconhecida) ou "
+        "uma hora que não é a de Brasília (1946/47-1950/51). Esses jogos ficam sem hora.",
     ],
     "por-1": [
         "Autores dos gols: RSSSF (1999/00-2005/06, onde a soma fecha), ficha do ogol (2001/02, que a RSSSF não traz, e os jogos "
@@ -84,6 +90,9 @@ LIMITES: dict[str, list[str]] = {
         "football-data de Portugal não traz árbitro.",
         "Revisão PT-010: Belenenses x Sporting (1938/39) e os dois jogos do Académico do Porto em 04/02/1940 (1939/40) ficam "
         "com a data do ogol; o transfermarkt repete o ogol e não há terceira fonte (anotado em EXPLICACOES).",
+        "Hora (PE-T1): de 1996/97 em diante, na hora de Lisboa (Açores nos jogos em casa do Santa Clara). Antes, o "
+        "ogol traz a hora local sem converter (1935/36-1953/54, conferido com o transfermarkt) ou o 00:00 (hora "
+        "desconhecida), e o transfermarkt quase não tem hora. Esses jogos ficam sem hora.",
     ],
     "sco-1": [
         "Autores dos gols e cartões antes da ESPN (2001/02): jogo a jogo (ficha do ogol).",
@@ -94,6 +103,8 @@ LIMITES: dict[str, list[str]] = {
         "jornal da época decidir (SCO1-007).",
         "1938/39 (D-62): caem Queen's Park e Raith Rovers; St Johnstone, Ayr United, Albion Rovers e Arbroath só ficaram "
         "fora da Divisão A na reorganização de 1946.",
+        "Hora (PE-T1): de 2000/01 em diante, na hora do Reino Unido. 2000/01 vem só do ogol, sem uma 2ª fonte. "
+        "Antes, o ogol só tem o 00:00 (hora desconhecida).",
     ],
     "ned-1": [
         "Datas com 1 dia de diferença do transfermarkt (sábado x domingo) em 1975/76 (56 jogos), 1979/80 (cerca de 120), "
@@ -105,6 +116,8 @@ LIMITES: dict[str, list[str]] = {
         "Era antiga: tabelas da fase final que não fecham com os jogos por erro de digitação da RSSSF (1906/07, 1922/23, "
         "1923/24); ficam anotadas no relatório.",
         "Autores dos gols e cartões antes de 2001/02: jogo a jogo (ficha do ogol).",
+        "Hora (PE-T1): de 2001/02 em diante, na hora de Amsterdã (football-data, ESPN e, em 4 jogos, ogol). Antes, "
+        "nenhuma fonte em lote tem a hora.",
     ],
     "bel-1": [
         "Antes de 1960/61: jogos só pela matriz da Wikipédia, sem data nem rodada (o ogol não tem); quando a soma não fecha com "
@@ -173,9 +186,11 @@ LIMITES: dict[str, list[str]] = {
     ],
     "pol-1": [
         "Sem datas de 1921 a 1926, 1946 e 1947 e sem rodadas até 1962 (só as matrizes de resultados da Wikipédia e da "
-        "RSSSF, fora as fichas das finais e do mata-mata de 1946); de 1927 em diante, data, hora e público do 90minut "
-        "(até 2005/06 a data dele vale sobre a do ogol: POL1-003, POL1-004). Sem autores dos gols e cartões em toda a liga "
-        "(sem ESPN; o football-data não traz cartões da Polônia).",
+        "RSSSF, fora as fichas das finais e do mata-mata de 1946); de 1927 em diante, data, hora local e público "
+        "do 90minut (até 2005/06 a data dele vale sobre a do ogol: POL1-003, POL1-004); sem o 90minut, a hora do "
+        "ogol entra convertida do horário de Brasília, só desde 2004/05, porque antes ela dá 1 hora a mais "
+        "(PE-T1). Sem autores dos gols e cartões em toda a liga (sem ESPN; o football-data não traz cartões da "
+        "Polônia).",
         "Artilheiros de 1934, 1950 e 1981/82 pelo bloco da temporada na RSSSF (polhist) e pela Wikipédia polonesa, que "
         "concordam (a lista poltops erra por 1 gol; POL1-006); 1932 segue pela RSSSF, sem 3ª fonte.",
         "Grupo final de 1926 sem os jogos em nenhuma fonte (RSSSF, Wikipédia em inglês e em polonês): fica a tabela publicada.",
@@ -191,6 +206,9 @@ LIMITES: dict[str, list[str]] = {
         "(2008-2025) e, para os gols, com as páginas da RSSSF (1999-2003 e 2005); antes, nenhuma fonte em lote.",
         "Fora do escopo (decisão do Guilherme, 25/11/2026): Prøveligaen de 1914-16, 1939/40 (interrompida) e a copa (fase "
         "2); 2026 entra quando a temporada terminar.",
+        "Hora local de Oslo (PE-T1): a da ESPN desde 2008; antes, a do ogol convertida do horário de Brasília. "
+        "Fica sem hora em 2000, 2002, 2003 e 2007, porque o ogol dá 1 hora a mais que o transfermarkt, e nos jogos "
+        "em que a hora do ogol cai no dia seguinte (194, quase todos de 2004 e 2005).",
     ],
     "den-1": [
         "Sem os jogos das ligas de Copenhague (até 1927), da liga de 1928/29 a 1939/40 e das séries da guerra: só as tabelas "
@@ -201,6 +219,9 @@ LIMITES: dict[str, list[str]] = {
         "a 2013/14) e, para os gols, com as páginas da RSSSF.",
         "Fora do escopo (decisão do Guilherme, 25/11/2026): Copenhague de 1889 a 1912, 1914/15 (suspenso), 1927/28 (sem "
         "campeão) e 2026/27 (em andamento).",
+        "A hora é a local de Copenhague (PE-T1): pela ESPN desde 2006/07 e pelo ogol (no horário de Brasília, "
+        "convertida) desde 1991; não há hora antes de 1991, e 2004/05 fica com 127 de 198, porque o ogol dá a "
+        "marca de hora desconhecida.",
     ],
     "cyp-1": [
         "Sem autores dos gols e cartões: nenhuma fonte em lote cobre Chipre (sem ESPN e sem football-data). Sem datas e "
@@ -209,6 +230,8 @@ LIMITES: dict[str, list[str]] = {
         "quando a matriz não fecha (observação na linha).",
         "Fora do escopo (decisão do Guilherme, 27/11/2026): os campeonatos não oficiais de 1931/32 a 1933/34 e as temporadas "
         "sem campeão (1941/42 a 1943/44, 1958/59, 1963/64 e 2019/20).",
+        "A hora é a local de Nicósia, pelo ogol (no horário de Brasília, convertida), desde 2005/06; 2004/05 fica "
+        "sem hora e 2005/06 só com 53 de 182, porque o ogol dá a marca de hora desconhecida.",
     ],
     "sui-1": [
         "Até 1932/33, as tabelas publicadas (Wikipédia, quase sempre cópia da RSSSF) divergem da lista de jogos da RSSSF em "
@@ -217,6 +240,9 @@ LIMITES: dict[str, list[str]] = {
         "Sem rodadas até 1932/33 (só a data); autores dos gols e cartões só onde a ESPN cobre.",
         "Fora do escopo (decisão do Guilherme, 27/11/2026): 1897/98 (não oficial), 1922/23 (título não dado) e o grupo de "
         "acesso e rebaixamento com clubes da 2ª divisão (1987/88 a 2002/03).",
+        "A hora é a local de Zurique (PE-T1): pela ESPN e pelo ogol (no horário de Brasília, convertida) desde "
+        "1970/71; até 1969/70 o ogol já dá a hora local e ela fica como vem. De 1933/34 a 1967/68 só um terço dos "
+        "jogos tem hora, porque o ogol põe 00:00, 23:00 ou 01:00 (a marca de hora desconhecida) nos outros.",
     ],
     "aut-1": [
         "Autores dos gols e cartões só onde a ESPN cobre.",
@@ -227,6 +253,9 @@ LIMITES: dict[str, list[str]] = {
         "RSSSF em dias (a RSSSF às vezes dá a data da rodada) e ficam as do ogol, à espera de uma 3ª fonte.",
         "Fora do escopo (decisão do Guilherme, 02/12/2026): 1944/45 (interrompido, sem campeão) e, de 1985/86 a 1992/93, o "
         "grupo intermediário com clubes da 2ª divisão (fica só o grupo do título e a 1ª fase).",
+        "A hora é a local de Viena (PE-T1): pela ESPN e pelo ogol (no horário de Brasília, convertida) desde "
+        "1998/99; de 1911/12 a 1964/65 o ogol já dá a hora local e ela fica como vem; de 1965/66 a 1997/98 não há "
+        "hora.",
     ],
     "hun-1": [
         "Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga) e sem datas antes de 2000/01 (o ogol só "
@@ -242,6 +271,8 @@ LIMITES: dict[str, list[str]] = {
         "um gol) e os gols do artilheiro em 1905, 1917/18 e 1933/34 (fica a RSSSF).",
         "Fora do escopo (decisão do Guilherme, 09/12/2026): 1914 e 1915 (não oficiais), 1944 e 1956 (abandonados), os "
         "campeonatos regionais do interior antes de 1926 e 2026/27 (em andamento).",
+        "A hora é a local de Budapeste, pelo ogol (no horário de Brasília, convertida), desde 2004/05; de 2000/01 "
+        "a 2002/03 o ogol só dá a marca de hora desconhecida e esses jogos ficam sem hora.",
     ],
     "swe-1": [
         "Sem datas na Allsvenskan antes de 1939/40 (o ogol não tem os jogos; a Wikipédia e a RSSSF só têm a matriz) e sem "
@@ -250,6 +281,9 @@ LIMITES: dict[str, list[str]] = {
         "(Wikipédia e RSSSF), que concordam entre si: fica a matriz nos jogos e os números publicados na classificação.",
         "Fora do escopo (decisão do Guilherme, 16/12/2026): a Svenska Serien (1910 a 1924), a Kvalsvenskan de 1991 e 1992 "
         "(com a 2ª divisão) e 2027.",
+        "A hora é a local de Estocolmo (PE-T1): pela ESPN desde 2008 e pelo ogol (no horário de Brasília, "
+        "convertida) desde 2005; de 1939/40 a 2004 quase não há hora, porque o ogol só dá a marca de hora "
+        "desconhecida (00:00, ou o 00:00 de Lisboa, que ele mostra como 19:00 a 21:00 de Brasília).",
     ],
     "rou-1": [
         "Sem os jogos de 1909/10 a 1920/21 (só a tabela final da Wikipédia; a de 1920/21 está incompleta, sem os gols), sem "
@@ -262,6 +296,9 @@ LIMITES: dict[str, list[str]] = {
         "da matriz (1933/34, 1940/41) não fecham com as tabelas: ficam os números publicados.",
         "Fora do escopo (decisão do Guilherme, 16/12/2026): o torneio de guerra de 1942/43, as fases regionais de 1921/22 a "
         "1931/32, os play-offs pela vaga europeia e as barragens com a 2ª divisão, e 2026/27.",
+        "A hora é a local de Bucareste, pelo ogol (no horário de Brasília, convertida) desde 2004/05, conferida "
+        "com o football-data (97,8% iguais); 2003/04 fica sem hora e 2004/05 com 138 de 240, porque o ogol dá a "
+        "marca de hora desconhecida.",
     ],
     "svk-1": [
         "Sem datas de 1993/94 a 2001/02 (o ogol não tem os jogos; a base é a matriz da Wikipédia) e sem autores dos gols e "
@@ -289,9 +326,11 @@ LIMITES: dict[str, list[str]] = {
         "2ª divisão.",
     ],
     "rus-1": [
-        "Sem hora antes de 2007: o ogol só a tem desde 2011 e a ESPN, desde 2007. Sem autores dos gols e sem cartões "
-        "antes de 2007: a ESPN não tem a liga. A RSSSF traz os autores com o minuto em todas as rodadas desde 1992, "
-        "fonte possível para depois, com um leitor próprio.",
+        "Sem hora antes de 2005: o ogol não a tem antes de 2004 e, em 2004, só em 39 jogos (nos outros 201 ele dá "
+        "a meia-noite do dia vista de Brasília, a hora que põe quando não tem a hora, e o jogo fica sem hora); a "
+        "RSSSF só dá a data. Sem autores dos gols e sem cartões antes de 2007: a ESPN não tem a liga. A RSSSF traz "
+        "os autores com o minuto em todas as rodadas desde 1992, fonte possível para depois, com um leitor "
+        "próprio.",
         "Datas até 2006: 314 jogos têm a data do ogol a um dia da data da RSSSF e ficam com a do ogol, porque não há "
         "3ª fonte. Com 2 dias ou mais de diferença, fica a da RSSSF (179 jogos remarcados). Tabelas: 5 têm erro de "
         "digitação (RSSSF em 1995; Wikipédia em 2005, 2006, 2011/12 e 2018/19), e a outra tabela fecha com os jogos.",
@@ -330,6 +369,9 @@ LIMITES: dict[str, list[str]] = {
         "passados.",
         "Fora do escopo (decisão do Guilherme, 22/12/2026): a Irish League de antes de 1921 (a da Irlanda do "
         "Norte, nir-1), as barragens com a First Division e 2027.",
+        "Sem hora de 1996/97 a 2000/01 e em parte de 2005 e 2006: o ogol só tem a hora que ele põe quando não a "
+        "tem (a meia-noite da Europa vista de Brasília). Desde 2009, a hora local vem do ogol, conferida com a "
+        "ESPN e o football-data.",
     ],
     "arm-1": [
         "Sem datas de 1992 a 1998: o ogol só tem os jogos desde 2007, e a RSSSF tem só matrizes até 1995/96 e rodadas"
@@ -363,6 +405,8 @@ LIMITES: dict[str, list[str]] = {
         "publicados. 2012: o ogol dá dois jogos do Metalurgs em 29/07, e a RSSSF de 2012 só tem a matriz.",
         "Fora do escopo (decisão do Guilherme, 22/12/2026): 1921 (abandonado), 1940/41 e 1941 (interrompidos), 1942 a"
         " 1945 (guerra), a liga da RSS da Letônia (1946-1990), as barragens com a 2ª divisão e 2027.",
+        "Sem hora de 2005 a 2007: o ogol só tem a hora que ele põe quando não a tem. Depois, a hora local, "
+        "convertida do horário de Brasília.",
     ],
     "bih-1": [
         "Sem datas na liga de 1997/98 e 1998/99: o ogol não tem os jogos antes de 2002/03 e a RSSSF dá as rodadas sem"
@@ -378,14 +422,17 @@ LIMITES: dict[str, list[str]] = {
         "Fora do escopo (decisão do Guilherme, 22/12/2026): as ligas da Herceg-Bosna e da Republika Srpska (1993/94 a"
         " 2001/02, sem os jogos nas fontes), o play-off da Intertoto de 1999/00, as barragens com a 2ª divisão e "
         "2026/27.",
+        "Sem hora de 2002/03 a 2007/08: o ogol só tem a hora que ele põe quando não a tem (a meia-noite da Europa "
+        "vista de Brasília). Depois, a hora local, convertida do horário de Brasília.",
     ],
     "kvx-1": [
         "1991/92 a 1995/96: só o campeão (a RSSSF não tem página, o ogol tem as edições vazias e a Wikipédia não "
         "tem artigo). 1996/97, 1999/00 e 2000/01: só a tabela final da RSSSF, sem outra fonte para conferir (e a "
         "14ª rodada de 1999/00); os números de 1996/97 não fecham, como a própria RSSSF anota.",
         "Sem data nas rodadas de mais de um dia de 2001/02 a 2015/16 (a RSSSF dá a data da rodada; a Wikipédia "
-        "não tem datas); hora só desde 2016/17 (ogol). Autores dos gols só nas rodadas da RSSSF de 2003/04 a "
-        "2006/07, em parte; sem cartões (a ESPN e o football-data não têm a liga).",
+        "não tem datas); hora só desde 2016/17 (a do ogol, convertida do horário de Brasília para a hora local). "
+        "Autores dos gols só nas rodadas da RSSSF de 2003/04 a 2006/07, em parte; sem cartões (a ESPN e o "
+        "football-data não têm a liga).",
         "2010/11: a RSSSF (tabela e rodadas) e a Wikipédia (tabela e matriz) discordam em 3 jogos (Ballkani x "
         "Ferizaj, Liria x Drenica, Ballkani x Trepça), sem 3ª fonte; fica a Wikipédia.",
         "Fora do escopo (decisão do Guilherme, 23/12/2026): 1997/98 (abandonada; a tabela \"Most titles\" do "
@@ -411,12 +458,15 @@ LIMITES: dict[str, list[str]] = {
         "rebaixamento com a 2ª divisão (1979 a 1983, 1993 e 2002), as barragens, o play-off da vaga europeia "
         "(desde 2019), as ligas do TUL, a liga interna da SPL de 1947/48 e 2027 ('2026/27' no ogol). Em 1943/44, "
         "os jogos anulados do MKV e do TPV também ficam fora.",
+        "Sem hora em 2004 (e em parte de 2005): o ogol só tem a hora que ele põe quando não a tem. Nos outros anos "
+        "do ogol, a hora local, convertida do horário de Brasília (conferida com o football-data desde 2012).",
     ],
     "kaz-1": [
         "Sem datas de 1992 a 1999: o ogol não tem os jogos, a matriz da Wikipédia não tem datas e a RSSSF não dá "
         "o dia. De 1992 a 1996 não há nem as rodadas. 1997 não tem as rodadas 13, 14 e 20, e 1999 só tem as "
         "rodadas 1 a 11, 31 e 32. Em 2000, 2001, 2004 e 2006 a RSSSF tem só parte das rodadas. Sem hora antes de "
-        "2007, e a de depois é a que o ogol dá, sem converter o fuso.",
+        "2007; a de depois é a do ogol, convertida do horário de Brasília para a hora local (a de Almaty); 4 jogos "
+        "com a hora que o ogol põe quando não a tem ficam sem hora.",
         "Autores dos gols só de 2000 a 2007 e de 2022 a 2026 (rodadas da RSSSF) e nos 3 jogos de ouro (fichas da "
         "Wikipédia). Não há cartões: a ESPN e o football-data não têm a liga. As rodadas de 1997 a 1999 têm os "
         "autores em outro formato (\"Antonov'54\"), que ficou sem leitor. A RSSSF não tem a lista de artilheiros "
@@ -450,7 +500,8 @@ LIMITES: dict[str, list[str]] = {
         "Autores dos gols só nas páginas da RSSSF que os trazem (as revisadas por Denis Polsinelli, desde 1962 "
         "com falhas, e de 2004 a 2010 e desde 2019). Não há autores de 1942 a 1961, de 1991 a 2003, nem de 2011 "
         "a 2018. Não há cartões: a ESPN e o football-data não têm a liga, e o faroesoccer.com bloqueia o acesso. "
-        "A hora é só a do ogol, desde 2005.",
+        "A hora é só a do ogol, desde 2005, convertida do horário de Brasília para a hora local das Ilhas Faroé; 7 "
+        "jogos com a hora que o ogol põe quando não a tem ficam sem hora.",
         "1994: sem 3ª fonte jogo a jogo (a RSSSF só tem a tabela, e a farhist e a far94 não batem entre si). A "
         "classificação fica com os números publicados em 4 clubes. As datas da RSSSF põem um clube em dois jogos "
         "no mesmo dia em 1960, 1966, 1970, 1971 e 1978; ficam as datas dela, explicadas.",
@@ -473,13 +524,17 @@ LIMITES: dict[str, list[str]] = {
         "Artilheiro só nas 13 temporadas cuja página da RSSSF o traz.",
         "Fora do escopo (decisão do Guilherme, 23/12/2026): os torneios da ocupação italiana (1939, 1940 e "
         "1942), a 1948/49 anulada (alba49.html), as barragens com a 2ª divisão e 2026/27.",
+        "A hora do ogol, que vem no horário de Brasília, vai para a hora local em hora_ogol (fuso.hora_local); a "
+        "que cai depois da meia-noite local fica sem hora, com aviso na temporada.",
     ],
     "mkd-1": [
         "Sem datas nem rodadas de 1992/93 a 1996/97: o ogol vem vazio até 2004/05, a RSSSF só tem a tabela final "
         "e a Wikipédia só a matriz. Em 1997/98, só 12 das 26 rodadas têm data. Em 2002/03, as rodadas 23 a 25 "
-        "ficam sem data, porque a RSSSF as dá fora da sequência. Hora só nos jogos do ogol, e o ogol de 2009/10 "
-        "e 2010/11 vem sem hora. Autores dos gols só de 2000/01 a 2014/15 (as rodadas da RSSSF; em 2013/14 e "
-        "2014/15, só em parte). Sem cartões: a ESPN e o football-data não têm a liga.",
+        "ficam sem data, porque a RSSSF as dá fora da sequência. Hora só nos jogos do ogol, na hora local (a de "
+        "Brasília convertida). O ogol de 2009/10 e 2010/11 vem sem hora. Em 2005/06 e em quase toda a de 2006/07 "
+        "também não há hora: a que o ogol dá cai depois da meia-noite local, que é a hora do jogo sem horário. "
+        "Autores dos gols só de 2000/01 a 2014/15 (as rodadas da RSSSF; em 2013/14 e 2014/15, só em parte). Sem "
+        "cartões: a ESPN e o football-data não têm a liga.",
         "1993/94, 1995/96 e 1997/98: em alguns clubes, a matriz não fecha com as tabelas (um gol; em 1995/96, "
         "vitórias e empates). Não há 3ª fonte jogo a jogo (a RSSSF só tem as tabelas até 1996/97, e em 1997/98 "
         "as rodadas dela concordam com a matriz), então ficam os números publicados. 2010/11: o Vardar caiu em "
@@ -507,6 +562,9 @@ LIMITES: dict[str, list[str]] = {
         "Fora do escopo (decisão do Guilherme, 23/12/2026): a liga da RSS da Bielorrússia (1922 a 1991), as "
         "barragens com a 1ª Liga e 2027. Os jogos anulados do Dinamo-93 Minsk em 1998 ficam fora, como na tabela "
         "oficial.",
+        "Sem hora de 1999 a 2004 e em metade de 2005: a hora que o ogol dá (19:00 de Brasília) cai depois da "
+        "meia-noite em Minsk, é a do jogo sem horário, e fica sem hora. Desde 2005, a hora é a do ogol convertida "
+        "para a de Minsk.",
     ],
     "ltu-1": [
         "De 1922 a 1938/39 só há as tabelas finais da litohist.html da RSSSF, conferidas com as da Wikipédia, "
@@ -533,6 +591,9 @@ LIMITES: dict[str, list[str]] = {
         "Ficam fora do escopo, por decisão do Guilherme em 23/12/2026: 1939/40 (abandonada), 1941 e 1943/44 "
         "(incompletas), 1942 e 1942/43 (guerra), a liga da RSS da Lituânia (1945-1989), o grupo B de 1996/97 (2º "
         "nível pela RSSSF), as barragens com a I Lyga e 2027.",
+        "A hora é a do ogol convertida para a de Vilnius. Em 2005 e 2006, e em 76 jogos de 2007, ela cai depois da "
+        "meia-noite local, é a do jogo sem horário, e fica sem hora. Na 1ª rodada de 2005, a data do ogol pode "
+        "estar 1 dia antes (a Wikipédia dá o início em 12/04).",
     ],
     "gib-1": [
         "De 1907/08 a 1997/98, 81 edições têm só o campeão, sem o vice: a RSSSF não tem a tabela nem os jogos, a "
@@ -541,9 +602,11 @@ LIMITES: dict[str, list[str]] = {
         "outra fonte para conferir. A de 1998/99 é parcial, com 10 a 13 jogos por clube. Os gols de 1993/94 não "
         "fecham, como a própria RSSSF anota.",
         "1999/00 quase não tem datas (só 10 jogos). Até 2012/13, as rodadas de mais de um dia da RSSSF ficam sem "
-        "a data, e a hora só existe desde 2013/14 (ogol). Os autores dos gols vêm só das fichas do ogol desde "
-        "2017/18: as de 2013/14 a 2016/17 vêm sem eles, e a RSSSF não os traz na liga. Não há cartões, porque a "
-        "ESPN e o football-data não têm a liga. Os artilheiros só existem desde 2013/14, pela Wikipédia.",
+        "a data, e a hora só existe desde 2013/14 (a do ogol, convertida do horário de Brasília para o de "
+        "Gibraltar; 5 jogos de 2015/16 com a hora de madrugada, um erro do ogol, ficam sem hora). Os autores dos "
+        "gols vêm só das fichas do ogol desde 2017/18: as de 2013/14 a 2016/17 vêm sem eles, e a RSSSF não os traz "
+        "na liga. Não há cartões, porque a ESPN e o football-data não têm a liga. Os artilheiros só existem desde "
+        "2013/14, pela Wikipédia.",
         "Em 1999/00, a tabela da RSSSF tem 1 gol a mais do Lions e 1 gol sofrido a menos do Gibraltar United que "
         "os jogos da mesma página, e não há 3ª fonte; a classificação fica com os números publicados dos dois. "
         "Em 2001/02, 2009/10, 2010/11 e 1998/99, alguns clubes que não estão na temporada seguinte ficam como "
@@ -556,10 +619,12 @@ LIMITES: dict[str, list[str]] = {
     ],
     "and-1": [
         "Ficam sem data 49 jogos de 1996/97, das rodadas a que a RSSSF não dá a data, e 56 de 1997/98, porque a "
-        "RSSSF só tem as rodadas 12 a 22. A hora só existe nos jogos do ogol, desde 2008/09; em 2008/09 e "
-        "2009/10, só na 1ª fase. Não há autores dos gols nem cartões: a RSSSF não os traz na liga, a ESPN e o "
-        "football-data não têm a liga, e as fichas do ogol são parciais. Os artilheiros só existem desde 2011/12 "
-        "(a ficha e a tabela dos artigos da Wikipédia), e em algumas temporadas sem o clube.",
+        "RSSSF só tem as rodadas 12 a 22. A hora só existe nos jogos do ogol, desde 2008/09 (em 2008/09 e 2009/10, "
+        "só na 1ª fase), convertida do horário de Brasília para o de Andorra; 6 jogos de 2012/13 e 2013/14 ficam "
+        "sem hora (a do ogol cai depois da meia-noite local). Não há autores dos gols nem cartões: a RSSSF não os "
+        "traz na liga, a ESPN e o football-data não têm a liga, e as fichas do ogol são parciais. Os artilheiros "
+        "só existem desde 2011/12 (a ficha e a tabela dos artigos da Wikipédia), e em algumas temporadas sem o "
+        "clube.",
         "1994/95 tem só o campeão e 1995/96 só a tabela final: nenhuma fonte tem os jogos dessas duas edições. "
         "Em 1995/96, a RSSSF dá 25 pontos ao Aldosa (Montanbaldosa), 3 a menos que as 9 vitórias e o empate, sem "
         "dar o motivo; fica o número da RSSSF.",
@@ -606,13 +671,17 @@ LIMITES: dict[str, list[str]] = {
         "1928 entra só a final do Liiduklass (TJK 4-1 Merkur), sem as rodadas distritais. Os jogos de 1993/94 do "
         "Tevalte, desclassificado, valem para os adversários, e ele fica no fim da classificação sem números, "
         "como na tabela oficial.",
+        "A hora do ogol vai convertida para a de Tallinn. De 1999 a 2002, ela cai depois da meia-noite local, é a "
+        "do jogo sem horário, e fica sem hora: a hora dos jogos do ogol existe desde 2003.",
     ],
     "geo-1": [
         "Sem datas de 1990 a 1994/95 nem em 1997/98. Antes de 2005/06 o ogol não tem os jogos: as edições de "
         "1991 a 2004/05 vêm vazias, e não há 1990 nem 2016. A matriz da Wikipédia não tem datas, e a RSSSF só "
         "tem as matrizes até 1994/95 e as rodadas sem os dias em 1997/98. De 1995/96 a 2004/05 e em 2016, a data "
-        "é a da rodada ou a do jogo na RSSSF, só em parte dos jogos de 1996/97 e de 1998/99 a 2000/01. A hora "
-        "existe desde 2005/06 (a do ogol, sem converter o fuso) e nos play-offs de 2016 (as fichas da Wikipédia).",
+        "é a da rodada ou a do jogo na RSSSF, só em parte dos jogos de 1996/97 e de 1998/99 a 2000/01. A hora é a "
+        "do ogol, convertida do horário de Brasília para o de Tbilisi, e a das fichas da Wikipédia nos play-offs "
+        "de 2016. Em 2005/06, a hora do ogol cai depois da meia-noite local, é a do jogo sem horário, e fica sem "
+        "hora (só 2 jogos a têm). Na prática, a hora existe desde 2006/07.",
         "Autores dos gols só onde a RSSSF os traz e a conta fecha com o placar: de 1999/2000 a 2005/06 (em parte "
         "em 2000/01 e 2003/04) e de 2022 a 2026 (metade em 2024). Também há os do desempate de 2003/04 e dos "
         "play-offs de 2016, pelas fichas da Wikipédia. De 2006/07 a 2021 quase não há autores. Não há cartões, "
@@ -631,9 +700,11 @@ LIMITES: dict[str, list[str]] = {
         "não trazem o dia, e as páginas da RSSSF de 1977/78 a 1994/95 só têm a tabela (a de 1995/96 dá as "
         "rodadas, sem o dia). Só os desempates pelo título têm data, pelas fichas da Wikipédia. Os autores dos "
         "gols vêm da ESPN de 2008/09 a 2015/16 e em 2020/21, da página da RSSSF de 2004/05 e das fichas dos "
-        "desempates (a ESPN não traz os lances nos outros anos). A hora é só a do ogol, desde 2003/04. Um jogo "
-        "do split de 2010/11 (Coleraine x Glenavon) fica sem data: o ogol dá \"0000-00-00\", a página da RSSSF "
-        "dessa temporada só tem as tabelas e a ESPN não tem o jogo com o mesmo placar.",
+        "desempates (a ESPN não traz os lances nos outros anos). A hora é a local de Belfast, a do ogol desde "
+        "2003/04, passada do horário de Brasília para o fuso da liga (PE-T1); os 11 jogos que o ogol marca com a "
+        "meia-noite do dia seguinte (jogo sem hora) ficam sem hora. Um jogo do split de 2010/11 (Coleraine x "
+        "Glenavon) fica sem data: o ogol dá \"0000-00-00\", a página da RSSSF dessa temporada só tem as tabelas e "
+        "a ESPN não tem o jogo com o mesmo placar.",
         "19 das 125 temporadas não fecham inteiras. Em 13, a matriz da Wikipédia tem jogos a menos ou gols "
         "diferentes das tabelas, e a classificação fica com os números publicados: 1890/91 a 1892/93, 1911/12, "
         "1920/21, 1932/33, 1956/57, 1960/61, 1967/68, 1977/78, 1980/81, 1995/96 e 1997/98. Nas outras 6, só a "
@@ -665,12 +736,16 @@ LIMITES: dict[str, list[str]] = {
         "disputados; a Gauliga Moselland, liga alemã da ocupação, também fica fora), 2019/20 (abandonada, sem "
         "campeão), as barragens com a 2ª divisão e 2026/27. Fica fora também o desempate pelo 2º lugar do grupo "
         "A de 1990/91, entre o Red Boys e o Jeunesse Wasserbillig, que é da 2ª divisão.",
+        "A hora (desde 2006/07, pelo ogol) é a local de Luxemburgo, passada do horário de Brasília (PE-T1); "
+        "2006/07 fica sem hora, porque o ogol só tem a meia-noite que marca os jogos sem hora.",
     ],
     "mne-1": [
         "Os autores dos gols só existem em 2006/07 (403 dos 414 gols; 2 jogos em que a RSSSF escreve os autores "
         "com erro ficaram sem eles) e na 1ª rodada de 2007/08 (13 gols). Não há cartões: a ESPN e o "
         "football-data não têm a liga, e a Wikipédia só traz autores nas barragens, que ficaram fora do escopo. "
-        "Falta a hora em 2006/07 e em parte das temporadas de 2007/08 a 2012/13, porque o ogol não a dá.",
+        "A hora é a local de Podgorica, a do ogol passada do horário de Brasília (PE-T1). Falta em 2006/07 e em "
+        "parte das temporadas de 2007/08 a 2012/13, porque o ogol não a dá; em 2008/09, 36 jogos que o ogol marca "
+        "com a meia-noite (sem hora) ficam sem hora.",
         "Em 2011/12 e 2025/26 a RSSSF só tem a tabela final, então os jogos foram conferidos só com a matriz da "
         "Wikipédia. Em 2008/09 as duas tabelas publicadas não concordam entre si nos gols de 7 clubes, e cada "
         "uma fecha com uma parte dos jogos; ficaram os placares do ogol, sem uma 4ª fonte jogo a jogo para "
@@ -686,7 +761,8 @@ LIMITES: dict[str, list[str]] = {
         "a RSSSF só tem as tabelas e, em 1997/98, a matriz. Esses jogos ficam só com o placar da matriz da "
         "Wikipédia. Antes de 1998/99 só 1993/94 tem rodada (pelo ogol). 1995/96 tem a data e o público da RSSSF, "
         "mas não a rodada. Em 1998/99 só 200 dos 272 jogos têm data, porque a RSSSF dá vários dias por rodada. A "
-        "hora é a do ogol, sem converter o fuso.",
+        "hora é a local do País de Gales, a do ogol passada do horário de Brasília (PE-T1); de 1999/2000 a 2001/02 "
+        "o ogol só tem a meia-noite que marca os jogos sem hora, e esses 935 jogos ficam sem hora.",
         "Os autores dos gols só aparecem onde a RSSSF os dá (sobretudo de 1999/2000 a 2004/05) e nos jogos que a "
         "ESPN tem, de 2010/11 a 2024/25, quando os gols dela fecham com o placar. 2025/26 fica sem autores. Não "
         "há fonte em lote para cartões, artilheiros, estádio e árbitro.",
@@ -696,10 +772,11 @@ LIMITES: dict[str, list[str]] = {
     "smr-1": [
         "Faltam datas de 1985/86 a 1997/98: só há a da 1ª rodada de 1985/86 e a de algumas finais. Faltam também "
         "em 2010/11 e 2011/12, em que a RSSSF só tem as tabelas e o play-off e a base é a matriz da Wikipédia, "
-        "sem datas. A hora só vem nos jogos do ogol: 2008/09 (só a fase de grupos), 2012/13 e desde 2018/19. Os "
-        "autores dos gols só entram onde a RSSSF os traz e a conta fecha com o placar: 645 gols, 499 de 2004/05. "
-        "Não há cartões, porque a ESPN e o football-data não têm a liga. Não há artilheiros: a RSSSF e a "
-        "Wikipédia só os dão em poucas temporadas.",
+        "sem datas. A hora só vem nos jogos do ogol: 2008/09 (só a fase de grupos), 2012/13 e desde 2018/19, "
+        "passada do horário de Brasília para a hora local de San Marino (PE-T1); um jogo de 2023 (ogol:8905956), "
+        "cuja hora cairia às 02:00 do dia seguinte, fica sem hora. Os autores dos gols só entram onde a RSSSF os "
+        "traz e a conta fecha com o placar: 645 gols, 499 de 2004/05. Não há cartões, porque a ESPN e o "
+        "football-data não têm a liga. Não há artilheiros: a RSSSF e a Wikipédia só os dão em poucas temporadas.",
         "1987/88, 1988/89 e 1989/90 têm a fase de liga só com a tabela final: nenhuma fonte tem os jogos, e as "
         "duas tabelas, iguais, nem fecham sozinhas nos gols. Os jogos do play-off entram. Em 1985/86, 1986/87 e "
         "1992/93, a matriz da Wikipédia é a única fonte dos jogos (a RSSSF só tem a 1ª rodada de 1985/86) e não "
@@ -710,10 +787,13 @@ LIMITES: dict[str, list[str]] = {
         "europeia de 2022/23 a 2025/26 (como no mlt-1) e 2026/27.",
     ],
     "urs-1": [
-        "Hora só de 1970 a 1990, pelo ogol, como ele dá, sem converter o fuso; o ogol não tem a hora de 1991 nem "
-        "os jogos do outono de 1976, e as edições de 1936 a 1969 vêm vazias. O público é o da RSSSF, que falta "
-        "em 1940, de 1949 a 1953 e de 1955 a 1962, e em parte de 1954. Os autores dos gols são os da RSSSF "
-        "(31.249 dos 31.307 gols), só quando a soma fecha com o placar; não há cartões, árbitros nem estádios.",
+        "Hora só de 1970 a 1990 (menos 1980), pelo ogol, na hora local de cada cidade (PE-T1): o ogol guarda a "
+        "hora local no relógio de Madri (Lisboa em 1989 e 1990) e a mostra em Brasília, e o importador a passa de "
+        "volta; os 3554 jogos que o ogol marca com a meia-noite ou com 00:00 ficam sem hora, e o ogol não tem a "
+        "hora de 1991 nem os jogos do outono de 1976, e as edições de 1936 a 1969 vêm vazias. O público é o da "
+        "RSSSF, que falta em 1940, de 1949 a 1953 e de 1955 a 1962, e em parte de 1954. Os autores dos gols são os "
+        "da RSSSF (31.249 dos 31.307 gols), só quando a soma fecha com o placar; não há cartões, árbitros nem "
+        "estádios.",
         "Os jogos dos desistentes de 1952 (o CDSA, 3 jogos) e de 1953 (o MVO, 6 jogos) não estão em nenhuma "
         "fonte: só a linha deles na tabela da RSSSF. Ficam de fora, como ficaram fora das tabelas oficiais. Os "
         "20 jogos do Lokomotiv Tbilisi em 1940 e o do Žalgiris em 1990 entram como n/p, com o placar de campo na "
@@ -743,6 +823,9 @@ LIMITES: dict[str, list[str]] = {
         "com a Wikipédia e a RSSSF de acordo entre si): ficam os números publicados.",
         "Fora do escopo (decisão do Guilherme, 22/12/2026): 1923/24 e 1943/44 (não terminaram), 1926/27 (não houve), "
         "1949/50 (abandonado), as barragens com a 2ª divisão e 2026/27.",
+        "Sem hora em 461 jogos (quase todo 1999/00 e 2000/01): o ogol dá a meia-noite do dia vista de Brasília, a "
+        "hora que ele põe quando não tem a hora. Três jogos de 30/09/2012 ficam às 23:00, como o ogol dá (o "
+        "transfermarkt dá 17:00).",
     ],
     "svn-1": [
         "Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; a RSSSF traz os autores nas páginas das "
@@ -760,6 +843,9 @@ LIMITES: dict[str, list[str]] = {
         "1949/50: o jogo Hapoel Petah Tikva 2-3 Beitar Tel Aviv foi anulado (nota da Wikipédia), mas está na matriz.",
         "Fora do escopo (decisão do Guilherme, 16/12/2026): a Liga da Palestina (1931/32 a 1946/47, no Mandato Britânico), as "
         "barragens com a 2ª divisão e 2026/27.",
+        "Sem hora em 2.445 jogos (1990/91 a 1994/95, 1999/00 a 2005/06 e alguns outros): o ogol dá a meia-noite do "
+        "dia vista de Brasília (19:00 a 22:00), a hora que ele põe quando não tem a hora; na hora local cairia de "
+        "madrugada, e o jogo fica sem hora.",
     ],
     "aze-1": [
         "Sem datas de 1992 a 2000/01 (o ogol não tem os jogos; só as da fase final de 1993, pelas fichas da Wikipédia) e sem "
@@ -790,6 +876,9 @@ LIMITES: dict[str, list[str]] = {
         "Fora do escopo (decisão do Guilherme, 09/12/2026): os campeonatos regionais antes de 1941, os da guerra "
         "(1940/41 a 1943/44), 1946 e as ligas da república dentro da Iugoslávia, a liga B de 1995/96 e 1996/97, "
         "os play-offs de rebaixamento e 2026/27 (em andamento).",
+        "A hora é a local de Zagreb, pelo ogol (no horário de Brasília, convertida), desde 1999/00; 2004/05 fica "
+        "com 57 de 192, porque o ogol dá a marca de hora desconhecida; em 2005/06 o transfermarkt dá 1 h a mais em "
+        "76 de 187 jogos, sem uma 3ª fonte.",
     ],
 }
 
@@ -943,6 +1032,9 @@ REVISAO: dict[str, list[str]] = {
         "1991 e 1992: a Mästerskapsserien com a metade dos pontos da 1ª fase.",
         "Identidade pelos links das duas Wikipédias (os mesmos artigos); \"Örgryte IS 2\" é o segundo time do Örgryte nas "
         "finais de 1897 e 1901. 1933/34: o Malmö FF, excluído depois de 13 rodadas, sem números.",
+        "PE-52: o IK Sleipner 1-3 IFK Stockholm da 1ª eliminatória de 1915 sai (a ficha copia a do jogo de "
+        "06/09/1914); PE-54: o Örgryte IS 0-1 AIK de 1998 fica sem data (ogol 05/04, transfermarkt 11/06, RSSSF "
+        "12/06).",
     ],
     "rou-1": [
         "1909/10 a 1920/21: só a tabela final da Wikipédia (sem jogos). 1921/22 a 1931/32: o mata-mata nacional pela RSSSF, "
@@ -1002,8 +1094,10 @@ REVISAO: dict[str, list[str]] = {
         "resultados dados fora de campo ficam com o placar técnico e o de campo na observação (`awd_rsssf`).",
         "Correções do ogol: 6 jogos com o mando trocado (2009, 2010, 2011/12, 2014/15 e 2018/19, em `CORRIGE_MANDO`),"
         " o \"WO\" de 2005, que foi jogado (3-1), 179 datas de jogos remarcados até 2006, pela RSSSF, e 9 desde 2007,"
-        " pela RSSSF com a ESPN. A hora fica a de Moscou (a do ogol vem no horário de Brasília). Não caíram: "
-        "Torpedo-ZIL em 2003, FC Moscow em 2009, Saturn em 2010, Amkar em 2017/18 e Khimki em 2024/25.",
+        " pela RSSSF com a ESPN. A hora fica a de Moscou: a da ESPN (UTC) ou a do ogol, que vem no horário de "
+        "Brasília, convertida pelo fuso.py; a meia-noite que o ogol põe quando não tem a hora (19:00 a 22:00 de "
+        "Brasília) fica sem hora. Não caíram: Torpedo-ZIL em 2003, FC Moscow em 2009, Saturn em 2010, Amkar em "
+        "2017/18 e Khimki em 2024/25.",
     ],
     "isl-1": [
         "Base: o ogol em 1955, 1956 e desde 1970, conferido com a matriz da Wikipédia (trava do isr-1) e com as "

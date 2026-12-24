@@ -357,7 +357,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0096,Newcastle,Clarence Acuna,35,,amarelo,ESPN
 2001-0096,Newcastle,Alan Shearer,68,,amarelo,ESPN
 2001-0096,Everton,Scot Gemmill,75,,amarelo,ESPN
-2001-0096,Newcastle, Nolberto Solano,87,,amarelo,ESPN
+2001-0096,Newcastle,Nolberto Solano,87,,amarelo,ESPN
 2001-0097,Southampton,James Beattie,37,,amarelo,ESPN
 2001-0097,Southampton,Matt Oakley,71,,amarelo,ESPN
 2001-0098,Leeds,Eirik Bakke,40,,amarelo,ESPN
@@ -749,7 +749,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0206,Derby County,Horacio Carbonari,50,,amarelo,ESPN
 2001-0206,Fulham,Sean Davis,68,,amarelo,ESPN
 2001-0207,Manchester United,Ole Gunnar Solskjaer,22,,amarelo,ESPN
-2001-0207,Newcastle, Nolberto Solano,51,,amarelo,ESPN
+2001-0207,Newcastle,Nolberto Solano,51,,amarelo,ESPN
 2001-0208,Liverpool,Jamie Carragher,38,,amarelo,ESPN
 2001-0209,Derby County,Luciano Zavagno,11,,amarelo,ESPN
 2001-0209,Derby County,Francois Grenet,24,,vermelho,ESPN
@@ -785,7 +785,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0219,Ipswich,Hermann Hreidarsson,14,,amarelo,ESPN
 2001-0219,Ipswich,Martijn Reuser,53,,amarelo,ESPN
 2001-0220,Leicester,Robbie Savage,14,,amarelo,ESPN
-2001-0220,Newcastle, Nolberto Solano,21,,amarelo,ESPN
+2001-0220,Newcastle,Nolberto Solano,21,,amarelo,ESPN
 2001-0220,Newcastle,Sylvain Distin,26,,amarelo,ESPN
 2001-0220,Leicester,Andrew Impey,89,,amarelo,ESPN
 2001-0221,Southampton,Kevin Davies,76,,amarelo,ESPN
@@ -1427,7 +1427,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0050,Arsenal,Oleg Luzhny,80,,amarelo,ESPN
 2002-0051,Newcastle,Alan Shearer,17,,amarelo,ESPN
 2002-0051,Newcastle,Gary Speed,26,,amarelo,ESPN
-2002-0051,Newcastle, Nolberto Solano,38,,amarelo,ESPN
+2002-0051,Newcastle,Nolberto Solano,38,,amarelo,ESPN
 2002-0051,Chelsea,William Gallas,43,,amarelo,ESPN
 2002-0051,Newcastle,Olivier Bernard,83,,amarelo,ESPN
 2002-0052,Everton,Alan Stubbs,38,,amarelo,ESPN
@@ -1667,7 +1667,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0119,Middlesbrough,Franck Queudrue,81,,amarelo,ESPN
 2002-0119,Middlesbrough,Franck Queudrue,90,,vermelho,ESPN
 2002-0120,Newcastle,Andy Griffin,57,,amarelo,ESPN
-2002-0120,Newcastle,Hugo Miguel Ferreira Viana,68,,amarelo,ESPN
+2002-0120,Newcastle,Hugo Viana,68,,amarelo,ESPN
 2002-0121,Aston Villa,Oyvind Leonhardsen,26,,amarelo,ESPN
 2002-0121,Aston Villa,Ian Taylor,41,,amarelo,ESPN
 2002-0121,Fulham,Andrew Melville,68,,amarelo,ESPN
@@ -2203,7 +2203,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0287,Aston Villa,Joey Gudjónsson,81,,vermelho,ESPN
 2002-0288,Newcastle,Olivier Bernard,39,,amarelo,ESPN
 2002-0288,Newcastle,Titus Bramble,68,,amarelo,ESPN
-2002-0288,Newcastle,Hugo Miguel Ferreira Viana,81,,amarelo,ESPN
+2002-0288,Newcastle,Hugo Viana,81,,amarelo,ESPN
 2002-0289,Leeds,Alan Smith,44,,amarelo,ESPN
 2002-0289,Manchester United,Paul Scholes,57,,amarelo,ESPN
 2002-0290,Bolton,Ivan Campo,20,,amarelo,ESPN
@@ -2219,7 +2219,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0292,Arsenal,Giovanni van Bronckhorst,76,,amarelo,ESPN
 2002-0292,Blackburn,Hakan Sukur,88,,amarelo,ESPN
 2002-0293,Charlton,Luke Young,28,,amarelo,ESPN
-2002-0293,Newcastle,Hugo Miguel Ferreira Viana,45,,amarelo,ESPN
+2002-0293,Newcastle,Hugo Viana,45,,amarelo,ESPN
 2002-0293,Newcastle,Aaron Hughes,68,,amarelo,ESPN
 2002-0294,Everton,Thomas Gravesen,44,,amarelo,ESPN
 2002-0294,Everton,Tony Hibbert,60,,amarelo,ESPN
@@ -2392,7 +2392,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2002-0355,Leeds,Michael Duberry,38,,amarelo,ESPN
 2002-0355,Blackburn,Andrew Cole,71,,amarelo,ESPN
 2002-0355,Leeds,Dominic Matteo,89,,amarelo,ESPN
-2002-0356,Newcastle,Hugo Miguel Ferreira Viana,13,,amarelo,ESPN
+2002-0356,Newcastle,Hugo Viana,13,,amarelo,ESPN
 2002-0356,Sunderland,Darren Williams,13,,amarelo,ESPN
 2002-0356,Sunderland,Michael Proctor,43,,amarelo,ESPN
 2002-0356,Sunderland,Joachim Bjorklund,64,,amarelo,ESPN
@@ -3225,7 +3225,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0220,Newcastle,Olivier Bernard,36,,amarelo,ESPN
 2003-0220,Newcastle,Jonathan Woodgate,78,,amarelo,ESPN
 2003-0220,Birmingham,Robbie Savage,81,,amarelo,ESPN
-2003-0220,Newcastle,Hugo Miguel Ferreira Viana,90,3,amarelo,ESPN
+2003-0220,Newcastle,Hugo Viana,90,3,amarelo,ESPN
 2003-0220,Newcastle,Craig Bellamy,90,3,amarelo,ESPN
 2003-0222,Tottenham,Christian Ziege,31,,amarelo,ESPN
 2003-0222,Fulham,Barry Hayles,56,,amarelo,ESPN
@@ -3522,7 +3522,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0342,Manchester United,Mikaël Silvestre,25,,amarelo,ESPN
 2003-0342,Liverpool,Danny Murphy,71,,amarelo,ESPN
 2003-0343,Aston Villa,Gareth Barry,13,,amarelo,ESPN
-2003-0343,Aston Villa, Nolberto Solano,57,,vermelho,ESPN
+2003-0343,Aston Villa,Nolberto Solano,57,,vermelho,ESPN
 2003-0344,Southampton,Kevin Phillips,23,,amarelo,ESPN
 2003-0344,Bolton,Kevin Nolan,26,,amarelo,ESPN
 2003-0344,Bolton,Ivan Campo,39,,amarelo,ESPN
@@ -3535,7 +3535,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0346,Leeds,Gary Kelly,39,,amarelo,ESPN
 2003-0346,Portsmouth,Alexey Smertin,59,,amarelo,ESPN
 2003-0346,Portsmouth,Arjan De Zeeuw,70,,amarelo,ESPN
-2003-0347,Newcastle,Hugo Miguel Ferreira Viana,80,,amarelo,ESPN
+2003-0347,Newcastle,Hugo Viana,80,,amarelo,ESPN
 2003-0347,Chelsea,Robert Huth,81,,amarelo,ESPN
 2003-0347,Chelsea,Jimmy Floyd Hasselbaink,90,4,amarelo,ESPN
 2003-0348,Tottenham,Jamie Redknapp,58,,amarelo,ESPN
@@ -3555,7 +3555,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2003-0354,Fulham,Junichi Inamoto,57,,amarelo,ESPN
 2003-0354,Fulham,Alain Goma,84,,amarelo,ESPN
 2003-0355,Everton,Wayne Rooney,81,,amarelo,ESPN
-2003-0356,Aston Villa, Nolberto Solano,58,,amarelo,ESPN
+2003-0356,Aston Villa,Nolberto Solano,58,,amarelo,ESPN
 2003-0356,Tottenham,Jermain Defoe,81,,amarelo,ESPN
 2003-0356,Aston Villa,Thomas Sorensen,88,,amarelo,ESPN
 2003-0357,Bolton,Emerson Thome,27,,amarelo,ESPN
@@ -3805,7 +3805,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0070,Arsenal,Gaël Clichy,67,,amarelo,ESPN
 2004-0071,Aston Villa,Gavin McCann,60,,amarelo,ESPN
 2004-0071,Blackburn,Brett Emerton,60,,amarelo,ESPN
-2004-0071,Aston Villa, Nolberto Solano,69,,amarelo,ESPN
+2004-0071,Aston Villa,Nolberto Solano,69,,amarelo,ESPN
 2004-0071,Blackburn,Lucas Neill,87,,amarelo,ESPN
 2004-0072,Tottenham,Jamie Redknapp,60,,amarelo,ESPN
 2004-0072,Tottenham,Jermain Defoe,64,,amarelo,ESPN
@@ -4093,7 +4093,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0183,Blackburn,Garry Flitcroft,34,,amarelo,ESPN
 2004-0183,Newcastle,Laurent Robert,78,,amarelo,ESPN
 2004-0184,Chelsea,Arjen Robben,45,1,amarelo,ESPN
-2004-0184,Aston Villa, Nolberto Solano,59,,amarelo,ESPN
+2004-0184,Aston Villa,Nolberto Solano,59,,amarelo,ESPN
 2004-0184,Aston Villa,Liam Ridgewell,60,,amarelo,ESPN
 2004-0184,Chelsea,Tiago,69,,amarelo,ESPN
 2004-0184,Aston Villa,Olof Mellberg,82,,amarelo,ESPN
@@ -4246,7 +4246,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0235,Manchester United,Cristiano Ronaldo,38,,amarelo,ESPN
 2004-0235,Aston Villa,Lee Hendrie,45,2,amarelo,ESPN
 2004-0235,Aston Villa,Jlloyd Samuel,51,,amarelo,ESPN
-2004-0235,Aston Villa, Nolberto Solano,73,,amarelo,ESPN
+2004-0235,Aston Villa,Nolberto Solano,73,,amarelo,ESPN
 2004-0236,Middlesbrough,Franck Queudrue,22,,amarelo,ESPN
 2004-0236,Middlesbrough,Ray Parlour,25,,amarelo,ESPN
 2004-0236,Middlesbrough,Tony McMahon,53,,amarelo,ESPN
@@ -4349,7 +4349,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0268,Southampton,Olivier Bernard,47,,amarelo,ESPN
 2004-0268,Southampton,Jamie Redknapp,58,,amarelo,ESPN
 2004-0269,Aston Villa,Eric Djemba-Djemba,34,,amarelo,ESPN
-2004-0269,Aston Villa, Nolberto Solano,60,,amarelo,ESPN
+2004-0269,Aston Villa,Nolberto Solano,60,,amarelo,ESPN
 2004-0269,Aston Villa,Lee Hendrie,85,,amarelo,ESPN
 2004-0270,Crystal Palace,Mikele Leigertwood,10,,amarelo,ESPN
 2004-0270,Birmingham,Jermaine Pennant,27,,amarelo,ESPN
@@ -4634,10 +4634,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0355,Charlton,Chris Perry,85,,vermelho,ESPN
 2004-0356,Aston Villa,Stefan Postma,6,,amarelo,ESPN
 2004-0356,Tottenham,Sean Davis,17,,amarelo,ESPN
-2004-0356,Aston Villa, Nolberto Solano,90,2,amarelo,ESPN
+2004-0356,Aston Villa,Nolberto Solano,90,2,amarelo,ESPN
 2004-0358,Fulham,Edwin van der Sar,62,,amarelo,ESPN
 2004-0358,Newcastle,Steven Taylor,67,,amarelo,ESPN
-2004-0359,Aston Villa, Nolberto Solano,75,,amarelo,ESPN
+2004-0359,Aston Villa,Nolberto Solano,75,,amarelo,ESPN
 2004-0359,Manchester City,Joey Barton,85,,amarelo,ESPN
 2004-0360,Blackburn,Lucas Neill,37,,amarelo,ESPN
 2004-0360,Fulham,Luis Boa Morte,69,,amarelo,ESPN
@@ -4781,7 +4781,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0020,Arsenal,Philippe Senderos,90,1,amarelo,ESPN
 2005-0021,Middlesbrough,George Boateng,28,,amarelo,ESPN
 2005-0022,Portsmouth,Richard Hughes,11,,amarelo,ESPN
-2005-0022,Aston Villa, Nolberto Solano,11,,vermelho,ESPN
+2005-0022,Aston Villa,Nolberto Solano,11,,vermelho,ESPN
 2005-0022,Aston Villa,Gareth Barry,16,,amarelo,ESPN
 2005-0022,Portsmouth,Jhon Viáfara,32,,amarelo,ESPN
 2005-0022,Portsmouth,Lomana Tresor LuaLua,51,,amarelo,ESPN
@@ -5112,7 +5112,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0117,Manchester United,Wes Brown,38,,amarelo,ESPN
 2005-0117,Manchester United,Ruud van Nistelrooy,71,,amarelo,ESPN
 2005-0118,Chelsea,John Terry,32,,amarelo,ESPN
-2005-0118,Newcastle, Nolberto Solano,43,,amarelo,ESPN
+2005-0118,Newcastle,Nolberto Solano,43,,amarelo,ESPN
 2005-0118,Chelsea,Frank Lampard,87,,amarelo,ESPN
 2005-0119,Portsmouth,Jhon Viáfara,62,,amarelo,ESPN
 2005-0119,Liverpool,Dietmar Hamann,75,,amarelo,ESPN
@@ -5867,7 +5867,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2005-0354,Manchester City,David Sommeil,66,,amarelo,ESPN
 2005-0355,West Ham,Hayden Mullins,82,,vermelho,ESPN
 2005-0355,Liverpool,Luis García,82,,vermelho,ESPN
-2005-0356,Newcastle, Nolberto Solano,51,,amarelo,ESPN
+2005-0356,Newcastle,Nolberto Solano,51,,amarelo,ESPN
 2005-0356,Birmingham,Mario Melchiot,74,,amarelo,ESPN
 2005-0356,Birmingham,Damien Johnson,75,,amarelo,ESPN
 2005-0356,Newcastle,Stephen Carr,89,,amarelo,ESPN
@@ -6228,7 +6228,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0076,Reading,André Bikey,83,,vermelho,ESPN
 2006-0077,Manchester United,Rio Ferdinand,28,,amarelo,ESPN
 2006-0077,Manchester United,John O'Shea,40,,amarelo,ESPN
-2006-0078,Newcastle, Nolberto Solano,44,,amarelo,ESPN
+2006-0078,Newcastle,Nolberto Solano,44,,amarelo,ESPN
 2006-0078,Bolton,Gary Speed,60,,amarelo,ESPN
 2006-0078,Newcastle,Emre Belözoglu,72,,amarelo,ESPN
 2006-0078,Bolton,El-Hadji Diouf,72,,amarelo,ESPN
@@ -6432,7 +6432,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0137,Portsmouth,David Thompson,37,,amarelo,ESPN
 2006-0137,Portsmouth,Dejan Stefanovic,43,,amarelo,ESPN
 2006-0137,Newcastle,Titus Bramble,63,,amarelo,ESPN
-2006-0137,Newcastle, Nolberto Solano,81,,amarelo,ESPN
+2006-0137,Newcastle,Nolberto Solano,81,,amarelo,ESPN
 2006-0138,Wigan,Emmerson Boyce,8,,amarelo,ESPN
 2006-0138,Wigan,Leighton Baines,33,,amarelo,ESPN
 2006-0138,Wigan,Emile Heskey,56,,amarelo,ESPN
@@ -6510,7 +6510,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0155,Middlesbrough,Emanuel Pogatetz,90,1,amarelo,ESPN
 2006-0155,Middlesbrough,Robert Huth,90,6,amarelo,ESPN
 2006-0156,Reading,Graeme Murty,64,,amarelo,ESPN
-2006-0156,Newcastle, Nolberto Solano,82,,amarelo,ESPN
+2006-0156,Newcastle,Nolberto Solano,82,,amarelo,ESPN
 2006-0157,Wigan,Josip Skoko,26,,amarelo,ESPN
 2006-0157,Wigan,David Cotterill,63,,amarelo,ESPN
 2006-0157,Wigan,Paul Scharner,90,2,amarelo,ESPN
@@ -6735,7 +6735,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0227,Everton,Tim Cahill,49,,amarelo,ESPN
 2006-0227,Everton,Victor Anichebe,71,,amarelo,ESPN
 2006-0228,Newcastle,Peter Ramage,39,,amarelo,ESPN
-2006-0228,Newcastle, Nolberto Solano,40,,amarelo,ESPN
+2006-0228,Newcastle,Nolberto Solano,40,,amarelo,ESPN
 2006-0228,Newcastle,Nicky Butt,45,,amarelo,ESPN
 2006-0228,Tottenham,Pascal Chimbonda,45,,amarelo,ESPN
 2006-0228,Newcastle,Paul Huntington,81,,amarelo,ESPN
@@ -6972,7 +6972,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0297,Liverpool,Jermaine Pennant,90,2,amarelo,ESPN
 2006-0297,Aston Villa,John Carew,90,2,amarelo,ESPN
 2006-0298,Charlton,Amdy Faye,47,,amarelo,ESPN
-2006-0298,Newcastle, Nolberto Solano,71,,amarelo,ESPN
+2006-0298,Newcastle,Nolberto Solano,71,,amarelo,ESPN
 2006-0298,Newcastle,Scott Parker,85,,amarelo,ESPN
 2006-0299,Everton,Alan Stubbs,32,,amarelo,ESPN
 2006-0299,Everton,Manuel Fernandes,42,,amarelo,ESPN
@@ -7231,7 +7231,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0379,Tottenham,Anthony Gardner,36,,amarelo,ESPN
 2006-0380,Newcastle,Shola Ameobi,19,,amarelo,ESPN
 2006-0380,Watford,Douglas Rinaldi,22,,amarelo,ESPN
-2006-0380,Newcastle, Nolberto Solano,23,,amarelo,ESPN
+2006-0380,Newcastle,Nolberto Solano,23,,amarelo,ESPN
 2006-0380,Watford,Al Bangura,39,,amarelo,ESPN
 2006-0380,Newcastle,Nicky Butt,52,,amarelo,ESPN
 2006-0380,Newcastle,Alan O'Brien,73,,amarelo,ESPN
@@ -7602,7 +7602,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0101,Portsmouth,Hermann Hreidarsson,25,,amarelo,ESPN
 2007-0101,West Ham,Craig Bellamy,25,,amarelo,ESPN
 2007-0101,West Ham,Mark Noble,50,,amarelo,ESPN
-2007-0101,West Ham, Nolberto Solano,69,,amarelo,ESPN
+2007-0101,West Ham,Nolberto Solano,69,,amarelo,ESPN
 2007-0101,Portsmouth,Papa Bouba Diop,78,,amarelo,ESPN
 2007-0101,West Ham,Carlton Cole,81,,amarelo,ESPN
 2007-0102,Newcastle,Abdoulaye Faye,71,,amarelo,ESPN
@@ -7735,7 +7735,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0140,Blackburn,Tugay Kerimoglu,70,,amarelo,ESPN
 2007-0140,Newcastle,James Milner,90,5,amarelo,ESPN
 2007-0141,West Ham,Matthew Etherington,23,,amarelo,ESPN
-2007-0141,West Ham, Nolberto Solano,34,,amarelo,ESPN
+2007-0141,West Ham,Nolberto Solano,34,,amarelo,ESPN
 2007-0141,Chelsea,John Obi Mikel,37,,amarelo,ESPN
 2007-0141,Chelsea,Salomon Kalou,41,,amarelo,ESPN
 2007-0141,West Ham,Luis Boa Morte,45,,amarelo,ESPN
@@ -7863,7 +7863,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0175,Middlesbrough,George Boateng,31,,amarelo,ESPN
 2007-0175,West Ham,Scott Parker,33,,amarelo,ESPN
 2007-0175,West Ham,Jonathan Spector,39,,amarelo,ESPN
-2007-0175,West Ham, Nolberto Solano,55,,amarelo,ESPN
+2007-0175,West Ham,Nolberto Solano,55,,amarelo,ESPN
 2007-0175,Middlesbrough,Julio Arca,67,,amarelo,ESPN
 2007-0176,Sunderland,Daryl Murphy,33,,amarelo,ESPN
 2007-0176,Sunderland,Grant Leadbitter,38,,amarelo,ESPN
@@ -15989,7 +15989,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0316,Sunderland,Marcos Alonso,72,,amarelo,ESPN
 2013-0316,Sunderland,Connor Wickham,75,,amarelo,ESPN
 2013-0316,West Ham,Winston Reid,88,,amarelo,ESPN
-2013-0316,West Ham,Adrián ,90,2,amarelo,ESPN
+2013-0316,West Ham,Adrián,90,2,amarelo,ESPN
 2013-0317,Aston Villa,Joe Bennett,59,,amarelo,ESPN
 2013-0317,Aston Villa,Ashley Westwood,67,,amarelo,ESPN
 2013-0317,Fulham,Steve Sidwell,84,,amarelo,ESPN
@@ -16012,7 +16012,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0324,Arsenal,Mathieu Flamini,44,,amarelo,ESPN
 2013-0324,Arsenal,Mikel Arteta,90,,amarelo,ESPN
 2013-0325,West Ham,James Tomkins,43,,amarelo,ESPN
-2013-0325,West Ham,Adrián ,70,,amarelo,ESPN
+2013-0325,West Ham,Adrián,70,,amarelo,ESPN
 2013-0325,West Ham,Antonio Nocerino,80,,amarelo,ESPN
 2013-0325,West Ham,Pablo Armero,86,,amarelo,ESPN
 2013-0326,Sunderland,Marcos Alonso,21,,amarelo,ESPN
@@ -16364,7 +16364,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0045,Southampton,Morgan Schneiderlin,89,,amarelo,ESPN
 2014-0046,West Ham,Winston Reid,4,,amarelo,ESPN
 2014-0046,Liverpool,Mario Balotelli,17,,amarelo,ESPN
-2014-0046,West Ham,Adrián ,17,,amarelo,ESPN
+2014-0046,West Ham,Adrián,17,,amarelo,ESPN
 2014-0046,West Ham,Cheikhou Kouyaté,28,,amarelo,ESPN
 2014-0046,West Ham,Carl Jenkinson,66,,amarelo,ESPN
 2014-0047,Everton,Samuel Eto'o,56,,amarelo,ESPN
@@ -16411,7 +16411,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0056,Manchester United,Ander Herrera,48,,amarelo,ESPN
 2014-0056,Manchester United,Wayne Rooney,59,,vermelho,ESPN
 2014-0056,West Ham,Diafra Sakho,72,,amarelo,ESPN
-2014-0056,West Ham,Adrián ,90,1,amarelo,ESPN
+2014-0056,West Ham,Adrián,90,1,amarelo,ESPN
 2014-0057,Southampton,Nathaniel Clyne,26,,amarelo,ESPN
 2014-0057,QPR,Karl Henry,30,,amarelo,ESPN
 2014-0057,Southampton,Sadio Mané,33,,amarelo,ESPN
@@ -17148,7 +17148,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0239,Stoke City,Marc Muniesa,89,,amarelo,ESPN
 2014-0240,Manchester United,Marcos Rojo,43,,amarelo,ESPN
 2014-0240,West Ham,Alex Song,73,,amarelo,ESPN
-2014-0240,West Ham,Adrián ,80,,amarelo,ESPN
+2014-0240,West Ham,Adrián,80,,amarelo,ESPN
 2014-0240,Manchester United,Luke Shaw,83,,amarelo,ESPN
 2014-0240,Manchester United,Wayne Rooney,83,,amarelo,ESPN
 2014-0240,Manchester United,Luke Shaw,90,3,vermelho,ESPN
@@ -17194,7 +17194,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0248,Southampton,Sadio Mané,39,,amarelo,ESPN
 2014-0248,Southampton,José Fonte,42,,amarelo,ESPN
 2014-0248,West Ham,Carlton Cole,50,,amarelo,ESPN
-2014-0248,West Ham,Adrián ,61,,vermelho,ESPN
+2014-0248,West Ham,Adrián,61,,vermelho,ESPN
 2014-0249,Manchester City,Sergio Agüero,45,1,amarelo,ESPN
 2014-0249,Manchester City,James Milner,52,,amarelo,ESPN
 2014-0249,Stoke City,Marko Arnautovic,64,,amarelo,ESPN
@@ -17729,7 +17729,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0017,West Ham,Carl Jenkinson,40,,amarelo,ESPN
 2015-0017,Leicester,Shinji Okazaki,54,,amarelo,ESPN
 2015-0017,Leicester,Yohan Benalouane,88,,amarelo,ESPN
-2015-0017,West Ham,Adrián ,90,2,vermelho,ESPN
+2015-0017,West Ham,Adrián,90,2,vermelho,ESPN
 2015-0018,Arsenal,Francis Coquelin,41,,amarelo,ESPN
 2015-0018,Crystal Palace,James McArthur,45,1,amarelo,ESPN
 2015-0019,Manchester City,Vincent Kompany,33,,amarelo,ESPN
@@ -18664,7 +18664,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0294,West Ham,Angelo Ogbonna,45,3,amarelo,ESPN
 2015-0294,West Ham,Cheikhou Kouyaté,64,,amarelo,ESPN
 2015-0294,West Ham,Michail Antonio,88,,amarelo,ESPN
-2015-0294,West Ham,Adrián ,89,,amarelo,ESPN
+2015-0294,West Ham,Adrián,89,,amarelo,ESPN
 2015-0294,Chelsea,Cesc Fàbregas,90,1,amarelo,ESPN
 2015-0294,Chelsea,Willian,90,1,amarelo,ESPN
 2015-0295,Leicester,Kasper Schmeichel,30,,amarelo,ESPN
@@ -19304,7 +19304,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0094,Arsenal,Alexis Sánchez,66,,amarelo,ESPN
 2016-0094,Arsenal,Kieran Gibbs,80,,amarelo,ESPN
 2016-0095,Tottenham,Danny Rose,37,,amarelo,ESPN
-2016-0095,Tottenham,Son Heung-Min,41,,amarelo,ESPN
+2016-0095,Tottenham,Son Heung-min,41,,amarelo,ESPN
 2016-0095,Leicester,Riyad Mahrez,54,,amarelo,ESPN
 2016-0095,Leicester,Ahmed Musa,63,,amarelo,ESPN
 2016-0095,Leicester,Jamie Vardy,65,,amarelo,ESPN
@@ -19346,7 +19346,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0104,Middlesbrough,Marten de Roon,89,,amarelo,ESPN
 2016-0105,West Ham,Michail Antonio,12,,amarelo,ESPN
 2016-0105,West Ham,Edimilson Fernandes,72,,amarelo,ESPN
-2016-0105,West Ham,Adrián ,76,,amarelo,ESPN
+2016-0105,West Ham,Adrián,76,,amarelo,ESPN
 2016-0105,West Ham,Mark Noble,88,,amarelo,ESPN
 2016-0105,Stoke City,Joe Allen,90,3,amarelo,ESPN
 2016-0106,Tottenham,Kevin Wimmer,6,,amarelo,ESPN
@@ -19878,7 +19878,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0241,Hull City,Andrea Ranocchia,70,,amarelo,ESPN
 2016-0241,Arsenal,Alexis Sánchez,76,,amarelo,ESPN
 2016-0241,Hull City,Sam Clucas,90,1,vermelho,ESPN
-2016-0242,Tottenham,Son Heung-Min,28,,amarelo,ESPN
+2016-0242,Tottenham,Son Heung-min,28,,amarelo,ESPN
 2016-0242,Liverpool,Jordan Henderson,53,,amarelo,ESPN
 2016-0242,Liverpool,Joël Matip,56,,amarelo,ESPN
 2016-0242,Tottenham,Harry Kane,67,,amarelo,ESPN
@@ -20863,7 +20863,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0149,Southampton,Mario Lemina,76,,amarelo,ESPN
 2017-0150,West Ham,Declan Rice,17,,amarelo,ESPN
 2017-0150,Manchester City,Kevin De Bruyne,59,,amarelo,ESPN
-2017-0150,West Ham,Adrián ,90,4,amarelo,ESPN
+2017-0150,West Ham,Adrián,90,4,amarelo,ESPN
 2017-0150,Manchester City,Gabriel Jesus,90,5,amarelo,ESPN
 2017-0151,Watford,Marvin Zeegelaar,39,,vermelho,ESPN
 2017-0151,Burnley,Phil Bardsley,86,,amarelo,ESPN
@@ -20887,7 +20887,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0156,Tottenham,Mousa Dembélé,66,,amarelo,ESPN
 2017-0157,West Ham,Marko Arnautovic,7,,amarelo,ESPN
 2017-0157,Chelsea,Marcos Alonso,18,,amarelo,ESPN
-2017-0157,West Ham,Adrián ,58,,amarelo,ESPN
+2017-0157,West Ham,Adrián,58,,amarelo,ESPN
 2017-0157,West Ham,Winston Reid,67,,amarelo,ESPN
 2017-0157,West Ham,Aaron Cresswell,68,,amarelo,ESPN
 2017-0157,West Ham,Pedro Obiang,70,,amarelo,ESPN
@@ -22249,7 +22249,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0187,Huddersfield,Elias Kachunga,23,,amarelo,ESPN
 2018-0187,Manchester United,Fred,30,,amarelo,ESPN
 2018-0188,Bournemouth,Jefferson Lerma,45,4,amarelo,ESPN
-2018-0188,Tottenham,Son Heung-Min,76,,amarelo,ESPN
+2018-0188,Tottenham,Son Heung-min,76,,amarelo,ESPN
 2018-0188,Tottenham,Harry Winks,87,,amarelo,ESPN
 2018-0189,Watford,Ben Foster,58,,amarelo,ESPN
 2018-0190,Southampton,Matt Targett,66,,amarelo,ESPN
@@ -22494,7 +22494,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0259,Chelsea,Jorginho,60,,amarelo,ESPN
 2018-0259,Chelsea,Marcos Alonso,69,,amarelo,ESPN
 2018-0259,Manchester City,Ilkay Gündogan,77,,amarelo,ESPN
-2018-0260,Tottenham,Son Heung-Min,15,,amarelo,ESPN
+2018-0260,Tottenham,Son Heung-min,15,,amarelo,ESPN
 2018-0260,Tottenham,Danny Rose,20,,amarelo,ESPN
 2018-0260,Tottenham,Jan Vertonghen,28,,amarelo,ESPN
 2018-0260,Leicester,Youri Tielemans,85,,amarelo,ESPN
@@ -22835,7 +22835,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0362,Tottenham,Eric Dier,11,,amarelo,ESPN
 2018-0362,Tottenham,Toby Alderweireld,23,,amarelo,ESPN
 2018-0362,Tottenham,Moussa Sissoko,40,,amarelo,ESPN
-2018-0362,Tottenham,Son Heung-Min,43,,vermelho,ESPN
+2018-0362,Tottenham,Son Heung-min,43,,vermelho,ESPN
 2018-0362,Tottenham,Juan Foyth,48,,vermelho,ESPN
 2018-0362,Tottenham,Victor Wanyama,90,3,amarelo,ESPN
 2018-0362,Tottenham,Dele Alli,90,3,amarelo,ESPN
@@ -23124,7 +23124,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0065,Everton,Morgan Schneiderlin,59,,amarelo,ESPN
 2019-0065,Everton,Yerry Mina,70,,amarelo,ESPN
 2019-0066,Sheffield United,Jack O'Connell,63,,amarelo,ESPN
-2019-0066,Liverpool,Adrián ,83,,amarelo,ESPN
+2019-0066,Liverpool,Adrián,83,,amarelo,ESPN
 2019-0067,Tottenham,Sèrge Aurier,27,,amarelo,ESPN
 2019-0067,Tottenham,Sèrge Aurier,31,,vermelho,ESPN
 2019-0067,Southampton,Maya Yoshida,68,,amarelo,ESPN
@@ -23300,7 +23300,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0110,Everton,Theo Walcott,30,,amarelo,ESPN
 2019-0110,Tottenham,Christian Eriksen,31,,amarelo,ESPN
 2019-0110,Tottenham,Tanguy Ndombele,65,,amarelo,ESPN
-2019-0110,Tottenham,Son Heung-Min,79,,vermelho,ESPN
+2019-0110,Tottenham,Son Heung-min,79,,vermelho,ESPN
 2019-0111,Watford,Christian Kabasele,49,,amarelo,ESPN
 2019-0111,Watford,Christian Kabasele,65,,vermelho,ESPN
 2019-0111,Watford,Will Hughes,69,,amarelo,ESPN
@@ -23551,7 +23551,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0178,Chelsea,Mateo Kovacic,43,,amarelo,ESPN
 2019-0178,Tottenham,Paulo Gazzaniga,45,3,amarelo,ESPN
 2019-0178,Tottenham,Moussa Sissoko,58,,amarelo,ESPN
-2019-0178,Tottenham,Son Heung-Min,62,,vermelho,ESPN
+2019-0178,Tottenham,Son Heung-min,62,,vermelho,ESPN
 2019-0178,Tottenham,Toby Alderweireld,67,,amarelo,ESPN
 2019-0178,Chelsea,Antonio Rüdiger,78,,amarelo,ESPN
 2019-0179,Watford,Étienne Capoue,36,,amarelo,ESPN
@@ -26373,7 +26373,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0266,Arsenal,Cédric,58,,amarelo,ESPN
 2021-0266,Arsenal,Eddie Nketiah,90,3,amarelo,ESPN
 2021-0266,Watford,Cucho Hernández,90,6,amarelo,ESPN
-2021-0267,Tottenham,Son Heung-Min,24,,amarelo,ESPN
+2021-0267,Tottenham,Son Heung-min,24,,amarelo,ESPN
 2021-0267,Tottenham,Cristian Romero,30,,amarelo,ESPN
 2021-0268,Watford,Imran Louza,19,,amarelo,ESPN
 2021-0268,Wolverhampton,Rayan Aït-Nouri,35,,amarelo,ESPN
@@ -26754,7 +26754,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0380,Norwich,Sam Byram,15,,amarelo,ESPN
 2021-0380,Norwich,Mathias Normann,31,,amarelo,ESPN
 2021-0380,Norwich,Tony Springett,74,,amarelo,ESPN
-2021-0380,Tottenham,Son Heung-Min,85,,amarelo,ESPN
+2021-0380,Tottenham,Son Heung-min,85,,amarelo,ESPN
 2022-0001,Arsenal,Granit Xhaka,44,,amarelo,ESPN
 2022-0001,Arsenal,Ben White,60,,amarelo,ESPN
 2022-0001,Crystal Palace,Nathaniel Clyne,64,,amarelo,ESPN
@@ -27507,7 +27507,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-0198,Wolverhampton,,14,,amarelo,ESPN
 2022-0198,Manchester City,Rodri,25,,amarelo,ESPN
 2022-0199,Fulham,João Palhinha,16,,amarelo,ESPN
-2022-0199,Tottenham,Son Heung-Min,28,,amarelo,ESPN
+2022-0199,Tottenham,Son Heung-min,28,,amarelo,ESPN
 2022-0199,Tottenham,Cristian Romero,70,,amarelo,ESPN
 2022-0199,Tottenham,Rodrigo Bentancur,78,,amarelo,ESPN
 2022-0200,Fulham,João Palhinha,22,,amarelo,ESPN
@@ -28015,7 +28015,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-0329,Manchester City,Jack Grealish,70,,amarelo,ESPN
 2022-0329,Manchester City,Ederson,90,6,amarelo,ESPN
 2022-0329,Manchester City,Kyle Walker,90,8,amarelo,ESPN
-2022-0330,Tottenham,Son Heung-Min,52,,amarelo,ESPN
+2022-0330,Tottenham,Son Heung-min,52,,amarelo,ESPN
 2022-0330,Liverpool,Ibrahima Konaté,70,,amarelo,ESPN
 2022-0330,Liverpool,Diogo Jota,81,,amarelo,ESPN
 2022-0330,Liverpool,James Milner,90,1,amarelo,ESPN
@@ -29015,7 +29015,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0161,Tottenham,Pape Matar Sarr,54,,amarelo,ESPN
 2023-0161,Tottenham,Yves Bissouma,70,,vermelho,ESPN
 2023-0161,Tottenham,Ben Davies,73,,amarelo,ESPN
-2023-0161,Tottenham,Son Heung-Min,79,,amarelo,ESPN
+2023-0161,Tottenham,Son Heung-min,79,,amarelo,ESPN
 2023-0161,Nottingham Forest,Murillo,82,,amarelo,ESPN
 2023-0161,Nottingham Forest,Harry Toffolo,90,,amarelo,ESPN
 2023-0162,Everton,James Garner,82,,amarelo,ESPN
@@ -29696,7 +29696,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0315,Brentford,Mads Roerslev,88,,amarelo,ESPN
 2023-0316,Burnley,Josh Cullen,28,,amarelo,ESPN
 2023-0316,Brighton,Joël Veltman,90,1,amarelo,ESPN
-2023-0316,Brighton,Mark O’Mahony,90,7,amarelo,ESPN
+2023-0316,Brighton,Mark O'Mahony,90,7,amarelo,ESPN
 2023-0317,Manchester City,Kevin De Bruyne,43,,amarelo,ESPN
 2023-0318,Tottenham,Micky van de Ven,27,,amarelo,ESPN
 2023-0318,Tottenham,Yves Bissouma,47,,amarelo,ESPN
@@ -31080,7 +31080,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0235,Wolverhampton,Matheus Cunha,90,7,amarelo,ESPN
 2024-0236,Arsenal,Jurriën Timber,25,,amarelo,ESPN
 2024-0236,Arsenal,Martin Ødegaard,71,,amarelo,ESPN
-2024-0237,Tottenham,Son Heung-Min,41,,amarelo,ESPN
+2024-0237,Tottenham,Son Heung-min,41,,amarelo,ESPN
 2024-0238,Manchester United,Harry Maguire,49,,amarelo,ESPN
 2024-0238,Manchester United,Bruno Fernandes,64,,amarelo,ESPN
 2024-0238,Crystal Palace,Will Hughes,72,,amarelo,ESPN

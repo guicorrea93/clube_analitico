@@ -15,7 +15,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Fontes:**
 
-- ogol (zerozero, "liga-georgiana"): base dos jogos desde 2005/06, com data, hora (a que o ogol dá, sem converter o fuso) e rodada; as edições de 1991 a 2004/05 vêm vazias e o ogol não tem 1990 nem 2016; calendários em `data/cache/ogol-geo-1/`;
+- ogol (zerozero, "liga-georgiana"): base dos jogos desde 2005/06, com data, hora (a do ogol, que vem no horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada; as edições de 1991 a 2004/05 vêm vazias e o ogol não tem 1990 nem 2016; calendários em `data/cache/ogol-geo-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1990 a 2004/05 e de 2016, sem datas; depois, conferência jogo a jogo) e as tabelas (ordem oficial, punições, bônus, notas); as fichas do desempate de 2003/04 e dos play-offs de 2016 (data, hora, autores dos gols, estádio, público e árbitro). As matrizes de 1990 a 1993/94 citam o globalsportsarchive, jogo a jogo;
 - RSSSF: a página de cada temporada (tablesg/geor90.html a geor09.html, geor2010.html a geor2016.html, geor2016a.html, geor2017.html a geor2026.html, umas em UTF-16): as tabelas; de 1990 a 1995/96, as matrizes ("Crosstable"), como 3ª fonte dos placares da matriz da Wikipédia (`casar_cruzada`; "3-0*" é o jogo não disputado); de 1995/96 a 2004/05 e em 2016, os jogos rodada a rodada (a rodada, a data e os autores dos gols dos jogos da matriz, e o 3º placar quando a matriz não fecha com as tabelas: `casar_rsssf`, um a um e, quando não basta, a fase inteira); desde 2005/06, o voto na conferência do ogol, os resultados dados fora de campo ("awd") e os autores dos gols; a lista de campeões (georchamp.html). Não há lista de artilheiros da liga.
 
@@ -37,7 +37,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 2900 | 17% | 0% | 41% | 0% | 0% | 0% | 0% | 4% | 0.0 |
-| 2000s | 1898 | 100% | 32% | 100% | 0% | 0% | 0% | 0% | 48% | 0.0 |
+| 2000s | 1898 | 100% | 19% | 100% | 0% | 0% | 0% | 0% | 48% | 0.0 |
 | 2010s | 1867 | 100% | 85% | 90% | 1% | 1% | 1% | 0% | 0% | 0.0 |
 | 2020s | 1170 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 60% | 0.0 |
 
@@ -182,7 +182,7 @@ Registradas em `coleta/geo-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
-- Sem datas de 1990 a 1994/95 nem em 1997/98. Antes de 2005/06 o ogol não tem os jogos: as edições de 1991 a 2004/05 vêm vazias, e não há 1990 nem 2016. A matriz da Wikipédia não tem datas, e a RSSSF só tem as matrizes até 1994/95 e as rodadas sem os dias em 1997/98. De 1995/96 a 2004/05 e em 2016, a data é a da rodada ou a do jogo na RSSSF, só em parte dos jogos de 1996/97 e de 1998/99 a 2000/01. A hora existe desde 2005/06 (a do ogol, sem converter o fuso) e nos play-offs de 2016 (as fichas da Wikipédia).
+- Sem datas de 1990 a 1994/95 nem em 1997/98. Antes de 2005/06 o ogol não tem os jogos: as edições de 1991 a 2004/05 vêm vazias, e não há 1990 nem 2016. A matriz da Wikipédia não tem datas, e a RSSSF só tem as matrizes até 1994/95 e as rodadas sem os dias em 1997/98. De 1995/96 a 2004/05 e em 2016, a data é a da rodada ou a do jogo na RSSSF, só em parte dos jogos de 1996/97 e de 1998/99 a 2000/01. A hora é a do ogol, convertida do horário de Brasília para o de Tbilisi, e a das fichas da Wikipédia nos play-offs de 2016. Em 2005/06, a hora do ogol cai depois da meia-noite local, é a do jogo sem horário, e fica sem hora (só 2 jogos a têm). Na prática, a hora existe desde 2006/07.
 - Autores dos gols só onde a RSSSF os traz e a conta fecha com o placar: de 1999/2000 a 2005/06 (em parte em 2000/01 e 2003/04) e de 2022 a 2026 (metade em 2024). Também há os do desempate de 2003/04 e dos play-offs de 2016, pelas fichas da Wikipédia. De 2006/07 a 2021 quase não há autores. Não há cartões, porque a ESPN e o football-data não têm a liga, e a RSSSF não tem a lista de artilheiros da liga.
 - De 1990 a 1993/94, a matriz da RSSSF põe 433 jogos no campo do outro clube em relação à da Wikipédia (o mesmo placar visto do outro lado). As tabelas não decidem e não há outra fonte jogo a jogo, então fica o mando da Wikipédia, que nessas temporadas cita o globalsportsarchive. Em 1990 (o Iveria Khashuri, por um gol) e em 1992/93 (6 clubes, nos gols), a matriz não fecha com as tabelas, que concordam entre si, e a classificação fica com os números publicados nesses clubes. Nas outras divergências (1994/95, 1999/2000, 2011/12 e 2014/15), uma das tabelas tem erro de digitação e a outra fecha com os jogos.
 - Fora do escopo (decisão do Guilherme, 23/12/2026): a liga da RSS da Geórgia (1927 a 1989), as barragens com a 2ª divisão, o grupo misto de acesso e rebaixamento de 2011/12 e 2027.

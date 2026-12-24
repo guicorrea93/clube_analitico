@@ -7,7 +7,7 @@ Gerado por `python coleta/kaz-1/importar.py`. Pacote em `data/coleta/kaz-1/pacot
 **Total:** 7958 jogos (4955 com data, 5342 com rodada), 20140 gols, 41 clubes. Sem a ESPN e sem o football-data (não têm a liga cazaque): sem autores dos gols nem cartões, menos nos 3 jogos de ouro (as fichas da Wikipédia).
 
 **Fontes:**
-- ogol (zerozero, "liga-cazaque"): base dos jogos desde 2007, com data, hora (a que o ogol dá, sem converter o fuso) e rodada (as edições de 1992 a 2006 vêm vazias); calendários em `data/cache/ogol-kaz-1/`. 2020: os jogos "ANU" (a tabela cancelada pela covid e os 2 do Ertis) ficam fora; 2024: os 26 "ANU" do FK Aksu, que não jogou, também (`ANU_FORA`);
+- ogol (zerozero, "liga-cazaque"): base dos jogos desde 2007, com data, hora (convertida do horário de Brasília para a hora local) e rodada (as edições de 1992 a 2006 vêm vazias); calendários em `data/cache/ogol-kaz-1/`. 2020: os jogos "ANU" (a tabela cancelada pela covid e os 2 do Ertis) ficam fora; 2024: os 26 "ANU" do FK Aksu, que não jogou, também (`ANU_FORA`);
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1992 a 2006, sem datas; depois, conferência jogo a jogo) e as tabelas (ordem oficial, punições, notas); as fichas dos jogos de ouro; em 2010 e 2011, a tabela da 2ª fase vem inteira, com a linha que separa os grupos ("split6"), e o importador a divide nos dois grupos;
 - RSSSF: a página de cada temporada (tablesk/kaz92.html a kaz09.html, kaz2010.html a kaz2026.html, umas em UTF-16): as tabelas; de 1992 a 1994, as matrizes ("Crosstable"), como 3ª fonte dos placares da matriz da Wikipédia (`casar_cruzada`); de 1997 a 2006, os jogos rodada a rodada (a rodada e a data dos jogos da matriz, e o 3º placar quando a matriz não fecha com as tabelas: `casar_rsssf`); desde 2007, o voto na conferência do ogol e os resultados dados fora de campo ("awd", "Technical result"); a lista de campeões (kazchamp.html). Não há lista de artilheiros da liga.
 
@@ -309,6 +309,7 @@ Gerado por `python coleta/kaz-1/importar.py`. Pacote em `data/coleta/kaz-1/pacot
 
 ### 2009
 
+- 1 jogo do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Kyzylzhar x Astana (2009-09-29, 17:00 no ogol)
 - as trocas pela matriz da Wikipédia (mando e placar) não melhoram a conferência com a tabela dela: ficam os placares do ogol
 - Tobol x Vostok (2009-03-21): fica 6-2 pela matriz da Wikipédia e pela RSSSF (as duas de acordo); o ogol dá 2-1
 - Shakhter Karagandy x Atyrau (2009-04-19): fica 2-0 pela matriz da Wikipédia e pela RSSSF (as duas de acordo); o ogol dá 0-2
@@ -363,6 +364,7 @@ Gerado por `python coleta/kaz-1/importar.py`. Pacote em `data/coleta/kaz-1/pacot
 
 ### 2016
 
+- 1 jogo do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Taraz x Aktobe (2016-03-20, 21:00 no ogol)
 - 7 jogos da matriz sem um jogo do ogol com o mesmo par e placar: ficam sem data (ex.: Aktobe x Taraz 2-2)
 - RSSSF rodada a rodada: 192 de 192 jogos da matriz com a rodada (192 com a data)
 
@@ -394,6 +396,7 @@ Gerado por `python coleta/kaz-1/importar.py`. Pacote em `data/coleta/kaz-1/pacot
 ### 2022
 
 - Taraz (12º) não está em 2023 e a Wikipédia o marca como rebaixado ("R", sem nota); a RSSSF (kaz2022.html) só marca o Turan e o Akzhayik (13º e 14º): fica rebaixado, pela regra (não está na temporada seguinte)
+- 1 jogo do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Kyzylzhar x Astana (2022-10-29, 19:00 no ogol)
 - Astana x Shakhter Karagandy (2022-03-05): DA no ogol; fica 0-3 pela matriz da Wikipédia
 - autores dos gols pela RSSSF (rodada a rodada) em 166 jogos
 - placar diferente na matriz da Wikipédia — Turan x Astana: ogol 2-2; Wikipédia 3-1
@@ -414,6 +417,7 @@ Gerado por `python coleta/kaz-1/importar.py`. Pacote em `data/coleta/kaz-1/pacot
 
 ### 2025
 
+- 1 jogo do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Atyrau x Astana (2025-07-25, 19:00 no ogol)
 - Okzhetpes x Zhetysu (2025-08-09): fica 3-0, decidido fora de campo (nota da matriz da Wikipédia); o ogol dá 1-2
 - autores dos gols pela RSSSF (rodada a rodada) em 165 jogos
 - RSSSF — Kyzylzhar x Kaisar: ogol 2-1, RSSSF 1-0

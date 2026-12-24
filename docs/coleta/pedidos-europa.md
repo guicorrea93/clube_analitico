@@ -4365,3 +4365,13 @@ Para o agente de revisão (reconferir e atualizar o `achados.csv`) e o agente 1 
 - **SWE1-012 (precisa de decisão):** Não apliquei. A revisão diz que o jogo não está na chave, mas ele está. A chave (Spelträd) de 1915 tem "[[IF Sleipner]] 1 - 3 [[IFK Stockholm]]" na Kvalomgång 1. Já a ficha do jogo (06/09/1915, IK Sleipner, Norrköping, 1-3) é cópia exata do IK Sleipner 1-3 IFK Stockholm de 06/09/1914, com o mesmo dia, placar e local. Isso é impossível em 1915: o IK Sleipner jogou a 2ª eliminatória e o IFK Stockholm caiu em 08/08. O IF Sleipner existia, era de Estocolmo (artigo sv), e os outros jogos da Kval 1 são de clubes de Estocolmo. Opções: A) tirar o jogo (o que a revisão sugere); B) manter como IF Sleipner (cadastro de Estocolmo, que já existe pelo SWE1-009) 1-3 IFK Stockholm, sem data e sem local, com a observação de que a ficha copia a de 1914. Recomendação: A. O placar e o adversário são os mesmos de 1914, então a chave provavelmente foi feita a partir da ficha copiada. Não há 3ª fonte (a RSSSF só tem as finais).
 
 Commit: o desta etapa.
+
+## Pendências da Europa, hora local (PE-T1) — 24/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão. Decisão do Guilherme de 24/12/2026: a coluna `hora` das partidas passa a ser a hora local do jogo, no fuso do país da liga (`coleta/comum-europa/fuso.py`), em todas as ligas da Europa. Mudaram 198228 horas em 48 ligas: alb-1, and-1, arm-1, aut-1, aze-1, bih-1, blr-1, bul-1, cro-1, cyp-1, cze-1, den-1, esp-1, est-1, fin-1, fra-1, fro-1, geo-1, gib-1, hun-1, irl-1, isl-1, isr-1, kaz-1, kvx-1, ltu-1, lux-1, lva-1, mda-1, mkd-1, mlt-1, mne-1, ned-1, nir-1, nor-1, pol-1, por-1, rou-1, sco-1, smr-1, srb-1, sui-1, svk-1, svn-1, swe-1, ukr-1, urs-1, wal-1. A hora do ogol (horário de Brasília) foi convertida; a "hora desconhecida" do ogol (a meia-noite vista de Brasília) saiu, e esses jogos ficam sem hora, com o aviso no relatório da liga. Foram juntos: o conserto comum dos nomes de jogadores (`nomes_jogadores._consertar`: entidades HTML da ESPN e UTF-8 lido como latin-1), o leitor do transfermarkt, as decisões PE-52 a PE-54 (swe-1 e fra-1) e o "Son Heung-min" do eng-1.
+
+1. **Recarregar todas as ligas da Europa** que já estiverem no banco: a hora mudou em quase todas, e no swe-1 saiu um jogo da copa de 1915 (PE-52).
+2. **Painel:** se ele mostra a hora, agora é a local (antes era a de Brasília na maior parte das ligas). O defeito conhecido THA1-012 / AUS1-013 está resolvido para a Europa.
+3. **Revisão:** as decisões novas PE-55 a PE-57 e os achados da hora estão na seção 3a do `pendencias-europa.md`.
+
+Commit: o desta etapa.

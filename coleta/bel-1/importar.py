@@ -34,6 +34,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-europa"))
 sys.path.insert(0, str(AQUI))
 import clubes_bel as clubes  # noqa: E402
+import fuso  # noqa: E402
 from edicoes import DADOS, RAIZ, TEMPORADAS, nome_oficial, temporada, wiki_titulo  # noqa: E402
 from pacote import gravar  # noqa: E402
 import notas_wiki  # noqa: E402
@@ -41,7 +42,6 @@ import rebaixados as rebaixados_m  # noqa: E402
 from rsssf_bel import ler as ler_hist  # noqa: E402
 from wiki_tabela import _fecha, limpar, resultados as wiki_resultados, tabelas as wiki_tabelas  # noqa: E402
 
-LONDRES = ZoneInfo("Europe/London")
 BRUXELAS = ZoneInfo("Europe/Brussels")
 PACOTE = DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / "bel-1.md"
@@ -943,9 +943,11 @@ def main() -> None:
         for i, j in enumerate(jogos, 1):
             pid = f"{a}-{i:04d}"
             o, e, x = j.get("ogol"), j.get("espn"), j.get("fd")
+            # hora local de Bruxelas (PE-T1): a do football-data (horário de Londres) ou a da ESPN (UTC), convertidas; a do
+            # ogol (horário de Brasília) não entra: onde dá para conferir, erra 1 hora em parte das temporadas
             hora = None
             if x and x.get("Time"):
-                hora = datetime.fromisoformat(f"{data_fd(x['Date'])}T{x['Time']}").replace(tzinfo=LONDRES).astimezone(BRUXELAS).strftime("%H:%M")
+                hora = fuso.hora_local(data_fd(x["Date"]), x["Time"], "football-data", "bel-1")
             elif e:
                 local = e["utc"].astimezone(BRUXELAS)
                 if local.date().isoformat() == j["data"]:
@@ -1220,6 +1222,9 @@ def relatorio(linhas, ocorr, tab, mapa_espn, criterios) -> None:
         "campeões e de artilheiros (desde 1945/46);",
         "- engsoccerdata e football-data: conferência de placar de 1995/96 em diante; hora e estatísticas do football-data;",
         "- ESPN (liga `bel.1`): hora, estádio, público, gols e cartões com minuto, nas temporadas que ela cobre.", "",
+        "**Hora:** a hora local de Bruxelas (PE-T1): a do football-data (no horário de Londres) e, sem ela, a da ESPN (em "
+        "UTC), convertidas. A hora do ogol (no horário de Brasília) não entra: onde a ESPN permite conferir, ela erra 1 hora "
+        "em parte das temporadas.", "",
         "**Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a "
         "oficial (Wikipédia; sem ela, RSSSF). Nos play-offs (2009/10+), a classificação final é a do play-off do título, "
         "depois os outros clubes pela fase regular e o play-off de rebaixamento; os pontos são os oficiais (a metade da fase "

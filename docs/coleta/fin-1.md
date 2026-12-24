@@ -8,7 +8,7 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 **Fontes:**
 - Wikipédia (fi): os artigos da era de copa ("Jalkapallon suomenmestaruuskilpailut 1908" a 1929, 1942, 1945 a 1947; "Jalkapallon cup-kilpailu 1940"), com as tabelas de cada rodada, as chaves ({{4RoundBracket-Byes}}, {{Turnauspuu16}}) e as fichas ({{Jalkapallo-ottelu}}: data, estádio, público, árbitro, autores dos gols), e as ligas internas da SPL de 1945 a 1947 (tabela e matriz {{Fb r}}); leitor `coleta/fin-1/wiki_fi.py`;
-- ogol (zerozero: "liga-finlandesa"): base dos jogos em 1991, 1992, 2000, 2001 e desde 2003, com data, hora e rodada (as outras edições vêm vazias); calendários em `data/cache/ogol-fin-1/`;
+- ogol (zerozero: "liga-finlandesa"): base dos jogos em 1991, 1992, 2000, 2001 e desde 2003, com data, hora (convertida do horário de Brasília para a hora local) e rodada (as outras edições vêm vazias); calendários em `data/cache/ogol-fin-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1930 a 1990 e de 1993 a 1999 e 2002; depois, conferência jogo a jogo) e as tabelas (ordem oficial, punições, notas);
 - RSSSF: a finhist.html (as tabelas de 1930 a 2019, os desempates, o mata-mata do título de 1984, 1985 e 1990, as semifinais e as finais da era de copa e as ligas internas da SPL), a página de cada temporada de 1993 a 2025 (tablesf/fin93.html a fin2025.html: as tabelas e, desde 1998, os jogos rodada a rodada, com os autores dos gols de 1999 a 2001 e de 2004 a 2006; nos anos sem o ogol, a rodada, a data e o 3º placar dos jogos da matriz; nos do ogol, voto na conferência) e a lista de campeões (finchamp.html); leitor `coleta/fin-1/rsssf_fin.py`;
 - football-data (FIN.csv, desde 2012): 3ª fonte dos placares e das datas.
@@ -594,10 +594,12 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 ### 2004
 
+- 177 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Allianssi x Inter Turku (2004-05-06, 20:00 no ogol); Haka x Jaro (2004-05-07, 20:00 no ogol); FC Hämeenlinna x RoPS (2004-05-07, 20:00 no ogol); Jazz x Tampere United (2004-05-07, 20:00 no ogol); KooTeePee x MyPa (2004-05-07, 20:00 no ogol); e mais 172
 - 3 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Tampere United x TP-47, ogol 2004-08-12, RSSSF 2004-08-11)
 
 ### 2005
 
+- 16 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: FC Lahti x Jaro (2005-05-25, 20:00 no ogol); KooTeePee x Inter Turku (2005-07-27, 20:00 no ogol); HJK x RoPS (2005-07-30, 20:00 no ogol); Jaro x IFK Mariehamn (2005-07-31, 20:00 no ogol); FC Lahti x Haka (2005-07-31, 20:00 no ogol); e mais 11
 - placar diferente na matriz da Wikipédia — Tampere United x IFK Mariehamn: ogol 2-1; Wikipédia 1-0
 - placar diferente na matriz da Wikipédia — Tampere United x Inter Turku: ogol 1-0; Wikipédia 3-0
 - placar diferente na matriz da Wikipédia — Tampere United x Jaro: ogol 3-0; Wikipédia 2-0
@@ -626,6 +628,7 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 ### 2007
 
+- 2 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Honka x VPS (2007-08-29, 19:00 no ogol); FC Lahti x KooTeePee (2007-08-29, 19:00 no ogol)
 - as trocas pela matriz da Wikipédia (mando e placar) não melhoram a conferência com a tabela dela: ficam os placares do ogol
 - 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: HJK x Honka, ogol 2007-09-03, RSSSF 2007-10-31)
 - placar diferente na matriz da Wikipédia — Haka x Tampere United: ogol 1-1; Wikipédia 1-2

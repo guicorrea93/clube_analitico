@@ -26,7 +26,6 @@ import unicodedata
 from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-europa"))
@@ -36,6 +35,7 @@ sys.path.append(str(AQUI.parent / "cze-1"))   # leitor das páginas de temporada
 import clubes_swe as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
 import copa  # noqa: E402
+import fuso  # noqa: E402
 import notas_wiki  # noqa: E402
 import rsssf_cze as rsssf  # noqa: E402
 import wiki_gre  # noqa: E402
@@ -48,8 +48,66 @@ from wiki_tabela import tabelas as wiki_tabelas  # noqa: E402
 
 PACOTE = DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / "swe-1.md"
-OSLO = ZoneInfo("Europe/Stockholm")   # fuso dos jogos (o nome vem do importador do nor-1)
-LONDRES = ZoneInfo("Europe/London")
+LOCAL = fuso.fuso("swe-1")   # fuso dos jogos (FUSO_LIGA de coleta/comum-europa/fuso.py)
+# hora (PE-T1): de onde veio a hora local de cada jogo, a conferência entre as fontes e as horas do ogol que ficam de fora
+N_HORA: Counter = Counter()
+CONF_HORA: Counter = Counter()
+MARCAS: dict = defaultdict(list)   # (temporada, "dia" ou "fora") -> jogos
+OGOL_HORA_LOCAL: set = set()   # temporadas em que o ogol já dá a hora local (nenhuma nesta liga)
+
+
+def hora_ogol(data: str | None, hora: str | None, t: str, jogo: str) -> str | None:
+    """Hora local pela hora do ogol, ou None. O ogol dá a hora no horário de Brasília (conferido com a ESPN).
+    Fora de 08:00-22:59 locais, ou em outro dia, é a marca de hora desconhecida do ogol (o 00:00 de Lisboa, que ele mostra
+    como 19:00 a 22:00 de Brasília, ou o 00:00 das temporadas antigas): fica sem hora, contada em MARCAS."""
+    if not data or not hora:
+        return None
+    if t in OGOL_HORA_LOCAL:
+        local = hora[:5]
+    elif fuso.mudou_dia(data, hora, "ogol", "swe-1"):
+        MARCAS[(t, "dia")].append(f"{jogo} ({data}, {hora[:5]} no ogol)")
+        return None
+    else:
+        local = fuso.hora_local(data, hora, "ogol", "swe-1")
+    if not local or not "08:00" <= local < "23:00":
+        MARCAS[(t, "fora")].append(f"{jogo} ({data}, {hora[:5]} no ogol)")
+        return None
+    return local
+
+
+def contar_hora(hora_e: str | None, hora_o: str | None, hora_f: str | None) -> None:
+    N_HORA["espn" if hora_e else "ogol" if hora_o else "football-data" if hora_f else "sem"] += 1
+    for (a, ha), (b, hb) in ((("ogol", hora_o), ("ESPN", hora_e)), (("football-data", hora_f), ("ESPN", hora_e)),
+                             (("ogol", hora_o), ("football-data", hora_f))):
+        if ha and hb:
+            CONF_HORA[(a, b, ha == hb)] += 1
+
+
+def texto_hora() -> str:
+    """Parágrafo do relatório sobre a hora."""
+    de = [f"{N_HORA[k]} {txt}" for k, txt in (("espn", "pela ESPN (em UTC)"), ("ogol", "pelo ogol (no horário de Brasília)"),
+                                             ("football-data", "pelo football-data (no horário do Reino Unido)"))
+          if N_HORA[k]]
+    conf = []
+    for a, b in (("ogol", "ESPN"), ("football-data", "ESPN"), ("ogol", "football-data")):
+        n = CONF_HORA[(a, b, True)] + CONF_HORA[(a, b, False)]
+        if n:
+            conf.append(f"{a} e {b} dão a mesma hora em {CONF_HORA[(a, b, True)]} de {n} jogos")
+    dia = sum(len(v) for (t, k), v in MARCAS.items() if k == "dia")
+    fora = sum(len(v) for (t, k), v in MARCAS.items() if k == "fora")
+    txt = (f"**Hora:** a hora local do jogo, no horário de Estocolmo (`{LOCAL.key}`; PE-T1): "
+           f"{', '.join(de) or 'nenhuma'}, convertidas por `coleta/comum-europa/fuso.py`. A ESPN vem na frente; depois, o "
+           f"ogol; depois, o football-data.")
+    if conf:
+        txt += f" Conferência: {'; '.join(conf)}."
+    if dia or fora:
+        partes = [f"{dia} {'passa' if dia == 1 else 'passam'} da meia-noite no horário local"] if dia else []
+        partes += [f"{fora} {'cai' if fora == 1 else 'caem'} antes das 08:00 ou depois das 22:59"] if fora else []
+        txt += (f" {dia + fora} horas do ogol ficam de fora ({' e '.join(partes)}): é a marca de hora desconhecida do "
+                f"ogol.")
+    return txt
+
+
 DOIS, TRES = (2, 1, 0), (3, 1, 0)
 TRES_PONTOS: set = set()   # 3 pontos por vitória desde 1990 (ver pontos())
 PENALTIS: set = set()
@@ -63,6 +121,9 @@ CORRIGE_OGOL: dict[str, tuple] = {
     # datas de 20 a 26/09. Corrigidos os dois que ficavam com dois jogos do mesmo clube no mesmo dia
     "4353654": ("2000-09-24", 1, 2, "o ogol dá 20/09 (o dia do Örgryte x Elfsborg adiado da 19ª rodada); data da RSSSF"),
     "4353656": ("2000-09-25", 3, 1, "o ogol dá 20/09 (o dia do Örgryte x Elfsborg adiado da 19ª rodada); data da RSSSF"),
+    # PE-54 (decisão do Guilherme, 24/12/2026): data None = o jogo fica sem data
+    "3475617": (None, 0, 1, "o ogol dá 05/04/1998, a data da 1ª rodada, que está errada; o transfermarkt dá 11/06/1998 e a "
+                            "RSSSF, 12/06/1998; sem uma 3ª fonte, fica sem data (PE-54)"),
 }
 # placar do play-off do título errado no ogol (SWE1-005): id -> (gols, gols, pênaltis, pênaltis, motivo). A Wikipédia sueca
 # ("SM-slutspel" de cada temporada) e a RSSSF (zwedhist.html, "SM-Slutspel") dão o mesmo placar
@@ -138,6 +199,7 @@ EXPLICACOES: dict[str, list[str]] = {
     "1901": ["final: o AIK venceu o Örgryte IS 2 por W.O. no mesmo dia da semifinal (08/09/1901), como a Wikipédia sueca e a RSSSF dão"],
     "1905": ["IFK Sala x IF Norden de 18/06 anulado e jogado de novo em 09/07 (Wikipédia sueca); a mesma página dá o IFK Sala 0-14 IFK Köping (2ª eliminatória) também em 09/07, sem outra fonte"],
     "2000": ["rodada 21: o ogol põe os 7 jogos em 20/09, o dia do Örgryte x Elfsborg adiado da 19ª; a RSSSF dá de 20 a 26/09. Corrigidos pela RSSSF os dois que ficavam com dois jogos do mesmo clube no dia (Örgryte x Halmstad 24/09, Elfsborg x Västra Frölunda 25/09) e, desde 24/12/2026, mais 4 pelo transfermarkt, igual à RSSSF (SWE1-008); o Hammarby x AIK fica em 20/09 (ogol e RSSSF; o transfermarkt dá 21/09)"],
+    "1998": ["Örgryte IS 0-1 AIK (1ª rodada) fica sem data (PE-54, decisão do Guilherme de 24/12/2026): o ogol dá 05/04/1998, a data da rodada, que está errada; o transfermarkt dá 11/06/1998 e a RSSSF, 12/06/1998, e não há uma 3ª fonte; as datas ficam na observação do jogo"],
     "1933/34": ["Malmö FF excluído depois de 13 rodadas por pagar os jogadores (regras do amadorismo); os resultados dele foram apagados e não estão na matriz: fica em 12º, sem números, e rebaixado (Wikipédia e RSSSF)"],
 }
 # derrota para os dois: temporada -> [(mandante, visitante, fase, motivo)]
@@ -307,7 +369,7 @@ def carregar_ogol(t: str) -> list[dict]:
         r = re.match(r"^R(\d+)$", o["fase"] or "")
         rod = CORRIGE_RODADA.get(str(o["id"]))
         if corr:   # (o placar só muda quando o motivo diz)
-            ob = f"data corrigida: {corr[3]}"
+            ob = f"data corrigida: {corr[3]}" if corr[0] else f"sem data: {corr[3]}"
         res.append({"data": o["data"], "hora": o.get("hora") or None, "m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"],
                     "gm": o["gols_mandante"], "gv": o["gols_visitante"],
                     "rodada": rod[0] if rod else int(r.group(1)) if r else None,
@@ -384,7 +446,7 @@ def carregar_espn() -> dict[str, list[dict]]:
             if j["situacao"] not in ("STATUS_FULL_TIME", "STATUS_FINAL"):
                 continue
             utc = datetime.fromisoformat(j["data_hora"].replace("Z", "+00:00"))
-            jogos.append(dict(j, data=utc.astimezone(OSLO).date().isoformat(), utc=utc, gm=int(j["gols_mandante"]),
+            jogos.append(dict(j, data=utc.astimezone(LOCAL).date().isoformat(), utc=utc, gm=int(j["gols_mandante"]),
                               gv=int(j["gols_visitante"])))
         if jogos:
             res[arq.stem[5:].replace("-", "/")] = jogos
@@ -1183,7 +1245,7 @@ def main() -> None:
                 mz_reg = mz_w
             # ---- mando trocado pelo ogol (HUN1-007): o jogo do ogol que não está na matriz da Wikipédia e cujo par invertido
             # está, com os mesmos gols de cada clube (ou o mesmo placar escrito), fica com o mando da matriz
-            for par in {frozenset((j["m"], j["v"])) for j in jogos if j["fonte"] == "ogol"}:
+            for par in dict.fromkeys(frozenset((j["m"], j["v"])) for j in jogos if j["fonte"] == "ogol"):   # na ordem dos jogos
                 js_par = [j for j in jogos if j["fonte"] == "ogol" and j["fase"] in ("Liga", "Fase regular") and not j["especial"]
                           and frozenset((j["m"], j["v"])) == par and j["gm"] is not None and not j.get("mando_certo")]
                 if len(par) != 2 or not js_par:
@@ -1732,13 +1794,22 @@ def main() -> None:
             if j["fonte"] != "ogol":
                 for lado in ("m", "v"):
                     nomes[j[lado]][f"{'rsssf' if j['fonte'] == 'RSSSF' else 'wikipedia'}:{j['n' + lado]}"].add(t)
-            hora = j["hora"]
-            if not hora and x and x.get("hora"):
-                hora = datetime.fromisoformat(f"{x['data']}T{x['hora']}").replace(tzinfo=LONDRES).astimezone(OSLO).strftime("%H:%M")
-            elif not hora and e:
-                local = e["utc"].astimezone(OSLO)
+            # hora local (PE-T1, coleta/comum-europa/fuso.py): a da ESPN (UTC) quando casa no mesmo dia; senão, a do ogol
+            # (hora_ogol); senão, a do football-data (horário do Reino Unido)
+            hora_e = hora_o = hora_f = None
+            if e:
+                local = e["utc"].astimezone(LOCAL)
                 if local.date().isoformat() == j["data"]:
-                    hora = local.strftime("%H:%M")
+                    hora_e = local.strftime("%H:%M")
+            if j["hora"]:
+                hora_o = hora_ogol(j["data"], j["hora"], t, f"{j['m']} x {j['v']}")
+            if x and x.get("hora") and x.get("data"):
+                hora_f = fuso.hora_local(x["data"], x["hora"], "football-data", "swe-1")
+                if fuso.mudou_dia(x["data"], x["hora"], "football-data", "swe-1"):
+                    ocorr[t].append(f"hora do football-data que passa da meia-noite no horário de Estocolmo: "
+                                    f"{j['m']} x {j['v']} ({x['data']} {x['hora']} no Reino Unido)")
+            hora = hora_e or hora_o or hora_f
+            contar_hora(hora_e, hora_o, hora_f)
             fontes = [j["fonte"]] + (["football-data"] if x else []) + (["ESPN"] if e else [])
             ids = ([j["fonte_id"]] if j["fonte_id"] else []) + ([f"espn:{e['id']}"] if e else [])
             obs = j["obs"]
@@ -1884,6 +1955,12 @@ def main() -> None:
         esperados = (sum(pub_wiki(x, pts)[0] for x in etapas[0]["tb"]["ativos"]) // 2
                      if len(etapas) == 1 and t not in FASE_NACIONAL and not any(j["fase"] != etapas[0]["fase"] for j in jogos)
                      else None)
+        for tipo, txt in (("dia", "passa da meia-noite no horário de Estocolmo"),
+                          ("fora", "cai antes das 08:00 ou depois das 22:59 no horário local")):
+            js_m = MARCAS.get((t, tipo), [])
+            if js_m:
+                ocorr[t].append(f"hora do ogol que {txt} (a marca de hora desconhecida do ogol), fica sem hora: "
+                                + (f"{len(js_m)} jogos" if len(js_m) > 5 else "; ".join(js_m)))
         tab["conferencia"].append({"temporada": t, "jogos": len(jogos), "jogos_esperados": esperados, "tabelas_conferidas": conferidas,
                                    "tabelas_divergentes": divergentes, "gols": gols_ano, "gols_com_autor": autor_ano,
                                    "observacao": f"campeão {clubes.exibicao(campeao)}; lista da RSSSF: {nome_rs or '—'}"})
@@ -1952,6 +2029,15 @@ COPA_ANULADOS: dict[tuple, str] = {
                                                          "Wikipédia sueca: não estava claro se devia haver prorrogação) e o "
                                                          "jogo foi repetido em 10/09",
 }
+# jogo da copa que fica de fora: (ano, mandante, visitante, data) -> motivo
+COPA_FORA: dict[tuple, str] = {
+    # PE-52 (decisão do Guilherme, 24/12/2026; SWE1-012): a chave de 1915 tem "[[IF Sleipner]] 1 - 3 [[IFK Stockholm]]" na
+    # Kvalomgång 1, mas a ficha copia a do IK Sleipner 1-3 IFK Stockholm de 06/09/1914 (o mesmo dia, placar e local)
+    ("1915", "IK Sleipner", "IFK Stockholm", "1915-09-06"): "a ficha copia a do IK Sleipner 1-3 IFK Stockholm de 06/09/1914, "
+                                                            "com o mesmo dia, placar e local (Norrköping); em 1915 o IK "
+                                                            "Sleipner jogou a 2ª eliminatória e o IFK Stockholm caiu em "
+                                                            "08/08 (PE-52)",
+}
 # observação de um jogo da copa, pela nota da página sueca: (ano, mandante, visitante, data) -> texto
 COPA_OBS: dict[tuple, str] = {
     # SWE1-015: "IK Vikingen lämnade planen och matchen efter 60 minuter i protest mot det tredje målet"
@@ -1964,6 +2050,7 @@ def montar_copa(tab: dict, nomes: dict, ocorr: dict, camp_rs: dict) -> list[tupl
     """A copa Svenska Mästerskapet de 1896 a 1925 (o título dessas temporadas), pela Wikipédia em sueco: edições de
     mata-mata, com a classificação como no ger-1 antes da Bundesliga (campeão, vice, depois a fase alcançada e a campanha)."""
     linhas = []
+    usados_fora: set = set()
     for t in COPA:
         ocorr[t].extend(EXPLICACOES.get(t, []))
         url = f"https://sv.wikipedia.org/wiki/{wiki_sv_titulo(t).replace(' ', '_')}"
@@ -1978,6 +2065,12 @@ def montar_copa(tab: dict, nomes: dict, ocorr: dict, camp_rs: dict) -> list[tupl
             v = clubes.link(x["av"], x["nv"]) or clubes.esd(x["nv"])
             if m is None or v is None:
                 raise SystemExit(f"{t}: clube da copa sem cadastro: {x['am']} / {x['nm']} x {x['av']} / {x['nv']}")
+            fora = COPA_FORA.get((t, m, v, x["data"]))
+            if fora:
+                usados_fora.add((t, m, v, x["data"]))
+                ocorr[t].append(f"{fase_copa(x['fase_sv']).lower()}: {x['nm']} {x['gm']}-{x['gv']} {x['nv']} "
+                                f"({x['data']}) fica de fora: {fora}")
+                continue
             nomes[m][f"wikipedia-sv:{x['nm']}"].add(t)
             nomes[v][f"wikipedia-sv:{x['nv']}"].add(t)
             anul = COPA_ANULADOS.get((t, m, v, x["data"]))
@@ -2087,6 +2180,8 @@ def montar_copa(tab: dict, nomes: dict, ocorr: dict, camp_rs: dict) -> list[tupl
                                                  f"{camp_rs.get(t, '—')}"})
         linhas.append((t, len(ordem), len(jogos), gols_ano, autor_ano, 0, 0, clubes.exibicao(campeao) if campeao else "—", ""))
         print(f"{t}: copa, {len(jogos)} jogos, {len(ordem)} clubes, campeão {campeao}", flush=True)
+    if set(COPA_FORA) - usados_fora:
+        raise SystemExit(f"COPA_FORA sem o jogo na página: {sorted(set(COPA_FORA) - usados_fora)}")
     return linhas
 
 
@@ -2103,6 +2198,7 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "1924), a Kvalsvenskan de 1991 e 1992 e 2027.", "",
         f"**Total:** {jogos} jogos, {gols} gols, {len(tab['clubes'])} clubes. Autores dos gols e cartões pela ESPN (desde "
         "2009) e, na copa, os da Wikipédia em sueco onde a ficha traz.", "",
+        texto_hora(), "",
         "**Fontes:**",
         "- Wikipédia (sv): a copa de cada ano (\"Svenska mästerskapet i fotboll 1912\"), com rodada, data, estádio, público "
         "e árbitro;",

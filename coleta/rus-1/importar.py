@@ -32,6 +32,7 @@ sys.path.insert(0, str(AQUI))
 sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia, no fim da busca
 import clubes_rus as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
+import fuso  # noqa: E402
 import notas_wiki  # noqa: E402
 import wiki_gre  # noqa: E402
 from edicoes import (DADOS, GRUPOS, INTERROMPIDA, RAIZ, TEMPORADAS, ano_fim, ano_inicio,  # noqa: E402
@@ -45,8 +46,8 @@ PACOTE = DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / "rus-1.md"
 OSLO = ZoneInfo("Europe/Moscow")   # fuso dos jogos (o nome vem do importador do nor-1)
 LONDRES = ZoneInfo("Europe/London")
-BRASILIA = ZoneInfo("America/Sao_Paulo")   # a hora do ogol vem no horário de Brasília
 N_HORA: Counter = Counter()   # de onde veio a hora (ESPN ou ogol convertido), para o relatório
+MEIA_NOITE: dict = defaultdict(list)   # jogos com a hora do ogol de quando ele não a tem
 DOIS, TRES = (2, 1, 0), (3, 1, 0)
 PENALTIS: set = set()
 PROXIMA = "2026/27"   # a temporada depois da última do escopo (o ogol já tem: só para saber quem caiu)
@@ -1800,7 +1801,8 @@ def main() -> None:
             d_ogol_ = dist_total_()
             # ---- mando trocado pelo ogol (HUN1-007): o jogo do ogol que não está na matriz da Wikipédia e cujo par invertido
             # está, com os mesmos gols de cada clube (ou o mesmo placar escrito), fica com o mando da matriz
-            for par in {frozenset((j["m"], j["v"])) for j in jogos if j["fonte"] == "ogol"}:
+            # (na ordem dos jogos: o conjunto mudava a ordem das ocorrências de uma execução para outra)
+            for par in dict.fromkeys(frozenset((j["m"], j["v"])) for j in jogos if j["fonte"] == "ogol"):
                 js_par = [j for j in jogos if j["fonte"] == "ogol" and j["fase"] in ("Liga", "Fase regular") and not j["especial"]
                           and frozenset((j["m"], j["v"])) == par and j["gm"] is not None and not j.get("mando_certo")]
                 if len(par) != 2 or not js_par:
@@ -2589,7 +2591,8 @@ def main() -> None:
                 for lado in ("m", "v"):
                     nomes[j[lado]][f"{'rsssf' if j['fonte'] == 'RSSSF' else 'wikipedia'}:{j['n' + lado]}"].add(t)
             # hora de Moscou: a da ESPN (em UTC) quando casa no mesmo dia; senão, a do ogol, que vem no horário de Brasília
-            # (conferido com a ESPN: o mesmo instante em mais de 90% dos jogos desde 2007)
+            # (conferido com a ESPN: o mesmo instante em mais de 90% dos jogos desde 2007). A hora do ogol que passa da
+            # meia-noite na hora de Moscou é a que ele põe quando não tem a hora (2004: 20:00 e 21:00): fica sem hora
             hora = None
             if e:
                 local = e["utc"].astimezone(OSLO)
@@ -2597,9 +2600,10 @@ def main() -> None:
                     hora = local.strftime("%H:%M")
                     n_hora["espn"] += 1
             if not hora and j["hora"] and j["data"]:
-                local = datetime.fromisoformat(f"{j['data']}T{j['hora']}").replace(tzinfo=BRASILIA).astimezone(OSLO)
-                if local.date().isoformat() == j["data"]:
-                    hora = local.strftime("%H:%M")
+                if fuso.mudou_dia(j["data"], j["hora"], "ogol", "rus-1"):
+                    MEIA_NOITE[t].append(f"{j['m']} x {j['v']} ({j['data']}, {j['hora']} no ogol)")
+                else:
+                    hora = fuso.hora_local(j["data"], j["hora"], "ogol", "rus-1")
                     n_hora["ogol"] += 1
             fontes = [j["fonte"]] + (["football-data"] if x else []) + (["ESPN"] if e else [])
             ids = ([j["fonte_id"]] if j["fonte_id"] else []) + ([f"espn:{e['id']}"] if e else [])
@@ -2763,6 +2767,10 @@ def main() -> None:
             if len(alt) == 1:
                 a["clube"] = clubes.exibicao(alt[0])
     gravar(PACOTE, COMPETICAO, tab)
+    for t_, js in MEIA_NOITE.items():   # (a hora que o ogol põe quando não a tem: fica sem hora)
+        ocorr[t_].append(f"{len(js)} jogo{'s' if len(js) > 1 else ''} com a hora do ogol depois da meia-noite na hora "
+                         f"de Moscou (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: "
+                         + "; ".join(js[:5]) + (f"; e mais {len(js) - 5}" if len(js) > 5 else ""))
     relatorio(linhas_rel, ocorr, tab, criterios, mapa_espn)
 
 
@@ -2786,7 +2794,8 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         f"({com_autor} com o autor, pela ESPN, desde 2007), {len(tab['cartoes'])} cartões (ESPN), {len(tab['clubes'])} "
         "clubes.", "",
         "**Fontes:**",
-        "- ogol (zerozero, \"liga-russa\"): base dos jogos em todas as edições, com data, rodada e, desde 2011, hora; "
+        "- ogol (zerozero, \"liga-russa\"): base dos jogos em todas as edições, com data, rodada e, desde 2004, hora (no horário de "
+        "Brasília; em 2004, quase toda a meia-noite que ele põe quando não tem a hora); "
         "calendários em `data/cache/ogol-rus-1/`;",
         "- Wikipédia (en): a matriz de resultados (conferência jogo a jogo; em 1992, a base dos jogos, com as datas do ogol) "
         "e as tabelas (ordem oficial, punições, notas);",
@@ -2827,8 +2836,8 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "(`nome_rs_curto`); a ESPN pelo voto dos jogos de mesma data e placar no ogol.",
         "- Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.", "",
         "## O que não deu para coletar", "",
-        "- **Hora antes de 2011:** o ogol não a tem e a RSSSF só dá a data; de 2007 a 2010, a hora vem da ESPN quando o "
-        "jogo casa.",
+        "- **Hora antes de 2005:** o ogol não a tem antes de 2004 e, em 2004, só em 39 jogos (nos outros 201, a meia-noite "
+        "que ele põe quando não tem a hora, que fica fora); a RSSSF só dá a data.",
         "- **Autores dos gols e cartões antes de 2007:** a ESPN não tem a liga; a RSSSF traz os autores com o minuto em "
         "todas as rodadas desde 1992 (fonte possível para depois, com um leitor próprio).",
         "- **Árbitro e escalações:** fora do pacote (a RSSSF os traz desde 2010).",

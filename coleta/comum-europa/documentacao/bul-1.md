@@ -16,7 +16,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 **Fontes:**
 
 - RSSSF: a página única bulghist.html (o mata-mata, com os jogos, e as tabelas até 1992), a página de cada temporada (tablesb/bulgYY.html: as datas do mata-mata até 1936/37 e as tabelas desde 1992/93), a lista de campeões (bulgchamp.html) e a de artilheiros (bulgtops.html, desde 1948/49);
-- ogol (zerozero, "liga-bulgara"): base dos jogos desde 1999/00, com data, hora e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-bul-1/`;
+- ogol (zerozero, "liga-bulgara"): base dos jogos desde 1999/00, com data, hora (no horário de Brasília; no pacote, a hora local da Bulgária) e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-bul-1/`;
 - Wikipédia (en): os confrontos do mata-mata (os clubes pelos links) e as fichas das finais (data, mando, estádio, árbitro, gols); a matriz de resultados (base dos jogos de 1937/38 a 1998/99, sem datas; depois, conferência jogo a jogo) e as tabelas (ordem oficial, punições, notas).
 
 **Regras da importação:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Placar do ogol diferente da matriz da Wikipédia: as trocas pela matriz só ficam quando melhoram a conferência da temporada inteira. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo (fusão, desistência, dissolução e exclusão viram "não caiu"). Pontos: 2 por vitória até 1992/93, 3 desde 1993/94; de 1984/85 a 1986/87 o 0-0 não deu ponto (aqui, empate sem ponto).
@@ -43,8 +43,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 2284 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 2532 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 2400 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 2370 | 10% | 10% | 10% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 2282 | 96% | 77% | 96% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 2370 | 10% | 0% | 10% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 2282 | 96% | 67% | 96% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 2164 | 100% | 99% | 88% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 1533 | 97% | 97% | 88% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -255,6 +255,7 @@ Registradas em `coleta/bul-1/importar.py`; cada uma também aparece no relatóri
 - Mata-mata em jogo único: o mando não vem nas fontes (fica a ordem da RSSSF).
 - 22 das 81 temporadas de liga: a matriz ou o ogol não fecham com as tabelas em alguns clubes (quase sempre um gol, com a Wikipédia e a RSSSF de acordo entre si): ficam os números publicados.
 - Fora do escopo (decisão do Guilherme, 22/12/2026): 1923/24 e 1943/44 (não terminaram), 1926/27 (não houve), 1949/50 (abandonado), as barragens com a 2ª divisão e 2026/27.
+- Sem hora em 461 jogos (quase todo 1999/00 e 2000/01): o ogol dá a meia-noite do dia vista de Brasília, a hora que ele põe quando não tem a hora. Três jogos de 30/09/2012 ficam às 23:00, como o ogol dá (o transfermarkt dá 17:00).
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

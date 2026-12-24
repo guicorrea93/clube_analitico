@@ -7,7 +7,7 @@ Gerado por `python coleta/gib-1/importar.py`. Pacote em `data/coleta/gib-1/pacot
 **Total:** 2153 jogos (2044 com data, 1972 com rodada), 7842 gols, 32 clubes. Gols com autor: 3061, das fichas do ogol desde 2017/18 (só nos jogos em que os gols da ficha batem com o placar; de 2013/14 a 2016/17 as fichas vêm sem os autores, e a RSSSF não os tem na liga). Sem a ESPN e sem o football-data (não têm a liga): sem cartões.
 
 **Fontes:**
-- ogol (zerozero: "liga-gibraltina/2631"; o endereço sem o id cai em "Competições"): base dos jogos desde 2013/14, com data, hora e rodada, pelo id de cada edição (`OGOL_ID` em edicoes.py; as edições de antes vêm vazias, e a de 2012/13 com 30 dos 45 jogos); calendários em `data/cache/ogol-gib-1/`; as fichas dos jogos desde 2017/18, com os autores dos gols, em `data/cache/ogol-gib-1/fichas/`;
+- ogol (zerozero: "liga-gibraltina/2631"; o endereço sem o id cai em "Competições"): base dos jogos desde 2013/14, com data, hora (a do ogol, que vem no horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada, pelo id de cada edição (`OGOL_ID` em edicoes.py; as edições de antes vêm vazias, e a de 2012/13 com 30 dos 45 jogos); calendários em `data/cache/ogol-gib-1/`; as fichas dos jogos desde 2017/18, com os autores dos gols, em `data/cache/ogol-gib-1/fichas/`;
 - Wikipédia (en): os artigos de temporada desde 2011/12 ("2011–12 Gibraltar Premier Division", "2020–21 Gibraltar National League", "2022–23 Gibraltar Football League"...): a matriz de resultados (base dos jogos de 2011/12 e 2012/13; depois, conferência jogo a jogo), as tabelas (ordem oficial, punições, notas) e os artilheiros; não há artigo antes de 2011/12;
 - RSSSF: a lista de campeões (gibchamp.html) e a página de cada temporada (tablesg/gib1908, gib51, gib52, gib53, gib88, gib94, gib95, gib99, gib00 a gib09, gib2010 a gib2026), lidas por `coleta/gib-1/rsssf_gib.py`: as tabelas e os jogos rodada a rodada (de 1999/00 a 2010/11, a base dos jogos; em 2011/12 e 2012/13, a rodada, a data e o 3º placar dos jogos da matriz; desde 2013/14, os W.O., o voto na conferência e as datas; 2025/26 só tem as tabelas).
 
@@ -572,6 +572,7 @@ Gerado por `python coleta/gib-1/importar.py`. Pacote em `data/coleta/gib-1/pacot
 
 ### 2015/16
 
+- 5 jogos do ogol com a hora antes das 8 da manhã na hora local (um erro do ogol): ficam sem hora
 - Manchester 62 x St Joseph's (2016-03-11): fica 3-0, decidido fora de campo (RSSSF: "awarded 3-0, originally 1-2"); o ogol dá 1-2
 - Lincoln Red Imps x Manchester 62 (2016-01-29): fica 4-0 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 4-1
 - Lynx x Europa (2016-04-02): fica 0-1 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 0-0, que fecha pior com as tabelas

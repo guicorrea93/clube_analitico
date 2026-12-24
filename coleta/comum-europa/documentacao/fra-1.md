@@ -16,13 +16,13 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 **Fontes:**
 
 - engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): base dos jogos, 1932/33-2024/25, menos 1937/38, 1994/95 e 2025/26 (que vêm do ogol) e 1932/33 (errada);
-- football-data.co.uk: de 1993/94 em diante confere o placar; hora (2019/20+) e estatísticas por time (os arquivos da França não trazem árbitro);
-- ogol: rodada oficial de cada jogo e conferência de placar; completa as temporadas em que a base falha; calendários guardados em `data/cache/ogol-fra-1/` para os escudos;
-- ESPN (liga `fra.1`, 2001/02+): hora, estádio, público, gols e cartões com minuto e jogador;
+- football-data.co.uk: de 1993/94 em diante confere o placar; hora (2019/20+, no horário do Reino Unido) e estatísticas por time (os arquivos da França não trazem árbitro);
+- ogol: rodada oficial de cada jogo e conferência de placar; hora (no horário de Brasília) dos jogos sem football-data e sem ESPN, em 1996/97 e de 2001/02 em diante; completa as temporadas em que a base falha; calendários guardados em `data/cache/ogol-fra-1/` para os escudos;
+- ESPN (liga `fra.1`, 2001/02+): hora (UTC), estádio, público, gols e cartões com minuto e jogador;
 - RSSSF: matriz de resultados e tabela final de 1932/33 a 1997/98 (conferência jogo a jogo), tabela final das temporadas seguintes e lista de artilheiros (com o clube);
 - Wikipédia (en): tabela final de cada temporada (ordem oficial e punições) e lista de campeões (com os gols do artilheiro).
 
-**Regras da importação:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local (Paris). Rebaixado = clube que não está na 1ª divisão na temporada seguinte. 2 pontos por vitória até 1993/94 (menos 1988/89, que teve 3), 3 a partir de 1994/95 (de 1973/74 a 1975/76, 1 ponto a mais para quem marcava 3 gols ou mais no jogo). Placar diferente no ogol, no football-data ou na ESPN numa temporada em que as tabelas publicadas fecham com a base é erro da outra fonte e fica só anotado; quando a outra fonte e a tabela publicada concordam contra a base, o placar é corrigido (CORRECOES, TRIBUNAL e INVERTIDOS em `importar.py`, com o motivo).
+**Regras da importação:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local de Paris (decisão PE-T1): a do football-data, que vem no horário do Reino Unido; senão a da ESPN, em UTC, quando cai no dia do jogo; senão a do ogol, que vem no horário de Brasília, quando o ogol dá o mesmo dia; todas convertidas por `coleta/comum-europa/fuso.py`. O 00:00 do ogol é hora desconhecida e fica sem hora (cru, ou já convertido para Brasília, quando passa da meia-noite em Paris). A hora do ogol só entra em 1996/97 e de 2001/02 em diante, onde foi conferida (com o transfermarkt e com a ESPN); em 1997/98 e 1998/99 ela dá 1 hora a mais que o transfermarkt e que a Wikipédia fr, e antes de 1951 não está no horário de Brasília. Rebaixado = clube que não está na 1ª divisão na temporada seguinte. 2 pontos por vitória até 1993/94 (menos 1988/89, que teve 3), 3 a partir de 1994/95 (de 1973/74 a 1975/76, 1 ponto a mais para quem marcava 3 gols ou mais no jogo). Placar diferente no ogol, no football-data ou na ESPN numa temporada em que as tabelas publicadas fecham com a base é erro da outra fonte e fica só anotado; quando a outra fonte e a tabela publicada concordam contra a base, o placar é corrigido (CORRECOES, TRIBUNAL e INVERTIDOS em `importar.py`, com o motivo).
 
 **Desempate:** para cada temporada, o critério calculado que reproduz a ordem oficial (confronto direto em 0, saldo de gols em 64, média de gols em 24); é ele que ordena a classificação rodada a rodada.
 
@@ -45,7 +45,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 3504 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 3800 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 3800 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 3578 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 3578 | 100% | 5% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 3652 | 100% | 92% | 100% | 90% | 70% | 0% | 52% | 90% | 3.5 |
 | 2010s | 3699 | 100% | 100% | 100% | 100% | 96% | 0% | 100% | 100% | 3.8 |
 | 2020s | 2058 | 100% | 100% | 100% | 82% | 84% | 0% | 100% | 100% | 4.1 |
@@ -283,10 +283,11 @@ Registradas em `coleta/fra-1/importar.py`; cada uma também aparece no relatóri
 
 - Autores dos gols e cartões antes de 2001/02: jogo a jogo (ficha do ogol).
 - Datas dos 356 jogos dos anos 1930 que nenhuma fonte tem.
-- Revisão FR-009: 99 jogos (1948/49-1998/99) em que o transfermarkt e o ogol diferem da base por 1 ou 2 dias; só os 41 de 3 dias ou mais foram corrigidos. Os outros só com o jornal (L'Équipe na Gallica), jogo a jogo.
+- Revisão FR-009 (decisão PE-53, 24/12/2026): nos 99 jogos de 1948/49 a 1998/99 em que o transfermarkt e o ogol diferem da base por 1 ou 2 dias, fica a data da base. A lista, com a 3ª fonte quando há (6 jogos, nos artigos de temporada da Wikipédia fr), está no relatório (seção "Datas com 1 ou 2 dias de diferença") e em data/coleta/fra-1/correcoes/datas_1_2_dias.csv. Só o jornal (L'Équipe na Gallica) decidiria, jogo a jogo.
 - Revisão FR-017: 4 pares de jogos em que a Wikipédia fr e o pari-et-gagne.com dão outro mando ou placar (1935/36, 1937/38, 1945/46, 1950/51); fontes divididas (em 1937/38 o ogol e a RSSSF ficam com a base); fica a base (anotado em EXPLICACOES). Só o jornal da época decidiria.
 - Revisão FR-005: a vitória do Marseille sobre o Bordeaux em 27/10/1946 (0-0 no tribunal) vem das tabelas das Wikipédias e fecha com elas; só o L'Équipe de 28/10/1946 decidiria.
 - Árbitro: os arquivos do football-data da França não trazem (revisão FR-022); seria jogo a jogo pelo transfermarkt.
+- Hora (PE-T1, hora de Paris): só em 1996/97 e de 2001/02 em diante. Em 1997/98 e 1998/99 o ogol dá 1 hora a mais que o transfermarkt e a Wikipédia fr. Antes, o ogol quase só tem o 00:00 (hora desconhecida) ou uma hora que não é a de Brasília (1946/47-1950/51). Esses jogos ficam sem hora.
 
 ## 10. Arquivos
 

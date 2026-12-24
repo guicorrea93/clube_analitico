@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 132, de 1896 a 2026.
-- **Jogos:** 17507; **gols:** 54672; **gols com autor:** 12056 (22%); **cartões:** 14878; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
+- **Jogos:** 17506; **gols:** 54668; **gols com autor:** 12056 (22%); **cartões:** 14878; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
 - **Clubes:** 171; **artilheiros:** 102 temporadas com artilheiro (117 linhas, com empates).
 - **Classificação final:** 132 temporadas; **rodada a rodada:** 87 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2688 linhas, de 203 tabelas.
@@ -40,16 +40,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1890s | 4 | 100% | 0% | 0% | 0% | 25% | 75% | 0% | 0% | 0.0 |
 | 1900s | 156 | 99% | 0% | 0% | 6% | 6% | 6% | 0% | 1% | 0.0 |
-| 1910s | 297 | 100% | 0% | 0% | 5% | 6% | 5% | 0% | 4% | 0.0 |
+| 1910s | 296 | 100% | 0% | 0% | 5% | 6% | 5% | 0% | 4% | 0.0 |
 | 1920s | 1027 | 23% | 0% | 0% | 1% | 1% | 1% | 0% | 1% | 0.0 |
-| 1930s | 1298 | 10% | 10% | 10% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1940s | 1320 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1950s | 1254 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 1320 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 1670 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 1493 | 100% | 95% | 95% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 1652 | 100% | 19% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 1936 | 100% | 72% | 100% | 19% | 16% | 0% | 0% | 18% | 0.6 |
+| 1930s | 1298 | 10% | 0% | 10% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1940s | 1320 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1950s | 1254 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 1320 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 1670 | 100% | 1% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 1493 | 100% | 0% | 95% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 1652 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 1936 | 100% | 55% | 100% | 19% | 16% | 0% | 0% | 18% | 0.6 |
 | 2010s | 2400 | 100% | 100% | 100% | 98% | 77% | 0% | 0% | 96% | 3.1 |
 | 2020s | 1680 | 100% | 100% | 100% | 100% | 79% | 0% | 0% | 99% | 3.7 |
 
@@ -213,6 +213,7 @@ Registradas em `coleta/swe-1/importar.py`; cada uma também aparece no relatóri
 - **1901:** final: o AIK venceu o Örgryte IS 2 por W.O. no mesmo dia da semifinal (08/09/1901), como a Wikipédia sueca e a RSSSF dão
 - **1905:** IFK Sala x IF Norden de 18/06 anulado e jogado de novo em 09/07 (Wikipédia sueca); a mesma página dá o IFK Sala 0-14 IFK Köping (2ª eliminatória) também em 09/07, sem outra fonte
 - **2000:** rodada 21: o ogol põe os 7 jogos em 20/09, o dia do Örgryte x Elfsborg adiado da 19ª; a RSSSF dá de 20 a 26/09. Corrigidos pela RSSSF os dois que ficavam com dois jogos do mesmo clube no dia (Örgryte x Halmstad 24/09, Elfsborg x Västra Frölunda 25/09) e, desde 24/12/2026, mais 4 pelo transfermarkt, igual à RSSSF (SWE1-008); o Hammarby x AIK fica em 20/09 (ogol e RSSSF; o transfermarkt dá 21/09)
+- **1998:** Örgryte IS 0-1 AIK (1ª rodada) fica sem data (PE-54, decisão do Guilherme de 24/12/2026): o ogol dá 05/04/1998, a data da rodada, que está errada; o transfermarkt dá 11/06/1998 e a RSSSF, 12/06/1998, e não há uma 3ª fonte; as datas ficam na observação do jogo
 - **1933/34:** Malmö FF excluído depois de 13 rodadas por pagar os jogadores (regras do amadorismo); os resultados dele foram apagados e não estão na matriz: fica em 12º, sem números, e rebaixado (Wikipédia e RSSSF)
 
 ## 8. O que não deu para coletar
@@ -229,12 +230,14 @@ Registradas em `coleta/swe-1/importar.py`; cada uma também aparece no relatóri
 - Sem datas na Allsvenskan antes de 1939/40 (o ogol não tem os jogos; a Wikipédia e a RSSSF só têm a matriz) e sem autores dos gols antes de 2009 (sem a ESPN), fora os das fichas da copa na Wikipédia em sueco.
 - Algumas temporadas antigas em que a matriz (a Wikipédia en) não fecha por um gol ou um resultado com as duas tabelas (Wikipédia e RSSSF), que concordam entre si: fica a matriz nos jogos e os números publicados na classificação.
 - Fora do escopo (decisão do Guilherme, 16/12/2026): a Svenska Serien (1910 a 1924), a Kvalsvenskan de 1991 e 1992 (com a 2ª divisão) e 2027.
+- A hora é a local de Estocolmo (PE-T1): pela ESPN desde 2008 e pelo ogol (no horário de Brasília, convertida) desde 2005; de 1939/40 a 2004 quase não há hora, porque o ogol só dá a marca de hora desconhecida (00:00, ou o 00:00 de Lisboa, que ele mostra como 19:00 a 21:00 de Brasília).
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 
 - A copa Svenska Mästerskapet (1896 a 1925) pela Wikipédia em sueco (modelos {{Resultat}}): o vencedor do W.O. é quem joga a fase seguinte (a marca "w.o." da página às vezes fica no clube que desistiu); na final, o campeão da RSSSF; W.O. dos dois lados = não disputado. Classificação como no ger-1 antes da Bundesliga: campeão, vice, depois a fase alcançada e a campanha.
 - Allsvenskan de 1924/25 a 1929/30: edições não oficiais (oficial = não), com o vencedor e o vice. Play-off do título (1982 a 1990): o campeão e o vice em 1º e 2º, depois a ordem da liga; os jogos do play-off ficam fora dos números. 1991 e 1992: a Mästerskapsserien com a metade dos pontos da 1ª fase.
 - Identidade pelos links das duas Wikipédias (os mesmos artigos); "Örgryte IS 2" é o segundo time do Örgryte nas finais de 1897 e 1901. 1933/34: o Malmö FF, excluído depois de 13 rodadas, sem números.
+- PE-52: o IK Sleipner 1-3 IFK Stockholm da 1ª eliminatória de 1915 sai (a ficha copia a do jogo de 06/09/1914); PE-54: o Örgryte IS 0-1 AIK de 1998 fica sem data (ogol 05/04, transfermarkt 11/06, RSSSF 12/06).
 
 ## 10. Arquivos
 

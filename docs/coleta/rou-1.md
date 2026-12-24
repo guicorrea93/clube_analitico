@@ -6,6 +6,8 @@ Gerado por `python coleta/rou-1/importar.py`. Pacote em `data/coleta/rou-1/pacot
 
 **Total:** 21657 jogos, 59299 gols, 143 clubes. Sem a ESPN: os autores dos gols só nas fichas da Wikipédia do mata-mata de 1921/22 a 1931/32.
 
+**Hora:** a hora local do jogo, no horário de Bucareste (`Europe/Bucharest`; PE-T1): 6243 pelo ogol (no horário de Brasília), 40 pelo football-data (no horário do Reino Unido), convertidas por `coleta/comum-europa/fuso.py`. A ESPN vem na frente; depois, o ogol; depois, o football-data. Conferência: ogol e football-data dão a mesma hora em 3981 de 4069 jogos. 139 horas do ogol ficam de fora (138 passam da meia-noite no horário local e 1 cai antes das 08:00 ou depois das 22:59): é a marca de hora desconhecida do ogol.
+
 **Fontes:**
 - Wikipédia (en): tabela final dos torneios de 1909/10 a 1920/21; fichas do mata-mata (data, estádio, árbitro, gols); matriz de resultados da Divizia A (base dos jogos de 1932/33 a 1940/41 e de 1954) e tabelas (ordem oficial, punições);
 - RSSSF: os jogos do mata-mata nacional e a final dos anos de dois grupos (roemhist.html), as tabelas finais (roemhist.html até 1997/98 e a página de cada temporada desde 1998/99), a lista de campeões e de artilheiros;
@@ -278,10 +280,10 @@ Gerado por `python coleta/rou-1/importar.py`. Pacote em `data/coleta/rou-1/pacot
 
 ### 1947/48
 
-- Rapid București x CFR Cluj (1947-11-19): fica CFR Cluj 1-5 Rapid București (mando da matriz da Wikipédia); o ogol dá Rapid București 5-1 CFR Cluj
-- CFR Cluj x Rapid București (1948-03-14): fica Rapid București 0-2 CFR Cluj (mando da matriz da Wikipédia); o ogol dá CFR Cluj 2-0 Rapid București
 - FC Ploiești x Universitatea Cluj (1947-10-30): fica Universitatea Cluj 5-2 FC Ploiești (mando da matriz da Wikipédia); o ogol dá FC Ploiești 2-5 Universitatea Cluj
 - Universitatea Cluj x FC Ploiești (1948-03-31): fica FC Ploiești 1-1 Universitatea Cluj (mando da matriz da Wikipédia); o ogol dá Universitatea Cluj 1-1 FC Ploiești
+- Rapid București x CFR Cluj (1947-11-19): fica CFR Cluj 1-5 Rapid București (mando da matriz da Wikipédia); o ogol dá Rapid București 5-1 CFR Cluj
+- CFR Cluj x Rapid București (1948-03-14): fica Rapid București 0-2 CFR Cluj (mando da matriz da Wikipédia); o ogol dá CFR Cluj 2-0 Rapid București
 - tabela da RSSSF x jogos — UTA Arad tabela [29, 21, 6, 2, 126, 31, 48] jogos [30, 22, 6, 2, 129, 31, 50] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — CFR Timișoara tabela [29, 20, 3, 6, 81, 43, 43] jogos [30, 21, 3, 6, 84, 43, 45] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Rapid București tabela [28, 20, 2, 6, 87, 36, 42] jogos [30, 20, 2, 8, 87, 42, 42] (a tabela da Wikipédia fecha com os jogos)
@@ -545,6 +547,7 @@ Gerado por `python coleta/rou-1/importar.py`. Pacote em `data/coleta/rou-1/pacot
 ### 2003/04
 
 - placar diferente na matriz da Wikipédia — Politehnica Timișoara x FCSB: ogol 1-8; Wikipédia 0-8
+- hora do ogol que passa da meia-noite no horário de Bucareste (a marca de hora desconhecida do ogol), fica sem hora: 7 jogos
 
 ### 2004/05
 
@@ -560,11 +563,13 @@ Gerado por `python coleta/rou-1/importar.py`. Pacote em `data/coleta/rou-1/pacot
 - placar diferente na matriz da Wikipédia — CFR Cluj x FCSB: ogol 0-2; Wikipédia 3-2
 - tabela da Wikipédia x jogos — Oțelul Galați tabela [30, 12, 4, 14, 33, 44, 40] jogos [30, 12, 4, 14, 31, 32, 40] (a tabela da RSSSF fecha com os jogos)
 - tabela da Wikipédia x jogos — CFR Cluj tabela [30, 9, 9, 12, 31, 32, 36] jogos [30, 9, 9, 12, 33, 44, 36] (a tabela da RSSSF fecha com os jogos)
+- hora do ogol que passa da meia-noite no horário de Bucareste (a marca de hora desconhecida do ogol), fica sem hora: 102 jogos
 
 ### 2005/06
 
 - CFR Cluj x Farul Constanța (2006-06-07): fica 3-0 pela matriz da Wikipédia; o ogol dá 2-1, que fecha pior com as tabelas
 - tabela da RSSSF x jogos — Sportul Studențesc tabela [30, 17, 5, 8, 54, 35, 56] jogos [30, 17, 5, 8, 54, 35, 55] (a tabela da Wikipédia fecha com os jogos)
+- hora do ogol que passa da meia-noite no horário de Bucareste (a marca de hora desconhecida do ogol), fica sem hora: 11 jogos
 
 ### 2006/07
 
@@ -580,6 +585,7 @@ Gerado por `python coleta/rou-1/importar.py`. Pacote em `data/coleta/rou-1/pacot
 - Oțelul Galați x FC Vaslui (2008-03-16): fica 0-3 pela matriz da Wikipédia; o ogol dá 1-1, que fecha pior com as tabelas
 - tabela da RSSSF x jogos — FCSB tabela [34, 23, 6, 5, 51, 19, 68] jogos [34, 23, 6, 5, 51, 19, 75] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Universitatea Cluj tabela [34, 4, 11, 19, 32, 58, 17] jogos [34, 4, 11, 19, 32, 58, 23] (a tabela da Wikipédia fecha com os jogos)
+- hora do ogol que passa da meia-noite no horário de Bucareste (a marca de hora desconhecida do ogol), fica sem hora: 11 jogos
 
 ### 2008/09
 
@@ -593,10 +599,11 @@ Gerado por `python coleta/rou-1/importar.py`. Pacote em `data/coleta/rou-1/pacot
 
 - placar diferente na matriz da Wikipédia — FC U Craiova 1948 x Gaz Metan Mediaș: ogol 1-2; Wikipédia 2-1
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['ASA 2013 Târgu Mureș', 'Astra Giurgiu'])
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: Gloria Bistrița x Pandurii Târgu Jiu (2010-08-13, 17:00 no ogol)
 
 ### 2011/12
 
-- sem ocorrências
+- hora do ogol que passa da meia-noite no horário de Bucareste (a marca de hora desconhecida do ogol), fica sem hora: Universitatea Cluj x Petrolul Ploiești (2011-08-20, 18:30 no ogol)
 
 ### 2012/13
 
@@ -649,6 +656,7 @@ Gerado por `python coleta/rou-1/importar.py`. Pacote em `data/coleta/rou-1/pacot
 - tabela da RSSSF x jogos — Gaz Metan Mediaș tabela [9, 1, 0, 8, 6, 31, -38] jogos [9, 1, 0, 8, 6, 31, -46] (a tabela da Wikipédia fecha com os jogos)
 - Academica Clinceni não está na temporada seguinte, mas não caiu: desistiu da liga (Wikipédia: "clubs withdrew from the league")
 - Gaz Metan Mediaș não está na temporada seguinte, mas não caiu: desistiu da liga (Wikipédia: "clubs withdrew from the league")
+- hora do ogol que passa da meia-noite no horário de Bucareste (a marca de hora desconhecida do ogol), fica sem hora: Rapid București x FCSB (2021-08-15, 21:00 no ogol); Universitatea Craiova x UTA Arad (2021-12-15, 21:00 no ogol); FCSB x FC U Craiova 1948 (2022-02-05, 21:00 no ogol); Universitatea Craiova x CFR Cluj (2022-02-05, 21:00 no ogol); CS Mioveni x Chindia Târgoviște (2022-03-21, 21:00 no ogol)
 
 ### 2022/23
 
@@ -669,6 +677,7 @@ Gerado por `python coleta/rou-1/importar.py`. Pacote em `data/coleta/rou-1/pacot
 
 - placar diferente na matriz da Wikipédia — UTA Arad x Politehnica Iași (2010): ogol 0-0; Wikipédia 0-0, 0-4
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 3 posições (ex.: ['Petrolul Ploiești', 'UTA Arad'])
+- hora do ogol que passa da meia-noite no horário de Bucareste (a marca de hora desconhecida do ogol), fica sem hora: Oțelul Galați x Unirea Slobozia (2025-04-18, 19:00 no ogol)
 
 ### 2025/26
 

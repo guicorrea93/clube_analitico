@@ -4,7 +4,9 @@ Gerado por `python coleta/nir-1/importar.py`. Pacote em `data/coleta/nir-1/pacot
 
 **Edições:** 125, de 1890/91 a 2025/26: os 125 títulos oficiais da lista da RSSSF (tablesn/nilchamp.html), 1890/91 a 1914/15, 1919/20 a 1939/40 e 1947/48 a 2025/26. Até 1920/21, a Irish League da ilha inteira, com os clubes de Dublin (Bohemian, Shelbourne, Tritonville, com o país IRL); depois, a liga da Irlanda do Norte. Ficam de fora as 11 temporadas não oficiais das guerras (Belfast & District League de 1915/16 a 1918/19 e Northern Regional League de 1940/41 a 1946/47), as barragens com a 2ª divisão, os play-offs da vaga europeia e 2026/27. 1905/06 tem o título dividido (Cliftonville e Distillery, coluna `co_campeao`, D-07).
 
-**Total:** 18005 jogos (6414 com data, 6544 com rodada, 3875 com hora), 61650 gols, 47 clubes; 6105 gols com autor (5361 da ESPN, nos jogos de 2008/09 a 2015/16 e de 2020/21 que ela traz com os lances; 726 da página da RSSSF de 2004/05; 18 das fichas dos desempates na Wikipédia); 37 cartões (ESPN). 106 das 125 temporadas fecham inteiras com as tabelas publicadas.
+**Total:** 18005 jogos (6414 com data, 6544 com rodada, 3864 com hora), 61650 gols, 47 clubes; 6105 gols com autor (5361 da ESPN, nos jogos de 2008/09 a 2015/16 e de 2020/21 que ela traz com os lances; 726 da página da RSSSF de 2004/05; 18 das fichas dos desempates na Wikipédia); 37 cartões (ESPN). 106 das 125 temporadas fecham inteiras com as tabelas publicadas.
+
+**Hora:** a hora local de Belfast (PE-T1), em 3864 jogos: a do ogol, que vem no horário de Brasília, passada para o fuso da liga (`coleta/comum-europa/fuso.py`). 11 jogos do ogol sem hora (o ogol mostra a meia-noite do dia seguinte na Europa Central, de 19:00 a 22:00 em Brasília) ficam sem hora. Nenhum jogo muda de dia com a conversão.
 
 **Fontes:**
 - ogol (zerozero: "liga-norte-irlandesa/264"): base dos jogos desde 2003/04, com data, hora e rodada (as edições de antes vêm vazias); as edições pelo id (a página da competição não tem o seletor); calendários em `data/cache/ogol-nir-1/`;
@@ -718,10 +720,10 @@ Gerado por `python coleta/nir-1/importar.py`. Pacote em `data/coleta/nir-1/pacot
 - split: 25 jogos com a rodada da RSSSF e 11 com a data dela (o ogol não as dá)
 - Dungannon Swifts x Institute (None, split): fica 0-1 pela matriz da seção na Wikipédia (igual à RSSSF e à ESPN); o ogol dá 0-0
 - Glentoran x Lisburn Distillery (2009-04-18, split): fica 3-3 pela matriz da seção na Wikipédia (igual à RSSSF e à ESPN); o ogol dá 4-3
-- Cliftonville x Lisburn Distillery (2008-08-26): fica Lisburn Distillery 3-1 Cliftonville (mando da matriz da Wikipédia); o ogol dá Cliftonville 1-3 Lisburn Distillery
-- Lisburn Distillery x Cliftonville (2008-11-08): fica Cliftonville 0-0 Lisburn Distillery (mando da matriz da Wikipédia); o ogol dá Lisburn Distillery 0-0 Cliftonville
 - Cliftonville x Glenavon (2008-09-27): fica Glenavon 1-0 Cliftonville (mando da matriz da Wikipédia); o ogol dá Cliftonville 0-1 Glenavon
 - Glenavon x Cliftonville (2008-12-13): fica Cliftonville 4-0 Glenavon (mando da matriz da Wikipédia); o ogol dá Glenavon 0-4 Cliftonville
+- Cliftonville x Lisburn Distillery (2008-08-26): fica Lisburn Distillery 3-1 Cliftonville (mando da matriz da Wikipédia); o ogol dá Cliftonville 1-3 Lisburn Distillery
+- Lisburn Distillery x Cliftonville (2008-11-08): fica Cliftonville 0-0 Lisburn Distillery (mando da matriz da Wikipédia); o ogol dá Lisburn Distillery 0-0 Cliftonville
 - Cliftonville x Lisburn Distillery (2009-01-24): fica 3-1 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 3-0, que fecha pior com as tabelas
 - Cliftonville x Bangor (2009-03-21): fica 2-1 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 2-0, que fecha pior com as tabelas
 - 2 jogos sem a rodada no ogol ficam com a da RSSSF (nil09.html; o mesmo par e o mesmo placar)

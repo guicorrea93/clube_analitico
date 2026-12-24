@@ -13,6 +13,8 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 - engsoccerdata e football-data: conferência de placar de 1994/95 em diante; hora, árbitro e estatísticas do football-data;
 - ESPN (liga `tur.1`): hora, estádio, público, gols e cartões com minuto, nas temporadas que ela cobre.
 
+**Hora:** a hora local de Istambul (PE-T1): a do football-data (no horário de Londres) e, sem ela, a da ESPN (em UTC), convertidas. A hora do ogol (no horário de Brasília) não entra: onde a ESPN permite conferir, ela erra 1 hora em parte das temporadas.
+
 **Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (Wikipédia; sem ela, RSSSF). 2 pontos por vitória até 1986/87, 3 a partir de 1987/88. Rebaixado = clube que não está na 1ª divisão na temporada seguinte.
 
 **Desempate:** para cada temporada, o critério calculado que reproduz a ordem oficial (confronto direto em 34, saldo em 28, vitórias em 1, média de gols em 3).

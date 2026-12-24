@@ -18,7 +18,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 - Wikipédia em estoniano: os jogos do mata-mata de 1921 a 1928 ("1924. aasta Eesti jalgpalli meistrivõistluste 1. klass", pelo interlink do artigo em inglês), com a data, o estádio, o público, o árbitro e os autores dos gols (`coleta/est-1/wiki_et.py`); em 1928, só a final do Liiduklass;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1929 a 1998, sem datas; desde 1999, conferência jogo a jogo do ogol) e as tabelas (ordem oficial, punições, notas); o desempate Flora 5-2 Norma de 1993/94, pela ficha;
 - RSSSF: a esthist.html (as tabelas de 1929 a 1939/40 e os jogos do mata-mata, para conferir), as tabelas de resultados de 1992 a 1996/97 (base de 1992, com cada jogo uma vez; 3º placar de 1992/93 a 1996/97), as rodadas desde 1997/98 (a rodada, a data e os autores dos gols quando a conta fecha com o placar; o voto na conferência do ogol), as tabelas dos play-offs de 2020 e 2021, a lista de campeões (estchamp.html) e a de artilheiros (esttops.html). O encoding varia de página para página (UTF-16, UTF-8, cp1252): `texto_rsssf` lê os três;
-- ogol (zerozero, "liga-estoniana"): base dos jogos desde 1999, com data, hora (a do ogol, sem converter) e rodada; as edições de antes vêm vazias. Calendários em `data/cache/ogol-est-1/`.
+- ogol (zerozero, "liga-estoniana"): base dos jogos desde 1999, com data, hora (a do ogol, que vem no horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada; as edições de antes vêm vazias. Calendários em `data/cache/ogol-est-1/`.
 
 **Regras da importação:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Placar do ogol diferente da matriz da Wikipédia: as trocas pela matriz só ficam quando melhoram a conferência da temporada inteira (trava do isr-1). Placar da matriz diferente da RSSSF (anos sem ogol): fica a RSSSF só quando fecha melhor com as tabelas. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo (D-18: fusão, desistência, dissolução, exclusão e desclassificação não são queda; `NAO_REBAIXADOS`, com a fonte). Pontos: 2 por vitória até 1993/94; 3 desde 1994/95.
 
@@ -39,8 +39,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1920s | 63 | 73% | 22% | 0% | 68% | 27% | 67% | 0% | 64% | 0.0 |
 | 1930s | 363 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 844 | 25% | 13% | 30% | 0% | 0% | 0% | 0% | 11% | 0.0 |
-| 2000s | 1460 | 100% | 99% | 100% | 0% | 0% | 0% | 0% | 60% | 0.0 |
+| 1990s | 844 | 25% | 0% | 30% | 0% | 0% | 0% | 0% | 11% | 0.0 |
+| 2000s | 1460 | 100% | 76% | 100% | 0% | 0% | 0% | 0% | 60% | 0.0 |
 | 2010s | 1800 | 100% | 96% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 1203 | 100% | 100% | 97% | 0% | 0% | 0% | 0% | 24% | 0.0 |
 
@@ -199,6 +199,7 @@ Registradas em `coleta/est-1/importar.py`; cada uma também aparece no relatóri
 - Sem datas de 1929 a 1997/98, a não ser no mata-mata de 1921 a 1928 (Wikipédia em estoniano), no desempate de 1993/94 e em parte das rodadas de 1997/98 (RSSSF): a matriz da Wikipédia e as tabelas de resultados da RSSSF não as têm, e o ogol vem vazio antes de 1999. Em 1992, a RSSSF só dá a tabela de resultados, com cada jogo dos dois lados: o mandante do pacote é o clube da linha de cima, e o mando real não está nas fontes. Sem cartões (a ESPN e o football-data não têm a liga). Autores dos gols: só no mata-mata (Wikipédia em estoniano), no desempate de 1993/94 e nas rodadas da RSSSF de 1997/98 a 2007, 2022 e 2026; a RSSSF não os tem de 1992 a 1996/97, de 2008 a 2021 e de 2023 a 2025.
 - Em 1932, a matriz da Wikipédia dá um gol a menos ao Narva THK e um gol sofrido a menos ao Puhkekodu que as duas tabelas: a classificação fica com os números publicados. Em 2025, o ogol dá dois jogos do Flora e do Paide em 21/06, e a RSSSF desse ano não tem as rodadas para dizer qual data está errada. A ordem de 1995/96 (a fase regular) e a de 2017 não saem de nenhum critério calculado; ficam as oficiais.
 - Fora do escopo (decisão do Guilherme, 23/12/2026): 1941 e 1944 (não disputados), 1942 e 1943 (guerra), a liga da RSS da Estônia (1945 a 1991), os torneios de acesso, as barragens com a Esiliiga e 2027. Em 1928 entra só a final do Liiduklass (TJK 4-1 Merkur), sem as rodadas distritais. Os jogos de 1993/94 do Tevalte, desclassificado, valem para os adversários, e ele fica no fim da classificação sem números, como na tabela oficial.
+- A hora do ogol vai convertida para a de Tallinn. De 1999 a 2002, ela cai depois da meia-noite local, é a do jogo sem horário, e fica sem hora: a hora dos jogos do ogol existe desde 2003.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

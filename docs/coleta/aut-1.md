@@ -6,6 +6,8 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 **Total:** 18673 jogos, 62589 gols, 81 clubes. Autores dos gols e cartões pela ESPN, nas temporadas que ela cobre.
 
+**Hora:** a hora local do jogo, no horário de Viena (`Europe/Vienna`; PE-T1): 3673 pela ESPN (em UTC), 4088 pelo ogol (no horário de Brasília), 9 pelo football-data (no horário do Reino Unido), convertidas por `coleta/comum-europa/fuso.py`. A ESPN vem na frente; depois, o ogol; depois, o football-data. Conferência: ogol e ESPN dão a mesma hora em 3569 de 3618 jogos; football-data e ESPN dão a mesma hora em 2492 de 2497 jogos; ogol e football-data dão a mesma hora em 2430 de 2470 jogos. 34 horas do ogol ficam de fora (30 passam da meia-noite no horário local e 4 caem antes das 08:00 ou depois das 22:59): é a marca de hora desconhecida do ogol. Até 1964/65 o ogol já dá a hora local, e ela fica como vem: com a hora de Brasília, os jogos de inverno, de domingo à tarde, começariam às 18:00 ou depois, antes dos refletores.
+
 **Fontes:**
 - ogol (zerozero): base dos jogos em todas as temporadas, com data, hora e rodada; calendários em `data/cache/ogol-aut-1/`;
 - Wikipédia (en): tabelas (ordem oficial, punições, pontos dos grupos finais) e matriz de resultados (conferência);
@@ -557,6 +559,7 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 - placar diferente na matriz da Wikipédia — First Vienna x Sturm Graz: ogol 7-1; Wikipédia 2-1
 - ... e mais 67 pares com placar diferente na matriz da Wikipédia
 - tabela da RSSSF x jogos — FC Wien tabela [26, 3, 6, 17, 26, 70, 13] jogos [26, 3, 6, 17, 26, 70, 12] (a tabela da Wikipédia fecha com os jogos)
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: Olympia 33 x Wiener AC (1957-12-01, 07:30 no ogol)
 
 ### 1958/59
 
@@ -579,6 +582,7 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 - placar diferente na matriz da Wikipédia — Austria Viena x Wacker Viena: ogol 2-1; Wikipédia 5-2
 - placar diferente na matriz da Wikipédia — Austria Viena x Wiener AC: ogol 1-3; Wikipédia 0-3
 - ... e mais 77 pares com placar diferente na matriz da Wikipédia
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: Olympia 33 x Kremser SC (1959-06-07, 07:45 no ogol)
 
 ### 1959/60
 
@@ -587,6 +591,7 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 - placar diferente na matriz da Wikipédia — DSV Leoben x 1. Wiener Neustädter SC: ogol 5-1; Wikipédia 2-6
 - placar diferente na matriz da Wikipédia — Kremser SC x Red Bull Salzburg: ogol 3-1; Wikipédia 0-2
 - placar diferente na matriz da Wikipédia — Kremser SC x 1. Wiener Neustädter SC: ogol 3-4; Wikipédia 2-3
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: Admira Wacker x Wiener AC (1960-05-08, 07:45 no ogol)
 
 ### 1960/61
 
@@ -684,6 +689,7 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 - placar diferente na matriz da Wikipédia — First Vienna x SV Schwechat: ogol 3-1; Wikipédia 5-1
 - placar diferente na matriz da Wikipédia — First Vienna x Wacker Innsbruck: ogol 0-1; Wikipédia 1-3
 - ... e mais 67 pares com placar diferente na matriz da Wikipédia
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: Wacker Viena x Wiener AC (1964-12-13, 07:45 no ogol)
 
 ### 1965/66
 
@@ -1144,6 +1150,7 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 ### 2004/05
 
 - 5 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Pasching x Rapid Viena, ogol 2004-08-28, RSSSF 2004-08-29)
+- hora do ogol que passa da meia-noite no horário de Viena (a marca de hora desconhecida do ogol), fica sem hora: 30 jogos
 
 ### 2005/06
 

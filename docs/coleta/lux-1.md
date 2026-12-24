@@ -6,6 +6,8 @@ Gerado por `python coleta/lux-1/importar.py`. Pacote em `data/coleta/lux-1/pacot
 
 **Total:** 13525 jogos (5120 com data, 5554 com rodada), 47588 gols (2720 com autor), 62 clubes. Sem a ESPN e sem o football-data: sem cartões.
 
+**Hora:** a hora local de Luxemburgo (PE-T1), em 3179 jogos: a do ogol, que vem no horário de Brasília, passada para o fuso da liga (`coleta/comum-europa/fuso.py`). 186 jogos do ogol sem hora (o ogol mostra a meia-noite do dia seguinte na Europa Central, de 19:00 a 21:00 em Brasília) ficam sem hora. Nenhum jogo muda de dia com a conversão.
+
 **Fontes:**
 - RSSSF (tablesl): a matriz de resultados e as tabelas de 1910/11 a 1998/99 (luxhist.html: a base dos jogos até 1998/99, com os W.O. pelas notas "NB:" e os placares dados "0a3"), as páginas de temporada (lux1910.html a lux1916.html: as rodadas datadas dos primeiros anos, e os jogos conhecidos de 1909/10; lux97.html a lux2026.html: as rodadas, com a data desde 1996/97, os autores dos gols de alguns anos e as tabelas), a lista de campeões (luxchamp.html) e os desempates, o mata-mata de 1914/15 e a Coupe de la Libération de 1944/45 (luxhist.html);
 - Wikipédia (en): a matriz de resultados (a 2ª fonte do placar até 1998/99, a base dos jogos de 1999/2000 a 2025/26), as tabelas (ordem oficial, ajustes, notas, os pontos de partida das fases finais de 1987/88 a 1993/94) e as chaves ({{OneLegResult}}) das finais e dos mata-matas;

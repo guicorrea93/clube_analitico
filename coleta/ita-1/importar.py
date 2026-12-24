@@ -37,11 +37,11 @@ sys.path.insert(0, str(AQUI))
 import clubes_ita as clubes  # noqa: E402
 import spareggi  # noqa: E402
 from edicoes import DADOS, DIVISIONE, RAIZ, TEMPORADAS, nome_oficial, rsssf_url, temporada, wiki_titulo  # noqa: E402
+from fuso import hora_local, mudou_dia  # noqa: E402
 from pacote import gravar  # noqa: E402
 import notas_wiki  # noqa: E402
 from wiki_tabela import limpar, tabelas as wiki_tabelas  # noqa: E402
 
-LONDRES = ZoneInfo("Europe/London")
 ROMA = ZoneInfo("Europe/Rome")
 PACOTE = DADOS / "pacote"
 SO_FD = (2025,)   # temporadas que o engsoccerdata não tem: base pelo football-data
@@ -848,14 +848,14 @@ def main() -> None:
         for i, j in enumerate(jogos, 1):
             pid = f"{a}-{i:04d}"
             o, e, x = j.get("ogol"), j.get("espn"), j.get("fd")
-            hora = None
+            hora = None   # hora local (Roma; PE-T1)
             if x and x.get("Time"):   # o football-data dá a hora do Reino Unido
-                d = datetime.fromisoformat(f"{data_fd(x['Date'])}T{x['Time']}").replace(tzinfo=LONDRES).astimezone(ROMA)
-                hora = d.strftime("%H:%M")
-            elif e:
-                local = e["utc"].astimezone(ROMA)
-                if local.date().isoformat() == j["data"]:
-                    hora = local.strftime("%H:%M")
+                hora = hora_local(data_fd(x["Date"]), x["Time"], "football-data", "ita-1")
+                if mudou_dia(data_fd(x["Date"]), x["Time"], "football-data", "ita-1"):
+                    ocorr[a].append(f"hora do football-data que passa da meia-noite em Roma: {j['m']} x {j['v']} "
+                                    f"({j['data']} {hora})")
+            elif e and e["data"] == j["data"]:   # a ESPN dá a hora em UTC; a data local tem de ser a do jogo
+                hora = hora_local(e["data_hora"][:10], e["data_hora"][11:16], "espn", "ita-1")
             ids = [f"ogol:{o['id']}"] if o else []
             if e:
                 ids.append(f"espn:{e['id']}")

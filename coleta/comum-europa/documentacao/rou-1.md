@@ -45,9 +45,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 2862 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 3059 | 100% | 0% | 90% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 3060 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 2664 | 100% | 63% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 2664 | 100% | 58% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 2863 | 100% | 100% | 88% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 1890 | 100% | 100% | 80% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 1890 | 100% | 99% | 80% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 
 ## 5. Formato do campeonato ao longo do tempo
 
@@ -252,6 +252,7 @@ Registradas em `coleta/rou-1/importar.py`; cada uma também aparece no relatóri
 - Datas do ogol sem 3ª fonte: dois jogos do mesmo clube no mesmo dia em 1961/62, 1981/82, 1989/90 e as rodadas 29 e 30 de 1994/95 (20/05/1995); cinco datas fora da temporada corrigidas para o mesmo dia e mês no ano dela e uma pelo football-data.
 - 1920/21: campeão o Unirea Tricolor, pela Wikipédia (a lista da RSSSF dá o Venus, com dúvida); algumas temporadas da matriz (1933/34, 1940/41) não fecham com as tabelas: ficam os números publicados.
 - Fora do escopo (decisão do Guilherme, 16/12/2026): o torneio de guerra de 1942/43, as fases regionais de 1921/22 a 1931/32, os play-offs pela vaga europeia e as barragens com a 2ª divisão, e 2026/27.
+- A hora é a local de Bucareste, pelo ogol (no horário de Brasília, convertida) desde 2004/05, conferida com o football-data (97,8% iguais); 2003/04 fica sem hora e 2004/05 com 138 de 240, porque o ogol dá a marca de hora desconhecida.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

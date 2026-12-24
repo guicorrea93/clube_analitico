@@ -48,7 +48,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 1320 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 1670 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 1964 | 28% | 0% | 39% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 2244 | 100% | 16% | 100% | 19% | 0% | 0% | 0% | 29% | 0.0 |
+| 2000s | 2244 | 100% | 15% | 100% | 19% | 0% | 0% | 0% | 29% | 0.0 |
 | 2010s | 2238 | 100% | 96% | 97% | 95% | 0% | 0% | 0% | 54% | 0.0 |
 | 2020s | 1368 | 100% | 100% | 100% | 86% | 0% | 0% | 0% | 12% | 0.0 |
 
@@ -200,7 +200,7 @@ Registradas em `coleta/nir-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
-- Sem datas de 1890/91 a 1995/96: o ogol só tem os jogos desde 2003/04, a matriz da Wikipédia e a nilhist não trazem o dia, e as páginas da RSSSF de 1977/78 a 1994/95 só têm a tabela (a de 1995/96 dá as rodadas, sem o dia). Só os desempates pelo título têm data, pelas fichas da Wikipédia. Os autores dos gols vêm da ESPN de 2008/09 a 2015/16 e em 2020/21, da página da RSSSF de 2004/05 e das fichas dos desempates (a ESPN não traz os lances nos outros anos). A hora é só a do ogol, desde 2003/04. Um jogo do split de 2010/11 (Coleraine x Glenavon) fica sem data: o ogol dá "0000-00-00", a página da RSSSF dessa temporada só tem as tabelas e a ESPN não tem o jogo com o mesmo placar.
+- Sem datas de 1890/91 a 1995/96: o ogol só tem os jogos desde 2003/04, a matriz da Wikipédia e a nilhist não trazem o dia, e as páginas da RSSSF de 1977/78 a 1994/95 só têm a tabela (a de 1995/96 dá as rodadas, sem o dia). Só os desempates pelo título têm data, pelas fichas da Wikipédia. Os autores dos gols vêm da ESPN de 2008/09 a 2015/16 e em 2020/21, da página da RSSSF de 2004/05 e das fichas dos desempates (a ESPN não traz os lances nos outros anos). A hora é a local de Belfast, a do ogol desde 2003/04, passada do horário de Brasília para o fuso da liga (PE-T1); os 11 jogos que o ogol marca com a meia-noite do dia seguinte (jogo sem hora) ficam sem hora. Um jogo do split de 2010/11 (Coleraine x Glenavon) fica sem data: o ogol dá "0000-00-00", a página da RSSSF dessa temporada só tem as tabelas e a ESPN não tem o jogo com o mesmo placar.
 - 19 das 125 temporadas não fecham inteiras. Em 13, a matriz da Wikipédia tem jogos a menos ou gols diferentes das tabelas, e a classificação fica com os números publicados: 1890/91 a 1892/93, 1911/12, 1920/21, 1932/33, 1956/57, 1960/61, 1967/68, 1977/78, 1980/81, 1995/96 e 1997/98. Nas outras 6, só a tabela da RSSSF difere (os pontos ou um gol), e a da Wikipédia fecha com os jogos: 1893/94, 1923/24, 1983/84, 1993/94, 2005/06 e 2006/07. Em 1983/84 e 1993/94, a RSSSF não desconta os pontos que a Wikipédia tira do Larne (2) e do Omagh Town (9).
 - Fora do escopo (decisão do Guilherme, 23/12/2026): as 11 temporadas não oficiais das guerras (Belfast & District League de 1915/16 a 1918/19 e Northern Regional League de 1940/41 a 1946/47), as barragens com a 2ª divisão, os play-offs da vaga europeia e 2026/27.
 

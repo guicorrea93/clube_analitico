@@ -7,7 +7,7 @@ Gerado por `python coleta/rus-1/importar.py`. Pacote em `data/coleta/rus-1/pacot
 **Total:** 8516 jogos (8516 com data, 5185 com hora de Moscou: 4633 pela ESPN e 552 pelo ogol, que vem no horário de Brasília; 8514 com rodada), 21311 gols (11467 com o autor, pela ESPN, desde 2007), 21321 cartões (ESPN), 53 clubes.
 
 **Fontes:**
-- ogol (zerozero, "liga-russa"): base dos jogos em todas as edições, com data, rodada e, desde 2011, hora; calendários em `data/cache/ogol-rus-1/`;
+- ogol (zerozero, "liga-russa"): base dos jogos em todas as edições, com data, rodada e, desde 2004, hora (no horário de Brasília; em 2004, quase toda a meia-noite que ele põe quando não tem a hora); calendários em `data/cache/ogol-rus-1/`;
 - Wikipédia (en): a matriz de resultados (conferência jogo a jogo; em 1992, a base dos jogos, com as datas do ogol) e as tabelas (ordem oficial, punições, notas);
 - RSSSF: a página de cada temporada (tablesr/rus92.html a rus09.html, rus2010.html, rus2012.html = 2011/12 a rus2026.html, em UTF-16): as tabelas, os jogos rodada a rodada (voto na conferência do ogol; a rodada certa dos grupos finais de 2011/12; a data dos jogos remarcados até 2006, que o ogol deixa no dia da rodada; as notas dos resultados dados fora de campo), a lista de campeões (ruschamp.html) e a de artilheiros (rustops.html);
 - ESPN ("rus.1", um dia por consulta): autores dos gols, cartões, estádio e público, desde 2007.
@@ -140,6 +140,7 @@ Gerado por `python coleta/rus-1/importar.py`. Pacote em `data/coleta/rus-1/pacot
 - 2 datas da RSSSF no lugar das do ogol (2 dias ou mais de diferença: o jogo remarcado, que o ogol deixa no dia da rodada; ex.: Rotor Volgograd x Shinnik Yaroslavl, ogol 2004-08-04, RSSSF 2004-08-25)
 - 7 datas do ogol a um dia das da RSSSF (ficam as do ogol, sem 3ª fonte; ex.: Rostov x Krylia Sovetov Samara, ogol 2004-07-25, RSSSF 2004-07-24)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 2 posições (ex.: ['Krylia Sovetov Samara', 'Zenit Saint Petersburg'])
+- 201 jogos com a hora do ogol depois da meia-noite na hora de Moscou (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: CSKA Moscow x FC Moscow (2004-03-12, 21:00 no ogol); Krylia Sovetov Samara x Saturn Ramenskoye (2004-03-13, 21:00 no ogol); Kuban Krasnodar x Amkar Perm (2004-03-13, 21:00 no ogol); Rostov x Torpedo Moscow (2004-03-13, 21:00 no ogol); Spartak Moscow x Dynamo Moscow (2004-03-13, 21:00 no ogol); e mais 196
 
 ### 2005
 
@@ -274,6 +275,6 @@ Gerado por `python coleta/rus-1/importar.py`. Pacote em `data/coleta/rus-1/pacot
 
 ## O que não deu para coletar
 
-- **Hora antes de 2011:** o ogol não a tem e a RSSSF só dá a data; de 2007 a 2010, a hora vem da ESPN quando o jogo casa.
+- **Hora antes de 2005:** o ogol não a tem antes de 2004 e, em 2004, só em 39 jogos (nos outros 201, a meia-noite que ele põe quando não tem a hora, que fica fora); a RSSSF só dá a data.
 - **Autores dos gols e cartões antes de 2007:** a ESPN não tem a liga; a RSSSF traz os autores com o minuto em todas as rodadas desde 1992 (fonte possível para depois, com um leitor próprio).
 - **Árbitro e escalações:** fora do pacote (a RSSSF os traz desde 2010).

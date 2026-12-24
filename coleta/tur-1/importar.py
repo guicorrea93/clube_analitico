@@ -30,6 +30,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-europa"))
 sys.path.insert(0, str(AQUI))
 import clubes_tur as clubes  # noqa: E402
+import fuso  # noqa: E402
 from edicoes import DADOS, RAIZ, TEMPORADAS, nome_oficial, temporada, wiki_titulo  # noqa: E402
 from pacote import gravar  # noqa: E402
 import notas_wiki  # noqa: E402
@@ -37,7 +38,6 @@ import rebaixados as rebaixados_m  # noqa: E402
 from rsssf_tur import ler as ler_hist, texto as texto_rsssf  # noqa: E402
 from wiki_tabela import _fecha, _partes, resultados as wiki_resultados, tabelas as wiki_tabelas  # noqa: E402
 
-LONDRES = ZoneInfo("Europe/London")
 ISTAMBUL = ZoneInfo("Europe/Istanbul")
 PACOTE = DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / "tur-1.md"
@@ -892,9 +892,11 @@ def gravar_partidas(a: int, jogos: list[dict], tab, _) -> tuple[int, int]:
     for i, j in enumerate(jogos, 1):
         pid = f"{a}-{i:04d}"
         o, e, x = j.get("ogol"), j.get("espn"), j.get("fd")
+        # hora local de Istambul (PE-T1): a do football-data (horário de Londres) ou a da ESPN (UTC), convertidas; a do
+        # ogol (horário de Brasília) não entra: onde dá para conferir, erra 1 hora em parte das temporadas
         hora = None
         if x and x.get("Time"):
-            hora = datetime.fromisoformat(f"{data_fd(x['Date'])}T{x['Time']}").replace(tzinfo=LONDRES).astimezone(ISTAMBUL).strftime("%H:%M")
+            hora = fuso.hora_local(data_fd(x["Date"]), x["Time"], "football-data", "tur-1")
         elif e:
             local = e["utc"].astimezone(ISTAMBUL)
             if local.date().isoformat() == j["data"]:
@@ -998,6 +1000,9 @@ def relatorio(linhas, ocorr, tab, mapa_espn, criterios) -> None:
         "- engsoccerdata e football-data: conferência de placar de 1994/95 em diante; hora, árbitro e estatísticas do "
         "football-data;",
         "- ESPN (liga `tur.1`): hora, estádio, público, gols e cartões com minuto, nas temporadas que ela cobre.", "",
+        "**Hora:** a hora local de Istambul (PE-T1): a do football-data (no horário de Londres) e, sem ela, a da ESPN (em "
+        "UTC), convertidas. A hora do ogol (no horário de Brasília) não entra: onde a ESPN permite conferir, ela erra 1 hora "
+        "em parte das temporadas.", "",
         "**Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a "
         "oficial (Wikipédia; sem ela, RSSSF). 2 pontos por vitória até 1986/87, 3 a partir de 1987/88. Rebaixado = clube que "
         "não está na 1ª divisão na temporada seguinte.", "",

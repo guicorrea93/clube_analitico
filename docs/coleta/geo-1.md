@@ -7,7 +7,7 @@ Gerado por `python coleta/geo-1/importar.py`. Pacote em `data/coleta/geo-1/pacot
 **Total:** 7835 jogos (5410 com data, 5920 com rodada), 21836 gols (4590 com autor), 55 clubes. Sem a ESPN e sem o football-data (não têm a liga georgiana): os autores dos gols vêm das rodadas da RSSSF (quando a conta fecha com o placar) e das fichas da Wikipédia (o desempate de 2003/04 e os play-offs de 2016); sem cartões.
 
 **Fontes:**
-- ogol (zerozero, "liga-georgiana"): base dos jogos desde 2005/06, com data, hora (a que o ogol dá, sem converter o fuso) e rodada; as edições de 1991 a 2004/05 vêm vazias e o ogol não tem 1990 nem 2016; calendários em `data/cache/ogol-geo-1/`;
+- ogol (zerozero, "liga-georgiana"): base dos jogos desde 2005/06, com data, hora (a do ogol, que vem no horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada; as edições de 1991 a 2004/05 vêm vazias e o ogol não tem 1990 nem 2016; calendários em `data/cache/ogol-geo-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1990 a 2004/05 e de 2016, sem datas; depois, conferência jogo a jogo) e as tabelas (ordem oficial, punições, bônus, notas); as fichas do desempate de 2003/04 e dos play-offs de 2016 (data, hora, autores dos gols, estádio, público e árbitro). As matrizes de 1990 a 1993/94 citam o globalsportsarchive, jogo a jogo;
 - RSSSF: a página de cada temporada (tablesg/geor90.html a geor09.html, geor2010.html a geor2016.html, geor2016a.html, geor2017.html a geor2026.html, umas em UTF-16): as tabelas; de 1990 a 1995/96, as matrizes ("Crosstable"), como 3ª fonte dos placares da matriz da Wikipédia (`casar_cruzada`; "3-0*" é o jogo não disputado); de 1995/96 a 2004/05 e em 2016, os jogos rodada a rodada (a rodada, a data e os autores dos gols dos jogos da matriz, e o 3º placar quando a matriz não fecha com as tabelas: `casar_rsssf`, um a um e, quando não basta, a fase inteira); desde 2005/06, o voto na conferência do ogol, os resultados dados fora de campo ("awd") e os autores dos gols; a lista de campeões (georchamp.html). Não há lista de artilheiros da liga.
 
@@ -195,6 +195,7 @@ Gerado por `python coleta/geo-1/importar.py`. Pacote em `data/coleta/geo-1/pacot
 
 ### 2005/06
 
+- 238 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - Kakheti Telavi x Sioni Bolnisi: placar corrigido para 1-2 (o ogol e a matriz da Wikipédia dão Kakheti 0-2 Sioni (21ª rodada); a RSSSF (geor06.html, 21ª rodada: "Kakheti 1-2 Sioni", com os autores dos gols) dá 1-2, que fecha com as tabelas da Wikipédia e da RSSSF (o Kakheti com 33 gols e o Sioni com 17 sofridos))
 - Dinamo Sokhumi x Locomotive Tbilisi (2005-09-25): fica Locomotive Tbilisi 1-0 Dinamo Sokhumi (mando da matriz da Wikipédia); o ogol dá Dinamo Sokhumi 0-1 Locomotive Tbilisi
 - Zestaponi x Tbilisi (2006-02-22): fica 2-1 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 1-2

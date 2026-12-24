@@ -4,10 +4,10 @@ Gerado por `python coleta/ukr-1/importar.py`. Pacote em `data/coleta/ukr-1/pacot
 
 **Edições:** 35: a liga da Ucrânia independente, a Vyshcha Liha de 1992 a 2007/08 e a Premier League desde 2008/09 (34 campeões; 2021/22 interrompida na 18ª rodada pela invasão russa, sem campeão). Ficam de fora os campeonatos da república soviética da Ucrânia (1921 a 1991, abaixo da liga soviética), as barragens com a 2ª divisão, os play-offs pela vaga europeia e 2026/27.
 
-**Total:** 7944 jogos (7930 com data), 19503 gols, 50 clubes. Sem a ESPN e sem o football-data (não têm a liga ucraniana): sem autores dos gols nem cartões.
+**Total:** 7944 jogos (7930 com data, 4664 com a hora local), 19503 gols, 50 clubes. Sem a ESPN e sem o football-data (não têm a liga ucraniana): sem autores dos gols nem cartões.
 
 **Fontes:**
-- ogol (zerozero): base dos jogos, com data, hora e rodada; calendários em `data/cache/ogol-ukr-1/` (a primavera de 1992 é a edição "1991/92" do ogol);
+- ogol (zerozero): base dos jogos, com data, hora (no horário de Brasília; no pacote, a hora local da Ucrânia) e rodada; calendários em `data/cache/ogol-ukr-1/` (a primavera de 1992 é a edição "1991/92" do ogol);
 - Wikipédia (en): matriz de resultados (conferência jogo a jogo e os jogos que o ogol não tem), tabelas (ordem oficial, punições, notas) e a lista de campeões ("List of Ukrainian football champions", com os artilheiros);
 - RSSSF: a página de cada temporada (tableso/oekrYY.html; a tabela, conferida com a da Wikipédia), a final e a disputa do 3º lugar de 1992 e a lista de campeões (oekrchamp.html).
 
@@ -130,10 +130,11 @@ Gerado por `python coleta/ukr-1/importar.py`. Pacote em `data/coleta/ukr-1/pacot
 - Obolon Kyiv x Metalurh Donetsk (2005-06-16): fica 1-1 pela matriz da Wikipédia; o ogol dá 0-1, que fecha pior com as tabelas
 - Arsenal Kyiv x Vorskla Poltava (2005-06-16): fica 2-0 pela matriz da Wikipédia; o ogol dá 1-0, que fecha pior com as tabelas
 - Borysfen Boryspil x Vorskla Poltava (2005-03-06): W.O., fica 0-3 sem os gols nas tabelas; o ogol dá 0-0
+- 48 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Hoverla Uzhhorod x Dynamo Kyiv (2004-07-20, 20:00 no ogol); Kryvbas Kryvyi Rih x Dnipro (2004-07-20, 20:00 no ogol); Metalist Kharkiv x Metalurh Donetsk (2004-07-20, 20:00 no ogol); Obolon Kyiv x Vorskla Poltava (2004-07-20, 20:00 no ogol); Shakhtar Donetsk x Chornomorets Odesa (2004-07-20, 20:00 no ogol); e mais 43
 
 ### 2005/06
 
-- sem ocorrências
+- 23 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Arsenal Kyiv x Dynamo Kyiv (2005-07-17, 20:00 no ogol); Hoverla Uzhhorod x Metalurh Donetsk (2005-07-17, 20:00 no ogol); Mariupol x Vorskla Poltava (2005-07-17, 20:00 no ogol); Metalist Kharkiv x Kryvbas Kryvyi Rih (2005-07-17, 20:00 no ogol); Metalurh Zaporizhzhia x Volyn Lutsk (2005-07-17, 20:00 no ogol); e mais 18
 
 ### 2006/07
 
@@ -202,6 +203,7 @@ Gerado por `python coleta/ukr-1/importar.py`. Pacote em `data/coleta/ukr-1/pacot
 - tabela da RSSSF x jogos — Dnipro tabela [22, 4, 10, 8, 21, 30, 7] jogos [22, 4, 10, 8, 21, 30, 10] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Dnipro tabela [31, 8, 13, 10, 31, 37, 13] jogos [32, 8, 13, 11, 31, 40, 13] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Volyn Lutsk tabela [31, 3, 4, 24, 14, 51, 7] jogos [32, 4, 4, 24, 17, 51, 10] (a tabela da Wikipédia fecha com os jogos)
+- 1 jogo com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Volyn Lutsk x Vorskla Poltava (2017-05-05, 20:00 no ogol)
 
 ### 2017/18
 
@@ -224,6 +226,7 @@ Gerado por `python coleta/ukr-1/importar.py`. Pacote em `data/coleta/ukr-1/pacot
 - Dnipro-1 x Karpaty Lviv (2020-07-15): ANU no ogol; fica 3-0 pela matriz da Wikipédia
 - Olimpik Donetsk x Karpaty Lviv (2020-07-19): ANU no ogol; fica 3-0 pela matriz da Wikipédia
 - Karpaty Lviv não está na temporada seguinte, mas não caiu: excluído da liga no grupo de rebaixamento por não comparecer a dois jogos; os que faltavam viraram W.O. (Wikipédia)
+- 4 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Mariupol x Dnipro-1 (2020-06-27, 21:00 no ogol); Vorskla Poltava x Olimpik Donetsk (2020-06-27, 21:00 no ogol); Dnipro-1 x Karpaty Lviv (2020-07-15, 20:00 no ogol); Olimpik Donetsk x Karpaty Lviv (2020-07-19, 20:00 no ogol)
 
 ### 2020/21
 

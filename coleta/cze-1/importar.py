@@ -27,6 +27,7 @@ sys.path.insert(0, str(AQUI.parent / "comum-europa"))
 sys.path.append(str(AQUI.parent / "gre-1"))   # leitores do grego (wiki_gre, rsssf_gre), no fim da busca
 sys.path.insert(0, str(AQUI))
 import clubes_cze as clubes  # noqa: E402
+import fuso  # noqa: E402
 import notas_wiki  # noqa: E402
 import rsssf_cze as rsssf  # noqa: E402
 import wiki_gre  # noqa: E402
@@ -36,6 +37,28 @@ from wiki_tabela import tabelas as wiki_tabelas  # noqa: E402
 
 PACOTE = DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / "cze-1.md"
+N_HORA: Counter = Counter()   # hora local: do ogol convertida, ou descartada (PE-T1), para o relatório
+
+
+def hora_ogol(o: dict, fora: list[str], m: str, v: str) -> str | None:
+    """Hora local de Praga (PE-T1): a do ogol vem no horário de Brasília. Fica sem hora o 00:00 do ogol (hora
+    desconhecida) e a hora que, convertida, cai em outro dia (avisada nas ocorrências da temporada)."""
+    h = o.get("hora")
+    if not h or h == "00:00":
+        return None
+    if fuso.mudou_dia(o["data"], h, "ogol", "cze-1"):
+        N_HORA["outro dia"] += 1
+        fora.append(f"{m} x {v} ({o['data']}, {h} de Brasília)")
+        return None
+    N_HORA["ogol"] += 1
+    return fuso.hora_local(o["data"], h, "ogol", "cze-1")
+
+
+def aviso_hora_fora(fora: list[str], cidade: str) -> str:
+    """Ocorrência da temporada (PE-T1): os jogos em que a hora do ogol, convertida, cai em outro dia; ficam sem hora."""
+    return (f"{len(fora)} {'jogo fica' if len(fora) == 1 else 'jogos ficam'} sem hora: a do ogol (horário de Brasília), "
+            f"convertida para a de {cidade}, cai no dia seguinte (hora desconhecida no ogol) — " + "; ".join(fora[:8])
+            + (f"; e mais {len(fora) - 8}" if len(fora) > 8 else ""))
 
 
 def pontos(a: int) -> tuple[int, int, int]:
@@ -495,10 +518,11 @@ def main() -> None:
         # ---- partidas
         jogos.sort(key=lambda j: (j["data"] or "9999", j["rodada"] or 0, j["m"]))
         gols_ano = 0
+        fora = []
         for i, j in enumerate(jogos, 1):
             tab["partidas"].append({
                 "id": f"{a}-{i:04d}", "temporada": T, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"],
-                "data": j["data"], "hora": j["ogol"].get("hora") or None, "mandante": clubes.exibicao(j["m"]),
+                "data": j["data"], "hora": hora_ogol(j["ogol"], fora, j["m"], j["v"]), "mandante": clubes.exibicao(j["m"]),
                 "visitante": clubes.exibicao(j["v"]), "gols_mandante": j["gm"], "gols_visitante": j["gv"],
                 "penaltis_mandante": None, "penaltis_visitante": None, "resultado_especial": j.get("especial"),
                 "estadio": None, "cidade": None, "publico": None, "fonte": "ogol", "fonte_id": f"ogol:{j['ogol']['id']}",
@@ -510,6 +534,8 @@ def main() -> None:
                                         "acrescimo": ac, "tipo": tipo, "fonte": "RSSSF"})
                     autores_ok += 1
 
+        if fora:
+            ocorr[a].append(aviso_hora_fora(fora, "Praga"))
         # ---- classificação rodada a rodada (fase regular)
         if regular and all(j["rodada"] for j in regular):
             pos_reb = {p for p, c in enumerate(ordem, 1) if c in rebaixados}
@@ -594,11 +620,14 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "Gerado por `python coleta/cze-1/importar.py`. Pacote em `data/coleta/cze-1/pacote/`.", "",
         f"**Edições:** {len(linhas)}, de 1993/94 a 2025/26 (a liga da República Tcheca). A liga tchecoslovaca e a do "
         "Protetorado ficam na competição da Tchecoslováquia.", "",
-        f"**Total:** {jogos} jogos, {gols} gols, {len(tab['gols'])} gols com autor (RSSSF, 1998/99 a 2011/12), "
+        f"**Total:** {jogos} jogos ({sum(1 for x in tab['partidas'] if x['hora'])} com a hora local, de Praga), {gols} "
+        f"gols, {len(tab['gols'])} gols com autor (RSSSF, 1998/99 a 2011/12), "
         f"{len(tab['clubes'])} clubes. Sem cartões (nenhuma fonte em lote cobre a Tchéquia).", "",
         "**Fontes:**",
-        "- ogol (zerozero): base dos jogos, com data e rodada; o clube pelo código do ogol; calendários em "
-        "`data/cache/ogol-cze-1/` para os escudos;",
+        "- ogol (zerozero): base dos jogos, com data, hora e rodada; o clube pelo código do ogol; calendários em "
+        "`data/cache/ogol-cze-1/` para os escudos. A hora do ogol vem no horário de Brasília e entra convertida para a de "
+        f"Praga (PE-T1); fica sem hora o 00:00 do ogol e a hora que, convertida, cai em outro dia ({N_HORA['outro dia']} "
+        "jogos, nas ocorrências da temporada);",
         "- Wikipédia (en): tabelas da fase regular e dos grupos (ordem oficial, punições), matriz de resultados "
         "(conferência e placar dos jogos decididos fora de campo);",
         "- RSSSF: tabela final e jogos de cada temporada (conferência; autores dos gols de 1998/99 a 2011/12), lista de "

@@ -15,7 +15,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Fontes:**
 
-- ogol (zerozero, "liga-leta"): base dos jogos desde 2005, com data, hora e rodada (as edições de 1992 a 2004 vêm vazias; 2008 só com a 1ª fase; de 2005 a 2007 a rodada do ogol vai de 1 a 12 e fica a da RSSSF); calendários em `data/cache/ogol-lva-1/`;
+- ogol (zerozero, "liga-leta"): base dos jogos desde 2005, com data, hora (convertida do horário de Brasília para a hora local) e rodada (as edições de 1992 a 2004 vêm vazias; 2008 só com a 1ª fase; de 2005 a 2007 a rodada do ogol vai de 1 a 12 e fica a da RSSSF); calendários em `data/cache/ogol-lva-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1992 a 2004 e dos grupos finais de 2008, sem datas; depois, conferência jogo a jogo) e as tabelas (ordem oficial, punições, notas); antes da guerra, só as tabelas (cópia da RSSSF);
 - RSSSF: as tabelas finais de 1921 a 1996 (tablesl/lethist.html), a página de cada temporada (let91.html a let09.html, let2010.html a let2026.html: as tabelas; as matrizes de 1991, base dos jogos dele; os jogos rodada a rodada de 1996 a 2026, menos 2011, 2012 e 2025, com a rodada e a data dos jogos da matriz de 1996 a 2004 e de 2008 e o voto na conferência do ogol), a lista de campeões (letchamp.html) e a de artilheiros (lettops.html).
 
@@ -39,8 +39,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1920s | 3 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1930s | 1 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 1243 | 28% | 0% | 36% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 1184 | 95% | 47% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2010s | 1366 | 100% | 95% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 1184 | 95% | 25% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 1366 | 100% | 94% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 1160 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 
 ## 5. Formato do campeonato ao longo do tempo
@@ -205,6 +205,7 @@ Registradas em `coleta/lva-1/importar.py`; cada uma também aparece no relatóri
 - Sem datas de 1991 a 1995. 1991 e 1995 vêm em matrizes; de 1992 a 1994 há só a matriz da Wikipédia. De 1996 a 2004 as datas são as da rodada na RSSSF; as rodadas que a RSSSF dá só como intervalo de dias ('Aug 9,10') e os adiados de 1996 ficam sem data. Sem autores dos gols e sem cartões: a ESPN e o football-data não têm a liga. A RSSSF tem os autores de quase todos os jogos de 2002 a 2006 e de todos de 2022 e 2026, mas eles não foram lidos.
 - 1992: a matriz da Wikipédia fecha com a tabela dela. A tabela da RSSSF dá 3 gols a menos ao Skonto e ao Metalurgs e 3 a menos sofridos ao Dinaburg e ao Dilar, e não há 3ª fonte jogo a jogo. 1993: nenhum placar entre Skonto e Olimpija Rīga fecha as duas linhas das tabelas; a classificação fica com os números publicados. 2012: o ogol dá dois jogos do Metalurgs em 29/07, e a RSSSF de 2012 só tem a matriz.
 - Fora do escopo (decisão do Guilherme, 22/12/2026): 1921 (abandonado), 1940/41 e 1941 (interrompidos), 1942 a 1945 (guerra), a liga da RSS da Letônia (1946-1990), as barragens com a 2ª divisão e 2027.
+- Sem hora de 2005 a 2007: o ogol só tem a hora que ele põe quando não a tem. Depois, a hora local, convertida do horário de Brasília.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

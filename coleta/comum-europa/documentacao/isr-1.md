@@ -15,7 +15,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Fontes:**
 
-- ogol (zerozero, "liga-israelita"): base dos jogos desde 1985/86, com data, hora e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-isr-1/`;
+- ogol (zerozero, "liga-israelita"): base dos jogos desde 1985/86, com data, hora (no horário de Brasília; no pacote, a hora local de Israel) e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-isr-1/`;
 - Wikipédia (en): matriz de resultados (base dos jogos de 1949/50 a 1984/85, sem datas; depois, conferência jogo a jogo) e tabelas (ordem oficial, punições, notas);
 - RSSSF: as tabelas (israhist.html até 1987/88 e a página de cada temporada), a lista de campeões (israchamp.html) e a de artilheiros (isratops.html);
 - ESPN ("isr.1"): estádio, público e, em 2020/21, os gols e os cartões.
@@ -42,8 +42,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 2046 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 2408 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 2322 | 48% | 48% | 48% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 2328 | 54% | 54% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 2073 | 100% | 93% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 2328 | 54% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 2073 | 100% | 36% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 2477 | 100% | 92% | 87% | 39% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 1440 | 100% | 100% | 80% | 83% | 0% | 0% | 0% | 8% | 0.0 |
 
@@ -251,6 +251,7 @@ Registradas em `coleta/isr-1/importar.py`; cada uma também aparece no relatóri
 - Temporadas da matriz (1961/62 a 1980/81) com diferenças pequenas entre os jogos e as tabelas: ficam os números publicados na classificação. 2011/12 e 2013/14: um ou dois jogos que nem o ogol nem a matriz dão como as tabelas.
 - 1949/50: o jogo Hapoel Petah Tikva 2-3 Beitar Tel Aviv foi anulado (nota da Wikipédia), mas está na matriz.
 - Fora do escopo (decisão do Guilherme, 16/12/2026): a Liga da Palestina (1931/32 a 1946/47, no Mandato Britânico), as barragens com a 2ª divisão e 2026/27.
+- Sem hora em 2.445 jogos (1990/91 a 1994/95, 1999/00 a 2005/06 e alguns outros): o ogol dá a meia-noite do dia vista de Brasília (19:00 a 22:00), a hora que ele põe quando não tem a hora; na hora local cairia de madrugada, e o jogo fica sem hora.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

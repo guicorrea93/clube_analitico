@@ -4,10 +4,10 @@ Gerado por `python coleta/svk-1/importar.py`. Pacote em `data/coleta/svk-1/pacot
 
 **Edições:** 33: a liga da Eslováquia independente, de 1993/94 a 2025/26. Ficam de fora a liga do Estado eslovaco da Segunda Guerra (1939/40 a 1943/44), os anos na liga tchecoslovaca (1945 a 1993, no tch-1), as barragens com a 2ª divisão e 2026/27.
 
-**Total:** 6464 jogos (4568 com data), 17000 gols, 33 clubes. Sem a ESPN e sem o football-data (não têm a liga eslovaca): sem autores dos gols nem cartões.
+**Total:** 6464 jogos (4568 com data, 4019 com a hora local), 17000 gols, 33 clubes. Sem a ESPN e sem o football-data (não têm a liga eslovaca): sem autores dos gols nem cartões.
 
 **Fontes:**
-- ogol (zerozero, "liga-eslovaca"): base dos jogos desde 2002/03, com data, hora e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-svk-1/`;
+- ogol (zerozero, "liga-eslovaca"): base dos jogos desde 2002/03, com data, hora (no horário de Brasília; no pacote, a hora local da Eslováquia) e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-svk-1/`;
 - Wikipédia (en): matriz de resultados (base dos jogos de 1993/94 a 2001/02, sem datas; depois, conferência jogo a jogo) e tabelas (ordem oficial, punições, notas);
 - RSSSF: a página de cada temporada (tabless/slowYY.html; a tabela, conferida com a da Wikipédia), a lista de campeões (slowchamp.html) e a de artilheiros (slowtops.html).
 
@@ -121,12 +121,13 @@ Gerado por `python coleta/svk-1/importar.py`. Pacote em `data/coleta/svk-1/pacot
 
 ### 2004/05
 
-- sem ocorrências
+- 56 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Dukla Banská Bystrica x AS Trenčín (2004-07-24, 20:00 no ogol); Spartak Dubnica x Púchov (2004-07-24, 20:00 no ogol); Petržalka x Inter Bratislava (2004-07-25, 20:00 no ogol); Rimavská Sobota x Ružomberok (2004-07-25, 20:00 no ogol); AS Trenčín x Rimavská Sobota (2004-07-31, 20:00 no ogol); e mais 51
 
 ### 2005/06
 
 - Dukla Banská Bystrica x Inter Bratislava (2006-04-25): fica 3-0 pela matriz da Wikipédia; o ogol dá 2-1, que fecha pior com as tabelas
 - tabela da RSSSF x jogos — Spartak Dubnica tabela [36, 10, 10, 16, 41, 55, 39] jogos [36, 10, 10, 16, 41, 55, 40] (a tabela da Wikipédia fecha com os jogos)
+- 20 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Dukla Banská Bystrica x AS Trenčín (2005-07-16, 20:00 no ogol); Ružomberok x Inter Bratislava (2005-07-16, 20:00 no ogol); Petržalka x Spartak Trnava (2005-07-17, 20:00 no ogol); Žilina x Nitra (2005-07-17, 20:00 no ogol); Inter Bratislava x Dukla Banská Bystrica (2005-07-23, 20:00 no ogol); e mais 15
 
 ### 2006/07
 
@@ -188,8 +189,8 @@ Gerado por `python coleta/svk-1/importar.py`. Pacote em `data/coleta/svk-1/pacot
 
 ### 2015/16
 
-- Žilina x Zemplín Michalovce (2016-05-20): fica Zemplín Michalovce 3-0 Žilina (mando da matriz da Wikipédia); o ogol dá Žilina 0-3 Zemplín Michalovce
 - Spartak Myjava x DAC Dunajská Streda (2016-02-28): fica DAC Dunajská Streda 1-1 Spartak Myjava (mando da matriz da Wikipédia); o ogol dá Spartak Myjava 1-1 DAC Dunajská Streda
+- Žilina x Zemplín Michalovce (2016-05-20): fica Zemplín Michalovce 3-0 Žilina (mando da matriz da Wikipédia); o ogol dá Žilina 0-3 Zemplín Michalovce
 - ViOn Zlaté Moravce x Ružomberok (2016-03-15): fica 0-2 pela matriz da Wikipédia; o ogol dá 1-2, que fecha pior com as tabelas
 
 ### 2016/17

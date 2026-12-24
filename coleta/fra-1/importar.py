@@ -4,14 +4,16 @@ Base dos jogos: engsoccerdata. Cada jogo é casado pelo par mandante x visitante
 returno), com:
   ogol           rodada oficial e conferência de placar (clubes casados pelo código do ogol, por votação); completa as
                  temporadas em que a base vem com jogos faltando ou fora da temporada (ver `reparar`);
-  football-data  1993/94+: conferência de placar; hora (2019/20+) e estatísticas por time (sem árbitro: os arquivos da França não têm);
-  ESPN           2001/02+: hora, estádio, público, gols e cartões com minuto (clubes casados pelo código da ESPN);
+  football-data  1993/94+: conferência de placar; hora (2019/20+, no horário do Reino Unido) e estatísticas por time (sem
+                 árbitro: os arquivos da França não têm);
+  ESPN           2001/02+: hora (UTC), estádio, público, gols e cartões com minuto (clubes casados pelo código da ESPN);
   RSSSF          matriz de resultados e tabela final de 1932/33 a 1997/98 (tablesf/franfullhist.html), tabela final das
                  temporadas seguintes e lista de artilheiros (tablesf/frantops.html);
   Wikipédia      tabela final de cada temporada (ordem oficial, punições) e lista de campeões.
 
 Regras: o placar é o da base; jogo que falta na base entra pelo ogol, com o motivo. Os gols da ESPN só entram quando
-a soma bate com o placar.
+a soma bate com o placar. Hora local de Paris (PE-T1): football-data, ESPN ou ogol (horário de Brasília), convertidos
+por coleta/comum-europa/fuso.py.
 
 Uso: python coleta/fra-1/importar.py
 """
@@ -24,7 +26,6 @@ import sys
 from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-europa"))
@@ -35,9 +36,16 @@ from pacote import gravar  # noqa: E402
 import notas_wiki  # noqa: E402
 from rsssf_fra import ler as ler_hist  # noqa: E402
 from wiki_tabela import limpar, tabelas as wiki_tabelas  # noqa: E402
+import fuso  # noqa: E402
 
-LONDRES = ZoneInfo("Europe/London")
-BERLIM = ZoneInfo("Europe/Paris")   # hora local francesa
+SLUG = "fra-1"
+LOCAL = fuso.fuso(SLUG)   # hora local francesa (Europe/Paris)
+N_HORA: Counter = Counter()   # de onde veio a hora de cada jogo (PE-T1), para o relatório
+# temporadas em que a hora do ogol está no horário de Brasília (conferida): 1996/97 (com o calendário do transfermarkt, 151
+# de 151 iguais) e 2001/02 em diante (com a ESPN, 96% iguais). Em 1997/98 e 1998/99 o ogol dá 1 hora a mais que o
+# transfermarkt (489 jogos) e que as fichas da Wikipédia fr (28 jogos do Olympique de Marseille de 1997/98); de 1946/47 a
+# 1950/51 a hora do ogol não é a de Brasília (o transfermarkt dá 4 a 5 horas a menos): nessas, o jogo fica sem hora
+OGOL_HORA = {1996} | set(range(2001, 2100))
 DIVISIONE = None   # (só na Itália: temporada com grupos)
 PACOTE = DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / "fra-1.md"
@@ -173,10 +181,12 @@ ULTIMO_MEDIA = 1961
 ORDEM_PELO_CRITERIO = {1953: "pela média de gols, a regra da época, Nancy (50/65 = 0,769) fica à frente do Metz (45/59 = 0,763), "
                              "como na Wikipédia fr; a RSSSF põe o Metz em 12º"}
 # datas corrigidas (revisão FR-009): data/coleta/fra-1/correcoes/datas.csv (os 41 jogos em que o transfermarkt e o ogol
-# concordam contra a base por 3 dias ou mais; os 99 de 1-2 dias ficam até conferir num jornal) e as datas tiradas do jornal do
-# dia seguinte (FR-017)
+# concordam contra a base por 3 dias ou mais) e as datas tiradas do jornal do dia seguinte (FR-017). Os 99 de 1-2 dias ficam
+# com a base (decisão PE-53 do Guilherme, 24/12/2026): a lista, com a 3ª fonte quando há, está em
+# data/coleta/fra-1/correcoes/datas_1_2_dias.csv e vai para o relatório
 CORRECOES_DIR = DADOS / "correcoes"
 DATAS: dict[str, list] = {}
+DATAS_1_2: dict[str, list] = {}
 
 # artilheiros: nomes de jogo (revisão FR-019, Wikipédia fr) e correções à lista da RSSSF (FR-011, D-17 b)
 NOMES_ARTILHEIRO = {
@@ -259,6 +269,63 @@ def data_fd(s: str) -> str:
     d, m, y = s.split("/")
     y = int(y) + (2000 if len(y) == 2 and int(y) < 50 else 1900 if len(y) == 2 else 0)
     return f"{y:04d}-{int(m):02d}-{int(d):02d}"
+
+
+def _hora_espn(j: dict, e: dict | None) -> str | None:
+    """Hora da ESPN (UTC) no fuso do jogo, quando cai no dia do jogo."""
+    if e:
+        local = e["utc"].astimezone(LOCAL)
+        if local.date().isoformat() == j["data"]:
+            return local.strftime("%H:%M")
+    return None
+
+
+def _hora_ogol(a: int, j: dict, o: dict | None) -> tuple[str | None, str | None]:
+    """Hora do ogol (horário de Brasília) no fuso do jogo, quando o ogol dá o mesmo dia, nas temporadas de OGOL_HORA. O
+    "00:00" do ogol é hora desconhecida: cru (03:00-05:00 em Paris) ou já convertido para Brasília (meia-noite ou depois
+    em Paris, no dia seguinte; ou 23:00 na noite em que acaba o horário de verão europeu, quando a conversão não passa da
+    meia-noite); nos dois casos fica sem hora."""
+    if not (o and o.get("hora") and o["hora"][:5] != "00:00" and j["data"] and o["data"] == j["data"]):
+        return None, None
+    if (fuso.mudou_dia(o["data"], o["hora"], "ogol", SLUG)
+            or fuso.hora_local(o["data"], o["hora"], "ogol", SLUG) >= "23:00"):
+        return None, "ogol, 00:00"
+    if a not in OGOL_HORA:
+        return None, "ogol, fora de Brasília"
+    return fuso.hora_local(o["data"], o["hora"], "ogol", SLUG), "ogol"
+
+
+def hora_jogo(a: int, j: dict, o: dict | None, e: dict | None, x: dict | None) -> tuple[str | None, str | None]:
+    """Hora local (Paris) do jogo e a fonte dela (PE-T1, com coleta/comum-europa/fuso.py): a do football-data (que vem no
+    horário do Reino Unido), menos quando a ESPN e o ogol concordam contra ela (duas fontes contra uma); senão a da ESPN
+    (UTC), quando cai no dia do jogo; senão a do ogol (horário de Brasília; ver _hora_ogol)."""
+    h_es = _hora_espn(j, e)
+    if x and x.get("Time"):
+        d = data_fd(x["Date"])
+        h_fd = fuso.hora_local(d, x["Time"], "football-data", SLUG)
+        if h_es and h_es != h_fd and h_es == _hora_ogol(a, j, o)[0]:
+            return h_es, "ESPN, contra o football-data"
+        return h_fd, "football-data, outro dia" if fuso.mudou_dia(d, x["Time"], "football-data", SLUG) else "football-data"
+    if h_es:
+        return h_es, "ESPN"
+    return _hora_ogol(a, j, o)
+
+
+def ocorr_hora(n: Counter, ocorr_a: list) -> None:
+    """Ocorrências da temporada sobre a hora (PE-T1): a hora que passaria para outro dia."""
+    if n["ogol, 00:00"]:
+        ocorr_a.append(f"{n['ogol, 00:00']} jogos com a hora do ogol à meia-noite de Paris ou depois, ou às 23:00 na "
+                       "noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de "
+                       "Brasília): ficam sem hora")
+    if n["ogol, fora de Brasília"]:
+        ocorr_a.append(f"{n['ogol, fora de Brasília']} jogos com hora só no ogol, fora das temporadas em que ela foi conferida "
+                       "(1996/97 e de 2001/02 em diante; ver as regras): ficam sem hora")
+    if n["ESPN, contra o football-data"]:
+        ocorr_a.append(f"{n['ESPN, contra o football-data']} jogos com a hora do football-data diferente da ESPN e do ogol, que "
+                       "concordam entre si: fica a da ESPN")
+    if n["football-data, outro dia"]:
+        ocorr_a.append(f"{n['football-data, outro dia']} jogos com a hora do football-data que passa da meia-noite em Paris: "
+                       "a data fica a do jogo")
 
 
 def minuto(s: str | None) -> tuple[int | None, int | None]:
@@ -361,7 +428,7 @@ def carregar_espn() -> dict[int, list[dict]]:
             if j["situacao"] not in ("STATUS_FULL_TIME", "STATUS_FINAL"):
                 continue
             utc = datetime.fromisoformat(j["data_hora"].replace("Z", "+00:00"))
-            jogos.append(dict(j, data=utc.astimezone(BERLIM).date().isoformat(), utc=utc, gm=int(j["gols_mandante"]),
+            jogos.append(dict(j, data=utc.astimezone(LOCAL).date().isoformat(), utc=utc, gm=int(j["gols_mandante"]),
                               gv=int(j["gols_visitante"])))
         res[a] = jogos
     return res
@@ -644,6 +711,8 @@ def main() -> None:
     camp_wiki = campeoes_wiki()
     for x in ler_csv(CORRECOES_DIR / "datas.csv"):
         DATAS.setdefault(x["temporada"], []).append(x)
+    for x in ler_csv(CORRECOES_DIR / "datas_1_2_dias.csv"):
+        DATAS_1_2.setdefault(x["temporada"], []).append(x)
     mapa_ogol = votar(base, ogol, "mandante_id", "visitante_id")
     mapa_espn = votar(base, espn, "mandante_id", "visitante_id")
     rs_hist = ler_hist(DADOS / "rsssf" / "franfullhist.html")
@@ -1024,17 +1093,12 @@ def main() -> None:
             ocorr[a].append(f"{len(provisorias)} jogos sem data conhecida (o ogol traz 01/07 ou 01/08, data provisória): data vazia")
         jogos.sort(key=lambda j: (j["data"] or "9999", j["rodada"] or 0, j["m"]))
         gols_ano = autor_ano = 0
+        n_hora = Counter()
         for i, j in enumerate(jogos, 1):
             pid = f"{a}-{i:04d}"
             o, e, x = j.get("ogol"), j.get("espn"), j.get("fd")
-            hora = None
-            if x and x.get("Time"):   # o football-data dá a hora do Reino Unido
-                d = datetime.fromisoformat(f"{data_fd(x['Date'])}T{x['Time']}").replace(tzinfo=LONDRES).astimezone(BERLIM)
-                hora = d.strftime("%H:%M")
-            elif e:
-                local = e["utc"].astimezone(BERLIM)
-                if local.date().isoformat() == j["data"]:
-                    hora = local.strftime("%H:%M")
+            hora, fonte_hora = hora_jogo(a, j, o, e, x)
+            n_hora[fonte_hora] += 1
             ids = [f"ogol:{o['id']}"] if o else []
             if e:
                 ids.append(f"espn:{e['id']}")
@@ -1089,6 +1153,16 @@ def main() -> None:
                     tab["estatisticas"].append({"partida_id": pid, "clube": clubes.exibicao(c), "chutes": num(f"{s}S"),
                                                 "chutes_alvo": num(f"{s}ST"), "faltas": num(f"{s}F"), "escanteios": num(f"{s}C"),
                                                 "amarelos": num(f"{s}Y"), "vermelhos": num(f"{s}R"), "fonte": "football-data.co.uk"})
+        ocorr_hora(n_hora, ocorr[a])
+        N_HORA.update(n_hora)
+        # PE-53: as datas de 1-2 dias de diferença ficam com a base; a lista vai para o relatório
+        if DATAS_1_2.get(T):
+            da_temporada = {(p["mandante"], p["visitante"], p["data"]) for p in tab["partidas"] if p["temporada"] == T}
+            for x_ in DATAS_1_2[T]:
+                if (x_["mandante"], x_["visitante"], x_["data_base"]) not in da_temporada:
+                    raise SystemExit(f"{T}: jogo da lista de datas de 1-2 dias (PE-53) não encontrado no pacote: {x_}")
+            ocorr[a].append(f"{len(DATAS_1_2[T])} jogos com a data do transfermarkt e do ogol 1 ou 2 dias diferente da base: "
+                            "fica a base (decisão PE-53; lista na seção \"Datas com 1 ou 2 dias de diferença\")")
 
         # ---- classificação rodada a rodada (não em 1932/33, que teve grupos)
         if not sem_rodada and a != GRUPOS_1932:
@@ -1201,26 +1275,35 @@ def relatorio(linhas, ocorr, tab, mapa_ogol, mapa_espn, criterios) -> None:
     jogos = len(tab["partidas"])
     gols = sum(int(x["gols_mandante"]) + int(x["gols_visitante"]) for x in tab["partidas"])
     cr = Counter(c for c, _ in criterios.values())
+    com_hora = sum(1 for x in tab["partidas"] if x["hora"])
     out = [
         "# Campeonato Francês (1ª divisão) — coleta de dados", "",
         "Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacote/`.", "",
         f"**Edições:** {len(linhas)}, de 1932/33 a 2025/26 (Division 1 até 2001/02, Ligue 1 depois). Sem 1939/40-1944/45 "
         "(campeonatos de guerra, não reconhecidos).", "",
         f"**Total:** {jogos} jogos, {gols} gols, {len(tab['gols'])} gols com autor (ESPN), {len(tab['cartoes'])} cartões, "
-        f"{len(tab['clubes'])} clubes.", "",
+        f"{len(tab['clubes'])} clubes. {com_hora} jogos com hora local de Paris: {N_HORA['football-data']} pelo football-data, "
+        f"{N_HORA['ESPN'] + N_HORA['ESPN, contra o football-data']} pela ESPN e {N_HORA['ogol']} pelo ogol.", "",
         "**Fontes:**",
         "- engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): base dos jogos, 1932/33-2024/25, menos 1937/38, 1994/95 e 2025/26 (que vêm do ogol) e 1932/33 (errada);",
-        "- football-data.co.uk: de 1993/94 em diante confere o placar; hora (2019/20+) e estatísticas por time (os arquivos da "
-        "França não trazem árbitro);",
-        "- ogol: rodada oficial de cada jogo e conferência de placar; completa as temporadas em que a base falha; calendários "
+        "- football-data.co.uk: de 1993/94 em diante confere o placar; hora (2019/20+, no horário do Reino Unido) e "
+        "estatísticas por time (os arquivos da França não trazem árbitro);",
+        "- ogol: rodada oficial de cada jogo e conferência de placar; hora (no horário de Brasília) dos jogos sem football-data "
+        "e sem ESPN, em 1996/97 e de 2001/02 em diante; completa as temporadas em que a base falha; calendários "
         "guardados em `data/cache/ogol-fra-1/` para os escudos;",
-        "- ESPN (liga `fra.1`, 2001/02+): hora, estádio, público, gols e cartões com minuto e jogador;",
+        "- ESPN (liga `fra.1`, 2001/02+): hora (UTC), estádio, público, gols e cartões com minuto e jogador;",
         "- RSSSF: matriz de resultados e tabela final de 1932/33 a 1997/98 (conferência jogo a jogo), tabela final das temporadas "
         "seguintes e lista de artilheiros (com o clube);",
         "- Wikipédia (en): tabela final de cada temporada (ordem oficial e punições) e lista de campeões (com os gols do artilheiro).", "",
         "**Regras:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols "
         "pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando "
-        "a soma bate com o placar. Hora local (Paris). Rebaixado = clube que não está na 1ª divisão na temporada seguinte. "
+        "a soma bate com o placar. Hora local de Paris (decisão PE-T1): a do football-data, que vem no horário do Reino Unido; "
+        "senão a da ESPN, em UTC, quando cai no dia do jogo; senão a do ogol, que vem no horário de Brasília, quando o ogol dá o "
+        "mesmo dia; todas convertidas por `coleta/comum-europa/fuso.py`. O 00:00 do ogol é hora desconhecida e fica sem hora "
+        "(cru, ou já convertido para Brasília, quando passa da meia-noite em Paris). A hora do ogol só entra em 1996/97 e de "
+        "2001/02 em diante, onde foi conferida (com o transfermarkt e com a ESPN); em 1997/98 e 1998/99 ela dá 1 hora a mais "
+        "que o transfermarkt e que a Wikipédia fr, e antes de 1951 não está no horário de Brasília. Rebaixado = clube que"
+        " não está na 1ª divisão na temporada seguinte. "
         "2 pontos por vitória até 1993/94 (menos 1988/89, que teve 3), 3 a partir de 1994/95 (de 1973/74 a 1975/76, 1 ponto a mais para quem marcava 3 gols ou mais no jogo). Placar diferente no ogol, no football-data ou na ESPN numa "
         "temporada em que as tabelas publicadas fecham com a base é erro da outra fonte e fica só anotado; quando a outra "
         "fonte e a tabela publicada concordam contra a base, o placar é corrigido (CORRECOES, TRIBUNAL e INVERTIDOS em "
@@ -1242,6 +1325,21 @@ def relatorio(linhas, ocorr, tab, mapa_ogol, mapa_espn, criterios) -> None:
             out.append(f"- {o}")
         out.append("")
     out += [
+        "## Datas com 1 ou 2 dias de diferença", "",
+        f"Nos {sum(len(v) for v in DATAS_1_2.values())} jogos abaixo, de 1948/49 a 1998/99, o transfermarkt e o ogol concordam "
+        "entre si numa data 1 ou 2 dias diferente da base (engsoccerdata). A data fica a da base (decisão PE-53 do Guilherme, "
+        "24/12/2026; revisão FR-009): a 3ª fonte tentada, os artigos de temporada dos clubes na Wikipédia fr, casa só 6 jogos e "
+        "fica com o transfermarkt e o ogol em 3, com a base em 2 e com nenhum dos dois em 1; o site oficial (ligue1.fr) não tem as "
+        "fichas. Lista em `data/coleta/fra-1/correcoes/datas_1_2_dias.csv`.", "",
+        "| Temporada | Jogo | Base | transfermarkt | ogol | 3ª fonte |",
+        "|---|---|---|---|---|---|",
+    ]
+    for T_ in sorted(DATAS_1_2):
+        for x_ in DATAS_1_2[T_]:
+            out.append(f"| {T_} | {x_['mandante']} x {x_['visitante']} | {x_['data_base']} | {x_['data_transfermarkt']} | "
+                       f"{x_['data_ogol']} | {x_['terceira_fonte'] or '—'} |")
+    out += [
+        "",
         "## Identidade dos clubes", "",
         "- Cadastro em `coleta/comum-europa/clubes_fra.py` (serve para todas as divisões francesas): nome de exibição como o "
         "clube é conhecido no Brasil (\"PSG\", \"Olympique de Marseille\", \"Lyon\", \"Saint-Étienne\"), cidade e país. O Monaco é "

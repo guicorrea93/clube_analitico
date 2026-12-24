@@ -6,6 +6,8 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 **Total:** 14016 jogos, 42941 gols, 11649 gols com autor, 12026 cartões, 75 clubes.
 
+**Hora:** a hora local do jogo, no horário de Copenhague (`Europe/Copenhagen`; PE-T1): 4078 pela ESPN (em UTC), 1428 pelo ogol (no horário de Brasília), convertidas por `coleta/comum-europa/fuso.py`. A ESPN vem na frente; depois, o ogol; depois, o football-data. Conferência: ogol e ESPN dão a mesma hora em 3985 de 4045 jogos; football-data e ESPN dão a mesma hora em 2885 de 2899 jogos; ogol e football-data dão a mesma hora em 2881 de 2925 jogos. 89 horas do ogol ficam de fora (89 passam da meia-noite no horário local): é a marca de hora desconhecida do ogol.
+
 **Fontes:**
 - Wikipédia (en): tabelas, matriz de resultados (base dos jogos de 1945/46 a 1990), mata-mata da Landsfodboldturneringen e do torneio da guerra;
 - haslund.info: data (e o público, quando tem) dos jogos de 1945/46 a 1990, pela matriz de cada temporada, só quando o placar é o mesmo da Wikipédia;
@@ -545,12 +547,13 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 ### 2004/05
 
-- sem ocorrências
+- hora do ogol que passa da meia-noite no horário de Copenhague (a marca de hora desconhecida do ogol), fica sem hora: 71 jogos
 
 ### 2005/06
 
 - tabela da Wikipédia x jogos — Brøndby tabela [33, 21, 4, 8, 60, 32, 67] jogos [33, 21, 4, 8, 60, 34, 67] (a tabela da RSSSF fecha com os jogos)
 - tabela da Wikipédia x jogos — Silkeborg tabela [33, 11, 6, 16, 33, 51, 39] jogos [33, 11, 6, 16, 33, 50, 39] (a tabela da RSSSF fecha com os jogos)
+- hora do ogol que passa da meia-noite no horário de Copenhague (a marca de hora desconhecida do ogol), fica sem hora: 12 jogos
 
 ### 2006/07
 
@@ -568,6 +571,7 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 - placar diferente na matriz da Wikipédia — Nordsjælland x SønderjyskE: ogol 0-0, 0-1; Wikipédia 0-2, 0-0
 - placar diferente na matriz da Wikipédia — SønderjyskE x Midtjylland: ogol 1-1, 1-1; Wikipédia 1-1, 0-0
 - placar diferente na matriz da Wikipédia — AGF x Copenhague: ogol 1-0; Wikipédia 0-1
+- hora do ogol que passa da meia-noite no horário de Copenhague (a marca de hora desconhecida do ogol), fica sem hora: AC Horsens x Brøndby (2008-08-10, 20:00 no ogol); AaB x Esbjerg (2008-08-10, 20:00 no ogol); Copenhague x AGF (2008-08-10, 20:00 no ogol); Midtjylland x OB (2008-08-10, 20:00 no ogol); Nordsjælland x Randers (2008-08-10, 20:00 no ogol)
 
 ### 2009/10
 
@@ -575,7 +579,7 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 ### 2010/11
 
-- sem ocorrências
+- hora do ogol que passa da meia-noite no horário de Copenhague (a marca de hora desconhecida do ogol), fica sem hora: Silkeborg x SønderjyskE (2011-04-20, 20:00 no ogol)
 
 ### 2011/12
 

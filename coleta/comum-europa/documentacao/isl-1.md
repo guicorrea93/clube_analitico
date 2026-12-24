@@ -15,7 +15,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Fontes:**
 
-- ogol (zerozero: "liga-islandesa"): base dos jogos em 1955, 1956 e desde 1970, com data, hora e rodada (as outras edições vêm vazias); calendários em `data/cache/ogol-isl-1/`;
+- ogol (zerozero: "liga-islandesa"): base dos jogos em 1955, 1956 e desde 1970, com data, hora (convertida do horário de Brasília para a hora local) e rodada (as outras edições vêm vazias); calendários em `data/cache/ogol-isl-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1912 a 1954 e de 1957 a 1969; depois, conferência jogo a jogo), as tabelas (ordem oficial, punições, notas), as fichas dos desempates e da final de 1953 e os {{OneLegResult}} de 1929;
 - RSSSF: a ijshist.html (as tabelas de 1912 a 1998, os desempates e os jogos de 1929), a página de cada temporada desde 1955 (tablesi/ijs55.html a ijs2026.html: as tabelas desde 1999, os jogos rodada a rodada com a data e os autores dos gols, de 1982 a 2010 e desde 2019; nos anos sem o ogol, a rodada, a data e o 3º placar dos jogos da matriz; nos do ogol, voto na conferência), a lista de campeões (ijschamp.html) e a de artilheiros (ijstops.html).
 
@@ -42,10 +42,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1940s | 92 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 138 | 67% | 0% | 54% | 0% | 0% | 0% | 0% | 1% | 0.0 |
 | 1960s | 318 | 100% | 0% | 98% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 684 | 100% | 8% | 91% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 684 | 100% | 0% | 91% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 901 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 68% | 0.0 |
-| 1990s | 900 | 100% | 1% | 100% | 0% | 0% | 0% | 0% | 48% | 0.0 |
-| 2000s | 984 | 100% | 57% | 100% | 0% | 0% | 0% | 0% | 98% | 0.0 |
+| 1990s | 900 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 48% | 0.0 |
+| 2000s | 984 | 100% | 51% | 100% | 0% | 0% | 0% | 0% | 98% | 0.0 |
 | 2010s | 1320 | 100% | 98% | 100% | 0% | 0% | 0% | 0% | 21% | 0.0 |
 | 2020s | 1049 | 100% | 100% | 86% | 0% | 0% | 0% | 0% | 98% | 0.0 |
 

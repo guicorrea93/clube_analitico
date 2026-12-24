@@ -6,10 +6,13 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 
 **Total:** 19667 jogos, 53029 gols, 103 clubes. Sem autores dos gols e cartões; público do 90minut onde ele tem.
 
+**Hora:** a hora local de Varsóvia (PE-T1), em 18870 jogos: 18868 pelo 90minut, que dá a hora local, e 2 pelo ogol, que vem no horário de Brasília e entra convertida. Sem hora: o 00:00 do ogol (hora desconhecida, nos jogos dos anos 1960), a hora do ogol que, convertida, cai em outro dia (0 jogos, nas ocorrências da temporada) e a do ogol antes de 2004/05 (2 jogos sem o 90minut), que dá 1 hora a mais que a do 90minut e a do transfermarkt em quase todos os jogos.
+
 **Fontes:**
 - RSSSF (polhist.html): matriz dos torneios (base dos jogos de 1921-1926, 1946 e 1947), tabela e matriz de cada temporada até 2000/01 (conferência), final de 1922 e play-offs de 1962; lista de campeões e de artilheiros;
 - Wikipédia (en): tabela de cada fase (ordem oficial, punições, bônus), matriz de resultados (base dos jogos de 1927 a 1962, conferência depois), fichas das finais de 1923, do desempate de 1925 e do mata-mata de 1946;
-- ogol (zerozero): base dos jogos desde 1962/63, com data, hora e rodada; calendários em `data/cache/ogol-pol-1/`;
+- ogol (zerozero): base dos jogos desde 1962/63, com data, hora (no horário de Brasília, convertida) e rodada; calendários em `data/cache/ogol-pol-1/`;
+- 90minut.pl: data (até 2005/06), hora local e público de cada jogo;
 - football-data: conferência dos placares desde 2012/13.
 
 **Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (Wikipédia; nos torneios, o grupo final ou a final e depois a posição no grupo; em 1962, os play-offs de classificação). Pontos 2-1-0 até 1994/95 e 3-1-0 depois; bônus de 1986/87 a 1989/90 e pontos da fase regular divididos por dois de 2013/14 a 2019/20, em `ajuste_pontos`. Rebaixado = clube que não está na 1ª divisão na temporada seguinte (em 1938, a marca da tabela).

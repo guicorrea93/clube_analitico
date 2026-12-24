@@ -38,7 +38,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 1958 | 100% | 10% | 89% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 2034 | 100% | 88% | 85% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 2034 | 100% | 82% | 85% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 1938 | 100% | 98% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 1080 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -150,6 +150,7 @@ Registradas em `coleta/cro-1/importar.py`; cada uma também aparece no relatóri
 - Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; as páginas da RSSSF não trazem os autores). Fonte possível: a ficha de cada jogo no ogol ou o hrnogomet.com, jogo a jogo.
 - Datas: algumas datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada); ficam as do ogol, menos as 17 que o transfermarkt e o site da liga (hnl.hr) corrigem (CORRIGE_OGOL, CRO1-006, 24/12/2026).
 - Fora do escopo (decisão do Guilherme, 09/12/2026): os campeonatos regionais antes de 1941, os da guerra (1940/41 a 1943/44), 1946 e as ligas da república dentro da Iugoslávia, a liga B de 1995/96 e 1996/97, os play-offs de rebaixamento e 2026/27 (em andamento).
+- A hora é a local de Zagreb, pelo ogol (no horário de Brasília, convertida), desde 1999/00; 2004/05 fica com 57 de 192, porque o ogol dá a marca de hora desconhecida; em 2005/06 o transfermarkt dá 1 h a mais em 76 de 187 jogos, sem uma 3ª fonte.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

@@ -8,7 +8,7 @@ Gerado por `python coleta/mlt-1/importar.py`. Pacote em `data/coleta/mlt-1/pacot
 
 **Fontes:**
 - Wikipédia (en): a matriz de resultados de todas as temporadas e as tabelas com os jogos das fases finais (base dos jogos), as tabelas (ordem oficial, ajustes, notas, a classificação agregada de 2024/25 e 2025/26) e as fichas das decisões; em 1933/34, a tabela de confrontos do artigo;
-- ogol (zerozero: "liga-maltesa/513"): data, hora, rodada e o código dos jogos desde 2008/09 (as edições de antes vêm vazias), casados pelo par e pelo placar em cada fase; calendários em `data/cache/ogol-mlt-1/`; a 2026/27, para saber quem caiu em 2025/26;
+- ogol (zerozero: "liga-maltesa/513"): data, hora (a do ogol, que vem no horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora), rodada e o código dos jogos desde 2008/09 (as edições de antes vêm vazias), casados pelo par e pelo placar em cada fase; calendários em `data/cache/ogol-mlt-1/`; a 2026/27, para saber quem caiu em 2025/26;
 - RSSSF (tablesm): as tabelas finais de 1909/10 a 1998/99 e os desempates (malthist.html); as páginas de temporada desde 1992/93 (as tabelas; as rodadas de 1995/96 a 2024/25, com a data desde 1998/99 e sem 2010/11 e 2011/12, que dão a data e a rodada antes do ogol, a 2ª fonte do mando e o 3º placar; os autores dos gols de 2004/05; as decisões depois da tabela); a lista de campeões (maltchamp.html) e a de artilheiros (malttops.html).
 
 **Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Placar da matriz diferente do ogol ou da RSSSF: fica o que fecha melhor com as tabelas da fase; no empate, o das mais fontes; a matriz incompleta (2014/15, 2025/26) ganha os jogos que faltam pelo ogol. Mando: o mando da matriz da Wikipédia só muda quando as duas outras fontes (o ogol e a RSSSF) concordam com a outra casa; com uma fonte só contra, fica o da matriz, com a observação no jogo (regra única do mando, PE-T2, decisão do Guilherme, 24/12/2026); a nota da própria matriz conta como a base (2009/10, Hibernians x Valletta). Antes de 1992/93, quando os jogos da matriz não fecham com as tabelas publicadas (e as duas concordam), a classificação final fica com os números publicados, com a observação na linha. As fases finais de 1999/2000 a 2015/16 começam com a metade dos pontos da 1ª fase (arredondada para cima): é regulamento, e a classificação final traz os pontos oficiais da última fase (a diferença em ajuste_pontos); onde a tabela da Wikipédia arredonda para baixo ou troca os ajustes, ficam os da RSSSF, que seguem a regra. Os clubes com os resultados anulados (1912/13, 2009/10) ficam fora das tabelas e do pacote, como na tabela oficial. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo (D-18); até 1944/45 as fontes não dão rebaixamento: as tabelas da RSSSF (malthist.html) só trazem a linha de rebaixamento desde 1945/46, e os artigos da Wikipédia só marcam rebaixados desde 1945/46 (o "relegated" da ficha vem vazio antes); quem saiu da liga não caiu em campo (o motivo não está nas fontes). Pontos: 2 por vitória até 1993/94, 3 desde 1994/95. As decisões depois da tabela entre clubes da 1ª divisão ficam na fase "Desempate" (título, colocação, barragem interna) ou nas fases da Final Four, fora dos números da liga.
@@ -759,6 +759,7 @@ Gerado por `python coleta/mlt-1/importar.py`. Pacote em `data/coleta/mlt-1/pacot
 
 ### 2008/09
 
+- 2 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - Birkirkara x Valletta (3-1): o ogol dá o jogo na outra casa; fica o mando da matriz da Wikipédia
 - Hibernians x Floriana (2-0): mando do ogol e da RSSSF, que concordam; a célula da matriz dá Floriana 0-2 Hibernians
 - RSSSF rodada a rodada: 132 de 132 jogos da matriz com par nela (3ª fonte do placar)
@@ -782,6 +783,7 @@ Gerado por `python coleta/mlt-1/importar.py`. Pacote em `data/coleta/mlt-1/pacot
 
 ### 2009/10
 
+- 6 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - Valletta x Hibernians (3-1): mando da nota da matriz da Wikipédia e da RSSSF; a célula da matriz dá Hibernians 1-3 Valletta
 - 3 jogos da RSSSF de clubes com os resultados anulados, fora do pacote: Vittoriosa Stars e Marsaxlokk foram rebaixados no começo da temporada por suborno em jogos de 2008/09 (RSSSF, malt2010.html: "Vittoriosa Stars and Marsaxlokk excluded after start of season and replaced by Msida St. Joseph and Ħamrun Spartans"; os resultados deles foram anulados, e a tabela oficial não os tem)
 - RSSSF rodada a rodada: 132 de 132 jogos da matriz com par nela (3ª fonte do placar)
@@ -796,6 +798,7 @@ Gerado por `python coleta/mlt-1/importar.py`. Pacote em `data/coleta/mlt-1/pacot
 
 ### 2011/12
 
+- 7 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - ogol: 192 de 192 jogos da matriz com par nele (data, hora, rodada)
 - placar diferente — Balzan x Hamrun Spartans (2011-08-21): matriz da Wikipédia 2-0, ogol 1-3 (fica a matriz, que fecha melhor com as tabelas)
 - tabela (Primeira fase) da Wikipédia x jogos — Tarxien Rainbows tabela [22, 5, 3, 14, 26, 44, 18] jogos [22, 4, 4, 14, 26, 46, 16]
@@ -853,6 +856,7 @@ Gerado por `python coleta/mlt-1/importar.py`. Pacote em `data/coleta/mlt-1/pacot
 
 ### 2016/17
 
+- 2 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - 1 jogos do ogol sem placar (não disputados: [('DA', 1)]), fora do pacote
 - RSSSF rodada a rodada: 198 de 198 jogos da matriz com par nela (3ª fonte do placar)
 - ogol: 197 de 198 jogos da matriz com par nele (data, hora, rodada)

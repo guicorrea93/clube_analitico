@@ -31,13 +31,16 @@ import json
 import re
 import sys
 from collections import Counter, defaultdict
+from datetime import date, datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-europa"))
 sys.path.insert(0, str(AQUI))
 import clubes_smr as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
+import fuso  # noqa: E402
 import notas_wiki  # noqa: E402
 import rsssf_smr  # noqa: E402
 from datas import data_ogol  # noqa: E402
@@ -52,6 +55,60 @@ from wiki_tabela import tabelas as wiki_tabelas  # noqa: E402
 PACOTE = DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / "smr-1.md"
 TEMPORADAS_ORDEM = {t: i for i, t in enumerate(TEMPORADAS)}
+SLUG = "smr-1"
+# PE-T1 (Guilherme, 24/12/2026): a hora do pacote é a local (San Marino). O ogol dá a hora no horário de Brasília: vai para
+# o fuso da liga pelo fuso.hora_local. Nos jogos sem hora, o ogol mostra a meia-noite do dia seguinte na Europa Central ou
+# em Lisboa, no horário de Brasília (19:00, 20:00, 21:00 ou 22:00, conforme os horários de verão): esses ficam sem hora.
+BRASILIA = ZoneInfo("America/Sao_Paulo")
+MEIA_NOITE_OGOL: set = set()   # códigos do ogol com a meia-noite no lugar da hora
+OUTRO_DIA: dict[str, dict] = defaultdict(dict)   # temporada -> {código do ogol: aviso}, a hora local noutro dia
+
+
+def meia_noite_ogol(data: str, hora: str) -> bool:
+    d = date.fromisoformat(data[:10]) + timedelta(days=1)
+    for z in ("Europe/Paris", "Europe/Madrid", "Europe/Lisbon"):
+        b = datetime(d.year, d.month, d.day, tzinfo=ZoneInfo(z)).astimezone(BRASILIA)
+        if (b.date().isoformat(), b.strftime("%H:%M")) == (data[:10], hora[:5]):
+            return True
+    return False
+
+
+def hora_ogol(t: str, oid: str, data: str | None, hora: str | None) -> str | None:
+    """A hora do ogol (Brasília) na hora local da liga; None sem data, sem hora ou com a meia-noite dos jogos sem hora."""
+    if not hora or not data:
+        return None
+    try:
+        date.fromisoformat(data[:10])
+    except ValueError:
+        return None
+    if meia_noite_ogol(data, hora):
+        MEIA_NOITE_OGOL.add(oid)
+        return None
+    local = fuso.hora_local(data, hora, "ogol", SLUG)
+    if fuso.mudou_dia(data, hora, "ogol", SLUG):   # (não é a hora de um jogo do dia: fica sem hora, com o aviso)
+        OUTRO_DIA[t][oid] = (f"hora do ogol noutro dia (ogol:{oid}, {data}): {hora} em Brasília é {local} do dia seguinte "
+                             f"na hora local; o jogo fica sem hora")
+        return None
+    return local
+
+
+def outro_dia(t: str, tab: dict) -> list[str]:
+    """Os avisos da hora local noutro dia, dos jogos da temporada que estão no pacote."""
+    ids = {i[5:] for x in tab["partidas"] if x["temporada"] == t for i in (x["fonte_id"] or "").split("|")
+           if i.startswith("ogol:")}
+    return [a for i, a in sorted(OUTRO_DIA.get(t, {}).items()) if i in ids]
+
+
+def hora_texto(tab: dict) -> str:
+    """O parágrafo da hora no relatório (PE-T1)."""
+    ids = [i[5:] for x in tab["partidas"] for i in (x["fonte_id"] or "").split("|") if i.startswith("ogol:")]
+    n_meia = sum(1 for i in ids if i in MEIA_NOITE_OGOL)
+    outro = sum(len(outro_dia(t, tab)) for t in sorted(OUTRO_DIA))
+    return (f"**Hora:** a hora local de San Marino (PE-T1), em {sum(1 for x in tab['partidas'] if x['hora'])} jogos: a "
+            f"do ogol, que vem no horário de Brasília, passada para o fuso da liga (`coleta/comum-europa/fuso.py`)."
+            + (f" {n_meia} jogos do ogol sem hora (o ogol mostra a meia-noite do dia seguinte na Europa Central) ficam sem "
+               f"hora." if n_meia else "")
+            + (f" Jogos com a hora local noutro dia, que ficam sem hora (nas ocorrências da temporada): {outro}." if outro else " Nenhum jogo muda de dia com a conversão."))
 
 COMPETICAO = {
     "slug": "smr-1", "nome": "Campeonato Samarinês", "nome_curto": "Samarinês", "tipo": "liga", "nivel": 1,
@@ -312,7 +369,8 @@ def carregar_ogol(t: str) -> list[dict]:
         if cm is None or cv is None:
             raise SystemExit(f"{t}: código do ogol sem cadastro: {o['mandante_id']} {o['mandante']} x {o['visitante_id']} "
                              f"{o['visitante']}")
-        res.append({"id": o["id"], "data": data_ogol(o["data"], ano_inicio(t)), "hora": o["hora"], "m": cm, "v": cv,
+        data = data_ogol(o["data"], ano_inicio(t))
+        res.append({"id": o["id"], "data": data, "hora": hora_ogol(t, str(o["id"]), data, o["hora"]), "m": cm, "v": cv,
                     "nm": o["mandante"], "nv": o["visitante"], "gm": o["gols_mandante"], "gv": o["gols_visitante"],
                     "resultado": o["resultado"], "fase": o["fase"], "rodada": o["rodada"]})
     return res
@@ -1408,6 +1466,7 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         f"**Total:** {jogos} jogos ({com_data} com data, {com_hora} com hora, {com_rodada} com rodada), {gols} gols "
         f"({autores} com o autor, da RSSSF), {len(tab['clubes'])} clubes. Sem a ESPN e sem o football-data (não têm a "
         "liga samarinesa): sem cartões.", "",
+        hora_texto(tab), "",
     ] + TEXTO_FIXO + [
         f"**Desempate:** o critério calculado que reproduz a ordem oficial (saldo em {cr['saldo']} tabelas, confronto direto "
         f"em {cr['confronto']}).", "",
@@ -1418,7 +1477,7 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         out.append(f"| {t} | {n} | {j} | {g} | {au} | {ok} / {dv} | {camp} | {pun or '—'} |")
     out += ["", "## Conferência e ocorrências, temporada a temporada", ""]
     for t, *_ in sorted(linhas, key=lambda x: TEMPORADAS_ORDEM[x[0]]):
-        out += [f"### {t}", ""] + [f"- {o}" for o in ocorr.get(t, []) or ["sem ocorrências"]] + [""]
+        out += [f"### {t}", ""] + [f"- {o}" for o in ocorr.get(t, []) + outro_dia(t, tab) or ["sem ocorrências"]] + [""]
     out += TEXTO_IDENTIDADE + [
         "", "## O que não deu para coletar", "",
         "- **1987/88, 1988/89 e 1989/90:** a fase de liga só com a tabela final (a RSSSF e a Wikipédia não têm os jogos); "
@@ -1455,7 +1514,8 @@ TEXTO_FIXO = [
     "- Wikipédia (en): a matriz de resultados (de 1985/86, 1986/87, 1990/91 a 2018/19 e desde 2020/21; 2012/13 com 150 dos "
     "154 jogos; 1987/88 a 1989/90 e 2019/20 sem matriz), as tabelas (ordem oficial, punições, notas) e o play-off (listas, "
     "modelos OneLegResult e fichas football box, que dão a data, o estádio e o árbitro);",
-    "- ogol (zerozero, \"liga-sao-marino\"): a data, a hora (a do ogol, sem converter) e a rodada em 2008/09 (só a fase de "
+    "- ogol (zerozero, \"liga-sao-marino\"): a data, a hora (a do ogol vem no horário de Brasília e vai para a hora local "
+    "de San Marino) e a rodada em 2008/09 (só a fase de "
     "grupos), 2012/13 e desde 2018/19, pelo id de cada edição (`OGOL_ID` em edicoes.py; as edições de 1985/86 a 2007/08, "
     "2009/10 a 2011/12 e 2013/14 a 2017/18 vêm vazias, os ids 30555 a 30579 e 47195, 72143, 87866, 98209, 109210 e 125380); "
     "os jogos \"ANU\" e \"ADI\" (sem placar: a 2ª fase de 2019/20 e o returno de 2020/21, cancelados) ficam fora. "

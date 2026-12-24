@@ -15,7 +15,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Fontes:**
 
-- ogol (zerozero: "liga-macedonia"): base dos jogos desde 2005/06, com data, hora e rodada (de 1992/93 a 2004/05 as edições vêm vazias; o mesmo slug tem a liga da república iugoslava, fora do escopo); em 2010/11 sem as datas ("0000-00-00", que vêm da RSSSF); em 2014/15 (só as rodadas 1 a 18) e 2015/16 (três turnos e grupos), a base é a matriz, com as datas do ogol; calendários em `data/cache/ogol-mkd-1/`;
+- ogol (zerozero: "liga-macedonia"): base dos jogos desde 2005/06, com data, hora (a do ogol, que vem no horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada (de 1992/93 a 2004/05 as edições vêm vazias; o mesmo slug tem a liga da república iugoslava, fora do escopo); em 2010/11 sem as datas ("0000-00-00", que vêm da RSSSF); em 2014/15 (só as rodadas 1 a 18) e 2015/16 (três turnos e grupos), a base é a matriz, com as datas do ogol; calendários em `data/cache/ogol-mkd-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1992/93 a 2004/05, 2014/15 e 2015/16; depois, conferência jogo a jogo), as tabelas (ordem oficial, punições, notas), a ficha da barragem de 1993/94 e os artilheiros (a ficha do artigo e a tabela "Top goalscorers");
 - RSSSF: a página de cada temporada (tablesf/fyrom93.html a fyrom2019.html, tablesn/nmkd2020.html a nmkd2026.html): as tabelas e, desde 1997/98, os jogos rodada a rodada (a rodada, a data, o 3º placar e os autores dos gols dos jogos da matriz; na era do ogol, voto na conferência, a data que falta e os autores); a lista de campeões (fyromchamp.html) e a de artilheiros (fyromtops.html).
 
@@ -37,7 +37,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 1712 | 26% | 0% | 31% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 1854 | 99% | 34% | 100% | 0% | 0% | 0% | 0% | 87% | 0.0 |
+| 2000s | 1854 | 99% | 13% | 100% | 0% | 0% | 0% | 0% | 87% | 0.0 |
 | 2010s | 1771 | 100% | 73% | 100% | 0% | 0% | 0% | 0% | 33% | 0.0 |
 | 2020s | 1155 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -164,7 +164,7 @@ Registradas em `coleta/mkd-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
-- Sem datas nem rodadas de 1992/93 a 1996/97: o ogol vem vazio até 2004/05, a RSSSF só tem a tabela final e a Wikipédia só a matriz. Em 1997/98, só 12 das 26 rodadas têm data. Em 2002/03, as rodadas 23 a 25 ficam sem data, porque a RSSSF as dá fora da sequência. Hora só nos jogos do ogol, e o ogol de 2009/10 e 2010/11 vem sem hora. Autores dos gols só de 2000/01 a 2014/15 (as rodadas da RSSSF; em 2013/14 e 2014/15, só em parte). Sem cartões: a ESPN e o football-data não têm a liga.
+- Sem datas nem rodadas de 1992/93 a 1996/97: o ogol vem vazio até 2004/05, a RSSSF só tem a tabela final e a Wikipédia só a matriz. Em 1997/98, só 12 das 26 rodadas têm data. Em 2002/03, as rodadas 23 a 25 ficam sem data, porque a RSSSF as dá fora da sequência. Hora só nos jogos do ogol, na hora local (a de Brasília convertida). O ogol de 2009/10 e 2010/11 vem sem hora. Em 2005/06 e em quase toda a de 2006/07 também não há hora: a que o ogol dá cai depois da meia-noite local, que é a hora do jogo sem horário. Autores dos gols só de 2000/01 a 2014/15 (as rodadas da RSSSF; em 2013/14 e 2014/15, só em parte). Sem cartões: a ESPN e o football-data não têm a liga.
 - 1993/94, 1995/96 e 1997/98: em alguns clubes, a matriz não fecha com as tabelas (um gol; em 1995/96, vitórias e empates). Não há 3ª fonte jogo a jogo (a RSSSF só tem as tabelas até 1996/97, e em 1997/98 as rodadas dela concordam com a matriz), então ficam os números publicados. 2010/11: o Vardar caiu em campo e ficou com a vaga do Miravci, comprada por fusão; fica sem a marca de rebaixado, com a observação na linha dele (D-18, regra PE-T5; decisão do Guilherme, 24/12/2026).
 - Fora do escopo (decisão do Guilherme, 23/12/2026): o campeonato macedônio de antes da independência (a liga da república iugoslava), as barragens com a 2ª divisão e 2026/27. Os jogos anulados de 1997/98 (Bregalnica Štip, da 14ª rodada em diante) e de 2009/10 (Pobeda, e as rodadas 12 e 13 do Makedonija G.P. e do Sloga Jugomagnat) ficam fora, como na tabela oficial.
 

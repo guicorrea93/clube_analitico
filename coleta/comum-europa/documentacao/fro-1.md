@@ -15,7 +15,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Fontes:**
 
-- ogol (zerozero: "liga-ilhas-faroe"): base dos jogos desde 2005, com data, hora e rodada (as edições de antes vêm vazias ou com poucos jogos); calendários em `data/cache/ogol-fro-1/`. O ogol troca a página da competição por outra: a lista de edições só vale com o canonical dela (`baixar.py`);
+- ogol (zerozero: "liga-ilhas-faroe"): base dos jogos desde 2005, com data, hora (convertida do horário de Brasília para a hora local) e rodada (as edições de antes vêm vazias ou com poucos jogos); calendários em `data/cache/ogol-fro-1/`. O ogol troca a página da competição por outra: a lista de edições só vale com o canonical dela (`baixar.py`);
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1947 a 2004; depois, conferência jogo a jogo), as tabelas (ordem oficial, notas) e os confrontos de 1942 a 1946 ({{TwoLegResult}}, {{OneLegResult}}: o vencedor dos W.O. e a conferência);
 - RSSSF: a farhist.html (os jogos do torneio de 1942 a 1946, as tabelas dos grupos sem os jogos e as tabelas finais até 1999), a página de cada temporada desde 1947 (tablesf/far47.html a far2026.html: as tabelas desde 2000, os jogos rodada a rodada com a data e, nas páginas revisadas por Denis Polsinelli, os autores dos gols; nos anos sem o ogol, a rodada, a data, os W.O. e o 3º placar dos jogos da matriz; nos do ogol, voto na conferência; em 1993, 2011 e 2012, só a matriz), a lista de campeões (farchamp.html) e a de artilheiros (fartops.html, desde 1980).
 
@@ -44,7 +44,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 900 | 33% | 0% | 60% | 0% | 0% | 0% | 0% | 8% | 0.0 |
 | 2000s | 1125 | 100% | 9% | 100% | 0% | 0% | 0% | 0% | 64% | 0.0 |
 | 2010s | 1350 | 100% | 87% | 100% | 0% | 0% | 0% | 0% | 20% | 0.0 |
-| 2020s | 945 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 97% | 0.0 |
+| 2020s | 945 | 100% | 99% | 100% | 0% | 0% | 0% | 0% | 97% | 0.0 |
 
 ## 5. Formato do campeonato ao longo do tempo
 
@@ -150,7 +150,7 @@ Registradas em `coleta/fro-1/importar.py`; cada uma também aparece no relatóri
 
 - **Datas:** jogos sem data em 1943, 1968, 1975, 1977, 1988 e 1991 a 1998 (só alguns em 1943, 1968, 1975, 1977, 1988 e 1997 a 1998): a RSSSF não traz as datas de 1991 a 1996 (1991 e 1995: os jogos sem o dia; 1992 e 1994: só a tabela; 1993: só a matriz; 1996: as rodadas sem o dia) nem as de parte das rodadas de 1997 e 1998; nos outros anos, um jogo da matriz sem par nas rodadas da RSSSF (e o W.O. sem jogo de 1943); o ogol só começa em 2005. Nos grupos de 1943, 1945 e 1946, nem os jogos (só as tabelas da RSSSF).
 - **Autores dos gols:** só nas páginas da RSSSF que os trazem; nenhum autor em 1942 a 1961, 1991 a 2003 e 2011 a 2018; poucos em 1962 a 1968 e 1970 a 1971. O "N.N." da RSSSF (autor desconhecido) entra como gol sem o nome.
-- **Hora:** só a do ogol, desde 2005 (guardada como vem, sem converter o fuso).
+- **Hora:** só a do ogol, desde 2005, na hora local (o ogol dá a de Brasília; convertida pelo fuso das Ilhas Faroé).
 - **Cartões:** a ESPN e o football-data não têm a liga; o faroesoccer.com (a base da federação) bloqueia o acesso.
 
 ## 9. Pendências
@@ -160,7 +160,7 @@ Registradas em `coleta/fro-1/importar.py`; cada uma também aparece no relatóri
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
 - Sem datas de 1991 a 1996: a RSSSF tem os jogos sem o dia em 1991 e 1995, só a tabela em 1992 e 1994, só a matriz em 1993 e as rodadas sem o dia em 1996. Também faltam as datas de parte das rodadas de 1997 e 1998. O ogol só tem os jogos desde 2005. Nos grupos de 1943, 1945 e 1946 nem os jogos existem nas fontes (só as tabelas da RSSSF).
-- Autores dos gols só nas páginas da RSSSF que os trazem (as revisadas por Denis Polsinelli, desde 1962 com falhas, e de 2004 a 2010 e desde 2019). Não há autores de 1942 a 1961, de 1991 a 2003, nem de 2011 a 2018. Não há cartões: a ESPN e o football-data não têm a liga, e o faroesoccer.com bloqueia o acesso. A hora é só a do ogol, desde 2005.
+- Autores dos gols só nas páginas da RSSSF que os trazem (as revisadas por Denis Polsinelli, desde 1962 com falhas, e de 2004 a 2010 e desde 2019). Não há autores de 1942 a 1961, de 1991 a 2003, nem de 2011 a 2018. Não há cartões: a ESPN e o football-data não têm a liga, e o faroesoccer.com bloqueia o acesso. A hora é só a do ogol, desde 2005, convertida do horário de Brasília para a hora local das Ilhas Faroé; 7 jogos com a hora que o ogol põe quando não a tem ficam sem hora.
 - 1994: sem 3ª fonte jogo a jogo (a RSSSF só tem a tabela, e a farhist e a far94 não batem entre si). A classificação fica com os números publicados em 4 clubes. As datas da RSSSF põem um clube em dois jogos no mesmo dia em 1960, 1966, 1970, 1971 e 1978; ficam as datas dela, explicadas.
 - Fora do escopo (decisão do Guilherme, 23/12/2026): as barragens entre o 9º da 1ª e o 2º da 2ª divisão (1995 a 2005) e 2027. Também ficam fora os jogos anulados de 1953 (o VB) e de 1964 (o KÍ), e o TB x VB de 1973, abandonado e anulado.
 

@@ -6,6 +6,8 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 
 **Total:** 21965 jogos, 76273 gols, 66 clubes. Autores dos gols e cartões pela ESPN, nas temporadas que ela cobre.
 
+**Hora:** a hora local do jogo, no horário de Zurique (`Europe/Zurich`; PE-T1): 3484 pela ESPN (em UTC), 9011 pelo ogol (no horário de Brasília), convertidas por `coleta/comum-europa/fuso.py`. A ESPN vem na frente; depois, o ogol; depois, o football-data. Conferência: ogol e ESPN dão a mesma hora em 3405 de 3471 jogos; football-data e ESPN dão a mesma hora em 2438 de 2444 jogos; ogol e football-data dão a mesma hora em 2603 de 2657 jogos. 4100 horas do ogol ficam de fora (48 passam da meia-noite no horário local e 4052 caem antes das 08:00 ou depois das 22:59): é a marca de hora desconhecida do ogol. Até 1969/70 o ogol já dá a hora local, e ela fica como vem: com a hora de Brasília, os jogos de inverno, de domingo à tarde, começariam às 18:00 ou depois, antes dos refletores.
+
 **Fontes:**
 - RSSSF: página de cada temporada (base dos jogos até 1932/33, com data), lista de campeões e de artilheiros;
 - Wikipédia (en): tabelas (ordem oficial, punições, pontos de partida dos grupos finais) e matriz de resultados;
@@ -568,6 +570,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Servette x La Chaux-de-Fonds: ogol 6-1; Wikipédia 7-1
 - placar diferente na matriz da Wikipédia — Servette x Young Fellows Juventus: ogol 4-0; Wikipédia 6-1
 - placar diferente na matriz da Wikipédia — Urania Genève x Zürich: ogol 3-0; Wikipédia 2-1
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 195 jogos
 
 ### 1934/35
 
@@ -575,10 +578,11 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — FC Bern x Locarno: ogol 2-2; Wikipédia 1-3
 - placar diferente na matriz da Wikipédia — Étoile Carouge x Young Boys: ogol 2-1; Wikipédia 3-1
 - placar diferente na matriz da Wikipédia — Locarno x FC Bern: ogol 3-1; Wikipédia 2-2
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 164 jogos
 
 ### 1935/36
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 135 jogos
 
 ### 1936/37
 
@@ -588,11 +592,12 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Luzern x Young Fellows Juventus: ogol 2-5; Wikipédia 2-4
 - placar diferente na matriz da Wikipédia — Servette x FC Bern: ogol 2-2; Wikipédia 3-1
 - placar diferente na matriz da Wikipédia — Young Fellows Juventus x Luzern: ogol 4-2; Wikipédia 5-2
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 112 jogos
 - artilheiro Alessandro Frigerio: 23 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 22 gols) (revisão SUI1-006)
 
 ### 1937/38
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 107 jogos
 
 ### 1938/39
 
@@ -600,6 +605,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Grenchen x Grasshopper: ogol 0-1; Wikipédia 1-1
 - tabela da Wikipédia x jogos — Luzern tabela [22, 7, 5, 10, 42, 45, 19] jogos [22, 7, 5, 10, 41, 45, 19] (a tabela da RSSSF fecha com os jogos)
 - tabela da Wikipédia x jogos — Basel tabela [22, 5, 5, 12, 29, 36, 15] jogos [22, 5, 5, 12, 29, 35, 15] (a tabela da RSSSF fecha com os jogos)
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 107 jogos
 
 ### 1939/40
 
@@ -610,11 +616,12 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Luzern x St. Gallen: ogol 5-0; Wikipédia 5-2
 - placar diferente na matriz da Wikipédia — Lugano x Young Boys: ogol 4-1; Wikipédia 5-1
 - placar diferente na matriz da Wikipédia — Young Fellows Juventus x Young Boys: ogol 0-1; Wikipédia 1-1
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 110 jogos
 - artilheiro Georges Aeby: 22 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 23 gols) (revisão SUI1-006)
 
 ### 1940/41
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 114 jogos
 
 ### 1941/42
 
@@ -626,6 +633,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Young Fellows Juventus x La Chaux-de-Fonds: ogol 2-3; Wikipédia 4-1
 - placar diferente na matriz da Wikipédia — Zürich x Grasshopper: ogol 2-2; Wikipédia 0-8
 - placar diferente na matriz da Wikipédia — Zürich x Young Fellows Juventus: ogol 1-4; Wikipédia 4-1
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 145 jogos
 - artilheiro Alessandro Frigerio: 23 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 25 gols) (revisão SUI1-006)
 
 ### 1942/43
@@ -638,6 +646,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Luzern x Young Fellows Juventus: ogol 1-3; Wikipédia 1-2
 - placar diferente na matriz da Wikipédia — Lugano x Young Fellows Juventus: ogol 4-0; Wikipédia 2-0
 - placar diferente na matriz da Wikipédia — Nordstern Basel x Grasshopper: ogol 2-8; Wikipédia 8-2
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 141 jogos
 
 ### 1943/44
 
@@ -647,20 +656,24 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Luzern x Biel-Bienne: ogol 0-3; Wikipédia 3-0
 - placar diferente na matriz da Wikipédia — Servette x Luzern: ogol 2-0; Wikipédia 2-1
 - placar diferente na matriz da Wikipédia — Young Fellows Juventus x La Chaux-de-Fonds: ogol 1-1; Wikipédia 2-1
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 145 jogos
 - artilheiro Erich Andres: 23 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 24 gols) (revisão SUI1-006)
 
 ### 1944/45
 
 - placar diferente na matriz da Wikipédia — Young Fellows Juventus x Lausanne-Sport: ogol 2-1; Wikipédia 1-0
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 124 jogos
 - artilheiro Hans-Peter Friedländer: 26 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 25 gols) (revisão SUI1-006)
 
 ### 1945/46
 
 - placar diferente na matriz da Wikipédia — Neuchâtel Xamax x Grenchen: ogol 1-0; Wikipédia 2-0
 - placar diferente na matriz da Wikipédia — Neuchâtel Xamax x La Chaux-de-Fonds: ogol 2-0; Wikipédia 1-0
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 126 jogos
 
 ### 1946/47
 
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 139 jogos
 - artilheiro Lauro Amadò: 19 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 18 gols) (revisão SUI1-006)
 
 ### 1947/48
@@ -674,6 +687,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — La Chaux-de-Fonds x Lausanne-Sport: ogol 0-3; Wikipédia 2-3
 - placar diferente na matriz da Wikipédia — Locarno x Servette: ogol 3-0; Wikipédia 1-0
 - placar diferente na matriz da Wikipédia — Lausanne-Sport x La Chaux-de-Fonds: ogol 2-3; Wikipédia 0-3
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 117 jogos
 
 ### 1948/49
 
@@ -681,10 +695,11 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Biel-Bienne x Basel: ogol 2-1; Wikipédia 2-0
 - placar diferente na matriz da Wikipédia — Grasshopper x Urania Genève: ogol 2-0; Wikipédia 3-0
 - placar diferente na matriz da Wikipédia — Servette x Chiasso: ogol 1-0; Wikipédia 1-1
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 126 jogos
 
 ### 1949/50
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 110 jogos
 
 ### 1950/51
 
@@ -692,6 +707,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Bellinzona x Zürich: ogol 3-3; Wikipédia 2-2
 - placar diferente na matriz da Wikipédia — Neuchâtel Xamax x Chiasso: ogol 4-1; Wikipédia 3-1
 - placar diferente na matriz da Wikipédia — Young Boys x Locarno: ogol 2-2; Wikipédia 2-1
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 123 jogos
 
 ### 1951/52
 
@@ -699,10 +715,12 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — La Chaux-de-Fonds x Locarno: ogol 5-1; Wikipédia 1-5
 - placar diferente na matriz da Wikipédia — La Chaux-de-Fonds x Young Fellows Juventus: ogol 5-0; Wikipédia 1-1
 - placar diferente na matriz da Wikipédia — Locarno x La Chaux-de-Fonds: ogol 3-3; Wikipédia 2-2
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 106 jogos
 
 ### 1952/53
 
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 2 posições (ex.: ['Grenchen', 'Lugano'])
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 123 jogos
 
 ### 1953/54
 
@@ -713,6 +731,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Young Boys x Servette: ogol 0-0; Wikipédia 2-2
 - placar diferente na matriz da Wikipédia — Young Boys x Zürich: ogol 2-2; Wikipédia 5-0
 - placar diferente na matriz da Wikipédia — Zürich x Young Boys: ogol 0-5; Wikipédia 2-2
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 105 jogos
 - artilheiro Josef Hügi II: 29 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 30 gols) (revisão SUI1-006)
 
 ### 1954/55
@@ -722,9 +741,11 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Grasshopper x Lausanne-Sport: ogol 3-1; Wikipédia 1-1
 - placar diferente na matriz da Wikipédia — Luzern x Fribourg: ogol 1-5; Wikipédia 1-3
 - placar diferente na matriz da Wikipédia — Lugano x Grenchen: ogol 4-2; Wikipédia 1-2
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 107 jogos
 
 ### 1955/56
 
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 122 jogos
 - artilheiro Branislav Vukosavljević: 33 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 32 gols) (revisão SUI1-006)
 
 ### 1956/57
@@ -733,15 +754,18 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Bellinzona x Schaffhausen: ogol 2-1; Wikipédia 2-0
 - placar diferente na matriz da Wikipédia — Young Fellows Juventus x Zürich: ogol 0-2, 2-1; Wikipédia 0-2
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 2 posições (ex.: ['Young Fellows Juventus', 'Zürich'])
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 104 jogos
 - artilheiro Adrien Kauer: 29 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 30 gols) (revisão SUI1-006)
 
 ### 1957/58
 
 - placar diferente na matriz da Wikipédia — Urania Genève x Winterthur: ogol 2-1, 2-2; Wikipédia 2-2
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 2 posições (ex.: ['Servette', 'Basel'])
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 111 jogos
 
 ### 1958/59
 
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 111 jogos
 - artilheiro Eugen Meier: 24 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 23 gols) (revisão SUI1-006)
 
 ### 1959/60
@@ -751,6 +775,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Servette x Lugano: ogol 2-0; Wikipédia 4-2
 - placar diferente na matriz da Wikipédia — Young Boys x Biel-Bienne: ogol 3-1; Wikipédia 3-2
 - placar diferente na matriz da Wikipédia — Young Boys x Chiasso: ogol 3-2; Wikipédia 3-1
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 98 jogos
 - artilheiro Willy Schneider: 25 gols pelas Wikipédias de e fr (listas de artilheiros) (a RSSSF dá 26 gols) (revisão SUI1-006)
 
 ### 1960/61
@@ -759,34 +784,40 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Luzern x Young Boys: ogol 2-2; Wikipédia 1-1
 - placar diferente na matriz da Wikipédia — Luzern x Young Fellows Juventus: ogol 1-1; Wikipédia 2-2
 - placar diferente na matriz da Wikipédia — Young Fellows Juventus x Grenchen: ogol 0-2; Wikipédia 2-0
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 108 jogos
 
 ### 1961/62
 
 - Zürich x Lugano (1961-09-16): fica 11-0 pela matriz da Wikipédia; o ogol dá 0-0, que fecha pior com as tabelas
 - Servette x Grenchen (1962-01-07): fica 11-2 pela matriz da Wikipédia; o ogol dá 0-2, que fecha pior com as tabelas
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 119 jogos
 
 ### 1962/63
 
 - Grasshopper x Servette (1962-09-09): fica 0-3 pela matriz da Wikipédia; o ogol dá 3-0, que fecha pior com as tabelas
 - placar diferente na matriz da Wikipédia — Grenchen x Young Boys: ogol 3-4; Wikipédia 2-4
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 125 jogos
 
 ### 1963/64
 
 - placar diferente na matriz da Wikipédia — Grenchen x Lausanne-Sport: ogol 2-2; Wikipédia 1-3
 - placar diferente na matriz da Wikipédia — Grenchen x Young Boys: ogol 5-2; Wikipédia 2-2
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 127 jogos
 
 ### 1964/65
 
 - Servette x Chiasso (1965-05-29): fica 10-0 pela matriz da Wikipédia; o ogol dá 0-0, que fecha pior com as tabelas
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 110 jogos
 
 ### 1965/66
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 87 jogos
 
 ### 1966/67
 
 - Basel x Moutier (1966-10-29): fica 10-0 pela matriz da Wikipédia; o ogol dá 0-0, que fecha pior com as tabelas
 - placar diferente na matriz da Wikipédia — La Chaux-de-Fonds x Winterthur: ogol 0-2, 3-1; Wikipédia 0-2
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 47 jogos
 
 ### 1967/68
 
@@ -794,6 +825,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - Grasshopper x Zürich (desempate da final): o ogol não tem o jogo; entra 0-2 pela matriz da Wikipédia, sem data
 - Lugano x Grasshopper (desempate da final): o ogol não tem o jogo; entra 1-2 pela matriz da Wikipédia, sem data
 - 3 jogos para 3 clubes (esperados 6)
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: La Chaux-de-Fonds x Bellinzona (1968-05-01, 00:00 no ogol); Young Fellows Juventus x Sion (1968-05-04, 00:00 no ogol)
 
 ### 1968/69
 
@@ -947,6 +979,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - placar diferente na matriz da Wikipédia — Chiasso x St. Gallen: ogol 0-0; Wikipédia 0-0, 0-2
 - placar diferente na matriz da Wikipédia — Bulle x Aarau: ogol 1-3; Wikipédia 0-1
 - placar diferente na matriz da Wikipédia — Bulle x Grasshopper: ogol 0-1; Wikipédia 0-1, 2-4
+- hora do ogol que passa da meia-noite no horário de Zurique (a marca de hora desconhecida do ogol), fica sem hora: Lugano x Aarau (1992-09-04, 19:00 no ogol)
 
 ### 1993/94
 
@@ -1143,10 +1176,11 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 ### 2004/05
 
 - 162 jogos para 10 clubes (esperados 180)
+- hora do ogol que passa da meia-noite no horário de Zurique (a marca de hora desconhecida do ogol), fica sem hora: 35 jogos
 
 ### 2005/06
 
-- sem ocorrências
+- hora do ogol que passa da meia-noite no horário de Zurique (a marca de hora desconhecida do ogol), fica sem hora: 10 jogos
 
 ### 2006/07
 
@@ -1155,7 +1189,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 
 ### 2007/08
 
-- sem ocorrências
+- hora do ogol que passa da meia-noite no horário de Zurique (a marca de hora desconhecida do ogol), fica sem hora: Sion x Grasshopper (2008-02-01, 21:00 no ogol); Zürich x Thun (2008-02-01, 21:00 no ogol)
 
 ### 2008/09
 

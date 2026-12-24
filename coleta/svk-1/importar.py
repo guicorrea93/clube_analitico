@@ -27,6 +27,7 @@ sys.path.insert(0, str(AQUI))
 sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia, no fim da busca
 import clubes_svk as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
+import fuso  # noqa: E402
 import notas_wiki  # noqa: E402
 import wiki_gre  # noqa: E402
 from edicoes import (DADOS, GRUPOS, INTERROMPIDA, RAIZ, TEMPORADAS, ano_fim, ano_inicio, nome_oficial,  # noqa: E402
@@ -42,6 +43,7 @@ OSLO = ZoneInfo("Europe/Bratislava")   # fuso dos jogos (o nome vem do importado
 LONDRES = ZoneInfo("Europe/London")
 DOIS, TRES = (2, 1, 0), (3, 1, 0)
 PENALTIS: set = set()
+MEIA_NOITE: dict = defaultdict(list)   # jogos com a hora do ogol de quando ele não a tem
 PROXIMA = "2026/27"   # a temporada depois da última do escopo (o ogol já tem: só para saber quem caiu)
 # dois grupos, a final e a disputa do 3º lugar (jogo único)
 FINAL_GRUPOS: set = set()
@@ -1333,7 +1335,8 @@ def main() -> None:
             d_ogol_ = dist_total_()
             # ---- mando trocado pelo ogol (HUN1-007): o jogo do ogol que não está na matriz da Wikipédia e cujo par invertido
             # está, com os mesmos gols de cada clube (ou o mesmo placar escrito), fica com o mando da matriz
-            for par in {frozenset((j["m"], j["v"])) for j in jogos if j["fonte"] == "ogol"}:
+            # (na ordem dos jogos: o conjunto mudava a ordem das ocorrências de uma execução para outra)
+            for par in dict.fromkeys(frozenset((j["m"], j["v"])) for j in jogos if j["fonte"] == "ogol"):
                 js_par = [j for j in jogos if j["fonte"] == "ogol" and j["fase"] in ("Liga", "Fase regular") and not j["especial"]
                           and frozenset((j["m"], j["v"])) == par and j["gm"] is not None and not j.get("mando_certo")]
                 if len(par) != 2 or not js_par:
@@ -2034,10 +2037,19 @@ def main() -> None:
             if j["fonte"] != "ogol":
                 for lado in ("m", "v"):
                     nomes[j[lado]][f"{'rsssf' if j['fonte'] == 'RSSSF' else 'wikipedia'}:{j['n' + lado]}"].add(t)
-            hora = j["hora"]
-            if not hora and x and x.get("hora"):
-                hora = datetime.fromisoformat(f"{x['data']}T{x['hora']}").replace(tzinfo=LONDRES).astimezone(OSLO).strftime("%H:%M")
-            elif not hora and e:
+            # hora local (PE-T1): a do ogol vem no horário de Brasília; a do football-data, no do Reino Unido; a da ESPN, em
+            # UTC. A hora do ogol que passa da meia-noite na hora local é a que ele põe quando não tem a hora (a meia-noite
+            # do dia do jogo, vista de Brasília: 19:00 a 22:00): fica sem hora, contada nas ocorrências da temporada
+            hora = None
+            for fonte_h, d_h, h_h in (("ogol", j["data"], j["hora"]), ("football-data", (x or {}).get("data"),
+                                                                        (x or {}).get("hora"))):
+                if hora or not (d_h and h_h):
+                    continue
+                if fuso.mudou_dia(d_h, h_h, fonte_h, "svk-1"):
+                    MEIA_NOITE[t].append(f"{j['m']} x {j['v']} ({d_h}, {h_h} no {fonte_h})")
+                    continue
+                hora = fuso.hora_local(d_h, h_h, fonte_h, "svk-1")
+            if not hora and e:
                 local = e["utc"].astimezone(OSLO)
                 if local.date().isoformat() == j["data"]:
                     hora = local.strftime("%H:%M")
@@ -2200,6 +2212,10 @@ def main() -> None:
             if len(alt) == 1:
                 a["clube"] = clubes.exibicao(alt[0])
     gravar(PACOTE, COMPETICAO, tab)
+    for t_, js in MEIA_NOITE.items():   # (a hora que o ogol põe quando não a tem: fica sem hora)
+        ocorr[t_].append(f"{len(js)} jogo{'s' if len(js) > 1 else ''} com a hora da fonte depois da meia-noite na hora "
+                         f"local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: "
+                         + "; ".join(js[:5]) + (f"; e mais {len(js) - 5}" if len(js) > 5 else ""))
     relatorio(linhas_rel, ocorr, tab, criterios, mapa_espn)
 
 
@@ -2207,6 +2223,7 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
     jogos = len(tab["partidas"])
     gols = sum(int(x["gols_mandante"] or 0) + int(x["gols_visitante"] or 0) for x in tab["partidas"])
     com_data = sum(1 for x in tab["partidas"] if x["data"])
+    com_hora = sum(1 for x in tab["partidas"] if x["hora"])
     cr = Counter(c for c, _ in criterios.values())
     out = [
         "# Campeonato Eslovaco — coleta de dados", "",
@@ -2214,10 +2231,10 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         f"**Edições:** {len(linhas)}: a liga da Eslováquia independente, de 1993/94 a 2025/26. Ficam de fora a liga do "
         "Estado eslovaco da Segunda Guerra (1939/40 a 1943/44), os anos na liga tchecoslovaca (1945 a 1993, no tch-1), as "
         "barragens com a 2ª divisão e 2026/27.", "",
-        f"**Total:** {jogos} jogos ({com_data} com data), {gols} gols, {len(tab['clubes'])} clubes. Sem a ESPN e sem o "
+        f"**Total:** {jogos} jogos ({com_data} com data, {com_hora} com a hora local), {gols} gols, {len(tab['clubes'])} clubes. Sem a ESPN e sem o "
         "football-data (não têm a liga eslovaca): sem autores dos gols nem cartões.", "",
         "**Fontes:**",
-        "- ogol (zerozero, \"liga-eslovaca\"): base dos jogos desde 2002/03, com data, hora e rodada (as edições de antes "
+        "- ogol (zerozero, \"liga-eslovaca\"): base dos jogos desde 2002/03, com data, hora (no horário de Brasília; no pacote, a hora local da Eslováquia) e rodada (as edições de antes "
         "vêm vazias); calendários em `data/cache/ogol-svk-1/`;",
         "- Wikipédia (en): matriz de resultados (base dos jogos de 1993/94 a 2001/02, sem datas; depois, conferência jogo a "
         "jogo) e tabelas (ordem oficial, punições, notas);",

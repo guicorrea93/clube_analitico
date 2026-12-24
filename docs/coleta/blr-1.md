@@ -7,7 +7,7 @@ Gerado por `python coleta/blr-1/importar.py`. Pacote em `data/coleta/blr-1/pacot
 **Total:** 7713 jogos (6106 com data, 6719 com rodada), 19619 gols (10753 com o autor, pelas rodadas da RSSSF e, nos dois desempates, pelas fichas da Wikipédia), 45 clubes. Sem a ESPN e sem o football-data (não têm a liga bielorrussa): sem cartões.
 
 **Fontes:**
-- ogol (zerozero, "liga-bielorrussa"): base dos jogos desde 1999, com data, hora (a do ogol, sem converter) e rodada; as edições de 1992 a 1998 vêm vazias (e há uma "1995" só para 1994/95 e o outono de 1995). Calendários em `data/cache/ogol-blr-1/`;
+- ogol (zerozero, "liga-bielorrussa"): base dos jogos desde 1999, com data, hora (a do ogol, que vem no horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada; as edições de 1992 a 1998 vêm vazias (e há uma "1995" só para 1994/95 e o outono de 1995). Calendários em `data/cache/ogol-blr-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1992 a 1998; nas outras, conferência jogo a jogo; em 2025 o placar vem com o sinal de menos, "0−1") e as tabelas (ordem oficial, punições, notas); os desempates de 2002 e 2004, das fichas;
 - RSSSF: a página de cada temporada (tablesw/witr92.html; witr93, witr94 e witr95 = 1992/93, 1993/94 e 1994/95; witr95b = o outono de 1995; witr96 a witr2026): as tabelas e, desde o outono de 1995, os jogos rodada a rodada (a rodada, a data desde 1997, o 3º placar quando a matriz não fecha com as tabelas, `casar_rsssf`, e os autores dos gols quando a conta fecha com o placar: 1997, 1999 a 2006, as 7 primeiras rodadas de 2007 e desde 2018); desde 1999, voto na conferência do ogol (e, em 2012, a tabela cruzada); a lista de campeões (witrchamp.html) e a de artilheiros (witrtops.html). As páginas vêm em ASCII ou cp1252, em UTF-16 (2010 a 2016) e em UTF-8 com o BOM (desde 2018): `texto_rsssf` lê as três; os nomes vêm em russo transliterado até 1999 e depois em bielorrusso (desde 2018 no alfabeto latino bielorrusso, "Šachcior", "BielŠyna").
 
@@ -99,12 +99,14 @@ Gerado por `python coleta/blr-1/importar.py`. Pacote em `data/coleta/blr-1/pacot
 
 ### 1999
 
+- 240 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - RSSSF — Dinamo Minsk x Torpedo Minsk: ogol 5-0, RSSSF 2-1
 - RSSSF — Torpedo Minsk x Dinamo Minsk: ogol 1-2, RSSSF 0-5
 
 ### 2000
 
 - a matriz da Wikipédia inverte o mando do par Belshina x Lokomotiv-96 (o FC Vitebsk): dá Belshina 0-2 e Vitebsk 0-3; o ogol e a RSSSF dão Belshina 3-0 Lokomotiv-96 na 2ª rodada (witr00.html, com os autores do Belshina) e Lokomotiv-96 2-0 Belshina na 17ª (a RSSSF repete a 17ª rodada com esse par invertido, "Belshyna 0-2 Lakamatyu-96"); fica o ogol, e as tabelas não mudam
+- 240 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - as trocas pela matriz da Wikipédia (mando e placar) não melhoram a conferência com a tabela dela: ficam os placares do ogol
 - placar diferente na matriz da Wikipédia — Belshina Bobruisk x Vitebsk: ogol 3-0; Wikipédia 0-2
 - placar diferente na matriz da Wikipédia — Vitebsk x Belshina Bobruisk: ogol 2-0; Wikipédia 0-3
@@ -112,26 +114,30 @@ Gerado por `python coleta/blr-1/importar.py`. Pacote em `data/coleta/blr-1/pacot
 
 ### 2001
 
+- 182 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - RSSSF — Gomel x Belshina Bobruisk: ogol 3-2, RSSSF 2-2
 - tabela da RSSSF x jogos — Belshina Bobruisk tabela [26, 17, 5, 4, 43, 19, 56] jogos [26, 17, 4, 5, 43, 20, 55] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Gomel tabela [26, 12, 6, 8, 35, 24, 42] jogos [26, 13, 5, 8, 36, 24, 44] (a tabela da Wikipédia fecha com os jogos)
 
 ### 2002
 
+- 182 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - RSSSF — BATE Borisov x Neman Grodno: ogol 2-1, RSSSF 1-0
 
 ### 2003
 
-- sem ocorrências
+- 240 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 
 ### 2004
 
+- 240 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - RSSSF — Torpedo Minsk x Vitebsk: ogol 2-1, RSSSF 1-0
 - Torpedo Minsk não está na temporada seguinte, mas não caiu: 6º; perdeu o patrocínio e acabou antes de 2005 (RSSSF, witr05.html: "Tarpeda-SKA Minsk have ceased to be due to lack of financing"; Wikipédia: "lost financial support from their sponsor in early 2005 ... had to relegate to Second League")
 - rebaixados (Belshina Bobruisk, Vitebsk) diferentes da marca da Wikipédia (Belshina Bobruisk, Torpedo Minsk, Vitebsk)
 
 ### 2005
 
+- 97 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - Dynamo Brest x Gomel (2005-09-11): fica 1-0 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 0-1, que fecha pior com as tabelas
 - BATE Borisov x Slavia Mozyr (2005-09-17): fica 2-0 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 1-0, que fecha pior com as tabelas
 - SKA-1938 Minsk x Partizan Minsk (2005-10-30): fica 1-2 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 1-1, que fecha pior com as tabelas
@@ -142,6 +148,7 @@ Gerado por `python coleta/blr-1/importar.py`. Pacote em `data/coleta/blr-1/pacot
 ### 2006
 
 - Shakhtyor e MTZ-RIPA (o Partizan) empataram em pontos (51), vitórias (16) e no confronto direto (2-0 e 1-3); o Shakhtyor fica em 3º pelo gol fora de casa no confronto (RSSSF, witr06.html: "1 ag" e "0 ag"), critério que o cálculo não tem; a ordem é a oficial
+- 2 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - Dinamo Minsk x Shakhtyor Soligorsk: data corrigida para 2006-07-31 (o ogol dá 25/04/2006, o dia do Dinamo Minsk 0-2 Shakhtyor da 2ª rodada (os dois clubes ficavam com dois jogos no mesmo dia); a RSSSF (witr06.html) dá a 15ª rodada em 31/07)
 - Dinamo Minsk 2-0 Shakhtyor Soligorsk (2006-07-31): fica Shakhtyor Soligorsk 0-2 Dinamo Minsk (o ogol repete neste jogo o Dinamo Minsk 0-2 Shakhtyor de 25/04 (2ª rodada), com a data dele; a RSSSF (witr06.html, 15ª rodada, 2006-07-31) e a matriz da Wikipédia dão Shakhtyor Soligorsk 0-2 Dinamo Minsk)
 - RSSSF — Partizan Minsk x Neman Grodno: ogol 3-0, RSSSF 0-2
@@ -176,6 +183,7 @@ Gerado por `python coleta/blr-1/importar.py`. Pacote em `data/coleta/blr-1/pacot
 ### 2012
 
 - nos três jogos em que o ogol diverge da matriz da Wikipédia (o mando de Gomel x Naftan e Naftan x Gomel, o placar do Dynamo Brest x Slavia do 3º turno), a tabela cruzada da RSSSF (witr2012.html, sem as rodadas) dá o mesmo que a matriz: Gomel 0-0 Naftan e Naftan 0-1 Gomel nos dois primeiros turnos, Brest 2-0 Slavia no 3º
+- 1 jogo do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): fica sem hora, com a data do ogol, que pode estar um dia antes
 - Naftan Novopolotsk x Gomel (2012-04-10): fica Gomel 0-0 Naftan Novopolotsk (mando da matriz da Wikipédia); o ogol dá Naftan Novopolotsk 0-0 Gomel
 - Gomel x Naftan Novopolotsk (2012-06-23): fica Naftan Novopolotsk 0-1 Gomel (mando da matriz da Wikipédia); o ogol dá Gomel 1-0 Naftan Novopolotsk
 - Dynamo Brest x Slavia Mozyr (2012-11-25): fica 2-0 pela matriz da Wikipédia; o ogol dá 0-0, que fecha pior com as tabelas
@@ -204,6 +212,7 @@ Gerado por `python coleta/blr-1/importar.py`. Pacote em `data/coleta/blr-1/pacot
 
 ### 2017
 
+- 1 jogo do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): fica sem hora, com a data do ogol, que pode estar um dia antes
 - Krumkachy Minsk não está na temporada seguinte, mas não caiu: excluído em março de 2018, antes da temporada, por não entregar os documentos da licença e não pagar os salários (RSSSF, witr2018.html: "Tarpeda Minsk replaced Krumkachy Minsk who were excluded in March 2018 after missing several deadlines for providing licensing documents and paying salary debts")
 - rebaixados (Naftan Novopolotsk, Slavia Mozyr) diferentes da marca da Wikipédia (Krumkachy Minsk, Naftan Novopolotsk, Slavia Mozyr)
 
@@ -299,6 +308,7 @@ Gerado por `python coleta/blr-1/importar.py`. Pacote em `data/coleta/blr-1/pacot
 ### 2024
 
 - o Shakhtyor Soligorsk (16º e último, com 20 pontos a menos pela manipulação de resultados de 2022) caiu em campo (RSSSF, witr2024.html: "Relegated"); a Wikipédia não lhe põe a marca porque o clube acabou depois da temporada ("folded after being excluded due to financial issues")
+- 2 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
 - Minsk x Smorgon: data corrigida para 2024-04-05 (o ogol dá 18/08/2024, o dia do Smorgon 1-1 Minsk (18ª rodada), e o Minsk e o Smorgon ficavam com dois jogos no mesmo dia; a RSSSF (witr2024.html) dá a 3ª rodada em 05/04)
 - rebaixados (Dnepr Mogilev, Shakhtyor Soligorsk) diferentes da marca da Wikipédia (Dnepr Mogilev)
 

@@ -15,7 +15,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Fontes:**
 
-- ogol (zerozero, "liga-bielorrussa"): base dos jogos desde 1999, com data, hora (a do ogol, sem converter) e rodada; as edições de 1992 a 1998 vêm vazias (e há uma "1995" só para 1994/95 e o outono de 1995). Calendários em `data/cache/ogol-blr-1/`;
+- ogol (zerozero, "liga-bielorrussa"): base dos jogos desde 1999, com data, hora (a do ogol, que vem no horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada; as edições de 1992 a 1998 vêm vazias (e há uma "1995" só para 1994/95 e o outono de 1995). Calendários em `data/cache/ogol-blr-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1992 a 1998; nas outras, conferência jogo a jogo; em 2025 o placar vem com o sinal de menos, "0−1") e as tabelas (ordem oficial, punições, notas); os desempates de 2002 e 2004, das fichas;
 - RSSSF: a página de cada temporada (tablesw/witr92.html; witr93, witr94 e witr95 = 1992/93, 1993/94 e 1994/95; witr95b = o outono de 1995; witr96 a witr2026): as tabelas e, desde o outono de 1995, os jogos rodada a rodada (a rodada, a data desde 1997, o 3º placar quando a matriz não fecha com as tabelas, `casar_rsssf`, e os autores dos gols quando a conta fecha com o placar: 1997, 1999 a 2006, as 7 primeiras rodadas de 2007 e desde 2018); desde 1999, voto na conferência do ogol (e, em 2012, a tabela cruzada); a lista de campeões (witrchamp.html) e a de artilheiros (witrtops.html). As páginas vêm em ASCII ou cp1252, em UTF-16 (2010 a 2016) e em UTF-8 com o BOM (desde 2018): `texto_rsssf` lê as três; os nomes vêm em russo transliterado até 1999 e depois em bielorrusso (desde 2018 no alfabeto latino bielorrusso, "Šachcior", "BielŠyna").
 
@@ -36,8 +36,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1990s | 1922 | 18% | 12% | 55% | 0% | 0% | 0% | 0% | 28% | 0.0 |
-| 2000s | 2054 | 100% | 97% | 100% | 0% | 0% | 0% | 0% | 74% | 0.0 |
+| 1990s | 1922 | 18% | 0% | 55% | 0% | 0% | 0% | 0% | 28% | 0.0 |
+| 2000s | 2054 | 100% | 39% | 100% | 0% | 0% | 0% | 0% | 74% | 0.0 |
 | 2010s | 2087 | 99% | 95% | 94% | 0% | 0% | 0% | 0% | 22% | 0.0 |
 | 2020s | 1650 | 99% | 99% | 100% | 0% | 0% | 0% | 0% | 99% | 0.0 |
 
@@ -192,6 +192,7 @@ Registradas em `coleta/blr-1/importar.py`; cada uma também aparece no relatóri
 - Autores dos gols só pelas rodadas da RSSSF (1997, 1999 a 2006, as 7 primeiras rodadas de 2007 e desde 2018) e pelas fichas dos dois desempates, e só quando a conta fecha com o placar; de 1992 a 1996, em 1998, no resto de 2007 e de 2008 a 2017 a RSSSF não os traz. Não há cartões: a ESPN e o football-data não têm a liga.
 - 2022: o Shakhtyor x Belshina da 30ª rodada fica como derrota para os dois, sem gols (plano de coleta, 2.2); a RSSSF conta 3 gols contra cada um e a Wikipédia conta o 4-1 de campo, e as duas tabelas ficam divergentes nesses dois clubes. Erros de digitação de uma das tabelas, com a outra fechando com os jogos: 1992/93, 2001 e 2018 na RSSSF e 2009 na Wikipédia. Em 2020 a Wikipédia não conta o 0-3 do Slutsk x Smolevichi (o Slutsk em quarentena), que a RSSSF conta.
 - Fora do escopo (decisão do Guilherme, 23/12/2026): a liga da RSS da Bielorrússia (1922 a 1991), as barragens com a 1ª Liga e 2027. Os jogos anulados do Dinamo-93 Minsk em 1998 ficam fora, como na tabela oficial.
+- Sem hora de 1999 a 2004 e em metade de 2005: a hora que o ogol dá (19:00 de Brasília) cai depois da meia-noite em Minsk, é a do jogo sem horário, e fica sem hora. Desde 2005, a hora é a do ogol convertida para a de Minsk.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

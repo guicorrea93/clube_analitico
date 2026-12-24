@@ -4,10 +4,10 @@ Gerado por `python coleta/isr-1/importar.py`. Pacote em `data/coleta/isr-1/pacot
 
 **Edições:** 74: os campeões do Estado de Israel, a Israeli League (1949/50), a Liga Alef (1951/52 a 1954/55), a Liga Leumit (1955/56 a 1998/99) e a Israeli Premier League (desde 1999/00); sem campeonato em 1950/51 e 1952/53; 1966/68, uma edição de duas temporadas. Ficam de fora a Liga da Palestina (1931/32 a 1946/47, no Mandato Britânico), as barragens com a 2ª divisão e 2026/27.
 
-**Total:** 16314 jogos (8355 com data), 40670 gols, 51 clubes. ESPN de 2016/17 a 2024/25 (os lances, com os autores dos gols e os cartões, só em 2020/21).
+**Total:** 16314 jogos (8355 com data, 5580 com a hora local), 40670 gols, 51 clubes. ESPN de 2016/17 a 2024/25 (os lances, com os autores dos gols e os cartões, só em 2020/21).
 
 **Fontes:**
-- ogol (zerozero, "liga-israelita"): base dos jogos desde 1985/86, com data, hora e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-isr-1/`;
+- ogol (zerozero, "liga-israelita"): base dos jogos desde 1985/86, com data, hora (no horário de Brasília; no pacote, a hora local de Israel) e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-isr-1/`;
 - Wikipédia (en): matriz de resultados (base dos jogos de 1949/50 a 1984/85, sem datas; depois, conferência jogo a jogo) e tabelas (ordem oficial, punições, notas);
 - RSSSF: as tabelas (israhist.html até 1987/88 e a página de cada temporada), a lista de campeões (israchamp.html) e a de artilheiros (isratops.html);
 - ESPN ("isr.1"): estádio, público e, em 2020/21, os gols e os cartões.
@@ -322,6 +322,7 @@ Gerado por `python coleta/isr-1/importar.py`. Pacote em `data/coleta/isr-1/pacot
 - tabela da Wikipédia x jogos — Bnei Yehuda Tel Aviv tabela [29, 12, 10, 7, 26, 17, 46] jogos [30, 12, 10, 8, 27, 19, 46]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Maccabi Haifa', 'Hapoel Tel Aviv'])
 - campeão diferente na lista de campeões da RSSSF: Hapoel Tel-Aviv (classificação: Maccabi Haifa)
+- 3 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Hapoel Kfar Saba x Hapoel Jerusalem (1985-12-07, 21:00 no ogol); Maccabi Jaffa x Bnei Yehuda Tel Aviv (1985-12-07, 21:00 no ogol); Hapoel Haifa x Maccabi Petah Tikva (1986-01-07, 21:00 no ogol)
 
 ### 1986/87
 
@@ -341,29 +342,34 @@ Gerado por `python coleta/isr-1/importar.py`. Pacote em `data/coleta/isr-1/pacot
 - as trocas pela matriz da Wikipédia (mando e placar) não melhoram a conferência com a tabela dela: ficam os placares do ogol
 - placar diferente na matriz da Wikipédia — Hapoel Jerusalem x Beitar Jerusalem: ogol 0-2, 1-1; Wikipédia 1-0, 1-1
 - placar diferente na matriz da Wikipédia — Beitar Jerusalem x Hapoel Jerusalem: ogol 0-1, 1-1; Wikipédia 2-0, 1-1
+- 7 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Bnei Yehuda Tel Aviv x Hapoel Ramat Gan Givatayim (1989-09-16, 19:00 no ogol); Hapoel Kfar Saba x Beitar Tel Aviv (1989-09-16, 19:00 no ogol); Maccabi Netanya x Beitar Jerusalem (1989-09-16, 19:00 no ogol); Beitar Jerusalem x Maccabi Haifa (1990-02-17, 20:00 no ogol); Beitar Tel Aviv x Shimshon Tel Aviv (1990-02-17, 20:00 no ogol); e mais 2
 
 ### 1990/91
 
 - tabela da RSSSF sem casar com a da Wikipédia pelo nome nem pelos números (não conferida)
+- 192 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Hapoel Tzafririm Holon x Bnei Yehuda Tel Aviv (1990-10-05, 20:00 no ogol); Beitar Jerusalem x Hapoel Kfar Saba (1990-10-06, 20:00 no ogol); Hapoel Be'er Sheva x Hapoel Jerusalem (1990-10-06, 20:00 no ogol); Hapoel Petah Tikva x Maccabi Netanya (1990-10-06, 20:00 no ogol); Maccabi Haifa x Hapoel Tel Aviv (1990-10-06, 20:00 no ogol); e mais 187
 
 ### 1991/92
 
 - tabela da RSSSF sem casar com a da Wikipédia pelo nome nem pelos números (não conferida)
+- 192 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Maccabi Netanya x Maccabi Petah Tikva (1991-09-13, 19:00 no ogol); Maccabi Yavne x Hapoel Tzafririm Holon (1991-09-13, 19:00 no ogol); Bnei Yehuda Tel Aviv x Maccabi Haifa (1991-09-14, 19:00 no ogol); Hapoel Jerusalem x Hapoel Tel Aviv (1991-09-14, 19:00 no ogol); Hapoel Petah Tikva x Hapoel Be'er Sheva (1991-09-14, 19:00 no ogol); e mais 187
 
 ### 1992/93
 
 - placar diferente na matriz da Wikipédia — Maccabi Tel Aviv x Maccabi Netanya: ogol 0-1, 1-1; Wikipédia 1-1, 1-0
 - placar diferente na matriz da Wikipédia — Hapoel Be'er Sheva x Hapoel Petah Tikva: ogol 1-1, 2-1; Wikipédia 2-1, 0-0
 - placar diferente na matriz da Wikipédia — Maccabi Haifa x Bnei Yehuda Tel Aviv: ogol 1-1, 3-4; Wikipédia 3-4, 0-0
+- 198 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Hapoel Tzafririm Holon x Hapoel Be'er Sheva (1992-08-28, 19:00 no ogol); Beitar Tel Aviv x Bnei Yehuda Tel Aviv (1992-08-29, 19:00 no ogol); Hapoel Petah Tikva x Maccabi Tel Aviv (1992-08-29, 19:00 no ogol); Hapoel Tel Aviv x Beitar Jerusalem (1992-08-29, 19:00 no ogol); Maccabi Haifa x Maccabi Petah Tikva (1992-08-29, 19:00 no ogol); e mais 193
 
 ### 1993/94
 
-- sem ocorrências
+- 273 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Beitar Jerusalem x Maccabi Haifa (1993-08-28, 19:00 no ogol); Bnei Yehuda Tel Aviv x Maccabi Netanya (1993-08-28, 19:00 no ogol); Hapoel Haifa x Hapoel Be'er Sheva (1993-08-28, 19:00 no ogol); Hapoel Tel Aviv x Maccabi Petah Tikva (1993-08-28, 19:00 no ogol); Hapoel Tzafririm Holon x Hapoel Petah Tikva (1993-08-28, 19:00 no ogol); e mais 268
 
 ### 1994/95
 
 - tabela da RSSSF sem casar com a da Wikipédia pelo nome nem pelos números (não conferida)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Hapoel Petah Tikva', 'Beitar Jerusalem'])
+- 240 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Bnei Yehuda Tel Aviv x Hapoel Rishon LeZion (1994-08-27, 19:00 no ogol); Hapoel Be'er Sheva x Beitar Tel Aviv (1994-08-27, 19:00 no ogol); Hapoel Petah Tikva x Hapoel Beit She'an (1994-08-27, 19:00 no ogol); Hapoel Tel Aviv x Beitar Jerusalem (1994-08-27, 19:00 no ogol); Hapoel Tzafririm Holon x Hapoel Haifa (1994-08-27, 19:00 no ogol); e mais 235
 
 ### 1995/96
 
@@ -372,6 +378,7 @@ Gerado por `python coleta/isr-1/importar.py`. Pacote em `data/coleta/isr-1/pacot
 ### 1996/97
 
 - tabela da RSSSF sem casar com a da Wikipédia pelo nome nem pelos números (não conferida): Hapoel Ashkelon, Maccabi Ironi Ashdod, Maccabi Nethanya, Hakoah Maccabi Ramat-Gan, Hapoel Bat-Yam, Maccabi Jaffa, Maccabi Kfar-Kana, Hapoel Ramat-Gan, Beitar Tel-Aviv, Maccabi Acre, Maccabi Kiryat-Gat, Hapoel Ashdod, SK Nes-Ziona, Maccabi Yavne, Hapoel Kiryat-Shmona, Hapoel Hadera
+- 1 jogo com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Hapoel Tel Aviv x Hapoel Petah Tikva (1997-05-31, 20:00 no ogol)
 
 ### 1997/98
 
@@ -385,6 +392,7 @@ Gerado por `python coleta/isr-1/importar.py`. Pacote em `data/coleta/isr-1/pacot
 ### 1999/00
 
 - tabela da RSSSF sem casar com a da Wikipédia pelo nome nem pelos números (não conferida)
+- 154 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Beitar Jerusalem x F.C. Ashdod (2000-01-01, 21:00 no ogol); Bnei Yehuda Tel Aviv x Maccabi Herzliya (2000-01-01, 21:00 no ogol); Hapoel Kfar Saba x Maccabi Haifa (2000-01-01, 21:00 no ogol); Hapoel Petah Tikva x Maccabi Petah Tikva (2000-01-01, 21:00 no ogol); Hapoel Rishon LeZion x Maccabi Netanya (2000-01-01, 21:00 no ogol); e mais 149
 
 ### 2000/01
 
@@ -416,30 +424,36 @@ Gerado por `python coleta/isr-1/importar.py`. Pacote em `data/coleta/isr-1/pacot
 - tabela da RSSSF x jogos — Maccabi Petah Tikva tabela [33, 10, 8, 15, 35, 40, 38] jogos [38, 13, 8, 17, 43, 52, 47] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Maccabi Netanya tabela [33, 10, 8, 15, 46, 52, 38] jogos [38, 13, 10, 15, 63, 61, 49] (a tabela da Wikipédia fecha com os jogos)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 3 posições (ex.: ['Hapoel Petah Tikva', 'Maccabi Netanya'])
+- 228 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: F.C. Ashdod x Hapoel Tel Aviv (2000-08-12, 19:00 no ogol); Hapoel Rishon LeZion x Hapoel Haifa (2000-08-12, 19:00 no ogol); Maccabi Petah Tikva x Maccabi Netanya (2000-08-12, 19:00 no ogol); Maccabi Tel Aviv x Bnei Yehuda Tel Aviv (2000-08-12, 19:00 no ogol); Beitar Jerusalem x Hapoel Petah Tikva (2000-08-13, 19:00 no ogol); e mais 223
 
 ### 2001/02
 
 - tabela da RSSSF sem casar com a da Wikipédia pelo nome nem pelos números (não conferida)
 - tabela da Wikipédia x jogos — Hapoel Petah Tikva tabela [33, 13, 8, 12, 39, 35, 47] jogos [33, 13, 8, 12, 40, 36, 47]
 - tabela da Wikipédia x jogos — Maccabi Petah Tikva tabela [33, 8, 12, 13, 36, 47, 36] jogos [33, 8, 12, 13, 35, 46, 36]
+- 198 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Hapoel Be'er Sheva x Maccabi Haifa (2001-08-25, 19:00 no ogol); Hapoel Haifa x Maccabi Kiryat Gat (2001-08-25, 19:00 no ogol); Hapoel Rishon LeZion x F.C. Ashdod (2001-08-25, 19:00 no ogol); Hapoel Petah Tikva x Hapoel Tel Aviv (2001-08-26, 19:00 no ogol); Maccabi Tel Aviv x Maccabi Petah Tikva (2001-08-27, 19:00 no ogol); e mais 193
 
 ### 2002/03
 
 - tabela da RSSSF sem casar com a da Wikipédia pelo nome nem pelos números (não conferida)
+- 198 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: F.C. Ashdod x Bnei Yehuda Tel Aviv (2002-09-13, 19:00 no ogol); Hapoel Petah Tikva x Hapoel Tel Aviv (2002-09-14, 19:00 no ogol); Hapoel Rishon LeZion x Hapoel Be'er Sheva (2002-09-14, 19:00 no ogol); Maccabi Haifa x Hapoel Kfar Saba (2002-09-14, 19:00 no ogol); Maccabi Netanya x Beitar Jerusalem (2002-09-14, 19:00 no ogol); e mais 193
 
 ### 2003/04
 
 - tabela da RSSSF x jogos — Maccabi Ahi Nazareth tabela [33, 8, 6, 19, 40, 62, -22] jogos [33, 8, 6, 19, 40, 62, 27] (a tabela da Wikipédia fecha com os jogos)
+- 198 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Bnei Sakhnin x Hapoel Tel Aviv (2003-09-13, 19:00 no ogol); Bnei Yehuda Tel Aviv x Maccabi Netanya (2003-09-13, 19:00 no ogol); F.C. Ashdod x Hapoel Petah Tikva (2003-09-13, 19:00 no ogol); Maccabi Petah Tikva x Hapoel Be'er Sheva (2003-09-13, 19:00 no ogol); Maccabi Tel Aviv x Maccabi Ahi Nazareth (2003-09-13, 19:00 no ogol); e mais 193
 
 ### 2004/05
 
 - Maccabi Tel Aviv x Maccabi Petah Tikva (2005-04-30): fica 1-3 pela matriz da Wikipédia; o ogol dá 0-3, que fecha pior com as tabelas
+- 198 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Bnei Sakhnin x Hapoel Be'er Sheva (2004-08-21, 20:00 no ogol); F.C. Ashdod x Hapoel Nof HaGalil (2004-08-21, 20:00 no ogol); Maccabi Haifa x Beitar Jerusalem (2004-08-21, 20:00 no ogol); Maccabi Petah Tikva x Maccabi Tel Aviv (2004-08-21, 20:00 no ogol); Hapoel Tel Aviv x Hapoel Petah Tikva (2004-08-22, 20:00 no ogol); e mais 193
 
 ### 2005/06
 
 - as trocas pela matriz da Wikipédia (mando e placar) não melhoram a conferência com a tabela dela: ficam os placares do ogol
 - placar diferente na matriz da Wikipédia — Bnei Sakhnin x Beitar Jerusalem: ogol 0-0, 0-3; Wikipédia 0-0, 3-0
 - tabela da RSSSF x jogos — Hapoel Petah Tikva tabela [33, 9, 10, 14, 38, 50, 36] jogos [33, 9, 10, 14, 38, 50, 37] (a tabela da Wikipédia fecha com os jogos)
+- 144 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Hapoel Kfar Saba x Hapoel Petah Tikva (2005-08-26, 20:00 no ogol); Hapoel Tel Aviv x Bnei Yehuda Tel Aviv (2005-08-27, 20:00 no ogol); Maccabi Haifa x Bnei Sakhnin (2005-08-27, 20:00 no ogol); Beitar Jerusalem x Maccabi Tel Aviv (2005-08-28, 20:00 no ogol); Maccabi Petah Tikva x Maccabi Netanya (2005-08-28, 20:00 no ogol); e mais 139
 
 ### 2006/07
 
@@ -448,6 +462,7 @@ Gerado por `python coleta/isr-1/importar.py`. Pacote em `data/coleta/isr-1/pacot
 ### 2007/08
 
 - placar diferente na matriz da Wikipédia — Bnei Yehuda Tel Aviv x Maccabi Tel Aviv: ogol 0-4, 1-0; Wikipédia 0-4, 0-1
+- 7 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Bnei Sakhnin x Maccabi Haifa (2007-12-07, 21:00 no ogol); F.C. Ashdod x Maccabi Tel Aviv (2007-12-07, 21:00 no ogol); Hapoel Kfar Saba x Maccabi Petah Tikva (2007-12-07, 21:00 no ogol); Hapoel Tel Aviv x Maccabi Netanya (2007-12-07, 21:00 no ogol); Maccabi Herzliya x Hapoel Ironi Kiryat Shmona (2007-12-07, 21:00 no ogol); e mais 2
 
 ### 2008/09
 
@@ -457,6 +472,7 @@ Gerado por `python coleta/isr-1/importar.py`. Pacote em `data/coleta/isr-1/pacot
 - Hapoel Ironi Kiryat Shmona x Maccabi Petah Tikva: o ogol não tem o jogo; entra 1-2 pela matriz da Wikipédia, sem data
 - Maccabi Haifa x Beitar Jerusalem: o ogol não tem o jogo; entra 1-1 pela matriz da Wikipédia, sem data
 - Maccabi Tel Aviv x F.C. Ashdod: o ogol não tem o jogo; entra 1-0 pela matriz da Wikipédia, sem data
+- 10 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Maccabi Netanya x Hakoah Amidar Ramat Gan (2009-03-14, 21:00 no ogol); Beitar Jerusalem x Hapoel Tel Aviv (2009-03-16, 21:00 no ogol); Maccabi Netanya x Beitar Jerusalem (2009-03-22, 21:00 no ogol); Beitar Jerusalem x Hakoah Amidar Ramat Gan (2009-04-04, 20:00 no ogol); Maccabi Netanya x Maccabi Petah Tikva (2009-04-11, 20:00 no ogol); e mais 5
 
 ### 2009/10
 
@@ -474,6 +490,7 @@ Gerado por `python coleta/isr-1/importar.py`. Pacote em `data/coleta/isr-1/pacot
 - placar diferente na matriz da Wikipédia — Hapoel Ra'anana x Maccabi Ahi Nazareth: ogol 1-1; Wikipédia 1-1, 2-0
 - placar diferente na matriz da Wikipédia — Maccabi Ahi Nazareth x Hapoel Petah Tikva: ogol 1-2; Wikipédia 1-2, 3-0
 - placar diferente na matriz da Wikipédia — Maccabi Ahi Nazareth x Hapoel Ramat Gan Givatayim: ogol 0-1; Wikipédia 0-1, 0-7
+- 1 jogo com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Beitar Jerusalem x Hapoel Tel Aviv (2010-05-15, 20:00 no ogol)
 
 ### 2010/11
 
@@ -495,6 +512,7 @@ Gerado por `python coleta/isr-1/importar.py`. Pacote em `data/coleta/isr-1/pacot
 - placar diferente na matriz da Wikipédia — Hapoel Petah Tikva x Hapoel Ramat Gan Givatayim: ogol 2-0; Wikipédia 2-0, 1-2
 - placar diferente na matriz da Wikipédia — Hapoel Ramat Gan Givatayim x Hapoel Ironi Ashkelon: ogol 0-4; Wikipédia 0-4, 2-0
 - placar diferente na matriz da Wikipédia — Hapoel Ramat Gan Givatayim x Hapoel Tel Aviv: ogol 1-2; Wikipédia 0-1
+- 1 jogo com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Beitar Jerusalem x Hapoel Petah Tikva (2010-11-06, 22:00 no ogol)
 
 ### 2011/12
 
@@ -514,6 +532,7 @@ Gerado por `python coleta/isr-1/importar.py`. Pacote em `data/coleta/isr-1/pacot
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 3 posições (ex.: ['Hapoel Tel Aviv', 'Maccabi Netanya'])
 - tabela da Wikipédia x jogos — Hapoel Haifa tabela [37, 11, 11, 15, 41, 43, 44] jogos [37, 11, 12, 14, 40, 41, 45]
 - tabela da RSSSF x jogos — Hapoel Haifa tabela [37, 11, 11, 15, 41, 43, 44] jogos [37, 11, 12, 14, 40, 41, 45]
+- 2 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Beitar Jerusalem x Hapoel Acre (2011-08-27, 20:00 no ogol); Beitar Jerusalem x Hapoel Haifa (2011-09-17, 20:00 no ogol)
 
 ### 2012/13
 

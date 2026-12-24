@@ -37,8 +37,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1990s | 2938 | 44% | 23% | 33% | 0% | 13% | 0% | 0% | 1% | 0.0 |
-| 2000s | 2992 | 100% | 91% | 100% | 0% | 0% | 0% | 0% | 34% | 0.0 |
+| 1990s | 2938 | 44% | 13% | 33% | 0% | 13% | 0% | 0% | 1% | 0.0 |
+| 2000s | 2992 | 100% | 70% | 100% | 0% | 0% | 0% | 0% | 34% | 0.0 |
 | 2010s | 1881 | 100% | 86% | 97% | 0% | 0% | 0% | 0% | 93% | 0.0 |
 | 2020s | 1152 | 100% | 98% | 100% | 0% | 0% | 0% | 0% | 83% | 0.0 |
 
@@ -181,7 +181,7 @@ Registradas em `coleta/wal-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
-- Sem datas em 1992/93, 1994/95, 1996/97 e 1997/98, porque nenhuma fonte as tem: o ogol traz 1992/93 sem datas e com as rodadas R1 a R40 numa liga de 38 rodadas, e as edições de 1994/95 a 1998/99 vêm vazias; a RSSSF só tem as tabelas e, em 1997/98, a matriz. Esses jogos ficam só com o placar da matriz da Wikipédia. Antes de 1998/99 só 1993/94 tem rodada (pelo ogol). 1995/96 tem a data e o público da RSSSF, mas não a rodada. Em 1998/99 só 200 dos 272 jogos têm data, porque a RSSSF dá vários dias por rodada. A hora é a do ogol, sem converter o fuso.
+- Sem datas em 1992/93, 1994/95, 1996/97 e 1997/98, porque nenhuma fonte as tem: o ogol traz 1992/93 sem datas e com as rodadas R1 a R40 numa liga de 38 rodadas, e as edições de 1994/95 a 1998/99 vêm vazias; a RSSSF só tem as tabelas e, em 1997/98, a matriz. Esses jogos ficam só com o placar da matriz da Wikipédia. Antes de 1998/99 só 1993/94 tem rodada (pelo ogol). 1995/96 tem a data e o público da RSSSF, mas não a rodada. Em 1998/99 só 200 dos 272 jogos têm data, porque a RSSSF dá vários dias por rodada. A hora é a local do País de Gales, a do ogol passada do horário de Brasília (PE-T1); de 1999/2000 a 2001/02 o ogol só tem a meia-noite que marca os jogos sem hora, e esses 935 jogos ficam sem hora.
 - Os autores dos gols só aparecem onde a RSSSF os dá (sobretudo de 1999/2000 a 2004/05) e nos jogos que a ESPN tem, de 2010/11 a 2024/25, quando os gols dela fecham com o placar. 2025/26 fica sem autores. Não há fonte em lote para cartões, artilheiros, estádio e árbitro.
 - Fora do escopo (decisão do Guilherme, 23/12/2026): os play-offs de vaga europeia (desde 2010/11), as barragens e promoções com a 2ª divisão, as ligas regionais de antes de 1992/93 e 2026/27.
 

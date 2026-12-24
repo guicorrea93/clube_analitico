@@ -4,7 +4,9 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 
 **Edições:** 132: os 126 títulos que a federação (SvFF) reconhece, como a lista da RSSSF — a copa Svenska Mästerskapet de 1896 a 1925 (30) e a Allsvenskan de 1930/31 a 2026 (96) — mais as seis primeiras edições da Allsvenskan (1924/25 a 1929/30), que não davam o título (não oficiais). Ficam de fora a Svenska Serien (1910 a 1924), a Kvalsvenskan de 1991 e 1992 e 2027.
 
-**Total:** 17507 jogos, 54672 gols, 171 clubes. Autores dos gols e cartões pela ESPN (desde 2009) e, na copa, os da Wikipédia em sueco onde a ficha traz.
+**Total:** 17506 jogos, 54668 gols, 171 clubes. Autores dos gols e cartões pela ESPN (desde 2009) e, na copa, os da Wikipédia em sueco onde a ficha traz.
+
+**Hora:** a hora local do jogo, no horário de Estocolmo (`Europe/Stockholm`; PE-T1): 4405 pela ESPN (em UTC), 746 pelo ogol (no horário de Brasília), 14 pelo football-data (no horário do Reino Unido), convertidas por `coleta/comum-europa/fuso.py`. A ESPN vem na frente; depois, o ogol; depois, o football-data. Conferência: ogol e ESPN dão a mesma hora em 4280 de 4384 jogos; football-data e ESPN dão a mesma hora em 3522 de 3533 jogos; ogol e football-data dão a mesma hora em 3442 de 3542 jogos. 7746 horas do ogol ficam de fora (3573 passam da meia-noite no horário local e 4173 caem antes das 08:00 ou depois das 22:59): é a marca de hora desconhecida do ogol.
 
 **Fontes:**
 - Wikipédia (sv): a copa de cada ano ("Svenska mästerskapet i fotboll 1912"), com rodada, data, estádio, público e árbitro;
@@ -40,7 +42,7 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 | 1912 | 27 | 32 | 123 | 8 | 0 / 0 | Djurgårdens IF | — |
 | 1913 | 19 | 21 | 90 | 5 | 0 / 0 | Örgryte IS | — |
 | 1914 | 28 | 32 | 128 | 9 | 0 / 0 | AIK | — |
-| 1915 | 28 | 33 | 124 | 5 | 0 / 0 | Djurgårdens IF | — |
+| 1915 | 28 | 32 | 120 | 5 | 0 / 0 | Djurgårdens IF | — |
 | 1916 | 26 | 25 | 110 | 4 | 0 / 0 | AIK | — |
 | 1917 | 31 | 35 | 115 | 4 | 0 / 0 | Djurgårdens IF | — |
 | 1918 | 34 | 34 | 162 | 5 | 0 / 0 | IFK Göteborg | — |
@@ -234,7 +236,7 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 
 ### 1915
 
-- sem ocorrências
+- 1ª eliminatória: IK Sleipner 1-3 IFK Stockholm (1915-09-06) fica de fora: a ficha copia a do IK Sleipner 1-3 IFK Stockholm de 06/09/1914, com o mesmo dia, placar e local (Norrköping); em 1915 o IK Sleipner jogou a 2ª eliminatória e o IFK Stockholm caiu em 08/08 (PE-52)
 
 ### 1916
 
@@ -346,19 +348,19 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 
 ### 1939/40
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1940/41
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1941/42
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1942/43
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1943/44
 
@@ -369,43 +371,47 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 - tabela da RSSSF x jogos — AIK tabela [22, 16, 0, 6, 54, 25, 32] jogos [22, 16, 1, 5, 54, 25, 33]
 - tabela da RSSSF x jogos — Degerfors IF tabela [22, 9, 7, 6, 42, 31, 25] jogos [22, 8, 8, 6, 42, 30, 24]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 2 posições (ex.: ['IF Elfsborg', 'AIK'])
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1944/45
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1945/46
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1946/47
 
 - tabela da Wikipédia x jogos — AIK tabela [22, 13, 5, 4, 59, 32, 31] jogos [22, 13, 4, 5, 59, 32, 30] (a tabela da RSSSF fecha com os jogos)
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1947/48
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1948/49
 
 - tabela da Wikipédia x jogos — Örebro SK tabela [22, 5, 4, 13, 30, 57, 14] jogos [22, 5, 4, 13, 30, 50, 14]
 - tabela da RSSSF x jogos — Örebro SK tabela [22, 5, 4, 13, 30, 57, 14] jogos [22, 5, 4, 13, 30, 50, 14]
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1949/50
 
 - placar diferente na matriz da Wikipédia — IFK Göteborg x Jönköpings Södra IF: ogol 1-3; Wikipédia 2-1
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1950/51
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1951/52
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1952/53
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1953/54
 
@@ -413,126 +419,136 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 - tabela da Wikipédia x jogos — Kalmar FF tabela [22, 9, 3, 10, 33, 42, 21] jogos [22, 9, 3, 10, 32, 42, 21]
 - tabela da RSSSF x jogos — IFK Göteborg tabela [22, 7, 8, 7, 22, 26, 22] jogos [22, 7, 8, 7, 23, 26, 22]
 - tabela da RSSSF x jogos — Kalmar FF tabela [22, 9, 3, 10, 33, 42, 21] jogos [22, 9, 3, 10, 32, 42, 21]
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1954/55
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1955/56
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1956/57
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1957/58
 
 - placar diferente na matriz da Wikipédia — Djurgårdens IF x IFK Eskilstuna: ogol 4-2; Wikipédia 4-1
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 198 jogos
 
 ### 1959
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1960
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1961
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1962
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1963
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1964
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1965
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1966
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1967
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1968
 
-- sem ocorrências
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1969
 
 - tabela da Wikipédia x jogos — IFK Norrköping tabela [22, 9, 4, 9, 27, 33, 22] jogos [22, 9, 4, 9, 37, 33, 22] (a tabela da RSSSF fecha com os jogos)
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1970
 
-- sem ocorrências
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1971
 
-- sem ocorrências
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1972
 
-- sem ocorrências
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1973
 
-- sem ocorrências
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 182 jogos
 
 ### 1974
 
 - placar diferente na matriz da Wikipédia — Hammarby IF x Malmö FF: ogol 0-5; Wikipédia 0-4
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 182 jogos
 
 ### 1975
 
-- sem ocorrências
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 182 jogos
 
 ### 1976
 
-- sem ocorrências
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 27 jogos
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: 142 jogos
 
 ### 1977
 
 - placar diferente na matriz da Wikipédia — Östers IF x IFK Sundsvall: ogol 2-0; Wikipédia 2-1
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 182 jogos
 
 ### 1978
 
 - placar diferente na matriz da Wikipédia — IFK Göteborg x Malmö FF: ogol 0-1; Wikipédia 0-2
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 182 jogos
 
 ### 1979
 
-- sem ocorrências
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 182 jogos
 
 ### 1980
 
-- sem ocorrências
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 182 jogos
 
 ### 1981
 
-- sem ocorrências
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 182 jogos
 
 ### 1982
 
 - play-off do título: IFK Göteborg campeão e Hammarby IF vice (a liga: IFK Göteborg em 1º); a classificação traz os dois em 1º e 2º, depois os eliminados nas semifinais e nas quartas (na mesma fase, pela ordem da liga) e o resto pela ordem da liga (D-02 e D-94)
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1983
 
 - play-off do título: IFK Göteborg campeão e Östers IF vice (a liga: AIK em 1º); a classificação traz os dois em 1º e 2º, depois os eliminados nas semifinais e nas quartas (na mesma fase, pela ordem da liga) e o resto pela ordem da liga (D-02 e D-94)
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1984
 
 - play-off do título: IFK Göteborg campeão e IFK Norrköping vice (a liga: IFK Göteborg em 1º); a classificação traz os dois em 1º e 2º, depois os eliminados nas semifinais e nas quartas (na mesma fase, pela ordem da liga) e o resto pela ordem da liga (D-02 e D-94)
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1985
 
@@ -541,34 +557,40 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 - tabela da RSSSF x jogos — Kalmar FF tabela [22, 10, 8, 4, 36, 30, 28] jogos [22, 10, 8, 4, 37, 30, 28]
 - tabela da RSSSF x jogos — IFK Göteborg tabela [22, 9, 8, 5, 39, 25, 26] jogos [22, 9, 8, 5, 38, 25, 26]
 - play-off do título: Örgryte IS campeão e IFK Göteborg vice (a liga: Malmö FF em 1º); a classificação traz os dois em 1º e 2º, depois os eliminados nas semifinais e nas quartas (na mesma fase, pela ordem da liga) e o resto pela ordem da liga (D-02 e D-94)
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1986
 
 - play-off do título: Malmö FF campeão e AIK vice (a liga: Malmö FF em 1º); a classificação traz os dois em 1º e 2º, depois os eliminados nas semifinais e nas quartas (na mesma fase, pela ordem da liga) e o resto pela ordem da liga (D-02 e D-94)
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1987
 
 - play-off do título: IFK Göteborg campeão e Malmö FF vice (a liga: Malmö FF em 1º); a classificação traz os dois em 1º e 2º, depois os eliminados nas semifinais e nas quartas (na mesma fase, pela ordem da liga) e o resto pela ordem da liga (D-02 e D-94)
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1988
 
 - play-off do título: Malmö FF campeão e Djurgårdens IF vice (a liga: Malmö FF em 1º); a classificação traz os dois em 1º e 2º, depois os eliminados nas semifinais e nas quartas (na mesma fase, pela ordem da liga) e o resto pela ordem da liga (D-02 e D-94)
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1989
 
 - play-off do título: IFK Norrköping campeão e Malmö FF vice (a liga: Malmö FF em 1º); a classificação traz os dois em 1º e 2º, depois os eliminados nas semifinais e nas quartas (na mesma fase, pela ordem da liga) e o resto pela ordem da liga (D-02 e D-94)
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1990
 
 - play-off do título: IFK Göteborg campeão e IFK Norrköping vice (a liga: IFK Göteborg em 1º); a classificação traz os dois em 1º e 2º, depois os eliminados nas semifinais e nas quartas (na mesma fase, pela ordem da liga) e o resto pela ordem da liga (D-02 e D-94)
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 132 jogos
 
 ### 1991
 
-- sem ocorrências
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 90 jogos
 
 ### 1992
 
-- sem ocorrências
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 90 jogos
 
 ### 1993
 
@@ -592,8 +614,8 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 
 ### 1998
 
+- Örgryte IS 0-1 AIK (1ª rodada) fica sem data (PE-54, decisão do Guilherme de 24/12/2026): o ogol dá 05/04/1998, a data da rodada, que está errada; o transfermarkt dá 11/06/1998 e a RSSSF, 12/06/1998, e não há uma 3ª fonte; as datas ficam na observação do jogo
 - 7 datas do ogol corrigidas pelo transfermarkt, iguais às da RSSSF ou do football-data (SWE1-008): AIK x Trelleborgs FF, 1998-04-12 -> 1998-04-13; BK Häcken x Örgryte IS, 1998-04-12 -> 1998-04-13; IF Elfsborg x Helsingborgs IF, 1998-04-12 -> 1998-04-13; Örebro SK x IFK Norrköping, 1998-04-12 -> 1998-04-13; Malmö FF x Hammarby IF, 1998-04-12 -> 1998-04-13; IFK Norrköping x IF Elfsborg, 1998-04-05 -> 1998-05-07; Halmstads BK x Malmö FF, 1998-08-09 -> 1998-08-06
-- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Örgryte IS x AIK, ogol 1998-04-05, RSSSF 1998-06-12)
 
 ### 1999
 
@@ -614,7 +636,7 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 
 ### 2002
 
-- sem ocorrências
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 158 jogos
 
 ### 2003
 
@@ -628,11 +650,13 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 - 8 datas do ogol corrigidas pelo transfermarkt, iguais às da RSSSF ou do football-data (SWE1-008): Halmstads BK x Trelleborgs FF, 2004-04-11 -> 2004-04-09; IFK Göteborg x IF Elfsborg, 2004-04-11 -> 2004-04-09; Malmö FF x Örebro SK, 2004-04-11 -> 2004-04-09; AIK x Helsingborgs IF, 2004-08-30 -> 2004-08-29; Hammarby IF x Halmstads BK, 2004-08-29 -> 2004-08-30; Halmstads BK x Malmö FF, 2004-09-12 -> 2004-09-14; Landskrona BoIS x Kalmar FF, 2004-09-19 -> 2004-09-18; Djurgårdens IF x Trelleborgs FF, 2004-09-27 -> 2004-09-26
 - tabela da RSSSF x jogos — GIF Sundsvall tabela [26, 8, 8, 10, 28, 30, 32] jogos [26, 9, 7, 10, 30, 29, 34] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Örgryte IS tabela [26, 6, 10, 10, 25, 33, 28] jogos [26, 6, 9, 11, 24, 35, 27] (a tabela da Wikipédia fecha com os jogos)
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: 157 jogos
 
 ### 2005
 
 - 7 datas do ogol corrigidas pelo transfermarkt, iguais às da RSSSF ou do football-data (SWE1-008): BK Häcken x Malmö FF, 2005-07-24 -> 2005-07-21; Gefle IF x Hammarby IF, 2005-07-24 -> 2005-07-25; IF Elfsborg x Assyriska FF, 2005-07-24 -> 2005-07-25; Örgryte IS x Kalmar FF, 2005-07-24 -> 2005-07-25; Malmö FF x IF Elfsborg, 2005-07-31 -> 2005-07-30; Landskrona BoIS x Gefle IF, 2005-08-01 -> 2005-08-02; Örgryte IS x Malmö FF, 2005-08-21 -> 2005-08-20
 - 7 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Gefle IF x Malmö FF, ogol 2005-10-16, RSSSF 2005-10-03)
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: IF Elfsborg x Örgryte IS (2005-04-17, 20:00 no ogol); IFK Göteborg x Assyriska FF (2005-04-17, 20:00 no ogol); Landskrona BoIS x Malmö FF (2005-04-17, 20:00 no ogol)
 
 ### 2006
 
@@ -655,6 +679,8 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 ### 2010
 
 - placar diferente na ESPN — Malmö FF x Gefle IF (2010-08-15): 2-0, ESPN 1-0
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: AIK x Mjällby AIF (2010-03-14, 22:30 no ogol); BK Häcken x Djurgårdens IF (2010-03-14, 22:00 no ogol); Halmstads BK x Trelleborgs FF (2010-03-14, 22:00 no ogol); Helsingborgs IF x IF Brommapojkarna (2010-03-14, 22:00 no ogol)
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: Kalmar FF x IFK Göteborg (2010-03-13, 00:00 no ogol); GAIS x Malmö FF (2010-03-15, 03:00 no ogol); Gefle IF x IF Elfsborg (2010-03-15, 03:00 no ogol); Örebro SK x Åtvidabergs FF (2010-03-15, 03:00 no ogol)
 
 ### 2011
 
@@ -663,7 +689,7 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 
 ### 2012
 
-- sem ocorrências
+- hora do ogol que passa da meia-noite no horário de Estocolmo (a marca de hora desconhecida do ogol), fica sem hora: Gefle IF x Örebro SK (2012-05-23, 20:00 no ogol); Helsingborgs IF x Djurgårdens IF (2012-05-23, 20:00 no ogol); IFK Norrköping x Åtvidabergs FF (2012-05-23, 20:00 no ogol); Syrianska FC x Mjällby AIF (2012-05-23, 20:00 no ogol)
 
 ### 2013
 
@@ -701,6 +727,7 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 ### 2019
 
 - 5 datas do ogol corrigidas pelo transfermarkt, iguais às da RSSSF ou do football-data (SWE1-008): Örebro SK x Helsingborgs IF, 2019-06-30 -> 2019-06-28; Helsingborgs IF x Östersunds FK, 2019-09-01 -> 2019-08-30; IK Sirius x Falkenbergs FF, 2019-09-15 -> 2019-09-13; GIF Sundsvall x Djurgårdens IF, 2019-09-22 -> 2019-09-20; AFC Eskilstuna x GIF Sundsvall, 2019-10-20 -> 2019-10-18
+- hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: GIF Sundsvall x AFC Eskilstuna (2019-06-29, 18:00 no ogol)
 
 ### 2020
 

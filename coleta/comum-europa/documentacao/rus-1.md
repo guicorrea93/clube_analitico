@@ -15,7 +15,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 **Fontes:**
 
-- ogol (zerozero, "liga-russa"): base dos jogos em todas as edições, com data, rodada e, desde 2011, hora; calendários em `data/cache/ogol-rus-1/`;
+- ogol (zerozero, "liga-russa"): base dos jogos em todas as edições, com data, rodada e, desde 2004, hora (no horário de Brasília; em 2004, quase toda a meia-noite que ele põe quando não tem a hora); calendários em `data/cache/ogol-rus-1/`;
 - Wikipédia (en): a matriz de resultados (conferência jogo a jogo; em 1992, a base dos jogos, com as datas do ogol) e as tabelas (ordem oficial, punições, notas);
 - RSSSF: a página de cada temporada (tablesr/rus92.html a rus09.html, rus2010.html, rus2012.html = 2011/12 a rus2026.html, em UTF-16): as tabelas, os jogos rodada a rodada (voto na conferência do ogol; a rodada certa dos grupos finais de 2011/12; a data dos jogos remarcados até 2006, que o ogol deixa no dia da rodada; as notas dos resultados dados fora de campo), a lista de campeões (ruschamp.html) e a de artilheiros (rustops.html);
 - ESPN ("rus.1", um dia por consulta): autores dos gols, cartões, estádio e público, desde 2007.
@@ -128,7 +128,7 @@ Registradas em `coleta/rus-1/importar.py`; cada uma também aparece no relatóri
 
 ## 8. O que não deu para coletar
 
-- **Hora antes de 2011:** o ogol não a tem e a RSSSF só dá a data; de 2007 a 2010, a hora vem da ESPN quando o jogo casa.
+- **Hora antes de 2005:** o ogol não a tem antes de 2004 e, em 2004, só em 39 jogos (nos outros 201, a meia-noite que ele põe quando não tem a hora, que fica fora); a RSSSF só dá a data.
 - **Autores dos gols e cartões antes de 2007:** a ESPN não tem a liga; a RSSSF traz os autores com o minuto em todas as rodadas desde 1992 (fonte possível para depois, com um leitor próprio).
 - **Árbitro e escalações:** fora do pacote (a RSSSF os traz desde 2010).
 
@@ -138,7 +138,7 @@ Registradas em `coleta/rus-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
-- Sem hora antes de 2007: o ogol só a tem desde 2011 e a ESPN, desde 2007. Sem autores dos gols e sem cartões antes de 2007: a ESPN não tem a liga. A RSSSF traz os autores com o minuto em todas as rodadas desde 1992, fonte possível para depois, com um leitor próprio.
+- Sem hora antes de 2005: o ogol não a tem antes de 2004 e, em 2004, só em 39 jogos (nos outros 201 ele dá a meia-noite do dia vista de Brasília, a hora que põe quando não tem a hora, e o jogo fica sem hora); a RSSSF só dá a data. Sem autores dos gols e sem cartões antes de 2007: a ESPN não tem a liga. A RSSSF traz os autores com o minuto em todas as rodadas desde 1992, fonte possível para depois, com um leitor próprio.
 - Datas até 2006: 314 jogos têm a data do ogol a um dia da data da RSSSF e ficam com a do ogol, porque não há 3ª fonte. Com 2 dias ou mais de diferença, fica a da RSSSF (179 jogos remarcados). Tabelas: 5 têm erro de digitação (RSSSF em 1995; Wikipédia em 2005, 2006, 2011/12 e 2018/19), e a outra tabela fecha com os jogos.
 - Fora do escopo (decisão do Guilherme, 22/12/2026): a liga soviética (1936 a 1991, competição à parte), as barragens com a 2ª divisão, o torneio por 3 vagas de 1993 e 2026/27.
 
@@ -146,7 +146,7 @@ Registradas em `coleta/rus-1/importar.py`; cada uma também aparece no relatóri
 
 - Base: o ogol ("liga-russa") em todas as edições, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da RSSSF como voto. O leitor `rodadas_rsssf` lê a página UTF-16, para no detalhe dos jogos e nas divisões de baixo e aceita os diacríticos desde 2024/25. Em 1992 a base é a matriz, com as datas do ogol e as rodadas da RSSSF (`casar_rsssf`). Pontos: 2 por vitória até 1994 e 3 desde 1995.
 - Formatos: em 1992, dois grupos e depois os grupos finais, que levam só os jogos com os do mesmo grupo (`LEVA_SO_DO_GRUPO`). Em 2011/12, os grupos finais ficam nas rodadas 31 a 44, pela rodada da RSSSF (`RODADA_RSSSF`). Os desempates pelo título de 1996 e 2002 ficam na fase "Desempate da final". Os 17 resultados dados fora de campo ficam com o placar técnico e o de campo na observação (`awd_rsssf`).
-- Correções do ogol: 6 jogos com o mando trocado (2009, 2010, 2011/12, 2014/15 e 2018/19, em `CORRIGE_MANDO`), o "WO" de 2005, que foi jogado (3-1), 179 datas de jogos remarcados até 2006, pela RSSSF, e 9 desde 2007, pela RSSSF com a ESPN. A hora fica a de Moscou (a do ogol vem no horário de Brasília). Não caíram: Torpedo-ZIL em 2003, FC Moscow em 2009, Saturn em 2010, Amkar em 2017/18 e Khimki em 2024/25.
+- Correções do ogol: 6 jogos com o mando trocado (2009, 2010, 2011/12, 2014/15 e 2018/19, em `CORRIGE_MANDO`), o "WO" de 2005, que foi jogado (3-1), 179 datas de jogos remarcados até 2006, pela RSSSF, e 9 desde 2007, pela RSSSF com a ESPN. A hora fica a de Moscou: a da ESPN (UTC) ou a do ogol, que vem no horário de Brasília, convertida pelo fuso.py; a meia-noite que o ogol põe quando não tem a hora (19:00 a 22:00 de Brasília) fica sem hora. Não caíram: Torpedo-ZIL em 2003, FC Moscow em 2009, Saturn em 2010, Amkar em 2017/18 e Khimki em 2024/25.
 
 ## 10. Arquivos
 
