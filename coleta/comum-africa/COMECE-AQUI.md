@@ -124,7 +124,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 47 | — | 170 | Sudão do Sul (SSD) | `ssd-1` | pronto |
 | 48 | — | 179 | Maurício (MRI) | `mri-1` | pronto |
 | 49 | — | 180 | Chade (CHA) | `cha-1` | pronto |
-| 50 | — | 186 | Eritreia (ERI) | `eri-1` |  |
+| 50 | — | 186 | Eritreia (ERI) | `eri-1` | pronto |
 | 51 | — | 194 | São Tomé e Príncipe (STP) | `stp-1` |  |
 | 52 | — | 195 | Djibuti (DJI) | `dji-1` |  |
 | 53 | — | 199 | Somália (SOM) | `som-1` |  |
@@ -180,7 +180,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `cta-1` Centro-Africano | 52 (1968–2024/25) | 1.041 | 37 | "Coleta República Centro-Africana (cta-1)..." (24/12; teste OK) | sim (24/12) |
 | `ssd-1` Sul-Sudanês | 10 (2013–2025/26) | 493 | 49 | "Coleta Sudão do Sul (ssd-1)..." (24/12; teste OK) | sim (24/12) |
 | `mri-1` Mauriciano | 82 (1935–2025/26) | 2.767 | 51 | "Coleta Maurício (mri-1)..." (24/12; teste OK) | sim (24/12) |
-| `cha-1` Chadiano | 34 (1961/62–2025/26) | 393 | 54 | pronto em 24/12, sem commit (teste de carga OK) | não |
+| `cha-1` Chadiano | 34 (1961/62–2025/26) | 393 | 54 | "Coleta Chade (cha-1)..." (24/12; teste OK) | sim (24/12) |
+| `eri-1` Eritreu | 25 (1994/95–2025/26) | 338 | 46 | pronto em 24/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -360,8 +361,12 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     a 2025/26: 32 campeões, e 2016 e 2017 sem campeão (abandonadas). Ficam fora os anos de campeão desconhecido e os não
     disputados, inclusive 2010, 2011, 2012 e 2014, que só tiveram a liga de N'Djaména. De 1961/62 a 2008 só o campeão;
     os rótulos seguem a lista da RSSSF; os homônimos de cidades diferentes ficam separados, com a cidade no nome. Pacote
-    pronto em 24/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do
-    Guilherme.
+    pronto em 24/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (9789ccf5).
+13ak. `eri-1` (Eritreia): escopo aprovado pelo Guilherme em 24/12, opção A em todas as decisões (1994/95 a 2025/26, 25
+    edições, todas com campeão; a era colonial, os títulos "as part of Ethiopia", 1994, 2015-18 e 2020-22 fora; rótulos
+    como as páginas da RSSSF; 2006 só com o campeão nacional, o Al-Nasr de Keren; de 2024 em diante, só o Eritrean Club
+    Championship; o Red Sea é o Key Baher do `eth-1`). Pacote pronto em 24/12 (teste de carga OK; recado no fim de
+    `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -619,6 +624,54 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Eritreia (`eri-1`):**
+- **Escopo (pesquisa de 24/12; o Guilherme aprovou em 24/12, opção A em todas as decisões):**
+  - o campeonato desde a independência, como a lista da RSSSF (`tablese/eritchamp.html`, "since independence"; "Number
+    of Titles (25, since 1995; ...)") e a Wikipédia en ("Eritrean Premier League"): 25 edições, todas com campeão;
+  - o campeonato é a liga da Zona Central (Zoba Maekel), que valeu como nacional na maior parte dos anos, o National
+    Championship de 2004/05 e de 2006, e o Eritrean Club Championship entre os clubes das regiões de 2024 em diante;
+  - fora: as copas, a 2ª divisão e os torneios regionais.
+- **Decisões do Guilherme (24/12, opção A em todas):**
+  - rótulos como o título da página da RSSSF; nos anos sem página até 2004, as duas metades deduzidas do ano final da
+    lista (1994/95, 2001/02, 2002/03 e 2003/04); depois, o ano civil (2010, 2014, 2023). O `ROTULO_LISTA` leva o ano da
+    lista ao rótulo e vale também para a Wikipédia ("2019" é a 2018/19);
+  - 2006 com o campeão nacional (Al-Nasr de Keren) e sem jogos, sem o Central Region Championship;
+  - 1994 e 2020 fora, com o campeão "not known";
+  - 2024, 2025 e 2025/26 só com o Eritrean Club Championship, sem a Maekel League e sem o play-off de qualificação de
+    2026;
+  - o Red Sea é o Key Baher do `eth-1`;
+  - fora a era colonial e os títulos "as part of Ethiopia".
+- **Trechos** por linha (`_TRECHOS` em `edicoes.py`), com o fim explícito (a copa vem logo depois):
+  - classificação incompleta da página (`Edicao.parcial`, lida pelo `ler_rsssf.parcial` da liga): 2006/07 (a tabela de 11
+    de outubro, jogos e pontos), 2008 (a tabela final inteira, porque a linha do Al-Tahrir não soma e o leitor comum a
+    recusava), 2009 (só o saldo), 2018/19 (só os pontos) e 2025 (o "Final Ranking", só a posição);
+  - 1995/96 e 1996/97: a tabela da página é a soma dos jogos conhecidos e é a classificação;
+  - `SO_CAMPEAO` em 2000/01 e 2012; `SEM_VICE` (no `importar.py`) em 1995/96, 1996/97, 2006/07 e 2018/19;
+  - `NUM_CLUBES` pelos participantes da página em 1997/98 a 2000/01, 2013 e 2024;
+  - `ANO_DAS_DATAS` em 2006/07 (2007), 2018/19 (2019) e 2025/26 (2026);
+  - 3 pontos por vitória em todas as tabelas.
+- **Casos especiais:**
+  - 2024: os grupos saem da lista de participantes (`GRUPOS_POR_LISTA`, pelo nome de exibição: a lista diz "Adikieh");
+  - 2025/26: os grupos saem das tabelas (`GRUPO_PELA_TABELA`);
+  - no mata-mata, a rodada fica vazia;
+  - `ORDEM_FINAL` em 2025 (o 3º lugar) e 2025/26 (o pódio); o `parcial_class` da liga aplica o `ORDEM_FINAL`;
+  - 1996/97: o "[abd]" vira jogo abandonado (`CORRIGE`); 2018/19: a "Round 10? [results reported Jun 5]" sai
+    (`CONSERTA_TEXTO`);
+  - 2004/05: 6 linhas que diferem só nos gols, sem terceira fonte (`EXPLICACOES`).
+- **Identidade** pelas notas "aka" (ver `clubes_eri.py`): Key Baher = Red Sea = Keih Bahri e Asmara Brewery = Brewery =
+  Asmara Bira/Berra/Beer, os mesmos nomes do `eth-1`; Al-Tahrir = Police; Awet = Eritrea Shoe Factories; Food Factory =
+  F.P.; Kinfi = Air Force = Haile Ayer; Mdlaw Megbi = Megbi; Al-Nasr de Keren = Alneser.
+  - Juntados pela grafia (pendência): Edaga Hamus, Geza Banda, Akria, Maitemenai e o "Anseba" de 2025 e 2025/26.
+  - Separados: o Denden e o Denden de Keren; o "Asmara" (2004/05) e o Asmara Brewery.
+  - Nomes genéricos com a cidade ou o país: Al-Nasr de Keren, Al-Hilal (Eritreia), LaSalle (Eritreia), City Center de
+    Asmara e Chemical de Asmara.
+  - Regiões: as seis zonas (Maekel, Anseba, Debub, Gash-Barka, Mar Vermelho Setentrional e Meridional).
+- **ogol:** não tem a liga. A página do país só liga a "Taça da Eritrea"; o `baixar_ogol.py` confere isso e grava o
+  `edicoes.json` vazio, e o `outras_fontes.ogol` não casa nada.
+- **Wikipédia:** a lista do artigo en é a 2ª fonte do campeão e bate em 25 de 25. As listas fr e pt (`WIKI_OUTRAS`)
+  divergem só em 2006 (Adulis); a fr não tem a 2025/26 e a pt para na 2018/19. O artigo de temporada da 2018/19 só tem os
+  pontos. Não há lista de artilheiros.
 
 **Chade (`cha-1`):**
 - **Escopo (pesquisa de 24/12; o Guilherme aprovou em 24/12, opção A em todas as decisões):** o campeonato nacional
@@ -1958,6 +2011,21 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Eritreia):**
+- A lista (`eritchamp.html`) tem três blocos: "before independence", "as part of Ethiopia" e "since independence". Ela
+  usa o ano final ("1996" é a página 1995/96, "2007" a 2006/07), menos em "2018/19" e "2025/26". Os anos seguidos com o
+  mesmo campeão vêm juntos ("1998–2000", "2009–2014") na Wikipédia en, e o `wiki_tabelas._anos` os separa.
+- As páginas são curtas e trazem quase só os jogos de um clube, o Tesfa, que é a fonte delas em 2004/05, 2008 e 2009.
+  Também há tabelas do meio do campeonato ("Table (Jun 4):", que o `conferir.py` marca como parcial), tabelas só com o
+  saldo ("+9") ou só com os pontos (o leitor comum não as lê, e elas vão pelo `parcial`) e resultados escritos como "bt",
+  "lt", "drw", "unk" e "-". O "unk" e o "-" ficam de fora; o "[abd]" na nota não é marcado pelo leitor comum.
+- 2008: uma linha da tabela não soma ("6.Al-Tahrir 22 9 4 8"), e o leitor comum partia a tabela em duas (`TABELAS_FORA`).
+- 2018/19: "[results reported Jun 5]" é a data da notícia, não a dos jogos.
+- 2024: os grupos vêm numa lista de participantes antes dos jogos. 2025/26: as tabelas dos dois grupos vêm antes dos
+  30 jogos, sem dizer o grupo. Nas duas páginas, o título do último grupo contaminava os jogos.
+- A página erit2018 (3 jogos, "competition (nor season) clear") é ligada pela navegação e fica de fora.
+- Os autores com quantidade de dois dígitos ("Khald Abdullah (10)") pediram a regex `\d{1,2}` no `autores.py` da liga.
 
 **RSSSF (Chade):**
 - A lista é `tablest/tsjachamp.html` ("tsja" de "Tsjaad", o nome holandês; `chadchamp`, `tchadchamp` e `tsjadchamp` dão 404)

@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1", "lbr-1", "eth-1", "les-1", "cta-1", "ssd-1", "mri-1", "cha-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1", "lbr-1", "eth-1", "les-1", "cta-1", "ssd-1", "mri-1", "cha-1", "eri-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi", "lbr-1": "lbr", "eth-1": "eth", "les-1": "les", "cta-1": "cta", "ssd-1": "ssd", "mri-1": "mri", "cha-1": "cha"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi", "lbr-1": "lbr", "eth-1": "eth", "les-1": "les", "cta-1": "cta", "ssd-1": "ssd", "mri-1": "mri", "cha-1": "cha", "eri-1": "eri"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -1061,6 +1061,37 @@ PENDENCIAS: dict[str, list[str]] = {
         "Scorpion de Faya (Bourkou = Borkou); AS Commune de Kélo = AS Mairie de Kélo. O ogol erra o mês de 2019 "
         "(outubro no lugar de junho), troca o mando da final de 2020 e chama o Gazelle de Sarh e o Espoir de Guéra de"
         " \"Gazelle FC\" e \"Espoir De Bongor\" em 2022.",
+    ],
+    "eri-1": [
+        "1994/95 a 2014 pela lista de campeões da RSSSF e as poucas páginas de temporada. Há só o campeão em 1994/95,"
+        " 2001/02 a 2003/04, 2006, 2010, 2011, 2014 e 2023, e o campeão e os participantes em 1997/98 a 1999/00 e "
+        "2013. 2000/01 e 2012 trazem 5 e 1 resultados. 1995/96 e 1996/97 trazem parte das rodadas e a tabela desses "
+        "jogos. 2006/07 tem uns 25 jogos e a tabela de 11 de outubro (jogos e pontos); 2008, a tabela final e 9 jogos"
+        " do Tesfa; 2009, a tabela só com o saldo e 3 jogos; 2018/19, a tabela só com os pontos e 6 jogos. Só a "
+        "2004/05 está completa. Fonte que resolveria: o arquivo da Eritrean National Football Federation (ENFF) ou a "
+        "imprensa de Asmara (Eritrea Profile, Haddas Eritrea, Shabait).",
+        "Decisões do Guilherme (24/12, opção A em todas). Os rótulos são os das páginas da RSSSF (1994/95, 2001/02, "
+        "2002/03 e 2003/04 deduzidos do ano final da lista). 2006 entra com o campeão nacional (Al-Nasr de Keren), "
+        "sem o Central Region Championship (Adulis). Ficam fora 1994 e 2020 (campeão \"not known\"). 2024, 2025 e "
+        "2025/26 entram só com o Eritrean Club Championship, sem a Maekel League e sem o play-off de qualificação de "
+        "2026. O Red Sea é o Key Baher do eth-1 (o mesmo nome de exibição). A era colonial e os títulos \"as part of "
+        "Ethiopia\" ficam fora.",
+        "Tabelas conferidas com a soma dos jogos: 2004/05 e os dois grupos de 2025/26, os grupos fechando. Em 2004/05"
+        " a tabela não fecha consigo mesma (516 gols pró e 515 contra), e 6 linhas diferem só nos gols, sem terceira "
+        "fonte. 1995/96 e 1996/97 são tabelas dos jogos conhecidos: a de 1995/96 fecha em 8 das 9 linhas (o Awet tem "
+        "2 gols a mais), a de 1996/97 em todas. Em 2008 a linha do Al-Tahrir não soma (22 jogos, 21 resultados), a do"
+        " Mdlaw Megbi tem 1 ponto a menos, e o Ghedem e o Hintsa jogam com o Tesfa fora da tabela. Ficam sem vice "
+        "1995/96, 1996/97, 2006/07 e 2018/19 (tabelas do meio do campeonato). As Wikipédias fr e pt dão o Adulis em "
+        "2006 (a RSSSF e a en: Al-Nasr de Keren).",
+        "Artilheiros: nenhum ano (COD1-009: só os de duas fontes; a RSSSF dá o de 2025, sem outra fonte). Autores dos"
+        " gols só em 3 jogos de 2025/26; cartões, nenhum. Faltam 2 jogos dos grupos de 2025/26, sem resultado na "
+        "página (\"unk\").",
+        "Identidade a conferir: Key Baher = Red Sea = Keih Bahri e Asmara Brewery = Brewery = Asmara Bira/Berra/Beer,"
+        " os mesmos clubes do eth-1. Pelas notas: Al-Tahrir = Police; Awet = Eritrea Shoe Factories; Food Factory = "
+        "F.P.; Kinfi = Air Force = Haile Ayer; Mdlaw Megbi = Megbi; Al-Nasr de Keren = Alneser. Juntados pela grafia:"
+        " Edaga Hamus, Geza Banda (com o \"Geza Banda Centro\"), Akria e Akrai, Maitemenai, Adi Kieh, e o \"Anseba\" de "
+        "2025 e 2025/26 com o Anseba Sports Club. Separados o Denden (Asmara) e o Denden de Keren, e o \"Asmara\" "
+        "(2004/05) e o Asmara Brewery. O \"Debub\" e o \"Gash-Barka\" de 2025 têm nome de região. O ogol não tem a liga.",
     ],
 }
 

@@ -3142,3 +3142,75 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Chade (CHA).
+
+## Recado de fim de coleta — eri-1 — 24/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `eri-1` (Campeonato Eritreu), 25 edições de 1994/95 a 2025/26, todas com campeão; 338 jogos
+   (todos da RSSSF; 4 só com o vencedor, 1 abandonado, 1 empate sem placar); 924 gols, 17 com autor; 0 cartões; 46
+   clubes, todos novos na cópia do banco (2 deles já estão no `eth-1`, Key Baher e Asmara Brewery, com o mesmo nome de
+   exibição e o país ERI); artilheiros em nenhum ano (nenhum com duas fontes, como no COD1-009). Fontes: RSSSF (lista de
+   campeões, sem vice; as páginas de temporada: a temporada inteira só em 2004/05, tabelas e poucos jogos em 1995/96,
+   1996/97, 2006/07, 2008, 2009 e 2018/19, e os torneios nacionais de 2024, 2025 e 2025/26), Wikipédia (a lista de
+   campeões do artigo en, 2ª fonte do campeão; as listas fr e pt para conferir). O ogol não tem a liga, só a Taça da
+   Eritrea.
+2. **Commit:** o deste recado (`Coleta Eritreia (eri-1): 25 edições, 338 jogos`).
+3. **Teste de carga:** `eri-1: 25 edições, 338 jogos, 46 clubes novos -> OK` (numa cópia do banco de 16/12, que não
+   tem o `eth-1`; com o `eth-1` carregado antes, serão 44 clubes novos).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `eri-1` **depois do `eth-1`**; **país novo: ERI (Eritreia, CAF)**, pelo `competicao.json` (o `paises.csv`
+     do `eth-1` cria o mesmo código com o mesmo nome; conferir a bandeira). Key Baher e Asmara Brewery são os mesmos clubes
+     do `eth-1`: o pacote do país atualiza a cidade e a região (Asmara, Maekel);
+   - **temporadas**: os rótulos são os das páginas da RSSSF. São duas metades de 1994/95 a 2004/05 (as de 1994/95 e de
+     2001/02 a 2003/04 não têm página e foram deduzidas do ano final da lista). Depois vêm 2006, 2006/07 (jogos de maio a
+     outubro de 2007), o ano civil de 2008 a 2014, 2018/19, 2023, 2024, 2025 e 2025/26 (o torneio de agosto e setembro de
+     2026). Não há edição em 1994, de 2015 a 2018 nem de 2020 a 2022;
+   - **3 pontos por vitória** em todas as edições;
+   - **13 edições só com o campeão** (1994/95, 1997/98 a 1999/00, 2001/02 a 2003/04, 2006, 2010, 2011, 2013, 2014 e 2023)
+     e **10 com "jogos incompletos"**. Em 2000/01 e 2012 a classificação é só o campeão (`SO_CAMPEAO`);
+   - **classificação como a página traz**:
+     - 1995/96 e 1996/97: tabelas só dos jogos conhecidos;
+     - 2006/07 (jogos e pontos), 2009 (só o saldo), 2018/19 (só os pontos) e 2025 (só a posição): classificação
+       incompleta;
+     - 2008: a tabela final, com a linha do Al-Tahrir que não soma;
+     - **sem vice** em 1995/96, 1996/97, 2006/07 e 2018/19, porque a tabela é do meio do campeonato;
+     - `num_clubes` pelos participantes da página em 1997/98 a 2000/01, 2013 e 2024;
+   - **2024, 2025 e 2025/26**: o Eritrean Club Championship (grupos ou liga, semifinais, 3º lugar e final). As finais
+     de 2025 (0-0, 5-4) e de 2025/26 (empate sem placar, 4-3) foram decididas nos pênaltis.
+5. **Decisões tomadas:**
+   - o escopo e as 7 decisões do Guilherme (24/12, opção A);
+   - identidade pelas notas "aka": Key Baher = Red Sea = Keih Bahri; Asmara Brewery = Brewery = Asmara Bira/Berra/Beer;
+     Al-Tahrir = Police; Awet = Eritrea Shoe Factories; Food Factory = F.P.; Kinfi = Air Force = Haile Ayer; Mdlaw Megbi
+     = Megbi; Al-Nasr de Keren = Alneser;
+   - juntados pela grafia, sem nota: Edaga Hamus, Geza Banda (com o "Geza Banda Centro"), Akria e Akrai, Maitemenai, Adi
+     Kieh, e o "Anseba" de 2025 e 2025/26 com o Anseba Sports Club (Keren);
+   - separados: o Denden (Asmara) e o Denden de Keren; o "Asmara" (2004/05) e o Asmara Brewery;
+   - nomes com a cidade ou o país: Al-Nasr de Keren, Al-Hilal (Eritreia), LaSalle (Eritreia), City Center de Asmara e
+     Chemical de Asmara;
+   - 2025: o 3º e o 4º saem do jogo do 3º lugar; 2025/26: o pódio sai do mata-mata (`ORDEM_FINAL`);
+   - 1996/97: o jogo abandonado (`CORRIGE`); 2018/19: sem a data da notícia (`CONSERTA_TEXTO`); 2008: a tabela inteira
+     pelo `parcial`.
+
+   Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:**
+   - os jogos de quase todas as temporadas: só a 2004/05 está completa, e de 1994/95 a 2014 há quase só o campeão, fora
+     1995/96, 1996/97, 2006/07 e 2008;
+   - os vices de 1994/95 a 2003/04, 2006, 2010 a 2014 e 2023, e os das quatro edições sem vice;
+   - os 2 jogos sem resultado de 2025/26 ("unk");
+   - os anos sem campeão conhecido: 1994, 2015 a 2018 e 2020 a 2022;
+   - os autores dos gols (só 3 jogos de 2025/26) e os cartões.
+
+   Fonte que resolveria: o arquivo da Eritrean National Football Federation (ENFF) ou a imprensa de Asmara (Eritrea
+   Profile, Haddas Eritrea, Shabait).
+7. **Onde a revisão deve olhar primeiro:**
+   - 2004/05: a tabela não fecha consigo mesma (516 gols pró e 515 contra), e 6 linhas diferem só nos gols;
+   - 2008: a linha do Al-Tahrir tem 22 jogos e 21 resultados, a do Mdlaw Megbi tem 1 ponto a menos, e o "Ghedem" e o
+     "Hintsa", adversários do Tesfa, estão fora da tabela;
+   - 1995/96: o Awet tem 2 gols pró a mais na tabela;
+   - a identidade do "Anseba" de 2025 e 2025/26, do "Asmara" de 2004/05, do Kinfi (Air Force) e do "Debub" e do
+     "Gash-Barka" de 2025 (nomes de região, talvez seleções regionais);
+   - os rótulos deduzidos: 1994/95, 2001/02, 2002/03 e 2003/04.
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Eritreia (ERI).
