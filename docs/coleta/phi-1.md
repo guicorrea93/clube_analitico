@@ -34,8 +34,9 @@ tabela, às vezes num modelo à parte, e dos clubes, em `data/coleta/phi-1/wikip
 dos clubes e pelas notas da RSSSF: United City = Ceres-Negros (vendido em 2020 com a história; a RSSSF soma os 4
 títulos); Kaya-Iloilo = Kaya FC Makati; Loyola (Filipinas) = Meralco Manila (o artigo "F.C. Meralco Manila" é o do
 Loyola); Global Cebu = Global = Global Makati; Aguilas-UMak = Davao Aguilas; Mendiola 1991 = Valenzuela PB-Mendiola;
-Maharlika = Maharlika Manila = Maharlika Taguig; Cebu FC = Dynamic Herb Cebu; separados (a confirmar): Azkals
-Development Team (2020 e 2022/23) e Philippine Youth National Team (2024/25), os dois times de base da federação. A
+Maharlika = Maharlika Manila = Maharlika Taguig; Cebu FC = Dynamic Herb Cebu; separados: Azkals
+Development Team (2020 e 2022/23, um clube da federação) e Philippine Youth National Team (2024/25, a seleção de base;
+a Wikipédia: "similar to the previous Azkals Development Team"). A
 cidade de cada época vai na observação do clube (`clubes.csv`).
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2020: um empate dado, "awarded 0-0"); 2019: os 6 jogos

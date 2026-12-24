@@ -393,8 +393,9 @@ OBS_CLUBE = {
     "Mendiola 1991": "Mendiola FC 1991 (Manila e Cavite) até 2024/25; Valenzuela PB-Mendiola em Valenzuela em 2025/26",
     "Stallion Laguna": "o Stallion da UFL (Barotac Nuevo, Iloilo) mudou para Biñan (Laguna) em 2016",
     "Azkals Development Team": "o time de base da federação (PFF), em 2020 e 2022/23",
-    "Philippine Youth National Team": "a seleção de base da federação (PFF) na PFL de 2024/25; a RSSSF não confirma se é a "
-                                      "continuação do Azkals Development Team (a confirmar: ficam separados)",
+    "Philippine Youth National Team": "a seleção de base da federação (PFF) na PFL de 2024/25, à parte do Azkals "
+                                      "Development Team (o clube de 2020 a 2023; Wikipédia: \"similar to the previous "
+                                      "Azkals Development Team\")",
 }
 
 

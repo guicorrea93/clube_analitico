@@ -48,7 +48,11 @@ da RSSSF (rsssf/philchamp.html):
 - separados: o Azkals Development Team (2020 e 2022/23, o time de base da federação; "-." na tabela de 2022/23) e o
   Philippine Youth National Team (2024/25, a seleção de base da federação que o artigo da temporada chama de "PFF
   Developmental Team"): a RSSSF diz que "it is yet to be confirmed whether Philippine Youth National Team is a
-  continuation of the Azkals Development Team"; ficam dois clubes até alguma fonte confirmar (a confirmar).
+  continuation of the Azkals Development Team"; ficam dois clubes. Confirmado em 24/12/2026: o ADT era um clube
+  (fundado em 2020, "managed similar to a professional club") que saiu da PFL em 23/05/2023; o artigo da temporada de
+  2024/25 diz que a liga anunciou "the participation of the Philippine national youth team as the PFF Developmental
+  Team, similar to the previous Azkals Development Team", e o artigo da seleção sub-20 diz que ela jogou a PFL de
+  2024/25 como "PFF Youth National Team" (a seleção, e não o clube de 2020).
 
 País: todos PHI (nenhum convidado de fora na PFL).
 """
