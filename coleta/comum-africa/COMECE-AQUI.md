@@ -122,7 +122,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 45 | — | 147 | Lesoto (LES) | `les-1` | pronto |
 | 46 | — | 150 | República Centro-Africana (CTA) | `cta-1` | pronto |
 | 47 | — | 170 | Sudão do Sul (SSD) | `ssd-1` | pronto |
-| 48 | — | 179 | Maurício (MRI) | `mri-1` |  |
+| 48 | — | 179 | Maurício (MRI) | `mri-1` | pronto |
 | 49 | — | 180 | Chade (CHA) | `cha-1` |  |
 | 50 | — | 186 | Eritreia (ERI) | `eri-1` |  |
 | 51 | — | 194 | São Tomé e Príncipe (STP) | `stp-1` |  |
@@ -178,7 +178,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `eth-1` Etíope | 80 (1944–2025/26) | 5.175 | 75 | "Coleta Etiópia (eth-1)..." (23/12; teste OK) | sim (23/12) |
 | `les-1` Lesotiano | 56 (1970–2025/26) | 3.667 | 55 | "Coleta Lesoto (les-1)..." (23/12; teste OK) | sim (23/12) |
 | `cta-1` Centro-Africano | 52 (1968–2024/25) | 1.041 | 37 | "Coleta República Centro-Africana (cta-1)..." (24/12; teste OK) | sim (24/12) |
-| `ssd-1` Sul-Sudanês | 10 (2013–2025/26) | 493 | 49 | pronto em 24/12, sem commit (teste de carga OK) | não |
+| `ssd-1` Sul-Sudanês | 10 (2013–2025/26) | 493 | 49 | "Coleta Sudão do Sul (ssd-1)..." (24/12; teste OK) | sim (24/12) |
+| `mri-1` Mauriciano | 82 (1935–2025/26) | 2.767 | 51 | pronto em 24/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -347,7 +348,13 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     edições, todas com campeão; ficam fora o torneio não oficial de 2011/12, 2012, 2016, 2020 a 2022 e a 2026/27; até
     2024 só a fase nacional entre os campeões regionais; 2013, 2014 e 2015 com os jogos que houver; rótulos da RSSSF,
     com a 2025 de dez/2024 a mai/2025; clubes de Abyei com país SSD). Pacote pronto em 24/12 (teste de carga OK; recado
-    no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
+    no fim de `docs/coleta/pedidos-africa.md`); no GitHub (50806483).
+13ai. `mri-1` (Maurício): escopo aprovado pelo Guilherme em 24/12, opção A em todas as decisões. São 82 edições, de 1935
+    a 2025/26: 80 com campeão (81 títulos; 1957 é dividido entre o FC Dodo e os Faucons) e 2019/20 e 2020/21 sem campeão
+    (Covid-19). A era colonial entra. Ficam fora os anos sem competição (1970 inclusive), 2000, 2021/22, a 2026/27 e os
+    play-offs de acesso. De 1935 a 1996/97 quase só há o campeão ou a tabela final. Os clubes refeitos na reorganização
+    de 2000 ficam separados dos de antes. Pacote pronto em 24/12 (teste de carga OK; recado no fim de
+    `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -605,6 +612,45 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Maurício (`mri-1`):**
+- **Escopo (pesquisa de 24/12; o Guilherme aprovou em 24/12):** o campeonato de Maurício (First Division, Super League, Premier League, Barclays League) desde 1935, como a lista da RSSSF (`tablesm/maurichamp.html`, "Number of Titles (81 of which 1 shared)") e as Wikipédias en, fr e pt, que dão os mesmos campeões. São 82 edições: 80 com campeão e 2019/20 e 2020/21 sem campeão. Temporadas como os rótulos da lista: ano civil de 1935 a 1976; duas metades de 1976/77 a 1998/99; 2001 (de nov/2000 a set/2001, com `ano_inicio` 2000), 2002 e 2003; duas metades de 2003/04 a 2008/09; 2010 e 2011; duas metades de 2011/12 a 2022/23; 2024; 2024/25 e 2025/26. Ficam fora as copas, a 2ª divisão, Rodrigues e as ligas regionais.
+- **Decisões do Guilherme (24/12, opção A em todas):**
+  - a era colonial entra (a mesma liga desde 1935);
+  - 1957 entra com os dois campeões (`CO_CAMPEOES` no `ler_rsssf.py`, coluna `co_campeao`, sem vice);
+  - 1970 ("no competition (other source: FC Dodo)") fica fora, como os outros anos sem competição, 2000 e 2021/22;
+  - 2019/20 e 2020/21 entram sem campeão (`Edicao.cancelada`), com a tabela da interrupção;
+  - os clubes refeitos na reorganização de 2000 ficam separados dos de antes;
+  - o Maurice Espoir (sub-21) e o CTNFB sub-19 (2010) entram como clubes;
+  - 2007/08 fica sem os jogos do Olympique de Moka (`ANULA_CLUBE`);
+  - a RSSSF é a base dos jogos e o ogol serve para conferir.
+
+  Pela regra da moz-1, ficam fora os play-offs de acesso com clubes da 2ª divisão (1997/98, 2004/05, 2005/06 e 2014/15, pelos `trechos`); em 2004/05 os rebaixados vão por `SITUACAO_FIXA`.
+- **O que cada período traz:**
+  - de 1935 a 1981/82 e nas temporadas sem página só há o campeão da lista (46 edições, com `num_clubes` vazio);
+  - 1982/83 tem só a ordem e os pontos (`Edicao.parcial`);
+  - 1985/86 e 1993/94 têm um jogo cada (`SO_CAMPEAO`; o vice de 1985/86 vem da página por `VICE_PAGINA`);
+  - 1988/89, 1990/91, 1992/93, 1994/95 a 1996/97, 2011 e 2011/12 têm só a tabela (`Edicao.tabelas`);
+  - 1997/98 tem a 1ª fase só com as rodadas 1 a 7 e a tabela só com jogos e pontos (classificação incompleta), e o topo vem pela Super League (`ORDEM_FINAL`, aplicado também no `parcial_class`).
+- **Pontos:** 2 por vitória até 1993/94 e 3 de 1994/95 em diante. Os pontos de 1994/95 não fecham com nenhum sistema; a observação vem do `OBS_AJUSTE`.
+- **Casos especiais:**
+  - 2001: duas tabelas; a divulgada é a classificação (`TABELAS_CLASS`);
+  - 2004/05 e 2005/06: a Super League dá do 1º ao 8º e a fase preliminar do 9º ao 12º (`TABELAS_CLASS`);
+  - 2015/16: o 5-0 abandonado que valeu entra por `CORRIGE`;
+  - divergências pequenas sem terceira fonte em 2002, 2003, 2005/06 e 2006/07, explicadas em `EXPLICACOES`.
+- **Identidade** pela lista e pelas notas da mauri01 (ver `clubes_mri.py`):
+  - Cadets Club = Hindu Cadets; Scouts Club = Muslim Scouts Club;
+  - os clubes de depois de 2000 ficam separados dos de antes, menos os que não mudaram de nome: US Beau-Bassin/Rose Hill, Maurice Espoir e Faucon Flacq SC (= Faucon SC de Curepipe = Faucon Noir), este separado dos Faucons de 1949 a 1958;
+  - nome genérico leva a cidade ou o país: "Police Club de Port-Louis", "Garrison (Maurício)".
+- **ogol** ("Campeonato das Maurícias", `ogol.com.br/competicao/campeonato-das-mauricias`): as edições com jogos são de 2016/17 em diante, sem a 2019/20 (`ROTULO` no `baixar_ogol.py`; os rótulos não seguem a RSSSF: "2023/24" é a 2024, "2025" é a 2024/25). O que ele tem de diferente:
+  - devolve páginas de outra competição; o canonical é conferido e o download repete com pausa;
+  - troca o mando em 4 jogos (2016/17 e 2024);
+  - dá a data marcada dos jogos adiados (2017/18 e 2018/19) e o ano anterior em 5 jogos de 2017/18, que são casados pelo 3º passo do `outras_fontes`;
+  - em 2024/25 dá 0-0 em 11 jogos e o placar ao contrário em 5 (`EXPLICACOES`).
+- **Wikipédia:**
+  - a lista "Previous winners" do artigo en "Mauritian Premier League" é a 2ª fonte do campeão e bate em 80 de 80;
+  - a lista "Top goalscorers" dá os artilheiros com duas fontes em 10 anos (`ARTILHEIROS_2`);
+  - os artigos de temporada en (2010, 2011, 2015/16 a 2018/19) e fr (1982/83 a 2025/26, tabelas "Foot classement") são a 3ª fonte da tabela.
 
 **Sudão do Sul (`ssd-1`):**
 - **Escopo (pesquisa de 24/12; o Guilherme aprovou em 24/12, opção A em todas as decisões):** o campeonato nacional
@@ -1855,6 +1901,30 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Maurício):**
+- A lista (`tablesm/maurichamp.html`) vai de 1935, mas só há páginas de temporada de 1982/83 em diante, e com lacunas: 1983/84, 1984/85, 1986/87, 1987/88, 1989/90 e 1991/92 não têm página (os nomes sem link dão 404). As páginas de 2010 a 2014/15 vêm em UTF-16 com BOM; o `linhas()` tira o "﻿".
+- **Onde a 1ª divisão começa:** no título. Os títulos são estes:
+  - '"Miko" Super League' em 1997/98 e 1998/99. Em 1997/98 esse título é a 1ª fase, e a "Super League" sozinha é a fase final dos 4 primeiros;
+  - "WORLD Super League" em 1994/95;
+  - "Allsport Premier League 2002";
+  - "Premier League 2003" a "Premier League 2025/26";
+  - "Barclays League 2010" a "Barclays League 2012/13".
+
+  De 2010 em diante o topo repete os títulos num índice; vale o último dos 40 primeiros.
+- **Onde acaba:** em "Cup Tournaments", "Cups 2004", "Cup Final", "State Bank 2nd Division", "National Division", "Rodrigues", "Regional Leagues" ou "Allocation of home grounds".
+- **2001:** a página começa com a temporada de 2000 marcada (a 1ª rodada sem placar) e repete as duas tabelas no topo. O trecho começa no "Round 1" de novembro de 2000.
+- **"AS Port-Louis 2000" numa linha de tabela:** o "2000" era lido como número da tabela e a tabela se partia em duas. Ele vira "Dois Mil" só na linha da tabela e volta no `ler()`.
+- **Linhas que o leitor lia errado:**
+  - "3,Cadets Club" (1995/96) e " 5 Cadets Club" sem o ponto (1997/98) vão pelo `CONSERTA_TEXTO`;
+  - a tabela da 1ª fase de 1997/98 só tem jogos e pontos ("14  -  28") e é lida como classificação incompleta;
+  - "Rounds 8-14 missing" era lido como jogo e sai pelo `IGNORAR`;
+  - "record at withdrawal:" (2007/08) era lido como tabela de um clube só e sai;
+  - a nota em minúscula "promotion/relegation league" (2004/05) virava título de fase; o padrão agora é sensível a maiúsculas.
+- **Outras marcas:**
+  - 2008/09 usa o travessão no placar ("1–0");
+  - "ann" é o jogo anulado;
+  - em 2007/08 a tabela traz entre colchetes os resultados anulados contra o Moka ("[3-0]"), e os jogos dele depois da desistência vêm como "n/p".
 
 **RSSSF (Sudão do Sul):**
 - As páginas de temporada (`tablesz/zsoed2011.html` a `zsoed2027.html`) levam o número do ano em que a temporada

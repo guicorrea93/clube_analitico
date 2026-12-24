@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 493 (487 com placar); **gols:** 1681; **gols com autor:** 7 (0%); **cartões:** 0.
 - **Clubes:** 49; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 10 edições; **tabelas publicadas guardadas para conferência:** 91 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 50806483.
 - **Observação da competição:** Campeonato nacional do Sudão do Sul de 2013 a 2025/26, como a lista de campeões da RSSSF: 10 campeões. Até 2024, a fase nacional entre os campeões regionais (sem as ligas regionais); de 2025 em diante, a South Sudan Premier League. O torneio não oficial de 2011/12 e os anos sem campeonato nacional (2012, 2016, 2020 a 2022) ficam de fora. Em 2013, 2014 e 2015, só parte dos jogos (em 2015, só a final).
 
 ## 2. Edições, fontes e regras

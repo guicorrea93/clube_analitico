@@ -1,0 +1,90 @@
+{{Infobox football league season
+| image = 
+| name = [[Mauritian Premier League]]
+| season = 2018–19
+| champions = [[Pamplemousses SC]]
+| promoted = 
+| relegated = [[AS Quatre Bornes]] <br> [[AS Rivière du Rempart]]
+| relegation = 
+| continental_cup1 = [[2019–20 CAF Champions League|Champions League]]
+| continental_cup1_qualifiers = [[Pamplemousses SC]]
+| continental_cup2 = [[2019–20 CAF Confederation Cup|Confederation Cup]]
+| continental_cup2_qualifiers = [[Bolton City Youth Club|Roche-Bois Bolton City]]
+| top_goalscorer = 
+| biggest_home_win = 
+| biggest_away_win = 
+| highest_scoring = 
+| matches = 
+| goals = 
+| longest_winning_run = 
+| longest_unbeaten_run = 
+| longest_winless_run = 
+| longest_losing_run = 
+| prev_season = [[2017–18 Mauritian Premier League|2017–18]]
+| next_season = [[2019–20 Mauritian Premier League|2019–20]]
+| updated = 
+}}
+
+The '''2018–19 Mauritian Premier League''' is the 39th season of the [[Mauritian Premier League]], the top flight for [[association football|football]] league in [[Mauritius]]. The league would be contested by the top eight teams from the 2017–18 season as well as the two clubs promoted from the [[Mauritian National First Division|National First Division]], [[AS de Vacoas-Phoenix|Vacoas-Phoenix]] and [[AS Rivière du Rempart|Rivière du Rempart]]. They replaced the two teams that were relegated to the [[2018-19 Mauritian National First Division|National First Division]], [[Entente Boulet Rouge-Riche Mare Rovers]] and [[Chebel Citizens SC]]
+
+The season began on 23 November 2018 and concluded on 27 April 2019. [[Pamplemousses SC]] won the league championship and qualified for the [[2019-20 CAF Champions League]] qualifying round. [[Bolton City Youth Club|Roche-Bois Bolton City]] qualified for the [[2019-20 CAF Confederation Cup]] through winning the [[2019 Mauritius Cup]]. [[AS Rivière du Rempart]] and [[AS Quatre-Bornes]] were relegated to the [[2019-20 Mauritian National First Division|National First Division]].<ref>{{cite web |url=https://www.rsssf.org/tablesm/mauri2019.html |title=Mauritius 2018/19 |last1=Schöggl |first1=Hans |last2=Stokkermans |first2=Karel |date=29 May 2019 |website=[[Rec.Sport.Soccer Statistics Foundation]] |archive-url=https://web.archive.org/web/20190727090409/http://www.rsssf.com/tablesm/mauri2019.html |archive-date=27 July 2019 |url-status=live |access-date=5 August 2019}}</ref>
+
+==League table==
+<onlyinclude><!--To include this table in a page, use
+{{:2018–19 Mauritian Premier League|transcludesection=League table}}
+-->{{#invoke:Sports table|main|style=WDL
+|section=League table
+|source=[https://www.soccerway.com/mauritius/super-league-2018-2019/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=PAM |team2=RBC |team3=AVP |team4=APL |team5=PRN |team6=SSC |team7=LCS |team8=CDJ |team9=ARR |team10=AQB
+
+<!--Update team results here and then (if needed) positions above-->
+|update=complete
+|win_APL=6  |draw_APL=7 |loss_APL=5  |gf_APL=21 |ga_APL=19 |status_APL=  <!-- AS Port-Louis 2000 -->
+|win_AQB=1  |draw_AQB=5 |loss_AQB=12 |gf_AQB=7  |ga_AQB=40 |status_AQB=R <!-- AS Quatre Bornes -->
+|win_ARR=5  |draw_ARR=2 |loss_ARR=11 |gf_ARR=20 |ga_ARR=45 |status_ARR=R <!-- AS Rivière du Rempart -->
+|win_AVP=7  |draw_AVP=7 |loss_AVP=4  |gf_AVP=24 |ga_AVP=19 |status_AVP=  <!-- AS de Vacoas-Phoenix -->
+|win_CDJ=5  |draw_CDJ=5 |loss_CDJ=8  |gf_CDJ=19 |ga_CDJ=20 |status_CDJ=  <!-- Cercle de Joachim SC -->
+|win_LCS=6  |draw_LCS=4 |loss_LCS=8  |gf_LCS=30 |ga_LCS=33 |status_LCS=  <!-- La Cure Sylvester SC -->
+|win_PAM=11 |draw_PAM=6 |loss_PAM=1  |gf_PAM=41 |ga_PAM=11 |status_PAM=C <!-- Pamplemousses SC -->
+|win_PRN=6  |draw_PRN=6 |loss_PRN=6  |gf_PRN=29 |ga_PRN=29 |status_PRN=  <!-- Petite Rivière Noire FC -->
+|win_RBC=10 |draw_RBC=6 |loss_RBC=2  |gf_RBC=33 |ga_RBC=11 |status_RBC=Q <!-- Roche-Bois Bolton City -->
+|win_SSC=6  |draw_SSC=6 |loss_SSC=6  |gf_SSC=26 |ga_SSC=23 |status_SSC=  <!-- Savanne SC -->
+
+<!--Update team qualifications here (defined below)-->
+|result1=CCL |result2=CCC |result9=REL |result10=REL
+
+<!--Team definitions (wikilinks in table)-->
+|name_APL=[[AS Port-Louis 2000]]
+|name_AQB=[[AS Quatre Bornes]]
+|name_ARR=[[AS Rivière du Rempart]]
+|name_AVP=[[AS de Vacoas-Phoenix]]
+|name_CDJ=[[Cercle de Joachim SC]]
+|name_LCS=[[La Cure Sylvester SC]]
+|name_PAM=[[Pamplemousses SC]]
+|name_PRN=[[Petite Rivière Noire FC]]
+|name_RBC=[[Bolton City Youth Club|Roche-Bois Bolton City]]
+|name_SSC=[[Savanne SC]]
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CCL=green1 |text_CCL={{nowrap|Qualification for [[2019–20 CAF Champions League|Champions League]]}}
+|col_CCC=blue1  |text_CCC={{nowrap|Qualification for [[2019–20 CAF Confederation Cup|Confederation Cup]]}}
+|col_REL=red1   |text_REL=Relegation to National First Division
+
+|note_res_CCC=Roche-Bois Bolton City are [[2019 Mauritius Cup|Mauritius Cup]] winners.
+}}</onlyinclude>
+
+==References==
+{{reflist}}
+
+{{Mauritian League}}
+{{2018 in African football (CAF)}}
+{{2018–19 in African football (CAF)}}
+
+{{DEFAULTSORT:2018-19 Mauritian Premier League}}
+[[Category:Mauritian Premier League seasons]]
+[[Category:2018–19 in African association football leagues|Mauritius]]
+[[Category:2018 in Mauritian football|Prem]]
+[[Category:2019 in Mauritian football|Prem]]

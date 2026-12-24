@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1", "lbr-1", "eth-1", "les-1", "cta-1", "ssd-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1", "lbr-1", "eth-1", "les-1", "cta-1", "ssd-1", "mri-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi", "lbr-1": "lbr", "eth-1": "eth", "les-1": "les", "cta-1": "cta", "ssd-1": "ssd"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi", "lbr-1": "lbr", "eth-1": "eth", "les-1": "les", "cta-1": "cta", "ssd-1": "ssd", "mri-1": "mri"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -1007,6 +1007,35 @@ PENDENCIAS: dict[str, list[str]] = {
         "Renk; Al-Malakia de Juba e Al-Malakia de Torit; Imatong de Torit e de Melut; Tahrir de Yambio e de Melut. O "
         "ogol junta o Aweil Star (2017) com o Aweil United (2019) e o Al-Merikh de Abyei (2017) com o Abyei City "
         "(2019); aqui eles ficam separados. Em 2019 o ogol põe 0-0 num jogo sem resultado na RSSSF.",
+    ],
+    "mri-1": [
+        "1935 a 1996/97 pela lista de campeões e pelas poucas páginas de temporada da RSSSF: só o campeão em 46 "
+        "edições (1935 a 1981/82, 1983/84, 1984/85, 1986/87, 1987/88, 1989/90 e 1991/92); 1985/86 e 1993/94 com um "
+        "jogo só; só a ordem e os pontos em 1982/83; só a tabela final em 1988/89, 1990/91, 1992/93 e de 1994/95 a "
+        "1996/97 (e em 2011 e 2011/12); 1997/98 só com as rodadas 1 a 7 da 1ª fase (de 14). Fonte que resolveria: o "
+        "arquivo da Mauritius Football Association ou a imprensa de Port Louis (L'Express, Le Mauricien).",
+        "Decisões do Guilherme (24/12, opção A em todas): a era colonial entra (desde 1935); 1957 com o FC Dodo e os "
+        "Faucons (co_campeao, sem vice); 1970 fica fora (\"other source: FC Dodo\"), como os outros anos sem "
+        "competição, 2000 e 2021/22; os rótulos da lista (2001 = nov/2000 a set/2001; 2024); 2019/20 e 2020/21 sem "
+        "campeão, com a tabela da interrupção; os clubes refeitos na reorganização de 2000 separados dos de antes; "
+        "Maurice Espoir e CTNFB sub-19 como clubes; 2007/08 sem os jogos do Olympique de Moka. Ficam fora também os "
+        "play-offs de acesso de 1997/98, 2004/05, 2005/06 e 2014/15.",
+        "Tabelas conferidas com a soma dos jogos em 27 tabelas: 22 fecham. Em 2002, 2003, 2005/06 e 2006/07 ficam "
+        "divergências pequenas, sem terceira fonte (a tabela da Wikipédia fr é a da RSSSF). Em 2001 a tabela "
+        "divulgada, que é a classificação, difere da dos resultados conhecidos em 7 linhas; a página marca com \"?\" os"
+        " placares alternativos que explicam quase tudo. 1994/95: os pontos da tabela não fecham com nenhum sistema.",
+        "Artilheiros com duas fontes em 10 anos (COD1-009: 1992/93, 1996/97, 2001 a 2004/05 e 2006/07 a 2008/09). "
+        "Ficam de fora 2005/06 (a lista da RSSSF é só da fase preliminar) e 2014/15 (RSSSF: Sewram Gobin, 26; "
+        "Wikipédia: Ashley Nazira, 18); de 2010 em diante só a Wikipédia tem. Autores dos gols só de 2006/07 a 2010; "
+        "cartões, nenhum.",
+        "Identidade a conferir: Cadets Club = Hindu Cadets; Scouts Club = Muslim Scouts Club. Os clubes de depois de "
+        "2000 ficam separados dos de antes: Olympique de Moka x Sunrise Flacq United; Curepipe Starlight SC x "
+        "Curepipe Cosmos e Curepipe SC; Grand Port United x Mahébourg United; AS Port-Louis 2000 x Roche Bois Boy "
+        "Scouts e Entente RBBS/St. Martin. Faucon Flacq SC = Faucon Noir (1995/96 e 1996/97; a Wikipédia fr põe esse "
+        "nome em 1997/98) = Faucon SC (Curepipe), separado dos Faucons de 1949 a 1958. O La Cure Waves, campeão de "
+        "2025/26, fica separado do La Cure Sylvester SC. O ogol troca o mando em 4 jogos (2016/17 e 2024), dá 0-0 em "
+        "11 jogos e o placar ao contrário em 5 jogos de 2024/25, e dá as datas marcadas dos jogos adiados de 2017/18 "
+        "e 2018/19.",
     ],
 }
 

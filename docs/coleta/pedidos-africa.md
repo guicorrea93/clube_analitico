@@ -3037,3 +3037,55 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Sudão do Sul (SSD).
+
+## Recado de fim de coleta — mri-1 — 24/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `mri-1` (Campeonato Mauriciano), 82 edições de 1935 a 2025/26: 80 com campeão (81 títulos, com 1957 dividido entre o FC Dodo e os Faucons) e 2019/20 e 2020/21 sem campeão (abandonadas pela Covid-19 e anuladas). São 2.767 jogos, todos da RSSSF: 15 decididos fora de campo, 2 só com o vencedor, 23 anulados ou não jogados (22 deles do Olympique de Moka em 2007/08) e 13 abandonados. Há 8.058 gols, 1.360 com autor (de 2006/07 a 2010 e o jogo de 1993/94), e 0 cartões. São 51 clubes, todos novos. Os artilheiros entram em 10 anos, só os de duas fontes, como no COD1-009. Fontes:
+   - RSSSF: a lista de campeões (sem vice) e as páginas de temporada de 1982/83 a 2025/26. Até 1996/97 há só a tabela final ou o campeão, 1997/98 tem metade da 1ª fase, e de 1998/99 em diante há a temporada inteira, menos 2011 e 2011/12, que só têm a tabela;
+   - ogol (Campeonato das Maurícias): os jogos de 2016/17 a 2025/26, sem a 2019/20, para conferir (794 jogos casados);
+   - Wikipédia: a lista de campeões e a de artilheiros do artigo en "Mauritian Premier League", e os artigos de temporada en e fr como 3ª fonte da tabela.
+2. **Commit:** o deste recado (`Coleta Maurício (mri-1): 82 edições, 2.767 jogos`).
+3. **Teste de carga:** `mri-1: 82 edições, 2767 jogos, 51 clubes novos -> OK` (numa cópia do banco de 16/12).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `mri-1`. **País novo: MRI (Maurício, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas:** ano civil de 1935 a 1976; duas metades de 1976/77 a 1998/99; 2001 (de novembro de 2000 a setembro de 2001, com `ano_inicio` 2000), 2002 e 2003; duas metades de 2003/04 a 2008/09; 2010 e 2011; duas metades de 2011/12 a 2022/23; 2024; 2024/25 e 2025/26. Não há edição de 1940, 1941, 1943, 1952, 1956, 1960, 1969, 1970, 2000 nem 2021/22;
+   - **2 pontos por vitória até 1993/94**, 3 de 1994/95 em diante. Os pontos da tabela de 1994/95 não fecham com nenhum sistema: vão no `ajuste_pontos`, com a observação;
+   - **1957, título dividido:** coluna `co_campeao` (Faucons), sem vice (D-07);
+   - **46 edições só com o campeão** (`num_clubes` vazio), 8 só com a tabela final, e 1982/83 só com a ordem e os pontos. **3 edições com "jogos incompletos"**: 1985/86 e 1993/94 têm um jogo cada, e 1997/98 tem metade da 1ª fase, com o topo da classificação pela Super League dos 4 primeiros;
+   - **2019/20 e 2020/21:** sem campeão, com a tabela da interrupção;
+   - **2004/05 e 2005/06:** fase preliminar e "Fase final" (a Super League dos 8 primeiros);
+   - **2007/08:** o Olympique de Moka fica no fim da classificação com 0 jogos, porque teve os resultados anulados.
+5. **Decisões tomadas:**
+   - o escopo e as decisões do Guilherme (24/12, opção A em todas);
+   - pela regra da moz-1, ficam fora os play-offs de acesso e rebaixamento com clubes da 2ª divisão (1997/98, 2004/05, 2005/06 e 2014/15). Em 2004/05 o Sodnac e o AS Rivière du Rempart ficam como rebaixados por `SITUACAO_FIXA`;
+   - identidade pela lista e pelas notas da RSSSF:
+     - um clube só: Cadets Club = Hindu Cadets; Scouts Club = Muslim Scouts Club; US Beau-Bassin/Rose Hill, de antes e de depois de 2000; Maurice Espoir; Faucon Flacq SC = Faucon SC (Curepipe) de 1997/98 = Faucon Noir de 1995/96 e 1996/97 (a Wikipédia fr chama o de 1997/98 de Faucon Noir);
+     - separados: os clubes refeitos na reorganização de 2000 e os de antes (Olympique de Moka x Sunrise Flacq United, Curepipe Starlight SC x Curepipe Cosmos e Curepipe SC, Grand Port United x Mahébourg United, AS Port-Louis 2000 x Roche Bois Boy Scouts e Entente RBBS/St. Martin); os Faucons de 1949 a 1958 e o Faucon Flacq SC; o La Cure Waves e o La Cure Sylvester SC;
+   - nome com cidade ou país: Police Club de Port-Louis, Racing Club de Quatre Bornes, Young Tigers de Saint-Pierre, Étoile de l'Ouest de Bambous, Garrison (Maurício), Cadets United (Maurício) e Saint Martin (Maurício);
+   - 2001: a classificação é a tabela divulgada ("Reported Table");
+   - 2015/16: o 5-0 abandonado aos 67' valeu ("result apparently stood");
+   - o "Stéphan Praxis" da RSSSF (2003/04 e 2004/05) é o Praxis Rabemananjara.
+
+   Nada espera o Guilherme nesta liga. A junção do Faucon Noir fica para a revisão (item 7).
+6. **O que não deu para coletar:**
+   - os jogos e as tabelas de 1935 a 1981/82 e das temporadas sem página até 1993/94 (só o campeão);
+   - vitórias, empates e gols de 1982/83;
+   - os jogos de 1988/89 a 1996/97, de 2011 e de 2011/12 (só a tabela);
+   - as rodadas 8 a 14 de 1997/98 e os gols da 14ª rodada da Super League de 2005/06;
+   - quase todos os autores fora de 2006/07 a 2010, e os cartões;
+   - os artilheiros de 2010 em diante, que só a Wikipédia tem.
+
+   Fonte que resolveria: o arquivo da Mauritius Football Association ou a imprensa de Port Louis (L'Express, Le Mauricien).
+7. **Onde a revisão deve olhar primeiro:**
+   - 1994/95: os pontos da tabela não fecham;
+   - 2001: as duas tabelas e os placares marcados com "?";
+   - 2002, 2003, 2005/06 e 2006/07: divergências pequenas sem terceira fonte;
+   - 1997/98: os números da classificação são os da 1ª fase;
+   - a identidade na reorganização de 2000 e a do Faucon Flacq SC (Faucon Noir, Faucon SC de Curepipe), e os Faucons de 1949 a 1958, que a Wikipédia en liga ao Faucon Flacq SC;
+   - 2024/25: o ogol dá o placar ao contrário em 5 jogos;
+   - 2014/15: o artilheiro diverge.
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Maurício (MRI).
