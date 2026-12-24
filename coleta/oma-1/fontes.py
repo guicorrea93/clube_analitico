@@ -7,7 +7,8 @@ da lista de campeões da RSSSF ("1975/76", "1999/00", "2025/26").
   Playoff" (1998/99) na fase "Desempate do 2º lugar". Os abandonados sem placar dado ("abd") ficam de fora;
 - rsssf_tabelas(tp): a tabela final da liga (a de mais jogos da página; a "Halfway Table" tem menos), com as notas entre
   colchetes tiradas da observação;
-- ogol(tp): jogos do calendário do ogol (de 2016/17 em diante; só a liga; sem os sem placar);
+- ogol(tp): jogos do calendário do ogol (de 2016/17 em diante; só a liga; sem os sem placar), com a hora de Omã (o
+  ogol dá a de Brasília; hora_local);
 - wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
 """
 from __future__ import annotations
@@ -19,7 +20,9 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
+sys.path.insert(1, str(AQUI.parent / "comum-asia"))
 import ler_rsssf  # noqa: E402
+from ogol import hora_local  # noqa: E402
 import wiki  # noqa: E402
 from clubes_oma import clube  # noqa: E402
 from explicacoes import OGOL_CORRIGE, SEM_DATA_RODADA  # noqa: E402
@@ -145,8 +148,12 @@ def ogol(tp: str) -> list[dict]:
         if not FASE_OGOL.match(o.get("fase") or "") or o.get("gols_mandante") is None:
             continue
         m, v = _co(o["mandante"], tp), _co(o["visitante"], tp)
+        # Hora: o ogol dá a de Brasília; vai na de Omã (UTC+4). Conferido em 24/12/2026: em 2025/26, a mesma hora em
+        # UTC em 123 de 136 jogos do transfermarkt e em 98 de 99 do Soccerway; em 2022/23, em 102 de 103 do Soccerway.
+        # As horas de 2025/26 ficam entre 16:40 e 22:30 (antes, entre 09:40 e 15:30).
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"],
-                           o["data"], "ogol", f"ogol:{o['id']}", hora=o.get("hora"), rodada=o.get("rodada"),
+                           o["data"], "ogol", f"ogol:{o['id']}", hora=hora_local(o["data"], o.get("hora"), "Asia/Muscat"),
+                           rodada=o.get("rodada"),
                            secao=o.get("fase")))
     return saida
 
