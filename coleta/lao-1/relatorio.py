@@ -39,7 +39,8 @@ Fora: 2009 (a liga 2008/09 foi cancelada pela preparação dos Jogos do Sudeste 
 LFF Cup, os Jogos Nacionais, menos o de 2000), a 2ª divisão e a 2026/27 (em andamento).
 
 Do agente: Vientiane FC = Vientiane Capital (2010, 2011; a RSSSF usa os dois nomes para o mesmo clube em 2011, e a
-Wikipédia trata os dois como um só, o "Vientiane Capital F.C."; a confirmar, porque o escopo os separava); 2001 é a
+Wikipédia trata os dois como um só, o "Vientiane Capital F.C.", com os títulos de 2005 e 2006; confirmado em 24/12/2026,
+contra o escopo, que os separava); 2001 é a
 National Club Championship (a final de 22/03, Banks 3-1 Ministry of the Interior, e o pódio); a 14ª rodada de 2023 foi em
 2 de julho (a RSSSF dá 2 de abril; `explicacoes.CONSERTA_TEXTO`).
 
@@ -66,12 +67,12 @@ em 2004, 2019, 2020 e 2025/26; os artigos dos clubes, em `data/coleta/lao-1/wiki
 Viengchanh, e não Mazda Laos GB); com o "(Laos)" onde o nome já existe no banco (Eastern Star (Laos), Education Ministry
 (Laos)). Identidade pela regra D-29 a (motivos no `coleta/lao-1/clubes_lao.py`): Lao Army = Army = Army FC; Bank of Laos =
 Bank = Banks; Yotha = MCTPC = Telecom and Transportation = MPWT; Lao Police = National Public Security = MPS = Police;
-Vientiane FC = Vientiane Capital (a confirmar); Ministry of Information and Culture = National Radio = Lao Journalists'
+Vientiane FC = Vientiane Capital; Ministry of Information and Culture = National Radio = Lao Journalists'
 Association; Lanexang United = Lao Lane Xang = Laolangxang = Lanexang Intra; FC Chanthabouly = Lao Toyota; National
 University of Laos = NUoL/NUOL; Pheuanphatthana = Friends Development; Savan United = Savannakhet FC (2014) = Savan FC;
 SHB Vientiane = SHB Champasak; Champasak Avenir = IDSEA Champasak United = Champasak FC; Viengchanh = Mazda Laos GB; Master
 7 = BIS Master. À parte: Vientiane Municipality (2000 a 2003), CSC Champa (2016; a RSSSF diz que é o SHB, a Wikipédia
-que o SHB se desfez), Savannakhet FC (2025/26), TIP Savan, Vientiane United, Vientiane FT, Luang Prabang United (2018) e
+e o ZNews de 20/03/2016 que o SHB parou depois de 2015), Savannakhet FC (2025/26), TIP Savan, Vientiane United, Vientiane FT, Luang Prabang United (2018) e
 Luang Prabang FC (2022 em diante), Education Team (1995) e as seleções de província (Savannakhet Province, Pakse,
 Sayaboury Province, Khammouan Province, Champasak Province).
 
