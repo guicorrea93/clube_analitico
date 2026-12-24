@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1", "lbr-1", "eth-1", "les-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1", "lbr-1", "eth-1", "les-1", "cta-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi", "lbr-1": "lbr", "eth-1": "eth", "les-1": "les"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi", "lbr-1": "lbr", "eth-1": "eth", "les-1": "les", "cta-1": "cta"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -960,6 +960,28 @@ PENDENCIAS: dict[str, list[str]] = {
         "LMPS (a Wikipédia en liga um ao outro); o ACE Maseru, que o ogol chama de \"Arsenal Maseru\" com o código do "
         "Arsenal (2023/24 e 2024/25). O ogol erra o ano de várias datas (2017/18 a 2022/23) e troca o mando em 3 "
         "jogos.",
+    ],
+    "cta-1": [
+        "1968 a 1992 e 1995 a 1998 pela lista da RSSSF: só o campeão, ou o topo da tabela em 1981, 1982 e 1984. De "
+        "1999 a 2019/20, parte dos jogos (de 1 a 95 por temporada), com a classificação só do campeão (1993/94, 2001,"
+        " 2003, 2009, 2012, 2018/19) ou do topo (2000, 2004, 2006, 2011, 2013/14, 2016, 2016/17). A temporada inteira"
+        " só em 1993, 1993/94 (até a 21ª rodada), 2021/22 e 2024/25. Fonte que resolveria: o arquivo da Fédération "
+        "Centrafricaine de Football (FCF) ou a imprensa de Bangui (Radio Ndeke Luka, Centrafrique Presse).",
+        "Decisões do Guilherme (24/12, opção A em todas): de 2020/21 a 2023/24 a Ligue de Bangui, com o Championnat "
+        "National fora; 1998 e 2002 sem campeão; 1969, 1970 e 1972 fora (a Wikipédia fr dá o Anges de Fatima, sem "
+        "fonte); a Super Ligue 2025/26 espera a página da RSSSF (cafr2026); rótulos 1993/94, 2018/19 e 2015/16; "
+        "2020/21 com o playoff Red Star x DFC8; 2003 e 2001 com o campeão declarado; a era colonial (1958) fora.",
+        "Tabelas que não fecham, publicadas como estão: 2015/16 (Olympique Réal \"[10 losses?]\", Sporting Club de "
+        "Bangui \"[15 points?]\"), 2017/18 (Anges de Fatima \"[-3?]\") e 2023/24 (os gols). 2020/21: o FC FDS 1-3 JS "
+        "Boeing, que a tabela de resultados conhecidos da RSSSF conta como 3-1, sem terceira fonte. 2019/20 "
+        "abandonada pela Covid-19, sem campeão, com a tabela de 7 de março.",
+        "Artilheiros: nenhum (a RSSSF dá os de 2015/16, 2016/17 e 2017/18, sem segunda fonte: COD1-009); autores dos "
+        "gols e cartões, nenhum.",
+        "Identidade a conferir: o \"Abeilles du Stade Centrafricain\" de 1999 entrou como o Stade Centrafricain; o FCDN"
+        " de 2001 ficou separado do FC FDS (FACA); o SCB, que a copa de 2004 chama de \"Sté C. Brasserie\", entrou como"
+        " o Sporting Club de Bangui; ECB = Espoir Club de Bégoua; o FC SOS de Gbangouma e o SOS Pius Njawe ficaram "
+        "separados. O ogol só tem os 3 jogos da fase final de 2003, com o Réal Comboni no lugar do Olympique Réal e "
+        "outra data no 5-0 do Tempête Mocaf.",
     ],
 }
 

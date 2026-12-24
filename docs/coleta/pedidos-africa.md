@@ -2907,3 +2907,81 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Lesoto (LES).
+
+## Recado de fim de coleta — cta-1 — 24/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:**
+   - `cta-1` (Campeonato Centro-Africano): 52 edições de 1968 a 2024/25, 49 com campeão; 1998, 2002 e 2019/20 sem campeão.
+   - 1.041 jogos, todos da RSSSF: 35 só com o vencedor, 13 decididos fora de campo, 6 empates sem placar, 6 abandonados, 5 anulados, 2 não jogados e 1 W.O.
+   - 2.862 gols, nenhum com autor; 0 cartões.
+   - 37 clubes, todos novos e todos de Bangui.
+   - Nenhum artilheiro: a RSSSF dá o de 2015/16, 2016/17 e 2017/18, mas sem 2ª fonte (COD1-009).
+   - Fontes:
+     - RSSSF: a lista de campeões, sem vice, e as páginas de temporada. De 1968 a 1992 quase só o campeão; a temporada inteira em 1993, 1993/94 (até a 21ª rodada), 2021/22 e 2024/25; parte dos jogos nos outros anos.
+     - ogol (Campeonato da Rep. Centro Africana): só os 3 jogos da fase final de 2003, e 1 casado.
+     - Wikipédia: a lista de campeões do artigo en, mais a do fr para a 2024/25; as tabelas dos artigos fr de 2010 e 2015/16, que copiam a RSSSF.
+2. **Commit:** o deste recado (`Coleta República Centro-Africana (cta-1): 52 edições, 1.041 jogos`).
+3. **Teste de carga:** `cta-1: 52 edições, 1041 jogos, 37 clubes novos -> OK` (numa cópia do banco base).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `cta-1`; **país novo: CTA (República Centro-Africana, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas**: ano civil de 1968 a 2012, mais a 1993/94, e duas metades de 2013/14 em diante, menos a 2016 (ano civil, entre a 2015/16 e a 2016/17);
+     - não há edição de 1969, 1970, 1972, 1987, 2007, 2013 nem 2014/15;
+     - a 1993 começou em 24/12/1992: os 6 jogos da 1ª rodada têm data de 1992;
+   - **2 pontos por vitória até 1993/94**, 3 depois;
+   - **classificação**:
+     - 24 edições só com o campeão e 1998 sem nada;
+     - o topo da tabela ou a ordem, às vezes só com os pontos, em 1981, 1982, 1984, 2000, 2004, 2006, 2011, 2013/14, 2016 e 2016/17;
+     - só o campeão também em 1993/94, 2001, 2003, 2009, 2012 e 2018/19, onde a página só tem tabelas do meio da temporada ou poucos jogos;
+     - 2011 tem só o 1º e o 8º, sem vice;
+   - **formatos especiais**:
+     - 1999: só o playoff final de 4 clubes;
+     - 2003: dois grupos de 8 e uma fase final abandonada;
+     - 2020/21: dois grupos de 10 e a "Final" Red Star x DFC8, em 3 jogos (ida, volta e desempate);
+   - **2019/20**: abandonada pela Covid-19 e sem campeão; a classificação é a tabela de 7 de março, sem situação;
+   - **tabelas que não fecham**, publicadas como estão:
+     - 2015/16: as linhas do Olympique Réal e do Sporting Club de Bangui;
+     - 2017/18: o Anges de Fatima com "[-3?]";
+     - 2023/24: os gols.
+5. **Decisões tomadas:**
+   - O escopo e as decisões do Guilherme (24/12, opção A em todas):
+     - de 2020/21 a 2023/24 entra a Ligue de Bangui; o Championnat National fica de fora;
+     - 1998 e 2002 entram sem campeão;
+     - 1969, 1970 e 1972 ficam de fora;
+     - a Super Ligue 2025/26 espera a página da RSSSF;
+     - rótulos 1993/94, 2018/19 e 2015/16;
+     - 2020/21 com o playoff;
+     - em 2003 e 2001 vale o campeão declarado;
+     - a era colonial fica de fora.
+   - Identidade pela RSSSF e pela decisão:
+     - Olympique Réal = Réal Olympique Castel;
+     - Stade Centrafricain = SCAF Tocages;
+     - Sporting Club de Bangui = Publique Sportive Mouara = Sporting Moura;
+     - FC FDS = FACA = Armée Centrafricaine;
+     - Anges de Fatima = ASDR (os "Diables Rouges" de 1984);
+     - Espoir Club de Bégoua = ECB.
+   - Ficam separados: o Castel Foot e o Olympique Réal, o EFC5 e o ECB, o FC SOS e o SOS Pius Njawe, e o FCDN de 2001 e o FC FDS.
+   - Por precedente:
+     - as tabelas do meio da temporada não viram classificação;
+     - 2003: o W.O. contra o ASCOM é trocado pelo jogo remarcado (`CORRIGE`);
+     - 2013/14: o jogo mandado repetir fica anulado.
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:**
+   - os jogos de 1968 a 1992 e de 1995 a 2012, que a RSSSF não tem ou só tem em parte;
+   - o campeão de 1969, 1970, 1972, 1987 e 2007;
+   - a Super Ligue 2025/26, que ainda não tem página;
+   - os autores dos gols e os cartões;
+   - fonte que resolveria: o arquivo da Fédération Centrafricaine de Football (FCF) ou a imprensa de Bangui (Radio Ndeke Luka, Centrafrique Presse).
+7. **Onde a revisão deve olhar primeiro:**
+   - 1993/94: as tabelas fecham com os jogos, mas a classificação fica só com o campeão;
+   - 2003: os grupos da 8ª rodada vêm por `CORRIGE`; o ogol põe o Réal Comboni no lugar do Olympique Réal;
+   - 2006: muitos "bt", "lt" e "drw";
+   - 2020/21: o FC FDS 1-3 JS Boeing, que a tabela de resultados da RSSSF conta como 3-1; a ordem entre os dois grupos;
+   - a identidade de alguns clubes:
+     - o "Abeilles du Stade Centrafricain" de 1999 entrou como Stade Centrafricain;
+     - o FCDN de 2001;
+     - o SCB, que a copa de 2004 chama de "Sté C. Brasserie".
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: República Centro-Africana (CTA).

@@ -120,7 +120,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 43 | — | 143 | Libéria (LBR) | `lbr-1` | pronto |
 | 44 | — | 144 | Etiópia (ETH) | `eth-1` | pronto |
 | 45 | — | 147 | Lesoto (LES) | `les-1` | pronto |
-| 46 | — | 150 | República Centro-Africana (CTA) | `cta-1` | **próximo** |
+| 46 | — | 150 | República Centro-Africana (CTA) | `cta-1` | pronto |
 | 47 | — | 170 | Sudão do Sul (SSD) | `ssd-1` |  |
 | 48 | — | 179 | Maurício (MRI) | `mri-1` |  |
 | 49 | — | 180 | Chade (CHA) | `cha-1` |  |
@@ -176,7 +176,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `bdi-1` Burundiano | 62 (1963–2025/26) | 3.762 | 65 | "Coleta Burundi (bdi-1)..." (23/12; teste OK) | sim (23/12) |
 | `lbr-1` Liberiano | 55 (1963–2025/26) | 2.296 | 75 | "Coleta Libéria (lbr-1)..." (23/12; teste OK) | sim (23/12) |
 | `eth-1` Etíope | 80 (1944–2025/26) | 5.175 | 75 | "Coleta Etiópia (eth-1)..." (23/12; teste OK) | sim (23/12) |
-| `les-1` Lesotiano | 56 (1970–2025/26) | 3.667 | 55 | pronto em 23/12, sem commit (teste de carga OK) | não |
+| `les-1` Lesotiano | 56 (1970–2025/26) | 3.667 | 55 | "Coleta Lesoto (les-1)..." (23/12; teste OK) | sim (23/12) |
+| `cta-1` Centro-Africano | 52 (1968–2024/25) | 1.041 | 37 | pronto em 24/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -335,8 +336,12 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
 13af. `les-1` (Lesoto): escopo aprovado pelo Guilherme em 23/12, opção A em todas as decisões (1970 a 2025/26, 56
     edições, todas com campeão; 1969, a era colonial e a 2026/27 fora; de 1970 a 1987, em 1990, 1991 e de 1994 a 1997/98
     só o campeão; rótulos como as páginas da RSSSF, com 1997/98 e a 2021/22 de dez/2020 a mai/2022). Pacote pronto em
-    23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
-    Depois, `cta-1` (República Centro-Africana): escopo antes.
+    23/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (8156d615).
+13ag. `cta-1` (República Centro-Africana): escopo aprovado pelo Guilherme em 24/12, opção A em todas as decisões. São 52
+    edições de 1968 a 2024/25: 49 campeões e 1998, 2002 e 2019/20 sem campeão. Ficam fora a era colonial, 1969, 1970,
+    1972, 1987, 2007, 2013 e 2014/15, o Championnat National de 2021 a 2024 e a Super Ligue 2025/26. A Ligue de Bangui é
+    a liga desde 2009; de 1968 a 1992 quase só há o campeão. Pacote pronto em 24/12 (teste de carga OK; recado no fim de
+    `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -594,6 +599,60 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**República Centro-Africana (`cta-1`):**
+- **Escopo (pesquisa de 24/12; o Guilherme aprovou em 24/12, opção A em todas as decisões):**
+  - a liga da lista principal da RSSSF (`tablesc/cafrchamp.html`, "since independence"; a Ligue de Bangui desde 2009), de 1968 a 2024/25: 52 edições, 49 com campeão e 1998, 2002 e 2019/20 sem campeão;
+  - rótulos como as páginas: ano civil até 2012, mais a 1993/94, e duas metades de 2013/14 em diante, menos a 2016 (`ROTULO_LISTA` em `edicoes.py`: o "1994" da lista é a 1993/94 e o "2019" é a 2018/19);
+  - fora: 1958 (era colonial), 1969, 1970, 1972, 1987 e 2007 (campeão desconhecido), 2013 (cancelada), 2014/15 ("not held"), as copas e a 2ª divisão.
+- **Decisões do Guilherme (24/12, opção A):**
+  - de 2020/21 a 2023/24 a cta-1 é a Ligue de Bangui; o Championnat National (lista à parte da RSSSF, 2021 a 2024) fica de fora;
+  - 1998 entra sem campeão e sem dado; 2002 entra sem campeão, com o único jogo;
+  - a Super Ligue 2025/26 espera a cafr2026;
+  - 2020/21 com os dois grupos e o playoff Red Star x DFC8 (fase "Final");
+  - 2003 e 2001 com o campeão declarado da lista.
+- **Trechos e classificação:**
+  - os trechos vêm por linha em todas as edições: de 2020/21 em diante as páginas põem o Championnat National antes da Ligue de Bangui;
+  - 24 edições só com o campeão;
+  - o topo da página (`parcial`) em 1981, 1982, 1984, 2000, 2004, 2006, 2011, 2013/14, 2015/16, 2016 e 2016/17;
+  - só a tabela final (`Edicao.tabelas`) em 2017/18 e 2023/24;
+  - `SO_CAMPEAO` onde a página só tem tabelas do meio da temporada ou poucos jogos (1993/94, 2001, 2002, 2003, 2009, 2012, 2018/19);
+  - `NUM_CLUBES` dá o número de clubes da página;
+  - as tabelas do meio da temporada saem por `TABELAS_FORA`;
+  - 2 pontos por vitória até 1993/94, 3 de 2003 em diante.
+- **Datas:**
+  - 1993 começou em 24/12/1992 (`JANELA`, novo no `ler_rsssf.py`);
+  - 2015/16 começou em 14/04/2015 (`INICIO_TEMPORADA`);
+  - 2018/19 foi jogada toda em 2019 (`ANO_UNICO`).
+- **Casos especiais:**
+  - 2002: o W.O. do Anges de Fatima (`CORRIGE` wo_v);
+  - 2003: os grupos da 8ª rodada e o W.O. do ASCOM trocado pelo jogo remarcado (`CORRIGE`);
+  - 2013/14: o jogo mandado repetir (`CORRIGE`);
+  - 2015/16: a linha do Olympique Réal que não fecha ("[10 losses?]"), lida pelo `parcial`, com a tabela partida em `TABELAS_FORA`;
+  - 2015/16 e 2017/18: as linhas que não fecham explicadas por `OBS_CLASS`;
+  - 2011: o vice só na 2ª posição;
+  - 2019/20: os "bt N.N." ficam de fora (`EXATOS`).
+- **Conferência:**
+  - as tabelas de 1993, 1993/94, 2021/22 e 2024/25 fecham com os jogos;
+  - nas edições incompletas, as tabelas do meio da temporada fecham com os jogos de antes delas, numa conferência à parte (`EXPLICACOES`);
+  - 2020/21: a tabela de resultados conhecidos do grupo B difere só no FC FDS x JS Boeing.
+- **Identidade** pela RSSSF e pela decisão (`clubes_cta.py`):
+  - Olympique Réal = Réal Olympique Castel;
+  - Stade Centrafricain = SCAF Tocages;
+  - Sporting Club de Bangui = Publique Sportive Mouara = Sporting Moura;
+  - FC FDS = FACA;
+  - Anges de Fatima = ASDR;
+  - ECB = Espoir Club de Bégoua;
+  - os nomes genéricos levam a cidade: "Red Star de Bangui", "FC FDS (Bangui)", "CA Bangui" e "ASCOM Bangui" (há um ASCOM no mar-1).
+- **ogol** ("Campeonato da Rep. Centro Africana"; o menu vem da página da competição, 47 edições, com os rótulos deslocados):
+  - só a edição "2004" (id 91777, slug "2003-04") tem jogos da liga: os 3 da fase final de 2003;
+  - o `baixar_ogol.py` pede pelo slug e confere o canonical;
+  - no `outras_fontes.py` da liga, o passo "par e placar a qualquer distância" vem antes do dos 10 dias; sem isso, o 5-0 do ogol casava com o 3-1 do grupo.
+- **Wikipédia:**
+  - a lista "Previous winners" do en é a 2ª fonte do campeão e bate em 48 de 48;
+  - a "Palmarès" do fr cobre a 2024/25 e é lida por `_lista_fr`, porque o cabeçalho dela não usa "!";
+  - os artigos fr de 2010 e 2015/16 ("Foot classement") servem de 3ª fonte da tabela;
+  - os títulos en pelo padrão redirecionam para outra temporada e ficam de fora.
 
 **Lesoto (`les-1`):**
 - **Escopo (pesquisa de 23/12; o Guilherme aprovou em 23/12, opção A em todas as decisões):** a liga nacional desde 1970
@@ -1748,6 +1807,28 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (República Centro-Africana):**
+- A lista é a `tablesc/cafrchamp.html`. As páginas de temporada usam 2 dígitos até 2009 (`cafr93`, `cafr00`, `cafr09`) e 4 dígitos de 2010 em diante (`cafr2010`).
+- Não existem as páginas de 1968 a 1980, 1985 a 1992 e 1995 a 1998, nem a `cafr2014` e a `cafr2026`. A `cafr83` só tem a copa.
+- O nome do arquivo nem sempre é a temporada:
+  - a `cafr94` é a 1993/94;
+  - a `cafr2013` é a 2013/14;
+  - a `cafr2015` é a 2015/16 (o título da página diz "2015");
+  - de 2017 em diante, o arquivo tem o ano do fim (`cafr2017` = 2016/17).
+- De 2010 em diante o topo da página repete os títulos num índice. De 2020/21 em diante o Championnat National vem antes da Ligue de Bangui na mesma página, e de 2022/23 em diante vêm também as zonas regionais. Por isso os trechos vão por linha.
+- O fim da liga é a copa ("Coupe Nationale", "Coupe Barthélémy Boganda", "Coupe de la Ligue", "Coupe Touadéra") ou a "Deuxième Division".
+- As tabelas têm vários formatos:
+  - só com os pontos (2004, 2006) ou só com os jogos e os pontos (2013/14), lidas pelo `parcial`;
+  - com um traço no lugar dos gols ("21 14 2 5 - 44");
+  - "Reported Final Table" que não fecha, publicada como está (2015/16, 2017/18, 2023/24);
+  - "Halfway", "Top table" e tabelas "based on known results" no meio da temporada.
+- Grupos como "Poule A" (2020/21) e "Groupe A" (2003) viram "Group A".
+- Notas e marcas que o leitor comum não entendia:
+  - "[tba]" na linha de baixo do jogo era lido como autor dos gols e virou "[date?]";
+  - "ann ... [annulled; originally 1-0]" e "awd ... [awarded 2-0; originally 1-7]": o placar de campo volta para a linha;
+  - "awd ... [awarded 0-0 win to USCA]" (1993) é vitória sem gols;
+  - "bt N.N." (2019/20) não diz o adversário.
 
 **RSSSF (Lesoto):**
 - A 1ª divisão começa no título ("Castle Premier League", "Premier League", "Buddie Premier League", "Lesotho Premier

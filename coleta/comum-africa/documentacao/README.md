@@ -50,7 +50,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Burundiano | 62 (1963–2025/26) | 35 | 3762 | 2 | 0 | 65 | 16 / 1 | não | 0c7abe30 | 0 | [bdi-1](bdi-1.md) |
 | Campeonato Liberiano | 55 (1963–2025/26) | 30 | 2296 | 408 | 0 | 75 | 10 / 1 | não | c68ce93e | 0 | [lbr-1](lbr-1.md) |
 | Campeonato Etíope | 80 (1944–2025/26) | 48 | 5175 | 6 | 0 | 75 | 21 / 3 | não | 59ca8665 | 0 | [eth-1](eth-1.md) |
-| Campeonato Lesotiano | 56 (1970–2025/26) | 30 | 3667 | 3 | 0 | 55 | 16 / 1 | não | — | 0 | [les-1](les-1.md) |
+| Campeonato Lesotiano | 56 (1970–2025/26) | 30 | 3667 | 3 | 0 | 55 | 16 / 1 | não | 8156d615 | 0 | [les-1](les-1.md) |
+| Campeonato Centro-Africano | 52 (1968–2024/25) | 32 | 1041 | 0 | 0 | 37 | 4 / 0 | não | — | 0 | [cta-1](cta-1.md) |
 
 ## Pendências de todas as competições
 
@@ -287,6 +288,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **les-1:** 2009/10 com a divergência do Roma Rovers (3 gols tirados pela liga, explicada); 1993 com a linha do Bantu que não fecha ("mistake apparently with Bantu"); 2008/09 com a linha do Joy consertada pelos jogos (12-9-9); 2025/26 com o 6-1 do Lijabatho (a liga contou 5-1; a tabela da RSSSF conta 6-1).
 - **les-1:** Artilheiros com duas fontes em 4 anos (COD1-009: 2000/01, 2005/06, 2014/15 e 2021/22; os de 2018/19 e de 2022/23 a 2025/26 só na Wikipédia); autores dos gols só num jogo (1999); cartões, nenhum.
 - **les-1:** Identidade a conferir: LMPS = RLMP (1988 a 1993); Roma Rovers = NUL Rovers = Maseru Rovers; Mazenod Swallows = Maseru Swallows; Mphatlalatsane de Maseru e de Leribe; o Police (Maseru), campeão de 1972, separado do LMPS (a Wikipédia en liga um ao outro); o ACE Maseru, que o ogol chama de "Arsenal Maseru" com o código do Arsenal (2023/24 e 2024/25). O ogol erra o ano de várias datas (2017/18 a 2022/23) e troca o mando em 3 jogos.
+- **cta-1:** 1968 a 1992 e 1995 a 1998 pela lista da RSSSF: só o campeão, ou o topo da tabela em 1981, 1982 e 1984. De 1999 a 2019/20, parte dos jogos (de 1 a 95 por temporada), com a classificação só do campeão (1993/94, 2001, 2003, 2009, 2012, 2018/19) ou do topo (2000, 2004, 2006, 2011, 2013/14, 2016, 2016/17). A temporada inteira só em 1993, 1993/94 (até a 21ª rodada), 2021/22 e 2024/25. Fonte que resolveria: o arquivo da Fédération Centrafricaine de Football (FCF) ou a imprensa de Bangui (Radio Ndeke Luka, Centrafrique Presse).
+- **cta-1:** Decisões do Guilherme (24/12, opção A em todas): de 2020/21 a 2023/24 a Ligue de Bangui, com o Championnat National fora; 1998 e 2002 sem campeão; 1969, 1970 e 1972 fora (a Wikipédia fr dá o Anges de Fatima, sem fonte); a Super Ligue 2025/26 espera a página da RSSSF (cafr2026); rótulos 1993/94, 2018/19 e 2015/16; 2020/21 com o playoff Red Star x DFC8; 2003 e 2001 com o campeão declarado; a era colonial (1958) fora.
+- **cta-1:** Tabelas que não fecham, publicadas como estão: 2015/16 (Olympique Réal "[10 losses?]", Sporting Club de Bangui "[15 points?]"), 2017/18 (Anges de Fatima "[-3?]") e 2023/24 (os gols). 2020/21: o FC FDS 1-3 JS Boeing, que a tabela de resultados conhecidos da RSSSF conta como 3-1, sem terceira fonte. 2019/20 abandonada pela Covid-19, sem campeão, com a tabela de 7 de março.
+- **cta-1:** Artilheiros: nenhum (a RSSSF dá os de 2015/16, 2016/17 e 2017/18, sem segunda fonte: COD1-009); autores dos gols e cartões, nenhum.
+- **cta-1:** Identidade a conferir: o "Abeilles du Stade Centrafricain" de 1999 entrou como o Stade Centrafricain; o FCDN de 2001 ficou separado do FC FDS (FACA); o SCB, que a copa de 2004 chama de "Sté C. Brasserie", entrou como o Sporting Club de Bangui; ECB = Espoir Club de Bégoua; o FC SOS de Gbangouma e o SOS Pius Njawe ficaram separados. O ogol só tem os 3 jogos da fase final de 2003, com o Réal Comboni no lugar do Olympique Réal e outra data no 5-0 do Tempête Mocaf.
 
 ## Próximas competições
 

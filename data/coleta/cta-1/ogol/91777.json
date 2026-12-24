@@ -1,0 +1,47 @@
+[
+{
+"id": "4772198",
+"data": "2003-09-11",
+"hora": null,
+"mandante": "AS Tempête Mocaf",
+"visitante": "DFC8",
+"mandante_id": "28354",
+"visitante_id": "28348",
+"gols_mandante": 5,
+"gols_visitante": 0,
+"resultado": "5-0",
+"fase": "A",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2003-09-11-as-tempete-mocaf-dfc8/4772198"
+},
+{
+"id": "4772197",
+"data": "2003-11-09",
+"hora": null,
+"mandante": "AS Tempête Mocaf",
+"visitante": "Réal Comboni",
+"mandante_id": "28354",
+"visitante_id": "98761",
+"gols_mandante": 1,
+"gols_visitante": 0,
+"resultado": "1-0",
+"fase": "A",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2003-11-09-as-tempete-mocaf-real-comboni/4772197"
+},
+{
+"id": "4772199",
+"data": "2003-11-18",
+"hora": null,
+"mandante": "Réal Comboni",
+"visitante": "DFC8",
+"mandante_id": "98761",
+"visitante_id": "28348",
+"gols_mandante": 0,
+"gols_visitante": 0,
+"resultado": "0-0",
+"fase": "A",
+"rodada": null,
+"url": "https://www.ogol.com.br/jogo/2003-11-18-real-comboni-dfc8/4772199"
+}
+]
