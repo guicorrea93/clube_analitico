@@ -28,7 +28,9 @@ quando o novo fica com a história dele). Do agente, pelos artigos dos clubes na
   Chirchiq de 2000 e 2001 (ru "Кимёгар (футбольный клуб, Чирчик)": fundado em 1953 como Khimik, "Kimyogar" de 1992 a
   2008; em 1992 jogava a Segunda Liga, ao mesmo tempo que o Chirchiq FK jogava a Oliy Liga). Antes um clube só;
 - separados: Kimyogar Olmaliq (1992) ≠ OKMK (D-135 d, UZB1-027: o Kimyogar de Olmaliq foi extinto em 1994 e o AGMK
-  fundado em 2004 "como sucessor", Wikipédia ru; a RSSSF de 2007 dá "Olmaliq FK 1992- KIMYOGAR Olmaliq"); Zarafshon
+  fundado em 2004 "como sucessor", Wikipédia ru; a RSSSF de 2007 dá "Olmaliq FK 1992- KIMYOGAR Olmaliq"; conferido em
+  24/12/2026: "Кимёгар ... существовавший в 1990-1994 годах" e "АГМК был основан в 2004 году ... как преемник
+  расформированных в 1994 и 1988 годах"; dez anos sem time: outro clube); Zarafshon
   Navoiy (1965) ≠ Qizilqum (Zarafshon, hoje em Navoiy); Yangiyer ≠ Guliston; Turon Yaypan (2017) ≠ Orol Nukus ("Turon"
   de 2000 e 2001); Uz-Dong-Joo ≠ Andijon;
 - o "FK Guliston" de 2000 fica no Guliston (D-135 c, UZB1-025): a RSSSF de 1999 diz que o Yangiyer "mudou para Guliston
