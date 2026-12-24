@@ -29,7 +29,7 @@ TU = "Tutuila"
 CLUBES: dict[str, tuple[str, str]] = {
     "Tafuna Jets": ("Tafuna", TU), "Tafuna Jets B": ("Tafuna", TU), "Pago Eagles": ("Pago Pago", TU),
     "Nuu'uli": ("Nu'uuli", TU), "Konica Machine": ("Pago Pago", TU), "Konica (Samoa Americana)": ("", TU),
-    "Konica Airbase": ("", TU), "Dream Team": ("", TU), "Pago Boys": ("Pago Pago", TU), "PanSa": ("Pago Pago", TU),
+    "Konica Airbase": ("", TU), "Dream Team": ("", TU), "Pago Boys": ("Pago Pago", TU), "PanSa": ("Pago Pago", TU), "Wild Wild West": ("", TU),
     "Utulei Youth": ("Utulei", TU), "Pago Youth": ("Pago Pago", TU), "Pago Youth B": ("Pago Pago", TU), "Manumea": ("", ""),
     "FC SKBC": ("", TU), "Flame On": ("Pago Pago", TU), "Fagasa Youth": ("Fagasa", TU), "Tupulaga Fagasa": ("Fagasa", TU),
     "Peace Brothers": ("Pago Pago", TU), "Manu'ula Heat": ("Pago Pago", TU), "Autali Misasa Katolik": ("Pago Pago", TU),

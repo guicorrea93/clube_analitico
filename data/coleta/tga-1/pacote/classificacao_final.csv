@@ -1,6 +1,9 @@
 temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
 1969/70,1,Kolofo'ou,,,,,,,,,campeao,lista de campeões da RSSSF,
 1970/71,1,Kolofo'ou,,,,,,,,,campeao,lista de campeões da RSSSF,
+1971/72,1,Kolofo'ou,,,,,,,,,campeao,lista de campeões da RSSSF,
+1971/72,2,Veitongo,,,,,,,,,campeao,lista de campeões da RSSSF,
+1971/72,3,Ngele'ia,,,,,,,,,campeao,lista de campeões da RSSSF,
 1974,1,Kolofo'ou,,,,,,,,,campeao,lista de campeões da RSSSF,
 1975,1,Kolofo'ou,,,,,,,,,campeao,lista de campeões da RSSSF,
 1975,2,Navutoka,,,,,,,,,vice,lista de campeões da RSSSF,
@@ -111,11 +114,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2021,8,Fahefa,7,0,0,7,0,21,0,,,"RSSSF (tonga2021, linha 160)",excluído no meio da liga (os jogos valeram); campanha na fase regular
 2022,1,Veitongo,7,7,0,0,33,3,21,,campeao,"RSSSF (tonga2022, linha 22)",campanha na fase regular
 2022,2,Navutoka,7,4,1,2,26,14,13,,vice,"RSSSF (tonga2022, linha 22)",campanha na fase regular
-2022,3,Folaha,7,5,1,1,17,8,16,,,"RSSSF (tonga2022, linha 22)","campanha na fase regular; classificação final pela RSSSF (""Final Ranking"", sem os números; o Popua, excluído, fica de fora)"
-2022,4,Lotoha'apai United,7,4,0,3,29,17,12,,,"RSSSF (tonga2022, linha 22)","campanha na fase regular; classificação final pela RSSSF (""Final Ranking"", sem os números; o Popua, excluído, fica de fora)"
-2022,5,Nukuhetulu,7,4,0,3,14,13,12,,,"RSSSF (tonga2022, linha 22)","campanha na fase regular; classificação final pela RSSSF (""Final Ranking"", sem os números; o Popua, excluído, fica de fora)"
-2022,6,Lavengatonga,7,2,0,5,11,16,6,,,"RSSSF (tonga2022, linha 22)","campanha na fase regular; classificação final pela RSSSF (""Final Ranking"", sem os números; o Popua, excluído, fica de fora)"
-2022,7,Fasi moe Afi,7,1,0,6,5,27,3,,,"RSSSF (tonga2022, linha 22)","campanha na fase regular; classificação final pela RSSSF (""Final Ranking"", sem os números; o Popua, excluído, fica de fora)"
+2022,3,Folaha,7,5,1,1,17,8,16,,,"RSSSF (tonga2022, linha 22)","campanha na fase regular; classificação final pela RSSSF (""Final Ranking"", sem os números); o Popua, excluído depois de 3 W.O. seguidos, fica em último, como nas outras ligas (a ""Final Ranking"" da RSSSF tem só os 7 outros)"
+2022,4,Lotoha'apai United,7,4,0,3,29,17,12,,,"RSSSF (tonga2022, linha 22)","campanha na fase regular; classificação final pela RSSSF (""Final Ranking"", sem os números); o Popua, excluído depois de 3 W.O. seguidos, fica em último, como nas outras ligas (a ""Final Ranking"" da RSSSF tem só os 7 outros)"
+2022,5,Nukuhetulu,7,4,0,3,14,13,12,,,"RSSSF (tonga2022, linha 22)","campanha na fase regular; classificação final pela RSSSF (""Final Ranking"", sem os números); o Popua, excluído depois de 3 W.O. seguidos, fica em último, como nas outras ligas (a ""Final Ranking"" da RSSSF tem só os 7 outros)"
+2022,6,Lavengatonga,7,2,0,5,11,16,6,,,"RSSSF (tonga2022, linha 22)","campanha na fase regular; classificação final pela RSSSF (""Final Ranking"", sem os números); o Popua, excluído depois de 3 W.O. seguidos, fica em último, como nas outras ligas (a ""Final Ranking"" da RSSSF tem só os 7 outros)"
+2022,7,Fasi moe Afi,7,1,0,6,5,27,3,,,"RSSSF (tonga2022, linha 22)","campanha na fase regular; classificação final pela RSSSF (""Final Ranking"", sem os números); o Popua, excluído depois de 3 W.O. seguidos, fica em último, como nas outras ligas (a ""Final Ranking"" da RSSSF tem só os 7 outros)"
 2022,8,Popua,7,0,0,7,0,37,0,,,"RSSSF (tonga2022, linha 22)",excluído no meio da liga (os jogos valeram); campanha na fase regular
 2023,1,Veitongo,,,,,,,,,campeao,lista de campeões da RSSSF,
 2023,2,Navutoka,,,,,,,,,vice,lista de campeões da RSSSF,

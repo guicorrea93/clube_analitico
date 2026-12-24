@@ -31,11 +31,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2004,21,Kuria,5,0,1,4,6,23,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
 2004,22,Tamana,5,0,0,5,6,18,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
 2004,23,Maiana,5,0,0,5,2,22,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
-2006,1,Betio Town Council,8,7,0,1,37,12,21,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
-2006,2,Tarawa Urban Council,8,7,0,1,37,11,21,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2006,1,Betio Town Council,9,8,0,1,63,16,24,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2006,2,Tarawa Urban Council,9,8,0,1,56,13,24,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 2006,3,Tarawa Urban Council 2,9,8,0,1,50,13,24,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
 2006,4,Butaritari,8,5,1,2,20,12,16,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
-2006,5,Makin,8,6,0,2,37,15,18,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2006,5,Makin,7,5,0,2,28,14,15,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 2006,6,Abemama,7,4,0,3,23,25,12,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 2006,7,Aranuka,7,3,1,3,24,25,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 2006,8,North Tarawa,6,2,2,2,10,10,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
@@ -51,9 +51,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2006,18,Kiritimati,5,1,0,4,13,30,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
 2006,19,Kuria,5,1,0,4,5,23,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
 2006,20,Banaba,5,0,1,4,5,19,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
-2006,21,Tabiteuea South,4,0,1,3,5,23,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
-2006,22,Teraina,4,0,0,4,4,22,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
-2006,23,Nikunau,6,0,0,6,9,39,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2006,21,Tabiteuea South,5,0,1,4,7,42,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2006,22,Nikunau,5,0,0,5,8,30,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2006,23,Teraina,5,0,0,5,8,48,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
 2009,1,Betio Town Council,,,,,,,,,campeao,lista de campeões da RSSSF,
 2010,1,Makin,4,3,1,0,14,3,10,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 2010,2,Marakei,4,3,1,0,11,4,10,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
@@ -71,6 +71,12 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2010,14,Maiana,1,0,0,1,1,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
 2010,15,Abemama,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
 2010,16,North Tarawa,1,0,0,1,1,6,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2010,17,Tamana,,,,,,,,,,RSSSF (kiri2010),"alcançou: fase de grupos (Pool A); 5º do grupo: 5 jogos, 1 V, 2 E, 2 D, 5 pontos"
+2010,18,Kuria,,,,,,,,,,RSSSF (kiri2010),"alcançou: fase de grupos (Pool A); 6º do grupo: 5 jogos, 1 V, 1 E, 3 D, 4 pontos"
+2010,19,Tabiteuea South,,,,,,,,,,RSSSF (kiri2010),"alcançou: fase de grupos (Pool B); 5º do grupo: 5 jogos, 1 V, 0 E, 4 D, 3 pontos"
+2010,20,Teraina,,,,,,,,,,RSSSF (kiri2010),"alcançou: fase de grupos (Pool D); 5º do grupo: 4 jogos, 1 V, 0 E, 3 D, 3 pontos"
+2010,21,Abaiang,,,,,,,,,,RSSSF (kiri2010),"alcançou: fase de grupos (Pool B); 6º do grupo: 5 jogos, 0 V, 2 E, 3 D, 2 pontos"
+2010,22,Banaba,,,,,,,,,,RSSSF (kiri2010),"alcançou: fase de grupos (Pool C); 5º do grupo: 4 jogos, 0 V, 1 E, 3 D, 1 pontos"
 2013,1,Makin,8,5,2,1,27,10,17,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 2013,2,Butaritari,7,5,0,2,18,10,15,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 2013,3,Betio Town Council,8,6,1,1,21,6,19,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
@@ -118,6 +124,21 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2019,6,Tabiteuea North,1,0,0,1,1,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 2019,7,Abaiang,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 2019,8,Kiritimati,1,0,0,1,0,2,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2019,9,Arorae,,,,,,,,,,RSSSF (kiri2019),"alcançou: fase de grupos (Pool A); a RSSSF só lista os times do grupo, sem os placares"
+2019,10,Banaba,,,,,,,,,,RSSSF (kiri2019),"alcançou: fase de grupos (Pool A); a RSSSF só lista os times do grupo, sem os placares"
+2019,11,Marakei,,,,,,,,,,RSSSF (kiri2019),"alcançou: fase de grupos (Pool A); a RSSSF só lista os times do grupo, sem os placares"
+2019,12,Tamana,,,,,,,,,,RSSSF (kiri2019),"alcançou: fase de grupos (Pool A); a RSSSF só lista os times do grupo, sem os placares"
+2019,13,Aranuka,,,,,,,,,,RSSSF (kiri2019),"alcançou: fase de grupos (Pool B); a RSSSF só lista os times do grupo, sem os placares"
+2019,14,Maiana,,,,,,,,,,RSSSF (kiri2019),"alcançou: fase de grupos (Pool B); a RSSSF só lista os times do grupo, sem os placares"
+2019,15,Nikunau,,,,,,,,,,RSSSF (kiri2019),"alcançou: fase de grupos (Pool B); a RSSSF só lista os times do grupo, sem os placares"
+2019,16,Tabiteuea South,,,,,,,,,,RSSSF (kiri2019),"alcançou: fase de grupos (Pool B); a RSSSF só lista os times do grupo, sem os placares"
+2019,17,Teraina,,,,,,,,,,RSSSF (kiri2019),"alcançou: fase de grupos (Pool B); a RSSSF só lista os times do grupo, sem os placares"
+2019,18,Abemama,,,,,,,,,,RSSSF (kiri2019),"alcançou: fase de grupos (Pool C); a RSSSF só lista os times do grupo, sem os placares"
+2019,19,Kuria,,,,,,,,,,RSSSF (kiri2019),"alcançou: fase de grupos (Pool C); a RSSSF só lista os times do grupo, sem os placares"
+2019,20,Beru,,,,,,,,,,RSSSF (kiri2019),"alcançou: fase de grupos (Pool D); a RSSSF só lista os times do grupo, sem os placares"
+2019,21,North Tarawa,,,,,,,,,,RSSSF (kiri2019),"alcançou: fase de grupos (Pool D); a RSSSF só lista os times do grupo, sem os placares"
+2019,22,Onotoa,,,,,,,,,,RSSSF (kiri2019),"alcançou: fase de grupos (Pool D); a RSSSF só lista os times do grupo, sem os placares"
+2019,23,Tabuaeran,,,,,,,,,,RSSSF (kiri2019),"alcançou: fase de grupos (Pool D); a RSSSF só lista os times do grupo, sem os placares"
 2023,1,Betio Town Council,9,8,1,0,43,11,25,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 2023,2,Nonouti,9,6,1,2,42,16,19,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 2023,3,Tarawa Urban Council,9,8,0,1,38,11,24,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
@@ -147,18 +168,18 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2025,4,Nemat,9,3,2,4,13,22,11,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
 2025,5,Temanoku I,8,5,2,1,26,8,17,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 2025,6,Keangini Makin,7,5,2,0,13,6,17,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
-2025,7,Nonouti,7,4,1,2,12,9,13,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
+2025,7,Nonouti FC,7,4,1,2,12,9,13,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 2025,8,Waterfront,7,4,1,2,9,8,13,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 2025,9,Borotiam,7,5,1,1,16,4,16,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
 2025,10,Ierutarem Teaoraereke,7,3,1,3,11,11,10,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
-2025,11,Marakei,6,2,2,2,15,12,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
+2025,11,Marakei FC,6,2,2,2,15,12,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
 2025,12,Bikenibeu Boys,7,2,2,3,14,12,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
 2025,13,Tekinati II,6,2,2,2,12,11,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
 2025,14,St. Rabaere,6,2,2,2,11,10,8,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
 2025,15,Kabangaki,7,2,1,4,10,17,7,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
 2025,16,Liema,6,2,0,4,5,8,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: oitavas de final
 2025,17,SB II,5,2,0,3,3,5,6,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
-2025,18,Tarawa Urban Council,6,1,2,3,13,11,5,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
+2025,18,Teinainano Urban Council FC,6,1,2,3,13,11,5,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
 2025,19,Development of Kiribati,6,1,2,3,14,13,5,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
 2025,20,St. John,6,1,2,3,8,12,5,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos
 2025,21,Eita Boys,6,1,1,4,8,16,4,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: fase de grupos

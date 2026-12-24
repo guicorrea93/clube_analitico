@@ -6,7 +6,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 - **Edições:** 35, de 1980 a 2026; 23 sem jogos.
 - **Jogos:** 183 (170 com placar); **gols:** 811; **gols com autor:** 0 (0%); **cartões:** 0.
-- **Clubes:** 13; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 13; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 35 edições; **tabelas publicadas guardadas para conferência:** 75 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 66d93b53.
 - **Observação da competição:** 1ª divisão de Tuvalu (não filiado à OFC nem à FIFA): o torneio de liga de 1980 a 1990 e a A-Division desde 2001, jogada em Funafuti por clubes que representam as ilhas (Nauti = Funafuti, Tofaga = Vaitupu...). Uma edição por título da lista da RSSSF; jogos completos em 2011-2014, 2020 e 2023.

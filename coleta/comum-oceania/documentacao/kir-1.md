@@ -5,9 +5,9 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 ## 1. O que temos
 
 - **Edições:** 17, de 1984 a 2025; 8 sem jogos.
-- **Jogos:** 431 (425 com placar); **gols:** 2028; **gols com autor:** 0 (0%); **cartões:** 0.
-- **Clubes:** 50; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 17 edições; **tabelas publicadas guardadas para conferência:** 137 linhas.
+- **Jogos:** 433 (427 com placar); **gols:** 2079; **gols com autor:** 0 (0%); **cartões:** 0.
+- **Clubes:** 53; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Classificação final:** 17 edições; **tabelas publicadas guardadas para conferência:** 155 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 66d93b53.
 - **Observação da competição:** O campeonato nacional de Kiribati (Te Runga, desde 1984): torneio entre as seleções das ilhas e dos conselhos de Tarawa, com grupos e mata-mata, parte dos Jogos Nacionais. Uma edição por título da lista da RSSSF (17). Em 2025 jogado por clubes.
 
@@ -49,8 +49,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1980s | 2 | 1 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 4 | 0 | — | — | — | — | — | — | — | — |
-| 2000s | 5 | 142 | 100% | 0% | 51% | 0% | 100% | 0% | 0% | 0.0 |
-| 2010s | 4 | 130 | 94% | 0% | 83% | 0% | 100% | 0% | 0% | 0.0 |
+| 2000s | 5 | 144 | 100% | 0% | 50% | 0% | 100% | 0% | 0% | 0.0 |
+| 2010s | 4 | 130 | 93% | 0% | 83% | 0% | 100% | 0% | 0% | 0.0 |
 | 2020s | 2 | 158 | 100% | 0% | 0% | 0% | 100% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
@@ -63,21 +63,18 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1987 a 2002:  clubes
 - 2004 a 2006: 23 clubes
 - 2009:  clubes
-- 2010: 16 clubes
+- 2010: 22 clubes
 - 2013: 19 clubes
 - 2017: 20 clubes
-- 2019: 8 clubes
-- 2023: 23 clubes
+- 2019 a 2023: 23 clubes
 - 2025: 26 clubes
 
 **Pontos por vitória:**
 
 - 1984 a 2002: 
 - 2004 a 2006: 3
-- 2009 a 2010: 
-- 2013 a 2017: 3
-- 2019: 
-- 2023 a 2025: 3
+- 2009: 
+- 2010 a 2025: 3
 
 **Nome oficial:**
 
@@ -98,7 +95,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Fases e grupos de cada edição com mais de uma fase:**
 
 - 2004: Fase de grupos (grupos, 4 grupos); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 2006: Fase de grupos (grupos, 5 grupos); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2006: Fase de grupos (grupos, 4 grupos); Desempate (jogo repetido) (mata_mata, jogo_unico); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2010: Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2013: Fase de grupos (grupos, 4 grupos); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2017: Fase de grupos (grupos, 4 grupos); Oitavas de final (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)

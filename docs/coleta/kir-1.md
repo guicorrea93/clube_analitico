@@ -4,7 +4,7 @@ Gerado por `python coleta/kir-1/importar.py`. Pacote em `data/coleta/kir-1/pacot
 
 ## Resumo
 
-- 17 edições, 431 jogos, 2028 gols, 50 times.
+- 17 edições, 433 jogos, 2079 gols, 53 times.
 - Escopo aprovado pelo Guilherme em 22/12/2026 (docstring de `coleta/kir-1/importar.py`).
 
 ## Fontes
@@ -25,7 +25,7 @@ Gerado por `python coleta/kir-1/importar.py`. Pacote em `data/coleta/kir-1/pacot
 | 2000 | 0 | 0 | Onotoa | - | só o campeão (sem jogos nem tabela) |
 | 2002 | 0 | 0 | Arorae | - | só o campeão (sem jogos nem tabela) |
 | 2004 | 72 | 312 | Tarawa Urban Council | Betio Town Council | grupos e mata-mata |
-| 2006 | 70 | 407 | Betio Town Council | Tarawa Urban Council | grupos e mata-mata |
+| 2006 | 72 | 458 | Betio Town Council | Tarawa Urban Council | grupos e mata-mata |
 | 2009 | 0 | 0 | Betio Town Council | - | só o campeão (sem jogos nem tabela) |
 | 2010 | 15 | 69 | Makin | Marakei | grupos e mata-mata (jogos incompletos) |
 | 2013 | 52 | 198 | Makin | Butaritari | grupos e mata-mata |

@@ -1538,3 +1538,69 @@ na 1ª fase e o Ultimate NZ Soccer dá folga e 0-2 com o Technical na 2ª (a cop
    - **em parte:** NZL2-009 (as 3 certas);
    - **só registro:** NZL2-011 (D-158).
 8. **Próxima:** a parte 4: kir-1, asa-1 ("1996/97"), tga-1 e tuv-1.
+
+## Revisão de 23/12, parte 4 de 6: kir-1, asa-1, tga-1 e tuv-1 — 23/12/2026
+
+1. **O que foi feito:**
+   - **asa-1:**
+     - **ASA1-001 (alto, no ar):** as temporadas que cruzam o ano ganham a barra: "1996/97", "1999/2000" e "2004/05". O
+       ano da lista de campeões vai para `edicoes.LISTA` e para a observação; antes, o site mostrava "1996", "1999" e "2004";
+     - **D-167 (ASA1-005):** 1999/2000 com dois campeões, PanSa e Wild Wild West (`co_campeao`), sem vice;
+     - **ASA1-002:** os 110 jogos de 2025 da plataforma de resultados da federação (Comet, no site da federação de Fiji),
+       com data e rodada. Eles fecham com a tabela da RSSSF: 1 tabela conferida, 0 divergente;
+     - **ASA1-003:** a rodada 11 de 2023 em 10/10 (a RSSSF dá "Oct 9?"); nos outros 5 jogos, a data da plataforma vai na
+       observação;
+     - **ASA1-004:** a observação de 2023 diz que a plataforma mostra outro formato.
+   - **tga-1:**
+     - **D-168 (TGA1-001):** 1971/72 com três campeões: Kolofo'ou, mais Veitongo e Ngele'ia em `co_campeao`
+       ("Veitongo / Ngele'ia", como a bra-ce-1 de 1992), sem vice;
+     - **TGA1-002:** os 36 jogos com placar da fase regular de 2023, pela plataforma da federação. Ficam fora os dois
+       "WBD" (W.O.) do Fasi mo e Afi, que desistiu antes de jogar, e o Lotoha'apai 3-0 Fasi vira "awd" (provável placar
+       dado);
+     - **TGA1-003:** o texto de 2022 diz o que a classificação faz: o Popua, excluído, em último.
+   - **kir-1:**
+     - **KIR1-002:** os 19-2 e 26-4 de 2006 entram (o "(!)" depois do placar escondia os dois jogos);
+     - **KIR1-003:** o jogo repetido de 2006 (Makin 9-1 Nikunau) vai para a fase "Desempate (jogo repetido)", fora da
+       tabela do grupo;
+     - **KIR1-004:** 2010 e 2019 ganham os eliminados nos grupos (6 e 15) abaixo dos clubes do mata-mata, sem números e com
+       a campanha na observação. A tabela publicada de 2010 fica com as 22 linhas;
+     - **D-175 (KIR1-006):** em 2025, "Teinainano Urban Council FC", "Marakei FC" e "Nonouti FC" ficam à parte das seleções
+       das ilhas e dos conselhos;
+     - **KIR1-007:** 3 pontos por vitória em 2010 e 2019;
+     - **KIR1-008:** o 3º lugar de 2013 sem data, com a nota;
+     - **KIR1-010:** as notas da RSSSF vão para a observação ("by default", "result inferred from footage", "Makin nos
+       pênaltis", os placares da súmula de 2025). As tabelas publicadas ganham o grupo: o "Final Table:" era lido como a
+       fase Final. Entram também as linhas com número no nome ("Tarawa Urban Council 1", "Arorae 2").
+   - **tuv-1:**
+     - **TUV1-002:** o artilheiro de 2019, James Lepaio (Tofaga), 15 gols, pela RSSSF e pela Wikipédia (D-75);
+     - **TUV1-004:** em 2012, "o Vaoloa não compareceu" (a nota diz "defaulted", não "forfeited").
+   - **Código comum:** `coleta/comum-oceania/plataforma_comet.py`, o leitor da plataforma, que serve à Samoa Americana
+     (2021-2025) e a Tonga (2022-2026). As páginas ficam em `data/coleta/asa-1/plataforma/` e
+     `data/coleta/tga-1/plataforma/`.
+2. **Commit:** "Coleta Oceania: revisão de 23/12, parte 4 (kir-1, asa-1, tga-1, tuv-1)".
+3. **Teste de carga:**
+   - `kir-1: 17 edições, 433 jogos -> OK`;
+   - `asa-1: 30 edições, 1068 jogos -> OK`;
+   - `tga-1: 43 edições, 237 jogos -> OK`;
+   - `tuv-1: 35 edições, 183 jogos -> OK`.
+4. **Pedidos ao banco e ao painel (agente 1):**
+   - recarregar a **asa-1** e a **tga-1**, que estão no site. Atenção: as temporadas "1996/97", "1999/2000" e "2004/05" da
+     asa-1 trocam de nome. É também o ASA1-006;
+   - carregar a **kir-1** e a **tuv-1** quando entrarem;
+   - **TGA1-004 (escudos de Tonga):** é do agente 1 (`baixar_escudos.py`); a coleta não mexe.
+5. **Decisões:**
+   - Do Guilherme (23/12): D-167, D-168 e D-175, pela recomendação.
+   - Do agente:
+     - os eliminados nos grupos de 2010 e 2019 da kir-1 entram sem números, porque os de cima só têm os números do
+       mata-mata;
+     - na tga-1 de 2023, os W.O. do Fasi mo e Afi ficam fora, como a RSSSF ("desistiu antes de jogar").
+6. **Ainda não feito:**
+   - **ASA1-004:** o formato da plataforma para a 2ª fase de 2023, com placares repetidos. Fica a RSSSF, como a revisão
+     sugeriu.
+   - **TGA1-004:** os escudos, que são do agente 1.
+7. **Ids corrigidos (para a revisão reconferir):**
+   - **completos:** ASA1-001, ASA1-002, ASA1-003, ASA1-004 (a nota), ASA1-005, TGA1-001, TGA1-002, TGA1-003, KIR1-002,
+     KIR1-003, KIR1-004, KIR1-006, KIR1-007, KIR1-008, KIR1-010, TUV1-002 e TUV1-004;
+   - **para o agente 1:** ASA1-006 e TGA1-004.
+8. **Próxima:** a parte 5, as copas (tah-copa, ncl-copa, cok-copa, tga-copa, tuv-copa, fij-copa, sam-copa, asa-copa e
+   sol-copa).

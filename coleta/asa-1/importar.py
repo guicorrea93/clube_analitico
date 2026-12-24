@@ -81,12 +81,14 @@ def ogol_jogos(e: Edicao) -> dict[tuple[str, str], list[dict]]:
 
 
 def montar(e: Edicao, cps: dict, wcp: dict) -> dict:
-    c, v, tr = cps[e.temporada]
+    from edicoes import LISTA
+    ano_lista = LISTA.get(e.temporada, e.temporada)   # "1996/97" é a 1997 da lista de campeões (ASA1-001)
+    c, v, tr = cps[ano_lista]
     d = {"e": e, "jogos": [], "usadas": [], "tabelas": [], "difs": [], "fases": [], "campeao": clube(c, e.ano_inicio) if c else None,
          "vice": clube(v, e.ano_inicio) if v else None, "terceiro": clube(tr, e.ano_inicio) if tr else None,
-         "rsssf_campeao": c, "wiki_campeao": wcp.get(e.temporada),
+         "rsssf_campeao": c, "wiki_campeao": wcp.get(ano_lista),
          "co_campeao": clube(CO_CAMPEOES[e.temporada], e.ano_inicio) if e.temporada in CO_CAMPEOES else None,
-         "divididos": DIVIDIDOS.get(e.temporada, [])}
+         "divididos": DIVIDIDOS.get(ano_lista, [])}
     jogos, usadas, difs, falta = conf.conferir(e)
     assert not falta, f"{e.temporada}: nomes sem clube {falta}"
     d.update(jogos=jogos, usadas=usadas, difs=difs, tabelas=conf.TODAS.get(e.temporada, []),
@@ -109,6 +111,8 @@ def montar(e: Edicao, cps: dict, wcp: dict) -> dict:
             if tabs:
                 d["vice"] = next(r["clube"] for r in tabs[-1].linhas if r["clube"] != d["campeao"])
                 break
+    if d.get("co_campeao"):   # título dividido: sem vice (D-07, D-167)
+        d["vice"] = None
     from explicacoes import TERCEIROS
     if e.temporada in TERCEIROS:
         d["terceiro"] = TERCEIROS[e.temporada][0]
@@ -323,9 +327,12 @@ def gravar(eds: list[dict]) -> None:
                         go_l.append([pid, clube_gol, jog, mi if mi is not None else "", ac or "", tipo, "RSSSF"])
                 n_autor += gm + gv
             fid = f"rsssf:{j.pagina}:{j.linha}" + (f"|ogol:{j.ogol_id}" if getattr(j, "ogol_id", None) else "")
+            fonte_j = "RSSSF"
+            if j.origem == "plataforma":   # a plataforma de resultados da federação (revisão de 23/12/2026)
+                fid, fonte_j = f"comet:{j.linha}", "FFAS (plataforma Comet)"
             pa_l.append([pid, e.temporada, j.fase, j.grupo, j.rodada or "", j.data or "", "", j.mandante, j.visitante,
                          "" if gm is None else gm, "" if gv is None else gv, "" if j.pen_m is None else j.pen_m,
-                         "" if j.pen_v is None else j.pen_v, esp, j.local or "", "", "", "RSSSF", fid,
+                         "" if j.pen_v is None else j.pen_v, esp, j.local or "", "", "", fonte_j, fid,
                          j.gols_texto if j.gols_texto and not sep else "", "; ".join(obs)])
         d["n_gols"], d["n_autor"] = n_gols, n_autor
         for k, f in enumerate(d["fases"], 1):
@@ -358,7 +365,7 @@ def gravar(eds: list[dict]) -> None:
         else:
             ob = [f"sem campeão: título dividido entre {' e '.join(d['divididos'])} (RSSSF; Wikipédia: "
                   f"{'dividido' if wc == 'dividido' else wc or 'sem a informação'})"]
-        if wc and wc != (d["campeao"] or "dividido"):
+        if wc and wc != (d["campeao"] or "dividido") and not (wc == "dividido" and d.get("co_campeao")):
             ob.append(f"a Wikipédia dá {wc}; vale a RSSSF")
         if ndif:
             ob.append(EXPLICACOES.get(e.temporada, "divergência sem explicação"))

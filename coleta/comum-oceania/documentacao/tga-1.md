@@ -5,9 +5,9 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 ## 1. O que temos
 
 - **Edições:** 43, de 1969/70 a 2025; 25 sem jogos.
-- **Jogos:** 201 (199 com placar); **gols:** 944; **gols com autor:** 3 (0%); **cartões:** 0.
+- **Jogos:** 237 (235 com placar); **gols:** 1147; **gols com autor:** 3 (0%); **cartões:** 0.
 - **Clubes:** 46; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 41 edições; **tabelas publicadas guardadas para conferência:** 75 linhas.
+- **Classificação final:** 42 edições; **tabelas publicadas guardadas para conferência:** 75 linhas.
 - **No banco:** sim; **último commit do pacote:** 66d93b53.
 - **Observação da competição:** 1ª divisão de Tonga: o campeonato de clubes da federação (Lion Shield e A Grade nos anos 1970 e 1980; Tongatapu Inter Club Championship de 1984 a 1991; Tonga Club Championship nos anos 1990; Major League desde 2002), de 1969/70 a 2025, uma edição por título, como na lista de campeões da RSSSF (os anos sem campeão conhecido e os não disputados não entram; 1971/72 tem o título dividido e 1991 o campeão desconhecido: ficam sem campeão). Quase sempre só o campeão ou parte dos jogos; jogos completos da liga em 2013, 2021 e 2022.
 
@@ -23,7 +23,8 @@ Major League Premier Division desde 2010/11), uma edição por título, como na 
 - 1969/70 a 2025; fora os anos sem campeão conhecido (1972-73, 1976-77, 1979, 1992-93, 1995-97), os não disputados (2010;
   2020, com a Challenge Cup no lugar da liga; 2024) e 2026 (o Folaha foi campeão da "stage one" em 05/12; não está claro
   se há uma 2ª etapa, e a RSSSF ainda não tem 2026);
-- 1971/72: título dividido entre Kolofo'ou, Veitongo e Ngele'ia: a edição fica sem campeão, com a observação (como a
+- 1971/72: título dividido entre Kolofo'ou, Veitongo e Ngele'ia: três campeões, sem vice (D-168, 23/12/2026, como a D-07;
+  antes a edição ficava sem campeão, com a observação, como a
   D-31); 1991: a RSSSF não sabe o campeão, mas tem 11 jogos: edição sem campeão, como o 2000 da Samoa Americana;
 - 1984 a 1991: o campeonato de clubes de Tongatapu, que a RSSSF e a Wikipédia contam como o título nacional;
 - 1994: só o campeão (a RSSSF só tem a final da Coca-Cola Trophy, que é um torneio de copa);
@@ -60,7 +61,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 5 | 25 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 42 | 74% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 9 | 54 | 96% | 0% | 85% | 0% | 0% | 0% | 1% | 0.0 |
-| 2020s | 4 | 67 | 97% | 0% | 84% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 4 | 103 | 98% | 0% | 89% | 35% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
 
@@ -70,7 +71,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1969/70: 1 clubes
 - 1970/71: 12 clubes
-- 1971/72: 0 clubes
+- 1971/72: 3 clubes
 - 1974: 1 clubes
 - 1975: 2 clubes
 - 1977/78: 1 clubes
@@ -95,8 +96,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2013: 4 clubes
 - 2013/14: 5 clubes
 - 2015 a 2018: 2 clubes
-- 2019 a 2022: 8 clubes
-- 2023: 7 clubes
+- 2019 a 2023: 8 clubes
 - 2025: 1 clubes
 
 **Pontos por vitória:**
@@ -163,7 +163,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2019: jogos incompletos: pontos corridos (8 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
 - 2021: jogos incompletos: fase regular (8 clubes) + quartas de final; 3 pontos por vitória, 1 por empate e 0 por derrota
 - 2022: jogos incompletos: fase regular (8 clubes) + quartas de final + final; 3 pontos por vitória, 1 por empate e 0 por derrota
-- 2023: jogos incompletos: semifinais + 3º lugar + final; 3 pontos por vitória, 1 por empate e 0 por derrota
+- 2023: jogos incompletos: semifinais + 3º lugar + final + fase regular; 3 pontos por vitória, 1 por empate e 0 por derrota
 - 2025: só o campeão (sem jogos nem tabela)
 
 **Fases e grupos de cada edição com mais de uma fase:**
@@ -171,18 +171,18 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2010/11: Fase regular (liga); Semifinal (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2021: Fase regular (liga); Quartas de final (mata_mata, jogo_unico)
 - 2022: Fase regular (liga); Quartas de final (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 2023: Semifinal (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2023: Semifinal (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico); Fase regular (liga)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- lista de campeões da RSSSF: 32 edições
+- lista de campeões da RSSSF: 33 edições
 - RSSSF: 9 edições
 
 **Observações das edições:**
 
 - 1969/70: o 1º campeonato (1970)
 - 1970/71: Divisão A (Kalasi "A"), 12 clubes; jogos de 1 hora no Teufaiva Sportsground; a RSSSF dá as rodadas de 17 e 24/11/1970 como sábados (no calendário, terças-feiras): fica a data da página; a RSSSF só tem parte dos jogos
-- 1971/72: título dividido entre Kolofo'ou, Veitongo e Ngele'ia (RSSSF e Wikipédia): a edição fica sem campeão; sem os jogos (a RSSSF tem jogos da temporada, mas sem separar as divisões)
+- 1971/72: título dividido entre Kolofo'ou, Veitongo e Ngele'ia (RSSSF e Wikipédia): três campeões, sem vice (D-168); sem os jogos (a RSSSF tem jogos da temporada, mas sem separar as divisões)
 - 1974: só o campeão na RSSSF
 - 1975: Class I (1ª divisão), 8 clubes; só o campeão e o vice na RSSSF
 - 1977/78: começou em 17/12/1977, 7 clubes; a lista de campeões da RSSSF dá o título como de 1978; só o campeão na RSSSF
@@ -231,12 +231,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Lotoha'apai United: 16
 - Veitongo: 8
 - Ngele'ia: 8
-- Kolofo'ou: 4
+- Kolofo'ou: 5
 - Navutoka: 2
 - 'Atenisi United: 1
 - Marist (Tonga): 1
 - Nukuhetulu: 1
-- Sem campeão: 1971/72, 1991
+- Sem campeão: 1991
 
 **Campeão e vice de cada edição:**
 
@@ -244,7 +244,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|
 | 1969/70 | Kolofo'ou | — |
 | 1970/71 | Kolofo'ou | — |
-| 1971/72 | — | — |
+| 1971/72 | Kolofo'ou | — |
 | 1974 | Kolofo'ou | — |
 | 1975 | Kolofo'ou | Navutoka |
 | 1977/78 | Veitongo | — |
@@ -300,8 +300,9 @@ Registradas em `coleta/tga-1/explicacoes.py`; cada uma também aparece no relat�
 
 - **tonga2022 · 117:** «bt» → «9-1»: a final sem placar na RSSSF ("bt" = venceu) ganha o 9-1 do Oceania Football Center (ver CORRIGE)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 13)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 14)
 
+- **plataforma · 2697596570:** ({'especial': 'awd'}, 'provável placar dado: a RSSSF diz que o Fasi moe Afi desistiu antes de jogar, e a plataforma da federação dá os outros jogos dele como W.O. ("WBD") ou sem placar')
 - **tonga90 · 19:** ({'especial': 'wo_m', 'nota': ''}, '"awarded to Houmakelikao; \'Atenisi fielded 2 unregistered players": vitória dada ao Houmakelikao (o \'Atenisi usou 2 jogadores sem registro); em campo, 2-4')
 - **tonga90 · 27:** ({'especial': 'wo_m'}, '"w/o": W.O. a favor do Muniao')
 - **tonga03 · 41:** ({'nota': 'a RSSSF tem dúvida do placar (talvez 3-0 ou 4-0)'}, 'nota da página traduzida')
@@ -333,7 +334,7 @@ Registradas em `coleta/tga-1/explicacoes.py`; cada uma também aparece no relat�
 ### Ordem final de uma fase sem a tabela final (`ORDEM_FINAL`, 3)
 
 - **2009:** Marist (Tonga), Lotoha'apai United, Manuka, Ngele'ia, 'Ahau: ordem final pela RSSSF ("Final Table", sem os números)
-- **2022:** Veitongo, Navutoka, Folaha, Lotoha'apai United, Nukuhetulu, Lavengatonga, Fasi moe Afi: classificação final pela RSSSF ("Final Ranking", sem os números; o Popua, excluído, fica de fora)
+- **2022:** Veitongo, Navutoka, Folaha, Lotoha'apai United, Nukuhetulu, Lavengatonga, Fasi moe Afi: classificação final pela RSSSF ("Final Ranking", sem os números); o Popua, excluído depois de 3 W.O. seguidos, fica em último, como nas outras ligas (a "Final Ranking" da RSSSF tem só os 7 outros)
 - **2023:** Navutoka, Veitongo, Nukuhetulu, Folaha, Lavengatonga, Lotoha'apai United, Marist (Tonga): ordem da fase regular pela RSSSF ("Final Ranking", sem os números, salvo os do Navutoka: 14 jogos, 14 vitórias, 42 pontos)
 
 ### Identidade dos clubes

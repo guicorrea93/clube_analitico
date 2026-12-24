@@ -28,3 +28,4 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 2023,1,Semifinal,mata_mata,,jogo_unico,
 2023,2,Disputa do 3º lugar,mata_mata,,jogo_unico,
 2023,3,Final,mata_mata,,jogo_unico,
+2023,4,Fase regular,liga,,pontos_corridos,todos contra todos; os primeiros vão à fase seguinte

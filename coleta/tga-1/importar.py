@@ -85,7 +85,7 @@ def montar(e: Edicao, cps: dict, wcp: dict) -> dict:
     d = {"e": e, "jogos": [], "usadas": [], "tabelas": [], "difs": [], "fases": [], "campeao": clube(c, e.ano_inicio) if c else None,
          "vice": clube(v, e.ano_inicio) if v else None, "terceiro": clube(tr, e.ano_inicio) if tr else None,
          "rsssf_campeao": c, "wiki_campeao": wcp.get(e.temporada),
-         "co_campeao": clube(CO_CAMPEOES[e.temporada], e.ano_inicio) if e.temporada in CO_CAMPEOES else None,
+         "co_lista": [clube(x, e.ano_inicio) for x in CO_CAMPEOES.get(e.temporada, [])],
          "divididos": DIVIDIDOS.get(e.temporada, [])}
     jogos, usadas, difs, falta = conf.conferir(e)
     assert not falta, f"{e.temporada}: nomes sem clube {falta}"
@@ -98,7 +98,10 @@ def montar(e: Edicao, cps: dict, wcp: dict) -> dict:
         if len(cand) == 1:
             j.ogol_id = cand[0]["id"]
             j.data = j.data or cand[0]["data"]
-    if not d["campeao"]:   # edição sem campeão (1971/72, título dividido; 1991, desconhecido): sem vice nem pódio (D-31 A)
+    d["co_campeao"] = " / ".join(d["co_lista"]) or None
+    if d["co_lista"]:   # título dividido (1971/72): sem vice (D-168)
+        d["vice"] = None
+    if not d["campeao"]:   # edição sem campeão (1991, desconhecido): sem vice nem pódio (D-31 A)
         return d
     fin = [j for j in jogos if j.fase == FINAL]
     if not d["vice"] and fin:
@@ -165,7 +168,7 @@ def classificacao(d: dict) -> list[dict]:
                 if "[excluído]" in (r.get("obs") or "") or re.search(r"\b(excluded|disqualified)\b", r.get("obs") or "", re.I):
                     obs = "; ".join(x for x in ("excluído no meio da liga (os jogos valeram)", obs) if x)
                 linha_de[r["clube"]] = (r, f"RSSSF ({t.pagina}, linha {t.linha})", obs)
-    for c in (d["campeao"], d.get("co_campeao"), d["vice"], d["terceiro"]):
+    for c in (d["campeao"], *d.get("co_lista", []), d["vice"], d["terceiro"]):
         add(c, *linha_de.get(c, (None, "", "")))
     for t in [t for t in tabs if t.fase == TITULO][-1:]:
         for r in t.linhas:
@@ -201,7 +204,7 @@ def classificacao(d: dict) -> list[dict]:
 
 def situacao(r: dict, d: dict) -> str:
     from explicacoes import SITUACOES
-    if r["clube"] in (d["campeao"], d.get("co_campeao")):
+    if r["clube"] in (d["campeao"], *d.get("co_lista", [])):
         return "campeao"
     if r["clube"] == d["vice"]:
         return "vice"
@@ -323,9 +326,12 @@ def gravar(eds: list[dict]) -> None:
                         go_l.append([pid, clube_gol, jog, mi if mi is not None else "", ac or "", tipo, "RSSSF"])
                 n_autor += gm + gv
             fid = f"rsssf:{j.pagina}:{j.linha}" + (f"|ogol:{j.ogol_id}" if getattr(j, "ogol_id", None) else "")
+            fonte_j = "RSSSF"
+            if j.origem == "plataforma":   # a plataforma de resultados da federação (revisão de 23/12/2026)
+                fid, fonte_j = f"comet:{j.linha}", "TFA (plataforma Comet)"
             pa_l.append([pid, e.temporada, j.fase, j.grupo, j.rodada or "", j.data or "", "", j.mandante, j.visitante,
                          "" if gm is None else gm, "" if gv is None else gv, "" if j.pen_m is None else j.pen_m,
-                         "" if j.pen_v is None else j.pen_v, esp, j.local or "", "", "", "RSSSF", fid,
+                         "" if j.pen_v is None else j.pen_v, esp, j.local or "", "", "", fonte_j, fid,
                          j.gols_texto if j.gols_texto and not sep else "", "; ".join(obs)])
         d["n_gols"], d["n_autor"] = n_gols, n_autor
         for k, f in enumerate(d["fases"], 1):
@@ -360,7 +366,7 @@ def gravar(eds: list[dict]) -> None:
                   f"{'dividido' if wc == 'dividido' else wc or 'sem a informação'})"]
         else:
             ob = [f"sem campeão: a RSSSF não sabe o campeão (Wikipédia: {wc or 'sem a informação'})"]
-        if wc and wc != (d["campeao"] or ("dividido" if d["divididos"] else None)):
+        if wc and wc != (d["campeao"] or ("dividido" if d["divididos"] else None)) and not (wc == "dividido" and d.get("co_campeao")):
             ob.append(f"a Wikipédia dá {wc}; vale a RSSSF")
         if ndif:
             ob.append(EXPLICACOES.get(e.temporada, "divergência sem explicação"))

@@ -15,9 +15,9 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Vanuatuense | 16 (2010–2026) | 2 | 259 | 57 | 0 | 78 | 12 / 1 | sim | 66d93b53 | 0 | [van-1](van-1.md) |
 | Campeonato Cookense | 53 (1950–2026) | 25 | 817 | 0 | 0 | 11 | 17 / 1 | sim | 66d93b53 | 0 | [cok-1](cok-1.md) |
 | Campeonato Samoano | 36 (1979–2026) | 13 | 1451 | 23 | 0 | 41 | 11 / 1 | sim | 66d93b53 | 0 | [sam-1](sam-1.md) |
-| Campeonato Samoano-Americano | 30 (1976–2025) | 10 | 958 | 9 | 0 | 39 | 13 / 0 | sim | 66d93b53 | 5 | [asa-1](asa-1.md) |
-| Campeonato Tonganês | 43 (1969/70–2025) | 25 | 201 | 3 | 0 | 46 | 3 / 0 | sim | 66d93b53 | 3 | [tga-1](tga-1.md) |
-| Chatham Cup | 98 (1923–2026) | 0 | 8361 | 4801 | 0 | 666 | 0 / 8 | sim | 3f0958ef | 19 | [nzl-copa](nzl-copa.md) |
+| Campeonato Samoano-Americano | 30 (1976–2025) | 9 | 1068 | 9 | 0 | 40 | 14 / 0 | sim | 66d93b53 | 5 | [asa-1](asa-1.md) |
+| Campeonato Tonganês | 43 (1969/70–2025) | 25 | 237 | 3 | 0 | 46 | 3 / 0 | sim | 66d93b53 | 3 | [tga-1](tga-1.md) |
+| Chatham Cup | 98 (1923–2026) | 0 | 8361 | 4801 | 0 | 666 | 0 / 8 | sim | 00955628 | 19 | [nzl-copa](nzl-copa.md) |
 | Knockout Championship (Ilhas Salomão) | 2 (2011–2012) | 0 | 24 | 0 | 0 | 8 | 0 / 0 | sim | fd6bf7f1 | 1 | [sol-copa](sol-copa.md) |
 | Fiji FA Cup Tournament | 35 (1991–2026) | 0 | 518 | 0 | 0 | 14 | 23 / 3 | sim | 66d93b53 | 2 | [fij-copa](fij-copa.md) |
 | Coupe de Calédonie | 71 (1954–2026) | 0 | 549 | 0 | 0 | 112 | 0 / 0 | sim | 66d93b53 | 7 | [ncl-copa](ncl-copa.md) |
@@ -27,8 +27,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | FFAS President's Cup | 4 (2010–2014) | 0 | 17 | 0 | 0 | 16 | 0 / 0 | não | 66d93b53 | 2 | [asa-copa](asa-copa.md) |
 | Copa de Tonga | 18 (1981–2024/25) | 8 | 55 | 0 | 0 | 32 | 0 / 0 | não | 66d93b53 | 5 | [tga-copa](tga-copa.md) |
 | Campeonato Tuvaluano | 35 (1980–2026) | 23 | 183 | 0 | 0 | 13 | 9 / 0 | não | 66d93b53 | 4 | [tuv-1](tuv-1.md) |
-| Campeonato Kiribatiano | 17 (1984–2025) | 8 | 431 | 0 | 0 | 50 | 7 / 0 | não | 66d93b53 | 10 | [kir-1](kir-1.md) |
-| Ligas Regionais da Nova Zelândia | 57 (1970–2026) | 0 | 20670 | 0 | 0 | 241 | 20 / 37 | não | cb2070ad | 12 | [nzl-2](nzl-2.md) |
+| Campeonato Kiribatiano | 17 (1984–2025) | 8 | 433 | 0 | 0 | 53 | 7 / 0 | não | 66d93b53 | 10 | [kir-1](kir-1.md) |
+| Ligas Regionais da Nova Zelândia | 57 (1970–2026) | 0 | 20670 | 0 | 0 | 241 | 20 / 37 | não | 00955628 | 12 | [nzl-2](nzl-2.md) |
 | 2ª Divisão Fijiana | 26 (1985–2026) | 3 | 526 | 17 | 0 | 18 | 12 / 1 | não | 66d93b53 | 5 | [fij-2](fij-2.md) |
 | Promotion d'Honneur da Nova Caledônia | 21 (2002–2026) | 2 | 1288 | 0 | 0 | 108 | 5 / 3 | não | 66d93b53 | 5 | [ncl-2](ncl-2.md) |
 | Segunda Divisão Taitiana | 31 (1965–2025/26) | 7 | 1995 | 169 | 0 | 48 | 19 / 0 | não | 66d93b53 | 2 | [tah-2](tah-2.md) |

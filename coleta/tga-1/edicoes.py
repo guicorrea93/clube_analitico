@@ -5,7 +5,8 @@ Major League Premier Division desde 2010/11), uma edição por título, como na 
 - 1969/70 a 2025; fora os anos sem campeão conhecido (1972-73, 1976-77, 1979, 1992-93, 1995-97), os não disputados (2010;
   2020, com a Challenge Cup no lugar da liga; 2024) e 2026 (o Folaha foi campeão da "stage one" em 05/12; não está claro
   se há uma 2ª etapa, e a RSSSF ainda não tem 2026);
-- 1971/72: título dividido entre Kolofo'ou, Veitongo e Ngele'ia: a edição fica sem campeão, com a observação (como a
+- 1971/72: título dividido entre Kolofo'ou, Veitongo e Ngele'ia: três campeões, sem vice (D-168, 23/12/2026, como a D-07;
+  antes a edição ficava sem campeão, com a observação, como a
   D-31); 1991: a RSSSF não sabe o campeão, mas tem 11 jogos: edição sem campeão, como o 2000 da Samoa Americana;
 - 1984 a 1991: o campeonato de clubes de Tongatapu, que a RSSSF e a Wikipédia contam como o título nacional;
 - 1994: só o campeão (a RSSSF só tem a final da Coca-Cola Trophy, que é um torneio de copa);
@@ -74,7 +75,7 @@ _ED: list[tuple] = [
      "Divisão A (Kalasi \"A\"), 12 clubes; jogos de 1 hora no Teufaiva Sportsground; a RSSSF dá as rodadas de 17 e "
      "24/11/1970 como sábados (no calendário, terças-feiras): fica a data da página", PARTE),
     ("1971/72", 1971, 1972, f"{LION} 1971/72", [], None,
-     "título dividido entre Kolofo'ou, Veitongo e Ngele'ia (RSSSF e Wikipédia): a edição fica sem campeão",
+     "título dividido entre Kolofo'ou, Veitongo e Ngele'ia (RSSSF e Wikipédia): três campeões, sem vice (D-168)",
      "sem os jogos (a RSSSF tem jogos da temporada, mas sem separar as divisões)"),
     ("1974", 1974, 1974, f"{LION} 1974", [], None, SO, ""),
     ("1975", 1975, 1975, "Class I 1975", [], None, "Class I (1ª divisão), 8 clubes", "só o campeão e o vice na RSSSF"),

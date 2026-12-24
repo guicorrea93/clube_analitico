@@ -1,8 +1,8 @@
 temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
-1997,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
-2000,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
-2005,1,Semifinal,mata_mata,,jogo_unico,
-2005,2,Final,mata_mata,,jogo_unico,
+1996/97,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+1999/2000,1,Fase única,liga,,pontos_corridos,todos contra todos (turno único ou turno e returno); o 1º é o campeão
+2004/05,1,Semifinal,mata_mata,,jogo_unico,
+2004/05,2,Final,mata_mata,,jogo_unico,
 2007,1,Fase de grupos,liga,,pontos_corridos,"dois grupos, todos contra todos; os primeiros de cada ao mata-mata"
 2007,2,Semifinal,mata_mata,,jogo_unico,
 2007,3,Final,mata_mata,,jogo_unico,

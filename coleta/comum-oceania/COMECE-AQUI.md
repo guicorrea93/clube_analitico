@@ -339,7 +339,7 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    {{goal}} é autor; a região da RSSSF acaba na rodada nacional; o "won N-N but fielded" vira "awd"; o "replay after X
    fielded" é o jogo repetido (1978); a nota "o Ultimate NZ Soccer dá 2-0" nos W.O. Carga OK; avisos de mata-mata 92 -> 49.
    Recado no fim de `docs/coleta/pedidos-oceania.md` ("Revisão de 23/12, parte 2").
-44. **Correções da revisão de 23/12, parte 3 de 6: nzl-2 (ordem do Guilherme, 23/12).** D-158 (Caversham campeão de
+44. **Correções da revisão de 23/12, parte 3 de 6: nzl-2 (ordem do Guilherme, 23/12).** No GitHub (00955628). D-158 (Caversham campeão de
    2000: só registro), D-159 (o último da NSL do playoff fora da classificação: `importar.ULTIMO_NSL`; vices de 1973-1975
    Christchurch Rangers, Porirua United, Christchurch Rangers), D-160 (New Plymouth Old Boys = New Plymouth Rangers, nome da
    nzl-1; o "New Plymouth Rangers" de 1989 da nzl-copa fica à parte, "Rangers (New Plymouth)") e D-165 na nzl-2 (FC Nelson =
@@ -349,6 +349,14 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    rodada da RSSSF em 1.630 jogos das ligas regionais de 2000-2005 (`coleta/nzl-2/datas_rsssf.py`: só o de mesmo mando e
    placar); quem subiu para a NSL em 1977-1982 e 1987-1990. Leitor comum: "[?]" = data desconhecida. Carga OK (nzl-2,
    nzl-copa, nzl-1). Recado no fim de `docs/coleta/pedidos-oceania.md` ("Revisão de 23/12, parte 3").
+45. **Correções da revisão de 23/12, parte 4 de 6: kir-1, asa-1, tga-1 e tuv-1 (ordem do Guilherme, 23/12).** asa-1:
+   temporadas com a barra ("1996/97", "1999/2000", "2004/05"; `edicoes.LISTA` liga ao ano da lista de campeões), 1999/2000
+   com dois campeões (D-167), 2025 com os 110 jogos da plataforma da federação (Comet). tga-1: 1971/72 com três campeões
+   (D-168; `co_campeao` "Veitongo / Ngele'ia"), 2023 com os 36 jogos da plataforma. kir-1: "(!)" depois do placar, o jogo
+   repetido de 2006 fora da tabela ("Desempate (jogo repetido)"), os eliminados nos grupos de 2010 e 2019, os times de clubes
+   de 2025 à parte (D-175), "Final Table:" não é a final, nome com número nas tabelas, notas da RSSSF. tuv-1: artilheiro de
+   2019 (D-75) e "defaulted". Leitor comum novo: `plataforma_comet.py` (páginas em `data/coleta/<slug>/plataforma/`). Carga
+   OK nas quatro. Recado no fim de `docs/coleta/pedidos-oceania.md` ("Revisão de 23/12, parte 4").
 
 ### Decisões do Guilherme (23/11)
 
@@ -1072,3 +1080,9 @@ módulos de cada competição está em `coleta/comum-sulamerica/COMECE-AQUI.md`,
   - jogos "A  -  B" e "n/p" somem do leitor sem aviso: varra o trecho à parte para listá-los no relatório;
   - na lista de copas da RSSSF o vencedor vem à esquerda, não o mandante (em 2021 a lista e a página escrevem a final ao
     contrário, com os pênaltis invertidos); a final de 2023 foi em 30/09: não supor o 1º de outubro.
+- **Plataforma Comet (asa-1 2025, tga-1 2023; revisão de 23/12):**
+  - a página repete os jogos em mais de uma aba: o número no fim do link do jogo é o identificador (o "Match N" às vezes vem
+    sem o número);
+  - a célula do placar traz o intervalo e um texto ("4 : 2 (3:1)Score", "0 : 0 (0:0)WBD GAME"): "WBD" é vitória por W.O.;
+  - no Git Bash, o heredoc troca o "" de uma regex por um caractere de controle (backspace): escreva o código com Write.
+

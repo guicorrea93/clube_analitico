@@ -4,7 +4,7 @@ Gerado por `python coleta/asa-1/importar.py`. Pacote em `data/coleta/asa-1/pacot
 
 ## Resumo
 
-- 30 edições (1976 a 2025), 20 com jogos; 958 jogos, 5481 gols, 9 com autor.
+- 30 edições (1976 a 2025), 21 com jogos; 1068 jogos, 6336 gols, 9 com autor.
 - Escopo aprovado pelo Guilherme em 15/12/2026, depois de pesquisa a fundo (docstrings de `coleta/asa-1/edicoes.py` e `coleta/asa-1/clubes_asa.py`):
   - a liga da FFAS (ASFA Soccer League, FFAS Senior League, FFAS National League), de 1976 a 2025, uma edição por título da lista da RSSSF; fora os anos sem campeão conhecido (1977-80, 1984-91, 1993-96, 1998, 2004, 2006), 2020 (não houve) e 2026 (sem resultado);
   - de 2012 a 2015 só a Divisão 1; fora a President's Cup, o torneio de 7 contra 7 de 2006, a liga dissidente de 2002 e as ligas escolares e de base;
@@ -20,6 +20,13 @@ Gerado por `python coleta/asa-1/importar.py`. Pacote em `data/coleta/asa-1/pacot
 
 ## Correções e decisões
 
+- `amsamoa2023 / 121`: data da plataforma de resultados da federação (Comet); a RSSSF dá "Oct 9?".
+- `amsamoa2023 / 122`: data da plataforma de resultados da federação (Comet); a RSSSF dá "Oct 9?".
+- `amsamoa2021 / 151`: data da RSSSF; a plataforma de resultados da federação (Comet) dá 06/12/2021.
+- `amsamoa2021 / 170`: data da RSSSF; a plataforma de resultados da federação (Comet) dá 16/10/2021.
+- `amsamoa2023 / 54`: data da RSSSF; a plataforma de resultados da federação (Comet) dá 19/08/2023.
+- `amsamoa2023 / 55`: data da RSSSF; a plataforma de resultados da federação (Comet) dá 19/08/2023.
+- `amsamoa2024 / 81`: data da RSSSF; a plataforma de resultados da federação (Comet) dá 31/08/2024.
 - `amsamoa00 / 24`: a data está no fim da linha ("[Mar 25]"), onde o leitor não pega.
 - `amsamoa08 / 82`: a nota continua na linha de baixo, ao lado do jogo seguinte.
 - `amsamoa08 / 83`: o fim da nota do jogo de cima ("loss against both]") está nesta linha.
@@ -66,13 +73,13 @@ Os jogos da RSSSF comparados com os do ogol (mesmo par de clubes, a data mais pr
 | 1982 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | Pago Eagles |  | só o campeão na RSSSF |
 | 1983 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | Nuu'uli |  | só o campeão na RSSSF |
 | 1992 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | Nuu'uli |  | só o campeão na RSSSF |
-| 1997 | jogos incompletos: pontos corridos | 2 | 2 | 4 | 0 | Pago Eagles |  | a liga de 1996/97 ("PYSO League"), a 1997 da lista de campeões; a RSSSF só tem 2 jogos (dezembro de 1996) |
+| 1996/97 | jogos incompletos: pontos corridos | 2 | 2 | 4 | 0 | Pago Eagles |  | a liga de 1996/97 ("PYSO League"), a 1997 da lista de campeões; a RSSSF só tem 2 jogos (dezembro de 1996) |
 | 1999 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | Konica Machine |  | só o campeão na RSSSF |
-| 2000 | jogos incompletos: pontos corridos | 1 | 1 | 1 | 0 | (dividido: PanSa Soccer Club e Wild Wild West) |  | título dividido entre PanSa e Wild Wild West (RSSSF e Wikipédia): a edição fica sem campeão; o Wild Wild West não está entre os 8 participantes que a RSSSF lista; a RSSSF só tem um jogo (a última rodada); Wikipédia: dividido |
+| 1999/2000 | jogos incompletos: pontos corridos | 1 | 1 | 1 | 0 | PanSa e Wild Wild West |  | título dividido entre PanSa e Wild Wild West (RSSSF e Wikipédia): dois campeões, sem vice (D-167); o Wild Wild West não está entre os 8 participantes que a RSSSF lista; a RSSSF só tem um jogo (a última rodada); Wikipédia: dividido |
 | 2001 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | PanSa |  | só o campeão na RSSSF |
 | 2002 | só o campeão e o vice (sem jogos nem tabela) | 0 | 0 | 0 | 0 | PanSa | Utulei Youth | a liga oficial (o PanSa perdeu um jogo só; o Utulei ficou 8 pontos atrás); fora a liga dissidente dos 14 clubes impedidos de jogar a oficial; só o campeão e o vice na RSSSF |
 | 2003 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | Manumea |  | campeão "assumed" pela RSSSF, a partir de um anúncio do primeiro-ministro de Samoa, Tuilaepa Sailele Malielegaoi (feriado se o Manumea ganhasse o título da Oceania); fica o campeão da lista da RSSSF e da Wikipédia |
-| 2005 | jogos incompletos: semifinais + final | 2 | 2 | 4 | 0 | PanSa | Konica Machine | 17 clubes em três grupos; os 2 primeiros de cada num turno único; os 2 primeiros à final (RSSSF); a RSSSF só tem uma semifinal e a final |
+| 2004/05 | jogos incompletos: semifinais + final | 2 | 2 | 4 | 0 | PanSa | Konica Machine | 17 clubes em três grupos; os 2 primeiros de cada num turno único; os 2 primeiros à final (RSSSF); a RSSSF só tem uma semifinal e a final |
 | 2007 | fase de grupos (16 clubes) + semifinais + final; 3 pontos por vitória, 1 por empate e 0 por derrota | 59 | 59 | 420 | 0 | Konica (Samoa Americana) | Peace Brothers | dois grupos de 8 (turno único); os 2 primeiros de cada às semifinais |
 | 2008 | jogos incompletos: pontos corridos (13 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 58 | 58 | 368 | 0 | Pago Youth | Black Roses | 13 clubes, turno único; Utulei Youth excluído depois de 3 ausências (o resto foi dado 0-3); a RSSSF só tem parte dos jogos |
 | 2009 | pontos corridos (10 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 35 | 35 | 214 | 0 | Black Roses | Ilaoa & To'omata | interrompida depois da 7ª rodada (de 9) pelo tsunami de 29/09/2009, que estragou o único campo de Pago Pago; os playoffs dos 4 primeiros também foram cancelados e o líder foi declarado campeão |
@@ -88,9 +95,9 @@ Os jogos da RSSSF comparados com os do ogol (mesmo par de clubes, a data mais pr
 | 2019 | fase regular (11 clubes) + grupo do título (5 clubes) + grupo inferior (4 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 65 | 65 | 395 | 0 | Pago Youth | Utulei Youth | fase regular (11 clubes, turno único), depois os 5 primeiros (o título) e o 6º ao 9º, somando os pontos da fase regular; Green Bay e Tafuna Jets excluídos depois de 2 W.O. (o resto foi dado 0-3); as últimas rodadas foram canceladas (surto de sarampo e jogos sem importância) |
 | 2021 | pontos corridos (10 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 90 | 90 | 537 | 0 | Vaiala Tongan | Pago Youth | 10 clubes, turno e returno |
 | 2022 | pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 110 | 110 | 528 | 0 | Ilaoa & To'omata | Pago Youth | 11 clubes, turno e returno |
-| 2023 | fase regular (11 clubes) + grupo do título (5 clubes) + grupo inferior (6 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 75 | 75 | 502 | 0 | Royal Puma | Pago Youth | fase regular (11 clubes, turno único), depois os 5 primeiros (o título) e os 5 seguintes, somando os pontos da fase regular (o Tafuna Jets não jogou a 2ª fase) |
+| 2023 | fase regular (11 clubes) + grupo do título (5 clubes) + grupo inferior (6 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 75 | 75 | 502 | 0 | Royal Puma | Pago Youth | fase regular (11 clubes, turno único), depois os 5 primeiros (o título) e os 5 seguintes, somando os pontos da fase regular (o Tafuna Jets não jogou a 2ª fase); a plataforma de resultados da federação mostra a 2ª metade como um returno de todos contra todos, com placares repetidos em datas diferentes e jogos até 09/12 (a liga acabou em 04/11): fica a RSSSF, cujos 55 jogos da fase regular batem com a plataforma (ASA1-004) |
 | 2024 | pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 110 | 110 | 893 | 0 | Pago Youth | PanSa | 11 clubes, turno e returno |
-| 2025 | só a tabela final (sem jogos); 3 pontos por vitória | 0 | 0 | 0 | 0 | Royal Puma | Pago Youth | 11 clubes, turno e returno; só a tabela final na RSSSF |
+| 2025 | pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 110 | 110 | 855 | 0 | Royal Puma | Pago Youth | 11 clubes, turno e returno; os jogos da plataforma de resultados da federação (Comet), conferidos com a tabela da RSSSF |
 
 ## O que não deu para coletar
 

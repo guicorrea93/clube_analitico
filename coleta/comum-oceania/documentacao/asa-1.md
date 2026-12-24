@@ -4,10 +4,10 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 ## 1. O que temos
 
-- **Edições:** 30, de 1976 a 2025; 10 sem jogos.
-- **Jogos:** 958 (954 com placar); **gols:** 5481; **gols com autor:** 9 (0%); **cartões:** 0.
-- **Clubes:** 39; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 29 edições; **tabelas publicadas guardadas para conferência:** 253 linhas.
+- **Edições:** 30, de 1976 a 2025; 9 sem jogos.
+- **Jogos:** 1068 (1064 com placar); **gols:** 6336; **gols com autor:** 9 (0%); **cartões:** 0.
+- **Clubes:** 40; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Classificação final:** 30 edições; **tabelas publicadas guardadas para conferência:** 253 linhas.
 - **No banco:** sim; **último commit do pacote:** 66d93b53.
 - **Observação da competição:** 1ª divisão da Samoa Americana: a liga da federação (ASFA Soccer League; FFAS Senior League desde 2008, com a Divisão 1 de 2012 a 2015; FFAS National League desde 2016), de 1976 a 2025, uma edição por título, como na lista de campeões da RSSSF (os anos sem campeão conhecido não entram; 2000 tem o título dividido e fica sem campeão). Até 2005 quase só o campeão; jogos completos em 2007, 2009, 2010, de 2012 a 2014 e de 2018 a 2024 (2025 só a tabela).
 
@@ -22,7 +22,11 @@ de campeões da RSSSF (amsamoachamp.html). Escopo aprovado pelo Guilherme em 15/
 - 1976 a 2025; fora os anos sem campeão conhecido (1977-80, 1984-91, 1993-96, 1998, 2004 e 2006), 2020 (não houve), 2026
   (sem resultado), a Divisão 2 (2012-2015), a President's Cup, o torneio de 7 contra 7 de 2006 (a Wikipédia dá o Tafuna
   Jets; a RSSSF não conta como título), a liga dissidente de 2002 e as ligas escolares e de base;
-- 2000: título dividido entre PanSa e Wild Wild West: a edição fica sem campeão, com a observação (como a D-31);
+- 2000 (1999/2000): título dividido entre PanSa e Wild Wild West: dois campeões, sem vice (D-167, 23/12/2026, como a D-07;
+  antes a edição ficava sem campeão);
+- temporadas que cruzam o ano com a barra: "1996/97", "1999/2000" e "2004/05", as de 1997, 2000 e 2005 da lista de campeões
+  (revisão de 23/12/2026, ASA1-001: antes "1997" com ano_inicio 1996, e o site mostrava "1996");
+- 2025: os 110 jogos da plataforma de resultados da federação (Comet), conferidos com a tabela da RSSSF (ASA1-002);
 - 1976 (Tafuna Jets: a RSSSF dá o clube como fundado em 1987) e 2003 (Manumea: "assumed" pela RSSSF) ficam, com a
   observação.
 
@@ -37,9 +41,9 @@ Cada trecho é (página, linha inicial, linha final, fase, grupo), em linhas do 
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 13.
+- **Edições em que todas as tabelas fecham com os jogos:** 14.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
-- **Edições sem tabela para conferir** (17): 1976, 1981, 1982, 1983, 1992, 1997, 1999, 2000, 2001, 2002, 2003, 2005, 2008, 2011, 2015, 2017, 2025.
+- **Edições sem tabela para conferir** (16): 1976, 1981, 1982, 1983, 1992, 1996/97, 1999, 1999/2000, 2001, 2002, 2003, 2004/05, 2008, 2011, 2015, 2017.
 - **Edições com menos jogos que o esperado:** nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -53,7 +57,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 4 | 3 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 7 | 154 | 100% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 10 | 416 | 100% | 0% | 95% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 5 | 385 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 5 | 495 | 100% | 0% | 100% | 22% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
 
@@ -62,13 +66,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Número de clubes:**
 
 - 1976 a 1992: 1 clubes
-- 1997: 4 clubes
+- 1996/97: 4 clubes
 - 1999: 1 clubes
-- 2000: 2 clubes
+- 1999/2000: 3 clubes
 - 2001: 1 clubes
 - 2002: 2 clubes
 - 2003: 1 clubes
-- 2005: 3 clubes
+- 2004/05: 3 clubes
 - 2007: 16 clubes
 - 2008: 13 clubes
 - 2009: 10 clubes
@@ -85,13 +89,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Pontos por vitória:**
 
-- 1976 a 2005: 
+- 1976 a 2004/05: 
 - 2007 a 2025: 3
 
 **Nome oficial:**
 
 - 1976 a 1992: ASFA Soccer League <ano>
-- 1997: PYSO League <ano>
+- 1996/97: PYSO League <ano>
 - 1999 a 2007: ASFA Soccer League <ano>
 - 2008 a 2011: FFAS Senior League <ano>
 - 2012 a 2015: FFAS Senior League <ano> Division 1
@@ -100,13 +104,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Formato** (fases na ordem, do edicoes.csv):
 
 - 1976 a 1992: só o campeão (sem jogos nem tabela)
-- 1997: jogos incompletos: pontos corridos
+- 1996/97: jogos incompletos: pontos corridos
 - 1999: só o campeão (sem jogos nem tabela)
-- 2000: jogos incompletos: pontos corridos
+- 1999/2000: jogos incompletos: pontos corridos
 - 2001: só o campeão (sem jogos nem tabela)
 - 2002: só o campeão e o vice (sem jogos nem tabela)
 - 2003: só o campeão (sem jogos nem tabela)
-- 2005: jogos incompletos: semifinais + final
+- 2004/05: jogos incompletos: semifinais + final
 - 2007: fase de grupos (16 clubes) + semifinais + final; 3 pontos por vitória, 1 por empate e 0 por derrota
 - 2008: jogos incompletos: pontos corridos (13 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
 - 2009: pontos corridos (10 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
@@ -122,12 +126,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2021: pontos corridos (10 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
 - 2022: pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
 - 2023: fase regular (11 clubes) + grupo do título (5 clubes) + grupo inferior (6 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
-- 2024: pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
-- 2025: só a tabela final (sem jogos); 3 pontos por vitória
+- 2024 a 2025: pontos corridos (11 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
-- 2005: Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2004/05: Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2007: Fase de grupos (liga); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2010: Fase de grupos (liga); Fase preliminar (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2011: Fase de grupos (liga); Semifinal (mata_mata, jogo_unico); Disputa do 3º lugar (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
@@ -139,7 +142,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
 - RSSSF: 18 edições
-- lista de campeões da RSSSF: 11 edições
+- lista de campeões da RSSSF: 12 edições
 
 **Observações das edições:**
 
@@ -148,13 +151,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1982: só o campeão na RSSSF
 - 1983: só o campeão na RSSSF
 - 1992: só o campeão na RSSSF
-- 1997: a liga de 1996/97 ("PYSO League"), a 1997 da lista de campeões; a RSSSF só tem 2 jogos (dezembro de 1996)
+- 1996/97: a liga de 1996/97 ("PYSO League"), a 1997 da lista de campeões; a RSSSF só tem 2 jogos (dezembro de 1996)
 - 1999: só o campeão na RSSSF
-- 2000: título dividido entre PanSa e Wild Wild West (RSSSF e Wikipédia): a edição fica sem campeão; o Wild Wild West não está entre os 8 participantes que a RSSSF lista; a RSSSF só tem um jogo (a última rodada)
+- 1999/2000: título dividido entre PanSa e Wild Wild West (RSSSF e Wikipédia): dois campeões, sem vice (D-167); o Wild Wild West não está entre os 8 participantes que a RSSSF lista; a RSSSF só tem um jogo (a última rodada)
 - 2001: só o campeão na RSSSF
 - 2002: a liga oficial (o PanSa perdeu um jogo só; o Utulei ficou 8 pontos atrás); fora a liga dissidente dos 14 clubes impedidos de jogar a oficial; só o campeão e o vice na RSSSF
 - 2003: campeão "assumed" pela RSSSF, a partir de um anúncio do primeiro-ministro de Samoa, Tuilaepa Sailele Malielegaoi (feriado se o Manumea ganhasse o título da Oceania); fica o campeão da lista da RSSSF e da Wikipédia
-- 2005: 17 clubes em três grupos; os 2 primeiros de cada num turno único; os 2 primeiros à final (RSSSF); a RSSSF só tem uma semifinal e a final
+- 2004/05: 17 clubes em três grupos; os 2 primeiros de cada num turno único; os 2 primeiros à final (RSSSF); a RSSSF só tem uma semifinal e a final
 - 2007: dois grupos de 8 (turno único); os 2 primeiros de cada às semifinais
 - 2008: 13 clubes, turno único; Utulei Youth excluído depois de 3 ausências (o resto foi dado 0-3); a RSSSF só tem parte dos jogos
 - 2009: interrompida depois da 7ª rodada (de 9) pelo tsunami de 29/09/2009, que estragou o único campo de Pago Pago; os playoffs dos 4 primeiros também foram cancelados e o líder foi declarado campeão
@@ -170,17 +173,17 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2019: fase regular (11 clubes, turno único), depois os 5 primeiros (o título) e o 6º ao 9º, somando os pontos da fase regular; Green Bay e Tafuna Jets excluídos depois de 2 W.O. (o resto foi dado 0-3); as últimas rodadas foram canceladas (surto de sarampo e jogos sem importância)
 - 2021: 10 clubes, turno e returno
 - 2022: 11 clubes, turno e returno
-- 2023: fase regular (11 clubes, turno único), depois os 5 primeiros (o título) e os 5 seguintes, somando os pontos da fase regular (o Tafuna Jets não jogou a 2ª fase)
+- 2023: fase regular (11 clubes, turno único), depois os 5 primeiros (o título) e os 5 seguintes, somando os pontos da fase regular (o Tafuna Jets não jogou a 2ª fase); a plataforma de resultados da federação mostra a 2ª metade como um returno de todos contra todos, com placares repetidos em datas diferentes e jogos até 09/12 (a liga acabou em 04/11): fica a RSSSF, cujos 55 jogos da fase regular batem com a plataforma (ASA1-004)
 - 2024: 11 clubes, turno e returno
-- 2025: 11 clubes, turno e returno; só a tabela final na RSSSF
+- 2025: 11 clubes, turno e returno; os jogos da plataforma de resultados da federação (Comet), conferidos com a tabela da RSSSF
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
 **Títulos:**
 
 - Pago Youth: 9
+- PanSa: 4
 - Pago Eagles: 3
-- PanSa: 3
 - Nuu'uli: 2
 - Utulei Youth: 2
 - Royal Puma: 2
@@ -192,7 +195,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - FC SKBC: 1
 - Vaiala Tongan: 1
 - Ilaoa & To'omata: 1
-- Sem campeão: 2000
 
 **Campeão e vice de cada edição:**
 
@@ -203,13 +205,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1982 | Pago Eagles | — |
 | 1983 | Nuu'uli | — |
 | 1992 | Nuu'uli | — |
-| 1997 | Pago Eagles | — |
+| 1996/97 | Pago Eagles | — |
 | 1999 | Konica Machine | — |
-| 2000 | — | — |
+| 1999/2000 | PanSa | — |
 | 2001 | PanSa | — |
 | 2002 | PanSa | Utulei Youth |
 | 2003 | Manumea | — |
-| 2005 | PanSa | Konica Machine |
+| 2004/05 | PanSa | Konica Machine |
 | 2007 | Konica (Samoa Americana) | Peace Brothers |
 | 2008 | Pago Youth | Black Roses |
 | 2009 | Black Roses | Ilaoa & To'omata |
@@ -239,8 +241,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/asa-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 11)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 18)
 
+- **amsamoa2023 · 121:** ({'data': '2023-10-10', 'nota': ''}, 'data da plataforma de resultados da federação (Comet); a RSSSF dá "Oct 9?"')
+- **amsamoa2023 · 122:** ({'data': '2023-10-10', 'nota': ''}, 'data da plataforma de resultados da federação (Comet); a RSSSF dá "Oct 9?"')
+- **amsamoa2021 · 151:** ({}, 'data da RSSSF; a plataforma de resultados da federação (Comet) dá 06/12/2021')
+- **amsamoa2021 · 170:** ({}, 'data da RSSSF; a plataforma de resultados da federação (Comet) dá 16/10/2021')
+- **amsamoa2023 · 54:** ({}, 'data da RSSSF; a plataforma de resultados da federação (Comet) dá 19/08/2023')
+- **amsamoa2023 · 55:** ({}, 'data da RSSSF; a plataforma de resultados da federação (Comet) dá 19/08/2023')
+- **amsamoa2024 · 81:** ({}, 'data da RSSSF; a plataforma de resultados da federação (Comet) dá 31/08/2024')
 - **amsamoa00 · 24:** ({'data': '2000-03-25', 'nota': ''}, 'a data está no fim da linha ("[Mar 25]"), onde o leitor não pega')
 - **amsamoa08 · 82:** ({'nota': 'awarded 3-0; originally awarded 0-0 loss against both'}, 'a nota continua na linha de baixo, ao lado do jogo seguinte')
 - **amsamoa08 · 83:** ({'nota': ''}, 'o fim da nota do jogo de cima ("loss against both]") está nesta linha')
@@ -309,7 +318,7 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 
 ## 8. O que não deu para coletar
 
-- **Edições sem jogos** (10): 1976, 1981, 1982, 1983, 1992, 1999, 2001, 2002, 2003, 2025.
+- **Edições sem jogos** (9): 1976, 1981, 1982, 1983, 1992, 1999, 2001, 2002, 2003.
 - **Décadas com menos da metade dos gols com autor:** 1990s, 2000s, 2010s, 2020s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.

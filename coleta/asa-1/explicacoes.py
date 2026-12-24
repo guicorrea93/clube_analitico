@@ -14,6 +14,15 @@ from __future__ import annotations
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {}
 
 CORRIGE: dict[tuple, tuple[dict, str] | None] = {
+    # datas da plataforma de resultados da federação (Comet) (revisão de 23/12/2026, ASA1-003): a rodada 11 de 2023, que a RSSSF dá com "?", pela plataforma; nos
+    # outros, fica a data da RSSSF e a da plataforma vai na observação
+    ("amsamoa2023", 121): ({"data": "2023-10-10", "nota": ""}, "data da plataforma de resultados da federação (Comet); a RSSSF dá \"Oct 9?\""),
+    ("amsamoa2023", 122): ({"data": "2023-10-10", "nota": ""}, "data da plataforma de resultados da federação (Comet); a RSSSF dá \"Oct 9?\""),
+    ("amsamoa2021", 151): ({}, "data da RSSSF; a plataforma de resultados da federação (Comet) dá 06/12/2021"),
+    ("amsamoa2021", 170): ({}, "data da RSSSF; a plataforma de resultados da federação (Comet) dá 16/10/2021"),
+    ("amsamoa2023", 54): ({}, "data da RSSSF; a plataforma de resultados da federação (Comet) dá 19/08/2023"),
+    ("amsamoa2023", 55): ({}, "data da RSSSF; a plataforma de resultados da federação (Comet) dá 19/08/2023"),
+    ("amsamoa2024", 81): ({}, "data da RSSSF; a plataforma de resultados da federação (Comet) dá 31/08/2024"),
     ("amsamoa00", 24): ({"data": "2000-03-25", "nota": ""}, "a data está no fim da linha (\"[Mar 25]\"), onde o leitor não pega"),
     ("amsamoa08", 82): ({"nota": "awarded 3-0; originally awarded 0-0 loss against both"},
                         "a nota continua na linha de baixo, ao lado do jogo seguinte"),

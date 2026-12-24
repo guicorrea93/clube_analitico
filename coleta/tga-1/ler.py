@@ -209,6 +209,9 @@ def _tabelas_inteiras(trecho: list[str], tabs: list) -> list:
 
 
 CORTE: dict[str, int] = {}   # 1997, 2000 e 2005 cruzam o ano (julho-dezembro no 1º ano); o resto no ano civil
+# temporada -> (arquivo em data/coleta/tga-1/plataforma/, fase): os jogos da plataforma de resultados da federação (TFA,
+# Comet, no site da federação de Fiji), conferidos com a tabela da RSSSF (revisão de 23/12/2026)
+PLATAFORMA = {"2023": ("2023.html", "Fase regular")}
 OGOL_JOGOS: set[str] = set()   # temporadas em que os jogos vêm do ogol (nenhuma em Tonga: o ogol só tem o campeão)
 _TAB_PARCIAL = re.compile(r"halfway|top of table|half-way|after round|\(\w{3} \d", re.I)
 
@@ -267,6 +270,13 @@ def ler(e: Edicao) -> tuple[list[J], list[T]]:
             if x["gols_mandante"] is not None:
                 jogos.append(J("ogol", int(x["id"]), "Fase única", "", x["mandante"], x["visitante"], x["gols_mandante"],
                                x["gols_visitante"], data=x["data"], origem="ogol"))
+    if e.temporada in PLATAFORMA:   # só os jogos com placar
+        import plataforma_comet
+        arq, fase_p = PLATAFORMA[e.temporada]
+        for x in plataforma_comet.jogos(PASTA_DADOS / "plataforma" / arq):
+            if x["gm"] is not None and not re.search(r"\bWBD\b", x["nota"]):   # "WBD" (W.O.): o Fasi mo e Afi, que desistiu (2023)
+                jogos.append(J("plataforma", int(x["id"]), fase_p, "", x["mandante"], x["visitante"], x["gm"], x["gv"], x["rodada"],
+                               data=x["data"], local=x["estadio"], origem="plataforma"))
     if any(f == "Fase de grupos" for _, _, _, f, _ in e.trechos):   # rodadas com os dois grupos juntos (2025): grupo pelos clubes
         from clubes_tga import clube
         grupo_de = {clube(r["nome"], e.ano_inicio): t.grupo for t in tabelas if t.fase == "Fase de grupos" for r in t.linhas}
@@ -294,7 +304,7 @@ def ler(e: Edicao) -> tuple[list[J], list[T]]:
     return saida, tabelas
 
 
-CO_CAMPEOES: dict[str, str] = {}   # título dividido (nenhum: o de 1971/72 fica sem campeão, ver edicoes.py)
+CO_CAMPEOES: dict[str, list[str]] = {}   # título dividido: os outros campeões (nomes da fonte), preenchido por campeoes() (D-168)
 DIVIDIDOS: dict[str, list[str]] = {}   # preenchido por campeoes(): temporada -> os clubes do título dividido
 ROTULO = {"1978": "1977/78"}   # ano da lista de campeões -> temporada da edição (o título da página da RSSSF)
 
@@ -314,7 +324,8 @@ def campeoes() -> dict[str, tuple[str | None, str | None, str | None]]:
         t, nome = ROTULO.get(m.group(1), m.group(1)), m.group(2)
         if re.search(r"\(shared\)", nome):
             DIVIDIDOS[t] = [x.strip() for x in re.split(r"\s*,\s*|\s+and\s+", re.sub(r"\s*\(shared\)", "", nome))]
-            out[t] = (None, None, None)
+            out[t] = (DIVIDIDOS[t][0], None, None)   # o 1º da lista é o campeão; os outros, co-campeões, sem vice (D-168 = D-07)
+            CO_CAMPEOES[t] = DIVIDIDOS[t][1:]
         else:
             out[t] = (nome, VICES[t][0] if t in VICES else None, TERCEIROS[t][0] if t in TERCEIROS else None)
     return out

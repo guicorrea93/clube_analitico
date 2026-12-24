@@ -17,6 +17,9 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
 }
 
 CORRIGE: dict[tuple, tuple[dict, str] | None] = {
+    ("plataforma", 2697596570): ({"especial": "awd"},
+                                 "provável placar dado: a RSSSF diz que o Fasi moe Afi desistiu antes de jogar, e a plataforma "
+                                 "da federação dá os outros jogos dele como W.O. (\"WBD\") ou sem placar"),
     ("tonga90", 19): ({"especial": "wo_m", "nota": ""},
                       "\"awarded to Houmakelikao; 'Atenisi fielded 2 unregistered players\": vitória dada ao Houmakelikao (o "
                       "'Atenisi usou 2 jogadores sem registro); em campo, 2-4"),
@@ -59,7 +62,8 @@ ORDEM_FINAL: dict[str, tuple[list[str], str]] = {
     "2009": (["Marist (Tonga)", "Lotoha'apai United", "Manuka", "Ngele'ia", "'Ahau"],
              "ordem final pela RSSSF (\"Final Table\", sem os números)"),
     "2022": (["Veitongo", "Navutoka", "Folaha", "Lotoha'apai United", "Nukuhetulu", "Lavengatonga", "Fasi moe Afi"],
-             "classificação final pela RSSSF (\"Final Ranking\", sem os números; o Popua, excluído, fica de fora)"),
+             "classificação final pela RSSSF (\"Final Ranking\", sem os números); o Popua, excluído depois de 3 W.O. seguidos, fica em "
+             "último, como nas outras ligas (a \"Final Ranking\" da RSSSF tem só os 7 outros)"),
     "2023": (["Navutoka", "Veitongo", "Nukuhetulu", "Folaha", "Lavengatonga", "Lotoha'apai United", "Marist (Tonga)"],
              "ordem da fase regular pela RSSSF (\"Final Ranking\", sem os números, salvo os do Navutoka: 14 jogos, 14 "
              "vitórias, 42 pontos)"),

@@ -196,6 +196,9 @@ def _tabelas_inteiras(trecho: list[str], tabs: list) -> list:
 
 
 CORTE: dict[str, int] = {}   # 1997, 2000 e 2005 cruzam o ano (julho-dezembro no 1º ano); o resto no ano civil
+# temporada -> (arquivo em data/coleta/asa-1/plataforma/, fase): os jogos da plataforma de resultados da federação (FFAS,
+# Comet, no site da federação de Fiji), conferidos com a tabela da RSSSF (revisão de 23/12/2026)
+PLATAFORMA = {"2025": ("2025.html", "Fase única")}
 OGOL_JOGOS: set[str] = set()   # temporadas em que os jogos vêm do ogol (nenhuma na Samoa Americana)
 _TAB_PARCIAL = re.compile(r"halfway|top of table|half-way|after round|\(\w{3} \d", re.I)
 
@@ -254,6 +257,13 @@ def ler(e: Edicao) -> tuple[list[J], list[T]]:
             if x["gols_mandante"] is not None:
                 jogos.append(J("ogol", int(x["id"]), "Fase única", "", x["mandante"], x["visitante"], x["gols_mandante"],
                                x["gols_visitante"], data=x["data"], origem="ogol"))
+    if e.temporada in PLATAFORMA:   # só os jogos com placar
+        import plataforma_comet
+        arq, fase_p = PLATAFORMA[e.temporada]
+        for x in plataforma_comet.jogos(PASTA_DADOS / "plataforma" / arq):
+            if x["gm"] is not None and not re.search(r"\bWBD\b", x["nota"]):   # "WBD" (W.O.): o Fasi mo e Afi, que desistiu (2023)
+                jogos.append(J("plataforma", int(x["id"]), fase_p, "", x["mandante"], x["visitante"], x["gm"], x["gv"], x["rodada"],
+                               data=x["data"], local=x["estadio"], origem="plataforma"))
     if any(f == "Fase de grupos" for _, _, _, f, _ in e.trechos):   # rodadas com os dois grupos juntos (2025): grupo pelos clubes
         from clubes_asa import clube
         grupo_de = {clube(r["nome"], e.ano_inicio): t.grupo for t in tabelas if t.fase == "Fase de grupos" for r in t.linhas}
@@ -281,7 +291,7 @@ def ler(e: Edicao) -> tuple[list[J], list[T]]:
     return saida, tabelas
 
 
-CO_CAMPEOES: dict[str, str] = {}   # título dividido (nenhum: o de 2000 fica sem campeão, ver edicoes.py)
+CO_CAMPEOES: dict[str, str] = {"1999/2000": "Wild Wild West"}   # título dividido: dois campeões, sem vice (D-167)
 DIVIDIDOS: dict[str, list[str]] = {}   # preenchido por campeoes(): temporada -> os clubes do título dividido
 
 
@@ -300,7 +310,7 @@ def campeoes() -> dict[str, tuple[str | None, str | None, str | None]]:
         nome = m.group(2)
         if re.search(r"\(shared\)", nome):
             DIVIDIDOS[m.group(1)] = [x.strip() for x in re.split(r"\s+and\s+", re.sub(r"\s*\(shared\)", "", nome))]
-            out[m.group(1)] = (None, None, None)
+            out[m.group(1)] = (DIVIDIDOS[m.group(1)][0], None, None)   # o 1º da lista; o outro em CO_CAMPEOES (D-167)
         else:
             out[m.group(1)] = (nome, VICES[m.group(1)][0] if m.group(1) in VICES else None, None)
     return out

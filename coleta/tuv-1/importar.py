@@ -142,7 +142,7 @@ def main() -> None:
                 j.gm, j.gv = int(ma[1]), int(ma[2])
                 esp = "awd"
                 obs = [o for o in obs if not o.startswith("W.O. a favor")]
-                quem = re.search(r"([A-Z][^,]*?) forfeited", j.nota)
+                quem = re.search(r"([A-Z][^,]*?) (?:forfeited|defaulted)", j.nota)   # 2012: "Nui defaulted" (TUV1-004)
                 obs.append(f"W.O.: o {clube(quem[1], ano) if quem else '?'} não compareceu; placar dado {ma[1]}-{ma[2]}")
             if "drw" in j.nota:
                 j.gm = j.gv = None
@@ -205,7 +205,11 @@ def main() -> None:
                                      "gols_contra", "pontos", "ajuste_pontos", "situacao", "fonte", "observacao"], cl_l)
     _csv("tabelas_publicadas.csv", ["temporada", "fase", "grupo", "posicao", "nome_fonte", "clube", "jogos", "vitorias",
                                     "empates", "derrotas", "gols_pro", "gols_contra", "pontos", "fonte"], tp_l)
-    _csv("artilheiros.csv", ["temporada", "jogador", "clube", "gols", "fonte"], [])
+    # artilheiro só com duas fontes que se conferem (D-75): 2019, James Lepaio (Tofaga A1), 15 gols, na RSSSF (tuvalu2019,
+    # "Topscorers") e na Wikipédia en ("Top goalscorers by season"); o "2020 Hosea Sente 8" da Wikipédia é o da NBT Cup
+    # (revisão de 23/12/2026, TUV1-002)
+    _csv("artilheiros.csv", ["temporada", "jogador", "clube", "gols", "fonte"],
+         [[2019, "James Lepaio", clube("Tofaga A1", 2019), 15, "RSSSF (tuvalu2019) + Wikipédia"]])
     _csv("conferencia.csv", ["temporada", "jogos", "jogos_esperados", "tabelas_conferidas", "tabelas_divergentes", "gols",
                              "gols_com_autor", "observacao"], co_l)
     clubes_l = []

@@ -4,7 +4,7 @@ Gerado por `python coleta/tga-1/importar.py`. Pacote em `data/coleta/tga-1/pacot
 
 ## Resumo
 
-- 43 edições (1969/70 a 2025), 18 com jogos; 201 jogos, 944 gols, 3 com autor.
+- 43 edições (1969/70 a 2025), 18 com jogos; 237 jogos, 1147 gols, 3 com autor.
 - Escopo aprovado pelo Guilherme em 15/12/2026, depois de pesquisa a fundo (docstrings de `coleta/tga-1/edicoes.py` e `coleta/tga-1/clubes_tga.py`):
   - o campeonato de clubes da federação, de 1969/70 a 2025, uma edição por título da lista da RSSSF; fora os anos sem campeão conhecido (1972-73, 1976-77, 1979, 1992-93, 1995-97), os não disputados (2010, 2020, 2024) e 2026 (o título da "stage one" do Folaha, sem saber se há 2ª etapa);
   - 1971/72 (título dividido entre Kolofo'ou, Veitongo e Ngele'ia) e 1991 (campeão desconhecido, com 11 jogos): sem campeão, como a D-31; 1984-1991 é o campeonato de clubes de Tongatapu, contado como o título nacional;
@@ -22,6 +22,7 @@ Gerado por `python coleta/tga-1/importar.py`. Pacote em `data/coleta/tga-1/pacot
 ## Correções e decisões
 
 - `tonga2022`, linha 117: " bt " -> " 9-1 ": a final sem placar na RSSSF ("bt" = venceu) ganha o 9-1 do Oceania Football Center (ver CORRIGE).
+- `plataforma / 2697596570`: provável placar dado: a RSSSF diz que o Fasi moe Afi desistiu antes de jogar, e a plataforma da federação dá os outros jogos dele como W.O. ("WBD") ou sem placar.
 - `tonga90 / 19`: "awarded to Houmakelikao; 'Atenisi fielded 2 unregistered players": vitória dada ao Houmakelikao (o 'Atenisi usou 2 jogadores sem registro); em campo, 2-4.
 - `tonga90 / 27`: "w/o": W.O. a favor do Muniao.
 - `tonga03 / 41`: nota da página traduzida.
@@ -44,7 +45,7 @@ Gerado por `python coleta/tga-1/importar.py`. Pacote em `data/coleta/tga-1/pacot
 - 2009: vice Lotoha'apai United: RSSSF (tonga09): "Final Table", 2º lugar, sem os números.
 - 2021: vice Folaha: perdeu a final para o Veitongo ("Folaha lt Veitongo", sem placar na RSSSF).
 - 2009: ordem final Marist (Tonga), Lotoha'apai United, Manuka, Ngele'ia, 'Ahau: ordem final pela RSSSF ("Final Table", sem os números).
-- 2022: ordem final Veitongo, Navutoka, Folaha, Lotoha'apai United, Nukuhetulu, Lavengatonga, Fasi moe Afi: classificação final pela RSSSF ("Final Ranking", sem os números; o Popua, excluído, fica de fora).
+- 2022: ordem final Veitongo, Navutoka, Folaha, Lotoha'apai United, Nukuhetulu, Lavengatonga, Fasi moe Afi: classificação final pela RSSSF ("Final Ranking", sem os números); o Popua, excluído depois de 3 W.O. seguidos, fica em último, como nas outras ligas (a "Final Ranking" da RSSSF tem só os 7 outros).
 - 2023: ordem final Navutoka, Veitongo, Nukuhetulu, Folaha, Lavengatonga, Lotoha'apai United, Marist (Tonga): ordem da fase regular pela RSSSF ("Final Ranking", sem os números, salvo os do Navutoka: 14 jogos, 14 vitórias, 42 pontos).
 
 ## Divergências que ficam
@@ -62,7 +63,7 @@ Gerado por `python coleta/tga-1/importar.py`. Pacote em `data/coleta/tga-1/pacot
 |---|---|---|---|---|---|---|---|---|
 | 1969/70 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | Kolofo'ou |  | o 1º campeonato (1970) |
 | 1970/71 | jogos incompletos: pontos corridos; 2 pontos por vitória, 1 por empate e 0 por derrota | 13 | 13 | 32 | 0 | Kolofo'ou |  | Divisão A (Kalasi "A"), 12 clubes; jogos de 1 hora no Teufaiva Sportsground; a RSSSF dá as rodadas de 17 e 24/11/1970 como sábados (no calendário, terças-feiras): fica a data da página; a RSSSF só tem parte dos jogos |
-| 1971/72 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | (dividido: Kolofo'ou, Veitongo A, Ngele'ia) |  | título dividido entre Kolofo'ou, Veitongo e Ngele'ia (RSSSF e Wikipédia): a edição fica sem campeão; sem os jogos (a RSSSF tem jogos da temporada, mas sem separar as divisões); Wikipédia: dividido |
+| 1971/72 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | Kolofo'ou e Veitongo / Ngele'ia |  | título dividido entre Kolofo'ou, Veitongo e Ngele'ia (RSSSF e Wikipédia): três campeões, sem vice (D-168); sem os jogos (a RSSSF tem jogos da temporada, mas sem separar as divisões); Wikipédia: dividido |
 | 1974 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | Kolofo'ou |  | só o campeão na RSSSF |
 | 1975 | só o campeão e o vice (sem jogos nem tabela) | 0 | 0 | 0 | 0 | Kolofo'ou | Navutoka | Class I (1ª divisão), 8 clubes; só o campeão e o vice na RSSSF |
 | 1977/78 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | Veitongo |  | começou em 17/12/1977, 7 clubes; a lista de campeões da RSSSF dá o título como de 1978; só o campeão na RSSSF |
@@ -101,7 +102,7 @@ Gerado por `python coleta/tga-1/importar.py`. Pacote em `data/coleta/tga-1/pacot
 | 2019 | jogos incompletos: pontos corridos (8 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 22 | 22 | 115 | 0 | Veitongo | Lotoha'apai United | 8 clubes, três turnos; o Veitongo ganhou os 21 jogos; a RSSSF só tem parte dos jogos; a tabela final só com o saldo de gols |
 | 2021 | jogos incompletos: fase regular (8 clubes) + quartas de final; 3 pontos por vitória, 1 por empate e 0 por derrota | 31 | 31 | 163 | 0 | Veitongo | Folaha | a Premier League da 2ª etapa: 8 clubes, turno único, e playoff de todos (o 1º direto às semifinais); o Fahefa desistiu depois do 1º jogo (o resto foi dado 0-3); fora a 1ª etapa (24 clubes de todas as divisões, que serviu para separar as divisões); o playoff só com o vencedor na RSSSF, salvo as quartas de final (sem placar nas semifinais, no 3º lugar e na final) |
 | 2022 | jogos incompletos: fase regular (8 clubes) + quartas de final + final; 3 pontos por vitória, 1 por empate e 0 por derrota | 32 | 32 | 159 | 0 | Veitongo | Navutoka | fase regular (8 clubes, turno único; o Popua foi excluído depois de 3 W.O.) e mata-mata (o 1º direto às semifinais); faltam as semifinais na RSSSF; a final só com o vencedor (o placar vem do Oceania Football Center) |
-| 2023 | jogos incompletos: semifinais + 3º lugar + final; 3 pontos por vitória, 1 por empate e 0 por derrota | 4 | 4 | 34 | 0 | Veitongo | Navutoka | fase regular (7 clubes, turno e returno; o Fasi moe Afi desistiu antes de jogar) e mata-mata dos 4 primeiros; a fase regular só com a ordem na RSSSF (os números só do 1º, o Navutoka: 14 vitórias em 14 jogos) |
+| 2023 | jogos incompletos: semifinais + 3º lugar + final + fase regular; 3 pontos por vitória, 1 por empate e 0 por derrota | 40 | 40 | 237 | 0 | Veitongo | Navutoka | fase regular (7 clubes, turno e returno; o Fasi moe Afi desistiu antes de jogar) e mata-mata dos 4 primeiros; a fase regular só com a ordem na RSSSF (os números só do 1º, o Navutoka: 14 vitórias em 14 jogos) |
 | 2025 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | Nukuhetulu |  | fica o campeão da RSSSF e da Wikipédia; a federação fala em temporada "2024-25" e no título da "Senior Men's Division" da Major League; só o campeão na RSSSF |
 
 ## O que não deu para coletar
