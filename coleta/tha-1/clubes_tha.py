@@ -48,7 +48,12 @@ dele). Do agente, pelos artigos dos clubes na Wikipédia em inglês (data/coleta
   2010 a 2017;
 - separados: Krung Thai Bank ≠ BG Pathum United (o Bangkok Glass "took over the league position and assets of Krung
   Thai Bank" em 2009: compra da vaga); Police United ≠ Police Tero (em 2017 o Police United foi desfeito e juntado ao BEC Tero, que
-  continuou com a história dele); Khon Kaen (2005) ≠ Khon Kaen United (2014); Chiangmai FC (1999) ≠ Chiangmai United
+  continuou com a história dele); Sriracha (2009 e 2011) é um clube só, o de Sriracha (Chonburi), embora a en tenha dois
+  artigos com a mesma fundação (Thawiwatthana e Nakhon Ratchasima United): conferido em 24/12/2026 pela th "สโมสรฟุตบอล
+  ศรีราชา", que dá as duas temporadas da Thai League ao Sriracha, o fim do time em 2557 (2014) e, na seção "ขายสิทธิ์
+  ให้ทวีวัฒนา เอฟซี", a venda do direito de jogar ao Thawiwatthana em 2558 (2015), que depois passou ao Pattaya City e
+  ao Nakhon Ratchasima United; os dois são outros clubes (venda da vaga, regra 2) e nenhum jogou a 1ª divisão; Khon Kaen
+  (2005) ≠ Khon Kaen United (2014); Chiangmai FC (1999) ≠ Chiangmai United
   (2015); Rayong (2009) ≠ PTT Rayong; Saraburi (2015) é outro clube, não o Osotspa de Saraburi.
 """
 from __future__ import annotations
