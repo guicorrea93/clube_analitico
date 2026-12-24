@@ -1,0 +1,1458 @@
+[
+{
+"data": "2012-03-15",
+"m": "FC Olmaliq",
+"v": "Neftchi Fergana",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-03-15",
+"m": "FK Buxoro",
+"v": "Pakhtakor Tashkent",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-03-15",
+"m": "Dinamo Samarqand",
+"v": "Nasaf Qarshi",
+"rodada": 1,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-03-15",
+"m": "Bunyodkor Tashkent",
+"v": "Mash'al Mubarek",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-03-17",
+"m": "Navbahor Namangan",
+"v": "Kyzylkum Zarafshan",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-03-17",
+"m": "Metallurg Bekabad",
+"v": "FC Andijon",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-03-17",
+"m": "Shurtan Guzar",
+"v": "Lokomotiv Tashkent",
+"rodada": 1,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-03-24",
+"m": "Pakhtakor Tashkent",
+"v": "FC Olmaliq",
+"rodada": 2,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-03-24",
+"m": "FC Andijon",
+"v": "FK Buxoro",
+"rodada": 2,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-03-24",
+"m": "Mash'al Mubarek",
+"v": "Metallurg Bekabad",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-03-25",
+"m": "Lokomotiv Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 2,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-03-25",
+"m": "Shurtan Guzar",
+"v": "Navbahor Namangan",
+"rodada": 2,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2012-03-26",
+"m": "Neftchi Fergana",
+"v": "Dinamo Samarqand",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-03-26",
+"m": "Kyzylkum Zarafshan",
+"v": "Bunyodkor Tashkent",
+"rodada": 2,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2012-04-07",
+"m": "Navbahor Namangan",
+"v": "Lokomotiv Tashkent",
+"rodada": 3,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-04-07",
+"m": "FK Buxoro",
+"v": "Mash'al Mubarek",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-04-07",
+"m": "Metallurg Bekabad",
+"v": "Kyzylkum Zarafshan",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-04-08",
+"m": "Dinamo Samarqand",
+"v": "Pakhtakor Tashkent",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-04-08",
+"m": "FC Olmaliq",
+"v": "FC Andijon",
+"rodada": 3,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2012-04-09",
+"m": "Bunyodkor Tashkent",
+"v": "Shurtan Guzar",
+"rodada": 3,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2012-06-05",
+"m": "Nasaf Qarshi",
+"v": "Neftchi Fergana",
+"rodada": 3,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-04-12",
+"m": "Pakhtakor Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-04-13",
+"m": "Navbahor Namangan",
+"v": "Bunyodkor Tashkent",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-04-13",
+"m": "Mash'al Mubarek",
+"v": "FC Olmaliq",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-04-14",
+"m": "FC Andijon",
+"v": "Dinamo Samarqand",
+"rodada": 4,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2012-04-14",
+"m": "Kyzylkum Zarafshan",
+"v": "FK Buxoro",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-04-14",
+"m": "Shurtan Guzar",
+"v": "Metallurg Bekabad",
+"rodada": 4,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-04-15",
+"m": "Lokomotiv Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-04-21",
+"m": "Metallurg Bekabad",
+"v": "Navbahor Namangan",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-04-21",
+"m": "FK Buxoro",
+"v": "Shurtan Guzar",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-04-21",
+"m": "Dinamo Samarqand",
+"v": "Mash'al Mubarek",
+"rodada": 5,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-04-21",
+"m": "Bunyodkor Tashkent",
+"v": "Lokomotiv Tashkent",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-04-22",
+"m": "FC Olmaliq",
+"v": "Kyzylkum Zarafshan",
+"rodada": 5,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2012-04-22",
+"m": "Nasaf Qarshi",
+"v": "FC Andijon",
+"rodada": 5,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2012-04-22",
+"m": "Neftchi Fergana",
+"v": "Pakhtakor Tashkent",
+"rodada": 5,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2012-04-26",
+"m": "Mash'al Mubarek",
+"v": "Nasaf Qarshi",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-04-26",
+"m": "Bunyodkor Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 6,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2012-04-27",
+"m": "Lokomotiv Tashkent",
+"v": "Pakhtakor Tashkent",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-04-28",
+"m": "Kyzylkum Zarafshan",
+"v": "Dinamo Samarqand",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-04-28",
+"m": "Shurtan Guzar",
+"v": "FC Olmaliq",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-04-28",
+"m": "Navbahor Namangan",
+"v": "FK Buxoro",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-04-29",
+"m": "FC Andijon",
+"v": "Neftchi Fergana",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-05-04",
+"m": "Neftchi Fergana",
+"v": "Mash'al Mubarek",
+"rodada": 7,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2012-05-05",
+"m": "Metallurg Bekabad",
+"v": "Lokomotiv Tashkent",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-05-05",
+"m": "Dinamo Samarqand",
+"v": "Shurtan Guzar",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-05-06",
+"m": "FC Olmaliq",
+"v": "Navbahor Namangan",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-05-06",
+"m": "Pakhtakor Tashkent",
+"v": "FC Andijon",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-05-07",
+"m": "Nasaf Qarshi",
+"v": "Kyzylkum Zarafshan",
+"rodada": 7,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-05-08",
+"m": "FK Buxoro",
+"v": "Bunyodkor Tashkent",
+"rodada": 7,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2012-05-10",
+"m": "Mash'al Mubarek",
+"v": "Pakhtakor Tashkent",
+"rodada": 8,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2012-05-11",
+"m": "Shurtan Guzar",
+"v": "Nasaf Qarshi",
+"rodada": 8,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2012-05-11",
+"m": "Bunyodkor Tashkent",
+"v": "FC Olmaliq",
+"rodada": 8,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-05-11",
+"m": "Lokomotiv Tashkent",
+"v": "FC Andijon",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-05-12",
+"m": "Navbahor Namangan",
+"v": "Dinamo Samarqand",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-05-13",
+"m": "Metallurg Bekabad",
+"v": "FK Buxoro",
+"rodada": 8,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-05-13",
+"m": "Kyzylkum Zarafshan",
+"v": "Neftchi Fergana",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-05-18",
+"m": "Neftchi Fergana",
+"v": "Shurtan Guzar",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-05-19",
+"m": "FK Buxoro",
+"v": "Lokomotiv Tashkent",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-05-19",
+"m": "FC Andijon",
+"v": "Mash'al Mubarek",
+"rodada": 9,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2012-05-20",
+"m": "FC Olmaliq",
+"v": "Metallurg Bekabad",
+"rodada": 9,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2012-05-20",
+"m": "Nasaf Qarshi",
+"v": "Navbahor Namangan",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-05-21",
+"m": "Dinamo Samarqand",
+"v": "Bunyodkor Tashkent",
+"rodada": 9,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-05-21",
+"m": "Pakhtakor Tashkent",
+"v": "Kyzylkum Zarafshan",
+"rodada": 9,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2012-06-15",
+"m": "FK Buxoro",
+"v": "FC Olmaliq",
+"rodada": 10,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-06-15",
+"m": "Kyzylkum Zarafshan",
+"v": "FC Andijon",
+"rodada": 10,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-06-15",
+"m": "Metallurg Bekabad",
+"v": "Dinamo Samarqand",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-06-15",
+"m": "Lokomotiv Tashkent",
+"v": "Mash'al Mubarek",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-06-16",
+"m": "Navbahor Namangan",
+"v": "Neftchi Fergana",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-06-16",
+"m": "Shurtan Guzar",
+"v": "Pakhtakor Tashkent",
+"rodada": 10,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2012-06-16",
+"m": "Bunyodkor Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 10,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-06-20",
+"m": "FC Olmaliq",
+"v": "Lokomotiv Tashkent",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-06-20",
+"m": "Dinamo Samarqand",
+"v": "FK Buxoro",
+"rodada": 11,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-06-20",
+"m": "FC Andijon",
+"v": "Shurtan Guzar",
+"rodada": 11,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-06-20",
+"m": "Mash'al Mubarek",
+"v": "Kyzylkum Zarafshan",
+"rodada": 11,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-06-21",
+"m": "Neftchi Fergana",
+"v": "Bunyodkor Tashkent",
+"rodada": 11,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-06-21",
+"m": "Nasaf Qarshi",
+"v": "Metallurg Bekabad",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-06-21",
+"m": "Pakhtakor Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 11,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-06-25",
+"m": "Lokomotiv Tashkent",
+"v": "Kyzylkum Zarafshan",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-06-25",
+"m": "Navbahor Namangan",
+"v": "FC Andijon",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-06-25",
+"m": "FC Olmaliq",
+"v": "Dinamo Samarqand",
+"rodada": 12,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-06-25",
+"m": "Shurtan Guzar",
+"v": "Mash'al Mubarek",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-06-26",
+"m": "Bunyodkor Tashkent",
+"v": "Pakhtakor Tashkent",
+"rodada": 12,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-06-26",
+"m": "FK Buxoro",
+"v": "Nasaf Qarshi",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-06-26",
+"m": "Metallurg Bekabad",
+"v": "Neftchi Fergana",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-06-30",
+"m": "Dinamo Samarqand",
+"v": "Lokomotiv Tashkent",
+"rodada": 13,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-06-30",
+"m": "Mash'al Mubarek",
+"v": "Navbahor Namangan",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-07-01",
+"m": "Nasaf Qarshi",
+"v": "FC Olmaliq",
+"rodada": 13,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2012-07-01",
+"m": "FC Andijon",
+"v": "Bunyodkor Tashkent",
+"rodada": 13,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-07-01",
+"m": "Neftchi Fergana",
+"v": "FK Buxoro",
+"rodada": 13,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2012-07-01",
+"m": "Pakhtakor Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 13,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2012-07-01",
+"m": "Kyzylkum Zarafshan",
+"v": "Shurtan Guzar",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-08-03",
+"m": "Shurtan Guzar",
+"v": "Kyzylkum Zarafshan",
+"rodada": 14,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-08-03",
+"m": "Navbahor Namangan",
+"v": "Mash'al Mubarek",
+"rodada": 14,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2012-08-03",
+"m": "FK Buxoro",
+"v": "Neftchi Fergana",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-08-03",
+"m": "FC Olmaliq",
+"v": "Nasaf Qarshi",
+"rodada": 14,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-08-03",
+"m": "Lokomotiv Tashkent",
+"v": "Dinamo Samarqand",
+"rodada": 14,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2012-08-04",
+"m": "Metallurg Bekabad",
+"v": "Pakhtakor Tashkent",
+"rodada": 14,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-08-04",
+"m": "Bunyodkor Tashkent",
+"v": "FC Andijon",
+"rodada": 14,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-08-08",
+"m": "Nasaf Qarshi",
+"v": "FK Buxoro",
+"rodada": 15,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2012-08-08",
+"m": "Kyzylkum Zarafshan",
+"v": "Lokomotiv Tashkent",
+"rodada": 15,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-08-09",
+"m": "Dinamo Samarqand",
+"v": "FC Olmaliq",
+"rodada": 15,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-08-09",
+"m": "Neftchi Fergana",
+"v": "Metallurg Bekabad",
+"rodada": 15,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2012-08-09",
+"m": "Pakhtakor Tashkent",
+"v": "Bunyodkor Tashkent",
+"rodada": 15,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-08-09",
+"m": "Mash'al Mubarek",
+"v": "Shurtan Guzar",
+"rodada": 15,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2012-08-10",
+"m": "FC Andijon",
+"v": "Navbahor Namangan",
+"rodada": 15,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-08-17",
+"m": "Kyzylkum Zarafshan",
+"v": "Mash'al Mubarek",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-08-17",
+"m": "Shurtan Guzar",
+"v": "FC Andijon",
+"rodada": 16,
+"gm": 6,
+"gv": 1
+},
+{
+"data": "2012-08-17",
+"m": "FK Buxoro",
+"v": "Dinamo Samarqand",
+"rodada": 16,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-08-17",
+"m": "Lokomotiv Tashkent",
+"v": "FC Olmaliq",
+"rodada": 16,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2012-08-18",
+"m": "Bunyodkor Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 16,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-08-18",
+"m": "Metallurg Bekabad",
+"v": "Nasaf Qarshi",
+"rodada": 16,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-08-18",
+"m": "Navbahor Namangan",
+"v": "Pakhtakor Tashkent",
+"rodada": 16,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-08-26",
+"m": "Nasaf Qarshi",
+"v": "Bunyodkor Tashkent",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-08-26",
+"m": "FC Olmaliq",
+"v": "FK Buxoro",
+"rodada": 17,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2012-08-26",
+"m": "FC Andijon",
+"v": "Kyzylkum Zarafshan",
+"rodada": 17,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2012-08-26",
+"m": "Mash'al Mubarek",
+"v": "Lokomotiv Tashkent",
+"rodada": 17,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-08-27",
+"m": "Pakhtakor Tashkent",
+"v": "Shurtan Guzar",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-08-27",
+"m": "Neftchi Fergana",
+"v": "Navbahor Namangan",
+"rodada": 17,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2012-08-27",
+"m": "Dinamo Samarqand",
+"v": "Metallurg Bekabad",
+"rodada": 17,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2012-09-03",
+"m": "Bunyodkor Tashkent",
+"v": "Dinamo Samarqand",
+"rodada": 18,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-09-03",
+"m": "Mash'al Mubarek",
+"v": "FC Andijon",
+"rodada": 18,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-09-03",
+"m": "Navbahor Namangan",
+"v": "Nasaf Qarshi",
+"rodada": 18,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2012-09-03",
+"m": "Kyzylkum Zarafshan",
+"v": "Pakhtakor Tashkent",
+"rodada": 18,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2012-09-04",
+"m": "Shurtan Guzar",
+"v": "Neftchi Fergana",
+"rodada": 18,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-09-04",
+"m": "Lokomotiv Tashkent",
+"v": "FK Buxoro",
+"rodada": 18,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-09-04",
+"m": "Metallurg Bekabad",
+"v": "FC Olmaliq",
+"rodada": 18,
+"gm": 4,
+"gv": 3
+},
+{
+"data": "2012-09-13",
+"m": "FC Olmaliq",
+"v": "Bunyodkor Tashkent",
+"rodada": 19,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-09-13",
+"m": "Neftchi Fergana",
+"v": "Kyzylkum Zarafshan",
+"rodada": 19,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2012-09-14",
+"m": "FK Buxoro",
+"v": "Metallurg Bekabad",
+"rodada": 19,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-09-14",
+"m": "Dinamo Samarqand",
+"v": "Navbahor Namangan",
+"rodada": 19,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-09-14",
+"m": "Nasaf Qarshi",
+"v": "Shurtan Guzar",
+"rodada": 19,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-09-14",
+"m": "Pakhtakor Tashkent",
+"v": "Mash'al Mubarek",
+"rodada": 19,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2012-09-14",
+"m": "FC Andijon",
+"v": "Lokomotiv Tashkent",
+"rodada": 19,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-09-21",
+"m": "Shurtan Guzar",
+"v": "Dinamo Samarqand",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-09-21",
+"m": "Kyzylkum Zarafshan",
+"v": "Nasaf Qarshi",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-09-21",
+"m": "FC Andijon",
+"v": "Pakhtakor Tashkent",
+"rodada": 20,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2012-09-21",
+"m": "Lokomotiv Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 20,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2012-09-22",
+"m": "Mash'al Mubarek",
+"v": "Neftchi Fergana",
+"rodada": 20,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2012-09-22",
+"m": "Navbahor Namangan",
+"v": "FC Olmaliq",
+"rodada": 20,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2012-09-24",
+"m": "Bunyodkor Tashkent",
+"v": "FK Buxoro",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-09-27",
+"m": "Nasaf Qarshi",
+"v": "Mash'al Mubarek",
+"rodada": 21,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2012-09-27",
+"m": "Neftchi Fergana",
+"v": "FC Andijon",
+"rodada": 21,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-09-27",
+"m": "Pakhtakor Tashkent",
+"v": "Lokomotiv Tashkent",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-09-27",
+"m": "Dinamo Samarqand",
+"v": "Kyzylkum Zarafshan",
+"rodada": 21,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2012-09-27",
+"m": "Metallurg Bekabad",
+"v": "Bunyodkor Tashkent",
+"rodada": 21,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2012-09-29",
+"m": "FK Buxoro",
+"v": "Navbahor Namangan",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-09-29",
+"m": "FC Olmaliq",
+"v": "Shurtan Guzar",
+"rodada": 21,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2012-10-05",
+"m": "Pakhtakor Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 22,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2012-10-05",
+"m": "Mash'al Mubarek",
+"v": "Dinamo Samarqand",
+"rodada": 22,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-10-05",
+"m": "FC Andijon",
+"v": "Nasaf Qarshi",
+"rodada": 22,
+"gm": 3,
+"gv": 4
+},
+{
+"data": "2012-10-06",
+"m": "Shurtan Guzar",
+"v": "FK Buxoro",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-10-06",
+"m": "Navbahor Namangan",
+"v": "Metallurg Bekabad",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-10-06",
+"m": "Kyzylkum Zarafshan",
+"v": "FC Olmaliq",
+"rodada": 22,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-10-08",
+"m": "Lokomotiv Tashkent",
+"v": "Bunyodkor Tashkent",
+"rodada": 22,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2012-10-19",
+"m": "Bunyodkor Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-10-19",
+"m": "Nasaf Qarshi",
+"v": "Pakhtakor Tashkent",
+"rodada": 23,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-10-19",
+"m": "FK Buxoro",
+"v": "Kyzylkum Zarafshan",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2012-10-19",
+"m": "Neftchi Fergana",
+"v": "Lokomotiv Tashkent",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-10-19",
+"m": "Metallurg Bekabad",
+"v": "Shurtan Guzar",
+"rodada": 23,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2012-10-19",
+"m": "Dinamo Samarqand",
+"v": "FC Andijon",
+"rodada": 23,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2012-10-20",
+"m": "FC Olmaliq",
+"v": "Mash'al Mubarek",
+"rodada": 23,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2012-10-25",
+"m": "Lokomotiv Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 24,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2012-10-27",
+"m": "Mash'al Mubarek",
+"v": "FK Buxoro",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-10-27",
+"m": "Kyzylkum Zarafshan",
+"v": "Metallurg Bekabad",
+"rodada": 24,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-10-27",
+"m": "FC Andijon",
+"v": "FC Olmaliq",
+"rodada": 24,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2012-10-28",
+"m": "Pakhtakor Tashkent",
+"v": "Dinamo Samarqand",
+"rodada": 24,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-10-28",
+"m": "Neftchi Fergana",
+"v": "Nasaf Qarshi",
+"rodada": 24,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2012-11-06",
+"m": "Shurtan Guzar",
+"v": "Bunyodkor Tashkent",
+"rodada": 24,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2012-11-17",
+"m": "Nasaf Qarshi",
+"v": "Lokomotiv Tashkent",
+"rodada": 25,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-11-17",
+"m": "Dinamo Samarqand",
+"v": "Neftchi Fergana",
+"rodada": 25,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-11-17",
+"m": "FC Olmaliq",
+"v": "Pakhtakor Tashkent",
+"rodada": 25,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2012-11-17",
+"m": "FK Buxoro",
+"v": "FC Andijon",
+"rodada": 25,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2012-11-17",
+"m": "Metallurg Bekabad",
+"v": "Mash'al Mubarek",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2012-11-17",
+"m": "Navbahor Namangan",
+"v": "Shurtan Guzar",
+"rodada": 25,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-11-17",
+"m": "Bunyodkor Tashkent",
+"v": "Kyzylkum Zarafshan",
+"rodada": 25,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2012-11-21",
+"m": "FC Andijon",
+"v": "Metallurg Bekabad",
+"rodada": 26,
+"gm": 4,
+"gv": 3
+},
+{
+"data": "2012-11-21",
+"m": "Kyzylkum Zarafshan",
+"v": "Navbahor Namangan",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2012-11-21",
+"m": "Lokomotiv Tashkent",
+"v": "Shurtan Guzar",
+"rodada": 26,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2012-11-21",
+"m": "Mash'al Mubarek",
+"v": "Bunyodkor Tashkent",
+"rodada": 26,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2012-11-21",
+"m": "Pakhtakor Tashkent",
+"v": "FK Buxoro",
+"rodada": 26,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2012-11-21",
+"m": "Neftchi Fergana",
+"v": "FC Olmaliq",
+"rodada": 26,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2012-11-21",
+"m": "Nasaf Qarshi",
+"v": "Dinamo Samarqand",
+"rodada": 26,
+"gm": 2,
+"gv": 1
+}
+]

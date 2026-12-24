@@ -1,0 +1,1922 @@
+[
+{
+"data": "2008-03-01",
+"m": "Pakhtakor Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 1,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-03-01",
+"m": "Sogdiana Jizzakh",
+"v": "Uz DongJu Andijon",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-03-01",
+"m": "Nasaf Qarshi",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-03-01",
+"m": "FK Buxoro",
+"v": "Lokomotiv Tashkent",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-03-01",
+"m": "FC AGMK Olmaliq",
+"v": "Shurtan Guzar",
+"rodada": 1,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2008-03-01",
+"m": "Kyzylkum Zarafshan",
+"v": "Mash'al Mubarek",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-03-01",
+"m": "FK Andijon",
+"v": "Metallurg Bekabad",
+"rodada": 1,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-03-02",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-03-06",
+"m": "Uz DongJu Andijon",
+"v": "Pakhtakor Tashkent",
+"rodada": 2,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-03-06",
+"m": "Shurtan Guzar",
+"v": "FK Buxoro",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-03-06",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 2,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-03-07",
+"m": "Navbahor Namangan",
+"v": "FK Andijon",
+"rodada": 2,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-03-07",
+"m": "Lokomotiv Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 2,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-03-07",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Sogdiana Jizzakh",
+"rodada": 2,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-03-07",
+"m": "Metallurg Bekabad",
+"v": "Kyzylkum Zarafshan",
+"rodada": 2,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-03-07",
+"m": "Mash'al Mubarek",
+"v": "FC AGMK Olmaliq",
+"rodada": 2,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-03-29",
+"m": "FK Buxoro",
+"v": "Mash'al Mubarek",
+"rodada": 3,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-03-29",
+"m": "Sogdiana Jizzakh",
+"v": "Lokomotiv Tashkent",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-03-29",
+"m": "FC AGMK Olmaliq",
+"v": "Metallurg Bekabad",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-03-29",
+"m": "Kyzylkum Zarafshan",
+"v": "Navbahor Namangan",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-03-29",
+"m": "Neftchi Fergana",
+"v": "Uz DongJu Andijon",
+"rodada": 3,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-03-29",
+"m": "Nasaf Qarshi",
+"v": "Shurtan Guzar",
+"rodada": 3,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-03-30",
+"m": "FK Andijon",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-03-30",
+"m": "Pakhtakor Tashkent",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-04-03",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Uz DongJu Andijon",
+"rodada": 4,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2008-04-04",
+"m": "Shurtan Guzar",
+"v": "Sogdiana Jizzakh",
+"rodada": 4,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2008-04-04",
+"m": "Lokomotiv Tashkent",
+"v": "Pakhtakor Tashkent",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-04-05",
+"m": "FK Andijon",
+"v": "Kyzylkum Zarafshan",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-04-05",
+"m": "Navbahor Namangan",
+"v": "FC AGMK Olmaliq",
+"rodada": 4,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-04-05",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Neftchi Fergana",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-04-05",
+"m": "Mash'al Mubarek",
+"v": "Nasaf Qarshi",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-04-05",
+"m": "Metallurg Bekabad",
+"v": "FK Buxoro",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-04-12",
+"m": "FC AGMK Olmaliq",
+"v": "FK Andijon",
+"rodada": 5,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-04-12",
+"m": "Neftchi Fergana",
+"v": "Lokomotiv Tashkent",
+"rodada": 5,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-04-12",
+"m": "Uz DongJu Andijon",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-04-12",
+"m": "Nasaf Qarshi",
+"v": "Metallurg Bekabad",
+"rodada": 5,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-04-12",
+"m": "FK Buxoro",
+"v": "Navbahor Namangan",
+"rodada": 5,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-04-12",
+"m": "Sogdiana Jizzakh",
+"v": "Mash'al Mubarek",
+"rodada": 5,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2008-04-13",
+"m": "Kyzylkum Zarafshan",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 5,
+"gm": 1,
+"gv": 5
+},
+{
+"data": "2008-04-13",
+"m": "Pakhtakor Tashkent",
+"v": "Shurtan Guzar",
+"rodada": 5,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2008-04-18",
+"m": "Mash'al Mubarek",
+"v": "Pakhtakor Tashkent",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-04-18",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 6,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2008-04-19",
+"m": "Shurtan Guzar",
+"v": "Neftchi Fergana",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-04-19",
+"m": "Metallurg Bekabad",
+"v": "Sogdiana Jizzakh",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-04-19",
+"m": "Navbahor Namangan",
+"v": "Nasaf Qarshi",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-04-19",
+"m": "Lokomotiv Tashkent",
+"v": "Uz DongJu Andijon",
+"rodada": 6,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-04-19",
+"m": "Kyzylkum Zarafshan",
+"v": "FC AGMK Olmaliq",
+"rodada": 6,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-04-19",
+"m": "FK Andijon",
+"v": "FK Buxoro",
+"rodada": 6,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-04-26",
+"m": "Uz DongJu Andijon",
+"v": "Shurtan Guzar",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-04-26",
+"m": "FK Buxoro",
+"v": "Kyzylkum Zarafshan",
+"rodada": 7,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2008-04-26",
+"m": "Neftchi Fergana",
+"v": "Mash'al Mubarek",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-04-26",
+"m": "Nasaf Qarshi",
+"v": "FK Andijon",
+"rodada": 7,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-04-26",
+"m": "Sogdiana Jizzakh",
+"v": "Navbahor Namangan",
+"rodada": 7,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-04-26",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Lokomotiv Tashkent",
+"rodada": 7,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2008-04-27",
+"m": "FC AGMK Olmaliq",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-04-27",
+"m": "Pakhtakor Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 7,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-05-01",
+"m": "Pakhtakor Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 8,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2008-05-02",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Lokomotiv Tashkent",
+"rodada": 8,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-05-03",
+"m": "FC AGMK Olmaliq",
+"v": "FK Buxoro",
+"rodada": 8,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-05-03",
+"m": "FK Andijon",
+"v": "Sogdiana Jizzakh",
+"rodada": 8,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-05-03",
+"m": "Mash'al Mubarek",
+"v": "Uz DongJu Andijon",
+"rodada": 8,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-05-03",
+"m": "Metallurg Bekabad",
+"v": "Neftchi Fergana",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-05-03",
+"m": "Kyzylkum Zarafshan",
+"v": "Nasaf Qarshi",
+"rodada": 8,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-05-04",
+"m": "Shurtan Guzar",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-05-10",
+"m": "Uz DongJu Andijon",
+"v": "Metallurg Bekabad",
+"rodada": 9,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-05-10",
+"m": "Nasaf Qarshi",
+"v": "FC AGMK Olmaliq",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-05-10",
+"m": "Sogdiana Jizzakh",
+"v": "Kyzylkum Zarafshan",
+"rodada": 9,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-05-10",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Mash'al Mubarek",
+"rodada": 9,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-05-10",
+"m": "Neftchi Fergana",
+"v": "Navbahor Namangan",
+"rodada": 9,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-05-10",
+"m": "Lokomotiv Tashkent",
+"v": "Shurtan Guzar",
+"rodada": 9,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2008-05-11",
+"m": "Pakhtakor Tashkent",
+"v": "FK Andijon",
+"rodada": 9,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2008-05-12",
+"m": "FK Buxoro",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 9,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2008-05-16",
+"m": "Kyzylkum Zarafshan",
+"v": "Pakhtakor Tashkent",
+"rodada": 10,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2008-05-16",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Shurtan Guzar",
+"rodada": 10,
+"gm": 7,
+"gv": 0
+},
+{
+"data": "2008-05-18",
+"m": "FK Andijon",
+"v": "Neftchi Fergana",
+"rodada": 10,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-05-18",
+"m": "Navbahor Namangan",
+"v": "Uz DongJu Andijon",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-05-18",
+"m": "Mash'al Mubarek",
+"v": "Lokomotiv Tashkent",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-05-18",
+"m": "FK Buxoro",
+"v": "Nasaf Qarshi",
+"rodada": 10,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2008-05-18",
+"m": "FC AGMK Olmaliq",
+"v": "Sogdiana Jizzakh",
+"rodada": 10,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2008-05-19",
+"m": "Metallurg Bekabad",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-05-25",
+"m": "Shurtan Guzar",
+"v": "Mash'al Mubarek",
+"rodada": 11,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-05-25",
+"m": "Uz DongJu Andijon",
+"v": "FK Andijon",
+"rodada": 11,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-05-25",
+"m": "Lokomotiv Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-05-25",
+"m": "Sogdiana Jizzakh",
+"v": "FK Buxoro",
+"rodada": 11,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-05-25",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Navbahor Namangan",
+"rodada": 11,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-05-25",
+"m": "Neftchi Fergana",
+"v": "Kyzylkum Zarafshan",
+"rodada": 11,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-05-26",
+"m": "Nasaf Qarshi",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 11,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-05-26",
+"m": "Pakhtakor Tashkent",
+"v": "FC AGMK Olmaliq",
+"rodada": 11,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-06-25",
+"m": "FC AGMK Olmaliq",
+"v": "Neftchi Fergana",
+"rodada": 12,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-06-25",
+"m": "Kyzylkum Zarafshan",
+"v": "Uz DongJu Andijon",
+"rodada": 12,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2008-06-25",
+"m": "Metallurg Bekabad",
+"v": "Shurtan Guzar",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-06-25",
+"m": "Nasaf Qarshi",
+"v": "Sogdiana Jizzakh",
+"rodada": 12,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-06-25",
+"m": "Navbahor Namangan",
+"v": "Lokomotiv Tashkent",
+"rodada": 12,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-06-25",
+"m": "FK Andijon",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 12,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2008-06-26",
+"m": "FK Buxoro",
+"v": "Pakhtakor Tashkent",
+"rodada": 12,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2008-06-26",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Mash'al Mubarek",
+"rodada": 12,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-06-29",
+"m": "Shurtan Guzar",
+"v": "Navbahor Namangan",
+"rodada": 13,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-06-29",
+"m": "Lokomotiv Tashkent",
+"v": "FK Andijon",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-06-30",
+"m": "Uz DongJu Andijon",
+"v": "FC AGMK Olmaliq",
+"rodada": 13,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-06-30",
+"m": "Sogdiana Jizzakh",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 13,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2008-06-30",
+"m": "Mash'al Mubarek",
+"v": "Metallurg Bekabad",
+"rodada": 13,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-06-30",
+"m": "Neftchi Fergana",
+"v": "FK Buxoro",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-06-30",
+"m": "Pakhtakor Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-06-30",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Kyzylkum Zarafshan",
+"rodada": 13,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-07-05",
+"m": "Nasaf Qarshi",
+"v": "Neftchi Fergana",
+"rodada": 14,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-07-05",
+"m": "Navbahor Namangan",
+"v": "Mash'al Mubarek",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-07-05",
+"m": "Kyzylkum Zarafshan",
+"v": "Lokomotiv Tashkent",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-07-05",
+"m": "FC AGMK Olmaliq",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-07-05",
+"m": "Sogdiana Jizzakh",
+"v": "Pakhtakor Tashkent",
+"rodada": 14,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-07-05",
+"m": "FK Andijon",
+"v": "Shurtan Guzar",
+"rodada": 14,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2008-07-05",
+"m": "FK Buxoro",
+"v": "Uz DongJu Andijon",
+"rodada": 14,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-07-05",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 14,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2008-07-09",
+"m": "Lokomotiv Tashkent",
+"v": "FC AGMK Olmaliq",
+"rodada": 15,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-07-09",
+"m": "Shurtan Guzar",
+"v": "Kyzylkum Zarafshan",
+"rodada": 15,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-07-10",
+"m": "Neftchi Fergana",
+"v": "Sogdiana Jizzakh",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-07-10",
+"m": "Mash'al Mubarek",
+"v": "FK Andijon",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-07-10",
+"m": "Pakhtakor Tashkent",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 15,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-07-10",
+"m": "Uz DongJu Andijon",
+"v": "Nasaf Qarshi",
+"rodada": 15,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2008-07-10",
+"m": "Metallurg Bekabad",
+"v": "Navbahor Namangan",
+"rodada": 15,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-07-10",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "FK Buxoro",
+"rodada": 15,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2008-08-08",
+"m": "Kyzylkum Zarafshan",
+"v": "Shurtan Guzar",
+"rodada": 16,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2008-08-08",
+"m": "FK Buxoro",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 16,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-08-08",
+"m": "Sogdiana Jizzakh",
+"v": "Neftchi Fergana",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-08-08",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Pakhtakor Tashkent",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-08-08",
+"m": "Nasaf Qarshi",
+"v": "Uz DongJu Andijon",
+"rodada": 16,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-08-08",
+"m": "FK Andijon",
+"v": "Mash'al Mubarek",
+"rodada": 16,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-08-08",
+"m": "Navbahor Namangan",
+"v": "Metallurg Bekabad",
+"rodada": 16,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2008-08-08",
+"m": "FC AGMK Olmaliq",
+"v": "Lokomotiv Tashkent",
+"rodada": 16,
+"gm": 4,
+"gv": 3
+},
+{
+"data": "2008-08-16",
+"m": "Uz DongJu Andijon",
+"v": "FK Buxoro",
+"rodada": 17,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2008-08-16",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "FC AGMK Olmaliq",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-08-16",
+"m": "Neftchi Fergana",
+"v": "Nasaf Qarshi",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-08-16",
+"m": "Lokomotiv Tashkent",
+"v": "Kyzylkum Zarafshan",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-08-16",
+"m": "Mash'al Mubarek",
+"v": "Navbahor Namangan",
+"rodada": 17,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2008-08-17",
+"m": "Shurtan Guzar",
+"v": "FK Andijon",
+"rodada": 17,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-08-17",
+"m": "Metallurg Bekabad",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 17,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-08-17",
+"m": "Pakhtakor Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 17,
+"gm": 6,
+"gv": 1
+},
+{
+"data": "2008-08-23",
+"m": "Navbahor Namangan",
+"v": "Shurtan Guzar",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-08-23",
+"m": "FK Buxoro",
+"v": "Neftchi Fergana",
+"rodada": 18,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2008-08-23",
+"m": "Metallurg Bekabad",
+"v": "Mash'al Mubarek",
+"rodada": 18,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-08-23",
+"m": "Kyzylkum Zarafshan",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 18,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-08-23",
+"m": "FK Andijon",
+"v": "Lokomotiv Tashkent",
+"rodada": 18,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-08-23",
+"m": "FC AGMK Olmaliq",
+"v": "Uz DongJu Andijon",
+"rodada": 18,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2008-08-25",
+"m": "Nasaf Qarshi",
+"v": "Pakhtakor Tashkent",
+"rodada": 18,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-08-25",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 18,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-08-28",
+"m": "Shurtan Guzar",
+"v": "Metallurg Bekabad",
+"rodada": 19,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-08-28",
+"m": "Uz DongJu Andijon",
+"v": "Kyzylkum Zarafshan",
+"rodada": 19,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-08-28",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "FK Andijon",
+"rodada": 19,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-08-28",
+"m": "Lokomotiv Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 19,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2008-08-28",
+"m": "Neftchi Fergana",
+"v": "FC AGMK Olmaliq",
+"rodada": 19,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2008-08-29",
+"m": "Sogdiana Jizzakh",
+"v": "Nasaf Qarshi",
+"rodada": 19,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-09-11",
+"m": "Mash'al Mubarek",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 19,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2008-09-18",
+"m": "Pakhtakor Tashkent",
+"v": "FK Buxoro",
+"rodada": 19,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2008-08-13",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 20,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2008-09-13",
+"m": "Kyzylkum Zarafshan",
+"v": "Neftchi Fergana",
+"rodada": 20,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2008-09-13",
+"m": "Metallurg Bekabad",
+"v": "Lokomotiv Tashkent",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-09-13",
+"m": "Navbahor Namangan",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 20,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-09-13",
+"m": "FK Buxoro",
+"v": "Sogdiana Jizzakh",
+"rodada": 20,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2008-09-13",
+"m": "FK Andijon",
+"v": "Uz DongJu Andijon",
+"rodada": 20,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2008-09-14",
+"m": "FC AGMK Olmaliq",
+"v": "Pakhtakor Tashkent",
+"rodada": 20,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-09-16",
+"m": "Mash'al Mubarek",
+"v": "Shurtan Guzar",
+"rodada": 20,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-09-20",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Metallurg Bekabad",
+"rodada": 21,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-09-20",
+"m": "Uz DongJu Andijon",
+"v": "Navbahor Namangan",
+"rodada": 21,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-09-20",
+"m": "Sogdiana Jizzakh",
+"v": "FC AGMK Olmaliq",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-09-20",
+"m": "Neftchi Fergana",
+"v": "FK Andijon",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-09-21",
+"m": "Lokomotiv Tashkent",
+"v": "Mash'al Mubarek",
+"rodada": 21,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-09-22",
+"m": "Nasaf Qarshi",
+"v": "FK Buxoro",
+"rodada": 21,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-09-22",
+"m": "Pakhtakor Tashkent",
+"v": "Kyzylkum Zarafshan",
+"rodada": 21,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2008-10-14",
+"m": "Shurtan Guzar",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 21,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-09-27",
+"m": "Navbahor Namangan",
+"v": "Neftchi Fergana",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-09-27",
+"m": "Kyzylkum Zarafshan",
+"v": "Sogdiana Jizzakh",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-09-27",
+"m": "FC AGMK Olmaliq",
+"v": "Nasaf Qarshi",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-09-27",
+"m": "Shurtan Guzar",
+"v": "Lokomotiv Tashkent",
+"rodada": 22,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-09-27",
+"m": "Metallurg Bekabad",
+"v": "Uz DongJu Andijon",
+"rodada": 22,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-09-28",
+"m": "FK Andijon",
+"v": "Pakhtakor Tashkent",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-09-28",
+"m": "Mash'al Mubarek",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-09-28",
+"m": "PFC Kuruvchi Tashkent",
+"v": "FK Buxoro",
+"rodada": 22,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-10-03",
+"m": "Lokomotiv Tashkent",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 23,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2008-10-04",
+"m": "Nasaf Qarshi",
+"v": "Kyzylkum Zarafshan",
+"rodada": 23,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-10-04",
+"m": "Navbahor Namangan",
+"v": "Pakhtakor Tashkent",
+"rodada": 23,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2008-10-04",
+"m": "Uz DongJu Andijon",
+"v": "Mash'al Mubarek",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-10-04",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Shurtan Guzar",
+"rodada": 23,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-10-04",
+"m": "FK Buxoro",
+"v": "FC AGMK Olmaliq",
+"rodada": 23,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-10-04",
+"m": "Neftchi Fergana",
+"v": "Metallurg Bekabad",
+"rodada": 23,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-10-04",
+"m": "Sogdiana Jizzakh",
+"v": "FK Andijon",
+"rodada": 23,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2008-10-17",
+"m": "Lokomotiv Tashkent",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 24,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-10-18",
+"m": "PFC Kuruvchi Tashkent",
+"v": "FC AGMK Olmaliq",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-10-18",
+"m": "Kyzylkum Zarafshan",
+"v": "FK Buxoro",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-10-18",
+"m": "Navbahor Namangan",
+"v": "Sogdiana Jizzakh",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-10-18",
+"m": "Mash'al Mubarek",
+"v": "Neftchi Fergana",
+"rodada": 24,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-10-18",
+"m": "Shurtan Guzar",
+"v": "Uz DongJu Andijon",
+"rodada": 24,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2008-10-18",
+"m": "FK Andijon",
+"v": "Nasaf Qarshi",
+"rodada": 24,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-10-19",
+"m": "Metallurg Bekabad",
+"v": "Pakhtakor Tashkent",
+"rodada": 24,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-10-25",
+"m": "Uz DongJu Andijon",
+"v": "Lokomotiv Tashkent",
+"rodada": 25,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2008-10-25",
+"m": "FK Buxoro",
+"v": "FK Andijon",
+"rodada": 25,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-10-25",
+"m": "Sogdiana Jizzakh",
+"v": "Metallurg Bekabad",
+"rodada": 25,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-10-25",
+"m": "FC AGMK Olmaliq",
+"v": "Kyzylkum Zarafshan",
+"rodada": 25,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-10-25",
+"m": "Neftchi Fergana",
+"v": "Shurtan Guzar",
+"rodada": 25,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-10-25",
+"m": "Nasaf Qarshi",
+"v": "Navbahor Namangan",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-10-25",
+"m": "Pakhtakor Tashkent",
+"v": "Mash'al Mubarek",
+"rodada": 25,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-10-26",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 25,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2008-11-02",
+"m": "Mash'al Mubarek",
+"v": "Sogdiana Jizzakh",
+"rodada": 26,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-11-02",
+"m": "Navbahor Namangan",
+"v": "FK Buxoro",
+"rodada": 26,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-11-02",
+"m": "FK Andijon",
+"v": "FC AGMK Olmaliq",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-11-02",
+"m": "Metallurg Bekabad",
+"v": "Nasaf Qarshi",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-11-02",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Uz DongJu Andijon",
+"rodada": 26,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2008-11-02",
+"m": "Lokomotiv Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 26,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2008-11-04",
+"m": "Shurtan Guzar",
+"v": "Pakhtakor Tashkent",
+"rodada": 26,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2008-11-04",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Kyzylkum Zarafshan",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-11-08",
+"m": "Kyzylkum Zarafshan",
+"v": "FK Andijon",
+"rodada": 27,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-11-08",
+"m": "FK Buxoro",
+"v": "Metallurg Bekabad",
+"rodada": 27,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2008-11-08",
+"m": "Pakhtakor Tashkent",
+"v": "Lokomotiv Tashkent",
+"rodada": 27,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-11-08",
+"m": "FC AGMK Olmaliq",
+"v": "Navbahor Namangan",
+"rodada": 27,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-11-08",
+"m": "Sogdiana Jizzakh",
+"v": "Shurtan Guzar",
+"rodada": 27,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-11-08",
+"m": "Nasaf Qarshi",
+"v": "Mash'al Mubarek",
+"rodada": 27,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2008-11-08",
+"m": "Neftchi Fergana",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 27,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2008-11-09",
+"m": "Uz DongJu Andijon",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 27,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2008-11-12",
+"m": "Lokomotiv Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 28,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2008-11-12",
+"m": "Shurtan Guzar",
+"v": "Nasaf Qarshi",
+"rodada": 28,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2008-11-13",
+"m": "Navbahor Namangan",
+"v": "Kyzylkum Zarafshan",
+"rodada": 28,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-11-13",
+"m": "Uz DongJu Andijon",
+"v": "Neftchi Fergana",
+"rodada": 28,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-11-13",
+"m": "Metallurg Bekabad",
+"v": "FC AGMK Olmaliq",
+"rodada": 28,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-11-13",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Pakhtakor Tashkent",
+"rodada": 28,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2008-11-13",
+"m": "Mash'al Mubarek",
+"v": "FK Buxoro",
+"rodada": 28,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-11-14",
+"m": "PFC Kuruvchi Tashkent",
+"v": "FK Andijon",
+"rodada": 28,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2008-11-18",
+"m": "FK Andijon",
+"v": "Navbahor Namangan",
+"rodada": 29,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-11-18",
+"m": "FK Buxoro",
+"v": "Shurtan Guzar",
+"rodada": 29,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-11-18",
+"m": "Nasaf Qarshi",
+"v": "Lokomotiv Tashkent",
+"rodada": 29,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-11-18",
+"m": "Sogdiana Jizzakh",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 29,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-11-18",
+"m": "FC AGMK Olmaliq",
+"v": "Mash'al Mubarek",
+"rodada": 29,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2008-11-18",
+"m": "Kyzylkum Zarafshan",
+"v": "Metallurg Bekabad",
+"rodada": 29,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-11-18",
+"m": "Neftchi Fergana",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 29,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2008-11-18",
+"m": "Pakhtakor Tashkent",
+"v": "Uz DongJu Andijon",
+"rodada": 29,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2008-11-23",
+"m": "Shurtan Guzar",
+"v": "FC AGMK Olmaliq",
+"rodada": 30,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2008-11-23",
+"m": "Metallurg Bekabad",
+"v": "FK Andijon",
+"rodada": 30,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-11-23",
+"m": "Neftchi Fergana",
+"v": "Pakhtakor Tashkent",
+"rodada": 30,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2008-11-23",
+"m": "Navbahor Namangan",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 30,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2008-11-23",
+"m": "Uz DongJu Andijon",
+"v": "Sogdiana Jizzakh",
+"rodada": 30,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2008-11-23",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Nasaf Qarshi",
+"rodada": 30,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2008-11-23",
+"m": "Mash'al Mubarek",
+"v": "Kyzylkum Zarafshan",
+"rodada": 30,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2008-11-23",
+"m": "Lokomotiv Tashkent",
+"v": "FK Buxoro",
+"rodada": 30,
+"gm": 4,
+"gv": 1
+}
+]

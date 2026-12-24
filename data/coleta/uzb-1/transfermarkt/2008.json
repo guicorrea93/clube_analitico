@@ -1,0 +1,1922 @@
+[
+{
+"data": "2009-03-01",
+"m": "Nasaf Qarshi",
+"v": "Shurtan Guzar",
+"rodada": 1,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2009-03-01",
+"m": "Navbahor Namangan",
+"v": "FC Olmaliq",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-03-01",
+"m": "Kyzylkum Zarafshan",
+"v": "Neftchi Fergana",
+"rodada": 1,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-03-01",
+"m": "Pakhtakor Tashkent",
+"v": "FK Buxoro",
+"rodada": 1,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2009-03-01",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Bunyodkor Tashkent",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-03-01",
+"m": "FK Andijon",
+"v": "Lokomotiv Tashkent",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-03-01",
+"m": "Metallurg Bekabad",
+"v": "Xorazm Urganch",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-03-01",
+"m": "Sogdiana Jizzakh",
+"v": "Mash'al Mubarek",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-03-05",
+"m": "FK Andijon",
+"v": "Pakhtakor Tashkent",
+"rodada": 2,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-03-05",
+"m": "Lokomotiv Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-03-06",
+"m": "Mash'al Mubarek",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-03-06",
+"m": "Bunyodkor Tashkent",
+"v": "Kyzylkum Zarafshan",
+"rodada": 2,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2009-03-07",
+"m": "Shurtan Guzar",
+"v": "Navbahor Namangan",
+"rodada": 2,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-03-07",
+"m": "FK Buxoro",
+"v": "Nasaf Qarshi",
+"rodada": 2,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-03-07",
+"m": "FC Olmaliq",
+"v": "Metallurg Bekabad",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-03-07",
+"m": "Xorazm Urganch",
+"v": "Sogdiana Jizzakh",
+"rodada": 2,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2009-03-22",
+"m": "Pakhtakor Tashkent",
+"v": "Lokomotiv Tashkent",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-03-23",
+"m": "Kyzylkum Zarafshan",
+"v": "Mash'al Mubarek",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-03-23",
+"m": "Navbahor Namangan",
+"v": "FK Buxoro",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-03-23",
+"m": "Metallurg Bekabad",
+"v": "Shurtan Guzar",
+"rodada": 3,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2009-03-23",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Xorazm Urganch",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-03-23",
+"m": "Sogdiana Jizzakh",
+"v": "FC Olmaliq",
+"rodada": 3,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2009-03-23",
+"m": "Nasaf Qarshi",
+"v": "FK Andijon",
+"rodada": 3,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2009-03-23",
+"m": "Neftchi Fergana",
+"v": "Bunyodkor Tashkent",
+"rodada": 3,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2009-04-02",
+"m": "Mash'al Mubarek",
+"v": "Neftchi Fergana",
+"rodada": 4,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-04-04",
+"m": "FK Buxoro",
+"v": "Metallurg Bekabad",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-04-04",
+"m": "FK Andijon",
+"v": "Navbahor Namangan",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-04-04",
+"m": "Xorazm Urganch",
+"v": "Kyzylkum Zarafshan",
+"rodada": 4,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-04-04",
+"m": "FC Olmaliq",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-04-04",
+"m": "Lokomotiv Tashkent",
+"v": "Bunyodkor Tashkent",
+"rodada": 4,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2009-04-04",
+"m": "Shurtan Guzar",
+"v": "Sogdiana Jizzakh",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-04-29",
+"m": "Pakhtakor Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 4,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-04-11",
+"m": "Neftchi Fergana",
+"v": "Xorazm Urganch",
+"rodada": 5,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-04-11",
+"m": "Metallurg Bekabad",
+"v": "FK Andijon",
+"rodada": 5,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2009-04-11",
+"m": "Sogdiana Jizzakh",
+"v": "FK Buxoro",
+"rodada": 5,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2009-04-11",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Shurtan Guzar",
+"rodada": 5,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-04-11",
+"m": "Kyzylkum Zarafshan",
+"v": "FC Olmaliq",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-04-11",
+"m": "Nasaf Qarshi",
+"v": "Lokomotiv Tashkent",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-04-12",
+"m": "Navbahor Namangan",
+"v": "Pakhtakor Tashkent",
+"rodada": 5,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-04-12",
+"m": "Bunyodkor Tashkent",
+"v": "Mash'al Mubarek",
+"rodada": 5,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2009-04-16",
+"m": "FC Olmaliq",
+"v": "Neftchi Fergana",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-04-16",
+"m": "Xorazm Urganch",
+"v": "Bunyodkor Tashkent",
+"rodada": 6,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-04-17",
+"m": "Shurtan Guzar",
+"v": "Kyzylkum Zarafshan",
+"rodada": 6,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-04-17",
+"m": "Pakhtakor Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-04-18",
+"m": "FK Andijon",
+"v": "Sogdiana Jizzakh",
+"rodada": 6,
+"gm": 4,
+"gv": 3
+},
+{
+"data": "2009-04-18",
+"m": "Lokomotiv Tashkent",
+"v": "Mash'al Mubarek",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-04-18",
+"m": "FK Buxoro",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 6,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-04-18",
+"m": "Nasaf Qarshi",
+"v": "Navbahor Namangan",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-04-25",
+"m": "Mash'al Mubarek",
+"v": "Xorazm Urganch",
+"rodada": 7,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-04-25",
+"m": "Kyzylkum Zarafshan",
+"v": "FK Buxoro",
+"rodada": 7,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2009-04-25",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "FK Andijon",
+"rodada": 7,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-04-25",
+"m": "Sogdiana Jizzakh",
+"v": "Pakhtakor Tashkent",
+"rodada": 7,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2009-04-25",
+"m": "Metallurg Bekabad",
+"v": "Nasaf Qarshi",
+"rodada": 7,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2009-04-25",
+"m": "Navbahor Namangan",
+"v": "Lokomotiv Tashkent",
+"rodada": 7,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-04-25",
+"m": "Bunyodkor Tashkent",
+"v": "FC Olmaliq",
+"rodada": 7,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2009-04-26",
+"m": "Neftchi Fergana",
+"v": "Shurtan Guzar",
+"rodada": 7,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-04-30",
+"m": "FK Buxoro",
+"v": "Neftchi Fergana",
+"rodada": 8,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-04-30",
+"m": "Shurtan Guzar",
+"v": "Bunyodkor Tashkent",
+"rodada": 8,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-05-01",
+"m": "Lokomotiv Tashkent",
+"v": "Xorazm Urganch",
+"rodada": 8,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-05-02",
+"m": "FK Andijon",
+"v": "Kyzylkum Zarafshan",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-05-02",
+"m": "Navbahor Namangan",
+"v": "Metallurg Bekabad",
+"rodada": 8,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2009-05-02",
+"m": "FC Olmaliq",
+"v": "Mash'al Mubarek",
+"rodada": 8,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-05-02",
+"m": "Pakhtakor Tashkent",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 8,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2009-05-03",
+"m": "Nasaf Qarshi",
+"v": "Sogdiana Jizzakh",
+"rodada": 8,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2009-05-08",
+"m": "Sogdiana Jizzakh",
+"v": "Navbahor Namangan",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-05-08",
+"m": "Mash'al Mubarek",
+"v": "Shurtan Guzar",
+"rodada": 9,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-05-08",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Nasaf Qarshi",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-05-08",
+"m": "Xorazm Urganch",
+"v": "FC Olmaliq",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-05-08",
+"m": "Metallurg Bekabad",
+"v": "Lokomotiv Tashkent",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-05-10",
+"m": "Neftchi Fergana",
+"v": "FK Andijon",
+"rodada": 9,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-05-10",
+"m": "Kyzylkum Zarafshan",
+"v": "Pakhtakor Tashkent",
+"rodada": 9,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2009-05-10",
+"m": "Bunyodkor Tashkent",
+"v": "FK Buxoro",
+"rodada": 9,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2009-05-14",
+"m": "FK Andijon",
+"v": "Bunyodkor Tashkent",
+"rodada": 10,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-05-15",
+"m": "Shurtan Guzar",
+"v": "Xorazm Urganch",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-05-15",
+"m": "Pakhtakor Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 10,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2009-05-16",
+"m": "FK Buxoro",
+"v": "Mash'al Mubarek",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-05-16",
+"m": "Navbahor Namangan",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-05-16",
+"m": "Lokomotiv Tashkent",
+"v": "FC Olmaliq",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-05-16",
+"m": "Nasaf Qarshi",
+"v": "Kyzylkum Zarafshan",
+"rodada": 10,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-05-18",
+"m": "Metallurg Bekabad",
+"v": "Sogdiana Jizzakh",
+"rodada": 10,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2009-05-23",
+"m": "Xorazm Urganch",
+"v": "FK Buxoro",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-05-23",
+"m": "Kyzylkum Zarafshan",
+"v": "Navbahor Namangan",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-05-23",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Metallurg Bekabad",
+"rodada": 11,
+"gm": 5,
+"gv": 3
+},
+{
+"data": "2009-05-23",
+"m": "Sogdiana Jizzakh",
+"v": "Lokomotiv Tashkent",
+"rodada": 11,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-05-23",
+"m": "FC Olmaliq",
+"v": "Shurtan Guzar",
+"rodada": 11,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2009-05-24",
+"m": "Mash'al Mubarek",
+"v": "FK Andijon",
+"rodada": 11,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-06-10",
+"m": "Neftchi Fergana",
+"v": "Nasaf Qarshi",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-07-12",
+"m": "Bunyodkor Tashkent",
+"v": "Pakhtakor Tashkent",
+"rodada": 11,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-06-04",
+"m": "Lokomotiv Tashkent",
+"v": "Shurtan Guzar",
+"rodada": 12,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-06-10",
+"m": "Xorazm Urganch",
+"v": "FK Andijon",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-06-10",
+"m": "FK Buxoro",
+"v": "FC Olmaliq",
+"rodada": 12,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2009-06-14",
+"m": "Metallurg Bekabad",
+"v": "Kyzylkum Zarafshan",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-06-14",
+"m": "Sogdiana Jizzakh",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 12,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2009-07-03",
+"m": "Navbahor Namangan",
+"v": "Neftchi Fergana",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-07-03",
+"m": "Pakhtakor Tashkent",
+"v": "Mash'al Mubarek",
+"rodada": 12,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2009-07-03",
+"m": "Nasaf Qarshi",
+"v": "Bunyodkor Tashkent",
+"rodada": 12,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-06-19",
+"m": "Shurtan Guzar",
+"v": "FK Buxoro",
+"rodada": 13,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2009-06-20",
+"m": "Neftchi Fergana",
+"v": "Metallurg Bekabad",
+"rodada": 13,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-06-20",
+"m": "Kyzylkum Zarafshan",
+"v": "Sogdiana Jizzakh",
+"rodada": 13,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2009-06-20",
+"m": "FC Olmaliq",
+"v": "FK Andijon",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-06-20",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Lokomotiv Tashkent",
+"rodada": 13,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2009-06-20",
+"m": "Mash'al Mubarek",
+"v": "Nasaf Qarshi",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-06-21",
+"m": "Xorazm Urganch",
+"v": "Pakhtakor Tashkent",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-06-21",
+"m": "Bunyodkor Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 13,
+"gm": 6,
+"gv": 0
+},
+{
+"data": "2009-06-24",
+"m": "Shurtan Guzar",
+"v": "FK Andijon",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-06-24",
+"m": "Lokomotiv Tashkent",
+"v": "FK Buxoro",
+"rodada": 14,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2009-06-25",
+"m": "Sogdiana Jizzakh",
+"v": "Neftchi Fergana",
+"rodada": 14,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2009-06-25",
+"m": "Navbahor Namangan",
+"v": "Mash'al Mubarek",
+"rodada": 14,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-06-25",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Kyzylkum Zarafshan",
+"rodada": 14,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2009-06-25",
+"m": "Nasaf Qarshi",
+"v": "Xorazm Urganch",
+"rodada": 14,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-06-25",
+"m": "Metallurg Bekabad",
+"v": "Bunyodkor Tashkent",
+"rodada": 14,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2009-06-25",
+"m": "Pakhtakor Tashkent",
+"v": "FC Olmaliq",
+"rodada": 14,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2009-06-29",
+"m": "FK Buxoro",
+"v": "FK Andijon",
+"rodada": 15,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-06-29",
+"m": "Xorazm Urganch",
+"v": "Navbahor Namangan",
+"rodada": 15,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2009-06-29",
+"m": "FC Olmaliq",
+"v": "Nasaf Qarshi",
+"rodada": 15,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2009-06-29",
+"m": "Shurtan Guzar",
+"v": "Pakhtakor Tashkent",
+"rodada": 15,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2009-06-29",
+"m": "Kyzylkum Zarafshan",
+"v": "Lokomotiv Tashkent",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-06-29",
+"m": "Neftchi Fergana",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 15,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-06-29",
+"m": "Bunyodkor Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 15,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2009-06-30",
+"m": "Mash'al Mubarek",
+"v": "Metallurg Bekabad",
+"rodada": 15,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-08-04",
+"m": "Sogdiana Jizzakh",
+"v": "Bunyodkor Tashkent",
+"rodada": 16,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2009-08-04",
+"m": "Pakhtakor Tashkent",
+"v": "Shurtan Guzar",
+"rodada": 16,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2009-08-07",
+"m": "Metallurg Bekabad",
+"v": "Mash'al Mubarek",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-08-07",
+"m": "Navbahor Namangan",
+"v": "Xorazm Urganch",
+"rodada": 16,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-08-07",
+"m": "FK Andijon",
+"v": "FK Buxoro",
+"rodada": 16,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-08-07",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Neftchi Fergana",
+"rodada": 16,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-08-07",
+"m": "Lokomotiv Tashkent",
+"v": "Kyzylkum Zarafshan",
+"rodada": 16,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-08-07",
+"m": "Nasaf Qarshi",
+"v": "FC Olmaliq",
+"rodada": 16,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-08-14",
+"m": "FK Andijon",
+"v": "Shurtan Guzar",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-08-14",
+"m": "Neftchi Fergana",
+"v": "Sogdiana Jizzakh",
+"rodada": 17,
+"gm": 7,
+"gv": 0
+},
+{
+"data": "2009-08-14",
+"m": "Kyzylkum Zarafshan",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 17,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-08-14",
+"m": "FK Buxoro",
+"v": "Lokomotiv Tashkent",
+"rodada": 17,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2009-08-15",
+"m": "FC Olmaliq",
+"v": "Pakhtakor Tashkent",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-08-15",
+"m": "Mash'al Mubarek",
+"v": "Navbahor Namangan",
+"rodada": 17,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2009-08-15",
+"m": "Xorazm Urganch",
+"v": "Nasaf Qarshi",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-08-15",
+"m": "Bunyodkor Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 17,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2009-08-18",
+"m": "Lokomotiv Tashkent",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 18,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-08-19",
+"m": "Metallurg Bekabad",
+"v": "Neftchi Fergana",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-08-19",
+"m": "Sogdiana Jizzakh",
+"v": "Kyzylkum Zarafshan",
+"rodada": 18,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-08-19",
+"m": "FK Buxoro",
+"v": "Shurtan Guzar",
+"rodada": 18,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-08-19",
+"m": "Nasaf Qarshi",
+"v": "Mash'al Mubarek",
+"rodada": 18,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-08-19",
+"m": "Pakhtakor Tashkent",
+"v": "Xorazm Urganch",
+"rodada": 18,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-08-19",
+"m": "FK Andijon",
+"v": "FC Olmaliq",
+"rodada": 18,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2009-08-19",
+"m": "Navbahor Namangan",
+"v": "Bunyodkor Tashkent",
+"rodada": 18,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2009-08-23",
+"m": "Kyzylkum Zarafshan",
+"v": "Metallurg Bekabad",
+"rodada": 19,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-08-23",
+"m": "Neftchi Fergana",
+"v": "Navbahor Namangan",
+"rodada": 19,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-08-23",
+"m": "Shurtan Guzar",
+"v": "Lokomotiv Tashkent",
+"rodada": 19,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2009-08-23",
+"m": "FK Andijon",
+"v": "Xorazm Urganch",
+"rodada": 19,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2009-08-23",
+"m": "FC Olmaliq",
+"v": "FK Buxoro",
+"rodada": 19,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2009-08-23",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Sogdiana Jizzakh",
+"rodada": 19,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2009-08-24",
+"m": "Mash'al Mubarek",
+"v": "Pakhtakor Tashkent",
+"rodada": 19,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-08-24",
+"m": "Bunyodkor Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 19,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-09-06",
+"m": "Metallurg Bekabad",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 20,
+"gm": 5,
+"gv": 3
+},
+{
+"data": "2009-09-07",
+"m": "Shurtan Guzar",
+"v": "FC Olmaliq",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-09-07",
+"m": "Lokomotiv Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-09-07",
+"m": "FK Andijon",
+"v": "Mash'al Mubarek",
+"rodada": 20,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2009-10-13",
+"m": "Navbahor Namangan",
+"v": "Kyzylkum Zarafshan",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-10-13",
+"m": "FK Buxoro",
+"v": "Xorazm Urganch",
+"rodada": 20,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2009-10-14",
+"m": "Pakhtakor Tashkent",
+"v": "Bunyodkor Tashkent",
+"rodada": 20,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-10-15",
+"m": "Nasaf Qarshi",
+"v": "Neftchi Fergana",
+"rodada": 20,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2009-09-09",
+"m": "Neftchi Fergana",
+"v": "Pakhtakor Tashkent",
+"rodada": 21,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2009-09-09",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Navbahor Namangan",
+"rodada": 21,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-09-12",
+"m": "Mash'al Mubarek",
+"v": "FK Buxoro",
+"rodada": 21,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-09-12",
+"m": "Kyzylkum Zarafshan",
+"v": "Nasaf Qarshi",
+"rodada": 21,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2009-09-12",
+"m": "Sogdiana Jizzakh",
+"v": "Metallurg Bekabad",
+"rodada": 21,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2009-09-12",
+"m": "FC Olmaliq",
+"v": "Lokomotiv Tashkent",
+"rodada": 21,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2009-09-13",
+"m": "Bunyodkor Tashkent",
+"v": "FK Andijon",
+"rodada": 21,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2009-09-14",
+"m": "Xorazm Urganch",
+"v": "Shurtan Guzar",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-09-18",
+"m": "Pakhtakor Tashkent",
+"v": "Kyzylkum Zarafshan",
+"rodada": 22,
+"gm": 6,
+"gv": 1
+},
+{
+"data": "2009-09-18",
+"m": "FK Buxoro",
+"v": "Bunyodkor Tashkent",
+"rodada": 22,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-09-19",
+"m": "Navbahor Namangan",
+"v": "Sogdiana Jizzakh",
+"rodada": 22,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-09-19",
+"m": "FC Olmaliq",
+"v": "Xorazm Urganch",
+"rodada": 22,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-09-19",
+"m": "FK Andijon",
+"v": "Neftchi Fergana",
+"rodada": 22,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2009-09-19",
+"m": "Nasaf Qarshi",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 22,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2009-09-20",
+"m": "Lokomotiv Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-09-20",
+"m": "Shurtan Guzar",
+"v": "Mash'al Mubarek",
+"rodada": 22,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-07-25",
+"m": "Bunyodkor Tashkent",
+"v": "Shurtan Guzar",
+"rodada": 23,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2009-09-14",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Pakhtakor Tashkent",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-09-26",
+"m": "Kyzylkum Zarafshan",
+"v": "FK Andijon",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-09-26",
+"m": "Xorazm Urganch",
+"v": "Lokomotiv Tashkent",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-09-26",
+"m": "Sogdiana Jizzakh",
+"v": "Nasaf Qarshi",
+"rodada": 23,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2009-09-26",
+"m": "Metallurg Bekabad",
+"v": "Navbahor Namangan",
+"rodada": 23,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-09-26",
+"m": "Neftchi Fergana",
+"v": "FK Buxoro",
+"rodada": 23,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2009-09-26",
+"m": "Mash'al Mubarek",
+"v": "FC Olmaliq",
+"rodada": 23,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2009-10-03",
+"m": "Lokomotiv Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 24,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-10-03",
+"m": "Xorazm Urganch",
+"v": "Mash'al Mubarek",
+"rodada": 24,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-10-03",
+"m": "Nasaf Qarshi",
+"v": "Metallurg Bekabad",
+"rodada": 24,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2009-10-03",
+"m": "FK Buxoro",
+"v": "Kyzylkum Zarafshan",
+"rodada": 24,
+"gm": 3,
+"gv": 5
+},
+{
+"data": "2009-10-03",
+"m": "FK Andijon",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 24,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-10-04",
+"m": "Pakhtakor Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 24,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2009-10-04",
+"m": "FC Olmaliq",
+"v": "Bunyodkor Tashkent",
+"rodada": 24,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2009-10-05",
+"m": "Shurtan Guzar",
+"v": "Neftchi Fergana",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-09-09",
+"m": "Bunyodkor Tashkent",
+"v": "Xorazm Urganch",
+"rodada": 25,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2009-10-09",
+"m": "Navbahor Namangan",
+"v": "Nasaf Qarshi",
+"rodada": 25,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-10-09",
+"m": "Sogdiana Jizzakh",
+"v": "FK Andijon",
+"rodada": 25,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2009-10-09",
+"m": "Mash'al Mubarek",
+"v": "Lokomotiv Tashkent",
+"rodada": 25,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-10-09",
+"m": "Kyzylkum Zarafshan",
+"v": "Shurtan Guzar",
+"rodada": 25,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2009-10-09",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "FK Buxoro",
+"rodada": 25,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2009-10-10",
+"m": "Neftchi Fergana",
+"v": "FC Olmaliq",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-10-21",
+"m": "Metallurg Bekabad",
+"v": "Pakhtakor Tashkent",
+"rodada": 25,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-10-16",
+"m": "FK Andijon",
+"v": "Metallurg Bekabad",
+"rodada": 26,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2009-10-17",
+"m": "FK Buxoro",
+"v": "Sogdiana Jizzakh",
+"rodada": 26,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-10-17",
+"m": "FC Olmaliq",
+"v": "Kyzylkum Zarafshan",
+"rodada": 26,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-10-17",
+"m": "Shurtan Guzar",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 26,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2009-10-18",
+"m": "Pakhtakor Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 26,
+"gm": 7,
+"gv": 0
+},
+{
+"data": "2009-10-20",
+"m": "Lokomotiv Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 26,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-10-20",
+"m": "Xorazm Urganch",
+"v": "Neftchi Fergana",
+"rodada": 26,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-11-12",
+"m": "Mash'al Mubarek",
+"v": "Bunyodkor Tashkent",
+"rodada": 26,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-10-24",
+"m": "Sogdiana Jizzakh",
+"v": "Shurtan Guzar",
+"rodada": 27,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-10-24",
+"m": "Navbahor Namangan",
+"v": "FK Andijon",
+"rodada": 27,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-10-24",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "FC Olmaliq",
+"rodada": 27,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-10-24",
+"m": "Bunyodkor Tashkent",
+"v": "Lokomotiv Tashkent",
+"rodada": 27,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-10-25",
+"m": "Nasaf Qarshi",
+"v": "Pakhtakor Tashkent",
+"rodada": 27,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-10-25",
+"m": "Kyzylkum Zarafshan",
+"v": "Xorazm Urganch",
+"rodada": 27,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-10-25",
+"m": "Metallurg Bekabad",
+"v": "FK Buxoro",
+"rodada": 27,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-10-26",
+"m": "Neftchi Fergana",
+"v": "Mash'al Mubarek",
+"rodada": 27,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-10-30",
+"m": "Shurtan Guzar",
+"v": "Metallurg Bekabad",
+"rodada": 28,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2009-10-30",
+"m": "Lokomotiv Tashkent",
+"v": "Pakhtakor Tashkent",
+"rodada": 28,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2009-10-30",
+"m": "FK Andijon",
+"v": "Nasaf Qarshi",
+"rodada": 28,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2009-10-30",
+"m": "FK Buxoro",
+"v": "Navbahor Namangan",
+"rodada": 28,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2009-10-30",
+"m": "FC Olmaliq",
+"v": "Sogdiana Jizzakh",
+"rodada": 28,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2009-10-30",
+"m": "Mash'al Mubarek",
+"v": "Kyzylkum Zarafshan",
+"rodada": 28,
+"gm": 6,
+"gv": 1
+},
+{
+"data": "2009-10-30",
+"m": "Xorazm Urganch",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 28,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2009-10-31",
+"m": "Bunyodkor Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 28,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2009-11-05",
+"m": "Sogdiana Jizzakh",
+"v": "Xorazm Urganch",
+"rodada": 29,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-11-05",
+"m": "Pakhtakor Tashkent",
+"v": "FK Andijon",
+"rodada": 29,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-11-05",
+"m": "Navbahor Namangan",
+"v": "Shurtan Guzar",
+"rodada": 29,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2009-11-05",
+"m": "Neftchi Fergana",
+"v": "Lokomotiv Tashkent",
+"rodada": 29,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2009-11-05",
+"m": "Metallurg Bekabad",
+"v": "FC Olmaliq",
+"rodada": 29,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2009-11-05",
+"m": "Nasaf Qarshi",
+"v": "FK Buxoro",
+"rodada": 29,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2009-11-05",
+"m": "Kyzylkum Zarafshan",
+"v": "Bunyodkor Tashkent",
+"rodada": 29,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2009-11-05",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Mash'al Mubarek",
+"rodada": 29,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2009-11-09",
+"m": "Xorazm Urganch",
+"v": "Metallurg Bekabad",
+"rodada": 30,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2009-11-09",
+"m": "Shurtan Guzar",
+"v": "Nasaf Qarshi",
+"rodada": 30,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2009-11-09",
+"m": "FK Buxoro",
+"v": "Pakhtakor Tashkent",
+"rodada": 30,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2009-11-09",
+"m": "FC Olmaliq",
+"v": "Navbahor Namangan",
+"rodada": 30,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-11-09",
+"m": "Mash'al Mubarek",
+"v": "Sogdiana Jizzakh",
+"rodada": 30,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2009-11-09",
+"m": "Lokomotiv Tashkent",
+"v": "FK Andijon",
+"rodada": 30,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2009-11-09",
+"m": "Neftchi Fergana",
+"v": "Kyzylkum Zarafshan",
+"rodada": 30,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2009-11-09",
+"m": "Bunyodkor Tashkent",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 30,
+"gm": 2,
+"gv": 0
+}
+]

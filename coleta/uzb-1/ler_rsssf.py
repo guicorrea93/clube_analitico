@@ -85,6 +85,24 @@ def _data(s: str, tp: str) -> str | None:
     return datetime.date(ano_escrito or int(tp), mes, dia).isoformat()
 
 
+VARIOS_DIAS = re.compile(r"\[\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})((?:\s*[,-]\s*\d{1,2})+)\s*\]",
+                         re.I)
+
+
+def _varios_dias(s: str) -> str:
+    """Os dias de um cabeçalho de vários dias, em texto: "Round 1 [Mar 18,19]" -> "18 e 19/03"; "[Sep 4-6]" -> "4 a 6/09".
+    A RSSSF não diz em qual deles foi cada jogo, e o jogo fica com o 1º dia (1ª revisão de 16/12/2026, UZB1-009, herdado
+    de RC5-129 e AUS1-032: a observação diz quais eram os dias)."""
+    m = VARIOS_DIAS.search(s)
+    if not m:
+        return ""
+    mes = "jan feb mar apr may jun jul aug sep oct nov dec".split().index(m.group(1).lower()) + 1
+    dias = [int(m.group(2))] + [int(x) for x in re.findall(r"\d+", m.group(3))]
+    if "-" in m.group(3) and len(dias) == 2:
+        return f"{dias[0]} a {dias[1]}/{mes:02d}"
+    return ", ".join(str(d) for d in dias[:-1]) + f" e {dias[-1]}/{mes:02d}"
+
+
 def autores(texto_: str, gm: int, gv: int) -> tuple[list, list] | None:
     """"[Oleg Burov 89 - Yorjon Yoraliyev 23, Rustam Do'rmonov 49. Att: 5,000]" -> ([(nome, minuto, tipo)...] do
     mandante, [...] do visitante); None quando não dá para separar os lados. tipo: normal, penalti, contra. Os lados vêm
@@ -129,6 +147,7 @@ def pagina(tp: str) -> dict:
     linhas = texto(tp).split("\n")
     tabelas, jogos = [], []
     secao, data, fora, viu_liga = "", None, False, False
+    varios = ""   # os dias do cabeçalho de vários dias em vigor ("18 e 19/03"; UZB1-009)
     bloco = ""   # o título acima das rodadas ("Regular Stage", "Championship Playoff", "Relegation Playoff")
     i = 0
     while i < len(linhas):
@@ -158,6 +177,7 @@ def pagina(tp: str) -> dict:
             perde = re.search(rf"awarded 0-0 loss to ({NOME})\s*\]", txt)
             if dado:
                 jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": _data(txt, tp) or data,
+                              "varios": "" if _data(txt, tp) else varios,
                               "mandante": a.group(1).strip(), "visitante": a.group(2).strip(),
                               "obs": txt.strip(" []()"), "linha": s, "autores": "",
                               "gm": None if perde else int(dado.group(1)), "gv": None if perde else int(dado.group(2)),
@@ -168,7 +188,8 @@ def pagina(tp: str) -> dict:
         ds = DADO_SEM_PLACAR.match(linha)
         if ds:   # "+:-": vitória dada sem placar; fica 3-0 para quem ganhou (como a RSSSF faz nas outras temporadas)
             gm, gv = (3, 0) if ds.group(2) == "+" else (0, 3)
-            jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": data, "mandante": ds.group(1).strip(),
+            jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": data, "varios": varios,
+                          "mandante": ds.group(1).strip(),
                           "visitante": ds.group(4).strip(), "obs": f"{ds.group(2)}:{ds.group(3)} {ds.group(5)}".strip(),
                           "linha": s, "autores": "", "gm": gm, "gv": gv, "awd": True, "sem_placar": True, "campo": None})
             viu_liga = viu_liga or not fora
@@ -202,7 +223,8 @@ def pagina(tp: str) -> dict:
                 i = k
             awd = bool(re.search(r"(?i)\bawarded\b", aut + " " + obs))
             campo = re.search(r"originally (\d+)-(\d+)", aut + " " + obs)
-            jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": d, "mandante": j.group(1).strip(),
+            jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": d,
+                          "varios": "" if _data(j.group(5), tp) else varios, "mandante": j.group(1).strip(),
                           "visitante": j.group(4).strip(), "obs": obs, "linha": s, "autores": "" if awd else aut,
                           "gm": int(j.group(2)), "gv": int(j.group(3)), "awd": awd,
                           "campo": (int(campo.group(1)), int(campo.group(2))) if campo else None})
@@ -210,7 +232,7 @@ def pagina(tp: str) -> dict:
             continue
         d = _data(s, tp)
         if d:
-            data = d
+            data, varios = d, _varios_dias(s)
             cab = re.sub(r"\[[^\]]*\]", "", s).strip()
             if cab and not cab.startswith("["):
                 secao = cab
@@ -218,7 +240,7 @@ def pagina(tp: str) -> dict:
                     fora = True
             continue
         if SEM_DATA.match(s):   # "[?]" (1995): os jogos abaixo sem data
-            data = None
+            data, varios = None, ""
             continue
         if s.startswith("["):
             continue
@@ -227,7 +249,7 @@ def pagina(tp: str) -> dict:
                 and not s.startswith(("NB", "(", "*", "-", "=")) and (s[:1].isupper() or s[:1].isdigit())):
             secao = s
             if re.match(r"(?i)^(round|week|matchday|semi|quarter|final\b|first leg|second leg|playoff)", s):
-                data = None   # seção nova sem data não herda a da anterior (KSA1-002)
+                data, varios = None, ""   # seção nova sem data não herda a da anterior (KSA1-002)
             if not re.match(r"(?i)^(round|week|from round|first legs?|second legs?|final table|tables?|halfway|"
                             r"table at start)", s):
                 bloco = s

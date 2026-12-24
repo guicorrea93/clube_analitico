@@ -10,7 +10,10 @@ ano ("1992").
   finais dos grupos, uma embaixo da outra (rsssf_tabela_2018_fase1 dá a da primeira fase);
 - ogol(tp): jogos do calendário do ogol (2009 em diante; o de 2008 vem com a fase "C" e fica de fora, a RSSSF tem os
   240 jogos; só a liga, R1, R2...; sem os sem placar). A edição do ogol de cada temporada sai do ano do primeiro jogo;
-- wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
+- wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py);
+- tm_datas(tp): as datas do calendário do transfermarkt por par de clubes (data/coleta/uzb-1/transfermarkt/<ano - 1>.json,
+  extraído por coleta/comum-asia/transfermarkt.py das páginas de data/cache/tm-uzb-1/, que vieram do cache da 1ª revisão;
+  2007 a 2026): o desempate entre a data do ogol e a da RSSSF (UZB1-006 e UZB1-007).
 """
 from __future__ import annotations
 
@@ -23,7 +26,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
-from clubes_uzb import clube  # noqa: E402
+from clubes_uzb import NOMES_TM, clube  # noqa: E402
 from explicacoes import OGOL_CORRIGE  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "uzb-1"
@@ -86,7 +89,7 @@ def rsssf_jogos(tp: str) -> list[dict]:
         saida.append(_novo(m, v, j["gm"], j["gv"], j["data"], "RSSSF", ler_rsssf.ARQUIVO[tp][:-5], publico=publico,
                            rodada=int(rod.group(1)) if rod else None, autores=autores, obs_fonte=j["obs"], fase=fase, grupo=grupo,
                            secao=j["secao"], bloco=j["bloco"], awd=j.get("awd", False), campo=j.get("campo"),
-                           sem_placar=j.get("sem_placar", False), gols_texto=gols_texto,
+                           sem_placar=j.get("sem_placar", False), gols_texto=gols_texto, varios_dias=j.get("varios", ""),
                            vencedor=(v if _c(j["perdedor"], tp) == m else m) if j.get("perdedor") else None))
     return saida
 
@@ -143,8 +146,12 @@ def ogol(tp: str) -> list[dict]:
         if not re.match(r"^R\d+$", o.get("fase") or "") or o.get("gols_mandante") is None:
             continue
         m, v = (OGOL_CORRIGE.get((tp, n), {}).get("clube") or _c(n, tp) for n in (o["mandante"], o["visitante"]))
+        # Sem a hora do ogol (UZB1-020, decisão do Guilherme de 24/12/2026): ela não é a hora local; a diferença para a
+        # lista de jogos da Wikipédia ru muda por temporada (+7 h em 2012-2014, +8 h em 2015 e 2024, +9 h em 2016 e
+        # 2018), a conversão de fuso só acerta 35% e o transfermarkt dá uma terceira hora. Volta quando houver fonte
+        # com a hora local conferida.
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"],
-                           o["data"], "ogol", f"ogol:{o['id']}", hora=o.get("hora"), rodada=o.get("rodada"),
+                           o["data"], "ogol", f"ogol:{o['id']}", hora=None, rodada=o.get("rodada"),
                            secao=o.get("fase")))
     return saida
 
@@ -165,3 +172,18 @@ def wiki_tabela(tp: str) -> list[dict]:
 
 def wiki_resultados(tp: str) -> dict[tuple[str, str], tuple[int, int]]:
     return wiki.resultados(tp)
+
+
+def tm_datas(tp: str) -> dict[tuple[str, str], list[str]]:
+    """{(mandante, visitante): [datas]} do calendário do transfermarkt da temporada (saison_id = ano - 1)."""
+    arq = DADOS / "transfermarkt" / f"{int(tp[:4]) - 1}.json"
+    if not arq.exists():
+        return {}
+    saida: dict[tuple[str, str], list[str]] = {}
+    for t in json.loads(arq.read_text(encoding="utf-8")):
+        if not t["data"]:
+            continue
+        if t["m"] not in NOMES_TM or t["v"] not in NOMES_TM:
+            raise SystemExit(f"clube do transfermarkt sem nome: {t['m']!r} x {t['v']!r} ({tp}; acrescente em clubes_uzb.NOMES_TM)")
+        saida.setdefault((NOMES_TM[t["m"]], NOMES_TM[t["v"]]), []).append(t["data"])
+    return saida

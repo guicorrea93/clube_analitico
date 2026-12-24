@@ -1,0 +1,1458 @@
+[
+{
+"data": "2023-03-03",
+"m": "Metallurg Bekabad",
+"v": "Neftchi Fergana",
+"rodada": 1,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2023-03-03",
+"m": "Pakhtakor Tashkent",
+"v": "FC Olympic",
+"rodada": 1,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2023-03-04",
+"m": "Sogdiana Jizzakh",
+"v": "Bunyodkor Tashkent",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-03-04",
+"m": "Navbahor Namangan",
+"v": "FC Qizilqum ",
+"rodada": 1,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2023-03-04",
+"m": "Nasaf Qarshi",
+"v": "FC Andijon",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-03-05",
+"m": "Surkhon Termiz",
+"v": "FC OKMK Olmaliq",
+"rodada": 1,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2023-03-05",
+"m": "Turon Yaypan",
+"v": "FC Buxoro",
+"rodada": 1,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-03-10",
+"m": "Sogdiana Jizzakh",
+"v": "FC Olympic",
+"rodada": 2,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-03-10",
+"m": "Neftchi Fergana",
+"v": "Pakhtakor Tashkent",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-03-11",
+"m": "Navbahor Namangan",
+"v": "Metallurg Bekabad",
+"rodada": 2,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2023-03-11",
+"m": "Surkhon Termiz",
+"v": "FC Andijon",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-03-12",
+"m": "FC Qizilqum ",
+"v": "FC Buxoro",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-03-12",
+"m": "Nasaf Qarshi",
+"v": "Turon Yaypan",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-03-13",
+"m": "FC OKMK Olmaliq",
+"v": "Bunyodkor Tashkent",
+"rodada": 2,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2023-03-17",
+"m": "FC Olympic",
+"v": "FC OKMK Olmaliq",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-03-17",
+"m": "FC Buxoro",
+"v": "Nasaf Qarshi",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-03-17",
+"m": "Pakhtakor Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 3,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-03-18",
+"m": "Sogdiana Jizzakh",
+"v": "Neftchi Fergana",
+"rodada": 3,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2023-03-18",
+"m": "FC Andijon",
+"v": "Bunyodkor Tashkent",
+"rodada": 3,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2023-03-19",
+"m": "Metallurg Bekabad",
+"v": "FC Qizilqum ",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-03-19",
+"m": "Turon Yaypan",
+"v": "Surkhon Termiz",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-03-31",
+"m": "Surkhon Termiz",
+"v": "FC Buxoro",
+"rodada": 4,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-03-31",
+"m": "Neftchi Fergana",
+"v": "FC OKMK Olmaliq",
+"rodada": 4,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-04-01",
+"m": "Navbahor Namangan",
+"v": "Sogdiana Jizzakh",
+"rodada": 4,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2023-04-01",
+"m": "FC Qizilqum ",
+"v": "Nasaf Qarshi",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-04-02",
+"m": "Bunyodkor Tashkent",
+"v": "Turon Yaypan",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-04-02",
+"m": "Metallurg Bekabad",
+"v": "Pakhtakor Tashkent",
+"rodada": 4,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2023-04-03",
+"m": "FC Olympic",
+"v": "FC Andijon",
+"rodada": 4,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-04-07",
+"m": "Turon Yaypan",
+"v": "FC Olympic",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-04-07",
+"m": "FC Buxoro",
+"v": "Bunyodkor Tashkent",
+"rodada": 5,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2023-04-08",
+"m": "Sogdiana Jizzakh",
+"v": "Metallurg Bekabad",
+"rodada": 5,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-04-08",
+"m": "FC Andijon",
+"v": "Neftchi Fergana",
+"rodada": 5,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2023-04-09",
+"m": "FC OKMK Olmaliq",
+"v": "Navbahor Namangan",
+"rodada": 5,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-04-09",
+"m": "Nasaf Qarshi",
+"v": "Surkhon Termiz",
+"rodada": 5,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2023-04-10",
+"m": "Pakhtakor Tashkent",
+"v": "FC Qizilqum ",
+"rodada": 5,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2023-04-14",
+"m": "FC Qizilqum ",
+"v": "Surkhon Termiz",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-04-14",
+"m": "Navbahor Namangan",
+"v": "FC Andijon",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-04-15",
+"m": "Pakhtakor Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 6,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-04-16",
+"m": "FC Olympic",
+"v": "FC Buxoro",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-04-16",
+"m": "Metallurg Bekabad",
+"v": "FC OKMK Olmaliq",
+"rodada": 6,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-04-17",
+"m": "Neftchi Fergana",
+"v": "Turon Yaypan",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-04-17",
+"m": "Bunyodkor Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-04-21",
+"m": "Surkhon Termiz",
+"v": "Bunyodkor Tashkent",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-04-21",
+"m": "FC Buxoro",
+"v": "Neftchi Fergana",
+"rodada": 7,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-04-22",
+"m": "Sogdiana Jizzakh",
+"v": "FC Qizilqum ",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-04-22",
+"m": "FC OKMK Olmaliq",
+"v": "Pakhtakor Tashkent",
+"rodada": 7,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-04-23",
+"m": "Turon Yaypan",
+"v": "Navbahor Namangan",
+"rodada": 7,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2023-04-24",
+"m": "FC Andijon",
+"v": "Metallurg Bekabad",
+"rodada": 7,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2023-04-24",
+"m": "Nasaf Qarshi",
+"v": "FC Olympic",
+"rodada": 7,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2023-06-29",
+"m": "Pakhtakor Tashkent",
+"v": "FC Andijon",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-06-30",
+"m": "FC Qizilqum ",
+"v": "Bunyodkor Tashkent",
+"rodada": 8,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-07-01",
+"m": "Sogdiana Jizzakh",
+"v": "FC OKMK Olmaliq",
+"rodada": 8,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-07-01",
+"m": "Navbahor Namangan",
+"v": "FC Buxoro",
+"rodada": 8,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-07-02",
+"m": "Neftchi Fergana",
+"v": "Nasaf Qarshi",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-07-02",
+"m": "FC Olympic",
+"v": "Surkhon Termiz",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-07-03",
+"m": "Metallurg Bekabad",
+"v": "Turon Yaypan",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-05-04",
+"m": "FC Buxoro",
+"v": "Metallurg Bekabad",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-05-05",
+"m": "FC Andijon",
+"v": "Sogdiana Jizzakh",
+"rodada": 9,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-05-06",
+"m": "Bunyodkor Tashkent",
+"v": "FC Olympic",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-05-06",
+"m": "Turon Yaypan",
+"v": "Pakhtakor Tashkent",
+"rodada": 9,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-05-07",
+"m": "Surkhon Termiz",
+"v": "Neftchi Fergana",
+"rodada": 9,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-05-07",
+"m": "Nasaf Qarshi",
+"v": "Navbahor Namangan",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-05-08",
+"m": "FC OKMK Olmaliq",
+"v": "FC Qizilqum ",
+"rodada": 9,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2023-05-12",
+"m": "FC Qizilqum ",
+"v": "FC Olympic",
+"rodada": 10,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-05-13",
+"m": "Sogdiana Jizzakh",
+"v": "Turon Yaypan",
+"rodada": 10,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-05-13",
+"m": "Pakhtakor Tashkent",
+"v": "FC Buxoro",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-05-14",
+"m": "Navbahor Namangan",
+"v": "Surkhon Termiz",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-05-14",
+"m": "FC OKMK Olmaliq",
+"v": "FC Andijon",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-05-15",
+"m": "Metallurg Bekabad",
+"v": "Nasaf Qarshi",
+"rodada": 10,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-05-15",
+"m": "Neftchi Fergana",
+"v": "Bunyodkor Tashkent",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-05-19",
+"m": "FC Buxoro",
+"v": "Sogdiana Jizzakh",
+"rodada": 11,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2023-05-20",
+"m": "Surkhon Termiz",
+"v": "Metallurg Bekabad",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-05-21",
+"m": "Turon Yaypan",
+"v": "FC OKMK Olmaliq",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-05-21",
+"m": "FC Olympic",
+"v": "Neftchi Fergana",
+"rodada": 11,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-05-22",
+"m": "FC Andijon",
+"v": "FC Qizilqum ",
+"rodada": 11,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-05-22",
+"m": "Bunyodkor Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 11,
+"gm": 1,
+"gv": 5
+},
+{
+"data": "2023-08-15",
+"m": "Nasaf Qarshi",
+"v": "Pakhtakor Tashkent",
+"rodada": 11,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-05-26",
+"m": "FC Qizilqum ",
+"v": "Neftchi Fergana",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-05-26",
+"m": "FC OKMK Olmaliq",
+"v": "FC Buxoro",
+"rodada": 12,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2023-05-27",
+"m": "FC Andijon",
+"v": "Turon Yaypan",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-05-27",
+"m": "Metallurg Bekabad",
+"v": "Bunyodkor Tashkent",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-05-28",
+"m": "Sogdiana Jizzakh",
+"v": "Nasaf Qarshi",
+"rodada": 12,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-05-28",
+"m": "Navbahor Namangan",
+"v": "FC Olympic",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-05-29",
+"m": "Pakhtakor Tashkent",
+"v": "Surkhon Termiz",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-06-23",
+"m": "FC Buxoro",
+"v": "FC Andijon",
+"rodada": 13,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-06-23",
+"m": "Surkhon Termiz",
+"v": "Sogdiana Jizzakh",
+"rodada": 13,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-06-24",
+"m": "Turon Yaypan",
+"v": "FC Qizilqum ",
+"rodada": 13,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-06-24",
+"m": "Nasaf Qarshi",
+"v": "FC OKMK Olmaliq",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-06-25",
+"m": "Bunyodkor Tashkent",
+"v": "Pakhtakor Tashkent",
+"rodada": 13,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-06-25",
+"m": "Neftchi Fergana",
+"v": "Navbahor Namangan",
+"rodada": 13,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-06-26",
+"m": "FC Olympic",
+"v": "Metallurg Bekabad",
+"rodada": 13,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-07-27",
+"m": "FC Buxoro",
+"v": "Turon Yaypan",
+"rodada": 14,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2023-07-28",
+"m": "FC Andijon",
+"v": "Nasaf Qarshi",
+"rodada": 14,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-07-28",
+"m": "FC Olympic",
+"v": "Pakhtakor Tashkent",
+"rodada": 14,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2023-07-29",
+"m": "FC OKMK Olmaliq",
+"v": "Surkhon Termiz",
+"rodada": 14,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2023-07-29",
+"m": "Neftchi Fergana",
+"v": "Metallurg Bekabad",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-07-30",
+"m": "FC Qizilqum ",
+"v": "Navbahor Namangan",
+"rodada": 14,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-07-30",
+"m": "Bunyodkor Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 14,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2023-08-04",
+"m": "FC Andijon",
+"v": "Surkhon Termiz",
+"rodada": 15,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-08-04",
+"m": "Metallurg Bekabad",
+"v": "Navbahor Namangan",
+"rodada": 15,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-08-05",
+"m": "Turon Yaypan",
+"v": "Nasaf Qarshi",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-08-05",
+"m": "Pakhtakor Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 15,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-08-05",
+"m": "FC Buxoro",
+"v": "FC Qizilqum ",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-08-06",
+"m": "Bunyodkor Tashkent",
+"v": "FC OKMK Olmaliq",
+"rodada": 15,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-08-06",
+"m": "FC Olympic",
+"v": "Sogdiana Jizzakh",
+"rodada": 15,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2023-08-10",
+"m": "Nasaf Qarshi",
+"v": "FC Buxoro",
+"rodada": 16,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-08-10",
+"m": "Navbahor Namangan",
+"v": "Pakhtakor Tashkent",
+"rodada": 16,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-08-11",
+"m": "FC OKMK Olmaliq",
+"v": "FC Olympic",
+"rodada": 16,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-08-11",
+"m": "Neftchi Fergana",
+"v": "Sogdiana Jizzakh",
+"rodada": 16,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-08-12",
+"m": "Surkhon Termiz",
+"v": "Turon Yaypan",
+"rodada": 16,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-08-12",
+"m": "Bunyodkor Tashkent",
+"v": "FC Andijon",
+"rodada": 16,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-08-13",
+"m": "FC Qizilqum ",
+"v": "Metallurg Bekabad",
+"rodada": 16,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2023-08-19",
+"m": "Pakhtakor Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-08-19",
+"m": "Nasaf Qarshi",
+"v": "FC Qizilqum ",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-08-20",
+"m": "Turon Yaypan",
+"v": "Bunyodkor Tashkent",
+"rodada": 17,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-08-20",
+"m": "FC Buxoro",
+"v": "Surkhon Termiz",
+"rodada": 17,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-08-21",
+"m": "FC Andijon",
+"v": "FC Olympic",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-08-26",
+"m": "FC OKMK Olmaliq",
+"v": "Neftchi Fergana",
+"rodada": 17,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-08-26",
+"m": "Sogdiana Jizzakh",
+"v": "Navbahor Namangan",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-08-25",
+"m": "FC Olympic",
+"v": "Turon Yaypan",
+"rodada": 18,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-08-27",
+"m": "Bunyodkor Tashkent",
+"v": "FC Buxoro",
+"rodada": 18,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-08-29",
+"m": "Surkhon Termiz",
+"v": "Nasaf Qarshi",
+"rodada": 18,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-08-29",
+"m": "FC Qizilqum ",
+"v": "Pakhtakor Tashkent",
+"rodada": 18,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2023-08-30",
+"m": "Navbahor Namangan",
+"v": "FC OKMK Olmaliq",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-08-30",
+"m": "Metallurg Bekabad",
+"v": "Sogdiana Jizzakh",
+"rodada": 18,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2023-08-31",
+"m": "Neftchi Fergana",
+"v": "FC Andijon",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-09-22",
+"m": "Surkhon Termiz",
+"v": "FC Qizilqum ",
+"rodada": 19,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-09-23",
+"m": "FC Andijon",
+"v": "Navbahor Namangan",
+"rodada": 19,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-09-23",
+"m": "FC OKMK Olmaliq",
+"v": "Metallurg Bekabad",
+"rodada": 19,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2023-09-24",
+"m": "Sogdiana Jizzakh",
+"v": "Pakhtakor Tashkent",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-09-24",
+"m": "Nasaf Qarshi",
+"v": "Bunyodkor Tashkent",
+"rodada": 19,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-11-09",
+"m": "Turon Yaypan",
+"v": "Neftchi Fergana",
+"rodada": 19,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2023-11-10",
+"m": "FC Buxoro",
+"v": "FC Olympic",
+"rodada": 19,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-09-27",
+"m": "Metallurg Bekabad",
+"v": "FC Andijon",
+"rodada": 20,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-09-27",
+"m": "Neftchi Fergana",
+"v": "FC Buxoro",
+"rodada": 20,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2023-09-28",
+"m": "FC Olympic",
+"v": "Nasaf Qarshi",
+"rodada": 20,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2023-09-28",
+"m": "Pakhtakor Tashkent",
+"v": "FC OKMK Olmaliq",
+"rodada": 20,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-09-28",
+"m": "Navbahor Namangan",
+"v": "Turon Yaypan",
+"rodada": 20,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2023-09-29",
+"m": "Bunyodkor Tashkent",
+"v": "Surkhon Termiz",
+"rodada": 20,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-09-30",
+"m": "FC Qizilqum ",
+"v": "Sogdiana Jizzakh",
+"rodada": 20,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2023-10-05",
+"m": "Turon Yaypan",
+"v": "Metallurg Bekabad",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-10-06",
+"m": "Bunyodkor Tashkent",
+"v": "FC Qizilqum ",
+"rodada": 21,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2023-10-07",
+"m": "FC OKMK Olmaliq",
+"v": "Sogdiana Jizzakh",
+"rodada": 21,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2023-10-07",
+"m": "Nasaf Qarshi",
+"v": "Neftchi Fergana",
+"rodada": 21,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-10-08",
+"m": "FC Andijon",
+"v": "Pakhtakor Tashkent",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-10-08",
+"m": "FC Buxoro",
+"v": "Navbahor Namangan",
+"rodada": 21,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2023-11-19",
+"m": "Surkhon Termiz",
+"v": "FC Olympic",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-10-12",
+"m": "FC Qizilqum ",
+"v": "FC OKMK Olmaliq",
+"rodada": 22,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-10-20",
+"m": "Metallurg Bekabad",
+"v": "FC Buxoro",
+"rodada": 22,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-10-20",
+"m": "Pakhtakor Tashkent",
+"v": "Turon Yaypan",
+"rodada": 22,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2023-10-21",
+"m": "Sogdiana Jizzakh",
+"v": "FC Andijon",
+"rodada": 22,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-10-21",
+"m": "FC Olympic",
+"v": "Bunyodkor Tashkent",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-10-22",
+"m": "Neftchi Fergana",
+"v": "Surkhon Termiz",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-10-30",
+"m": "Navbahor Namangan",
+"v": "Nasaf Qarshi",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-10-26",
+"m": "FC Olympic",
+"v": "FC Qizilqum ",
+"rodada": 23,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-10-26",
+"m": "Turon Yaypan",
+"v": "Sogdiana Jizzakh",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-10-27",
+"m": "Surkhon Termiz",
+"v": "Navbahor Namangan",
+"rodada": 23,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-10-27",
+"m": "Nasaf Qarshi",
+"v": "Metallurg Bekabad",
+"rodada": 23,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2023-10-28",
+"m": "FC Andijon",
+"v": "FC OKMK Olmaliq",
+"rodada": 23,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-10-28",
+"m": "Bunyodkor Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 23,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-10-29",
+"m": "FC Buxoro",
+"v": "Pakhtakor Tashkent",
+"rodada": 23,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-11-01",
+"m": "FC OKMK Olmaliq",
+"v": "Turon Yaypan",
+"rodada": 24,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-11-02",
+"m": "FC Qizilqum ",
+"v": "FC Andijon",
+"rodada": 24,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2023-11-03",
+"m": "Pakhtakor Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-11-03",
+"m": "Neftchi Fergana",
+"v": "FC Olympic",
+"rodada": 24,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-11-04",
+"m": "Metallurg Bekabad",
+"v": "Surkhon Termiz",
+"rodada": 24,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-11-04",
+"m": "Sogdiana Jizzakh",
+"v": "FC Buxoro",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-11-11",
+"m": "Navbahor Namangan",
+"v": "Bunyodkor Tashkent",
+"rodada": 24,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2023-11-22",
+"m": "Turon Yaypan",
+"v": "FC Andijon",
+"rodada": 25,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2023-11-22",
+"m": "FC Buxoro",
+"v": "FC OKMK Olmaliq",
+"rodada": 25,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2023-11-23",
+"m": "Bunyodkor Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 25,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-11-23",
+"m": "Neftchi Fergana",
+"v": "FC Qizilqum ",
+"rodada": 25,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-11-23",
+"m": "Nasaf Qarshi",
+"v": "Sogdiana Jizzakh",
+"rodada": 25,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2023-11-24",
+"m": "FC Olympic",
+"v": "Navbahor Namangan",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-11-24",
+"m": "Surkhon Termiz",
+"v": "Pakhtakor Tashkent",
+"rodada": 25,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2023-12-01",
+"m": "Sogdiana Jizzakh",
+"v": "Surkhon Termiz",
+"rodada": 26,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2023-12-01",
+"m": "FC Andijon",
+"v": "FC Buxoro",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-12-01",
+"m": "FC Qizilqum ",
+"v": "Turon Yaypan",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2023-12-01",
+"m": "Metallurg Bekabad",
+"v": "FC Olympic",
+"rodada": 26,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2023-12-01",
+"m": "FC OKMK Olmaliq",
+"v": "Nasaf Qarshi",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2023-12-01",
+"m": "Pakhtakor Tashkent",
+"v": "Bunyodkor Tashkent",
+"rodada": 26,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2023-12-01",
+"m": "Navbahor Namangan",
+"v": "Neftchi Fergana",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+}
+]

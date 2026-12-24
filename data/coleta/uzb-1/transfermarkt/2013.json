@@ -1,0 +1,1458 @@
+[
+{
+"data": "2014-03-15",
+"m": "Navbahor Namangan",
+"v": "Lokomotiv Tashkent",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-03-15",
+"m": "Sogdiana Jizzakh",
+"v": "Mash'al Mubarek",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-03-15",
+"m": "FK Buxoro",
+"v": "Neftchi Fergana",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-03-15",
+"m": "FC Andijon",
+"v": "Pakhtakor Tashkent",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-03-15",
+"m": "Bunyodkor Tashkent",
+"v": "FC Qizilqum ",
+"rodada": 1,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-03-15",
+"m": "Nasaf Qarshi",
+"v": "Dinamo Samarqand",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-03-16",
+"m": "FC Olmaliq",
+"v": "Metallurg Bekabad",
+"rodada": 1,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2014-03-23",
+"m": "Neftchi Fergana",
+"v": "Pakhtakor Tashkent",
+"rodada": 2,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-03-23",
+"m": "Mash'al Mubarek",
+"v": "Bunyodkor Tashkent",
+"rodada": 2,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2014-03-23",
+"m": "Dinamo Samarqand",
+"v": "Metallurg Bekabad",
+"rodada": 2,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-03-23",
+"m": "FK Buxoro",
+"v": "Navbahor Namangan",
+"rodada": 2,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2014-03-23",
+"m": "FC Qizilqum ",
+"v": "FC Andijon",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-03-23",
+"m": "FC Olmaliq",
+"v": "Sogdiana Jizzakh",
+"rodada": 2,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2014-03-24",
+"m": "Lokomotiv Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 2,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-03-27",
+"m": "Bunyodkor Tashkent",
+"v": "FC Olmaliq",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-03-29",
+"m": "Metallurg Bekabad",
+"v": "Lokomotiv Tashkent",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-03-29",
+"m": "Navbahor Namangan",
+"v": "Neftchi Fergana",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-03-29",
+"m": "Sogdiana Jizzakh",
+"v": "Dinamo Samarqand",
+"rodada": 3,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2014-03-29",
+"m": "FC Andijon",
+"v": "Mash'al Mubarek",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-03-29",
+"m": "Pakhtakor Tashkent",
+"v": "FC Qizilqum ",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-03-29",
+"m": "Nasaf Qarshi",
+"v": "FK Buxoro",
+"rodada": 3,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2014-04-05",
+"m": "Neftchi Fergana",
+"v": "FC Qizilqum ",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-04-05",
+"m": "Mash'al Mubarek",
+"v": "Pakhtakor Tashkent",
+"rodada": 4,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-04-05",
+"m": "FK Buxoro",
+"v": "Metallurg Bekabad",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-04-05",
+"m": "FC Olmaliq",
+"v": "FC Andijon",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-04-06",
+"m": "Dinamo Samarqand",
+"v": "Bunyodkor Tashkent",
+"rodada": 4,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2014-04-06",
+"m": "Navbahor Namangan",
+"v": "Nasaf Qarshi",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-04-07",
+"m": "Lokomotiv Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 4,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-04-11",
+"m": "Nasaf Qarshi",
+"v": "Neftchi Fergana",
+"rodada": 5,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-04-11",
+"m": "Bunyodkor Tashkent",
+"v": "Lokomotiv Tashkent",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-04-12",
+"m": "Metallurg Bekabad",
+"v": "Navbahor Namangan",
+"rodada": 5,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-04-12",
+"m": "Sogdiana Jizzakh",
+"v": "FK Buxoro",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-04-12",
+"m": "FC Andijon",
+"v": "Dinamo Samarqand",
+"rodada": 5,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2014-04-12",
+"m": "FC Qizilqum ",
+"v": "Mash'al Mubarek",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-04-12",
+"m": "Pakhtakor Tashkent",
+"v": "FC Olmaliq",
+"rodada": 5,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-04-26",
+"m": "Dinamo Samarqand",
+"v": "Pakhtakor Tashkent",
+"rodada": 6,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-04-26",
+"m": "Navbahor Namangan",
+"v": "Sogdiana Jizzakh",
+"rodada": 6,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2014-04-26",
+"m": "Neftchi Fergana",
+"v": "Mash'al Mubarek",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-04-26",
+"m": "FC Olmaliq",
+"v": "FC Qizilqum ",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-04-27",
+"m": "Nasaf Qarshi",
+"v": "Metallurg Bekabad",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-04-28",
+"m": "Lokomotiv Tashkent",
+"v": "FC Andijon",
+"rodada": 6,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2014-04-28",
+"m": "FK Buxoro",
+"v": "Bunyodkor Tashkent",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-05-02",
+"m": "Bunyodkor Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 7,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2014-05-03",
+"m": "Sogdiana Jizzakh",
+"v": "Nasaf Qarshi",
+"rodada": 7,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-05-03",
+"m": "Metallurg Bekabad",
+"v": "Neftchi Fergana",
+"rodada": 7,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-05-03",
+"m": "FC Andijon",
+"v": "FK Buxoro",
+"rodada": 7,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-05-03",
+"m": "Mash'al Mubarek",
+"v": "FC Olmaliq",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-05-03",
+"m": "Pakhtakor Tashkent",
+"v": "Lokomotiv Tashkent",
+"rodada": 7,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2014-05-03",
+"m": "FC Qizilqum ",
+"v": "Dinamo Samarqand",
+"rodada": 7,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-05-14",
+"m": "Metallurg Bekabad",
+"v": "Sogdiana Jizzakh",
+"rodada": 8,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2014-05-15",
+"m": "FK Buxoro",
+"v": "Pakhtakor Tashkent",
+"rodada": 8,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-05-16",
+"m": "Neftchi Fergana",
+"v": "FC Olmaliq",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-05-16",
+"m": "Navbahor Namangan",
+"v": "FC Andijon",
+"rodada": 8,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2014-05-16",
+"m": "Dinamo Samarqand",
+"v": "Mash'al Mubarek",
+"rodada": 8,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-05-16",
+"m": "Lokomotiv Tashkent",
+"v": "FC Qizilqum ",
+"rodada": 8,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2014-05-19",
+"m": "Nasaf Qarshi",
+"v": "Bunyodkor Tashkent",
+"rodada": 8,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-05-20",
+"m": "Pakhtakor Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 9,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-05-21",
+"m": "Sogdiana Jizzakh",
+"v": "Neftchi Fergana",
+"rodada": 9,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-05-21",
+"m": "Mash'al Mubarek",
+"v": "Lokomotiv Tashkent",
+"rodada": 9,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2014-05-21",
+"m": "FC Olmaliq",
+"v": "Dinamo Samarqand",
+"rodada": 9,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-05-21",
+"m": "FC Qizilqum ",
+"v": "FK Buxoro",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-05-22",
+"m": "FC Andijon",
+"v": "Nasaf Qarshi",
+"rodada": 9,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-05-22",
+"m": "Bunyodkor Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 9,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-05-31",
+"m": "Neftchi Fergana",
+"v": "Dinamo Samarqand",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-06-01",
+"m": "Sogdiana Jizzakh",
+"v": "Bunyodkor Tashkent",
+"rodada": 10,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2014-06-01",
+"m": "Metallurg Bekabad",
+"v": "FC Andijon",
+"rodada": 10,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2014-06-01",
+"m": "Lokomotiv Tashkent",
+"v": "FC Olmaliq",
+"rodada": 10,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2014-06-01",
+"m": "FK Buxoro",
+"v": "Mash'al Mubarek",
+"rodada": 10,
+"gm": 3,
+"gv": 4
+},
+{
+"data": "2014-06-01",
+"m": "FC Qizilqum ",
+"v": "Navbahor Namangan",
+"rodada": 10,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-06-01",
+"m": "Nasaf Qarshi",
+"v": "Pakhtakor Tashkent",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-06-05",
+"m": "Bunyodkor Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-06-06",
+"m": "FC Andijon",
+"v": "Sogdiana Jizzakh",
+"rodada": 11,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-06-06",
+"m": "Dinamo Samarqand",
+"v": "Lokomotiv Tashkent",
+"rodada": 11,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-06-06",
+"m": "Mash'al Mubarek",
+"v": "Navbahor Namangan",
+"rodada": 11,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-06-06",
+"m": "FC Qizilqum ",
+"v": "Nasaf Qarshi",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-06-06",
+"m": "FC Olmaliq",
+"v": "FK Buxoro",
+"rodada": 11,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-06-06",
+"m": "Pakhtakor Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 11,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-06-14",
+"m": "Neftchi Fergana",
+"v": "Lokomotiv Tashkent",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-06-14",
+"m": "Sogdiana Jizzakh",
+"v": "Pakhtakor Tashkent",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-06-14",
+"m": "Navbahor Namangan",
+"v": "FC Olmaliq",
+"rodada": 12,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-06-14",
+"m": "Metallurg Bekabad",
+"v": "FC Qizilqum ",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-06-14",
+"m": "FK Buxoro",
+"v": "Dinamo Samarqand",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-06-14",
+"m": "Bunyodkor Tashkent",
+"v": "FC Andijon",
+"rodada": 12,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-06-14",
+"m": "Nasaf Qarshi",
+"v": "Mash'al Mubarek",
+"rodada": 12,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2014-06-21",
+"m": "Dinamo Samarqand",
+"v": "Navbahor Namangan",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-06-21",
+"m": "Mash'al Mubarek",
+"v": "Metallurg Bekabad",
+"rodada": 13,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-06-21",
+"m": "FC Qizilqum ",
+"v": "Sogdiana Jizzakh",
+"rodada": 13,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-06-22",
+"m": "FC Andijon",
+"v": "Neftchi Fergana",
+"rodada": 13,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2014-06-22",
+"m": "FC Olmaliq",
+"v": "Nasaf Qarshi",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-06-23",
+"m": "Lokomotiv Tashkent",
+"v": "FK Buxoro",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-07-05",
+"m": "Pakhtakor Tashkent",
+"v": "Bunyodkor Tashkent",
+"rodada": 13,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-08-03",
+"m": "Neftchi Fergana",
+"v": "FK Buxoro",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-08-03",
+"m": "Metallurg Bekabad",
+"v": "FC Olmaliq",
+"rodada": 14,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2014-08-03",
+"m": "Dinamo Samarqand",
+"v": "Nasaf Qarshi",
+"rodada": 14,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2014-08-03",
+"m": "Mash'al Mubarek",
+"v": "Sogdiana Jizzakh",
+"rodada": 14,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2014-08-03",
+"m": "FC Qizilqum ",
+"v": "Bunyodkor Tashkent",
+"rodada": 14,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2014-08-03",
+"m": "Pakhtakor Tashkent",
+"v": "FC Andijon",
+"rodada": 14,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-08-04",
+"m": "Lokomotiv Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 14,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-08-09",
+"m": "FC Andijon",
+"v": "FC Qizilqum ",
+"rodada": 15,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-08-09",
+"m": "Metallurg Bekabad",
+"v": "Dinamo Samarqand",
+"rodada": 15,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2014-08-09",
+"m": "Sogdiana Jizzakh",
+"v": "FC Olmaliq",
+"rodada": 15,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-08-09",
+"m": "Pakhtakor Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-08-10",
+"m": "Bunyodkor Tashkent",
+"v": "Mash'al Mubarek",
+"rodada": 15,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2014-08-10",
+"m": "Navbahor Namangan",
+"v": "FK Buxoro",
+"rodada": 15,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2014-08-10",
+"m": "Nasaf Qarshi",
+"v": "Lokomotiv Tashkent",
+"rodada": 15,
+"gm": 2,
+"gv": 5
+},
+{
+"data": "2014-08-15",
+"m": "Neftchi Fergana",
+"v": "Navbahor Namangan",
+"rodada": 16,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-08-15",
+"m": "Dinamo Samarqand",
+"v": "Sogdiana Jizzakh",
+"rodada": 16,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-08-15",
+"m": "Mash'al Mubarek",
+"v": "FC Andijon",
+"rodada": 16,
+"gm": 6,
+"gv": 1
+},
+{
+"data": "2014-08-15",
+"m": "FC Qizilqum ",
+"v": "Pakhtakor Tashkent",
+"rodada": 16,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2014-08-15",
+"m": "FK Buxoro",
+"v": "Nasaf Qarshi",
+"rodada": 16,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2014-08-15",
+"m": "Lokomotiv Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 16,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2014-08-15",
+"m": "FC Olmaliq",
+"v": "Bunyodkor Tashkent",
+"rodada": 16,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-08-22",
+"m": "FC Andijon",
+"v": "FC Olmaliq",
+"rodada": 17,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-08-22",
+"m": "Metallurg Bekabad",
+"v": "FK Buxoro",
+"rodada": 17,
+"gm": 4,
+"gv": 3
+},
+{
+"data": "2014-08-22",
+"m": "FC Qizilqum ",
+"v": "Neftchi Fergana",
+"rodada": 17,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-08-22",
+"m": "Nasaf Qarshi",
+"v": "Navbahor Namangan",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-08-23",
+"m": "Sogdiana Jizzakh",
+"v": "Lokomotiv Tashkent",
+"rodada": 17,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2014-08-23",
+"m": "Pakhtakor Tashkent",
+"v": "Mash'al Mubarek",
+"rodada": 17,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2014-08-23",
+"m": "Bunyodkor Tashkent",
+"v": "Dinamo Samarqand",
+"rodada": 17,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-08-27",
+"m": "Neftchi Fergana",
+"v": "Nasaf Qarshi",
+"rodada": 18,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-08-27",
+"m": "Dinamo Samarqand",
+"v": "FC Andijon",
+"rodada": 18,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-08-27",
+"m": "Mash'al Mubarek",
+"v": "FC Qizilqum ",
+"rodada": 18,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-08-27",
+"m": "FK Buxoro",
+"v": "Sogdiana Jizzakh",
+"rodada": 18,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-08-27",
+"m": "Navbahor Namangan",
+"v": "Metallurg Bekabad",
+"rodada": 18,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2014-08-28",
+"m": "Lokomotiv Tashkent",
+"v": "Bunyodkor Tashkent",
+"rodada": 18,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-09-07",
+"m": "FC Olmaliq",
+"v": "Pakhtakor Tashkent",
+"rodada": 18,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2014-09-12",
+"m": "Sogdiana Jizzakh",
+"v": "Navbahor Namangan",
+"rodada": 19,
+"gm": 5,
+"gv": 4
+},
+{
+"data": "2014-09-12",
+"m": "FC Andijon",
+"v": "Lokomotiv Tashkent",
+"rodada": 19,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-09-12",
+"m": "Metallurg Bekabad",
+"v": "Nasaf Qarshi",
+"rodada": 19,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2014-09-12",
+"m": "Mash'al Mubarek",
+"v": "Neftchi Fergana",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-09-12",
+"m": "FC Qizilqum ",
+"v": "FC Olmaliq",
+"rodada": 19,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2014-09-13",
+"m": "Bunyodkor Tashkent",
+"v": "FK Buxoro",
+"rodada": 19,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2014-10-11",
+"m": "Pakhtakor Tashkent",
+"v": "Dinamo Samarqand",
+"rodada": 19,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2014-09-20",
+"m": "Neftchi Fergana",
+"v": "Metallurg Bekabad",
+"rodada": 20,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-09-20",
+"m": "Dinamo Samarqand",
+"v": "FC Qizilqum ",
+"rodada": 20,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-09-20",
+"m": "Nasaf Qarshi",
+"v": "Sogdiana Jizzakh",
+"rodada": 20,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-09-20",
+"m": "Navbahor Namangan",
+"v": "Bunyodkor Tashkent",
+"rodada": 20,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-09-20",
+"m": "FK Buxoro",
+"v": "FC Andijon",
+"rodada": 20,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2014-09-20",
+"m": "FC Olmaliq",
+"v": "Mash'al Mubarek",
+"rodada": 20,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-09-21",
+"m": "Lokomotiv Tashkent",
+"v": "Pakhtakor Tashkent",
+"rodada": 20,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2014-09-25",
+"m": "Bunyodkor Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 21,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-09-26",
+"m": "Sogdiana Jizzakh",
+"v": "Metallurg Bekabad",
+"rodada": 21,
+"gm": 5,
+"gv": 4
+},
+{
+"data": "2014-09-26",
+"m": "FC Andijon",
+"v": "Navbahor Namangan",
+"rodada": 21,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-09-26",
+"m": "Mash'al Mubarek",
+"v": "Dinamo Samarqand",
+"rodada": 21,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-09-26",
+"m": "FC Olmaliq",
+"v": "Neftchi Fergana",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-09-26",
+"m": "FC Qizilqum ",
+"v": "Lokomotiv Tashkent",
+"rodada": 21,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2014-09-29",
+"m": "Pakhtakor Tashkent",
+"v": "FK Buxoro",
+"rodada": 21,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2014-10-01",
+"m": "Metallurg Bekabad",
+"v": "Bunyodkor Tashkent",
+"rodada": 22,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2014-10-01",
+"m": "Lokomotiv Tashkent",
+"v": "Mash'al Mubarek",
+"rodada": 22,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-10-01",
+"m": "Nasaf Qarshi",
+"v": "FC Andijon",
+"rodada": 22,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2014-10-02",
+"m": "Neftchi Fergana",
+"v": "Sogdiana Jizzakh",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-10-02",
+"m": "Dinamo Samarqand",
+"v": "FC Olmaliq",
+"rodada": 22,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-10-02",
+"m": "FK Buxoro",
+"v": "FC Qizilqum ",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-10-02",
+"m": "Navbahor Namangan",
+"v": "Pakhtakor Tashkent",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-10-17",
+"m": "Dinamo Samarqand",
+"v": "Neftchi Fergana",
+"rodada": 23,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-10-17",
+"m": "FC Andijon",
+"v": "Metallurg Bekabad",
+"rodada": 23,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2014-10-17",
+"m": "Mash'al Mubarek",
+"v": "FK Buxoro",
+"rodada": 23,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-10-17",
+"m": "Navbahor Namangan",
+"v": "FC Qizilqum ",
+"rodada": 23,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-10-17",
+"m": "Pakhtakor Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 23,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-10-17",
+"m": "FC Olmaliq",
+"v": "Lokomotiv Tashkent",
+"rodada": 23,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2014-10-18",
+"m": "Bunyodkor Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-10-24",
+"m": "Lokomotiv Tashkent",
+"v": "Dinamo Samarqand",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-10-25",
+"m": "Neftchi Fergana",
+"v": "Bunyodkor Tashkent",
+"rodada": 24,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-10-25",
+"m": "Sogdiana Jizzakh",
+"v": "FC Andijon",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-10-25",
+"m": "Navbahor Namangan",
+"v": "Mash'al Mubarek",
+"rodada": 24,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2014-10-25",
+"m": "Metallurg Bekabad",
+"v": "Pakhtakor Tashkent",
+"rodada": 24,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2014-10-25",
+"m": "FK Buxoro",
+"v": "FC Olmaliq",
+"rodada": 24,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2014-10-25",
+"m": "Nasaf Qarshi",
+"v": "FC Qizilqum ",
+"rodada": 24,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-11-02",
+"m": "Lokomotiv Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 25,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2014-11-02",
+"m": "Dinamo Samarqand",
+"v": "FK Buxoro",
+"rodada": 25,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-11-02",
+"m": "FC Olmaliq",
+"v": "Navbahor Namangan",
+"rodada": 25,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2014-11-02",
+"m": "Mash'al Mubarek",
+"v": "Nasaf Qarshi",
+"rodada": 25,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2014-11-02",
+"m": "FC Qizilqum ",
+"v": "Metallurg Bekabad",
+"rodada": 25,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2014-11-02",
+"m": "Pakhtakor Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 25,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2014-11-02",
+"m": "FC Andijon",
+"v": "Bunyodkor Tashkent",
+"rodada": 25,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2014-11-07",
+"m": "Neftchi Fergana",
+"v": "FC Andijon",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-11-07",
+"m": "Bunyodkor Tashkent",
+"v": "Pakhtakor Tashkent",
+"rodada": 26,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2014-11-07",
+"m": "Sogdiana Jizzakh",
+"v": "FC Qizilqum ",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2014-11-07",
+"m": "Metallurg Bekabad",
+"v": "Mash'al Mubarek",
+"rodada": 26,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2014-11-07",
+"m": "Nasaf Qarshi",
+"v": "FC Olmaliq",
+"rodada": 26,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2014-11-07",
+"m": "Navbahor Namangan",
+"v": "Dinamo Samarqand",
+"rodada": 26,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2014-11-07",
+"m": "FK Buxoro",
+"v": "Lokomotiv Tashkent",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+}
+]

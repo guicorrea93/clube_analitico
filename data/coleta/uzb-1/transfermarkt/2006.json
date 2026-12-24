@@ -1,0 +1,770 @@
+[
+{
+"data": "2007-03-01",
+"m": "Neftchi Fergana",
+"v": "Nasaf Qarshi",
+"rodada": 1,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-03-02",
+"m": "Metallurg Bekabad",
+"v": "Pakhtakor Tashkent",
+"rodada": 1,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2007-03-02",
+"m": "Lokomotiv Tashkent",
+"v": "Topalang Sariasia",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-03-03",
+"m": "FC Vabkent",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-03-03",
+"m": "Mash'al Mubarek",
+"v": "Navbahor Namangan",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-03-03",
+"m": "FK Andijon",
+"v": "Shurtan Guzar",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-03-03",
+"m": "Traktor Tashkent",
+"v": "FK Buxoro",
+"rodada": 1,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2007-03-03",
+"m": "Kyzylkum Zarafshan",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 1,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-03-15",
+"m": "FK Andijon",
+"v": "Neftchi Fergana",
+"rodada": 2,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-03-16",
+"m": "Pakhtakor Tashkent",
+"v": "Traktor Tashkent",
+"rodada": 2,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2007-03-16",
+"m": "Nasaf Qarshi",
+"v": "FC Vabkent",
+"rodada": 2,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2007-03-17",
+"m": "FK Buxoro",
+"v": "Mash'al Mubarek",
+"rodada": 2,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-03-17",
+"m": "Navbahor Namangan",
+"v": "Kyzylkum Zarafshan",
+"rodada": 2,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2007-03-17",
+"m": "Topalang Sariasia",
+"v": "Metallurg Bekabad",
+"rodada": 2,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2007-03-17",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Lokomotiv Tashkent",
+"rodada": 2,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2007-03-17",
+"m": "Shurtan Guzar",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 2,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2007-03-31",
+"m": "Lokomotiv Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 3,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2007-03-31",
+"m": "FC Vabkent",
+"v": "FK Andijon",
+"rodada": 3,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2007-03-31",
+"m": "Kyzylkum Zarafshan",
+"v": "FK Buxoro",
+"rodada": 3,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2007-03-31",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Navbahor Namangan",
+"rodada": 3,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2007-04-01",
+"m": "Metallurg Bekabad",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-04-01",
+"m": "Traktor Tashkent",
+"v": "Topalang Sariasia",
+"rodada": 3,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-04-01",
+"m": "Neftchi Fergana",
+"v": "Shurtan Guzar",
+"rodada": 3,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-04-02",
+"m": "Mash'al Mubarek",
+"v": "Pakhtakor Tashkent",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-04-05",
+"m": "Neftchi Fergana",
+"v": "FC Vabkent",
+"rodada": 4,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2007-04-06",
+"m": "Shurtan Guzar",
+"v": "Navbahor Namangan",
+"rodada": 4,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2007-04-06",
+"m": "Pakhtakor Tashkent",
+"v": "Kyzylkum Zarafshan",
+"rodada": 4,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2007-04-07",
+"m": "Topalang Sariasia",
+"v": "Mash'al Mubarek",
+"rodada": 4,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-04-07",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Traktor Tashkent",
+"rodada": 4,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-04-07",
+"m": "FK Buxoro",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 4,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2007-04-07",
+"m": "FK Andijon",
+"v": "Lokomotiv Tashkent",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-04-07",
+"m": "Nasaf Qarshi",
+"v": "Metallurg Bekabad",
+"rodada": 4,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2007-04-14",
+"m": "Mash'al Mubarek",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-04-14",
+"m": "FC Vabkent",
+"v": "Shurtan Guzar",
+"rodada": 5,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2007-04-14",
+"m": "Metallurg Bekabad",
+"v": "FK Andijon",
+"rodada": 5,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2007-04-14",
+"m": "Navbahor Namangan",
+"v": "FK Buxoro",
+"rodada": 5,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-04-14",
+"m": "Kyzylkum Zarafshan",
+"v": "Topalang Sariasia",
+"rodada": 5,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2007-04-14",
+"m": "Traktor Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 5,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2007-04-15",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "Pakhtakor Tashkent",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-04-16",
+"m": "Lokomotiv Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 5,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2007-04-20",
+"m": "Pakhtakor Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 6,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2007-04-20",
+"m": "Neftchi Fergana",
+"v": "Metallurg Bekabad",
+"rodada": 6,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-04-21",
+"m": "Nasaf Qarshi",
+"v": "Mash'al Mubarek",
+"rodada": 6,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-04-21",
+"m": "FC Vabkent",
+"v": "Lokomotiv Tashkent",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-04-21",
+"m": "Topalang Sariasia",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-04-21",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Kyzylkum Zarafshan",
+"rodada": 6,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2007-04-22",
+"m": "Shurtan Guzar",
+"v": "FK Buxoro",
+"rodada": 6,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2007-04-22",
+"m": "FK Andijon",
+"v": "Traktor Tashkent",
+"rodada": 6,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-04-28",
+"m": "Metallurg Bekabad",
+"v": "FC Vabkent",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-04-28",
+"m": "Lokomotiv Tashkent",
+"v": "Shurtan Guzar",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-04-28",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 7,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-04-28",
+"m": "Mash'al Mubarek",
+"v": "FK Andijon",
+"rodada": 7,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-04-28",
+"m": "Navbahor Namangan",
+"v": "Topalang Sariasia",
+"rodada": 7,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-04-28",
+"m": "Kyzylkum Zarafshan",
+"v": "Nasaf Qarshi",
+"rodada": 7,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2007-04-29",
+"m": "Traktor Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 7,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2007-04-30",
+"m": "FK Buxoro",
+"v": "Pakhtakor Tashkent",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-05-04",
+"m": "Shurtan Guzar",
+"v": "Pakhtakor Tashkent",
+"rodada": 8,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2007-05-04",
+"m": "Neftchi Fergana",
+"v": "Mash'al Mubarek",
+"rodada": 8,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2007-05-04",
+"m": "Lokomotiv Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 8,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2007-05-05",
+"m": "Topalang Sariasia",
+"v": "FK Buxoro",
+"rodada": 8,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-05-05",
+"m": "FK Andijon",
+"v": "Kyzylkum Zarafshan",
+"rodada": 8,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-05-05",
+"m": "Nasaf Qarshi",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-05-05",
+"m": "FC Vabkent",
+"v": "Traktor Tashkent",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-05-05",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 8,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2007-05-10",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "FK Andijon",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-05-10",
+"m": "Traktor Tashkent",
+"v": "Lokomotiv Tashkent",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-05-10",
+"m": "Navbahor Namangan",
+"v": "Nasaf Qarshi",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-05-10",
+"m": "FK Buxoro",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 9,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2007-05-10",
+"m": "Metallurg Bekabad",
+"v": "Shurtan Guzar",
+"rodada": 9,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2007-05-10",
+"m": "Mash'al Mubarek",
+"v": "FC Vabkent",
+"rodada": 9,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2007-05-12",
+"m": "Pakhtakor Tashkent",
+"v": "Topalang Sariasia",
+"rodada": 9,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-05-13",
+"m": "Kyzylkum Zarafshan",
+"v": "Neftchi Fergana",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-05-18",
+"m": "PFC Kuruvchi Tashkent",
+"v": "Pakhtakor Tashkent",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2007-05-19",
+"m": "Lokomotiv Tashkent",
+"v": "Mash'al Mubarek",
+"rodada": 10,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2007-05-19",
+"m": "Nasaf Qarshi",
+"v": "FK Buxoro",
+"rodada": 10,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2007-05-19",
+"m": "FC Vabkent",
+"v": "Kyzylkum Zarafshan",
+"rodada": 10,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2007-05-19",
+"m": "FK Andijon",
+"v": "Navbahor Namangan",
+"rodada": 10,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2007-05-19",
+"m": "Neftchi Fergana",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 10,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2007-05-30",
+"m": "Metallurg Bekabad",
+"v": "Traktor Tashkent",
+"rodada": 10,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2026-10-20",
+"m": "Shurtan Guzar",
+"v": "Topalang Sariasia",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-05-26",
+"m": "Kyzylkum Zarafshan",
+"v": "Lokomotiv Tashkent",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-05-26",
+"m": "Samarqand-Dinamo Samarqand",
+"v": "FC Vabkent",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-05-26",
+"m": "Topalang Sariasia",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 11,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2007-05-26",
+"m": "Traktor Tashkent",
+"v": "Shurtan Guzar",
+"rodada": 11,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2007-05-26",
+"m": "FK Buxoro",
+"v": "FK Andijon",
+"rodada": 11,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2007-05-26",
+"m": "Mash'al Mubarek",
+"v": "Metallurg Bekabad",
+"rodada": 11,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2007-05-27",
+"m": "Pakhtakor Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 11,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2007-06-03",
+"m": "Navbahor Namangan",
+"v": "Neftchi Fergana",
+"rodada": 11,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-06-09",
+"m": "Metallurg Bekabad",
+"v": "Kyzylkum Zarafshan",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2007-06-09",
+"m": "Shurtan Guzar",
+"v": "PFC Kuruvchi Tashkent",
+"rodada": 12,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2007-06-09",
+"m": "FC Vabkent",
+"v": "Navbahor Namangan",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-06-09",
+"m": "Lokomotiv Tashkent",
+"v": "Samarqand-Dinamo Samarqand",
+"rodada": 12,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2007-06-09",
+"m": "Neftchi Fergana",
+"v": "FK Buxoro",
+"rodada": 12,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2007-06-10",
+"m": "Nasaf Qarshi",
+"v": "Topalang Sariasia",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2007-06-10",
+"m": "Traktor Tashkent",
+"v": "Mash'al Mubarek",
+"rodada": 12,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2007-06-11",
+"m": "FK Andijon",
+"v": "Pakhtakor Tashkent",
+"rodada": 12,
+"gm": 1,
+"gv": 3
+}
+]

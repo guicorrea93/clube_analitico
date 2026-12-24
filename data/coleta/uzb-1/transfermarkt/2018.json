@@ -1,0 +1,1458 @@
+[
+{
+"data": "2019-03-08",
+"m": "FC Qizilqum ",
+"v": "FC Andijon",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-03-09",
+"m": "Dinamo Samarqand",
+"v": "Nasaf Qarshi",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-03-09",
+"m": "FC AGMK Olmaliq",
+"v": "FK Buxoro",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2019-03-10",
+"m": "Surkhon Termiz",
+"v": "Metallurg Bekabad",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-03-10",
+"m": "Navbahor Namangan",
+"v": "FC Kokand 1912",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-03-10",
+"m": "Sogdiana Jizzakh",
+"v": "Bunyodkor Tashkent",
+"rodada": 1,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2019-03-16",
+"m": "Pakhtakor Tashkent",
+"v": "Lokomotiv Tashkent",
+"rodada": 1,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2019-03-29",
+"m": "FC Qizilqum ",
+"v": "FC AGMK Olmaliq",
+"rodada": 2,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2019-03-29",
+"m": "Metallurg Bekabad",
+"v": "FK Buxoro",
+"rodada": 2,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2019-03-30",
+"m": "Surkhon Termiz",
+"v": "Dinamo Samarqand",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2019-03-30",
+"m": "Lokomotiv Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2019-03-31",
+"m": "Bunyodkor Tashkent",
+"v": "Pakhtakor Tashkent",
+"rodada": 2,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2019-03-31",
+"m": "FC Kokand 1912",
+"v": "FC Andijon",
+"rodada": 2,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2019-03-31",
+"m": "Nasaf Qarshi",
+"v": "Sogdiana Jizzakh",
+"rodada": 2,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2019-04-04",
+"m": "Lokomotiv Tashkent",
+"v": "FC Andijon",
+"rodada": 3,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2019-04-05",
+"m": "Pakhtakor Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 3,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2019-04-06",
+"m": "Dinamo Samarqand",
+"v": "Metallurg Bekabad",
+"rodada": 3,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2019-04-06",
+"m": "Navbahor Namangan",
+"v": "Bunyodkor Tashkent",
+"rodada": 3,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2019-04-07",
+"m": "Sogdiana Jizzakh",
+"v": "Surkhon Termiz",
+"rodada": 3,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2019-04-07",
+"m": "FC AGMK Olmaliq",
+"v": "FC Kokand 1912",
+"rodada": 3,
+"gm": 7,
+"gv": 1
+},
+{
+"data": "2019-04-07",
+"m": "FK Buxoro",
+"v": "FC Qizilqum ",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-04-12",
+"m": "Metallurg Bekabad",
+"v": "FC Qizilqum ",
+"rodada": 4,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2019-04-12",
+"m": "Nasaf Qarshi",
+"v": "Navbahor Namangan",
+"rodada": 4,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2019-04-13",
+"m": "Dinamo Samarqand",
+"v": "Sogdiana Jizzakh",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2019-04-13",
+"m": "Bunyodkor Tashkent",
+"v": "FC Andijon",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2019-04-14",
+"m": "Surkhon Termiz",
+"v": "Pakhtakor Tashkent",
+"rodada": 4,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2019-04-14",
+"m": "Lokomotiv Tashkent",
+"v": "FC AGMK Olmaliq",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2019-04-14",
+"m": "FC Kokand 1912",
+"v": "FK Buxoro",
+"rodada": 4,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2019-04-18",
+"m": "FC Andijon",
+"v": "Nasaf Qarshi",
+"rodada": 5,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2019-04-18",
+"m": "Pakhtakor Tashkent",
+"v": "Dinamo Samarqand",
+"rodada": 5,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2019-04-18",
+"m": "FK Buxoro",
+"v": "Lokomotiv Tashkent",
+"rodada": 5,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2019-04-19",
+"m": "FC Qizilqum ",
+"v": "FC Kokand 1912",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2019-04-20",
+"m": "FC AGMK Olmaliq",
+"v": "Bunyodkor Tashkent",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2019-04-21",
+"m": "Navbahor Namangan",
+"v": "Surkhon Termiz",
+"rodada": 5,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2019-04-21",
+"m": "Sogdiana Jizzakh",
+"v": "Metallurg Bekabad",
+"rodada": 5,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2019-04-26",
+"m": "Dinamo Samarqand",
+"v": "Navbahor Namangan",
+"rodada": 6,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2019-04-26",
+"m": "Nasaf Qarshi",
+"v": "FC AGMK Olmaliq",
+"rodada": 6,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2019-04-26",
+"m": "FK Buxoro",
+"v": "Bunyodkor Tashkent",
+"rodada": 6,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2019-04-27",
+"m": "Lokomotiv Tashkent",
+"v": "FC Qizilqum ",
+"rodada": 6,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2019-04-27",
+"m": "Metallurg Bekabad",
+"v": "FC Kokand 1912",
+"rodada": 6,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2019-04-27",
+"m": "Sogdiana Jizzakh",
+"v": "Pakhtakor Tashkent",
+"rodada": 6,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2019-04-29",
+"m": "Surkhon Termiz",
+"v": "FC Andijon",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2019-05-01",
+"m": "Pakhtakor Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 7,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2019-05-02",
+"m": "Lokomotiv Tashkent",
+"v": "FC Kokand 1912",
+"rodada": 7,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2019-05-04",
+"m": "Navbahor Namangan",
+"v": "Sogdiana Jizzakh",
+"rodada": 7,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2019-05-04",
+"m": "FK Buxoro",
+"v": "Nasaf Qarshi",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2019-05-05",
+"m": "FC Andijon",
+"v": "Dinamo Samarqand",
+"rodada": 7,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2019-05-05",
+"m": "FC AGMK Olmaliq",
+"v": "Surkhon Termiz",
+"rodada": 7,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2019-05-05",
+"m": "FC Qizilqum ",
+"v": "Bunyodkor Tashkent",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2019-05-10",
+"m": "Sogdiana Jizzakh",
+"v": "FC Andijon",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2019-05-10",
+"m": "Nasaf Qarshi",
+"v": "FC Qizilqum ",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-05-11",
+"m": "Dinamo Samarqand",
+"v": "FC AGMK Olmaliq",
+"rodada": 8,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2019-05-11",
+"m": "Pakhtakor Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 8,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2019-05-12",
+"m": "Bunyodkor Tashkent",
+"v": "FC Kokand 1912",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2019-05-12",
+"m": "Surkhon Termiz",
+"v": "FK Buxoro",
+"rodada": 8,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2019-05-12",
+"m": "Metallurg Bekabad",
+"v": "Lokomotiv Tashkent",
+"rodada": 8,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2019-05-16",
+"m": "FC Andijon",
+"v": "Pakhtakor Tashkent",
+"rodada": 9,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2019-05-17",
+"m": "Lokomotiv Tashkent",
+"v": "Bunyodkor Tashkent",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2019-05-18",
+"m": "Nasaf Qarshi",
+"v": "FC Kokand 1912",
+"rodada": 9,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2019-05-18",
+"m": "FC Qizilqum ",
+"v": "Surkhon Termiz",
+"rodada": 9,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2019-05-19",
+"m": "FC AGMK Olmaliq",
+"v": "Sogdiana Jizzakh",
+"rodada": 9,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2019-05-19",
+"m": "Navbahor Namangan",
+"v": "Metallurg Bekabad",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2019-05-19",
+"m": "FK Buxoro",
+"v": "Dinamo Samarqand",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2019-05-25",
+"m": "Dinamo Samarqand",
+"v": "FC Qizilqum ",
+"rodada": 10,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2019-05-25",
+"m": "Surkhon Termiz",
+"v": "FC Kokand 1912",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2019-05-25",
+"m": "Navbahor Namangan",
+"v": "FC Andijon",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-05-25",
+"m": "Metallurg Bekabad",
+"v": "Bunyodkor Tashkent",
+"rodada": 10,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2019-05-26",
+"m": "Pakhtakor Tashkent",
+"v": "FC AGMK Olmaliq",
+"rodada": 10,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2019-05-26",
+"m": "Sogdiana Jizzakh",
+"v": "FK Buxoro",
+"rodada": 10,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2019-05-26",
+"m": "Nasaf Qarshi",
+"v": "Lokomotiv Tashkent",
+"rodada": 10,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2019-06-15",
+"m": "Lokomotiv Tashkent",
+"v": "Surkhon Termiz",
+"rodada": 11,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2019-06-15",
+"m": "FC Kokand 1912",
+"v": "Dinamo Samarqand",
+"rodada": 11,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2019-06-15",
+"m": "FC Qizilqum ",
+"v": "Sogdiana Jizzakh",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-06-16",
+"m": "FC Andijon",
+"v": "Metallurg Bekabad",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-06-16",
+"m": "Bunyodkor Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-06-16",
+"m": "FC AGMK Olmaliq",
+"v": "Navbahor Namangan",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-06-16",
+"m": "FK Buxoro",
+"v": "Pakhtakor Tashkent",
+"rodada": 11,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2019-06-21",
+"m": "Dinamo Samarqand",
+"v": "Lokomotiv Tashkent",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2019-06-21",
+"m": "Pakhtakor Tashkent",
+"v": "FC Qizilqum ",
+"rodada": 12,
+"gm": 8,
+"gv": 0
+},
+{
+"data": "2019-06-22",
+"m": "FC Andijon",
+"v": "FC AGMK Olmaliq",
+"rodada": 12,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2019-06-22",
+"m": "Sogdiana Jizzakh",
+"v": "FC Kokand 1912",
+"rodada": 12,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2019-06-23",
+"m": "Surkhon Termiz",
+"v": "Bunyodkor Tashkent",
+"rodada": 12,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2019-06-23",
+"m": "Metallurg Bekabad",
+"v": "Nasaf Qarshi",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2019-06-23",
+"m": "Navbahor Namangan",
+"v": "FK Buxoro",
+"rodada": 12,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2019-06-28",
+"m": "Dinamo Samarqand",
+"v": "Bunyodkor Tashkent",
+"rodada": 13,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2019-06-28",
+"m": "FC AGMK Olmaliq",
+"v": "Metallurg Bekabad",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-06-28",
+"m": "FC Qizilqum ",
+"v": "Navbahor Namangan",
+"rodada": 13,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2019-06-29",
+"m": "Lokomotiv Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2019-06-29",
+"m": "FC Kokand 1912",
+"v": "Pakhtakor Tashkent",
+"rodada": 13,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2019-06-29",
+"m": "FK Buxoro",
+"v": "FC Andijon",
+"rodada": 13,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2019-06-29",
+"m": "Nasaf Qarshi",
+"v": "Surkhon Termiz",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2019-07-26",
+"m": "Navbahor Namangan",
+"v": "FC Qizilqum ",
+"rodada": 14,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2019-07-26",
+"m": "Pakhtakor Tashkent",
+"v": "FC Kokand 1912",
+"rodada": 14,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2019-07-26",
+"m": "Sogdiana Jizzakh",
+"v": "Lokomotiv Tashkent",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2019-07-27",
+"m": "Surkhon Termiz",
+"v": "Nasaf Qarshi",
+"rodada": 14,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2019-07-27",
+"m": "Bunyodkor Tashkent",
+"v": "Dinamo Samarqand",
+"rodada": 14,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2019-07-27",
+"m": "FC Andijon",
+"v": "FK Buxoro",
+"rodada": 14,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2019-07-27",
+"m": "Metallurg Bekabad",
+"v": "FC AGMK Olmaliq",
+"rodada": 14,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2019-07-30",
+"m": "FC Kokand 1912",
+"v": "Sogdiana Jizzakh",
+"rodada": 15,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2019-07-30",
+"m": "FC Qizilqum ",
+"v": "Pakhtakor Tashkent",
+"rodada": 15,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2019-07-30",
+"m": "Lokomotiv Tashkent",
+"v": "Dinamo Samarqand",
+"rodada": 15,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2019-07-31",
+"m": "Bunyodkor Tashkent",
+"v": "Surkhon Termiz",
+"rodada": 15,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2019-07-31",
+"m": "FC AGMK Olmaliq",
+"v": "FC Andijon",
+"rodada": 15,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2019-07-31",
+"m": "FK Buxoro",
+"v": "Navbahor Namangan",
+"rodada": 15,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2019-07-31",
+"m": "Nasaf Qarshi",
+"v": "Metallurg Bekabad",
+"rodada": 15,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2019-08-10",
+"m": "Pakhtakor Tashkent",
+"v": "FK Buxoro",
+"rodada": 16,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2019-08-10",
+"m": "Surkhon Termiz",
+"v": "Lokomotiv Tashkent",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-08-10",
+"m": "Dinamo Samarqand",
+"v": "FC Kokand 1912",
+"rodada": 16,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2019-08-10",
+"m": "Navbahor Namangan",
+"v": "FC AGMK Olmaliq",
+"rodada": 16,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2019-08-11",
+"m": "Sogdiana Jizzakh",
+"v": "FC Qizilqum ",
+"rodada": 16,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2019-08-11",
+"m": "Nasaf Qarshi",
+"v": "Bunyodkor Tashkent",
+"rodada": 16,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2019-08-11",
+"m": "Metallurg Bekabad",
+"v": "FC Andijon",
+"rodada": 16,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2019-08-17",
+"m": "FC Kokand 1912",
+"v": "Surkhon Termiz",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2019-08-17",
+"m": "FC AGMK Olmaliq",
+"v": "Pakhtakor Tashkent",
+"rodada": 17,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2019-08-17",
+"m": "Lokomotiv Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2019-08-17",
+"m": "FK Buxoro",
+"v": "Sogdiana Jizzakh",
+"rodada": 17,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-08-18",
+"m": "Bunyodkor Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2019-08-18",
+"m": "FC Andijon",
+"v": "Navbahor Namangan",
+"rodada": 17,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2019-08-18",
+"m": "FC Qizilqum ",
+"v": "Dinamo Samarqand",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2019-08-26",
+"m": "Bunyodkor Tashkent",
+"v": "Lokomotiv Tashkent",
+"rodada": 18,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-08-26",
+"m": "Metallurg Bekabad",
+"v": "Navbahor Namangan",
+"rodada": 18,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2019-08-27",
+"m": "Dinamo Samarqand",
+"v": "FK Buxoro",
+"rodada": 18,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2019-08-27",
+"m": "FC Kokand 1912",
+"v": "Nasaf Qarshi",
+"rodada": 18,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2019-08-27",
+"m": "Sogdiana Jizzakh",
+"v": "FC AGMK Olmaliq",
+"rodada": 18,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2019-08-27",
+"m": "Pakhtakor Tashkent",
+"v": "FC Andijon",
+"rodada": 18,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2019-08-28",
+"m": "Surkhon Termiz",
+"v": "FC Qizilqum ",
+"rodada": 18,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2019-09-13",
+"m": "FC Andijon",
+"v": "Sogdiana Jizzakh",
+"rodada": 19,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2019-09-13",
+"m": "FK Buxoro",
+"v": "Surkhon Termiz",
+"rodada": 19,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2019-09-14",
+"m": "FC Qizilqum ",
+"v": "Nasaf Qarshi",
+"rodada": 19,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2019-09-14",
+"m": "FC AGMK Olmaliq",
+"v": "Dinamo Samarqand",
+"rodada": 19,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2019-09-15",
+"m": "FC Kokand 1912",
+"v": "Bunyodkor Tashkent",
+"rodada": 19,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2019-09-15",
+"m": "Navbahor Namangan",
+"v": "Pakhtakor Tashkent",
+"rodada": 19,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2019-09-15",
+"m": "Lokomotiv Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-09-20",
+"m": "Dinamo Samarqand",
+"v": "FC Andijon",
+"rodada": 20,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2019-09-20",
+"m": "FC Kokand 1912",
+"v": "Lokomotiv Tashkent",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-09-20",
+"m": "Surkhon Termiz",
+"v": "FC AGMK Olmaliq",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2019-09-21",
+"m": "Metallurg Bekabad",
+"v": "Pakhtakor Tashkent",
+"rodada": 20,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2019-09-21",
+"m": "Sogdiana Jizzakh",
+"v": "Navbahor Namangan",
+"rodada": 20,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2019-09-22",
+"m": "Bunyodkor Tashkent",
+"v": "FC Qizilqum ",
+"rodada": 20,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2019-09-22",
+"m": "Nasaf Qarshi",
+"v": "FK Buxoro",
+"rodada": 20,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2019-09-30",
+"m": "FC Kokand 1912",
+"v": "Metallurg Bekabad",
+"rodada": 21,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2019-09-30",
+"m": "Bunyodkor Tashkent",
+"v": "FK Buxoro",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-09-30",
+"m": "FC AGMK Olmaliq",
+"v": "Nasaf Qarshi",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2019-10-01",
+"m": "Pakhtakor Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 21,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2019-10-01",
+"m": "FC Qizilqum ",
+"v": "Lokomotiv Tashkent",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-10-01",
+"m": "Navbahor Namangan",
+"v": "Dinamo Samarqand",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2019-10-02",
+"m": "FC Andijon",
+"v": "Surkhon Termiz",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2019-10-18",
+"m": "FC Kokand 1912",
+"v": "FC Qizilqum ",
+"rodada": 22,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2019-10-18",
+"m": "Metallurg Bekabad",
+"v": "Sogdiana Jizzakh",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2019-10-18",
+"m": "Bunyodkor Tashkent",
+"v": "FC AGMK Olmaliq",
+"rodada": 22,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2019-10-19",
+"m": "Surkhon Termiz",
+"v": "Navbahor Namangan",
+"rodada": 22,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2019-10-19",
+"m": "Lokomotiv Tashkent",
+"v": "FK Buxoro",
+"rodada": 22,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2019-10-19",
+"m": "Dinamo Samarqand",
+"v": "Pakhtakor Tashkent",
+"rodada": 22,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2019-10-19",
+"m": "Nasaf Qarshi",
+"v": "FC Andijon",
+"rodada": 22,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2019-10-29",
+"m": "FC Qizilqum ",
+"v": "Metallurg Bekabad",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-10-29",
+"m": "Sogdiana Jizzakh",
+"v": "Dinamo Samarqand",
+"rodada": 23,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2019-10-30",
+"m": "FC Andijon",
+"v": "Bunyodkor Tashkent",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-10-30",
+"m": "FK Buxoro",
+"v": "FC Kokand 1912",
+"rodada": 23,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2019-10-31",
+"m": "FC AGMK Olmaliq",
+"v": "Lokomotiv Tashkent",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-10-31",
+"m": "Navbahor Namangan",
+"v": "Nasaf Qarshi",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-10-31",
+"m": "Pakhtakor Tashkent",
+"v": "Surkhon Termiz",
+"rodada": 23,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2019-11-23",
+"m": "Nasaf Qarshi",
+"v": "Pakhtakor Tashkent",
+"rodada": 24,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2019-11-23",
+"m": "Metallurg Bekabad",
+"v": "Dinamo Samarqand",
+"rodada": 24,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2019-11-23",
+"m": "FC Kokand 1912",
+"v": "FC AGMK Olmaliq",
+"rodada": 24,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2019-11-23",
+"m": "FC Qizilqum ",
+"v": "FK Buxoro",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-11-24",
+"m": "Bunyodkor Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 24,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2019-11-24",
+"m": "FC Andijon",
+"v": "Lokomotiv Tashkent",
+"rodada": 24,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2019-11-24",
+"m": "Surkhon Termiz",
+"v": "Sogdiana Jizzakh",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2019-11-27",
+"m": "FK Buxoro",
+"v": "Metallurg Bekabad",
+"rodada": 25,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2019-11-27",
+"m": "FC AGMK Olmaliq",
+"v": "FC Qizilqum ",
+"rodada": 25,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2019-11-27",
+"m": "Dinamo Samarqand",
+"v": "Surkhon Termiz",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2019-11-27",
+"m": "Navbahor Namangan",
+"v": "Lokomotiv Tashkent",
+"rodada": 25,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2019-11-27",
+"m": "FC Andijon",
+"v": "FC Kokand 1912",
+"rodada": 25,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-11-27",
+"m": "Pakhtakor Tashkent",
+"v": "Bunyodkor Tashkent",
+"rodada": 25,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2019-11-27",
+"m": "Sogdiana Jizzakh",
+"v": "Nasaf Qarshi",
+"rodada": 25,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2019-11-30",
+"m": "Lokomotiv Tashkent",
+"v": "Pakhtakor Tashkent",
+"rodada": 26,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2019-11-30",
+"m": "Nasaf Qarshi",
+"v": "Dinamo Samarqand",
+"rodada": 26,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2019-11-30",
+"m": "FK Buxoro",
+"v": "FC AGMK Olmaliq",
+"rodada": 26,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2019-11-30",
+"m": "Metallurg Bekabad",
+"v": "Surkhon Termiz",
+"rodada": 26,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2019-11-30",
+"m": "Bunyodkor Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 26,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2019-12-01",
+"m": "FC Andijon",
+"v": "FC Qizilqum ",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2019-12-01",
+"m": "FC Kokand 1912",
+"v": "Navbahor Namangan",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+}
+]

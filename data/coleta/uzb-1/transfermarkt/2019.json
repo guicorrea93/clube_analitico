@@ -1,0 +1,1458 @@
+[
+{
+"data": "2020-02-27",
+"m": "Pakhtakor Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 1,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-02-28",
+"m": "FC Kokand 1912",
+"v": "FK Buxoro",
+"rodada": 1,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2020-02-28",
+"m": "Lokomotiv Tashkent",
+"v": "FC Andijon",
+"rodada": 1,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-02-29",
+"m": "Mash'al Mubarek",
+"v": "Sogdiana Jizzakh",
+"rodada": 1,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2020-02-29",
+"m": "FC AGMK Olmaliq",
+"v": "Metallurg Bekabad",
+"rodada": 1,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-03-01",
+"m": "Surkhon Termiz",
+"v": "Bunyodkor Tashkent",
+"rodada": 1,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2020-03-01",
+"m": "FC Qizilqum ",
+"v": "Nasaf Qarshi",
+"rodada": 1,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2020-03-06",
+"m": "Metallurg Bekabad",
+"v": "FC Kokand 1912",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-03-06",
+"m": "Navbahor Namangan",
+"v": "Lokomotiv Tashkent",
+"rodada": 2,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2020-03-07",
+"m": "Bunyodkor Tashkent",
+"v": "Mash'al Mubarek",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-03-07",
+"m": "Sogdiana Jizzakh",
+"v": "FC AGMK Olmaliq",
+"rodada": 2,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-03-07",
+"m": "FC Qizilqum ",
+"v": "Surkhon Termiz",
+"rodada": 2,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2020-03-08",
+"m": "Pakhtakor Tashkent",
+"v": "FK Buxoro",
+"rodada": 2,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2020-03-08",
+"m": "Nasaf Qarshi",
+"v": "FC Andijon",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-03-13",
+"m": "Surkhon Termiz",
+"v": "Nasaf Qarshi",
+"rodada": 3,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2020-03-13",
+"m": "FC AGMK Olmaliq",
+"v": "Bunyodkor Tashkent",
+"rodada": 3,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2020-03-14",
+"m": "FC Kokand 1912",
+"v": "Sogdiana Jizzakh",
+"rodada": 3,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-03-14",
+"m": "Mash'al Mubarek",
+"v": "FC Qizilqum ",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-03-14",
+"m": "Pakhtakor Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 3,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2020-03-15",
+"m": "FC Andijon",
+"v": "Navbahor Namangan",
+"rodada": 3,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-03-15",
+"m": "Lokomotiv Tashkent",
+"v": "FK Buxoro",
+"rodada": 3,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2020-06-13",
+"m": "Bunyodkor Tashkent",
+"v": "FC Kokand 1912",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-06-13",
+"m": "FC Qizilqum ",
+"v": "FC AGMK Olmaliq",
+"rodada": 4,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-06-14",
+"m": "Sogdiana Jizzakh",
+"v": "Pakhtakor Tashkent",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-06-14",
+"m": "Nasaf Qarshi",
+"v": "Navbahor Namangan",
+"rodada": 4,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2020-06-15",
+"m": "Surkhon Termiz",
+"v": "Mash'al Mubarek",
+"rodada": 4,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2020-06-15",
+"m": "FK Buxoro",
+"v": "FC Andijon",
+"rodada": 4,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2020-06-15",
+"m": "Lokomotiv Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 4,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2020-06-19",
+"m": "FC Kokand 1912",
+"v": "FC Qizilqum ",
+"rodada": 5,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2020-06-19",
+"m": "Pakhtakor Tashkent",
+"v": "Bunyodkor Tashkent",
+"rodada": 5,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2020-06-20",
+"m": "Navbahor Namangan",
+"v": "FK Buxoro",
+"rodada": 5,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2020-06-20",
+"m": "Lokomotiv Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 5,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2020-06-20",
+"m": "FC AGMK Olmaliq",
+"v": "Surkhon Termiz",
+"rodada": 5,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-06-21",
+"m": "FC Andijon",
+"v": "Metallurg Bekabad",
+"rodada": 5,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2020-06-21",
+"m": "Mash'al Mubarek",
+"v": "Nasaf Qarshi",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-06-25",
+"m": "FC Kokand 1912",
+"v": "Surkhon Termiz",
+"rodada": 6,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2020-06-25",
+"m": "Bunyodkor Tashkent",
+"v": "Lokomotiv Tashkent",
+"rodada": 6,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2020-06-25",
+"m": "FC Qizilqum ",
+"v": "Pakhtakor Tashkent",
+"rodada": 6,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2020-06-26",
+"m": "Nasaf Qarshi",
+"v": "FK Buxoro",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-06-26",
+"m": "Sogdiana Jizzakh",
+"v": "FC Andijon",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-06-27",
+"m": "Metallurg Bekabad",
+"v": "Navbahor Namangan",
+"rodada": 6,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2020-06-27",
+"m": "FC AGMK Olmaliq",
+"v": "Mash'al Mubarek",
+"rodada": 6,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-07-01",
+"m": "Lokomotiv Tashkent",
+"v": "FC Qizilqum ",
+"rodada": 7,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2020-07-01",
+"m": "FC Kokand 1912",
+"v": "Mash'al Mubarek",
+"rodada": 7,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2020-07-01",
+"m": "FC Andijon",
+"v": "Bunyodkor Tashkent",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-07-02",
+"m": "FK Buxoro",
+"v": "Metallurg Bekabad",
+"rodada": 7,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2020-07-02",
+"m": "Pakhtakor Tashkent",
+"v": "Surkhon Termiz",
+"rodada": 7,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2020-07-02",
+"m": "Navbahor Namangan",
+"v": "Sogdiana Jizzakh",
+"rodada": 7,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2020-07-02",
+"m": "FC AGMK Olmaliq",
+"v": "Nasaf Qarshi",
+"rodada": 7,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-07-06",
+"m": "Lokomotiv Tashkent",
+"v": "Surkhon Termiz",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-07-06",
+"m": "Nasaf Qarshi",
+"v": "Metallurg Bekabad",
+"rodada": 8,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-07-06",
+"m": "FC Qizilqum ",
+"v": "FC Andijon",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-07-07",
+"m": "Pakhtakor Tashkent",
+"v": "Mash'al Mubarek",
+"rodada": 8,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2020-07-07",
+"m": "FC AGMK Olmaliq",
+"v": "FC Kokand 1912",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-07-07",
+"m": "Sogdiana Jizzakh",
+"v": "FK Buxoro",
+"rodada": 8,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2020-07-07",
+"m": "Bunyodkor Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 8,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2020-07-12",
+"m": "FC Andijon",
+"v": "Surkhon Termiz",
+"rodada": 9,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-07-12",
+"m": "Metallurg Bekabad",
+"v": "Sogdiana Jizzakh",
+"rodada": 9,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2020-07-13",
+"m": "Navbahor Namangan",
+"v": "FC Qizilqum ",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-07-13",
+"m": "Pakhtakor Tashkent",
+"v": "FC AGMK Olmaliq",
+"rodada": 9,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2020-07-14",
+"m": "Lokomotiv Tashkent",
+"v": "Mash'al Mubarek",
+"rodada": 9,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-07-14",
+"m": "FC Kokand 1912",
+"v": "Nasaf Qarshi",
+"rodada": 9,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2020-08-14",
+"m": "FK Buxoro",
+"v": "Bunyodkor Tashkent",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-08-17",
+"m": "Bunyodkor Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 10,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2020-08-17",
+"m": "Nasaf Qarshi",
+"v": "Sogdiana Jizzakh",
+"rodada": 10,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2020-08-17",
+"m": "FC AGMK Olmaliq",
+"v": "Lokomotiv Tashkent",
+"rodada": 10,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2020-08-18",
+"m": "FC Qizilqum ",
+"v": "FK Buxoro",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-08-18",
+"m": "Mash'al Mubarek",
+"v": "FC Andijon",
+"rodada": 10,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-08-18",
+"m": "FC Kokand 1912",
+"v": "Pakhtakor Tashkent",
+"rodada": 10,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2020-08-19",
+"m": "Surkhon Termiz",
+"v": "Navbahor Namangan",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-08-20",
+"m": "Sogdiana Jizzakh",
+"v": "Bunyodkor Tashkent",
+"rodada": 11,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2020-08-21",
+"m": "FC Andijon",
+"v": "FC AGMK Olmaliq",
+"rodada": 11,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2020-08-21",
+"m": "Lokomotiv Tashkent",
+"v": "FC Kokand 1912",
+"rodada": 11,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2020-08-21",
+"m": "Pakhtakor Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 11,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2020-08-22",
+"m": "Navbahor Namangan",
+"v": "Mash'al Mubarek",
+"rodada": 11,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-08-22",
+"m": "FK Buxoro",
+"v": "Surkhon Termiz",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-08-22",
+"m": "Metallurg Bekabad",
+"v": "FC Qizilqum ",
+"rodada": 11,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2020-08-24",
+"m": "FC Kokand 1912",
+"v": "FC Andijon",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-08-24",
+"m": "Pakhtakor Tashkent",
+"v": "Lokomotiv Tashkent",
+"rodada": 12,
+"gm": 7,
+"gv": 0
+},
+{
+"data": "2020-08-24",
+"m": "Nasaf Qarshi",
+"v": "Bunyodkor Tashkent",
+"rodada": 12,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2020-08-25",
+"m": "FC Qizilqum ",
+"v": "Sogdiana Jizzakh",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-08-25",
+"m": "FC AGMK Olmaliq",
+"v": "Navbahor Namangan",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-08-25",
+"m": "Surkhon Termiz",
+"v": "Metallurg Bekabad",
+"rodada": 12,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2020-08-26",
+"m": "Mash'al Mubarek",
+"v": "FK Buxoro",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-08-27",
+"m": "Lokomotiv Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 13,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2020-08-27",
+"m": "FC Andijon",
+"v": "Pakhtakor Tashkent",
+"rodada": 13,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2020-08-28",
+"m": "Navbahor Namangan",
+"v": "FC Kokand 1912",
+"rodada": 13,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-08-28",
+"m": "Bunyodkor Tashkent",
+"v": "FC Qizilqum ",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-08-28",
+"m": "Sogdiana Jizzakh",
+"v": "Surkhon Termiz",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2020-08-29",
+"m": "Metallurg Bekabad",
+"v": "Mash'al Mubarek",
+"rodada": 13,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-08-29",
+"m": "FK Buxoro",
+"v": "FC AGMK Olmaliq",
+"rodada": 13,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2020-09-01",
+"m": "Navbahor Namangan",
+"v": "Pakhtakor Tashkent",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-09-10",
+"m": "FC Andijon",
+"v": "Lokomotiv Tashkent",
+"rodada": 14,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-09-10",
+"m": "Nasaf Qarshi",
+"v": "FC Qizilqum ",
+"rodada": 14,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2020-09-11",
+"m": "Sogdiana Jizzakh",
+"v": "Mash'al Mubarek",
+"rodada": 14,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-09-11",
+"m": "FK Buxoro",
+"v": "FC Kokand 1912",
+"rodada": 14,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2020-09-12",
+"m": "Bunyodkor Tashkent",
+"v": "Surkhon Termiz",
+"rodada": 14,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-09-12",
+"m": "Metallurg Bekabad",
+"v": "FC AGMK Olmaliq",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-09-05",
+"m": "FK Buxoro",
+"v": "Pakhtakor Tashkent",
+"rodada": 15,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2020-09-15",
+"m": "FC Andijon",
+"v": "Nasaf Qarshi",
+"rodada": 15,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-09-15",
+"m": "Lokomotiv Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-09-16",
+"m": "FC Kokand 1912",
+"v": "Metallurg Bekabad",
+"rodada": 15,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2020-09-16",
+"m": "Mash'al Mubarek",
+"v": "Bunyodkor Tashkent",
+"rodada": 15,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2020-09-17",
+"m": "Surkhon Termiz",
+"v": "FC Qizilqum ",
+"rodada": 15,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-09-17",
+"m": "FC AGMK Olmaliq",
+"v": "Sogdiana Jizzakh",
+"rodada": 15,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-09-08",
+"m": "Metallurg Bekabad",
+"v": "Pakhtakor Tashkent",
+"rodada": 16,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2020-09-20",
+"m": "FK Buxoro",
+"v": "Lokomotiv Tashkent",
+"rodada": 16,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2020-09-20",
+"m": "Navbahor Namangan",
+"v": "FC Andijon",
+"rodada": 16,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-09-21",
+"m": "Sogdiana Jizzakh",
+"v": "FC Kokand 1912",
+"rodada": 16,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2020-09-21",
+"m": "Nasaf Qarshi",
+"v": "Surkhon Termiz",
+"rodada": 16,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2020-09-22",
+"m": "Bunyodkor Tashkent",
+"v": "FC AGMK Olmaliq",
+"rodada": 16,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2020-09-22",
+"m": "FC Qizilqum ",
+"v": "Mash'al Mubarek",
+"rodada": 16,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-09-25",
+"m": "Metallurg Bekabad",
+"v": "Lokomotiv Tashkent",
+"rodada": 17,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2020-09-25",
+"m": "FC Andijon",
+"v": "FK Buxoro",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-09-26",
+"m": "FC AGMK Olmaliq",
+"v": "FC Qizilqum ",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-09-26",
+"m": "Navbahor Namangan",
+"v": "Nasaf Qarshi",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-09-27",
+"m": "FC Kokand 1912",
+"v": "Bunyodkor Tashkent",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-09-27",
+"m": "Mash'al Mubarek",
+"v": "Surkhon Termiz",
+"rodada": 17,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-10-21",
+"m": "Pakhtakor Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 17,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2020-09-30",
+"m": "Metallurg Bekabad",
+"v": "FC Andijon",
+"rodada": 18,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-10-01",
+"m": "Surkhon Termiz",
+"v": "FC AGMK Olmaliq",
+"rodada": 18,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-10-01",
+"m": "FK Buxoro",
+"v": "Navbahor Namangan",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-10-02",
+"m": "Sogdiana Jizzakh",
+"v": "Lokomotiv Tashkent",
+"rodada": 18,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-10-02",
+"m": "Nasaf Qarshi",
+"v": "Mash'al Mubarek",
+"rodada": 18,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2020-10-02",
+"m": "FC Qizilqum ",
+"v": "FC Kokand 1912",
+"rodada": 18,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-11-05",
+"m": "Bunyodkor Tashkent",
+"v": "Pakhtakor Tashkent",
+"rodada": 18,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2020-10-17",
+"m": "Mash'al Mubarek",
+"v": "FC AGMK Olmaliq",
+"rodada": 19,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2020-10-18",
+"m": "FC Andijon",
+"v": "Sogdiana Jizzakh",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-10-18",
+"m": "FK Buxoro",
+"v": "Nasaf Qarshi",
+"rodada": 19,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-10-18",
+"m": "Pakhtakor Tashkent",
+"v": "FC Qizilqum ",
+"rodada": 19,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2020-10-19",
+"m": "Surkhon Termiz",
+"v": "FC Kokand 1912",
+"rodada": 19,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-10-19",
+"m": "Lokomotiv Tashkent",
+"v": "Bunyodkor Tashkent",
+"rodada": 19,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-10-19",
+"m": "Navbahor Namangan",
+"v": "Metallurg Bekabad",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-10-21",
+"m": "Nasaf Qarshi",
+"v": "FC AGMK Olmaliq",
+"rodada": 20,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2020-10-22",
+"m": "Mash'al Mubarek",
+"v": "FC Kokand 1912",
+"rodada": 20,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2020-10-22",
+"m": "Bunyodkor Tashkent",
+"v": "FC Andijon",
+"rodada": 20,
+"gm": 6,
+"gv": 2
+},
+{
+"data": "2020-10-23",
+"m": "Metallurg Bekabad",
+"v": "FK Buxoro",
+"rodada": 20,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-10-23",
+"m": "FC Qizilqum ",
+"v": "Lokomotiv Tashkent",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-10-24",
+"m": "Surkhon Termiz",
+"v": "Pakhtakor Tashkent",
+"rodada": 20,
+"gm": 0,
+"gv": 6
+},
+{
+"data": "2020-10-24",
+"m": "Sogdiana Jizzakh",
+"v": "Navbahor Namangan",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-10-26",
+"m": "FC Kokand 1912",
+"v": "FC AGMK Olmaliq",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-10-26",
+"m": "Metallurg Bekabad",
+"v": "Nasaf Qarshi",
+"rodada": 21,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2020-10-27",
+"m": "FC Andijon",
+"v": "FC Qizilqum ",
+"rodada": 21,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-10-27",
+"m": "Navbahor Namangan",
+"v": "Bunyodkor Tashkent",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-10-28",
+"m": "Surkhon Termiz",
+"v": "Lokomotiv Tashkent",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-10-28",
+"m": "Mash'al Mubarek",
+"v": "Pakhtakor Tashkent",
+"rodada": 21,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2020-10-29",
+"m": "FK Buxoro",
+"v": "Sogdiana Jizzakh",
+"rodada": 21,
+"gm": 2,
+"gv": 5
+},
+{
+"data": "2020-10-31",
+"m": "Nasaf Qarshi",
+"v": "FC Kokand 1912",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-11-01",
+"m": "Surkhon Termiz",
+"v": "FC Andijon",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-11-01",
+"m": "FC AGMK Olmaliq",
+"v": "Pakhtakor Tashkent",
+"rodada": 22,
+"gm": 0,
+"gv": 6
+},
+{
+"data": "2020-11-02",
+"m": "Mash'al Mubarek",
+"v": "Lokomotiv Tashkent",
+"rodada": 22,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-11-02",
+"m": "Bunyodkor Tashkent",
+"v": "FK Buxoro",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-11-02",
+"m": "FC Qizilqum ",
+"v": "Navbahor Namangan",
+"rodada": 22,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2020-11-03",
+"m": "Sogdiana Jizzakh",
+"v": "Metallurg Bekabad",
+"rodada": 22,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-11-19",
+"m": "FC Andijon",
+"v": "Mash'al Mubarek",
+"rodada": 23,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-11-19",
+"m": "FK Buxoro",
+"v": "FC Qizilqum ",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-11-19",
+"m": "Lokomotiv Tashkent",
+"v": "FC AGMK Olmaliq",
+"rodada": 23,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-11-20",
+"m": "Metallurg Bekabad",
+"v": "Bunyodkor Tashkent",
+"rodada": 23,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2020-11-20",
+"m": "Sogdiana Jizzakh",
+"v": "Nasaf Qarshi",
+"rodada": 23,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2020-11-20",
+"m": "Navbahor Namangan",
+"v": "Surkhon Termiz",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-11-20",
+"m": "Pakhtakor Tashkent",
+"v": "FC Kokand 1912",
+"rodada": 23,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2020-11-24",
+"m": "Mash'al Mubarek",
+"v": "Navbahor Namangan",
+"rodada": 24,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2020-11-24",
+"m": "FC Qizilqum ",
+"v": "Metallurg Bekabad",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-11-24",
+"m": "FC AGMK Olmaliq",
+"v": "FC Andijon",
+"rodada": 24,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2020-11-25",
+"m": "Nasaf Qarshi",
+"v": "Pakhtakor Tashkent",
+"rodada": 24,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2020-11-25",
+"m": "FC Kokand 1912",
+"v": "Lokomotiv Tashkent",
+"rodada": 24,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-11-25",
+"m": "Surkhon Termiz",
+"v": "FK Buxoro",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-11-25",
+"m": "Bunyodkor Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-11-29",
+"m": "FK Buxoro",
+"v": "Mash'al Mubarek",
+"rodada": 25,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2020-11-29",
+"m": "Metallurg Bekabad",
+"v": "Surkhon Termiz",
+"rodada": 25,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-11-29",
+"m": "FC Andijon",
+"v": "FC Kokand 1912",
+"rodada": 25,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-11-29",
+"m": "Sogdiana Jizzakh",
+"v": "FC Qizilqum ",
+"rodada": 25,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-11-29",
+"m": "Navbahor Namangan",
+"v": "FC AGMK Olmaliq",
+"rodada": 25,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2020-11-29",
+"m": "Bunyodkor Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 25,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-11-29",
+"m": "Lokomotiv Tashkent",
+"v": "Pakhtakor Tashkent",
+"rodada": 25,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2020-12-03",
+"m": "Pakhtakor Tashkent",
+"v": "FC Andijon",
+"rodada": 26,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2020-12-03",
+"m": "FC AGMK Olmaliq",
+"v": "FK Buxoro",
+"rodada": 26,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2020-12-03",
+"m": "Surkhon Termiz",
+"v": "Sogdiana Jizzakh",
+"rodada": 26,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2020-12-03",
+"m": "FC Qizilqum ",
+"v": "Bunyodkor Tashkent",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-12-03",
+"m": "FC Kokand 1912",
+"v": "Navbahor Namangan",
+"rodada": 26,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2020-12-03",
+"m": "Mash'al Mubarek",
+"v": "Metallurg Bekabad",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2020-12-03",
+"m": "Nasaf Qarshi",
+"v": "Lokomotiv Tashkent",
+"rodada": 26,
+"gm": 0,
+"gv": 0
+}
+]

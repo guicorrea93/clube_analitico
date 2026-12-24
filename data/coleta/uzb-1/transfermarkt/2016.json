@@ -1,0 +1,1922 @@
+[
+{
+"data": "2017-03-03",
+"m": "Pakhtakor Tashkent",
+"v": "FC Qizilqum ",
+"rodada": 1,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-03-03",
+"m": "Mash'al Mubarek",
+"v": "Lokomotiv Tashkent",
+"rodada": 1,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-03-03",
+"m": "Metallurg Bekabad",
+"v": "Dinamo Samarqand",
+"rodada": 1,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2017-03-04",
+"m": "FK Buxoro",
+"v": "FC Olmaliq",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-03-04",
+"m": "Shurtan Guzar",
+"v": "Neftchi Fergana",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-03-04",
+"m": "FC Kokand 1912",
+"v": "Nasaf Qarshi",
+"rodada": 1,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-03-04",
+"m": "Bunyodkor Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-03-04",
+"m": "Navbahor Namangan",
+"v": "FK Obod Tashkent",
+"rodada": 1,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-03-08",
+"m": "Neftchi Fergana",
+"v": "Pakhtakor Tashkent",
+"rodada": 2,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-03-08",
+"m": "Dinamo Samarqand",
+"v": "Shurtan Guzar",
+"rodada": 2,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-03-08",
+"m": "Lokomotiv Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 2,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-03-09",
+"m": "Nasaf Qarshi",
+"v": "FK Buxoro",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-03-09",
+"m": "FC Olmaliq",
+"v": "Bunyodkor Tashkent",
+"rodada": 2,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-03-10",
+"m": "FK Obod Tashkent",
+"v": "FC Kokand 1912",
+"rodada": 2,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-03-10",
+"m": "Mash'al Mubarek",
+"v": "Metallurg Bekabad",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-03-10",
+"m": "FC Qizilqum ",
+"v": "Navbahor Namangan",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-03-12",
+"m": "Pakhtakor Tashkent",
+"v": "Dinamo Samarqand",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-03-16",
+"m": "Navbahor Namangan",
+"v": "Neftchi Fergana",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-03-18",
+"m": "Shurtan Guzar",
+"v": "Mash'al Mubarek",
+"rodada": 3,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2017-03-18",
+"m": "FC Kokand 1912",
+"v": "FC Qizilqum ",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-03-18",
+"m": "FK Buxoro",
+"v": "FK Obod Tashkent",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-03-18",
+"m": "Sogdiana Jizzakh",
+"v": "FC Olmaliq",
+"rodada": 3,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2017-06-30",
+"m": "Lokomotiv Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 3,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-07-04",
+"m": "Bunyodkor Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 3,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2017-03-30",
+"m": "Nasaf Qarshi",
+"v": "Sogdiana Jizzakh",
+"rodada": 4,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2017-03-30",
+"m": "FK Obod Tashkent",
+"v": "Bunyodkor Tashkent",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-03-31",
+"m": "Metallurg Bekabad",
+"v": "Shurtan Guzar",
+"rodada": 4,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2017-03-31",
+"m": "Dinamo Samarqand",
+"v": "Navbahor Namangan",
+"rodada": 4,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-03-31",
+"m": "Mash'al Mubarek",
+"v": "Pakhtakor Tashkent",
+"rodada": 4,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-03-31",
+"m": "Neftchi Fergana",
+"v": "FC Kokand 1912",
+"rodada": 4,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-03-31",
+"m": "Lokomotiv Tashkent",
+"v": "FC Olmaliq",
+"rodada": 4,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2017-03-31",
+"m": "FC Qizilqum ",
+"v": "FK Buxoro",
+"rodada": 4,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-04-06",
+"m": "Shurtan Guzar",
+"v": "Lokomotiv Tashkent",
+"rodada": 5,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-04-06",
+"m": "Bunyodkor Tashkent",
+"v": "FC Qizilqum ",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-04-07",
+"m": "Navbahor Namangan",
+"v": "Mash'al Mubarek",
+"rodada": 5,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-04-07",
+"m": "Pakhtakor Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 5,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-04-07",
+"m": "FC Kokand 1912",
+"v": "Dinamo Samarqand",
+"rodada": 5,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-04-07",
+"m": "FK Buxoro",
+"v": "Neftchi Fergana",
+"rodada": 5,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-04-07",
+"m": "Sogdiana Jizzakh",
+"v": "FK Obod Tashkent",
+"rodada": 5,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-04-07",
+"m": "FC Olmaliq",
+"v": "Nasaf Qarshi",
+"rodada": 5,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-04-14",
+"m": "FK Obod Tashkent",
+"v": "FC Olmaliq",
+"rodada": 6,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-04-14",
+"m": "Mash'al Mubarek",
+"v": "FC Kokand 1912",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-04-15",
+"m": "Metallurg Bekabad",
+"v": "Navbahor Namangan",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-04-15",
+"m": "Shurtan Guzar",
+"v": "Pakhtakor Tashkent",
+"rodada": 6,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-04-15",
+"m": "Dinamo Samarqand",
+"v": "FK Buxoro",
+"rodada": 6,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-04-15",
+"m": "Lokomotiv Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 6,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-04-15",
+"m": "FC Qizilqum ",
+"v": "Sogdiana Jizzakh",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-04-16",
+"m": "Neftchi Fergana",
+"v": "Bunyodkor Tashkent",
+"rodada": 6,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-04-20",
+"m": "Bunyodkor Tashkent",
+"v": "Dinamo Samarqand",
+"rodada": 7,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-04-21",
+"m": "Pakhtakor Tashkent",
+"v": "Lokomotiv Tashkent",
+"rodada": 7,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-04-22",
+"m": "FC Kokand 1912",
+"v": "Metallurg Bekabad",
+"rodada": 7,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-04-22",
+"m": "Navbahor Namangan",
+"v": "Shurtan Guzar",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-04-22",
+"m": "Nasaf Qarshi",
+"v": "FK Obod Tashkent",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-04-22",
+"m": "FK Buxoro",
+"v": "Mash'al Mubarek",
+"rodada": 7,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-04-22",
+"m": "Sogdiana Jizzakh",
+"v": "Neftchi Fergana",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-04-22",
+"m": "FC Olmaliq",
+"v": "FC Qizilqum ",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-04-28",
+"m": "Mash'al Mubarek",
+"v": "Bunyodkor Tashkent",
+"rodada": 8,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-04-28",
+"m": "Pakhtakor Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 8,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-04-29",
+"m": "Metallurg Bekabad",
+"v": "FK Buxoro",
+"rodada": 8,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-04-29",
+"m": "Dinamo Samarqand",
+"v": "Sogdiana Jizzakh",
+"rodada": 8,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-04-29",
+"m": "Neftchi Fergana",
+"v": "FC Olmaliq",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-04-29",
+"m": "Shurtan Guzar",
+"v": "FC Kokand 1912",
+"rodada": 8,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2017-04-29",
+"m": "Lokomotiv Tashkent",
+"v": "FK Obod Tashkent",
+"rodada": 8,
+"gm": 7,
+"gv": 0
+},
+{
+"data": "2017-04-29",
+"m": "FC Qizilqum ",
+"v": "Nasaf Qarshi",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-05-03",
+"m": "Bunyodkor Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-05-04",
+"m": "Navbahor Namangan",
+"v": "Lokomotiv Tashkent",
+"rodada": 9,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-05-06",
+"m": "Nasaf Qarshi",
+"v": "Neftchi Fergana",
+"rodada": 9,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-05-06",
+"m": "FK Buxoro",
+"v": "Shurtan Guzar",
+"rodada": 9,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-05-06",
+"m": "FC Kokand 1912",
+"v": "Pakhtakor Tashkent",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-05-06",
+"m": "FC Olmaliq",
+"v": "Dinamo Samarqand",
+"rodada": 9,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-05-06",
+"m": "FK Obod Tashkent",
+"v": "FC Qizilqum ",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-05-06",
+"m": "Sogdiana Jizzakh",
+"v": "Mash'al Mubarek",
+"rodada": 9,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-05-12",
+"m": "Shurtan Guzar",
+"v": "Bunyodkor Tashkent",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-05-12",
+"m": "Navbahor Namangan",
+"v": "FC Kokand 1912",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-05-12",
+"m": "Metallurg Bekabad",
+"v": "Sogdiana Jizzakh",
+"rodada": 10,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-05-12",
+"m": "Neftchi Fergana",
+"v": "FK Obod Tashkent",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-05-12",
+"m": "Pakhtakor Tashkent",
+"v": "FK Buxoro",
+"rodada": 10,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-05-13",
+"m": "Mash'al Mubarek",
+"v": "FC Olmaliq",
+"rodada": 10,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-05-13",
+"m": "Lokomotiv Tashkent",
+"v": "FC Qizilqum ",
+"rodada": 10,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-05-13",
+"m": "Dinamo Samarqand",
+"v": "Nasaf Qarshi",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-05-17",
+"m": "FC Kokand 1912",
+"v": "Lokomotiv Tashkent",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-05-17",
+"m": "Bunyodkor Tashkent",
+"v": "Pakhtakor Tashkent",
+"rodada": 11,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-05-18",
+"m": "FK Obod Tashkent",
+"v": "Dinamo Samarqand",
+"rodada": 11,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-05-18",
+"m": "Nasaf Qarshi",
+"v": "Mash'al Mubarek",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-05-18",
+"m": "FC Olmaliq",
+"v": "Metallurg Bekabad",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-05-18",
+"m": "Sogdiana Jizzakh",
+"v": "Shurtan Guzar",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-05-18",
+"m": "FK Buxoro",
+"v": "Navbahor Namangan",
+"rodada": 11,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2017-05-18",
+"m": "FC Qizilqum ",
+"v": "Neftchi Fergana",
+"rodada": 11,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-05-26",
+"m": "Metallurg Bekabad",
+"v": "Nasaf Qarshi",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-05-26",
+"m": "FC Kokand 1912",
+"v": "FK Buxoro",
+"rodada": 12,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-05-26",
+"m": "Dinamo Samarqand",
+"v": "FC Qizilqum ",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-05-26",
+"m": "Mash'al Mubarek",
+"v": "FK Obod Tashkent",
+"rodada": 12,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-05-26",
+"m": "Pakhtakor Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 12,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2017-05-27",
+"m": "Shurtan Guzar",
+"v": "FC Olmaliq",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-05-27",
+"m": "Navbahor Namangan",
+"v": "Bunyodkor Tashkent",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-05-27",
+"m": "Lokomotiv Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 12,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2017-06-14",
+"m": "Neftchi Fergana",
+"v": "Dinamo Samarqand",
+"rodada": 13,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2017-06-14",
+"m": "FK Obod Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 13,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2017-06-14",
+"m": "FC Qizilqum ",
+"v": "Mash'al Mubarek",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-06-14",
+"m": "Sogdiana Jizzakh",
+"v": "Navbahor Namangan",
+"rodada": 13,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-06-15",
+"m": "FC Olmaliq",
+"v": "Pakhtakor Tashkent",
+"rodada": 13,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-06-15",
+"m": "FK Buxoro",
+"v": "Lokomotiv Tashkent",
+"rodada": 13,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-06-15",
+"m": "Shurtan Guzar",
+"v": "Nasaf Qarshi",
+"rodada": 13,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-06-16",
+"m": "Bunyodkor Tashkent",
+"v": "FC Kokand 1912",
+"rodada": 13,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-06-19",
+"m": "Metallurg Bekabad",
+"v": "FC Qizilqum ",
+"rodada": 14,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-06-19",
+"m": "Pakhtakor Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 14,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-06-19",
+"m": "Mash'al Mubarek",
+"v": "Neftchi Fergana",
+"rodada": 14,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-06-20",
+"m": "Shurtan Guzar",
+"v": "FK Obod Tashkent",
+"rodada": 14,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-06-20",
+"m": "Navbahor Namangan",
+"v": "FC Olmaliq",
+"rodada": 14,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-06-20",
+"m": "FK Buxoro",
+"v": "Bunyodkor Tashkent",
+"rodada": 14,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2017-06-20",
+"m": "FC Kokand 1912",
+"v": "Sogdiana Jizzakh",
+"rodada": 14,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2017-06-20",
+"m": "Lokomotiv Tashkent",
+"v": "Dinamo Samarqand",
+"rodada": 14,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-06-24",
+"m": "FK Obod Tashkent",
+"v": "Pakhtakor Tashkent",
+"rodada": 15,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2017-06-25",
+"m": "Dinamo Samarqand",
+"v": "Mash'al Mubarek",
+"rodada": 15,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-06-25",
+"m": "Neftchi Fergana",
+"v": "Metallurg Bekabad",
+"rodada": 15,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2017-06-25",
+"m": "FC Qizilqum ",
+"v": "Shurtan Guzar",
+"rodada": 15,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-06-25",
+"m": "Nasaf Qarshi",
+"v": "Navbahor Namangan",
+"rodada": 15,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2017-06-25",
+"m": "FC Olmaliq",
+"v": "FC Kokand 1912",
+"rodada": 15,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-06-25",
+"m": "Sogdiana Jizzakh",
+"v": "FK Buxoro",
+"rodada": 15,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-06-25",
+"m": "Bunyodkor Tashkent",
+"v": "Lokomotiv Tashkent",
+"rodada": 15,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-08-05",
+"m": "FK Obod Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 16,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2017-08-05",
+"m": "Dinamo Samarqand",
+"v": "Metallurg Bekabad",
+"rodada": 16,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2017-08-05",
+"m": "Neftchi Fergana",
+"v": "Shurtan Guzar",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-08-05",
+"m": "FC Olmaliq",
+"v": "FK Buxoro",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-08-06",
+"m": "FC Qizilqum ",
+"v": "Pakhtakor Tashkent",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-08-06",
+"m": "Sogdiana Jizzakh",
+"v": "Bunyodkor Tashkent",
+"rodada": 16,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-08-06",
+"m": "Nasaf Qarshi",
+"v": "FC Kokand 1912",
+"rodada": 16,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-08-07",
+"m": "Lokomotiv Tashkent",
+"v": "Mash'al Mubarek",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-08-11",
+"m": "Bunyodkor Tashkent",
+"v": "FC Olmaliq",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-08-12",
+"m": "Metallurg Bekabad",
+"v": "Mash'al Mubarek",
+"rodada": 17,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-08-12",
+"m": "FC Kokand 1912",
+"v": "FK Obod Tashkent",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-08-12",
+"m": "FK Buxoro",
+"v": "Nasaf Qarshi",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-08-12",
+"m": "Navbahor Namangan",
+"v": "FC Qizilqum ",
+"rodada": 17,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2017-08-12",
+"m": "Pakhtakor Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 17,
+"gm": 6,
+"gv": 0
+},
+{
+"data": "2017-08-12",
+"m": "Shurtan Guzar",
+"v": "Dinamo Samarqand",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-08-12",
+"m": "Sogdiana Jizzakh",
+"v": "Lokomotiv Tashkent",
+"rodada": 17,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2017-08-18",
+"m": "Dinamo Samarqand",
+"v": "Pakhtakor Tashkent",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-08-18",
+"m": "Metallurg Bekabad",
+"v": "Lokomotiv Tashkent",
+"rodada": 18,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-08-18",
+"m": "Nasaf Qarshi",
+"v": "Bunyodkor Tashkent",
+"rodada": 18,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-08-19",
+"m": "FK Obod Tashkent",
+"v": "FK Buxoro",
+"rodada": 18,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2017-08-19",
+"m": "Mash'al Mubarek",
+"v": "Shurtan Guzar",
+"rodada": 18,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2017-08-19",
+"m": "Neftchi Fergana",
+"v": "Navbahor Namangan",
+"rodada": 18,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-08-19",
+"m": "FC Olmaliq",
+"v": "Sogdiana Jizzakh",
+"rodada": 18,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-08-19",
+"m": "FC Qizilqum ",
+"v": "FC Kokand 1912",
+"rodada": 18,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-08-26",
+"m": "Bunyodkor Tashkent",
+"v": "FK Obod Tashkent",
+"rodada": 19,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-08-26",
+"m": "FK Buxoro",
+"v": "FC Qizilqum ",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-08-26",
+"m": "FC Kokand 1912",
+"v": "Neftchi Fergana",
+"rodada": 19,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-08-26",
+"m": "Navbahor Namangan",
+"v": "Dinamo Samarqand",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-08-26",
+"m": "Shurtan Guzar",
+"v": "Metallurg Bekabad",
+"rodada": 19,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-09-26",
+"m": "Pakhtakor Tashkent",
+"v": "Mash'al Mubarek",
+"rodada": 19,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-09-26",
+"m": "FC Olmaliq",
+"v": "Lokomotiv Tashkent",
+"rodada": 19,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2017-09-26",
+"m": "Sogdiana Jizzakh",
+"v": "Nasaf Qarshi",
+"rodada": 19,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2017-09-07",
+"m": "FK Obod Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 20,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2017-09-07",
+"m": "Dinamo Samarqand",
+"v": "FC Kokand 1912",
+"rodada": 20,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-09-07",
+"m": "Mash'al Mubarek",
+"v": "Navbahor Namangan",
+"rodada": 20,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-09-07",
+"m": "Neftchi Fergana",
+"v": "FK Buxoro",
+"rodada": 20,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-09-08",
+"m": "Nasaf Qarshi",
+"v": "FC Olmaliq",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-09-08",
+"m": "Lokomotiv Tashkent",
+"v": "Shurtan Guzar",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-09-08",
+"m": "FC Qizilqum ",
+"v": "Bunyodkor Tashkent",
+"rodada": 20,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2017-09-09",
+"m": "Metallurg Bekabad",
+"v": "Pakhtakor Tashkent",
+"rodada": 20,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2017-09-15",
+"m": "Bunyodkor Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 21,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-09-16",
+"m": "FK Buxoro",
+"v": "Dinamo Samarqand",
+"rodada": 21,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-09-16",
+"m": "FC Kokand 1912",
+"v": "Mash'al Mubarek",
+"rodada": 21,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2017-09-16",
+"m": "Nasaf Qarshi",
+"v": "Lokomotiv Tashkent",
+"rodada": 21,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-09-16",
+"m": "Navbahor Namangan",
+"v": "Metallurg Bekabad",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-09-16",
+"m": "Pakhtakor Tashkent",
+"v": "Shurtan Guzar",
+"rodada": 21,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-09-16",
+"m": "Sogdiana Jizzakh",
+"v": "FC Qizilqum ",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-09-17",
+"m": "FC Olmaliq",
+"v": "FK Obod Tashkent",
+"rodada": 21,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-09-21",
+"m": "Shurtan Guzar",
+"v": "Navbahor Namangan",
+"rodada": 22,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2017-09-21",
+"m": "Lokomotiv Tashkent",
+"v": "Pakhtakor Tashkent",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-09-21",
+"m": "Dinamo Samarqand",
+"v": "Bunyodkor Tashkent",
+"rodada": 22,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2017-09-22",
+"m": "Mash'al Mubarek",
+"v": "FK Buxoro",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-09-22",
+"m": "Metallurg Bekabad",
+"v": "FC Kokand 1912",
+"rodada": 22,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-09-22",
+"m": "Neftchi Fergana",
+"v": "Sogdiana Jizzakh",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-09-22",
+"m": "FC Qizilqum ",
+"v": "FC Olmaliq",
+"rodada": 22,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-09-22",
+"m": "FK Obod Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 22,
+"gm": 0,
+"gv": 6
+},
+{
+"data": "2017-09-29",
+"m": "FK Obod Tashkent",
+"v": "Lokomotiv Tashkent",
+"rodada": 23,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2017-09-30",
+"m": "Bunyodkor Tashkent",
+"v": "Mash'al Mubarek",
+"rodada": 23,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2017-09-30",
+"m": "FK Buxoro",
+"v": "Metallurg Bekabad",
+"rodada": 23,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-09-30",
+"m": "FC Kokand 1912",
+"v": "Shurtan Guzar",
+"rodada": 23,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2017-09-30",
+"m": "Sogdiana Jizzakh",
+"v": "Dinamo Samarqand",
+"rodada": 23,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-09-30",
+"m": "FC Olmaliq",
+"v": "Neftchi Fergana",
+"rodada": 23,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-09-30",
+"m": "Nasaf Qarshi",
+"v": "FC Qizilqum ",
+"rodada": 23,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-10-01",
+"m": "Navbahor Namangan",
+"v": "Pakhtakor Tashkent",
+"rodada": 23,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-10-13",
+"m": "Dinamo Samarqand",
+"v": "FC Olmaliq",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-10-13",
+"m": "Lokomotiv Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 24,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-10-13",
+"m": "Mash'al Mubarek",
+"v": "Sogdiana Jizzakh",
+"rodada": 24,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-10-13",
+"m": "Neftchi Fergana",
+"v": "Nasaf Qarshi",
+"rodada": 24,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2017-10-14",
+"m": "Metallurg Bekabad",
+"v": "Bunyodkor Tashkent",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-10-14",
+"m": "Pakhtakor Tashkent",
+"v": "FC Kokand 1912",
+"rodada": 24,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-10-14",
+"m": "Shurtan Guzar",
+"v": "FK Buxoro",
+"rodada": 24,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2017-11-03",
+"m": "FC Qizilqum ",
+"v": "FK Obod Tashkent",
+"rodada": 24,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-10-20",
+"m": "FC Olmaliq",
+"v": "Mash'al Mubarek",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-10-20",
+"m": "FK Obod Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 25,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2017-10-20",
+"m": "FC Qizilqum ",
+"v": "Lokomotiv Tashkent",
+"rodada": 25,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2017-10-20",
+"m": "Sogdiana Jizzakh",
+"v": "Metallurg Bekabad",
+"rodada": 25,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2017-10-20",
+"m": "Nasaf Qarshi",
+"v": "Dinamo Samarqand",
+"rodada": 25,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-10-21",
+"m": "FC Kokand 1912",
+"v": "Navbahor Namangan",
+"rodada": 25,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-10-21",
+"m": "Bunyodkor Tashkent",
+"v": "Shurtan Guzar",
+"rodada": 25,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-10-21",
+"m": "FK Buxoro",
+"v": "Pakhtakor Tashkent",
+"rodada": 25,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2017-10-25",
+"m": "Lokomotiv Tashkent",
+"v": "FC Kokand 1912",
+"rodada": 26,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-10-26",
+"m": "Dinamo Samarqand",
+"v": "FK Obod Tashkent",
+"rodada": 26,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-10-26",
+"m": "Mash'al Mubarek",
+"v": "Nasaf Qarshi",
+"rodada": 26,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-10-26",
+"m": "Metallurg Bekabad",
+"v": "FC Olmaliq",
+"rodada": 26,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2017-10-26",
+"m": "Navbahor Namangan",
+"v": "FK Buxoro",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-10-26",
+"m": "Neftchi Fergana",
+"v": "FC Qizilqum ",
+"rodada": 26,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-10-26",
+"m": "Pakhtakor Tashkent",
+"v": "Bunyodkor Tashkent",
+"rodada": 26,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-10-27",
+"m": "Shurtan Guzar",
+"v": "Sogdiana Jizzakh",
+"rodada": 26,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-11-03",
+"m": "Bunyodkor Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 27,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-11-03",
+"m": "Neftchi Fergana",
+"v": "Lokomotiv Tashkent",
+"rodada": 27,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2017-11-03",
+"m": "Sogdiana Jizzakh",
+"v": "Pakhtakor Tashkent",
+"rodada": 27,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2017-11-04",
+"m": "FK Buxoro",
+"v": "FC Kokand 1912",
+"rodada": 27,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2017-11-04",
+"m": "Nasaf Qarshi",
+"v": "Metallurg Bekabad",
+"rodada": 27,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-11-04",
+"m": "FC Olmaliq",
+"v": "Shurtan Guzar",
+"rodada": 27,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2017-11-04",
+"m": "FK Obod Tashkent",
+"v": "Mash'al Mubarek",
+"rodada": 27,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2017-11-04",
+"m": "FC Qizilqum ",
+"v": "Dinamo Samarqand",
+"rodada": 27,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-11-08",
+"m": "Metallurg Bekabad",
+"v": "FK Obod Tashkent",
+"rodada": 28,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-11-08",
+"m": "Dinamo Samarqand",
+"v": "Neftchi Fergana",
+"rodada": 28,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-11-08",
+"m": "Lokomotiv Tashkent",
+"v": "FK Buxoro",
+"rodada": 28,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-11-08",
+"m": "Mash'al Mubarek",
+"v": "FC Qizilqum ",
+"rodada": 28,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2017-11-08",
+"m": "Navbahor Namangan",
+"v": "Sogdiana Jizzakh",
+"rodada": 28,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2017-11-09",
+"m": "FC Kokand 1912",
+"v": "Bunyodkor Tashkent",
+"rodada": 28,
+"gm": 2,
+"gv": 5
+},
+{
+"data": "2017-11-09",
+"m": "Pakhtakor Tashkent",
+"v": "FC Olmaliq",
+"rodada": 28,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2017-11-09",
+"m": "Nasaf Qarshi",
+"v": "Shurtan Guzar",
+"rodada": 28,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-11-19",
+"m": "FK Obod Tashkent",
+"v": "Shurtan Guzar",
+"rodada": 29,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2017-11-19",
+"m": "Neftchi Fergana",
+"v": "Mash'al Mubarek",
+"rodada": 29,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-11-19",
+"m": "FC Olmaliq",
+"v": "Navbahor Namangan",
+"rodada": 29,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-11-19",
+"m": "FC Qizilqum ",
+"v": "Metallurg Bekabad",
+"rodada": 29,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-11-19",
+"m": "Sogdiana Jizzakh",
+"v": "FC Kokand 1912",
+"rodada": 29,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2017-11-19",
+"m": "Bunyodkor Tashkent",
+"v": "FK Buxoro",
+"rodada": 29,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-11-19",
+"m": "Dinamo Samarqand",
+"v": "Lokomotiv Tashkent",
+"rodada": 29,
+"gm": 1,
+"gv": 5
+},
+{
+"data": "2017-11-19",
+"m": "Nasaf Qarshi",
+"v": "Pakhtakor Tashkent",
+"rodada": 29,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2017-11-25",
+"m": "Pakhtakor Tashkent",
+"v": "FK Obod Tashkent",
+"rodada": 30,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2017-11-25",
+"m": "Mash'al Mubarek",
+"v": "Dinamo Samarqand",
+"rodada": 30,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-11-25",
+"m": "FK Buxoro",
+"v": "Sogdiana Jizzakh",
+"rodada": 30,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-11-25",
+"m": "FC Kokand 1912",
+"v": "FC Olmaliq",
+"rodada": 30,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2017-11-25",
+"m": "Metallurg Bekabad",
+"v": "Neftchi Fergana",
+"rodada": 30,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-11-25",
+"m": "Navbahor Namangan",
+"v": "Nasaf Qarshi",
+"rodada": 30,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2017-11-25",
+"m": "Shurtan Guzar",
+"v": "FC Qizilqum ",
+"rodada": 30,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2017-11-26",
+"m": "Lokomotiv Tashkent",
+"v": "Bunyodkor Tashkent",
+"rodada": 30,
+"gm": 3,
+"gv": 2
+}
+]
