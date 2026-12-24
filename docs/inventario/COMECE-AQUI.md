@@ -11,8 +11,8 @@ o que o Clube Analítico já tem e o que falta, e em que ordem buscar.
 
 - **Só a lista.** Nome, nível, divisão, tipo, primeiro e último ano, situação, fonte e o que ela representa. **Não**
   pesquise edições, campeões, jogos nem tabelas: isso é trabalho dos agentes de coleta, depois.
-- **Saída:** `docs/inventario/competicoes.csv` (os dados) e `docs/inventario/inventario.html` (a página simples que o
-  Guilherme abre no navegador; não vai para o site).
+- **Saída:** `docs/inventario/competicoes.csv` (os dados) e `docs/inventario/inventario.html` (o índice, com uma página por
+  confederação: as páginas simples que o Guilherme abre no navegador; não vão para o site).
 - **Fora do escopo:**
   - feminino, base (sub-23 para baixo), futsal e praia;
   - competições de **seleções nacionais** (Copa do Mundo, Copa América, Eurocopa...);
@@ -217,7 +217,10 @@ O **slug** liga a linha ao que o projeto já tem, e é dele que sai a situação
 python -X utf8 futebol/montar_inventario.py
 ```
 
-Ele gera `docs/inventario/inventario.html`. O que já existe e deve ser mantido:
+Ele gera uma página por confederação (`docs/inventario/inventario-<confederação>.html`: `inventario-mundo.html`,
+`inventario-conmebol.html`, `inventario-uefa.html`...) e o índice `docs/inventario/inventario.html`, com os totais de cada
+confederação e o link da página dela (divisão feita em 24/12/2026, quando a página única chegou a 4,2 MB). O que já existe
+e deve ser mantido em cada página:
 - os totais (partes contadas à parte);
 - a tabela de prioridades;
 - as visões "Por prioridade" (padrão) e "Por local";
@@ -229,13 +232,14 @@ Ele gera `docs/inventario/inventario.html`. O que já existe e deve ser mantido:
 O que já foi acrescentado (23/12/2026):
 - **Nomes das subdivisões** em `docs/inventario/subdivisoes.csv` (`pais;uf;nome;termo`, nome em português). O `termo` mais
   usado do país vira o título ("Províncias da Argentina"). O script para se faltar uma subdivisão usada nos brutos.
-- **Escolha de confederação e de país** no topo. Abre no Brasil, lembra a última escolha, e os totais, a tabela de
-  prioridades e os resumos de cada prioridade seguem o recorte.
+- **Escolha de confederação e de país** no topo. A de confederação leva à página dela (ou ao índice); a de país filtra a
+  página. A CONMEBOL abre no Brasil e as outras em todos os países; cada página lembra o último país escolhido, e os totais,
+  a tabela de prioridades e os resumos de cada prioridade seguem o recorte.
 - **Os escopos novos e as prioridades** da tabela abaixo.
 
 A cada confederação nova, acrescente no script os países em `PAISES` (na ordem do ranking), em `CONFEDERACAO` e em
-`FEMININOS` (os que levam "da"). Se o HTML passar de uns 5 MB (o script avisa), gere um por confederação
-(`inventario-<confederação>.html`) e um índice. Na etapa 1 ele tinha 1,6 MB.
+`PREPOSICAO` (da, do, de, das). O script mostra o tamanho de cada página; se uma passar de uns 5 MB (ele avisa),
+divida a confederação em partes. Em 24/12/2026: CONMEBOL 2,1 MB, UEFA 2,1 MB.
 
 As prioridades:
 
@@ -252,7 +256,8 @@ As prioridades:
 Dentro de cada nível vale a ordem de hoje: o alcance, depois o tipo (liga antes de copa), a divisão e os anos de
 história, da mais longa para a mais curta. Se achar outra ordem útil, proponha ao Guilherme antes.
 
-Depois de gerar, abra a página no navegador (`Start-Process`) e confira:
+Depois de gerar, abra as páginas no navegador e confira (o teste em Playwright que faz tudo isso, usado desde 23/12, abre
+o índice e cada página no Chrome, a 1280 e a 375 px):
 - não há erro de JavaScript;
 - os filtros funcionam;
 - as duas visões funcionam (as duas têm de ter o mesmo número de linhas);
@@ -300,6 +305,24 @@ contas e acusa erro de JavaScript e rolagem lateral.
   `MEMORY.md`.
 
 ## 7. Onde parou
+
+**Etapa 2 (Europa), bloco 3: feito em 24/12/2026, ainda sem commit** (o Guilherme dá o "sim").
+- Antes do bloco, a página foi dividida: índice `inventario.html` e uma página por confederação (seção 5.4).
+- Frentes (workflow `docs/inventario/workflow-europa-bloco3.js`): Chipre e Israel, Suíça e Áustria, Hungria e Eslováquia,
+  Croácia e Eslovênia, Suécia e Escócia, Romênia e Bulgária, Ucrânia e Azerbaijão (14 países, na ordem do ranking até a
+  Bulgária). Regra nova no recorte: o campeonato da república ou da região de um país que era parte de outro (Iugoslávia,
+  URSS, Tchecoslováquia) é do país de hoje; as competições do país inteiro são da frente dele.
+- 7 arquivos: `cyp-isr`, `sui-aut`, `hun-svk`, `cro-svn`, `swe-sco`, `rou-bul` e `ukr-aze` (327 linhas depois das saídas).
+- Por país (competições / partes): Chipre 10/1, Israel 18/2, Suíça 11/0, Áustria 46/1, Hungria 49/0, Eslováquia 21/0,
+  Croácia 27/1, Eslovênia 19/0, Suécia 11/3, Escócia 47/2, Romênia 12/2, Bulgária 11/5, Ucrânia 19/1, Azerbaijão 10/0.
+  As 14 ligas principais ganharam o slug do pacote.
+- Total do inventário: 2.311 linhas, com 2.107 competições e 204 partes. Páginas: UEFA 3,0 MB, CONMEBOL 2,1 MB.
+- Decisões da junção e as 121 dúvidas (ainda não revistas) em `duvidas.md`, "Etapa 2, Europa, bloco 3". A Gauliga Ostmark
+  passou a AUT, como parte da Bundesliga austríaca; o Slovenský pohár da linha TCH saiu como repetida da copa eslovaca; os
+  nomes ucranianos passaram à escrita latina. **Lição:** nomes em escrita não latina deixam a chave do juntar vazia e viram
+  "repetidas"; peça às frentes o nome em escrita latina, com o original na observação.
+
+**Próximo passo:** revisar as dúvidas do bloco 3 (como nos blocos 1 e 2) ou seguir para o bloco 4.
 
 **Etapa 2 (Europa), bloco 2: feito em 23/12/2026.** No GitHub: 61a02361. A revisão das dúvidas está descrita abaixo.
 - Frentes (workflow `docs/inventario/workflow-europa-bloco2.js`, já com as regras do bloco 1: `divisao` pelo nível
@@ -447,4 +470,4 @@ Polônia e Noruega com Dinamarca.
 
 **Próximo passo:** a etapa 2 (Europa), com o desenho da seção 5.1, em blocos de países na ordem do coeficiente da UEFA
 (`coleta/comum-europa/COMECE-AQUI.md`, seção 3). As continentais e internacionais da UEFA entram no primeiro bloco.
-Antes, acrescente os países em `PAISES`, `CONFEDERACAO` e `FEMININOS` do `montar_inventario.py` (seção 5.4).
+Antes, acrescente os países em `PAISES`, `CONFEDERACAO` e `PREPOSICAO` do `montar_inventario.py` (seção 5.4).

@@ -418,3 +418,64 @@ DEN;FBU;Fiônia (Fyns Boldspil-Union, hoje DBU Fyn);união
 DEN;JBU;Jutlândia (Jydsk Boldspil-Union, hoje DBU Jylland);união
 DEN;LFBU;Lolland-Falster (Lolland-Falsters Boldspil-Union, hoje DBU Lolland-Falster);união
 DEN;SBU;Zelândia (Sjællands Boldspil-Union, hoje DBU Sjælland);união
+AUT;4;Alta Áustria;estado (Land)
+AUT;3;Baixa Áustria;estado (Land)
+AUT;1;Burgenland;estado (Land)
+AUT;2;Caríntia (com o Tirol Oriental, no futebol);estado (Land)
+AUT;6;Estíria;estado (Land)
+AUT;5;Salzburgo;estado (Land)
+AUT;7;Tirol (sem o Tirol Oriental, no futebol);estado (Land)
+AUT;9;Viena;estado (Land)
+AUT;8;Vorarlberg;estado (Land)
+HUN;BA;Baranya;condado
+HUN;BZ;Borsod-Abaúj-Zemplén;condado
+HUN;BU;Budapeste;condado
+HUN;BK;Bács-Kiskun;condado
+HUN;BE;Békés;condado
+HUN;CS;Csongrád-Csanád;condado
+HUN;FE;Fejér;condado
+HUN;GS;Győr-Moson-Sopron;condado
+HUN;HB;Hajdú-Bihar;condado
+HUN;HE;Heves;condado
+HUN;JN;Jász-Nagykun-Szolnok;condado
+HUN;KE;Komárom-Esztergom;condado
+HUN;NO;Nógrád;condado
+HUN;PE;Pest;condado
+HUN;SO;Somogy;condado
+HUN;SZ;Szabolcs-Szatmár-Bereg;condado
+HUN;TO;Tolna;condado
+HUN;VA;Vas;condado
+HUN;VE;Veszprém;condado
+HUN;ZA;Zala;condado
+SVK;BL;Bratislava (região do BFZ, igual ao Bratislavský kraj da ISO);região
+SVK;SS;Eslováquia Central (código criado: SsFZ hoje, Stredoslovenská župa em 1919-1924, Stredoslovenský kraj em 1960-1990);região
+SVK;ZS;Eslováquia Ocidental (código criado: ZsFZ hoje, Západoslovenská župa em 1919-1924, Západoslovenský kraj em 1960-1990);região
+SVK;VS;Eslováquia Oriental (código criado: VsFZ hoje, Východoslovenská župa em 1919-1924, Východoslovenský kraj em 1960-1990);região
+CRO;ONP;Subassociação de futebol de Osijek (Osječki nogometni podsavez, 1924), Eslavônia e Baranja;subassociação
+CRO;SNP;Subassociação de futebol de Split (Splitski nogometni podsavez, 1920), Dalmácia;subassociação
+CRO;ZNP;Subassociação de futebol de Zagreb (Zagrebački nogometni podsavez, 1919), Croácia-Eslavônia, parte da Bósnia e Međimurje;subassociação
+SVN;CEL;Associação intermunicipal de Celje (MNZ Celje);associação
+SVN;KRA;Associação intermunicipal de Kranj, Alta Carniola (MNZG Kranj);associação
+SVN;LJU;Associação intermunicipal de Ljubljana (MNZ Ljubljana);associação
+SVN;MAR;Associação intermunicipal de Maribor (MNZ Maribor);associação
+SVN;PTU;Associação intermunicipal de Ptuj (MNZ Ptuj);associação
+SCO;ABD;Aberdeenshire e distrito (Aberdeenshire & District FA);condado
+SCO;AYR;Ayrshire (Ayrshire FA);condado
+SCO;BOR;Condados da Fronteira (Border Counties FA);condado
+SCO;SCF;Condados do Sul / Dumfries e Galloway (Southern Counties FA);condado
+SCO;DUN;Dumbartonshire (Dumbartonshire FA);condado
+SCO;FIF;Fife (Fifeshire FA);condado
+SCO;FOR;Forfarshire (Angus e Dundee, Forfarshire FA);condado
+SCO;GLA;Glasgow (Glasgow Football Association);condado
+SCO;LAN;Lanarkshire (Lanarkshire FA);condado
+SCO;EOS;Leste da Escócia / Edimburgo (East of Scotland FA);condado
+SCO;LIN;Linlithgowshire (Linlithgowshire FA, extinta em 1926-27);condado
+SCO;NOS;Norte da Escócia / Highlands (North of Scotland FA);condado
+SCO;PER;Perthshire (Perthshire FA);condado
+SCO;REN;Renfrewshire (Renfrewshire FA);condado
+SCO;STI;Stirlingshire (Stirlingshire FA);condado
+UKR;43;Crimeia (República Autônoma, a liga inclui Sevastopol, UA-40);região
+UKR;63;Kharkiv;região
+UKR;30;Kyiv (cidade);região
+UKR;51;Odesa;região
+AZE;BA;Baku;cidade

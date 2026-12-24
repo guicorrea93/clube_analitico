@@ -321,10 +321,72 @@ PARTES = {"BRA": [
      "Liga nacional dos clubes de İstanbul, Ankara e İzmir (1937-1950); a TFF não conta os títulos como de campeão turco, "
      "mas o pacote tur-1 já tem essas edições, marcadas como não oficiais.", True),
 ],
+    # Europa, bloco 3 (24/12/2026)
+    "SWE": [
+    ("", "Svenska Mästerskapet", "Allsvenskan",
+     "Copa em mata-mata que deu o título de campeão sueco de 1896 a 1925; a SvFF conta os vencedores como campeões suecos. "
+     "No pacote swe-1, já são edições.", True),
+],
+    "SCO": [
+    ("", "Scottish Football League Division One", "Scottish Premiership",
+     "1ª divisão escocesa de 1890 a 1975. Não houve unificação formal, mas os títulos são contados juntos como campeonato "
+     "escocês, e o pacote sco-1 já os tem como edições.", True),
+    ("", "Scottish Football League Premier Division", "Scottish Premiership",
+     "1ª divisão escocesa de 1975-76 a 1997-98, antes da SPL. Não houve unificação formal, mas os títulos contam como "
+     "campeonato escocês, e o pacote sco-1 já os tem como edições.", True),
+],
+    "ROU": [
+    ("", "Campionatul Național (1921-1932)", "SuperLiga",
+     "Fase final em mata-mata entre os campeões regionais que deu o título romeno de 1921-22 a 1931-32; os vencedores estão "
+     "na lista de campeões da Romênia. No pacote rou-1, já são edições.", True),
+    ("", "Campionatul de Fotbal al României (1909-1921)", "SuperLiga",
+     "Torneios de Bucareste e Ploiești de 1909-10 a 1920-21, cujos vencedores estão na lista de campeões romenos (como a FRF "
+     "conta 1919-20 e 1920-21 está a confirmar). No pacote rou-1, já são edições.", True),
+],
+    "BUL": [
+    ("", "Darzhavno parvenstvo", "Parva profesionalna futbolna liga",
+     "Mata-mata entre os campeões regionais que deu o título búlgaro de 1924-25 a 1936-37 e de 1940-41 a 1946; os vencedores "
+     "contam como campeões da Bulgária. No pacote bul-1, já são edições.", True),
+    ("", "Natsionalna futbolna diviziya", "Parva profesionalna futbolna liga",
+     "Liga de 10 clubes que deu o título búlgaro de 1937-38 a 1939-40, no lugar do mata-mata. No pacote bul-1, já são "
+     "edições.", True),
+    ("", "Republikansko parvenstvo", "Parva profesionalna futbolna liga",
+     "Continuação do mata-mata do campeonato estatal depois da república de 1946, que deu o título búlgaro em 1947 e 1948. "
+     "No pacote bul-1, já são edições.", True),
+    ("", "Tsarska kupa", "Kupa na Bulgaria",
+     "Copa nacional de 1938 a 1942; a BFU conta os vencedores como da Copa da Bulgária e a considera a origem dela.", False),
+    ("", "Kupa na Savetskata armiya", "Kupa na Bulgaria",
+     "Copa principal da Bulgária de 1945-46 a 1981-82, edições que a BFU conta como Copa da Bulgária; de 1982-83 a 1989-90 "
+     "foi copa secundária, sem reconhecimento.", False),
+],
+    "ISR": [
+    ("", "Ligat Eretz Yisrael", "Ligat ha'Al",
+     "Liga do Mandato Britânico da Palestina (EIFA, depois IFA) de 1931-32 a 1947-48; a IFA conta os títulos dela no "
+     "campeonato israelense.", False),
+    ("", "Ligat HaHerum", "Ligat Eretz Yisrael",
+     "Liga de emergência de fevereiro a abril de 1948, no lugar da temporada 1947-48, abandonada; se a IFA conta o título "
+     "está a confirmar.", False),
+],
+    "AUT": [
+    ("", "Gauliga Ostmark", "Bundesliga",
+     "Liga da Áustria anexada (Donau-Alpenland desde 1941) de 1938-39 a 1943-44, no sistema alemão; o ÖFB conta os campeões "
+     "como campeões austríacos, sem decisão formal. No pacote aut-1, já são edições.", True),
+],
+    "CRO": [
+    ("", "Amatersko prvenstvo SR Hrvatske", "Hrvatska republička nogometna liga",
+     "Campeonato da República da Croácia de 1968-69 a 1972-73, entre os campeões das zonas, nos anos sem liga da "
+     "república; a Wikipédia croata o põe na série dos campeões da liga da república.", False),
+],
+    "CYP": [
+    ("", "Protathlima Entaxis STOK", "Protathlimata Topikon Omospondion STOK",
+     "Mata-mata de acesso entre os primeiros das ligas das federações locais: é a fase final do 5º nível, e os vencedores "
+     "sobem à D' Katigoria (1986-2015) e à Epilekti STOK (desde 2016).", False),
+],
 }
 
 # turnos cujo pai não é a 1ª divisão da subdivisão (ou a 1ª nacional): (UF ou "", turno) -> nome do pai
 PAI_DO_TURNO = {"BRA": {("RJ", "Taça Santos Dumont"): "Campeonato Carioca - Série A2", ("RJ", "Taça Corcovado"): "Campeonato Carioca - Série A2",
                         ("AM", "Taça FAF"): "Campeonato Amazonense - Série B"},
                 "CHI": {("", "Torneo de Apertura de la Primera B de Chile"): "Primera B de Chile",
-                        ("", "Torneo de Clausura de la Primera B de Chile"): "Primera B de Chile"}}
+                        ("", "Torneo de Clausura de la Primera B de Chile"): "Primera B de Chile"},
+                "UKR": {("", "Chempionat URSR (zona URSR klasu B i druhoi lihy)"): "Chempionat URSR"}}
