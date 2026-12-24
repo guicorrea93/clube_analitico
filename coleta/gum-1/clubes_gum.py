@@ -26,7 +26,10 @@ Os casos (decisões do agente pela D-29 a):
   dois na 2ª divisão, fora). O "Tumon FC University of Guam" de 2024 ("Tumon UOG") é o mesmo clube: a University of
   Guam ganhou a Amateur Soccer League de 2022/23, e "all clubs ... admitted to new G-League for 2024" (RSSSF 2022/23); a
   Wikipédia põe os "UOG Tritons", com os 4 títulos, entre os 15 clubes de 2024, e a RSSSF dá o "Tumon FC University of
-  Guam" no lugar (em 2025 o time joga a Lagu Division como "Tumon FC"; a troca de nome não muda o clube).
+  Guam" no lugar (em 2025 o time joga a Lagu Division como "Tumon FC"; a troca de nome não muda o clube). Confirmado
+  em 24/12/2026: o site da universidade (uog.edu, notícias de 30/01/2025) chama o time dela de "UOG Tumon Tritons"
+  ("The UOG Tumon Tritons defeated Crushers FC 7-2 in the Guam Football Association Futsal League"), e a lista de
+  clubes da GFA tem o "Tumon FC UOG Tritons" com o contato do atletismo da UOG.
 - Tumon Soccer Club = Tumon Taivon (campeão de 1994, "Tumon Taivon (Tamuning)") = CSX Tumon Club (2000; "CSX" é o
   patrocínio): a RSSSF conta os 2 títulos juntos ("2 Tumon Taivon (includes Tumon SC)"). Os Carpet Masters, de Tamuning,
   "possibly successors of former champions Tumon Taivon" (RSSSF 2003): sem prova, à parte.
