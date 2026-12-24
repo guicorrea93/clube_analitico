@@ -306,7 +306,7 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
-**Etapa 2 (Europa), bloco 3: feito em 24/12/2026, ainda sem commit** (o Guilherme dá o "sim").
+**Etapa 2 (Europa), bloco 3: feito em 24/12/2026.** No GitHub: b5e3b158. A revisão das dúvidas está descrita abaixo.
 - Antes do bloco, a página foi dividida: índice `inventario.html` e uma página por confederação (seção 5.4).
 - Frentes (workflow `docs/inventario/workflow-europa-bloco3.js`): Chipre e Israel, Suíça e Áustria, Hungria e Eslováquia,
   Croácia e Eslovênia, Suécia e Escócia, Romênia e Bulgária, Ucrânia e Azerbaijão (14 países, na ordem do ranking até a
@@ -317,12 +317,16 @@ contas e acusa erro de JavaScript e rolagem lateral.
   Croácia 27/1, Eslovênia 19/0, Suécia 11/3, Escócia 47/2, Romênia 12/2, Bulgária 11/5, Ucrânia 19/1, Azerbaijão 10/0.
   As 14 ligas principais ganharam o slug do pacote.
 - Total do inventário: 2.311 linhas, com 2.107 competições e 204 partes. Páginas: UEFA 3,0 MB, CONMEBOL 2,1 MB.
-- Decisões da junção e as 121 dúvidas (ainda não revistas) em `duvidas.md`, "Etapa 2, Europa, bloco 3". A Gauliga Ostmark
+- Decisões da junção e as 121 dúvidas em `duvidas.md`, "Etapa 2, Europa, bloco 3".
+- **Revisão das dúvidas (24/12):** um workflow só, com revisor e aplicador em sequência por frente (pipeline). Decisões em
+  `europa-bloco3-decisoes.md`, resumo em `duvidas.md`, "Revisão das dúvidas do bloco 3": 3 saíram, 14 entraram, cerca de 70
+  corrigidas; total 2.118 competições e 204 partes. Recados para a Ásia e para o bloco 4 (Rússia, URSS) estão lá. A Gauliga Ostmark
   passou a AUT, como parte da Bundesliga austríaca; o Slovenský pohár da linha TCH saiu como repetida da copa eslovaca; os
   nomes ucranianos passaram à escrita latina. **Lição:** nomes em escrita não latina deixam a chave do juntar vazia e viram
   "repetidas"; peça às frentes o nome em escrita latina, com o original na observação.
 
-**Próximo passo:** revisar as dúvidas do bloco 3 (como nos blocos 1 e 2) ou seguir para o bloco 4.
+**Próximo passo:** o bloco 4, na ordem do ranking (Sérvia com a Iugoslávia, Rússia com a União Soviética e os seguintes),
+com os recados da revisão do bloco 3.
 
 **Etapa 2 (Europa), bloco 2: feito em 23/12/2026.** No GitHub: 61a02361. A revisão das dúvidas está descrita abaixo.
 - Frentes (workflow `docs/inventario/workflow-europa-bloco2.js`, já com as regras do bloco 1: `divisao` pelo nível

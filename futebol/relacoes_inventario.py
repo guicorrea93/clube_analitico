@@ -364,8 +364,8 @@ PARTES = {"BRA": [
      "Liga do Mandato Britânico da Palestina (EIFA, depois IFA) de 1931-32 a 1947-48; a IFA conta os títulos dela no "
      "campeonato israelense.", False),
     ("", "Ligat HaHerum", "Ligat Eretz Yisrael",
-     "Liga de emergência de fevereiro a abril de 1948, no lugar da temporada 1947-48, abandonada; se a IFA conta o título "
-     "está a confirmar.", False),
+     "Torneio de emergência da federação (fevereiro a abril de 1948, só clubes de Tel Aviv e arredores) no lugar da "
+     "temporada 1947-48, abandonada pela guerra; também abandonado, sem campeão (he.wikipedia e RSSSF).", False),
 ],
     "AUT": [
     ("", "Gauliga Ostmark", "Bundesliga",

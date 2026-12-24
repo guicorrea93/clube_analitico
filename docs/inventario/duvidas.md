@@ -704,6 +704,38 @@ sua frente. As decisões, uma por linha e com fonte, estão em `europa-bloco2-de
 - **Formato:** a Scottish League One foi sempre o 3º nível; a liga da república da Croácia passa a divisao 2, como a
   eslovena.
 
+### Revisão das dúvidas do bloco 3 (24/12/2026)
+
+Por frente, um revisor decidiu e um aplicador pôs as decisões no bruto (um workflow só). As decisões, uma por linha e com
+fonte, estão em `europa-bloco3-decisoes.md`, nesta pasta. O inventário foi de 2.107 para 2.118 competições, com 204 partes.
+- **Saíram:** a Ljubljanska nogometna podzveza (repetida da liga da república eslovena, que passa a começar em 1920, com
+  divisao 1: uma lista só de campeões de 1920 a 1991); a Border Cup escocesa; a liga amadora do Azerbaijão (fora da
+  pirâmide). Continuam sem linha: o Magen Shimshon (copa só dos clubes do Macabi, como o ATSB), o campeonato amador
+  austríaco e o húngaro de 1926-1935, as copas regionais suíças e as dos condados húngaros.
+- **Entraram:** o NB III húngaro quando foi o 4º nível; a Zväzové majstrovstvá Slovenska (1925-1933); as 5 ligas regionais
+  romenas de 1920-1932; o Och-Cup e o campeonato de reservas da Nationalliga suíça; a Rosenska Pokalen e a Svenska
+  Fotbollsveckan suecas; a Scottish Football Alliance (1891-1897) e as ligas de reservas da SPL e da SPFL.
+- **Corrigidas:** cerca de 70 linhas (a Ligat HaHerum fica parte, mas sem campeão; a Liga Leumit e a Liga Alef seguem ativas,
+  sem parte_de; a Nationalliga de 1937-38; a Kubok URSR termina em 1955; a liga da Crimeia fica em UKR, estadual).
+- **Recados:** para a frente da Ásia, o Asian Champion Club Tournament (1967-1971, com clubes israelenses); para as frentes
+  da Rússia e da União Soviética, as ligas das cidades do Império entram com escopo local e divisao 1 (as de Kyiv, Odesa,
+  Kharkiv e Baku já estão aqui), o campeonato russo de cidades (1912-1913) entra como selecoes, e o transcaucasiano de
+  seleções de cidades também, se foi da federação; a župa da Podkarpatská Rus (TCH) entra se as župy eslovacas ganharem o
+  período de 1925-1933.
+
+**Continuam abertas (detalhe em `europa-bloco3-decisoes.md`):**
+- Croácia e Eslovênia: as 21 ligas e copas de condado croatas e as 9 copas regionais eslovenas (uma linha por condado, como
+  manda a regra para até ~25, ou a linha regional de hoje); a copa da república croata (1946-1991).
+- Chipre e Israel: o 3º nível do Mandato (Liga Gimel); o acesso dado pelo campeonato dos campeões da STOK antes de 1986.
+- Hungria e Eslováquia: o início dos campeonatos dos condados; os níveis baixos antes de 1940; as copas de guerra; as reservas
+  húngaras; o 2º nível do Estado Eslovaco.
+- Suíça e Áustria: o Anglo-Cup; os níveis baixos suíços antes de 1944; as classes de baixo de Viena e as 2ªs divisões dos
+  Länder antes de 1949; os anos das ligas de 5º e 6º nível; as reservas austríacas.
+- Suécia e Escócia: o 5º nível sueco antes de 1987; as reservas suecas e as escocesas antes de 1998.
+- Romênia e Bulgária: os campeonatos de raion (1950-1968); o início da B oblastna grupa.
+- Ucrânia e Azerbaijão: a Taça do Donbas (1913-1914); as ligas de Donetsk e Luhansk sob ocupação; o início das ligas de
+  oblast; as reservas do Azerbaijão.
+
 ### Da conferência
 
 - ISR Liga Leumit (1º nível 1955-99) e Liga Alef (1º nível 1949-55, como Israeli League em 1949-50): a IFA conta esses títulos como campeonato israelense, e o pacote isr-1 tem essas temporadas. Só que as duas ligas existem até hoje (2º e 3º níveis), então não dá para marcá-las inteiras como parte da Ligat ha'Al. Basta a observação, ou o slug isr-1 cobre isso?
