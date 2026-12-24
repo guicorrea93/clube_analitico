@@ -27,7 +27,7 @@ resultados em 2012/13, 2024/25 e 2025/26; os artigos dos clubes, em `data/coleta
 Mishref, Al-Tadamon de Farwaniya, Al-Sahel de Abu Halifa, Al-Shorta de Kuwait City). Identidade pela regra D-29 a, pelos
 artigos dos clubes e pelas tabelas dos artigos das temporadas, casadas com a da RSSSF pelos números (motivos no
 `coleta/kuw-1/clubes_kuw.py`): Al-Arabi = Al-Uruba; Al-Qadsia = Al-Jazira; Al-Jahra = Al-Shuhada (renomeados antes da
-liga); o Al-Tadamon da falência de 2015/16 continua o mesmo (a confirmar); os times de colégio, de faculdade e da
+liga); o Al-Tadamon da falência de 2015/16 continua o mesmo (jogou as copas daquela temporada); os times de colégio, de faculdade e da
 polícia de 1961/62 a 1963/64 (Thanwit Al-Shoike, Thanwit Kifan, Al-Kalia Al-Saneia, Al-Shorta) são clubes à parte.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2015/16: um 0-3 dado aos dois clubes); jogo abandonado

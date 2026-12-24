@@ -27,7 +27,10 @@ campeões da RSSSF (rsssf/kuwchamp.html):
 - o Al-Tadamon "went bankrupt" (RSSSF 2015/16: a liga teve 13 clubes, sem ele; Wikipédia: "bankruptcy, did not
   compete") e voltou em 2016/17 marcado "[N]"
   (novo na 1ª divisão, como o Burgan): nenhuma fonte fala em refundação nem em clube novo (a Wikipédia dá a fundação de
-  1965 e a mesma sede, Farwaniya): o mesmo clube (a confirmar);
+  1965 e a mesma sede, Farwaniya): o mesmo clube. Confirmado em 24/12/2026: na mesma temporada de 2015/16 o
+  Al-Tadamon jogou a Copa da Federação (grupo B, 6 jogos) e a Copa do Emir (Tadamon 0-1 Burgan, 21/10/2015) na
+  página da RSSSF (kuw2016.html): o clube seguiu existindo, só saiu da liga; o artigo ar ("نادي التضامن
+  (الكويت)") dá a fundação de 1965, o registro nº 37 e o estatuto renovado em 1995, sem refundação;
 - o Al-Shabab de 1964/65 e 1965/66 (rebaixado em 1965/66, de volta em 1974/75) é o de Ahmadi (fundado em 1963; o artigo
   da temporada 1964/65 liga a linha dele ao "Al-Shabab SC (Al Ahmadi)"; a RSSSF dá a cidade "[Ahmadi]" de 1999/2000 em
   diante e o nome não muda): o mesmo clube;
