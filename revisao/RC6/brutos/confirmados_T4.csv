@@ -1,0 +1,111 @@
+id,no_banco_e_site,nota
+NCL1-001,sim,"banco e site: final AS Poum 4-2 JS Traput; semis 0-1, 1-3, 4-0, 1-0; JS Baco e Wé-Luécilla 3º/4º 'eliminado: semifinal'"
+NCL1-002,sim,2001: volta abandonada 'n/p' (aba Jogos com a nota) e replay 3-2 em 2001-11-03
+FIJ1-001,sim,2004: 81 jogos; Tavua 0-1 Lautoka e Nadroga 0-2 Nadi uma vez só (19/09)
+FIJ1-002,sim,datas com '?' lidas; fij-1 2005 Tavua 0-5 Navua em 2005-09-02 só uma vez; banco = pacote nas 7 ligas
+PNG1-001,sim,"2014: replay Admiralty Island 1-2 Lae City (sem data); Lae City 12 7-1-4 20-18 22, Admiralty 12 2-4-6 16-26 10"
+PNG1-002,sim,'Lae FC' não existe mais; vice de 2014 Lae City
+PNG1-003,sim,um cadastro só 'Admiralty Island' (Manus); 'Admiralty Palaiau' só nos nomes da fonte
+NZL1-001,sim,um clube só 'Tauranga City'; 'Tauranga City United' nos nomes da fonte
+NZL1-002,sim,"um clube só 'Takapuna' (1981, 2022, 2023)"
+NZL1-003,sim,nzl-1 2025: 0 de 368 jogos sem data
+TAH1-001,sim,1971: replay AS Manu-Ura 0-6 AS Tamarii Punaruu em 1971-07-03 com '3 ou 4/07 (RSSSF)'
+SAM1-001,sim,"excluídos no fim com a nota: 2009/10 Central United e USP (11-12), 2018 Vaimoso (12), 2024 Kiwi, Sogi, Faleasi'u (10-12)"
+SAM1-002,sim,"2024 tabela somada: 1º Vaipuna 48, 2º Vaivase-Tai 47, 3º Lupe ole Soaga 43; vice da edição Lupe"
+RC5-138,sim,os jogos de '[date?]'/'[Jan]' sem data com 'data desconhecida (RSSSF: ...)' (ex.: tah-1 2001/02 Pirae 6-0 Dragon; ncl-1 2011 Hienghène 3-2 Mouli)
+RC5-141,sim,nzl-copa 1971 4ª fase Seatoun 3-2 Waterside (site idem)
+COKC-001,sim,"semis 2011-12-10 Nikao Sokattak 4-0 Titikaveka e Takuvaine 1-5 Tupapa, autores no gols_texto, nota do Cook Islands News"
+COKC-002,sim,"3 'vit_m' (finais 1998/99 e 2007, quartas 2011), nenhum 'wo'; site: 'vitória (placar desconhecido)'"
+COKC-003,sim,"1984 só o campeão Titikaveka (0 jogos, 1 linha); o 6-1 só na cok-1"
+COKC-004,sim,final abandonada 2016-12-17 'abd' e repetição 2016-12-21 6-2
+COKC-005,sim,"2013: semis 06/12 e 07/12, final 14/12; 2017: final 16/12"
+COKC-006,sim,final 2011 gols_texto 'Jonathon Rowe' com a nota da RSSSF (Romeo Keu)
+COKC-007,sim,final 2024 em 2024-12-14 com a nota do Cook Islands News (18/12)
+COKC-008,sim,"1 linha nas edições só com o campeão (1950, 1978, 1985, 1991, 2005, 2008...) e 2 em 2000, 2001, 2004, 2007 (2007 com 0 e 0 de gols, OC5-N01 aberto)"
+COKC-009,sim,documentação: coleta/comum-oceania/documentacao/cok-copa.md diz 'sem a informação'; nada disso vai ao banco nem ao site
+SAMC-001,sim,"1999: 4 quartas e a final Moata'a x Moaula com vit_m/vit_v (2+3), sem placar; site mostra 'vitória (placar desconhecido)'"
+SAMC-002,sim,"1998, 2002 e 2014 com 1 linha (o campeão)"
+ASAC-001,sim,final 2014 Utulei Youth 2-1 Lion Heart em 2014-11-29
+ASAC-002,sim,"final 2013: estádio Pago Park, cidade Pago Pago, gols_texto 'Gun Kang 3 (pên.)'"
+TGAC-001,sim,"oitavas 2020 'emp' pên. 4-5 (Nukuhetulu 8º, Lotoha'apai 9º); a observação ainda repete 'empate sem placar conhecido' (aparece na dica do site; conserto só local, sem commit)"
+TGAC-003,sim,"final 1988 Ngele'ia x Navutoka em 1988-08-06 ('awd', 3-3 em campo na nota)"
+TGAC-004,sim,finais 1985 e 2002 'vit_m'; o w/o de 2009 fica 'wo'
+TGAC-005,sim,"1 linha (o campeão) em 1981-1984, 1986, 1987, 1989 e 2003"
+TUVC-001,sim,"tuv-copa sem artilheiros (0 no banco, artof vazio no site)"
+TUVC-002,sim,finais 2020 Tofaga x Manu Laeva e 2023 Ha'apai x Tofaga 'vit_m'; site com o rótulo novo
+FIJ2-003,sim,"obs de 2018 com o triangular Nasinu, Lami, Savusavu; sem vice; nota do site igual"
+FIJ2-004,sim,"2021 só Tailevu Naitasiri na classificação, Nasinu na obs; sem 'acesso' (ac nulo, deduz pelo ano seguinte)"
+FIJ2-006,sim,"2019 e 2025 'awd' 3-0 com 'placar da tabela oficial..., motivo não publicado', sem 'decidido fora de campo'"
+FIJ2-010,sim,"2023 Nadogo 1-0 Taveuni sem data, nota 'data desconhecida (RSSSF: ""24/06?""...)'"
+NCL2-001,nao,"um clube só 'AS Wetr' (Sud) na ncl-1/ncl-2/ncl-copa (221/107/27 jogos), mas no banco a cidade é 'Lifou' (pacotes: vazia; T4-N03); ncl-2 fora do site"
+NCL2-002,sim,"2007/08: 120 jogos, sem o AS Wet x Thio Sport; num_clubes 20; ncl-2 fora do site"
+NCL2-003,sim,ncl-2: 38 vit_m + 26 vit_v + 8 wo no banco; ncl-2 fora do site
+NCL2-004,sim,"'ES Nengone' (Maré) à parte, 8 lados de jogo na ncl-2; CS Nengone 0 na ncl-2; fora do site"
+NCL2-005,sim,FC Thuahaïck e SC Thuahaïck separados; fora do site
+TAH2-001,nao,"banco: 'acesso' nos 17; site: 16 dos 17 em 'Subiram para a 1ª divisão' (2014/15 AS Aorai e 2019/20 Excelsior/Arue/Mataiea conferidos na tela); falta o Central Sport 1999/00 ('—', por outra causa: T4-N01)"
+TAH2-002,sim,"tah-1 2020/21 com o AS Taravao AC (5º), nenhum AS Pueu na tah-1; 'AS Pueu' só na tah-copa 1969/70 e 1970 (3 jogos)"
+NZL2-001,sim,"1971 Takapuna 0-0 Western Suburbs com a nota da tabela da RSSSF; classificação New Brighton 8, Takapuna 7"
+NZL2-002,sim,"1974 Caversham 1-1 Porirua com a nota '1-0 na tabela da RSSSF'; Caversham 4-0-1 8, Porirua 1-2-2 4"
+NZL2-003,sim,tabelas publicadas corrigidas (1983 Green Island GP 30; 1985 East Coast Bays GC 26; 1995 Tararua GP 73) com a nota na fonte
+NZL2-004,sim,2001: os 3 jogos de 2001-08-31 com a nota do cabeçalho da RSSSF
+NZL2-006,sim,"jogos com data 2000-2005: 249, 212, 335, 281, 329, 244 (regionais + playoffs)"
+NZL2-007,sim,'AFC Waikato' só nos nomes da fonte do Waikato United (nzl-copa 1986-1987)
+NZL2-008,sim,"um clube só 'New Plymouth Rangers', 'New Plymouth Old Boys' nos nomes da fonte"
+NZL2-010,sim,"obs de 1977-1982 e 1987-1990 com quem subiu (ex.: 1977 Courier Rangers, Waterside, Woolston WMC; 1989 New Plymouth Old Boys)"
+NZL2-012,sim,"D-159: vices 1973 Christchurch Rangers, 1974 Porirua United, 1975 Christchurch Rangers; o último da NSL fora da classificação"
+NZLC-001,sim,'Wellington United (1964-1967)' à parte (ex.: 1966 4-1 Wainuiomata); o Diamond é o Wellington United
+NZLC-002,sim,"os 5 homônimos com região existem (Western Suburbs (Wanganui) 8 jogos, Central SC (Blenheim) 4...)"
+NZLC-004,sim,1978 4ª fase Mount Wellington 1-0 Courier Rangers 'jogo repetido'; Mount Wellington 'alcançou: semifinal'
+NZLC-007,sim,"1929 Auckland Thistle 5-3 Auckland YMCA na fase regional (Auckland); Final só Tramways 4-0 Seacliff; 3º Christchurch Thistle, 4º Wellington YMCA"
+NZLC-008,sim,"1952 campeão North Shore United, co-campeão Western AFC, sem vice; site: dois campeões e 3º Seatoun (regra SCO1-006)"
+NZLC-009,sim,'Hospital' não existe mais; 1935 campeão Western Suburbs (site idem)
+NZLC-010,sim,1931 campeão Manurewa; Tramways (Auckland) campeão de 1929 à parte
+NZLC-011,sim,"'FC Nelson' não existe mais; Nelson United (117 lados de jogo), campeão de 1977"
+NZLC-012,sim,final 1947 Waterside 2-1 Christchurch Technical 'depois da prorrogação' (a nota não aparece na linha do jogo com placar)
+NZLC-013,sim,"quartas de 2023 em 2023-07-29; datas fora do ano só em 2021 (semifinal e final em 2022, covid)"
+NZLC-018,sim,1962 St Kilda e Nelson Rangers com 'passou nos escanteios'; 1976 2-2 e repetido 0-1 com as notas
+VAN2-001,sim,2012/13 Seveners United 7º 'rebaixado' com a nota
+VAN2-002,sim,"2011/12: 56 jogos do ogol, todos com data; site j=56"
+VAN2-003,sim,"2022/23: 7º Mauriki 27, 8º Erakor Golden Star 26, com a nota"
+VAN2-004,sim,"2 vit_m + 2 vit_v, nenhum 'wo' de bt/lt; 2018/19 Tupuji Imere x ABM Galaxy 'vit_v' (o 0-1 do ogol não entrou, como o pacote)"
+SAM2-005,sim,2010/11: 17 jogos com 'data duvidosa'
+ASA2-003,sim,07/11/2015 Black Roses x Pago Youth 'vit_m' (site com o rótulo novo); 21/10 Vaitogi x Green Bay 'wo' com 'provável W.O.'
+ASA2-004,sim,2015 sem o Tafuna Jets; Vaitogi United 4º com a nota
+TGA2-001,sim,"2021: final Nukuhetulu x Ha'amoko 'vit_m', semis 'vit_v'; site 'vitória (placar desconhecido)'"
+TGA2-002,sim,Fua'amotu cidade Fua'amotu; Longolongo cidade Nuku'alofa
+SOLC-001,sim,volta 2012-08-08 KOSSA 0-3 Koloale com a nota dos gols fora
+FIJC-001,sim,"2 vit_m + 1 vit_v, nenhum 'wo'; 1991 semifinal Ba FC x Nasinu no site com o rótulo novo"
+NCLC-001,sim,"1991: obs 'o vice aparece como AS Magenta Le Nickel...'; campeão JS Baco, vice AS Magenta"
+NCLC-002,sim,"Croix Bleue: Nord, Ponérihouen"
+NCLC-003,sim,final 2010 AS Magenta 2-1 Gaïtcha em 2010-08-14
+NCLC-005,sim,as 44 edições de 1954-1998 com 2 linhas
+NCLC-006,sim,final 1988-10-16 Wé-Luécilla 1-0 CA Saint-Louis com 'data: RSSSF newcal88'
+NCLC-007,sim,"'ES Wetr' (Îles Loyauté, Lifou) à parte: 2009-02-14 ES Wetr 0-5 Gaïtcha"
+TAHC-001,sim,"2005: voltas das quartas sem data com 'data entre 9 e 11/04 (RSSSF: ""Apr 9-11"")'"
+TAHC-002,sim,obs de 2000 com a contradição da RSSSF (Pirae perde nas oitavas e ganha a copa)
+TAHC-003,sim,'ASPT' não existe mais; jogos de 1969/70 e 1970 com o AS PTT
+TAHC-004,sim,"31 vit_m + 16 vit_v, nenhum 'wo'; as 6 finais com vencedor = campeão; site 1977: 'vitória (placar desconhecido)', vencedor em destaque"
+TAHC-005,sim,semifinais 2016/17 em 2017-05-24; quartas 2019/20 em 2020-02-19 e 2020-02-28
+TAHC-006,sim,"'Oitavas de final' em 2016/17, 2018/19, 2024 (e demais), sem '2ª fase' antes das quartas"
+TAHC-007,sim,semifinal 2005-04-24 gols_texto '; Walea Kalama (2)'
+TAHC-008,sim,"1 linha nas edições só com o campeão (1938, 1945, 1971, 1998...) e 2 nas só com a final (1947, 1968, 1977, 1997...)"
+ASA1-001,sim,"banco: 1996/97, 1999/2000, 2004/05; site: seletor com 2004/05, 1999/2000, 1999, 1996/97 (sem duas '1999'); Pódio com '96/97', '99/2000', '04/05'"
+ASA1-002,sim,2025: 110 jogos (site j=110); Royal Puma 20 18-0-2 160:21 54
+ASA1-003,sim,2023 rodada 11: Green Bay 1-7 Taputimu e Ilaoa 3-1 Pago Youth em 2023-10-10
+ASA1-004,sim,2023: 75 jogos; obs sobre o returno da plataforma
+ASA1-005,sim,"1999/2000 campeão PanSa, co-campeão Wild Wild West, sem vice; site idem"
+TGA1-001,sim,"1971/72 campeão Kolofo'ou, co Veitongo e Ngele'ia, 3 linhas 'campeao'; site com os 3 em dourado"
+TGA1-002,sim,"2023: 40 jogos (36 da fase regular + 4); obs ainda diz 'só a ordem na RSSSF' (OC4-N01, aberto)"
+TGA1-003,sim,"2022 Popua 8º, 7 jogos, 0 pontos, 'excluído no meio da liga'"
+TUV1-001,sim,"formato começa por 'jogos incompletos' em 2005, 2006, 2019, 2021, 2022, 2026; site com inc=1"
+TUV1-002,sim,2019 James Lepaio (Tofaga) 15 no banco e no site
+TUV1-003,sim,"10 'vit_m', nenhum 'wo'"
+TUV1-004,sim,2012: 5 jogos com 'W.O.: o Vaoloa não compareceu; placar dado 3-0/0-3'
+KIR1-002,sim,"2006: 72 jogos (70 com placar no site), TUC 19-2 Tabiteuea South e BTC 26-4 Teraina (maior goleada no site)"
+KIR1-003,sim,Makin 9-1 Nikunau (02/09) em 'Desempate (jogo repetido)'; Makin 7 jogos
+KIR1-004,sim,"2010 com 22 clubes, 2019 com 23 (site 22 na tabela de 2010)"
+KIR1-005,sim,2010 e 2019 formato 'jogos incompletos: grupos e mata-mata'; site inc=1
+KIR1-006,sim,"2025: Teinainano Urban Council FC, Marakei FC, Nonouti FC, Keangini Makin e DJ Joren Trading à parte"
+KIR1-007,sim,pontos_vitoria 3 em 2010 e 2019; 1984 vazio
+KIR1-008,sim,"3º lugar 2013 Betio x Arorae sem data, 'data desconhecida...'"
+KIR1-009,sim,3º lugares 2006 e 2013 'vit_m'; site: 'vitória (placar desconhecido)' (no celular os nomes somem: T4-N05)

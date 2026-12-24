@@ -168,3 +168,13 @@ RC5-166,OC3-N03,nzl-copa,baixa,coleta-oceania
 RC5-167,OC6-N01,fij-1,baixa,coleta-oceania
 RC5-168,OC6-N02,png-1,baixa,coleta-oceania
 RC5-169,OC4-N01,tga-1,baixa,coleta-oceania
+RC5-170,T4-N01,tah-2,media,banco-painel
+RC5-171,T4-N02,tah-2,baixa,banco-painel
+RC5-172,T4-N03,ncl-1; ncl-2; ncl-copa,baixa,banco-painel
+RC5-173,T4-N04,asa-copa,baixa,banco-painel
+RC5-174,T4-N05,kir-1; tah-copa; ncl-copa (todas com vit_m/vit_v),baixa,banco-painel
+RC5-175,T4-N06,"tah-copa; tga-copa; cok-copa; sam-copa; tuv-1; sol-1 (e guy-1, mar-1, tun-1)",baixa,banco-painel
+RC5-176,T5-N01,bra-serie-c,alta,banco-painel
+RC5-177,T5-N02,bra-serie-c,media,banco-painel
+RC5-178,T5-N03,cro-1,alta,banco-painel
+RC5-179,T5-N04,bra-serie-c,baixa,coleta-brasil

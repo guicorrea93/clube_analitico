@@ -378,3 +378,20 @@ c930d3c1). Quatro revisores (OC3 a OC6) reconferiram os 116 ids abertos contra o
 `achados.csv` em 24/12 (noite): 2966 achados, 1100 abertos (127 altos, 436 médios, 537 baixos), 1433 corrigidos,
 433 `nao-e-erro`. Abertos por dono: América do Sul 270, África 186, CONCACAF 182, Brasil 172, Ásia 109,
 banco e painel 107, Europa 48, Oceania 26.
+
+## 17. Site depois da carga da Oceania (24/12/2026)
+
+O agente 1 publicou a Oceania (eec35fa2, e733b0dc: 19 novas, recarga das 11, vit_m/vit_v no painel, "quem subiu" por
+edição). Dois revisores conferiram site = banco = pacote nas 131 competições (T4: as 31 da Oceania; T5: as outras).
+
+- **Site = GitHub:** as 131 e o index.html iguais ao HEAD (só CRLF/LF).
+- **Oceania:** banco = pacote nas 30 do site, 0 diferenças; 108 de 110 ids confirmados no ar; ASA1-001 resolvido; ncl-2 fora
+  do seletor (D-227: espera o painel aceitar competição só com jogos).
+- **As outras 99:** 34 iguais, 64 com falta de recarga (versão mais antiga do pacote, 0 erro), 1 com erro do gerador (cro-1).
+- **Novos (banco-painel, quase todos):** RC5-170 a RC5-179; altos e NO AR: RC5-176 (bra-serie-c 1988, 1990 e 1992 com
+  "subiram" que não houve: a regra nova desfez o SC-006) e RC5-178 (cro-1: os jogos de 1992 caem na 1992/93).
+- Recado: seção "Agente 1 (banco e painel), conferência do site de 24/12" de `recado-rc6-2026-12-15.md`. D-227 registrada.
+
+`achados.csv` em 24/12 (fim): 2976 achados, 1109 abertos (128 altos, 438 médios, 543 baixos), 1434 corrigidos,
+433 `nao-e-erro`. Abertos por dono: América do Sul 270, África 186, CONCACAF 182, Brasil 173,
+banco e painel 116, Ásia 109, Europa 48, Oceania 25.

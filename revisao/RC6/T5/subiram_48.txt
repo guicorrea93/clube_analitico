@@ -1,0 +1,9 @@
+bra-serie-c	1987 Azul	ac_antes=['Americano-RJ']	ac_depois=None	antes=['Americano-RJ']	depois=[('Americano-RJ', 1, 2), ('Uberlândia', 2, 2), ('Juventude', 3, 2), ('Ponte Preta', 4, 2), ('Botafogo-SP', 5, 2), ('Caxias', 6, 2), ('Juventus-SP', 7, 2), ('Avaí', 13, 2), ('América-MG', 15, 2), ('Londrina', 22, 2)]
+bra-serie-c	1987 Branco	ac_antes=['Operário-MS']	ac_depois=None	antes=['Operário-MS']	depois=[('Operário-MS', 1, 2), ('Catuense', 7, 2), ('Central', 23, 2)]
+bra-serie-c	1988	ac_antes=['União São João']	ac_depois=None	antes=[]	depois=[('Blumenau', 9, 2), ('XV de Piracicaba', 29, 2)]
+bra-serie-c	1990	ac_antes=['Atlético-GO']	ac_depois=None	antes=[]	depois=[('América-MG', 2, 2), ('Paraná', 3, 2), ('Paysandu', 5, 1), ('Fortaleza', 7, 2), ('Bangu', 8, 2), ('Noroeste', 9, 2), ('CSA', 17, 2), ('Ponte Preta', 18, 2), ('Campinense', 29, 2)]
+bra-serie-c	1992	ac_antes=['Tuna Luso']	ac_depois=None	antes=['Tuna Luso']	depois=[('Tuna Luso', 1, 2), ('CRB', 8, 2), ('Moto Club', 9, 2), ('Sergipe', 28, 2), ('Tiradentes-DF', 30, 2)]
+bra-serie-c	2000	ac_antes=['J.Malucelli']	ac_depois=None	antes=['J.Malucelli']	depois=[('J.Malucelli', 1, 2), ('Tuna Luso', 3, 2), ('Sergipe', 28, 2)]
+## bra-serie-c: 6 edições mudaram
+bra-sp-2	2000	ac_antes=['São Caetano']	ac_depois=None	antes=['São Caetano']	depois=[('São Caetano', 1, 1), ('Botafogo-SP', 17, 1)]
+## bra-sp-2: 1 edições mudaram

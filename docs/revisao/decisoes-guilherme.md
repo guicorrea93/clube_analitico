@@ -175,6 +175,7 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-195 a D-209 (América do Sul, respondidas em 23/12):** recomendação em todas (D-195 B: Copa de la Superliga à
   parte, muda o escopo de 23/12; D-199 B, D-202 B, D-203 B, D-204 B e D-205 B).
 - **D-210 a D-226 (CONCACAF, respondidas em 24/12):** recomendação em todas (D-218 a B e b A; D-221 B; D-226 B).
+- **D-227 (painel, ncl-2, respondida em 24/12):** A, a ncl-2 espera o painel aceitar competição só com jogos.
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -3579,6 +3580,25 @@ em 24/12: recomendação.**
   nome); o ogol só mostra que a base dele criou outro cadastro em 2018. Nos dois casos, o nome do ogol "Academy Eagles" sai de um
   dos dois cadastros no clubes.csv, para o escudo não ir aos dois.
 - **Ids:** TCA1-001.
+
+## Decisões novas (24/12/2026, painel: ncl-2)
+
+Pergunta do agente 1 depois da carga da Oceania (docs/revisao/pedidos-painel.md, 24/12). **Respondida em 24/12: recomendação.**
+
+| D | Competição | Pergunta | Recomendação |
+|---|---|---|---|
+| D-227 | 2ª Nova Caledônia | Liga só com grupos regionais e sem campeão: a classificação dos grupos vira a classificação final, ou a ncl-2 espera o painel aceitar competição só com jogos? | A: espera o painel (**respondida 24/12: recomendação**) |
+
+#### D-227 (painel) ncl-2: classificação dos grupos ou esperar o painel?
+- **Hoje:** a ncl-2 (Promotion d'Honneur, 21 edições) está no banco e fora do site: só grupos regionais (PH Nord, PH Sud,
+  Championnat des Îles), sem final nacional e sem campeão; pela D-31, sem vice nem classificação final. O pacote tem os
+  1.288 jogos e as 268 linhas de tabelas publicadas dos grupos. O painel monta pódio, tabela e participantes a partir da
+  classificação final, e o gerador quebra sem ela.
+- **Opções:** A) esperar: o agente 1 faz o painel aceitar competição só com jogos (participantes pelos jogos, as tabelas
+  de cada grupo, sem pódio nem "1º lugar"); B) a coleta monta a classificação final com as tabelas dos grupos, sem
+  campeão (o painel mostraria um 1º lugar que não existiu, contra a D-31); C) a ncl-2 fica fora do site de vez.
+- **Recomendação:** A. Mantém a D-31 e serve para as outras ligas regionais sem campeão nacional que virão.
+- **Ids:** nenhum (pedido do agente 1, 24/12).
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

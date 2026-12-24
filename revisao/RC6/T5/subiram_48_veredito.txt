@@ -1,0 +1,21 @@
+RC6/T5 (24/12/2026): as 48 edições em que o "ac" ("quem subiu pela fonte") mudou em eec35fa2 (lista -> null).
+Comparado: painel/dados de eec35fa2^ x e733b0dc (só o campo "ac" mudou nos dois .js), a divisão de cima no banco,
+SC-005/SC-006, A2-009 e a Wikipédia pt. Detalhe: subiram_48_detalhe.txt. Telas: SCRATCH/RC6/T5/telas/.
+
+bra-serie-c (7)
+- 1981: lista vazia antes e depois (a próxima edição é 1987; o banco não tem o Olaria em 1982). Sem mudança no site.
+  SC-005 diz "só Olaria subiu": continua faltando (antigo; ver T5-N02).
+- 1987 Azul: antes Americano-RJ; agora 10 (os 7 primeiros + Avaí 13º, América-MG 15º, Londrina 22º). Em parte certa:
+  o regulamento subia os 12 primeiros; os 3 de baixo entraram na Série B 1988 por outro caminho (T5-N04).
+- 1987 Branco: antes Operário-MS; agora Operário-MS, Catuense (7º), Central (23º). Em parte certa: Central não (T5-N04).
+- 1988: antes nenhum; agora Blumenau, XV de Piracicaba (pela Série B de 1990). ERRADA: ninguém subiu (SC-005/006) (T5-N01, T5-N02).
+- 1990: antes nenhum; agora 9 (pela Série B/A de 1992). ERRADA: ninguém subiu (T5-N01, T5-N02).
+- 1992: antes Tuna Luso; agora 5 (pela Série B de 1994). ERRADA: ninguém subiu (SC-005) (T5-N01, T5-N02).
+- 2000: antes J.Malucelli; agora + Tuna Luso (3º) e Sergipe (28º) (Série B 2001 do banco). Duvidosa: Série B 2001
+  montada por decisão política; o pacote não diz quem subiu (T5-N04).
+bra-sp-2 (41)
+- 40 edições com a mesma lista de antes (só o campeão, ou nenhum quando o campeão não jogou a A1 seguinte: 1947, 1970-1975,
+  1993, 2026): certas pelo banco (ninguém mais da A2 jogou a A1 no ano seguinte) e pelo A2-009.
+- 2000: antes São Caetano; agora + Botafogo-SP (17º, 10 jogos): certa. O Botafogo-SP ganhou a 1ª fase da A2 2000, foi para a
+  fase final da A1 2000 e ficou na A1 2001.
+Outras competições fora da Oceania: nenhum outro .js mudou entre eec35fa2^ e e733b0dc; o index.html não mexeu no cálculo.

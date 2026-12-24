@@ -97,9 +97,9 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
 
 ## 4. Números do `achados.csv` (23/12/2026)
 
-- 2966 achados: 1100 abertos (127 altos, 436 médios, 537 baixos), 1433 corrigidos, 433 `nao-e-erro`.
-- Abertos por quem corrige: banco e painel 107, Brasil 172, CONCACAF 182, África 186, Europa 48,
-  América do Sul 270, Oceania 26, Ásia 109.
+- 2976 achados: 1109 abertos (128 altos, 438 médios, 543 baixos), 1434 corrigidos, 433 `nao-e-erro`.
+- Abertos por quem corrige: banco e painel 116, Brasil 173, CONCACAF 182, África 186, Europa 48,
+  América do Sul 270, Oceania 25, Ásia 109.
 - "Corrigido" quer dizer certo no pacote; se a nota termina em "banco/site: falta recarga", o banco e o site ainda não têm.
 
 Números de 03/12 (4ª rodada):
@@ -152,7 +152,8 @@ Números de 03/12 (4ª rodada):
    cuidado: um revisor que lança subagentes e devolve cedo deixa os subagentes vivos: não relance sem ver ListAgents).
    Oceania: as 6 partes do parecer de 23/12 reconferidas em 24/12 (seção 16; 97 de 116 corrigidos); KIR1-001 corrigido
    (193a0a7b) e reconferido em 24/12: nenhum alto aberto na Oceania, tudo liberado para o site (adendo ao agente 1).
-   Decisões até D-226, todas respondidas.
+   Site conferido depois da carga da Oceania em 24/12 (seção 17: 131 = GitHub; 64 esperam recarga).
+   Decisões até D-227, todas respondidas.
    Primeira revisão: roteiro `revisao/rodada4/briefing-revisao-v4.md` (modelo `civ-1.md`); juntar com
    `python -I revisao/RC6/consolidar_novas.py <SCRATCH> <PREFIXO>`.
    **5ª rodada concluída em 11/12** (etapas 1 a 3; TUN1-002 fechado pela D-61 estrita). Próximo: reconferir cada agente
