@@ -478,7 +478,8 @@ def _ogol_fases(tp: str, finais: list[tuple[dict, list[dict]]]) -> list[dict]:
             gs = {grupo_de.get(m), grupo_de.get(v)}
             fase, grupo = SF2, (gs.pop() if len(gs) == 1 and None not in gs else "?")
         saida.append(F._novo(m, v, o["gols_mandante"], o["gols_visitante"], o["data"], "ogol", f"ogol:{o['id']}",
-                             hora=o.get("hora"), rodada=o.get("rodada"), fase=fase, grupo=grupo))
+                             hora=F._hora(o["data"], o.get("hora")), rodada=o.get("rodada"), fase=fase,
+                             grupo=grupo))
     return saida
 
 

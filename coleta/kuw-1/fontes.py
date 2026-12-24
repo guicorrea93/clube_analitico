@@ -7,7 +7,8 @@ a da lista de campeões da RSSSF ("1961/62", "1999/00").
   fase "Desempate do título", como na Jordânia;
 - rsssf_tabelas(tp): a tabela final da liga (a de mais jogos da página; a "Halfway Table" e a "Table after first third
   season" têm menos), com as notas entre colchetes (a cidade, "[C]", o confronto direto) tiradas da observação;
-- ogol(tp): jogos do calendário do ogol (de 2004/05 em diante; só a liga; sem os sem placar);
+- ogol(tp): jogos do calendário do ogol (de 2004/05 em diante; só a liga; sem os sem placar), com a hora passada
+  para a do Kuwait (_hora);
 - wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
 """
 from __future__ import annotations
@@ -19,11 +20,13 @@ from collections import defaultdict
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI.parent / "comum-asia"))
 sys.path.insert(0, str(AQUI))
 import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from clubes_kuw import clube  # noqa: E402
 from explicacoes import OGOL_CORRIGE, SEM_DATA_RODADA  # noqa: E402
+from ogol import hora_local  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "kuw-1"
 # clubes com todos os jogos anulados que a página não marca um a um (nenhum na liga do Kuwait)
@@ -31,6 +34,19 @@ ANULADOS: dict = {}
 DESEMPATE = re.compile(r"(?i)^championship (play-?off|final)")
 MATA_MATA = re.compile(r"(?i)^(quarter|semi|final(?! (table|standings))|third place|first round|1/8)")
 FASE_OGOL = re.compile(r"^(R\d+|C|1F)$")
+
+
+# Hora: o ogol dá a de Brasília (com o horário de verão de antes de 2019); vai no fuso do Kuwait (hora_local, +6 h).
+# Conferida em 24/12/2026 com o Soccerway (data/cache/sw-kuw-1/2025-2026.html, a página de resultados de 2025/26, com
+# a hora de início em UTC): dos 102 jogos casados, os 102 dão a mesma hora em UTC (0 lidos como hora local). Ex.:
+# 2025/26 Al-Arabi x Al-Fahaheel (29/06/2026), ogol 14:45, Soccerway 17:45 UTC, 20:45 no Kuwait.
+# Só os jogos de 2025/26 têm hora no pacote (2010/11 e 2011/12, também do ogol, vêm sem hora; o resto vem da RSSSF).
+FUSO = "Asia/Kuwait"
+
+
+def _hora(data: str | None, hora: str | None) -> str | None:
+    """A hora do ogol (Brasília) na hora local da liga; vazia quando não é hora de jogo (hora_local)."""
+    return hora_local(data, hora, FUSO)
 
 
 def _c(nome: str, tp: str) -> str:
@@ -207,7 +223,8 @@ def ogol(tp: str) -> list[dict]:
             continue
         m, v = (OGOL_CORRIGE.get((tp, n), {}).get("clube") or _c(n, tp) for n in (o["mandante"], o["visitante"]))
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"],
-                           o["data"], "ogol", f"ogol:{o['id']}", hora=o.get("hora"), rodada=o.get("rodada"),
+                           o["data"], "ogol", f"ogol:{o['id']}", hora=_hora(o["data"], o.get("hora")),
+                           rodada=o.get("rodada"),
                            secao=o.get("fase")))
     return saida
 
