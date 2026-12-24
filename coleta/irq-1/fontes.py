@@ -8,7 +8,8 @@ escrita ("1974/75"; "2020" é a temporada curta de janeiro a junho de 2020).
   1993/94: os jogos da linha "Babil/Iraq U-19" marcados com "*" são da seleção sub-19;
 - rsssf_tabelas(tp): a tabela final da liga (a de mais jogos da página; a "Halfway Table" e a "Table after round 46"
   têm menos), com as notas entre colchetes tiradas da observação;
-- ogol(tp): jogos do calendário do ogol (2018/19 em diante; só a liga: R1, R2... ou a fase única "C"; sem os sem placar);
+- ogol(tp): jogos do calendário do ogol (2018/19 em diante; só a liga: R1, R2... ou a fase única "C"; sem os sem placar),
+  com a hora passada para a de Bagdá (_hora);
 - wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
 """
 from __future__ import annotations
@@ -26,7 +27,21 @@ import wiki  # noqa: E402
 from clubes_irq import clube  # noqa: E402
 from explicacoes import OGOL_CORRIGE  # noqa: E402
 
+sys.path.insert(0, str(AQUI.parent / "comum-asia"))
+from ogol import hora_local  # noqa: E402
+
 DADOS = AQUI.parent.parent / "data" / "coleta" / "irq-1"
+
+
+def _hora(data: str | None, hora: str | None) -> str | None:
+    """Hora do ogol (a de Brasília) na hora do Iraque (Asia/Baghdad, UTC+3). Decisão de 24/12/2026: converter.
+
+    Prova: o Soccerway (feed da página de resultados, início em UTC) dá a mesma hora em UTC em 88 de 89 jogos de
+    2025/26 (abril e maio de 2026; Newroz x Al-Minaa 13/04/2026: ogol "11:00", 14:00 UTC, 17:00 em Bagdá). O
+    transfermarkt bate em 234 de 367; nos outros, quase todos de março a outubro, fica 1 h antes (o mesmo erro nos jogos
+    em que o Soccerway bate com o ogol). As 371 horas convertidas ficam entre 15:00 e 23:15 (antes, entre 09:00 e 17:15).
+    """
+    return hora_local(data, hora, "Asia/Baghdad")
 MATA_MATA = re.compile(r"(?i)^(quarter|semi|final(?! (table|standings))|third place|first round|1/8)")
 FASE_OGOL = re.compile(r"^(R\d+|C|1F)$")
 
@@ -184,7 +199,7 @@ def ogol(tp: str) -> list[dict]:
             continue
         m, v = (OGOL_CORRIGE.get((tp, n), {}).get("clube") or _c(n, tp) for n in (o["mandante"], o["visitante"]))
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"],
-                           o["data"], "ogol", f"ogol:{o['id']}", hora=o.get("hora"), rodada=o.get("rodada"),
+                           o["data"], "ogol", f"ogol:{o['id']}", hora=_hora(o["data"], o.get("hora")), rodada=o.get("rodada"),
                            secao=o.get("fase")))
     return saida
 
