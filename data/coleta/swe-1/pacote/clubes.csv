@@ -41,17 +41,18 @@ IF Brommapojkarna,,Estocolmo,SWE,espn:IF Brommapojkarna:2009-2026|football-data:
 IF Drott,,Estocolmo,SWE,wikipedia-sv:IF Drott:1904-1905
 IF Elfsborg,,Borås,SWE,espn:IF Elfsborg:2008-2026|football-data:Elfsborg:2012-2026|ogol:Elfsborg:1939/40-2026|rsssf:IF Elfsborg:1926/27-2024|rsssf:IF Elfsborg (Borås):2025-2026|wikipedia-sv:IF Elfsborg:1917-1922|wikipedia:IF Elfsborg:1926/27-2026
 IF Ellnar,,,SWE,wikipedia-sv:IF Ellnar:1905
-IF Gothia,,Gotemburgo,SWE,wikipedia-sv:IF Gothia:1917
 IF Göta,,Karlstad,SWE,wikipedia-sv:IF Göta:1922
 IF Heimdal,,Uppsala,SWE,wikipedia-sv:IF Heimdal:1912-1914
 IF Heimer,,Lidköping,SWE,wikipedia-sv:IF Heimer:1921-1923
 IF Linnéa,,Estocolmo,SWE,wikipedia-sv:IF Linnéa:1919-1922
 IF Nord,,,SWE,wikipedia-sv:IF Nord:1904
-IF Norden,,,SWE,wikipedia-sv:IF Norden:1905
+IF Norden,,Sala,SWE,wikipedia-sv:IF Norden:1905
 IF Olympia,,Estocolmo,SWE,wikipedia-sv:IF Olympia:1919-1922
 IF Saab,,Linköping,SWE,ogol:IF Saab:1973|rsssf:IF Saab:1973|wikipedia:Saab:1973
+IF Sleipner,,Estocolmo,SWE,wikipedia-sv:IF Sleipner:1904
 IF Svea,,Eskilstuna,SWE,wikipedia-sv:IF Svea:1905-1912
-IF Swithiod,,Estocolmo,SWE,wikipedia-sv:IF Svithiod:1905|wikipedia-sv:IF Swithiod:1904-1915
+IF Svithiod,,Helsingborg,SWE,wikipedia-sv:IF Svithiod:1905
+IF Swithiod,,Estocolmo,SWE,wikipedia-sv:IF Swithiod:1904-1915
 IF Verdandi,,Eskilstuna,SWE,wikipedia-sv:IF Verdandi:1914-1922
 IF Vesta,,Uppsala,SWE,wikipedia-sv:IF Vesta:1917-1922
 IF Vikingen,,,SWE,wikipedia-sv:IF Vikingen:1909
@@ -89,11 +90,11 @@ IK City,,Eskilstuna,SWE,rsssf:IK City:1925/26|wikipedia-sv:IK City:1914-1925|wik
 IK Göta,,Estocolmo,SWE,wikipedia-sv:IK Göta:1904-1905
 IK Oddevold,,Uddevalla,SWE,ogol:Oddevold:1996|rsssf:IK Oddevold:1996|wikipedia:IK Oddevold:1996
 IK Sirius,,Uppsala,SWE,espn:IK Sirius:2017-2026|football-data:Sirius:2017-2026|ogol:Sirius:1969-2026|rsssf:IK Sirius:1969-1974|rsssf:IK Sirius (Uppsala):2025-2026|rsssf:IK Sirius FK:2017-2024|wikipedia-sv:IK Sirius:1915-1924|wikipedia:IK Sirius:1969-2026
-IK Sleipner,,Norrköping,SWE,ogol:Sleipner:1939/40-1940/41|rsssf:IK Sleipner:1924/25-1940/41|wikipedia-sv:IF Sleipner:1904|wikipedia-sv:IK Sleipner:1905-1923|wikipedia:IK Sleipner:1924/25-1940/41
+IK Sleipner,,Norrköping,SWE,ogol:Sleipner:1939/40-1940/41|rsssf:IK Sleipner:1924/25-1940/41|wikipedia-sv:IK Sleipner:1905-1923|wikipedia:IK Sleipner:1924/25-1940/41
 IK Vikingen,,Gotemburgo,SWE,wikipedia-sv:IK Vikingen:1905
 IK Virgo,,Gotemburgo,SWE,wikipedia-sv:IK Virgo:1919-1922
 IK Wega,,Gotemburgo,SWE,wikipedia-sv:IK Wega:1912-1922
-IS Göta,,,SWE,wikipedia-sv:IS Göta:1905
+IS Göta,,Helsingborg,SWE,wikipedia-sv:IS Göta:1905
 IS Halmia,,Halmstad,SWE,ogol:IS Halmia:1943/44-1979|rsssf:IS Halmia:1932/33-1979|wikipedia-sv:IS Halmia:1913-1924|wikipedia:IS Halmia:1932/33-1979
 Idrottens Vänner,,Gotemburgo,SWE,wikipedia-sv:Idrottens Vänner:1896
 Jannelunds SK,,,SWE,wikipedia-sv:Jannelunds SK:1923
@@ -103,7 +104,7 @@ Järva IS,,Estocolmo,SWE,wikipedia-sv:Järva IS:1917-1922
 Jönköpings AIF,,Jönköping,SWE,wikipedia-sv:Jönköpings AIF:1902
 Jönköpings IS,,Jönköping,SWE,wikipedia-sv:Jönköpings IS:1915-1925
 Jönköpings Södra IF,,Jönköping,SWE,espn:Jonkopings Sodra:2016-2017|football-data:Jonkopings:2016-2017|ogol:Jönköpings Södra:1945/46-2017|rsssf:Jönköping Södra IF:1945/46-1969|rsssf:Jönköpings Södra IF:2016-2017|wikipedia:Jönköpings Södra IF:1945/46-2017
-Kalmar FF,,Kalmar,SWE,espn:Kalmar FF:2008-2026|football-data:Kalmar:2012-2026|ogol:Kalmar FF:1949/50-2026|rsssf:Kalmar FF:1949/50-2026|wikipedia-sv:Kalmar IS:1919-1923|wikipedia:Kalmar FF:1949/50-2026
+Kalmar FF,,Kalmar,SWE,espn:Kalmar FF:2008-2026|football-data:Kalmar:2012-2026|ogol:Kalmar FF:1949/50-2026|rsssf:Kalmar FF:1949/50-2026|wikipedia-sv:IF Gothia:1917|wikipedia-sv:Kalmar IS:1919-1923|wikipedia:Kalmar FF:1949/50-2026
 Karlskrona AIF,,Karlskrona,SWE,wikipedia-sv:Karlskrona AIF:1908-1913
 Karlstads BK,,Karlstad,SWE,wikipedia-sv:Karlstads BK:1925
 Katrineholms AIK,,Katrineholm,SWE,wikipedia-sv:Katrineholms AIK:1921-1922
@@ -154,7 +155,7 @@ Uppsala Studenters IF,,Uppsala,SWE,wikipedia-sv:Uppsala Studenters IF:1912
 Upsala IF,,Uppsala,SWE,wikipedia-sv:Upsala IF:1920-1922
 Varbergs BoIS,,Varberg,SWE,espn:Varbergs BoIS FC:2020-2023|football-data:Varberg:2020-2023|ogol:Varbergs BoIS:2020-2023|rsssf:Varbergs BoIS FC:2020-2023|wikipedia:Varbergs BoIS:2020-2023
 Verdandi VoIF,,Eskilstuna,SWE,wikipedia-sv:Verdandi VOIF:1909|wikipedia-sv:Verdandi VoIF:1904-1907
-Vikingarnas FK,,,SWE,wikipedia-sv:Vikingarnas FK:1911
+Vikingarnas FK,,Estocolmo,SWE,wikipedia-sv:Vikingarnas FK:1911
 Vänersborgs IF,,Vänersborg,SWE,wikipedia-sv:Vänersborgs IF:1921-1922
 Värtans IK,,Estocolmo,SWE,wikipedia-sv:Värtans IK:1919-1922
 Väsby FK,,Skånes Väsby,SWE,wikipedia-sv:Väsby FK:1905-1908

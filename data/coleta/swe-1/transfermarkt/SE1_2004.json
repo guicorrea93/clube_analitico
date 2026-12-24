@@ -1,0 +1,1458 @@
+[
+{
+"id": "4047807",
+"data": "2004-04-03",
+"gm": 1,
+"gv": 1,
+"m": "Landskrona BoIS",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047808",
+"data": "2004-04-04",
+"gm": 1,
+"gv": 0,
+"m": "AIK",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047809",
+"data": "2004-04-04",
+"gm": 0,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047810",
+"data": "2004-04-05",
+"gm": 2,
+"gv": 2,
+"m": "Trelleborgs FF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047812",
+"data": "2004-04-05",
+"gm": 1,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "Örgryte IS"
+},
+{
+"id": "4047811",
+"data": "2004-04-05",
+"gm": 2,
+"gv": 5,
+"m": "Örebro SK",
+"v": "Halmstads BK"
+},
+{
+"id": "4047813",
+"data": "2004-04-06",
+"gm": 0,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "Malmö FF"
+},
+{
+"id": "4047816",
+"data": "2004-04-09",
+"gm": 1,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047814",
+"data": "2004-04-09",
+"gm": 5,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Örebro SK"
+},
+{
+"id": "4047815",
+"data": "2004-04-09",
+"gm": 3,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047817",
+"data": "2004-04-12",
+"gm": 0,
+"gv": 0,
+"m": "Örgryte IS",
+"v": "Hammarby IF"
+},
+{
+"id": "4047818",
+"data": "2004-04-12",
+"gm": 0,
+"gv": 0,
+"m": "GIF Sundsvall",
+"v": "Landskrona BoIS"
+},
+{
+"id": "4047819",
+"data": "2004-04-12",
+"gm": 1,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "Kalmar FF"
+},
+{
+"id": "4047820",
+"data": "2004-04-13",
+"gm": 3,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "AIK"
+},
+{
+"id": "4047821",
+"data": "2004-04-18",
+"gm": 0,
+"gv": 0,
+"m": "AIK",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047822",
+"data": "2004-04-18",
+"gm": 3,
+"gv": 0,
+"m": "GIF Sundsvall",
+"v": "Örgryte IS"
+},
+{
+"id": "4047823",
+"data": "2004-04-18",
+"gm": 0,
+"gv": 1,
+"m": "Landskrona BoIS",
+"v": "Örebro SK"
+},
+{
+"id": "4047824",
+"data": "2004-04-19",
+"gm": 0,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Halmstads BK"
+},
+{
+"id": "4047825",
+"data": "2004-04-19",
+"gm": 1,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047826",
+"data": "2004-04-19",
+"gm": 1,
+"gv": 5,
+"m": "IF Elfsborg",
+"v": "Malmö FF"
+},
+{
+"id": "4047827",
+"data": "2004-04-20",
+"gm": 1,
+"gv": 2,
+"m": "Kalmar FF",
+"v": "Hammarby IF"
+},
+{
+"id": "4047828",
+"data": "2004-04-22",
+"gm": 1,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "AIK"
+},
+{
+"id": "4047830",
+"data": "2004-04-24",
+"gm": 1,
+"gv": 2,
+"m": "Örebro SK",
+"v": "Kalmar FF"
+},
+{
+"id": "4047831",
+"data": "2004-04-24",
+"gm": 1,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047829",
+"data": "2004-04-24",
+"gm": 1,
+"gv": 0,
+"m": "Malmö FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047832",
+"data": "2004-04-25",
+"gm": 3,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047833",
+"data": "2004-04-25",
+"gm": 3,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047834",
+"data": "2004-04-25",
+"gm": 2,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "Landskrona BoIS"
+},
+{
+"id": "4047835",
+"data": "2004-05-02",
+"gm": 1,
+"gv": 2,
+"m": "Örebro SK",
+"v": "Hammarby IF"
+},
+{
+"id": "4047836",
+"data": "2004-05-02",
+"gm": 2,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047837",
+"data": "2004-05-02",
+"gm": 2,
+"gv": 0,
+"m": "Landskrona BoIS",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047838",
+"data": "2004-05-03",
+"gm": 0,
+"gv": 2,
+"m": "AIK",
+"v": "Halmstads BK"
+},
+{
+"id": "4047839",
+"data": "2004-05-03",
+"gm": 1,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "Malmö FF"
+},
+{
+"id": "4047840",
+"data": "2004-05-03",
+"gm": 1,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047841",
+"data": "2004-05-04",
+"gm": 1,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047842",
+"data": "2004-05-06",
+"gm": 0,
+"gv": 0,
+"m": "Malmö FF",
+"v": "AIK"
+},
+{
+"id": "4047843",
+"data": "2004-05-09",
+"gm": 0,
+"gv": 3,
+"m": "Djurgårdens IF",
+"v": "Kalmar FF"
+},
+{
+"id": "4047844",
+"data": "2004-05-09",
+"gm": 0,
+"gv": 0,
+"m": "GIF Sundsvall",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047845",
+"data": "2004-05-09",
+"gm": 5,
+"gv": 3,
+"m": "Halmstads BK",
+"v": "Landskrona BoIS"
+},
+{
+"id": "4047846",
+"data": "2004-05-10",
+"gm": 2,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "Örebro SK"
+},
+{
+"id": "4047847",
+"data": "2004-05-10",
+"gm": 0,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047848",
+"data": "2004-05-10",
+"gm": 1,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047849",
+"data": "2004-05-12",
+"gm": 2,
+"gv": 1,
+"m": "Landskrona BoIS",
+"v": "Malmö FF"
+},
+{
+"id": "4047851",
+"data": "2004-05-12",
+"gm": 1,
+"gv": 3,
+"m": "Kalmar FF",
+"v": "Halmstads BK"
+},
+{
+"id": "4047850",
+"data": "2004-05-12",
+"gm": 0,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047852",
+"data": "2004-05-13",
+"gm": 0,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047853",
+"data": "2004-05-13",
+"gm": 1,
+"gv": 2,
+"m": "Trelleborgs FF",
+"v": "Örebro SK"
+},
+{
+"id": "4047854",
+"data": "2004-05-13",
+"gm": 3,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Örgryte IS"
+},
+{
+"id": "4047855",
+"data": "2004-05-13",
+"gm": 0,
+"gv": 1,
+"m": "AIK",
+"v": "Hammarby IF"
+},
+{
+"id": "4047856",
+"data": "2004-05-16",
+"gm": 3,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047857",
+"data": "2004-05-16",
+"gm": 3,
+"gv": 3,
+"m": "GIF Sundsvall",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047858",
+"data": "2004-05-17",
+"gm": 2,
+"gv": 1,
+"m": "Örebro SK",
+"v": "AIK"
+},
+{
+"id": "4047859",
+"data": "2004-05-17",
+"gm": 3,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Landskrona BoIS"
+},
+{
+"id": "4047860",
+"data": "2004-05-17",
+"gm": 0,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Kalmar FF"
+},
+{
+"id": "4047861",
+"data": "2004-05-18",
+"gm": 1,
+"gv": 2,
+"m": "Djurgårdens IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047862",
+"data": "2004-05-20",
+"gm": 1,
+"gv": 0,
+"m": "Örgryte IS",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047863",
+"data": "2004-05-23",
+"gm": 1,
+"gv": 0,
+"m": "GIF Sundsvall",
+"v": "Halmstads BK"
+},
+{
+"id": "4047864",
+"data": "2004-05-23",
+"gm": 2,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047865",
+"data": "2004-05-23",
+"gm": 0,
+"gv": 1,
+"m": "Landskrona BoIS",
+"v": "AIK"
+},
+{
+"id": "4047866",
+"data": "2004-05-24",
+"gm": 0,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Hammarby IF"
+},
+{
+"id": "4047867",
+"data": "2004-05-24",
+"gm": 2,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "Örgryte IS"
+},
+{
+"id": "4047868",
+"data": "2004-05-24",
+"gm": 0,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "Malmö FF"
+},
+{
+"id": "4047869",
+"data": "2004-05-24",
+"gm": 3,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Örebro SK"
+},
+{
+"id": "4047870",
+"data": "2004-07-07",
+"gm": 1,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "Landskrona BoIS"
+},
+{
+"id": "4047871",
+"data": "2004-07-07",
+"gm": 0,
+"gv": 0,
+"m": "Malmö FF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047872",
+"data": "2004-07-07",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "Kalmar FF"
+},
+{
+"id": "4047873",
+"data": "2004-07-07",
+"gm": 2,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047874",
+"data": "2004-07-08",
+"gm": 2,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047875",
+"data": "2004-07-08",
+"gm": 0,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047876",
+"data": "2004-07-08",
+"gm": 0,
+"gv": 0,
+"m": "Örebro SK",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047877",
+"data": "2004-05-20",
+"gm": 2,
+"gv": 0,
+"m": "GIF Sundsvall",
+"v": "Hammarby IF"
+},
+{
+"id": "4047878",
+"data": "2004-07-11",
+"gm": 2,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047879",
+"data": "2004-07-11",
+"gm": 1,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "AIK"
+},
+{
+"id": "4047880",
+"data": "2004-07-11",
+"gm": 2,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "Örgryte IS"
+},
+{
+"id": "4047881",
+"data": "2004-07-12",
+"gm": 0,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Örebro SK"
+},
+{
+"id": "4047882",
+"data": "2004-07-12",
+"gm": 1,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "Landskrona BoIS"
+},
+{
+"id": "4047883",
+"data": "2004-07-14",
+"gm": 0,
+"gv": 2,
+"m": "Djurgårdens IF",
+"v": "Malmö FF"
+},
+{
+"id": "4047884",
+"data": "2004-07-15",
+"gm": 3,
+"gv": 1,
+"m": "AIK",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047886",
+"data": "2004-07-18",
+"gm": 0,
+"gv": 0,
+"m": "Landskrona BoIS",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047885",
+"data": "2004-07-18",
+"gm": 3,
+"gv": 3,
+"m": "Örebro SK",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047887",
+"data": "2004-07-19",
+"gm": 1,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "Kalmar FF"
+},
+{
+"id": "4047888",
+"data": "2004-07-19",
+"gm": 1,
+"gv": 6,
+"m": "Trelleborgs FF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047889",
+"data": "2004-07-19",
+"gm": 3,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047890",
+"data": "2004-07-21",
+"gm": 2,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Halmstads BK"
+},
+{
+"id": "4047891",
+"data": "2004-06-30",
+"gm": 1,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Örgryte IS"
+},
+{
+"id": "4047892",
+"data": "2004-07-24",
+"gm": 5,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "Örebro SK"
+},
+{
+"id": "4047893",
+"data": "2004-07-25",
+"gm": 1,
+"gv": 0,
+"m": "GIF Sundsvall",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047894",
+"data": "2004-07-25",
+"gm": 0,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047895",
+"data": "2004-07-26",
+"gm": 1,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Landskrona BoIS"
+},
+{
+"id": "4047896",
+"data": "2004-07-26",
+"gm": 3,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "AIK"
+},
+{
+"id": "4047897",
+"data": "2004-07-27",
+"gm": 2,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "Hammarby IF"
+},
+{
+"id": "4047898",
+"data": "2004-07-31",
+"gm": 1,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047900",
+"data": "2004-08-01",
+"gm": 1,
+"gv": 0,
+"m": "Örebro SK",
+"v": "Örgryte IS"
+},
+{
+"id": "4047899",
+"data": "2004-08-01",
+"gm": 0,
+"gv": 2,
+"m": "AIK",
+"v": "Malmö FF"
+},
+{
+"id": "4047901",
+"data": "2004-08-02",
+"gm": 2,
+"gv": 2,
+"m": "Trelleborgs FF",
+"v": "Hammarby IF"
+},
+{
+"id": "4047902",
+"data": "2004-08-02",
+"gm": 3,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047903",
+"data": "2004-08-02",
+"gm": 0,
+"gv": 4,
+"m": "Landskrona BoIS",
+"v": "Halmstads BK"
+},
+{
+"id": "4047904",
+"data": "2004-08-03",
+"gm": 2,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047905",
+"data": "2004-08-07",
+"gm": 1,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "Landskrona BoIS"
+},
+{
+"id": "4047906",
+"data": "2004-08-08",
+"gm": 1,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Örebro SK"
+},
+{
+"id": "4047907",
+"data": "2004-08-08",
+"gm": 4,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047908",
+"data": "2004-08-09",
+"gm": 0,
+"gv": 1,
+"m": "GIF Sundsvall",
+"v": "Kalmar FF"
+},
+{
+"id": "4047909",
+"data": "2004-08-09",
+"gm": 4,
+"gv": 2,
+"m": "Malmö FF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047910",
+"data": "2004-08-09",
+"gm": 1,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "AIK"
+},
+{
+"id": "4047911",
+"data": "2004-08-09",
+"gm": 4,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Örgryte IS"
+},
+{
+"id": "4047912",
+"data": "2004-08-12",
+"gm": 1,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "AIK"
+},
+{
+"id": "4047913",
+"data": "2004-08-14",
+"gm": 3,
+"gv": 2,
+"m": "GIF Sundsvall",
+"v": "Malmö FF"
+},
+{
+"id": "4047914",
+"data": "2004-08-14",
+"gm": 0,
+"gv": 2,
+"m": "Landskrona BoIS",
+"v": "Örgryte IS"
+},
+{
+"id": "4047915",
+"data": "2004-08-15",
+"gm": 1,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Örebro SK"
+},
+{
+"id": "4047916",
+"data": "2004-08-15",
+"gm": 3,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "Hammarby IF"
+},
+{
+"id": "4047917",
+"data": "2004-08-15",
+"gm": 3,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047918",
+"data": "2004-08-15",
+"gm": 1,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "Halmstads BK"
+},
+{
+"id": "4047919",
+"data": "2004-08-21",
+"gm": 0,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047920",
+"data": "2004-08-22",
+"gm": 1,
+"gv": 2,
+"m": "Hammarby IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047921",
+"data": "2004-08-22",
+"gm": 2,
+"gv": 2,
+"m": "Örebro SK",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047922",
+"data": "2004-08-23",
+"gm": 1,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047923",
+"data": "2004-08-23",
+"gm": 1,
+"gv": 3,
+"m": "AIK",
+"v": "Landskrona BoIS"
+},
+{
+"id": "4047924",
+"data": "2004-08-23",
+"gm": 0,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "Kalmar FF"
+},
+{
+"id": "4047925",
+"data": "2004-08-24",
+"gm": 1,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047926",
+"data": "2004-08-29",
+"gm": 1,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047927",
+"data": "2004-08-29",
+"gm": 0,
+"gv": 1,
+"m": "Landskrona BoIS",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047928",
+"data": "2004-08-29",
+"gm": 2,
+"gv": 2,
+"m": "AIK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047929",
+"data": "2004-08-30",
+"gm": 0,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "Malmö FF"
+},
+{
+"id": "4047930",
+"data": "2004-08-30",
+"gm": 0,
+"gv": 2,
+"m": "Örebro SK",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047931",
+"data": "2004-08-30",
+"gm": 0,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Kalmar FF"
+},
+{
+"id": "4047932",
+"data": "2004-08-30",
+"gm": 1,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Halmstads BK"
+},
+{
+"id": "4047933",
+"data": "2004-09-11",
+"gm": 1,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Hammarby IF"
+},
+{
+"id": "4047934",
+"data": "2004-09-12",
+"gm": 1,
+"gv": 0,
+"m": "GIF Sundsvall",
+"v": "Örebro SK"
+},
+{
+"id": "4047935",
+"data": "2004-09-12",
+"gm": 1,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Landskrona BoIS"
+},
+{
+"id": "4047936",
+"data": "2004-09-13",
+"gm": 1,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "AIK"
+},
+{
+"id": "4047937",
+"data": "2004-09-13",
+"gm": 2,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047938",
+"data": "2004-09-13",
+"gm": 1,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "Örgryte IS"
+},
+{
+"id": "4047939",
+"data": "2004-09-14",
+"gm": 2,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "Malmö FF"
+},
+{
+"id": "4047940",
+"data": "2004-09-18",
+"gm": 0,
+"gv": 2,
+"m": "Landskrona BoIS",
+"v": "Kalmar FF"
+},
+{
+"id": "4047941",
+"data": "2004-09-19",
+"gm": 2,
+"gv": 0,
+"m": "Örgryte IS",
+"v": "Halmstads BK"
+},
+{
+"id": "4047942",
+"data": "2004-09-19",
+"gm": 1,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047943",
+"data": "2004-09-19",
+"gm": 2,
+"gv": 3,
+"m": "Trelleborgs FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047944",
+"data": "2004-09-20",
+"gm": 3,
+"gv": 1,
+"m": "Örebro SK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047946",
+"data": "2004-09-20",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047945",
+"data": "2004-09-20",
+"gm": 2,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047947",
+"data": "2004-09-22",
+"gm": 0,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Örgryte IS"
+},
+{
+"id": "4047948",
+"data": "2004-09-22",
+"gm": 0,
+"gv": 4,
+"m": "Trelleborgs FF",
+"v": "Halmstads BK"
+},
+{
+"id": "4047949",
+"data": "2004-09-22",
+"gm": 3,
+"gv": 2,
+"m": "Landskrona BoIS",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047950",
+"data": "2004-09-23",
+"gm": 1,
+"gv": 2,
+"m": "Örebro SK",
+"v": "Malmö FF"
+},
+{
+"id": "4047952",
+"data": "2004-09-23",
+"gm": 0,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047953",
+"data": "2004-09-23",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047951",
+"data": "2004-09-23",
+"gm": 1,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047954",
+"data": "2004-09-26",
+"gm": 0,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047955",
+"data": "2004-09-26",
+"gm": 5,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "Örebro SK"
+},
+{
+"id": "4047956",
+"data": "2004-09-26",
+"gm": 5,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047957",
+"data": "2004-09-26",
+"gm": 4,
+"gv": 3,
+"m": "Malmö FF",
+"v": "Hammarby IF"
+},
+{
+"id": "4047958",
+"data": "2004-09-27",
+"gm": 1,
+"gv": 1,
+"m": "GIF Sundsvall",
+"v": "AIK"
+},
+{
+"id": "4047959",
+"data": "2004-09-27",
+"gm": 1,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Kalmar FF"
+},
+{
+"id": "4047960",
+"data": "2004-09-27",
+"gm": 0,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "Landskrona BoIS"
+},
+{
+"id": "4047961",
+"data": "2004-10-03",
+"gm": 1,
+"gv": 2,
+"m": "AIK",
+"v": "Örebro SK"
+},
+{
+"id": "4047962",
+"data": "2004-10-03",
+"gm": 1,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "Örgryte IS"
+},
+{
+"id": "4047963",
+"data": "2004-10-03",
+"gm": 1,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "Malmö FF"
+},
+{
+"id": "4047964",
+"data": "2004-10-04",
+"gm": 2,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047966",
+"data": "2004-10-04",
+"gm": 1,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Halmstads BK"
+},
+{
+"id": "4047967",
+"data": "2004-10-04",
+"gm": 0,
+"gv": 0,
+"m": "Landskrona BoIS",
+"v": "Hammarby IF"
+},
+{
+"id": "4047965",
+"data": "2004-10-04",
+"gm": 1,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047968",
+"data": "2004-10-17",
+"gm": 1,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "Kalmar FF"
+},
+{
+"id": "4047970",
+"data": "2004-10-17",
+"gm": 2,
+"gv": 1,
+"m": "GIF Sundsvall",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047969",
+"data": "2004-10-17",
+"gm": 3,
+"gv": 2,
+"m": "Djurgårdens IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047971",
+"data": "2004-10-18",
+"gm": 1,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047972",
+"data": "2004-10-18",
+"gm": 3,
+"gv": 0,
+"m": "Örebro SK",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047973",
+"data": "2004-10-18",
+"gm": 0,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Landskrona BoIS"
+},
+{
+"id": "4047974",
+"data": "2004-10-18",
+"gm": 1,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "AIK"
+},
+{
+"id": "4047975",
+"data": "2004-10-24",
+"gm": 0,
+"gv": 3,
+"m": "AIK",
+"v": "Örgryte IS"
+},
+{
+"id": "4047976",
+"data": "2004-10-24",
+"gm": 0,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "Örebro SK"
+},
+{
+"id": "4047977",
+"data": "2004-10-24",
+"gm": 4,
+"gv": 0,
+"m": "Landskrona BoIS",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047978",
+"data": "2004-10-25",
+"gm": 1,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "Malmö FF"
+},
+{
+"id": "4047979",
+"data": "2004-10-25",
+"gm": 0,
+"gv": 1,
+"m": "GIF Sundsvall",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047980",
+"data": "2004-10-25",
+"gm": 1,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "Halmstads BK"
+},
+{
+"id": "4047981",
+"data": "2004-10-25",
+"gm": 0,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Hammarby IF"
+},
+{
+"id": "4047984",
+"data": "2004-10-30",
+"gm": 1,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047985",
+"data": "2004-10-30",
+"gm": 2,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047986",
+"data": "2004-10-30",
+"gm": 1,
+"gv": 3,
+"m": "Trelleborgs FF",
+"v": "AIK"
+},
+{
+"id": "4047987",
+"data": "2004-10-30",
+"gm": 2,
+"gv": 0,
+"m": "Örebro SK",
+"v": "Landskrona BoIS"
+},
+{
+"id": "4047988",
+"data": "2004-10-30",
+"gm": 0,
+"gv": 3,
+"m": "Hammarby IF",
+"v": "Kalmar FF"
+},
+{
+"id": "4047982",
+"data": "2004-10-30",
+"gm": 1,
+"gv": 3,
+"m": "Örgryte IS",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047983",
+"data": "2004-10-30",
+"gm": 1,
+"gv": 0,
+"m": "Malmö FF",
+"v": "IF Elfsborg"
+}
+]

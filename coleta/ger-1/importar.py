@@ -1023,8 +1023,16 @@ def main() -> None:
         tab["clubes"].append({"clube": exib, "regiao": None, "cidade": cidade, "pais": pais, "nomes_fonte": nf})
     tab["paises"] = []
     tab["artilheiros"] = artilheiros(ocorr)
+    for t in ("gols", "cartoes"):
+        for l in tab[t]:
+            l["jogador"] = NOMES_TM.get(l["jogador"], l["jogador"])
     gravar(PACOTE, COMPETICAO, tab)
     relatorio(linhas_rel, ocorr, tab, mapa_ogol, mapa_espn, criterios)
+
+
+# DE-010: grafia do transfermarkt que, pela regra de uma grafia por jogador no clube (a de mais acentos, RC4-015), passaria
+# para as linhas da ESPN e do ogol do mesmo jogador: nome -> grafia certa (en.wikipedia "Robson Ponte"; ogol e ESPN)
+NOMES_TM = {"Robson Ponté": "Robson Ponte"}
 
 
 def artilheiros(ocorr) -> list[dict]:

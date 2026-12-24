@@ -1,0 +1,1458 @@
+[
+{
+"id": "4047275",
+"data": "2001-04-07",
+"gm": 1,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047276",
+"data": "2001-04-08",
+"gm": 0,
+"gv": 3,
+"m": "IFK Norrköping",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047277",
+"data": "2001-04-08",
+"gm": 2,
+"gv": 1,
+"m": "BK Häcken",
+"v": "Halmstads BK"
+},
+{
+"id": "4047278",
+"data": "2001-04-09",
+"gm": 2,
+"gv": 0,
+"m": "Malmö FF",
+"v": "AIK"
+},
+{
+"id": "4047279",
+"data": "2001-04-09",
+"gm": 2,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047280",
+"data": "2001-04-26",
+"gm": 1,
+"gv": 1,
+"m": "Örebro SK",
+"v": "Örgryte IS"
+},
+{
+"id": "4047281",
+"data": "2001-05-10",
+"gm": 0,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047282",
+"data": "2001-04-13",
+"gm": 0,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047283",
+"data": "2001-04-16",
+"gm": 1,
+"gv": 0,
+"m": "GIF Sundsvall",
+"v": "BK Häcken"
+},
+{
+"id": "4047284",
+"data": "2001-04-16",
+"gm": 0,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "Malmö FF"
+},
+{
+"id": "4047285",
+"data": "2001-04-16",
+"gm": 0,
+"gv": 0,
+"m": "AIK",
+"v": "Örebro SK"
+},
+{
+"id": "4047286",
+"data": "2001-04-17",
+"gm": 1,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047287",
+"data": "2001-04-18",
+"gm": 0,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047288",
+"data": "2001-04-18",
+"gm": 3,
+"gv": 3,
+"m": "Örgryte IS",
+"v": "Hammarby IF"
+},
+{
+"id": "4047289",
+"data": "2001-04-21",
+"gm": 5,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047290",
+"data": "2001-04-21",
+"gm": 3,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047291",
+"data": "2001-04-21",
+"gm": 3,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Örebro SK"
+},
+{
+"id": "4047292",
+"data": "2001-04-21",
+"gm": 0,
+"gv": 4,
+"m": "Djurgårdens IF",
+"v": "Malmö FF"
+},
+{
+"id": "4047293",
+"data": "2001-04-22",
+"gm": 1,
+"gv": 4,
+"m": "Trelleborgs FF",
+"v": "Örgryte IS"
+},
+{
+"id": "4047294",
+"data": "2001-04-22",
+"gm": 1,
+"gv": 3,
+"m": "IFK Norrköping",
+"v": "AIK"
+},
+{
+"id": "4047295",
+"data": "2001-04-22",
+"gm": 0,
+"gv": 0,
+"m": "BK Häcken",
+"v": "Hammarby IF"
+},
+{
+"id": "4047296",
+"data": "2001-04-29",
+"gm": 3,
+"gv": 1,
+"m": "GIF Sundsvall",
+"v": "Halmstads BK"
+},
+{
+"id": "4047297",
+"data": "2001-04-29",
+"gm": 2,
+"gv": 1,
+"m": "AIK",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047298",
+"data": "2001-04-29",
+"gm": 2,
+"gv": 2,
+"m": "Örebro SK",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047299",
+"data": "2001-04-30",
+"gm": 1,
+"gv": 0,
+"m": "Örgryte IS",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047300",
+"data": "2001-05-01",
+"gm": 1,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047301",
+"data": "2001-05-01",
+"gm": 0,
+"gv": 0,
+"m": "Malmö FF",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047302",
+"data": "2001-05-17",
+"gm": 3,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "BK Häcken"
+},
+{
+"id": "4047303",
+"data": "2001-05-06",
+"gm": 0,
+"gv": 0,
+"m": "IFK Norrköping",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047304",
+"data": "2001-05-06",
+"gm": 2,
+"gv": 1,
+"m": "BK Häcken",
+"v": "Malmö FF"
+},
+{
+"id": "4047305",
+"data": "2001-05-06",
+"gm": 0,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Örgryte IS"
+},
+{
+"id": "4047306",
+"data": "2001-05-07",
+"gm": 0,
+"gv": 3,
+"m": "Trelleborgs FF",
+"v": "Halmstads BK"
+},
+{
+"id": "4047307",
+"data": "2001-05-07",
+"gm": 3,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "Örebro SK"
+},
+{
+"id": "4047308",
+"data": "2001-05-07",
+"gm": 1,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "AIK"
+},
+{
+"id": "4047309",
+"data": "2001-05-08",
+"gm": 3,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047310",
+"data": "2001-05-13",
+"gm": 0,
+"gv": 1,
+"m": "GIF Sundsvall",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047311",
+"data": "2001-05-13",
+"gm": 2,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047312",
+"data": "2001-05-13",
+"gm": 1,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047313",
+"data": "2001-05-14",
+"gm": 0,
+"gv": 6,
+"m": "Malmö FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047314",
+"data": "2001-05-14",
+"gm": 0,
+"gv": 3,
+"m": "IF Elfsborg",
+"v": "Hammarby IF"
+},
+{
+"id": "4047315",
+"data": "2001-05-14",
+"gm": 2,
+"gv": 2,
+"m": "Örebro SK",
+"v": "BK Häcken"
+},
+{
+"id": "4047316",
+"data": "2001-05-15",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047317",
+"data": "2001-05-20",
+"gm": 3,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047318",
+"data": "2001-05-20",
+"gm": 1,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047319",
+"data": "2001-05-20",
+"gm": 2,
+"gv": 0,
+"m": "Örebro SK",
+"v": "Malmö FF"
+},
+{
+"id": "4047320",
+"data": "2001-05-21",
+"gm": 1,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047321",
+"data": "2001-05-21",
+"gm": 0,
+"gv": 3,
+"m": "BK Häcken",
+"v": "Örgryte IS"
+},
+{
+"id": "4047322",
+"data": "2001-05-21",
+"gm": 2,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "Halmstads BK"
+},
+{
+"id": "4047323",
+"data": "2001-05-22",
+"gm": 0,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "AIK"
+},
+{
+"id": "4047324",
+"data": "2001-05-27",
+"gm": 0,
+"gv": 0,
+"m": "GIF Sundsvall",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047325",
+"data": "2001-05-27",
+"gm": 1,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Hammarby IF"
+},
+{
+"id": "4047326",
+"data": "2001-05-27",
+"gm": 4,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047327",
+"data": "2001-05-28",
+"gm": 3,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047328",
+"data": "2001-05-28",
+"gm": 1,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Örebro SK"
+},
+{
+"id": "4047329",
+"data": "2001-05-28",
+"gm": 2,
+"gv": 0,
+"m": "AIK",
+"v": "BK Häcken"
+},
+{
+"id": "4047330",
+"data": "2001-05-28",
+"gm": 0,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047331",
+"data": "2001-06-10",
+"gm": 1,
+"gv": 3,
+"m": "GIF Sundsvall",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047332",
+"data": "2001-06-10",
+"gm": 2,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "AIK"
+},
+{
+"id": "4047333",
+"data": "2001-06-10",
+"gm": 0,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "Örgryte IS"
+},
+{
+"id": "4047334",
+"data": "2001-06-11",
+"gm": 0,
+"gv": 4,
+"m": "Trelleborgs FF",
+"v": "Malmö FF"
+},
+{
+"id": "4047335",
+"data": "2001-06-11",
+"gm": 1,
+"gv": 5,
+"m": "IFK Norrköping",
+"v": "Örebro SK"
+},
+{
+"id": "4047336",
+"data": "2001-06-11",
+"gm": 1,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "BK Häcken"
+},
+{
+"id": "4047337",
+"data": "2001-06-12",
+"gm": 2,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Hammarby IF"
+},
+{
+"id": "4047338",
+"data": "2001-06-13",
+"gm": 2,
+"gv": 3,
+"m": "AIK",
+"v": "Halmstads BK"
+},
+{
+"id": "4047339",
+"data": "2001-06-17",
+"gm": 1,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047340",
+"data": "2001-06-17",
+"gm": 2,
+"gv": 0,
+"m": "Örgryte IS",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047341",
+"data": "2001-06-18",
+"gm": 1,
+"gv": 2,
+"m": "BK Häcken",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047342",
+"data": "2001-06-18",
+"gm": 3,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047343",
+"data": "2001-06-18",
+"gm": 3,
+"gv": 2,
+"m": "Örebro SK",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047344",
+"data": "2001-06-19",
+"gm": 0,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047345",
+"data": "2001-06-20",
+"gm": 1,
+"gv": 2,
+"m": "GIF Sundsvall",
+"v": "AIK"
+},
+{
+"id": "4047346",
+"data": "2001-06-21",
+"gm": 1,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047347",
+"data": "2001-06-24",
+"gm": 1,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "BK Häcken"
+},
+{
+"id": "4047348",
+"data": "2001-06-25",
+"gm": 2,
+"gv": 3,
+"m": "Trelleborgs FF",
+"v": "Hammarby IF"
+},
+{
+"id": "4047349",
+"data": "2001-06-25",
+"gm": 2,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "Örebro SK"
+},
+{
+"id": "4047350",
+"data": "2001-06-25",
+"gm": 3,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047351",
+"data": "2001-06-26",
+"gm": 4,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "Malmö FF"
+},
+{
+"id": "4047352",
+"data": "2001-06-27",
+"gm": 2,
+"gv": 2,
+"m": "AIK",
+"v": "Örgryte IS"
+},
+{
+"id": "4047353",
+"data": "2001-07-01",
+"gm": 2,
+"gv": 2,
+"m": "BK Häcken",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047354",
+"data": "2001-07-01",
+"gm": 1,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047355",
+"data": "2001-07-02",
+"gm": 2,
+"gv": 0,
+"m": "Malmö FF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047356",
+"data": "2001-07-02",
+"gm": 3,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047357",
+"data": "2001-07-02",
+"gm": 1,
+"gv": 1,
+"m": "Örebro SK",
+"v": "Halmstads BK"
+},
+{
+"id": "4047358",
+"data": "2001-07-03",
+"gm": 2,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047359",
+"data": "2001-07-04",
+"gm": 3,
+"gv": 1,
+"m": "AIK",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047360",
+"data": "2001-07-07",
+"gm": 1,
+"gv": 1,
+"m": "Örebro SK",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047361",
+"data": "2001-07-08",
+"gm": 2,
+"gv": 0,
+"m": "IFK Norrköping",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047362",
+"data": "2001-07-08",
+"gm": 1,
+"gv": 4,
+"m": "Örgryte IS",
+"v": "Malmö FF"
+},
+{
+"id": "4047363",
+"data": "2001-07-15",
+"gm": 0,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047364",
+"data": "2001-07-15",
+"gm": 1,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "Hammarby IF"
+},
+{
+"id": "4047365",
+"data": "2001-07-15",
+"gm": 2,
+"gv": 2,
+"m": "BK Häcken",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047366",
+"data": "2001-07-11",
+"gm": 1,
+"gv": 0,
+"m": "Örgryte IS",
+"v": "AIK"
+},
+{
+"id": "4047367",
+"data": "2001-07-21",
+"gm": 3,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "Örebro SK"
+},
+{
+"id": "4047368",
+"data": "2001-07-22",
+"gm": 0,
+"gv": 4,
+"m": "Trelleborgs FF",
+"v": "BK Häcken"
+},
+{
+"id": "4047369",
+"data": "2001-07-22",
+"gm": 3,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047370",
+"data": "2001-07-23",
+"gm": 2,
+"gv": 1,
+"m": "GIF Sundsvall",
+"v": "Malmö FF"
+},
+{
+"id": "4047371",
+"data": "2001-07-23",
+"gm": 2,
+"gv": 3,
+"m": "IFK Norrköping",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047372",
+"data": "2001-07-24",
+"gm": 1,
+"gv": 3,
+"m": "Helsingborgs IF",
+"v": "Hammarby IF"
+},
+{
+"id": "4047373",
+"data": "2001-07-29",
+"gm": 3,
+"gv": 3,
+"m": "Malmö FF",
+"v": "Halmstads BK"
+},
+{
+"id": "4047374",
+"data": "2001-07-29",
+"gm": 0,
+"gv": 2,
+"m": "BK Häcken",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047375",
+"data": "2001-07-29",
+"gm": 2,
+"gv": 0,
+"m": "AIK",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047376",
+"data": "2001-07-30",
+"gm": 4,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047377",
+"data": "2001-07-30",
+"gm": 0,
+"gv": 3,
+"m": "IF Elfsborg",
+"v": "Örgryte IS"
+},
+{
+"id": "4047378",
+"data": "2001-07-30",
+"gm": 3,
+"gv": 3,
+"m": "Örebro SK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047379",
+"data": "2001-07-31",
+"gm": 0,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047380",
+"data": "2001-08-04",
+"gm": 2,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "AIK"
+},
+{
+"id": "4047381",
+"data": "2001-08-05",
+"gm": 2,
+"gv": 2,
+"m": "GIF Sundsvall",
+"v": "Örgryte IS"
+},
+{
+"id": "4047382",
+"data": "2001-08-05",
+"gm": 2,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047383",
+"data": "2001-08-05",
+"gm": 2,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "BK Häcken"
+},
+{
+"id": "4047384",
+"data": "2001-08-06",
+"gm": 1,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "Örebro SK"
+},
+{
+"id": "4047385",
+"data": "2001-08-06",
+"gm": 1,
+"gv": 2,
+"m": "IFK Norrköping",
+"v": "Hammarby IF"
+},
+{
+"id": "4047386",
+"data": "2001-08-06",
+"gm": 1,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "Malmö FF"
+},
+{
+"id": "4047387",
+"data": "2001-08-09",
+"gm": 0,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047388",
+"data": "2001-08-09",
+"gm": 3,
+"gv": 0,
+"m": "BK Häcken",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047389",
+"data": "2001-08-12",
+"gm": 1,
+"gv": 3,
+"m": "Malmö FF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047390",
+"data": "2001-08-12",
+"gm": 0,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "Halmstads BK"
+},
+{
+"id": "4047391",
+"data": "2001-08-12",
+"gm": 5,
+"gv": 3,
+"m": "Örebro SK",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047392",
+"data": "2001-08-12",
+"gm": 2,
+"gv": 2,
+"m": "AIK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047393",
+"data": "2001-08-12",
+"gm": 3,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047394",
+"data": "2001-08-18",
+"gm": 1,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "Halmstads BK"
+},
+{
+"id": "4047395",
+"data": "2001-08-19",
+"gm": 1,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "BK Häcken"
+},
+{
+"id": "4047396",
+"data": "2001-08-19",
+"gm": 1,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "AIK"
+},
+{
+"id": "4047397",
+"data": "2001-08-20",
+"gm": 1,
+"gv": 4,
+"m": "GIF Sundsvall",
+"v": "Örebro SK"
+},
+{
+"id": "4047398",
+"data": "2001-08-20",
+"gm": 3,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047399",
+"data": "2001-08-20",
+"gm": 0,
+"gv": 2,
+"m": "Djurgårdens IF",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047400",
+"data": "2001-08-22",
+"gm": 2,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Örgryte IS"
+},
+{
+"id": "4047401",
+"data": "2001-08-26",
+"gm": 1,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "Malmö FF"
+},
+{
+"id": "4047402",
+"data": "2001-08-26",
+"gm": 1,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047403",
+"data": "2001-08-26",
+"gm": 2,
+"gv": 3,
+"m": "BK Häcken",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047404",
+"data": "2001-08-27",
+"gm": 1,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "AIK"
+},
+{
+"id": "4047405",
+"data": "2001-08-27",
+"gm": 5,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Örgryte IS"
+},
+{
+"id": "4047406",
+"data": "2001-08-27",
+"gm": 1,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Hammarby IF"
+},
+{
+"id": "4047407",
+"data": "2001-09-06",
+"gm": 2,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Örebro SK"
+},
+{
+"id": "4047408",
+"data": "2001-09-08",
+"gm": 0,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "Halmstads BK"
+},
+{
+"id": "4047409",
+"data": "2001-09-09",
+"gm": 2,
+"gv": 2,
+"m": "GIF Sundsvall",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047410",
+"data": "2001-09-09",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047411",
+"data": "2001-09-10",
+"gm": 2,
+"gv": 2,
+"m": "Hammarby IF",
+"v": "BK Häcken"
+},
+{
+"id": "4047412",
+"data": "2001-09-10",
+"gm": 2,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047413",
+"data": "2001-09-10",
+"gm": 1,
+"gv": 2,
+"m": "Örebro SK",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047414",
+"data": "2001-09-11",
+"gm": 1,
+"gv": 3,
+"m": "Malmö FF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047415",
+"data": "2001-09-16",
+"gm": 2,
+"gv": 3,
+"m": "Trelleborgs FF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047416",
+"data": "2001-09-16",
+"gm": 1,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047417",
+"data": "2001-09-16",
+"gm": 2,
+"gv": 6,
+"m": "BK Häcken",
+"v": "Örebro SK"
+},
+{
+"id": "4047418",
+"data": "2001-09-17",
+"gm": 0,
+"gv": 0,
+"m": "IFK Norrköping",
+"v": "Örgryte IS"
+},
+{
+"id": "4047419",
+"data": "2001-09-17",
+"gm": 4,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Malmö FF"
+},
+{
+"id": "4047420",
+"data": "2001-09-19",
+"gm": 1,
+"gv": 2,
+"m": "Djurgårdens IF",
+"v": "AIK"
+},
+{
+"id": "4047421",
+"data": "2001-10-10",
+"gm": 1,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Halmstads BK"
+},
+{
+"id": "4047422",
+"data": "2001-09-23",
+"gm": 3,
+"gv": 0,
+"m": "GIF Sundsvall",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047423",
+"data": "2001-09-23",
+"gm": 1,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047424",
+"data": "2001-09-24",
+"gm": 2,
+"gv": 2,
+"m": "Malmö FF",
+"v": "BK Häcken"
+},
+{
+"id": "4047425",
+"data": "2001-09-24",
+"gm": 5,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047426",
+"data": "2001-09-24",
+"gm": 1,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047427",
+"data": "2001-09-24",
+"gm": 0,
+"gv": 3,
+"m": "Örebro SK",
+"v": "Hammarby IF"
+},
+{
+"id": "4047428",
+"data": "2001-09-25",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047429",
+"data": "2001-09-30",
+"gm": 0,
+"gv": 3,
+"m": "Trelleborgs FF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047430",
+"data": "2001-09-30",
+"gm": 1,
+"gv": 6,
+"m": "BK Häcken",
+"v": "AIK"
+},
+{
+"id": "4047431",
+"data": "2001-09-30",
+"gm": 4,
+"gv": 1,
+"m": "Örebro SK",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047432",
+"data": "2001-10-01",
+"gm": 0,
+"gv": 3,
+"m": "IFK Norrköping",
+"v": "Halmstads BK"
+},
+{
+"id": "4047433",
+"data": "2001-10-01",
+"gm": 1,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Örgryte IS"
+},
+{
+"id": "4047434",
+"data": "2001-10-01",
+"gm": 4,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Malmö FF"
+},
+{
+"id": "4047435",
+"data": "2001-10-02",
+"gm": 1,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047436",
+"data": "2001-10-14",
+"gm": 0,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047437",
+"data": "2001-10-14",
+"gm": 0,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047438",
+"data": "2001-10-14",
+"gm": 2,
+"gv": 0,
+"m": "Örgryte IS",
+"v": "BK Häcken"
+},
+{
+"id": "4047439",
+"data": "2001-10-15",
+"gm": 1,
+"gv": 0,
+"m": "GIF Sundsvall",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047440",
+"data": "2001-10-15",
+"gm": 1,
+"gv": 3,
+"m": "Malmö FF",
+"v": "Örebro SK"
+},
+{
+"id": "4047441",
+"data": "2001-10-15",
+"gm": 2,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047442",
+"data": "2001-10-15",
+"gm": 5,
+"gv": 2,
+"m": "AIK",
+"v": "Hammarby IF"
+},
+{
+"id": "4047443",
+"data": "2001-10-21",
+"gm": 5,
+"gv": 0,
+"m": "IFK Norrköping",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047444",
+"data": "2001-10-21",
+"gm": 3,
+"gv": 2,
+"m": "Hammarby IF",
+"v": "Örgryte IS"
+},
+{
+"id": "4047445",
+"data": "2001-10-21",
+"gm": 2,
+"gv": 1,
+"m": "BK Häcken",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047446",
+"data": "2001-10-22",
+"gm": 3,
+"gv": 1,
+"m": "Malmö FF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047447",
+"data": "2001-10-22",
+"gm": 3,
+"gv": 2,
+"m": "Djurgårdens IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047448",
+"data": "2001-10-22",
+"gm": 1,
+"gv": 2,
+"m": "Örebro SK",
+"v": "AIK"
+},
+{
+"id": "4047449",
+"data": "2001-10-23",
+"gm": 2,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Halmstads BK"
+},
+{
+"id": "4047450",
+"data": "2001-10-27",
+"gm": 0,
+"gv": 3,
+"m": "Trelleborgs FF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4047451",
+"data": "2001-10-27",
+"gm": 1,
+"gv": 0,
+"m": "GIF Sundsvall",
+"v": "Hammarby IF"
+},
+{
+"id": "4047452",
+"data": "2001-10-27",
+"gm": 3,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047453",
+"data": "2001-10-27",
+"gm": 2,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "BK Häcken"
+},
+{
+"id": "4047454",
+"data": "2001-10-27",
+"gm": 1,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047455",
+"data": "2001-10-27",
+"gm": 2,
+"gv": 0,
+"m": "AIK",
+"v": "Malmö FF"
+},
+{
+"id": "4047456",
+"data": "2001-10-27",
+"gm": 1,
+"gv": 0,
+"m": "Örgryte IS",
+"v": "Örebro SK"
+}
+]

@@ -1,0 +1,1733 @@
+{
+"url": "https://www.transfermarkt.com/1-hnl/gesamtspielplan/wettbewerb/KR1/saison_id/2005",
+"jogos": [
+{
+"rodada": 1,
+"data": "2005-07-20",
+"mandante": "NK Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 3,
+"gv": 1,
+"id": "52315"
+},
+{
+"rodada": 1,
+"data": "2005-07-20",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Osijek",
+"gm": 6,
+"gv": 0,
+"id": "52316"
+},
+{
+"rodada": 1,
+"data": "2005-07-20",
+"mandante": "NK Kamen Ingrad Velika",
+"visitante": "NK Varteks Varazdin",
+"gm": 0,
+"gv": 1,
+"id": "52317"
+},
+{
+"rodada": 1,
+"data": "2005-07-23",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 4,
+"id": "52318"
+},
+{
+"rodada": 1,
+"data": "2005-07-23",
+"mandante": "NK Medjimurje Cakovec",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 2,
+"id": "1184694"
+},
+{
+"rodada": 1,
+"data": "2005-07-23",
+"mandante": "HNK Rijeka",
+"visitante": "NK Pula Staro Cesko",
+"gm": 2,
+"gv": 2,
+"id": "52320"
+},
+{
+"rodada": 2,
+"data": "2005-07-30",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Kamen Ingrad Velika",
+"gm": 1,
+"gv": 1,
+"id": "52321"
+},
+{
+"rodada": 2,
+"data": "2005-07-30",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Pula Staro Cesko",
+"gm": 2,
+"gv": 0,
+"id": "52322"
+},
+{
+"rodada": 2,
+"data": "2005-07-30",
+"mandante": "NK Osijek",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "52324"
+},
+{
+"rodada": 2,
+"data": "2005-07-30",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 4,
+"gv": 1,
+"id": "52325"
+},
+{
+"rodada": 2,
+"data": "2005-07-30",
+"mandante": "NK Varteks Varazdin",
+"visitante": "NK Medjimurje Cakovec",
+"gm": 3,
+"gv": 2,
+"id": "1185041"
+},
+{
+"rodada": 2,
+"data": "2005-07-30",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Zagreb",
+"gm": 3,
+"gv": 1,
+"id": "52326"
+},
+{
+"rodada": 3,
+"data": "2005-08-06",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 0,
+"id": "52327"
+},
+{
+"rodada": 3,
+"data": "2005-08-06",
+"mandante": "NK Pula Staro Cesko",
+"visitante": "NK Varteks Varazdin",
+"gm": 0,
+"gv": 2,
+"id": "52329"
+},
+{
+"rodada": 3,
+"data": "2005-08-06",
+"mandante": "NK Zagreb",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 1,
+"id": "52330"
+},
+{
+"rodada": 3,
+"data": "2005-08-06",
+"mandante": "NK Medjimurje Cakovec",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 0,
+"id": "1185042"
+},
+{
+"rodada": 3,
+"data": "2005-08-06",
+"mandante": "NK Kamen Ingrad Velika",
+"visitante": "HNK Hajduk Split",
+"gm": 2,
+"gv": 1,
+"id": "52331"
+},
+{
+"rodada": 3,
+"data": "2005-08-06",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 5,
+"gv": 1,
+"id": "52332"
+},
+{
+"rodada": 4,
+"data": "2005-08-13",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Pula Staro Cesko",
+"gm": 1,
+"gv": 1,
+"id": "52333"
+},
+{
+"rodada": 4,
+"data": "2005-08-13",
+"mandante": "NK Zagreb",
+"visitante": "NK Kamen Ingrad Velika",
+"gm": 2,
+"gv": 1,
+"id": "52334"
+},
+{
+"rodada": 4,
+"data": "2005-08-13",
+"mandante": "NK Varteks Varazdin",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 4,
+"gv": 0,
+"id": "52335"
+},
+{
+"rodada": 4,
+"data": "2005-08-13",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Medjimurje Cakovec",
+"gm": 1,
+"gv": 0,
+"id": "1185043"
+},
+{
+"rodada": 4,
+"data": "2005-08-14",
+"mandante": "NK Inter Zapresic",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 6,
+"id": "52337"
+},
+{
+"rodada": 4,
+"data": "2005-08-14",
+"mandante": "NK Osijek",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 1,
+"id": "52338"
+},
+{
+"rodada": 5,
+"data": "2005-08-20",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 0,
+"id": "52339"
+},
+{
+"rodada": 5,
+"data": "2005-08-20",
+"mandante": "NK Pula Staro Cesko",
+"visitante": "HNK Hajduk Split",
+"gm": 2,
+"gv": 0,
+"id": "52341"
+},
+{
+"rodada": 5,
+"data": "2005-08-20",
+"mandante": "NK Medjimurje Cakovec",
+"visitante": "NK Zagreb",
+"gm": 0,
+"gv": 0,
+"id": "1185044"
+},
+{
+"rodada": 5,
+"data": "2005-08-20",
+"mandante": "HNK Rijeka",
+"visitante": "NK Inter Zapresic",
+"gm": 0,
+"gv": 0,
+"id": "52342"
+},
+{
+"rodada": 5,
+"data": "2005-08-20",
+"mandante": "NK Kamen Ingrad Velika",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 0,
+"id": "52343"
+},
+{
+"rodada": 5,
+"data": "2005-08-20",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Varteks Varazdin",
+"gm": 1,
+"gv": 0,
+"id": "52344"
+},
+{
+"rodada": 6,
+"data": "2005-08-27",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 2,
+"id": "52345"
+},
+{
+"rodada": 6,
+"data": "2005-08-27",
+"mandante": "NK Zagreb",
+"visitante": "NK Pula Staro Cesko",
+"gm": 2,
+"gv": 0,
+"id": "52346"
+},
+{
+"rodada": 6,
+"data": "2005-08-27",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 1,
+"gv": 1,
+"id": "52347"
+},
+{
+"rodada": 6,
+"data": "2005-08-27",
+"mandante": "NK Kamen Ingrad Velika",
+"visitante": "NK Medjimurje Cakovec",
+"gm": 2,
+"gv": 2,
+"id": "1185045"
+},
+{
+"rodada": 6,
+"data": "2005-08-28",
+"mandante": "NK Varteks Varazdin",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 4,
+"id": "52349"
+},
+{
+"rodada": 6,
+"data": "2005-08-28",
+"mandante": "NK Osijek",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 0,
+"id": "52350"
+},
+{
+"rodada": 7,
+"data": "2005-09-10",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "52351"
+},
+{
+"rodada": 7,
+"data": "2005-09-10",
+"mandante": "NK Pula Staro Cesko",
+"visitante": "NK Kamen Ingrad Velika",
+"gm": 1,
+"gv": 2,
+"id": "52353"
+},
+{
+"rodada": 7,
+"data": "2005-09-10",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Varteks Varazdin",
+"gm": 1,
+"gv": 2,
+"id": "52354"
+},
+{
+"rodada": 7,
+"data": "2005-09-10",
+"mandante": "NK Medjimurje Cakovec",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 0,
+"id": "1185046"
+},
+{
+"rodada": 7,
+"data": "2005-09-10",
+"mandante": "HNK Rijeka",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 4,
+"gv": 2,
+"id": "52355"
+},
+{
+"rodada": 7,
+"data": "2005-09-11",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 0,
+"id": "52356"
+},
+{
+"rodada": 8,
+"data": "2005-09-17",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Inter Zapresic",
+"gm": 3,
+"gv": 0,
+"id": "52358"
+},
+{
+"rodada": 8,
+"data": "2005-09-17",
+"mandante": "NK Medjimurje Cakovec",
+"visitante": "NK Pula Staro Cesko",
+"gm": 2,
+"gv": 0,
+"id": "1185047"
+},
+{
+"rodada": 8,
+"data": "2005-09-17",
+"mandante": "NK Osijek",
+"visitante": "NK Varteks Varazdin",
+"gm": 2,
+"gv": 0,
+"id": "52359"
+},
+{
+"rodada": 8,
+"data": "2005-09-17",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 1,
+"id": "52360"
+},
+{
+"rodada": 8,
+"data": "2005-09-17",
+"mandante": "NK Kamen Ingrad Velika",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 2,
+"gv": 0,
+"id": "52361"
+},
+{
+"rodada": 8,
+"data": "2005-09-18",
+"mandante": "NK Zagreb",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 4,
+"id": "52362"
+},
+{
+"rodada": 9,
+"data": "2005-09-24",
+"mandante": "NK Pula Staro Cesko",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 2,
+"id": "52364"
+},
+{
+"rodada": 9,
+"data": "2005-09-24",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Hajduk Split",
+"gm": 2,
+"gv": 2,
+"id": "52365"
+},
+{
+"rodada": 9,
+"data": "2005-09-24",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Medjimurje Cakovec",
+"gm": 0,
+"gv": 2,
+"id": "1185048"
+},
+{
+"rodada": 9,
+"data": "2005-09-24",
+"mandante": "NK Varteks Varazdin",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 2,
+"id": "52366"
+},
+{
+"rodada": 9,
+"data": "2005-09-24",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Kamen Ingrad Velika",
+"gm": 5,
+"gv": 0,
+"id": "52367"
+},
+{
+"rodada": 9,
+"data": "2005-09-24",
+"mandante": "HNK Rijeka",
+"visitante": "NK Zagreb",
+"gm": 0,
+"gv": 0,
+"id": "52368"
+},
+{
+"rodada": 10,
+"data": "2005-10-01",
+"mandante": "NK Pula Staro Cesko",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 2,
+"gv": 3,
+"id": "52370"
+},
+{
+"rodada": 10,
+"data": "2005-10-01",
+"mandante": "NK Zagreb",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 0,
+"id": "52371"
+},
+{
+"rodada": 10,
+"data": "2005-10-01",
+"mandante": "NK Medjimurje Cakovec",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 5,
+"id": "1185049"
+},
+{
+"rodada": 10,
+"data": "2005-10-01",
+"mandante": "NK Osijek",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 4,
+"gv": 2,
+"id": "52372"
+},
+{
+"rodada": 10,
+"data": "2005-10-01",
+"mandante": "NK Kamen Ingrad Velika",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 1,
+"id": "52373"
+},
+{
+"rodada": 10,
+"data": "2005-10-01",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Varteks Varazdin",
+"gm": 3,
+"gv": 0,
+"id": "52374"
+},
+{
+"rodada": 11,
+"data": "2005-10-15",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Osijek",
+"gm": 3,
+"gv": 1,
+"id": "52375"
+},
+{
+"rodada": 11,
+"data": "2005-10-15",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 0,
+"id": "52377"
+},
+{
+"rodada": 11,
+"data": "2005-10-15",
+"mandante": "HNK Rijeka",
+"visitante": "NK Medjimurje Cakovec",
+"gm": 4,
+"gv": 1,
+"id": "1185050"
+},
+{
+"rodada": 11,
+"data": "2005-10-15",
+"mandante": "NK Varteks Varazdin",
+"visitante": "NK Zagreb",
+"gm": 3,
+"gv": 1,
+"id": "52378"
+},
+{
+"rodada": 11,
+"data": "2005-10-15",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Pula Staro Cesko",
+"gm": 1,
+"gv": 0,
+"id": "52379"
+},
+{
+"rodada": 11,
+"data": "2005-10-15",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Kamen Ingrad Velika",
+"gm": 0,
+"gv": 0,
+"id": "52380"
+},
+{
+"rodada": 12,
+"data": "2005-10-22",
+"mandante": "NK Pula Staro Cesko",
+"visitante": "HNK Rijeka",
+"gm": 3,
+"gv": 0,
+"id": "52381"
+},
+{
+"rodada": 12,
+"data": "2005-10-22",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "52382"
+},
+{
+"rodada": 12,
+"data": "2005-10-22",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 1,
+"gv": 0,
+"id": "52383"
+},
+{
+"rodada": 12,
+"data": "2005-10-22",
+"mandante": "NK Varteks Varazdin",
+"visitante": "NK Kamen Ingrad Velika",
+"gm": 1,
+"gv": 3,
+"id": "52384"
+},
+{
+"rodada": 12,
+"data": "2005-10-22",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Medjimurje Cakovec",
+"gm": 1,
+"gv": 3,
+"id": "1185051"
+},
+{
+"rodada": 12,
+"data": "2005-10-22",
+"mandante": "NK Osijek",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 1,
+"id": "52386"
+},
+{
+"rodada": 13,
+"data": "2005-10-26",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "HNK Rijeka",
+"gm": 4,
+"gv": 0,
+"id": "52387"
+},
+{
+"rodada": 13,
+"data": "2005-10-26",
+"mandante": "NK Pula Staro Cesko",
+"visitante": "NK Inter Zapresic",
+"gm": 3,
+"gv": 0,
+"id": "52389"
+},
+{
+"rodada": 13,
+"data": "2005-10-26",
+"mandante": "NK Zagreb",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 2,
+"id": "52390"
+},
+{
+"rodada": 13,
+"data": "2005-10-26",
+"mandante": "NK Medjimurje Cakovec",
+"visitante": "NK Varteks Varazdin",
+"gm": 1,
+"gv": 4,
+"id": "1185052"
+},
+{
+"rodada": 13,
+"data": "2005-10-26",
+"mandante": "NK Kamen Ingrad Velika",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 0,
+"gv": 0,
+"id": "52391"
+},
+{
+"rodada": 13,
+"data": "2005-10-26",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Osijek",
+"gm": 3,
+"gv": 1,
+"id": "52392"
+},
+{
+"rodada": 14,
+"data": "2005-10-29",
+"mandante": "NK Varteks Varazdin",
+"visitante": "NK Pula Staro Cesko",
+"gm": 2,
+"gv": 0,
+"id": "52394"
+},
+{
+"rodada": 14,
+"data": "2005-10-29",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Medjimurje Cakovec",
+"gm": 1,
+"gv": 1,
+"id": "1185053"
+},
+{
+"rodada": 14,
+"data": "2005-10-29",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 1,
+"gv": 0,
+"id": "52395"
+},
+{
+"rodada": 14,
+"data": "2005-10-29",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Kamen Ingrad Velika",
+"gm": 1,
+"gv": 2,
+"id": "52396"
+},
+{
+"rodada": 14,
+"data": "2005-10-29",
+"mandante": "NK Osijek",
+"visitante": "NK Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "52397"
+},
+{
+"rodada": 14,
+"data": "2005-10-29",
+"mandante": "HNK Rijeka",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 1,
+"id": "52398"
+},
+{
+"rodada": 15,
+"data": "2005-11-05",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Varteks Varazdin",
+"gm": 1,
+"gv": 0,
+"id": "52399"
+},
+{
+"rodada": 15,
+"data": "2005-11-05",
+"mandante": "NK Pula Staro Cesko",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 0,
+"id": "52401"
+},
+{
+"rodada": 15,
+"data": "2005-11-05",
+"mandante": "NK Medjimurje Cakovec",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 1,
+"id": "1185054"
+},
+{
+"rodada": 15,
+"data": "2005-11-05",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Inter Zapresic",
+"gm": 0,
+"gv": 0,
+"id": "52402"
+},
+{
+"rodada": 15,
+"data": "2005-11-05",
+"mandante": "NK Kamen Ingrad Velika",
+"visitante": "NK Zagreb",
+"gm": 1,
+"gv": 2,
+"id": "52403"
+},
+{
+"rodada": 15,
+"data": "2005-11-05",
+"mandante": "HNK Rijeka",
+"visitante": "NK Osijek",
+"gm": 4,
+"gv": 1,
+"id": "52404"
+},
+{
+"rodada": 16,
+"data": "2005-11-19",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 4,
+"gv": 2,
+"id": "52405"
+},
+{
+"rodada": 16,
+"data": "2005-11-19",
+"mandante": "NK Zagreb",
+"visitante": "NK Medjimurje Cakovec",
+"gm": 1,
+"gv": 0,
+"id": "1185055"
+},
+{
+"rodada": 16,
+"data": "2005-11-19",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 2,
+"id": "52407"
+},
+{
+"rodada": 16,
+"data": "2005-11-19",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Pula Staro Cesko",
+"gm": 1,
+"gv": 1,
+"id": "52408"
+},
+{
+"rodada": 16,
+"data": "2005-11-19",
+"mandante": "NK Osijek",
+"visitante": "NK Kamen Ingrad Velika",
+"gm": 1,
+"gv": 0,
+"id": "52409"
+},
+{
+"rodada": 16,
+"data": "2005-11-20",
+"mandante": "NK Varteks Varazdin",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 2,
+"gv": 5,
+"id": "52410"
+},
+{
+"rodada": 17,
+"data": "2005-11-26",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 0,
+"id": "52411"
+},
+{
+"rodada": 17,
+"data": "2005-11-26",
+"mandante": "NK Pula Staro Cesko",
+"visitante": "NK Zagreb",
+"gm": 2,
+"gv": 0,
+"id": "52413"
+},
+{
+"rodada": 17,
+"data": "2005-11-26",
+"mandante": "NK Medjimurje Cakovec",
+"visitante": "NK Kamen Ingrad Velika",
+"gm": 0,
+"gv": 3,
+"id": "1185056"
+},
+{
+"rodada": 17,
+"data": "2005-11-26",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 3,
+"id": "52414"
+},
+{
+"rodada": 17,
+"data": "2005-11-26",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 4,
+"gv": 1,
+"id": "52415"
+},
+{
+"rodada": 17,
+"data": "2005-11-26",
+"mandante": "HNK Rijeka",
+"visitante": "NK Varteks Varazdin",
+"gm": 3,
+"gv": 1,
+"id": "52416"
+},
+{
+"rodada": 18,
+"data": "2005-12-03",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 3,
+"id": "52417"
+},
+{
+"rodada": 18,
+"data": "2005-12-03",
+"mandante": "NK Varteks Varazdin",
+"visitante": "NK Inter Zapresic",
+"gm": 2,
+"gv": 0,
+"id": "52418"
+},
+{
+"rodada": 18,
+"data": "2005-12-03",
+"mandante": "NK Zagreb",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 1,
+"gv": 0,
+"id": "52419"
+},
+{
+"rodada": 18,
+"data": "2005-12-03",
+"mandante": "NK Kamen Ingrad Velika",
+"visitante": "NK Pula Staro Cesko",
+"gm": 2,
+"gv": 1,
+"id": "52420"
+},
+{
+"rodada": 18,
+"data": "2005-12-03",
+"mandante": "NK Osijek",
+"visitante": "NK Medjimurje Cakovec",
+"gm": 1,
+"gv": 1,
+"id": "1185057"
+},
+{
+"rodada": 18,
+"data": "2006-02-12",
+"mandante": "HNK Hajduk Split",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 1,
+"id": "52422"
+},
+{
+"rodada": 19,
+"data": "2006-02-17",
+"mandante": "NK Inter Zapresic",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 1,
+"id": "52423"
+},
+{
+"rodada": 19,
+"data": "2006-02-18",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Kamen Ingrad Velika",
+"gm": 1,
+"gv": 1,
+"id": "52424"
+},
+{
+"rodada": 19,
+"data": "2006-02-18",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Zagreb",
+"gm": 4,
+"gv": 1,
+"id": "52425"
+},
+{
+"rodada": 19,
+"data": "2006-02-18",
+"mandante": "NK Varteks Varazdin",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 1,
+"id": "52427"
+},
+{
+"rodada": 19,
+"data": "2006-02-18",
+"mandante": "NK Pula Staro Cesko",
+"visitante": "NK Medjimurje Cakovec",
+"gm": 4,
+"gv": 0,
+"id": "1185058"
+},
+{
+"rodada": 19,
+"data": "2006-02-18",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 0,
+"id": "52428"
+},
+{
+"rodada": 20,
+"data": "2006-02-25",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Inter Zapresic",
+"gm": 3,
+"gv": 2,
+"id": "52429"
+},
+{
+"rodada": 20,
+"data": "2006-02-25",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Varteks Varazdin",
+"gm": 4,
+"gv": 3,
+"id": "52430"
+},
+{
+"rodada": 20,
+"data": "2006-02-25",
+"mandante": "NK Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 2,
+"gv": 0,
+"id": "52431"
+},
+{
+"rodada": 20,
+"data": "2006-02-25",
+"mandante": "NK Medjimurje Cakovec",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 3,
+"gv": 3,
+"id": "1185059"
+},
+{
+"rodada": 20,
+"data": "2006-02-25",
+"mandante": "NK Osijek",
+"visitante": "NK Pula Staro Cesko",
+"gm": 1,
+"gv": 0,
+"id": "52433"
+},
+{
+"rodada": 20,
+"data": "2006-02-25",
+"mandante": "NK Kamen Ingrad Velika",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 5,
+"id": "52434"
+},
+{
+"rodada": 21,
+"data": "2006-03-04",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Osijek",
+"gm": 3,
+"gv": 1,
+"id": "52435"
+},
+{
+"rodada": 21,
+"data": "2006-03-04",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Pula Staro Cesko",
+"gm": 0,
+"gv": 2,
+"id": "52436"
+},
+{
+"rodada": 21,
+"data": "2006-03-04",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "52437"
+},
+{
+"rodada": 21,
+"data": "2006-03-04",
+"mandante": "HNK Rijeka",
+"visitante": "NK Kamen Ingrad Velika",
+"gm": 3,
+"gv": 1,
+"id": "52439"
+},
+{
+"rodada": 21,
+"data": "2006-03-04",
+"mandante": "NK Varteks Varazdin",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 1,
+"id": "52440"
+},
+{
+"rodada": 21,
+"data": "2006-03-04",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Medjimurje Cakovec",
+"gm": 3,
+"gv": 0,
+"id": "1185060"
+},
+{
+"rodada": 22,
+"data": "2006-03-11",
+"mandante": "HNK Hajduk Split",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 1,
+"id": "52441"
+},
+{
+"rodada": 22,
+"data": "2006-03-11",
+"mandante": "NK Kamen Ingrad Velika",
+"visitante": "NK Inter Zapresic",
+"gm": 0,
+"gv": 1,
+"id": "52442"
+},
+{
+"rodada": 22,
+"data": "2006-03-11",
+"mandante": "NK Osijek",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 1,
+"gv": 1,
+"id": "52444"
+},
+{
+"rodada": 22,
+"data": "2006-03-11",
+"mandante": "NK Pula Staro Cesko",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 2,
+"gv": 1,
+"id": "52445"
+},
+{
+"rodada": 22,
+"data": "2006-03-11",
+"mandante": "NK Zagreb",
+"visitante": "NK Varteks Varazdin",
+"gm": 0,
+"gv": 1,
+"id": "52446"
+},
+{
+"rodada": 22,
+"data": "2006-03-11",
+"mandante": "NK Medjimurje Cakovec",
+"visitante": "HNK Rijeka",
+"gm": 2,
+"gv": 4,
+"id": "1185061"
+},
+{
+"rodada": 23,
+"data": "2006-03-18",
+"mandante": "NK Osijek",
+"visitante": "NK Varteks Varazdin",
+"gm": 0,
+"gv": 2,
+"id": "52468"
+},
+{
+"rodada": 23,
+"data": "2006-03-18",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 1,
+"id": "52469"
+},
+{
+"rodada": 23,
+"data": "2006-03-18",
+"mandante": "NK Pula Staro Cesko",
+"visitante": "NK Medjimurje Cakovec",
+"gm": 1,
+"gv": 0,
+"id": "52470"
+},
+{
+"rodada": 23,
+"data": "2006-03-18",
+"mandante": "NK Zagreb",
+"visitante": "NK Inter Zapresic",
+"gm": 3,
+"gv": 1,
+"id": "52471"
+},
+{
+"rodada": 23,
+"data": "2006-03-18",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Kamen Ingrad Velika",
+"gm": 2,
+"gv": 0,
+"id": "52472"
+},
+{
+"rodada": 23,
+"data": "2006-03-18",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 1,
+"id": "52474"
+},
+{
+"rodada": 24,
+"data": "2006-03-24",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 4,
+"gv": 3,
+"id": "52477"
+},
+{
+"rodada": 24,
+"data": "2006-03-25",
+"mandante": "NK Medjimurje Cakovec",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 3,
+"gv": 4,
+"id": "52475"
+},
+{
+"rodada": 24,
+"data": "2006-03-25",
+"mandante": "NK Pula Staro Cesko",
+"visitante": "NK Zagreb",
+"gm": 4,
+"gv": 1,
+"id": "52476"
+},
+{
+"rodada": 24,
+"data": "2006-03-25",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Osijek",
+"gm": 3,
+"gv": 0,
+"id": "52478"
+},
+{
+"rodada": 24,
+"data": "2006-03-25",
+"mandante": "NK Kamen Ingrad Velika",
+"visitante": "NK Varteks Varazdin",
+"gm": 0,
+"gv": 1,
+"id": "52479"
+},
+{
+"rodada": 24,
+"data": "2006-03-25",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 2,
+"id": "52480"
+},
+{
+"rodada": 25,
+"data": "2006-04-01",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Pula Staro Cesko",
+"gm": 0,
+"gv": 0,
+"id": "52481"
+},
+{
+"rodada": 25,
+"data": "2006-04-01",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 1,
+"id": "52482"
+},
+{
+"rodada": 25,
+"data": "2006-04-01",
+"mandante": "NK Zagreb",
+"visitante": "NK Medjimurje Cakovec",
+"gm": 1,
+"gv": 0,
+"id": "52483"
+},
+{
+"rodada": 25,
+"data": "2006-04-01",
+"mandante": "NK Varteks Varazdin",
+"visitante": "HNK Hajduk Split",
+"gm": 2,
+"gv": 0,
+"id": "52484"
+},
+{
+"rodada": 25,
+"data": "2006-04-01",
+"mandante": "HNK Rijeka",
+"visitante": "NK Kamen Ingrad Velika",
+"gm": 3,
+"gv": 0,
+"id": "52486"
+},
+{
+"rodada": 25,
+"data": "2006-04-02",
+"mandante": "NK Osijek",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 0,
+"id": "52485"
+},
+{
+"rodada": 26,
+"data": "2006-04-08",
+"mandante": "NK Medjimurje Cakovec",
+"visitante": "NK Inter Zapresic",
+"gm": 2,
+"gv": 2,
+"id": "52487"
+},
+{
+"rodada": 26,
+"data": "2006-04-08",
+"mandante": "NK Pula Staro Cesko",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 0,
+"id": "52488"
+},
+{
+"rodada": 26,
+"data": "2006-04-08",
+"mandante": "NK Zagreb",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 0,
+"gv": 0,
+"id": "52489"
+},
+{
+"rodada": 26,
+"data": "2006-04-08",
+"mandante": "NK Kamen Ingrad Velika",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 0,
+"id": "52491"
+},
+{
+"rodada": 26,
+"data": "2006-04-08",
+"mandante": "HNK Rijeka",
+"visitante": "NK Osijek",
+"gm": 3,
+"gv": 1,
+"id": "52492"
+},
+{
+"rodada": 26,
+"data": "2006-04-08",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Varteks Varazdin",
+"gm": 2,
+"gv": 1,
+"id": "52490"
+},
+{
+"rodada": 27,
+"data": "2006-04-15",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Medjimurje Cakovec",
+"gm": 0,
+"gv": 0,
+"id": "52493"
+},
+{
+"rodada": 27,
+"data": "2006-04-15",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Zagreb",
+"gm": 3,
+"gv": 0,
+"id": "52494"
+},
+{
+"rodada": 27,
+"data": "2006-04-15",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Pula Staro Cesko",
+"gm": 1,
+"gv": 4,
+"id": "52495"
+},
+{
+"rodada": 27,
+"data": "2006-04-15",
+"mandante": "NK Varteks Varazdin",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 0,
+"id": "52496"
+},
+{
+"rodada": 27,
+"data": "2006-04-15",
+"mandante": "HNK Hajduk Split",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "52497"
+},
+{
+"rodada": 27,
+"data": "2006-04-15",
+"mandante": "NK Osijek",
+"visitante": "NK Kamen Ingrad Velika",
+"gm": 1,
+"gv": 0,
+"id": "52498"
+},
+{
+"rodada": 28,
+"data": "2006-04-22",
+"mandante": "NK Varteks Varazdin",
+"visitante": "NK Osijek",
+"gm": 3,
+"gv": 0,
+"id": "52499"
+},
+{
+"rodada": 28,
+"data": "2006-04-22",
+"mandante": "NK Medjimurje Cakovec",
+"visitante": "NK Pula Staro Cesko",
+"gm": 2,
+"gv": 0,
+"id": "52500"
+},
+{
+"rodada": 28,
+"data": "2006-04-22",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 1,
+"gv": 0,
+"id": "52501"
+},
+{
+"rodada": 28,
+"data": "2006-04-22",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "52502"
+},
+{
+"rodada": 28,
+"data": "2006-04-22",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 4,
+"id": "52503"
+},
+{
+"rodada": 28,
+"data": "2006-04-22",
+"mandante": "NK Kamen Ingrad Velika",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 3,
+"id": "52504"
+},
+{
+"rodada": 29,
+"data": "2006-04-29",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 1,
+"id": "52505"
+},
+{
+"rodada": 29,
+"data": "2006-04-29",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Medjimurje Cakovec",
+"gm": 0,
+"gv": 0,
+"id": "52506"
+},
+{
+"rodada": 29,
+"data": "2006-04-29",
+"mandante": "NK Zagreb",
+"visitante": "NK Pula Staro Cesko",
+"gm": 1,
+"gv": 0,
+"id": "52507"
+},
+{
+"rodada": 29,
+"data": "2006-04-29",
+"mandante": "NK Varteks Varazdin",
+"visitante": "NK Kamen Ingrad Velika",
+"gm": 1,
+"gv": 2,
+"id": "52508"
+},
+{
+"rodada": 29,
+"data": "2006-04-29",
+"mandante": "NK Osijek",
+"visitante": "HNK Hajduk Split",
+"gm": 2,
+"gv": 1,
+"id": "52509"
+},
+{
+"rodada": 29,
+"data": "2006-04-29",
+"mandante": "HNK Rijeka",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 2,
+"gv": 2,
+"id": "52510"
+},
+{
+"rodada": 30,
+"data": "2006-05-06",
+"mandante": "NK Medjimurje Cakovec",
+"visitante": "NK Zagreb",
+"gm": 2,
+"gv": 0,
+"id": "52511"
+},
+{
+"rodada": 30,
+"data": "2006-05-06",
+"mandante": "NK Pula Staro Cesko",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 0,
+"gv": 2,
+"id": "52512"
+},
+{
+"rodada": 30,
+"data": "2006-05-06",
+"mandante": "NK Inter Zapresic",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 2,
+"id": "52513"
+},
+{
+"rodada": 30,
+"data": "2006-05-06",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 0,
+"id": "52514"
+},
+{
+"rodada": 30,
+"data": "2006-05-06",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Varteks Varazdin",
+"gm": 2,
+"gv": 2,
+"id": "52515"
+},
+{
+"rodada": 30,
+"data": "2006-05-06",
+"mandante": "NK Kamen Ingrad Velika",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 0,
+"id": "52516"
+},
+{
+"rodada": 31,
+"data": "2006-05-10",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Kamen Ingrad Velika",
+"gm": 2,
+"gv": 0,
+"id": "52517"
+},
+{
+"rodada": 31,
+"data": "2006-05-10",
+"mandante": "NK Osijek",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 0,
+"id": "52518"
+},
+{
+"rodada": 31,
+"data": "2006-05-10",
+"mandante": "NK Varteks Varazdin",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 3,
+"gv": 5,
+"id": "52519"
+},
+{
+"rodada": 31,
+"data": "2006-05-10",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "52520"
+},
+{
+"rodada": 31,
+"data": "2006-05-10",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Pula Staro Cesko",
+"gm": 1,
+"gv": 0,
+"id": "52521"
+},
+{
+"rodada": 31,
+"data": "2006-05-10",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Medjimurje Cakovec",
+"gm": 0,
+"gv": 1,
+"id": "52522"
+},
+{
+"rodada": 32,
+"data": "2006-05-13",
+"mandante": "NK Pula Staro Cesko",
+"visitante": "NK Inter Zapresic",
+"gm": 2,
+"gv": 1,
+"id": "52524"
+},
+{
+"rodada": 32,
+"data": "2006-05-13",
+"mandante": "NK Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 0,
+"gv": 3,
+"id": "52525"
+},
+{
+"rodada": 32,
+"data": "2006-05-13",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 0,
+"id": "52526"
+},
+{
+"rodada": 32,
+"data": "2006-05-13",
+"mandante": "NK Kamen Ingrad Velika",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 2,
+"id": "52527"
+},
+{
+"rodada": 32,
+"data": "2006-05-13",
+"mandante": "NK Medjimurje Cakovec",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 4,
+"gv": 0,
+"id": "4375246"
+},
+{
+"rodada": 32,
+"data": "2006-05-13",
+"mandante": "HNK Rijeka",
+"visitante": "NK Varteks Varazdin",
+"gm": 2,
+"gv": 1,
+"id": "52473"
+}
+]
+}

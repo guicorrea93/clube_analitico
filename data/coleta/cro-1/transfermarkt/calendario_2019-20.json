@@ -1,0 +1,1625 @@
+{
+"url": "https://www.transfermarkt.com/1-hnl/gesamtspielplan/wettbewerb/KR1/saison_id/2019",
+"jogos": [
+{
+"rodada": 1,
+"data": "2019-07-19",
+"mandante": "NK Osijek",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 0,
+"id": "3207172"
+},
+{
+"rodada": 1,
+"data": "2019-07-19",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 3,
+"gv": 0,
+"id": "3207173"
+},
+{
+"rodada": 1,
+"data": "2019-07-20",
+"mandante": "HNK Rijeka",
+"visitante": "NK Varazdin",
+"gm": 2,
+"gv": 1,
+"id": "3207174"
+},
+{
+"rodada": 1,
+"data": "2019-07-20",
+"mandante": "HNK Gorica",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 1,
+"id": "3207171"
+},
+{
+"rodada": 1,
+"data": "2019-07-21",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Istra 1961",
+"gm": 2,
+"gv": 0,
+"id": "3207175"
+},
+{
+"rodada": 2,
+"data": "2019-07-26",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Istra 1961",
+"gm": 0,
+"gv": 2,
+"id": "3225032"
+},
+{
+"rodada": 2,
+"data": "2019-07-27",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 3,
+"id": "3225035"
+},
+{
+"rodada": 2,
+"data": "2019-07-27",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 1,
+"id": "3225034"
+},
+{
+"rodada": 2,
+"data": "2019-07-28",
+"mandante": "HNK Gorica",
+"visitante": "NK Osijek",
+"gm": 3,
+"gv": 1,
+"id": "3225036"
+},
+{
+"rodada": 2,
+"data": "2019-07-28",
+"mandante": "NK Varazdin",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 3,
+"id": "3225033"
+},
+{
+"rodada": 3,
+"data": "2019-08-02",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Gorica",
+"gm": 3,
+"gv": 1,
+"id": "3230346"
+},
+{
+"rodada": 3,
+"data": "2019-08-03",
+"mandante": "NK Istra 1961",
+"visitante": "NK Varazdin",
+"gm": 3,
+"gv": 1,
+"id": "3230349"
+},
+{
+"rodada": 3,
+"data": "2019-08-03",
+"mandante": "HNK Rijeka",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 3,
+"gv": 1,
+"id": "3230347"
+},
+{
+"rodada": 3,
+"data": "2019-08-04",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 3,
+"gv": 0,
+"id": "3230348"
+},
+{
+"rodada": 3,
+"data": "2019-08-04",
+"mandante": "NK Osijek",
+"visitante": "NK Inter Zapresic",
+"gm": 3,
+"gv": 1,
+"id": "3230345"
+},
+{
+"rodada": 4,
+"data": "2019-08-09",
+"mandante": "NK Osijek",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 0,
+"id": "3238515"
+},
+{
+"rodada": 4,
+"data": "2019-08-10",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Varazdin",
+"gm": 2,
+"gv": 2,
+"id": "3238511"
+},
+{
+"rodada": 4,
+"data": "2019-08-10",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Istra 1961",
+"gm": 4,
+"gv": 1,
+"id": "3238512"
+},
+{
+"rodada": 4,
+"data": "2019-08-11",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Hajduk Split",
+"gm": 2,
+"gv": 1,
+"id": "3238513"
+},
+{
+"rodada": 4,
+"data": "2019-08-11",
+"mandante": "HNK Gorica",
+"visitante": "HNK Rijeka",
+"gm": 2,
+"gv": 0,
+"id": "3238514"
+},
+{
+"rodada": 5,
+"data": "2019-08-16",
+"mandante": "NK Inter Zapresic",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 2,
+"id": "3243087"
+},
+{
+"rodada": 5,
+"data": "2019-08-17",
+"mandante": "NK Varazdin",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "3240369"
+},
+{
+"rodada": 5,
+"data": "2019-08-17",
+"mandante": "NK Istra 1961",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 3,
+"id": "3240368"
+},
+{
+"rodada": 5,
+"data": "2019-08-18",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Gorica",
+"gm": 3,
+"gv": 0,
+"id": "3240367"
+},
+{
+"rodada": 5,
+"data": "2019-08-18",
+"mandante": "HNK Rijeka",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 1,
+"id": "3240366"
+},
+{
+"rodada": 6,
+"data": "2019-08-24",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Varazdin",
+"gm": 1,
+"gv": 1,
+"id": "3244985"
+},
+{
+"rodada": 6,
+"data": "2019-08-24",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 2,
+"id": "3244984"
+},
+{
+"rodada": 6,
+"data": "2019-08-25",
+"mandante": "HNK Gorica",
+"visitante": "NK Istra 1961",
+"gm": 1,
+"gv": 1,
+"id": "3244986"
+},
+{
+"rodada": 6,
+"data": "2019-08-25",
+"mandante": "NK Osijek",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 0,
+"id": "3244987"
+},
+{
+"rodada": 6,
+"data": "2019-12-18",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 3,
+"gv": 0,
+"id": "3244988"
+},
+{
+"rodada": 7,
+"data": "2019-08-30",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 6,
+"gv": 1,
+"id": "3251160"
+},
+{
+"rodada": 7,
+"data": "2019-08-31",
+"mandante": "HNK Hajduk Split",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "3251157"
+},
+{
+"rodada": 7,
+"data": "2019-08-31",
+"mandante": "NK Istra 1961",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 0,
+"id": "3251158"
+},
+{
+"rodada": 7,
+"data": "2019-09-01",
+"mandante": "NK Varazdin",
+"visitante": "HNK Gorica",
+"gm": 1,
+"gv": 3,
+"id": "3251159"
+},
+{
+"rodada": 7,
+"data": "2019-09-01",
+"mandante": "HNK Rijeka",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 1,
+"id": "3251156"
+},
+{
+"rodada": 8,
+"data": "2019-09-13",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Istra 1961",
+"gm": 1,
+"gv": 0,
+"id": "3257614"
+},
+{
+"rodada": 8,
+"data": "2019-09-14",
+"mandante": "NK Inter Zapresic",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 3,
+"gv": 1,
+"id": "3257611"
+},
+{
+"rodada": 8,
+"data": "2019-09-14",
+"mandante": "HNK Gorica",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 0,
+"gv": 0,
+"id": "3257612"
+},
+{
+"rodada": 8,
+"data": "2019-09-15",
+"mandante": "NK Osijek",
+"visitante": "NK Varazdin",
+"gm": 2,
+"gv": 2,
+"id": "3257613"
+},
+{
+"rodada": 8,
+"data": "2019-09-15",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 1,
+"id": "3257615"
+},
+{
+"rodada": 9,
+"data": "2019-09-20",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 1,
+"id": "3259700"
+},
+{
+"rodada": 9,
+"data": "2019-09-21",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Gorica",
+"gm": 2,
+"gv": 0,
+"id": "3259701"
+},
+{
+"rodada": 9,
+"data": "2019-09-21",
+"mandante": "NK Varazdin",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "3259699"
+},
+{
+"rodada": 9,
+"data": "2019-09-22",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Inter Zapresic",
+"gm": 3,
+"gv": 1,
+"id": "3259697"
+},
+{
+"rodada": 9,
+"data": "2019-09-22",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 3,
+"id": "3259698"
+},
+{
+"rodada": 10,
+"data": "2019-09-27",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 4,
+"id": "3264258"
+},
+{
+"rodada": 10,
+"data": "2019-09-28",
+"mandante": "NK Varazdin",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 2,
+"id": "3264259"
+},
+{
+"rodada": 10,
+"data": "2019-09-28",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 4,
+"id": "3264257"
+},
+{
+"rodada": 10,
+"data": "2019-09-29",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Gorica",
+"gm": 0,
+"gv": 2,
+"id": "3264256"
+},
+{
+"rodada": 10,
+"data": "2019-09-29",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 1,
+"id": "3264260"
+},
+{
+"rodada": 11,
+"data": "2019-10-04",
+"mandante": "NK Istra 1961",
+"visitante": "NK Inter Zapresic",
+"gm": 2,
+"gv": 2,
+"id": "3265530"
+},
+{
+"rodada": 11,
+"data": "2019-10-05",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Varazdin",
+"gm": 2,
+"gv": 0,
+"id": "3265531"
+},
+{
+"rodada": 11,
+"data": "2019-10-05",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 0,
+"id": "3265533"
+},
+{
+"rodada": 11,
+"data": "2019-10-05",
+"mandante": "NK Osijek",
+"visitante": "HNK Gorica",
+"gm": 2,
+"gv": 1,
+"id": "3265534"
+},
+{
+"rodada": 11,
+"data": "2019-10-06",
+"mandante": "HNK Rijeka",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "3265532"
+},
+{
+"rodada": 12,
+"data": "2019-10-18",
+"mandante": "HNK Gorica",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 2,
+"gv": 4,
+"id": "3269883"
+},
+{
+"rodada": 12,
+"data": "2019-10-19",
+"mandante": "NK Varazdin",
+"visitante": "NK Istra 1961",
+"gm": 1,
+"gv": 0,
+"id": "3269886"
+},
+{
+"rodada": 12,
+"data": "2019-10-19",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 2,
+"id": "3269884"
+},
+{
+"rodada": 12,
+"data": "2019-10-20",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Osijek",
+"gm": 3,
+"gv": 3,
+"id": "3269882"
+},
+{
+"rodada": 12,
+"data": "2019-10-20",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 0,
+"id": "3269885"
+},
+{
+"rodada": 13,
+"data": "2019-10-25",
+"mandante": "NK Varazdin",
+"visitante": "NK Inter Zapresic",
+"gm": 0,
+"gv": 1,
+"id": "3274476"
+},
+{
+"rodada": 13,
+"data": "2019-10-26",
+"mandante": "HNK Hajduk Split",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 0,
+"id": "3274478"
+},
+{
+"rodada": 13,
+"data": "2019-10-26",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Gorica",
+"gm": 1,
+"gv": 2,
+"id": "3274479"
+},
+{
+"rodada": 13,
+"data": "2019-10-27",
+"mandante": "NK Istra 1961",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 0,
+"gv": 2,
+"id": "3274477"
+},
+{
+"rodada": 13,
+"data": "2019-10-27",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 0,
+"id": "3274480"
+},
+{
+"rodada": 14,
+"data": "2019-11-02",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 0,
+"id": "3276337"
+},
+{
+"rodada": 14,
+"data": "2019-11-02",
+"mandante": "HNK Gorica",
+"visitante": "HNK Hajduk Split",
+"gm": 2,
+"gv": 1,
+"id": "3276339"
+},
+{
+"rodada": 14,
+"data": "2019-11-03",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Istra 1961",
+"gm": 0,
+"gv": 0,
+"id": "3276340"
+},
+{
+"rodada": 14,
+"data": "2019-11-03",
+"mandante": "NK Osijek",
+"visitante": "HNK Rijeka",
+"gm": 3,
+"gv": 2,
+"id": "3276338"
+},
+{
+"rodada": 14,
+"data": "2019-11-04",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Varazdin",
+"gm": 2,
+"gv": 1,
+"id": "3276341"
+},
+{
+"rodada": 15,
+"data": "2019-11-08",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Gorica",
+"gm": 2,
+"gv": 2,
+"id": "3279796"
+},
+{
+"rodada": 15,
+"data": "2019-11-09",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Inter Zapresic",
+"gm": 3,
+"gv": 1,
+"id": "3279794"
+},
+{
+"rodada": 15,
+"data": "2019-11-09",
+"mandante": "NK Varazdin",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 0,
+"gv": 0,
+"id": "3279795"
+},
+{
+"rodada": 15,
+"data": "2019-11-10",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Osijek",
+"gm": 3,
+"gv": 2,
+"id": "3279797"
+},
+{
+"rodada": 15,
+"data": "2019-11-10",
+"mandante": "HNK Rijeka",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 5,
+"id": "3279798"
+},
+{
+"rodada": 16,
+"data": "2019-11-22",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 1,
+"id": "3280881"
+},
+{
+"rodada": 16,
+"data": "2019-11-23",
+"mandante": "HNK Gorica",
+"visitante": "NK Varazdin",
+"gm": 1,
+"gv": 0,
+"id": "3280883"
+},
+{
+"rodada": 16,
+"data": "2019-11-23",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "3280884"
+},
+{
+"rodada": 16,
+"data": "2019-11-24",
+"mandante": "NK Osijek",
+"visitante": "NK Istra 1961",
+"gm": 1,
+"gv": 0,
+"id": "3280882"
+},
+{
+"rodada": 16,
+"data": "2019-11-24",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 4,
+"id": "3280880"
+},
+{
+"rodada": 17,
+"data": "2019-11-29",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Inter Zapresic",
+"gm": 3,
+"gv": 0,
+"id": "3285043"
+},
+{
+"rodada": 17,
+"data": "2019-11-29",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Gorica",
+"gm": 4,
+"gv": 0,
+"id": "3285044"
+},
+{
+"rodada": 17,
+"data": "2019-11-30",
+"mandante": "NK Varazdin",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 1,
+"id": "3285045"
+},
+{
+"rodada": 17,
+"data": "2019-11-30",
+"mandante": "NK Istra 1961",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 2,
+"id": "3285046"
+},
+{
+"rodada": 17,
+"data": "2019-12-01",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 4,
+"id": "3285047"
+},
+{
+"rodada": 18,
+"data": "2019-12-06",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Varazdin",
+"gm": 1,
+"gv": 0,
+"id": "3268282"
+},
+{
+"rodada": 18,
+"data": "2019-12-07",
+"mandante": "HNK Gorica",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 0,
+"id": "3268283"
+},
+{
+"rodada": 18,
+"data": "2019-12-07",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 1,
+"id": "3268286"
+},
+{
+"rodada": 18,
+"data": "2019-12-08",
+"mandante": "NK Osijek",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 4,
+"gv": 0,
+"id": "3268284"
+},
+{
+"rodada": 18,
+"data": "2019-12-08",
+"mandante": "HNK Rijeka",
+"visitante": "NK Istra 1961",
+"gm": 2,
+"gv": 0,
+"id": "3268285"
+},
+{
+"rodada": 19,
+"data": "2019-12-13",
+"mandante": "HNK Gorica",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 1,
+"id": "3285054"
+},
+{
+"rodada": 19,
+"data": "2019-12-14",
+"mandante": "HNK Rijeka",
+"visitante": "NK Varazdin",
+"gm": 3,
+"gv": 1,
+"id": "3285056"
+},
+{
+"rodada": 19,
+"data": "2019-12-14",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "3285055"
+},
+{
+"rodada": 19,
+"data": "2019-12-15",
+"mandante": "NK Osijek",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 3,
+"gv": 2,
+"id": "3285057"
+},
+{
+"rodada": 19,
+"data": "2019-12-15",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Istra 1961",
+"gm": 2,
+"gv": 1,
+"id": "3285058"
+},
+{
+"rodada": 20,
+"data": "2020-01-31",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Istra 1961",
+"gm": 2,
+"gv": 0,
+"id": "3290461"
+},
+{
+"rodada": 20,
+"data": "2020-02-01",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 2,
+"gv": 1,
+"id": "3290463"
+},
+{
+"rodada": 20,
+"data": "2020-02-01",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 2,
+"id": "3290464"
+},
+{
+"rodada": 20,
+"data": "2020-02-02",
+"mandante": "NK Varazdin",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 3,
+"id": "3290462"
+},
+{
+"rodada": 20,
+"data": "2020-02-02",
+"mandante": "HNK Gorica",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 0,
+"id": "3290465"
+},
+{
+"rodada": 21,
+"data": "2020-02-07",
+"mandante": "NK Istra 1961",
+"visitante": "NK Varazdin",
+"gm": 1,
+"gv": 0,
+"id": "3313816"
+},
+{
+"rodada": 21,
+"data": "2020-02-08",
+"mandante": "NK Osijek",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 1,
+"id": "3313812"
+},
+{
+"rodada": 21,
+"data": "2020-02-08",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "3313815"
+},
+{
+"rodada": 21,
+"data": "2020-02-09",
+"mandante": "HNK Rijeka",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 0,
+"id": "3313814"
+},
+{
+"rodada": 21,
+"data": "2020-02-09",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Gorica",
+"gm": 2,
+"gv": 0,
+"id": "3313813"
+},
+{
+"rodada": 22,
+"data": "2020-02-14",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Istra 1961",
+"gm": 2,
+"gv": 0,
+"id": "3319966"
+},
+{
+"rodada": 22,
+"data": "2020-02-15",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Varazdin",
+"gm": 1,
+"gv": 2,
+"id": "3319965"
+},
+{
+"rodada": 22,
+"data": "2020-02-15",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Hajduk Split",
+"gm": 2,
+"gv": 1,
+"id": "3319967"
+},
+{
+"rodada": 22,
+"data": "2020-02-16",
+"mandante": "NK Osijek",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "3319969"
+},
+{
+"rodada": 22,
+"data": "2020-02-16",
+"mandante": "HNK Gorica",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 0,
+"id": "3319968"
+},
+{
+"rodada": 23,
+"data": "2020-02-21",
+"mandante": "NK Varazdin",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 0,
+"gv": 2,
+"id": "3324383"
+},
+{
+"rodada": 23,
+"data": "2020-02-22",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Gorica",
+"gm": 6,
+"gv": 0,
+"id": "3324381"
+},
+{
+"rodada": 23,
+"data": "2020-02-22",
+"mandante": "HNK Rijeka",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 0,
+"id": "3324380"
+},
+{
+"rodada": 23,
+"data": "2020-02-23",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Inter Zapresic",
+"gm": 3,
+"gv": 2,
+"id": "3324379"
+},
+{
+"rodada": 23,
+"data": "2020-02-23",
+"mandante": "NK Istra 1961",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 1,
+"id": "3324382"
+},
+{
+"rodada": 24,
+"data": "2020-02-27",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 0,
+"gv": 2,
+"id": "3327161"
+},
+{
+"rodada": 24,
+"data": "2020-02-28",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Varazdin",
+"gm": 0,
+"gv": 0,
+"id": "3327162"
+},
+{
+"rodada": 24,
+"data": "2020-02-28",
+"mandante": "HNK Gorica",
+"visitante": "NK Istra 1961",
+"gm": 3,
+"gv": 0,
+"id": "3327163"
+},
+{
+"rodada": 24,
+"data": "2020-02-29",
+"mandante": "NK Osijek",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 0,
+"id": "3327164"
+},
+{
+"rodada": 24,
+"data": "2020-02-29",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 4,
+"gv": 0,
+"id": "3327165"
+},
+{
+"rodada": 25,
+"data": "2020-03-03",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 3,
+"gv": 0,
+"id": "3329343"
+},
+{
+"rodada": 25,
+"data": "2020-03-03",
+"mandante": "HNK Rijeka",
+"visitante": "NK Inter Zapresic",
+"gm": 4,
+"gv": 1,
+"id": "3329339"
+},
+{
+"rodada": 25,
+"data": "2020-03-04",
+"mandante": "NK Istra 1961",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 0,
+"id": "3329341"
+},
+{
+"rodada": 25,
+"data": "2020-03-04",
+"mandante": "NK Varazdin",
+"visitante": "HNK Gorica",
+"gm": 2,
+"gv": 2,
+"id": "3329342"
+},
+{
+"rodada": 25,
+"data": "2020-03-04",
+"mandante": "HNK Hajduk Split",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 2,
+"id": "3329340"
+},
+{
+"rodada": 26,
+"data": "2020-03-07",
+"mandante": "NK Inter Zapresic",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 0,
+"gv": 2,
+"id": "3331239"
+},
+{
+"rodada": 26,
+"data": "2020-03-07",
+"mandante": "NK Osijek",
+"visitante": "NK Varazdin",
+"gm": 2,
+"gv": 0,
+"id": "3331241"
+},
+{
+"rodada": 26,
+"data": "2020-03-08",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Istra 1961",
+"gm": 2,
+"gv": 0,
+"id": "3331242"
+},
+{
+"rodada": 26,
+"data": "2020-03-08",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Hajduk Split",
+"gm": 2,
+"gv": 0,
+"id": "3331243"
+},
+{
+"rodada": 26,
+"data": "2020-03-09",
+"mandante": "HNK Gorica",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 3,
+"id": "3331240"
+},
+{
+"rodada": 27,
+"data": "2020-06-05",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Inter Zapresic",
+"gm": 2,
+"gv": 1,
+"id": "3381099"
+},
+{
+"rodada": 27,
+"data": "2020-06-06",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Gorica",
+"gm": 0,
+"gv": 0,
+"id": "3381103"
+},
+{
+"rodada": 27,
+"data": "2020-06-06",
+"mandante": "NK Varazdin",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 3,
+"id": "3381101"
+},
+{
+"rodada": 27,
+"data": "2020-06-07",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 3,
+"id": "3381100"
+},
+{
+"rodada": 27,
+"data": "2020-06-07",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 1,
+"id": "3381102"
+},
+{
+"rodada": 28,
+"data": "2020-06-11",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Gorica",
+"gm": 0,
+"gv": 3,
+"id": "3382971"
+},
+{
+"rodada": 28,
+"data": "2020-06-11",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 1,
+"id": "3382975"
+},
+{
+"rodada": 28,
+"data": "2020-06-12",
+"mandante": "NK Varazdin",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 0,
+"id": "3382974"
+},
+{
+"rodada": 28,
+"data": "2020-06-12",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "3382973"
+},
+{
+"rodada": 28,
+"data": "2020-06-13",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 0,
+"id": "3382972"
+},
+{
+"rodada": 29,
+"data": "2020-06-16",
+"mandante": "NK Istra 1961",
+"visitante": "NK Inter Zapresic",
+"gm": 2,
+"gv": 0,
+"id": "3384429"
+},
+{
+"rodada": 29,
+"data": "2020-06-16",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Varazdin",
+"gm": 2,
+"gv": 3,
+"id": "3384430"
+},
+{
+"rodada": 29,
+"data": "2020-06-16",
+"mandante": "HNK Rijeka",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 2,
+"gv": 2,
+"id": "3384431"
+},
+{
+"rodada": 29,
+"data": "2020-06-17",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 3,
+"gv": 2,
+"id": "3384432"
+},
+{
+"rodada": 29,
+"data": "2020-06-17",
+"mandante": "NK Osijek",
+"visitante": "HNK Gorica",
+"gm": 2,
+"gv": 1,
+"id": "3384433"
+},
+{
+"rodada": 30,
+"data": "2020-06-20",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 1,
+"id": "3386120"
+},
+{
+"rodada": 30,
+"data": "2020-06-20",
+"mandante": "HNK Gorica",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 0,
+"id": "3386121"
+},
+{
+"rodada": 30,
+"data": "2020-06-20",
+"mandante": "NK Varazdin",
+"visitante": "NK Istra 1961",
+"gm": 3,
+"gv": 0,
+"id": "3386124"
+},
+{
+"rodada": 30,
+"data": "2020-06-21",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 0,
+"id": "3386122"
+},
+{
+"rodada": 30,
+"data": "2020-06-21",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Hajduk Split",
+"gm": 3,
+"gv": 2,
+"id": "3386123"
+},
+{
+"rodada": 31,
+"data": "2020-06-25",
+"mandante": "NK Istra 1961",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "3387568"
+},
+{
+"rodada": 31,
+"data": "2020-06-25",
+"mandante": "NK Varazdin",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 0,
+"id": "3387567"
+},
+{
+"rodada": 31,
+"data": "2020-06-26",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Gorica",
+"gm": 1,
+"gv": 2,
+"id": "3387570"
+},
+{
+"rodada": 31,
+"data": "2020-06-26",
+"mandante": "HNK Hajduk Split",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 1,
+"id": "3387569"
+},
+{
+"rodada": 31,
+"data": "2020-06-27",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 0,
+"id": "3387571"
+},
+{
+"rodada": 32,
+"data": "2020-06-30",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Istra 1961",
+"gm": 3,
+"gv": 0,
+"id": "3388718"
+},
+{
+"rodada": 32,
+"data": "2020-06-30",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Varazdin",
+"gm": 2,
+"gv": 0,
+"id": "3388719"
+},
+{
+"rodada": 32,
+"data": "2020-06-30",
+"mandante": "HNK Gorica",
+"visitante": "HNK Hajduk Split",
+"gm": 3,
+"gv": 1,
+"id": "3388717"
+},
+{
+"rodada": 32,
+"data": "2020-07-01",
+"mandante": "NK Inter Zapresic",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 1,
+"id": "3388715"
+},
+{
+"rodada": 32,
+"data": "2020-07-01",
+"mandante": "NK Osijek",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 0,
+"id": "3388716"
+},
+{
+"rodada": 33,
+"data": "2020-07-04",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Gorica",
+"gm": 2,
+"gv": 2,
+"id": "3390436"
+},
+{
+"rodada": 33,
+"data": "2020-07-04",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Inter Zapresic",
+"gm": 3,
+"gv": 1,
+"id": "3390434"
+},
+{
+"rodada": 33,
+"data": "2020-07-04",
+"mandante": "NK Varazdin",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 0,
+"id": "3390435"
+},
+{
+"rodada": 33,
+"data": "2020-07-05",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 1,
+"id": "3390437"
+},
+{
+"rodada": 33,
+"data": "2020-07-05",
+"mandante": "HNK Rijeka",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 2,
+"gv": 0,
+"id": "3390438"
+},
+{
+"rodada": 34,
+"data": "2020-07-10",
+"mandante": "HNK Gorica",
+"visitante": "NK Varazdin",
+"gm": 0,
+"gv": 1,
+"id": "3391665"
+},
+{
+"rodada": 34,
+"data": "2020-07-11",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 1,
+"id": "3391662"
+},
+{
+"rodada": 34,
+"data": "2020-07-11",
+"mandante": "NK Osijek",
+"visitante": "NK Istra 1961",
+"gm": 2,
+"gv": 0,
+"id": "3391664"
+},
+{
+"rodada": 34,
+"data": "2020-07-12",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "3391666"
+},
+{
+"rodada": 34,
+"data": "2020-07-12",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Hajduk Split",
+"gm": 2,
+"gv": 3,
+"id": "3391663"
+},
+{
+"rodada": 35,
+"data": "2020-07-17",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Inter Zapresic",
+"gm": 3,
+"gv": 1,
+"id": "3395334"
+},
+{
+"rodada": 35,
+"data": "2020-07-18",
+"mandante": "NK Varazdin",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 0,
+"id": "3395336"
+},
+{
+"rodada": 35,
+"data": "2020-07-18",
+"mandante": "NK Istra 1961",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 0,
+"id": "3395337"
+},
+{
+"rodada": 35,
+"data": "2020-07-19",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Gorica",
+"gm": 1,
+"gv": 1,
+"id": "3395335"
+},
+{
+"rodada": 35,
+"data": "2020-07-19",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Rijeka",
+"gm": 2,
+"gv": 3,
+"id": "3395338"
+},
+{
+"rodada": 36,
+"data": "2020-07-24",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Varazdin",
+"gm": 2,
+"gv": 0,
+"id": "3400577"
+},
+{
+"rodada": 36,
+"data": "2020-07-24",
+"mandante": "HNK Gorica",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 0,
+"gv": 0,
+"id": "3400579"
+},
+{
+"rodada": 36,
+"data": "2020-07-25",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 4,
+"id": "3400575"
+},
+{
+"rodada": 36,
+"data": "2020-07-25",
+"mandante": "HNK Rijeka",
+"visitante": "NK Istra 1961",
+"gm": 4,
+"gv": 2,
+"id": "3400576"
+},
+{
+"rodada": 36,
+"data": "2020-07-25",
+"mandante": "NK Osijek",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 2,
+"id": "3400578"
+}
+]
+}

@@ -857,8 +857,31 @@ def main() -> None:
     import antigo as _antigo   # era antiga: a lista da Wikipédia turca, onde a RSSSF não tem (TUR1-008)
     ja = {x["temporada"] for x in tab["artilheiros"]}
     tab["artilheiros"] += [x for x in _antigo.artilheiros_tr(ocorr) if x["temporada"] not in ja]
+    consertar_nomes(tab)
     gravar(PACOTE, COMPETICAO, tab)
     relatorio(linhas_rel, ocorr, tab, mapa_espn, criterios)
+
+
+# RC5-131: nome de jogador da ESPN com a entidade HTML sem decodificar, e a letra depois dela em maiúscula
+# ("&#304;Brahim Akda&#287;" = İbrahim Akdağ, tr.wikipedia "İbrahim Akdağ"; "Muammer Sar&#305;Kaya" = Muammer Sarıkaya).
+# Depois da troca, a grafia certa quando a ESPN também trocou letras: nome -> (grafia, fonte)
+NOMES_QUEBRADOS = {
+    "Mehmet Göktüğ Bakirbaş": ("Mehmet Göktuğ Bakırbaş", "tr.wikipedia \"Göktuğ Bakırbaş\" (Mehmet Göktuğ Bakırbaş, "
+                                                          "d. 1996, İzmir; Göztepe)"),
+}
+
+
+def consertar_nome(n: str | None) -> str | None:
+    if n and "&" in n:
+        n = re.sub(r"(&#?\w+;)([A-Z])(?=[a-z])", lambda m: m.group(1) + m.group(2).lower(), n)
+        n = __import__("html").unescape(n)
+    return NOMES_QUEBRADOS.get(n, (n,))[0] if n else n
+
+
+def consertar_nomes(tab) -> None:
+    for t in ("gols", "cartoes", "artilheiros"):
+        for l in tab.get(t) or []:
+            l["jogador"] = consertar_nome(l.get("jogador"))
 
 
 def gravar_partidas(a: int, jogos: list[dict], tab, _) -> tuple[int, int]:

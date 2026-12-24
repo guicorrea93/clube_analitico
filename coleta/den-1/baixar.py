@@ -118,6 +118,11 @@ def wiki() -> None:
     if not arq.exists():
         arq.parent.mkdir(parents=True, exist_ok=True)
         arq.write_text(wikitexto("da", "Topscorere i Danmarksturneringen i fodbold", espera=2.0), encoding="utf-8")
+    # 3ª fonte para os 27 gols do Søren Andersen em 1956/57 (DEN1-003): o artigo da temporada e o do jogador
+    for t in ("1. division 1956-57 (fodbold)", "Søren Andersen (fodboldspiller, født 1937)"):
+        arq = DADOS / "wikipedia-da" / f"{t.replace(' ', '_')}.wiki"
+        if not arq.exists():
+            arq.write_text(wikitexto("da", t, espera=3.0), encoding="utf-8")
 
 
 def ogol(faixa: str | None = None) -> None:

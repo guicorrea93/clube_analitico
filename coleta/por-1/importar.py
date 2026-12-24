@@ -932,6 +932,7 @@ def main() -> None:
         tab["clubes"].append({"clube": clubes.exibicao(c), "regiao": None, "cidade": cidade, "pais": pais, "nomes_fonte": nf})
     tab["paises"] = []
     tab["artilheiros"] = artilheiros(ocorr)
+    consertar_nomes(tab)
     gravar(PACOTE, COMPETICAO, tab)
     relatorio(linhas_rel, ocorr, tab, mapa_espn, criterios)
 
@@ -986,6 +987,26 @@ def artilheiros(ocorr) -> list[dict]:
     for a in faltam:
         ocorr[a].append("artilheiro: a lista da RSSSF não traz esta temporada")
     return res
+
+
+# RC5-131: nome de jogador da ESPN em UTF-8 lido como latin-1 ("Cristian SuÃ¡rez" = Cristian Suárez, Olhanense 2010/11) ou
+# com a entidade HTML sem decodificar (como no tur-1 e no gre-1)
+def consertar_nome(n: str | None) -> str | None:
+    if n and "&" in n:
+        n = re.sub(r"(&#?\w+;)([A-Z])(?=[a-z])", lambda m: m.group(1) + m.group(2).lower(), n)
+        n = html.unescape(n)
+    if n and re.search(r"[ÂÃ][\x80-\xbf]", n):
+        try:
+            n = n.encode("latin-1").decode("utf-8")
+        except (UnicodeEncodeError, UnicodeDecodeError):
+            pass
+    return n
+
+
+def consertar_nomes(tab) -> None:
+    for t in ("gols", "cartoes", "artilheiros"):
+        for l in tab.get(t) or []:
+            l["jogador"] = consertar_nome(l.get("jogador"))
 
 
 def relatorio(linhas, ocorr, tab, mapa_espn, criterios) -> None:

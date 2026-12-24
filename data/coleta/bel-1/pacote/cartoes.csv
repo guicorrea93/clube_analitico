@@ -2115,7 +2115,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0005,Charleroi,Majid Oulmers,43,,amarelo,ESPN
 2008-0005,Westerlo,Stef Wils,56,,amarelo,ESPN
 2008-0005,Westerlo,Gunther Vanaudenaerde,86,,amarelo,ESPN
-2008-0006,Zulte Waregem,M'Baye Leye,42,,amarelo,ESPN
+2008-0006,Zulte Waregem,Mbaye Leye,42,,amarelo,ESPN
 2008-0006,Lokeren,Moussa Mazzou,42,,amarelo,ESPN
 2008-0006,Zulte Waregem,Loris Reina,45,,amarelo,ESPN
 2008-0006,Lokeren,Frederic Dupre,48,,amarelo,ESPN
@@ -2433,7 +2433,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0081,Club Brugge,Gertjan Demets,2,,amarelo,ESPN
 2008-0081,Zulte Waregem,Bart Buysse,57,,amarelo,ESPN
 2008-0081,Club Brugge,Jeroen Simaeys,63,,amarelo,ESPN
-2008-0081,Zulte Waregem,M'Baye Leye,69,,amarelo,ESPN
+2008-0081,Zulte Waregem,Mbaye Leye,69,,amarelo,ESPN
 2008-0081,Club Brugge,Karel Geraerts,90,,amarelo,ESPN
 2008-0082,Charleroi,Geoffrey Mujangi Bia,23,,amarelo,ESPN
 2008-0082,Standard Liège,Adama Sarr,42,,amarelo,ESPN
@@ -2475,7 +2475,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0091,Zulte Waregem,Stijn Minne,26,,amarelo,ESPN
 2008-0091,Zulte Waregem,Ludwin Vannieuwenhuyse,56,,amarelo,ESPN
 2008-0091,Cercle Brugge,Anthony Portier,71,,amarelo,ESPN
-2008-0091,Zulte Waregem,M'Baye Leye,80,,amarelo,ESPN
+2008-0091,Zulte Waregem,Mbaye Leye,80,,amarelo,ESPN
 2008-0092,Lokeren,Ertan Demiri,43,,amarelo,ESPN
 2008-0092,Lokeren,Moussa Mazzou,54,,amarelo,ESPN
 2008-0092,Anderlecht,Jelle Van Damme,57,,amarelo,ESPN
@@ -2644,7 +2644,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0133,Genk,Logan Bailly,79,,amarelo,ESPN
 2008-0134,Lokeren,Olivier Doll,0,,amarelo,ESPN
 2008-0134,Lokeren,Hassan El Mouataz,0,,amarelo,ESPN
-2008-0134,Lokeren,Marcel M' Bayo,0,,amarelo,ESPN
+2008-0134,Lokeren,Marcel Mbayo,0,,amarelo,ESPN
 2008-0134,Lokeren,Kilian Overmeire,0,,amarelo,ESPN
 2008-0134,Club Brugge,Elrio Van Heerden,0,,amarelo,ESPN
 2008-0135,KV Mechelen,Maxim Biset,19,,amarelo,ESPN
@@ -2680,7 +2680,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0143,Roeselare,Jurgen Sierens,41,,vermelho,ESPN
 2008-0143,Roeselare,Stefan Tanghe,87,,amarelo,ESPN
 2008-0144,Zulte Waregem,Ludwin Vannieuwenhuyse,68,,amarelo,ESPN
-2008-0144,Zulte Waregem,M'Baye Leye,70,,amarelo,ESPN
+2008-0144,Zulte Waregem,Mbaye Leye,70,,amarelo,ESPN
 2008-0144,Zulte Waregem,Kevin Roelandts,88,,amarelo,ESPN
 2008-0144,Kortrijk,Jo Vermast,89,,amarelo,ESPN
 2008-0144,Zulte Waregem,Ludwin Vannieuwenhuyse,89,,vermelho,ESPN
@@ -3264,7 +3264,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0295,Lokeren,Mario Carevic,72,,amarelo,ESPN
 2008-0295,Dender,Eric Deflandre,72,,amarelo,ESPN
 2008-0295,Dender,Siebe Blondelle,76,,amarelo,ESPN
-2008-0295,Lokeren,Marcel M' Bayo,88,,amarelo,ESPN
+2008-0295,Lokeren,Marcel Mbayo,88,,amarelo,ESPN
 2008-0296,Tubize,Jason Vandelannoite,54,,amarelo,ESPN
 2008-0296,Tubize,Gregoire Neels,74,,amarelo,ESPN
 2008-0296,Mons,Mohamed Fadel Brahami,84,,amarelo,ESPN
@@ -3408,7 +3408,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0022,Charleroi,Habib Habibou,72,,amarelo,ESPN
 2009-0023,Lokeren,Mario Carevic,32,,amarelo,ESPN
 2009-0023,Gent,Randall Corrales Azofeifa,33,,amarelo,ESPN
-2009-0023,Lokeren,Marcel M' Bayo,34,,amarelo,ESPN
+2009-0023,Lokeren,Marcel Mbayo,34,,amarelo,ESPN
 2009-0023,Lokeren,Tshinyama Tsholola,36,,amarelo,ESPN
 2009-0023,Gent,Roberto Rosales,49,,amarelo,ESPN
 2009-0023,Lokeren,Sulejman Smajic,51,,amarelo,ESPN
@@ -3893,7 +3893,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0129,Gent,Milos Maric,54,,amarelo,ESPN
 2009-0129,Lokeren,Avi Strol,63,,amarelo,ESPN
 2009-0129,Lokeren,Yoav David Ziv,85,,amarelo,ESPN
-2009-0129,Lokeren,Marcel M' Bayo,89,,amarelo,ESPN
+2009-0129,Lokeren,Marcel Mbayo,89,,amarelo,ESPN
 2009-0130,Sint-Truiden,Mario Cantaluppi,35,,amarelo,ESPN
 2009-0132,Club Brugge,Ryan Donk,10,,amarelo,ESPN
 2009-0132,Club Brugge,Vadis Odjidja-Ofoe,55,,amarelo,ESPN
@@ -3945,7 +3945,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0142,Club Brugge,Michael Klukowski,22,,amarelo,ESPN
 2009-0142,Kortrijk,Nebosja Pavlovic,44,,amarelo,ESPN
 2009-0143,Lokeren,Mario Carevic,70,,vermelho,ESPN
-2009-0143,Lokeren,Marcel M' Bayo,90,,amarelo,ESPN
+2009-0143,Lokeren,Marcel Mbayo,90,,amarelo,ESPN
 2009-0144,Roeselare,Bram Vandenbussche,8,,amarelo,ESPN
 2009-0144,Roeselare,Jeremy Huyghebaert,11,,amarelo,ESPN
 2009-0144,Roeselare,Damir Mirvic,31,,amarelo,ESPN
@@ -3962,7 +3962,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0147,KV Mechelen,Julien Gorius,81,,amarelo,ESPN
 2009-0147,KV Mechelen,Guiseppe Rossini,89,,amarelo,ESPN
 2009-0148,Lokeren,Jugoslav Lazic,17,,amarelo,ESPN
-2009-0148,Lokeren,Marcel M' Bayo,24,,amarelo,ESPN
+2009-0148,Lokeren,Marcel Mbayo,24,,amarelo,ESPN
 2009-0148,Sint-Truiden,Peter Delorge,51,,amarelo,ESPN
 2009-0149,Cercle Brugge,Jelle Vossen,28,,amarelo,ESPN
 2009-0149,Germinal Beerschot,Bart Goor,55,,amarelo,ESPN
@@ -5567,7 +5567,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0074,Zulte Waregem,Joël Sami,66,,amarelo,ESPN
 2015-0074,Charleroi,Steeven Willems,73,,amarelo,ESPN
 2015-0074,Charleroi,Enes Saglik,75,,amarelo,ESPN
-2015-0074,Zulte Waregem,M'Baye Leye,90,,amarelo,ESPN
+2015-0074,Zulte Waregem,Mbaye Leye,90,,amarelo,ESPN
 2015-0075,OH Leuven,Romain Raynaud,12,,amarelo,ESPN
 2015-0075,Royal Excel Mouscron,Noe Dussene,12,,amarelo,ESPN
 2015-0075,Royal Excel Mouscron,David Hubert,16,,amarelo,ESPN
@@ -5616,8 +5616,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0087,Kortrijk,Tomislav Kis,41,,amarelo,ESPN
 2015-0087,Kortrijk,Elohim Rolland,59,,amarelo,ESPN
 2015-0088,Anderlecht,Imoh Ezekiel,13,,amarelo,ESPN
-2015-0088,Zulte Waregem,M'Baye Leye,45,1,amarelo,ESPN
-2015-0088,Zulte Waregem,M'Baye Leye,45,1,vermelho,ESPN
+2015-0088,Zulte Waregem,Mbaye Leye,45,1,amarelo,ESPN
+2015-0088,Zulte Waregem,Mbaye Leye,45,1,vermelho,ESPN
 2015-0088,Anderlecht,Steven Defour,59,,amarelo,ESPN
 2015-0088,Anderlecht,Andy Nájar,80,,amarelo,ESPN
 2015-0089,Royal Excel Mouscron,François Marquet,26,,amarelo,ESPN
@@ -5736,7 +5736,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0121,Westerlo,Kenneth Schuermans,67,,amarelo,ESPN
 2015-0121,Gent,Thomas Foket,74,,amarelo,ESPN
 2015-0122,Zulte Waregem,Jesper Jorgensen,17,,amarelo,ESPN
-2015-0122,Zulte Waregem,M'Baye Leye,51,,amarelo,ESPN
+2015-0122,Zulte Waregem,Mbaye Leye,51,,amarelo,ESPN
 2015-0122,Zulte Waregem,Mame Thiam,66,,amarelo,ESPN
 2015-0122,Club Brugge,Conceicao da Felipe Gedoz,78,,amarelo,ESPN
 2015-0123,Genk,Katuku Tsimanga,49,,amarelo,ESPN
@@ -6210,7 +6210,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0226,Sint-Truiden,Victorien Angban,71,,vermelho,ESPN
 2015-0227,Zulte Waregem,Stephen Buyl,28,,amarelo,ESPN
 2015-0227,Kortrijk,Nebosja Pavlovic,32,,amarelo,ESPN
-2015-0227,Zulte Waregem,M'Baye Leye,32,,amarelo,ESPN
+2015-0227,Zulte Waregem,Mbaye Leye,32,,amarelo,ESPN
 2015-0227,Zulte Waregem,Christophe Lepoint,45,1,amarelo,ESPN
 2015-0227,Zulte Waregem,Christophe Lepoint,55,,vermelho,ESPN
 2015-0227,Zulte Waregem,Souahilo Meïté,85,,vermelho,ESPN
@@ -6704,7 +6704,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0092,Westerlo,Michaël Heylen,69,,amarelo,ESPN
 2016-0092,Westerlo,Michaël Heylen,70,,amarelo,ESPN
 2016-0092,Westerlo,Khaleem Hyland,70,,vermelho,ESPN
-2016-0093,Kortrijk,Gertjan de Mets,22,,amarelo,ESPN
+2016-0093,Kortrijk,Gertjan Demets,22,,amarelo,ESPN
 2016-0093,Eupen,Henry Onyekuru,56,,amarelo,ESPN
 2016-0093,Eupen,Anthony Bassey,80,,amarelo,ESPN
 2016-0093,Kortrijk,Anthony Van Loo,85,,amarelo,ESPN
@@ -10950,7 +10950,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0086,Genk,Daniel Muñoz,58,,amarelo,ESPN
 2020-0086,Genk,Jere Uronen,65,,amarelo,ESPN
 2020-0086,Gent,Tim Kleindienst,73,,amarelo,ESPN
-2020-0087,Eupen,Konan N’Dri,70,,amarelo,ESPN
+2020-0087,Eupen,Konan N'Dri,70,,amarelo,ESPN
 2020-0087,Genk,Dries Wouters,81,,amarelo,ESPN
 2020-0087,Eupen,Edo Kayembe,90,1,amarelo,ESPN
 2020-0088,Beerschot,Tom Pietermaat,32,,amarelo,ESPN
@@ -11272,7 +11272,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0167,Zulte Waregem,Gianni Bruno,33,,amarelo,ESPN
 2020-0167,Zulte Waregem,Ibrahima Seck,56,,amarelo,ESPN
 2020-0167,Eupen,Menno Koch,60,,amarelo,ESPN
-2020-0167,Eupen,Konan N’Dri,80,,amarelo,ESPN
+2020-0167,Eupen,Konan N'Dri,80,,amarelo,ESPN
 2020-0167,Eupen,Smail Prevljak,86,,amarelo,ESPN
 2020-0168,Sint-Truiden,Mory Konaté,73,,amarelo,ESPN
 2020-0168,Sint-Truiden,Buatu,75,,amarelo,ESPN
@@ -11332,7 +11332,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0181,Eupen,Stef Peeters,40,,amarelo,ESPN
 2020-0181,Anderlecht,Timon Wellenreuther,41,,amarelo,ESPN
 2020-0181,Anderlecht,Matt Miazga,90,,amarelo,ESPN
-2020-0181,Eupen,Konan N’Dri,90,2,amarelo,ESPN
+2020-0181,Eupen,Konan N'Dri,90,2,amarelo,ESPN
 2020-0182,KV Mechelen,Rob Schoofs,30,,amarelo,ESPN
 2020-0182,Charleroi,Shamar Nicholson,46,,amarelo,ESPN
 2020-0183,Oostende,Jack Hendry,6,,amarelo,ESPN
@@ -11533,7 +11533,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0242,Eupen,Smail Prevljak,57,,amarelo,ESPN
 2020-0242,Waasland-Beveren,Alessandro Albanese,74,,amarelo,ESPN
 2020-0242,Waasland-Beveren,Sivert Heltne Nilsen,85,,amarelo,ESPN
-2020-0242,Eupen,Konan N’Dri,90,2,amarelo,ESPN
+2020-0242,Eupen,Konan N'Dri,90,2,amarelo,ESPN
 2020-0243,KV Mechelen,Jordi Vanlerberghe,56,,amarelo,ESPN
 2020-0243,Gent,Alessio Castro-Montes,81,,amarelo,ESPN
 2020-0244,Eupen,Jens Cools,47,,amarelo,ESPN
@@ -11903,7 +11903,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0029,Eupen,Boris Lambert,29,,amarelo,ESPN
 2021-0029,Sint-Truiden,Christian Brüls,53,,amarelo,ESPN
 2021-0029,Eupen,Stef Peeters,63,,amarelo,ESPN
-2021-0029,Eupen,Konan N’Dri,64,,amarelo,ESPN
+2021-0029,Eupen,Konan N'Dri,64,,amarelo,ESPN
 2021-0029,Eupen,Edo Kayembe,67,,amarelo,ESPN
 2021-0029,Sint-Truiden,Dimitri Lavelée,73,,amarelo,ESPN
 2021-0030,OH Leuven,Cenk Özkacar,16,,amarelo,ESPN
@@ -11952,7 +11952,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0037,Oostende,Marko Kvasina,90,1,amarelo,ESPN
 2021-0037,Oostende,Arthur Theate,90,4,vermelho,ESPN
 2021-0038,Eupen,Emmanuel Agbadou,18,,amarelo,ESPN
-2021-0038,Eupen,Konan N’Dri,33,,amarelo,ESPN
+2021-0038,Eupen,Konan N'Dri,33,,amarelo,ESPN
 2021-0038,OH Leuven,Mousa Al-Tamari,51,,amarelo,ESPN
 2021-0038,OH Leuven,Rafael Romo,71,,amarelo,ESPN
 2021-0038,Eupen,Jérôme Deom,75,,amarelo,ESPN
@@ -12438,7 +12438,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0129,Seraing,Benjamin Boulenger,90,4,amarelo,ESPN
 2021-0129,OH Leuven,Xavier Mercier,90,4,amarelo,ESPN
 2021-0130,Standard Liège,Nicolas Raskin,16,,amarelo,ESPN
-2021-0130,Eupen,Konan N’Dri,53,,amarelo,ESPN
+2021-0130,Eupen,Konan N'Dri,53,,amarelo,ESPN
 2021-0130,Eupen,Sibiry Keita,90,,amarelo,ESPN
 2021-0131,Zulte Waregem,David Hubert,21,,amarelo,ESPN
 2021-0131,Gent,Vadis Odjidja-Ofoe,40,,amarelo,ESPN
@@ -13384,7 +13384,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-0056,Kortrijk,Satoshi Tanaka,2,,amarelo,ESPN
 2022-0056,Eupen,Jason Davidson,14,,amarelo,ESPN
 2022-0056,Kortrijk,Didier Lamkel Ze,33,,amarelo,ESPN
-2022-0056,Eupen,Konan N’Dri,49,,amarelo,ESPN
+2022-0056,Eupen,Konan N'Dri,49,,amarelo,ESPN
 2022-0056,Eupen,Isaac Christie-Davies,67,,amarelo,ESPN
 2022-0056,Eupen,Stef Peeters,83,,amarelo,ESPN
 2022-0056,Eupen,Isaac Nuhu,90,3,amarelo,ESPN
@@ -13678,7 +13678,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-0119,KV Mechelen,David Bates,49,,amarelo,ESPN
 2022-0119,KV Mechelen,David Bates,63,,vermelho,ESPN
 2022-0119,Eupen,James Jeggo,75,,amarelo,ESPN
-2022-0119,Eupen,Konan N’Dri,78,,amarelo,ESPN
+2022-0119,Eupen,Konan N'Dri,78,,amarelo,ESPN
 2022-0119,Eupen,Mubarak Wakaso,80,,amarelo,ESPN
 2022-0119,KV Mechelen,Rob Schoofs,90,5,amarelo,ESPN
 2022-0120,Kortrijk,Habib Gueye,26,,vermelho,ESPN
@@ -14374,7 +14374,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-0290,Cercle Brugge,Abu Francis,8,,amarelo,ESPN
 2022-0290,Cercle Brugge,Jesper Daland,22,,amarelo,ESPN
 2022-0290,Cercle Brugge,Christiaan Ravych,87,,amarelo,ESPN
-2022-0291,Eupen,Konan N’Dri,35,,amarelo,ESPN
+2022-0291,Eupen,Konan N'Dri,35,,amarelo,ESPN
 2022-0291,Zulte Waregem,Karol Fila,76,,amarelo,ESPN
 2022-0291,Eupen,Oleksandr Filin,81,,amarelo,ESPN
 2022-0291,Eupen,Smail Prevljak,89,,amarelo,ESPN
@@ -14929,7 +14929,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0120,OH Leuven,Hamza Mendyl,90,5,amarelo,ESPN
 2023-0122,OH Leuven,Siebe Schrijvers,57,,amarelo,ESPN
 2023-0122,OH Leuven,Hamza Mendyl,72,,amarelo,ESPN
-2023-0122,OH Leuven,Konan N’Dri,88,,amarelo,ESPN
+2023-0122,OH Leuven,Konan N'Dri,88,,amarelo,ESPN
 2023-0123,Kortrijk,Marco Kana,15,,amarelo,ESPN
 2023-0123,Eupen,Jan Kral,33,,amarelo,ESPN
 2023-0124,Charleroi,Daan Heymans,69,,amarelo,ESPN
@@ -15815,7 +15815,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0041,KV Mechelen,Elton Yeboah,85,,amarelo,ESPN
 2024-0042,OH Leuven,Birger Verstraete,14,,amarelo,ESPN
 2024-0042,OH Leuven,Takuma Ominami,23,,amarelo,ESPN
-2024-0042,OH Leuven,Konan N’Dri,49,,amarelo,ESPN
+2024-0042,OH Leuven,Konan N'Dri,49,,amarelo,ESPN
 2024-0042,OH Leuven,Federico Ricca,60,,amarelo,ESPN
 2024-0042,Standard Liège,Bosko Sutalo,66,,amarelo,ESPN
 2024-0042,Standard Liège,Nathan Ngoy,79,,amarelo,ESPN
@@ -16310,7 +16310,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0157,Charleroi,Cheick Keita,77,,amarelo,ESPN
 2024-0158,Dender,Joederik Pupe,90,1,amarelo,ESPN
 2024-0158,Dender,Bruny Nsimba,90,6,amarelo,ESPN
-2024-0159,OH Leuven,Konan N’Dri,45,1,amarelo,ESPN
+2024-0159,OH Leuven,Konan N'Dri,45,1,amarelo,ESPN
 2024-0159,Beerschot,Faisal Al-Ghamdi,49,,amarelo,ESPN
 2024-0159,OH Leuven,Birger Verstraete,63,,amarelo,ESPN
 2024-0160,Sint-Truiden,Ryoya Ogawa,37,,amarelo,ESPN

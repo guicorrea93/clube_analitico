@@ -1,0 +1,1922 @@
+[
+{
+"id": "4802669",
+"data": "2026-04-04",
+"gm": 3,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "Mjällby AIF"
+},
+{
+"id": "4802674",
+"data": "2026-04-04",
+"gm": 0,
+"gv": 3,
+"m": "Degerfors IF",
+"v": "IK Sirius"
+},
+{
+"id": "4802668",
+"data": "2026-04-05",
+"gm": 2,
+"gv": 1,
+"m": "AIK",
+"v": "Halmstads BK"
+},
+{
+"id": "4802675",
+"data": "2026-04-05",
+"gm": 0,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "Västerås SK"
+},
+{
+"id": "4802671",
+"data": "2026-04-05",
+"gm": 1,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "Malmö FF"
+},
+{
+"id": "4802672",
+"data": "2026-04-06",
+"gm": 2,
+"gv": 2,
+"m": "BK Häcken",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "4802673",
+"data": "2026-04-06",
+"gm": 2,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "IFK Göteborg"
+},
+{
+"id": "4802670",
+"data": "2026-04-06",
+"gm": 0,
+"gv": 1,
+"m": "GAIS",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4802653",
+"data": "2026-04-11",
+"gm": 0,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "BK Häcken"
+},
+{
+"id": "4802654",
+"data": "2026-04-11",
+"gm": 0,
+"gv": 2,
+"m": "Mjällby AIF",
+"v": "Örgryte IS"
+},
+{
+"id": "4802658",
+"data": "2026-04-11",
+"gm": 2,
+"gv": 2,
+"m": "Västerås SK",
+"v": "IF Elfsborg"
+},
+{
+"id": "4802652",
+"data": "2026-04-12",
+"gm": 3,
+"gv": 2,
+"m": "Djurgårdens IF",
+"v": "Kalmar FF"
+},
+{
+"id": "4802659",
+"data": "2026-04-12",
+"gm": 0,
+"gv": 3,
+"m": "Halmstads BK",
+"v": "Degerfors IF"
+},
+{
+"id": "4802655",
+"data": "2026-04-12",
+"gm": 3,
+"gv": 1,
+"m": "Malmö FF",
+"v": "GAIS"
+},
+{
+"id": "4802656",
+"data": "2026-04-13",
+"gm": 2,
+"gv": 2,
+"m": "IF Brommapojkarna",
+"v": "AIK"
+},
+{
+"id": "4802657",
+"data": "2026-04-13",
+"gm": 2,
+"gv": 0,
+"m": "IK Sirius",
+"v": "Hammarby IF"
+},
+{
+"id": "4802677",
+"data": "2026-04-17",
+"gm": 0,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "Malmö FF"
+},
+{
+"id": "4802681",
+"data": "2026-04-17",
+"gm": 0,
+"gv": 1,
+"m": "Degerfors IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4802678",
+"data": "2026-04-18",
+"gm": 8,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Örgryte IS"
+},
+{
+"id": "4802680",
+"data": "2026-04-18",
+"gm": 3,
+"gv": 0,
+"m": "Mjällby AIF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "4802682",
+"data": "2026-04-18",
+"gm": 4,
+"gv": 1,
+"m": "IK Sirius",
+"v": "Västerås SK"
+},
+{
+"id": "4802683",
+"data": "2026-04-18",
+"gm": 1,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "IFK Göteborg"
+},
+{
+"id": "4802676",
+"data": "2026-04-19",
+"gm": 1,
+"gv": 0,
+"m": "AIK",
+"v": "Kalmar FF"
+},
+{
+"id": "4802679",
+"data": "2026-04-19",
+"gm": 2,
+"gv": 1,
+"m": "BK Häcken",
+"v": "GAIS"
+},
+{
+"id": "4802660",
+"data": "2026-04-22",
+"gm": 1,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Halmstads BK"
+},
+{
+"id": "4802662",
+"data": "2026-04-22",
+"gm": 1,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "4802664",
+"data": "2026-04-22",
+"gm": 2,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4802666",
+"data": "2026-04-22",
+"gm": 3,
+"gv": 3,
+"m": "Västerås SK",
+"v": "BK Häcken"
+},
+{
+"id": "4802661",
+"data": "2026-04-23",
+"gm": 0,
+"gv": 0,
+"m": "GAIS",
+"v": "Mjällby AIF"
+},
+{
+"id": "4802663",
+"data": "2026-04-23",
+"gm": 2,
+"gv": 3,
+"m": "Malmö FF",
+"v": "IK Sirius"
+},
+{
+"id": "4802665",
+"data": "2026-04-23",
+"gm": 2,
+"gv": 1,
+"m": "Degerfors IF",
+"v": "AIK"
+},
+{
+"id": "4802667",
+"data": "2026-04-23",
+"gm": 1,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4802685",
+"data": "2026-04-26",
+"gm": 1,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "Hammarby IF"
+},
+{
+"id": "4802686",
+"data": "2026-04-26",
+"gm": 2,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "GAIS"
+},
+{
+"id": "4802690",
+"data": "2026-04-26",
+"gm": 1,
+"gv": 2,
+"m": "IF Brommapojkarna",
+"v": "Västerås SK"
+},
+{
+"id": "4802684",
+"data": "2026-04-27",
+"gm": 0,
+"gv": 1,
+"m": "AIK",
+"v": "Malmö FF"
+},
+{
+"id": "4802687",
+"data": "2026-04-27",
+"gm": 1,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "Degerfors IF"
+},
+{
+"id": "4802688",
+"data": "2026-04-27",
+"gm": 2,
+"gv": 2,
+"m": "BK Häcken",
+"v": "IK Sirius"
+},
+{
+"id": "4802689",
+"data": "2026-04-27",
+"gm": 2,
+"gv": 0,
+"m": "Mjällby AIF",
+"v": "Halmstads BK"
+},
+{
+"id": "4802691",
+"data": "2026-04-27",
+"gm": 2,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4802697",
+"data": "2026-05-02",
+"gm": 1,
+"gv": 1,
+"m": "Degerfors IF",
+"v": "BK Häcken"
+},
+{
+"id": "4802698",
+"data": "2026-05-02",
+"gm": 3,
+"gv": 2,
+"m": "IK Sirius",
+"v": "Kalmar FF"
+},
+{
+"id": "4802693",
+"data": "2026-05-03",
+"gm": 3,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "Västerås SK"
+},
+{
+"id": "4802695",
+"data": "2026-05-03",
+"gm": 2,
+"gv": 3,
+"m": "Malmö FF",
+"v": "Mjällby AIF"
+},
+{
+"id": "4802694",
+"data": "2026-05-03",
+"gm": 4,
+"gv": 0,
+"m": "GAIS",
+"v": "Örgryte IS"
+},
+{
+"id": "4802696",
+"data": "2026-05-03",
+"gm": 1,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "AIK"
+},
+{
+"id": "4802692",
+"data": "2026-05-04",
+"gm": 6,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4802699",
+"data": "2026-05-04",
+"gm": 1,
+"gv": 3,
+"m": "Halmstads BK",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "4802703",
+"data": "2026-05-08",
+"gm": 2,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "4802701",
+"data": "2026-05-09",
+"gm": 0,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Hammarby IF"
+},
+{
+"id": "4802704",
+"data": "2026-05-09",
+"gm": 1,
+"gv": 4,
+"m": "Degerfors IF",
+"v": "Mjällby AIF"
+},
+{
+"id": "4802706",
+"data": "2026-05-09",
+"gm": 0,
+"gv": 1,
+"m": "Västerås SK",
+"v": "GAIS"
+},
+{
+"id": "4802700",
+"data": "2026-05-10",
+"gm": 2,
+"gv": 4,
+"m": "AIK",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4802707",
+"data": "2026-05-10",
+"gm": 2,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "Halmstads BK"
+},
+{
+"id": "4802702",
+"data": "2026-05-10",
+"gm": 3,
+"gv": 2,
+"m": "BK Häcken",
+"v": "Malmö FF"
+},
+{
+"id": "4802705",
+"data": "2026-05-11",
+"gm": 2,
+"gv": 0,
+"m": "IK Sirius",
+"v": "Örgryte IS"
+},
+{
+"id": "4802710",
+"data": "2026-05-16",
+"gm": 1,
+"gv": 1,
+"m": "GAIS",
+"v": "Degerfors IF"
+},
+{
+"id": "4802715",
+"data": "2026-05-16",
+"gm": 1,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "IF Elfsborg"
+},
+{
+"id": "4802709",
+"data": "2026-05-17",
+"gm": 4,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Malmö FF"
+},
+{
+"id": "4802713",
+"data": "2026-05-17",
+"gm": 1,
+"gv": 0,
+"m": "IF Brommapojkarna",
+"v": "Kalmar FF"
+},
+{
+"id": "4802712",
+"data": "2026-05-17",
+"gm": 0,
+"gv": 1,
+"m": "Mjällby AIF",
+"v": "BK Häcken"
+},
+{
+"id": "4802714",
+"data": "2026-05-17",
+"gm": 1,
+"gv": 1,
+"m": "Västerås SK",
+"v": "AIK"
+},
+{
+"id": "4802708",
+"data": "2026-05-18",
+"gm": 2,
+"gv": 3,
+"m": "Djurgårdens IF",
+"v": "IK Sirius"
+},
+{
+"id": "4802711",
+"data": "2026-05-19",
+"gm": 2,
+"gv": 3,
+"m": "Örgryte IS",
+"v": "IFK Göteborg"
+},
+{
+"id": "4802716",
+"data": "2026-05-22",
+"gm": 1,
+"gv": 2,
+"m": "Djurgårdens IF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "4802722",
+"data": "2026-05-23",
+"gm": 2,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "Degerfors IF"
+},
+{
+"id": "4802723",
+"data": "2026-05-23",
+"gm": 2,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "Örgryte IS"
+},
+{
+"id": "4802717",
+"data": "2026-05-24",
+"gm": 1,
+"gv": 2,
+"m": "Hammarby IF",
+"v": "AIK"
+},
+{
+"id": "4802721",
+"data": "2026-05-24",
+"gm": 2,
+"gv": 1,
+"m": "IK Sirius",
+"v": "GAIS"
+},
+{
+"id": "4802719",
+"data": "2026-05-24",
+"gm": 2,
+"gv": 3,
+"m": "Malmö FF",
+"v": "Västerås SK"
+},
+{
+"id": "4802718",
+"data": "2026-05-25",
+"gm": 1,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Mjällby AIF"
+},
+{
+"id": "4802720",
+"data": "2026-05-25",
+"gm": 1,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "BK Häcken"
+},
+{
+"id": "4802726",
+"data": "2026-05-29",
+"gm": 2,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "IF Elfsborg"
+},
+{
+"id": "4802724",
+"data": "2026-05-30",
+"gm": 0,
+"gv": 3,
+"m": "AIK",
+"v": "IK Sirius"
+},
+{
+"id": "4802725",
+"data": "2026-05-30",
+"gm": 3,
+"gv": 0,
+"m": "GAIS",
+"v": "Kalmar FF"
+},
+{
+"id": "4802729",
+"data": "2026-05-30",
+"gm": 5,
+"gv": 2,
+"m": "Malmö FF",
+"v": "Halmstads BK"
+},
+{
+"id": "4802727",
+"data": "2026-05-31",
+"gm": 3,
+"gv": 2,
+"m": "BK Häcken",
+"v": "Hammarby IF"
+},
+{
+"id": "4802730",
+"data": "2026-05-31",
+"gm": 2,
+"gv": 2,
+"m": "Degerfors IF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "4802731",
+"data": "2026-05-31",
+"gm": 4,
+"gv": 5,
+"m": "Västerås SK",
+"v": "IFK Göteborg"
+},
+{
+"id": "4802728",
+"data": "2026-09-03",
+"gm": 0,
+"gv": 2,
+"m": "Mjällby AIF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4802737",
+"data": "2026-07-03",
+"gm": 4,
+"gv": 4,
+"m": "IK Sirius",
+"v": "Mjällby AIF"
+},
+{
+"id": "4802736",
+"data": "2026-07-04",
+"gm": 0,
+"gv": 1,
+"m": "Degerfors IF",
+"v": "Malmö FF"
+},
+{
+"id": "4802739",
+"data": "2026-07-04",
+"gm": 1,
+"gv": 3,
+"m": "Halmstads BK",
+"v": "Västerås SK"
+},
+{
+"id": "4802732",
+"data": "2026-07-05",
+"gm": 1,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "AIK"
+},
+{
+"id": "4802738",
+"data": "2026-07-05",
+"gm": 3,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "Örgryte IS"
+},
+{
+"id": "4802734",
+"data": "2026-07-05",
+"gm": 1,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "Hammarby IF"
+},
+{
+"id": "4802733",
+"data": "2026-07-06",
+"gm": 2,
+"gv": 4,
+"m": "BK Häcken",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4802735",
+"data": "2026-07-06",
+"gm": 1,
+"gv": 1,
+"m": "IF Brommapojkarna",
+"v": "GAIS"
+},
+{
+"id": "4802744",
+"data": "2026-07-11",
+"gm": 1,
+"gv": 2,
+"m": "Mjällby AIF",
+"v": "AIK"
+},
+{
+"id": "4802743",
+"data": "2026-07-11",
+"gm": 4,
+"gv": 3,
+"m": "Örgryte IS",
+"v": "BK Häcken"
+},
+{
+"id": "4802741",
+"data": "2026-07-12",
+"gm": 2,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "Kalmar FF"
+},
+{
+"id": "4802745",
+"data": "2026-07-12",
+"gm": 4,
+"gv": 0,
+"m": "Malmö FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4802747",
+"data": "2026-07-12",
+"gm": 2,
+"gv": 0,
+"m": "Västerås SK",
+"v": "Degerfors IF"
+},
+{
+"id": "4802742",
+"data": "2026-07-12",
+"gm": 1,
+"gv": 0,
+"m": "GAIS",
+"v": "IF Elfsborg"
+},
+{
+"id": "4802746",
+"data": "2026-07-12",
+"gm": 1,
+"gv": 2,
+"m": "IF Brommapojkarna",
+"v": "IK Sirius"
+},
+{
+"id": "4802740",
+"data": "2026-07-13",
+"gm": 3,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Halmstads BK"
+},
+{
+"id": "4802750",
+"data": "2026-07-17",
+"gm": 2,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "4802752",
+"data": "2026-07-17",
+"gm": 0,
+"gv": 0,
+"m": "Mjällby AIF",
+"v": "Västerås SK"
+},
+{
+"id": "4802748",
+"data": "2026-07-18",
+"gm": 2,
+"gv": 0,
+"m": "AIK",
+"v": "GAIS"
+},
+{
+"id": "4802749",
+"data": "2026-07-19",
+"gm": 4,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "Degerfors IF"
+},
+{
+"id": "4802753",
+"data": "2026-07-19",
+"gm": 1,
+"gv": 3,
+"m": "IF Elfsborg",
+"v": "IK Sirius"
+},
+{
+"id": "4802755",
+"data": "2026-07-19",
+"gm": 0,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "BK Häcken"
+},
+{
+"id": "4802751",
+"data": "2026-07-20",
+"gm": 0,
+"gv": 0,
+"m": "Örgryte IS",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4802754",
+"data": "2026-07-20",
+"gm": 2,
+"gv": 2,
+"m": "Kalmar FF",
+"v": "Malmö FF"
+},
+{
+"id": "4802762",
+"data": "2026-07-24",
+"gm": 2,
+"gv": 0,
+"m": "Västerås SK",
+"v": "Örgryte IS"
+},
+{
+"id": "4802760",
+"data": "2026-07-25",
+"gm": 0,
+"gv": 1,
+"m": "Degerfors IF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4802763",
+"data": "2026-07-25",
+"gm": 2,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "Mjällby AIF"
+},
+{
+"id": "4802759",
+"data": "2026-07-26",
+"gm": 1,
+"gv": 1,
+"m": "IF Brommapojkarna",
+"v": "Hammarby IF"
+},
+{
+"id": "4802761",
+"data": "2026-07-26",
+"gm": 4,
+"gv": 1,
+"m": "IK Sirius",
+"v": "IFK Göteborg"
+},
+{
+"id": "4802756",
+"data": "2026-07-26",
+"gm": 1,
+"gv": 1,
+"m": "GAIS",
+"v": "Halmstads BK"
+},
+{
+"id": "4802758",
+"data": "2026-07-26",
+"gm": 1,
+"gv": 2,
+"m": "Malmö FF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4802757",
+"data": "2026-07-27",
+"gm": 0,
+"gv": 0,
+"m": "BK Häcken",
+"v": "AIK"
+},
+{
+"id": "4802767",
+"data": "2026-05-20",
+"gm": 2,
+"gv": 0,
+"m": "GAIS",
+"v": "Hammarby IF"
+},
+{
+"id": "4802769",
+"data": "2026-05-21",
+"gm": 1,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Mjällby AIF"
+},
+{
+"id": "4802768",
+"data": "2026-08-01",
+"gm": 1,
+"gv": 1,
+"m": "BK Häcken",
+"v": "Kalmar FF"
+},
+{
+"id": "4802766",
+"data": "2026-08-02",
+"gm": 2,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Degerfors IF"
+},
+{
+"id": "4802770",
+"data": "2026-08-02",
+"gm": 1,
+"gv": 2,
+"m": "IF Brommapojkarna",
+"v": "Malmö FF"
+},
+{
+"id": "4802764",
+"data": "2026-08-02",
+"gm": 0,
+"gv": 3,
+"m": "AIK",
+"v": "Örgryte IS"
+},
+{
+"id": "4802765",
+"data": "2026-08-03",
+"gm": 6,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Västerås SK"
+},
+{
+"id": "4802771",
+"data": "2026-08-03",
+"gm": 0,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "IK Sirius"
+},
+{
+"id": "4802774",
+"data": "2026-08-08",
+"gm": 3,
+"gv": 4,
+"m": "Örgryte IS",
+"v": "AIK"
+},
+{
+"id": "4802775",
+"data": "2026-08-08",
+"gm": 0,
+"gv": 1,
+"m": "Mjällby AIF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4802772",
+"data": "2026-08-09",
+"gm": 3,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "BK Häcken"
+},
+{
+"id": "4802776",
+"data": "2026-08-09",
+"gm": 1,
+"gv": 2,
+"m": "Malmö FF",
+"v": "Degerfors IF"
+},
+{
+"id": "4802773",
+"data": "2026-08-09",
+"gm": 3,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "Kalmar FF"
+},
+{
+"id": "4802779",
+"data": "2026-08-09",
+"gm": 0,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "GAIS"
+},
+{
+"id": "4802777",
+"data": "2026-08-10",
+"gm": 2,
+"gv": 2,
+"m": "IK Sirius",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "4802778",
+"data": "2026-08-10",
+"gm": 1,
+"gv": 0,
+"m": "Västerås SK",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4802784",
+"data": "2026-08-14",
+"gm": 3,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Västerås SK"
+},
+{
+"id": "4802783",
+"data": "2026-08-15",
+"gm": 4,
+"gv": 3,
+"m": "Mjällby AIF",
+"v": "IK Sirius"
+},
+{
+"id": "4802780",
+"data": "2026-08-16",
+"gm": 1,
+"gv": 3,
+"m": "Djurgårdens IF",
+"v": "AIK"
+},
+{
+"id": "4802785",
+"data": "2026-08-16",
+"gm": 3,
+"gv": 1,
+"m": "IF Brommapojkarna",
+"v": "Örgryte IS"
+},
+{
+"id": "4802786",
+"data": "2026-08-16",
+"gm": 3,
+"gv": 0,
+"m": "Degerfors IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4802781",
+"data": "2026-08-16",
+"gm": 0,
+"gv": 1,
+"m": "GAIS",
+"v": "Malmö FF"
+},
+{
+"id": "4802787",
+"data": "2026-08-16",
+"gm": 0,
+"gv": 4,
+"m": "Kalmar FF",
+"v": "Hammarby IF"
+},
+{
+"id": "4802782",
+"data": "2026-08-17",
+"gm": 1,
+"gv": 0,
+"m": "BK Häcken",
+"v": "Halmstads BK"
+},
+{
+"id": "4802794",
+"data": "2026-08-21",
+"gm": 0,
+"gv": 3,
+"m": "IK Sirius",
+"v": "BK Häcken"
+},
+{
+"id": "4802791",
+"data": "2026-08-22",
+"gm": 1,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "Halmstads BK"
+},
+{
+"id": "4802790",
+"data": "2026-08-23",
+"gm": 1,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "IF Elfsborg"
+},
+{
+"id": "4802795",
+"data": "2026-08-23",
+"gm": 0,
+"gv": 0,
+"m": "Västerås SK",
+"v": "Kalmar FF"
+},
+{
+"id": "4802789",
+"data": "2026-08-23",
+"gm": 2,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "GAIS"
+},
+{
+"id": "4802793",
+"data": "2026-08-23",
+"gm": 2,
+"gv": 0,
+"m": "IF Brommapojkarna",
+"v": "Degerfors IF"
+},
+{
+"id": "4802792",
+"data": "2026-08-24",
+"gm": 0,
+"gv": 3,
+"m": "Malmö FF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4802788",
+"data": "2026-09-16",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "Mjällby AIF"
+},
+{
+"id": "4802800",
+"data": "2026-08-29",
+"gm": 1,
+"gv": 3,
+"m": "BK Häcken",
+"v": "Västerås SK"
+},
+{
+"id": "4802801",
+"data": "2026-08-29",
+"gm": 2,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Degerfors IF"
+},
+{
+"id": "4802803",
+"data": "2026-08-29",
+"gm": 1,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "Kalmar FF"
+},
+{
+"id": "4802796",
+"data": "2026-08-30",
+"gm": 3,
+"gv": 2,
+"m": "AIK",
+"v": "Hammarby IF"
+},
+{
+"id": "4802798",
+"data": "2026-08-30",
+"gm": 1,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Örgryte IS"
+},
+{
+"id": "4802797",
+"data": "2026-08-31",
+"gm": 4,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Mjällby AIF"
+},
+{
+"id": "4802799",
+"data": "2026-08-31",
+"gm": 4,
+"gv": 0,
+"m": "GAIS",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "4802802",
+"data": "2026-08-31",
+"gm": 0,
+"gv": 1,
+"m": "IK Sirius",
+"v": "Malmö FF"
+},
+{
+"id": "4802804",
+"data": "2026-09-05",
+"gm": 0,
+"gv": 0,
+"m": "GAIS",
+"v": "BK Häcken"
+},
+{
+"id": "4802809",
+"data": "2026-09-05",
+"gm": 2,
+"gv": 0,
+"m": "Degerfors IF",
+"v": "Halmstads BK"
+},
+{
+"id": "4802810",
+"data": "2026-09-05",
+"gm": 0,
+"gv": 1,
+"m": "Västerås SK",
+"v": "IK Sirius"
+},
+{
+"id": "4802805",
+"data": "2026-09-06",
+"gm": 1,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "Hammarby IF"
+},
+{
+"id": "4802808",
+"data": "2026-09-06",
+"gm": 2,
+"gv": 1,
+"m": "IF Brommapojkarna",
+"v": "IF Elfsborg"
+},
+{
+"id": "4802806",
+"data": "2026-09-07",
+"gm": 1,
+"gv": 4,
+"m": "Mjällby AIF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4802807",
+"data": "2026-09-07",
+"gm": 0,
+"gv": 0,
+"m": "Malmö FF",
+"v": "AIK"
+},
+{
+"id": "4802811",
+"data": "2026-09-07",
+"gm": 0,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4802816",
+"data": "2026-09-11",
+"gm": 1,
+"gv": 1,
+"m": "BK Häcken",
+"v": "Mjällby AIF"
+},
+{
+"id": "4802812",
+"data": "2026-09-12",
+"gm": 1,
+"gv": 4,
+"m": "AIK",
+"v": "Västerås SK"
+},
+{
+"id": "4802815",
+"data": "2026-09-12",
+"gm": 2,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Halmstads BK"
+},
+{
+"id": "4802814",
+"data": "2026-09-13",
+"gm": 3,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "4802818",
+"data": "2026-09-13",
+"gm": 1,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Kalmar FF"
+},
+{
+"id": "4802817",
+"data": "2026-09-13",
+"gm": 4,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Örgryte IS"
+},
+{
+"id": "4802813",
+"data": "2026-09-14",
+"gm": 2,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "GAIS"
+},
+{
+"id": "4802819",
+"data": "2026-09-14",
+"gm": 2,
+"gv": 0,
+"m": "IK Sirius",
+"v": "Degerfors IF"
+},
+{
+"id": "4802823",
+"data": "2026-09-19",
+"gm": 0,
+"gv": 1,
+"m": "IF Brommapojkarna",
+"v": "IFK Göteborg"
+},
+{
+"id": "4802825",
+"data": "2026-09-19",
+"gm": 2,
+"gv": 0,
+"m": "Västerås SK",
+"v": "Malmö FF"
+},
+{
+"id": "4802821",
+"data": "2026-09-19",
+"gm": 1,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "IK Sirius"
+},
+{
+"id": "4802820",
+"data": "2026-09-20",
+"gm": 1,
+"gv": 2,
+"m": "Djurgårdens IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4802826",
+"data": "2026-09-20",
+"gm": 0,
+"gv": 5,
+"m": "Kalmar FF",
+"v": "BK Häcken"
+},
+{
+"id": "4802827",
+"data": "2026-09-20",
+"gm": 2,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "AIK"
+},
+{
+"id": "4802822",
+"data": "2026-09-20",
+"gm": 0,
+"gv": 3,
+"m": "Mjällby AIF",
+"v": "GAIS"
+},
+{
+"id": "4802824",
+"data": "2026-09-20",
+"gm": 0,
+"gv": 1,
+"m": "Degerfors IF",
+"v": "Hammarby IF"
+},
+{
+"id": "4802830",
+"data": "2026-10-09",
+"gm": 1,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Västerås SK"
+},
+{
+"id": "4802828",
+"data": "2026-10-10",
+"gm": 5,
+"gv": 6,
+"m": "AIK",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "4802831",
+"data": "2026-10-10",
+"gm": 0,
+"gv": 1,
+"m": "GAIS",
+"v": "IK Sirius"
+},
+{
+"id": "4802833",
+"data": "2026-10-10",
+"gm": 1,
+"gv": 1,
+"m": "Mjällby AIF",
+"v": "Degerfors IF"
+},
+{
+"id": "4802829",
+"data": "2026-10-11",
+"gm": 0,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4802832",
+"data": "2026-10-11",
+"gm": 3,
+"gv": 0,
+"m": "BK Häcken",
+"v": "Örgryte IS"
+},
+{
+"id": "4802834",
+"data": "2026-10-12",
+"gm": 1,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Kalmar FF"
+},
+{
+"id": "4802835",
+"data": "2026-10-12",
+"gm": 4,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Halmstads BK"
+},
+{
+"id": "4802839",
+"data": "2026-10-16",
+"gm": 0,
+"gv": 2,
+"m": "IF Brommapojkarna",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4802836",
+"data": "2026-10-17",
+"gm": 2,
+"gv": 2,
+"m": "AIK",
+"v": "IFK Göteborg"
+},
+{
+"id": "4802841",
+"data": "2026-10-18",
+"gm": 2,
+"gv": 2,
+"m": "IK Sirius",
+"v": "IF Elfsborg"
+},
+{
+"id": "4802842",
+"data": "2026-10-18",
+"gm": 1,
+"gv": 0,
+"m": "Västerås SK",
+"v": "Mjällby AIF"
+},
+{
+"id": "4802837",
+"data": "2026-10-18",
+"gm": 4,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "GAIS"
+},
+{
+"id": "4802838",
+"data": "2026-10-18",
+"gm": 0,
+"gv": 1,
+"m": "Malmö FF",
+"v": "BK Häcken"
+},
+{
+"id": "4802843",
+"data": "2026-10-18",
+"gm": 0,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "Hammarby IF"
+},
+{
+"id": "4802840",
+"data": "2026-10-19",
+"gm": 1,
+"gv": 2,
+"m": "Degerfors IF",
+"v": "Kalmar FF"
+},
+{
+"id": "4802848",
+"data": "2026-10-23",
+"gm": 0,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Malmö FF"
+},
+{
+"id": "4802850",
+"data": "2026-10-23",
+"gm": 1,
+"gv": 2,
+"m": "Västerås SK",
+"v": "Halmstads BK"
+},
+{
+"id": "4802846",
+"data": "2026-10-24",
+"gm": 4,
+"gv": 0,
+"m": "BK Häcken",
+"v": "Degerfors IF"
+},
+{
+"id": "4802849",
+"data": "2026-10-24",
+"gm": 1,
+"gv": 2,
+"m": "IK Sirius",
+"v": "AIK"
+},
+{
+"id": "4802844",
+"data": "2026-10-24",
+"gm": 2,
+"gv": 2,
+"m": "Djurgårdens IF",
+"v": "Örgryte IS"
+},
+{
+"id": "4802851",
+"data": "2026-10-24",
+"gm": 0,
+"gv": 3,
+"m": "Kalmar FF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "4802845",
+"data": "2026-10-25",
+"gm": 1,
+"gv": 1,
+"m": "GAIS",
+"v": "IFK Göteborg"
+},
+{
+"id": "4802847",
+"data": "2026-10-25",
+"gm": 0,
+"gv": 2,
+"m": "Mjällby AIF",
+"v": "Hammarby IF"
+},
+{
+"id": "4802852",
+"data": "2026-10-27",
+"gm": 2,
+"gv": 2,
+"m": "AIK",
+"v": "IF Elfsborg"
+},
+{
+"id": "4802854",
+"data": "2026-10-28",
+"gm": 1,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4802856",
+"data": "2026-10-28",
+"gm": 0,
+"gv": 0,
+"m": "IF Brommapojkarna",
+"v": "BK Häcken"
+},
+{
+"id": "4802857",
+"data": "2026-10-28",
+"gm": 0,
+"gv": 3,
+"m": "Degerfors IF",
+"v": "Västerås SK"
+},
+{
+"id": "4802859",
+"data": "2026-10-28",
+"gm": 0,
+"gv": 3,
+"m": "Halmstads BK",
+"v": "Malmö FF"
+},
+{
+"id": "4802853",
+"data": "2026-10-29",
+"gm": 2,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "IK Sirius"
+},
+{
+"id": "4802855",
+"data": "2026-10-29",
+"gm": 1,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "Mjällby AIF"
+},
+{
+"id": "4802858",
+"data": "2026-10-29",
+"gm": 0,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "GAIS"
+},
+{
+"id": "4802860",
+"data": "2026-11-01",
+"gm": 2,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "Degerfors IF"
+},
+{
+"id": "4802864",
+"data": "2026-11-01",
+"gm": 1,
+"gv": 2,
+"m": "Malmö FF",
+"v": "Hammarby IF"
+},
+{
+"id": "4802862",
+"data": "2026-11-01",
+"gm": 1,
+"gv": 0,
+"m": "BK Häcken",
+"v": "IFK Göteborg"
+},
+{
+"id": "4802865",
+"data": "2026-11-01",
+"gm": 2,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Örgryte IS"
+},
+{
+"id": "4802867",
+"data": "2026-11-01",
+"gm": 1,
+"gv": 0,
+"m": "Västerås SK",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "4802861",
+"data": "2026-11-02",
+"gm": 2,
+"gv": 1,
+"m": "GAIS",
+"v": "AIK"
+},
+{
+"id": "4802863",
+"data": "2026-11-02",
+"gm": 0,
+"gv": 0,
+"m": "Mjällby AIF",
+"v": "Kalmar FF"
+},
+{
+"id": "4802866",
+"data": "2026-11-03",
+"gm": 2,
+"gv": 0,
+"m": "IK Sirius",
+"v": "Halmstads BK"
+},
+{
+"id": "4802869",
+"data": "2026-11-06",
+"gm": 4,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4802871",
+"data": "2026-11-07",
+"gm": 0,
+"gv": 0,
+"m": "Örgryte IS",
+"v": "Västerås SK"
+},
+{
+"id": "4802873",
+"data": "2026-11-07",
+"gm": 1,
+"gv": 2,
+"m": "Degerfors IF",
+"v": "GAIS"
+},
+{
+"id": "4802870",
+"data": "2026-11-08",
+"gm": 0,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Malmö FF"
+},
+{
+"id": "4802875",
+"data": "2026-11-08",
+"gm": 2,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4802868",
+"data": "2026-11-08",
+"gm": 3,
+"gv": 2,
+"m": "AIK",
+"v": "BK Häcken"
+},
+{
+"id": "4802872",
+"data": "2026-11-08",
+"gm": 0,
+"gv": 0,
+"m": "IF Brommapojkarna",
+"v": "Mjällby AIF"
+},
+{
+"id": "4802874",
+"data": "2026-11-08",
+"gm": 1,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "IK Sirius"
+},
+{
+"id": "4802876",
+"data": "2026-11-21",
+"gm": 0,
+"gv": 0,
+"m": "AIK",
+"v": "Degerfors IF"
+},
+{
+"id": "4802881",
+"data": "2026-11-21",
+"gm": 1,
+"gv": 1,
+"m": "Mjällby AIF",
+"v": "Malmö FF"
+},
+{
+"id": "4802878",
+"data": "2026-11-21",
+"gm": 3,
+"gv": 1,
+"m": "GAIS",
+"v": "Västerås SK"
+},
+{
+"id": "4802880",
+"data": "2026-11-22",
+"gm": 2,
+"gv": 1,
+"m": "BK Häcken",
+"v": "IF Elfsborg"
+},
+{
+"id": "4802883",
+"data": "2026-11-22",
+"gm": 1,
+"gv": 0,
+"m": "IK Sirius",
+"v": "Djurgårdens IF"
+},
+{
+"id": "4802882",
+"data": "2026-11-22",
+"gm": 0,
+"gv": 3,
+"m": "IF Brommapojkarna",
+"v": "Halmstads BK"
+},
+{
+"id": "4802877",
+"data": "2026-11-23",
+"gm": 3,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4802879",
+"data": "2026-11-23",
+"gm": 3,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "Kalmar FF"
+},
+{
+"id": "4802884",
+"data": "2026-11-29",
+"gm": 1,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "BK Häcken"
+},
+{
+"id": "4802885",
+"data": "2026-11-29",
+"gm": 0,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "IK Sirius"
+},
+{
+"id": "4802886",
+"data": "2026-11-29",
+"gm": 1,
+"gv": 1,
+"m": "Malmö FF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "4802887",
+"data": "2026-11-29",
+"gm": 1,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "GAIS"
+},
+{
+"id": "4802888",
+"data": "2026-11-29",
+"gm": 0,
+"gv": 2,
+"m": "Degerfors IF",
+"v": "Örgryte IS"
+},
+{
+"id": "4802889",
+"data": "2026-11-29",
+"gm": 1,
+"gv": 0,
+"m": "Västerås SK",
+"v": "Hammarby IF"
+},
+{
+"id": "4802890",
+"data": "2026-11-29",
+"gm": 5,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "AIK"
+},
+{
+"id": "4802891",
+"data": "2026-11-29",
+"gm": 2,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "Mjällby AIF"
+}
+]

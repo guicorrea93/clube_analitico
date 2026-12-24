@@ -641,12 +641,11 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 - classificação pela tabela da 2ª fase com o bônus da 1ª (D-74); os eliminados na 1ª fase em 13º a 16º
 - Újpest e Győri ETO empatados com 40 pontos: a Wikipédia e a RSSSF põem o Újpest em 4º, o magyarfutball o Győri ETO; fica a ordem das duas
 - Debrecen (11º) caiu em campo e ficou na NB I com a licença do BKV Előre, que subiu e desistiu (magyarfutball, RSSSF); o Haladás (7º do grupo A) caiu para a 2ª fase da NB I/B e voltou no mesmo ano, por isso está em 2001/02
-- 6 jogos da matriz sem um jogo do ogol com o mesmo par e placar: ficam sem data (ex.: Sopron x Dunaújváros FC 1-2)
 - rebaixados (Nagykanizsa, Nyíregyháza, Pécsi MFC, Tatabánya) diferentes da marca da Wikipédia (Haladás, Nagykanizsa, Nyíregyháza, Pécsi MFC, Tatabánya)
 
 ### 2001/02
 
-- 12 jogos da matriz sem um jogo do ogol com o mesmo par e placar: ficam sem data (ex.: Zalaegerszeg x MTK 2-0)
+- Haladás x Győri ETO: 0-3 decidido fora de campo (0-3 dado pela federação; em campo, 0-0 (o Haladás escalou seis estrangeiros, e só cinco eram permitidos; RSSSF: "Haladás awd Györ [awarded 0-3; originally 0-0]", e nota da matriz da Wikipédia))
 
 ### 2002/03
 
@@ -655,6 +654,7 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 2003/04
 
+- 60 jogos dos grupos finais sem rodada no ogol: rodada da RSSSF (Round 23 a 32), contada dentro da fase (1 a 10)
 - 2 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Békéscsaba x Győri ETO, ogol 2004-05-19, RSSSF 2003-11-22)
 - placar diferente na matriz da Wikipédia — Újpest x Debrecen: ogol 3-0, 3-1; Wikipédia 3-1, 0-2
 - Siófok não está na temporada seguinte, mas não caiu: fusão: o Balaton FC (Siófok) fundiu-se com o Diósgyőri VTK, que seguiu em Miskolc como DVTK (RSSSF; D-73)
@@ -718,9 +718,9 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 ### 2014/15
 
+- Kecskemét x Pápa (2014-08-09): fica Pápa 3-2 Kecskemét (mando da matriz da Wikipédia); o ogol dá Kecskemét 2-3 Pápa
 - Puskás Akadémia x Videoton (2014-08-30): fica Videoton 3-0 Puskás Akadémia (mando da matriz da Wikipédia); o ogol dá Puskás Akadémia 0-3 Videoton
 - Dunaújváros PASE x Nyíregyháza (2014-09-13): fica Nyíregyháza 0-0 Dunaújváros PASE (mando da matriz da Wikipédia); o ogol dá Dunaújváros PASE 0-0 Nyíregyháza
-- Kecskemét x Pápa (2014-08-09): fica Pápa 3-2 Kecskemét (mando da matriz da Wikipédia); o ogol dá Kecskemét 2-3 Pápa
 - 4 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Videoton x Pápa, ogol 2014-07-26, RSSSF 2014-07-25)
 
 ### 2015/16

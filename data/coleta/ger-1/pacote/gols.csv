@@ -7246,6 +7246,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1971-0060,Hamburgo,Björnmose,6,,normal,RSSSF
 1971-0060,Hamburgo,Volkert,33,,normal,RSSSF
 1971-0060,Hamburgo,Zaczyk,72,,normal,RSSSF
+1971-0061,Hannover 96,Keller,35,,normal,RSSSF
+1971-0061,Kaiserslautern,Rehhagel,78,,penalti,RSSSF
+1971-0061,Kaiserslautern,Hosic,90,,normal,RSSSF
 1971-0063,Stuttgart,Haug,1,,normal,RSSSF
 1971-0063,Stuttgart,Entenmann,27,,normal,RSSSF
 1971-0063,Stuttgart,Frank,40,,normal,RSSSF
@@ -7476,6 +7479,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1971-0130,Eintracht Braunschweig,Grzyb,52,,normal,RSSSF
 1971-0130,Eintracht Braunschweig,Bäse,71,,normal,RSSSF
 1971-0130,Borussia Mönchengladbach,Heynckes,42,,normal,RSSSF
+1971-0131,Eintracht Frankfurt,Parits,3,,normal,RSSSF
+1971-0131,Eintracht Frankfurt,Hölzenbein,61,,normal,RSSSF
+1971-0131,Eintracht Frankfurt,Lutz,70,,normal,RSSSF
+1971-0131,Bayern de Munique,G.Müller,56,,normal,RSSSF
+1971-0131,Bayern de Munique,G.Müller,58,,normal,RSSSF
+1971-0132,Schalke 04,H.Kremers,14,,normal,RSSSF
+1971-0132,Schalke 04,Rüssmann,58,,normal,RSSSF
+1971-0132,Schalke 04,Fischer,61,,normal,RSSSF
+1971-0132,Schalke 04,Fichtel,76,,normal,RSSSF
+1971-0132,Bochum,Balte,56,,normal,RSSSF
 1971-0133,Fortuna Düsseldorf,Weschke,6,,normal,RSSSF
 1971-0133,Fortuna Düsseldorf,Budde,10,,normal,RSSSF
 1971-0133,Fortuna Düsseldorf,Geye,37,,normal,RSSSF
@@ -7514,7 +7527,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1971-0140,Bayern de Munique,W.Hoffmann,39,,normal,RSSSF
 1971-0140,Bayern de Munique,Beckenbauer,54,,normal,RSSSF
 1971-0140,Bayern de Munique,Breitner,59,,normal,RSSSF
-1971-0140,Borussia Dortmund,Weinkauff 57 Stuttgart 0-1 Schalke (Fischer,73,,normal,RSSSF
+1971-0140,Borussia Dortmund,Weinkauff,57,,normal,RSSSF
 1971-0141,Hamburgo,Volkert,61,,normal,RSSSF
 1971-0141,Hamburgo,Zaczyk,70,,normal,RSSSF
 1971-0141,Werder Bremen,Weist,86,,normal,RSSSF
@@ -7522,6 +7535,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1971-0142,Hannover 96,Weller,40,,normal,RSSSF
 1971-0142,Hannover 96,Weller,51,,normal,RSSSF
 1971-0142,Eintracht Frankfurt,Hölzenbein,35,,normal,RSSSF
+1971-0143,Schalke 04,Fischer,73,,normal,RSSSF
 1971-0144,Bochum,Fechner,13,,normal,RSSSF
 1971-0144,Bochum,Walitza,17,,normal,RSSSF
 1971-0144,Bochum,Etterich,56,,normal,RSSSF
@@ -8201,6 +8215,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1972-0053,Bochum,Wosab,82,,normal,RSSSF
 1972-0054,Werder Bremen,Dietrich,9,,normal,RSSSF
 1972-0054,Hertha Berlin,Gutzeit,41,,normal,RSSSF
+1972-0055,Borussia Mönchengladbach,Wimmer,9,,normal,RSSSF
+1972-0055,Borussia Mönchengladbach,Surau,15,,normal,RSSSF
+1972-0055,Borussia Mönchengladbach,Heynckes,57,,normal,RSSSF
+1972-0055,Kickers Offenbach,Schmitt,27,,normal,RSSSF
+1972-0055,Kickers Offenbach,Schäfer,29,,normal,RSSSF
+1972-0056,Eintracht Frankfurt,Weidle,53,,normal,RSSSF
+1972-0056,Eintracht Frankfurt,Hölzenbein,75,,normal,RSSSF
+1972-0056,Bayern de Munique,G.Müller,86,,normal,RSSSF
 1972-0057,Schalke 04,Scheer,37,,normal,RSSSF
 1972-0057,Schalke 04,E.Kremers,47,,normal,RSSSF
 1972-0057,Schalke 04,Braun,73,,normal,RSSSF
@@ -9473,6 +9495,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1973-0126,Colônia,Löhr,52,,normal,RSSSF
 1973-0127,Fortuna Düsseldorf,Köhnen,50,,normal,RSSSF
 1973-0127,Fortuna Düsseldorf,Geye,74,,normal,RSSSF
+1973-0128,Fortuna Köln,Zimmermann,56,,normal,RSSSF
+1973-0128,Fortuna Köln,Glock,71,,normal,RSSSF
+1973-0128,Bochum,Tenhagen,18,,normal,RSSSF
+1973-0128,Bochum,Walitza,39,,normal,RSSSF
 1973-0129,Hertha Berlin,Gutzeit,26,,normal,RSSSF
 1973-0129,Hertha Berlin,Gutzeit,47,,normal,RSSSF
 1973-0129,Hertha Berlin,Horr,90,,normal,RSSSF
@@ -9482,6 +9508,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1973-0130,Borussia Mönchengladbach,Heynckes,41,,normal,RSSSF
 1973-0130,Borussia Mönchengladbach,Danner,67,,normal,RSSSF
 1973-0130,Borussia Mönchengladbach,Jensen,73,,normal,RSSSF
+1973-0131,Rot-Weiss Essen,Erlhoff,66,,normal,RSSSF
+1973-0131,Rot-Weiss Essen,Erlhoff,81,,penalti,RSSSF
+1973-0131,Rot-Weiss Essen,Ohlicher,87,,normal,RSSSF
+1973-0131,Stuttgart,Weiß,20,,normal,RSSSF
+1973-0131,Stuttgart,Stickel,36,,normal,RSSSF
+1973-0131,Stuttgart,Ettmayer,65,,normal,RSSSF
 1973-0132,Werder Bremen,Weist,50,,normal,RSSSF
 1973-0132,Eintracht Frankfurt,Hölzenbein,9,,normal,RSSSF
 1973-0132,Eintracht Frankfurt,Hölzenbein,59,,normal,RSSSF
@@ -9741,10 +9773,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1973-0201,Fortuna Köln,Wesseler,53,,normal,RSSSF
 1973-0201,Fortuna Köln,Wesseler,89,,normal,RSSSF
 1973-0201,Wuppertal,Cremer,50,,normal,RSSSF
+1973-0202,Hamburgo,Volkert,31,,normal,RSSSF
+1973-0202,Hamburgo,Volkert,66,,normal,RSSSF
+1973-0202,Hamburgo,Heese,78,,normal,RSSSF
+1973-0202,Hamburgo,Hönig,81,,normal,RSSSF
+1973-0202,Eintracht Frankfurt,Rohrbach,40,,normal,RSSSF
+1973-0202,Eintracht Frankfurt,Rohrbach,66,,normal,RSSSF
 1973-0203,Kickers Offenbach,Ritschel,62,,normal,RSSSF
 1973-0203,Kickers Offenbach,Schmidradner,83,,normal,RSSSF
 1973-0203,Hannover 96,Siemensmeyer,54,,normal,RSSSF
 1973-0204,Duisburg,Worm,24,,normal,RSSSF
+1973-0205,Colônia,Löhr,27,,normal,RSSSF
+1973-0205,Colônia,D.Müller,65,,normal,RSSSF
 1973-0206,Borussia Mönchengladbach,Jensen,78,,normal,RSSSF
 1973-0206,Borussia Mönchengladbach,Jensen,84,,normal,RSSSF
 1973-0206,Borussia Mönchengladbach,Heynckes,81,,normal,RSSSF
@@ -9763,8 +9803,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1973-0210,Colônia,Overath,38,,normal,RSSSF
 1973-0210,Hamburgo,Winkler,14,,normal,RSSSF
 1973-0210,Hamburgo,Zaczyk,68,,normal,RSSSF
+1973-0211,Eintracht Frankfurt,Hickersberger,86,,normal,RSSSF
+1973-0211,Eintracht Frankfurt,Grabowski,88,,penalti,RSSSF
+1973-0211,Kickers Offenbach,Kliemann,16,,normal,RSSSF
+1973-0211,Kickers Offenbach,Ritschel,53,,penalti,RSSSF
 1973-0213,Fortuna Düsseldorf,Budde,58,,normal,RSSSF
 1973-0213,Hertha Berlin,Horr,15,,normal,RSSSF
+1973-0214,Borussia Mönchengladbach,Jensen,7,,normal,RSSSF
+1973-0214,Borussia Mönchengladbach,Heynckes,25,,normal,RSSSF
 1973-0216,Werder Bremen,Bracht,30,,normal,RSSSF
 1973-0216,Bayern de Munique,Hoeneß,74,,normal,RSSSF
 1973-0217,Bayern de Munique,Breitner,12,,normal,RSSSF
@@ -9868,6 +9914,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1973-0246,Eintracht Frankfurt,Rohrbach,65,,normal,RSSSF
 1973-0246,Eintracht Frankfurt,Parits,90,,normal,RSSSF
 1973-0247,Schalke 04,Fischer,45,,normal,RSSSF
+1973-0248,Hannover 96,Damjanoff,43,,normal,RSSSF
+1973-0248,Hannover 96,Höfer,47,,normal,RSSSF
+1973-0248,Hannover 96,Siemensmeyer,77,,penalti,RSSSF
+1973-0248,Hertha Berlin,Brück,65,,normal,RSSSF
 1973-0249,Bayern de Munique,Beckenbauer,22,,normal,RSSSF
 1973-0249,Bayern de Munique,G.Müller,59,,normal,RSSSF
 1973-0249,Bayern de Munique,Hoeneß,65,,normal,RSSSF
@@ -9878,6 +9928,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1973-0250,Stuttgart,Stickel,35,,normal,RSSSF
 1973-0251,Bochum,Lameck,43,,normal,RSSSF
 1973-0251,Bochum,Majgl,84,,normal,RSSSF
+1973-0252,Werder Bremen,Weist,2,,normal,RSSSF
+1973-0252,Werder Bremen,Höttges,27,,penalti,RSSSF
+1973-0252,Werder Bremen,Roentved,47,,normal,RSSSF
 1973-0253,Bayern de Munique,Schwarzenbeck,74,,normal,RSSSF
 1973-0253,Kaiserslautern,Sandberg,58,,normal,RSSSF
 1973-0254,Borussia Mönchengladbach,Rupp,2,,normal,RSSSF
@@ -10098,10 +10151,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1974-0014,Borussia Mönchengladbach,Wittkamp,76,,normal,RSSSF
 1974-0015,Duisburg,Büssers,53,,normal,RSSSF
 1974-0015,Duisburg,Worm,67,,normal,RSSSF
+1974-0016,Rot-Weiss Essen,Lippens,59,,normal,RSSSF
+1974-0016,Rot-Weiss Essen,Burgsmüller,71,,normal,RSSSF
 1974-0017,Tennis Borussia Berlin,Geyer,14,,normal,RSSSF
 1974-0017,Tennis Borussia Berlin,Geyer,24,,normal,RSSSF
 1974-0017,Tennis Borussia Berlin,Geyer,89,,normal,RSSSF
 1974-0017,Tennis Borussia Berlin,Stolzenburg,76,,normal,RSSSF
+1974-0018,Bochum,Balte,22,,penalti,RSSSF
+1974-0018,Bochum,Eggert,44,,normal,RSSSF
+1974-0018,Bochum,Kaczor,74,,normal,RSSSF
+1974-0018,Colônia,D.Müller,7,,normal,RSSSF
+1974-0018,Colônia,Löhr,35,,normal,RSSSF
 1974-0019,Borussia Mönchengladbach,Bonhof,36,,penalti,RSSSF
 1974-0019,Borussia Mönchengladbach,Wittkamp,47,,normal,RSSSF
 1974-0019,Borussia Mönchengladbach,Simonsen,61,,normal,RSSSF
@@ -11261,6 +11321,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1975-0059,Hertha Berlin,Beer,20,,normal,RSSSF
 1975-0059,Hertha Berlin,Fischer,48,,normal,RSSSF
 1975-0059,Schalke 04,Kostedde,6,,normal,RSSSF
+1975-0060,Karlsruhe,Gutzeit,63,,penalti,RSSSF
 1975-0061,Rot-Weiss Essen,Huhse,2,,normal,RSSSF
 1975-0061,Rot-Weiss Essen,Burgsmüller,35,,normal,RSSSF
 1975-0061,Rot-Weiss Essen,Burgsmüller,90,,penalti,RSSSF
@@ -11269,6 +11330,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1975-0061,Kaiserslautern,Toppmöller,78,,normal,RSSSF
 1975-0062,Bochum,Köper,39,,normal,RSSSF
 1975-0062,Bochum,Balte,57,,normal,RSSSF
+1975-0063,Werder Bremen,Höttges,40,,penalti,RSSSF
+1975-0063,Werder Bremen,Röber,42,,normal,RSSSF
+1975-0063,Werder Bremen,Weist,84,,normal,RSSSF
+1975-0063,Colônia,Overath,31,,normal,RSSSF
+1975-0063,Colônia,Flohe,38,,normal,RSSSF
 1975-0064,Kaiserslautern,Toppmöller,47,,normal,RSSSF
 1975-0064,Kaiserslautern,Diehl,75,,penalti,RSSSF
 1975-0064,Bochum,Schwarz,77,,contra,RSSSF
@@ -11335,6 +11401,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1975-0081,Werder Bremen,Roentved,27,,normal,RSSSF
 1975-0081,Werder Bremen,Görts,52,,normal,RSSSF
 1975-0081,Werder Bremen,Weist,67,,penalti,RSSSF
+1975-0082,Kaiserslautern,Toppmöller,34,,normal,RSSSF
+1975-0082,Kaiserslautern,Toppmöller,85,,normal,RSSSF
+1975-0082,Bayern de Munique,Wunder,38,,normal,RSSSF
 1975-0083,Colônia,Brücken,53,,normal,RSSSF
 1975-0083,Colônia,Simmet,58,,normal,RSSSF
 1975-0083,Colônia,Löhr,73,,normal,RSSSF
@@ -11346,6 +11415,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1975-0085,Werder Bremen,Röber,85,,normal,RSSSF
 1975-0086,Fortuna Düsseldorf,Herzog,70,,normal,RSSSF
 1975-0086,Fortuna Düsseldorf,Geye,72,,normal,RSSSF
+1975-0087,Hamburgo,Nogly,23,,normal,RSSSF
+1975-0087,Hamburgo,Björnmose,25,,normal,RSSSF
+1975-0087,Hamburgo,Reimann,39,,normal,RSSSF
+1975-0087,Hamburgo,Volkert,71,,penalti,RSSSF
+1975-0087,Eintracht Frankfurt,Wenzel,17,,normal,RSSSF
+1975-0087,Eintracht Frankfurt,Neuberger,65,,normal,RSSSF
 1975-0088,Hannover 96,Anders,42,,normal,RSSSF
 1975-0088,Hannover 96,Stegmayer,58,,normal,RSSSF
 1975-0088,Hertha Berlin,Beer,9,,normal,RSSSF
@@ -11365,8 +11440,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1975-0092,Schalke 04,Lütkebohmert,65,,normal,RSSSF
 1975-0092,Schalke 04,H.Kremers,75,,normal,RSSSF
 1975-0093,Bayern de Munique,Kapellmann,13,,normal,RSSSF
+1975-0094,Eintracht Braunschweig,Erler,3,,normal,RSSSF
+1975-0094,Eintracht Braunschweig,Frank,11,,normal,RSSSF
+1975-0094,Eintracht Braunschweig,Hollmann,67,,normal,RSSSF
+1975-0094,Hannover 96,J.Weber,35,,normal,RSSSF
+1975-0094,Hannover 96,Hayduk,51,,normal,RSSSF
 1975-0095,Eintracht Frankfurt,Nickel,12,,normal,RSSSF
 1975-0095,Duisburg,Büssers,59,,normal,RSSSF
+1975-0097,Hertha Berlin,Beer,14,,normal,RSSSF
+1975-0097,Hertha Berlin,Beer,83,,normal,RSSSF
+1975-0097,Hertha Berlin,Horr,54,,normal,RSSSF
 1975-0098,Werder Bremen,Höttges,31,,penalti,RSSSF
 1975-0098,Werder Bremen,Röber,51,,normal,RSSSF
 1975-0098,Werder Bremen,Müllner,90,,normal,RSSSF
@@ -11749,6 +11832,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1975-0226,Colônia,Brücken,80,,normal,RSSSF
 1975-0227,Borussia Mönchengladbach,Heynckes,90,,normal,RSSSF
 1975-0227,Hertha Berlin,Beer,30,,normal,RSSSF
+1975-0228,Schalke 04,Fischer,18,,normal,RSSSF
+1975-0228,Schalke 04,Fischer,26,,normal,RSSSF
+1975-0228,Schalke 04,Fischer,37,,normal,RSSSF
+1975-0228,Schalke 04,Fischer,79,,normal,RSSSF
+1975-0228,Schalke 04,Abramczik,61,,normal,RSSSF
+1975-0228,Schalke 04,E.Kremers,70,,normal,RSSSF
+1975-0228,Karlsruhe,Schäffner,39,,normal,RSSSF
+1975-0228,Karlsruhe,Schäffner,81,,normal,RSSSF
 1975-0229,Fortuna Düsseldorf,Mattsson,45,,normal,RSSSF
 1975-0229,Fortuna Düsseldorf,Geye,53,,normal,RSSSF
 1975-0229,Fortuna Düsseldorf,Geye,55,,normal,RSSSF
@@ -11764,6 +11855,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1975-0231,Hannover 96,Lüttges,47,,normal,RSSSF
 1975-0231,Bayern de Munique,Kapellmann,16,,normal,RSSSF
 1975-0231,Bayern de Munique,Dürnberger,79,,normal,RSSSF
+1975-0232,Kickers Offenbach,Hickersberger,19,,normal,RSSSF
+1975-0232,Kickers Offenbach,Ritschel,25,,penalti,RSSSF
+1975-0232,Kickers Offenbach,Ritschel,65,,normal,RSSSF
+1975-0232,Kickers Offenbach,Held,62,,normal,RSSSF
+1975-0232,Eintracht Braunschweig,Gersdorff,11,,normal,RSSSF
+1975-0232,Eintracht Braunschweig,Popivoda,28,,normal,RSSSF
 1975-0233,Bochum,Pochstein,88,,normal,RSSSF
 1975-0233,Schalke 04,E.Kremers,35,,normal,RSSSF
 1975-0233,Schalke 04,Bongartz,51,,normal,RSSSF
@@ -11814,12 +11911,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1975-0247,Borussia Mönchengladbach,Bonhof,58,,normal,RSSSF
 1975-0247,Borussia Mönchengladbach,Simonsen,62,,normal,RSSSF
 1975-0247,Borussia Mönchengladbach,Klinkhammer,74,,normal,RSSSF
+1975-0248,Bayern de Munique,G.Müller,74,,normal,RSSSF
 1975-0249,Hannover 96,Stiller,50,,penalti,RSSSF
 1975-0249,Hannover 96,Milewski,62,,normal,RSSSF
 1975-0250,Kickers Offenbach,Bastrup,45,,normal,RSSSF
 1975-0250,Kickers Offenbach,Berg,60,,normal,RSSSF
 1975-0251,Duisburg,Büssers,62,,normal,RSSSF
-1975-0251,Eintracht Frankfurt,Kraus 44( Hamburger 0-1 Bayern (G.Müller,74,,normal,RSSSF
+1975-0251,Eintracht Frankfurt,Kraus,44,,normal,RSSSF
 1975-0252,Rot-Weiss Essen,Burgsmüller,84,,normal,RSSSF
 1975-0253,Karlsruhe,Bredenfeld,13,,normal,RSSSF
 1975-0253,Karlsruhe,Kübler,44,,normal,RSSSF
@@ -12279,6 +12377,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1976-0083,Colônia,D.Müller,84,,normal,RSSSF
 1976-0083,Colônia,Konopka,88,,penalti,RSSSF
 1976-0083,Saarbrücken,Traser,73,,penalti,RSSSF
+1976-0084,Eintracht Braunschweig,Frank,73,,normal,RSSSF
+1976-0084,Borussia Mönchengladbach,Simonsen,86,,normal,RSSSF
 1976-0085,Eintracht Frankfurt,Nickel,40,,penalti,RSSSF
 1976-0085,Eintracht Frankfurt,Nickel,73,,normal,RSSSF
 1976-0085,Eintracht Frankfurt,Wenzel,63,,normal,RSSSF
@@ -12294,11 +12394,26 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1976-0088,Bochum,Bast,39,,normal,RSSSF
 1976-0088,Bochum,Hrubesch,49,,normal,RSSSF
 1976-0088,Bochum,Hrubesch,53,,penalti,RSSSF
+1976-0089,Tennis Borussia Berlin,Wendt,7,,normal,RSSSF
+1976-0089,Tennis Borussia Berlin,Wendt,37,,normal,RSSSF
+1976-0089,Tennis Borussia Berlin,Schmitz,42,,normal,RSSSF
+1976-0089,Tennis Borussia Berlin,Schneider,90,,normal,RSSSF
+1976-0089,Karlsruhe,Trenkel,58,,normal,RSSSF
+1976-0089,Karlsruhe,Janzon,62,,normal,RSSSF
 1976-0090,Werder Bremen,Weist,36,,normal,RSSSF
 1976-0090,Werder Bremen,Röber,88,,normal,RSSSF
 1976-0090,Bayern de Munique,G.Müller,19,,normal,RSSSF
 1976-0090,Bayern de Munique,Dürnberger,68,,normal,RSSSF
 1976-0090,Bayern de Munique,Geils,73,,contra,RSSSF
+1976-0091,Borussia Mönchengladbach,Heynckes,45,,normal,RSSSF
+1976-0091,Borussia Mönchengladbach,Heynckes,48,,normal,RSSSF
+1976-0091,Borussia Mönchengladbach,Stielike,73,,normal,RSSSF
+1976-0092,Borussia Dortmund,Lippens,24,,normal,RSSSF
+1976-0092,Borussia Dortmund,Hartl,64,,normal,RSSSF
+1976-0092,Borussia Dortmund,Kostedde,83,,normal,RSSSF
+1976-0092,Borussia Dortmund,Huber,90,,penalti,RSSSF
+1976-0092,Rot-Weiss Essen,Lorant,20,,normal,RSSSF
+1976-0092,Rot-Weiss Essen,Surau,67,,normal,RSSSF
 1976-0093,Werder Bremen,Bracht,53,,normal,RSSSF
 1976-0093,Werder Bremen,Konschal,60,,normal,RSSSF
 1976-0094,Saarbrücken,Denz,15,,normal,RSSSF
@@ -12654,6 +12769,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1976-0195,Tennis Borussia Berlin,Stradt,44,,normal,RSSSF
 1976-0195,Tennis Borussia Berlin,Berkemeier,68,,normal,RSSSF
 1976-0195,Tennis Borussia Berlin,Subklewe,74,,normal,RSSSF
+1976-0196,Saarbrücken,Ellbracht,80,,normal,RSSSF
+1976-0196,Saarbrücken,Stegmayer,85,,normal,RSSSF
+1976-0196,Eintracht Frankfurt,Grabowski,31,,normal,RSSSF
+1976-0196,Eintracht Frankfurt,Stepanovic,45,,normal,RSSSF
 1976-0197,Bayern de Munique,Künkel,26,,normal,RSSSF
 1976-0197,Bochum,Kaczor,13,,normal,RSSSF
 1976-0199,Schalke 04,Abramczik,56,,normal,RSSSF
@@ -12661,6 +12780,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1976-0199,Eintracht Braunschweig,Holzer,2,,normal,RSSSF
 1976-0199,Eintracht Braunschweig,Frank,50,,normal,RSSSF
 1976-0199,Eintracht Braunschweig,Popivoda,60,,normal,RSSSF
+1976-0200,Hamburgo,Volkert,17,,normal,RSSSF
+1976-0200,Fortuna Düsseldorf,Seel,88,,normal,RSSSF
 1976-0201,Hertha Berlin,Granitza,25,,normal,RSSSF
 1976-0201,Hertha Berlin,Gersdorff,36,,normal,RSSSF
 1976-0201,Hertha Berlin,Gersdorff,52,,normal,RSSSF
@@ -12858,6 +12979,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1976-0261,Werder Bremen,Röber,47,,normal,RSSSF
 1976-0261,Werder Bremen,Wörmer,76,,contra,RSSSF
 1976-0261,Rot-Weiss Essen,Hrubesch,38,,normal,RSSSF
+1976-0262,Fortuna Düsseldorf,Szymanek,37,,normal,RSSSF
+1976-0262,Fortuna Düsseldorf,Seel,66,,normal,RSSSF
+1976-0262,Fortuna Düsseldorf,Allofs,83,,normal,RSSSF
+1976-0262,Borussia Dortmund,Burgsmüller,20,,normal,RSSSF
+1976-0262,Borussia Dortmund,Votava,59,,normal,RSSSF
 1976-0263,Rot-Weiss Essen,Briegel,4,,normal,RSSSF
 1976-0263,Rot-Weiss Essen,Fürhoff,82,,normal,RSSSF
 1976-0263,Rot-Weiss Essen,Lorant,85,,normal,RSSSF
@@ -12879,6 +13005,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1976-0265,Bayern de Munique,Müller,70,,normal,RSSSF
 1976-0266,Eintracht Braunschweig,Popivoda,40,,normal,RSSSF
 1976-0266,Eintracht Braunschweig,Frank,65,,normal,RSSSF
+1976-0267,Eintracht Frankfurt,Kraus,5,,normal,RSSSF
+1976-0267,Eintracht Frankfurt,Kraus,52,,normal,RSSSF
+1976-0267,Eintracht Frankfurt,Wenzel,13,,normal,RSSSF
+1976-0267,Eintracht Frankfurt,Wenzel,89,,normal,RSSSF
+1976-0267,Eintracht Frankfurt,Trinklein,61,,normal,RSSSF
+1976-0267,Eintracht Frankfurt,Reichel,65,,normal,RSSSF
+1976-0267,Eintracht Frankfurt,Hölzenbein,76,,normal,RSSSF
+1976-0267,Werder Bremen,Meininger,42,,normal,RSSSF
 1976-0268,Schalke 04,Abramczik,6,,normal,RSSSF
 1976-0269,Hamburgo,Volkert,37,,normal,RSSSF
 1976-0269,Hamburgo,Memering,61,,normal,RSSSF
@@ -13259,6 +13393,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1977-0066,Bochum,Breitner,14,,penalti,RSSSF
 1977-0067,Schalke 04,E.Kremers,9,,normal,RSSSF
 1977-0068,Hamburgo,Nogly,13,,normal,RSSSF
+1977-0069,Hertha Berlin,K-H.Förster,44,,normal,RSSSF
+1977-0069,Stuttgart,D.Hoeneß,78,,normal,RSSSF
+1977-0070,1860 Munique,Hartwig,72,,normal,RSSSF
+1977-0070,1860 Munique,Haunstein,89,,normal,RSSSF
+1977-0070,Eintracht Frankfurt,Wenzel,20,,normal,RSSSF
+1977-0070,Eintracht Frankfurt,Wenzel,35,,normal,RSSSF
+1977-0070,Eintracht Frankfurt,Kraus,53,,normal,RSSSF
+1977-0070,Eintracht Frankfurt,Hölzenbein,67,,normal,RSSSF
 1977-0072,Fortuna Düsseldorf,G.Zimmermann,40,,normal,RSSSF
 1977-0072,Fortuna Düsseldorf,Bommer,83,,normal,RSSSF
 1977-0072,Saarbrücken,Lorant,31,,penalti,RSSSF
@@ -13323,6 +13465,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1977-0090,1860 Munique,Hartwig,60,,normal,RSSSF
 1977-0090,Stuttgart,D.Hoeneß,45,,normal,RSSSF
 1977-0090,Stuttgart,D.Hoeneß,68,,normal,RSSSF
+1977-0091,Colônia,D.Müller,18,,normal,RSSSF
+1977-0091,Colônia,R.Gerber,64,,normal,RSSSF
+1977-0091,Colônia,van Gool,65,,normal,RSSSF
+1977-0091,Hertha Berlin,Beer,73,,normal,RSSSF
 1977-0092,Saarbrücken,Lorant,34,,penalti,RSSSF
 1977-0092,Saarbrücken,B.Förster,38,,normal,RSSSF
 1977-0092,Schalke 04,Bongartz,9,,normal,RSSSF
@@ -13342,6 +13488,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1977-0097,Stuttgart,Ohlicher,83,,normal,RSSSF
 1977-0097,Eintracht Frankfurt,Neuberger,27,,normal,RSSSF
 1977-0098,Kaiserslautern,Riedl,83,,normal,RSSSF
+1977-0099,Werder Bremen,Höttges,35,,penalti,RSSSF
+1977-0099,Werder Bremen,Röber,81,,penalti,RSSSF
+1977-0099,Werder Bremen,Roentved,89,,normal,RSSSF
+1977-0099,Borussia Mönchengladbach,Simonsen,33,,normal,RSSSF
+1977-0099,Borussia Mönchengladbach,Schäfer,78,,normal,RSSSF
 1977-0100,Stuttgart,Kelsch,26,,normal,RSSSF
 1977-0100,Stuttgart,Hadewicz,28,,normal,RSSSF
 1977-0100,Stuttgart,Stickel,39,,contra,RSSSF
@@ -13350,6 +13501,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1977-0101,Borussia Mönchengladbach,Heynckes,48,,normal,RSSSF
 1977-0102,Borussia Dortmund,Burgsmüller,17,,normal,RSSSF
 1977-0102,Borussia Dortmund,Burgsmüller,50,,normal,RSSSF
+1977-0103,Eintracht Frankfurt,Hölzenbein,11,,normal,RSSSF
+1977-0103,Eintracht Frankfurt,Hölzenbein,67,,normal,RSSSF
+1977-0103,Eintracht Frankfurt,Kraus,43,,normal,RSSSF
+1977-0103,Eintracht Frankfurt,Nickel,49,,normal,RSSSF
+1977-0103,Eintracht Frankfurt,Grabowski,87,,normal,RSSSF
+1977-0103,St. Pauli,Gerber,7,,normal,RSSSF
+1977-0103,St. Pauli,Box,80,,normal,RSSSF
 1977-0104,Schalke 04,Demange,24,,normal,RSSSF
 1977-0104,Schalke 04,Fischer,31,,normal,RSSSF
 1977-0104,Schalke 04,Bittcher,44,,normal,RSSSF
@@ -13362,6 +13520,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1977-0107,Duisburg,Dietz,70,,normal,RSSSF
 1977-0107,Colônia,H.Zimmermann,10,,normal,RSSSF
 1977-0107,Colônia,D.Müller,28,,normal,RSSSF
+1977-0108,Fortuna Düsseldorf,Schmitz,6,,normal,RSSSF
 1977-0109,Colônia,Cullmann,5,,normal,RSSSF
 1977-0109,Colônia,Cullmann,27,,normal,RSSSF
 1977-0109,Colônia,van Gool,13,,normal,RSSSF
@@ -13893,6 +14052,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1977-0281,Schalke 04,Fischer,90,,normal,RSSSF
 1977-0282,Werder Bremen,Röber,43,,normal,RSSSF
 1977-0282,Werder Bremen,Dreßel,91,,normal,RSSSF
+1977-0283,Hamburgo,Keegan,26,,normal,RSSSF
+1977-0283,Hamburgo,Keller,45,,normal,RSSSF
+1977-0283,Hamburgo,Bertl,73,,normal,RSSSF
+1977-0283,Hamburgo,Volkert,87,,normal,RSSSF
+1977-0283,Borussia Dortmund,Theis,57,,normal,RSSSF
 1977-0284,Hertha Berlin,Beer,52,,normal,RSSSF
 1977-0284,Saarbrücken,Bender,85,,normal,RSSSF
 1977-0285,Duisburg,Stolzenburg,9,,normal,RSSSF
@@ -13901,6 +14065,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1977-0285,Eintracht Braunschweig,Seliger,64,,normal,RSSSF
 1977-0286,1860 Munique,Vöhringer,68,,normal,RSSSF
 1977-0286,Bayern de Munique,U.Hoeneß,59,,normal,RSSSF
+1977-0287,Stuttgart,Ohlicher,67,,normal,RSSSF
+1977-0287,Fortuna Düsseldorf,G.Zimmermann,87,,normal,RSSSF
 1977-0288,Bochum,Eggert,5,,normal,RSSSF
 1977-0288,Bochum,Holz,71,,normal,RSSSF
 1977-0288,Bochum,Woelk,77,,penalti,RSSSF
@@ -13998,6 +14164,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1978-0010,Kaiserslautern,Kliemann,70,,contra,RSSSF
 1978-0010,Kaiserslautern,Schwarz,79,,normal,RSSSF
 1978-0010,Kaiserslautern,Neues,88,,normal,RSSSF
+1978-0011,Colônia,Cullmann,48,,normal,RSSSF
+1978-0011,Colônia,Cullmann,73,,normal,RSSSF
+1978-0011,Darmstadt 98,Cestonaro,5,,normal,RSSSF
+1978-0012,Arminia Bielefeld,Sackewitz,10,,normal,RSSSF
+1978-0012,Arminia Bielefeld,Eilenfeldt,32,,normal,RSSSF
+1978-0012,Arminia Bielefeld,Moors,65,,normal,RSSSF
+1978-0012,Schalke 04,Fischer,23,,normal,RSSSF
+1978-0012,Schalke 04,Abramczik,27,,normal,RSSSF
 1978-0013,Bayern de Munique,G.Müller,2,,normal,RSSSF
 1978-0013,Bayern de Munique,G.Müller,84,,normal,RSSSF
 1978-0013,Bayern de Munique,Breitner,12,,normal,RSSSF
@@ -14010,6 +14184,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1978-0014,Borussia Mönchengladbach,Simonsen,36,,normal,RSSSF
 1978-0014,Borussia Dortmund,Geyer,35,,normal,RSSSF
 1978-0014,Borussia Dortmund,Vöge,47,,normal,RSSSF
+1978-0015,Eintracht Frankfurt,Kraus,2,,normal,RSSSF
+1978-0015,Eintracht Frankfurt,Wenzel,14,,normal,RSSSF
+1978-0015,Eintracht Frankfurt,Nickel,81,,normal,RSSSF
+1978-0015,Eintracht Braunschweig,Hölzenbein,55,,normal,RSSSF
 1978-0016,Stuttgart,Beck,27,,normal,RSSSF
 1978-0016,Stuttgart,Volkert,37,,penalti,RSSSF
 1978-0016,Stuttgart,Volkert,50,,normal,RSSSF
@@ -14634,7 +14812,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1978-0218,Duisburg,Dietz,50,,normal,RSSSF
 1978-0218,Duisburg,Jakobs,63,,normal,RSSSF
 1978-0218,Colônia,Neumann,40,,normal,RSSSF
+1978-0219,Kaiserslautern,Wendt,1,,normal,RSSSF
+1978-0219,Kaiserslautern,Wendt,13,,normal,RSSSF
+1978-0219,Kaiserslautern,Bongartz,8,,normal,RSSSF
+1978-0219,Borussia Dortmund,Burgsmüller,56,,normal,RSSSF
 1978-0220,Colônia,Zimmermann,87,,normal,RSSSF
+1978-0221,Nuremberg,Weyerich,11,,normal,RSSSF
+1978-0221,Nuremberg,Szymanek,42,,normal,RSSSF
+1978-0221,Nuremberg,Lieberwirth,69,,normal,RSSSF
+1978-0221,Hamburgo,Buljan,12,,normal,RSSSF
+1978-0221,Hamburgo,Hrubesch,30,,normal,RSSSF
+1978-0221,Hamburgo,Hidien,35,,normal,RSSSF
 1978-0222,Fortuna Düsseldorf,Bommer,51,,normal,RSSSF
 1978-0222,Fortuna Düsseldorf,K.Allofs,87,,normal,RSSSF
 1978-0222,Eintracht Braunschweig,Merkhoffer,73,,normal,RSSSF
@@ -14863,12 +15051,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1978-0297,Kaiserslautern,Meier,69,,normal,RSSSF
 1978-0298,Kaiserslautern,Schwarz,84,,normal,RSSSF
 1978-0298,Bochum,Abel,62,,normal,RSSSF
+1978-0299,Colônia,H.Zimmermann,47,,penalti,RSSSF
+1978-0299,Colônia,Okudera,78,,normal,RSSSF
+1978-0299,Colônia,Littbarski,90,,normal,RSSSF
+1978-0299,Hertha Berlin,Krämer,52,,normal,RSSSF
 1978-0300,Nuremberg,Schmider,60,,normal,RSSSF
 1978-0300,Nuremberg,Täuber,86,,normal,RSSSF
 1978-0300,Werder Bremen,Röber,67,,normal,RSSSF
 1978-0300,Werder Bremen,Linz,71,,normal,RSSSF
 1978-0301,Borussia Dortmund,Segler,18,,normal,RSSSF
 1978-0301,Borussia Dortmund,Vöge,30,,normal,RSSSF
+1978-0302,Eintracht Braunschweig,Handschuh,38,,normal,RSSSF
+1978-0302,Eintracht Braunschweig,Popivoda,55,,normal,RSSSF
+1978-0302,Schalke 04,Fischer,82,,normal,RSSSF
 1978-0303,Fortuna Düsseldorf,Schmitz,21,,normal,RSSSF
 1978-0303,Fortuna Düsseldorf,K.Allofs,62,,normal,RSSSF
 1978-0303,Fortuna Düsseldorf,K.Allofs,66,,normal,RSSSF
@@ -14880,6 +15075,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1978-0304,Bayern de Munique,Rummenigge,80,,normal,RSSSF
 1978-0305,Eintracht Frankfurt,Pezzey,11,,normal,RSSSF
 1978-0305,Eintracht Frankfurt,Schaub,33,,normal,RSSSF
+1978-0306,Darmstadt 98,Metz,83,,normal,RSSSF
+1978-0306,Stuttgart,Ha.Müller,17,,normal,RSSSF
+1978-0306,Stuttgart,D.Hoeneß,19,,normal,RSSSF
+1978-0306,Stuttgart,D.Hoeneß,78,,normal,RSSSF
+1978-0306,Stuttgart,Ohlicher,38,,normal,RSSSF
+1978-0306,Stuttgart,Ohlicher,73,,normal,RSSSF
+1978-0306,Stuttgart,Volkert,54,,normal,RSSSF
+1978-0306,Stuttgart,Volkert,65,,penalti,RSSSF
 1979-0001,Kaiserslautern,Neues,14,,normal,RSSSF
 1979-0001,Kaiserslautern,Geye,42,,normal,RSSSF
 1979-0001,Kaiserslautern,Geye,66,,normal,RSSSF
@@ -15098,6 +15301,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1979-0072,Borussia Dortmund,Vöge,78,,normal,RSSSF
 1979-0073,Borussia Dortmund,Burgsmüller,24,,normal,RSSSF
 1979-0073,Borussia Dortmund,Burgsmüller,86,,normal,RSSSF
+1979-0074,Kaiserslautern,Wolf,21,,normal,RSSSF
+1979-0074,Kaiserslautern,Neues,32,,normal,RSSSF
+1979-0074,Kaiserslautern,Neues,79,,normal,RSSSF
+1979-0074,Kaiserslautern,Melzer,43,,normal,RSSSF
 1979-0075,Colônia,Schuster,14,,normal,RSSSF
 1979-0075,Colônia,Willmer,39,,normal,RSSSF
 1979-0075,Colônia,Strack,43,,normal,RSSSF
@@ -15111,6 +15318,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1979-0076,Schalke 04,Berkemeier,90,,normal,RSSSF
 1979-0076,Schalke 04,Wuttke,51,,normal,RSSSF
 1979-0076,Schalke 04,Fischer,64,,normal,RSSSF
+1979-0077,Eintracht Frankfurt,Körbel,67,,normal,RSSSF
+1979-0077,Eintracht Frankfurt,Nickel,70,,normal,RSSSF
+1979-0077,Eintracht Frankfurt,Karger,78,,normal,RSSSF
+1979-0077,Bayern de Munique,Horsmann,18,,normal,RSSSF
+1979-0077,Bayern de Munique,Rummenigge,61,,normal,RSSSF
 1979-0078,Fortuna Düsseldorf,Schmitz,16,,normal,RSSSF
 1979-0078,Fortuna Düsseldorf,K.Allofs,45,,normal,RSSSF
 1979-0078,Fortuna Düsseldorf,K.Allofs,83,,normal,RSSSF
@@ -15365,6 +15577,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1979-0164,Colônia,Neumann,78,,normal,RSSSF
 1979-0164,Colônia,Schuster,84,,normal,RSSSF
 1979-0164,Borussia Dortmund,Vöge,90,,normal,RSSSF
+1979-0165,Bayern de Munique,Kraus,56,,normal,RSSSF
+1979-0165,Bayern de Munique,Rummenigge,67,,normal,RSSSF
+1979-0165,Bayern de Munique,Niedermayer,83,,normal,RSSSF
+1979-0165,Schalke 04,Rüssmann,80,,penalti,RSSSF
+1979-0166,Borussia Mönchengladbach,Nickel,39,,normal,RSSSF
+1979-0166,Borussia Mönchengladbach,Schäffer,88,,normal,RSSSF
+1979-0166,Hamburgo,Reimann,26,,normal,RSSSF
+1979-0166,Hamburgo,Keegan,37,,normal,RSSSF
 1979-0167,Eintracht Frankfurt,Karger,38,,normal,RSSSF
 1979-0167,Fortuna Düsseldorf,T.Allofs,2,,normal,RSSSF
 1979-0167,Fortuna Düsseldorf,Zewe,82,,normal,RSSSF
@@ -16036,9 +16256,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1980-0059,Karlsruhe,Günther,80,,normal,RSSSF
 1980-0059,Schalke 04,Kügler,1,,normal,RSSSF
 1980-0059,Schalke 04,Kügler,24,,normal,RSSSF
+1980-0060,Duisburg,Grillemeier,34,,normal,RSSSF
+1980-0060,Duisburg,Gores,83,,normal,RSSSF
+1980-0060,Duisburg,Steininger,87,,normal,RSSSF
+1980-0060,Colônia,D.Müller,47,,normal,RSSSF
+1980-0060,Colônia,D.Müller,60,,normal,RSSSF
+1980-0060,Colônia,Strack,52,,normal,RSSSF
+1980-0060,Colônia,Littbarski,71,,normal,RSSSF
 1980-0062,Stuttgart,Klotz,88,,normal,RSSSF
 1980-0062,Bayern de Munique,Dürnberger,32,,normal,RSSSF
 1980-0062,Bayern de Munique,Kraus,73,,normal,RSSSF
+1980-0063,Bochum,Gross,50,,normal,RSSSF
+1980-0063,Bochum,Abel,57,,penalti,RSSSF
 1980-0064,Borussia Mönchengladbach,Matthäus,43,,normal,RSSSF
 1980-0064,Borussia Mönchengladbach,Bruns,70,,normal,RSSSF
 1980-0064,Bochum,Abel,52,,penalti,RSSSF
@@ -16231,6 +16460,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1980-0116,Bochum,Bast,39,,normal,RSSSF
 1980-0116,Bochum,Bast,66,,normal,RSSSF
 1980-0116,Schalke 04,Jara,45,,normal,RSSSF
+1980-0117,Arminia Bielefeld,Angele,51,,normal,RSSSF
+1980-0117,Arminia Bielefeld,Schock,71,,normal,RSSSF
+1980-0117,Arminia Bielefeld,Geils,89,,normal,RSSSF
+1980-0117,Bochum,Pinkall,41,,normal,RSSSF
+1980-0117,Bochum,Pinkall,75,,normal,RSSSF
+1980-0117,Bochum,Abel,68,,normal,RSSSF
 1980-0118,Uerdingen,Hofmann,5,,normal,RSSSF
 1980-0118,Uerdingen,Raschid,6,,penalti,RSSSF
 1980-0118,Uerdingen,Raschid,87,,normal,RSSSF
@@ -16250,6 +16485,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1980-0122,Borussia Dortmund,Votava,85,,normal,RSSSF
 1980-0122,Kaiserslautern,Riedl,25,,normal,RSSSF
 1980-0122,Kaiserslautern,Melzer,69,,normal,RSSSF
+1980-0123,Schalke 04,Elgert,18,,normal,RSSSF
+1980-0123,Schalke 04,Bittcher,24,,normal,RSSSF
+1980-0123,Duisburg,Büssers,22,,normal,RSSSF
+1980-0123,Duisburg,Büssers,56,,normal,RSSSF
 1980-0124,Fortuna Düsseldorf,Seel,15,,normal,RSSSF
 1980-0124,Fortuna Düsseldorf,Theis,52,,normal,RSSSF
 1980-0124,Nuremberg,Brunner,26,,normal,RSSSF
@@ -16590,6 +16829,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1980-0233,Fortuna Düsseldorf,Dusend,50,,normal,RSSSF
 1980-0233,Fortuna Düsseldorf,K.Allofs,90,,normal,RSSSF
 1980-0233,Stuttgart,Tüfekci,16,,normal,RSSSF
+1980-0234,Duisburg,Dietz,17,,normal,RSSSF
+1980-0234,Duisburg,Seliger,32,,normal,RSSSF
+1980-0234,Duisburg,Büssers,82,,normal,RSSSF
+1980-0234,Uerdingen,Eggeling,62,,normal,RSSSF
+1980-0234,Uerdingen,Hofmann,80,,normal,RSSSF
+1980-0235,Nuremberg,Beierlorzer,64,,normal,RSSSF
+1980-0235,Nuremberg,Hannes,70,,contra,RSSSF
 1980-0236,Bayer Leverkusen,Gelsdorf,2,,normal,RSSSF
 1980-0236,Bayer Leverkusen,Ökland,68,,normal,RSSSF
 1980-0237,Hamburgo,Reimann,73,,normal,RSSSF
@@ -16949,6 +17195,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1981-0039,Borussia Mönchengladbach,Hannes,35,,penalti,RSSSF
 1981-0039,Kaiserslautern,Brehme,39,,normal,RSSSF
 1981-0039,Kaiserslautern,Dusek,66,,normal,RSSSF
+1981-0040,Hamburgo,Hrubesch,55,,normal,RSSSF
+1981-0040,Hamburgo,Bastrup,65,,normal,RSSSF
+1981-0040,Hamburgo,Milewski,82,,normal,RSSSF
+1981-0040,Colônia,Littbarski,46,,normal,RSSSF
 1981-0041,Duisburg,Fruck,4,,normal,RSSSF
 1981-0041,Duisburg,Seliger,33,,penalti,RSSSF
 1981-0041,Duisburg,Seliger,36,,penalti,RSSSF
@@ -16958,6 +17208,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1981-0042,Werder Bremen,Kostedde,54,,normal,RSSSF
 1981-0043,Borussia Dortmund,Burgsmüller,17,,normal,RSSSF
 1981-0043,Borussia Dortmund,Sobieray,64,,normal,RSSSF
+1981-0044,Bochum,Bittorf,9,,normal,RSSSF
+1981-0044,Bochum,Bittorf,86,,normal,RSSSF
+1981-0044,Bochum,Patzke,45,,normal,RSSSF
+1981-0044,Eintracht Frankfurt,Pezzey,16,,normal,RSSSF
+1981-0044,Eintracht Frankfurt,Anthes,90,,normal,RSSSF
 1981-0045,Bayern de Munique,Rummenigge,40,,normal,RSSSF
 1981-0045,Bayern de Munique,Breitner,70,,normal,RSSSF
 1981-0045,Bayern de Munique,Breitner,76,,normal,RSSSF
@@ -16974,6 +17229,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1981-0048,Werder Bremen,Reinders,12,,normal,RSSSF
 1981-0048,Werder Bremen,Meier,72,,normal,RSSSF
 1981-0048,Bochum,Schreier,80,,normal,RSSSF
+1981-0050,Borussia Dortmund,Burgsmüller,46,,normal,RSSSF
+1981-0050,Borussia Dortmund,Abramczik,52,,normal,RSSSF
+1981-0050,Borussia Mönchengladbach,Wuttke,33,,normal,RSSSF
+1981-0050,Borussia Mönchengladbach,Mill,36,,normal,RSSSF
+1981-0050,Borussia Mönchengladbach,Mill,38,,normal,RSSSF
+1981-0051,Eintracht Braunschweig,Worm,45,,normal,RSSSF
+1981-0051,Eintracht Braunschweig,Grobe,57,,normal,RSSSF
+1981-0051,Eintracht Braunschweig,Zavisic,87,,normal,RSSSF
+1981-0051,Bayern de Munique,Breitner,38,,penalti,RSSSF
 1981-0052,Eintracht Frankfurt,Cha,40,,normal,RSSSF
 1981-0052,Eintracht Frankfurt,Nachtweih,68,,normal,RSSSF
 1981-0052,Eintracht Frankfurt,Borchers,84,,normal,RSSSF
@@ -17000,6 +17264,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1981-0058,Bayern de Munique,Breitner,84,,normal,RSSSF
 1981-0058,Kaiserslautern,Briegel,32,,normal,RSSSF
 1981-0058,Kaiserslautern,Eilenfeldt,70,,normal,RSSSF
+1981-0059,Borussia Mönchengladbach,Mill,21,,normal,RSSSF
+1981-0059,Borussia Mönchengladbach,Mill,34,,normal,RSSSF
+1981-0059,Borussia Mönchengladbach,Hannes,23,,normal,RSSSF
+1981-0059,Borussia Mönchengladbach,Bruns,54,,normal,RSSSF
+1981-0059,Nuremberg,Dreßel,26,,normal,RSSSF
+1981-0059,Nuremberg,Lieberwirth,36,,normal,RSSSF
 1981-0060,Duisburg,Seliger,2,,normal,RSSSF
 1981-0060,Duisburg,Fruck,20,,normal,RSSSF
 1981-0060,Duisburg,Dietz,40,,normal,RSSSF
@@ -17014,6 +17284,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1981-0061,Karlsruhe,Bold,60,,normal,RSSSF
 1981-0061,Karlsruhe,Bold,68,,normal,RSSSF
 1981-0061,Karlsruhe,Groß,81,,normal,RSSSF
+1981-0062,Stuttgart,D.Müller,36,,normal,RSSSF
+1981-0062,Colônia,Littbarski,40,,normal,RSSSF
 1981-0063,Bochum,Lameck,40,,normal,RSSSF
 1981-0063,Bochum,Abel,71,,penalti,RSSSF
 1981-0063,Hamburgo,Hrubesch,19,,normal,RSSSF
@@ -17775,10 +18047,31 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1981-0284,Hamburgo,Hrubesch,67,,normal,RSSSF
 1981-0284,Hamburgo,Magath,48,,normal,RSSSF
 1981-0284,Hamburgo,Bastrup,73,,normal,RSSSF
+1981-0285,Darmstadt 98,Stetter,3,,normal,RSSSF
+1981-0285,Darmstadt 98,Vorreiter,59,,normal,RSSSF
+1981-0286,Stuttgart,B.Förster,6,,normal,RSSSF
+1981-0286,Stuttgart,Ha.Müller,31,,normal,RSSSF
+1981-0286,Stuttgart,Ohlicher,54,,normal,RSSSF
+1981-0286,Stuttgart,D.Müller,90,,normal,RSSSF
+1981-0286,Bayer Leverkusen,Ökland,27,,normal,RSSSF
+1981-0286,Bayer Leverkusen,Szech,38,,normal,RSSSF
 1981-0287,Bochum,Lameck,32,,penalti,RSSSF
 1981-0287,Arminia Bielefeld,Pagelsdorf,90,,normal,RSSSF
 1981-0288,Werder Bremen,Reinders,6,,penalti,RSSSF
 1981-0288,Werder Bremen,Gruber,64,,normal,RSSSF
+1981-0289,Bayern de Munique,D.Hoeneß,26,,penalti,RSSSF
+1981-0289,Bayern de Munique,D.Hoeneß,45,,normal,RSSSF
+1981-0289,Bayern de Munique,Rummenigge,88,,normal,RSSSF
+1981-0289,Arminia Bielefeld,Reiß,20,,normal,RSSSF
+1981-0289,Arminia Bielefeld,Pagelsdorf,60,,normal,RSSSF
+1981-0290,Kaiserslautern,Hofediz,21,,normal,RSSSF
+1981-0290,Kaiserslautern,Dusek,41,,normal,RSSSF
+1981-0290,Nuremberg,Täuber,89,,normal,RSSSF
+1981-0292,Borussia Dortmund,Bittorf,8,,normal,RSSSF
+1981-0292,Borussia Dortmund,Rüssmann,63,,normal,RSSSF
+1981-0292,Borussia Dortmund,Klotz,85,,normal,RSSSF
+1981-0292,Bochum,Patzke,39,,normal,RSSSF
+1981-0292,Bochum,Eggeling,69,,normal,RSSSF
 1981-0293,Eintracht Braunschweig,Grobe,27,,normal,RSSSF
 1981-0293,Eintracht Braunschweig,Worm,48,,normal,RSSSF
 1981-0293,Eintracht Braunschweig,Pahl,56,,normal,RSSSF
@@ -17924,6 +18217,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1982-0027,Bayern de Munique,D.Hoeneß,74,,normal,RSSSF
 1982-0027,Bayern de Munique,Horsmann,37,,normal,RSSSF
 1982-0027,Bayern de Munique,Gelsdorf,90,,contra,RSSSF
+1982-0028,Borussia Mönchengladbach,Matthäus,34,,normal,RSSSF
+1982-0028,Borussia Mönchengladbach,Hannes,37,,penalti,RSSSF
+1982-0028,Borussia Mönchengladbach,Mill,46,,normal,RSSSF
+1982-0028,Borussia Mönchengladbach,Wuttke,48,,normal,RSSSF
+1982-0028,Borussia Mönchengladbach,Rahn,83,,normal,RSSSF
 1982-0029,Eintracht Braunschweig,Keute,84,,normal,RSSSF
 1982-0030,Hamburgo,Milewski,10,,normal,RSSSF
 1982-0030,Hamburgo,Bastrup,31,,normal,RSSSF
@@ -17935,6 +18233,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1982-0031,Hertha Berlin,Mohr,62,,normal,RSSSF
 1982-0031,Hertha Berlin,Remark,73,,normal,RSSSF
 1982-0031,Nuremberg,Heck,34,,normal,RSSSF
+1982-0032,Stuttgart,Six,5,,normal,RSSSF
+1982-0032,Stuttgart,Six,54,,normal,RSSSF
+1982-0032,Stuttgart,Sigurvinsson,31,,normal,RSSSF
+1982-0032,Stuttgart,Ohlicher,88,,normal,RSSSF
+1982-0032,Werder Bremen,Reinders,74,,penalti,RSSSF
 1982-0033,Bochum,Knüwe,2,,normal,RSSSF
 1982-0033,Arminia Bielefeld,Grillemeier,55,,normal,RSSSF
 1982-0034,Colônia,Fischer,31,,normal,RSSSF
@@ -18111,6 +18414,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1982-0091,Bayer Leverkusen,Waas,4,,normal,RSSSF
 1982-0091,Borussia Dortmund,Burgsmüller,30,,normal,RSSSF
 1982-0091,Borussia Dortmund,Burgsmüller,52,,normal,RSSSF
+1982-0092,Bayern de Munique,D.Hoeneß,16,,normal,RSSSF
+1982-0092,Bayern de Munique,D.Hoeneß,60,,normal,RSSSF
+1982-0092,Bayern de Munique,Rummenigge,67,,normal,RSSSF
+1982-0092,Bayern de Munique,Rummenigge,88,,normal,RSSSF
 1982-0093,Eintracht Braunschweig,Zavisic,50,,normal,RSSSF
 1982-0093,Eintracht Braunschweig,Keute,62,,normal,RSSSF
 1982-0093,Eintracht Braunschweig,Keute,66,,normal,RSSSF
@@ -18122,6 +18429,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1982-0095,Fortuna Düsseldorf,Wenzel,83,,normal,RSSSF
 1982-0095,Fortuna Düsseldorf,Bockenfeld,88,,normal,RSSSF
 1982-0095,Nuremberg,Dreßel,9,,normal,RSSSF
+1982-0096,Hamburgo,Milewski,7,,normal,RSSSF
+1982-0096,Hamburgo,Milewski,21,,normal,RSSSF
+1982-0096,Hamburgo,von Heesen,41,,normal,RSSSF
+1982-0096,Hamburgo,Rolff,54,,normal,RSSSF
+1982-0096,Borussia Mönchengladbach,Rahn,2,,normal,RSSSF
+1982-0096,Borussia Mönchengladbach,Mill,43,,normal,RSSSF
+1982-0096,Borussia Mönchengladbach,Kaltz,76,,contra,RSSSF
 1982-0097,Karlsruhe,Hofediz,22,,normal,RSSSF
 1982-0097,Karlsruhe,Hagmayer,88,,normal,RSSSF
 1982-0097,Schalke 04,Tüfekci,10,,normal,RSSSF
@@ -18497,6 +18811,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1982-0209,Bayer Leverkusen,Röber,11,,normal,RSSSF
 1982-0209,Bayer Leverkusen,Winklhofer,63,,normal,RSSSF
 1982-0209,Bayer Leverkusen,Ökland,87,,normal,RSSSF
+1982-0210,Nuremberg,Weyerich,33,,penalti,RSSSF
+1982-0210,Nuremberg,Dreßel,39,,normal,RSSSF
+1982-0210,Nuremberg,Heck,76,,normal,RSSSF
+1982-0210,Schalke 04,Geier,27,,normal,RSSSF
+1982-0210,Schalke 04,Tüfekci,61,,normal,RSSSF
 1982-0211,Werder Bremen,Völler,12,,normal,RSSSF
 1982-0211,Werder Bremen,Okudera,33,,normal,RSSSF
 1982-0211,Werder Bremen,Meier,54,,normal,RSSSF
@@ -18516,6 +18835,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1982-0215,Kaiserslautern,Hübner,8,,normal,RSSSF
 1982-0216,Karlsruhe,Bold,81,,normal,RSSSF
 1982-0216,Colônia,Willmer,19,,normal,RSSSF
+1982-0217,Bochum,Patzke,62,,normal,RSSSF
+1982-0217,Hamburgo,Hartwig,23,,normal,RSSSF
 1982-0218,Werder Bremen,Sidka,10,,penalti,RSSSF
 1982-0218,Werder Bremen,Meier,15,,normal,RSSSF
 1982-0218,Werder Bremen,Neubarth,63,,normal,RSSSF
@@ -19359,6 +19680,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1983-0154,Borussia Mönchengladbach,Rahn,73,,normal,RSSSF
 1983-0155,Hamburgo,Kaltz,32,,penalti,RSSSF
 1983-0155,Hamburgo,Schatzschneider,90,,normal,RSSSF
+1983-0156,Arminia Bielefeld,Pagelsdorf,58,,penalti,RSSSF
+1983-0156,Colônia,Fischer,21,,normal,RSSSF
+1983-0156,Colônia,K.Allofs,52,,normal,RSSSF
 1983-0157,Uerdingen,Loontiens,31,,normal,RSSSF
 1983-0158,Bayer Leverkusen,Vöge,84,,normal,RSSSF
 1983-0158,Bayern de Munique,K-H.Rummenigge,26,,normal,RSSSF
@@ -19369,6 +19693,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1983-0159,Borussia Dortmund,Raducanu,60,,normal,RSSSF
 1983-0159,Borussia Dortmund,Wegmann,80,,normal,RSSSF
 1983-0160,Eintracht Braunschweig,Kindermann,80,,normal,RSSSF
+1983-0161,Kickers Offenbach,Hofediz,16,,normal,RSSSF
+1983-0161,Kickers Offenbach,Michelberger,81,,normal,RSSSF
+1983-0161,Bochum,Woelk,21,,penalti,RSSSF
+1983-0161,Bochum,Bönninghausen,35,,normal,RSSSF
 1983-0162,Werder Bremen,Reinders,42,,normal,RSSSF
 1983-0162,Werder Bremen,Gruber,47,,normal,RSSSF
 1983-0162,Werder Bremen,Meier,69,,normal,RSSSF
@@ -19701,12 +20029,23 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1983-0257,Eintracht Braunschweig,Littbarski,90,,normal,RSSSF
 1983-0257,Colônia,Worm,42,,normal,RSSSF
 1983-0257,Colônia,Geyer,45,,normal,RSSSF
+1983-0258,Fortuna Düsseldorf,Thiele,7,,normal,RSSSF
+1983-0258,Fortuna Düsseldorf,Thiele,75,,normal,RSSSF
+1983-0258,Fortuna Düsseldorf,Bommer,25,,normal,RSSSF
+1983-0258,Fortuna Düsseldorf,Bommer,82,,normal,RSSSF
+1983-0258,Eintracht Frankfurt,U.Müller,50,,normal,RSSSF
+1983-0258,Eintracht Frankfurt,Edvaldsson,69,,contra,RSSSF
 1983-0259,Stuttgart,Müller,9,,normal,RSSSF
 1983-0260,Waldhof Mannheim,Sebert,44,,normal,RSSSF
 1983-0260,Waldhof Mannheim,Remark,69,,normal,RSSSF
 1983-0260,Borussia Mönchengladbach,H-G.Bruns,22,,penalti,RSSSF
 1983-0260,Borussia Mönchengladbach,Matthäus,73,,normal,RSSSF
 1983-0260,Borussia Mönchengladbach,Matthäus,89,,normal,RSSSF
+1983-0261,Werder Bremen,Völler,25,,normal,RSSSF
+1983-0261,Werder Bremen,Sidka,29,,normal,RSSSF
+1983-0261,Werder Bremen,Neubarth,77,,normal,RSSSF
+1983-0261,Bayern de Munique,M.Rummenigge,50,,normal,RSSSF
+1983-0261,Bayern de Munique,K-H.Rummenigge,53,,normal,RSSSF
 1983-0262,Stuttgart,Allgöwer,10,,normal,RSSSF
 1983-0262,Stuttgart,Ohlicher,16,,normal,RSSSF
 1983-0262,Stuttgart,Sigurvinsson,40,,normal,RSSSF
@@ -19830,6 +20169,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1983-0287,Bayer Leverkusen,Vöge,85,,normal,RSSSF
 1983-0288,Arminia Bielefeld,Grillemeier,72,,normal,RSSSF
 1983-0288,Arminia Bielefeld,Pagelsdorf,86,,penalti,RSSSF
+1983-0289,Kaiserslautern,Hübner,23,,normal,RSSSF
+1983-0289,Kaiserslautern,Brehme,40,,normal,RSSSF
+1983-0289,Kaiserslautern,Brehme,57,,normal,RSSSF
+1983-0289,Kaiserslautern,Wolf,54,,normal,RSSSF
+1983-0289,Nuremberg,Trunk,31,,normal,RSSSF
+1983-0289,Nuremberg,Burgsmüller,55,,normal,RSSSF
 1983-0290,Arminia Bielefeld,Grillemeier,53,,penalti,RSSSF
 1983-0290,Arminia Bielefeld,Schnier,77,,penalti,RSSSF
 1983-0290,Bochum,Pater,78,,normal,RSSSF
@@ -19841,6 +20186,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1983-0294,Fortuna Düsseldorf,Zewe,33,,penalti,RSSSF
 1983-0294,Waldhof Mannheim,Schlindwein,58,,normal,RSSSF
 1983-0294,Waldhof Mannheim,Scholz,86,,normal,RSSSF
+1983-0295,Eintracht Frankfurt,Falkenmayer,9,,normal,RSSSF
+1983-0295,Eintracht Frankfurt,Falkenmayer,90,,penalti,RSSSF
 1983-0296,Kickers Offenbach,Trapp,51,,normal,RSSSF
 1983-0296,Eintracht Braunschweig,Studzizba,33,,normal,RSSSF
 1983-0296,Eintracht Braunschweig,Lux,56,,penalti,RSSSF
@@ -21723,6 +22070,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1985-0266,Saarbrücken,Blättel,88,,normal,RSSSF
 1985-0266,Uerdingen,Dämgen,5,,normal,RSSSF
 1985-0266,Uerdingen,Klinger,35,,normal,RSSSF
+1985-0267,Kaiserslautern,Brehme,60,,normal,RSSSF
+1985-0267,Kaiserslautern,Dusek,74,,normal,RSSSF
+1985-0267,Stuttgart,Sigurvinsson,20,,normal,RSSSF
+1985-0267,Stuttgart,Klinsmann,73,,normal,RSSSF
 1985-0268,Uerdingen,Raschid,56,,normal,RSSSF
 1985-0270,Nuremberg,Giske,37,,normal,RSSSF
 1985-0270,Nuremberg,Nitsche,48,,normal,RSSSF
@@ -22043,10 +22394,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1986-0068,Borussia Mönchengladbach,Thiele,18,,normal,RSSSF
 1986-0068,Borussia Mönchengladbach,H-G.Bruns,33,,normal,RSSSF
 1986-0068,Bayer Leverkusen,Winkhold,58,,contra,RSSSF
+1986-0069,Fortuna Düsseldorf,Blättel,3,,normal,RSSSF
+1986-0069,Fortuna Düsseldorf,Bockenfeld,49,,normal,RSSSF
+1986-0069,Fortuna Düsseldorf,Dusend,67,,normal,RSSSF
+1986-0069,Schalke 04,Thon,7,,normal,RSSSF
+1986-0069,Schalke 04,J.Wegmann,13,,normal,RSSSF
+1986-0069,Schalke 04,Dierßen,43,,normal,RSSSF
+1986-0069,Schalke 04,Schipper,45,,normal,RSSSF
 1986-0070,Hamburgo,Jusufi,12,,normal,RSSSF
 1986-0070,Hamburgo,Okonski,69,,normal,RSSSF
 1986-0070,Hamburgo,Balzis,83,,normal,RSSSF
 1986-0070,Homburg,Beck,17,,normal,RSSSF
+1986-0071,Bochum,Kree,73,,normal,RSSSF
+1986-0071,Bochum,Woelk,79,,normal,RSSSF
 1986-0072,Werder Bremen,Völler,27,,normal,RSSSF
 1986-0072,Bayern de Munique,Pflügler,75,,normal,RSSSF
 1986-0073,Borussia Dortmund,Mill,15,,normal,RSSSF
@@ -24427,6 +24787,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1988-0266,Bayern de Munique,J.Wegmann,17,,normal,RSSSF
 1988-0266,Bayern de Munique,Pflügler,47,,normal,RSSSF
 1988-0266,St. Pauli,Duve,55,,normal,RSSSF
+1988-0267,Borussia Mönchengladbach,Bruns,4,,normal,RSSSF
+1988-0267,Borussia Mönchengladbach,Winter,32,,normal,RSSSF
+1988-0268,Borussia Dortmund,Möller,15,,normal,RSSSF
+1988-0268,Borussia Dortmund,Strudel,33,,normal,RSSSF
+1988-0268,Borussia Dortmund,Rummenigge,54,,normal,RSSSF
+1988-0268,Borussia Dortmund,Rummenigge,66,,normal,RSSSF
+1988-0268,Uerdingen,Funkel,41,,penalti,RSSSF
+1988-0268,Uerdingen,Kuntz,55,,normal,RSSSF
 1988-0269,Hamburgo,Furtok,57,,normal,RSSSF
 1988-0269,Hamburgo,von Heesen,70,,normal,RSSSF
 1988-0269,Stuttgart,Klinsmann,14,,normal,RSSSF
@@ -24519,6 +24887,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1988-0300,Hamburgo,Bierhoff,82,,normal,RSSSF
 1988-0300,Hamburgo,Furtok,84,,normal,RSSSF
 1988-0300,Hamburgo,Spörl,89,,normal,RSSSF
+1988-0301,Borussia Dortmund,Möller,34,,normal,RSSSF
+1988-0301,Borussia Dortmund,Breitzke,51,,normal,RSSSF
+1988-0301,Borussia Dortmund,Zorc,85,,penalti,RSSSF
+1988-0301,Karlsruhe,Sternkopf,16,,normal,RSSSF
+1988-0301,Karlsruhe,Trapp,77,,normal,RSSSF
 1988-0302,St. Pauli,Golke,51,,normal,RSSSF
 1988-0302,St. Pauli,Golke,54,,normal,RSSSF
 1988-0302,St. Pauli,Golke,82,,normal,RSSSF
@@ -24531,6 +24904,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1988-0305,Waldhof Mannheim,Bührer,18,,normal,RSSSF
 1988-0305,Waldhof Mannheim,Bockenfeld,82,,normal,RSSSF
 1988-0305,Colônia,Rahn,52,,normal,RSSSF
+1988-0306,Werder Bremen,Schaaf,56,,normal,RSSSF
+1988-0306,Werder Bremen,Neubarth,64,,normal,RSSSF
+1988-0306,Werder Bremen,Burgsmüller,66,,normal,RSSSF
 1989-0001,Kaiserslautern,Kuntz,1,,normal,RSSSF
 1989-0001,Kaiserslautern,Kuntz,24,,penalti,RSSSF
 1989-0001,Borussia Mönchengladbach,Effenberg,56,,penalti,RSSSF
@@ -24895,12 +25271,22 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1989-0139,Kaiserslautern,Friedmann,47,,normal,RSSSF
 1989-0139,Borussia Dortmund,Helmer,29,,normal,RSSSF
 1989-0139,Borussia Dortmund,Rummenigge,66,,normal,RSSSF
+1989-0140,Uerdingen,Brunner,5,,penalti,RSSSF
+1989-0140,Uerdingen,Kleppinger,25,,contra,RSSSF
+1989-0140,Uerdingen,Türr,83,,normal,RSSSF
+1989-0140,Nuremberg,Kleppinger,21,,normal,RSSSF
+1989-0140,Nuremberg,Kleppinger,52,,normal,RSSSF
+1989-0140,Nuremberg,Steffen,29,,normal,RSSSF
 1989-0141,Bayern de Munique,Kögl,68,,penalti,RSSSF
 1989-0141,Werder Bremen,Riedle,83,,normal,RSSSF
 1989-0142,Eintracht Frankfurt,Andersen,19,,normal,RSSSF
 1989-0142,Karlsruhe,H.Hermann,47,,normal,RSSSF
 1989-0143,Colônia,Greiner,21,,normal,RSSSF
 1989-0143,Colônia,Görtz,50,,normal,RSSSF
+1989-0144,Stuttgart,Schmäler,24,,normal,RSSSF
+1989-0144,Stuttgart,Hartmann,58,,normal,RSSSF
+1989-0144,Stuttgart,Allgöwer,65,,normal,RSSSF
+1989-0144,Stuttgart,Walter,73,,penalti,RSSSF
 1989-0146,St. Pauli,Golke,35,,normal,RSSSF
 1989-0147,Colônia,Häßler,10,,normal,RSSSF
 1989-0147,Colônia,Rahn,24,,normal,RSSSF
@@ -25571,6 +25957,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1990-0100,Bochum,Legat,74,,normal,RSSSF
 1990-0100,Stuttgart,Gaudino,53,,normal,RSSSF
 1990-0101,Werder Bremen,Harttgen,65,,normal,RSSSF
+1990-0102,Kaiserslautern,Haber,29,,normal,RSSSF
+1990-0102,Wattenscheid 09,Hartmann,12,,normal,RSSSF
 1990-0103,Colônia,Sturm,42,,normal,RSSSF
 1990-0103,Colônia,Sturm,47,,normal,RSSSF
 1990-0103,Colônia,Greiner,79,,normal,RSSSF
@@ -25586,6 +25974,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1990-0106,Bayern de Munique,Laudrup,41,,normal,RSSSF
 1990-0106,Bayern de Munique,Effenberg,65,,normal,RSSSF
 1990-0106,Bayern de Munique,Kohler,77,,normal,RSSSF
+1990-0107,Fortuna Düsseldorf,Walz,3,,normal,RSSSF
+1990-0107,Fortuna Düsseldorf,Walz,83,,normal,RSSSF
+1990-0107,Fortuna Düsseldorf,Andersen,18,,normal,RSSSF
+1990-0107,Fortuna Düsseldorf,Hey,52,,normal,RSSSF
+1990-0107,Fortuna Düsseldorf,Schütz,90,,normal,RSSSF
+1990-0107,Karlsruhe,Glesius,13,,normal,RSSSF
+1990-0107,Karlsruhe,Schütterle,53,,normal,RSSSF
 1990-0108,Hamburgo,Dittwar,9,,contra,RSSSF
 1990-0108,Hamburgo,Furtok,22,,normal,RSSSF
 1990-0108,Hamburgo,Eck,82,,normal,RSSSF
@@ -25792,6 +26187,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1990-0187,Kaiserslautern,Haber,80,,normal,RSSSF
 1990-0187,Colônia,Heldt,4,,normal,RSSSF
 1990-0187,Colônia,Sturm,24,,normal,RSSSF
+1990-0188,Bayer Leverkusen,Kree,19,,penalti,RSSSF
+1990-0188,Bayer Leverkusen,Lesniak,48,,normal,RSSSF
+1990-0188,Bayer Leverkusen,Kirsten,74,,normal,RSSSF
+1990-0188,Hertha Berlin,Rahn,78,,normal,RSSSF
+1990-0189,Karlsruhe,Scholl,16,,normal,RSSSF
+1990-0189,Karlsruhe,Schütterle,24,,penalti,RSSSF
+1990-0189,Hamburgo,Spörl,51,,normal,RSSSF
+1990-0189,Hamburgo,Beiersdorfer,75,,normal,RSSSF
 1990-0190,Borussia Mönchengladbach,Kastenmaier,33,,normal,RSSSF
 1990-0190,Hamburgo,Spörl,44,,normal,RSSSF
 1990-0191,Stuttgart,Strehmel,11,,normal,RSSSF
@@ -27355,10 +27758,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1992-0074,Hamburgo,Bester,89,,normal,RSSSF
 1992-0075,Kaiserslautern,Funkel,45,,penalti,RSSSF
 1992-0075,Kaiserslautern,Hotic,85,,normal,RSSSF
+1992-0076,Colônia,Steinmann,8,,normal,RSSSF
+1992-0076,Colônia,Rudy,30,,normal,RSSSF
+1992-0076,Colônia,Lehmann,56,,normal,RSSSF
+1992-0076,Colônia,Sturm,90,,normal,RSSSF
+1992-0076,Saarbrücken,Wynalda,28,,normal,RSSSF
+1992-0076,Saarbrücken,Sawitschew,69,,normal,RSSSF
 1992-0077,Bayern de Munique,Thon,52,,penalti,RSSSF
 1992-0077,Bayern de Munique,Helmer,88,,normal,RSSSF
 1992-0077,Borussia Mönchengladbach,Criens,26,,normal,RSSSF
 1992-0077,Borussia Mönchengladbach,Max,90,,normal,RSSSF
+1992-0078,Dynamo Dresden,Gütschow,48,,normal,RSSSF
+1992-0078,Dynamo Dresden,Schößler,87,,normal,RSSSF
+1992-0078,Werder Bremen,Herzog,8,,normal,RSSSF
+1992-0078,Werder Bremen,Beiersdorfer,12,,normal,RSSSF
+1992-0078,Werder Bremen,M.Bode,83,,normal,RSSSF
 1992-0079,Wattenscheid 09,Klos,29,,contra,RSSSF
 1992-0079,Borussia Dortmund,Chapuisat,5,,normal,RSSSF
 1992-0079,Borussia Dortmund,Chapuisat,66,,normal,RSSSF
@@ -31805,6 +32219,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1997-0117,Hamburgo,Dembinski,37,,normal,RSSSF
 1997-0117,Hamburgo,Schnoor,50,,normal,RSSSF
 1997-0117,Hamburgo,Salihamidzic,60,,normal,RSSSF
+1997-0118,Kaiserslautern,Sforza,2,,normal,RSSSF
+1997-0118,Kaiserslautern,Rische,38,,normal,RSSSF
+1997-0118,Kaiserslautern,Rische,83,,normal,RSSSF
+1997-0118,Kaiserslautern,Schjönberg,47,,normal,RSSSF
+1997-0118,Hansa Rostock,Barbarez,8,,normal,RSSSF
+1997-0118,Hansa Rostock,Dowe,18,,normal,RSSSF
+1997-0118,Hansa Rostock,Neuville,67,,normal,RSSSF
+1997-0119,Duisburg,Kleeschätzky,14,,contra,RSSSF
+1997-0119,Duisburg,Spies,45,,normal,RSSSF
 1997-0120,Colônia,Gaißmayer,86,,normal,RSSSF
 1997-0120,Colônia,Thiam,90,,normal,RSSSF
 1997-0121,Bayern de Munique,Élber,24,,normal,RSSSF
@@ -32441,6 +32864,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0043,Werder Bremen,M.Bode,26,,normal,RSSSF
 1998-0043,Werder Bremen,M.Bode,90,,normal,RSSSF
 1998-0043,Werder Bremen,Baumgart,48,,normal,RSSSF
+1998-0044,Bayern de Munique,Daei,9,,normal,RSSSF
+1998-0044,Bayern de Munique,Daei,39,,normal,RSSSF
+1998-0044,Bayern de Munique,Effenberg,58,,normal,RSSSF
+1998-0044,Bayern de Munique,Effenberg,70,,penalti,RSSSF
+1998-0044,Bayern de Munique,Élber,89,,normal,RSSSF
+1998-0044,Hamburgo,Yeboah,22,,normal,RSSSF
+1998-0044,Hamburgo,Butt,69,,penalti,RSSSF
+1998-0044,Hamburgo,Groth,74,,normal,RSSSF
+1998-0045,Duisburg,M.Schneider,9,,contra,RSSSF
+1998-0045,Duisburg,Emmerling,90,,normal,RSSSF
+1998-0045,Borussia Mönchengladbach,Polster,69,,penalti,RSSSF
+1998-0045,Borussia Mönchengladbach,Villa,85,,normal,RSSSF
 1998-0046,Hamburgo,Panadic,83,,normal,RSSSF
 1998-0047,1860 Munique,Ouakili,2,,normal,RSSSF
 1998-0047,1860 Munique,Hobsch,46,,normal,RSSSF
@@ -32557,6 +32992,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0083,Bayer Leverkusen,Reichenberger,59,,normal,RSSSF
 1998-0083,Bayer Leverkusen,R.Kovac,64,,normal,RSSSF
 1998-0084,Eintracht Frankfurt,Sobotzik,32,,normal,RSSSF
+1998-0085,1860 Munique,Schroth,84,,normal,RSSSF
+1998-0085,1860 Munique,Hobsch,90,,normal,RSSSF
+1998-0085,Wolfsburg,Dammeier,7,,normal,RSSSF
+1998-0085,Wolfsburg,Baumgart,47,,normal,RSSSF
+1998-0085,Wolfsburg,Kovacevic,86,,penalti,RSSSF
+1998-0086,Stuttgart,Akpoborie,1,,normal,RSSSF
+1998-0086,Stuttgart,Akpoborie,47,,normal,RSSSF
+1998-0086,Stuttgart,Carnell,11,,normal,RSSSF
+1998-0086,Stuttgart,Ristic,87,,normal,RSSSF
+1998-0086,Bochum,Gaudino,6,,normal,RSSSF
+1998-0086,Bochum,Reis,53,,normal,RSSSF
 1998-0087,Werder Bremen,Bogdanovic,73,,normal,RSSSF
 1998-0087,Duisburg,Neun,24,,normal,RSSSF
 1998-0088,Hertha Berlin,Mandreko,9,,normal,RSSSF
@@ -33170,7 +33616,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0008,Hertha Berlin,Sebastian Deisler,76,,normal,ogol (ficha 130386)
 1999-0008,Hansa Rostock,René Schneider,7,,normal,ogol (ficha 130386)
 1999-0008,Hansa Rostock,Magnus Arvidsson,68,,normal,ogol (ficha 130386)
-1999-0009,Ulm,Janusz Gora,48,,penalti,ogol (ficha 130457)
+1999-0009,Ulm,Janusz Góra,48,,penalti,ogol (ficha 130457)
 1999-0009,Freiburg,Uwe Grauer,2,,contra,ogol (ficha 130457)
 1999-0010,Arminia Bielefeld,Silvio Meißner,51,,normal,ogol (ficha 130250)
 1999-0010,Hertha Berlin,Sebastian Deisler,82,,normal,ogol (ficha 130250)
@@ -33182,9 +33628,25 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0013,Hamburgo,Rodolfo Cardoso,5,,normal,ogol (ficha 130357)
 1999-0013,Hamburgo,Hans-Jörg Butt,55,,penalti,ogol (ficha 130357)
 1999-0013,Hamburgo,Hans-Jörg Butt,79,,penalti,ogol (ficha 130357)
+1999-0014,Freiburg,Adel Sellimi,39,,penalti,transfermarkt (ficha 18163)
+1999-0014,Freiburg,Ali Güneş,51,,normal,transfermarkt (ficha 18163)
+1999-0014,Eintracht Frankfurt,Ralf Weber,72,,normal,transfermarkt (ficha 18163)
+1999-0014,Eintracht Frankfurt,Bachirou Salou,76,,normal,transfermarkt (ficha 18163)
+1999-0014,Eintracht Frankfurt,Bachirou Salou,86,,normal,transfermarkt (ficha 18163)
+1999-0015,Ulm,Oliver Unsöld,17,,normal,transfermarkt (ficha 18165)
+1999-0015,1860 Munique,Martin Max,20,,normal,transfermarkt (ficha 18165)
+1999-0015,1860 Munique,Thomas Häßler,23,,penalti,transfermarkt (ficha 18165)
+1999-0015,1860 Munique,Martin Max,25,,normal,transfermarkt (ficha 18165)
+1999-0015,1860 Munique,Stephan Paßlack,31,,normal,transfermarkt (ficha 18165)
 1999-0016,Schalke 04,Gerald Asamoah,48,,normal,ogol (ficha 130503)
 1999-0017,Bayer Leverkusen,Ulf Kirsten,79,,normal,ogol (ficha 130261)
 1999-0017,Bayer Leverkusen,Oliver Neuville,85,,normal,ogol (ficha 130261)
+1999-0018,Hansa Rostock,Timo Lange,5,,penalti,transfermarkt (ficha 18167)
+1999-0018,Hansa Rostock,Ciriaco Sforza,28,,contra,transfermarkt (ficha 18167)
+1999-0018,Kaiserslautern,Olaf Marschall,29,,normal,transfermarkt (ficha 18167)
+1999-0018,Hansa Rostock,Victor Agali,31,,normal,transfermarkt (ficha 18167)
+1999-0018,Kaiserslautern,Youri Djorkaeff,32,,normal,transfermarkt (ficha 18167)
+1999-0018,Hansa Rostock,Magnus Arvidsson,44,,normal,transfermarkt (ficha 18167)
 1999-0019,Arminia Bielefeld,Bruno Labbadia,51,,normal,ogol (ficha 130208)
 1999-0019,Arminia Bielefeld,Silvio Meißner,87,,normal,ogol (ficha 130208)
 1999-0020,Schalke 04,Marc Wilmots,32,,normal,ogol (ficha 130333)
@@ -33206,9 +33668,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0026,Eintracht Frankfurt,Rolf-Christel Guié-Mien,47,,normal,ogol (ficha 130319)
 1999-0026,Duisburg,Markus Osthoff,37,,normal,ogol (ficha 130319)
 1999-0026,Duisburg,Carsten Wolters,74,,normal,ogol (ficha 130319)
+1999-0027,Borussia Dortmund,Fredi Bobić,12,,normal,transfermarkt (ficha 18176)
 1999-0029,Hansa Rostock,Kai Oswald,4,,normal,ogol (ficha 130373)
 1999-0029,Hansa Rostock,Victor Agali,90,,normal,ogol (ficha 130373)
-1999-0029,Ulm,Janusz Gora,79,,normal,ogol (ficha 130373)
+1999-0029,Ulm,Janusz Góra,79,,normal,ogol (ficha 130373)
+1999-0030,Schalke 04,Ebbe Sand,38,,normal,transfermarkt (ficha 18179)
+1999-0030,Bayer Leverkusen,Oliver Neuville,63,,normal,transfermarkt (ficha 18179)
+1999-0030,Bayer Leverkusen,Thomas Reichenberger,69,,normal,transfermarkt (ficha 18179)
+1999-0030,Bayer Leverkusen,Thomas Brdarić,76,,normal,transfermarkt (ficha 18179)
+1999-0030,Schalke 04,Vratislav Gresko,80,,contra,transfermarkt (ficha 18179)
 1999-0031,Borussia Dortmund,Fredi Bobić,90,,normal,ogol (ficha 130303)
 1999-0031,Freiburg,Zoubeir Baya,41,,normal,ogol (ficha 130303)
 1999-0032,Hamburgo,Bernd Hollerbach,2,,normal,ogol (ficha 130352)
@@ -33237,6 +33705,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0038,Borussia Dortmund,Andreas Möller,24,,normal,ogol (ficha 130228)
 1999-0038,Borussia Dortmund,Marco Kurz,42,,contra,ogol (ficha 130228)
 1999-0038,Borussia Dortmund,Fredi Bobić,62,,normal,ogol (ficha 130228)
+1999-0039,Eintracht Frankfurt,Bachirou Salou,20,,normal,transfermarkt (ficha 18189)
+1999-0039,Bayern de Munique,Giovane Élber,66,,normal,transfermarkt (ficha 18189)
+1999-0039,Bayern de Munique,Samuel Kuffour,80,,normal,transfermarkt (ficha 18189)
 1999-0040,Schalke 04,Ebbe Sand,77,,normal,ogol (ficha 130338)
 1999-0042,Ulm,David Zdrilić,15,,normal,ogol (ficha 130447)
 1999-0042,Ulm,Rainer Scharinger,27,,normal,ogol (ficha 130447)
@@ -33310,6 +33781,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0063,Werder Bremen,Rade Bogdanovic,60,,normal,ogol (ficha 130427)
 1999-0064,Borussia Dortmund,Billy Reina,72,,normal,ogol (ficha 130245)
 1999-0064,Borussia Dortmund,Lars Ricken,87,,normal,ogol (ficha 130245)
+1999-0065,Bayer Leverkusen,Zé Roberto,12,,normal,transfermarkt (ficha 18214)
+1999-0065,Bayer Leverkusen,Ulf Kirsten,14,,normal,transfermarkt (ficha 18214)
+1999-0065,Bayer Leverkusen,Ulf Kirsten,18,,normal,transfermarkt (ficha 18214)
+1999-0065,Bayer Leverkusen,Robson Ponte,67,,normal,transfermarkt (ficha 18214)
+1999-0065,Ulm,Janusz Góra,90,,normal,transfermarkt (ficha 18214)
 1999-0066,Bayern de Munique,Élber,4,,normal,ogol (ficha 130284)
 1999-0066,Bayern de Munique,Paulo Sérgio,17,,normal,ogol (ficha 130284)
 1999-0066,Bayern de Munique,Paulo Sérgio,61,,normal,ogol (ficha 130284)
@@ -33324,6 +33800,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0069,Duisburg,Markus Beierle,90,,normal,ogol (ficha 130394)
 1999-0069,Kaiserslautern,Slobodan Komljenović,16,,normal,ogol (ficha 130394)
 1999-0069,Kaiserslautern,Olaf Marschall,23,,normal,ogol (ficha 130394)
+1999-0070,1860 Munique,Filip Tapalović,9,,normal,transfermarkt (ficha 18219)
+1999-0070,1860 Munique,Bernhard Winkler,60,,normal,transfermarkt (ficha 18219)
+1999-0070,Werder Bremen,Andreas Herzog,73,,penalti,transfermarkt (ficha 18219)
+1999-0070,1860 Munique,Daniel Borimirov,90,,normal,transfermarkt (ficha 18219)
 1999-0071,Unterhaching,Oliver Straube,50,,normal,ogol (ficha 130443)
 1999-0071,Wolfsburg,Jonathan Akpoborie,71,,normal,ogol (ficha 130443)
 1999-0072,Schalke 04,Niels Oude Kamphuis,70,,normal,ogol (ficha 130469)
@@ -33415,6 +33895,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0107,Duisburg,Piotr Reiss,34,,normal,ogol (ficha 130395)
 1999-0107,Duisburg,Alexander Bugera,54,,normal,ogol (ficha 130395)
 1999-0107,Duisburg,Andreas Voss,90,,normal,ogol (ficha 130395)
+1999-0108,Stuttgart,Krisztián Lisztes,20,,normal,transfermarkt (ficha 18258)
+1999-0108,Stuttgart,Sean Dundee,76,,normal,transfermarkt (ficha 18258)
 1999-0109,Ulm,Ebbe Sand,45,,contra,ogol (ficha 130452)
 1999-0109,Schalke 04,Ebbe Sand,76,,normal,ogol (ficha 130452)
 1999-0110,Arminia Bielefeld,Markus Weissenberger,58,,normal,ogol (ficha 130243)
@@ -33464,6 +33946,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0125,Kaiserslautern,Marian Hristov,33,,normal,ogol (ficha 130222)
 1999-0125,Wolfsburg,Charles Akonnor,58,,penalti,ogol (ficha 130222)
 1999-0125,Wolfsburg,Holger Ballwanz,65,,normal,ogol (ficha 130222)
+1999-0126,Unterhaching,Alexander Strehmel,18,,normal,transfermarkt (ficha 18275)
+1999-0126,Unterhaching,André Breitenreiter,83,,penalti,transfermarkt (ficha 18275)
 1999-0127,Duisburg,Marijan Kovacevic,75,,penalti,ogol (ficha 130251)
 1999-0128,Werder Bremen,Yuri Maksimov,27,,normal,ogol (ficha 130509)
 1999-0128,Werder Bremen,Aílton,35,,normal,ogol (ficha 130509)
@@ -33475,15 +33959,24 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0130,Bayern de Munique,Paulo Sérgio,54,,normal,ogol (ficha 130364)
 1999-0130,Bayern de Munique,Roque Santa Cruz,64,,normal,ogol (ficha 130364)
 1999-0131,Hertha Berlin,Ali Daei,77,,normal,ogol (ficha 130421)
+1999-0132,1860 Munique,Thomas Häßler,19,,normal,transfermarkt (ficha 18281)
+1999-0132,Schalke 04,Marc Wilmots,23,,normal,transfermarkt (ficha 18281)
+1999-0132,Schalke 04,Ebbe Sand,36,,normal,transfermarkt (ficha 18281)
+1999-0132,1860 Munique,Martin Max,53,,normal,transfermarkt (ficha 18281)
+1999-0132,1860 Munique,Harald Cerny,69,,normal,transfermarkt (ficha 18281)
+1999-0132,Schalke 04,Ebbe Sand,89,,normal,transfermarkt (ficha 18281)
 1999-0133,Bayer Leverkusen,Stefan Beinlich,34,,normal,ogol (ficha 130265)
 1999-0133,Bayer Leverkusen,Stefan Beinlich,49,,normal,ogol (ficha 130265)
 1999-0133,Hamburgo,Niko Kovač,32,,penalti,ogol (ficha 130265)
 1999-0133,Hamburgo,Jens Nowotny,54,,contra,ogol (ficha 130265)
-1999-0134,Ulm,Janusz Gora,3,,normal,ogol (ficha 130445)
+1999-0134,Ulm,Janusz Góra,3,,normal,ogol (ficha 130445)
 1999-0134,Ulm,Hans van de Haar,19,,normal,ogol (ficha 130445)
 1999-0134,Ulm,Tamás Bódog,23,,normal,ogol (ficha 130445)
 1999-0134,Kaiserslautern,Tamás Bódog,55,,contra,ogol (ficha 130445)
 1999-0135,Wolfsburg,Marino Biliškov,56,,normal,ogol (ficha 130485)
+1999-0136,Arminia Bielefeld,Bruno Labbadia,5,,normal,transfermarkt (ficha 18285)
+1999-0136,Bayern de Munique,Hasan Salihamidžić,28,,normal,transfermarkt (ficha 18285)
+1999-0136,Bayern de Munique,Hasan Salihamidžić,58,,penalti,transfermarkt (ficha 18285)
 1999-0137,Hertha Berlin,Kostas Konstantinidis,71,,normal,ogol (ficha 130378)
 1999-0137,1860 Munique,Martin Max,52,,normal,ogol (ficha 130378)
 1999-0138,Werder Bremen,Christoph Dabrowski,14,,normal,ogol (ficha 130410)
@@ -33493,9 +33986,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0139,Hansa Rostock,Magnus Arvidsson,70,,normal,ogol (ficha 130471)
 1999-0140,Freiburg,Abder Ramdane,57,,normal,ogol (ficha 130218)
 1999-0140,Freiburg,Steffen Korell,86,,normal,ogol (ficha 130218)
+1999-0141,Eintracht Frankfurt,Jan Åge Fjørtoft,20,,normal,transfermarkt (ficha 18290)
+1999-0141,Bayer Leverkusen,Stefan Beinlich,49,,normal,transfermarkt (ficha 18290)
+1999-0141,Bayer Leverkusen,Stefan Beinlich,87,,normal,transfermarkt (ficha 18290)
+1999-0143,Hamburgo,Mehdi Mahdavikia,25,,normal,transfermarkt (ficha 18292)
+1999-0143,Unterhaching,Jochen Seitz,67,,normal,transfermarkt (ficha 18292)
 1999-0144,Wolfsburg,Marino Biliškov,62,,normal,ogol (ficha 130493)
 1999-0144,Ulm,Hans van de Haar,37,,normal,ogol (ficha 130493)
 1999-0144,Ulm,Hans van de Haar,48,,normal,ogol (ficha 130493)
+1999-0145,Arminia Bielefeld,Jörg Böhme,61,,normal,transfermarkt (ficha 18294)
+1999-0145,Stuttgart,Sean Dundee,75,,normal,transfermarkt (ficha 18294)
+1999-0145,Stuttgart,Sean Dundee,82,,normal,transfermarkt (ficha 18294)
 1999-0146,Bayern de Munique,Carsten Jancker,71,,normal,ogol (ficha 130500)
 1999-0146,Bayern de Munique,Paulo Sérgio,82,,normal,ogol (ficha 130500)
 1999-0147,Bayer Leverkusen,Thomas Brdarić,69,,normal,ogol (ficha 130270)
@@ -33568,9 +34069,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0172,Arminia Bielefeld,Markus Weissenberger,36,,normal,ogol (ficha 130241)
 1999-0172,Kaiserslautern,Harry Koch,38,,normal,ogol (ficha 130241)
 1999-0172,Kaiserslautern,Andreas Buck,90,,normal,ogol (ficha 130241)
+1999-0173,Werder Bremen,Bernhard Trares,8,,normal,transfermarkt (ficha 18322)
+1999-0173,Werder Bremen,Frank Baumann,17,,normal,transfermarkt (ficha 18322)
+1999-0173,Werder Bremen,Dieter Eilts,20,,normal,transfermarkt (ficha 18322)
+1999-0173,Hertha Berlin,Alex Alves,50,,normal,transfermarkt (ficha 18322)
+1999-0173,Werder Bremen,Aílton,78,,normal,transfermarkt (ficha 18322)
 1999-0174,Bayer Leverkusen,Paulo Rink,69,,normal,ogol (ficha 130272)
 1999-0175,Borussia Dortmund,Heiko Herrlich,21,,normal,ogol (ficha 130305)
 1999-0175,Ulm,Tamás Bódog,60,,normal,ogol (ficha 130305)
+1999-0176,Hansa Rostock,Christian Brand,24,,normal,transfermarkt (ficha 18325)
+1999-0176,Wolfsburg,Zoltán Sebescen,66,,normal,transfermarkt (ficha 18325)
 1999-0177,Duisburg,Piotr Reiss,45,,normal,ogol (ficha 130400)
 1999-0177,Duisburg,Piotr Reiss,90,,normal,ogol (ficha 130400)
 1999-0177,Eintracht Frankfurt,Thomas Sobotzik,19,,normal,ogol (ficha 130400)
@@ -33650,6 +34158,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0198,Ulm,Markus Pleuler,6,,normal,ogol (ficha 130254)
 1999-0199,Freiburg,Stefan Müller,62,,normal,ogol (ficha 130413)
 1999-0199,Arminia Bielefeld,Bruno Labbadia,18,,normal,ogol (ficha 130413)
+1999-0200,Hamburgo,Mehdi Mahdavikia,9,,normal,transfermarkt (ficha 18349)
+1999-0200,Hamburgo,Rodolfo Cardoso,21,,normal,transfermarkt (ficha 18349)
+1999-0200,Hamburgo,Mehdi Mahdavikia,40,,normal,transfermarkt (ficha 18349)
+1999-0200,Wolfsburg,Zoltán Sebescen,43,,normal,transfermarkt (ficha 18349)
+1999-0200,Hamburgo,Rodolfo Cardoso,53,,normal,transfermarkt (ficha 18349)
+1999-0200,Wolfsburg,Zoltán Sebescen,54,,normal,transfermarkt (ficha 18349)
+1999-0200,Wolfsburg,Zoltán Sebescen,59,,normal,transfermarkt (ficha 18349)
+1999-0200,Wolfsburg,Jürgen Rische,74,,normal,transfermarkt (ficha 18349)
+1999-0201,Kaiserslautern,Mario Basler,21,,normal,transfermarkt (ficha 18350)
+1999-0201,Bayer Leverkusen,Zé Roberto,36,,normal,transfermarkt (ficha 18350)
+1999-0201,Bayer Leverkusen,Ulf Kirsten,38,,normal,transfermarkt (ficha 18350)
+1999-0201,Bayer Leverkusen,Robert Kovac,58,,normal,transfermarkt (ficha 18350)
 1999-0202,Schalke 04,Michael Zeyer,3,,contra,ogol (ficha 130336)
 1999-0202,Schalke 04,Ebbe Sand,79,,normal,ogol (ficha 130336)
 1999-0202,Schalke 04,Ebbe Sand,90,,normal,ogol (ficha 130336)
@@ -33742,6 +34262,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0229,Bayern de Munique,Élber,61,,normal,ogol (ficha 130275)
 1999-0229,Kaiserslautern,Youri Djorkaeff,20,,normal,ogol (ficha 130275)
 1999-0229,Kaiserslautern,Marco Reich,30,,normal,ogol (ficha 130275)
+1999-0230,Hamburgo,Roy Präger,45,,normal,transfermarkt (ficha 18379)
+1999-0230,Hamburgo,Rodolfo Cardoso,53,,normal,transfermarkt (ficha 18379)
 1999-0231,Duisburg,Pavel Drsek,28,,normal,ogol (ficha 130409)
 1999-0231,Duisburg,Michael Zeyer,76,,penalti,ogol (ficha 130409)
 1999-0231,Wolfsburg,Jonathan Akpoborie,62,,normal,ogol (ficha 130409)
@@ -33764,6 +34286,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0236,Duisburg,Dietmar Hirsch,38,,normal,ogol (ficha 130456)
 1999-0236,Duisburg,Uwe Spies,76,,normal,ogol (ficha 130456)
 1999-0237,Hamburgo,Roy Präger,79,,normal,ogol (ficha 130299)
+1999-0238,Eintracht Frankfurt,Thomas Zampach,39,,normal,transfermarkt (ficha 18387)
+1999-0238,Arminia Bielefeld,Markus Weissenberger,61,,normal,transfermarkt (ficha 18387)
+1999-0238,Eintracht Frankfurt,Alexander Schur,75,,normal,transfermarkt (ficha 18387)
 1999-0239,Hertha Berlin,Alex Alves,16,,normal,ogol (ficha 130384)
 1999-0239,Hertha Berlin,Michael Preetz,52,,normal,ogol (ficha 130384)
 1999-0239,Schalke 04,Ebbe Sand,45,,normal,ogol (ficha 130384)
@@ -33778,6 +34303,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0243,Hansa Rostock,Peter Wibrån,35,,penalti,ogol (ficha 130376)
 1999-0243,Werder Bremen,Marco Bode,36,,normal,ogol (ficha 130376)
 1999-0244,Hamburgo,Martin Groth,17,,normal,ogol (ficha 130351)
+1999-0245,Unterhaching,Jan Seifert,47,,normal,transfermarkt (ficha 18394)
+1999-0245,1860 Munique,Paul Agostino,90,,normal,transfermarkt (ficha 18394)
 1999-0246,Bayer Leverkusen,Paulo Rink,41,,normal,ogol (ficha 130262)
 1999-0246,Bayer Leverkusen,Paulo Rink,84,,normal,ogol (ficha 130262)
 1999-0246,Bayer Leverkusen,Thomas Brdarić,90,,normal,ogol (ficha 130262)
@@ -33804,14 +34331,33 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0252,Werder Bremen,Torsten Frings,54,,normal,ogol (ficha 130498)
 1999-0252,Werder Bremen,Andreas Herzog,41,,penalti,ogol (ficha 130498)
 1999-0252,Arminia Bielefeld,Jörg Bode,65,,normal,ogol (ficha 130498)
+1999-0253,Hertha Berlin,Alex Alves,8,,normal,transfermarkt (ficha 18402)
+1999-0253,Kaiserslautern,Jörgen Pettersson,11,,normal,transfermarkt (ficha 18402)
+1999-0253,Hertha Berlin,Michael Preetz,84,,normal,transfermarkt (ficha 18402)
+1999-0254,Unterhaching,Jochen Seitz,8,,normal,transfermarkt (ficha 18403)
+1999-0254,Borussia Dortmund,Lars Ricken,28,,normal,transfermarkt (ficha 18403)
+1999-0254,Unterhaching,Alexander Strehmel,49,,normal,transfermarkt (ficha 18403)
+1999-0254,Unterhaching,Danny Schwarz,57,,normal,transfermarkt (ficha 18403)
 1999-0255,Ulm,Leandro Fonseca,71,,normal,ogol (ficha 130459)
 1999-0255,Stuttgart,Marcelo Bordon,3,,normal,ogol (ficha 130459)
+1999-0257,Arminia Bielefeld,Bruno Labbadia,7,,normal,transfermarkt (ficha 18406)
+1999-0257,Arminia Bielefeld,Thomas Stratos,66,,penalti,transfermarkt (ficha 18406)
+1999-0257,Arminia Bielefeld,Berkant Göktan,76,,normal,transfermarkt (ficha 18406)
 1999-0258,Eintracht Frankfurt,Horst Heldt,70,,penalti,ogol (ficha 130325)
 1999-0259,Hansa Rostock,Matthias Breitkreutz,44,,normal,ogol (ficha 130363)
 1999-0259,Bayer Leverkusen,Bernd Schneider,66,,normal,ogol (ficha 130363)
 1999-0260,Freiburg,Levan Kobiashvili,11,,normal,ogol (ficha 130415)
 1999-0260,Bayern de Munique,Carsten Jancker,23,,normal,ogol (ficha 130415)
 1999-0260,Bayern de Munique,Mehmet Scholl,87,,penalti,ogol (ficha 130415)
+1999-0261,1860 Munique,Martin Max,3,,normal,transfermarkt (ficha 18410)
+1999-0261,1860 Munique,Paul Agostino,29,,normal,transfermarkt (ficha 18410)
+1999-0261,1860 Munique,Martin Max,43,,normal,transfermarkt (ficha 18410)
+1999-0261,1860 Munique,Paul Agostino,81,,normal,transfermarkt (ficha 18410)
+1999-0261,Duisburg,Stig Tøfting,84,,normal,transfermarkt (ficha 18410)
+1999-0264,Kaiserslautern,Marco Reich,57,,normal,transfermarkt (ficha 18413)
+1999-0265,1860 Munique,Martin Max,22,,normal,transfermarkt (ficha 18414)
+1999-0265,Bayern de Munique,Mehmet Scholl,29,,normal,transfermarkt (ficha 18414)
+1999-0265,1860 Munique,Jens Jeremies,40,,contra,transfermarkt (ficha 18414)
 1999-0267,Duisburg,Marijan Kovacevic,6,,normal,ogol (ficha 130399)
 1999-0267,Duisburg,Michael Zeyer,44,,penalti,ogol (ficha 130399)
 1999-0267,Borussia Dortmund,Otto Addo,13,,normal,ogol (ficha 130399)
@@ -33831,6 +34377,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0272,Bayer Leverkusen,Ulf Kirsten,29,,normal,ogol (ficha 130499)
 1999-0272,Bayer Leverkusen,Paulo Rink,35,,normal,ogol (ficha 130499)
 1999-0272,Bayer Leverkusen,Zé Roberto,41,,normal,ogol (ficha 130499)
+1999-0273,Hansa Rostock,Peter Wibrån,32,,normal,transfermarkt (ficha 18422)
+1999-0273,Hansa Rostock,Victor Agali,34,,normal,transfermarkt (ficha 18422)
+1999-0273,Hansa Rostock,Kreso Kovacec,83,,normal,transfermarkt (ficha 18422)
+1999-0273,Duisburg,Markus Beierle,84,,normal,transfermarkt (ficha 18422)
 1999-0274,Freiburg,Levan Kobiashvili,17,,normal,ogol (ficha 130418)
 1999-0274,Freiburg,Oumar Kondé,75,,normal,ogol (ficha 130418)
 1999-0274,Schalke 04,Gerald Asamoah,6,,normal,ogol (ficha 130418)
@@ -33877,6 +34427,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0289,Bayern de Munique,Hasan Salihamidžić,28,,normal,ogol (ficha 130244)
 1999-0289,Bayern de Munique,Élber,32,,normal,ogol (ficha 130244)
 1999-0289,Bayern de Munique,Élber,42,,normal,ogol (ficha 130244)
+1999-0290,Bayer Leverkusen,Oliver Neuville,10,,normal,transfermarkt (ficha 18439)
+1999-0290,Eintracht Frankfurt,Torsten Kracht,40,,normal,transfermarkt (ficha 18439)
+1999-0290,Bayer Leverkusen,Ulf Kirsten,56,,normal,transfermarkt (ficha 18439)
+1999-0290,Bayer Leverkusen,Paulo Rink,72,,normal,transfermarkt (ficha 18439)
+1999-0290,Bayer Leverkusen,Stefan Beinlich,81,,penalti,transfermarkt (ficha 18439)
 1999-0291,Borussia Dortmund,Alfred Nijhuis,81,,normal,ogol (ficha 130298)
 1999-0291,Schalke 04,Ebbe Sand,57,,normal,ogol (ficha 130298)
 1999-0292,Hamburgo,Martin Groth,42,,normal,ogol (ficha 130355)
@@ -33964,6 +34519,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0011,Hertha Berlin,Marko Rehmer,75,,normal,ogol (ficha 130097)
 2000-0012,Unterhaching,Altin Rraklli,44,,normal,ogol (ficha 130134)
 2000-0012,Freiburg,Levan Kobiashvili,55,,penalti,ogol (ficha 130134)
+2000-0013,Werder Bremen,Andreas Herzog,14,,normal,transfermarkt (ficha 18471)
+2000-0013,1860 Munique,Thomas Häßler,44,,normal,transfermarkt (ficha 18471)
+2000-0013,1860 Munique,Paul Agostino,81,,normal,transfermarkt (ficha 18471)
 2000-0014,Stuttgart,Heiko Gerber,31,,normal,ogol (ficha 130142)
 2000-0014,Stuttgart,Heiko Gerber,71,,normal,ogol (ficha 130142)
 2000-0014,Stuttgart,Robert Kovač,38,,contra,ogol (ficha 130142)
@@ -34021,6 +34579,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0032,Hamburgo,Mehdi Mahdavikia,33,,normal,ogol (ficha 130165)
 2000-0032,Hamburgo,Sergej Barbarez,55,,normal,ogol (ficha 130165)
 2000-0032,Hamburgo,Sergej Barbarez,59,,normal,ogol (ficha 130165)
+2000-0033,Wolfsburg,Charles Akonnor,33,,penalti,transfermarkt (ficha 18485)
+2000-0033,Wolfsburg,Krzysztof Nowak,58,,normal,transfermarkt (ficha 18485)
+2000-0033,Hertha Berlin,Ali Daei,88,,normal,transfermarkt (ficha 18485)
 2000-0034,Werder Bremen,Rade Bogdanovic,78,,normal,ogol (ficha 130195)
 2000-0034,Borussia Dortmund,Christian Wörns,41,,normal,ogol (ficha 130195)
 2000-0034,Borussia Dortmund,Otto Addo,83,,normal,ogol (ficha 130195)
@@ -34051,6 +34612,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0043,Bochum,Marijo Marić,18,,penalti,ogol (ficha 130171)
 2000-0043,Bochum,Frank Fahrenhorst,48,,normal,ogol (ficha 130171)
 2000-0043,Wolfsburg,Nowak,82,,normal,ogol (ficha 130171)
+2000-0044,Werder Bremen,Aílton,50,,normal,transfermarkt (ficha 18500)
+2000-0044,Schalke 04,Jörg Böhme,55,,penalti,transfermarkt (ficha 18500)
 2000-0045,Hertha Berlin,Ali Daei,77,,normal,ogol (ficha 130101)
 2000-0045,Hertha Berlin,Alex Alves,79,,normal,ogol (ficha 130101)
 2000-0046,1860 Munique,Paul Agostino,75,,normal,ogol (ficha 129946)
@@ -34064,6 +34627,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0049,Energie Cottbus,Vasile Miriuţă,6,,normal,ogol (ficha 130023)
 2000-0049,Bayer Leverkusen,Paulo Rink,24,,normal,ogol (ficha 130023)
 2000-0049,Bayer Leverkusen,Thomas Brdarić,89,,normal,ogol (ficha 130023)
+2000-0050,Bochum,Peter Peschel,11,,normal,transfermarkt (ficha 18503)
+2000-0050,Stuttgart,Sean Dundee,90,,normal,transfermarkt (ficha 18503)
 2000-0051,Wolfsburg,Jürgen Rische,11,,normal,ogol (ficha 130182)
 2000-0051,Wolfsburg,Jonathan Akpoborie,17,,normal,ogol (ficha 130182)
 2000-0051,Wolfsburg,Jonathan Akpoborie,74,,normal,ogol (ficha 130182)
@@ -34084,6 +34649,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0054,Hertha Berlin,Jan Seifert,88,,contra,ogol (ficha 130133)
 2000-0055,Eintracht Frankfurt,Gerd Wimmer,21,,normal,ogol (ficha 130008)
 2000-0055,Borussia Dortmund,Fredi Bobić,71,,normal,ogol (ficha 130008)
+2000-0056,Kaiserslautern,Harry Koch,2,,penalti,transfermarkt (ficha 18513)
+2000-0056,Energie Cottbus,Toni Micevski,47,,normal,transfermarkt (ficha 18513)
 2000-0058,Hansa Rostock,Christian Brand,15,,normal,ogol (ficha 129978)
 2000-0059,Hamburgo,Marek Heinz,35,,normal,ogol (ficha 130062)
 2000-0059,Hamburgo,Mehdi Mahdavikia,82,,normal,ogol (ficha 130062)
@@ -34119,6 +34686,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0069,Hamburgo,Niko Kovač,17,,normal,ogol (ficha 130148)
 2000-0069,Hamburgo,Sergej Barbarez,31,,normal,ogol (ficha 130148)
 2000-0069,Hamburgo,Sergej Barbarez,59,,normal,ogol (ficha 130148)
+2000-0070,Bayer Leverkusen,Oliver Neuville,20,,normal,transfermarkt (ficha 18523)
+2000-0070,Bayer Leverkusen,Oliver Neuville,55,,normal,transfermarkt (ficha 18523)
+2000-0070,Werder Bremen,Frank Baumann,71,,normal,transfermarkt (ficha 18523)
+2000-0070,Bayer Leverkusen,Michael Ballack,81,,penalti,transfermarkt (ficha 18523)
+2000-0070,Werder Bremen,Marco Bode,89,,normal,transfermarkt (ficha 18523)
+2000-0070,Werder Bremen,Aílton,90,,penalti,transfermarkt (ficha 18523)
 2000-0071,Hertha Berlin,Sebastian Deisler,3,,normal,ogol (ficha 130081)
 2000-0071,Hertha Berlin,Stefan Beinlich,72,,normal,ogol (ficha 130081)
 2000-0072,Wolfsburg,Dietmar Kühbauer,39,,normal,ogol (ficha 130137)
@@ -34168,6 +34741,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0087,Unterhaching,Oliver Straube,87,,normal,ogol (ficha 130131)
 2000-0087,Unterhaching,Miroslaw Spizak,90,,normal,ogol (ficha 130131)
 2000-0087,Hamburgo,Jochen Kientz,11,,normal,ogol (ficha 130131)
+2000-0088,Bayern de Munique,Paulo Sérgio,6,,normal,transfermarkt (ficha 18538)
+2000-0088,Werder Bremen,Aílton,11,,penalti,transfermarkt (ficha 18538)
 2000-0089,Colônia,Christian Springer,31,,normal,ogol (ficha 129931)
 2000-0089,Colônia,Christian Springer,36,,normal,ogol (ficha 129931)
 2000-0089,Colônia,Dirk Lottner,75,,normal,ogol (ficha 129931)
@@ -34175,6 +34750,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0089,Stuttgart,Pablo Thiam,41,,normal,ogol (ficha 129931)
 2000-0090,Hertha Berlin,Eyjólfur Sverrisson,90,,normal,ogol (ficha 129945)
 2000-0091,Bayer Leverkusen,Michael Ballack,79,,normal,ogol (ficha 129957)
+2000-0092,Schalke 04,Ebbe Sand,37,,normal,transfermarkt (ficha 18549)
+2000-0092,Schalke 04,Tomasz Waldoch,57,,normal,transfermarkt (ficha 18549)
+2000-0092,Kaiserslautern,Harry Koch,67,,penalti,transfermarkt (ficha 18549)
+2000-0092,Kaiserslautern,Tomasz Klos,72,,normal,transfermarkt (ficha 18549)
+2000-0092,Kaiserslautern,Olaf Marschall,87,,normal,transfermarkt (ficha 18549)
 2000-0093,Bayern de Munique,Hasan Salihamidžić,7,,normal,ogol (ficha 129973)
 2000-0093,Bayern de Munique,Hasan Salihamidžić,83,,normal,ogol (ficha 129973)
 2000-0093,Bayern de Munique,Élber,10,,normal,ogol (ficha 129973)
@@ -34198,6 +34778,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0097,1860 Munique,Paul Agostino,53,,normal,ogol (ficha 130158)
 2000-0099,Wolfsburg,Dietmar Kühbauer,60,,normal,ogol (ficha 130180)
 2000-0099,Energie Cottbus,Rudi Vata,38,,normal,ogol (ficha 130180)
+2000-0100,Borussia Dortmund,Lars Ricken,3,,normal,transfermarkt (ficha 18555)
+2000-0100,Borussia Dortmund,Giuseppe Reina,72,,normal,transfermarkt (ficha 18555)
 2000-0101,Colônia,Markus Kurth,16,,normal,ogol (ficha 129926)
 2000-0101,Colônia,Christian Timm,19,,normal,ogol (ficha 129926)
 2000-0101,Colônia,Dirk Lottner,49,,normal,ogol (ficha 129926)
@@ -34214,6 +34796,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0103,Unterhaching,Hendrik Herzog,45,,normal,ogol (ficha 130083)
 2000-0103,Unterhaching,Džoni Novak,89,,normal,ogol (ficha 130083)
 2000-0104,Bayer Leverkusen,Carsten Ramelow,62,,normal,ogol (ficha 130108)
+2000-0106,Werder Bremen,Aílton,46,,normal,transfermarkt (ficha 18561)
+2000-0106,Werder Bremen,Claudio Pizarro,81,,normal,transfermarkt (ficha 18561)
 2000-0107,Eintracht Frankfurt,Thomas Reichenberger,44,,normal,ogol (ficha 130003)
 2000-0107,Eintracht Frankfurt,Horst Heldt,52,,normal,ogol (ficha 130003)
 2000-0107,Eintracht Frankfurt,Jan Åge Fjørtoft,77,,normal,ogol (ficha 130003)
@@ -34234,6 +34818,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0111,Colônia,Christian Timm,71,,normal,ogol (ficha 129927)
 2000-0111,Hansa Rostock,Magnus Arvidsson,24,,normal,ogol (ficha 129927)
 2000-0111,Hansa Rostock,Timo Lange,29,,normal,ogol (ficha 129927)
+2000-0112,Bayern de Munique,Paulo Sérgio,13,,normal,transfermarkt (ficha 18565)
+2000-0112,Eintracht Frankfurt,Alexander Schur,38,,normal,transfermarkt (ficha 18565)
+2000-0112,Eintracht Frankfurt,Jan Åge Fjørtoft,63,,normal,transfermarkt (ficha 18565)
 2000-0113,Hamburgo,Roy Präger,10,,normal,ogol (ficha 130057)
 2000-0113,Bayer Leverkusen,Paulo Rink,1,,normal,ogol (ficha 130057)
 2000-0113,Bayer Leverkusen,Paulo Rink,33,,normal,ogol (ficha 130057)
@@ -34242,6 +34829,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0114,Schalke 04,Ebbe Sand,19,,normal,ogol (ficha 130096)
 2000-0114,Schalke 04,Ebbe Sand,86,,normal,ogol (ficha 130096)
 2000-0114,Schalke 04,Jörg Böhme,80,,normal,ogol (ficha 130096)
+2000-0115,Werder Bremen,Marco Bode,40,,normal,transfermarkt (ficha 18568)
+2000-0115,Wolfsburg,Tomislav Maric,64,,normal,transfermarkt (ficha 18568)
 2000-0116,Unterhaching,André Breitenreiter,6,,normal,ogol (ficha 130129)
 2000-0116,Unterhaching,Markus Oberleitner,42,,normal,ogol (ficha 130129)
 2000-0116,Energie Cottbus,Franklin,55,,normal,ogol (ficha 130129)
@@ -34298,6 +34887,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0137,Borussia Dortmund,Miroslav Stević,15,,normal,ogol (ficha 129998)
 2000-0137,Borussia Dortmund,Fredi Bobić,30,,normal,ogol (ficha 129998)
 2000-0137,Borussia Dortmund,Billy Reina,40,,normal,ogol (ficha 129998)
+2000-0138,Schalke 04,Radoslav Látal,22,,normal,transfermarkt (ficha 18594)
+2000-0138,Stuttgart,Ionel Ganea,47,,normal,transfermarkt (ficha 18594)
+2000-0138,Schalke 04,Tomasz Waldoch,90,,normal,transfermarkt (ficha 18594)
 2000-0139,Freiburg,Boubacar Diarra,21,,normal,ogol (ficha 130119)
 2000-0139,Freiburg,Adel Sellimi,48,,normal,ogol (ficha 130119)
 2000-0139,Freiburg,Alexander Iashvili,51,,normal,ogol (ficha 130119)
@@ -34329,6 +34921,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0148,Bayern de Munique,Élber,64,,normal,ogol (ficha 129977)
 2000-0148,Bayern de Munique,Élber,68,,normal,ogol (ficha 129977)
 2000-0148,Hamburgo,Sergej Barbarez,28,,normal,ogol (ficha 129977)
+2000-0149,Energie Cottbus,Andrzej Kobylanski,6,,normal,transfermarkt (ficha 18608)
+2000-0149,Energie Cottbus,Vasile Miriuţă,9,,normal,transfermarkt (ficha 18608)
+2000-0149,1860 Munique,Thomas Häßler,54,,normal,transfermarkt (ficha 18608)
+2000-0149,1860 Munique,Vidar Riseth,58,,normal,transfermarkt (ficha 18608)
+2000-0149,1860 Munique,Paul Agostino,67,,normal,transfermarkt (ficha 18608)
 2000-0150,Hansa Rostock,Steffen Baumgart,9,,normal,ogol (ficha 130087)
 2000-0150,Hansa Rostock,Rayk Schröder,42,,normal,ogol (ficha 130087)
 2000-0150,Hansa Rostock,Christian Brand,79,,normal,ogol (ficha 130087)
@@ -34342,6 +34939,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0151,Kaiserslautern,Miroslav Klose,40,,normal,ogol (ficha 130088)
 2000-0151,Kaiserslautern,Miroslav Klose,70,,normal,ogol (ficha 130088)
 2000-0151,Kaiserslautern,Youri Djorkaeff,89,,normal,ogol (ficha 130088)
+2000-0152,Bochum,Marijo Marić,40,,normal,transfermarkt (ficha 18603)
+2000-0152,Bochum,Marijo Marić,52,,penalti,transfermarkt (ficha 18603)
+2000-0152,Bayer Leverkusen,Ulf Kirsten,67,,normal,transfermarkt (ficha 18603)
+2000-0152,Bochum,Marijo Marić,74,,penalti,transfermarkt (ficha 18603)
+2000-0152,Bayer Leverkusen,Oliver Neuville,76,,normal,transfermarkt (ficha 18603)
 2000-0153,Unterhaching,Dietmar Hirsch,19,,normal,ogol (ficha 130128)
 2000-0153,Unterhaching,André Breitenreiter,86,,normal,ogol (ficha 130128)
 2000-0154,Colônia,Georgi Donkov,72,,normal,ogol (ficha 129925)
@@ -34351,6 +34953,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0155,Hansa Rostock,René Rydlewicz,57,,penalti,ogol (ficha 130076)
 2000-0155,Borussia Dortmund,Billy Reina,7,,normal,ogol (ficha 130076)
 2000-0155,Borussia Dortmund,Otto Addo,47,,normal,ogol (ficha 130076)
+2000-0156,1860 Munique,Daniel Bierofka,23,,normal,transfermarkt (ficha 18615)
+2000-0156,1860 Munique,Paul Agostino,63,,normal,transfermarkt (ficha 18615)
+2000-0156,Hamburgo,Sergej Barbarez,74,,normal,transfermarkt (ficha 18615)
 2000-0158,Kaiserslautern,Miroslav Klose,37,,normal,ogol (ficha 130156)
 2000-0159,Wolfsburg,Sven Müller,55,,normal,ogol (ficha 130176)
 2000-0159,Wolfsburg,Nowak,88,,normal,ogol (ficha 130176)
@@ -34371,13 +34976,25 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0165,Bochum,Yıldıray Baştürk,59,,normal,ogol (ficha 129983)
 2000-0166,Borussia Dortmund,Christian Nerlinger,65,,normal,ogol (ficha 129992)
 2000-0166,Borussia Dortmund,Fredi Bobić,66,,normal,ogol (ficha 129992)
+2000-0167,Colônia,Markus Kurth,12,,normal,transfermarkt (ficha 18624)
+2000-0167,Colônia,Torsten Kracht,28,,contra,transfermarkt (ficha 18624)
+2000-0167,Colônia,Matthias Scherz,36,,normal,transfermarkt (ficha 18624)
+2000-0167,Colônia,Markus Kurth,41,,normal,transfermarkt (ficha 18624)
+2000-0167,Eintracht Frankfurt,Pawel Kryszalowicz,63,,normal,transfermarkt (ficha 18624)
+2000-0167,Colônia,Archil Arveladze,89,,normal,transfermarkt (ficha 18624)
 2000-0168,Freiburg,Hendrik Herzog,35,,contra,ogol (ficha 130117)
 2000-0168,Freiburg,Andreas Zeyer,54,,normal,ogol (ficha 130117)
 2000-0169,Werder Bremen,Aílton,66,,normal,ogol (ficha 130192)
 2000-0169,Werder Bremen,Claudio Pizarro,70,,normal,ogol (ficha 130192)
+2000-0170,Bayer Leverkusen,Bernd Schneider,46,,normal,transfermarkt (ficha 18626)
+2000-0170,Bayer Leverkusen,Ulf Kirsten,49,,penalti,transfermarkt (ficha 18626)
+2000-0170,Bayer Leverkusen,Michael Ballack,51,,normal,transfermarkt (ficha 18626)
+2000-0170,Bayer Leverkusen,Ulf Kirsten,66,,penalti,transfermarkt (ficha 18626)
 2000-0171,Hamburgo,Hans-Jörg Butt,29,,penalti,ogol (ficha 130064)
 2000-0171,Hertha Berlin,Michael Preetz,63,,normal,ogol (ficha 130064)
 2000-0171,Hertha Berlin,Michael Preetz,81,,normal,ogol (ficha 130064)
+2000-0172,1860 Munique,Thomas Häßler,53,,penalti,transfermarkt (ficha 18627)
+2000-0173,Freiburg,Levan Kobiashvili,87,,penalti,transfermarkt (ficha 18630)
 2000-0174,Energie Cottbus,Vasile Miriuţă,1,,normal,ogol (ficha 130027)
 2000-0174,Energie Cottbus,Sebastian Helbig,42,,normal,ogol (ficha 130027)
 2000-0174,Energie Cottbus,Andrzej Kobylanski,71,,normal,ogol (ficha 130027)
@@ -34527,6 +35144,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0225,Hamburgo,Sergej Barbarez,45,,normal,ogol (ficha 130067)
 2000-0225,Stuttgart,Pablo Thiam,18,,normal,ogol (ficha 130067)
 2000-0225,Stuttgart,Ioan Ganea,80,,normal,ogol (ficha 130067)
+2000-0227,Bayer Leverkusen,Bernd Schneider,7,,normal,transfermarkt (ficha 18685)
+2000-0227,Bayer Leverkusen,Ulf Kirsten,10,,normal,transfermarkt (ficha 18685)
+2000-0227,Borussia Dortmund,Christian Wörns,15,,normal,transfermarkt (ficha 18685)
+2000-0227,Bayer Leverkusen,Thomas Brdarić,90,,normal,transfermarkt (ficha 18685)
 2000-0228,Eintracht Frankfurt,Thomas Sobotzik,77,,normal,ogol (ficha 130011)
 2000-0228,Hamburgo,Niko Kovač,54,,normal,ogol (ficha 130011)
 2000-0229,Energie Cottbus,Vasile Miriuţă,19,,normal,ogol (ficha 130030)
@@ -34539,6 +35160,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0234,Werder Bremen,Andreas Herzog,58,,normal,ogol (ficha 130190)
 2000-0234,Kaiserslautern,Vratislav Lokvenc,11,,normal,ogol (ficha 130190)
 2000-0234,Kaiserslautern,Vratislav Lokvenc,39,,normal,ogol (ficha 130190)
+2000-0235,Wolfsburg,Dietmar Kühbauer,14,,normal,transfermarkt (ficha 18690)
+2000-0235,Wolfsburg,Dietmar Kühbauer,60,,normal,transfermarkt (ficha 18690)
+2000-0235,Hansa Rostock,Slawomir Majak,66,,normal,transfermarkt (ficha 18690)
 2000-0236,Schalke 04,Boris Živković,17,,contra,ogol (ficha 129959)
 2000-0236,Schalke 04,Émile Mpenza,51,,normal,ogol (ficha 129959)
 2000-0236,Schalke 04,Gerald Asamoah,74,,normal,ogol (ficha 129959)
@@ -34552,6 +35176,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0239,Hertha Berlin,Alex Alves,19,,normal,ogol (ficha 130090)
 2000-0239,Hertha Berlin,Michael Preetz,78,,normal,ogol (ficha 130090)
 2000-0239,Hertha Berlin,Michael Preetz,89,,normal,ogol (ficha 130090)
+2000-0240,Freiburg,Alexander Iashvili,35,,normal,transfermarkt (ficha 18694)
+2000-0240,Freiburg,Levan Kobiashvili,40,,normal,transfermarkt (ficha 18694)
+2000-0240,Freiburg,Adel Sellimi,53,,normal,transfermarkt (ficha 18694)
+2000-0240,Eintracht Frankfurt,Pawel Kryszalowicz,70,,normal,transfermarkt (ficha 18694)
+2000-0240,Eintracht Frankfurt,Pawel Kryszalowicz,72,,normal,transfermarkt (ficha 18694)
+2000-0240,Freiburg,Sebastian Kehl,83,,normal,transfermarkt (ficha 18694)
+2000-0240,Freiburg,Adel Sellimi,90,,normal,transfermarkt (ficha 18694)
 2000-0241,Colônia,Christian Springer,3,,normal,ogol (ficha 130140)
 2000-0241,Colônia,Markus Kreuz,23,,normal,ogol (ficha 130140)
 2000-0241,Colônia,Miroslav Baranek,76,,normal,ogol (ficha 130140)
@@ -34588,6 +35219,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0252,Hansa Rostock,René Rydlewicz,88,,penalti,ogol (ficha 130084)
 2000-0252,Stuttgart,Krasimir Balakov,72,,penalti,ogol (ficha 130084)
 2000-0253,Stuttgart,Krasimir Balakov,72,,penalti,ogol (ficha 130146)
+2000-0254,Kaiserslautern,Vratislav Lokvenc,1,,normal,transfermarkt (ficha 18711)
+2000-0254,Eintracht Frankfurt,Rolf-Christel Guié-Mien,21,,normal,transfermarkt (ficha 18711)
+2000-0254,Eintracht Frankfurt,Pawel Kryszalowicz,36,,normal,transfermarkt (ficha 18711)
+2000-0254,Kaiserslautern,Mario Basler,50,,penalti,transfermarkt (ficha 18711)
+2000-0254,Kaiserslautern,Vratislav Lokvenc,52,,normal,transfermarkt (ficha 18711)
+2000-0254,Kaiserslautern,Miroslav Klose,89,,normal,transfermarkt (ficha 18711)
 2000-0255,Bayer Leverkusen,Zé Roberto,50,,normal,ogol (ficha 129963)
 2000-0255,Freiburg,Daniel Schumann,11,,normal,ogol (ficha 129963)
 2000-0255,Freiburg,Zoubeir Baya,81,,normal,ogol (ficha 129963)
@@ -34622,6 +35259,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0267,Hansa Rostock,Sven Benken,23,,normal,ogol (ficha 130072)
 2000-0267,Hansa Rostock,Slawomir Majak,48,,normal,ogol (ficha 130072)
 2000-0267,Colônia,Markus Kurth,73,,normal,ogol (ficha 130072)
+2000-0268,Wolfsburg,Jonathan Akpoborie,29,,normal,transfermarkt (ficha 18720)
+2000-0268,Werder Bremen,Aílton,42,,normal,transfermarkt (ficha 18720)
+2000-0268,Wolfsburg,Zoltán Sebescen,44,,normal,transfermarkt (ficha 18720)
+2000-0268,Wolfsburg,Zoltán Sebescen,68,,normal,transfermarkt (ficha 18720)
+2000-0268,Werder Bremen,Claudio Pizarro,84,,normal,transfermarkt (ficha 18720)
 2000-0269,Freiburg,Vladimir But,15,,normal,ogol (ficha 130105)
 2000-0269,Freiburg,Vladimir But,39,,normal,ogol (ficha 130105)
 2000-0269,Freiburg,Adel Sellimi,30,,normal,ogol (ficha 130105)
@@ -34639,6 +35281,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0273,Colônia,Dirk Lottner,33,,normal,ogol (ficha 129924)
 2000-0273,Colônia,Christian Springer,46,,normal,ogol (ficha 129924)
 2000-0273,Colônia,Archil Arveladze,81,,normal,ogol (ficha 129924)
+2000-0274,Bayern de Munique,Mehmet Scholl,64,,normal,transfermarkt (ficha 18727)
 2000-0275,Hertha Berlin,Alex Alves,3,,normal,ogol (ficha 130094)
 2000-0275,Hertha Berlin,Alex Alves,28,,normal,ogol (ficha 130094)
 2000-0275,Hertha Berlin,Michael Preetz,32,,normal,ogol (ficha 130094)
@@ -34659,6 +35302,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0282,Eintracht Frankfurt,Serge Branco,53,,normal,ogol (ficha 130017)
 2000-0282,Eintracht Frankfurt,Yang Chen,82,,normal,ogol (ficha 130017)
 2000-0282,Eintracht Frankfurt,Christoph Preuß,84,,normal,ogol (ficha 130017)
+2000-0283,Schalke 04,Ebbe Sand,31,,normal,transfermarkt (ficha 18738)
+2000-0283,Schalke 04,Émile Mpenza,33,,normal,transfermarkt (ficha 18738)
+2000-0283,Wolfsburg,Andrzej Juskowiak,90,,normal,transfermarkt (ficha 18738)
+2000-0284,Hamburgo,Roy Präger,21,,normal,transfermarkt (ficha 18741)
+2000-0284,Kaiserslautern,Silvio Adzic,84,,normal,transfermarkt (ficha 18741)
+2000-0285,Hansa Rostock,René Rydlewicz,9,,normal,transfermarkt (ficha 18740)
 2000-0286,1860 Munique,Martin Max,12,,normal,ogol (ficha 129936)
 2000-0286,1860 Munique,Paul Agostino,81,,normal,ogol (ficha 129936)
 2000-0286,1860 Munique,Thomas Häßler,83,,normal,ogol (ficha 129936)
@@ -34668,6 +35317,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0289,Werder Bremen,Claudio Pizarro,14,,normal,ogol (ficha 129934)
 2000-0289,Werder Bremen,Aílton,70,,normal,ogol (ficha 129934)
 2000-0289,Werder Bremen,Aílton,74,,normal,ogol (ficha 129934)
+2000-0290,Kaiserslautern,Vratislav Lokvenc,5,,normal,transfermarkt (ficha 18744)
+2000-0290,Bayern de Munique,Carsten Jancker,56,,normal,transfermarkt (ficha 18744)
+2000-0290,Bayern de Munique,Alexander Zickler,90,,normal,transfermarkt (ficha 18744)
 2000-0291,Energie Cottbus,Faruk Hujdurović,1,,normal,ogol (ficha 130028)
 2000-0291,Energie Cottbus,Antun Labak,23,,normal,ogol (ficha 130028)
 2000-0291,Energie Cottbus,Vasile Miriuţă,51,,penalti,ogol (ficha 130028)
@@ -34708,6 +35360,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0302,Unterhaching,André Breitenreiter,3,,normal,ogol (ficha 130049)
 2000-0302,Unterhaching,Miroslaw Spizak,27,,normal,ogol (ficha 130049)
 2000-0302,Unterhaching,Jan Seifert,70,,normal,ogol (ficha 130049)
+2000-0303,Hamburgo,Sergej Barbarez,90,,normal,transfermarkt (ficha 18753)
+2000-0303,Bayern de Munique,Patrik Andersson,90,4,normal,transfermarkt (ficha 18753)
 2000-0304,Freiburg,Abder Ramdane,4,,normal,ogol (ficha 130120)
 2000-0304,Freiburg,Levan Kobiashvili,36,,penalti,ogol (ficha 130120)
 2000-0304,Freiburg,Soumaila Coulibaly,51,,normal,ogol (ficha 130120)
@@ -35054,6 +35708,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0122,St. Pauli,Cory Gibbs,86,,normal,ESPN
 2001-0123,Hansa Rostock,René Rydlewicz,67,,penalti,ESPN
 2001-0123,Hertha Berlin,Marco Rehmer,82,,normal,ESPN
+2001-0124,Wolfsburg,Tomislav Maric,6,,normal,transfermarkt (ficha 18883)
+2001-0124,Wolfsburg,Martin Petrov,22,,normal,transfermarkt (ficha 18883)
+2001-0124,Wolfsburg,Robson Ponte,57,,normal,transfermarkt (ficha 18883)
+2001-0124,Borussia Mönchengladbach,Peter Van Houdt,65,,normal,transfermarkt (ficha 18883)
 2001-0125,Borussia Dortmund,Ewerthon,77,,normal,ESPN
 2001-0125,Borussia Dortmund,Márcio Amoroso,87,,penalti,ESPN
 2001-0125,Borussia Dortmund,Márcio Amoroso,90,,normal,ESPN
@@ -38339,7 +38997,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0035,Borussia Dortmund,Lars Ricken,73,,normal,ESPN
 2005-0035,Colônia,Matthias Scherz,90,,normal,ESPN
 2005-0036,Hertha Berlin,Arne Friedrich,70,,normal,ESPN
-2005-0036,Hertha Berlin,Marko Pantelic,75,,normal,ESPN
+2005-0036,Hertha Berlin,Marko Pantelić,75,,normal,ESPN
 2005-0036,Hertha Berlin,Gilberto Melo,90,,normal,ESPN
 2005-0037,Colônia,Lukas Podolski,12,,normal,ESPN
 2005-0037,Colônia,Bjorn Schlicke,30,,normal,ESPN
@@ -38380,7 +39038,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0052,Bayer Leverkusen,Andriy Voronin,24,,normal,ESPN
 2005-0052,Bayer Leverkusen,Simon Rolfes,67,,normal,ESPN
 2005-0052,Colônia,Patrick Helmes,77,,normal,ESPN
-2005-0053,Hertha Berlin,Marko Pantelic,6,,normal,ESPN
+2005-0053,Hertha Berlin,Marko Pantelić,6,,normal,ESPN
 2005-0053,Duisburg,Ivica Grlic,32,,normal,ESPN
 2005-0053,Duisburg,Marino Biliskov,53,,normal,ESPN
 2005-0053,Hertha Berlin,Marcelinho,72,,penalti,ESPN
@@ -38477,8 +39135,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0085,Colônia,Ozalan Alpay,90,,normal,ESPN
 2005-0087,Hertha Berlin,Marcelinho,6,,normal,ESPN
 2005-0087,Hertha Berlin,Marcelinho,34,,normal,ESPN
-2005-0087,Hertha Berlin,Marko Pantelic,67,,normal,ESPN
+2005-0087,Hertha Berlin,Marko Pantelić,67,,normal,ESPN
 2005-0087,Mainz 05,Manuel Friedrich,71,,normal,ESPN
+2005-0089,Bayer Leverkusen,Tranquillo Barnetta,56,,normal,transfermarkt (ficha 31366)
+2005-0089,Stuttgart,Danijel Ljuboja,71,,penalti,transfermarkt (ficha 31366)
 2005-0090,Borussia Dortmund,Christoph Metzelder,58,,normal,ESPN
 2005-0090,Hamburgo,Piotr Trochowski,74,,normal,ESPN
 2005-0091,Kaiserslautern,Marco Engelhardt,31,,normal,ogol (ficha 189631)
@@ -38532,7 +39192,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0104,Hannover 96,Thomas Brdaric,85,,penalti,ESPN
 2005-0104,Hannover 96,Michael Tarnat,90,1,normal,ESPN
 2005-0105,Hertha Berlin,Marcelinho,7,,normal,ESPN
-2005-0105,Hertha Berlin,Marko Pantelic,48,,normal,ESPN
+2005-0105,Hertha Berlin,Marko Pantelić,48,,normal,ESPN
 2005-0105,Hertha Berlin,Nando Rafael,52,,normal,ESPN
 2005-0106,Wolfsburg,Diego Klimowicz,42,,normal,ESPN
 2005-0106,Colônia,Denis Epstein,88,,normal,ESPN
@@ -38814,9 +39474,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0212,Hannover 96,Thomas Christiansen,75,,normal,ESPN
 2005-0213,Colônia,Lukas Podolski,53,,normal,ESPN
 2005-0213,Colônia,Marco Streller,54,,normal,ESPN
-2005-0213,Hertha Berlin,Marko Pantelic,56,,normal,ESPN
+2005-0213,Hertha Berlin,Marko Pantelić,56,,normal,ESPN
 2005-0213,Colônia,Lukas Podolski,75,,normal,ESPN
-2005-0213,Hertha Berlin,Marko Pantelic,83,,normal,ESPN
+2005-0213,Hertha Berlin,Marko Pantelić,83,,normal,ESPN
 2005-0213,Colônia,Matthias Scherz,87,,normal,ESPN
 2005-0214,Borussia Mönchengladbach,Marcell Jansen,35,,normal,ESPN
 2005-0214,Borussia Mönchengladbach,Wesley Sonck,65,,normal,ESPN
@@ -38867,12 +39527,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0233,Bayern de Munique,Hasan Salihamidžić,49,,normal,ESPN
 2005-0233,Bayern de Munique,Claudio Pizarro,56,,normal,ESPN
 2005-0233,Bayern de Munique,Roy Makaay,89,,normal,ESPN
+2005-0234,Hertha Berlin,Marko Pantelić,61,,normal,transfermarkt (ficha 31653)
 2005-0235,Colônia,Christian Springer,2,,normal,ESPN
 2005-0235,Eintracht Frankfurt,Marko Rehmer,16,,normal,ESPN
-2005-0236,Hertha Berlin,Marko Pantelic,41,,normal,ESPN
+2005-0236,Hertha Berlin,Marko Pantelić,41,,normal,ESPN
 2005-0236,Mainz 05,Michael Thurk,52,,normal,ESPN
 2005-0236,Mainz 05,Conor Casey,78,,normal,ESPN
-2005-0236,Hertha Berlin,Marko Pantelic,89,,normal,ESPN
+2005-0236,Hertha Berlin,Marko Pantelić,89,,normal,ESPN
 2005-0237,Schalke 04,Kevin Kurányi,7,,normal,ESPN
 2005-0237,Wolfsburg,Rick Hoogendorp,29,,normal,ESPN
 2005-0237,Schalke 04,Lincoln,67,,normal,ESPN
@@ -38921,7 +39582,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0251,Hamburgo,Rafael van der Vaart,57,,normal,ESPN
 2005-0251,Hamburgo,Aílton,80,,normal,ESPN
 2005-0252,Arminia Bielefeld,Fatmir Vata,5,,normal,ESPN
-2005-0253,Hertha Berlin,Marko Pantelic,14,,normal,ESPN
+2005-0253,Hertha Berlin,Marko Pantelić,14,,normal,ESPN
 2005-0253,Hertha Berlin,Gilberto Melo,26,,normal,ESPN
 2005-0254,Colônia,Matthias Scherz,77,,normal,ESPN
 2005-0254,Colônia,Patrick Helmes,78,,normal,ESPN
@@ -39026,6 +39687,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0290,Mainz 05,Benjamin Auer,14,,normal,ESPN
 2005-0291,Duisburg,Ahn Jung-Hwan,59,,normal,ESPN
 2005-0291,Duisburg,Marco Caligiuri,81,,normal,ESPN
+2005-0292,Nuremberg,Jaouhar Mnari,36,,normal,transfermarkt (ficha 31806)
+2005-0292,Bayer Leverkusen,Dimitar Berbatov,49,,normal,transfermarkt (ficha 31806)
+2005-0292,Bayer Leverkusen,Dimitar Berbatov,90,,penalti,transfermarkt (ficha 31806)
+2005-0292,Nuremberg,Stefan Kießling,90,2,normal,transfermarkt (ficha 31806)
 2005-0293,Hannover 96,Per Mertesacker,13,,normal,ESPN
 2005-0293,Borussia Mönchengladbach,Marcell Jansen,78,,normal,ESPN
 2005-0293,Borussia Mönchengladbach,Wesley Sonck,83,,normal,ESPN
@@ -39037,7 +39702,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0295,Hamburgo,Benjamin Lauth,19,,normal,ESPN
 2005-0295,Hertha Berlin,Alexander Madlung,55,,normal,ESPN
 2005-0295,Hertha Berlin,Niko Kovač,69,,normal,ESPN
-2005-0295,Hertha Berlin,Marko Pantelic,72,,normal,ESPN
+2005-0295,Hertha Berlin,Marko Pantelić,72,,normal,ESPN
 2005-0296,Wolfsburg,Juan Carlos Menseguez,5,,normal,ESPN
 2005-0296,Stuttgart,Danijel Ljuboja,17,,penalti,ESPN
 2005-0296,Stuttgart,Christian Gentner,71,,normal,ESPN
@@ -39111,9 +39776,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0014,Energie Cottbus,Vlad Munteanu,56,,penalti,ESPN
 2006-0014,Energie Cottbus,Sergiu Radu,69,,normal,ESPN
 2006-0014,Hamburgo,Nigel de Jong,71,,normal,ESPN
-2006-0015,Hertha Berlin,Marko Pantelic,20,,normal,ESPN
+2006-0015,Hertha Berlin,Marko Pantelić,20,,normal,ESPN
 2006-0015,Hertha Berlin,Pál Dárdai,31,,normal,ESPN
-2006-0015,Hertha Berlin,Marko Pantelic,63,,normal,ESPN
+2006-0015,Hertha Berlin,Marko Pantelić,63,,normal,ESPN
 2006-0015,Hertha Berlin,Patrick Ebert,76,,normal,ESPN
 2006-0016,Bayer Leverkusen,Paul Freier,15,,penalti,ESPN
 2006-0016,Werder Bremen,Miroslav Klose,26,,normal,ESPN
@@ -39217,7 +39882,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0053,Bayer Leverkusen,Carsten Ramelow,56,,normal,ESPN
 2006-0054,Stuttgart,Mario Gómez,4,,normal,ESPN
 2006-0054,Hertha Berlin,Arne Friedrich,9,,normal,ESPN
-2006-0054,Hertha Berlin,Marko Pantelic,14,,normal,ESPN
+2006-0054,Hertha Berlin,Marko Pantelić,14,,normal,ESPN
 2006-0054,Stuttgart,Cacau,58,,normal,ESPN
 2006-0055,Mainz 05,Marco Rose,29,,normal,ESPN
 2006-0055,Alemannia Aachen,Thomas Stehle,33,,normal,ESPN
@@ -39227,7 +39892,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0056,Bayern de Munique,Willy Sagnol,15,,normal,ESPN
 2006-0056,Bayern de Munique,Claudio Pizarro,53,,normal,ESPN
 2006-0056,Hertha Berlin,Malik Fathi,58,,normal,ESPN
-2006-0056,Hertha Berlin,Marko Pantelic,73,,normal,ESPN
+2006-0056,Hertha Berlin,Marko Pantelić,73,,normal,ESPN
 2006-0056,Bayern de Munique,Lukas Podolski,78,,normal,ESPN
 2006-0057,Wolfsburg,Alexander Madlung,16,,normal,ESPN
 2006-0057,Borussia Mönchengladbach,Peer Kluge,34,,normal,ESPN
@@ -39265,7 +39930,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0067,Hannover 96,Jan Rosenthal,52,,normal,ESPN
 2006-0068,Hertha Berlin,Pál Dárdai,50,,normal,ESPN
 2006-0068,Borussia Mönchengladbach,Oliver Neuville,63,,normal,ESPN
-2006-0068,Hertha Berlin,Marko Pantelic,73,,normal,ESPN
+2006-0068,Hertha Berlin,Marko Pantelić,73,,normal,ESPN
 2006-0069,Wolfsburg,Mike Hanke,26,,normal,ESPN
 2006-0069,Stuttgart,Mario Gómez,31,,normal,ESPN
 2006-0070,Werder Bremen,Diego,11,,normal,ESPN
@@ -39316,9 +39981,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0084,Bayer Leverkusen,Sergej Barbarez,45,1,normal,ESPN
 2006-0085,Arminia Bielefeld,Artur Wichniarek,68,,normal,ESPN
 2006-0085,Borussia Dortmund,Alexander Frei,90,3,penalti,ESPN
-2006-0086,Hertha Berlin,Marko Pantelic,29,,normal,ESPN
+2006-0086,Hertha Berlin,Marko Pantelić,29,,normal,ESPN
 2006-0086,Nuremberg,Ivica Banovic,47,,normal,ESPN
-2006-0086,Hertha Berlin,Marko Pantelic,65,,normal,ESPN
+2006-0086,Hertha Berlin,Marko Pantelić,65,,normal,ESPN
 2006-0087,Wolfsburg,Mike Hanke,19,,normal,ESPN
 2006-0088,Energie Cottbus,Francis Kioyo,49,,normal,ESPN
 2006-0088,Werder Bremen,Ivan Klasnic,76,,normal,ESPN
@@ -39365,7 +40030,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0103,Schalke 04,Halil Altintop,67,,normal,ESPN
 2006-0104,Hamburgo,Danijel Ljuboja,65,,normal,ESPN
 2006-0104,Borussia Mönchengladbach,Oliver Neuville,84,,normal,ESPN
-2006-0105,Hertha Berlin,Marko Pantelic,9,,normal,ESPN
+2006-0105,Hertha Berlin,Marko Pantelić,9,,normal,ESPN
 2006-0105,Bochum,Theofanis Gekas,39,,normal,ESPN
 2006-0105,Bochum,Zvjezdan Misimovic,45,1,normal,ESPN
 2006-0105,Bochum,Zvjezdan Misimovic,47,,falta,ESPN
@@ -39414,7 +40079,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0120,Bayern de Munique,Roy Makaay,56,,normal,ESPN
 2006-0120,Bayern de Munique,Claudio Pizarro,78,,normal,ESPN
 2006-0121,Hannover 96,Vahid Hashemian,75,,normal,ESPN
-2006-0122,Hertha Berlin,Marko Pantelic,41,,normal,ESPN
+2006-0122,Hertha Berlin,Marko Pantelić,41,,normal,ESPN
 2006-0122,Alemannia Aachen,Matthias Lehmann,45,,normal,ESPN
 2006-0122,Hertha Berlin,Ashkan Dejagah,62,,normal,ESPN
 2006-0123,Nuremberg,Ivan Saenko,7,,normal,ESPN
@@ -39443,7 +40108,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0135,Eintracht Frankfurt,Naohiro Takahara,44,,normal,ESPN
 2006-0135,Eintracht Frankfurt,Naohiro Takahara,62,,normal,ESPN
 2006-0135,Alemannia Aachen,Cristian Fiel,81,,normal,ESPN
-2006-0136,Hertha Berlin,Marko Pantelic,22,,normal,ESPN
+2006-0136,Hertha Berlin,Marko Pantelić,22,,normal,ESPN
 2006-0136,Bayer Leverkusen,Paul Freier,33,,normal,ESPN
 2006-0136,Bayer Leverkusen,Marko Babic,79,,falta,ESPN
 2006-0137,Bayern de Munique,Bastian Schweinsteiger,42,,normal,ESPN
@@ -39515,7 +40180,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0158,Energie Cottbus,Vlad Munteanu,90,,normal,ESPN
 2006-0159,Wolfsburg,Alexander Madlung,18,,normal,ESPN
 2006-0159,Hertha Berlin,Christian Gimenez,26,,normal,ESPN
-2006-0159,Hertha Berlin,Marko Pantelic,86,,penalti,ESPN
+2006-0159,Hertha Berlin,Marko Pantelić,86,,penalti,ESPN
 2006-0160,Mainz 05,Marco Rose,38,,normal,ESPN
 2006-0161,Alemannia Aachen,Laurentiu-Aurelian Reghecampf,9,,penalti,ESPN
 2006-0161,Alemannia Aachen,Vedad Ibisevic,30,,normal,ESPN
@@ -39816,7 +40481,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0273,Mainz 05,Mohamed Zidan,81,,normal,ESPN
 2006-0274,Hertha Berlin,Gilberto Melo,6,,normal,ESPN
 2006-0274,Hertha Berlin,Christian Gimenez,48,,normal,ESPN
-2006-0274,Hertha Berlin,Marko Pantelic,77,,normal,ESPN
+2006-0274,Hertha Berlin,Marko Pantelić,77,,normal,ESPN
 2006-0274,Hertha Berlin,Yıldıray Baştürk,80,,normal,ESPN
 2006-0275,Bayern de Munique,Claudio Pizarro,35,,normal,ESPN
 2006-0275,Hamburgo,Rafael van der Vaart,71,,normal,ESPN
@@ -39875,7 +40540,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0294,Bayern de Munique,Daniel van Buyten,35,,normal,ESPN
 2006-0294,Bayern de Munique,Roque Santa Cruz,61,,normal,ESPN
 2006-0295,Bayer Leverkusen,Jan-Ingwer Callsen-Bracker,13,,normal,ESPN
-2006-0295,Hertha Berlin,Marko Pantelic,32,,normal,ESPN
+2006-0295,Hertha Berlin,Marko Pantelić,32,,normal,ESPN
 2006-0295,Bayer Leverkusen,Andriy Voronin,34,,normal,ESPN
 2006-0295,Hertha Berlin,Christian Gimenez,51,,normal,ESPN
 2006-0295,Bayer Leverkusen,Bernd Schneider,64,,penalti,ESPN
@@ -39901,7 +40566,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0300,Bochum,Dariusz Wosz,82,,normal,ESPN
 2006-0301,Hertha Berlin,Kevin-Prince Boateng,47,,normal,ESPN
 2006-0301,Eintracht Frankfurt,Albert Streit,60,,falta,ESPN
-2006-0301,Hertha Berlin,Marko Pantelic,87,,normal,ESPN
+2006-0301,Hertha Berlin,Marko Pantelić,87,,normal,ESPN
 2006-0302,Schalke 04,Lincoln,11,,normal,ESPN
 2006-0302,Schalke 04,Halil Altintop,16,,normal,ESPN
 2006-0302,Arminia Bielefeld,Radim Kucera,90,1,normal,ESPN
@@ -40000,7 +40665,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0030,Bochum,Marcel Maltritz,66,,penalti,ESPN
 2007-0030,Hannover 96,Vahid Hashemian,71,,normal,ESPN
 2007-0031,Borussia Dortmund,Giovanni Federico,76,,normal,ESPN
-2007-0032,Hertha Berlin,Marko Pantelic,38,,normal,ESPN
+2007-0032,Hertha Berlin,Marko Pantelić,38,,normal,ESPN
 2007-0032,Wolfsburg,Ashkan Dejagah,61,,normal,ESPN
 2007-0032,Hertha Berlin,Solomon Okoronkwo,88,,normal,ESPN
 2007-0033,Duisburg,Maicon,64,,normal,ESPN
@@ -40035,8 +40700,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0043,Stuttgart,Cacau,53,,normal,ESPN
 2007-0043,Stuttgart,Ewerthon,78,,normal,ESPN
 2007-0043,Stuttgart,Mario Gómez,82,,normal,ESPN
-2007-0044,Hertha Berlin,Marko Pantelic,61,,normal,ESPN
-2007-0044,Hertha Berlin,Marko Pantelic,70,,normal,ESPN
+2007-0044,Hertha Berlin,Marko Pantelić,61,,normal,ESPN
+2007-0044,Hertha Berlin,Marko Pantelić,70,,normal,ESPN
 2007-0044,Duisburg,Klemen Lavric,78,,normal,ESPN
 2007-0045,Wolfsburg,Jacek Krzynowek,21,,normal,ESPN
 2007-0045,Karlsruhe,Mario Eggimann,63,,normal,ESPN
@@ -40051,7 +40716,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0050,Hansa Rostock,Sebastian Hähnge,34,,normal,ESPN
 2007-0050,Hansa Rostock,Enrico Kern,53,,penalti,ESPN
 2007-0051,Borussia Dortmund,Mladen Petric,31,,normal,ESPN
-2007-0051,Hertha Berlin,Marko Pantelic,43,,normal,ESPN
+2007-0051,Hertha Berlin,Marko Pantelić,43,,normal,ESPN
 2007-0051,Hertha Berlin,Lúcio,54,,normal,ESPN
 2007-0051,Hertha Berlin,Solomon Okoronkwo,76,,normal,ESPN
 2007-0051,Borussia Dortmund,Mladen Petric,89,,normal,ESPN
@@ -40071,7 +40736,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0055,Hamburgo,Paolo Guerrero,7,,normal,ESPN
 2007-0055,Hamburgo,Rafael van der Vaart,42,,normal,ESPN
 2007-0055,Hamburgo,Ivica Olic,64,,normal,ESPN
-2007-0056,Hertha Berlin,Marko Pantelic,2,,normal,ESPN
+2007-0056,Hertha Berlin,Marko Pantelić,2,,normal,ESPN
 2007-0056,Hansa Rostock,Christian Rahn,40,,normal,ESPN
 2007-0056,Hansa Rostock,Sebastian Hähnge,54,,normal,ESPN
 2007-0056,Hansa Rostock,Regis Dorn,74,,normal,ESPN
@@ -40182,7 +40847,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0093,Schalke 04,Carlos Grossmüller,14,,falta,ESPN
 2007-0093,Werder Bremen,Naldo,34,,normal,ESPN
 2007-0095,Hertha Berlin,Marcel Maltritz,26,,contra,ESPN
-2007-0095,Hertha Berlin,Marko Pantelic,35,,normal,ESPN
+2007-0095,Hertha Berlin,Marko Pantelić,35,,normal,ESPN
 2007-0096,Stuttgart,Andreas Beck,72,,normal,ESPN
 2007-0097,Wolfsburg,Angelos Charisteas,30,,contra,ESPN
 2007-0097,Wolfsburg,Grafite,34,,normal,ESPN
@@ -40238,7 +40903,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0117,Bayer Leverkusen,Tranquillo Barnetta,37,,normal,ESPN
 2007-0117,Bayer Leverkusen,Stefan Kießling,52,,normal,ESPN
 2007-0117,Wolfsburg,Manuel Friedrich,69,,contra,ESPN
-2007-0118,Hertha Berlin,Marko Pantelic,35,,normal,ESPN
+2007-0118,Hertha Berlin,Marko Pantelić,35,,normal,ESPN
 2007-0118,Karlsruhe,Tamás Hajnal,56,,normal,ESPN
 2007-0118,Karlsruhe,Sebastian Freis,66,,normal,ESPN
 2007-0119,Duisburg,Youssef Mokhtari,10,,normal,ESPN
@@ -40389,9 +41054,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0166,Karlsruhe,Joshua Kennedy,61,,normal,ESPN
 2007-0166,Karlsruhe,Tamás Hajnal,64,,normal,ESPN
 2007-0166,Hannover 96,Jan Rosenthal,87,,normal,ESPN
-2007-0167,Hertha Berlin,Marko Pantelic,7,,normal,ESPN
+2007-0167,Hertha Berlin,Marko Pantelić,7,,normal,ESPN
 2007-0167,Stuttgart,Mario Gómez,41,,normal,ESPN
-2007-0167,Hertha Berlin,Marko Pantelic,45,,normal,ESPN
+2007-0167,Hertha Berlin,Marko Pantelić,45,,normal,ESPN
 2007-0167,Hertha Berlin,Raffael,49,,normal,ESPN
 2007-0168,Bochum,Kristijan Ipsa,7,,contra,ESPN
 2007-0168,Bochum,Stanislav Sestak,42,,normal,ESPN
@@ -40450,7 +41115,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0189,Hamburgo,Ivica Olic,59,,normal,ESPN
 2007-0189,Bayern de Munique,Zé Roberto,66,,normal,ESPN
 2007-0190,Hertha Berlin,Raffael,34,,normal,ESPN
-2007-0190,Hertha Berlin,Marko Pantelic,37,,normal,ESPN
+2007-0190,Hertha Berlin,Marko Pantelić,37,,normal,ESPN
 2007-0191,Bayern de Munique,Miroslav Klose,14,,normal,ESPN
 2007-0192,Hannover 96,Arnold Bruggink,29,,normal,ESPN
 2007-0192,Nuremberg,Zvjezdan Misimovic,52,,normal,ESPN
@@ -40471,7 +41136,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0197,Bochum,Tomasz Zdebel,66,,normal,ESPN
 2007-0197,Bochum,Christoph Dabrowski,88,,normal,ESPN
 2007-0198,Borussia Dortmund,Sebastian Kehl,45,,normal,ESPN
-2007-0198,Hertha Berlin,Marko Pantelic,50,,normal,ESPN
+2007-0198,Hertha Berlin,Marko Pantelić,50,,normal,ESPN
 2007-0199,Schalke 04,Gustavo Varela,24,,normal,ESPN
 2007-0199,Schalke 04,Halil Altintop,74,,normal,ESPN
 2007-0200,Bayern de Munique,Luca Toni,41,,normal,ESPN
@@ -40626,6 +41291,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0260,Stuttgart,Cacau,4,,normal,ESPN
 2007-0260,Stuttgart,Antonio da Silva,13,,normal,ESPN
 2007-0260,Stuttgart,Fernando Meira,31,,normal,ESPN
+2007-0261,Nuremberg,Jan Koller,79,,normal,transfermarkt (ficha 69272)
 2007-0262,Eintracht Frankfurt,Benjamin Köhler,46,,normal,ESPN
 2007-0262,Borussia Dortmund,Jakub Blaszczykowski,51,,normal,ESPN
 2007-0263,Nuremberg,Marek Mintál,29,,normal,ESPN
@@ -40666,7 +41332,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0274,Hamburgo,Ivica Olic,51,,normal,ESPN
 2007-0274,Hansa Rostock,Joris Mathijsen,76,,contra,ESPN
 2007-0275,Hertha Berlin,Gojko Kacar,25,,normal,ESPN
-2007-0275,Hertha Berlin,Marko Pantelic,31,,normal,ESPN
+2007-0275,Hertha Berlin,Marko Pantelić,31,,normal,ESPN
 2007-0275,Karlsruhe,Edmond Kapllani,53,,normal,ESPN
 2007-0275,Hertha Berlin,Rudolf Skacel,87,,normal,ESPN
 2007-0276,Stuttgart,Yıldıray Baştürk,3,,normal,ESPN
@@ -40696,7 +41362,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0283,Schalke 04,Marcelo Bordon,85,,normal,ESPN
 2007-0284,Nuremberg,Angelos Charisteas,9,,normal,ESPN
 2007-0284,Nuremberg,Javier Pinola,32,,normal,ESPN
-2007-0285,Hertha Berlin,Marko Pantelic,26,,normal,ESPN
+2007-0285,Hertha Berlin,Marko Pantelić,26,,normal,ESPN
 2007-0285,Hertha Berlin,Sofien Chahed,68,,penalti,ESPN
 2007-0285,Bayer Leverkusen,Lukas Sinkiewicz,90,,normal,ESPN
 2007-0286,Bayern de Munique,Franck Ribéry,26,,normal,ESPN
@@ -40811,7 +41477,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0013,Hamburgo,Tim Sebastian,33,,contra,ESPN
 2008-0013,Karlsruhe,Sebastian Freis,67,,normal,ESPN
 2008-0013,Hamburgo,Joris Mathijsen,90,,normal,ESPN
-2008-0014,Hertha Berlin,Marko Pantelic,32,,normal,ESPN
+2008-0014,Hertha Berlin,Marko Pantelić,32,,normal,ESPN
 2008-0014,Arminia Bielefeld,Artur Wichniarek,37,,normal,ESPN
 2008-0015,Bayer Leverkusen,Patrick Helmes,35,,normal,ESPN
 2008-0015,Bayer Leverkusen,Theofanis Gekas,78,,normal,ESPN
@@ -40853,7 +41519,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0026,Bayern de Munique,Philipp Lahm,54,,normal,ESPN
 2008-0026,Bayern de Munique,Bastian Schweinsteiger,56,,penalti,ESPN
 2008-0026,Bayern de Munique,Miroslav Klose,70,,penalti,ESPN
-2008-0026,Hertha Berlin,Marko Pantelic,84,,normal,ESPN
+2008-0026,Hertha Berlin,Marko Pantelić,84,,normal,ESPN
 2008-0027,Stuttgart,Mario Gómez,18,,normal,ESPN
 2008-0027,Stuttgart,Pável Pardo,40,,penalti,ESPN
 2008-0028,Bayern de Munique,Luca Toni,53,,normal,ESPN
@@ -41043,7 +41709,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0087,Bayern de Munique,Franck Ribéry,70,,normal,ESPN
 2008-0088,Hamburgo,Piotr Trochowski,17,,penalti,ESPN
 2008-0088,Hamburgo,Joris Mathijsen,74,,normal,ESPN
-2008-0089,Hertha Berlin,Marko Pantelic,63,,normal,ESPN
+2008-0089,Hertha Berlin,Marko Pantelić,63,,normal,ESPN
 2008-0089,Hertha Berlin,Andriy Voronin,84,,normal,ESPN
 2008-0089,Hertha Berlin,Valeri Domovchiyski,90,1,normal,ESPN
 2008-0090,Bochum,Dennis Grote,2,,normal,ESPN
@@ -41168,7 +41834,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0126,Hamburgo,Ivica Olic,74,,normal,ESPN
 2008-0127,Hertha Berlin,Gojko Kacar,24,,normal,ESPN
 2008-0127,Colônia,Milivoje Novakovic,45,,normal,ESPN
-2008-0127,Hertha Berlin,Marko Pantelic,86,,normal,ESPN
+2008-0127,Hertha Berlin,Marko Pantelić,86,,normal,ESPN
 2008-0128,Hoffenheim,Vedad Ibisevic,5,,normal,ESPN
 2008-0128,Hoffenheim,Carlos Eduardo,11,,normal,ESPN
 2008-0128,Hoffenheim,Francisco Copado,89,,penalti,ESPN
@@ -41246,8 +41912,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0157,Borussia Dortmund,Alexander Frei,36,,normal,ESPN
 2008-0157,Bayer Leverkusen,Patrick Helmes,63,,normal,ESPN
 2008-0158,Hannover 96,Sergio Pinto,8,,normal,ESPN
-2008-0159,Hertha Berlin,Marko Pantelic,17,,normal,ESPN
-2008-0159,Hertha Berlin,Marko Pantelic,50,,normal,ESPN
+2008-0159,Hertha Berlin,Marko Pantelić,17,,normal,ESPN
+2008-0159,Hertha Berlin,Marko Pantelić,50,,normal,ESPN
 2008-0159,Eintracht Frankfurt,Benjamin Köhler,53,,normal,ESPN
 2008-0160,Stuttgart,Ciprian Marica,67,,normal,ESPN
 2008-0160,Stuttgart,Mario Gómez,86,,normal,ESPN
@@ -41568,7 +42234,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0274,Bayern de Munique,Lukas Podolski,66,,normal,ESPN
 2008-0275,Hannover 96,Arnold Bruggink,9,,normal,ESPN
 2008-0275,Eintracht Frankfurt,Ümit Korkmaz,42,,normal,ESPN
-2008-0276,Hertha Berlin,Marko Pantelic,39,,normal,ESPN
+2008-0276,Hertha Berlin,Marko Pantelić,39,,normal,ESPN
 2008-0276,Hertha Berlin,Raffael,50,,normal,ESPN
 2008-0277,Stuttgart,Mario Gómez,1,,normal,ESPN
 2008-0277,Stuttgart,Mario Gómez,20,,normal,ESPN
@@ -43223,7 +43889,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0230,Schalke 04,José Manuel Jurado,45,1,penalti,ESPN
 2010-0230,Eintracht Frankfurt,Giorgos Tzavellas,70,,normal,ESPN
 2010-0230,Schalke 04,Angelos Charisteas,84,,normal,ESPN
-2010-0231,Wolfsburg,Mario Mandzukic,22,,normal,ESPN
+2010-0231,Wolfsburg,Mario Mandžukić,22,,normal,ESPN
 2010-0231,Nuremberg,Philipp Wollscheid,45,1,normal,ESPN
 2010-0231,Nuremberg,Per Nilsson,90,2,normal,ESPN
 2010-0232,Werder Bremen,Sandro Wagner,39,,normal,ESPN
@@ -43274,7 +43940,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0250,Werder Bremen,Torsten Frings,34,,normal,ESPN
 2010-0251,Colônia,Milivoje Novakovic,90,2,normal,ESPN
 2010-0252,Eintracht Frankfurt,Alexander Meier,59,,normal,ESPN
-2010-0252,Wolfsburg,Mario Mandzukic,85,,normal,ESPN
+2010-0252,Wolfsburg,Mario Mandžukić,85,,normal,ESPN
 2010-0253,Werder Bremen,Halil Altintop,58,,contra,ESPN
 2010-0253,Eintracht Frankfurt,Martin Fenin,83,,normal,ESPN
 2010-0254,Bayern de Munique,Thomas Müller,5,,normal,ESPN
@@ -43312,7 +43978,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0264,Stuttgart,Zdravko Kuzmanovic,63,,penalti,ESPN
 2010-0264,Colônia,Milivoje Novakovic,68,,normal,ESPN
 2010-0265,Hoffenheim,Roberto Firmino,78,,normal,ESPN
-2010-0267,Wolfsburg,Mario Mandzukic,39,,normal,ESPN
+2010-0267,Wolfsburg,Mario Mandžukić,39,,normal,ESPN
 2010-0267,St. Pauli,Deniz Naki,61,,normal,ESPN
 2010-0267,St. Pauli,Matthias Lehmann,77,,normal,ESPN
 2010-0267,Wolfsburg,Jan Polak,89,,normal,ESPN
@@ -43345,8 +44011,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0277,Stuttgart,Cacau,6,,normal,ESPN
 2010-0277,Stuttgart,Christian Gentner,78,,normal,ESPN
 2010-0277,Stuttgart,Cacau,88,,normal,ESPN
-2010-0279,Wolfsburg,Mario Mandzukic,14,,normal,ESPN
-2010-0279,Wolfsburg,Mario Mandzukic,39,,normal,ESPN
+2010-0279,Wolfsburg,Mario Mandžukić,14,,normal,ESPN
+2010-0279,Wolfsburg,Mario Mandžukić,39,,normal,ESPN
 2010-0279,Colônia,Sebastian Freis,40,,normal,ESPN
 2010-0279,Wolfsburg,Ashkan Dejagah,58,,normal,ESPN
 2010-0279,Wolfsburg,Ashkan Dejagah,88,,normal,ESPN
@@ -43396,7 +44062,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0295,Stuttgart,Tamás Hajnal,58,,normal,ESPN
 2010-0295,Stuttgart,Shinji Okazaki,61,,normal,ESPN
 2010-0295,Hannover 96,Lars Stindl,66,,normal,ESPN
-2010-0296,Wolfsburg,Mario Mandzukic,6,,normal,ESPN
+2010-0296,Wolfsburg,Mario Mandžukić,6,,normal,ESPN
 2010-0296,Kaiserslautern,Srdjan Lakic,25,,normal,ESPN
 2010-0296,Kaiserslautern,Martin Amedick,44,,normal,ESPN
 2010-0297,Werder Bremen,Mikaël Silvestre,5,,normal,ESPN
@@ -43413,8 +44079,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0300,Mainz 05,André Schürrle,58,,penalti,ESPN
 2010-0300,Mainz 05,Sami Allagui,82,,normal,ESPN
 2010-0301,Hoffenheim,Roberto Firmino,49,,normal,ESPN
-2010-0301,Wolfsburg,Mario Mandzukic,60,,normal,ESPN
-2010-0301,Wolfsburg,Mario Mandzukic,73,,normal,ESPN
+2010-0301,Wolfsburg,Mario Mandžukić,60,,normal,ESPN
+2010-0301,Wolfsburg,Mario Mandžukić,73,,normal,ESPN
 2010-0301,Wolfsburg,Grafite,78,,normal,ESPN
 2010-0302,Stuttgart,Shinji Okazaki,24,,normal,ESPN
 2010-0302,Bayern de Munique,Mario Gómez,37,,normal,ESPN
@@ -43559,8 +44225,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0044,Nuremberg,Timmy Simons,35,,penalti,ESPN
 2011-0044,Colônia,Adil Chihi,39,,normal,ESPN
 2011-0045,Schalke 04,Raúl,13,,normal,ESPN
-2011-0045,Wolfsburg,Mario Mandzukic,33,,normal,ESPN
-2011-0045,Wolfsburg,Mario Mandzukic,82,,normal,ESPN
+2011-0045,Wolfsburg,Mario Mandžukić,33,,normal,ESPN
+2011-0045,Wolfsburg,Mario Mandžukić,82,,normal,ESPN
 2011-0046,Stuttgart,Martin Harnik,32,,normal,ESPN
 2011-0046,Stuttgart,Martin Harnik,73,,normal,ESPN
 2011-0046,Freiburg,Papiss Cissé,84,,normal,ESPN
@@ -43620,7 +44286,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0065,Mainz 05,Andreas Ivanschitz,52,,normal,ESPN
 2011-0065,Nuremberg,Tomás Pekhart,82,,normal,ESPN
 2011-0067,Bayer Leverkusen,Gonzalo Castro,14,,normal,ESPN
-2011-0067,Wolfsburg,Mario Mandzukic,59,,normal,ESPN
+2011-0067,Wolfsburg,Mario Mandžukić,59,,normal,ESPN
 2011-0067,Bayer Leverkusen,Eren Derdiyok,65,,normal,ESPN
 2011-0067,Bayer Leverkusen,Stefan Kießling,85,,normal,ESPN
 2011-0068,Borussia Dortmund,Robert Lewandowski,30,,normal,ESPN
@@ -43655,9 +44321,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0077,Kaiserslautern,Dorge Kouemaha,72,,normal,ESPN
 2011-0078,Stuttgart,Shinji Okazaki,48,,normal,ESPN
 2011-0078,Stuttgart,Pavel Pogrebnyak,77,,penalti,ESPN
-2011-0079,Wolfsburg,Mario Mandzukic,24,,normal,ESPN
+2011-0079,Wolfsburg,Mario Mandžukić,24,,normal,ESPN
 2011-0079,Nuremberg,Christian Eigler,70,,normal,ESPN
-2011-0079,Wolfsburg,Mario Mandzukic,83,,penalti,ESPN
+2011-0079,Wolfsburg,Mario Mandžukić,83,,penalti,ESPN
 2011-0080,Colônia,Lukas Podolski,24,,falta,ESPN
 2011-0080,Colônia,Lukas Podolski,86,,normal,ESPN
 2011-0081,Hamburgo,Son Heung-Min,12,,normal,ESPN
@@ -43676,7 +44342,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0086,Borussia Dortmund,Robert Lewandowski,44,,normal,ESPN
 2011-0086,Borussia Dortmund,Robert Lewandowski,50,,normal,ESPN
 2011-0086,Borussia Dortmund,Sebastian Kehl,66,,normal,ESPN
-2011-0087,Wolfsburg,Mario Mandzukic,2,,normal,ESPN
+2011-0087,Wolfsburg,Mario Mandžukić,2,,normal,ESPN
 2011-0087,Hamburgo,Mladen Petric,56,,normal,ESPN
 2011-0089,Schalke 04,Jefferson Farfán,82,,normal,ESPN
 2011-0090,Hannover 96,Mohammed Abdellaoue,23,,penalti,ESPN
@@ -43701,7 +44367,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0096,Stuttgart,Serdar Tasci,22,,normal,ESPN
 2011-0096,Borussia Dortmund,Lukasz Piszczek,45,1,normal,ESPN
 2011-0097,Hertha Berlin,Raffael,27,,normal,ESPN
-2011-0097,Wolfsburg,Mario Mandzukic,31,,normal,ESPN
+2011-0097,Wolfsburg,Mario Mandžukić,31,,normal,ESPN
 2011-0097,Hertha Berlin,Levan Kobiashvili,37,,penalti,ESPN
 2011-0097,Wolfsburg,Marcel Schäfer,84,,normal,ESPN
 2011-0097,Hertha Berlin,Pierre-Michel Lasogga,85,,normal,ESPN
@@ -43812,6 +44478,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0131,Stuttgart,Christian Gentner,29,,normal,ESPN
 2011-0131,Stuttgart,Christian Gentner,35,,normal,ESPN
 2011-0131,Colônia,Lukas Podolski,88,,normal,ESPN
+2011-0132,Wolfsburg,Mario Mandžukić,10,,normal,transfermarkt (ficha 1121156)
+2011-0132,Wolfsburg,Jan Kirchhoff,41,,contra,transfermarkt (ficha 1121156)
+2011-0132,Mainz 05,Andreas Ivanschitz,70,,penalti,transfermarkt (ficha 1121156)
+2011-0132,Mainz 05,Eric Maxim Choupo-Moting,81,,normal,transfermarkt (ficha 1121156)
 2011-0133,Schalke 04,Klaas-Jan Huntelaar,16,,normal,ESPN
 2011-0133,Augsburg,Sascha Mölders,48,,normal,ESPN
 2011-0133,Schalke 04,Christian Fuchs,66,,normal,ESPN
@@ -43876,6 +44546,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0158,Stuttgart,Shinji Okazaki,87,,normal,ESPN
 2011-0159,Freiburg,Matthias Ginter,88,,normal,ESPN
 2011-0160,Wolfsburg,Sebastian Polter,78,,normal,ESPN
+2011-0161,Bayer Leverkusen,Zdenek Pospech,10,,contra,transfermarkt (ficha 1121179)
+2011-0161,Bayer Leverkusen,Manuel Friedrich,35,,normal,transfermarkt (ficha 1121179)
+2011-0161,Mainz 05,Eugen Polanski,50,,normal,transfermarkt (ficha 1121179)
+2011-0161,Mainz 05,Marco Caligiuri,53,,normal,transfermarkt (ficha 1121179)
+2011-0161,Bayer Leverkusen,Lars Bender,70,,normal,transfermarkt (ficha 1121179)
 2011-0162,Borussia Dortmund,Kevin Grosskreutz,16,,normal,ESPN
 2011-0162,Borussia Dortmund,Robert Lewandowski,37,,normal,ESPN
 2011-0162,Borussia Dortmund,Jakub Blaszczykowski,58,,normal,ESPN
@@ -44053,7 +44728,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0226,Stuttgart,Vedad Ibisevic,43,,normal,ESPN
 2011-0226,Hoffenheim,Sejad Salihovic,74,,penalti,ESPN
 2011-0227,Nuremberg,Daniel Didavi,9,,normal,ESPN
-2011-0227,Wolfsburg,Mario Mandzukic,15,,normal,ESPN
+2011-0227,Wolfsburg,Mario Mandžukić,15,,normal,ESPN
 2011-0227,Wolfsburg,Patrick Helmes,24,,normal,ESPN
 2011-0227,Wolfsburg,Patrick Helmes,53,,normal,ESPN
 2011-0228,Borussia Mönchengladbach,Marco Reus,7,,normal,ESPN
@@ -44083,7 +44758,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0234,Hannover 96,Jan Schlaudraff,61,,penalti,ESPN
 2011-0234,Hannover 96,Mame Biram Diouf,67,,normal,ESPN
 2011-0234,Hannover 96,Mame Biram Diouf,83,,normal,ESPN
-2011-0235,Wolfsburg,Mario Mandzukic,46,,normal,ESPN
+2011-0235,Wolfsburg,Mario Mandžukić,46,,normal,ESPN
 2011-0235,Hamburgo,Marcus Berg,47,,normal,ESPN
 2011-0235,Wolfsburg,Marcel Schäfer,75,,normal,ESPN
 2011-0236,Hertha Berlin,Änis Ben-Hatira,41,,normal,ESPN
@@ -44128,7 +44803,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0249,Hertha Berlin,Levan Kobiashvili,13,,normal,ESPN
 2011-0249,Wolfsburg,Christoph Janker,29,,contra,ESPN
 2011-0249,Wolfsburg,Patrick Helmes,34,,normal,ESPN
-2011-0249,Wolfsburg,Mario Mandzukic,77,,normal,ESPN
+2011-0249,Wolfsburg,Mario Mandžukić,77,,normal,ESPN
 2011-0249,Wolfsburg,Patrick Helmes,81,,normal,ESPN
 2011-0250,Mainz 05,Ádám Szalai,19,,normal,ESPN
 2011-0250,Mainz 05,Eric Maxim Choupo-Moting,48,,normal,ESPN
@@ -44157,7 +44832,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0258,Stuttgart,Vedad Ibisevic,85,,normal,ESPN
 2011-0259,Borussia Dortmund,Robert Lewandowski,22,,normal,ESPN
 2011-0259,Borussia Dortmund,Ilkay Gündogan,49,,normal,ESPN
-2011-0259,Wolfsburg,Mario Mandzukic,61,,normal,ESPN
+2011-0259,Wolfsburg,Mario Mandžukić,61,,normal,ESPN
 2011-0259,Borussia Dortmund,Robert Lewandowski,90,,normal,ESPN
 2011-0260,Schalke 04,Raúl,6,,normal,ESPN
 2011-0260,Schalke 04,Raúl,47,,normal,ESPN
@@ -44314,6 +44989,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0007,Bayern de Munique,Mario Mandzukic,59,,normal,ESPN
 2012-0007,Bayern de Munique,Thomas Kleine,79,,contra,ESPN
 2012-0008,Wolfsburg,Bas Dost,90,,normal,ESPN
+2012-0009,Hannover 96,Felipe Trevizan,43,,normal,transfermarkt (ficha 2222536)
+2012-0009,Schalke 04,Klaas-Jan Huntelaar,52,,normal,transfermarkt (ficha 2222536)
+2012-0009,Schalke 04,Lewis Holtby,64,,normal,transfermarkt (ficha 2222536)
+2012-0009,Hannover 96,Adrian Nikci,80,,normal,transfermarkt (ficha 2222536)
 2012-0010,Greuther Fürth,Felix Klaus,67,,normal,ESPN
 2012-0011,Nuremberg,Tomás Pekhart,31,,normal,ESPN
 2012-0011,Borussia Dortmund,Jakub Blaszczykowski,40,,normal,ESPN
@@ -51482,6 +52161,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0286,Eintracht Frankfurt,André Silva,28,,normal,ESPN
 2019-0286,Eintracht Frankfurt,David Abraham,50,,normal,ESPN
 2019-0286,Schalke 04,Weston McKennie,59,,normal,ESPN
+2019-0287,Hoffenheim,Munas Dabbur,59,,normal,transfermarkt (ficha 3203719)
+2019-0287,Hoffenheim,Munas Dabbur,62,,normal,transfermarkt (ficha 3203719)
+2019-0287,Augsburg,Rubén Vargas,69,,normal,transfermarkt (ficha 3203719)
+2019-0287,Hoffenheim,Ihlas Bebou,89,,normal,transfermarkt (ficha 3203719)
 2019-0288,RB Leipzig,Kevin Kampl,60,,normal,ESPN
 2019-0288,RB Leipzig,Timo Werner,63,,normal,ESPN
 2019-0288,Fortuna Düsseldorf,Steven Skrzybski,87,,normal,ESPN
@@ -57391,11 +58074,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1928-0016,Hertha Berlin,Sobek,76,,normal,Wikipédia
 1939-0055,Schalke 04,Kalwitzki,27,,normal,Wikipédia
 1940-0056,Rapid Viena,Schors,60,,normal,Wikipédia
-1940-0056,Rapid Viena,Binder &nbsp;&nbsp;,62,,normal,Wikipédia
-1940-0056,Rapid Viena,Binder &nbsp;&nbsp;,65,,penalti,Wikipédia
-1940-0056,Rapid Viena,Binder &nbsp;&nbsp;,71,,normal,Wikipédia
-1940-0056,Schalke 04,Hinz &nbsp;,5,,normal,Wikipédia
-1940-0056,Schalke 04,Hinz &nbsp;,58,,normal,Wikipédia
+1940-0056,Rapid Viena,Binder,62,,normal,Wikipédia
+1940-0056,Rapid Viena,Binder,65,,penalti,Wikipédia
+1940-0056,Rapid Viena,Binder,71,,normal,Wikipédia
+1940-0056,Schalke 04,Hinz,5,,normal,Wikipédia
+1940-0056,Schalke 04,Hinz,58,,normal,Wikipédia
 1940-0056,Schalke 04,Eppenhoff,8,,normal,Wikipédia
 1941-0007,Blau-Weiß 90 Berlin,Herberger,18,,normal,Wikipédia
 1941-0007,Blau-Weiß 90 Berlin,Lay,55,,normal,Wikipédia
@@ -57511,7 +58194,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1954-0029,Rot-Weiss Essen,Röhrig,27,,normal,Wikipédia
 1954-0029,Kaiserslautern,Wenzel,11,,normal,Wikipédia
 1954-0029,Kaiserslautern,Wenzel,56,,normal,Wikipédia
-1954-0029,Kaiserslautern,Baßler (pen.),72,,normal,Wikipédia
+1954-0029,Kaiserslautern,Baßler,72,,penalti,Wikipédia
 1955-0029,Borussia Dortmund,Niepieklo,15,,normal,Wikipédia
 1955-0029,Borussia Dortmund,Kelbassa,26,,normal,Wikipédia
 1955-0029,Borussia Dortmund,Preißler,53,,normal,Wikipédia

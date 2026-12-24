@@ -149,11 +149,19 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 
 ### 1935/36
 
-- Valenciennes 0-1 Marseille e Marseille 2-2 Valenciennes: a Wikipédia fr dá o mando ou o placar ao contrário (2-2 e 1-0; o pari-et-gagne.com também; as tabelas não decidem). Fica a base; conferir num jornal da época (revisão FR-017)
+- Valenciennes 0-1 Marseille e Marseille 2-2 Valenciennes: a Wikipédia fr dá o mando ou o placar ao contrário (2-2 e 1-0; o pari-et-gagne.com também; as tabelas não decidem). A Gazette de Lausanne de 02/09/1935 e o Journal de Genève de 27/01/1936 dão Valenciennes 2-2 Marseille e Marseille 1-0 Valenciennes: ficam os placares do jornal (revisão FR-017)
 - o engsoccerdata traz clubes que não estavam na 1ª divisão nesta temporada (a RSSSF e a Wikipédia têm outros)
 - a base não fecha nesta temporada (0 jogos): montada pelo calendário do ogol (240 jogos), com 0 jogos da base
 - 240 jogos só no ogol, que entram com o placar do ogol: Olympique Marseille 2-0 Olympique Ales (1935-07-01); FC Sete 1-1 Valenciennes FC (1935-07-01); Racing Club de France 2-1 Valenciennes FC (1935-07-01); Olympique Marseille 1-4 Red Star FC (1935-07-01); Olympique Lillois Lille 0-0 Stade Rennes (1935-08-01); FC Sochaux 0-0 SC Fives Lille (1935-08-01) ...
+- placar corrigido: Valenciennes FC x Olympique Marseille de 0-1 para 2-2 — a Gazette de Lausanne de 02/09/1935 (p. 3) dá "Valenciennes-Anzin-Ol. Marseille 2-2", como a Wikipédia fr; a base troca os placares dos dois jogos (0-1 aqui)
+- placar corrigido: Olympique Marseille x Valenciennes FC de 2-2 para 1-0 — o Journal de Genève de 27/01/1936 (p. 6) dá "Olymp. Marseille-US Valenciennes 1-0", como a Wikipédia fr; a base troca os placares dos dois jogos (2-2 aqui)
+- 1 datas corrigidas: a fonte de cada uma está na lista (lista em data/coleta/fra-1/correcoes/datas.csv)
+- placar diferente no ogol — Valenciennes FC x Olympique Marseille (1935-08-30): base 2-2, ogol 0-1
+- placar diferente no ogol — Olympique Marseille x Valenciennes FC (1936-01-26): base 1-0, ogol 2-2
 - 7 jogos sem rodada do ogol (ex.: Olympique Lillois Lille x Stade Rennes)
+- data diferente no ogol em 1 jogos (ex.: SC Fives Lille x Red Star FC: base 1936-01-26, ogol 1936-04-19); fica a da base
+- placar diferente na matriz da RSSSF — Olympique Marseille x Valenciennes FC: base 1-0, RSSSF 2-2
+- placar diferente na matriz da RSSSF — Valenciennes FC x Olympique Marseille: base 2-2, RSSSF 0-1
 - 19 jogos sem data conhecida (o ogol traz 01/07 ou 01/08, data provisória): data vazia
 
 ### 1936/37
@@ -166,17 +174,22 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 
 ### 1937/38
 
-- Excelsior 4-0 Valenciennes e Valenciennes 1-1 Excelsior (ogol e RSSSF, matriz e tabela): a Wikipédia fr e o pari-et-gagne.com dão 5-0 e 1-0, que fecham com as tabelas das Wikipédias fr e en. Fontes divididas; fica a base; conferir num jornal da época (revisão FR-017)
+- Excelsior 4-0 Valenciennes e Valenciennes 1-1 Excelsior (ogol e RSSSF, matriz e tabela): a Wikipédia fr e o pari-et-gagne.com dão 5-0 e 1-0, que fecham com as tabelas das Wikipédias fr e en. A Gazette de Lausanne de 08/11/1937 e de 11/04/1938 dá 1-0 e 5-0: ficam os placares do jornal (revisão FR-017)
 - a RSSSF chama de "AMIENS" o clube que o ogol e a Wikipédia dão como Antibes (os resultados são os mesmos)
 - o ogol não tem a data de mais da metade dos jogos (traz 01/07/1937): ficam sem data
-- a tabela da Wikipédia erra gols, vitórias ou empates de alguns clubes; a da RSSSF fecha com os jogos e dá a ordem
+- com os placares do jornal, a tabela da Wikipédia fecha com os jogos e dá a ordem; a da RSSSF conta o 1-1 e o 4-0
 - o engsoccerdata não traz esta temporada
 - a base não fecha nesta temporada (0 jogos): montada pelo calendário do ogol (240 jogos), com 0 jogos da base
 - 240 jogos só no ogol, que entram com o placar do ogol: FC Metz 1-0 Olympique Lillois Lille (1937-07-01); SC Fives Lille 3-1 FC Antibes (1937-07-01); Red Star FC 2-2 Excelsior Roubaix (1937-07-01); FC Sochaux 6-2 SC Fives Lille (1937-07-01); Excelsior Roubaix 1-1 RC Lens (1937-07-01); FC Antibes 1-1 FC Sete (1937-07-01) ...
+- placar corrigido: Valenciennes FC x Excelsior Roubaix de 1-1 para 1-0 — a Gazette de Lausanne de 08/11/1937 (p. 3) dá "Valenciennes-Excelsior, 1-0", como a Wikipédia fr e o pari-et-gagne.com; o ogol e a RSSSF dão 1-1
+- placar corrigido: Excelsior Roubaix x Valenciennes FC de 4-0 para 5-0 — a Gazette de Lausanne de 11/04/1938 (p. 3) dá "Excelsior-Valenciennes 5-0" (na imagem; o OCR lê 6-0), como a Wikipédia fr e o pari-et-gagne.com; o ogol e a RSSSF dão 4-0
+- placar diferente no ogol — Valenciennes FC x Excelsior Roubaix (1937-11-07): base 1-0, ogol 1-1
+- placar diferente no ogol — Excelsior Roubaix x Valenciennes FC (1938-04-10): base 5-0, ogol 4-0
 - 12 jogos sem rodada do ogol (ex.: FC Sete x FC Antibes)
-- tabela publicada x jogos (Wikipédia) — Excelsior Roubaix tabela [30, 10, 11, 9, 59, 57, 31] jogos [30, 10, 12, 8, 59, 57, 32]
-- tabela publicada x jogos (Wikipédia) — Valenciennes FC tabela [30, 6, 6, 18, 30, 77, 18] jogos [30, 5, 7, 18, 30, 77, 17]
-- a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
+- placar diferente na matriz da RSSSF — Excelsior Roubaix x Valenciennes FC: base 5-0, RSSSF 4-0
+- placar diferente na matriz da RSSSF — Valenciennes FC x Excelsior Roubaix: base 1-0, RSSSF 1-1
+- tabela publicada x jogos (RSSSF) — Excelsior Roubaix tabela [30, 10, 12, 8, 59, 57, 32] jogos [30, 10, 11, 9, 59, 57, 31]
+- tabela publicada x jogos (RSSSF) — Valenciennes FC tabela [30, 5, 7, 18, 30, 77, 17] jogos [30, 6, 6, 18, 30, 77, 18]
 - 137 jogos sem data conhecida (o ogol traz 01/07 ou 01/08, data provisória): data vazia
 
 ### 1938/39

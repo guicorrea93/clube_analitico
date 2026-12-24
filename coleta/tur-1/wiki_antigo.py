@@ -50,9 +50,13 @@ def _placar(s: str):
 
 
 def _gols(s: str) -> list[tuple[str, int | None]]:
+    # RC5-132: um autor por linha, separados por "<br>" ("Nihat {{goal|8}}<br> Tevfik {{goal|43}}"); sem a troca, o resto
+    # da marca ("br>") e o link ("[[Zeki Rıza Sporel]]") entravam no nome do jogador. O nome sem link começa em qualquer
+    # letra (antes só A-Z e À-Ý: sem o "br>" na frente, "Şaban" e "İskender" perderiam a 1ª letra)
+    s = re.sub(r"<br\s*/?>", "\n", s or "", flags=re.I)
     res = []
-    for m in re.finditer(r"\[\[(?:[^\]|]*\|)?([^\]]+)\]\]\s*((?:\{\{goal[^}]*\}\}\s*)+)|([A-ZÀ-Ý][^{}\n]*?)\s*((?:\{\{goal[^}]*\}\}\s*)+)",
-                         s or "", re.I):
+    for m in re.finditer(r"\[\[(?:[^\]|]*\|)?([^\]]+)\]\]\s*((?:\{\{goal[^}]*\}\}\s*)+)|([^\W\d_][^{}\n]*?)\s*((?:\{\{goal[^}]*\}\}\s*)+)",
+                         s, re.I):
         nome = (m.group(1) or m.group(3) or "").strip()
         for g in re.findall(r"\{\{goal\|?([^}]*)\}\}", m.group(2) or m.group(4) or "", re.I):
             for mi in (re.findall(r"\d+", g) or [None]):

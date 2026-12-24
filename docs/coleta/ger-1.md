@@ -4,7 +4,7 @@ Gerado por `python coleta/ger-1/importar.py`. Pacote em `data/coleta/ger-1/pacot
 
 **Edições:** 124, de 1902/03 a 2025/26. Até 1962/63, o campeonato tinha ligas regionais e uma fase final entre os campeões regionais (e, de 1947/48 em diante, também os vices): entram a fase final (jogos da RSSSF, com data e cidade; estádio, público, árbitro e gols das partidas com ficha na Wikipédia, quase sempre a final), as tabelas dos grupos e o campeão oficial (lista da RSSSF). A classificação final é o campeão em 1º e depois a fase alcançada. Sem campeonato em 1914/15-1918/19 e 1944/45-1946/47; sem campeão em 1903/04 e 1921/22. Desde 1963/64, a Bundesliga completa.
 
-**Total:** 20303 jogos, 63752 gols, 57523 gols com autor (ESPN), 30251 cartões, 194 clubes.
+**Total:** 20303 jogos, 63752 gols, 58206 gols com autor (ESPN), 30251 cartões, 194 clubes.
 
 **Fontes:**
 - engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): base dos jogos, 1963/64-2024/25;
@@ -89,55 +89,55 @@ Gerado por `python coleta/ger-1/importar.py`. Pacote em `data/coleta/ger-1/pacot
 | 1968/69 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 873 | 865 | 2 / 0 | Bayern de Munique | — |
 | 1969/70 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 951 | 927 | 1 / 1 | Borussia Mönchengladbach | — |
 | 1970/71 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 926 | 919 | 2 / 0 | Borussia Mönchengladbach | — |
-| 1971/72 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1006 | 932 | 0 / 2 | Bayern de Munique | Arminia Bielefeld -19 pontos |
-| 1972/73 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1045 | 985 | 2 / 0 | Bayern de Munique | — |
-| 1973/74 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1085 | 1033 | 2 / 0 | Bayern de Munique | — |
-| 1974/75 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1056 | 1024 | 2 / 0 | Borussia Mönchengladbach | — |
-| 1975/76 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1009 | 936 | 2 / 0 | Borussia Mönchengladbach | — |
-| 1976/77 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1084 | 1019 | 2 / 0 | Borussia Mönchengladbach | — |
-| 1977/78 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1014 | 943 | 2 / 0 | Colônia | — |
-| 1978/79 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 963 | 908 | 2 / 0 | Hamburgo | — |
-| 1979/80 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1023 | 960 | 1 / 1 | Bayern de Munique | — |
-| 1980/81 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1039 | 989 | 2 / 0 | Bayern de Munique | — |
-| 1981/82 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1081 | 1026 | 2 / 0 | Hamburgo | — |
-| 1982/83 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1036 | 979 | 2 / 0 | Hamburgo | — |
-| 1983/84 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1097 | 1039 | 2 / 0 | Stuttgart | — |
+| 1971/72 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1006 | 946 | 0 / 2 | Bayern de Munique | Arminia Bielefeld -19 pontos |
+| 1972/73 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1045 | 993 | 2 / 0 | Bayern de Munique | — |
+| 1973/74 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1085 | 1064 | 2 / 0 | Bayern de Munique | — |
+| 1974/75 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1056 | 1031 | 2 / 0 | Borussia Mönchengladbach | — |
+| 1975/76 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1009 | 974 | 2 / 0 | Borussia Mönchengladbach | — |
+| 1976/77 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1084 | 1055 | 2 / 0 | Borussia Mönchengladbach | — |
+| 1977/78 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1014 | 975 | 2 / 0 | Colônia | — |
+| 1978/79 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 963 | 945 | 2 / 0 | Hamburgo | — |
+| 1979/80 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1023 | 977 | 1 / 1 | Bayern de Munique | — |
+| 1980/81 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1039 | 1015 | 2 / 0 | Bayern de Munique | — |
+| 1981/82 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1081 | 1073 | 2 / 0 | Hamburgo | — |
+| 1982/83 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1036 | 1007 | 2 / 0 | Hamburgo | — |
+| 1983/84 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1097 | 1065 | 2 / 0 | Stuttgart | — |
 | 1984/85 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 1074 | 1028 | 2 / 0 | Bayern de Munique | — |
-| 1985/86 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 992 | 931 | 2 / 0 | Bayern de Munique | — |
-| 1986/87 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 990 | 950 | 2 / 0 | Bayern de Munique | — |
+| 1985/86 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 992 | 935 | 2 / 0 | Bayern de Munique | — |
+| 1986/87 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 990 | 959 | 2 / 0 | Bayern de Munique | — |
 | 1987/88 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 962 | 955 | 2 / 0 | Werder Bremen | — |
-| 1988/89 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 852 | 794 | 2 / 0 | Bayern de Munique | — |
-| 1989/90 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 790 | 770 | 2 / 0 | Bayern de Munique | — |
-| 1990/91 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 886 | 860 | 2 / 0 | Kaiserslautern | — |
+| 1988/89 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 852 | 810 | 2 / 0 | Bayern de Munique | — |
+| 1989/90 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 790 | 780 | 2 / 0 | Bayern de Munique | — |
+| 1990/91 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 886 | 877 | 2 / 0 | Kaiserslautern | — |
 | 1991/92 | engsoccerdata + ogol + RSSSF + Wikipédia | 20 | 380 (380) | 994 | 983 | 2 / 0 | Stuttgart | — |
-| 1992/93 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 893 | 880 | 2 / 0 | Werder Bremen | — |
+| 1992/93 | engsoccerdata + ogol + RSSSF + Wikipédia | 18 | 306 (306) | 893 | 891 | 2 / 0 | Werder Bremen | — |
 | 1993/94 | engsoccerdata + ogol + football-data + RSSSF + Wikipédia | 18 | 306 (306) | 895 | 862 | 1 / 1 | Bayern de Munique | Dynamo Dresden -4 pontos |
 | 1994/95 | engsoccerdata + ogol + football-data + RSSSF + Wikipédia | 18 | 306 (306) | 918 | 873 | 2 / 0 | Borussia Dortmund | — |
 | 1995/96 | engsoccerdata + ogol + football-data + RSSSF + Wikipédia | 18 | 306 (306) | 831 | 801 | 2 / 0 | Borussia Dortmund | — |
 | 1996/97 | engsoccerdata + ogol + football-data + RSSSF + Wikipédia | 18 | 306 (306) | 911 | 893 | 2 / 0 | Bayern de Munique | — |
-| 1997/98 | engsoccerdata + ogol + football-data + RSSSF + Wikipédia | 18 | 306 (306) | 883 | 860 | 2 / 0 | Kaiserslautern | — |
-| 1998/99 | engsoccerdata + ogol + football-data + RSSSF + Wikipédia | 18 | 306 (306) | 866 | 837 | 2 / 0 | Bayern de Munique | — |
-| 1999/00 | engsoccerdata + ogol + football-data + RSSSF + Wikipédia | 18 | 306 (306) | 885 | 776 | 2 / 0 | Bayern de Munique | Eintracht Frankfurt -2 pontos |
-| 2000/01 | engsoccerdata + ogol + football-data + RSSSF + Wikipédia | 18 | 306 (306) | 897 | 791 | 2 / 0 | Bayern de Munique | — |
-| 2001/02 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 893 | 889 | 2 / 0 | Borussia Dortmund | — |
+| 1997/98 | engsoccerdata + ogol + football-data + RSSSF + Wikipédia | 18 | 306 (306) | 883 | 869 | 2 / 0 | Kaiserslautern | — |
+| 1998/99 | engsoccerdata + ogol + football-data + RSSSF + Wikipédia | 18 | 306 (306) | 866 | 860 | 2 / 0 | Bayern de Munique | — |
+| 1999/00 | engsoccerdata + ogol + football-data + RSSSF + Wikipédia | 18 | 306 (306) | 885 | 885 | 2 / 0 | Bayern de Munique | Eintracht Frankfurt -2 pontos |
+| 2000/01 | engsoccerdata + ogol + football-data + RSSSF + Wikipédia | 18 | 306 (306) | 897 | 890 | 2 / 0 | Bayern de Munique | — |
+| 2001/02 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 893 | 893 | 2 / 0 | Borussia Dortmund | — |
 | 2002/03 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 821 | 821 | 2 / 0 | Bayern de Munique | — |
 | 2003/04 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 909 | 909 | 2 / 0 | Werder Bremen | Kaiserslautern -3 pontos |
 | 2004/05 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 890 | 890 | 2 / 0 | Bayern de Munique | — |
-| 2005/06 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 861 | 854 | 2 / 0 | Bayern de Munique | — |
+| 2005/06 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 861 | 861 | 2 / 0 | Bayern de Munique | — |
 | 2006/07 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 837 | 837 | 2 / 0 | Stuttgart | — |
-| 2007/08 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 860 | 859 | 2 / 0 | Bayern de Munique | — |
+| 2007/08 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 860 | 860 | 2 / 0 | Bayern de Munique | — |
 | 2008/09 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 894 | 894 | 2 / 0 | Wolfsburg | — |
 | 2009/10 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 866 | 866 | 2 / 0 | Bayern de Munique | — |
 | 2010/11 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 894 | 894 | 2 / 0 | Borussia Dortmund | — |
-| 2011/12 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 875 | 866 | 2 / 0 | Borussia Dortmund | — |
-| 2012/13 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 898 | 894 | 2 / 0 | Bayern de Munique | — |
+| 2011/12 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 875 | 875 | 2 / 0 | Borussia Dortmund | — |
+| 2012/13 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 898 | 898 | 2 / 0 | Bayern de Munique | — |
 | 2013/14 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 967 | 967 | 2 / 0 | Bayern de Munique | — |
 | 2014/15 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 843 | 843 | 2 / 0 | Bayern de Munique | — |
 | 2015/16 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 866 | 866 | 2 / 0 | Bayern de Munique | — |
 | 2016/17 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 877 | 877 | 2 / 0 | Bayern de Munique | — |
 | 2017/18 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 855 | 855 | 2 / 0 | Bayern de Munique | — |
 | 2018/19 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 973 | 973 | 2 / 0 | Bayern de Munique | — |
-| 2019/20 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 982 | 978 | 2 / 0 | Bayern de Munique | — |
+| 2019/20 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 982 | 982 | 2 / 0 | Bayern de Munique | — |
 | 2020/21 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 928 | 928 | 2 / 0 | Bayern de Munique | — |
 | 2021/22 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 954 | 954 | 2 / 0 | Bayern de Munique | — |
 | 2022/23 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 971 | 971 | 2 / 0 | Bayern de Munique | — |

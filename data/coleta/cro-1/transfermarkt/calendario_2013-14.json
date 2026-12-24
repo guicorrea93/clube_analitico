@@ -1,0 +1,1625 @@
+{
+"url": "https://www.transfermarkt.com/1-hnl/gesamtspielplan/wettbewerb/KR1/saison_id/2013",
+"jogos": [
+{
+"rodada": 1,
+"data": "2013-07-12",
+"mandante": "HNK Rijeka",
+"visitante": "NK Istra 1961",
+"gm": 3,
+"gv": 0,
+"id": "2326121"
+},
+{
+"rodada": 1,
+"data": "2013-07-12",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Osijek",
+"gm": 3,
+"gv": 1,
+"id": "2326119"
+},
+{
+"rodada": 1,
+"data": "2013-07-13",
+"mandante": "NK Hrvatski Dragovoljac",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 0,
+"gv": 2,
+"id": "2326123"
+},
+{
+"rodada": 1,
+"data": "2013-07-13",
+"mandante": "NK Zadar",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 5,
+"id": "2326120"
+},
+{
+"rodada": 1,
+"data": "2013-07-14",
+"mandante": "RNK Split",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 1,
+"id": "2326122"
+},
+{
+"rodada": 2,
+"data": "2013-07-19",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Zadar",
+"gm": 3,
+"gv": 0,
+"id": "2326128"
+},
+{
+"rodada": 2,
+"data": "2013-07-20",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Hrvatski Dragovoljac",
+"gm": 2,
+"gv": 2,
+"id": "2326125"
+},
+{
+"rodada": 2,
+"data": "2013-07-20",
+"mandante": "NK Istra 1961",
+"visitante": "RNK Split",
+"gm": 1,
+"gv": 1,
+"id": "2326126"
+},
+{
+"rodada": 2,
+"data": "2013-07-21",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 1,
+"id": "2326127"
+},
+{
+"rodada": 2,
+"data": "2013-07-22",
+"mandante": "NK Osijek",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 2,
+"id": "2326124"
+},
+{
+"rodada": 3,
+"data": "2013-07-26",
+"mandante": "NK Hrvatski Dragovoljac",
+"visitante": "NK Istra 1961",
+"gm": 0,
+"gv": 1,
+"id": "2326132"
+},
+{
+"rodada": 3,
+"data": "2013-07-27",
+"mandante": "NK Zadar",
+"visitante": "NK Osijek",
+"gm": 3,
+"gv": 1,
+"id": "2326129"
+},
+{
+"rodada": 3,
+"data": "2013-07-28",
+"mandante": "HNK Rijeka",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 0,
+"id": "2326130"
+},
+{
+"rodada": 3,
+"data": "2013-07-28",
+"mandante": "RNK Split",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 3,
+"id": "2326131"
+},
+{
+"rodada": 3,
+"data": "2013-07-29",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 0,
+"id": "2326133"
+},
+{
+"rodada": 4,
+"data": "2013-08-02",
+"mandante": "NK Osijek",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 1,
+"id": "2326134"
+},
+{
+"rodada": 4,
+"data": "2013-08-03",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "RNK Split",
+"gm": 1,
+"gv": 0,
+"id": "2326137"
+},
+{
+"rodada": 4,
+"data": "2013-08-04",
+"mandante": "NK Zadar",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 2,
+"id": "2326138"
+},
+{
+"rodada": 4,
+"data": "2013-08-04",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Hrvatski Dragovoljac",
+"gm": 2,
+"gv": 1,
+"id": "2326136"
+},
+{
+"rodada": 4,
+"data": "2013-08-05",
+"mandante": "NK Istra 1961",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 2,
+"id": "2326135"
+},
+{
+"rodada": 5,
+"data": "2013-08-09",
+"mandante": "RNK Split",
+"visitante": "NK Zadar",
+"gm": 1,
+"gv": 3,
+"id": "2326146"
+},
+{
+"rodada": 5,
+"data": "2013-08-10",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Istra 1961",
+"gm": 2,
+"gv": 2,
+"id": "2326149"
+},
+{
+"rodada": 5,
+"data": "2013-08-10",
+"mandante": "NK Hrvatski Dragovoljac",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "2326147"
+},
+{
+"rodada": 5,
+"data": "2013-08-12",
+"mandante": "HNK Rijeka",
+"visitante": "NK Osijek",
+"gm": 5,
+"gv": 1,
+"id": "2326145"
+},
+{
+"rodada": 5,
+"data": "2013-08-28",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 3,
+"id": "2326148"
+},
+{
+"rodada": 6,
+"data": "2013-08-17",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 2,
+"gv": 1,
+"id": "2326152"
+},
+{
+"rodada": 6,
+"data": "2013-08-17",
+"mandante": "HNK Rijeka",
+"visitante": "RNK Split",
+"gm": 1,
+"gv": 1,
+"id": "2326154"
+},
+{
+"rodada": 6,
+"data": "2013-08-18",
+"mandante": "HNK Hajduk Split",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 0,
+"id": "2326151"
+},
+{
+"rodada": 6,
+"data": "2013-08-18",
+"mandante": "NK Zadar",
+"visitante": "NK Hrvatski Dragovoljac",
+"gm": 1,
+"gv": 1,
+"id": "2326153"
+},
+{
+"rodada": 6,
+"data": "2013-08-18",
+"mandante": "NK Osijek",
+"visitante": "NK Istra 1961",
+"gm": 1,
+"gv": 3,
+"id": "2326150"
+},
+{
+"rodada": 7,
+"data": "2013-08-23",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Zadar",
+"gm": 2,
+"gv": 0,
+"id": "2326157"
+},
+{
+"rodada": 7,
+"data": "2013-08-24",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 3,
+"id": "2326158"
+},
+{
+"rodada": 7,
+"data": "2013-08-24",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 0,
+"id": "2326159"
+},
+{
+"rodada": 7,
+"data": "2013-08-25",
+"mandante": "NK Hrvatski Dragovoljac",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 2,
+"id": "2326156"
+},
+{
+"rodada": 7,
+"data": "2013-08-25",
+"mandante": "RNK Split",
+"visitante": "NK Osijek",
+"gm": 4,
+"gv": 0,
+"id": "2326155"
+},
+{
+"rodada": 8,
+"data": "2013-08-30",
+"mandante": "RNK Split",
+"visitante": "NK Hrvatski Dragovoljac",
+"gm": 1,
+"gv": 0,
+"id": "2326164"
+},
+{
+"rodada": 8,
+"data": "2013-08-31",
+"mandante": "NK Osijek",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 0,
+"id": "2326160"
+},
+{
+"rodada": 8,
+"data": "2013-08-31",
+"mandante": "NK Zadar",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 0,
+"gv": 2,
+"id": "2326162"
+},
+{
+"rodada": 8,
+"data": "2013-08-31",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Istra 1961",
+"gm": 3,
+"gv": 1,
+"id": "2326161"
+},
+{
+"rodada": 8,
+"data": "2013-09-02",
+"mandante": "HNK Rijeka",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "2326163"
+},
+{
+"rodada": 9,
+"data": "2013-09-13",
+"mandante": "NK Hrvatski Dragovoljac",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 0,
+"id": "2326165"
+},
+{
+"rodada": 9,
+"data": "2013-09-14",
+"mandante": "NK Istra 1961",
+"visitante": "NK Zadar",
+"gm": 0,
+"gv": 1,
+"id": "2326168"
+},
+{
+"rodada": 9,
+"data": "2013-09-14",
+"mandante": "HNK Hajduk Split",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 2,
+"gv": 0,
+"id": "2326169"
+},
+{
+"rodada": 9,
+"data": "2013-09-15",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "RNK Split",
+"gm": 1,
+"gv": 1,
+"id": "2326166"
+},
+{
+"rodada": 9,
+"data": "2013-09-15",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 1,
+"id": "2326167"
+},
+{
+"rodada": 10,
+"data": "2013-09-20",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Hrvatski Dragovoljac",
+"gm": 2,
+"gv": 1,
+"id": "2326174"
+},
+{
+"rodada": 10,
+"data": "2013-09-21",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "RNK Split",
+"gm": 1,
+"gv": 2,
+"id": "2326173"
+},
+{
+"rodada": 10,
+"data": "2013-09-21",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Zadar",
+"gm": 1,
+"gv": 0,
+"id": "2326171"
+},
+{
+"rodada": 10,
+"data": "2013-09-22",
+"mandante": "NK Osijek",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 1,
+"id": "2326170"
+},
+{
+"rodada": 10,
+"data": "2013-09-22",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Rijeka",
+"gm": 2,
+"gv": 3,
+"id": "2326172"
+},
+{
+"rodada": 11,
+"data": "2013-09-28",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Osijek",
+"gm": 5,
+"gv": 0,
+"id": "2326175"
+},
+{
+"rodada": 11,
+"data": "2013-09-28",
+"mandante": "NK Hrvatski Dragovoljac",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 0,
+"gv": 0,
+"id": "2326176"
+},
+{
+"rodada": 11,
+"data": "2013-09-28",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 1,
+"id": "2326178"
+},
+{
+"rodada": 11,
+"data": "2013-09-29",
+"mandante": "NK Zadar",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 0,
+"id": "2326179"
+},
+{
+"rodada": 11,
+"data": "2013-09-29",
+"mandante": "RNK Split",
+"visitante": "NK Istra 1961",
+"gm": 0,
+"gv": 1,
+"id": "2326177"
+},
+{
+"rodada": 12,
+"data": "2013-10-04",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 3,
+"gv": 2,
+"id": "2326184"
+},
+{
+"rodada": 12,
+"data": "2013-10-05",
+"mandante": "NK Osijek",
+"visitante": "NK Zadar",
+"gm": 0,
+"gv": 0,
+"id": "2326180"
+},
+{
+"rodada": 12,
+"data": "2013-10-05",
+"mandante": "HNK Hajduk Split",
+"visitante": "RNK Split",
+"gm": 0,
+"gv": 0,
+"id": "2326182"
+},
+{
+"rodada": 12,
+"data": "2013-10-06",
+"mandante": "NK Istra 1961",
+"visitante": "NK Hrvatski Dragovoljac",
+"gm": 2,
+"gv": 1,
+"id": "2326183"
+},
+{
+"rodada": 12,
+"data": "2013-10-06",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 0,
+"id": "2326181"
+},
+{
+"rodada": 13,
+"data": "2013-10-19",
+"mandante": "HNK Rijeka",
+"visitante": "NK Zadar",
+"gm": 3,
+"gv": 0,
+"id": "2326189"
+},
+{
+"rodada": 13,
+"data": "2013-10-19",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Istra 1961",
+"gm": 2,
+"gv": 1,
+"id": "2326186"
+},
+{
+"rodada": 13,
+"data": "2013-10-19",
+"mandante": "RNK Split",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "2326188"
+},
+{
+"rodada": 13,
+"data": "2013-10-20",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 0,
+"id": "2326185"
+},
+{
+"rodada": 13,
+"data": "2013-10-20",
+"mandante": "NK Hrvatski Dragovoljac",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 2,
+"id": "2326187"
+},
+{
+"rodada": 14,
+"data": "2013-10-25",
+"mandante": "NK Istra 1961",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 1,
+"id": "2326194"
+},
+{
+"rodada": 14,
+"data": "2013-10-26",
+"mandante": "NK Zadar",
+"visitante": "RNK Split",
+"gm": 0,
+"gv": 1,
+"id": "2326191"
+},
+{
+"rodada": 14,
+"data": "2013-10-26",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 3,
+"gv": 1,
+"id": "2326193"
+},
+{
+"rodada": 14,
+"data": "2013-10-27",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Hrvatski Dragovoljac",
+"gm": 4,
+"gv": 1,
+"id": "2326192"
+},
+{
+"rodada": 14,
+"data": "2013-10-27",
+"mandante": "NK Osijek",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 3,
+"id": "2326190"
+},
+{
+"rodada": 15,
+"data": "2013-11-02",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 3,
+"id": "2326197"
+},
+{
+"rodada": 15,
+"data": "2013-11-02",
+"mandante": "NK Istra 1961",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 1,
+"id": "2326195"
+},
+{
+"rodada": 15,
+"data": "2013-11-03",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Hajduk Split",
+"gm": 3,
+"gv": 3,
+"id": "2326196"
+},
+{
+"rodada": 15,
+"data": "2013-11-03",
+"mandante": "RNK Split",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 0,
+"id": "2326199"
+},
+{
+"rodada": 15,
+"data": "2013-11-04",
+"mandante": "NK Hrvatski Dragovoljac",
+"visitante": "NK Zadar",
+"gm": 0,
+"gv": 2,
+"id": "2326198"
+},
+{
+"rodada": 16,
+"data": "2013-11-08",
+"mandante": "NK Zadar",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 0,
+"gv": 2,
+"id": "2326202"
+},
+{
+"rodada": 16,
+"data": "2013-11-09",
+"mandante": "NK Osijek",
+"visitante": "RNK Split",
+"gm": 0,
+"gv": 0,
+"id": "2326200"
+},
+{
+"rodada": 16,
+"data": "2013-11-09",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Istra 1961",
+"gm": 2,
+"gv": 0,
+"id": "2326204"
+},
+{
+"rodada": 16,
+"data": "2013-11-10",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 0,
+"id": "2326203"
+},
+{
+"rodada": 16,
+"data": "2013-12-04",
+"mandante": "HNK Rijeka",
+"visitante": "NK Hrvatski Dragovoljac",
+"gm": 2,
+"gv": 0,
+"id": "2380389"
+},
+{
+"rodada": 17,
+"data": "2013-11-22",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Zadar",
+"gm": 1,
+"gv": 1,
+"id": "2326207"
+},
+{
+"rodada": 17,
+"data": "2013-11-24",
+"mandante": "NK Hrvatski Dragovoljac",
+"visitante": "RNK Split",
+"gm": 2,
+"gv": 2,
+"id": "2326209"
+},
+{
+"rodada": 17,
+"data": "2013-11-24",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 1,
+"id": "2326205"
+},
+{
+"rodada": 17,
+"data": "2013-12-19",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 2,
+"id": "2382478"
+},
+{
+"rodada": 17,
+"data": "2014-02-06",
+"mandante": "NK Istra 1961",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 3,
+"id": "2382479"
+},
+{
+"rodada": 18,
+"data": "2013-11-29",
+"mandante": "NK Osijek",
+"visitante": "NK Hrvatski Dragovoljac",
+"gm": 1,
+"gv": 1,
+"id": "2326210"
+},
+{
+"rodada": 18,
+"data": "2013-11-30",
+"mandante": "NK Zadar",
+"visitante": "NK Istra 1961",
+"gm": 0,
+"gv": 4,
+"id": "2384392"
+},
+{
+"rodada": 18,
+"data": "2013-11-30",
+"mandante": "RNK Split",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 3,
+"gv": 0,
+"id": "2326211"
+},
+{
+"rodada": 18,
+"data": "2013-12-01",
+"mandante": "HNK Rijeka",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 2,
+"id": "2326212"
+},
+{
+"rodada": 18,
+"data": "2013-12-01",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Hajduk Split",
+"gm": 2,
+"gv": 2,
+"id": "2384393"
+},
+{
+"rodada": 19,
+"data": "2013-12-07",
+"mandante": "RNK Split",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 0,
+"gv": 0,
+"id": "2326218"
+},
+{
+"rodada": 19,
+"data": "2013-12-07",
+"mandante": "NK Hrvatski Dragovoljac",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 3,
+"id": "2326219"
+},
+{
+"rodada": 19,
+"data": "2013-12-08",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Osijek",
+"gm": 4,
+"gv": 1,
+"id": "2326215"
+},
+{
+"rodada": 19,
+"data": "2013-12-08",
+"mandante": "HNK Rijeka",
+"visitante": "NK Istra 1961",
+"gm": 3,
+"gv": 3,
+"id": "2326217"
+},
+{
+"rodada": 19,
+"data": "2013-12-09",
+"mandante": "NK Zadar",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 1,
+"id": "2326216"
+},
+{
+"rodada": 20,
+"data": "2013-12-13",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Hrvatski Dragovoljac",
+"gm": 1,
+"gv": 1,
+"id": "2326221"
+},
+{
+"rodada": 20,
+"data": "2013-12-14",
+"mandante": "NK Osijek",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "2326220"
+},
+{
+"rodada": 20,
+"data": "2013-12-14",
+"mandante": "NK Istra 1961",
+"visitante": "RNK Split",
+"gm": 2,
+"gv": 0,
+"id": "2326222"
+},
+{
+"rodada": 20,
+"data": "2013-12-15",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Zadar",
+"gm": 3,
+"gv": 1,
+"id": "2326224"
+},
+{
+"rodada": 20,
+"data": "2013-12-15",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Rijeka",
+"gm": 2,
+"gv": 2,
+"id": "2326223"
+},
+{
+"rodada": 21,
+"data": "2014-02-07",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 1,
+"id": "2326229"
+},
+{
+"rodada": 21,
+"data": "2014-02-08",
+"mandante": "NK Zadar",
+"visitante": "NK Osijek",
+"gm": 3,
+"gv": 1,
+"id": "2326225"
+},
+{
+"rodada": 21,
+"data": "2014-02-08",
+"mandante": "RNK Split",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 2,
+"id": "2326227"
+},
+{
+"rodada": 21,
+"data": "2014-02-09",
+"mandante": "NK Hrvatski Dragovoljac",
+"visitante": "NK Istra 1961",
+"gm": 1,
+"gv": 2,
+"id": "2326228"
+},
+{
+"rodada": 21,
+"data": "2014-02-26",
+"mandante": "HNK Rijeka",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 2,
+"gv": 2,
+"id": "2326226"
+},
+{
+"rodada": 22,
+"data": "2014-02-14",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Hrvatski Dragovoljac",
+"gm": 2,
+"gv": 1,
+"id": "2326232"
+},
+{
+"rodada": 22,
+"data": "2014-02-15",
+"mandante": "NK Istra 1961",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 2,
+"gv": 4,
+"id": "2326231"
+},
+{
+"rodada": 22,
+"data": "2014-02-15",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "RNK Split",
+"gm": 2,
+"gv": 1,
+"id": "2326233"
+},
+{
+"rodada": 22,
+"data": "2014-02-16",
+"mandante": "NK Osijek",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 4,
+"gv": 1,
+"id": "2326230"
+},
+{
+"rodada": 22,
+"data": "2014-02-16",
+"mandante": "NK Zadar",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 0,
+"id": "2326234"
+},
+{
+"rodada": 23,
+"data": "2014-02-21",
+"mandante": "NK Hrvatski Dragovoljac",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 1,
+"id": "2326237"
+},
+{
+"rodada": 23,
+"data": "2014-02-22",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Istra 1961",
+"gm": 0,
+"gv": 2,
+"id": "2326239"
+},
+{
+"rodada": 23,
+"data": "2014-02-22",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 2,
+"id": "2326238"
+},
+{
+"rodada": 23,
+"data": "2014-02-23",
+"mandante": "RNK Split",
+"visitante": "NK Zadar",
+"gm": 3,
+"gv": 1,
+"id": "2326236"
+},
+{
+"rodada": 23,
+"data": "2014-02-23",
+"mandante": "HNK Rijeka",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 0,
+"id": "2428320"
+},
+{
+"rodada": 24,
+"data": "2014-02-28",
+"mandante": "NK Zadar",
+"visitante": "NK Hrvatski Dragovoljac",
+"gm": 0,
+"gv": 4,
+"id": "2326243"
+},
+{
+"rodada": 24,
+"data": "2014-03-01",
+"mandante": "NK Osijek",
+"visitante": "NK Istra 1961",
+"gm": 0,
+"gv": 1,
+"id": "2326240"
+},
+{
+"rodada": 24,
+"data": "2014-03-01",
+"mandante": "HNK Rijeka",
+"visitante": "RNK Split",
+"gm": 4,
+"gv": 1,
+"id": "2326244"
+},
+{
+"rodada": 24,
+"data": "2014-03-02",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 2,
+"gv": 1,
+"id": "2326242"
+},
+{
+"rodada": 24,
+"data": "2014-03-02",
+"mandante": "HNK Hajduk Split",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 3,
+"gv": 0,
+"id": "2326241"
+},
+{
+"rodada": 25,
+"data": "2014-03-07",
+"mandante": "NK Hrvatski Dragovoljac",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 2,
+"id": "2326246"
+},
+{
+"rodada": 25,
+"data": "2014-03-08",
+"mandante": "RNK Split",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 0,
+"id": "2326245"
+},
+{
+"rodada": 25,
+"data": "2014-03-08",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 6,
+"id": "2447416"
+},
+{
+"rodada": 25,
+"data": "2014-03-09",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Zadar",
+"gm": 1,
+"gv": 3,
+"id": "2326247"
+},
+{
+"rodada": 25,
+"data": "2014-03-09",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 1,
+"id": "2326249"
+},
+{
+"rodada": 26,
+"data": "2014-03-14",
+"mandante": "RNK Split",
+"visitante": "NK Hrvatski Dragovoljac",
+"gm": 2,
+"gv": 1,
+"id": "2326254"
+},
+{
+"rodada": 26,
+"data": "2014-03-15",
+"mandante": "NK Zadar",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 1,
+"id": "2326252"
+},
+{
+"rodada": 26,
+"data": "2014-03-15",
+"mandante": "HNK Rijeka",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 3,
+"gv": 2,
+"id": "2326253"
+},
+{
+"rodada": 26,
+"data": "2014-03-16",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Istra 1961",
+"gm": 6,
+"gv": 0,
+"id": "2326251"
+},
+{
+"rodada": 26,
+"data": "2014-03-16",
+"mandante": "NK Osijek",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 1,
+"id": "2326250"
+},
+{
+"rodada": 27,
+"data": "2014-03-21",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "RNK Split",
+"gm": 0,
+"gv": 0,
+"id": "2326256"
+},
+{
+"rodada": 27,
+"data": "2014-03-22",
+"mandante": "HNK Hajduk Split",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 2,
+"id": "2326259"
+},
+{
+"rodada": 27,
+"data": "2014-03-22",
+"mandante": "NK Istra 1961",
+"visitante": "NK Zadar",
+"gm": 0,
+"gv": 2,
+"id": "2326258"
+},
+{
+"rodada": 27,
+"data": "2014-03-23",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 3,
+"id": "2326257"
+},
+{
+"rodada": 27,
+"data": "2014-03-23",
+"mandante": "NK Hrvatski Dragovoljac",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 0,
+"id": "2326255"
+},
+{
+"rodada": 28,
+"data": "2014-03-28",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Zadar",
+"gm": 3,
+"gv": 1,
+"id": "2326261"
+},
+{
+"rodada": 28,
+"data": "2014-03-29",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Hrvatski Dragovoljac",
+"gm": 2,
+"gv": 1,
+"id": "2326264"
+},
+{
+"rodada": 28,
+"data": "2014-03-30",
+"mandante": "NK Osijek",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 3,
+"gv": 2,
+"id": "2326260"
+},
+{
+"rodada": 28,
+"data": "2014-03-30",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 1,
+"id": "2326262"
+},
+{
+"rodada": 28,
+"data": "2014-03-31",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "RNK Split",
+"gm": 1,
+"gv": 2,
+"id": "2326263"
+},
+{
+"rodada": 29,
+"data": "2014-04-04",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 2,
+"id": "2326265"
+},
+{
+"rodada": 29,
+"data": "2014-04-05",
+"mandante": "NK Hrvatski Dragovoljac",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 3,
+"gv": 3,
+"id": "2326266"
+},
+{
+"rodada": 29,
+"data": "2014-04-05",
+"mandante": "NK Zadar",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 2,
+"id": "2326269"
+},
+{
+"rodada": 29,
+"data": "2014-04-06",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Hajduk Split",
+"gm": 4,
+"gv": 1,
+"id": "2326268"
+},
+{
+"rodada": 29,
+"data": "2014-04-06",
+"mandante": "RNK Split",
+"visitante": "NK Istra 1961",
+"gm": 2,
+"gv": 0,
+"id": "2326267"
+},
+{
+"rodada": 30,
+"data": "2014-04-11",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 2,
+"gv": 1,
+"id": "2326274"
+},
+{
+"rodada": 30,
+"data": "2014-04-12",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 4,
+"gv": 0,
+"id": "2326271"
+},
+{
+"rodada": 30,
+"data": "2014-04-12",
+"mandante": "NK Osijek",
+"visitante": "NK Zadar",
+"gm": 4,
+"gv": 0,
+"id": "2326270"
+},
+{
+"rodada": 30,
+"data": "2014-04-13",
+"mandante": "NK Istra 1961",
+"visitante": "NK Hrvatski Dragovoljac",
+"gm": 1,
+"gv": 2,
+"id": "2326273"
+},
+{
+"rodada": 30,
+"data": "2014-04-13",
+"mandante": "HNK Hajduk Split",
+"visitante": "RNK Split",
+"gm": 1,
+"gv": 0,
+"id": "2326272"
+},
+{
+"rodada": 31,
+"data": "2014-04-15",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 1,
+"id": "2326275"
+},
+{
+"rodada": 31,
+"data": "2014-04-15",
+"mandante": "HNK Rijeka",
+"visitante": "NK Zadar",
+"gm": 3,
+"gv": 0,
+"id": "2326279"
+},
+{
+"rodada": 31,
+"data": "2014-04-16",
+"mandante": "NK Hrvatski Dragovoljac",
+"visitante": "HNK Hajduk Split",
+"gm": 4,
+"gv": 1,
+"id": "2326277"
+},
+{
+"rodada": 31,
+"data": "2014-04-16",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Istra 1961",
+"gm": 3,
+"gv": 2,
+"id": "2326276"
+},
+{
+"rodada": 31,
+"data": "2014-04-16",
+"mandante": "RNK Split",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 3,
+"id": "2326278"
+},
+{
+"rodada": 32,
+"data": "2014-04-19",
+"mandante": "NK Zadar",
+"visitante": "RNK Split",
+"gm": 0,
+"gv": 1,
+"id": "2326281"
+},
+{
+"rodada": 32,
+"data": "2014-04-19",
+"mandante": "NK Osijek",
+"visitante": "HNK Rijeka",
+"gm": 2,
+"gv": 0,
+"id": "2326280"
+},
+{
+"rodada": 32,
+"data": "2014-04-21",
+"mandante": "NK Istra 1961",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 3,
+"gv": 3,
+"id": "2326284"
+},
+{
+"rodada": 32,
+"data": "2014-04-21",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 2,
+"gv": 2,
+"id": "2326283"
+},
+{
+"rodada": 32,
+"data": "2014-04-22",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Hrvatski Dragovoljac",
+"gm": 5,
+"gv": 0,
+"id": "2326282"
+},
+{
+"rodada": 33,
+"data": "2014-04-25",
+"mandante": "NK Istra 1961",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 0,
+"id": "2326285"
+},
+{
+"rodada": 33,
+"data": "2014-04-26",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "2326287"
+},
+{
+"rodada": 33,
+"data": "2014-04-26",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Hajduk Split",
+"gm": 3,
+"gv": 0,
+"id": "2326286"
+},
+{
+"rodada": 33,
+"data": "2014-04-27",
+"mandante": "NK Hrvatski Dragovoljac",
+"visitante": "NK Zadar",
+"gm": 2,
+"gv": 1,
+"id": "2326288"
+},
+{
+"rodada": 33,
+"data": "2014-04-27",
+"mandante": "RNK Split",
+"visitante": "HNK Rijeka",
+"gm": 2,
+"gv": 2,
+"id": "2326289"
+},
+{
+"rodada": 34,
+"data": "2014-05-02",
+"mandante": "HNK Rijeka",
+"visitante": "NK Hrvatski Dragovoljac",
+"gm": 3,
+"gv": 1,
+"id": "2326291"
+},
+{
+"rodada": 34,
+"data": "2014-05-03",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 3,
+"gv": 0,
+"id": "2326293"
+},
+{
+"rodada": 34,
+"data": "2014-05-03",
+"mandante": "NK Osijek",
+"visitante": "RNK Split",
+"gm": 3,
+"gv": 1,
+"id": "2326290"
+},
+{
+"rodada": 34,
+"data": "2014-05-04",
+"mandante": "NK Zadar",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 3,
+"gv": 4,
+"id": "2326292"
+},
+{
+"rodada": 34,
+"data": "2014-05-04",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Istra 1961",
+"gm": 0,
+"gv": 1,
+"id": "2326294"
+},
+{
+"rodada": 35,
+"data": "2014-05-09",
+"mandante": "NK Hrvatski Dragovoljac",
+"visitante": "RNK Split",
+"gm": 3,
+"gv": 2,
+"id": "2326299"
+},
+{
+"rodada": 35,
+"data": "2014-05-10",
+"mandante": "NK Istra 1961",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 2,
+"gv": 1,
+"id": "2326296"
+},
+{
+"rodada": 35,
+"data": "2014-05-10",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 5,
+"id": "2326298"
+},
+{
+"rodada": 35,
+"data": "2014-05-11",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Zadar",
+"gm": 5,
+"gv": 1,
+"id": "2326297"
+},
+{
+"rodada": 35,
+"data": "2014-05-11",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Osijek",
+"gm": 4,
+"gv": 2,
+"id": "2326295"
+},
+{
+"rodada": 36,
+"data": "2014-05-16",
+"mandante": "RNK Split",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "2326301"
+},
+{
+"rodada": 36,
+"data": "2014-05-17",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Hajduk Split",
+"gm": 3,
+"gv": 0,
+"id": "2326304"
+},
+{
+"rodada": 36,
+"data": "2014-05-17",
+"mandante": "NK Osijek",
+"visitante": "NK Hrvatski Dragovoljac",
+"gm": 1,
+"gv": 1,
+"id": "2326300"
+},
+{
+"rodada": 36,
+"data": "2014-05-17",
+"mandante": "HNK Rijeka",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 0,
+"id": "2326302"
+},
+{
+"rodada": 36,
+"data": "2014-05-17",
+"mandante": "NK Zadar",
+"visitante": "NK Istra 1961",
+"gm": 1,
+"gv": 0,
+"id": "2326303"
+}
+]
+}

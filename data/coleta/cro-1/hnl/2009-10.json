@@ -1,0 +1,2348 @@
+{
+"url": "https://hnl.hr/povijest/rezultati-i-poretci/?sid=19",
+"jogos": [
+{
+"fase": "",
+"rodada": "1. kolo",
+"data": "2009-07-25",
+"mandante": "Dinamo",
+"gm": 7,
+"gv": 1,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "1. kolo",
+"data": "2009-07-25",
+"mandante": "Međimurje",
+"gm": 1,
+"gv": 1,
+"visitante": "Karlovac"
+},
+{
+"fase": "",
+"rodada": "1. kolo",
+"data": "2009-07-25",
+"mandante": "Croatia Sesvete",
+"gm": 1,
+"gv": 2,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "1. kolo",
+"data": "2009-07-25",
+"mandante": "Osijek",
+"gm": 1,
+"gv": 1,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "1. kolo",
+"data": "2009-07-25",
+"mandante": "Zadar",
+"gm": 0,
+"gv": 3,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "1. kolo",
+"data": "2009-07-25",
+"mandante": "Slaven Belupo",
+"gm": 2,
+"gv": 0,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "1. kolo",
+"data": "2009-07-25",
+"mandante": "Inter-Zaprešić",
+"gm": 1,
+"gv": 1,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "1. kolo",
+"data": "2009-07-25",
+"mandante": "Rijeka",
+"gm": 6,
+"gv": 0,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "2. kolo",
+"data": "2009-08-01",
+"mandante": "Dinamo",
+"gm": 4,
+"gv": 0,
+"visitante": "Međimurje"
+},
+{
+"fase": "",
+"rodada": "2. kolo",
+"data": "2009-08-01",
+"mandante": "Karlovac",
+"gm": 0,
+"gv": 0,
+"visitante": "Croatia Sesvete"
+},
+{
+"fase": "",
+"rodada": "2. kolo",
+"data": "2009-08-01",
+"mandante": "Šibenik",
+"gm": 2,
+"gv": 2,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "2. kolo",
+"data": "2009-08-01",
+"mandante": "Hajduk",
+"gm": 0,
+"gv": 1,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "2. kolo",
+"data": "2009-08-01",
+"mandante": "Cibalia",
+"gm": 2,
+"gv": 0,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "2. kolo",
+"data": "2009-08-01",
+"mandante": "Zagreb",
+"gm": 0,
+"gv": 3,
+"visitante": "Inter-Zaprešić"
+},
+{
+"fase": "",
+"rodada": "2. kolo",
+"data": "2009-08-01",
+"mandante": "Varteks",
+"gm": 1,
+"gv": 1,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "2. kolo",
+"data": "2009-08-01",
+"mandante": "Istra 1961",
+"gm": 3,
+"gv": 1,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "3. kolo",
+"data": "2009-08-08",
+"mandante": "Međimurje",
+"gm": 4,
+"gv": 2,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "3. kolo",
+"data": "2009-08-08",
+"mandante": "Croatia Sesvete",
+"gm": 2,
+"gv": 5,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "3. kolo",
+"data": "2009-08-08",
+"mandante": "Osijek",
+"gm": 0,
+"gv": 1,
+"visitante": "Karlovac"
+},
+{
+"fase": "",
+"rodada": "3. kolo",
+"data": "2009-08-08",
+"mandante": "Zadar",
+"gm": 2,
+"gv": 1,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "3. kolo",
+"data": "2009-08-08",
+"mandante": "Slaven Belupo",
+"gm": 2,
+"gv": 1,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "3. kolo",
+"data": "2009-08-08",
+"mandante": "Inter-Zaprešić",
+"gm": 1,
+"gv": 0,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "3. kolo",
+"data": "2009-08-08",
+"mandante": "Rijeka",
+"gm": 3,
+"gv": 1,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "3. kolo",
+"data": "2009-08-08",
+"mandante": "Varteks",
+"gm": 2,
+"gv": 1,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "4. kolo",
+"data": "2009-08-15",
+"mandante": "Međimurje",
+"gm": 2,
+"gv": 1,
+"visitante": "Croatia Sesvete"
+},
+{
+"fase": "",
+"rodada": "4. kolo",
+"data": "2009-08-15",
+"mandante": "Dinamo",
+"gm": 5,
+"gv": 0,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "4. kolo",
+"data": "2009-08-15",
+"mandante": "Karlovac",
+"gm": 2,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "4. kolo",
+"data": "2009-08-15",
+"mandante": "Šibenik",
+"gm": 0,
+"gv": 0,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "4. kolo",
+"data": "2009-08-15",
+"mandante": "Hajduk",
+"gm": 2,
+"gv": 2,
+"visitante": "Inter-Zaprešić"
+},
+{
+"fase": "",
+"rodada": "4. kolo",
+"data": "2009-08-15",
+"mandante": "Cibalia",
+"gm": 1,
+"gv": 0,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "4. kolo",
+"data": "2009-08-15",
+"mandante": "Zagreb",
+"gm": 2,
+"gv": 4,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "4. kolo",
+"data": "2009-08-15",
+"mandante": "Istra 1961",
+"gm": 0,
+"gv": 1,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "5. kolo",
+"data": "2009-08-22",
+"mandante": "Croatia Sesvete",
+"gm": 2,
+"gv": 2,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "5. kolo",
+"data": "2009-08-22",
+"mandante": "Osijek",
+"gm": 3,
+"gv": 1,
+"visitante": "Međimurje"
+},
+{
+"fase": "",
+"rodada": "5. kolo",
+"data": "2009-08-22",
+"mandante": "Zadar",
+"gm": 0,
+"gv": 0,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "5. kolo",
+"data": "2009-08-22",
+"mandante": "Slaven Belupo",
+"gm": 1,
+"gv": 3,
+"visitante": "Karlovac"
+},
+{
+"fase": "",
+"rodada": "5. kolo",
+"data": "2009-08-22",
+"mandante": "Inter-Zaprešić",
+"gm": 0,
+"gv": 1,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "5. kolo",
+"data": "2009-08-22",
+"mandante": "Rijeka",
+"gm": 2,
+"gv": 0,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "5. kolo",
+"data": "2009-08-22",
+"mandante": "Lokomotiva",
+"gm": 2,
+"gv": 0,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "5. kolo",
+"data": "2009-08-22",
+"mandante": "Varteks",
+"gm": 1,
+"gv": 0,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "6. kolo",
+"data": "2009-08-29",
+"mandante": "Croatia Sesvete",
+"gm": 1,
+"gv": 2,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "6. kolo",
+"data": "2009-08-29",
+"mandante": "Međimurje",
+"gm": 3,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "6. kolo",
+"data": "2009-08-29",
+"mandante": "Dinamo",
+"gm": 6,
+"gv": 0,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "6. kolo",
+"data": "2009-08-29",
+"mandante": "Karlovac",
+"gm": 1,
+"gv": 0,
+"visitante": "Inter-Zaprešić"
+},
+{
+"fase": "",
+"rodada": "6. kolo",
+"data": "2009-08-29",
+"mandante": "Šibenik",
+"gm": 1,
+"gv": 0,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "6. kolo",
+"data": "2009-08-29",
+"mandante": "Hajduk",
+"gm": 1,
+"gv": 0,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "6. kolo",
+"data": "2009-08-29",
+"mandante": "Cibalia",
+"gm": 4,
+"gv": 0,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "6. kolo",
+"data": "2009-08-29",
+"mandante": "Istra 1961",
+"gm": 2,
+"gv": 1,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "7. kolo",
+"data": "2009-09-12",
+"mandante": "Osijek",
+"gm": 3,
+"gv": 0,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "7. kolo",
+"data": "2009-09-12",
+"mandante": "Zadar",
+"gm": 2,
+"gv": 0,
+"visitante": "Croatia Sesvete"
+},
+{
+"fase": "",
+"rodada": "7. kolo",
+"data": "2009-09-12",
+"mandante": "Slaven Belupo",
+"gm": 3,
+"gv": 2,
+"visitante": "Međimurje"
+},
+{
+"fase": "",
+"rodada": "7. kolo",
+"data": "2009-09-12",
+"mandante": "Inter-Zaprešić",
+"gm": 0,
+"gv": 1,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "7. kolo",
+"data": "2009-09-12",
+"mandante": "Rijeka",
+"gm": 1,
+"gv": 1,
+"visitante": "Karlovac"
+},
+{
+"fase": "",
+"rodada": "7. kolo",
+"data": "2009-09-12",
+"mandante": "Lokomotiva",
+"gm": 0,
+"gv": 0,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "7. kolo",
+"data": "2009-09-12",
+"mandante": "Varteks",
+"gm": 0,
+"gv": 3,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "7. kolo",
+"data": "2009-09-12",
+"mandante": "Zagreb",
+"gm": 0,
+"gv": 1,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "8. kolo",
+"data": "2009-09-19",
+"mandante": "Osijek",
+"gm": 3,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "8. kolo",
+"data": "2009-09-19",
+"mandante": "Croatia Sesvete",
+"gm": 1,
+"gv": 1,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "8. kolo",
+"data": "2009-09-19",
+"mandante": "Međimurje",
+"gm": 2,
+"gv": 1,
+"visitante": "Inter-Zaprešić"
+},
+{
+"fase": "",
+"rodada": "8. kolo",
+"data": "2009-09-19",
+"mandante": "Dinamo",
+"gm": 6,
+"gv": 0,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "8. kolo",
+"data": "2009-09-19",
+"mandante": "Karlovac",
+"gm": 0,
+"gv": 1,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "8. kolo",
+"data": "2009-09-19",
+"mandante": "Šibenik",
+"gm": 2,
+"gv": 1,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "8. kolo",
+"data": "2009-09-19",
+"mandante": "Hajduk",
+"gm": 2,
+"gv": 0,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "8. kolo",
+"data": "2009-09-19",
+"mandante": "Istra 1961",
+"gm": 0,
+"gv": 0,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "9. kolo",
+"data": "2009-09-26",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 1,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "9. kolo",
+"data": "2009-09-26",
+"mandante": "Slaven Belupo",
+"gm": 5,
+"gv": 2,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "9. kolo",
+"data": "2009-09-26",
+"mandante": "Inter-Zaprešić",
+"gm": 1,
+"gv": 2,
+"visitante": "Croatia Sesvete"
+},
+{
+"fase": "",
+"rodada": "9. kolo",
+"data": "2009-09-26",
+"mandante": "Rijeka",
+"gm": 4,
+"gv": 0,
+"visitante": "Međimurje"
+},
+{
+"fase": "",
+"rodada": "9. kolo",
+"data": "2009-09-26",
+"mandante": "Lokomotiva",
+"gm": 0,
+"gv": 1,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "9. kolo",
+"data": "2009-09-26",
+"mandante": "Varteks",
+"gm": 0,
+"gv": 1,
+"visitante": "Karlovac"
+},
+{
+"fase": "",
+"rodada": "9. kolo",
+"data": "2009-09-26",
+"mandante": "Zagreb",
+"gm": 0,
+"gv": 2,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "9. kolo",
+"data": "2009-09-26",
+"mandante": "Cibalia",
+"gm": 0,
+"gv": 0,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "10. kolo",
+"data": "2009-10-03",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 0,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "10. kolo",
+"data": "2009-10-03",
+"mandante": "Osijek",
+"gm": 4,
+"gv": 2,
+"visitante": "Inter-Zaprešić"
+},
+{
+"fase": "",
+"rodada": "10. kolo",
+"data": "2009-10-03",
+"mandante": "Croatia Sesvete",
+"gm": 1,
+"gv": 2,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "10. kolo",
+"data": "2009-10-03",
+"mandante": "Međimurje",
+"gm": 0,
+"gv": 3,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "10. kolo",
+"data": "2009-10-03",
+"mandante": "Dinamo",
+"gm": 2,
+"gv": 1,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "10. kolo",
+"data": "2009-10-03",
+"mandante": "Karlovac",
+"gm": 0,
+"gv": 0,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "10. kolo",
+"data": "2009-10-03",
+"mandante": "Šibenik",
+"gm": 0,
+"gv": 2,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "10. kolo",
+"data": "2009-10-03",
+"mandante": "Istra 1961",
+"gm": 0,
+"gv": 1,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "11. kolo",
+"data": "2009-10-17",
+"mandante": "Slaven Belupo",
+"gm": 3,
+"gv": 0,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "11. kolo",
+"data": "2009-10-17",
+"mandante": "Inter-Zaprešić",
+"gm": 4,
+"gv": 3,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "11. kolo",
+"data": "2009-10-17",
+"mandante": "Rijeka",
+"gm": 1,
+"gv": 1,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "11. kolo",
+"data": "2009-10-17",
+"mandante": "Lokomotiva",
+"gm": 3,
+"gv": 2,
+"visitante": "Croatia Sesvete"
+},
+{
+"fase": "",
+"rodada": "11. kolo",
+"data": "2009-10-17",
+"mandante": "Varteks",
+"gm": 3,
+"gv": 0,
+"visitante": "Međimurje"
+},
+{
+"fase": "",
+"rodada": "11. kolo",
+"data": "2009-10-17",
+"mandante": "Zagreb",
+"gm": 1,
+"gv": 0,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "11. kolo",
+"data": "2009-10-17",
+"mandante": "Cibalia",
+"gm": 2,
+"gv": 2,
+"visitante": "Karlovac"
+},
+{
+"fase": "",
+"rodada": "11. kolo",
+"data": "2009-10-17",
+"mandante": "Hajduk",
+"gm": 0,
+"gv": 1,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "12. kolo",
+"data": "2009-10-24",
+"mandante": "Slaven Belupo",
+"gm": 5,
+"gv": 2,
+"visitante": "Inter-Zaprešić"
+},
+{
+"fase": "",
+"rodada": "12. kolo",
+"data": "2009-10-24",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 1,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "12. kolo",
+"data": "2009-10-24",
+"mandante": "Osijek",
+"gm": 3,
+"gv": 0,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "12. kolo",
+"data": "2009-10-24",
+"mandante": "Croatia Sesvete",
+"gm": 2,
+"gv": 2,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "12. kolo",
+"data": "2009-10-24",
+"mandante": "Međimurje",
+"gm": 4,
+"gv": 2,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "12. kolo",
+"data": "2009-10-24",
+"mandante": "Dinamo",
+"gm": 1,
+"gv": 1,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "12. kolo",
+"data": "2009-10-24",
+"mandante": "Karlovac",
+"gm": 1,
+"gv": 0,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "12. kolo",
+"data": "2009-10-24",
+"mandante": "Istra 1961",
+"gm": 1,
+"gv": 2,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "13. kolo",
+"data": "2009-10-31",
+"mandante": "Inter-Zaprešić",
+"gm": 1,
+"gv": 0,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "13. kolo",
+"data": "2009-10-31",
+"mandante": "Rijeka",
+"gm": 2,
+"gv": 3,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "13. kolo",
+"data": "2009-10-31",
+"mandante": "Lokomotiva",
+"gm": 1,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "13. kolo",
+"data": "2009-10-31",
+"mandante": "Varteks",
+"gm": 1,
+"gv": 2,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "13. kolo",
+"data": "2009-10-31",
+"mandante": "Zagreb",
+"gm": 4,
+"gv": 2,
+"visitante": "Croatia Sesvete"
+},
+{
+"fase": "",
+"rodada": "13. kolo",
+"data": "2009-10-31",
+"mandante": "Cibalia",
+"gm": 3,
+"gv": 0,
+"visitante": "Međimurje"
+},
+{
+"fase": "",
+"rodada": "13. kolo",
+"data": "2009-10-31",
+"mandante": "Hajduk",
+"gm": 2,
+"gv": 1,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "13. kolo",
+"data": "2009-10-31",
+"mandante": "Šibenik",
+"gm": 1,
+"gv": 0,
+"visitante": "Karlovac"
+},
+{
+"fase": "",
+"rodada": "14. kolo",
+"data": "2009-11-07",
+"mandante": "Inter-Zaprešić",
+"gm": 3,
+"gv": 0,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "14. kolo",
+"data": "2009-11-07",
+"mandante": "Slaven Belupo",
+"gm": 1,
+"gv": 0,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "14. kolo",
+"data": "2009-11-07",
+"mandante": "Zadar",
+"gm": 2,
+"gv": 0,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "14. kolo",
+"data": "2009-11-07",
+"mandante": "Osijek",
+"gm": 5,
+"gv": 3,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "14. kolo",
+"data": "2009-11-07",
+"mandante": "Croatia Sesvete",
+"gm": 0,
+"gv": 3,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "14. kolo",
+"data": "2009-11-07",
+"mandante": "Međimurje",
+"gm": 1,
+"gv": 1,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "14. kolo",
+"data": "2009-11-07",
+"mandante": "Dinamo",
+"gm": 5,
+"gv": 0,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "14. kolo",
+"data": "2009-11-07",
+"mandante": "Istra 1961",
+"gm": 2,
+"gv": 0,
+"visitante": "Karlovac"
+},
+{
+"fase": "",
+"rodada": "15. kolo",
+"data": "2009-11-21",
+"mandante": "Rijeka",
+"gm": 2,
+"gv": 0,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "15. kolo",
+"data": "2009-11-21",
+"mandante": "Lokomotiva",
+"gm": 0,
+"gv": 1,
+"visitante": "Inter-Zaprešić"
+},
+{
+"fase": "",
+"rodada": "15. kolo",
+"data": "2009-11-21",
+"mandante": "Varteks",
+"gm": 0,
+"gv": 0,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "15. kolo",
+"data": "2009-11-21",
+"mandante": "Zagreb",
+"gm": 4,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "15. kolo",
+"data": "2009-11-21",
+"mandante": "Cibalia",
+"gm": 1,
+"gv": 1,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "15. kolo",
+"data": "2009-11-21",
+"mandante": "Hajduk",
+"gm": 6,
+"gv": 0,
+"visitante": "Croatia Sesvete"
+},
+{
+"fase": "",
+"rodada": "15. kolo",
+"data": "2009-11-21",
+"mandante": "Šibenik",
+"gm": 1,
+"gv": 0,
+"visitante": "Međimurje"
+},
+{
+"fase": "",
+"rodada": "15. kolo",
+"data": "2009-11-21",
+"mandante": "Karlovac",
+"gm": 1,
+"gv": 3,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "16. kolo",
+"data": "2009-11-28",
+"mandante": "Lokomotiva",
+"gm": 3,
+"gv": 0,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "16. kolo",
+"data": "2009-11-28",
+"mandante": "Varteks",
+"gm": 2,
+"gv": 1,
+"visitante": "Inter-Zaprešić"
+},
+{
+"fase": "",
+"rodada": "16. kolo",
+"data": "2009-11-28",
+"mandante": "Zagreb",
+"gm": 3,
+"gv": 3,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "16. kolo",
+"data": "2009-11-28",
+"mandante": "Cibalia",
+"gm": 2,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "16. kolo",
+"data": "2009-11-28",
+"mandante": "Hajduk",
+"gm": 1,
+"gv": 0,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "16. kolo",
+"data": "2009-11-28",
+"mandante": "Šibenik",
+"gm": 2,
+"gv": 0,
+"visitante": "Croatia Sesvete"
+},
+{
+"fase": "",
+"rodada": "16. kolo",
+"data": "2009-11-28",
+"mandante": "Karlovac",
+"gm": 2,
+"gv": 0,
+"visitante": "Međimurje"
+},
+{
+"fase": "",
+"rodada": "16. kolo",
+"data": "2009-11-28",
+"mandante": "Istra 1961",
+"gm": 0,
+"gv": 0,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "17. kolo",
+"data": "2009-12-05",
+"mandante": "Lokomotiva",
+"gm": 2,
+"gv": 1,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "17. kolo",
+"data": "2009-12-05",
+"mandante": "Rijeka",
+"gm": 3,
+"gv": 3,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "17. kolo",
+"data": "2009-12-05",
+"mandante": "Inter-Zaprešić",
+"gm": 1,
+"gv": 3,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "17. kolo",
+"data": "2009-12-05",
+"mandante": "Slaven Belupo",
+"gm": 1,
+"gv": 1,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "17. kolo",
+"data": "2009-12-05",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 2,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "17. kolo",
+"data": "2009-12-05",
+"mandante": "Osijek",
+"gm": 3,
+"gv": 0,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "17. kolo",
+"data": "2009-12-05",
+"mandante": "Croatia Sesvete",
+"gm": 0,
+"gv": 3,
+"visitante": "Karlovac"
+},
+{
+"fase": "",
+"rodada": "17. kolo",
+"data": "2009-12-05",
+"mandante": "Međimurje",
+"gm": 1,
+"gv": 4,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "18. kolo",
+"data": "2010-02-27",
+"mandante": "Lokomotiva",
+"gm": 2,
+"gv": 0,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "18. kolo",
+"data": "2010-02-27",
+"mandante": "Zagreb",
+"gm": 1,
+"gv": 1,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "18. kolo",
+"data": "2010-02-27",
+"mandante": "Cibalia",
+"gm": 2,
+"gv": 0,
+"visitante": "Inter-Zaprešić"
+},
+{
+"fase": "",
+"rodada": "18. kolo",
+"data": "2010-02-27",
+"mandante": "Hajduk",
+"gm": 5,
+"gv": 0,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "18. kolo",
+"data": "2010-02-27",
+"mandante": "Šibenik",
+"gm": 1,
+"gv": 1,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "18. kolo",
+"data": "2010-02-27",
+"mandante": "Karlovac",
+"gm": 1,
+"gv": 0,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "18. kolo",
+"data": "2010-02-27",
+"mandante": "Dinamo",
+"gm": 6,
+"gv": 0,
+"visitante": "Croatia Sesvete"
+},
+{
+"fase": "",
+"rodada": "18. kolo",
+"data": "2010-02-27",
+"mandante": "Istra 1961",
+"gm": 1,
+"gv": 2,
+"visitante": "Međimurje"
+},
+{
+"fase": "",
+"rodada": "19. kolo",
+"data": "2010-03-06",
+"mandante": "Varteks",
+"gm": 0,
+"gv": 2,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "19. kolo",
+"data": "2010-03-06",
+"mandante": "Lokomotiva",
+"gm": 1,
+"gv": 0,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "19. kolo",
+"data": "2010-03-06",
+"mandante": "Rijeka",
+"gm": 1,
+"gv": 1,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "19. kolo",
+"data": "2010-03-06",
+"mandante": "Inter-Zaprešić",
+"gm": 0,
+"gv": 3,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "19. kolo",
+"data": "2010-03-06",
+"mandante": "Slaven Belupo",
+"gm": 2,
+"gv": 2,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "19. kolo",
+"data": "2010-03-06",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 1,
+"visitante": "Karlovac"
+},
+{
+"fase": "",
+"rodada": "19. kolo",
+"data": "2010-03-06",
+"mandante": "Osijek",
+"gm": 0,
+"gv": 1,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "19. kolo",
+"data": "2010-03-06",
+"mandante": "Croatia Sesvete",
+"gm": 2,
+"gv": 1,
+"visitante": "Međimurje"
+},
+{
+"fase": "",
+"rodada": "20. kolo",
+"data": "2010-03-13",
+"mandante": "Zagreb",
+"gm": 3,
+"gv": 0,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "20. kolo",
+"data": "2010-03-13",
+"mandante": "Cibalia",
+"gm": 1,
+"gv": 0,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "20. kolo",
+"data": "2010-03-13",
+"mandante": "Hajduk",
+"gm": 1,
+"gv": 1,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "20. kolo",
+"data": "2010-03-13",
+"mandante": "Šibenik",
+"gm": 0,
+"gv": 0,
+"visitante": "Inter-Zaprešić"
+},
+{
+"fase": "",
+"rodada": "20. kolo",
+"data": "2010-03-13",
+"mandante": "Karlovac",
+"gm": 0,
+"gv": 0,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "20. kolo",
+"data": "2010-03-13",
+"mandante": "Dinamo",
+"gm": 0,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "20. kolo",
+"data": "2010-03-13",
+"mandante": "Međimurje",
+"gm": 1,
+"gv": 1,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "20. kolo",
+"data": "2010-03-13",
+"mandante": "Istra 1961",
+"gm": 1,
+"gv": 0,
+"visitante": "Croatia Sesvete"
+},
+{
+"fase": "",
+"rodada": "21. kolo",
+"data": "2010-03-19",
+"mandante": "Zagreb",
+"gm": 1,
+"gv": 1,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "21. kolo",
+"data": "2010-03-19",
+"mandante": "Varteks",
+"gm": 1,
+"gv": 1,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "21. kolo",
+"data": "2010-03-19",
+"mandante": "Lokomotiva",
+"gm": 2,
+"gv": 1,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "21. kolo",
+"data": "2010-03-19",
+"mandante": "Rijeka",
+"gm": 0,
+"gv": 1,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "21. kolo",
+"data": "2010-03-19",
+"mandante": "Inter-Zaprešić",
+"gm": 0,
+"gv": 1,
+"visitante": "Karlovac"
+},
+{
+"fase": "",
+"rodada": "21. kolo",
+"data": "2010-03-19",
+"mandante": "Slaven Belupo",
+"gm": 0,
+"gv": 1,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "21. kolo",
+"data": "2010-03-19",
+"mandante": "Zadar",
+"gm": 2,
+"gv": 0,
+"visitante": "Međimurje"
+},
+{
+"fase": "",
+"rodada": "21. kolo",
+"data": "2010-03-19",
+"mandante": "Osijek",
+"gm": 0,
+"gv": 0,
+"visitante": "Croatia Sesvete"
+},
+{
+"fase": "",
+"rodada": "22. kolo",
+"data": "2010-03-27",
+"mandante": "Cibalia",
+"gm": 1,
+"gv": 0,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "22. kolo",
+"data": "2010-03-27",
+"mandante": "Hajduk",
+"gm": 2,
+"gv": 0,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "22. kolo",
+"data": "2010-03-27",
+"mandante": "Šibenik",
+"gm": 0,
+"gv": 0,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "22. kolo",
+"data": "2010-03-27",
+"mandante": "Karlovac",
+"gm": 2,
+"gv": 0,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "22. kolo",
+"data": "2010-03-27",
+"mandante": "Dinamo",
+"gm": 3,
+"gv": 1,
+"visitante": "Inter-Zaprešić"
+},
+{
+"fase": "",
+"rodada": "22. kolo",
+"data": "2010-03-27",
+"mandante": "Međimurje",
+"gm": 1,
+"gv": 1,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "22. kolo",
+"data": "2010-03-27",
+"mandante": "Croatia Sesvete",
+"gm": 1,
+"gv": 2,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "22. kolo",
+"data": "2010-03-27",
+"mandante": "Istra 1961",
+"gm": 1,
+"gv": 3,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "23. kolo",
+"data": "2010-04-03",
+"mandante": "Cibalia",
+"gm": 0,
+"gv": 0,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "23. kolo",
+"data": "2010-04-03",
+"mandante": "Zagreb",
+"gm": 1,
+"gv": 1,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "23. kolo",
+"data": "2010-04-03",
+"mandante": "Varteks",
+"gm": 5,
+"gv": 1,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "23. kolo",
+"data": "2010-04-03",
+"mandante": "Lokomotiva",
+"gm": 0,
+"gv": 0,
+"visitante": "Karlovac"
+},
+{
+"fase": "",
+"rodada": "23. kolo",
+"data": "2010-04-03",
+"mandante": "Rijeka",
+"gm": 2,
+"gv": 2,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "23. kolo",
+"data": "2010-04-03",
+"mandante": "Inter-Zaprešić",
+"gm": 2,
+"gv": 1,
+"visitante": "Međimurje"
+},
+{
+"fase": "",
+"rodada": "23. kolo",
+"data": "2010-04-03",
+"mandante": "Slaven Belupo",
+"gm": 4,
+"gv": 0,
+"visitante": "Croatia Sesvete"
+},
+{
+"fase": "",
+"rodada": "23. kolo",
+"data": "2010-04-03",
+"mandante": "Zadar",
+"gm": 2,
+"gv": 1,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "24. kolo",
+"data": "2010-04-10",
+"mandante": "Hajduk",
+"gm": 2,
+"gv": 1,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "24. kolo",
+"data": "2010-04-10",
+"mandante": "Šibenik",
+"gm": 3,
+"gv": 1,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "24. kolo",
+"data": "2010-04-10",
+"mandante": "Karlovac",
+"gm": 1,
+"gv": 1,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "24. kolo",
+"data": "2010-04-10",
+"mandante": "Dinamo",
+"gm": 1,
+"gv": 0,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "24. kolo",
+"data": "2010-04-10",
+"mandante": "Međimurje",
+"gm": 1,
+"gv": 5,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "24. kolo",
+"data": "2010-04-10",
+"mandante": "Croatia Sesvete",
+"gm": 3,
+"gv": 1,
+"visitante": "Inter-Zaprešić"
+},
+{
+"fase": "",
+"rodada": "24. kolo",
+"data": "2010-04-10",
+"mandante": "Osijek",
+"gm": 0,
+"gv": 1,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "24. kolo",
+"data": "2010-04-10",
+"mandante": "Istra 1961",
+"gm": 2,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "25. kolo",
+"data": "2010-04-14",
+"mandante": "Hajduk",
+"gm": 1,
+"gv": 0,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "25. kolo",
+"data": "2010-04-14",
+"mandante": "Cibalia",
+"gm": 4,
+"gv": 3,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "25. kolo",
+"data": "2010-04-14",
+"mandante": "Zagreb",
+"gm": 4,
+"gv": 2,
+"visitante": "Karlovac"
+},
+{
+"fase": "",
+"rodada": "25. kolo",
+"data": "2010-04-14",
+"mandante": "Varteks",
+"gm": 1,
+"gv": 2,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "25. kolo",
+"data": "2010-04-14",
+"mandante": "Lokomotiva",
+"gm": 1,
+"gv": 3,
+"visitante": "Međimurje"
+},
+{
+"fase": "",
+"rodada": "25. kolo",
+"data": "2010-04-14",
+"mandante": "Rijeka",
+"gm": 4,
+"gv": 2,
+"visitante": "Croatia Sesvete"
+},
+{
+"fase": "",
+"rodada": "25. kolo",
+"data": "2010-04-14",
+"mandante": "Inter-Zaprešić",
+"gm": 0,
+"gv": 3,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "25. kolo",
+"data": "2010-04-14",
+"mandante": "Slaven Belupo",
+"gm": 2,
+"gv": 1,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "26. kolo",
+"data": "2010-04-17",
+"mandante": "Šibenik",
+"gm": 0,
+"gv": 1,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "26. kolo",
+"data": "2010-04-17",
+"mandante": "Karlovac",
+"gm": 3,
+"gv": 0,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "26. kolo",
+"data": "2010-04-17",
+"mandante": "Dinamo",
+"gm": 1,
+"gv": 1,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "26. kolo",
+"data": "2010-04-17",
+"mandante": "Međimurje",
+"gm": 0,
+"gv": 0,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "26. kolo",
+"data": "2010-04-17",
+"mandante": "Croatia Sesvete",
+"gm": 1,
+"gv": 2,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "26. kolo",
+"data": "2010-04-17",
+"mandante": "Osijek",
+"gm": 1,
+"gv": 0,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "26. kolo",
+"data": "2010-04-17",
+"mandante": "Zadar",
+"gm": 0,
+"gv": 1,
+"visitante": "Inter-Zaprešić"
+},
+{
+"fase": "",
+"rodada": "26. kolo",
+"data": "2010-04-17",
+"mandante": "Istra 1961",
+"gm": 2,
+"gv": 0,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "27. kolo",
+"data": "2010-04-24",
+"mandante": "Šibenik",
+"gm": 1,
+"gv": 1,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "27. kolo",
+"data": "2010-04-24",
+"mandante": "Hajduk",
+"gm": 1,
+"gv": 0,
+"visitante": "Karlovac"
+},
+{
+"fase": "",
+"rodada": "27. kolo",
+"data": "2010-04-24",
+"mandante": "Cibalia",
+"gm": 2,
+"gv": 0,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "27. kolo",
+"data": "2010-04-24",
+"mandante": "Zagreb",
+"gm": 2,
+"gv": 1,
+"visitante": "Međimurje"
+},
+{
+"fase": "",
+"rodada": "27. kolo",
+"data": "2010-04-24",
+"mandante": "Varteks",
+"gm": 4,
+"gv": 1,
+"visitante": "Croatia Sesvete"
+},
+{
+"fase": "",
+"rodada": "27. kolo",
+"data": "2010-04-24",
+"mandante": "Lokomotiva",
+"gm": 2,
+"gv": 2,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "27. kolo",
+"data": "2010-04-24",
+"mandante": "Rijeka",
+"gm": 3,
+"gv": 2,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "27. kolo",
+"data": "2010-04-24",
+"mandante": "Inter-Zaprešić",
+"gm": 2,
+"gv": 0,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "28. kolo",
+"data": "2010-05-01",
+"mandante": "Karlovac",
+"gm": 0,
+"gv": 2,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "28. kolo",
+"data": "2010-05-01",
+"mandante": "Dinamo",
+"gm": 0,
+"gv": 0,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "28. kolo",
+"data": "2010-05-01",
+"mandante": "Međimurje",
+"gm": 0,
+"gv": 2,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "28. kolo",
+"data": "2010-05-01",
+"mandante": "Croatia Sesvete",
+"gm": 1,
+"gv": 4,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "28. kolo",
+"data": "2010-05-01",
+"mandante": "Osijek",
+"gm": 1,
+"gv": 1,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "28. kolo",
+"data": "2010-05-01",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 1,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "28. kolo",
+"data": "2010-05-01",
+"mandante": "Slaven Belupo",
+"gm": 1,
+"gv": 1,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "28. kolo",
+"data": "2010-05-01",
+"mandante": "Istra 1961",
+"gm": 2,
+"gv": 0,
+"visitante": "Inter-Zaprešić"
+},
+{
+"fase": "",
+"rodada": "29. kolo",
+"data": "2010-05-08",
+"mandante": "Karlovac",
+"gm": 1,
+"gv": 1,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "29. kolo",
+"data": "2010-05-08",
+"mandante": "Šibenik",
+"gm": 2,
+"gv": 1,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "29. kolo",
+"data": "2010-05-08",
+"mandante": "Hajduk",
+"gm": 4,
+"gv": 1,
+"visitante": "Međimurje"
+},
+{
+"fase": "",
+"rodada": "29. kolo",
+"data": "2010-05-08",
+"mandante": "Cibalia",
+"gm": 5,
+"gv": 0,
+"visitante": "Croatia Sesvete"
+},
+{
+"fase": "",
+"rodada": "29. kolo",
+"data": "2010-05-08",
+"mandante": "Zagreb",
+"gm": 1,
+"gv": 0,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "29. kolo",
+"data": "2010-05-08",
+"mandante": "Varteks",
+"gm": 1,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "29. kolo",
+"data": "2010-05-08",
+"mandante": "Lokomotiva",
+"gm": 1,
+"gv": 1,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "29. kolo",
+"data": "2010-05-08",
+"mandante": "Rijeka",
+"gm": 3,
+"gv": 1,
+"visitante": "Inter-Zaprešić"
+},
+{
+"fase": "",
+"rodada": "30. kolo",
+"data": "2010-05-13",
+"mandante": "Dinamo",
+"gm": 1,
+"gv": 1,
+"visitante": "Karlovac"
+},
+{
+"fase": "",
+"rodada": "30. kolo",
+"data": "2010-05-13",
+"mandante": "Međimurje",
+"gm": 4,
+"gv": 0,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "30. kolo",
+"data": "2010-05-13",
+"mandante": "Croatia Sesvete",
+"gm": 2,
+"gv": 5,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "30. kolo",
+"data": "2010-05-13",
+"mandante": "Osijek",
+"gm": 2,
+"gv": 0,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "30. kolo",
+"data": "2010-05-13",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 0,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "30. kolo",
+"data": "2010-05-13",
+"mandante": "Slaven Belupo",
+"gm": 2,
+"gv": 3,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "30. kolo",
+"data": "2010-05-13",
+"mandante": "Inter-Zaprešić",
+"gm": 4,
+"gv": 2,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "30. kolo",
+"data": "2010-05-13",
+"mandante": "Istra 1961",
+"gm": 2,
+"gv": 0,
+"visitante": "Rijeka"
+}
+],
+"tabelas": [
+{
+"fase": "",
+"linhas": [
+{
+"posicao": "1",
+"clube": "DINAMO",
+"jogos": 30,
+"vitorias": 18,
+"empates": 8,
+"derrotas": 4,
+"gols_pro": 70,
+"gols_contra": 20,
+"pontos": 62
+},
+{
+"posicao": "2",
+"clube": "HAJDUK",
+"jogos": 30,
+"vitorias": 17,
+"empates": 7,
+"derrotas": 6,
+"gols_pro": 50,
+"gols_contra": 21,
+"pontos": 58
+},
+{
+"posicao": "3",
+"clube": "CIBALIA",
+"jogos": 30,
+"vitorias": 16,
+"empates": 9,
+"derrotas": 5,
+"gols_pro": 46,
+"gols_contra": 20,
+"pontos": 57
+},
+{
+"posicao": "4",
+"clube": "ŠIBENIK",
+"jogos": 30,
+"vitorias": 14,
+"empates": 8,
+"derrotas": 8,
+"gols_pro": 34,
+"gols_contra": 37,
+"pontos": 50
+},
+{
+"posicao": "5",
+"clube": "KARLOVAC",
+"jogos": 30,
+"vitorias": 12,
+"empates": 11,
+"derrotas": 7,
+"gols_pro": 32,
+"gols_contra": 23,
+"pontos": 47
+},
+{
+"posicao": "6",
+"clube": "OSIJEK",
+"jogos": 30,
+"vitorias": 13,
+"empates": 8,
+"derrotas": 9,
+"gols_pro": 49,
+"gols_contra": 36,
+"pontos": 47
+},
+{
+"posicao": "7",
+"clube": "SLAVEN BELUPO",
+"jogos": 30,
+"vitorias": 11,
+"empates": 10,
+"derrotas": 9,
+"gols_pro": 44,
+"gols_contra": 45,
+"pontos": 43
+},
+{
+"posicao": "8",
+"clube": "LOKOMOTIVA",
+"jogos": 30,
+"vitorias": 12,
+"empates": 6,
+"derrotas": 12,
+"gols_pro": 35,
+"gols_contra": 38,
+"pontos": 42
+},
+{
+"posicao": "9",
+"clube": "RIJEKA",
+"jogos": 30,
+"vitorias": 10,
+"empates": 10,
+"derrotas": 10,
+"gols_pro": 49,
+"gols_contra": 44,
+"pontos": 40
+},
+{
+"posicao": "10",
+"clube": "VARTEKS",
+"jogos": 30,
+"vitorias": 9,
+"empates": 9,
+"derrotas": 12,
+"gols_pro": 36,
+"gols_contra": 43,
+"pontos": 36
+},
+{
+"posicao": "11",
+"clube": "ISTRA 1961",
+"jogos": 30,
+"vitorias": 9,
+"empates": 8,
+"derrotas": 13,
+"gols_pro": 31,
+"gols_contra": 40,
+"pontos": 35
+},
+{
+"posicao": "12",
+"clube": "ZADAR",
+"jogos": 30,
+"vitorias": 9,
+"empates": 7,
+"derrotas": 14,
+"gols_pro": 27,
+"gols_contra": 41,
+"pontos": 34
+},
+{
+"posicao": "13",
+"clube": "INTER-ZAPREŠIĆ",
+"jogos": 30,
+"vitorias": 10,
+"empates": 3,
+"derrotas": 17,
+"gols_pro": 36,
+"gols_contra": 50,
+"pontos": 33
+},
+{
+"posicao": "14",
+"clube": "ZAGREB",
+"jogos": 30,
+"vitorias": 9,
+"empates": 6,
+"derrotas": 15,
+"gols_pro": 43,
+"gols_contra": 49,
+"pontos": 33
+},
+{
+"posicao": "15",
+"clube": "MEĐIMURJE",
+"jogos": 30,
+"vitorias": 8,
+"empates": 5,
+"derrotas": 17,
+"gols_pro": 37,
+"gols_contra": 61,
+"pontos": 29
+},
+{
+"posicao": "16",
+"clube": "CROATIA SESVETE",
+"jogos": 30,
+"vitorias": 3,
+"empates": 5,
+"derrotas": 22,
+"gols_pro": 30,
+"gols_contra": 81,
+"pontos": 14
+}
+]
+}
+]
+}

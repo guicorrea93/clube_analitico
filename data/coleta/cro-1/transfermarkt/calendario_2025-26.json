@@ -1,0 +1,1625 @@
+{
+"url": "https://www.transfermarkt.com/1-hnl/gesamtspielplan/wettbewerb/KR1/saison_id/2025",
+"jogos": [
+{
+"rodada": 1,
+"data": "2025-08-01",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Vukovar 1991",
+"gm": 1,
+"gv": 0,
+"id": "4625259"
+},
+{
+"rodada": 1,
+"data": "2025-08-02",
+"mandante": "NK Osijek",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 2,
+"id": "4625255"
+},
+{
+"rodada": 1,
+"data": "2025-08-03",
+"mandante": "HNK Rijeka",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 0,
+"id": "4625256"
+},
+{
+"rodada": 1,
+"data": "2025-08-03",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Istra 1961",
+"gm": 2,
+"gv": 1,
+"id": "4625258"
+},
+{
+"rodada": 1,
+"data": "2025-08-04",
+"mandante": "NK Varazdin",
+"visitante": "HNK Gorica",
+"gm": 1,
+"gv": 1,
+"id": "4625257"
+},
+{
+"rodada": 2,
+"data": "2025-08-08",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Vukovar 1991",
+"gm": 3,
+"gv": 0,
+"id": "4625260"
+},
+{
+"rodada": 2,
+"data": "2025-08-09",
+"mandante": "NK Istra 1961",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 2,
+"gv": 2,
+"id": "4625261"
+},
+{
+"rodada": 2,
+"data": "2025-08-09",
+"mandante": "NK Osijek",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 0,
+"id": "4625264"
+},
+{
+"rodada": 2,
+"data": "2025-08-10",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Varazdin",
+"gm": 3,
+"gv": 1,
+"id": "4625263"
+},
+{
+"rodada": 2,
+"data": "2025-08-10",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Gorica",
+"gm": 2,
+"gv": 0,
+"id": "4704400"
+},
+{
+"rodada": 3,
+"data": "2025-08-15",
+"mandante": "HNK Vukovar 1991",
+"visitante": "NK Istra 1961",
+"gm": 1,
+"gv": 1,
+"id": "4625269"
+},
+{
+"rodada": 3,
+"data": "2025-08-16",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Gorica",
+"gm": 1,
+"gv": 3,
+"id": "4625268"
+},
+{
+"rodada": 3,
+"data": "2025-08-16",
+"mandante": "HNK Rijeka",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 2,
+"id": "4625265"
+},
+{
+"rodada": 3,
+"data": "2025-08-17",
+"mandante": "NK Varazdin",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 0,
+"id": "4625266"
+},
+{
+"rodada": 3,
+"data": "2025-08-17",
+"mandante": "HNK Hajduk Split",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 3,
+"gv": 0,
+"id": "4625267"
+},
+{
+"rodada": 4,
+"data": "2025-08-22",
+"mandante": "HNK Vukovar 1991",
+"visitante": "HNK Gorica",
+"gm": 2,
+"gv": 2,
+"id": "4704426"
+},
+{
+"rodada": 4,
+"data": "2025-08-23",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 2,
+"id": "4625272"
+},
+{
+"rodada": 4,
+"data": "2025-08-23",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Istra 1961",
+"gm": 3,
+"gv": 0,
+"id": "4625270"
+},
+{
+"rodada": 4,
+"data": "2025-08-24",
+"mandante": "NK Osijek",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 2,
+"id": "4625273"
+},
+{
+"rodada": 4,
+"data": "2025-08-24",
+"mandante": "HNK Rijeka",
+"visitante": "NK Varazdin",
+"gm": 1,
+"gv": 2,
+"id": "4625274"
+},
+{
+"rodada": 5,
+"data": "2025-08-29",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Gorica",
+"gm": 1,
+"gv": 0,
+"id": "4625279"
+},
+{
+"rodada": 5,
+"data": "2025-08-30",
+"mandante": "HNK Vukovar 1991",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 2,
+"id": "4625278"
+},
+{
+"rodada": 5,
+"data": "2025-08-30",
+"mandante": "NK Varazdin",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 2,
+"gv": 2,
+"id": "4625275"
+},
+{
+"rodada": 5,
+"data": "2025-08-31",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 1,
+"id": "4625277"
+},
+{
+"rodada": 5,
+"data": "2025-08-31",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Rijeka",
+"gm": 2,
+"gv": 2,
+"id": "4625276"
+},
+{
+"rodada": 6,
+"data": "2025-09-12",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Istra 1961",
+"gm": 2,
+"gv": 1,
+"id": "4625281"
+},
+{
+"rodada": 6,
+"data": "2025-09-13",
+"mandante": "NK Varazdin",
+"visitante": "HNK Hajduk Split",
+"gm": 2,
+"gv": 0,
+"id": "4625284"
+},
+{
+"rodada": 6,
+"data": "2025-09-13",
+"mandante": "HNK Rijeka",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "4625283"
+},
+{
+"rodada": 6,
+"data": "2025-09-14",
+"mandante": "NK Osijek",
+"visitante": "HNK Vukovar 1991",
+"gm": 4,
+"gv": 0,
+"id": "4625282"
+},
+{
+"rodada": 6,
+"data": "2025-09-14",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Gorica",
+"gm": 1,
+"gv": 2,
+"id": "4625280"
+},
+{
+"rodada": 7,
+"data": "2025-09-20",
+"mandante": "HNK Hajduk Split",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 2,
+"id": "4625285"
+},
+{
+"rodada": 7,
+"data": "2025-09-20",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Varazdin",
+"gm": 1,
+"gv": 0,
+"id": "4625286"
+},
+{
+"rodada": 7,
+"data": "2025-09-21",
+"mandante": "HNK Gorica",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 1,
+"id": "4625289"
+},
+{
+"rodada": 7,
+"data": "2025-09-21",
+"mandante": "NK Istra 1961",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 1,
+"id": "4625288"
+},
+{
+"rodada": 7,
+"data": "2025-09-22",
+"mandante": "HNK Vukovar 1991",
+"visitante": "HNK Rijeka",
+"gm": 3,
+"gv": 2,
+"id": "4625287"
+},
+{
+"rodada": 8,
+"data": "2025-09-26",
+"mandante": "NK Varazdin",
+"visitante": "HNK Vukovar 1991",
+"gm": 2,
+"gv": 1,
+"id": "4625293"
+},
+{
+"rodada": 8,
+"data": "2025-09-27",
+"mandante": "HNK Rijeka",
+"visitante": "NK Istra 1961",
+"gm": 0,
+"gv": 0,
+"id": "4625292"
+},
+{
+"rodada": 8,
+"data": "2025-09-27",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 2,
+"gv": 0,
+"id": "4625294"
+},
+{
+"rodada": 8,
+"data": "2025-09-28",
+"mandante": "HNK Gorica",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 1,
+"id": "4738724"
+},
+{
+"rodada": 8,
+"data": "2025-09-28",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 4,
+"gv": 1,
+"id": "4625290"
+},
+{
+"rodada": 9,
+"data": "2025-10-03",
+"mandante": "NK Istra 1961",
+"visitante": "NK Varazdin",
+"gm": 1,
+"gv": 0,
+"id": "4625297"
+},
+{
+"rodada": 9,
+"data": "2025-10-04",
+"mandante": "HNK Vukovar 1991",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 1,
+"id": "4625296"
+},
+{
+"rodada": 9,
+"data": "2025-10-04",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 1,
+"id": "4625299"
+},
+{
+"rodada": 9,
+"data": "2025-10-05",
+"mandante": "HNK Gorica",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 3,
+"id": "4625298"
+},
+{
+"rodada": 9,
+"data": "2025-10-05",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 2,
+"gv": 1,
+"id": "4625295"
+},
+{
+"rodada": 10,
+"data": "2025-10-17",
+"mandante": "HNK Vukovar 1991",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "4625304"
+},
+{
+"rodada": 10,
+"data": "2025-10-18",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 1,
+"id": "4625301"
+},
+{
+"rodada": 10,
+"data": "2025-10-18",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 1,
+"id": "4625300"
+},
+{
+"rodada": 10,
+"data": "2025-10-19",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 3,
+"id": "4625303"
+},
+{
+"rodada": 10,
+"data": "2025-10-19",
+"mandante": "HNK Gorica",
+"visitante": "NK Varazdin",
+"gm": 1,
+"gv": 3,
+"id": "4625302"
+},
+{
+"rodada": 11,
+"data": "2025-10-24",
+"mandante": "HNK Gorica",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 3,
+"id": "4704401"
+},
+{
+"rodada": 11,
+"data": "2025-10-25",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Istra 1961",
+"gm": 1,
+"gv": 2,
+"id": "4625306"
+},
+{
+"rodada": 11,
+"data": "2025-10-25",
+"mandante": "NK Varazdin",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 3,
+"id": "4625308"
+},
+{
+"rodada": 11,
+"data": "2025-10-27",
+"mandante": "HNK Rijeka",
+"visitante": "NK Osijek",
+"gm": 4,
+"gv": 2,
+"id": "4625309"
+},
+{
+"rodada": 11,
+"data": "2025-10-27",
+"mandante": "HNK Vukovar 1991",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "4625305"
+},
+{
+"rodada": 12,
+"data": "2025-11-01",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 2,
+"gv": 1,
+"id": "4625310"
+},
+{
+"rodada": 12,
+"data": "2025-11-01",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Vukovar 1991",
+"gm": 1,
+"gv": 1,
+"id": "4625314"
+},
+{
+"rodada": 12,
+"data": "2025-11-02",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 0,
+"id": "4625312"
+},
+{
+"rodada": 12,
+"data": "2025-11-02",
+"mandante": "NK Osijek",
+"visitante": "NK Varazdin",
+"gm": 0,
+"gv": 0,
+"id": "4625311"
+},
+{
+"rodada": 12,
+"data": "2025-11-03",
+"mandante": "HNK Gorica",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 4,
+"gv": 1,
+"id": "4625313"
+},
+{
+"rodada": 13,
+"data": "2025-11-07",
+"mandante": "HNK Gorica",
+"visitante": "HNK Vukovar 1991",
+"gm": 1,
+"gv": 1,
+"id": "4706164"
+},
+{
+"rodada": 13,
+"data": "2025-11-08",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 1,
+"id": "4625317"
+},
+{
+"rodada": 13,
+"data": "2025-11-08",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 0,
+"id": "4625318"
+},
+{
+"rodada": 13,
+"data": "2025-11-09",
+"mandante": "NK Istra 1961",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 2,
+"gv": 1,
+"id": "4625315"
+},
+{
+"rodada": 13,
+"data": "2025-11-09",
+"mandante": "NK Varazdin",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 0,
+"id": "4625319"
+},
+{
+"rodada": 14,
+"data": "2025-11-21",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Vukovar 1991",
+"gm": 4,
+"gv": 1,
+"id": "4625323"
+},
+{
+"rodada": 14,
+"data": "2025-11-22",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Varazdin",
+"gm": 3,
+"gv": 1,
+"id": "4625320"
+},
+{
+"rodada": 14,
+"data": "2025-11-22",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Hajduk Split",
+"gm": 5,
+"gv": 0,
+"id": "4625321"
+},
+{
+"rodada": 14,
+"data": "2025-11-23",
+"mandante": "NK Osijek",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "4625322"
+},
+{
+"rodada": 14,
+"data": "2025-11-23",
+"mandante": "HNK Gorica",
+"visitante": "NK Istra 1961",
+"gm": 1,
+"gv": 0,
+"id": "4625324"
+},
+{
+"rodada": 15,
+"data": "2025-11-28",
+"mandante": "HNK Vukovar 1991",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 2,
+"id": "4625327"
+},
+{
+"rodada": 15,
+"data": "2025-11-29",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Varazdin",
+"gm": 1,
+"gv": 1,
+"id": "4625329"
+},
+{
+"rodada": 15,
+"data": "2025-11-29",
+"mandante": "NK Istra 1961",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 1,
+"id": "4625326"
+},
+{
+"rodada": 15,
+"data": "2025-11-30",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 1,
+"id": "4625328"
+},
+{
+"rodada": 15,
+"data": "2025-12-01",
+"mandante": "HNK Gorica",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 2,
+"id": "4625325"
+},
+{
+"rodada": 16,
+"data": "2025-12-05",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Gorica",
+"gm": 2,
+"gv": 1,
+"id": "4625336"
+},
+{
+"rodada": 16,
+"data": "2025-12-06",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 1,
+"id": "4625332"
+},
+{
+"rodada": 16,
+"data": "2025-12-06",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Vukovar 1991",
+"gm": 3,
+"gv": 1,
+"id": "4625334"
+},
+{
+"rodada": 16,
+"data": "2025-12-07",
+"mandante": "NK Varazdin",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 4,
+"gv": 2,
+"id": "4625333"
+},
+{
+"rodada": 16,
+"data": "2025-12-07",
+"mandante": "NK Osijek",
+"visitante": "NK Istra 1961",
+"gm": 1,
+"gv": 5,
+"id": "4625335"
+},
+{
+"rodada": 17,
+"data": "2025-12-12",
+"mandante": "HNK Vukovar 1991",
+"visitante": "NK Varazdin",
+"gm": 2,
+"gv": 0,
+"id": "4625340"
+},
+{
+"rodada": 17,
+"data": "2025-12-13",
+"mandante": "NK Osijek",
+"visitante": "HNK Gorica",
+"gm": 1,
+"gv": 1,
+"id": "4625291"
+},
+{
+"rodada": 17,
+"data": "2025-12-13",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 3,
+"id": "4625341"
+},
+{
+"rodada": 17,
+"data": "2025-12-14",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 2,
+"gv": 5,
+"id": "4625337"
+},
+{
+"rodada": 17,
+"data": "2026-01-20",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 2,
+"id": "4625339"
+},
+{
+"rodada": 18,
+"data": "2025-12-19",
+"mandante": "NK Varazdin",
+"visitante": "NK Istra 1961",
+"gm": 1,
+"gv": 3,
+"id": "4625344"
+},
+{
+"rodada": 18,
+"data": "2025-12-20",
+"mandante": "NK Osijek",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 0,
+"gv": 0,
+"id": "4625346"
+},
+{
+"rodada": 18,
+"data": "2025-12-20",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 2,
+"gv": 0,
+"id": "4625342"
+},
+{
+"rodada": 18,
+"data": "2025-12-21",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Vukovar 1991",
+"gm": 2,
+"gv": 1,
+"id": "4625343"
+},
+{
+"rodada": 18,
+"data": "2025-12-21",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Gorica",
+"gm": 1,
+"gv": 0,
+"id": "4625345"
+},
+{
+"rodada": 19,
+"data": "2026-01-24",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Vukovar 1991",
+"gm": 2,
+"gv": 1,
+"id": "4625351"
+},
+{
+"rodada": 19,
+"data": "2026-01-24",
+"mandante": "HNK Rijeka",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 2,
+"id": "4625348"
+},
+{
+"rodada": 19,
+"data": "2026-01-25",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Istra 1961",
+"gm": 1,
+"gv": 2,
+"id": "4625350"
+},
+{
+"rodada": 19,
+"data": "2026-01-25",
+"mandante": "NK Osijek",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 3,
+"id": "4625347"
+},
+{
+"rodada": 19,
+"data": "2026-01-26",
+"mandante": "HNK Gorica",
+"visitante": "NK Varazdin",
+"gm": 1,
+"gv": 2,
+"id": "4810590"
+},
+{
+"rodada": 20,
+"data": "2026-01-30",
+"mandante": "NK Istra 1961",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "4625353"
+},
+{
+"rodada": 20,
+"data": "2026-01-31",
+"mandante": "HNK Gorica",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 0,
+"id": "4625354"
+},
+{
+"rodada": 20,
+"data": "2026-01-31",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Varazdin",
+"gm": 0,
+"gv": 2,
+"id": "4625355"
+},
+{
+"rodada": 20,
+"data": "2026-02-01",
+"mandante": "NK Osijek",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 0,
+"id": "4625356"
+},
+{
+"rodada": 20,
+"data": "2026-02-02",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Vukovar 1991",
+"gm": 3,
+"gv": 1,
+"id": "4625352"
+},
+{
+"rodada": 21,
+"data": "2026-02-06",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Gorica",
+"gm": 3,
+"gv": 0,
+"id": "4625360"
+},
+{
+"rodada": 21,
+"data": "2026-02-07",
+"mandante": "HNK Vukovar 1991",
+"visitante": "NK Istra 1961",
+"gm": 3,
+"gv": 2,
+"id": "4625361"
+},
+{
+"rodada": 21,
+"data": "2026-02-07",
+"mandante": "HNK Hajduk Split",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 0,
+"id": "4625359"
+},
+{
+"rodada": 21,
+"data": "2026-02-08",
+"mandante": "NK Varazdin",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 1,
+"id": "4625358"
+},
+{
+"rodada": 21,
+"data": "2026-02-08",
+"mandante": "HNK Rijeka",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 0,
+"id": "4625357"
+},
+{
+"rodada": 22,
+"data": "2026-02-13",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 2,
+"gv": 0,
+"id": "4625364"
+},
+{
+"rodada": 22,
+"data": "2026-02-14",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Istra 1961",
+"gm": 4,
+"gv": 0,
+"id": "4625362"
+},
+{
+"rodada": 22,
+"data": "2026-02-14",
+"mandante": "HNK Rijeka",
+"visitante": "NK Varazdin",
+"gm": 3,
+"gv": 1,
+"id": "4625366"
+},
+{
+"rodada": 22,
+"data": "2026-02-15",
+"mandante": "HNK Gorica",
+"visitante": "HNK Vukovar 1991",
+"gm": 0,
+"gv": 0,
+"id": "4625363"
+},
+{
+"rodada": 22,
+"data": "2026-02-15",
+"mandante": "NK Osijek",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 2,
+"id": "4625365"
+},
+{
+"rodada": 23,
+"data": "2026-02-20",
+"mandante": "HNK Vukovar 1991",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 2,
+"id": "4625388"
+},
+{
+"rodada": 23,
+"data": "2026-02-21",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Gorica",
+"gm": 0,
+"gv": 2,
+"id": "4625389"
+},
+{
+"rodada": 23,
+"data": "2026-02-21",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Osijek",
+"gm": 3,
+"gv": 1,
+"id": "4625387"
+},
+{
+"rodada": 23,
+"data": "2026-02-22",
+"mandante": "NK Varazdin",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 4,
+"id": "4625385"
+},
+{
+"rodada": 23,
+"data": "2026-02-22",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 0,
+"id": "4625386"
+},
+{
+"rodada": 24,
+"data": "2026-02-27",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Istra 1961",
+"gm": 1,
+"gv": 0,
+"id": "4625392"
+},
+{
+"rodada": 24,
+"data": "2026-02-28",
+"mandante": "NK Osijek",
+"visitante": "HNK Vukovar 1991",
+"gm": 2,
+"gv": 0,
+"id": "4625393"
+},
+{
+"rodada": 24,
+"data": "2026-02-28",
+"mandante": "NK Varazdin",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 1,
+"id": "4625395"
+},
+{
+"rodada": 24,
+"data": "2026-03-01",
+"mandante": "HNK Rijeka",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 2,
+"gv": 0,
+"id": "4625394"
+},
+{
+"rodada": 24,
+"data": "2026-03-01",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Gorica",
+"gm": 4,
+"gv": 2,
+"id": "4625391"
+},
+{
+"rodada": 25,
+"data": "2026-03-06",
+"mandante": "NK Istra 1961",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 1,
+"id": "4625400"
+},
+{
+"rodada": 25,
+"data": "2026-03-07",
+"mandante": "HNK Gorica",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 2,
+"id": "4625401"
+},
+{
+"rodada": 25,
+"data": "2026-03-07",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Varazdin",
+"gm": 1,
+"gv": 1,
+"id": "4625398"
+},
+{
+"rodada": 25,
+"data": "2026-03-08",
+"mandante": "HNK Hajduk Split",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 3,
+"id": "4625397"
+},
+{
+"rodada": 25,
+"data": "2026-03-08",
+"mandante": "HNK Vukovar 1991",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 1,
+"id": "4625399"
+},
+{
+"rodada": 26,
+"data": "2026-03-13",
+"mandante": "NK Varazdin",
+"visitante": "HNK Vukovar 1991",
+"gm": 2,
+"gv": 0,
+"id": "4625405"
+},
+{
+"rodada": 26,
+"data": "2026-03-14",
+"mandante": "NK Osijek",
+"visitante": "HNK Gorica",
+"gm": 0,
+"gv": 0,
+"id": "4625403"
+},
+{
+"rodada": 26,
+"data": "2026-03-14",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 4,
+"gv": 2,
+"id": "4625402"
+},
+{
+"rodada": 26,
+"data": "2026-03-15",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 2,
+"gv": 1,
+"id": "4625406"
+},
+{
+"rodada": 26,
+"data": "2026-03-15",
+"mandante": "HNK Rijeka",
+"visitante": "NK Istra 1961",
+"gm": 0,
+"gv": 2,
+"id": "4625404"
+},
+{
+"rodada": 27,
+"data": "2026-03-20",
+"mandante": "NK Istra 1961",
+"visitante": "NK Varazdin",
+"gm": 2,
+"gv": 1,
+"id": "4625409"
+},
+{
+"rodada": 27,
+"data": "2026-03-21",
+"mandante": "HNK Vukovar 1991",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 6,
+"id": "4625408"
+},
+{
+"rodada": 27,
+"data": "2026-03-21",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 5,
+"id": "4625407"
+},
+{
+"rodada": 27,
+"data": "2026-03-22",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 0,
+"id": "4625411"
+},
+{
+"rodada": 27,
+"data": "2026-03-22",
+"mandante": "HNK Gorica",
+"visitante": "HNK Rijeka",
+"gm": 4,
+"gv": 0,
+"id": "4625410"
+},
+{
+"rodada": 28,
+"data": "2026-04-03",
+"mandante": "NK Varazdin",
+"visitante": "HNK Gorica",
+"gm": 1,
+"gv": 1,
+"id": "4810589"
+},
+{
+"rodada": 28,
+"data": "2026-04-04",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Osijek",
+"gm": 7,
+"gv": 0,
+"id": "4625412"
+},
+{
+"rodada": 28,
+"data": "2026-04-04",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 2,
+"id": "4625413"
+},
+{
+"rodada": 28,
+"data": "2026-04-07",
+"mandante": "HNK Vukovar 1991",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "4625416"
+},
+{
+"rodada": 28,
+"data": "2026-04-07",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 3,
+"id": "4625415"
+},
+{
+"rodada": 29,
+"data": "2026-04-11",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Istra 1961",
+"gm": 2,
+"gv": 0,
+"id": "4625418"
+},
+{
+"rodada": 29,
+"data": "2026-04-12",
+"mandante": "NK Varazdin",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 1,
+"id": "4625420"
+},
+{
+"rodada": 29,
+"data": "2026-04-12",
+"mandante": "HNK Rijeka",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 2,
+"id": "4625421"
+},
+{
+"rodada": 29,
+"data": "2026-04-12",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Gorica",
+"gm": 1,
+"gv": 0,
+"id": "4625419"
+},
+{
+"rodada": 29,
+"data": "2026-04-13",
+"mandante": "HNK Vukovar 1991",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 4,
+"id": "4625417"
+},
+{
+"rodada": 30,
+"data": "2026-04-17",
+"mandante": "HNK Gorica",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 0,
+"gv": 2,
+"id": "4625425"
+},
+{
+"rodada": 30,
+"data": "2026-04-17",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Hajduk Split",
+"gm": 2,
+"gv": 2,
+"id": "4625424"
+},
+{
+"rodada": 30,
+"data": "2026-04-17",
+"mandante": "NK Osijek",
+"visitante": "NK Varazdin",
+"gm": 0,
+"gv": 2,
+"id": "4625423"
+},
+{
+"rodada": 30,
+"data": "2026-04-18",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 2,
+"gv": 2,
+"id": "4625422"
+},
+{
+"rodada": 30,
+"data": "2026-04-18",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Vukovar 1991",
+"gm": 1,
+"gv": 2,
+"id": "4625426"
+},
+{
+"rodada": 31,
+"data": "2026-04-21",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 1,
+"id": "4625429"
+},
+{
+"rodada": 31,
+"data": "2026-04-21",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 1,
+"id": "4625430"
+},
+{
+"rodada": 31,
+"data": "2026-04-22",
+"mandante": "HNK Vukovar 1991",
+"visitante": "HNK Gorica",
+"gm": 1,
+"gv": 2,
+"id": "4625428"
+},
+{
+"rodada": 31,
+"data": "2026-04-22",
+"mandante": "NK Varazdin",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 0,
+"id": "4625431"
+},
+{
+"rodada": 31,
+"data": "2026-04-22",
+"mandante": "NK Istra 1961",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 2,
+"id": "4625427"
+},
+{
+"rodada": 32,
+"data": "2026-04-25",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Vukovar 1991",
+"gm": 2,
+"gv": 2,
+"id": "4625435"
+},
+{
+"rodada": 32,
+"data": "2026-04-25",
+"mandante": "NK Osijek",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 0,
+"gv": 0,
+"id": "4625434"
+},
+{
+"rodada": 32,
+"data": "2026-04-26",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 0,
+"id": "4625433"
+},
+{
+"rodada": 32,
+"data": "2026-04-26",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Varazdin",
+"gm": 2,
+"gv": 1,
+"id": "4625432"
+},
+{
+"rodada": 32,
+"data": "2026-04-27",
+"mandante": "HNK Gorica",
+"visitante": "NK Istra 1961",
+"gm": 1,
+"gv": 0,
+"id": "4625436"
+},
+{
+"rodada": 33,
+"data": "2026-05-02",
+"mandante": "HNK Gorica",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 2,
+"id": "4625437"
+},
+{
+"rodada": 33,
+"data": "2026-05-02",
+"mandante": "HNK Vukovar 1991",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 0,
+"id": "4625439"
+},
+{
+"rodada": 33,
+"data": "2026-05-03",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 3,
+"id": "4625440"
+},
+{
+"rodada": 33,
+"data": "2026-05-03",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Varazdin",
+"gm": 3,
+"gv": 1,
+"id": "4625441"
+},
+{
+"rodada": 33,
+"data": "2026-05-04",
+"mandante": "NK Istra 1961",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 3,
+"gv": 1,
+"id": "4625438"
+},
+{
+"rodada": 34,
+"data": "2026-05-08",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Vukovar 1991",
+"gm": 3,
+"gv": 0,
+"id": "4625444"
+},
+{
+"rodada": 34,
+"data": "2026-05-09",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Hajduk Split",
+"gm": 2,
+"gv": 0,
+"id": "4625442"
+},
+{
+"rodada": 34,
+"data": "2026-05-09",
+"mandante": "NK Varazdin",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "4625443"
+},
+{
+"rodada": 34,
+"data": "2026-05-10",
+"mandante": "NK Osijek",
+"visitante": "NK Istra 1961",
+"gm": 0,
+"gv": 1,
+"id": "4625445"
+},
+{
+"rodada": 34,
+"data": "2026-05-10",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Gorica",
+"gm": 1,
+"gv": 0,
+"id": "4625446"
+},
+{
+"rodada": 35,
+"data": "2026-05-15",
+"mandante": "HNK Vukovar 1991",
+"visitante": "NK Varazdin",
+"gm": 0,
+"gv": 2,
+"id": "4625450"
+},
+{
+"rodada": 35,
+"data": "2026-05-16",
+"mandante": "HNK Gorica",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 0,
+"id": "4625448"
+},
+{
+"rodada": 35,
+"data": "2026-05-16",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 1,
+"id": "4625451"
+},
+{
+"rodada": 35,
+"data": "2026-05-17",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 4,
+"id": "4625447"
+},
+{
+"rodada": 35,
+"data": "2026-05-17",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 0,
+"id": "4625449"
+},
+{
+"rodada": 36,
+"data": "2026-05-22",
+"mandante": "NK Osijek",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 0,
+"id": "4625456"
+},
+{
+"rodada": 36,
+"data": "2026-05-22",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Vukovar 1991",
+"gm": 6,
+"gv": 3,
+"id": "4625453"
+},
+{
+"rodada": 36,
+"data": "2026-05-23",
+"mandante": "NK Varazdin",
+"visitante": "NK Istra 1961",
+"gm": 2,
+"gv": 0,
+"id": "4625454"
+},
+{
+"rodada": 36,
+"data": "2026-05-23",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Gorica",
+"gm": 2,
+"gv": 0,
+"id": "4625455"
+},
+{
+"rodada": 36,
+"data": "2026-05-23",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 0,
+"gv": 0,
+"id": "4625452"
+}
+]
+}

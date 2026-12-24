@@ -1,0 +1,1458 @@
+[
+{
+"id": "66556",
+"data": "2007-04-06",
+"gm": 1,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "66557",
+"data": "2007-04-06",
+"gm": 1,
+"gv": 0,
+"m": "IF Brommapojkarna",
+"v": "Djurgårdens IF"
+},
+{
+"id": "66558",
+"data": "2007-04-07",
+"gm": 1,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Malmö FF"
+},
+{
+"id": "66559",
+"data": "2007-04-09",
+"gm": 0,
+"gv": 1,
+"m": "AIK",
+"v": "Kalmar FF"
+},
+{
+"id": "66560",
+"data": "2007-04-09",
+"gm": 0,
+"gv": 0,
+"m": "Gefle IF",
+"v": "Örebro SK"
+},
+{
+"id": "66561",
+"data": "2007-04-09",
+"gm": 2,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "66562",
+"data": "2007-04-10",
+"gm": 1,
+"gv": 1,
+"m": "GAIS",
+"v": "Hammarby IF"
+},
+{
+"id": "66563",
+"data": "2007-04-14",
+"gm": 3,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "66564",
+"data": "2007-04-15",
+"gm": 2,
+"gv": 2,
+"m": "Kalmar FF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "66565",
+"data": "2007-04-16",
+"gm": 2,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Halmstads BK"
+},
+{
+"id": "66566",
+"data": "2007-04-16",
+"gm": 3,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "Gefle IF"
+},
+{
+"id": "66567",
+"data": "2007-04-16",
+"gm": 1,
+"gv": 0,
+"m": "Malmö FF",
+"v": "GAIS"
+},
+{
+"id": "66568",
+"data": "2007-04-17",
+"gm": 1,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "AIK"
+},
+{
+"id": "66569",
+"data": "2007-04-17",
+"gm": 1,
+"gv": 1,
+"m": "Örebro SK",
+"v": "IF Elfsborg"
+},
+{
+"id": "68151",
+"data": "2007-04-21",
+"gm": 3,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "68152",
+"data": "2007-04-22",
+"gm": 2,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "Kalmar FF"
+},
+{
+"id": "68153",
+"data": "2007-04-22",
+"gm": 2,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "Malmö FF"
+},
+{
+"id": "68154",
+"data": "2007-04-23",
+"gm": 1,
+"gv": 1,
+"m": "GAIS",
+"v": "Örebro SK"
+},
+{
+"id": "68155",
+"data": "2007-04-23",
+"gm": 1,
+"gv": 2,
+"m": "IF Brommapojkarna",
+"v": "IFK Göteborg"
+},
+{
+"id": "68156",
+"data": "2007-04-23",
+"gm": 1,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Gefle IF"
+},
+{
+"id": "68157",
+"data": "2007-04-24",
+"gm": 1,
+"gv": 0,
+"m": "AIK",
+"v": "Hammarby IF"
+},
+{
+"id": "68165",
+"data": "2007-04-28",
+"gm": 4,
+"gv": 0,
+"m": "Malmö FF",
+"v": "AIK"
+},
+{
+"id": "68166",
+"data": "2007-04-29",
+"gm": 4,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "68167",
+"data": "2007-04-29",
+"gm": 1,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "68168",
+"data": "2007-04-30",
+"gm": 2,
+"gv": 0,
+"m": "Örebro SK",
+"v": "Trelleborgs FF"
+},
+{
+"id": "68169",
+"data": "2007-04-30",
+"gm": 1,
+"gv": 0,
+"m": "Gefle IF",
+"v": "GAIS"
+},
+{
+"id": "68170",
+"data": "2007-04-30",
+"gm": 1,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Halmstads BK"
+},
+{
+"id": "68171",
+"data": "2007-05-01",
+"gm": 0,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "68172",
+"data": "2007-05-05",
+"gm": 0,
+"gv": 1,
+"m": "AIK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "68173",
+"data": "2007-05-06",
+"gm": 2,
+"gv": 1,
+"m": "Gefle IF",
+"v": "Kalmar FF"
+},
+{
+"id": "68174",
+"data": "2007-05-06",
+"gm": 3,
+"gv": 3,
+"m": "Trelleborgs FF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "68175",
+"data": "2007-05-07",
+"gm": 2,
+"gv": 1,
+"m": "GAIS",
+"v": "Halmstads BK"
+},
+{
+"id": "68176",
+"data": "2007-05-07",
+"gm": 2,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "Djurgårdens IF"
+},
+{
+"id": "68177",
+"data": "2007-05-07",
+"gm": 0,
+"gv": 4,
+"m": "Örebro SK",
+"v": "IFK Göteborg"
+},
+{
+"id": "68178",
+"data": "2007-05-08",
+"gm": 1,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Hammarby IF"
+},
+{
+"id": "68473",
+"data": "2007-05-12",
+"gm": 0,
+"gv": 2,
+"m": "IF Brommapojkarna",
+"v": "AIK"
+},
+{
+"id": "68474",
+"data": "2007-05-13",
+"gm": 1,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "Örebro SK"
+},
+{
+"id": "68475",
+"data": "2007-05-13",
+"gm": 2,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "IF Elfsborg"
+},
+{
+"id": "68476",
+"data": "2007-05-14",
+"gm": 0,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "GAIS"
+},
+{
+"id": "68477",
+"data": "2007-05-14",
+"gm": 1,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "Trelleborgs FF"
+},
+{
+"id": "68478",
+"data": "2007-05-14",
+"gm": 2,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Gefle IF"
+},
+{
+"id": "68479",
+"data": "2007-05-15",
+"gm": 0,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "Malmö FF"
+},
+{
+"id": "68480",
+"data": "2007-05-20",
+"gm": 1,
+"gv": 0,
+"m": "Gefle IF",
+"v": "Hammarby IF"
+},
+{
+"id": "68481",
+"data": "2007-05-20",
+"gm": 1,
+"gv": 1,
+"m": "Örebro SK",
+"v": "Malmö FF"
+},
+{
+"id": "68482",
+"data": "2007-05-21",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "Halmstads BK"
+},
+{
+"id": "68483",
+"data": "2007-05-21",
+"gm": 0,
+"gv": 3,
+"m": "GAIS",
+"v": "Kalmar FF"
+},
+{
+"id": "68484",
+"data": "2007-05-21",
+"gm": 0,
+"gv": 3,
+"m": "Trelleborgs FF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "68485",
+"data": "2007-05-22",
+"gm": 1,
+"gv": 1,
+"m": "IF Brommapojkarna",
+"v": "Helsingborgs IF"
+},
+{
+"id": "68486",
+"data": "2007-05-22",
+"gm": 3,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "IFK Göteborg"
+},
+{
+"id": "68487",
+"data": "2007-05-26",
+"gm": 0,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "68488",
+"data": "2007-05-27",
+"gm": 0,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "68489",
+"data": "2007-05-27",
+"gm": 1,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Gefle IF"
+},
+{
+"id": "68490",
+"data": "2007-05-28",
+"gm": 1,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "68491",
+"data": "2007-05-28",
+"gm": 4,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "Örebro SK"
+},
+{
+"id": "68492",
+"data": "2007-05-28",
+"gm": 1,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "GAIS"
+},
+{
+"id": "68493",
+"data": "2007-05-28",
+"gm": 3,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "AIK"
+},
+{
+"id": "68494",
+"data": "2007-06-10",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "Örebro SK"
+},
+{
+"id": "68495",
+"data": "2007-06-11",
+"gm": 2,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "Hammarby IF"
+},
+{
+"id": "68496",
+"data": "2007-06-11",
+"gm": 0,
+"gv": 1,
+"m": "IF Brommapojkarna",
+"v": "Malmö FF"
+},
+{
+"id": "68497",
+"data": "2007-06-11",
+"gm": 3,
+"gv": 2,
+"m": "Trelleborgs FF",
+"v": "Gefle IF"
+},
+{
+"id": "68498",
+"data": "2007-06-12",
+"gm": 2,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "68499",
+"data": "2007-06-12",
+"gm": 2,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "68500",
+"data": "2007-06-14",
+"gm": 2,
+"gv": 1,
+"m": "GAIS",
+"v": "IF Elfsborg"
+},
+{
+"id": "68501",
+"data": "2007-06-14",
+"gm": 1,
+"gv": 2,
+"m": "Malmö FF",
+"v": "Halmstads BK"
+},
+{
+"id": "68502",
+"data": "2007-06-17",
+"gm": 3,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "Kalmar FF"
+},
+{
+"id": "68503",
+"data": "2007-06-17",
+"gm": 4,
+"gv": 0,
+"m": "Örebro SK",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "68504",
+"data": "2007-06-18",
+"gm": 0,
+"gv": 0,
+"m": "Gefle IF",
+"v": "AIK"
+},
+{
+"id": "68505",
+"data": "2007-06-18",
+"gm": 1,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "GAIS"
+},
+{
+"id": "68506",
+"data": "2007-06-18",
+"gm": 2,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Trelleborgs FF"
+},
+{
+"id": "68507",
+"data": "2007-06-19",
+"gm": 2,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "68508",
+"data": "2007-06-24",
+"gm": 2,
+"gv": 0,
+"m": "Gefle IF",
+"v": "Halmstads BK"
+},
+{
+"id": "68509",
+"data": "2007-06-24",
+"gm": 3,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "68510",
+"data": "2007-06-25",
+"gm": 1,
+"gv": 1,
+"m": "GAIS",
+"v": "AIK"
+},
+{
+"id": "68511",
+"data": "2007-06-25",
+"gm": 2,
+"gv": 3,
+"m": "Trelleborgs FF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "68512",
+"data": "2007-06-25",
+"gm": 0,
+"gv": 0,
+"m": "Örebro SK",
+"v": "Djurgårdens IF"
+},
+{
+"id": "68513",
+"data": "2007-06-26",
+"gm": 1,
+"gv": 2,
+"m": "Malmö FF",
+"v": "Kalmar FF"
+},
+{
+"id": "68514",
+"data": "2007-06-27",
+"gm": 3,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "68515",
+"data": "2007-07-01",
+"gm": 3,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "IF Elfsborg"
+},
+{
+"id": "68516",
+"data": "2007-07-01",
+"gm": 1,
+"gv": 0,
+"m": "IF Brommapojkarna",
+"v": "GAIS"
+},
+{
+"id": "68517",
+"data": "2007-07-02",
+"gm": 2,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "Gefle IF"
+},
+{
+"id": "68518",
+"data": "2007-07-02",
+"gm": 1,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "Malmö FF"
+},
+{
+"id": "68519",
+"data": "2007-07-02",
+"gm": 2,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "Örebro SK"
+},
+{
+"id": "68520",
+"data": "2007-07-03",
+"gm": 2,
+"gv": 0,
+"m": "AIK",
+"v": "Trelleborgs FF"
+},
+{
+"id": "68521",
+"data": "2007-07-04",
+"gm": 4,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "Hammarby IF"
+},
+{
+"id": "73430",
+"data": "2007-07-07",
+"gm": 1,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Malmö FF"
+},
+{
+"id": "73431",
+"data": "2007-07-08",
+"gm": 0,
+"gv": 3,
+"m": "Örebro SK",
+"v": "Halmstads BK"
+},
+{
+"id": "73432",
+"data": "2007-07-09",
+"gm": 3,
+"gv": 1,
+"m": "GAIS",
+"v": "Trelleborgs FF"
+},
+{
+"id": "73433",
+"data": "2007-07-09",
+"gm": 1,
+"gv": 1,
+"m": "Gefle IF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "73434",
+"data": "2007-07-09",
+"gm": 0,
+"gv": 1,
+"m": "AIK",
+"v": "IF Elfsborg"
+},
+{
+"id": "73435",
+"data": "2007-07-10",
+"gm": 0,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Helsingborgs IF"
+},
+{
+"id": "73436",
+"data": "2007-07-11",
+"gm": 2,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "Hammarby IF"
+},
+{
+"id": "73437",
+"data": "2007-07-12",
+"gm": 2,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "AIK"
+},
+{
+"id": "73438",
+"data": "2007-07-14",
+"gm": 0,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "GAIS"
+},
+{
+"id": "73439",
+"data": "2007-07-15",
+"gm": 2,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "73440",
+"data": "2007-07-16",
+"gm": 3,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "Örebro SK"
+},
+{
+"id": "73441",
+"data": "2007-07-16",
+"gm": 2,
+"gv": 1,
+"m": "IF Brommapojkarna",
+"v": "Gefle IF"
+},
+{
+"id": "73442",
+"data": "2007-07-17",
+"gm": 1,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "73443",
+"data": "2007-07-18",
+"gm": 1,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "Kalmar FF"
+},
+{
+"id": "80710",
+"data": "2007-07-21",
+"gm": 2,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "80711",
+"data": "2007-07-23",
+"gm": 0,
+"gv": 3,
+"m": "IF Brommapojkarna",
+"v": "Trelleborgs FF"
+},
+{
+"id": "80712",
+"data": "2007-07-23",
+"gm": 2,
+"gv": 3,
+"m": "Helsingborgs IF",
+"v": "AIK"
+},
+{
+"id": "80713",
+"data": "2007-07-30",
+"gm": 0,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "Gefle IF"
+},
+{
+"id": "80714",
+"data": "2007-07-30",
+"gm": 2,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "GAIS"
+},
+{
+"id": "80715",
+"data": "2007-07-31",
+"gm": 2,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Örebro SK"
+},
+{
+"id": "80716",
+"data": "2007-08-01",
+"gm": 1,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "Malmö FF"
+},
+{
+"id": "80717",
+"data": "2007-08-04",
+"gm": 2,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "Kalmar FF"
+},
+{
+"id": "80718",
+"data": "2007-08-05",
+"gm": 1,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "Halmstads BK"
+},
+{
+"id": "80719",
+"data": "2007-08-05",
+"gm": 3,
+"gv": 1,
+"m": "Örebro SK",
+"v": "Hammarby IF"
+},
+{
+"id": "80720",
+"data": "2007-08-06",
+"gm": 0,
+"gv": 2,
+"m": "Gefle IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "80721",
+"data": "2007-08-06",
+"gm": 1,
+"gv": 1,
+"m": "GAIS",
+"v": "Djurgårdens IF"
+},
+{
+"id": "80722",
+"data": "2007-08-06",
+"gm": 3,
+"gv": 0,
+"m": "AIK",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "80723",
+"data": "2007-08-07",
+"gm": 1,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "68562",
+"data": "2007-05-17",
+"gm": 1,
+"gv": 2,
+"m": "Trelleborgs FF",
+"v": "IF Elfsborg"
+},
+{
+"id": "68563",
+"data": "2007-08-12",
+"gm": 1,
+"gv": 0,
+"m": "AIK",
+"v": "Gefle IF"
+},
+{
+"id": "68564",
+"data": "2007-08-12",
+"gm": 0,
+"gv": 3,
+"m": "GAIS",
+"v": "Helsingborgs IF"
+},
+{
+"id": "68565",
+"data": "2007-08-12",
+"gm": 0,
+"gv": 5,
+"m": "Kalmar FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "68566",
+"data": "2007-08-13",
+"gm": 1,
+"gv": 3,
+"m": "Halmstads BK",
+"v": "Malmö FF"
+},
+{
+"id": "68567",
+"data": "2007-08-13",
+"gm": 3,
+"gv": 1,
+"m": "IF Brommapojkarna",
+"v": "Örebro SK"
+},
+{
+"id": "68568",
+"data": "2007-08-13",
+"gm": 1,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Hammarby IF"
+},
+{
+"id": "81952",
+"data": "2007-08-16",
+"gm": 1,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Djurgårdens IF"
+},
+{
+"id": "81953",
+"data": "2007-08-18",
+"gm": 5,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "GAIS"
+},
+{
+"id": "81954",
+"data": "2007-08-18",
+"gm": 2,
+"gv": 0,
+"m": "Malmö FF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "81955",
+"data": "2007-08-19",
+"gm": 1,
+"gv": 0,
+"m": "Gefle IF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "81956",
+"data": "2007-08-19",
+"gm": 5,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Kalmar FF"
+},
+{
+"id": "81957",
+"data": "2007-08-19",
+"gm": 1,
+"gv": 4,
+"m": "Örebro SK",
+"v": "AIK"
+},
+{
+"id": "81958",
+"data": "2007-08-19",
+"gm": 0,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Halmstads BK"
+},
+{
+"id": "82713",
+"data": "2007-08-25",
+"gm": 0,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Helsingborgs IF"
+},
+{
+"id": "82714",
+"data": "2007-08-25",
+"gm": 0,
+"gv": 2,
+"m": "IF Brommapojkarna",
+"v": "Hammarby IF"
+},
+{
+"id": "82715",
+"data": "2007-08-26",
+"gm": 3,
+"gv": 1,
+"m": "AIK",
+"v": "Malmö FF"
+},
+{
+"id": "82716",
+"data": "2007-08-26",
+"gm": 0,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "Örebro SK"
+},
+{
+"id": "82717",
+"data": "2007-08-27",
+"gm": 1,
+"gv": 0,
+"m": "GAIS",
+"v": "Gefle IF"
+},
+{
+"id": "82718",
+"data": "2007-08-27",
+"gm": 1,
+"gv": 3,
+"m": "Djurgårdens IF",
+"v": "Kalmar FF"
+},
+{
+"id": "82719",
+"data": "2007-08-28",
+"gm": 1,
+"gv": 3,
+"m": "Halmstads BK",
+"v": "IFK Göteborg"
+},
+{
+"id": "83553",
+"data": "2007-09-01",
+"gm": 0,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "83554",
+"data": "2007-09-02",
+"gm": 0,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "83555",
+"data": "2007-09-02",
+"gm": 3,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "Halmstads BK"
+},
+{
+"id": "83556",
+"data": "2007-09-03",
+"gm": 2,
+"gv": 2,
+"m": "Gefle IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "83557",
+"data": "2007-09-03",
+"gm": 1,
+"gv": 4,
+"m": "Helsingborgs IF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "83558",
+"data": "2007-09-03",
+"gm": 2,
+"gv": 1,
+"m": "Örebro SK",
+"v": "GAIS"
+},
+{
+"id": "83559",
+"data": "2007-09-03",
+"gm": 1,
+"gv": 2,
+"m": "Hammarby IF",
+"v": "AIK"
+},
+{
+"id": "84673",
+"data": "2007-09-15",
+"gm": 4,
+"gv": 3,
+"m": "Hammarby IF",
+"v": "Gefle IF"
+},
+{
+"id": "84674",
+"data": "2007-09-15",
+"gm": 2,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "IF Elfsborg"
+},
+{
+"id": "84675",
+"data": "2007-09-16",
+"gm": 2,
+"gv": 2,
+"m": "Kalmar FF",
+"v": "GAIS"
+},
+{
+"id": "84676",
+"data": "2007-09-16",
+"gm": 1,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "84677",
+"data": "2007-09-16",
+"gm": 2,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "AIK"
+},
+{
+"id": "84678",
+"data": "2007-09-17",
+"gm": 1,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "84679",
+"data": "2007-09-17",
+"gm": 1,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Örebro SK"
+},
+{
+"id": "85364",
+"data": "2007-09-22",
+"gm": 1,
+"gv": 1,
+"m": "IF Brommapojkarna",
+"v": "Halmstads BK"
+},
+{
+"id": "85365",
+"data": "2007-09-23",
+"gm": 1,
+"gv": 3,
+"m": "Trelleborgs FF",
+"v": "Kalmar FF"
+},
+{
+"id": "85366",
+"data": "2007-09-24",
+"gm": 2,
+"gv": 1,
+"m": "Gefle IF",
+"v": "Malmö FF"
+},
+{
+"id": "85367",
+"data": "2007-09-24",
+"gm": 4,
+"gv": 3,
+"m": "Örebro SK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "85368",
+"data": "2007-09-24",
+"gm": 1,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "Hammarby IF"
+},
+{
+"id": "85369",
+"data": "2007-09-24",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "Djurgårdens IF"
+},
+{
+"id": "85370",
+"data": "2007-09-25",
+"gm": 0,
+"gv": 1,
+"m": "GAIS",
+"v": "IFK Göteborg"
+},
+{
+"id": "85371",
+"data": "2007-09-29",
+"gm": 4,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "Örebro SK"
+},
+{
+"id": "85372",
+"data": "2007-09-29",
+"gm": 1,
+"gv": 1,
+"m": "IF Brommapojkarna",
+"v": "IF Elfsborg"
+},
+{
+"id": "85373",
+"data": "2007-09-30",
+"gm": 0,
+"gv": 0,
+"m": "AIK",
+"v": "GAIS"
+},
+{
+"id": "85374",
+"data": "2007-09-30",
+"gm": 0,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "Gefle IF"
+},
+{
+"id": "85375",
+"data": "2007-09-30",
+"gm": 1,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "85376",
+"data": "2007-10-01",
+"gm": 3,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Hammarby IF"
+},
+{
+"id": "85377",
+"data": "2007-10-01",
+"gm": 2,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "Malmö FF"
+},
+{
+"id": "85396",
+"data": "2007-10-06",
+"gm": 0,
+"gv": 2,
+"m": "Malmö FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "85397",
+"data": "2007-10-07",
+"gm": 2,
+"gv": 1,
+"m": "GAIS",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "85398",
+"data": "2007-10-07",
+"gm": 0,
+"gv": 2,
+"m": "Gefle IF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "85399",
+"data": "2007-10-07",
+"gm": 0,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "AIK"
+},
+{
+"id": "85400",
+"data": "2007-10-08",
+"gm": 1,
+"gv": 3,
+"m": "Örebro SK",
+"v": "Kalmar FF"
+},
+{
+"id": "85401",
+"data": "2007-10-08",
+"gm": 0,
+"gv": 2,
+"m": "Hammarby IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "85402",
+"data": "2007-10-08",
+"gm": 1,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Halmstads BK"
+},
+{
+"id": "85403",
+"data": "2007-10-20",
+"gm": 0,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "Örebro SK"
+},
+{
+"id": "85404",
+"data": "2007-10-21",
+"gm": 4,
+"gv": 0,
+"m": "Gefle IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "85405",
+"data": "2007-10-21",
+"gm": 1,
+"gv": 2,
+"m": "IF Brommapojkarna",
+"v": "Kalmar FF"
+},
+{
+"id": "85406",
+"data": "2007-10-21",
+"gm": 1,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "Hammarby IF"
+},
+{
+"id": "85407",
+"data": "2007-10-22",
+"gm": 0,
+"gv": 1,
+"m": "AIK",
+"v": "IFK Göteborg"
+},
+{
+"id": "85408",
+"data": "2007-10-22",
+"gm": 1,
+"gv": 2,
+"m": "GAIS",
+"v": "Malmö FF"
+},
+{
+"id": "85409",
+"data": "2007-10-22",
+"gm": 1,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "Djurgårdens IF"
+},
+{
+"id": "85410",
+"data": "2007-10-28",
+"gm": 9,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Halmstads BK"
+},
+{
+"id": "85411",
+"data": "2007-10-28",
+"gm": 1,
+"gv": 2,
+"m": "Örebro SK",
+"v": "Gefle IF"
+},
+{
+"id": "85412",
+"data": "2007-10-28",
+"gm": 4,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "GAIS"
+},
+{
+"id": "85413",
+"data": "2007-10-28",
+"gm": 0,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "85414",
+"data": "2007-10-28",
+"gm": 1,
+"gv": 2,
+"m": "Malmö FF",
+"v": "IF Elfsborg"
+},
+{
+"id": "85415",
+"data": "2007-10-28",
+"gm": 2,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Trelleborgs FF"
+},
+{
+"id": "85416",
+"data": "2007-10-28",
+"gm": 2,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "AIK"
+}
+]

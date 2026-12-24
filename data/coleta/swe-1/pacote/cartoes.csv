@@ -3848,26 +3848,26 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0135,Halmstads BK,Stefan Selakovic,68,,amarelo,ESPN
 2013-0135,Syrianska FC,Perreira Alex,69,,amarelo,ESPN
 2013-0135,Halmstads BK,Jesper Westerberg,70,,amarelo,ESPN
-2013-0137,Djurgårdens IF,Vytautas Andriuskevicius,38,,amarelo,ESPN
-2013-0137,Djurgårdens IF,Godsway Donyoh,44,,amarelo,ESPN
-2013-0137,Helsingborgs IF,David Accam,83,,amarelo,ESPN
-2013-0138,Halmstads BK,Richard Magvar,21,,amarelo,ESPN
-2013-0138,Halmstads BK,Kristoffer Fagercrantz,26,,amarelo,ESPN
-2013-0138,Malmö FF,Jiloan Hamad,39,,amarelo,ESPN
-2013-0138,Halmstads BK,Andreas Landgren,45,,amarelo,ESPN
-2013-0138,Malmö FF,Erik Johansson,72,,amarelo,ESPN
-2013-0138,Halmstads BK,Johan Blomberg,89,,amarelo,ESPN
-2013-0138,Halmstads BK,Kristinn Steindórsson,90,3,vermelho,ESPN
-2013-0138,Halmstads BK,Jesper Westerberg,90,5,amarelo,ESPN
-2013-0139,IFK Göteborg,Adam Johansson,23,,amarelo,ESPN
-2013-0139,BK Häcken,Mohammed Khan,41,,amarelo,ESPN
-2013-0139,BK Häcken,Dominic Chatto,45,3,amarelo,ESPN
-2013-0139,BK Häcken,B Anklev,68,,amarelo,ESPN
-2013-0139,BK Häcken,Oscar Lewicki,68,,amarelo,ESPN
-2013-0140,IFK Norrköping,Mathias Floren,23,,amarelo,ESPN
-2013-0140,Mjällby AIF,Daniel Nilsson,25,,amarelo,ESPN
-2013-0140,Mjällby AIF,Marcus Ekenberg,90,5,amarelo,ESPN
-2013-0142,Gefle IF,Alexander Faltsetas,42,,amarelo,ESPN
+2013-0139,Halmstads BK,Richard Magvar,21,,amarelo,ESPN
+2013-0139,Halmstads BK,Kristoffer Fagercrantz,26,,amarelo,ESPN
+2013-0139,Malmö FF,Jiloan Hamad,39,,amarelo,ESPN
+2013-0139,Halmstads BK,Andreas Landgren,45,,amarelo,ESPN
+2013-0139,Malmö FF,Erik Johansson,72,,amarelo,ESPN
+2013-0139,Halmstads BK,Johan Blomberg,89,,amarelo,ESPN
+2013-0139,Halmstads BK,Kristinn Steindórsson,90,3,vermelho,ESPN
+2013-0139,Halmstads BK,Jesper Westerberg,90,5,amarelo,ESPN
+2013-0140,IFK Göteborg,Adam Johansson,23,,amarelo,ESPN
+2013-0140,BK Häcken,Mohammed Khan,41,,amarelo,ESPN
+2013-0140,BK Häcken,Dominic Chatto,45,3,amarelo,ESPN
+2013-0140,BK Häcken,B Anklev,68,,amarelo,ESPN
+2013-0140,BK Häcken,Oscar Lewicki,68,,amarelo,ESPN
+2013-0141,Gefle IF,Alexander Faltsetas,42,,amarelo,ESPN
+2013-0142,Djurgårdens IF,Vytautas Andriuskevicius,38,,amarelo,ESPN
+2013-0142,Djurgårdens IF,Godsway Donyoh,44,,amarelo,ESPN
+2013-0142,Helsingborgs IF,David Accam,83,,amarelo,ESPN
+2013-0143,IFK Norrköping,Mathias Floren,23,,amarelo,ESPN
+2013-0143,Mjällby AIF,Daniel Nilsson,25,,amarelo,ESPN
+2013-0143,Mjällby AIF,Marcus Ekenberg,90,5,amarelo,ESPN
 2013-0144,IF Brommapojkarna,Jesper Karlstrom,3,,amarelo,ESPN
 2013-0144,IF Brommapojkarna,Gustav Sandberg-Magnusson,90,1,amarelo,ESPN
 2013-0145,IF Elfsborg,Joachim Jorgensen,85,,amarelo,ESPN
@@ -3986,15 +3986,15 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0180,BK Häcken,Martin Ericsson,87,,amarelo,ESPN
 2013-0180,Helsingborgs IF,Loret Sadiku,90,1,amarelo,ESPN
 2013-0181,Halmstads BK,Johan Blomberg,35,,amarelo,ESPN
-2013-0182,Syrianska FC,Anders Baath-Sjoblom,24,,amarelo,ESPN
-2013-0182,Mjällby AIF,Anton Dahlstrom,81,,amarelo,ESPN
-2013-0182,Syrianska FC,Isa Demir,83,,amarelo,ESPN
-2013-0182,Syrianska FC,Perreira Alex,90,,amarelo,ESPN
-2013-0182,Syrianska FC,Nahir Oyal,90,3,amarelo,ESPN
-2013-0182,Syrianska FC,Rabi Elia,90,4,amarelo,ESPN
-2013-0183,IFK Norrköping,Christopher Barrantes,58,,amarelo,ESPN
-2013-0183,IFK Norrköping,Andreas Johansson,59,,amarelo,ESPN
-2013-0183,IFK Norrköping,Andreas Johansson,61,,vermelho,ESPN
+2013-0182,IFK Norrköping,Christopher Barrantes,58,,amarelo,ESPN
+2013-0182,IFK Norrköping,Andreas Johansson,59,,amarelo,ESPN
+2013-0182,IFK Norrköping,Andreas Johansson,61,,vermelho,ESPN
+2013-0183,Syrianska FC,Anders Baath-Sjoblom,24,,amarelo,ESPN
+2013-0183,Mjällby AIF,Anton Dahlstrom,81,,amarelo,ESPN
+2013-0183,Syrianska FC,Isa Demir,83,,amarelo,ESPN
+2013-0183,Syrianska FC,Perreira Alex,90,,amarelo,ESPN
+2013-0183,Syrianska FC,Nahir Oyal,90,3,amarelo,ESPN
+2013-0183,Syrianska FC,Rabi Elia,90,4,amarelo,ESPN
 2013-0184,Djurgårdens IF,Haris Radetinac,36,,amarelo,ESPN
 2013-0184,Malmö FF,Ferreira Ricardinho,45,,amarelo,ESPN
 2013-0184,Djurgårdens IF,Emil Bergstrom,45,,amarelo,ESPN
@@ -5587,18 +5587,18 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0024,Jönköpings Södra IF,Viktor Ronneklev,77,,amarelo,ESPN
 2016-0024,Örebro SK,Maic Sema,90,2,amarelo,ESPN
 2016-0024,Örebro SK,Daniel Nordmark,90,8,amarelo,ESPN
-2016-0025,Falkenbergs FF,Gustav Nilsson,50,,amarelo,ESPN
-2016-0025,Falkenbergs FF,Rasmus Sjostedt,90,3,amarelo,ESPN
-2016-0026,Kalmar FF,Marko Biskupovic,15,,amarelo,ESPN
-2016-0026,IFK Göteborg,Soren Rieks,20,,amarelo,ESPN
-2016-0026,Kalmar FF,Jonathan Ring,43,,amarelo,ESPN
-2016-0026,IFK Göteborg,Jakob Andreasen,43,,amarelo,ESPN
-2016-0026,Kalmar FF,Marcus Antonsson,43,,amarelo,ESPN
-2016-0026,Kalmar FF,Marko Biskupovic,52,,vermelho,ESPN
-2016-0027,AIK,Ebenezer Ofori,9,,amarelo,ESPN
-2016-0027,AIK,Per Karlsson,43,,amarelo,ESPN
-2016-0028,Jönköpings Södra IF,Joakim Karlsson,69,,amarelo,ESPN
-2016-0028,Jönköpings Södra IF,Daryl Smylie,79,,amarelo,ESPN
+2016-0026,Falkenbergs FF,Gustav Nilsson,50,,amarelo,ESPN
+2016-0026,Falkenbergs FF,Rasmus Sjostedt,90,3,amarelo,ESPN
+2016-0027,Kalmar FF,Marko Biskupovic,15,,amarelo,ESPN
+2016-0027,IFK Göteborg,Soren Rieks,20,,amarelo,ESPN
+2016-0027,Kalmar FF,Jonathan Ring,43,,amarelo,ESPN
+2016-0027,IFK Göteborg,Jakob Andreasen,43,,amarelo,ESPN
+2016-0027,Kalmar FF,Marcus Antonsson,43,,amarelo,ESPN
+2016-0027,Kalmar FF,Marko Biskupovic,52,,vermelho,ESPN
+2016-0028,AIK,Ebenezer Ofori,9,,amarelo,ESPN
+2016-0028,AIK,Per Karlsson,43,,amarelo,ESPN
+2016-0029,Jönköpings Södra IF,Joakim Karlsson,69,,amarelo,ESPN
+2016-0029,Jönköpings Södra IF,Daryl Smylie,79,,amarelo,ESPN
 2016-0030,GIF Sundsvall,Dennis Olsson,82,,amarelo,ESPN
 2016-0030,Örebro SK,Robert Ahman-Persson,90,1,amarelo,ESPN
 2016-0031,Malmö FF,Oscar Lewicki,59,,amarelo,ESPN
@@ -5670,18 +5670,20 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0049,Falkenbergs FF,Kamel Mustafa,90,1,amarelo,ESPN
 2016-0050,GIF Sundsvall,Pa Amat Dibba,27,,amarelo,ESPN
 2016-0050,GIF Sundsvall,Noah Sundberg,37,,amarelo,ESPN
-2016-0051,Jönköpings Södra IF,Tom Siwe,40,,amarelo,ESPN
-2016-0051,AIK,Stefan Ishizaki,47,,amarelo,ESPN
-2016-0051,AIK,Ebenezer Ofori,50,,amarelo,ESPN
-2016-0051,Jönköpings Södra IF,Tom Siwe,78,,vermelho,ESPN
-2016-0051,Jönköpings Södra IF,Pawel Cibicki,87,,amarelo,ESPN
-2016-0052,Djurgårdens IF,Tim Björkström,30,,amarelo,ESPN
-2016-0052,Djurgårdens IF,Alexander Faltsetas,49,,amarelo,ESPN
-2016-0052,Östersunds FK,Brwa Nouri,52,,amarelo,ESPN
-2016-0052,Djurgårdens IF,Math Ranegie,63,,amarelo,ESPN
-2016-0055,Kalmar FF,Sebastian Hedlund,34,,amarelo,ESPN
-2016-0055,Örebro SK,Robert Ahman-Persson,48,,amarelo,ESPN
-2016-0055,Örebro SK,Erik Moberg,81,,amarelo,ESPN
+2016-0051,Malmö FF,Magnus Wolff Eikrem,40,,amarelo,ESPN
+2016-0051,Malmö FF,Markus Rosenberg,90,1,vermelho,ESPN
+2016-0052,Jönköpings Södra IF,Tom Siwe,40,,amarelo,ESPN
+2016-0052,AIK,Stefan Ishizaki,47,,amarelo,ESPN
+2016-0052,AIK,Ebenezer Ofori,50,,amarelo,ESPN
+2016-0052,Jönköpings Södra IF,Tom Siwe,78,,vermelho,ESPN
+2016-0052,Jönköpings Södra IF,Pawel Cibicki,87,,amarelo,ESPN
+2016-0053,Djurgårdens IF,Tim Björkström,30,,amarelo,ESPN
+2016-0053,Djurgårdens IF,Alexander Faltsetas,49,,amarelo,ESPN
+2016-0053,Östersunds FK,Brwa Nouri,52,,amarelo,ESPN
+2016-0053,Djurgårdens IF,Math Ranegie,63,,amarelo,ESPN
+2016-0056,Kalmar FF,Sebastian Hedlund,34,,amarelo,ESPN
+2016-0056,Örebro SK,Robert Ahman-Persson,48,,amarelo,ESPN
+2016-0056,Örebro SK,Erik Moberg,81,,amarelo,ESPN
 2016-0057,Gefle IF,Anders Baath-Sjoblom,71,,amarelo,ESPN
 2016-0057,Gefle IF,Abdulqadir Adam,81,,amarelo,ESPN
 2016-0057,IF Elfsborg,Marcus Rohdén,83,,amarelo,ESPN
@@ -5710,17 +5712,17 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0064,Hammarby IF,Erik Israelsson,90,2,amarelo,ESPN
 2016-0064,Örebro SK,Daniel Bjornkvist,90,5,amarelo,ESPN
 2016-0064,Hammarby IF,Richard Magvar,90,6,amarelo,ESPN
-2016-0065,Kalmar FF,David Elm,13,,amarelo,ESPN
-2016-0065,Kalmar FF,Marko Biskupovic,53,,amarelo,ESPN
-2016-0065,Hammarby IF,Philip Haglund,59,,amarelo,ESPN
-2016-0065,Hammarby IF,Richard Magvar,68,,amarelo,ESPN
-2016-0066,Malmö FF,Guillermo Molins,49,,amarelo,ESPN
-2016-0066,Malmö FF,Anton Tinnerholm,69,,amarelo,ESPN
-2016-0066,Malmö FF,Franz Brorsson,71,,amarelo,ESPN
-2016-0066,Malmö FF,Vladimir Rodic,77,,amarelo,ESPN
-2016-0067,Falkenbergs FF,Zlatan Krizanovic,30,,amarelo,ESPN
-2016-0067,Falkenbergs FF,Akseli Pelvas,45,2,amarelo,ESPN
-2016-0067,Falkenbergs FF,Hakeem Araba,73,,amarelo,ESPN
+2016-0066,Kalmar FF,David Elm,13,,amarelo,ESPN
+2016-0066,Kalmar FF,Marko Biskupovic,53,,amarelo,ESPN
+2016-0066,Hammarby IF,Philip Haglund,59,,amarelo,ESPN
+2016-0066,Hammarby IF,Richard Magvar,68,,amarelo,ESPN
+2016-0067,Malmö FF,Guillermo Molins,49,,amarelo,ESPN
+2016-0067,Malmö FF,Anton Tinnerholm,69,,amarelo,ESPN
+2016-0067,Malmö FF,Franz Brorsson,71,,amarelo,ESPN
+2016-0067,Malmö FF,Vladimir Rodic,77,,amarelo,ESPN
+2016-0068,Falkenbergs FF,Zlatan Krizanovic,30,,amarelo,ESPN
+2016-0068,Falkenbergs FF,Akseli Pelvas,45,2,amarelo,ESPN
+2016-0068,Falkenbergs FF,Hakeem Araba,73,,amarelo,ESPN
 2016-0070,Örebro SK,Robert Ahman-Persson,37,,amarelo,ESPN
 2016-0070,Örebro SK,Nordin Gerzic,48,,amarelo,ESPN
 2016-0070,IF Elfsborg,Simon Hedlund,65,,amarelo,ESPN
@@ -5895,15 +5897,15 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2016-0128,Örebro SK,Erik Moberg,74,,amarelo,ESPN
 2016-0128,Malmö FF,Kári Árnason,74,,amarelo,ESPN
 2016-0128,Örebro SK,Nordin Gerzic,76,,amarelo,ESPN
-2016-0129,Jönköpings Södra IF,Robert Gojani,24,,amarelo,ESPN
-2016-0129,Falkenbergs FF,Enock Kwakwa,43,,amarelo,ESPN
-2016-0130,Östersunds FK,Aly Keita,2,,amarelo,ESPN
-2016-0130,GIF Sundsvall,Lars Gerson,38,,amarelo,ESPN
-2016-0130,Östersunds FK,Curtis Edwards,51,,amarelo,ESPN
-2016-0130,Östersunds FK,Hosam Aiesh,88,,amarelo,ESPN
-2016-0131,Kalmar FF,Jonathan Ring,26,,amarelo,ESPN
-2016-0131,Hammarby IF,Mats Solheim,67,,amarelo,ESPN
-2016-0131,Kalmar FF,Ismael Silva Lime,81,,amarelo,ESPN
+2016-0130,Jönköpings Södra IF,Robert Gojani,24,,amarelo,ESPN
+2016-0130,Falkenbergs FF,Enock Kwakwa,43,,amarelo,ESPN
+2016-0131,Östersunds FK,Aly Keita,2,,amarelo,ESPN
+2016-0131,GIF Sundsvall,Lars Gerson,38,,amarelo,ESPN
+2016-0131,Östersunds FK,Curtis Edwards,51,,amarelo,ESPN
+2016-0131,Östersunds FK,Hosam Aiesh,88,,amarelo,ESPN
+2016-0132,Kalmar FF,Jonathan Ring,26,,amarelo,ESPN
+2016-0132,Hammarby IF,Mats Solheim,67,,amarelo,ESPN
+2016-0132,Kalmar FF,Ismael Silva Lime,81,,amarelo,ESPN
 2016-0133,IF Elfsborg,Simon Hedlund,17,,amarelo,ESPN
 2016-0133,IF Elfsborg,Jorgen Horn,44,,amarelo,ESPN
 2016-0133,BK Häcken,John Owoeri,49,,amarelo,ESPN
@@ -6975,16 +6977,16 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0200,IF Elfsborg,Jorgen Horn,38,,amarelo,ESPN
 2017-0200,IF Elfsborg,Jorgen Horn,57,,vermelho,ESPN
 2017-0200,Malmö FF,Anders Christiansen,59,,amarelo,ESPN
-2017-0201,AFC Eskilstuna,Farshad Noor,12,,amarelo,ESPN
-2017-0201,AFC Eskilstuna,Sharif Mukhammad,22,,amarelo,ESPN
-2017-0201,AFC Eskilstuna,Thomas Piermayr,84,,amarelo,ESPN
-2017-0202,IF Elfsborg,Jonas Jonsson,27,,amarelo,ESPN
-2017-0202,IF Elfsborg,Alex Dyer,53,,amarelo,ESPN
-2017-0203,GIF Sundsvall,Eric Larsson,50,,amarelo,ESPN
-2017-0204,IFK Norrköping,Simon Skrabb,41,,amarelo,ESPN
-2017-0204,Hammarby IF,Oscar Krusnell,67,,amarelo,ESPN
-2017-0204,Hammarby IF,Pa Amat Dibba,70,,amarelo,ESPN
-2017-0204,IFK Norrköping,Daniel Sjölund,72,,amarelo,ESPN
+2017-0202,AFC Eskilstuna,Farshad Noor,12,,amarelo,ESPN
+2017-0202,AFC Eskilstuna,Sharif Mukhammad,22,,amarelo,ESPN
+2017-0202,AFC Eskilstuna,Thomas Piermayr,84,,amarelo,ESPN
+2017-0203,IF Elfsborg,Jonas Jonsson,27,,amarelo,ESPN
+2017-0203,IF Elfsborg,Alex Dyer,53,,amarelo,ESPN
+2017-0204,GIF Sundsvall,Eric Larsson,50,,amarelo,ESPN
+2017-0205,IFK Norrköping,Simon Skrabb,41,,amarelo,ESPN
+2017-0205,Hammarby IF,Oscar Krusnell,67,,amarelo,ESPN
+2017-0205,Hammarby IF,Pa Amat Dibba,70,,amarelo,ESPN
+2017-0205,IFK Norrköping,Daniel Sjölund,72,,amarelo,ESPN
 2017-0206,Malmö FF,Rasmus Bengtsson,39,,amarelo,ESPN
 2017-0208,BK Häcken,Rasmus Lindgren,44,,amarelo,ESPN
 2017-0208,BK Häcken,Mathias Ranégie,72,,amarelo,ESPN
@@ -7328,40 +7330,40 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0065,IK Sirius,Philip Haglund,58,,amarelo,ESPN
 2018-0065,IK Sirius,Axel Björnström,87,,vermelho,ESPN
 2018-0065,IK Sirius,Oscar Pehrsson,90,,amarelo,ESPN
-2018-0066,Örebro SK,Michael Omoh,26,,amarelo,ESPN
-2018-0066,Djurgårdens IF,Kerim Mrabti,32,,amarelo,ESPN
-2018-0066,Djurgårdens IF,Jacob Une,73,,amarelo,ESPN
-2018-0066,Örebro SK,Arvid Brorsson,78,,amarelo,ESPN
-2018-0066,Djurgårdens IF,Felix Beijmo,90,3,amarelo,ESPN
-2018-0067,Kalmar FF,Melker Hallberg,20,,amarelo,ESPN
-2018-0067,Kalmar FF,Hiago,30,,amarelo,ESPN
-2018-0067,Kalmar FF,Adam Hellborg,60,,amarelo,ESPN
-2018-0067,Kalmar FF,Viktor Elm,81,,amarelo,ESPN
-2018-0067,Kalmar FF,Nils Froling,90,3,amarelo,ESPN
-2018-0067,Kalmar FF,Gbenga Arokoyo,90,4,amarelo,ESPN
-2018-0068,GIF Sundsvall,David Myrestam,11,,amarelo,ESPN
-2018-0068,GIF Sundsvall,Juan Ciércoles,25,,amarelo,ESPN
-2018-0068,GIF Sundsvall,Juan Ciércoles,35,,amarelo,ESPN
-2018-0068,Östersunds FK,Curtis Edwards,56,,amarelo,ESPN
-2018-0068,GIF Sundsvall,Christian Sivodedov,83,,amarelo,ESPN
-2018-0068,GIF Sundsvall,Carlos Garcia,90,3,amarelo,ESPN
-2018-0069,Dalkurd FF,Rewan Amin,33,,amarelo,ESPN
-2018-0069,IFK Norrköping,Lars Gerson,63,,amarelo,ESPN
-2018-0069,Dalkurd FF,Simon Strand,76,,amarelo,ESPN
-2018-0069,IFK Norrköping,Gudmundur Thórarinsson,76,,amarelo,ESPN
-2018-0070,Trelleborgs FF,Lasse Nielsen,45,,amarelo,ESPN
-2018-0071,AIK,Alexander Milosevic,39,,amarelo,ESPN
-2018-0071,AIK,Ahmed Yasin Ghani,90,2,amarelo,ESPN
-2018-0072,BK Häcken,Moestafa El Kabir,53,,amarelo,ESPN
-2018-0072,Malmö FF,Eric Larsson,60,,amarelo,ESPN
-2018-0072,BK Häcken,Alexander Faltsetas,75,,amarelo,ESPN
-2018-0072,Malmö FF,Samuel Adrian,90,1,amarelo,ESPN
-2018-0072,BK Häcken,Moestafa El Kabir,90,1,vermelho,ESPN
-2018-0073,IF Elfsborg,Samuel Holmén,15,,amarelo,ESPN
-2018-0073,IFK Göteborg,Billy Nordström,76,,amarelo,ESPN
-2018-0073,IF Elfsborg,Joakim Nilsson,90,1,amarelo,ESPN
-2018-0073,IFK Göteborg,Emil Salomonsson,90,1,amarelo,ESPN
-2018-0073,IFK Göteborg,Gustav Engvall,90,4,amarelo,ESPN
+2018-0067,Örebro SK,Michael Omoh,26,,amarelo,ESPN
+2018-0067,Djurgårdens IF,Kerim Mrabti,32,,amarelo,ESPN
+2018-0067,Djurgårdens IF,Jacob Une,73,,amarelo,ESPN
+2018-0067,Örebro SK,Arvid Brorsson,78,,amarelo,ESPN
+2018-0067,Djurgårdens IF,Felix Beijmo,90,3,amarelo,ESPN
+2018-0068,Kalmar FF,Melker Hallberg,20,,amarelo,ESPN
+2018-0068,Kalmar FF,Hiago,30,,amarelo,ESPN
+2018-0068,Kalmar FF,Adam Hellborg,60,,amarelo,ESPN
+2018-0068,Kalmar FF,Viktor Elm,81,,amarelo,ESPN
+2018-0068,Kalmar FF,Nils Froling,90,3,amarelo,ESPN
+2018-0068,Kalmar FF,Gbenga Arokoyo,90,4,amarelo,ESPN
+2018-0069,GIF Sundsvall,David Myrestam,11,,amarelo,ESPN
+2018-0069,GIF Sundsvall,Juan Ciércoles,25,,amarelo,ESPN
+2018-0069,GIF Sundsvall,Juan Ciércoles,35,,amarelo,ESPN
+2018-0069,Östersunds FK,Curtis Edwards,56,,amarelo,ESPN
+2018-0069,GIF Sundsvall,Christian Sivodedov,83,,amarelo,ESPN
+2018-0069,GIF Sundsvall,Carlos Garcia,90,3,amarelo,ESPN
+2018-0070,Dalkurd FF,Rewan Amin,33,,amarelo,ESPN
+2018-0070,IFK Norrköping,Lars Gerson,63,,amarelo,ESPN
+2018-0070,Dalkurd FF,Simon Strand,76,,amarelo,ESPN
+2018-0070,IFK Norrköping,Gudmundur Thórarinsson,76,,amarelo,ESPN
+2018-0071,Trelleborgs FF,Lasse Nielsen,45,,amarelo,ESPN
+2018-0072,AIK,Alexander Milosevic,39,,amarelo,ESPN
+2018-0072,AIK,Ahmed Yasin Ghani,90,2,amarelo,ESPN
+2018-0073,BK Häcken,Moestafa El Kabir,53,,amarelo,ESPN
+2018-0073,Malmö FF,Eric Larsson,60,,amarelo,ESPN
+2018-0073,BK Häcken,Alexander Faltsetas,75,,amarelo,ESPN
+2018-0073,Malmö FF,Samuel Adrian,90,1,amarelo,ESPN
+2018-0073,BK Häcken,Moestafa El Kabir,90,1,vermelho,ESPN
+2018-0074,IF Elfsborg,Samuel Holmén,15,,amarelo,ESPN
+2018-0074,IFK Göteborg,Billy Nordström,76,,amarelo,ESPN
+2018-0074,IF Elfsborg,Joakim Nilsson,90,1,amarelo,ESPN
+2018-0074,IFK Göteborg,Emil Salomonsson,90,1,amarelo,ESPN
+2018-0074,IFK Göteborg,Gustav Engvall,90,4,amarelo,ESPN
 2018-0075,Örebro SK,Nordin Gerzic,80,,amarelo,ESPN
 2018-0076,AIK,Robin Jansson,8,,amarelo,ESPN
 2018-0076,BK Häcken,Erik Friberg,57,,amarelo,ESPN
@@ -8217,18 +8219,18 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0098,AIK,Anton Saletros,61,,amarelo,ESPN
 2019-0098,IFK Norrköping,Lars Gerson,70,,amarelo,ESPN
 2019-0098,AIK,Jack Lahne,81,,amarelo,ESPN
-2019-0101,Östersunds FK,Thomas Isherwood,56,,amarelo,ESPN
-2019-0101,Östersunds FK,Hosam Aiesh,56,,amarelo,ESPN
-2019-0101,IFK Göteborg,Emil Holm,83,,amarelo,ESPN
-2019-0101,IFK Göteborg,Lasse Vibe,89,,amarelo,ESPN
-2019-0102,Malmö FF,Arnór Traustason,39,,amarelo,ESPN
-2019-0102,AIK,Tarik Elyounoussi,42,,amarelo,ESPN
-2019-0102,Malmö FF,Innocent Bonke,68,,amarelo,ESPN
-2019-0102,AIK,Sebastian Larsson,82,,amarelo,ESPN
-2019-0102,Malmö FF,Franz Brorsson,87,,amarelo,ESPN
-2019-0103,IK Sirius,Christer Gustafsson,72,,amarelo,ESPN
-2019-0103,IK Sirius,Philip Haglund,83,,amarelo,ESPN
-2019-0103,IK Sirius,Niklas Thor,85,,amarelo,ESPN
+2019-0102,Östersunds FK,Thomas Isherwood,56,,amarelo,ESPN
+2019-0102,Östersunds FK,Hosam Aiesh,56,,amarelo,ESPN
+2019-0102,IFK Göteborg,Emil Holm,83,,amarelo,ESPN
+2019-0102,IFK Göteborg,Lasse Vibe,89,,amarelo,ESPN
+2019-0103,Malmö FF,Arnór Traustason,39,,amarelo,ESPN
+2019-0103,AIK,Tarik Elyounoussi,42,,amarelo,ESPN
+2019-0103,Malmö FF,Innocent Bonke,68,,amarelo,ESPN
+2019-0103,AIK,Sebastian Larsson,82,,amarelo,ESPN
+2019-0103,Malmö FF,Franz Brorsson,87,,amarelo,ESPN
+2019-0104,IK Sirius,Christer Gustafsson,72,,amarelo,ESPN
+2019-0104,IK Sirius,Philip Haglund,83,,amarelo,ESPN
+2019-0104,IK Sirius,Niklas Thor,85,,amarelo,ESPN
 2019-0105,BK Häcken,Elohor Godswill,8,,amarelo,ESPN
 2019-0105,Hammarby IF,Imad Khalil,33,,amarelo,ESPN
 2019-0105,Hammarby IF,David Fallman,43,,amarelo,ESPN
@@ -8460,44 +8462,44 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0168,Kalmar FF,Fidan Aliti,63,,amarelo,ESPN
 2019-0168,IFK Göteborg,Giorgi Kharaishvili,65,,amarelo,ESPN
 2019-0168,Kalmar FF,Rafinha,65,,amarelo,ESPN
-2019-0169,IF Elfsborg,Simon Strand,14,,amarelo,ESPN
-2019-0169,IK Sirius,Kebba Ceesay,77,,amarelo,ESPN
-2019-0169,IK Sirius,Christer Gustafsson,81,,amarelo,ESPN
-2019-0169,IF Elfsborg,Alejandro Fernandez Portillo,82,,amarelo,ESPN
-2019-0170,AFC Eskilstuna,Kadir Hodzic,6,,amarelo,ESPN
-2019-0170,AFC Eskilstuna,Pavle Vagic,90,,amarelo,ESPN
-2019-0171,Djurgårdens IF,Marcus Danielson,21,,amarelo,ESPN
-2019-0171,AIK,Tarik Elyounoussi,50,,amarelo,ESPN
-2019-0171,AIK,Enoch Adu,78,,amarelo,ESPN
-2019-0171,AIK,Enoch Adu,90,1,vermelho,ESPN
-2019-0171,Djurgårdens IF,Emir Kujovic,90,1,amarelo,ESPN
-2019-0171,AIK,Nabil Bahoui,90,6,amarelo,ESPN
-2019-0172,Falkenbergs FF,Cyril Pogrebnyak,69,,amarelo,ESPN
-2019-0172,Falkenbergs FF,Christoffer Carlsson,76,,amarelo,ESPN
-2019-0173,GIF Sundsvall,Juan Ciércoles,67,,amarelo,ESPN
+2019-0170,IF Elfsborg,Simon Strand,14,,amarelo,ESPN
+2019-0170,IK Sirius,Kebba Ceesay,77,,amarelo,ESPN
+2019-0170,IK Sirius,Christer Gustafsson,81,,amarelo,ESPN
+2019-0170,IF Elfsborg,Alejandro Fernandez Portillo,82,,amarelo,ESPN
+2019-0171,AFC Eskilstuna,Kadir Hodzic,6,,amarelo,ESPN
+2019-0171,AFC Eskilstuna,Pavle Vagic,90,,amarelo,ESPN
+2019-0172,Djurgårdens IF,Marcus Danielson,21,,amarelo,ESPN
+2019-0172,AIK,Tarik Elyounoussi,50,,amarelo,ESPN
+2019-0172,AIK,Enoch Adu,78,,amarelo,ESPN
+2019-0172,AIK,Enoch Adu,90,1,vermelho,ESPN
+2019-0172,Djurgårdens IF,Emir Kujovic,90,1,amarelo,ESPN
+2019-0172,AIK,Nabil Bahoui,90,6,amarelo,ESPN
+2019-0173,Falkenbergs FF,Cyril Pogrebnyak,69,,amarelo,ESPN
+2019-0173,Falkenbergs FF,Christoffer Carlsson,76,,amarelo,ESPN
+2019-0174,GIF Sundsvall,Juan Ciércoles,67,,amarelo,ESPN
 2019-0175,Hammarby IF,Nikola Djurdjic,62,,amarelo,ESPN
 2019-0175,IFK Norrköping,Kasper Larsen,62,,amarelo,ESPN
 2019-0175,Hammarby IF,Nikola Djurdjic,90,6,vermelho,ESPN
 2019-0176,Kalmar FF,Romario,9,,vermelho,ESPN
 2019-0176,Kalmar FF,Fidan Aliti,50,,amarelo,ESPN
 2019-0176,Kalmar FF,Henrik Lofkvist,67,,amarelo,ESPN
-2019-0177,GIF Sundsvall,David Batanero Puigbo,64,,amarelo,ESPN
-2019-0177,GIF Sundsvall,Peter Wilson,72,,amarelo,ESPN
-2019-0177,GIF Sundsvall,Pol Roigé,88,,amarelo,ESPN
-2019-0177,Örebro SK,Yaser Kasim,90,1,amarelo,ESPN
-2019-0178,Östersunds FK,Dino Islamovic,31,,vermelho,ESPN
-2019-0178,Östersunds FK,Thomas Isherwood,70,,amarelo,ESPN
-2019-0178,Östersunds FK,Isak Ssewankambo,90,1,amarelo,ESPN
-2019-0179,AIK,Tarik Elyounoussi,40,,amarelo,ESPN
-2019-0179,BK Häcken,Rasmus Lindgren,47,,amarelo,ESPN
-2019-0179,BK Häcken,Paulinho,66,,amarelo,ESPN
-2019-0179,BK Häcken,Erik Friberg,70,,amarelo,ESPN
-2019-0179,AIK,Karol Mets,84,,amarelo,ESPN
-2019-0179,AIK,Rasmus Lindkvist,90,3,amarelo,ESPN
-2019-0180,IFK Göteborg,Nzuzi Toko,43,,amarelo,ESPN
-2019-0180,Hammarby IF,Darijan Bojanic,43,,amarelo,ESPN
-2019-0180,Hammarby IF,Jeppe Andersen,58,,amarelo,ESPN
-2019-0180,IFK Göteborg,Giorgi Kharaishvili,60,,amarelo,ESPN
+2019-0178,GIF Sundsvall,David Batanero Puigbo,64,,amarelo,ESPN
+2019-0178,GIF Sundsvall,Peter Wilson,72,,amarelo,ESPN
+2019-0178,GIF Sundsvall,Pol Roigé,88,,amarelo,ESPN
+2019-0178,Örebro SK,Yaser Kasim,90,1,amarelo,ESPN
+2019-0179,Östersunds FK,Dino Islamovic,31,,vermelho,ESPN
+2019-0179,Östersunds FK,Thomas Isherwood,70,,amarelo,ESPN
+2019-0179,Östersunds FK,Isak Ssewankambo,90,1,amarelo,ESPN
+2019-0180,AIK,Tarik Elyounoussi,40,,amarelo,ESPN
+2019-0180,BK Häcken,Rasmus Lindgren,47,,amarelo,ESPN
+2019-0180,BK Häcken,Paulinho,66,,amarelo,ESPN
+2019-0180,BK Häcken,Erik Friberg,70,,amarelo,ESPN
+2019-0180,AIK,Karol Mets,84,,amarelo,ESPN
+2019-0180,AIK,Rasmus Lindkvist,90,3,amarelo,ESPN
+2019-0181,IFK Göteborg,Nzuzi Toko,43,,amarelo,ESPN
+2019-0181,Hammarby IF,Darijan Bojanic,43,,amarelo,ESPN
+2019-0181,Hammarby IF,Jeppe Andersen,58,,amarelo,ESPN
+2019-0181,IFK Göteborg,Giorgi Kharaishvili,60,,amarelo,ESPN
 2019-0182,IFK Norrköping,Lars Gerson,58,,amarelo,ESPN
 2019-0182,IFK Norrköping,Sead Haksabanovic,79,,amarelo,ESPN
 2019-0183,IF Elfsborg,Sivert Heltne Nilsen,18,,amarelo,ESPN
@@ -8508,18 +8510,18 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0184,Djurgårdens IF,Mohamed Buya Turay,45,,amarelo,ESPN
 2019-0184,Helsingborgs IF,Tashreeq Matthews,89,,amarelo,ESPN
 2019-0184,Helsingborgs IF,Filip Sjoberg,90,,amarelo,ESPN
-2019-0185,Östersunds FK,Charlie Colkett,43,,amarelo,ESPN
-2019-0185,Falkenbergs FF,Marcus Mathiesen,81,,amarelo,ESPN
-2019-0185,Östersunds FK,Felix Horberg,90,2,amarelo,ESPN
-2019-0186,IFK Göteborg,Alhassan Yusuf,49,,amarelo,ESPN
-2019-0186,IFK Göteborg,Sargon Abraham,82,,amarelo,ESPN
-2019-0187,IFK Norrköping,Andreas Blomqvist,28,,amarelo,ESPN
-2019-0188,BK Häcken,Erik Friberg,13,,amarelo,ESPN
-2019-0188,BK Häcken,Elohor Godswill,20,,amarelo,ESPN
-2019-0188,Kalmar FF,Isak Magnusson,31,,amarelo,ESPN
-2019-0188,BK Häcken,Paulinho,36,,amarelo,ESPN
-2019-0188,Kalmar FF,Lucas Hägg Johansson,38,,amarelo,ESPN
-2019-0188,Kalmar FF,Alex Ahl-Holmström,65,,amarelo,ESPN
+2019-0186,Östersunds FK,Charlie Colkett,43,,amarelo,ESPN
+2019-0186,Falkenbergs FF,Marcus Mathiesen,81,,amarelo,ESPN
+2019-0186,Östersunds FK,Felix Horberg,90,2,amarelo,ESPN
+2019-0187,IFK Göteborg,Alhassan Yusuf,49,,amarelo,ESPN
+2019-0187,IFK Göteborg,Sargon Abraham,82,,amarelo,ESPN
+2019-0188,IFK Norrköping,Andreas Blomqvist,28,,amarelo,ESPN
+2019-0189,BK Häcken,Erik Friberg,13,,amarelo,ESPN
+2019-0189,BK Häcken,Elohor Godswill,20,,amarelo,ESPN
+2019-0189,Kalmar FF,Isak Magnusson,31,,amarelo,ESPN
+2019-0189,BK Häcken,Paulinho,36,,amarelo,ESPN
+2019-0189,Kalmar FF,Lucas Hägg Johansson,38,,amarelo,ESPN
+2019-0189,Kalmar FF,Alex Ahl-Holmström,65,,amarelo,ESPN
 2019-0190,Hammarby IF,Vladimir Rodic,31,,amarelo,ESPN
 2019-0190,AIK,Kolbeinn Sigthorsson,35,,amarelo,ESPN
 2019-0190,AIK,Karol Mets,71,,amarelo,ESPN
@@ -8617,10 +8619,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0216,IFK Göteborg,Giorgi Kharaishvili,61,,amarelo,ESPN
 2019-0216,Malmö FF,Innocent Bonke,61,,amarelo,ESPN
 2019-0216,IFK Göteborg,Lasse Vibe,89,,amarelo,ESPN
-2019-0217,Helsingborgs IF,Mohammed Abubakari,30,,vermelho,ESPN
-2019-0217,BK Häcken,Paulinho,33,,amarelo,ESPN
-2019-0217,Helsingborgs IF,Salisu Abdullahi Gero,33,,amarelo,ESPN
-2019-0218,Östersunds FK,Tom Pettersson,70,,amarelo,ESPN
+2019-0218,Helsingborgs IF,Mohammed Abubakari,30,,vermelho,ESPN
+2019-0218,BK Häcken,Paulinho,33,,amarelo,ESPN
+2019-0218,Helsingborgs IF,Salisu Abdullahi Gero,33,,amarelo,ESPN
+2019-0219,Östersunds FK,Tom Pettersson,70,,amarelo,ESPN
 2019-0220,Falkenbergs FF,Hampus Nilsson,9,,vermelho,ESPN
 2019-0220,Falkenbergs FF,Marcus Mathiesen,36,,amarelo,ESPN
 2019-0221,Malmö FF,Arnór Traustason,42,,amarelo,ESPN
@@ -12693,19 +12695,19 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2024-0115,Malmö FF,Soren Rieks,88,,amarelo,ESPN
 2024-0115,Malmö FF,Pontus Jansson,90,4,amarelo,ESPN
 2024-0116,Hammarby IF,Hampus Skoglund,69,,amarelo,ESPN
-2024-0117,Djurgårdens IF,Malkolm Nilsson Säfqvist,74,,amarelo,ESPN
-2024-0117,Kalmar FF,Dino Islamovic,84,,amarelo,ESPN
-2024-0118,Mjällby AIF,Adam Stahl,90,5,amarelo,ESPN
-2024-0119,Västerås SK,Frederic Nsabiyumva,2,,amarelo,ESPN
-2024-0119,Västerås SK,Daniel Ask,40,,amarelo,ESPN
-2024-0119,IFK Göteborg,Oscar Pettersson,79,,amarelo,ESPN
-2024-0119,IFK Göteborg,Sebastian Ohlsson,90,1,amarelo,ESPN
-2024-0120,Halmstads BK,Joseph Baffo,90,3,amarelo,ESPN
-2024-0120,IFK Norrköping,David Mitov Nilsson,90,5,amarelo,ESPN
-2024-0121,IFK Värnamo,Johnbosco Samuel Kalu,35,,amarelo,ESPN
-2024-0121,BK Häcken,Jeremy Agbonifo,40,,amarelo,ESPN
-2024-0121,IFK Värnamo,Freddy Winsth,75,,amarelo,ESPN
-2024-0121,BK Häcken,Adam Lundkvist,81,,amarelo,ESPN
+2024-0117,IFK Värnamo,Johnbosco Samuel Kalu,35,,amarelo,ESPN
+2024-0117,BK Häcken,Jeremy Agbonifo,40,,amarelo,ESPN
+2024-0117,IFK Värnamo,Freddy Winsth,75,,amarelo,ESPN
+2024-0117,BK Häcken,Adam Lundkvist,81,,amarelo,ESPN
+2024-0118,Djurgårdens IF,Malkolm Nilsson Säfqvist,74,,amarelo,ESPN
+2024-0118,Kalmar FF,Dino Islamovic,84,,amarelo,ESPN
+2024-0119,Mjällby AIF,Adam Stahl,90,5,amarelo,ESPN
+2024-0120,Västerås SK,Frederic Nsabiyumva,2,,amarelo,ESPN
+2024-0120,Västerås SK,Daniel Ask,40,,amarelo,ESPN
+2024-0120,IFK Göteborg,Oscar Pettersson,79,,amarelo,ESPN
+2024-0120,IFK Göteborg,Sebastian Ohlsson,90,1,amarelo,ESPN
+2024-0121,Halmstads BK,Joseph Baffo,90,3,amarelo,ESPN
+2024-0121,IFK Norrköping,David Mitov Nilsson,90,5,amarelo,ESPN
 2024-0122,GAIS,Mervan Celik,26,,amarelo,ESPN
 2024-0122,GAIS,Chovanie Amatkarijo,55,,amarelo,ESPN
 2024-0122,AIK,Alexander Milosevic,61,,amarelo,ESPN

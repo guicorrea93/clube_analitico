@@ -8,6 +8,7 @@ Fontes (cada uma numa pasta de data/coleta/fra-1/):
   wiki   Wikipédia em inglês: artigo de cada temporada (tabela final, punições), lista de campeões e de artilheiros.
   ogol   ogol: calendário de cada edição (rodada oficial e código de cada clube). Páginas em data/cache/ogol-fra-1/.
   espn   ESPN (liga fra.1), 2001/02 em diante: hora, estádio, público, gols e cartões com minuto.
+  jornais  Gazette de Lausanne e Journal de Genève (letempsarchives.ch): resultados do dia (FR-017).
 
 Uso: python coleta/fra-1/baixar.py esd fd rsssf wiki ogol espn
 """
@@ -127,6 +128,55 @@ def espn() -> None:
         js = dias("fra.1", sorted(lista), CACHE / "espn-europa")
         arq.write_text(json.dumps(js, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"espn {temporada(a)}: {len(js)} jogos, {sum(1 for j in js if j['lances'])} com lances", flush=True)
+
+
+# FR-017: páginas de esporte da Gazette de Lausanne e do Journal de Genève (letempsarchives.ch) com os resultados da
+# 1ª divisão francesa do dia: (edição, página) -> texto que marca o resultado. O PDF da edição (55 a 90 MB) fica em
+# data/cache/letemps-fra-1/; em data/coleta/fra-1/jornais/ ficam o texto da página (OCR do PDF) e o recorte da imagem
+# em volta do resultado (o OCR troca algarismos: "6-0" no texto, "5-0" na imagem, em 11/04/1938)
+JORNAIS = {("GDL_1935_09_02", 3): "Valenciennes-Anzin", ("JDG_1936_01_27", 6): "US Valenciennes",
+           ("GDL_1937_11_08", 3): "Valenciennes-Excelsior", ("GDL_1938_04_11", 3): "Valencietines"}
+
+
+def jornais() -> None:
+    import io
+    import time
+    import urllib.request
+    from http.cookiejar import CookieJar
+
+    import pypdf
+    from PIL import Image
+    op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(CookieJar()))
+    op.addheaders = [("User-Agent", "Mozilla/5.0")]
+    pasta = DADOS / "jornais"
+    pasta.mkdir(parents=True, exist_ok=True)
+    for (ed, pag), alvo in JORNAIS.items():
+        txt, png = pasta / f"{ed}_p{pag}.txt", pasta / f"{ed}_p{pag}.png"
+        if txt.exists() and png.exists():
+            continue
+        pdf = CACHE / "letemps-fra-1" / f"{ed}.pdf"
+        if not pdf.exists():
+            t = op.open(f"https://www.letempsarchives.ch/page/{ed}/1").read().decode("utf-8", "replace")
+            link = re.search(rf'"(/pdf/{ed}/[0-9a-f]+)"', t)
+            if not link:
+                print(f"jornal {ed}: sem o link do PDF", flush=True)
+                continue
+            time.sleep(3)
+            pdf.parent.mkdir(parents=True, exist_ok=True)
+            pdf.write_bytes(op.open(urllib.request.Request("https://www.letempsarchives.ch" + link.group(1),
+                                                           headers={"Referer": f"https://www.letempsarchives.ch/page/{ed}/1"})).read())
+            time.sleep(3)
+        p = pypdf.PdfReader(pdf).pages[pag - 1]
+        pos = []
+        txt.write_text(p.extract_text(visitor_text=lambda s, cm, tm, fd, fs: pos.append((tm[4], tm[5])) if alvo in s else None),
+                       encoding="utf-8")
+        if pos:
+            w, h = float(p.mediabox.width), float(p.mediabox.height)
+            im = Image.open(io.BytesIO(p.images[0].data))
+            sx, sy = im.size[0] / w, im.size[1] / h
+            x, y = pos[0][0], h - pos[0][1]
+            im.crop((int((x - 20) * sx), int((y - 60) * sy), int((x + 330) * sx), int((y + 40) * sy))).save(png)
+        print(f"jornal {ed} p{pag}: {'recorte' if pos else 'sem o texto ' + alvo}", flush=True)
 
 
 if __name__ == "__main__":

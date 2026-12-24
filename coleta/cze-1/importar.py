@@ -442,12 +442,12 @@ def main() -> None:
         # ---- RSSSF jogo a jogo: conferência dos placares e autores dos gols (1998/99 a 2011/12 trazem os autores)
         autores_ok = 0
         if pg:
-            rj = rsssf.jogos(pg[0], a)
+            rj = rsssf.jogos(pg[0], a, dois_dias=True)   # RC5-129: o cabeçalho de dois dias é lido
             res_rj = [(x, clubes.esd(x["m"], a), clubes.esd(x["v"], a)) for x in rj]
             validos = [(x, m_, v_) for x, m_, v_ in res_rj if m_ in liga and v_ in liga]
             if len(validos) >= 0.9 * esperados:   # página legível (as mais antigas misturam a Copa e outras divisões)
                 usados, dif_rs, rs_ok = set(), [], set()
-                datas_rs = 0
+                datas_rs = intervalos = 0
                 for x, m_, v_ in validos:
                     cand = [j for j in jogos if (j["m"], j["v"]) == (m_, v_) and id(j) not in usados]
                     j = next((j for j in cand if (j["gm"], j["gv"]) == (x["gm"], x["gv"])), None)
@@ -466,6 +466,14 @@ def main() -> None:
                             j["obs"] = (j.get("obs") + "; " if j.get("obs") else "") + f"data da RSSSF; o ogol dá {j['data']}"
                             j["data"] = x["data"]
                             datas_rs += 1
+                        # RC5-129: rodada de dois dias na RSSSF ("[Nov 20,21]"), sem o dia de cada jogo: fica a data do
+                        # ogol; se ela cair fora dos dois dias, a observação diz (1999/00: as 20 caem dentro)
+                        iv = x.get("intervalo")
+                        if a <= 2008 and not x["data"] and iv and j["data"]:
+                            intervalos += 1
+                            if not iv[0] <= j["data"] <= iv[1]:
+                                j["obs"] = ((j.get("obs") + "; " if j.get("obs") else "") +
+                                            f"a RSSSF dá a rodada em {iv[0]} e {iv[1]}, sem o dia de cada jogo; fica a do ogol")
                     if x.get("gols_txt") and (j["gm"], j["gv"]) == (x["gm"], x["gv"]) and not j.get("especial"):
                         au = rsssf.autores(x["gols_txt"], x["gm"], x["gv"])
                         if au:
@@ -473,6 +481,9 @@ def main() -> None:
                 if datas_rs:
                     ocorr[a].append(f"{datas_rs} datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo "
                                     f"da rodada)")
+                if intervalos:
+                    ocorr[a].append(f"{intervalos} jogos de rodadas de dois dias na RSSSF (\"[Nov 20,21]\"), sem o dia de cada "
+                                    f"jogo: fica a data do ogol (RC5-129)")
                 for d in dif_rs[:10]:
                     ocorr[a].append(f"placar diferente na RSSSF — {d}")
                 # diferença com a matriz da Wikipédia em que a RSSSF concorda com o ogol: erro da matriz

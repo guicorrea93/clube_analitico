@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 124, de 1898 a 2025/26.
-- **Jogos:** 34787; **gols:** 94442; **gols com autor:** 24598 (26%); **cartões:** 43962; **jogos com estatísticas** (chutes, faltas, escanteios): 7965.
+- **Jogos:** 34785; **gols:** 94435; **gols com autor:** 24598 (26%); **cartões:** 43962; **jogos com estatísticas** (chutes, faltas, escanteios): 7965.
 - **Clubes:** 191; **artilheiros:** 95 temporadas com artilheiro (106 linhas, com empates).
 - **Classificação final:** 124 temporadas; **rodada a rodada:** 94 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2958 linhas, de 139 tabelas.
@@ -28,7 +28,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 272 tabelas fecham com os jogos e 39 divergem (divergência sempre explicada no relatório).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 273 tabelas fecham com os jogos e 38 divergem (divergência sempre explicada no relatório).
 - Temporadas em que nenhuma tabela publicada fecha: 1898, 1899, 1901, 1903, 1904, 1905, 1906, 1907, 1908, 1909/10.
 - Temporadas com alguma tabela divergente: 1929/30, 1930/31, 1948/49, 1959/60, 1993/94, 1909/10, 1911/12, 1912/13, 1914/15, 1919/20, 1920/21, 1921/22 (FIGC), 1921/22 (CCI), 1922/23, 1923/24, 1925/26.
 - Temporadas com número de jogos diferente do turno e returno completo: nenhuma.
@@ -42,7 +42,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1890s | 6 | 100% | 0% | 0% | 100% | 0% | 100% | 0% | 12% | 0.0 |
 | 1900s | 167 | 98% | 0% | 4% | 35% | 0% | 32% | 0% | 3% | 0.0 |
 | 1910s | 1508 | 100% | 0% | 46% | 1% | 0% | 2% | 0% | 0% | 0.0 |
-| 1920s | 4138 | 99% | 0% | 73% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1920s | 4136 | 100% | 0% | 73% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1930s | 2665 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 2632 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 3216 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |

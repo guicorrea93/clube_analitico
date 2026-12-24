@@ -1,0 +1,1922 @@
+[
+{
+"id": "942390",
+"data": "2009-04-04",
+"gm": 1,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Hammarby IF"
+},
+{
+"id": "942391",
+"data": "2009-04-04",
+"gm": 0,
+"gv": 1,
+"m": "BK Häcken",
+"v": "Malmö FF"
+},
+{
+"id": "942392",
+"data": "2009-04-05",
+"gm": 1,
+"gv": 5,
+"m": "Örgryte IS",
+"v": "GAIS"
+},
+{
+"id": "942393",
+"data": "2009-04-05",
+"gm": 0,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "942394",
+"data": "2009-04-05",
+"gm": 1,
+"gv": 0,
+"m": "AIK",
+"v": "Halmstads BK"
+},
+{
+"id": "942395",
+"data": "2009-04-06",
+"gm": 1,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Örebro SK"
+},
+{
+"id": "942396",
+"data": "2009-04-06",
+"gm": 1,
+"gv": 1,
+"m": "Gefle IF",
+"v": "Kalmar FF"
+},
+{
+"id": "942397",
+"data": "2009-04-06",
+"gm": 1,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "942398",
+"data": "2009-04-10",
+"gm": 0,
+"gv": 1,
+"m": "Örebro SK",
+"v": "IF Elfsborg"
+},
+{
+"id": "942399",
+"data": "2009-04-10",
+"gm": 2,
+"gv": 0,
+"m": "IF Brommapojkarna",
+"v": "BK Häcken"
+},
+{
+"id": "942400",
+"data": "2009-04-10",
+"gm": 1,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "Trelleborgs FF"
+},
+{
+"id": "942401",
+"data": "2009-04-11",
+"gm": 6,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Djurgårdens IF"
+},
+{
+"id": "942402",
+"data": "2009-04-12",
+"gm": 1,
+"gv": 2,
+"m": "Hammarby IF",
+"v": "Gefle IF"
+},
+{
+"id": "942403",
+"data": "2009-04-13",
+"gm": 1,
+"gv": 4,
+"m": "GAIS",
+"v": "Helsingborgs IF"
+},
+{
+"id": "942404",
+"data": "2009-04-13",
+"gm": 3,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Örgryte IS"
+},
+{
+"id": "942405",
+"data": "2009-04-13",
+"gm": 0,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "AIK"
+},
+{
+"id": "942406",
+"data": "2009-04-15",
+"gm": 0,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Gefle IF"
+},
+{
+"id": "942407",
+"data": "2009-04-15",
+"gm": 4,
+"gv": 1,
+"m": "BK Häcken",
+"v": "IFK Göteborg"
+},
+{
+"id": "942408",
+"data": "2009-04-15",
+"gm": 0,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "942409",
+"data": "2009-04-16",
+"gm": 1,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Hammarby IF"
+},
+{
+"id": "942410",
+"data": "2009-04-16",
+"gm": 3,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "GAIS"
+},
+{
+"id": "942411",
+"data": "2009-04-16",
+"gm": 0,
+"gv": 1,
+"m": "AIK",
+"v": "Malmö FF"
+},
+{
+"id": "942412",
+"data": "2009-04-16",
+"gm": 0,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "Örebro SK"
+},
+{
+"id": "942413",
+"data": "2009-04-16",
+"gm": 1,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Kalmar FF"
+},
+{
+"id": "944657",
+"data": "2009-04-19",
+"gm": 2,
+"gv": 3,
+"m": "IF Brommapojkarna",
+"v": "AIK"
+},
+{
+"id": "944658",
+"data": "2009-04-19",
+"gm": 1,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "944659",
+"data": "2009-04-19",
+"gm": 0,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "Halmstads BK"
+},
+{
+"id": "944660",
+"data": "2009-04-19",
+"gm": 1,
+"gv": 2,
+"m": "Gefle IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "944661",
+"data": "2009-04-19",
+"gm": 3,
+"gv": 0,
+"m": "GAIS",
+"v": "BK Häcken"
+},
+{
+"id": "944662",
+"data": "2009-04-20",
+"gm": 3,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Örgryte IS"
+},
+{
+"id": "944663",
+"data": "2009-04-20",
+"gm": 2,
+"gv": 0,
+"m": "Örebro SK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "944664",
+"data": "2009-04-20",
+"gm": 3,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "944665",
+"data": "2009-04-22",
+"gm": 1,
+"gv": 0,
+"m": "BK Häcken",
+"v": "Trelleborgs FF"
+},
+{
+"id": "944666",
+"data": "2009-04-22",
+"gm": 1,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Malmö FF"
+},
+{
+"id": "944667",
+"data": "2009-04-23",
+"gm": 0,
+"gv": 0,
+"m": "Gefle IF",
+"v": "GAIS"
+},
+{
+"id": "944668",
+"data": "2009-04-23",
+"gm": 0,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "AIK"
+},
+{
+"id": "944669",
+"data": "2009-04-23",
+"gm": 1,
+"gv": 3,
+"m": "Helsingborgs IF",
+"v": "Halmstads BK"
+},
+{
+"id": "944670",
+"data": "2009-04-23",
+"gm": 2,
+"gv": 1,
+"m": "Örebro SK",
+"v": "Kalmar FF"
+},
+{
+"id": "944671",
+"data": "2009-04-23",
+"gm": 0,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "944672",
+"data": "2009-04-24",
+"gm": 0,
+"gv": 2,
+"m": "Djurgårdens IF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "944673",
+"data": "2009-04-28",
+"gm": 1,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Örebro SK"
+},
+{
+"id": "944674",
+"data": "2009-04-29",
+"gm": 2,
+"gv": 2,
+"m": "GAIS",
+"v": "Hammarby IF"
+},
+{
+"id": "944675",
+"data": "2009-04-29",
+"gm": 0,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Gefle IF"
+},
+{
+"id": "944676",
+"data": "2009-04-29",
+"gm": 3,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "Djurgårdens IF"
+},
+{
+"id": "944677",
+"data": "2009-04-29",
+"gm": 0,
+"gv": 3,
+"m": "AIK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "944678",
+"data": "2009-05-01",
+"gm": 2,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "BK Häcken"
+},
+{
+"id": "944679",
+"data": "2009-05-01",
+"gm": 2,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "Örgryte IS"
+},
+{
+"id": "944680",
+"data": "2009-05-01",
+"gm": 1,
+"gv": 1,
+"m": "IF Brommapojkarna",
+"v": "IF Elfsborg"
+},
+{
+"id": "944681",
+"data": "2009-05-04",
+"gm": 2,
+"gv": 0,
+"m": "Gefle IF",
+"v": "Örebro SK"
+},
+{
+"id": "944682",
+"data": "2009-05-04",
+"gm": 1,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Malmö FF"
+},
+{
+"id": "944683",
+"data": "2009-05-04",
+"gm": 2,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "GAIS"
+},
+{
+"id": "944684",
+"data": "2009-05-04",
+"gm": 2,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "IFK Göteborg"
+},
+{
+"id": "944685",
+"data": "2009-05-05",
+"gm": 1,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "AIK"
+},
+{
+"id": "944686",
+"data": "2009-05-05",
+"gm": 2,
+"gv": 2,
+"m": "BK Häcken",
+"v": "Halmstads BK"
+},
+{
+"id": "944687",
+"data": "2009-05-06",
+"gm": 1,
+"gv": 4,
+"m": "Hammarby IF",
+"v": "Kalmar FF"
+},
+{
+"id": "944688",
+"data": "2009-05-08",
+"gm": 1,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "946180",
+"data": "2009-05-07",
+"gm": 3,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Gefle IF"
+},
+{
+"id": "946288",
+"data": "2009-05-09",
+"gm": 2,
+"gv": 0,
+"m": "AIK",
+"v": "BK Häcken"
+},
+{
+"id": "946289",
+"data": "2009-05-10",
+"gm": 2,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "946290",
+"data": "2009-05-10",
+"gm": 2,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "Örgryte IS"
+},
+{
+"id": "946291",
+"data": "2009-05-10",
+"gm": 1,
+"gv": 1,
+"m": "GAIS",
+"v": "IF Elfsborg"
+},
+{
+"id": "946292",
+"data": "2009-05-11",
+"gm": 2,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "946293",
+"data": "2009-05-11",
+"gm": 0,
+"gv": 3,
+"m": "IF Brommapojkarna",
+"v": "Helsingborgs IF"
+},
+{
+"id": "946294",
+"data": "2009-05-11",
+"gm": 2,
+"gv": 0,
+"m": "Örebro SK",
+"v": "Hammarby IF"
+},
+{
+"id": "946295",
+"data": "2009-05-16",
+"gm": 4,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Halmstads BK"
+},
+{
+"id": "946296",
+"data": "2009-05-17",
+"gm": 1,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "Malmö FF"
+},
+{
+"id": "946297",
+"data": "2009-05-17",
+"gm": 2,
+"gv": 0,
+"m": "Örebro SK",
+"v": "GAIS"
+},
+{
+"id": "946298",
+"data": "2009-05-17",
+"gm": 2,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Kalmar FF"
+},
+{
+"id": "946299",
+"data": "2009-05-17",
+"gm": 3,
+"gv": 2,
+"m": "Gefle IF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "946300",
+"data": "2009-05-18",
+"gm": 0,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "BK Häcken"
+},
+{
+"id": "946301",
+"data": "2009-05-18",
+"gm": 2,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "946302",
+"data": "2009-05-18",
+"gm": 0,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "AIK"
+},
+{
+"id": "946303",
+"data": "2009-05-20",
+"gm": 0,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Örebro SK"
+},
+{
+"id": "946304",
+"data": "2009-05-20",
+"gm": 0,
+"gv": 1,
+"m": "IF Brommapojkarna",
+"v": "Hammarby IF"
+},
+{
+"id": "946305",
+"data": "2009-05-20",
+"gm": 0,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "Gefle IF"
+},
+{
+"id": "946306",
+"data": "2009-05-21",
+"gm": 1,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "Örgryte IS"
+},
+{
+"id": "946307",
+"data": "2009-05-21",
+"gm": 0,
+"gv": 1,
+"m": "GAIS",
+"v": "IFK Göteborg"
+},
+{
+"id": "946308",
+"data": "2009-05-21",
+"gm": 0,
+"gv": 0,
+"m": "AIK",
+"v": "IF Elfsborg"
+},
+{
+"id": "946309",
+"data": "2009-05-21",
+"gm": 3,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "946310",
+"data": "2009-05-22",
+"gm": 3,
+"gv": 0,
+"m": "BK Häcken",
+"v": "Helsingborgs IF"
+},
+{
+"id": "946311",
+"data": "2009-05-23",
+"gm": 0,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "Halmstads BK"
+},
+{
+"id": "946312",
+"data": "2009-05-24",
+"gm": 2,
+"gv": 2,
+"m": "GAIS",
+"v": "Kalmar FF"
+},
+{
+"id": "946313",
+"data": "2009-05-25",
+"gm": 1,
+"gv": 0,
+"m": "Gefle IF",
+"v": "AIK"
+},
+{
+"id": "946314",
+"data": "2009-05-25",
+"gm": 2,
+"gv": 2,
+"m": "Örebro SK",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "946315",
+"data": "2009-05-25",
+"gm": 1,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Trelleborgs FF"
+},
+{
+"id": "946316",
+"data": "2009-05-25",
+"gm": 3,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "Örgryte IS"
+},
+{
+"id": "946317",
+"data": "2009-05-25",
+"gm": 2,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Malmö FF"
+},
+{
+"id": "946318",
+"data": "2009-05-26",
+"gm": 1,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "BK Häcken"
+},
+{
+"id": "946319",
+"data": "2009-05-28",
+"gm": 1,
+"gv": 0,
+"m": "AIK",
+"v": "Hammarby IF"
+},
+{
+"id": "946320",
+"data": "2009-05-29",
+"gm": 1,
+"gv": 1,
+"m": "BK Häcken",
+"v": "IF Elfsborg"
+},
+{
+"id": "946321",
+"data": "2009-05-30",
+"gm": 4,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "946322",
+"data": "2009-05-30",
+"gm": 2,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "Gefle IF"
+},
+{
+"id": "946323",
+"data": "2009-05-31",
+"gm": 1,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "Örebro SK"
+},
+{
+"id": "946324",
+"data": "2009-05-31",
+"gm": 2,
+"gv": 2,
+"m": "Malmö FF",
+"v": "GAIS"
+},
+{
+"id": "946325",
+"data": "2009-05-31",
+"gm": 0,
+"gv": 0,
+"m": "Örgryte IS",
+"v": "Djurgårdens IF"
+},
+{
+"id": "946326",
+"data": "2009-05-31",
+"gm": 2,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "947864",
+"data": "2009-07-04",
+"gm": 1,
+"gv": 0,
+"m": "IF Brommapojkarna",
+"v": "GAIS"
+},
+{
+"id": "947865",
+"data": "2009-07-04",
+"gm": 2,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "947866",
+"data": "2009-07-05",
+"gm": 1,
+"gv": 1,
+"m": "Gefle IF",
+"v": "BK Häcken"
+},
+{
+"id": "947867",
+"data": "2009-07-05",
+"gm": 2,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "947868",
+"data": "2009-07-05",
+"gm": 1,
+"gv": 1,
+"m": "Örebro SK",
+"v": "AIK"
+},
+{
+"id": "947869",
+"data": "2009-07-06",
+"gm": 3,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Örgryte IS"
+},
+{
+"id": "947870",
+"data": "2009-07-06",
+"gm": 1,
+"gv": 2,
+"m": "Malmö FF",
+"v": "Kalmar FF"
+},
+{
+"id": "947871",
+"data": "2009-07-06",
+"gm": 0,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "IFK Göteborg"
+},
+{
+"id": "953256",
+"data": "2009-07-11",
+"gm": 6,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "953257",
+"data": "2009-07-12",
+"gm": 3,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "953258",
+"data": "2009-07-12",
+"gm": 1,
+"gv": 1,
+"m": "GAIS",
+"v": "Halmstads BK"
+},
+{
+"id": "953259",
+"data": "2009-07-12",
+"gm": 1,
+"gv": 1,
+"m": "IF Brommapojkarna",
+"v": "Malmö FF"
+},
+{
+"id": "953260",
+"data": "2009-07-12",
+"gm": 2,
+"gv": 0,
+"m": "BK Häcken",
+"v": "Hammarby IF"
+},
+{
+"id": "953261",
+"data": "2009-07-13",
+"gm": 2,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "Gefle IF"
+},
+{
+"id": "953262",
+"data": "2009-07-13",
+"gm": 0,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "Örebro SK"
+},
+{
+"id": "953263",
+"data": "2009-07-13",
+"gm": 1,
+"gv": 0,
+"m": "AIK",
+"v": "IFK Göteborg"
+},
+{
+"id": "953264",
+"data": "2009-07-18",
+"gm": 3,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "953265",
+"data": "2009-07-19",
+"gm": 1,
+"gv": 2,
+"m": "Djurgårdens IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "953266",
+"data": "2009-07-19",
+"gm": 0,
+"gv": 2,
+"m": "Gefle IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "953267",
+"data": "2009-07-19",
+"gm": 3,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Trelleborgs FF"
+},
+{
+"id": "953268",
+"data": "2009-07-20",
+"gm": 0,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Örgryte IS"
+},
+{
+"id": "953269",
+"data": "2009-07-20",
+"gm": 1,
+"gv": 3,
+"m": "Örebro SK",
+"v": "BK Häcken"
+},
+{
+"id": "953270",
+"data": "2009-07-20",
+"gm": 0,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Halmstads BK"
+},
+{
+"id": "953271",
+"data": "2009-07-20",
+"gm": 2,
+"gv": 2,
+"m": "GAIS",
+"v": "AIK"
+},
+{
+"id": "953272",
+"data": "2009-07-25",
+"gm": 1,
+"gv": 2,
+"m": "IF Brommapojkarna",
+"v": "Kalmar FF"
+},
+{
+"id": "953273",
+"data": "2009-07-26",
+"gm": 3,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Djurgårdens IF"
+},
+{
+"id": "953274",
+"data": "2009-07-26",
+"gm": 2,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Gefle IF"
+},
+{
+"id": "953275",
+"data": "2009-07-26",
+"gm": 2,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "953276",
+"data": "2009-07-27",
+"gm": 2,
+"gv": 2,
+"m": "BK Häcken",
+"v": "Örebro SK"
+},
+{
+"id": "953277",
+"data": "2009-07-27",
+"gm": 1,
+"gv": 0,
+"m": "AIK",
+"v": "GAIS"
+},
+{
+"id": "953278",
+"data": "2009-07-27",
+"gm": 0,
+"gv": 3,
+"m": "Halmstads BK",
+"v": "Malmö FF"
+},
+{
+"id": "953279",
+"data": "2009-07-27",
+"gm": 0,
+"gv": 0,
+"m": "Örgryte IS",
+"v": "Hammarby IF"
+},
+{
+"id": "963254",
+"data": "2009-07-30",
+"gm": 0,
+"gv": 0,
+"m": "Malmö FF",
+"v": "AIK"
+},
+{
+"id": "963255",
+"data": "2009-08-02",
+"gm": 2,
+"gv": 1,
+"m": "IF Brommapojkarna",
+"v": "Halmstads BK"
+},
+{
+"id": "963256",
+"data": "2009-08-02",
+"gm": 2,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "BK Häcken"
+},
+{
+"id": "963257",
+"data": "2009-08-02",
+"gm": 3,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "IF Elfsborg"
+},
+{
+"id": "963258",
+"data": "2009-08-03",
+"gm": 2,
+"gv": 2,
+"m": "Örebro SK",
+"v": "Örgryte IS"
+},
+{
+"id": "963259",
+"data": "2009-08-03",
+"gm": 0,
+"gv": 1,
+"m": "GAIS",
+"v": "Trelleborgs FF"
+},
+{
+"id": "963260",
+"data": "2009-08-03",
+"gm": 2,
+"gv": 0,
+"m": "Gefle IF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "963261",
+"data": "2009-08-03",
+"gm": 1,
+"gv": 2,
+"m": "Hammarby IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "963262",
+"data": "2009-08-06",
+"gm": 1,
+"gv": 0,
+"m": "BK Häcken",
+"v": "GAIS"
+},
+{
+"id": "963263",
+"data": "2009-08-08",
+"gm": 2,
+"gv": 1,
+"m": "AIK",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "963264",
+"data": "2009-08-08",
+"gm": 0,
+"gv": 2,
+"m": "Trelleborgs FF",
+"v": "Malmö FF"
+},
+{
+"id": "963265",
+"data": "2009-08-09",
+"gm": 1,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "IFK Göteborg"
+},
+{
+"id": "963266",
+"data": "2009-08-09",
+"gm": 0,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "Hammarby IF"
+},
+{
+"id": "963267",
+"data": "2009-08-09",
+"gm": 2,
+"gv": 3,
+"m": "IF Elfsborg",
+"v": "Gefle IF"
+},
+{
+"id": "963268",
+"data": "2009-08-09",
+"gm": 2,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "Kalmar FF"
+},
+{
+"id": "963269",
+"data": "2009-08-09",
+"gm": 0,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "Örebro SK"
+},
+{
+"id": "966439",
+"data": "2009-08-15",
+"gm": 1,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "Gefle IF"
+},
+{
+"id": "966440",
+"data": "2009-08-15",
+"gm": 2,
+"gv": 3,
+"m": "Hammarby IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "966441",
+"data": "2009-08-16",
+"gm": 2,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "Helsingborgs IF"
+},
+{
+"id": "966442",
+"data": "2009-08-16",
+"gm": 2,
+"gv": 2,
+"m": "IF Brommapojkarna",
+"v": "Trelleborgs FF"
+},
+{
+"id": "966443",
+"data": "2009-08-17",
+"gm": 1,
+"gv": 2,
+"m": "Malmö FF",
+"v": "BK Häcken"
+},
+{
+"id": "966444",
+"data": "2009-08-17",
+"gm": 1,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "AIK"
+},
+{
+"id": "966445",
+"data": "2009-08-17",
+"gm": 2,
+"gv": 0,
+"m": "Örebro SK",
+"v": "Djurgårdens IF"
+},
+{
+"id": "966446",
+"data": "2009-08-17",
+"gm": 1,
+"gv": 0,
+"m": "GAIS",
+"v": "Örgryte IS"
+},
+{
+"id": "966777",
+"data": "2009-08-22",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "Kalmar FF"
+},
+{
+"id": "966778",
+"data": "2009-08-23",
+"gm": 0,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "GAIS"
+},
+{
+"id": "966779",
+"data": "2009-08-23",
+"gm": 2,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Örebro SK"
+},
+{
+"id": "966780",
+"data": "2009-08-24",
+"gm": 1,
+"gv": 0,
+"m": "Gefle IF",
+"v": "Hammarby IF"
+},
+{
+"id": "966781",
+"data": "2009-08-24",
+"gm": 1,
+"gv": 0,
+"m": "Örgryte IS",
+"v": "Malmö FF"
+},
+{
+"id": "966782",
+"data": "2009-08-24",
+"gm": 0,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "966783",
+"data": "2009-08-24",
+"gm": 4,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "Halmstads BK"
+},
+{
+"id": "966784",
+"data": "2009-08-25",
+"gm": 5,
+"gv": 1,
+"m": "BK Häcken",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "971027",
+"data": "2009-08-29",
+"gm": 1,
+"gv": 0,
+"m": "AIK",
+"v": "Trelleborgs FF"
+},
+{
+"id": "971028",
+"data": "2009-08-30",
+"gm": 3,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "Hammarby IF"
+},
+{
+"id": "971029",
+"data": "2009-08-30",
+"gm": 0,
+"gv": 4,
+"m": "Halmstads BK",
+"v": "BK Häcken"
+},
+{
+"id": "971030",
+"data": "2009-08-30",
+"gm": 4,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "IF Elfsborg"
+},
+{
+"id": "971031",
+"data": "2009-08-31",
+"gm": 1,
+"gv": 2,
+"m": "IF Brommapojkarna",
+"v": "Örgryte IS"
+},
+{
+"id": "971032",
+"data": "2009-08-31",
+"gm": 2,
+"gv": 0,
+"m": "Örebro SK",
+"v": "Gefle IF"
+},
+{
+"id": "971033",
+"data": "2009-08-31",
+"gm": 1,
+"gv": 1,
+"m": "GAIS",
+"v": "Djurgårdens IF"
+},
+{
+"id": "971034",
+"data": "2009-08-31",
+"gm": 0,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "972749",
+"data": "2009-09-12",
+"gm": 2,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "GAIS"
+},
+{
+"id": "972750",
+"data": "2009-09-12",
+"gm": 1,
+"gv": 2,
+"m": "Trelleborgs FF",
+"v": "Kalmar FF"
+},
+{
+"id": "972751",
+"data": "2009-09-13",
+"gm": 0,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "972752",
+"data": "2009-09-13",
+"gm": 0,
+"gv": 3,
+"m": "Gefle IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "972753",
+"data": "2009-09-13",
+"gm": 0,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Örebro SK"
+},
+{
+"id": "972754",
+"data": "2009-09-14",
+"gm": 0,
+"gv": 2,
+"m": "BK Häcken",
+"v": "AIK"
+},
+{
+"id": "972755",
+"data": "2009-09-14",
+"gm": 1,
+"gv": 2,
+"m": "Djurgårdens IF",
+"v": "Malmö FF"
+},
+{
+"id": "972756",
+"data": "2009-09-15",
+"gm": 2,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "Halmstads BK"
+},
+{
+"id": "972757",
+"data": "2009-09-17",
+"gm": 4,
+"gv": 0,
+"m": "GAIS",
+"v": "Gefle IF"
+},
+{
+"id": "972758",
+"data": "2009-09-19",
+"gm": 2,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "972759",
+"data": "2009-09-20",
+"gm": 1,
+"gv": 4,
+"m": "IF Brommapojkarna",
+"v": "Djurgårdens IF"
+},
+{
+"id": "972760",
+"data": "2009-09-20",
+"gm": 2,
+"gv": 2,
+"m": "Trelleborgs FF",
+"v": "BK Häcken"
+},
+{
+"id": "972761",
+"data": "2009-09-20",
+"gm": 1,
+"gv": 3,
+"m": "Kalmar FF",
+"v": "Örebro SK"
+},
+{
+"id": "972762",
+"data": "2009-09-20",
+"gm": 2,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Hammarby IF"
+},
+{
+"id": "972763",
+"data": "2009-09-21",
+"gm": 5,
+"gv": 0,
+"m": "Malmö FF",
+"v": "IF Elfsborg"
+},
+{
+"id": "972764",
+"data": "2009-09-21",
+"gm": 3,
+"gv": 0,
+"m": "AIK",
+"v": "Örgryte IS"
+},
+{
+"id": "972768",
+"data": "2009-09-23",
+"gm": 1,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "972769",
+"data": "2009-09-23",
+"gm": 3,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "AIK"
+},
+{
+"id": "972765",
+"data": "2009-09-23",
+"gm": 0,
+"gv": 0,
+"m": "BK Häcken",
+"v": "Kalmar FF"
+},
+{
+"id": "972766",
+"data": "2009-09-23",
+"gm": 1,
+"gv": 2,
+"m": "Hammarby IF",
+"v": "GAIS"
+},
+{
+"id": "972767",
+"data": "2009-09-23",
+"gm": 0,
+"gv": 0,
+"m": "Örebro SK",
+"v": "IFK Göteborg"
+},
+{
+"id": "972770",
+"data": "2009-09-24",
+"gm": 0,
+"gv": 2,
+"m": "Djurgårdens IF",
+"v": "Halmstads BK"
+},
+{
+"id": "972771",
+"data": "2009-09-24",
+"gm": 0,
+"gv": 3,
+"m": "Gefle IF",
+"v": "Malmö FF"
+},
+{
+"id": "972772",
+"data": "2009-09-24",
+"gm": 0,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "Trelleborgs FF"
+},
+{
+"id": "972773",
+"data": "2009-09-26",
+"gm": 2,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "972774",
+"data": "2009-09-27",
+"gm": 3,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Hammarby IF"
+},
+{
+"id": "972775",
+"data": "2009-09-27",
+"gm": 4,
+"gv": 2,
+"m": "Trelleborgs FF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "972776",
+"data": "2009-09-28",
+"gm": 1,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "IF Elfsborg"
+},
+{
+"id": "972777",
+"data": "2009-09-28",
+"gm": 2,
+"gv": 0,
+"m": "AIK",
+"v": "Djurgårdens IF"
+},
+{
+"id": "972778",
+"data": "2009-09-28",
+"gm": 3,
+"gv": 0,
+"m": "GAIS",
+"v": "Örebro SK"
+},
+{
+"id": "972779",
+"data": "2009-09-29",
+"gm": 1,
+"gv": 0,
+"m": "IF Brommapojkarna",
+"v": "Gefle IF"
+},
+{
+"id": "972780",
+"data": "2009-09-29",
+"gm": 2,
+"gv": 0,
+"m": "BK Häcken",
+"v": "Örgryte IS"
+},
+{
+"id": "972781",
+"data": "2009-10-03",
+"gm": 0,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "972782",
+"data": "2009-10-03",
+"gm": 4,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "Kalmar FF"
+},
+{
+"id": "972783",
+"data": "2009-10-04",
+"gm": 1,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "BK Häcken"
+},
+{
+"id": "972784",
+"data": "2009-10-04",
+"gm": 1,
+"gv": 0,
+"m": "Gefle IF",
+"v": "Halmstads BK"
+},
+{
+"id": "972785",
+"data": "2009-10-04",
+"gm": 1,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "972786",
+"data": "2009-10-04",
+"gm": 0,
+"gv": 3,
+"m": "Örebro SK",
+"v": "Malmö FF"
+},
+{
+"id": "972787",
+"data": "2009-10-04",
+"gm": 0,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "AIK"
+},
+{
+"id": "972788",
+"data": "2009-10-05",
+"gm": 2,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "GAIS"
+},
+{
+"id": "972789",
+"data": "2009-10-17",
+"gm": 0,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "IF Elfsborg"
+},
+{
+"id": "972790",
+"data": "2009-10-17",
+"gm": 2,
+"gv": 2,
+"m": "Kalmar FF",
+"v": "GAIS"
+},
+{
+"id": "972791",
+"data": "2009-10-17",
+"gm": 1,
+"gv": 0,
+"m": "AIK",
+"v": "Gefle IF"
+},
+{
+"id": "972792",
+"data": "2009-10-18",
+"gm": 3,
+"gv": 0,
+"m": "IF Brommapojkarna",
+"v": "Örebro SK"
+},
+{
+"id": "972793",
+"data": "2009-10-18",
+"gm": 3,
+"gv": 0,
+"m": "Örgryte IS",
+"v": "Helsingborgs IF"
+},
+{
+"id": "972794",
+"data": "2009-10-19",
+"gm": 2,
+"gv": 1,
+"m": "BK Häcken",
+"v": "Djurgårdens IF"
+},
+{
+"id": "972795",
+"data": "2009-10-19",
+"gm": 1,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "Hammarby IF"
+},
+{
+"id": "972796",
+"data": "2009-10-19",
+"gm": 0,
+"gv": 1,
+"m": "Malmö FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "972797",
+"data": "2009-10-22",
+"gm": 2,
+"gv": 1,
+"m": "Örebro SK",
+"v": "Halmstads BK"
+},
+{
+"id": "972798",
+"data": "2009-10-23",
+"gm": 0,
+"gv": 3,
+"m": "IF Brommapojkarna",
+"v": "IFK Göteborg"
+},
+{
+"id": "972799",
+"data": "2009-10-23",
+"gm": 1,
+"gv": 1,
+"m": "GAIS",
+"v": "Malmö FF"
+},
+{
+"id": "972800",
+"data": "2009-10-24",
+"gm": 2,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "Örgryte IS"
+},
+{
+"id": "972801",
+"data": "2009-10-24",
+"gm": 1,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "Kalmar FF"
+},
+{
+"id": "972802",
+"data": "2009-10-25",
+"gm": 1,
+"gv": 2,
+"m": "Hammarby IF",
+"v": "AIK"
+},
+{
+"id": "972803",
+"data": "2009-10-25",
+"gm": 2,
+"gv": 1,
+"m": "Gefle IF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "972804",
+"data": "2009-10-25",
+"gm": 1,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "BK Häcken"
+},
+{
+"id": "972805",
+"data": "2009-10-26",
+"gm": 0,
+"gv": 1,
+"m": "GAIS",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "972806",
+"data": "2009-10-27",
+"gm": 5,
+"gv": 4,
+"m": "Kalmar FF",
+"v": "Malmö FF"
+},
+{
+"id": "972807",
+"data": "2009-10-27",
+"gm": 2,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "Halmstads BK"
+},
+{
+"id": "972808",
+"data": "2009-10-28",
+"gm": 0,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "972809",
+"data": "2009-10-28",
+"gm": 0,
+"gv": 0,
+"m": "BK Häcken",
+"v": "Gefle IF"
+},
+{
+"id": "972810",
+"data": "2009-10-28",
+"gm": 4,
+"gv": 2,
+"m": "Trelleborgs FF",
+"v": "Hammarby IF"
+},
+{
+"id": "972811",
+"data": "2009-10-28",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "Örebro SK"
+},
+{
+"id": "972812",
+"data": "2009-10-28",
+"gm": 1,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "IF Elfsborg"
+},
+{
+"id": "972813",
+"data": "2009-11-01",
+"gm": 1,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Helsingborgs IF"
+},
+{
+"id": "972814",
+"data": "2009-11-01",
+"gm": 2,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Kalmar FF"
+},
+{
+"id": "972815",
+"data": "2009-11-01",
+"gm": 2,
+"gv": 2,
+"m": "Gefle IF",
+"v": "Örgryte IS"
+},
+{
+"id": "972816",
+"data": "2009-11-01",
+"gm": 0,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "BK Häcken"
+},
+{
+"id": "972817",
+"data": "2009-11-01",
+"gm": 1,
+"gv": 1,
+"m": "Örebro SK",
+"v": "Trelleborgs FF"
+},
+{
+"id": "972818",
+"data": "2009-11-01",
+"gm": 1,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "AIK"
+},
+{
+"id": "972819",
+"data": "2009-11-01",
+"gm": 1,
+"gv": 3,
+"m": "Halmstads BK",
+"v": "GAIS"
+},
+{
+"id": "972820",
+"data": "2009-11-01",
+"gm": 1,
+"gv": 1,
+"m": "Malmö FF",
+"v": "IF Brommapojkarna"
+}
+]

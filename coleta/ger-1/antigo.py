@@ -140,13 +140,23 @@ def _clube_wiki(cel: str, a: int) -> str | None:
 def _gols_wiki(cel: str) -> list[dict]:
     res = []
     for parte in re.split(r"<br\s*/?>", cel or ""):
+        # RC5-132: "&nbsp;" entre os gols ("[[Franz Binder|Binder]] {{goal|62}}&nbsp;{{goal|65|pen.}}", 1940/41) e o pênalti
+        # escrito depois do gol ("Baßler {{goal|72}} ([[Penalty kick (association football)|pen.]])", final de 1955) ficavam
+        # no nome do jogador
+        parte = parte.replace("&nbsp;", " ")
+        pen = re.search(r"\(\s*(?:\[\[[^\]|]*\|)?pen\.?(?:\]\])?\s*\)", parte, flags=re.I)
+        if pen:
+            parte = parte[:pen.start()] + parte[pen.end():]
         jog = limpar(re.sub(r"\{\{goal[^}]*\}\}", "", parte, flags=re.I))
+        n0 = len(res)
         for g in re.findall(r"\{\{goal\|([^}]*)\}\}", parte, flags=re.I):
             for item in [x.strip() for x in g.split("|")]:
                 if re.match(r"^\d+", item):
                     res.append({"jogador": jog, "minuto": int(re.match(r"\d+", item).group()), "tipo": "normal"})
                 elif res and re.match(r"(?i)^(o\.?g|pen)", item):
                     res[-1]["tipo"] = "contra" if item.lower().startswith("o") else "penalti"
+        if pen and len(res) > n0:
+            res[-1]["tipo"] = "penalti"
     return res
 
 

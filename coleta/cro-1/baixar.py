@@ -9,7 +9,14 @@ Fontes (cada uma numa pasta de data/coleta/cro-1/):
 A ESPN não tem a liga croata (a liga "cro.1" responde 400) e o football-data também não: sem autores dos gols e cartões
 por elas.
 
-Uso: python coleta/cro-1/baixar.py ogol rsssf wiki
+Fontes da revisão de 24/12/2026 (achados CRO1-001 a CRO1-012; leitores em ler_fontes.py; páginas em data/cache/, o que o
+importador lê em JSON):
+  hnl            arquivo oficial da liga (hnl.hr), 17 temporadas;
+  transfermarkt  calendário com a rodada de 12 temporadas e os artilheiros de 2012/13;
+  hns            lista oficial de artilheiros da federação (PDF, gols de cada jogador por temporada);
+  hrwiki         Wikipédia em croata, 1995/96 e 2012/13.
+
+Uso: python coleta/cro-1/baixar.py ogol rsssf wiki hnl transfermarkt hns hrwiki
 """
 from __future__ import annotations
 
@@ -96,6 +103,78 @@ def wiki() -> None:
             if txt:
                 modelos[titulo].write_text(txt, encoding="utf-8")
                 print(f"wiki {titulo}: {len(txt)}", flush=True)
+
+
+# fontes da revisão (24/12/2026, achados CRO1-001 a CRO1-012): só as temporadas que as correções usam
+HNL_TEMPORADAS = ["1992/93", "1995/96", "1997/98", "1998/99", "2005/06", "2008/09", "2009/10", "2010/11", "2011/12",
+                  "2013/14", "2016/17", "2017/18", "2018/19", "2019/20", "2023/24", "2024/25", "2025/26"]
+TM_ANOS = [2005, 2008, 2009, 2011, 2013, 2016, 2017, 2018, 2019, 2023, 2024, 2025]
+
+
+def _json(arq: Path, dados) -> None:
+    arq.parent.mkdir(parents=True, exist_ok=True)
+    arq.write_text(json.dumps(dados, ensure_ascii=False, indent=0), encoding="utf-8")
+
+
+def hnl() -> None:
+    """Arquivo oficial da liga (hnl.hr/povijest/rezultati-i-poretci/?sid=N; N = 1 para 1992 ... 35 para 2025/26): jogos
+    com data e rodada e as tabelas oficiais de cada fase. Páginas em data/cache/hnl-cro-1/; o que o importador lê em
+    data/coleta/cro-1/hnl/<temporada>.json."""
+    import ler_fontes
+    for t in HNL_TEMPORADAS:
+        n = TEMPORADAS.index(t) + 1
+        d = pegar(f"https://hnl.hr/povijest/rezultati-i-poretci/?sid={n}", CACHE / "hnl-cro-1" / f"sid_{n}.html", espera=3.0)
+        r = ler_fontes.hnl(d.decode("utf-8"))
+        _json(DADOS / "hnl" / f"{t.replace('/', '-')}.json",
+              {"url": f"https://hnl.hr/povijest/rezultati-i-poretci/?sid={n}", **r})
+        print(f"hnl {t}: sid={n}, {len(r['jogos'])} jogos, {len(r['tabelas'])} tabelas", flush=True)
+
+
+def transfermarkt() -> None:
+    """transfermarkt (KR1): o calendário com a rodada de cada jogo (gesamtspielplan) das temporadas que as correções
+    usam, e a lista de artilheiros de 2012/13 (torschuetzenliste). Páginas em data/cache/transfermarkt-cro-1/; o que o
+    importador lê em data/coleta/cro-1/transfermarkt/."""
+    import ler_fontes
+    for a in TM_ANOS:
+        url = f"https://www.transfermarkt.com/1-hnl/gesamtspielplan/wettbewerb/KR1/saison_id/{a}"
+        d = pegar(url, CACHE / "transfermarkt-cro-1" / f"gesamtspielplan_{a}.html", espera=3.0)
+        js = ler_fontes.tm_calendario(d.decode("utf-8"))
+        _json(DADOS / "transfermarkt" / f"calendario_{a}-{(a + 1) % 100:02d}.json", {"url": url, "jogos": js})
+        print(f"transfermarkt {a}: {len(js)} jogos", flush=True)
+    url = "https://www.transfermarkt.com/1-hnl/torschuetzenliste/wettbewerb/KR1/saison_id/2012/altersklasse/alle/detailpos//plus/1"
+    d = pegar(url, CACHE / "transfermarkt-cro-1" / "torschuetzenliste_2012.html", espera=3.0)
+    js = ler_fontes.tm_artilheiros(d.decode("utf-8"))
+    _json(DADOS / "transfermarkt" / "artilheiros_2012-13.json", {"url": url, "artilheiros": js})
+    print(f"transfermarkt artilheiros 2012/13: {len(js)}", flush=True)
+
+
+def hns() -> None:
+    """PDF oficial da federação (HNS) com os gols de cada jogador em cada temporada da 1ª divisão, ligado na página
+    hnl.hr/povijest/ljestvica-strijelaca/ (com a temporada 2024/25). PDF em data/cache/hns-cro-1/; o que o importador lê
+    em data/coleta/cro-1/hns/strijelci.json ({jogador: {temporada: gols}})."""
+    import ler_fontes
+    url = "https://hns.family/files/documents/24417/Strijelci%20SuperSport%20HNL%20-%20bez%20AG%20sa%2024-25.pdf"
+    arq = CACHE / "hns-cro-1" / "strijelci_2024-25.pdf"
+    pegar(url, arq, espera=3.0)
+    js = ler_fontes.hns_strijelci(arq)
+    _json(DADOS / "hns" / "strijelci.json", {"url": url, "jogadores": js})
+    print(f"hns: {len(js)} jogadores", flush=True)
+
+
+def hrwiki() -> None:
+    """Wikipédia em croata: o artigo "1. HNL <temporada>" das temporadas da revisão (wikitexto pela API), para a data da
+    rodada e o artilheiro. Em data/coleta/cro-1/wikipedia-hr/."""
+    import urllib.parse
+    for t in ("1995/96", "2012/13"):
+        a = int(t[:4])
+        titulo = f"1. HNL {a}./{(a + 1) % 100:02d}."
+        url = "https://hr.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
+            {"action": "parse", "page": titulo, "prop": "wikitext", "redirects": 1, "format": "json", "formatversion": 2})
+        d = pegar(url, CACHE / "wikipedia-hr-cro-1" / f"{t.replace('/', '-')}.json", espera=3.0)
+        destino = DADOS / "wikipedia-hr" / f"1. HNL {a}.-{(a + 1) % 100:02d}..wiki"
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        destino.write_text(json.loads(d)["parse"]["wikitext"], encoding="utf-8")
+        print(f"wikipedia hr {t}: {destino.name}", flush=True)
 
 
 def ogol(faixa: str | None = None) -> None:

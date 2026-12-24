@@ -2245,7 +2245,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0095,Galatasaray,Shabani Nonda,11,,normal,ESPN
 2009-0095,Galatasaray,Harry Kewell,45,,normal,ESPN
 2009-0096,Diyarbakırspor,Adnan Güngör,45,,normal,ESPN
-2009-0096,Gaziantepspor,Luis Pereira de Sousa Jorginho,88,,normal,ESPN
+2009-0096,Gaziantepspor,Jorginho,88,,normal,ESPN
 2009-0096,Gaziantepspor,Olcan Adin,90,,normal,ESPN
 2009-0097,Manisaspor,Ergin Keles,1,,normal,ESPN
 2009-0097,Manisaspor,Josh Simpson,50,,normal,ESPN
@@ -2560,8 +2560,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0245,Bursaspor,Dimitar Ivanov Ivankov,14,,penalti,ESPN
 2009-0245,Bursaspor,Omer Erdogan,80,,normal,ESPN
 2009-0246,Diyarbakırspor,Alper Aydin,1,,normal,ESPN
-2009-0246,Gaziantepspor,Luis Pereira de Sousa Jorginho,31,,normal,ESPN
-2009-0246,Gaziantepspor,Luis Pereira de Sousa Jorginho,57,,normal,ESPN
+2009-0246,Gaziantepspor,Jorginho,31,,normal,ESPN
+2009-0246,Gaziantepspor,Jorginho,57,,normal,ESPN
 2009-0246,Gaziantepspor,Erman Ozgur,83,,normal,ESPN
 2009-0247,Eskişehirspor,Sezer Ozturk,36,,normal,ESPN
 2009-0247,Eskişehirspor,Erkan Zengin,81,,normal,ESPN
@@ -3599,7 +3599,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0246,Kasımpaşa,Ezequiel Scarione,62,,normal,ESPN
 2014-0246,Kasımpaşa,Ryan Babel,68,,normal,ESPN
 2014-0246,Çaykur Rizespor,Leonard Kweuke,72,,normal,ESPN
-2014-0248,İstanbul Başakşehir,Marcio Jose da Costa Mossoro,16,,normal,ESPN
+2014-0248,İstanbul Başakşehir,Mossoró,16,,normal,ESPN
 2014-0248,Bursaspor,Cedric Bakambu,49,,normal,ESPN
 2014-0248,Bursaspor,Jose Fernandao,68,,penalti,ESPN
 2014-0248,Bursaspor,Cedric Bakambu,76,,normal,ESPN
@@ -4089,7 +4089,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0123,Mersin İdmanyurdu,Serkan Balci,71,,normal,ESPN
 2015-0123,Mersin İdmanyurdu,Welliton,74,,normal,ESPN
 2015-0124,İstanbul Başakşehir,Bekir Irtegün,78,,normal,ESPN
-2015-0124,İstanbul Başakşehir,Marcio Jose da Costa Mossoro,84,,normal,ESPN
+2015-0124,İstanbul Başakşehir,Mossoró,84,,normal,ESPN
 2015-0125,Akhisarspor,Douglas Ferreira,90,2,normal,ESPN
 2015-0126,Trabzonspor,Óscar Cardozo,17,,normal,ESPN
 2015-0126,Trabzonspor,Mehmet Ekici,56,,penalti,ESPN
@@ -4353,7 +4353,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0239,Sivasspor,Burhan Eser,22,,normal,ESPN
 2015-0239,Bursaspor,Deniz Yilmaz,90,,normal,ESPN
 2015-0240,İstanbul Başakşehir,Edin Visca,8,,penalti,ESPN
-2015-0240,İstanbul Başakşehir,Marcio Jose da Costa Mossoro,31,,normal,ESPN
+2015-0240,İstanbul Başakşehir,Mossoró,31,,normal,ESPN
 2015-0240,İstanbul Başakşehir,Hakan Özmert,49,,normal,ESPN
 2015-0241,Beşiktaş,Jose Ernesto Sosa,28,,normal,ESPN
 2015-0241,Kasımpaşa,Yonathan Del Valle,29,,normal,ESPN
@@ -5459,7 +5459,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0041,Fenerbahçe,Vincent Janssen,17,,normal,ESPN
 2017-0041,Alanyaspor,Emre Akbaba,42,,normal,ESPN
 2017-0041,Fenerbahçe,Mathieu Valbuena,45,2,normal,ESPN
-2017-0041,Fenerbahçe,Giuliano ,60,,penalti,ESPN
+2017-0041,Fenerbahçe,Giuliano,60,,penalti,ESPN
 2017-0041,Fenerbahçe,Mathieu Valbuena,90,5,normal,ESPN
 2017-0042,Sivasspor,Arouna Koné,3,,penalti,ESPN
 2017-0042,Ankaraspor,Numan Çürüksu,10,,normal,ESPN
@@ -5485,7 +5485,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0046,Alanyaspor,Junior Fernándes,55,,normal,ESPN
 2017-0046,Alanyaspor,Vágner Love,68,,penalti,ESPN
 2017-0046,Alanyaspor,Vágner Love,82,,penalti,ESPN
-2017-0047,Fenerbahçe,Giuliano ,20,,penalti,ESPN
+2017-0047,Fenerbahçe,Giuliano,20,,penalti,ESPN
 2017-0047,Fenerbahçe,Vincent Janssen,86,,penalti,ESPN
 2017-0047,Beşiktaş,Ryan Babel,87,,normal,ESPN
 2017-0048,Gençlerbirliği,Petar Skuletic,90,,normal,ESPN
@@ -5555,7 +5555,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0068,İstanbul Başakşehir,Emre Belözoglu,18,,normal,ESPN
 2017-0068,İstanbul Başakşehir,Emmanuel Adebayor,56,,normal,ESPN
 2017-0069,Fenerbahçe,Ozan Tufan,4,,normal,ESPN
-2017-0069,Fenerbahçe,Giuliano ,6,,normal,ESPN
+2017-0069,Fenerbahçe,Giuliano,6,,normal,ESPN
 2017-0069,Fenerbahçe,Hasan Ali Kaldirim,28,,normal,ESPN
 2017-0069,Yeni Malatyaspor,Mustafa Altintas,68,,normal,ESPN
 2017-0070,Kasımpaşa,Veysel Sari,45,3,normal,ESPN
@@ -5624,13 +5624,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0090,Fenerbahçe,Souza,62,,normal,ESPN
 2017-0090,Kayserispor,Luís Neto,68,,contra,ESPN
 2017-0090,Kayserispor,Asamoah Gyan,90,5,normal,ESPN
-2017-0091,Galatasaray,Mariano ,7,,normal,ESPN
+2017-0091,Galatasaray,Mariano,7,,normal,ESPN
 2017-0091,Galatasaray,Maicon,43,,normal,ESPN
 2017-0091,Galatasaray,Bafétimbi Gomis,46,,normal,ESPN
 2017-0091,Galatasaray,Tolga Cigerci,50,,normal,ESPN
 2017-0091,Galatasaray,Bafétimbi Gomis,81,,penalti,ESPN
 2017-0091,Gençlerbirliği,Aleksandar Scekic,84,,normal,ESPN
-2017-0092,Fenerbahçe,Giuliano ,7,,normal,ESPN
+2017-0092,Fenerbahçe,Giuliano,7,,normal,ESPN
 2017-0092,Ankaraspor,Aminu Umar,89,,normal,ESPN
 2017-0093,Antalyaspor,Samuel Eto'o,5,,normal,ESPN
 2017-0093,Karabükspor,Mustapha Yatabaré,60,,normal,ESPN
@@ -5684,7 +5684,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0110,Galatasaray,Bafétimbi Gomis,88,,normal,ESPN
 2017-0111,Göztepe,Selçuk Sahin,69,,normal,ESPN
 2017-0111,Göztepe,Halil Akbunar,79,,normal,ESPN
-2017-0113,Fenerbahçe,Giuliano ,45,,normal,ESPN
+2017-0113,Fenerbahçe,Giuliano,45,,normal,ESPN
 2017-0114,Bursaspor,Aziz Behich,12,,normal,ESPN
 2017-0114,Bursaspor,Baris Basdas,45,2,contra,ESPN
 2017-0114,Karabükspor,Mustapha Yatabaré,81,,normal,ESPN
@@ -5702,8 +5702,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0120,Göztepe,Adis Jahovic,58,,normal,ESPN
 2017-0121,Fenerbahçe,Roman Neustädter,26,,normal,ESPN
 2017-0121,Kasımpaşa,Bernard Mensah,45,1,normal,ESPN
-2017-0121,Fenerbahçe,Giuliano ,49,,normal,ESPN
-2017-0121,Fenerbahçe,Giuliano ,62,,normal,ESPN
+2017-0121,Fenerbahçe,Giuliano,49,,normal,ESPN
+2017-0121,Fenerbahçe,Giuliano,62,,normal,ESPN
 2017-0121,Fenerbahçe,Mathieu Valbuena,81,,normal,ESPN
 2017-0121,Kasımpaşa,Jhon Murillo,82,,normal,ESPN
 2017-0122,Gençlerbirliği,Petar Skuletic,12,,normal,ESPN
@@ -5717,7 +5717,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0126,Trabzonspor,Burak Yilmaz,41,,normal,ESPN
 2017-0126,Trabzonspor,Dame N'Doye,58,,normal,ESPN
 2017-0126,Trabzonspor,Burak Yilmaz,88,,normal,ESPN
-2017-0127,Fenerbahçe,Giuliano ,65,,penalti,ESPN
+2017-0127,Fenerbahçe,Giuliano,65,,penalti,ESPN
 2017-0128,Gençlerbirliği,Jailton,58,,normal,ESPN
 2017-0128,Antalyaspor,Deniz Kadah,88,,penalti,ESPN
 2017-0129,Akhisarspor,Maicon,16,,contra,ESPN
@@ -5890,9 +5890,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0191,Antalyaspor,Emre Güral,60,,normal,ESPN
 2017-0191,Kayserispor,Umut Bulut,80,,normal,ESPN
 2017-0191,Antalyaspor,Souleymane Doukara,88,,normal,ESPN
-2017-0192,Fenerbahçe,Giuliano ,20,,normal,ESPN
+2017-0192,Fenerbahçe,Giuliano,20,,normal,ESPN
 2017-0192,Fenerbahçe,Fernandão,27,,normal,ESPN
-2017-0192,Fenerbahçe,Giuliano ,60,,penalti,ESPN
+2017-0192,Fenerbahçe,Giuliano,60,,penalti,ESPN
 2017-0193,Sivasspor,Robinho,24,,normal,ESPN
 2017-0193,Ankaraspor,Sokol Cikalleshi,61,,normal,ESPN
 2017-0193,Ankaraspor,Musa Cagiran,71,,penalti,ESPN
@@ -5954,7 +5954,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0212,Sivasspor,Mert Yandas,87,,normal,ESPN
 2017-0213,Akhisarspor,Sérginho,14,,normal,ESPN
 2017-0213,Akhisarspor,Yevhen Seleznyov,35,,normal,ESPN
-2017-0213,Fenerbahçe,Giuliano ,57,,normal,ESPN
+2017-0213,Fenerbahçe,Giuliano,57,,normal,ESPN
 2017-0213,Akhisarspor,Daniel Larsson,59,,normal,ESPN
 2017-0213,Fenerbahçe,Aatif Chahechouhe,67,,normal,ESPN
 2017-0214,Alanyaspor,Mbilla Etame,66,,normal,ESPN
@@ -5986,7 +5986,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0223,Kayserispor,Artem Kravets,56,,normal,ESPN
 2017-0223,Karabükspor,Ólafur Skúlason,88,,normal,ESPN
 2017-0224,Fenerbahçe,Roman Neustädter,34,,normal,ESPN
-2017-0224,Fenerbahçe,Giuliano ,90,2,normal,ESPN
+2017-0224,Fenerbahçe,Giuliano,90,2,normal,ESPN
 2017-0225,Trabzonspor,Okay Yokuslu,45,2,normal,ESPN
 2017-0225,Trabzonspor,Burak Yilmaz,83,,normal,ESPN
 2017-0225,Trabzonspor,Dame N'Doye,85,,normal,ESPN
@@ -6034,7 +6034,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0243,Fenerbahçe,Aatif Chahechouhe,12,,normal,ESPN
 2017-0243,Fenerbahçe,Roberto Soldado,44,,normal,ESPN
 2017-0243,Fenerbahçe,Sener Özbayrakli,58,,normal,ESPN
-2017-0243,Fenerbahçe,Giuliano ,86,,normal,ESPN
+2017-0243,Fenerbahçe,Giuliano,86,,normal,ESPN
 2017-0244,İstanbul Başakşehir,Eljero Elia,18,,normal,ESPN
 2017-0245,Beşiktaş,Talisca,19,,normal,ESPN
 2017-0245,Beşiktaş,Gary Medel,26,,normal,ESPN
@@ -6072,7 +6072,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0255,Sivasspor,Robinho,90,1,normal,ESPN
 2017-0256,Yeni Malatyaspor,Adem Büyük,78,,normal,ESPN
 2017-0256,Alanyaspor,Welinton,90,4,normal,ESPN
-2017-0258,Galatasaray,Mariano ,60,,normal,ESPN
+2017-0258,Galatasaray,Mariano,60,,normal,ESPN
 2017-0258,Galatasaray,Emmanuel Adebayor,90,,contra,ESPN
 2017-0259,Göztepe,Nabil Ghilas,51,,normal,ESPN
 2017-0259,Göztepe,Tayfur Bingöl,79,,normal,ESPN
@@ -6118,7 +6118,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0270,Fenerbahçe,Aatif Chahechouhe,14,,normal,ESPN
 2017-0270,Fenerbahçe,Roberto Soldado,20,,normal,ESPN
 2017-0270,Antalyaspor,Souleymane Doukara,36,,normal,ESPN
-2017-0270,Fenerbahçe,Giuliano ,62,,normal,ESPN
+2017-0270,Fenerbahçe,Giuliano,62,,normal,ESPN
 2017-0270,Fenerbahçe,Mathieu Valbuena,90,,normal,ESPN
 2017-0271,Göztepe,Axel N'Gando,11,,normal,ESPN
 2017-0271,Göztepe,Axel N'Gando,45,1,normal,ESPN
@@ -6236,7 +6236,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0306,İstanbul Başakşehir,Emmanuel Adebayor,36,,normal,ESPN
 2017-0306,İstanbul Başakşehir,Emmanuel Adebayor,61,,normal,ESPN
 2018-0002,Bursaspor,William Troost-Ekong,16,,normal,ESPN
-2018-0002,Fenerbahçe,Giuliano ,22,,penalti,ESPN
+2018-0002,Fenerbahçe,Giuliano,22,,penalti,ESPN
 2018-0002,Fenerbahçe,Souza,30,,normal,ESPN
 2018-0003,Sivasspor,Emre Kilinc,84,,normal,ESPN
 2018-0004,Çaykur Rizespor,Braian Samudio,33,,normal,ESPN
@@ -6440,7 +6440,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0100,Yeni Malatyaspor,Danijel Aleksic,48,,normal,ESPN
 2018-0100,Yeni Malatyaspor,Khalid Boutaïb,51,,normal,ESPN
 2018-0100,Yeni Malatyaspor,Guilherme,64,,normal,ESPN
-2018-0101,BB Erzurumspor,&#304;Brahim Akda&#287;,28,,normal,ESPN
+2018-0101,BB Erzurumspor,İbrahim Akdağ,28,,normal,ESPN
 2018-0101,BB Erzurumspor,Taylan Antalyali,53,,normal,ESPN
 2018-0101,Göztepe,Yasin Oztekin,90,5,normal,ESPN
 2018-0102,Galatasaray,Henry Onyekuru,18,,normal,ESPN
@@ -6796,7 +6796,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0251,Yeni Malatyaspor,Adem Büyük,6,,penalti,ESPN
 2018-0251,Alanyaspor,Junior Fernándes,12,,normal,ESPN
 2018-0252,Akhisarspor,Elvis Manu,60,,normal,ESPN
-2018-0252,BB Erzurumspor,&#304;Brahim Akda&#287;,73,,normal,ESPN
+2018-0252,BB Erzurumspor,İbrahim Akdağ,73,,normal,ESPN
 2018-0252,BB Erzurumspor,Gilles Sunu,77,,normal,ESPN
 2018-0253,Kasımpaşa,Trézéguet,60,,normal,ESPN
 2018-0253,Bursaspor,Aytac Kara,81,,penalti,ESPN
@@ -7925,7 +7925,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0053,İstanbul Başakşehir,Edin Visca,23,,normal,ESPN
 2020-0053,İstanbul Başakşehir,Irfan Can Kahveci,27,,normal,ESPN
 2020-0053,İstanbul Başakşehir,Enzo Crivelli,35,,normal,ESPN
-2020-0053,İstanbul Başakşehir,Giuliano ,83,,normal,ESPN
+2020-0053,İstanbul Başakşehir,Giuliano,83,,normal,ESPN
 2020-0054,Alanyaspor,Davidson,8,,normal,ESPN
 2020-0054,Alanyaspor,Khouma Babacar,81,,normal,ESPN
 2020-0055,Trabzonspor,Benik Afobe,23,,normal,ESPN
@@ -8059,7 +8059,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0098,Beşiktaş,Atiba Hutchinson,68,,normal,ESPN
 2020-0098,Beşiktaş,Vincent Aboubakar,75,,normal,ESPN
 2020-0099,Galatasaray,Mbaye Diagne,32,,normal,ESPN
-2020-0099,Galatasaray,Pablo ,64,,contra,ESPN
+2020-0099,Galatasaray,Pablo,64,,contra,ESPN
 2020-0099,Galatasaray,Kerem Aktürkoglu,90,3,normal,ESPN
 2020-0100,Gençlerbirliği,Berat Özdemir,41,,normal,ESPN
 2020-0100,Gençlerbirliği,Daniel João Santos Candeias,75,,normal,ESPN
@@ -8068,7 +8068,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0101,Göztepe,Soner Aydogdu,86,,normal,ESPN
 2020-0102,Konyaspor,Ugur Demirok,14,,penalti,ESPN
 2020-0102,Konyaspor,Amir Hadziahmetovic,63,,normal,ESPN
-2020-0103,İstanbul Başakşehir,Giuliano ,45,1,normal,ESPN
+2020-0103,İstanbul Başakşehir,Giuliano,45,1,normal,ESPN
 2020-0103,Yeni Malatyaspor,Carlos Ponck,50,,contra,ESPN
 2020-0104,Antalyaspor,Adis Jahovic,45,5,normal,ESPN
 2020-0105,Fenerbahçe,Papiss Cissé,9,,normal,ESPN
@@ -8501,7 +8501,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0271,Gaziantep FK,Kenan Ozer,59,,normal,ESPN
 2020-0271,Gaziantep FK,Jefferson,79,,normal,ESPN
 2020-0272,Beşiktaş,Atiba Hutchinson,59,,normal,ESPN
-2020-0273,Ankaragücü,&#304;Brahim Akda&#287;,45,1,penalti,ESPN
+2020-0273,Ankaragücü,İbrahim Akdağ,45,1,penalti,ESPN
 2020-0273,Ankaragücü,Saba Lobjanidze,55,,normal,ESPN
 2020-0273,Galatasaray,Kerem Aktürkoglu,90,2,normal,ESPN
 2020-0274,BB Erzurumspor,Aatif Chahechouhe,17,,penalti,ESPN
@@ -8537,7 +8537,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0284,İstanbul Başakşehir,Demba Ba,90,,normal,ESPN
 2020-0285,Kayserispor,Ilhan Parlak,24,,normal,ESPN
 2020-0285,Kayserispor,Ugur Demirok,36,,normal,ESPN
-2020-0285,Hatayspor,Pablo ,54,,normal,ESPN
+2020-0285,Hatayspor,Pablo,54,,normal,ESPN
 2020-0285,Kayserispor,Pedro Henrique,58,,normal,ESPN
 2020-0286,Ankaragücü,Alper Potuk,54,,normal,ESPN
 2020-0287,Antalyaspor,Hakan Özmert,38,,normal,ESPN
@@ -8599,7 +8599,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0304,Göztepe,Titi,66,,normal,ESPN
 2020-0304,Göztepe,Fousseni Diabate,90,2,normal,ESPN
 2020-0305,Trabzonspor,Caleb Ekuban,8,,normal,ESPN
-2020-0305,Ankaragücü,&#304;Brahim Akda&#287;,26,,penalti,ESPN
+2020-0305,Ankaragücü,İbrahim Akdağ,26,,penalti,ESPN
 2020-0305,Trabzonspor,Caleb Ekuban,28,,normal,ESPN
 2020-0305,Trabzonspor,Djaniny,30,,normal,ESPN
 2020-0305,Trabzonspor,Edgar Ié,90,4,normal,ESPN
@@ -9515,7 +9515,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0228,Kasımpaşa,Karahan Subasi,14,,contra,ESPN
 2021-0228,Kasımpaşa,Umut Bozok,36,,normal,ESPN
 2021-0228,Kasımpaşa,Ahment Engin,53,,normal,ESPN
-2021-0229,Kayserispor,&#304;Brahim Akda&#287;,25,,penalti,ESPN
+2021-0229,Kayserispor,İbrahim Akdağ,25,,penalti,ESPN
 2021-0229,Kayserispor,Carlos Mané,47,,normal,ESPN
 2021-0229,Hatayspor,Dylan Saint-Louis,51,,normal,ESPN
 2021-0229,Kayserispor,Emrah Başsan,61,,normal,ESPN
@@ -10938,7 +10938,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0340,Giresunspor,Borja Sainz,59,,normal,ESPN
 2022-0342,İstanbulspor,Jetmir Topalli,45,,normal,ESPN
 2022-0342,İstanbulspor,Eduard Rroca,61,,normal,ESPN
-2022-0342,İstanbulspor,Muammer Sar&#305;Kaya,90,4,normal,ESPN
+2022-0342,İstanbulspor,Muammer Sarıkaya,90,4,normal,ESPN
 2022-0342,İstanbulspor,Emeka Eze,90,7,normal,ESPN
 2023-0001,Trabzonspor,Stefano Denswil,8,,normal,ESPN
 2023-0002,Kasımpaşa,Mortadha Ben Ouanes,30,,normal,ESPN
@@ -11423,7 +11423,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0179,Sivasspor,Rey Manaj,90,3,penalti,ESPN
 2023-0179,Sivasspor,Rey Manaj,90,8,normal,ESPN
 2023-0180,Fenerbahçe,Cengiz Ünder,6,,normal,ESPN
-2023-0180,İstanbulspor,Muammer Sar&#305;Kaya,32,,normal,ESPN
+2023-0180,İstanbulspor,Muammer Sarıkaya,32,,normal,ESPN
 2023-0180,Fenerbahçe,Cengiz Ünder,34,,normal,ESPN
 2023-0180,Fenerbahçe,Cengiz Ünder,44,,normal,ESPN
 2023-0180,Fenerbahçe,Edin Dzeko,45,1,normal,ESPN
@@ -13810,82 +13810,82 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0306,Gençlerbirliği,Franco Tongya,88,,normal,ESPN
 2025-0306,Gençlerbirliği,Metehan Mimaroglu,90,3,normal,ESPN
 1932s-0021,İstanbulspor,Nihat,8,,normal,Wikipédia (en)
-1932s-0021,İstanbulspor,br> Tevfik,43,,normal,Wikipédia (en)
-1932s-0021,İstanbulspor,br> Salahattin,72,,normal,Wikipédia (en)
+1932s-0021,İstanbulspor,Tevfik,43,,normal,Wikipédia (en)
+1932s-0021,İstanbulspor,Salahattin,72,,normal,Wikipédia (en)
 1933s-0009,Fenerbahçe,Mehmet Reşat Nayır,11,,normal,Wikipédia (en)
 1933s-0009,Fenerbahçe,Mehmet Reşat Nayır,73,,normal,Wikipédia (en)
 1933s-0009,Fenerbahçe,Mehmet Reşat Nayır,79,,normal,Wikipédia (en)
-1933s-0009,Fenerbahçe,br>[[Fikret Arıcan]],23,,normal,Wikipédia (en)
-1933s-0009,Fenerbahçe,br>[[Zeki Rıza Sporel]],33,,normal,Wikipédia (en)
-1933s-0009,Fenerbahçe,br>[[Zeki Rıza Sporel]],58,,normal,Wikipédia (en)
-1933s-0009,Fenerbahçe,br>[[Zeki Rıza Sporel]],75,,normal,Wikipédia (en)
-1933s-0009,Fenerbahçe,br>[[Zeki Rıza Sporel]],88,,normal,Wikipédia (en)
-1933s-0009,Fenerbahçe,br>Muzaffer Çizer,46,,normal,Wikipédia (en)
-1933s-0009,Fenerbahçe,br>Muzaffer Çizer,89,,normal,Wikipédia (en)
-1933s-0009,Fenerbahçe,br>Niyazi Sel,71,,normal,Wikipédia (en)
-1933s-0009,Fenerbahçe,br>Niyazi Sel,86,,normal,Wikipédia (en)
+1933s-0009,Fenerbahçe,Fikret Arıcan,23,,normal,Wikipédia (en)
+1933s-0009,Fenerbahçe,Zeki Rıza Sporel,33,,normal,Wikipédia (en)
+1933s-0009,Fenerbahçe,Zeki Rıza Sporel,58,,normal,Wikipédia (en)
+1933s-0009,Fenerbahçe,Zeki Rıza Sporel,75,,normal,Wikipédia (en)
+1933s-0009,Fenerbahçe,Zeki Rıza Sporel,88,,normal,Wikipédia (en)
+1933s-0009,Fenerbahçe,Muzaffer Çizer,46,,normal,Wikipédia (en)
+1933s-0009,Fenerbahçe,Muzaffer Çizer,89,,normal,Wikipédia (en)
+1933s-0009,Fenerbahçe,Niyazi Sel,71,,normal,Wikipédia (en)
+1933s-0009,Fenerbahçe,Niyazi Sel,86,,normal,Wikipédia (en)
 1933s-0015,Fenerbahçe,Zeki Rıza Sporel,24,,normal,Wikipédia (en)
 1933s-0015,Fenerbahçe,Zeki Rıza Sporel,26,,normal,Wikipédia (en)
 1933s-0015,Fenerbahçe,Zeki Rıza Sporel,88,,normal,Wikipédia (en)
 1933s-0016,Fenerbahçe,Fikret Arıcan,20,,normal,Wikipédia (en)
-1933s-0016,Fenerbahçe,br>[[Zeki Rıza Sporel]],30,,normal,Wikipédia (en)
-1933s-0016,Fenerbahçe,br>[[Zeki Rıza Sporel]],72,,normal,Wikipédia (en)
-1933s-0016,Fenerbahçe,br>Şaban Topkanlı,46,,normal,Wikipédia (en)
-1933s-0016,Fenerbahçe,br>Şaban Topkanlı,75,,normal,Wikipédia (en)
-1933s-0016,Fenerbahçe,br>Muzaffer Çizer,58,,normal,Wikipédia (en)
-1933s-0016,Fenerbahçe,br>Niyazi Sel,61,,normal,Wikipédia (en)
-1933s-0016,Fenerbahçe,br>Reşat,68,,normal,Wikipédia (en)
+1933s-0016,Fenerbahçe,Zeki Rıza Sporel,30,,normal,Wikipédia (en)
+1933s-0016,Fenerbahçe,Zeki Rıza Sporel,72,,normal,Wikipédia (en)
+1933s-0016,Fenerbahçe,Şaban Topkanlı,46,,normal,Wikipédia (en)
+1933s-0016,Fenerbahçe,Şaban Topkanlı,75,,normal,Wikipédia (en)
+1933s-0016,Fenerbahçe,Muzaffer Çizer,58,,normal,Wikipédia (en)
+1933s-0016,Fenerbahçe,Niyazi Sel,61,,normal,Wikipédia (en)
+1933s-0016,Fenerbahçe,Reşat,68,,normal,Wikipédia (en)
 1934s-0019,Altay,Vahap Özaltay,1,,normal,Wikipédia (en)
 1934s-0019,Beşiktaş,Hakkı Yeten,46,,normal,Wikipédia (en)
-1934s-0019,Beşiktaş,br>[[Nazım Onar]],,,normal,Wikipédia (en)
-1934s-0019,Beşiktaş,br>[[Şeref Görkey]],,,normal,Wikipédia (en)
-1935s-0021,Fenerbahçe,aban Topkanlı,1,,normal,Wikipédia (en)
-1935s-0021,Fenerbahçe,br> Niyazi Sel,45,,normal,Wikipédia (en)
-1935s-0021,Fenerbahçe,br> Naci Bastoncu,75,,normal,Wikipédia (en)
+1934s-0019,Beşiktaş,Nazım Onar,,,normal,Wikipédia (en)
+1934s-0019,Beşiktaş,Şeref Görkey,,,normal,Wikipédia (en)
+1935s-0021,Fenerbahçe,Şaban Topkanlı,1,,normal,Wikipédia (en)
+1935s-0021,Fenerbahçe,Niyazi Sel,45,,normal,Wikipédia (en)
+1935s-0021,Fenerbahçe,Naci Bastoncu,75,,normal,Wikipédia (en)
 1935s-0021,Altınordu,Adil,70,,normal,Wikipédia (en)
 1940s-0002,Eskişehir Demirspor,İsmail Çınar,,,normal,Wikipédia (en)
-1940s-0002,Eskişehir Demirspor,br> İskender Gürpınar,,,normal,Wikipédia (en)
-1940s-0002,Eskişehir Demirspor,br> İskender Gürpınar,,,normal,Wikipédia (en)
+1940s-0002,Eskişehir Demirspor,İskender Gürpınar,,,normal,Wikipédia (en)
+1940s-0002,Eskişehir Demirspor,İskender Gürpınar,,,normal,Wikipédia (en)
 1940s-0002,Fenerbahçe,Mehmet Reşat Nayır,,,normal,Wikipédia (en)
 1941s-0006,Gençlerbirliği,Mustafa K.,5,,normal,Wikipédia (en)
-1941s-0006,Gençlerbirliği,br> Ali K.,16,,normal,Wikipédia (en)
-1941s-0006,Gençlerbirliği,br> Mustafa B.,25,,normal,Wikipédia (en)
-1941s-0006,Gençlerbirliği,br> Hasan Polat,70,,normal,Wikipédia (en)
+1941s-0006,Gençlerbirliği,Ali K.,16,,normal,Wikipédia (en)
+1941s-0006,Gençlerbirliği,Mustafa B.,25,,normal,Wikipédia (en)
+1941s-0006,Gençlerbirliği,Hasan Polat,70,,normal,Wikipédia (en)
 1941s-0006,Beşiktaş,Yavuz,85,,normal,Wikipédia (en)
 1944s-0004,Fenerbahçe,Melih Kotanca,11,,normal,Wikipédia (en)
 1944s-0004,Fenerbahçe,Melih Kotanca,52,,normal,Wikipédia (en)
-1944s-0004,Fenerbahçe,br>[[Naci Bastoncu]],15,,normal,Wikipédia (en)
-1944s-0004,Fenerbahçe,br>[[Naci Bastoncu]],85,,normal,Wikipédia (en)
-1944s-0004,Fenerbahçe,br>[[Fikret Kırcan]],78,,normal,Wikipédia (en)
+1944s-0004,Fenerbahçe,Naci Bastoncu,15,,normal,Wikipédia (en)
+1944s-0004,Fenerbahçe,Naci Bastoncu,85,,normal,Wikipédia (en)
+1944s-0004,Fenerbahçe,Fikret Kırcan,78,,normal,Wikipédia (en)
 1944s-0004,Göztepe,Sabahattin,3,,normal,Wikipédia (en)
 1946s-0001,Gençlerbirliği,Ali Polat,11,,normal,Wikipédia (en)
-1946s-0001,Gençlerbirliği,br> Mustafa Kökçam,56,,normal,Wikipédia (en)
+1946s-0001,Gençlerbirliği,Mustafa Kökçam,56,,normal,Wikipédia (en)
 1946s-0001,Beşiktaş,Sabri Gençsoy,40,,normal,Wikipédia (en)
 1946s-0003,Gençlerbirliği,Hasan Polat,10,,normal,Wikipédia (en)
 1946s-0004,Beşiktaş,Sabri Gençsoy,16,,normal,Wikipédia (en)
 1946s-0004,Beşiktaş,Sabri Gençsoy,64,,normal,Wikipédia (en)
-1946s-0004,Beşiktaş,br> Faruk Sağnak,72,,normal,Wikipédia (en)
+1946s-0004,Beşiktaş,Faruk Sağnak,72,,normal,Wikipédia (en)
 1946s-0004,Eskişehir Demirspor,Abdullah,,,normal,Wikipédia (en)
-1946s-0004,Eskişehir Demirspor,br> Rauf,44,,normal,Wikipédia (en)
+1946s-0004,Eskişehir Demirspor,Rauf,44,,normal,Wikipédia (en)
 1946s-0005,Gençlerbirliği,Ali,2,,normal,Wikipédia (en)
-1946s-0005,Gençlerbirliği,br> Hamdi Ülgen,26,,normal,Wikipédia (en)
-1946s-0005,Gençlerbirliği,br> Hamdi Ülgen,71,,normal,Wikipédia (en)
-1946s-0005,Gençlerbirliği,br> Hamdi Ülgen,89,,normal,Wikipédia (en)
+1946s-0005,Gençlerbirliği,Hamdi Ülgen,26,,normal,Wikipédia (en)
+1946s-0005,Gençlerbirliği,Hamdi Ülgen,71,,normal,Wikipédia (en)
+1946s-0005,Gençlerbirliği,Hamdi Ülgen,89,,normal,Wikipédia (en)
 1946s-0005,Eskişehir Demirspor,Sait Ozan,,,normal,Wikipédia (en)
-1946s-0005,Eskişehir Demirspor,br> Mehmet,44,,normal,Wikipédia (en)
+1946s-0005,Eskişehir Demirspor,Mehmet,44,,normal,Wikipédia (en)
 1947s-0001,Fenerbahçe,Suphi Ural,15,,normal,Wikipédia (en)
 1947s-0001,Fenerbahçe,Suphi Ural,38,,normal,Wikipédia (en)
-1947s-0001,Fenerbahçe,br> [[Fikret Kırcan]],25,,normal,Wikipédia (en)
-1947s-0001,Fenerbahçe,br> Halil Özyazıcı,65,,normal,Wikipédia (en)
-1947s-0001,Fenerbahçe,br> Halil Özyazıcı,87,,normal,Wikipédia (en)
-1947s-0001,Fenerbahçe,br> [[Halit Deringör]],74,,normal,Wikipédia (en)
+1947s-0001,Fenerbahçe,Fikret Kırcan,25,,normal,Wikipédia (en)
+1947s-0001,Fenerbahçe,Halil Özyazıcı,65,,normal,Wikipédia (en)
+1947s-0001,Fenerbahçe,Halil Özyazıcı,87,,normal,Wikipédia (en)
+1947s-0001,Fenerbahçe,Halit Deringör,74,,normal,Wikipédia (en)
 1947s-0002,Ankara Demirspor,Gündüz Kılıç,5,,normal,Wikipédia (en)
 1947s-0002,Ankara Demirspor,Gündüz Kılıç,42,,normal,Wikipédia (en)
-1947s-0002,Ankara Demirspor,br> Rıdvan,90,,normal,Wikipédia (en)
+1947s-0002,Ankara Demirspor,Rıdvan,90,,normal,Wikipédia (en)
 1949s-0005,Ankaragücü,Fikret,45,,normal,Wikipédia (en)
 1949s-0005,Ankaragücü,Fikret,85,,normal,Wikipédia (en)
-1949s-0005,Ankaragücü,br> [[Recep Adanır]],80,,normal,Wikipédia (en)
-1949s-0005,Ankaragücü,br> [[Recep Adanır]],89,,normal,Wikipédia (en)
+1949s-0005,Ankaragücü,Recep Adanır,80,,normal,Wikipédia (en)
+1949s-0005,Ankaragücü,Recep Adanır,89,,normal,Wikipédia (en)
 1949s-0005,Galatasaray,Orhan Canpolat,16,,normal,Wikipédia (en)
-1949s-0005,Galatasaray,br> Muhtar Tunçaltan,21,,normal,Wikipédia (en)
-1949s-0005,Galatasaray,br> Muhtar Tunçaltan,46,,normal,Wikipédia (en)
+1949s-0005,Galatasaray,Muhtar Tunçaltan,21,,normal,Wikipédia (en)
+1949s-0005,Galatasaray,Muhtar Tunçaltan,46,,normal,Wikipédia (en)

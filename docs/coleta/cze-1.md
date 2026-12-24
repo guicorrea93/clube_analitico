@@ -86,13 +86,15 @@ Gerado por `python coleta/cze-1/importar.py`. Pacote em `data/coleta/cze-1/pacot
 
 ### 1999/00
 
-- 62 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
+- 42 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
+- 20 jogos de rodadas de dois dias na RSSSF ("[Nov 20,21]"), sem o dia de cada jogo: fica a data do ogol (RC5-129)
 
 ### 2000/01
 
 - tabela da RSSSF da fase regular não encontrada na página da temporada
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 2 posições (ex.: ['Teplice', 'Bohemians 1905'])
 - 78 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
+- 10 jogos de rodadas de dois dias na RSSSF ("[Nov 20,21]"), sem o dia de cada jogo: fica a data do ogol (RC5-129)
 
 ### 2001/02
 

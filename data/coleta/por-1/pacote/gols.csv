@@ -484,12 +484,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0205,Rio Ave,Jose Aguiar,86,,normal,RSSSF
 1999-0206,Vitória de Setúbal,Chiquinho Conde,45,,normal,RSSSF
 1999-0207,Sporting,Pedro Barbosa,1,,normal,ogol (ficha 736524)
-1999-0208,Marítimo,Jokanovic (pk),45,,normal,RSSSF
+1999-0208,Marítimo,Jokanovic,45,,penalti,RSSSF
 1999-0208,Boavista,Rui Bento,43,,normal,RSSSF
 1999-0209,Benfica,Nuno Gomes,13,,normal,RSSSF
 1999-0209,Benfica,Nuno Gomes,90,,normal,RSSSF
-1999-0209,Benfica,Carlos (og),17,,normal,RSSSF
-1999-0210,Salgueiros,Panduru (pk),82,,normal,RSSSF
+1999-0209,Benfica,Carlos,17,,contra,RSSSF
+1999-0210,Salgueiros,Panduru,82,,penalti,RSSSF
 1999-0210,Estrela da Amadora,Gaúcho I,71,,normal,RSSSF
 1999-0211,Santa Clara,Prokopenk,63,,normal,RSSSF
 1999-0211,Farense,Paulo Ferreira,12,,normal,RSSSF
@@ -840,15 +840,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0038,Boavista,Duda,2,,normal,ogol (ficha 16829)
 2000-0039,Sporting,Sá Pinto,63,,normal,RSSSF
 2000-0039,Sporting,Alberto Acosta,85,,penalti,RSSSF
-2000-0041,Braga,Riva Silva,25,,normal,RSSSF
-2000-0041,Alverca,Nelson Verissimo 879 Porto 1-0 Maritimo [Jesus Pena,26,,normal,RSSSF
+2000-0041,Braga,Riva,24,,normal,ogol (ficha 16886)
+2000-0041,Alverca,Veríssimo,87,,normal,ogol (ficha 16886)
 2000-0042,Desportivo das Aves,Quinzinho,14,,normal,RSSSF
 2000-0042,Desportivo das Aves,Rui Lima,35,,normal,RSSSF
 2000-0042,Desportivo das Aves,Rui Lima,75,,normal,RSSSF
 2000-0042,Farense,Nader Hassan,49,,penalti,RSSSF
 2000-0043,Belenenses,Nangi Marcao,15,,normal,RSSSF
 2000-0043,Belenenses,Nangi Marcao,59,,normal,RSSSF
-2000-0044,Porto,Pena,26,,normal,ogol (ficha 16851)
+2000-0044,Porto,Jesus Pena,26,,normal,RSSSF
 2000-0045,União de Leiria,Santos Dinda,71,,normal,RSSSF
 2000-0045,Paços de Ferreira,Rafael Dias,7,,normal,RSSSF
 2000-0045,Paços de Ferreira,Rafael Dias,59,,normal,RSSSF

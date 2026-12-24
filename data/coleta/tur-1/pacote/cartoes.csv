@@ -4065,7 +4065,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0059,Gaziantepspor,Hakan Bayraktar,25,,amarelo,ESPN
 2009-0059,Ankaragücü,Ariel Broggi,60,,amarelo,ESPN
 2009-0059,Gaziantepspor,Roland Linz,64,,amarelo,ESPN
-2009-0059,Gaziantepspor,Luis Pereira de Sousa Jorginho,90,,amarelo,ESPN
+2009-0059,Gaziantepspor,Jorginho,90,,amarelo,ESPN
 2009-0060,İstanbul Başakşehir,Zeki Korkmaz,21,,amarelo,ESPN
 2009-0060,Sivasspor,Sezer Badur,26,,amarelo,ESPN
 2009-0060,Sivasspor,Ibrahim Dagasan,38,,amarelo,ESPN
@@ -4233,7 +4233,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0096,Diyarbakırspor,Ayman Abdelaziz,45,,amarelo,ESPN
 2009-0096,Diyarbakırspor,Alhassan Weah,66,,amarelo,ESPN
 2009-0096,Diyarbakırspor,Rorys Aragon,83,,amarelo,ESPN
-2009-0096,Gaziantepspor,Luis Pereira de Sousa Jorginho,87,,amarelo,ESPN
+2009-0096,Gaziantepspor,Jorginho,87,,amarelo,ESPN
 2009-0097,Manisaspor,Mehmet Güven,17,,amarelo,ESPN
 2009-0097,Gençlerbirliği,Mustafa Pektemek,24,,amarelo,ESPN
 2009-0097,Manisaspor,Josh Simpson,39,,amarelo,ESPN
@@ -4510,7 +4510,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0165,Galatasaray,Leo Franco,82,,amarelo,ESPN
 2009-0166,Gaziantepspor,Julio Cesar,3,,amarelo,ESPN
 2009-0166,Kayserispor,Alioum Saidou,21,,amarelo,ESPN
-2009-0166,Gaziantepspor,Luis Pereira de Sousa Jorginho,29,,amarelo,ESPN
+2009-0166,Gaziantepspor,Jorginho,29,,amarelo,ESPN
 2009-0166,Kayserispor,Franco Cangele,58,,amarelo,ESPN
 2009-0166,Kayserispor,Gokhan Emreciksin,64,,amarelo,ESPN
 2009-0168,Manisaspor,Nizamettin Caliskan,41,,amarelo,ESPN
@@ -4916,7 +4916,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0289,Gaziantepspor,Tolga Seyhan,24,,amarelo,ESPN
 2009-0289,Gençlerbirliği,Murat Kalkan,34,,amarelo,ESPN
 2009-0289,Gençlerbirliği,Sabahattin Usta,46,,amarelo,ESPN
-2009-0289,Gaziantepspor,Luis Pereira de Sousa Jorginho,50,,amarelo,ESPN
+2009-0289,Gaziantepspor,Jorginho,50,,amarelo,ESPN
 2009-0289,Gençlerbirliği,Orhan Sam,50,,amarelo,ESPN
 2009-0289,Gençlerbirliği,Aykut Demir,58,,amarelo,ESPN
 2009-0289,Gençlerbirliği,Cem Can,58,,vermelho,ESPN
@@ -5382,7 +5382,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0084,Galatasaray,Ali Turan,60,,amarelo,ESPN
 2010-0084,Galatasaray,Zvjezdan Misimovic,74,,amarelo,ESPN
 2010-0084,Galatasaray,Baris Ozbek,90,,amarelo,ESPN
-2010-0085,Gaziantepspor,Luis Pereira de Sousa Jorginho,50,,amarelo,ESPN
+2010-0085,Gaziantepspor,Jorginho,50,,amarelo,ESPN
 2010-0085,Karabükspor,Mariel Everton Cosmo da Silva Tozo,90,,amarelo,ESPN
 2010-0086,Sivasspor,Sedat Bayrak,35,,amarelo,ESPN
 2010-0086,Beşiktaş,Gutí,56,,amarelo,ESPN
@@ -6804,7 +6804,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0297,Fenerbahçe,Bruno Alves,69,,amarelo,ESPN
 2014-0297,Fenerbahçe,Caner Erkin,74,,amarelo,ESPN
 2014-0297,Fenerbahçe,Mehmet Topuz,84,,vermelho,ESPN
-2014-0297,İstanbul Başakşehir,Marcio Jose da Costa Mossoro,85,,amarelo,ESPN
+2014-0297,İstanbul Başakşehir,Mossoró,85,,amarelo,ESPN
 2014-0297,Fenerbahçe,Raul Meireles,90,,amarelo,ESPN
 2014-0297,Fenerbahçe,Bruno Alves,90,2,vermelho,ESPN
 2014-0297,Fenerbahçe,Caner Erkin,90,4,vermelho,ESPN
@@ -6836,7 +6836,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2014-0302,Konyaspor,Djalma Campos,71,,amarelo,ESPN
 2014-0302,Konyaspor,Kaya Taracki,83,,amarelo,ESPN
 2014-0304,Mersin İdmanyurdu,Marko Futacs,29,,amarelo,ESPN
-2014-0304,İstanbul Başakşehir,Marcio Jose da Costa Mossoro,35,,amarelo,ESPN
+2014-0304,İstanbul Başakşehir,Mossoró,35,,amarelo,ESPN
 2014-0304,Mersin İdmanyurdu,Murat Ceylan,38,,amarelo,ESPN
 2014-0304,Mersin İdmanyurdu,Serkan Balci,61,,amarelo,ESPN
 2014-0304,İstanbul Başakşehir,Ferhat Öztorun,78,,amarelo,ESPN
@@ -7015,7 +7015,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0033,İstanbul Başakşehir,Bekir Irtegün,32,,amarelo,ESPN
 2015-0033,İstanbul Başakşehir,Sedat Agcay,40,,amarelo,ESPN
 2015-0033,Beşiktaş,Gökhan Töre,54,,amarelo,ESPN
-2015-0033,İstanbul Başakşehir,Marcio Jose da Costa Mossoro,70,,amarelo,ESPN
+2015-0033,İstanbul Başakşehir,Mossoró,70,,amarelo,ESPN
 2015-0034,Fenerbahçe,Mehmet Topal,31,,amarelo,ESPN
 2015-0034,Fenerbahçe,Josef Dias Souza,74,,amarelo,ESPN
 2015-0034,Kasımpaşa,Veysel Sari,77,,amarelo,ESPN
@@ -9035,7 +9035,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0019,Alanyaspor,Chisamba Lungu,77,,amarelo,ESPN
 2017-0019,Karabükspor,Ilhan Depe,79,,amarelo,ESPN
 2017-0019,Karabükspor,Paul Papp,90,7,amarelo,ESPN
-2017-0020,Galatasaray,Mariano ,10,,amarelo,ESPN
+2017-0020,Galatasaray,Mariano,10,,amarelo,ESPN
 2017-0020,Galatasaray,Serdar Aziz,45,,amarelo,ESPN
 2017-0020,Galatasaray,Tolga Cigerci,75,,amarelo,ESPN
 2017-0021,Beşiktaş,Adriano,8,,amarelo,ESPN
@@ -9111,7 +9111,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0031,Kayserispor,Silviu Lung Jr.,86,,amarelo,ESPN
 2017-0032,Ankaraspor,Andreas Maxsø,68,,amarelo,ESPN
 2017-0032,Göztepe,Halil Akbunar,86,,amarelo,ESPN
-2017-0033,Galatasaray,Mariano ,68,,amarelo,ESPN
+2017-0033,Galatasaray,Mariano,68,,amarelo,ESPN
 2017-0033,Galatasaray,Martin Linnes,69,,amarelo,ESPN
 2017-0034,Akhisarspor,Abdoul Sissoko,22,,amarelo,ESPN
 2017-0034,Bursaspor,Yusuf Erdogan,76,,amarelo,ESPN
@@ -9364,7 +9364,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0077,Yeni Malatyaspor,Yalcin Ayhan,90,2,amarelo,ESPN
 2017-0077,Trabzonspor,Emmanuel Más,90,2,amarelo,ESPN
 2017-0077,Trabzonspor,Yusuf Yazici,90,3,vermelho,ESPN
-2017-0078,Galatasaray,Mariano ,10,,amarelo,ESPN
+2017-0078,Galatasaray,Mariano,10,,amarelo,ESPN
 2017-0078,Galatasaray,Jason Denayer,24,,amarelo,ESPN
 2017-0078,Galatasaray,Younès Belhanda,34,,amarelo,ESPN
 2017-0078,Fenerbahçe,Luís Neto,44,,amarelo,ESPN
@@ -9866,7 +9866,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0179,Sivasspor,Serhiy Rybalka,41,,amarelo,ESPN
 2017-0179,Sivasspor,Ziya Erdal,61,,amarelo,ESPN
 2017-0179,Galatasaray,Fernando Muslera,75,,amarelo,ESPN
-2017-0179,Galatasaray,Mariano ,83,,amarelo,ESPN
+2017-0179,Galatasaray,Mariano,83,,amarelo,ESPN
 2017-0180,Trabzonspor,Juraj Kucka,43,,amarelo,ESPN
 2017-0180,Trabzonspor,Hugo Rodallega,55,,amarelo,ESPN
 2017-0180,Göztepe,André Biyogo Poko,57,,amarelo,ESPN
@@ -10085,7 +10085,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0220,Kasımpaşa,Veysel Sari,90,6,amarelo,ESPN
 2017-0221,Konyaspor,Ferhat Öztorun,5,,amarelo,ESPN
 2017-0221,Konyaspor,Selim Ay,19,,amarelo,ESPN
-2017-0221,Galatasaray,Mariano ,40,,amarelo,ESPN
+2017-0221,Galatasaray,Mariano,40,,amarelo,ESPN
 2017-0221,Galatasaray,Fernando Muslera,56,,amarelo,ESPN
 2017-0221,Konyaspor,Jens Jonsson,58,,amarelo,ESPN
 2017-0221,Galatasaray,Serdar Aziz,60,,amarelo,ESPN
@@ -10224,7 +10224,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0251,Konyaspor,Ali Turan,10,,amarelo,ESPN
 2017-0251,Sivasspor,Tolgahan Acar,66,,vermelho,ESPN
 2017-0251,Konyaspor,Orkan Cinar,89,,amarelo,ESPN
-2017-0252,Galatasaray,Mariano ,45,2,amarelo,ESPN
+2017-0252,Galatasaray,Mariano,45,2,amarelo,ESPN
 2017-0252,Galatasaray,Maicon,48,,amarelo,ESPN
 2017-0252,Gençlerbirliği,Jailton,56,,amarelo,ESPN
 2017-0252,Gençlerbirliği,Ahmet Oguz,66,,amarelo,ESPN
@@ -10247,7 +10247,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2017-0257,Antalyaspor,Nazim Sangaré,45,2,amarelo,ESPN
 2017-0257,Konyaspor,Nejc Skubic,73,,amarelo,ESPN
 2017-0257,Konyaspor,Omer Sahiner,76,,amarelo,ESPN
-2017-0258,Galatasaray,Mariano ,36,,amarelo,ESPN
+2017-0258,Galatasaray,Mariano,36,,amarelo,ESPN
 2017-0258,İstanbul Başakşehir,Emre Belözoglu,45,,amarelo,ESPN
 2017-0258,İstanbul Başakşehir,Arda Turan,45,2,amarelo,ESPN
 2017-0258,Galatasaray,Fernando,74,,amarelo,ESPN
@@ -10550,7 +10550,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0016,Beşiktaş,Guven Yalcin,79,,amarelo,ESPN
 2018-0017,Göztepe,Yasin Oztekin,34,,amarelo,ESPN
 2018-0017,Galatasaray,Younès Belhanda,60,,amarelo,ESPN
-2018-0017,Galatasaray,Mariano ,61,,amarelo,ESPN
+2018-0017,Galatasaray,Mariano,61,,amarelo,ESPN
 2018-0017,Galatasaray,Ryan Donk,70,,amarelo,ESPN
 2018-0017,Galatasaray,Yuto Nagatomo,72,,amarelo,ESPN
 2018-0017,Göztepe,Adama Traoré,90,1,amarelo,ESPN
@@ -10616,7 +10616,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0031,Kayserispor,Samil Cinaz,82,,vermelho,ESPN
 2018-0032,Galatasaray,Younès Belhanda,30,,vermelho,ESPN
 2018-0032,Trabzonspor,Filip Novak,33,,amarelo,ESPN
-2018-0032,Galatasaray,Mariano ,42,,amarelo,ESPN
+2018-0032,Galatasaray,Mariano,42,,amarelo,ESPN
 2018-0032,Trabzonspor,Yusuf Yazici,87,,amarelo,ESPN
 2018-0033,Antalyaspor,Hakan Özmert,31,,amarelo,ESPN
 2018-0033,Çaykur Rizespor,Suleyman Koc,39,,amarelo,ESPN
@@ -10721,7 +10721,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0055,BB Erzurumspor,Moussa Kone,49,,amarelo,ESPN
 2018-0055,BB Erzurumspor,Lokman Gör,62,,amarelo,ESPN
 2018-0055,Galatasaray,Fernando,71,,amarelo,ESPN
-2018-0055,Galatasaray,Mariano ,90,1,amarelo,ESPN
+2018-0055,Galatasaray,Mariano,90,1,amarelo,ESPN
 2018-0056,Akhisarspor,Avdija Vrsajevic,20,,amarelo,ESPN
 2018-0056,Alanyaspor,Isaac Sackey,41,,amarelo,ESPN
 2018-0056,Alanyaspor,Isaac Sackey,69,,vermelho,ESPN
@@ -10892,7 +10892,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0087,Kayserispor,Tiago Lopes,90,2,amarelo,ESPN
 2018-0087,Sivasspor,Robinho,90,2,vermelho,ESPN
 2018-0087,Sivasspor,Robinho,90,3,vermelho,ESPN
-2018-0088,Galatasaray,Mariano ,45,2,amarelo,ESPN
+2018-0088,Galatasaray,Mariano,45,2,amarelo,ESPN
 2018-0088,Yeni Malatyaspor,Fabien Farnolle,75,,amarelo,ESPN
 2018-0088,Yeni Malatyaspor,Ahmed Ildiz,78,,amarelo,ESPN
 2018-0089,Göztepe,Lamine Gassama,11,,amarelo,ESPN
@@ -11062,7 +11062,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0123,Beşiktaş,Gary Medel,40,,amarelo,ESPN
 2018-0123,Galatasaray,Fernando,41,,amarelo,ESPN
 2018-0123,Galatasaray,Selcuk Inan,42,,amarelo,ESPN
-2018-0123,Galatasaray,Mariano ,45,2,amarelo,ESPN
+2018-0123,Galatasaray,Mariano,45,2,amarelo,ESPN
 2018-0123,Beşiktaş,Adriano,51,,amarelo,ESPN
 2018-0123,Beşiktaş,Adem Ljajic,86,,amarelo,ESPN
 2018-0123,Beşiktaş,Loris Karius,90,2,amarelo,ESPN
@@ -11183,7 +11183,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0148,Kayserispor,Tiago Lopes,6,,amarelo,ESPN
 2018-0148,Kayserispor,Tjaronn Chery,38,,amarelo,ESPN
 2018-0148,Kayserispor,Cristian Sapunaru,38,,amarelo,ESPN
-2018-0148,BB Erzurumspor,&#304;Brahim Akda&#287;,38,,amarelo,ESPN
+2018-0148,BB Erzurumspor,İbrahim Akdağ,38,,amarelo,ESPN
 2018-0148,BB Erzurumspor,Lokman Gör,38,,amarelo,ESPN
 2018-0148,Kayserispor,Samil Cinaz,45,6,amarelo,ESPN
 2018-0148,Kayserispor,Deniz Turuc,90,3,amarelo,ESPN
@@ -11193,7 +11193,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0149,Yeni Malatyaspor,Guilherme,88,,vermelho,ESPN
 2018-0149,Yeni Malatyaspor,Fabien Farnolle,90,3,amarelo,ESPN
 2018-0150,Sivasspor,Ugur Ciftçi,19,,amarelo,ESPN
-2018-0150,Galatasaray,Mariano ,22,,amarelo,ESPN
+2018-0150,Galatasaray,Mariano,22,,amarelo,ESPN
 2018-0150,Sivasspor,David Braz,55,,amarelo,ESPN
 2018-0150,Galatasaray,Fernando,63,,amarelo,ESPN
 2018-0151,Çaykur Rizespor,Mustafa Saymak,74,,amarelo,ESPN
@@ -11226,7 +11226,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0156,Konyaspor,Moryké Fofana,62,,amarelo,ESPN
 2018-0156,Konyaspor,Omer Sahiner,67,,amarelo,ESPN
 2018-0156,Konyaspor,Abdou Razak Traoré,68,,amarelo,ESPN
-2018-0156,BB Erzurumspor,&#304;Brahim Akda&#287;,82,,amarelo,ESPN
+2018-0156,BB Erzurumspor,İbrahim Akdağ,82,,amarelo,ESPN
 2018-0156,BB Erzurumspor,Lokman Gör,90,1,amarelo,ESPN
 2018-0157,Ankaragücü,Thibault Moulin,4,,amarelo,ESPN
 2018-0157,Ankaragücü,Tiago Pinto,16,,amarelo,ESPN
@@ -11269,7 +11269,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0164,Galatasaray,Sinan Gumus,37,,amarelo,ESPN
 2018-0164,Galatasaray,Marcão,71,,amarelo,ESPN
 2018-0164,Göztepe,André Biyogo Poko,74,,amarelo,ESPN
-2018-0164,Galatasaray,Mariano ,86,,amarelo,ESPN
+2018-0164,Galatasaray,Mariano,86,,amarelo,ESPN
 2018-0164,Göztepe,Deniz Kadah,90,3,amarelo,ESPN
 2018-0165,Bursaspor,Yusuf Erdogan,2,,amarelo,ESPN
 2018-0165,Kayserispor,Cristian Sapunaru,11,,amarelo,ESPN
@@ -11472,7 +11472,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0203,BB Erzurumspor,Kristian Opseth,65,,amarelo,ESPN
 2018-0203,BB Erzurumspor,Kristian Opseth,73,,vermelho,ESPN
 2018-0203,Ankaragücü,Dever Orgill,83,,amarelo,ESPN
-2018-0204,Galatasaray,Mariano ,20,,amarelo,ESPN
+2018-0204,Galatasaray,Mariano,20,,amarelo,ESPN
 2018-0204,Akhisarspor,Zeki Yavru,22,,amarelo,ESPN
 2018-0204,Galatasaray,Emre Akbaba,32,,amarelo,ESPN
 2018-0204,Akhisarspor,Rajko Rotman,41,,amarelo,ESPN
@@ -11592,7 +11592,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0229,Trabzonspor,Abdulkadir Parmak,74,,amarelo,ESPN
 2018-0229,Trabzonspor,Hugo Rodallega,86,,amarelo,ESPN
 2018-0229,BB Erzurumspor,Lokman Gör,87,,amarelo,ESPN
-2018-0229,BB Erzurumspor,&#304;Brahim Akda&#287;,90,4,amarelo,ESPN
+2018-0229,BB Erzurumspor,İbrahim Akdağ,90,4,amarelo,ESPN
 2018-0230,Göztepe,Yasin Oztekin,79,,amarelo,ESPN
 2018-0230,Göztepe,Alpaslan Ozturk,90,5,amarelo,ESPN
 2018-0231,Çaykur Rizespor,Musa Cagiran,16,,amarelo,ESPN
@@ -11625,7 +11625,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0236,Alanyaspor,Giorgos Tzavellas,67,,amarelo,ESPN
 2018-0236,Bursaspor,Iasmin Latovlevici,67,,amarelo,ESPN
 2018-0236,Alanyaspor,Haydar Yilmaz,89,,amarelo,ESPN
-2018-0237,Galatasaray,Mariano ,16,,amarelo,ESPN
+2018-0237,Galatasaray,Mariano,16,,amarelo,ESPN
 2018-0237,Yeni Malatyaspor,Guilherme,51,,amarelo,ESPN
 2018-0237,Galatasaray,Marcão,70,,amarelo,ESPN
 2018-0237,Yeni Malatyaspor,Robin Yalcin,88,,amarelo,ESPN
@@ -11684,7 +11684,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0249,Fenerbahçe,Hasan Ali Kaldirim,42,,amarelo,ESPN
 2018-0249,Fenerbahçe,Hasan Ali Kaldirim,45,,vermelho,ESPN
 2018-0249,Fenerbahçe,Mathieu Valbuena,45,9,amarelo,ESPN
-2018-0249,Galatasaray,Mariano ,52,,amarelo,ESPN
+2018-0249,Galatasaray,Mariano,52,,amarelo,ESPN
 2018-0249,Fenerbahçe,Tolgay Arslan,58,,amarelo,ESPN
 2018-0249,Galatasaray,Henry Onyekuru,70,,amarelo,ESPN
 2018-0249,Fenerbahçe,Roberto Soldado,90,5,amarelo,ESPN
@@ -11717,7 +11717,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0255,Kayserispor,Olexandr Kucher,90,1,amarelo,ESPN
 2018-0256,BB Erzurumspor,Hakan Arslan,20,,amarelo,ESPN
 2018-0256,Göztepe,Cameron Jerome,58,,amarelo,ESPN
-2018-0256,BB Erzurumspor,&#304;Brahim Akda&#287;,66,,amarelo,ESPN
+2018-0256,BB Erzurumspor,İbrahim Akdağ,66,,amarelo,ESPN
 2018-0256,Göztepe,Wallace Reis,76,,amarelo,ESPN
 2018-0256,BB Erzurumspor,Samuel Eduok,78,,amarelo,ESPN
 2018-0256,Göztepe,Cameron Jerome,90,1,amarelo,ESPN
@@ -11885,7 +11885,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0286,BB Erzurumspor,Pierre Kanstrup,58,,amarelo,ESPN
 2018-0286,Yeni Malatyaspor,Ömer Sismanoglu,84,,amarelo,ESPN
 2018-0286,BB Erzurumspor,Lokman Gör,90,4,amarelo,ESPN
-2018-0286,BB Erzurumspor,&#304;Brahim Akda&#287;,90,7,amarelo,ESPN
+2018-0286,BB Erzurumspor,İbrahim Akdağ,90,7,amarelo,ESPN
 2018-0287,Ankaragücü,Michal Pazdan,66,,amarelo,ESPN
 2018-0288,Beşiktaş,Dorukhan Toköz,50,,amarelo,ESPN
 2018-0288,Beşiktaş,Necip Uysal,90,,amarelo,ESPN
@@ -11930,7 +11930,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0296,Ankaragücü,Tyler Boyd,60,,amarelo,ESPN
 2018-0296,Sivasspor,Hakan Arslan,62,,amarelo,ESPN
 2018-0296,Ankaragücü,Thibault Moulin,64,,amarelo,ESPN
-2018-0297,BB Erzurumspor,&#304;Brahim Akda&#287;,11,,amarelo,ESPN
+2018-0297,BB Erzurumspor,İbrahim Akdağ,11,,amarelo,ESPN
 2018-0297,Fenerbahçe,Mathieu Valbuena,18,,amarelo,ESPN
 2018-0297,Fenerbahçe,Tolgay Arslan,43,,amarelo,ESPN
 2018-0297,BB Erzurumspor,Hakan Arslan,43,,amarelo,ESPN
@@ -11975,7 +11975,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0001,Galatasaray,Marcão,34,,amarelo,ESPN
 2019-0001,Galatasaray,Marcão,43,,vermelho,ESPN
 2019-0001,Denizlispor,Zeki Yavru,45,5,amarelo,ESPN
-2019-0001,Galatasaray,Mariano ,69,,amarelo,ESPN
+2019-0001,Galatasaray,Mariano,69,,amarelo,ESPN
 2019-0001,Galatasaray,Younès Belhanda,77,,amarelo,ESPN
 2019-0001,Denizlispor,Cristian Sapunaru,90,2,amarelo,ESPN
 2019-0002,Gençlerbirliği,Flavio,36,,amarelo,ESPN
@@ -12060,7 +12060,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0020,Kayserispor,Brice Dja Djédjé,34,,amarelo,ESPN
 2019-0020,Kayserispor,Aymen Abdennour,54,,amarelo,ESPN
 2019-0020,Kayserispor,Aymen Abdennour,65,,vermelho,ESPN
-2019-0020,Galatasaray,Mariano ,69,,amarelo,ESPN
+2019-0020,Galatasaray,Mariano,69,,amarelo,ESPN
 2019-0020,Kayserispor,Bernard Mensah,69,,amarelo,ESPN
 2019-0020,Kayserispor,Pedro Henrique,70,,amarelo,ESPN
 2019-0020,Kayserispor,Pedro Henrique,73,,vermelho,ESPN
@@ -12221,7 +12221,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0048,Kasımpaşa,Fatih Öztürk,90,,amarelo,ESPN
 2019-0049,Fenerbahçe,Emre Belözoglu,75,,amarelo,ESPN
 2019-0049,Galatasaray,Marcão,78,,amarelo,ESPN
-2019-0049,Galatasaray,Mariano ,82,,amarelo,ESPN
+2019-0049,Galatasaray,Mariano,82,,amarelo,ESPN
 2019-0050,Gençlerbirliği,Zargo Touré,23,,amarelo,ESPN
 2019-0050,Gençlerbirliği,Giovanni Sio,55,,amarelo,ESPN
 2019-0050,Ankaragücü,Sedat Agcay,55,,amarelo,ESPN
@@ -12255,7 +12255,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0054,Göztepe,Serdar Gürler,63,,amarelo,ESPN
 2019-0054,Gaziantep FK,Júnior Morais,66,,amarelo,ESPN
 2019-0054,Göztepe,Mossoró,89,,amarelo,ESPN
-2019-0054,Göztepe,Mehmet Göktü&#287; Bakirba&#351;,90,5,amarelo,ESPN
+2019-0054,Göztepe,Mehmet Göktuğ Bakırbaş,90,5,amarelo,ESPN
 2019-0054,Göztepe,Lamine Gassama,90,8,amarelo,ESPN
 2019-0055,Fenerbahçe,Mathias Jørgensen,51,,amarelo,ESPN
 2019-0055,Fenerbahçe,Emre Belözoglu,66,,amarelo,ESPN
@@ -12270,7 +12270,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0056,Denizlispor,Adam Stachowiak,76,,amarelo,ESPN
 2019-0056,Yeni Malatyaspor,Ghaylen Chaaleli,79,,amarelo,ESPN
 2019-0057,Galatasaray,Ryan Donk,8,,amarelo,ESPN
-2019-0057,Galatasaray,Mariano ,29,,amarelo,ESPN
+2019-0057,Galatasaray,Mariano,29,,amarelo,ESPN
 2019-0057,Gençlerbirliği,Flavio,51,,amarelo,ESPN
 2019-0057,Gençlerbirliği,Pierre-Yves Polomat,56,,amarelo,ESPN
 2019-0057,Gençlerbirliği,Ahmet Oguz,70,,amarelo,ESPN
@@ -12378,7 +12378,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0076,Sivasspor,Mert Yandas,90,5,amarelo,ESPN
 2019-0077,Galatasaray,Ryan Babel,54,,amarelo,ESPN
 2019-0077,Galatasaray,Marcão,59,,amarelo,ESPN
-2019-0077,Galatasaray,Mariano ,63,,amarelo,ESPN
+2019-0077,Galatasaray,Mariano,63,,amarelo,ESPN
 2019-0077,Beşiktaş,Caner Erkin,77,,amarelo,ESPN
 2019-0077,Beşiktaş,Necip Uysal,89,,amarelo,ESPN
 2019-0078,Gençlerbirliği,Giovanni Sio,61,,amarelo,ESPN
@@ -13022,7 +13022,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0201,Fenerbahçe,Mauricio Isla,57,,amarelo,ESPN
 2019-0201,Galatasaray,Jean Michaël Seri,58,,amarelo,ESPN
 2019-0201,Galatasaray,Ryan Donk,68,,amarelo,ESPN
-2019-0201,Galatasaray,Mariano ,74,,amarelo,ESPN
+2019-0201,Galatasaray,Mariano,74,,amarelo,ESPN
 2019-0201,Galatasaray,Younès Belhanda,84,,vermelho,ESPN
 2019-0201,Fenerbahçe,Deniz Turuc,84,,vermelho,ESPN
 2019-0201,Galatasaray,Henry Onyekuru,90,8,amarelo,ESPN
@@ -13157,7 +13157,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0229,Konyaspor,Omer Sahiner,76,,vermelho,ESPN
 2019-0229,Fenerbahçe,Garry Rodrigues,84,,amarelo,ESPN
 2019-0229,Konyaspor,Ertugrul Taskiran,88,,amarelo,ESPN
-2019-0230,Galatasaray,Mariano ,22,,amarelo,ESPN
+2019-0230,Galatasaray,Mariano,22,,amarelo,ESPN
 2019-0230,Beşiktaş,Jeremain Lens,75,,amarelo,ESPN
 2019-0230,Beşiktaş,Burak Yilmaz,86,,amarelo,ESPN
 2019-0231,Yeni Malatyaspor,Arturo Mina,45,3,amarelo,ESPN
@@ -13239,7 +13239,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0247,Yeni Malatyaspor,Teenage Hadebe,79,,amarelo,ESPN
 2019-0247,Göztepe,Alpaslan Ozturk,88,,amarelo,ESPN
 2019-0247,Yeni Malatyaspor,Sakib Aytaç,88,,amarelo,ESPN
-2019-0248,Galatasaray,Mariano ,45,3,amarelo,ESPN
+2019-0248,Galatasaray,Mariano,45,3,amarelo,ESPN
 2019-0248,Galatasaray,Younès Belhanda,51,,amarelo,ESPN
 2019-0248,Gaziantep FK,Kenan Ozer,52,,amarelo,ESPN
 2019-0248,Galatasaray,Ahmet Calik,55,,vermelho,ESPN
@@ -13415,7 +13415,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2019-0281,Ankaragücü,Dever Orgill,68,,amarelo,ESPN
 2019-0281,Galatasaray,Marcelo Saracchi,87,,amarelo,ESPN
 2019-0281,Ankaragücü,Mahmut Akan,90,3,amarelo,ESPN
-2019-0281,Galatasaray,Mariano ,90,6,amarelo,ESPN
+2019-0281,Galatasaray,Mariano,90,6,amarelo,ESPN
 2019-0282,Alanyaspor,Ceyhun Gülselam,38,,amarelo,ESPN
 2019-0282,Alanyaspor,Papiss Cissé,47,,amarelo,ESPN
 2019-0282,Antalyaspor,Eren Albayrak,56,,amarelo,ESPN
@@ -13588,7 +13588,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0019,İstanbul Başakşehir,Mahmut Tekdemir,45,1,amarelo,ESPN
 2020-0019,İstanbul Başakşehir,Demba Ba,66,,amarelo,ESPN
 2020-0019,Galatasaray,Taylan Antalyali,86,,amarelo,ESPN
-2020-0020,Hatayspor,Pablo ,9,,amarelo,ESPN
+2020-0020,Hatayspor,Pablo,9,,amarelo,ESPN
 2020-0020,Hatayspor,Rúben Ribeiro,19,,amarelo,ESPN
 2020-0020,Fenerbahçe,Enner Valencia,26,,amarelo,ESPN
 2020-0020,Hatayspor,Isaac Sackey,56,,amarelo,ESPN
@@ -13673,7 +13673,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0037,Alanyaspor,Efecan Karaca,36,,amarelo,ESPN
 2020-0037,Alanyaspor,Salih Ucan,39,,amarelo,ESPN
 2020-0037,Hatayspor,Rayane Aabid,40,,amarelo,ESPN
-2020-0037,Hatayspor,Pablo ,49,,amarelo,ESPN
+2020-0037,Hatayspor,Pablo,49,,amarelo,ESPN
 2020-0037,Hatayspor,Babajide David,57,,amarelo,ESPN
 2020-0038,Beşiktaş,Ridvan Yilmaz,40,,amarelo,ESPN
 2020-0038,Gençlerbirliği,Pierre-Yves Polomat,50,,amarelo,ESPN
@@ -13801,7 +13801,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0066,Fenerbahçe,Sinan Gumus,90,6,amarelo,ESPN
 2020-0066,Fenerbahçe,Sinan Gumus,90,6,vermelho,ESPN
 2020-0067,Sivasspor,Mustapha Yatabaré,34,,amarelo,ESPN
-2020-0067,Hatayspor,Pablo ,55,,amarelo,ESPN
+2020-0067,Hatayspor,Pablo,55,,amarelo,ESPN
 2020-0067,Sivasspor,Erdogan Yesilyurt,62,,amarelo,ESPN
 2020-0067,Hatayspor,Rúben Ribeiro,65,,amarelo,ESPN
 2020-0067,Hatayspor,Rúben Ribeiro,82,,vermelho,ESPN
@@ -14037,7 +14037,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0112,Yeni Malatyaspor,Ertac Ozbir,78,,amarelo,ESPN
 2020-0112,Fenerbahçe,Luiz Gustavo,89,,amarelo,ESPN
 2020-0113,Karagümrük,Enzo Roco,19,,amarelo,ESPN
-2020-0113,Hatayspor,Pablo ,36,,amarelo,ESPN
+2020-0113,Hatayspor,Pablo,36,,amarelo,ESPN
 2020-0113,Karagümrük,Emiliano Viviano,76,,amarelo,ESPN
 2020-0113,Karagümrük,Erik Sabo,76,,amarelo,ESPN
 2020-0113,Karagümrük,Badou N'Diaye,84,,amarelo,ESPN
@@ -14111,7 +14111,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0125,Yeni Malatyaspor,Jetmir Topalli,90,1,amarelo,ESPN
 2020-0125,Kasımpaşa,Yusuf Erdogan,90,3,amarelo,ESPN
 2020-0126,Beşiktaş,Bernard Mensah,12,,amarelo,ESPN
-2020-0126,BB Erzurumspor,&#304;Brahim Akda&#287;,36,,amarelo,ESPN
+2020-0126,BB Erzurumspor,İbrahim Akdağ,36,,amarelo,ESPN
 2020-0126,Beşiktaş,Necip Uysal,38,,amarelo,ESPN
 2020-0126,Beşiktaş,Domagoj Vida,78,,amarelo,ESPN
 2020-0126,BB Erzurumspor,Rashad Muhammed,79,,amarelo,ESPN
@@ -14150,7 +14150,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0134,BB Erzurumspor,Kaan Kanak,89,,amarelo,ESPN
 2020-0134,Denizlispor,Muris Mesanovic,90,1,amarelo,ESPN
 2020-0134,BB Erzurumspor,Osman Celik,90,2,amarelo,ESPN
-2020-0134,BB Erzurumspor,&#304;Brahim Akda&#287;,90,5,vermelho,ESPN
+2020-0134,BB Erzurumspor,İbrahim Akdağ,90,5,vermelho,ESPN
 2020-0135,Fenerbahçe,Luiz Gustavo,12,,amarelo,ESPN
 2020-0135,Fenerbahçe,Caner Erkin,50,,amarelo,ESPN
 2020-0135,İstanbul Başakşehir,Mahmut Tekdemir,61,,amarelo,ESPN
@@ -14260,7 +14260,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0154,Antalyaspor,Gökdeniz Bayrakdar,90,5,amarelo,ESPN
 2020-0155,Konyaspor,Abdülkerim Bardakçi,10,,amarelo,ESPN
 2020-0155,Konyaspor,Erdon Daci,41,,amarelo,ESPN
-2020-0155,Hatayspor,Pablo ,45,2,amarelo,ESPN
+2020-0155,Hatayspor,Pablo,45,2,amarelo,ESPN
 2020-0155,Konyaspor,Marko Jevtovic,49,,amarelo,ESPN
 2020-0155,Hatayspor,Mame Biram Diouf,65,,amarelo,ESPN
 2020-0156,Denizlispor,Muris Mesanovic,4,,amarelo,ESPN
@@ -14317,7 +14317,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0166,Kayserispor,Dogan Alemdar,88,,amarelo,ESPN
 2020-0166,Kayserispor,Nurettin Korkmaz,90,2,amarelo,ESPN
 2020-0167,Gençlerbirliği,Mattias Johansson,14,,amarelo,ESPN
-2020-0167,Hatayspor,Pablo ,33,,amarelo,ESPN
+2020-0167,Hatayspor,Pablo,33,,amarelo,ESPN
 2020-0167,Hatayspor,Munir El Kajoui,43,,vermelho,ESPN
 2020-0167,Hatayspor,Babajide David,45,1,amarelo,ESPN
 2020-0167,Gençlerbirliği,Soner Dikmen,49,,amarelo,ESPN
@@ -14368,7 +14368,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0176,Hatayspor,Aaron-Salem Boupendza,44,,amarelo,ESPN
 2020-0176,Hatayspor,Jean-Claude Billong,45,3,amarelo,ESPN
 2020-0176,Beşiktaş,Welinton,84,,amarelo,ESPN
-2020-0176,Hatayspor,Pablo ,88,,amarelo,ESPN
+2020-0176,Hatayspor,Pablo,88,,amarelo,ESPN
 2020-0177,Karagümrük,Fatih Kuruçuk,86,,amarelo,ESPN
 2020-0177,Karagümrük,Alassane Ndao,87,,amarelo,ESPN
 2020-0177,Konyaspor,Ahmet Calik,88,,amarelo,ESPN
@@ -14511,7 +14511,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0207,Yeni Malatyaspor,Issam Chebake,89,,amarelo,ESPN
 2020-0207,Galatasaray,Ryan Babel,90,,amarelo,ESPN
 2020-0207,Yeni Malatyaspor,Ahmed Ildiz,90,1,amarelo,ESPN
-2020-0208,Ankaragücü,&#304;Brahim Akda&#287;,35,,amarelo,ESPN
+2020-0208,Ankaragücü,İbrahim Akdağ,35,,amarelo,ESPN
 2020-0208,Ankaragücü,Joseph Paintsil,39,,amarelo,ESPN
 2020-0208,Alanyaspor,Khouma Babacar,69,,amarelo,ESPN
 2020-0208,Ankaragücü,Emre Güral,84,,amarelo,ESPN
@@ -14544,7 +14544,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0216,İstanbul Başakşehir,Junior Fernándes,90,,amarelo,ESPN
 2020-0217,BB Erzurumspor,Johanna Omolo,17,,amarelo,ESPN
 2020-0217,BB Erzurumspor,Aatif Chahechouhe,37,,amarelo,ESPN
-2020-0217,Ankaragücü,&#304;Brahim Akda&#287;,55,,amarelo,ESPN
+2020-0217,Ankaragücü,İbrahim Akdağ,55,,amarelo,ESPN
 2020-0217,Ankaragücü,Aliou Badji,56,,amarelo,ESPN
 2020-0217,Ankaragücü,Assane Dioussé,59,,amarelo,ESPN
 2020-0217,BB Erzurumspor,Petrus Boumal,61,,amarelo,ESPN
@@ -14573,7 +14573,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0221,İstanbul Başakşehir,Deniz Turuc,43,,amarelo,ESPN
 2020-0222,Hatayspor,Mesut Çaytemel,38,,amarelo,ESPN
 2020-0222,Hatayspor,Rúben Ribeiro,50,,amarelo,ESPN
-2020-0222,Hatayspor,Pablo ,59,,amarelo,ESPN
+2020-0222,Hatayspor,Pablo,59,,amarelo,ESPN
 2020-0222,Fenerbahçe,Papiss Cissé,73,,amarelo,ESPN
 2020-0222,Hatayspor,Aaron-Salem Boupendza,90,,amarelo,ESPN
 2020-0222,Fenerbahçe,Altay Bayindir,90,2,amarelo,ESPN
@@ -14623,7 +14623,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0233,Kasımpaşa,Yusuf Erdogan,16,,amarelo,ESPN
 2020-0234,Karagümrük,Gastón Campi,35,,amarelo,ESPN
 2020-0234,İstanbul Başakşehir,Okechukwu Azubuike,84,,amarelo,ESPN
-2020-0235,Ankaragücü,&#304;Brahim Akda&#287;,20,,amarelo,ESPN
+2020-0235,Ankaragücü,İbrahim Akdağ,20,,amarelo,ESPN
 2020-0235,Ankaragücü,Stelios Kitsiou,55,,amarelo,ESPN
 2020-0235,Ankaragücü,Tiago Pinto,58,,amarelo,ESPN
 2020-0235,Sivasspor,Erdogan Yesilyurt,58,,amarelo,ESPN
@@ -14756,7 +14756,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0266,Ankaragücü,Stelios Kitsiou,43,,amarelo,ESPN
 2020-0266,Ankaragücü,Alper Potuk,45,,amarelo,ESPN
 2020-0266,Ankaragücü,Joseph Paintsil,45,6,vermelho,ESPN
-2020-0266,Ankaragücü,&#304;Brahim Akda&#287;,80,,amarelo,ESPN
+2020-0266,Ankaragücü,İbrahim Akdağ,80,,amarelo,ESPN
 2020-0266,Hatayspor,Isaac Sackey,90,1,amarelo,ESPN
 2020-0267,Karagümrük,Alassane Ndao,54,,amarelo,ESPN
 2020-0267,Karagümrük,Andrea Bertolacci,54,,amarelo,ESPN
@@ -14789,7 +14789,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0273,Galatasaray,Mostafa Mohamed,57,,vermelho,ESPN
 2020-0273,Ankaragücü,Saba Lobjanidze,64,,amarelo,ESPN
 2020-0273,Galatasaray,Peter Etebo,66,,amarelo,ESPN
-2020-0273,Ankaragücü,&#304;Brahim Akda&#287;,71,,amarelo,ESPN
+2020-0273,Ankaragücü,İbrahim Akdağ,71,,amarelo,ESPN
 2020-0273,Galatasaray,Marcão,77,,amarelo,ESPN
 2020-0273,Ankaragücü,Idriz Voca,90,,amarelo,ESPN
 2020-0273,Ankaragücü,Stelios Kitsiou,90,,amarelo,ESPN
@@ -14888,7 +14888,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0295,Hatayspor,Babajide David,44,,amarelo,ESPN
 2020-0295,Hatayspor,Alexandros Katranis,45,1,amarelo,ESPN
 2020-0295,Hatayspor,Aaron-Salem Boupendza,53,,amarelo,ESPN
-2020-0295,Hatayspor,Pablo ,89,,amarelo,ESPN
+2020-0295,Hatayspor,Pablo,89,,amarelo,ESPN
 2020-0295,Çaykur Rizespor,Mykola Morozyuk,90,,amarelo,ESPN
 2020-0296,Ankaragücü,Stelios Kitsiou,58,,amarelo,ESPN
 2020-0296,Göztepe,Alpaslan Ozturk,59,,amarelo,ESPN
@@ -15100,7 +15100,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0346,Galatasaray,Kerem Aktürkoglu,45,,amarelo,ESPN
 2020-0346,Göztepe,Obinna Nwobodo,71,,amarelo,ESPN
 2020-0347,Trabzonspor,Lewis Baker,15,,amarelo,ESPN
-2020-0347,Hatayspor,Pablo ,58,,amarelo,ESPN
+2020-0347,Hatayspor,Pablo,58,,amarelo,ESPN
 2020-0347,Hatayspor,Rúben Ribeiro,60,,amarelo,ESPN
 2020-0347,Trabzonspor,Abdulkadir Parmak,60,,amarelo,ESPN
 2020-0347,Hatayspor,Yusuf Abdioglu,62,,amarelo,ESPN
@@ -15232,7 +15232,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0377,Alanyaspor,Giorgos Tzavellas,50,,amarelo,ESPN
 2020-0377,Alanyaspor,Berkan Kutlu,71,,amarelo,ESPN
 2020-0377,Alanyaspor,Efkan Bekiroglu,75,,amarelo,ESPN
-2020-0378,Ankaragücü,&#304;Brahim Akda&#287;,14,,amarelo,ESPN
+2020-0378,Ankaragücü,İbrahim Akdağ,14,,amarelo,ESPN
 2020-0378,Gaziantep FK,Pawel Olkowski,74,,amarelo,ESPN
 2020-0378,Gaziantep FK,Osama Jabbar,81,,amarelo,ESPN
 2020-0378,Gaziantep FK,André Sousa,86,,amarelo,ESPN
@@ -15443,7 +15443,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0011,Adana Demirspor,Jonas Svensson,41,,amarelo,ESPN
 2021-0011,Adana Demirspor,Semih Guler,42,,amarelo,ESPN
 2021-0011,Adana Demirspor,Babajide David,45,2,amarelo,ESPN
-2021-0011,Kayserispor,&#304;Brahim Akda&#287;,45,3,amarelo,ESPN
+2021-0011,Kayserispor,İbrahim Akdağ,45,3,amarelo,ESPN
 2021-0011,Adana Demirspor,Okwuchukwu Francis Ezeh,80,,amarelo,ESPN
 2021-0011,Adana Demirspor,Benjamin Stambouli,85,,amarelo,ESPN
 2021-0012,Alanyaspor,Efecan Karaca,23,,vermelho,ESPN
@@ -15520,7 +15520,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0032,Adana Demirspor,Jonas Svensson,84,,amarelo,ESPN
 2021-0033,Kasımpaşa,Michal Travnik,45,1,amarelo,ESPN
 2021-0033,Kasımpaşa,Loret Sadiku,56,,amarelo,ESPN
-2021-0033,Kayserispor,&#304;Brahim Akda&#287;,60,,amarelo,ESPN
+2021-0033,Kayserispor,İbrahim Akdağ,60,,amarelo,ESPN
 2021-0033,Kayserispor,Miguel Cardoso,77,,amarelo,ESPN
 2021-0033,Kayserispor,Dimitrios Kolovetsios,81,,amarelo,ESPN
 2021-0034,Altay,André Biyogo Poko,19,,amarelo,ESPN
@@ -15639,7 +15639,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0057,Galatasaray,Ogulcan Caglayan,37,,amarelo,ESPN
 2021-0057,Galatasaray,Gustavo Assunção,59,,amarelo,ESPN
 2021-0057,Kayserispor,Silviu Lung Jr.,75,,amarelo,ESPN
-2021-0057,Kayserispor,&#304;Brahim Akda&#287;,87,,amarelo,ESPN
+2021-0057,Kayserispor,İbrahim Akdağ,87,,amarelo,ESPN
 2021-0057,Galatasaray,Mbaye Diagne,90,4,amarelo,ESPN
 2021-0058,Kasımpaşa,Michal Travnik,32,,amarelo,ESPN
 2021-0058,Alanyaspor,Fatih Aksoy,42,,amarelo,ESPN
@@ -15784,7 +15784,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0089,Alanyaspor,Umut Günes,36,,amarelo,ESPN
 2021-0089,Alanyaspor,Famara Diédhiou,36,,amarelo,ESPN
 2021-0089,Kayserispor,Karahan Subasi,50,,amarelo,ESPN
-2021-0089,Kayserispor,&#304;Brahim Akda&#287;,52,,amarelo,ESPN
+2021-0089,Kayserispor,İbrahim Akdağ,52,,amarelo,ESPN
 2021-0089,Kayserispor,Gustavo Campanharo,89,,amarelo,ESPN
 2021-0090,Gaziantep FK,Muhammet Demir,39,,amarelo,ESPN
 2021-0090,Hatayspor,Mame Biram Diouf,39,,amarelo,ESPN
@@ -15997,7 +15997,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0129,Kayserispor,Ilhan Parlak,35,,amarelo,ESPN
 2021-0129,Kayserispor,Lionel Carole,63,,amarelo,ESPN
 2021-0129,Göztepe,Berkan Emir,76,,amarelo,ESPN
-2021-0129,Kayserispor,&#304;Brahim Akda&#287;,90,2,amarelo,ESPN
+2021-0129,Kayserispor,İbrahim Akdağ,90,2,amarelo,ESPN
 2021-0129,Kayserispor,Silviu Lung Jr.,90,9,amarelo,ESPN
 2021-0129,Göztepe,Adis Jahovic,90,9,amarelo,ESPN
 2021-0130,Gaziantep FK,Nouha Dicko,6,,amarelo,ESPN
@@ -16120,7 +16120,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0156,Giresunspor,Flávio,89,,amarelo,ESPN
 2021-0157,Kayserispor,Onur Bulut,23,,amarelo,ESPN
 2021-0157,Beşiktaş,Serdar Saatci,35,,amarelo,ESPN
-2021-0157,Kayserispor,&#304;Brahim Akda&#287;,46,,amarelo,ESPN
+2021-0157,Kayserispor,İbrahim Akdağ,46,,amarelo,ESPN
 2021-0157,Beşiktaş,Cyle Larin,64,,amarelo,ESPN
 2021-0157,Beşiktaş,Oguzhan Özyakup,76,,amarelo,ESPN
 2021-0157,Kayserispor,Lionel Carole,85,,amarelo,ESPN
@@ -16382,7 +16382,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0213,Sivasspor,Caner Osmanpasa,88,,amarelo,ESPN
 2021-0213,Sivasspor,Olarenwaju Kayode,90,3,amarelo,ESPN
 2021-0214,İstanbul Başakşehir,Deniz Turuc,61,,amarelo,ESPN
-2021-0214,Kayserispor,&#304;Brahim Akda&#287;,62,,amarelo,ESPN
+2021-0214,Kayserispor,İbrahim Akdağ,62,,amarelo,ESPN
 2021-0214,İstanbul Başakşehir,Tolga Cigerci,72,,amarelo,ESPN
 2021-0214,İstanbul Başakşehir,Alexandru Epureanu,81,,amarelo,ESPN
 2021-0214,Kayserispor,Abdulkadir Parmak,87,,amarelo,ESPN
@@ -16565,7 +16565,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0251,Beşiktaş,Domagoj Vida,64,,amarelo,ESPN
 2021-0251,Altay,Cesar Pinares,64,,amarelo,ESPN
 2021-0251,Beşiktaş,Welinton,86,,amarelo,ESPN
-2021-0252,Kayserispor,&#304;Brahim Akda&#287;,18,,amarelo,ESPN
+2021-0252,Kayserispor,İbrahim Akdağ,18,,amarelo,ESPN
 2021-0252,Giresunspor,Sergen Piçinciol,34,,amarelo,ESPN
 2021-0252,Kayserispor,Andrea Bertolacci,53,,amarelo,ESPN
 2021-0252,Giresunspor,Chiquinho,67,,amarelo,ESPN
@@ -16669,7 +16669,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0279,Hatayspor,Onur Ergün,40,,amarelo,ESPN
 2021-0279,Hatayspor,Sam Adekugbe,73,,amarelo,ESPN
 2021-0280,Kayserispor,Mert Çetin,5,,amarelo,ESPN
-2021-0280,Kayserispor,&#304;Brahim Akda&#287;,25,,amarelo,ESPN
+2021-0280,Kayserispor,İbrahim Akdağ,25,,amarelo,ESPN
 2021-0280,Alanyaspor,Emre Akbaba,60,,amarelo,ESPN
 2021-0280,Kayserispor,Gustavo Campanharo,80,,amarelo,ESPN
 2021-0281,Yeni Malatyaspor,Jospin Nshimirimana,5,,amarelo,ESPN
@@ -16834,7 +16834,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0320,Hatayspor,Rúben Ribeiro,67,,vermelho,ESPN
 2021-0320,Hatayspor,Saba Lobjanidze,74,,amarelo,ESPN
 2021-0321,Kayserispor,Gustavo Campanharo,35,,amarelo,ESPN
-2021-0321,Kayserispor,&#304;Brahim Akda&#287;,55,,amarelo,ESPN
+2021-0321,Kayserispor,İbrahim Akdağ,55,,amarelo,ESPN
 2021-0321,Çaykur Rizespor,Gedson Fernandes,74,,amarelo,ESPN
 2021-0321,Çaykur Rizespor,Eren Albayrak,83,,amarelo,ESPN
 2021-0322,Karagümrük,Aleksandar Pesic,16,,amarelo,ESPN
@@ -16948,7 +16948,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0350,Beşiktaş,Valentin Rosier,76,,amarelo,ESPN
 2021-0350,Beşiktaş,Francisco Montero,82,,vermelho,ESPN
 2021-0351,Gaziantep FK,Alexandru Maxim,19,,amarelo,ESPN
-2021-0351,Kayserispor,&#304;Brahim Akda&#287;,45,2,amarelo,ESPN
+2021-0351,Kayserispor,İbrahim Akdağ,45,2,amarelo,ESPN
 2021-0351,Kayserispor,Karahan Subasi,45,4,amarelo,ESPN
 2021-0351,Kayserispor,Lionel Carole,51,,amarelo,ESPN
 2021-0352,Hatayspor,Onur Ergün,32,,amarelo,ESPN
@@ -17444,7 +17444,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-0075,Giresunspor,Borja Sainz,55,,amarelo,ESPN
 2022-0075,Beşiktaş,Gedson Fernandes,72,,amarelo,ESPN
 2022-0075,Beşiktaş,Cenk Tosun,79,,amarelo,ESPN
-2022-0076,İstanbulspor,Muammer Sar&#305;Kaya,14,,amarelo,ESPN
+2022-0076,İstanbulspor,Muammer Sarıkaya,14,,amarelo,ESPN
 2022-0076,İstanbulspor,Valon Ethemi,29,,amarelo,ESPN
 2022-0076,Ankaragücü,Pêpê,80,,amarelo,ESPN
 2022-0076,Ankaragücü,Yasin Güreler,87,,amarelo,ESPN
@@ -17514,7 +17514,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-0091,Antalyaspor,Houssameddine Ghacha,68,,amarelo,ESPN
 2022-0091,İstanbulspor,David Jensen,71,,amarelo,ESPN
 2022-0091,İstanbulspor,Okan Erdogan,89,,amarelo,ESPN
-2022-0091,İstanbulspor,Muammer Sar&#305;Kaya,90,5,amarelo,ESPN
+2022-0091,İstanbulspor,Muammer Sarıkaya,90,5,amarelo,ESPN
 2022-0092,İstanbul Başakşehir,Deniz Turuc,61,,amarelo,ESPN
 2022-0092,Fenerbahçe,Irfan Can Kahveci,62,,amarelo,ESPN
 2022-0092,İstanbul Başakşehir,Mahmut Tekdemir,69,,amarelo,ESPN
@@ -17779,7 +17779,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-0140,Kasımpaşa,Tarkan Serbest,49,,amarelo,ESPN
 2022-0140,Kasımpaşa,Jeffrey Bruma,51,,amarelo,ESPN
 2022-0140,Kasımpaşa,Raoul Petretta,62,,amarelo,ESPN
-2022-0140,İstanbulspor,Muammer Sar&#305;Kaya,63,,amarelo,ESPN
+2022-0140,İstanbulspor,Muammer Sarıkaya,63,,amarelo,ESPN
 2022-0141,Adana Demirspor,Badou N'Diaye,13,,amarelo,ESPN
 2022-0141,Beşiktaş,Souza,45,,amarelo,ESPN
 2022-0141,Beşiktaş,Wout Weghorst,45,6,amarelo,ESPN
@@ -18212,7 +18212,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-0244,Antalyaspor,Emrecan Uzunhan,90,3,amarelo,ESPN
 2022-0244,Antalyaspor,Houssameddine Ghacha,90,10,amarelo,ESPN
 2022-0245,İstanbulspor,Valon Ethemi,28,,amarelo,ESPN
-2022-0245,İstanbulspor,Muammer Sar&#305;Kaya,51,,amarelo,ESPN
+2022-0245,İstanbulspor,Muammer Sarıkaya,51,,amarelo,ESPN
 2022-0245,İstanbulspor,Mehmet Yesil,74,,amarelo,ESPN
 2022-0245,İstanbulspor,Mahamadou Ba,77,,amarelo,ESPN
 2022-0245,Ankaragücü,Taylan Antalyali,84,,amarelo,ESPN
@@ -18343,7 +18343,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-0278,Fenerbahçe,Ferdi Kadioglu,55,,amarelo,ESPN
 2022-0278,İstanbulspor,Valon Ethemi,57,,amarelo,ESPN
 2022-0278,İstanbulspor,Ertugrul Ersoy,86,,amarelo,ESPN
-2022-0278,İstanbulspor,Muammer Sar&#305;Kaya,90,3,amarelo,ESPN
+2022-0278,İstanbulspor,Muammer Sarıkaya,90,3,amarelo,ESPN
 2022-0279,İstanbul Başakşehir,Edgar Ié,37,,amarelo,ESPN
 2022-0279,İstanbul Başakşehir,Deniz Turuc,62,,amarelo,ESPN
 2022-0279,Giresunspor,Robert Mejía,62,,amarelo,ESPN
@@ -18484,7 +18484,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-0322,Sivasspor,Samu Sáiz,70,,amarelo,ESPN
 2022-0322,Konyaspor,Adil Demirbag,78,,amarelo,ESPN
 2022-0324,Adana Demirspor,Emre Akbaba,43,,amarelo,ESPN
-2022-0324,İstanbulspor,Muammer Sar&#305;Kaya,76,,amarelo,ESPN
+2022-0324,İstanbulspor,Muammer Sarıkaya,76,,amarelo,ESPN
 2022-0325,Adana Demirspor,Kévin Rodrigues,32,,amarelo,ESPN
 2022-0325,İstanbul Başakşehir,Adnan Januzaj,74,,amarelo,ESPN
 2022-0328,Beşiktaş,Welinton,11,,amarelo,ESPN
@@ -18525,7 +18525,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2022-0342,Ümraniyespor,Fatih Yigit Sanliturk,72,,amarelo,ESPN
 2022-0342,İstanbulspor,Eduard Rroca,89,,amarelo,ESPN
 2022-0342,İstanbulspor,Onur Ergün,89,,amarelo,ESPN
-2022-0342,İstanbulspor,Muammer Sar&#305;Kaya,90,5,amarelo,ESPN
+2022-0342,İstanbulspor,Muammer Sarıkaya,90,5,amarelo,ESPN
 2023-0001,Antalyaspor,Erdal Rakip,46,,amarelo,ESPN
 2023-0002,Kasımpaşa,Mortadha Ben Ouanes,90,4,amarelo,ESPN
 2023-0003,Kayserispor,Baran Gezek,9,,amarelo,ESPN
@@ -18818,7 +18818,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0063,Trabzonspor,Batista Mendy,56,,amarelo,ESPN
 2023-0063,Trabzonspor,Batista Mendy,72,,vermelho,ESPN
 2023-0064,Antalyaspor,Erdal Rakip,38,,amarelo,ESPN
-2023-0064,İstanbulspor,Muammer Sar&#305;Kaya,85,,amarelo,ESPN
+2023-0064,İstanbulspor,Muammer Sarıkaya,85,,amarelo,ESPN
 2023-0064,Antalyaspor,Guray Vural,85,,amarelo,ESPN
 2023-0064,İstanbulspor,Jackson,90,3,amarelo,ESPN
 2023-0064,Antalyaspor,Britt Assombalonga,90,4,amarelo,ESPN
@@ -18963,7 +18963,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0097,Trabzonspor,Batista Mendy,58,,amarelo,ESPN
 2023-0097,Karagümrük,Stefano Sturaro,90,4,amarelo,ESPN
 2023-0098,Fenerbahçe,Bright Osayi-Samuel,23,,amarelo,ESPN
-2023-0098,Pendikspor,&#304;Brahim Akda&#287;,23,,amarelo,ESPN
+2023-0098,Pendikspor,İbrahim Akdağ,23,,amarelo,ESPN
 2023-0098,Fenerbahçe,Ismail Yüksek,73,,amarelo,ESPN
 2023-0099,Gaziantep FK,Denis Dragus,35,,amarelo,ESPN
 2023-0099,Gaziantep FK,Nicolas Nkoulou,48,,amarelo,ESPN
@@ -18997,8 +18997,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0102,Hatayspor,Erce Kardesler,78,,amarelo,ESPN
 2023-0102,Samsunspor,Kingsley Schindler,90,10,amarelo,ESPN
 2023-0102,Hatayspor,Joelson Mendes,90,11,vermelho,ESPN
-2023-0103,İstanbulspor,Muammer Sar&#305;Kaya,52,,amarelo,ESPN
-2023-0103,Pendikspor,&#304;Brahim Akda&#287;,63,,amarelo,ESPN
+2023-0103,İstanbulspor,Muammer Sarıkaya,52,,amarelo,ESPN
+2023-0103,Pendikspor,İbrahim Akdağ,63,,amarelo,ESPN
 2023-0103,Pendikspor,Thuram,88,,amarelo,ESPN
 2023-0103,Pendikspor,Görkem Bitin,90,3,amarelo,ESPN
 2023-0103,İstanbulspor,Eduard Rroca,90,5,amarelo,ESPN
@@ -19033,7 +19033,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0110,İstanbulspor,Mehmet Yesil,61,,amarelo,ESPN
 2023-0110,İstanbulspor,Emir Kaan Gültekin,69,,amarelo,ESPN
 2023-0110,İstanbulspor,Ali Yasar,77,,amarelo,ESPN
-2023-0110,İstanbulspor,Muammer Sar&#305;Kaya,90,3,amarelo,ESPN
+2023-0110,İstanbulspor,Muammer Sarıkaya,90,3,amarelo,ESPN
 2023-0110,Samsunspor,Olivier Ntcham,90,6,amarelo,ESPN
 2023-0111,Ankaragücü,Pedrinho,14,,amarelo,ESPN
 2023-0111,Ankaragücü,Uros Radakovic,33,,amarelo,ESPN
@@ -19330,7 +19330,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0179,Kayserispor,Kartal Kayra Yilmaz,90,4,amarelo,ESPN
 2023-0179,Kayserispor,Joseph Attamah,90,5,amarelo,ESPN
 2023-0179,Sivasspor,Rey Manaj,90,6,amarelo,ESPN
-2023-0180,İstanbulspor,Muammer Sar&#305;Kaya,9,,amarelo,ESPN
+2023-0180,İstanbulspor,Muammer Sarıkaya,9,,amarelo,ESPN
 2023-0180,İstanbulspor,Alp Arda,63,,amarelo,ESPN
 2023-0180,İstanbulspor,Racine Coly,90,1,amarelo,ESPN
 2023-0180,Fenerbahçe,Bartug Elmaz,90,7,amarelo,ESPN
@@ -19398,7 +19398,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0198,Samsunspor,Landry Dimata,84,,amarelo,ESPN
 2023-0198,Samsunspor,Landry Dimata,89,,vermelho,ESPN
 2023-0199,İstanbulspor,Vefa Temel,17,,amarelo,ESPN
-2023-0199,İstanbulspor,Muammer Sar&#305;Kaya,77,,amarelo,ESPN
+2023-0199,İstanbulspor,Muammer Sarıkaya,77,,amarelo,ESPN
 2023-0199,Konyaspor,Steven N'Zonzi,83,,amarelo,ESPN
 2023-0200,Kayserispor,Ali Karimi,32,,amarelo,ESPN
 2023-0200,Kayserispor,Eray Özbek,45,4,amarelo,ESPN
@@ -19446,7 +19446,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0209,Galatasaray,Abdülkerim Bardakçi,66,,amarelo,ESPN
 2023-0209,Galatasaray,Victor Nelsson,72,,amarelo,ESPN
 2023-0209,Galatasaray,Baris Alper Yilmaz,90,3,amarelo,ESPN
-2023-0210,İstanbulspor,Muammer Sar&#305;Kaya,74,,amarelo,ESPN
+2023-0210,İstanbulspor,Muammer Sarıkaya,74,,amarelo,ESPN
 2023-0210,İstanbulspor,Simon Deli,79,,amarelo,ESPN
 2023-0210,Kayserispor,Dimitrios Kolovetsios,79,,amarelo,ESPN
 2023-0210,İstanbulspor,Emir Kaan Gültekin,87,,amarelo,ESPN
@@ -19493,7 +19493,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0217,İstanbul Başakşehir,Deniz Turuc,90,2,amarelo,ESPN
 2023-0217,İstanbul Başakşehir,Philippe Paulin Keny,90,3,vermelho,ESPN
 2023-0217,Fenerbahçe,Emre Mor,90,6,amarelo,ESPN
-2023-0218,İstanbulspor,Muammer Sar&#305;Kaya,34,,amarelo,ESPN
+2023-0218,İstanbulspor,Muammer Sarıkaya,34,,amarelo,ESPN
 2023-0218,Galatasaray,Kerem Aktürkoglu,39,,amarelo,ESPN
 2023-0218,İstanbulspor,Okan Erdogan,45,3,amarelo,ESPN
 2023-0218,Galatasaray,Wilfried Zaha,45,3,amarelo,ESPN
@@ -19515,7 +19515,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0221,Hatayspor,Recep Burak Yilmaz,90,4,amarelo,ESPN
 2023-0221,Adana Demirspor,Semih Guler,90,6,vermelho,ESPN
 2023-0222,Alanyaspor,Fidan Aliti,36,,amarelo,ESPN
-2023-0222,Pendikspor,&#304;Brahim Akda&#287;,82,,amarelo,ESPN
+2023-0222,Pendikspor,İbrahim Akdağ,82,,amarelo,ESPN
 2023-0222,Alanyaspor,João Novais,90,7,amarelo,ESPN
 2023-0224,Karagümrük,Tonio Teklic,28,,amarelo,ESPN
 2023-0224,Çaykur Rizespor,Mithat Pala,63,,amarelo,ESPN
@@ -19609,7 +19609,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0245,Konyaspor,Soner Dikmen,54,,amarelo,ESPN
 2023-0245,Ankaragücü,Alexis Flips,90,8,amarelo,ESPN
 2023-0245,Konyaspor,Marlos Moreno,90,9,amarelo,ESPN
-2023-0246,Sivasspor,&#304;Brahim Akda&#287;,58,,amarelo,ESPN
+2023-0246,Sivasspor,İbrahim Akdağ,58,,amarelo,ESPN
 2023-0246,Çaykur Rizespor,Emir Han Topcu,67,,amarelo,ESPN
 2023-0247,İstanbulspor,Florian Loshaj,30,,amarelo,ESPN
 2023-0247,İstanbulspor,Mehmet Yesil,45,1,amarelo,ESPN
@@ -19637,7 +19637,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0252,Antalyaspor,Bahadir Ozturk,90,10,amarelo,ESPN
 2023-0253,Hatayspor,Rui Pedro,68,,amarelo,ESPN
 2023-0253,Sivasspor,Ugur Ciftçi,74,,amarelo,ESPN
-2023-0254,Çaykur Rizespor,Muammer Sar&#305;Kaya,13,,amarelo,ESPN
+2023-0254,Çaykur Rizespor,Muammer Sarıkaya,13,,amarelo,ESPN
 2023-0254,Çaykur Rizespor,Emir Han Topcu,19,,amarelo,ESPN
 2023-0254,Fenerbahçe,Cengiz Ünder,45,1,amarelo,ESPN
 2023-0254,Çaykur Rizespor,Babajide David,59,,amarelo,ESPN
@@ -19997,7 +19997,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0330,Fenerbahçe,Ismail Yüksek,35,,amarelo,ESPN
 2023-0330,Sivasspor,Ugur Ciftçi,63,,amarelo,ESPN
 2023-0330,Sivasspor,Bengali-Fodé Koita,88,,amarelo,ESPN
-2023-0330,Sivasspor,&#304;Brahim Akda&#287;,90,,amarelo,ESPN
+2023-0330,Sivasspor,İbrahim Akdağ,90,,amarelo,ESPN
 2023-0330,Sivasspor,Rey Manaj,90,5,amarelo,ESPN
 2023-0331,Adana Demirspor,Stiven Mendoza,89,,amarelo,ESPN
 2023-0331,Adana Demirspor,Andreaw Gravillon,90,3,amarelo,ESPN
@@ -20040,7 +20040,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0339,Ankaragücü,Mert Çetin,64,,amarelo,ESPN
 2023-0339,Çaykur Rizespor,Emir Han Topcu,85,,amarelo,ESPN
 2023-0339,Ankaragücü,Efkan Bekiroglu,85,,amarelo,ESPN
-2023-0339,Çaykur Rizespor,Muammer Sar&#305;Kaya,90,4,amarelo,ESPN
+2023-0339,Çaykur Rizespor,Muammer Sarıkaya,90,4,amarelo,ESPN
 2023-0339,Çaykur Rizespor,Tarik Cetin,90,6,amarelo,ESPN
 2023-0339,Ankaragücü,Garry Rodrigues,90,10,amarelo,ESPN
 2023-0340,Antalyaspor,Ramzi Safuri,42,,amarelo,ESPN
@@ -20141,7 +20141,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2023-0358,Pendikspor,Nuno Sequeira,90,5,amarelo,ESPN
 2023-0359,Sivasspor,Charis Charisis,36,,amarelo,ESPN
 2023-0359,İstanbul Başakşehir,Davidson,42,,amarelo,ESPN
-2023-0359,Sivasspor,&#304;Brahim Akda&#287;,45,2,vermelho,ESPN
+2023-0359,Sivasspor,İbrahim Akdağ,45,2,vermelho,ESPN
 2023-0359,İstanbul Başakşehir,Ousseynou Ba,47,,amarelo,ESPN
 2023-0359,Sivasspor,Achilleas Poungouras,71,,amarelo,ESPN
 2023-0361,Adana Demirspor,Youcef Atal,45,,amarelo,ESPN

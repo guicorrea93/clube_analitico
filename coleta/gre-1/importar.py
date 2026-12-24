@@ -1114,6 +1114,7 @@ def main() -> None:
     tab["paises"] = [{"codigo": "GRE", "nome": "Grécia", "confederacao": "UEFA"},
                      {"codigo": "CYP", "nome": "Chipre", "confederacao": "UEFA"}]
     tab["artilheiros"] = artilheiros(ocorr)
+    consertar_nomes(tab)
     gravar(PACOTE, COMPETICAO, tab)
     relatorio(linhas_rel, ocorr, tab, mapa_espn, criterios)
 
@@ -1141,6 +1142,27 @@ def artilheiros(ocorr) -> list[dict]:
         if c is None:
             ocorr[ano].append(f"artilheiro com clube sem cadastro: {nome} ({clube_txt})")
     return res
+
+
+# RC5-131: nome de jogador da ESPN com a entidade HTML sem decodificar ("&#263;" = ć, com a letra seguinte em maiúscula,
+# como no tur-1) e com uma letra perdida ("¿" no lugar do "š"): nome depois da troca -> (grafia, fonte)
+NOMES_QUEBRADOS = {
+    "Josip Toma¿Ević": ("Josip Tomašević", "en.wikipedia \"List of foreign Super League Greece players\" (Josip Tomašević, "
+                                           "Atromitos, 2020–2021)"),
+}
+
+
+def consertar_nome(n: str | None) -> str | None:
+    if n and "&" in n:
+        n = re.sub(r"(&#?\w+;)([A-Z])(?=[a-z])", lambda m: m.group(1) + m.group(2).lower(), n)
+        n = __import__("html").unescape(n)
+    return NOMES_QUEBRADOS.get(n, (n,))[0] if n else n
+
+
+def consertar_nomes(tab) -> None:
+    for t in ("gols", "cartoes", "artilheiros"):
+        for l in tab.get(t) or []:
+            l["jogador"] = consertar_nome(l.get("jogador"))
 
 
 def relatorio(linhas, ocorr, tab, mapa_espn, criterios) -> None:

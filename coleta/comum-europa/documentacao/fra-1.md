@@ -150,6 +150,10 @@ Registradas em `coleta/fra-1/importar.py`; cada uma também aparece no relatóri
 - **1932/33 · SC Fives Lille · CA Paris (alt):** [0, 2] o ogol traz outro placar; a matriz e a tabela do grupo da RSSSF e a tabela do grupo da Wikipédia fecham com este
 - **1947/48 · Racing Club de France · Stade Francais FC:** [5, 1] o ogol, a matriz da RSSSF e a grade da Wikipédia fr dão 5-1; a base traz 0-1 (o placar do outro jogo)
 - **1947/48 · Stade Francais FC · Racing Club de France:** [1, 0] o ogol, a matriz da RSSSF e a grade da Wikipédia fr dão 1-0; a base traz 1-5 (o placar do outro jogo)
+- **1935/36 · Valenciennes FC · Olympique Marseille:** [2, 2] a Gazette de Lausanne de 02/09/1935 (p. 3) dá "Valenciennes-Anzin-Ol. Marseille 2-2", como a Wikipédia fr; a base troca os placares dos dois jogos (0-1 aqui)
+- **1935/36 · Olympique Marseille · Valenciennes FC:** [1, 0] o Journal de Genève de 27/01/1936 (p. 6) dá "Olymp. Marseille-US Valenciennes 1-0", como a Wikipédia fr; a base troca os placares dos dois jogos (2-2 aqui)
+- **1937/38 · Valenciennes FC · Excelsior Roubaix:** [1, 0] a Gazette de Lausanne de 08/11/1937 (p. 3) dá "Valenciennes-Excelsior, 1-0", como a Wikipédia fr e o pari-et-gagne.com; o ogol e a RSSSF dão 1-1
+- **1937/38 · Excelsior Roubaix · Valenciennes FC:** [5, 0] a Gazette de Lausanne de 11/04/1938 (p. 3) dá "Excelsior-Valenciennes 5-0" (na imagem; o OCR lê 6-0), como a Wikipédia fr e o pari-et-gagne.com; o ogol e a RSSSF dão 4-0
 
 ### Resultados decididos fora de campo (`TRIBUNAL`)
 
@@ -243,7 +247,7 @@ Registradas em `coleta/fra-1/importar.py`; cada uma também aparece no relatóri
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
-- **1937/38:** Excelsior 4-0 Valenciennes e Valenciennes 1-1 Excelsior (ogol e RSSSF, matriz e tabela): a Wikipédia fr e o pari-et-gagne.com dão 5-0 e 1-0, que fecham com as tabelas das Wikipédias fr e en. Fontes divididas; fica a base; conferir num jornal da época (revisão FR-017) / a RSSSF chama de "AMIENS" o clube que o ogol e a Wikipédia dão como Antibes (os resultados são os mesmos) / o ogol não tem a data de mais da metade dos jogos (traz 01/07/1937): ficam sem data / a tabela da Wikipédia erra gols, vitórias ou empates de alguns clubes; a da RSSSF fecha com os jogos e dá a ordem
+- **1937/38:** Excelsior 4-0 Valenciennes e Valenciennes 1-1 Excelsior (ogol e RSSSF, matriz e tabela): a Wikipédia fr e o pari-et-gagne.com dão 5-0 e 1-0, que fecham com as tabelas das Wikipédias fr e en. A Gazette de Lausanne de 08/11/1937 e de 11/04/1938 dá 1-0 e 5-0: ficam os placares do jornal (revisão FR-017) / a RSSSF chama de "AMIENS" o clube que o ogol e a Wikipédia dão como Antibes (os resultados são os mesmos) / o ogol não tem a data de mais da metade dos jogos (traz 01/07/1937): ficam sem data / com os placares do jornal, a tabela da Wikipédia fecha com os jogos e dá a ordem; a da RSSSF conta o 1-1 e o 4-0
 - **1945/46:** Bordeaux 0-3 Sète e Sète 2-4 Bordeaux: a Wikipédia fr e o pari-et-gagne.com dão Bordeaux 4-2 e Sète 3-0 (as tabelas não decidem: os totais são os mesmos). Fica a base; conferir num jornal da época (revisão FR-017) / Red Star x Cannes: a base traz 1-1 e o ogol 0-0. A tabela da RSSSF e a da Wikipédia fecham com 0-0, mas a nota da RSSSF diz "possibly Red Star - Cannes 1-1; off. goal averages 63-60 (RS) resp. 52-56 (C)", que é o 1-1 da base. Fica a base
 - **1946/47:** a tabela da RSSSF dá ao CO Roubaix-Tourcoing 11 derrotas (os números não somam 38 jogos; são 9)
 - **1951/52:** a tabela da RSSSF conta Marseille x Racing (0-0, vitória do Racing no tribunal) como empate; a da Wikipédia conta a vitória e fecha com os jogos
@@ -260,7 +264,7 @@ Registradas em `coleta/fra-1/importar.py`; cada uma também aparece no relatóri
 - **1992/93:** o título foi tirado do Marseille (suborno no jogo com o Valenciennes) e ninguém foi declarado campeão / Valenciennes x Marseille (20/05/1993, o jogo do caso VA-OM): 0-1 em campo; declarado perdido para os dois, com 0-0 (Wikipédia fr; revisão FR-006) / a tabela da Wikipédia en conta esse jogo como empate e desconta 1 ponto de cada um; a da RSSSF dá ao Valenciennes 57 gols sofridos (os jogos, 56)
 - **2008/09:** Le Havre: a RSSSF dá 1 ponto a menos; as Wikipédias fr e en dão 26 pontos, sem punição nem nota. Fica sem punição (revisão FR-010)
 - **1958/59:** Sochaux 4-3 Rennes (24/05/1959): a base, o ogol, o transfermarkt e a Wikipédia fr (grade e tabela) dão 4-3; só a RSSSF e a tabela da Wikipédia en dão 2-1. Fica o 4-3 (revisão FR-008)
-- **1935/36:** Valenciennes 0-1 Marseille e Marseille 2-2 Valenciennes: a Wikipédia fr dá o mando ou o placar ao contrário (2-2 e 1-0; o pari-et-gagne.com também; as tabelas não decidem). Fica a base; conferir num jornal da época (revisão FR-017)
+- **1935/36:** Valenciennes 0-1 Marseille e Marseille 2-2 Valenciennes: a Wikipédia fr dá o mando ou o placar ao contrário (2-2 e 1-0; o pari-et-gagne.com também; as tabelas não decidem). A Gazette de Lausanne de 02/09/1935 e o Journal de Genève de 27/01/1936 dão Valenciennes 2-2 Marseille e Marseille 1-0 Valenciennes: ficam os placares do jornal (revisão FR-017)
 - **1950/51:** Toulouse 0-2 Lille e Lille 1-2 Toulouse: a Wikipédia fr, a RSSSF e o pari-et-gagne.com dão Lille 2-0 e Toulouse 2-1. Fica a base (o ogol e o transfermarkt também); conferir num jornal da época (revisão FR-017)
 
 ## 8. O que não deu para coletar

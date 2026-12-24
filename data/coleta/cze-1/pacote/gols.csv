@@ -1,7 +1,7 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0002,Hradec Králové,Pokorny,18,,normal,RSSSF
 1998-0002,Sigma Olomouc,Heinz,26,,normal,RSSSF
-1998-0002,Sigma Olomouc,R. Kucera,29,,normal,RSSSF
+1998-0002,Sigma Olomouc,R.Kucera,29,,normal,RSSSF
 1998-0002,Sigma Olomouc,S. Vlcek,89,,normal,RSSSF
 1998-0003,Karviná,Kubes,,,normal,RSSSF
 1998-0005,Slavia Praga,T. Kucera,21,,normal,RSSSF
@@ -129,7 +129,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0058,Teplice,Rampacek,,,normal,RSSSF
 1998-0060,Karviná,Rozhon,6,,normal,RSSSF
 1998-0060,Karviná,Klusacek,75,,contra,RSSSF
-1998-0061,Sigma Olomouc,R. Kucera,18,,normal,RSSSF
+1998-0061,Sigma Olomouc,R.Kucera,18,,normal,RSSSF
 1998-0061,Zbrojovka Brno,Pacanda,71,,normal,RSSSF
 1998-0062,Sparta Praga,Gabriel,36,,normal,RSSSF
 1998-0062,Sparta Praga,M. Baranek,39,,normal,RSSSF
@@ -240,7 +240,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0107,Slovan Liberec,Kincl,17,,normal,RSSSF
 1998-0107,Slovan Liberec,Negru,36,,normal,RSSSF
 1998-0108,Viktoria Plzeň,Drenovac,,,normal,RSSSF
-1998-0109,Sigma Olomouc,R. Kucera,28,,normal,RSSSF
+1998-0109,Sigma Olomouc,R.Kucera,28,,normal,RSSSF
 1998-0109,Sparta Praga,Lokvenc,41,,normal,RSSSF
 1998-0110,Příbram,Mynar,,,normal,RSSSF
 1998-0110,Příbram,Vyskocil,,,normal,RSSSF
@@ -293,7 +293,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0129,Chmel Blšany,Drsek,11,,normal,RSSSF
 1998-0129,Chmel Blšany,Hogen,89,,normal,RSSSF
 1998-0129,Sigma Olomouc,Hapal,37,,normal,RSSSF
-1998-0129,Sigma Olomouc,M. Kovar,59,,normal,RSSSF
+1998-0129,Sigma Olomouc,M.Kovar,59,,normal,RSSSF
 1998-0130,Drnovice,Cervenka,45,,normal,RSSSF
 1998-0130,Jablonec,Kordule,79,,normal,RSSSF
 1998-0131,Sparta Praga,Lokvenc,7,,normal,RSSSF
@@ -350,7 +350,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0156,Viktoria Plzeň,Diepold,16,,normal,RSSSF
 1998-0156,Viktoria Plzeň,T. Dosek,64,,normal,RSSSF
 1998-0157,Viktoria Žižkov,Gibala,59,,penalti,RSSSF
-1998-0157,Viktoria Žižkov,T. Kucera,85,,normal,RSSSF
+1998-0157,Viktoria Žižkov,T.Kucera,85,,normal,RSSSF
 1998-0158,Zbrojovka Brno,Pavel Holomek,24,,normal,RSSSF
 1998-0159,Sparta Praga,Prohaszka,86,,normal,RSSSF
 1998-0160,Baník Ostrava,Ruman,46,,normal,RSSSF
@@ -823,23 +823,23 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0104,Slavia Praga,Horvath,15,,normal,RSSSF
 1999-0104,Slavia Praga,Vagner,85,,normal,RSSSF
 1999-0104,Sparta Praga,P. Novotny,63,,normal,RSSSF
-1999-0105,Baník Ostrava,Lukes,24,,normal,RSSSF
-1999-0105,Baník Ostrava,Lukes,45,,normal,RSSSF
-1999-0105,Hradec Králové,P. Cerny,57,,normal,RSSSF
-1999-0105,Hradec Králové,Bouska,84,,normal,RSSSF
-1999-0106,Bohemians 1905,Zdrahal,4,,normal,RSSSF
-1999-0106,Bohemians 1905,Vasicek,90,,normal,RSSSF
-1999-0107,Slavia Praga,T. Dosek,34,,normal,RSSSF
-1999-0108,Jablonec,Holub,30,,normal,RSSSF
-1999-0108,Jablonec,Holub,86,,normal,RSSSF
-1999-0108,Jablonec,R. Necas,37,,normal,RSSSF
-1999-0109,Příbram,R. Cizek,39,,normal,RSSSF
-1999-0110,Sparta Praga,M. Baranek,11,,normal,RSSSF
-1999-0110,Sparta Praga,H. Siegl,28,,normal,RSSSF
-1999-0110,Sparta Praga,H. Siegl,41,,normal,RSSSF
-1999-0110,Sparta Praga,Lokvenc,51,,normal,RSSSF
-1999-0110,Sparta Praga,Bolf,86,,normal,RSSSF
-1999-0110,Sparta Praga,Fukal,90,,normal,RSSSF
+1999-0105,Bohemians 1905,Zdrahal,4,,normal,RSSSF
+1999-0105,Bohemians 1905,Vasicek,90,,normal,RSSSF
+1999-0106,Sparta Praga,M. Baranek,11,,normal,RSSSF
+1999-0106,Sparta Praga,H. Siegl,28,,normal,RSSSF
+1999-0106,Sparta Praga,H. Siegl,41,,normal,RSSSF
+1999-0106,Sparta Praga,Lokvenc,51,,normal,RSSSF
+1999-0106,Sparta Praga,Bolf,86,,normal,RSSSF
+1999-0106,Sparta Praga,Fukal,90,,normal,RSSSF
+1999-0107,Baník Ostrava,Lukes,24,,normal,RSSSF
+1999-0107,Baník Ostrava,Lukes,45,,normal,RSSSF
+1999-0107,Hradec Králové,P. Cerny,57,,normal,RSSSF
+1999-0107,Hradec Králové,Bouska,84,,normal,RSSSF
+1999-0108,Slavia Praga,T. Dosek,34,,normal,RSSSF
+1999-0109,Jablonec,Holub,30,,normal,RSSSF
+1999-0109,Jablonec,Holub,86,,normal,RSSSF
+1999-0109,Jablonec,R. Necas,37,,normal,RSSSF
+1999-0110,Příbram,R. Cizek,39,,normal,RSSSF
 1999-0111,Teplice,Pavel Holomek,19,,normal,RSSSF
 1999-0111,Teplice,Pavel Holomek,49,,normal,RSSSF
 1999-0111,Drnovice,Tuma,68,,normal,RSSSF
@@ -944,19 +944,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0150,Dynamo České Budějovice,Janda,52,,normal,RSSSF
 1999-0150,Dynamo České Budějovice,Janda,75,,normal,RSSSF
 1999-0152,Zbrojovka Brno,Lib. Dosek,70,,normal,RSSSF
-1999-0153,Drnovice,Tuma,32,,normal,RSSSF
-1999-0156,Příbram,Kulic,74,,normal,RSSSF
-1999-0156,Sparta Praga,Z. Svoboda,45,,normal,RSSSF
-1999-0156,Sparta Praga,Lokvenc,80,,normal,RSSSF
-1999-0156,Sparta Praga,Lokvenc,90,,normal,RSSSF
-1999-0157,Sigma Olomouc,S. Vlcek,63,,normal,RSSSF
-1999-0157,Slovan Liberec,Lazzaro Liuni,45,,normal,RSSSF
-1999-0158,Slavia Praga,Zelenka,6,,normal,RSSSF
-1999-0158,Slavia Praga,Dostalek,67,,normal,RSSSF
-1999-0158,Chmel Blšany,Hogen,81,,normal,RSSSF
-1999-0159,Teplice,Divecky,4,,normal,RSSSF
-1999-0159,Teplice,P. Brabec,64,,normal,RSSSF
-1999-0159,Teplice,Tesarik,69,,normal,RSSSF
+1999-0153,Teplice,Divecky,4,,normal,RSSSF
+1999-0153,Teplice,P. Brabec,64,,normal,RSSSF
+1999-0153,Teplice,Tesarik,69,,normal,RSSSF
+1999-0154,Drnovice,Tuma,32,,normal,RSSSF
+1999-0157,Příbram,Kulic,74,,normal,RSSSF
+1999-0157,Sparta Praga,Z. Svoboda,45,,normal,RSSSF
+1999-0157,Sparta Praga,Lokvenc,80,,normal,RSSSF
+1999-0157,Sparta Praga,Lokvenc,90,,normal,RSSSF
+1999-0158,Sigma Olomouc,S. Vlcek,63,,normal,RSSSF
+1999-0158,Slovan Liberec,Lazzaro Liuni,45,,normal,RSSSF
+1999-0159,Slavia Praga,Zelenka,6,,normal,RSSSF
+1999-0159,Slavia Praga,Dostalek,67,,normal,RSSSF
+1999-0159,Chmel Blšany,Hogen,81,,normal,RSSSF
 1999-0160,Viktoria Žižkov,Straceny,48,,normal,RSSSF
 1999-0160,Viktoria Žižkov,Pikl,73,,normal,RSSSF
 1999-0160,Viktoria Žižkov,Kincl,90,,normal,RSSSF
@@ -1605,7 +1605,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0177,Slavia Praga,Dostalek,63,,normal,RSSSF
 2000-0177,Slavia Praga,Zelenka,69,,normal,RSSSF
 2000-0177,Slavia Praga,Kuka,71,,normal,RSSSF
-2000-0177,Slavia Praga,T.Dosek,90,,normal,RSSSF
+2000-0177,Slavia Praga,T. Dosek,90,,normal,RSSSF
 2000-0178,Zbrojovka Brno,Pacanda,43,,penalti,RSSSF
 2000-0179,Baník Ostrava,Baros,13,,normal,RSSSF
 2000-0179,Baník Ostrava,Vesely,45,,normal,RSSSF
@@ -1755,7 +1755,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0004,Chmel Blšany,Hogen,22,,normal,RSSSF
 2001-0004,Chmel Blšany,Sourada,24,,normal,RSSSF
 2001-0005,Jablonec,Hrotek,16,,normal,RSSSF
-2001-0005,Jablonec,T. Cizek,46,,normal,RSSSF
+2001-0005,Jablonec,T.Cizek,46,,normal,RSSSF
 2001-0005,Jablonec,Masek,73,,normal,RSSSF
 2001-0005,Jablonec,Masek,82,,normal,RSSSF
 2001-0005,Jablonec,Masek,90,,normal,RSSSF
@@ -1771,11 +1771,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0007,Slovan Liberec,Stajner,79,,normal,RSSSF
 2001-0008,Zbrojovka Brno,Cupak,90,,normal,RSSSF
 2001-0008,Zbrojovka Brno,Jirikovsky,90,,normal,RSSSF
-2001-0008,Příbram,H.Siegl,10,,normal,RSSSF
+2001-0008,Příbram,H. Siegl,10,,normal,RSSSF
 2001-0009,Jablonec,Lastovka,22,,normal,RSSSF
 2001-0009,Jablonec,Petras,30,,normal,RSSSF
 2001-0009,Jablonec,Barteska,85,,normal,RSSSF
-2001-0009,Slavia Praga,T.Dosek,54,,normal,RSSSF
+2001-0009,Slavia Praga,T. Dosek,54,,normal,RSSSF
 2001-0010,Sparta Praga,Papousek,41,,normal,RSSSF
 2001-0010,Sparta Praga,Papousek,83,,normal,RSSSF
 2001-0010,Sparta Praga,Holub,51,,normal,RSSSF
@@ -1978,7 +1978,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0093,Viktoria Žižkov,Sabou,70,,normal,RSSSF
 2001-0093,Viktoria Žižkov,Janousek,89,,normal,RSSSF
 2001-0094,Jablonec,Seman,64,,normal,RSSSF
-2001-0095,Slavia Praga,M. Muller,14,,normal,RSSSF
+2001-0095,Slavia Praga,M.Muller,14,,normal,RSSSF
 2001-0095,Slavia Praga,A. Petrous,45,,normal,RSSSF
 2001-0095,Slavia Praga,A. Petrous,85,,normal,RSSSF
 2001-0095,Slavia Praga,A. Petrous,90,,penalti,RSSSF
@@ -2033,7 +2033,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0114,Hradec Králové,Zoubek,43,,normal,RSSSF
 2001-0114,Hradec Králové,Cerny,90,,normal,RSSSF
 2001-0115,Drnovice,Gomes,60,,penalti,RSSSF
-2001-0115,Jablonec,T. Cizek,56,,normal,RSSSF
+2001-0115,Jablonec,T.Cizek,56,,normal,RSSSF
 2001-0116,Opava,Suchanek,32,,normal,RSSSF
 2001-0116,Opava,Diepold,71,,normal,RSSSF
 2001-0116,Zbrojovka Brno,Pacanda,51,,normal,RSSSF
@@ -2884,12 +2884,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0017,Slovan Liberec,Kisel,66,,normal,RSSSF
 2003-0017,Viktoria Plzeň,Blaha,33,,normal,RSSSF
 2003-0018,Baník Ostrava,Pospech,62,,normal,RSSSF
-2003-0018,Baník Ostrava,R. Sloncik,81,,normal,RSSSF
+2003-0018,Baník Ostrava,R.Sloncik,81,,normal,RSSSF
 2003-0019,Zbrojovka Brno,Mezlik,22,,normal,RSSSF
 2003-0019,Zbrojovka Brno,Pacanda,28,,normal,RSSSF
 2003-0020,Viktoria Žižkov,Sabou,23,,normal,RSSSF
 2003-0020,Viktoria Žižkov,Oravec,24,,normal,RSSSF
-2003-0021,Sigma Olomouc,P.Siegl,88,,normal,RSSSF
+2003-0021,Sigma Olomouc,P. Siegl,88,,normal,RSSSF
 2003-0021,Teplice,Tesarik,45,,normal,RSSSF
 2003-0021,Teplice,Tesarik,79,,normal,RSSSF
 2003-0021,Teplice,Divecky,51,,normal,RSSSF
@@ -2898,7 +2898,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0023,Slovácko,Kowalik,87,,normal,RSSSF
 2003-0023,Viktoria Plzeň,Kostka,8,,contra,RSSSF
 2003-0023,Viktoria Plzeň,Barteska,76,,normal,RSSSF
-2003-0024,Zbrojovka Brno,L. Dosek,14,,normal,RSSSF
+2003-0024,Zbrojovka Brno,L.Dosek,14,,normal,RSSSF
 2003-0024,Zbrojovka Brno,Pacanda,31,,normal,RSSSF
 2003-0025,Baník Ostrava,Licka,22,,normal,RSSSF
 2003-0025,Baník Ostrava,Heinz,36,,normal,RSSSF
@@ -2915,7 +2915,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0029,Viktoria Plzeň,Barteska,36,,normal,RSSSF
 2003-0029,Viktoria Plzeň,Knakal,59,,normal,RSSSF
 2003-0029,Slavia Praga,Skacel,6,,normal,RSSSF
-2003-0031,Zbrojovka Brno,L. Dosek,35,,normal,RSSSF
+2003-0031,Zbrojovka Brno,L.Dosek,35,,normal,RSSSF
 2003-0031,Zbrojovka Brno,Svancara,79,,normal,RSSSF
 2003-0031,Viktoria Žižkov,Oravec,4,,normal,RSSSF
 2003-0032,Sparta Praga,Jun,15,,normal,RSSSF
@@ -2957,7 +2957,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0050,Dynamo České Budějovice,J.Plocek,11,,normal,RSSSF
 2003-0050,Dynamo České Budějovice,D.Lafata,31,,normal,RSSSF
 2003-0050,Sigma Olomouc,L.Reiter,29,,penalti,RSSSF
-2003-0051,Opava,J.Baranek,48,,normal,RSSSF
+2003-0051,Opava,J. Baranek,48,,normal,RSSSF
 2003-0051,Opava,F.Dort,61,,normal,RSSSF
 2003-0052,Slovan Liberec,M.Pospisil,16,,normal,RSSSF
 2003-0052,Slovan Liberec,G.Baffour,86,,normal,RSSSF
@@ -2970,7 +2970,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0057,Jablonec,O.Herzan,43,,penalti,RSSSF
 2003-0057,Viktoria Plzeň,T.Kukol,11,,normal,RSSSF
 2003-0058,Opava,K.Tichota,27,,normal,RSSSF
-2003-0059,Příbram,R.Novak,11,,normal,RSSSF
+2003-0059,Příbram,R. Novak,11,,normal,RSSSF
 2003-0060,Sigma Olomouc,P.Babnic,17,,normal,RSSSF
 2003-0060,Sigma Olomouc,P.Babnic,53,,normal,RSSSF
 2003-0060,Sigma Olomouc,M.Hudec,71,,normal,RSSSF
@@ -3000,7 +3000,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0069,Slovácko,J.Bures,6,,normal,RSSSF
 2003-0069,Slovácko,J.Palinek,65,,penalti,RSSSF
 2003-0069,Slovácko,V.Malar,87,,normal,RSSSF
-2003-0069,Opava,J.Baranek,78,,normal,RSSSF
+2003-0069,Opava,J. Baranek,78,,normal,RSSSF
 2003-0070,Příbram,V.Labant,14,,penalti,RSSSF
 2003-0070,Příbram,M.Kincl,45,,normal,RSSSF
 2003-0070,Příbram,L.Sionko,53,,normal,RSSSF
@@ -3044,7 +3044,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0082,Jablonec,J.Masek,85,,normal,RSSSF
 2003-0083,Slavia Praga,E.Adauto da Silva,13,,normal,RSSSF
 2003-0083,Slavia Praga,E.Adauto da Silva,28,,normal,RSSSF
-2003-0083,Slavia Praga,T.Dosek,54,,normal,RSSSF
+2003-0083,Slavia Praga,T. Dosek,54,,normal,RSSSF
 2003-0083,Slavia Praga,R.Bejbl,90,,normal,RSSSF
 2003-0083,Opava,F.Dort,75,,normal,RSSSF
 2003-0084,Slovan Liberec,V.Kolousek,18,,normal,RSSSF
@@ -3053,7 +3053,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0085,Slovácko,M.Abraham,3,,normal,RSSSF
 2003-0085,Slovácko,M.Abraham,90,,normal,RSSSF
 2003-0085,Slovácko,V.Malar,75,,normal,RSSSF
-2003-0085,Sigma Olomouc,S.Vlcek,48,,normal,RSSSF
+2003-0085,Sigma Olomouc,S. Vlcek,48,,normal,RSSSF
 2003-0085,Sigma Olomouc,L.Reiter,64,,normal,RSSSF
 2003-0087,Sparta Praga,L.Sionko,3,,normal,RSSSF
 2003-0088,Zbrojovka Brno,L.Dosek,9,,normal,RSSSF
@@ -3144,17 +3144,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0123,Slovan Liberec,K.Kisel,65,,normal,RSSSF
 2003-0124,Dynamo České Budějovice,M.Kulic,77,,normal,RSSSF
 2003-0124,Baník Ostrava,M.Heinz,68,,normal,RSSSF
-2003-0125,Příbram,R.Novak,33,,normal,RSSSF
+2003-0125,Příbram,R. Novak,33,,normal,RSSSF
 2003-0125,Příbram,P.Zavadil,82,,normal,RSSSF
 2003-0126,Opava,Z.Pospech,1,,normal,RSSSF
-2003-0126,Opava,J.Baranek,18,,normal,RSSSF
+2003-0126,Opava,J. Baranek,18,,normal,RSSSF
 2003-0126,Opava,F.Dort,69,,normal,RSSSF
 2003-0126,Opava,F.Dort,90,,normal,RSSSF
 2003-0127,Sparta Praga,K.Poborsky,36,,penalti,RSSSF
 2003-0127,Sparta Praga,K.Poborsky,86,,normal,RSSSF
 2003-0127,Sparta Praga,I.Gluscevic,83,,normal,RSSSF
 2003-0128,Zlín,J.Koubsky,87,,normal,RSSSF
-2003-0129,Opava,J.Baranek,45,,normal,RSSSF
+2003-0129,Opava,J. Baranek,45,,normal,RSSSF
 2003-0129,Opava,F.Dort,62,,penalti,RSSSF
 2003-0129,Opava,F.Dort,82,,normal,RSSSF
 2003-0129,Sparta Praga,K.Poborsky,38,,penalti,RSSSF
@@ -3202,7 +3202,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0151,Slovácko,Meduna,38,,normal,RSSSF
 2003-0151,Slovácko,Stajic,86,,normal,RSSSF
 2003-0153,Zlín,M.Nehoda,7,,normal,RSSSF
-2003-0153,Zlín,J. Svach,,,normal,RSSSF
+2003-0153,Zlín,J.Svach,,,normal,RSSSF
 2003-0155,Příbram,J.Zemlik,27,,normal,RSSSF
 2003-0155,Příbram,R.Otepka,65,,penalti,RSSSF
 2003-0155,Opava,P.Putik,47,,normal,RSSSF
@@ -3285,9 +3285,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0192,Zbrojovka Brno,A.Schuster,6,,normal,RSSSF
 2003-0192,Zbrojovka Brno,M.Pacanda,48,,normal,RSSSF
 2003-0192,Slavia Praga,K.Pitak,56,,normal,RSSSF
-2003-0192,Slavia Praga,T.Dosek,90,4,normal,RSSSF
-2003-0194,Slavia Praga,T.Dosek,13,,normal,RSSSF
-2003-0194,Slavia Praga,T.Dosek,24,,normal,RSSSF
+2003-0192,Slavia Praga,T. Dosek,90,4,normal,RSSSF
+2003-0194,Slavia Praga,T. Dosek,13,,normal,RSSSF
+2003-0194,Slavia Praga,T. Dosek,24,,normal,RSSSF
 2003-0194,Teplice,P.Veleba,75,,normal,RSSSF
 2003-0194,Teplice,P.Veleba,76,,normal,RSSSF
 2003-0195,Slovácko,R.Kostka,45,,normal,RSSSF
@@ -3300,7 +3300,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0197,Slovan Liberec,F.Holosko,26,,normal,RSSSF
 2003-0197,Slovan Liberec,J.Valachovic,68,,normal,RSSSF
 2003-0197,Slovan Liberec,J.Polak,81,,normal,RSSSF
-2003-0197,Slovan Liberec,M. Slepicka,90,,normal,RSSSF
+2003-0197,Slovan Liberec,M.Slepicka,90,,normal,RSSSF
 2003-0197,Příbram,T.Otepka,75,,normal,RSSSF
 2003-0198,Viktoria Plzeň,H.Siegl,86,,normal,RSSSF
 2003-0198,Sparta Praga,K.Poborsky,41,,normal,RSSSF
@@ -3330,8 +3330,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0208,Sparta Praga,K.Poborsky,87,,penalti,RSSSF
 2003-0208,Viktoria Žižkov,M.Prohaszka,74,,normal,RSSSF
 2003-0209,Baník Ostrava,M.Matusovic,85,,penalti,RSSSF
-2003-0210,Slavia Praga,T.Dosek,13,,normal,RSSSF
-2003-0210,Slavia Praga,T.Dosek,59,,normal,RSSSF
+2003-0210,Slavia Praga,T. Dosek,13,,normal,RSSSF
+2003-0210,Slavia Praga,T. Dosek,59,,normal,RSSSF
 2003-0210,Slavia Praga,D.Kalivoda,22,,normal,RSSSF
 2003-0210,Sigma Olomouc,L.Reiter,58,,normal,RSSSF
 2003-0211,Zlín,J.Mucha,61,,normal,RSSSF
@@ -3380,7 +3380,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0226,Opava,L.Loucka,85,,normal,RSSSF
 2003-0227,Jablonec,P.Smisek,17,,normal,RSSSF
 2003-0227,Jablonec,T.Michalek,90,,normal,RSSSF
-2003-0228,Slavia Praga,T.Dosek,77,,normal,RSSSF
+2003-0228,Slavia Praga,T. Dosek,77,,normal,RSSSF
 2003-0228,Slovan Liberec,F.Holosko,38,,normal,RSSSF
 2003-0228,Slovan Liberec,M.Pospisil,45,,normal,RSSSF
 2003-0229,Viktoria Plzeň,H.Siegl,13,,normal,RSSSF
@@ -3593,7 +3593,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0081,Zlín,Z.Kroca,90,,normal,RSSSF
 2004-0082,Sparta Praga,M.Petras,44,,normal,RSSSF
 2004-0082,Sparta Praga,L.Zelenka,47,,normal,RSSSF
-2004-0083,Zbrojovka Brno,P.Siegl,75,,penalti,RSSSF
+2004-0083,Zbrojovka Brno,P. Siegl,75,,penalti,RSSSF
 2004-0083,Příbram,J.Riegel,11,,normal,RSSSF
 2004-0083,Příbram,R.Otepka,80,,normal,RSSSF
 2004-0084,Drnovice,F.Sevinsky,21,,normal,RSSSF
@@ -3838,7 +3838,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0191,Jablonec,T.Michalek,34,,normal,RSSSF
 2004-0191,Slovan Liberec,L.Dosek,37,,normal,RSSSF
 2004-0191,Slovan Liberec,K.Kisel,86,,normal,RSSSF
-2004-0192,Dynamo České Budějovice,I.Svoboda,76,,normal,RSSSF
+2004-0192,Dynamo České Budějovice,I. Svoboda,76,,normal,RSSSF
 2004-0192,Dynamo České Budějovice,M.Kulic,83,,normal,RSSSF
 2004-0193,Sparta Praga,L.Zelenka,44,,normal,RSSSF
 2004-0193,Sparta Praga,M.Hudec,67,,contra,RSSSF
@@ -3985,7 +3985,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0016,Jablonec,Z.Senkerik,1,,normal,RSSSF
 2005-0016,Jablonec,J.Nesvadba,4,,normal,RSSSF
 2005-0017,Slovan Liberec,I.Hodur,61,,normal,RSSSF
-2005-0017,Slovan Liberec,M. Matula,90,,normal,RSSSF
+2005-0017,Slovan Liberec,M.Matula,90,,normal,RSSSF
 2005-0018,Mladá Boleslav,M.Matejovsky,8,,penalti,RSSSF
 2005-0018,Mladá Boleslav,F.Sevinsky,44,,normal,RSSSF
 2005-0018,Mladá Boleslav,L.Pecka,49,,normal,RSSSF
@@ -4026,7 +4026,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0028,Viktoria Plzeň,M.Smejkal,69,,normal,RSSSF
 2005-0029,Teplice,J.Masek,7,,normal,RSSSF
 2005-0029,Teplice,A.Varadi,21,,normal,RSSSF
-2005-0029,Zlín,J. Kraus,90,,normal,RSSSF
+2005-0029,Zlín,J.Kraus,90,,normal,RSSSF
 2005-0030,Slovan Liberec,Z.Pospech,63,,normal,RSSSF
 2005-0030,Slovan Liberec,I.Hodur,90,,normal,RSSSF
 2005-0031,Sparta Praga,T.Sivok,67,,normal,RSSSF
@@ -4105,7 +4105,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0069,Příbram,M.Klesa,83,,normal,RSSSF
 2005-0069,Příbram,D.Huna,90,,normal,RSSSF
 2005-0071,Zbrojovka Brno,P.Svancara,18,,normal,RSSSF
-2005-0071,Jablonec,Z. Senkerik,36,,normal,RSSSF
+2005-0071,Jablonec,Z.Senkerik,36,,normal,RSSSF
 2005-0072,Slovan Liberec,P.Papousek,45,,normal,RSSSF
 2005-0072,Slovan Liberec,F.Holosko,49,,normal,RSSSF
 2005-0073,Baník Ostrava,M.Papadopulos,88,,normal,RSSSF
@@ -4175,7 +4175,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0100,Baník Most,A.Brzezina,71,,normal,RSSSF
 2005-0102,Zbrojovka Brno,L.Zelenka,50,,normal,RSSSF
 2005-0102,Zbrojovka Brno,L.Zelenka,90,,normal,RSSSF
-2005-0102,Zbrojovka Brno,P.Siegl,58,,normal,RSSSF
+2005-0102,Zbrojovka Brno,P. Siegl,58,,normal,RSSSF
 2005-0102,Viktoria Plzeň,M.Knakal,43,,normal,RSSSF
 2005-0104,Jablonec,P.Smisek,12,,normal,RSSSF
 2005-0104,Jablonec,T.Michalek,35,,normal,RSSSF
@@ -4261,7 +4261,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0145,Mladá Boleslav,M.Kulic,23,,normal,RSSSF
 2005-0146,Slovan Liberec,T.Zapotocny,90,,normal,RSSSF
 2005-0147,Baník Most,A.Pikl,57,,penalti,RSSSF
-2005-0147,Baník Most,A. Brzezina,62,,normal,RSSSF
+2005-0147,Baník Most,A.Brzezina,62,,normal,RSSSF
 2005-0147,Vysočina Jihlava,M.Lovetinsky,17,,normal,RSSSF
 2005-0148,Mladá Boleslav,J.Vit,41,,normal,RSSSF
 2005-0148,Mladá Boleslav,M.Svitak,90,,normal,RSSSF
@@ -4305,7 +4305,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0170,Slavia Praga,K.Pitak,63,,penalti,RSSSF
 2005-0170,Slavia Praga,D.Kalivoda,75,,normal,RSSSF
 2005-0172,Zbrojovka Brno,P.Mezlik,14,,normal,RSSSF
-2005-0172,Zbrojovka Brno,P.Siegl,51,,normal,RSSSF
+2005-0172,Zbrojovka Brno,P. Siegl,51,,normal,RSSSF
 2005-0173,Teplice,J.Sabou,6,,normal,RSSSF
 2005-0173,Teplice,T.Jirsak,18,,normal,RSSSF
 2005-0173,Teplice,E.Dzeko,88,,normal,RSSSF
@@ -4403,8 +4403,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0225,Baník Most,H.Siegl,7,,normal,RSSSF
 2005-0225,Baník Most,H.Siegl,10,,normal,RSSSF
 2005-0225,Baník Most,P.Jendruscak,45,,normal,RSSSF
-2005-0225,Zbrojovka Brno,A. Besta,22,,normal,RSSSF
-2005-0225,Zbrojovka Brno,A. Besta,25,,normal,RSSSF
+2005-0225,Zbrojovka Brno,A.Besta,22,,normal,RSSSF
+2005-0225,Zbrojovka Brno,A.Besta,25,,normal,RSSSF
 2005-0225,Zbrojovka Brno,P.Simr,39,,normal,RSSSF
 2005-0226,Jablonec,J.Jindrisek,66,,penalti,RSSSF
 2005-0226,Jablonec,P.Smisek,80,,normal,RSSSF
@@ -4574,7 +4574,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0059,Kladno,T.Radzinevicius,36,,normal,RSSSF
 2006-0059,Sigma Olomouc,T.Randa,64,,normal,RSSSF
 2006-0059,Sigma Olomouc,V.Schulmeister,88,,normal,RSSSF
-2006-0060,Mladá Boleslav,L. Pecka,25,,normal,RSSSF
+2006-0060,Mladá Boleslav,L.Pecka,25,,normal,RSSSF
 2006-0060,Mladá Boleslav,R.Holub,90,,normal,RSSSF
 2006-0061,Teplice,J.Kaufman,17,,normal,RSSSF
 2006-0061,Teplice,E.Dzeko,20,,normal,RSSSF
@@ -4873,7 +4873,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0193,Baník Most,A.Mendy,21,,normal,RSSSF
 2006-0194,Mladá Boleslav,L.Pecka,44,,normal,RSSSF
 2006-0194,Mladá Boleslav,L.Pecka,90,,normal,RSSSF
-2006-0194,Mladá Boleslav,J. Kysela,73,,normal,RSSSF
+2006-0194,Mladá Boleslav,J.Kysela,73,,normal,RSSSF
 2006-0195,Sigma Olomouc,V.Schulmeister,26,,normal,RSSSF
 2006-0195,Jablonec,D.Nulicek,62,,normal,RSSSF
 2006-0197,Slovan Liberec,P.Kostal,11,,normal,RSSSF
@@ -4987,8 +4987,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0003,Dynamo České Budějovice,T.Radzinevicius,4,,normal,RSSSF
 2007-0003,Dynamo České Budějovice,M.Vozabal,13,,normal,RSSSF
 2007-0004,Slavia Praga,S.Vlcek,54,,normal,RSSSF
-2007-0005,Teplice,M. Fenin,3,,normal,RSSSF
-2007-0005,Teplice,M. Fenin,25,,normal,RSSSF
+2007-0005,Teplice,M.Fenin,3,,normal,RSSSF
+2007-0005,Teplice,M.Fenin,25,,normal,RSSSF
 2007-0006,Viktoria Žižkov,Y.Moughfire,87,,normal,RSSSF
 2007-0008,Sparta Praga,L.Dosek,19,,normal,RSSSF
 2007-0009,Baník Ostrava,F.Metelka,32,,normal,RSSSF
@@ -5185,7 +5185,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0086,Viktoria Plzeň,M.Jarolim,90,,normal,RSSSF
 2007-0087,Zbrojovka Brno,A.Besta,10,,normal,RSSSF
 2007-0087,Zbrojovka Brno,L.Kalouda,75,,normal,RSSSF
-2007-0087,Dynamo České Budějovice,J. Cerny,84,,normal,RSSSF
+2007-0087,Dynamo České Budějovice,J.Cerny,84,,normal,RSSSF
 2007-0088,Slovan Liberec,P.Papousek,78,,normal,RSSSF
 2007-0088,Slavia Praga,F.Drizdal,35,,normal,RSSSF
 2007-0089,Slavia Praga,L.Volesak,30,,normal,RSSSF
@@ -5214,15 +5214,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0098,Sigma Olomouc,T.Randa,10,,normal,RSSSF
 2007-0098,Jablonec,D.Nulicek,55,,normal,RSSSF
 2007-0099,Slovan Liberec,F.Dort,11,,normal,RSSSF
-2007-0099,Slovan Liberec,J. Blazek,17,,normal,RSSSF
+2007-0099,Slovan Liberec,J.Blazek,17,,normal,RSSSF
 2007-0099,Baník Most,G.Toleski,45,,penalti,RSSSF
 2007-0100,Zlín,I.Zbozinek,60,,normal,RSSSF
 2007-0100,Zlín,V.Vidlicka,70,,normal,RSSSF
 2007-0100,Zlín,L.Zurek,75,,normal,RSSSF
 2007-0100,Zlín,V.Malar,83,,normal,RSSSF
-2007-0101,Teplice,P. Verbir,5,,normal,RSSSF
-2007-0101,Teplice,P. Verbir,31,,normal,RSSSF
-2007-0101,Teplice,P. Verbir,45,,normal,RSSSF
+2007-0101,Teplice,P.Verbir,5,,normal,RSSSF
+2007-0101,Teplice,P.Verbir,31,,normal,RSSSF
+2007-0101,Teplice,P.Verbir,45,,normal,RSSSF
 2007-0101,Teplice,M.Fenin,52,,normal,RSSSF
 2007-0101,Dynamo České Budějovice,J.Cerny,2,,normal,RSSSF
 2007-0101,Dynamo České Budějovice,V.Mrkvicka,12,,normal,RSSSF
@@ -5281,7 +5281,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0128,Sparta Praga,L.Dosek,27,,normal,RSSSF
 2007-0128,Sparta Praga,M.Slepicka,32,,normal,RSSSF
 2007-0128,Sparta Praga,M.Kadlec,45,,normal,RSSSF
-2007-0128,Viktoria Plzeň,M. Psohlavec,90,,normal,RSSSF
+2007-0128,Viktoria Plzeň,M.Psohlavec,90,,normal,RSSSF
 2007-0129,Sigma Olomouc,M.Hubnik,45,,normal,RSSSF
 2007-0129,Bohemians 1905,M.Ordos,78,,normal,RSSSF
 2007-0130,Sparta Praga,M.Slepicka,31,,normal,RSSSF
@@ -5405,8 +5405,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0184,Slavia Praga,D.Kalivoda,58,,normal,RSSSF
 2007-0184,Sparta Praga,M.Kadlec,73,,normal,RSSSF
 2007-0185,Baník Ostrava,A.Neuwirth,49,,normal,RSSSF
-2007-0185,Baník Ostrava,V. Sverkos,59,,normal,RSSSF
-2007-0185,Baník Ostrava,V. Sverkos,72,,normal,RSSSF
+2007-0185,Baník Ostrava,V.Sverkos,59,,normal,RSSSF
+2007-0185,Baník Ostrava,V.Sverkos,72,,normal,RSSSF
 2007-0186,Slovan Liberec,A.Keric,81,,normal,RSSSF
 2007-0186,Mladá Boleslav,J.Reznicek,10,,normal,RSSSF
 2007-0186,Mladá Boleslav,I.Taborsky,89,,normal,RSSSF
@@ -5428,7 +5428,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0197,Mladá Boleslav,J.Rajnoch,9,,penalti,RSSSF
 2007-0197,Mladá Boleslav,J.Rajnoch,57,,normal,RSSSF
 2007-0197,Mladá Boleslav,A.Rolko,41,,normal,RSSSF
-2007-0197,Baník Ostrava,V. Sverkos,32,,penalti,RSSSF
+2007-0197,Baník Ostrava,V.Sverkos,32,,penalti,RSSSF
 2007-0198,Slavia Praga,Z.Senkerik,67,,normal,RSSSF
 2007-0199,Viktoria Žižkov,T.Prochazka,24,,normal,RSSSF
 2007-0199,Teplice,M.Dolezal,48,,normal,RSSSF
@@ -5519,7 +5519,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0005,Zbrojovka Brno,A.Besta,55,,normal,RSSSF
 2008-0006,Slovan Liberec,J.Nezmar,43,,normal,RSSSF
 2008-0006,Slovan Liberec,P.Papousek,73,,normal,RSSSF
-2008-0006,Slavia Praga,T. Necid,50,,normal,RSSSF
+2008-0006,Slavia Praga,T.Necid,50,,normal,RSSSF
 2008-0008,Bohemians Střížkov,M.Ordos,6,,contra,RSSSF
 2008-0008,Sigma Olomouc,M.Komarek,5,,normal,RSSSF
 2008-0008,Sigma Olomouc,D.Suskavcevic,57,,normal,RSSSF
@@ -5607,7 +5607,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0044,Příbram,M.Klesa,20,,normal,RSSSF
 2008-0044,Příbram,O.Biyik,40,,penalti,RSSSF
 2008-0044,Viktoria Plzeň,A.Varadi,30,,normal,RSSSF
-2008-0044,Viktoria Plzeň,M. Petrzela,76,,normal,RSSSF
+2008-0044,Viktoria Plzeň,M.Petrzela,76,,normal,RSSSF
 2008-0045,Teplice,J.Sabou,62,,normal,RSSSF
 2008-0046,Viktoria Žižkov,P.Svancara,5,,normal,RSSSF
 2008-0046,Viktoria Žižkov,M.Stastny,35,,normal,RSSSF
@@ -5746,7 +5746,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0097,Sparta Praga,P.Berger,58,,normal,RSSSF
 2008-0097,Sparta Praga,M.Slepicka,76,,normal,RSSSF
 2008-0098,Dynamo České Budějovice,T.Necid,72,,contra,RSSSF
-2008-0098,Dynamo České Budějovice,T. Strasky,78,,normal,RSSSF
+2008-0098,Dynamo České Budějovice,T.Strasky,78,,normal,RSSSF
 2008-0098,Slavia Praga,J.Riegel,35,,contra,RSSSF
 2008-0098,Slavia Praga,T.Belaid,39,,normal,RSSSF
 2008-0099,Jablonec,F.Klapka,16,,normal,RSSSF
@@ -5767,7 +5767,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0106,Slovan Liberec,P.Papouosek,38,,normal,RSSSF
 2008-0106,Slovan Liberec,O.Smetana,87,,normal,RSSSF
 2008-0107,Viktoria Plzeň,J.Navratil,30,,normal,RSSSF
-2008-0107,Viktoria Plzeň,D. Kolar,49,,normal,RSSSF
+2008-0107,Viktoria Plzeň,D.Kolar,49,,normal,RSSSF
 2008-0108,Zlín,Z.Kroca,66,,normal,RSSSF
 2008-0108,Sigma Olomouc,T.Melinho,16,,penalti,RSSSF
 2008-0109,Bohemians Střížkov,P.Machaceek,18,,normal,RSSSF
@@ -5775,7 +5775,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0109,Bohemians Střížkov,T.Fenyk,58,,normal,RSSSF
 2008-0109,Bohemians Střížkov,J.Jeslinek,76,,normal,RSSSF
 2008-0109,Sparta Praga,M.Horacek,39,,contra,RSSSF
-2008-0109,Sparta Praga,M. Slepicka,47,,normal,RSSSF
+2008-0109,Sparta Praga,M.Slepicka,47,,normal,RSSSF
 2008-0109,Sparta Praga,L.Husek,62,,normal,RSSSF
 2008-0110,Příbram,D.Huna,49,,normal,RSSSF
 2008-0110,Příbram,D.Huna,70,,normal,RSSSF
@@ -5943,7 +5943,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0192,Kladno,P.Drsek,22,,normal,RSSSF
 2008-0192,Kladno,T.Klinka,24,,normal,RSSSF
 2008-0192,Slavia Praga,R.Pavlik,28,,contra,RSSSF
-2008-0193,Příbram,F. Dos Santos,90,,normal,RSSSF
+2008-0193,Příbram,F.Dos Santos,90,,normal,RSSSF
 2008-0193,Sparta Praga,O.Kusnir,18,,normal,RSSSF
 2008-0194,Viktoria Plzeň,T.Hajovksy,53,,normal,RSSSF
 2008-0194,Viktoria Plzeň,M.Petrzela,57,,normal,RSSSF
@@ -5978,7 +5978,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0204,Mladá Boleslav,M.Papadopulos,14,,normal,RSSSF
 2008-0204,Slovan Liberec,J.Nezmar,31,,normal,RSSSF
 2008-0204,Slovan Liberec,J.Nezmar,48,,normal,RSSSF
-2008-0204,Slovan Liberec,J. Blazek,62,,normal,RSSSF
+2008-0204,Slovan Liberec,J.Blazek,62,,normal,RSSSF
 2008-0204,Slovan Liberec,P.Mach,83,,contra,RSSSF
 2008-0205,Sigma Olomouc,M.Ordos,25,,normal,RSSSF
 2008-0205,Sigma Olomouc,M.Ordos,63,,normal,RSSSF
@@ -5999,9 +5999,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0211,Viktoria Plzeň,P.Horvath,52,,penalti,RSSSF
 2008-0211,Zbrojovka Brno,M.Rabusic,66,,normal,RSSSF
 2008-0211,Zbrojovka Brno,M.Heinz,74,,normal,RSSSF
-2008-0212,Bohemians Střížkov,R. Dobes,24,,normal,RSSSF
-2008-0212,Bohemians Střížkov,R. Dobes,65,,penalti,RSSSF
-2008-0212,Bohemians Střížkov,R. Dobes,90,,normal,RSSSF
+2008-0212,Bohemians Střížkov,R.Dobes,24,,normal,RSSSF
+2008-0212,Bohemians Střížkov,R.Dobes,65,,penalti,RSSSF
+2008-0212,Bohemians Střížkov,R.Dobes,90,,normal,RSSSF
 2008-0212,Bohemians Střížkov,M.Horacek,62,,normal,RSSSF
 2008-0212,Jablonec,P.Elias,38,,normal,RSSSF
 2008-0212,Jablonec,P.Elias,69,,normal,RSSSF
@@ -6191,16 +6191,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0048,Teplice,J.Mares,89,,normal,RSSSF
 2009-0049,Baník Ostrava,R.Bolf,26,,normal,RSSSF
 2009-0050,Příbram,D.Huna,23,,normal,RSSSF
-2009-0051,Slovan Liberec,T. Gebre Selassie,18,,normal,RSSSF
+2009-0051,Slovan Liberec,T.Gebre Selassie,18,,normal,RSSSF
 2009-0051,Slavia Praga,T.Belaid,10,,normal,RSSSF
 2009-0052,Sparta Praga,O.Kusnir,60,,normal,RSSSF
-2009-0052,Sparta Praga,B. Wilfried,70,,normal,RSSSF
+2009-0052,Sparta Praga,B.Wilfried,70,,normal,RSSSF
 2009-0053,Bohemians 1905,M.Skoda,63,,normal,RSSSF
 2009-0053,Bohemians 1905,J.Kaufman,86,,normal,RSSSF
 2009-0054,Kladno,D.Tatanasvili,8,,normal,RSSSF
 2009-0055,Teplice,T.Vondrasek,3,,normal,RSSSF
 2009-0055,Teplice,A.Mahmutovic,90,,normal,RSSSF
-2009-0056,Mladá Boleslav,M. Kulic,23,,normal,RSSSF
+2009-0056,Mladá Boleslav,M.Kulic,23,,normal,RSSSF
 2009-0056,Mladá Boleslav,I.Taborsky,86,,penalti,RSSSF
 2009-0056,Sigma Olomouc,J.Petr,41,,normal,RSSSF
 2009-0056,Sigma Olomouc,T.Janotka,55,,normal,RSSSF
@@ -6217,7 +6217,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0062,Teplice,M.Smejkal,78,,normal,RSSSF
 2009-0063,Slavia Praga,A.Hlousek,43,,normal,RSSSF
 2009-0063,Slavia Praga,A.Hlousek,65,,normal,RSSSF
-2009-0063,Slavia Praga,P. Grajciar,89,,normal,RSSSF
+2009-0063,Slavia Praga,P.Grajciar,89,,normal,RSSSF
 2009-0063,Baník Ostrava,M.Lukes,36,,normal,RSSSF
 2009-0064,Zbrojovka Brno,T.Dosek,64,,normal,RSSSF
 2009-0064,Sparta Praga,J.Holenda,81,,normal,RSSSF
@@ -6227,7 +6227,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0065,Teplice,D.Kalivoda,68,,normal,RSSSF
 2009-0066,Bohemians 1905,J.Stohanzl,69,,normal,RSSSF
 2009-0066,Slavia Praga,T.Belaid,63,,penalti,RSSSF
-2009-0067,Slovan Liberec,T. Gebre Selassie,16,,normal,RSSSF
+2009-0067,Slovan Liberec,T.Gebre Selassie,16,,normal,RSSSF
 2009-0067,Slovan Liberec,J.Blazek,50,,normal,RSSSF
 2009-0069,Kladno,D.Tatanasvili,32,,normal,RSSSF
 2009-0069,Kladno,L.Zoubele,77,,normal,RSSSF
@@ -6241,11 +6241,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0071,Jablonec,M.Jarolim,88,,normal,RSSSF
 2009-0073,Zbrojovka Brno,T.Dosek,30,,normal,RSSSF
 2009-0073,Zbrojovka Brno,J.Krizko,81,,penalti,RSSSF
-2009-0073,Příbram,P. Rodriquez Da Silva,75,,normal,RSSSF
+2009-0073,Příbram,P.Rodriquez Da Silva,75,,normal,RSSSF
 2009-0074,Baník Ostrava,P.Nemcicky,64,,contra,RSSSF
 2009-0074,Baník Ostrava,M.Licka,75,,normal,RSSSF
 2009-0075,Teplice,V.Vidlicka,9,,normal,RSSSF
-2009-0075,Teplice,A. Mahmutovic,45,,normal,RSSSF
+2009-0075,Teplice,A.Mahmutovic,45,,normal,RSSSF
 2009-0076,Viktoria Plzeň,M.Bakos,73,,normal,RSSSF
 2009-0079,Jablonec,A.Haurdic,39,,normal,RSSSF
 2009-0080,Sparta Praga,B.Wilfried,28,,normal,RSSSF
@@ -6426,7 +6426,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0154,Jablonec,P.Pavlik,65,,normal,RSSSF
 2009-0154,Jablonec,T.Pekhart,84,,normal,RSSSF
 2009-0155,Slovan Liberec,L.Vulin,6,,normal,RSSSF
-2009-0155,Slovan Liberec,A. Keric,58,,normal,RSSSF
+2009-0155,Slovan Liberec,A.Keric,58,,normal,RSSSF
 2009-0155,Bohemians Střížkov,T.Fenyk,13,,normal,RSSSF
 2009-0155,Bohemians Střížkov,R.Dobes,54,,normal,RSSSF
 2009-0155,Bohemians Střížkov,J.Jeslinek,71,,normal,RSSSF
@@ -6479,8 +6479,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0172,Slovan Liberec,B.Dockal,22,,normal,RSSSF
 2009-0172,Slovan Liberec,A.Keric,37,,normal,RSSSF
 2009-0172,Slovan Liberec,P.Zabojnik,47,,contra,RSSSF
-2009-0172,Jablonec,D. Lafata,15,,normal,RSSSF
-2009-0172,Jablonec,D. Lafata,38,,normal,RSSSF
+2009-0172,Jablonec,D.Lafata,15,,normal,RSSSF
+2009-0172,Jablonec,D.Lafata,38,,normal,RSSSF
 2009-0173,Slovácko,V.Ondrejka,62,,normal,RSSSF
 2009-0174,Sparta Praga,J.Kucka,43,,normal,RSSSF
 2009-0174,Sparta Praga,J.Kucka,51,,normal,RSSSF
@@ -6497,7 +6497,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0178,Zbrojovka Brno,M.Rabusic,59,,normal,RSSSF
 2009-0178,Mladá Boleslav,M.Sedlacek,25,,normal,RSSSF
 2009-0178,Mladá Boleslav,M.Sedlacek,38,,normal,RSSSF
-2009-0178,Mladá Boleslav,V. Kalina,86,,normal,RSSSF
+2009-0178,Mladá Boleslav,V.Kalina,86,,normal,RSSSF
 2009-0179,Bohemians Střížkov,M.Horacek,66,,normal,RSSSF
 2009-0179,Kladno,D.Zoubek,28,,normal,RSSSF
 2009-0179,Kladno,D.Zoubek,61,,normal,RSSSF
@@ -6505,7 +6505,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0179,Kladno,J.Novotny,77,,normal,RSSSF
 2009-0180,Dynamo České Budějovice,D.Horejs,55,,normal,RSSSF
 2009-0180,Dynamo České Budějovice,D.Horejs,80,,normal,RSSSF
-2009-0180,Příbram,D. Huna,66,,normal,RSSSF
+2009-0180,Příbram,D.Huna,66,,normal,RSSSF
 2009-0181,Slavia Praga,P.Grajciar,71,,normal,RSSSF
 2009-0181,Slavia Praga,P.Grajciar,78,,normal,RSSSF
 2009-0181,Slavia Praga,P.Trapp,83,,normal,RSSSF
@@ -6700,7 +6700,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0022,Teplice,M.Matula,90,,normal,RSSSF
 2010-0023,Viktoria Plzeň,D.Kolar,44,,normal,RSSSF
 2010-0023,Viktoria Plzeň,P.Horvath,69,,normal,RSSSF
-2010-0023,Bohemians 1905,M. Nespor,83,,normal,RSSSF
+2010-0023,Bohemians 1905,M.Nespor,83,,normal,RSSSF
 2010-0073,Slovan Liberec,R.Kelic,16,,normal,RSSSF
 2010-0073,Slovan Liberec,J.Nezmar,52,,normal,RSSSF
 2010-0073,Slovan Liberec,R.Dejmek,61,,normal,RSSSF
@@ -6720,7 +6720,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0078,Hradec Králové,J.Franc,89,,contra,RSSSF
 2010-0078,Ústí nad Labem,D.Kraut,28,,normal,RSSSF
 2010-0078,Ústí nad Labem,D.Kraut,63,,normal,RSSSF
-2010-0078,Ústí nad Labem,M. Jindracek,50,,normal,RSSSF
+2010-0078,Ústí nad Labem,M.Jindracek,50,,normal,RSSSF
 2010-0079,Viktoria Plzeň,P.Jiracek,19,,normal,RSSSF
 2010-0079,Viktoria Plzeň,D.Strihavka,82,,normal,RSSSF
 2010-0079,Příbram,D.Limbersky,4,,contra,RSSSF
@@ -6940,7 +6940,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0158,Slavia Praga,L.Jarolim,66,,normal,RSSSF
 2010-0158,Slavia Praga,Z.Milutinovic,88,,normal,RSSSF
 2010-0158,Teplice,A.Mahmutovic,61,,normal,RSSSF
-2010-0160,Baník Ostrava,A. Varadi,14,,normal,RSSSF
+2010-0160,Baník Ostrava,A.Varadi,14,,normal,RSSSF
 2010-0162,Slovan Liberec,B.Dockal,18,,normal,RSSSF
 2010-0162,Slovan Liberec,M.Breznazik,30,,normal,RSSSF
 2010-0162,Slovan Liberec,J.Nezmar,56,,normal,RSSSF
@@ -7012,7 +7012,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0193,Sparta Praga,K.Vacek,90,,normal,RSSSF
 2010-0195,Bohemians 1905,M.Nespor,19,,normal,RSSSF
 2010-0195,Bohemians 1905,M.Nespor,53,,normal,RSSSF
-2010-0195,Bohemians 1905,M. Skoda,70,,normal,RSSSF
+2010-0195,Bohemians 1905,M.Skoda,70,,normal,RSSSF
 2010-0195,Mladá Boleslav,A.Mendy,4,,normal,RSSSF
 2010-0196,Dynamo České Budějovice,G.Cirkin,44,,normal,RSSSF
 2010-0196,Dynamo České Budějovice,T.Strasky,73,,normal,RSSSF

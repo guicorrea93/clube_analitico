@@ -40,3 +40,4 @@ temporada,mandante,visitante,data_errada,data_certa,fonte,achado
 1988/89,Bordeaux,Toulouse,1988-12-11,1989-02-11,transfermarkt e ogol (1989-02-11); a base (engsoccerdata) traz 1988-12-11,FR-009
 1988/89,Metz,Sochaux,1988-12-12,1989-02-12,transfermarkt e ogol (1989-02-12); a base (engsoccerdata) traz 1988-12-12,FR-009
 1997/98,Olympique de Marseille,Guingamp,1998-01-14,1997-12-19,transfermarkt e ogol (1997-12-19); a base (engsoccerdata) traz 1998-01-14,FR-009
+1935/36,SC Fives Lille,Red Star Olympique,1936-04-19,1936-01-26,"o Journal de Genève de 27/01/1936 (p. 6) traz ""SC Fives-Red Star Olymp. Paris 2-1"" entre os jogos de 26/01/1936 (a 17ª rodada); o ogol traz 1936-04-19, o dia de outro jogo dos dois clubes",FR-017

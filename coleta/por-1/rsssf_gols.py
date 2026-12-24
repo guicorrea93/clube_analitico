@@ -28,14 +28,19 @@ def _lado(s: str, lado: str) -> list[tuple] | None:
     for tok in [x.strip() for x in s.split(",")]:
         if not tok:
             continue
+        # RC5-132: 1999/00 escreve o tipo entre parênteses depois do nome ("Jokanovic (pk) 45", "Carlos (og) 17")
+        marca = re.search(r"\s*\((pk|pen|og)\)", tok)
+        if marca:
+            tok = (tok[:marca.start()] + tok[marca.end():]).strip()
         m = TOKEN.match(tok)
         if not m:
             return None
         if m.group(1):
             nome = m.group(1).strip()
-        if not nome:
+        if not nome or int(m.group(2)) > 130:   # RC5-132: "Nelson Verissimo 879" (port01) não é minuto
             return None
-        tipo = {"pen": "penalti", "p": "penalti", "og": "contra", "o": "contra"}.get(m.group(3) or "", "normal")
+        tipo = {"pen": "penalti", "pk": "penalti", "p": "penalti", "og": "contra", "o": "contra"}.get(
+            (marca.group(1) if marca else m.group(3)) or "", "normal")
         res.append((lado, nome, int(m.group(2)), tipo))
     return res
 
@@ -50,6 +55,11 @@ def jogos(arq: Path) -> list[dict]:
         if rodada is None:
             continue
         s = l.strip()
+        if aberto and s and not l[:1].isspace():
+            # RC5-132: a página esqueceu o "]" ("[Riva Silva 25; Nelson Verissimo 879", port01): o colchete fecha antes
+            # do jogo seguinte, que não entra mais no nome
+            atual["texto"] = aberto + "]"
+            aberto = ""
         if aberto:
             aberto += " " + s
             if "]" in s:

@@ -1,0 +1,1458 @@
+[
+{
+"id": "4876583",
+"data": "1998-04-04",
+"gm": 3,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Örebro SK"
+},
+{
+"id": "4876584",
+"data": "1998-04-05",
+"gm": 1,
+"gv": 3,
+"m": "Trelleborgs FF",
+"v": "Halmstads BK"
+},
+{
+"id": "4876585",
+"data": "1998-04-06",
+"gm": 0,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "BK Häcken"
+},
+{
+"id": "4876586",
+"data": "1998-05-07",
+"gm": 1,
+"gv": 3,
+"m": "Västra Frölunda IF",
+"v": "Malmö FF"
+},
+{
+"id": "4876587",
+"data": "1998-05-07",
+"gm": 1,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "IF Elfsborg"
+},
+{
+"id": "4876588",
+"data": "1998-05-14",
+"gm": 1,
+"gv": 1,
+"m": "Östers IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4876589",
+"data": "1998-06-11",
+"gm": 0,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "AIK"
+},
+{
+"id": "4876590",
+"data": "1998-04-13",
+"gm": 1,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "Östers IF"
+},
+{
+"id": "4876591",
+"data": "1998-04-13",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4876592",
+"data": "1998-04-13",
+"gm": 0,
+"gv": 2,
+"m": "BK Häcken",
+"v": "Örgryte IS"
+},
+{
+"id": "4876593",
+"data": "1998-04-13",
+"gm": 0,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4876594",
+"data": "1998-04-13",
+"gm": 1,
+"gv": 3,
+"m": "Örebro SK",
+"v": "IFK Norrköping"
+},
+{
+"id": "4876595",
+"data": "1998-04-13",
+"gm": 2,
+"gv": 2,
+"m": "Malmö FF",
+"v": "Hammarby IF"
+},
+{
+"id": "4876596",
+"data": "1998-04-14",
+"gm": 1,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4876597",
+"data": "1998-04-18",
+"gm": 3,
+"gv": 0,
+"m": "Västra Frölunda IF",
+"v": "Östers IF"
+},
+{
+"id": "4876598",
+"data": "1998-04-19",
+"gm": 1,
+"gv": 0,
+"m": "AIK",
+"v": "Halmstads BK"
+},
+{
+"id": "4876599",
+"data": "1998-04-19",
+"gm": 1,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4876600",
+"data": "1998-04-19",
+"gm": 2,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "Malmö FF"
+},
+{
+"id": "4876601",
+"data": "1998-04-19",
+"gm": 0,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Örebro SK"
+},
+{
+"id": "4876602",
+"data": "1998-04-19",
+"gm": 2,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "IF Elfsborg"
+},
+{
+"id": "4876603",
+"data": "1998-04-19",
+"gm": 0,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "BK Häcken"
+},
+{
+"id": "4876613",
+"data": "1998-04-26",
+"gm": 1,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4876614",
+"data": "1998-04-26",
+"gm": 1,
+"gv": 1,
+"m": "BK Häcken",
+"v": "AIK"
+},
+{
+"id": "4876615",
+"data": "1998-04-26",
+"gm": 1,
+"gv": 1,
+"m": "Östers IF",
+"v": "Hammarby IF"
+},
+{
+"id": "4876616",
+"data": "1998-04-27",
+"gm": 1,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4876617",
+"data": "1998-04-27",
+"gm": 1,
+"gv": 1,
+"m": "Örebro SK",
+"v": "Örgryte IS"
+},
+{
+"id": "4876618",
+"data": "1998-04-27",
+"gm": 0,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "IFK Norrköping"
+},
+{
+"id": "4876619",
+"data": "1998-04-28",
+"gm": 1,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4876629",
+"data": "1998-05-03",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "IF Elfsborg"
+},
+{
+"id": "4876630",
+"data": "1998-05-03",
+"gm": 1,
+"gv": 0,
+"m": "IFK Norrköping",
+"v": "Östers IF"
+},
+{
+"id": "4876631",
+"data": "1998-05-03",
+"gm": 1,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "Örebro SK"
+},
+{
+"id": "4876632",
+"data": "1998-05-04",
+"gm": 0,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4876633",
+"data": "1998-05-04",
+"gm": 2,
+"gv": 0,
+"m": "Örgryte IS",
+"v": "Malmö FF"
+},
+{
+"id": "4876634",
+"data": "1998-05-04",
+"gm": 0,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4876635",
+"data": "1998-05-05",
+"gm": 3,
+"gv": 2,
+"m": "BK Häcken",
+"v": "Halmstads BK"
+},
+{
+"id": "4876636",
+"data": "1998-05-10",
+"gm": 1,
+"gv": 1,
+"m": "Örebro SK",
+"v": "AIK"
+},
+{
+"id": "4876637",
+"data": "1998-05-10",
+"gm": 1,
+"gv": 3,
+"m": "Östers IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4876638",
+"data": "1998-05-11",
+"gm": 2,
+"gv": 5,
+"m": "IFK Göteborg",
+"v": "Örgryte IS"
+},
+{
+"id": "4876639",
+"data": "1998-05-11",
+"gm": 2,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "BK Häcken"
+},
+{
+"id": "4876640",
+"data": "1998-05-11",
+"gm": 0,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4876641",
+"data": "1998-05-11",
+"gm": 1,
+"gv": 3,
+"m": "Halmstads BK",
+"v": "Hammarby IF"
+},
+{
+"id": "4876642",
+"data": "1998-05-12",
+"gm": 3,
+"gv": 2,
+"m": "Västra Frölunda IF",
+"v": "IFK Norrköping"
+},
+{
+"id": "4876652",
+"data": "1998-05-17",
+"gm": 4,
+"gv": 0,
+"m": "Örebro SK",
+"v": "IFK Göteborg"
+},
+{
+"id": "4876653",
+"data": "1998-05-17",
+"gm": 0,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4876654",
+"data": "1998-05-17",
+"gm": 0,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "IFK Norrköping"
+},
+{
+"id": "4876655",
+"data": "1998-05-18",
+"gm": 0,
+"gv": 1,
+"m": "BK Häcken",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4876656",
+"data": "1998-05-18",
+"gm": 2,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Östers IF"
+},
+{
+"id": "4876657",
+"data": "1998-05-18",
+"gm": 5,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Halmstads BK"
+},
+{
+"id": "4876658",
+"data": "1998-05-19",
+"gm": 0,
+"gv": 1,
+"m": "AIK",
+"v": "Hammarby IF"
+},
+{
+"id": "4876668",
+"data": "1998-06-03",
+"gm": 1,
+"gv": 1,
+"m": "Västra Frölunda IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4876669",
+"data": "1998-06-03",
+"gm": 3,
+"gv": 3,
+"m": "Hammarby IF",
+"v": "BK Häcken"
+},
+{
+"id": "4876670",
+"data": "1998-06-04",
+"gm": 2,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "Örgryte IS"
+},
+{
+"id": "4876671",
+"data": "1998-06-04",
+"gm": 1,
+"gv": 2,
+"m": "Östers IF",
+"v": "Örebro SK"
+},
+{
+"id": "4876672",
+"data": "1998-06-04",
+"gm": 2,
+"gv": 0,
+"m": "IFK Norrköping",
+"v": "AIK"
+},
+{
+"id": "4876673",
+"data": "1998-06-04",
+"gm": 3,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4876674",
+"data": "1998-06-04",
+"gm": 1,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Malmö FF"
+},
+{
+"id": "4876684",
+"data": "1998-06-07",
+"gm": 3,
+"gv": 2,
+"m": "Örebro SK",
+"v": "Halmstads BK"
+},
+{
+"id": "4876685",
+"data": "1998-06-07",
+"gm": 0,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "Hammarby IF"
+},
+{
+"id": "4876686",
+"data": "1998-06-07",
+"gm": 3,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4876687",
+"data": "1998-06-08",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "Östers IF"
+},
+{
+"id": "4876688",
+"data": "1998-06-08",
+"gm": 1,
+"gv": 1,
+"m": "BK Häcken",
+"v": "IFK Göteborg"
+},
+{
+"id": "4876689",
+"data": "1998-06-08",
+"gm": 1,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "IFK Norrköping"
+},
+{
+"id": "4876690",
+"data": "1998-06-09",
+"gm": 2,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Malmö FF"
+},
+{
+"id": "4876700",
+"data": "1998-06-14",
+"gm": 1,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4876701",
+"data": "1998-06-14",
+"gm": 1,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "Örgryte IS"
+},
+{
+"id": "4876702",
+"data": "1998-06-14",
+"gm": 1,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "IF Elfsborg"
+},
+{
+"id": "4876703",
+"data": "1998-06-14",
+"gm": 0,
+"gv": 2,
+"m": "Östers IF",
+"v": "BK Häcken"
+},
+{
+"id": "4876704",
+"data": "1998-06-15",
+"gm": 1,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4876705",
+"data": "1998-06-15",
+"gm": 1,
+"gv": 3,
+"m": "Malmö FF",
+"v": "Örebro SK"
+},
+{
+"id": "4876706",
+"data": "1998-06-15",
+"gm": 1,
+"gv": 1,
+"m": "Västra Frölunda IF",
+"v": "AIK"
+},
+{
+"id": "4876716",
+"data": "1998-06-17",
+"gm": 4,
+"gv": 4,
+"m": "Örgryte IS",
+"v": "Östers IF"
+},
+{
+"id": "4876717",
+"data": "1998-06-21",
+"gm": 6,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4876718",
+"data": "1998-06-21",
+"gm": 0,
+"gv": 2,
+"m": "Trelleborgs FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4876719",
+"data": "1998-06-22",
+"gm": 1,
+"gv": 2,
+"m": "IFK Norrköping",
+"v": "Hammarby IF"
+},
+{
+"id": "4876720",
+"data": "1998-06-23",
+"gm": 3,
+"gv": 4,
+"m": "IF Elfsborg",
+"v": "Halmstads BK"
+},
+{
+"id": "4876721",
+"data": "1998-06-24",
+"gm": 2,
+"gv": 4,
+"m": "BK Häcken",
+"v": "Örebro SK"
+},
+{
+"id": "4876722",
+"data": "1998-06-24",
+"gm": 1,
+"gv": 0,
+"m": "AIK",
+"v": "Malmö FF"
+},
+{
+"id": "4876732",
+"data": "1998-06-28",
+"gm": 3,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "IFK Norrköping"
+},
+{
+"id": "4876733",
+"data": "1998-06-28",
+"gm": 4,
+"gv": 0,
+"m": "Malmö FF",
+"v": "BK Häcken"
+},
+{
+"id": "4876734",
+"data": "1998-06-28",
+"gm": 2,
+"gv": 2,
+"m": "Östers IF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4876735",
+"data": "1998-06-29",
+"gm": 0,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "AIK"
+},
+{
+"id": "4876736",
+"data": "1998-06-29",
+"gm": 3,
+"gv": 3,
+"m": "Hammarby IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4876737",
+"data": "1998-06-29",
+"gm": 4,
+"gv": 2,
+"m": "Örebro SK",
+"v": "IF Elfsborg"
+},
+{
+"id": "4876738",
+"data": "1998-07-01",
+"gm": 1,
+"gv": 0,
+"m": "Västra Frölunda IF",
+"v": "Örgryte IS"
+},
+{
+"id": "4876748",
+"data": "1998-07-18",
+"gm": 1,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "Halmstads BK"
+},
+{
+"id": "4876749",
+"data": "1998-07-18",
+"gm": 2,
+"gv": 1,
+"m": "Östers IF",
+"v": "Malmö FF"
+},
+{
+"id": "4876750",
+"data": "1998-07-19",
+"gm": 2,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "Örgryte IS"
+},
+{
+"id": "4876751",
+"data": "1998-07-20",
+"gm": 5,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "BK Häcken"
+},
+{
+"id": "4876752",
+"data": "1998-07-20",
+"gm": 0,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "AIK"
+},
+{
+"id": "4876753",
+"data": "1998-07-20",
+"gm": 1,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4876754",
+"data": "1998-07-22",
+"gm": 1,
+"gv": 1,
+"m": "Västra Frölunda IF",
+"v": "Örebro SK"
+},
+{
+"id": "4876764",
+"data": "1998-08-01",
+"gm": 3,
+"gv": 1,
+"m": "Malmö FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4876765",
+"data": "1998-08-02",
+"gm": 4,
+"gv": 3,
+"m": "BK Häcken",
+"v": "Hammarby IF"
+},
+{
+"id": "4876766",
+"data": "1998-08-02",
+"gm": 2,
+"gv": 1,
+"m": "Örebro SK",
+"v": "Östers IF"
+},
+{
+"id": "4876767",
+"data": "1998-08-03",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "IFK Norrköping"
+},
+{
+"id": "4876768",
+"data": "1998-08-03",
+"gm": 0,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4876769",
+"data": "1998-08-03",
+"gm": 2,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "Halmstads BK"
+},
+{
+"id": "4876770",
+"data": "1998-08-04",
+"gm": 4,
+"gv": 2,
+"m": "Trelleborgs FF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4876771",
+"data": "1998-08-06",
+"gm": 2,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "Malmö FF"
+},
+{
+"id": "4876772",
+"data": "1998-08-08",
+"gm": 2,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Örebro SK"
+},
+{
+"id": "4876773",
+"data": "1998-08-09",
+"gm": 2,
+"gv": 3,
+"m": "Östers IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4876774",
+"data": "1998-08-09",
+"gm": 2,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "Örgryte IS"
+},
+{
+"id": "4876775",
+"data": "1998-08-10",
+"gm": 1,
+"gv": 1,
+"m": "Västra Frölunda IF",
+"v": "BK Häcken"
+},
+{
+"id": "4876776",
+"data": "1998-08-10",
+"gm": 0,
+"gv": 2,
+"m": "Hammarby IF",
+"v": "AIK"
+},
+{
+"id": "4876777",
+"data": "1998-08-10",
+"gm": 3,
+"gv": 0,
+"m": "IFK Norrköping",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4876778",
+"data": "1998-08-16",
+"gm": 1,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Halmstads BK"
+},
+{
+"id": "4876779",
+"data": "1998-08-16",
+"gm": 1,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "IFK Norrköping"
+},
+{
+"id": "4876780",
+"data": "1998-08-16",
+"gm": 1,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "Hammarby IF"
+},
+{
+"id": "4876781",
+"data": "1998-08-16",
+"gm": 0,
+"gv": 0,
+"m": "AIK",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4876782",
+"data": "1998-08-16",
+"gm": 0,
+"gv": 1,
+"m": "BK Häcken",
+"v": "Östers IF"
+},
+{
+"id": "4876783",
+"data": "1998-08-16",
+"gm": 1,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "IFK Göteborg"
+},
+{
+"id": "4876784",
+"data": "1998-08-16",
+"gm": 0,
+"gv": 0,
+"m": "Örebro SK",
+"v": "Malmö FF"
+},
+{
+"id": "4876785",
+"data": "1998-08-22",
+"gm": 2,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "Örebro SK"
+},
+{
+"id": "4876786",
+"data": "1998-08-22",
+"gm": 0,
+"gv": 4,
+"m": "Malmö FF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4876787",
+"data": "1998-08-22",
+"gm": 1,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "BK Häcken"
+},
+{
+"id": "4876788",
+"data": "1998-08-23",
+"gm": 3,
+"gv": 4,
+"m": "IFK Norrköping",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4876789",
+"data": "1998-08-24",
+"gm": 3,
+"gv": 1,
+"m": "Västra Frölunda IF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4876790",
+"data": "1998-08-24",
+"gm": 1,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "Örgryte IS"
+},
+{
+"id": "4876791",
+"data": "1998-08-24",
+"gm": 1,
+"gv": 2,
+"m": "Östers IF",
+"v": "AIK"
+},
+{
+"id": "4876792",
+"data": "1998-08-30",
+"gm": 1,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "IFK Göteborg"
+},
+{
+"id": "4876793",
+"data": "1998-08-30",
+"gm": 1,
+"gv": 1,
+"m": "Örebro SK",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4876794",
+"data": "1998-08-30",
+"gm": 0,
+"gv": 1,
+"m": "BK Häcken",
+"v": "IFK Norrköping"
+},
+{
+"id": "4876795",
+"data": "1998-08-31",
+"gm": 0,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Hammarby IF"
+},
+{
+"id": "4876796",
+"data": "1998-08-31",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4876797",
+"data": "1998-08-31",
+"gm": 1,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4876798",
+"data": "1998-08-31",
+"gm": 2,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Östers IF"
+},
+{
+"id": "4876799",
+"data": "1998-09-10",
+"gm": 1,
+"gv": 0,
+"m": "AIK",
+"v": "IFK Göteborg"
+},
+{
+"id": "4876800",
+"data": "1998-09-10",
+"gm": 2,
+"gv": 1,
+"m": "BK Häcken",
+"v": "Malmö FF"
+},
+{
+"id": "4876801",
+"data": "1998-09-10",
+"gm": 4,
+"gv": 6,
+"m": "IFK Norrköping",
+"v": "Halmstads BK"
+},
+{
+"id": "4876802",
+"data": "1998-09-13",
+"gm": 2,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "Hammarby IF"
+},
+{
+"id": "4876803",
+"data": "1998-09-14",
+"gm": 2,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "Östers IF"
+},
+{
+"id": "4876804",
+"data": "1998-09-14",
+"gm": 0,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Örebro SK"
+},
+{
+"id": "4876805",
+"data": "1998-09-14",
+"gm": 2,
+"gv": 0,
+"m": "Örgryte IS",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4876806",
+"data": "1998-09-20",
+"gm": 0,
+"gv": 0,
+"m": "Västra Frölunda IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4876807",
+"data": "1998-09-20",
+"gm": 1,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4876808",
+"data": "1998-09-20",
+"gm": 0,
+"gv": 1,
+"m": "Östers IF",
+"v": "Örgryte IS"
+},
+{
+"id": "4876809",
+"data": "1998-09-20",
+"gm": 3,
+"gv": 2,
+"m": "Hammarby IF",
+"v": "IFK Norrköping"
+},
+{
+"id": "4876810",
+"data": "1998-09-21",
+"gm": 1,
+"gv": 0,
+"m": "Örebro SK",
+"v": "BK Häcken"
+},
+{
+"id": "4876811",
+"data": "1998-09-21",
+"gm": 0,
+"gv": 0,
+"m": "Malmö FF",
+"v": "AIK"
+},
+{
+"id": "4876812",
+"data": "1998-09-21",
+"gm": 0,
+"gv": 3,
+"m": "Halmstads BK",
+"v": "IF Elfsborg"
+},
+{
+"id": "4876813",
+"data": "1998-09-24",
+"gm": 0,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "IFK Göteborg"
+},
+{
+"id": "4876814",
+"data": "1998-09-24",
+"gm": 1,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "Malmö FF"
+},
+{
+"id": "4876815",
+"data": "1998-09-26",
+"gm": 0,
+"gv": 1,
+"m": "Västra Frölunda IF",
+"v": "Halmstads BK"
+},
+{
+"id": "4876816",
+"data": "1998-09-28",
+"gm": 2,
+"gv": 0,
+"m": "Örgryte IS",
+"v": "Örebro SK"
+},
+{
+"id": "4876817",
+"data": "1998-09-28",
+"gm": 2,
+"gv": 2,
+"m": "Trelleborgs FF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4876818",
+"data": "1998-09-28",
+"gm": 2,
+"gv": 1,
+"m": "AIK",
+"v": "BK Häcken"
+},
+{
+"id": "4876819",
+"data": "1998-09-29",
+"gm": 0,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Östers IF"
+},
+{
+"id": "4876820",
+"data": "1998-10-04",
+"gm": 1,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "AIK"
+},
+{
+"id": "4876821",
+"data": "1998-10-04",
+"gm": 0,
+"gv": 5,
+"m": "BK Häcken",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4876822",
+"data": "1998-10-04",
+"gm": 1,
+"gv": 0,
+"m": "Östers IF",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4876823",
+"data": "1998-10-05",
+"gm": 1,
+"gv": 0,
+"m": "Malmö FF",
+"v": "IFK Norrköping"
+},
+{
+"id": "4876824",
+"data": "1998-10-05",
+"gm": 2,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "Örgryte IS"
+},
+{
+"id": "4876825",
+"data": "1998-10-05",
+"gm": 2,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "Hammarby IF"
+},
+{
+"id": "4876826",
+"data": "1998-10-06",
+"gm": 1,
+"gv": 3,
+"m": "Örebro SK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4876836",
+"data": "1998-10-18",
+"gm": 3,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "Östers IF"
+},
+{
+"id": "4876837",
+"data": "1998-10-18",
+"gm": 0,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "Malmö FF"
+},
+{
+"id": "4876838",
+"data": "1998-10-19",
+"gm": 2,
+"gv": 0,
+"m": "AIK",
+"v": "Örebro SK"
+},
+{
+"id": "4876839",
+"data": "1998-10-19",
+"gm": 1,
+"gv": 3,
+"m": "IFK Norrköping",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4876840",
+"data": "1998-10-20",
+"gm": 1,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "IFK Göteborg"
+},
+{
+"id": "4876841",
+"data": "1998-10-21",
+"gm": 1,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Halmstads BK"
+},
+{
+"id": "4876842",
+"data": "1998-10-22",
+"gm": 0,
+"gv": 2,
+"m": "BK Häcken",
+"v": "IF Elfsborg"
+},
+{
+"id": "4876843",
+"data": "1998-10-25",
+"gm": 4,
+"gv": 2,
+"m": "Örebro SK",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4876844",
+"data": "1998-10-25",
+"gm": 0,
+"gv": 2,
+"m": "Östers IF",
+"v": "IFK Norrköping"
+},
+{
+"id": "4876845",
+"data": "1998-10-25",
+"gm": 2,
+"gv": 1,
+"m": "Västra Frölunda IF",
+"v": "Hammarby IF"
+},
+{
+"id": "4876846",
+"data": "1998-10-26",
+"gm": 0,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "BK Häcken"
+},
+{
+"id": "4876847",
+"data": "1998-10-26",
+"gm": 1,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "AIK"
+},
+{
+"id": "4876848",
+"data": "1998-10-26",
+"gm": 3,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Örgryte IS"
+},
+{
+"id": "4876849",
+"data": "1998-10-27",
+"gm": 0,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4876859",
+"data": "1998-10-31",
+"gm": 4,
+"gv": 0,
+"m": "IFK Norrköping",
+"v": "Örebro SK"
+},
+{
+"id": "4876860",
+"data": "1998-10-31",
+"gm": 2,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4876861",
+"data": "1998-10-31",
+"gm": 2,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "BK Häcken"
+},
+{
+"id": "4876862",
+"data": "1998-10-31",
+"gm": 0,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "AIK"
+},
+{
+"id": "4876863",
+"data": "1998-10-31",
+"gm": 1,
+"gv": 1,
+"m": "Östers IF",
+"v": "Halmstads BK"
+},
+{
+"id": "4876864",
+"data": "1998-10-31",
+"gm": 0,
+"gv": 3,
+"m": "Västra Frölunda IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4876865",
+"data": "1998-10-31",
+"gm": 1,
+"gv": 3,
+"m": "Hammarby IF",
+"v": "Malmö FF"
+},
+{
+"id": "4876875",
+"data": "1998-11-08",
+"gm": 3,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4876876",
+"data": "1998-11-08",
+"gm": 1,
+"gv": 0,
+"m": "AIK",
+"v": "Örgryte IS"
+},
+{
+"id": "4876877",
+"data": "1998-11-08",
+"gm": 2,
+"gv": 1,
+"m": "BK Häcken",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4876878",
+"data": "1998-11-08",
+"gm": 1,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "IFK Norrköping"
+},
+{
+"id": "4876879",
+"data": "1998-11-08",
+"gm": 0,
+"gv": 1,
+"m": "Örebro SK",
+"v": "Hammarby IF"
+},
+{
+"id": "4876880",
+"data": "1998-11-08",
+"gm": 0,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4876881",
+"data": "1998-11-08",
+"gm": 1,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Östers IF"
+}
+]

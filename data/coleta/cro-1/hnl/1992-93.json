@@ -1,0 +1,2348 @@
+{
+"url": "https://hnl.hr/povijest/rezultati-i-poretci/?sid=2",
+"jogos": [
+{
+"fase": "",
+"rodada": "1. kolo",
+"data": "1992-08-23",
+"mandante": "Zagreb",
+"gm": 5,
+"gv": 1,
+"visitante": "Segesta"
+},
+{
+"fase": "",
+"rodada": "1. kolo",
+"data": "1992-08-23",
+"mandante": "Istra",
+"gm": 3,
+"gv": 0,
+"visitante": "Belišće"
+},
+{
+"fase": "",
+"rodada": "1. kolo",
+"data": "1992-08-23",
+"mandante": "Radnik",
+"gm": 1,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "1. kolo",
+"data": "1992-08-23",
+"mandante": "Osijek",
+"gm": 2,
+"gv": 0,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "1. kolo",
+"data": "1992-08-23",
+"mandante": "Hajduk",
+"gm": 3,
+"gv": 0,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "1. kolo",
+"data": "1992-08-23",
+"mandante": "Inker",
+"gm": 4,
+"gv": 0,
+"visitante": "Dubrovnik"
+},
+{
+"fase": "",
+"rodada": "1. kolo",
+"data": "1992-08-23",
+"mandante": "Rijeka",
+"gm": 2,
+"gv": 0,
+"visitante": "Pazinka"
+},
+{
+"fase": "",
+"rodada": "1. kolo",
+"data": "1992-08-23",
+"mandante": "Varteks",
+"gm": 3,
+"gv": 3,
+"visitante": "HAŠK Građanski"
+},
+{
+"fase": "",
+"rodada": "2. kolo",
+"data": "1992-08-30",
+"mandante": "Belišće",
+"gm": 2,
+"gv": 3,
+"visitante": "Radnik"
+},
+{
+"fase": "",
+"rodada": "2. kolo",
+"data": "1992-08-30",
+"mandante": "Zagreb",
+"gm": 1,
+"gv": 0,
+"visitante": "Istra"
+},
+{
+"fase": "",
+"rodada": "2. kolo",
+"data": "1992-08-30",
+"mandante": "Zadar",
+"gm": 2,
+"gv": 1,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "2. kolo",
+"data": "1992-08-30",
+"mandante": "Šibenik",
+"gm": 0,
+"gv": 1,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "2. kolo",
+"data": "1992-08-30",
+"mandante": "Cibalia",
+"gm": 1,
+"gv": 0,
+"visitante": "Dubrovnik"
+},
+{
+"fase": "",
+"rodada": "2. kolo",
+"data": "1992-08-30",
+"mandante": "Inker",
+"gm": 1,
+"gv": 1,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "2. kolo",
+"data": "1992-08-30",
+"mandante": "Pazinka",
+"gm": 0,
+"gv": 2,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "2. kolo",
+"data": "1992-08-30",
+"mandante": "Segesta",
+"gm": 1,
+"gv": 3,
+"visitante": "HAŠK Građanski"
+},
+{
+"fase": "",
+"rodada": "3. kolo",
+"data": "1992-09-06",
+"mandante": "Istra",
+"gm": 2,
+"gv": 0,
+"visitante": "Segesta"
+},
+{
+"fase": "",
+"rodada": "3. kolo",
+"data": "1992-09-06",
+"mandante": "Radnik",
+"gm": 1,
+"gv": 2,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "3. kolo",
+"data": "1992-09-06",
+"mandante": "Osijek",
+"gm": 4,
+"gv": 1,
+"visitante": "Belišće"
+},
+{
+"fase": "",
+"rodada": "3. kolo",
+"data": "1992-09-06",
+"mandante": "Hajduk",
+"gm": 5,
+"gv": 1,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "3. kolo",
+"data": "1992-09-06",
+"mandante": "Šibenik",
+"gm": 0,
+"gv": 1,
+"visitante": "Dubrovnik"
+},
+{
+"fase": "",
+"rodada": "3. kolo",
+"data": "1992-09-06",
+"mandante": "Rijeka",
+"gm": 1,
+"gv": 0,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "3. kolo",
+"data": "1992-09-06",
+"mandante": "Varteks",
+"gm": 2,
+"gv": 3,
+"visitante": "Inker"
+},
+{
+"fase": "",
+"rodada": "3. kolo",
+"data": "1992-09-06",
+"mandante": "HAŠK Građanski",
+"gm": 3,
+"gv": 1,
+"visitante": "Pazinka"
+},
+{
+"fase": "",
+"rodada": "4. kolo",
+"data": "1992-09-13",
+"mandante": "Istra",
+"gm": 1,
+"gv": 1,
+"visitante": "Radnik"
+},
+{
+"fase": "",
+"rodada": "4. kolo",
+"data": "1992-09-13",
+"mandante": "Zagreb",
+"gm": 2,
+"gv": 0,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "4. kolo",
+"data": "1992-09-13",
+"mandante": "Belišće",
+"gm": 1,
+"gv": 3,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "4. kolo",
+"data": "1992-09-13",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 0,
+"visitante": "Dubrovnik"
+},
+{
+"fase": "",
+"rodada": "4. kolo",
+"data": "1992-09-13",
+"mandante": "Šibenik",
+"gm": 1,
+"gv": 4,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "4. kolo",
+"data": "1992-09-13",
+"mandante": "Cibalia",
+"gm": 2,
+"gv": 2,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "4. kolo",
+"data": "1992-09-13",
+"mandante": "Inker",
+"gm": 0,
+"gv": 1,
+"visitante": "HAŠK Građanski"
+},
+{
+"fase": "",
+"rodada": "4. kolo",
+"data": "1992-09-13",
+"mandante": "Segesta",
+"gm": 1,
+"gv": 0,
+"visitante": "Pazinka"
+},
+{
+"fase": "",
+"rodada": "5. kolo",
+"data": "1992-09-20",
+"mandante": "Radnik",
+"gm": 0,
+"gv": 1,
+"visitante": "Segesta"
+},
+{
+"fase": "",
+"rodada": "5. kolo",
+"data": "1992-09-20",
+"mandante": "Osijek",
+"gm": 1,
+"gv": 2,
+"visitante": "Istra"
+},
+{
+"fase": "",
+"rodada": "5. kolo",
+"data": "1992-09-20",
+"mandante": "Hajduk",
+"gm": 2,
+"gv": 1,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "5. kolo",
+"data": "1992-09-20",
+"mandante": "Belišće",
+"gm": 2,
+"gv": 0,
+"visitante": "Dubrovnik"
+},
+{
+"fase": "",
+"rodada": "5. kolo",
+"data": "1992-09-20",
+"mandante": "Rijeka",
+"gm": 2,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "5. kolo",
+"data": "1992-09-20",
+"mandante": "Varteks",
+"gm": 1,
+"gv": 0,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "5. kolo",
+"data": "1992-09-20",
+"mandante": "HAŠK Građanski",
+"gm": 0,
+"gv": 0,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "5. kolo",
+"data": "1992-09-20",
+"mandante": "Pazinka",
+"gm": 0,
+"gv": 0,
+"visitante": "Inker"
+},
+{
+"fase": "",
+"rodada": "6. kolo",
+"data": "1992-09-27",
+"mandante": "Radnik",
+"gm": 3,
+"gv": 1,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "6. kolo",
+"data": "1992-09-27",
+"mandante": "Istra",
+"gm": 2,
+"gv": 0,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "6. kolo",
+"data": "1992-09-27",
+"mandante": "Zagreb",
+"gm": 0,
+"gv": 2,
+"visitante": "Dubrovnik"
+},
+{
+"fase": "",
+"rodada": "6. kolo",
+"data": "1992-09-27",
+"mandante": "Belišće",
+"gm": 1,
+"gv": 1,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "6. kolo",
+"data": "1992-09-27",
+"mandante": "Zadar",
+"gm": 2,
+"gv": 1,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "6. kolo",
+"data": "1992-09-27",
+"mandante": "Šibenik",
+"gm": 1,
+"gv": 2,
+"visitante": "HAŠK Građanski"
+},
+{
+"fase": "",
+"rodada": "6. kolo",
+"data": "1992-09-27",
+"mandante": "Cibalia",
+"gm": 1,
+"gv": 0,
+"visitante": "Pazinka"
+},
+{
+"fase": "",
+"rodada": "6. kolo",
+"data": "1992-09-27",
+"mandante": "Segesta",
+"gm": 1,
+"gv": 3,
+"visitante": "Inker"
+},
+{
+"fase": "",
+"rodada": "7. kolo",
+"data": "1992-10-04",
+"mandante": "Osijek",
+"gm": 4,
+"gv": 0,
+"visitante": "Segesta"
+},
+{
+"fase": "",
+"rodada": "7. kolo",
+"data": "1992-10-04",
+"mandante": "Hajduk",
+"gm": 3,
+"gv": 1,
+"visitante": "Radnik"
+},
+{
+"fase": "",
+"rodada": "7. kolo",
+"data": "1992-10-04",
+"mandante": "Istra",
+"gm": 1,
+"gv": 0,
+"visitante": "Dubrovnik"
+},
+{
+"fase": "",
+"rodada": "7. kolo",
+"data": "1992-10-04",
+"mandante": "Rijeka",
+"gm": 1,
+"gv": 0,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "7. kolo",
+"data": "1992-10-04",
+"mandante": "Varteks",
+"gm": 2,
+"gv": 1,
+"visitante": "Belišće"
+},
+{
+"fase": "",
+"rodada": "7. kolo",
+"data": "1992-10-04",
+"mandante": "HAŠK Građanski",
+"gm": 4,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "7. kolo",
+"data": "1992-10-04",
+"mandante": "Pazinka",
+"gm": 1,
+"gv": 0,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "7. kolo",
+"data": "1992-10-04",
+"mandante": "Inker",
+"gm": 4,
+"gv": 1,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "8. kolo",
+"data": "1992-10-11",
+"mandante": "Osijek",
+"gm": 3,
+"gv": 2,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "8. kolo",
+"data": "1992-10-11",
+"mandante": "Radnik",
+"gm": 1,
+"gv": 0,
+"visitante": "Dubrovnik"
+},
+{
+"fase": "",
+"rodada": "8. kolo",
+"data": "1992-10-11",
+"mandante": "Istra",
+"gm": 2,
+"gv": 1,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "8. kolo",
+"data": "1992-10-11",
+"mandante": "Zagreb",
+"gm": 4,
+"gv": 3,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "8. kolo",
+"data": "1992-10-11",
+"mandante": "Belišće",
+"gm": 1,
+"gv": 4,
+"visitante": "HAŠK Građanski"
+},
+{
+"fase": "",
+"rodada": "8. kolo",
+"data": "1992-10-11",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 1,
+"visitante": "Pazinka"
+},
+{
+"fase": "",
+"rodada": "8. kolo",
+"data": "1992-10-11",
+"mandante": "Šibenik",
+"gm": 2,
+"gv": 0,
+"visitante": "Inker"
+},
+{
+"fase": "",
+"rodada": "8. kolo",
+"data": "1992-10-11",
+"mandante": "Segesta",
+"gm": 2,
+"gv": 1,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "9. kolo",
+"data": "1992-10-18",
+"mandante": "Hajduk",
+"gm": 3,
+"gv": 0,
+"visitante": "Segesta"
+},
+{
+"fase": "",
+"rodada": "9. kolo",
+"data": "1992-10-18",
+"mandante": "Osijek",
+"gm": 3,
+"gv": 1,
+"visitante": "Dubrovnik"
+},
+{
+"fase": "",
+"rodada": "9. kolo",
+"data": "1992-10-18",
+"mandante": "Rijeka",
+"gm": 3,
+"gv": 0,
+"visitante": "Radnik"
+},
+{
+"fase": "",
+"rodada": "9. kolo",
+"data": "1992-10-18",
+"mandante": "Varteks",
+"gm": 1,
+"gv": 0,
+"visitante": "Istra"
+},
+{
+"fase": "",
+"rodada": "9. kolo",
+"data": "1992-10-18",
+"mandante": "HAŠK Građanski",
+"gm": 2,
+"gv": 2,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "9. kolo",
+"data": "1992-10-18",
+"mandante": "Pazinka",
+"gm": 2,
+"gv": 1,
+"visitante": "Belišće"
+},
+{
+"fase": "",
+"rodada": "9. kolo",
+"data": "1992-10-18",
+"mandante": "Inker",
+"gm": 1,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "9. kolo",
+"data": "1992-10-18",
+"mandante": "Cibalia",
+"gm": 2,
+"gv": 2,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "10. kolo",
+"data": "1992-10-25",
+"mandante": "Hajduk",
+"gm": 3,
+"gv": 0,
+"visitante": "Dubrovnik"
+},
+{
+"fase": "",
+"rodada": "10. kolo",
+"data": "1992-10-25",
+"mandante": "Osijek",
+"gm": 1,
+"gv": 1,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "10. kolo",
+"data": "1992-10-25",
+"mandante": "Radnik",
+"gm": 2,
+"gv": 1,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "10. kolo",
+"data": "1992-10-25",
+"mandante": "Istra",
+"gm": 0,
+"gv": 1,
+"visitante": "HAŠK Građanski"
+},
+{
+"fase": "",
+"rodada": "10. kolo",
+"data": "1992-10-25",
+"mandante": "Zagreb",
+"gm": 2,
+"gv": 1,
+"visitante": "Pazinka"
+},
+{
+"fase": "",
+"rodada": "10. kolo",
+"data": "1992-10-25",
+"mandante": "Belišće",
+"gm": 2,
+"gv": 1,
+"visitante": "Inker"
+},
+{
+"fase": "",
+"rodada": "10. kolo",
+"data": "1992-10-25",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 2,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "10. kolo",
+"data": "1992-10-25",
+"mandante": "Segesta",
+"gm": 2,
+"gv": 0,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "11. kolo",
+"data": "1992-11-01",
+"mandante": "Šibenik",
+"gm": 2,
+"gv": 2,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "11. kolo",
+"data": "1992-11-01",
+"mandante": "Cibalia",
+"gm": 2,
+"gv": 0,
+"visitante": "Belišće"
+},
+{
+"fase": "",
+"rodada": "11. kolo",
+"data": "1992-11-01",
+"mandante": "Inker",
+"gm": 1,
+"gv": 2,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "11. kolo",
+"data": "1992-11-01",
+"mandante": "Pazinka",
+"gm": 2,
+"gv": 1,
+"visitante": "Istra"
+},
+{
+"fase": "",
+"rodada": "11. kolo",
+"data": "1992-11-01",
+"mandante": "HAŠK Građanski",
+"gm": 8,
+"gv": 2,
+"visitante": "Radnik"
+},
+{
+"fase": "",
+"rodada": "11. kolo",
+"data": "1992-11-01",
+"mandante": "Varteks",
+"gm": 2,
+"gv": 2,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "11. kolo",
+"data": "1992-11-01",
+"mandante": "Rijeka",
+"gm": 0,
+"gv": 0,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "11. kolo",
+"data": "1992-11-01",
+"mandante": "Dubrovnik",
+"gm": 1,
+"gv": 0,
+"visitante": "Segesta"
+},
+{
+"fase": "",
+"rodada": "12. kolo",
+"data": "1992-11-08",
+"mandante": "Dubrovnik",
+"gm": 2,
+"gv": 0,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "12. kolo",
+"data": "1992-11-08",
+"mandante": "Hajduk",
+"gm": 2,
+"gv": 2,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "12. kolo",
+"data": "1992-11-08",
+"mandante": "Osijek",
+"gm": 1,
+"gv": 3,
+"visitante": "HAŠK Građanski"
+},
+{
+"fase": "",
+"rodada": "12. kolo",
+"data": "1992-11-08",
+"mandante": "Radnik",
+"gm": 1,
+"gv": 0,
+"visitante": "Pazinka"
+},
+{
+"fase": "",
+"rodada": "12. kolo",
+"data": "1992-11-08",
+"mandante": "Istra",
+"gm": 0,
+"gv": 0,
+"visitante": "Inker"
+},
+{
+"fase": "",
+"rodada": "12. kolo",
+"data": "1992-11-08",
+"mandante": "Zagreb",
+"gm": 0,
+"gv": 0,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "12. kolo",
+"data": "1992-11-08",
+"mandante": "Belišće",
+"gm": 2,
+"gv": 1,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "12. kolo",
+"data": "1992-11-08",
+"mandante": "Segesta",
+"gm": 1,
+"gv": 1,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "13. kolo",
+"data": "1992-11-15",
+"mandante": "Rijeka",
+"gm": 1,
+"gv": 1,
+"visitante": "Segesta"
+},
+{
+"fase": "",
+"rodada": "13. kolo",
+"data": "1992-11-15",
+"mandante": "Varteks",
+"gm": 2,
+"gv": 1,
+"visitante": "Dubrovnik"
+},
+{
+"fase": "",
+"rodada": "13. kolo",
+"data": "1992-11-15",
+"mandante": "HAŠK Građanski",
+"gm": 1,
+"gv": 1,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "13. kolo",
+"data": "1992-11-15",
+"mandante": "Pazinka",
+"gm": 0,
+"gv": 0,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "13. kolo",
+"data": "1992-11-15",
+"mandante": "Inker",
+"gm": 1,
+"gv": 1,
+"visitante": "Radnik"
+},
+{
+"fase": "",
+"rodada": "13. kolo",
+"data": "1992-11-15",
+"mandante": "Cibalia",
+"gm": 1,
+"gv": 0,
+"visitante": "Istra"
+},
+{
+"fase": "",
+"rodada": "13. kolo",
+"data": "1992-11-15",
+"mandante": "Šibenik",
+"gm": 1,
+"gv": 1,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "13. kolo",
+"data": "1992-11-15",
+"mandante": "Zadar",
+"gm": 2,
+"gv": 1,
+"visitante": "Belišće"
+},
+{
+"fase": "",
+"rodada": "14. kolo",
+"data": "1992-11-22",
+"mandante": "Rijeka",
+"gm": 1,
+"gv": 1,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "14. kolo",
+"data": "1992-11-22",
+"mandante": "Dubrovnik",
+"gm": 0,
+"gv": 0,
+"visitante": "HAŠK Građanski"
+},
+{
+"fase": "",
+"rodada": "14. kolo",
+"data": "1992-11-22",
+"mandante": "Hajduk",
+"gm": 0,
+"gv": 0,
+"visitante": "Pazinka"
+},
+{
+"fase": "",
+"rodada": "14. kolo",
+"data": "1992-11-22",
+"mandante": "Osijek",
+"gm": 1,
+"gv": 1,
+"visitante": "Inker"
+},
+{
+"fase": "",
+"rodada": "14. kolo",
+"data": "1992-11-22",
+"mandante": "Radnik",
+"gm": 0,
+"gv": 2,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "14. kolo",
+"data": "1992-11-22",
+"mandante": "Istra",
+"gm": 3,
+"gv": 1,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "14. kolo",
+"data": "1992-11-22",
+"mandante": "Zagreb",
+"gm": 2,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "14. kolo",
+"data": "1992-11-22",
+"mandante": "Segesta",
+"gm": 4,
+"gv": 1,
+"visitante": "Belišće"
+},
+{
+"fase": "",
+"rodada": "15. kolo",
+"data": "1992-11-29",
+"mandante": "Varteks",
+"gm": 1,
+"gv": 0,
+"visitante": "Segesta"
+},
+{
+"fase": "",
+"rodada": "15. kolo",
+"data": "1992-11-29",
+"mandante": "HAŠK Građanski",
+"gm": 4,
+"gv": 2,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "15. kolo",
+"data": "1992-11-29",
+"mandante": "Pazinka",
+"gm": 4,
+"gv": 1,
+"visitante": "Dubrovnik"
+},
+{
+"fase": "",
+"rodada": "15. kolo",
+"data": "1992-11-29",
+"mandante": "Inker",
+"gm": 0,
+"gv": 1,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "15. kolo",
+"data": "1992-11-29",
+"mandante": "Cibalia",
+"gm": 1,
+"gv": 0,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "15. kolo",
+"data": "1992-11-29",
+"mandante": "Šibenik",
+"gm": 3,
+"gv": 0,
+"visitante": "Radnik"
+},
+{
+"fase": "",
+"rodada": "15. kolo",
+"data": "1992-11-29",
+"mandante": "Zadar",
+"gm": 3,
+"gv": 1,
+"visitante": "Istra"
+},
+{
+"fase": "",
+"rodada": "15. kolo",
+"data": "1992-11-29",
+"mandante": "Belišće",
+"gm": 2,
+"gv": 2,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "16. kolo",
+"data": "1993-03-07",
+"mandante": "Croatia",
+"gm": 5,
+"gv": 0,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "16. kolo",
+"data": "1993-03-07",
+"mandante": "Pazinka",
+"gm": 0,
+"gv": 0,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "16. kolo",
+"data": "1993-03-07",
+"mandante": "Dubrovnik",
+"gm": 0,
+"gv": 0,
+"visitante": "Inker"
+},
+{
+"fase": "",
+"rodada": "16. kolo",
+"data": "1993-03-07",
+"mandante": "Cibalia",
+"gm": 2,
+"gv": 2,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "16. kolo",
+"data": "1993-03-07",
+"mandante": "Šibenik",
+"gm": 0,
+"gv": 3,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "16. kolo",
+"data": "1993-03-07",
+"mandante": "Zadar",
+"gm": 2,
+"gv": 0,
+"visitante": "Radnik"
+},
+{
+"fase": "",
+"rodada": "16. kolo",
+"data": "1993-03-07",
+"mandante": "Belišće",
+"gm": 2,
+"gv": 1,
+"visitante": "Istra"
+},
+{
+"fase": "",
+"rodada": "16. kolo",
+"data": "1993-03-07",
+"mandante": "Segesta",
+"gm": 1,
+"gv": 0,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "17. kolo",
+"data": "1993-03-14",
+"mandante": "Croatia",
+"gm": 6,
+"gv": 1,
+"visitante": "Segesta"
+},
+{
+"fase": "",
+"rodada": "17. kolo",
+"data": "1993-03-14",
+"mandante": "Varteks",
+"gm": 1,
+"gv": 0,
+"visitante": "Pazinka"
+},
+{
+"fase": "",
+"rodada": "17. kolo",
+"data": "1993-03-14",
+"mandante": "Rijeka",
+"gm": 2,
+"gv": 1,
+"visitante": "Inker"
+},
+{
+"fase": "",
+"rodada": "17. kolo",
+"data": "1993-03-14",
+"mandante": "Dubrovnik",
+"gm": 0,
+"gv": 0,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "17. kolo",
+"data": "1993-03-14",
+"mandante": "Hajduk",
+"gm": 1,
+"gv": 1,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "17. kolo",
+"data": "1993-03-14",
+"mandante": "Osijek",
+"gm": 2,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "17. kolo",
+"data": "1993-03-14",
+"mandante": "Radnik",
+"gm": 0,
+"gv": 0,
+"visitante": "Belišće"
+},
+{
+"fase": "",
+"rodada": "17. kolo",
+"data": "1993-03-14",
+"mandante": "Istra",
+"gm": 1,
+"gv": 3,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "18. kolo",
+"data": "1993-03-21",
+"mandante": "Pazinka",
+"gm": 0,
+"gv": 2,
+"visitante": "Croatia"
+},
+{
+"fase": "",
+"rodada": "18. kolo",
+"data": "1993-03-21",
+"mandante": "Inker",
+"gm": 0,
+"gv": 0,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "18. kolo",
+"data": "1993-03-21",
+"mandante": "Cibalia",
+"gm": 1,
+"gv": 1,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "18. kolo",
+"data": "1993-03-21",
+"mandante": "Dubrovnik",
+"gm": 1,
+"gv": 1,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "18. kolo",
+"data": "1993-03-21",
+"mandante": "Zadar",
+"gm": 0,
+"gv": 0,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "18. kolo",
+"data": "1993-03-21",
+"mandante": "Belišće",
+"gm": 2,
+"gv": 0,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "18. kolo",
+"data": "1993-03-21",
+"mandante": "Zagreb",
+"gm": 6,
+"gv": 0,
+"visitante": "Radnik"
+},
+{
+"fase": "",
+"rodada": "18. kolo",
+"data": "1993-03-21",
+"mandante": "Segesta",
+"gm": 2,
+"gv": 0,
+"visitante": "Istra"
+},
+{
+"fase": "",
+"rodada": "19. kolo",
+"data": "1993-03-28",
+"mandante": "Pazinka",
+"gm": 2,
+"gv": 1,
+"visitante": "Segesta"
+},
+{
+"fase": "",
+"rodada": "19. kolo",
+"data": "1993-03-28",
+"mandante": "Croatia",
+"gm": 2,
+"gv": 0,
+"visitante": "Inker"
+},
+{
+"fase": "",
+"rodada": "19. kolo",
+"data": "1993-03-28",
+"mandante": "Varteks",
+"gm": 1,
+"gv": 2,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "19. kolo",
+"data": "1993-03-28",
+"mandante": "Rijeka",
+"gm": 1,
+"gv": 0,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "19. kolo",
+"data": "1993-03-28",
+"mandante": "Dubrovnik",
+"gm": 0,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "19. kolo",
+"data": "1993-03-28",
+"mandante": "Hajduk",
+"gm": 1,
+"gv": 1,
+"visitante": "Belišće"
+},
+{
+"fase": "",
+"rodada": "19. kolo",
+"data": "1993-03-28",
+"mandante": "Osijek",
+"gm": 0,
+"gv": 0,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "19. kolo",
+"data": "1993-03-28",
+"mandante": "Radnik",
+"gm": 1,
+"gv": 0,
+"visitante": "Istra"
+},
+{
+"fase": "",
+"rodada": "20. kolo",
+"data": "1993-04-04",
+"mandante": "Inker",
+"gm": 4,
+"gv": 1,
+"visitante": "Pazinka"
+},
+{
+"fase": "",
+"rodada": "20. kolo",
+"data": "1993-04-04",
+"mandante": "Cibalia",
+"gm": 1,
+"gv": 2,
+"visitante": "Croatia"
+},
+{
+"fase": "",
+"rodada": "20. kolo",
+"data": "1993-04-04",
+"mandante": "Šibenik",
+"gm": 0,
+"gv": 2,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "20. kolo",
+"data": "1993-04-04",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 1,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "20. kolo",
+"data": "1993-04-04",
+"mandante": "Dubrovnik",
+"gm": 1,
+"gv": 0,
+"visitante": "Belišće"
+},
+{
+"fase": "",
+"rodada": "20. kolo",
+"data": "1993-04-04",
+"mandante": "Zagreb",
+"gm": 3,
+"gv": 1,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "20. kolo",
+"data": "1993-04-04",
+"mandante": "Istra",
+"gm": 1,
+"gv": 0,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "20. kolo",
+"data": "1993-04-04",
+"mandante": "Segesta",
+"gm": 3,
+"gv": 0,
+"visitante": "Radnik"
+},
+{
+"fase": "",
+"rodada": "21. kolo",
+"data": "1993-04-10",
+"mandante": "Inker",
+"gm": 2,
+"gv": 1,
+"visitante": "Segesta"
+},
+{
+"fase": "",
+"rodada": "21. kolo",
+"data": "1993-04-10",
+"mandante": "Pazinka",
+"gm": 0,
+"gv": 0,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "21. kolo",
+"data": "1993-04-10",
+"mandante": "Croatia",
+"gm": 2,
+"gv": 0,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "21. kolo",
+"data": "1993-04-10",
+"mandante": "Varteks",
+"gm": 1,
+"gv": 1,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "21. kolo",
+"data": "1993-04-10",
+"mandante": "Rijeka",
+"gm": 1,
+"gv": 1,
+"visitante": "Belišće"
+},
+{
+"fase": "",
+"rodada": "21. kolo",
+"data": "1993-04-10",
+"mandante": "Dubrovnik",
+"gm": 0,
+"gv": 0,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "21. kolo",
+"data": "1993-04-10",
+"mandante": "Hajduk",
+"gm": 2,
+"gv": 0,
+"visitante": "Istra"
+},
+{
+"fase": "",
+"rodada": "21. kolo",
+"data": "1993-04-10",
+"mandante": "Osijek",
+"gm": 3,
+"gv": 2,
+"visitante": "Radnik"
+},
+{
+"fase": "",
+"rodada": "22. kolo",
+"data": "1993-04-18",
+"mandante": "Cibalia",
+"gm": 2,
+"gv": 0,
+"visitante": "Inker"
+},
+{
+"fase": "",
+"rodada": "22. kolo",
+"data": "1993-04-18",
+"mandante": "Šibenik",
+"gm": 1,
+"gv": 1,
+"visitante": "Pazinka"
+},
+{
+"fase": "",
+"rodada": "22. kolo",
+"data": "1993-04-18",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 3,
+"visitante": "Croatia"
+},
+{
+"fase": "",
+"rodada": "22. kolo",
+"data": "1993-04-18",
+"mandante": "Belišće",
+"gm": 4,
+"gv": 0,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "22. kolo",
+"data": "1993-04-18",
+"mandante": "Zagreb",
+"gm": 1,
+"gv": 0,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "22. kolo",
+"data": "1993-04-18",
+"mandante": "Dubrovnik",
+"gm": 4,
+"gv": 0,
+"visitante": "Istra"
+},
+{
+"fase": "",
+"rodada": "22. kolo",
+"data": "1993-04-18",
+"mandante": "Radnik",
+"gm": 0,
+"gv": 2,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "22. kolo",
+"data": "1993-04-18",
+"mandante": "Segesta",
+"gm": 0,
+"gv": 1,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "23. kolo",
+"data": "1993-04-25",
+"mandante": "Cibalia",
+"gm": 3,
+"gv": 0,
+"visitante": "Segesta"
+},
+{
+"fase": "",
+"rodada": "23. kolo",
+"data": "1993-04-25",
+"mandante": "Inker",
+"gm": 0,
+"gv": 1,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "23. kolo",
+"data": "1993-04-25",
+"mandante": "Pazinka",
+"gm": 1,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "23. kolo",
+"data": "1993-04-25",
+"mandante": "Croatia",
+"gm": 8,
+"gv": 1,
+"visitante": "Belišće"
+},
+{
+"fase": "",
+"rodada": "23. kolo",
+"data": "1993-04-25",
+"mandante": "Varteks",
+"gm": 1,
+"gv": 1,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "23. kolo",
+"data": "1993-04-25",
+"mandante": "Rijeka",
+"gm": 0,
+"gv": 0,
+"visitante": "Istra"
+},
+{
+"fase": "",
+"rodada": "23. kolo",
+"data": "1993-04-25",
+"mandante": "Dubrovnik",
+"gm": 1,
+"gv": 1,
+"visitante": "Radnik"
+},
+{
+"fase": "",
+"rodada": "23. kolo",
+"data": "1993-04-25",
+"mandante": "Hajduk",
+"gm": 3,
+"gv": 2,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "24. kolo",
+"data": "1993-05-02",
+"mandante": "Šibenik",
+"gm": 1,
+"gv": 0,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "24. kolo",
+"data": "1993-05-02",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 0,
+"visitante": "Inker"
+},
+{
+"fase": "",
+"rodada": "24. kolo",
+"data": "1993-05-02",
+"mandante": "Belišće",
+"gm": 0,
+"gv": 0,
+"visitante": "Pazinka"
+},
+{
+"fase": "",
+"rodada": "24. kolo",
+"data": "1993-05-02",
+"mandante": "Zagreb",
+"gm": 0,
+"gv": 0,
+"visitante": "Croatia"
+},
+{
+"fase": "",
+"rodada": "24. kolo",
+"data": "1993-05-02",
+"mandante": "Istra",
+"gm": 1,
+"gv": 1,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "24. kolo",
+"data": "1993-05-02",
+"mandante": "Radnik",
+"gm": 1,
+"gv": 2,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "24. kolo",
+"data": "1993-05-02",
+"mandante": "Dubrovnik",
+"gm": 4,
+"gv": 0,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "24. kolo",
+"data": "1993-05-02",
+"mandante": "Segesta",
+"gm": 1,
+"gv": 1,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "25. kolo",
+"data": "1993-05-09",
+"mandante": "Šibenik",
+"gm": 0,
+"gv": 0,
+"visitante": "Segesta"
+},
+{
+"fase": "",
+"rodada": "25. kolo",
+"data": "1993-05-09",
+"mandante": "Cibalia",
+"gm": 2,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "25. kolo",
+"data": "1993-05-09",
+"mandante": "Inker",
+"gm": 2,
+"gv": 0,
+"visitante": "Belišće"
+},
+{
+"fase": "",
+"rodada": "25. kolo",
+"data": "1993-05-09",
+"mandante": "Pazinka",
+"gm": 2,
+"gv": 0,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "25. kolo",
+"data": "1993-05-09",
+"mandante": "Croatia",
+"gm": 3,
+"gv": 1,
+"visitante": "Istra"
+},
+{
+"fase": "",
+"rodada": "25. kolo",
+"data": "1993-05-09",
+"mandante": "Varteks",
+"gm": 1,
+"gv": 0,
+"visitante": "Radnik"
+},
+{
+"fase": "",
+"rodada": "25. kolo",
+"data": "1993-05-09",
+"mandante": "Rijeka",
+"gm": 2,
+"gv": 0,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "25. kolo",
+"data": "1993-05-09",
+"mandante": "Dubrovnik",
+"gm": 0,
+"gv": 2,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "26. kolo",
+"data": "1993-05-16",
+"mandante": "Zadar",
+"gm": 3,
+"gv": 1,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "26. kolo",
+"data": "1993-05-16",
+"mandante": "Belišće",
+"gm": 1,
+"gv": 0,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "26. kolo",
+"data": "1993-05-16",
+"mandante": "Zagreb",
+"gm": 4,
+"gv": 3,
+"visitante": "Inker"
+},
+{
+"fase": "",
+"rodada": "26. kolo",
+"data": "1993-05-16",
+"mandante": "Istra",
+"gm": 1,
+"gv": 0,
+"visitante": "Pazinka"
+},
+{
+"fase": "",
+"rodada": "26. kolo",
+"data": "1993-05-16",
+"mandante": "Radnik",
+"gm": 1,
+"gv": 1,
+"visitante": "Croatia"
+},
+{
+"fase": "",
+"rodada": "26. kolo",
+"data": "1993-05-16",
+"mandante": "Osijek",
+"gm": 1,
+"gv": 0,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "26. kolo",
+"data": "1993-05-16",
+"mandante": "Hajduk",
+"gm": 3,
+"gv": 0,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "26. kolo",
+"data": "1993-05-16",
+"mandante": "Segesta",
+"gm": 3,
+"gv": 0,
+"visitante": "Dubrovnik"
+},
+{
+"fase": "",
+"rodada": "27. kolo",
+"data": "1993-05-23",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 0,
+"visitante": "Segesta"
+},
+{
+"fase": "",
+"rodada": "27. kolo",
+"data": "1993-05-23",
+"mandante": "Šibenik",
+"gm": 1,
+"gv": 1,
+"visitante": "Belišće"
+},
+{
+"fase": "",
+"rodada": "27. kolo",
+"data": "1993-05-23",
+"mandante": "Cibalia",
+"gm": 0,
+"gv": 0,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "27. kolo",
+"data": "1993-05-23",
+"mandante": "Inker",
+"gm": 2,
+"gv": 0,
+"visitante": "Istra"
+},
+{
+"fase": "",
+"rodada": "27. kolo",
+"data": "1993-05-23",
+"mandante": "Pazinka",
+"gm": 0,
+"gv": 0,
+"visitante": "Radnik"
+},
+{
+"fase": "",
+"rodada": "27. kolo",
+"data": "1993-05-23",
+"mandante": "Croatia",
+"gm": 6,
+"gv": 1,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "27. kolo",
+"data": "1993-05-23",
+"mandante": "Varteks",
+"gm": 4,
+"gv": 3,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "27. kolo",
+"data": "1993-05-23",
+"mandante": "Rijeka",
+"gm": 5,
+"gv": 0,
+"visitante": "Dubrovnik"
+},
+{
+"fase": "",
+"rodada": "28. kolo",
+"data": "1993-05-30",
+"mandante": "Belišće",
+"gm": 3,
+"gv": 1,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "28. kolo",
+"data": "1993-05-30",
+"mandante": "Zagreb",
+"gm": 2,
+"gv": 0,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "28. kolo",
+"data": "1993-05-30",
+"mandante": "Istra",
+"gm": 2,
+"gv": 0,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "28. kolo",
+"data": "1993-05-30",
+"mandante": "Radnik",
+"gm": 1,
+"gv": 1,
+"visitante": "Inker"
+},
+{
+"fase": "",
+"rodada": "28. kolo",
+"data": "1993-05-30",
+"mandante": "Osijek",
+"gm": 1,
+"gv": 1,
+"visitante": "Pazinka"
+},
+{
+"fase": "",
+"rodada": "28. kolo",
+"data": "1993-05-30",
+"mandante": "Hajduk",
+"gm": 2,
+"gv": 1,
+"visitante": "Croatia"
+},
+{
+"fase": "",
+"rodada": "28. kolo",
+"data": "1993-05-30",
+"mandante": "Dubrovnik",
+"gm": 2,
+"gv": 0,
+"visitante": "Varteks"
+},
+{
+"fase": "",
+"rodada": "28. kolo",
+"data": "1993-05-30",
+"mandante": "Segesta",
+"gm": 0,
+"gv": 2,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "29. kolo",
+"data": "1993-06-06",
+"mandante": "Belišće",
+"gm": 0,
+"gv": 0,
+"visitante": "Segesta"
+},
+{
+"fase": "",
+"rodada": "29. kolo",
+"data": "1993-06-06",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 4,
+"visitante": "Zagreb"
+},
+{
+"fase": "",
+"rodada": "29. kolo",
+"data": "1993-06-06",
+"mandante": "Šibenik",
+"gm": 0,
+"gv": 1,
+"visitante": "Istra"
+},
+{
+"fase": "",
+"rodada": "29. kolo",
+"data": "1993-06-06",
+"mandante": "Cibalia",
+"gm": 2,
+"gv": 3,
+"visitante": "Radnik"
+},
+{
+"fase": "",
+"rodada": "29. kolo",
+"data": "1993-06-06",
+"mandante": "Inker",
+"gm": 0,
+"gv": 0,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "29. kolo",
+"data": "1993-06-06",
+"mandante": "Pazinka",
+"gm": 0,
+"gv": 0,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "29. kolo",
+"data": "1993-06-06",
+"mandante": "Croatia",
+"gm": 3,
+"gv": 1,
+"visitante": "Dubrovnik"
+},
+{
+"fase": "",
+"rodada": "29. kolo",
+"data": "1993-06-06",
+"mandante": "Varteks",
+"gm": 0,
+"gv": 1,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "30. kolo",
+"data": "1993-06-12",
+"mandante": "Zagreb",
+"gm": 0,
+"gv": 0,
+"visitante": "Belišće"
+},
+{
+"fase": "",
+"rodada": "30. kolo",
+"data": "1993-06-12",
+"mandante": "Istra",
+"gm": 5,
+"gv": 2,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "30. kolo",
+"data": "1993-06-12",
+"mandante": "Radnik",
+"gm": 3,
+"gv": 0,
+"visitante": "Šibenik"
+},
+{
+"fase": "",
+"rodada": "30. kolo",
+"data": "1993-06-12",
+"mandante": "Osijek",
+"gm": 2,
+"gv": 0,
+"visitante": "Cibalia"
+},
+{
+"fase": "",
+"rodada": "30. kolo",
+"data": "1993-06-12",
+"mandante": "Hajduk",
+"gm": 1,
+"gv": 0,
+"visitante": "Inker"
+},
+{
+"fase": "",
+"rodada": "30. kolo",
+"data": "1993-06-12",
+"mandante": "Dubrovnik",
+"gm": 1,
+"gv": 0,
+"visitante": "Pazinka"
+},
+{
+"fase": "",
+"rodada": "30. kolo",
+"data": "1993-06-12",
+"mandante": "Rijeka",
+"gm": 2,
+"gv": 1,
+"visitante": "Croatia"
+},
+{
+"fase": "",
+"rodada": "30. kolo",
+"data": "1993-06-12",
+"mandante": "Segesta",
+"gm": 3,
+"gv": 0,
+"visitante": "Varteks"
+}
+],
+"tabelas": [
+{
+"fase": "",
+"linhas": [
+{
+"posicao": "1",
+"clube": "CROATIA",
+"jogos": 30,
+"vitorias": 21,
+"empates": 7,
+"derrotas": 2,
+"gols_pro": 84,
+"gols_contra": 27,
+"pontos": 49
+},
+{
+"posicao": "2",
+"clube": "HAJDUK",
+"jogos": 30,
+"vitorias": 16,
+"empates": 10,
+"derrotas": 4,
+"gols_pro": 53,
+"gols_contra": 27,
+"pontos": 42
+},
+{
+"posicao": "3",
+"clube": "ZAGREB",
+"jogos": 30,
+"vitorias": 15,
+"empates": 10,
+"derrotas": 5,
+"gols_pro": 50,
+"gols_contra": 27,
+"pontos": 40
+},
+{
+"posicao": "4",
+"clube": "RIJEKA",
+"jogos": 30,
+"vitorias": 14,
+"empates": 11,
+"derrotas": 5,
+"gols_pro": 41,
+"gols_contra": 24,
+"pontos": 39
+},
+{
+"posicao": "5",
+"clube": "CIBALIA",
+"jogos": 30,
+"vitorias": 11,
+"empates": 9,
+"derrotas": 10,
+"gols_pro": 31,
+"gols_contra": 30,
+"pontos": 31
+},
+{
+"posicao": "6",
+"clube": "OSIJEK",
+"jogos": 30,
+"vitorias": 11,
+"empates": 7,
+"derrotas": 12,
+"gols_pro": 40,
+"gols_contra": 42,
+"pontos": 29
+},
+{
+"posicao": "7",
+"clube": "VARTEKS",
+"jogos": 30,
+"vitorias": 10,
+"empates": 9,
+"derrotas": 11,
+"gols_pro": 38,
+"gols_contra": 47,
+"pontos": 29
+},
+{
+"posicao": "8",
+"clube": "ISTRA",
+"jogos": 30,
+"vitorias": 12,
+"empates": 4,
+"derrotas": 14,
+"gols_pro": 32,
+"gols_contra": 35,
+"pontos": 28
+},
+{
+"posicao": "9",
+"clube": "INKER",
+"jogos": 30,
+"vitorias": 9,
+"empates": 9,
+"derrotas": 12,
+"gols_pro": 35,
+"gols_contra": 31,
+"pontos": 27
+},
+{
+"posicao": "10",
+"clube": "SEGESTA",
+"jogos": 30,
+"vitorias": 10,
+"empates": 5,
+"derrotas": 15,
+"gols_pro": 31,
+"gols_contra": 44,
+"pontos": 25
+},
+{
+"posicao": "11",
+"clube": "PAZINKA",
+"jogos": 30,
+"vitorias": 7,
+"empates": 11,
+"derrotas": 12,
+"gols_pro": 20,
+"gols_contra": 28,
+"pontos": 25
+},
+{
+"posicao": "12",
+"clube": "ZADAR",
+"jogos": 30,
+"vitorias": 9,
+"empates": 7,
+"derrotas": 14,
+"gols_pro": 30,
+"gols_contra": 48,
+"pontos": 25
+},
+{
+"posicao": "13",
+"clube": "RADNIK",
+"jogos": 30,
+"vitorias": 9,
+"empates": 7,
+"derrotas": 14,
+"gols_pro": 30,
+"gols_contra": 52,
+"pontos": 25
+},
+{
+"posicao": "14",
+"clube": "DUBROVNIK",
+"jogos": 30,
+"vitorias": 9,
+"empates": 7,
+"derrotas": 14,
+"gols_pro": 24,
+"gols_contra": 37,
+"pontos": 25
+},
+{
+"posicao": "15",
+"clube": "BELIŠĆE",
+"jogos": 30,
+"vitorias": 8,
+"empates": 9,
+"derrotas": 13,
+"gols_pro": 34,
+"gols_contra": 50,
+"pontos": 25
+},
+{
+"posicao": "16",
+"clube": "ŠIBENIK",
+"jogos": 30,
+"vitorias": 4,
+"empates": 8,
+"derrotas": 18,
+"gols_pro": 21,
+"gols_contra": 45,
+"pontos": 16
+}
+]
+}
+]
+}

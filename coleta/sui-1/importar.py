@@ -56,6 +56,8 @@ ORDEM_FASES = {"Fase regional": 0, "Grupos": 0, "Liga": 0, "Fase regular": 0, "G
                "Grupo do título": 4, "Grupo intermediário": 5,
                "Grupo de rebaixamento": 6, "Desempate": 7, "Quartas de final": 7, "Semifinal": 8, "Final": 9, "Desempate da final": 10,
                "Play-off europeu": 11, "Play-off de rebaixamento": 12}
+_GDL_1955 = ("o ogol (e o transfermarkt) dá 22/05/1955, o dia da 24ª rodada; jogado em 05/06/1955 (Gazette de Lausanne, "
+             "23/05/1955 e 06/06/1955, p. 6)")
 # jogo do ogol com data ou placar errados, pelo código: id -> (data, gols, gols, motivo)
 CORRIGE_OGOL: dict[str, tuple] = {
     "445008": ("2009-03-11", 1, 0, "o ogol repete o Aarau 0-3 Grasshopper de 28/02/2009 com outro código; o jogo da 18ª "
@@ -65,11 +67,18 @@ CORRIGE_OGOL: dict[str, tuple] = {
     "180776": ("2005-04-06", 4, 0, "o ogol dá 02/03/2005, a data marcada; adiado para 06/04/2005 (RSSSF e transfermarkt)"),
     "180778": ("2005-04-06", 0, 1, "o ogol dá 02/03/2005, a data marcada; adiado para 06/04/2005 (RSSSF e transfermarkt)"),
     "3578763": ("2014-10-05", 3, 1, "o ogol dá 01/03/2015, a data do jogo da 22ª rodada; 05/10/2014 pelo transfermarkt"),
+    # SUI1-004: 1954/55, 25ª rodada. O ogol e o transfermarkt dão 22/05/1955, o dia da 24ª rodada (os 8 clubes com dois
+    # jogos no dia); a Gazette de Lausanne de 23/05/1955 (p. 6) traz só os 7 jogos da 24ª, e a de 06/06/1955 (p. 6), estes
+    # 4 jogos no domingo 05/06/1955, com o mesmo placar (data/coleta/sui-1/jornais/)
+    "11484888": ("1955-06-05", 2, 0, _GDL_1955),
+    "11484890": ("1955-06-05", 0, 1, _GDL_1955),
+    "11484887": ("1955-06-05", 2, 2, _GDL_1955),
+    "11484889": ("1955-06-05", 5, 2, _GDL_1955),
 }
 # rodada inteira com a data da rodada anterior no ogol e no transfermarkt (dois jogos de cada clube no mesmo dia; SUI1-004):
 # (temporada, rodada do ogol, data do ogol) -> data da rodada, pelo jogo do Basel nas páginas "FC Basel season" da
 # en.wikipedia (Basler Fussballarchiv). Os outros jogos da rodada ficam com a mesma data, como provável. 1954/55 (rodada 25,
-# 22/05/1955) fica: o Basel não joga nela
+# 22/05/1955; o Basel não joga nela) vai pelo jornal, em CORRIGE_OGOL
 DATA_RODADA: dict[tuple, str] = {
     ("1952/53", "R13", "1952-12-14"): "1952-12-21", ("1952/53", "R23", "1953-05-10"): "1953-05-16",
     ("1953/54", "R18", "1953-12-27"): "1954-02-21", ("1958/59", "R11", "1958-11-23"): "1958-12-07",
@@ -247,6 +256,7 @@ def carregar_ogol(t: str) -> list[dict]:
             raise SystemExit(f"{t}: clube do ogol sem cadastro: {o['mandante']} ({o['mandante_id']}) x "
                              f"{o['visitante']} ({o['visitante_id']})")
         corr = CORRIGE_OGOL.get(str(o["id"]))
+        so_data = bool(corr) and (o["gols_mandante"], o["gols_visitante"]) == (corr[1], corr[2])
         if corr:
             o = dict(o, data=corr[0], gols_mandante=corr[1], gols_visitante=corr[2])
         rod_d = DATA_RODADA.get((t, o["fase"], o["data"]))
@@ -261,7 +271,7 @@ def carregar_ogol(t: str) -> list[dict]:
         res.append({"data": o["data"], "hora": o.get("hora") or None, "m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"],
                     "gm": o["gols_mandante"], "gv": o["gols_visitante"], "rodada": int(r.group(1)) if r else None,
                     "fonte": "ogol", "fonte_id": f"ogol:{o['id']}", "ogol": o, "fase": "Liga", "grupo": None,
-                    "especial": None, "obs": (f"{'data corrigida' if rod_d else 'data e placar corrigidos'}: {corr[3]}" if corr else None), "pen": None,
+                    "especial": None, "obs": (f"{'data corrigida' if rod_d or so_data else 'data e placar corrigidos'}: {corr[3]}" if corr else None), "pen": None,
                     "regular": bool(r) or not (o["fase"] or ""),
                     "fase_fixa": "Desempate da final" if o["fase"] == "F" else None})
     return res

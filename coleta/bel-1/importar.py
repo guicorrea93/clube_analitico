@@ -1108,6 +1108,24 @@ TROCA_ARTILHEIRO = {
 }
 
 
+# BEL1-005: gols do artilheiro onde a RSSSF e a lista da Wikipédia en divergem, conferidos numa 3ª fonte; vale a contagem
+# oficial da liga (D-17), que desde os play-offs (2009/10) é a da temporada inteira: ano -> (gols, motivo)
+_PO = ("a contagem oficial da Pro League é a da temporada inteira, com os play-offs (D-17; artigo en da temporada 2021–22: "
+       "\"the official statistics were calculated after the play-offs\")")
+GOLS_ARTILHEIRO = {
+    1946: (39, "Wikipédias fr (\"Championnat de Belgique de football 1946-1947\", pela lista da Belgium Soccer History) e nl "
+               "(\"Eerste klasse 1946-47\") dão 39, como a lista en; a RSSSF dá 38"),
+    1962: (24, "Wikipédias fr (\"Championnat de Belgique de football 1962-1963\", Belgium Soccer History) e nl (\"Eerste klasse "
+               "1962-63\", pela lista de artilheiros da KBVB) dão 24, como a RSSSF; a lista en dá 29"),
+    2015: (22, f"{_PO}; o artigo en da temporada dá 22 no quadro (sport.be), como a lista en; a RSSSF dá 20, a contagem da "
+               "fase regular"),
+    2021: (26, f"{_PO}; a Pro League (Pro League Awards, 25/05/2022) dá 26, como a lista en; a RSSSF dá 25, a contagem da "
+               "fase regular"),
+    2022: (27, f"{_PO}; o artigo en da temporada dá 27 pelo ranking \"goalsoverall\" da Pro League, como a RSSSF; a lista en "
+               "dá 24, a contagem da fase regular"),
+}
+
+
 def artilheiros_wiki() -> dict[int, list[dict]]:
     """Wikipédia en, "Belgian Pro League top scorers": uma linha por artilheiro (temporada, {{sortname|Nome|Sobrenome}},
     nacionalidade, clube, gols ou "?"); o empatado vem em outra linha, com a mesma temporada."""
@@ -1134,7 +1152,8 @@ def artilheiros_wiki() -> dict[int, list[dict]]:
 
 def juntar_artilheiros_wiki(res: list[dict], ocorr) -> None:
     """BEL1-005: a lista da Wikipédia completa as temporadas que a RSSSF não tem (antes de 1945/46, 1976/77, 2014/15) e
-    dá a grafia dos nomes; quando os gols divergem fica a RSSSF (a Wikipédia conta, em parte, os gols dos play-offs)."""
+    dá a grafia dos nomes; quando os gols divergem fica a RSSSF (a Wikipédia conta, em parte, os gols dos play-offs), salvo
+    nas temporadas conferidas numa 3ª fonte (GOLS_ARTILHEIRO)."""
     wk = artilheiros_wiki()
     def chave(n: str) -> str:
         return unicodedata.normalize("NFKD", n).encode("ascii", "ignore").decode().lower().split()[-1][:5]
@@ -1168,7 +1187,14 @@ def juntar_artilheiros_wiki(res: list[dict], ocorr) -> None:
                 continue
             r["jogador"] = x["jogador"]
             r["fonte"] += f" + {FONTE_WIKI_ART}"
-            if x["gols"] is not None and x["gols"] != r["gols"]:
+            if ano in GOLS_ARTILHEIRO:
+                gols, motivo = GOLS_ARTILHEIRO[ano]
+                ocorr[ano].append(f"gols do artilheiro {r['jogador']}: RSSSF {r['gols']}, Wikipédia (lista) {x['gols']}; "
+                                  f"ficam {gols} — {motivo}")
+                if gols != r["gols"]:
+                    r["fonte"] += f"; {gols} gols: {motivo}"
+                r["gols"] = gols
+            elif x["gols"] is not None and x["gols"] != r["gols"]:
                 ocorr[ano].append(f"gols do artilheiro {r['jogador']}: RSSSF {r['gols']}, Wikipédia {x['gols']} (fica a RSSSF)")
         for x in lst:
             if x["jogador"] not in usados and any(r["temporada"] == T for r in res):

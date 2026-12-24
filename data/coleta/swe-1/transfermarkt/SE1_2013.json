@@ -1,0 +1,1922 @@
+[
+{
+"id": "2302370",
+"data": "2013-03-31",
+"gm": 0,
+"gv": 3,
+"m": "BK Häcken",
+"v": "IFK Göteborg"
+},
+{
+"id": "2302371",
+"data": "2013-03-31",
+"gm": 3,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2302372",
+"data": "2013-03-31",
+"gm": 0,
+"gv": 3,
+"m": "Syrianska FC",
+"v": "Kalmar FF"
+},
+{
+"id": "2302373",
+"data": "2013-04-01",
+"gm": 1,
+"gv": 2,
+"m": "Mjällby AIF",
+"v": "IFK Norrköping"
+},
+{
+"id": "2302374",
+"data": "2013-04-01",
+"gm": 1,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Halmstads BK"
+},
+{
+"id": "2302375",
+"data": "2013-04-01",
+"gm": 1,
+"gv": 0,
+"m": "Gefle IF",
+"v": "Åtvidabergs FF"
+},
+{
+"id": "2302376",
+"data": "2013-04-01",
+"gm": 2,
+"gv": 2,
+"m": "IF Brommapojkarna",
+"v": "Östers IF"
+},
+{
+"id": "2302377",
+"data": "2013-04-01",
+"gm": 2,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "AIK"
+},
+{
+"id": "2295383",
+"data": "2013-04-05",
+"gm": 1,
+"gv": 3,
+"m": "Åtvidabergs FF",
+"v": "Malmö FF"
+},
+{
+"id": "2295310",
+"data": "2013-04-07",
+"gm": 2,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "2295335",
+"data": "2013-04-07",
+"gm": 0,
+"gv": 0,
+"m": "AIK",
+"v": "Syrianska FC"
+},
+{
+"id": "2295162",
+"data": "2013-04-07",
+"gm": 1,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "IF Elfsborg"
+},
+{
+"id": "2295166",
+"data": "2013-04-07",
+"gm": 0,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "BK Häcken"
+},
+{
+"id": "2295160",
+"data": "2013-04-08",
+"gm": 2,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "Gefle IF"
+},
+{
+"id": "2295384",
+"data": "2013-04-08",
+"gm": 0,
+"gv": 3,
+"m": "Djurgårdens IF",
+"v": "Mjällby AIF"
+},
+{
+"id": "2295163",
+"data": "2013-04-08",
+"gm": 1,
+"gv": 1,
+"m": "Östers IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2295164",
+"data": "2013-04-12",
+"gm": 1,
+"gv": 0,
+"m": "IF Brommapojkarna",
+"v": "IFK Norrköping"
+},
+{
+"id": "2295311",
+"data": "2013-04-13",
+"gm": 0,
+"gv": 1,
+"m": "Syrianska FC",
+"v": "Östers IF"
+},
+{
+"id": "2295165",
+"data": "2013-04-14",
+"gm": 1,
+"gv": 0,
+"m": "Åtvidabergs FF",
+"v": "AIK"
+},
+{
+"id": "2295167",
+"data": "2013-04-14",
+"gm": 1,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Kalmar FF"
+},
+{
+"id": "2295161",
+"data": "2013-04-14",
+"gm": 2,
+"gv": 0,
+"m": "Gefle IF",
+"v": "Halmstads BK"
+},
+{
+"id": "2295334",
+"data": "2013-04-14",
+"gm": 4,
+"gv": 0,
+"m": "BK Häcken",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2295286",
+"data": "2013-04-15",
+"gm": 1,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "Mjällby AIF"
+},
+{
+"id": "2295277",
+"data": "2013-04-15",
+"gm": 0,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "IFK Göteborg"
+},
+{
+"id": "2295250",
+"data": "2013-04-17",
+"gm": 0,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "Åtvidabergs FF"
+},
+{
+"id": "2295278",
+"data": "2013-04-17",
+"gm": 2,
+"gv": 0,
+"m": "Östers IF",
+"v": "BK Häcken"
+},
+{
+"id": "2295238",
+"data": "2013-04-17",
+"gm": 0,
+"gv": 1,
+"m": "AIK",
+"v": "Malmö FF"
+},
+{
+"id": "2295242",
+"data": "2013-04-18",
+"gm": 1,
+"gv": 0,
+"m": "Mjällby AIF",
+"v": "Gefle IF"
+},
+{
+"id": "2295251",
+"data": "2013-04-18",
+"gm": 1,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "2295252",
+"data": "2013-04-18",
+"gm": 2,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Syrianska FC"
+},
+{
+"id": "2295385",
+"data": "2013-04-18",
+"gm": 1,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "IF Elfsborg"
+},
+{
+"id": "2295253",
+"data": "2013-04-18",
+"gm": 1,
+"gv": 4,
+"m": "IFK Norrköping",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2295243",
+"data": "2013-04-21",
+"gm": 1,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "Kalmar FF"
+},
+{
+"id": "2295254",
+"data": "2013-04-21",
+"gm": 1,
+"gv": 2,
+"m": "Åtvidabergs FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "2295244",
+"data": "2013-04-21",
+"gm": 2,
+"gv": 0,
+"m": "BK Häcken",
+"v": "Mjällby AIF"
+},
+{
+"id": "2295326",
+"data": "2013-04-21",
+"gm": 0,
+"gv": 2,
+"m": "IF Brommapojkarna",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2295227",
+"data": "2013-04-22",
+"gm": 2,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Östers IF"
+},
+{
+"id": "2295359",
+"data": "2013-04-22",
+"gm": 3,
+"gv": 1,
+"m": "Syrianska FC",
+"v": "IFK Norrköping"
+},
+{
+"id": "2295360",
+"data": "2013-04-22",
+"gm": 1,
+"gv": 2,
+"m": "Gefle IF",
+"v": "AIK"
+},
+{
+"id": "2295336",
+"data": "2013-04-22",
+"gm": 2,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2295312",
+"data": "2013-04-25",
+"gm": 1,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Malmö FF"
+},
+{
+"id": "2295370",
+"data": "2013-04-26",
+"gm": 4,
+"gv": 2,
+"m": "IFK Norrköping",
+"v": "BK Häcken"
+},
+{
+"id": "2295255",
+"data": "2013-04-27",
+"gm": 0,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "Åtvidabergs FF"
+},
+{
+"id": "2295294",
+"data": "2013-04-27",
+"gm": 0,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "Syrianska FC"
+},
+{
+"id": "2295295",
+"data": "2013-04-27",
+"gm": 5,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "Gefle IF"
+},
+{
+"id": "2295259",
+"data": "2013-04-28",
+"gm": 3,
+"gv": 3,
+"m": "AIK",
+"v": "Halmstads BK"
+},
+{
+"id": "2295345",
+"data": "2013-04-28",
+"gm": 4,
+"gv": 2,
+"m": "Mjällby AIF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "2295346",
+"data": "2013-04-28",
+"gm": 1,
+"gv": 3,
+"m": "Östers IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "2295327",
+"data": "2013-05-03",
+"gm": 1,
+"gv": 1,
+"m": "Malmö FF",
+"v": "IFK Norrköping"
+},
+{
+"id": "2295296",
+"data": "2013-05-04",
+"gm": 5,
+"gv": 1,
+"m": "Åtvidabergs FF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2295256",
+"data": "2013-05-05",
+"gm": 2,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Mjällby AIF"
+},
+{
+"id": "2295262",
+"data": "2013-05-05",
+"gm": 1,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "Östers IF"
+},
+{
+"id": "2295260",
+"data": "2013-05-05",
+"gm": 0,
+"gv": 1,
+"m": "Syrianska FC",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2295239",
+"data": "2013-05-06",
+"gm": 1,
+"gv": 1,
+"m": "Gefle IF",
+"v": "Kalmar FF"
+},
+{
+"id": "2295337",
+"data": "2013-05-06",
+"gm": 1,
+"gv": 0,
+"m": "BK Häcken",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "2295245",
+"data": "2013-05-06",
+"gm": 3,
+"gv": 1,
+"m": "AIK",
+"v": "IFK Göteborg"
+},
+{
+"id": "2295246",
+"data": "2013-05-10",
+"gm": 1,
+"gv": 2,
+"m": "IFK Norrköping",
+"v": "IF Elfsborg"
+},
+{
+"id": "2295228",
+"data": "2013-05-11",
+"gm": 1,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Halmstads BK"
+},
+{
+"id": "2295229",
+"data": "2013-05-12",
+"gm": 2,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "AIK"
+},
+{
+"id": "2295358",
+"data": "2013-05-12",
+"gm": 4,
+"gv": 1,
+"m": "Mjällby AIF",
+"v": "Syrianska FC"
+},
+{
+"id": "2295230",
+"data": "2013-05-12",
+"gm": 3,
+"gv": 2,
+"m": "Djurgårdens IF",
+"v": "Malmö FF"
+},
+{
+"id": "2295231",
+"data": "2013-05-13",
+"gm": 0,
+"gv": 1,
+"m": "Östers IF",
+"v": "Åtvidabergs FF"
+},
+{
+"id": "2295355",
+"data": "2013-05-13",
+"gm": 4,
+"gv": 1,
+"m": "IF Brommapojkarna",
+"v": "Gefle IF"
+},
+{
+"id": "2295361",
+"data": "2013-05-13",
+"gm": 5,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "BK Häcken"
+},
+{
+"id": "2295287",
+"data": "2013-05-17",
+"gm": 2,
+"gv": 2,
+"m": "Mjällby AIF",
+"v": "Malmö FF"
+},
+{
+"id": "2295386",
+"data": "2013-05-18",
+"gm": 1,
+"gv": 1,
+"m": "IF Brommapojkarna",
+"v": "Syrianska FC"
+},
+{
+"id": "2295347",
+"data": "2013-05-19",
+"gm": 2,
+"gv": 3,
+"m": "Östers IF",
+"v": "AIK"
+},
+{
+"id": "2295387",
+"data": "2013-05-19",
+"gm": 2,
+"gv": 2,
+"m": "BK Häcken",
+"v": "Gefle IF"
+},
+{
+"id": "2295215",
+"data": "2013-05-19",
+"gm": 1,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Halmstads BK"
+},
+{
+"id": "2295216",
+"data": "2013-05-19",
+"gm": 2,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Kalmar FF"
+},
+{
+"id": "2295279",
+"data": "2013-05-19",
+"gm": 2,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "Åtvidabergs FF"
+},
+{
+"id": "2295328",
+"data": "2013-05-20",
+"gm": 2,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "2295232",
+"data": "2013-05-22",
+"gm": 1,
+"gv": 1,
+"m": "Gefle IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "2295240",
+"data": "2013-05-22",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2295233",
+"data": "2013-05-23",
+"gm": 1,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "IFK Norrköping"
+},
+{
+"id": "2295237",
+"data": "2013-05-23",
+"gm": 6,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "2295371",
+"data": "2013-05-23",
+"gm": 3,
+"gv": 0,
+"m": "Åtvidabergs FF",
+"v": "Mjällby AIF"
+},
+{
+"id": "2295372",
+"data": "2013-05-23",
+"gm": 0,
+"gv": 3,
+"m": "Syrianska FC",
+"v": "BK Häcken"
+},
+{
+"id": "2295241",
+"data": "2013-05-23",
+"gm": 3,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "Östers IF"
+},
+{
+"id": "2295217",
+"data": "2013-05-29",
+"gm": 1,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2295313",
+"data": "2013-05-28",
+"gm": 2,
+"gv": 2,
+"m": "Syrianska FC",
+"v": "Gefle IF"
+},
+{
+"id": "2295234",
+"data": "2013-05-30",
+"gm": 1,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Kalmar FF"
+},
+{
+"id": "2295362",
+"data": "2013-05-30",
+"gm": 0,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "AIK"
+},
+{
+"id": "2295356",
+"data": "2013-05-31",
+"gm": 2,
+"gv": 0,
+"m": "Östers IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "2295338",
+"data": "2013-06-01",
+"gm": 1,
+"gv": 3,
+"m": "IF Brommapojkarna",
+"v": "Malmö FF"
+},
+{
+"id": "2295235",
+"data": "2013-06-01",
+"gm": 0,
+"gv": 1,
+"m": "BK Häcken",
+"v": "IF Elfsborg"
+},
+{
+"id": "2295288",
+"data": "2013-06-01",
+"gm": 3,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Åtvidabergs FF"
+},
+{
+"id": "2295329",
+"data": "2013-06-01",
+"gm": 5,
+"gv": 1,
+"m": "Mjällby AIF",
+"v": "Halmstads BK"
+},
+{
+"id": "2295191",
+"data": "2013-06-15",
+"gm": 0,
+"gv": 0,
+"m": "Gefle IF",
+"v": "Östers IF"
+},
+{
+"id": "2295236",
+"data": "2013-06-17",
+"gm": 2,
+"gv": 2,
+"m": "Kalmar FF",
+"v": "IFK Norrköping"
+},
+{
+"id": "2295190",
+"data": "2013-06-17",
+"gm": 0,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2295314",
+"data": "2013-06-27",
+"gm": 1,
+"gv": 3,
+"m": "Malmö FF",
+"v": "BK Häcken"
+},
+{
+"id": "2295364",
+"data": "2013-06-30",
+"gm": 5,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Syrianska FC"
+},
+{
+"id": "2295192",
+"data": "2013-07-01",
+"gm": 4,
+"gv": 1,
+"m": "Åtvidabergs FF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "2295363",
+"data": "2013-07-01",
+"gm": 0,
+"gv": 0,
+"m": "AIK",
+"v": "Mjällby AIF"
+},
+{
+"id": "2295339",
+"data": "2013-07-24",
+"gm": 0,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2295193",
+"data": "2013-06-19",
+"gm": 1,
+"gv": 1,
+"m": "IF Brommapojkarna",
+"v": "Halmstads BK"
+},
+{
+"id": "2295365",
+"data": "2013-06-19",
+"gm": 0,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Gefle IF"
+},
+{
+"id": "2295379",
+"data": "2013-06-19",
+"gm": 0,
+"gv": 2,
+"m": "BK Häcken",
+"v": "Åtvidabergs FF"
+},
+{
+"id": "2295203",
+"data": "2013-06-20",
+"gm": 0,
+"gv": 2,
+"m": "Mjällby AIF",
+"v": "Kalmar FF"
+},
+{
+"id": "2295389",
+"data": "2013-06-20",
+"gm": 2,
+"gv": 3,
+"m": "Syrianska FC",
+"v": "Malmö FF"
+},
+{
+"id": "2295322",
+"data": "2013-06-20",
+"gm": 1,
+"gv": 2,
+"m": "IFK Norrköping",
+"v": "IFK Göteborg"
+},
+{
+"id": "2295388",
+"data": "2013-06-27",
+"gm": 1,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "AIK"
+},
+{
+"id": "2295202",
+"data": "2013-06-30",
+"gm": 2,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Östers IF"
+},
+{
+"id": "2295185",
+"data": "2013-06-23",
+"gm": 1,
+"gv": 0,
+"m": "Åtvidabergs FF",
+"v": "Syrianska FC"
+},
+{
+"id": "2295224",
+"data": "2013-06-23",
+"gm": 0,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "BK Häcken"
+},
+{
+"id": "2295357",
+"data": "2013-06-23",
+"gm": 1,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2295184",
+"data": "2013-06-24",
+"gm": 1,
+"gv": 1,
+"m": "Gefle IF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2295199",
+"data": "2013-06-24",
+"gm": 0,
+"gv": 2,
+"m": "Östers IF",
+"v": "IFK Norrköping"
+},
+{
+"id": "2295320",
+"data": "2013-06-24",
+"gm": 4,
+"gv": 0,
+"m": "AIK",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "2295340",
+"data": "2013-06-24",
+"gm": 4,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "Mjällby AIF"
+},
+{
+"id": "2295218",
+"data": "2013-06-24",
+"gm": 2,
+"gv": 1,
+"m": "Malmö FF",
+"v": "IF Elfsborg"
+},
+{
+"id": "2295187",
+"data": "2013-07-06",
+"gm": 0,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Åtvidabergs FF"
+},
+{
+"id": "2295194",
+"data": "2013-07-06",
+"gm": 1,
+"gv": 1,
+"m": "Mjällby AIF",
+"v": "Östers IF"
+},
+{
+"id": "2295366",
+"data": "2013-07-06",
+"gm": 0,
+"gv": 1,
+"m": "IF Brommapojkarna",
+"v": "Kalmar FF"
+},
+{
+"id": "2295196",
+"data": "2013-07-07",
+"gm": 3,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Gefle IF"
+},
+{
+"id": "2295186",
+"data": "2013-07-07",
+"gm": 2,
+"gv": 0,
+"m": "AIK",
+"v": "BK Häcken"
+},
+{
+"id": "2295323",
+"data": "2013-07-07",
+"gm": 1,
+"gv": 2,
+"m": "Syrianska FC",
+"v": "Halmstads BK"
+},
+{
+"id": "2295197",
+"data": "2013-07-08",
+"gm": 1,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "2295348",
+"data": "2013-08-22",
+"gm": 2,
+"gv": 3,
+"m": "IFK Norrköping",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2295207",
+"data": "2013-07-13",
+"gm": 2,
+"gv": 1,
+"m": "IF Brommapojkarna",
+"v": "IFK Göteborg"
+},
+{
+"id": "2295208",
+"data": "2013-07-13",
+"gm": 0,
+"gv": 1,
+"m": "BK Häcken",
+"v": "Kalmar FF"
+},
+{
+"id": "2295382",
+"data": "2013-07-13",
+"gm": 2,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "Halmstads BK"
+},
+{
+"id": "2295195",
+"data": "2013-07-14",
+"gm": 2,
+"gv": 2,
+"m": "Gefle IF",
+"v": "IFK Norrköping"
+},
+{
+"id": "2295206",
+"data": "2013-07-14",
+"gm": 2,
+"gv": 0,
+"m": "Mjällby AIF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2295209",
+"data": "2013-07-14",
+"gm": 4,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Åtvidabergs FF"
+},
+{
+"id": "2295324",
+"data": "2013-07-14",
+"gm": 1,
+"gv": 2,
+"m": "Syrianska FC",
+"v": "AIK"
+},
+{
+"id": "2295219",
+"data": "2013-07-15",
+"gm": 3,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Östers IF"
+},
+{
+"id": "2295220",
+"data": "2013-07-21",
+"gm": 1,
+"gv": 2,
+"m": "Djurgårdens IF",
+"v": "IFK Norrköping"
+},
+{
+"id": "2295374",
+"data": "2013-07-22",
+"gm": 2,
+"gv": 3,
+"m": "BK Häcken",
+"v": "AIK"
+},
+{
+"id": "2295225",
+"data": "2013-07-27",
+"gm": 1,
+"gv": 1,
+"m": "Åtvidabergs FF",
+"v": "IF Elfsborg"
+},
+{
+"id": "2295330",
+"data": "2013-07-27",
+"gm": 2,
+"gv": 2,
+"m": "Kalmar FF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "2295373",
+"data": "2013-07-27",
+"gm": 1,
+"gv": 1,
+"m": "Östers IF",
+"v": "Mjällby AIF"
+},
+{
+"id": "2295210",
+"data": "2013-07-28",
+"gm": 2,
+"gv": 0,
+"m": "Gefle IF",
+"v": "Malmö FF"
+},
+{
+"id": "2295226",
+"data": "2013-07-28",
+"gm": 2,
+"gv": 4,
+"m": "IFK Göteborg",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2295390",
+"data": "2013-07-29",
+"gm": 1,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "Syrianska FC"
+},
+{
+"id": "2295211",
+"data": "2013-08-03",
+"gm": 1,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "Syrianska FC"
+},
+{
+"id": "2295341",
+"data": "2013-08-03",
+"gm": 0,
+"gv": 0,
+"m": "Östers IF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "2295264",
+"data": "2013-08-03",
+"gm": 2,
+"gv": 1,
+"m": "AIK",
+"v": "IF Elfsborg"
+},
+{
+"id": "2295200",
+"data": "2013-08-04",
+"gm": 1,
+"gv": 1,
+"m": "Åtvidabergs FF",
+"v": "Gefle IF"
+},
+{
+"id": "2295380",
+"data": "2013-08-04",
+"gm": 1,
+"gv": 3,
+"m": "Halmstads BK",
+"v": "Malmö FF"
+},
+{
+"id": "2295204",
+"data": "2013-08-04",
+"gm": 3,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "BK Häcken"
+},
+{
+"id": "2295221",
+"data": "2013-08-05",
+"gm": 3,
+"gv": 2,
+"m": "IFK Norrköping",
+"v": "Mjällby AIF"
+},
+{
+"id": "2295263",
+"data": "2013-08-05",
+"gm": 2,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2295212",
+"data": "2013-08-10",
+"gm": 3,
+"gv": 0,
+"m": "IF Brommapojkarna",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2295213",
+"data": "2013-08-10",
+"gm": 0,
+"gv": 1,
+"m": "Åtvidabergs FF",
+"v": "Halmstads BK"
+},
+{
+"id": "2295391",
+"data": "2013-08-10",
+"gm": 1,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Kalmar FF"
+},
+{
+"id": "2295198",
+"data": "2013-08-11",
+"gm": 0,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "IFK Norrköping"
+},
+{
+"id": "2295201",
+"data": "2013-08-11",
+"gm": 2,
+"gv": 1,
+"m": "Gefle IF",
+"v": "Mjällby AIF"
+},
+{
+"id": "2295325",
+"data": "2013-08-11",
+"gm": 0,
+"gv": 2,
+"m": "Syrianska FC",
+"v": "IFK Göteborg"
+},
+{
+"id": "2295214",
+"data": "2013-08-11",
+"gm": 0,
+"gv": 2,
+"m": "BK Häcken",
+"v": "Östers IF"
+},
+{
+"id": "2295222",
+"data": "2013-08-11",
+"gm": 1,
+"gv": 0,
+"m": "Malmö FF",
+"v": "AIK"
+},
+{
+"id": "2295247",
+"data": "2013-08-16",
+"gm": 1,
+"gv": 0,
+"m": "Östers IF",
+"v": "Syrianska FC"
+},
+{
+"id": "2295175",
+"data": "2013-08-17",
+"gm": 3,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "IF Elfsborg"
+},
+{
+"id": "2295205",
+"data": "2013-08-17",
+"gm": 2,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "2295248",
+"data": "2013-08-18",
+"gm": 2,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "Gefle IF"
+},
+{
+"id": "2295315",
+"data": "2013-08-18",
+"gm": 1,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "BK Häcken"
+},
+{
+"id": "2295174",
+"data": "2013-08-18",
+"gm": 1,
+"gv": 4,
+"m": "Kalmar FF",
+"v": "Malmö FF"
+},
+{
+"id": "2295223",
+"data": "2013-08-19",
+"gm": 3,
+"gv": 2,
+"m": "AIK",
+"v": "Åtvidabergs FF"
+},
+{
+"id": "2295257",
+"data": "2013-08-19",
+"gm": 4,
+"gv": 3,
+"m": "Mjällby AIF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2295178",
+"data": "2013-08-25",
+"gm": 2,
+"gv": 4,
+"m": "IF Elfsborg",
+"v": "Östers IF"
+},
+{
+"id": "2295181",
+"data": "2013-08-25",
+"gm": 1,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "AIK"
+},
+{
+"id": "2295258",
+"data": "2013-08-25",
+"gm": 1,
+"gv": 2,
+"m": "Gefle IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2295179",
+"data": "2013-08-25",
+"gm": 3,
+"gv": 1,
+"m": "Malmö FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "2295180",
+"data": "2013-08-26",
+"gm": 0,
+"gv": 0,
+"m": "Åtvidabergs FF",
+"v": "Kalmar FF"
+},
+{
+"id": "2295349",
+"data": "2013-08-26",
+"gm": 2,
+"gv": 0,
+"m": "IF Brommapojkarna",
+"v": "Mjällby AIF"
+},
+{
+"id": "2295381",
+"data": "2013-08-26",
+"gm": 1,
+"gv": 0,
+"m": "BK Häcken",
+"v": "IFK Norrköping"
+},
+{
+"id": "2295176",
+"data": "2013-08-26",
+"gm": 1,
+"gv": 3,
+"m": "Syrianska FC",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2295172",
+"data": "2013-08-30",
+"gm": 4,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "2295170",
+"data": "2013-08-31",
+"gm": 3,
+"gv": 0,
+"m": "AIK",
+"v": "Gefle IF"
+},
+{
+"id": "2295169",
+"data": "2013-09-01",
+"gm": 1,
+"gv": 1,
+"m": "Östers IF",
+"v": "Malmö FF"
+},
+{
+"id": "2295249",
+"data": "2013-09-01",
+"gm": 3,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Åtvidabergs FF"
+},
+{
+"id": "2295342",
+"data": "2013-09-01",
+"gm": 6,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "Syrianska FC"
+},
+{
+"id": "2295168",
+"data": "2013-09-01",
+"gm": 1,
+"gv": 2,
+"m": "Djurgårdens IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "2295171",
+"data": "2013-09-01",
+"gm": 1,
+"gv": 1,
+"m": "Mjällby AIF",
+"v": "BK Häcken"
+},
+{
+"id": "2295177",
+"data": "2013-09-01",
+"gm": 1,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "Halmstads BK"
+},
+{
+"id": "2295350",
+"data": "2013-09-14",
+"gm": 4,
+"gv": 0,
+"m": "Åtvidabergs FF",
+"v": "Östers IF"
+},
+{
+"id": "2295351",
+"data": "2013-09-14",
+"gm": 1,
+"gv": 0,
+"m": "Gefle IF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "2295173",
+"data": "2013-09-15",
+"gm": 4,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "IFK Norrköping"
+},
+{
+"id": "2295182",
+"data": "2013-09-15",
+"gm": 0,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "IFK Göteborg"
+},
+{
+"id": "2295343",
+"data": "2013-09-15",
+"gm": 0,
+"gv": 0,
+"m": "AIK",
+"v": "Kalmar FF"
+},
+{
+"id": "2295188",
+"data": "2013-09-15",
+"gm": 1,
+"gv": 2,
+"m": "Syrianska FC",
+"v": "Mjällby AIF"
+},
+{
+"id": "2295321",
+"data": "2013-09-15",
+"gm": 3,
+"gv": 2,
+"m": "BK Häcken",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2295368",
+"data": "2013-09-16",
+"gm": 0,
+"gv": 2,
+"m": "Malmö FF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2295280",
+"data": "2013-09-20",
+"gm": 0,
+"gv": 1,
+"m": "Östers IF",
+"v": "Halmstads BK"
+},
+{
+"id": "2295281",
+"data": "2013-09-21",
+"gm": 0,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "Gefle IF"
+},
+{
+"id": "2295274",
+"data": "2013-09-22",
+"gm": 1,
+"gv": 0,
+"m": "IF Brommapojkarna",
+"v": "BK Häcken"
+},
+{
+"id": "2295375",
+"data": "2013-09-22",
+"gm": 2,
+"gv": 2,
+"m": "Mjällby AIF",
+"v": "IF Elfsborg"
+},
+{
+"id": "2295183",
+"data": "2013-09-22",
+"gm": 2,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Åtvidabergs FF"
+},
+{
+"id": "2295189",
+"data": "2013-09-22",
+"gm": 0,
+"gv": 2,
+"m": "IFK Norrköping",
+"v": "Malmö FF"
+},
+{
+"id": "2295316",
+"data": "2013-09-22",
+"gm": 2,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "Syrianska FC"
+},
+{
+"id": "2295331",
+"data": "2013-09-23",
+"gm": 3,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "AIK"
+},
+{
+"id": "2295275",
+"data": "2013-09-24",
+"gm": 1,
+"gv": 2,
+"m": "Östers IF",
+"v": "Kalmar FF"
+},
+{
+"id": "2295271",
+"data": "2013-09-25",
+"gm": 4,
+"gv": 0,
+"m": "BK Häcken",
+"v": "Syrianska FC"
+},
+{
+"id": "2295317",
+"data": "2013-09-25",
+"gm": 1,
+"gv": 0,
+"m": "IF Brommapojkarna",
+"v": "IF Elfsborg"
+},
+{
+"id": "2295270",
+"data": "2013-09-25",
+"gm": 0,
+"gv": 3,
+"m": "Helsingborgs IF",
+"v": "Malmö FF"
+},
+{
+"id": "2295282",
+"data": "2013-09-26",
+"gm": 3,
+"gv": 2,
+"m": "IFK Norrköping",
+"v": "Halmstads BK"
+},
+{
+"id": "2295283",
+"data": "2013-09-26",
+"gm": 0,
+"gv": 1,
+"m": "Mjällby AIF",
+"v": "Åtvidabergs FF"
+},
+{
+"id": "2295289",
+"data": "2013-09-26",
+"gm": 3,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Gefle IF"
+},
+{
+"id": "2295261",
+"data": "2013-09-26",
+"gm": 2,
+"gv": 2,
+"m": "Djurgårdens IF",
+"v": "AIK"
+},
+{
+"id": "2295376",
+"data": "2013-09-28",
+"gm": 1,
+"gv": 2,
+"m": "Syrianska FC",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "2295284",
+"data": "2013-09-29",
+"gm": 1,
+"gv": 4,
+"m": "Halmstads BK",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2295377",
+"data": "2013-09-29",
+"gm": 2,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "2295298",
+"data": "2013-09-29",
+"gm": 1,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2295265",
+"data": "2013-09-30",
+"gm": 1,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Mjällby AIF"
+},
+{
+"id": "2295272",
+"data": "2013-09-30",
+"gm": 0,
+"gv": 0,
+"m": "Gefle IF",
+"v": "BK Häcken"
+},
+{
+"id": "2295285",
+"data": "2013-09-30",
+"gm": 2,
+"gv": 1,
+"m": "AIK",
+"v": "Östers IF"
+},
+{
+"id": "2295352",
+"data": "2013-09-30",
+"gm": 1,
+"gv": 3,
+"m": "Åtvidabergs FF",
+"v": "IFK Norrköping"
+},
+{
+"id": "2295267",
+"data": "2013-10-04",
+"gm": 2,
+"gv": 3,
+"m": "Mjällby AIF",
+"v": "AIK"
+},
+{
+"id": "2295269",
+"data": "2013-10-05",
+"gm": 0,
+"gv": 0,
+"m": "IF Brommapojkarna",
+"v": "Åtvidabergs FF"
+},
+{
+"id": "2295344",
+"data": "2013-10-05",
+"gm": 0,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "Kalmar FF"
+},
+{
+"id": "2295266",
+"data": "2013-10-06",
+"gm": 2,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "2295273",
+"data": "2013-10-06",
+"gm": 1,
+"gv": 4,
+"m": "Östers IF",
+"v": "Gefle IF"
+},
+{
+"id": "2295353",
+"data": "2013-10-06",
+"gm": 1,
+"gv": 3,
+"m": "Syrianska FC",
+"v": "IF Elfsborg"
+},
+{
+"id": "2295268",
+"data": "2013-10-06",
+"gm": 4,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "Halmstads BK"
+},
+{
+"id": "2295276",
+"data": "2013-10-06",
+"gm": 2,
+"gv": 0,
+"m": "BK Häcken",
+"v": "Malmö FF"
+},
+{
+"id": "2295378",
+"data": "2013-10-19",
+"gm": 2,
+"gv": 0,
+"m": "Gefle IF",
+"v": "Syrianska FC"
+},
+{
+"id": "2295291",
+"data": "2013-10-20",
+"gm": 3,
+"gv": 0,
+"m": "Åtvidabergs FF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2295293",
+"data": "2013-10-20",
+"gm": 0,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Östers IF"
+},
+{
+"id": "2295292",
+"data": "2013-10-20",
+"gm": 2,
+"gv": 1,
+"m": "Malmö FF",
+"v": "IF Brommapojkarna"
+},
+{
+"id": "2295297",
+"data": "2013-10-20",
+"gm": 0,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "BK Häcken"
+},
+{
+"id": "2295332",
+"data": "2013-10-21",
+"gm": 1,
+"gv": 0,
+"m": "AIK",
+"v": "IFK Norrköping"
+},
+{
+"id": "2295354",
+"data": "2013-10-21",
+"gm": 1,
+"gv": 2,
+"m": "Kalmar FF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2295290",
+"data": "2013-10-21",
+"gm": 1,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "Mjällby AIF"
+},
+{
+"id": "2295308",
+"data": "2013-10-25",
+"gm": 1,
+"gv": 3,
+"m": "BK Häcken",
+"v": "Halmstads BK"
+},
+{
+"id": "2295301",
+"data": "2013-10-26",
+"gm": 0,
+"gv": 6,
+"m": "IF Brommapojkarna",
+"v": "AIK"
+},
+{
+"id": "2295300",
+"data": "2013-10-27",
+"gm": 2,
+"gv": 1,
+"m": "Mjällby AIF",
+"v": "IFK Göteborg"
+},
+{
+"id": "2295367",
+"data": "2013-10-27",
+"gm": 1,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "Gefle IF"
+},
+{
+"id": "2295307",
+"data": "2013-10-27",
+"gm": 2,
+"gv": 3,
+"m": "Helsingborgs IF",
+"v": "Kalmar FF"
+},
+{
+"id": "2295318",
+"data": "2013-10-27",
+"gm": 4,
+"gv": 1,
+"m": "Syrianska FC",
+"v": "Åtvidabergs FF"
+},
+{
+"id": "2295299",
+"data": "2013-10-28",
+"gm": 1,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "Östers IF"
+},
+{
+"id": "2295333",
+"data": "2013-10-28",
+"gm": 0,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "Malmö FF"
+},
+{
+"id": "2295302",
+"data": "2013-11-03",
+"gm": 1,
+"gv": 1,
+"m": "Östers IF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2295303",
+"data": "2013-11-03",
+"gm": 0,
+"gv": 2,
+"m": "Gefle IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "2295304",
+"data": "2013-11-03",
+"gm": 2,
+"gv": 1,
+"m": "AIK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2295305",
+"data": "2013-11-03",
+"gm": 2,
+"gv": 2,
+"m": "Åtvidabergs FF",
+"v": "BK Häcken"
+},
+{
+"id": "2295306",
+"data": "2013-11-03",
+"gm": 2,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "IFK Norrköping"
+},
+{
+"id": "2295309",
+"data": "2013-11-03",
+"gm": 2,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "Mjällby AIF"
+},
+{
+"id": "2295319",
+"data": "2013-11-03",
+"gm": 3,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Syrianska FC"
+},
+{
+"id": "2295369",
+"data": "2013-11-03",
+"gm": 2,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "IF Brommapojkarna"
+}
+]

@@ -54,11 +54,104 @@ ORDEM_FASES = {"Fase regional": 0, "Grupos": 0, "Liga": 0, "Fase regular": 0, "G
                "Grupo do título": 4, "Grupo intermediário": 5,
                "Grupo de rebaixamento": 6, "Desempate": 7, "Quartas de final": 7, "Semifinal": 8, "Final": 9, "Desempate da final": 10,
                "Play-off europeu": 11, "Play-off de rebaixamento": 12}
-# jogo do ogol com data ou placar errados, pelo código: id -> (data, gols, gols, motivo)
+# jogo do ogol com data ou placar errados, pelo código: id -> (data, gols, gols, motivo); None = fica o do ogol.
+# Fontes da revisão de 24/12/2026 (CRO1-003, CRO1-006, CRO1-007): o arquivo oficial da liga (hnl.hr, "sid" = a página da
+# temporada, em data/coleta/cro-1/hnl/), o calendário do transfermarkt (data/coleta/cro-1/transfermarkt/) e a Wikipédia hr
+HNL_URL = "https://hnl.hr/povijest/rezultati-i-poretci/?sid="
+TM_URL = "https://www.transfermarkt.com/1-hnl/gesamtspielplan/wettbewerb/KR1/saison_id/"
+_DATA_TM_HNL = "data do transfermarkt ({tm}) e da hnl.hr ({hnl}), que concordam; o ogol dá {ogol} (CRO1-006)"
 CORRIGE_OGOL: dict[str, tuple] = {
     "4504711": ("2016-02-20", 2, 1, "o ogol dá 20/03/2016, dia em que os dois clubes jogaram a 28ª rodada; 20/02/2016 "
                 "(23ª rodada) pela RSSSF, kroa2016"),
+    # 1992/93: placar da liga (hnl.hr, sid=2), da Wikipédia hr (4. e 19. kolo) e da matriz da Wikipédia en, 3 fontes
+    # contra o ogol (CRO1-003)
+    "8673388": (None, 2, 2, f"placar da hnl.hr (4. kolo, 13.09.1992: \"Cibalia 2:2 Varteks\"; {HNL_URL}2), da Wikipédia hr "
+                "e da matriz da Wikipédia en; o ogol dá 2-1 (CRO1-003)"),
+    "8673503": (None, 1, 2, f"placar da hnl.hr (19. kolo, 28.03.1993: \"Varteks 1:2 Cibalia\"; {HNL_URL}2), da Wikipédia "
+                "hr e da matriz da Wikipédia en; o ogol dá 2-2 (CRO1-003)"),
+    # 1995/96: a 8ª rodada do play-off da liga A ("Liga za \"A\"") em 24/04/1996 pela liga; o ogol e a RSSSF ("8. kolo,
+    # 28. 4. 96.") põem a 8ª e a 9ª no mesmo dia (CRO1-007)
+    **{i: ("1996-04-24", None, None, f"8ª rodada do play-off da liga A em 24/04/1996 pela hnl.hr ({HNL_URL}5, \"8. kolo\" da "
+           "Liga za \"A\"); o ogol e a RSSSF dão 28/04, o dia da 9ª rodada; a Wikipédia hr dá 23/04 (CRO1-007)")
+       for i in ("8672786", "8672788", "8672785", "8672787")},
+    # datas do ogol com um dia (ou mais) de diferença das duas outras fontes, que concordam entre si (CRO1-006)
+    "8665504": ("2006-04-15", None, None, _DATA_TM_HNL.format(tm="2005/06", hnl="sid=15, 27. kolo", ogol="14/04/2006")),
+    "8665507": ("2006-04-22", None, None, _DATA_TM_HNL.format(tm="2005/06", hnl="sid=15, 28. kolo", ogol="21/04/2006")),
+    "435700": ("2008-11-19", None, None, "data do transfermarkt (2008/09) e da RSSSF (kroa09), que concordam; o ogol dá "
+               "26/10/2008, que é a data da 12ª rodada (a hnl.hr, sid=18, dá a data da rodada a todos os jogos dela) "
+               "(CRO1-006)"),
+    "1722638": ("2011-08-20", None, None, _DATA_TM_HNL.format(tm="2011/12", hnl="sid=21, 5. kolo", ogol="21/08/2011")),
+    "1722640": ("2011-08-20", None, None, _DATA_TM_HNL.format(tm="2011/12", hnl="sid=21, 5. kolo", ogol="21/08/2011")),
+    "2826417": ("2014-04-15", None, None, _DATA_TM_HNL.format(tm="2013/14", hnl="sid=23, 31. kolo", ogol="16/04/2014")),
+    "2826421": ("2014-04-15", None, None, _DATA_TM_HNL.format(tm="2013/14", hnl="sid=23, 31. kolo", ogol="16/04/2014")),
+    "5439625": ("2017-11-04", None, None, _DATA_TM_HNL.format(tm="2017/18", hnl="sid=27", ogol="07/11/2017")),
+    "5439687": ("2018-03-29", None, None, _DATA_TM_HNL.format(tm="2017/18", hnl="sid=27", ogol="31/03/2018")),
+    "5439684": ("2018-03-30", None, None, _DATA_TM_HNL.format(tm="2017/18", hnl="sid=27", ogol="31/03/2018")),
+    "5439716": ("2018-05-06", None, None, _DATA_TM_HNL.format(tm="2017/18", hnl="sid=27", ogol="05/05/2018")),
+    "5439719": ("2018-05-08", None, None, _DATA_TM_HNL.format(tm="2017/18", hnl="sid=27", ogol="09/05/2018")),
+    "6046968": ("2018-08-31", None, None, _DATA_TM_HNL.format(tm="2018/19", hnl="sid=28", ogol="01/09/2018")),
+    "6046972": ("2018-09-16", None, None, _DATA_TM_HNL.format(tm="2018/19", hnl="sid=28", ogol="15/09/2018")),
+    "6047017": ("2018-11-30", None, None, _DATA_TM_HNL.format(tm="2018/19", hnl="sid=28", ogol="01/12/2018")),
+    "6944138": ("2019-09-15", None, None, _DATA_TM_HNL.format(tm="2019/20", hnl="sid=29", ogol="14/09/2019")),
+    "11048405": ("2025-08-04", None, None, _DATA_TM_HNL.format(tm="2025/26", hnl="sid=35", ogol="02/08/2025")),
 }
+# jogo do ogol com mandante e visitante trocados, pelo código: id -> (placar do novo mandante ou None, motivo)
+INVERTE_MANDO: dict[str, tuple] = {
+    # 1995/96: o mando da liga (hnl.hr), da Wikipédia hr e da matriz da Wikipédia en (D-80, CRO1-004); a data de agosto
+    # fica a do ogol (18/08), sem uma 3ª fonte (a hnl.hr e a Wikipédia hr dão 20/08, a data da rodada)
+    "8672605": (None, f"mando da liga (hnl.hr, {HNL_URL}5, 2. kolo: \"Croatia 3:0 Cibalia\"), da Wikipédia hr e da matriz "
+                "da Wikipédia en (D-80); mando nominal do Cibalia no ogol e na RSSSF (jogo em Zagreb, kroa96: \"[ZG]\"); "
+                "a hnl.hr e a Wikipédia hr dão 20/08, a data da rodada (CRO1-004)"),
+    "8672672": (None, f"mando da liga (hnl.hr, {HNL_URL}5, 13. kolo: \"Cibalia 2:2 Croatia\"), da Wikipédia hr e da "
+                "matriz da Wikipédia en (D-80); mando nominal do Dinamo no ogol e na RSSSF (jogo em Vinkovci, kroa96: "
+                "\"[VI]\") (CRO1-004)"),
+    # 2009/10: o ogol tem os dois jogos como Varaždin 2-1 Lokomotiva, o de agosto com o mando trocado (CRO1-005)
+    "836103": (None, f"mando da hnl.hr ({HNL_URL}19, 3. kolo: \"Varteks 2:1 Lokomotiva\") e do transfermarkt (2009/10); "
+               "o ogol dá Lokomotiva 1-2 Varaždin (CRO1-005)"),
+    "836223": ((2, 0), f"mando e placar da hnl.hr ({HNL_URL}19, 18. kolo: \"Lokomotiva 2:0 Varteks\", com a data da "
+               "rodada, 27/02) e do transfermarkt (25/02/2010, Lokomotiva 2:0); o ogol dá Varaždin 2-1 Lokomotiva, o "
+               "placar do jogo de agosto (CRO1-005)"),
+}
+# rodada do ogol trocada entre os dois jogos do mesmo par (os clubes inverteram o mando do calendário e o ogol guarda a
+# rodada do calendário original): id -> (rodada, motivo). Rodada do transfermarkt, na ordem das datas da hnl.hr (CRO1-008)
+_RODADA_TM = "rodada do transfermarkt ({a}), na ordem das datas da hnl.hr; o ogol dá a {r}ª (a do calendário original) (CRO1-008)"
+CORRIGE_RODADA: dict[str, tuple] = {
+    "4977629": (24, _RODADA_TM.format(a="2016/17", r=33)), "4977584": (33, _RODADA_TM.format(a="2016/17", r=24)),
+    "9393043": (20, _RODADA_TM.format(a="2023/24", r=29)), "9392998": (29, _RODADA_TM.format(a="2023/24", r=20)),
+    "10148973": (4, _RODADA_TM.format(a="2024/25", r=13)), "10148929": (13, _RODADA_TM.format(a="2024/25", r=4)),
+    "11048453": (2, _RODADA_TM.format(a="2025/26", r=11)), "11048410": (11, _RODADA_TM.format(a="2025/26", r=2)),
+    "11048464": (4, _RODADA_TM.format(a="2025/26", r=13)), "11048417": (13, _RODADA_TM.format(a="2025/26", r=4)),
+    "11048537": (19, _RODADA_TM.format(a="2025/26", r=28)), "11048495": (28, _RODADA_TM.format(a="2025/26", r=19)),
+}
+# empate em pontos que a tabela oficial da liga (hnl.hr) decide pelo confronto direto e a Wikipédia en pelo saldo geral:
+# temporada -> [(clube à frente, clube atrás, motivo)] (CRO1-002)
+ORDEM_OFICIAL: dict[str, list[tuple]] = {
+    "2005/06": [("NK Zagreb", "Cibalia", f"tabela oficial da liga ({HNL_URL}15, Liga za ostanak): 3º NK Zagreb, 4º Cibalia, "
+                 "pelo confronto direto (5 a 5 pontos, 3-3 nos gols, 2 gols fora do NK Zagreb a 0; o cálculo do pacote não usa "
+                 "os gols fora); a Wikipédia en põe pelo saldo geral")],
+    "2009/10": [("Karlovac", "Osijek", f"tabela oficial da liga ({HNL_URL}19): 5º Karlovac, 6º Osijek, pelo confronto direto "
+                 "(6 a 0 pontos); a Wikipédia en põe pelo saldo geral")],
+    "2010/11": [("NK Zagreb", "Šibenik", f"tabela oficial da liga ({HNL_URL}20): 12º NK Zagreb, 13º Šibenik, pelo confronto "
+                 "direto (4 a 1 pontos); a Wikipédia en põe pelo saldo geral")],
+    "2011/12": [("NK Zagreb", "Cibalia", f"tabela oficial da liga ({HNL_URL}21): 5º NK Zagreb, 6º Cibalia, pelo confronto "
+                 "direto (4 a 1 pontos); a Wikipédia en põe pelo saldo geral")],
+}
+# observação na linha da classificação final: (temporada, clube) -> texto
+OBS_LINHA: dict[tuple, str] = {
+    ("2011/12", "Varaždin"): f"tabela oficial da liga ({HNL_URL}21, \"VARAŽDIN (-1) *\"): 24 jogos, 2-3-19, 16-52 gols, 8 "
+                             "pontos (os 8 jogos dados 3-0 só contam para os adversários); aqui os 30 jogos, que fecham "
+                             "com os jogos do pacote (D-79, CRO1-012)",
+}
+
+
+def ordem_oficial(t: str, lista: list[str]) -> list[str]:
+    """A ordem da tabela oficial da liga nos empates que ela decide pelo confronto direto (ORDEM_OFICIAL)."""
+    lista = list(lista)
+    for frente, atras, _ in ORDEM_OFICIAL.get(t, []):
+        if frente in lista and atras in lista and lista.index(atras) < lista.index(frente):
+            lista.remove(frente)
+            lista.insert(lista.index(atras), frente)
+    return lista
 COMPLETA_FD: set = set()
 TRIANGULAR: set = set()
 # clube excluído no meio da temporada: os jogos que fez valem para os adversários; ele fica sem números na tabela
@@ -74,21 +167,33 @@ DECIDIDOS: dict[tuple, tuple] = {
 }
 NAO_REBAIXADOS: dict[tuple, str] = {}
 EXPLICACOES: dict[str, list[str]] = {
-    "1995/96": ["Cibalia x Croatia Zagreb (0-3) foi jogado em Zagreb e Croatia x Cibalia (2-2) em Vinkovci, com o mando "
-                "trocado (RSSSF, kroa96: \"[ZG]\", \"[VI]\"); a matriz da Wikipédia põe os placares pelo estádio. Fica o mando "
-                "do ogol e da RSSSF",
-                "as rodadas 8 e 9 do play-off da liga A têm a mesma data (28/04/1996) no ogol e na RSSSF (\"8. kolo, 28. 4. "
-                "96.\", \"9. kolo, 28. 4. 96.\"): uma das duas está errada, sem uma 3ª fonte para dizer qual; ficam as do ogol"],
+    "1995/96": ["Dinamo Zagreb x Cibalia: o ogol e a RSSSF dão Cibalia 0-3 Croatia (agosto) e Croatia 2-2 Cibalia "
+                "(novembro), o mando nominal (o de agosto foi jogado em Zagreb e o de novembro em Vinkovci; kroa96: \"[ZG]\", "
+                "\"[VI]\"). Fica o mando da liga (hnl.hr: \"Croatia 3:0 Cibalia\" no 2. kolo e \"Cibalia 2:2 Croatia\" no 13. "
+                "kolo), que é o da Wikipédia hr e o da matriz da Wikipédia en (D-80, CRO1-004); o mando nominal fica na "
+                "observação dos jogos",
+                "a 8ª rodada do play-off da liga A fica em 24/04/1996, a data da liga (hnl.hr, \"8. kolo\" da Liga za "
+                "\"A\"); o ogol e a RSSSF (\"8. kolo, 28. 4. 96.\") a põem no dia da 9ª rodada e a Wikipédia hr dá 23/04 "
+                "(CRO1-007)",
+                "classificação final pela tabela da última fase (D-74, CRO1-001): os números são só os do grupo do título "
+                "e do play-off da liga A (as tabelas oficiais da hnl.hr e da Wikipédia), e os pontos de bônus da fase "
+                "regular ficam em ajuste_pontos"],
+    "1997/98": ["classificação final pela tabela da última fase (D-74, CRO1-001): os números são só os do grupo do título "
+                "e do de rebaixamento (as tabelas oficiais da hnl.hr e da Wikipédia), e a metade dos pontos da fase "
+                "regular, levada para os grupos, fica em ajuste_pontos"],
+    "1998/99": ["classificação final pela tabela da última fase (D-74, CRO1-001): os números são só os do grupo do título "
+                "e do de rebaixamento (as tabelas oficiais da hnl.hr e da Wikipédia), e a metade dos pontos da fase "
+                "regular, levada para os grupos, fica em ajuste_pontos"],
     "2006/07": ["a tabela da RSSSF dá 13 pontos ao Kamen Ingrad (3 vitórias e 4 empates); a da Wikipédia dá 11, com a punição "
                 "de 2 pontos (\"docked 2 points\"), que a RSSSF não traz: fica a da Wikipédia"],
     "2009/10": ["Inter Zaprešić e NK Zagreb terminaram com 33 pontos; o Inter fica à frente pelo confronto direto (3-0 fora e "
-                "1-3 em casa, 4 a 3 no total), a regra da federação para o título, as vagas europeias e o rebaixamento; nas "
-                "outras posições vale o saldo de gols. Por isso nenhum critério calculado sozinho reproduz a ordem toda"],
+                "1-3 em casa, 4 a 3 no total), como na tabela oficial da liga (hnl.hr)"],
     "2010/11": ["a tabela da RSSSF tem dois erros de digitação (Zadar 30 gols pró e Varaždin 37 contra, a Wikipédia e os jogos "
                 "dão 31 e 38): fica a da Wikipédia, que fecha com os jogos"],
     "2011/12": ["o Varaždin não jogou duas partidas e foi excluído (rebaixado à liga do condado); as 8 partidas que faltavam "
                 "ficaram 3-0 para os adversários (RSSSF, kroa2012: \"(awarded)\"). A tabela da RSSSF conta os 30 jogos (fecha "
-                "com os jogos); a da Wikipédia dá ao Varaždin só os 24 jogados em campo e às outras os 3-0"],
+                "com os jogos); a da Wikipédia e a oficial da liga (hnl.hr) dão ao Varaždin só os 24 jogados em campo e às "
+                "outras os 3-0. Ficam os 30 jogos, com a tabela oficial na observação da linha (D-79, CRO1-012)"],
 }
 # derrota para os dois: temporada -> [(mandante, visitante, fase, motivo)]
 DERROTA_DOIS: dict[str, list[tuple]] = {}
@@ -248,15 +353,35 @@ def carregar_ogol(t: str) -> list[dict]:
             raise SystemExit(f"{t}: clube do ogol sem cadastro: {o['mandante']} ({o['mandante_id']}) x "
                              f"{o['visitante']} ({o['visitante_id']})")
         corr = CORRIGE_OGOL.get(str(o["id"]))
+        obs = []
         if corr:
-            o = dict(o, data=corr[0], gols_mandante=corr[1], gols_visitante=corr[2])
+            novo = dict(o, data=corr[0] or o["data"], gols_mandante=o["gols_mandante"] if corr[1] is None else corr[1],
+                        gols_visitante=o["gols_visitante"] if corr[2] is None else corr[2])
+            muda_d = novo["data"] != o["data"]
+            muda_p = (novo["gols_mandante"], novo["gols_visitante"]) != (o["gols_mandante"], o["gols_visitante"])
+            obs.append(f"{'data e placar corrigidos' if muda_d and muda_p else 'data corrigida' if muda_d else 'placar corrigido'}"
+                       f": {corr[3]}")
+            o = novo
         r = re.match(r"^R(\d+)$", o["fase"] or "")
-        res.append({"data": o["data"], "hora": o.get("hora") or None, "m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"],
-                    "gm": o["gols_mandante"], "gv": o["gols_visitante"], "rodada": int(r.group(1)) if r else None,
-                    "fonte": "ogol", "fonte_id": f"ogol:{o['id']}", "ogol": o, "fase": "Liga", "grupo": None,
-                    "especial": None, "obs": (f"data e placar corrigidos: {corr[3]}" if corr else None), "pen": None,
-                    "regular": bool(r) or not (o["fase"] or ""),
-                    "fase_fixa": "Desempate" if (o["fase"] or "") in FASES_OGOL else None})
+        rodada = int(r.group(1)) if r else None
+        if str(o["id"]) in CORRIGE_RODADA:
+            rodada, motivo = CORRIGE_RODADA[str(o["id"])]
+            obs.append(f"rodada corrigida: {motivo}")
+        j = {"data": o["data"], "hora": o.get("hora") or None, "m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"],
+             "gm": o["gols_mandante"], "gv": o["gols_visitante"], "rodada": rodada,
+             "fonte": "ogol", "fonte_id": f"ogol:{o['id']}", "ogol": o, "fase": "Liga", "grupo": None,
+             "especial": None, "obs": None, "pen": None,
+             "regular": bool(r) or not (o["fase"] or ""),
+             "fase_fixa": "Desempate" if (o["fase"] or "") in FASES_OGOL else None}
+        if str(o["id"]) in INVERTE_MANDO:   # o placar e os nomes acompanham o mando
+            placar, motivo = INVERTE_MANDO[str(o["id"])]
+            j["m"], j["v"], j["nm"], j["nv"], j["gm"], j["gv"] = j["v"], j["m"], j["nv"], j["nm"], j["gv"], j["gm"]
+            if placar:
+                j["gm"], j["gv"] = placar
+            j["trocado"] = True
+            obs.append(f"{'mando e placar corrigidos' if placar else 'mando corrigido'}: {motivo}")
+        j["obs"] = "; ".join(obs) or None
+        res.append(j)
     # datas do ogol x RSSSF (mesmo par e mesmo placar): com o mesmo dia e mês e outro ano, o ano do ogol está errado
     # (1926/27, 1943/44); as outras diferenças (muitas são a data da rodada na RSSSF) ficam, contadas no relatório
     rs = datas_rsssf(t)
@@ -665,13 +790,84 @@ def artilheiros(ocorr) -> list[dict]:
         c = clubes.esd(nome_c)
         if c is None:
             ocorr[t].append(f"artilheiro sem um clube só na lista da RSSSF: {m.group(2)} ({m.group(3)})")
-        res.append({"temporada": t, "jogador": m.group(2).strip(), "clube": clubes.exibicao(c) if c else None,
-                    "gols": int(m.group(4)), "fonte": "RSSSF (tablesk/kroatops.html)"})
+        nome_rs, gols, fonte = m.group(2).strip(), int(m.group(4)), "RSSSF (tablesk/kroatops.html)"
+        if (t, nome_rs) in CORRIGE_ARTILHEIRO:
+            gols, motivo = CORRIGE_ARTILHEIRO[(t, nome_rs)]
+            if hns_gols(nome_rs, t) != gols:
+                raise SystemExit(f"{t}: a lista da HNS não confirma {gols} gols de {nome_rs}")
+            fonte += f"; gols: {motivo}"
+            ocorr[t].append(f"artilheiro {nome_rs}: {gols} gols ({motivo})")
+        nome = grafia(t, nome_rs)
+        if nome != nome_rs:
+            fonte += "; grafia da Wikipédia en (caixa \"league topscorer\")"
+        res.append({"temporada": t, "jogador": nome, "clube": clubes.exibicao(c) if c else None,
+                    "gols": gols, "fonte": fonte})
+    # conferência com a lista oficial da federação (HNS, gols de cada jogador por temporada, até 2024/25)
+    iguais, difs, sem = 0, [], []
+    for a in res:
+        g = hns_gols(a["jogador"], a["temporada"])
+        if g is None:
+            sem.append(a["temporada"])
+        elif g == a["gols"]:
+            iguais += 1
+        else:
+            difs.append(f"{a['temporada']} {a['jogador']}: {a['gols']}, HNS {g}")
+    ocorr["_hns"] = [f"{iguais} de {len(res)} artilheiros com os mesmos gols na lista oficial da HNS"
+                     + (f"; diferentes: {', '.join(difs)}" if difs else "")
+                     + (f"; sem a temporada na lista, que vai até 2024/25: {', '.join(sem)}" if sem else "")]
     return res
 
 
 # clube abreviado na lista de artilheiros da RSSSF
 ARTILHEIRO_CLUBE_RS = {"I. Zapresic": "Inter Zaprešić", "Croatia": "Dinamo Zagreb", "Zagreb": "NK Zagreb"}
+# gols do artilheiro na RSSSF que as outras fontes corrigem: (temporada, nome na RSSSF) -> (gols, motivo). A lista oficial
+# da federação (HNS, "Strijelci SuperSport HNL - bez AG", gols de cada jogador por temporada; data/coleta/cro-1/hns/) é a
+# 3ª fonte
+CORRIGE_ARTILHEIRO: dict[tuple, tuple] = {
+    ("2012/13", "Leon Benko"): (18, "18 pela lista oficial da HNS, pela Wikipédia en (\"18 goals\") e hr (\"18 golova\") e "
+                                   "pelo transfermarkt (18 gols em 30 jogos); a RSSSF dá 19 (CRO1-009)"),
+    ("1997/98", "Mate Baturina"): (19, "19 pela lista oficial da HNS (1997/98: 19), pela Wikipédia en (\"Mate Baturina (19)\") "
+                                       "e pela lista de artilheiros da Wikipédia hr; a RSSSF dá 18 (CRO1-010)"),
+}
+_HNS: dict | None = None
+HNS_NOME = {"Fatos Bećiraj": "BEQIRAJ FATOS"}   # grafia albanesa na lista da HNS
+
+
+def _dobra(s: str) -> list[str]:
+    return re.sub(r"[^a-z ]", " ", unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()).split()
+
+
+def hns_gols(jogador: str, t: str) -> int | None:
+    """Gols do jogador na temporada pela lista oficial da HNS ("SOBRENOME NOME"): o sobrenome (última palavra) e mais uma
+    palavra do nome iguais, sem acento; None se a lista não tem a temporada ou o jogador."""
+    global _HNS
+    if _HNS is None:
+        _HNS = json.loads((DADOS / "hns" / "strijelci.json").read_text(encoding="utf-8"))["jogadores"]
+    if jogador in HNS_NOME:
+        return _HNS.get(HNS_NOME[jogador], {}).get(t)
+    f = _dobra(jogador)
+    cand = []
+    for n in _HNS:
+        h = _dobra(n)
+        # o sobrenome (1 ou 2 palavras: "DA SILVA EDUARDO") no fim do nome e mais uma palavra do prenome
+        if t in _HNS[n] and any(h[:k] == f[-k:] and set(h[k:]) & set(f[:-k]) for k in (1, 2) if len(f) > k):
+            cand.append(n)
+    return _HNS[cand[0]][t] if len(cand) == 1 else None
+
+
+def grafia(t: str, nome: str) -> str:
+    """O nome do artilheiro com os acentos da Wikipédia en (caixa "league topscorer" do artigo da temporada, CRO1-011): o
+    nome todo, quando é o mesmo sem acento, hífen e maiúscula ("Antonio Mirko Colak" -> "Antonio-Mirko Čolak"); senão,
+    palavra por palavra ("Tomo Sokota" -> "Tomo Šokota", com o prenome da RSSSF e da HNS)."""
+    m = re.search(r"league topscorer\s*=([^\n]*)", texto_wiki(t))
+    if not m:
+        return nome
+    wiki = [limpar(x.split("|")[-1]).strip() for x in re.findall(r"\[\[([^\]]+)\]\]", m.group(1))]
+    for w in wiki:
+        if _dobra(w) == _dobra(nome):
+            return w
+    pal = {p for w in wiki for p in re.split(r"[\s-]+", w)}
+    return " ".join(next((p for p in pal if _dobra(p) == _dobra(x)), x) for x in nome.split())
 
 
 # ------------------------------------------------------------------ principal
@@ -924,13 +1120,13 @@ def main() -> None:
                             # Schwechat 3-0 LASK, 1924/25 Hakoah 3-0 Amateure, pela RSSSF); W.O. assim vai em DECIDIDOS
                             for j, vp, campo in zip(grupo_js, velhos, campos):
                                 j["especial"] = None
-                                j["obs"] = f"placar do ogol, que fecha com as tabelas; a matriz da Wikipédia dá {campo[0]}-{campo[1]}"
+                                j["obs"] = (j["obs"] + "; " if j["obs"] else "") + f"placar do ogol, que fecha com as tabelas; a matriz da Wikipédia dá {campo[0]}-{campo[1]}"
                                 ocorr[t].append(f"{j['m']} x {j['v']} ({j['data']}): fica {vp[0]}-{vp[1]} (ogol), que fecha com "
                                                 f"as tabelas; a matriz da Wikipédia dá {campo[0]}-{campo[1]}")
                             continue
                         for j, vp, campo in zip(grupo_js, velhos, campos):
                             j["campo"] = campo
-                            j["obs"] = (f"resultado decidido fora de campo ({vp[0]}-{vp[1]} no ogol); placar de campo "
+                            j["obs"] = (j["obs"] + "; " if j["obs"] else "") + (f"resultado decidido fora de campo ({vp[0]}-{vp[1]} no ogol); placar de campo "
                                         f"{campo[0]}-{campo[1]} pela matriz da Wikipédia, cujos gols as tabelas contam")
                             ocorr[t].append(f"{j['m']} x {j['v']} ({j['data']}): fica {vp[0]}-{vp[1]} (W.O., ogol), que fecha "
                                             f"os resultados com as tabelas; placar de campo {campo[0]}-{campo[1]} pela matriz; "
@@ -943,7 +1139,7 @@ def main() -> None:
                         for j, vp, vt in zip(grupo_js, velhos, vts):
                             j["trocado"] = True
                             txt = f" (igual ao {' e à '.join(vt)})" if vt else ""
-                            j["obs"] = f"placar da matriz da Wikipédia{txt}; o ogol dá {vp[0]}-{vp[1]}"
+                            j["obs"] = (j["obs"] + "; " if j["obs"] else "") + f"placar da matriz da Wikipédia{txt}; o ogol dá {vp[0]}-{vp[1]}"
                             ocorr[t].append(f"{j['m']} x {j['v']} ({j['data']}): fica {j['gm']}-{j['gv']} pela matriz da "
                                             f"Wikipédia{txt}; o ogol dá {vp[0]}-{vp[1]}"
                                             + (", que fecha pior com as tabelas" if d < antes else ""))
@@ -974,7 +1170,7 @@ def main() -> None:
                         j["gm"], j["gv"] = velho
                         continue
                     j["trocado"] = True
-                    j["obs"] = f"placar da RSSSF e da matriz da Wikipédia; o ogol dá {velho[0]}-{velho[1]}"
+                    j["obs"] = (j["obs"] + "; " if j["obs"] else "") + f"placar da RSSSF e da matriz da Wikipédia; o ogol dá {velho[0]}-{velho[1]}"
                     ocorr[t].append(f"{j['m']} x {j['v']} ({j['data']}): fica {x['gm']}-{x['gv']} pela RSSSF e pela matriz da "
                                     f"Wikipédia; o ogol dá {velho[0]}-{velho[1]}")
                 elif not cand and len(inv) == 1 and (inv[0]["gm"], inv[0]["gv"]) == (x["gv"], x["gm"]):
@@ -986,7 +1182,7 @@ def main() -> None:
                     j["m"], j["v"], j["nm"], j["nv"] = j["v"], j["m"], j["nv"], j["nm"]
                     j["gm"], j["gv"] = j["gv"], j["gm"]
                     j["trocado"] = True
-                    j["obs"] = "mando pela RSSSF e pela matriz da Wikipédia (o ogol troca mandante e visitante)"
+                    j["obs"] = (j["obs"] + "; " if j["obs"] else "") + "mando pela RSSSF e pela matriz da Wikipédia (o ogol troca mandante e visitante)"
                     ocorr[t].append(f"{j['m']} x {j['v']} ({j['data']}): mando pela RSSSF e pela matriz da Wikipédia; o ogol "
                                     f"dá {j['v']} x {j['m']}")
             # W.O. pelas notas da RSSSF: o jogo ganha a marca, a nota e o placar dado pela federação (o placar de campo fica
@@ -1208,7 +1404,7 @@ def main() -> None:
                 if publicados_liga:
                     ocorr[t].append(f"os jogos da matriz não fecham com as tabelas publicadas em {len(publicados_liga)} clubes: a "
                                     f"classificação final fica com os números publicados (observação na linha)")
-            ordem_tb = [x["clube"] for x in tb["ativos"]]
+            ordem_tb = ordem_oficial(t, [x["clube"] for x in tb["ativos"]])   # CRO1-002
             crits = ("media", "saldo", "confronto") if ano_inicio(t) < 1962 else ("saldo", "confronto", "media")
             so_tb = {c: calc[c] for c in ordem_tb}
             aj_tb = {x["clube"]: x["ajuste"] or 0 for x in tb["ativos"]}
@@ -1220,6 +1416,10 @@ def main() -> None:
                 d_ = [c for c, d in zip(ordem_tb, tent[cr]) if c != d]
                 ocorr[t].append(f"nenhum critério calculado reproduz a ordem oficial{rot}; o mais próximo ({cr}) difere em "
                                 f"{len(d_)} posições (ex.: {d_[:2]})")
+            # a tabela oficial da liga decide o empate pelo confronto direto (CRO1-002; em 2005/06 com os gols fora, que o
+            # cálculo não usa): o critério da fase é o confronto direto
+            if ordem_tb != [x["clube"] for x in tb["ativos"]]:
+                cr = "confronto"
             criterios[(t, id(e))] = (cr, bool(ok))
             e["criterio"] = cr
             n_esp = len(tb["ativos"]) * (len(tb["ativos"]) - 1) * (turnos(t, len(tb["ativos"])) if unica else 2) // 2
@@ -1228,6 +1428,9 @@ def main() -> None:
 
         # ---- classificação final
         ordem = list(est["ordem"] or [x["clube"] for x in etapas[0]["tb"]["ativos"]])
+        ordem = ordem_oficial(t, ordem)   # empates decididos pelo confronto direto na tabela oficial (CRO1-002)
+        for frente, atras, motivo in ORDEM_OFICIAL.get(t, []):
+            ocorr[t].append(f"{frente} à frente de {atras} (mesmos pontos): {motivo}")
         # o vencedor do jogo extra pelo título fica à frente (a tabela da Wikipédia de 1970/71 põe o Basel em 1º)
         fin_ = sorted((j for j in jogos if j["fase"] == "Desempate da final" and j["gm"] is not None and j["gm"] != j["gv"]),
                       key=lambda j: j["data"] or "")
@@ -1247,6 +1450,17 @@ def main() -> None:
                 numeros[c] = [q[i] + k_[i] for i in range(6)] + [pts[0] * q[1] + pts[1] * q[2] + pts[2] * q[3] + k_[6], 0]
         else:
             numeros = calcular(todos, pts)
+        # grupos finais que não somam os pontos da fase regular (bônus ou metade): a classificação final é a tabela
+        # publicada da última fase (D-74, CRO1-001), com os números só dos jogos do grupo e os pontos levados da fase
+        # regular em ajuste_pontos (positivo)
+        fase_final: dict[str, str] = {}
+        if t in METADE:
+            grupos_ = [e for e in etapas if e["fase"].startswith("Grupo")]
+            so_g = calcular([j for e in grupos_ for j in e["jogos"]], pts)
+            for e in grupos_:
+                for x in e["tb"]["ativos"]:
+                    numeros[x["clube"]] = list(so_g[x["clube"]])
+                    fase_final[x["clube"]] = e["fase"]
         # pontos oficiais dos grupos finais (acumulados ou com o ponto de partida): o ajuste é a diferença
         oficial = {x["clube"]: pub_wiki(x, pts)[6] for e in etapas if e["fase"].startswith("Grupo d") for x in e["tb"]["ativos"]}
         prox = TEMPORADAS[TEMPORADAS.index(t) + 1] if t != TEMPORADAS[-1] else "2026/27"
@@ -1299,6 +1513,17 @@ def main() -> None:
             if (t, c) in NAO_REBAIXADOS:   # saiu da liga sem cair (D-18)
                 obs.append(f"não caiu: {NAO_REBAIXADOS[(t, c)]}")
             aj = (oficial[c] - p) if c in oficial else ajuste.get(c, 0) + b
+            if c in fase_final:
+                nome_f = {"Grupo do título": "grupo do título", "Grupo de rebaixamento": "grupo de rebaixamento"}[fase_final[c]]
+                if t == "1995/96" and fase_final[c] == "Grupo de rebaixamento":
+                    nome_f = "play-off da liga A"
+                levado = ("bônus de 1 ponto dos clubes vindos da liga B" if c in LIGA_EXTRA.get(t, {}) else
+                          "bônus pela posição na fase regular" if t == "1995/96" else
+                          "metade dos pontos da fase regular, arredondada para cima")
+                obs.append(f"números só dos jogos do {nome_f} (tabela da última fase, D-74); {aj:+d} em ajuste_pontos: "
+                           f"pontos levados ({levado})")
+            if (t, c) in OBS_LINHA:
+                obs.append(OBS_LINHA[(t, c)])
             tab["classificacao_final"].append({
                 "temporada": t, "posicao": pos, "clube": clubes.exibicao(c), "jogos": j_, "vitorias": v_, "empates": e_,
                 "derrotas": d_, "gols_pro": gp, "gols_contra": gc, "pontos": p + aj, "ajuste_pontos": aj,
@@ -1391,7 +1616,8 @@ def main() -> None:
         pun = "; ".join(f"{c} {v:+d} pontos" for c, v in punicao.items())
         obs_ed = [x for x in (
             f"punições: {pun}" if pun else "",
-            f"grupos finais {PONTOS_GRUPOS[t]} (a diferença para os pontos dos jogos fica em ajuste_pontos)"
+            f"classificação final pela tabela da última fase (D-74): os números são só os dos grupos finais, "
+            f"{PONTOS_GRUPOS[t]} (os pontos levados da fase regular ficam em ajuste_pontos)"
             if t in METADE else "",
             "empate decidido nos pênaltis: 2 pontos ao vencedor e 1 ao perdedor (o ponto a mais em ajuste_pontos)"
             if t in PENALTIS else "",
@@ -1479,7 +1705,14 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "`data/cache/ogol-cro-1/`;",
         "- Wikipédia (en): tabelas (ordem oficial, punições, pontos dos grupos finais) e matriz de resultados (conferência);",
         "- RSSSF: página de cada temporada (tabela e, desde 1997/98, os jogos com data, para conferir placar, mando e W.O.), "
-        "lista de campeões e de artilheiros.", "",
+        "lista de campeões e de artilheiros;",
+        "- revisão de 24/12/2026 (achados CRO1-001 a CRO1-012): o arquivo oficial da liga (hnl.hr, jogos e tabelas oficiais "
+        "de 17 temporadas, em `data/coleta/cro-1/hnl/`), o calendário do transfermarkt (rodada e data, 12 temporadas, em "
+        "`data/coleta/cro-1/transfermarkt/`), a lista oficial de artilheiros da federação (HNS, gols de cada jogador por "
+        "temporada até 2024/25, em `data/coleta/cro-1/hns/`) e a Wikipédia hr (1995/96 e 2012/13, em "
+        "`data/coleta/cro-1/wikipedia-hr/`); cada correção está no importador com a fonte.", "",
+        f"**Artilheiros:** {' '.join(ocorr.get('_hns', []))}. Nomes com os acentos da Wikipédia en (caixa \"league "
+        "topscorer\").", "",
         "**Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a "
         "oficial (com grupos finais, o grupo do título, depois o de rebaixamento). Pontos 2-1-0 até 1993/94 e 3-1-0 depois. "
         "Rebaixado = clube que não está na 1ª divisão na temporada seguinte. Placar ou mando do ogol diferente da RSSSF: "

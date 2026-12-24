@@ -61,20 +61,20 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1994/95,14,Primorac Stobreč,30,7,10,13,27,49,31,0,rebaixado,Wikipédia (ordem oficial),
 1994/95,15,Neretva,30,4,11,15,20,44,23,0,rebaixado,Wikipédia (ordem oficial),
 1994/95,16,Belišće,30,4,4,22,26,69,16,0,rebaixado,Wikipédia (ordem oficial),
-1995/96,1,Dinamo Zagreb,32,21,5,6,74,27,26,-42,campeao,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1995/96,2,Hajduk Split,32,19,7,6,66,33,26,-38,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1995/96,3,Varaždin,32,18,7,7,44,26,24,-37,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1995/96,4,Osijek,32,16,4,12,51,32,15,-37,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1995/96,5,Hrvatski Dragovoljac,10,1,3,6,8,23,7,1,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","vindo da liga B (1. B HNL), que venceu: só os jogos do grupo do título"
-1995/96,6,NK Zagreb,32,8,9,15,31,50,5,-28,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1995/96,7,Šibenik,36,15,6,15,44,43,28,-23,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Cibalia 8, Inker 5, Šibenik 3"
-1995/96,8,Segesta,36,14,7,15,51,53,28,-21,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1995/96,9,Rijeka,36,11,8,17,46,56,26,-15,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Rijeka–Istra Pula 4–0, Istra Pula–Rijeka 0–1"
-1995/96,10,Suhopolje,14,7,3,4,22,14,25,1,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","vindo da liga B (1. B HNL), como Mladost 127: só os jogos do play-off da liga A"
-1995/96,11,Istra,36,10,10,16,33,53,24,-16,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Rijeka–Istra Pula 4–0, Istra Pula–Rijeka 0–1"
-1995/96,12,Cibalia,36,11,12,13,43,55,24,-21,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Cibalia 8, Inker 5, Šibenik 3"
-1995/96,13,Inter Zaprešić,36,9,11,16,38,53,16,-22,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Cibalia 8, Inker 5, Šibenik 3"
-1995/96,14,Marsonia,36,9,6,21,26,59,15,-18,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+1995/96,1,Dinamo Zagreb,10,7,0,3,28,14,26,5,campeao,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo do título (tabela da última fase, D-74); +5 em ajuste_pontos: pontos levados (bônus pela posição na fase regular)"
+1995/96,2,Hajduk Split,10,7,1,2,25,14,26,4,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo do título (tabela da última fase, D-74); +4 em ajuste_pontos: pontos levados (bônus pela posição na fase regular)"
+1995/96,3,Varaždin,10,7,1,2,15,7,24,2,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo do título (tabela da última fase, D-74); +2 em ajuste_pontos: pontos levados (bônus pela posição na fase regular)"
+1995/96,4,Osijek,10,4,0,6,13,13,15,3,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo do título (tabela da última fase, D-74); +3 em ajuste_pontos: pontos levados (bônus pela posição na fase regular)"
+1995/96,5,Hrvatski Dragovoljac,10,1,3,6,8,23,7,1,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","vindo da liga B (1. B HNL), que venceu: só os jogos do grupo do título; números só dos jogos do grupo do título (tabela da última fase, D-74); +1 em ajuste_pontos: pontos levados (bônus de 1 ponto dos clubes vindos da liga B)"
+1995/96,6,NK Zagreb,10,1,1,8,7,25,5,1,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo do título (tabela da última fase, D-74); +1 em ajuste_pontos: pontos levados (bônus pela posição na fase regular)"
+1995/96,7,Šibenik,14,8,0,6,19,15,28,4,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Cibalia 8, Inker 5, Šibenik 3; números só dos jogos do play-off da liga A (tabela da última fase, D-74); +4 em ajuste_pontos: pontos levados (bônus pela posição na fase regular)"
+1995/96,8,Segesta,14,6,3,5,19,18,28,7,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do play-off da liga A (tabela da última fase, D-74); +7 em ajuste_pontos: pontos levados (bônus pela posição na fase regular)"
+1995/96,9,Rijeka,14,7,3,4,21,14,26,2,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Rijeka–Istra Pula 4–0, Istra Pula–Rijeka 0–1; números só dos jogos do play-off da liga A (tabela da última fase, D-74); +2 em ajuste_pontos: pontos levados (bônus pela posição na fase regular)"
+1995/96,10,Suhopolje,14,7,3,4,22,14,25,1,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","vindo da liga B (1. B HNL), como Mladost 127: só os jogos do play-off da liga A; números só dos jogos do play-off da liga A (tabela da última fase, D-74); +1 em ajuste_pontos: pontos levados (bônus de 1 ponto dos clubes vindos da liga B)"
+1995/96,11,Istra,14,7,2,5,17,17,24,1,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Rijeka–Istra Pula 4–0, Istra Pula–Rijeka 0–1; números só dos jogos do play-off da liga A (tabela da última fase, D-74); +1 em ajuste_pontos: pontos levados (bônus pela posição na fase regular)"
+1995/96,12,Cibalia,14,5,3,6,17,18,24,6,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Cibalia 8, Inker 5, Šibenik 3; números só dos jogos do play-off da liga A (tabela da última fase, D-74); +6 em ajuste_pontos: pontos levados (bônus pela posição na fase regular)"
+1995/96,13,Inter Zaprešić,14,2,5,7,10,15,16,5,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Cibalia 8, Inker 5, Šibenik 3; números só dos jogos do play-off da liga A (tabela da última fase, D-74); +5 em ajuste_pontos: pontos levados (bônus pela posição na fase regular)"
+1995/96,14,Marsonia,14,3,3,8,12,26,15,3,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do play-off da liga A (tabela da última fase, D-74); +3 em ajuste_pontos: pontos levados (bônus pela posição na fase regular)"
 1996/97,1,Dinamo Zagreb,30,26,3,1,90,23,81,0,campeao,Wikipédia (ordem oficial),
 1996/97,2,Hajduk Split,30,18,6,6,53,22,60,0,,Wikipédia (ordem oficial),
 1996/97,3,Hrvatski Dragovoljac,30,13,10,7,51,37,49,0,,Wikipédia (ordem oficial),
@@ -91,30 +91,30 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1996/97,14,Orijent,30,5,11,14,28,53,26,0,rebaixado,Wikipédia (ordem oficial),
 1996/97,15,Istra,30,6,7,17,25,54,25,0,rebaixado,Wikipédia (ordem oficial),
 1996/97,16,Inter Zaprešić,30,6,3,21,22,65,21,0,rebaixado,Wikipédia (ordem oficial),
-1997/98,1,Dinamo Zagreb,32,22,7,3,74,28,49,-24,campeao,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1997/98,2,Hajduk Split,32,17,6,9,53,36,36,-21,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1997/98,3,Osijek,32,14,6,12,42,38,32,-16,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1997/98,4,Hrvatski Dragovoljac,32,14,8,10,38,30,32,-18,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1997/98,5,NK Zagreb,32,14,8,10,51,39,30,-20,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1997/98,6,Zadar,32,10,5,17,36,50,21,-14,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1997/98,7,Rijeka,32,9,14,9,36,37,28,-13,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1997/98,8,Šibenik,32,9,8,15,35,46,27,-8,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1997/98,9,Slaven Belupo,32,11,5,16,31,56,27,-11,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Slaven Belupo–Mladost 127 2–0, Mladost 127–Slaven Belupo 2–1"
-1997/98,10,Varaždin,32,10,8,14,34,44,26,-12,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1997/98,11,Suhopolje,32,10,6,16,30,35,25,-11,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Slaven Belupo–Mladost 127 2–0, Mladost 127–Slaven Belupo 2–1"
-1997/98,12,Samobor,32,9,5,18,34,55,21,-11,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1998/99,1,Dinamo Zagreb,32,22,5,5,55,20,45,-26,campeao,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1998/99,2,Rijeka,32,22,4,6,53,33,44,-26,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1998/99,3,Hajduk Split,32,17,9,6,62,32,39,-21,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1998/99,4,Osijek,32,14,6,12,51,39,30,-18,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1998/99,5,Hrvatski Dragovoljac,32,9,8,15,32,44,23,-12,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1998/99,6,Varaždin,32,11,4,17,50,55,22,-15,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1998/99,7,Slaven Belupo,32,10,9,13,39,44,29,-10,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Zadarkomerc–Slaven Belupo 2–1, Slaven Belupo–Zadarkomerc 1–1"
-1998/99,8,Šibenik,32,12,5,15,48,59,29,-12,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1998/99,9,Cibalia,32,10,7,15,34,44,26,-11,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Cibalia–NK Zagreb 1–1, NK Zagreb–Cibalia 2–2"
-1998/99,10,NK Zagreb,32,9,9,14,47,53,25,-11,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Cibalia–NK Zagreb 1–1, NK Zagreb–Cibalia 2–2"
-1998/99,11,Zadar,32,9,7,16,40,54,24,-10,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Zadarkomerc–Slaven Belupo 2–1, Slaven Belupo–Zadarkomerc 1–1"
-1998/99,12,Suhopolje,32,7,7,18,30,64,19,-9,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+1997/98,1,Dinamo Zagreb,10,7,3,0,28,10,49,25,campeao,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo do título (tabela da última fase, D-74); +25 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1997/98,2,Hajduk Split,10,4,2,4,17,16,36,22,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo do título (tabela da última fase, D-74); +22 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1997/98,3,Osijek,10,5,1,4,13,12,32,16,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo do título (tabela da última fase, D-74); +16 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1997/98,4,Hrvatski Dragovoljac,10,4,2,4,7,12,32,18,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo do título (tabela da última fase, D-74); +18 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1997/98,5,NK Zagreb,10,2,3,5,16,16,30,21,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo do título (tabela da última fase, D-74); +21 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1997/98,6,Zadar,10,2,1,7,11,26,21,14,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo do título (tabela da última fase, D-74); +14 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1997/98,7,Rijeka,10,4,3,3,16,13,28,13,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo de rebaixamento (tabela da última fase, D-74); +13 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1997/98,8,Šibenik,10,5,3,2,16,8,27,9,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo de rebaixamento (tabela da última fase, D-74); +9 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1997/98,9,Slaven Belupo,10,5,0,5,11,13,27,12,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Slaven Belupo–Mladost 127 2–0, Mladost 127–Slaven Belupo 2–1; números só dos jogos do grupo de rebaixamento (tabela da última fase, D-74); +12 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1997/98,10,Varaždin,10,4,2,4,10,12,26,12,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo de rebaixamento (tabela da última fase, D-74); +12 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1997/98,11,Suhopolje,10,4,1,5,13,11,25,12,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Slaven Belupo–Mladost 127 2–0, Mladost 127–Slaven Belupo 2–1; números só dos jogos do grupo de rebaixamento (tabela da última fase, D-74); +12 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1997/98,12,Samobor,10,3,1,6,11,20,21,11,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo de rebaixamento (tabela da última fase, D-74); +11 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1998/99,1,Dinamo Zagreb,10,5,3,2,11,6,45,27,campeao,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo do título (tabela da última fase, D-74); +27 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1998/99,2,Rijeka,10,5,3,2,18,15,44,26,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo do título (tabela da última fase, D-74); +26 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1998/99,3,Hajduk Split,10,5,3,2,24,15,39,21,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo do título (tabela da última fase, D-74); +21 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1998/99,4,Osijek,10,3,3,4,14,16,30,18,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo do título (tabela da última fase, D-74); +18 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1998/99,5,Hrvatski Dragovoljac,10,3,1,6,15,21,23,13,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo do título (tabela da última fase, D-74); +13 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1998/99,6,Varaždin,10,2,1,7,10,19,22,15,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo do título (tabela da última fase, D-74); +15 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1998/99,7,Slaven Belupo,10,5,3,2,15,7,29,11,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Zadarkomerc–Slaven Belupo 2–1, Slaven Belupo–Zadarkomerc 1–1; números só dos jogos do grupo de rebaixamento (tabela da última fase, D-74); +11 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1998/99,8,Šibenik,10,5,2,3,21,14,29,12,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo de rebaixamento (tabela da última fase, D-74); +12 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1998/99,9,Cibalia,10,4,2,4,12,15,26,12,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Cibalia–NK Zagreb 1–1, NK Zagreb–Cibalia 2–2; números só dos jogos do grupo de rebaixamento (tabela da última fase, D-74); +12 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1998/99,10,NK Zagreb,10,4,1,5,19,16,25,12,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Cibalia–NK Zagreb 1–1, NK Zagreb–Cibalia 2–2; números só dos jogos do grupo de rebaixamento (tabela da última fase, D-74); +12 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1998/99,11,Zadar,10,4,1,5,13,14,24,11,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","pontos no confronto direto: Zadarkomerc–Slaven Belupo 2–1, Slaven Belupo–Zadarkomerc 1–1; números só dos jogos do grupo de rebaixamento (tabela da última fase, D-74); +11 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
+1998/99,12,Suhopolje,10,2,3,5,8,22,19,10,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","números só dos jogos do grupo de rebaixamento (tabela da última fase, D-74); +10 em ajuste_pontos: pontos levados (metade dos pontos da fase regular, arredondada para cima)"
 1999/00,1,Dinamo Zagreb,33,23,6,4,83,25,75,0,campeao,Wikipédia (ordem oficial),
 1999/00,2,Hajduk Split,33,17,10,6,58,30,61,0,,Wikipédia (ordem oficial),
 1999/00,3,Osijek,33,15,8,10,55,49,53,0,,Wikipédia (ordem oficial),
@@ -199,8 +199,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2005/06,6,Kamen Ingrad,32,11,5,16,33,47,38,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2005/06,7,Istra 1961,32,13,6,13,44,36,45,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2005/06,8,Slaven Belupo,32,10,11,11,46,48,41,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-2005/06,9,Cibalia,32,9,10,13,33,47,37,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-2005/06,10,NK Zagreb,32,11,4,17,26,43,37,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2005/06,9,NK Zagreb,32,11,4,17,26,43,37,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2005/06,10,Cibalia,32,9,10,13,33,47,37,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2005/06,11,Međimurje,32,9,9,14,40,51,36,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2005/06,12,Inter Zaprešić,32,8,7,17,30,53,31,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2006/07,1,Dinamo Zagreb,33,30,2,1,84,22,92,0,campeao,Wikipédia (ordem oficial),
@@ -243,8 +243,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2009/10,2,Hajduk Split,30,17,7,6,50,21,58,0,,Wikipédia (ordem oficial),
 2009/10,3,Cibalia,30,16,9,5,46,20,57,0,,Wikipédia (ordem oficial),
 2009/10,4,Šibenik,30,14,8,8,34,37,50,0,,Wikipédia (ordem oficial),
-2009/10,5,Osijek,30,13,8,9,49,36,47,0,,Wikipédia (ordem oficial),
-2009/10,6,Karlovac,30,12,11,7,32,23,47,0,,Wikipédia (ordem oficial),
+2009/10,5,Karlovac,30,12,11,7,32,23,47,0,,Wikipédia (ordem oficial),
+2009/10,6,Osijek,30,13,8,9,49,36,47,0,,Wikipédia (ordem oficial),
 2009/10,7,Slaven Belupo,30,11,10,9,44,45,43,0,,Wikipédia (ordem oficial),
 2009/10,8,Lokomotiva Zagreb,30,12,6,12,35,38,42,0,,Wikipédia (ordem oficial),
 2009/10,9,Rijeka,30,10,10,10,49,44,40,0,,Wikipédia (ordem oficial),
@@ -266,8 +266,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2010/11,9,Rijeka,30,9,12,9,29,35,39,0,,Wikipédia (ordem oficial),
 2010/11,10,Zadar,30,11,5,14,31,34,38,0,,Wikipédia (ordem oficial),
 2010/11,11,Varaždin,30,9,9,12,32,38,36,0,,Wikipédia (ordem oficial),
-2010/11,12,Šibenik,30,8,11,11,37,38,35,0,,Wikipédia (ordem oficial),
-2010/11,13,NK Zagreb,30,9,8,13,32,39,35,0,,Wikipédia (ordem oficial),
+2010/11,12,NK Zagreb,30,9,8,13,32,39,35,0,,Wikipédia (ordem oficial),
+2010/11,13,Šibenik,30,8,11,11,37,38,35,0,,Wikipédia (ordem oficial),
 2010/11,14,Lokomotiva Zagreb,30,8,9,13,24,37,33,0,,Wikipédia (ordem oficial),
 2010/11,15,Istra 1961,30,9,4,17,24,44,31,0,,Wikipédia (ordem oficial),
 2010/11,16,Hrvatski Dragovoljac,30,5,8,17,24,55,23,0,rebaixado,Wikipédia (ordem oficial),
@@ -275,8 +275,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2011/12,2,Hajduk Split,30,16,6,8,50,24,54,0,,Wikipédia (ordem oficial),
 2011/12,3,Slaven Belupo,30,14,10,6,41,27,52,0,,Wikipédia (ordem oficial),
 2011/12,4,RNK Split,30,14,8,8,43,32,50,0,,Wikipédia (ordem oficial),
-2011/12,5,Cibalia,30,13,6,11,35,35,45,0,,Wikipédia (ordem oficial),
-2011/12,6,NK Zagreb,30,13,6,11,36,42,45,0,,Wikipédia (ordem oficial),
+2011/12,5,NK Zagreb,30,13,6,11,36,42,45,0,,Wikipédia (ordem oficial),
+2011/12,6,Cibalia,30,13,6,11,35,35,45,0,,Wikipédia (ordem oficial),
 2011/12,7,Lokomotiva Zagreb,30,12,8,10,33,33,44,0,,Wikipédia (ordem oficial),
 2011/12,8,Osijek,30,11,10,9,45,38,43,0,,Wikipédia (ordem oficial),
 2011/12,9,Istra 1961,30,11,9,10,35,33,42,0,,Wikipédia (ordem oficial),
@@ -286,7 +286,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2011/12,13,Lučko,30,6,13,11,29,36,31,0,rebaixado,Wikipédia (ordem oficial),
 2011/12,14,Šibenik,30,6,9,15,27,39,27,0,rebaixado,Wikipédia (ordem oficial),
 2011/12,15,Karlovac,30,6,7,17,25,53,24,-1,rebaixado,Wikipédia (ordem oficial),Karlovac: 1 ponto a menos por não comparecer ao jogo com o Rijeka
-2011/12,16,Varaždin,30,2,3,25,16,70,8,-1,rebaixado,Wikipédia (ordem oficial),Varaždin: 1 ponto a menos por não jogar a partida com o Rijeka (estava suspenso)
+2011/12,16,Varaždin,30,2,3,25,16,70,8,-1,rebaixado,Wikipédia (ordem oficial),"Varaždin: 1 ponto a menos por não jogar a partida com o Rijeka (estava suspenso); tabela oficial da liga (https://hnl.hr/povijest/rezultati-i-poretci/?sid=21, ""VARAŽDIN (-1) *""): 24 jogos, 2-3-19, 16-52 gols, 8 pontos (os 8 jogos dados 3-0 só contam para os adversários); aqui os 30 jogos, que fecham com os jogos do pacote (D-79, CRO1-012)"
 2012/13,1,Dinamo Zagreb,33,24,5,4,68,20,77,0,campeao,Wikipédia (ordem oficial),
 2012/13,2,Lokomotiva Zagreb,33,16,9,8,54,38,57,0,,Wikipédia (ordem oficial),
 2012/13,3,Rijeka,33,15,8,10,46,42,53,0,,Wikipédia (ordem oficial),

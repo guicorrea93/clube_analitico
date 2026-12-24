@@ -319,7 +319,7 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 - tabela da RSSSF x jogos — Frem tabela [27, 13, 6, 8, 61, 44, 32] jogos [28, 14, 6, 8, 64, 45, 34]
 - tabela da RSSSF x jogos — KB tabela [27, 9, 9, 9, 40, 48, 27] jogos [26, 8, 9, 9, 37, 47, 25]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 2 posições (ex.: ['KB', 'Esbjerg'])
-- gols do artilheiro Søren Andersen: RSSSF 27, da.wikipedia 26 (fica a RSSSF)
+- gols do artilheiro Søren Andersen: RSSSF 27, da.wikipedia 26 (fica a RSSSF: o artigo da temporada na da.wikipedia ("1. division 1956-57", infobox: "Søren Andersen, Frem - 27 mål") e o do jogador ("27 mål i 24 kampe") dão 27; só a lista dá 26)
 
 ### 1958
 
@@ -590,7 +590,7 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 - Esbjerg x Randers (2014-04-17): DA no ogol; fica 0-3 pela matriz da Wikipédia
 - Viborg x AGF (2014-04-27): DA no ogol; fica 0-3 pela matriz da Wikipédia
-- gols do artilheiro Thomas Dalgaard: RSSSF 18, da.wikipedia 17 (fica a RSSSF)
+- gols do artilheiro Thomas Dalgaard: RSSSF 18, da.wikipedia 17 (fica a RSSSF: a en.wikipedia "2013–14 Danish Superliga" (tabela de artilheiros, pela UEFA) dá 18; só a lista dá 17)
 
 ### 2014/15
 

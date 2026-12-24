@@ -10,6 +10,7 @@ Fontes (cada uma numa pasta de data/coleta/bel-1/):
          lista de campeões (belgchamp.html) e de artilheiros (belgtops.html).
   wiki   Wikipédia em inglês: artigo de cada temporada (tabela final, punições), lista de campeões e de artilheiros.
   espn   ESPN (liga bel.1): hora, estádio, público, gols e cartões com minuto, nas temporadas que ela cobre.
+  wikiart  Wikipédias fr e nl: artigos de 1946/47 e 1962/63, para os gols do artilheiro (BEL1-005).
 
 Uso: python coleta/bel-1/baixar.py ogol esd fd rsssf wiki espn
 """
@@ -136,6 +137,25 @@ def espn() -> None:
         js = dias("bel.1", sorted(lista), CACHE / "espn-europa")
         arq.write_text(json.dumps(js, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"espn {temporada(a)}: {len(js)} jogos, {sum(1 for j in js if j['lances'])} com lances", flush=True)
+
+
+def wikiart() -> None:
+    """BEL1-005: artigos das temporadas de 1946/47 e 1962/63 nas Wikipédias fr e nl (artilheiro e gols, com a lista dos
+    artilheiros da Belgium Soccer History e da KBVB como referência), em data/coleta/bel-1/wikipedia-fr/ e wikipedia-nl/."""
+    from wikipedia import wikitexto
+    for lingua, titulos in (("fr", ["Championnat de Belgique de football 1946-1947",
+                                    "Championnat de Belgique de football 1962-1963"]),
+                            ("nl", ["Eerste klasse 1946-47 (voetbal België)", "Eerste klasse 1962-63 (voetbal België)"])):
+        pasta = DADOS / f"wikipedia-{lingua}"
+        pasta.mkdir(parents=True, exist_ok=True)
+        for t in titulos:
+            arq = pasta / f"{t}.wiki"
+            if arq.exists():
+                continue
+            txt = wikitexto(lingua, t, espera=3.0)
+            if txt is not None:
+                arq.write_text(txt, encoding="utf-8")
+                print(f"wiki {lingua} {t}: {len(txt)}", flush=True)
 
 
 if __name__ == "__main__":

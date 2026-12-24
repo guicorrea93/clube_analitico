@@ -319,9 +319,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1992/93,4,Radnik Velika Gorica,6,5,4,2,1,1,6,5,meio
 1992/93,4,Inter Zaprešić,7,5,4,2,1,1,8,4,meio
 1992/93,4,Zadar,8,4,4,2,0,2,4,7,meio
-1992/93,4,Cibalia,9,4,4,2,0,2,3,5,meio
+1992/93,4,Varaždin,9,4,4,1,2,1,9,8,meio
 1992/93,4,Osijek,10,4,4,2,0,2,7,5,meio
-1992/93,4,Varaždin,11,3,4,1,1,2,8,8,meio
+1992/93,4,Cibalia,11,3,4,1,1,2,3,6,meio
 1992/93,4,Dubrovnik,12,2,4,1,0,3,1,6,meio
 1992/93,4,Segesta,13,2,4,1,0,3,3,10,meio
 1992/93,4,Pazinka,14,0,4,0,0,4,1,8,meio
@@ -333,10 +333,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1992/93,5,Dinamo Zagreb,4,8,5,3,2,0,10,5,meio
 1992/93,5,Istra,5,7,5,3,1,1,8,3,meio
 1992/93,5,Inter Zaprešić,6,6,5,2,2,1,8,4,meio
-1992/93,5,Cibalia,7,5,5,2,1,2,3,5,meio
+1992/93,5,Varaždin,7,6,5,2,2,1,10,8,meio
 1992/93,5,Radnik Velika Gorica,8,5,5,2,1,2,6,6,meio
-1992/93,5,Varaždin,9,5,5,2,1,2,9,8,meio
-1992/93,5,Zadar,10,4,5,2,0,3,4,9,meio
+1992/93,5,Zadar,9,4,5,2,0,3,4,9,meio
+1992/93,5,Cibalia,10,4,5,1,2,2,3,6,meio
 1992/93,5,Segesta,11,4,5,2,0,3,4,10,meio
 1992/93,5,Osijek,12,4,5,2,0,3,8,7,meio
 1992/93,5,Belišće,13,2,5,1,0,4,6,13,meio
@@ -350,9 +350,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1992/93,6,Inter Zaprešić,5,8,6,3,2,1,11,5,meio
 1992/93,6,NK Zagreb,6,8,6,4,0,2,11,6,meio
 1992/93,6,Radnik Velika Gorica,7,7,6,3,1,2,9,7,meio
-1992/93,6,Cibalia,8,7,6,3,1,2,4,5,meio
-1992/93,6,Zadar,9,6,6,3,0,3,6,10,meio
-1992/93,6,Varaždin,10,5,6,2,1,3,10,10,meio
+1992/93,6,Zadar,8,6,6,3,0,3,6,10,meio
+1992/93,6,Cibalia,9,6,6,2,2,2,4,6,meio
+1992/93,6,Varaždin,10,6,6,2,2,2,11,10,meio
 1992/93,6,Osijek,11,4,6,2,0,4,9,10,meio
 1992/93,6,Dubrovnik,12,4,6,2,0,4,3,8,meio
 1992/93,6,Segesta,13,4,6,2,0,4,5,13,meio
@@ -365,10 +365,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1992/93,7,Istra,4,11,7,5,1,1,11,3,meio
 1992/93,7,Inter Zaprešić,5,10,7,4,2,1,15,6,meio
 1992/93,7,NK Zagreb,6,8,7,4,0,3,11,7,meio
-1992/93,7,Cibalia,7,7,7,3,1,3,5,9,meio
+1992/93,7,Varaždin,7,8,7,3,2,2,13,11,meio
 1992/93,7,Radnik Velika Gorica,8,7,7,3,1,3,10,10,meio
-1992/93,7,Varaždin,9,7,7,3,1,3,12,11,meio
-1992/93,7,Zadar,10,6,7,3,0,4,6,14,meio
+1992/93,7,Zadar,9,6,7,3,0,4,6,14,meio
+1992/93,7,Cibalia,10,6,7,2,2,3,5,10,meio
 1992/93,7,Osijek,11,6,7,3,0,4,13,10,meio
 1992/93,7,Dubrovnik,12,4,7,2,0,5,3,9,meio
 1992/93,7,Segesta,13,4,7,2,0,5,5,17,meio
@@ -383,10 +383,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1992/93,8,NK Zagreb,6,10,8,5,0,3,15,10,meio
 1992/93,8,Radnik Velika Gorica,7,9,8,4,1,3,11,10,meio
 1992/93,8,Osijek,8,8,8,4,0,4,16,12,meio
-1992/93,8,Cibalia,9,7,8,3,1,4,6,11,meio
+1992/93,8,Varaždin,9,8,8,3,2,3,16,15,meio
 1992/93,8,Zadar,10,7,8,3,1,4,7,15,meio
-1992/93,8,Varaždin,11,7,8,3,1,4,15,15,meio
-1992/93,8,Segesta,12,6,8,3,0,5,7,18,meio
+1992/93,8,Segesta,11,6,8,3,0,5,7,18,meio
+1992/93,8,Cibalia,12,6,8,2,2,4,6,12,meio
 1992/93,8,Dubrovnik,13,4,8,2,0,6,3,10,meio
 1992/93,8,Pazinka,14,4,8,1,2,5,3,10,meio
 1992/93,8,Belišće,15,3,8,1,1,6,9,20,meio
@@ -398,9 +398,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1992/93,9,Inter Zaprešić,5,12,9,5,2,2,16,8,meio
 1992/93,9,NK Zagreb,6,11,9,5,1,3,17,12,meio
 1992/93,9,Osijek,7,10,9,5,0,4,19,13,meio
-1992/93,9,Varaždin,8,9,9,4,1,4,16,15,meio
+1992/93,9,Varaždin,8,10,9,4,2,3,17,15,meio
 1992/93,9,Radnik Velika Gorica,9,9,9,4,1,4,11,13,meio
-1992/93,9,Cibalia,10,8,9,3,2,4,8,13,meio
+1992/93,9,Cibalia,10,7,9,2,3,4,8,14,meio
 1992/93,9,Zadar,11,7,9,3,1,5,7,16,meio
 1992/93,9,Segesta,12,6,9,3,0,6,7,21,meio
 1992/93,9,Pazinka,13,6,9,2,2,5,5,11,meio
@@ -415,8 +415,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1992/93,10,Inter Zaprešić,6,12,10,5,2,3,17,10,meio
 1992/93,10,Radnik Velika Gorica,7,11,10,5,1,4,13,14,meio
 1992/93,10,Osijek,8,11,10,5,1,4,20,14,meio
-1992/93,10,Cibalia,9,10,10,4,2,4,10,14,meio
-1992/93,10,Varaždin,10,9,10,4,1,5,17,17,meio
+1992/93,10,Varaždin,9,10,10,4,2,4,18,17,meio
+1992/93,10,Cibalia,10,9,10,3,3,4,10,15,meio
 1992/93,10,Segesta,11,8,10,4,0,6,9,21,meio
 1992/93,10,Zadar,12,7,10,3,1,6,8,18,meio
 1992/93,10,Pazinka,13,6,10,2,2,6,6,13,meio
@@ -428,11 +428,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1992/93,11,Rijeka,3,16,11,6,4,1,17,6,meio
 1992/93,11,NK Zagreb,4,15,11,7,1,3,21,14,meio
 1992/93,11,Istra,5,13,11,6,1,4,14,8,meio
-1992/93,11,Inter Zaprešić,6,12,11,5,2,4,18,12,meio
-1992/93,11,Osijek,7,12,11,5,2,4,22,16,meio
-1992/93,11,Cibalia,8,12,11,5,2,4,12,14,meio
-1992/93,11,Radnik Velika Gorica,9,11,11,5,1,5,15,22,meio
-1992/93,11,Varaždin,10,10,11,4,2,5,19,19,meio
+1992/93,11,Osijek,6,12,11,5,2,4,22,16,meio
+1992/93,11,Inter Zaprešić,7,12,11,5,2,4,18,12,meio
+1992/93,11,Radnik Velika Gorica,8,11,11,5,1,5,15,22,meio
+1992/93,11,Cibalia,9,11,11,4,3,4,12,15,meio
+1992/93,11,Varaždin,10,11,11,4,3,4,20,19,meio
 1992/93,11,Segesta,11,8,11,4,0,7,9,22,meio
 1992/93,11,Zadar,12,8,11,3,2,6,10,20,meio
 1992/93,11,Pazinka,13,8,11,3,2,6,8,14,meio
@@ -446,9 +446,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1992/93,12,Istra,5,14,12,6,2,4,14,8,meio
 1992/93,12,Inter Zaprešić,6,13,12,5,3,4,18,12,meio
 1992/93,12,Radnik Velika Gorica,7,13,12,6,1,5,16,22,meio
-1992/93,12,Cibalia,8,13,12,5,3,4,12,14,meio
+1992/93,12,Varaždin,8,12,12,4,4,4,22,21,meio
 1992/93,12,Osijek,9,12,12,5,2,5,23,19,meio
-1992/93,12,Varaždin,10,11,12,4,3,5,21,21,meio
+1992/93,12,Cibalia,10,12,12,4,4,4,12,15,meio
 1992/93,12,Zadar,11,9,12,3,3,6,11,21,meio
 1992/93,12,Segesta,12,9,12,4,1,7,10,23,meio
 1992/93,12,Pazinka,13,8,12,3,2,7,8,15,meio
@@ -459,12 +459,12 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1992/93,13,Hajduk Split,2,19,13,8,3,2,28,12,meio
 1992/93,13,Rijeka,3,17,13,6,5,2,18,9,meio
 1992/93,13,NK Zagreb,4,17,13,7,3,3,22,15,meio
-1992/93,13,Cibalia,5,15,13,6,3,4,13,14,meio
-1992/93,13,Inter Zaprešić,6,14,13,5,4,4,19,13,meio
-1992/93,13,Istra,7,14,13,6,2,5,14,9,meio
-1992/93,13,Radnik Velika Gorica,8,14,13,6,2,5,17,23,meio
-1992/93,13,Osijek,9,13,13,5,3,5,23,19,meio
-1992/93,13,Varaždin,10,13,13,5,3,5,23,22,meio
+1992/93,13,Inter Zaprešić,5,14,13,5,4,4,19,13,meio
+1992/93,13,Radnik Velika Gorica,6,14,13,6,2,5,17,23,meio
+1992/93,13,Varaždin,7,14,13,5,4,4,24,22,meio
+1992/93,13,Cibalia,8,14,13,5,4,4,13,15,meio
+1992/93,13,Istra,9,14,13,6,2,5,14,9,meio
+1992/93,13,Osijek,10,13,13,5,3,5,23,19,meio
 1992/93,13,Zadar,11,11,13,4,3,6,13,22,meio
 1992/93,13,Segesta,12,10,13,4,2,7,11,24,meio
 1992/93,13,Pazinka,13,9,13,3,3,7,8,15,meio
@@ -475,11 +475,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1992/93,14,Hajduk Split,2,20,14,8,4,2,28,12,meio
 1992/93,14,NK Zagreb,3,19,14,8,3,3,24,15,meio
 1992/93,14,Rijeka,4,18,14,6,6,2,19,10,meio
-1992/93,14,Cibalia,5,17,14,7,3,4,15,14,meio
+1992/93,14,Cibalia,5,16,14,6,4,4,15,15,meio
 1992/93,14,Istra,6,16,14,7,2,5,17,10,meio
 1992/93,14,Inter Zaprešić,7,15,14,5,5,4,20,14,meio
-1992/93,14,Radnik Velika Gorica,8,14,14,6,2,6,17,25,meio
-1992/93,14,Varaždin,9,14,14,5,4,5,24,23,meio
+1992/93,14,Varaždin,8,15,14,5,5,4,25,23,meio
+1992/93,14,Radnik Velika Gorica,9,14,14,6,2,6,17,25,meio
 1992/93,14,Osijek,10,14,14,5,4,5,24,20,meio
 1992/93,14,Segesta,11,12,14,5,2,7,15,25,meio
 1992/93,14,Zadar,12,11,14,4,3,7,13,24,meio
@@ -490,9 +490,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1992/93,15,Dinamo Zagreb,1,25,15,10,5,0,39,15,titulo
 1992/93,15,Hajduk Split,2,22,15,9,4,2,29,12,meio
 1992/93,15,NK Zagreb,3,20,15,8,4,3,26,17,meio
-1992/93,15,Cibalia,4,19,15,8,3,4,16,14,meio
-1992/93,15,Rijeka,5,18,15,6,6,3,21,14,meio
-1992/93,15,Varaždin,6,16,15,6,4,5,25,23,meio
+1992/93,15,Rijeka,4,18,15,6,6,3,21,14,meio
+1992/93,15,Cibalia,5,18,15,7,4,4,16,15,meio
+1992/93,15,Varaždin,6,17,15,6,5,4,26,23,meio
 1992/93,15,Istra,7,16,15,7,2,6,18,13,meio
 1992/93,15,Inter Zaprešić,8,15,15,5,5,5,20,15,meio
 1992/93,15,Radnik Velika Gorica,9,14,15,6,2,7,17,28,meio
@@ -506,11 +506,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1992/93,16,Dinamo Zagreb,1,27,16,11,5,0,44,15,titulo
 1992/93,16,Hajduk Split,2,23,16,9,5,2,31,14,meio
 1992/93,16,NK Zagreb,3,20,16,8,4,4,26,18,meio
-1992/93,16,Cibalia,4,20,16,8,4,4,18,16,meio
-1992/93,16,Rijeka,5,19,16,6,7,3,21,14,meio
-1992/93,16,Inter Zaprešić,6,16,16,5,6,5,20,15,meio
+1992/93,16,Rijeka,4,19,16,6,7,3,21,14,meio
+1992/93,16,Cibalia,5,19,16,7,5,4,18,17,meio
+1992/93,16,Varaždin,6,17,16,6,5,5,26,28,meio
 1992/93,16,Istra,7,16,16,7,2,7,19,15,meio
-1992/93,16,Varaždin,8,16,16,6,4,6,25,28,meio
+1992/93,16,Inter Zaprešić,8,16,16,5,6,5,20,15,meio
 1992/93,16,Osijek,9,16,16,6,4,6,27,21,meio
 1992/93,16,Zadar,10,15,16,6,3,7,18,25,meio
 1992/93,16,Segesta,11,14,16,6,2,8,16,26,meio
@@ -523,9 +523,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1992/93,17,Hajduk Split,2,24,17,9,6,2,32,15,meio
 1992/93,17,NK Zagreb,3,22,17,9,4,4,29,19,meio
 1992/93,17,Rijeka,4,21,17,7,7,3,23,15,meio
-1992/93,17,Cibalia,5,21,17,8,5,4,18,16,meio
-1992/93,17,Osijek,6,18,17,7,4,6,29,21,meio
-1992/93,17,Varaždin,7,18,17,7,4,6,26,28,meio
+1992/93,17,Cibalia,5,20,17,7,6,4,18,17,meio
+1992/93,17,Varaždin,6,19,17,7,5,5,27,28,meio
+1992/93,17,Osijek,7,18,17,7,4,6,29,21,meio
 1992/93,17,Inter Zaprešić,8,16,17,5,6,6,21,17,meio
 1992/93,17,Istra,9,16,17,7,2,8,20,18,meio
 1992/93,17,Zadar,10,15,17,6,3,8,18,27,meio
@@ -539,8 +539,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1992/93,18,Hajduk Split,2,25,18,9,7,2,32,15,meio
 1992/93,18,NK Zagreb,3,24,18,10,4,4,35,19,meio
 1992/93,18,Rijeka,4,22,18,7,8,3,24,16,meio
-1992/93,18,Cibalia,5,22,18,8,6,4,19,17,meio
-1992/93,18,Varaždin,6,19,18,7,5,6,26,28,meio
+1992/93,18,Cibalia,5,21,18,7,7,4,19,18,meio
+1992/93,18,Varaždin,6,20,18,7,6,5,27,28,meio
 1992/93,18,Osijek,7,18,18,7,4,7,29,23,meio
 1992/93,18,Inter Zaprešić,8,17,18,5,7,6,21,17,meio
 1992/93,18,Zadar,9,16,18,6,4,8,18,27,meio
@@ -6529,43 +6529,43 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,3,Cibalia,4,6,3,2,0,1,5,1,meio
 2009/10,3,Slaven Belupo,5,6,3,2,0,1,4,3,meio
 2009/10,3,Zadar,6,6,3,2,0,1,3,4,meio
-2009/10,3,Karlovac,7,5,3,1,2,0,2,1,meio
-2009/10,3,Šibenik,8,4,3,1,1,1,5,5,meio
-2009/10,3,Međimurje,9,4,3,1,1,1,5,7,meio
-2009/10,3,Istra 1961,10,3,3,1,0,2,6,12,meio
-2009/10,3,Lokomotiva Zagreb,11,3,3,1,0,2,3,9,meio
+2009/10,3,Varaždin,7,5,3,1,2,0,4,3,meio
+2009/10,3,Karlovac,8,5,3,1,2,0,2,1,meio
+2009/10,3,Šibenik,9,4,3,1,1,1,5,5,meio
+2009/10,3,Međimurje,10,4,3,1,1,1,5,7,meio
+2009/10,3,Istra 1961,11,3,3,1,0,2,6,12,meio
 2009/10,3,Osijek,12,2,3,0,2,1,3,4,meio
-2009/10,3,Varaždin,13,2,3,0,2,1,2,4,meio
-2009/10,3,Hajduk Split,14,1,3,0,1,2,2,4,meio
-2009/10,3,Croatia Sesvete,15,1,3,0,1,2,3,7,rebaixamento
-2009/10,3,NK Zagreb,16,0,3,0,0,3,1,8,rebaixamento
+2009/10,3,Hajduk Split,13,1,3,0,1,2,2,4,meio
+2009/10,3,Croatia Sesvete,14,1,3,0,1,2,3,7,meio
+2009/10,3,NK Zagreb,15,0,3,0,0,3,1,8,rebaixamento
+2009/10,3,Lokomotiva Zagreb,16,0,3,0,0,3,2,11,rebaixamento
 2009/10,4,Dinamo Zagreb,1,12,4,4,0,0,21,3,titulo
 2009/10,4,Cibalia,2,9,4,3,0,1,6,1,meio
 2009/10,4,Inter Zaprešić,3,8,4,2,2,0,7,3,meio
-2009/10,4,Karlovac,4,8,4,2,2,0,4,1,meio
-2009/10,4,Rijeka,5,7,4,2,1,1,10,3,meio
-2009/10,4,Slaven Belupo,6,7,4,2,1,1,4,3,meio
-2009/10,4,Međimurje,7,7,4,2,1,1,7,8,meio
-2009/10,4,Zadar,8,6,4,2,0,2,3,6,meio
-2009/10,4,Lokomotiva Zagreb,9,6,4,2,0,2,7,11,meio
+2009/10,4,Varaždin,4,8,4,2,2,0,5,3,meio
+2009/10,4,Karlovac,5,8,4,2,2,0,4,1,meio
+2009/10,4,Rijeka,6,7,4,2,1,1,10,3,meio
+2009/10,4,Slaven Belupo,7,7,4,2,1,1,4,3,meio
+2009/10,4,Međimurje,8,7,4,2,1,1,7,8,meio
+2009/10,4,Zadar,9,6,4,2,0,2,3,6,meio
 2009/10,4,Šibenik,10,5,4,1,2,1,5,5,meio
-2009/10,4,Varaždin,11,5,4,1,2,1,3,4,meio
-2009/10,4,Istra 1961,12,3,4,1,0,3,6,13,meio
+2009/10,4,Istra 1961,11,3,4,1,0,3,6,13,meio
+2009/10,4,Lokomotiva Zagreb,12,3,4,1,0,3,6,13,meio
 2009/10,4,Hajduk Split,13,2,4,0,2,2,4,6,meio
 2009/10,4,Osijek,14,2,4,0,2,2,3,9,meio
 2009/10,4,Croatia Sesvete,15,1,4,0,1,3,4,9,rebaixamento
 2009/10,4,NK Zagreb,16,0,4,0,0,4,3,12,rebaixamento
 2009/10,5,Dinamo Zagreb,1,13,5,4,1,0,21,3,titulo
 2009/10,5,Karlovac,2,11,5,3,2,0,7,2,meio
-2009/10,5,Rijeka,3,10,5,3,1,1,12,3,meio
-2009/10,5,Cibalia,4,9,5,3,0,2,6,3,meio
-2009/10,5,Lokomotiva Zagreb,5,9,5,3,0,2,9,11,meio
-2009/10,5,Inter Zaprešić,6,8,5,2,2,1,7,4,meio
-2009/10,5,Šibenik,7,8,5,2,2,1,6,5,meio
-2009/10,5,Varaždin,8,8,5,2,2,1,4,4,meio
-2009/10,5,Slaven Belupo,9,7,5,2,1,2,5,6,meio
-2009/10,5,Međimurje,10,7,5,2,1,2,8,11,meio
-2009/10,5,Zadar,11,7,5,2,1,2,3,6,meio
+2009/10,5,Varaždin,3,11,5,3,2,0,6,3,meio
+2009/10,5,Rijeka,4,10,5,3,1,1,12,3,meio
+2009/10,5,Cibalia,5,9,5,3,0,2,6,3,meio
+2009/10,5,Šibenik,6,8,5,2,2,1,6,5,meio
+2009/10,5,Inter Zaprešić,7,8,5,2,2,1,7,4,meio
+2009/10,5,Slaven Belupo,8,7,5,2,1,2,5,6,meio
+2009/10,5,Međimurje,9,7,5,2,1,2,8,11,meio
+2009/10,5,Zadar,10,7,5,2,1,2,3,6,meio
+2009/10,5,Lokomotiva Zagreb,11,6,5,2,0,3,8,13,meio
 2009/10,5,Osijek,12,5,5,1,2,2,6,10,meio
 2009/10,5,Istra 1961,13,4,5,1,1,3,8,15,meio
 2009/10,5,Hajduk Split,14,2,5,0,2,3,4,8,meio
@@ -6575,15 +6575,15 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,6,Karlovac,2,14,6,4,2,0,8,2,meio
 2009/10,6,Cibalia,3,12,6,4,0,2,10,3,meio
 2009/10,6,Šibenik,4,11,6,3,2,1,7,5,meio
-2009/10,6,Rijeka,5,10,6,3,1,2,12,4,meio
-2009/10,6,Međimurje,6,10,6,3,1,2,11,11,meio
-2009/10,6,Lokomotiva Zagreb,7,9,6,3,0,3,9,12,meio
+2009/10,6,Varaždin,5,11,6,3,2,1,6,7,meio
+2009/10,6,Rijeka,6,10,6,3,1,2,12,4,meio
+2009/10,6,Međimurje,7,10,6,3,1,2,11,11,meio
 2009/10,6,Inter Zaprešić,8,8,6,2,2,2,7,5,meio
 2009/10,6,Osijek,9,8,6,2,2,2,8,11,meio
-2009/10,6,Varaždin,10,8,6,2,2,2,4,8,meio
-2009/10,6,Istra 1961,11,7,6,2,1,3,10,16,meio
-2009/10,6,Zadar,12,7,6,2,1,3,3,9,meio
-2009/10,6,Slaven Belupo,13,7,6,2,1,3,5,12,meio
+2009/10,6,Istra 1961,10,7,6,2,1,3,10,16,meio
+2009/10,6,Zadar,11,7,6,2,1,3,3,9,meio
+2009/10,6,Slaven Belupo,12,7,6,2,1,3,5,12,meio
+2009/10,6,Lokomotiva Zagreb,13,6,6,2,0,4,8,14,meio
 2009/10,6,Hajduk Split,14,5,6,1,2,3,5,8,meio
 2009/10,6,Croatia Sesvete,15,2,6,0,2,4,7,13,rebaixamento
 2009/10,6,NK Zagreb,16,0,6,0,0,6,4,15,rebaixamento
@@ -6592,15 +6592,15 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,7,Karlovac,3,15,7,4,3,0,9,3,meio
 2009/10,7,Šibenik,4,12,7,3,3,1,7,5,meio
 2009/10,7,Rijeka,5,11,7,3,2,2,13,5,meio
-2009/10,7,Osijek,6,11,7,3,2,2,11,11,meio
-2009/10,7,Međimurje,7,10,7,3,1,3,13,14,meio
-2009/10,7,Lokomotiva Zagreb,8,10,7,3,1,3,9,12,meio
-2009/10,7,Zadar,9,10,7,3,1,3,5,9,meio
-2009/10,7,Slaven Belupo,10,10,7,3,1,3,8,14,meio
+2009/10,7,Varaždin,6,11,7,3,2,2,6,10,meio
+2009/10,7,Osijek,7,11,7,3,2,2,11,11,meio
+2009/10,7,Međimurje,8,10,7,3,1,3,13,14,meio
+2009/10,7,Slaven Belupo,9,10,7,3,1,3,8,14,meio
+2009/10,7,Zadar,10,10,7,3,1,3,5,9,meio
 2009/10,7,Inter Zaprešić,11,8,7,2,2,3,7,6,meio
 2009/10,7,Hajduk Split,12,8,7,2,2,3,8,8,meio
-2009/10,7,Varaždin,13,8,7,2,2,3,4,11,meio
-2009/10,7,Istra 1961,14,7,7,2,1,4,10,19,meio
+2009/10,7,Istra 1961,13,7,7,2,1,4,10,19,meio
+2009/10,7,Lokomotiva Zagreb,14,7,7,2,1,4,8,14,meio
 2009/10,7,Croatia Sesvete,15,2,7,0,2,5,7,15,rebaixamento
 2009/10,7,NK Zagreb,16,0,7,0,0,7,4,16,rebaixamento
 2009/10,8,Dinamo Zagreb,1,22,8,7,1,0,34,3,titulo
@@ -6609,13 +6609,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,8,Šibenik,4,15,8,4,3,1,9,6,meio
 2009/10,8,Osijek,5,14,8,4,2,2,14,11,meio
 2009/10,8,Međimurje,6,13,8,4,1,3,15,15,meio
-2009/10,8,Lokomotiva Zagreb,7,13,8,4,1,3,10,12,meio
-2009/10,8,Rijeka,8,11,8,3,2,3,13,11,meio
+2009/10,8,Rijeka,7,11,8,3,2,3,13,11,meio
+2009/10,8,Slaven Belupo,8,11,8,3,2,3,9,15,meio
 2009/10,8,Hajduk Split,9,11,8,3,2,3,10,8,meio
-2009/10,8,Slaven Belupo,10,11,8,3,2,3,9,15,meio
-2009/10,8,Zadar,11,10,8,3,1,4,5,12,meio
-2009/10,8,Inter Zaprešić,12,8,8,2,2,4,8,8,meio
-2009/10,8,Varaždin,13,8,8,2,2,4,5,13,meio
+2009/10,8,Varaždin,10,11,8,3,2,3,7,12,meio
+2009/10,8,Lokomotiva Zagreb,11,10,8,3,1,4,9,14,meio
+2009/10,8,Zadar,12,10,8,3,1,4,5,12,meio
+2009/10,8,Inter Zaprešić,13,8,8,2,2,4,8,8,meio
 2009/10,8,Istra 1961,14,8,8,2,2,4,10,19,meio
 2009/10,8,Croatia Sesvete,15,3,8,0,3,5,8,16,rebaixamento
 2009/10,8,NK Zagreb,16,0,8,0,0,8,4,18,rebaixamento
@@ -6623,16 +6623,16 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,9,Karlovac,2,18,9,5,3,1,10,4,meio
 2009/10,9,Šibenik,3,18,9,5,3,1,11,6,meio
 2009/10,9,Cibalia,4,17,9,5,2,2,11,3,meio
-2009/10,9,Rijeka,5,14,9,4,2,3,17,11,meio
-2009/10,9,Osijek,6,14,9,4,2,3,16,16,meio
-2009/10,9,Slaven Belupo,7,14,9,4,2,3,14,17,meio
-2009/10,9,Lokomotiva Zagreb,8,13,9,4,1,4,10,13,meio
-2009/10,9,Međimurje,9,13,9,4,1,4,15,19,meio
-2009/10,9,Hajduk Split,10,12,9,3,3,3,10,8,meio
+2009/10,9,Slaven Belupo,5,14,9,4,2,3,14,17,meio
+2009/10,9,Rijeka,6,14,9,4,2,3,17,11,meio
+2009/10,9,Osijek,7,14,9,4,2,3,16,16,meio
+2009/10,9,Međimurje,8,13,9,4,1,4,15,19,meio
+2009/10,9,Hajduk Split,9,12,9,3,3,3,10,8,meio
+2009/10,9,Varaždin,10,11,9,3,2,4,7,13,meio
 2009/10,9,Zadar,11,11,9,3,2,4,6,13,meio
-2009/10,9,Istra 1961,12,9,9,2,3,4,11,20,meio
-2009/10,9,Inter Zaprešić,13,8,9,2,2,5,9,10,meio
-2009/10,9,Varaždin,14,8,9,2,2,5,5,14,meio
+2009/10,9,Lokomotiva Zagreb,12,10,9,3,1,5,9,15,meio
+2009/10,9,Istra 1961,13,9,9,2,3,4,11,20,meio
+2009/10,9,Inter Zaprešić,14,8,9,2,2,5,9,10,meio
 2009/10,9,Croatia Sesvete,15,6,9,1,3,5,10,17,rebaixamento
 2009/10,9,NK Zagreb,16,0,9,0,0,9,4,20,rebaixamento
 2009/10,10,Dinamo Zagreb,1,28,10,9,1,0,37,4,titulo
@@ -6641,29 +6641,29 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,10,Šibenik,4,18,10,5,3,2,11,8,meio
 2009/10,10,Rijeka,5,17,10,5,2,3,19,12,meio
 2009/10,10,Osijek,6,17,10,5,2,3,20,18,meio
-2009/10,10,Lokomotiva Zagreb,7,16,10,5,1,4,13,13,meio
-2009/10,10,Hajduk Split,8,15,10,4,3,3,11,8,meio
+2009/10,10,Hajduk Split,7,15,10,4,3,3,11,8,meio
+2009/10,10,Zadar,8,14,10,4,2,4,7,13,meio
 2009/10,10,Slaven Belupo,9,14,10,4,2,4,14,18,meio
-2009/10,10,Zadar,10,14,10,4,2,4,7,13,meio
+2009/10,10,Lokomotiva Zagreb,10,13,10,4,1,5,12,15,meio
 2009/10,10,Međimurje,11,13,10,4,1,5,15,22,meio
-2009/10,10,Istra 1961,12,9,10,2,3,5,11,21,meio
-2009/10,10,Inter Zaprešić,13,8,10,2,2,6,11,14,meio
-2009/10,10,Varaždin,14,8,10,2,2,6,6,16,meio
+2009/10,10,Varaždin,12,11,10,3,2,5,8,15,meio
+2009/10,10,Istra 1961,13,9,10,2,3,5,11,21,meio
+2009/10,10,Inter Zaprešić,14,8,10,2,2,6,11,14,meio
 2009/10,10,Croatia Sesvete,15,6,10,1,3,6,11,19,rebaixamento
 2009/10,10,NK Zagreb,16,1,10,0,1,9,4,20,rebaixamento
 2009/10,11,Dinamo Zagreb,1,28,11,9,1,1,37,5,titulo
 2009/10,11,Cibalia,2,21,11,6,3,2,15,5,meio
 2009/10,11,Šibenik,3,21,11,6,3,2,12,8,meio
 2009/10,11,Karlovac,4,20,11,5,5,1,12,6,meio
-2009/10,11,Lokomotiva Zagreb,5,19,11,6,1,4,16,15,meio
-2009/10,11,Rijeka,6,18,11,5,3,3,20,13,meio
-2009/10,11,Osijek,7,18,11,5,3,3,21,19,meio
-2009/10,11,Slaven Belupo,8,17,11,5,2,4,17,18,meio
+2009/10,11,Rijeka,5,18,11,5,3,3,20,13,meio
+2009/10,11,Osijek,6,18,11,5,3,3,21,19,meio
+2009/10,11,Slaven Belupo,7,17,11,5,2,4,17,18,meio
+2009/10,11,Lokomotiva Zagreb,8,16,11,5,1,5,15,17,meio
 2009/10,11,Hajduk Split,9,15,11,4,3,4,11,9,meio
-2009/10,11,Zadar,10,14,11,4,2,5,10,17,meio
-2009/10,11,Međimurje,11,13,11,4,1,6,15,25,meio
-2009/10,11,Inter Zaprešić,12,11,11,3,2,6,15,17,meio
-2009/10,11,Varaždin,13,11,11,3,2,6,9,16,meio
+2009/10,11,Varaždin,10,14,11,4,2,5,11,15,meio
+2009/10,11,Zadar,11,14,11,4,2,5,10,17,meio
+2009/10,11,Međimurje,12,13,11,4,1,6,15,25,meio
+2009/10,11,Inter Zaprešić,13,11,11,3,2,6,15,17,meio
 2009/10,11,Istra 1961,14,9,11,2,3,6,11,24,meio
 2009/10,11,Croatia Sesvete,15,6,11,1,3,7,13,22,rebaixamento
 2009/10,11,NK Zagreb,16,4,11,1,1,9,5,20,rebaixamento
@@ -6674,11 +6674,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,12,Osijek,5,21,12,6,3,3,24,19,meio
 2009/10,12,Slaven Belupo,6,20,12,6,2,4,22,20,meio
 2009/10,12,Rijeka,7,19,12,5,4,3,21,14,meio
-2009/10,12,Lokomotiva Zagreb,8,19,12,6,1,5,16,18,meio
+2009/10,12,Lokomotiva Zagreb,8,16,12,5,1,6,15,20,meio
 2009/10,12,Međimurje,9,16,12,5,1,6,19,27,meio
 2009/10,12,Hajduk Split,10,15,12,4,3,5,11,10,meio
 2009/10,12,Zadar,11,15,12,4,3,5,11,18,meio
-2009/10,12,Varaždin,12,12,12,3,3,6,11,18,meio
+2009/10,12,Varaždin,12,15,12,4,3,5,13,17,meio
 2009/10,12,Inter Zaprešić,13,11,12,3,2,7,17,22,meio
 2009/10,12,Istra 1961,14,9,12,2,3,7,12,26,meio
 2009/10,12,Croatia Sesvete,15,7,12,1,4,7,15,24,rebaixamento
@@ -6689,61 +6689,61 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,13,Osijek,4,24,13,7,3,3,26,20,meio
 2009/10,13,Karlovac,5,23,13,6,5,2,13,7,meio
 2009/10,13,Slaven Belupo,6,23,13,7,2,4,25,22,meio
-2009/10,13,Lokomotiva Zagreb,7,22,13,7,1,5,17,18,meio
-2009/10,13,Rijeka,8,19,13,5,4,4,23,17,meio
+2009/10,13,Rijeka,7,19,13,5,4,4,23,17,meio
+2009/10,13,Lokomotiva Zagreb,8,19,13,6,1,6,16,20,meio
 2009/10,13,Hajduk Split,9,18,13,5,3,5,13,11,meio
 2009/10,13,Međimurje,10,16,13,5,1,7,19,30,meio
-2009/10,13,Zadar,11,15,13,4,3,6,11,19,meio
-2009/10,13,Inter Zaprešić,12,14,13,4,2,7,18,22,meio
-2009/10,13,Varaždin,13,12,13,3,3,7,12,20,meio
+2009/10,13,Varaždin,11,15,13,4,3,6,14,19,meio
+2009/10,13,Zadar,12,15,13,4,3,6,11,19,meio
+2009/10,13,Inter Zaprešić,13,14,13,4,2,7,18,22,meio
 2009/10,13,Istra 1961,14,9,13,2,3,8,12,27,meio
-2009/10,13,Croatia Sesvete,15,7,13,1,4,8,17,28,rebaixamento
-2009/10,13,NK Zagreb,16,7,13,2,1,10,11,26,rebaixamento
+2009/10,13,NK Zagreb,15,7,13,2,1,10,11,26,rebaixamento
+2009/10,13,Croatia Sesvete,16,7,13,1,4,8,17,28,rebaixamento
 2009/10,14,Dinamo Zagreb,1,32,14,10,2,2,44,8,titulo
 2009/10,14,Cibalia,2,28,14,8,4,2,22,6,meio
 2009/10,14,Osijek,3,27,14,8,3,3,31,23,meio
 2009/10,14,Šibenik,4,27,14,8,3,3,15,14,meio
 2009/10,14,Slaven Belupo,5,26,14,8,2,4,26,22,meio
 2009/10,14,Karlovac,6,23,14,6,5,3,13,9,meio
-2009/10,14,Lokomotiva Zagreb,7,22,14,7,1,6,17,19,meio
-2009/10,14,Rijeka,8,19,14,5,4,5,23,20,meio
-2009/10,14,Hajduk Split,9,19,14,5,4,5,14,12,meio
+2009/10,14,Rijeka,7,19,14,5,4,5,23,20,meio
+2009/10,14,Hajduk Split,8,19,14,5,4,5,14,12,meio
+2009/10,14,Lokomotiva Zagreb,9,19,14,6,1,7,16,21,meio
 2009/10,14,Zadar,10,18,14,5,3,6,13,19,meio
-2009/10,14,Inter Zaprešić,11,17,14,5,2,7,21,22,meio
-2009/10,14,Međimurje,12,17,14,5,2,7,20,31,meio
-2009/10,14,Varaždin,13,12,14,3,3,8,12,22,meio
+2009/10,14,Međimurje,11,17,14,5,2,7,20,31,meio
+2009/10,14,Inter Zaprešić,12,17,14,5,2,7,21,22,meio
+2009/10,14,Varaždin,13,15,14,4,3,7,14,21,meio
 2009/10,14,Istra 1961,14,12,14,3,3,8,14,27,meio
-2009/10,14,Croatia Sesvete,15,7,14,1,4,9,17,31,rebaixamento
-2009/10,14,NK Zagreb,16,7,14,2,1,11,14,31,rebaixamento
+2009/10,14,NK Zagreb,15,7,14,2,1,11,14,31,rebaixamento
+2009/10,14,Croatia Sesvete,16,7,14,1,4,9,17,31,rebaixamento
 2009/10,15,Dinamo Zagreb,1,35,15,11,2,2,47,9,titulo
 2009/10,15,Šibenik,2,30,15,9,3,3,16,14,meio
 2009/10,15,Cibalia,3,29,15,8,5,2,23,7,meio
 2009/10,15,Osijek,4,28,15,8,4,3,32,24,meio
 2009/10,15,Slaven Belupo,5,27,15,8,3,4,26,22,meio
 2009/10,15,Karlovac,6,23,15,6,5,4,14,12,meio
-2009/10,15,Hajduk Split,7,22,15,6,4,5,20,12,meio
-2009/10,15,Rijeka,8,22,15,6,4,5,25,20,meio
-2009/10,15,Lokomotiva Zagreb,9,22,15,7,1,7,17,20,meio
-2009/10,15,Inter Zaprešić,10,20,15,6,2,7,22,22,meio
+2009/10,15,Rijeka,7,22,15,6,4,5,25,20,meio
+2009/10,15,Hajduk Split,8,22,15,6,4,5,20,12,meio
+2009/10,15,Inter Zaprešić,9,20,15,6,2,7,22,22,meio
+2009/10,15,Lokomotiva Zagreb,10,19,15,6,1,8,16,22,meio
 2009/10,15,Zadar,11,18,15,5,3,7,13,23,meio
 2009/10,15,Međimurje,12,17,15,5,2,8,20,32,meio
-2009/10,15,Varaždin,13,13,15,3,4,8,12,22,meio
+2009/10,15,Varaždin,13,16,15,4,4,7,14,21,meio
 2009/10,15,Istra 1961,14,12,15,3,3,9,14,29,meio
 2009/10,15,NK Zagreb,15,10,15,3,1,11,18,31,rebaixamento
 2009/10,15,Croatia Sesvete,16,7,15,1,4,10,17,37,rebaixamento
 2009/10,16,Dinamo Zagreb,1,36,16,11,3,2,47,9,titulo
 2009/10,16,Šibenik,2,33,16,10,3,3,18,14,meio
 2009/10,16,Cibalia,3,32,16,9,5,2,25,7,meio
-2009/10,16,Osijek,4,28,16,8,4,4,32,25,meio
-2009/10,16,Slaven Belupo,5,28,16,8,4,4,29,25,meio
+2009/10,16,Slaven Belupo,4,28,16,8,4,4,29,25,meio
+2009/10,16,Osijek,5,28,16,8,4,4,32,25,meio
 2009/10,16,Karlovac,6,26,16,7,5,4,16,12,meio
 2009/10,16,Hajduk Split,7,25,16,7,4,5,21,12,meio
-2009/10,16,Lokomotiva Zagreb,8,25,16,8,1,7,20,20,meio
-2009/10,16,Rijeka,9,22,16,6,4,6,25,23,meio
+2009/10,16,Rijeka,8,22,16,6,4,6,25,23,meio
+2009/10,16,Lokomotiva Zagreb,9,22,16,7,1,8,19,22,meio
 2009/10,16,Inter Zaprešić,10,20,16,6,2,8,23,24,meio
-2009/10,16,Zadar,11,18,16,5,3,8,13,25,meio
-2009/10,16,Međimurje,12,17,16,5,2,9,20,34,meio
-2009/10,16,Varaždin,13,16,16,4,4,8,14,23,meio
+2009/10,16,Varaždin,11,19,16,5,4,7,16,22,meio
+2009/10,16,Zadar,12,18,16,5,3,8,13,25,meio
+2009/10,16,Međimurje,13,17,16,5,2,9,20,34,meio
 2009/10,16,Istra 1961,14,13,16,3,4,9,14,29,meio
 2009/10,16,NK Zagreb,15,11,16,3,2,11,21,34,rebaixamento
 2009/10,16,Croatia Sesvete,16,7,16,1,4,11,17,39,rebaixamento
@@ -6754,11 +6754,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,17,Karlovac,5,29,17,8,5,4,19,12,meio
 2009/10,17,Slaven Belupo,6,29,17,8,5,4,30,26,meio
 2009/10,17,Hajduk Split,7,28,17,8,4,5,23,13,meio
-2009/10,17,Lokomotiva Zagreb,8,28,17,9,1,7,22,21,meio
+2009/10,17,Lokomotiva Zagreb,8,25,17,8,1,8,21,23,meio
 2009/10,17,Rijeka,9,23,17,6,5,6,28,26,meio
-2009/10,17,Inter Zaprešić,10,20,17,6,2,9,24,27,meio
-2009/10,17,Zadar,11,18,17,5,3,9,14,27,meio
-2009/10,17,Varaždin,12,17,17,4,5,8,17,26,meio
+2009/10,17,Varaždin,10,20,17,5,5,7,19,25,meio
+2009/10,17,Inter Zaprešić,11,20,17,6,2,9,24,27,meio
+2009/10,17,Zadar,12,18,17,5,3,9,14,27,meio
 2009/10,17,Međimurje,13,17,17,5,2,10,21,38,meio
 2009/10,17,NK Zagreb,14,14,17,4,2,11,24,35,meio
 2009/10,17,Istra 1961,15,13,17,3,4,10,15,31,rebaixamento
@@ -6772,9 +6772,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,18,Slaven Belupo,7,29,18,8,5,5,30,31,meio
 2009/10,18,Lokomotiva Zagreb,8,28,18,9,1,8,23,23,meio
 2009/10,18,Rijeka,9,24,18,6,6,6,29,27,meio
-2009/10,18,Inter Zaprešić,10,20,18,6,2,10,24,29,meio
-2009/10,18,Varaždin,11,20,18,5,5,8,19,27,meio
-2009/10,18,Međimurje,12,20,18,6,2,10,23,39,meio
+2009/10,18,Varaždin,10,20,18,5,5,8,19,27,meio
+2009/10,18,Međimurje,11,20,18,6,2,10,23,39,meio
+2009/10,18,Inter Zaprešić,12,20,18,6,2,10,24,29,meio
 2009/10,18,Zadar,13,19,18,5,4,9,15,28,meio
 2009/10,18,NK Zagreb,14,15,18,4,3,11,25,36,meio
 2009/10,18,Istra 1961,15,13,18,3,4,11,16,33,rebaixamento
@@ -6788,10 +6788,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,19,Lokomotiva Zagreb,7,31,19,10,1,8,24,23,meio
 2009/10,19,Slaven Belupo,8,30,19,8,6,5,32,33,meio
 2009/10,19,Rijeka,9,25,19,6,7,6,30,28,meio
-2009/10,19,Inter Zaprešić,10,20,19,6,2,11,24,32,meio
-2009/10,19,Varaždin,11,20,19,5,5,9,19,29,meio
-2009/10,19,Zadar,12,20,19,5,5,9,16,29,meio
-2009/10,19,Međimurje,13,20,19,6,2,11,24,41,meio
+2009/10,19,Varaždin,10,20,19,5,5,9,19,29,meio
+2009/10,19,Međimurje,11,20,19,6,2,11,24,41,meio
+2009/10,19,Inter Zaprešić,12,20,19,6,2,11,24,32,meio
+2009/10,19,Zadar,13,20,19,5,5,9,16,29,meio
 2009/10,19,Istra 1961,14,16,19,4,4,11,18,33,meio
 2009/10,19,NK Zagreb,15,15,19,4,3,12,25,37,rebaixamento
 2009/10,19,Croatia Sesvete,16,10,19,2,4,13,19,49,rebaixamento
@@ -6801,12 +6801,12 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,20,Hajduk Split,4,35,20,10,5,5,32,14,meio
 2009/10,20,Karlovac,5,34,20,9,7,4,21,13,meio
 2009/10,20,Osijek,6,32,20,9,5,6,36,28,meio
-2009/10,20,Lokomotiva Zagreb,7,31,20,10,1,9,24,24,meio
-2009/10,20,Slaven Belupo,8,31,20,8,7,5,32,33,meio
+2009/10,20,Slaven Belupo,7,31,20,8,7,5,32,33,meio
+2009/10,20,Lokomotiva Zagreb,8,31,20,10,1,9,24,24,meio
 2009/10,20,Rijeka,9,26,20,6,8,6,31,29,meio
-2009/10,20,Inter Zaprešić,10,21,20,6,3,11,24,32,meio
-2009/10,20,Zadar,11,21,20,5,6,9,16,29,meio
-2009/10,20,Međimurje,12,21,20,6,3,11,25,42,meio
+2009/10,20,Međimurje,10,21,20,6,3,11,25,42,meio
+2009/10,20,Inter Zaprešić,11,21,20,6,3,11,24,32,meio
+2009/10,20,Zadar,12,21,20,5,6,9,16,29,meio
 2009/10,20,Varaždin,13,20,20,5,5,10,19,32,meio
 2009/10,20,Istra 1961,14,19,20,5,4,11,19,33,meio
 2009/10,20,NK Zagreb,15,18,20,5,3,12,28,37,rebaixamento
@@ -6821,16 +6821,16 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,21,Slaven Belupo,8,31,21,8,7,6,32,34,meio
 2009/10,21,Rijeka,9,26,21,6,8,7,31,30,meio
 2009/10,21,Zadar,10,24,21,6,6,9,18,29,meio
-2009/10,21,Inter Zaprešić,11,21,21,6,3,12,24,33,meio
-2009/10,21,Varaždin,12,21,21,5,6,10,20,33,meio
-2009/10,21,Međimurje,13,21,21,6,3,12,25,44,meio
+2009/10,21,Varaždin,11,21,21,5,6,10,20,33,meio
+2009/10,21,Međimurje,12,21,21,6,3,12,25,44,meio
+2009/10,21,Inter Zaprešić,13,21,21,6,3,12,24,33,meio
 2009/10,21,Istra 1961,14,20,21,5,5,11,20,34,meio
 2009/10,21,NK Zagreb,15,19,21,5,4,12,29,38,rebaixamento
 2009/10,21,Croatia Sesvete,16,11,21,2,5,14,19,50,rebaixamento
 2009/10,22,Dinamo Zagreb,1,52,22,16,4,2,62,11,titulo
 2009/10,22,Cibalia,2,44,22,12,8,2,32,10,meio
-2009/10,22,Karlovac,3,40,22,11,7,4,24,13,meio
-2009/10,22,Šibenik,4,40,22,11,7,4,22,20,meio
+2009/10,22,Šibenik,3,40,22,11,7,4,22,20,meio
+2009/10,22,Karlovac,4,40,22,11,7,4,24,13,meio
 2009/10,22,Hajduk Split,5,38,22,11,5,6,35,16,meio
 2009/10,22,Osijek,6,36,22,10,6,6,39,29,meio
 2009/10,22,Lokomotiva Zagreb,7,35,22,11,2,9,26,25,meio
@@ -6838,8 +6838,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,22,Zadar,9,27,22,7,6,9,20,30,meio
 2009/10,22,Rijeka,10,26,22,6,8,8,31,32,meio
 2009/10,22,Međimurje,11,22,22,6,4,12,26,45,meio
-2009/10,22,Inter Zaprešić,12,21,22,6,3,13,25,36,meio
-2009/10,22,Varaždin,13,21,22,5,6,11,20,35,meio
+2009/10,22,Varaždin,12,21,22,5,6,11,20,35,meio
+2009/10,22,Inter Zaprešić,13,21,22,6,3,13,25,36,meio
 2009/10,22,Istra 1961,14,20,22,5,5,12,21,37,meio
 2009/10,22,NK Zagreb,15,19,22,5,4,13,29,39,rebaixamento
 2009/10,22,Croatia Sesvete,16,11,22,2,5,15,20,52,rebaixamento
@@ -6853,8 +6853,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,23,Slaven Belupo,8,35,23,9,8,6,37,35,meio
 2009/10,23,Zadar,9,30,23,8,6,9,22,31,meio
 2009/10,23,Rijeka,10,27,23,6,9,8,33,34,meio
-2009/10,23,Inter Zaprešić,11,24,23,7,3,13,27,37,meio
-2009/10,23,Varaždin,12,24,23,6,6,11,25,36,meio
+2009/10,23,Varaždin,11,24,23,6,6,11,25,36,meio
+2009/10,23,Inter Zaprešić,12,24,23,7,3,13,27,37,meio
 2009/10,23,Međimurje,13,22,23,6,4,13,27,47,meio
 2009/10,23,Istra 1961,14,21,23,5,6,12,21,37,meio
 2009/10,23,NK Zagreb,15,20,23,5,5,13,30,40,rebaixamento
@@ -6862,8 +6862,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,24,Dinamo Zagreb,1,56,24,17,5,2,65,13,titulo
 2009/10,24,Cibalia,2,45,24,12,9,3,33,12,meio
 2009/10,24,Šibenik,3,43,24,12,7,5,26,26,meio
-2009/10,24,Hajduk Split,4,42,24,12,6,6,38,18,meio
-2009/10,24,Karlovac,5,42,24,11,9,4,25,14,meio
+2009/10,24,Karlovac,4,42,24,11,9,4,25,14,meio
+2009/10,24,Hajduk Split,5,42,24,12,6,6,38,18,meio
 2009/10,24,Slaven Belupo,6,38,24,10,8,6,38,35,meio
 2009/10,24,Osijek,7,36,24,10,6,8,40,32,meio
 2009/10,24,Lokomotiva Zagreb,8,36,24,11,3,10,26,26,meio
@@ -6901,8 +6901,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,26,Lokomotiva Zagreb,8,39,26,12,3,11,29,30,meio
 2009/10,26,Rijeka,9,33,26,8,9,9,42,38,meio
 2009/10,26,Zadar,10,30,26,8,6,12,23,36,meio
-2009/10,26,Istra 1961,11,27,26,7,6,13,25,38,meio
-2009/10,26,Inter Zaprešić,12,27,26,8,3,15,29,43,meio
+2009/10,26,Inter Zaprešić,11,27,26,8,3,15,29,43,meio
+2009/10,26,Istra 1961,12,27,26,7,6,13,25,38,meio
 2009/10,26,Varaždin,13,26,26,6,8,12,27,39,meio
 2009/10,26,Međimurje,14,26,26,7,5,14,31,53,meio
 2009/10,26,NK Zagreb,15,24,26,6,6,14,36,46,rebaixamento
@@ -6934,8 +6934,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,28,Rijeka,9,37,28,9,10,9,46,41,meio
 2009/10,28,Istra 1961,10,31,28,8,7,13,28,39,meio
 2009/10,28,Zadar,11,31,28,8,7,13,26,40,meio
-2009/10,28,NK Zagreb,12,30,28,8,6,14,42,48,meio
-2009/10,28,Varaždin,13,30,28,7,9,12,32,41,meio
+2009/10,28,Varaždin,12,30,28,7,9,12,32,41,meio
+2009/10,28,NK Zagreb,13,30,28,8,6,14,42,48,meio
 2009/10,28,Inter Zaprešić,14,30,28,9,3,16,31,45,meio
 2009/10,28,Međimurje,15,26,28,7,5,16,32,57,rebaixamento
 2009/10,28,Croatia Sesvete,16,14,28,3,5,20,28,71,rebaixamento
@@ -6959,16 +6959,16 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,30,Hajduk Split,2,58,30,17,7,6,50,21,meio
 2009/10,30,Cibalia,3,57,30,16,9,5,46,20,meio
 2009/10,30,Šibenik,4,50,30,14,8,8,34,37,meio
-2009/10,30,Osijek,5,47,30,13,8,9,49,36,meio
-2009/10,30,Karlovac,6,47,30,12,11,7,32,23,meio
+2009/10,30,Karlovac,5,47,30,12,11,7,32,23,meio
+2009/10,30,Osijek,6,47,30,13,8,9,49,36,meio
 2009/10,30,Slaven Belupo,7,43,30,11,10,9,44,45,meio
 2009/10,30,Lokomotiva Zagreb,8,42,30,12,6,12,35,38,meio
 2009/10,30,Rijeka,9,40,30,10,10,10,49,44,meio
 2009/10,30,Varaždin,10,36,30,9,9,12,36,43,meio
 2009/10,30,Istra 1961,11,35,30,9,8,13,31,40,meio
 2009/10,30,Zadar,12,34,30,9,7,14,27,41,meio
-2009/10,30,NK Zagreb,13,33,30,9,6,15,43,49,meio
-2009/10,30,Inter Zaprešić,14,33,30,10,3,17,36,50,meio
+2009/10,30,Inter Zaprešić,13,33,30,10,3,17,36,50,meio
+2009/10,30,NK Zagreb,14,33,30,9,6,15,43,49,meio
 2009/10,30,Međimurje,15,29,30,8,5,17,37,61,rebaixamento
 2009/10,30,Croatia Sesvete,16,14,30,3,5,22,30,81,rebaixamento
 2010/11,1,Hajduk Split,1,3,1,1,0,0,6,1,titulo
@@ -6993,11 +6993,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,2,Hajduk Split,4,4,2,1,1,0,8,3,meio
 2010/11,2,Cibalia,5,4,2,1,1,0,3,0,meio
 2010/11,2,RNK Split,6,3,2,1,0,1,4,1,meio
-2010/11,2,Dinamo Zagreb,7,3,2,1,0,1,5,3,meio
-2010/11,2,Karlovac,8,3,2,1,0,1,3,2,meio
-2010/11,2,Zadar,9,3,2,1,0,1,3,2,meio
+2010/11,2,Zadar,7,3,2,1,0,1,3,2,meio
+2010/11,2,Varaždin,8,3,2,1,0,1,2,5,meio
+2010/11,2,Dinamo Zagreb,9,3,2,1,0,1,5,3,meio
 2010/11,2,Lokomotiva Zagreb,10,3,2,1,0,1,3,4,meio
-2010/11,2,Varaždin,11,3,2,1,0,1,2,5,meio
+2010/11,2,Karlovac,11,3,2,1,0,1,3,2,meio
 2010/11,2,Šibenik,12,1,2,0,1,1,0,1,meio
 2010/11,2,Osijek,13,1,2,0,1,1,2,5,meio
 2010/11,2,Hrvatski Dragovoljac,14,0,2,0,0,2,2,6,meio
@@ -7026,14 +7026,14 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,4,Cibalia,5,8,4,2,2,0,4,0,meio
 2010/11,4,Dinamo Zagreb,6,7,4,2,1,1,10,6,meio
 2010/11,4,Lokomotiva Zagreb,7,7,4,2,1,1,4,4,meio
-2010/11,4,RNK Split,8,6,4,2,0,2,7,2,meio
-2010/11,4,Karlovac,9,6,4,2,0,2,6,6,meio
+2010/11,4,Karlovac,8,6,4,2,0,2,6,6,meio
+2010/11,4,RNK Split,9,6,4,2,0,2,7,2,meio
 2010/11,4,Varaždin,10,5,4,1,2,1,4,7,meio
 2010/11,4,Zadar,11,4,4,1,1,2,3,4,meio
 2010/11,4,Osijek,12,3,4,0,3,1,2,5,meio
-2010/11,4,Šibenik,13,1,4,0,1,3,0,4,meio
-2010/11,4,Hrvatski Dragovoljac,14,1,4,0,1,3,3,10,meio
-2010/11,4,Istra 1961,15,1,4,0,1,3,2,10,meio
+2010/11,4,Hrvatski Dragovoljac,13,1,4,0,1,3,3,10,meio
+2010/11,4,Istra 1961,14,1,4,0,1,3,2,10,meio
+2010/11,4,Šibenik,15,1,4,0,1,3,0,4,meio
 2010/11,4,Inter Zaprešić,16,0,4,0,0,4,0,10,rebaixamento
 2010/11,5,Hajduk Split,1,13,5,4,1,0,19,4,titulo
 2010/11,5,NK Zagreb,2,13,5,4,1,0,8,2,meio
@@ -7085,8 +7085,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,7,Hrvatski Dragovoljac,16,2,7,0,2,5,4,15,rebaixamento
 2010/11,8,Hajduk Split,1,18,8,5,3,0,22,6,titulo
 2010/11,8,Dinamo Zagreb,2,17,8,5,2,1,16,7,meio
-2010/11,8,RNK Split,3,16,8,5,1,2,12,3,meio
-2010/11,8,Rijeka,4,16,8,5,1,2,11,8,meio
+2010/11,8,Rijeka,3,16,8,5,1,2,11,8,meio
+2010/11,8,RNK Split,4,16,8,5,1,2,12,3,meio
 2010/11,8,Varaždin,5,14,8,4,2,2,9,9,meio
 2010/11,8,NK Zagreb,6,13,8,4,1,3,9,7,meio
 2010/11,8,Karlovac,7,12,8,4,0,4,9,8,meio
@@ -7105,8 +7105,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,9,NK Zagreb,4,16,9,5,1,3,12,8,meio
 2010/11,9,Rijeka,5,16,9,5,1,3,12,11,meio
 2010/11,9,Slaven Belupo,6,15,9,5,0,4,9,8,meio
-2010/11,9,Cibalia,7,14,9,4,2,3,10,6,meio
-2010/11,9,Varaždin,8,14,9,4,2,3,9,11,meio
+2010/11,9,Varaždin,7,14,9,4,2,3,9,11,meio
+2010/11,9,Cibalia,8,14,9,4,2,3,10,6,meio
 2010/11,9,Osijek,9,13,9,3,4,2,11,11,meio
 2010/11,9,Karlovac,10,12,9,4,0,5,9,9,meio
 2010/11,9,Inter Zaprešić,11,12,9,4,0,5,9,12,meio
@@ -7121,11 +7121,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,10,Rijeka,4,19,10,6,1,3,15,11,meio
 2010/11,10,NK Zagreb,5,17,10,5,2,3,12,8,meio
 2010/11,10,Slaven Belupo,6,16,10,5,1,4,10,9,meio
-2010/11,10,Cibalia,7,15,10,4,3,3,11,7,meio
-2010/11,10,Varaždin,8,15,10,4,3,3,9,11,meio
+2010/11,10,Varaždin,7,15,10,4,3,3,9,11,meio
+2010/11,10,Cibalia,8,15,10,4,3,3,11,7,meio
 2010/11,10,Karlovac,9,13,10,4,1,5,10,10,meio
-2010/11,10,Osijek,10,13,10,3,4,3,11,12,meio
-2010/11,10,Inter Zaprešić,11,13,10,4,1,5,9,12,meio
+2010/11,10,Inter Zaprešić,10,13,10,4,1,5,9,12,meio
+2010/11,10,Osijek,11,13,10,3,4,3,11,12,meio
 2010/11,10,Lokomotiva Zagreb,12,11,10,3,2,5,7,17,meio
 2010/11,10,Zadar,13,10,10,3,1,6,13,19,meio
 2010/11,10,Šibenik,14,9,10,2,3,5,8,11,meio
@@ -7135,8 +7135,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,11,Hajduk Split,2,25,11,7,4,0,26,7,meio
 2010/11,11,RNK Split,3,22,11,7,1,3,14,6,meio
 2010/11,11,Rijeka,4,20,11,6,2,3,15,11,meio
-2010/11,11,Cibalia,5,18,11,5,3,3,14,7,meio
-2010/11,11,Varaždin,6,18,11,5,3,3,11,12,meio
+2010/11,11,Varaždin,5,18,11,5,3,3,11,12,meio
+2010/11,11,Cibalia,6,18,11,5,3,3,14,7,meio
 2010/11,11,NK Zagreb,7,17,11,5,2,4,13,10,meio
 2010/11,11,Karlovac,8,16,11,5,1,5,12,11,meio
 2010/11,11,Slaven Belupo,9,16,11,5,1,5,10,10,meio
@@ -7150,13 +7150,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,12,Dinamo Zagreb,1,29,12,9,2,1,26,8,titulo
 2010/11,12,Hajduk Split,2,25,12,7,4,1,27,9,meio
 2010/11,12,RNK Split,3,23,12,7,2,3,15,7,meio
-2010/11,12,Cibalia,4,21,12,6,3,3,16,8,meio
-2010/11,12,Varaždin,5,21,12,6,3,3,13,13,meio
+2010/11,12,Varaždin,4,21,12,6,3,3,13,13,meio
+2010/11,12,Cibalia,5,21,12,6,3,3,16,8,meio
 2010/11,12,NK Zagreb,6,20,12,6,2,4,15,11,meio
 2010/11,12,Rijeka,7,20,12,6,2,4,16,16,meio
 2010/11,12,Inter Zaprešić,8,17,12,5,2,5,11,13,meio
-2010/11,12,Osijek,9,16,12,4,4,4,17,16,meio
-2010/11,12,Karlovac,10,16,12,5,1,6,13,13,meio
+2010/11,12,Karlovac,9,16,12,5,1,6,13,13,meio
+2010/11,12,Osijek,10,16,12,4,4,4,17,16,meio
 2010/11,12,Slaven Belupo,11,16,12,5,1,6,11,12,meio
 2010/11,12,Lokomotiva Zagreb,12,14,12,4,2,6,10,20,meio
 2010/11,12,Zadar,13,13,12,4,1,7,17,21,meio
@@ -7170,11 +7170,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,13,Varaždin,5,22,13,6,4,3,13,13,meio
 2010/11,13,Rijeka,6,21,13,6,3,4,17,17,meio
 2010/11,13,NK Zagreb,7,20,13,6,2,5,15,13,meio
-2010/11,13,Osijek,8,17,13,4,5,4,17,16,meio
-2010/11,13,Slaven Belupo,9,17,13,5,2,6,11,12,meio
-2010/11,13,Inter Zaprešić,10,17,13,5,2,6,11,16,meio
-2010/11,13,Karlovac,11,16,13,5,1,7,13,14,meio
-2010/11,13,Zadar,12,16,13,5,1,7,18,21,meio
+2010/11,13,Slaven Belupo,8,17,13,5,2,6,11,12,meio
+2010/11,13,Inter Zaprešić,9,17,13,5,2,6,11,16,meio
+2010/11,13,Osijek,10,17,13,4,5,4,17,16,meio
+2010/11,13,Zadar,11,16,13,5,1,7,18,21,meio
+2010/11,13,Karlovac,12,16,13,5,1,7,13,14,meio
 2010/11,13,Lokomotiva Zagreb,13,15,13,4,3,6,10,20,meio
 2010/11,13,Šibenik,14,13,13,3,4,6,12,13,meio
 2010/11,13,Istra 1961,15,6,13,1,3,9,7,24,meio
@@ -7185,8 +7185,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,14,RNK Split,4,26,14,8,2,4,19,8,meio
 2010/11,14,Varaždin,5,23,14,6,5,3,15,15,meio
 2010/11,14,Rijeka,6,21,14,6,3,5,17,19,meio
-2010/11,14,Slaven Belupo,7,20,14,6,2,6,13,13,meio
-2010/11,14,NK Zagreb,8,20,14,6,2,6,16,17,meio
+2010/11,14,NK Zagreb,7,20,14,6,2,6,16,17,meio
+2010/11,14,Slaven Belupo,8,20,14,6,2,6,13,13,meio
 2010/11,14,Inter Zaprešić,9,20,14,6,2,6,13,16,meio
 2010/11,14,Karlovac,10,19,14,6,1,7,14,14,meio
 2010/11,14,Osijek,11,17,14,4,5,5,17,17,meio
@@ -7201,11 +7201,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,15,RNK Split,4,26,15,8,2,5,19,9,meio
 2010/11,15,Inter Zaprešić,5,23,15,7,2,6,15,16,meio
 2010/11,15,Varaždin,6,23,15,6,5,4,15,17,meio
-2010/11,15,Slaven Belupo,7,21,15,6,3,6,14,14,meio
-2010/11,15,Rijeka,8,21,15,6,3,6,17,20,meio
+2010/11,15,Rijeka,7,21,15,6,3,6,17,20,meio
+2010/11,15,Slaven Belupo,8,21,15,6,3,6,14,14,meio
 2010/11,15,NK Zagreb,9,20,15,6,2,7,16,18,meio
-2010/11,15,Karlovac,10,19,15,6,1,8,15,16,meio
-2010/11,15,Zadar,11,19,15,6,1,8,19,22,meio
+2010/11,15,Zadar,10,19,15,6,1,8,19,22,meio
+2010/11,15,Karlovac,11,19,15,6,1,8,15,16,meio
 2010/11,15,Osijek,12,18,15,4,6,5,18,18,meio
 2010/11,15,Šibenik,13,17,15,4,5,6,16,16,meio
 2010/11,15,Lokomotiva Zagreb,14,15,15,4,3,8,11,23,meio
@@ -7218,8 +7218,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,16,Inter Zaprešić,5,24,16,7,3,6,15,16,meio
 2010/11,16,Rijeka,6,24,16,7,3,6,20,22,meio
 2010/11,16,Varaždin,7,23,16,6,5,5,15,20,meio
-2010/11,16,Zadar,8,22,16,7,1,8,22,22,meio
-2010/11,16,Slaven Belupo,9,22,16,6,4,6,17,17,meio
+2010/11,16,Slaven Belupo,8,22,16,6,4,6,17,17,meio
+2010/11,16,Zadar,9,22,16,7,1,8,22,22,meio
 2010/11,16,Osijek,10,21,16,5,6,5,19,18,meio
 2010/11,16,Karlovac,11,20,16,6,2,8,15,16,meio
 2010/11,16,NK Zagreb,12,20,16,6,2,8,16,20,meio
@@ -7234,8 +7234,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,17,Inter Zaprešić,5,25,17,7,4,6,15,16,meio
 2010/11,17,Rijeka,6,24,17,7,3,7,20,24,meio
 2010/11,17,Varaždin,7,24,17,6,6,5,15,20,meio
-2010/11,17,Slaven Belupo,8,23,17,6,5,6,17,17,meio
-2010/11,17,Karlovac,9,23,17,7,2,8,16,16,meio
+2010/11,17,Karlovac,8,23,17,7,2,8,16,16,meio
+2010/11,17,Slaven Belupo,9,23,17,6,5,6,17,17,meio
 2010/11,17,Zadar,10,22,17,7,1,9,22,23,meio
 2010/11,17,Osijek,11,21,17,5,6,6,20,20,meio
 2010/11,17,Lokomotiva Zagreb,12,21,17,6,3,8,16,25,meio
@@ -7267,8 +7267,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,19,Varaždin,6,28,19,7,7,5,19,21,meio
 2010/11,19,Karlovac,7,26,19,8,2,9,17,17,meio
 2010/11,19,Rijeka,8,25,19,7,4,8,22,29,meio
-2010/11,19,Zadar,9,24,19,7,3,9,23,24,meio
-2010/11,19,Slaven Belupo,10,24,19,6,6,7,19,20,meio
+2010/11,19,Slaven Belupo,9,24,19,6,6,7,19,20,meio
+2010/11,19,Zadar,10,24,19,7,3,9,23,24,meio
 2010/11,19,Osijek,11,23,19,5,8,6,20,20,meio
 2010/11,19,NK Zagreb,12,22,19,6,4,9,17,22,meio
 2010/11,19,Lokomotiva Zagreb,13,22,19,6,4,9,17,27,meio
@@ -7284,8 +7284,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,20,Karlovac,7,27,20,8,3,9,17,17,meio
 2010/11,20,Osijek,8,26,20,6,8,6,22,21,meio
 2010/11,20,Rijeka,9,26,20,7,5,8,22,29,meio
-2010/11,20,Slaven Belupo,10,25,20,6,7,7,19,20,meio
-2010/11,20,NK Zagreb,11,25,20,7,4,9,19,22,meio
+2010/11,20,NK Zagreb,10,25,20,7,4,9,19,22,meio
+2010/11,20,Slaven Belupo,11,25,20,6,7,7,19,20,meio
 2010/11,20,Zadar,12,24,20,7,3,10,23,26,meio
 2010/11,20,Lokomotiva Zagreb,13,23,20,6,5,9,17,27,meio
 2010/11,20,Šibenik,14,20,20,4,8,8,22,26,meio
@@ -7312,14 +7312,14 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,22,RNK Split,3,36,22,11,3,8,28,18,meio
 2010/11,22,Inter Zaprešić,4,35,22,10,5,7,24,22,meio
 2010/11,22,Cibalia,5,32,22,9,5,8,25,17,meio
-2010/11,22,Karlovac,6,30,22,9,3,10,18,18,meio
-2010/11,22,Rijeka,7,30,22,8,6,8,23,29,meio
+2010/11,22,Rijeka,6,30,22,8,6,8,23,29,meio
+2010/11,22,Karlovac,7,30,22,9,3,10,18,18,meio
 2010/11,22,Varaždin,8,29,22,7,8,7,22,26,meio
 2010/11,22,NK Zagreb,9,28,22,8,4,10,20,24,meio
 2010/11,22,Osijek,10,27,22,6,9,7,23,23,meio
 2010/11,22,Zadar,11,27,22,8,3,11,24,27,meio
-2010/11,22,Šibenik,12,26,22,6,8,8,28,28,meio
-2010/11,22,Slaven Belupo,13,26,22,6,8,8,20,22,meio
+2010/11,22,Slaven Belupo,12,26,22,6,8,8,20,22,meio
+2010/11,22,Šibenik,13,26,22,6,8,8,28,28,meio
 2010/11,22,Lokomotiva Zagreb,14,23,22,6,5,11,19,32,meio
 2010/11,22,Istra 1961,15,18,22,5,3,14,17,37,meio
 2010/11,22,Hrvatski Dragovoljac,16,17,22,4,5,13,16,45,rebaixamento
@@ -7329,8 +7329,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,23,Cibalia,4,35,23,10,5,8,27,17,meio
 2010/11,23,Inter Zaprešić,5,35,23,10,5,8,24,23,meio
 2010/11,23,Rijeka,6,31,23,8,7,8,24,30,meio
-2010/11,23,Osijek,7,30,23,7,9,7,24,23,meio
-2010/11,23,Karlovac,8,30,23,9,3,11,18,22,meio
+2010/11,23,Karlovac,7,30,23,9,3,11,18,22,meio
+2010/11,23,Osijek,8,30,23,7,9,7,24,23,meio
 2010/11,23,Slaven Belupo,9,29,23,7,8,8,24,22,meio
 2010/11,23,Varaždin,10,29,23,7,8,8,22,28,meio
 2010/11,23,NK Zagreb,11,28,23,8,4,11,20,25,meio
@@ -7346,8 +7346,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,24,Cibalia,5,36,24,10,6,8,27,17,meio
 2010/11,24,Varaždin,6,32,24,8,8,8,25,28,meio
 2010/11,24,Rijeka,7,32,24,8,8,8,25,31,meio
-2010/11,24,Osijek,8,31,24,7,10,7,25,24,meio
-2010/11,24,Karlovac,9,31,24,9,4,11,18,22,meio
+2010/11,24,Karlovac,8,31,24,9,4,11,18,22,meio
+2010/11,24,Osijek,9,31,24,7,10,7,25,24,meio
 2010/11,24,Slaven Belupo,10,30,24,7,9,8,24,22,meio
 2010/11,24,NK Zagreb,11,29,24,8,5,11,21,26,meio
 2010/11,24,Zadar,12,28,24,8,4,12,25,29,meio
@@ -7360,13 +7360,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,25,Inter Zaprešić,3,41,25,12,5,8,30,27,meio
 2010/11,25,RNK Split,4,40,25,12,4,9,30,19,meio
 2010/11,25,Cibalia,5,36,25,10,6,9,28,19,meio
-2010/11,25,Osijek,6,34,25,8,10,7,26,24,meio
-2010/11,25,Karlovac,7,34,25,10,4,11,21,24,meio
-2010/11,25,Slaven Belupo,8,33,25,8,9,8,26,23,meio
+2010/11,25,Karlovac,6,34,25,10,4,11,21,24,meio
+2010/11,25,Osijek,7,34,25,8,10,7,26,24,meio
+2010/11,25,Rijeka,8,33,25,8,9,8,25,31,meio
 2010/11,25,Varaždin,9,33,25,8,9,8,27,30,meio
-2010/11,25,Rijeka,10,33,25,8,9,8,25,31,meio
-2010/11,25,Šibenik,11,30,25,7,9,9,34,33,meio
-2010/11,25,NK Zagreb,12,30,25,8,6,11,23,28,meio
+2010/11,25,Slaven Belupo,10,33,25,8,9,8,26,23,meio
+2010/11,25,NK Zagreb,11,30,25,8,6,11,23,28,meio
+2010/11,25,Šibenik,12,30,25,7,9,9,34,33,meio
 2010/11,25,Zadar,13,28,25,8,4,13,25,31,meio
 2010/11,25,Lokomotiva Zagreb,14,25,25,6,7,12,19,33,meio
 2010/11,25,Istra 1961,15,24,25,7,3,15,20,40,meio
@@ -7382,8 +7382,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,26,Slaven Belupo,9,33,26,8,9,9,27,25,meio
 2010/11,26,Varaždin,10,33,26,8,9,9,27,31,meio
 2010/11,26,Zadar,11,31,26,9,4,13,26,31,meio
-2010/11,26,Šibenik,12,30,26,7,9,10,34,34,meio
-2010/11,26,NK Zagreb,13,30,26,8,6,12,24,30,meio
+2010/11,26,NK Zagreb,12,30,26,8,6,12,24,30,meio
+2010/11,26,Šibenik,13,30,26,7,9,10,34,34,meio
 2010/11,26,Lokomotiva Zagreb,14,28,26,7,7,12,20,33,meio
 2010/11,26,Istra 1961,15,24,26,7,3,16,20,42,meio
 2010/11,26,Hrvatski Dragovoljac,16,20,26,4,8,14,20,50,rebaixamento
@@ -7398,8 +7398,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,27,Osijek,9,35,27,8,11,8,26,25,meio
 2010/11,27,Zadar,10,34,27,10,4,13,27,31,meio
 2010/11,27,Varaždin,11,33,27,8,9,10,27,33,meio
-2010/11,27,Šibenik,12,30,27,7,9,11,34,36,meio
-2010/11,27,NK Zagreb,13,30,27,8,6,13,25,33,meio
+2010/11,27,NK Zagreb,12,30,27,8,6,13,25,33,meio
+2010/11,27,Šibenik,13,30,27,7,9,11,34,36,meio
 2010/11,27,Lokomotiva Zagreb,14,29,27,7,8,12,20,33,meio
 2010/11,27,Istra 1961,15,27,27,8,3,16,22,42,meio
 2010/11,27,Hrvatski Dragovoljac,16,20,27,4,8,15,20,51,rebaixamento
@@ -7414,8 +7414,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,28,Slaven Belupo,9,37,28,9,10,9,32,28,meio
 2010/11,28,Zadar,10,34,28,10,4,14,29,34,meio
 2010/11,28,Varaždin,11,33,28,8,9,11,29,37,meio
-2010/11,28,Šibenik,12,31,28,7,10,11,35,37,meio
-2010/11,28,NK Zagreb,13,31,28,8,7,13,27,35,meio
+2010/11,28,NK Zagreb,12,31,28,8,7,13,27,35,meio
+2010/11,28,Šibenik,13,31,28,7,10,11,35,37,meio
 2010/11,28,Lokomotiva Zagreb,14,30,28,7,9,12,22,35,meio
 2010/11,28,Istra 1961,15,28,28,8,4,16,23,43,meio
 2010/11,28,Hrvatski Dragovoljac,16,23,28,5,8,15,22,51,rebaixamento
@@ -7446,8 +7446,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,30,Rijeka,9,39,30,9,12,9,29,35,meio
 2010/11,30,Zadar,10,38,30,11,5,14,31,34,meio
 2010/11,30,Varaždin,11,36,30,9,9,12,32,38,meio
-2010/11,30,Šibenik,12,35,30,8,11,11,37,38,meio
-2010/11,30,NK Zagreb,13,35,30,9,8,13,32,39,meio
+2010/11,30,NK Zagreb,12,35,30,9,8,13,32,39,meio
+2010/11,30,Šibenik,13,35,30,8,11,11,37,38,meio
 2010/11,30,Lokomotiva Zagreb,14,33,30,8,9,13,24,37,meio
 2010/11,30,Istra 1961,15,31,30,9,4,17,24,44,meio
 2010/11,30,Hrvatski Dragovoljac,16,23,30,5,8,17,24,55,rebaixamento
@@ -7468,15 +7468,15 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2011/12,1,Inter Zaprešić,15,0,1,0,0,1,0,2,rebaixamento
 2011/12,1,Varaždin,16,-1,1,0,0,1,0,2,rebaixamento
 2011/12,2,Dinamo Zagreb,1,6,2,2,0,0,4,0,titulo
-2011/12,2,Lokomotiva Zagreb,2,4,2,1,1,0,3,1,meio
-2011/12,2,Osijek,3,4,2,1,1,0,2,1,meio
-2011/12,2,Rijeka,4,4,2,1,1,0,2,1,meio
+2011/12,2,Osijek,2,4,2,1,1,0,2,1,meio
+2011/12,2,Rijeka,3,4,2,1,1,0,2,1,meio
+2011/12,2,Lokomotiva Zagreb,4,4,2,1,1,0,3,1,meio
 2011/12,2,Slaven Belupo,5,4,2,1,1,0,2,1,meio
 2011/12,2,Zadar,6,4,2,1,1,0,2,1,meio
-2011/12,2,NK Zagreb,7,3,2,1,0,1,3,1,meio
-2011/12,2,Hajduk Split,8,3,2,1,0,1,2,2,meio
-2011/12,2,Šibenik,9,3,2,1,0,1,2,2,meio
-2011/12,2,Cibalia,10,3,2,1,0,1,2,3,meio
+2011/12,2,Hajduk Split,7,3,2,1,0,1,2,2,meio
+2011/12,2,NK Zagreb,8,3,2,1,0,1,3,1,meio
+2011/12,2,Cibalia,9,3,2,1,0,1,2,3,meio
+2011/12,2,Šibenik,10,3,2,1,0,1,2,2,meio
 2011/12,2,Karlovac,11,2,2,1,0,1,2,4,meio
 2011/12,2,RNK Split,12,1,2,0,1,1,2,3,meio
 2011/12,2,Lučko,13,1,2,0,1,1,1,2,rebaixamento
@@ -7489,9 +7489,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2011/12,3,Zadar,4,7,3,2,1,0,4,2,meio
 2011/12,3,Hajduk Split,5,6,3,2,0,1,4,3,meio
 2011/12,3,RNK Split,6,4,3,1,1,1,5,4,meio
-2011/12,3,Rijeka,7,4,3,1,1,1,3,3,meio
-2011/12,3,Inter Zaprešić,8,4,3,1,1,1,2,3,meio
-2011/12,3,Slaven Belupo,9,4,3,1,1,1,2,3,meio
+2011/12,3,Slaven Belupo,7,4,3,1,1,1,2,3,meio
+2011/12,3,Rijeka,8,4,3,1,1,1,3,3,meio
+2011/12,3,Inter Zaprešić,9,4,3,1,1,1,2,3,meio
 2011/12,3,Istra 1961,10,3,3,1,0,2,3,3,meio
 2011/12,3,NK Zagreb,11,3,3,1,0,2,3,5,meio
 2011/12,3,Cibalia,12,3,3,1,0,2,2,4,meio
@@ -7519,9 +7519,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2011/12,5,Hajduk Split,2,12,5,4,0,1,11,3,meio
 2011/12,5,Lokomotiva Zagreb,3,11,5,3,2,0,8,1,meio
 2011/12,5,Slaven Belupo,4,10,5,3,1,1,9,6,meio
-2011/12,5,RNK Split,5,8,5,2,2,1,9,7,meio
-2011/12,5,Rijeka,6,8,5,2,2,1,5,3,meio
-2011/12,5,Osijek,7,8,5,2,2,1,8,7,meio
+2011/12,5,Osijek,5,8,5,2,2,1,8,7,meio
+2011/12,5,RNK Split,6,8,5,2,2,1,9,7,meio
+2011/12,5,Rijeka,7,8,5,2,2,1,5,3,meio
 2011/12,5,Zadar,8,8,5,2,2,1,5,6,meio
 2011/12,5,Inter Zaprešić,9,7,5,2,1,2,6,6,meio
 2011/12,5,NK Zagreb,10,6,5,2,0,3,4,9,meio
@@ -7534,8 +7534,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2011/12,6,Dinamo Zagreb,1,18,6,6,0,0,16,0,titulo
 2011/12,6,Hajduk Split,2,13,6,4,1,1,12,4,meio
 2011/12,6,Slaven Belupo,3,13,6,4,1,1,12,6,meio
-2011/12,6,Lokomotiva Zagreb,4,11,6,3,2,1,9,3,meio
-2011/12,6,Rijeka,5,11,6,3,2,1,6,3,meio
+2011/12,6,Rijeka,4,11,6,3,2,1,6,3,meio
+2011/12,6,Lokomotiva Zagreb,5,11,6,3,2,1,9,3,meio
 2011/12,6,Osijek,6,11,6,3,2,1,9,7,meio
 2011/12,6,Inter Zaprešić,7,10,6,3,1,2,8,6,meio
 2011/12,6,RNK Split,8,9,6,2,3,1,10,8,meio
@@ -7567,8 +7567,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2011/12,8,Hajduk Split,2,17,8,5,2,1,15,5,meio
 2011/12,8,Inter Zaprešić,3,16,8,5,1,2,10,6,meio
 2011/12,8,RNK Split,4,15,8,4,3,1,13,9,meio
-2011/12,8,Slaven Belupo,5,14,8,4,2,2,13,9,meio
-2011/12,8,Osijek,6,14,8,4,2,2,11,9,meio
+2011/12,8,Osijek,5,14,8,4,2,2,11,9,meio
+2011/12,8,Slaven Belupo,6,14,8,4,2,2,13,9,meio
 2011/12,8,NK Zagreb,7,13,8,4,1,3,9,12,meio
 2011/12,8,Rijeka,8,12,8,3,3,2,10,8,meio
 2011/12,8,Lokomotiva Zagreb,9,11,8,3,2,3,11,7,meio
@@ -7585,8 +7585,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2011/12,9,Osijek,4,17,9,5,2,2,12,9,meio
 2011/12,9,Inter Zaprešić,5,16,9,5,1,3,10,7,meio
 2011/12,9,Slaven Belupo,6,14,9,4,2,3,14,13,meio
-2011/12,9,Rijeka,7,13,9,3,4,2,10,8,meio
-2011/12,9,Zadar,8,13,9,3,4,2,11,13,meio
+2011/12,9,Zadar,7,13,9,3,4,2,11,13,meio
+2011/12,9,Rijeka,8,13,9,3,4,2,10,8,meio
 2011/12,9,NK Zagreb,9,13,9,4,1,4,9,13,meio
 2011/12,9,Lokomotiva Zagreb,10,11,9,3,2,4,12,9,meio
 2011/12,9,Istra 1961,11,10,9,2,4,3,8,10,meio
@@ -7599,14 +7599,14 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2011/12,10,Hajduk Split,2,21,10,6,3,1,20,7,meio
 2011/12,10,RNK Split,3,21,10,6,3,1,18,11,meio
 2011/12,10,Osijek,4,18,10,5,3,2,14,11,meio
-2011/12,10,Inter Zaprešić,5,17,10,5,2,3,11,8,meio
-2011/12,10,Slaven Belupo,6,17,10,5,2,3,15,13,meio
+2011/12,10,Slaven Belupo,5,17,10,5,2,3,15,13,meio
+2011/12,10,Inter Zaprešić,6,17,10,5,2,3,11,8,meio
 2011/12,10,NK Zagreb,7,16,10,5,1,4,11,14,meio
 2011/12,10,Rijeka,8,13,10,3,4,3,11,10,meio
 2011/12,10,Zadar,9,13,10,3,4,3,12,16,meio
 2011/12,10,Cibalia,10,13,10,4,1,5,8,13,meio
-2011/12,10,Lokomotiva Zagreb,11,11,10,3,2,5,12,10,meio
-2011/12,10,Istra 1961,12,11,10,2,5,3,9,11,meio
+2011/12,10,Istra 1961,11,11,10,2,5,3,9,11,meio
+2011/12,10,Lokomotiva Zagreb,12,11,10,3,2,5,12,10,meio
 2011/12,10,Karlovac,13,7,10,2,2,6,8,20,rebaixamento
 2011/12,10,Lučko,14,6,10,1,3,6,6,12,rebaixamento
 2011/12,10,Šibenik,15,6,10,1,3,6,6,13,rebaixamento
@@ -7615,8 +7615,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2011/12,11,Hajduk Split,2,24,11,7,3,1,23,8,meio
 2011/12,11,RNK Split,3,21,11,6,3,2,18,13,meio
 2011/12,11,NK Zagreb,4,19,11,6,1,4,12,14,meio
-2011/12,11,Slaven Belupo,5,18,11,5,3,3,15,13,meio
-2011/12,11,Osijek,6,18,11,5,3,3,15,14,meio
+2011/12,11,Osijek,5,18,11,5,3,3,15,14,meio
+2011/12,11,Slaven Belupo,6,18,11,5,3,3,15,13,meio
 2011/12,11,Inter Zaprešić,7,17,11,5,2,4,11,10,meio
 2011/12,11,Rijeka,8,16,11,4,4,3,13,10,meio
 2011/12,11,Zadar,9,16,11,4,4,3,14,17,meio
@@ -7634,9 +7634,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2011/12,12,Inter Zaprešić,5,20,12,6,2,4,14,11,meio
 2011/12,12,Osijek,6,19,12,5,4,3,17,16,meio
 2011/12,12,NK Zagreb,7,19,12,6,1,5,13,17,meio
-2011/12,12,Rijeka,8,16,12,4,4,4,13,12,meio
-2011/12,12,Zadar,9,16,12,4,4,4,14,19,meio
-2011/12,12,Cibalia,10,16,12,5,1,6,10,16,meio
+2011/12,12,Cibalia,8,16,12,5,1,6,10,16,meio
+2011/12,12,Rijeka,9,16,12,4,4,4,13,12,meio
+2011/12,12,Zadar,10,16,12,4,4,4,14,19,meio
 2011/12,12,Lokomotiva Zagreb,11,15,12,4,3,5,13,10,meio
 2011/12,12,Istra 1961,12,11,12,2,5,5,10,15,meio
 2011/12,12,Karlovac,13,10,12,3,2,7,9,21,rebaixamento
@@ -7682,13 +7682,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2011/12,15,Osijek,5,23,15,6,5,4,22,19,meio
 2011/12,15,Inter Zaprešić,6,23,15,7,2,6,18,18,meio
 2011/12,15,Cibalia,7,21,15,6,3,6,13,18,meio
-2011/12,15,Rijeka,8,20,15,5,5,5,17,14,meio
-2011/12,15,NK Zagreb,9,20,15,6,2,7,14,21,meio
+2011/12,15,NK Zagreb,8,20,15,6,2,7,14,21,meio
+2011/12,15,Rijeka,9,20,15,5,5,5,17,14,meio
 2011/12,15,Lokomotiva Zagreb,10,19,15,5,4,6,17,16,meio
 2011/12,15,Zadar,11,19,15,5,4,6,17,25,meio
-2011/12,15,Šibenik,12,14,15,3,5,7,14,16,meio
-2011/12,15,Lučko,13,14,15,3,5,7,13,18,rebaixamento
-2011/12,15,Istra 1961,14,14,15,3,5,7,12,19,rebaixamento
+2011/12,15,Istra 1961,12,14,15,3,5,7,12,19,meio
+2011/12,15,Šibenik,13,14,15,3,5,7,14,16,rebaixamento
+2011/12,15,Lučko,14,14,15,3,5,7,13,18,rebaixamento
 2011/12,15,Karlovac,15,13,15,4,2,9,12,28,rebaixamento
 2011/12,15,Varaždin,16,4,15,1,2,12,9,31,rebaixamento
 2011/12,16,Dinamo Zagreb,1,41,16,13,2,1,37,5,titulo
@@ -7698,8 +7698,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2011/12,16,Inter Zaprešić,5,24,16,7,3,6,18,18,meio
 2011/12,16,Rijeka,6,23,16,6,5,5,18,14,meio
 2011/12,16,Osijek,7,23,16,6,5,5,22,20,meio
-2011/12,16,Lokomotiva Zagreb,8,22,16,6,4,6,18,16,meio
-2011/12,16,Cibalia,9,22,16,6,4,6,14,19,meio
+2011/12,16,Cibalia,8,22,16,6,4,6,14,19,meio
+2011/12,16,Lokomotiva Zagreb,9,22,16,6,4,6,18,16,meio
 2011/12,16,Zadar,10,22,16,6,4,6,18,25,meio
 2011/12,16,NK Zagreb,11,21,16,6,3,7,15,22,meio
 2011/12,16,Istra 1961,12,17,16,4,5,7,14,19,meio
@@ -7709,15 +7709,15 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2011/12,16,Varaždin,16,4,16,1,2,13,9,32,rebaixamento
 2011/12,17,Dinamo Zagreb,1,42,17,13,3,1,39,7,titulo
 2011/12,17,Hajduk Split,2,36,17,11,3,3,33,12,meio
-2011/12,17,RNK Split,3,31,17,9,4,4,27,20,meio
-2011/12,17,Slaven Belupo,4,31,17,9,4,4,24,17,meio
+2011/12,17,Slaven Belupo,3,31,17,9,4,4,24,17,meio
+2011/12,17,RNK Split,4,31,17,9,4,4,27,20,meio
 2011/12,17,Osijek,5,26,17,7,5,5,24,21,meio
 2011/12,17,Lokomotiva Zagreb,6,25,17,7,4,6,20,16,meio
-2011/12,17,Rijeka,7,24,17,6,6,5,19,15,meio
-2011/12,17,Inter Zaprešić,8,24,17,7,3,7,18,20,meio
+2011/12,17,Inter Zaprešić,7,24,17,7,3,7,18,20,meio
+2011/12,17,Rijeka,8,24,17,6,6,5,19,15,meio
 2011/12,17,Cibalia,9,23,17,6,5,6,16,21,meio
-2011/12,17,NK Zagreb,10,22,17,6,4,7,18,25,meio
-2011/12,17,Zadar,11,22,17,6,4,7,18,26,meio
+2011/12,17,Zadar,10,22,17,6,4,7,18,26,meio
+2011/12,17,NK Zagreb,11,22,17,6,4,7,18,25,meio
 2011/12,17,Istra 1961,12,17,17,4,5,8,15,21,meio
 2011/12,17,Lučko,13,15,17,3,6,8,14,20,rebaixamento
 2011/12,17,Šibenik,14,14,17,3,5,9,16,20,rebaixamento
@@ -7778,8 +7778,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2011/12,21,Cibalia,5,33,21,9,6,6,22,23,meio
 2011/12,21,Lokomotiva Zagreb,6,32,21,9,5,7,24,18,meio
 2011/12,21,Osijek,7,30,21,8,6,7,30,28,meio
-2011/12,21,Rijeka,8,29,21,7,8,6,24,20,meio
-2011/12,21,NK Zagreb,9,29,21,8,5,8,26,33,meio
+2011/12,21,NK Zagreb,8,29,21,8,5,8,26,33,meio
+2011/12,21,Rijeka,9,29,21,7,8,6,24,20,meio
 2011/12,21,Zadar,10,28,21,8,4,9,22,31,meio
 2011/12,21,Istra 1961,11,27,21,7,6,8,22,23,meio
 2011/12,21,Inter Zaprešić,12,25,21,7,4,10,20,26,meio
@@ -7791,12 +7791,12 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2011/12,22,Hajduk Split,2,44,22,13,5,4,42,17,meio
 2011/12,22,Slaven Belupo,3,38,22,11,5,6,27,20,meio
 2011/12,22,RNK Split,4,37,22,10,7,5,35,27,meio
-2011/12,22,Lokomotiva Zagreb,5,33,22,9,6,7,24,18,meio
-2011/12,22,Cibalia,6,33,22,9,6,7,23,26,meio
+2011/12,22,Cibalia,5,33,22,9,6,7,23,26,meio
+2011/12,22,Lokomotiva Zagreb,6,33,22,9,6,7,24,18,meio
 2011/12,22,Zadar,7,31,22,9,4,9,23,31,meio
 2011/12,22,Osijek,8,30,22,8,6,8,30,30,meio
-2011/12,22,Istra 1961,9,30,22,8,6,8,24,24,meio
-2011/12,22,NK Zagreb,10,30,22,8,6,8,26,33,meio
+2011/12,22,NK Zagreb,9,30,22,8,6,8,26,33,meio
+2011/12,22,Istra 1961,10,30,22,8,6,8,24,24,meio
 2011/12,22,Rijeka,11,29,22,7,8,7,24,21,meio
 2011/12,22,Inter Zaprešić,12,28,22,8,4,10,24,26,meio
 2011/12,22,Šibenik,13,21,22,5,6,11,22,25,rebaixamento
@@ -7809,8 +7809,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2011/12,23,RNK Split,4,37,23,10,7,6,35,28,meio
 2011/12,23,Lokomotiva Zagreb,5,36,23,10,6,7,25,18,meio
 2011/12,23,Cibalia,6,33,23,9,6,8,23,27,meio
-2011/12,23,Rijeka,7,32,23,8,8,7,25,21,meio
-2011/12,23,Zadar,8,32,23,9,5,9,23,31,meio
+2011/12,23,Zadar,7,32,23,9,5,9,23,31,meio
+2011/12,23,Rijeka,8,32,23,8,8,7,25,21,meio
 2011/12,23,Osijek,9,31,23,8,7,8,31,31,meio
 2011/12,23,Istra 1961,10,31,23,8,7,8,24,24,meio
 2011/12,23,NK Zagreb,11,30,23,8,6,9,27,35,meio
@@ -7821,12 +7821,12 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2011/12,23,Varaždin,16,8,23,2,3,18,16,49,rebaixamento
 2011/12,24,Dinamo Zagreb,1,63,24,20,3,1,61,8,titulo
 2011/12,24,Hajduk Split,2,48,24,14,6,4,44,18,meio
-2011/12,24,RNK Split,3,40,24,11,7,6,37,28,meio
-2011/12,24,Slaven Belupo,4,40,24,11,7,6,29,22,meio
-2011/12,24,Lokomotiva Zagreb,5,36,24,10,6,8,25,24,meio
-2011/12,24,Cibalia,6,36,24,10,6,8,26,27,meio
-2011/12,24,Rijeka,7,33,24,8,9,7,25,21,meio
-2011/12,24,NK Zagreb,8,33,24,9,6,9,29,35,meio
+2011/12,24,Slaven Belupo,3,40,24,11,7,6,29,22,meio
+2011/12,24,RNK Split,4,40,24,11,7,6,37,28,meio
+2011/12,24,Cibalia,5,36,24,10,6,8,26,27,meio
+2011/12,24,Lokomotiva Zagreb,6,36,24,10,6,8,25,24,meio
+2011/12,24,NK Zagreb,7,33,24,9,6,9,29,35,meio
+2011/12,24,Rijeka,8,33,24,8,9,7,25,21,meio
 2011/12,24,Istra 1961,9,32,24,8,8,8,24,24,meio
 2011/12,24,Zadar,10,32,24,9,5,10,23,33,meio
 2011/12,24,Inter Zaprešić,11,31,24,9,4,11,26,27,meio
@@ -7840,8 +7840,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2011/12,25,Slaven Belupo,3,43,25,12,7,6,32,22,meio
 2011/12,25,RNK Split,4,40,25,11,7,7,38,30,meio
 2011/12,25,Cibalia,5,39,25,11,6,8,28,28,meio
-2011/12,25,Lokomotiva Zagreb,6,36,25,10,6,9,26,26,meio
-2011/12,25,NK Zagreb,7,36,25,10,6,9,30,35,meio
+2011/12,25,NK Zagreb,6,36,25,10,6,9,30,35,meio
+2011/12,25,Lokomotiva Zagreb,7,36,25,10,6,9,26,26,meio
 2011/12,25,Istra 1961,8,35,25,9,8,8,26,25,meio
 2011/12,25,Zadar,9,35,25,10,5,10,25,34,meio
 2011/12,25,Rijeka,10,33,25,8,9,8,25,22,meio
@@ -7859,8 +7859,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2011/12,26,NK Zagreb,6,39,26,11,6,9,32,36,meio
 2011/12,26,Lokomotiva Zagreb,7,36,26,10,6,10,27,29,meio
 2011/12,26,Zadar,8,36,26,10,6,10,26,35,meio
-2011/12,26,Istra 1961,9,35,26,9,8,9,27,27,meio
-2011/12,26,Osijek,10,35,26,9,8,9,35,36,meio
+2011/12,26,Osijek,9,35,26,9,8,9,35,36,meio
+2011/12,26,Istra 1961,10,35,26,9,8,9,27,27,meio
 2011/12,26,Rijeka,11,33,26,8,9,9,25,24,meio
 2011/12,26,Inter Zaprešić,12,32,26,9,5,12,28,30,meio
 2011/12,26,Šibenik,13,24,26,6,6,14,25,36,rebaixamento
@@ -7890,8 +7890,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2011/12,28,Cibalia,5,45,28,13,6,9,35,30,meio
 2011/12,28,NK Zagreb,6,42,28,12,6,10,34,39,meio
 2011/12,28,Lokomotiva Zagreb,7,40,28,11,7,10,30,31,meio
-2011/12,28,Osijek,8,39,28,10,9,9,39,37,meio
-2011/12,28,Zadar,9,39,28,11,6,11,27,37,meio
+2011/12,28,Zadar,8,39,28,11,6,11,27,37,meio
+2011/12,28,Osijek,9,39,28,10,9,9,39,37,meio
 2011/12,28,Istra 1961,10,38,28,10,8,10,30,31,meio
 2011/12,28,Inter Zaprešić,11,35,28,10,5,13,30,32,meio
 2011/12,28,Rijeka,12,34,28,8,10,10,26,27,meio
@@ -7907,8 +7907,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2011/12,29,NK Zagreb,6,42,29,12,6,11,34,42,meio
 2011/12,29,Istra 1961,7,41,29,11,8,10,33,31,meio
 2011/12,29,Lokomotiva Zagreb,8,41,29,11,8,10,32,33,meio
-2011/12,29,Osijek,9,40,29,10,10,9,40,38,meio
-2011/12,29,Zadar,10,40,29,11,7,11,29,39,meio
+2011/12,29,Zadar,9,40,29,11,7,11,29,39,meio
+2011/12,29,Osijek,10,40,29,10,10,9,40,38,meio
 2011/12,29,Rijeka,11,35,29,8,11,10,27,28,meio
 2011/12,29,Inter Zaprešić,12,35,29,10,5,14,30,33,meio
 2011/12,29,Lučko,13,30,29,6,12,11,29,36,rebaixamento
@@ -7919,8 +7919,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2011/12,30,Hajduk Split,2,54,30,16,6,8,50,24,meio
 2011/12,30,Slaven Belupo,3,52,30,14,10,6,41,27,meio
 2011/12,30,RNK Split,4,50,30,14,8,8,43,32,meio
-2011/12,30,Cibalia,5,45,30,13,6,11,35,35,meio
-2011/12,30,NK Zagreb,6,45,30,13,6,11,36,42,meio
+2011/12,30,NK Zagreb,5,45,30,13,6,11,36,42,meio
+2011/12,30,Cibalia,6,45,30,13,6,11,35,35,meio
 2011/12,30,Lokomotiva Zagreb,7,44,30,12,8,10,33,33,meio
 2011/12,30,Osijek,8,43,30,11,10,9,45,38,meio
 2011/12,30,Istra 1961,9,42,30,11,9,10,35,33,meio
@@ -9642,91 +9642,91 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,24,Osijek,3,44,24,13,5,6,34,25,meio
 2016/17,24,Hajduk Split,4,42,24,12,6,6,40,22,meio
 2016/17,24,Slaven Belupo,5,28,24,7,7,10,24,26,meio
-2016/17,24,Lokomotiva Zagreb,6,24,24,7,3,14,27,30,meio
-2016/17,24,Istra 1961,7,23,24,5,8,11,23,36,meio
+2016/17,24,Istra 1961,6,26,24,6,8,10,24,34,meio
+2016/17,24,Lokomotiva Zagreb,7,24,24,7,3,14,27,30,meio
 2016/17,24,Inter Zaprešić,8,22,24,4,10,10,21,33,meio
 2016/17,24,RNK Split,9,15,24,3,6,15,10,35,meio
-2016/17,24,Cibalia,10,12,24,2,6,16,18,51,rebaixamento
+2016/17,24,Cibalia,10,9,24,1,6,17,16,52,rebaixamento
 2016/17,25,Rijeka,1,65,25,20,5,0,50,15,titulo
 2016/17,25,Dinamo Zagreb,2,61,25,19,4,2,44,14,meio
 2016/17,25,Osijek,3,47,25,14,5,6,36,25,meio
 2016/17,25,Hajduk Split,4,43,25,12,7,6,40,22,meio
 2016/17,25,Slaven Belupo,5,28,25,7,7,11,26,29,meio
-2016/17,25,Lokomotiva Zagreb,6,25,25,7,4,14,27,30,meio
-2016/17,25,Inter Zaprešić,7,23,25,4,11,10,21,33,meio
-2016/17,25,Istra 1961,8,23,25,5,8,12,23,39,meio
+2016/17,25,Istra 1961,6,26,25,6,8,11,24,37,meio
+2016/17,25,Lokomotiva Zagreb,7,25,25,7,4,14,27,30,meio
+2016/17,25,Inter Zaprešić,8,23,25,4,11,10,21,33,meio
 2016/17,25,RNK Split,9,16,25,3,7,15,10,35,meio
-2016/17,25,Cibalia,10,12,25,2,6,17,18,53,rebaixamento
+2016/17,25,Cibalia,10,9,25,1,6,18,16,54,rebaixamento
 2016/17,26,Rijeka,1,68,26,21,5,0,53,15,titulo
 2016/17,26,Dinamo Zagreb,2,64,26,20,4,2,46,15,meio
 2016/17,26,Osijek,3,47,26,14,5,7,37,27,meio
 2016/17,26,Hajduk Split,4,46,26,13,7,6,43,23,meio
 2016/17,26,Slaven Belupo,5,29,26,7,8,11,27,30,meio
-2016/17,26,Lokomotiva Zagreb,6,26,26,7,5,14,28,31,meio
-2016/17,26,Istra 1961,7,26,26,6,8,12,24,39,meio
+2016/17,26,Istra 1961,6,29,26,7,8,11,25,37,meio
+2016/17,26,Lokomotiva Zagreb,7,26,26,7,5,14,28,31,meio
 2016/17,26,Inter Zaprešić,8,23,26,4,11,11,22,36,meio
 2016/17,26,RNK Split,9,16,26,3,7,16,10,36,meio
-2016/17,26,Cibalia,10,12,26,2,6,18,18,56,rebaixamento
+2016/17,26,Cibalia,10,9,26,1,6,19,16,57,rebaixamento
 2016/17,27,Rijeka,1,69,27,21,6,0,54,16,titulo
 2016/17,27,Dinamo Zagreb,2,65,27,20,5,2,47,16,meio
 2016/17,27,Osijek,3,50,27,15,5,7,41,27,meio
 2016/17,27,Hajduk Split,4,47,27,13,8,6,44,24,meio
-2016/17,27,Slaven Belupo,5,30,27,7,9,11,28,31,meio
-2016/17,27,Lokomotiva Zagreb,6,29,27,8,5,14,32,32,meio
-2016/17,27,Istra 1961,7,29,27,7,8,12,25,39,meio
+2016/17,27,Istra 1961,5,32,27,8,8,11,26,37,meio
+2016/17,27,Slaven Belupo,6,30,27,7,9,11,28,31,meio
+2016/17,27,Lokomotiva Zagreb,7,29,27,8,5,14,32,32,meio
 2016/17,27,Inter Zaprešić,8,23,27,4,11,12,22,37,meio
 2016/17,27,RNK Split,9,16,27,3,7,17,10,40,meio
-2016/17,27,Cibalia,10,12,27,2,6,19,19,60,rebaixamento
+2016/17,27,Cibalia,10,9,27,1,6,20,17,61,rebaixamento
 2016/17,28,Rijeka,1,72,28,22,6,0,56,16,titulo
 2016/17,28,Dinamo Zagreb,2,68,28,21,5,2,49,17,meio
 2016/17,28,Osijek,3,53,28,16,5,7,43,27,meio
 2016/17,28,Hajduk Split,4,50,28,14,8,6,47,24,meio
-2016/17,28,Slaven Belupo,5,31,28,7,10,11,29,32,meio
-2016/17,28,Lokomotiva Zagreb,6,29,28,8,5,15,33,34,meio
-2016/17,28,Istra 1961,7,29,28,7,8,13,25,41,meio
+2016/17,28,Istra 1961,5,32,28,8,8,12,26,39,meio
+2016/17,28,Slaven Belupo,6,31,28,7,10,11,29,32,meio
+2016/17,28,Lokomotiva Zagreb,7,29,28,8,5,15,33,34,meio
 2016/17,28,Inter Zaprešić,8,24,28,4,12,12,23,38,meio
 2016/17,28,RNK Split,9,16,28,3,7,18,10,42,meio
-2016/17,28,Cibalia,10,12,28,2,6,20,19,63,rebaixamento
+2016/17,28,Cibalia,10,9,28,1,6,21,17,64,rebaixamento
 2016/17,29,Rijeka,1,73,29,22,7,0,57,17,titulo
 2016/17,29,Dinamo Zagreb,2,68,29,21,5,3,49,19,meio
 2016/17,29,Osijek,3,56,29,17,5,7,45,28,meio
 2016/17,29,Hajduk Split,4,53,29,15,8,6,49,24,meio
-2016/17,29,Slaven Belupo,5,31,29,7,10,12,30,35,meio
-2016/17,29,Lokomotiva Zagreb,6,30,29,8,6,15,33,34,meio
-2016/17,29,Istra 1961,7,30,29,7,9,13,26,42,meio
+2016/17,29,Istra 1961,5,33,29,8,9,12,27,40,meio
+2016/17,29,Slaven Belupo,6,31,29,7,10,12,30,35,meio
+2016/17,29,Lokomotiva Zagreb,7,30,29,8,6,15,33,34,meio
 2016/17,29,Inter Zaprešić,8,24,29,4,12,13,24,40,meio
 2016/17,29,RNK Split,9,17,29,3,8,18,10,42,meio
-2016/17,29,Cibalia,10,15,29,3,6,20,22,64,rebaixamento
+2016/17,29,Cibalia,10,12,29,2,6,21,20,65,rebaixamento
 2016/17,30,Rijeka,1,76,30,23,7,0,59,17,titulo
 2016/17,30,Dinamo Zagreb,2,68,30,21,5,4,50,21,meio
 2016/17,30,Hajduk Split,3,56,30,16,8,6,54,26,meio
 2016/17,30,Osijek,4,56,30,17,5,8,45,30,meio
 2016/17,30,Slaven Belupo,5,34,30,8,10,12,32,36,meio
 2016/17,30,Lokomotiva Zagreb,6,33,30,9,6,15,34,34,meio
-2016/17,30,Istra 1961,7,30,30,7,9,14,26,43,meio
+2016/17,30,Istra 1961,7,33,30,8,9,13,27,41,meio
 2016/17,30,Inter Zaprešić,8,25,30,4,13,13,25,41,meio
 2016/17,30,RNK Split,9,17,30,3,8,19,12,47,meio
-2016/17,30,Cibalia,10,16,30,3,7,20,23,65,rebaixamento
+2016/17,30,Cibalia,10,13,30,2,7,21,21,66,rebaixamento
 2016/17,31,Rijeka,1,79,31,24,7,0,61,17,titulo
 2016/17,31,Dinamo Zagreb,2,71,31,22,5,4,56,21,meio
 2016/17,31,Hajduk Split,3,59,31,17,8,6,56,26,meio
 2016/17,31,Osijek,4,59,31,18,5,8,46,30,meio
 2016/17,31,Slaven Belupo,5,35,31,8,11,12,32,36,meio
 2016/17,31,Lokomotiva Zagreb,6,33,31,9,6,16,34,35,meio
-2016/17,31,Istra 1961,7,30,31,7,9,15,26,45,meio
+2016/17,31,Istra 1961,7,33,31,8,9,14,27,43,meio
 2016/17,31,Inter Zaprešić,8,25,31,4,13,14,25,43,meio
 2016/17,31,RNK Split,9,18,31,3,9,19,12,47,meio
-2016/17,31,Cibalia,10,16,31,3,7,21,23,71,rebaixamento
+2016/17,31,Cibalia,10,13,31,2,7,22,21,72,rebaixamento
 2016/17,32,Rijeka,1,79,32,24,7,1,61,18,titulo
 2016/17,32,Dinamo Zagreb,2,74,32,23,5,4,59,21,meio
 2016/17,32,Hajduk Split,3,62,32,18,8,6,61,27,meio
 2016/17,32,Osijek,4,59,32,18,5,9,47,35,meio
 2016/17,32,Slaven Belupo,5,38,32,9,11,12,34,36,meio
 2016/17,32,Lokomotiva Zagreb,6,36,32,10,6,16,35,35,meio
-2016/17,32,Istra 1961,7,30,32,7,9,16,26,47,meio
+2016/17,32,Istra 1961,7,33,32,8,9,15,27,45,meio
 2016/17,32,Inter Zaprešić,8,25,32,4,13,15,25,46,meio
-2016/17,32,Cibalia,9,19,32,4,7,21,24,71,meio
-2016/17,32,RNK Split,10,18,32,3,9,20,12,48,rebaixamento
+2016/17,32,RNK Split,9,18,32,3,9,20,12,48,meio
+2016/17,32,Cibalia,10,16,32,3,7,22,22,72,rebaixamento
 2016/17,33,Rijeka,1,82,33,25,7,1,63,18,titulo
 2016/17,33,Dinamo Zagreb,2,77,33,24,5,4,60,21,meio
 2016/17,33,Hajduk Split,3,62,33,18,8,7,61,29,meio
@@ -12120,93 +12120,93 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,20,Rijeka,1,41,20,12,5,3,38,19,titulo
 2023/24,20,Hajduk Split,2,41,20,13,2,5,26,12,meio
 2023/24,20,Dinamo Zagreb,3,40,20,12,4,4,34,18,meio
-2023/24,20,Osijek,4,30,20,8,6,6,40,30,meio
+2023/24,20,Osijek,4,30,20,8,6,6,39,28,meio
 2023/24,20,Lokomotiva Zagreb,5,27,20,6,9,5,27,20,meio
 2023/24,20,Gorica,6,27,20,7,6,7,22,20,meio
 2023/24,20,Slaven Belupo,7,23,20,6,5,9,24,37,meio
 2023/24,20,Varaždin (2012),8,21,20,4,9,7,25,29,meio
 2023/24,20,Istra 1961,9,18,20,4,6,10,18,35,meio
-2023/24,20,Rudeš,10,4,20,0,4,16,9,43,rebaixamento
+2023/24,20,Rudeš,10,4,20,0,4,16,7,42,rebaixamento
 2023/24,21,Rijeka,1,44,21,13,5,3,41,19,titulo
 2023/24,21,Dinamo Zagreb,2,43,21,13,4,4,36,18,meio
 2023/24,21,Hajduk Split,3,42,21,13,3,5,27,13,meio
-2023/24,21,Osijek,4,31,21,8,7,6,41,31,meio
+2023/24,21,Osijek,4,31,21,8,7,6,40,29,meio
 2023/24,21,Lokomotiva Zagreb,5,28,21,6,10,5,27,20,meio
 2023/24,21,Gorica,6,27,21,7,6,8,22,22,meio
 2023/24,21,Slaven Belupo,7,26,21,7,5,9,28,37,meio
 2023/24,21,Varaždin (2012),8,22,21,4,10,7,25,29,meio
 2023/24,21,Istra 1961,9,18,21,4,6,11,18,38,meio
-2023/24,21,Rudeš,10,4,21,0,4,17,9,47,rebaixamento
+2023/24,21,Rudeš,10,4,21,0,4,17,7,46,rebaixamento
 2023/24,22,Rijeka,1,47,22,14,5,3,43,19,titulo
 2023/24,22,Hajduk Split,2,45,22,14,3,5,31,13,meio
 2023/24,22,Dinamo Zagreb,3,44,22,13,5,4,38,20,meio
-2023/24,22,Osijek,4,31,22,8,7,7,41,32,meio
+2023/24,22,Osijek,4,31,22,8,7,7,40,30,meio
 2023/24,22,Lokomotiva Zagreb,5,29,22,6,11,5,29,22,meio
 2023/24,22,Gorica,6,27,22,7,6,9,22,24,meio
 2023/24,22,Slaven Belupo,7,26,22,7,5,10,28,41,meio
 2023/24,22,Varaždin (2012),8,25,22,5,10,7,26,29,meio
 2023/24,22,Istra 1961,9,21,22,5,6,11,19,38,meio
-2023/24,22,Rudeš,10,4,22,0,4,18,9,48,rebaixamento
+2023/24,22,Rudeš,10,4,22,0,4,18,7,47,rebaixamento
 2023/24,23,Rijeka,1,50,23,15,5,3,47,19,titulo
 2023/24,23,Hajduk Split,2,48,23,15,3,5,33,13,meio
 2023/24,23,Dinamo Zagreb,3,47,23,14,5,4,39,20,meio
-2023/24,23,Osijek,4,34,23,9,7,7,44,32,meio
+2023/24,23,Osijek,4,34,23,9,7,7,43,30,meio
 2023/24,23,Lokomotiva Zagreb,5,29,23,6,11,6,29,26,meio
 2023/24,23,Gorica,6,27,23,7,6,10,22,27,meio
 2023/24,23,Slaven Belupo,7,27,23,7,6,10,29,42,meio
 2023/24,23,Varaždin (2012),8,25,23,5,10,8,26,30,meio
 2023/24,23,Istra 1961,9,22,23,5,7,11,20,39,meio
-2023/24,23,Rudeš,10,4,23,0,4,19,9,50,rebaixamento
+2023/24,23,Rudeš,10,4,23,0,4,19,7,49,rebaixamento
 2023/24,24,Rijeka,1,50,24,15,5,4,47,20,titulo
 2023/24,24,Dinamo Zagreb,2,50,24,15,5,4,40,20,meio
 2023/24,24,Hajduk Split,3,49,24,15,4,5,34,14,meio
-2023/24,24,Osijek,4,35,24,9,8,7,45,33,meio
+2023/24,24,Osijek,4,35,24,9,8,7,44,31,meio
 2023/24,24,Lokomotiva Zagreb,5,30,24,6,12,6,30,27,meio
 2023/24,24,Gorica,6,30,24,8,6,10,23,27,meio
 2023/24,24,Slaven Belupo,7,27,24,7,6,11,29,43,meio
 2023/24,24,Varaždin (2012),8,26,24,5,11,8,27,31,meio
 2023/24,24,Istra 1961,9,25,24,6,7,11,22,40,meio
-2023/24,24,Rudeš,10,4,24,0,4,20,10,52,rebaixamento
+2023/24,24,Rudeš,10,4,24,0,4,20,8,51,rebaixamento
 2023/24,25,Rijeka,1,53,25,16,5,4,49,20,titulo
 2023/24,25,Hajduk Split,2,52,25,16,4,5,35,14,meio
 2023/24,25,Dinamo Zagreb,3,51,25,15,6,4,41,21,meio
-2023/24,25,Osijek,4,36,25,9,9,7,46,34,meio
+2023/24,25,Osijek,4,36,25,9,9,7,45,32,meio
 2023/24,25,Lokomotiva Zagreb,5,33,25,7,12,6,33,29,meio
 2023/24,25,Gorica,6,30,25,8,6,11,24,29,meio
 2023/24,25,Slaven Belupo,7,27,25,7,6,12,31,46,meio
 2023/24,25,Varaždin (2012),8,26,25,5,11,9,27,33,meio
 2023/24,25,Istra 1961,9,25,25,6,7,12,22,41,meio
-2023/24,25,Rudeš,10,7,25,1,4,20,12,53,rebaixamento
+2023/24,25,Rudeš,10,7,25,1,4,20,10,52,rebaixamento
 2023/24,26,Rijeka,1,56,26,17,5,4,52,20,titulo
 2023/24,26,Hajduk Split,2,55,26,17,4,5,38,14,meio
 2023/24,26,Dinamo Zagreb,3,54,26,16,6,4,46,23,meio
-2023/24,26,Osijek,4,36,26,9,9,8,46,37,meio
+2023/24,26,Osijek,4,36,26,9,9,8,45,35,meio
 2023/24,26,Lokomotiva Zagreb,5,36,26,8,12,6,36,29,meio
 2023/24,26,Gorica,6,30,26,8,6,12,24,32,meio
 2023/24,26,Varaždin (2012),7,27,26,5,12,9,29,35,meio
 2023/24,26,Slaven Belupo,8,27,26,7,6,13,33,51,meio
 2023/24,26,Istra 1961,9,26,26,6,8,12,24,43,meio
-2023/24,26,Rudeš,10,7,26,1,4,21,12,56,rebaixamento
+2023/24,26,Rudeš,10,7,26,1,4,21,10,55,rebaixamento
 2023/24,27,Rijeka,1,59,27,18,5,4,53,20,titulo
 2023/24,27,Dinamo Zagreb,2,57,27,17,6,4,49,23,meio
 2023/24,27,Hajduk Split,3,55,27,17,4,6,39,16,meio
 2023/24,27,Lokomotiva Zagreb,4,39,27,9,12,6,38,30,meio
-2023/24,27,Osijek,5,36,27,9,9,9,46,38,meio
+2023/24,27,Osijek,5,36,27,9,9,9,45,36,meio
 2023/24,27,Gorica,6,31,27,8,7,12,24,32,meio
 2023/24,27,Varaždin (2012),7,30,27,6,12,9,30,35,meio
 2023/24,27,Slaven Belupo,8,27,27,7,6,14,33,52,meio
 2023/24,27,Istra 1961,9,27,27,6,9,12,24,43,meio
-2023/24,27,Rudeš,10,7,27,1,4,22,12,59,rebaixamento
+2023/24,27,Rudeš,10,7,27,1,4,22,10,58,rebaixamento
 2023/24,28,Rijeka,1,62,28,19,5,4,56,20,titulo
 2023/24,28,Dinamo Zagreb,2,60,28,18,6,4,50,23,meio
 2023/24,28,Hajduk Split,3,55,28,17,4,7,39,17,meio
 2023/24,28,Lokomotiva Zagreb,4,40,28,9,13,6,38,30,meio
-2023/24,28,Osijek,5,39,28,10,9,9,47,38,meio
+2023/24,28,Osijek,5,39,28,10,9,9,46,36,meio
 2023/24,28,Gorica,6,34,28,9,7,12,28,34,meio
 2023/24,28,Varaždin (2012),7,30,28,6,12,10,32,39,meio
 2023/24,28,Istra 1961,8,28,28,6,10,12,24,43,meio
 2023/24,28,Slaven Belupo,9,27,28,7,6,15,33,53,meio
-2023/24,28,Rudeš,10,7,28,1,4,23,12,62,rebaixamento
+2023/24,28,Rudeš,10,7,28,1,4,23,10,61,rebaixamento
 2023/24,29,Rijeka,1,65,29,20,5,4,57,20,titulo
 2023/24,29,Dinamo Zagreb,2,63,29,19,6,4,54,24,meio
 2023/24,29,Hajduk Split,3,55,29,17,4,8,39,18,meio
@@ -12319,94 +12319,94 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2024/25,3,Slaven Belupo,10,1,3,0,1,2,3,6,rebaixamento
 2024/25,4,Dinamo Zagreb,1,12,4,4,0,0,12,2,titulo
 2024/25,4,Rijeka,2,10,4,3,1,0,10,0,meio
-2024/25,4,Hajduk Split,3,8,4,2,2,0,6,4,meio
-2024/25,4,Šibenik,4,6,4,2,0,2,4,7,meio
+2024/25,4,Šibenik,3,9,4,3,0,1,5,4,meio
+2024/25,4,Hajduk Split,4,8,4,2,2,0,6,4,meio
 2024/25,4,Varaždin (2012),5,5,4,1,2,1,3,2,meio
-2024/25,4,Lokomotiva Zagreb,6,5,4,1,2,1,6,7,meio
-2024/25,4,Istra 1961,7,4,4,1,1,2,3,11,meio
-2024/25,4,Gorica,8,2,4,0,2,2,4,6,meio
+2024/25,4,Istra 1961,6,4,4,1,1,2,3,11,meio
+2024/25,4,Gorica,7,2,4,0,2,2,4,6,meio
+2024/25,4,Lokomotiva Zagreb,8,2,4,0,2,2,3,8,meio
 2024/25,4,Osijek,9,1,4,0,1,3,4,8,meio
 2024/25,4,Slaven Belupo,10,1,4,0,1,3,3,8,rebaixamento
 2024/25,5,Dinamo Zagreb,1,13,5,4,1,0,13,3,titulo
 2024/25,5,Rijeka,2,11,5,3,2,0,11,1,meio
 2024/25,5,Hajduk Split,3,11,5,3,2,0,7,4,meio
-2024/25,5,Varaždin (2012),4,8,5,2,2,1,4,2,meio
-2024/25,5,Istra 1961,5,7,5,2,1,2,4,11,meio
-2024/25,5,Šibenik,6,6,5,2,0,3,5,9,meio
+2024/25,5,Šibenik,4,9,5,3,0,2,6,6,meio
+2024/25,5,Varaždin (2012),5,8,5,2,2,1,4,2,meio
+2024/25,5,Istra 1961,6,7,5,2,1,2,4,11,meio
 2024/25,5,Gorica,7,5,5,1,2,2,6,7,meio
-2024/25,5,Lokomotiva Zagreb,8,5,5,1,2,2,6,8,meio
+2024/25,5,Lokomotiva Zagreb,8,2,5,0,2,3,3,9,meio
 2024/25,5,Osijek,9,1,5,0,1,4,4,9,meio
 2024/25,5,Slaven Belupo,10,1,5,0,1,4,3,9,rebaixamento
 2024/25,6,Rijeka,1,14,6,4,2,0,12,1,titulo
 2024/25,6,Hajduk Split,2,14,6,4,2,0,8,4,meio
 2024/25,6,Dinamo Zagreb,3,13,6,4,1,1,13,4,meio
-2024/25,6,Varaždin (2012),4,9,6,2,3,1,4,2,meio
-2024/25,6,Lokomotiva Zagreb,5,8,6,2,2,2,8,8,meio
-2024/25,6,Šibenik,6,7,6,2,1,3,5,9,meio
-2024/25,6,Istra 1961,7,7,6,2,1,3,4,13,meio
-2024/25,6,Gorica,8,5,6,1,2,3,6,8,meio
+2024/25,6,Šibenik,4,10,6,3,1,2,6,6,meio
+2024/25,6,Varaždin (2012),5,9,6,2,3,1,4,2,meio
+2024/25,6,Istra 1961,6,7,6,2,1,3,4,13,meio
+2024/25,6,Gorica,7,5,6,1,2,3,6,8,meio
+2024/25,6,Lokomotiva Zagreb,8,5,6,1,2,3,5,9,meio
 2024/25,6,Osijek,9,4,6,1,1,4,5,9,meio
 2024/25,6,Slaven Belupo,10,1,6,0,1,5,3,10,rebaixamento
 2024/25,7,Rijeka,1,17,7,5,2,0,15,1,titulo
 2024/25,7,Hajduk Split,2,17,7,5,2,0,12,5,meio
 2024/25,7,Dinamo Zagreb,3,13,7,4,1,2,14,8,meio
 2024/25,7,Varaždin (2012),4,12,7,3,3,1,5,2,meio
-2024/25,7,Lokomotiva Zagreb,5,8,7,2,2,3,8,9,meio
-2024/25,7,Šibenik,6,7,7,2,1,4,5,12,meio
+2024/25,7,Šibenik,5,10,7,3,1,3,6,9,meio
+2024/25,7,Osijek,6,7,7,2,1,4,6,9,meio
 2024/25,7,Istra 1961,7,7,7,2,1,4,4,14,meio
-2024/25,7,Osijek,8,7,7,2,1,4,6,9,meio
-2024/25,7,Gorica,9,5,7,1,2,4,7,12,meio
+2024/25,7,Gorica,8,5,7,1,2,4,7,12,meio
+2024/25,7,Lokomotiva Zagreb,9,5,7,1,2,4,5,10,meio
 2024/25,7,Slaven Belupo,10,4,7,1,1,5,7,11,rebaixamento
 2024/25,8,Rijeka,1,18,8,5,3,0,15,1,titulo
 2024/25,8,Hajduk Split,2,18,8,5,3,0,12,5,meio
 2024/25,8,Dinamo Zagreb,3,16,8,5,1,2,19,9,meio
 2024/25,8,Varaždin (2012),4,12,8,3,3,2,6,4,meio
-2024/25,8,Osijek,5,10,8,3,1,4,8,10,meio
-2024/25,8,Lokomotiva Zagreb,6,8,8,2,2,4,9,14,meio
+2024/25,8,Šibenik,5,11,8,3,2,3,6,9,meio
+2024/25,8,Osijek,6,10,8,3,1,4,8,10,meio
 2024/25,8,Istra 1961,7,8,8,2,2,4,4,14,meio
 2024/25,8,Gorica,8,8,8,2,2,4,9,13,meio
-2024/25,8,Šibenik,9,8,8,2,2,4,5,12,meio
+2024/25,8,Lokomotiva Zagreb,9,5,8,1,2,5,6,15,meio
 2024/25,8,Slaven Belupo,10,4,8,1,1,6,8,13,rebaixamento
 2024/25,9,Hajduk Split,1,21,9,6,3,0,16,5,titulo
 2024/25,9,Rijeka,2,19,9,5,4,0,15,1,meio
 2024/25,9,Dinamo Zagreb,3,19,9,6,1,2,20,9,meio
 2024/25,9,Varaždin (2012),4,12,9,3,3,3,6,5,meio
-2024/25,9,Lokomotiva Zagreb,5,11,9,3,2,4,11,14,meio
+2024/25,9,Šibenik,5,11,9,3,2,4,6,13,meio
 2024/25,9,Istra 1961,6,11,9,3,2,4,6,15,meio
 2024/25,9,Osijek,7,10,9,3,1,5,9,12,meio
-2024/25,9,Gorica,8,8,9,2,2,5,9,15,meio
-2024/25,9,Šibenik,9,8,9,2,2,5,5,16,meio
+2024/25,9,Lokomotiva Zagreb,8,8,9,2,2,5,8,15,meio
+2024/25,9,Gorica,9,8,9,2,2,5,9,15,meio
 2024/25,9,Slaven Belupo,10,5,9,1,2,6,8,13,rebaixamento
 2024/25,10,Hajduk Split,1,24,10,7,3,0,18,5,titulo
 2024/25,10,Rijeka,2,20,10,5,5,0,17,3,meio
 2024/25,10,Dinamo Zagreb,3,20,10,6,2,2,22,11,meio
 2024/25,10,Varaždin (2012),4,15,10,4,3,3,8,6,meio
 2024/25,10,Osijek,5,13,10,4,1,5,12,13,meio
-2024/25,10,Lokomotiva Zagreb,6,12,10,3,3,4,13,16,meio
-2024/25,10,Istra 1961,7,12,10,3,3,4,8,17,meio
-2024/25,10,Gorica,8,8,10,2,2,6,10,17,meio
-2024/25,10,Šibenik,9,8,10,2,2,6,6,19,meio
+2024/25,10,Istra 1961,6,12,10,3,3,4,8,17,meio
+2024/25,10,Šibenik,7,11,10,3,2,5,7,16,meio
+2024/25,10,Lokomotiva Zagreb,8,9,10,2,3,5,10,17,meio
+2024/25,10,Gorica,9,8,10,2,2,6,10,17,meio
 2024/25,10,Slaven Belupo,10,5,10,1,2,7,8,15,rebaixamento
 2024/25,11,Hajduk Split,1,27,11,8,3,0,20,6,titulo
 2024/25,11,Rijeka,2,21,11,5,6,0,18,4,meio
 2024/25,11,Dinamo Zagreb,3,20,11,6,2,3,24,15,meio
 2024/25,11,Osijek,4,16,11,5,1,5,16,15,meio
 2024/25,11,Varaždin (2012),5,16,11,4,4,3,9,7,meio
-2024/25,11,Lokomotiva Zagreb,6,12,11,3,3,5,14,18,meio
+2024/25,11,Šibenik,6,12,11,3,3,5,9,18,meio
 2024/25,11,Istra 1961,7,12,11,3,3,5,8,18,meio
 2024/25,11,Gorica,8,11,11,3,2,6,11,17,meio
-2024/25,11,Šibenik,9,9,11,2,3,6,8,21,meio
+2024/25,11,Lokomotiva Zagreb,9,9,11,2,3,6,11,19,meio
 2024/25,11,Slaven Belupo,10,6,11,1,3,7,10,17,rebaixamento
 2024/25,12,Hajduk Split,1,27,12,8,3,1,20,7,titulo
 2024/25,12,Rijeka,2,24,12,6,6,0,19,4,meio
 2024/25,12,Dinamo Zagreb,3,23,12,7,2,3,28,15,meio
 2024/25,12,Osijek,4,19,12,6,1,5,18,15,meio
 2024/25,12,Varaždin (2012),5,19,12,5,4,3,10,7,meio
-2024/25,12,Lokomotiva Zagreb,6,12,12,3,3,6,14,19,meio
-2024/25,12,Istra 1961,7,12,12,3,3,6,8,19,meio
+2024/25,12,Istra 1961,6,12,12,3,3,6,8,19,meio
+2024/25,12,Šibenik,7,12,12,3,3,6,9,22,meio
 2024/25,12,Gorica,8,11,12,3,2,7,11,19,meio
-2024/25,12,Šibenik,9,9,12,2,3,7,8,25,meio
-2024/25,12,Slaven Belupo,10,9,12,2,3,7,11,17,rebaixamento
+2024/25,12,Slaven Belupo,9,9,12,2,3,7,11,17,meio
+2024/25,12,Lokomotiva Zagreb,10,9,12,2,3,7,11,20,rebaixamento
 2024/25,13,Hajduk Split,1,28,13,8,4,1,21,8,titulo
 2024/25,13,Rijeka,2,25,13,6,7,0,20,5,meio
 2024/25,13,Dinamo Zagreb,3,24,13,7,3,3,30,17,meio
@@ -12658,18 +12658,18 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2025/26,1,Osijek,9,0,1,0,0,1,0,2,meio
 2025/26,1,Slaven Belupo,10,0,1,0,0,1,0,2,rebaixamento
 2025/26,2,Dinamo Zagreb,1,6,2,2,0,0,5,0,titulo
-2025/26,2,Hajduk Split,2,6,2,2,0,0,5,2,meio
+2025/26,2,Hajduk Split,2,6,2,2,0,0,4,1,meio
 2025/26,2,Rijeka,3,4,2,1,1,0,2,0,meio
 2025/26,2,Lokomotiva Zagreb,4,4,2,1,1,0,3,2,meio
 2025/26,2,Slaven Belupo,5,3,2,1,0,1,3,3,meio
 2025/26,2,Istra 1961,6,1,2,0,1,1,3,4,meio
-2025/26,2,Gorica,7,1,2,0,1,1,2,4,meio
-2025/26,2,Varaždin (2012),8,1,2,0,1,1,2,4,meio
+2025/26,2,Varaždin (2012),7,1,2,0,1,1,2,4,meio
+2025/26,2,Gorica,8,1,2,0,1,1,1,3,meio
 2025/26,2,Osijek,9,1,2,0,1,1,0,2,meio
 2025/26,2,Vukovar 1991,10,0,2,0,0,2,0,4,rebaixamento
 2025/26,3,Dinamo Zagreb,1,9,3,3,0,0,7,0,titulo
-2025/26,3,Hajduk Split,2,9,3,3,0,0,8,2,meio
-2025/26,3,Gorica,3,4,3,1,1,1,5,5,meio
+2025/26,3,Hajduk Split,2,9,3,3,0,0,7,1,meio
+2025/26,3,Gorica,3,4,3,1,1,1,4,4,meio
 2025/26,3,Rijeka,4,4,3,1,1,1,2,2,meio
 2025/26,3,Lokomotiva Zagreb,5,4,3,1,1,1,4,5,meio
 2025/26,3,Slaven Belupo,6,3,3,1,0,2,3,6,meio
@@ -12678,17 +12678,17 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2025/26,3,Osijek,9,2,3,0,2,1,0,2,meio
 2025/26,3,Vukovar 1991,10,1,3,0,1,2,1,5,rebaixamento
 2025/26,4,Dinamo Zagreb,1,12,4,4,0,0,10,0,titulo
-2025/26,4,Hajduk Split,2,12,4,4,0,0,10,2,meio
+2025/26,4,Hajduk Split,2,12,4,4,0,0,9,1,meio
 2025/26,4,Lokomotiva Zagreb,3,7,4,2,1,1,6,6,meio
 2025/26,4,Gorica,4,5,4,1,2,1,6,6,meio
 2025/26,4,Varaždin (2012),5,5,4,1,2,1,4,5,meio
 2025/26,4,Rijeka,6,4,4,1,1,2,3,4,meio
 2025/26,4,Slaven Belupo,7,3,4,1,0,3,4,8,meio
 2025/26,4,Istra 1961,8,2,4,0,2,2,4,8,meio
-2025/26,4,Vukovar 1991,9,2,4,0,2,2,2,6,meio
+2025/26,4,Vukovar 1991,9,2,4,0,2,2,3,7,meio
 2025/26,4,Osijek,10,2,4,0,2,2,0,4,rebaixamento
 2025/26,5,Dinamo Zagreb,1,13,5,4,1,0,12,2,titulo
-2025/26,5,Hajduk Split,2,13,5,4,1,0,12,4,meio
+2025/26,5,Hajduk Split,2,13,5,4,1,0,11,3,meio
 2025/26,5,Lokomotiva Zagreb,3,8,5,2,2,1,7,7,meio
 2025/26,5,Varaždin (2012),4,6,5,1,3,1,6,7,meio
 2025/26,5,Slaven Belupo,5,6,5,2,0,3,6,9,meio
@@ -12696,9 +12696,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2025/26,5,Rijeka,7,5,5,1,2,2,5,6,meio
 2025/26,5,Istra 1961,8,5,5,1,2,2,5,8,meio
 2025/26,5,Osijek,9,3,5,0,3,2,1,5,meio
-2025/26,5,Vukovar 1991,10,2,5,0,2,3,3,8,rebaixamento
+2025/26,5,Vukovar 1991,10,2,5,0,2,3,4,9,rebaixamento
 2025/26,6,Dinamo Zagreb,1,13,6,4,1,1,13,4,titulo
-2025/26,6,Hajduk Split,2,13,6,4,1,1,12,6,meio
+2025/26,6,Hajduk Split,2,13,6,4,1,1,11,5,meio
 2025/26,6,Varaždin (2012),3,9,6,2,3,1,8,7,meio
 2025/26,6,Lokomotiva Zagreb,4,9,6,2,3,1,8,8,meio
 2025/26,6,Slaven Belupo,5,9,6,3,0,3,8,10,meio
@@ -12706,9 +12706,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2025/26,6,Osijek,7,6,6,1,3,2,5,5,meio
 2025/26,6,Rijeka,8,6,6,1,3,2,6,7,meio
 2025/26,6,Istra 1961,9,5,6,1,2,3,6,10,meio
-2025/26,6,Vukovar 1991,10,2,6,0,2,4,3,12,rebaixamento
+2025/26,6,Vukovar 1991,10,2,6,0,2,4,4,13,rebaixamento
 2025/26,7,Dinamo Zagreb,1,16,7,5,1,1,15,4,titulo
-2025/26,7,Hajduk Split,2,13,7,4,1,2,12,8,meio
+2025/26,7,Hajduk Split,2,13,7,4,1,2,11,7,meio
 2025/26,7,Lokomotiva Zagreb,3,12,7,3,3,1,9,8,meio
 2025/26,7,Gorica,4,11,7,3,2,2,10,9,meio
 2025/26,7,Varaždin (2012),5,9,7,2,3,2,8,8,meio
@@ -12716,9 +12716,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2025/26,7,Istra 1961,7,8,7,2,2,3,8,11,meio
 2025/26,7,Osijek,8,6,7,1,3,3,6,7,meio
 2025/26,7,Rijeka,9,6,7,1,3,3,8,10,meio
-2025/26,7,Vukovar 1991,10,5,7,1,2,4,6,14,rebaixamento
+2025/26,7,Vukovar 1991,10,5,7,1,2,4,7,15,rebaixamento
 2025/26,8,Dinamo Zagreb,1,19,8,6,1,1,19,5,titulo
-2025/26,8,Hajduk Split,2,16,8,5,1,2,14,8,meio
+2025/26,8,Hajduk Split,2,16,8,5,1,2,13,7,meio
 2025/26,8,Varaždin (2012),3,12,8,3,3,2,10,9,meio
 2025/26,8,Lokomotiva Zagreb,4,12,8,3,3,2,9,10,meio
 2025/26,8,Gorica,5,11,8,3,2,3,10,10,meio
@@ -12726,9 +12726,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2025/26,8,Istra 1961,7,9,8,2,3,3,8,11,meio
 2025/26,8,Slaven Belupo,8,9,8,3,0,5,10,16,meio
 2025/26,8,Rijeka,9,7,8,1,4,3,8,10,meio
-2025/26,8,Vukovar 1991,10,5,8,1,2,5,7,16,rebaixamento
+2025/26,8,Vukovar 1991,10,5,8,1,2,5,8,17,rebaixamento
 2025/26,9,Dinamo Zagreb,1,19,9,6,1,2,20,7,titulo
-2025/26,9,Hajduk Split,2,19,9,6,1,2,15,8,meio
+2025/26,9,Hajduk Split,2,19,9,6,1,2,14,7,meio
 2025/26,9,Lokomotiva Zagreb,3,15,9,4,3,2,11,11,meio
 2025/26,9,Varaždin (2012),4,12,9,3,3,3,10,10,meio
 2025/26,9,Istra 1961,5,12,9,3,3,3,9,11,meio
@@ -12736,9 +12736,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2025/26,9,Gorica,7,11,9,3,2,4,11,13,meio
 2025/26,9,Rijeka,8,10,9,2,4,3,11,11,meio
 2025/26,9,Osijek,9,9,9,2,3,4,8,9,meio
-2025/26,9,Vukovar 1991,10,5,9,1,2,6,7,17,rebaixamento
+2025/26,9,Vukovar 1991,10,5,9,1,2,6,8,18,rebaixamento
 2025/26,10,Dinamo Zagreb,1,22,10,7,1,2,22,8,titulo
-2025/26,10,Hajduk Split,2,22,10,7,1,2,18,8,meio
+2025/26,10,Hajduk Split,2,22,10,7,1,2,17,7,meio
 2025/26,10,Lokomotiva Zagreb,3,16,10,4,4,2,12,12,meio
 2025/26,10,Varaždin (2012),4,15,10,4,3,3,13,11,meio
 2025/26,10,Slaven Belupo,5,13,10,4,1,5,13,18,meio
@@ -12746,7 +12746,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2025/26,10,Rijeka,7,11,10,2,5,3,12,12,meio
 2025/26,10,Gorica,8,11,10,3,2,5,12,16,meio
 2025/26,10,Osijek,9,9,10,2,3,5,9,11,meio
-2025/26,10,Vukovar 1991,10,6,10,1,3,6,8,18,rebaixamento
+2025/26,10,Vukovar 1991,10,6,10,1,3,6,9,19,rebaixamento
 2025/26,11,Hajduk Split,1,25,11,8,1,2,20,8,titulo
 2025/26,11,Dinamo Zagreb,2,22,11,7,1,3,22,9,meio
 2025/26,11,Lokomotiva Zagreb,3,16,11,4,4,3,13,14,meio
@@ -12754,9 +12754,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2025/26,11,Varaždin (2012),5,15,11,4,3,4,14,14,meio
 2025/26,11,Istra 1961,6,15,11,4,3,4,11,15,meio
 2025/26,11,Rijeka,7,14,11,3,5,3,16,14,meio
-2025/26,11,Gorica,8,11,11,3,2,6,12,18,meio
+2025/26,11,Gorica,8,11,11,3,2,6,13,19,meio
 2025/26,11,Osijek,9,9,11,2,3,6,11,15,meio
-2025/26,11,Vukovar 1991,10,9,11,2,3,6,9,18,rebaixamento
+2025/26,11,Vukovar 1991,10,9,11,2,3,6,10,19,rebaixamento
 2025/26,12,Hajduk Split,1,26,12,8,2,2,20,8,titulo
 2025/26,12,Dinamo Zagreb,2,25,12,8,1,3,24,10,meio
 2025/26,12,Slaven Belupo,3,17,12,5,2,5,16,19,meio
@@ -12764,9 +12764,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2025/26,12,Lokomotiva Zagreb,5,16,12,4,4,4,14,18,meio
 2025/26,12,Istra 1961,6,16,12,4,4,4,12,16,meio
 2025/26,12,Rijeka,7,14,12,3,5,4,17,16,meio
-2025/26,12,Gorica,8,14,12,4,2,6,16,19,meio
+2025/26,12,Gorica,8,14,12,4,2,6,17,20,meio
 2025/26,12,Osijek,9,10,12,2,4,6,11,15,meio
-2025/26,12,Vukovar 1991,10,10,12,2,4,6,10,19,rebaixamento
+2025/26,12,Vukovar 1991,10,10,12,2,4,6,11,20,rebaixamento
 2025/26,13,Hajduk Split,1,29,13,9,2,2,22,8,titulo
 2025/26,13,Dinamo Zagreb,2,25,13,8,1,4,25,12,meio
 2025/26,13,Varaždin (2012),3,19,13,5,4,4,15,14,meio
@@ -12832,88 +12832,88 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2025/26,19,Istra 1961,3,29,19,8,5,6,26,24,meio
 2025/26,19,Rijeka,4,28,19,7,7,5,31,22,meio
 2025/26,19,Slaven Belupo,5,27,19,7,6,6,28,30,meio
-2025/26,19,Varaždin (2012),6,24,19,6,6,7,23,26,meio
+2025/26,19,Varaždin (2012),6,26,19,7,5,7,24,26,meio
 2025/26,19,Lokomotiva Zagreb,7,22,19,5,7,7,22,31,meio
-2025/26,19,Gorica,8,20,19,5,5,9,22,28,meio
+2025/26,19,Gorica,8,19,19,5,4,10,22,29,meio
 2025/26,19,Vukovar 1991,9,15,19,3,6,10,20,34,meio
 2025/26,19,Osijek,10,14,19,2,8,9,16,29,rebaixamento
 2025/26,20,Dinamo Zagreb,1,44,20,14,2,4,44,17,titulo
 2025/26,20,Hajduk Split,2,37,20,11,4,5,30,20,meio
 2025/26,20,Istra 1961,3,30,20,8,6,6,27,25,meio
-2025/26,20,Rijeka,4,28,20,7,7,6,31,23,meio
-2025/26,20,Varaždin (2012),5,27,20,7,6,7,25,26,meio
+2025/26,20,Varaždin (2012),4,29,20,8,5,7,26,26,meio
+2025/26,20,Rijeka,5,28,20,7,7,6,31,23,meio
 2025/26,20,Slaven Belupo,6,27,20,7,6,7,28,32,meio
-2025/26,20,Gorica,7,23,20,6,5,9,23,28,meio
-2025/26,20,Lokomotiva Zagreb,8,23,20,5,8,7,23,32,meio
+2025/26,20,Lokomotiva Zagreb,7,23,20,5,8,7,23,32,meio
+2025/26,20,Gorica,8,22,20,6,4,10,23,29,meio
 2025/26,20,Osijek,9,17,20,3,8,9,17,29,meio
 2025/26,20,Vukovar 1991,10,15,20,3,6,11,21,37,rebaixamento
 2025/26,21,Dinamo Zagreb,1,45,21,14,3,4,44,17,titulo
 2025/26,21,Hajduk Split,2,40,21,12,4,5,32,20,meio
-2025/26,21,Istra 1961,3,30,21,8,6,7,29,28,meio
-2025/26,21,Varaždin (2012),4,30,21,8,6,7,27,27,meio
+2025/26,21,Varaždin (2012),3,32,21,9,5,7,28,27,meio
+2025/26,21,Istra 1961,4,30,21,8,6,7,29,28,meio
 2025/26,21,Rijeka,5,29,21,7,8,6,31,23,meio
 2025/26,21,Slaven Belupo,6,27,21,7,6,8,28,34,meio
 2025/26,21,Lokomotiva Zagreb,7,26,21,6,8,7,26,32,meio
-2025/26,21,Gorica,8,23,21,6,5,10,23,31,meio
+2025/26,21,Gorica,8,22,21,6,4,11,23,32,meio
 2025/26,21,Vukovar 1991,9,18,21,4,6,11,24,39,meio
 2025/26,21,Osijek,10,17,21,3,8,10,18,31,rebaixamento
 2025/26,22,Dinamo Zagreb,1,48,22,15,3,4,48,17,titulo
 2025/26,22,Hajduk Split,2,43,22,13,4,5,34,20,meio
 2025/26,22,Rijeka,3,32,22,8,8,6,34,24,meio
-2025/26,22,Varaždin (2012),4,30,22,8,6,8,28,30,meio
+2025/26,22,Varaždin (2012),4,32,22,9,5,8,29,30,meio
 2025/26,22,Istra 1961,5,30,22,8,6,8,29,32,meio
 2025/26,22,Slaven Belupo,6,30,22,8,6,8,30,34,meio
 2025/26,22,Lokomotiva Zagreb,7,26,22,6,8,8,26,34,meio
-2025/26,22,Gorica,8,24,22,6,6,10,23,31,meio
+2025/26,22,Gorica,8,23,22,6,5,11,23,32,meio
 2025/26,22,Vukovar 1991,9,19,22,4,7,11,24,39,meio
 2025/26,22,Osijek,10,17,22,3,8,11,18,33,rebaixamento
 2025/26,23,Dinamo Zagreb,1,51,23,16,3,4,52,17,titulo
 2025/26,23,Hajduk Split,2,46,23,14,4,5,35,20,meio
 2025/26,23,Rijeka,3,32,23,8,8,7,34,25,meio
-2025/26,23,Slaven Belupo,4,31,23,8,7,8,32,36,meio
-2025/26,23,Istra 1961,5,30,23,8,6,9,29,34,meio
-2025/26,23,Varaždin (2012),6,30,23,8,6,9,28,34,meio
+2025/26,23,Varaždin (2012),4,32,23,9,5,9,29,34,meio
+2025/26,23,Slaven Belupo,5,31,23,8,7,8,32,36,meio
+2025/26,23,Istra 1961,6,30,23,8,6,9,29,34,meio
 2025/26,23,Lokomotiva Zagreb,7,29,23,7,8,8,29,35,meio
-2025/26,23,Gorica,8,27,23,7,6,10,25,31,meio
+2025/26,23,Gorica,8,26,23,7,5,11,25,32,meio
 2025/26,23,Vukovar 1991,9,20,23,4,8,11,26,41,meio
 2025/26,23,Osijek,10,17,23,3,8,12,19,36,rebaixamento
 2025/26,24,Dinamo Zagreb,1,54,24,17,3,4,56,19,titulo
 2025/26,24,Hajduk Split,2,47,24,14,5,5,36,21,meio
 2025/26,24,Rijeka,3,35,24,9,8,7,36,25,meio
 2025/26,24,Slaven Belupo,4,34,24,9,7,8,33,36,meio
-2025/26,24,Varaždin (2012),5,31,24,8,7,9,29,35,meio
+2025/26,24,Varaždin (2012),5,33,24,9,6,9,30,35,meio
 2025/26,24,Istra 1961,6,30,24,8,6,10,29,35,meio
 2025/26,24,Lokomotiva Zagreb,7,29,24,7,8,9,29,37,meio
-2025/26,24,Gorica,8,27,24,7,6,11,27,35,meio
+2025/26,24,Gorica,8,26,24,7,5,12,27,36,meio
 2025/26,24,Osijek,9,20,24,4,8,12,21,36,meio
 2025/26,24,Vukovar 1991,10,20,24,4,8,12,26,43,rebaixamento
 2025/26,25,Dinamo Zagreb,1,57,25,18,3,4,59,20,titulo
 2025/26,25,Hajduk Split,2,47,25,14,5,6,37,24,meio
 2025/26,25,Rijeka,3,38,25,10,8,7,37,25,meio
 2025/26,25,Slaven Belupo,4,35,25,9,8,8,35,38,meio
-2025/26,25,Varaždin (2012),5,32,25,8,8,9,30,36,meio
+2025/26,25,Varaždin (2012),5,34,25,9,7,9,31,36,meio
 2025/26,25,Istra 1961,6,30,25,8,6,11,29,36,meio
 2025/26,25,Lokomotiva Zagreb,7,30,25,7,9,9,30,38,meio
-2025/26,25,Gorica,8,28,25,7,7,11,29,37,meio
+2025/26,25,Gorica,8,27,25,7,6,12,29,38,meio
 2025/26,25,Osijek,9,23,25,5,8,12,22,36,meio
 2025/26,25,Vukovar 1991,10,20,25,4,8,13,26,44,rebaixamento
 2025/26,26,Dinamo Zagreb,1,60,26,19,3,4,63,22,titulo
 2025/26,26,Hajduk Split,2,50,26,15,5,6,39,25,meio
 2025/26,26,Rijeka,3,38,26,10,8,8,37,27,meio
-2025/26,26,Varaždin (2012),4,35,26,9,8,9,32,36,meio
+2025/26,26,Varaždin (2012),4,37,26,10,7,9,33,36,meio
 2025/26,26,Slaven Belupo,5,35,26,9,8,9,37,42,meio
 2025/26,26,Istra 1961,6,33,26,9,6,11,31,36,meio
 2025/26,26,Lokomotiva Zagreb,7,30,26,7,9,10,31,40,meio
-2025/26,26,Gorica,8,29,26,7,8,11,29,37,meio
+2025/26,26,Gorica,8,28,26,7,7,12,29,38,meio
 2025/26,26,Osijek,9,24,26,5,9,12,22,36,meio
 2025/26,26,Vukovar 1991,10,20,26,4,8,14,26,46,rebaixamento
 2025/26,27,Dinamo Zagreb,1,63,27,20,3,4,68,22,titulo
 2025/26,27,Hajduk Split,2,53,27,16,5,6,45,25,meio
 2025/26,27,Rijeka,3,38,27,10,8,9,37,31,meio
-2025/26,27,Istra 1961,4,36,27,10,6,11,33,37,meio
-2025/26,27,Slaven Belupo,5,36,27,9,9,9,37,42,meio
-2025/26,27,Varaždin (2012),6,35,27,9,8,10,33,38,meio
-2025/26,27,Gorica,7,32,27,8,8,11,33,37,meio
+2025/26,27,Varaždin (2012),4,37,27,10,7,10,34,38,meio
+2025/26,27,Istra 1961,5,36,27,10,6,11,33,37,meio
+2025/26,27,Slaven Belupo,6,36,27,9,9,9,37,42,meio
+2025/26,27,Gorica,7,31,27,8,7,12,33,38,meio
 2025/26,27,Lokomotiva Zagreb,8,30,27,7,9,11,31,45,meio
 2025/26,27,Osijek,9,25,27,5,10,12,22,36,meio
 2025/26,27,Vukovar 1991,10,20,27,4,8,15,26,52,rebaixamento

@@ -9,13 +9,16 @@ Gerado por `python coleta/cro-1/importar.py`. Pacote em `data/coleta/cro-1/pacot
 **Fontes:**
 - ogol (zerozero): base dos jogos em todas as temporadas, com data, hora e rodada; calendários em `data/cache/ogol-cro-1/`;
 - Wikipédia (en): tabelas (ordem oficial, punições, pontos dos grupos finais) e matriz de resultados (conferência);
-- RSSSF: página de cada temporada (tabela e, desde 1997/98, os jogos com data, para conferir placar, mando e W.O.), lista de campeões e de artilheiros.
+- RSSSF: página de cada temporada (tabela e, desde 1997/98, os jogos com data, para conferir placar, mando e W.O.), lista de campeões e de artilheiros;
+- revisão de 24/12/2026 (achados CRO1-001 a CRO1-012): o arquivo oficial da liga (hnl.hr, jogos e tabelas oficiais de 17 temporadas, em `data/coleta/cro-1/hnl/`), o calendário do transfermarkt (rodada e data, 12 temporadas, em `data/coleta/cro-1/transfermarkt/`), a lista oficial de artilheiros da federação (HNS, gols de cada jogador por temporada até 2024/25, em `data/coleta/cro-1/hns/`) e a Wikipédia hr (1995/96 e 2012/13, em `data/coleta/cro-1/wikipedia-hr/`); cada correção está no importador com a fonte.
+
+**Artilheiros:** 36 de 37 artilheiros com os mesmos gols na lista oficial da HNS; sem a temporada na lista, que vai até 2024/25: 2025/26. Nomes com os acentos da Wikipédia en (caixa "league topscorer").
 
 **Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (com grupos finais, o grupo do título, depois o de rebaixamento). Pontos 2-1-0 até 1993/94 e 3-1-0 depois. Rebaixado = clube que não está na 1ª divisão na temporada seguinte. Placar ou mando do ogol diferente da RSSSF: fica o da RSSSF quando a matriz da Wikipédia concorda com ela e as tabelas não fecham pior. A liga B de 1995/96 e 1996/97 (Prva B HNL) e os play-offs de rebaixamento contra a 2ª divisão ficam de fora.
 
 **Formatos:** 1992 em ano civil (fevereiro a junho), sem rebaixamento; turno e returno com 16 a 18 clubes até 1996/97, em 2001/02 e de 2009/10 a 2011/12; 1995/96 em liga A e liga B, com 2ª fase (grupo do título e play-off da liga A, cada um com um clube da liga B); grupos do título e de rebaixamento depois da fase regular em 1997/98, 1998/99 e de 2000/01 a 2005/06; três turnos com 12 clubes em 1999/00, de 2006/07 a 2008/09 e em 2012/13; quatro turnos com 10 clubes desde 2013/14.
 
-**Desempate:** o critério calculado que reproduz a ordem oficial (saldo em 41 tabelas, confronto direto em 10, média de gols em 0).
+**Desempate:** o critério calculado que reproduz a ordem oficial (saldo em 37 tabelas, confronto direto em 14, média de gols em 0).
 
 | Temporada | Clubes | Jogos | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Punições |
 |---|---|---|---|---|---|---|---|
@@ -63,8 +66,7 @@ Gerado por `python coleta/cro-1/importar.py`. Pacote em `data/coleta/cro-1/pacot
 
 ### 1992/93
 
-- placar diferente na matriz da Wikipédia — Cibalia x Varaždin: ogol 2-1; Wikipédia 2-2
-- placar diferente na matriz da Wikipédia — Varaždin x Cibalia: ogol 2-2; Wikipédia 1-2
+- sem ocorrências
 
 ### 1993/94
 
@@ -76,13 +78,11 @@ Gerado por `python coleta/cro-1/importar.py`. Pacote em `data/coleta/cro-1/pacot
 
 ### 1995/96
 
-- Cibalia x Croatia Zagreb (0-3) foi jogado em Zagreb e Croatia x Cibalia (2-2) em Vinkovci, com o mando trocado (RSSSF, kroa96: "[ZG]", "[VI]"); a matriz da Wikipédia põe os placares pelo estádio. Fica o mando do ogol e da RSSSF
-- as rodadas 8 e 9 do play-off da liga A têm a mesma data (28/04/1996) no ogol e na RSSSF ("8. kolo, 28. 4. 96.", "9. kolo, 28. 4. 96."): uma das duas está errada, sem uma 3ª fonte para dizer qual; ficam as do ogol
+- Dinamo Zagreb x Cibalia: o ogol e a RSSSF dão Cibalia 0-3 Croatia (agosto) e Croatia 2-2 Cibalia (novembro), o mando nominal (o de agosto foi jogado em Zagreb e o de novembro em Vinkovci; kroa96: "[ZG]", "[VI]"). Fica o mando da liga (hnl.hr: "Croatia 3:0 Cibalia" no 2. kolo e "Cibalia 2:2 Croatia" no 13. kolo), que é o da Wikipédia hr e o da matriz da Wikipédia en (D-80, CRO1-004); o mando nominal fica na observação dos jogos
+- a 8ª rodada do play-off da liga A fica em 24/04/1996, a data da liga (hnl.hr, "8. kolo" da Liga za "A"); o ogol e a RSSSF ("8. kolo, 28. 4. 96.") a põem no dia da 9ª rodada e a Wikipédia hr dá 23/04 (CRO1-007)
+- classificação final pela tabela da última fase (D-74, CRO1-001): os números são só os do grupo do título e do play-off da liga A (as tabelas oficiais da hnl.hr e da Wikipédia), e os pontos de bônus da fase regular ficam em ajuste_pontos
 - Marsonia x Istra (1995-10-22): fica 0-3 (W.O. (RSSSF, kroa96: "0-3 (awd)"))
 - Marsonia x Suhopolje (1996-04-07): fica 0-3 (W.O. (RSSSF, kroa96: "0-3 awd"))
-- Cibalia x Dinamo Zagreb (1995-08-18): fica 0-3 (ogol), que fecha com as tabelas; a matriz da Wikipédia dá 2-2
-- placar diferente na matriz da Wikipédia — Cibalia x Dinamo Zagreb: ogol 0-3; Wikipédia 2-2
-- placar diferente na matriz da Wikipédia — Dinamo Zagreb x Cibalia: ogol 2-2; Wikipédia 3-0
 
 ### 1996/97
 
@@ -90,10 +90,12 @@ Gerado por `python coleta/cro-1/importar.py`. Pacote em `data/coleta/cro-1/pacot
 
 ### 1997/98
 
-- sem ocorrências
+- classificação final pela tabela da última fase (D-74, CRO1-001): os números são só os do grupo do título e do de rebaixamento (as tabelas oficiais da hnl.hr e da Wikipédia), e a metade dos pontos da fase regular, levada para os grupos, fica em ajuste_pontos
+- artilheiro Mate Baturina: 19 gols (19 pela lista oficial da HNS (1997/98: 19), pela Wikipédia en ("Mate Baturina (19)") e pela lista de artilheiros da Wikipédia hr; a RSSSF dá 18 (CRO1-010))
 
 ### 1998/99
 
+- classificação final pela tabela da última fase (D-74, CRO1-001): os números são só os do grupo do título e do de rebaixamento (as tabelas oficiais da hnl.hr e da Wikipédia), e a metade dos pontos da fase regular, levada para os grupos, fica em ajuste_pontos
 - 4 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Rijeka x Hrvatski Dragovoljac, ogol 1999-04-25, RSSSF 1999-03-14)
 
 ### 1999/00
@@ -125,6 +127,8 @@ Gerado por `python coleta/cro-1/importar.py`. Pacote em `data/coleta/cro-1/pacot
 ### 2005/06
 
 - Istra 1961 x Varaždin (2005-08-06): fica 0-2 pela matriz da Wikipédia; o ogol dá 0-1, que fecha pior com as tabelas
+- nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['NK Zagreb', 'Cibalia'])
+- NK Zagreb à frente de Cibalia (mesmos pontos): tabela oficial da liga (https://hnl.hr/povijest/rezultati-i-poretci/?sid=15, Liga za ostanak): 3º NK Zagreb, 4º Cibalia, pelo confronto direto (5 a 5 pontos, 3-3 nos gols, 2 gols fora do NK Zagreb a 0; o cálculo do pacote não usa os gols fora); a Wikipédia en põe pelo saldo geral
 
 ### 2006/07
 
@@ -138,36 +142,35 @@ Gerado por `python coleta/cro-1/importar.py`. Pacote em `data/coleta/cro-1/pacot
 ### 2008/09
 
 - Hajduk Split x Zadar (2008-07-27): mando pela RSSSF e pela matriz da Wikipédia; o ogol dá Zadar x Hajduk Split
-- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Rijeka x Dinamo Zagreb, ogol 2008-10-26, RSSSF 2008-11-19)
 
 ### 2009/10
 
-- Inter Zaprešić e NK Zagreb terminaram com 33 pontos; o Inter fica à frente pelo confronto direto (3-0 fora e 1-3 em casa, 4 a 3 no total), a regra da federação para o título, as vagas europeias e o rebaixamento; nas outras posições vale o saldo de gols. Por isso nenhum critério calculado sozinho reproduz a ordem toda
-- Lokomotiva Zagreb x Varaždin (2009-08-08): fica 2-0 pela matriz da Wikipédia; o ogol dá 1-2, que fecha pior com as tabelas
-- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Varaždin x Lokomotiva Zagreb, ogol 2010-02-25, RSSSF 2010-08-08)
-- nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Inter Zaprešić', 'NK Zagreb'])
+- Inter Zaprešić e NK Zagreb terminaram com 33 pontos; o Inter fica à frente pelo confronto direto (3-0 fora e 1-3 em casa, 4 a 3 no total), como na tabela oficial da liga (hnl.hr)
+- Karlovac à frente de Osijek (mesmos pontos): tabela oficial da liga (https://hnl.hr/povijest/rezultati-i-poretci/?sid=19): 5º Karlovac, 6º Osijek, pelo confronto direto (6 a 0 pontos); a Wikipédia en põe pelo saldo geral
 
 ### 2010/11
 
 - a tabela da RSSSF tem dois erros de digitação (Zadar 30 gols pró e Varaždin 37 contra, a Wikipédia e os jogos dão 31 e 38): fica a da Wikipédia, que fecha com os jogos
 - tabela da RSSSF x jogos — Zadar tabela [30, 11, 5, 14, 30, 34, 38] jogos [30, 11, 5, 14, 31, 34, 38] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Varaždin tabela [30, 9, 9, 12, 32, 37, 36] jogos [30, 9, 9, 12, 32, 38, 36] (a tabela da Wikipédia fecha com os jogos)
+- NK Zagreb à frente de Šibenik (mesmos pontos): tabela oficial da liga (https://hnl.hr/povijest/rezultati-i-poretci/?sid=20): 12º NK Zagreb, 13º Šibenik, pelo confronto direto (4 a 1 pontos); a Wikipédia en põe pelo saldo geral
 
 ### 2011/12
 
-- o Varaždin não jogou duas partidas e foi excluído (rebaixado à liga do condado); as 8 partidas que faltavam ficaram 3-0 para os adversários (RSSSF, kroa2012: "(awarded)"). A tabela da RSSSF conta os 30 jogos (fecha com os jogos); a da Wikipédia dá ao Varaždin só os 24 jogados em campo e às outras os 3-0
+- o Varaždin não jogou duas partidas e foi excluído (rebaixado à liga do condado); as 8 partidas que faltavam ficaram 3-0 para os adversários (RSSSF, kroa2012: "(awarded)"). A tabela da RSSSF conta os 30 jogos (fecha com os jogos); a da Wikipédia e a oficial da liga (hnl.hr) dão ao Varaždin só os 24 jogados em campo e às outras os 3-0. Ficam os 30 jogos, com a tabela oficial na observação da linha (D-79, CRO1-012)
 - 2 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Šibenik x Varaždin, ogol 2011-08-01, RSSSF 2011-07-31)
 - tabela da Wikipédia x jogos — Varaždin tabela [24, 2, 3, 19, 16, 52, 8] jogos [30, 2, 3, 25, 16, 70, 8] (a tabela da RSSSF fecha com os jogos)
+- NK Zagreb à frente de Cibalia (mesmos pontos): tabela oficial da liga (https://hnl.hr/povijest/rezultati-i-poretci/?sid=21): 5º NK Zagreb, 6º Cibalia, pelo confronto direto (4 a 1 pontos); a Wikipédia en põe pelo saldo geral
 - rebaixados (Karlovac, Lučko, Varaždin, Šibenik) diferentes da marca da Wikipédia (Karlovac, Lučko, Šibenik)
 
 ### 2012/13
 
 - 5 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: NK Zagreb x RNK Split, ogol 2012-09-22, RSSSF 2012-09-21)
+- artilheiro Leon Benko: 18 gols (18 pela lista oficial da HNS, pela Wikipédia en ("18 goals") e hr ("18 golova") e pelo transfermarkt (18 gols em 30 jogos); a RSSSF dá 19 (CRO1-009))
 
 ### 2013/14
 
 - Dinamo Zagreb x Hajduk Split (2014-05-17): fica 3-0, decidido fora de campo (RSSSF: "awarded 3-0, abandoned at 1-0 in 85'"); o ogol dá 1-0
-- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Slaven Belupo x Osijek, ogol 2014-04-16, RSSSF 2014-04-15)
 - placar diferente na matriz da Wikipédia — Lokomotiva Zagreb x Slaven Belupo: ogol 1-0, 2-1; Wikipédia 1-0, 1-0
 
 ### 2014/15
@@ -188,19 +191,18 @@ Gerado por `python coleta/cro-1/importar.py`. Pacote em `data/coleta/cro-1/pacot
 
 ### 2017/18
 
-- Cibalia x Istra 1961 (2017-11-07): fica 1-4 pela RSSSF e pela matriz da Wikipédia; o ogol dá 2-3
+- Cibalia x Istra 1961 (2017-11-04): fica 1-4 pela RSSSF e pela matriz da Wikipédia; o ogol dá 2-3
 - Hajduk Split x Rudeš (2018-03-03): mando pela RSSSF e pela matriz da Wikipédia; o ogol dá Rudeš x Hajduk Split
-- 4 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Osijek x Slaven Belupo, ogol 2018-03-31, RSSSF 2018-03-30)
 
 ### 2018/19
 
 - Dinamo Zagreb x Lokomotiva Zagreb (2018-08-25): mando pela RSSSF e pela matriz da Wikipédia; o ogol dá Lokomotiva Zagreb x Dinamo Zagreb
-- Inter Zaprešić x Rudeš (2018-09-01): mando pela RSSSF e pela matriz da Wikipédia; o ogol dá Rudeš x Inter Zaprešić
-- 3 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Dinamo Zagreb x Lokomotiva Zagreb, ogol 2018-08-25, RSSSF 2018-11-11)
+- Inter Zaprešić x Rudeš (2018-08-31): mando pela RSSSF e pela matriz da Wikipédia; o ogol dá Rudeš x Inter Zaprešić
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Dinamo Zagreb x Lokomotiva Zagreb, ogol 2018-08-25, RSSSF 2018-11-11)
 
 ### 2019/20
 
-- 2 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Osijek x Varaždin (2012), ogol 2019-09-14, RSSSF 2019-09-15)
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Gorica x Dinamo Zagreb, ogol 2019-10-18, RSSSF 2019-10-19)
 
 ### 2020/21
 
@@ -236,4 +238,4 @@ Gerado por `python coleta/cro-1/importar.py`. Pacote em `data/coleta/cro-1/pacot
 
 - **Autores dos gols e cartões:** nem a ESPN nem o football-data cobrem a liga croata, e as páginas da RSSSF não trazem os autores.
 - **A liga B de 1995/96 e 1996/97** (a 2ª divisão de fato) e os play-offs de rebaixamento: fora do escopo.
-- **Datas conferidas:** em 17 temporadas há datas do ogol diferentes da RSSSF em dias (a RSSSF às vezes dá a data da rodada); ficam as do ogol (contadas temporada a temporada acima).
+- **Datas conferidas:** em 13 temporadas há datas do ogol diferentes da RSSSF em dias (a RSSSF às vezes dá a data da rodada); ficam as do ogol (contadas temporada a temporada acima).

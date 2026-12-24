@@ -5,11 +5,12 @@ Chave: o nome de exibição no painel ("AIK", "Djurgårdens IF", "IFK Göteborg"
 
 Identidade (16/12/2026): pelo alvo do link da Wikipédia (em inglês nas tabelas da Allsvenskan, em sueco na copa de
 1896-1925), seguindo os mesmos artigos nas duas: "AIK Fotboll" = AIK, "Hammarby IF Fotboll" / "Hammarby Fotboll" =
-Hammarby IF, "Eskilstuna City FK" = IK City, "Kalmar IS" (1919-1923, link ao artigo do Kalmar FF) = Kalmar FF. Na copa,
-as grafias do mesmo clube em anos diferentes ficam juntas (IF Swithiod / Svithiod, Köping IS / Köpings IS, Verdandi VoIF /
-VOIF, Johanneshof IF / Johanneshofs IF / IK, IF Drott). O segundo time do Örgryte, que jogou as finais de 1897 e 1901, é
-"Örgryte IS 2". Clubes de nome parecido e artigo diferente ficam separados (Söderhamns IF, IK e SK; IK, IF e IS Göta;
-Enighet e GAK Enighet; Krokslätts IF e IK).
+Hammarby IF, "Eskilstuna City FK" = IK City, "Kalmar IS" (1919-1923, link ao artigo do Kalmar FF) e "IF Gothia" (1917; o
+nome do Kalmar FF de 1912 a 1918, D-95 a) = Kalmar FF. Na copa, as grafias do mesmo clube em anos diferentes ficam juntas
+(Köping IS / Köpings IS, Verdandi VoIF / VOIF, Johanneshof IF / Johanneshofs IF / IK, IF Drott). O segundo time do
+Örgryte, que jogou as finais de 1897 e 1901, é "Örgryte IS 2". Clubes de nome parecido e artigo diferente ficam separados
+(Söderhamns IF, IK e SK; IK, IF e IS Göta; Enighet e GAK Enighet; Krokslätts IF e IK; IF Swithiod, de Estocolmo, e IF
+Svithiod, de Helsingborg; IK Sleipner, de Norrköping, e IF Sleipner, de Estocolmo: 24/12/2026, SWE1-009).
 
 Nas fontes sem link: OGOL (código do ogol -> chave) e PADROES (nome normalizado -> chave), para o ogol, a RSSSF, a ESPN e
 o football-data.
@@ -51,9 +52,9 @@ CLUBES: dict[str, list] = {
     "Eriksdals IF": [E, "SWE"], "Fässbergs IF": ["Mölndal", "SWE"], "GAK Enighet": [G, "SWE"], "GF Idrott": ["Landskrona", "SWE"],
     "GUIF": ["Eskilstuna", "SWE"], "Gefle IK": ["Gävle", "SWE"], "Gävle SGF": ["Gävle", "SWE"], "Göteborgs FF": [G, "SWE"],
     "Göteborgs IF": [G, "SWE"], "Hudiksvalls IF": ["Hudiksvall", "SWE"], "Husqvarna IF": ["Huskvarna", "SWE"],
-    "IF Drott": [E, "SWE"], "IF Ellnar": [None, "SWE"], "IF Gothia": [G, "SWE"], "IF Göta": ["Karlstad", "SWE"],
+    "IF Drott": [E, "SWE"], "IF Ellnar": [None, "SWE"], "IF Göta": ["Karlstad", "SWE"],
     "IF Heimdal": ["Uppsala", "SWE"], "IF Heimer": ["Lidköping", "SWE"], "IF Linnéa": [E, "SWE"], "IF Nord": [None, "SWE"],
-    "IF Norden": [None, "SWE"], "IF Olympia": [E, "SWE"], "IF Svea": ["Eskilstuna", "SWE"], "IF Swithiod": [E, "SWE"],
+    "IF Norden": ["Sala", "SWE"], "IF Olympia": [E, "SWE"], "IF Svea": ["Eskilstuna", "SWE"], "IF Swithiod": [E, "SWE"],
     "IF Verdandi": ["Eskilstuna", "SWE"], "IF Vesta": ["Uppsala", "SWE"], "IF Vikingen": [None, "SWE"],
     "IFK Arboga": ["Arboga", "SWE"], "IFK Boden": ["Boden", "SWE"], "IFK Falun": ["Falun", "SWE"], "IFK Gävle": ["Gävle", "SWE"],
     "IFK Halmstad": ["Halmstad", "SWE"], "IFK Helsingborg": ["Helsingborg", "SWE"], "IFK Hudiksvall": ["Hudiksvall", "SWE"],
@@ -62,7 +63,7 @@ CLUBES: dict[str, list] = {
     "IFK Stockholm": [E, "SWE"], "IFK Uppsala": ["Uppsala", "SWE"], "IFK Vänersborg": ["Vänersborg", "SWE"],
     "IFK Västerås": ["Västerås", "SWE"], "IFK Åmål": ["Åmål", "SWE"], "IFK Örebro": ["Örebro", "SWE"],
     "IK Amatören": [None, "SWE"], "IK Göta": [E, "SWE"], "IK Vikingen": [G, "SWE"], "IK Virgo": [G, "SWE"], "IK Wega": [G, "SWE"],
-    "IS Göta": [None, "SWE"], "Idrottens Vänner": [G, "SWE"], "Jannelunds SK": [None, "SWE"], "Johanneshofs IF": [E, "SWE"],
+    "IS Göta": ["Helsingborg", "SWE"], "Idrottens Vänner": [G, "SWE"], "Jannelunds SK": [None, "SWE"], "Johanneshofs IF": [E, "SWE"],
     "Jonsereds IF": ["Partille", "SWE"], "Järva IS": [E, "SWE"], "Jönköpings AIF": ["Jönköping", "SWE"],
     "Jönköpings IS": ["Jönköping", "SWE"], "Karlskrona AIF": ["Karlskrona", "SWE"], "Karlstads BK": ["Karlstad", "SWE"],
     "Katrineholms AIK": ["Katrineholm", "SWE"], "Klara SK": [E, "SWE"], "Krokslätts IF": ["Mölndal", "SWE"],
@@ -74,9 +75,14 @@ CLUBES: dict[str, list] = {
     "Sundbybergs IK": ["Sundbyberg", "SWE"], "Söderhamns IF": ["Söderhamn", "SWE"], "Söderhamns IK": ["Söderhamn", "SWE"],
     "Söderhamns SK": ["Söderhamn", "SWE"], "Södermalms IK": [E, "SWE"], "Tranebergs IF": [E, "SWE"],
     "Tunafors SK": ["Eskilstuna", "SWE"], "Uddevalla IS": ["Uddevalla", "SWE"], "Uppsala Studenters IF": ["Uppsala", "SWE"],
-    "Upsala IF": ["Uppsala", "SWE"], "Verdandi VoIF": ["Eskilstuna", "SWE"], "Vikingarnas FK": [None, "SWE"],
+    "Upsala IF": ["Uppsala", "SWE"], "Verdandi VoIF": ["Eskilstuna", "SWE"], "Vikingarnas FK": [E, "SWE"],
     "Vänersborgs IF": ["Vänersborg", "SWE"], "Värtans IK": [E, "SWE"], "Väsby FK": ["Skånes Väsby", "SWE"],
     "Örgryte IS 2": [G, "SWE"], "Östermalms IF": [E, "SWE"],
+    # 24/12/2026: o IF Svithiod de Helsingborg (Väsby FK 10-2, 04/06/1905) não é o IF Swithiod de Estocolmo: a página de
+    # 1905 dá "[[IF Svithiod]] ([[Helsingborg]])" e os dois jogam a mesma rodada (D-95 b, SWE1-009); o IF Sleipner de
+    # Estocolmo (Norrmalms SK 3-0, 28/07/1904, em Estocolmo; artigo sv "IF Sleipner": clube de Estocolmo, de 1897, "förväxlas
+    # med IK Sleipner") não é o IK Sleipner de Norrköping
+    "IF Svithiod": ["Helsingborg", "SWE"], "IF Sleipner": [E, "SWE"],
 }
 
 # alvo do link da Wikipédia (en ou sv) -> chave, quando o alvo não é a própria chave
@@ -84,7 +90,7 @@ LINKS = {
     "AIK Fotboll": "AIK", "Brynäs IF FK": "Brynäs IF", "Brynäs IF Fotboll": "Brynäs IF", "B 1909 (Gävle)": "B 1909 Gävle",
     "Djurgårdens IF Fotboll": "Djurgårdens IF", "Eskilstuna City FK": "IK City", "Gefle IF Fotboll": "Gefle IF",
     "Hammarby IF Fotboll": "Hammarby IF", "Hammarby Fotboll": "Hammarby IF", "IF Drott (Stockholm)": "IF Drott",
-    "IF Sleipner": "IK Sleipner", "IF Svithiod": "IF Swithiod", "IFK Malmö Fotboll": "IFK Malmö", "IFK Uppsala (fotboll)": "IFK Uppsala",
+    "IF Gothia": "Kalmar FF", "IFK Malmö Fotboll": "IFK Malmö", "IFK Uppsala (fotboll)": "IFK Uppsala",
     "IK Sirius FK": "IK Sirius", "IK Sirius Fotboll": "IK Sirius", "Johanneshof IF": "Johanneshofs IF",
     "Johanneshofs IK": "Johanneshofs IF", "Köping IS": "Köpings IS", "Landskrona BOIS": "Landskrona BoIS",
     "Norrköpings GK (fotboll)": "Norrköpings GK", "Redbergslids IK Fotboll": "Redbergslids IK",

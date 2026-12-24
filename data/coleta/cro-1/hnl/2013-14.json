@@ -1,0 +1,1742 @@
+{
+"url": "https://hnl.hr/povijest/rezultati-i-poretci/?sid=23",
+"jogos": [
+{
+"fase": "",
+"rodada": "1. kolo",
+"data": "2013-07-12",
+"mandante": "Dinamo",
+"gm": 3,
+"gv": 1,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "1. kolo",
+"data": "2013-07-12",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 5,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "1. kolo",
+"data": "2013-07-12",
+"mandante": "Rijeka",
+"gm": 3,
+"gv": 0,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "1. kolo",
+"data": "2013-07-12",
+"mandante": "Split",
+"gm": 2,
+"gv": 1,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "1. kolo",
+"data": "2013-07-12",
+"mandante": "Hrv. dragovoljac",
+"gm": 0,
+"gv": 2,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "2. kolo",
+"data": "2013-07-22",
+"mandante": "Dinamo",
+"gm": 3,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "2. kolo",
+"data": "2013-07-22",
+"mandante": "Hajduk",
+"gm": 1,
+"gv": 1,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "2. kolo",
+"data": "2013-07-22",
+"mandante": "Istra 1961",
+"gm": 1,
+"gv": 1,
+"visitante": "Split"
+},
+{
+"fase": "",
+"rodada": "2. kolo",
+"data": "2013-07-22",
+"mandante": "Slaven Belupo",
+"gm": 2,
+"gv": 2,
+"visitante": "Hrv. dragovoljac"
+},
+{
+"fase": "",
+"rodada": "2. kolo",
+"data": "2013-07-22",
+"mandante": "Osijek",
+"gm": 1,
+"gv": 2,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "3. kolo",
+"data": "2013-07-27",
+"mandante": "Zadar",
+"gm": 3,
+"gv": 1,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "3. kolo",
+"data": "2013-07-27",
+"mandante": "Rijeka",
+"gm": 0,
+"gv": 0,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "3. kolo",
+"data": "2013-07-27",
+"mandante": "Split",
+"gm": 0,
+"gv": 3,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "3. kolo",
+"data": "2013-07-27",
+"mandante": "Hrv. dragovoljac",
+"gm": 0,
+"gv": 1,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "3. kolo",
+"data": "2013-07-27",
+"mandante": "Lokomotiva",
+"gm": 1,
+"gv": 0,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "4. kolo",
+"data": "2013-08-02",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 2,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "4. kolo",
+"data": "2013-08-02",
+"mandante": "Dinamo",
+"gm": 1,
+"gv": 0,
+"visitante": "Split"
+},
+{
+"fase": "",
+"rodada": "4. kolo",
+"data": "2013-08-02",
+"mandante": "Hajduk",
+"gm": 2,
+"gv": 1,
+"visitante": "Hrv. dragovoljac"
+},
+{
+"fase": "",
+"rodada": "4. kolo",
+"data": "2013-08-02",
+"mandante": "Istra 1961",
+"gm": 1,
+"gv": 2,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "4. kolo",
+"data": "2013-08-02",
+"mandante": "Osijek",
+"gm": 2,
+"gv": 1,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "5. kolo",
+"data": "2013-08-12",
+"mandante": "Rijeka",
+"gm": 5,
+"gv": 1,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "5. kolo",
+"data": "2013-08-12",
+"mandante": "Split",
+"gm": 1,
+"gv": 3,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "5. kolo",
+"data": "2013-08-12",
+"mandante": "Hrv. dragovoljac",
+"gm": 1,
+"gv": 1,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "5. kolo",
+"data": "2013-08-12",
+"mandante": "Lokomotiva",
+"gm": 1,
+"gv": 3,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "5. kolo",
+"data": "2013-08-12",
+"mandante": "Slaven Belupo",
+"gm": 2,
+"gv": 2,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "6. kolo",
+"data": "2013-08-18",
+"mandante": "Rijeka",
+"gm": 1,
+"gv": 1,
+"visitante": "Split"
+},
+{
+"fase": "",
+"rodada": "6. kolo",
+"data": "2013-08-18",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 1,
+"visitante": "Hrv. dragovoljac"
+},
+{
+"fase": "",
+"rodada": "6. kolo",
+"data": "2013-08-18",
+"mandante": "Dinamo",
+"gm": 2,
+"gv": 1,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "6. kolo",
+"data": "2013-08-18",
+"mandante": "Hajduk",
+"gm": 1,
+"gv": 0,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "6. kolo",
+"data": "2013-08-18",
+"mandante": "Osijek",
+"gm": 1,
+"gv": 3,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "7. kolo",
+"data": "2013-08-25",
+"mandante": "Split",
+"gm": 4,
+"gv": 0,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "7. kolo",
+"data": "2013-08-25",
+"mandante": "Hrv. dragovoljac",
+"gm": 0,
+"gv": 2,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "7. kolo",
+"data": "2013-08-25",
+"mandante": "Lokomotiva",
+"gm": 2,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "7. kolo",
+"data": "2013-08-25",
+"mandante": "Slaven Belupo",
+"gm": 1,
+"gv": 3,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "7. kolo",
+"data": "2013-08-25",
+"mandante": "Istra 1961",
+"gm": 1,
+"gv": 0,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "8. kolo",
+"data": "2013-08-31",
+"mandante": "Split",
+"gm": 1,
+"gv": 0,
+"visitante": "Hrv. dragovoljac"
+},
+{
+"fase": "",
+"rodada": "8. kolo",
+"data": "2013-08-31",
+"mandante": "Rijeka",
+"gm": 1,
+"gv": 1,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "8. kolo",
+"data": "2013-08-31",
+"mandante": "Zadar",
+"gm": 0,
+"gv": 2,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "8. kolo",
+"data": "2013-08-31",
+"mandante": "Dinamo",
+"gm": 3,
+"gv": 1,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "8. kolo",
+"data": "2013-08-31",
+"mandante": "Osijek",
+"gm": 1,
+"gv": 0,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "9. kolo",
+"data": "2013-09-13",
+"mandante": "Hrv. dragovoljac",
+"gm": 1,
+"gv": 0,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "9. kolo",
+"data": "2013-09-13",
+"mandante": "Lokomotiva",
+"gm": 1,
+"gv": 1,
+"visitante": "Split"
+},
+{
+"fase": "",
+"rodada": "9. kolo",
+"data": "2013-09-13",
+"mandante": "Slaven Belupo",
+"gm": 0,
+"gv": 1,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "9. kolo",
+"data": "2013-09-13",
+"mandante": "Istra 1961",
+"gm": 0,
+"gv": 1,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "9. kolo",
+"data": "2013-09-13",
+"mandante": "Hajduk",
+"gm": 2,
+"gv": 0,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "10. kolo",
+"data": "2013-09-22",
+"mandante": "Lokomotiva",
+"gm": 2,
+"gv": 1,
+"visitante": "Hrv. dragovoljac"
+},
+{
+"fase": "",
+"rodada": "10. kolo",
+"data": "2013-09-22",
+"mandante": "Slaven Belupo",
+"gm": 1,
+"gv": 2,
+"visitante": "Split"
+},
+{
+"fase": "",
+"rodada": "10. kolo",
+"data": "2013-09-22",
+"mandante": "Istra 1961",
+"gm": 2,
+"gv": 3,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "10. kolo",
+"data": "2013-09-22",
+"mandante": "Hajduk",
+"gm": 1,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "10. kolo",
+"data": "2013-09-22",
+"mandante": "Osijek",
+"gm": 0,
+"gv": 1,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "11. kolo",
+"data": "2013-09-28",
+"mandante": "Lokomotiva",
+"gm": 5,
+"gv": 0,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "11. kolo",
+"data": "2013-09-28",
+"mandante": "Hrv. dragovoljac",
+"gm": 0,
+"gv": 0,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "11. kolo",
+"data": "2013-09-28",
+"mandante": "Split",
+"gm": 0,
+"gv": 1,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "11. kolo",
+"data": "2013-09-28",
+"mandante": "Rijeka",
+"gm": 1,
+"gv": 1,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "11. kolo",
+"data": "2013-09-28",
+"mandante": "Zadar",
+"gm": 0,
+"gv": 0,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "12. kolo",
+"data": "2013-10-05",
+"mandante": "Slaven Belupo",
+"gm": 3,
+"gv": 2,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "12. kolo",
+"data": "2013-10-05",
+"mandante": "Istra 1961",
+"gm": 2,
+"gv": 1,
+"visitante": "Hrv. dragovoljac"
+},
+{
+"fase": "",
+"rodada": "12. kolo",
+"data": "2013-10-05",
+"mandante": "Hajduk",
+"gm": 0,
+"gv": 0,
+"visitante": "Split"
+},
+{
+"fase": "",
+"rodada": "12. kolo",
+"data": "2013-10-05",
+"mandante": "Dinamo",
+"gm": 1,
+"gv": 0,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "12. kolo",
+"data": "2013-10-05",
+"mandante": "Osijek",
+"gm": 0,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "13. kolo",
+"data": "2013-10-20",
+"mandante": "Slaven Belupo",
+"gm": 2,
+"gv": 0,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "13. kolo",
+"data": "2013-10-20",
+"mandante": "Lokomotiva",
+"gm": 2,
+"gv": 1,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "13. kolo",
+"data": "2013-10-20",
+"mandante": "Hrv. dragovoljac",
+"gm": 1,
+"gv": 2,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "13. kolo",
+"data": "2013-10-20",
+"mandante": "Split",
+"gm": 1,
+"gv": 0,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "13. kolo",
+"data": "2013-10-20",
+"mandante": "Rijeka",
+"gm": 3,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "14. kolo",
+"data": "2013-10-27",
+"mandante": "Istra 1961",
+"gm": 1,
+"gv": 1,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "14. kolo",
+"data": "2013-10-27",
+"mandante": "Hajduk",
+"gm": 3,
+"gv": 1,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "14. kolo",
+"data": "2013-10-27",
+"mandante": "Dinamo",
+"gm": 4,
+"gv": 1,
+"visitante": "Hrv. dragovoljac"
+},
+{
+"fase": "",
+"rodada": "14. kolo",
+"data": "2013-10-27",
+"mandante": "Zadar",
+"gm": 0,
+"gv": 1,
+"visitante": "Split"
+},
+{
+"fase": "",
+"rodada": "14. kolo",
+"data": "2013-10-27",
+"mandante": "Osijek",
+"gm": 1,
+"gv": 3,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "15. kolo",
+"data": "2013-11-02",
+"mandante": "Istra 1961",
+"gm": 1,
+"gv": 1,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "15. kolo",
+"data": "2013-11-02",
+"mandante": "Slaven Belupo",
+"gm": 3,
+"gv": 3,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "15. kolo",
+"data": "2013-11-02",
+"mandante": "Lokomotiva",
+"gm": 0,
+"gv": 3,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "15. kolo",
+"data": "2013-11-02",
+"mandante": "Hrv. dragovoljac",
+"gm": 0,
+"gv": 2,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "15. kolo",
+"data": "2013-11-02",
+"mandante": "Split",
+"gm": 1,
+"gv": 0,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "16. kolo",
+"data": "2013-11-09",
+"mandante": "Hajduk",
+"gm": 2,
+"gv": 0,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "16. kolo",
+"data": "2013-11-09",
+"mandante": "Dinamo",
+"gm": 1,
+"gv": 0,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "16. kolo",
+"data": "2013-11-09",
+"mandante": "Zadar",
+"gm": 0,
+"gv": 2,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "16. kolo",
+"data": "2013-11-09",
+"mandante": "Rijeka",
+"gm": 2,
+"gv": 0,
+"visitante": "Hrv. dragovoljac"
+},
+{
+"fase": "",
+"rodada": "16. kolo",
+"data": "2013-11-09",
+"mandante": "Osijek",
+"gm": 0,
+"gv": 0,
+"visitante": "Split"
+},
+{
+"fase": "",
+"rodada": "17. kolo",
+"data": "2013-11-24",
+"mandante": "Hajduk",
+"gm": 1,
+"gv": 1,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "17. kolo",
+"data": "2013-11-24",
+"mandante": "Istra 1961",
+"gm": 1,
+"gv": 3,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "17. kolo",
+"data": "2013-11-24",
+"mandante": "Slaven Belupo",
+"gm": 1,
+"gv": 1,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "17. kolo",
+"data": "2013-11-24",
+"mandante": "Lokomotiva",
+"gm": 0,
+"gv": 2,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "17. kolo",
+"data": "2013-11-24",
+"mandante": "Hrv. dragovoljac",
+"gm": 2,
+"gv": 2,
+"visitante": "Split"
+},
+{
+"fase": "",
+"rodada": "18. kolo",
+"data": "2013-11-29",
+"mandante": "Dinamo",
+"gm": 2,
+"gv": 2,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "18. kolo",
+"data": "2013-11-29",
+"mandante": "Zadar",
+"gm": 0,
+"gv": 4,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "18. kolo",
+"data": "2013-11-29",
+"mandante": "Rijeka",
+"gm": 2,
+"gv": 2,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "18. kolo",
+"data": "2013-11-29",
+"mandante": "Split",
+"gm": 3,
+"gv": 0,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "18. kolo",
+"data": "2013-11-29",
+"mandante": "Osijek",
+"gm": 1,
+"gv": 1,
+"visitante": "Hrv. dragovoljac"
+},
+{
+"fase": "",
+"rodada": "19. kolo",
+"data": "2013-12-08",
+"mandante": "Dinamo",
+"gm": 4,
+"gv": 1,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "19. kolo",
+"data": "2013-12-08",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 1,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "19. kolo",
+"data": "2013-12-08",
+"mandante": "Rijeka",
+"gm": 3,
+"gv": 3,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "19. kolo",
+"data": "2013-12-08",
+"mandante": "Split",
+"gm": 0,
+"gv": 0,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "19. kolo",
+"data": "2013-12-08",
+"mandante": "Hrv. dragovoljac",
+"gm": 1,
+"gv": 3,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "20. kolo",
+"data": "2013-12-14",
+"mandante": "Dinamo",
+"gm": 3,
+"gv": 1,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "20. kolo",
+"data": "2013-12-14",
+"mandante": "Hajduk",
+"gm": 2,
+"gv": 2,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "20. kolo",
+"data": "2013-12-14",
+"mandante": "Istra 1961",
+"gm": 2,
+"gv": 0,
+"visitante": "Split"
+},
+{
+"fase": "",
+"rodada": "20. kolo",
+"data": "2013-12-14",
+"mandante": "Slaven Belupo",
+"gm": 1,
+"gv": 1,
+"visitante": "Hrv. dragovoljac"
+},
+{
+"fase": "",
+"rodada": "20. kolo",
+"data": "2013-12-14",
+"mandante": "Osijek",
+"gm": 1,
+"gv": 1,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "21. kolo",
+"data": "2014-02-08",
+"mandante": "Zadar",
+"gm": 3,
+"gv": 1,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "21. kolo",
+"data": "2014-02-08",
+"mandante": "Rijeka",
+"gm": 2,
+"gv": 2,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "21. kolo",
+"data": "2014-02-08",
+"mandante": "Split",
+"gm": 1,
+"gv": 2,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "21. kolo",
+"data": "2014-02-08",
+"mandante": "Hrv. dragovoljac",
+"gm": 1,
+"gv": 2,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "21. kolo",
+"data": "2014-02-08",
+"mandante": "Lokomotiva",
+"gm": 2,
+"gv": 1,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "22. kolo",
+"data": "2014-02-16",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 0,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "22. kolo",
+"data": "2014-02-16",
+"mandante": "Dinamo",
+"gm": 2,
+"gv": 1,
+"visitante": "Split"
+},
+{
+"fase": "",
+"rodada": "22. kolo",
+"data": "2014-02-16",
+"mandante": "Hajduk",
+"gm": 2,
+"gv": 1,
+"visitante": "Hrv. dragovoljac"
+},
+{
+"fase": "",
+"rodada": "22. kolo",
+"data": "2014-02-16",
+"mandante": "Istra 1961",
+"gm": 2,
+"gv": 4,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "22. kolo",
+"data": "2014-02-16",
+"mandante": "Osijek",
+"gm": 4,
+"gv": 1,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "23. kolo",
+"data": "2014-02-23",
+"mandante": "Rijeka",
+"gm": 1,
+"gv": 0,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "23. kolo",
+"data": "2014-02-23",
+"mandante": "Split",
+"gm": 3,
+"gv": 1,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "23. kolo",
+"data": "2014-02-23",
+"mandante": "Hrv. dragovoljac",
+"gm": 0,
+"gv": 1,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "23. kolo",
+"data": "2014-02-23",
+"mandante": "Lokomotiva",
+"gm": 0,
+"gv": 2,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "23. kolo",
+"data": "2014-02-23",
+"mandante": "Slaven Belupo",
+"gm": 0,
+"gv": 2,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "24. kolo",
+"data": "2014-03-01",
+"mandante": "Rijeka",
+"gm": 4,
+"gv": 1,
+"visitante": "Split"
+},
+{
+"fase": "",
+"rodada": "24. kolo",
+"data": "2014-03-01",
+"mandante": "Zadar",
+"gm": 0,
+"gv": 4,
+"visitante": "Hrv. dragovoljac"
+},
+{
+"fase": "",
+"rodada": "24. kolo",
+"data": "2014-03-01",
+"mandante": "Dinamo",
+"gm": 2,
+"gv": 1,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "24. kolo",
+"data": "2014-03-01",
+"mandante": "Hajduk",
+"gm": 3,
+"gv": 0,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "24. kolo",
+"data": "2014-03-01",
+"mandante": "Osijek",
+"gm": 0,
+"gv": 1,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "25. kolo",
+"data": "2014-03-08",
+"mandante": "Split",
+"gm": 1,
+"gv": 0,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "25. kolo",
+"data": "2014-03-08",
+"mandante": "Hrv. dragovoljac",
+"gm": 0,
+"gv": 2,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "25. kolo",
+"data": "2014-03-08",
+"mandante": "Lokomotiva",
+"gm": 1,
+"gv": 3,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "25. kolo",
+"data": "2014-03-08",
+"mandante": "Slaven Belupo",
+"gm": 1,
+"gv": 6,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "25. kolo",
+"data": "2014-03-08",
+"mandante": "Istra 1961",
+"gm": 1,
+"gv": 1,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "26. kolo",
+"data": "2014-03-16",
+"mandante": "Split",
+"gm": 2,
+"gv": 1,
+"visitante": "Hrv. dragovoljac"
+},
+{
+"fase": "",
+"rodada": "26. kolo",
+"data": "2014-03-16",
+"mandante": "Rijeka",
+"gm": 3,
+"gv": 2,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "26. kolo",
+"data": "2014-03-16",
+"mandante": "Zadar",
+"gm": 2,
+"gv": 1,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "26. kolo",
+"data": "2014-03-16",
+"mandante": "Dinamo",
+"gm": 6,
+"gv": 0,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "26. kolo",
+"data": "2014-03-16",
+"mandante": "Osijek",
+"gm": 1,
+"gv": 1,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "27. kolo",
+"data": "2014-03-23",
+"mandante": "Hrv. dragovoljac",
+"gm": 2,
+"gv": 0,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "27. kolo",
+"data": "2014-03-23",
+"mandante": "Lokomotiva",
+"gm": 0,
+"gv": 0,
+"visitante": "Split"
+},
+{
+"fase": "",
+"rodada": "27. kolo",
+"data": "2014-03-23",
+"mandante": "Slaven Belupo",
+"gm": 0,
+"gv": 3,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "27. kolo",
+"data": "2014-03-23",
+"mandante": "Istra 1961",
+"gm": 0,
+"gv": 2,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "27. kolo",
+"data": "2014-03-23",
+"mandante": "Hajduk",
+"gm": 0,
+"gv": 2,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "28. kolo",
+"data": "2014-03-30",
+"mandante": "Lokomotiva",
+"gm": 2,
+"gv": 1,
+"visitante": "Hrv. dragovoljac"
+},
+{
+"fase": "",
+"rodada": "28. kolo",
+"data": "2014-03-30",
+"mandante": "Slaven Belupo",
+"gm": 1,
+"gv": 2,
+"visitante": "Split"
+},
+{
+"fase": "",
+"rodada": "28. kolo",
+"data": "2014-03-30",
+"mandante": "Istra 1961",
+"gm": 0,
+"gv": 1,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "28. kolo",
+"data": "2014-03-30",
+"mandante": "Hajduk",
+"gm": 3,
+"gv": 1,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "28. kolo",
+"data": "2014-03-30",
+"mandante": "Osijek",
+"gm": 3,
+"gv": 2,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "29. kolo",
+"data": "2014-04-04",
+"mandante": "Lokomotiva",
+"gm": 1,
+"gv": 2,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "29. kolo",
+"data": "2014-04-04",
+"mandante": "Hrv. dragovoljac",
+"gm": 3,
+"gv": 3,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "29. kolo",
+"data": "2014-04-04",
+"mandante": "Split",
+"gm": 2,
+"gv": 0,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "29. kolo",
+"data": "2014-04-04",
+"mandante": "Rijeka",
+"gm": 4,
+"gv": 1,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "29. kolo",
+"data": "2014-04-04",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 2,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "30. kolo",
+"data": "2014-04-12",
+"mandante": "Slaven Belupo",
+"gm": 2,
+"gv": 1,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "30. kolo",
+"data": "2014-04-12",
+"mandante": "Istra 1961",
+"gm": 1,
+"gv": 2,
+"visitante": "Hrv. dragovoljac"
+},
+{
+"fase": "",
+"rodada": "30. kolo",
+"data": "2014-04-12",
+"mandante": "Hajduk",
+"gm": 1,
+"gv": 0,
+"visitante": "Split"
+},
+{
+"fase": "",
+"rodada": "30. kolo",
+"data": "2014-04-12",
+"mandante": "Dinamo",
+"gm": 4,
+"gv": 0,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "30. kolo",
+"data": "2014-04-12",
+"mandante": "Osijek",
+"gm": 4,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "31. kolo",
+"data": "2014-04-15",
+"mandante": "Slaven Belupo",
+"gm": 2,
+"gv": 1,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "31. kolo",
+"data": "2014-04-15",
+"mandante": "Lokomotiva",
+"gm": 3,
+"gv": 2,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "31. kolo",
+"data": "2014-04-15",
+"mandante": "Hrv. dragovoljac",
+"gm": 4,
+"gv": 1,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "31. kolo",
+"data": "2014-04-15",
+"mandante": "Split",
+"gm": 0,
+"gv": 3,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "31. kolo",
+"data": "2014-04-15",
+"mandante": "Rijeka",
+"gm": 3,
+"gv": 0,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "32. kolo",
+"data": "2014-04-19",
+"mandante": "Istra 1961",
+"gm": 3,
+"gv": 3,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "32. kolo",
+"data": "2014-04-19",
+"mandante": "Hajduk",
+"gm": 2,
+"gv": 2,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "32. kolo",
+"data": "2014-04-19",
+"mandante": "Dinamo",
+"gm": 5,
+"gv": 0,
+"visitante": "Hrv. dragovoljac"
+},
+{
+"fase": "",
+"rodada": "32. kolo",
+"data": "2014-04-19",
+"mandante": "Zadar",
+"gm": 0,
+"gv": 1,
+"visitante": "Split"
+},
+{
+"fase": "",
+"rodada": "32. kolo",
+"data": "2014-04-19",
+"mandante": "Osijek",
+"gm": 2,
+"gv": 0,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "33. kolo",
+"data": "2014-04-25",
+"mandante": "Istra 1961",
+"gm": 0,
+"gv": 0,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "33. kolo",
+"data": "2014-04-25",
+"mandante": "Slaven Belupo",
+"gm": 3,
+"gv": 0,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "33. kolo",
+"data": "2014-04-25",
+"mandante": "Lokomotiva",
+"gm": 1,
+"gv": 1,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "33. kolo",
+"data": "2014-04-25",
+"mandante": "Hrv. dragovoljac",
+"gm": 2,
+"gv": 1,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "33. kolo",
+"data": "2014-04-25",
+"mandante": "Split",
+"gm": 2,
+"gv": 2,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "34. kolo",
+"data": "2014-05-03",
+"mandante": "Hajduk",
+"gm": 0,
+"gv": 1,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "34. kolo",
+"data": "2014-05-03",
+"mandante": "Dinamo",
+"gm": 3,
+"gv": 0,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "34. kolo",
+"data": "2014-05-03",
+"mandante": "Zadar",
+"gm": 3,
+"gv": 4,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "34. kolo",
+"data": "2014-05-03",
+"mandante": "Rijeka",
+"gm": 3,
+"gv": 1,
+"visitante": "Hrv. dragovoljac"
+},
+{
+"fase": "",
+"rodada": "34. kolo",
+"data": "2014-05-03",
+"mandante": "Osijek",
+"gm": 3,
+"gv": 1,
+"visitante": "Split"
+},
+{
+"fase": "",
+"rodada": "35. kolo",
+"data": "2014-05-11",
+"mandante": "Hajduk",
+"gm": 4,
+"gv": 2,
+"visitante": "Osijek"
+},
+{
+"fase": "",
+"rodada": "35. kolo",
+"data": "2014-05-11",
+"mandante": "Istra 1961",
+"gm": 2,
+"gv": 1,
+"visitante": "Dinamo"
+},
+{
+"fase": "",
+"rodada": "35. kolo",
+"data": "2014-05-11",
+"mandante": "Slaven Belupo",
+"gm": 5,
+"gv": 1,
+"visitante": "Zadar"
+},
+{
+"fase": "",
+"rodada": "35. kolo",
+"data": "2014-05-11",
+"mandante": "Lokomotiva",
+"gm": 1,
+"gv": 5,
+"visitante": "Rijeka"
+},
+{
+"fase": "",
+"rodada": "35. kolo",
+"data": "2014-05-11",
+"mandante": "Hrv. dragovoljac",
+"gm": 3,
+"gv": 2,
+"visitante": "Split"
+},
+{
+"fase": "",
+"rodada": "36. kolo",
+"data": "2014-05-17",
+"mandante": "Dinamo",
+"gm": 3,
+"gv": 0,
+"visitante": "Hajduk"
+},
+{
+"fase": "",
+"rodada": "36. kolo",
+"data": "2014-05-17",
+"mandante": "Zadar",
+"gm": 1,
+"gv": 0,
+"visitante": "Istra 1961"
+},
+{
+"fase": "",
+"rodada": "36. kolo",
+"data": "2014-05-17",
+"mandante": "Rijeka",
+"gm": 2,
+"gv": 0,
+"visitante": "Slaven Belupo"
+},
+{
+"fase": "",
+"rodada": "36. kolo",
+"data": "2014-05-17",
+"mandante": "Split",
+"gm": 1,
+"gv": 1,
+"visitante": "Lokomotiva"
+},
+{
+"fase": "",
+"rodada": "36. kolo",
+"data": "2014-05-17",
+"mandante": "Osijek",
+"gm": 1,
+"gv": 1,
+"visitante": "Hrv. dragovoljac"
+}
+],
+"tabelas": [
+{
+"fase": "",
+"linhas": [
+{
+"posicao": "1",
+"clube": "DINAMO",
+"jogos": 36,
+"vitorias": 26,
+"empates": 6,
+"derrotas": 4,
+"gols_pro": 83,
+"gols_contra": 26,
+"pontos": 84
+},
+{
+"posicao": "2",
+"clube": "RIJEKA",
+"jogos": 36,
+"vitorias": 21,
+"empates": 10,
+"derrotas": 5,
+"gols_pro": 72,
+"gols_contra": 35,
+"pontos": 73
+},
+{
+"posicao": "3",
+"clube": "HAJDUK",
+"jogos": 36,
+"vitorias": 17,
+"empates": 11,
+"derrotas": 8,
+"gols_pro": 58,
+"gols_contra": 44,
+"pontos": 62
+},
+{
+"posicao": "4",
+"clube": "SPLIT",
+"jogos": 36,
+"vitorias": 14,
+"empates": 10,
+"derrotas": 12,
+"gols_pro": 41,
+"gols_contra": 41,
+"pontos": 52
+},
+{
+"posicao": "5",
+"clube": "LOKOMOTIVA",
+"jogos": 36,
+"vitorias": 15,
+"empates": 7,
+"derrotas": 14,
+"gols_pro": 57,
+"gols_contra": 59,
+"pontos": 52
+},
+{
+"posicao": "6",
+"clube": "ISTRA 1961",
+"jogos": 36,
+"vitorias": 12,
+"empates": 8,
+"derrotas": 16,
+"gols_pro": 45,
+"gols_contra": 56,
+"pontos": 44
+},
+{
+"posicao": "7",
+"clube": "ZADAR",
+"jogos": 36,
+"vitorias": 10,
+"empates": 5,
+"derrotas": 21,
+"gols_pro": 35,
+"gols_contra": 67,
+"pontos": 35
+},
+{
+"posicao": "8",
+"clube": "OSIJEK",
+"jogos": 36,
+"vitorias": 8,
+"empates": 9,
+"derrotas": 19,
+"gols_pro": 38,
+"gols_contra": 62,
+"pontos": 33
+},
+{
+"posicao": "9",
+"clube": "SLAVEN BELUPO",
+"jogos": 36,
+"vitorias": 7,
+"empates": 11,
+"derrotas": 18,
+"gols_pro": 46,
+"gols_contra": 65,
+"pontos": 32
+},
+{
+"posicao": "10",
+"clube": "HRVATSKI DRAGOVOLJAC",
+"jogos": 36,
+"vitorias": 7,
+"empates": 9,
+"derrotas": 20,
+"gols_pro": 41,
+"gols_contra": 61,
+"pontos": 30
+}
+]
+}
+]
+}

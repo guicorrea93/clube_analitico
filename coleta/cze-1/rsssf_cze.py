@@ -63,8 +63,12 @@ def data_valida(a: int, m: int, d: int) -> str | None:
         return None
 
 
-def jogos(t: str, ano: int) -> list[dict]:
+def jogos(t: str, ano: int, dois_dias: bool = False) -> list[dict]:
+    """Com `dois_dias` (só o cze-1, RC5-129), o cabeçalho de dois dias ("[Nov 20,21]", "[Feb 19, 20]", "[Mar 11-12]") é
+    lido: os jogos dele ficam sem data e com o "intervalo" (1º dia, 2º dia). Sem ele (o padrão, que os outros importadores
+    usam), o cabeçalho é ignorado como antes e a data do bloco anterior continua valendo."""
     res, rodada, data = [], None, None
+    intervalo = None
     em_rodadas = False
     for l in t.split("\n"):
         s = l.strip()
@@ -72,16 +76,24 @@ def jogos(t: str, ano: int) -> list[dict]:
             continue
         m = re.match(r"(?i)^round\s+(\d+)\b", s)
         if m:
-            rodada, data, em_rodadas = int(m.group(1)), None, True
+            rodada, data, em_rodadas, intervalo = int(m.group(1)), None, True, None
             continue
         if em_rodadas and FIM_LIGA.match(s):
             break
+        m = re.match(r"^\[([A-Za-z]+)\.?\s+(\d{1,2})\s*[,-]\s*(\d{1,2})\]$", s) if dois_dias else None
+        if m and em_rodadas and mes_de(m.group(1)):
+            mes = mes_de(m.group(1))
+            a_ = ano + (1 if mes < 7 else 0)
+            d1, d2 = data_valida(a_, mes, int(m.group(2))), data_valida(a_, mes, int(m.group(3)))
+            data, intervalo = None, ((d1, d2) if d1 and d2 else None)
+            continue
         # "[Sep 26]", "[Sept. 26]", "[September 26]"; a palavra tem de ser o nome do mês (RC5-041: "[Janda 82]" é o autor
         # de um gol, não "Jan 82") e a data tem de existir
         m = re.match(r"^\[([A-Za-z]+)\.?\s+(\d{1,2})\]$", s)
         if m and em_rodadas and mes_de(m.group(1)):
             mes = mes_de(m.group(1))
             data = data_valida(ano + (1 if mes < 7 else 0), mes, int(m.group(2)))
+            intervalo = None
             continue
         if not em_rodadas or rodada is None:
             continue
@@ -92,11 +104,15 @@ def jogos(t: str, ano: int) -> list[dict]:
         if m and not re.match(r"^\s*\d+\.", l):
             res.append({"rodada": rodada, "data": data, "m": m.group(1).strip(), "v": m.group(4).strip(),
                         "gm": int(m.group(2)), "gv": int(m.group(3)), "resto": (m.group(5) or "").strip()})
+            if dois_dias:
+                res[-1]["intervalo"] = intervalo
             continue
         m = JOGO2.match(l)
         if m and not re.match(r"^\s*\d+\.", l):
             res.append({"rodada": rodada, "data": data, "m": m.group(1).strip(), "v": m.group(2).strip(),
                         "gm": int(m.group(3)), "gv": int(m.group(4)), "resto": (m.group(5) or "").strip()})
+            if dois_dias:
+                res[-1]["intervalo"] = intervalo
     return res
 
 

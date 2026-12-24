@@ -181,6 +181,14 @@ Registradas em `coleta/bel-1/importar.py`; cada uma também aparece no relatóri
 - **2024/25 · Antwerp · Beerschot:** [5, 0] o ogol dá 4-0; football-data, engsoccerdata, ESPN, matriz e tabela da Wikipédia dão 5-0
 - **1995/96 · RFC Seraing (1904) · RWD Molenbeek:** [0, 1] "DA" no ogol, sem placar; football-data, engsoccerdata e as tabelas da RSSSF e da Wikipédia dão 0-1 (a matriz da Wikipédia, 0-5)
 
+### Gols de artilheiro corrigidos (`GOLS_ARTILHEIRO`)
+
+- **1946/47:** [39] Wikipédias fr ("Championnat de Belgique de football 1946-1947", pela lista da Belgium Soccer History) e nl ("Eerste klasse 1946-47") dão 39, como a lista en; a RSSSF dá 38
+- **1962/63:** [24] Wikipédias fr ("Championnat de Belgique de football 1962-1963", Belgium Soccer History) e nl ("Eerste klasse 1962-63", pela lista de artilheiros da KBVB) dão 24, como a RSSSF; a lista en dá 29
+- **2015/16:** [22] a contagem oficial da Pro League é a da temporada inteira, com os play-offs (D-17; artigo en da temporada 2021–22: "the official statistics were calculated after the play-offs"); o artigo en da temporada dá 22 no quadro (sport.be), como a lista en; a RSSSF dá 20, a contagem da fase regular
+- **2021/22:** [26] a contagem oficial da Pro League é a da temporada inteira, com os play-offs (D-17; artigo en da temporada 2021–22: "the official statistics were calculated after the play-offs"); a Pro League (Pro League Awards, 25/05/2022) dá 26, como a lista en; a RSSSF dá 25, a contagem da fase regular
+- **2022/23:** [27] a contagem oficial da Pro League é a da temporada inteira, com os play-offs (D-17; artigo en da temporada 2021–22: "the official statistics were calculated after the play-offs"); o artigo en da temporada dá 27 pelo ranking "goalsoverall" da Pro League, como a RSSSF; a lista en dá 24, a contagem da fase regular
+
 ### Temporadas interrompidas (`INTERROMPIDAS`)
 
 - **2019/20:** interrompida em março de 2020 pela pandemia de covid-19, antes da última rodada da fase regular; o Club Brugge foi declarado campeão e não houve play-offs

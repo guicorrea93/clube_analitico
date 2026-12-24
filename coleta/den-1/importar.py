@@ -844,6 +844,14 @@ def artilheiros_da(ocorr) -> dict[str, list[dict]]:
     return res
 
 
+# DEN1-003: gols do artilheiro em que a RSSSF e a lista da da.wikipedia divergem, conferidos numa 3ª fonte (fica a RSSSF)
+CONFERIDO_3A = {
+    "1956/57": "o artigo da temporada na da.wikipedia (\"1. division 1956-57\", infobox: \"Søren Andersen, Frem - 27 mål\") e "
+               "o do jogador (\"27 mål i 24 kampe\") dão 27; só a lista dá 26",
+    "2013/14": "a en.wikipedia \"2013–14 Danish Superliga\" (tabela de artilheiros, pela UEFA) dá 18; só a lista dá 17",
+}
+
+
 def juntar_artilheiros_da(res: list[dict], ocorr) -> None:
     """DEN1-002, DEN1-003: a da.wikipedia completa as temporadas que a RSSSF não tem e dá a grafia dos nomes (ø, æ, å);
     onde as duas divergem fica a RSSSF, com a ocorrência (a decisão espera uma 3ª fonte)."""
@@ -878,7 +886,8 @@ def juntar_artilheiros_da(res: list[dict], ocorr) -> None:
             r["jogador"] = x["jogador"]
             r["fonte"] += f" + {FONTE_DA}"
             if x["gols"] != r["gols"]:
-                ocorr[t].append(f"gols do artilheiro {r['jogador']}: RSSSF {r['gols']}, da.wikipedia {x['gols']} (fica a RSSSF)")
+                ocorr[t].append(f"gols do artilheiro {r['jogador']}: RSSSF {r['gols']}, da.wikipedia {x['gols']} (fica a RSSSF"
+                                + (f": {CONFERIDO_3A[t]})" if t in CONFERIDO_3A else ")"))
             cx = clubes.exibicao(x["clube"]) if x["clube"] else None
             if r["clube"] is None and cx:
                 r["clube"] = cx

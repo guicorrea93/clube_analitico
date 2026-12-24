@@ -4,7 +4,7 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 
 **Edições:** 132: os 126 títulos que a federação (SvFF) reconhece, como a lista da RSSSF — a copa Svenska Mästerskapet de 1896 a 1925 (30) e a Allsvenskan de 1930/31 a 2026 (96) — mais as seis primeiras edições da Allsvenskan (1924/25 a 1929/30), que não davam o título (não oficiais). Ficam de fora a Svenska Serien (1910 a 1924), a Kvalsvenskan de 1991 e 1992 e 2027.
 
-**Total:** 17507 jogos, 54688 gols, 170 clubes. Autores dos gols e cartões pela ESPN (desde 2009) e, na copa, os da Wikipédia em sueco onde a ficha traz.
+**Total:** 17507 jogos, 54672 gols, 171 clubes. Autores dos gols e cartões pela ESPN (desde 2009) e, na copa, os da Wikipédia em sueco onde a ficha traz.
 
 **Fontes:**
 - Wikipédia (sv): a copa de cada ano ("Svenska mästerskapet i fotboll 1912"), com rodada, data, estádio, público e árbitro;
@@ -15,7 +15,7 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 
 **Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Pontos 2-1-0 até 1989 e 3-1-0 desde 1990. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo (fusão, desistência e retirada viram "não caiu"). Mando invertido no ogol: vale a matriz da Wikipédia quando ela tem o par ao contrário com o mesmo placar. Copa: o vencedor do W.O. é quem joga a fase seguinte (a marca da página às vezes fica no clube que desistiu); na final, o campeão da RSSSF.
 
-**Formatos:** copa em mata-mata (jogo único; empate, prorrogação e novo jogo) de 1896 a 1925; Allsvenskan em turno e returno, de outono-primavera até 1957/58 (esta de um ano e meio, em três turnos) e de ano civil desde 1959; play-off do título depois da liga de 1982 a 1990 (o campeão é o vencedor; a classificação traz o campeão e o vice em 1º e 2º, depois a ordem da liga); em 1991 e 1992 a Mästerskapsserien (os 6 primeiros, com a metade dos pontos da 1ª fase) dá o título.
+**Formatos:** copa em mata-mata (jogo único; empate, prorrogação e novo jogo) de 1896 a 1925; Allsvenskan em turno e returno, de outono-primavera até 1957/58 (esta de um ano e meio, em três turnos) e de ano civil desde 1959; play-off do título depois da liga de 1982 a 1990 (o campeão é o vencedor; a classificação traz o campeão e o vice em 1º e 2º, depois os eliminados nas semifinais e nas quartas, pela ordem da liga, e o resto da liga; os números são só os da liga, D-94); em 1991 e 1992 a Mästerskapsserien (os 6 primeiros, com a metade dos pontos da 1ª fase) dá o título.
 
 **Desempate:** o critério calculado que reproduz a ordem oficial (saldo em 70 tabelas, confronto direto em 0, média de gols em 34).
 
@@ -30,7 +30,7 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 | 1902 | 2 | 1 | 8 | 0 | 0 / 0 | Örgryte IS | — |
 | 1903 | 4 | 3 | 20 | 0 | 0 / 0 | Göteborgs IF | — |
 | 1904 | 22 | 21 | 81 | 0 | 0 / 0 | Örgryte IS | — |
-| 1905 | 52 | 58 | 277 | 0 | 0 / 0 | Örgryte IS | — |
+| 1905 | 53 | 58 | 274 | 0 | 0 / 0 | Örgryte IS | — |
 | 1906 | 8 | 7 | 34 | 0 | 0 / 0 | Örgryte IS | — |
 | 1907 | 16 | 17 | 113 | 0 | 0 / 0 | Örgryte IS | — |
 | 1908 | 18 | 19 | 102 | 7 | 0 / 0 | IFK Göteborg | — |
@@ -110,12 +110,12 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 | 1981 | 14 | 182 | 534 | 0 | 2 / 0 | Östers IF | — |
 | 1982 | 12 | 146 | 389 | 0 | 2 / 0 | IFK Göteborg | — |
 | 1983 | 12 | 146 | 409 | 0 | 2 / 0 | IFK Göteborg | — |
-| 1984 | 12 | 146 | 388 | 0 | 2 / 0 | IFK Göteborg | — |
+| 1984 | 12 | 146 | 384 | 0 | 2 / 0 | IFK Göteborg | — |
 | 1985 | 12 | 138 | 377 | 0 | 0 / 2 | Örgryte IS | — |
 | 1986 | 12 | 138 | 358 | 0 | 2 / 0 | Malmö FF | — |
 | 1987 | 12 | 138 | 355 | 0 | 2 / 0 | IFK Göteborg | — |
 | 1988 | 12 | 138 | 359 | 0 | 1 / 0 | Malmö FF | — |
-| 1989 | 12 | 139 | 367 | 0 | 2 / 0 | IFK Norrköping | — |
+| 1989 | 12 | 139 | 357 | 0 | 2 / 0 | IFK Norrköping | — |
 | 1990 | 12 | 138 | 352 | 0 | 2 / 0 | IFK Göteborg | — |
 | 1991 | 10 | 120 | 302 | 0 | 3 / 0 | IFK Göteborg | — |
 | 1992 | 10 | 120 | 346 | 0 | 3 / 0 | AIK | — |
@@ -130,7 +130,7 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 | 2001 | 14 | 182 | 535 | 0 | 2 / 0 | Hammarby IF | — |
 | 2002 | 14 | 182 | 512 | 0 | 2 / 0 | Djurgårdens IF | — |
 | 2003 | 14 | 182 | 518 | 0 | 2 / 0 | Djurgårdens IF | — |
-| 2004 | 14 | 182 | 442 | 0 | 1 / 1 | Malmö FF | — |
+| 2004 | 14 | 182 | 443 | 0 | 1 / 1 | Malmö FF | — |
 | 2005 | 14 | 182 | 487 | 0 | 2 / 0 | Djurgårdens IF | — |
 | 2006 | 14 | 182 | 470 | 0 | 2 / 0 | IF Elfsborg | Hammarby IF -3 pontos |
 | 2007 | 14 | 182 | 466 | 0 | 2 / 0 | IFK Göteborg | — |
@@ -142,7 +142,7 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 | 2013 | 16 | 240 | 659 | 583 | 2 / 0 | Malmö FF | — |
 | 2014 | 16 | 240 | 702 | 681 | 2 / 0 | Malmö FF | — |
 | 2015 | 16 | 240 | 674 | 635 | 2 / 0 | IFK Norrköping | — |
-| 2016 | 16 | 240 | 737 | 698 | 2 / 0 | Malmö FF | — |
+| 2016 | 16 | 240 | 737 | 701 | 2 / 0 | Malmö FF | — |
 | 2017 | 16 | 240 | 667 | 649 | 2 / 0 | Malmö FF | — |
 | 2018 | 16 | 240 | 654 | 649 | 2 / 0 | AIK | — |
 | 2019 | 16 | 240 | 650 | 639 | 2 / 0 | Djurgårdens IF | — |
@@ -524,15 +524,15 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 
 ### 1982
 
-- play-off do título: IFK Göteborg campeão e Hammarby IF vice (a liga: IFK Göteborg em 1º); a classificação traz os dois em 1º e 2º, depois a ordem da liga
+- play-off do título: IFK Göteborg campeão e Hammarby IF vice (a liga: IFK Göteborg em 1º); a classificação traz os dois em 1º e 2º, depois os eliminados nas semifinais e nas quartas (na mesma fase, pela ordem da liga) e o resto pela ordem da liga (D-02 e D-94)
 
 ### 1983
 
-- play-off do título: IFK Göteborg campeão e Östers IF vice (a liga: AIK em 1º); a classificação traz os dois em 1º e 2º, depois a ordem da liga
+- play-off do título: IFK Göteborg campeão e Östers IF vice (a liga: AIK em 1º); a classificação traz os dois em 1º e 2º, depois os eliminados nas semifinais e nas quartas (na mesma fase, pela ordem da liga) e o resto pela ordem da liga (D-02 e D-94)
 
 ### 1984
 
-- play-off do título: IFK Göteborg campeão e IFK Norrköping vice (a liga: IFK Göteborg em 1º); a classificação traz os dois em 1º e 2º, depois a ordem da liga
+- play-off do título: IFK Göteborg campeão e IFK Norrköping vice (a liga: IFK Göteborg em 1º); a classificação traz os dois em 1º e 2º, depois os eliminados nas semifinais e nas quartas (na mesma fase, pela ordem da liga) e o resto pela ordem da liga (D-02 e D-94)
 
 ### 1985
 
@@ -540,27 +540,27 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 - tabela da Wikipédia x jogos — IFK Göteborg tabela [22, 9, 8, 5, 39, 25, 26] jogos [22, 9, 8, 5, 38, 25, 26]
 - tabela da RSSSF x jogos — Kalmar FF tabela [22, 10, 8, 4, 36, 30, 28] jogos [22, 10, 8, 4, 37, 30, 28]
 - tabela da RSSSF x jogos — IFK Göteborg tabela [22, 9, 8, 5, 39, 25, 26] jogos [22, 9, 8, 5, 38, 25, 26]
-- play-off do título: Örgryte IS campeão e IFK Göteborg vice (a liga: Malmö FF em 1º); a classificação traz os dois em 1º e 2º, depois a ordem da liga
+- play-off do título: Örgryte IS campeão e IFK Göteborg vice (a liga: Malmö FF em 1º); a classificação traz os dois em 1º e 2º, depois os eliminados nas semifinais e nas quartas (na mesma fase, pela ordem da liga) e o resto pela ordem da liga (D-02 e D-94)
 
 ### 1986
 
-- play-off do título: Malmö FF campeão e AIK vice (a liga: Malmö FF em 1º); a classificação traz os dois em 1º e 2º, depois a ordem da liga
+- play-off do título: Malmö FF campeão e AIK vice (a liga: Malmö FF em 1º); a classificação traz os dois em 1º e 2º, depois os eliminados nas semifinais e nas quartas (na mesma fase, pela ordem da liga) e o resto pela ordem da liga (D-02 e D-94)
 
 ### 1987
 
-- play-off do título: IFK Göteborg campeão e Malmö FF vice (a liga: Malmö FF em 1º); a classificação traz os dois em 1º e 2º, depois a ordem da liga
+- play-off do título: IFK Göteborg campeão e Malmö FF vice (a liga: Malmö FF em 1º); a classificação traz os dois em 1º e 2º, depois os eliminados nas semifinais e nas quartas (na mesma fase, pela ordem da liga) e o resto pela ordem da liga (D-02 e D-94)
 
 ### 1988
 
-- play-off do título: Malmö FF campeão e Djurgårdens IF vice (a liga: Malmö FF em 1º); a classificação traz os dois em 1º e 2º, depois a ordem da liga
+- play-off do título: Malmö FF campeão e Djurgårdens IF vice (a liga: Malmö FF em 1º); a classificação traz os dois em 1º e 2º, depois os eliminados nas semifinais e nas quartas (na mesma fase, pela ordem da liga) e o resto pela ordem da liga (D-02 e D-94)
 
 ### 1989
 
-- play-off do título: IFK Norrköping campeão e Malmö FF vice (a liga: Malmö FF em 1º); a classificação traz os dois em 1º e 2º, depois a ordem da liga
+- play-off do título: IFK Norrköping campeão e Malmö FF vice (a liga: Malmö FF em 1º); a classificação traz os dois em 1º e 2º, depois os eliminados nas semifinais e nas quartas (na mesma fase, pela ordem da liga) e o resto pela ordem da liga (D-02 e D-94)
 
 ### 1990
 
-- play-off do título: IFK Göteborg campeão e IFK Norrköping vice (a liga: IFK Göteborg em 1º); a classificação traz os dois em 1º e 2º, depois a ordem da liga
+- play-off do título: IFK Göteborg campeão e IFK Norrköping vice (a liga: IFK Göteborg em 1º); a classificação traz os dois em 1º e 2º, depois os eliminados nas semifinais e nas quartas (na mesma fase, pela ordem da liga) e o resto pela ordem da liga (D-02 e D-94)
 
 ### 1991
 
@@ -592,7 +592,8 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 
 ### 1998
 
-- 112 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: AIK x Trelleborgs FF, ogol 1998-04-12, RSSSF 1998-04-13)
+- 7 datas do ogol corrigidas pelo transfermarkt, iguais às da RSSSF ou do football-data (SWE1-008): AIK x Trelleborgs FF, 1998-04-12 -> 1998-04-13; BK Häcken x Örgryte IS, 1998-04-12 -> 1998-04-13; IF Elfsborg x Helsingborgs IF, 1998-04-12 -> 1998-04-13; Örebro SK x IFK Norrköping, 1998-04-12 -> 1998-04-13; Malmö FF x Hammarby IF, 1998-04-12 -> 1998-04-13; IFK Norrköping x IF Elfsborg, 1998-04-05 -> 1998-05-07; Halmstads BK x Malmö FF, 1998-08-09 -> 1998-08-06
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Örgryte IS x AIK, ogol 1998-04-05, RSSSF 1998-06-12)
 
 ### 1999
 
@@ -601,8 +602,8 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 
 ### 2000
 
-- rodada 21: o ogol põe os 7 jogos em 20/09, o dia do Örgryte x Elfsborg adiado da 19ª; a RSSSF dá de 20 a 26/09. Corrigidos pela RSSSF os dois que ficavam com dois jogos do mesmo clube no dia (Örgryte x Halmstad 24/09, Elfsborg x Västra Frölunda 25/09); os outros 5 ficam com a data do ogol (a RSSSF sozinha)
-- 44 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: IFK Norrköping x GAIS, ogol 2000-04-17, RSSSF 2000-04-18)
+- rodada 21: o ogol põe os 7 jogos em 20/09, o dia do Örgryte x Elfsborg adiado da 19ª; a RSSSF dá de 20 a 26/09. Corrigidos pela RSSSF os dois que ficavam com dois jogos do mesmo clube no dia (Örgryte x Halmstad 24/09, Elfsborg x Västra Frölunda 25/09) e, desde 24/12/2026, mais 4 pelo transfermarkt, igual à RSSSF (SWE1-008); o Hammarby x AIK fica em 20/09 (ogol e RSSSF; o transfermarkt dá 21/09)
+- 44 datas do ogol corrigidas pelo transfermarkt, iguais às da RSSSF ou do football-data (SWE1-008): IFK Norrköping x GAIS, 2000-04-17 -> 2000-04-18; GAIS x Halmstads BK, 2000-06-04 -> 2000-07-04; Hammarby IF x IF Elfsborg, 2000-06-04 -> 2000-07-04; Helsingborgs IF x Västra Frölunda IF, 2000-06-05 -> 2000-07-05; IFK Norrköping x AIK, 2000-06-05 -> 2000-07-05; GIF Sundsvall x IFK Göteborg, 2000-06-05 -> 2000-07-05; Örebro SK x Trelleborgs FF, 2000-06-05 -> 2000-07-05; Örgryte IS x BK Häcken, 2000-06-05 -> 2000-07-05; e mais 36
 
 ### 2001
 
@@ -617,20 +618,21 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 
 ### 2003
 
-- 81 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Landskrona BoIS x IFK Göteborg, ogol 2003-04-07, RSSSF 2003-04-05)
+- 80 datas do ogol corrigidas pelo transfermarkt, iguais às da RSSSF ou do football-data (SWE1-008): Landskrona BoIS x IFK Göteborg, 2003-04-07 -> 2003-04-05; AIK x Enköpings SK, 2003-04-07 -> 2003-04-06; Örgryte IS x Helsingborgs IF, 2003-04-07 -> 2003-04-06; GIF Sundsvall x AIK, 2003-04-14 -> 2003-04-13; IF Elfsborg x Örgryte IS, 2003-04-14 -> 2003-04-13; Enköpings SK x Landskrona BoIS, 2003-04-14 -> 2003-04-15; Halmstads BK x Örebro SK, 2003-04-21 -> 2003-04-18; Helsingborgs IF x GIF Sundsvall, 2003-04-21 -> 2003-04-18; e mais 72
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Halmstads BK x IF Elfsborg, ogol 2003-05-26, RSSSF 2003-05-27)
 
 ### 2004
 
 - Örebro SK (8º) rebaixado pela federação: a comissão de licenças negou a licença da Allsvenskan de 2005 pela situação financeira do clube; o Assyriska FF subiu no lugar (Wikipédia)
-- 8 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Halmstads BK x Trelleborgs FF, ogol 2004-04-11, RSSSF 2004-04-09)
-- placar diferente na matriz da Wikipédia — GIF Sundsvall x Örgryte IS: ogol 1-1; Wikipédia 3-0
-- tabela da Wikipédia x jogos — GIF Sundsvall tabela [26, 9, 7, 10, 30, 29, 34] jogos [26, 8, 8, 10, 28, 30, 32] (a tabela da RSSSF fecha com os jogos)
-- tabela da Wikipédia x jogos — Örgryte IS tabela [26, 6, 9, 11, 24, 35, 27] jogos [26, 6, 10, 10, 25, 33, 28] (a tabela da RSSSF fecha com os jogos)
-- nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['GIF Sundsvall', 'Örebro SK'])
+- GIF Sundsvall x Örgryte IS (2004-04-18): fica 3-0 (1-1 em campo; vitória dada ao GIF Sundsvall pela SvFF em 05/11/2004 (jogadores estrangeiros irregulares no Örgryte IS; Wikipédia sueca, "Fotbollsallsvenskan 2004", com a decisão da SvFF))
+- 8 datas do ogol corrigidas pelo transfermarkt, iguais às da RSSSF ou do football-data (SWE1-008): Halmstads BK x Trelleborgs FF, 2004-04-11 -> 2004-04-09; IFK Göteborg x IF Elfsborg, 2004-04-11 -> 2004-04-09; Malmö FF x Örebro SK, 2004-04-11 -> 2004-04-09; AIK x Helsingborgs IF, 2004-08-30 -> 2004-08-29; Hammarby IF x Halmstads BK, 2004-08-29 -> 2004-08-30; Halmstads BK x Malmö FF, 2004-09-12 -> 2004-09-14; Landskrona BoIS x Kalmar FF, 2004-09-19 -> 2004-09-18; Djurgårdens IF x Trelleborgs FF, 2004-09-27 -> 2004-09-26
+- tabela da RSSSF x jogos — GIF Sundsvall tabela [26, 8, 8, 10, 28, 30, 32] jogos [26, 9, 7, 10, 30, 29, 34] (a tabela da Wikipédia fecha com os jogos)
+- tabela da RSSSF x jogos — Örgryte IS tabela [26, 6, 10, 10, 25, 33, 28] jogos [26, 6, 9, 11, 24, 35, 27] (a tabela da Wikipédia fecha com os jogos)
 
 ### 2005
 
-- 14 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Gefle IF x Hammarby IF, ogol 2005-07-24, RSSSF 2005-07-25)
+- 7 datas do ogol corrigidas pelo transfermarkt, iguais às da RSSSF ou do football-data (SWE1-008): BK Häcken x Malmö FF, 2005-07-24 -> 2005-07-21; Gefle IF x Hammarby IF, 2005-07-24 -> 2005-07-25; IF Elfsborg x Assyriska FF, 2005-07-24 -> 2005-07-25; Örgryte IS x Kalmar FF, 2005-07-24 -> 2005-07-25; Malmö FF x IF Elfsborg, 2005-07-31 -> 2005-07-30; Landskrona BoIS x Gefle IF, 2005-08-01 -> 2005-08-02; Örgryte IS x Malmö FF, 2005-08-21 -> 2005-08-20
+- 7 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Gefle IF x Malmö FF, ogol 2005-10-16, RSSSF 2005-10-03)
 
 ### 2006
 
@@ -638,11 +640,12 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 
 ### 2007
 
-- 3 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Gefle IF x Halmstads BK, ogol 2007-06-24, RSSSF 2007-06-23)
+- 2 datas do ogol corrigidas pelo transfermarkt, iguais às da RSSSF ou do football-data (SWE1-008): Trelleborgs FF x IF Elfsborg, 2007-07-28 -> 2007-05-17; Trelleborgs FF x GAIS, 2007-07-15 -> 2007-07-14
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Gefle IF x Halmstads BK, ogol 2007-06-24, RSSSF 2007-06-23)
 
 ### 2008
 
-- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Malmö FF x IFK Göteborg, ogol 2008-04-02, RSSSF 2008-03-31)
+- 1 datas do ogol corrigidas pelo transfermarkt, iguais às da RSSSF ou do football-data (SWE1-008): Malmö FF x IFK Göteborg, 2008-04-02 -> 2008-03-31
 - tabela da RSSSF x jogos — IFK Norrköping tabela [30, 4, 8, 18, 31, 58, 17] jogos [30, 4, 8, 18, 31, 58, 20] (a tabela da Wikipédia fecha com os jogos)
 
 ### 2009
@@ -664,13 +667,13 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 
 ### 2013
 
-- 5 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: IFK Norrköping x Mjällby AIF, ogol 2013-08-04, RSSSF 2013-08-05)
+- 6 datas do ogol corrigidas pelo transfermarkt, iguais às da RSSSF ou do football-data (SWE1-008): Östers IF x IF Brommapojkarna, 2013-08-04 -> 2013-08-03; Kalmar FF x Syrianska FC, 2013-08-04 -> 2013-08-03; AIK x IF Elfsborg, 2013-08-04 -> 2013-08-03; IFK Norrköping x Mjällby AIF, 2013-08-04 -> 2013-08-05; Djurgårdens IF x Helsingborgs IF, 2013-08-04 -> 2013-08-05; IF Elfsborg x IFK Norrköping, 2013-09-16 -> 2013-09-15
 - placar diferente na matriz da Wikipédia — Östers IF x IF Brommapojkarna: ogol 0-0; Wikipédia 1-1
 - placar diferente na ESPN — Syrianska FC x Kalmar FF (2013-03-31): 0-3, ESPN 0-1
 
 ### 2014
 
-- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: BK Häcken x Malmö FF, ogol 2014-09-14, RSSSF 2014-09-13)
+- 1 datas do ogol corrigidas pelo transfermarkt, iguais às da RSSSF ou do football-data (SWE1-008): BK Häcken x Malmö FF, 2014-09-14 -> 2014-09-13
 - placar diferente na ESPN — Halmstads BK x Åtvidabergs FF (2014-10-05): 1-3, ESPN 1-2
 
 ### 2015
@@ -681,21 +684,23 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 
 - IFK Göteborg x Malmö FF (2016-04-27): DA no ogol; fica 0-3 pela matriz da Wikipédia
 - Jönköpings Södra IF x Östersunds FK (2016-08-15): SUSP no ogol; fica 1-1 pela matriz da Wikipédia
-- 4 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Östersunds FK x BK Häcken, ogol 2016-04-17, RSSSF 2016-04-15)
+- 4 datas do ogol corrigidas pelo transfermarkt, iguais às da RSSSF ou do football-data (SWE1-008): Östersunds FK x BK Häcken, 2016-04-17 -> 2016-04-15; Malmö FF x BK Häcken, 2016-05-05 -> 2016-05-01; Jönköpings Södra IF x Helsingborgs IF, 2016-05-15 -> 2016-05-13; Helsingborgs IF x Gefle IF, 2016-08-07 -> 2016-08-05
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Djurgårdens IF x AIK, ogol 2016-09-21, RSSSF 2016-09-22)
 - placar diferente na matriz da Wikipédia — IFK Göteborg x Hammarby IF: ogol 2-1; Wikipédia 2-0
 - placar diferente na matriz da Wikipédia — IFK Göteborg x Helsingborgs IF: ogol 2-0; Wikipédia 2-1
 
 ### 2017
 
-- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: IFK Göteborg x IK Sirius, ogol 2017-10-01, RSSSF 2017-09-29)
+- 1 datas do ogol corrigidas pelo transfermarkt, iguais às da RSSSF ou do football-data (SWE1-008): IFK Göteborg x IK Sirius, 2017-10-01 -> 2017-09-29
 
 ### 2018
 
-- 4 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: BK Häcken x IF Elfsborg, ogol 2018-05-14, RSSSF 2018-05-12)
+- 1 datas do ogol corrigidas pelo transfermarkt, iguais às da RSSSF ou do football-data (SWE1-008): Hammarby IF x Malmö FF, 2018-05-22 -> 2018-05-16
+- 3 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: BK Häcken x IF Elfsborg, ogol 2018-05-14, RSSSF 2018-05-12)
 
 ### 2019
 
-- 5 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Örebro SK x Helsingborgs IF, ogol 2019-06-30, RSSSF 2019-06-28)
+- 5 datas do ogol corrigidas pelo transfermarkt, iguais às da RSSSF ou do football-data (SWE1-008): Örebro SK x Helsingborgs IF, 2019-06-30 -> 2019-06-28; Helsingborgs IF x Östersunds FK, 2019-09-01 -> 2019-08-30; IK Sirius x Falkenbergs FF, 2019-09-15 -> 2019-09-13; GIF Sundsvall x Djurgårdens IF, 2019-09-22 -> 2019-09-20; AFC Eskilstuna x GIF Sundsvall, 2019-10-20 -> 2019-10-18
 
 ### 2020
 
@@ -716,7 +721,7 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 
 ### 2024
 
-- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: IFK Värnamo x BK Häcken, ogol 2024-07-21, RSSSF 2024-07-20)
+- 1 datas do ogol corrigidas pelo transfermarkt, iguais às da RSSSF ou do football-data (SWE1-008): IFK Värnamo x BK Häcken, 2024-07-21 -> 2024-07-20
 
 ### 2025
 
@@ -753,12 +758,13 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 
 ### 2026
 
-- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Örgryte IS x IFK Göteborg, ogol 2026-05-18, RSSSF 2026-05-19)
+- 1 datas do ogol corrigidas pelo transfermarkt, iguais às da RSSSF ou do football-data (SWE1-008): Örgryte IS x IFK Göteborg, 2026-05-18 -> 2026-05-19
 - placar diferente na ESPN — Örgryte IS x IF Elfsborg (2026-05-29): 2-2, ESPN 0-0
+- artilheiro: Paulos Abraham (Hammarby IF), 18, pela Wikipédia (sv e en, "Fotbollsallsvenskan 2026" e "2026 Allsvenskan"; a sueca cita a estatística da SvFF); a lista da RSSSF ainda não tem 2026
 
 ## Identidade dos clubes
 
-- Cadastro em `coleta/comum-europa/clubes_swe.py`, pelo alvo do link da Wikipédia (en nas tabelas da Allsvenskan, sv na copa), os mesmos artigos nas duas: "AIK Fotboll" = AIK, "Hammarby Fotboll" = Hammarby IF, "Eskilstuna City FK" = IK City, o "Kalmar IS" da copa (1919-1923) = Kalmar FF; o segundo time do Örgryte das finais de 1897 e 1901 é "Örgryte IS 2". Na copa, as grafias do mesmo clube em anos diferentes ficam juntas (IF Swithiod / Svithiod, Köping IS / Köpings IS, Johanneshof IF / Johanneshofs IF / IK).
+- Cadastro em `coleta/comum-europa/clubes_swe.py`, pelo alvo do link da Wikipédia (en nas tabelas da Allsvenskan, sv na copa), os mesmos artigos nas duas: "AIK Fotboll" = AIK, "Hammarby Fotboll" = Hammarby IF, "Eskilstuna City FK" = IK City, o "Kalmar IS" (1919-1923) e o "IF Gothia" (1917) da copa = Kalmar FF (D-95 a); o segundo time do Örgryte das finais de 1897 e 1901 é "Örgryte IS 2". Na copa, as grafias do mesmo clube em anos diferentes ficam juntas (Köping IS / Köpings IS, Johanneshof IF / Johanneshofs IF / IK); o IF Svithiod de Helsingborg (1905) fica separado do IF Swithiod de Estocolmo (D-95 b) e o IF Sleipner de Estocolmo (1904), do IK Sleipner de Norrköping.
 - Nas fontes sem link (ogol, RSSSF, ESPN, football-data), o código do ogol e os padrões do cadastro (`OGOL`, `PADROES`).
 - Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.
 

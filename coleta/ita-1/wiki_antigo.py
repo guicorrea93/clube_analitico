@@ -155,10 +155,16 @@ def calendario(corpo: str, ano_ini: int, ano_fim: int) -> list[dict]:
     # célula de data e sem rowspan em curso, a data fica desconhecida
     d_ida = d_volta = None
     resta_ida = resta_volta = 0
+    # "Giornata zero" (1921/22 CCI, grupo final das Marcas: "Le gare fra squadre già affrontatesi nelle eliminatorie sono
+    # valide per la classifica finale"): as linhas são os jogos das eliminatórias repetidos, marcados "zero" (RC5-130)
+    zero = False
     for linha in _linhas_tabela(notas_em_marcas(corpo)):
         if linha.strip().startswith("{|"):   # tabela nova = rodada nova: a data não passa de uma rodada para outra
             d_ida = d_volta = None
             resta_ida = resta_volta = 0
+            zero = False
+        if re.search(r"'''\s*Giornata zero", linha, re.I):
+            zero = True
         if linha.strip().startswith("|") and not linha.strip().startswith(("|-", "|}", "|+")):   # uma linha da tabela
             resta_ida -= 1
             resta_volta -= 1
@@ -201,12 +207,15 @@ def calendario(corpo: str, ano_ini: int, ano_fim: int) -> list[dict]:
         if esq is None and dir_ and (not antes or (len(antes) == 1 and (DATA.search(antes[0]) or re.fullmatch(r"\?+", antes[0])))):
             if antes and not DATA.search(antes[0]):   # "???": data desconhecida
                 di = None
-            res.append({"data": di, "rodada": ida, "casa_fora": times, "placar": dir_, "lado": "unico", "nota": nota})
+            res.append({"data": di, "rodada": ida, "casa_fora": times, "placar": dir_, "lado": "unico", "nota": nota,
+                        "zero": zero})
             continue
         if esq or not dir_:
-            res.append({"data": di, "rodada": ida, "casa_fora": times, "placar": esq, "lado": "ida", "nota": nota})
+            res.append({"data": di, "rodada": ida, "casa_fora": times, "placar": esq, "lado": "ida", "nota": nota,
+                        "zero": zero})
         if dir_:
-            res.append({"data": dv, "rodada": volta, "casa_fora": times, "placar": dir_, "lado": "volta", "nota": nota})
+            res.append({"data": dv, "rodada": volta, "casa_fora": times, "placar": dir_, "lado": "volta", "nota": nota,
+                        "zero": zero})
     return res
 
 

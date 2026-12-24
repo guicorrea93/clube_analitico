@@ -1,0 +1,41 @@
+<noinclude>{{Höger|{{Huvudartikel|Fotbollsallsvenskan 1933/1934}}}}</noinclude>
+{{Navbar|Poängtabell för Fotbollsallsvenskan 1933/1934|nodiv=1}}
+{{Poängtabell
+|[[Helsingborgs IF|Hälsingborgs IF]] {{reg.m}} |13|1|6|49|35|
+|[[Gais]]                                      |12|2|6|54|34|
+|[[IFK Göteborg]]                              |11|3|6|52|38|
+|[[Halmstads BK]] {{upp}}                      |9|4|7|43|38|
+|[[Örgryte IS]]                                |9|3|8|38|35|
+|[[IF Elfsborg]]                               |7|6|7|45|44|
+|[[AIK Fotboll|AIK]]                           |6|6|8|40|42| 
+|[[Sandvikens IF Fotboll|Sandvikens IF]]       |7|3|10|49|57|
+|[[IFK Eskilstuna]]                            |7|3|10|42|52|
+|[[Gefle IF Fotboll|Gefle IF]] {{upp}}         |6|4|10|37|56| 
+|[[IS Halmia]]                                 |3|5|12|23|41|
+|[[Malmö FF]]                                  |5|0|8|27|38|-10
+
+|färg1 ={{#ifeq:{{{färger|}}}|nej|{{{färg1|}}}|{{{färg1|mästare}}}}}
+|färg2 ={{#ifeq:{{{färger|}}}|nej|{{{färg2|}}}|{{{färg2|white}}}}}
+|färg3 ={{#ifeq:{{{färger|}}}|nej|{{{färg3|}}}|{{{färg3|white}}}}}
+|färg4 ={{#ifeq:{{{färger|}}}|nej|{{{färg4|}}}|{{{färg4|white}}}}}
+|färg5 ={{#ifeq:{{{färger|}}}|nej|{{{färg5|}}}|{{{färg5|white}}}}}
+|färg6 ={{#ifeq:{{{färger|}}}|nej|{{{färg6|}}}|{{{färg6|white}}}}}
+|färg7 ={{#ifeq:{{{färger|}}}|nej|{{{färg7|}}}|{{{färg7|white}}}}}
+|färg8 ={{#ifeq:{{{färger|}}}|nej|{{{färg8|}}}|{{{färg8|white}}}}}
+|färg9 ={{#ifeq:{{{färger|}}}|nej|{{{färg9|}}}|{{{färg9|white}}}}}
+|färg10={{#ifeq:{{{färger|}}}|nej|{{{färg10|}}}|{{{färg10|white}}}}}
+|färg11={{#ifeq:{{{färger|}}}|nej|{{{färg11|}}}|{{{färg11|ner}}}}}
+|färg12={{#ifeq:{{{färger|}}}|nej|{{{färg12|}}}|{{{färg12|diskvalificerad}}}}}
+
+|lag=12|poäng=2|målkvot=ja
+|placering={{{placering|ja}}}|sorterbar={{{sorterbar|ja}}}
+|kval1=grey|kval10=red
+}}<noinclude>
+{{för|resultattabell|mall:Resultattabell för Fotbollsallsvenskan 1933/1934}}
+
+{{Poängtabeller för Fotbollsallsvenskan}}
+
+[[Kategori:Poängtabeller för Fotbollsallsvenskan|1933/1934]]
+[[Kategori:Poängtabeller för fotbollsåret 1933|Fotbollsallsvenskan]]
+[[Kategori:Poängtabeller för fotbollsåret 1934|Fotbollsallsvenskan]]
+</noinclude>

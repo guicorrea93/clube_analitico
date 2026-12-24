@@ -55,6 +55,20 @@ CORRECOES: dict[tuple, tuple] = {
                                                                  "base traz 0-1 (o placar do outro jogo)"),
     (1947, "Stade Francais FC", "Racing Club de France"): (1, 0, "o ogol, a matriz da RSSSF e a grade da Wikipédia fr dão 1-0; a "
                                                                  "base traz 1-5 (o placar do outro jogo)"),
+    # revisão FR-017: fontes divididas (base, ogol e RSSSF x Wikipédia fr e pari-et-gagne.com), decididas pelo jornal do dia
+    # seguinte (letempsarchives.ch; texto da página e recorte da imagem em data/coleta/fra-1/jornais/), que traz os outros
+    # resultados da rodada iguais aos do pacote
+    (1935, "Valenciennes FC", "Olympique Marseille"): (2, 2, "a Gazette de Lausanne de 02/09/1935 (p. 3) dá \"Valenciennes-Anzin-"
+                                                            "Ol. Marseille 2-2\", como a Wikipédia fr; a base troca os placares dos "
+                                                            "dois jogos (0-1 aqui)"),
+    (1935, "Olympique Marseille", "Valenciennes FC"): (1, 0, "o Journal de Genève de 27/01/1936 (p. 6) dá \"Olymp. Marseille-US "
+                                                            "Valenciennes 1-0\", como a Wikipédia fr; a base troca os placares dos "
+                                                            "dois jogos (2-2 aqui)"),
+    (1937, "Valenciennes FC", "Excelsior Roubaix"): (1, 0, "a Gazette de Lausanne de 08/11/1937 (p. 3) dá \"Valenciennes-Excelsior, "
+                                                          "1-0\", como a Wikipédia fr e o pari-et-gagne.com; o ogol e a RSSSF dão 1-1"),
+    (1937, "Excelsior Roubaix", "Valenciennes FC"): (5, 0, "a Gazette de Lausanne de 11/04/1938 (p. 3) dá \"Excelsior-Valenciennes "
+                                                          "5-0\" (na imagem; o OCR lê 6-0), como a Wikipédia fr e o "
+                                                          "pari-et-gagne.com; o ogol e a RSSSF dão 4-0"),
 }
 
 # resultado dado no tribunal: (ano, mandante, visitante) -> (gols, gols, motivo). Fica `awd`.
@@ -159,7 +173,8 @@ ULTIMO_MEDIA = 1961
 ORDEM_PELO_CRITERIO = {1953: "pela média de gols, a regra da época, Nancy (50/65 = 0,769) fica à frente do Metz (45/59 = 0,763), "
                              "como na Wikipédia fr; a RSSSF põe o Metz em 12º"}
 # datas corrigidas (revisão FR-009): data/coleta/fra-1/correcoes/datas.csv (os 41 jogos em que o transfermarkt e o ogol
-# concordam contra a base por 3 dias ou mais; os 99 de 1-2 dias ficam até conferir num jornal)
+# concordam contra a base por 3 dias ou mais; os 99 de 1-2 dias ficam até conferir num jornal) e as datas tiradas do jornal do
+# dia seguinte (FR-017)
 CORRECOES_DIR = DADOS / "correcoes"
 DATAS: dict[str, list] = {}
 
@@ -185,10 +200,11 @@ WIKI_ERRA = "a tabela da Wikipédia erra gols, vitórias ou empates de alguns cl
 RSSSF_ERRA = "a tabela da RSSSF tem erro de digitação em um clube (gols ou V-E-D que não somam); a da Wikipédia fecha com os jogos"
 EXPLICACOES: dict[int, list[str]] = {
     1937: ["Excelsior 4-0 Valenciennes e Valenciennes 1-1 Excelsior (ogol e RSSSF, matriz e tabela): a Wikipédia fr e o "
-           "pari-et-gagne.com dão 5-0 e 1-0, que fecham com as tabelas das Wikipédias fr e en. Fontes divididas; fica a base; "
-           "conferir num jornal da época (revisão FR-017)",
+           "pari-et-gagne.com dão 5-0 e 1-0, que fecham com as tabelas das Wikipédias fr e en. A Gazette de Lausanne de "
+           "08/11/1937 e de 11/04/1938 dá 1-0 e 5-0: ficam os placares do jornal (revisão FR-017)",
            "a RSSSF chama de \"AMIENS\" o clube que o ogol e a Wikipédia dão como Antibes (os resultados são os mesmos)",
-           "o ogol não tem a data de mais da metade dos jogos (traz 01/07/1937): ficam sem data", WIKI_ERRA],
+           "o ogol não tem a data de mais da metade dos jogos (traz 01/07/1937): ficam sem data",
+           "com os placares do jornal, a tabela da Wikipédia fecha com os jogos e dá a ordem; a da RSSSF conta o 1-1 e o 4-0"],
     1945: ["Bordeaux 0-3 Sète e Sète 2-4 Bordeaux: a Wikipédia fr e o pari-et-gagne.com dão Bordeaux 4-2 e Sète 3-0 (as tabelas "
            "não decidem: os totais são os mesmos). Fica a base; conferir num jornal "
            "da época (revisão FR-017)",
@@ -216,7 +232,9 @@ EXPLICACOES: dict[int, list[str]] = {
     1958: ["Sochaux 4-3 Rennes (24/05/1959): a base, o ogol, o transfermarkt e a Wikipédia fr (grade e tabela) dão 4-3; só a "
            "RSSSF e a tabela da Wikipédia en dão 2-1. Fica o 4-3 (revisão FR-008)"],
     1935: ["Valenciennes 0-1 Marseille e Marseille 2-2 Valenciennes: a Wikipédia fr dá o mando ou o placar ao contrário (2-2 e "
-           "1-0; o pari-et-gagne.com também; as tabelas não decidem). Fica a base; conferir num jornal da época (revisão FR-017)"],
+           "1-0; o pari-et-gagne.com também; as tabelas não decidem). A Gazette de Lausanne de 02/09/1935 e o Journal de "
+           "Genève de 27/01/1936 dão Valenciennes 2-2 Marseille e Marseille 1-0 Valenciennes: ficam os placares do jornal "
+           "(revisão FR-017)"],
     1950: ["Toulouse 0-2 Lille e Lille 1-2 Toulouse: a Wikipédia fr, a RSSSF e o pari-et-gagne.com dão Lille 2-0 e Toulouse 2-1. Fica a base (o ogol e "
            "o transfermarkt também); conferir num jornal da época (revisão FR-017)"],
 }
@@ -695,8 +713,10 @@ def main() -> None:
             j["data"], j["data_errada"] = x["data_certa"], x["data_errada"]
             n_datas += 1
         if n_datas:
-            ocorr[a].append(f"{n_datas} datas corrigidas: o transfermarkt e o ogol concordam contra a base (lista em "
-                            f"data/coleta/fra-1/correcoes/datas.csv)")
+            fontes_d = {x["fonte"].split(" (")[0] for x in DATAS.get(T, [])}
+            ocorr[a].append(f"{n_datas} datas corrigidas: " + ("o transfermarkt e o ogol concordam contra a base"
+                            if fontes_d == {"transfermarkt e ogol"} else "a fonte de cada uma está na lista")
+                            + " (lista em data/coleta/fra-1/correcoes/datas.csv)")
         pv = 3 if a == 1988 or a >= 1994 else 2   # 1988/89: experiência de 3 pontos por vitória
 
         # ---- ogol: rodada e conferência

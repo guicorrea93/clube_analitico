@@ -782,14 +782,14 @@ LIMITES: dict[str, list[str]] = {
         "barragens com a 2ª divisão, o play-off pela vaga europeia de 2019/20 e 2026/27.",
     ],
     "cro-1": [
-        "Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; as páginas da RSSSF não trazem os "
-        "autores). Fonte possível: a ficha de cada jogo no ogol ou o hrnogomet.com, jogo a jogo.",
-        "1995/96: as rodadas 8 e 9 do play-off da liga A têm a mesma data (28/04/1996) no ogol e na RSSSF; uma delas está "
-        "errada, sem 3ª fonte (a Wikipédia croata respondeu 429 em 09/12/2026).",
-        "Datas: algumas datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada); ficam as do ogol.",
-        "Fora do escopo (decisão do Guilherme, 09/12/2026): os campeonatos regionais antes de 1941, os da guerra (1940/41 a "
-        "1943/44), 1946 e as ligas da república dentro da Iugoslávia, a liga B de 1995/96 e 1996/97, os play-offs de "
-        "rebaixamento e 2026/27 (em andamento).",
+        "Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; as páginas da RSSSF não trazem "
+        "os autores). Fonte possível: a ficha de cada jogo no ogol ou o hrnogomet.com, jogo a jogo.",
+        "Datas: algumas datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada); ficam as "
+        "do ogol, menos as 17 que o transfermarkt e o site da liga (hnl.hr) corrigem (CORRIGE_OGOL, CRO1-006, "
+        "24/12/2026).",
+        "Fora do escopo (decisão do Guilherme, 09/12/2026): os campeonatos regionais antes de 1941, os da guerra "
+        "(1940/41 a 1943/44), 1946 e as ligas da república dentro da Iugoslávia, a liga B de 1995/96 e 1996/97, "
+        "os play-offs de rebaixamento e 2026/27 (em andamento).",
     ],
 }
 
@@ -1685,19 +1685,27 @@ REVISAO: dict[str, list[str]] = {
         "Karpaty 2020, Dnipro-1 2024, Rukh 2026) e a guerra (Desna e Mariupol, 2022). 1992/93: o rebaixamento foi cancelado.",
     ],
     "cro-1": [
-        "Identidade pelos links da Wikipédia: HAŠK Građanski, Croatia Zagreb e Dinamo Zagreb são um clube; Varteks = "
-        "Varaždin (1931-2015), separado do Varaždin (2012); Istra (antigo) separado do Istra 1961 (NK Pula, Pula 1856); "
-        "Vukovar '91 separado do Vukovar 1991; Radnik Velika Gorica separado do Gorica (2009). O código 12437 do ogol "
-        "(\"Pomorac\") é o Primorac Stobreč em 1993/94 e 1994/95.",
-        "1995/96: a 2ª fase da liga A entra inteira (grupo do título e play-off da liga A), com os dois clubes da liga B que "
-        "a jogaram (Hrvatski Dragovoljac e Suhopolje) só com esses jogos; a liga B fica de fora. Classificação: o grupo do "
-        "título, depois o play-off; pontos de bônus da fase regular em ajuste_pontos.",
-        "Placar ou mando do ogol trocados pelo da RSSSF quando a matriz da Wikipédia concorda com ela e as tabelas não "
-        "fecham pior (2008/09, 2014/15, 2016/17, 2017/18, 2018/19); W.O. pela RSSSF com o placar dado pela federação "
-        "(2013/14 Dinamo x Hajduk 3-0, abandonado com 1-0).",
-        "2011/12: o Varaždin, excluído depois de não jogar duas partidas, fica como rebaixado (foi mandado à liga do "
-        "condado), com os 30 jogos (os 8 que faltavam ficaram 3-0 para os adversários), como a tabela da RSSSF; a da "
-        "Wikipédia dá a ele só os 24 jogados.",
+        "Identidade pelos links da Wikipédia: HAŠK Građanski, Croatia Zagreb e Dinamo Zagreb são um clube; "
+        "Varteks = Varaždin (1931-2015), separado do Varaždin (2012); Istra (antigo) separado do Istra 1961 (NK "
+        "Pula, Pula 1856); Vukovar '91 separado do Vukovar 1991; Radnik Velika Gorica separado do Gorica (2009). "
+        "O código 12437 do ogol (\"Pomorac\") é o Primorac Stobreč em 1993/94 e 1994/95.",
+        "1995/96: a 2ª fase da liga A entra inteira (grupo do título e play-off da liga A), com os dois clubes "
+        "da liga B que a jogaram (Hrvatski Dragovoljac e Suhopolje) só com esses jogos; a liga B fica de fora. "
+        "Classificação: o grupo do título, depois o play-off; a tabela da última fase (D-74): os números só dos "
+        "jogos do grupo e os pontos levados da fase regular em ajuste_pontos (positivo), também em 1997/98 e "
+        "1998/99. O mando do Dinamo x Cibalia de 1995/96 segue a liga (D-80).",
+        "Placar ou mando do ogol trocados pelo da RSSSF quando a matriz da Wikipédia concorda com ela e as "
+        "tabelas não fecham pior (2008/09, 2014/15, 2016/17, 2017/18, 2018/19); W.O. pela RSSSF com o placar "
+        "dado pela federação (2013/14 Dinamo x Hajduk 3-0, abandonado com 1-0).",
+        "2011/12: o Varaždin, excluído depois de não jogar duas partidas, fica como rebaixado (foi mandado à "
+        "liga do condado), com os 30 jogos (os 8 que faltavam ficaram 3-0 para os adversários), como a tabela da "
+        "RSSSF; a da Wikipédia dá a ele só os 24 jogados. A tabela oficial (24 j, 2-3-19, 16-52) fica na "
+        "observação da linha (D-79).",
+        "Achados da revisão de 16/12 (CRO1-001 a CRO1-012, corrigidos em 24/12/2026), com as fontes novas: o "
+        "site da liga (hnl.hr), o transfermarkt, a lista oficial de artilheiros da federação (HNS) e a Wikipédia "
+        "croata. Os empates de 2005/06 e de 2009/10 a 2011/12 seguem a ordem oficial da hnl.hr (confronto "
+        "direto, CRO1-002); a rodada de 12 jogos vem do transfermarkt (CORRIGE_RODADA); os nomes dos artilheiros "
+        "têm os acentos da Wikipédia (grafia()).",
     ],
     "tur-1": [
         "Kayseri: o Kayserispor de 1966 a 2004 está como Kayseri Erciyesspor (troca de nomes de 2004, como na Wikipédia); o "

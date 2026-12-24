@@ -1,0 +1,1458 @@
+[
+{
+"id": "4041204",
+"data": "2000-04-08",
+"gm": 2,
+"gv": 0,
+"m": "Örgryte IS",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4041205",
+"data": "2000-04-09",
+"gm": 0,
+"gv": 2,
+"m": "Trelleborgs FF",
+"v": "Halmstads BK"
+},
+{
+"id": "4041206",
+"data": "2000-04-09",
+"gm": 0,
+"gv": 0,
+"m": "GAIS",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4041207",
+"data": "2000-04-09",
+"gm": 1,
+"gv": 1,
+"m": "Örebro SK",
+"v": "IFK Norrköping"
+},
+{
+"id": "4041208",
+"data": "2000-04-10",
+"gm": 0,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4041209",
+"data": "2000-04-10",
+"gm": 1,
+"gv": 3,
+"m": "BK Häcken",
+"v": "IFK Göteborg"
+},
+{
+"id": "4041210",
+"data": "2000-04-10",
+"gm": 1,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "AIK"
+},
+{
+"id": "4041211",
+"data": "2000-04-16",
+"gm": 0,
+"gv": 1,
+"m": "Västra Frölunda IF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4041212",
+"data": "2000-04-16",
+"gm": 2,
+"gv": 2,
+"m": "GIF Sundsvall",
+"v": "Örebro SK"
+},
+{
+"id": "4041213",
+"data": "2000-04-17",
+"gm": 0,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Hammarby IF"
+},
+{
+"id": "4041214",
+"data": "2000-04-17",
+"gm": 2,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Örgryte IS"
+},
+{
+"id": "4041215",
+"data": "2000-04-17",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "BK Häcken"
+},
+{
+"id": "4041216",
+"data": "2000-04-18",
+"gm": 3,
+"gv": 0,
+"m": "IFK Norrköping",
+"v": "GAIS"
+},
+{
+"id": "4041217",
+"data": "2000-05-04",
+"gm": 1,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047107",
+"data": "2000-04-21",
+"gm": 1,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047108",
+"data": "2000-04-21",
+"gm": 4,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "AIK"
+},
+{
+"id": "4047109",
+"data": "2000-04-21",
+"gm": 2,
+"gv": 3,
+"m": "IF Elfsborg",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047110",
+"data": "2000-04-21",
+"gm": 2,
+"gv": 0,
+"m": "Örgryte IS",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047111",
+"data": "2000-04-21",
+"gm": 6,
+"gv": 0,
+"m": "Örebro SK",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4047112",
+"data": "2000-04-22",
+"gm": 2,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "GAIS"
+},
+{
+"id": "4047113",
+"data": "2000-04-24",
+"gm": 2,
+"gv": 1,
+"m": "BK Häcken",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047114",
+"data": "2000-04-30",
+"gm": 0,
+"gv": 1,
+"m": "Västra Frölunda IF",
+"v": "Halmstads BK"
+},
+{
+"id": "4047115",
+"data": "2000-04-30",
+"gm": 0,
+"gv": 2,
+"m": "GIF Sundsvall",
+"v": "Örgryte IS"
+},
+{
+"id": "4047116",
+"data": "2000-04-30",
+"gm": 2,
+"gv": 2,
+"m": "GAIS",
+"v": "Örebro SK"
+},
+{
+"id": "4047117",
+"data": "2000-05-01",
+"gm": 2,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "BK Häcken"
+},
+{
+"id": "4047118",
+"data": "2000-05-01",
+"gm": 1,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047119",
+"data": "2000-05-01",
+"gm": 1,
+"gv": 0,
+"m": "AIK",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047120",
+"data": "2000-05-02",
+"gm": 0,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "Hammarby IF"
+},
+{
+"id": "4047121",
+"data": "2000-05-07",
+"gm": 1,
+"gv": 0,
+"m": "Västra Frölunda IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047122",
+"data": "2000-05-07",
+"gm": 2,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "BK Häcken"
+},
+{
+"id": "4047123",
+"data": "2000-05-07",
+"gm": 0,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "Örgryte IS"
+},
+{
+"id": "4047124",
+"data": "2000-05-08",
+"gm": 1,
+"gv": 2,
+"m": "GIF Sundsvall",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047125",
+"data": "2000-05-08",
+"gm": 2,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "GAIS"
+},
+{
+"id": "4047126",
+"data": "2000-05-08",
+"gm": 4,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Örebro SK"
+},
+{
+"id": "4047127",
+"data": "2000-05-08",
+"gm": 1,
+"gv": 0,
+"m": "AIK",
+"v": "Hammarby IF"
+},
+{
+"id": "4047128",
+"data": "2000-05-14",
+"gm": 2,
+"gv": 4,
+"m": "BK Häcken",
+"v": "Halmstads BK"
+},
+{
+"id": "4047129",
+"data": "2000-05-14",
+"gm": 1,
+"gv": 1,
+"m": "GAIS",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047130",
+"data": "2000-05-14",
+"gm": 1,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047131",
+"data": "2000-05-15",
+"gm": 3,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4047132",
+"data": "2000-05-15",
+"gm": 0,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "AIK"
+},
+{
+"id": "4047133",
+"data": "2000-05-15",
+"gm": 0,
+"gv": 2,
+"m": "Örebro SK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047134",
+"data": "2000-05-16",
+"gm": 1,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047135",
+"data": "2000-05-21",
+"gm": 3,
+"gv": 2,
+"m": "GIF Sundsvall",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4047136",
+"data": "2000-05-21",
+"gm": 2,
+"gv": 3,
+"m": "BK Häcken",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047137",
+"data": "2000-05-21",
+"gm": 0,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047138",
+"data": "2000-05-22",
+"gm": 0,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047139",
+"data": "2000-05-22",
+"gm": 2,
+"gv": 4,
+"m": "Hammarby IF",
+"v": "Halmstads BK"
+},
+{
+"id": "4047140",
+"data": "2000-05-22",
+"gm": 1,
+"gv": 1,
+"m": "GAIS",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047141",
+"data": "2000-05-22",
+"gm": 1,
+"gv": 0,
+"m": "Örebro SK",
+"v": "AIK"
+},
+{
+"id": "4047142",
+"data": "2000-05-28",
+"gm": 1,
+"gv": 2,
+"m": "Trelleborgs FF",
+"v": "Hammarby IF"
+},
+{
+"id": "4047143",
+"data": "2000-05-28",
+"gm": 0,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "Örebro SK"
+},
+{
+"id": "4047144",
+"data": "2000-05-28",
+"gm": 2,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047145",
+"data": "2000-05-29",
+"gm": 0,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047146",
+"data": "2000-05-29",
+"gm": 1,
+"gv": 2,
+"m": "GAIS",
+"v": "AIK"
+},
+{
+"id": "4047147",
+"data": "2000-05-29",
+"gm": 4,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Örgryte IS"
+},
+{
+"id": "4047148",
+"data": "2000-05-30",
+"gm": 0,
+"gv": 0,
+"m": "Västra Frölunda IF",
+"v": "BK Häcken"
+},
+{
+"id": "4047149",
+"data": "2000-07-04",
+"gm": 2,
+"gv": 3,
+"m": "Hammarby IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047150",
+"data": "2000-07-04",
+"gm": 0,
+"gv": 0,
+"m": "GAIS",
+"v": "Halmstads BK"
+},
+{
+"id": "4047151",
+"data": "2000-07-05",
+"gm": 2,
+"gv": 2,
+"m": "GIF Sundsvall",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047152",
+"data": "2000-07-05",
+"gm": 3,
+"gv": 0,
+"m": "IFK Norrköping",
+"v": "AIK"
+},
+{
+"id": "4047153",
+"data": "2000-07-05",
+"gm": 4,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4047154",
+"data": "2000-07-05",
+"gm": 0,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "BK Häcken"
+},
+{
+"id": "4047155",
+"data": "2000-07-05",
+"gm": 2,
+"gv": 2,
+"m": "Örebro SK",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047156",
+"data": "2000-07-09",
+"gm": 0,
+"gv": 2,
+"m": "Trelleborgs FF",
+"v": "GAIS"
+},
+{
+"id": "4047157",
+"data": "2000-07-10",
+"gm": 2,
+"gv": 2,
+"m": "BK Häcken",
+"v": "Hammarby IF"
+},
+{
+"id": "4047158",
+"data": "2000-07-10",
+"gm": 2,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Örebro SK"
+},
+{
+"id": "4047159",
+"data": "2000-07-10",
+"gm": 2,
+"gv": 1,
+"m": "AIK",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047160",
+"data": "2000-07-11",
+"gm": 2,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047161",
+"data": "2000-07-12",
+"gm": 1,
+"gv": 3,
+"m": "Västra Frölunda IF",
+"v": "Örgryte IS"
+},
+{
+"id": "4047162",
+"data": "2000-07-12",
+"gm": 0,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047163",
+"data": "2000-07-16",
+"gm": 0,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4047164",
+"data": "2000-07-17",
+"gm": 1,
+"gv": 2,
+"m": "GIF Sundsvall",
+"v": "Halmstads BK"
+},
+{
+"id": "4047165",
+"data": "2000-07-17",
+"gm": 2,
+"gv": 3,
+"m": "GAIS",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047166",
+"data": "2000-07-17",
+"gm": 1,
+"gv": 2,
+"m": "Örebro SK",
+"v": "BK Häcken"
+},
+{
+"id": "4047167",
+"data": "2000-07-18",
+"gm": 1,
+"gv": 4,
+"m": "Helsingborgs IF",
+"v": "AIK"
+},
+{
+"id": "4047168",
+"data": "2000-07-19",
+"gm": 0,
+"gv": 0,
+"m": "IFK Norrköping",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047169",
+"data": "2000-07-19",
+"gm": 1,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "Örgryte IS"
+},
+{
+"id": "4047170",
+"data": "2000-07-22",
+"gm": 3,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047171",
+"data": "2000-07-24",
+"gm": 0,
+"gv": 0,
+"m": "Västra Frölunda IF",
+"v": "Hammarby IF"
+},
+{
+"id": "4047172",
+"data": "2000-07-24",
+"gm": 1,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047173",
+"data": "2000-07-24",
+"gm": 1,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047174",
+"data": "2000-07-24",
+"gm": 0,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "Örebro SK"
+},
+{
+"id": "4047175",
+"data": "2000-07-25",
+"gm": 1,
+"gv": 2,
+"m": "BK Häcken",
+"v": "GAIS"
+},
+{
+"id": "4047176",
+"data": "2000-07-30",
+"gm": 0,
+"gv": 1,
+"m": "AIK",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047177",
+"data": "2000-07-29",
+"gm": 1,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047178",
+"data": "2000-08-01",
+"gm": 4,
+"gv": 4,
+"m": "BK Häcken",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047179",
+"data": "2000-08-02",
+"gm": 2,
+"gv": 1,
+"m": "GIF Sundsvall",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047180",
+"data": "2000-08-02",
+"gm": 1,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "Halmstads BK"
+},
+{
+"id": "4047181",
+"data": "2000-08-03",
+"gm": 0,
+"gv": 2,
+"m": "GAIS",
+"v": "Örgryte IS"
+},
+{
+"id": "4047182",
+"data": "2000-08-03",
+"gm": 3,
+"gv": 0,
+"m": "AIK",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4047183",
+"data": "2000-08-03",
+"gm": 4,
+"gv": 1,
+"m": "Örebro SK",
+"v": "Hammarby IF"
+},
+{
+"id": "4047184",
+"data": "2000-07-23",
+"gm": 2,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "AIK"
+},
+{
+"id": "4047185",
+"data": "2000-08-05",
+"gm": 1,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Halmstads BK"
+},
+{
+"id": "4047186",
+"data": "2000-08-06",
+"gm": 0,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047187",
+"data": "2000-08-06",
+"gm": 1,
+"gv": 3,
+"m": "Örebro SK",
+"v": "Örgryte IS"
+},
+{
+"id": "4047188",
+"data": "2000-08-07",
+"gm": 4,
+"gv": 2,
+"m": "GIF Sundsvall",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047189",
+"data": "2000-08-07",
+"gm": 3,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4047190",
+"data": "2000-08-07",
+"gm": 1,
+"gv": 1,
+"m": "GAIS",
+"v": "BK Häcken"
+},
+{
+"id": "4047191",
+"data": "2000-08-10",
+"gm": 0,
+"gv": 1,
+"m": "BK Häcken",
+"v": "Örebro SK"
+},
+{
+"id": "4047192",
+"data": "2000-08-12",
+"gm": 1,
+"gv": 1,
+"m": "Västra Frölunda IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047193",
+"data": "2000-08-13",
+"gm": 1,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047194",
+"data": "2000-08-13",
+"gm": 2,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047195",
+"data": "2000-08-13",
+"gm": 3,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "GAIS"
+},
+{
+"id": "4047196",
+"data": "2000-08-13",
+"gm": 3,
+"gv": 2,
+"m": "AIK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047197",
+"data": "2000-08-13",
+"gm": 1,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "Hammarby IF"
+},
+{
+"id": "4047198",
+"data": "2000-08-19",
+"gm": 2,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047199",
+"data": "2000-08-20",
+"gm": 1,
+"gv": 1,
+"m": "GIF Sundsvall",
+"v": "AIK"
+},
+{
+"id": "4047200",
+"data": "2000-08-20",
+"gm": 2,
+"gv": 2,
+"m": "IFK Norrköping",
+"v": "Halmstads BK"
+},
+{
+"id": "4047201",
+"data": "2000-08-20",
+"gm": 3,
+"gv": 0,
+"m": "Örgryte IS",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4047202",
+"data": "2000-08-21",
+"gm": 0,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "BK Häcken"
+},
+{
+"id": "4047203",
+"data": "2000-08-21",
+"gm": 0,
+"gv": 0,
+"m": "GAIS",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047204",
+"data": "2000-08-21",
+"gm": 3,
+"gv": 0,
+"m": "Örebro SK",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047205",
+"data": "2000-08-26",
+"gm": 1,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047206",
+"data": "2000-08-27",
+"gm": 0,
+"gv": 4,
+"m": "Västra Frölunda IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047207",
+"data": "2000-08-27",
+"gm": 3,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "Örebro SK"
+},
+{
+"id": "4047208",
+"data": "2000-08-27",
+"gm": 1,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "GAIS"
+},
+{
+"id": "4047209",
+"data": "2000-08-28",
+"gm": 1,
+"gv": 3,
+"m": "BK Häcken",
+"v": "Örgryte IS"
+},
+{
+"id": "4047210",
+"data": "2000-08-28",
+"gm": 3,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "Hammarby IF"
+},
+{
+"id": "4047211",
+"data": "2000-08-28",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047212",
+"data": "2000-09-05",
+"gm": 1,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "BK Häcken"
+},
+{
+"id": "4047213",
+"data": "2000-09-05",
+"gm": 4,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047214",
+"data": "2000-09-05",
+"gm": 2,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047215",
+"data": "2000-09-05",
+"gm": 1,
+"gv": 1,
+"m": "Örgryte IS",
+"v": "GAIS"
+},
+{
+"id": "4047216",
+"data": "2000-09-06",
+"gm": 1,
+"gv": 2,
+"m": "Västra Frölunda IF",
+"v": "AIK"
+},
+{
+"id": "4047217",
+"data": "2000-09-06",
+"gm": 2,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Örebro SK"
+},
+{
+"id": "4047218",
+"data": "2000-09-06",
+"gm": 2,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047219",
+"data": "2000-09-09",
+"gm": 1,
+"gv": 4,
+"m": "GIF Sundsvall",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047220",
+"data": "2000-09-09",
+"gm": 1,
+"gv": 0,
+"m": "IFK Norrköping",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047221",
+"data": "2000-09-10",
+"gm": 3,
+"gv": 1,
+"m": "AIK",
+"v": "GAIS"
+},
+{
+"id": "4047222",
+"data": "2000-09-10",
+"gm": 1,
+"gv": 2,
+"m": "Örebro SK",
+"v": "Halmstads BK"
+},
+{
+"id": "4047223",
+"data": "2000-09-11",
+"gm": 1,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047224",
+"data": "2000-09-11",
+"gm": 3,
+"gv": 3,
+"m": "BK Häcken",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4047225",
+"data": "2000-09-21",
+"gm": 1,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047226",
+"data": "2000-09-16",
+"gm": 3,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047227",
+"data": "2000-09-17",
+"gm": 2,
+"gv": 2,
+"m": "Västra Frölunda IF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047228",
+"data": "2000-09-17",
+"gm": 1,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "Örgryte IS"
+},
+{
+"id": "4047229",
+"data": "2000-09-17",
+"gm": 4,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "Hammarby IF"
+},
+{
+"id": "4047230",
+"data": "2000-09-17",
+"gm": 1,
+"gv": 2,
+"m": "AIK",
+"v": "Örebro SK"
+},
+{
+"id": "4047231",
+"data": "2000-09-18",
+"gm": 2,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "BK Häcken"
+},
+{
+"id": "4047232",
+"data": "2000-09-19",
+"gm": 3,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "GAIS"
+},
+{
+"id": "4047233",
+"data": "2000-09-21",
+"gm": 0,
+"gv": 2,
+"m": "Hammarby IF",
+"v": "AIK"
+},
+{
+"id": "4047234",
+"data": "2000-09-23",
+"gm": 0,
+"gv": 4,
+"m": "GAIS",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047235",
+"data": "2000-09-24",
+"gm": 0,
+"gv": 0,
+"m": "IFK Norrköping",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047236",
+"data": "2000-09-24",
+"gm": 1,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "Halmstads BK"
+},
+{
+"id": "4047237",
+"data": "2000-09-25",
+"gm": 0,
+"gv": 0,
+"m": "BK Häcken",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047238",
+"data": "2000-09-25",
+"gm": 3,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4047239",
+"data": "2000-09-26",
+"gm": 2,
+"gv": 2,
+"m": "Örebro SK",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047240",
+"data": "2000-10-01",
+"gm": 0,
+"gv": 8,
+"m": "Västra Frölunda IF",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047241",
+"data": "2000-10-01",
+"gm": 4,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047242",
+"data": "2000-10-01",
+"gm": 4,
+"gv": 1,
+"m": "Halmstads BK",
+"v": "BK Häcken"
+},
+{
+"id": "4047243",
+"data": "2000-10-01",
+"gm": 0,
+"gv": 1,
+"m": "AIK",
+"v": "Örgryte IS"
+},
+{
+"id": "4047244",
+"data": "2000-10-02",
+"gm": 2,
+"gv": 1,
+"m": "GIF Sundsvall",
+"v": "GAIS"
+},
+{
+"id": "4047245",
+"data": "2000-10-02",
+"gm": 2,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "Örebro SK"
+},
+{
+"id": "4047246",
+"data": "2000-10-02",
+"gm": 3,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Hammarby IF"
+},
+{
+"id": "4047247",
+"data": "2000-10-14",
+"gm": 3,
+"gv": 1,
+"m": "BK Häcken",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047248",
+"data": "2000-10-15",
+"gm": 2,
+"gv": 1,
+"m": "Trelleborgs FF",
+"v": "AIK"
+},
+{
+"id": "4047249",
+"data": "2000-10-15",
+"gm": 2,
+"gv": 0,
+"m": "Halmstads BK",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4047250",
+"data": "2000-10-16",
+"gm": 3,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047251",
+"data": "2000-10-16",
+"gm": 1,
+"gv": 0,
+"m": "Örgryte IS",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047252",
+"data": "2000-10-16",
+"gm": 0,
+"gv": 2,
+"m": "Örebro SK",
+"v": "GAIS"
+},
+{
+"id": "4047253",
+"data": "2000-10-17",
+"gm": 3,
+"gv": 2,
+"m": "Hammarby IF",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047254",
+"data": "2000-10-21",
+"gm": 1,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "4047255",
+"data": "2000-10-21",
+"gm": 1,
+"gv": 0,
+"m": "AIK",
+"v": "Halmstads BK"
+},
+{
+"id": "4047256",
+"data": "2000-10-22",
+"gm": 3,
+"gv": 3,
+"m": "GIF Sundsvall",
+"v": "BK Häcken"
+},
+{
+"id": "4047257",
+"data": "2000-10-22",
+"gm": 3,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047258",
+"data": "2000-10-23",
+"gm": 0,
+"gv": 4,
+"m": "Västra Frölunda IF",
+"v": "Örebro SK"
+},
+{
+"id": "4047259",
+"data": "2000-10-23",
+"gm": 1,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "Örgryte IS"
+},
+{
+"id": "4047260",
+"data": "2000-10-23",
+"gm": 2,
+"gv": 4,
+"m": "GAIS",
+"v": "Hammarby IF"
+},
+{
+"id": "4047261",
+"data": "2000-10-28",
+"gm": 3,
+"gv": 0,
+"m": "Trelleborgs FF",
+"v": "Västra Frölunda IF"
+},
+{
+"id": "4047262",
+"data": "2000-10-28",
+"gm": 0,
+"gv": 2,
+"m": "Hammarby IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "4047263",
+"data": "2000-10-28",
+"gm": 1,
+"gv": 2,
+"m": "Örgryte IS",
+"v": "IFK Göteborg"
+},
+{
+"id": "4047264",
+"data": "2000-10-28",
+"gm": 2,
+"gv": 3,
+"m": "Örebro SK",
+"v": "GIF Sundsvall"
+},
+{
+"id": "4047265",
+"data": "2000-10-29",
+"gm": 2,
+"gv": 2,
+"m": "BK Häcken",
+"v": "AIK"
+},
+{
+"id": "4047266",
+"data": "2000-10-29",
+"gm": 3,
+"gv": 0,
+"m": "GAIS",
+"v": "IFK Norrköping"
+},
+{
+"id": "4047267",
+"data": "2000-10-29",
+"gm": 0,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "Halmstads BK"
+},
+{
+"id": "4047268",
+"data": "2000-11-04",
+"gm": 2,
+"gv": 0,
+"m": "Västra Frölunda IF",
+"v": "GAIS"
+},
+{
+"id": "4047269",
+"data": "2000-11-04",
+"gm": 0,
+"gv": 2,
+"m": "GIF Sundsvall",
+"v": "Hammarby IF"
+},
+{
+"id": "4047270",
+"data": "2000-11-04",
+"gm": 2,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "Örebro SK"
+},
+{
+"id": "4047271",
+"data": "2000-11-04",
+"gm": 4,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "Örgryte IS"
+},
+{
+"id": "4047272",
+"data": "2000-11-04",
+"gm": 1,
+"gv": 2,
+"m": "Halmstads BK",
+"v": "Trelleborgs FF"
+},
+{
+"id": "4047273",
+"data": "2000-11-04",
+"gm": 6,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "BK Häcken"
+},
+{
+"id": "4047274",
+"data": "2000-11-04",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "IF Elfsborg"
+}
+]

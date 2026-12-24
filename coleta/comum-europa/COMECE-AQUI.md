@@ -790,7 +790,11 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    `docs/coleta/pendencias-europa.md` (erros consertados, regras sem padrão PE-T1 a PE-T5, decisões PE-01 a PE-51,
    achados da revisão, fontes para depois e o que é do agente 1). Ordem combinada: etapa 1 (erros sem decisão, feita em
    24/12), 2 (achados da revisão), 3 (decisões, num documento só), 4 (fontes) e 5 (agente 1 e 1ª revisão). A fase 2
-   (copas) só com a ordem do Guilherme.
+   (copas) só com a ordem do Guilherme. Etapa 2 feita em 24/12/2026: dos 48 achados da revisão, 41 corrigidos, 2 não são
+   erro, 2 esperam decisão (PE-52, PE-53) e 3 ficaram para depois; as decisões aprovadas (PE-T2 a PE-T5, PE-09, PE-24,
+   PE-29, PE-31, PE-44) também estão aplicadas. Falta a PE-T1 (hora local), que refaz todas as ligas junto com as
+   mudanças comuns da seção 4b. Fontes novas da etapa 2: transfermarkt (swe-1, cro-1, ger-1), hnl.hr e HNS (cro-1),
+   jornais do letempsarchives.ch (fra-1, sui-1) e Wikipédias sueca, croata, dinamarquesa, francesa e holandesa.
 
    **Correções do plano (seção 3 e regras da seção 2.2), feitas em 25/11/2026:**
    - colunas `pontos_empate` e `pontos_derrota` preenchidas no 3-2-1 da Grécia (até 1972/73 e na era antiga) e da Turquia

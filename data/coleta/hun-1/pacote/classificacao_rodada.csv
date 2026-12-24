@@ -5503,9 +5503,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,11,Nyíregyháza,14,8,11,2,2,7,8,16,meio
 2014/15,11,Haladás,15,8,11,2,2,7,5,14,rebaixamento
 2014/15,11,Dunaújváros PASE,16,5,11,1,3,7,7,21,rebaixamento
-2014/15,12,Videoton,1,30,12,10,0,2,28,6,titulo
+2014/15,12,Videoton,1,33,12,11,0,1,30,5,titulo
 2014/15,12,MTK,2,30,12,10,0,2,18,10,meio
-2014/15,12,Paks,3,25,12,7,4,1,21,8,meio
+2014/15,12,Paks,3,22,12,6,4,2,20,10,meio
 2014/15,12,Diósgyőr,4,22,12,6,4,2,20,15,meio
 2014/15,12,Újpest,5,21,12,5,6,1,12,7,meio
 2014/15,12,Ferencváros,6,20,12,6,2,4,18,12,meio
@@ -5519,10 +5519,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,12,Nyíregyháza,14,8,12,2,2,8,10,19,meio
 2014/15,12,Haladás,15,8,12,2,2,8,5,16,rebaixamento
 2014/15,12,Dunaújváros PASE,16,6,12,1,4,7,10,24,rebaixamento
-2014/15,13,Videoton,1,33,13,11,0,2,29,6,titulo
+2014/15,13,Videoton,1,36,13,12,0,1,31,5,titulo
 2014/15,13,MTK,2,30,13,10,0,3,18,11,meio
-2014/15,13,Paks,3,26,13,7,5,1,21,8,meio
-2014/15,13,Újpest,4,24,13,6,6,1,13,7,meio
+2014/15,13,Újpest,3,24,13,6,6,1,13,7,meio
+2014/15,13,Paks,4,23,13,6,5,2,20,10,meio
 2014/15,13,Diósgyőr,5,23,13,6,5,2,21,16,meio
 2014/15,13,Ferencváros,6,21,13,6,3,4,18,12,meio
 2014/15,13,Debrecen,7,19,13,5,4,4,16,11,meio
@@ -5535,9 +5535,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,13,Pécsi MFC,14,10,13,2,4,7,14,23,meio
 2014/15,13,Dunaújváros PASE,15,9,13,2,4,7,13,26,rebaixamento
 2014/15,13,Haladás,16,8,13,2,2,9,5,18,rebaixamento
-2014/15,14,Videoton,1,34,14,11,1,2,29,6,titulo
+2014/15,14,Videoton,1,37,14,12,1,1,31,5,titulo
 2014/15,14,MTK,2,33,14,11,0,3,21,11,meio
-2014/15,14,Paks,3,29,14,8,5,1,24,8,meio
+2014/15,14,Paks,3,26,14,7,5,2,23,10,meio
 2014/15,14,Diósgyőr,4,26,14,7,5,2,23,17,meio
 2014/15,14,Újpest,5,25,14,6,7,1,14,8,meio
 2014/15,14,Ferencváros,6,24,14,7,3,4,21,14,meio
@@ -5551,10 +5551,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,14,Pécsi MFC,14,10,14,2,4,8,14,26,meio
 2014/15,14,Dunaújváros PASE,15,9,14,2,4,8,13,28,rebaixamento
 2014/15,14,Haladás,16,8,14,2,2,10,5,21,rebaixamento
-2014/15,15,Videoton,1,35,15,11,2,2,29,6,titulo
+2014/15,15,Videoton,1,38,15,12,2,1,31,5,titulo
 2014/15,15,MTK,2,33,15,11,0,4,21,13,meio
-2014/15,15,Paks,3,29,15,8,5,2,24,9,meio
-2014/15,15,Diósgyőr,4,29,15,8,5,2,25,17,meio
+2014/15,15,Diósgyőr,3,29,15,8,5,2,25,17,meio
+2014/15,15,Paks,4,26,15,7,5,3,23,11,meio
 2014/15,15,Debrecen,5,25,15,7,4,4,19,11,meio
 2014/15,15,Ferencváros,6,25,15,7,4,4,21,14,meio
 2014/15,15,Újpest,7,25,15,6,7,2,14,10,meio
@@ -5567,13 +5567,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,15,Dunaújváros PASE,14,12,15,3,4,8,14,28,meio
 2014/15,15,Pécsi MFC,15,10,15,2,4,9,14,30,rebaixamento
 2014/15,15,Haladás,16,8,15,2,2,11,5,22,rebaixamento
-2014/15,16,Videoton,1,38,16,12,2,2,34,6,titulo
+2014/15,16,Videoton,1,41,16,13,2,1,36,5,titulo
 2014/15,16,MTK,2,36,16,12,0,4,24,15,meio
-2014/15,16,Paks,3,30,16,8,6,2,26,11,meio
-2014/15,16,Diósgyőr,4,29,16,8,5,3,25,18,meio
-2014/15,16,Debrecen,5,28,16,8,4,4,24,11,meio
-2014/15,16,Ferencváros,6,28,16,8,4,4,24,15,meio
-2014/15,16,Újpest,7,28,16,7,7,2,15,10,meio
+2014/15,16,Diósgyőr,3,29,16,8,5,3,25,18,meio
+2014/15,16,Debrecen,4,28,16,8,4,4,24,11,meio
+2014/15,16,Ferencváros,5,28,16,8,4,4,24,15,meio
+2014/15,16,Újpest,6,28,16,7,7,2,15,10,meio
+2014/15,16,Paks,7,27,16,7,6,3,25,13,meio
 2014/15,16,Kecskemét,8,22,16,6,4,6,17,18,rebaixamento
 2014/15,16,Puskás Akadémia,9,21,16,6,3,7,18,20,rebaixamento
 2014/15,16,Győri ETO,10,20,16,5,5,6,23,21,meio
@@ -5583,12 +5583,12 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,16,Dunaújváros PASE,14,13,16,3,5,8,14,28,meio
 2014/15,16,Pécsi MFC,15,10,16,2,4,10,16,33,rebaixamento
 2014/15,16,Haladás,16,8,16,2,2,12,5,23,rebaixamento
-2014/15,17,Videoton,1,41,17,13,2,2,38,7,titulo
+2014/15,17,Videoton,1,44,17,14,2,1,40,6,titulo
 2014/15,17,MTK,2,36,17,12,0,5,25,17,meio
 2014/15,17,Diósgyőr,3,32,17,9,5,3,27,19,meio
-2014/15,17,Paks,4,31,17,8,7,2,27,12,meio
-2014/15,17,Debrecen,5,31,17,9,4,4,26,12,meio
-2014/15,17,Ferencváros,6,31,17,9,4,4,26,15,meio
+2014/15,17,Debrecen,4,31,17,9,4,4,26,12,meio
+2014/15,17,Ferencváros,5,31,17,9,4,4,26,15,meio
+2014/15,17,Paks,6,28,17,7,7,3,26,14,meio
 2014/15,17,Újpest,7,28,17,7,7,3,16,12,meio
 2014/15,17,Puskás Akadémia,8,24,17,7,3,7,19,20,rebaixamento
 2014/15,17,Győri ETO,9,23,17,6,5,6,25,21,rebaixamento
@@ -5599,12 +5599,12 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,17,Dunaújváros PASE,14,13,17,3,5,9,15,32,meio
 2014/15,17,Haladás,15,11,17,3,2,12,8,24,rebaixamento
 2014/15,17,Pécsi MFC,16,10,17,2,4,11,16,34,rebaixamento
-2014/15,18,Videoton,1,42,18,13,3,2,40,9,titulo
+2014/15,18,Videoton,1,45,18,14,3,1,42,8,titulo
 2014/15,18,MTK,2,39,18,13,0,5,28,18,meio
 2014/15,18,Debrecen,3,34,18,10,4,4,27,12,meio
 2014/15,18,Ferencváros,4,34,18,10,4,4,27,15,meio
 2014/15,18,Diósgyőr,5,33,18,9,6,3,28,20,meio
-2014/15,18,Paks,6,31,18,8,7,3,28,15,meio
+2014/15,18,Paks,6,28,18,7,7,4,27,17,meio
 2014/15,18,Újpest,7,28,18,7,7,4,16,14,meio
 2014/15,18,Kecskemét,8,25,18,7,4,7,21,23,rebaixamento
 2014/15,18,Győri ETO,9,24,18,6,6,6,27,23,rebaixamento
@@ -5615,12 +5615,12 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,18,Pécsi MFC,14,13,18,3,4,11,18,34,meio
 2014/15,18,Dunaújváros PASE,15,13,18,3,5,10,15,33,rebaixamento
 2014/15,18,Haladás,16,12,18,3,3,12,9,25,rebaixamento
-2014/15,19,Videoton,1,45,19,14,3,2,43,9,titulo
+2014/15,19,Videoton,1,48,19,15,3,1,45,8,titulo
 2014/15,19,MTK,2,42,19,14,0,5,30,18,meio
 2014/15,19,Ferencváros,3,37,19,11,4,4,30,15,meio
 2014/15,19,Debrecen,4,35,19,10,5,4,27,12,meio
-2014/15,19,Paks,5,34,19,9,7,3,30,16,meio
-2014/15,19,Diósgyőr,6,33,19,9,6,4,29,22,meio
+2014/15,19,Diósgyőr,5,33,19,9,6,4,29,22,meio
+2014/15,19,Paks,6,31,19,8,7,4,29,18,meio
 2014/15,19,Újpest,7,29,19,7,8,4,16,14,meio
 2014/15,19,Kecskemét,8,28,19,8,4,7,23,24,rebaixamento
 2014/15,19,Győri ETO,9,24,19,6,6,7,27,26,rebaixamento
@@ -5631,11 +5631,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,19,Honvéd,14,13,19,3,4,12,12,26,meio
 2014/15,19,Dunaújváros PASE,15,13,19,3,5,11,15,34,rebaixamento
 2014/15,19,Haladás,16,12,19,3,3,13,10,27,rebaixamento
-2014/15,20,Videoton,1,48,20,15,3,2,44,9,titulo
+2014/15,20,Videoton,1,51,20,16,3,1,46,8,titulo
 2014/15,20,MTK,2,42,20,14,0,6,30,19,meio
 2014/15,20,Ferencváros,3,38,20,11,5,4,30,15,meio
-2014/15,20,Paks,4,37,20,10,7,3,32,17,meio
-2014/15,20,Debrecen,5,35,20,10,5,5,27,14,meio
+2014/15,20,Debrecen,4,35,20,10,5,5,27,14,meio
+2014/15,20,Paks,5,34,20,9,7,4,31,19,meio
 2014/15,20,Diósgyőr,6,34,20,9,7,4,31,24,meio
 2014/15,20,Kecskemét,7,31,20,9,4,7,25,24,meio
 2014/15,20,Újpest,8,29,20,7,8,5,17,16,rebaixamento
@@ -5647,11 +5647,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,20,Haladás,14,15,20,4,3,13,12,27,meio
 2014/15,20,Honvéd,15,14,20,3,5,12,13,27,rebaixamento
 2014/15,20,Dunaújváros PASE,16,13,20,3,5,12,15,36,rebaixamento
-2014/15,21,Videoton,1,49,21,15,4,2,44,9,titulo
+2014/15,21,Videoton,1,52,21,16,4,1,46,8,titulo
 2014/15,21,MTK,2,42,21,14,0,7,30,21,meio
 2014/15,21,Ferencváros,3,41,21,12,5,4,32,15,meio
 2014/15,21,Debrecen,4,38,21,11,5,5,28,14,meio
-2014/15,21,Paks,5,37,21,10,7,4,33,19,meio
+2014/15,21,Paks,5,34,21,9,7,5,32,21,meio
 2014/15,21,Diósgyőr,6,34,21,9,7,5,31,25,meio
 2014/15,21,Kecskemét,7,34,21,10,4,7,26,24,meio
 2014/15,21,Újpest,8,30,21,7,9,5,19,18,rebaixamento
@@ -5663,11 +5663,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,21,Pécsi MFC,14,17,21,4,5,12,22,38,meio
 2014/15,21,Honvéd,15,15,21,3,6,12,15,29,rebaixamento
 2014/15,21,Dunaújváros PASE,16,13,21,3,5,13,15,38,rebaixamento
-2014/15,22,Videoton,1,52,22,16,4,2,45,9,titulo
+2014/15,22,Videoton,1,55,22,17,4,1,47,8,titulo
 2014/15,22,MTK,2,45,22,15,0,7,33,21,meio
 2014/15,22,Ferencváros,3,44,22,13,5,4,34,16,meio
-2014/15,22,Paks,4,40,22,11,7,4,35,20,meio
-2014/15,22,Debrecen,5,39,22,11,6,5,28,14,meio
+2014/15,22,Debrecen,4,39,22,11,6,5,28,14,meio
+2014/15,22,Paks,5,37,22,10,7,5,34,22,meio
 2014/15,22,Kecskemét,6,35,22,10,5,7,27,25,meio
 2014/15,22,Diósgyőr,7,34,22,9,7,6,32,27,meio
 2014/15,22,Újpest,8,30,22,7,9,6,19,19,rebaixamento
@@ -5679,11 +5679,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,22,Haladás,14,18,22,5,3,14,15,31,meio
 2014/15,22,Pápa,15,18,22,4,6,12,11,36,rebaixamento
 2014/15,22,Dunaújváros PASE,16,16,22,4,5,13,18,38,rebaixamento
-2014/15,23,Videoton,1,55,23,17,4,2,52,9,titulo
+2014/15,23,Videoton,1,58,23,18,4,1,54,8,titulo
 2014/15,23,Ferencváros,2,47,23,14,5,4,36,16,meio
 2014/15,23,MTK,3,46,23,15,1,7,33,21,meio
-2014/15,23,Paks,4,43,23,12,7,4,37,20,meio
-2014/15,23,Debrecen,5,42,23,12,6,5,30,15,meio
+2014/15,23,Debrecen,4,42,23,12,6,5,30,15,meio
+2014/15,23,Paks,5,40,23,11,7,5,36,22,meio
 2014/15,23,Diósgyőr,6,35,23,9,8,6,33,28,meio
 2014/15,23,Kecskemét,7,35,23,10,5,8,28,27,meio
 2014/15,23,Újpest,8,30,23,7,9,7,19,21,rebaixamento
@@ -5695,11 +5695,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,23,Haladás,14,18,23,5,3,15,15,38,meio
 2014/15,23,Pápa,15,18,23,4,6,13,11,37,rebaixamento
 2014/15,23,Dunaújváros PASE,16,17,23,4,6,13,18,38,rebaixamento
-2014/15,24,Videoton,1,58,24,18,4,2,54,10,titulo
+2014/15,24,Videoton,1,61,24,19,4,1,56,9,titulo
 2014/15,24,Ferencváros,2,50,24,15,5,4,39,16,meio
 2014/15,24,MTK,3,49,24,16,1,7,35,22,meio
 2014/15,24,Debrecen,4,45,24,13,6,5,32,15,meio
-2014/15,24,Paks,5,43,24,12,7,5,37,22,meio
+2014/15,24,Paks,5,40,24,11,7,6,36,24,meio
 2014/15,24,Kecskemét,6,36,24,10,6,8,29,28,meio
 2014/15,24,Diósgyőr,7,35,24,9,8,7,34,30,meio
 2014/15,24,Újpest,8,33,24,8,9,7,23,21,rebaixamento
@@ -5711,11 +5711,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,24,Haladás,14,18,24,5,3,16,15,41,meio
 2014/15,24,Pápa,15,18,24,4,6,14,11,41,rebaixamento
 2014/15,24,Dunaújváros PASE,16,17,24,4,6,14,20,41,rebaixamento
-2014/15,25,Videoton,1,61,25,19,4,2,58,10,titulo
+2014/15,25,Videoton,1,64,25,20,4,1,60,9,titulo
 2014/15,25,Ferencváros,2,53,25,16,5,4,42,16,meio
 2014/15,25,MTK,3,50,25,16,2,7,36,23,meio
 2014/15,25,Debrecen,4,46,25,13,7,5,33,16,meio
-2014/15,25,Paks,5,44,25,12,8,5,38,23,meio
+2014/15,25,Paks,5,41,25,11,8,6,37,25,meio
 2014/15,25,Kecskemét,6,37,25,10,7,8,30,29,meio
 2014/15,25,Újpest,7,36,25,9,9,7,26,22,meio
 2014/15,25,Diósgyőr,8,35,25,9,8,8,34,33,rebaixamento
@@ -5727,11 +5727,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,25,Haladás,14,19,25,5,4,16,17,43,meio
 2014/15,25,Pápa,15,19,25,4,7,14,13,43,rebaixamento
 2014/15,25,Dunaújváros PASE,16,17,25,4,6,15,21,44,rebaixamento
-2014/15,26,Videoton,1,64,26,20,4,2,60,11,titulo
+2014/15,26,Videoton,1,67,26,21,4,1,62,10,titulo
 2014/15,26,Ferencváros,2,54,26,16,6,4,44,18,meio
 2014/15,26,MTK,3,51,26,16,3,7,36,23,meio
 2014/15,26,Debrecen,4,46,26,13,7,6,34,18,meio
-2014/15,26,Paks,5,45,26,12,9,5,38,23,meio
+2014/15,26,Paks,5,42,26,11,9,6,37,25,meio
 2014/15,26,Újpest,6,39,26,10,9,7,27,22,meio
 2014/15,26,Diósgyőr,7,38,26,10,8,8,36,34,meio
 2014/15,26,Kecskemét,8,38,26,10,8,8,30,29,rebaixamento
@@ -5856,22 +5856,22 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2015/16,4,Diósgyőr,11,3,4,1,0,3,4,11,rebaixamento
 2015/16,4,Békéscsaba,12,0,4,0,0,4,2,11,rebaixamento
 2015/16,5,Ferencváros,1,15,5,5,0,0,12,2,titulo
-2015/16,5,Újpest,2,11,5,3,2,0,9,4,meio
-2015/16,5,Haladás,3,10,5,3,1,1,5,4,meio
+2015/16,5,Haladás,2,10,5,3,1,1,5,4,meio
+2015/16,5,Újpest,3,9,5,2,3,0,8,4,meio
 2015/16,5,Debrecen,4,8,5,2,2,1,9,7,meio
-2015/16,5,Paks,5,7,5,2,1,2,7,3,meio
-2015/16,5,MTK,6,7,5,2,1,2,9,6,meio
-2015/16,5,Honvéd,7,7,5,2,1,2,8,9,meio
+2015/16,5,Honvéd,5,8,5,2,2,1,8,8,meio
+2015/16,5,Paks,6,7,5,2,1,2,7,3,meio
+2015/16,5,MTK,7,7,5,2,1,2,9,6,meio
 2015/16,5,Vasas,8,6,5,2,0,3,6,8,meio
 2015/16,5,Puskás Akadémia,9,5,5,1,2,2,5,6,meio
 2015/16,5,Videoton,10,3,5,1,0,4,4,8,meio
 2015/16,5,Békéscsaba,11,3,5,1,0,4,4,12,rebaixamento
 2015/16,5,Diósgyőr,12,3,5,1,0,4,4,13,rebaixamento
 2015/16,6,Ferencváros,1,18,6,6,0,0,15,2,titulo
-2015/16,6,Újpest,2,12,6,3,3,0,9,4,meio
+2015/16,6,Honvéd,2,11,6,3,2,1,12,9,meio
 2015/16,6,Haladás,3,11,6,3,2,1,5,4,meio
 2015/16,6,MTK,4,10,6,3,1,2,10,6,meio
-2015/16,6,Honvéd,5,10,6,3,1,2,12,10,meio
+2015/16,6,Újpest,5,10,6,2,4,0,8,4,meio
 2015/16,6,Paks,6,8,6,2,2,2,8,4,meio
 2015/16,6,Puskás Akadémia,7,8,6,2,2,2,6,6,meio
 2015/16,6,Debrecen,8,8,6,2,2,2,9,10,meio
@@ -5882,8 +5882,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2015/16,7,Ferencváros,1,21,7,7,0,0,17,2,titulo
 2015/16,7,Haladás,2,14,7,4,2,1,6,4,meio
 2015/16,7,MTK,3,13,7,4,1,2,11,6,meio
-2015/16,7,Újpest,4,12,7,3,3,1,10,6,meio
-2015/16,7,Honvéd,5,11,7,3,2,2,12,10,meio
+2015/16,7,Honvéd,4,12,7,3,3,1,12,9,meio
+2015/16,7,Újpest,5,10,7,2,4,1,9,6,meio
 2015/16,7,Puskás Akadémia,6,9,7,2,3,2,6,6,meio
 2015/16,7,Paks,7,8,7,2,2,3,8,6,meio
 2015/16,7,Debrecen,8,8,7,2,2,3,9,11,meio
@@ -5894,10 +5894,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2015/16,8,Ferencváros,1,24,8,8,0,0,19,3,titulo
 2015/16,8,Haladás,2,15,8,4,3,1,7,5,meio
 2015/16,8,MTK,3,13,8,4,1,3,11,7,meio
-2015/16,8,Újpest,4,12,8,3,3,2,11,8,meio
+2015/16,8,Honvéd,4,12,8,3,3,2,12,10,meio
 2015/16,8,Paks,5,11,8,3,2,3,10,6,meio
-2015/16,8,Honvéd,6,11,8,3,2,3,12,11,meio
-2015/16,8,Debrecen,7,11,8,3,2,3,10,11,meio
+2015/16,8,Debrecen,6,11,8,3,2,3,10,11,meio
+2015/16,8,Újpest,7,10,8,2,4,2,10,8,meio
 2015/16,8,Puskás Akadémia,8,10,8,2,4,2,7,7,meio
 2015/16,8,Vasas,9,9,8,3,0,5,7,10,meio
 2015/16,8,Diósgyőr,10,8,8,2,2,4,8,16,meio
@@ -5907,21 +5907,21 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2015/16,9,Haladás,2,16,9,4,4,1,7,5,meio
 2015/16,9,MTK,3,14,9,4,2,3,11,7,meio
 2015/16,9,Debrecen,4,14,9,4,2,3,11,11,meio
-2015/16,9,Paks,5,12,9,3,3,3,10,6,meio
-2015/16,9,Honvéd,6,12,9,3,3,3,12,11,meio
-2015/16,9,Újpest,7,12,9,3,3,3,11,11,meio
-2015/16,9,Diósgyőr,8,11,9,3,2,4,11,18,meio
+2015/16,9,Honvéd,5,13,9,3,4,2,12,10,meio
+2015/16,9,Paks,6,12,9,3,3,3,10,6,meio
+2015/16,9,Diósgyőr,7,11,9,3,2,4,11,18,meio
+2015/16,9,Újpest,8,10,9,2,4,3,10,11,meio
 2015/16,9,Puskás Akadémia,9,10,9,2,4,3,9,10,meio
 2015/16,9,Videoton,10,9,9,3,0,6,8,11,meio
 2015/16,9,Vasas,11,9,9,3,0,6,7,11,rebaixamento
 2015/16,9,Békéscsaba,12,4,9,1,1,7,6,19,rebaixamento
 2015/16,10,Ferencváros,1,28,10,9,1,0,20,3,titulo
 2015/16,10,Haladás,2,17,10,4,5,1,8,6,meio
-2015/16,10,MTK,3,15,10,4,3,3,13,9,meio
-2015/16,10,Honvéd,4,15,10,4,3,3,14,12,meio
+2015/16,10,Honvéd,3,16,10,4,4,2,14,11,meio
+2015/16,10,MTK,4,15,10,4,3,3,13,9,meio
 2015/16,10,Debrecen,5,15,10,4,3,3,12,12,meio
 2015/16,10,Paks,6,13,10,3,4,3,11,7,meio
-2015/16,10,Újpest,7,13,10,3,4,3,13,13,meio
+2015/16,10,Újpest,7,11,10,2,5,3,12,13,meio
 2015/16,10,Puskás Akadémia,8,11,10,2,5,3,9,10,meio
 2015/16,10,Diósgyőr,9,11,10,3,2,5,12,20,meio
 2015/16,10,Vasas,10,10,10,3,1,6,8,12,meio
@@ -5931,9 +5931,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2015/16,11,Haladás,2,18,11,4,6,1,9,7,meio
 2015/16,11,Paks,3,16,11,4,4,3,13,8,meio
 2015/16,11,MTK,4,16,11,4,4,3,14,10,meio
-2015/16,11,Debrecen,5,16,11,4,4,3,13,13,meio
-2015/16,11,Honvéd,6,15,11,4,3,4,15,14,meio
-2015/16,11,Újpest,7,14,11,3,5,3,14,14,meio
+2015/16,11,Honvéd,5,16,11,4,4,3,15,13,meio
+2015/16,11,Debrecen,6,16,11,4,4,3,13,13,meio
+2015/16,11,Újpest,7,12,11,2,6,3,13,14,meio
 2015/16,11,Videoton,8,12,11,4,0,7,11,15,meio
 2015/16,11,Diósgyőr,9,12,11,3,3,5,13,21,meio
 2015/16,11,Puskás Akadémia,10,11,11,2,5,4,11,13,meio
@@ -5944,21 +5944,21 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2015/16,12,Paks,3,19,12,5,4,3,14,8,meio
 2015/16,12,MTK,4,19,12,5,4,3,17,12,meio
 2015/16,12,Haladás,5,18,12,4,6,2,10,10,meio
-2015/16,12,Videoton,6,15,12,5,0,7,14,15,meio
-2015/16,12,Honvéd,7,15,12,4,3,5,15,17,meio
+2015/16,12,Honvéd,6,16,12,4,4,4,15,16,meio
+2015/16,12,Videoton,7,15,12,5,0,7,14,15,meio
 2015/16,12,Diósgyőr,8,15,12,4,3,5,14,21,meio
-2015/16,12,Újpest,9,14,12,3,5,4,14,15,meio
+2015/16,12,Újpest,9,12,12,2,6,4,13,15,meio
 2015/16,12,Puskás Akadémia,10,11,12,2,5,5,13,16,meio
 2015/16,12,Vasas,11,10,12,3,1,8,9,15,rebaixamento
 2015/16,12,Békéscsaba,12,8,12,2,2,8,9,27,rebaixamento
 2015/16,13,Ferencváros,1,37,13,12,1,0,27,5,titulo
 2015/16,13,Paks,2,22,13,6,4,3,17,10,meio
-2015/16,13,MTK,3,22,13,6,4,3,18,12,meio
+2015/16,13,MTK,3,22,13,6,4,3,19,13,meio
 2015/16,13,Haladás,4,21,13,5,6,2,11,10,meio
 2015/16,13,Debrecen,5,20,13,5,5,3,21,14,meio
-2015/16,13,Újpest,6,17,13,4,5,4,16,15,meio
-2015/16,13,Videoton,7,15,13,5,0,8,14,16,meio
-2015/16,13,Honvéd,8,15,13,4,3,6,15,18,meio
+2015/16,13,Honvéd,6,16,13,4,4,5,16,18,meio
+2015/16,13,Újpest,7,15,13,3,6,4,15,15,meio
+2015/16,13,Videoton,8,15,13,5,0,8,14,16,meio
 2015/16,13,Diósgyőr,9,15,13,4,3,6,14,23,meio
 2015/16,13,Puskás Akadémia,10,12,13,2,6,5,14,17,meio
 2015/16,13,Vasas,11,10,13,3,1,9,9,17,rebaixamento
@@ -5966,11 +5966,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2015/16,14,Ferencváros,1,40,14,13,1,0,32,6,titulo
 2015/16,14,Paks,2,25,14,7,4,3,21,12,meio
 2015/16,14,Haladás,3,24,14,6,6,2,12,10,meio
-2015/16,14,MTK,4,22,14,6,4,4,18,13,meio
+2015/16,14,MTK,4,22,14,6,4,4,19,14,meio
 2015/16,14,Debrecen,5,21,14,5,6,3,21,14,meio
-2015/16,14,Újpest,6,20,14,5,5,4,19,16,meio
+2015/16,14,Újpest,6,18,14,4,6,4,18,16,meio
 2015/16,14,Videoton,7,18,14,6,0,8,16,17,meio
-2015/16,14,Honvéd,8,16,14,4,4,6,15,18,meio
+2015/16,14,Honvéd,8,17,14,4,5,5,16,18,meio
 2015/16,14,Diósgyőr,9,15,14,4,3,7,15,25,meio
 2015/16,14,Puskás Akadémia,10,12,14,2,6,6,16,21,meio
 2015/16,14,Vasas,11,10,14,3,1,10,10,22,rebaixamento
@@ -5978,116 +5978,116 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2015/16,15,Ferencváros,1,43,15,14,1,0,33,6,titulo
 2015/16,15,Paks,2,26,15,7,5,3,21,12,meio
 2015/16,15,Haladás,3,25,15,6,7,2,14,12,meio
-2015/16,15,MTK,4,23,15,6,5,4,19,14,meio
+2015/16,15,MTK,4,23,15,6,5,4,20,15,meio
 2015/16,15,Debrecen,5,22,15,5,7,3,23,16,meio
-2015/16,15,Újpest,6,21,15,5,6,4,20,17,meio
-2015/16,15,Videoton,7,18,15,6,0,9,16,18,meio
-2015/16,15,Honvéd,8,17,15,4,5,6,15,18,meio
+2015/16,15,Újpest,6,19,15,4,7,4,19,17,meio
+2015/16,15,Honvéd,7,18,15,4,6,5,16,18,meio
+2015/16,15,Videoton,8,18,15,6,0,9,16,18,meio
 2015/16,15,Diósgyőr,9,16,15,4,4,7,16,26,meio
 2015/16,15,Puskás Akadémia,10,13,15,2,7,6,17,22,meio
 2015/16,15,Vasas,11,13,15,4,1,10,14,22,rebaixamento
 2015/16,15,Békéscsaba,12,8,15,2,2,11,12,37,rebaixamento
 2015/16,16,Ferencváros,1,43,16,14,1,1,33,7,titulo
 2015/16,16,Paks,2,29,16,8,5,3,23,12,meio
-2015/16,16,MTK,3,26,16,7,5,4,20,14,meio
+2015/16,16,MTK,3,26,16,7,5,4,21,15,meio
 2015/16,16,Debrecen,4,25,16,6,7,3,24,16,meio
 2015/16,16,Haladás,5,25,16,6,7,3,14,14,meio
 2015/16,16,Újpest,6,22,16,5,7,4,21,18,meio
 2015/16,16,Videoton,7,21,16,7,0,9,18,18,meio
-2015/16,16,Honvéd,8,18,16,4,6,6,16,19,meio
+2015/16,16,Honvéd,8,18,16,4,6,6,17,20,meio
 2015/16,16,Diósgyőr,9,16,16,4,4,8,16,27,meio
 2015/16,16,Puskás Akadémia,10,13,16,2,7,7,18,24,meio
 2015/16,16,Vasas,11,13,16,4,1,11,14,24,rebaixamento
 2015/16,16,Békéscsaba,12,11,16,3,2,11,14,38,rebaixamento
 2015/16,17,Ferencváros,1,46,17,15,1,1,36,7,titulo
 2015/16,17,Paks,2,30,17,8,6,3,24,13,meio
-2015/16,17,MTK,3,26,17,7,5,5,20,15,meio
+2015/16,17,MTK,3,26,17,7,5,5,21,16,meio
 2015/16,17,Újpest,4,25,17,6,7,4,24,18,meio
 2015/16,17,Debrecen,5,25,17,6,7,4,24,19,meio
 2015/16,17,Haladás,6,25,17,6,7,4,14,17,meio
 2015/16,17,Videoton,7,24,17,8,0,9,19,18,meio
-2015/16,17,Honvéd,8,21,17,5,6,6,19,21,meio
+2015/16,17,Honvéd,8,21,17,5,6,6,20,22,meio
 2015/16,17,Diósgyőr,9,17,17,4,5,8,17,28,meio
 2015/16,17,Puskás Akadémia,10,16,17,3,7,7,22,26,meio
 2015/16,17,Vasas,11,13,17,4,1,12,16,28,rebaixamento
 2015/16,17,Békéscsaba,12,11,17,3,2,12,16,41,rebaixamento
 2015/16,18,Ferencváros,1,49,18,16,1,1,41,7,titulo
 2015/16,18,Paks,2,30,18,8,6,4,24,18,meio
-2015/16,18,MTK,3,29,18,8,5,5,22,16,meio
+2015/16,18,MTK,3,29,18,8,5,5,23,17,meio
 2015/16,18,Újpest,4,28,18,7,7,4,26,19,meio
 2015/16,18,Videoton,5,27,18,9,0,9,21,19,meio
 2015/16,18,Haladás,6,26,18,6,8,4,15,18,meio
 2015/16,18,Debrecen,7,25,18,6,7,5,25,21,meio
-2015/16,18,Honvéd,8,24,18,6,6,6,22,21,meio
+2015/16,18,Honvéd,8,24,18,6,6,6,23,22,meio
 2015/16,18,Diósgyőr,9,17,18,4,5,9,18,30,meio
 2015/16,18,Puskás Akadémia,10,16,18,3,7,8,22,29,meio
 2015/16,18,Vasas,11,13,18,4,1,13,17,30,rebaixamento
 2015/16,18,Békéscsaba,12,12,18,3,3,12,17,42,rebaixamento
 2015/16,19,Ferencváros,1,49,19,16,1,2,41,8,titulo
-2015/16,19,MTK,2,32,19,9,5,5,23,16,meio
-2015/16,19,Újpest,3,31,19,8,7,4,27,19,meio
-2015/16,19,Paks,4,30,19,8,6,5,24,19,meio
-2015/16,19,Videoton,5,30,19,10,0,9,22,19,meio
+2015/16,19,Újpest,2,31,19,8,7,4,27,19,meio
+2015/16,19,Paks,3,30,19,8,6,5,24,19,meio
+2015/16,19,Videoton,4,30,19,10,0,9,22,19,meio
+2015/16,19,MTK,5,29,19,8,5,6,24,20,meio
 2015/16,19,Haladás,6,29,19,7,8,4,17,19,meio
-2015/16,19,Debrecen,7,25,19,6,7,6,25,22,meio
-2015/16,19,Honvéd,8,24,19,6,6,7,23,23,meio
+2015/16,19,Debrecen,7,28,19,7,7,5,28,22,meio
+2015/16,19,Honvéd,8,24,19,6,6,7,24,24,meio
 2015/16,19,Diósgyőr,9,20,19,5,5,9,20,30,meio
 2015/16,19,Puskás Akadémia,10,16,19,3,7,9,23,31,meio
 2015/16,19,Vasas,11,16,19,5,1,13,19,31,rebaixamento
 2015/16,19,Békéscsaba,12,12,19,3,3,13,17,44,rebaixamento
 2015/16,20,Ferencváros,1,52,20,17,1,2,42,8,titulo
-2015/16,20,MTK,2,35,20,10,5,5,24,16,meio
-2015/16,20,Újpest,3,34,20,9,7,4,28,19,meio
+2015/16,20,Újpest,2,34,20,9,7,4,28,19,meio
+2015/16,20,MTK,3,32,20,9,5,6,25,20,meio
 2015/16,20,Haladás,4,32,20,8,8,4,18,19,meio
-2015/16,20,Paks,5,30,20,8,6,6,24,20,meio
-2015/16,20,Videoton,6,30,20,10,0,10,22,20,meio
-2015/16,20,Debrecen,7,28,20,7,7,6,29,22,meio
-2015/16,20,Honvéd,8,24,20,6,6,8,23,24,meio
+2015/16,20,Debrecen,5,31,20,8,7,5,32,22,meio
+2015/16,20,Paks,6,30,20,8,6,6,24,20,meio
+2015/16,20,Videoton,7,30,20,10,0,10,22,20,meio
+2015/16,20,Honvéd,8,24,20,6,6,8,24,25,meio
 2015/16,20,Diósgyőr,9,20,20,5,5,10,20,31,meio
 2015/16,20,Puskás Akadémia,10,19,20,4,7,9,24,31,meio
 2015/16,20,Vasas,11,16,20,5,1,14,19,35,rebaixamento
 2015/16,20,Békéscsaba,12,12,20,3,3,14,17,45,rebaixamento
 2015/16,21,Ferencváros,1,55,21,18,1,2,44,8,titulo
-2015/16,21,MTK,2,36,21,10,6,5,25,17,meio
-2015/16,21,Újpest,3,35,21,9,8,4,29,20,meio
-2015/16,21,Haladás,4,32,21,8,8,5,18,20,meio
-2015/16,21,Debrecen,5,31,21,8,7,6,31,22,meio
+2015/16,21,Újpest,2,35,21,9,8,4,29,20,meio
+2015/16,21,Debrecen,3,34,21,9,7,5,34,22,meio
+2015/16,21,MTK,4,33,21,9,6,6,26,21,meio
+2015/16,21,Haladás,5,32,21,8,8,5,18,20,meio
 2015/16,21,Videoton,6,31,21,10,1,10,23,21,meio
 2015/16,21,Paks,7,30,21,8,6,7,24,22,meio
-2015/16,21,Honvéd,8,24,21,6,6,9,24,26,meio
+2015/16,21,Honvéd,8,24,21,6,6,9,25,27,meio
 2015/16,21,Diósgyőr,9,23,21,6,5,10,22,32,meio
 2015/16,21,Puskás Akadémia,10,19,21,4,7,10,24,33,meio
 2015/16,21,Vasas,11,19,21,6,1,14,20,35,rebaixamento
 2015/16,21,Békéscsaba,12,13,21,3,4,14,18,46,rebaixamento
 2015/16,22,Ferencváros,1,55,22,18,1,3,45,10,titulo
-2015/16,22,MTK,2,37,22,10,7,5,25,17,meio
-2015/16,22,Újpest,3,36,22,9,9,4,30,21,meio
+2015/16,22,Újpest,2,36,22,9,9,4,30,21,meio
+2015/16,22,Debrecen,3,35,22,9,8,5,35,23,meio
 2015/16,22,Haladás,4,35,22,9,8,5,20,21,meio
-2015/16,22,Videoton,5,34,22,11,1,10,24,21,meio
-2015/16,22,Paks,6,33,22,9,6,7,27,22,meio
-2015/16,22,Debrecen,7,32,22,8,8,6,32,23,meio
-2015/16,22,Honvéd,8,27,22,7,6,9,26,27,meio
+2015/16,22,MTK,5,34,22,9,7,6,26,21,meio
+2015/16,22,Videoton,6,34,22,11,1,10,24,21,meio
+2015/16,22,Paks,7,33,22,9,6,7,27,22,meio
+2015/16,22,Honvéd,8,27,22,7,6,9,27,28,meio
 2015/16,22,Diósgyőr,9,23,22,6,5,11,23,34,meio
 2015/16,22,Puskás Akadémia,10,19,22,4,7,11,24,34,meio
 2015/16,22,Vasas,11,19,22,6,1,15,20,38,rebaixamento
 2015/16,22,Békéscsaba,12,14,22,3,5,14,18,46,rebaixamento
 2015/16,23,Ferencváros,1,56,23,18,2,3,47,12,titulo
-2015/16,23,MTK,2,40,23,11,7,5,27,18,meio
-2015/16,23,Videoton,3,37,23,12,1,10,26,22,meio
-2015/16,23,Újpest,4,36,23,9,9,5,31,23,meio
-2015/16,23,Debrecen,5,35,23,9,8,6,36,25,meio
+2015/16,23,Debrecen,2,38,23,10,8,5,39,25,meio
+2015/16,23,MTK,3,37,23,10,7,6,28,22,meio
+2015/16,23,Videoton,4,37,23,12,1,10,26,22,meio
+2015/16,23,Újpest,5,36,23,9,9,5,31,23,meio
 2015/16,23,Haladás,6,35,23,9,8,6,21,23,meio
 2015/16,23,Paks,7,33,23,9,6,8,27,24,meio
-2015/16,23,Honvéd,8,28,23,7,7,9,26,27,meio
+2015/16,23,Honvéd,8,28,23,7,7,9,27,28,meio
 2015/16,23,Diósgyőr,9,24,23,6,6,11,25,36,meio
 2015/16,23,Vasas,10,20,23,6,2,15,20,38,meio
 2015/16,23,Puskás Akadémia,11,19,23,4,7,12,26,38,rebaixamento
 2015/16,23,Békéscsaba,12,17,23,4,5,14,20,46,rebaixamento
 2015/16,24,Ferencváros,1,59,24,19,2,3,48,12,titulo
-2015/16,24,MTK,2,43,24,12,7,5,29,19,meio
-2015/16,24,Újpest,3,37,24,9,10,5,32,24,meio
-2015/16,24,Videoton,4,37,24,12,1,11,27,24,meio
-2015/16,24,Debrecen,5,36,24,9,9,6,36,25,meio
+2015/16,24,MTK,2,40,24,11,7,6,29,22,meio
+2015/16,24,Debrecen,3,39,24,10,9,5,39,25,meio
+2015/16,24,Újpest,4,37,24,9,10,5,32,24,meio
+2015/16,24,Videoton,5,37,24,12,1,11,27,24,meio
 2015/16,24,Haladás,6,36,24,9,9,6,22,24,meio
 2015/16,24,Paks,7,33,24,9,6,9,28,26,meio
 2015/16,24,Honvéd,8,28,24,7,7,10,27,29,meio
@@ -6096,10 +6096,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2015/16,24,Vasas,11,21,24,6,3,15,20,38,rebaixamento
 2015/16,24,Békéscsaba,12,17,24,4,5,15,20,47,rebaixamento
 2015/16,25,Ferencváros,1,62,25,20,2,3,52,12,titulo
-2015/16,25,MTK,2,46,25,13,7,5,32,20,meio
+2015/16,25,MTK,2,43,25,12,7,6,32,23,meio
 2015/16,25,Újpest,3,40,25,10,10,5,33,24,meio
-2015/16,25,Videoton,4,38,25,12,2,11,28,25,meio
-2015/16,25,Debrecen,5,36,25,9,9,7,36,28,meio
+2015/16,25,Debrecen,4,39,25,10,9,6,39,28,meio
+2015/16,25,Videoton,5,38,25,12,2,11,28,25,meio
 2015/16,25,Paks,6,36,25,10,6,9,30,26,meio
 2015/16,25,Haladás,7,36,25,9,9,7,23,27,meio
 2015/16,25,Honvéd,8,31,25,8,7,10,30,29,meio
@@ -7801,28 +7801,28 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,1,Honvéd,12,0,1,0,0,1,0,1,rebaixamento
 2020/21,2,Puskás Akadémia,1,6,2,2,0,0,4,0,titulo
 2020/21,2,Diósgyőr,2,6,2,2,0,0,3,1,meio
-2020/21,2,Budafok,3,4,2,1,1,0,3,2,meio
-2020/21,2,Újpest,4,4,2,1,1,0,3,2,meio
-2020/21,2,Videoton,5,2,2,0,2,0,4,4,meio
-2020/21,2,Zalaegerszeg,6,2,2,0,2,0,4,4,meio
-2020/21,2,MTK,7,2,2,0,2,0,3,3,meio
-2020/21,2,Honvéd,8,1,2,0,1,1,2,3,meio
-2020/21,2,Mezőkövesd,9,1,2,0,1,1,2,3,meio
-2020/21,2,Paks,10,1,2,0,1,1,2,3,meio
-2020/21,2,Ferencváros,11,1,2,0,1,1,1,2,rebaixamento
+2020/21,2,MTK,3,4,2,1,1,0,4,2,meio
+2020/21,2,Budafok,4,4,2,1,1,0,3,2,meio
+2020/21,2,Újpest,5,4,2,1,1,0,3,2,meio
+2020/21,2,Videoton,6,2,2,0,2,0,4,4,meio
+2020/21,2,Zalaegerszeg,7,2,2,0,2,0,4,4,meio
+2020/21,2,Mezőkövesd,8,1,2,0,1,1,2,3,meio
+2020/21,2,Paks,9,1,2,0,1,1,2,3,meio
+2020/21,2,Ferencváros,10,1,2,0,1,1,1,2,meio
+2020/21,2,Honvéd,11,0,2,0,0,2,1,4,rebaixamento
 2020/21,2,Kisvárda,12,0,2,0,0,2,1,5,rebaixamento
 2020/21,3,Puskás Akadémia,1,9,3,3,0,0,7,2,titulo
 2020/21,3,Diósgyőr,2,7,3,2,1,0,4,2,meio
 2020/21,3,Videoton,3,5,3,1,2,0,8,5,meio
-2020/21,3,Újpest,4,4,3,1,1,1,5,5,meio
-2020/21,3,Mezőkövesd,5,4,3,1,1,1,4,4,meio
-2020/21,3,Ferencváros,6,4,3,1,1,1,3,3,meio
-2020/21,3,Budafok,7,4,3,1,1,1,4,6,meio
-2020/21,3,MTK,8,3,3,0,3,0,4,4,meio
+2020/21,3,MTK,4,5,3,1,2,0,5,3,meio
+2020/21,3,Újpest,5,4,3,1,1,1,5,5,meio
+2020/21,3,Mezőkövesd,6,4,3,1,1,1,4,4,meio
+2020/21,3,Ferencváros,7,4,3,1,1,1,3,3,meio
+2020/21,3,Budafok,8,4,3,1,1,1,4,6,meio
 2020/21,3,Kisvárda,9,3,3,1,0,2,3,6,meio
 2020/21,3,Zalaegerszeg,10,2,3,0,2,1,5,6,meio
-2020/21,3,Honvéd,11,1,3,0,1,2,3,5,rebaixamento
-2020/21,3,Paks,12,1,3,0,1,2,3,5,rebaixamento
+2020/21,3,Paks,11,1,3,0,1,2,3,5,rebaixamento
+2020/21,3,Honvéd,12,0,3,0,0,3,2,6,rebaixamento
 2020/21,4,Puskás Akadémia,1,9,4,3,0,1,8,5,titulo
 2020/21,4,Videoton,2,8,4,2,2,0,11,6,meio
 2020/21,4,Ferencváros,3,7,4,2,1,1,8,3,meio
@@ -7830,10 +7830,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,4,Diósgyőr,5,7,4,2,1,1,6,6,meio
 2020/21,4,Kisvárda,6,6,4,2,0,2,7,8,meio
 2020/21,4,Zalaegerszeg,7,5,4,1,2,1,8,6,meio
-2020/21,4,Honvéd,8,4,4,1,1,2,7,7,meio
+2020/21,4,MTK,8,5,4,1,2,1,5,6,meio
 2020/21,4,Újpest,9,4,4,1,1,2,7,9,meio
 2020/21,4,Budafok,10,4,4,1,1,2,4,7,meio
-2020/21,4,MTK,11,3,4,0,3,1,4,7,rebaixamento
+2020/21,4,Honvéd,11,3,4,1,0,3,6,8,rebaixamento
 2020/21,4,Paks,12,1,4,0,1,3,3,10,rebaixamento
 2020/21,5,Puskás Akadémia,1,12,5,4,0,1,9,5,titulo
 2020/21,5,Ferencváros,2,10,5,3,1,1,11,3,meio
@@ -7843,22 +7843,22 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,5,Mezőkövesd,6,7,5,2,1,2,5,5,meio
 2020/21,5,Újpest,7,7,5,2,1,2,9,10,meio
 2020/21,5,Diósgyőr,8,7,5,2,1,2,7,9,meio
-2020/21,5,Honvéd,9,4,5,1,1,3,8,9,meio
+2020/21,5,MTK,9,5,5,1,2,2,5,10,meio
 2020/21,5,Paks,10,4,5,1,1,3,7,10,meio
 2020/21,5,Budafok,11,4,5,1,1,3,4,10,rebaixamento
-2020/21,5,MTK,12,3,5,0,3,2,4,11,rebaixamento
+2020/21,5,Honvéd,12,3,5,1,0,4,7,10,rebaixamento
 2020/21,6,Ferencváros,1,13,6,4,1,1,13,4,titulo
 2020/21,6,Puskás Akadémia,2,12,6,4,0,2,10,7,meio
 2020/21,6,Kisvárda,3,12,6,4,0,2,11,10,meio
 2020/21,6,Videoton,4,11,6,3,2,1,17,9,meio
 2020/21,6,Zalaegerszeg,5,8,6,2,2,2,13,11,meio
-2020/21,6,Honvéd,6,7,6,2,1,3,12,11,meio
-2020/21,6,Mezőkövesd,7,7,6,2,1,3,6,7,meio
-2020/21,6,Paks,8,7,6,2,1,3,9,11,meio
-2020/21,6,Diósgyőr,9,7,6,2,1,3,8,11,meio
-2020/21,6,Újpest,10,7,6,2,1,3,10,15,meio
-2020/21,6,Budafok,11,7,6,2,1,3,6,11,rebaixamento
-2020/21,6,MTK,12,3,6,0,3,3,5,13,rebaixamento
+2020/21,6,Mezőkövesd,6,7,6,2,1,3,6,7,meio
+2020/21,6,Paks,7,7,6,2,1,3,9,11,meio
+2020/21,6,Diósgyőr,8,7,6,2,1,3,8,11,meio
+2020/21,6,Újpest,9,7,6,2,1,3,10,15,meio
+2020/21,6,Budafok,10,7,6,2,1,3,6,11,meio
+2020/21,6,Honvéd,11,6,6,2,0,4,11,12,rebaixamento
+2020/21,6,MTK,12,5,6,1,2,3,6,12,rebaixamento
 2020/21,7,Ferencváros,1,16,7,5,1,1,15,4,titulo
 2020/21,7,Videoton,2,12,7,3,3,1,19,11,meio
 2020/21,7,Puskás Akadémia,3,12,7,4,0,3,10,10,meio
@@ -7866,11 +7866,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,7,Paks,5,10,7,3,1,3,12,12,meio
 2020/21,7,Újpest,6,10,7,3,1,3,11,15,meio
 2020/21,7,Budafok,7,10,7,3,1,3,8,12,meio
-2020/21,7,Honvéd,8,8,7,2,2,3,14,13,meio
-2020/21,7,Zalaegerszeg,9,8,7,2,2,3,14,14,meio
-2020/21,7,Mezőkövesd,10,7,7,2,1,4,6,8,meio
-2020/21,7,Diósgyőr,11,7,7,2,1,4,9,13,rebaixamento
-2020/21,7,MTK,12,6,7,1,3,3,8,13,rebaixamento
+2020/21,7,Zalaegerszeg,8,8,7,2,2,3,14,14,meio
+2020/21,7,MTK,9,8,7,2,2,3,9,12,meio
+2020/21,7,Honvéd,10,7,7,2,1,4,13,14,meio
+2020/21,7,Mezőkövesd,11,7,7,2,1,4,6,8,rebaixamento
+2020/21,7,Diósgyőr,12,7,7,2,1,4,9,13,rebaixamento
 2020/21,8,Ferencváros,1,19,8,6,1,1,17,4,titulo
 2020/21,8,Videoton,2,15,8,4,3,1,21,12,meio
 2020/21,8,Kisvárda,3,13,8,4,1,3,12,13,meio
@@ -7879,30 +7879,30 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,8,Paks,6,11,8,3,2,3,12,12,meio
 2020/21,8,Diósgyőr,7,10,8,3,1,4,12,13,meio
 2020/21,8,Újpest,8,10,8,3,1,4,11,17,meio
-2020/21,8,Honvéd,9,9,8,2,3,3,14,13,meio
-2020/21,8,Zalaegerszeg,10,8,8,2,2,4,15,17,meio
-2020/21,8,Mezőkövesd,11,7,8,2,1,5,7,10,rebaixamento
-2020/21,8,MTK,12,7,8,1,4,3,9,14,rebaixamento
+2020/21,8,MTK,9,9,8,2,3,3,10,13,meio
+2020/21,8,Honvéd,10,8,8,2,2,4,13,14,meio
+2020/21,8,Zalaegerszeg,11,8,8,2,2,4,15,17,rebaixamento
+2020/21,8,Mezőkövesd,12,7,8,2,1,5,7,10,rebaixamento
 2020/21,9,Ferencváros,1,20,9,6,2,1,18,5,titulo
 2020/21,9,Videoton,2,16,9,4,4,1,22,13,meio
 2020/21,9,Kisvárda,3,16,9,5,1,3,13,13,meio
 2020/21,9,Paks,4,14,9,4,2,3,15,14,meio
 2020/21,9,Budafok,5,13,9,4,1,4,13,16,meio
-2020/21,9,Puskás Akadémia,6,12,9,4,0,5,11,15,meio
-2020/21,9,Zalaegerszeg,7,11,9,3,2,4,17,18,meio
-2020/21,9,Honvéd,8,10,9,2,4,3,15,14,meio
-2020/21,9,MTK,9,10,9,2,4,3,13,14,meio
-2020/21,9,Diósgyőr,10,10,9,3,1,5,12,14,meio
-2020/21,9,Újpest,11,10,9,3,1,5,11,21,rebaixamento
+2020/21,9,MTK,6,12,9,3,3,3,14,13,meio
+2020/21,9,Puskás Akadémia,7,12,9,4,0,5,11,15,meio
+2020/21,9,Zalaegerszeg,8,11,9,3,2,4,17,18,meio
+2020/21,9,Diósgyőr,9,10,9,3,1,5,12,14,meio
+2020/21,9,Újpest,10,10,9,3,1,5,11,21,meio
+2020/21,9,Honvéd,11,9,9,2,3,4,14,15,rebaixamento
 2020/21,9,Mezőkövesd,12,8,9,2,2,5,8,11,rebaixamento
 2020/21,10,Ferencváros,1,23,10,7,2,1,21,5,titulo
 2020/21,10,Kisvárda,2,19,10,6,1,3,15,14,meio
 2020/21,10,Paks,3,17,10,5,2,3,21,16,meio
 2020/21,10,Videoton,4,16,10,4,4,2,23,16,meio
-2020/21,10,Honvéd,5,13,10,3,4,3,17,15,meio
-2020/21,10,MTK,6,13,10,3,4,3,16,15,meio
-2020/21,10,Diósgyőr,7,13,10,4,1,5,15,14,meio
-2020/21,10,Budafok,8,13,10,4,1,5,14,18,meio
+2020/21,10,MTK,5,15,10,4,3,3,17,14,meio
+2020/21,10,Diósgyőr,6,13,10,4,1,5,15,14,meio
+2020/21,10,Budafok,7,13,10,4,1,5,14,18,meio
+2020/21,10,Honvéd,8,12,10,3,3,4,16,16,meio
 2020/21,10,Puskás Akadémia,9,12,10,4,0,6,13,21,meio
 2020/21,10,Zalaegerszeg,10,11,10,3,2,5,18,20,meio
 2020/21,10,Újpest,11,10,10,3,1,6,11,24,rebaixamento
@@ -7910,25 +7910,25 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,11,Ferencváros,1,26,11,8,2,1,22,5,titulo
 2020/21,11,Kisvárda,2,22,11,7,1,3,18,15,meio
 2020/21,11,Videoton,3,19,11,5,4,2,26,16,meio
-2020/21,11,Paks,4,17,11,5,2,4,22,19,meio
-2020/21,11,MTK,5,16,11,4,4,3,17,15,meio
+2020/21,11,MTK,4,18,11,5,3,3,18,14,meio
+2020/21,11,Paks,5,17,11,5,2,4,22,19,meio
 2020/21,11,Puskás Akadémia,6,15,11,5,0,6,16,21,meio
-2020/21,11,Honvéd,7,13,11,3,4,4,17,16,meio
-2020/21,11,Diósgyőr,8,13,11,4,1,6,15,17,meio
-2020/21,11,Budafok,9,13,11,4,1,6,14,21,meio
-2020/21,11,Újpest,10,13,11,4,1,6,14,26,meio
+2020/21,11,Diósgyőr,7,13,11,4,1,6,15,17,meio
+2020/21,11,Budafok,8,13,11,4,1,6,14,21,meio
+2020/21,11,Újpest,9,13,11,4,1,6,14,26,meio
+2020/21,11,Honvéd,10,12,11,3,3,5,16,17,meio
 2020/21,11,Zalaegerszeg,11,11,11,3,2,6,20,23,rebaixamento
 2020/21,11,Mezőkövesd,12,8,11,2,2,7,8,15,rebaixamento
 2020/21,12,Ferencváros,1,29,12,9,2,1,24,5,titulo
 2020/21,12,Kisvárda,2,23,12,7,2,3,18,15,meio
 2020/21,12,Videoton,3,22,12,6,4,2,28,16,meio
 2020/21,12,Paks,4,18,12,5,3,4,23,20,meio
-2020/21,12,Puskás Akadémia,5,18,12,6,0,6,17,21,meio
-2020/21,12,MTK,6,16,12,4,4,4,17,17,meio
+2020/21,12,MTK,5,18,12,5,3,4,18,16,meio
+2020/21,12,Puskás Akadémia,6,18,12,6,0,6,17,21,meio
 2020/21,12,Budafok,7,14,12,4,2,6,14,21,meio
 2020/21,12,Újpest,8,14,12,4,2,6,15,27,meio
-2020/21,12,Honvéd,9,13,12,3,4,5,17,17,meio
-2020/21,12,Diósgyőr,10,13,12,4,1,7,16,19,meio
+2020/21,12,Diósgyőr,9,13,12,4,1,7,16,19,meio
+2020/21,12,Honvéd,10,12,12,3,3,6,16,18,meio
 2020/21,12,Zalaegerszeg,11,11,12,3,2,7,20,25,rebaixamento
 2020/21,12,Mezőkövesd,12,11,12,3,2,7,10,16,rebaixamento
 2020/21,13,Ferencváros,1,32,13,10,2,1,27,6,titulo
@@ -7956,9 +7956,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,14,Mezőkövesd,11,14,14,4,2,8,14,22,rebaixamento
 2020/21,14,Diósgyőr,12,13,14,4,1,9,17,23,rebaixamento
 2020/21,15,Ferencváros,1,38,15,12,2,1,32,7,titulo
-2020/21,15,Kisvárda,2,26,15,7,5,3,19,16,meio
-2020/21,15,Videoton,3,25,15,7,4,4,32,19,meio
-2020/21,15,Puskás Akadémia,4,25,15,8,1,6,20,22,meio
+2020/21,15,Videoton,2,26,15,7,5,3,33,19,meio
+2020/21,15,Kisvárda,3,26,15,7,5,3,19,16,meio
+2020/21,15,Puskás Akadémia,4,23,15,7,2,6,20,23,meio
 2020/21,15,MTK,5,22,15,6,4,5,21,20,meio
 2020/21,15,Paks,6,21,15,6,3,6,28,27,meio
 2020/21,15,Honvéd,7,17,15,4,5,6,23,21,meio
@@ -7968,10 +7968,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,15,Budafok,11,15,15,4,3,8,16,27,rebaixamento
 2020/21,15,Diósgyőr,12,13,15,4,1,10,18,28,rebaixamento
 2020/21,16,Ferencváros,1,41,16,13,2,1,34,8,titulo
-2020/21,16,Videoton,2,28,16,8,4,4,35,19,meio
+2020/21,16,Videoton,2,29,16,8,5,3,36,19,meio
 2020/21,16,Kisvárda,3,26,16,7,5,4,19,19,meio
 2020/21,16,MTK,4,25,16,7,4,5,24,21,meio
-2020/21,16,Puskás Akadémia,5,25,16,8,1,7,20,23,meio
+2020/21,16,Puskás Akadémia,5,23,16,7,2,7,20,24,meio
 2020/21,16,Paks,6,21,16,6,3,7,29,30,meio
 2020/21,16,Zalaegerszeg,7,20,16,6,2,8,28,28,meio
 2020/21,16,Mezőkövesd,8,20,16,6,2,8,16,22,meio
@@ -7980,11 +7980,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,16,Budafok,11,15,16,4,3,9,17,29,rebaixamento
 2020/21,16,Diósgyőr,12,13,16,4,1,11,19,31,rebaixamento
 2020/21,17,Ferencváros,1,42,17,13,3,1,35,9,titulo
-2020/21,17,Videoton,2,31,17,9,4,4,40,19,meio
+2020/21,17,Videoton,2,32,17,9,5,3,41,19,meio
 2020/21,17,Kisvárda,3,27,17,7,6,4,19,19,meio
 2020/21,17,MTK,4,26,17,7,5,5,26,23,meio
-2020/21,17,Puskás Akadémia,5,26,17,8,2,7,21,24,meio
-2020/21,17,Paks,6,24,17,7,3,7,31,31,meio
+2020/21,17,Paks,5,24,17,7,3,7,31,31,meio
+2020/21,17,Puskás Akadémia,6,24,17,7,3,7,21,25,meio
 2020/21,17,Zalaegerszeg,7,21,17,6,3,8,30,30,meio
 2020/21,17,Mezőkövesd,8,21,17,6,3,8,16,22,meio
 2020/21,17,Újpest,9,19,17,5,4,8,20,37,meio
@@ -7992,9 +7992,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,17,Budafok,11,16,17,4,4,9,19,31,rebaixamento
 2020/21,17,Diósgyőr,12,13,17,4,1,12,20,33,rebaixamento
 2020/21,18,Ferencváros,1,43,18,13,4,1,36,10,titulo
-2020/21,18,Videoton,2,31,18,9,4,5,41,21,meio
-2020/21,18,Puskás Akadémia,3,29,18,9,2,7,22,24,meio
-2020/21,18,Kisvárda,4,28,18,7,7,4,20,20,meio
+2020/21,18,Videoton,2,32,18,9,5,4,42,21,meio
+2020/21,18,Kisvárda,3,28,18,7,7,4,20,20,meio
+2020/21,18,Puskás Akadémia,4,27,18,8,3,7,22,25,meio
 2020/21,18,MTK,5,26,18,7,5,6,26,24,meio
 2020/21,18,Paks,6,25,18,7,4,7,35,35,meio
 2020/21,18,Mezőkövesd,7,24,18,7,3,8,19,24,meio
@@ -8004,8 +8004,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,18,Budafok,11,17,18,4,5,9,20,32,rebaixamento
 2020/21,18,Diósgyőr,12,14,18,4,2,12,21,34,rebaixamento
 2020/21,19,Ferencváros,1,46,19,14,4,1,40,10,titulo
-2020/21,19,Videoton,2,32,19,9,5,5,41,21,meio
-2020/21,19,Puskás Akadémia,3,32,19,10,2,7,24,24,meio
+2020/21,19,Videoton,2,33,19,9,6,4,42,21,meio
+2020/21,19,Puskás Akadémia,3,30,19,9,3,7,24,25,meio
 2020/21,19,MTK,4,29,19,8,5,6,28,24,meio
 2020/21,19,Kisvárda,5,28,19,7,7,5,20,22,meio
 2020/21,19,Paks,6,26,19,7,5,7,36,36,meio
@@ -8016,8 +8016,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,19,Újpest,11,19,19,5,4,10,22,44,rebaixamento
 2020/21,19,Diósgyőr,12,14,19,4,2,13,21,36,rebaixamento
 2020/21,20,Ferencváros,1,49,20,15,4,1,42,10,titulo
-2020/21,20,Puskás Akadémia,2,35,20,11,2,7,26,25,meio
-2020/21,20,Videoton,3,32,20,9,5,6,41,23,meio
+2020/21,20,Videoton,2,33,20,9,6,5,42,23,meio
+2020/21,20,Puskás Akadémia,3,33,20,10,3,7,26,26,meio
 2020/21,20,Paks,4,29,20,8,5,7,40,37,meio
 2020/21,20,MTK,5,29,20,8,5,7,29,27,meio
 2020/21,20,Mezőkövesd,6,28,20,8,4,8,21,25,meio
@@ -8028,8 +8028,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,20,Budafok,11,20,20,5,5,10,24,37,rebaixamento
 2020/21,20,Diósgyőr,12,17,20,5,2,13,23,36,rebaixamento
 2020/21,21,Ferencváros,1,50,21,15,5,1,44,12,titulo
-2020/21,21,Puskás Akadémia,2,38,21,12,2,7,29,27,meio
-2020/21,21,Videoton,3,32,21,9,5,7,42,25,meio
+2020/21,21,Puskás Akadémia,2,36,21,11,3,7,29,28,meio
+2020/21,21,Videoton,3,33,21,9,6,6,43,25,meio
 2020/21,21,MTK,4,32,21,9,5,7,31,28,meio
 2020/21,21,Kisvárda,5,31,21,8,7,6,22,25,meio
 2020/21,21,Paks,6,29,21,8,5,8,42,40,meio
@@ -8040,9 +8040,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,21,Zalaegerszeg,11,22,21,6,4,11,37,41,rebaixamento
 2020/21,21,Diósgyőr,12,17,21,5,2,14,23,37,rebaixamento
 2020/21,22,Ferencváros,1,53,22,16,5,1,45,12,titulo
-2020/21,22,Puskás Akadémia,2,41,22,13,2,7,32,27,meio
-2020/21,22,MTK,3,33,22,9,6,7,31,28,meio
-2020/21,22,Videoton,4,32,22,9,5,8,43,28,meio
+2020/21,22,Puskás Akadémia,2,39,22,12,3,7,32,28,meio
+2020/21,22,Videoton,3,33,22,9,6,7,44,28,meio
+2020/21,22,MTK,4,33,22,9,6,7,31,28,meio
 2020/21,22,Paks,5,32,22,9,5,8,45,40,meio
 2020/21,22,Kisvárda,6,31,22,8,7,7,22,28,meio
 2020/21,22,Mezőkövesd,7,30,22,8,6,8,23,27,meio
@@ -8052,8 +8052,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,22,Honvéd,11,22,22,5,7,10,32,33,rebaixamento
 2020/21,22,Diósgyőr,12,20,22,6,2,14,26,38,rebaixamento
 2020/21,23,Ferencváros,1,54,23,16,6,1,47,14,titulo
-2020/21,23,Puskás Akadémia,2,41,23,13,2,8,33,29,meio
-2020/21,23,Videoton,3,35,23,10,5,8,45,28,meio
+2020/21,23,Puskás Akadémia,2,39,23,12,3,8,33,30,meio
+2020/21,23,Videoton,3,36,23,10,6,7,46,28,meio
 2020/21,23,MTK,4,34,23,9,7,7,33,30,meio
 2020/21,23,Paks,5,32,23,9,5,9,46,43,meio
 2020/21,23,Mezőkövesd,6,31,23,8,7,8,25,29,meio
@@ -8064,8 +8064,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,23,Zalaegerszeg,11,25,23,7,4,12,40,43,rebaixamento
 2020/21,23,Diósgyőr,12,21,23,6,3,14,28,40,rebaixamento
 2020/21,24,Ferencváros,1,57,24,17,6,1,48,14,titulo
-2020/21,24,Puskás Akadémia,2,44,24,14,2,8,34,29,meio
-2020/21,24,Videoton,3,36,24,10,6,8,47,30,meio
+2020/21,24,Puskás Akadémia,2,42,24,13,3,8,34,30,meio
+2020/21,24,Videoton,3,37,24,10,7,7,48,30,meio
 2020/21,24,MTK,4,34,24,9,7,8,35,33,meio
 2020/21,24,Mezőkövesd,5,34,24,9,7,8,27,29,meio
 2020/21,24,Paks,6,33,24,9,6,9,48,45,meio
@@ -8076,8 +8076,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2020/21,24,Zalaegerszeg,11,25,24,7,4,13,40,45,rebaixamento
 2020/21,24,Diósgyőr,12,21,24,6,3,15,28,41,rebaixamento
 2020/21,25,Ferencváros,1,58,25,17,7,1,50,16,titulo
-2020/21,25,Puskás Akadémia,2,47,25,15,2,8,36,30,meio
-2020/21,25,Videoton,3,39,25,11,6,8,49,31,meio
+2020/21,25,Puskás Akadémia,2,45,25,14,3,8,36,31,meio
+2020/21,25,Videoton,3,40,25,11,7,7,50,31,meio
 2020/21,25,MTK,4,35,25,9,8,8,35,33,meio
 2020/21,25,Mezőkövesd,5,35,25,9,8,8,29,31,meio
 2020/21,25,Paks,6,34,25,9,7,9,50,47,meio
@@ -9067,10 +9067,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,8,Debrecen,6,12,8,4,0,4,13,12,meio
 2023/24,8,Puskás Akadémia,7,12,8,3,3,2,13,14,meio
 2023/24,8,Kecskemét,8,9,8,3,0,5,9,11,meio
-2023/24,8,Videoton,9,8,8,2,2,4,13,16,meio
+2023/24,8,Videoton,9,8,8,2,2,4,14,16,meio
 2023/24,8,Zalaegerszeg,10,5,8,1,2,5,10,19,meio
-2023/24,8,Kisvárda,11,4,8,1,1,6,7,15,rebaixamento
-2023/24,8,Mezőkövesd,12,4,8,1,1,6,8,17,rebaixamento
+2023/24,8,Mezőkövesd,11,4,8,1,1,6,8,17,rebaixamento
+2023/24,8,Kisvárda,12,4,8,1,1,6,7,16,rebaixamento
 2023/24,9,Ferencváros,1,22,9,7,1,1,30,11,titulo
 2023/24,9,Paks,2,18,9,5,3,1,15,10,meio
 2023/24,9,Újpest,3,17,9,5,2,2,15,14,meio
@@ -9078,11 +9078,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,9,Puskás Akadémia,5,15,9,4,3,2,14,14,meio
 2023/24,9,MTK,6,14,9,4,2,3,11,14,meio
 2023/24,9,Debrecen,7,13,9,4,1,4,15,14,meio
-2023/24,9,Videoton,8,11,9,3,2,4,16,16,meio
+2023/24,9,Videoton,8,11,9,3,2,4,17,16,meio
 2023/24,9,Kecskemét,9,10,9,3,1,5,10,12,meio
 2023/24,9,Zalaegerszeg,10,8,9,2,2,5,12,20,meio
-2023/24,9,Kisvárda,11,4,9,1,1,7,7,16,rebaixamento
-2023/24,9,Mezőkövesd,12,4,9,1,1,7,9,19,rebaixamento
+2023/24,9,Mezőkövesd,11,4,9,1,1,7,9,19,rebaixamento
+2023/24,9,Kisvárda,12,4,9,1,1,7,7,17,rebaixamento
 2023/24,10,Ferencváros,1,25,10,8,1,1,32,12,titulo
 2023/24,10,Paks,2,21,10,6,3,1,20,12,meio
 2023/24,10,Újpest,3,20,10,6,2,2,20,17,meio
@@ -9090,10 +9090,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,10,Diósgyőr,5,16,10,5,1,4,18,13,meio
 2023/24,10,Debrecen,6,16,10,5,1,4,18,15,meio
 2023/24,10,MTK,7,14,10,4,2,4,11,19,meio
-2023/24,10,Videoton,8,11,10,3,2,5,17,19,meio
+2023/24,10,Videoton,8,11,10,3,2,5,18,19,meio
 2023/24,10,Kecskemét,9,10,10,3,1,6,13,17,meio
 2023/24,10,Zalaegerszeg,10,8,10,2,2,6,14,25,meio
-2023/24,10,Kisvárda,11,7,10,2,1,7,9,17,rebaixamento
+2023/24,10,Kisvárda,11,7,10,2,1,7,9,18,rebaixamento
 2023/24,10,Mezőkövesd,12,4,10,1,1,8,10,21,rebaixamento
 2023/24,11,Ferencváros,1,28,11,9,1,1,35,12,titulo
 2023/24,11,Paks,2,24,11,7,3,1,23,13,meio
@@ -9101,28 +9101,28 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,11,Puskás Akadémia,4,19,11,5,4,2,20,15,meio
 2023/24,11,Debrecen,5,17,11,5,2,4,19,16,meio
 2023/24,11,Diósgyőr,6,16,11,5,1,5,18,17,meio
-2023/24,11,Videoton,7,14,11,4,2,5,21,19,meio
+2023/24,11,Videoton,7,14,11,4,2,5,22,19,meio
 2023/24,11,MTK,8,14,11,4,2,5,11,20,meio
 2023/24,11,Kecskemét,9,13,11,4,1,6,16,18,meio
 2023/24,11,Zalaegerszeg,10,8,11,2,2,7,15,28,meio
 2023/24,11,Mezőkövesd,11,7,11,2,1,8,11,21,rebaixamento
-2023/24,11,Kisvárda,12,7,11,2,1,8,10,20,rebaixamento
+2023/24,11,Kisvárda,12,7,11,2,1,8,10,21,rebaixamento
 2023/24,12,Ferencváros,1,28,12,9,1,2,36,14,titulo
 2023/24,12,Paks,2,25,12,7,4,1,23,13,meio
 2023/24,12,Puskás Akadémia,3,20,12,5,5,2,20,15,meio
 2023/24,12,Újpest,4,20,12,6,2,4,21,22,meio
-2023/24,12,Videoton,5,17,12,5,2,5,23,20,meio
+2023/24,12,Videoton,5,17,12,5,2,5,24,20,meio
 2023/24,12,Debrecen,6,17,12,5,2,5,20,18,meio
 2023/24,12,Diósgyőr,7,17,12,5,2,5,18,17,meio
 2023/24,12,Kecskemét,8,16,12,5,1,6,18,19,meio
 2023/24,12,MTK,9,15,12,4,3,5,11,20,meio
 2023/24,12,Zalaegerszeg,10,11,12,3,2,7,16,28,meio
 2023/24,12,Mezőkövesd,11,10,12,3,1,8,13,22,rebaixamento
-2023/24,12,Kisvárda,12,7,12,2,1,9,10,21,rebaixamento
+2023/24,12,Kisvárda,12,7,12,2,1,9,10,22,rebaixamento
 2023/24,13,Ferencváros,1,28,13,9,1,3,36,15,titulo
 2023/24,13,Paks,2,25,13,7,4,2,23,14,meio
 2023/24,13,Puskás Akadémia,3,23,13,6,5,2,22,16,meio
-2023/24,13,Videoton,4,20,13,6,2,5,24,20,meio
+2023/24,13,Videoton,4,20,13,6,2,5,25,20,meio
 2023/24,13,Debrecen,5,20,13,6,2,5,21,18,meio
 2023/24,13,Diósgyőr,6,20,13,6,2,5,20,17,meio
 2023/24,13,Újpest,7,20,13,6,2,5,22,24,meio
@@ -9130,22 +9130,22 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,13,MTK,9,18,13,5,3,5,13,20,meio
 2023/24,13,Zalaegerszeg,10,11,13,3,2,8,16,30,meio
 2023/24,13,Mezőkövesd,11,10,13,3,1,9,13,24,rebaixamento
-2023/24,13,Kisvárda,12,7,13,2,1,10,11,23,rebaixamento
+2023/24,13,Kisvárda,12,7,13,2,1,10,11,24,rebaixamento
 2023/24,14,Ferencváros,1,29,14,9,2,3,37,16,titulo
 2023/24,14,Paks,2,28,14,8,4,2,27,15,meio
 2023/24,14,Puskás Akadémia,3,24,14,6,6,2,23,17,meio
 2023/24,14,Debrecen,4,23,14,7,2,5,23,19,meio
-2023/24,14,Videoton,5,21,14,6,3,5,27,23,meio
+2023/24,14,Videoton,5,21,14,6,3,5,28,23,meio
 2023/24,14,Kecskemét,6,20,14,6,2,6,23,23,meio
 2023/24,14,Diósgyőr,7,20,14,6,2,6,21,21,meio
 2023/24,14,Újpest,8,20,14,6,2,6,22,28,meio
 2023/24,14,MTK,9,18,14,5,3,6,14,23,meio
 2023/24,14,Mezőkövesd,10,13,14,4,1,9,17,24,meio
 2023/24,14,Zalaegerszeg,11,11,14,3,2,9,17,32,rebaixamento
-2023/24,14,Kisvárda,12,10,14,3,1,10,14,24,rebaixamento
+2023/24,14,Kisvárda,12,10,14,3,1,10,14,25,rebaixamento
 2023/24,15,Paks,1,31,15,9,4,2,29,16,titulo
 2023/24,15,Ferencváros,2,30,15,9,3,3,37,16,meio
-2023/24,15,Videoton,3,24,15,7,3,5,30,24,meio
+2023/24,15,Videoton,3,24,15,7,3,5,31,24,meio
 2023/24,15,Puskás Akadémia,4,24,15,6,6,3,24,20,meio
 2023/24,15,Debrecen,5,24,15,7,3,5,23,19,meio
 2023/24,15,MTK,6,21,15,6,3,6,16,24,meio
@@ -9154,10 +9154,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,15,Újpest,9,20,15,6,2,7,23,30,meio
 2023/24,15,Mezőkövesd,10,14,15,4,2,9,17,24,meio
 2023/24,15,Zalaegerszeg,11,14,15,4,2,9,20,32,rebaixamento
-2023/24,15,Kisvárda,12,11,15,3,2,10,14,24,rebaixamento
+2023/24,15,Kisvárda,12,11,15,3,2,10,14,25,rebaixamento
 2023/24,16,Paks,1,34,16,10,4,2,32,18,titulo
 2023/24,16,Ferencváros,2,30,16,9,3,4,39,19,meio
-2023/24,16,Videoton,3,27,16,8,3,5,32,24,meio
+2023/24,16,Videoton,3,27,16,8,3,5,33,24,meio
 2023/24,16,Puskás Akadémia,4,27,16,7,6,3,27,20,meio
 2023/24,16,Debrecen,5,24,16,7,3,6,24,21,meio
 2023/24,16,MTK,6,24,16,7,3,6,18,25,meio
@@ -9166,10 +9166,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,16,Kecskemét,9,20,16,6,2,8,24,28,meio
 2023/24,16,Zalaegerszeg,10,15,16,4,3,9,21,33,meio
 2023/24,16,Mezőkövesd,11,14,16,4,2,10,17,26,rebaixamento
-2023/24,16,Kisvárda,12,11,16,3,2,11,15,26,rebaixamento
+2023/24,16,Kisvárda,12,11,16,3,2,11,15,27,rebaixamento
 2023/24,17,Paks,1,34,17,10,4,3,32,21,titulo
 2023/24,17,Ferencváros,2,33,17,10,3,4,42,19,meio
-2023/24,17,Videoton,3,30,17,9,3,5,35,24,meio
+2023/24,17,Videoton,3,30,17,9,3,5,36,24,meio
 2023/24,17,Puskás Akadémia,4,28,17,7,7,3,27,20,meio
 2023/24,17,Debrecen,5,25,17,7,4,6,25,22,meio
 2023/24,17,MTK,6,25,17,7,4,6,21,28,meio
@@ -9178,10 +9178,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,17,Újpest,9,21,17,6,3,8,24,35,meio
 2023/24,17,Mezőkövesd,10,15,17,4,3,10,17,26,meio
 2023/24,17,Zalaegerszeg,11,15,17,4,3,10,21,36,rebaixamento
-2023/24,17,Kisvárda,12,14,17,4,2,11,19,26,rebaixamento
+2023/24,17,Kisvárda,12,14,17,4,2,11,19,27,rebaixamento
 2023/24,18,Paks,1,37,18,11,4,3,34,22,titulo
 2023/24,18,Ferencváros,2,36,18,11,3,4,45,20,meio
-2023/24,18,Videoton,3,30,18,9,3,6,36,27,meio
+2023/24,18,Videoton,3,30,18,9,3,6,37,27,meio
 2023/24,18,Puskás Akadémia,4,28,18,7,7,4,28,22,meio
 2023/24,18,MTK,5,28,18,8,4,6,24,28,meio
 2023/24,18,Debrecen,6,26,18,7,5,6,27,24,meio
@@ -9190,7 +9190,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,18,Újpest,9,21,18,6,3,9,24,38,meio
 2023/24,18,Zalaegerszeg,10,18,18,5,3,10,24,37,meio
 2023/24,18,Mezőkövesd,11,15,18,4,3,11,17,29,rebaixamento
-2023/24,18,Kisvárda,12,14,18,4,2,12,20,29,rebaixamento
+2023/24,18,Kisvárda,12,14,18,4,2,12,20,30,rebaixamento
 2023/24,19,Paks,1,40,19,12,4,3,35,22,titulo
 2023/24,19,Ferencváros,2,39,19,12,3,4,50,21,meio
 2023/24,19,Videoton,3,33,19,10,3,6,39,28,meio
@@ -9808,42 +9808,42 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2025/26,4,Ferencváros,3,7,4,2,1,1,9,4,meio
 2025/26,4,Debrecen,4,7,4,2,1,1,7,6,meio
 2025/26,4,Kisvárda,5,7,4,2,1,1,5,7,meio
-2025/26,4,Győri ETO,6,6,4,1,3,0,8,5,meio
-2025/26,4,MTK,7,4,4,1,1,2,6,5,meio
-2025/26,4,Zalaegerszeg,8,4,4,0,4,0,8,8,meio
-2025/26,4,Újpest,9,4,4,1,1,2,5,5,meio
+2025/26,4,Győri ETO,6,6,4,1,3,0,12,7,meio
+2025/26,4,Zalaegerszeg,7,4,4,0,4,0,8,8,meio
+2025/26,4,Újpest,8,4,4,1,1,2,5,5,meio
+2025/26,4,MTK,9,4,4,1,1,2,8,9,meio
 2025/26,4,Nyíregyháza,10,4,4,1,1,2,6,9,meio
 2025/26,4,Diósgyőr,11,2,4,0,2,2,5,12,rebaixamento
 2025/26,4,Kazincbarcika,12,1,4,0,1,3,4,9,rebaixamento
 2025/26,5,Paks,1,11,5,3,2,0,15,9,titulo
 2025/26,5,Ferencváros,2,10,5,3,1,1,10,4,meio
 2025/26,5,Debrecen,3,10,5,3,1,1,10,7,meio
-2025/26,5,Győri ETO,4,9,5,2,3,0,11,6,meio
+2025/26,5,Győri ETO,4,9,5,2,3,0,15,8,meio
 2025/26,5,Puskás Akadémia,5,9,5,3,0,2,9,9,meio
 2025/26,5,Újpest,6,7,5,2,1,2,9,6,meio
 2025/26,5,Kisvárda,7,7,5,2,1,2,5,8,meio
 2025/26,5,Diósgyőr,8,5,5,1,2,2,9,13,meio
-2025/26,5,MTK,9,4,5,1,1,3,8,8,meio
+2025/26,5,MTK,9,4,5,1,1,3,10,12,meio
 2025/26,5,Zalaegerszeg,10,4,5,0,4,1,9,12,meio
 2025/26,5,Nyíregyháza,11,4,5,1,1,3,7,13,rebaixamento
 2025/26,5,Kazincbarcika,12,1,5,0,1,4,5,12,rebaixamento
 2025/26,6,Paks,1,14,6,4,2,0,18,9,titulo
 2025/26,6,Ferencváros,2,13,6,4,1,1,13,4,meio
-2025/26,6,Győri ETO,3,12,6,3,3,0,12,6,meio
+2025/26,6,Győri ETO,3,12,6,3,3,0,16,8,meio
 2025/26,6,Debrecen,4,10,6,3,1,2,10,10,meio
 2025/26,6,Puskás Akadémia,5,10,6,3,1,2,10,10,meio
 2025/26,6,Kisvárda,6,10,6,3,1,2,7,9,meio
 2025/26,6,Újpest,7,7,6,2,1,3,10,8,meio
-2025/26,6,MTK,8,7,6,2,1,3,10,9,meio
+2025/26,6,MTK,8,7,6,2,1,3,12,13,meio
 2025/26,6,Diósgyőr,9,6,6,1,3,2,10,14,meio
 2025/26,6,Zalaegerszeg,10,4,6,0,4,2,10,14,meio
 2025/26,6,Nyíregyháza,11,4,6,1,1,4,7,14,rebaixamento
 2025/26,6,Kazincbarcika,12,1,6,0,1,5,5,15,rebaixamento
-2025/26,7,Paks,1,15,7,4,3,0,19,10,titulo
-2025/26,7,Győri ETO,2,15,7,4,3,0,14,6,meio
+2025/26,7,Győri ETO,1,15,7,4,3,0,18,8,titulo
+2025/26,7,Paks,2,15,7,4,3,0,19,10,meio
 2025/26,7,Ferencváros,3,14,7,4,2,1,15,6,meio
 2025/26,7,Debrecen,4,13,7,4,1,2,11,10,meio
-2025/26,7,MTK,5,10,7,3,1,3,11,9,meio
+2025/26,7,MTK,5,10,7,3,1,3,13,13,meio
 2025/26,7,Puskás Akadémia,6,10,7,3,1,3,10,12,meio
 2025/26,7,Kisvárda,7,10,7,3,1,3,7,10,meio
 2025/26,7,Újpest,8,7,7,2,1,4,10,10,meio
@@ -9853,9 +9853,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2025/26,7,Kazincbarcika,12,4,7,1,1,5,7,15,rebaixamento
 2025/26,8,Paks,1,18,8,5,3,0,22,12,titulo
 2025/26,8,Ferencváros,2,17,8,5,2,1,17,6,meio
-2025/26,8,Győri ETO,3,15,8,4,3,1,14,8,meio
+2025/26,8,Győri ETO,3,15,8,4,3,1,18,10,meio
 2025/26,8,Debrecen,4,14,8,4,2,2,11,10,meio
-2025/26,8,MTK,5,13,8,4,1,3,15,9,meio
+2025/26,8,MTK,5,13,8,4,1,3,17,13,meio
 2025/26,8,Puskás Akadémia,6,10,8,3,1,4,12,15,meio
 2025/26,8,Kisvárda,7,10,8,3,1,4,7,14,meio
 2025/26,8,Újpest,8,8,8,2,2,4,12,12,meio
@@ -9865,9 +9865,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2025/26,8,Kazincbarcika,12,4,8,1,1,6,7,20,rebaixamento
 2025/26,9,Paks,1,19,9,5,4,0,24,14,titulo
 2025/26,9,Ferencváros,2,18,9,5,3,1,19,8,meio
-2025/26,9,Győri ETO,3,16,9,4,4,1,15,9,meio
+2025/26,9,Győri ETO,3,16,9,4,4,1,19,11,meio
 2025/26,9,Debrecen,4,15,9,4,3,2,12,11,meio
-2025/26,9,MTK,5,13,9,4,1,4,16,12,meio
+2025/26,9,MTK,5,13,9,4,1,4,18,16,meio
 2025/26,9,Kisvárda,6,13,9,4,1,4,8,14,meio
 2025/26,9,Puskás Akadémia,7,11,9,3,2,4,12,15,meio
 2025/26,9,Újpest,8,9,9,2,3,4,12,12,meio
@@ -9877,8 +9877,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2025/26,9,Kazincbarcika,12,7,9,2,1,6,10,21,rebaixamento
 2025/26,10,Paks,1,20,10,5,5,0,25,15,titulo
 2025/26,10,Ferencváros,2,19,10,5,4,1,20,9,meio
-2025/26,10,Győri ETO,3,19,10,5,4,1,18,10,meio
-2025/26,10,MTK,4,16,10,5,1,4,21,13,meio
+2025/26,10,Győri ETO,3,19,10,5,4,1,22,12,meio
+2025/26,10,MTK,4,16,10,5,1,4,23,17,meio
 2025/26,10,Debrecen,5,16,10,4,4,2,13,12,meio
 2025/26,10,Kisvárda,6,16,10,5,1,4,9,14,meio
 2025/26,10,Puskás Akadémia,7,14,10,4,2,4,13,15,meio
@@ -9889,10 +9889,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2025/26,10,Kazincbarcika,12,7,10,2,1,7,10,22,rebaixamento
 2025/26,11,Paks,1,20,11,5,5,1,26,17,titulo
 2025/26,11,Ferencváros,2,19,11,5,4,2,21,11,meio
-2025/26,11,Győri ETO,3,19,11,5,4,2,20,13,meio
+2025/26,11,Győri ETO,3,19,11,5,4,2,24,15,meio
 2025/26,11,Debrecen,4,19,11,5,4,2,18,14,meio
 2025/26,11,Kisvárda,5,19,11,6,1,4,12,16,meio
-2025/26,11,MTK,6,17,11,5,2,4,22,14,meio
+2025/26,11,MTK,6,17,11,5,2,4,24,18,meio
 2025/26,11,Puskás Akadémia,7,15,11,4,3,4,14,16,meio
 2025/26,11,Diósgyőr,8,11,11,2,5,4,15,21,meio
 2025/26,11,Zalaegerszeg,9,10,11,2,4,5,18,20,meio
@@ -9902,10 +9902,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2025/26,12,Ferencváros,1,22,12,6,4,2,25,12,titulo
 2025/26,12,Debrecen,2,22,12,6,4,2,20,15,meio
 2025/26,12,Paks,3,21,12,5,6,1,26,17,meio
-2025/26,12,Győri ETO,4,20,12,5,5,2,20,13,meio
+2025/26,12,Győri ETO,4,20,12,5,5,2,24,15,meio
 2025/26,12,Kisvárda,5,20,12,6,2,4,12,16,meio
 2025/26,12,Puskás Akadémia,6,18,12,5,3,4,17,17,meio
-2025/26,12,MTK,7,17,12,5,2,5,23,18,meio
+2025/26,12,MTK,7,17,12,5,2,5,25,22,meio
 2025/26,12,Újpest,8,13,12,3,4,5,18,19,meio
 2025/26,12,Diósgyőr,9,11,12,2,5,5,16,24,meio
 2025/26,12,Zalaegerszeg,10,10,12,2,4,6,19,22,meio
@@ -9913,9 +9913,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2025/26,12,Kazincbarcika,12,10,12,3,1,8,12,25,rebaixamento
 2025/26,13,Ferencváros,1,25,13,7,4,2,28,13,titulo
 2025/26,13,Paks,2,24,13,6,6,1,31,20,meio
-2025/26,13,Győri ETO,3,23,13,6,5,2,23,13,meio
+2025/26,13,Győri ETO,3,23,13,6,5,2,27,15,meio
 2025/26,13,Debrecen,4,22,13,6,4,3,20,18,meio
-2025/26,13,MTK,5,20,13,6,2,5,26,18,meio
+2025/26,13,MTK,5,20,13,6,2,5,28,22,meio
 2025/26,13,Kisvárda,6,20,13,6,2,5,15,21,meio
 2025/26,13,Puskás Akadémia,7,19,13,5,4,4,18,18,meio
 2025/26,13,Zalaegerszeg,8,13,13,3,4,6,21,22,meio
@@ -9926,9 +9926,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2025/26,14,Ferencváros,1,25,14,7,4,3,29,16,titulo
 2025/26,14,Debrecen,2,25,14,7,4,3,22,19,meio
 2025/26,14,Paks,3,24,14,6,6,2,32,23,meio
-2025/26,14,Győri ETO,4,23,14,6,5,3,23,14,meio
+2025/26,14,Győri ETO,4,23,14,6,5,3,27,16,meio
 2025/26,14,Puskás Akadémia,5,22,14,6,4,4,20,18,meio
-2025/26,14,MTK,6,20,14,6,2,6,26,22,meio
+2025/26,14,MTK,6,20,14,6,2,6,28,26,meio
 2025/26,14,Kisvárda,7,20,14,6,2,6,15,23,meio
 2025/26,14,Zalaegerszeg,8,16,14,4,4,6,22,22,meio
 2025/26,14,Újpest,9,16,14,4,4,6,21,23,meio

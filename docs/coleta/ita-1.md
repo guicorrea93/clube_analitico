@@ -4,7 +4,7 @@ Gerado por `python coleta/ita-1/importar.py`. Pacote em `data/coleta/ita-1/pacot
 
 **Edições:** 124: as 29 de antes da Serie A (1898 a 1928/29, com grupos regionais e finais; em 1921/22 dois campeonatos, FIGC e CCI) e a Serie A de 1929/30 a 2025/26 (1945/46 foi a Divisione Nazionale). Sem 1915/16 a 1918/19 (Primeira Guerra) e 1943/44 e 1944/45 (Segunda Guerra).
 
-**Total:** 34787 jogos, 94442 gols, 24598 gols com autor (ESPN; na era antiga, as fichas da Wikipédia it), 43962 cartões, 191 clubes.
+**Total:** 34785 jogos, 94435 gols, 24598 gols com autor (ESPN; na era antiga, as fichas da Wikipédia it), 43962 cartões, 191 clubes.
 
 **Era antiga (1898 a 1928/29):** Wikipédia em italiano, artigo de cada edição — classificação de cada grupo, Calendario (jogos com data e rodada) ou Tabellone (sem data) e fichas das finais (estádio, público, árbitro, gols). Campeão pelo albo d'oro oficial (1915 dado ao Genoa depois da guerra; 1927 revogado do Torino). Ver `coleta/ita-1/antigo.py`.
 
@@ -43,7 +43,7 @@ Gerado por `python coleta/ita-1/importar.py`. Pacote em `data/coleta/ita-1/pacot
 | 1919/20 | Wikipédia it | 75 | 448 (0) | 1639 | 3 | 12 / 4 | Inter de Milão | — |
 | 1920/21 | Wikipédia it | 88 | 525 (0) | 1873 | 1 | 16 / 10 | Pro Vercelli | — |
 | 1921/22 (FIGC) | Wikipédia it | 46 | 220 (0) | 651 | 0 | 12 / 2 | Novese | — |
-| 1921/22 (CCI) | Wikipédia it | 58 | 448 (0) | 1489 | 0 | 5 / 4 | Pro Vercelli | — |
+| 1921/22 (CCI) | Wikipédia it | 58 | 446 (0) | 1482 | 0 | 6 / 3 | Pro Vercelli | — |
 | 1922/23 | Wikipédia it | 56 | 503 (0) | 1495 | 0 | 4 / 6 | Genoa | — |
 | 1923/24 | Wikipédia it | 48 | 398 (0) | 1154 | 0 | 7 / 1 | Genoa | — |
 | 1924/25 | Wikipédia it | 45 | 385 (0) | 1166 | 0 | 7 / 0 | Bologna | — |
@@ -274,6 +274,7 @@ Gerado por `python coleta/ita-1/importar.py`. Pacote em `data/coleta/ita-1/pacot
 
 ### 1921/22 (FIGC)
 
+- 4 jogos do calendário com clube fora da classificação do grupo (desistiu; jogos anulados), fora do pacote: Pastore-Biellese; Biellese-Novese 0-1; Biellese-Valenzana 2-1; Biellese-G.C. Cappuccini 1-1
 - temporada com dois campeonatos, depois da cisão dos grandes clubes: o da FIGC (Prima Categoria, Novese) e o da CCI (Prima Divisione, Pro Vercelli); os dois títulos são oficiais
 - classificação do Grupos regionais de qualificação · Seção lígure x jogos — Sampierdarenese tabela [10, 8, 2, 0, 25, 7, 18] jogos [9, 8, 1, 0, 23, 5, 17]
 - classificação do Grupos regionais de qualificação · Seção lígure x jogos — Rivarolese tabela [10, 4, 2, 4, 13, 13, 10] jogos [9, 4, 1, 4, 11, 11, 9]
@@ -284,7 +285,8 @@ Gerado por `python coleta/ita-1/importar.py`. Pacote em `data/coleta/ita-1/pacot
 
 ### 1921/22 (CCI)
 
-- 2 jogos de fases anteriores que o regulamento manteve válidos na fase seguinte (a Wikipédia os repete no calendário dela): ficam uma vez só, na fase em que foram disputados, e contam na conferência das duas — Ancona 5-0 Vigor Senigallia (Liga Sul · Seção das Marcas · Grupo final); Helvia Recina 2-1 Macerata (Liga Sul · Seção das Marcas · Grupo final)
+- Helvia Recina x Ancona: fica 1-2 (placar do tabellone do grupo final, que fecha com a classificação (Ancona 19-3, Helvia Recina 8-13); o calendário dá 1-3 (it.wikipedia, Prima Divisione 1921-1922, Sezione marchigiana))
+- 4 jogos de fases anteriores que o regulamento manteve válidos na fase seguinte (a Wikipédia os repete no calendário dela): ficam uma vez só, na fase em que foram disputados, e contam na conferência das duas — Vigor Senigallia 0-1 Ancona (Liga Sul · Seção das Marcas · Grupo final); Ancona 5-0 Vigor Senigallia (Liga Sul · Seção das Marcas · Grupo final); Helvia Recina 2-1 Macerata (Liga Sul · Seção das Marcas · Grupo final); Macerata 2-3 Helvia Recina (Liga Sul · Seção das Marcas · Grupo final)
 - 16 jogos do calendário sem placar (não disputados): Bagnolese-Nocerina; Nocerina-Savoia; Salernitana-Nocerina; Nocerina-Puteolana; Nocerina-Internazionale; Stabia-Nocerina; Naples-Nocerina; Libertas-Vigor
 - 3 jogos do artigo sem clube reconhecido (ficam de fora): Nocerina-Cavese; Cavese-Nocerina; Roman-Audace
 - temporada com dois campeonatos, depois da cisão dos grandes clubes: o da CCI (Prima Divisione, Pro Vercelli) e o da FIGC (Prima Categoria, Novese); os dois títulos são oficiais
@@ -295,8 +297,6 @@ Gerado por `python coleta/ita-1/importar.py`. Pacote em `data/coleta/ita-1/pacot
 - classificação do Liga Sul · Seção do Lácio x jogos — Juventus Audax tabela [16, 8, 4, 4, 45, 26, 20] jogos [17, 9, 4, 4, 43, 26, 22]
 - classificação do Liga Sul · Seção do Lácio x jogos — Lazio tabela [16, 8, 4, 4, 37, 22, 20] jogos [16, 8, 4, 4, 35, 22, 20]
 - classificação do Liga Sul · Seção do Lácio x jogos — US Romana tabela [16, 5, 4, 7, 24, 29, 14] jogos [17, 7, 4, 6, 33, 28, 18]
-- classificação do Liga Sul · Seção das Marcas · Grupo final x jogos — Ancona tabela [6, 6, 0, 0, 19, 3, 12] jogos [6, 6, 0, 0, 20, 3, 12]
-- classificação do Liga Sul · Seção das Marcas · Grupo final x jogos — Helvia Recina tabela [6, 2, 0, 4, 8, 13, 4] jogos [6, 2, 0, 4, 8, 14, 4]
 - classificação do Liga Sul · Seção da Apúlia x jogos — Pro Italia Taranto tabela [6, 3, 2, 1, 11, 6, 8] jogos [6, 3, 2, 1, 18, 6, 8]
 - classificação do Liga Sul · Seção da Apúlia x jogos — Liberty Bari tabela [6, 2, 2, 2, 13, 8, 6] jogos [5, 1, 2, 2, 5, 8, 4]
 - classificação do Liga Sul · Seção da Apúlia x jogos — Veloce Taranto tabela [6, 0, 1, 5, 1, 20, 1] jogos [5, 0, 1, 4, 1, 19, 1]

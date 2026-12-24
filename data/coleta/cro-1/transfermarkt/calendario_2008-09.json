@@ -1,0 +1,1787 @@
+{
+"url": "https://www.transfermarkt.com/1-hnl/gesamtspielplan/wettbewerb/KR1/saison_id/2008",
+"jogos": [
+{
+"rodada": 1,
+"data": "2008-07-27",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Sibenik",
+"gm": 2,
+"gv": 3,
+"id": "915286"
+},
+{
+"rodada": 1,
+"data": "2008-07-27",
+"mandante": "NK Croatia Sesvete",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 1,
+"id": "915287"
+},
+{
+"rodada": 1,
+"data": "2008-07-27",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 0,
+"gv": 0,
+"id": "915288"
+},
+{
+"rodada": 1,
+"data": "2008-07-27",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Zadar",
+"gm": 1,
+"gv": 0,
+"id": "915289"
+},
+{
+"rodada": 1,
+"data": "2008-07-27",
+"mandante": "NK Varteks Varazdin",
+"visitante": "NK Zagreb",
+"gm": 2,
+"gv": 1,
+"id": "915290"
+},
+{
+"rodada": 1,
+"data": "2008-07-27",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 2,
+"gv": 0,
+"id": "915291"
+},
+{
+"rodada": 2,
+"data": "2008-08-03",
+"mandante": "HNK Rijeka",
+"visitante": "NK Zagreb",
+"gm": 0,
+"gv": 1,
+"id": "918408"
+},
+{
+"rodada": 2,
+"data": "2008-08-03",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Zadar",
+"gm": 2,
+"gv": 1,
+"id": "918409"
+},
+{
+"rodada": 2,
+"data": "2008-08-03",
+"mandante": "NK Osijek",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 2,
+"gv": 0,
+"id": "918410"
+},
+{
+"rodada": 2,
+"data": "2008-08-03",
+"mandante": "HNK Sibenik",
+"visitante": "NK Croatia Sesvete",
+"gm": 0,
+"gv": 1,
+"id": "918411"
+},
+{
+"rodada": 2,
+"data": "2008-08-03",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Inter Zapresic",
+"gm": 3,
+"gv": 1,
+"id": "918412"
+},
+{
+"rodada": 2,
+"data": "2008-08-03",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Varteks Varazdin",
+"gm": 1,
+"gv": 1,
+"id": "918413"
+},
+{
+"rodada": 3,
+"data": "2008-08-09",
+"mandante": "NK Croatia Sesvete",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 1,
+"id": "918591"
+},
+{
+"rodada": 3,
+"data": "2008-08-10",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Rijeka",
+"gm": 2,
+"gv": 2,
+"id": "918590"
+},
+{
+"rodada": 3,
+"data": "2008-08-10",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "HNK Sibenik",
+"gm": 2,
+"gv": 0,
+"id": "918592"
+},
+{
+"rodada": 3,
+"data": "2008-08-10",
+"mandante": "NK Zadar",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 2,
+"id": "918593"
+},
+{
+"rodada": 3,
+"data": "2008-08-10",
+"mandante": "NK Varteks Varazdin",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 3,
+"id": "918594"
+},
+{
+"rodada": 3,
+"data": "2008-08-10",
+"mandante": "NK Zagreb",
+"visitante": "HNK Hajduk Split",
+"gm": 3,
+"gv": 0,
+"id": "918595"
+},
+{
+"rodada": 4,
+"data": "2008-08-17",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Zagreb",
+"gm": 2,
+"gv": 0,
+"id": "921863"
+},
+{
+"rodada": 4,
+"data": "2008-08-17",
+"mandante": "NK Osijek",
+"visitante": "NK Varteks Varazdin",
+"gm": 2,
+"gv": 1,
+"id": "921864"
+},
+{
+"rodada": 4,
+"data": "2008-08-17",
+"mandante": "HNK Sibenik",
+"visitante": "NK Zadar",
+"gm": 1,
+"gv": 0,
+"id": "921865"
+},
+{
+"rodada": 4,
+"data": "2008-08-17",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 6,
+"gv": 0,
+"id": "921866"
+},
+{
+"rodada": 4,
+"data": "2008-08-17",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Croatia Sesvete",
+"gm": 3,
+"gv": 2,
+"id": "921867"
+},
+{
+"rodada": 4,
+"data": "2008-08-17",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Hajduk Split",
+"gm": 3,
+"gv": 1,
+"id": "921868"
+},
+{
+"rodada": 5,
+"data": "2008-08-23",
+"mandante": "HNK Hajduk Split",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 3,
+"gv": 1,
+"id": "923162"
+},
+{
+"rodada": 5,
+"data": "2008-08-23",
+"mandante": "NK Zadar",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 2,
+"gv": 3,
+"id": "923163"
+},
+{
+"rodada": 5,
+"data": "2008-08-24",
+"mandante": "NK Croatia Sesvete",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 1,
+"id": "923164"
+},
+{
+"rodada": 5,
+"data": "2008-08-24",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Inter Zapresic",
+"gm": 4,
+"gv": 3,
+"id": "923165"
+},
+{
+"rodada": 5,
+"data": "2008-08-24",
+"mandante": "NK Varteks Varazdin",
+"visitante": "HNK Sibenik",
+"gm": 2,
+"gv": 1,
+"id": "923166"
+},
+{
+"rodada": 5,
+"data": "2008-08-24",
+"mandante": "NK Zagreb",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 1,
+"id": "923167"
+},
+{
+"rodada": 6,
+"data": "2008-08-31",
+"mandante": "NK Osijek",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 2,
+"id": "923724"
+},
+{
+"rodada": 6,
+"data": "2008-08-31",
+"mandante": "HNK Sibenik",
+"visitante": "NK Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "923725"
+},
+{
+"rodada": 6,
+"data": "2008-08-31",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Varteks Varazdin",
+"gm": 2,
+"gv": 1,
+"id": "923726"
+},
+{
+"rodada": 6,
+"data": "2008-08-31",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Zadar",
+"gm": 3,
+"gv": 1,
+"id": "923727"
+},
+{
+"rodada": 6,
+"data": "2008-08-31",
+"mandante": "NK Croatia Sesvete",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 1,
+"gv": 1,
+"id": "923728"
+},
+{
+"rodada": 6,
+"data": "2008-08-31",
+"mandante": "HNK Rijeka",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 0,
+"id": "923723"
+},
+{
+"rodada": 7,
+"data": "2008-09-14",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "HNK Rijeka",
+"gm": 3,
+"gv": 1,
+"id": "924393"
+},
+{
+"rodada": 7,
+"data": "2008-09-14",
+"mandante": "NK Zadar",
+"visitante": "NK Croatia Sesvete",
+"gm": 1,
+"gv": 2,
+"id": "924394"
+},
+{
+"rodada": 7,
+"data": "2008-09-14",
+"mandante": "NK Varteks Varazdin",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 0,
+"id": "924395"
+},
+{
+"rodada": 7,
+"data": "2008-09-14",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Sibenik",
+"gm": 1,
+"gv": 0,
+"id": "924397"
+},
+{
+"rodada": 7,
+"data": "2008-09-14",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Osijek",
+"gm": 4,
+"gv": 2,
+"id": "924398"
+},
+{
+"rodada": 7,
+"data": "2008-09-14",
+"mandante": "NK Zagreb",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 2,
+"gv": 2,
+"id": "924396"
+},
+{
+"rodada": 8,
+"data": "2008-09-21",
+"mandante": "HNK Rijeka",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 0,
+"id": "925464"
+},
+{
+"rodada": 8,
+"data": "2008-09-21",
+"mandante": "HNK Sibenik",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 3,
+"gv": 0,
+"id": "925465"
+},
+{
+"rodada": 8,
+"data": "2008-09-21",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "925467"
+},
+{
+"rodada": 8,
+"data": "2008-09-21",
+"mandante": "NK Croatia Sesvete",
+"visitante": "NK Varteks Varazdin",
+"gm": 4,
+"gv": 0,
+"id": "925468"
+},
+{
+"rodada": 8,
+"data": "2008-09-21",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Zadar",
+"gm": 1,
+"gv": 0,
+"id": "925469"
+},
+{
+"rodada": 8,
+"data": "2008-09-21",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 2,
+"id": "925466"
+},
+{
+"rodada": 9,
+"data": "2008-09-26",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 2,
+"gv": 0,
+"id": "925981"
+},
+{
+"rodada": 9,
+"data": "2008-09-28",
+"mandante": "NK Zadar",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 3,
+"id": "925982"
+},
+{
+"rodada": 9,
+"data": "2008-09-28",
+"mandante": "NK Varteks Varazdin",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 3,
+"gv": 0,
+"id": "925983"
+},
+{
+"rodada": 9,
+"data": "2008-09-28",
+"mandante": "NK Zagreb",
+"visitante": "NK Croatia Sesvete",
+"gm": 1,
+"gv": 1,
+"id": "925984"
+},
+{
+"rodada": 9,
+"data": "2008-09-28",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Inter Zapresic",
+"gm": 3,
+"gv": 3,
+"id": "925985"
+},
+{
+"rodada": 9,
+"data": "2008-09-28",
+"mandante": "NK Osijek",
+"visitante": "HNK Sibenik",
+"gm": 1,
+"gv": 3,
+"id": "925986"
+},
+{
+"rodada": 10,
+"data": "2008-10-05",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Sibenik",
+"gm": 0,
+"gv": 1,
+"id": "926451"
+},
+{
+"rodada": 10,
+"data": "2008-10-05",
+"mandante": "NK Inter Zapresic",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 0,
+"gv": 0,
+"id": "926453"
+},
+{
+"rodada": 10,
+"data": "2008-10-05",
+"mandante": "NK Croatia Sesvete",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 0,
+"id": "926454"
+},
+{
+"rodada": 10,
+"data": "2008-10-05",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Zagreb",
+"gm": 0,
+"gv": 1,
+"id": "926455"
+},
+{
+"rodada": 10,
+"data": "2008-10-05",
+"mandante": "NK Zadar",
+"visitante": "NK Varteks Varazdin",
+"gm": 1,
+"gv": 0,
+"id": "926456"
+},
+{
+"rodada": 10,
+"data": "2008-10-05",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 0,
+"id": "926452"
+},
+{
+"rodada": 11,
+"data": "2008-10-19",
+"mandante": "NK Varteks Varazdin",
+"visitante": "HNK Rijeka",
+"gm": 3,
+"gv": 3,
+"id": "926862"
+},
+{
+"rodada": 11,
+"data": "2008-10-19",
+"mandante": "NK Zagreb",
+"visitante": "NK Zadar",
+"gm": 0,
+"gv": 0,
+"id": "926863"
+},
+{
+"rodada": 11,
+"data": "2008-10-19",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 2,
+"gv": 0,
+"id": "926864"
+},
+{
+"rodada": 11,
+"data": "2008-10-19",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Croatia Sesvete",
+"gm": 4,
+"gv": 0,
+"id": "926865"
+},
+{
+"rodada": 11,
+"data": "2008-10-19",
+"mandante": "NK Osijek",
+"visitante": "NK Inter Zapresic",
+"gm": 2,
+"gv": 1,
+"id": "926866"
+},
+{
+"rodada": 11,
+"data": "2008-10-19",
+"mandante": "HNK Sibenik",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 2,
+"gv": 2,
+"id": "926867"
+},
+{
+"rodada": 12,
+"data": "2008-10-26",
+"mandante": "HNK Sibenik",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 1,
+"id": "928191"
+},
+{
+"rodada": 12,
+"data": "2008-10-26",
+"mandante": "NK Osijek",
+"visitante": "NK Croatia Sesvete",
+"gm": 4,
+"gv": 2,
+"id": "928192"
+},
+{
+"rodada": 12,
+"data": "2008-10-26",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 1,
+"gv": 0,
+"id": "928193"
+},
+{
+"rodada": 12,
+"data": "2008-10-26",
+"mandante": "NK Zadar",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 0,
+"id": "928194"
+},
+{
+"rodada": 12,
+"data": "2008-10-26",
+"mandante": "NK Zagreb",
+"visitante": "NK Varteks Varazdin",
+"gm": 0,
+"gv": 3,
+"id": "928195"
+},
+{
+"rodada": 12,
+"data": "2008-11-19",
+"mandante": "HNK Rijeka",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "928190"
+},
+{
+"rodada": 13,
+"data": "2008-11-02",
+"mandante": "NK Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 1,
+"id": "928505"
+},
+{
+"rodada": 13,
+"data": "2008-11-02",
+"mandante": "NK Zadar",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 1,
+"id": "928507"
+},
+{
+"rodada": 13,
+"data": "2008-11-02",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 3,
+"id": "928508"
+},
+{
+"rodada": 13,
+"data": "2008-11-02",
+"mandante": "NK Croatia Sesvete",
+"visitante": "HNK Sibenik",
+"gm": 0,
+"gv": 0,
+"id": "928509"
+},
+{
+"rodada": 13,
+"data": "2008-11-02",
+"mandante": "NK Inter Zapresic",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 3,
+"id": "928510"
+},
+{
+"rodada": 13,
+"data": "2008-11-02",
+"mandante": "NK Varteks Varazdin",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 2,
+"id": "928506"
+},
+{
+"rodada": 14,
+"data": "2008-11-09",
+"mandante": "HNK Rijeka",
+"visitante": "NK Inter Zapresic",
+"gm": 0,
+"gv": 1,
+"id": "928795"
+},
+{
+"rodada": 14,
+"data": "2008-11-09",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Croatia Sesvete",
+"gm": 6,
+"gv": 1,
+"id": "928796"
+},
+{
+"rodada": 14,
+"data": "2008-11-09",
+"mandante": "HNK Sibenik",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 4,
+"gv": 0,
+"id": "928797"
+},
+{
+"rodada": 14,
+"data": "2008-11-09",
+"mandante": "NK Osijek",
+"visitante": "NK Zadar",
+"gm": 3,
+"gv": 0,
+"id": "928798"
+},
+{
+"rodada": 14,
+"data": "2008-11-09",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Varteks Varazdin",
+"gm": 2,
+"gv": 3,
+"id": "928799"
+},
+{
+"rodada": 14,
+"data": "2008-11-09",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Zagreb",
+"gm": 4,
+"gv": 0,
+"id": "928800"
+},
+{
+"rodada": 15,
+"data": "2008-11-16",
+"mandante": "NK Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 0,
+"id": "929718"
+},
+{
+"rodada": 15,
+"data": "2008-11-16",
+"mandante": "NK Varteks Varazdin",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 0,
+"id": "929719"
+},
+{
+"rodada": 15,
+"data": "2008-11-16",
+"mandante": "NK Zadar",
+"visitante": "HNK Sibenik",
+"gm": 1,
+"gv": 0,
+"id": "929720"
+},
+{
+"rodada": 15,
+"data": "2008-11-16",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "929721"
+},
+{
+"rodada": 15,
+"data": "2008-11-16",
+"mandante": "NK Croatia Sesvete",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 3,
+"id": "929722"
+},
+{
+"rodada": 15,
+"data": "2008-11-16",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Rijeka",
+"gm": 2,
+"gv": 0,
+"id": "929717"
+},
+{
+"rodada": 16,
+"data": "2008-11-23",
+"mandante": "HNK Rijeka",
+"visitante": "NK Croatia Sesvete",
+"gm": 2,
+"gv": 1,
+"id": "930803"
+},
+{
+"rodada": 16,
+"data": "2008-11-23",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 1,
+"gv": 2,
+"id": "930804"
+},
+{
+"rodada": 16,
+"data": "2008-11-23",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Zadar",
+"gm": 2,
+"gv": 0,
+"id": "930805"
+},
+{
+"rodada": 16,
+"data": "2008-11-23",
+"mandante": "HNK Sibenik",
+"visitante": "NK Varteks Varazdin",
+"gm": 2,
+"gv": 0,
+"id": "930806"
+},
+{
+"rodada": 16,
+"data": "2008-11-23",
+"mandante": "NK Osijek",
+"visitante": "NK Zagreb",
+"gm": 0,
+"gv": 2,
+"id": "930807"
+},
+{
+"rodada": 16,
+"data": "2008-11-23",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 2,
+"id": "930808"
+},
+{
+"rodada": 17,
+"data": "2008-11-30",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Rijeka",
+"gm": 2,
+"gv": 1,
+"id": "931149"
+},
+{
+"rodada": 17,
+"data": "2008-11-30",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Osijek",
+"gm": 3,
+"gv": 1,
+"id": "931150"
+},
+{
+"rodada": 17,
+"data": "2008-11-30",
+"mandante": "NK Zagreb",
+"visitante": "HNK Sibenik",
+"gm": 0,
+"gv": 4,
+"id": "931151"
+},
+{
+"rodada": 17,
+"data": "2008-11-30",
+"mandante": "NK Zadar",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 1,
+"id": "931153"
+},
+{
+"rodada": 17,
+"data": "2008-11-30",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Croatia Sesvete",
+"gm": 3,
+"gv": 1,
+"id": "931154"
+},
+{
+"rodada": 17,
+"data": "2008-11-30",
+"mandante": "NK Varteks Varazdin",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 1,
+"id": "931152"
+},
+{
+"rodada": 18,
+"data": "2008-12-07",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 1,
+"gv": 0,
+"id": "931914"
+},
+{
+"rodada": 18,
+"data": "2008-12-07",
+"mandante": "NK Croatia Sesvete",
+"visitante": "NK Zadar",
+"gm": 3,
+"gv": 1,
+"id": "931915"
+},
+{
+"rodada": 18,
+"data": "2008-12-07",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Varteks Varazdin",
+"gm": 2,
+"gv": 3,
+"id": "931916"
+},
+{
+"rodada": 18,
+"data": "2008-12-07",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Zagreb",
+"gm": 3,
+"gv": 1,
+"id": "931917"
+},
+{
+"rodada": 18,
+"data": "2008-12-07",
+"mandante": "NK Osijek",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 0,
+"gv": 0,
+"id": "931919"
+},
+{
+"rodada": 18,
+"data": "2008-12-07",
+"mandante": "HNK Sibenik",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 2,
+"id": "931918"
+},
+{
+"rodada": 19,
+"data": "2009-02-22",
+"mandante": "NK Osijek",
+"visitante": "HNK Rijeka",
+"gm": 2,
+"gv": 2,
+"id": "935985"
+},
+{
+"rodada": 19,
+"data": "2009-02-22",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Sibenik",
+"gm": 3,
+"gv": 1,
+"id": "935986"
+},
+{
+"rodada": 19,
+"data": "2009-02-22",
+"mandante": "NK Zagreb",
+"visitante": "NK Inter Zapresic",
+"gm": 0,
+"gv": 1,
+"id": "935988"
+},
+{
+"rodada": 19,
+"data": "2009-02-22",
+"mandante": "NK Varteks Varazdin",
+"visitante": "NK Croatia Sesvete",
+"gm": 2,
+"gv": 1,
+"id": "935989"
+},
+{
+"rodada": 19,
+"data": "2009-02-22",
+"mandante": "NK Zadar",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 2,
+"gv": 1,
+"id": "935990"
+},
+{
+"rodada": 19,
+"data": "2009-02-22",
+"mandante": "HNK Hajduk Split",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 2,
+"gv": 0,
+"id": "935987"
+},
+{
+"rodada": 20,
+"data": "2009-03-01",
+"mandante": "HNK Rijeka",
+"visitante": "NK Zadar",
+"gm": 2,
+"gv": 1,
+"id": "937662"
+},
+{
+"rodada": 20,
+"data": "2009-03-01",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Varteks Varazdin",
+"gm": 1,
+"gv": 0,
+"id": "937663"
+},
+{
+"rodada": 20,
+"data": "2009-03-01",
+"mandante": "NK Croatia Sesvete",
+"visitante": "NK Zagreb",
+"gm": 1,
+"gv": 4,
+"id": "937664"
+},
+{
+"rodada": 20,
+"data": "2009-03-01",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 4,
+"id": "937665"
+},
+{
+"rodada": 20,
+"data": "2009-03-01",
+"mandante": "HNK Sibenik",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 1,
+"id": "937667"
+},
+{
+"rodada": 20,
+"data": "2009-03-01",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 0,
+"id": "937666"
+},
+{
+"rodada": 21,
+"data": "2009-03-08",
+"mandante": "HNK Sibenik",
+"visitante": "HNK Rijeka",
+"gm": 3,
+"gv": 0,
+"id": "938166"
+},
+{
+"rodada": 21,
+"data": "2009-03-08",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 0,
+"id": "938168"
+},
+{
+"rodada": 21,
+"data": "2009-03-08",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Croatia Sesvete",
+"gm": 1,
+"gv": 0,
+"id": "938169"
+},
+{
+"rodada": 21,
+"data": "2009-03-08",
+"mandante": "NK Zagreb",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 0,
+"gv": 0,
+"id": "938170"
+},
+{
+"rodada": 21,
+"data": "2009-03-08",
+"mandante": "NK Varteks Varazdin",
+"visitante": "NK Zadar",
+"gm": 2,
+"gv": 0,
+"id": "938171"
+},
+{
+"rodada": 21,
+"data": "2009-03-08",
+"mandante": "NK Osijek",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 2,
+"id": "938167"
+},
+{
+"rodada": 22,
+"data": "2009-03-15",
+"mandante": "HNK Rijeka",
+"visitante": "NK Varteks Varazdin",
+"gm": 2,
+"gv": 1,
+"id": "938172"
+},
+{
+"rodada": 22,
+"data": "2009-03-15",
+"mandante": "NK Zadar",
+"visitante": "NK Zagreb",
+"gm": 2,
+"gv": 1,
+"id": "938173"
+},
+{
+"rodada": 22,
+"data": "2009-03-15",
+"mandante": "NK Croatia Sesvete",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 0,
+"gv": 0,
+"id": "938175"
+},
+{
+"rodada": 22,
+"data": "2009-03-15",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 1,
+"id": "938176"
+},
+{
+"rodada": 22,
+"data": "2009-03-15",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Sibenik",
+"gm": 3,
+"gv": 0,
+"id": "938177"
+},
+{
+"rodada": 22,
+"data": "2009-03-15",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 1,
+"id": "938174"
+},
+{
+"rodada": 23,
+"data": "2009-03-22",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 0,
+"id": "940374"
+},
+{
+"rodada": 23,
+"data": "2009-03-22",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 1,
+"gv": 1,
+"id": "940375"
+},
+{
+"rodada": 23,
+"data": "2009-03-22",
+"mandante": "HNK Sibenik",
+"visitante": "NK Inter Zapresic",
+"gm": 4,
+"gv": 0,
+"id": "940376"
+},
+{
+"rodada": 23,
+"data": "2009-03-22",
+"mandante": "HNK Rijeka",
+"visitante": "NK Croatia Sesvete",
+"gm": 3,
+"gv": 2,
+"id": "940377"
+},
+{
+"rodada": 23,
+"data": "2009-03-22",
+"mandante": "NK Varteks Varazdin",
+"visitante": "NK Zadar",
+"gm": 0,
+"gv": 0,
+"id": "940378"
+},
+{
+"rodada": 23,
+"data": "2009-03-22",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Zagreb",
+"gm": 2,
+"gv": 0,
+"id": "940373"
+},
+{
+"rodada": 24,
+"data": "2009-04-05",
+"mandante": "NK Osijek",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 0,
+"id": "942895"
+},
+{
+"rodada": 24,
+"data": "2009-04-05",
+"mandante": "NK Inter Zapresic",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 0,
+"id": "942897"
+},
+{
+"rodada": 24,
+"data": "2009-04-05",
+"mandante": "NK Croatia Sesvete",
+"visitante": "HNK Sibenik",
+"gm": 0,
+"gv": 1,
+"id": "942898"
+},
+{
+"rodada": 24,
+"data": "2009-04-05",
+"mandante": "NK Zadar",
+"visitante": "HNK Rijeka",
+"gm": 3,
+"gv": 1,
+"id": "942899"
+},
+{
+"rodada": 24,
+"data": "2009-04-05",
+"mandante": "NK Varteks Varazdin",
+"visitante": "NK Zagreb",
+"gm": 1,
+"gv": 2,
+"id": "942900"
+},
+{
+"rodada": 24,
+"data": "2009-04-05",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 3,
+"gv": 4,
+"id": "942896"
+},
+{
+"rodada": 25,
+"data": "2009-04-11",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 2,
+"gv": 0,
+"id": "942901"
+},
+{
+"rodada": 25,
+"data": "2009-04-11",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 0,
+"id": "942902"
+},
+{
+"rodada": 25,
+"data": "2009-04-11",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Croatia Sesvete",
+"gm": 5,
+"gv": 1,
+"id": "942903"
+},
+{
+"rodada": 25,
+"data": "2009-04-11",
+"mandante": "HNK Rijeka",
+"visitante": "NK Varteks Varazdin",
+"gm": 4,
+"gv": 1,
+"id": "942905"
+},
+{
+"rodada": 25,
+"data": "2009-04-11",
+"mandante": "NK Zagreb",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 0,
+"id": "942906"
+},
+{
+"rodada": 25,
+"data": "2009-04-11",
+"mandante": "HNK Sibenik",
+"visitante": "NK Zadar",
+"gm": 0,
+"gv": 0,
+"id": "942904"
+},
+{
+"rodada": 26,
+"data": "2009-04-19",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 2,
+"id": "944076"
+},
+{
+"rodada": 26,
+"data": "2009-04-19",
+"mandante": "NK Croatia Sesvete",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 4,
+"id": "944077"
+},
+{
+"rodada": 26,
+"data": "2009-04-19",
+"mandante": "NK Zadar",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 0,
+"gv": 1,
+"id": "944078"
+},
+{
+"rodada": 26,
+"data": "2009-04-19",
+"mandante": "NK Varteks Varazdin",
+"visitante": "HNK Sibenik",
+"gm": 2,
+"gv": 2,
+"id": "944079"
+},
+{
+"rodada": 26,
+"data": "2009-04-19",
+"mandante": "HNK Rijeka",
+"visitante": "NK Zagreb",
+"gm": 2,
+"gv": 0,
+"id": "944080"
+},
+{
+"rodada": 26,
+"data": "2009-04-19",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 1,
+"id": "944081"
+},
+{
+"rodada": 27,
+"data": "2009-04-22",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Croatia Sesvete",
+"gm": 5,
+"gv": 0,
+"id": "944340"
+},
+{
+"rodada": 27,
+"data": "2009-04-22",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Varteks Varazdin",
+"gm": 2,
+"gv": 1,
+"id": "944342"
+},
+{
+"rodada": 27,
+"data": "2009-04-22",
+"mandante": "HNK Sibenik",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 1,
+"id": "944343"
+},
+{
+"rodada": 27,
+"data": "2009-04-22",
+"mandante": "NK Osijek",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 1,
+"id": "944344"
+},
+{
+"rodada": 27,
+"data": "2009-04-22",
+"mandante": "NK Zagreb",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 4,
+"gv": 0,
+"id": "944345"
+},
+{
+"rodada": 27,
+"data": "2009-04-22",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Zadar",
+"gm": 2,
+"gv": 0,
+"id": "944341"
+},
+{
+"rodada": 28,
+"data": "2009-04-26",
+"mandante": "NK Zadar",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 3,
+"id": "944758"
+},
+{
+"rodada": 28,
+"data": "2009-04-26",
+"mandante": "HNK Rijeka",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 6,
+"gv": 2,
+"id": "944760"
+},
+{
+"rodada": 28,
+"data": "2009-04-26",
+"mandante": "HNK Sibenik",
+"visitante": "NK Zagreb",
+"gm": 2,
+"gv": 1,
+"id": "944761"
+},
+{
+"rodada": 28,
+"data": "2009-04-26",
+"mandante": "NK Croatia Sesvete",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 1,
+"id": "944762"
+},
+{
+"rodada": 28,
+"data": "2009-04-26",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 0,
+"gv": 0,
+"id": "944763"
+},
+{
+"rodada": 28,
+"data": "2009-04-26",
+"mandante": "NK Varteks Varazdin",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 6,
+"id": "944759"
+},
+{
+"rodada": 29,
+"data": "2009-05-03",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 4,
+"gv": 0,
+"id": "945592"
+},
+{
+"rodada": 29,
+"data": "2009-05-03",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Sibenik",
+"gm": 1,
+"gv": 0,
+"id": "945593"
+},
+{
+"rodada": 29,
+"data": "2009-05-03",
+"mandante": "NK Osijek",
+"visitante": "NK Zadar",
+"gm": 1,
+"gv": 0,
+"id": "945594"
+},
+{
+"rodada": 29,
+"data": "2009-05-03",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Croatia Sesvete",
+"gm": 3,
+"gv": 0,
+"id": "945595"
+},
+{
+"rodada": 29,
+"data": "2009-05-03",
+"mandante": "NK Zagreb",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 0,
+"id": "945596"
+},
+{
+"rodada": 29,
+"data": "2009-05-03",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Varteks Varazdin",
+"gm": 0,
+"gv": 1,
+"id": "945591"
+},
+{
+"rodada": 30,
+"data": "2009-05-10",
+"mandante": "HNK Sibenik",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 2,
+"id": "946006"
+},
+{
+"rodada": 30,
+"data": "2009-05-10",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Zagreb",
+"gm": 2,
+"gv": 1,
+"id": "946007"
+},
+{
+"rodada": 30,
+"data": "2009-05-10",
+"mandante": "NK Varteks Varazdin",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 3,
+"id": "946008"
+},
+{
+"rodada": 30,
+"data": "2009-05-10",
+"mandante": "NK Zadar",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 3,
+"gv": 1,
+"id": "946009"
+},
+{
+"rodada": 30,
+"data": "2009-05-10",
+"mandante": "NK Croatia Sesvete",
+"visitante": "NK Inter Zapresic",
+"gm": 0,
+"gv": 3,
+"id": "946010"
+},
+{
+"rodada": 30,
+"data": "2009-05-10",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Hajduk Split",
+"gm": 2,
+"gv": 1,
+"id": "946005"
+},
+{
+"rodada": 31,
+"data": "2009-05-17",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Sibenik",
+"gm": 2,
+"gv": 0,
+"id": "946011"
+},
+{
+"rodada": 31,
+"data": "2009-05-17",
+"mandante": "NK Osijek",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 2,
+"id": "946013"
+},
+{
+"rodada": 31,
+"data": "2009-05-17",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Varteks Varazdin",
+"gm": 2,
+"gv": 1,
+"id": "946014"
+},
+{
+"rodada": 31,
+"data": "2009-05-17",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Zadar",
+"gm": 2,
+"gv": 2,
+"id": "946015"
+},
+{
+"rodada": 31,
+"data": "2009-05-17",
+"mandante": "NK Zagreb",
+"visitante": "NK Croatia Sesvete",
+"gm": 0,
+"gv": 0,
+"id": "946016"
+},
+{
+"rodada": 31,
+"data": "2009-05-17",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 0,
+"id": "946012"
+},
+{
+"rodada": 32,
+"data": "2009-05-24",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 1,
+"id": "946746"
+},
+{
+"rodada": 32,
+"data": "2009-05-24",
+"mandante": "HNK Sibenik",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 1,
+"id": "946748"
+},
+{
+"rodada": 32,
+"data": "2009-05-24",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 2,
+"gv": 0,
+"id": "946749"
+},
+{
+"rodada": 32,
+"data": "2009-05-24",
+"mandante": "NK Varteks Varazdin",
+"visitante": "NK Inter Zapresic",
+"gm": 0,
+"gv": 1,
+"id": "946750"
+},
+{
+"rodada": 32,
+"data": "2009-05-24",
+"mandante": "NK Zadar",
+"visitante": "NK Croatia Sesvete",
+"gm": 1,
+"gv": 1,
+"id": "946751"
+},
+{
+"rodada": 32,
+"data": "2009-05-24",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Zagreb",
+"gm": 0,
+"gv": 1,
+"id": "946747"
+},
+{
+"rodada": 33,
+"data": "2009-05-31",
+"mandante": "NK Osijek",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 2,
+"id": "947200"
+},
+{
+"rodada": 33,
+"data": "2009-05-31",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "HNK Sibenik",
+"gm": 2,
+"gv": 1,
+"id": "947201"
+},
+{
+"rodada": 33,
+"data": "2009-05-31",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Rijeka",
+"gm": 3,
+"gv": 0,
+"id": "947202"
+},
+{
+"rodada": 33,
+"data": "2009-05-31",
+"mandante": "NK Croatia Sesvete",
+"visitante": "NK Varteks Varazdin",
+"gm": 2,
+"gv": 1,
+"id": "947203"
+},
+{
+"rodada": 33,
+"data": "2009-05-31",
+"mandante": "NK Zagreb",
+"visitante": "NK Zadar",
+"gm": 3,
+"gv": 1,
+"id": "947204"
+},
+{
+"rodada": 33,
+"data": "2009-05-31",
+"mandante": "HNK Hajduk Split",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 2,
+"gv": 2,
+"id": "947199"
+}
+]
+}

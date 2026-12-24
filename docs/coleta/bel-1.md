@@ -528,7 +528,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela publicada x jogos (Wikipédia) — Racing Club de Bruxelles tabela [36, 16, 11, 9, 82, 69, 43] jogos [36, 15, 12, 9, 78, 68, 42]
 - tabela publicada x jogos (Wikipédia) — Gent tabela [35, 14, 6, 15, 64, 76, 34] jogos [36, 14, 6, 16, 64, 76, 34]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 4 posições (ex.: ['Lyra', 'Standard Liège'])
-- gols do artilheiro Jef Mermans: RSSSF 38, Wikipédia 39 (fica a RSSSF)
+- gols do artilheiro Jef Mermans: RSSSF 38, Wikipédia (lista) 39; ficam 39 — Wikipédias fr ("Championnat de Belgique de football 1946-1947", pela lista da Belgium Soccer History) e nl ("Eerste klasse 1946-47") dão 39, como a lista en; a RSSSF dá 38
 
 ### 1947/48
 
@@ -662,7 +662,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 
 ### 1962/63
 
-- gols do artilheiro Victor Wegria: RSSSF 24, Wikipédia 29 (fica a RSSSF)
+- gols do artilheiro Victor Wegria: RSSSF 24, Wikipédia (lista) 29; ficam 24 — Wikipédias fr ("Championnat de Belgique de football 1962-1963", Belgium Soccer History) e nl ("Eerste klasse 1962-63", pela lista de artilheiros da KBVB) dão 24, como a RSSSF; a lista en dá 29
 
 ### 1963/64
 
@@ -988,7 +988,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - placar diferente na ESPN — Lokeren x Royal Excel Mouscron (2015-09-19): ogol 1-2, ESPN 0-1
 - placar diferente na ESPN — Genk x Royal Excel Mouscron (2015-10-23): ogol 0-4, ESPN 0-2
 - placar diferente na ESPN — Kortrijk x Anderlecht (2015-10-29): ogol 1-1, ESPN 0-1
-- gols do artilheiro Jérémy Perbet: RSSSF 20, Wikipédia 22 (fica a RSSSF)
+- gols do artilheiro Jérémy Perbet: RSSSF 20, Wikipédia (lista) 22; ficam 22 — a contagem oficial da Pro League é a da temporada inteira, com os play-offs (D-17; artigo en da temporada 2021–22: "the official statistics were calculated after the play-offs"); o artigo en da temporada dá 22 no quadro (sport.be), como a lista en; a RSSSF dá 20, a contagem da fase regular
 
 ### 2016/17
 
@@ -1020,14 +1020,14 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 
 - OH Leuven x KV Mechelen (2022-01-15): DA no ogol; fica 5-0 pela matriz da Wikipédia
 - Union Saint-Gilloise x Beerschot (2022-04-10): DA no ogol; fica 5-0 pela matriz da Wikipédia
-- gols do artilheiro Deniz Undav: RSSSF 25, Wikipédia 26 (fica a RSSSF)
+- gols do artilheiro Deniz Undav: RSSSF 25, Wikipédia (lista) 26; ficam 26 — a contagem oficial da Pro League é a da temporada inteira, com os play-offs (D-17; artigo en da temporada 2021–22: "the official statistics were calculated after the play-offs"); a Pro League (Pro League Awards, 25/05/2022) dá 26, como a lista en; a RSSSF dá 25, a contagem da fase regular
 
 ### 2022/23
 
 - Standard Liège x Anderlecht (2022-10-23): DA no ogol; fica 5-0 pela matriz da Wikipédia
 - Charleroi x KV Mechelen (2022-11-12): AJ no ogol; fica 0-5 pela matriz da Wikipédia
 - placar diferente na matriz da Wikipédia — Genk x Seraing: ogol 4-0; Wikipédia 2-0; engsoccerdata 4-0; football-data 4-0
-- gols do artilheiro Hugo Cuypers: RSSSF 27, Wikipédia 24 (fica a RSSSF)
+- gols do artilheiro Hugo Cuypers: RSSSF 27, Wikipédia (lista) 24; ficam 27 — a contagem oficial da Pro League é a da temporada inteira, com os play-offs (D-17; artigo en da temporada 2021–22: "the official statistics were calculated after the play-offs"); o artigo en da temporada dá 27 pelo ranking "goalsoverall" da Pro League, como a RSSSF; a lista en dá 24, a contagem da fase regular
 
 ### 2023/24
 

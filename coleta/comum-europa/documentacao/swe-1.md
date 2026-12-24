@@ -5,8 +5,8 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 132, de 1896 a 2026.
-- **Jogos:** 17507; **gols:** 54688; **gols com autor:** 12053 (22%); **cartões:** 14876; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
-- **Clubes:** 170; **artilheiros:** 101 temporadas com artilheiro (116 linhas, com empates).
+- **Jogos:** 17507; **gols:** 54672; **gols com autor:** 12056 (22%); **cartões:** 14878; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
+- **Clubes:** 171; **artilheiros:** 102 temporadas com artilheiro (117 linhas, com empates).
 - **Classificação final:** 132 temporadas; **rodada a rodada:** 87 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2688 linhas, de 203 tabelas.
 - **Observação da competição:** Os 126 títulos que a federação (SvFF) reconhece: a copa Svenska Mästerskapet de 1896 a 1925 e a Allsvenskan desde 1930/31 (com o play-off do título de 1982 a 1990 e a Mästerskapsserien em 1991 e 1992). As seis primeiras edições da Allsvenskan (1924/25 a 1929/30) não davam o título e entram como não oficiais; não inclui a Svenska Serien (1910 a 1924).
@@ -50,7 +50,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 1493 | 100% | 95% | 95% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 1652 | 100% | 19% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1936 | 100% | 72% | 100% | 19% | 16% | 0% | 0% | 18% | 0.6 |
-| 2010s | 2400 | 100% | 99% | 100% | 98% | 77% | 0% | 0% | 96% | 3.1 |
+| 2010s | 2400 | 100% | 100% | 100% | 98% | 77% | 0% | 0% | 96% | 3.1 |
 | 2020s | 1680 | 100% | 100% | 100% | 100% | 79% | 0% | 0% | 99% | 3.7 |
 
 ## 5. Formato do campeonato ao longo do tempo
@@ -68,7 +68,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1902: 2 clubes
 - 1903: 4 clubes
 - 1904: 22 clubes
-- 1905: 52 clubes
+- 1905: 53 clubes
 - 1906: 8 clubes
 - 1907: 16 clubes
 - 1908: 18 clubes
@@ -138,7 +138,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1916: 1ª eliminatória (mata_mata, jogo_unico); 2ª eliminatória (mata_mata, jogo_unico); Fase principal (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 1917: 1ª eliminatória (mata_mata, jogo_unico); 2ª eliminatória (mata_mata, jogo_unico); Fase principal (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 1918: 1ª eliminatória (mata_mata, jogo_unico); 2ª eliminatória (mata_mata, jogo_unico); Fase principal (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 1919: 1ª eliminatória (mata_mata, jogo_unico); 2ª eliminatória (mata_mata, jogo_unico); 3ª eliminatória (mata_mata, jogo_unico); Fase principal (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1919: 1ª eliminatória (mata_mata, jogo_unico); 2ª eliminatória (mata_mata, jogo_unico); 3ª eliminatória (mata_mata, jogo_unico); Fase principal (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 1920: 1ª eliminatória (mata_mata, jogo_unico); 2ª eliminatória (mata_mata, jogo_unico); 3ª eliminatória (mata_mata, jogo_unico); Fase principal (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 1921: 1ª eliminatória (mata_mata, jogo_unico); 2ª eliminatória (mata_mata, jogo_unico); 3ª eliminatória (mata_mata, jogo_unico); 4ª eliminatória (mata_mata, jogo_unico); Fase principal (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 1922: 1ª eliminatória (mata_mata, jogo_unico); 2ª eliminatória (mata_mata, jogo_unico); 3ª eliminatória (mata_mata, jogo_unico); 4ª eliminatória (mata_mata, jogo_unico); Fase principal (mata_mata, jogo_unico); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
@@ -148,7 +148,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate** (o que reproduz a ordem oficial em cada temporada):
 
-- jogo único; empate, prorrogação e novo jogo: 133 temporadas
+- jogo único; empate, prorrogação e novo jogo: 134 temporadas
 - pontos, saldo de gols: 70 temporadas
 - pontos, média de gols (goal average): 34 temporadas
 - soma dos placares; empate, jogo extra ou sorteio: 21 temporadas
@@ -161,8 +161,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1927/28: edição não oficial: a Allsvenskan só passou a dar o título de campeão sueco em 1930/31 (até 1925 o título era da copa Svenska Mästerskapet; de 1926 a 1930 não houve campeão sueco)
 - 1928/29: edição não oficial: a Allsvenskan só passou a dar o título de campeão sueco em 1930/31 (até 1925 o título era da copa Svenska Mästerskapet; de 1926 a 1930 não houve campeão sueco)
 - 1929/30: edição não oficial: a Allsvenskan só passou a dar o título de campeão sueco em 1930/31 (até 1925 o título era da copa Svenska Mästerskapet; de 1926 a 1930 não houve campeão sueco)
-- 1991: pontos da fase regular divididos ao meio no início dos grupos finais (a diferença fica em ajuste_pontos)
-- 1992: pontos da fase regular divididos ao meio no início dos grupos finais (a diferença fica em ajuste_pontos)
+- 1991: pontos de bônus levados da 1ª fase para a Mästerskapsserien (a metade dos pontos da 1ª fase, arredondada para cima; Wikipédia sueca e inglesa) (em ajuste_pontos): IFK Göteborg 17; IFK Norrköping 11; Örebro SK 17; Malmö FF 15; Djurgårdens IF 13; AIK 14
+- 1992: pontos de bônus levados da 1ª fase para a Mästerskapsserien (a metade dos pontos da 1ª fase, arredondada para cima; Wikipédia sueca e inglesa) (em ajuste_pontos): AIK 14; IFK Norrköping 18; Östers IF 15; Trelleborgs FF 14; IFK Göteborg 12; Malmö FF 13
 - 2006: punições: Hammarby IF -3 pontos
 
 ## 6. Campeões, rebaixados e punições
@@ -203,12 +203,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/swe-1/importar.py`; cada uma também aparece no relatório, na temporada.
 
+### Jogos decididos fora de campo, com o placar oficial dado à mão (`DECIDIDOS`)
+
+- **2004 · GIF Sundsvall · Örgryte IS · 2004-04-18:** [3, 0] 1-1 em campo; vitória dada ao GIF Sundsvall pela SvFF em 05/11/2004 (jogadores estrangeiros irregulares no Örgryte IS; Wikipédia sueca, "Fotbollsallsvenskan 2004", com a decisão da SvFF)
+
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
 - **2004:** Örebro SK (8º) rebaixado pela federação: a comissão de licenças negou a licença da Allsvenskan de 2005 pela situação financeira do clube; o Assyriska FF subiu no lugar (Wikipédia)
 - **1901:** final: o AIK venceu o Örgryte IS 2 por W.O. no mesmo dia da semifinal (08/09/1901), como a Wikipédia sueca e a RSSSF dão
 - **1905:** IFK Sala x IF Norden de 18/06 anulado e jogado de novo em 09/07 (Wikipédia sueca); a mesma página dá o IFK Sala 0-14 IFK Köping (2ª eliminatória) também em 09/07, sem outra fonte
-- **2000:** rodada 21: o ogol põe os 7 jogos em 20/09, o dia do Örgryte x Elfsborg adiado da 19ª; a RSSSF dá de 20 a 26/09. Corrigidos pela RSSSF os dois que ficavam com dois jogos do mesmo clube no dia (Örgryte x Halmstad 24/09, Elfsborg x Västra Frölunda 25/09); os outros 5 ficam com a data do ogol (a RSSSF sozinha)
+- **2000:** rodada 21: o ogol põe os 7 jogos em 20/09, o dia do Örgryte x Elfsborg adiado da 19ª; a RSSSF dá de 20 a 26/09. Corrigidos pela RSSSF os dois que ficavam com dois jogos do mesmo clube no dia (Örgryte x Halmstad 24/09, Elfsborg x Västra Frölunda 25/09) e, desde 24/12/2026, mais 4 pelo transfermarkt, igual à RSSSF (SWE1-008); o Hammarby x AIK fica em 20/09 (ogol e RSSSF; o transfermarkt dá 21/09)
 - **1933/34:** Malmö FF excluído depois de 13 rodadas por pagar os jogadores (regras do amadorismo); os resultados dele foram apagados e não estão na matriz: fica em 12º, sem números, e rebaixado (Wikipédia e RSSSF)
 
 ## 8. O que não deu para coletar

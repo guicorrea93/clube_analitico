@@ -70,6 +70,8 @@ CORRIGE_OGOL: dict[str, tuple] = {
     "4549093": ("2015-10-03", 1, 1, f"o ogol dá 2015-10-27; data do {_TM} e da RSSSF"),
     "4549106": ("2015-10-24", 1, 0, f"o ogol dá 2015-10-28; data do {_TM} e da RSSSF"),
     "4549185": ("2016-03-19", 1, 0, f"o ogol dá 2016-04-12; data do {_TM} e da RSSSF"),
+    # RC5-126: 1ª rodada do grupo de rebaixamento de 2001/02 (RSSSF hong02: "Round 34 [May 3] Sopron 2-2 Vasas")
+    "12724091": ("2002-05-03", 2, 2, f"o ogol dá 2002-05-13; data da RSSSF (rodada 34, 3 de maio) e do {_TM}"),
 }
 # mando e placar do ogol trocados, sem a matriz da Wikipédia na temporada (HUN1-007): id -> (mandante, visitante, gols,
 # gols, motivo)
@@ -86,6 +88,26 @@ MANDO_OGOL_CERTO: dict[str, str] = {
 CORRIGE_RODADA: dict[str, tuple[int, str]] = {
     "7571182": (22, "o ogol dá a rodada 33; rodada da RSSSF (a data é a do ogol)"),
     "7571116": (33, "o ogol dá a rodada 22; rodada da RSSSF (a data é a do ogol)"),
+    # RC5-127: mais 8 pares com as rodadas dos dois turnos trocadas no ogol (a data é a do ogol), pelo transfermarkt e pela
+    # RSSSF; Honvéd 1-2 Újpest de 2015/16 é a 16ª pelo transfermarkt (a RSSSF dá 15, mas Honvéd e Újpest já jogam a 15ª
+    # em 1-2/12/2015, e a 16ª de 21/11 só tem 5 jogos sem ele)
+    "4291214": (12, f"o ogol dá a rodada 27; rodada do {_TM} e da RSSSF"),
+    "3579542": (27, f"o ogol dá a rodada 12; rodada do {_TM} e da RSSSF"),
+    "4549123": (5, f"o ogol dá a rodada 16; rodada do {_TM} e da RSSSF"),
+    "4549057": (16, f"o ogol dá a rodada 5; rodada do {_TM} (a RSSSF dá 15, mas os dois clubes já jogam a 15ª em "
+                    f"1-2/12/2015)"),
+    "4549174": (13, f"o ogol dá a rodada 24; rodada do {_TM} e da RSSSF"),
+    "4549105": (24, f"o ogol dá a rodada 13; rodada do {_TM} e da RSSSF"),
+    "4549181": (19, f"o ogol dá a rodada 26; rodada do {_TM} e da RSSSF"),
+    "4549144": (26, f"o ogol dá a rodada 19; rodada do {_TM} e da RSSSF"),
+    "7571065": (2, f"o ogol dá a rodada 13; rodada do {_TM} e da RSSSF"),
+    "7570999": (13, f"o ogol dá a rodada 2; rodada do {_TM} e da RSSSF"),
+    "7571142": (15, f"o ogol dá a rodada 26; rodada do {_TM} e da RSSSF"),
+    "7571076": (26, f"o ogol dá a rodada 15; rodada do {_TM} e da RSSSF"),
+    "9404496": (8, f"o ogol dá a rodada 19; rodada do {_TM} e da RSSSF"),
+    "9404435": (19, f"o ogol dá a rodada 8; rodada do {_TM} e da RSSSF"),
+    "11047977": (4, f"o ogol dá a rodada 15; rodada do {_TM}"),
+    "11047911": (15, f"o ogol dá a rodada 4; rodada do {_TM}"),
 }
 COMPLETA_FD: set = set()
 TRIANGULAR: set = set()
@@ -333,6 +355,8 @@ def ler_wiki(t: str) -> dict:
                 sw = {a: b, b: a}
                 for j in jogos:
                     if {j["m"], j["v"]} & {a, b}:
+                        # o nome da matriz no lado trocado é o do outro clube: não vai para nomes_fonte (RC5-128)
+                        j["sem_nome"] = {k for k in ("m", "v") if j[k] in (a, b)}
                         j["m"], j["v"] = sw.get(j["m"], j["m"]), sw.get(j["v"], j["v"])
                         j["troca"] = f"a matriz da Wikipédia troca os jogos do {a} e do {b}: {motivo}"
         for j in jogos:   # placar da matriz que uma 3ª fonte corrige (HUN1-009)
@@ -539,6 +563,36 @@ def datas_rsssf(t: str) -> list[tuple[set, set, int, int, str]]:
     return res
 
 
+def rodadas_grupos_rsssf(t: str) -> list[tuple[set, set, int, int, int]]:
+    """Jogos dos grupos finais na página da temporada da RSSSF, com a rodada: da seção "Championship Playoff" até a dos
+    play-offs com a 2ª divisão ("Round 23 [Apr 10]", "Ferencváros  3-0 Sopron"). [(mandante, visitante, gols, gols,
+    rodada)] (RC5-126)"""
+    pg = pagina_rsssf(t)
+    if not pg:
+        return []
+    res, dentro, rod = [], False, None
+    for l in pg[0].split("\n"):
+        if re.match(r"^\s*Championship Playoff", l):
+            dentro = True
+            continue
+        if dentro and re.match(r"^\s*(Promotion|Cup|Topscorers|Second Level|2nd Level)", l):
+            break
+        m = re.match(r"^\s*Round (\d+)", l)
+        if dentro and m:
+            rod = int(m.group(1))
+            continue
+        m = re.match(r"^\s*(\S.*?)\s+(\d+)\s*-\s*(\d+)\s+(\S.*?)(?:\s{2,}|\t|\[|$)", l)
+        if dentro and rod and m and not re.match(r"^\s*\d+\.", l):
+            res.append(tuple(nome_rs(GRUPOS_APELIDOS.get(n.strip(), n)) for n in (m.group(1), m.group(4)))
+                       + (int(m.group(2)), int(m.group(3)), rod))
+    return res
+
+
+# nome curto dos grupos finais da RSSSF que o cadastro não lê: "Balaton" é o Siófok renomeado em 2003/04 (hong04: "Siófok FC
+# were renamed Balaton FC")
+GRUPOS_APELIDOS = {"Balaton": "Siófok"}
+
+
 def nome_rs_1(s: str) -> str | None:
     return RSSSF_APELIDOS.get(s.strip().lower()) or clubes.esd(s)
 
@@ -691,7 +745,7 @@ def liga_wiki(t: str, W: dict, pts, ocorr: list[str]) -> dict:
             js.append({"m": j["m"], "v": j["v"], "nm": j["nm"], "nv": j["nv"], "gm": j["gm"], "gv": j["gv"], "fase": "Liga",
                        "grupo": None, "rodada": None, "data": None, "hora": None, "fonte": "Wikipédia (matriz)",
                        "fonte_id": None, "especial": "awd" if j["wo"] else None, "pen": j["pen"],
-                       "campo": (0, 0) if j["wo"] else None, "obs": obs})
+                       "campo": (0, 0) if j["wo"] else None, "obs": obs, "sem_nome": j.get("sem_nome")})
     for (t_, m, v), (venc, motivo) in PENALTI_VENCEDOR.items():   # vencedor dos pênaltis trocado na matriz (HUN1-012)
         cand = [j for j in js if t_ == t and (j["m"], j["v"]) == (m, v) and j["gm"] == j["gv"]]
         if t_ == t and len(cand) != 1:
@@ -715,6 +769,7 @@ def liga_wiki(t: str, W: dict, pts, ocorr: list[str]) -> dict:
             if len(cand) != 1:
                 raise SystemExit(f"{t}: jogo do {vendedor} sem um jogo só na matriz: {m} x {v} {gm}-{gv}")
             j = cand[0]
+            j["sem_nome"] = {k for k in ("m", "v") if j[k] == comprador}   # o nome da matriz é o do comprador (RC5-128)
             j["m"], j["v"], j["data"], j["rodada"] = m, v, data, rodada
             j["fonte"] = "Wikipédia (matriz) + transfermarkt"
             j["obs"] = "; ".join(x for x in (j["obs"], motivo) if x)
@@ -813,6 +868,16 @@ VAGA_VENDIDA = {"1999/00": ("Pécsi MFC", "Gázszer", [
     "nome do Pécsi MFC; clube, data e rodada pelo transfermarkt (D-70)")}
 # temporadas do ogol com fases que ele não separa: a base é a matriz da Wikipédia, com as datas do ogol
 MATRIZ_COM_DATAS_OGOL = {"2000/01", "2001/02"}
+# jogo da matriz decidido fora de campo (a nota explica, sem o "+:-"): (temporada, mandante, visitante) -> (gols, gols,
+# motivo) (RC5-126). As tabelas contam os gols do 3-0
+AWD_MATRIZ: dict[tuple, tuple] = {
+    ("2001/02", "Haladás", "Győri ETO"): (0, 3, "0-3 dado pela federação; em campo, 0-0 (o Haladás escalou seis "
+                                                "estrangeiros, e só cinco eram permitidos; RSSSF: \"Haladás awd Györ "
+                                                "[awarded 0-3; originally 0-0]\", e nota da matriz da Wikipédia)"),
+}
+# grupos finais sem número de rodada no ogol ("POff"/"POut"): rodada da RSSSF, contada dentro da fase (temporada -> rodadas
+# da fase anterior). 2003/04: "Round 23" a "Round 32" nos dois grupos (hong04) = rodadas 1 a 10 (RC5-126)
+RODADA_GRUPOS_RSSSF: dict[str, int] = {"2003/04": 22}
 # grupos finais que levam só os resultados da 1ª fase entre os clubes do mesmo grupo (não todos os jogos da 1ª fase)
 LEVA_SO_DO_GRUPO = {"1945/46"}
 # temporada com fases cuja classificação final é a tabela publicada da última fase (D-74, HUN1-001 e HUN1-002): os clubes
@@ -863,7 +928,7 @@ def liga_wiki_fases(t: str, W: dict, pts, ocorr: list[str]) -> dict:
                            "fonte_id": None, "especial": "awd" if j["wo"] else None, "pen": j["pen"],
                            "campo": (0, 0) if j["wo"] else None,
                            "obs": "; ".join(x for x in (f"nota da matriz da Wikipédia: {j['nota']}" if j["nota"] else "",
-                                                        j.get("troca")) if x) or None})
+                                                        j.get("troca")) if x) or None, "sem_nome": j.get("sem_nome")})
         if not js:
             ocorr.append(f"tabela da fase {fase}{' · ' + grupo if grupo else ''} sem a matriz da Wikipédia")
         # grupo do título e de rebaixamento: a base são os jogos da fase anterior dos seus clubes (a conferência soma os
@@ -1086,14 +1151,35 @@ def main() -> None:
             # fases que o ogol não separa (a rodada recomeça em "R1" na 2ª fase): base na matriz da Wikipédia, que separa as
             # fases; data e hora do ogol, pelo par e pelo placar (um jogo só)
             est = liga_wiki_fases(t, W, pts, ocorr[t])
-            usados_og: set = set()
+            # o mesmo par com o mesmo placar duas vezes (na 1ª fase de três turnos, ou na 1ª fase e no grupo final): os
+            # jogos da matriz, pela ordem das fases, recebem os do ogol pela ordem da data (RC5-126: Vasas 1-1 Győri ETO e
+            # Vasas 2-1 Haladás de 2001/02 ficavam sem data). A rodada é a do ogol, contada dentro da fase (a RSSSF numera
+            # os grupos finais de 2001/02 de 34 a 38: rodada 1 = 34)
+            por_chave = defaultdict(list)
             for j in est["jogos"]:
-                cand = [o for o in ogol[t] if (o["m"], o["v"], o["gm"], o["gv"]) == (j["m"], j["v"], j["gm"], j["gv"])
-                        and id(o) not in usados_og]
-                if len(cand) == 1:
-                    usados_og.add(id(cand[0]))
-                    j["data"], j["hora"] = cand[0]["data"], cand[0]["hora"]
-                    j["fonte"], j["fonte_id"] = "Wikipédia (matriz) + ogol", cand[0]["fonte_id"]
+                por_chave[(j["m"], j["v"], j["gm"], j["gv"])].append(j)
+            og_chave = defaultdict(list)
+            for o in ogol[t]:
+                og_chave[(o["m"], o["v"], o["gm"], o["gv"])].append(o)
+            for k, js_k in por_chave.items():
+                os_k = sorted(og_chave.get(k, []), key=lambda o: (o["data"] or "9999", o["rodada"] or 0))
+                if len(js_k) != len(os_k):
+                    if len(os_k) != 1:
+                        continue
+                    js_k = js_k[:1]   # um só jogo do ogol: vai para o primeiro da matriz (como antes)
+                for j, o in zip(sorted(js_k, key=lambda j: ORDEM_FASES.get(j["fase"], 50)), os_k):
+                    j["data"], j["hora"], j["rodada"] = o["data"], o["hora"], o["rodada"]
+                    j["fonte"], j["fonte_id"] = "Wikipédia (matriz) + ogol", o["fonte_id"]
+                    if o["obs"]:   # data corrigida do ogol (CORRIGE_OGOL)
+                        j["obs"] = "; ".join(x for x in (j["obs"], o["obs"]) if x)
+            for (t_, m, v), (gm, gv, motivo) in AWD_MATRIZ.items():   # W.O. que a nota da matriz explica (RC5-126)
+                cand = [j for j in est["jogos"] if t_ == t and (j["m"], j["v"], j["gm"], j["gv"]) == (m, v, gm, gv)]
+                if t_ == t and len(cand) != 1:
+                    raise SystemExit(f"{t}: W.O. sem o jogo na matriz: {m} x {v} {gm}-{gv}")
+                for j in cand:
+                    j["especial"] = "awd"
+                    j["obs"] = "; ".join(x for x in (f"resultado decidido fora de campo: {motivo}", j["obs"]) if x)
+                    ocorr[t].append(f"{m} x {v}: {gm}-{gv} decidido fora de campo ({motivo})")
             sem_d = [j for j in est["jogos"] if not j["data"]]
             if sem_d:
                 ocorr[t].append(f"{len(sem_d)} jogos da matriz sem um jogo do ogol com o mesmo par e placar: ficam sem data "
@@ -1117,6 +1203,19 @@ def main() -> None:
                 for lado in ("m", "v"):
                     nomes[j[lado]][f"ogol:{j['n' + lado]}"].add(t)
             est = liga_ogol(t, W, ogol[t], ocorr[t])
+            if t in RODADA_GRUPOS_RSSSF:   # grupos finais sem rodada no ogol: a da RSSSF, dentro da fase (RC5-126)
+                rs_rod, antes, n_rod = rodadas_grupos_rsssf(t), RODADA_GRUPOS_RSSSF[t], 0
+                for j in est["jogos"]:
+                    if not j["fase"].startswith("Grupo d") or j["rodada"]:
+                        continue
+                    cand = [x for x in rs_rod if j["m"] in x[0] and j["v"] in x[1] and (x[2], x[3]) == (j["gm"], j["gv"])]
+                    if len(cand) != 1:
+                        raise SystemExit(f"{t}: jogo do grupo final sem uma rodada na RSSSF: {j['m']} x {j['v']} ({j['data']})")
+                    j["rodada"] = cand[0][4] - antes
+                    n_rod += 1
+                ult = max(x[4] for x in rs_rod)
+                ocorr[t].append(f"{n_rod} jogos dos grupos finais sem rodada no ogol: rodada da RSSSF (Round {antes + 1} a "
+                                f"{ult}), contada dentro da fase (1 a {ult - antes})")
         else:
             est = (liga_wiki_fases if len(tabelas_liga(W)) > 1 else liga_wiki)(t, W, pts, ocorr[t])
         if t in FASE_NACIONAL:   # depois da liga de Budapeste: os jogos da fase nacional, fora da tabela
@@ -1252,7 +1351,9 @@ def main() -> None:
                 mz_reg = mz_w
             # ---- mando trocado pelo ogol (HUN1-007): o jogo do ogol que não está na matriz da Wikipédia e cujo par invertido
             # está, com os mesmos gols de cada clube (ou o mesmo placar escrito), fica com o mando da matriz
-            for par in {frozenset((j["m"], j["v"])) for j in jogos if j["fonte"] == "ogol"}:
+            # (pela ordem do 1º jogo de cada par: um conjunto daria a ordem do hash, e o relatório mudava de uma execução
+            # para outra)
+            for par in dict.fromkeys(frozenset((j["m"], j["v"])) for j in jogos if j["fonte"] == "ogol"):
                 js_par = [j for j in jogos if j["fonte"] == "ogol" and j["fase"] in ("Liga", "Fase regular") and not j["especial"]
                           and frozenset((j["m"], j["v"])) == par and j["gm"] is not None and not j.get("mando_certo")]
                 if len(par) != 2 or not js_par:
@@ -1766,6 +1867,8 @@ def main() -> None:
             e, x = j.get("espn"), j.get("fd")
             if j["fonte"] != "ogol":
                 for lado in ("m", "v"):
+                    if lado in (j.get("sem_nome") or ()):   # nome da matriz trocada: é o do outro clube (RC5-128)
+                        continue
                     nomes[j[lado]][f"{'rsssf' if j['fonte'] == 'RSSSF' else 'wikipedia'}:{j['n' + lado]}"].add(t)
             hora = j["hora"]
             if not hora and x and x.get("hora"):
@@ -1894,10 +1997,14 @@ def main() -> None:
         for k, f in enumerate(sorted(fases_ed, key=lambda f: ORDEM_FASES.get(f, 50)), 1):
             tab["fases"].append({"ordem": k, **fases_ed[f]})
         # jogos esperados pela tabela publicada (só nas temporadas de uma fase sem a fase nacional e sem desempates): a ficha
-        # lista as temporadas com jogos a menos ou a mais (HUN1-020)
-        esperados = (sum(pub_wiki(x, pts)[0] for x in etapas[0]["tb"]["ativos"]) // 2
-                     if len(etapas) == 1 and t not in FASE_NACIONAL and not any(j["fase"] != etapas[0]["fase"] for j in jogos)
-                     else None)
+        # lista as temporadas com jogos a menos ou a mais (HUN1-020). O esperado é o do calendário completo: n clubes, cada
+        # par k vezes, com k pelo número de jogos mais comum na tabela (antes era a soma dos jogos da tabela, que esconde o
+        # jogo não disputado de 1905 e os 3 de 1918/19)
+        esperados = None
+        if len(etapas) == 1 and t not in FASE_NACIONAL and not any(j["fase"] != etapas[0]["fase"] for j in jogos):
+            n_cl = len(etapas[0]["tb"]["ativos"])
+            moda = Counter(pub_wiki(x, pts)[0] for x in etapas[0]["tb"]["ativos"]).most_common(1)[0][0]
+            esperados = n_cl * (n_cl - 1) * max(1, round(moda / (n_cl - 1))) // 2 if n_cl > 1 else None
         tab["conferencia"].append({"temporada": t, "jogos": len(jogos), "jogos_esperados": esperados, "tabelas_conferidas": conferidas,
                                    "tabelas_divergentes": divergentes, "gols": gols_ano, "gols_com_autor": autor_ano,
                                    "observacao": f"campeão {clubes.exibicao(campeao)}; lista da RSSSF: {nome_rs or '—'}"})

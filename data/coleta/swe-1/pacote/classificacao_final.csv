@@ -118,7 +118,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1933/34,9,IFK Eskilstuna,20,7,3,10,42,52,17,0,,Wikipédia (ordem oficial),
 1933/34,10,Gefle IF,20,6,4,10,37,56,16,0,,Wikipédia (ordem oficial),
 1933/34,11,IS Halmia,20,3,5,12,23,41,11,0,rebaixado,Wikipédia (ordem oficial),
-1933/34,12,Malmö FF,0,0,0,0,0,0,0,0,rebaixado,Wikipédia (ordem oficial),excluído da Allsvenskan depois de 13 rodadas por pagar os jogadores (contra as regras do amadorismo); os 13 jogos dele não contam na tabela dos outros clubes
+1933/34,12,Malmö FF,0,0,0,0,0,0,0,0,rebaixado,Wikipédia (ordem oficial),"excluído da Allsvenskan depois de 13 rodadas por pagar os jogadores (contra as regras do amadorismo); os 13 jogos dele não contam na tabela dos outros clubes; 13 jogos (5-0-8, 27-38 gols) apagados com a exclusão (Wikipédia inglesa e sueca; a RSSSF dá zeros)"
 1934/35,1,IFK Göteborg,22,15,3,4,48,22,33,0,campeao,Wikipédia (ordem oficial),
 1934/35,2,AIK,22,11,6,5,59,28,28,0,,Wikipédia (ordem oficial),
 1934/35,3,IF Elfsborg,22,13,2,7,59,43,28,0,,Wikipédia (ordem oficial),
@@ -229,10 +229,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1942/43,12,IFK Eskilstuna,22,2,3,17,31,75,7,0,rebaixado,Wikipédia (ordem oficial),
 1943/44,1,Malmö FF,22,17,3,2,54,22,37,0,campeao,Wikipédia (ordem oficial),
 1943/44,2,IF Elfsborg,22,15,2,5,63,30,32,0,,Wikipédia (ordem oficial),
-1943/44,3,AIK,22,16,1,5,54,25,33,0,,Wikipédia (ordem oficial),
+1943/44,3,AIK,22,16,0,6,54,25,32,0,,Wikipédia (ordem oficial),"vitórias, empates, derrotas e pontos da tabela publicada (Wikipédia inglesa e sueca e RSSSF; a matriz das três tem Degerfors 0-0 AIK, que as tabelas contam como vitória do Degerfors); os jogos da matriz somam 16-1-5"
 1943/44,4,IFK Norrköping,22,13,4,5,53,31,30,0,,Wikipédia (ordem oficial),
 1943/44,5,IFK Göteborg,22,12,3,7,69,42,27,0,,Wikipédia (ordem oficial),
-1943/44,6,Degerfors IF,22,8,8,6,42,30,24,0,,Wikipédia (ordem oficial),
+1943/44,6,Degerfors IF,22,9,7,6,42,30,25,0,,Wikipédia (ordem oficial),"vitórias, empates, derrotas e pontos da tabela publicada (Wikipédia inglesa e sueca e RSSSF; a matriz das três tem Degerfors 0-0 AIK, que as tabelas contam como vitória do Degerfors); os jogos da matriz somam 8-8-6"
 1943/44,7,IS Halmia,22,10,1,11,47,56,21,0,,Wikipédia (ordem oficial),
 1943/44,8,GAIS,22,5,5,12,20,48,15,0,,Wikipédia (ordem oficial),
 1943/44,9,Halmstads BK,22,6,2,14,32,53,14,0,,Wikipédia (ordem oficial),
@@ -354,8 +354,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1953/54,5,IFK Norrköping,22,6,12,4,33,28,24,0,,Wikipédia (ordem oficial),
 1953/54,6,Djurgårdens IF,22,7,8,7,44,30,22,0,,Wikipédia (ordem oficial),
 1953/54,7,Malmö FF,22,8,6,8,33,30,22,0,,Wikipédia (ordem oficial),
-1953/54,8,IFK Göteborg,22,7,8,7,23,26,22,0,,Wikipédia (ordem oficial),
-1953/54,9,Kalmar FF,22,9,3,10,32,42,21,0,,Wikipédia (ordem oficial),
+1953/54,8,IFK Göteborg,22,7,8,7,22,26,22,0,,Wikipédia (ordem oficial),"números da tabela publicada (Wikipédia inglesa e sueca e RSSSF, que concordam nos gols); os jogos da matriz somam 22 jogos, 7-8-7 e 23-26 gols"
+1953/54,9,Kalmar FF,22,9,3,10,33,42,21,0,,Wikipédia (ordem oficial),"números da tabela publicada (Wikipédia inglesa e sueca e RSSSF, que concordam nos gols); os jogos da matriz somam 22 jogos, 9-3-10 e 32-42 gols"
 1953/54,10,Sandvikens IF,22,7,5,10,29,37,19,0,rebaixado,Wikipédia (ordem oficial),
 1953/54,11,Jönköpings Södra IF,22,6,5,11,34,41,17,0,rebaixado,Wikipédia (ordem oficial),
 1953/54,12,IF Elfsborg,22,5,5,12,24,48,15,0,rebaixado,Wikipédia (ordem oficial),
@@ -727,10 +727,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1983,12,BK Häcken,22,2,8,12,16,41,12,0,rebaixado,Wikipédia (ordem oficial),
 1984,1,IFK Göteborg,22,14,4,4,43,19,32,0,campeao,Wikipédia (ordem oficial),
 1984,2,IFK Norrköping,22,8,8,6,33,30,24,0,,Wikipédia (ordem oficial),
-1984,3,AIK,22,12,7,3,28,12,31,0,,Wikipédia (ordem oficial),
-1984,4,Malmö FF,22,11,5,6,47,24,27,0,,Wikipédia (ordem oficial),
-1984,5,Hammarby IF,22,11,4,7,42,30,26,0,,Wikipédia (ordem oficial),
-1984,6,IK Brage,22,7,6,9,21,25,20,0,,Wikipédia (ordem oficial),
+1984,3,Hammarby IF,22,11,4,7,42,30,26,0,,Wikipédia (ordem oficial),
+1984,4,IK Brage,22,7,6,9,21,25,20,0,,Wikipédia (ordem oficial),
+1984,5,AIK,22,12,7,3,28,12,31,0,,Wikipédia (ordem oficial),
+1984,6,Malmö FF,22,11,5,6,47,24,27,0,,Wikipédia (ordem oficial),
 1984,7,Kalmar FF,22,5,10,7,17,25,20,0,,Wikipédia (ordem oficial),
 1984,8,Halmstads BK,22,7,5,10,18,26,19,0,,Wikipédia (ordem oficial),
 1984,9,Örgryte IS,22,5,7,10,24,36,17,0,,Wikipédia (ordem oficial),
@@ -809,22 +809,22 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1990,10,IK Brage,22,5,9,8,23,26,24,0,rebaixado,Wikipédia (ordem oficial),
 1990,11,Örgryte IS,22,6,3,13,22,40,21,0,rebaixado,Wikipédia (ordem oficial),
 1990,12,Hammarby IF,22,5,4,13,32,51,19,0,rebaixado,Wikipédia (ordem oficial),
-1991,1,IFK Göteborg,28,15,7,6,43,24,36,-16,campeao,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1991,2,IFK Norrköping,28,11,8,9,42,34,31,-10,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1991,3,Örebro SK,28,12,8,8,32,30,28,-16,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1991,4,Malmö FF,28,10,11,7,29,25,27,-14,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1991,5,Djurgårdens IF,28,9,11,8,43,40,26,-12,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1991,6,AIK,28,10,6,12,31,30,23,-13,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+1991,1,IFK Göteborg,10,6,1,3,14,10,36,17,campeao,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+1991,2,IFK Norrköping,10,6,2,2,18,10,31,11,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+1991,3,Örebro SK,10,3,2,5,7,13,28,17,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+1991,4,Malmö FF,10,3,3,4,9,11,27,15,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+1991,5,Djurgårdens IF,10,3,4,3,16,15,26,13,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+1991,6,AIK,10,3,0,7,10,15,23,14,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 1991,7,Halmstads BK,18,5,6,7,22,22,21,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 1991,8,GAIS,18,5,5,8,22,29,20,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 1991,9,Östers IF,18,3,9,6,23,26,18,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 1991,10,GIF Sundsvall,18,1,7,10,15,42,10,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1992,1,AIK,28,13,8,7,47,29,34,-13,campeao,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1992,2,IFK Norrköping,28,15,5,8,52,37,32,-18,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1992,3,Östers IF,28,12,8,8,54,46,30,-14,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1992,4,Trelleborgs FF,28,11,7,10,43,49,26,-14,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1992,5,IFK Göteborg,28,11,3,14,42,41,25,-11,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-1992,6,Malmö FF,28,10,7,11,33,30,24,-13,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+1992,1,AIK,10,6,2,2,23,11,34,14,campeao,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+1992,2,IFK Norrköping,10,4,2,4,14,18,32,18,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+1992,3,Östers IF,10,4,3,3,18,17,30,15,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+1992,4,Trelleborgs FF,10,4,0,6,23,29,26,14,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+1992,5,IFK Göteborg,10,4,1,5,17,17,25,12,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+1992,6,Malmö FF,10,3,2,5,11,14,24,13,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 1992,7,Djurgårdens IF,18,6,5,7,26,32,23,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 1992,8,Örebro SK,18,4,8,6,17,23,20,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 1992,9,Västra Frölunda IF,18,4,5,9,18,27,17,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
@@ -989,12 +989,12 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2004,4,Djurgårdens IF,26,11,8,7,38,32,41,0,,Wikipédia (ordem oficial),
 2004,5,Kalmar FF,26,10,10,6,27,18,40,0,,Wikipédia (ordem oficial),
 2004,6,Hammarby IF,26,10,7,9,28,28,37,0,,Wikipédia (ordem oficial),
-2004,7,GIF Sundsvall,26,8,8,10,28,30,32,0,,Wikipédia (ordem oficial),
+2004,7,GIF Sundsvall,26,9,7,10,30,29,34,0,,Wikipédia (ordem oficial),
 2004,8,Örebro SK,26,9,6,11,32,45,33,0,rebaixado,Wikipédia (ordem oficial),
 2004,9,IF Elfsborg,26,8,8,10,25,32,32,0,,Wikipédia (ordem oficial),
 2004,10,Helsingborgs IF,26,7,9,10,41,33,30,0,,Wikipédia (ordem oficial),
 2004,11,Landskrona BoIS,26,7,9,10,27,33,30,0,,Wikipédia (ordem oficial),
-2004,12,Örgryte IS,26,6,10,10,25,33,28,0,,Wikipédia (ordem oficial),
+2004,12,Örgryte IS,26,6,9,11,24,35,27,0,,Wikipédia (ordem oficial),
 2004,13,AIK,26,5,10,11,23,35,25,0,rebaixado,Wikipédia (ordem oficial),
 2004,14,Trelleborgs FF,26,2,7,17,18,55,13,0,rebaixado,Wikipédia (ordem oficial),
 2005,1,Djurgårdens IF,26,16,5,5,60,26,53,0,campeao,Wikipédia (ordem oficial),
@@ -1382,20 +1382,20 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1904,17,Verdandi VoIF,1,0,0,1,2,3,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Eliminatória
 1904,18,Westermalms IF,1,0,0,1,2,3,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Eliminatória
 1904,19,IFK Stockholm,1,0,0,1,2,5,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Eliminatória
-1904,20,IK Sleipner,1,0,0,1,0,3,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Eliminatória
+1904,20,IF Sleipner,1,0,0,1,0,3,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Eliminatória
 1904,21,IK Göta,1,0,0,1,2,6,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Eliminatória
 1904,22,IF Drott,1,0,0,1,0,4,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Eliminatória
 1905,1,Örgryte IS,5,5,0,0,22,4,10,0,campeao,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",
 1905,2,IFK Stockholm,9,5,3,1,29,17,13,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",
 1905,3,AIK,6,4,1,1,28,12,9,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Semifinal
-1905,4,Gefle IF,4,4,0,0,12,2,8,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Semifinal
+1905,4,Gefle IF,3,3,0,0,10,1,6,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Semifinal
 1905,5,IFK Köping,4,3,0,1,31,6,6,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Quartas de final
 1905,6,Väsby FK,3,2,0,1,14,11,4,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Quartas de final
 1905,7,Söderhamns IF,2,1,0,1,15,3,2,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Quartas de final
 1905,8,IFK Eskilstuna,2,1,0,1,5,8,2,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Quartas de final
 1905,9,IFK Norrköping,4,2,1,1,8,5,5,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Fase principal
-1905,10,GF Idrott,3,2,0,1,4,4,4,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Fase principal
-1905,11,Sandvikens AIK,4,2,0,2,6,7,4,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Fase principal
+1905,10,Sandvikens AIK,3,2,0,1,5,5,4,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Fase principal
+1905,11,GF Idrott,3,2,0,1,4,4,4,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Fase principal
 1905,12,Strands IF,1,1,0,0,3,0,2,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Fase principal
 1905,13,Göteborgs IF,2,1,0,1,4,4,2,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Fase principal
 1905,14,IFK Örebro,2,1,0,1,8,13,2,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Fase principal
@@ -1409,8 +1409,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1905,22,Västerås SK,1,1,0,0,3,1,2,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 2ª eliminatória
 1905,23,IK Vikingen,2,1,0,1,3,5,2,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 2ª eliminatória
 1905,24,IFK Hudiksvall,2,1,0,1,1,3,2,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 2ª eliminatória
-1905,25,IF Ellnar,2,1,0,1,5,17,2,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 2ª eliminatória
-1905,26,IF Swithiod,3,1,0,2,5,17,2,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 2ª eliminatória
+1905,25,IF Swithiod,2,1,0,1,3,7,2,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 2ª eliminatória
+1905,26,IF Ellnar,2,1,0,1,5,17,2,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 2ª eliminatória
 1905,27,IFK Sala,2,1,0,1,2,15,2,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 2ª eliminatória
 1905,28,Östermalms IF,2,0,1,1,6,7,1,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 2ª eliminatória
 1905,29,IFK Uppsala,1,0,1,0,3,3,1,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 1ª eliminatória
@@ -1434,9 +1434,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1905,47,IFK Göteborg,1,0,0,1,1,4,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 1ª eliminatória
 1905,48,Sandvikens IF,1,0,0,1,0,4,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 1ª eliminatória
 1905,49,Enighet,1,0,0,1,0,7,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 1ª eliminatória
-1905,50,Westermalms IF,1,0,0,1,1,9,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 1ª eliminatória
-1905,51,Malmö Läroverks IF,1,0,0,1,0,8,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 1ª eliminatória
-1905,52,Norrmalms SK,1,0,0,1,0,9,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 1ª eliminatória
+1905,50,IF Svithiod,1,0,0,1,2,10,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 1ª eliminatória
+1905,51,Westermalms IF,1,0,0,1,1,9,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 1ª eliminatória
+1905,52,Malmö Läroverks IF,1,0,0,1,0,8,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 1ª eliminatória
+1905,53,Norrmalms SK,1,0,0,1,0,9,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 1ª eliminatória
 1906,1,Örgryte IS,2,2,0,0,7,4,4,0,campeao,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",
 1906,2,Djurgårdens IF,3,2,0,1,14,6,4,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",
 1906,3,IFK Eskilstuna,2,1,0,1,7,3,2,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Semifinal
@@ -1691,8 +1692,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1917,19,Köpings IS,2,1,0,1,1,1,2,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 2ª eliminatória
 1917,20,Järva IS,2,1,0,1,3,5,2,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 2ª eliminatória
 1917,21,Westermalms IF,2,0,1,1,3,5,1,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 2ª eliminatória
-1917,22,IF Gothia,0,0,0,0,0,0,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 2ª eliminatória
-1917,23,IFK Gävle,0,0,0,0,0,0,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 2ª eliminatória
+1917,22,IFK Gävle,0,0,0,0,0,0,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 2ª eliminatória
+1917,23,Kalmar FF,0,0,0,0,0,0,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 2ª eliminatória
 1917,24,Malmö FF,1,0,0,1,1,4,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 2ª eliminatória
 1917,25,IFK Västerås,1,0,0,1,2,3,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 1ª eliminatória
 1917,26,Johanneshofs IF,1,0,0,1,2,3,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 1ª eliminatória
@@ -1737,10 +1738,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1918,34,Hammarby IF,1,0,0,1,0,8,0,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: 1ª eliminatória
 1919,1,GAIS,7,6,1,0,26,6,13,0,campeao,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",
 1919,2,Djurgårdens IF,6,4,1,1,11,6,9,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",
-1919,3,Sandvikens AIK,5,3,1,1,13,6,7,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Quartas de final
-1919,4,IFK Uddevalla,5,3,1,1,9,8,7,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Quartas de final
-1919,5,Helsingborgs IF,3,2,0,1,13,9,4,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Quartas de final
-1919,6,IFK Eskilstuna,3,2,0,1,3,2,4,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Quartas de final
+1919,3,Helsingborgs IF,3,2,0,1,13,9,4,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Semifinal
+1919,4,IFK Eskilstuna,3,2,0,1,3,2,4,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Semifinal
+1919,5,Sandvikens AIK,5,3,1,1,13,6,7,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Quartas de final
+1919,6,IFK Uddevalla,5,3,1,1,9,8,7,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Quartas de final
 1919,7,IFK Norrköping,2,1,0,1,4,4,2,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Quartas de final
 1919,8,Mariebergs IK,2,1,0,1,3,3,2,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Quartas de final
 1919,9,Hammarby IF,5,3,1,1,11,4,7,0,,"Wikipédia (sv) e RSSSF (copa; campeão oficial em 1º, vice em 2º, depois a fase alcançada)",parou em: Fase principal

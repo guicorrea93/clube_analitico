@@ -1,0 +1,1625 @@
+{
+"url": "https://www.transfermarkt.com/1-hnl/gesamtspielplan/wettbewerb/KR1/saison_id/2016",
+"jogos": [
+{
+"rodada": 1,
+"data": "2016-07-15",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Inter Zapresic",
+"gm": 2,
+"gv": 0,
+"id": "2710511"
+},
+{
+"rodada": 1,
+"data": "2016-07-16",
+"mandante": "NK Istra 1961",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 1,
+"id": "2710515"
+},
+{
+"rodada": 1,
+"data": "2016-07-16",
+"mandante": "RNK Split",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 3,
+"id": "2710514"
+},
+{
+"rodada": 1,
+"data": "2016-07-17",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 3,
+"gv": 1,
+"id": "2710513"
+},
+{
+"rodada": 1,
+"data": "2016-07-17",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 2,
+"id": "2710512"
+},
+{
+"rodada": 2,
+"data": "2016-07-22",
+"mandante": "HNK Rijeka",
+"visitante": "NK Istra 1961",
+"gm": 4,
+"gv": 1,
+"id": "2720692"
+},
+{
+"rodada": 2,
+"data": "2016-07-23",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 3,
+"gv": 2,
+"id": "2720695"
+},
+{
+"rodada": 2,
+"data": "2016-07-23",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 2,
+"id": "2720691"
+},
+{
+"rodada": 2,
+"data": "2016-07-24",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "RNK Split",
+"gm": 0,
+"gv": 0,
+"id": "2720693"
+},
+{
+"rodada": 2,
+"data": "2016-08-10",
+"mandante": "HNK Hajduk Split",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 4,
+"id": "2724018"
+},
+{
+"rodada": 3,
+"data": "2016-07-29",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 1,
+"id": "2726213"
+},
+{
+"rodada": 3,
+"data": "2016-07-30",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Inter Zapresic",
+"gm": 3,
+"gv": 3,
+"id": "2726212"
+},
+{
+"rodada": 3,
+"data": "2016-07-31",
+"mandante": "NK Istra 1961",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "2726215"
+},
+{
+"rodada": 3,
+"data": "2016-07-31",
+"mandante": "NK Osijek",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 1,
+"id": "2726216"
+},
+{
+"rodada": 3,
+"data": "2016-07-31",
+"mandante": "RNK Split",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 1,
+"id": "2726214"
+},
+{
+"rodada": 4,
+"data": "2016-08-05",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "RNK Split",
+"gm": 0,
+"gv": 0,
+"id": "2729171"
+},
+{
+"rodada": 4,
+"data": "2016-08-06",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 2,
+"id": "2729170"
+},
+{
+"rodada": 4,
+"data": "2016-08-07",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 1,
+"id": "2729167"
+},
+{
+"rodada": 4,
+"data": "2016-08-07",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Istra 1961",
+"gm": 4,
+"gv": 0,
+"id": "2729164"
+},
+{
+"rodada": 4,
+"data": "2016-08-08",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 3,
+"id": "2729169"
+},
+{
+"rodada": 5,
+"data": "2016-08-12",
+"mandante": "RNK Split",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 2,
+"gv": 2,
+"id": "2729166"
+},
+{
+"rodada": 5,
+"data": "2016-08-13",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Inter Zapresic",
+"gm": 2,
+"gv": 1,
+"id": "2729168"
+},
+{
+"rodada": 5,
+"data": "2016-08-13",
+"mandante": "HNK Rijeka",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "2729165"
+},
+{
+"rodada": 5,
+"data": "2016-08-14",
+"mandante": "NK Istra 1961",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 0,
+"gv": 0,
+"id": "2729162"
+},
+{
+"rodada": 5,
+"data": "2016-08-14",
+"mandante": "NK Osijek",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 1,
+"id": "2729163"
+},
+{
+"rodada": 6,
+"data": "2016-08-19",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "RNK Split",
+"gm": 1,
+"gv": 0,
+"id": "2729176"
+},
+{
+"rodada": 6,
+"data": "2016-08-20",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Istra 1961",
+"gm": 1,
+"gv": 1,
+"id": "2729178"
+},
+{
+"rodada": 6,
+"data": "2016-08-20",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 3,
+"id": "2729179"
+},
+{
+"rodada": 6,
+"data": "2016-08-21",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 2,
+"gv": 1,
+"id": "2729181"
+},
+{
+"rodada": 6,
+"data": "2016-08-21",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Rijeka",
+"gm": 2,
+"gv": 4,
+"id": "2729175"
+},
+{
+"rodada": 7,
+"data": "2016-08-26",
+"mandante": "RNK Split",
+"visitante": "NK Inter Zapresic",
+"gm": 0,
+"gv": 0,
+"id": "2729173"
+},
+{
+"rodada": 7,
+"data": "2016-08-27",
+"mandante": "NK Osijek",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 2,
+"gv": 0,
+"id": "2729177"
+},
+{
+"rodada": 7,
+"data": "2016-08-27",
+"mandante": "HNK Rijeka",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 0,
+"id": "2729174"
+},
+{
+"rodada": 7,
+"data": "2016-08-28",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 2,
+"id": "2729172"
+},
+{
+"rodada": 7,
+"data": "2016-08-28",
+"mandante": "NK Istra 1961",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 2,
+"id": "2729180"
+},
+{
+"rodada": 8,
+"data": "2016-09-09",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 1,
+"id": "2729184"
+},
+{
+"rodada": 8,
+"data": "2016-09-10",
+"mandante": "RNK Split",
+"visitante": "NK Istra 1961",
+"gm": 0,
+"gv": 3,
+"id": "2729189"
+},
+{
+"rodada": 8,
+"data": "2016-09-10",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 1,
+"id": "2729187"
+},
+{
+"rodada": 8,
+"data": "2016-09-11",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 2,
+"gv": 3,
+"id": "2729183"
+},
+{
+"rodada": 8,
+"data": "2016-09-11",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 0,
+"id": "2729190"
+},
+{
+"rodada": 9,
+"data": "2016-09-16",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 4,
+"gv": 0,
+"id": "2729191"
+},
+{
+"rodada": 9,
+"data": "2016-09-17",
+"mandante": "NK Istra 1961",
+"visitante": "NK Inter Zapresic",
+"gm": 4,
+"gv": 1,
+"id": "2729182"
+},
+{
+"rodada": 9,
+"data": "2016-09-17",
+"mandante": "HNK Hajduk Split",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 4,
+"gv": 0,
+"id": "2729188"
+},
+{
+"rodada": 9,
+"data": "2016-09-18",
+"mandante": "NK Osijek",
+"visitante": "RNK Split",
+"gm": 3,
+"gv": 0,
+"id": "2729186"
+},
+{
+"rodada": 9,
+"data": "2016-09-18",
+"mandante": "HNK Rijeka",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 5,
+"gv": 2,
+"id": "2729185"
+},
+{
+"rodada": 10,
+"data": "2016-09-23",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 1,
+"id": "2729198"
+},
+{
+"rodada": 10,
+"data": "2016-09-24",
+"mandante": "NK Inter Zapresic",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 1,
+"id": "2729192"
+},
+{
+"rodada": 10,
+"data": "2016-09-24",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 6,
+"gv": 1,
+"id": "2729200"
+},
+{
+"rodada": 10,
+"data": "2016-09-25",
+"mandante": "NK Osijek",
+"visitante": "NK Istra 1961",
+"gm": 1,
+"gv": 1,
+"id": "2729193"
+},
+{
+"rodada": 10,
+"data": "2016-09-25",
+"mandante": "HNK Rijeka",
+"visitante": "RNK Split",
+"gm": 2,
+"gv": 0,
+"id": "2729196"
+},
+{
+"rodada": 11,
+"data": "2016-09-30",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 2,
+"id": "2729199"
+},
+{
+"rodada": 11,
+"data": "2016-10-01",
+"mandante": "RNK Split",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 0,
+"gv": 2,
+"id": "2729195"
+},
+{
+"rodada": 11,
+"data": "2016-10-01",
+"mandante": "NK Osijek",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 1,
+"id": "2729201"
+},
+{
+"rodada": 11,
+"data": "2016-10-02",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 0,
+"id": "2729194"
+},
+{
+"rodada": 11,
+"data": "2016-10-02",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 0,
+"gv": 0,
+"id": "2729197"
+},
+{
+"rodada": 12,
+"data": "2016-10-14",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 1,
+"id": "2729204"
+},
+{
+"rodada": 12,
+"data": "2016-10-15",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Istra 1961",
+"gm": 2,
+"gv": 1,
+"id": "2729203"
+},
+{
+"rodada": 12,
+"data": "2016-10-15",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 1,
+"gv": 0,
+"id": "2729202"
+},
+{
+"rodada": 12,
+"data": "2016-10-16",
+"mandante": "HNK Rijeka",
+"visitante": "NK Osijek",
+"gm": 3,
+"gv": 0,
+"id": "2729205"
+},
+{
+"rodada": 12,
+"data": "2016-10-16",
+"mandante": "HNK Hajduk Split",
+"visitante": "RNK Split",
+"gm": 2,
+"gv": 1,
+"id": "2729206"
+},
+{
+"rodada": 13,
+"data": "2016-10-21",
+"mandante": "RNK Split",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 3,
+"gv": 0,
+"id": "2729214"
+},
+{
+"rodada": 13,
+"data": "2016-10-22",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 0,
+"id": "2729207"
+},
+{
+"rodada": 13,
+"data": "2016-10-22",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 3,
+"gv": 0,
+"id": "2729209"
+},
+{
+"rodada": 13,
+"data": "2016-10-23",
+"mandante": "NK Osijek",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "2729213"
+},
+{
+"rodada": 13,
+"data": "2016-10-23",
+"mandante": "HNK Rijeka",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 0,
+"id": "2729210"
+},
+{
+"rodada": 14,
+"data": "2016-10-29",
+"mandante": "NK Inter Zapresic",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 1,
+"id": "2729215"
+},
+{
+"rodada": 14,
+"data": "2016-10-29",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Istra 1961",
+"gm": 2,
+"gv": 0,
+"id": "2729212"
+},
+{
+"rodada": 14,
+"data": "2016-10-30",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 2,
+"id": "2729211"
+},
+{
+"rodada": 14,
+"data": "2016-10-30",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 0,
+"id": "2729216"
+},
+{
+"rodada": 14,
+"data": "2016-10-31",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "RNK Split",
+"gm": 1,
+"gv": 0,
+"id": "2729208"
+},
+{
+"rodada": 15,
+"data": "2016-11-04",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Inter Zapresic",
+"gm": 0,
+"gv": 1,
+"id": "2729223"
+},
+{
+"rodada": 15,
+"data": "2016-11-05",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Hajduk Split",
+"gm": 2,
+"gv": 1,
+"id": "2729224"
+},
+{
+"rodada": 15,
+"data": "2016-11-05",
+"mandante": "NK Osijek",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 0,
+"id": "2729220"
+},
+{
+"rodada": 15,
+"data": "2016-11-06",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 3,
+"gv": 2,
+"id": "2729222"
+},
+{
+"rodada": 15,
+"data": "2016-11-06",
+"mandante": "RNK Split",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 1,
+"id": "2729225"
+},
+{
+"rodada": 16,
+"data": "2016-11-18",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Istra 1961",
+"gm": 1,
+"gv": 1,
+"id": "2729218"
+},
+{
+"rodada": 16,
+"data": "2016-11-19",
+"mandante": "NK Inter Zapresic",
+"visitante": "RNK Split",
+"gm": 2,
+"gv": 0,
+"id": "2729221"
+},
+{
+"rodada": 16,
+"data": "2016-11-19",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "2729217"
+},
+{
+"rodada": 16,
+"data": "2016-11-20",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 2,
+"id": "2729219"
+},
+{
+"rodada": 16,
+"data": "2016-11-20",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 0,
+"id": "2729226"
+},
+{
+"rodada": 17,
+"data": "2016-11-25",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 0,
+"gv": 2,
+"id": "2729231"
+},
+{
+"rodada": 17,
+"data": "2016-11-26",
+"mandante": "NK Istra 1961",
+"visitante": "RNK Split",
+"gm": 1,
+"gv": 0,
+"id": "2729229"
+},
+{
+"rodada": 17,
+"data": "2016-11-26",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 2,
+"gv": 0,
+"id": "2729230"
+},
+{
+"rodada": 17,
+"data": "2016-11-27",
+"mandante": "NK Osijek",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 2,
+"id": "2729227"
+},
+{
+"rodada": 17,
+"data": "2016-11-27",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Inter Zapresic",
+"gm": 2,
+"gv": 0,
+"id": "2729228"
+},
+{
+"rodada": 18,
+"data": "2016-12-03",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 1,
+"id": "2729235"
+},
+{
+"rodada": 18,
+"data": "2016-12-03",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 4,
+"id": "2729236"
+},
+{
+"rodada": 18,
+"data": "2016-12-04",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Hajduk Split",
+"gm": 2,
+"gv": 1,
+"id": "2729240"
+},
+{
+"rodada": 18,
+"data": "2016-12-04",
+"mandante": "RNK Split",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 1,
+"id": "2729233"
+},
+{
+"rodada": 18,
+"data": "2016-12-05",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Istra 1961",
+"gm": 2,
+"gv": 2,
+"id": "2729234"
+},
+{
+"rodada": 19,
+"data": "2016-12-09",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Inter Zapresic",
+"gm": 2,
+"gv": 0,
+"id": "2729232"
+},
+{
+"rodada": 19,
+"data": "2016-12-10",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 2,
+"id": "2729241"
+},
+{
+"rodada": 19,
+"data": "2016-12-10",
+"mandante": "NK Istra 1961",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 3,
+"id": "2729237"
+},
+{
+"rodada": 19,
+"data": "2016-12-11",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 3,
+"gv": 1,
+"id": "2729238"
+},
+{
+"rodada": 19,
+"data": "2016-12-11",
+"mandante": "RNK Split",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 2,
+"id": "2729239"
+},
+{
+"rodada": 20,
+"data": "2016-12-16",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 2,
+"id": "2729243"
+},
+{
+"rodada": 20,
+"data": "2016-12-17",
+"mandante": "HNK Hajduk Split",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 1,
+"id": "2729242"
+},
+{
+"rodada": 20,
+"data": "2016-12-17",
+"mandante": "HNK Rijeka",
+"visitante": "NK Istra 1961",
+"gm": 1,
+"gv": 0,
+"id": "2729250"
+},
+{
+"rodada": 20,
+"data": "2016-12-18",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 4,
+"gv": 0,
+"id": "2729247"
+},
+{
+"rodada": 20,
+"data": "2016-12-18",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "RNK Split",
+"gm": 3,
+"gv": 0,
+"id": "2729244"
+},
+{
+"rodada": 21,
+"data": "2017-02-17",
+"mandante": "NK Istra 1961",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "2729249"
+},
+{
+"rodada": 21,
+"data": "2017-02-18",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 1,
+"id": "2729248"
+},
+{
+"rodada": 21,
+"data": "2017-02-18",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 0,
+"id": "2729251"
+},
+{
+"rodada": 21,
+"data": "2017-02-19",
+"mandante": "NK Osijek",
+"visitante": "HNK Rijeka",
+"gm": 2,
+"gv": 3,
+"id": "2729245"
+},
+{
+"rodada": 21,
+"data": "2017-02-19",
+"mandante": "RNK Split",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 1,
+"id": "2729246"
+},
+{
+"rodada": 22,
+"data": "2017-02-24",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Istra 1961",
+"gm": 4,
+"gv": 0,
+"id": "2729255"
+},
+{
+"rodada": 22,
+"data": "2017-02-25",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "RNK Split",
+"gm": 0,
+"gv": 1,
+"id": "2729252"
+},
+{
+"rodada": 22,
+"data": "2017-02-25",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 0,
+"id": "2729256"
+},
+{
+"rodada": 22,
+"data": "2017-02-26",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 2,
+"id": "2729254"
+},
+{
+"rodada": 22,
+"data": "2017-02-26",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 2,
+"id": "2729253"
+},
+{
+"rodada": 23,
+"data": "2017-03-03",
+"mandante": "NK Istra 1961",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 0,
+"gv": 0,
+"id": "2729258"
+},
+{
+"rodada": 23,
+"data": "2017-03-04",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Inter Zapresic",
+"gm": 2,
+"gv": 0,
+"id": "2729257"
+},
+{
+"rodada": 23,
+"data": "2017-03-04",
+"mandante": "HNK Rijeka",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 2,
+"gv": 1,
+"id": "2729261"
+},
+{
+"rodada": 23,
+"data": "2017-03-05",
+"mandante": "NK Osijek",
+"visitante": "HNK Hajduk Split",
+"gm": 2,
+"gv": 1,
+"id": "2729259"
+},
+{
+"rodada": 23,
+"data": "2017-03-05",
+"mandante": "RNK Split",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 1,
+"gv": 0,
+"id": "2729265"
+},
+{
+"rodada": 24,
+"data": "2017-03-10",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 0,
+"gv": 0,
+"id": "2729266"
+},
+{
+"rodada": 24,
+"data": "2017-03-11",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "RNK Split",
+"gm": 4,
+"gv": 0,
+"id": "2729264"
+},
+{
+"rodada": 24,
+"data": "2017-03-11",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 1,
+"id": "2729262"
+},
+{
+"rodada": 24,
+"data": "2017-03-12",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Istra 1961",
+"gm": 0,
+"gv": 2,
+"id": "2729260"
+},
+{
+"rodada": 24,
+"data": "2017-03-12",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 2,
+"id": "2729263"
+},
+{
+"rodada": 25,
+"data": "2017-03-17",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 0,
+"id": "2729273"
+},
+{
+"rodada": 25,
+"data": "2017-03-18",
+"mandante": "RNK Split",
+"visitante": "NK Inter Zapresic",
+"gm": 0,
+"gv": 0,
+"id": "2729272"
+},
+{
+"rodada": 25,
+"data": "2017-03-18",
+"mandante": "NK Osijek",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 2,
+"gv": 0,
+"id": "2729270"
+},
+{
+"rodada": 25,
+"data": "2017-03-19",
+"mandante": "NK Istra 1961",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 3,
+"id": "2729267"
+},
+{
+"rodada": 25,
+"data": "2017-03-19",
+"mandante": "HNK Rijeka",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 3,
+"gv": 2,
+"id": "2729268"
+},
+{
+"rodada": 26,
+"data": "2017-03-31",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 3,
+"id": "2729275"
+},
+{
+"rodada": 26,
+"data": "2017-04-01",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "2729269"
+},
+{
+"rodada": 26,
+"data": "2017-04-01",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 1,
+"id": "2729274"
+},
+{
+"rodada": 26,
+"data": "2017-04-02",
+"mandante": "RNK Split",
+"visitante": "NK Istra 1961",
+"gm": 0,
+"gv": 1,
+"id": "2729271"
+},
+{
+"rodada": 26,
+"data": "2017-04-02",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 3,
+"id": "2729276"
+},
+{
+"rodada": 27,
+"data": "2017-04-07",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 4,
+"gv": 1,
+"id": "2729282"
+},
+{
+"rodada": 27,
+"data": "2017-04-08",
+"mandante": "HNK Hajduk Split",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 1,
+"id": "2729279"
+},
+{
+"rodada": 27,
+"data": "2017-04-08",
+"mandante": "HNK Rijeka",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "2729280"
+},
+{
+"rodada": 27,
+"data": "2017-04-09",
+"mandante": "NK Istra 1961",
+"visitante": "NK Inter Zapresic",
+"gm": 1,
+"gv": 0,
+"id": "2729278"
+},
+{
+"rodada": 27,
+"data": "2017-04-09",
+"mandante": "NK Osijek",
+"visitante": "RNK Split",
+"gm": 4,
+"gv": 0,
+"id": "2729277"
+},
+{
+"rodada": 28,
+"data": "2017-04-14",
+"mandante": "HNK Hajduk Split",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 3,
+"gv": 0,
+"id": "2729283"
+},
+{
+"rodada": 28,
+"data": "2017-04-14",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 1,
+"gv": 2,
+"id": "2729284"
+},
+{
+"rodada": 28,
+"data": "2017-04-15",
+"mandante": "HNK Rijeka",
+"visitante": "RNK Split",
+"gm": 2,
+"gv": 0,
+"id": "2729285"
+},
+{
+"rodada": 28,
+"data": "2017-04-15",
+"mandante": "NK Inter Zapresic",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 1,
+"gv": 1,
+"id": "2729281"
+},
+{
+"rodada": 28,
+"data": "2017-04-15",
+"mandante": "NK Osijek",
+"visitante": "NK Istra 1961",
+"gm": 2,
+"gv": 0,
+"id": "2729286"
+},
+{
+"rodada": 29,
+"data": "2017-04-21",
+"mandante": "NK Osijek",
+"visitante": "NK Inter Zapresic",
+"gm": 2,
+"gv": 1,
+"id": "2729293"
+},
+{
+"rodada": 29,
+"data": "2017-04-21",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 3,
+"gv": 1,
+"id": "2729295"
+},
+{
+"rodada": 29,
+"data": "2017-04-22",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 2,
+"id": "2729296"
+},
+{
+"rodada": 29,
+"data": "2017-04-22",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 1,
+"id": "2729287"
+},
+{
+"rodada": 29,
+"data": "2017-04-23",
+"mandante": "RNK Split",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 0,
+"gv": 0,
+"id": "2729290"
+},
+{
+"rodada": 30,
+"data": "2017-04-25",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 2,
+"gv": 1,
+"id": "2729291"
+},
+{
+"rodada": 30,
+"data": "2017-04-25",
+"mandante": "HNK Rijeka",
+"visitante": "NK Osijek",
+"gm": 2,
+"gv": 0,
+"id": "2729289"
+},
+{
+"rodada": 30,
+"data": "2017-04-26",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Istra 1961",
+"gm": 1,
+"gv": 0,
+"id": "2729294"
+},
+{
+"rodada": 30,
+"data": "2017-04-26",
+"mandante": "NK Inter Zapresic",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 1,
+"gv": 1,
+"id": "2729292"
+},
+{
+"rodada": 30,
+"data": "2017-04-26",
+"mandante": "HNK Hajduk Split",
+"visitante": "RNK Split",
+"gm": 5,
+"gv": 2,
+"id": "2729288"
+},
+{
+"rodada": 31,
+"data": "2017-04-29",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 6,
+"gv": 0,
+"id": "2729298"
+},
+{
+"rodada": 31,
+"data": "2017-04-29",
+"mandante": "HNK Rijeka",
+"visitante": "NK Inter Zapresic",
+"gm": 2,
+"gv": 0,
+"id": "2729297"
+},
+{
+"rodada": 31,
+"data": "2017-04-30",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Hajduk Split",
+"gm": 0,
+"gv": 2,
+"id": "2729301"
+},
+{
+"rodada": 31,
+"data": "2017-04-30",
+"mandante": "RNK Split",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 0,
+"gv": 0,
+"id": "2729300"
+},
+{
+"rodada": 31,
+"data": "2017-05-01",
+"mandante": "NK Osijek",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 0,
+"id": "2729299"
+},
+{
+"rodada": 32,
+"data": "2017-05-04",
+"mandante": "NK Inter Zapresic",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 3,
+"id": "2729305"
+},
+{
+"rodada": 32,
+"data": "2017-05-06",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Osijek",
+"gm": 5,
+"gv": 1,
+"id": "2729306"
+},
+{
+"rodada": 32,
+"data": "2017-05-06",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 1,
+"gv": 0,
+"id": "2729309"
+},
+{
+"rodada": 32,
+"data": "2017-05-07",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "NK Istra 1961",
+"gm": 2,
+"gv": 0,
+"id": "2729311"
+},
+{
+"rodada": 32,
+"data": "2017-05-07",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "RNK Split",
+"gm": 1,
+"gv": 0,
+"id": "2729302"
+},
+{
+"rodada": 33,
+"data": "2017-05-12",
+"mandante": "NK Istra 1961",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 1,
+"gv": 2,
+"id": "2729310"
+},
+{
+"rodada": 33,
+"data": "2017-05-12",
+"mandante": "RNK Split",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 1,
+"id": "2729303"
+},
+{
+"rodada": 33,
+"data": "2017-05-13",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "NK Inter Zapresic",
+"gm": 2,
+"gv": 0,
+"id": "2729308"
+},
+{
+"rodada": 33,
+"data": "2017-05-13",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Hajduk Split",
+"gm": 2,
+"gv": 0,
+"id": "2729304"
+},
+{
+"rodada": 33,
+"data": "2017-05-13",
+"mandante": "NK Osijek",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 3,
+"gv": 0,
+"id": "2729307"
+},
+{
+"rodada": 34,
+"data": "2017-05-16",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Osijek",
+"gm": 1,
+"gv": 1,
+"id": "2729314"
+},
+{
+"rodada": 34,
+"data": "2017-05-16",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "2729316"
+},
+{
+"rodada": 34,
+"data": "2017-05-17",
+"mandante": "NK Inter Zapresic",
+"visitante": "RNK Split",
+"gm": 1,
+"gv": 0,
+"id": "2729315"
+},
+{
+"rodada": 34,
+"data": "2017-05-17",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "NK Istra 1961",
+"gm": 2,
+"gv": 1,
+"id": "2729320"
+},
+{
+"rodada": 34,
+"data": "2017-05-17",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Rijeka",
+"gm": 0,
+"gv": 2,
+"id": "2729313"
+},
+{
+"rodada": 35,
+"data": "2017-05-20",
+"mandante": "NK Lokomotiva Zagreb",
+"visitante": "Slaven Belupo Koprivnica",
+"gm": 2,
+"gv": 1,
+"id": "2729312"
+},
+{
+"rodada": 35,
+"data": "2017-05-20",
+"mandante": "HNK Hajduk Split",
+"visitante": "NK Inter Zapresic",
+"gm": 6,
+"gv": 0,
+"id": "2729319"
+},
+{
+"rodada": 35,
+"data": "2017-05-21",
+"mandante": "NK Osijek",
+"visitante": "GNK Dinamo Zagreb",
+"gm": 0,
+"gv": 1,
+"id": "2729318"
+},
+{
+"rodada": 35,
+"data": "2017-05-21",
+"mandante": "HNK Rijeka",
+"visitante": "HNK Cibalia Vinkovci",
+"gm": 4,
+"gv": 0,
+"id": "2729317"
+},
+{
+"rodada": 35,
+"data": "2017-05-22",
+"mandante": "NK Istra 1961",
+"visitante": "RNK Split",
+"gm": 1,
+"gv": 0,
+"id": "2729321"
+},
+{
+"rodada": 36,
+"data": "2017-05-26",
+"mandante": "Slaven Belupo Koprivnica",
+"visitante": "HNK Hajduk Split",
+"gm": 1,
+"gv": 2,
+"id": "2729324"
+},
+{
+"rodada": 36,
+"data": "2017-05-26",
+"mandante": "HNK Cibalia Vinkovci",
+"visitante": "NK Lokomotiva Zagreb",
+"gm": 1,
+"gv": 1,
+"id": "2729323"
+},
+{
+"rodada": 36,
+"data": "2017-05-26",
+"mandante": "RNK Split",
+"visitante": "NK Osijek",
+"gm": 0,
+"gv": 1,
+"id": "2729326"
+},
+{
+"rodada": 36,
+"data": "2017-05-27",
+"mandante": "NK Inter Zapresic",
+"visitante": "NK Istra 1961",
+"gm": 0,
+"gv": 3,
+"id": "2729322"
+},
+{
+"rodada": 36,
+"data": "2017-05-27",
+"mandante": "GNK Dinamo Zagreb",
+"visitante": "HNK Rijeka",
+"gm": 5,
+"gv": 2,
+"id": "2729325"
+}
+]
+}

@@ -1,0 +1,1922 @@
+[
+{
+"id": "2656340",
+"data": "2016-04-02",
+"gm": 3,
+"gv": 1,
+"m": "Malmö FF",
+"v": "IFK Norrköping"
+},
+{
+"id": "2656341",
+"data": "2016-04-02",
+"gm": 0,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "Jönköpings Södra IF"
+},
+{
+"id": "2656342",
+"data": "2016-04-03",
+"gm": 2,
+"gv": 1,
+"m": "BK Häcken",
+"v": "IF Elfsborg"
+},
+{
+"id": "2656343",
+"data": "2016-04-03",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "GIF Sundsvall"
+},
+{
+"id": "2656344",
+"data": "2016-04-03",
+"gm": 1,
+"gv": 1,
+"m": "Gefle IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2656345",
+"data": "2016-04-03",
+"gm": 0,
+"gv": 2,
+"m": "Falkenbergs FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "2656346",
+"data": "2016-04-03",
+"gm": 0,
+"gv": 2,
+"m": "Örebro SK",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2656347",
+"data": "2016-04-04",
+"gm": 1,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Östersunds FK"
+},
+{
+"id": "2678418",
+"data": "2016-04-06",
+"gm": 1,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "BK Häcken"
+},
+{
+"id": "2678419",
+"data": "2016-04-06",
+"gm": 4,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "Kalmar FF"
+},
+{
+"id": "2678420",
+"data": "2016-04-06",
+"gm": 3,
+"gv": 2,
+"m": "Jönköpings Södra IF",
+"v": "Malmö FF"
+},
+{
+"id": "2678421",
+"data": "2016-04-07",
+"gm": 0,
+"gv": 2,
+"m": "Östersunds FK",
+"v": "AIK"
+},
+{
+"id": "2678422",
+"data": "2016-04-07",
+"gm": 1,
+"gv": 2,
+"m": "GIF Sundsvall",
+"v": "Gefle IF"
+},
+{
+"id": "2678423",
+"data": "2016-04-07",
+"gm": 1,
+"gv": 3,
+"m": "Helsingborgs IF",
+"v": "Örebro SK"
+},
+{
+"id": "2678424",
+"data": "2016-04-07",
+"gm": 5,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Falkenbergs FF"
+},
+{
+"id": "2678425",
+"data": "2016-04-07",
+"gm": 4,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Hammarby IF"
+},
+{
+"id": "2678426",
+"data": "2016-04-09",
+"gm": 1,
+"gv": 2,
+"m": "BK Häcken",
+"v": "IFK Norrköping"
+},
+{
+"id": "2678427",
+"data": "2016-04-10",
+"gm": 1,
+"gv": 2,
+"m": "Gefle IF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2678428",
+"data": "2016-04-10",
+"gm": 5,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2678429",
+"data": "2016-04-10",
+"gm": 1,
+"gv": 2,
+"m": "Falkenbergs FF",
+"v": "Östersunds FK"
+},
+{
+"id": "2678430",
+"data": "2016-04-10",
+"gm": 3,
+"gv": 2,
+"m": "Kalmar FF",
+"v": "IF Elfsborg"
+},
+{
+"id": "2678431",
+"data": "2016-04-11",
+"gm": 3,
+"gv": 3,
+"m": "AIK",
+"v": "IFK Göteborg"
+},
+{
+"id": "2678432",
+"data": "2016-04-11",
+"gm": 1,
+"gv": 2,
+"m": "Malmö FF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "2678433",
+"data": "2016-04-11",
+"gm": 2,
+"gv": 1,
+"m": "Örebro SK",
+"v": "Jönköpings Södra IF"
+},
+{
+"id": "2682231",
+"data": "2016-04-15",
+"gm": 2,
+"gv": 1,
+"m": "Östersunds FK",
+"v": "BK Häcken"
+},
+{
+"id": "2682232",
+"data": "2016-04-16",
+"gm": 3,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "Falkenbergs FF"
+},
+{
+"id": "2682233",
+"data": "2016-04-17",
+"gm": 1,
+"gv": 0,
+"m": "Jönköpings Södra IF",
+"v": "Gefle IF"
+},
+{
+"id": "2682234",
+"data": "2016-04-17",
+"gm": 4,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "AIK"
+},
+{
+"id": "2682235",
+"data": "2016-04-17",
+"gm": 1,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Kalmar FF"
+},
+{
+"id": "2682236",
+"data": "2016-04-18",
+"gm": 0,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Malmö FF"
+},
+{
+"id": "2682237",
+"data": "2016-04-18",
+"gm": 3,
+"gv": 1,
+"m": "GIF Sundsvall",
+"v": "Örebro SK"
+},
+{
+"id": "2682238",
+"data": "2016-04-19",
+"gm": 1,
+"gv": 3,
+"m": "Djurgårdens IF",
+"v": "Hammarby IF"
+},
+{
+"id": "2684239",
+"data": "2016-04-22",
+"gm": 2,
+"gv": 1,
+"m": "Falkenbergs FF",
+"v": "IFK Norrköping"
+},
+{
+"id": "2684240",
+"data": "2016-04-23",
+"gm": 1,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Jönköpings Södra IF"
+},
+{
+"id": "2684241",
+"data": "2016-04-23",
+"gm": 0,
+"gv": 0,
+"m": "Gefle IF",
+"v": "Östersunds FK"
+},
+{
+"id": "2684242",
+"data": "2016-04-24",
+"gm": 1,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2684243",
+"data": "2016-04-24",
+"gm": 0,
+"gv": 1,
+"m": "BK Häcken",
+"v": "GIF Sundsvall"
+},
+{
+"id": "2684244",
+"data": "2016-04-24",
+"gm": 3,
+"gv": 2,
+"m": "Örebro SK",
+"v": "IFK Göteborg"
+},
+{
+"id": "2684245",
+"data": "2016-04-25",
+"gm": 2,
+"gv": 1,
+"m": "AIK",
+"v": "IF Elfsborg"
+},
+{
+"id": "2684246",
+"data": "2016-04-25",
+"gm": 2,
+"gv": 3,
+"m": "Kalmar FF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2685557",
+"data": "2016-04-26",
+"gm": 3,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "Hammarby IF"
+},
+{
+"id": "2685558",
+"data": "2016-04-27",
+"gm": 0,
+"gv": 3,
+"m": "IFK Göteborg",
+"v": "Malmö FF"
+},
+{
+"id": "2687039",
+"data": "2016-04-27",
+"gm": 1,
+"gv": 1,
+"m": "Jönköpings Södra IF",
+"v": "Falkenbergs FF"
+},
+{
+"id": "2687040",
+"data": "2016-04-27",
+"gm": 2,
+"gv": 4,
+"m": "Östersunds FK",
+"v": "Örebro SK"
+},
+{
+"id": "2685559",
+"data": "2016-04-28",
+"gm": 2,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "AIK"
+},
+{
+"id": "2685560",
+"data": "2016-04-28",
+"gm": 3,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2685561",
+"data": "2016-04-28",
+"gm": 6,
+"gv": 1,
+"m": "BK Häcken",
+"v": "Gefle IF"
+},
+{
+"id": "2685562",
+"data": "2016-04-28",
+"gm": 1,
+"gv": 1,
+"m": "GIF Sundsvall",
+"v": "Kalmar FF"
+},
+{
+"id": "2685565",
+"data": "2016-05-01",
+"gm": 1,
+"gv": 2,
+"m": "Falkenbergs FF",
+"v": "IF Elfsborg"
+},
+{
+"id": "2685563",
+"data": "2016-05-01",
+"gm": 1,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "2689312",
+"data": "2016-05-01",
+"gm": 3,
+"gv": 0,
+"m": "Malmö FF",
+"v": "BK Häcken"
+},
+{
+"id": "2685566",
+"data": "2016-05-02",
+"gm": 3,
+"gv": 0,
+"m": "IFK Norrköping",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2685567",
+"data": "2016-05-02",
+"gm": 3,
+"gv": 2,
+"m": "Kalmar FF",
+"v": "Örebro SK"
+},
+{
+"id": "2685568",
+"data": "2016-05-02",
+"gm": 2,
+"gv": 6,
+"m": "Gefle IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "2687912",
+"data": "2016-05-02",
+"gm": 0,
+"gv": 0,
+"m": "AIK",
+"v": "Jönköpings Södra IF"
+},
+{
+"id": "2687913",
+"data": "2016-05-02",
+"gm": 3,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Östersunds FK"
+},
+{
+"id": "2685570",
+"data": "2016-05-07",
+"gm": 2,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Gefle IF"
+},
+{
+"id": "2689313",
+"data": "2016-05-07",
+"gm": 1,
+"gv": 0,
+"m": "Östersunds FK",
+"v": "Kalmar FF"
+},
+{
+"id": "2685569",
+"data": "2016-05-08",
+"gm": 2,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "Malmö FF"
+},
+{
+"id": "2689314",
+"data": "2016-05-08",
+"gm": 0,
+"gv": 2,
+"m": "Jönköpings Södra IF",
+"v": "IFK Norrköping"
+},
+{
+"id": "2685571",
+"data": "2016-05-08",
+"gm": 2,
+"gv": 3,
+"m": "BK Häcken",
+"v": "AIK"
+},
+{
+"id": "2685572",
+"data": "2016-05-09",
+"gm": 3,
+"gv": 2,
+"m": "Örebro SK",
+"v": "Hammarby IF"
+},
+{
+"id": "2685573",
+"data": "2016-05-09",
+"gm": 2,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2685577",
+"data": "2016-05-09",
+"gm": 2,
+"gv": 1,
+"m": "GIF Sundsvall",
+"v": "Falkenbergs FF"
+},
+{
+"id": "2691381",
+"data": "2016-05-13",
+"gm": 1,
+"gv": 1,
+"m": "Jönköpings Södra IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2685575",
+"data": "2016-05-14",
+"gm": 3,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Gefle IF"
+},
+{
+"id": "2685576",
+"data": "2016-05-14",
+"gm": 1,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "Hammarby IF"
+},
+{
+"id": "2685574",
+"data": "2016-05-15",
+"gm": 3,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "GIF Sundsvall"
+},
+{
+"id": "2685578",
+"data": "2016-05-15",
+"gm": 1,
+"gv": 0,
+"m": "Örebro SK",
+"v": "IF Elfsborg"
+},
+{
+"id": "2685579",
+"data": "2016-05-15",
+"gm": 1,
+"gv": 4,
+"m": "Falkenbergs FF",
+"v": "BK Häcken"
+},
+{
+"id": "2691382",
+"data": "2016-05-15",
+"gm": 2,
+"gv": 0,
+"m": "Östersunds FK",
+"v": "IFK Göteborg"
+},
+{
+"id": "2685581",
+"data": "2016-05-16",
+"gm": 2,
+"gv": 0,
+"m": "AIK",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2685580",
+"data": "2016-05-18",
+"gm": 1,
+"gv": 3,
+"m": "GIF Sundsvall",
+"v": "IF Elfsborg"
+},
+{
+"id": "2685582",
+"data": "2016-05-18",
+"gm": 2,
+"gv": 3,
+"m": "Hammarby IF",
+"v": "Malmö FF"
+},
+{
+"id": "2691383",
+"data": "2016-05-18",
+"gm": 1,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "Östersunds FK"
+},
+{
+"id": "2691384",
+"data": "2016-05-18",
+"gm": 3,
+"gv": 1,
+"m": "BK Häcken",
+"v": "Jönköpings Södra IF"
+},
+{
+"id": "2685583",
+"data": "2016-05-19",
+"gm": 0,
+"gv": 4,
+"m": "Gefle IF",
+"v": "Örebro SK"
+},
+{
+"id": "2685584",
+"data": "2016-05-19",
+"gm": 1,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "IFK Norrköping"
+},
+{
+"id": "2685585",
+"data": "2016-05-19",
+"gm": 0,
+"gv": 3,
+"m": "Djurgårdens IF",
+"v": "Kalmar FF"
+},
+{
+"id": "2685586",
+"data": "2016-05-20",
+"gm": 2,
+"gv": 3,
+"m": "Falkenbergs FF",
+"v": "AIK"
+},
+{
+"id": "2693592",
+"data": "2016-05-21",
+"gm": 5,
+"gv": 0,
+"m": "GIF Sundsvall",
+"v": "Östersunds FK"
+},
+{
+"id": "2693593",
+"data": "2016-05-22",
+"gm": 2,
+"gv": 2,
+"m": "Örebro SK",
+"v": "IFK Norrköping"
+},
+{
+"id": "2693594",
+"data": "2016-05-22",
+"gm": 1,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "BK Häcken"
+},
+{
+"id": "2693595",
+"data": "2016-05-22",
+"gm": 3,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2693596",
+"data": "2016-05-22",
+"gm": 3,
+"gv": 3,
+"m": "IF Elfsborg",
+"v": "Jönköpings Södra IF"
+},
+{
+"id": "2693597",
+"data": "2016-05-23",
+"gm": 0,
+"gv": 1,
+"m": "Gefle IF",
+"v": "AIK"
+},
+{
+"id": "2693598",
+"data": "2016-05-23",
+"gm": 2,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Hammarby IF"
+},
+{
+"id": "2693599",
+"data": "2016-05-23",
+"gm": 2,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Falkenbergs FF"
+},
+{
+"id": "2694055",
+"data": "2016-05-28",
+"gm": 1,
+"gv": 4,
+"m": "Östersunds FK",
+"v": "Malmö FF"
+},
+{
+"id": "2694056",
+"data": "2016-05-28",
+"gm": 1,
+"gv": 1,
+"m": "Jönköpings Södra IF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "2694057",
+"data": "2016-05-28",
+"gm": 0,
+"gv": 0,
+"m": "AIK",
+"v": "Örebro SK"
+},
+{
+"id": "2694058",
+"data": "2016-05-29",
+"gm": 2,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Gefle IF"
+},
+{
+"id": "2694059",
+"data": "2016-05-29",
+"gm": 1,
+"gv": 3,
+"m": "Helsingborgs IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "2694060",
+"data": "2016-05-29",
+"gm": 1,
+"gv": 2,
+"m": "Falkenbergs FF",
+"v": "Kalmar FF"
+},
+{
+"id": "2694061",
+"data": "2016-05-29",
+"gm": 0,
+"gv": 0,
+"m": "IFK Norrköping",
+"v": "IF Elfsborg"
+},
+{
+"id": "2694062",
+"data": "2016-05-29",
+"gm": 3,
+"gv": 1,
+"m": "BK Häcken",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2702105",
+"data": "2016-07-09",
+"gm": 0,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "IFK Norrköping"
+},
+{
+"id": "2702106",
+"data": "2016-07-09",
+"gm": 4,
+"gv": 2,
+"m": "BK Häcken",
+"v": "Hammarby IF"
+},
+{
+"id": "2702107",
+"data": "2016-07-09",
+"gm": 1,
+"gv": 2,
+"m": "Gefle IF",
+"v": "Falkenbergs FF"
+},
+{
+"id": "2702108",
+"data": "2016-07-10",
+"gm": 4,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "GIF Sundsvall"
+},
+{
+"id": "2702109",
+"data": "2016-07-10",
+"gm": 1,
+"gv": 0,
+"m": "Östersunds FK",
+"v": "Jönköpings Södra IF"
+},
+{
+"id": "2702110",
+"data": "2016-07-10",
+"gm": 2,
+"gv": 4,
+"m": "Helsingborgs IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "2702111",
+"data": "2016-07-10",
+"gm": 1,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "AIK"
+},
+{
+"id": "2702112",
+"data": "2016-07-11",
+"gm": 1,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Örebro SK"
+},
+{
+"id": "2725679",
+"data": "2016-07-16",
+"gm": 3,
+"gv": 3,
+"m": "IFK Norrköping",
+"v": "Östersunds FK"
+},
+{
+"id": "2725680",
+"data": "2016-07-16",
+"gm": 0,
+"gv": 2,
+"m": "GIF Sundsvall",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2725681",
+"data": "2016-07-17",
+"gm": 1,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "IFK Göteborg"
+},
+{
+"id": "2725682",
+"data": "2016-07-17",
+"gm": 0,
+"gv": 0,
+"m": "Örebro SK",
+"v": "BK Häcken"
+},
+{
+"id": "2725683",
+"data": "2016-07-17",
+"gm": 1,
+"gv": 1,
+"m": "AIK",
+"v": "Malmö FF"
+},
+{
+"id": "2725684",
+"data": "2016-07-17",
+"gm": 3,
+"gv": 3,
+"m": "Hammarby IF",
+"v": "Falkenbergs FF"
+},
+{
+"id": "2725685",
+"data": "2016-07-18",
+"gm": 4,
+"gv": 2,
+"m": "Gefle IF",
+"v": "Kalmar FF"
+},
+{
+"id": "2725686",
+"data": "2016-07-18",
+"gm": 1,
+"gv": 0,
+"m": "Jönköpings Södra IF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2725687",
+"data": "2016-07-23",
+"gm": 1,
+"gv": 3,
+"m": "Falkenbergs FF",
+"v": "Örebro SK"
+},
+{
+"id": "2725688",
+"data": "2016-07-23",
+"gm": 1,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Kalmar FF"
+},
+{
+"id": "2725689",
+"data": "2016-07-23",
+"gm": 2,
+"gv": 0,
+"m": "IFK Norrköping",
+"v": "Gefle IF"
+},
+{
+"id": "2725690",
+"data": "2016-07-24",
+"gm": 0,
+"gv": 3,
+"m": "Hammarby IF",
+"v": "AIK"
+},
+{
+"id": "2725691",
+"data": "2016-07-24",
+"gm": 2,
+"gv": 1,
+"m": "IFK Göteborg",
+"v": "Jönköpings Södra IF"
+},
+{
+"id": "2725692",
+"data": "2016-07-24",
+"gm": 0,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "BK Häcken"
+},
+{
+"id": "2725693",
+"data": "2016-07-25",
+"gm": 3,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Östersunds FK"
+},
+{
+"id": "2725694",
+"data": "2016-07-25",
+"gm": 1,
+"gv": 3,
+"m": "Djurgårdens IF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "2725695",
+"data": "2016-07-30",
+"gm": 0,
+"gv": 2,
+"m": "Gefle IF",
+"v": "Hammarby IF"
+},
+{
+"id": "2725696",
+"data": "2016-07-30",
+"gm": 1,
+"gv": 2,
+"m": "GIF Sundsvall",
+"v": "IFK Norrköping"
+},
+{
+"id": "2725697",
+"data": "2016-07-30",
+"gm": 0,
+"gv": 0,
+"m": "Östersunds FK",
+"v": "IF Elfsborg"
+},
+{
+"id": "2725698",
+"data": "2016-07-31",
+"gm": 1,
+"gv": 1,
+"m": "Jönköpings Södra IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "2725699",
+"data": "2016-07-31",
+"gm": 2,
+"gv": 0,
+"m": "AIK",
+"v": "Falkenbergs FF"
+},
+{
+"id": "2725700",
+"data": "2016-07-31",
+"gm": 1,
+"gv": 1,
+"m": "BK Häcken",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2725701",
+"data": "2016-08-01",
+"gm": 2,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2725702",
+"data": "2016-08-01",
+"gm": 0,
+"gv": 3,
+"m": "Örebro SK",
+"v": "Malmö FF"
+},
+{
+"id": "2740043",
+"data": "2016-08-05",
+"gm": 2,
+"gv": 3,
+"m": "Helsingborgs IF",
+"v": "Gefle IF"
+},
+{
+"id": "2740044",
+"data": "2016-08-06",
+"gm": 4,
+"gv": 0,
+"m": "Östersunds FK",
+"v": "GIF Sundsvall"
+},
+{
+"id": "2740045",
+"data": "2016-08-06",
+"gm": 0,
+"gv": 5,
+"m": "Falkenbergs FF",
+"v": "Jönköpings Södra IF"
+},
+{
+"id": "2740046",
+"data": "2016-08-07",
+"gm": 2,
+"gv": 0,
+"m": "Malmö FF",
+"v": "AIK"
+},
+{
+"id": "2740047",
+"data": "2016-08-07",
+"gm": 2,
+"gv": 4,
+"m": "IF Elfsborg",
+"v": "BK Häcken"
+},
+{
+"id": "2740048",
+"data": "2016-08-07",
+"gm": 2,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Kalmar FF"
+},
+{
+"id": "2740049",
+"data": "2016-08-07",
+"gm": 3,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "Örebro SK"
+},
+{
+"id": "2740050",
+"data": "2016-08-08",
+"gm": 3,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "2746874",
+"data": "2016-08-12",
+"gm": 2,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Falkenbergs FF"
+},
+{
+"id": "2746875",
+"data": "2016-08-13",
+"gm": 2,
+"gv": 1,
+"m": "AIK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2746876",
+"data": "2016-08-13",
+"gm": 0,
+"gv": 0,
+"m": "Gefle IF",
+"v": "IFK Norrköping"
+},
+{
+"id": "2746877",
+"data": "2016-08-14",
+"gm": 1,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "Malmö FF"
+},
+{
+"id": "2746878",
+"data": "2016-08-14",
+"gm": 2,
+"gv": 2,
+"m": "Djurgårdens IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "2746879",
+"data": "2016-08-14",
+"gm": 0,
+"gv": 1,
+"m": "BK Häcken",
+"v": "Örebro SK"
+},
+{
+"id": "2746880",
+"data": "2016-08-15",
+"gm": 0,
+"gv": 0,
+"m": "GIF Sundsvall",
+"v": "Hammarby IF"
+},
+{
+"id": "2746881",
+"data": "2016-08-15",
+"gm": 1,
+"gv": 1,
+"m": "Jönköpings Södra IF",
+"v": "Östersunds FK"
+},
+{
+"id": "2745348",
+"data": "2016-08-10",
+"gm": 3,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "BK Häcken"
+},
+{
+"id": "2746882",
+"data": "2016-08-20",
+"gm": 1,
+"gv": 0,
+"m": "Östersunds FK",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2746883",
+"data": "2016-08-20",
+"gm": 0,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "Kalmar FF"
+},
+{
+"id": "2746884",
+"data": "2016-08-21",
+"gm": 2,
+"gv": 0,
+"m": "Hammarby IF",
+"v": "IFK Göteborg"
+},
+{
+"id": "2746885",
+"data": "2016-08-21",
+"gm": 0,
+"gv": 2,
+"m": "Örebro SK",
+"v": "AIK"
+},
+{
+"id": "2746886",
+"data": "2016-08-21",
+"gm": 1,
+"gv": 1,
+"m": "Falkenbergs FF",
+"v": "Gefle IF"
+},
+{
+"id": "2746887",
+"data": "2016-08-22",
+"gm": 4,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "GIF Sundsvall"
+},
+{
+"id": "2746888",
+"data": "2016-08-22",
+"gm": 4,
+"gv": 1,
+"m": "Malmö FF",
+"v": "Jönköpings Södra IF"
+},
+{
+"id": "2754376",
+"data": "2016-08-27",
+"gm": 0,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "IFK Norrköping"
+},
+{
+"id": "2754377",
+"data": "2016-08-27",
+"gm": 2,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "Gefle IF"
+},
+{
+"id": "2754378",
+"data": "2016-08-28",
+"gm": 1,
+"gv": 0,
+"m": "Jönköpings Södra IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "2754379",
+"data": "2016-08-28",
+"gm": 0,
+"gv": 0,
+"m": "AIK",
+"v": "Hammarby IF"
+},
+{
+"id": "2754380",
+"data": "2016-08-28",
+"gm": 3,
+"gv": 1,
+"m": "BK Häcken",
+"v": "Östersunds FK"
+},
+{
+"id": "2754381",
+"data": "2016-08-28",
+"gm": 0,
+"gv": 1,
+"m": "GIF Sundsvall",
+"v": "Malmö FF"
+},
+{
+"id": "2754382",
+"data": "2016-08-28",
+"gm": 2,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2754383",
+"data": "2016-08-28",
+"gm": 3,
+"gv": 2,
+"m": "Örebro SK",
+"v": "Falkenbergs FF"
+},
+{
+"id": "2759640",
+"data": "2016-09-10",
+"gm": 1,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Kalmar FF"
+},
+{
+"id": "2759641",
+"data": "2016-09-11",
+"gm": 1,
+"gv": 3,
+"m": "GIF Sundsvall",
+"v": "AIK"
+},
+{
+"id": "2759642",
+"data": "2016-09-11",
+"gm": 1,
+"gv": 2,
+"m": "Falkenbergs FF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2759643",
+"data": "2016-09-11",
+"gm": 5,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "Jönköpings Södra IF"
+},
+{
+"id": "2759644",
+"data": "2016-09-11",
+"gm": 2,
+"gv": 0,
+"m": "Östersunds FK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2759645",
+"data": "2016-09-12",
+"gm": 2,
+"gv": 2,
+"m": "Gefle IF",
+"v": "BK Häcken"
+},
+{
+"id": "2759646",
+"data": "2016-09-12",
+"gm": 3,
+"gv": 1,
+"m": "Malmö FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "2759647",
+"data": "2016-09-12",
+"gm": 1,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "Örebro SK"
+},
+{
+"id": "2759648",
+"data": "2016-09-16",
+"gm": 0,
+"gv": 1,
+"m": "Jönköpings Södra IF",
+"v": "Hammarby IF"
+},
+{
+"id": "2759649",
+"data": "2016-09-16",
+"gm": 3,
+"gv": 3,
+"m": "Örebro SK",
+"v": "GIF Sundsvall"
+},
+{
+"id": "2759650",
+"data": "2016-09-17",
+"gm": 2,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "Östersunds FK"
+},
+{
+"id": "2759651",
+"data": "2016-09-18",
+"gm": 5,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Falkenbergs FF"
+},
+{
+"id": "2759652",
+"data": "2016-09-18",
+"gm": 1,
+"gv": 0,
+"m": "AIK",
+"v": "Gefle IF"
+},
+{
+"id": "2759653",
+"data": "2016-09-18",
+"gm": 1,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "IFK Norrköping"
+},
+{
+"id": "2759654",
+"data": "2016-09-18",
+"gm": 3,
+"gv": 1,
+"m": "Djurgårdens IF",
+"v": "Malmö FF"
+},
+{
+"id": "2759655",
+"data": "2016-09-19",
+"gm": 2,
+"gv": 2,
+"m": "BK Häcken",
+"v": "IFK Göteborg"
+},
+{
+"id": "2759656",
+"data": "2016-09-21",
+"gm": 0,
+"gv": 2,
+"m": "Östersunds FK",
+"v": "IFK Norrköping"
+},
+{
+"id": "2759657",
+"data": "2016-09-21",
+"gm": 3,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "Falkenbergs FF"
+},
+{
+"id": "2759658",
+"data": "2016-09-21",
+"gm": 0,
+"gv": 1,
+"m": "Gefle IF",
+"v": "Jönköpings Södra IF"
+},
+{
+"id": "2759659",
+"data": "2016-09-21",
+"gm": 0,
+"gv": 3,
+"m": "Djurgårdens IF",
+"v": "AIK"
+},
+{
+"id": "2759660",
+"data": "2016-09-21",
+"gm": 2,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "2759661",
+"data": "2016-09-22",
+"gm": 2,
+"gv": 3,
+"m": "Hammarby IF",
+"v": "BK Häcken"
+},
+{
+"id": "2759662",
+"data": "2016-09-22",
+"gm": 1,
+"gv": 0,
+"m": "Malmö FF",
+"v": "IF Elfsborg"
+},
+{
+"id": "2759663",
+"data": "2016-09-22",
+"gm": 3,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "Örebro SK"
+},
+{
+"id": "2763518",
+"data": "2016-09-24",
+"gm": 0,
+"gv": 1,
+"m": "Jönköpings Södra IF",
+"v": "Kalmar FF"
+},
+{
+"id": "2763519",
+"data": "2016-09-25",
+"gm": 2,
+"gv": 2,
+"m": "IF Elfsborg",
+"v": "AIK"
+},
+{
+"id": "2763520",
+"data": "2016-09-25",
+"gm": 2,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2763521",
+"data": "2016-09-26",
+"gm": 0,
+"gv": 0,
+"m": "GIF Sundsvall",
+"v": "BK Häcken"
+},
+{
+"id": "2763522",
+"data": "2016-09-26",
+"gm": 0,
+"gv": 2,
+"m": "Falkenbergs FF",
+"v": "Hammarby IF"
+},
+{
+"id": "2763523",
+"data": "2016-09-26",
+"gm": 2,
+"gv": 2,
+"m": "Örebro SK",
+"v": "Gefle IF"
+},
+{
+"id": "2763524",
+"data": "2016-09-26",
+"gm": 2,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "Östersunds FK"
+},
+{
+"id": "2763525",
+"data": "2016-09-26",
+"gm": 1,
+"gv": 3,
+"m": "IFK Norrköping",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2763526",
+"data": "2016-09-30",
+"gm": 0,
+"gv": 1,
+"m": "Helsingborgs IF",
+"v": "Hammarby IF"
+},
+{
+"id": "2763527",
+"data": "2016-10-01",
+"gm": 3,
+"gv": 1,
+"m": "GIF Sundsvall",
+"v": "Jönköpings Södra IF"
+},
+{
+"id": "2763528",
+"data": "2016-10-01",
+"gm": 6,
+"gv": 1,
+"m": "Östersunds FK",
+"v": "Falkenbergs FF"
+},
+{
+"id": "2763529",
+"data": "2016-10-01",
+"gm": 2,
+"gv": 4,
+"m": "BK Häcken",
+"v": "Malmö FF"
+},
+{
+"id": "2763530",
+"data": "2016-10-02",
+"gm": 4,
+"gv": 2,
+"m": "Kalmar FF",
+"v": "IFK Göteborg"
+},
+{
+"id": "2763531",
+"data": "2016-10-02",
+"gm": 2,
+"gv": 2,
+"m": "Gefle IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "2763532",
+"data": "2016-10-02",
+"gm": 6,
+"gv": 0,
+"m": "AIK",
+"v": "IFK Norrköping"
+},
+{
+"id": "2763533",
+"data": "2016-10-02",
+"gm": 3,
+"gv": 2,
+"m": "Djurgårdens IF",
+"v": "Örebro SK"
+},
+{
+"id": "2765049",
+"data": "2016-10-15",
+"gm": 1,
+"gv": 1,
+"m": "Falkenbergs FF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "2765050",
+"data": "2016-10-16",
+"gm": 2,
+"gv": 0,
+"m": "AIK",
+"v": "Östersunds FK"
+},
+{
+"id": "2765051",
+"data": "2016-10-16",
+"gm": 1,
+"gv": 2,
+"m": "IFK Norrköping",
+"v": "Malmö FF"
+},
+{
+"id": "2765052",
+"data": "2016-10-16",
+"gm": 2,
+"gv": 1,
+"m": "Örebro SK",
+"v": "Kalmar FF"
+},
+{
+"id": "2765053",
+"data": "2016-10-16",
+"gm": 1,
+"gv": 0,
+"m": "IF Elfsborg",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2765054",
+"data": "2016-10-16",
+"gm": 1,
+"gv": 1,
+"m": "Jönköpings Södra IF",
+"v": "BK Häcken"
+},
+{
+"id": "2765055",
+"data": "2016-10-17",
+"gm": 4,
+"gv": 2,
+"m": "Hammarby IF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2765056",
+"data": "2016-10-17",
+"gm": 3,
+"gv": 3,
+"m": "IFK Göteborg",
+"v": "Gefle IF"
+},
+{
+"id": "2765057",
+"data": "2016-10-21",
+"gm": 1,
+"gv": 1,
+"m": "Gefle IF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "2765058",
+"data": "2016-10-22",
+"gm": 0,
+"gv": 3,
+"m": "Malmö FF",
+"v": "Östersunds FK"
+},
+{
+"id": "2765059",
+"data": "2016-10-23",
+"gm": 2,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "Falkenbergs FF"
+},
+{
+"id": "2765060",
+"data": "2016-10-23",
+"gm": 0,
+"gv": 0,
+"m": "Örebro SK",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2765061",
+"data": "2016-10-23",
+"gm": 2,
+"gv": 4,
+"m": "Hammarby IF",
+"v": "IF Elfsborg"
+},
+{
+"id": "2765062",
+"data": "2016-10-23",
+"gm": 2,
+"gv": 3,
+"m": "BK Häcken",
+"v": "Kalmar FF"
+},
+{
+"id": "2765063",
+"data": "2016-10-24",
+"gm": 0,
+"gv": 2,
+"m": "Djurgårdens IF",
+"v": "Jönköpings Södra IF"
+},
+{
+"id": "2765064",
+"data": "2016-10-24",
+"gm": 1,
+"gv": 0,
+"m": "IFK Göteborg",
+"v": "AIK"
+},
+{
+"id": "2765065",
+"data": "2016-10-26",
+"gm": 2,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "IFK Norrköping"
+},
+{
+"id": "2765066",
+"data": "2016-10-26",
+"gm": 0,
+"gv": 3,
+"m": "Falkenbergs FF",
+"v": "Malmö FF"
+},
+{
+"id": "2765067",
+"data": "2016-10-26",
+"gm": 0,
+"gv": 1,
+"m": "Kalmar FF",
+"v": "Gefle IF"
+},
+{
+"id": "2765068",
+"data": "2016-10-26",
+"gm": 2,
+"gv": 0,
+"m": "Östersunds FK",
+"v": "Hammarby IF"
+},
+{
+"id": "2765069",
+"data": "2016-10-27",
+"gm": 2,
+"gv": 1,
+"m": "AIK",
+"v": "BK Häcken"
+},
+{
+"id": "2765070",
+"data": "2016-10-27",
+"gm": 1,
+"gv": 2,
+"m": "Helsingborgs IF",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2765071",
+"data": "2016-10-27",
+"gm": 1,
+"gv": 1,
+"m": "Jönköpings Södra IF",
+"v": "Örebro SK"
+},
+{
+"id": "2765072",
+"data": "2016-10-27",
+"gm": 1,
+"gv": 3,
+"m": "GIF Sundsvall",
+"v": "IFK Göteborg"
+},
+{
+"id": "2765073",
+"data": "2016-10-30",
+"gm": 1,
+"gv": 1,
+"m": "Hammarby IF",
+"v": "IFK Norrköping"
+},
+{
+"id": "2765074",
+"data": "2016-10-30",
+"gm": 2,
+"gv": 0,
+"m": "Kalmar FF",
+"v": "GIF Sundsvall"
+},
+{
+"id": "2765075",
+"data": "2016-10-30",
+"gm": 1,
+"gv": 4,
+"m": "Falkenbergs FF",
+"v": "Helsingborgs IF"
+},
+{
+"id": "2765076",
+"data": "2016-10-30",
+"gm": 1,
+"gv": 0,
+"m": "Gefle IF",
+"v": "Malmö FF"
+},
+{
+"id": "2765077",
+"data": "2016-10-31",
+"gm": 1,
+"gv": 0,
+"m": "Djurgårdens IF",
+"v": "BK Häcken"
+},
+{
+"id": "2765078",
+"data": "2016-10-31",
+"gm": 2,
+"gv": 2,
+"m": "IFK Göteborg",
+"v": "IF Elfsborg"
+},
+{
+"id": "2765079",
+"data": "2016-10-31",
+"gm": 0,
+"gv": 0,
+"m": "Jönköpings Södra IF",
+"v": "AIK"
+},
+{
+"id": "2765080",
+"data": "2016-10-31",
+"gm": 1,
+"gv": 5,
+"m": "Örebro SK",
+"v": "Östersunds FK"
+},
+{
+"id": "2765081",
+"data": "2016-11-06",
+"gm": 3,
+"gv": 1,
+"m": "AIK",
+"v": "Kalmar FF"
+},
+{
+"id": "2765082",
+"data": "2016-11-06",
+"gm": 2,
+"gv": 1,
+"m": "IF Elfsborg",
+"v": "Örebro SK"
+},
+{
+"id": "2765083",
+"data": "2016-11-06",
+"gm": 2,
+"gv": 0,
+"m": "Helsingborgs IF",
+"v": "Jönköpings Södra IF"
+},
+{
+"id": "2765084",
+"data": "2016-11-06",
+"gm": 7,
+"gv": 0,
+"m": "BK Häcken",
+"v": "Falkenbergs FF"
+},
+{
+"id": "2765085",
+"data": "2016-11-06",
+"gm": 3,
+"gv": 1,
+"m": "IFK Norrköping",
+"v": "IFK Göteborg"
+},
+{
+"id": "2765086",
+"data": "2016-11-06",
+"gm": 3,
+"gv": 0,
+"m": "Malmö FF",
+"v": "Hammarby IF"
+},
+{
+"id": "2765087",
+"data": "2016-11-06",
+"gm": 2,
+"gv": 5,
+"m": "GIF Sundsvall",
+"v": "Djurgårdens IF"
+},
+{
+"id": "2765088",
+"data": "2016-11-06",
+"gm": 2,
+"gv": 4,
+"m": "Östersunds FK",
+"v": "Gefle IF"
+}
+]

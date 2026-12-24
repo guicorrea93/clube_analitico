@@ -74,7 +74,24 @@ GENERICOS = {"risultati", "calendario", "tabellone", "classifica finale", "class
              "squadra campione", "statistiche", "note", "bibliografia", "collegamenti esterni", "voci correlate",
              "formula", "stagione", "novità", "avvenimenti", "squadre", "capoliste solitarie", "classifica in divenire",
              "classifiche di rendimento", "rendimento andata-ritorno", "rendimento casa-trasferta", "primati stagionali",
-             "marcatori", "classifica marcatori", "dettagli"}
+             "marcatori", "classifica marcatori", "dettagli",
+             # RC4-007: o "Calendario" da Seção piemontesa de 1921/22 (FIGC) vem em duas subseções, uma por turno
+             "girone d'andata", "girone di ritorno"}
+# subseções de um "Calendario" que são o calendário (um turno cada)
+SUB_CALENDARIO = {"girone d'andata", "girone di ritorno"}
+# placar do calendário que diverge do tabellone do mesmo grupo, e o do tabellone fecha com a classificação: (temporada,
+# mandante, visitante, gols, gols do calendário) -> (gols, gols, motivo) (RC5-130)
+PLACAR_TABELLONE: dict[tuple, tuple] = {
+    ("1921/22 (CCI)", "Helvia Recina", "Ancona Calcio", 1, 3):
+        (1, 2, "placar do tabellone do grupo final, que fecha com a classificação (Ancona 19-3, Helvia Recina 8-13); o "
+               "calendário dá 1-3 (it.wikipedia, Prima Divisione 1921-1922, Sezione marchigiana)"),
+}
+# clube com dois jogos na mesma data do calendário, sem outra fonte para dizer qual está certa: os dois ficam sem data, com
+# a data do calendário na observação (como no RC5-036 do den-1): (temporada, mandante, visitante, data) (RC5-130)
+DATA_EM_DUVIDA: set = {
+    ("1921/22 (CCI)", "Folgore Ancona", "Ancona Calcio", "1922-02-19"),
+    ("1921/22 (CCI)", "Ancona Calcio", "Vigor Senigallia", "1922-02-19"),
+}
 TRADUCAO = [  # RC4-008: os termos que ainda ficavam em italiano vêm primeiro
             (r"\bPrimo turno cittadino\b", "1º turno municipal"), (r"\bPrimo turno\b", "1º turno"),
             (r"\bSecondo turno\b", "2º turno"), (r"\bpre-campionato\b", "pré-campeonato"),
@@ -154,7 +171,7 @@ APELIDOS = {"Alba Audace": "Alba Roma", "Ambrosiana": "Inter", "Genova 1893": "G
             "Legnago": "Legnaghese", "Liguria": "Liguria FBC", "A.Doria": "Andrea Doria", "A. Doria": "Andrea Doria",
             "Lucca": "Lucchese", "Naz. Lombardia": "Nazionale Lombardia", "Naz.Lombardia": "Nazionale Lombardia",
             "Stabia": "Stabiese", "G.C. Grifone": "Giovani Calciatori Grifone", "Ausonia P.G.": "Ausonia Pro Gorla",
-            "AC Milanese": "A.M.C. Milanese"}
+            "AC Milanese": "A.M.C. Milanese", "G.C. Cappuccini": "Giovani Cappuccini"}
 
 
 # apelido que depende da seção: (nome, trecho do título da seção) -> modelo
@@ -250,7 +267,7 @@ def edicao(artigo: str, T: str, a1: int, a2: int, tab, nomes, ocorr) -> tuple:
             tabelas.append((fase, grupo, cl))
             cands_fg[(fase, grupo)] |= {x["modelo"] for x in cl if x["modelo"] in clubes.MODELOS_IT}
     # 2ª passada: jogos
-    jogos, fases_ordem, sem_par, nao_jogados = [], [], [], []
+    jogos, fases_ordem, sem_par, nao_jogados, anulados = [], [], [], [], []
     for caminho, corpo, fase, grupo in secs:
         CONTEXTO[0] = " > ".join(caminho).lower()
         cands = sorted(cands_fg.get((fase, grupo), set()))
@@ -258,6 +275,16 @@ def edicao(artigo: str, T: str, a1: int, a2: int, tab, nomes, ocorr) -> tuple:
         lst = []
         if ult in ("calendario", "risultati"):
             lst += [(x, separar(x["casa_fora"], cands, todos, a1)) for x in w.calendario(corpo, a1, a2)]
+        if ult in SUB_CALENDARIO and any(c.lower() == "calendario" for c in caminho[:-1]):
+            # turno de um calendário em subseções (RC4-007, 1921/22 FIGC, Seção piemontesa): só os jogos entre os clubes
+            # da classificação do grupo; os do clube que desistiu foram anulados e não entram (a Biellese: "Tutte le sue
+            # gare in FIGC vennero annullate", nota da classificação), como na matriz (tabellone) que o calendário substitui
+            for x in w.calendario(corpo, a1, a2):
+                par = separar(x["casa_fora"], cands, todos, a1)
+                if par and not set(par) <= set(cands):
+                    anulados.append(f"{x['casa_fora']} {'-'.join(map(str, x['placar'][:2])) if x['placar'] else ''}".strip())
+                    continue
+                lst.append((x, par))
         if ult == "tabellone":
             for x in w.tabellone(corpo):
                 m_, v_ = achar(x["mandante"], cands, todos, a1), achar(x["visitante"], cands, todos, a1)
@@ -278,7 +305,7 @@ def edicao(artigo: str, T: str, a1: int, a2: int, tab, nomes, ocorr) -> tuple:
                 par, gm, gv = (par[1], par[0]), gv, gm   # na ordem do rótulo ("Acqui-Genoa 0-12" = Genoa 12-0 Acqui)
             jogos.append({"fase": fase, "grupo": grupo, "m": par[0], "v": par[1], "gm": gm, "gv": gv, "data": x["data"],
                           "rodada": x["rodada"], "fonte": "tab" if x["lado"] == "tab" else "cal", "nota": extra or x.get("nota"),
-                          "detalhe": None})
+                          "detalhe": None, "zero": x.get("zero", False)})
         if lst and (fase, grupo) not in fases_ordem:
             fases_ordem.append((fase, grupo))
         for x in w.incontros(corpo):   # fichas de jogo: completam o jogo do calendário ou entram sozinhas
@@ -318,8 +345,32 @@ def edicao(artigo: str, T: str, a1: int, a2: int, tab, nomes, ocorr) -> tuple:
     # RC4-006: em 1912/13 o regulamento manteve no grupo final os jogos já disputados nas seções entre os mesmos clubes, e
     # a Wikipédia os repete no calendário do grupo final ("a puro spirito chiarificatore"). O jogo fica uma vez só, na fase
     # em que foi disputado; a conferência do grupo final conta com ele ("repete")
+    for j in jogos:
+        k = (T, j["m"], j["v"], j["gm"], j["gv"])
+        if k in PLACAR_TABELLONE and not j.get("zero"):
+            j["gm"], j["gv"], motivo = PLACAR_TABELLONE[k]
+            j["nota"] = "; ".join(x for x in (j["nota"], motivo) if x)
+            ocorr[T].append(f"{clubes.exibicao(j['m'])} x {clubes.exibicao(j['v'])}: fica {j['gm']}-{j['gv']} ({motivo})")
+        if (T, j["m"], j["v"], j["data"]) in DATA_EM_DUVIDA:
+            motivo = (f"sem data: o calendário dá {j['data'][8:]}/{j['data'][5:7]}/{j['data'][:4]}, a mesma de outro jogo do "
+                      f"Ancona, e não há outra fonte para dizer qual está certa")
+            j["data"] = None
+            j["nota"] = "; ".join(x for x in (j["nota"], motivo) if x)
+    # RC5-130: a "Giornata zero" do grupo final das Marcas (1921/22 CCI) repete os jogos das eliminatórias entre clubes do
+    # grupo, que valem para a classificação final; é o mesmo caso, sem exigir a data (dois deles não a têm): cada linha é o
+    # jogo de outra fase com o mesmo mando e placar
+    for j in jogos:
+        if not j.get("zero"):
+            continue
+        o = [k for k in jogos if not k.get("zero") and (k["fase"], k["grupo"]) != (j["fase"], j["grupo"])
+             and (k["m"], k["v"], k["gm"], k["gv"]) == (j["m"], j["v"], j["gm"], j["gv"])]
+        if len(o) != 1:
+            raise SystemExit(f"{T}: jogo da 'Giornata zero' sem um jogo só das eliminatórias: {j['m']} x {j['v']}")
+        j["repete"] = o[0]
     vistos = {}
     for j in jogos:
+        if j.get("repete"):
+            continue
         k = (j["m"], j["v"], j["gm"], j["gv"], j["data"])
         o = vistos.get(k)
         if j["data"] and o is not None and (o["fase"], o["grupo"]) != (j["fase"], j["grupo"]):
@@ -333,6 +384,9 @@ def edicao(artigo: str, T: str, a1: int, a2: int, tab, nomes, ocorr) -> tuple:
                         f"conferência das duas — " + "; ".join(f"{clubes.exibicao(j['m'])} {j['gm']}-{j['gv']} "
                                                              f"{clubes.exibicao(j['v'])} ({j['fase']})"
                                                              for j in rep[:8]))
+    if anulados:
+        ocorr[T].append(f"{len(anulados)} jogos do calendário com clube fora da classificação do grupo (desistiu; jogos "
+                        f"anulados), fora do pacote: {'; '.join(anulados[:8])}")
     if nao_jogados:
         ocorr[T].append(f"{len(nao_jogados)} jogos do calendário sem placar (não disputados): {'; '.join(nao_jogados[:8])}")
     if sem_par:

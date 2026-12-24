@@ -1,0 +1,41 @@
+<noinclude>{{Höger|{{Huvudartikel|Fotbollsallsvenskan 1953/1954}}}}</noinclude>
+{{Navbar|Poängtabell för Fotbollsallsvenskan 1953/1954|nodiv=1}}
+{{Poängtabell
+|[[Gais]]                                        |10|7|5|46|39|
+|[[Helsingborgs IF|Hälsingborgs IF]]             |11|4|7|41|30|
+|[[Degerfors IF]]                                |10|5|7|30|34|
+|[[AIK Fotboll|AIK]]                             |10|4|8|47|31|
+|[[IFK Norrköping]]                              |6|12|4|33|28|
+|[[Djurgårdens IF Fotboll|Djurgårdens IF]]       |7|8|7|44|30| 
+|[[Malmö FF]] {{reg.m}}                          |8|6|8|33|30|
+|[[IFK Göteborg]]                                |7|8|7|22|26|
+|[[Kalmar FF]] {{upp}}                           |9|3|10|33|42|
+|[[Sandvikens IF Fotboll|Sandvikens IF]] {{upp}} |7|5|10|29|37| 
+|[[Jönköpings Södra IF|Jönköpings Södra]]        |6|5|11|34|41|
+|[[IF Elfsborg]]                                 |5|5|12|24|48|
+
+|färg1 ={{#ifeq:{{{färger|}}}|nej|{{{färg1|}}}|{{{färg1|mästare}}}}}
+|färg2 ={{#ifeq:{{{färger|}}}|nej|{{{färg2|}}}|{{{färg2|white}}}}}
+|färg3 ={{#ifeq:{{{färger|}}}|nej|{{{färg3|}}}|{{{färg3|white}}}}}
+|färg4 ={{#ifeq:{{{färger|}}}|nej|{{{färg4|}}}|{{{färg4|white}}}}}
+|färg5 ={{#ifeq:{{{färger|}}}|nej|{{{färg5|}}}|{{{färg5|white}}}}}
+|färg6 ={{#ifeq:{{{färger|}}}|nej|{{{färg6|}}}|{{{färg6|white}}}}}
+|färg7 ={{#ifeq:{{{färger|}}}|nej|{{{färg7|}}}|{{{färg7|white}}}}}
+|färg8 ={{#ifeq:{{{färger|}}}|nej|{{{färg8|}}}|{{{färg8|white}}}}}
+|färg9 ={{#ifeq:{{{färger|}}}|nej|{{{färg9|}}}|{{{färg9|white}}}}}
+|färg10={{#ifeq:{{{färger|}}}|nej|{{{färg10|}}}|{{{färg10|ner}}}}}
+|färg11={{#ifeq:{{{färger|}}}|nej|{{{färg11|}}}|{{{färg11|ner}}}}}
+|färg12={{#ifeq:{{{färger|}}}|nej|{{{färg12|}}}|{{{färg12|ner}}}}}
+
+|lag=12|poäng=2
+|placering={{{placering|ja}}}|sorterbar={{{sorterbar|ja}}}
+|kval1=grey|kval9=red
+}}<noinclude>
+{{för|resultattabell|mall:Resultattabell för Fotbollsallsvenskan 1953/1954}}
+
+{{Poängtabeller för Fotbollsallsvenskan}}
+
+[[Kategori:Poängtabeller för Fotbollsallsvenskan|1953/1954]]
+[[Kategori:Poängtabeller för fotbollsåret 1953|Fotbollsallsvenskan]]
+[[Kategori:Poängtabeller för fotbollsåret 1954|Fotbollsallsvenskan]]
+</noinclude>

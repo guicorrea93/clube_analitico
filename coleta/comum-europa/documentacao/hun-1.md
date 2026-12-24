@@ -29,7 +29,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 - Cada temporada é comparada com as tabelas publicadas (RSSSF, Wikipédia): 206 tabelas fecham com os jogos e 43 divergem (divergência sempre explicada no relatório).
 - Temporadas em que nenhuma tabela publicada fecha: 1905, 1910/11, 1918/19, 1932/33, 1938/39, 1942/43, 1943/44, 1971/72, 1972/73, 1983/84, 1985/86, 1988/89, 1999/00.
 - Temporadas com alguma tabela divergente: 1902, 1905, 1910/11, 1918/19, 1924/25, 1932/33, 1935/36, 1936/37, 1938/39, 1942/43, 1943/44, 1945/46, 1950, 1959/60, 1960/61, 1963, 1965, 1970, 1971/72, 1972/73, 1975/76, 1983/84, 1985/86, 1988/89, 1994/95, 1995/96, 1998/99, 1999/00, 2010/11, 2011/12.
-- Temporadas com número de jogos diferente do turno e returno completo: 1971/72 (238 de 240), 1999/00 (291 de 272).
+- Temporadas com número de jogos diferente do turno e returno completo: 1905 (71 de 72), 1918/19 (129 de 132), 1971/72 (238 de 240), 1999/00 (291 de 306).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -47,7 +47,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 2760 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 2532 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 2649 | 1% | 0% | 1% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 2296 | 99% | 80% | 77% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 2296 | 100% | 80% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 2190 | 100% | 98% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 1188 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 

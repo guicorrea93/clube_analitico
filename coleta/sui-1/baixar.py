@@ -8,6 +8,7 @@ Fontes (cada uma numa pasta de data/coleta/sui-1/):
            e jogos com data; a base de 1898/99 a 1932/33).
   wiki     Wikipédia em inglês: artigo de cada temporada (tabelas, matriz), com os modelos, em lotes (limite de ritmo).
   espn     ESPN (liga sui.1): estádio, público, gols e cartões, nas temporadas que ela cobre (dias de jogo pelo ogol).
+  jornais  Gazette de Lausanne (letempsarchives.ch): página de esportes com os resultados de um domingo (SUI1-004).
 
 Uso: python coleta/sui-1/baixar.py ogol fd rsssf wiki espn
 """
@@ -151,6 +152,42 @@ def espn() -> None:
         js = dias("sui.1", sorted(lista), CACHE / "espn-europa")
         arq.write_text(json.dumps(js, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"espn {rot}: {len(js)} jogos, {sum(1 for j in js if j['lances'])} com lances", flush=True)
+
+
+# SUI1-004: páginas de esporte da Gazette de Lausanne (letempsarchives.ch) com os resultados da Ligue nationale A de um
+# domingo: edição -> página. O PDF da edição inteira (60 a 90 MB) fica em data/cache/letemps-sui-1/; o texto da página,
+# em data/coleta/sui-1/jornais/<edição>_p<página>.txt
+JORNAIS = {"GDL_1955_05_23": 6, "GDL_1955_06_06": 6}
+
+
+def jornais() -> None:
+    import time
+    import urllib.request
+    from http.cookiejar import CookieJar
+
+    import pypdf
+    op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(CookieJar()))
+    op.addheaders = [("User-Agent", "Mozilla/5.0")]
+    pasta = DADOS / "jornais"
+    pasta.mkdir(parents=True, exist_ok=True)
+    for ed, pag in JORNAIS.items():
+        txt = pasta / f"{ed}_p{pag}.txt"
+        if txt.exists():
+            continue
+        pdf = CACHE / "letemps-sui-1" / f"{ed}.pdf"
+        if not pdf.exists():
+            t = op.open(f"https://www.letempsarchives.ch/page/{ed}/1").read().decode("utf-8", "replace")
+            link = re.search(rf'"(/pdf/{ed}/[0-9a-f]+)"', t)
+            if not link:
+                print(f"jornal {ed}: sem o link do PDF", flush=True)
+                continue
+            time.sleep(3)
+            pdf.parent.mkdir(parents=True, exist_ok=True)
+            pdf.write_bytes(op.open(urllib.request.Request("https://www.letempsarchives.ch" + link.group(1),
+                                                           headers={"Referer": f"https://www.letempsarchives.ch/page/{ed}/1"})).read())
+        txt.write_text(pypdf.PdfReader(pdf).pages[pag - 1].extract_text(), encoding="utf-8")
+        print(f"jornal {ed} p{pag}: {txt.stat().st_size} bytes", flush=True)
+        time.sleep(3)
 
 
 if __name__ == "__main__":

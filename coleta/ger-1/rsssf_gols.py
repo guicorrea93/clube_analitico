@@ -50,6 +50,11 @@ def jogos(arq: Path) -> list[dict]:
             continue
         if rodada is None:
             continue
+        if aberto and l.strip() and not l[:1].isspace():   # o recuo da continuação pode ser tab (duit69)
+            # RC5-132: a página esqueceu o ")" ("Duisburg 1-1 Frankfurt (Büssers 62 - Kraus 44(" em duit76; "... -
+            # Weinkauff 57" sem fecho em duit72): o parêntese fecha antes do jogo seguinte, que não entra mais no nome
+            atual["texto_gols"] = aberto.rstrip("( ") + ")"
+            aberto = ""
         if aberto:   # parêntese dos gols que continua na linha de baixo
             aberto += " " + l.strip()
             if ")" in l:

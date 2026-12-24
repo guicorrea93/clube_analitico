@@ -258,63 +258,118 @@ mexe em todas as ligas, e a PE-23 (etapa 4).
 
 ## 4. Achados da revisão abertos para a coleta Europa
 
-48 abertos em `docs/revisao/achados.csv` (24/12/2026): 3 de gravidade alta, 22 de gravidade media, 23 de gravidade
-baixa.
+Eram 48 abertos em 24/12/2026. **Etapa 2 (24/12/2026, 4 agentes):** 41 corrigidos, 2 não são erro, 2 precisam de decisão
+e 3 ficaram para depois (seção 5). O texto completo de cada um está no recado "Pendências da Europa, etapa 2" do
+`pedidos-europa.md`; a revisão reconfere e atualiza o `achados.csv`.
 
-- **CRO1-001** (alta, cro-1, 1995/96; 1997/98; 1998/99): B classificação (temporadas com fases)
-- **CRO1-002** (alta, cro-1, 2005/06; 2009/10; 2010/11; 2011/12): B classificação (desempate)
-- **SWE1-001** (alta, swe-1, 1919): B classificação (copa)
-- **CRO1-003** (media, cro-1, 1992/93): C jogos (placar)
-- **CRO1-004** (media, cro-1, 1995/96): C jogos (mando)
-- **CRO1-005** (media, cro-1, 2009/10): C jogos (mando e data trocados)
-- **CRO1-006** (media, cro-1, 2005/06 a 2025/26): C jogos (datas)
-- **CRO1-007** (media, cro-1, 1995/96): C jogos (datas, pendência da coleta)
-- **CRO1-009** (media, cro-1, 2012/13): D artilheiros
-- **CZE1-002** (media, cze-1, 1993/94-2005/06): C datas (ogol)
-- **RC5-129** (media, cze-1, 1999/00): C datas (cabeçalho de 2 dias da RSSSF)
-- **FR-009** (media, fra-1, 1948/49-1998/99 (lista)): C datas
-- **RC5-128** (media, hun-1, 1910/11; 1916/17; 1999/00; 2001/02): E nomes da fonte trocados (regressão do 908f4d62)
-- **RC5-130** (media, ita-1, 1921/22 (CCI)): C jogos duplicados e placar (Giornata zero)
-- **PT-010** (media, por-1, 1938/39; 1939/40; 1979/80; 1993/94; 1997/98): C datas impossíveis
-- **SWE1-002** (media, swe-1, 1991; 1992): B classificação (D-74)
-- **SWE1-003** (media, swe-1, 1991; 1992): B classificação rodada a rodada
-- **SWE1-004** (media, swe-1, 1982; 1984; 1990): B classificação (D-02, play-off do título)
-- **SWE1-005** (media, swe-1, 1984; 1989): C placar (play-off do título)
-- **SWE1-006** (media, swe-1, 2004): C jogo decidido fora de campo
-- **SWE1-007** (media, swe-1, 1943/44; 1953/54): B classificação (números publicados)
-- **SWE1-008** (media, swe-1, 1998; 2000; 2003; 2004; 2005; 2007; 2008; 2016 a 2019): C datas (ogol)
-- **SWE1-009** (media, swe-1, 1905): E identidade (copa)
-- **SWE1-010** (media, swe-1, 1917): E identidade (copa, D-29 a)
-- **SWE1-011** (media, swe-1, 1905): C jogo anulado (copa)
-- **BEL1-005** (baixa, bel-1, 1976/77; 2014/15; 1946/47; 1951/52; 1962/63; 2015/16; 2021/22; 2022/23): D artilheiros
-- **CRO1-008** (baixa, cro-1, 2016/17; 2023/24; 2024/25; 2025/26): C jogos (rodada)
-- **CRO1-010** (baixa, cro-1, 1997/98): D artilheiros
-- **CRO1-011** (baixa, cro-1, todas): D artilheiros (nomes)
-- **CRO1-012** (baixa, cro-1, 2011/12): B classificação (clube excluído)
+- **CRO1-001** (alta, cro-1, 1995/96; 1997/98; 1998/99): B classificação (temporadas com fases) — **corrigido**.
+- **CRO1-002** (alta, cro-1, 2005/06; 2009/10; 2010/11; 2011/12): B classificação (desempate) — **corrigido**.
+- **SWE1-001** (alta, swe-1, 1919): B classificação (copa) — **corrigido**.
+- **CRO1-003** (media, cro-1, 1992/93): C jogos (placar) — **corrigido**.
+- **CRO1-004** (media, cro-1, 1995/96): C jogos (mando) — **corrigido**.
+- **CRO1-005** (media, cro-1, 2009/10): C jogos (mando e data trocados) — **corrigido**.
+- **CRO1-006** (media, cro-1, 2005/06 a 2025/26): C jogos (datas) — **corrigido**.
+- **CRO1-007** (media, cro-1, 1995/96): C jogos (datas, pendência da coleta) — **corrigido**.
+- **CRO1-009** (media, cro-1, 2012/13): D artilheiros — **corrigido**.
+- **CZE1-002** (media, cze-1, 1993/94-2005/06): C datas (ogol) — **corrigido**.
+- **RC5-129** (media, cze-1, 1999/00): C datas (cabeçalho de 2 dias da RSSSF) — **corrigido**.
+- **FR-009** (media, fra-1, 1948/49-1998/99 (lista)): C datas — **precisa de decisão**.
+- **RC5-128** (media, hun-1, 1910/11; 1916/17; 1999/00; 2001/02): E nomes da fonte trocados (regressão do 908f4d62) —
+   **corrigido**.
+- **RC5-130** (media, ita-1, 1921/22 (CCI)): C jogos duplicados e placar (Giornata zero) — **corrigido**.
+- **PT-010** (media, por-1, 1938/39; 1939/40; 1979/80; 1993/94; 1997/98): C datas impossíveis — **fonte para depois**.
+- **SWE1-002** (media, swe-1, 1991; 1992): B classificação (D-74) — **corrigido**.
+- **SWE1-003** (media, swe-1, 1991; 1992): B classificação rodada a rodada — **corrigido**.
+- **SWE1-004** (media, swe-1, 1982; 1984; 1990): B classificação (D-02, play-off do título) — **corrigido**.
+- **SWE1-005** (media, swe-1, 1984; 1989): C placar (play-off do título) — **corrigido**.
+- **SWE1-006** (media, swe-1, 2004): C jogo decidido fora de campo — **corrigido**.
+- **SWE1-007** (media, swe-1, 1943/44; 1953/54): B classificação (números publicados) — **corrigido**.
+- **SWE1-008** (media, swe-1, 1998; 2000; 2003; 2004; 2005; 2007; 2008; 2016 a 2019): C datas (ogol) — **corrigido**.
+- **SWE1-009** (media, swe-1, 1905): E identidade (copa) — **corrigido**.
+- **SWE1-010** (media, swe-1, 1917): E identidade (copa, D-29 a) — **corrigido**.
+- **SWE1-011** (media, swe-1, 1905): C jogo anulado (copa) — **corrigido**.
+- **BEL1-005** (baixa, bel-1, 1976/77; 2014/15; 1946/47; 1951/52; 1962/63; 2015/16; 2021/22; 2022/23): D artilheiros —
+   **corrigido**.
+- **CRO1-008** (baixa, cro-1, 2016/17; 2023/24; 2024/25; 2025/26): C jogos (rodada) — **corrigido**.
+- **CRO1-010** (baixa, cro-1, 1997/98): D artilheiros — **corrigido**.
+- **CRO1-011** (baixa, cro-1, todas): D artilheiros (nomes) — **corrigido**.
+- **CRO1-012** (baixa, cro-1, 2011/12): B classificação (clube excluído) — **corrigido**.
 - **DEN1-003** (baixa, den-1, 1931/32-1935/36; 1940/41-1944/45; 1953/54; 1956/57; 1989; 2013/14): D artilheiros faltando
-   e em dúvida
-- **FR-017** (baixa, fra-1, 1935/36; 1937/38; 1945/46; 1950/51): C placares com fontes divididas
-- **CL4-036** (baixa, gdr-1, 1948-1990/91): E escudos faltando
-- **DE-010** (baixa, ger-1, 2001/02 a 2024/25 (36 jogos)): D gols sem autor
-- **HUN1-020** (baixa, hun-1, 1945/46; 1970/71; 1988/89; 2000/01; 2001/02): F textos (punição, ficha)
-- **RC5-126** (baixa, hun-1, 2001/02): C datas e W.O. (grupo de rebaixamento)
-- **RC5-127** (baixa, hun-1, 2014/15; 2015/16; 2020/21; 2023/24; 2025/26): C rodada trocada (ogol)
-- **RC4-007** (baixa, ita-1, 1906-1924/25 (14 edições)): C datas (eras antigas)
+   e em dúvida — **não é erro**.
+- **FR-017** (baixa, fra-1, 1935/36; 1937/38; 1945/46; 1950/51): C placares com fontes divididas — **corrigido**.
+- **CL4-036** (baixa, gdr-1, 1948-1990/91): E escudos faltando — **fonte para depois**.
+- **DE-010** (baixa, ger-1, 2001/02 a 2024/25 (36 jogos)): D gols sem autor — **corrigido**.
+- **HUN1-020** (baixa, hun-1, 1945/46; 1970/71; 1988/89; 2000/01; 2001/02): F textos (punição, ficha) — **corrigido**.
+- **RC5-126** (baixa, hun-1, 2001/02): C datas e W.O. (grupo de rebaixamento) — **corrigido**.
+- **RC5-127** (baixa, hun-1, 2014/15; 2015/16; 2020/21; 2023/24; 2025/26): C rodada trocada (ogol) — **corrigido**.
+- **RC4-007** (baixa, ita-1, 1906-1924/25 (14 edições)): C datas (eras antigas) — **corrigido**.
 - **RC5-131** (baixa, nor-1; tur-1; gre-1; por-1, nor-1 2001; tur-1 2018/19-2023/24; gre-1 2020/21; por-1 2010/11): D
-   nomes de jogador com caractere quebrado (fora do RC5-044)
-- **POL1-004** (baixa, pol-1, 1927-1962): C limite de fonte reaberto (datas, público, autores 1927-1962)
-- **PT-020** (baixa, por-1, todas): C cobertura (árbitro)
-- **SUI1-004** (baixa, sui-1, 1952/53; 1953/54; 1954/55; 1958/59): C rodadas no mesmo dia
-- **SWE1-012** (baixa, swe-1, 1915): C jogo a mais (copa)
-- **SWE1-013** (baixa, swe-1, 2026): D artilheiro
-- **SWE1-014** (baixa, swe-1, 1933/34): B classificação (clube excluído)
-- **SWE1-015** (baixa, swe-1, 1905): C observação (copa)
-- **SWE1-016** (baixa, swe-1, 1905 a 1925): E cidade (copa)
+   nomes de jogador com caractere quebrado (fora do RC5-044) — **corrigido**.
+- **POL1-004** (baixa, pol-1, 1927-1962): C limite de fonte reaberto (datas, público, autores 1927-1962) — **não é
+   erro**.
+- **PT-020** (baixa, por-1, todas): C cobertura (árbitro) — **fonte para depois**.
+- **SUI1-004** (baixa, sui-1, 1952/53; 1953/54; 1954/55; 1958/59): C rodadas no mesmo dia — **corrigido**.
+- **SWE1-012** (baixa, swe-1, 1915): C jogo a mais (copa) — **precisa de decisão**.
+- **SWE1-013** (baixa, swe-1, 2026): D artilheiro — **corrigido**.
+- **SWE1-014** (baixa, swe-1, 1933/34): B classificação (clube excluído) — **corrigido**.
+- **SWE1-015** (baixa, swe-1, 1905): C observação (copa) — **corrigido**.
+- **SWE1-016** (baixa, swe-1, 1905 a 1925): E cidade (copa) — **corrigido**.
 - **RC5-132** (baixa, tur-1; ger-1; por-1, tur-1 1932-1949; ger-1 1971/72, 1975/76 e outras; por-1 2000/01): D texto da
-   fonte no lugar do nome do jogador
+   fonte no lugar do nome do jogador — **corrigido**.
+
+**Decisões novas da etapa 2** (para o Guilherme):
+
+- **PE-52 (swe-1, SWE1-012):** a copa de 1915 tem um "Sleipner 1-3 IFK Stockholm" na 1ª eliminatória cuja ficha copia a
+   do jogo de 06/09/1914 (mesmo dia, placar e local), impossível em 1915. Opções: A) tirar o jogo; B) manter como IF
+   Sleipner (Estocolmo) 1-3 IFK Stockholm, sem data e sem local. **Recomendação:** A.
+- **PE-53 (fra-1, FR-009):** 99 datas de 1948/49 a 1998/99 diferem de 1 ou 2 dias entre a base e o transfermarkt/ogol, e
+   a 3ª fonte (artigos dos clubes na Wikipédia francesa) se divide. Opções: A) manter a base, com a lista na ficha; B) a
+   data do transfermarkt e do ogol (talvez da mesma linhagem); C) corrigir só onde uma 3ª fonte confirmar.
+   **Recomendação:** A.
+- **PE-54 (swe-1, SWE1-008):** 1998, Örgryte IS 0-1 AIK está com a data do ogol (05/04, a da 1ª rodada), que está
+   errada; o transfermarkt dá 11/06 e a RSSSF 12/06, sem 3ª fonte. **Recomendação:** deixar sem data, com as duas datas
+   na observação.
+
+## 4a. Achados novos que a etapa 2 encontrou (fora dos 48)
+
+- **swe-1:** o mando das finais do play-off de 1984 e de 1989 diverge entre o ogol e a RSSSF (a Wikipédia sueca não
+   diz); e notas da copa que a coleta não trata (1909: IFK Falun x B 1909 decidido por jogador irregular; Mariebergs x
+   Eriksdals interrompido por escuridão; 1910: um jogo a conferir).
+- **ita-1:** "a tav." na célula da data não ganha a marca awd (1925/26 Verona 0-2 Modena e Udinese 0-2 Novara; 1922/23
+   Libertas Palermo 0-2 Ideale Bari); o cabeçalho "Andata&nbsp;(1ª)" não é lido como rodada (1921/22 e talvez outras); a
+   varredura ainda mostra clubes com 2 jogos no mesmo dia em 1919/20, 1920/21, 1921/22 e 1927/28.
+- **Nomes de jogador com sobra de texto:** den-1 ("0 Peter Møller", "Razak Pimpong 1-", "Thomas Jørgensen '"), bel-1 e
+   sui-1 ("Diniz -", "Unai .", "Demir .."), gre-1 (".. Argiriou"), por-1 ("Palatsi (Guimarães goalkeeper)", "....
+   Gyano").
+- **ger-1:** o conserto do ")" na RSSSF recuperou 683 gols de 1971/72 a 1998/99, e entraram as fichas do transfermarkt
+   de 61 jogos de 1999/00 e 2000/01: vale a revisão olhar (mesma causa e mesma fonte do DE-010).
+
+## 4b. Mudanças propostas em arquivos comuns (vão com a PE-T1, que refaz todas as ligas)
+
+- **`coleta/comum-europa/transfermarkt.py`, `calendario()`:** a regex perde os jogos com o link "Match preview" (1/3 da
+   Allsvenskan de 1998); a do `coleta/swe-1/tm_swe.py` resolve. Conferir as ligas que usam o leitor comum (por-1, ger-1,
+   aut-1).
+- **`coleta/comum-europa/nomes_jogadores.py`:** levar para o `_consertar` a decodificação das entidades HTML da ESPN e o
+   UTF-8 lido como latin-1 (hoje copiados em tur-1, gre-1 e por-1); e, na regra "mais acentos vence", uma lista de
+   grafias erradas do transfermarkt a desconsiderar (ex.: "Robson Ponté", hoje corrigido só no ger-1).
+- **`coleta/cze-1/rsssf_cze.py`:** o `jogos(..., dois_dias=True)` novo lê os cabeçalhos de dois dias da RSSSF ("[Nov
+   20,21]"); usado só no cze-1. Medir nas outras ligas que usam o leitor (aut, cro, cyp, den, hun, nor, sui, swe, tch).
+- **Agente 1, `baixar_escudos.py`:** as páginas da Wikipédia dos 47 clubes do gdr-1 sem escudo, enquanto a DDR-Oberliga
+   não tem os calendários do ogol (CL4-036).
 
 ## 5. Fontes que ficaram para depois
 
+- **por-1 (PT-010):** 2 datas (1938/39 Belenenses x Sporting; 1939/40 Académico do Porto com 2 jogos no mesmo dia)
+   esperam um jornal português (Diário de Lisboa ou Os Sports, umas 4 edições).
+- **por-1 (PT-020):** o árbitro de cada jogo, pelas fichas do transfermarkt: cerca de 11 mil fichas desde 1990/91 (9 a
+   10 horas de download), em lotes de 2 ou 3 temporadas.
+- **gdr-1 (CL4-036):** os escudos: achar a DDR-Oberliga no ogol e baixar os cerca de 43 calendários, ou pôr as páginas
+   dos 47 clubes no `baixar_escudos.py` (seção 4b).
+- **fra-1 (FR-017, o que falta):** 1945/46 Bordeaux x Sète e 1950/51 Lille x Toulouse: as edições do Journal de Genève
+   estão achadas (JDG_1950_09_25 p. 6, JDG_1951_02_12 p. 5; provavelmente JDG_1945_09_03 p. 2), mas o letempsarchives.ch
+   passou a responder 429. Basta pôr essas edições em JORNAIS no baixar.py.
+- **pol-1:** os autores dos gols nas fichas do 90minut.pl desde 1988/89 (cerca de 10 mil fichas); de 1927 a 1962 o site
+   não tem os autores (POL1-004 não é erro).
 - **and-1:** Os artilheiros só existem desde 2011/12 (10 temporadas, 11 linhas) e em 6 delas falta o clube. As listas da
    RSSSF ("Topscorer" em algumas páginas) e as tabelas "Regular season top goalscorers" dos artigos ficaram como fonte
    possível para depois.

@@ -10,8 +10,10 @@ Fontes (cada uma numa pasta de data/coleta/swe-1/):
   wiki_sv  Wikipédia em sueco: a copa Svenska Mästerskapet de cada ano (1896 a 1925), com as rodadas e as datas.
   espn     ESPN (liga swe.1): hora, estádio, público, gols e cartões, desde 2008 (dias de jogo pelo ogol). JSON bruto por
            dia em data/cache/espn-europa/swe.1/.
+  wiki_sv_liga  Wikipédia em sueco: páginas da Allsvenskan e dos clubes usadas nas correções da revisão (24/12/2026).
+  tm       transfermarkt: calendário completo de cada temporada de 1998 a 2026 (datas; SWE1-008), em transfermarkt/.
 
-Uso: python coleta/swe-1/baixar.py ogol fd rsssf wiki wiki_sv espn
+Uso: python coleta/swe-1/baixar.py ogol fd rsssf wiki wiki_sv espn wiki_sv_liga tm=1998-2026
 """
 from __future__ import annotations
 
@@ -90,6 +92,53 @@ def wiki_sv() -> None:
             continue
         arq.write_text(txt, encoding="utf-8")
         print(f"wiki sv {titulo}: {len(txt)}", flush=True)
+
+
+# páginas da Allsvenskan na Wikipédia em sueco usadas nas correções da revisão (SWE1-002 a 007, 013, 014): o arquivo tem
+# "-" no lugar da "/" e "_" no lugar do ":" do título ("Fotbollsallsvenskan 1943-1944.wiki", "Mall_Poängtabell ...")
+WIKI_SV_LIGA = ["Fotbollsallsvenskan 1933/1934", "Fotbollsallsvenskan 1943/1944", "Fotbollsallsvenskan 1953/1954",
+                "Fotbollsallsvenskan 1982", "Fotbollsallsvenskan 1983", "Fotbollsallsvenskan 1984", "Fotbollsallsvenskan 1985",
+                "Fotbollsallsvenskan 1986", "Fotbollsallsvenskan 1987", "Fotbollsallsvenskan 1988", "Fotbollsallsvenskan 1989",
+                "Fotbollsallsvenskan 1990", "Fotbollsallsvenskan 1991", "Fotbollsallsvenskan 1992", "Fotbollsallsvenskan 2004",
+                "Fotbollsallsvenskan 2026", "Svenska mästare i fotboll", "Kalmar FF", "IF Swithiod",
+                # clubes da copa sem cidade no cadastro (SWE1-016) e os de identidade em dúvida (SWE1-009, SWE1-012)
+                "IF Ellnar", "IF Nord", "IF Norden", "IF Vikingen", "IK Amatören", "IS Göta", "Jannelunds SK", "Rantens IF",
+                "Vikingarnas FK", "IF Svithiod", "IF Sleipner",
+                # as tabelas das páginas (modelos à parte): SWE1-007 e SWE1-014
+                "Mall:Poängtabell för Fotbollsallsvenskan 1943/1944", "Mall:Poängtabell för Fotbollsallsvenskan 1953/1954",
+                "Mall:Poängtabell för Fotbollsallsvenskan 1933/1934"]
+
+
+def wiki_sv_liga() -> None:
+    from wikipedia import wikitexto
+    pasta = DADOS / "wikipedia-sv"
+    pasta.mkdir(parents=True, exist_ok=True)
+    for titulo in WIKI_SV_LIGA:
+        arq = pasta / f"{titulo.replace('/', '-').replace(':', '_')}.wiki"
+        if arq.exists():
+            continue
+        txt = wikitexto("sv", titulo, espera=3.0)
+        if txt is None:
+            print(f"wiki sv: não achei '{titulo}'", flush=True)
+            continue
+        arq.write_text(txt, encoding="utf-8")
+        print(f"wiki sv {titulo}: {len(txt)}", flush=True)
+
+
+def tm(faixa: str = "1998-2026") -> None:
+    """transfermarkt: calendário completo da Allsvenskan (gesamtspielplan SE1), para as datas que o ogol erra (SWE1-008).
+    O saison_id é o ano anterior (saison_id=1999 = 2000). A página fica em data/cache/transfermarkt-swe-1/ e os jogos
+    (data, clubes, placar e o código da ficha), em transfermarkt/SE1_<ano>.json."""
+    from tm_swe import calendario
+    ini, _, fim = faixa.partition("-")
+    pasta = DADOS / "transfermarkt"
+    pasta.mkdir(parents=True, exist_ok=True)
+    for a in range(int(ini), int(fim or ini) + 1):
+        d = pegar(f"https://www.transfermarkt.com/allsvenskan/gesamtspielplan/wettbewerb/SE1/saison_id/{a - 1}",
+                  CACHE / "transfermarkt-swe-1" / f"SE1_{a}.html", espera=3.0)
+        js = calendario((d or b"").decode("utf-8", "replace"))
+        (pasta / f"SE1_{a}.json").write_text(json.dumps(js, ensure_ascii=False, indent=0), encoding="utf-8")
+        print(f"transfermarkt {a}: {len(d or b'')} bytes, {len(js)} jogos", flush=True)
 
 
 def ogol(faixa: str | None = None) -> None:

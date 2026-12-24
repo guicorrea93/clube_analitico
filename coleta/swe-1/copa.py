@@ -98,7 +98,8 @@ def _inteiro(s: str) -> int | None:
 def jogos(texto: str, ano: int) -> list[dict]:
     """Jogos da página, na ordem, com a fase pela seção mais próxima acima."""
     res = []
-    secoes = [(m.start(), m.group(2).strip()) for m in re.finditer(r"^(={2,4})\s*([^=\n]+?)\s*\1\s*$", texto, re.M)]
+    # o título da seção pode ter uma nota com "=" dentro ("===Semifinaler<ref>{{webbref|url=...}}</ref>===", 1919; SWE1-001)
+    secoes = [(m.start(), _sem_refs(m.group(2)).strip()) for m in re.finditer(r"^(={2,4})(?!=)\s*(.+?)\s*\1\s*$", texto, re.M)]
     for m in re.finditer(r"\{\{\s*Resultat(?: med trupp)?\s*(?=\|)", texto):   # (não o "Resultat med trupp/fotboll")
         bloco = texto[m.start():_fecha(texto, m.start())]
         c = _campos(bloco)
