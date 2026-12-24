@@ -35,7 +35,7 @@ gols, o estádio e o público, de 2004/05 em diante, em parte; os artigos dos cl
 **Clubes:** 122. Nome sem o patrocinador, com "(Hong Kong)" quando o nome é genérico ou já é de um clube de outro país
 (Police, Army, Rangers, Royal Navy, Royal Air Force, Royal Engineers, Eastern, Citizen...). Antes da guerra cada
 regimento e cada navio é um clube. Identidade pela regra D-29 a (motivos no `coleta/hkg-1/clubes_hkg.py`): Sun Hei =
-Michelotti = Voicelink = Golden (a ligação com o Michelotti a confirmar); Double Flower = Instant-Dict; Sea Bee = Ernest
+Michelotti = Voicelink = Golden (o Michelotti confirmado na Wikipédia zh); Double Flower = Instant-Dict; Sea Bee = Ernest
 Borel; Po Chai Pills = Lai Sun; Rangers (Hong Kong) = Buler/Bulova/Biu Chun Rangers (o clube de 1958); Fourway Rangers
 (Fourway Athletics, 2008/09 a 2011/12) ≠ Rangers; Metro Gallery (Yokohama FC Hong Kong, YFCMD, Dreams Metro Gallery; a
 compra da vaga do Fourway em 2012) ≠ Fourway Rangers; Hong Kong Pegasus = TSW/Sun Pegasus; Tai Po = Wofoo Tai Po;

@@ -28,9 +28,11 @@ inglês (data/coleta/hkg-1/wikipedia/clubes/, consulta de 23/12/2026) e pelas ta
     mesmo clube (a confirmar: nenhuma fonte diz se é o dos anos 80);
   - Sun Hei = Michelotti (1991/92 e 1992/93) = Voicelink (1993/94) = Golden (1994/95 a 1998/99) = Xiangxue Sun Hei =
     Convoy Sun Hei = Sunray Cave JC Sun Hei (a RSSSF: "Michelotti become Voicelink", "Voicelink become Golden"; o artigo
-    do Sun Hei: "Sun Hei entered the Hong Kong First Division under the name Golden in the 1994–95 season"; a ligação com o
-    Michelotti fica a confirmar: o artigo do Sea Bee diz que o Voicelink usou a vaga do Ernest Borel, o que a RSSSF e a
-    tabela da Wikipédia de 1992/93, com o Ernest Borel e o Voicelink juntos, não confirmam);
+    do Sun Hei: "Sun Hei entered the Hong Kong First Division under the name Golden in the 1994–95 season"). A ligação
+    com o Michelotti foi confirmada em 24/12/2026: a Wikipédia em chinês de 1993/94 diz "依波路宣佈退出甲組 ... 米芝路易名聲控通"
+    (o Ernest Borel saiu da 1ª divisão; o Michelotti passou a se chamar Voicelink), e a de 1994/95, "聲控通易名好易通" (o
+    Voicelink virou Golden). O artigo do Sea Bee, que dá o Voicelink na vaga do Ernest Borel, fica contra as duas fontes
+    (data/cache/ident-hkg-1/);
   - Rangers (Hong Kong) = Uhlsport Rangers = Buler Rangers = Bulova Rangers = Biu Chun Rangers / BC Rangers (de 2012/13
     em diante) = Lee Man Rangers (2016/17) (o artigo: o clube de 1958, com os nomes de cada época; de 2009/10 a 2011/12 o
     Rangers jogou a 2ª divisão como Ongood, Biu Chun e Kam Fung);
@@ -51,13 +53,18 @@ inglês (data/coleta/hkg-1/wikipedia/clubes/, consulta de 23/12/2026) e pelas ta
     Rangers;
   - Metro Gallery (Yokohama FC Hong Kong, 2012/13 e 2013/14; YFCMD, 2014/15; Dreams Metro Gallery, 2015/16): "Yokohama
     F.C. purchased the Hong Kong Football Association membership of the team" (compra da vaga do Fourway Rangers: outro
-    clube; o artigo conta um clube só, a confirmar);
+    clube). Confirmado em 24/12/2026 pela Wikipédia em chinês (騰翱足球會): o Yokohama FC comprou a vaga que sobrou do Biu
+    Chun Rangers e a "借用" (alugou) sem prazo por 400 mil dólares de Hong Kong, com uma empresa nova e o elenco do Sham
+    Shui Po; a vaga do Rangers original voltou ao Rangers;
   - Hong Kong Sapling (2011/12; "dissolved in 2012") ≠ Dreams (Hong Kong) (o Sapling refeito em 2016: refundação);
   - Tuen Mun Progoal (2008/09 e 2009/10; "borrowed the entities of Shek Kip Mei") ≠ Workable ≠ Tuen Mun (2010/11 a
     2012/13, o Tuen Mun SA);
   - os três times chineses com o nome do patrocinador Xiangxue Pharmaceutical (o artigo: "the name of several teams
     from mainland China"): o clube juvenil de Zhaoqing de 2001/02, o time B do Guangzhou de 2002/03 e 2003/04 e o time B
-    do Hunan Shoking de 2004/05; o Xiangxue Eisiti de 2008/09 (o time B do Shenzhen) é outro;
+    do Hunan Shoking de 2004/05; o Xiangxue Eisiti de 2008/09 (o time B do Shenzhen) é outro. Confirmado em 24/12/2026:
+    o artigo descreve os três ("Guangdong Mingfeng, a youth football club from Zhaoqing ... replaced by the reserve team
+    of Guangzhou F.C. ... the reserve team of another Chinese football club Hunan Shoking"), e a Wikipédia em chinês do
+    广东名峰 diz que o clube de Zhaoqing jogou 2001/02 com o nome "香雪制葯";
   - Sunray Cave (2003/04 e 2004/05, o time B do Guangzhou Rizhiquan) ≠ Lanwa (2005/06 a 2007/08, "a direct replacement
     for Sunray Cave", clube de Dongguan) ≠ Sun Hei (que só usou o patrocinador Sunray Cave de 2011/12 a 2013/14);
   - Seiko ≠ Bulova; Eastern (Hong Kong) ≠ Eastern District; South China ≠ South China B (decisão do Guilherme de
@@ -66,8 +73,12 @@ inglês (data/coleta/hkg-1/wikipedia/clubes/, consulta de 23/12/2026) e pelas ta
     Artillery; Little Sai Wan (a RSSSF: "aka R.A.F. Sai Wan") ≠ Royal Air Force (Hong Kong); Army (Hong Kong) (1948/49
     em diante, "all regimental teams combined into Army") ≠ os regimentos.
 - País: os times de clubes da China continental levam o país CHN (Xiangxue Pharmaceutical, Nancheng Real Estate, Lanwa,
-  Sunray Cave, Xiangxue Eisiti e R&F (Hong Kong), o time satélite do Guangzhou, baseado em Guangzhou; a confirmar); os
-  times de seleção (Hong Kong 08, a olímpica; Hong Kong U-23) e os outros, HKG.
+  Sunray Cave, Xiangxue Eisiti e R&F (Hong Kong), o time satélite do Guangzhou, baseado em Guangzhou); os times de
+  seleção (Hong Kong 08, a olímpica; Hong Kong U-23) e os outros, HKG. O R&F foi confirmado em 24/12/2026: o artigo
+  ("based in Guangzhou, China ... a satellite team of Chinese Super League side Guangzhou City") e a Wikipédia em chinês
+  (富力R&F: "唯一一支在港超作賽的香港境外球隊", o único time de fora de Hong Kong na liga, e "中國足球協會旗下球隊", filiado à
+  federação chinesa). Os outros têm a mesma prova nos artigos: Lanwa ("Chinese ... club located in Dongguan"), Nancheng
+  ("founded ... by the Dongguan City Sports Bureau ... as a foreign team"), Xiangxue Eisiti ("a Chinese football team").
 """
 from __future__ import annotations
 
