@@ -3089,3 +3089,56 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Maurício (MRI).
+
+## Recado de fim de coleta — cha-1 — 24/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:**
+   - `cha-1` (Campeonato Chadiano): 34 edições de 1961/62 a 2025/26, 32 com campeão e 2016 e 2017 sem campeão (abandonadas).
+   - 393 jogos, todos da RSSSF: 14 decididos fora de campo, 4 não jogados e 3 só com o vencedor.
+   - 1.224 gols, 7 com autor; 0 cartões.
+   - 54 clubes, todos novos.
+   - Artilheiros em nenhum ano: não há dois com duas fontes (COD1-009).
+   - Fontes:
+     - RSSSF: a lista de campeões, sem vice, e as páginas de temporada com a fase nacional (2009/10, 2013, 2014/15, 2016 a 2020, 2022, 2023 e 2025/26). De 1961/62 a 2008 só há o campeão.
+     - ogol (Campeonato do Chade): os jogos de 2013 (a final) e de 2018 a 2023, para conferir.
+     - Wikipédia: a lista de campeões do artigo en "Chad Premier League" e a do fr "Championnat du Tchad de football" (2ª e 3ª fontes do campeão: batem em 32 de 32), e os artigos de temporada como 3ª fonte da tabela.
+2. **Commit:** o deste recado (`Coleta Chade (cha-1): 34 edições, 393 jogos`).
+3. **Teste de carga:** `cha-1: 34 edições, 393 jogos, 54 clubes novos -> OK` (numa cópia do banco de 16/12).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `cha-1`; **país novo: CHA (Chade, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas**: rótulos mistos, como a lista da RSSSF:
+     - duas metades de 1961/62 a 2000/01 (1961/62, 1964/65, 1965/66, 1971/72, 1972/73 e 1987/88 a 2000/01);
+     - ano civil de 2005 a 2008, 2009/10, 2013, 2014/15 (a LINAFOOT 2015, jogada em 2015), ano civil de 2016 a 2023 e 2025/26;
+     - não há edição dos anos de campeão desconhecido nem dos não disputados (inclusive 2010, 2011, 2012, 2014, 2021, 2024 e 2025);
+   - **23 edições só com o campeão** (1961/62 a 2008); 2009/10 com 2 jogos e 2013 só com a final ("jogos incompletos");
+   - **2014/15**: 14 resultados conhecidos e a classificação final só com a posição e os pontos;
+   - **2016 e 2017 sem campeão** (abandonadas): em 2016 a Zona de N'Djaména da 1ª fase; em 2017 as zonas e a fase final, com a tabela dos resultados conhecidos;
+   - de 2018 a 2023, **dois grupos de 6 e a final** (em 2018 também semifinais e disputa do 3º lugar); a 2025/26 em pontos corridos;
+   - **nomes com a cidade** ("Renaissance de N'Djaména", "Gazelle de Sarh", "AS CotonTchad de Moundou"): há muitos homônimos de cidades diferentes.
+5. **Decisões tomadas:**
+   - o escopo e as decisões do Guilherme (24/12, opção A em todas);
+   - pela regra de 2020, a tabela do grupo B (depois da 4ª rodada) fica fora da conferência, e a classificação dos dois grupos sai pela posição no grupo e pelos pontos (`ORDEM_FINAL`); em 2018 o Tourbillon fica em 3º, pela disputa do 3º lugar;
+   - em 2014/15, o "champions Sarh" é o AS Kokaga (a lista de participantes);
+   - em 2017, o Gazelle (excluído no início da fase final) fica depois dos 11 da fase final;
+   - identidade pela cidade e pela zona: AS Lycod de Doba = Lycot = Aslycod; Eléphant de Zakouma (d'Am-Timan = du Salamat); Scorpion de Faya (Bourkou = Borkou); AS Commune de Kélo = AS Mairie de Kélo ("aka"); AS Wadi-Fira = FC Wadi-Fira;
+   - separados, com a cidade no nome: os Renaissance de N'Djaména, d'Abéché e de Moussoro; os AS CotonTchad de N'Djaména e de Moundou; os Gazelle de N'Djaména e de Sarh; os Aiglons de N'Djaména e de Hadjer-Lamis; os Foullah Edifice de N'Djaména e de Moussoro; os Elect-Sport de N'Djaména e de Bongor; os AS Santé d'Abéché e d'Amdjarass; os AS Mairie de Moussoro, de Binder e de Pala; os Espoir de Bongor e de Guéra.
+   Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:**
+   - os jogos de 1961/62 a 2008 (a RSSSF só tem o campeão);
+   - quase todos os de 2009/10, 2013 e 2014/15, e parte das zonas 2 e 3 e da fase final de 2017;
+   - os 2 jogos sem resultado da 5ª rodada do grupo B de 2020 (o ogol dá 0-0, que parece marcador);
+   - o resultado do play-off do rebaixamento de 2025/26 (Foullah Edifice de Moussoro);
+   - quase todos os autores dos gols e os cartões.
+   Fonte que resolveria: o arquivo da Fédération Tchadienne de Football Association (FTFA) ou a imprensa de N'Djaména (Tchadinfos, Le Progrès).
+7. **Onde a revisão deve olhar primeiro:**
+   - 2014/15: a classificação só com os pontos; a tabela da Wikipédia en não fecha (25 e 27 jogos num campeonato de 22 rodadas);
+   - 2017: zonas, fase final e o Gazelle excluído;
+   - 2020: o grupo B sem tabela final e a `ORDEM_FINAL`;
+   - 2022: o ogol chama o Gazelle de Sarh e o Espoir de Guéra de "Gazelle FC" e "Espoir De Bongor" (regras de 2022 no `clubes_cha.py`);
+   - a identidade dos AS CotonTchad (em 2017 o "AS Coton/Tchad" é o de Moundou) e dos homônimos;
+   - os títulos antigos que a RSSSF diz serem talvez da liga de N'Djaména.
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Chade (CHA).

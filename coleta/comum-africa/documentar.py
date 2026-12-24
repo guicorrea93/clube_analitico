@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1", "lbr-1", "eth-1", "les-1", "cta-1", "ssd-1", "mri-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1", "lbr-1", "eth-1", "les-1", "cta-1", "ssd-1", "mri-1", "cha-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi", "lbr-1": "lbr", "eth-1": "eth", "les-1": "les", "cta-1": "cta", "ssd-1": "ssd", "mri-1": "mri"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi", "lbr-1": "lbr", "eth-1": "eth", "les-1": "les", "cta-1": "cta", "ssd-1": "ssd", "mri-1": "mri", "cha-1": "cha"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -1036,6 +1036,31 @@ PENDENCIAS: dict[str, list[str]] = {
         "2025/26, fica separado do La Cure Sylvester SC. O ogol troca o mando em 4 jogos (2016/17 e 2024), dá 0-0 em "
         "11 jogos e o placar ao contrário em 5 jogos de 2024/25, e dá as datas marcadas dos jogos adiados de 2017/18 "
         "e 2018/19.",
+    ],
+    "cha-1": [
+        "1961/62 a 2008 só com o campeão (23 edições; a RSSSF não tem página antes de 2002, e as de 2005, 2006 e 2008"
+        " só dão o campeão); 2009/10 com 2 jogos, 2013 só com a final e 2014/15 com 14 resultados e a classificação "
+        "só com os pontos. A nota da lista da RSSSF diz que vários campeões antigos talvez sejam os da liga de "
+        "N'Djaména. Fonte que resolveria: o arquivo da Fédération Tchadienne de Football Association (FTFA) ou a "
+        "imprensa de N'Djaména (Tchadinfos, Le Progrès).",
+        "Decisões do Guilherme (24/12, opção A em todas): fora 2010, 2011, 2012 e 2014 (só a liga de N'Djaména), os "
+        "anos de campeão desconhecido (inclusive 2001/02 e 2002/03) e os não disputados (inclusive 2003/04, 2021, "
+        "2024 e 2025); 2016 e 2017 sem campeão, com a Zona de N'Djaména de 2016 e as zonas e a fase final de 2017; "
+        "rótulos como a lista; em 2019 as datas da RSSSF; homônimos separados, com a cidade no nome.",
+        "2017 com só 6 jogos nas Zonas 2 e 3 e a fase final com a tabela dos resultados conhecidos (o Gazelle, "
+        "excluído, depois dos 11 da fase final); 2020 com a tabela do grupo B só da 4ª rodada (fora da conferência; o"
+        " grupo B pelos jogos, na ORDEM_FINAL); a tabela da Wikipédia en de 2014/15 não fecha (25 e 27 jogos num "
+        "campeonato de 22 rodadas); o play-off do rebaixamento da 2025/26 sem resultado.",
+        "Artilheiros: nenhum com duas fontes (COD1-009; em 2019 a RSSSF dá o Brahim Hassan sem os gols e a Wikipédia "
+        "en dá o Hassane Brahim na lista e o Goyam César no artigo da temporada); autores dos gols só em 3 finais (7 "
+        "gols); cartões, nenhum.",
+        "Identidade a conferir: AS CotonTchad de N'Djaména (o Ascot) x AS CotonTchad de Moundou (em 2017 o \"AS "
+        "Coton/Tchad\" é o de Moundou); Renaissance de N'Djaména, d'Abéché e de Moussoro; Gazelle de N'Djaména e de "
+        "Sarh; Aiglons de N'Djaména e de Hadjer-Lamis; Foullah Edifice de N'Djaména e de Moussoro; Elect-Sport de "
+        "N'Djaména e de Bongor; AS Lycod de Doba = Lycot = Aslycod; Eléphant de Zakouma (d'Am-Timan = du Salamat); "
+        "Scorpion de Faya (Bourkou = Borkou); AS Commune de Kélo = AS Mairie de Kélo. O ogol erra o mês de 2019 "
+        "(outubro no lugar de junho), troca o mando da final de 2020 e chama o Gazelle de Sarh e o Espoir de Guéra de"
+        " \"Gazelle FC\" e \"Espoir De Bongor\" em 2022.",
     ],
 }
 

@@ -123,7 +123,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 46 | — | 150 | República Centro-Africana (CTA) | `cta-1` | pronto |
 | 47 | — | 170 | Sudão do Sul (SSD) | `ssd-1` | pronto |
 | 48 | — | 179 | Maurício (MRI) | `mri-1` | pronto |
-| 49 | — | 180 | Chade (CHA) | `cha-1` |  |
+| 49 | — | 180 | Chade (CHA) | `cha-1` | pronto |
 | 50 | — | 186 | Eritreia (ERI) | `eri-1` |  |
 | 51 | — | 194 | São Tomé e Príncipe (STP) | `stp-1` |  |
 | 52 | — | 195 | Djibuti (DJI) | `dji-1` |  |
@@ -179,7 +179,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `les-1` Lesotiano | 56 (1970–2025/26) | 3.667 | 55 | "Coleta Lesoto (les-1)..." (23/12; teste OK) | sim (23/12) |
 | `cta-1` Centro-Africano | 52 (1968–2024/25) | 1.041 | 37 | "Coleta República Centro-Africana (cta-1)..." (24/12; teste OK) | sim (24/12) |
 | `ssd-1` Sul-Sudanês | 10 (2013–2025/26) | 493 | 49 | "Coleta Sudão do Sul (ssd-1)..." (24/12; teste OK) | sim (24/12) |
-| `mri-1` Mauriciano | 82 (1935–2025/26) | 2.767 | 51 | pronto em 24/12, sem commit (teste de carga OK) | não |
+| `mri-1` Mauriciano | 82 (1935–2025/26) | 2.767 | 51 | "Coleta Maurício (mri-1)..." (24/12; teste OK) | sim (24/12) |
+| `cha-1` Chadiano | 34 (1961/62–2025/26) | 393 | 54 | pronto em 24/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -354,7 +355,13 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     (Covid-19). A era colonial entra. Ficam fora os anos sem competição (1970 inclusive), 2000, 2021/22, a 2026/27 e os
     play-offs de acesso. De 1935 a 1996/97 quase só há o campeão ou a tabela final. Os clubes refeitos na reorganização
     de 2000 ficam separados dos de antes. Pacote pronto em 24/12 (teste de carga OK; recado no fim de
-    `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
+    `docs/coleta/pedidos-africa.md`); no GitHub (54ed1447).
+13aj. `cha-1` (Chade): escopo aprovado pelo Guilherme em 24/12, opção A em todas as decisões. São 34 edições de 1961/62
+    a 2025/26: 32 campeões, e 2016 e 2017 sem campeão (abandonadas). Ficam fora os anos de campeão desconhecido e os não
+    disputados, inclusive 2010, 2011, 2012 e 2014, que só tiveram a liga de N'Djaména. De 1961/62 a 2008 só o campeão;
+    os rótulos seguem a lista da RSSSF; os homônimos de cidades diferentes ficam separados, com a cidade no nome. Pacote
+    pronto em 24/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do
+    Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -612,6 +619,56 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Chade (`cha-1`):**
+- **Escopo (pesquisa de 24/12; o Guilherme aprovou em 24/12, opção A em todas as decisões):** o campeonato nacional
+  (Championnat National, LINAFOOT, Championnat National Intégral), como a lista da RSSSF (`tablest/tsjachamp.html`,
+  "Number of Titles (32 known)"): 34 edições, 32 com campeão e 2016 e 2017 sem campeão (abandonadas). Rótulos como a
+  lista: duas metades até 2000/01, ano civil de 2005 a 2008, 2009/10, 2013, 2014/15 (a LINAFOOT 2015), ano civil de 2016
+  a 2023 e 2025/26. Fora: as copas, a supercopa, a 2ª divisão e as ligas regionais (a de N'Djaména ou do Chari-Baguirmi
+  e as zonas das "Regional Leagues").
+- **Decisões do Guilherme (24/12, opção A em todas):**
+  - ficam fora 2010, 2011, 2012 e 2014 (só a liga de N'Djaména, que a Wikipédia en conta como nacional);
+  - ficam fora 2001/02 e 2002/03 (campeão desconhecido), 2003/04 (não disputado), os outros anos "unknown" e os não
+    disputados (1978 a 1986, 2021, 2024 e 2025);
+  - 2016 e 2017 entram sem campeão: em 2016 a Zona de N'Djaména da 1ª fase; em 2017 as zonas e a fase final até o
+    abandono;
+  - os títulos antigos (que a RSSSF diz serem talvez da liga de N'Djaména) entram como a lista os dá, só com o campeão;
+  - 2019 com as datas da RSSSF (o ogol tem o mesmo dia em outubro);
+  - 2014/15 com o campeão, os 14 resultados conhecidos e a classificação só com os pontos (`parcial`);
+  - homônimos de cidades diferentes separados, com a cidade no nome;
+  - de 2018 a 2023, a RSSSF é a base e o ogol a conferência.
+- Só o campeão de 1961/62 a 2008 (23 edições; páginas da RSSSF só de 2002 em diante). Trechos por linha em `_TRECHOS`
+  (`edicoes.py`) para 2009/10, 2013, 2014/15, 2016 e 2017; de 2018 em diante, a página inteira desde o título da fase
+  nacional. `ANO_UNICO` na 2014/15 (jogada em 2015) e `INICIO_TEMPORADA` na 2025/26 (13/12/2025, um jogo da 3ª rodada
+  adiantado).
+- Casos especiais:
+  - 2017: a "Poule A" da Zona 2 sai (`CONSERTA_TEXTO`), as Zonas 2 e 3 e os "moved match" ficam sem rodada
+    (`SEM_RODADA`), o play-off da Zona 2 sem data (`CORRIGE`); o Gazelle (excluído) depois dos 11 da fase final;
+  - 2016: o título "Zone de N'Djaména" virava o grupo "DE" (`CONSERTA_TEXTO`);
+  - 2018: a disputa do 3º lugar ("Disputa do 3º lugar") e a `ORDEM_FINAL` (Tourbillon 3º);
+  - 2020: a tabela do grupo B é a da 4ª rodada (`TABELAS_FORA`) e a ordem dos dois grupos vai na `ORDEM_FINAL`.
+- Identidade pela cidade (o nome de exibição é "<clube> de <cidade>"; ver `clubes_cha.py`):
+  - "AS Coton Tchad" é o de Moundou em 2017 e o de N'Djaména nos outros anos;
+  - "Foullah Edifice" é o de Moussoro na 2025/26;
+  - "AS Santé" é o de Abéché na 2025/26;
+  - AS Lycod = Lycot = Aslycod, Eléphant de Zakouma, Scorpion de Faya e AS Commune de Kélo (= AS Mairie de Kélo) são um
+    só.
+- ogol ("Campeonato do Chade", `ogol.com.br/competicao/campeonato-do-chade`; o menu vem da página da edição 2023, rótulo
+  do ano do fim):
+  - os jogos de 2013 (a final) e de 2018 a 2023;
+  - não tem a 2014/15 nem a 2025/26; a 2016 vem vazia;
+  - 2019 com o mês errado (outubro), casado pelo 3º passo do `outras_fontes` (par e placar);
+  - troca o mando da final de 2020;
+  - em 2022 chama o Gazelle de Sarh e o Espoir de Guéra de "Gazelle FC" e "Espoir De Bongor", com os códigos dos
+    outros (regras de 2022);
+  - 0-0 em três jogos que a RSSSF dá como não jogados ou sem resultado (2020).
+- Wikipédia:
+  - as listas de campeões do en "Chad Premier League" e do fr "Championnat du Tchad de football" (2ª e 3ª fontes do
+    campeão: batem em 32 de 32);
+  - artigos de temporada en de 2015 a 2020 ("<ano> LINAFOOT (Chad)") e fr de 2025-2026 (3ª fonte da tabela);
+  - a tabela en de 2014/15 não fecha;
+  - nenhum artilheiro com duas fontes.
 
 **Maurício (`mri-1`):**
 - **Escopo (pesquisa de 24/12; o Guilherme aprovou em 24/12):** o campeonato de Maurício (First Division, Super League, Premier League, Barclays League) desde 1935, como a lista da RSSSF (`tablesm/maurichamp.html`, "Number of Titles (81 of which 1 shared)") e as Wikipédias en, fr e pt, que dão os mesmos campeões. São 82 edições: 80 com campeão e 2019/20 e 2020/21 sem campeão. Temporadas como os rótulos da lista: ano civil de 1935 a 1976; duas metades de 1976/77 a 1998/99; 2001 (de nov/2000 a set/2001, com `ano_inicio` 2000), 2002 e 2003; duas metades de 2003/04 a 2008/09; 2010 e 2011; duas metades de 2011/12 a 2022/23; 2024; 2024/25 e 2025/26. Ficam fora as copas, a 2ª divisão, Rodrigues e as ligas regionais.
@@ -1901,6 +1958,25 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Chade):**
+- A lista é `tablest/tsjachamp.html` ("tsja" de "Tsjaad", o nome holandês; `chadchamp`, `tchadchamp` e `tsjadchamp` dão 404)
+  e as páginas são `tsjaYY` (até 09) e `tsjaYYYY` (de 2010 em diante); não existem as de 1988 a 2001, a tsja07 nem a
+  tsja2015. A tsja2014 é a "Chad 2014/15", a tsja2020 a "Chad 2019/20" e a tsja2023 a "Chad 2022/23", mas a lista diz
+  2014/15, 2020 e 2023. Depois da contagem, a lista traz a dos campeões do Chari-Baguirmi, que fica de fora.
+- A fase nacional começa no título ("National Championship", 2009/10; "Championnat National", "Championnat National
+  Intégral 2018"...): vale o último dos 40 primeiros, porque o topo repete os títulos num índice. Acaba nas copas ("Coupe
+  du Tchad", "Coupe Nationale"), na supercopa ("Supercoupe du Tchad"), nas "Regional Leagues", na "Première Division
+  (Ligue de N'Djamena)", no "Tournoi de la Paix" e na navegação do fim da página.
+- Os índices de navegação ("Group Stage | Knockout Stage", "Group A | Group B", "Poule A | Poule B", "Zône 1 | Zône 2")
+  viravam título de grupo: saem. O "[0-3 awarded; originally 2-2]" vira "[awarded 0-3", para o leitor pegar o placar dado.
+- Formatos à parte:
+  - "Start: Feb 7" (2014/15) e "Played Nov 17-24" (2013) eram lidos como data dos jogos de baixo: ficam no `IGNORAR`;
+  - o "Top of Table" de 2014/15 traz um traço no lugar dos gols;
+  - os "moved match [Oct 15]" de 2017 não dizem a rodada;
+  - a final e as semifinais herdavam a rodada da última "Round N" de cima (2009/10).
+- Erros da página: o local da final de 2022 diz "Niamey" (é N'Djaména; o leitor não o usa); o "Round 3 [Dec 13]" da
+  2025/26 é um jogo adiantado, antes da 1ª rodada (20/12).
 
 **RSSSF (Maurício):**
 - A lista (`tablesm/maurichamp.html`) vai de 1935, mas só há páginas de temporada de 1982/83 em diante, e com lacunas: 1983/84, 1984/85, 1986/87, 1987/88, 1989/90 e 1991/92 não têm página (os nomes sem link dão 404). As páginas de 2010 a 2014/15 vêm em UTF-16 com BOM; o `linhas()` tira o "﻿".
