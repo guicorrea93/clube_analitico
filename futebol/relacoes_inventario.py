@@ -387,6 +387,9 @@ PARTES = {"BRA": [
     ("", "Prvenstvo Jugoslavije 1945", "Prva savezna liga",
      "Torneio de setembro de 1945 entre as seleções das seis repúblicas, da Voivodina e do Exército; a RSSSF o põe em nota na "
      "lista de campeões iugoslavos e o pacote yug-1 o tem como edição de 1945. Não é título de clube.", True),
+    ("", "Prvenstvo Srbije 1945-46", "Prva savezna liga",
+     "Campeonato da Sérvia de 1945-46, qualificatória de uma fase nacional que nunca foi jogada; a federação sérvia "
+     "reconheceu o título em maio de 2019, e o pacote yug-1 o conta como edição do campeonato iugoslavo.", True),
 ],
     "FIN": [
     ("", "Mestaruussarja", "Veikkausliiga",
@@ -395,8 +398,8 @@ PARTES = {"BRA": [
     ("", "Jalkapallon SM-kilpailu (cup)", "Veikkausliiga",
      "Campeonato finlandês do SPL decidido em mata-mata (1908-1929, 1940 e 1942); os vencedores são campeões finlandeses na "
      "lista do SPL. No pacote fin-1, já são edições.", True),
-    ("", "Jalkapallon SM-kilpailu (1945-1947)", "Veikkausliiga",
-     "Fase final entre os clubes do SPL e do TUL que deu o título finlandês de 1945 a 1947. No pacote fin-1, já são edições.", True),
+    ("", "Jalkapallon SM-kilpailu (1945-1948)", "Veikkausliiga",
+     "Fase final entre os clubes do SPL e do TUL que deu o título finlandês de 1945 a 1948. No pacote fin-1, já são edições.", True),
 ],
     "LVA": [
     ("", "Latvijas čempionāts futbolā", "Virslīga",
@@ -425,4 +428,5 @@ PAI_DO_TURNO = {"BRA": {("RJ", "Taça Santos Dumont"): "Campeonato Carioca - Sé
                         ("", "Torneo de Clausura de la Primera B de Chile"): "Primera B de Chile"},
                 "UKR": {("", "Chempionat URSR (zona URSR klasu B i druhoi lihy)"): "Chempionat URSR"},
                 "RUS": {("", "Pervenstvo RSFSR po futbolu sredi klubnykh komand"): "Pervenstvo RSFSR po futbolu sredi KFK"},
+                "ARM": {("", "Haykakan KhSH futboli arrajnutyun (zona Armenii vtoroi nizshei ligi)"): "Haykakan KhSH futboli arrajnutyun"},
                 "KAZ": {("", "Chempionat Kazakhskoi SSR (zona Kazakhstana klassa B i vtoroi ligi)"): "Chempionat Kazakhskoi SSR"}}

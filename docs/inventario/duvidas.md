@@ -907,6 +907,33 @@ fonte, estão em `europa-bloco3-decisoes.md`, nesta pasta. O inventário foi de 
 - **Formato:** os campeonatos dos entes da Federação Russa passam a divisao 6 (o nível de hoje); a League of Ireland
   Cup passa a extinta (última edição em 2019).
 
+### Revisão das dúvidas do bloco 4 (24/12/2026)
+
+Por frente, um revisor decidiu e um aplicador pôs as decisões no bruto (um workflow só). As decisões, uma por linha e com
+fonte, estão em `europa-bloco4-decisoes.md`, nesta pasta. O inventário foi de 2.301 para 2.298 competições, com 216 partes.
+- **Saíram:** na Finlândia, 6 linhas que eram o mesmo nível com outro nome (a Suomensarja, a Maakuntasarja e a Aluesarja
+  só foram renomeadas em 1969-70: ficam Kakkonen desde 1930, Kolmonen desde 1936 e Nelonen desde 1956); a Supercopa
+  soviética (de um jornal, não oficial); a Ziemas kauss letã (pré-temporada); as copas de cantão da FBiH (só dão vaga nas
+  fases abertas da copa).
+- **Entraram:** o campeonato sérvio de 1945-46 (pais YUG, parte da Prva savezna liga: a FSS reconheceu o título em 2019 e
+  o pacote yug-1 o conta); a Liga kup iugoslava de 1934; o campeonato da Transcaucásia (1926-1935), o torneio oficial de
+  1952, o torneio adulto da Espartaquíada e as reservas da Primeira Liga soviética; o título armênio de 1990-1991 (turno);
+  a Liga Báltica de 1990 (UEFA).
+- **Corrigidas:** cerca de 65 linhas (a fase final finlandesa SPL x TUL vai até 1948; a liga amadora cazaque com o nome
+  oficial; o campeonato da RSS da Moldávia começa em 1940 e não vira parte; Cetinje x Split).
+- **Recados para o bloco 5 (Macedônia do Norte e Montenegro):** não criar linha para os campeonatos de Skopje e de Cetinje
+  (1922-1940), que já estão em srb-yug.csv; cobrir as ligas e copas das repúblicas de 1946 a 1991 e a liga da república de
+  Montenegro de 1992 a 2006 (3º nível); não repetir a 1ª e a 2ª divisões da RF Iugoslávia e de Sérvia e Montenegro (linhas
+  SRB). Para a frente da Lituânia e da Estônia: a Liga Báltica de 1990 já está em uefa.csv.
+
+**Continuam abertas (detalhe em `europa-bloco4-decisoes.md`):**
+- Sérvia e Croácia: a copa da república sérvia antes de 1992; o campeonato da podsavez de Sušak (1940-41).
+- Rússia: os campeonatos dos entes da Federação (nível por época); três copas da federação soviética dos anos 1960.
+- Letônia: os níveis de baixo do entreguerras e da RSS; as reservas (2015-2021).
+- Bósnia e Kosovo: as 11 ligas de cantão e a Četvrta liga RS; a copa e a liga da república; as zonske lige; os inícios das
+  ligas de baixo do Kosovo.
+- Finlândia: as séries distritais do SPL; as reservas.
+
 ### Da conferência
 
 - FIN, linhagem dos níveis de 1970: a fi.wikipedia (Kakkonen) diz que em 1970-1972 o nome II divisioona foi usado para 'o antigo Suomensarja'. A II divisioona virou o 3º nível em 1973 e Kakkonen em 1994. Então Suomensarja (fin-kaz linha 10) e Kakkonen (linha 14) podem ser a mesma competição com outro nome, o que pede uma linha só. O mesmo vale para Maakuntasarja e Kolmonen (linhas 12 e 16) e para Aluesarja e Nelonen (linhas 15 e 17). A frente as separou de propósito por causa da reforma, e a I divisioona de 1973 também herdou o 2º nível. Também não está decidido se B-sarja, Itä-Länsi-sarja e Suomensarja (linhas 8 a 10), que a fi.wikipedia trata numa página só, são uma linha só. Fonte: https://fi.wikipedia.org/wiki/Kakkonen_(jalkapallo)

@@ -306,7 +306,7 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
-**Etapa 2 (Europa), bloco 4: feito em 24/12/2026, ainda sem commit** (o Guilherme dá o "sim").
+**Etapa 2 (Europa), bloco 4: feito em 24/12/2026.** No GitHub: f9e3e02fc. A revisão das dúvidas está descrita abaixo.
 - Frentes (workflow `docs/inventario/workflow-europa-bloco4.js`): Sérvia e Iugoslávia, Rússia e URSS, Islândia e Irlanda,
   Armênia e Letônia, Bósnia e Kosovo, Finlândia e Cazaquistão, Liechtenstein, Moldávia e Faroé (15 países). O corte de
   tempo segue os pacotes: YUG até 1991-92 (yug-1), SRB desde 1992-93, com a RF Iugoslávia e Sérvia e Montenegro (srb-1);
@@ -317,11 +317,14 @@ contas e acusa erro de JavaScript e rolagem lateral.
   Faroé 7/0, e uma linha da Macedônia do Norte e uma de Montenegro (as subassociações de Skopje e Cetinje, da frente YUG).
   As 15 ligas principais ganharam o slug do pacote.
 - Total do inventário: 2.515 linhas, com 2.301 competições e 214 partes. Páginas: UEFA 3,6 MB, CONMEBOL 2,1 MB.
-- Decisões da junção e as 114 dúvidas (ainda não revistas) em `duvidas.md`, "Etapa 2, Europa, bloco 4". Saíram as ligas
+- Decisões da junção e as 114 dúvidas em `duvidas.md`, "Etapa 2, Europa, bloco 4".
+- **Revisão das dúvidas (24/12, revisor e aplicador por frente):** decisões em `europa-bloco4-decisoes.md`, resumo em
+  `duvidas.md`, "Revisão das dúvidas do bloco 4": total 2.298 competições e 216 partes. **Limite do juntar:** a parte tem de
+  ser do mesmo país do pai (o campeonato sérvio de 1945-46 ficou com pais YUG por isso). Saíram as ligas
   sênior irlandesas (amadoras, sem acesso) e duas repetidas da Bósnia; as fases antigas que davam título (Finlândia,
   Letônia, Bósnia dos anos 1990, Iugoslávia 1945) viraram partes.
 
-**Próximo passo:** revisar as dúvidas do bloco 4 ou seguir para o bloco 5 (o resto da UEFA: Macedônia do Norte, Albânia,
+**Próximo passo:** o bloco 5 (o resto da UEFA, com os recados da revisão do bloco 4: Macedônia do Norte, Albânia,
 Belarus, Lituânia, Gibraltar, Andorra, Malta, Estônia, Geórgia, Irlanda do Norte, Luxemburgo, Montenegro, País de Gales,
 San Marino).
 
