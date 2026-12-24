@@ -18,15 +18,27 @@ import sys
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI.parent / "comum-asia"))
 sys.path.insert(0, str(AQUI))
 import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from clubes_mdv import clube  # noqa: E402
 from edicoes import FASES  # noqa: E402
 from explicacoes import OGOL_CORRIGE  # noqa: E402
+from ogol import hora_local  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "mdv-1"
 FASE_OGOL = re.compile(r"^(R\d+|C|1F|2F|G[A-Z]?)$")
+# Hora: o ogol dá a de Brasília; vai no fuso das Maldivas (hora_local, +8 h). Conferida em 24/12/2026 com as 105 caixas
+# de jogo da Wikipédia de 2025/26 (todos os jogos no Estádio Nacional, às 16:00 ou às 21:00): dos 90 jogos com hora no
+# ogol, 71 batem depois da conversão (0 sem ela). Os outros 19 têm hora quebrada no ogol (05:17, 07:50, 13:01, 13:59 e
+# um 06:00) e saem: fica só a hora convertida que cai num dos dois horários da liga.
+HORAS_MDV = {"16:00", "21:00"}
+
+
+def _hora(data: str | None, hora: str | None) -> str | None:
+    h = hora_local(data, hora, "Indian/Maldives")
+    return h if h in HORAS_MDV else None
 
 
 def _c(nome: str, tp: str) -> str:
@@ -114,7 +126,8 @@ def ogol(tp: str) -> list[dict]:
             continue
         m, v = (OGOL_CORRIGE.get((tp, n), {}).get("clube") or _c(n, tp) for n in (o["mandante"], o["visitante"]))
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"], o["data"], "ogol", f"ogol:{o['id']}",
-                           hora=o.get("hora"), rodada=o.get("rodada"), secao=o.get("fase")))
+                           hora=_hora(o["data"], o.get("hora")), hora_ogol=o.get("hora") or "", rodada=o.get("rodada"),
+                           secao=o.get("fase")))
     return saida
 
 

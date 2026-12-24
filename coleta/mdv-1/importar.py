@@ -501,8 +501,9 @@ def main() -> None:
                          "criterio": "pontos, saldo de gols, gols pró" + (" (com os pontos da primeira fase)" if o > 1 else "")})
         ordem_fase = {f: k for k, (f, *_) in enumerate(r["fases"])}
         gols_ed = autores_ed = 0
+        # a ordem do dia pela hora crua do ogol (hora_ogol): a hora que sai (fontes._hora) não muda a ordem nem os ids
         jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["data"] or "9999", j.get("rodada") or 0,
-                                                   j.get("hora") or ""))
+                                                   j.get("hora_ogol") or j.get("hora") or ""))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
