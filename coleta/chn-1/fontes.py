@@ -10,7 +10,8 @@ ano ("1994"; a de 2021 terminou em janeiro de 2022).
   colchetes tiradas da observação; em 2021, as tabelas finais dos grupos da segunda fase (1º a 8º e 9º a 16º); em 2020,
   as dos grupos da primeira fase (rsssf_tabelas_grupos);
 - ogol(tp): jogos do calendário do ogol (só a liga: R1, R2... ou a fase única "1F" de 2022 em diante; sem os sem
-  placar; 2002 e 2003 sem jogos no ogol; 1998 e 1999 sem as datas). A edição do ogol de cada temporada sai do rótulo;
+  placar; 2002 e 2003 sem jogos no ogol; 1998 e 1999 sem as datas), com a hora passada para a de Pequim (hora_local).
+  A edição do ogol de cada temporada sai do rótulo;
 - wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
 """
 from __future__ import annotations
@@ -18,7 +19,9 @@ from __future__ import annotations
 import json
 import re
 import sys
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
@@ -28,6 +31,7 @@ from clubes_chn import clube  # noqa: E402
 from explicacoes import OGOL_CORRIGE  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "chn-1"
+BRASILIA, PEQUIM = ZoneInfo("America/Sao_Paulo"), ZoneInfo("Asia/Shanghai")
 MATA_MATA = re.compile(r"(?i)^(quarter|semi|final(?! (table|standings))|third place|first round|1/8)")
 # 2021: a segunda fase, em dois grupos (o do título e o do rebaixamento, jogados ao mesmo tempo)
 GRUPO_2A = {"Championship Playoff": "Título", "Relegation Playoff": "Rebaixamento"}
@@ -171,6 +175,22 @@ def _ogol_bruto(tp: str) -> list[dict]:
     return json.loads((DADOS / "ogol" / f"{ed}.json").read_text(encoding="utf-8")) if ed else []
 
 
+def hora_local(data: str | None, hora: str | None) -> str | None:
+    """A hora do ogol está no horário de Brasília (revisão de 16/12/2026, CHN1-013: 08:35 no ogol = 19:35 em Pequim, a
+    hora da Wikipédia en): passa para a de Pequim (UTC+8), com o horário de verão de Brasília (até 2019) pelo tzdata.
+    Fica vazia quando não é uma hora de jogo: "00:00" (1998 e 1999, o ogol sem data nem hora) e a hora padrão do ogol
+    (19:00, 20:00 e 21:00 de 1994 a 1997, 2000 e 2005), que em Pequim cai na manhã do dia seguinte."""
+    if not data or not hora or hora == "00:00":
+        return None
+    try:
+        t = datetime.fromisoformat(f"{data}T{hora}").replace(tzinfo=BRASILIA).astimezone(PEQUIM)
+    except ValueError:
+        return None
+    if t.date().isoformat() != data or not 11 <= t.hour <= 22:
+        return None
+    return t.strftime("%H:%M")
+
+
 def ogol(tp: str) -> list[dict]:
     saida = []
     for o in _ogol_bruto(tp):
@@ -179,7 +199,7 @@ def ogol(tp: str) -> list[dict]:
         m, v = (OGOL_CORRIGE.get((tp, n), {}).get("clube") or _c(n, tp) for n in (o["mandante"], o["visitante"]))
         data = o["data"] if o.get("data") and not o["data"].startswith("0000") else None
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"],
-                           data, "ogol", f"ogol:{o['id']}", hora=o.get("hora"), rodada=o.get("rodada"),
+                           data, "ogol", f"ogol:{o['id']}", hora=hora_local(data, o.get("hora")), rodada=o.get("rodada"),
                            secao=o.get("fase")))
     return saida
 

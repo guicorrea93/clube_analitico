@@ -507,7 +507,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0019,Bayi,Guo Hui,90,,penalti,RSSSF
 2002-0020,Shenzhen FC,Marcos Romero Bonfim,55,,normal,RSSSF
 2002-0020,Shenzhen FC,Li Yi,59,,normal,RSSSF
-2002-0020,Shenzhen FC,Tiago Jorge Honorio,89,,normal,RSSSF
+2002-0020,Shenzhen FC,Tiago,89,,normal,RSSSF
 2002-0020,Liaoning Whowin,Chen Yang,37,,normal,RSSSF
 2002-0020,Liaoning Whowin,Chen Yang,47,,normal,RSSSF
 2002-0020,Liaoning Whowin,Li Jinyu,41,,normal,RSSSF
@@ -559,8 +559,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0037,Harbin Guoli,Zhao Changhong,75,,penalti,RSSSF
 2002-0038,Chongqing Liangjiang Athletic,Marcos Antonio,41,,normal,RSSSF
 2002-0038,Dalian Shide,Adilson Dos Santos,52,,normal,RSSSF
-2002-0039,Shenzhen FC,Tiago Jorge Honorio,54,,normal,RSSSF
-2002-0039,Shenzhen FC,Tiago Jorge Honorio,63,,normal,RSSSF
+2002-0039,Shenzhen FC,Tiago,54,,normal,RSSSF
+2002-0039,Shenzhen FC,Tiago,63,,normal,RSSSF
 2002-0040,Beijing Chengfeng,Abdoulaye M'Baye,71,,normal,RSSSF
 2002-0040,Beijing Guoan,Predrag Pazin,41,,penalti,RSSSF
 2002-0041,Guangzhou City,Chen Bo,27,,normal,RSSSF
@@ -839,162 +839,163 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0151,Qingdao Hainiu,Xiao Zhanbo,9,,normal,RSSSF
 2002-0151,Liaoning Whowin,Wang Xinxin,56,,normal,RSSSF
 2002-0151,Liaoning Whowin,Li Jinyu,72,,normal,RSSSF
-2002-0152,Guangzhou City,Jovicevic,18,,normal,RSSSF
-2002-0152,Shandong Taishan,Nagorniak,68,,normal,RSSSF
-2002-0153,Sichuan First City,Ma Mingyu,8,,normal,RSSSF
-2002-0153,Yunnan Hongta,Zhou Ting,15,,normal,RSSSF
-2002-0154,Beijing Guoan,Kirchler,10,,normal,RSSSF
-2002-0154,Beijing Guoan,Xu Yunlong,56,,normal,RSSSF
-2002-0154,Shanghai Shenhua,Qu Shengqing,50,,normal,RSSSF
-2002-0155,Dalian Shide,Ouedec,90,,normal,RSSSF
-2002-0155,Bayi,Sun Xinbo,23,,normal,RSSSF
-2002-0155,Bayi,Huang Yong,46,,normal,RSSSF
-2002-0156,Liaoning Whowin,Zhang Yuning,65,,normal,RSSSF
-2002-0156,Liaoning Whowin,Zhang Yonghai,90,,normal,RSSSF
-2002-0156,Chongqing Liangjiang Athletic,Li Guoxu,75,,penalti,RSSSF
-2002-0157,Guangzhou City,Qu Nannan,69,,normal,RSSSF
-2002-0157,Guangzhou City,Hu Yunfeng,77,,normal,RSSSF
-2002-0158,Shandong Taishan,Nagorniak,18,,penalti,RSSSF
-2002-0158,Shandong Taishan,Shu Chang,63,,normal,RSSSF
-2002-0158,Tianjin Jinmen Tiger,Yu Genwei,4,,normal,RSSSF
-2002-0159,Shenzhen FC,Zheng Zhi,14,,normal,RSSSF
-2002-0159,Shenzhen FC,Li Yan,82,,contra,RSSSF
-2002-0160,Qingdao Hainiu,Qu Bo,43,,normal,RSSSF
-2002-0160,Qingdao Hainiu,Sui Yong,90,,normal,RSSSF
-2002-0161,Bayi,Guo Hui,70,,normal,RSSSF
-2002-0161,Shenzhen FC,Marcos Bonfim,19,,normal,RSSSF
-2002-0161,Shenzhen FC,Nelson,85,,normal,RSSSF
-2002-0162,Chongqing Liangjiang Athletic,Sawu,88,,normal,RSSSF
-2002-0163,Qingdao Hainiu,Vukoja,13,,normal,RSSSF
-2002-0163,Qingdao Hainiu,Vukoja,90,,normal,RSSSF
-2002-0164,Shanghai Shenhua,Wu Chengying,64,,normal,RSSSF
-2002-0164,Dalian Shide,Jankovic,70,,normal,RSSSF
-2002-0165,Beijing Chengfeng,Shen Si,25,,normal,RSSSF
-2002-0165,Beijing Chengfeng,Cheng Liang,62,,normal,RSSSF
-2002-0165,Liaoning Whowin,Li Jinyu,55,,normal,RSSSF
-2002-0165,Liaoning Whowin,Zhang Yuning,90,,normal,RSSSF
-2002-0166,Beijing Guoan,Shao Jiayi,57,,normal,RSSSF
-2002-0167,Tianjin Jinmen Tiger,Zhang Xiaorui,85,,normal,RSSSF
-2002-0168,Beijing Guoan,Casiano,14,,normal,RSSSF
-2002-0168,Beijing Guoan,Casiano,75,,normal,RSSSF
-2002-0168,Beijing Guoan,Shao Jiayi,46,,normal,RSSSF
-2002-0168,Beijing Guoan,Shao Jiayi,64,,normal,RSSSF
-2002-0168,Tianjin Jinmen Tiger,Cesaro,82,,penalti,RSSSF
-2002-0169,Dalian Shide,Li Ming,81,,penalti,RSSSF
-2002-0170,Shandong Taishan,Li Xiaopeng,40,,normal,RSSSF
-2002-0172,Sichuan First City,Rankovic,16,,normal,RSSSF
-2002-0172,Sichuan First City,Yao Xia,42,,normal,RSSSF
-2002-0172,Sichuan First City,Milovanovic,84,,penalti,RSSSF
-2002-0172,Chongqing Liangjiang Athletic,Li Guoxu,70,,normal,RSSSF
-2002-0173,Yunnan Hongta,Zhu Guanghui,90,,penalti,RSSSF
-2002-0173,Beijing Chengfeng,Li Yan,39,,normal,RSSSF
-2002-0174,Liaoning Whowin,Zhang Yuning,29,,normal,RSSSF
-2002-0174,Bayi,Guo Hui,66,,normal,RSSSF
-2002-0175,Beijing Chengfeng,Wang Yun,64,,normal,RSSSF
-2002-0175,Beijing Chengfeng,Ze Alcino,67,,normal,RSSSF
-2002-0175,Sichuan First City,Ma Mingyu,29,,normal,RSSSF
-2002-0176,Bayi,Lu Bofei,50,,normal,RSSSF
-2002-0177,Chongqing Liangjiang Athletic,Sun Qing,56,,normal,RSSSF
-2002-0177,Qingdao Hainiu,Vukoja,68,,normal,RSSSF
-2002-0178,Shandong Taishan,Moreno,45,,normal,RSSSF
-2002-0178,Shandong Taishan,Nagorniak,86,,normal,RSSSF
-2002-0178,Beijing Guoan,Pazin,18,,normal,RSSSF
-2002-0179,Shanghai Shenhua,Orlando,67,,normal,RSSSF
-2002-0180,Guangzhou City,Chen Bo,74,,normal,RSSSF
-2002-0180,Shenzhen FC,Marcos Bonfim,55,,normal,RSSSF
-2002-0181,Dalian Shide,Wang Peng,51,,normal,RSSSF
-2002-0182,Liaoning Whowin,Chen Yang,18,,normal,RSSSF
-2002-0182,Liaoning Whowin,Lu Gang,46,,normal,RSSSF
-2002-0182,Liaoning Whowin,Wang Xinxin,47,,normal,RSSSF
-2002-0182,Liaoning Whowin,Zhao Junzhe,73,,normal,RSSSF
-2002-0182,Guangzhou City,Alves,27,,normal,RSSSF
-2002-0182,Guangzhou City,Alves,77,,normal,RSSSF
-2002-0183,Beijing Guoan,Casiano,10,,normal,RSSSF
-2002-0183,Beijing Guoan,Zhang Shuai,20,,normal,RSSSF
-2002-0183,Beijing Guoan,Li Dongbo,43,,normal,RSSSF
-2002-0183,Beijing Guoan,Shao Jiayi,47,,normal,RSSSF
-2002-0183,Beijing Guoan,Shao Jiayi,69,,normal,RSSSF
-2002-0183,Beijing Guoan,Xu Yunlong,72,,normal,RSSSF
-2002-0183,Beijing Guoan,Gao Dawei,89,,normal,RSSSF
-2002-0183,Harbin Guoli,Sun Feng,83,,normal,RSSSF
-2002-0183,Harbin Guoli,Huang Lei,88,,normal,RSSSF
-2002-0184,Dalian Shide,Ouedec,18,,normal,RSSSF
-2002-0184,Dalian Shide,Ouedec,33,,normal,RSSSF
-2002-0184,Dalian Shide,Jankovic,56,,penalti,RSSSF
-2002-0184,Shandong Taishan,Shu Chang,39,,normal,RSSSF
-2002-0184,Shandong Taishan,Su Maozhen,55,,normal,RSSSF
-2002-0185,Qingdao Hainiu,Vukoja,15,,normal,RSSSF
-2002-0185,Qingdao Hainiu,Sui Yong,72,,normal,RSSSF
-2002-0185,Qingdao Hainiu,Qu Bo,73,,normal,RSSSF
-2002-0185,Beijing Chengfeng,Shen Si,25,,normal,RSSSF
-2002-0186,Shenzhen FC,Marcos Bonfim,90,,penalti,RSSSF
-2002-0187,Sichuan First City,Yao Xia,34,,normal,RSSSF
-2002-0187,Sichuan First City,Wei Qun,43,,normal,RSSSF
-2002-0187,Sichuan First City,Wang Song,87,,normal,RSSSF
-2002-0188,Yunnan Hongta,Fan Yun,30,,normal,RSSSF
-2002-0188,Yunnan Hongta,Viktor,70,,normal,RSSSF
-2002-0188,Shanghai Shenhua,Qu Shengqing,22,,normal,RSSSF
-2002-0189,Shanghai Shenhua,Qu Shengqing,2,,normal,RSSSF
-2002-0189,Shanghai Shenhua,Qu Shengqing,62,,normal,RSSSF
-2002-0189,Shanghai Shenhua,Sun Ji,21,,normal,RSSSF
-2002-0189,Shanghai Shenhua,Yu Tao,54,,normal,RSSSF
-2002-0189,Sichuan First City,Li Bing,27,,penalti,RSSSF
-2002-0190,Dalian Shide,Jankovic,69,,normal,RSSSF
-2002-0191,Shandong Taishan,Song Lihui,84,,normal,RSSSF
-2002-0191,Shenzhen FC,Liu Jian,71,,normal,RSSSF
-2002-0192,Chongqing Liangjiang Athletic,Chang Hui,87,,normal,RSSSF
-2002-0193,Guangzhou City,Hu Yunfeng,48,,normal,RSSSF
-2002-0193,Guangzhou City,Chen Bo,82,,normal,RSSSF
-2002-0193,Yunnan Hongta,Huo Zhiyu,11,,normal,RSSSF
-2002-0193,Yunnan Hongta,Sawu,51,,normal,RSSSF
-2002-0194,Bayi,Lu Bofei,9,,normal,RSSSF
-2002-0194,Bayi,Guo Hui,11,,normal,RSSSF
-2002-0194,Bayi,Huang Yong,72,,normal,RSSSF
-2002-0194,Qingdao Hainiu,Zhou Xin,70,,normal,RSSSF
-2002-0195,Tianjin Jinmen Tiger,Cao Yang,20,,normal,RSSSF
-2002-0195,Tianjin Jinmen Tiger,Yu Genwei,55,,normal,RSSSF
-2002-0195,Tianjin Jinmen Tiger,Yu Genwei,63,,normal,RSSSF
-2002-0195,Tianjin Jinmen Tiger,Zhang Shuo,83,,normal,RSSSF
-2002-0195,Liaoning Whowin,Chen Yang,23,,normal,RSSSF
-2002-0196,Chongqing Liangjiang Athletic,Gu Chang,18,,normal,RSSSF
-2002-0196,Chongqing Liangjiang Athletic,Sawu,74,,normal,RSSSF
-2002-0197,Dalian Shide,Ouedec,35,,normal,RSSSF
-2002-0197,Dalian Shide,Jankovic,36,,normal,RSSSF
-2002-0197,Beijing Guoan,Predic,89,,normal,RSSSF
-2002-0198,Liaoning Whowin,Li Jinyu,33,,normal,RSSSF
-2002-0198,Liaoning Whowin,Zhang Yuning,38,,normal,RSSSF
-2002-0198,Shandong Taishan,Shu Chang,18,,normal,RSSSF
-2002-0198,Shandong Taishan,Fan Xuewei,46,,normal,RSSSF
-2002-0198,Shandong Taishan,Su Maozhen,48,,normal,RSSSF
-2002-0199,Qingdao Hainiu,Luiz Bonfim,36,,normal,RSSSF
-2002-0199,Qingdao Hainiu,Bai Yi,39,,normal,RSSSF
-2002-0200,Shenzhen FC,Li Yi,22,,normal,RSSSF
-2002-0200,Shenzhen FC,Marcos Bonfim,45,,normal,RSSSF
-2002-0201,Sichuan First City,Wei Qun,77,,normal,RSSSF
-2002-0201,Guangzhou City,Min Jin,71,,normal,RSSSF
-2002-0202,Yunnan Hongta,Zhu Guanghui,9,,normal,RSSSF
-2002-0202,Yunnan Hongta,Huo Zhiyi,36,,normal,RSSSF
-2002-0202,Yunnan Hongta,Sawu,45,,normal,RSSSF
-2002-0202,Tianjin Jinmen Tiger,Han Jinming,28,,normal,RSSSF
-2002-0202,Tianjin Jinmen Tiger,Yu Genwei,41,,normal,RSSSF
-2002-0202,Tianjin Jinmen Tiger,Silva,87,,normal,RSSSF
-2002-0204,Beijing Guoan,Li Ming,11,,normal,RSSSF
-2002-0204,Beijing Guoan,Xu Yunlong,82,,normal,RSSSF
-2002-0205,Harbin Guoli,Zhu Yongxing,74,,normal,RSSSF
-2002-0205,Liaoning Whowin,Li Jinyu,15,,normal,RSSSF
-2002-0205,Liaoning Whowin,Zhang Yuning,22,,normal,RSSSF
-2002-0205,Liaoning Whowin,Wang Xinxin,56,,normal,RSSSF
-2002-0207,Shanghai Shenhua,Qu Shengqing,88,,penalti,RSSSF
-2002-0207,Chongqing Liangjiang Athletic,Sawu,54,,normal,RSSSF
-2002-0207,Chongqing Liangjiang Athletic,Wei Xin,67,,normal,RSSSF
-2002-0208,Guangzhou City,Qu Nannan,29,,normal,RSSSF
-2002-0208,Guangzhou City,Hu Yunfeng,77,,normal,RSSSF
-2002-0208,Guangzhou City,Min Jin,88,,normal,RSSSF
-2002-0209,Tianjin Jinmen Tiger,Costa,35,,normal,RSSSF
-2002-0209,Tianjin Jinmen Tiger,Yu Genwei,71,,normal,RSSSF
-2002-0209,Tianjin Jinmen Tiger,Yu Genwei,84,,normal,RSSSF
-2002-0209,Tianjin Jinmen Tiger,Yu Genwei,90,,normal,RSSSF
-2002-0209,Sichuan First City,Yang Pengfeng,72,,normal,RSSSF
+2002-0152,Dalian Shide,Ouedec,86,,normal,RSSSF
+2002-0153,Guangzhou City,Jovicevic,18,,normal,RSSSF
+2002-0153,Shandong Taishan,Nagorniak,68,,normal,RSSSF
+2002-0154,Sichuan First City,Ma Mingyu,8,,normal,RSSSF
+2002-0154,Yunnan Hongta,Zhou Ting,15,,normal,RSSSF
+2002-0155,Beijing Guoan,Kirchler,10,,normal,RSSSF
+2002-0155,Beijing Guoan,Xu Yunlong,56,,normal,RSSSF
+2002-0155,Shanghai Shenhua,Qu Shengqing,50,,normal,RSSSF
+2002-0156,Dalian Shide,Ouedec,90,,normal,RSSSF
+2002-0156,Bayi,Sun Xinbo,23,,normal,RSSSF
+2002-0156,Bayi,Huang Yong,46,,normal,RSSSF
+2002-0157,Liaoning Whowin,Zhang Yuning,65,,normal,RSSSF
+2002-0157,Liaoning Whowin,Zhang Yonghai,90,,normal,RSSSF
+2002-0157,Chongqing Liangjiang Athletic,Li Guoxu,75,,penalti,RSSSF
+2002-0158,Guangzhou City,Qu Nannan,69,,normal,RSSSF
+2002-0158,Guangzhou City,Hu Yunfeng,77,,normal,RSSSF
+2002-0159,Shandong Taishan,Nagorniak,18,,penalti,RSSSF
+2002-0159,Shandong Taishan,Shu Chang,63,,normal,RSSSF
+2002-0159,Tianjin Jinmen Tiger,Yu Genwei,4,,normal,RSSSF
+2002-0160,Shenzhen FC,Zheng Zhi,14,,normal,RSSSF
+2002-0160,Shenzhen FC,Li Yan,82,,contra,RSSSF
+2002-0161,Qingdao Hainiu,Qu Bo,43,,normal,RSSSF
+2002-0161,Qingdao Hainiu,Sui Yong,90,,normal,RSSSF
+2002-0162,Bayi,Guo Hui,70,,normal,RSSSF
+2002-0162,Shenzhen FC,Marcos Bonfim,19,,normal,RSSSF
+2002-0162,Shenzhen FC,Nelson,85,,normal,RSSSF
+2002-0163,Chongqing Liangjiang Athletic,Sawu,88,,normal,RSSSF
+2002-0164,Qingdao Hainiu,Vukoja,13,,normal,RSSSF
+2002-0164,Qingdao Hainiu,Vukoja,90,,normal,RSSSF
+2002-0165,Shanghai Shenhua,Wu Chengying,64,,normal,RSSSF
+2002-0165,Dalian Shide,Jankovic,70,,normal,RSSSF
+2002-0166,Beijing Chengfeng,Shen Si,25,,normal,RSSSF
+2002-0166,Beijing Chengfeng,Cheng Liang,62,,normal,RSSSF
+2002-0166,Liaoning Whowin,Li Jinyu,55,,normal,RSSSF
+2002-0166,Liaoning Whowin,Zhang Yuning,90,,normal,RSSSF
+2002-0167,Beijing Guoan,Shao Jiayi,57,,normal,RSSSF
+2002-0168,Tianjin Jinmen Tiger,Zhang Xiaorui,85,,normal,RSSSF
+2002-0169,Beijing Guoan,Casiano,14,,normal,RSSSF
+2002-0169,Beijing Guoan,Casiano,75,,normal,RSSSF
+2002-0169,Beijing Guoan,Shao Jiayi,46,,normal,RSSSF
+2002-0169,Beijing Guoan,Shao Jiayi,64,,normal,RSSSF
+2002-0169,Tianjin Jinmen Tiger,Cesaro,82,,penalti,RSSSF
+2002-0170,Dalian Shide,Li Ming,81,,penalti,RSSSF
+2002-0171,Shandong Taishan,Li Xiaopeng,40,,normal,RSSSF
+2002-0173,Sichuan First City,Rankovic,16,,normal,RSSSF
+2002-0173,Sichuan First City,Yao Xia,42,,normal,RSSSF
+2002-0173,Sichuan First City,Milovanovic,84,,penalti,RSSSF
+2002-0173,Chongqing Liangjiang Athletic,Li Guoxu,70,,normal,RSSSF
+2002-0174,Yunnan Hongta,Zhu Guanghui,90,,penalti,RSSSF
+2002-0174,Beijing Chengfeng,Li Yan,39,,normal,RSSSF
+2002-0175,Liaoning Whowin,Zhang Yuning,29,,normal,RSSSF
+2002-0175,Bayi,Guo Hui,66,,normal,RSSSF
+2002-0176,Beijing Chengfeng,Wang Yun,64,,normal,RSSSF
+2002-0176,Beijing Chengfeng,Ze Alcino,67,,normal,RSSSF
+2002-0176,Sichuan First City,Ma Mingyu,29,,normal,RSSSF
+2002-0177,Bayi,Lu Bofei,50,,normal,RSSSF
+2002-0178,Chongqing Liangjiang Athletic,Sun Qing,56,,normal,RSSSF
+2002-0178,Qingdao Hainiu,Vukoja,68,,normal,RSSSF
+2002-0179,Shandong Taishan,Moreno,45,,normal,RSSSF
+2002-0179,Shandong Taishan,Nagorniak,86,,normal,RSSSF
+2002-0179,Beijing Guoan,Pazin,18,,normal,RSSSF
+2002-0180,Shanghai Shenhua,Orlando,67,,normal,RSSSF
+2002-0181,Guangzhou City,Chen Bo,74,,normal,RSSSF
+2002-0181,Shenzhen FC,Marcos Bonfim,55,,normal,RSSSF
+2002-0182,Dalian Shide,Wang Peng,51,,normal,RSSSF
+2002-0183,Liaoning Whowin,Chen Yang,18,,normal,RSSSF
+2002-0183,Liaoning Whowin,Lu Gang,46,,normal,RSSSF
+2002-0183,Liaoning Whowin,Wang Xinxin,47,,normal,RSSSF
+2002-0183,Liaoning Whowin,Zhao Junzhe,73,,normal,RSSSF
+2002-0183,Guangzhou City,Alves,27,,normal,RSSSF
+2002-0183,Guangzhou City,Alves,77,,normal,RSSSF
+2002-0184,Beijing Guoan,Casiano,10,,normal,RSSSF
+2002-0184,Beijing Guoan,Zhang Shuai,20,,normal,RSSSF
+2002-0184,Beijing Guoan,Li Dongbo,43,,normal,RSSSF
+2002-0184,Beijing Guoan,Shao Jiayi,47,,normal,RSSSF
+2002-0184,Beijing Guoan,Shao Jiayi,69,,normal,RSSSF
+2002-0184,Beijing Guoan,Xu Yunlong,72,,normal,RSSSF
+2002-0184,Beijing Guoan,Gao Dawei,89,,normal,RSSSF
+2002-0184,Harbin Guoli,Sun Feng,83,,normal,RSSSF
+2002-0184,Harbin Guoli,Huang Lei,88,,normal,RSSSF
+2002-0185,Dalian Shide,Ouedec,18,,normal,RSSSF
+2002-0185,Dalian Shide,Ouedec,33,,normal,RSSSF
+2002-0185,Dalian Shide,Jankovic,56,,penalti,RSSSF
+2002-0185,Shandong Taishan,Shu Chang,39,,normal,RSSSF
+2002-0185,Shandong Taishan,Su Maozhen,55,,normal,RSSSF
+2002-0186,Qingdao Hainiu,Vukoja,15,,normal,RSSSF
+2002-0186,Qingdao Hainiu,Sui Yong,72,,normal,RSSSF
+2002-0186,Qingdao Hainiu,Qu Bo,73,,normal,RSSSF
+2002-0186,Beijing Chengfeng,Shen Si,25,,normal,RSSSF
+2002-0187,Shenzhen FC,Marcos Bonfim,90,,penalti,RSSSF
+2002-0188,Sichuan First City,Yao Xia,34,,normal,RSSSF
+2002-0188,Sichuan First City,Wei Qun,43,,normal,RSSSF
+2002-0188,Sichuan First City,Wang Song,87,,normal,RSSSF
+2002-0189,Yunnan Hongta,Fan Yun,30,,normal,RSSSF
+2002-0189,Yunnan Hongta,Viktor,70,,normal,RSSSF
+2002-0189,Shanghai Shenhua,Qu Shengqing,22,,normal,RSSSF
+2002-0190,Shanghai Shenhua,Qu Shengqing,2,,normal,RSSSF
+2002-0190,Shanghai Shenhua,Qu Shengqing,62,,normal,RSSSF
+2002-0190,Shanghai Shenhua,Sun Ji,21,,normal,RSSSF
+2002-0190,Shanghai Shenhua,Yu Tao,54,,normal,RSSSF
+2002-0190,Sichuan First City,Li Bing,27,,penalti,RSSSF
+2002-0191,Dalian Shide,Jankovic,69,,normal,RSSSF
+2002-0192,Shandong Taishan,Song Lihui,84,,normal,RSSSF
+2002-0192,Shenzhen FC,Liu Jian,71,,normal,RSSSF
+2002-0193,Chongqing Liangjiang Athletic,Chang Hui,87,,normal,RSSSF
+2002-0194,Guangzhou City,Hu Yunfeng,48,,normal,RSSSF
+2002-0194,Guangzhou City,Chen Bo,82,,normal,RSSSF
+2002-0194,Yunnan Hongta,Huo Zhiyu,11,,normal,RSSSF
+2002-0194,Yunnan Hongta,Sawu,51,,normal,RSSSF
+2002-0195,Bayi,Lu Bofei,9,,normal,RSSSF
+2002-0195,Bayi,Guo Hui,11,,normal,RSSSF
+2002-0195,Bayi,Huang Yong,72,,normal,RSSSF
+2002-0195,Qingdao Hainiu,Zhou Xin,70,,normal,RSSSF
+2002-0196,Tianjin Jinmen Tiger,Cao Yang,20,,normal,RSSSF
+2002-0196,Tianjin Jinmen Tiger,Yu Genwei,55,,normal,RSSSF
+2002-0196,Tianjin Jinmen Tiger,Yu Genwei,63,,normal,RSSSF
+2002-0196,Tianjin Jinmen Tiger,Zhang Shuo,83,,normal,RSSSF
+2002-0196,Liaoning Whowin,Chen Yang,23,,normal,RSSSF
+2002-0197,Chongqing Liangjiang Athletic,Gu Chang,18,,normal,RSSSF
+2002-0197,Chongqing Liangjiang Athletic,Sawu,74,,normal,RSSSF
+2002-0198,Dalian Shide,Ouedec,35,,normal,RSSSF
+2002-0198,Dalian Shide,Jankovic,36,,normal,RSSSF
+2002-0198,Beijing Guoan,Predic,89,,normal,RSSSF
+2002-0199,Liaoning Whowin,Li Jinyu,33,,normal,RSSSF
+2002-0199,Liaoning Whowin,Zhang Yuning,38,,normal,RSSSF
+2002-0199,Shandong Taishan,Shu Chang,18,,normal,RSSSF
+2002-0199,Shandong Taishan,Fan Xuewei,46,,normal,RSSSF
+2002-0199,Shandong Taishan,Su Maozhen,48,,normal,RSSSF
+2002-0200,Qingdao Hainiu,Luiz Bonfim,36,,normal,RSSSF
+2002-0200,Qingdao Hainiu,Bai Yi,39,,normal,RSSSF
+2002-0201,Shenzhen FC,Li Yi,22,,normal,RSSSF
+2002-0201,Shenzhen FC,Marcos Bonfim,45,,normal,RSSSF
+2002-0202,Sichuan First City,Wei Qun,77,,normal,RSSSF
+2002-0202,Guangzhou City,Min Jin,71,,normal,RSSSF
+2002-0203,Yunnan Hongta,Zhu Guanghui,9,,normal,RSSSF
+2002-0203,Yunnan Hongta,Huo Zhiyi,36,,normal,RSSSF
+2002-0203,Yunnan Hongta,Sawu,45,,normal,RSSSF
+2002-0203,Tianjin Jinmen Tiger,Han Jinming,28,,normal,RSSSF
+2002-0203,Tianjin Jinmen Tiger,Yu Genwei,41,,normal,RSSSF
+2002-0203,Tianjin Jinmen Tiger,Silva,87,,normal,RSSSF
+2002-0205,Beijing Guoan,Li Ming,11,,normal,RSSSF
+2002-0205,Beijing Guoan,Xu Yunlong,82,,normal,RSSSF
+2002-0206,Harbin Guoli,Zhu Yongxing,74,,normal,RSSSF
+2002-0206,Liaoning Whowin,Li Jinyu,15,,normal,RSSSF
+2002-0206,Liaoning Whowin,Zhang Yuning,22,,normal,RSSSF
+2002-0206,Liaoning Whowin,Wang Xinxin,56,,normal,RSSSF
+2002-0208,Shanghai Shenhua,Qu Shengqing,88,,penalti,RSSSF
+2002-0208,Chongqing Liangjiang Athletic,Sawu,54,,normal,RSSSF
+2002-0208,Chongqing Liangjiang Athletic,Wei Xin,67,,normal,RSSSF
+2002-0209,Guangzhou City,Qu Nannan,29,,normal,RSSSF
+2002-0209,Guangzhou City,Hu Yunfeng,77,,normal,RSSSF
+2002-0209,Guangzhou City,Min Jin,88,,normal,RSSSF
+2002-0210,Tianjin Jinmen Tiger,Costa,35,,normal,RSSSF
+2002-0210,Tianjin Jinmen Tiger,Yu Genwei,71,,normal,RSSSF
+2002-0210,Tianjin Jinmen Tiger,Yu Genwei,84,,normal,RSSSF
+2002-0210,Tianjin Jinmen Tiger,Yu Genwei,90,,normal,RSSSF
+2002-0210,Sichuan First City,Yang Pengfeng,72,,normal,RSSSF
 2003-0001,Beijing Chengfeng,Qi Hong,54,,normal,RSSSF
 2003-0002,Shenzhen FC,Tiago,34,,normal,RSSSF
 2003-0002,Guangzhou City,Ayew,20,,normal,RSSSF
@@ -1990,6 +1991,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0038,Shenzhen FC,Yuan Lin,83,,normal,RSSSF
 2005-0039,Shandong Taishan,Zheng Zhi,41,,penalti,RSSSF
 2005-0039,Dalian Shide,Jankovic,90,,penalti,RSSSF
+2005-0040,Wuhan Optics Valley,Vincent,11,,normal,RSSSF
+2005-0040,Wuhan Optics Valley,Vincent,64,,normal,RSSSF
+2005-0040,Wuhan Optics Valley,Zhang Xinxin,55,,normal,RSSSF
+2005-0040,Beijing Chengfeng,Li Yan,70,,normal,RSSSF
+2005-0040,Beijing Chengfeng,Ayew,84,,normal,RSSSF
 2005-0041,Qingdao Hainiu,Shi Hanjun,63,,normal,RSSSF
 2005-0042,Sichuan First City,Zhang Yaokun,50,,normal,RSSSF
 2005-0042,Sichuan First City,Yang Pengfeng,60,,normal,RSSSF
@@ -2019,6 +2025,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0054,Dalian Shide,Zou Jie,5,,normal,RSSSF
 2005-0054,Dalian Shide,Zhao Xuri,50,,normal,RSSSF
 2005-0055,Wuhan Optics Valley,Gilson,22,,normal,RSSSF
+2005-0056,Beijing Chengfeng,Ayew,16,,normal,RSSSF
+2005-0056,Sichuan First City,Zou Yougen,47,,normal,RSSSF
 2005-0057,Dalian Shide,Li Ming,43,,normal,RSSSF
 2005-0059,Beijing Guoan,Tao Wei,11,,normal,RSSSF
 2005-0059,Beijing Guoan,Jelic,36,,normal,RSSSF
@@ -2226,22 +2234,22 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0139,Shanghai Shenhua,Xie Hui,90,,normal,RSSSF
 2005-0140,Sichuan First City,Li Weifeng,25,,contra,RSSSF
 2005-0140,Sichuan First City,Zou Yougen,76,,penalti,RSSSF
-2005-0141,Wuhan Optics Valley,Gilson,6,,normal,RSSSF
-2005-0141,Wuhan Optics Valley,Gilson,47,,normal,RSSSF
-2005-0141,Wuhan Optics Valley,Vincent,77,,normal,RSSSF
-2005-0141,Chongqing Liangjiang Athletic,Yu Yang,7,,normal,RSSSF
-2005-0143,Guangzhou City,Xu Yang,79,,normal,RSSSF
-2005-0144,Beijing Guoan,Tao Wei,47,,normal,RSSSF
-2005-0144,Beijing Guoan,Jelic,61,,penalti,RSSSF
-2005-0144,Beijing Guoan,Yan Xiangchuang,84,,normal,RSSSF
-2005-0144,Beijing Chengfeng,Wan Houliang,33,,normal,RSSSF
-2005-0145,Sichuan First City,Zou Yougen,15,,normal,RSSSF
-2005-0146,Shenzhen FC,Wang Xinxin,47,,normal,RSSSF
-2005-0146,Dalian Shide,Ma Shuai,17,,normal,RSSSF
-2005-0146,Dalian Shide,Ma Shuai,45,,normal,RSSSF
-2005-0146,Dalian Shide,Yan Song,36,,normal,RSSSF
-2005-0146,Dalian Shide,Quan Lei,80,,normal,RSSSF
-2005-0146,Dalian Shide,Zou You,85,,normal,RSSSF
+2005-0141,Shenzhen FC,Wang Xinxin,47,,normal,RSSSF
+2005-0141,Dalian Shide,Ma Shuai,17,,normal,RSSSF
+2005-0141,Dalian Shide,Ma Shuai,45,,normal,RSSSF
+2005-0141,Dalian Shide,Yan Song,36,,normal,RSSSF
+2005-0141,Dalian Shide,Quan Lei,80,,normal,RSSSF
+2005-0141,Dalian Shide,Zou You,85,,normal,RSSSF
+2005-0142,Wuhan Optics Valley,Gilson,6,,normal,RSSSF
+2005-0142,Wuhan Optics Valley,Gilson,47,,normal,RSSSF
+2005-0142,Wuhan Optics Valley,Vincent,77,,normal,RSSSF
+2005-0142,Chongqing Liangjiang Athletic,Yu Yang,7,,normal,RSSSF
+2005-0144,Guangzhou City,Xu Yang,79,,normal,RSSSF
+2005-0145,Beijing Guoan,Tao Wei,47,,normal,RSSSF
+2005-0145,Beijing Guoan,Jelic,61,,penalti,RSSSF
+2005-0145,Beijing Guoan,Yan Xiangchuang,84,,normal,RSSSF
+2005-0145,Beijing Chengfeng,Wan Houliang,33,,normal,RSSSF
+2005-0146,Sichuan First City,Zou Yougen,15,,normal,RSSSF
 2005-0148,Shanghai United,Zhao Zhipeng,27,,normal,RSSSF
 2005-0148,Beijing Guoan,Tao Wei,6,,normal,RSSSF
 2005-0148,Beijing Guoan,Tao Wei,75,,normal,RSSSF
@@ -2868,11 +2876,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0008,Tianjin Jinmen Tiger,Cao Yang,39,,normal,RSSSF
 2007-0008,Tianjin Jinmen Tiger,Hao Junmin,88,,normal,RSSSF
 2007-0009,Dalian Shide,Zou Jie,16,,normal,RSSSF
+2007-0011,Guangzhou City,Wen Huyi,2,,normal,RSSSF
+2007-0011,Guangzhou City,Wen Huyi,86,,normal,RSSSF
+2007-0011,Guangzhou City,Xu Bo,87,,normal,RSSSF
+2007-0011,Zhejiang FC,Huang Long,21,,normal,RSSSF
+2007-0011,Zhejiang FC,Xu Ning,81,,normal,RSSSF
 2007-0012,Qingdao Hainiu,Mitu,64,,normal,RSSSF
 2007-0012,Qingdao Hainiu,Qu Bo,90,,normal,RSSSF
 2007-0013,Beijing Chengfeng,Oliveira,23,,normal,RSSSF
 2007-0013,Xiamen Blue Lions,Yang Chen,26,,normal,RSSSF
 2007-0013,Xiamen Blue Lions,Zhang Peng,78,,normal,RSSSF
+2007-0014,Shanghai Shenhua,Yu Tao,52,,normal,RSSSF
 2007-0015,Dalian Shide,Zhao Xuri,19,,normal,RSSSF
 2007-0015,Beijing Chengfeng,Wang Yun,4,,normal,RSSSF
 2007-0016,Zhejiang FC,Eduardo Marques,12,,normal,RSSSF
@@ -2924,339 +2938,345 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0035,Xiamen Blue Lions,Jelic,66,,normal,RSSSF
 2007-0035,Beijing Guoan,Yan Xiangchuang,3,,normal,RSSSF
 2007-0035,Beijing Guoan,Yan Xiangchuang,75,,normal,RSSSF
-2007-0037,Changchun Yatai,Wang Dong,38,,normal,RSSSF
-2007-0038,Tianjin Jinmen Tiger,Han Yanming,72,,normal,RSSSF
-2007-0039,Beijing Guoan,Martinez,21,,normal,RSSSF
-2007-0039,Beijing Guoan,Martinez,74,,normal,RSSSF
-2007-0039,Beijing Guoan,Yan Xiangchuang,47,,normal,RSSSF
-2007-0039,Dalian Shide,Delinic,75,,normal,RSSSF
-2007-0040,Beijing Chengfeng,Li Yan,90,,normal,RSSSF
-2007-0040,Qingdao Hainiu,Mitu,31,,normal,RSSSF
-2007-0040,Qingdao Hainiu,Jiang Ning,42,,normal,RSSSF
-2007-0040,Qingdao Hainiu,Zhao Zuojun,48,,contra,RSSSF
-2007-0042,Wuhan Optics Valley,Yan Kunpeng,59,,normal,RSSSF
-2007-0042,Wuhan Optics Valley,Gilson,65,,normal,RSSSF
-2007-0042,Wuhan Optics Valley,Zhou Liao,73,,normal,RSSSF
-2007-0042,Shandong Taishan,Li Jinyu,1,,normal,RSSSF
-2007-0042,Shandong Taishan,Li Jinyu,38,,normal,RSSSF
-2007-0043,Shanghai Shenhua,Blanco,90,,normal,RSSSF
-2007-0044,Dalian Shide,Wang Peng,59,,normal,RSSSF
-2007-0044,Dalian Shide,Wang Peng,63,,normal,RSSSF
-2007-0044,Shanghai Shenhua,Li Weifeng,57,,normal,RSSSF
-2007-0045,Shandong Taishan,Han Peng,80,,normal,RSSSF
-2007-0045,Changchun Yatai,Wang Dong,42,,normal,RSSSF
-2007-0047,Shenzhen FC,Zhao Kun,39,,normal,RSSSF
-2007-0047,Shenzhen FC,Li Jianhua,59,,normal,RSSSF
-2007-0047,Wuhan Optics Valley,Gilson,82,,normal,RSSSF
-2007-0049,Qingdao Hainiu,Liu Jian,69,,normal,RSSSF
-2007-0051,Changchun Yatai,Wang Dong,85,,normal,RSSSF
-2007-0052,Tianjin Jinmen Tiger,Zhang Shuo,23,,normal,RSSSF
-2007-0052,Tianjin Jinmen Tiger,Han Yanming,43,,normal,RSSSF
-2007-0053,Wuhan Optics Valley,Li Kun,48,,contra,RSSSF
-2007-0053,Xiamen Blue Lions,Yang Chen,23,,normal,RSSSF
-2007-0054,Henan FC,Yao Bing,5,,normal,RSSSF
-2007-0054,Henan FC,Yu Le,73,,normal,RSSSF
-2007-0054,Dalian Shide,Wang Peng,30,,normal,RSSSF
-2007-0055,Beijing Guoan,Du Wenhui,33,,normal,RSSSF
-2007-0055,Beijing Guoan,Yang Hao,80,,normal,RSSSF
-2007-0055,Beijing Guoan,Tao Wei,86,,normal,RSSSF
-2007-0056,Shandong Taishan,Lu Zheng,4,,normal,RSSSF
-2007-0057,Shanghai Shenhua,Xiao Zhanbo,88,,normal,RSSSF
-2007-0057,Zhejiang FC,Wu Wei,89,,normal,RSSSF
-2007-0058,Qingdao Hainiu,Liu Jian,20,,normal,RSSSF
-2007-0058,Qingdao Hainiu,Liu Jian,40,,normal,RSSSF
-2007-0058,Qingdao Hainiu,Qu Bo,52,,normal,RSSSF
-2007-0058,Beijing Guoan,Zhang Shuai,90,,normal,RSSSF
-2007-0059,Zhejiang FC,Tico,89,,normal,RSSSF
-2007-0060,Shandong Taishan,Han Peng,67,,normal,RSSSF
-2007-0060,Shandong Taishan,Li Jinyu,80,,normal,RSSSF
-2007-0060,Shandong Taishan,Lu Zheng,90,,normal,RSSSF
-2007-0061,Liaoning Whowin,Wang Xinxin,4,,normal,RSSSF
-2007-0062,Changchun Yatai,Cao Tianbao,70,,normal,RSSSF
-2007-0064,Xiamen Blue Lions,Li Kun,8,,normal,RSSSF
-2007-0064,Shenzhen FC,Zhang Wenzhao,50,,normal,RSSSF
-2007-0064,Shenzhen FC,Li Hongyang,58,,normal,RSSSF
-2007-0064,Shenzhen FC,Li Jianhua,88,,penalti,RSSSF
-2007-0065,Tianjin Jinmen Tiger,Zhang Shuo,28,,normal,RSSSF
-2007-0066,Dalian Shide,Wang Peng,19,,normal,RSSSF
-2007-0066,Dalian Shide,Wang Peng,64,,normal,RSSSF
-2007-0067,Liaoning Whowin,Zhao Junzhe,78,,penalti,RSSSF
-2007-0068,Wuhan Optics Valley,Vicente,16,,normal,RSSSF
-2007-0068,Wuhan Optics Valley,Zheng Bin,27,,normal,RSSSF
-2007-0068,Wuhan Optics Valley,Lu Bofei,77,,normal,RSSSF
-2007-0069,Shandong Taishan,Zivkovic,44,,normal,RSSSF
-2007-0069,Shandong Taishan,Han Peng,70,,normal,RSSSF
-2007-0071,Shanghai Shenhua,Liu Junwei,17,,contra,RSSSF
-2007-0071,Shanghai Shenhua,Alonso,75,,normal,RSSSF
-2007-0071,Shanghai Shenhua,Alonso,90,,normal,RSSSF
-2007-0071,Qingdao Hainiu,Jiang Ning,3,,normal,RSSSF
-2007-0071,Qingdao Hainiu,Agbo,84,,normal,RSSSF
-2007-0073,Qingdao Hainiu,Agbo,44,,normal,RSSSF
-2007-0073,Qingdao Hainiu,Jiang Ning,65,,normal,RSSSF
-2007-0073,Henan FC,Lu Feng,62,,penalti,RSSSF
-2007-0074,Guangzhou City,Li Chunyu,18,,penalti,RSSSF
-2007-0074,Shanghai Shenhua,Alonso,31,,normal,RSSSF
-2007-0075,Zhejiang FC,Wu Wei,71,,normal,RSSSF
-2007-0075,Shenzhen FC,Zhang Ye,25,,normal,RSSSF
-2007-0075,Shenzhen FC,Zhang Ye,70,,normal,RSSSF
-2007-0077,Liaoning Whowin,Griffiths,77,,normal,RSSSF
-2007-0077,Wuhan Optics Valley,Vicente,44,,normal,RSSSF
-2007-0077,Wuhan Optics Valley,Lu Bofei,82,,normal,RSSSF
-2007-0078,Xiamen Blue Lions,Li Kun,43,,normal,RSSSF
-2007-0078,Xiamen Blue Lions,Zou Yougen,82,,penalti,RSSSF
-2007-0078,Zhejiang FC,Sun Wei,9,,normal,RSSSF
-2007-0079,Shenzhen FC,Zayak,20,,normal,RSSSF
-2007-0079,Liaoning Whowin,Lu Gang,28,,normal,RSSSF
-2007-0079,Liaoning Whowin,Ding Jie,35,,normal,RSSSF
-2007-0080,Dalian Shide,Jankovic,20,,penalti,RSSSF
-2007-0080,Dalian Shide,Zhao Xuri,26,,normal,RSSSF
-2007-0080,Dalian Shide,Zhao Xuri,81,,normal,RSSSF
-2007-0080,Shandong Taishan,Zhou Haibin,41,,normal,RSSSF
-2007-0080,Shandong Taishan,Han Peng,73,,normal,RSSSF
-2007-0081,Wuhan Optics Valley,Deng Zhuoxiang,82,,normal,RSSSF
-2007-0082,Guangzhou City,Li Chunyu,79,,penalti,RSSSF
-2007-0083,Beijing Guoan,Wan Houliang,66,,contra,RSSSF
-2007-0083,Beijing Chengfeng,Oliveira,12,,normal,RSSSF
-2007-0084,Changchun Yatai,Scott,2,,normal,RSSSF
-2007-0084,Changchun Yatai,Scott,16,,normal,RSSSF
-2007-0084,Changchun Yatai,Scott,41,,normal,RSSSF
-2007-0084,Changchun Yatai,Scott,75,,normal,RSSSF
-2007-0084,Shanghai Shenhua,Alonso,58,,normal,RSSSF
-2007-0085,Shandong Taishan,Cui Peng,21,,normal,RSSSF
-2007-0085,Shandong Taishan,Li Jinyu,66,,normal,RSSSF
-2007-0086,Changchun Yatai,Dah Zadi,50,,normal,RSSSF
-2007-0086,Changchun Yatai,Dah Zadi,79,,normal,RSSSF
-2007-0086,Changchun Yatai,Dah Zadi,83,,normal,RSSSF
-2007-0086,Henan FC,Lu Feng,19,,normal,RSSSF
-2007-0087,Liaoning Whowin,Li Kun,36,,contra,RSSSF
-2007-0087,Liaoning Whowin,Lu Gang,51,,normal,RSSSF
-2007-0087,Xiamen Blue Lions,Wei Huiping,90,,normal,RSSSF
-2007-0088,Tianjin Jinmen Tiger,Vucko,14,,normal,RSSSF
-2007-0090,Qingdao Hainiu,Liu Jian,34,,normal,RSSSF
-2007-0090,Qingdao Hainiu,Jiang Ning,60,,normal,RSSSF
-2007-0091,Shanghai Shenhua,Alonso,25,,normal,RSSSF
-2007-0091,Shanghai Shenhua,Wang Ke,58,,normal,RSSSF
-2007-0092,Guangzhou City,Abu Bakr,84,,normal,RSSSF
-2007-0093,Zhejiang FC,Yang Zheng,9,,normal,RSSSF
-2007-0093,Shandong Taishan,Li Jinyu,67,,normal,RSSSF
-2007-0093,Shandong Taishan,Li Jinyu,85,,normal,RSSSF
-2007-0093,Shandong Taishan,Han Peng,82,,normal,RSSSF
-2007-0094,Xiamen Blue Lions,Zou Yougen,59,,penalti,RSSSF
-2007-0094,Xiamen Blue Lions,Yang Chen,62,,normal,RSSSF
-2007-0094,Qingdao Hainiu,Qu Bo,25,,normal,RSSSF
-2007-0094,Qingdao Hainiu,Liu Zhiyong,46,,normal,RSSSF
-2007-0098,Wuhan Optics Valley,Wang Xiaoshi,18,,normal,RSSSF
-2007-0098,Wuhan Optics Valley,Vicente,40,,normal,RSSSF
-2007-0098,Wuhan Optics Valley,Zheng Bin,86,,penalti,RSSSF
-2007-0098,Changchun Yatai,Dah Zadi,72,,normal,RSSSF
-2007-0099,Shanghai Shenhua,Blanc,37,,normal,RSSSF
-2007-0099,Shanghai Shenhua,Blanc,68,,normal,RSSSF
-2007-0099,Shanghai Shenhua,Ricard,83,,normal,RSSSF
-2007-0099,Tianjin Jinmen Tiger,Du Wei,33,,contra,RSSSF
-2007-0099,Tianjin Jinmen Tiger,Wu Weian,52,,normal,RSSSF
-2007-0100,Changchun Yatai,Wang Dong,9,,normal,RSSSF
-2007-0100,Changchun Yatai,Du Zhenyu,19,,normal,RSSSF
-2007-0100,Changchun Yatai,Du Zhenyu,75,,normal,RSSSF
-2007-0100,Changchun Yatai,Wang Rui,71,,normal,RSSSF
-2007-0103,Shandong Taishan,Zhou Haibin,26,,normal,RSSSF
-2007-0103,Beijing Guoan,Tian Ye,22,,contra,RSSSF
-2007-0103,Beijing Guoan,Tao Wei,41,,normal,RSSSF
-2007-0103,Beijing Guoan,Tiago,45,,penalti,RSSSF
-2007-0103,Beijing Guoan,Tiago,90,,normal,RSSSF
-2007-0103,Beijing Guoan,Yan Xiangchuang,82,,normal,RSSSF
-2007-0103,Beijing Guoan,Yan Xiangchuang,89,,normal,RSSSF
-2007-0104,Beijing Chengfeng,Ronny,11,,normal,RSSSF
-2007-0104,Beijing Chengfeng,Li Yan,84,,normal,RSSSF
-2007-0106,Qingdao Hainiu,Agbo,37,,normal,RSSSF
-2007-0106,Dalian Shide,Jankovic,41,,normal,RSSSF
-2007-0106,Dalian Shide,Delinic,55,,normal,RSSSF
-2007-0107,Liaoning Whowin,Wang Xinxin,58,,normal,RSSSF
-2007-0107,Liaoning Whowin,Yang Yu,89,,normal,RSSSF
-2007-0107,Shandong Taishan,Li Jinyu,80,,normal,RSSSF
-2007-0108,Changchun Yatai,Cabrero,9,,normal,RSSSF
-2007-0108,Changchun Yatai,Du Zhenyu,71,,normal,RSSSF
-2007-0108,Xiamen Blue Lions,Zou Yougen,15,,normal,RSSSF
-2007-0109,Tianjin Jinmen Tiger,Han Junmin,47,,normal,RSSSF
-2007-0109,Tianjin Jinmen Tiger,Wang Xiaoshi,61,,contra,RSSSF
-2007-0110,Beijing Chengfeng,Ronny,60,,normal,RSSSF
-2007-0110,Shenzhen FC,Li Fei,70,,normal,RSSSF
-2007-0111,Dalian Shide,Zhu Ting,67,,normal,RSSSF
-2007-0112,Qingdao Hainiu,Qu Bo,27,,normal,RSSSF
-2007-0112,Qingdao Hainiu,Qu Bo,35,,normal,RSSSF
-2007-0112,Zhejiang FC,Tico,83,,normal,RSSSF
-2007-0113,Beijing Guoan,Yan Xiangchuang,2,,normal,RSSSF
-2007-0113,Beijing Guoan,Tiago,76,,penalti,RSSSF
-2007-0113,Shanghai Shenhua,Du Wei,56,,normal,RSSSF
-2007-0113,Shanghai Shenhua,Alonso,69,,normal,RSSSF
-2007-0113,Shanghai Shenhua,Martinez,82,,normal,RSSSF
-2007-0114,Shenzhen FC,Kamate,37,,normal,RSSSF
-2007-0114,Tianjin Jinmen Tiger,Zhang Shuo,51,,normal,RSSSF
-2007-0116,Changchun Yatai,Scott,45,,normal,RSSSF
-2007-0116,Dalian Shide,Zhang Yaokun,76,,normal,RSSSF
-2007-0116,Dalian Shide,Zhang Yaokun,87,,normal,RSSSF
-2007-0117,Zhejiang FC,Argel,44,,normal,RSSSF
-2007-0117,Zhejiang FC,Tico,65,,normal,RSSSF
-2007-0118,Shandong Taishan,Zivkovic,7,,penalti,RSSSF
-2007-0118,Shandong Taishan,Han Peng,44,,normal,RSSSF
-2007-0118,Shanghai Shenhua,Ricard,27,,normal,RSSSF
-2007-0119,Henan FC,Fauconnier,52,,normal,RSSSF
-2007-0119,Beijing Guoan,Trenchev,41,,contra,RSSSF
-2007-0119,Beijing Guoan,Tiago,90,,normal,RSSSF
-2007-0120,Changchun Yatai,Du Zhenyu,73,,penalti,RSSSF
-2007-0120,Zhejiang FC,Wang Zheng,8,,normal,RSSSF
-2007-0121,Beijing Guoan,Huang Bowen,35,,normal,RSSSF
-2007-0121,Beijing Guoan,Martinez,47,,normal,RSSSF
-2007-0121,Beijing Guoan,Martinez,90,,normal,RSSSF
-2007-0121,Beijing Guoan,Guo Hui,83,,normal,RSSSF
-2007-0121,Wuhan Optics Valley,Wang Xiaoshi,85,,normal,RSSSF
-2007-0122,Guangzhou City,Li Chunyu,31,,penalti,RSSSF
-2007-0123,Beijing Chengfeng,Zheng Tao,36,,normal,RSSSF
-2007-0123,Beijing Chengfeng,Junior,54,,normal,RSSSF
-2007-0123,Dalian Shide,Wang Peng,71,,normal,RSSSF
-2007-0123,Dalian Shide,Andjelkovic,78,,normal,RSSSF
-2007-0124,Shandong Taishan,Li Jinyu,4,,normal,RSSSF
-2007-0124,Shandong Taishan,Li Jinyu,78,,penalti,RSSSF
-2007-0124,Shandong Taishan,Li Jinyu,90,,normal,RSSSF
-2007-0124,Shandong Taishan,Han Peng,73,,normal,RSSSF
-2007-0125,Tianjin Jinmen Tiger,Majic,3,,normal,RSSSF
-2007-0125,Tianjin Jinmen Tiger,Hao Junmin,71,,normal,RSSSF
-2007-0126,Shanghai Shenhua,Zhang Miao,17,,contra,RSSSF
-2007-0126,Henan FC,Gomez,45,,normal,RSSSF
-2007-0127,Guangzhou City,Cardoso,11,,normal,RSSSF
-2007-0129,Shandong Taishan,Han Peng,19,,normal,RSSSF
-2007-0129,Henan FC,Fauconnier,54,,normal,RSSSF
-2007-0129,Henan FC,Trenchev,76,,normal,RSSSF
-2007-0130,Dalian Shide,Wang Sheng,41,,normal,RSSSF
-2007-0130,Dalian Shide,Zou Jie,86,,normal,RSSSF
-2007-0130,Tianjin Jinmen Tiger,Cao Yang,58,,normal,RSSSF
-2007-0130,Tianjin Jinmen Tiger,Charles,75,,normal,RSSSF
-2007-0131,Liaoning Whowin,Zhao Junzhe,89,,normal,RSSSF
-2007-0131,Changchun Yatai,Cao Tianbao,18,,normal,RSSSF
-2007-0131,Changchun Yatai,Cabrera,24,,normal,RSSSF
-2007-0131,Changchun Yatai,Dah Zadi,50,,normal,RSSSF
-2007-0132,Zhejiang FC,Ma Cheng,62,,normal,RSSSF
-2007-0132,Beijing Chengfeng,Junior,78,,normal,RSSSF
-2007-0133,Beijing Guoan,Xu Yunlong,20,,normal,RSSSF
-2007-0134,Changchun Yatai,Wang Rui,86,,normal,RSSSF
-2007-0134,Qingdao Hainiu,Jiang Ning,54,,normal,RSSSF
-2007-0135,Tianjin Jinmen Tiger,Cao Yang,53,,normal,RSSSF
-2007-0137,Beijing Chengfeng,Wan Houliang,19,,normal,RSSSF
-2007-0137,Beijing Chengfeng,Wan Houliang,68,,normal,RSSSF
-2007-0137,Beijing Chengfeng,Wan Houliang,90,,normal,RSSSF
-2007-0137,Beijing Chengfeng,Li Yan,45,,normal,RSSSF
-2007-0137,Liaoning Whowin,Yang Yu,35,,normal,RSSSF
-2007-0138,Beijing Guoan,Tao Wei,16,,normal,RSSSF
-2007-0138,Beijing Guoan,Tao Wei,27,,normal,RSSSF
-2007-0138,Beijing Guoan,Yang Pu,54,,normal,RSSSF
-2007-0138,Beijing Guoan,Tiago,57,,normal,RSSSF
-2007-0138,Xiamen Blue Lions,Le Beisi,45,,normal,RSSSF
-2007-0139,Shanghai Shenhua,Li Weifeng,51,,normal,RSSSF
-2007-0139,Shanghai Shenhua,Li Weifeng,75,,normal,RSSSF
-2007-0139,Shanghai Shenhua,Ricard,52,,normal,RSSSF
-2007-0139,Shanghai Shenhua,Alonso,58,,normal,RSSSF
-2007-0139,Shenzhen FC,Kamate,21,,normal,RSSSF
-2007-0140,Shandong Taishan,Cui Peng,12,,normal,RSSSF
-2007-0140,Shandong Taishan,Han Peng,90,,normal,RSSSF
-2007-0141,Shenzhen FC,Wu Hao,47,,contra,RSSSF
-2007-0141,Shenzhen FC,Ma Xiaolei,82,,normal,RSSSF
-2007-0143,Shandong Taishan,Li Hui,28,,normal,RSSSF
-2007-0143,Shandong Taishan,Li Jinyu,82,,normal,RSSSF
-2007-0144,Dalian Shide,Zhu Ting,51,,normal,RSSSF
-2007-0144,Beijing Guoan,Yan Xiangchuang,16,,normal,RSSSF
-2007-0145,Qingdao Hainiu,Yao Jiangshan,85,,normal,RSSSF
-2007-0145,Beijing Chengfeng,Oliviera,43,,normal,RSSSF
-2007-0147,Shanghai Shenhua,Ricard,64,,normal,RSSSF
-2007-0149,Tianjin Jinmen Tiger,Cao Yang,9,,normal,RSSSF
-2007-0149,Tianjin Jinmen Tiger,Santos,31,,normal,RSSSF
-2007-0149,Tianjin Jinmen Tiger,Jiang Chen,74,,normal,RSSSF
-2007-0149,Tianjin Jinmen Tiger,Jiang Chen,78,,normal,RSSSF
-2007-0151,Beijing Guoan,Tiago,90,,normal,RSSSF
-2007-0152,Shanghai Shenhua,Xie Hui,90,,normal,RSSSF
-2007-0153,Wuhan Optics Valley,Gilson,55,,normal,RSSSF
-2007-0154,Henan FC,Fauconnier,19,,penalti,RSSSF
-2007-0154,Henan FC,Fauconnier,42,,normal,RSSSF
-2007-0155,Dalian Shide,Yan Song,57,,normal,RSSSF
-2007-0155,Dalian Shide,Zhang Yaokun,88,,normal,RSSSF
-2007-0155,Dalian Shide,Andjelkovic,90,,normal,RSSSF
-2007-0155,Henan FC,Zhang Lu,13,,normal,RSSSF
-2007-0156,Shandong Taishan,Li Hui,1,,normal,RSSSF
-2007-0156,Shandong Taishan,Li Hui,58,,normal,RSSSF
-2007-0156,Shandong Taishan,Lu Zheng,67,,normal,RSSSF
-2007-0156,Shandong Taishan,Lu Zheng,71,,normal,RSSSF
-2007-0156,Shandong Taishan,Han Peng,85,,normal,RSSSF
-2007-0158,Changchun Yatai,Cao Tianbao,83,,normal,RSSSF
-2007-0159,Liaoning Whowin,Ding Jie,32,,normal,RSSSF
-2007-0159,Liaoning Whowin,Yu Hanchao,84,,normal,RSSSF
-2007-0159,Beijing Guoan,Tao Wei,10,,normal,RSSSF
-2007-0159,Beijing Guoan,Pantelic,17,,normal,RSSSF
-2007-0159,Beijing Guoan,Yan Xiangchuang,90,,normal,RSSSF
-2007-0160,Guangzhou City,Abubakr,66,,normal,RSSSF
-2007-0160,Tianjin Jinmen Tiger,Bai Yi,35,,normal,RSSSF
-2007-0161,Xiamen Blue Lions,Zou Yougen,50,,penalti,RSSSF
-2007-0161,Xiamen Blue Lions,Zhang Peng,90,,normal,RSSSF
-2007-0161,Wuhan Optics Valley,Zheng Bin,28,,penalti,RSSSF
-2007-0162,Wuhan Optics Valley,Di You,47,,normal,RSSSF
-2007-0163,Changchun Yatai,Wang Dong,31,,penalti,RSSSF
-2007-0164,Shanghai Shenhua,Xie Hui,75,,normal,RSSSF
-2007-0164,Liaoning Whowin,Ding Jie,65,,normal,RSSSF
-2007-0166,Shenzhen FC,Zajac,42,,normal,RSSSF
-2007-0166,Xiamen Blue Lions,Yang Chen,7,,normal,RSSSF
-2007-0167,Zhejiang FC,Xu Ning,8,,normal,RSSSF
-2007-0168,Beijing Guoan,Martinez,6,,normal,RSSSF
-2007-0168,Beijing Guoan,Martinez,74,,normal,RSSSF
-2007-0168,Beijing Guoan,Tao Wei,25,,normal,RSSSF
-2007-0169,Qingdao Hainiu,Agbo,20,,normal,RSSSF
-2007-0169,Qingdao Hainiu,Mitu,40,,normal,RSSSF
-2007-0169,Qingdao Hainiu,Budisa,46,,normal,RSSSF
-2007-0170,Zhejiang FC,Ma Cheng,38,,normal,RSSSF
-2007-0170,Wuhan Optics Valley,Wang Wenhua,36,,normal,RSSSF
-2007-0170,Wuhan Optics Valley,Wang Wenhua,37,,normal,RSSSF
-2007-0170,Wuhan Optics Valley,Gilson,39,,normal,RSSSF
-2007-0171,Beijing Chengfeng,Ronny,34,,normal,RSSSF
-2007-0171,Beijing Chengfeng,Ronny,66,,normal,RSSSF
-2007-0171,Beijing Chengfeng,Wang Erzhuo,52,,normal,RSSSF
-2007-0171,Beijing Chengfeng,Junior,77,,normal,RSSSF
-2007-0171,Tianjin Jinmen Tiger,Hao Junmin,83,,normal,RSSSF
-2007-0171,Tianjin Jinmen Tiger,Mao Biao,90,,normal,RSSSF
-2007-0172,Dalian Shide,Zhang Yaokun,22,,normal,RSSSF
-2007-0172,Shenzhen FC,Zajac,82,,normal,RSSSF
-2007-0173,Beijing Guoan,Tiago,13,,normal,RSSSF
-2007-0173,Beijing Guoan,Tao Wei,90,,normal,RSSSF
-2007-0174,Shandong Taishan,Cui Peng,54,,normal,RSSSF
-2007-0174,Shandong Taishan,Li Jinyu,61,,normal,RSSSF
-2007-0174,Shandong Taishan,Zivkovic,76,,normal,RSSSF
-2007-0174,Shandong Taishan,Lu Zheng,81,,normal,RSSSF
-2007-0176,Shenzhen FC,Zhang Ye,44,,normal,RSSSF
-2007-0177,Wuhan Optics Valley,Yang Kunpeng,3,,normal,RSSSF
-2007-0177,Wuhan Optics Valley,Deng Zhuoxiang,60,,normal,RSSSF
-2007-0178,Henan FC,Liu Zhenli,45,,contra,RSSSF
-2007-0178,Henan FC,Yang Lin,73,,normal,RSSSF
-2007-0178,Henan FC,Yang Lin,89,,normal,RSSSF
-2007-0178,Qingdao Hainiu,Jiang Ning,90,,normal,RSSSF
-2007-0179,Changchun Yatai,Scott,75,,normal,RSSSF
-2007-0180,Xiamen Blue Lions,Zhang Peng,76,,normal,RSSSF
-2007-0180,Xiamen Blue Lions,Zou Yougen,80,,penalti,RSSSF
-2007-0180,Dalian Shide,Min Jin,25,,normal,RSSSF
-2007-0180,Dalian Shide,Min Jin,35,,normal,RSSSF
-2007-0181,Tianjin Jinmen Tiger,Hao Junmin,65,,normal,RSSSF
-2007-0182,Shanghai Shenhua,Mao Jianqing,1,,normal,RSSSF
-2007-0182,Shanghai Shenhua,Sun Xiang,73,,normal,RSSSF
-2007-0183,Xiamen Blue Lions,Wang Bo,85,,normal,RSSSF
-2007-0184,Shanghai Shenhua,Mao Jianqing,46,,normal,RSSSF
-2007-0184,Shanghai Shenhua,Ricard,78,,normal,RSSSF
-2007-0184,Changchun Yatai,Du Zhenyu,40,,normal,RSSSF
-2007-0184,Changchun Yatai,Dah Zadi,47,,normal,RSSSF
-2007-0185,Zhejiang FC,Rong Yu,40,,normal,RSSSF
-2007-0185,Zhejiang FC,Tico,79,,normal,RSSSF
-2007-0185,Xiamen Blue Lions,Zhang Peng,69,,normal,RSSSF
-2007-0187,Qingdao Hainiu,Liu Jian,79,,penalti,RSSSF
-2007-0188,Liaoning Whowin,Yang Shanping,64,,normal,RSSSF
-2007-0188,Shenzhen FC,Li Fei,47,,normal,RSSSF
-2007-0189,Guangzhou City,Liu Jianye,14,,normal,RSSSF
-2007-0189,Guangzhou City,Liu Jianye,50,,normal,RSSSF
-2007-0189,Henan FC,Lu Zheng,13,,normal,RSSSF
-2007-0190,Shandong Taishan,Li Jinyu,62,,normal,RSSSF
-2007-0190,Dalian Shide,Yan Song,60,,normal,RSSSF
+2007-0036,Changchun Yatai,Wang Dong,38,,normal,RSSSF
+2007-0037,Tianjin Jinmen Tiger,Han Yanming,72,,normal,RSSSF
+2007-0038,Beijing Guoan,Martinez,21,,normal,RSSSF
+2007-0038,Beijing Guoan,Martinez,74,,normal,RSSSF
+2007-0038,Beijing Guoan,Yan Xiangchuang,47,,normal,RSSSF
+2007-0038,Dalian Shide,Delinic,75,,normal,RSSSF
+2007-0039,Beijing Chengfeng,Li Yan,90,,normal,RSSSF
+2007-0039,Qingdao Hainiu,Mitu,31,,normal,RSSSF
+2007-0039,Qingdao Hainiu,Jiang Ning,42,,normal,RSSSF
+2007-0039,Qingdao Hainiu,Zhao Zuojun,48,,contra,RSSSF
+2007-0041,Wuhan Optics Valley,Yan Kunpeng,59,,normal,RSSSF
+2007-0041,Wuhan Optics Valley,Gilson,65,,normal,RSSSF
+2007-0041,Wuhan Optics Valley,Zhou Liao,73,,normal,RSSSF
+2007-0041,Shandong Taishan,Li Jinyu,1,,normal,RSSSF
+2007-0041,Shandong Taishan,Li Jinyu,38,,normal,RSSSF
+2007-0042,Shanghai Shenhua,Blanco,90,,normal,RSSSF
+2007-0043,Dalian Shide,Wang Peng,59,,normal,RSSSF
+2007-0043,Dalian Shide,Wang Peng,63,,normal,RSSSF
+2007-0043,Shanghai Shenhua,Li Weifeng,57,,normal,RSSSF
+2007-0044,Shandong Taishan,Han Peng,80,,normal,RSSSF
+2007-0044,Changchun Yatai,Wang Dong,42,,normal,RSSSF
+2007-0046,Shenzhen FC,Zhao Kun,39,,normal,RSSSF
+2007-0046,Shenzhen FC,Li Jianhua,59,,normal,RSSSF
+2007-0046,Wuhan Optics Valley,Gilson,82,,normal,RSSSF
+2007-0048,Qingdao Hainiu,Liu Jian,69,,normal,RSSSF
+2007-0050,Changchun Yatai,Wang Dong,85,,normal,RSSSF
+2007-0051,Tianjin Jinmen Tiger,Zhang Shuo,23,,normal,RSSSF
+2007-0051,Tianjin Jinmen Tiger,Han Yanming,43,,normal,RSSSF
+2007-0052,Wuhan Optics Valley,Li Kun,48,,contra,RSSSF
+2007-0052,Xiamen Blue Lions,Yang Chen,23,,normal,RSSSF
+2007-0053,Henan FC,Yao Bing,5,,normal,RSSSF
+2007-0053,Henan FC,Yu Le,73,,normal,RSSSF
+2007-0053,Dalian Shide,Wang Peng,30,,normal,RSSSF
+2007-0054,Beijing Guoan,Du Wenhui,33,,normal,RSSSF
+2007-0054,Beijing Guoan,Yang Hao,80,,normal,RSSSF
+2007-0054,Beijing Guoan,Tao Wei,86,,normal,RSSSF
+2007-0055,Shandong Taishan,Lu Zheng,4,,normal,RSSSF
+2007-0056,Shanghai Shenhua,Xiao Zhanbo,88,,normal,RSSSF
+2007-0056,Zhejiang FC,Wu Wei,89,,normal,RSSSF
+2007-0057,Qingdao Hainiu,Liu Jian,20,,normal,RSSSF
+2007-0057,Qingdao Hainiu,Liu Jian,40,,normal,RSSSF
+2007-0057,Qingdao Hainiu,Qu Bo,52,,normal,RSSSF
+2007-0057,Beijing Guoan,Zhang Shuai,90,,normal,RSSSF
+2007-0058,Zhejiang FC,Tico,89,,normal,RSSSF
+2007-0059,Shandong Taishan,Han Peng,67,,normal,RSSSF
+2007-0059,Shandong Taishan,Li Jinyu,80,,normal,RSSSF
+2007-0059,Shandong Taishan,Lu Zheng,90,,normal,RSSSF
+2007-0060,Liaoning Whowin,Wang Xinxin,4,,normal,RSSSF
+2007-0061,Changchun Yatai,Cao Tianbao,70,,normal,RSSSF
+2007-0063,Xiamen Blue Lions,Li Kun,8,,normal,RSSSF
+2007-0063,Shenzhen FC,Zhang Wenzhao,50,,normal,RSSSF
+2007-0063,Shenzhen FC,Li Hongyang,58,,normal,RSSSF
+2007-0063,Shenzhen FC,Li Jianhua,88,,penalti,RSSSF
+2007-0064,Tianjin Jinmen Tiger,Zhang Shuo,28,,normal,RSSSF
+2007-0065,Dalian Shide,Wang Peng,19,,normal,RSSSF
+2007-0065,Dalian Shide,Wang Peng,64,,normal,RSSSF
+2007-0066,Liaoning Whowin,Zhao Junzhe,78,,penalti,RSSSF
+2007-0067,Wuhan Optics Valley,Vicente,16,,normal,RSSSF
+2007-0067,Wuhan Optics Valley,Zheng Bin,27,,normal,RSSSF
+2007-0067,Wuhan Optics Valley,Lu Bofei,77,,normal,RSSSF
+2007-0068,Shandong Taishan,Zivkovic,44,,normal,RSSSF
+2007-0068,Shandong Taishan,Han Peng,70,,normal,RSSSF
+2007-0070,Shanghai Shenhua,Liu Junwei,17,,contra,RSSSF
+2007-0070,Shanghai Shenhua,Alonso,75,,normal,RSSSF
+2007-0070,Shanghai Shenhua,Alonso,90,,normal,RSSSF
+2007-0070,Qingdao Hainiu,Jiang Ning,3,,normal,RSSSF
+2007-0070,Qingdao Hainiu,Agbo,84,,normal,RSSSF
+2007-0072,Qingdao Hainiu,Agbo,44,,normal,RSSSF
+2007-0072,Qingdao Hainiu,Jiang Ning,65,,normal,RSSSF
+2007-0072,Henan FC,Lu Feng,62,,penalti,RSSSF
+2007-0073,Guangzhou City,Li Chunyu,18,,penalti,RSSSF
+2007-0073,Shanghai Shenhua,Alonso,31,,normal,RSSSF
+2007-0074,Zhejiang FC,Wu Wei,71,,normal,RSSSF
+2007-0074,Shenzhen FC,Zhang Ye,25,,normal,RSSSF
+2007-0074,Shenzhen FC,Zhang Ye,70,,normal,RSSSF
+2007-0076,Liaoning Whowin,Griffiths,77,,normal,RSSSF
+2007-0076,Wuhan Optics Valley,Vicente,44,,normal,RSSSF
+2007-0076,Wuhan Optics Valley,Lu Bofei,82,,normal,RSSSF
+2007-0077,Xiamen Blue Lions,Li Kun,43,,normal,RSSSF
+2007-0077,Xiamen Blue Lions,Zou Yougen,82,,penalti,RSSSF
+2007-0077,Zhejiang FC,Sun Wei,9,,normal,RSSSF
+2007-0078,Shenzhen FC,Zayak,20,,normal,RSSSF
+2007-0078,Liaoning Whowin,Lu Gang,28,,normal,RSSSF
+2007-0078,Liaoning Whowin,Ding Jie,35,,normal,RSSSF
+2007-0079,Dalian Shide,Jankovic,20,,penalti,RSSSF
+2007-0079,Dalian Shide,Zhao Xuri,26,,normal,RSSSF
+2007-0079,Dalian Shide,Zhao Xuri,81,,normal,RSSSF
+2007-0079,Shandong Taishan,Zhou Haibin,41,,normal,RSSSF
+2007-0079,Shandong Taishan,Han Peng,73,,normal,RSSSF
+2007-0080,Wuhan Optics Valley,Deng Zhuoxiang,82,,normal,RSSSF
+2007-0081,Guangzhou City,Li Chunyu,79,,penalti,RSSSF
+2007-0082,Beijing Guoan,Wan Houliang,66,,contra,RSSSF
+2007-0082,Beijing Chengfeng,Oliveira,12,,normal,RSSSF
+2007-0083,Changchun Yatai,Scott,2,,normal,RSSSF
+2007-0083,Changchun Yatai,Scott,16,,normal,RSSSF
+2007-0083,Changchun Yatai,Scott,41,,normal,RSSSF
+2007-0083,Changchun Yatai,Scott,75,,normal,RSSSF
+2007-0083,Shanghai Shenhua,Alonso,58,,normal,RSSSF
+2007-0084,Shandong Taishan,Cui Peng,21,,normal,RSSSF
+2007-0084,Shandong Taishan,Li Jinyu,66,,normal,RSSSF
+2007-0085,Changchun Yatai,Dah Zadi,50,,normal,RSSSF
+2007-0085,Changchun Yatai,Dah Zadi,79,,normal,RSSSF
+2007-0085,Changchun Yatai,Dah Zadi,83,,normal,RSSSF
+2007-0085,Henan FC,Lu Feng,19,,normal,RSSSF
+2007-0086,Liaoning Whowin,Li Kun,36,,contra,RSSSF
+2007-0086,Liaoning Whowin,Lu Gang,51,,normal,RSSSF
+2007-0086,Xiamen Blue Lions,Wei Huiping,90,,normal,RSSSF
+2007-0087,Tianjin Jinmen Tiger,Vucko,14,,normal,RSSSF
+2007-0088,Dalian Shide,Wang Peng,25,,normal,RSSSF
+2007-0088,Zhejiang FC,Cai Chuchuan,63,,normal,RSSSF
+2007-0088,Zhejiang FC,Rong Yu,80,,normal,RSSSF
+2007-0088,Zhejiang FC,Rong Yu,84,,normal,RSSSF
+2007-0089,Qingdao Hainiu,Liu Jian,34,,normal,RSSSF
+2007-0089,Qingdao Hainiu,Jiang Ning,60,,normal,RSSSF
+2007-0090,Shanghai Shenhua,Alonso,25,,normal,RSSSF
+2007-0090,Shanghai Shenhua,Wang Ke,58,,normal,RSSSF
+2007-0091,Guangzhou City,Abu Bakr,84,,normal,RSSSF
+2007-0092,Zhejiang FC,Yang Zheng,9,,normal,RSSSF
+2007-0092,Shandong Taishan,Li Jinyu,67,,normal,RSSSF
+2007-0092,Shandong Taishan,Li Jinyu,85,,normal,RSSSF
+2007-0092,Shandong Taishan,Han Peng,82,,normal,RSSSF
+2007-0093,Xiamen Blue Lions,Zou Yougen,59,,penalti,RSSSF
+2007-0093,Xiamen Blue Lions,Yang Chen,62,,normal,RSSSF
+2007-0093,Qingdao Hainiu,Qu Bo,25,,normal,RSSSF
+2007-0093,Qingdao Hainiu,Liu Zhiyong,46,,normal,RSSSF
+2007-0097,Wuhan Optics Valley,Wang Xiaoshi,18,,normal,RSSSF
+2007-0097,Wuhan Optics Valley,Vicente,40,,normal,RSSSF
+2007-0097,Wuhan Optics Valley,Zheng Bin,86,,penalti,RSSSF
+2007-0097,Changchun Yatai,Dah Zadi,72,,normal,RSSSF
+2007-0098,Shanghai Shenhua,Blanc,37,,normal,RSSSF
+2007-0098,Shanghai Shenhua,Blanc,68,,normal,RSSSF
+2007-0098,Shanghai Shenhua,Ricard,83,,normal,RSSSF
+2007-0098,Tianjin Jinmen Tiger,Du Wei,33,,contra,RSSSF
+2007-0098,Tianjin Jinmen Tiger,Wu Weian,52,,normal,RSSSF
+2007-0099,Changchun Yatai,Wang Dong,9,,normal,RSSSF
+2007-0099,Changchun Yatai,Du Zhenyu,19,,normal,RSSSF
+2007-0099,Changchun Yatai,Du Zhenyu,75,,normal,RSSSF
+2007-0099,Changchun Yatai,Wang Rui,71,,normal,RSSSF
+2007-0102,Shandong Taishan,Zhou Haibin,26,,normal,RSSSF
+2007-0102,Beijing Guoan,Tian Ye,22,,contra,RSSSF
+2007-0102,Beijing Guoan,Tao Wei,41,,normal,RSSSF
+2007-0102,Beijing Guoan,Tiago,45,,penalti,RSSSF
+2007-0102,Beijing Guoan,Tiago,90,,normal,RSSSF
+2007-0102,Beijing Guoan,Yan Xiangchuang,82,,normal,RSSSF
+2007-0102,Beijing Guoan,Yan Xiangchuang,89,,normal,RSSSF
+2007-0103,Beijing Chengfeng,Ronny,11,,normal,RSSSF
+2007-0103,Beijing Chengfeng,Li Yan,84,,normal,RSSSF
+2007-0105,Qingdao Hainiu,Agbo,37,,normal,RSSSF
+2007-0105,Dalian Shide,Jankovic,41,,normal,RSSSF
+2007-0105,Dalian Shide,Delinic,55,,normal,RSSSF
+2007-0106,Liaoning Whowin,Wang Xinxin,58,,normal,RSSSF
+2007-0106,Liaoning Whowin,Yang Yu,89,,normal,RSSSF
+2007-0106,Shandong Taishan,Li Jinyu,80,,normal,RSSSF
+2007-0107,Changchun Yatai,Cabrero,9,,normal,RSSSF
+2007-0107,Changchun Yatai,Du Zhenyu,71,,normal,RSSSF
+2007-0107,Xiamen Blue Lions,Zou Yougen,15,,normal,RSSSF
+2007-0108,Tianjin Jinmen Tiger,Han Junmin,47,,normal,RSSSF
+2007-0108,Tianjin Jinmen Tiger,Wang Xiaoshi,61,,contra,RSSSF
+2007-0109,Beijing Chengfeng,Ronny,60,,normal,RSSSF
+2007-0109,Shenzhen FC,Li Fei,70,,normal,RSSSF
+2007-0110,Dalian Shide,Zhu Ting,67,,normal,RSSSF
+2007-0111,Qingdao Hainiu,Qu Bo,27,,normal,RSSSF
+2007-0111,Qingdao Hainiu,Qu Bo,35,,normal,RSSSF
+2007-0111,Zhejiang FC,Tico,83,,normal,RSSSF
+2007-0112,Beijing Guoan,Yan Xiangchuang,2,,normal,RSSSF
+2007-0112,Beijing Guoan,Tiago,76,,penalti,RSSSF
+2007-0112,Shanghai Shenhua,Du Wei,56,,normal,RSSSF
+2007-0112,Shanghai Shenhua,Alonso,69,,normal,RSSSF
+2007-0112,Shanghai Shenhua,Martinez,82,,normal,RSSSF
+2007-0113,Shenzhen FC,Kamate,37,,normal,RSSSF
+2007-0113,Tianjin Jinmen Tiger,Zhang Shuo,51,,normal,RSSSF
+2007-0115,Changchun Yatai,Scott,45,,normal,RSSSF
+2007-0115,Dalian Shide,Zhang Yaokun,76,,normal,RSSSF
+2007-0115,Dalian Shide,Zhang Yaokun,87,,normal,RSSSF
+2007-0116,Zhejiang FC,Argel,44,,normal,RSSSF
+2007-0116,Zhejiang FC,Tico,65,,normal,RSSSF
+2007-0117,Shandong Taishan,Zivkovic,7,,penalti,RSSSF
+2007-0117,Shandong Taishan,Han Peng,44,,normal,RSSSF
+2007-0117,Shanghai Shenhua,Ricard,27,,normal,RSSSF
+2007-0118,Henan FC,Fauconnier,52,,normal,RSSSF
+2007-0118,Beijing Guoan,Trenchev,41,,contra,RSSSF
+2007-0118,Beijing Guoan,Tiago,90,,normal,RSSSF
+2007-0119,Changchun Yatai,Du Zhenyu,73,,penalti,RSSSF
+2007-0119,Zhejiang FC,Wang Zheng,8,,normal,RSSSF
+2007-0120,Beijing Guoan,Huang Bowen,35,,normal,RSSSF
+2007-0120,Beijing Guoan,Martinez,47,,normal,RSSSF
+2007-0120,Beijing Guoan,Martinez,90,,normal,RSSSF
+2007-0120,Beijing Guoan,Guo Hui,83,,normal,RSSSF
+2007-0120,Wuhan Optics Valley,Wang Xiaoshi,85,,normal,RSSSF
+2007-0121,Guangzhou City,Li Chunyu,31,,penalti,RSSSF
+2007-0122,Beijing Chengfeng,Zheng Tao,36,,normal,RSSSF
+2007-0122,Beijing Chengfeng,Junior,54,,normal,RSSSF
+2007-0122,Dalian Shide,Wang Peng,71,,normal,RSSSF
+2007-0122,Dalian Shide,Andjelkovic,78,,normal,RSSSF
+2007-0123,Shandong Taishan,Li Jinyu,4,,normal,RSSSF
+2007-0123,Shandong Taishan,Li Jinyu,78,,penalti,RSSSF
+2007-0123,Shandong Taishan,Li Jinyu,90,,normal,RSSSF
+2007-0123,Shandong Taishan,Han Peng,73,,normal,RSSSF
+2007-0124,Tianjin Jinmen Tiger,Majic,3,,normal,RSSSF
+2007-0124,Tianjin Jinmen Tiger,Hao Junmin,71,,normal,RSSSF
+2007-0125,Shanghai Shenhua,Zhang Miao,17,,contra,RSSSF
+2007-0125,Henan FC,Gomez,45,,normal,RSSSF
+2007-0126,Guangzhou City,Cardoso,11,,normal,RSSSF
+2007-0128,Shandong Taishan,Han Peng,19,,normal,RSSSF
+2007-0128,Henan FC,Fauconnier,54,,normal,RSSSF
+2007-0128,Henan FC,Trenchev,76,,normal,RSSSF
+2007-0129,Dalian Shide,Wang Sheng,41,,normal,RSSSF
+2007-0129,Dalian Shide,Zou Jie,86,,normal,RSSSF
+2007-0129,Tianjin Jinmen Tiger,Cao Yang,58,,normal,RSSSF
+2007-0129,Tianjin Jinmen Tiger,Charles,75,,normal,RSSSF
+2007-0130,Liaoning Whowin,Zhao Junzhe,89,,normal,RSSSF
+2007-0130,Changchun Yatai,Cao Tianbao,18,,normal,RSSSF
+2007-0130,Changchun Yatai,Cabrera,24,,normal,RSSSF
+2007-0130,Changchun Yatai,Dah Zadi,50,,normal,RSSSF
+2007-0131,Zhejiang FC,Ma Cheng,62,,normal,RSSSF
+2007-0131,Beijing Chengfeng,Junior,78,,normal,RSSSF
+2007-0132,Beijing Guoan,Xu Yunlong,20,,normal,RSSSF
+2007-0133,Changchun Yatai,Wang Rui,86,,normal,RSSSF
+2007-0133,Qingdao Hainiu,Jiang Ning,54,,normal,RSSSF
+2007-0134,Tianjin Jinmen Tiger,Cao Yang,53,,normal,RSSSF
+2007-0136,Beijing Chengfeng,Wan Houliang,19,,normal,RSSSF
+2007-0136,Beijing Chengfeng,Wan Houliang,68,,normal,RSSSF
+2007-0136,Beijing Chengfeng,Wan Houliang,90,,normal,RSSSF
+2007-0136,Beijing Chengfeng,Li Yan,45,,normal,RSSSF
+2007-0136,Liaoning Whowin,Yang Yu,35,,normal,RSSSF
+2007-0137,Beijing Guoan,Tao Wei,16,,normal,RSSSF
+2007-0137,Beijing Guoan,Tao Wei,27,,normal,RSSSF
+2007-0137,Beijing Guoan,Yang Pu,54,,normal,RSSSF
+2007-0137,Beijing Guoan,Tiago,57,,normal,RSSSF
+2007-0137,Xiamen Blue Lions,Le Beisi,45,,normal,RSSSF
+2007-0138,Shanghai Shenhua,Li Weifeng,51,,normal,RSSSF
+2007-0138,Shanghai Shenhua,Li Weifeng,75,,normal,RSSSF
+2007-0138,Shanghai Shenhua,Ricard,52,,normal,RSSSF
+2007-0138,Shanghai Shenhua,Alonso,58,,normal,RSSSF
+2007-0138,Shenzhen FC,Kamate,21,,normal,RSSSF
+2007-0139,Shandong Taishan,Cui Peng,12,,normal,RSSSF
+2007-0139,Shandong Taishan,Han Peng,90,,normal,RSSSF
+2007-0140,Shenzhen FC,Wu Hao,47,,contra,RSSSF
+2007-0140,Shenzhen FC,Ma Xiaolei,82,,normal,RSSSF
+2007-0142,Shandong Taishan,Li Hui,28,,normal,RSSSF
+2007-0142,Shandong Taishan,Li Jinyu,82,,normal,RSSSF
+2007-0143,Dalian Shide,Zhu Ting,51,,normal,RSSSF
+2007-0143,Beijing Guoan,Yan Xiangchuang,16,,normal,RSSSF
+2007-0144,Qingdao Hainiu,Yao Jiangshan,85,,normal,RSSSF
+2007-0144,Beijing Chengfeng,Oliviera,43,,normal,RSSSF
+2007-0146,Shanghai Shenhua,Ricard,64,,normal,RSSSF
+2007-0148,Tianjin Jinmen Tiger,Cao Yang,9,,normal,RSSSF
+2007-0148,Tianjin Jinmen Tiger,Santos,31,,normal,RSSSF
+2007-0148,Tianjin Jinmen Tiger,Jiang Chen,74,,normal,RSSSF
+2007-0148,Tianjin Jinmen Tiger,Jiang Chen,78,,normal,RSSSF
+2007-0150,Beijing Guoan,Tiago,90,,normal,RSSSF
+2007-0151,Shanghai Shenhua,Xie Hui,90,,normal,RSSSF
+2007-0152,Wuhan Optics Valley,Gilson,55,,normal,RSSSF
+2007-0153,Henan FC,Fauconnier,19,,penalti,RSSSF
+2007-0153,Henan FC,Fauconnier,42,,normal,RSSSF
+2007-0154,Dalian Shide,Yan Song,57,,normal,RSSSF
+2007-0154,Dalian Shide,Zhang Yaokun,88,,normal,RSSSF
+2007-0154,Dalian Shide,Andjelkovic,90,,normal,RSSSF
+2007-0154,Henan FC,Zhang Lu,13,,normal,RSSSF
+2007-0155,Shandong Taishan,Li Hui,1,,normal,RSSSF
+2007-0155,Shandong Taishan,Li Hui,58,,normal,RSSSF
+2007-0155,Shandong Taishan,Lu Zheng,67,,normal,RSSSF
+2007-0155,Shandong Taishan,Lu Zheng,71,,normal,RSSSF
+2007-0155,Shandong Taishan,Han Peng,85,,normal,RSSSF
+2007-0157,Changchun Yatai,Cao Tianbao,83,,normal,RSSSF
+2007-0158,Liaoning Whowin,Ding Jie,32,,normal,RSSSF
+2007-0158,Liaoning Whowin,Yu Hanchao,84,,normal,RSSSF
+2007-0158,Beijing Guoan,Tao Wei,10,,normal,RSSSF
+2007-0158,Beijing Guoan,Pantelic,17,,normal,RSSSF
+2007-0158,Beijing Guoan,Yan Xiangchuang,90,,normal,RSSSF
+2007-0159,Guangzhou City,Abubakr,66,,normal,RSSSF
+2007-0159,Tianjin Jinmen Tiger,Bai Yi,35,,normal,RSSSF
+2007-0160,Xiamen Blue Lions,Zou Yougen,50,,penalti,RSSSF
+2007-0160,Xiamen Blue Lions,Zhang Peng,90,,normal,RSSSF
+2007-0160,Wuhan Optics Valley,Zheng Bin,28,,penalti,RSSSF
+2007-0161,Wuhan Optics Valley,Di You,47,,normal,RSSSF
+2007-0162,Changchun Yatai,Wang Dong,31,,penalti,RSSSF
+2007-0163,Shanghai Shenhua,Xie Hui,75,,normal,RSSSF
+2007-0163,Liaoning Whowin,Ding Jie,65,,normal,RSSSF
+2007-0165,Shenzhen FC,Zajac,42,,normal,RSSSF
+2007-0165,Xiamen Blue Lions,Yang Chen,7,,normal,RSSSF
+2007-0166,Zhejiang FC,Xu Ning,8,,normal,RSSSF
+2007-0167,Beijing Guoan,Martinez,6,,normal,RSSSF
+2007-0167,Beijing Guoan,Martinez,74,,normal,RSSSF
+2007-0167,Beijing Guoan,Tao Wei,25,,normal,RSSSF
+2007-0168,Qingdao Hainiu,Agbo,20,,normal,RSSSF
+2007-0168,Qingdao Hainiu,Mitu,40,,normal,RSSSF
+2007-0168,Qingdao Hainiu,Budisa,46,,normal,RSSSF
+2007-0169,Zhejiang FC,Ma Cheng,38,,normal,RSSSF
+2007-0169,Wuhan Optics Valley,Wang Wenhua,36,,normal,RSSSF
+2007-0169,Wuhan Optics Valley,Wang Wenhua,37,,normal,RSSSF
+2007-0169,Wuhan Optics Valley,Gilson,39,,normal,RSSSF
+2007-0170,Beijing Chengfeng,Ronny,34,,normal,RSSSF
+2007-0170,Beijing Chengfeng,Ronny,66,,normal,RSSSF
+2007-0170,Beijing Chengfeng,Wang Erzhuo,52,,normal,RSSSF
+2007-0170,Beijing Chengfeng,Junior,77,,normal,RSSSF
+2007-0170,Tianjin Jinmen Tiger,Hao Junmin,83,,normal,RSSSF
+2007-0170,Tianjin Jinmen Tiger,Mao Biao,90,,normal,RSSSF
+2007-0171,Dalian Shide,Zhang Yaokun,22,,normal,RSSSF
+2007-0171,Shenzhen FC,Zajac,82,,normal,RSSSF
+2007-0172,Beijing Guoan,Tiago,13,,normal,RSSSF
+2007-0172,Beijing Guoan,Tao Wei,90,,normal,RSSSF
+2007-0173,Shandong Taishan,Cui Peng,54,,normal,RSSSF
+2007-0173,Shandong Taishan,Li Jinyu,61,,normal,RSSSF
+2007-0173,Shandong Taishan,Zivkovic,76,,normal,RSSSF
+2007-0173,Shandong Taishan,Lu Zheng,81,,normal,RSSSF
+2007-0175,Shenzhen FC,Zhang Ye,44,,normal,RSSSF
+2007-0176,Wuhan Optics Valley,Yang Kunpeng,3,,normal,RSSSF
+2007-0176,Wuhan Optics Valley,Deng Zhuoxiang,60,,normal,RSSSF
+2007-0177,Henan FC,Liu Zhenli,45,,contra,RSSSF
+2007-0177,Henan FC,Yang Lin,73,,normal,RSSSF
+2007-0177,Henan FC,Yang Lin,89,,normal,RSSSF
+2007-0177,Qingdao Hainiu,Jiang Ning,90,,normal,RSSSF
+2007-0178,Changchun Yatai,Scott,75,,normal,RSSSF
+2007-0179,Xiamen Blue Lions,Zhang Peng,76,,normal,RSSSF
+2007-0179,Xiamen Blue Lions,Zou Yougen,80,,penalti,RSSSF
+2007-0179,Dalian Shide,Min Jin,25,,normal,RSSSF
+2007-0179,Dalian Shide,Min Jin,35,,normal,RSSSF
+2007-0180,Tianjin Jinmen Tiger,Hao Junmin,65,,normal,RSSSF
+2007-0181,Shanghai Shenhua,Mao Jianqing,1,,normal,RSSSF
+2007-0181,Shanghai Shenhua,Sun Xiang,73,,normal,RSSSF
+2007-0182,Xiamen Blue Lions,Wang Bo,85,,normal,RSSSF
+2007-0183,Shanghai Shenhua,Mao Jianqing,46,,normal,RSSSF
+2007-0183,Shanghai Shenhua,Ricard,78,,normal,RSSSF
+2007-0183,Changchun Yatai,Du Zhenyu,40,,normal,RSSSF
+2007-0183,Changchun Yatai,Dah Zadi,47,,normal,RSSSF
+2007-0184,Zhejiang FC,Rong Yu,40,,normal,RSSSF
+2007-0184,Zhejiang FC,Tico,79,,normal,RSSSF
+2007-0184,Xiamen Blue Lions,Zhang Peng,69,,normal,RSSSF
+2007-0186,Qingdao Hainiu,Liu Jian,79,,penalti,RSSSF
+2007-0187,Liaoning Whowin,Yang Shanping,64,,normal,RSSSF
+2007-0187,Shenzhen FC,Li Fei,47,,normal,RSSSF
+2007-0188,Guangzhou City,Liu Jianye,14,,normal,RSSSF
+2007-0188,Guangzhou City,Liu Jianye,50,,normal,RSSSF
+2007-0188,Henan FC,Lu Zheng,13,,normal,RSSSF
+2007-0189,Shandong Taishan,Li Jinyu,62,,normal,RSSSF
+2007-0189,Dalian Shide,Yan Song,60,,normal,RSSSF
+2007-0190,Zhejiang FC,Rong Yu,23,,normal,RSSSF
+2007-0190,Dalian Shide,Li Xuepeng,64,,normal,RSSSF
 2007-0191,Shanghai Shenhua,Sun Xiang,31,,normal,RSSSF
 2007-0191,Beijing Chengfeng,Junior,2,,normal,RSSSF
 2007-0192,Xiamen Blue Lions,Jelic,15,,normal,RSSSF
@@ -3541,145 +3561,145 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0128,Dalian Shide,Li Xuepeng,49,,normal,RSSSF
 2008-0128,Dalian Shide,Li Xuepeng,63,,normal,RSSSF
 2008-0128,Beijing Guoan,Yang Hao,53,,normal,RSSSF
-2008-0129,Beijing Guoan,Huang Bowen,15,,normal,RSSSF
-2008-0129,Beijing Guoan,Scott,24,,normal,RSSSF
-2008-0129,Dalian Shide,Chamanga,41,,normal,RSSSF
-2008-0131,Beijing Chengfeng,Vicente,35,,normal,RSSSF
-2008-0131,Beijing Chengfeng,Vicente,85,,penalti,RSSSF
-2008-0131,Zhejiang FC,Benounes,20,,normal,RSSSF
-2008-0131,Zhejiang FC,Erivaldo,51,,normal,RSSSF
-2008-0132,Guangzhou City,Cardoso,10,,normal,RSSSF
-2008-0133,Shandong Taishan,Han Peng,48,,normal,RSSSF
-2008-0133,Shandong Taishan,Han Peng,55,,normal,RSSSF
-2008-0133,Qingdao Hainiu,Zheng Long,86,,normal,RSSSF
-2008-0136,Henan FC,Olisadebe,36,,normal,RSSSF
-2008-0136,Beijing Guoan,Martinez,1,,normal,RSSSF
-2008-0136,Beijing Guoan,Scott,81,,normal,RSSSF
-2008-0137,Tianjin Jinmen Tiger,Cao Yang,73,,normal,RSSSF
-2008-0139,Shandong Taishan,Zhou Haibin,2,,normal,RSSSF
-2008-0139,Shandong Taishan,Zhou Haibin,69,,normal,RSSSF
-2008-0140,Qingdao Hainiu,Liu Jian,60,,penalti,RSSSF
-2008-0140,Qingdao Hainiu,Zou Zheng,66,,normal,RSSSF
-2008-0140,Dalian Shide,Chamanga,70,,normal,RSSSF
-2008-0141,Shenzhen FC,Macaba,30,,normal,RSSSF
-2008-0141,Shenzhen FC,Macaba,58,,normal,RSSSF
-2008-0142,Guangzhou FC,Feng Junyan,56,,normal,RSSSF
-2008-0144,Shandong Taishan,Li Jinyu,5,,normal,RSSSF
-2008-0144,Shandong Taishan,Wang Yongpo,44,,normal,RSSSF
-2008-0145,Chengdu Tiancheng,Jiang Xiaoyu,76,,normal,RSSSF
-2008-0145,Changchun Yatai,Yan Feng,64,,normal,RSSSF
-2008-0145,Changchun Yatai,Cao Tianbao,79,,normal,RSSSF
-2008-0146,Qingdao Hainiu,Jiang Ning,34,,normal,RSSSF
-2008-0146,Qingdao Hainiu,Zheng Long,73,,normal,RSSSF
-2008-0146,Zhejiang FC,Yan Song,84,,normal,RSSSF
-2008-0149,Tianjin Jinmen Tiger,Cao Yang,5,,normal,RSSSF
-2008-0149,Shanghai Shenhua,Xiao Zhanbo,31,,normal,RSSSF
-2008-0150,Beijing Chengfeng,Ronny,36,,normal,RSSSF
-2008-0150,Guangzhou FC,Wu Pingfeng,21,,normal,RSSSF
-2008-0151,Liaoning Whowin,Wang Xinxin,12,,normal,RSSSF
-2008-0151,Liaoning Whowin,Ding Jie,54,,normal,RSSSF
-2008-0151,Shandong Taishan,Han Peng,55,,normal,RSSSF
-2008-0151,Shandong Taishan,Wang Xiaolong,65,,normal,RSSSF
-2008-0151,Shandong Taishan,Wang Xiaolong,89,,normal,RSSSF
-2008-0151,Shandong Taishan,Luciano,68,,normal,RSSSF
-2008-0153,Dalian Shide,Chamanga,41,,normal,RSSSF
-2008-0153,Chengdu Tiancheng,Zhang Yuan,15,,normal,RSSSF
-2008-0153,Chengdu Tiancheng,Shi Jun,25,,normal,RSSSF
-2008-0154,Zhejiang FC,Yan Song,8,,normal,RSSSF
-2008-0154,Zhejiang FC,Erivaldo,25,,normal,RSSSF
-2008-0154,Zhejiang FC,Benounes,46,,normal,RSSSF
-2008-0155,Shenzhen FC,Zajac,16,,normal,RSSSF
-2008-0155,Tianjin Jinmen Tiger,Cao Yang,90,,normal,RSSSF
-2008-0157,Shanghai Shenhua,Martinez,22,,normal,RSSSF
-2008-0157,Shanghai Shenhua,Gao Lin,51,,normal,RSSSF
-2008-0157,Shanghai Shenhua,Ricard,84,,normal,RSSSF
-2008-0157,Shanghai Shenhua,Ricard,88,,normal,RSSSF
-2008-0157,Qingdao Hainiu,Zheng Long,45,,normal,RSSSF
-2008-0158,Guangzhou FC,Diego,71,,normal,RSSSF
-2008-0158,Beijing Guoan,Martinez,3,,normal,RSSSF
-2008-0159,Tianjin Jinmen Tiger,Cao Yang,12,,normal,RSSSF
-2008-0160,Chengdu Tiancheng,Wang Song,26,,penalti,RSSSF
-2008-0160,Chengdu Tiancheng,Rodrigues,75,,normal,RSSSF
-2008-0160,Zhejiang FC,Yan Song,24,,normal,RSSSF
-2008-0160,Zhejiang FC,Wu Wei,61,,normal,RSSSF
-2008-0161,Beijing Chengfeng,Zheng Wei,86,,normal,RSSSF
-2008-0162,Henan FC,Lu Feng,12,,normal,RSSSF
-2008-0162,Henan FC,Olisadebe,41,,normal,RSSSF
-2008-0162,Henan FC,Xiao Zhi,70,,normal,RSSSF
-2008-0163,Shandong Taishan,Wang Xiaolong,15,,normal,RSSSF
-2008-0163,Shandong Taishan,Mrdakovic,45,,normal,RSSSF
-2008-0163,Shandong Taishan,Mrdakovic,47,,normal,RSSSF
-2008-0163,Changchun Yatai,Wang Dong,2,,normal,RSSSF
-2008-0164,Guangzhou City,Sandro,20,,normal,RSSSF
-2008-0164,Shanghai Shenhua,Ricard,28,,normal,RSSSF
-2008-0165,Guangzhou FC,Diego,87,,normal,RSSSF
-2008-0165,Liaoning Whowin,Griffiths,8,,normal,RSSSF
-2008-0165,Liaoning Whowin,Kirenkin,78,,normal,RSSSF
-2008-0166,Tianjin Jinmen Tiger,Cao Yang,18,,penalti,RSSSF
-2008-0166,Tianjin Jinmen Tiger,Daouda,43,,normal,RSSSF
-2008-0168,Beijing Guoan,Guo Hui,72,,normal,RSSSF
-2008-0168,Beijing Chengfeng,Ronny,90,,normal,RSSSF
-2008-0169,Zhejiang FC,Erivaldo,47,,normal,RSSSF
-2008-0169,Zhejiang FC,Erivaldo,75,,normal,RSSSF
-2008-0170,Shenzhen FC,Gao Jian,79,,normal,RSSSF
-2008-0170,Qingdao Hainiu,Zou Zheng,90,,normal,RSSSF
-2008-0171,Shanghai Shenhua,Ricard,24,,normal,RSSSF
-2008-0171,Shanghai Shenhua,Gao Lin,53,,normal,RSSSF
-2008-0172,Guangzhou City,Wang Qiang,69,,normal,RSSSF
-2008-0172,Qingdao Hainiu,Zheng Long,17,,normal,RSSSF
-2008-0172,Qingdao Hainiu,Brown,20,,normal,RSSSF
-2008-0172,Qingdao Hainiu,Brown,71,,normal,RSSSF
-2008-0172,Qingdao Hainiu,Jiang Ning,49,,normal,RSSSF
-2008-0172,Qingdao Hainiu,Liu Jian,57,,normal,RSSSF
-2008-0173,Shandong Taishan,Mrdakovic,1,,normal,RSSSF
-2008-0173,Shandong Taishan,Mrdakovic,21,,normal,RSSSF
-2008-0173,Zhejiang FC,Benounes,12,,normal,RSSSF
-2008-0174,Shanghai Shenhua,Qiao Wei,36,,contra,RSSSF
-2008-0174,Shanghai Shenhua,Scott,41,,normal,RSSSF
-2008-0175,Beijing Guoan,Du Wenhui,35,,normal,RSSSF
-2008-0176,Beijing Chengfeng,Xin Feng,31,,normal,RSSSF
-2008-0176,Beijing Chengfeng,Wang Peng,40,,normal,RSSSF
-2008-0176,Beijing Chengfeng,Zhu Jiawei,65,,normal,RSSSF
-2008-0177,Dalian Shide,Chilikov,90,,normal,RSSSF
-2008-0177,Guangzhou FC,Feng Junyan,9,,normal,RSSSF
-2008-0179,Changchun Yatai,Cabrero,70,,normal,RSSSF
-2008-0180,Liaoning Whowin,Kirenkin,4,,normal,RSSSF
-2008-0180,Beijing Guoan,Du Wenhui,66,,normal,RSSSF
-2008-0180,Beijing Guoan,Scott,89,,normal,RSSSF
-2008-0181,Qingdao Hainiu,Qu Bo,70,,normal,RSSSF
-2008-0182,Tianjin Jinmen Tiger,Han Yanming,21,,normal,RSSSF
-2008-0182,Tianjin Jinmen Tiger,Cao Yang,35,,normal,RSSSF
-2008-0182,Henan FC,Zhang Lu,10,,normal,RSSSF
-2008-0183,Shanghai Shenhua,Martinez,6,,normal,RSSSF
-2008-0183,Shanghai Shenhua,Ricard,41,,normal,RSSSF
-2008-0183,Shanghai Shenhua,Gao Lin,51,,normal,RSSSF
-2008-0183,Shandong Taishan,Zivkovic,61,,normal,RSSSF
-2008-0183,Shandong Taishan,Li Jinyu,90,,normal,RSSSF
-2008-0184,Tianjin Jinmen Tiger,Tan Wangsong,11,,normal,RSSSF
-2008-0184,Tianjin Jinmen Tiger,Eber Luis,29,,normal,RSSSF
-2008-0185,Changchun Yatai,Wang Dong,6,,normal,RSSSF
-2008-0185,Changchun Yatai,Wang Dong,66,,normal,RSSSF
-2008-0185,Changchun Yatai,Dah Zadi,25,,normal,RSSSF
-2008-0185,Changchun Yatai,Liu Weidong,30,,normal,RSSSF
-2008-0185,Changchun Yatai,Caballero,81,,penalti,RSSSF
-2008-0185,Changchun Yatai,Chen Lei,90,,normal,RSSSF
-2008-0188,Liaoning Whowin,Kirenkin,35,,normal,RSSSF
-2008-0188,Shenzhen FC,Song Lihui,70,,normal,RSSSF
-2008-0188,Shenzhen FC,Macaba,89,,normal,RSSSF
-2008-0189,Guangzhou City,Oumarou,21,,normal,RSSSF
-2008-0190,Beijing Chengfeng,Vicente,63,,normal,RSSSF
-2008-0190,Beijing Chengfeng,Wan Houliang,76,,normal,RSSSF
-2008-0191,Shandong Taishan,Shu Chang,11,,normal,RSSSF
-2008-0191,Tianjin Jinmen Tiger,Han Yanming,5,,normal,RSSSF
-2008-0192,Beijing Guoan,Huang Bowen,12,,normal,RSSSF
-2008-0192,Beijing Guoan,Martinez,60,,normal,RSSSF
-2008-0192,Changchun Yatai,Cao Tianbao,76,,normal,RSSSF
-2008-0193,Chengdu Tiancheng,Wang Song,21,,normal,RSSSF
-2008-0193,Chengdu Tiancheng,Shi Jun,55,,normal,RSSSF
-2008-0193,Chengdu Tiancheng,Li Tie,80,,normal,RSSSF
-2008-0193,Shenzhen FC,Macaba,37,,normal,RSSSF
-2008-0194,Qingdao Hainiu,Jiang Ning,14,,normal,RSSSF
-2008-0194,Shandong Taishan,Mrdakovic,27,,normal,RSSSF
+2008-0130,Beijing Chengfeng,Vicente,35,,normal,RSSSF
+2008-0130,Beijing Chengfeng,Vicente,85,,penalti,RSSSF
+2008-0130,Zhejiang FC,Benounes,20,,normal,RSSSF
+2008-0130,Zhejiang FC,Erivaldo,51,,normal,RSSSF
+2008-0131,Guangzhou City,Cardoso,10,,normal,RSSSF
+2008-0132,Shandong Taishan,Han Peng,48,,normal,RSSSF
+2008-0132,Shandong Taishan,Han Peng,55,,normal,RSSSF
+2008-0132,Qingdao Hainiu,Zheng Long,86,,normal,RSSSF
+2008-0135,Henan FC,Olisadebe,36,,normal,RSSSF
+2008-0135,Beijing Guoan,Martinez,1,,normal,RSSSF
+2008-0135,Beijing Guoan,Scott,81,,normal,RSSSF
+2008-0136,Tianjin Jinmen Tiger,Cao Yang,73,,normal,RSSSF
+2008-0138,Shandong Taishan,Zhou Haibin,2,,normal,RSSSF
+2008-0138,Shandong Taishan,Zhou Haibin,69,,normal,RSSSF
+2008-0139,Qingdao Hainiu,Liu Jian,60,,penalti,RSSSF
+2008-0139,Qingdao Hainiu,Zou Zheng,66,,normal,RSSSF
+2008-0139,Dalian Shide,Chamanga,70,,normal,RSSSF
+2008-0140,Shenzhen FC,Macaba,30,,normal,RSSSF
+2008-0140,Shenzhen FC,Macaba,58,,normal,RSSSF
+2008-0141,Guangzhou FC,Feng Junyan,56,,normal,RSSSF
+2008-0143,Shandong Taishan,Li Jinyu,5,,normal,RSSSF
+2008-0143,Shandong Taishan,Wang Yongpo,44,,normal,RSSSF
+2008-0144,Chengdu Tiancheng,Jiang Xiaoyu,76,,normal,RSSSF
+2008-0144,Changchun Yatai,Yan Feng,64,,normal,RSSSF
+2008-0144,Changchun Yatai,Cao Tianbao,79,,normal,RSSSF
+2008-0145,Qingdao Hainiu,Jiang Ning,34,,normal,RSSSF
+2008-0145,Qingdao Hainiu,Zheng Long,73,,normal,RSSSF
+2008-0145,Zhejiang FC,Yan Song,84,,normal,RSSSF
+2008-0148,Tianjin Jinmen Tiger,Cao Yang,5,,normal,RSSSF
+2008-0148,Shanghai Shenhua,Xiao Zhanbo,31,,normal,RSSSF
+2008-0149,Beijing Chengfeng,Ronny,36,,normal,RSSSF
+2008-0149,Guangzhou FC,Wu Pingfeng,21,,normal,RSSSF
+2008-0150,Liaoning Whowin,Wang Xinxin,12,,normal,RSSSF
+2008-0150,Liaoning Whowin,Ding Jie,54,,normal,RSSSF
+2008-0150,Shandong Taishan,Han Peng,55,,normal,RSSSF
+2008-0150,Shandong Taishan,Wang Xiaolong,65,,normal,RSSSF
+2008-0150,Shandong Taishan,Wang Xiaolong,89,,normal,RSSSF
+2008-0150,Shandong Taishan,Luciano,68,,normal,RSSSF
+2008-0152,Dalian Shide,Chamanga,41,,normal,RSSSF
+2008-0152,Chengdu Tiancheng,Zhang Yuan,15,,normal,RSSSF
+2008-0152,Chengdu Tiancheng,Shi Jun,25,,normal,RSSSF
+2008-0153,Zhejiang FC,Yan Song,8,,normal,RSSSF
+2008-0153,Zhejiang FC,Erivaldo,25,,normal,RSSSF
+2008-0153,Zhejiang FC,Benounes,46,,normal,RSSSF
+2008-0154,Shenzhen FC,Zajac,16,,normal,RSSSF
+2008-0154,Tianjin Jinmen Tiger,Cao Yang,90,,normal,RSSSF
+2008-0156,Shanghai Shenhua,Martinez,22,,normal,RSSSF
+2008-0156,Shanghai Shenhua,Gao Lin,51,,normal,RSSSF
+2008-0156,Shanghai Shenhua,Ricard,84,,normal,RSSSF
+2008-0156,Shanghai Shenhua,Ricard,88,,normal,RSSSF
+2008-0156,Qingdao Hainiu,Zheng Long,45,,normal,RSSSF
+2008-0157,Guangzhou FC,Diego,71,,normal,RSSSF
+2008-0157,Beijing Guoan,Martinez,3,,normal,RSSSF
+2008-0158,Tianjin Jinmen Tiger,Cao Yang,12,,normal,RSSSF
+2008-0159,Chengdu Tiancheng,Wang Song,26,,penalti,RSSSF
+2008-0159,Chengdu Tiancheng,Rodrigues,75,,normal,RSSSF
+2008-0159,Zhejiang FC,Yan Song,24,,normal,RSSSF
+2008-0159,Zhejiang FC,Wu Wei,61,,normal,RSSSF
+2008-0160,Beijing Chengfeng,Zheng Wei,86,,normal,RSSSF
+2008-0161,Henan FC,Lu Feng,12,,normal,RSSSF
+2008-0161,Henan FC,Olisadebe,41,,normal,RSSSF
+2008-0161,Henan FC,Xiao Zhi,70,,normal,RSSSF
+2008-0162,Shandong Taishan,Wang Xiaolong,15,,normal,RSSSF
+2008-0162,Shandong Taishan,Mrdakovic,45,,normal,RSSSF
+2008-0162,Shandong Taishan,Mrdakovic,47,,normal,RSSSF
+2008-0162,Changchun Yatai,Wang Dong,2,,normal,RSSSF
+2008-0163,Guangzhou City,Sandro,20,,normal,RSSSF
+2008-0163,Shanghai Shenhua,Ricard,28,,normal,RSSSF
+2008-0164,Guangzhou FC,Diego,87,,normal,RSSSF
+2008-0164,Liaoning Whowin,Griffiths,8,,normal,RSSSF
+2008-0164,Liaoning Whowin,Kirenkin,78,,normal,RSSSF
+2008-0165,Tianjin Jinmen Tiger,Cao Yang,18,,penalti,RSSSF
+2008-0165,Tianjin Jinmen Tiger,Daouda,43,,normal,RSSSF
+2008-0167,Beijing Guoan,Guo Hui,72,,normal,RSSSF
+2008-0167,Beijing Chengfeng,Ronny,90,,normal,RSSSF
+2008-0168,Zhejiang FC,Erivaldo,47,,normal,RSSSF
+2008-0168,Zhejiang FC,Erivaldo,75,,normal,RSSSF
+2008-0169,Shenzhen FC,Gao Jian,79,,normal,RSSSF
+2008-0169,Qingdao Hainiu,Zou Zheng,90,,normal,RSSSF
+2008-0170,Shanghai Shenhua,Ricard,24,,normal,RSSSF
+2008-0170,Shanghai Shenhua,Gao Lin,53,,normal,RSSSF
+2008-0171,Guangzhou City,Wang Qiang,69,,normal,RSSSF
+2008-0171,Qingdao Hainiu,Zheng Long,17,,normal,RSSSF
+2008-0171,Qingdao Hainiu,Brown,20,,normal,RSSSF
+2008-0171,Qingdao Hainiu,Brown,71,,normal,RSSSF
+2008-0171,Qingdao Hainiu,Jiang Ning,49,,normal,RSSSF
+2008-0171,Qingdao Hainiu,Liu Jian,57,,normal,RSSSF
+2008-0172,Shandong Taishan,Mrdakovic,1,,normal,RSSSF
+2008-0172,Shandong Taishan,Mrdakovic,21,,normal,RSSSF
+2008-0172,Zhejiang FC,Benounes,12,,normal,RSSSF
+2008-0173,Shanghai Shenhua,Qiao Wei,36,,contra,RSSSF
+2008-0173,Shanghai Shenhua,Scott,41,,normal,RSSSF
+2008-0174,Tianjin Jinmen Tiger,Tan Wangsong,11,,normal,RSSSF
+2008-0174,Tianjin Jinmen Tiger,Eber Luis,29,,normal,RSSSF
+2008-0175,Changchun Yatai,Wang Dong,6,,normal,RSSSF
+2008-0175,Changchun Yatai,Wang Dong,66,,normal,RSSSF
+2008-0175,Changchun Yatai,Dah Zadi,25,,normal,RSSSF
+2008-0175,Changchun Yatai,Liu Weidong,30,,normal,RSSSF
+2008-0175,Changchun Yatai,Caballero,81,,penalti,RSSSF
+2008-0175,Changchun Yatai,Chen Lei,90,,normal,RSSSF
+2008-0176,Beijing Guoan,Du Wenhui,35,,normal,RSSSF
+2008-0177,Beijing Chengfeng,Xin Feng,31,,normal,RSSSF
+2008-0177,Beijing Chengfeng,Wang Peng,40,,normal,RSSSF
+2008-0177,Beijing Chengfeng,Zhu Jiawei,65,,normal,RSSSF
+2008-0178,Dalian Shide,Chilikov,90,,normal,RSSSF
+2008-0178,Guangzhou FC,Feng Junyan,9,,normal,RSSSF
+2008-0180,Changchun Yatai,Cabrero,70,,normal,RSSSF
+2008-0181,Liaoning Whowin,Kirenkin,4,,normal,RSSSF
+2008-0181,Beijing Guoan,Du Wenhui,66,,normal,RSSSF
+2008-0181,Beijing Guoan,Scott,89,,normal,RSSSF
+2008-0182,Qingdao Hainiu,Qu Bo,70,,normal,RSSSF
+2008-0183,Tianjin Jinmen Tiger,Han Yanming,21,,normal,RSSSF
+2008-0183,Tianjin Jinmen Tiger,Cao Yang,35,,normal,RSSSF
+2008-0183,Henan FC,Zhang Lu,10,,normal,RSSSF
+2008-0184,Shanghai Shenhua,Martinez,6,,normal,RSSSF
+2008-0184,Shanghai Shenhua,Ricard,41,,normal,RSSSF
+2008-0184,Shanghai Shenhua,Gao Lin,51,,normal,RSSSF
+2008-0184,Shandong Taishan,Zivkovic,61,,normal,RSSSF
+2008-0184,Shandong Taishan,Li Jinyu,90,,normal,RSSSF
+2008-0187,Liaoning Whowin,Kirenkin,35,,normal,RSSSF
+2008-0187,Shenzhen FC,Song Lihui,70,,normal,RSSSF
+2008-0187,Shenzhen FC,Macaba,89,,normal,RSSSF
+2008-0188,Guangzhou City,Oumarou,21,,normal,RSSSF
+2008-0189,Beijing Chengfeng,Vicente,63,,normal,RSSSF
+2008-0189,Beijing Chengfeng,Wan Houliang,76,,normal,RSSSF
+2008-0190,Shandong Taishan,Shu Chang,11,,normal,RSSSF
+2008-0190,Tianjin Jinmen Tiger,Han Yanming,5,,normal,RSSSF
+2008-0191,Beijing Guoan,Huang Bowen,12,,normal,RSSSF
+2008-0191,Beijing Guoan,Martinez,60,,normal,RSSSF
+2008-0191,Changchun Yatai,Cao Tianbao,76,,normal,RSSSF
+2008-0192,Chengdu Tiancheng,Wang Song,21,,normal,RSSSF
+2008-0192,Chengdu Tiancheng,Shi Jun,55,,normal,RSSSF
+2008-0192,Chengdu Tiancheng,Li Tie,80,,normal,RSSSF
+2008-0192,Shenzhen FC,Macaba,37,,normal,RSSSF
+2008-0193,Qingdao Hainiu,Jiang Ning,14,,normal,RSSSF
+2008-0193,Shandong Taishan,Mrdakovic,27,,normal,RSSSF
+2008-0194,Beijing Guoan,Huang Bowen,15,,normal,RSSSF
+2008-0194,Beijing Guoan,Scott,24,,normal,RSSSF
+2008-0194,Dalian Shide,Chamanga,41,,normal,RSSSF
 2008-0195,Liaoning Whowin,Kirenkin,26,,normal,RSSSF
 2008-0195,Liaoning Whowin,Griffiths,48,,normal,RSSSF
 2008-0195,Liaoning Whowin,Sasa,64,,normal,RSSSF
@@ -4026,19 +4046,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0099,Tianjin Jinmen Tiger,He Yang,26,,normal,RSSSF
 2009-0099,Tianjin Jinmen Tiger,Cao Yang,62,,penalti,RSSSF
 2009-0099,Tianjin Jinmen Tiger,Mao Biao,67,,normal,RSSSF
-2009-0100,Guangzhou FC,Xu Liang,64,,penalti,RSSSF
-2009-0100,Beijing Guoan,Yan Xiangchuang,42,,normal,RSSSF
-2009-0101,Dalian Shide,Chamanga,58,,normal,RSSSF
-2009-0101,Dalian Shide,Chamanga,73,,normal,RSSSF
-2009-0101,Dalian Shide,Ahn Jung-hwan,65,,normal,RSSSF
-2009-0101,Changchun Yatai,Subasic,27,,normal,RSSSF
-2009-0101,Changchun Yatai,Subasic,40,,normal,RSSSF
-2009-0102,Jiangsu FC,Ceballos,77,,normal,RSSSF
-2009-0102,Jiangsu FC,Tan Si,82,,normal,RSSSF
-2009-0103,Zhejiang FC,Cai Chuchuan,87,,normal,RSSSF
-2009-0103,Zhejiang FC,Otto,90,4,normal,RSSSF
-2009-0104,Guangzhou City,Kim Eun-jung,72,,normal,RSSSF
-2009-0104,Shandong Taishan,Han Peng,77,,normal,RSSSF
+2009-0100,Shandong Taishan,Wang Yongpo,71,,normal,RSSSF
+2009-0100,Guangzhou City,Liu Jianye,41,,normal,RSSSF
+2009-0101,Guangzhou FC,Xu Liang,64,,penalti,RSSSF
+2009-0101,Beijing Guoan,Yan Xiangchuang,42,,normal,RSSSF
+2009-0102,Dalian Shide,Chamanga,58,,normal,RSSSF
+2009-0102,Dalian Shide,Chamanga,73,,normal,RSSSF
+2009-0102,Dalian Shide,Ahn Jung-hwan,65,,normal,RSSSF
+2009-0102,Changchun Yatai,Subasic,27,,normal,RSSSF
+2009-0102,Changchun Yatai,Subasic,40,,normal,RSSSF
+2009-0103,Jiangsu FC,Ceballos,77,,normal,RSSSF
+2009-0103,Jiangsu FC,Tan Si,82,,normal,RSSSF
+2009-0104,Zhejiang FC,Cai Chuchuan,87,,normal,RSSSF
+2009-0104,Zhejiang FC,Otto,90,4,normal,RSSSF
 2009-0105,Beijing Chengfeng,Yu Hai,78,,normal,RSSSF
 2009-0105,Guangzhou City,Liu Jianye,7,,normal,RSSSF
 2009-0106,Changchun Yatai,Scott,14,,normal,RSSSF
@@ -4298,8 +4318,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0221,Beijing Guoan,Ryan Griffiths,88,,normal,RSSSF
 2009-0222,Shanghai Shenhua,Sun Ji,10,,normal,RSSSF
 2009-0222,Zhejiang FC,Otto,65,,normal,RSSSF
-2009-0223,Shandong Taishan,Wang Yongpo,71,,normal,RSSSF
-2009-0223,Guangzhou City,Liu Jianye,41,,normal,RSSSF
+2009-0223,Guangzhou City,Kim Eun-jung,72,,normal,RSSSF
+2009-0223,Shandong Taishan,Han Peng,77,,normal,RSSSF
 2009-0224,Guangzhou City,Zhang Xiaobin,38,,normal,RSSSF
 2009-0224,Guangzhou City,Wang Qiang,62,,normal,RSSSF
 2009-0224,Chongqing Liangjiang Athletic,Duarte,86,,normal,RSSSF

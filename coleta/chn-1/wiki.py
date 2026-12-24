@@ -2,7 +2,8 @@
 (data/coleta/chn-1/wikipedia/temporadas/<temporada>.txt), pelos módulos "{{#invoke:sports table" e
 "{{#invoke:sports results".
 
-- tabela(tp): [{"pos", "clube", "nome", "jogos", "v", "e", "d", "gp", "gc", "ajuste"}] na ordem do "team_order" ou dos
+- tabela(tp): [{"pos", "clube", "nome", "jogos", "v", "e", "d", "gp", "gc", "ajuste"}] (ajuste = "adjust_points" +
+  "startpoints") na ordem do "team_order" ou dos
   "team1=", "team2="... do primeiro "sports table" do artigo (o da liga; os de baixo são de outras fases ou copas);
 - resultados(tp): {(mandante, visitante): (gm, gv)} da primeira matriz "sports results" (as temporadas de turno único
   não têm o par invertido; as de três turnos não cabem numa matriz e não a têm).
@@ -92,8 +93,11 @@ def _tabela(b: str, tp: str) -> list[dict]:
     saida = []
     for i, cod in enumerate(ordem, 1):
         v, e, d = num("win", cod), num("draw", cod), num("loss", cod)
+        # o ajuste de pontos vem de "adjust_points_X" ou de "startpoints_X" (os pontos com que o clube começa a temporada:
+        # as punições da CFA de 29/01/2026; revisão de 16/12/2026, CHN1-001; também 2004 e 2022)
         saida.append({"pos": i, "clube": nomes[cod][0], "nome": nomes[cod][1], "jogos": v + e + d, "v": v, "e": e, "d": d,
-                      "gp": num("gf", cod), "gc": num("ga", cod), "ajuste": num("adjust_points", cod),
+                      "gp": num("gf", cod), "gc": num("ga", cod),
+                      "ajuste": num("adjust_points", cod) + num("startpoints", cod),
                       "rebaixado": rebaixado(i, cod)})
     return saida
 

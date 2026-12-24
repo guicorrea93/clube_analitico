@@ -148,8 +148,13 @@ def pagina(tp: str) -> dict:
         if a:   # "Qizilqum   awd Obod   [awarded 0-0 loss to Obod]" (pode seguir na linha de baixo)
             txt = a.group(3)
             k = i
+            col = a.start(3)
             while "]" not in txt and ")" not in txt and k < len(linhas) and k < i + 3:
-                txt += " " + linhas[k].strip()
+                # a nota segue na mesma coluna da linha de baixo, que pode ter outro jogo ou a data à esquerda (1997:
+                # "Shanghai Shenhua  1-1  Sichuan Quanxing   Tianjin used an illegal player]"; 2022: "[Jun 9]  ...
+                # player on the field]"): só o pedaço da coluna da nota (revisão de 16/12/2026, CHN1-015)
+                prox = linhas[k]
+                txt += " " + (prox[col:] if prox[:col].strip() else prox).strip()
                 k += 1
             dado = re.search(r"awarded (\d+)\s*[-:]\s*(\d+)", txt)
             campo = re.search(r"(?:originally|abandoned at) (\d+)\s*[-:]\s*(\d+)", txt)

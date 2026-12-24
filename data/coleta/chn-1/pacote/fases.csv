@@ -61,17 +61,17 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 2020,1,Primeira fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
 2020,2,Quartas de final,mata_mata,,ida_volta,prorrogação e pênaltis
 2020,3,Quartas de final do rebaixamento,mata_mata,,ida_volta,prorrogação e pênaltis
-2020,4,Semifinais do 9º ao 12º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
-2020,5,Semifinais do 5º ao 8º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
-2020,6,Semifinais do 13º ao 16º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
-2020,7,Semifinais,mata_mata,,ida_volta,prorrogação e pênaltis
+2020,4,Semifinais do 5º ao 8º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
+2020,5,Semifinais do 9º ao 12º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
+2020,6,Semifinais,mata_mata,,ida_volta,prorrogação e pênaltis
+2020,7,Semifinais do 13º ao 16º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
 2020,8,Disputa do 7º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
-2020,9,Disputa do 11º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
+2020,9,Disputa do 5º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
 2020,10,Disputa do 13º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
-2020,11,Disputa do 5º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
+2020,11,Disputa do 11º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
 2020,12,Disputa do 9º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
-2020,13,Disputa do 15º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
-2020,14,Disputa do 3º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
+2020,13,Disputa do 3º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
+2020,14,Disputa do 15º lugar,mata_mata,,ida_volta,prorrogação e pênaltis
 2020,15,Final,mata_mata,,ida_volta,prorrogação e pênaltis
 2021,1,Primeira fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"
 2021,2,Segunda fase,grupos,2,pontos_corridos,"pontos, saldo de gols, gols pró"

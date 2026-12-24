@@ -12,7 +12,9 @@ cada um) e pelo código do clube no ogol (o mesmo código passa por todos os nom
 - mudança de cidade, o mesmo clube: Beijing Chengfeng = Shanghai Pudong (1995) = Shanghai Zhongyuan Huili = Shanghai
   International (2003) = Xi'an Chanba (2006) = Shaanxi Chanba/Baorong/Zhongxin/Renhe = Guizhou Renhe (2012) = Beijing
   Renhe (2016; desfeito em 2021); Guangzhou City = Shenyang Liuyao/Haishi/Ginde = Changsha Ginde (2007) = Guangzhou R&F
-  (2011); Chongqing Liangjiang Athletic = Wuhan Qianwei = Qianwei Huandao = Chongqing Longxin/Lifan/Qiche/SWM/Dangdai;
+  (2011; a compra de 2011, pela Mazamba e depois pela R&F, foi do clube inteiro, com o registro: um clube só, decisão
+  D-156 A do Guilherme, 16/12/2026, CHN1-019); a cidade de cada época vai na observação da classificação
+  (explicacoes.CIDADE_EPOCA, D-29 a 1); Chongqing Liangjiang Athletic = Wuhan Qianwei = Qianwei Huandao = Chongqing Longxin/Lifan/Qiche/SWM/Dangdai;
   Shanghai Shenxin = Nanchang Bayi Hengyuan = Nanchang Hengyuan; Shanghai United = Zhuhai/Shanghai Zobon (2005);
   Harbin Guoli = Shaanxi Guoli; Yanbian Funde = Jilin Samsung (1994) = Yanbian Hyundai/Aodong = Jilin Aodong; o
   Liaoning foi "Beijing Sanyuan" no fim de 2003 (RSSSF, china03: "Liaoning were renamed Beijing Sanyuan");
