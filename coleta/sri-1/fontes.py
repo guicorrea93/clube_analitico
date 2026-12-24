@@ -147,6 +147,13 @@ def ogol(tp: str, clubes: set[str], datas: tuple[str, str] | None) -> list[dict]
             fim = (datetime.date.fromisoformat(datas[1]) + datetime.timedelta(days=15)).isoformat()
             if not ini <= d <= fim:
                 continue
+        # Sem a hora do ogol (conferida em 24/12/2026): ela não é a hora local nem a de Brasília convertida para
+        # Asia/Colombo. Em 2021, dos 42 jogos casados com as caixas de jogo da Wikipédia, 0 batem depois da conversão
+        # (3 sem ela), e a diferença muda de rodada para rodada; na rodada de 07/01/2022 o The Morning dá 15:30 em dois
+        # jogos e os outros dois "under lights", e o ogol convertido erra três dos quatro. Em 2011/12 o ogol põe uma hora
+        # só em todos os jogos (18:30 local até meados de outubro de 2011, 19:30 depois), em campos de várias cidades
+        # (Welisara, Ratnapura, Negombo), e nenhuma fonte achada dá a hora desses jogos. Volta quando houver fonte com a
+        # hora local conferida (como a uzb-1, UZB1-020).
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"], d, "ogol", f"ogol:{o['id']}",
-                           hora=o.get("hora"), rodada=o.get("rodada")))
+                           hora=None, rodada=o.get("rodada")))
     return saida

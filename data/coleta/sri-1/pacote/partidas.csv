@@ -1070,138 +1070,138 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201011-0130,2010/11,Liga,,22,2011-01-02,,Java Lane SC,Renown SC (Colombo),2,1,,,,,,,RSSSF,srilanka2011,,
 201011-0131,2010/11,Liga,,22,2011-01-02,,Don Bosco SC (Negombo),Blue Eagles SC (Colombo),2,1,,,,,,,RSSSF,srilanka2011,,
 201011-0132,2010/11,Liga,,22,,,Blue Star SC,New Young's FC,4,5,,,,,,,RSSSF,srilanka2011,,"sem a data: a RSSSF dá ""Dec 8?""; o ogol dá 0-2"
-201112-0001,2011/12,Liga,,1,2011-08-13,10:00,Ratnam SC,Defenders FC,0,1,,,,,,,ogol,ogol:2038757,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0002,2011/12,Liga,,1,2011-08-14,10:00,Renown SC (Colombo),Blue Eagles SC (Colombo),0,2,,,,,,,ogol,ogol:2038758,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0003,2011/12,Liga,,1,2011-08-14,10:00,New Young's FC,Navy Sea Hawks FC,1,6,,,,,,,ogol,ogol:2038759,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0004,2011/12,Liga,,1,2011-08-14,10:00,Civil Security SC,Saunders SC,0,3,,,,,,,ogol,ogol:2038760,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0005,2011/12,Liga,,1,2011-08-14,10:00,Java Lane SC,Sri Lanka Police SC,0,0,,,,,,,ogol,ogol:2038761,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0006,2011/12,Liga,,1,2011-08-17,10:00,Blue Star SC,Don Bosco SC (Negombo),1,0,,,,,,,ogol,ogol:2038762,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0007,2011/12,Liga,,2,2011-08-20,10:00,Saunders SC,New Young's FC,1,1,,,,,,,ogol,ogol:2038763,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0008,2011/12,Liga,,2,2011-08-20,10:00,Sri Lanka Police SC,Don Bosco SC (Negombo),0,3,,,,,,,ogol,ogol:2038764,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0009,2011/12,Liga,,2,2011-08-21,10:00,Java Lane SC,Civil Security SC,0,0,,,,,,,ogol,ogol:2038765,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0010,2011/12,Liga,,2,2011-08-21,10:00,Navy Sea Hawks FC,Ratnam SC,0,1,,,,,,,ogol,ogol:2038766,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0011,2011/12,Liga,,2,2011-08-21,10:00,Renown SC (Colombo),Defenders FC,2,0,,,,,,,ogol,ogol:2038767,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0012,2011/12,Liga,,2,2011-08-21,10:00,Blue Eagles SC (Colombo),Blue Star SC,1,0,,,,,,,ogol,ogol:2038768,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0013,2011/12,Liga,,3,2011-08-27,10:00,Civil Security SC,Sri Lanka Police SC,1,0,,,,,,,ogol,ogol:2038773,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0014,2011/12,Liga,,3,2011-08-28,10:00,New Young's FC,Java Lane SC,1,1,,,,,,,ogol,ogol:2038769,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0015,2011/12,Liga,,3,2011-08-28,10:00,Don Bosco SC (Negombo),Blue Eagles SC (Colombo),1,1,,,,,,,ogol,ogol:2038770,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0016,2011/12,Liga,,3,2011-08-28,10:00,Defenders FC,Blue Star SC,3,1,,,,,,,ogol,ogol:2038771,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0017,2011/12,Liga,,3,2011-09-03,10:00,Ratnam SC,Saunders SC,0,3,,,,,,,ogol,ogol:2038772,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0018,2011/12,Liga,,3,2011-09-03,10:00,Renown SC (Colombo),Navy Sea Hawks FC,0,0,,,,,,,ogol,ogol:2038774,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0019,2011/12,Liga,,4,2011-09-04,10:00,Civil Security SC,New Young's FC,0,0,,,,,,,ogol,ogol:2038775,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0020,2011/12,Liga,,4,2011-09-04,10:00,Java Lane SC,Ratnam SC,2,1,,,,,,,ogol,ogol:2038776,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0021,2011/12,Liga,,4,2011-09-04,10:00,Defenders FC,Don Bosco SC (Negombo),1,0,,,,,,,ogol,ogol:2038777,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0022,2011/12,Liga,,4,2011-09-04,10:00,Sri Lanka Police SC,Blue Eagles SC (Colombo),1,1,,,,,,,ogol,ogol:2038778,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0023,2011/12,Liga,,4,2011-09-07,10:00,Navy Sea Hawks FC,Blue Star SC,3,0,,,,,,,ogol,ogol:2038780,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0024,2011/12,Liga,,4,2011-09-14,10:00,Saunders SC,Renown SC (Colombo),4,0,,,,,,,ogol,ogol:2038779,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0025,2011/12,Liga,,5,2011-09-10,10:00,Blue Eagles SC (Colombo),Defenders FC,1,1,,,,,,,ogol,ogol:2038781,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0026,2011/12,Liga,,5,2011-09-10,10:00,Blue Star SC,Saunders SC,0,0,,,,,,,ogol,ogol:2038782,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0027,2011/12,Liga,,5,2011-09-10,10:00,Ratnam SC,Civil Security SC,2,0,,,,,,,ogol,ogol:2038783,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0028,2011/12,Liga,,5,2011-09-11,10:00,Don Bosco SC (Negombo),Navy Sea Hawks FC,2,1,,,,,,,ogol,ogol:2038784,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0029,2011/12,Liga,,5,2011-09-11,10:00,Renown SC (Colombo),Java Lane SC,1,0,,,,,,,ogol,ogol:2038785,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0030,2011/12,Liga,,5,2011-09-11,10:00,New Young's FC,Sri Lanka Police SC,2,2,,,,,,,ogol,ogol:2038786,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0031,2011/12,Liga,,6,2011-09-17,10:00,New Young's FC,Ratnam SC,0,3,,,,,,,ogol,ogol:2038787,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0032,2011/12,Liga,,6,2011-09-17,10:00,Civil Security SC,Renown SC (Colombo),1,3,,,,,,,ogol,ogol:2038788,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0033,2011/12,Liga,,6,2011-09-17,10:00,Sri Lanka Police SC,Defenders FC,0,2,,,,,,,ogol,ogol:2038789,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0034,2011/12,Liga,,6,2011-09-18,10:00,Java Lane SC,Blue Star SC,1,2,,,,,,,ogol,ogol:2038790,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0035,2011/12,Liga,,6,2011-09-18,10:00,Saunders SC,Don Bosco SC (Negombo),1,0,,,,,,,ogol,ogol:2038791,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0036,2011/12,Liga,,6,2011-09-18,10:00,Navy Sea Hawks FC,Blue Eagles SC (Colombo),2,0,,,,,,,ogol,ogol:2038792,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0037,2011/12,Liga,,7,2011-09-24,10:00,Blue Eagles SC (Colombo),Saunders SC,0,0,,,,,,,ogol,ogol:2038793,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0038,2011/12,Liga,,7,2011-09-24,10:00,Don Bosco SC (Negombo),Java Lane SC,1,0,,,,,,,ogol,ogol:2038794,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0039,2011/12,Liga,,7,2011-09-24,10:00,Renown SC (Colombo),New Young's FC,6,0,,,,,,,ogol,ogol:2038795,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0040,2011/12,Liga,,7,2011-09-25,10:00,Defenders FC,Navy Sea Hawks FC,2,1,,,,,,,ogol,ogol:2038796,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0041,2011/12,Liga,,7,2011-09-25,10:00,Blue Star SC,Civil Security SC,7,0,,,,,,,ogol,ogol:2038797,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0042,2011/12,Liga,,7,2011-09-25,10:00,Ratnam SC,Sri Lanka Police SC,1,0,,,,,,,ogol,ogol:2038798,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0043,2011/12,Liga,,8,2011-10-01,10:00,Ratnam SC,Renown SC (Colombo),1,0,,,,,,,ogol,ogol:2038799,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0044,2011/12,Liga,,8,2011-10-01,10:00,Civil Security SC,Don Bosco SC (Negombo),0,1,,,,,,,ogol,ogol:2038800,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0045,2011/12,Liga,,8,2011-10-01,10:00,Sri Lanka Police SC,Navy Sea Hawks FC,2,1,,,,,,,ogol,ogol:2038801,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0046,2011/12,Liga,,8,2011-10-02,10:00,New Young's FC,Blue Star SC,2,0,,,,,,,ogol,ogol:2038802,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0047,2011/12,Liga,,8,2011-10-02,10:00,Java Lane SC,Blue Eagles SC (Colombo),0,0,,,,,,,ogol,ogol:2038803,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0048,2011/12,Liga,,8,2011-10-02,10:00,Saunders SC,Defenders FC,1,1,,,,,,,ogol,ogol:2038804,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0049,2011/12,Liga,,9,2011-10-08,10:00,Navy Sea Hawks FC,Saunders SC,2,0,,,,,,,ogol,ogol:2038805,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0050,2011/12,Liga,,9,2011-10-08,10:00,Don Bosco SC (Negombo),New Young's FC,4,2,,,,,,,ogol,ogol:2038806,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0051,2011/12,Liga,,9,2011-10-08,10:00,Renown SC (Colombo),Sri Lanka Police SC,1,2,,,,,,,ogol,ogol:2038807,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0052,2011/12,Liga,,9,2011-10-09,10:00,Defenders FC,Java Lane SC,1,0,,,,,,,ogol,ogol:2038808,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0053,2011/12,Liga,,9,2011-10-09,10:00,Blue Eagles SC (Colombo),Civil Security SC,2,0,,,,,,,ogol,ogol:2038809,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0054,2011/12,Liga,,9,2011-10-09,10:00,Blue Star SC,Ratnam SC,0,1,,,,,,,ogol,ogol:2038810,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0055,2011/12,Liga,,10,2011-10-15,11:00,Ratnam SC,Don Bosco SC (Negombo),1,1,,,,,,,ogol,ogol:2038811,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0056,2011/12,Liga,,10,2011-10-15,11:00,Civil Security SC,Defenders FC,1,1,,,,,,,ogol,ogol:2038812,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0057,2011/12,Liga,,10,2011-10-15,11:00,Sri Lanka Police SC,Saunders SC,1,1,,,,,,,ogol,ogol:2038813,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0058,2011/12,Liga,,10,2011-10-16,11:00,New Young's FC,Blue Eagles SC (Colombo),4,1,,,,,,,ogol,ogol:2038814,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0059,2011/12,Liga,,10,2011-10-16,11:00,Renown SC (Colombo),Blue Star SC,3,2,,,,,,,ogol,ogol:2038815,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0060,2011/12,Liga,,10,2011-10-16,11:00,Java Lane SC,Navy Sea Hawks FC,0,1,,,,,,,ogol,ogol:2038816,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0061,2011/12,Liga,,11,2011-10-22,12:00,Blue Star SC,Sri Lanka Police SC,0,2,,,,,,,ogol,ogol:2038817,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0062,2011/12,Liga,,11,2011-10-22,12:00,Blue Eagles SC (Colombo),Ratnam SC,1,2,,,,,,,ogol,ogol:2038818,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0063,2011/12,Liga,,11,2011-10-22,12:00,Saunders SC,Java Lane SC,1,1,,,,,,,ogol,ogol:2038819,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0064,2011/12,Liga,,11,2011-10-23,12:00,Defenders FC,New Young's FC,1,0,,,,,,,ogol,ogol:2038821,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0065,2011/12,Liga,,11,2011-10-26,12:00,Don Bosco SC (Negombo),Renown SC (Colombo),0,0,,,,,,,ogol,ogol:2038820,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0066,2011/12,Liga,,11,2011-10-26,12:00,Navy Sea Hawks FC,Civil Security SC,1,1,,,,,,,ogol,ogol:2038822,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0067,2011/12,Liga,,12,2011-12-17,12:00,Sri Lanka Police SC,Java Lane SC,3,1,,,,,,,ogol,ogol:2038823,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0068,2011/12,Liga,,12,2011-12-17,12:00,Navy Sea Hawks FC,New Young's FC,0,1,,,,,,,ogol,ogol:2038824,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0069,2011/12,Liga,,12,2011-12-17,12:00,Defenders FC,Ratnam SC,0,2,,,,,,,ogol,ogol:2038825,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0070,2011/12,Liga,,12,2011-12-17,12:00,Blue Eagles SC (Colombo),Renown SC (Colombo),2,2,,,,,,,ogol,ogol:2038826,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0071,2011/12,Liga,,12,2011-12-18,12:00,Saunders SC,Civil Security SC,0,0,,,,,,,ogol,ogol:2038827,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0072,2011/12,Liga,,12,2011-12-18,12:00,Don Bosco SC (Negombo),Blue Star SC,1,2,,,,,,,ogol,ogol:2038828,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0073,2011/12,Liga,,13,2011-12-21,12:00,Don Bosco SC (Negombo),Sri Lanka Police SC,1,1,,,,,,,ogol,ogol:2038829,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0074,2011/12,Liga,,13,2011-12-21,12:00,Blue Star SC,Blue Eagles SC (Colombo),1,3,,,,,,,ogol,ogol:2038830,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0075,2011/12,Liga,,13,2011-12-21,12:00,Defenders FC,Renown SC (Colombo),0,0,,,,,,,ogol,ogol:2038831,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0076,2011/12,Liga,,13,2011-12-21,12:00,Ratnam SC,Navy Sea Hawks FC,0,0,,,,,,,ogol,ogol:2038832,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0077,2011/12,Liga,,13,2011-12-21,12:00,New Young's FC,Saunders SC,1,1,,,,,,,ogol,ogol:2038833,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0078,2011/12,Liga,,13,2011-12-21,12:00,Civil Security SC,Java Lane SC,3,2,,,,,,,ogol,ogol:2038834,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0079,2011/12,Liga,,14,2011-12-28,12:00,Sri Lanka Police SC,Civil Security SC,2,1,,,,,,,ogol,ogol:2038835,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0080,2011/12,Liga,,14,2011-12-28,12:00,Java Lane SC,New Young's FC,3,1,,,,,,,ogol,ogol:2038836,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0081,2011/12,Liga,,14,2011-12-28,12:00,Saunders SC,Ratnam SC,1,3,,,,,,,ogol,ogol:2038837,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0082,2011/12,Liga,,14,2011-12-28,12:00,Navy Sea Hawks FC,Renown SC (Colombo),0,0,,,,,,,ogol,ogol:2038838,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0083,2011/12,Liga,,14,2011-12-28,12:00,Blue Star SC,Defenders FC,0,1,,,,,,,ogol,ogol:2038839,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0084,2011/12,Liga,,14,2011-12-28,12:00,Blue Eagles SC (Colombo),Don Bosco SC (Negombo),0,0,,,,,,,ogol,ogol:2038840,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0085,2011/12,Liga,,15,2012-01-07,12:00,Don Bosco SC (Negombo),Defenders FC,1,1,,,,,,,ogol,ogol:2038841,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0086,2011/12,Liga,,15,2012-01-07,12:00,Blue Star SC,Navy Sea Hawks FC,0,1,,,,,,,ogol,ogol:2038842,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0087,2011/12,Liga,,15,2012-01-07,12:00,Renown SC (Colombo),Saunders SC,2,0,,,,,,,ogol,ogol:2038843,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0088,2011/12,Liga,,15,2012-01-07,12:00,Ratnam SC,Java Lane SC,2,1,,,,,,,ogol,ogol:2038844,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0089,2011/12,Liga,,15,2012-01-08,12:00,Blue Eagles SC (Colombo),Sri Lanka Police SC,1,1,,,,,,,ogol,ogol:2038845,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0090,2011/12,Liga,,15,2012-01-08,12:00,New Young's FC,Civil Security SC,2,2,,,,,,,ogol,ogol:2038846,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0091,2011/12,Liga,,16,2012-01-14,12:00,Saunders SC,Blue Star SC,0,1,,,,,,,ogol,ogol:2038847,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0092,2011/12,Liga,,16,2012-01-14,12:00,Navy Sea Hawks FC,Don Bosco SC (Negombo),1,0,,,,,,,ogol,ogol:2038848,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0093,2011/12,Liga,,16,2012-01-14,12:00,Defenders FC,Blue Eagles SC (Colombo),3,1,,,,,,,ogol,ogol:2038849,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0094,2011/12,Liga,,16,2012-01-15,12:00,Sri Lanka Police SC,New Young's FC,1,1,,,,,,,ogol,ogol:2038850,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0095,2011/12,Liga,,16,2012-01-15,12:00,Civil Security SC,Ratnam SC,1,3,,,,,,,ogol,ogol:2038851,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0096,2011/12,Liga,,16,2012-01-15,12:00,Java Lane SC,Renown SC (Colombo),1,1,,,,,,,ogol,ogol:2038852,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0097,2011/12,Liga,,17,2012-01-21,12:00,Defenders FC,Sri Lanka Police SC,0,0,,,,,,,ogol,ogol:2038853,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0098,2011/12,Liga,,17,2012-01-21,12:00,Blue Eagles SC (Colombo),Navy Sea Hawks FC,0,1,,,,,,,ogol,ogol:2038854,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0099,2011/12,Liga,,17,2012-01-21,12:00,Blue Star SC,Java Lane SC,1,1,,,,,,,ogol,ogol:2038855,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0100,2011/12,Liga,,17,2012-01-21,12:00,Renown SC (Colombo),Civil Security SC,3,0,,,,,,,ogol,ogol:2038856,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0101,2011/12,Liga,,17,2012-01-22,12:00,Don Bosco SC (Negombo),Saunders SC,2,0,,,,,,,ogol,ogol:2038857,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0102,2011/12,Liga,,17,2012-01-22,12:00,Ratnam SC,New Young's FC,2,1,,,,,,,ogol,ogol:2038858,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0103,2011/12,Liga,,18,2012-01-28,12:00,Saunders SC,Blue Eagles SC (Colombo),0,0,,,,,,,ogol,ogol:2038859,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0104,2011/12,Liga,,18,2012-01-28,12:00,Navy Sea Hawks FC,Defenders FC,0,0,,,,,,,ogol,ogol:2038860,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0105,2011/12,Liga,,18,2012-01-29,12:00,Sri Lanka Police SC,Ratnam SC,3,0,,,,,,,ogol,ogol:2038861,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0106,2011/12,Liga,,18,2012-01-29,12:00,New Young's FC,Renown SC (Colombo),3,0,,,,,,,ogol,ogol:2038862,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0107,2011/12,Liga,,18,2012-01-29,12:00,Civil Security SC,Blue Star SC,5,2,,,,,,,ogol,ogol:2038863,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0108,2011/12,Liga,,18,2012-01-29,12:00,Java Lane SC,Don Bosco SC (Negombo),1,2,,,,,,,ogol,ogol:2038864,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0109,2011/12,Liga,,19,2012-02-04,12:00,Navy Sea Hawks FC,Sri Lanka Police SC,1,0,,,,,,,ogol,ogol:2038865,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0110,2011/12,Liga,,19,2012-02-04,12:00,Don Bosco SC (Negombo),Civil Security SC,0,0,,,,,,,ogol,ogol:2038866,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0111,2011/12,Liga,,19,2012-02-04,12:00,Renown SC (Colombo),Ratnam SC,0,4,,,,,,,ogol,ogol:2038867,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0112,2011/12,Liga,,19,2012-02-05,12:00,Defenders FC,Saunders SC,3,1,,,,,,,ogol,ogol:2038868,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0113,2011/12,Liga,,19,2012-02-05,12:00,Blue Eagles SC (Colombo),Java Lane SC,2,0,,,,,,,ogol,ogol:2038869,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0114,2011/12,Liga,,19,2012-02-05,12:00,Blue Star SC,New Young's FC,1,0,,,,,,,ogol,ogol:2038870,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0115,2011/12,Liga,,20,2012-02-11,12:00,Sri Lanka Police SC,Renown SC (Colombo),1,1,,,,,,,ogol,ogol:2038871,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0116,2011/12,Liga,,20,2012-02-11,12:00,Ratnam SC,Blue Star SC,2,1,,,,,,,ogol,ogol:2038872,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0117,2011/12,Liga,,20,2012-02-11,12:00,Saunders SC,Navy Sea Hawks FC,0,2,,,,,,,ogol,ogol:2038873,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0118,2011/12,Liga,,20,2012-02-12,12:00,New Young's FC,Don Bosco SC (Negombo),0,1,,,,,,,ogol,ogol:2038874,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0119,2011/12,Liga,,20,2012-02-12,12:00,Civil Security SC,Blue Eagles SC (Colombo),2,2,,,,,,,ogol,ogol:2038875,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0120,2011/12,Liga,,20,2012-02-12,12:00,Java Lane SC,Defenders FC,0,0,,,,,,,ogol,ogol:2038876,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0121,2011/12,Liga,,21,2012-02-18,12:00,Defenders FC,Civil Security SC,6,0,,,,,,,ogol,ogol:2038877,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0122,2011/12,Liga,,21,2012-02-18,12:00,Blue Eagles SC (Colombo),New Young's FC,1,0,,,,,,,ogol,ogol:2038878,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0123,2011/12,Liga,,21,2012-02-18,12:00,Don Bosco SC (Negombo),Ratnam SC,4,3,,,,,,,ogol,ogol:2038879,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0124,2011/12,Liga,,21,2012-02-18,12:00,Blue Star SC,Renown SC (Colombo),0,2,,,,,,,ogol,ogol:2038880,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0125,2011/12,Liga,,21,2012-02-19,11:00,Saunders SC,Sri Lanka Police SC,0,1,,,,,,,ogol,ogol:2038881,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0126,2011/12,Liga,,21,2012-02-19,11:00,Navy Sea Hawks FC,Java Lane SC,3,1,,,,,,,ogol,ogol:2038882,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0127,2011/12,Liga,,22,2012-02-25,11:00,Ratnam SC,Blue Eagles SC (Colombo),3,0,,,,,,,ogol,ogol:2038883,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0128,2011/12,Liga,,22,2012-02-25,11:00,Civil Security SC,Navy Sea Hawks FC,1,2,,,,,,,ogol,ogol:2038884,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0129,2011/12,Liga,,22,2012-02-26,11:00,Sri Lanka Police SC,Blue Star SC,0,1,,,,,,,ogol,ogol:2038885,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0130,2011/12,Liga,,22,2012-02-26,11:00,Renown SC (Colombo),Don Bosco SC (Negombo),1,2,,,,,,,ogol,ogol:2038886,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0131,2011/12,Liga,,22,2012-02-26,11:00,New Young's FC,Defenders FC,3,3,,,,,,,ogol,ogol:2038887,,jogo do ogol (a RSSSF só tem a tabela)
-201112-0132,2011/12,Liga,,22,2012-02-26,11:00,Java Lane SC,Saunders SC,0,0,,,,,,,ogol,ogol:2038888,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0001,2011/12,Liga,,1,2011-08-13,,Ratnam SC,Defenders FC,0,1,,,,,,,ogol,ogol:2038757,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0002,2011/12,Liga,,1,2011-08-14,,Renown SC (Colombo),Blue Eagles SC (Colombo),0,2,,,,,,,ogol,ogol:2038758,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0003,2011/12,Liga,,1,2011-08-14,,New Young's FC,Navy Sea Hawks FC,1,6,,,,,,,ogol,ogol:2038759,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0004,2011/12,Liga,,1,2011-08-14,,Civil Security SC,Saunders SC,0,3,,,,,,,ogol,ogol:2038760,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0005,2011/12,Liga,,1,2011-08-14,,Java Lane SC,Sri Lanka Police SC,0,0,,,,,,,ogol,ogol:2038761,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0006,2011/12,Liga,,1,2011-08-17,,Blue Star SC,Don Bosco SC (Negombo),1,0,,,,,,,ogol,ogol:2038762,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0007,2011/12,Liga,,2,2011-08-20,,Saunders SC,New Young's FC,1,1,,,,,,,ogol,ogol:2038763,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0008,2011/12,Liga,,2,2011-08-20,,Sri Lanka Police SC,Don Bosco SC (Negombo),0,3,,,,,,,ogol,ogol:2038764,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0009,2011/12,Liga,,2,2011-08-21,,Java Lane SC,Civil Security SC,0,0,,,,,,,ogol,ogol:2038765,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0010,2011/12,Liga,,2,2011-08-21,,Navy Sea Hawks FC,Ratnam SC,0,1,,,,,,,ogol,ogol:2038766,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0011,2011/12,Liga,,2,2011-08-21,,Renown SC (Colombo),Defenders FC,2,0,,,,,,,ogol,ogol:2038767,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0012,2011/12,Liga,,2,2011-08-21,,Blue Eagles SC (Colombo),Blue Star SC,1,0,,,,,,,ogol,ogol:2038768,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0013,2011/12,Liga,,3,2011-08-27,,Civil Security SC,Sri Lanka Police SC,1,0,,,,,,,ogol,ogol:2038773,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0014,2011/12,Liga,,3,2011-08-28,,New Young's FC,Java Lane SC,1,1,,,,,,,ogol,ogol:2038769,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0015,2011/12,Liga,,3,2011-08-28,,Don Bosco SC (Negombo),Blue Eagles SC (Colombo),1,1,,,,,,,ogol,ogol:2038770,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0016,2011/12,Liga,,3,2011-08-28,,Defenders FC,Blue Star SC,3,1,,,,,,,ogol,ogol:2038771,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0017,2011/12,Liga,,3,2011-09-03,,Ratnam SC,Saunders SC,0,3,,,,,,,ogol,ogol:2038772,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0018,2011/12,Liga,,3,2011-09-03,,Renown SC (Colombo),Navy Sea Hawks FC,0,0,,,,,,,ogol,ogol:2038774,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0019,2011/12,Liga,,4,2011-09-04,,Civil Security SC,New Young's FC,0,0,,,,,,,ogol,ogol:2038775,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0020,2011/12,Liga,,4,2011-09-04,,Java Lane SC,Ratnam SC,2,1,,,,,,,ogol,ogol:2038776,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0021,2011/12,Liga,,4,2011-09-04,,Defenders FC,Don Bosco SC (Negombo),1,0,,,,,,,ogol,ogol:2038777,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0022,2011/12,Liga,,4,2011-09-04,,Sri Lanka Police SC,Blue Eagles SC (Colombo),1,1,,,,,,,ogol,ogol:2038778,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0023,2011/12,Liga,,4,2011-09-07,,Navy Sea Hawks FC,Blue Star SC,3,0,,,,,,,ogol,ogol:2038780,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0024,2011/12,Liga,,4,2011-09-14,,Saunders SC,Renown SC (Colombo),4,0,,,,,,,ogol,ogol:2038779,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0025,2011/12,Liga,,5,2011-09-10,,Blue Eagles SC (Colombo),Defenders FC,1,1,,,,,,,ogol,ogol:2038781,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0026,2011/12,Liga,,5,2011-09-10,,Blue Star SC,Saunders SC,0,0,,,,,,,ogol,ogol:2038782,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0027,2011/12,Liga,,5,2011-09-10,,Ratnam SC,Civil Security SC,2,0,,,,,,,ogol,ogol:2038783,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0028,2011/12,Liga,,5,2011-09-11,,Don Bosco SC (Negombo),Navy Sea Hawks FC,2,1,,,,,,,ogol,ogol:2038784,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0029,2011/12,Liga,,5,2011-09-11,,Renown SC (Colombo),Java Lane SC,1,0,,,,,,,ogol,ogol:2038785,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0030,2011/12,Liga,,5,2011-09-11,,New Young's FC,Sri Lanka Police SC,2,2,,,,,,,ogol,ogol:2038786,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0031,2011/12,Liga,,6,2011-09-17,,New Young's FC,Ratnam SC,0,3,,,,,,,ogol,ogol:2038787,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0032,2011/12,Liga,,6,2011-09-17,,Civil Security SC,Renown SC (Colombo),1,3,,,,,,,ogol,ogol:2038788,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0033,2011/12,Liga,,6,2011-09-17,,Sri Lanka Police SC,Defenders FC,0,2,,,,,,,ogol,ogol:2038789,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0034,2011/12,Liga,,6,2011-09-18,,Java Lane SC,Blue Star SC,1,2,,,,,,,ogol,ogol:2038790,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0035,2011/12,Liga,,6,2011-09-18,,Saunders SC,Don Bosco SC (Negombo),1,0,,,,,,,ogol,ogol:2038791,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0036,2011/12,Liga,,6,2011-09-18,,Navy Sea Hawks FC,Blue Eagles SC (Colombo),2,0,,,,,,,ogol,ogol:2038792,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0037,2011/12,Liga,,7,2011-09-24,,Blue Eagles SC (Colombo),Saunders SC,0,0,,,,,,,ogol,ogol:2038793,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0038,2011/12,Liga,,7,2011-09-24,,Don Bosco SC (Negombo),Java Lane SC,1,0,,,,,,,ogol,ogol:2038794,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0039,2011/12,Liga,,7,2011-09-24,,Renown SC (Colombo),New Young's FC,6,0,,,,,,,ogol,ogol:2038795,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0040,2011/12,Liga,,7,2011-09-25,,Defenders FC,Navy Sea Hawks FC,2,1,,,,,,,ogol,ogol:2038796,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0041,2011/12,Liga,,7,2011-09-25,,Blue Star SC,Civil Security SC,7,0,,,,,,,ogol,ogol:2038797,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0042,2011/12,Liga,,7,2011-09-25,,Ratnam SC,Sri Lanka Police SC,1,0,,,,,,,ogol,ogol:2038798,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0043,2011/12,Liga,,8,2011-10-01,,Ratnam SC,Renown SC (Colombo),1,0,,,,,,,ogol,ogol:2038799,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0044,2011/12,Liga,,8,2011-10-01,,Civil Security SC,Don Bosco SC (Negombo),0,1,,,,,,,ogol,ogol:2038800,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0045,2011/12,Liga,,8,2011-10-01,,Sri Lanka Police SC,Navy Sea Hawks FC,2,1,,,,,,,ogol,ogol:2038801,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0046,2011/12,Liga,,8,2011-10-02,,New Young's FC,Blue Star SC,2,0,,,,,,,ogol,ogol:2038802,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0047,2011/12,Liga,,8,2011-10-02,,Java Lane SC,Blue Eagles SC (Colombo),0,0,,,,,,,ogol,ogol:2038803,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0048,2011/12,Liga,,8,2011-10-02,,Saunders SC,Defenders FC,1,1,,,,,,,ogol,ogol:2038804,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0049,2011/12,Liga,,9,2011-10-08,,Navy Sea Hawks FC,Saunders SC,2,0,,,,,,,ogol,ogol:2038805,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0050,2011/12,Liga,,9,2011-10-08,,Don Bosco SC (Negombo),New Young's FC,4,2,,,,,,,ogol,ogol:2038806,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0051,2011/12,Liga,,9,2011-10-08,,Renown SC (Colombo),Sri Lanka Police SC,1,2,,,,,,,ogol,ogol:2038807,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0052,2011/12,Liga,,9,2011-10-09,,Defenders FC,Java Lane SC,1,0,,,,,,,ogol,ogol:2038808,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0053,2011/12,Liga,,9,2011-10-09,,Blue Eagles SC (Colombo),Civil Security SC,2,0,,,,,,,ogol,ogol:2038809,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0054,2011/12,Liga,,9,2011-10-09,,Blue Star SC,Ratnam SC,0,1,,,,,,,ogol,ogol:2038810,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0055,2011/12,Liga,,10,2011-10-15,,Ratnam SC,Don Bosco SC (Negombo),1,1,,,,,,,ogol,ogol:2038811,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0056,2011/12,Liga,,10,2011-10-15,,Civil Security SC,Defenders FC,1,1,,,,,,,ogol,ogol:2038812,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0057,2011/12,Liga,,10,2011-10-15,,Sri Lanka Police SC,Saunders SC,1,1,,,,,,,ogol,ogol:2038813,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0058,2011/12,Liga,,10,2011-10-16,,New Young's FC,Blue Eagles SC (Colombo),4,1,,,,,,,ogol,ogol:2038814,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0059,2011/12,Liga,,10,2011-10-16,,Renown SC (Colombo),Blue Star SC,3,2,,,,,,,ogol,ogol:2038815,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0060,2011/12,Liga,,10,2011-10-16,,Java Lane SC,Navy Sea Hawks FC,0,1,,,,,,,ogol,ogol:2038816,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0061,2011/12,Liga,,11,2011-10-22,,Blue Star SC,Sri Lanka Police SC,0,2,,,,,,,ogol,ogol:2038817,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0062,2011/12,Liga,,11,2011-10-22,,Blue Eagles SC (Colombo),Ratnam SC,1,2,,,,,,,ogol,ogol:2038818,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0063,2011/12,Liga,,11,2011-10-22,,Saunders SC,Java Lane SC,1,1,,,,,,,ogol,ogol:2038819,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0064,2011/12,Liga,,11,2011-10-23,,Defenders FC,New Young's FC,1,0,,,,,,,ogol,ogol:2038821,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0065,2011/12,Liga,,11,2011-10-26,,Don Bosco SC (Negombo),Renown SC (Colombo),0,0,,,,,,,ogol,ogol:2038820,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0066,2011/12,Liga,,11,2011-10-26,,Navy Sea Hawks FC,Civil Security SC,1,1,,,,,,,ogol,ogol:2038822,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0067,2011/12,Liga,,12,2011-12-17,,Sri Lanka Police SC,Java Lane SC,3,1,,,,,,,ogol,ogol:2038823,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0068,2011/12,Liga,,12,2011-12-17,,Navy Sea Hawks FC,New Young's FC,0,1,,,,,,,ogol,ogol:2038824,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0069,2011/12,Liga,,12,2011-12-17,,Defenders FC,Ratnam SC,0,2,,,,,,,ogol,ogol:2038825,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0070,2011/12,Liga,,12,2011-12-17,,Blue Eagles SC (Colombo),Renown SC (Colombo),2,2,,,,,,,ogol,ogol:2038826,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0071,2011/12,Liga,,12,2011-12-18,,Saunders SC,Civil Security SC,0,0,,,,,,,ogol,ogol:2038827,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0072,2011/12,Liga,,12,2011-12-18,,Don Bosco SC (Negombo),Blue Star SC,1,2,,,,,,,ogol,ogol:2038828,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0073,2011/12,Liga,,13,2011-12-21,,Don Bosco SC (Negombo),Sri Lanka Police SC,1,1,,,,,,,ogol,ogol:2038829,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0074,2011/12,Liga,,13,2011-12-21,,Blue Star SC,Blue Eagles SC (Colombo),1,3,,,,,,,ogol,ogol:2038830,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0075,2011/12,Liga,,13,2011-12-21,,Defenders FC,Renown SC (Colombo),0,0,,,,,,,ogol,ogol:2038831,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0076,2011/12,Liga,,13,2011-12-21,,Ratnam SC,Navy Sea Hawks FC,0,0,,,,,,,ogol,ogol:2038832,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0077,2011/12,Liga,,13,2011-12-21,,New Young's FC,Saunders SC,1,1,,,,,,,ogol,ogol:2038833,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0078,2011/12,Liga,,13,2011-12-21,,Civil Security SC,Java Lane SC,3,2,,,,,,,ogol,ogol:2038834,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0079,2011/12,Liga,,14,2011-12-28,,Sri Lanka Police SC,Civil Security SC,2,1,,,,,,,ogol,ogol:2038835,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0080,2011/12,Liga,,14,2011-12-28,,Java Lane SC,New Young's FC,3,1,,,,,,,ogol,ogol:2038836,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0081,2011/12,Liga,,14,2011-12-28,,Saunders SC,Ratnam SC,1,3,,,,,,,ogol,ogol:2038837,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0082,2011/12,Liga,,14,2011-12-28,,Navy Sea Hawks FC,Renown SC (Colombo),0,0,,,,,,,ogol,ogol:2038838,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0083,2011/12,Liga,,14,2011-12-28,,Blue Star SC,Defenders FC,0,1,,,,,,,ogol,ogol:2038839,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0084,2011/12,Liga,,14,2011-12-28,,Blue Eagles SC (Colombo),Don Bosco SC (Negombo),0,0,,,,,,,ogol,ogol:2038840,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0085,2011/12,Liga,,15,2012-01-07,,Don Bosco SC (Negombo),Defenders FC,1,1,,,,,,,ogol,ogol:2038841,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0086,2011/12,Liga,,15,2012-01-07,,Blue Star SC,Navy Sea Hawks FC,0,1,,,,,,,ogol,ogol:2038842,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0087,2011/12,Liga,,15,2012-01-07,,Renown SC (Colombo),Saunders SC,2,0,,,,,,,ogol,ogol:2038843,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0088,2011/12,Liga,,15,2012-01-07,,Ratnam SC,Java Lane SC,2,1,,,,,,,ogol,ogol:2038844,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0089,2011/12,Liga,,15,2012-01-08,,Blue Eagles SC (Colombo),Sri Lanka Police SC,1,1,,,,,,,ogol,ogol:2038845,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0090,2011/12,Liga,,15,2012-01-08,,New Young's FC,Civil Security SC,2,2,,,,,,,ogol,ogol:2038846,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0091,2011/12,Liga,,16,2012-01-14,,Saunders SC,Blue Star SC,0,1,,,,,,,ogol,ogol:2038847,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0092,2011/12,Liga,,16,2012-01-14,,Navy Sea Hawks FC,Don Bosco SC (Negombo),1,0,,,,,,,ogol,ogol:2038848,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0093,2011/12,Liga,,16,2012-01-14,,Defenders FC,Blue Eagles SC (Colombo),3,1,,,,,,,ogol,ogol:2038849,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0094,2011/12,Liga,,16,2012-01-15,,Sri Lanka Police SC,New Young's FC,1,1,,,,,,,ogol,ogol:2038850,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0095,2011/12,Liga,,16,2012-01-15,,Civil Security SC,Ratnam SC,1,3,,,,,,,ogol,ogol:2038851,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0096,2011/12,Liga,,16,2012-01-15,,Java Lane SC,Renown SC (Colombo),1,1,,,,,,,ogol,ogol:2038852,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0097,2011/12,Liga,,17,2012-01-21,,Defenders FC,Sri Lanka Police SC,0,0,,,,,,,ogol,ogol:2038853,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0098,2011/12,Liga,,17,2012-01-21,,Blue Eagles SC (Colombo),Navy Sea Hawks FC,0,1,,,,,,,ogol,ogol:2038854,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0099,2011/12,Liga,,17,2012-01-21,,Blue Star SC,Java Lane SC,1,1,,,,,,,ogol,ogol:2038855,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0100,2011/12,Liga,,17,2012-01-21,,Renown SC (Colombo),Civil Security SC,3,0,,,,,,,ogol,ogol:2038856,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0101,2011/12,Liga,,17,2012-01-22,,Don Bosco SC (Negombo),Saunders SC,2,0,,,,,,,ogol,ogol:2038857,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0102,2011/12,Liga,,17,2012-01-22,,Ratnam SC,New Young's FC,2,1,,,,,,,ogol,ogol:2038858,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0103,2011/12,Liga,,18,2012-01-28,,Saunders SC,Blue Eagles SC (Colombo),0,0,,,,,,,ogol,ogol:2038859,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0104,2011/12,Liga,,18,2012-01-28,,Navy Sea Hawks FC,Defenders FC,0,0,,,,,,,ogol,ogol:2038860,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0105,2011/12,Liga,,18,2012-01-29,,Sri Lanka Police SC,Ratnam SC,3,0,,,,,,,ogol,ogol:2038861,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0106,2011/12,Liga,,18,2012-01-29,,New Young's FC,Renown SC (Colombo),3,0,,,,,,,ogol,ogol:2038862,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0107,2011/12,Liga,,18,2012-01-29,,Civil Security SC,Blue Star SC,5,2,,,,,,,ogol,ogol:2038863,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0108,2011/12,Liga,,18,2012-01-29,,Java Lane SC,Don Bosco SC (Negombo),1,2,,,,,,,ogol,ogol:2038864,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0109,2011/12,Liga,,19,2012-02-04,,Navy Sea Hawks FC,Sri Lanka Police SC,1,0,,,,,,,ogol,ogol:2038865,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0110,2011/12,Liga,,19,2012-02-04,,Don Bosco SC (Negombo),Civil Security SC,0,0,,,,,,,ogol,ogol:2038866,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0111,2011/12,Liga,,19,2012-02-04,,Renown SC (Colombo),Ratnam SC,0,4,,,,,,,ogol,ogol:2038867,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0112,2011/12,Liga,,19,2012-02-05,,Defenders FC,Saunders SC,3,1,,,,,,,ogol,ogol:2038868,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0113,2011/12,Liga,,19,2012-02-05,,Blue Eagles SC (Colombo),Java Lane SC,2,0,,,,,,,ogol,ogol:2038869,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0114,2011/12,Liga,,19,2012-02-05,,Blue Star SC,New Young's FC,1,0,,,,,,,ogol,ogol:2038870,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0115,2011/12,Liga,,20,2012-02-11,,Sri Lanka Police SC,Renown SC (Colombo),1,1,,,,,,,ogol,ogol:2038871,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0116,2011/12,Liga,,20,2012-02-11,,Ratnam SC,Blue Star SC,2,1,,,,,,,ogol,ogol:2038872,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0117,2011/12,Liga,,20,2012-02-11,,Saunders SC,Navy Sea Hawks FC,0,2,,,,,,,ogol,ogol:2038873,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0118,2011/12,Liga,,20,2012-02-12,,New Young's FC,Don Bosco SC (Negombo),0,1,,,,,,,ogol,ogol:2038874,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0119,2011/12,Liga,,20,2012-02-12,,Civil Security SC,Blue Eagles SC (Colombo),2,2,,,,,,,ogol,ogol:2038875,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0120,2011/12,Liga,,20,2012-02-12,,Java Lane SC,Defenders FC,0,0,,,,,,,ogol,ogol:2038876,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0121,2011/12,Liga,,21,2012-02-18,,Defenders FC,Civil Security SC,6,0,,,,,,,ogol,ogol:2038877,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0122,2011/12,Liga,,21,2012-02-18,,Blue Eagles SC (Colombo),New Young's FC,1,0,,,,,,,ogol,ogol:2038878,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0123,2011/12,Liga,,21,2012-02-18,,Don Bosco SC (Negombo),Ratnam SC,4,3,,,,,,,ogol,ogol:2038879,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0124,2011/12,Liga,,21,2012-02-18,,Blue Star SC,Renown SC (Colombo),0,2,,,,,,,ogol,ogol:2038880,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0125,2011/12,Liga,,21,2012-02-19,,Saunders SC,Sri Lanka Police SC,0,1,,,,,,,ogol,ogol:2038881,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0126,2011/12,Liga,,21,2012-02-19,,Navy Sea Hawks FC,Java Lane SC,3,1,,,,,,,ogol,ogol:2038882,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0127,2011/12,Liga,,22,2012-02-25,,Ratnam SC,Blue Eagles SC (Colombo),3,0,,,,,,,ogol,ogol:2038883,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0128,2011/12,Liga,,22,2012-02-25,,Civil Security SC,Navy Sea Hawks FC,1,2,,,,,,,ogol,ogol:2038884,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0129,2011/12,Liga,,22,2012-02-26,,Sri Lanka Police SC,Blue Star SC,0,1,,,,,,,ogol,ogol:2038885,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0130,2011/12,Liga,,22,2012-02-26,,Renown SC (Colombo),Don Bosco SC (Negombo),1,2,,,,,,,ogol,ogol:2038886,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0131,2011/12,Liga,,22,2012-02-26,,New Young's FC,Defenders FC,3,3,,,,,,,ogol,ogol:2038887,,jogo do ogol (a RSSSF só tem a tabela)
+201112-0132,2011/12,Liga,,22,2012-02-26,,Java Lane SC,Saunders SC,0,0,,,,,,,ogol,ogol:2038888,,jogo do ogol (a RSSSF só tem a tabela)
 2013-0001,2013,Primeira fase,Grupo A,1,2013-05-04,,Ratnam SC,Saunders SC,0,0,,,,,,,RSSSF,srilanka2013,,
 2013-0002,2013,Primeira fase,Grupo A,1,2013-05-05,,Negombo Youth SC,Matara City SC,1,1,,,,,,,RSSSF,srilanka2013,,
 2013-0003,2013,Primeira fase,Grupo A,1,2013-05-05,,Java Lane SC,Blue Eagles SC (Colombo),1,0,,,,,,,RSSSF,srilanka2013,,
@@ -2106,48 +2106,48 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201819-0134,2018/19,Liga,,17,2019-02-17,,Pelicans SC,Red Star FC (Ratmalana),2,1,,,,,,,RSSSF,srilanka2019,,
 201819-0135,2018/19,Liga,,17,2019-02-17,,Saunders SC,Upcountry Lions SC,1,3,,,,,,,RSSSF,srilanka2019,,
 201819-0136,2018/19,Liga,,17,2019-02-17,,Negombo Youth SC,Solid SC,2,8,,,,,,,RSSSF,srilanka2019,,
-2021-0001,2021,Liga,,1,2021-04-19,08:00,Colombo FC,New Young's FC,4,0,,,,,,,RSSSF,srilanka2022,,
-2021-0002,2021,Liga,,1,2021-04-19,11:00,Blue Star SC,Red Star FC (Ratmalana),2,4,,,,,,,RSSSF,srilanka2022,,
-2021-0003,2021,Liga,,1,2021-04-20,08:00,Renown SC (Colombo),Defenders FC,0,0,,,,,,,RSSSF,srilanka2022,,
-2021-0004,2021,Liga,,1,2021-04-21,08:30,Blue Eagles SC (Colombo),Navy Sea Hawks FC,0,1,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""second half"""
-2021-0005,2021,Liga,,1,2021-04-21,11:00,Ratnam SC,Upcountry Lions SC,1,1,,,,,,,RSSSF,srilanka2022,,
-2021-0006,2021,Liga,,2,2021-04-23,11:00,Blue Star SC,Colombo FC,1,0,,,,,,,RSSSF,srilanka2022,,
-2021-0007,2021,Liga,,2,2021-04-24,08:00,Defenders FC,Blue Eagles SC (Colombo),0,0,,,,,,,RSSSF,srilanka2022,,
-2021-0008,2021,Liga,,2,2021-04-24,11:00,Renown SC (Colombo),Navy Sea Hawks FC,0,2,,,,,,,RSSSF,srilanka2022,,
-2021-0009,2021,Liga,,2,2021-04-25,08:00,Red Star FC (Ratmalana),Ratnam SC,0,0,,,,,,,RSSSF,srilanka2022,,
-2021-0010,2021,Liga,,2,2021-04-25,11:00,New Young's FC,Upcountry Lions SC,1,4,,,,,,,RSSSF,srilanka2022,,
-2021-0011,2021,Liga,,3,2021-04-30,11:00,Navy Sea Hawks FC,New Young's FC,5,0,,,,,,,RSSSF,srilanka2022,,
-2021-0012,2021,Liga,,3,2021-05-01,08:00,Ratnam SC,Blue Star SC,0,3,,,,,,,RSSSF,srilanka2022,,
-2021-0013,2021,Liga,,3,2021-05-01,11:00,Blue Eagles SC (Colombo),Red Star FC (Ratmalana),0,6,,,,,,,RSSSF,srilanka2022,,
-2021-0014,2021,Liga,,3,2021-05-02,11:00,Colombo FC,Renown SC (Colombo),2,1,,,,,,,RSSSF,srilanka2022,,
-2021-0015,2021,Liga,,3,2021-11-29,07:00,Upcountry Lions SC,Defenders FC,2,0,,,,,,,RSSSF,srilanka2022,,
-2021-0016,2021,Liga,,4,2021-12-05,07:00,Colombo FC,Red Star FC (Ratmalana),2,2,,,,,,,RSSSF,srilanka2022,,
-2021-0017,2021,Liga,,4,2021-12-06,07:00,Renown SC (Colombo),Blue Star SC,0,0,,,,,,,RSSSF,srilanka2022,,
+2021-0001,2021,Liga,,1,2021-04-19,,Colombo FC,New Young's FC,4,0,,,,,,,RSSSF,srilanka2022,,
+2021-0002,2021,Liga,,1,2021-04-19,,Blue Star SC,Red Star FC (Ratmalana),2,4,,,,,,,RSSSF,srilanka2022,,
+2021-0003,2021,Liga,,1,2021-04-20,,Renown SC (Colombo),Defenders FC,0,0,,,,,,,RSSSF,srilanka2022,,
+2021-0004,2021,Liga,,1,2021-04-21,,Blue Eagles SC (Colombo),Navy Sea Hawks FC,0,1,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""second half"""
+2021-0005,2021,Liga,,1,2021-04-21,,Ratnam SC,Upcountry Lions SC,1,1,,,,,,,RSSSF,srilanka2022,,
+2021-0006,2021,Liga,,2,2021-04-23,,Blue Star SC,Colombo FC,1,0,,,,,,,RSSSF,srilanka2022,,
+2021-0007,2021,Liga,,2,2021-04-24,,Defenders FC,Blue Eagles SC (Colombo),0,0,,,,,,,RSSSF,srilanka2022,,
+2021-0008,2021,Liga,,2,2021-04-24,,Renown SC (Colombo),Navy Sea Hawks FC,0,2,,,,,,,RSSSF,srilanka2022,,
+2021-0009,2021,Liga,,2,2021-04-25,,Red Star FC (Ratmalana),Ratnam SC,0,0,,,,,,,RSSSF,srilanka2022,,
+2021-0010,2021,Liga,,2,2021-04-25,,New Young's FC,Upcountry Lions SC,1,4,,,,,,,RSSSF,srilanka2022,,
+2021-0011,2021,Liga,,3,2021-04-30,,Navy Sea Hawks FC,New Young's FC,5,0,,,,,,,RSSSF,srilanka2022,,
+2021-0012,2021,Liga,,3,2021-05-01,,Ratnam SC,Blue Star SC,0,3,,,,,,,RSSSF,srilanka2022,,
+2021-0013,2021,Liga,,3,2021-05-01,,Blue Eagles SC (Colombo),Red Star FC (Ratmalana),0,6,,,,,,,RSSSF,srilanka2022,,
+2021-0014,2021,Liga,,3,2021-05-02,,Colombo FC,Renown SC (Colombo),2,1,,,,,,,RSSSF,srilanka2022,,
+2021-0015,2021,Liga,,3,2021-11-29,,Upcountry Lions SC,Defenders FC,2,0,,,,,,,RSSSF,srilanka2022,,
+2021-0016,2021,Liga,,4,2021-12-05,,Colombo FC,Red Star FC (Ratmalana),2,2,,,,,,,RSSSF,srilanka2022,,
+2021-0017,2021,Liga,,4,2021-12-06,,Renown SC (Colombo),Blue Star SC,0,0,,,,,,,RSSSF,srilanka2022,,
 2021-0018,2021,Liga,,4,2021-12-06,,Navy Sea Hawks FC,Upcountry Lions SC,0,3,,,awd,,,,RSSSF,srilanka2022,,"jogo dado (RSSSF: ""awarded 0-3; originally 1-0""); decidido fora de campo: placar dado; 1-0 em campo"
-2021-0019,2021,Liga,,4,2021-12-07,07:00,Ratnam SC,Defenders FC,1,2,,,,,,,RSSSF,srilanka2022,,
-2021-0020,2021,Liga,,4,2021-12-07,11:00,Blue Eagles SC (Colombo),New Young's FC,1,2,,,,,,,RSSSF,srilanka2022,,
-2021-0021,2021,Liga,,5,2021-12-10,07:00,Blue Eagles SC (Colombo),Renown SC (Colombo),0,1,,,,,,,RSSSF,srilanka2022,,
-2021-0022,2021,Liga,,5,2021-12-11,07:00,Navy Sea Hawks FC,Defenders FC,2,2,,,,,,,RSSSF,srilanka2022,,
-2021-0023,2021,Liga,,5,2021-12-11,11:00,Ratnam SC,Colombo FC,1,4,,,,,,,RSSSF,srilanka2022,,
-2021-0024,2021,Liga,,5,2021-12-12,07:00,New Young's FC,Red Star FC (Ratmalana),4,4,,,,,,,RSSSF,srilanka2022,,
-2021-0025,2021,Liga,,5,2021-12-12,11:00,Upcountry Lions SC,Blue Star SC,1,2,,,,,,,RSSSF,srilanka2022,,
-2021-0026,2021,Liga,,6,2021-12-15,11:00,Defenders FC,Colombo FC,1,3,,,,,,,RSSSF,srilanka2022,,
-2021-0027,2021,Liga,,6,2021-12-16,08:00,New Young's FC,Ratnam SC,3,1,,,,,,,RSSSF,srilanka2022,,
-2021-0028,2021,Liga,,6,2021-12-16,11:00,Blue Star SC,Navy Sea Hawks FC,3,0,,,,,,,RSSSF,srilanka2022,,
-2021-0029,2021,Liga,,6,2021-12-17,08:00,Red Star FC (Ratmalana),Renown SC (Colombo),1,3,,,,,,,RSSSF,srilanka2022,,
-2021-0030,2021,Liga,,6,2021-12-17,11:00,Upcountry Lions SC,Blue Eagles SC (Colombo),1,0,,,,,,,RSSSF,srilanka2022,,
-2021-0031,2021,Liga,,7,2021-12-28,11:00,Navy Sea Hawks FC,Red Star FC (Ratmalana),2,1,,,,,,,RSSSF,srilanka2022,,
-2021-0032,2021,Liga,,7,2021-12-29,08:00,Upcountry Lions SC,Colombo FC,2,3,,,,,,,RSSSF,srilanka2022,,
-2021-0033,2021,Liga,,7,2021-12-29,11:00,New Young's FC,Renown SC (Colombo),1,2,,,,,,,RSSSF,srilanka2022,,
-2021-0034,2021,Liga,,7,2021-12-30,08:00,Defenders FC,Blue Star SC,1,3,,,,,,,RSSSF,srilanka2022,,
-2021-0035,2021,Liga,,7,2021-12-30,11:00,Blue Eagles SC (Colombo),Ratnam SC,0,0,,,,,,,RSSSF,srilanka2022,,
-2021-0036,2021,Liga,,8,2022-01-06,11:00,Red Star FC (Ratmalana),Defenders FC,0,0,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""Sugathadasa Stadium"""
-2021-0037,2021,Liga,,8,2022-01-07,08:00,Ratnam SC,Navy Sea Hawks FC,0,1,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""Racecourse Stadium"""
-2021-0038,2021,Liga,,8,2022-01-07,11:00,Renown SC (Colombo),Upcountry Lions SC,1,0,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""Sugathadasa Stadium"""
-2021-0039,2021,Liga,,8,2022-01-07,11:00,Blue Star SC,New Young's FC,4,1,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""Sugathadasa Stadium"""
-2021-0040,2021,Liga,,8,2022-01-07,08:00,Colombo FC,Blue Eagles SC (Colombo),2,0,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""Racecourse Stadium"""
-2021-0041,2021,Liga,,9,2022-01-10,12:00,Defenders FC,New Young's FC,6,1,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""Racecourse Stadium"""
-2021-0042,2021,Liga,,9,2022-01-10,12:00,Renown SC (Colombo),Ratnam SC,2,1,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""Sugathadasa Stadium"""
-2021-0043,2021,Liga,,9,2022-01-10,09:00,Red Star FC (Ratmalana),Upcountry Lions SC,0,3,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""Sugathadasa Stadium"""
-2021-0044,2021,Liga,,9,2022-01-11,12:00,Blue Star SC,Blue Eagles SC (Colombo),3,2,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""Sugathadasa Stadium"""
-2021-0045,2021,Liga,,9,2022-01-11,09:00,Colombo FC,Navy Sea Hawks FC,2,3,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""Racecourse Stadium"""
+2021-0019,2021,Liga,,4,2021-12-07,,Ratnam SC,Defenders FC,1,2,,,,,,,RSSSF,srilanka2022,,
+2021-0020,2021,Liga,,4,2021-12-07,,Blue Eagles SC (Colombo),New Young's FC,1,2,,,,,,,RSSSF,srilanka2022,,
+2021-0021,2021,Liga,,5,2021-12-10,,Blue Eagles SC (Colombo),Renown SC (Colombo),0,1,,,,,,,RSSSF,srilanka2022,,
+2021-0022,2021,Liga,,5,2021-12-11,,Navy Sea Hawks FC,Defenders FC,2,2,,,,,,,RSSSF,srilanka2022,,
+2021-0023,2021,Liga,,5,2021-12-11,,Ratnam SC,Colombo FC,1,4,,,,,,,RSSSF,srilanka2022,,
+2021-0024,2021,Liga,,5,2021-12-12,,New Young's FC,Red Star FC (Ratmalana),4,4,,,,,,,RSSSF,srilanka2022,,
+2021-0025,2021,Liga,,5,2021-12-12,,Upcountry Lions SC,Blue Star SC,1,2,,,,,,,RSSSF,srilanka2022,,
+2021-0026,2021,Liga,,6,2021-12-15,,Defenders FC,Colombo FC,1,3,,,,,,,RSSSF,srilanka2022,,
+2021-0027,2021,Liga,,6,2021-12-16,,New Young's FC,Ratnam SC,3,1,,,,,,,RSSSF,srilanka2022,,
+2021-0028,2021,Liga,,6,2021-12-16,,Blue Star SC,Navy Sea Hawks FC,3,0,,,,,,,RSSSF,srilanka2022,,
+2021-0029,2021,Liga,,6,2021-12-17,,Red Star FC (Ratmalana),Renown SC (Colombo),1,3,,,,,,,RSSSF,srilanka2022,,
+2021-0030,2021,Liga,,6,2021-12-17,,Upcountry Lions SC,Blue Eagles SC (Colombo),1,0,,,,,,,RSSSF,srilanka2022,,
+2021-0031,2021,Liga,,7,2021-12-28,,Navy Sea Hawks FC,Red Star FC (Ratmalana),2,1,,,,,,,RSSSF,srilanka2022,,
+2021-0032,2021,Liga,,7,2021-12-29,,Upcountry Lions SC,Colombo FC,2,3,,,,,,,RSSSF,srilanka2022,,
+2021-0033,2021,Liga,,7,2021-12-29,,New Young's FC,Renown SC (Colombo),1,2,,,,,,,RSSSF,srilanka2022,,
+2021-0034,2021,Liga,,7,2021-12-30,,Defenders FC,Blue Star SC,1,3,,,,,,,RSSSF,srilanka2022,,
+2021-0035,2021,Liga,,7,2021-12-30,,Blue Eagles SC (Colombo),Ratnam SC,0,0,,,,,,,RSSSF,srilanka2022,,
+2021-0036,2021,Liga,,8,2022-01-06,,Red Star FC (Ratmalana),Defenders FC,0,0,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""Sugathadasa Stadium"""
+2021-0037,2021,Liga,,8,2022-01-07,,Ratnam SC,Navy Sea Hawks FC,0,1,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""Racecourse Stadium"""
+2021-0038,2021,Liga,,8,2022-01-07,,Renown SC (Colombo),Upcountry Lions SC,1,0,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""Sugathadasa Stadium"""
+2021-0039,2021,Liga,,8,2022-01-07,,Blue Star SC,New Young's FC,4,1,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""Sugathadasa Stadium"""
+2021-0040,2021,Liga,,8,2022-01-07,,Colombo FC,Blue Eagles SC (Colombo),2,0,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""Racecourse Stadium"""
+2021-0041,2021,Liga,,9,2022-01-10,,Defenders FC,New Young's FC,6,1,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""Racecourse Stadium"""
+2021-0042,2021,Liga,,9,2022-01-10,,Renown SC (Colombo),Ratnam SC,2,1,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""Sugathadasa Stadium"""
+2021-0043,2021,Liga,,9,2022-01-10,,Red Star FC (Ratmalana),Upcountry Lions SC,0,3,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""Sugathadasa Stadium"""
+2021-0044,2021,Liga,,9,2022-01-11,,Blue Star SC,Blue Eagles SC (Colombo),3,2,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""Sugathadasa Stadium"""
+2021-0045,2021,Liga,,9,2022-01-11,,Colombo FC,Navy Sea Hawks FC,2,3,,,,,,,RSSSF,srilanka2022,,"RSSSF: ""Racecourse Stadium"""
