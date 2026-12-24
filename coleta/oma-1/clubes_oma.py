@@ -20,10 +20,17 @@ das páginas da RSSSF e pela lista de campeões da RSSSF (rsssf/omanchamp.html):
   to form Muscat during the season", o mesmo time na tabela, "Muscat (formerly Rowi)"; a Wikipédia dá ao Muscat os
   títulos do Ruwi de 1977/78 e 2002/03; a lista da RSSSF conta os dois à parte: "does not include titles of Rowi").
   O Al-Bustan fica separado. Ahli Sidab = Al-Ahli (Muscat) (fusão do Al-Ahli com o Sidab em 18/04/2004; a Wikipédia dá
-  ao Ahli Sidab o título do Al-Ahli de 1981/82 e o vice de 1983/84); o Sidab (Sedab, Sadab) fica separado. A
-  confirmar com o Guilherme (a RSSSF conta à parte);
+  ao Ahli Sidab o título do Al-Ahli de 1981/82 e o vice de 1983/84); o Sidab (Sedab, Sadab) fica separado. A RSSSF
+  conta à parte. Confirmado em 24/12/2026 que os novos ficaram com a história: o jornal Al-Jazirah (27/08/2006,
+  "فريق مسقط العماني في سطور") diz que o Muscat nasceu em 15/02/2004 da fusão do Rowi com o Bustan e põe nas
+  conquistas dele a liga de 1977 e a de 2002 (as do Rowi); a página do Ahli Sidab no site da federação (ofa.om,
+  clubs.aspx?id=26, cópia do Archive de 01/06/2023) fala das conquistas "antes e depois da fusão" e lista as Copas do
+  Sultão de 1972, 1982, 1983, 1984 e 1988 (as do Al-Ahli);
 - fusão em que o nome fica: Nizwa (2002/03: "Nazwa are a merger of Nazwa and Barkat Al-Moz") = o Nizwa de 2020/21
-  (o mesmo artigo da Wikipédia); a confirmar;
+  (o mesmo artigo da Wikipédia). Confirmado em 24/12/2026: o Nizwa Club é de 1970 (RSSSF, tableso/omanfound.html); o
+  jornal Oman Daily (omandaily.om, artigos 1207361 e 1217465, lidos pela busca: o site não abre daqui) diz que o
+  Nizwa de hoje é a fusão de 2002 com o Barkat Al-Moz, ainda em vigor (sócios pedem desfazê-la); o Barkat Al-Moz
+  nunca jogou a 1ª divisão;
 - clube novo de fusão: Al-Nahda de Buraimi (2003: "amalgamation of Buraimi and Mehdha"; a lista da RSSSF diz "Al-Nahda
   (Nizwa)", mas o clube é de Al-Buraimi, como a Wikipédia e a nota da RSSSF de 2003/04): o Buraimi (1995/96 e 1997/98)
   fica separado; Al-Salam de Sohar (2002: "merger of Shenas and Lowa");
