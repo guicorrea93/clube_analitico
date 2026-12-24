@@ -6,57 +6,58 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Egípcio | 73 (1948/49–2025/26) | 13 | 11574 | 3068 | 0 | 74 | 43 / 11 | sim | dfcdd90f | 3 | [egy-1](egy-1.md) |
-| Campeonato Marroquino | 110 (1915/16–2025/26) | 41 | 11738 | 17 | 0 | 99 | 36 / 19 | sim | 1127f788 | 0 | [mar-1](mar-1.md) |
-| Campeonato Tunisiano | 109 (1907–2025/26) | 54 | 8322 | 777 | 0 | 73 | 34 / 11 | sim | 1127f788 | 1 | [tun-1](tun-1.md) |
-| Campeonato Argelino | 64 (1962/63–2025/26) | 0 | 15226 | 3833 | 0 | 81 | 22 / 39 | sim | 1127f788 | 0 | [alg-1](alg-1.md) |
-| Campeonato Sul-Africano | 55 (1971–2025/26) | 22 | 8108 | 4924 | 0 | 90 | 28 / 1 | sim | dfcdd90f | 0 | [rsa-1](rsa-1.md) |
-| Campeonato Nigeriano | 55 (1972–2025/26) | 26 | 8906 | 78 | 0 | 82 | 13 / 8 | sim | dfcdd90f | 0 | [nga-1](nga-1.md) |
-| Campeonato Ganês | 65 (1958–2025/26) | 39 | 6069 | 295 | 0 | 137 | 20 / 4 | sim | 1127f788 | 2 | [gha-1](gha-1.md) |
-| Campeonato Camaronês | 66 (1961–2026) | 37 | 6805 | 1137 | 0 | 86 | 22 / 3 | sim | 1127f788 | 1 | [cmr-1](cmr-1.md) |
-| Campeonato Tanzaniano | 62 (1965–2025/26) | 32 | 5945 | 1306 | 0 | 82 | 21 / 1 | sim | 1127f788 | 0 | [tan-1](tan-1.md) |
-| Campeonato Angolano | 48 (1979–2025/26) | 17 | 6488 | 436 | 0 | 88 | 27 / 3 | sim | dfcdd90f | 0 | [ang-1](ang-1.md) |
-| Campeonato da RD Congo | 63 (1964–2025/26) | 21 | 4451 | 643 | 0 | 126 | 21 / 9 | sim | dfcdd90f | 2 | [cod-1](cod-1.md) |
-| Campeonato Sudanês | 61 (1962–2026) | 35 | 4497 | 21 | 0 | 54 | 24 / 0 | sim | dfcdd90f | 0 | [sdn-1](sdn-1.md) |
-| Campeonato Maliano | 57 (1966–2025/26) | 33 | 4568 | 444 | 0 | 52 | 19 / 2 | sim | 1127f788 | 0 | [mli-1](mli-1.md) |
-| Campeonato Marfinense | 67 (1960–2025/26) | 35 | 5007 | 218 | 0 | 58 | 23 / 5 | sim | 1127f788 | 23 | [civ-1](civ-1.md) |
-| Campeonato Líbio | 54 (1963/64–2025/26) | 8 | 5859 | 6 | 0 | 76 | 29 / 6 | sim | cc1fde25 | 20 | [lby-1](lby-1.md) |
-| Campeonato Congolês | 53 (1961–2025) | 21 | 3290 | 300 | 0 | 93 | 14 / 0 | sim | d85d18d2 | 27 | [cgo-1](cgo-1.md) |
-| Campeonato Zambiano | 65 (1962–2025/26) | 21 | 7523 | 12745 | 0 | 72 | 24 / 1 | sim | 882db7c4 | 27 | [zam-1](zam-1.md) |
-| Campeonato Guineense | 55 (1965–2025/26) | 27 | 3271 | 23 | 0 | 40 | 16 / 3 | sim | 529901ab | 18 | [gui-1](gui-1.md) |
-| Campeonato Mauritano | 47 (1976–2025/26) | 20 | 3794 | 59 | 0 | 59 | 20 / 2 | sim | eed56045 | 20 | [mtn-1](mtn-1.md) |
-| Campeonato Botsuanês | 51 (1967–2025/26) | 24 | 5568 | 359 | 0 | 51 | 21 / 1 | sim | 1b976e58 | 16 | [bot-1](bot-1.md) |
-| Campeonato Senegalês | 64 (1959/60–2025/26) | 28 | 6232 | 326 | 0 | 62 | 20 / 8 | sim | ecd6e9c8 | 24 | [sen-1](sen-1.md) |
-| Campeonato Queniano | 65 (1961–2025/26) | 19 | 8789 | 2288 | 0 | 131 | 19 / 4 | não | dfcdbe1c | 0 | [ken-1](ken-1.md) |
-| Campeonato Ugandense | 59 (1968/69–2025/26) | 21 | 5990 | 1456 | 0 | 137 | 12 / 10 | não | 7258a226 | 0 | [uga-1](uga-1.md) |
-| Campeonato Moçambicano | 49 (1976–2026) | 2 | 5164 | 91 | 0 | 89 | 32 / 1 | não | bd42ba16 | 0 | [moz-1](moz-1.md) |
-| Campeonato Togolês | 56 (1961–2025/26) | 36 | 3593 | 5 | 0 | 41 | 17 / 1 | não | e213ead4 | 0 | [tog-1](tog-1.md) |
-| Campeonato Nigerino | 56 (1966–2025/26) | 28 | 3808 | 0 | 0 | 46 | 21 / 0 | não | 6646090e | 0 | [nig-1](nig-1.md) |
-| Campeonato Essuatiniano | 51 (1971–2025/26) | 23 | 4322 | 2174 | 0 | 58 | 25 / 2 | não | aebb21fd | 0 | [swz-1](swz-1.md) |
-| Campeonato Burquinense | 64 (1960/61–2025/26) | 35 | 5502 | 189 | 0 | 48 | 23 / 2 | não | 18006a11 | 0 | [bfa-1](bfa-1.md) |
-| Campeonato Cabo-Verdiano | 45 (1976–2026) | 1 | 989 | 252 | 0 | 68 | 26 / 1 | não | ce8cd037 | 0 | [cpv-1](cpv-1.md) |
-| Campeonato Beninense | 49 (1969–2025/26) | 28 | 5708 | 5 | 0 | 61 | 18 / 3 | não | 180e9d4c | 0 | [ben-1](ben-1.md) |
-| Campeonato Gabonês | 47 (1977/78–2026) | 7 | 3588 | 79 | 0 | 67 | 25 / 3 | não | dcbea6b9 | 0 | [gab-1](gab-1.md) |
-| Campeonato Comorense | 34 (1979/80–2025/26) | 13 | 89 | 55 | 0 | 24 | 17 / 0 | não | 777c73d9 | 0 | [com-1](com-1.md) |
-| Campeonato Gambiano | 60 (1965/66–2025/26) | 32 | 3604 | 527 | 0 | 43 | 21 / 0 | não | 843f3d65 | 0 | [gam-1](gam-1.md) |
-| Campeonato Equato-Guineense | 44 (1979–2026) | 23 | 1529 | 3 | 0 | 74 | 6 / 1 | não | f670e0d5 | 0 | [eqg-1](eqg-1.md) |
-| Campeonato Malgaxe | 62 (1960–2025/26) | 33 | 2119 | 96 | 0 | 228 | 24 / 1 | não | f47535e8 | 0 | [mad-1](mad-1.md) |
-| Campeonato Bissau-Guineense | 50 (1974/75–2025/26) | 2 | 6471 | 51 | 0 | 41 | 20 / 8 | não | 9530c322 | 0 | [gnb-1](gnb-1.md) |
-| Campeonato Ruandês | 47 (1969–2025/26) | 22 | 4239 | 615 | 0 | 46 | 20 / 0 | não | eba6122d | 0 | [rwa-1](rwa-1.md) |
-| Campeonato Zimbabuense | 62 (1962–2026) | 24 | 6611 | 2890 | 0 | 114 | 23 / 0 | não | 9c72ac85 | 0 | [zim-1](zim-1.md) |
-| Campeonato Namibiano | 36 (1985–2025/26) | 11 | 4174 | 543 | 0 | 54 | 16 / 0 | não | 972d86dd | 0 | [nam-1](nam-1.md) |
-| Campeonato Malauiano | 42 (1983–2025) | 15 | 4898 | 451 | 0 | 65 | 18 / 0 | não | a47f11aa | 0 | [mwi-1](mwi-1.md) |
-| Campeonato Serra-Leonês | 38 (1980–2025/26) | 17 | 2384 | 172 | 0 | 43 | 11 / 1 | não | 4165ba34 | 0 | [sle-1](sle-1.md) |
-| Campeonato Burundiano | 62 (1963–2025/26) | 35 | 3762 | 2 | 0 | 65 | 16 / 1 | não | 0c7abe30 | 0 | [bdi-1](bdi-1.md) |
-| Campeonato Liberiano | 55 (1963–2025/26) | 30 | 2296 | 408 | 0 | 75 | 10 / 1 | não | c68ce93e | 0 | [lbr-1](lbr-1.md) |
-| Campeonato Etíope | 80 (1944–2025/26) | 48 | 5175 | 6 | 0 | 75 | 21 / 3 | não | 59ca8665 | 0 | [eth-1](eth-1.md) |
-| Campeonato Lesotiano | 56 (1970–2025/26) | 30 | 3667 | 3 | 0 | 55 | 16 / 1 | não | 8156d615 | 0 | [les-1](les-1.md) |
-| Campeonato Centro-Africano | 52 (1968–2024/25) | 32 | 1041 | 0 | 0 | 37 | 4 / 0 | não | 757697ef | 0 | [cta-1](cta-1.md) |
-| Campeonato Sul-Sudanês | 10 (2013–2025/26) | 0 | 493 | 7 | 0 | 49 | 7 / 0 | não | 50806483 | 0 | [ssd-1](ssd-1.md) |
-| Campeonato Mauriciano | 82 (1935–2025/26) | 55 | 2767 | 1360 | 0 | 51 | 19 / 5 | não | 54ed1447 | 0 | [mri-1](mri-1.md) |
-| Campeonato Chadiano | 34 (1961/62–2025/26) | 23 | 393 | 7 | 0 | 54 | 8 / 0 | não | 9789ccf5 | 0 | [cha-1](cha-1.md) |
-| Campeonato Eritreu | 25 (1994/95–2025/26) | 13 | 338 | 17 | 0 | 46 | 1 / 1 | não | 2c37ed7c | 0 | [eri-1](eri-1.md) |
-| Campeonato Santomense | 40 (1975/76–2026) | 13 | 41 | 91 | 0 | 17 | 0 / 0 | não | — | 0 | [stp-1](stp-1.md) |
+| Campeonato Egípcio | 73 (1948/49–2025/26) | 13 | 11574 | 3068 | 0 | 74 | 43 / 11 | sim | dfcdd90fb | 3 | [egy-1](egy-1.md) |
+| Campeonato Marroquino | 110 (1915/16–2025/26) | 41 | 11738 | 17 | 0 | 99 | 36 / 19 | sim | 1127f788c | 0 | [mar-1](mar-1.md) |
+| Campeonato Tunisiano | 109 (1907–2025/26) | 54 | 8322 | 777 | 0 | 73 | 34 / 11 | sim | 1127f788c | 1 | [tun-1](tun-1.md) |
+| Campeonato Argelino | 64 (1962/63–2025/26) | 0 | 15226 | 3833 | 0 | 81 | 22 / 39 | sim | 1127f788c | 0 | [alg-1](alg-1.md) |
+| Campeonato Sul-Africano | 55 (1971–2025/26) | 22 | 8108 | 4924 | 0 | 90 | 28 / 1 | sim | dfcdd90fb | 0 | [rsa-1](rsa-1.md) |
+| Campeonato Nigeriano | 55 (1972–2025/26) | 26 | 8906 | 78 | 0 | 82 | 13 / 8 | sim | dfcdd90fb | 0 | [nga-1](nga-1.md) |
+| Campeonato Ganês | 65 (1958–2025/26) | 39 | 6069 | 295 | 0 | 137 | 20 / 4 | sim | 1127f788c | 2 | [gha-1](gha-1.md) |
+| Campeonato Camaronês | 66 (1961–2026) | 37 | 6805 | 1137 | 0 | 86 | 22 / 3 | sim | 1127f788c | 1 | [cmr-1](cmr-1.md) |
+| Campeonato Tanzaniano | 62 (1965–2025/26) | 32 | 5945 | 1306 | 0 | 82 | 21 / 1 | sim | 1127f788c | 0 | [tan-1](tan-1.md) |
+| Campeonato Angolano | 48 (1979–2025/26) | 17 | 6488 | 436 | 0 | 88 | 27 / 3 | sim | dfcdd90fb | 0 | [ang-1](ang-1.md) |
+| Campeonato da RD Congo | 63 (1964–2025/26) | 21 | 4451 | 643 | 0 | 126 | 21 / 9 | sim | dfcdd90fb | 2 | [cod-1](cod-1.md) |
+| Campeonato Sudanês | 61 (1962–2026) | 35 | 4497 | 21 | 0 | 54 | 24 / 0 | sim | dfcdd90fb | 0 | [sdn-1](sdn-1.md) |
+| Campeonato Maliano | 57 (1966–2025/26) | 33 | 4568 | 444 | 0 | 52 | 19 / 2 | sim | 1127f788c | 0 | [mli-1](mli-1.md) |
+| Campeonato Marfinense | 67 (1960–2025/26) | 35 | 5007 | 218 | 0 | 58 | 23 / 5 | sim | 1127f788c | 23 | [civ-1](civ-1.md) |
+| Campeonato Líbio | 54 (1963/64–2025/26) | 8 | 5859 | 6 | 0 | 76 | 29 / 6 | sim | cc1fde253 | 20 | [lby-1](lby-1.md) |
+| Campeonato Congolês | 53 (1961–2025) | 21 | 3290 | 300 | 0 | 93 | 14 / 0 | sim | d85d18d2a | 27 | [cgo-1](cgo-1.md) |
+| Campeonato Zambiano | 65 (1962–2025/26) | 21 | 7523 | 12745 | 0 | 72 | 24 / 1 | sim | 882db7c46 | 27 | [zam-1](zam-1.md) |
+| Campeonato Guineense | 55 (1965–2025/26) | 27 | 3271 | 23 | 0 | 40 | 16 / 3 | sim | 529901ab5 | 18 | [gui-1](gui-1.md) |
+| Campeonato Mauritano | 47 (1976–2025/26) | 20 | 3794 | 59 | 0 | 59 | 20 / 2 | sim | eed56045a | 20 | [mtn-1](mtn-1.md) |
+| Campeonato Botsuanês | 51 (1967–2025/26) | 24 | 5568 | 359 | 0 | 51 | 21 / 1 | sim | 1b976e589 | 16 | [bot-1](bot-1.md) |
+| Campeonato Senegalês | 64 (1959/60–2025/26) | 28 | 6232 | 326 | 0 | 62 | 20 / 8 | sim | ecd6e9c8e | 24 | [sen-1](sen-1.md) |
+| Campeonato Queniano | 65 (1961–2025/26) | 19 | 8789 | 2288 | 0 | 131 | 19 / 4 | não | dfcdbe1cc | 0 | [ken-1](ken-1.md) |
+| Campeonato Ugandense | 59 (1968/69–2025/26) | 21 | 5990 | 1456 | 0 | 137 | 12 / 10 | não | 7258a2263 | 0 | [uga-1](uga-1.md) |
+| Campeonato Moçambicano | 49 (1976–2026) | 2 | 5164 | 91 | 0 | 89 | 32 / 1 | não | bd42ba163 | 0 | [moz-1](moz-1.md) |
+| Campeonato Togolês | 56 (1961–2025/26) | 36 | 3593 | 5 | 0 | 41 | 17 / 1 | não | e213ead4c | 0 | [tog-1](tog-1.md) |
+| Campeonato Nigerino | 56 (1966–2025/26) | 28 | 3808 | 0 | 0 | 46 | 21 / 0 | não | 6646090ee | 0 | [nig-1](nig-1.md) |
+| Campeonato Essuatiniano | 51 (1971–2025/26) | 23 | 4322 | 2174 | 0 | 58 | 25 / 2 | não | aebb21fd1 | 0 | [swz-1](swz-1.md) |
+| Campeonato Burquinense | 64 (1960/61–2025/26) | 35 | 5502 | 189 | 0 | 48 | 23 / 2 | não | 18006a11b | 0 | [bfa-1](bfa-1.md) |
+| Campeonato Cabo-Verdiano | 45 (1976–2026) | 1 | 989 | 252 | 0 | 68 | 26 / 1 | não | ce8cd0370 | 0 | [cpv-1](cpv-1.md) |
+| Campeonato Beninense | 49 (1969–2025/26) | 28 | 5708 | 5 | 0 | 61 | 18 / 3 | não | 180e9d4c0 | 0 | [ben-1](ben-1.md) |
+| Campeonato Gabonês | 47 (1977/78–2026) | 7 | 3588 | 79 | 0 | 67 | 25 / 3 | não | dcbea6b9f | 0 | [gab-1](gab-1.md) |
+| Campeonato Comorense | 34 (1979/80–2025/26) | 13 | 89 | 55 | 0 | 24 | 17 / 0 | não | 777c73d9b | 0 | [com-1](com-1.md) |
+| Campeonato Gambiano | 60 (1965/66–2025/26) | 32 | 3604 | 527 | 0 | 43 | 21 / 0 | não | 843f3d65b | 0 | [gam-1](gam-1.md) |
+| Campeonato Equato-Guineense | 44 (1979–2026) | 23 | 1529 | 3 | 0 | 74 | 6 / 1 | não | f670e0d52 | 0 | [eqg-1](eqg-1.md) |
+| Campeonato Malgaxe | 62 (1960–2025/26) | 33 | 2119 | 96 | 0 | 228 | 24 / 1 | não | f47535e86 | 0 | [mad-1](mad-1.md) |
+| Campeonato Bissau-Guineense | 50 (1974/75–2025/26) | 2 | 6471 | 51 | 0 | 41 | 20 / 8 | não | 9530c3227 | 0 | [gnb-1](gnb-1.md) |
+| Campeonato Ruandês | 47 (1969–2025/26) | 22 | 4239 | 615 | 0 | 46 | 20 / 0 | não | eba6122d8 | 0 | [rwa-1](rwa-1.md) |
+| Campeonato Zimbabuense | 62 (1962–2026) | 24 | 6611 | 2890 | 0 | 114 | 23 / 0 | não | 9c72ac856 | 0 | [zim-1](zim-1.md) |
+| Campeonato Namibiano | 36 (1985–2025/26) | 11 | 4174 | 543 | 0 | 54 | 16 / 0 | não | 972d86dd0 | 0 | [nam-1](nam-1.md) |
+| Campeonato Malauiano | 42 (1983–2025) | 15 | 4898 | 451 | 0 | 65 | 18 / 0 | não | a47f11aae | 0 | [mwi-1](mwi-1.md) |
+| Campeonato Serra-Leonês | 38 (1980–2025/26) | 17 | 2384 | 172 | 0 | 43 | 11 / 1 | não | 4165ba345 | 0 | [sle-1](sle-1.md) |
+| Campeonato Burundiano | 62 (1963–2025/26) | 35 | 3762 | 2 | 0 | 65 | 16 / 1 | não | 0c7abe302 | 0 | [bdi-1](bdi-1.md) |
+| Campeonato Liberiano | 55 (1963–2025/26) | 30 | 2296 | 408 | 0 | 75 | 10 / 1 | não | c68ce93ed | 0 | [lbr-1](lbr-1.md) |
+| Campeonato Etíope | 80 (1944–2025/26) | 48 | 5175 | 6 | 0 | 75 | 21 / 3 | não | 59ca86651 | 0 | [eth-1](eth-1.md) |
+| Campeonato Lesotiano | 56 (1970–2025/26) | 30 | 3667 | 3 | 0 | 55 | 16 / 1 | não | 8156d6153 | 0 | [les-1](les-1.md) |
+| Campeonato Centro-Africano | 52 (1968–2024/25) | 32 | 1041 | 0 | 0 | 37 | 4 / 0 | não | 757697ef2 | 0 | [cta-1](cta-1.md) |
+| Campeonato Sul-Sudanês | 10 (2013–2025/26) | 0 | 493 | 7 | 0 | 49 | 7 / 0 | não | 508064838 | 0 | [ssd-1](ssd-1.md) |
+| Campeonato Mauriciano | 82 (1935–2025/26) | 55 | 2767 | 1360 | 0 | 51 | 19 / 5 | não | 54ed14477 | 0 | [mri-1](mri-1.md) |
+| Campeonato Chadiano | 34 (1961/62–2025/26) | 23 | 393 | 7 | 0 | 54 | 8 / 0 | não | 9789ccf55 | 0 | [cha-1](cha-1.md) |
+| Campeonato Eritreu | 25 (1994/95–2025/26) | 13 | 338 | 17 | 0 | 46 | 1 / 1 | não | 2c37ed7c1 | 0 | [eri-1](eri-1.md) |
+| Campeonato Santomense | 40 (1975/76–2026) | 13 | 41 | 91 | 0 | 17 | 0 / 0 | não | 2290997cb | 0 | [stp-1](stp-1.md) |
+| Campeonato Djibutiano | 36 (1987–2025/26) | 12 | 1421 | 0 | 0 | 48 | 15 / 0 | não | — | 0 | [dji-1](dji-1.md) |
 
 ## Pendências de todas as competições
 
@@ -323,6 +324,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **stp-1:** Campeões a conferir: 1975/76 só na RSSSF (as Wikipédias en, fr e pt começam em 1977); a Wikipédia pt põe o Operários campeão em 1992 (sem disputa para a RSSSF, a en e a fr); a nota da RSSSF diz que algumas fontes dão o Praia Cruz em 1992 e em 1997.
 - **stp-1:** Datas e mando: 2004 com a final em 16/04/2005; 2024 com a 2ª mão em 23/10 (RSSSF) ou 26/10 (ogol); 1998 sem data e com o mando desconhecido. O ogol só tem as finais de 2013, 2016, 2018, 2019 e de 2021/22 a 2026 (18 jogos, todos casados).
 - **stp-1:** Artilheiros pela contagem dos gols com autor (2 gols ou mais, como nas Comores) em 12 anos: são os da final, não os da temporada. Autores dos gols em 91 dos 129 gols (em 2001, "Kabagema" para os dois gols da 1ª mão); cartões, nenhum.
+- **dji-1:** 1988 e 1994 a 1999/00 só com o campeão da lista da RSSSF (de 1994 a 1999/00 não há página); 1987 só com o campeão (19 pontos) e três participantes; 1991 só com a tabela final; de 2000/01 a 2007/08 só parte dos jogos (de 1 a 20 por temporada, muitos listados sem placar), com a classificação só do campeão e dos participantes (2001/02, 2003/04, 2004/05, 2005/06) ou do topo (2000/01, 2002/03, 2006/07, 2007/08); 2008/09 e 2009/10 só o topo da tabela; 2010/11 a tabela final e dois jogos. Fonte que resolveria: o arquivo da Fédération Djiboutienne de Football (FDF) ou o jornal La Nation.
+- **dji-1:** Decisões do Guilherme (24/12, opção A em todas): campeões de 1996/97 (FAD), 1997/98 (CDE) e 1999/00 (AS Boreh) pela RSSSF e pela Wikipédia en (as fr e pt dão outros); CDE = AS Arta/Solar7; FNS = FNP = Police Nationale; o FC Arta (de 2024/25) separado; a Super Ligue de 2017 a 2019 fora; o jogo combinado FC Arta x Garde Côtes (2024/25) como derrota para os dois; rótulos da RSSSF ("1996" e depois "1996/97"). Fora também 1989, 1990, 1992, 1993 e a 2026/27.
+- **dji-1:** 2009/10 com o vice (AS Ali Sabieh) pela "Top Final (?) Table" da página, com 17 jogos; 2019/20 parada de março a julho de 2020 (as rodadas 13 a 18 de 29/07 a 05/09); 2022/23 com 9 clubes (a Police Nationale desistiu antes de começar); 2025/26 com três 0-3 por não comparecimento e -3 pontos para o AS Arta/Solar7 e a Garde Républicaine.
+- **dji-1:** Artilheiros com duas fontes em 3 anos (COD1-009: 2008/09, 2009/10 e 2013/14; 1988 pelo ACPM, fora do pacote; 2002/03 e 2011/12 divergem; os de 2018/19 a 2023/24 só na Wikipédia); autores dos gols, nenhum; cartões, nenhum.
+- **dji-1:** Identidade a conferir: CDE = AS Arta/Solar7 (decisão A); FC Arta separado; SID = Poste de Djibouti; Garde Républicaine = Guelleh Batal; Total = Jeunesse Espoir; AS Espérance Sportive Djibouti = Bahache/Université; ACS Hayableh = Académie CS/CNSS; SDC Group = Hôpital de Balbala; FC Kartileh = Al-Gamil (2003/04, 2004/05) e o "Kartileh FC (aka Sheraton Hôtel (?))" de 2007/08; separados o FC Kartileh e o AS Kartileh/UCIG, o Fratacci e o AS Barwaqo, o OCDE (1991) e o CDE, o ONED e o ONEAD. O ogol chama o Horizon Djibouti de 2013/14 de "Onead", troca o mando em 4 jogos e dá datas e placares (0-0) diferentes, sobretudo em 2023/24.
 
 ## Próximas competições
 

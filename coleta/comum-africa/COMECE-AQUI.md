@@ -126,7 +126,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 49 | — | 180 | Chade (CHA) | `cha-1` | pronto |
 | 50 | — | 186 | Eritreia (ERI) | `eri-1` | pronto |
 | 51 | — | 194 | São Tomé e Príncipe (STP) | `stp-1` | pronto |
-| 52 | — | 195 | Djibuti (DJI) | `dji-1` |  |
+| 52 | — | 195 | Djibuti (DJI) | `dji-1` | pronto |
 | 53 | — | 199 | Somália (SOM) | `som-1` |  |
 | 54 | — | 205 | Seicheles (SEY) | `sey-1` |  |
 
@@ -182,7 +182,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `mri-1` Mauriciano | 82 (1935–2025/26) | 2.767 | 51 | "Coleta Maurício (mri-1)..." (24/12; teste OK) | sim (24/12) |
 | `cha-1` Chadiano | 34 (1961/62–2025/26) | 393 | 54 | "Coleta Chade (cha-1)..." (24/12; teste OK) | sim (24/12) |
 | `eri-1` Eritreu | 25 (1994/95–2025/26) | 338 | 46 | "Coleta Eritreia (eri-1)..." (24/12; teste OK) | sim (24/12) |
-| `stp-1` Santomense | 40 (1975/76–2026) | 41 | 17 | pronto em 24/12, sem commit (teste de carga OK) | não |
+| `stp-1` Santomense | 40 (1975/76–2026) | 41 | 17 | "Coleta São Tomé e Príncipe (stp-1)..." (24/12; teste OK) | sim (24/12) |
+| `dji-1` Djibutiano | 36 (1987–2025/26) | 1.421 | 48 | pronto em 24/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -372,7 +373,13 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     2026, 40 edições, todas com campeão; a era colonial, 1997 e os anos sem disputa fora; só a fase nacional, a final
     entre os campeões de São Tomé e de Príncipe; 1975/76 experimental dentro; de 1975/76 a 1996, 13 edições só com o
     campeão; rótulos da RSSSF). Pacote pronto em 24/12 (teste de carga OK; recado no fim de
-    `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
+    `docs/coleta/pedidos-africa.md`); no GitHub (2290997c).
+13am. `dji-1` (Djibuti): escopo aprovado pelo Guilherme em 24/12, opção A em todas as decisões. São 36 edições de 1987 a
+    2025/26, todas com campeão. Ficam fora 1989, 1990, 1992 e 1993 (não disputados), a 2026/27 e a Super Ligue de 2017 a
+    2019. Rótulos da RSSSF ("1996" e depois "1996/97"); de 1994 a 1999/00 só o campeão; até 2010/11 quase só o topo da
+    tabela e alguns jogos; CDE = AS Arta/Solar7 e FNS = FNP; o FC Arta separado; 2024/25 com o jogo combinado como
+    derrota para os dois. Pacote pronto em 24/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`);
+    commit e push com o ok do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -630,6 +637,44 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Djibuti (`dji-1`):**
+- **Escopo (pesquisa de 24/12; o Guilherme aprovou em 24/12, opção A em todas as decisões):** a 1ª divisão (Championnat
+  National de 1ère Division, hoje Djibouti Premier League), como a lista da RSSSF (`tablesd/djichamp.html`, "Number of
+  Known Titles (36; since 1987)"): 36 edições de 1987 a 2025/26, todas com campeão. Rótulos da RSSSF: ano civil em 1987,
+  1988, 1991, 1994, 1995 e 1996; duas metades de 1996/97 em diante ("1996" e "1996/97" são edições diferentes). Fora:
+  1989, 1990, 1992 e 1993 (não disputados), a 2026/27, a Super Ligue de 2017 a 2019 (pós-temporada entre os 5 primeiros),
+  a Coupe du 27 Juin, a supercopa e a 2ª e a 3ª divisões.
+- **Decisões do Guilherme (24/12, opção A em todas):** os campeões de 1996/97 (FAD), 1997/98 (CDE) e 1999/00 (AS Boreh)
+  pela RSSSF e pela Wikipédia en (as Wikipédias fr e pt dão outros); CDE (CDE-Colas, CDE/Arta, Arta/SIHD) = AS
+  Arta/Solar7; FNS = FNP = Police Nationale; o FC Arta (FC Arta/SIHD, de 2024/25) é outro clube; o jogo combinado FC Arta
+  x Garde Côtes de 2024/25 entra como derrota para os dois (o 1-2 de campo na observação).
+- De 1994 a 1999/00 não há página: só o campeão da lista. 1988 só o campeão; 1991 só a tabela final (`Edicao.tabelas`).
+  Classificação incompleta da página (`Edicao.parcial`, lida pelo `parcial()` do `ler_rsssf.py`): "Champions: X  19
+  points" (1987), o topo da tabela (2000/01, 2002/03, 2008/09, 2009/10), "Runners-up:" (2006/07), "finished 2nd" e
+  "finished 4th" (2007/08) e as listas "Participants:" / "Other participants" (1987, 2000/01, 2001/02); `Edicao.participantes`
+  dá os outros clubes de uma tabela do meio da temporada (2003/04, 2005/06) ou da lista de jogos sem resultado (2004/05).
+  Os participantes sem posição vêm depois das posições da página e ocupam as que sobram, com a observação "participante"
+  (como no tog-1); o 2º que é só participante não é vice. "Jogos incompletos" de 2000/01 a 2007/08 e em 2010/11. 2 pontos
+  por vitória até 1991; 3 de 2000/01 em diante.
+- Casos especiais: 2019/20 (parada de março a julho de 2020; as rodadas 13 a 18 de 29/07 a 05/09); 2022/23 (a Police
+  Nationale desistiu antes de começar: 9 clubes, 72 jogos; Dikhil x SDC Group dado 0-3); 2024/25 (W.O. duplo e -3 do
+  Garde Côtes, com a nota inteira da Commission d'Appel); 2025/26 (três 0-3 por "dns" e -3 do AS Arta/Solar7 e da Garde
+  Républicaine). As tabelas de 2011/12 a 2025/26 fecham com os jogos (0 divergências).
+- Identidade pelas notas da lista e das páginas (ver `clubes_dji.py`): SID = Poste de Djibouti ("changed name"); Garde
+  Républicaine = Guelleh Batal; Total = Jeunesse Espoir; AS Espérance Sportive Djibouti = Bahache/Université; ACS
+  Hayableh = Académie CS/CNSS; Institut Saoudien = Institut/ETP; Fratacci = FC Barwaqo; SDC Group = Hôpital de Balbala;
+  FC Kartileh = Al-Gamil = Kartileh DjibSat (a conferir). Separados: FC Kartileh e AS Kartileh/UCIG, Fratacci e AS
+  Barwaqo, OCDE e CDE, ONED e ONEAD. Os nomes genéricos levam "de Djibouti" (AS Port, Gendarmerie Nationale, Garde
+  Républicaine, Force Nationale de Police, Aéroport, Total, Garde Côtes, Sheraton Hôtel, Q5).
+- ogol ("Liga Jibuti", `ogol.com.br/competicao/liga-jibuti/2870`; o menu vem da página da edição 2025/26, id 215489):
+  tudo em duas metades (o "1986/87" é o 1987 da RSSSF); só 2013/14 e de 2017/18 a 2025/26 têm jogos. Devolve páginas de
+  outra competição (repetir com pausa; o cache foi semeado com as páginas certas da pesquisa). Chama o Horizon Djibouti de
+  2013/14 de "Onead" (regra no `clubes_dji.py`); troca o mando em 4 jogos; datas semanas antes ou depois e 0-0 no lugar do
+  placar (sobretudo 2023/24): casado por um 3º passo no `outras_fontes` (o mesmo par com o mesmo mando, que só acontece uma
+  vez na liga). Wikipédia: a lista "Wins by year" do artigo en "Djibouti Premier League" (2ª fonte do campeão: bate em 35
+  de 35; falta a 2025/26), a lista "Top goalscorers" (artilheiros com duas fontes em 2008/09, 2009/10 e 2013/14) e os
+  artigos de temporada de 2015/16 a 2022/23; as listas fr e pt divergem em 1996/97, 1997/98 e 1999/00 (`EXPLICACOES`).
 
 **São Tomé e Príncipe (`stp-1`):**
 - **Escopo (pesquisa de 24/12; o Guilherme aprovou em 24/12, opção A em todas as decisões):** a fase nacional do campeonato (a final entre o campeão da ilha de São Tomé e o de Príncipe) desde a independência, como a lista da RSSSF (`tabless/saotomechamp.html`, "since independence", "Number of Titles (40)", "includes 1975/76"): 40 edições, de 1975/76 a 2026, todas com campeão.
@@ -2064,6 +2109,21 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Djibuti):**
+- A 1ª divisão começa no título "Championnat National de 1ère Division" (2002/03 a 2007/08), "Championship" (2008/09 a
+  2010/11) ou "Championnat national de la 1ère division" / "1ére division" (de 2011/12 em diante); de 2009/10 em diante o
+  topo repete os títulos num índice: vale o último dos 40 primeiros. 2000/01 e 2001/02 não têm título (trechos por linha).
+  Acaba na Coupe du 27 Juin / Coupe de Djibouti, na Super Coupe, na Super Ligue (2017 a 2019), na 2ª e na 3ª divisões e
+  nos torneios regionais e de jovens.
+- "Round ?" e "other infos." não são reconhecidos pelo leitor comum (a rodada de cima continuava): os jogos debaixo deles
+  ficam sem rodada. Muitos jogos dos anos 2000 vêm sem placar ("A  -  B", "A  ---  B", "ppd") e ficam de fora; "bt", "lt"
+  e "drw" entram sem placar.
+- Nomes com número: "Q5" (uma letra só: o leitor recusava o nome e o jogo sumia) e "EAD/PK 12" (o "12" entrava nos
+  números da tabela e a tabela se partia) viram marcas na leitura e voltam depois (`_NUMERADOS`).
+- 2024/25: a nota de seis linhas embaixo do jogo combinado (começa por "[" sem palavra-chave) era lida como os autores
+  dos gols; vai inteira para a nota (`_nota_longa`). "[awarded 0-0 loss to both, originally 1-2]" vira "against both".
+- 2008/09: "(goal record: 55-21 after 18 rounds)" no nome do 2º dá os gols e os jogos da classificação incompleta.
 
 **RSSSF (São Tomé e Príncipe):**
 - **Lista e páginas:**

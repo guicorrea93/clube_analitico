@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1", "lbr-1", "eth-1", "les-1", "cta-1", "ssd-1", "mri-1", "cha-1", "eri-1", "stp-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1", "lbr-1", "eth-1", "les-1", "cta-1", "ssd-1", "mri-1", "cha-1", "eri-1", "stp-1", "dji-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi", "lbr-1": "lbr", "eth-1": "eth", "les-1": "les", "cta-1": "cta", "ssd-1": "ssd", "mri-1": "mri", "cha-1": "cha", "eri-1": "eri", "stp-1": "stp"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi", "lbr-1": "lbr", "eth-1": "eth", "les-1": "les", "cta-1": "cta", "ssd-1": "ssd", "mri-1": "mri", "cha-1": "cha", "eri-1": "eri", "stp-1": "stp", "dji-1": "dji"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -1113,6 +1113,32 @@ PENDENCIAS: dict[str, list[str]] = {
         "Artilheiros pela contagem dos gols com autor (2 gols ou mais, como nas Comores) em 12 anos: são os da final,"
         " não os da temporada. Autores dos gols em 91 dos 129 gols (em 2001, \"Kabagema\" para os dois gols da 1ª mão);"
         " cartões, nenhum.",
+    ],
+    "dji-1": [
+        "1988 e 1994 a 1999/00 só com o campeão da lista da RSSSF (de 1994 a 1999/00 não há página); 1987 só com o "
+        "campeão (19 pontos) e três participantes; 1991 só com a tabela final; de 2000/01 a 2007/08 só parte dos "
+        "jogos (de 1 a 20 por temporada, muitos listados sem placar), com a classificação só do campeão e dos "
+        "participantes (2001/02, 2003/04, 2004/05, 2005/06) ou do topo (2000/01, 2002/03, 2006/07, 2007/08); 2008/09 "
+        "e 2009/10 só o topo da tabela; 2010/11 a tabela final e dois jogos. Fonte que resolveria: o arquivo da "
+        "Fédération Djiboutienne de Football (FDF) ou o jornal La Nation.",
+        "Decisões do Guilherme (24/12, opção A em todas): campeões de 1996/97 (FAD), 1997/98 (CDE) e 1999/00 (AS "
+        "Boreh) pela RSSSF e pela Wikipédia en (as fr e pt dão outros); CDE = AS Arta/Solar7; FNS = FNP = Police "
+        "Nationale; o FC Arta (de 2024/25) separado; a Super Ligue de 2017 a 2019 fora; o jogo combinado FC Arta x "
+        "Garde Côtes (2024/25) como derrota para os dois; rótulos da RSSSF (\"1996\" e depois \"1996/97\"). Fora também "
+        "1989, 1990, 1992, 1993 e a 2026/27.",
+        "2009/10 com o vice (AS Ali Sabieh) pela \"Top Final (?) Table\" da página, com 17 jogos; 2019/20 parada de "
+        "março a julho de 2020 (as rodadas 13 a 18 de 29/07 a 05/09); 2022/23 com 9 clubes (a Police Nationale "
+        "desistiu antes de começar); 2025/26 com três 0-3 por não comparecimento e -3 pontos para o AS Arta/Solar7 e "
+        "a Garde Républicaine.",
+        "Artilheiros com duas fontes em 3 anos (COD1-009: 2008/09, 2009/10 e 2013/14; 1988 pelo ACPM, fora do pacote;"
+        " 2002/03 e 2011/12 divergem; os de 2018/19 a 2023/24 só na Wikipédia); autores dos gols, nenhum; cartões, "
+        "nenhum.",
+        "Identidade a conferir: CDE = AS Arta/Solar7 (decisão A); FC Arta separado; SID = Poste de Djibouti; Garde "
+        "Républicaine = Guelleh Batal; Total = Jeunesse Espoir; AS Espérance Sportive Djibouti = Bahache/Université; "
+        "ACS Hayableh = Académie CS/CNSS; SDC Group = Hôpital de Balbala; FC Kartileh = Al-Gamil (2003/04, 2004/05) e"
+        " o \"Kartileh FC (aka Sheraton Hôtel (?))\" de 2007/08; separados o FC Kartileh e o AS Kartileh/UCIG, o "
+        "Fratacci e o AS Barwaqo, o OCDE (1991) e o CDE, o ONED e o ONEAD. O ogol chama o Horizon Djibouti de 2013/14"
+        " de \"Onead\", troca o mando em 4 jogos e dá datas e placares (0-0) diferentes, sobretudo em 2023/24.",
     ],
 }
 

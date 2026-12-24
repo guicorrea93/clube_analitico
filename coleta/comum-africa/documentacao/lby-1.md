@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 5859 (5773 com placar); **gols:** 12958; **gols com autor:** 6 (0%); **cartões:** 0.
 - **Clubes:** 76; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 53 edições; **tabelas publicadas guardadas para conferência:** 774 linhas.
-- **No banco:** sim; **último commit do pacote:** cc1fde25.
+- **No banco:** sim; **último commit do pacote:** cc1fde253.
 - **Observação da competição:** Campeonato nacional da Líbia de 1963/64 a 2025/26, como a lista de campeões da RSSSF (Libyan Premier League): 51 campeões e 3 edições não terminadas (1978/79, 2010/11, 2018/19); os anos sem campeonato (1979-82, 2011-13, 2014/15, 2016/17, 2019/20) não são edição. Sem os campeonatos regionais de antes de 1963.
 
 ## 2. Edições, fontes e regras

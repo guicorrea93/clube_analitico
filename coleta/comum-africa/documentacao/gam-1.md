@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 3604 (3526 com placar); **gols:** 6314; **gols com autor:** 527 (8%); **cartões:** 0.
 - **Clubes:** 43; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 58 edições; **tabelas publicadas guardadas para conferência:** 304 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 843f3d65.
+- **No banco:** ainda não; **último commit do pacote:** 843f3d65b.
 - **Observação da competição:** Campeonato nacional da Gâmbia (GFA League First Division, GFF League First Division) de 1965/66 a 2025/26, como a lista de campeões da RSSSF: 57 campeões e 1988/89, 1990/91 e 2019/20 sem campeão. A era colonial (1940 a 1964/65) e 1989/90 (não disputado) ficam de fora. De 1965/66 a 1993/94 só o campeão; jogos de 1997/98 em diante (incompletos até 2002/03 e em 2006).
 
 ## 2. Edições, fontes e regras

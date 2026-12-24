@@ -1,0 +1,69 @@
+{{Infobox football league season
+|name                       =[[Djibouti Premier League]]
+|season                     =2016–17
+|champions                  =[[AS Ali Sabieh Djibouti Télécom]]
+|relegated                  =
+|prev_season = [[2015–16 Djibouti Premier League|2015–16]]
+|next_season = [[2017–18 Djibouti Premier League|2017–18]]
+}}
+
+The '''2016–17 [[Djibouti Premier League]]''' was the 29th season of the [[Djibouti Premier League]]. The season started on 21 October 2016 and concluded on 6 May 2017.<ref>[https://www.rsssf.org/tablesd/dji2017.html Djibouti 2016/17], RSSSF.com</ref>
+
+==Standings==
+{{#invoke:Sports table|main|style=WDL
+|source=[https://www.soccerway.com/djibouti/division-1-2016-2017/standings/ Soccerway]
+
+<!--Update team positions here-->
+|team1=ASA |team2=POR |team3=GRS |team4=GEN |team5=ESP |team6=ARH |team7=DIK |team8=ART |team9=SDC |team10=CIT
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=6 May 2017
+|win_ARH=5 |draw_ARH=7 |loss_ARH=6 |gf_ARH=25|ga_ARH=21 <!-- Arhiba --> 
+|win_ART=5 |draw_ART=4 |loss_ART=9 |gf_ART=30|ga_ART=37 <!-- Arta/Solar7 --> 
+|win_ASA=16 |draw_ASA=1 |loss_ASA=1 |gf_ASA=63|ga_ASA=14 <!-- ASAS Djibouti Télécom -->
+|win_CIT=0 |draw_CIT=0 |loss_CIT=18 |gf_CIT=10 |ga_CIT=151 <!-- Cité Stade -->
+|win_DIK=5 |draw_DIK=6 |loss_DIK=7 |gf_DIK=22 |ga_DIK=18 <!-- Dikhil -->
+|win_ESP=6 |draw_ESP=6 |loss_ESP=6 |gf_ESP=31 |ga_ESP=22 <!-- Espérance de Djibouti -->
+|win_GEN=7 |draw_GEN=5 |loss_GEN=6 |gf_GEN=37 |ga_GEN=17 <!-- Gendarmerie  -->
+|win_GRS=10 |draw_GRS=3 |loss_GRS=5 |gf_GRS=53 |ga_GRS=20 <!-- GR / SIAF -->
+|win_POR=15 |draw_POR=1 |loss_POR=2 |gf_POR=56 |ga_POR=15 <!-- Port -->
+|win_SDC=3 |draw_SDC=3 |loss_SDC=12 |gf_SDC=31 |ga_SDC=43 <!-- SDC GROUP -->
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL |result9=REL |result10=REL
+
+<!--Team definitions (wikilinks in table)-->
+|name_ARH=[[Arhiba]]
+|name_ART=[[Arta/Solar7]]
+|name_ASA=[[AS Ali Sabieh Djibouti Télécom|ASAS Djibouti Télécom]]
+|name_CIT=[[Cité Stade]]
+|name_DIK=[[FC Dikhil|Dikhil]]
+|name_ESP=[[AS Espérance de Djibouti|Espérance de Djibouti]]
+|name_GEN=[[CF Gendarmerie|Gendarmerie]]
+|name_GRS=[[Garde Républicaine FC|GR / SIAF]]
+|name_POR=[[AS Port|Port]]
+|name_SDC=[[SDC Group/Hôpital Balbala FC|SDC Group]]
+
+<!--Status-->
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) points; 2) goal difference; 3) number of goals scored; 4) head-to-head points; 5) head-to-head goal difference; 6) head-to-head goals scored; 7) draw.
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=Q
+|col_CL=green1 |text_CL=Qualification for [[2017–18 CAF Champions League|Champions League]]
+|col_REL=red1  |text_REL=Relegation to [[Djibouti Division One]]
+}}
+
+==References==
+{{reflist}}
+
+{{2016 in African football (CAF)}}
+{{2017 in African football (CAF)}}
+
+{{DEFAULTSORT:2016-17 Djibouti Premier League}}
+[[Category:Football leagues in Djibouti]]
+[[Category:2016 in Djiboutian sport|Premier League]]
+[[Category:2017 in Djiboutian sport|Premier League]]
+[[Category:2016–17 in African association football leagues|Djibouti]]

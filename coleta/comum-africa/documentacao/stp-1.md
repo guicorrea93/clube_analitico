@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 41 (41 com placar); **gols:** 129; **gols com autor:** 91 (71%); **cartões:** 0.
 - **Clubes:** 17; **artilheiros:** 12 edições com artilheiro (14 linhas, com empates).
 - **Classificação final:** 40 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 2290997cb.
 - **Observação da competição:** Campeonato nacional de São Tomé e Príncipe (a fase nacional, a final entre o campeão da ilha de São Tomé e o de Príncipe) de 1975/76 a 2026, como a lista de campeões da RSSSF depois da independência: 40 campeões, com a edição experimental de 1975/76. A era colonial (1935 a 1974), os anos sem disputa (1982/83, 1986/87, 1991/92, 2002, 2005, 2006, 2008 e 2020) e 1997 (título não entregue) ficam de fora, e também as ligas das ilhas. Em 13 edições só o campeão (e o vice, quando a lista o dá): a RSSSF não tem a final.
 
 ## 2. Edições, fontes e regras

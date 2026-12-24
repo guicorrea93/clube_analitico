@@ -3261,3 +3261,51 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: São Tomé e Príncipe (STP).
+
+## Recado de fim de coleta — dji-1 — 24/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** `dji-1` (Campeonato Djibutiano), 36 edições de 1987 a 2025/26, todas com campeão; 1.421 jogos
+   (todos da RSSSF; 5 decididos fora de campo, 9 só com o vencedor, 4 empates sem placar); 4.607 gols, 0 com autor; 0
+   cartões; 48 clubes, todos novos; artilheiros em 3 anos (os de duas fontes, como no COD1-009). Fontes: RSSSF (lista de
+   campeões, sem vice; as páginas de temporada de 1987, 1988, 1991 e de 2000/01 a 2025/26: até 2010/11 alguns jogos e o
+   topo da tabela, a temporada inteira de 2011/12 em diante; de 1994 a 1999/00 não há página), ogol (Liga Jibuti: os
+   jogos de 2013/14 e de 2017/18 a 2025/26, para conferir), Wikipédia (a lista de campeões e a de artilheiros do artigo
+   en, artigos de temporada de 2015/16 a 2022/23 como 3ª fonte; as listas fr e pt para conferir o campeão).
+2. **Commit:** o deste recado (`Coleta Djibuti (dji-1): 36 edições, 1.421 jogos`).
+3. **Teste de carga:** `dji-1: 36 edições, 1421 jogos, 48 clubes novos -> OK` (numa cópia do banco de 16/12).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `dji-1`; **país novo: DJI (Djibuti, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas**: ano civil em 1987, 1988, 1991, 1994, 1995 e 1996; duas metades de 1996/97 em diante ("1996" e
+     "1996/97" são edições diferentes, como na RSSSF); não há edição de 1989, 1990, 1992 nem 1993 (não disputados);
+   - **2 pontos por vitória até 1991**, 3 de 2000/01 em diante (de 1994 a 1999/00 não há tabela);
+   - **1988 e 1994 a 1999/00 só com o campeão**; 1991 só com a tabela final; 1987 e de 2000/01 a 2009/10 com a
+     **classificação incompleta da página** (o campeão, às vezes o topo da tabela, e os outros participantes, que a página
+     só lista: ocupam as posições que sobram, com a observação "participante"); 2000/01 a 2007/08 e 2010/11 com "jogos
+     incompletos";
+   - **2022/23** com 9 clubes (a Police Nationale desistiu antes de começar);
+   - **2024/25**: FC Arta x Garde Côtes como derrota para os dois, sem placar (o 1-2 de campo na observação), e -3
+     pontos para o Garde Côtes; **2025/26**: três jogos dados 0-3 e -3 pontos para o AS Arta/Solar7 e a Garde Républicaine.
+5. **Decisões tomadas:** escopo e as decisões do Guilherme (24/12, opção A em todas): campeões de 1996/97 (FAD), 1997/98
+   (CDE) e 1999/00 (AS Boreh) pela RSSSF e pela Wikipédia en; CDE = AS Arta/Solar7 (CDE-Colas, CDE/Arta, Arta/SIHD);
+   FNS = FNP = Police Nationale; o FC Arta (FC Arta/SIHD, de 2024/25) separado; a Super Ligue de 2017 a 2019 fora; o jogo
+   combinado de 2024/25 como derrota para os dois. Pela mesma regra, identidade pelas notas das páginas: SID = Poste de
+   Djibouti; Garde Républicaine = Guelleh Batal; Total = Jeunesse Espoir; AS Espérance Sportive Djibouti =
+   Bahache/Université; ACS Hayableh = Académie CS/CNSS; Institut Saoudien = Institut/ETP; Fratacci = FC Barwaqo; ETS
+   Bilal = M2I Bilal; SDC Group = Hôpital de Balbala; FC Kartileh = Al-Gamil = Kartileh DjibSat; EAD = EAD/FC Balbala =
+   EAD/PK 12; separados o FC Kartileh e o AS Kartileh/UCIG, o Fratacci e o AS Barwaqo, o OCDE e o CDE, o ONED e o ONEAD.
+   Nomes genéricos com "de Djibouti" (AS Port, Gendarmerie Nationale, Garde Républicaine, Force Nationale de Police,
+   Aéroport, Total, Garde Côtes, Sheraton Hôtel, Q5). Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:** quase tudo de 1987 a 2010/11 (de 1994 a 1999/00 a RSSSF não tem página; de 2000/01 a
+   2007/08 só uns poucos jogos, muitos listados sem placar, e tabelas do meio da temporada; 2008/09 e 2009/10 só o topo
+   da tabela); fonte que resolveria: o arquivo da Fédération Djiboutienne de Football ou o jornal La Nation; os autores
+   dos gols e os cartões (as páginas não trazem); os artilheiros de 2018/19 a 2023/24, que só a Wikipédia dá.
+7. **Onde a revisão deve olhar primeiro:** a identidade do Al-Gamil como FC Kartileh (2003/04 e 2004/05) e do "Kartileh FC
+   (aka Sheraton Hôtel (?))" de 2007/08; o OCDE de 1991 (separado do CDE); o ONED e o ONEAD; o FC Kartileh e o AS
+   Kartileh/UCIG; o SDC Group = Hôpital de Balbala; 2009/10 (o vice pela "Top Final (?) Table", com 17 jogos); 2001/02 a
+   2005/06 (só o campeão e os participantes sem posição); o "Onead" do ogol em 2013/14 (é o Horizon Djibouti); as datas e
+   os 0-0 do ogol em 2023/24.
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Djibouti (DJI).

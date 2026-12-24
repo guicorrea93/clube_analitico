@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 6232 (5971 com placar); **gols:** 10040; **gols com autor:** 326 (3%); **cartões:** 0.
 - **Clubes:** 62; **artilheiros:** 4 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 557 linhas.
-- **No banco:** sim; **último commit do pacote:** ecd6e9c8.
+- **No banco:** sim; **último commit do pacote:** ecd6e9c8e.
 - **Observação da competição:** Campeonato nacional do Senegal desde a independência, de 1959/60 a 2025/26, como a lista de campeões da RSSSF (Division 1, Ligue 1): 62 campeões, e 1965 (título não atribuído) e 2019/20 (abandonado, covid-19) sem campeão. Sem o campeonato de antes da independência (1955/56 a 1958/59); 1961 a 1963 não tiveram campeonato.
 
 ## 2. Edições, fontes e regras

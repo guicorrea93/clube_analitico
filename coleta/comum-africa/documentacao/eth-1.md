@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 5175 (5119 com placar); **gols:** 11356; **gols com autor:** 6 (0%); **cartões:** 0.
 - **Clubes:** 75; **artilheiros:** 4 edições com artilheiro (4 linhas, com empates).
 - **Classificação final:** 80 edições; **tabelas publicadas guardadas para conferência:** 399 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 59ca8665.
+- **No banco:** ainda não; **último commit do pacote:** 59ca86651.
 - **Observação da competição:** Campeonato nacional da Etiópia (National Championship de 1944 a 1997, entre os campeões regionais; National League e Premier League desde 1997/98) de 1944 a 2025/26, como a lista de campeões da RSSSF: 79 campeões e a 2019/20 anulada pela Covid-19. 1945 a 1947 não houve; as ligas regionais da ocupação italiana e o campeonato de Shoa ficam de fora. Os clubes de Asmara e da Eritreia levam o país Eritreia.
 
 ## 2. Edições, fontes e regras
