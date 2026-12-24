@@ -767,6 +767,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Cotinguiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cotinguiba)
 - Propriá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Propriá)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
+- 2º Turno - Desempate: Confiança -1 ponto(s) (tabela da página: 0 pontos com 0 V e 1 E; punição ou bônus)
 
 ### 1976
 
@@ -868,6 +869,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Cotinguiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cotinguiba)
 - Propriá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Propriá)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
+- Fase final: Itabaiana +1 ponto(s) (tabela da página: 14 pontos com 6 V e 1 E; punição ou bônus)
+- Fase final: Estanciano +1 ponto(s) (tabela da página: 7 pontos com 2 V e 2 E; punição ou bônus)
 
 ### 1981
 
@@ -883,6 +886,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Cotinguiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cotinguiba)
 - Propriá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Propriá)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
+- Fase final: Confiança com 33 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
+- Fase final: Sergipe com 48 pontos na tabela (+4), fora da ordem da tabela (erro da página?): sem ajuste
+- classificação geral da página: Itabaiana +4 ponto(s) no total (47 pontos com 18 V e 7 E)
 
 ### 1982
 
@@ -1009,6 +1015,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase única / -: Confiança tabela [15, 10, 2, 3, 24, 7] jogos [16, 10, 3, 3, 24, 8] — a tabela conta 15 jogos e as fontes trazem 16
 - tabela publicada x jogos — Fase única / -: Itabaiana tabela [16, 8, 2, 6, 15, 13] jogos [16, 8, 2, 6, 15, 12] — há jogo do clube sem conferência no ogol
 - campeão pela lista oficial, Confiança; o 1º pela soma dos jogos da última fase é Sergipe (desempate, jogo extra ou pontos tirados fora de campo)
+- Fase única: Estanciano -5 ponto(s) (tabela da página: 5 pontos com 4 V e 2 E; punição ou bônus)
 
 ### 1991
 
@@ -1021,6 +1028,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Pirambu tabela [16, 2, 5, 9, 11, 21] jogos [16, 2, 6, 8, 11, 21] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): União
 - União — clube que o ogol não tem; entra só pela RSSSF
+- classificação geral da página: Sergipe +4 ponto(s) no total (57 pontos com 22 V e 9 E)
+- classificação geral da página: Confiança +2 ponto(s) no total (46 pontos com 17 V e 10 E)
 
 ### 1992
 
@@ -1033,6 +1042,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Gararu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gararu)
 - União — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União-SE)
 - 3 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Sergipe 0-0 Confiança
+- 2º Turno - Final: Sergipe +4 ponto(s) (tabela da página: 14 pontos com 5 V e 0 E; punição ou bônus)
+- 2º Turno - Final: Confiança +2 ponto(s) (tabela da página: 8 pontos com 2 V e 2 E; punição ou bônus)
 
 ### 1993
 
@@ -1042,6 +1053,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Dorense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Dorense)
 - Gararu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gararu)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
+- Fase final: Itabaiana com 57 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
+- Fase final: Maruinense com 61 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
+- classificação geral da página: Sergipe +4 ponto(s) no total (75 pontos com 29 V e 13 E)
+- classificação geral da página: Vasco-SE +2 ponto(s) no total (61 pontos com 22 V e 15 E)
 - vice pela Wikipédia: Vasco-SE (Wikipédia e Futebol Nacional (Vasco); o 2º da tabela é o Maruinense)
 
 ### 1994
@@ -1055,6 +1070,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Dorense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Dorense)
 - Gararu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gararu)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
+- Fase final: Itabaiana com 61 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
+- Fase final: Maruinense com 69 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
+- classificação geral da página: Sergipe +4 ponto(s) no total (81 pontos com 28 V e 21 E)
+- classificação geral da página: Confiança +2 ponto(s) no total (71 pontos com 27 V e 15 E)
 
 ### 1995
 
@@ -1123,6 +1142,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vasco
 - Gararu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gararu)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
+- Segunda fase: Vasco-SE +3 ponto(s) (tabela da página: 17 pontos com 4 V e 2 E; a página fala em pontos de bônus)
 
 ### 1998
 
@@ -1133,7 +1153,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
 - 63 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - 3 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Itabaiana 2-0 Lagarto EC
-- vice pela Wikipédia: Vasco-SE (Wikipédia e Futebol Nacional (Vasco); o 2º da tabela é o Sergipe)
+- Fase final: Vasco-SE +1 ponto(s) (tabela da página: 8 pontos com 2 V e 1 E; punição ou bônus)
 
 ### 1999
 
@@ -1159,6 +1179,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Dorense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Dorense)
 - Gararu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gararu)
 - Propriá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Propriá)
+- SERGIPE Winners of the Second Stage: Confiança com 42 pontos na classificação geral (-2), mas a linha não fecha com os jogos lidos: sem ajuste
+- classificação geral da página: Coritiba-SE +1 ponto(s) no total (22 pontos com 5 V e 6 E)
 
 ### 2001
 
@@ -1268,6 +1290,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / -: Lagartense tabela [10, 5, 0, 5, 13, 13] jogos [28, 13, 7, 8, 45, 28] — a tabela conta 10 jogos e as fontes trazem 28
 - tabela publicada x jogos — Segunda fase / -: Riachuelo-SE tabela [10, 3, 1, 6, 12, 17] jogos [30, 13, 6, 11, 43, 38] — a tabela conta 10 jogos e as fontes trazem 30
 - tabela publicada x jogos — Segunda fase / -: Olímpico-SE tabela [10, 1, 2, 7, 6, 18] jogos [28, 5, 11, 12, 25, 39] — a tabela conta 10 jogos e as fontes trazem 28
+- Segunda fase: Sergipe com 29 pontos na tabela (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2005
 
@@ -1275,6 +1298,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase única / -: Riachuelo-SE tabela [18, 4, 5, 9, 23, 30] jogos [18, 4, 5, 9, 24, 31] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase única / -: Olímpico-SE tabela [18, 5, 9, 4, 23, 22] jogos [18, 5, 9, 4, 24, 23] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase única / -: Riachuelo-SE tabela [18, 4, 5, 9, 23, 30] jogos [18, 4, 5, 9, 24, 31] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- Fase única: Maruinense -3 ponto(s) (tabela da página: 12 pontos com 4 V e 3 E; punição ou bônus)
 
 ### 2006
 
@@ -1298,7 +1322,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2007
 
-- sem ocorrências
+- Fase final: América-SE +1 ponto(s) (tabela da página: 12 pontos com 3 V e 2 E; punição ou bônus)
+- Fase final: Confiança +2 ponto(s) (tabela da página: 11 pontos com 3 V e 0 E; punição ou bônus)
+- Fase final: América-SE com 44 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
+- Fase final: Confiança com 46 pontos na tabela (+2), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 2008
 
@@ -1312,6 +1339,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: São Domingos-SE tabela [18, 6, 5, 7, 25, 27] jogos [18, 6, 5, 7, 24, 27] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Boca Júnior-SE tabela [18, 1, 2, 15, 14, 42] jogos [18, 1, 2, 15, 14, 43] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar corrigido pelo ogol — Itabaiana x Confiança (2008-05-01): RSSSF 1-1, ogol 0-3; fica o do ogol, que fecha com a tabela publicada
+- Fase final: Confiança +2 ponto(s) (tabela da página: 14 pontos com 4 V e 0 E; punição ou bônus)
+- Fase final: Sergipe +1 ponto(s) (tabela da página: 12 pontos com 3 V e 2 E; punição ou bônus)
 
 ### 2009
 
@@ -1334,10 +1363,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — São Domingos-SE x São Cristóvão-SE (2009-04-02): RSSSF 2-1, ogol 3-1; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Itabaiana x Confiança, ogol 2009-04-30); fica a do ogol
 - adversário diferente no ogol — RSSSF Sergipe 6-0 São Domingos-SE, ogol Sergipe 6-0 São Cristóvão-SE (2009-03-22); fica a RSSSF
+- Primeira fase: Olímpico-SE -6 ponto(s) (tabela da página: 19 pontos com 7 V e 4 E; punição ou bônus)
+- Segunda fase: Itabaiana -1 ponto(s) (tabela da página: 0 pontos com 0 V e 1 E; punição ou bônus)
 
 ### 2010
 
-- sem ocorrências
+- classificação geral da página: Sergipe -3 ponto(s) no total (19 pontos com 5 V e 7 E)
+- classificação geral da página: Guarany-SE -3 ponto(s) no total (17 pontos com 4 V e 8 E)
+- classificação geral da página: Sete de Junho -3 ponto(s) no total (14 pontos com 4 V e 5 E)
+- classificação geral da página: Riachuelo-SE -3 ponto(s) no total (9 pontos com 2 V e 6 E)
 
 ### 2011
 
@@ -1362,6 +1396,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar corrigido pelo ogol — Socorrense-SE x Confiança (2011-03-05): RSSSF 0-1, ogol 1-0; fica o do ogol, que fecha com a tabela publicada
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Guarany-SE x América-SE, ogol 2011-04-30); fica a do ogol
 - vencedor da final pelos jogos (São Domingos-SE) diferente do campeão oficial (River Plate-SE); fica o oficial
+- Fase final: Guarany-SE com 28 pontos na classificação geral (+2), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2012
 
@@ -1420,6 +1455,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em First Phase: Confiança 3-3 São Domingos-SE (2012-05-13)
 - jogo só no ogol, incluído em Final: Itabaiana 3-1 Confiança (2012-05-17)
 - jogo só no ogol, incluído em Final: Confiança 1-0 Itabaiana (2012-05-20)
+- Primeira fase: São Domingos-SE -3 ponto(s) (tabela da página: 15 pontos com 6 V e 0 E; a página fala em pontos descontados)
 
 ### 2013
 
@@ -1459,6 +1495,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Final: Estanciano 0-1 Confiança (2015-05-02)
 - jogo só no ogol, incluído em Final: Confiança 4-0 Estanciano (2015-05-09)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Lagarto x Confiança 2015-04-19 -> 2015-04-12, Futebol Nacional (dois jogos do confronto no mesmo dia))
+- Primeira fase: Coritiba-SE +3 ponto(s) (tabela da página: 3 pontos com 0 V e 0 E; punição ou bônus)
 
 ### 2016
 

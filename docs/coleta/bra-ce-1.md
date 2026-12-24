@@ -1165,6 +1165,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Icasa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Icasa)
 - Quixadá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Quixadá)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Fortaleza
+- 1º Turno - Fase final: Fortaleza -5 ponto(s) (tabela da página: 3 pontos com 3 V e 2 E; punição ou bônus)
+- 3º Turno: Quixadá -5 ponto(s) (tabela da página: 0 pontos com 2 V e 1 E; punição ou bônus)
 
 ### 1993
 
@@ -1227,6 +1229,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em First Phase (top 4 qualify for semifinals): Quixadá 1-0 Ceará (1994-10-02)
 - jogo só no ogol, incluído em First Phase (top 4 qualify for semifinals): Fortaleza 1-1 Itapipoca (1994-10-02)
 - só na RSSSF (não achado no ogol): Ferroviário-CE 1-1 Itapipoca (1994-09-01)
+- Primeira fase: América-CE -1 ponto(s) (tabela da página: 3 pontos com 1 V e 2 E; a página fala em pontos descontados)
 
 ### 1995
 
@@ -1315,6 +1318,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Quixadá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Quixadá)
 - Russas — clube que o ogol não tem; entra só pela RSSSF
 - Uruburetama — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Uruburetama)
+- Primeira fase: Portuguesa-CE -5 ponto(s) (tabela da página: 17 pontos com 6 V e 4 E; a página fala em pontos descontados)
+- Segunda fase: Fortaleza +1 ponto(s) (tabela da página: 13 pontos com 3 V e 3 E; a página fala em pontos de bônus)
+- Segunda fase: Ceará +2 ponto(s) (tabela da página: 8 pontos com 1 V e 3 E; a página fala em pontos de bônus)
+- Segunda fase: Ceará +2 ponto(s) (tabela da página: 18 pontos com 5 V e 1 E; a página fala em pontos de bônus)
+- Segunda fase: Ferroviário-CE +1 ponto(s) (tabela da página: 4 pontos com 1 V e 0 E; a página fala em pontos de bônus)
 
 ### 1998
 
@@ -1509,6 +1517,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Atlético Cearense tabela [9, 1, 1, 7, 10, 22] jogos [18, 1, 1, 16, 20, 46] — a tabela conta 9 jogos e as fontes trazem 18
 - mando invertido no ogol — RSSSF Horizonte 1-3 Fortaleza, ogol Fortaleza 3-1 Horizonte (2008-04-20); fica a RSSSF
 - mando invertido no ogol — RSSSF Fortaleza 0-1 Horizonte, ogol Horizonte 1-0 Fortaleza (2008-04-27); fica a RSSSF
+- Primeira fase: Quixadá com 8 pontos na tabela (+2), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2009
 
@@ -1634,6 +1643,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Crato 2-4 Horizonte (2012-05-01)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Horizonte 5-1 Crato (2012-05-05)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Ceará
+- Primeira fase: Crateús -13 ponto(s) (tabela da página: 13 pontos com 7 V e 5 E; punição ou bônus)
 
 ### 2013
 
@@ -1645,10 +1655,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Ferroviário-CE x Guarany (2013-04-16): RSSSF 1-3, ogol 1-2; fica o da RSSSF
 - W.O. do ogol incluído: Guarani de Juazeiro x Guarany (2013-04-07), vitória do Guarany pela tabela publicada
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Ceará
+- Segunda fase: Horizonte com 18 pontos na classificação geral (-26), mas a linha não fecha com os jogos lidos: sem ajuste
+- Segunda fase: Ferroviário-CE +1 ponto(s) (tabela da página: 9 pontos com 2 V e 2 E; punição ou bônus)
+- classificação geral da página: Horizonte +2 ponto(s) no total (55 pontos com 15 V e 8 E)
 
 ### 2014
 
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Ceará
+- Segunda fase: Fortaleza +2 ponto(s) (tabela da página: 21 pontos com 5 V e 4 E; punição ou bônus)
+- Segunda fase: Guarani de Juazeiro +1 ponto(s) (tabela da página: 6 pontos com 0 V e 5 E; punição ou bônus)
 - rebaixados pela regra escrita na página (os últimos da classificação final): Crato, Ferroviário-CE, Tiradentes-CE
 
 ### 2015
@@ -1676,6 +1691,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Final: Ceará 2-1 Fortaleza (2018-04-05)
 - jogo só no ogol, incluído em Final: Fortaleza 1-2 Ceará (2018-04-08)
 - 3 datas corrigidas (datas_corrigidas.csv; ex.: Fortaleza x Ceará 2018-03-04 -> 2018-02-04, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
+- Primeira fase: Horizonte -1 ponto(s) (tabela da página: 10 pontos com 3 V e 2 E; punição ou bônus)
 
 ### 2019
 

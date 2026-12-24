@@ -295,6 +295,8 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - jogo só no ogol, incluído em Fase única: Sete de Setembro-MG 1-7 Atlético-MG (1926-10-24)
 - só na RSSSF (não achado no ogol): Atlético-MG 7-1 Sete de Setembro-MG (1926-09-15)
 - só na RSSSF (não achado no ogol): Atlético-MG None-None Calafate (1926-10-03)
+- Fase única: América-MG com 10 pontos na tabela (+2), mas a linha não fecha com os jogos lidos: sem ajuste
+- Fase única: Sete de Setembro-MG com 4 pontos na tabela (-2), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1927
 
@@ -469,7 +471,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 
 ### 1935
 
-- sem ocorrências
+- Fase única: Siderúrgica +2 ponto(s) (tabela da página: 9 pontos com 3 V e 1 E; punição ou bônus)
 
 ### 1936
 
@@ -492,6 +494,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Atlético-MG x Retiro, ogol 1938-01-26); fica a do ogol
 - só na RSSSF (não achado no ogol): Atlético-MG 3-0 Retiro (1938-01-26)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Atlético-MG x Retiro 1938-01-26 -> 1938-01-02, página da RSSSF (o ogol dá outra data; revisão de 03/12, BRAMG1-001))
+- Fase única: Atlético-MG +1 ponto(s) (tabela da página: 11 pontos com 4 V e 2 E; punição ou bônus)
 
 ### 1938
 
@@ -553,6 +556,8 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - mando invertido no ogol — RSSSF Atlético-MG 2-0 Sete de Setembro-MG, ogol Sete de Setembro-MG 0-2 Atlético-MG (1942-09-27); fica a RSSSF
 - mando invertido no ogol — RSSSF Cruzeiro 1-2 Atlético-MG, ogol Atlético-MG 2-1 Cruzeiro (1942-10-04); fica a RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Atlético-MG x Villa Nova-MG, ogol 1942-06-24); fica a do ogol
+- Fase única: Cruzeiro +1 ponto(s) (tabela da página: 15 pontos com 6 V e 2 E; punição ou bônus)
+- Fase única: América-MG -1 ponto(s) (tabela da página: 4 pontos com 2 V e 1 E; punição ou bônus)
 
 ### 1943
 
@@ -814,6 +819,10 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - tabela publicada x jogos — Fase final / -: Democrata-GV tabela [30, 8, 5, 17, 33, 42] jogos [30, 9, 6, 15, 33, 42] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 3 jogos (ex.: Independente-MG x América-MG, ogol 1969-04-02); fica a do ogol
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Uberlândia x Valeriodoce 1969-04-02 -> 1969-04-06, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
+- Primeira fase: Formiga -2 ponto(s) (tabela da página: 16 pontos com 9 V e 0 E; punição ou bônus)
+- Primeira fase: Tupi +2 ponto(s) (tabela da página: 14 pontos com 4 V e 4 E; punição ou bônus)
+- Primeira fase: Villa do Carmo -2 ponto(s) (tabela da página: 8 pontos com 3 V e 4 E; punição ou bônus)
+- Primeira fase: Sete de Setembro-MG +2 ponto(s) (tabela da página: 7 pontos com 1 V e 3 E; punição ou bônus)
 
 ### 1970
 
@@ -880,6 +889,8 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - placar diferente no ogol — Atl. Três Corações x Cruzeiro (1972-03-30): RSSSF 0-0, ogol 1-1; fica o da RSSSF
 - placar diferente no ogol — América-MG x Nacional Uberaba (1972-05-21): RSSSF 4-0, ogol 4-1; fica o da RSSSF
 - mando invertido no ogol — RSSSF Uberaba 1-1 Nacional Uberaba, ogol Nacional Uberaba 1-1 Uberaba (1972-03-05); fica a RSSSF
+- Fase classificatória / Grupo B: Atl. Três Corações com 10 pontos na tabela (+2), mas a linha não fecha com os jogos lidos: sem ajuste
+- Fase classificatória / Grupo B: Caldense +2 ponto(s) (tabela da página: 10 pontos com 3 V e 2 E; punição ou bônus)
 
 ### 1973
 
@@ -933,6 +944,8 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - mando invertido no ogol — RSSSF Caldense 0-1 Atlético-MG, ogol Atlético-MG 1-0 Caldense (1976-02-04); fica a RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 23 jogos (ex.: Fluminense-MG x Caldense, ogol 1975-04-20); fica a do ogol
 - 23 datas corrigidas (datas_corrigidas.csv; ex.: Fluminense-MG x Caldense 1975-04-20 -> 1975-04-26, página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002))
+- Fase final: Cruzeiro +1 ponto(s) (tabela da página: 13 pontos com 6 V e 0 E; punição ou bônus)
+- Fase final: Atlético-MG +1 ponto(s) (tabela da página: 9 pontos com 4 V e 0 E; punição ou bônus)
 
 ### 1976
 
@@ -1027,6 +1040,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - só na RSSSF (não achado no ogol): Atlético-MG None-None Caldense (1976-07-25)
 - só na RSSSF (não achado no ogol): América-MG None-None Uberlândia (1976-07-25)
 - 73 datas corrigidas (datas_corrigidas.csv; ex.: América-MG x Democrata-GV 1976-03-07 -> 1976-03-11, página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002))
+- 1º Turno: Sport-MG com 2 pontos na tabela (-2), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1977
 
@@ -1096,6 +1110,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - mando invertido no ogol — RSSSF Cruzeiro 1-0 Atlético-MG, ogol Atlético-MG 0-1 Cruzeiro (1979-07-22); fica a RSSSF
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Cruzeiro x Atlético-MG na Segunda fase - Desempate sempre na mesma ordem) — ogol Atlético-MG 1-1 Cruzeiro (1979-08-01)
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Atlético-MG x Cruzeiro na Segunda fase - Desempate sempre na mesma ordem) — ogol Cruzeiro 0-1 Atlético-MG (1979-08-05)
+- Fase final: Atlético-MG +1 ponto(s) (tabela da página: 16 pontos com 6 V e 3 E; punição ou bônus)
 
 ### 1980
 
@@ -1119,6 +1134,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - jogo do ogol tirado junto com o da RSSSF: Caldense 0-0 Fluminense-MG (1983-02-27)
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 20 jogos (ex.: Villa Nova-MG x Cruzeiro, ogol 1982-10-21); fica a do ogol
 - 20 datas corrigidas (datas_corrigidas.csv; ex.: Tupi x Caldense 1982-10-31 -> 1982-11-07, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
+- Fase final: Cruzeiro +1 ponto(s) (tabela da página: 17 pontos com 5 V e 6 E; punição ou bônus)
 
 ### 1983
 
@@ -1153,6 +1169,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - jogo só no ogol, incluído em 1º Turno: Uberaba 2-0 Nacional Uberaba (1983-06-02)
 - só na RSSSF (não achado no ogol): Uberaba 1-2 Nacional Uberaba (1983-11-27)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Uberaba x Nacional Uberaba 1983-11-27 -> 1983-06-12, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
+- Fase final: Atlético-MG +1 ponto(s) (tabela da página: 21 pontos com 8 V e 4 E; punição ou bônus)
 
 ### 1984
 
@@ -1267,6 +1284,8 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - tabela publicada x jogos — Fase final / -: Valeriodoce tabela [30, 8, 13, 9, 30, 26] jogos [31, 8, 13, 10, 30, 28] — a tabela conta 30 jogos e as fontes trazem 31
 - tabela publicada x jogos — Fase final / -: Villa Nova-MG tabela [30, 8, 12, 10, 22, 30] jogos [31, 8, 13, 10, 22, 30] — a tabela conta 30 jogos e as fontes trazem 31
 - mando invertido no ogol — RSSSF Cruzeiro 2-3 Atlético-MG, ogol Atlético-MG 3-2 Cruzeiro (1987-05-10); fica a RSSSF
+- Fase final: Cruzeiro com 45 pontos na classificação geral (-3), mas a linha não fecha com os jogos lidos: sem ajuste
+- Fase final: Atlético-MG com 38 pontos na classificação geral (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1988
 
@@ -1311,7 +1330,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 
 ### 1994
 
-- sem ocorrências
+- Fase única: Villa Nova-MG +2 ponto(s) (tabela da página: 18 pontos com 6 V e 4 E; punição ou bônus)
 
 ### 1995
 
@@ -1328,6 +1347,8 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - tabela publicada x jogos — Overall 1st Phase / -: Guarani-MG tabela [24, 7, 5, 12, 9, 18] jogos [24, 7, 5, 12, 26, 29] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Overall 1st Phase / -: URT tabela [24, 1, 9, 14, 5, 18] jogos [24, 1, 9, 14, 12, 40] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 7 jogos (ex.: Rio Branco-MG x Democrata-GV, ogol 1996-02-11); fica a do ogol
+- Fase final: Cruzeiro +1 ponto(s) (tabela da página: 23 pontos com 7 V e 1 E; punição ou bônus)
+- Fase final: Atlético-MG +1 ponto(s) (tabela da página: 22 pontos com 6 V e 3 E; punição ou bônus)
 
 ### 1997
 
@@ -1346,6 +1367,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - tabela publicada x jogos — Primeira fase / -: Caldense tabela [14, 5, 6, 3, 17, 15] jogos [14, 5, 6, 3, 16, 14] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Social tabela [14, 3, 5, 6, 9, 14] jogos [14, 3, 5, 6, 8, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Atlético-MG
+- Segunda fase: Democrata-GV -1 ponto(s) (tabela da página: 14 pontos com 4 V e 3 E; punição ou bônus)
 
 ### 2000
 
@@ -1390,11 +1412,11 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 
 ### 2007
 
-- sem ocorrências
+- Final: Cruzeiro com 31 pontos na tabela (-1), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 2008
 
-- sem ocorrências
+- classificação geral da página: Cruzeiro +2 ponto(s) no total (38 pontos com 11 V e 3 E)
 
 ### 2009
 
@@ -1415,6 +1437,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 ### 2012
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Nacional-MG x América-MG, ogol 2012-02-22); fica a do ogol
+- Primeira fase: América T.O. -1 ponto(s) (tabela da página: 10 pontos com 3 V e 2 E; punição ou bônus)
 
 ### 2013
 
@@ -1469,6 +1492,8 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Pouso Alegre 0-0 Caldense (2021-05-01)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: URT 0-0 Pouso Alegre (2021-05-05)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Atlético-MG
+- classificação geral da página: Atlético-MG -1 ponto(s) no total (32 pontos com 10 V e 3 E)
+- classificação geral da página: América-MG -1 ponto(s) no total (29 pontos com 9 V e 3 E)
 
 ### 2022
 

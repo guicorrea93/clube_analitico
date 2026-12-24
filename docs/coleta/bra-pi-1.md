@@ -146,7 +146,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2020 | RSSSF + ogol | 8 | 58 (58) | 151 | 140 | 2 / 0 | 4 de Julho | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 8 | 58 (58) | 147 | 141 | 2 / 0 | Altos | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 8 | 62 (62) | 160 | 160 | 0 / 0 | Fluminense-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2023 | RSSSF + ogol | 8 | 62 (62) | 104 | 102 | 3 / 0 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2023 | RSSSF + ogol | 8 | 62 (62) | 104 | 102 | 3 / 2 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 8 | 38 (38) | 85 | 85 | 9 / 0 | Altos | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | ogol | 8 | 38 (38) | 94 | 0 | 0 / 0 | Piauí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2026 | RSSSF + ogol | 8 | 34 (34) | 75 | 66 | 4 / 0 | Piauí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -405,7 +405,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1961
 
-- sem ocorrências
+- classificação geral da página: Botafogo-PI +2 ponto(s) no total (8 pontos com 2 V e 2 E)
+- classificação geral da página: Rio Negro-PI +2 ponto(s) no total (5 pontos com 1 V e 1 E)
+- classificação geral da página: Caiçara -2 ponto(s) no total (4 pontos com 2 V e 2 E)
 
 ### 1962
 
@@ -433,6 +435,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 1º Turno - Final / -: River-PI tabela [12, 8, 2, 2, 27, 13] jogos [14, 8, 3, 3, 29, 16] — a tabela conta 12 jogos e as fontes trazem 14
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Flamengo-PI
+- classificação geral da página: Flamengo-PI +1 ponto(s) no total (30 pontos com 12 V e 5 E)
 
 ### 1965
 
@@ -440,6 +443,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — ** FLAMENGO won Second Stage; finalists / -: Comercial-PI tabela [12, 5, 5, 2, 23, 18] jogos [13, 5, 5, 3, 24, 20] — a tabela conta 12 jogos e as fontes trazem 13
 - tabela publicada x jogos — Fase final / -: Flamengo-PI tabela [17, 10, 4, 3, 43, 20] jogos [20, 12, 4, 4, 48, 24] — a tabela conta 17 jogos e as fontes trazem 20
 - tabela publicada x jogos — Fase final / -: River-PI tabela [16, 11, 3, 2, 30, 11] jogos [19, 12, 3, 4, 34, 16] — a tabela conta 16 jogos e as fontes trazem 19
+- Fase final: River-PI com 26 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 1966
 
@@ -475,6 +479,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 46 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Piauí 0-0 Parnaíba
 - vencedor da final pelos jogos (Tiradentes-PI) diferente do campeão oficial (River-PI); fica o oficial
+- 2º Turno: Flamengo-PI -2 ponto(s) (tabela da página: 6 pontos com 4 V e 0 E; punição ou bônus)
 
 ### 1974
 
@@ -544,11 +549,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 3º Turno / -: Parnaíba tabela [21, 6, 7, 8, 26, 28] jogos [21, 5, 8, 8, 24, 28] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno / -: Caiçara tabela [21, 2, 6, 13, 18, 36] jogos [21, 2, 8, 11, 22, 38] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno / -: Comercial-PI tabela [26, 1, 5, 20, 24, 73] jogos [26, 1, 6, 19, 24, 71] — há jogo do clube sem conferência no ogol
+- Fase final: Tiradentes-PI +2 ponto(s) (tabela da página: 6 pontos com 1 V e 2 E; punição ou bônus)
+- Fase final: Piauí +1 ponto(s) (tabela da página: 4 pontos com 1 V e 1 E; punição ou bônus)
 
 ### 1984
 
 - tabela publicada x jogos — 2º Turno / -: Flamengo-PI tabela [7, 5, 1, 1, 10, 4] jogos [9, 6, 2, 1, 13, 6] — a tabela conta 7 jogos e as fontes trazem 9
 - tabela publicada x jogos — 2º Turno / -: Tiradentes-PI tabela [7, 3, 0, 4, 14, 13] jogos [9, 3, 1, 5, 16, 16] — a tabela conta 7 jogos e as fontes trazem 9
+- 2º Turno - Fase final: Flamengo-PI +1 ponto(s) (tabela da página: 6 pontos com 2 V e 1 E; punição ou bônus)
+- 2º Turno - Fase final: Auto Esporte-PI +1 ponto(s) (tabela da página: 3 pontos com 1 V e 0 E; punição ou bônus)
 
 ### 1985
 
@@ -601,6 +610,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: 4 de Julho tabela [13, 5, 4, 4, 14, 7] jogos [13, 5, 4, 4, 14, 9] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: River-PI tabela [9, 2, 5, 2, 10, 7] jogos [10, 2, 6, 2, 10, 7] — a tabela conta 9 jogos e as fontes trazem 10
 - tabela publicada x jogos — Fase final / -: Piauí tabela [9, 1, 2, 6, 4, 24] jogos [10, 1, 3, 6, 4, 24] — a tabela conta 9 jogos e as fontes trazem 10
+- Fase final: Tiradentes-PI com 25 pontos na classificação geral (-1), mas a linha não fecha com os jogos lidos: sem ajuste
+- Fase final: 4 de Julho com 15 pontos na classificação geral (+1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1991
 
@@ -675,6 +686,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 1º Turno / -: Oeiras AC tabela [9, 4, 3, 2, 8, 5] jogos [9, 4, 3, 2, 12, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 1º Turno / -: Corisabbá tabela [9, 0, 3, 6, 6, 16] jogos [9, 0, 3, 6, 6, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, River-PI
+- 1º Turno: Comercial-PI -1 ponto(s) (tabela da página: 5 pontos com 1 V e 3 E; punição ou bônus)
 
 ### 2003
 
@@ -761,6 +773,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2013
 
 - placar diferente no ogol — Parnaíba x Flamengo-PI (2013-05-05): RSSSF 4-1, ogol 3-1; fica o da RSSSF
+- classificação geral da página: Barras -6 ponto(s) no total (10 pontos com 4 V e 4 E)
 
 ### 2014
 
@@ -778,6 +791,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / -: Caiçara tabela [7, 1, 1, 5, 4, 21] jogos [7, 1, 1, 5, 4, 15] — placar diverge entre RSSSF e ogol em Caiçara x River-PI (None-None x 0-3) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - só na RSSSF (não achado no ogol): Altos 3-1 River-PI (2016-05-26)
 - campeão pela lista oficial, River-PI; o 1º pela soma dos jogos da última fase é Altos (desempate, jogo extra ou pontos tirados fora de campo)
+- 2º Turno - Final: Altos -3 ponto(s) (tabela da página: 0 pontos com 1 V e 0 E; punição ou bônus)
 - rebaixados pela regra escrita na página (os últimos da classificação final): Caiçara, Corisabbá
 
 ### 2017
@@ -810,9 +824,26 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2023
 
+- tabela publicada x jogos — Primeira fase / -: River-PI tabela [14, 9, 4, 1, 29, 11] jogos [14, 9, 4, 1, 23, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: Fluminense-PI tabela [14, 9, 4, 1, 24, 9] jogos [14, 9, 4, 1, 18, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: Altos tabela [14, 7, 4, 3, 21, 10] jogos [14, 7, 4, 3, 15, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: Parnaíba tabela [14, 4, 8, 2, 17, 11] jogos [14, 4, 8, 2, 11, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: 4 de Julho tabela [14, 4, 4, 6, 14, 14] jogos [14, 4, 4, 6, 8, 14] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: Corisabbá tabela [14, 4, 4, 6, 20, 18] jogos [14, 4, 4, 6, 14, 18] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: Comercial-PI tabela [14, 5, 0, 9, 13, 23] jogos [14, 5, 0, 9, 7, 23] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: Ferroviário-PI tabela [14, 0, 0, 14, 0, 42] jogos [14, 0, 0, 14, 0, 0] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: River-PI tabela [14, 9, 4, 1, 29, 11] jogos [14, 9, 4, 1, 23, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: Fluminense-PI tabela [14, 9, 4, 1, 24, 9] jogos [14, 9, 4, 1, 18, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: Altos tabela [14, 7, 4, 3, 21, 10] jogos [14, 7, 4, 3, 15, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: Parnaíba tabela [14, 4, 8, 2, 17, 11] jogos [14, 4, 8, 2, 11, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: 4 de Julho tabela [14, 4, 4, 6, 14, 14] jogos [14, 4, 4, 6, 8, 14] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: Corisabbá tabela [14, 4, 4, 6, 20, 18] jogos [14, 4, 4, 6, 14, 18] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: Comercial-PI tabela [14, 5, 0, 9, 13, 23] jogos [14, 5, 0, 9, 7, 23] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: Ferroviário-PI tabela [14, 0, 0, 14, 0, 42] jogos [14, 0, 0, 14, 0, 0] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Parnaíba x Ferroviário-PI, ogol 2023-03-01); fica a do ogol
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, River-PI
-- rebaixados pela regra escrita na página (os últimos da classificação final): Comercial-PI, Ferroviário-PI
+- Primeira fase: Corisabbá com 13 pontos na tabela (-3), mas a linha não fecha com os jogos lidos: sem ajuste
+- Primeira fase: Comercial-PI com 12 pontos na tabela (-3), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2024
 

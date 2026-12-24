@@ -8,7 +8,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Jogos:** 4102; **gols:** 10675; **gols com autor:** 3886 (36%); **cartões:** 0.
 - **Clubes:** 75; **artilheiros:** 63 temporadas com artilheiro (71 linhas, com empates).
 - **Classificação final:** 58 temporadas; **rodada a rodada:** 32 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 1115 linhas.
+- **Tabelas publicadas guardadas para conferência:** 1116 linhas.
 - **No banco (`db/futebol.db`):** não.
 - **Observação da competição:** 1ª divisão do Distrito Federal, de 1959 a 2026. Em 1964, 1965 e 1966 houve um campeonato amador e um profissional: o amador é a edição "<ano> Amador", só com campeão e vice. Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.
 
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 140 tabelas fecham com os jogos e 47 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 141 tabelas fecham com os jogos e 47 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1970, 1973, 1974, 1975, 1981, 1982, 1984, 1986, 1987, 1988, 1989, 1995, 1996, 1998, 2004, 2005, 2006, 2012, 2015.
 - Temporadas sem tabela para conferir: 1959, 1964, 1964 Amador, 1965, 1965 Amador, 1966 Amador, 1968, 1969, 1972, 1983, 1985, 1990, 1991, 1992, 1993, 2013, 2016, 2022, 2025.
 - Temporadas com menos jogos do que o ogol: 2006 (51 de 52).
@@ -205,7 +205,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- nenhuma
+- 1998: Gama 1
+- 1998: Guará 1
+- 2002: Candango EC -2
+- 2004: Sobradinho 3
+- 2007: Luziânia -3
 
 ## 7. Correções e decisões (com o motivo)
 

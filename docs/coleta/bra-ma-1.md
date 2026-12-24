@@ -121,7 +121,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2021 | RSSSF + ogol | 8 | 38 (38) | 85 | 85 | 2 / 1 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 8 | 36 (36) | 94 | 94 | 5 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 8 | 36 (36) | 110 | 93 | 0 / 0 | Maranhão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2024 | RSSSF + ogol | 8 | 62 (62) | 154 | 148 | 3 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2024 | RSSSF + ogol | 8 | 62 (62) | 154 | 148 | 3 / 1 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | ogol | 8 | 62 (62) | 130 | 0 | 0 / 0 | Maranhão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2026 | RSSSF + ogol | 8 | 36 (36) | 71 | 63 | 5 / 0 | IAPE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
@@ -474,6 +474,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 3º Turno / -: Sampaio Corrêa tabela [4, 1, 3, 0, 5, 1] jogos [6, 2, 4, 0, 6, 1] — a tabela conta 4 jogos e as fontes trazem 6
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vitória do Mar
 - Vitória do Mar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória do Mar)
+- Fase final: Sampaio Corrêa +1 ponto(s) (tabela da página: 9 pontos com 2 V e 4 E; punição ou bônus)
 - vice pela Wikipédia: Moto Club (Wikipédia, Futebol Nacional e a tabela da fase final da página (Moto Club, 2º pelo saldo); o 2º da tabela calculada é o Maranhão)
 
 ### 1979
@@ -484,6 +485,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Sampaio Corrêa tabela [14, 9, 3, 2, 32, 8] jogos [14, 9, 4, 1, 32, 8] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vitória do Mar
 - Vitória do Mar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória do Mar)
+- 1º Turno: Moto Club com 6 pontos na tabela (-2), fora da ordem da tabela (erro da página?): sem ajuste
+- 3º Turno: Sampaio Corrêa +1 ponto(s) (tabela da página: 6 pontos com 2 V e 1 E; punição ou bônus)
+- 3º Turno: Maranhão +1 ponto(s) (tabela da página: 6 pontos com 2 V e 1 E; punição ou bônus)
+- classificação geral da página: Sampaio Corrêa +2 ponto(s) no total (23 pontos com 9 V e 3 E); nas fases, +1
 
 ### 1980
 
@@ -520,6 +525,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Expressinho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Expressinho)
 - Vitória do Mar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória do Mar)
 - vencedor da final pelos jogos (Sampaio Corrêa) diferente do campeão oficial (Moto Club); fica o oficial
+- 1º Turno: Moto Club +2 ponto(s) (tabela da página: 16 pontos com 6 V e 2 E; punição ou bônus)
+- 1º Turno: Maranhão +1 ponto(s) (tabela da página: 15 pontos com 6 V e 2 E; punição ou bônus)
+- 1º Turno - Segunda fase: Maranhão +1 ponto(s) (tabela da página: 7 pontos com 2 V e 2 E; punição ou bônus)
+- 1º Turno - Segunda fase: Moto Club +2 ponto(s) (tabela da página: 7 pontos com 2 V e 1 E; punição ou bônus)
+- Fase final: Moto Club +2 ponto(s) (tabela da página: 10 pontos com 3 V e 2 E; punição ou bônus)
+- Fase final: Maranhão com 45 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
+- classificação geral da página: Moto Club +4 ponto(s) no total (54 pontos com 21 V e 8 E); nas fases, +6
 
 ### 1982
 
@@ -531,6 +543,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vitória do Mar
 - Expressinho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Expressinho)
 - Vitória do Mar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória do Mar)
+- 2º Turno - Segunda fase: Tocantins-MA +2 ponto(s) (tabela da página: 3 pontos com 0 V e 1 E; punição ou bônus)
+- 3º Turno - Final: Moto Club +2 ponto(s) (tabela da página: 7 pontos com 2 V e 1 E; punição ou bônus)
+- 3º Turno - Final: Maranhão +1 ponto(s) (tabela da página: 6 pontos com 2 V e 1 E; punição ou bônus)
 - vice pela Wikipédia: Sampaio Corrêa (Wikipédia e Futebol Nacional (Sampaio Corrêa); o 2º da tabela é o Maranhão)
 
 ### 1983
@@ -574,6 +589,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vitória do Mar
 - Expressinho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Expressinho)
 - Vitória do Mar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória do Mar)
+- Fase final: Sampaio Corrêa +1 ponto(s) (tabela da página: 11 pontos com 4 V e 2 E; punição ou bônus)
+- Fase final: Moto Club +1 ponto(s) (tabela da página: 5 pontos com 1 V e 2 E; punição ou bônus)
 
 ### 1985
 
@@ -583,6 +600,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vitória do Mar
 - Expressinho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Expressinho)
 - Vitória do Mar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória do Mar)
+- Fase final: Sampaio Corrêa com 34 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
+- Fase final: Moto Club com 35 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
+- Fase final: Imperatriz com 22 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 1986
 
@@ -601,6 +621,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Expressinho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Expressinho)
 - Vitoria do Mar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória do Mar)
 - Vitória do Mar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória do Mar)
+- 2º Turno / Grupo A: Tupan +1 ponto(s) (tabela da página: 3 pontos com 1 V e 0 E; punição ou bônus)
+- 2º Turno - Final: Sampaio Corrêa +2 ponto(s) (tabela da página: 12 pontos com 4 V e 2 E; a página fala em pontos de bônus)
 
 ### 1987
 
@@ -641,6 +663,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vitória do Mar
 - Expressinho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Expressinho)
 - Vitória do Mar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória do Mar)
+- 1º Turno / Grupo B: Tocantins-MA -10 ponto(s) (tabela da página: -8 pontos com 0 V e 2 E; punição ou bônus)
 - vice pela Wikipédia: Moto Club (Wikipédia e Futebol Nacional (Moto Club); o 2º da tabela é o Imperatriz)
 
 ### 1989
@@ -672,6 +695,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Expressinho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Expressinho)
 - Vitória do Mar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória do Mar)
 - campeão pela lista oficial, Moto Club; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
+- 2º Turno - Segunda fase: Expressinho com 1 pontos na tabela (-1), mas a linha não fecha com os jogos lidos: sem ajuste
+- 2º Turno - Final: Maranhão +2 ponto(s) (tabela da página: 8 pontos com 1 V e 4 E; punição ou bônus)
+- classificação geral da página: Maranhão +1 ponto(s) no total (52 pontos com 20 V e 11 E); nas fases, +2
+- classificação geral da página: Sampaio Corrêa +1 ponto(s) no total (48 pontos com 19 V e 9 E)
+- classificação geral da página: Caxiense +1 ponto(s) no total (26 pontos com 10 V e 5 E)
 
 ### 1990
 
@@ -702,6 +730,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vitória do Mar
 - Expressinho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Expressinho)
 - Vitória do Mar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória do Mar)
+- classificação geral da página: Sampaio Corrêa +2 ponto(s) no total (50 pontos com 20 V e 8 E)
 
 ### 1991
 
@@ -712,6 +741,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Expressinho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Expressinho)
 - Vitória do Mar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória do Mar)
 - campeão pela lista oficial, Sampaio Corrêa; o 1º pela soma dos jogos da última fase é Moto Club (desempate, jogo extra ou pontos tirados fora de campo)
+- 2º Turno - Final: Sampaio Corrêa +1 ponto(s) (tabela da página: 6 pontos com 2 V e 1 E; punição ou bônus)
+- 2º Turno - Final: Bacabal +1 ponto(s) (tabela da página: 2 pontos com 0 V e 1 E; punição ou bônus)
 
 ### 1992
 
@@ -729,6 +760,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Expressinho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Expressinho)
 - Vitória do Mar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória do Mar)
 - campeão pela lista oficial, Sampaio Corrêa; o 1º pela soma dos jogos da última fase é Maranhão (desempate, jogo extra ou pontos tirados fora de campo)
+- 1º Turno - Fase final: Sampaio Corrêa -1 ponto(s) (tabela da página: 1 pontos com 0 V e 2 E; punição ou bônus)
+- 3º Turno: Maranhão +1 ponto(s) (tabela da página: 6 pontos com 2 V e 1 E; punição ou bônus)
+- 3º Turno: Pinheiro-MA +1 ponto(s) (tabela da página: 3 pontos com 0 V e 2 E; punição ou bônus)
+- classificação geral da página: Pinheiro-MA -6 ponto(s) no total (3 pontos com 4 V e 1 E); nas fases, +1
 - vice pela Wikipédia: Maranhão (Wikipédia e Futebol Nacional (Maranhão); o 2º da tabela é o Moto Club)
 
 ### 1993
@@ -784,6 +819,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno - Fase final / -: Sampaio Corrêa tabela [6, 0, 3, 3, 3, 6] jogos [27, 10, 8, 9, 30, 28] — a tabela conta 6 jogos e as fontes trazem 27
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Expressinho
 - Expressinho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Expressinho)
+- 1º Turno: Sampaio Corrêa -3 ponto(s) (tabela da página: 17 pontos com 6 V e 2 E; punição ou bônus)
+- 2º Turno - Fase final: Coroatá +1 ponto(s) (tabela da página: 10 pontos com 2 V e 3 E; a página fala em pontos de bônus)
 
 ### 1996
 
@@ -796,6 +833,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Codó — clube que o ogol não tem; entra só pela RSSSF
 - Expressinho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Expressinho)
 - campeão pela lista oficial, Bacabal; o 1º pela soma dos jogos da última fase é Sampaio Corrêa (desempate, jogo extra ou pontos tirados fora de campo)
+- 1º Turno: Americano-MA -5 ponto(s) (tabela da página: 18 pontos com 7 V e 2 E; punição ou bônus)
 
 ### 1997
 
@@ -814,6 +852,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Sampaio Corrêa x Maranhão 1998-08-25 -> 1998-08-27, Futebol Nacional (dois jogos do confronto no mesmo dia); 3º jogo da final)
 - 113 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Ferroviário-MA None-None Imperatriz
+- Fase final: Sampaio Corrêa +1 ponto(s) (tabela da página: 12 pontos com 3 V e 2 E; a página fala em pontos de bônus)
+- Fase final: Bacabal +2 ponto(s) (tabela da página: 9 pontos com 2 V e 1 E; punição ou bônus)
+- Fase final: Sampaio Corrêa +1 ponto(s) (tabela da página: 12 pontos com 3 V e 2 E; a página fala em pontos de bônus)
+- Fase final: Moto Club +2 ponto(s) (tabela da página: 8 pontos com 2 V e 0 E; punição ou bônus)
 
 ### 1999
 
@@ -876,6 +918,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Açailandia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Açailândia)
 - Pindaré — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pindaré)
 - 1 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- Segunda fase: Sampaio Corrêa +2 ponto(s) (tabela da página: 12 pontos com 2 V e 4 E; a página fala em pontos de bônus)
+- Segunda fase: Moto Club +1 ponto(s) (tabela da página: 10 pontos com 2 V e 3 E; a página fala em pontos de bônus)
 
 ### 2000
 
@@ -919,6 +963,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Sampaio Corrêa x Moto Club na Championship Final sempre na mesma ordem) — ogol Moto Club 2-2 Sampaio Corrêa (2000-08-01)
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Açailândia x Sampaio Corrêa, ogol 2000-04-02); fica a do ogol
 - vencedor da final pelos jogos (Sampaio Corrêa) diferente do campeão oficial (Moto Club); fica o oficial
+- Fase final: Sampaio Corrêa +1 ponto(s) (tabela da página: 5 pontos com 1 V e 1 E; a página fala em pontos de bônus)
 
 ### 2001
 
@@ -1022,6 +1067,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Chapadinha 4-2 Bacabal (2003-07-30)
 - só na RSSSF (não achado no ogol): Lago Verde 1-0 Falcão (2003-07-30)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Sampaio Corrêa
+- 1º Turno / Grupo C: Imperatriz +2 ponto(s) (tabela da página: 14 pontos com 3 V e 3 E; punição ou bônus)
 
 ### 2004
 
@@ -1079,6 +1125,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Itinga x Bacabal (2008-06-15): RSSSF 1-0, ogol 2-0; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 8 jogos (ex.: Luminense x Chapadinha, ogol 2008-07-17); fica a do ogol
 - jogo só no ogol, incluído em SECOND STAGE:: Chapadinha 1-1 Imperatriz (2008-09-28)
+- Segunda fase: Sampaio Corrêa -1 ponto(s) (tabela da página: 14 pontos com 4 V e 3 E; punição ou bônus)
 
 ### 2009
 
@@ -1246,6 +1293,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santa Quitéria  Nhozinho Santos
 - Santa Quitéria  Nhozinho Santos — casado pelo nome com o clube do calendário do ogol deste ano (Luminense)
 - placar corrigido pelo ogol — Moto Club x Viana (2012-03-01): RSSSF 2-2, ogol 3-3; fica o do ogol, que fecha com a tabela publicada
+- classificação geral da página: São José-MA -3 ponto(s) no total (24 pontos com 6 V e 9 E)
+- classificação geral da página: Moto Club -6 ponto(s) no total (16 pontos com 5 V e 7 E)
+- classificação geral da página: Cordino -6 ponto(s) no total (18 pontos com 5 V e 9 E)
+- classificação geral da página: Sabiá -3 ponto(s) no total (14 pontos com 4 V e 5 E)
 
 ### 2013
 
@@ -1379,9 +1430,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2024
 
+- tabela publicada x jogos — Primeira fase / -: Sampaio Corrêa tabela [14, 8, 4, 2, 24, 13] jogos [14, 8, 4, 2, 21, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: Chapadinha tabela [14, 2, 3, 9, 11, 23] jogos [14, 2, 3, 9, 11, 20] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - jogo anulado ou cancelado fica de fora: Tuntum 1-0 Maranhão (2024-04-07) [Cancelled]  (Tuntum lost 6 points na 1ª Fase e seus jogos na Semifinal foram anulados)]
 - jogo anulado ou cancelado fica de fora: Maranhão 2-1 Tuntum (2024-04-11) [Cancelled][Pen 6-5]  (Tuntum lost 6 points na 1ª Fase e seus jogos na Semifinal foram anulados)]
 - jogo anulado ou cancelado fica de fora: Sampaio Corrêa 3-3 Maranhão (2024-04-16) [Cancelled]  (O Tuntum lost 6 points na 1ª Fase e seus jogos na Semifinal foram anulados. Consequentemente a final também pois uma nova semifinal será disputada)]
+- Primeira fase: Tuntum -6 ponto(s) (tabela da página: 13 pontos com 5 V e 4 E; punição ou bônus)
 - rebaixados pelo nome escrito no texto da página: Chapadinha, Cordino
 
 ### 2025

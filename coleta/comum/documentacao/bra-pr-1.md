@@ -236,7 +236,50 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- nenhuma
+- 1956: Monte Alegre 1
+- 1956: Ferroviário-PR -1
+- 1963: Cambará 1
+- 1963: Platinense -1
+- 1972: Coritiba -1
+- 1972: Colorado-PR -1
+- 1976: Coritiba 2
+- 1976: Colorado-PR 1
+- 1979: Coritiba 1
+- 1979: Colorado-PR 2
+- 1979: Matsubara 2
+- 1983: Athletico-PR 1
+- 1983: Coritiba 1
+- 1983: Londrina 1
+- 1983: Colorado-PR 1
+- 1986: Coritiba 1
+- 1986: Pinheiros-PR 1
+- 1986: Cascavel -2
+- 1987: Pinheiros-PR 1
+- 1987: Athletico-PR 1
+- 1988: Apucarana 1
+- 1988: Pato Branco -1
+- 1990: Coritiba 2
+- 1990: Grêmio Maringá 1
+- 1992: Athletico-PR 1
+- 1992: Coritiba 1
+- 1993: Paraná 1
+- 1993: Matsubara 1
+- 1993: Cascavel 1
+- 1993: Coritiba 1
+- 1993: Paranavaí -5
+- 1993: Goioerê -1
+- 1997: Athletico-PR 2
+- 1997: Coritiba 1
+- 1997: Iguaçu -5
+- 1998: Athletico-PR 2
+- 2000: Londrina -1
+- 2000: Francisco Beltrão -3
+- 2009: Athletico-PR 2
+- 2009: Coritiba 1
+- 2010: Coritiba 2
+- 2010: Athletico-PR 1
+- 2016: Londrina -6
+- 2017: J.Malucelli -16
 
 ## 7. Correções e decisões (com o motivo)
 

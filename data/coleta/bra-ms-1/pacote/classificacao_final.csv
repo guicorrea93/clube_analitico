@@ -16,19 +16,19 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1980,6,Atlântico (Campo Grande),14,4,4,6,10,23,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1980,7,Taveirópolis,14,3,1,10,9,43,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1980,8,Iguatemiense,14,1,3,10,8,33,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1981,1,Operário-MS,18,13,3,2,42,13,29,0,campeao,RSSSF (classificação geral publicada),
-1981,2,Comercial-MS,18,9,3,6,30,19,21,0,vice,RSSSF (classificação geral publicada),
+1981,1,Operário-MS,18,13,3,2,42,13,30,1,campeao,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
+1981,2,Comercial-MS,18,9,3,6,30,19,22,1,vice,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1981,3,Corumbaense,12,3,2,7,12,21,8,0,,RSSSF (classificação geral publicada),
 1981,4,Taveirópolis,8,0,3,5,3,15,3,0,,RSSSF (classificação geral publicada),
 1981,5,EC Aquidauana,8,1,1,6,4,23,3,0,,RSSSF (classificação geral publicada),
 1982,1,Comercial-MS,20,12,7,1,35,11,31,0,campeao,RSSSF (classificação geral publicada),
-1982,2,Operário-MS,20,10,6,4,41,16,26,0,vice,RSSSF (classificação geral publicada),
-1982,3,Corumbaense,18,10,2,6,28,18,22,0,,RSSSF (classificação geral publicada),
+1982,2,Operário-MS,20,10,6,4,41,16,27,1,vice,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
+1982,3,Corumbaense,18,10,2,6,28,18,23,1,,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1982,4,Comercial (Ponta Porã),18,5,2,11,20,48,12,0,,RSSSF (classificação geral publicada),
 1982,5,Taveirópolis,12,5,1,6,20,21,11,0,,RSSSF (classificação geral publicada),
 1982,6,Operário de Dourados,12,2,3,7,11,19,7,0,,RSSSF (classificação geral publicada),
 1982,7,EC Aquidauana,12,1,1,10,8,30,3,0,,RSSSF (classificação geral publicada),
-1983,1,Operário-MS,33,20,9,4,63,17,49,0,campeao,RSSSF (classificação geral publicada),
+1983,1,Operário-MS,33,20,9,4,63,17,50,1,campeao,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1983,2,Comercial-MS,33,19,7,7,55,17,45,0,vice,RSSSF (classificação geral publicada),
 1983,3,Corumbaense,30,10,10,10,25,28,30,0,,RSSSF (classificação geral publicada),
 1983,4,Operário de Dourados,24,5,7,12,12,29,17,0,,RSSSF (classificação geral publicada),
@@ -87,7 +87,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1996,2,Comercial-MS,14,7,3,4,15,10,24,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1996,3,Marítimos,12,3,1,8,13,24,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1996,4,Ubiratan,8,6,1,1,18,5,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1996,5,Operário de Dourados,8,1,0,7,12,25,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1996,5,Operário de Dourados,8,1,0,7,12,25,2,-1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1997,1,Operário-MS,14,5,7,2,20,14,22,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1997,2,Comercial-MS,14,3,7,4,15,17,16,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1997,3,Taveirópolis,12,4,3,5,12,17,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -158,13 +158,13 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001,11,Maracaju,10,2,4,4,8,12,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2001,12,Riachuelo (Corumbá),8,3,0,5,17,15,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2001,13,Misto,8,1,5,2,7,12,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2001,14,Moreninhas,8,2,1,5,6,28,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2001,14,Moreninhas,8,2,1,5,6,28,4,-3,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2001,15,SE Nova Andradina,10,1,1,8,7,23,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2001,16,União-MS,8,0,2,6,3,20,2,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2002,1,CENE,18,16,1,1,46,15,49,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2002,2,Comercial-MS,18,11,2,5,36,22,35,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2002,3,SERC,16,8,5,3,26,21,29,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2002,4,Ponta Porã,15,6,5,4,25,23,23,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2002,4,Ponta Porã,15,6,5,4,25,23,22,-1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2002,5,Ubiratan,13,7,4,2,21,13,25,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2002,6,Taveirópolis,14,6,3,5,22,18,21,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2002,7,Águia Negra,14,6,2,6,33,25,20,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -178,7 +178,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2002,15,Ivinhema AC,8,2,1,5,15,26,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2002,16,Maracaju,8,2,0,6,9,16,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2002,17,Mundo Novo EC,8,1,3,4,14,14,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2002,18,Moreninhas,8,1,2,5,8,20,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2002,18,Moreninhas,8,1,2,5,8,20,6,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2002,19,Misto,8,0,2,6,4,12,2,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2002,20,Pantanal,8,0,2,6,6,18,2,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2003,1,SERC,15,9,2,4,27,16,29,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -188,7 +188,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2003,5,Coxim,10,5,1,4,11,16,16,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2003,6,Operário-MS,10,4,4,2,15,9,16,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2003,7,Águia Negra,8,4,3,1,12,10,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2003,8,Pantanal,8,4,1,3,14,16,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2003,8,Pantanal,8,4,1,3,14,16,10,-3,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2003,9,Moreninhas,13,4,1,8,17,31,13,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2003,10,Ivinhema AC,8,1,3,4,6,16,6,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2003,11,União-MS,12,4,4,4,21,15,16,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -227,15 +227,15 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2007,2,CENE,24,14,4,6,59,37,46,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2007,3,Operário-MS,22,10,6,6,50,30,36,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2007,4,SERC,22,10,4,8,48,35,34,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2007,5,Coxim,20,12,2,6,41,22,38,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2007,6,Corumbaense,20,8,8,4,40,24,32,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2007,5,Corumbaense,20,8,8,4,40,24,32,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2007,6,Coxim,20,12,2,6,41,22,32,-6,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2007,7,7 de Setembro-MS,20,7,7,6,30,23,28,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2007,8,Costa Rica EC,20,7,6,7,35,31,27,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2007,9,Paranaibense,20,4,5,11,22,52,17,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2007,10,Rio Verde-MS,20,3,2,15,20,68,11,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2007,11,UMJEC,20,2,3,15,21,66,9,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2008,1,Ivinhema,34,20,3,11,60,35,63,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2008,2,Misto,30,14,4,12,40,35,46,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2008,2,Misto,30,14,4,12,40,35,48,2,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2008,3,Costa Rica EC,28,15,4,9,54,39,49,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2008,4,CENE,28,11,8,9,41,31,41,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2008,5,Águia Negra,26,15,6,5,50,30,51,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -388,8 +388,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2018,6,Comercial-MS,10,3,5,2,13,12,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2018,7,União-MS,10,1,6,3,10,14,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2018,8,URSO Mundo Novo,10,1,4,5,6,16,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2018,9,Costa Rica EC,8,3,2,3,11,10,11,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2018,10,Operário de Dourados,8,0,2,6,3,21,2,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2018,9,Operário de Dourados,8,0,2,6,3,21,2,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2018,10,Costa Rica EC,8,3,2,3,11,10,-2,-13,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2019,1,Águia Negra,17,11,2,4,34,15,35,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2019,2,Aquidauanense,17,8,5,4,22,16,29,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2019,3,7 de Setembro-MS,15,7,3,5,25,19,24,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -412,7 +412,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2020,8,Maracaju,11,2,4,5,12,14,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2020,9,Pontaporanense,9,1,1,7,6,17,4,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2020,10,Nova Andradina,9,0,2,7,5,22,2,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2021,1,Costa Rica EC,18,14,3,1,35,6,45,0,campeao,RSSSF (classificação geral publicada),
+2021,1,Costa Rica EC,18,14,3,1,35,6,42,-3,campeao,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 2021,2,Dourados AC,18,12,2,4,31,17,38,0,vice,RSSSF (classificação geral publicada),
 2021,3,Operário-MS,18,9,2,7,35,25,29,0,,RSSSF (classificação geral publicada),
 2021,4,Aquidauanense,18,8,2,8,25,16,26,0,,RSSSF (classificação geral publicada),

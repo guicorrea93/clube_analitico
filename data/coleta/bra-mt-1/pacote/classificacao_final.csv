@@ -90,7 +90,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1976,8,SEI,1,0,0,1,1,2,0,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1976,9,Operário de Dourados,2,0,0,2,0,4,0,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1976,10,CEOV Operário,2,0,0,2,0,5,0,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1977,1,Operário-MS,26,18,6,2,54,18,42,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1977,1,Operário-MS,26,18,6,2,54,18,44,2,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1977,2,Comercial-MS,26,12,11,3,42,20,35,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1977,3,Dom Bosco-MT,26,10,9,7,40,36,29,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1977,4,Mixto,26,11,6,9,28,26,28,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -115,7 +115,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1979,5,Barra do Garças,13,3,6,4,17,17,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1979,6,Estrela d'Oeste,12,2,5,5,9,17,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1979,7,Mato Grosso EC,12,1,4,7,7,24,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1980,1,Mixto,24,16,5,3,59,22,37,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1980,1,Mixto,24,16,5,3,59,22,38,1,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1980,2,União-MT,23,10,7,6,26,13,27,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1980,3,CEOV Operário,23,8,10,5,29,22,26,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1980,4,Barra do Garças,21,7,6,8,25,25,20,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -129,7 +129,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1983,5,Tremendão,12,3,2,7,9,17,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1983,6,Dom Bosco-MT,12,2,3,7,10,18,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1983,7,Barra do Garças,14,2,3,9,6,20,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1984,1,Mixto,23,13,7,3,36,15,33,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1984,1,Mixto,23,13,7,3,36,15,34,1,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1984,2,União-MT,18,7,10,1,23,10,24,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1984,3,CEOV Operário,23,10,9,4,23,16,29,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1984,4,Barra do Garças,18,4,6,8,17,22,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -150,8 +150,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1986,5,Barra do Garças,18,4,6,8,17,24,14,0,,RSSSF (classificação geral publicada),
 1986,6,Atlético-MT,12,2,3,7,10,18,7,0,,RSSSF (classificação geral publicada),
 1986,7,Mato Grosso EC,12,0,3,9,8,41,3,0,,RSSSF (classificação geral publicada),
-1987,1,CEOV Operário,20,14,4,2,32,5,32,0,campeao,RSSSF (classificação geral publicada),
-1987,2,Mixto,20,11,5,4,33,15,27,0,vice,RSSSF (classificação geral publicada),
+1987,1,CEOV Operário,20,14,4,2,32,5,33,1,campeao,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
+1987,2,Mixto,20,11,5,4,33,15,28,1,vice,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1987,3,Dom Bosco-MT,20,8,6,6,21,17,22,0,,RSSSF (classificação geral publicada),
 1987,4,União-MT,20,7,6,7,20,19,20,0,,RSSSF (classificação geral publicada),
 1987,5,Cáceres,14,6,2,6,13,13,14,0,,RSSSF (classificação geral publicada),
@@ -191,13 +191,13 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1991,10,Mixto,18,7,2,9,21,27,16,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1991,11,Tangará,18,5,2,11,20,34,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1991,12,Diamantinense,16,3,2,11,12,27,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1994,1,CEOV Operário,25,15,6,4,47,21,36,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1994,1,CEOV Operário,25,15,6,4,47,21,37,1,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1994,2,Dom Bosco-MT,25,8,11,6,29,23,27,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1994,3,Sorriso EC,22,11,6,5,34,22,28,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1994,4,Sinop,22,11,3,8,24,22,25,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1994,5,Mixto,22,9,6,7,23,22,24,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1994,6,Barra do Garças,20,6,7,7,23,24,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1994,7,Vila Aurora,20,7,6,7,14,13,20,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1994,5,Mixto,22,9,6,7,23,22,25,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1994,6,Vila Aurora,20,7,6,7,14,13,21,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1994,7,Barra do Garças,20,6,7,7,23,24,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1994,8,Juventude-MT,20,5,5,10,17,24,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1994,9,São José-MT,12,5,4,3,13,11,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1994,10,Tangará,12,4,3,5,18,19,11,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -205,7 +205,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1994,12,Cáceres,12,1,7,4,6,9,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1994,13,União-MT,12,1,7,4,9,15,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1994,14,União de Vera,12,0,2,10,4,28,2,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1995,1,CEOV Operário,25,18,5,2,59,15,59,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1995,1,CEOV Operário,25,18,5,2,59,15,62,3,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1995,2,União-MT,26,12,5,9,33,27,41,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1995,3,Sinop,24,11,6,7,39,20,39,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1995,4,Cáceres,24,8,8,8,20,30,32,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -374,7 +374,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2009,6,CRAC-MT,20,9,3,8,32,30,30,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2009,7,Mixto,20,7,4,9,34,40,25,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2009,8,União-MT,19,6,6,7,25,22,24,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2009,9,Operário-MT,14,6,5,3,29,16,23,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2009,9,Operário-MT,14,6,5,3,29,16,17,-6,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2009,10,Mato Grosso EC,14,5,2,7,16,26,17,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2009,11,Sinop,14,3,5,6,15,20,14,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2009,12,Rondonópolis,13,3,4,6,17,22,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -443,10 +443,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2015,4,Rondonópolis,16,5,4,7,19,20,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2015,5,Dom Bosco-MT,14,4,3,7,12,16,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2015,6,Chapada,14,4,1,9,18,23,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2015,7,Sinop,8,3,3,2,8,8,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2015,8,Mixto,8,2,3,3,9,11,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2015,9,União-MT,8,2,3,3,9,11,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2015,10,Cacerense,8,2,2,4,10,17,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2015,7,Mixto,8,2,3,3,9,11,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2015,8,Sinop,8,3,3,2,8,8,8,-4,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+2015,9,Cacerense,8,2,2,4,10,17,0,-8,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+2015,10,União-MT,8,2,3,3,9,11,-7,-16,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2016,1,Luverdense,19,11,6,2,36,11,39,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2016,2,Sinop,19,11,4,4,25,9,37,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2016,3,Cuiabá,15,7,4,4,23,8,25,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -462,7 +462,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2017,2,Sinop,12,8,3,1,25,10,27,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2017,3,Luverdense,10,6,3,1,17,9,21,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2017,4,Dom Bosco-MT,10,4,2,4,17,17,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2017,5,União-MT,8,5,2,1,13,7,17,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2017,5,União-MT,8,5,2,1,13,7,11,-6,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2017,6,Mixto,8,2,2,4,14,16,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2017,7,CEOV Operário,8,2,1,5,7,14,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2017,8,AA Araguaia,8,1,0,7,4,16,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -473,11 +473,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2018,3,Luverdense,13,7,4,2,24,13,25,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2018,4,União-MT,13,2,6,5,9,18,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2018,5,CEOV Operário,11,4,5,2,18,11,17,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2018,6,Dom Bosco-MT,11,4,3,4,15,13,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2018,7,Mixto,11,2,0,9,11,21,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2018,8,AA Araguaia,11,0,2,9,9,22,2,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2018,6,Mixto,11,2,0,9,11,21,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2018,7,AA Araguaia,11,0,2,9,9,22,2,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2018,8,Dom Bosco-MT,11,4,3,4,15,13,-1,-16,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2018,9,Ação,9,4,1,4,9,15,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2018,10,Chapada,9,1,3,5,11,19,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2018,10,Chapada,9,1,3,5,11,19,-24,-30,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2019,1,Cuiabá,15,12,3,0,35,5,39,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2019,2,CEOV Operário,15,7,7,1,19,7,28,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2019,3,União-MT,13,6,4,3,20,12,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",

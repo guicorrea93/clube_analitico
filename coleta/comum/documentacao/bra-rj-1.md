@@ -226,7 +226,21 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- nenhuma
+- 1907: Fluminense -2
+- 1920: São Cristóvão -2
+- 1920: Villa Isabel 2
+- 1987: Fluminense -5
+- 1992: Americano-RJ 1
+- 1992: Itaperuna -6
+- 1993: América de Três Rios -10
+- 1994: Vasco 2
+- 1994: Fluminense 1
+- 1997: Botafogo 4
+- 2004: Olaria -1
+- 2009: Vasco -6
+- 2010: Flamengo -2
+- 2015: Barra Mansa -15
+- 2022: Boavista-RJ -7
 
 ## 7. Correções e decisões (com o motivo)
 

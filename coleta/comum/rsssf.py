@@ -55,6 +55,7 @@ DATA_NUM = re.compile(r"^\s*(?:data:\s*)?(?P<dia>\d{1,2})/(?P<mes>\d{1,2})/(?P<a
 LINHA_TABELA = re.compile(r"^\s*(?P<pos>\d{1,2})\s*[.\-]\s*(?P<nome>\D+?)\s+(?P<j>\d+)\s+(?P<v>\d+)\s+(?P<e>\d+)\s+(?P<d>\d+)\s+(?P<gp>\d+)\s*-\s*(?P<gc>\d+)\s+(?P<pts>-?\d+)")
 # 1988 (empate decidido nos pênaltis): " 1-Náutico  10  6  1/ 1  2  12- 5  21" (empates ganhos / perdidos nos pênaltis)
 LINHA_TABELA_PEN = re.compile(r"^\s*(?P<pos>\d{1,2})\s*[.\-]\s*(?P<nome>\D+?)\s+(?P<j>\d+)\s+(?P<v>\d+)\s+(?P<e1>\d+)\s*/\s*(?P<e2>\d+)\s+(?P<d>\d+)\s+(?P<gp>\d+)\s*-\s*(?P<gc>\d+)\s+(?P<pts>-?\d+)")
+LINHA_TABELA_PUNICAO = re.compile(r"^\s*(?P<pos>\d{1,2})\s*[.\-]\s*(?P<nome>\D+?)\s+(?P<j>\d+)\s+(?P<aj>-\d+|0)\s+(?P<v>\d+)\s+(?P<e>\d+)\s+(?P<d>\d+)\s+(?P<gp>\d+)\s*-\s*(?P<gc>\d+)\s+(?P<pts>-?\d+)")
 # começa com número de posição ("1.", "12-", "3 ") e não com nome de clube que tem número ("4 de Julho")
 COMECA_COM_POSICAO = re.compile(r"^\s*\d+(?!\s+de\s)(?:\s*[.\-]|\s)")
 RODADA = re.compile(r"^(?:(?:round|rodada|matchday|jornada)\s*(\d+)\b|(\d+)\s*(?:ª|a|º|o|st|nd|rd|th)\s*(?:rodada|round)\b)", re.I)
@@ -104,6 +105,15 @@ def linha_tabela(bruta: str) -> dict | None:
         lt = {k: (int(v) if k != "nome" else limpar_nome(v)) for k, v in m.groupdict().items()}
         lt["e"] = lt.pop("e1") + lt.pop("e2")
         return lt
+    # coluna de pontos perdidos entre J e V: "6.Tuntum  14  -6  5  4  5  19- 23  13" (ma2024, pi2023, rn2024, ro2022; revisão
+    # de 23/12, item 3); vale quando J = V + E + D e Pts = pv x V + E + a punição
+    m = LINHA_TABELA_PUNICAO.match(bruta)
+    if m:
+        lt = {k: (int(v) if k != "nome" else limpar_nome(v)) for k, v in m.groupdict().items()}
+        if lt["j"] == lt["v"] + lt["e"] + lt["d"] and any(lt["pts"] == p * lt["v"] + lt["e"] + lt["aj"] for p in (3, 2)):
+            lt.pop("aj")
+            obs = re.sub(r"\s+", " ", re.sub(r"[\d.,%|]+|(?<![A-Za-z])-|-(?![A-Za-z])", " ", bruta[m.end():])).strip()
+            return {**lt, "obs": obs}
     m = CABECA_TABELA.match(bruta)
     if not m:
         return None

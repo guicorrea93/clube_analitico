@@ -240,7 +240,34 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- nenhuma
+- 1975: Remo 2
+- 1975: Paysandu 1
+- 1977: Remo 2
+- 1977: Tuna Luso 1
+- 1980: Paysandu 1
+- 1980: Tuna Luso 2
+- 1981: Paysandu 2
+- 1981: Remo 2
+- 1982: Paysandu 1
+- 1982: Remo 1
+- 1983: Remo 2
+- 1983: Paysandu 3
+- 1985: Paysandu 1
+- 1985: Remo 1
+- 1986: Remo 1
+- 1986: Tuna Luso 1
+- 1988: Tuna Luso 3
+- 1990: Remo 1
+- 1990: Paysandu 2
+- 1991: Remo 4
+- 1991: Tuna Luso 1
+- 1991: Paysandu 1
+- 1997: Paysandu 1
+- 1998: Paysandu 1
+- 1998: Remo 1
+- 1999: Paysandu 1
+- 1999: Tuna Luso 1
+- 2018: Paragominas -3
 
 ## 7. Correções e decisões (com o motivo)
 

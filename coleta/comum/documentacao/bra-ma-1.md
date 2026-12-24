@@ -8,7 +8,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Jogos:** 4600; **gols:** 12261; **gols com autor:** 3236 (26%); **cartões:** 0.
 - **Clubes:** 70; **artilheiros:** 93 temporadas com artilheiro (109 linhas, com empates).
 - **Classificação final:** 67 temporadas; **rodada a rodada:** 13 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 1991 linhas.
+- **Tabelas publicadas guardadas para conferência:** 1999 linhas.
 - **No banco (`db/futebol.db`):** não.
 - **Observação da competição:** 1ª divisão do Rio Grande do Norte, de 1919 a 2026 (sem 1918, não terminado, e 1942, cancelado pela guerra). Título dividido em 1925 (Alecrim e ABC). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 232 tabelas fecham com os jogos e 139 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1948, 1974, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2008, 2009, 2010, 2012, 2013, 2014, 2015, 2021.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 232 tabelas fecham com os jogos e 140 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1948, 1974, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2008, 2009, 2010, 2012, 2013, 2014, 2015, 2021, 2024.
 - Temporadas sem tabela para conferir: 1918, 1920, 1922, 1923, 1926, 1927, 1928, 1930, 1932, 1933, 1934, 1935, 1937, 1938, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1963, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1976, 2011, 2023, 2025.
 - Temporadas com menos jogos do que o ogol: nenhuma.
 
@@ -242,7 +242,44 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- nenhuma
+- 1978: Sampaio Corrêa 1
+- 1979: Maranhão 1
+- 1979: Sampaio Corrêa 2
+- 1981: Moto Club 4
+- 1981: Maranhão 2
+- 1982: Moto Club 2
+- 1982: Maranhão 1
+- 1982: Tocantins-MA 2
+- 1984: Sampaio Corrêa 1
+- 1984: Moto Club 1
+- 1986: Sampaio Corrêa 2
+- 1986: Tupan 1
+- 1988: Tocantins-MA -10
+- 1989: Maranhão 1
+- 1989: Sampaio Corrêa 1
+- 1989: Caxiense 1
+- 1990: Sampaio Corrêa 2
+- 1991: Sampaio Corrêa 1
+- 1991: Bacabal 1
+- 1992: Sampaio Corrêa -1
+- 1992: Maranhão 1
+- 1992: Pinheiro-MA -6
+- 1995: Coroatá 1
+- 1995: Sampaio Corrêa -3
+- 1996: Americano-MA -5
+- 1998: Sampaio Corrêa 2
+- 1998: Bacabal 2
+- 1998: Moto Club 2
+- 1999: Sampaio Corrêa 2
+- 1999: Moto Club 1
+- 2000: Sampaio Corrêa 1
+- 2003: Imperatriz 2
+- 2008: Sampaio Corrêa -1
+- 2012: Cordino -6
+- 2012: São José-MA -3
+- 2012: Moto Club -6
+- 2012: Sabiá -3
+- 2024: Tuntum -6
 
 ## 7. Correções e decisões (com o motivo)
 

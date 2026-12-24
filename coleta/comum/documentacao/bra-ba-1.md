@@ -229,7 +229,22 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- nenhuma
+- 1951: Guarany-BA -2
+- 1965: Botafogo-BA -2
+- 1977: Bahia 1
+- 1977: Vitória -1
+- 1977: Galícia 1
+- 1977: Itabuna-BA -1
+- 1985: Bahia -2
+- 1988: Bahia 3
+- 1988: Vitória 1
+- 1988: Serrano-BA 1
+- 1989: Vitória 2
+- 1989: Bahia 2
+- 1997: São Francisco 1996 -5
+- 2008: Fluminense-BA -6
+- 2009: Madre de Deus -6
+- 2009: Feirense -6
 
 ## 7. Correções e decisões (com o motivo)
 

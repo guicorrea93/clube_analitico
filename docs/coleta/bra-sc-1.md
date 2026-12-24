@@ -119,7 +119,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2023 | RSSSF + ogol | 12 | 80 (80) | 145 | 0 | 1 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | ogol | 12 | 80 (80) | 203 | 0 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | RSSSF + ogol | 12 | 74 (74) | 158 | 0 | 2 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2026 | RSSSF + ogol | 12 | 70 (70) | 168 | 158 | 4 / 8 | Barra-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2026 | RSSSF + ogol | 12 | 70 (70) | 168 | 158 | 6 / 8 | Barra-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
 
@@ -969,6 +969,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 - Próspera — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Próspera)
+- 2º Turno: Figueirense com 9 pontos na tabela (+3), mas a linha não fecha com os jogos lidos: sem ajuste
 - vice pela Wikipédia: Avaí (Futebol Nacional (Avaí) e Wikipédia (Avaí); o 2º da tabela é o América-SC)
 
 ### 1973
@@ -1093,6 +1094,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Palmitos — clube que o ogol não tem; entra só pela RSSSF
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 - Xanxerense — clube que o ogol não tem; entra só pela RSSSF
+- Fase final: Joinville +1 ponto(s) (tabela da página: 7 pontos com 2 V e 2 E; punição ou bônus)
 
 ### 1978
 
@@ -1161,6 +1163,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paysandu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paysandu-SC)
 - 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Concordiense 0-2 Criciúma
+- Fase final: Joinville +1 ponto(s) (tabela da página: 10 pontos com 3 V e 3 E; a página fala em pontos de bônus)
 - vice pela Wikipédia: Chapecoense (Futebol Nacional (Chapecoense) e Wikipédia (Chapecoense); o 2º da tabela é o Internacional-SC)
 
 ### 1979
@@ -1499,6 +1502,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Hercílio Luz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Hercílio Luz)
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
+- Segunda fase / Grupo 3: Joinville +1 ponto(s) (tabela da página: 7 pontos com 3 V e 0 E; punição ou bônus)
+- Segunda fase / Grupo 3: Brusque +1 ponto(s) (tabela da página: 6 pontos com 2 V e 1 E; punição ou bônus)
+- Segunda fase / Grupo 4: Figueirense +1 ponto(s) (tabela da página: 11 pontos com 4 V e 2 E; punição ou bônus)
+- Segunda fase / Grupo 4: Avaí +1 ponto(s) (tabela da página: 5 pontos com 1 V e 2 E; punição ou bônus)
+- Segunda fase / Grupo 5: Blumenau +1 ponto(s) (tabela da página: 9 pontos com 2 V e 4 E; punição ou bônus)
+- Segunda fase / Grupo 5: Juventus Jaraguá +1 ponto(s) (tabela da página: 6 pontos com 1 V e 3 E; punição ou bônus)
 
 ### 1992
 
@@ -1574,6 +1583,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Tubarão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tubarão FC)
 - 3 datas corrigidas (datas_corrigidas.csv; ex.: Tubarão FC x Figueirense 1994-05-22 -> 1994-05-25, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
+- Repescagem: Criciúma +1 ponto(s) (tabela da página: 10 pontos com 2 V e 5 E; punição ou bônus)
 
 ### 1995
 
@@ -1708,6 +1718,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Tubarao — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tubarão FC)
 - 114 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Avaí 2-1 Chapecoense
+- Fase final: Avaí +2 ponto(s) (tabela da página: 4 pontos com 0 V e 2 E; a página fala em pontos de bônus)
 
 ### 1999
 
@@ -1872,6 +1883,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Internacional-SC 0-1 Fraiburgo (2000-12-03)
 - só na RSSSF (não achado no ogol): Atlético Alto Vale 1-1 Tubarão FC (2000-12-07)
 - só na RSSSF (não achado no ogol): Tubarão FC 1-0 Atlético Alto Vale (2000-12-10)
+- Segunda fase: Criciúma +1 ponto(s) (tabela da página: 10 pontos com 2 V e 3 E; a página fala em pontos de bônus)
+- Segunda fase: Tubarão FC +1 ponto(s) (tabela da página: 6 pontos com 1 V e 2 E; a página fala em pontos de bônus)
 
 ### 2002
 
@@ -1943,6 +1956,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Primeira fase / Grupo B: Chapecoense tabela [10, 6, 1, 3, 15, 13] jogos [10, 5, 1, 4, 15, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Figueirense
+- Primeira fase / Grupo B: Chapecoense com 16 pontos na tabela (-3), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2004
 
@@ -1961,6 +1975,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / -: Metropolitano tabela [22, 6, 5, 11, 29, 39] jogos [22, 6, 5, 11, 29, 40] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Marcílio Dias tabela [22, 4, 7, 11, 23, 38] jogos [22, 4, 7, 11, 24, 39] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Metropolitano x Chapecoense, ogol 2007-02-22); fica a do ogol
+- classificação geral da página: Próspera -12 ponto(s) no total (7 pontos com 5 V e 4 E)
 
 ### 2008
 
@@ -1974,11 +1989,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Hermann Aichinger tabela [22, 6, 7, 9, 30, 38] jogos [22, 6, 7, 9, 30, 36] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - mando invertido no ogol — RSSSF Marcílio Dias 1-5 Criciúma, ogol Criciúma 5-1 Marcílio Dias (2008-02-27); fica a RSSSF
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Figueirense
+- Primeira fase: Juventus Jaraguá -3 ponto(s) (tabela da página: 6 pontos com 2 V e 3 E; punição ou bônus)
+- Segunda fase: Guarani-SC -1 ponto(s) (tabela da página: 5 pontos com 1 V e 3 E; punição ou bônus)
 
 ### 2009
 
 - tabela publicada x jogos — Fase final / -: Avaí tabela [26, 14, 6, 6, 43, 31] jogos [26, 14, 6, 6, 46, 31] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Chapecoense tabela [26, 14, 5, 7, 49, 33] jogos [26, 14, 5, 7, 49, 36] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- Semifinal: Avaí +1 ponto(s) (tabela da página: 11 pontos com 3 V e 1 E; punição ou bônus)
+- Semifinal: Criciúma +1 ponto(s) (tabela da página: 3 pontos com 0 V e 2 E; punição ou bônus)
 
 ### 2010
 
@@ -2048,6 +2067,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar corrigido pelo ogol — Metropolitano x Avaí (2011-01-30): RSSSF 2-2, ogol 0-0; fica o do ogol, que fecha com a tabela publicada
 - placar corrigido pelo ogol — Marcílio Dias x Brusque (2011-01-30): RSSSF 0-0, ogol 2-2; fica o do ogol, que fecha com a tabela publicada
 - vencedor da final pelos jogos (Criciúma) diferente do campeão oficial (Chapecoense); fica o oficial
+- classificação geral da página: Imbituba -4 ponto(s) no total (11 pontos com 3 V e 6 E)
 
 ### 2012
 
@@ -2071,6 +2091,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2015
 
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Figueirense
+- Primeira fase: Marcílio Dias -6 ponto(s) (tabela da página: 2 pontos com 2 V e 2 E; punição ou bônus)
+- Primeira fase: Avaí -6 ponto(s) (tabela da página: 1 pontos com 1 V e 4 E; punição ou bônus)
+- Segunda fase: Joinville -4 ponto(s) (tabela da página: 19 pontos com 7 V e 2 E; punição ou bônus)
 - "Os dois últimos são rebaixad" na página, mas Metropolitano joga a edição seguinte: não marcado
 - "Os dois últimos são rebaixad" na página, mas Criciúma joga a edição seguinte: não marcado
 
@@ -2148,6 +2171,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em QUARTERFINALS:: Chapecoense 1-0 Hercílio Luz (2021-04-29)
 - só na RSSSF (não achado no ogol): Brusque 1-0 Joinville (2021-04-28)
 - só na RSSSF (não achado no ogol): Juventus Jaraguá 0-1 Marcílio Dias (2021-04-28)
+- Primeira fase: Hercílio Luz -3 ponto(s) (tabela da página: 9 pontos com 3 V e 3 E; punição ou bônus)
 
 ### 2022
 

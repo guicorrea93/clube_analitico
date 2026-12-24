@@ -293,12 +293,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1998
 
-- sem ocorrências
+- Fase final: São Raimundo-RR +1 ponto(s) (tabela da página: 1 pontos com 0 V e 0 E; punição ou bônus)
 
 ### 1999
 
 - tabela publicada x jogos — Segunda fase / -: Baré tabela [3, 2, 1, 0, 6, 3] jogos [3, 2, 1, 0, 5, 3] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Progresso-RR tabela [3, 0, 0, 3, 0, 5] jogos [3, 0, 0, 3, 0, 4] — há jogo do clube sem conferência no ogol
+- Segunda fase: Rio Negro-RR +1 ponto(s) (tabela da página: 5 pontos com 1 V e 1 E; punição ou bônus)
 
 ### 2000
 
@@ -368,6 +369,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando invertido no ogol — RSSSF Progresso-RR 0-3 São Raimundo-RR, ogol São Raimundo-RR 3-0 Progresso-RR (2009-05-09); fica a RSSSF
 - mando invertido no ogol — RSSSF São Raimundo-RR 3-0 Atlético Roraima, ogol Atlético Roraima 0-3 São Raimundo-RR (2009-05-16); fica a RSSSF
 - placar diferente no ogol — Atlético Roraima x Rio Negro-RR (2009-03-28): RSSSF 6-0, ogol 3-0; fica o da RSSSF
+- classificação geral da página: Atlético Roraima -1 ponto(s) no total (22 pontos com 7 V e 2 E)
 
 ### 2010
 
@@ -410,7 +412,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2014
 
-- sem ocorrências
+- 1º Turno: Rio Negro-RR -3 ponto(s) (tabela da página: 4 pontos com 2 V e 1 E; punição ou bônus)
 
 ### 2015
 

@@ -217,7 +217,19 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- nenhuma
+- 1992: Fortaleza -5
+- 1992: Quixadá -5
+- 1994: América-CE -1
+- 1997: Ceará 4
+- 1997: Fortaleza 1
+- 1997: Ferroviário-CE 1
+- 1997: Portuguesa-CE -5
+- 2012: Crateús -13
+- 2013: Horizonte 2
+- 2013: Ferroviário-CE 1
+- 2014: Fortaleza 2
+- 2014: Guarani de Juazeiro 1
+- 2018: Horizonte -1
 
 ## 7. Correções e decisões (com o motivo)
 

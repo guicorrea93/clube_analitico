@@ -29,6 +29,7 @@ import clubes_mg1  # noqa: E402
 import gols as gols_rsssf  # noqa: E402
 import rsssf_mg1  # noqa: E402
 import datas_corrigidas  # noqa: E402
+import punicoes  # noqa: E402
 import wiki  # noqa: E402
 from edicoes import ANOS, NOME_OFICIAL, NOME_PADRAO, PACOTE, PASTA_DADOS, RELATORIO, SLUG  # noqa: E402
 from rsssf_mg1 import rsssf  # noqa: E402
@@ -872,7 +873,7 @@ def _achar_vice(ano, partidas: list[Partida], wiki: str) -> str | None:
 
 
 def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes: dict[str, int], campeao: str | None,
-                  log: list[str]) -> list[dict]:
+                  log: list[str], ajustes_fase: dict | None = None) -> list[dict]:
     """Campeão, co-campeões e vice em cima (D-02); depois a fase alcançada e, na mesma fase, os pontos da última fase que o
     clube jogou (a tabela da fase final, triangular ou hexagonal: D-02), os pontos sem a fase classificatória, o total
     (com punições), vitórias, saldo e gols pró.
@@ -919,9 +920,12 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
     # pontos sem a fase classificatória e o torneio de rebaixamento (que só parte dos clubes jogou): desempatam antes do
     # total (1921: o Luzitano, que jogou o torneio eliminatório, passava o Atlético, vice)
     camp_nivel = campanha([p for p in partidas if ordem_fase[p.fase] >= 1])
+    ajustes_fase = ajustes_fase or {}
+    def aj(c, fases):   # punições e bônus das fases dadas (punicoes.das_tabelas)
+        return sum(d for (f, k), d in ajustes_fase.items() if k == c and f in fases)
     def pts_nivel(c):
         x = camp_nivel.get(c)
-        return pv * x[1] + x[2] if x else 0
+        return pv * x[1] + x[2] + aj(c, {f for f, o in ordem_fase.items() if o >= 1}) if x else 0
     # pontos da última fase que o clube jogou (a de alcance igual ao dele): a tabela da fase final ordena quem chegou a ela
     na_ultima: dict[str, list] = defaultdict(list)
     for p in partidas:
@@ -939,7 +943,7 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         if not any(p.fase in fases_liga for p in na_ultima[c]):
             return 0
         x = campanha(na_ultima[c]).get(c)
-        return pv * x[1] + x[2] if x else 0
+        return pv * x[1] + x[2] + aj(c, {p.fase for p in na_ultima[c]}) if x else 0
     def chave(c):
         x = camp[c]
         return (c != campeao, c not in co, c != vice, -alcance[c], -pts_ultima(c), -pts_nivel(c), -pts(c), -x[1],
@@ -1164,7 +1168,6 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         if p.gols and p.gm is not None and len(p.gols) != p.gm + p.gv:
             p.gols = []
     ids = {x for p in partidas for x in (p.mandante, p.visitante)}
-    ajustes = {}   # sem punições lidas da Wikipédia
     # campeão: vencedor da final; conferido com a RSSSF e a Wikipédia (final empatada sem pênaltis: vale a lista oficial)
     # datas por jogo com a fonte (data/coleta/<slug>/datas_corrigidas.csv): os confrontos com dois jogos no mesmo dia, pelo
     # Futebol Nacional (BRARJ1-007)
@@ -1197,7 +1200,10 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     elif oficial and campeao != oficial:
         log.append(f"{ano}: vencedor da final pelos jogos ({nome(campeao)}) diferente do campeão oficial ({nome(oficial)}); fica o oficial")
         campeao = oficial
-    final = classificacao(ano, partidas, tabs, ajustes, campeao, log)
+    # punições e bônus de pontos pelas tabelas publicadas (revisão de 23/12, item 3; coleta/comum/punicoes.py)
+    ajustes_fase = punicoes.das_tabelas(ano, partidas, tabs, pontos_vitoria(ano), campanha, nome, log)
+    ajustes = punicoes.total(ajustes_fase)
+    final = classificacao(ano, partidas, tabs, ajustes, campeao, log, ajustes_fase)
     conf = conferir(ano, partidas, tabs)
     return {"partidas": partidas, "tabelas": tabelas, "tabs": tabs, "final": final, "conf": conf, "rs": rs, "og": og,
             "mapa": mapa, "campeao": campeao, "ajustes": ajustes}

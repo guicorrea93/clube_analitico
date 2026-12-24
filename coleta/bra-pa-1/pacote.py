@@ -180,7 +180,7 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
         if str(ano) in SEM_VICE:
             vice = ""
         fontes = " + ".join(x for x, ok in (("RSSSF Brasil", bool(e["rs"])), ("ogol", bool(e["og"])),
-                                               ("ESPN", any("espn:" in p.fonte_id for p in ps)), ("Wikipédia", bool(e["ajustes"]))) if ok)
+                                               ("ESPN", any("espn:" in p.fonte_id for p in ps)), ("Wikipédia", bool(e.get("ajustes_wiki")))) if ok)
         obs = list(OBS_EDICAO.get(str(ano), []))
         nome_campeao = nome(campeao) if campeao else ""
         if not ps and str(ano) in PODIO_SEM_JOGOS:   # edição sem jogos em nenhuma fonte: campeão e vice das listas

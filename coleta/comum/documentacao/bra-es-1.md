@@ -297,7 +297,22 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- nenhuma
+- 1977: Desportiva-ES 1
+- 1978: Rio Branco-ES 1
+- 1978: Desportiva-ES 1
+- 1979: Desportiva-ES 1
+- 1979: Vitória-ES 1
+- 1986: Desportiva-ES 1
+- 1986: Guarapari 1
+- 1995: Desportiva-ES 1
+- 1995: Alfredo Chaves 1
+- 2009: GEL -6
+- 2010: Jaguaré -3
+- 2011: Aracruz -6
+- 2012: Linhares FC -6
+- 2014: Conilon -2
+- 2015: São Mateus -6
+- 2016: Desportiva-ES -4
 
 ## 7. Correções e decisões (com o motivo)
 

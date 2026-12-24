@@ -250,6 +250,7 @@ como na RSSSF.
 ### 1913 LPF
 
 - 4 jogos do Santos ficam de fora — abandonou a competição; jogos cancelados (FN)
+- Fase única: Germânia +1 ponto(s) (tabela da página: 5 pontos com 2 V e 0 E; punição ou bônus)
 
 ### 1913 APEA
 
@@ -295,6 +296,7 @@ como na RSSSF.
 
 - jogo cancelado fica de fora: Ypiranga-SP 5-3 Mackenzie-SP — 3º jogo do par, fora da tabela publicada (RSSSF e FN; QS-006)
 - jogo cancelado fica de fora: AA das Palmeiras 1-4 Palmeiras — 3º jogo do par, fora da tabela publicada (RSSSF e FN; QS-006)
+- Fase única: Palmeiras com 8 pontos na tabela (+2), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 1917
 
@@ -360,6 +362,7 @@ como na RSSSF.
 - tabela publicada x jogos — Fase única / -: Paulistano-SP tabela [22, 19, 1, 2, 98, 14] jogos [22, 19, 1, 2, 95, 12] — placar diverge entre RSSSF e ogol em Ypiranga-SP x Paulistano-SP (None-None x 2-3) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase única / -: Ypiranga-SP tabela [22, 9, 4, 9, 35, 58] jogos [22, 9, 4, 9, 33, 55] — placar diverge entre RSSSF e ogol em Ypiranga-SP x Paulistano-SP (None-None x 2-3) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - Ypiranga-SP 2-3 Paulistano-SP — pontos para o Ypiranga-SP (FN)
+- Fase única: SC Internacional-SP -2 ponto(s) (tabela da página: 8 pontos com 4 V e 2 E; punição ou bônus)
 
 ### 1922
 
@@ -409,6 +412,7 @@ como na RSSSF.
 - só na RSSSF (não achado no ogol): Minas Gerais FC 3-2 Palmeiras (1924-05-03)
 - 2 jogos do Palmeiras ficam de fora — o Palestra Itália abandonou a competição; jogos cancelados (FN)
 - campeão pela lista oficial, Corinthians; o 1º pela soma dos jogos da última fase é Santos (desempate, jogo extra ou pontos tirados fora de campo)
+- 3. AA das Palmeiras  0 eliminated: Germânia com 7 pontos na classificação geral (+2), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1925
 
@@ -513,6 +517,7 @@ como na RSSSF.
 - Independência-SP sem placar Paulista — pontos para o Independência-SP (W.O. ("0 x WO" na página; FN: o Paulista entregou os pontos) (SP-018))
 - AA São Bento sem placar Portuguesa Santista — pontos para o AA São Bento (W.O. ("0 x WO" na página; FN: o Portuguesa Santista entregou os pontos) (SP-018))
 - jogo que faltava: AA das Palmeiras 3-2 Atlético Santista (1929-04-28, Fase única) — FN (SP-018)
+- Fase única: Independência-SP +2 ponto(s) (tabela da página: 23 pontos com 8 V e 5 E; punição ou bônus)
 
 ### 1930
 
@@ -589,6 +594,8 @@ como na RSSSF.
 - jogo só no ogol, incluído em Fase única: Palmeiras 1-0 Corinthians (1937-04-25)
 - jogo só no ogol, incluído em Fase única: Corinthians 0-0 Palmeiras (1937-05-02)
 - jogo só no ogol, incluído em Fase única: Palmeiras 2-1 Corinthians (1937-05-09)
+- Fase única: Luzitano-SP com 5 pontos na tabela (+2), fora da ordem da tabela (erro da página?): sem ajuste
+- Fase única: CA Paulista com 7 pontos na tabela (+1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1936 APEA
 
@@ -609,6 +616,7 @@ como na RSSSF.
 - tabela publicada x jogos — Fase única / -: São Paulo tabela [10, 3, 2, 5, 19, 23] jogos [10, 6, 2, 2, 30, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase única / -: Luzitano-SP tabela [10, 2, 0, 8, 12, 38] jogos [10, 2, 1, 7, 14, 38] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - 1 jogos do Estudantes de São Paulo ficam de fora — abandonou a competição e juntou-se ao São Paulo; jogo cancelado (FN)
+- Fase única: Ypiranga-SP -1 ponto(s) (tabela da página: 7 pontos com 4 V e 0 E; punição ou bônus)
 
 ### 1939
 
@@ -1151,6 +1159,8 @@ como na RSSSF.
 - tabela publicada x jogos — 2º Turno / -: XV de Piracicaba tabela [30, 9, 6, 15, 38, 63] jogos [30, 8, 7, 15, 36, 58] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / -: Prudentina tabela [30, 9, 5, 16, 38, 65] jogos [30, 10, 5, 15, 40, 63] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / -: Taubaté tabela [30, 4, 5, 21, 27, 73] jogos [30, 4, 5, 21, 24, 71] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- 2º Turno: Santos com 54 pontos na classificação geral (+1), mas a linha não fecha com os jogos lidos: sem ajuste
+- 2º Turno: São Paulo com 40 pontos na classificação geral (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1963
 
@@ -1457,6 +1467,7 @@ como na RSSSF.
 - tabela publicada x jogos — 2º Turno / -: Corinthians tabela [13, 5, 3, 5, 9, 14] jogos [13, 5, 2, 6, 9, 14] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / -: São Bento tabela [13, 2, 4, 7, 8, 21] jogos [13, 3, 2, 8, 9, 22] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - data corrigida — São Paulo 1-0 São Bento: 1974-09-28 -> 1974-08-28: o São Bento jogava outro jogo em 1974-09-28; data do Futebol Nacional (SP-021)
+- 1º Turno: Guarani -1 ponto(s) (tabela da página: 12 pontos com 4 V e 5 E; punição ou bônus)
 
 ### 1975
 
@@ -1478,6 +1489,7 @@ como na RSSSF.
 - jogo só no ogol, incluído em Primeiro Turno: América-SP 2-0 Ferroviária-SP (1976-02-22)
 - jogo só no ogol, incluído em Segundo Turno: Corinthians 1-0 São Bento (1976-07-11)
 - 66 jogos da fase "2º Turno" passam para "Fase final" (FASE_ANO/FASE_JOGO)
+- Fase final: Guarani +1 ponto(s) (tabela da página: 13 pontos com 2 V e 8 E; punição ou bônus)
 
 ### 1977
 
@@ -1714,12 +1726,14 @@ como na RSSSF.
 - tabela publicada x jogos — 2º Turno / -: Catanduvense tabela [26, 2, 7, 17, 10, 47] jogos [26, 1, 7, 18, 9, 48] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / Grupo 1: São Paulo tabela [12, 6, 5, 1, 0, 14] jogos [6, 5, 1, 0, 14, 4] — a tabela conta 12 jogos e as fontes trazem 6
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de São Paulo x Palmeiras na FINAL sempre na mesma ordem) — ogol Palmeiras 2-4 São Paulo (1992-12-05)
+- Segunda fase / Grupo 1: São Paulo com 4 pontos na tabela (-13), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 1993
 
 - mando invertido no ogol — RSSSF GE Novorizontino 2-3 Santos, ogol Santos 3-2 GE Novorizontino (1993-05-23); fica a RSSSF
 - mando invertido no ogol — RSSSF Santos 2-3 GE Novorizontino, ogol GE Novorizontino 3-2 Santos (1993-05-30); fica a RSSSF
 - placar diferente no ogol — Palmeiras x Corinthians (1993-06-12): RSSSF 3-0, ogol 4-0; fica o da RSSSF
+- Segunda fase / Grupo 1: Palmeiras +1 ponto(s) (tabela da página: 13 pontos com 6 V e 0 E; punição ou bônus)
 
 ### 1994
 
@@ -1745,6 +1759,7 @@ como na RSSSF.
 - jogo só no ogol, incluído em Schedule of Championship of São Paulo 1995 - Final Fase: / Group 1: Mogi Mirim 1-0 Guarani (1995-07-16)
 - jogo só no ogol, incluído em FINAL: Palmeiras 1-2 Corinthians (1995-08-06)
 - placar corrigido — Santos 4-2 -> 4-1 Ponte Preta (1995-03-20): FN e ogol (QS-012)
+- classificação geral da página: Portuguesa +1 ponto(s) no total (10 pontos com 3 V e 0 E)
 
 ### 1996
 
@@ -1799,6 +1814,7 @@ como na RSSSF.
 - Uniao SJ — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Uniao SJ)
 - placar diferente no ogol — Rio Branco-SP x São José-SP (1999-01-31): RSSSF 3-1, ogol 2-1; fica o da RSSSF
 - placar corrigido — Rio Branco-SP 3-1 -> 2-1 São José-SP (1999-01-31): FN e ogol (QS-012)
+- Primeira fase / Grupo 1: União Barbarense com 18 pontos na tabela (-2), mas a linha não fecha com os jogos lidos: sem ajuste
 - Araçatuba tem a marca de rebaixado na RSSSF, mas jogou a 1ª divisão em 2000: não caiu (SP-015)
 - União São João tem a marca de rebaixado na RSSSF, mas jogou a 1ª divisão em 2000: não caiu (SP-015)
 
@@ -1835,6 +1851,7 @@ como na RSSSF.
 - só na RSSSF (não achado no ogol): Portuguesa Santista 2-2 Francana (2002-06-05)
 - 2 jogos da fase "Fase única" passam para "Repescagem" (FASE_ANO/FASE_JOGO)
 - campeão pela lista oficial, Ituano; o 1º pela soma dos jogos da última fase é Francana (desempate, jogo extra ou pontos tirados fora de campo)
+- Fase única: União Barbarense com 27 pontos na tabela (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 - Portuguesa Santista tem a marca de rebaixado na RSSSF, mas jogou a 1ª divisão em 2003: não caiu (SP-015)
 - fora da classificação (só jogou contra a A1 a repescagem/rebaixamento): Francana (RC4-014)
 
@@ -1855,6 +1872,7 @@ como na RSSSF.
 - placar diferente no ogol — Paulista x Ponte Preta (2004-03-20): RSSSF 2-2, ogol 4-3; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Juventus-SP x Ponte Preta, ogol 2004-02-11); fica a do ogol
 - só na RSSSF (não achado no ogol): Juventus-SP None-None Ponte Preta (2004-01-31)
+- Primeira fase / Grupo 2: Oeste com 2 pontos na tabela (-8), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 2005
 
@@ -1870,6 +1888,8 @@ como na RSSSF.
 - mando invertido no ogol — RSSSF São Paulo 5-0 Portuguesa Santista, ogol Portuguesa Santista 0-5 São Paulo (2005-02-24); fica a RSSSF
 - mando invertido no ogol — RSSSF Portuguesa Santista 3-2 Paulista, ogol Paulista 2-3 Portuguesa Santista (2005-02-27); fica a RSSSF
 - mando invertido no ogol — RSSSF Corinthians 6-1 União São João, ogol União São João 1-6 Corinthians (2005-03-05); fica a RSSSF
+- Fase única: América-SP -6 ponto(s) (tabela da página: 22 pontos com 8 V e 4 E; punição ou bônus)
+- Fase única: Atlético Sorocaba com 16 pontos na tabela (+3), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2006
 
@@ -1888,6 +1908,7 @@ como na RSSSF.
 
 - data da FPF (oficial) em 2 jogos (QS-008): Guaratinguetá x Paulista 2008-02-01 -> 2008-01-31; Guaratinguetá x São Caetano 2008-02-21 -> 2008-02-20
 - 6 jogos da FPF sem par no pacote (ex.: Noroeste x Mirassol, 12/04/2008, fase 2)
+- classificação geral da página: São Paulo -3 ponto(s) no total (38 pontos com 12 V e 5 E)
 
 ### 2009
 
@@ -2017,6 +2038,7 @@ como na RSSSF.
 - data da FPF (oficial) em 1 jogos (QS-008): São Caetano x São Bento 2018-02-25 -> 2018-02-24
 - 11 jogos da FPF sem par no pacote (ex.: Mirassol x Red Bull Bragantino II, 17/03/2018, fase QUARTAS DE FINAL)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Corinthians
+- Final: Corinthians com 30 pontos na tabela (-2), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 2019
 

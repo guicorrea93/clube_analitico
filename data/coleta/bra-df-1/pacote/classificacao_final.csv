@@ -239,8 +239,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1997,8,Dom Pedro,18,4,3,11,18,31,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1997,9,Braz FC,18,3,4,11,20,40,13,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1997,10,Bandeirante-DF,18,2,6,10,16,35,12,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1998,1,Gama,24,16,6,2,46,15,54,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1998,2,Guará,24,12,7,5,28,18,43,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1998,1,Gama,24,16,6,2,46,15,55,1,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1998,2,Guará,24,12,7,5,28,18,44,1,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1998,3,Ceilandense,24,10,5,9,30,31,35,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1998,4,Taguatinga,24,9,7,8,24,23,34,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1998,5,Dom Pedro,18,6,4,8,21,25,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -279,7 +279,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001,8,AD Guará,18,4,4,10,17,26,16,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2001,9,Dom Pedro,18,2,5,11,12,25,11,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2001,10,Brasília,18,1,3,14,14,46,6,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2002,1,Candango EC,26,19,7,0,58,14,64,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2002,1,Candango EC,26,19,7,0,58,14,62,-2,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2002,2,Gama,10,5,4,1,17,11,19,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2002,3,Brasiliense,10,4,2,4,16,12,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2002,4,Bandeirante-DF,26,8,8,10,37,42,32,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -307,9 +307,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2004,3,Gama,14,7,3,4,26,15,24,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2004,4,Ceilândia,12,6,2,4,26,24,20,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2004,5,Dom Pedro,11,5,1,5,20,22,16,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2004,6,Unaí EC,12,4,3,5,15,17,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2004,7,Luziânia,11,4,3,4,18,21,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2004,8,Sobradinho,11,3,4,4,11,14,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2004,6,Sobradinho,11,3,4,4,11,14,16,3,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+2004,7,Unaí EC,12,4,3,5,15,17,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2004,8,Luziânia,11,4,3,4,18,21,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2004,9,Paranoá,12,2,6,4,14,17,12,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2004,10,Bandeirante-DF,11,3,2,6,15,23,11,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2004,11,Guará,11,3,2,6,12,20,11,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -343,7 +343,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2007,5,Unaí EC,14,5,3,6,16,20,18,0,,RSSSF (classificação geral publicada),
 2007,6,Dom Pedro,14,5,2,7,25,29,17,0,,RSSSF (classificação geral publicada),
 2007,7,Paranoá,14,3,2,9,17,29,11,0,rebaixado,RSSSF (classificação geral publicada),
-2007,8,Luziânia,14,2,4,8,14,20,10,0,rebaixado,RSSSF (classificação geral publicada),
+2007,8,Luziânia,14,2,4,8,14,20,7,-3,rebaixado,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 2008,1,Brasiliense,14,9,3,2,28,12,30,0,campeao,RSSSF (classificação geral publicada),
 2008,2,Dom Pedro,14,7,5,2,19,11,26,0,vice,RSSSF (classificação geral publicada),
 2008,3,Ceilândia,14,7,3,4,24,20,24,0,,RSSSF (classificação geral publicada),

@@ -108,7 +108,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1977,6,Vitória do Mar,19,5,6,8,11,21,16,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1977,7,Tupan,17,3,4,10,7,25,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1977,8,São José (São Luís),24,2,5,17,11,53,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1978,1,Sampaio Corrêa,23,10,12,1,25,5,32,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1978,1,Sampaio Corrêa,23,10,12,1,25,5,33,1,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1978,2,Moto Club,24,12,6,6,36,17,30,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1978,3,Maranhão,24,13,8,3,29,8,34,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1978,4,Tupan,21,3,6,12,10,23,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -116,8 +116,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1978,6,Ferroviário-MA,15,2,9,4,12,15,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1978,7,Vitória do Mar,15,3,2,10,7,26,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1978,8,Caxias (Caxias),15,2,4,9,6,28,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1979,1,Maranhão,14,9,4,1,26,6,22,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1979,2,Sampaio Corrêa,14,9,4,1,32,8,22,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1979,1,Maranhão,14,9,4,1,26,6,23,1,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1979,2,Sampaio Corrêa,14,9,4,1,32,8,24,2,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1979,3,Moto Club,13,6,4,3,30,4,16,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1979,4,Vitória do Mar,13,3,2,8,12,36,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1979,5,Tupan,10,2,1,7,6,20,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -132,22 +132,22 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1980,8,São José (São Luís),15,3,5,7,10,37,11,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1980,9,Ajax-MA,13,2,3,8,9,22,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1980,10,Vitória do Mar,15,1,5,9,9,25,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1981,1,Moto Club,32,21,8,3,51,14,50,0,campeao,RSSSF (classificação geral publicada),
+1981,1,Moto Club,32,21,8,3,51,14,54,4,campeao,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1981,2,Sampaio Corrêa,31,13,9,9,38,29,35,0,vice,RSSSF (classificação geral publicada),
-1981,3,Maranhão,32,17,10,5,45,23,44,0,,RSSSF (classificação geral publicada),
+1981,3,Maranhão,32,17,10,5,45,23,46,2,,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1981,4,Imperatriz,31,11,10,10,30,25,32,0,,RSSSF (classificação geral publicada),
 1981,5,Expressinho,25,8,9,8,27,22,25,0,,RSSSF (classificação geral publicada),
 1981,6,Tocantins-MA,26,8,8,10,24,30,24,0,,RSSSF (classificação geral publicada),
 1981,7,Lago Verde,19,3,4,12,8,31,10,0,,RSSSF (classificação geral publicada),
 1981,8,Vitória do Mar,19,2,5,12,18,40,9,0,,RSSSF (classificação geral publicada),
 1981,9,São José (São Luís),19,1,3,15,16,43,5,0,,RSSSF (classificação geral publicada),
-1982,1,Moto Club,28,19,5,4,64,25,43,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1982,1,Moto Club,28,19,5,4,64,25,45,2,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1982,2,Sampaio Corrêa,23,11,5,7,39,24,27,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1982,3,Maranhão,27,13,8,6,53,37,34,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1982,3,Maranhão,27,13,8,6,53,37,35,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1982,4,Tupan,24,10,3,11,36,39,23,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1982,5,Imperatriz,23,7,9,7,29,27,23,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1982,6,Expressinho,18,7,5,6,33,26,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1982,7,Tocantins-MA,20,6,4,10,20,21,16,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1982,7,Tocantins-MA,20,6,4,10,20,21,18,2,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1982,8,Lago Verde,13,2,2,9,10,29,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1982,9,Vitória do Mar,13,1,4,8,11,36,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1982,10,São José (São Luís),13,1,3,9,10,41,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -161,9 +161,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1983,8,Lago Verde,8,2,1,5,6,12,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1983,9,Tocantins-MA,12,0,4,8,8,22,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1983,10,Vitória do Mar,8,1,0,7,6,15,2,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1984,1,Sampaio Corrêa,24,14,9,1,50,21,37,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1984,1,Sampaio Corrêa,24,14,9,1,50,21,38,1,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1984,2,Maranhão,30,12,11,7,45,29,35,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1984,3,Moto Club,29,13,8,8,48,28,34,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1984,3,Moto Club,29,13,8,8,48,28,35,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1984,4,Tupan,29,8,7,14,35,43,23,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1984,5,Imperatriz,17,5,6,6,12,14,16,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1984,6,Expressinho,15,3,5,7,15,23,11,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -181,9 +181,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1985,8,Lago Verde,9,2,1,6,8,18,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1985,9,Vitória do Mar,5,0,0,5,4,20,0,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1985,10,São José (São Luís),5,0,0,5,2,20,0,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1986,1,Sampaio Corrêa,20,13,7,0,28,4,33,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1986,1,Sampaio Corrêa,20,13,7,0,28,4,35,2,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1986,2,Maranhão,19,12,4,3,30,8,28,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1986,3,Tupan,19,6,5,8,11,20,17,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1986,3,Tupan,19,6,5,8,11,20,18,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1986,4,Imperatriz,20,7,2,11,17,21,16,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1986,5,Moto Club,13,5,3,5,11,8,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1986,6,Vitória do Mar,13,4,3,6,9,16,11,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -210,18 +210,18 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1988,7,Tupan,13,4,2,7,8,25,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1988,8,Lago Verde,8,1,3,4,3,12,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1988,9,Expressinho,7,0,3,4,4,15,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1988,10,Tocantins-MA,7,0,2,5,4,20,2,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1988,10,Tocantins-MA,7,0,2,5,4,20,-8,-10,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1989,1,Moto Club,36,22,9,5,70,22,53,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1989,2,Maranhão,36,20,11,5,60,24,51,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1989,3,Sampaio Corrêa,36,19,9,8,65,29,47,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1989,4,Caxiense,30,10,5,15,33,43,25,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1989,2,Maranhão,36,20,11,5,60,24,52,1,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1989,3,Sampaio Corrêa,36,19,9,8,65,29,48,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1989,4,Caxiense,30,10,5,15,33,43,26,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1989,5,Expressinho,24,9,2,13,25,35,20,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1989,6,Tupan,18,7,4,7,23,19,18,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1989,7,Imperatriz,18,5,4,9,20,25,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1989,8,Vitória do Mar,18,5,3,10,15,35,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1989,9,Tocantins-MA,18,3,1,14,10,56,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1989,10,Lago Verde,18,1,2,15,10,43,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1990,1,Sampaio Corrêa,28,20,8,0,51,7,48,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1990,1,Sampaio Corrêa,28,20,8,0,51,7,50,2,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1990,2,Moto Club,28,17,8,3,49,15,42,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1990,3,Bacabal,26,11,9,6,35,22,31,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1990,4,Maranhão,26,9,8,9,36,27,26,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -233,9 +233,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1990,10,Tupan,16,2,2,12,10,44,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1990,11,Vitória do Mar,16,2,0,14,8,51,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1990,12,Lago Verde,16,1,2,13,4,29,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1991,1,Sampaio Corrêa,29,16,10,3,50,13,42,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1991,1,Sampaio Corrêa,29,16,10,3,50,13,43,1,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1991,2,Moto Club,29,16,9,4,61,14,41,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1991,3,Bacabal,26,14,6,6,31,16,34,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1991,3,Bacabal,26,14,6,6,31,16,35,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1991,4,Maranhão,23,9,8,6,29,24,26,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1991,5,Americano-MA,17,4,5,8,17,28,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1991,6,Expressinho,14,5,2,7,16,22,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -244,11 +244,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1991,9,Tupan,10,1,1,8,8,27,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1991,10,Caxiense,4,0,3,1,1,2,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1991,11,Lago Verde,11,0,1,10,2,33,1,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1992,1,Sampaio Corrêa,41,18,14,9,55,31,50,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1992,2,Maranhão,40,13,21,6,57,27,47,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1992,1,Sampaio Corrêa,41,18,14,9,55,31,49,-1,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1992,2,Maranhão,40,13,21,6,57,27,48,1,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1992,3,Moto Club,37,23,7,7,76,30,53,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1992,4,Bacabal,29,11,11,7,37,28,33,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1992,5,Pinheiro-MA,34,10,13,11,34,35,33,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1992,5,Pinheiro-MA,34,10,13,11,34,35,27,-6,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1992,6,Tupan,18,3,4,11,25,40,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1992,7,Coelho Neto,10,1,2,7,10,35,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1992,8,Expressinho,15,0,4,11,6,40,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -281,9 +281,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1994,12,Vitória do Mar,5,0,0,5,4,17,0,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1994,13,Lago Verde,6,0,0,6,1,23,0,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1995,1,Maranhão,29,13,9,7,52,24,48,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1995,2,Coroatá,29,16,9,4,44,21,57,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1995,2,Coroatá,29,16,9,4,44,21,58,1,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1995,3,Bacabal,29,15,8,6,51,27,53,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1995,4,Sampaio Corrêa,27,10,8,9,30,28,38,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1995,4,Sampaio Corrêa,27,10,8,9,30,28,35,-3,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1995,5,Moto Club,19,5,8,6,17,22,23,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1995,6,Imperatriz,20,4,7,9,16,33,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1995,7,Duque de Caxias-MA,20,1,9,10,10,27,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -294,7 +294,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1996,4,Moto Club,28,10,12,6,52,31,42,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1996,5,Caxiense,32,10,10,12,36,44,40,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1996,6,Maranhão,22,10,8,4,38,19,38,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1996,7,Americano-MA,22,9,4,9,23,23,31,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1996,7,Americano-MA,22,9,4,9,23,23,26,-5,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1996,8,Coroatá,16,5,4,7,17,22,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1996,9,Expressinho,22,0,1,21,5,89,1,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1997,1,Sampaio Corrêa,5,2,0,3,4,4,6,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -303,19 +303,19 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1997,4,Imperatriz,6,3,2,1,8,4,11,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1997,5,Bacabal,6,1,3,2,8,12,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1997,6,Tocantins-MA,6,0,3,3,3,6,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1998,1,Sampaio Corrêa,32,17,11,4,67,34,62,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1998,1,Sampaio Corrêa,32,17,11,4,67,34,64,2,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1998,2,Maranhão,27,12,5,10,37,29,41,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1998,3,Viana,30,13,4,13,43,45,43,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1998,4,Bacabal,24,11,4,9,37,34,37,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1998,5,Moto Club,24,11,5,8,39,23,38,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1998,4,Bacabal,24,11,4,9,37,34,39,2,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1998,5,Moto Club,24,11,5,8,39,23,40,2,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1998,6,Pindaré,23,10,6,7,39,32,36,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1998,7,Ferroviário-MA,18,8,3,7,18,25,27,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1998,8,Imperatriz,18,5,2,11,22,43,17,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1998,9,Americano-MA,18,3,5,10,19,30,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1998,10,Lago Verde,18,3,1,14,16,42,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1999,1,Maranhão,34,14,12,8,45,40,54,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1999,2,Sampaio Corrêa,31,17,8,6,55,29,59,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1999,3,Moto Club,29,12,12,5,50,35,48,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1999,2,Sampaio Corrêa,31,17,8,6,55,29,61,2,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1999,3,Moto Club,29,12,12,5,50,35,49,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1999,4,Bacabal,26,14,6,6,45,28,48,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1999,5,Caxiense,20,7,4,9,29,31,25,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1999,6,Viana,20,6,4,10,24,30,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -326,7 +326,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1999,11,Açailândia,20,4,3,13,18,43,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1999,12,Pindaré,23,9,5,9,29,30,32,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2000,1,Moto Club,32,16,9,7,63,38,57,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2000,2,Sampaio Corrêa,33,20,10,3,84,33,70,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2000,2,Sampaio Corrêa,33,20,10,3,84,33,71,1,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2000,3,Maranhão,30,14,8,8,53,42,50,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2000,4,Imperatriz,29,12,10,7,46,41,46,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2000,5,Viana,29,9,9,11,34,44,36,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -363,7 +363,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2002,12,Expressinho,6,1,0,5,3,22,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2003,1,Sampaio Corrêa,22,11,5,6,42,25,38,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2003,2,Maranhão,21,7,2,12,27,32,23,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2003,3,Imperatriz,20,11,6,3,34,22,39,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2003,3,Imperatriz,20,11,6,3,34,22,41,2,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2003,4,São Bento-MA,20,11,4,5,30,26,37,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2003,5,Moto Club,21,8,8,5,31,28,32,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2003,6,Santa Inês,20,7,10,3,27,21,31,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -412,7 +412,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2007,9,Americano-MA,18,4,1,13,22,41,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2007,10,Comerciário,18,0,6,12,11,41,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2008,1,Moto Club,24,13,8,3,40,19,47,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2008,2,Sampaio Corrêa,28,13,9,6,50,28,48,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2008,2,Sampaio Corrêa,28,13,9,6,50,28,47,-1,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2008,3,Bacabal,24,9,5,10,32,36,32,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2008,4,Imperatriz,21,6,11,4,39,37,29,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2008,5,São José-MA,20,7,4,9,23,28,25,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -453,13 +453,13 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2012,1,Sampaio Corrêa,26,17,5,4,55,25,56,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2012,2,Maranhão,24,9,5,10,30,40,32,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2012,3,Viana,24,8,10,6,34,23,34,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2012,4,Cordino,22,5,9,8,29,37,24,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2012,4,Cordino,22,5,9,8,29,37,18,-6,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2012,5,Luminense,20,7,8,5,28,18,29,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2012,6,São José-MA,20,6,9,5,31,30,27,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2012,7,Moto Club,18,5,7,6,29,30,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2012,6,São José-MA,20,6,9,5,31,30,24,-3,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+2012,7,Moto Club,18,5,7,6,29,30,16,-6,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2012,8,Bacabal,18,5,4,9,23,37,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2012,9,Imperatriz,18,4,6,8,20,33,18,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2012,10,Sabiá,18,4,5,9,19,25,17,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2012,10,Sabiá,18,4,5,9,19,25,14,-3,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2013,1,Maranhão,24,13,6,5,40,22,45,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2013,2,Imperatriz,22,10,5,7,30,23,35,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2013,3,Sampaio Corrêa,22,13,7,2,46,15,46,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -556,8 +556,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2024,2,Maranhão,18,10,5,3,29,12,35,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2024,3,Imperatriz,16,7,4,5,17,17,25,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2024,4,Moto Club,16,4,6,6,16,22,18,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2024,5,Tuntum,14,5,4,5,19,23,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2024,6,Pinheiro-MA,14,2,8,4,20,19,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2024,5,Pinheiro-MA,14,2,8,4,20,19,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2024,6,Tuntum,14,5,4,5,19,23,13,-6,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2024,7,Chapadinha,14,2,3,9,11,20,9,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2024,8,Cordino,14,1,4,9,14,28,7,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2025,1,Maranhão,18,8,6,4,22,11,30,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",

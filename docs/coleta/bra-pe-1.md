@@ -260,6 +260,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - Santa Cruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz)
 - Sport Recife — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport)
 - Torre — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Torre)
+- Fase única: Náutico com 6 pontos na tabela (+2), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1925
 
@@ -537,6 +538,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - Sport Recife — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport)
 - Tramways-PE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tramways-PE)
 - Íris-PE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Íris-PE)
+- Fase única: Tramways-PE com 16 pontos na tabela (-28), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 1938
 
@@ -628,6 +630,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - Náutico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Náutico)
 - Santa Cruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz)
 - Sport Recife — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport)
+- 1º Turno: Great Western -1 ponto(s) (tabela da página: 2 pontos com 1 V e 1 E; punição ou bônus)
 - vice pela Wikipédia: Náutico (Futebol Nacional (Náutico) e Wikipédia (Náutico); o 2º da tabela é o América-PE)
 
 ### 1943
@@ -1004,6 +1007,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - Santa Cruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz)
 - Sport Recife — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport)
 - Íbis — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Íbis)
+- 1º Turno: Santa Cruz com 14 pontos na tabela (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1965
 
@@ -1297,6 +1301,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - Santa Cruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz)
 - Sport — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport)
 - Íbis — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Íbis)
+- 1º Turno: Santo Amaro-PE com 4 pontos na tabela (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1981
 
@@ -1446,6 +1451,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - Íbis — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Íbis)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Paulistano-PE x Santo Amaro-PE 1986-04-20 -> 1986-04-23, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Santa Cruz
+- classificação geral da página: Sete de Setembro-PE -2 ponto(s) no total (4 pontos com 2 V e 2 E)
 - "bottom club are relegated" na página, mas Sete de Setembro-PE joga a edição seguinte: não marcado
 - "bottom club are relegated" na página, mas Sete de Setembro-PE joga a edição seguinte: não marcado
 - "bottom club are relegated" na página, mas Sete de Setembro-PE joga a edição seguinte: não marcado
@@ -1604,6 +1610,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - Náutico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Náutico)
 - Santa Cruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Cruz)
 - Sport — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport)
+- 1º Turno: Destilaria -5 ponto(s) (tabela da página: -1 pontos com 0 V e 4 E; punição ou bônus)
 
 ### 1996
 
@@ -1675,6 +1682,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - jogo só no ogol, incluído em Second Stage: Ferroviário Serra Talhada 0-3 Vitória das Tabocas (2000-04-23)
 - só na RSSSF (não achado no ogol): Ferroviário Serra Talhada 0-2 Santa Cruz (2000-04-29)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Porto-PE x Unibol Pernambuco 2000-04-16 -> 2000-04-22, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
+- Segunda fase: Porto-PE com 25 pontos na classificação geral (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2001
 
@@ -1750,6 +1758,8 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - tabela publicada x jogos — Segunda fase / -: Central tabela [18, 3, 3, 12, 19, 32] jogos [18, 4, 3, 11, 20, 31] — placar diverge entre RSSSF e ogol em Serrano-PE x Central (0-0 x 0-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - placar diferente no ogol — Sport x Itacuruba (2004-03-03): RSSSF 3-2, ogol 1-0; fica o da RSSSF
 - placar diferente no ogol — Serrano-PE x Central (2004-03-28): RSSSF 0-0, ogol 0-2; fica o da RSSSF
+- Segunda fase: Sport -3 ponto(s) (tabela da página: 15 pontos com 5 V e 3 E; punição ou bônus)
+- Segunda fase: Central com 15 pontos na classificação geral (+3), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2005
 
@@ -1767,6 +1777,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 - placar diferente no ogol — Serrano-PE x Estudantes (2006-02-01): RSSSF 3-1, ogol 2-1; fica o da RSSSF
 - placar diferente no ogol — Estudantes x Central (2006-03-26): RSSSF 3-0, ogol 4-0; fica o da RSSSF
+- Segunda fase: Estudantes com 8 pontos na tabela (-12), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 2007
 
@@ -1945,6 +1956,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 ### 2019
 
 - 7 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
+- Primeira fase: Flamengo-PE -13 ponto(s) (tabela da página: -5 pontos com 2 V e 2 E; punição ou bônus)
 - rebaixados pela regra escrita na página (os últimos da classificação final): América-PE, Flamengo-PE
 
 ### 2020
@@ -1973,6 +1985,8 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - tabela publicada x jogos — Fase final / -: Santa Cruz tabela [11, 4, 4, 3, 13, 11] jogos [11, 3, 5, 3, 13, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Afogados da Ingazeira tabela [10, 2, 6, 2, 9, 7] jogos [10, 2, 7, 1, 9, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Retrô FC x Sete de Setembro-PE, ogol 2021-05-17); fica a do ogol
+- Fase final: Santa Cruz com 14 pontos na classificação geral (-2), mas a linha não fecha com os jogos lidos: sem ajuste
+- Fase final: Afogados da Ingazeira com 13 pontos na classificação geral (+1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2022
 
@@ -1980,6 +1994,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - tabela publicada x jogos — Primeira fase / Grupo: Íbis tabela [3, 1, 2, 0, 4, 2] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — Primeira fase / Grupo: Sete de Setembro-PE tabela [3, 0, 3, 0, 3, 3] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — Primeira fase / Grupo: Vera Cruz-PE tabela [3, 0, 1, 2, 3, 8] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
+- Primeira fase / Grupo: Sete de Setembro-PE com 0 pontos na tabela (-3), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2023
 

@@ -123,7 +123,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2021 | RSSSF + ogol | 8 | 60 (60) | 182 | 0 | 0 / 0 | Globo FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 8 | 64 (64) | 178 | 0 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 8 | 47 (48) | 113 | 0 | 0 / 0 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2024 | RSSSF + ogol | 8 | 46 (46) | 120 | 120 | 2 / 2 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2024 | RSSSF + ogol | 8 | 46 (46) | 120 | 120 | 4 / 0 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | ogol | 8 | 38 (38) | 88 | 0 | 0 / 0 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2026 | RSSSF + ogol | 8 | 38 (38) | 112 | 109 | 6 / 0 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
@@ -246,6 +246,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo anulado ou cancelado fica de fora: Alecrim 2-8 ABC (1943-08-29) [Match annulled and not replayed because Alecrim was later expelled from the league]
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Baependi
 - Baependi — clube que o ogol não tem; entra só pela RSSSF
+- 1º Turno: Atlético Potiguar -4 ponto(s) (tabela da página: 2 pontos com 3 V e 0 E; a página fala em pontos descontados)
 - vice pela Wikipédia: América-RN (RSSSF, Futebol Nacional e Wikipédia (América); o 2º da tabela é o Atlético Potiguar)
 
 ### 1944
@@ -254,6 +255,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 1º Turno / -: América-RN tabela [3, 0, 0, 3, 3, 4] jogos [3, 1, 0, 2, 3, 4] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: América-RN tabela [7, 3, 0, 4, 12, 24] jogos [7, 3, 0, 4, 14, 22] — há jogo do clube sem conferência no ogol
 - jogo anulado ou cancelado fica de fora: Atlético - América (1944-12-17) [Match postponed and later cancelled]
+- Fase final: América-RN com 4 pontos na classificação geral (-2), mas a linha não fecha com os jogos lidos: sem ajuste
+- classificação geral da página: Alecrim +2 ponto(s) no total (4 pontos com 0 V e 2 E)
 - vice pela Wikipédia: América-RN (RSSSF e Wikipédia (América); o Futebol Nacional e o 2º da tabela dão o Santa Cruz (o antigo, de Natal))
 
 ### 1945
@@ -293,6 +296,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / -: Potiguar de Parnamirim tabela [7, 0, 0, 7, 6, 8] jogos [7, 1, 1, 5, 6, 8] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): RIACHUELO
 - RIACHUELO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Riachuelo-RN)
+- 2º Turno: União de Parnamirim com 13 pontos na tabela (-1), fora da ordem da tabela (erro da página?): sem ajuste
+- classificação geral da página: ABC +1 ponto(s) no total (20 pontos com 8 V e 3 E)
 
 ### 1951
 
@@ -335,6 +340,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): RIACHUELO
 - ASAS — clube que o ogol não tem; entra só pela RSSSF
 - RIACHUELO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Riachuelo-RN)
+- 2º Turno: Grêmio Natalense +2 ponto(s) (tabela da página: 4 pontos com 0 V e 2 E; punição ou bônus)
 
 ### 1957
 
@@ -679,6 +685,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 3º Turno - Final / -: Riachuelo-RN tabela [3, 1, 2, 0, 1, 0] jogos [4, 1, 2, 1, 1, 1] — a tabela conta 3 jogos e as fontes trazem 4
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): RIACHUELO
 - RIACHUELO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Riachuelo-RN)
+- 1º Turno - Segunda fase / Grupo dos Classificados: Potiguar com 5 pontos na tabela (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1988
 
@@ -699,6 +706,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 3º Turno - Fase final / -: Baraúnas tabela [2, 0, 1, 1, 0, 1] jogos [36, 11, 14, 11, 31, 32] — a tabela conta 2 jogos e as fontes trazem 36
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Riachuelo
 - Riachuelo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Riachuelo-RN)
+- 3º Turno: Riachuelo-RN -5 ponto(s) (tabela da página: 0 pontos com 1 V e 3 E; punição ou bônus)
 
 ### 1989
 
@@ -724,6 +732,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 1º Turno - Segunda fase / -: Potiguar tabela [4, 0, 2, 2, 1, 5] jogos [16, 1, 4, 11, 10, 24] — a tabela conta 4 jogos e as fontes trazem 16
 - tabela publicada x jogos — 2º Turno / -: ABC tabela [4, 2, 2, 0, 7, 3] jogos [5, 2, 3, 0, 8, 4] — a tabela conta 4 jogos e as fontes trazem 5
 - tabela publicada x jogos — 2º Turno / -: América-RN tabela [4, 2, 2, 0, 6, 4] jogos [5, 2, 3, 0, 7, 5] — a tabela conta 4 jogos e as fontes trazem 5
+- classificação geral da página: ABC -1 ponto(s) no total (28 pontos com 10 V e 9 E)
 
 ### 1991
 
@@ -739,6 +748,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Potiguar tabela [26, 10, 10, 6, 25, 24] jogos [26, 10, 10, 6, 25, 21] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Alecrim tabela [26, 7, 5, 14, 22, 35] jogos [26, 7, 5, 14, 22, 34] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Potyguar Seridoense tabela [18, 1, 6, 11, 13, 27] jogos [18, 1, 6, 11, 13, 30] — há jogo do clube sem conferência no ogol
+- Fase final: América-RN com 45 pontos na classificação geral (+4), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1992
 
@@ -814,6 +824,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Parnamirim
 - Fluminense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Fluminense-RN)
 - Parnamirim — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Parnamirim SC)
+- Primeira fase: ABC +1 ponto(s) (tabela da página: 16 pontos com 5 V e 0 E; a página fala em pontos de bônus)
+- Primeira fase: ABC +1 ponto(s) (tabela da página: 14 pontos com 4 V e 1 E; a página fala em pontos de bônus)
 
 ### 1998
 
@@ -826,6 +838,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): São Paulo
 - São Paulo — clube que o ogol não tem; entra só pela RSSSF
 - vencedor da final pelos jogos (América-RN) diferente do campeão oficial (ABC); fica o oficial
+- Primeira fase: Pauferrense com 9 pontos na tabela (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2000
 
@@ -891,6 +904,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Second Phase: Coríntians-RN 2-1 São Gonçalo-RN (2002-06-02)
 - jogo só no ogol, incluído em Semi-Finals: São Gonçalo-RN 1-1 Coríntians-RN (2002-06-05)
 - vencedor da final pelos jogos (Coríntians-RN) diferente do campeão oficial (América-RN); fica o oficial
+- Segunda fase: São Gonçalo-RN +2 ponto(s) (tabela da página: 23 pontos com 6 V e 3 E; a página fala em pontos de bônus)
+- Segunda fase: Coríntians-RN +3 ponto(s) (tabela da página: 21 pontos com 6 V e 0 E; a página fala em pontos de bônus)
 
 ### 2003
 
@@ -933,6 +948,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2007
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos (ex.: Potiguar de Parnamirim x América-RN, ogol 2007-03-20); fica a do ogol
+- Primeira fase: ABC +1 ponto(s) (tabela da página: 21 pontos com 6 V e 2 E; punição ou bônus)
+- Primeira fase: Baraúnas -1 ponto(s) (tabela da página: 15 pontos com 4 V e 4 E; punição ou bônus)
+- Primeira fase: São Gonçalo-RN -6 ponto(s) (tabela da página: 6 pontos com 3 V e 3 E; punição ou bônus)
 
 ### 2008
 
@@ -962,6 +980,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / Grupo B: ASSU tabela [6, 3, 0, 3, 15, 15] jogos [5, 3, 2, 0, 5, 2] — a tabela conta 6 jogos e as fontes trazem 5
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Santa Cruz-RN x ASSU na Stage semifinals: sempre na mesma ordem) — ogol ASSU 1-1 Santa Cruz-RN (2008-02-15)
 - placar diferente no ogol — Potyguar Seridoense x Alecrim (2008-02-21): RSSSF 2-0, ogol 2-1; fica o da RSSSF
+- classificação geral da página: ASSU -6 ponto(s) no total (3 pontos com 3 V e 0 E)
 
 ### 2009
 
@@ -1135,9 +1154,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2024
 
-- tabela publicada x jogos — Segunda fase / -: América-RN tabela [4, 0, 1, 3, 0, 5] jogos [14, 8, 6, 0, 27, 5] — a tabela conta 4 jogos e as fontes trazem 14
-- tabela publicada x jogos — Segunda fase / -: Potiguar tabela [4, 0, 3, 1, 0, 7] jogos [11, 5, 1, 5, 17, 15] — a tabela conta 4 jogos e as fontes trazem 11
 - 6 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
+- Segunda fase: Baraúnas -6 ponto(s) (tabela da página: 2 pontos com 2 V e 2 E; punição ou bônus)
 - vice pela Wikipédia: Santa Cruz de Natal (RSSSF, Futebol Nacional e Wikipédia (Santa Cruz de Natal); o 2º da tabela é o Potiguar)
 
 ### 2025

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Jogos:** 5740; **gols:** 16756; **gols com autor:** 2491 (15%); **cartões:** 0.
 - **Clubes:** 51; **artilheiros:** 85 temporadas com artilheiro (91 linhas, com empates).
 - **Classificação final:** 95 temporadas; **rodada a rodada:** 31 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 2043 linhas.
+- **Tabelas publicadas guardadas para conferência:** 2049 linhas.
 - **No banco (`db/futebol.db`):** sim (107 edições, 5725 jogos).
 - **Observação da competição:** 1ª divisão do Rio Grande do Norte, de 1919 a 2026 (sem 1918, não terminado, e 1942, cancelado pela guerra). Título dividido em 1925 (Alecrim e ABC). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 234 tabelas fecham com os jogos e 126 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1930, 1943, 1944, 1947, 1948, 1950, 1951, 1952, 1957, 1958, 1960, 1961, 1963, 1964, 1965, 1966, 1967, 1969, 1970, 1971, 1972, 1973, 1974, 1976, 1977, 1979, 1980, 1981, 1982, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1994, 1996, 1997, 1999, 2000, 2001, 2002, 2003, 2004, 2008, 2010, 2011, 2012, 2013, 2014, 2017, 2024.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 236 tabelas fecham com os jogos e 124 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1930, 1943, 1944, 1947, 1948, 1950, 1951, 1952, 1957, 1958, 1960, 1961, 1963, 1964, 1965, 1966, 1967, 1969, 1970, 1971, 1972, 1973, 1974, 1976, 1977, 1979, 1980, 1981, 1982, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1994, 1996, 1997, 1999, 2000, 2001, 2002, 2003, 2004, 2008, 2010, 2011, 2012, 2013, 2014, 2017.
 - Temporadas sem tabela para conferir: 1921, 1922, 1923, 1924, 1925, 1926, 1929, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1945, 1946, 1983, 2015, 2016, 2018, 2019, 2020, 2021, 2022, 2023, 2025.
 - Temporadas com menos jogos do que o ogol: 2023 (47 de 48).
 
@@ -235,7 +235,20 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- nenhuma
+- 1943: Atlético Potiguar -4
+- 1944: Alecrim 2
+- 1950: ABC 1
+- 1956: Grêmio Natalense 2
+- 1988: Riachuelo-RN -5
+- 1990: ABC -1
+- 1997: ABC 2
+- 2002: Coríntians-RN 3
+- 2002: São Gonçalo-RN 2
+- 2007: ABC 1
+- 2007: Baraúnas -1
+- 2007: São Gonçalo-RN -6
+- 2008: ASSU -6
+- 2024: Baraúnas -6
 
 ## 7. Correções e decisões (com o motivo)
 

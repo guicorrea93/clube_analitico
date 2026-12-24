@@ -410,6 +410,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1995
 
 - vencedor da final pelos jogos (Rio Branco-AC) diferente do campeão oficial (Juventus-AC); fica o oficial
+- Fase final: Juventus-AC +2 ponto(s) (tabela da página: 8 pontos com 2 V e 0 E; punição ou bônus)
+- Fase final: Atlético-AC +2 ponto(s) (tabela da página: 6 pontos com 1 V e 1 E; punição ou bônus)
 
 ### 1996
 
@@ -451,6 +453,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Juventus-AC tabela [6, 3, 1, 2, 13, 13] jogos [6, 4, 1, 1, 12, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Andirá-AC tabela [6, 3, 1, 2, 8, 7] jogos [6, 3, 1, 2, 9, 8] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Atlético-AC tabela [6, 2, 1, 3, 11, 12] jogos [6, 2, 1, 3, 12, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- Primeira fase: Atlético-AC com 4 pontos na tabela (-6), fora da ordem da tabela (erro da página?): sem ajuste
+- Primeira fase: Juventus-AC com 13 pontos na tabela (+3), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2005
 
@@ -482,6 +486,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Náuas x Atlético-AC, ogol 2010-05-16); fica a do ogol
 - só na RSSSF (não achado no ogol): Rio Branco-AC 1-1 Náuas (2010-06-06)
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Náuas x Atlético-AC 2010-05-16 -> 2010-05-23, página da RSSSF e Futebol Nacional (23/05/2010); o ogol dá 16/05, o dia da 1ª semifinal)
+- Primeira fase: Plácido de Castro -6 ponto(s) (tabela da página: 11 pontos com 5 V e 2 E; punição ou bônus)
 
 ### 2011
 

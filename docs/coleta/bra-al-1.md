@@ -231,6 +231,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Santa Cruz — clube que o ogol não tem; entra só pela RSSSF
 - Vasco da Gama — clube que o ogol não tem; entra só pela RSSSF
 - campeão pela lista oficial, CRB; o 1º pela soma dos jogos da última fase é ? (desempate, jogo extra ou pontos tirados fora de campo)
+- Primeira fase: CRB com 10 pontos na tabela (+2), mas a linha não fecha com os jogos lidos: sem ajuste
+- Fase final: CRB com 21 pontos na classificação geral (+2), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1939
 
@@ -463,6 +465,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-AL)
 - Guarany — clube que o ogol não tem; entra só pela RSSSF
 - Penedense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Penedense)
+- 1º Turno / Grupo B: CRB com 5 pontos na tabela (-3), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 1978
 
@@ -489,6 +492,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-AL)
 - Penedense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Penedense)
 - vencedor da final pelos jogos (CRB) diferente do campeão oficial (CSA); fica o oficial
+- Fase final: CRB +2 ponto(s) (tabela da página: 10 pontos com 3 V e 2 E; punição ou bônus)
+- Fase final: CSA +4 ponto(s) (tabela da página: 10 pontos com 1 V e 4 E; punição ou bônus)
 
 ### 1981
 
@@ -531,6 +536,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-AL)
 - Penedense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Penedense)
 - São Sebastião — clube que o ogol não tem; entra só pela RSSSF
+- Fase final: CRB +1 ponto(s) (tabela da página: 6 pontos com 2 V e 1 E; a página fala em pontos de bônus)
+- classificação geral da página: CRB +2 ponto(s) no total (58 pontos com 24 V e 8 E); nas fases, +1
+- classificação geral da página: CSA +1 ponto(s) no total (43 pontos com 15 V e 12 E)
 
 ### 1984
 
@@ -552,6 +560,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Capelense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Capelense-AL)
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-AL)
 - Penedense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Penedense)
+- Fase final: CRB +1 ponto(s) (tabela da página: 7 pontos com 3 V e 0 E; a página fala em pontos de bônus)
+- Fase final: CSA com 0 pontos na tabela (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1985
 
@@ -602,6 +612,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Capelense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Capelense-AL)
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-AL)
 - Penedense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Penedense)
+- Fase final: CRB +1 ponto(s) (tabela da página: 6 pontos com 2 V e 1 E; a página fala em pontos de bônus)
+- Fase final: CSA +1 ponto(s) (tabela da página: 4 pontos com 1 V e 1 E; a página fala em pontos de bônus)
+- Fase final: CSA com 36 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 1987
 
@@ -674,6 +687,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Capelense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Capelense-AL)
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-AL)
 - Penedense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Penedense)
+- Fase final: CSA com 7 pontos na classificação geral (-9), mas a linha não fecha com os jogos lidos: sem ajuste
+- Fase final: ASA +2 ponto(s) (tabela da página: 7 pontos com 0 V e 5 E; a página fala em pontos de bônus)
 
 ### 1989
 
@@ -702,6 +717,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1995
 
 - placar diferente no ogol — CSA x CRB (1995-08-15): RSSSF 2-2, ogol 1-1; fica o da RSSSF
+- Fase final / Grupo A: CRB +5 ponto(s) (tabela da página: 20 pontos com 5 V e 0 E; punição ou bônus)
+- Fase final / Grupo B: CSA +2 ponto(s) (tabela da página: 16 pontos com 4 V e 2 E; punição ou bônus)
 
 ### 1996
 
@@ -846,6 +863,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): ASA 1-2 Coruripe (2004-04-21)
 - só na RSSSF (não achado no ogol): Coruripe 2-1 ASA (2004-04-25)
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: CRB x ASA 2004-04-18 -> 2004-04-17, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
+- Primeira fase: Coruripe com 16 pontos na tabela (+2), mas a linha não fecha com os jogos lidos: sem ajuste
+- Coruripe win Second Stage: Coruripe com 25 pontos na classificação geral (-1), mas a linha não fecha com os jogos lidos: sem ajuste
+- classificação geral da página: Capela -1 ponto(s) no total (4 pontos com 0 V e 5 E)
 
 ### 2005
 
@@ -915,6 +935,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase única / -: Igaci tabela [18, 5, 5, 8, 25, 30] jogos [18, 5, 5, 8, 24, 29] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar diferente no ogol — Corinthians-AL x ASA (2007-04-28): RSSSF 3-3, ogol 2-3; fica o da RSSSF
 - 13 datas corrigidas (datas_corrigidas.csv; ex.: CRB x Igaci 2007-01-22 -> 2007-01-21, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
+- Fase única: ASA com 38 pontos na classificação geral (+2), mas a linha não fecha com os jogos lidos: sem ajuste
 - vice pela Wikipédia: Corinthians-AL (Futebol Nacional (Corinthians) e Wikipédia (Corinthians); o 2º da tabela é o CRB)
 
 ### 2008
@@ -956,6 +977,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): CSA 2-1 Corinthians-AL (2008-03-13)
 - só na RSSSF (não achado no ogol): Coruripe 2-1 Ipanema-AL (2008-03-13)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Igaci x ASA 2008-02-24 -> 2008-02-23, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
+- Fase única: CSA com 34 pontos na classificação geral (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2009
 
@@ -973,6 +995,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Ipanema-AL x Sport Atalaia (2011-02-02): RSSSF 2-1, ogol 3-1; fica o da RSSSF
 - placar diferente no ogol — Santa Rita x Ipanema-AL (2011-02-09): RSSSF 4-1, ogol 4-0; fica o da RSSSF
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: ASA x Corinthians-AL 2011-04-09 -> 2011-04-10, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
+- Primeira fase: Ipanema-AL -3 ponto(s) (tabela da página: 7 pontos com 3 V e 1 E; punição ou bônus)
 
 ### 2012
 
@@ -986,6 +1009,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: CRB tabela [24, 12, 6, 6, 41, 27] jogos [24, 11, 7, 6, 41, 27] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: ASA tabela [28, 13, 9, 6, 49, 31] jogos [28, 13, 10, 5, 49, 31] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Corinthians-AL x Murici 2012-01-25 -> 2012-01-26, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
+- Fase final: CRB com 40 pontos na tabela (-2), fora da ordem da tabela (erro da página?): sem ajuste
+- Fase final: ASA com 49 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 2013
 
@@ -1194,6 +1219,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - a página dá o mesmo nome aos dois clubes; vale o jogo do ogol: CRB 1-4 ASA (2022-03-08)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Murici x Cruzeiro-AL 2022-02-02 -> 2022-02-03, Bola n@ Área e Futebol Nacional e ogol (a página da RSSSF dá outra data; BRAL1-005))
+- Primeira fase: Jaciobá -3 ponto(s) (tabela da página: 1 pontos com 1 V e 1 E; punição ou bônus)
 
 ### 2023
 

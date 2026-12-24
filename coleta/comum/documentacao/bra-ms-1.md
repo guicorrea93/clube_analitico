@@ -161,7 +161,20 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- nenhuma
+- 1981: Operário-MS 1
+- 1981: Comercial-MS 1
+- 1982: Operário-MS 1
+- 1982: Corumbaense 1
+- 1983: Operário-MS 1
+- 1996: Operário de Dourados -1
+- 2001: Moreninhas -3
+- 2002: Ponta Porã -1
+- 2002: Moreninhas 1
+- 2003: Pantanal -3
+- 2007: Coxim -6
+- 2008: Misto 2
+- 2018: Costa Rica EC -13
+- 2021: Costa Rica EC -3
 
 ## 7. Correções e decisões (com o motivo)
 

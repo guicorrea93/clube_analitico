@@ -209,7 +209,17 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- nenhuma
+- 1992: Ypiranga-AP 1
+- 1993: São José-AP 1
+- 1994: Ypiranga-AP 1
+- 1995: Independente-AP 1
+- 1995: Amapá 3
+- 1998: São Paulo-AP -3
+- 2002: Ypiranga-AP 2
+- 2002: Independente-AP 2
+- 2002: Cristal 1
+- 2002: São Paulo-AP 1
+- 2002: Aliança-AP 1
 
 ## 7. Correções e decisões (com o motivo)
 

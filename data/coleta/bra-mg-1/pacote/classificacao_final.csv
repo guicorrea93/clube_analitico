@@ -148,7 +148,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1934,8,Sete de Setembro-MG,12,1,3,8,16,43,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1935,1,Villa Nova-MG,10,8,1,1,33,10,17,0,campeao,RSSSF (classificação geral publicada),
 1935,2,Atlético-MG,10,6,0,4,29,16,12,0,vice,RSSSF (classificação geral publicada),
-1935,3,Siderúrgica,10,3,1,6,26,27,7,0,,RSSSF (classificação geral publicada),
+1935,3,Siderúrgica,10,3,1,6,26,27,9,2,,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1935,4,Cruzeiro,10,3,2,5,23,24,8,0,,RSSSF (classificação geral publicada),
 1935,5,América-MG,10,3,2,5,20,36,8,0,,RSSSF (classificação geral publicada),
 1935,6,Retiro,10,4,0,6,10,28,8,0,,RSSSF (classificação geral publicada),
@@ -158,7 +158,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1937,1,Siderúrgica,13,7,3,3,26,13,17,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1937,2,Villa Nova-MG,13,7,2,4,18,13,16,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1937,3,Cruzeiro,10,5,3,2,16,12,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1937,4,Atlético-MG,10,4,2,4,15,12,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1937,4,Atlético-MG,10,4,2,4,15,12,11,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1937,5,América-MG,10,3,1,6,15,22,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1937,6,Retiro,10,0,3,7,6,24,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1938,1,Atlético-MG,15,14,1,0,42,6,29,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -186,10 +186,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1941,6,Sete de Setembro-MG,12,2,2,8,9,32,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1941,7,Aeroporto,12,1,1,10,18,59,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1942,1,Atlético-MG,10,10,0,0,30,7,20,0,campeao,RSSSF (classificação geral publicada),
-1942,2,Cruzeiro,10,6,2,2,21,9,14,0,vice,RSSSF (classificação geral publicada),
+1942,2,Cruzeiro,10,6,2,2,21,9,15,1,vice,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1942,3,Siderúrgica,10,4,2,4,15,15,10,0,,RSSSF (classificação geral publicada),
 1942,4,Sete de Setembro-MG,10,3,1,6,11,23,7,0,,RSSSF (classificação geral publicada),
-1942,5,América-MG,10,2,1,7,12,21,5,0,,RSSSF (classificação geral publicada),
+1942,5,América-MG,10,2,1,7,12,21,4,-1,,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1942,6,Villa Nova-MG,10,2,0,8,16,30,4,0,,RSSSF (classificação geral publicada),
 1943,1,Cruzeiro,10,8,1,1,24,11,17,0,campeao,RSSSF (classificação geral publicada),
 1943,2,Atlético-MG,10,6,3,1,21,8,15,0,vice,RSSSF (classificação geral publicada),
@@ -464,14 +464,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1969,5,Villa Nova-MG,30,12,9,9,45,32,33,0,,RSSSF (classificação geral publicada),
 1969,6,Uberlândia,30,11,10,9,37,35,32,0,,RSSSF (classificação geral publicada),
 1969,7,América-MG,30,14,4,12,49,39,32,0,,RSSSF (classificação geral publicada),
-1969,8,Tupi,30,10,8,12,42,43,28,0,,RSSSF (classificação geral publicada),
+1969,8,Tupi,30,10,8,12,42,43,30,2,,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1969,9,Independente-MG,30,9,10,11,37,38,28,0,,RSSSF (classificação geral publicada),
 1969,10,Uberaba,30,9,7,14,41,51,25,0,,RSSSF (classificação geral publicada),
-1969,11,Formiga,30,12,3,15,37,41,27,0,,RSSSF (classificação geral publicada),
+1969,11,Formiga,30,12,3,15,37,41,25,-2,,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1969,12,Democrata-SL,30,7,8,15,28,47,22,0,,RSSSF (classificação geral publicada),
-1969,13,Villa do Carmo,30,8,8,14,24,45,24,0,,RSSSF (classificação geral publicada),
+1969,13,Villa do Carmo,30,8,8,14,24,45,22,-2,,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1969,14,Democrata-GV,30,9,6,15,33,42,24,0,,RSSSF (classificação geral publicada),
-1969,15,Sete de Setembro-MG,30,5,5,20,26,71,15,0,,RSSSF (classificação geral publicada),
+1969,15,Sete de Setembro-MG,30,5,5,20,26,71,17,2,,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1969,16,Usipa,30,4,2,24,16,70,10,0,,RSSSF (classificação geral publicada),
 1970,1,Atlético-MG,22,20,1,1,51,12,41,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1970,2,Cruzeiro,22,14,4,4,45,17,32,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -528,7 +528,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1972,4,Atl. Três Corações,33,10,12,11,28,33,32,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1972,5,Valeriodoce,18,6,5,7,18,16,17,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1972,6,Uberlândia,18,6,5,7,14,17,17,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1972,7,Caldense,29,12,9,8,37,27,33,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1972,7,Caldense,29,12,9,8,37,27,35,2,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1972,8,Nacional Uberaba,29,9,7,13,33,47,25,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1972,9,Fluminense-MG,18,7,5,6,19,26,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1972,10,Villa Nova-MG,10,2,3,5,10,15,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -572,8 +572,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1974,12,Uberlândia,6,0,3,3,1,8,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1974,13,Atl. Três Corações,6,0,3,3,2,11,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1974,14,Nacional Uberaba,6,0,2,4,1,9,2,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1975,1,Cruzeiro,23,16,5,2,41,16,37,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1975,2,Atlético-MG,21,13,5,3,37,14,31,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1975,1,Cruzeiro,23,16,5,2,41,16,38,1,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1975,2,Atlético-MG,21,13,5,3,37,14,32,1,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1975,3,Caldense,21,11,3,7,24,18,25,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1975,4,América-MG,21,8,2,11,31,32,18,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1975,5,Uberaba,15,6,4,5,15,11,16,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -635,7 +635,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1978,10,Guarani-MG,22,5,7,10,15,24,17,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1978,11,Uberlândia,22,4,10,8,18,31,18,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1978,12,Araguari,22,3,4,15,18,36,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1979,1,Atlético-MG,43,28,9,6,82,22,65,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1979,1,Atlético-MG,43,28,9,6,82,22,66,1,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1979,2,Cruzeiro,43,25,11,7,70,25,61,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1979,3,Uberlândia,40,18,13,9,48,31,49,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1979,4,América-MG,40,18,12,10,59,38,48,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -685,7 +685,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1981,11,Guarani-MG,22,5,4,13,17,26,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1981,12,Esportiva Guaxupé,22,1,8,13,11,33,10,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1982,1,Atlético-MG,36,23,5,8,59,24,51,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1982,2,Cruzeiro,36,16,16,4,44,23,48,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1982,2,Cruzeiro,36,16,16,4,44,23,49,1,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1982,3,Uberlândia,36,18,11,7,41,25,47,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1982,4,América-MG,36,14,9,13,40,33,37,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1982,5,Uberaba,36,13,11,12,44,43,37,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -696,7 +696,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1982,10,Caldense,28,8,6,14,19,32,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1982,11,Tupi,28,8,5,15,21,32,21,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1982,12,Valeriodoce,28,5,8,15,21,34,18,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1983,1,Atlético-MG,39,25,9,5,74,25,59,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1983,1,Atlético-MG,39,25,9,5,74,25,60,1,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1983,2,Cruzeiro,39,19,15,5,61,26,53,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1983,3,América-MG,36,17,11,8,47,20,45,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1983,4,Uberlândia,36,14,11,11,39,30,39,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -898,7 +898,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1994,6,Caldense,22,10,2,10,31,31,22,0,,RSSSF (classificação geral publicada),
 1994,7,Valeriodoce,22,5,10,7,17,25,20,0,,RSSSF (classificação geral publicada),
 1994,8,Uberlândia,22,5,9,8,25,26,19,0,,RSSSF (classificação geral publicada),
-1994,9,Villa Nova-MG,22,6,4,12,31,44,16,0,rebaixado,RSSSF (classificação geral publicada),
+1994,9,Villa Nova-MG,22,6,4,12,31,44,18,2,rebaixado,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1994,10,Atl. Três Corações,22,3,8,11,15,35,14,0,rebaixado,RSSSF (classificação geral publicada),
 1994,11,CA Patrocinense,22,4,5,13,21,37,13,0,rebaixado,RSSSF (classificação geral publicada),
 1994,12,Alfenense,22,4,5,13,16,39,13,0,rebaixado,RSSSF (classificação geral publicada),
@@ -914,8 +914,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1995,10,Democrata-GV,22,4,10,8,21,30,22,0,,RSSSF (classificação geral publicada),
 1995,11,Democrata-SL,22,4,9,9,18,27,21,0,rebaixado,RSSSF (classificação geral publicada),
 1995,12,Manchester Tupi,22,3,10,9,16,26,19,0,rebaixado,RSSSF (classificação geral publicada),
-1996,1,Cruzeiro,34,25,4,5,69,19,79,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1996,2,Atlético-MG,34,21,9,4,73,24,72,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1996,1,Cruzeiro,34,25,4,5,69,19,80,1,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1996,2,Atlético-MG,34,21,9,4,73,24,73,1,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1996,3,Villa Nova-MG,34,13,13,8,31,30,52,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1996,4,Caldense,34,12,9,13,35,45,45,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1996,5,América-MG,34,10,14,10,46,33,44,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -955,7 +955,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1999,2,América-MG,17,9,4,4,29,17,31,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1999,3,Cruzeiro,14,7,6,1,24,10,27,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1999,4,Villa Nova-MG,14,4,5,5,18,24,17,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1999,5,Democrata-GV,28,9,9,10,39,44,36,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1999,5,Democrata-GV,28,9,9,10,39,44,35,-1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1999,6,Caldense,28,8,11,9,31,33,35,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1999,7,URT,28,9,8,11,33,43,35,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1999,8,Valeriodoce,28,9,4,15,27,39,31,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -1058,7 +1058,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2007,10,Guarani-MG,11,3,2,6,9,20,11,0,,RSSSF (classificação geral publicada),
 2007,11,Caldense,11,2,3,6,10,20,9,0,rebaixado,RSSSF (classificação geral publicada),
 2007,12,América-MG,11,1,2,8,10,20,5,0,rebaixado,RSSSF (classificação geral publicada),
-2008,1,Cruzeiro,15,11,3,1,35,14,36,0,campeao,RSSSF (classificação geral publicada),
+2008,1,Cruzeiro,15,11,3,1,35,14,38,2,campeao,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 2008,2,Atlético-MG,15,8,1,6,22,15,25,0,vice,RSSSF (classificação geral publicada),
 2008,3,Tupi,13,6,3,4,18,16,21,0,,RSSSF (classificação geral publicada),
 2008,4,Boa Esporte,13,5,5,3,19,19,20,0,,RSSSF (classificação geral publicada),
@@ -1114,7 +1114,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2012,6,Guarani-MG,11,4,3,4,15,15,15,0,,RSSSF (classificação geral publicada),
 2012,7,Caldense,11,3,4,4,8,14,13,0,,RSSSF (classificação geral publicada),
 2012,8,Boa Esporte,11,3,3,5,9,10,12,0,,RSSSF (classificação geral publicada),
-2012,9,América T.O.,11,3,2,6,12,16,11,0,,RSSSF (classificação geral publicada),
+2012,9,América T.O.,11,3,2,6,12,16,10,-1,,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 2012,10,Villa Nova-MG,11,2,4,5,11,16,10,0,,RSSSF (classificação geral publicada),
 2012,11,Democrata-GV,11,2,1,8,7,27,7,0,rebaixado,RSSSF (classificação geral publicada),
 2012,12,Uberaba,11,1,3,7,12,20,6,0,rebaixado,RSSSF (classificação geral publicada),
@@ -1214,8 +1214,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2020,10,Coimbra-MG,11,2,4,5,6,11,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2020,11,Villa Nova-MG,11,1,1,9,11,21,4,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2020,12,Tupynambás,11,0,3,8,6,26,3,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2021,1,Atlético-MG,15,10,3,2,27,8,33,0,campeao,RSSSF (classificação geral publicada),
-2021,2,América-MG,15,9,3,3,22,11,30,0,vice,RSSSF (classificação geral publicada),
+2021,1,Atlético-MG,15,10,3,2,27,8,32,-1,campeao,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
+2021,2,América-MG,15,9,3,3,22,11,29,-1,vice,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 2021,3,Tombense,13,5,6,2,17,13,21,0,,RSSSF (classificação geral publicada),
 2021,4,Cruzeiro,13,6,2,5,14,9,20,0,,RSSSF (classificação geral publicada),
 2021,5,URT,11,5,1,5,8,16,16,0,,RSSSF (classificação geral publicada),

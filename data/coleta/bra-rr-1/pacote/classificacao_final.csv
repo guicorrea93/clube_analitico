@@ -83,12 +83,12 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1998,1,Atlético Roraima,9,5,4,0,24,8,19,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1998,2,Baré,9,5,4,0,26,7,19,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1998,3,Progresso-RR,9,4,1,4,12,23,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1998,4,São Raimundo-RR,9,4,2,3,19,12,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1998,4,São Raimundo-RR,9,4,2,3,19,12,15,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1998,5,GAS,6,1,2,3,11,20,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1998,6,Náutico-RR,6,1,1,4,12,15,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1998,7,Rio Negro-RR,6,0,0,6,4,23,0,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1999,1,Baré,10,4,5,1,22,13,17,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1999,2,Rio Negro-RR,10,6,3,1,25,10,21,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1999,2,Rio Negro-RR,10,6,3,1,25,10,22,1,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1999,3,Atlético Roraima,8,3,3,2,16,16,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1999,4,Progresso-RR,8,1,1,6,4,20,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1999,5,Náutico-RR,5,0,4,1,7,12,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -159,7 +159,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008,6,Rio Negro-RR,6,2,0,4,11,20,6,0,,RSSSF (classificação geral publicada),
 2008,7,River-RR,6,0,0,6,3,27,0,0,,RSSSF (classificação geral publicada),
 2008,8,GAS,6,0,0,6,4,42,0,0,,RSSSF (classificação geral publicada),
-2009,1,Atlético Roraima,10,7,2,1,31,8,23,0,campeao,RSSSF (classificação geral publicada),
+2009,1,Atlético Roraima,10,7,2,1,31,8,22,-1,campeao,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 2009,2,São Raimundo-RR,10,6,2,2,35,8,20,0,vice,RSSSF (classificação geral publicada),
 2009,3,Progresso-RR,8,4,0,4,21,14,12,0,,RSSSF (classificação geral publicada),
 2009,4,GAS,8,3,0,5,11,32,9,0,,RSSSF (classificação geral publicada),
@@ -190,8 +190,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2014,1,São Raimundo-RR,7,6,1,0,17,6,19,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2014,2,Náutico-RR,7,3,2,2,17,11,11,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2014,3,Baré,6,3,0,3,14,7,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2014,4,Rio Negro-RR,5,2,1,2,7,11,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2014,5,Atlético Roraima,6,1,2,3,10,18,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2014,4,Atlético Roraima,6,1,2,3,10,18,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2014,5,Rio Negro-RR,5,2,1,2,7,11,4,-3,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2014,6,GAS,5,0,0,5,4,16,0,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2015,1,Náutico-RR,9,6,2,1,23,9,20,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2015,2,São Raimundo-RR,8,6,0,2,26,6,18,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",

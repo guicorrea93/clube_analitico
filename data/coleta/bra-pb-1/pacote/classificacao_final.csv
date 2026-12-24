@@ -454,8 +454,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1989,8,Esporte de Patos,36,8,12,16,29,40,28,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1989,9,Auto Esporte,36,6,6,24,31,59,18,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1989,10,Santos-PB,36,1,3,32,13,93,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1990,1,Auto Esporte,24,14,6,4,34,19,34,0,campeao,RSSSF (classificação geral publicada),
-1990,2,Nacional-PB,24,10,12,2,41,22,32,0,vice,RSSSF (classificação geral publicada),
+1990,1,Auto Esporte,24,14,6,4,34,19,35,1,campeao,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
+1990,2,Nacional-PB,24,10,12,2,41,22,33,1,vice,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1990,3,Esporte de Patos,24,11,6,7,30,18,28,0,,RSSSF (classificação geral publicada),
 1990,4,Botafogo-PB,24,10,7,7,27,21,27,0,,RSSSF (classificação geral publicada),
 1990,5,Campinense,18,7,9,2,28,16,23,0,,RSSSF (classificação geral publicada),
@@ -465,8 +465,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1990,9,Santos-PB,18,4,1,13,14,33,9,0,,RSSSF (classificação geral publicada),
 1990,10,Nacional de Cabedelo,18,0,2,16,11,51,2,0,,RSSSF (classificação geral publicada),
 1991,1,Campinense,30,14,9,7,57,27,37,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1991,2,Nacional-PB,34,16,11,7,43,27,43,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1991,3,Auto Esporte,34,17,9,8,39,22,43,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1991,2,Nacional-PB,34,16,11,7,43,27,44,1,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1991,3,Auto Esporte,34,17,9,8,39,22,44,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1991,4,Botafogo-PB,34,13,12,9,31,21,38,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1991,5,Treze,28,13,10,5,42,25,36,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1991,6,Esporte de Patos,28,11,10,7,33,26,32,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -491,14 +491,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1993,3,Botafogo-PB,55,25,17,13,90,48,67,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1993,4,Treze,55,23,20,12,80,47,66,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1993,5,Nacional-PB,46,18,15,13,68,56,51,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1993,6,Socremo,46,17,12,17,61,55,46,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1993,7,Sousa,46,17,10,19,45,61,44,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1993,8,Guarabira EC,46,14,16,16,47,50,44,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1993,9,Atlético-PB,46,13,17,16,45,48,43,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1993,10,Esporte de Patos,46,12,14,20,45,59,38,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1993,6,Sousa,46,17,10,19,45,61,44,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1993,7,Guarabira EC,46,14,16,16,47,50,44,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1993,8,Atlético-PB,46,13,17,16,45,48,43,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1993,9,Esporte de Patos,46,12,14,20,45,59,38,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1993,10,Socremo,46,17,12,17,61,55,36,-10,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1993,11,Santa Cruz-PB,46,7,14,25,36,81,28,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1993,12,Atalaia,46,5,10,31,30,101,20,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1994,1,Sousa,47,21,14,12,60,46,56,0,campeao,RSSSF (classificação geral publicada),
+1994,1,Sousa,47,21,14,12,60,46,57,1,campeao,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1994,2,Atlético-PB,47,18,15,14,45,38,51,0,vice,RSSSF (classificação geral publicada),
 1994,3,Botafogo-PB,50,25,14,11,73,47,64,0,,RSSSF (classificação geral publicada),
 1994,4,Nacional-PB,47,18,11,18,44,45,47,0,,RSSSF (classificação geral publicada),
@@ -511,7 +511,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1994,11,Treze,30,5,15,10,27,38,25,0,rebaixado,RSSSF (classificação geral publicada),
 1994,12,Guarabira EC,30,6,11,13,30,44,23,0,rebaixado,RSSSF (classificação geral publicada),
 1995,1,Santa Cruz-PB,38,22,10,6,70,25,76,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1995,2,Sousa,32,16,6,10,60,39,54,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1995,2,Sousa,32,16,6,10,60,39,55,1,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1995,3,Botafogo-PB,38,17,7,14,57,44,58,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1995,4,Esporte de Patos,38,12,13,13,48,52,49,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1995,5,Nacional-PB,26,12,8,6,32,28,44,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -534,7 +534,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1996,10,Atalaia,24,4,11,9,20,31,23,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1996,11,Treze,24,5,7,12,16,32,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1996,12,Ouro Velho,24,3,6,15,23,37,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1996,13,Guarabira EC,23,3,4,16,12,41,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1996,13,Guarabira EC,23,3,4,16,12,41,8,-5,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1997,1,Confiança-PB,36,17,10,9,45,37,61,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1997,2,Botafogo-PB,36,20,8,8,54,28,68,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1997,3,Treze,38,15,11,12,51,42,56,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -745,7 +745,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2016,6,Treze,12,3,5,4,12,13,14,0,,RSSSF (classificação geral publicada),
 2016,7,Auto Esporte,16,7,4,5,18,22,25,0,,RSSSF (classificação geral publicada),
 2016,8,Atlético-PB,16,5,2,9,9,19,17,0,,RSSSF (classificação geral publicada),
-2016,9,Santa Cruz-PB,16,5,3,8,13,17,18,0,rebaixado,RSSSF (classificação geral publicada),
+2016,9,Santa Cruz-PB,16,5,3,8,13,17,17,-1,rebaixado,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 2016,10,Esporte de Patos,16,2,3,11,11,33,9,0,rebaixado,RSSSF (classificação geral publicada),
 2017,1,Botafogo-PB,22,16,2,4,37,16,50,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2017,2,Treze,22,8,10,4,21,13,34,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",

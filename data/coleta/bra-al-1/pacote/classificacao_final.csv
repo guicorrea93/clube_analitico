@@ -55,16 +55,16 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1977,6,Canavieiro,24,5,7,12,15,26,17,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1977,7,Penedense,21,5,2,14,14,35,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1977,8,Guarany-AL,21,2,5,14,7,39,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1980,1,CSA,36,20,10,6,59,23,50,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1980,2,CRB,36,25,7,4,66,21,57,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1980,1,CSA,36,20,10,6,59,23,54,4,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1980,2,CRB,36,25,7,4,66,21,59,2,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1980,3,CSE,36,14,7,15,38,40,35,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1980,4,ASA,36,18,9,9,65,31,45,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1980,5,Penedense,21,5,4,12,13,29,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1980,6,Ferroviário-AL,21,3,6,12,15,37,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1980,7,Capelense-AL,21,2,4,15,13,48,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1980,8,São Domingos,21,2,3,16,13,53,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1983,1,CRB,34,25,7,2,74,15,57,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1983,2,CSA,34,15,11,8,67,25,41,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1983,1,CRB,34,25,7,2,74,15,59,2,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1983,2,CSA,34,15,11,8,67,25,42,1,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1983,3,ASA,33,15,11,7,58,37,41,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1983,4,CSE,32,13,13,6,46,29,39,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1983,5,São Sebastião,23,8,3,12,25,47,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -73,7 +73,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1983,8,Capelense-AL,22,4,5,13,15,46,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1983,9,São Domingos,24,1,5,18,9,68,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1984,1,CSA,10,7,2,1,17,2,16,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1984,2,CRB,10,6,2,2,15,4,14,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1984,2,CRB,10,6,2,2,15,4,15,1,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1984,3,ASA,9,5,2,2,11,6,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1984,4,CSE,9,3,1,5,4,10,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1984,5,São Domingos,7,2,1,4,5,5,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -88,8 +88,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1985,6,CSE,3,0,1,2,3,5,1,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1985,7,ASA,3,0,1,2,1,3,1,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1985,8,Ferroviário-AL,5,0,1,4,2,11,1,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1986,1,CRB,23,15,8,0,36,5,38,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1986,2,CSA,23,14,7,2,33,10,35,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1986,1,CRB,23,15,8,0,36,5,39,1,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1986,2,CSA,23,14,7,2,33,10,36,1,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1986,3,CSE,23,10,5,8,27,28,25,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1986,4,ASA,20,5,5,10,23,31,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1986,5,Capelense-AL,17,3,7,7,14,23,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -108,16 +108,16 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1987,10,Ferroviário-AL,18,1,6,11,12,29,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1988,1,CSA,45,21,10,14,51,43,52,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1988,2,São Domingos,51,21,16,14,56,42,58,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1988,3,CSE,49,20,17,12,63,51,57,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1988,4,ASA,47,21,19,7,60,33,61,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1988,3,ASA,47,21,19,7,60,33,63,2,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1988,4,CSE,49,20,17,12,63,51,57,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1988,5,CRB,39,17,9,13,43,31,43,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1988,6,Comercial-AL,41,15,13,13,39,38,43,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1988,7,Capelense-AL,35,14,9,12,38,27,37,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1988,8,Penedense,33,11,7,15,35,35,29,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1988,9,Ferroviário-AL,34,7,12,15,37,52,26,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1988,10,Cruzeiro-AL,36,0,4,32,11,81,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1995,1,CRB,56,39,13,4,118,34,130,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1995,2,CSA,52,26,15,11,95,51,93,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1995,1,CRB,56,39,13,4,118,34,135,5,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1995,2,CSA,52,26,15,11,95,51,95,2,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1995,3,Capela,42,20,9,13,52,47,69,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1995,4,Sporting FC,42,16,9,17,51,54,57,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1995,5,CSE,40,15,10,15,54,64,55,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -212,7 +212,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2004,5,Bom Jesus-AL,16,5,5,6,21,26,20,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2004,6,Murici,14,5,4,5,18,22,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2004,7,CSE,14,2,3,9,17,30,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2004,8,Capela,14,0,5,9,10,22,5,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2004,8,Capela,14,0,5,9,10,22,4,-1,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2005,1,ASA,38,17,13,8,63,41,64,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2005,2,Coruripe,34,13,13,8,53,45,52,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2005,3,CRB,20,9,6,5,44,26,33,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -280,7 +280,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2011,7,CSE,18,5,5,8,22,28,20,0,,RSSSF (classificação geral publicada),
 2011,8,CSA,18,6,1,11,20,27,19,0,,RSSSF (classificação geral publicada),
 2011,9,Santa Rita,18,4,6,8,22,30,18,0,,RSSSF (classificação geral publicada),
-2011,10,Ipanema-AL,18,3,1,14,16,47,10,0,,RSSSF (classificação geral publicada),
+2011,10,Ipanema-AL,18,3,1,14,16,47,7,-3,,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 2012,1,CRB,24,11,7,6,41,27,40,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2012,2,ASA,28,13,10,5,49,31,49,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2012,3,CSA,22,12,5,5,36,19,41,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -381,7 +381,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2022,5,CSE,7,2,2,3,12,6,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2022,6,Cruzeiro-AL,9,2,1,6,4,12,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2022,7,Desportivo Aliança,7,1,3,3,5,8,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2022,8,Jaciobá,7,1,1,5,3,22,4,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2022,8,Jaciobá,7,1,1,5,3,22,1,-3,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2023,1,CRB,11,10,1,0,25,9,31,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2023,2,ASA,11,4,3,4,12,11,15,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2023,3,Murici,11,5,3,3,13,13,18,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",

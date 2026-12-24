@@ -29,9 +29,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1961,4,Comercial-PI,14,8,1,5,23,22,17,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1961,5,Fluminense-PI,14,5,3,6,20,27,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1961,6,Flamengo-PI,14,5,2,7,26,20,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1961,7,Caiçara,9,2,2,5,13,16,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1961,8,Botafogo-PI,9,2,2,5,10,20,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1961,9,Rio Negro-PI,9,1,1,7,6,26,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1961,7,Botafogo-PI,9,2,2,5,10,20,8,2,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1961,8,Caiçara,9,2,2,5,13,16,4,-2,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1961,9,Rio Negro-PI,9,1,1,7,6,26,5,2,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1961,10,Artístico,9,1,1,7,5,28,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1962,1,River-PI,15,11,3,1,47,18,25,0,campeao,RSSSF (classificação geral publicada),
 1962,2,Flamengo-PI,15,9,0,6,34,20,18,0,vice,RSSSF (classificação geral publicada),
@@ -47,7 +47,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1963,5,Auto Esporte-PI,16,4,4,8,21,25,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1963,6,Comercial-PI,17,4,6,7,26,32,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1963,7,Rio Negro-PI,12,4,0,8,10,33,8,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1964,1,Flamengo-PI,21,12,5,4,40,20,29,0,campeao,RSSSF (classificação geral publicada),
+1964,1,Flamengo-PI,21,12,5,4,40,20,30,1,campeao,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1964,2,River-PI,21,13,3,5,38,22,29,0,vice,RSSSF (classificação geral publicada),
 1964,3,Caiçara,16,5,6,5,29,30,16,0,,RSSSF (classificação geral publicada),
 1964,4,Piauí,16,3,7,6,15,26,13,0,,RSSSF (classificação geral publicada),
@@ -77,7 +77,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1971,6,Fluminense-PI,10,0,1,9,5,32,1,0,,RSSSF (classificação geral publicada),
 1973,1,River-PI,18,11,5,2,28,8,27,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1973,2,Tiradentes-PI,18,9,6,3,25,8,24,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1973,3,Flamengo-PI,15,6,4,5,22,19,16,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1973,3,Flamengo-PI,15,6,4,5,22,19,14,-2,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1973,4,Parnaíba,15,3,6,6,14,22,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1973,5,Piauí,15,3,5,7,15,21,11,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1973,6,Auto Esporte-PI,15,3,0,12,14,40,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -139,17 +139,17 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1981,7,Caiçara,14,1,5,8,6,21,7,0,,RSSSF (classificação geral publicada),
 1981,8,Auto Esporte-PI,14,3,0,11,12,32,6,0,,RSSSF (classificação geral publicada),
 1983,1,Auto Esporte-PI,34,17,7,10,65,43,41,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1983,2,Tiradentes-PI,35,18,10,7,55,30,46,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1983,2,Tiradentes-PI,35,18,10,7,55,30,48,2,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1983,3,Flamengo-PI,33,14,11,8,48,37,39,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1983,4,Piauí,30,13,9,8,44,38,35,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1983,4,Piauí,30,13,9,8,44,38,36,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1983,5,River-PI,34,13,9,12,50,47,35,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1983,6,Parnaíba,21,5,8,8,24,28,18,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1983,7,Caiçara,21,2,8,11,22,38,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1983,8,Comercial-PI,26,1,6,19,24,71,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1984,1,Flamengo-PI,25,16,5,4,33,14,37,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1984,1,Flamengo-PI,25,16,5,4,33,14,38,1,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1984,2,Tiradentes-PI,29,15,4,10,52,36,34,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1984,3,River-PI,30,14,4,12,51,42,32,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1984,4,Auto Esporte-PI,26,13,2,11,49,40,28,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1984,4,Auto Esporte-PI,26,13,2,11,49,40,29,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1984,5,Piauí,20,10,4,6,40,29,24,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1984,6,Comercial-PI,20,5,7,8,19,26,17,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1984,7,Caiçara,20,4,1,15,14,43,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -280,7 +280,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2002,6,Picos,14,4,5,5,19,22,17,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2002,7,Parnaíba,9,2,4,3,16,18,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2002,8,Caiçara,9,2,2,5,11,21,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2002,9,Comercial-PI,9,1,3,5,10,20,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2002,9,Comercial-PI,9,1,3,5,10,20,5,-1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2002,10,Corisabbá,9,0,3,6,6,13,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2003,1,Flamengo-PI,30,19,6,5,58,32,63,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2003,2,Parnaíba,26,12,6,8,37,30,42,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -379,7 +379,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013,5,4 de Julho,14,5,2,7,22,20,17,0,,RSSSF (classificação geral publicada),
 2013,6,Corisabbá,14,4,4,6,20,21,16,0,,RSSSF (classificação geral publicada),
 2013,7,Picos,14,3,4,7,23,24,13,0,,RSSSF (classificação geral publicada),
-2013,8,Barras,14,4,4,6,18,26,16,0,,RSSSF (classificação geral publicada),
+2013,8,Barras,14,4,4,6,18,26,10,-6,,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 2014,1,River-PI,18,8,7,3,35,15,31,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2014,2,Piauí,18,6,9,3,32,26,27,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2014,3,Parnaíba,17,8,3,6,27,20,27,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -395,7 +395,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2015,5,Piauí,11,1,5,5,8,16,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2015,6,4 de Julho,10,1,4,5,5,12,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2016,1,River-PI,22,11,6,5,28,11,39,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2016,2,Altos,20,10,8,2,35,17,38,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2016,2,Altos,20,10,8,2,35,17,35,-3,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2016,3,Parnaíba,16,7,5,4,30,12,26,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2016,4,Picos,18,6,7,5,21,23,25,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2016,5,Flamengo-PI,16,6,4,6,16,17,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",

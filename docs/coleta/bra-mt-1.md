@@ -60,7 +60,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1976 | RSSSF | 10 | 16 (0) | 39 | 0 | 0 / 1 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF | 9 | 102 (0) | 263 | 0 | 1 / 1 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF | 9 | 102 (0) | 273 | 0 | 2 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1979 | RSSSF | 7 | 59 (0) | 131 | 128 | 6 / 2 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1979 | RSSSF | 7 | 59 (0) | 131 | 128 | 8 / 2 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1980 | RSSSF | 7 | 73 (0) | 186 | 3 | 8 / 1 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1982 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -422,6 +422,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Dom Bosco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Dom Bosco-MT)
 - Industriária — clube que o ogol não tem; entra só pela RSSSF
 - Mixto — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Mixto)
+- Segunda fase: Operário-MS +2 ponto(s) (tabela da página: 18 pontos com 7 V e 2 E; punição ou bônus)
 
 ### 1978
 
@@ -434,8 +435,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1979
 
-- tabela publicada x jogos — Fase final / -: CEOV Operário tabela [6, 0, 3, 3, 0, 8] jogos [6, 2, 3, 1, 8, 6] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: CEOV Operário tabela [6, 0, 3, 3, 0, 8] jogos [6, 2, 3, 1, 8, 6] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: CEOV Operário tabela [6, 3, 3, 0, 8, 6] jogos [6, 2, 3, 1, 8, 6] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: CEOV Operário tabela [6, 3, 3, 0, 8, 6] jogos [6, 2, 3, 1, 8, 6] — há jogo do clube sem conferência no ogol
 - 1 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Dom Bosco
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Estrela d'Oeste
@@ -456,6 +457,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Humaitá — clube que o ogol não tem; entra só pela RSSSF
 - Mixto — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Mixto)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Mixto
+- classificação geral da página: Mixto +1 ponto(s) no total (42 pontos com 18 V e 5 E)
 
 ### 1981
 
@@ -480,6 +482,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Mixto
 - Dom Bosco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Dom Bosco-MT)
 - Mixto — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Mixto)
+- Fase final: Mixto +1 ponto(s) (tabela da página: 9 pontos com 3 V e 2 E; punição ou bônus)
 
 ### 1985
 
@@ -503,6 +506,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Cáceres — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cáceres)
 - Dom Bosco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Dom Bosco-MT)
 - Mixto — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Mixto)
+- Fase final: CEOV Operário +1 ponto(s) (tabela da página: 10 pontos com 4 V e 1 E; punição ou bônus)
+- Fase final: Mixto +1 ponto(s) (tabela da página: 7 pontos com 2 V e 2 E; punição ou bônus)
 
 ### 1988
 
@@ -522,6 +527,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Grêmio Jaciara — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Grêmio Jaciara)
 - Mixto — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Mixto)
 - Tubarão — clube que o ogol não tem; entra só pela RSSSF
+- 1º Turno: Grêmio Jaciara com 12 pontos na tabela (+4), mas a linha não fecha com os jogos lidos: sem ajuste
+- 2º Turno: CEOV Operário com 7 pontos na tabela (+1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1989
 
@@ -625,6 +632,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Tangará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tangará)
 - União de Vera — clube que o ogol não tem; entra só pela RSSSF
 - Vila Aurora — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Aurora)
+- Segunda fase: CEOV Operário +1 ponto(s) (tabela da página: 14 pontos com 5 V e 3 E; punição ou bônus)
+- Segunda fase: Vila Aurora +1 ponto(s) (tabela da página: 5 pontos com 1 V e 2 E; punição ou bônus)
+- classificação geral da página: Mixto +1 ponto(s) no total (24 pontos com 9 V e 5 E)
 
 ### 1995
 
@@ -640,6 +650,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Tangará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tangará)
 - União Garimpeira — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União Garimpeira)
 - Vila Aurora — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Aurora)
+- Primeira fase: CEOV Operário +3 ponto(s) (tabela da página: 41 pontos com 11 V e 5 E; punição ou bônus)
 
 ### 1996
 
@@ -744,6 +755,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Mixto — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Mixto)
 - Sinop — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sinop)
 - Vila Aurora — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Aurora)
+- Primeira fase / Grupo B: União-MT com 25 pontos na classificação geral (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2002
 
@@ -867,6 +879,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Mixto 1-0 Atlético Sorriso (2004-05-20)
 - só na RSSSF (não achado no ogol): Atlético Sorriso 1-3 Mixto (2004-05-22)
 - vencedor da final pelos jogos (Mixto) diferente do campeão oficial (Cuiabá); fica o oficial
+- Segunda fase: Vila Aurora com 15 pontos na tabela (+3), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2005
 
@@ -884,6 +897,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Cacerense tabela [20, 6, 5, 9, 18, 28] jogos [20, 6, 5, 9, 18, 29] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Cuiabá tabela [19, 6, 2, 11, 27, 37] jogos [19, 6, 2, 11, 27, 36] — há jogo do clube sem conferência no ogol
 - só na RSSSF (não achado no ogol): Cuiabá None-None Santa Cruz-MT (2006-05-09)
+- 1º Turno / Grupo B: Cuiabá com 10 pontos na tabela (-1), mas a linha não fecha com os jogos lidos: sem ajuste
+- Fase final: Cuiabá com 19 pontos na tabela (-1), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 2007
 
@@ -919,6 +934,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Luverdense x Cacerense (2008-04-24): RSSSF 3-1, ogol 3-2; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Rondonópolis x EC Primavera-MT, ogol 2008-01-20); fica a do ogol
 - só na RSSSF (não achado no ogol): Grêmio Jaciara None-None Sinop (2008-04-06)
+- Fase final: União-MT com 45 pontos na tabela (+3), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 2009
 
@@ -951,6 +967,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Cacerense tabela [12, 1, 4, 7, 9, 23] jogos [13, 1, 4, 8, 9, 24] — a tabela conta 12 jogos e as fontes trazem 13
 - mando invertido no ogol — RSSSF Operário-MT 3-0 CRAC-MT, ogol CRAC-MT 0-3 Operário-MT (2009-02-04); fica a RSSSF
 - placar diferente no ogol — Cacerense x Araguaia (2009-03-19): RSSSF 2-2, ogol 1-1; fica o da RSSSF
+- Primeira fase / Grupo A: Operário-MT -6 ponto(s) (tabela da página: 17 pontos com 6 V e 5 E; punição ou bônus)
 - "os 2 últimos de cada grupo são rebaixad" na página, mas Sinop joga a edição seguinte: não marcado
 - "os 2 últimos de cada grupo são rebaixad" na página, mas Cáceres joga a edição seguinte: não marcado
 - "os 2 últimos de cada grupo são rebaixad" na página, mas Cacerense joga a edição seguinte: não marcado
@@ -985,6 +1002,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Mato Grosso EC x Barra do Garças (2012-02-25): RSSSF 1-1, ogol 1-0; fica o da RSSSF
 - placar diferente no ogol — Cuiabá x Luverdense (2012-05-02): RSSSF 0-1, ogol 1-0; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos (ex.: Vila Aurora x União-MT, ogol 2012-04-15); fica a do ogol
+- Fase final: Luverdense com 39 pontos na tabela (-2), fora da ordem da tabela (erro da página?): sem ajuste
+- Fase final: Cuiabá com 44 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 2013
 
@@ -1003,6 +1022,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Rondonópolis x Dom Bosco-MT (2015-02-08): RSSSF 2-0, ogol 0-0; fica o da RSSSF
 - placar diferente no ogol — Rondonópolis x Cacerense (2015-03-01): RSSSF 4-0, ogol 3-0; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 3 jogos (ex.: Dom Bosco-MT x Rondonópolis, ogol 2015-04-19); fica a do ogol
+- Primeira fase / Grupo A: Sinop -4 ponto(s) (tabela da página: 8 pontos com 3 V e 3 E; punição ou bônus)
+- Primeira fase / Grupo B: Cacerense -8 ponto(s) (tabela da página: 0 pontos com 2 V e 2 E; punição ou bônus)
+- Primeira fase / Grupo B: União-MT -16 ponto(s) (tabela da página: -7 pontos com 2 V e 3 E; punição ou bônus)
 
 ### 2016
 
@@ -1016,6 +1038,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2017
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Dom Bosco-MT x Operário-MT, ogol 2017-03-23); fica a do ogol
+- Primeira fase / Grupo B: União-MT -6 ponto(s) (tabela da página: 11 pontos com 5 V e 2 E; punição ou bônus)
 
 ### 2018
 
@@ -1029,6 +1052,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - adversário diferente no ogol — RSSSF Dom Bosco-MT 0-0 Cuiabá, ogol Ação 0-0 Cuiabá (2018-03-22); fica a RSSSF
 - adversário diferente no ogol — RSSSF Cuiabá 1-0 Dom Bosco-MT, ogol Cuiabá 1-0 Ação (2018-03-25); fica a RSSSF
 - 3 datas corrigidas (datas_corrigidas.csv; ex.: CEOV Operário x União-MT 2018-03-24 -> 2018-02-28, Futebol Nacional (1ª fase, 28/02; em 24/03 é o 1-1 das quartas; RC5-018))
+- Primeira fase: Dom Bosco-MT -16 ponto(s) (tabela da página: -2 pontos com 4 V e 2 E; punição ou bônus)
+- Primeira fase: Ação com -2 pontos na tabela (-15), mas a linha não fecha com os jogos lidos: sem ajuste
+- Primeira fase: Chapada -30 ponto(s) (tabela da página: -24 pontos com 1 V e 3 E; punição ou bônus)
 
 ### 2019
 

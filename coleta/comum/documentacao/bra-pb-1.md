@@ -228,7 +228,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- nenhuma
+- 1990: Auto Esporte 1
+- 1990: Nacional-PB 1
+- 1991: Nacional-PB 1
+- 1991: Auto Esporte 1
+- 1993: Socremo -10
+- 1994: Sousa 1
+- 1995: Sousa 1
+- 1996: Guarabira EC -5
+- 2016: Santa Cruz-PB -1
 
 ## 7. Correções e decisões (com o motivo)
 

@@ -418,14 +418,18 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1977
 
 - tabela publicada x jogos — Segunda fase / Grupo dos perdedores: Industrial-ES tabela [8, 4, 4, 0, 8, 3] jogos [8, 4, 4, 0, 10, 3] — há jogo do clube sem conferência no ogol
+- Fase final: Desportiva-ES +1 ponto(s) (tabela da página: 5 pontos com 2 V e 0 E; punição ou bônus)
 
 ### 1978
 
-- sem ocorrências
+- Fase final: Rio Branco-ES +1 ponto(s) (tabela da página: 9 pontos com 3 V e 2 E; punição ou bônus)
+- Fase final: Desportiva-ES +1 ponto(s) (tabela da página: 8 pontos com 2 V e 3 E; punição ou bônus)
 
 ### 1979
 
 - tabela publicada x jogos — 1º Turno / -: Vitória-ES tabela [10, 6, 3, 1, 16, 4] jogos [10, 6, 3, 1, 16, 5] — há jogo do clube sem conferência no ogol
+- Fase final: Desportiva-ES +1 ponto(s) (tabela da página: 8 pontos com 2 V e 3 E; punição ou bônus)
+- Fase final: Vitória-ES +1 ponto(s) (tabela da página: 7 pontos com 1 V e 4 E; punição ou bônus)
 
 ### 1980
 
@@ -497,7 +501,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1986
 
-- sem ocorrências
+- Fase final: Desportiva-ES +1 ponto(s) (tabela da página: 10 pontos com 4 V e 1 E; punição ou bônus)
+- Fase final: Guarapari +1 ponto(s) (tabela da página: 9 pontos com 3 V e 2 E; punição ou bônus)
 
 ### 1987
 
@@ -550,6 +555,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Aracruz
 - Aracruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Aracruz)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Linhares EC
+- Segunda fase / Grupo C: Mimosense com 14 pontos na tabela (-3), fora da ordem da tabela (erro da página?): sem ajuste
+- Segunda fase / Grupo C: Desportiva-ES +1 ponto(s) (tabela da página: 22 pontos com 6 V e 3 E; punição ou bônus)
+- Segunda fase / Grupo D: Alfredo Chaves +1 ponto(s) (tabela da página: 5 pontos com 1 V e 1 E; punição ou bônus)
 
 ### 1996
 
@@ -609,6 +617,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Aracruz
 - Aracruz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Aracruz)
 - 4 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Estrela do Norte 2-2 Desportiva-ES
+- 1º Turno: Estrela do Norte com 15 pontos na tabela (-1), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 2001
 
@@ -632,12 +641,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Estrela do Norte tabela [5, 2, 1, 2, 11, 10] jogos [23, 8, 7, 8, 35, 29] — a tabela conta 5 jogos e as fontes trazem 23
 - tabela publicada x jogos — Fase final / -: Cachoeiro tabela [5, 1, 2, 2, 9, 7] jogos [24, 8, 9, 7, 31, 23] — a tabela conta 5 jogos e as fontes trazem 24
 - tabela publicada x jogos — Fase final / -: Serra tabela [5, 1, 1, 3, 8, 15] jogos [24, 13, 6, 5, 45, 36] — a tabela conta 5 jogos e as fontes trazem 24
+- Segunda fase: Serra com 36 pontos na classificação geral (-2), mas a linha não fecha com os jogos lidos: sem ajuste
 - vice pela Wikipédia: Estrela do Norte (Estrela do Norte: Wikipédia e a tabela do quadrangular final da página (com os pontos de bonificação); o 2º pela soma dos jogos é o Serra)
 
 ### 2002
 
 - tabela publicada x jogos — Fase única / -: Linhares EC tabela [18, 4, 6, 8, 25, 31] jogos [18, 3, 7, 8, 25, 31] — há jogo do clube sem conferência no ogol
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Alegrense
+- Fase única: Linhares EC com 16 pontos na tabela (-2), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2003
 
@@ -678,20 +689,23 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Rio Branco-ES tabela [18, 8, 7, 3, 36, 22] jogos [18, 8, 7, 3, 35, 21] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Rio Branco-ES tabela [22, 10, 8, 4, 43, 28] jogos [22, 10, 8, 4, 42, 27] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar corrigido pelo ogol — Colatinense x Serra (2009-02-14): RSSSF 1-2, ogol 1-3; fica o do ogol, que fecha com a tabela publicada
+- Primeira fase: GEL -6 ponto(s) (tabela da página: 14 pontos com 6 V e 2 E; punição ou bônus)
 
 ### 2010
 
-- sem ocorrências
+- Primeira fase: Jaguaré -3 ponto(s) (tabela da página: 29 pontos com 9 V e 5 E; punição ou bônus)
 
 ### 2011
 
 - tabela publicada x jogos — Fase final / -: Linhares FC tabela [18, 8, 3, 7, 28, 27] jogos [18, 8, 3, 7, 26, 27] — placar diverge entre RSSSF e ogol em Serra x Linhares FC (None-None x 0-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase final / -: Vitória-ES tabela [16, 7, 3, 6, 24, 16] jogos [16, 7, 3, 6, 22, 16] — placar diverge entre RSSSF e ogol em Vitória-ES x Serra (None-None x 2-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase final / -: Serra tabela [14, 1, 4, 9, 12, 23] jogos [14, 1, 4, 9, 12, 19] — placar diverge entre RSSSF e ogol em Vitória-ES x Serra (None-None x 2-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- Primeira fase: Aracruz -6 ponto(s) (tabela da página: 18 pontos com 6 V e 6 E; punição ou bônus)
 
 ### 2012
 
 - placar diferente no ogol — Linhares FC x Aracruz (2012-03-10): RSSSF 2-3, ogol 1-3; fica o da RSSSF
+- Primeira fase: Linhares FC -6 ponto(s) (tabela da página: 24 pontos com 9 V e 3 E; punição ou bônus)
 
 ### 2013
 
@@ -706,17 +720,22 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando invertido no ogol — RSSSF Castelo 2-2 Colatina SE, ogol Colatina SE 2-2 Castelo (2014-02-03); fica a RSSSF
 - mando invertido no ogol — RSSSF Colatina SE 0-3 Castelo, ogol Castelo 3-0 Colatina SE (2014-04-06); fica a RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Desportiva-ES x Vitória-ES, ogol 2014-03-26); fica a do ogol
+- Primeira fase: Conilon -2 ponto(s) (tabela da página: 2 pontos com 1 V e 1 E; punição ou bônus)
 
 ### 2015
 
 - placar diferente no ogol — Real Noroeste x Linhares FC (2015-03-11): RSSSF 2-1, ogol 3-0; fica o da RSSSF
 - jogo só no ogol, incluído em Segunda fase: Real Noroeste 3-0 Estrela do Norte (2015-04-30)
+- Primeira fase / Chave Norte: São Mateus -6 ponto(s) (tabela da página: 0 pontos com 2 V e 0 E; punição ou bônus)
+- Torneio de rebaixamento: São Mateus -6 ponto(s) (tabela da página: 7 pontos com 4 V e 1 E; punição ou bônus)
+- classificação geral da página: São Mateus -6 ponto(s) no total (13 pontos com 6 V e 1 E); nas fases, -12
 
 ### 2016
 
 - tabela publicada x jogos — Primeira fase / Chave Sul: Espírito Santo FC tabela [8, 3, 3, 2, 6, 2] jogos [8, 3, 3, 2, 3, 2] — placar diverge entre RSSSF e ogol em Espírito Santo FC x Doze (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Primeira fase / Chave Sul: Doze tabela [8, 1, 2, 5, 1, 10] jogos [8, 1, 2, 5, 1, 7] — placar diverge entre RSSSF e ogol em Espírito Santo FC x Doze (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase final / -: Desportiva-ES tabela [20, 12, 5, 3, 25, 11] jogos [20, 12, 5, 3, 27, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- Primeira fase / Chave Sul: Desportiva-ES -4 ponto(s) (tabela da página: 14 pontos com 5 V e 3 E; punição ou bônus)
 
 ### 2017
 

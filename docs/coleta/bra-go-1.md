@@ -155,6 +155,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Inhumas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Inhumas)
 - Operário — clube que o ogol não tem; entra só pela RSSSF
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
+- Fase única: Goiânia +1 ponto(s) (tabela da página: 19 pontos com 8 V e 2 E; punição ou bônus)
+- Fase única: Vila Nova-GO com 7 pontos na classificação geral (-2), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1948
 
@@ -199,6 +201,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Goiânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Goiânia)
 - Pires do Rio — clube que o ogol não tem; entra só pela RSSSF
 - União — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União-GO)
+- Fase única: União-GO -1 ponto(s) (tabela da página: 1 pontos com 0 V e 2 E; punição ou bônus)
 
 ### 1953
 
@@ -294,6 +297,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Goiás — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Goiás)
 - Goiânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Goiânia)
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
+- Fase única: Atlético-GO -2 ponto(s) (tabela da página: 17 pontos com 9 V e 1 E; punição ou bônus)
+- Fase única: Botafogo de Goiânia -2 ponto(s) (tabela da página: 11 pontos com 6 V e 1 E; punição ou bônus)
+- vice pela Wikipédia: Atlético-GO (Wikipédia e Futebol Nacional (Atlético Goianiense; D-56 b, BRAGO1-003); na tabela da página o Vila Nova é 2º (18) e o Atlético 3º (17, com 2 pontos a menos, que agora entram como ajuste: revisão de 23/12, item 3))
 
 ### 1959
 
@@ -533,6 +539,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Grêmio Anapolino — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Grêmio Anapolino)
 - Jataiense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jataiense)
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
+- classificação geral da página: Vila Nova-GO -1 ponto(s) no total (26 pontos com 12 V e 3 E)
 
 ### 1972
 
@@ -579,6 +586,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - SANTA HELENA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Helena)
 - VILA NOVA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
 - vencedor da final pelos jogos (Goiás) diferente do campeão oficial (Vila Nova-GO); fica o oficial
+- classificação geral da página: Novo Horizonte +2 ponto(s) no total (7 pontos com 2 V e 1 E)
 
 ### 1974
 
@@ -654,6 +662,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Jataiense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jataiense)
 - Santa Helena — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Helena)
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
+- Primeira fase: Goiânia -1 ponto(s) (tabela da página: 18 pontos com 8 V e 3 E; punição ou bônus)
 
 ### 1977
 
@@ -677,6 +686,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Jataiense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jataiense)
 - Mineiros — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Mineiros)
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
+- Segunda fase: Jataiense +2 ponto(s) (tabela da página: 7 pontos com 1 V e 3 E; a página fala em pontos de bônus)
 
 ### 1978
 
@@ -717,6 +727,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Mineiros — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Mineiros)
 - Santa Helena — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Helena)
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
+- Fase final: Goiás +1 ponto(s) (tabela da página: 13 pontos com 6 V e 0 E; punição ou bônus)
+- Fase final: Itumbiara +1 ponto(s) (tabela da página: 7 pontos com 2 V e 2 E; punição ou bônus)
+- Fase final: Goiás com 54 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 1979
 
@@ -757,6 +770,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Goiânia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Goiânia)
 - Itumbiara — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Itumbiara)
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
+- Fase final: Vila Nova-GO +1 ponto(s) (tabela da página: 9 pontos com 2 V e 4 E; punição ou bônus)
+- Fase final: Goiás +1 ponto(s) (tabela da página: 7 pontos com 1 V e 4 E; punição ou bônus)
 
 ### 1981
 
@@ -792,6 +807,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Monte Cristo — clube que o ogol não tem; entra só pela RSSSF
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Goiás
+- Fase final: Anapolina +1 ponto(s) (tabela da página: 9 pontos com 2 V e 4 E; a página fala em pontos de bônus)
+- Fase final: Vila Nova-GO +1 ponto(s) (tabela da página: 6 pontos com 1 V e 3 E; a página fala em pontos de bônus)
+- Final: Anapolina com 76 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 1982
 
@@ -878,6 +896,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - JATAIENSE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jataiense)
 - NACIONAL — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Nacional-GO)
 - VILA NOVA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
+- Fase final: Vila Nova-GO +1 ponto(s) (tabela da página: 10 pontos com 4 V e 1 E; a página fala em pontos de bônus)
+- Fase final: Goiânia +1 ponto(s) (tabela da página: 7 pontos com 2 V e 2 E; a página fala em pontos de bônus)
+- Fase final: Vila Nova-GO +1 ponto(s) (tabela da página: 10 pontos com 4 V e 1 E; a página fala em pontos de bônus)
 
 ### 1985
 
@@ -1042,6 +1063,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - SANTA HELENA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Helena)
 - VILA NOVA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
 - vencedor da final pelos jogos (Goiás) diferente do campeão oficial (Atlético-GO); fica o oficial
+- Fase final: Goiás com 66 pontos na tabela (+3), fora da ordem da tabela (erro da página?): sem ajuste
+- Fase final: Goiás +1 ponto(s) (tabela da página: 8 pontos com 2 V e 3 E; a página fala em pontos de bônus)
 
 ### 1989
 
@@ -1101,6 +1124,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - SANTA HELENA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Helena)
 - VILA NOVA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
 - campeão pela lista oficial, Goiás; o 1º pela soma dos jogos da última fase é Atlético-GO (desempate, jogo extra ou pontos tirados fora de campo)
+- Torneio de rebaixamento: Itumbiara com 9 pontos na tabela (+2), mas a linha não fecha com os jogos lidos: sem ajuste
+- Fase final: Itumbiara com 19 pontos na classificação geral (+2), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1991
 
@@ -1327,6 +1352,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
 - 167 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - vencedor da final pelos jogos (Atlético-GO) diferente do campeão oficial (Goiás); fica o oficial
+- Terceira fase: Anápolis +1 ponto(s) (tabela da página: 16 pontos com 4 V e 3 E; punição ou bônus)
 
 ### 1997
 
@@ -1446,6 +1472,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Rioverdense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rioverdense)
 - União Inhumas — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União Inhumas)
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
+- Segunda fase: Caldas com 31 pontos na tabela (+3), mas a linha não fecha com os jogos lidos: sem ajuste
+- Segunda fase: Itumbiara -3 ponto(s) (tabela da página: 0 pontos com 1 V e 0 E; punição ou bônus)
+- Final: Caldas com 51 pontos na classificação geral (+3), mas a linha não fecha com os jogos lidos: sem ajuste
 - no fim da classificação: Vila Nova-GO (NO_FIM)
 
 ### 2001
@@ -1456,15 +1485,19 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / -: Real-GO tabela [4, 2, 0, 2, 5, 6] jogos [18, 8, 4, 6, 24, 24] — a tabela conta 4 jogos e as fontes trazem 18
 - tabela publicada x jogos — Segunda fase / -: Grêmio Anápolis tabela [4, 1, 1, 2, 4, 6] jogos [18, 8, 2, 8, 32, 30] — a tabela conta 4 jogos e as fontes trazem 18
 - tabela publicada x jogos — Segunda fase / -: Santa Helena tabela [4, 0, 0, 4, 1, 8] jogos [18, 8, 1, 9, 20, 30] — a tabela conta 4 jogos e as fontes trazem 18
+- Primeira fase: Anápolis -10 ponto(s) (tabela da página: 4 pontos com 3 V e 5 E; punição ou bônus)
 
 ### 2002
 
 - só na RSSSF (não achado no ogol): Novo Horizonte None-None Goiás (2002-06-30)
+- Primeira fase: Anapolina -3 ponto(s) (tabela da página: 37 pontos com 12 V e 4 E; punição ou bônus)
+- Primeira fase: Santa Helena -1 ponto(s) (tabela da página: 19 pontos com 5 V e 5 E; punição ou bônus)
 
 ### 2003
 
 - tabela publicada x jogos — Fase final / -: Jataiense tabela [13, 4, 4, 5, 20, 22] jogos [13, 5, 4, 4, 20, 22] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - só na RSSSF (não achado no ogol): Goiás 7-1 Real-GO (2003-03-09)
+- Fase final: Jataiense com 19 pontos na classificação geral (+3), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2004
 
@@ -1473,6 +1506,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Anapolina tabela [17, 6, 4, 7, 27, 23] jogos [17, 6, 4, 7, 28, 24] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Novo Horizonte tabela [17, 6, 4, 7, 30, 36] jogos [17, 5, 4, 8, 30, 36] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - só na RSSSF (não achado no ogol): Rioverdense None-None Real-GO (2004-03-24)
+- Primeira fase / Grupo A: Novo Horizonte com 19 pontos na classificação geral (-3), mas a linha não fecha com os jogos lidos: sem ajuste
+- Fase final: Novo Horizonte com 19 pontos na classificação geral (-3), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2005
 
@@ -1494,6 +1529,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Goiânia x Rioverdense (2007-02-24): RSSSF 1-2, ogol 0-2; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Goiás x Atlético-GO, ogol 2007-04-20); fica a do ogol
 - 1 placares corrigidos (placares_corrigidos.csv, Futebol Nacional e ogol (go1_2007.json) dão 0-2 (BRAGO1-008))
+- classificação geral da página: Atlético-GO -1 ponto(s) no total (40 pontos com 12 V e 5 E)
 
 ### 2008
 
@@ -1605,6 +1641,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Fase final / -: Grêmio Anápolis tabela [16, 8, 4, 4, 18, 12] jogos [16, 7, 5, 4, 18, 12] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Vila Nova-GO tabela [16, 8, 4, 4, 21, 11] jogos [16, 8, 5, 3, 21, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- Fase final: Grêmio Anápolis com 26 pontos na tabela (-2), fora da ordem da tabela (erro da página?): sem ajuste
+- Fase final: Vila Nova-GO com 29 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 2022
 
@@ -1618,6 +1656,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Fase final / -: Goiânia tabela [15, 4, 4, 7, 15, 19] jogos [15, 3, 5, 7, 15, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Goiás tabela [13, 8, 4, 1, 19, 4] jogos [13, 8, 5, 0, 19, 4] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- Fase final: Goiânia com 14 pontos na tabela (-2), fora da ordem da tabela (erro da página?): sem ajuste
+- Fase final: Goiás com 29 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 2025
 

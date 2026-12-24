@@ -17,23 +17,23 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Paranaense | 113 (1915–2026) | 14560 | 2494 | 0 | 144 | 212 / 199 | sim (113 edições, 14505 jogos) | 7 | [bra-pr-1](bra-pr-1.md) |
 | Campeonato Cearense | 112 (1915–2026) | 8605 | 2888 | 0 | 57 | 185 / 91 | sim (112 edições, 8596 jogos) | 6 | [bra-ce-1](bra-ce-1.md) |
 | Campeonato Goiano | 83 (1944–2026) | 8752 | 2965 | 0 | 63 | 179 / 93 | sim (83 edições, 8745 jogos) | 5 | [bra-go-1](bra-go-1.md) |
-| Campeonato Catarinense | 102 (1924–2026) | 10376 | 4177 | 0 | 125 | 115 / 81 | sim (102 edições, 10324 jogos) | 6 | [bra-sc-1](bra-sc-1.md) |
+| Campeonato Catarinense | 102 (1924–2026) | 10376 | 4177 | 0 | 125 | 117 / 81 | sim (102 edições, 10324 jogos) | 6 | [bra-sc-1](bra-sc-1.md) |
 | Campeonato Baiano | 122 (1905–2026) | 8637 | 3171 | 0 | 82 | 244 / 99 | sim (122 edições, 8610 jogos) | 6 | [bra-ba-1](bra-ba-1.md) |
 | Campeonato Pernambucano | 112 (1915–2026) | 9330 | 2269 | 0 | 71 | 245 / 100 | sim (112 edições, 9314 jogos) | 5 | [bra-pe-1](bra-pe-1.md) |
 | Campeonato Alagoano | 105 (1918–2026) | 3928 | 2907 | 0 | 52 | 114 / 63 | sim (105 edições, 3920 jogos) | 5 | [bra-al-1](bra-al-1.md) |
 | Campeonato Paraense | 114 (1908–2026) | 4662 | 3593 | 0 | 67 | 276 / 108 | sim (114 edições, 4659 jogos) | 5 | [bra-pa-1](bra-pa-1.md) |
-| Campeonato Mato-Grossense | 88 (1936–2026) | 4027 | 2288 | 0 | 71 | 192 / 69 | sim (88 edições, 4019 jogos) | 5 | [bra-mt-1](bra-mt-1.md) |
+| Campeonato Mato-Grossense | 88 (1936–2026) | 4027 | 2288 | 0 | 71 | 194 / 69 | sim (88 edições, 4019 jogos) | 5 | [bra-mt-1](bra-mt-1.md) |
 | Campeonato Amazonense | 110 (1914–2026) | 3755 | 2809 | 0 | 47 | 177 / 66 | sim (110 edições, 3755 jogos) | 5 | [bra-am-1](bra-am-1.md) |
-| Campeonato Potiguar | 107 (1919–2026) | 5740 | 2491 | 0 | 51 | 234 / 126 | sim (107 edições, 5725 jogos) | 5 | [bra-rn-1](bra-rn-1.md) |
+| Campeonato Potiguar | 107 (1919–2026) | 5740 | 2491 | 0 | 51 | 236 / 124 | sim (107 edições, 5725 jogos) | 5 | [bra-rn-1](bra-rn-1.md) |
 | Campeonato Paraibano | 104 (1919–2026) | 7844 | 2599 | 0 | 76 | 286 / 134 | sim (104 edições, 7779 jogos) | 5 | [bra-pb-1](bra-pb-1.md) |
-| Campeonato Maranhense | 105 (1918–2026) | 4600 | 3236 | 0 | 70 | 232 / 139 | não | 5 | [bra-ma-1](bra-ma-1.md) |
+| Campeonato Maranhense | 105 (1918–2026) | 4600 | 3236 | 0 | 70 | 232 / 140 | não | 5 | [bra-ma-1](bra-ma-1.md) |
 | Campeonato Sergipano | 103 (1918–2026) | 7182 | 3029 | 0 | 55 | 180 / 126 | não | 4 | [bra-se-1](bra-se-1.md) |
 | Campeonato Sul-Mato-Grossense | 48 (1979–2026) | 3520 | 2435 | 0 | 66 | 191 / 28 | não | 4 | [bra-ms-1](bra-ms-1.md) |
-| Campeonato Brasiliense | 71 (1959–2026) | 4102 | 3886 | 0 | 75 | 140 / 47 | não | 4 | [bra-df-1](bra-df-1.md) |
+| Campeonato Brasiliense | 71 (1959–2026) | 4102 | 3886 | 0 | 75 | 141 / 47 | não | 4 | [bra-df-1](bra-df-1.md) |
 | Campeonato Roraimense | 73 (1946–2026) | 1011 | 1803 | 0 | 15 | 85 / 11 | não | 5 | [bra-rr-1](bra-rr-1.md) |
-| Campeonato Rondoniense | 82 (1945–2026) | 2105 | 1997 | 0 | 67 | 113 / 33 | não | 5 | [bra-ro-1](bra-ro-1.md) |
+| Campeonato Rondoniense | 82 (1945–2026) | 2105 | 1997 | 0 | 67 | 114 / 32 | não | 5 | [bra-ro-1](bra-ro-1.md) |
 | Campeonato Acreano | 98 (1919–2026) | 1764 | 2395 | 0 | 38 | 102 / 11 | não | 5 | [bra-ac-1](bra-ac-1.md) |
-| Campeonato Piauiense | 128 (1916 LSP–2026) | 3658 | 2283 | 0 | 39 | 217 / 47 | não | 5 | [bra-pi-1](bra-pi-1.md) |
+| Campeonato Piauiense | 128 (1916 LSP–2026) | 3658 | 2283 | 0 | 39 | 217 / 49 | não | 5 | [bra-pi-1](bra-pi-1.md) |
 | Campeonato Tocantinense | 34 (1993–2026) | 1874 | 1818 | 0 | 31 | 97 / 11 | não | 5 | [bra-to-1](bra-to-1.md) |
 | Campeonato Amapaense | 81 (1944–2026) | 1376 | 1434 | 0 | 26 | 103 / 14 | não | 5 | [bra-ap-1](bra-ap-1.md) |
 | Campeonato Capixaba | 110 (1917–2026) | 5527 | 3335 | 0 | 91 | 120 / 56 | não | 5 | [bra-es-1](bra-es-1.md) |

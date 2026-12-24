@@ -8,7 +8,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Jogos:** 2105; **gols:** 5823; **gols com autor:** 1997 (34%); **cartões:** 0.
 - **Clubes:** 67; **artilheiros:** 33 temporadas com artilheiro (46 linhas, com empates).
 - **Classificação final:** 49 temporadas; **rodada a rodada:** 20 temporadas.
-- **Tabelas publicadas guardadas para conferência:** 757 linhas.
+- **Tabelas publicadas guardadas para conferência:** 762 linhas.
 - **No banco (`db/futebol.db`):** não.
 - **Observação da competição:** 1ª divisão de Rondônia, de 1945 a 2026. 1945-1990: era amadora (até 1981, o campeonato da liga de Porto Velho, a lista de campeões rondonienses mais usada; de 1982 a 1990, o estadual amador); profissional desde 1991. Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.
 
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 113 tabelas fecham com os jogos e 33 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1954, 1975, 1976, 1985, 1991, 1999, 2001, 2003, 2004, 2005, 2006, 2007, 2010, 2012, 2016, 2018, 2020, 2021, 2022.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 114 tabelas fecham com os jogos e 32 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1954, 1975, 1976, 1985, 1991, 1999, 2001, 2003, 2004, 2005, 2006, 2007, 2010, 2012, 2016, 2018, 2020, 2021.
 - Temporadas sem tabela para conferir: 1945, 1947, 1948, 1949, 1950, 1952, 1953, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1987, 1988, 1989, 1990, 2023, 2025.
 - Temporadas com menos jogos do que o ogol: 2020 (52 de 56).
 
@@ -227,7 +227,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- nenhuma
+- 1976: EC Rondônia -1
+- 1994: SE Ariquemes 1
+- 1994: Flamengo-RO 1
+- 2008: União Cacoalense 2
+- 2013: Ariquemes -3
+- 2016: Ji-Paraná -3
+- 2018: Guajará -6
+- 2022: Gazin Porto Velho EC -6
 
 ## 7. Correções e decisões (com o motivo)
 

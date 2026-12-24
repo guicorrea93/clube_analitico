@@ -125,7 +125,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- nenhuma
+- 2006: Intercap -1
+- 2008: Alvorada-TO -6
+- 2008: Interporto -6
+- 2010: Palmas -3
+- 2023: Tocantins Miracema -3
+- 2023: União Atlético -4
+- 2023: Interporto -3
 
 ## 7. Correções e decisões (com o motivo)
 

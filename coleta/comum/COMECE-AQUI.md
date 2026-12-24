@@ -9,8 +9,8 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 24/12/2026 (revisão de 23/12, item 2: rebaixados pelo texto da página; seção 6, "Rebaixados pelo
-texto da página"). Antes: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; páginas do Internet Archive conferidas com o site; revisão de 23/12, itens 1 e 4 (linhas não lidas, pênaltis e
+Última atualização: 24/12/2026 (revisão de 23/12, item 2: rebaixados pelo texto da página; item 3: punições e bônus
+pelas tabelas publicadas; seção 6, "Rebaixados pelo texto da página" e "Punições e bônus pelas tabelas publicadas"). Antes: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; páginas do Internet Archive conferidas com o site; revisão de 23/12, itens 1 e 4 (linhas não lidas, pênaltis e
 prorrogação; seção 6, "Linhas que o leitor não lê"); seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
@@ -1062,6 +1062,41 @@ O log de cada estado (`docs/coleta/bra-<uf>-1.md`, no ano) diz de onde veio cada
 regra escrita", "rebaixamento cancelado" ou "não marcado". **Cuidado:** o filtro do ano seguinte deixa de fora quem caiu
 e voltou logo (a 2ª divisão no fim do mesmo ano, ou a 1ª divisão aumentada). Exemplos: AC 2018 e 2019, TO 2016 e 2024.
 Esses casos ficaram para a revisão decidir.
+
+**Punições e bônus pelas tabelas publicadas (revisão de 23/12, item 3)**
+
+Os 27 importadores tinham `ajustes = {}`, e o `ajuste_pontos` saía 0 em todas as linhas. Agora
+`coleta/comum/punicoes.py` (`das_tabelas`, chamado em `montar_edicao` logo antes de `classificacao`) lê os ajustes das
+tabelas da página:
+- **Qual tabela vale:** a última de cada fase e grupo, e só se ela contar os pontos do ano (a maioria das linhas fecha
+  Pts = pv × V + E).
+- **Quando a linha dá ajuste:** quando J, V, E, D e os gols batem com os jogos lidos da fase e só os pontos diferem. O
+  ajuste é Pts − (pv × V + E). Se mais de 2 linhas (ou de um terço da tabela) diferem, é outra regra de pontos, e nada
+  entra, a não ser que todas percam pontos e a página fale em pontos perdidos (SE 2010: quatro clubes com −3).
+- **Tabelas de grupos sem rótulo** (SE 2012): a "última tabela" é por fase, grupo e conjunto de clubes, para um grupo não
+  apagar o outro.
+- **Erro de digitação:** a linha cujos pontos saem da ordem da tabela ("06. Galícia 25", entre 16 e 14, BA 1947) não dá
+  ajuste; vai para o log.
+- **A linha que não fecha com os jogos** (os turnos que viram uma fase só, MA 2012) vale quando a página fala em pontos
+  descontados (para os negativos) ou em bônus e pontos extras (para os positivos).
+- **A classificação geral** (a linha soma mais jogos que os da fase) dá o total do clube. Ela não se soma às fases; só a
+  diferença entra (SE 2009).
+- **Na classificação:** o ajuste de cada fase entra nos pontos dessa fase (os pontos da última fase, os sem a fase
+  classificatória) e no total. O `ajuste_pontos` do pacote é a soma.
+
+O leitor de tabela (`rsssf.linha_tabela`) também passou a ler a coluna de pontos perdidos entre J e V: "6.Tuntum 14 -6 5 4
+5 19- 23 13" (ma2024, pi2023, rn2024, ro2022). Antes, a tabela inteira se perdia.
+
+Os vices que os ajustes mudariam ficaram com a Wikipédia:
+- GO 1958: D-56 b;
+- PA 1980: a página também dá o Remo;
+- BA 1985: o −2 do Bahia no 1º turno não tem nota na página.
+
+A fonte "Wikipédia" do `edicoes.csv` não aparece mais só por haver ajuste (era o resto das punições da Wikipédia, que
+nunca chegaram aos estaduais).
+
+O DF 1974 (BRDF1-002) não é punição: os jogos do Unidos de Sobradinho tiveram os pontos revertidos. Ele vai jogo a jogo,
+pela D-15, com os altos do DF.
 
 ## 7. Decisões do Guilherme já tomadas
 

@@ -213,7 +213,28 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- nenhuma
+- 1935: Siderúrgica 2
+- 1937: Atlético-MG 1
+- 1942: Cruzeiro 1
+- 1942: América-MG -1
+- 1969: Tupi 2
+- 1969: Formiga -2
+- 1969: Villa do Carmo -2
+- 1969: Sete de Setembro-MG 2
+- 1972: Caldense 2
+- 1975: Cruzeiro 1
+- 1975: Atlético-MG 1
+- 1979: Atlético-MG 1
+- 1982: Cruzeiro 1
+- 1983: Atlético-MG 1
+- 1994: Villa Nova-MG 2
+- 1996: Cruzeiro 1
+- 1996: Atlético-MG 1
+- 1999: Democrata-GV -1
+- 2008: Cruzeiro 2
+- 2012: América T.O. -1
+- 2021: Atlético-MG -1
+- 2021: América-MG -1
 
 ## 7. Correções e decisões (com o motivo)
 

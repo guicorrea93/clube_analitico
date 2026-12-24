@@ -52,7 +52,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1986 | RSSSF | 8 | 69 (0) | 162 | 0 | 0 / 2 | Sobradinho | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1987 | RSSSF | 8 | 92 (0) | 173 | 0 | 2 / 3 | Brasília | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 8 | 115 (0) | 215 | 0 | 0 / 2 | Tiradentes-DF | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1989 | RSSSF | 8 | 102 (0) | 202 | 0 | 1 / 6 | Taguatinga | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1989 | RSSSF | 8 | 102 (0) | 202 | 0 | 2 / 6 | Taguatinga | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1991 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1992 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -572,6 +572,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Itapuã
 - Guará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guará)
 - Itapuã — clube que o ogol não tem; entra só pela RSSSF
+- Segunda fase: Gama +1 ponto(s) (tabela da página: 17 pontos com 5 V e 1 E; a página fala em pontos de bônus)
+- Segunda fase: Guará +1 ponto(s) (tabela da página: 12 pontos com 3 V e 2 E; a página fala em pontos de bônus)
 
 ### 1999
 
@@ -598,7 +600,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2002
 
-- sem ocorrências
+- Fase classificatória: Candango EC -2 ponto(s) (tabela da página: 38 pontos com 12 V e 4 E; punição ou bônus)
 
 ### 2003
 
@@ -611,6 +613,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / -: Dom Pedro tabela [6, 3, 0, 3, 7, 9] jogos [6, 3, 0, 3, 11, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / -: Bandeirante-DF tabela [6, 1, 1, 4, 9, 13] jogos [6, 1, 1, 4, 7, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - mando invertido no ogol — RSSSF Brasiliense 2-0 Candango EC, ogol Candango EC 0-2 Brasiliense (2004-02-29); fica a RSSSF
+- 1º Turno / Grupo B: Sobradinho +3 ponto(s) (tabela da página: 5 pontos com 0 V e 2 E; punição ou bônus)
 
 ### 2005
 
@@ -629,6 +632,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos (ex.: Paranoá x Dom Pedro, ogol 2007-04-14); fica a do ogol
 - 4 datas corrigidas (datas_corrigidas.csv; ex.: Paranoá x Dom Pedro 2007-04-14 -> 2007-04-21, página da RSSSF ("Round 13 [Apr 21]") e Futebol Nacional (21/04/2007); o ogol dá 14/04, a data da rodada anterior)
+- Fase única: Luziânia -3 ponto(s) (tabela da página: 7 pontos com 2 V e 4 E; punição ou bônus)
 
 ### 2008
 

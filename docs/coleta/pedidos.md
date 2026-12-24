@@ -3482,3 +3482,44 @@ Paulista tira os dele da A2). Regras novas no `coleta/comum/COMECE-AQUI.md`, se�
 
 **Agente 1:** recarregar os 26 estaduais (só a classificação final muda; no MG, também as tabelas publicadas de 2026).
 **Revisão:** os ids acima ficam para reconferir com as próximas partes; o item 3 pede a sua decisão.
+
+
+## Parecer da revisão de 23/12 (13 estaduais), parte 3: punições e bônus (item 3) — 24/12/2026
+
+Do parecer de 23/12 (`docs/revisao/bra-<uf>-1.md`), o item 3 (punições), nos 27 estaduais. Regras novas no
+`coleta/comum/COMECE-AQUI.md`, seção 6, "Punições e bônus pelas tabelas publicadas".
+
+1. **Os ajustes de pontos saem das tabelas da página** (`coleta/comum/punicoes.py`, chamado nos 27 `importar.py`;
+   BRMA1-003, BRSE1-004). Antes, `ajustes = {}` e `ajuste_pontos` 0 em todas as linhas. Agora:
+   - vale a última tabela de cada fase e grupo, se ela conta os pontos do ano;
+   - a linha dá ajuste quando J, V, E, D e os gols batem com os jogos lidos e só os pontos diferem. Se não batem, a linha
+     só vale quando a página fala em pontos descontados ou em bônus;
+   - a classificação geral dá o total do clube, sem somar de novo o da fase;
+   - linha fora da ordem da tabela é erro de digitação e não entra (67 casos no log, como o "06. Galícia 25" do BA 1947);
+   - o ajuste de cada fase entra nos pontos dessa fase e no total da classificação.
+   O log de cada estado diz cada ajuste, com os pontos da página e a conta.
+2. **O leitor de tabela lê a coluna de pontos perdidos** entre J e V ("6.Tuntum 14 -6 5 4 5 19- 23 13": ma2024, pi2023,
+   rn2024, ro2022). Antes, a tabela inteira se perdia.
+3. **Os casos da revisão:**
+   - **MA:** 1988 Tocantins −10, 1996 Americano −5, 2012 (Cordino −6, Moto Club −6, São José −3, pela classificação geral
+     da página) e 2024 Tuntum −6 (agora 6º, com 13).
+     - 2010 Bacabal (W.O.) não é ajuste de tabela: fica com os W.O. do item 6 ou com os altos do MA.
+   - **SE:**
+     - 1990 Estanciano −5, 2005 Maruinense −3 e 2009 Olímpico −6;
+     - 2010: Sergipe, Guarany, Sete de Junho e Riachuelo, −3 cada;
+     - 2012 São Domingos −3 e 2015 Coritiba +3.
+   - **DF 1974** (BRDF1-002, alto): não é punição. Os jogos do Unidos de Sobradinho tiveram os pontos revertidos para os
+     adversários. Ele vai jogo a jogo, pela D-15, com os outros altos do DF (BRDF1-001 e BRDF1-003).
+4. **Vices:** nenhum mudou. Três ficaram com a Wikipédia porque os ajustes mudariam o 2º da tabela:
+   - GO 1958 (D-56 b);
+   - PA 1980 (a página também dá o Remo, 2º do quadrangular, empatado com a Tuna, que tinha 2 de bônus);
+   - BA 1985 (o −2 do Bahia no 1º turno não tem nota na página).
+5. **Números:**
+   - 442 ajustes em 282 temporadas dos 27 estaduais;
+   - jogos iguais nos 27;
+   - Série C, Série D, Copa do Brasil e A2 (o mesmo leitor de tabela) iguais;
+   - teste de carga OK nos 27;
+   - 103 linhas com pontos diferentes que não fecham com os jogos ficaram sem ajuste, no log.
+
+**Agente 1:** recarregar os 27 estaduais (classificação final e tabelas publicadas). **Revisão:** os ids acima ficam para
+reconferir; os 103 "sem ajuste" e os 67 "fora da ordem" estão no log de cada estado, se quiser conferir.

@@ -230,7 +230,19 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- nenhuma
+- 1980: CSA 4
+- 1980: CRB 2
+- 1983: CRB 2
+- 1983: CSA 1
+- 1984: CRB 1
+- 1986: CRB 1
+- 1986: CSA 1
+- 1988: ASA 2
+- 1995: CRB 5
+- 1995: CSA 2
+- 2004: Capela -1
+- 2011: Ipanema-AL -3
+- 2022: Jaciobá -3
 
 ## 7. Correções e decisões (com o motivo)
 

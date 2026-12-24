@@ -100,7 +100,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2019 | RSSSF + ogol | 10 | 46 (46) | 127 | 125 | 5 / 0 | Vilhenense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 11 | 52 (56) | 86 | 78 | 3 / 2 | Gazin Porto Velho EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 8 | 30 (30) | 64 | 64 | 1 / 2 | Gazin Porto Velho EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2022 | RSSSF + ogol | 6 | 23 (23) | 66 | 62 | 4 / 1 | Real Ariquemes | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 6 | 23 (23) | 66 | 62 | 5 / 0 | Real Ariquemes | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 8 | 36 (36) | 68 | 68 | 0 / 0 | Gazin Porto Velho EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 6 | 36 (36) | 81 | 81 | 4 / 0 | Gazin Porto Velho EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | RSSSF + ogol | 7 | 48 (48) | 112 | 108 | 0 / 0 | Gazin Porto Velho EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -254,6 +254,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Ypiranga-RO tabela [16, 8, 4, 4, 28, 15] jogos [17, 9, 4, 4, 30, 16] — a tabela conta 16 jogos e as fontes trazem 17
 - tabela publicada x jogos — Fase final / -: Ferroviário-RO tabela [14, 7, 4, 3, 19, 6] jogos [15, 7, 4, 4, 20, 8] — a tabela conta 14 jogos e as fontes trazem 15
 - jogo anulado ou cancelado fica de fora: Rondônia 3-0 Vasco da Gama (1976-06-24) [annulled: o Rondônia escalou Cristóvão de forma irregular]
+- classificação geral da página: EC Rondônia -1 ponto(s) no total (1 pontos com 0 V e 2 E)
 
 ### 1977
 
@@ -353,7 +354,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1994
 
-- sem ocorrências
+- Fase final: SE Ariquemes +1 ponto(s) (tabela da página: 9 pontos com 4 V e 0 E; punição ou bônus)
+- Fase final: Flamengo-RO +1 ponto(s) (tabela da página: 7 pontos com 2 V e 2 E; punição ou bônus)
+- Fase final: SE Ariquemes com 21 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 1995
 
@@ -434,6 +437,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Ji-Paraná 3-3 CFA (2003-06-01)
 - só na RSSSF (não achado no ogol): União Cacoalense 5-1 Guajará (2003-06-01)
 - só na RSSSF (não achado no ogol): CFA 1-1 Ji-Paraná (2003-06-06)
+- Primeira fase / Grupo A: CFA com 19 pontos na classificação geral (-3), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2004
 
@@ -465,6 +469,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - placar diferente no ogol — Vilhena x União Cacoalense (2008-04-06): RSSSF 3-0, ogol 2-0; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Genus x União Cacoalense, ogol 2008-05-15); fica a do ogol
+- Primeira fase: União Cacoalense +2 ponto(s) (tabela da página: 11 pontos com 1 V e 6 E; punição ou bônus)
 
 ### 2009
 
@@ -510,6 +515,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - mando invertido no ogol — RSSSF Ariquemes 1-1 Espigão, ogol Espigão 1-1 Ariquemes (2013-04-12); fica a RSSSF
 - mando invertido no ogol — RSSSF Rolim de Moura 2-1 Ji-Paraná, ogol Ji-Paraná 1-2 Rolim de Moura (2013-05-06); fica a RSSSF
+- Primeira fase: Ariquemes -3 ponto(s) (tabela da página: 16 pontos com 4 V e 7 E; punição ou bônus)
 
 ### 2014
 
@@ -533,6 +539,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Real Ariquemes x Ji-Paraná (2016-03-26): RSSSF 0-0, ogol 3-1; fica o da RSSSF
 - placar diferente no ogol — Rondoniense x Ariquemes (2016-03-26): RSSSF 3-1, ogol 0-0; fica o da RSSSF
 - só na RSSSF (não achado no ogol): Genus 2-2 Rondoniense (2016-06-23)
+- 2º Turno: Ji-Paraná -3 ponto(s) (tabela da página: 11 pontos com 4 V e 2 E; punição ou bônus)
 
 ### 2017
 
@@ -549,6 +556,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Ji-Paraná 2-3 Guajará (2018-04-18)
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Rondoniense x Ji-Paraná 2018-04-21 -> 2018-04-14, Futebol Nacional (14/04/2018); o ogol dá 21/04, o dia de Genus 0-1 Rondoniense)
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
+- Primeira fase: Guajará -6 ponto(s) (tabela da página: 5 pontos com 3 V e 2 E; punição ou bônus)
 
 ### 2019
 
@@ -580,7 +588,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2022
 
-- tabela publicada x jogos — 1º Turno / -: Real Ariquemes tabela [5, 0, 4, 1, 0, 10] jogos [11, 6, 3, 2, 15, 9] — a tabela conta 5 jogos e as fontes trazem 11
+- 1º Turno: Gazin Porto Velho EC -6 ponto(s) (tabela da página: 3 pontos com 2 V e 3 E; punição ou bônus)
 - rebaixados pelo nome escrito no texto da página: Pimentense
 
 ### 2023

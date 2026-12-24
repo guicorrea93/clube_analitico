@@ -312,20 +312,23 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1992
 
-- sem ocorrências
+- Fase final: Ypiranga-AP +1 ponto(s) (tabela da página: 5 pontos com 2 V e 0 E; punição ou bônus)
 
 ### 1993
 
 - tabela publicada x jogos — Primeira fase / -: Ypiranga-AP tabela [6, 2, 2, 2, 8, 7] jogos [6, 2, 3, 1, 8, 7] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Ypiranga-AP tabela [6, 2, 4, 0, 10, 7] jogos [6, 2, 3, 1, 10, 7] — há jogo do clube sem conferência no ogol
+- Fase final: São José-AP +1 ponto(s) (tabela da página: 5 pontos com 1 V e 2 E; punição ou bônus)
 
 ### 1994
 
 - vencedor da final pelos jogos (Macapá) diferente do campeão oficial (Ypiranga-AP); fica o oficial
+- Fase final: Ypiranga-AP +1 ponto(s) (tabela da página: 5 pontos com 1 V e 2 E; punição ou bônus)
 
 ### 1995
 
-- sem ocorrências
+- Fase final: Independente-AP +1 ponto(s) (tabela da página: 8 pontos com 2 V e 1 E; punição ou bônus)
+- classificação geral da página: Amapá +3 ponto(s) no total (4 pontos com 0 V e 1 E)
 
 ### 1997
 
@@ -333,7 +336,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1998
 
-- sem ocorrências
+- 1º Turno / Grupo A: São Paulo-AP -3 ponto(s) (tabela da página: 0 pontos com 1 V e 0 E; punição ou bônus)
 
 ### 1999
 
@@ -351,10 +354,16 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / Grupo A: Amapá tabela [2, 0, 1, 1, 4, 1] jogos [2, 0, 1, 1, 0, 1] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: Mazagão tabela [2, 0, 0, 2, 7, 6] jogos [9, 3, 4, 2, 15, 11] — a tabela conta 2 jogos e as fontes trazem 9
 - tabela publicada x jogos — 2º Turno / -: São Paulo-AP tabela [2, 0, 0, 2, 7, 9] jogos [9, 3, 2, 4, 12, 15] — a tabela conta 2 jogos e as fontes trazem 9
+- 2º Turno / Grupo A: Amapá com 4 pontos na tabela (+3), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2002
 
-- sem ocorrências
+- 1º Turno / Grupo A: Ypiranga-AP +1 ponto(s) (tabela da página: 9 pontos com 2 V e 2 E; punição ou bônus)
+- 1º Turno / Grupo A: Independente-AP +2 ponto(s) (tabela da página: 8 pontos com 1 V e 3 E; punição ou bônus)
+- 1º Turno / Grupo B: Cristal +1 ponto(s) (tabela da página: 3 pontos com 0 V e 2 E; punição ou bônus)
+- 2º Turno / Grupo A: São Paulo-AP +1 ponto(s) (tabela da página: 6 pontos com 1 V e 2 E; punição ou bônus)
+- 2º Turno / Grupo A: Ypiranga-AP +1 ponto(s) (tabela da página: 5 pontos com 1 V e 1 E; punição ou bônus)
+- 2º Turno / Grupo B: Aliança-AP +1 ponto(s) (tabela da página: 3 pontos com 0 V e 2 E; punição ou bônus)
 
 ### 2003
 

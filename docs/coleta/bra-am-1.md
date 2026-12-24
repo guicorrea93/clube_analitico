@@ -463,6 +463,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - placar diferente no ogol — América-AM x Nacional-AM (1977-09-01): RSSSF 0-0, ogol 0-1; fica o da RSSSF
 - placar diferente no ogol — Nacional-AM x Libermorro (1977-09-17): RSSSF 1-0, ogol 0-0; fica o da RSSSF
+- classificação geral da página: Libermorro -2 ponto(s) no total (2 pontos com 0 V e 4 E)
 
 ### 1978
 
@@ -564,6 +565,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Rio Negro-AM tabela [3, 3, 0, 0, 8, 1] jogos [6, 5, 1, 0, 15, 2] — a tabela conta 3 jogos e as fontes trazem 6
 - tabela publicada x jogos — Fase final / -: Nacional-AM tabela [3, 2, 0, 1, 6, 0] jogos [6, 4, 0, 2, 11, 3] — a tabela conta 3 jogos e as fontes trazem 6
 - placar diferente no ogol — Nacional-AM x Fast-AM (1982-08-08): RSSSF 0-0, ogol 1-1; fica o da RSSSF
+- Fase final: Rio Negro-AM com 7 pontos na tabela (+1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1983
 
@@ -644,6 +646,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Segunda fase / Grupo B: Penarol-AM tabela [5, 1, 2, 2, 3, 1] jogos [5, 2, 1, 2, 2, 3] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Rio Negro-AM
+- Segunda fase / Grupo B: Penarol-AM com 5 pontos na classificação geral (+1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1989
 
@@ -680,6 +683,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - data com dia e mês trocados na RSSSF em 1 jogos (ex.: São Raimundo x Cliper); fica a data do ogol
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 27 jogos (ex.: Sul América x Libermorro, ogol 1996-04-06); fica a do ogol
 - jogo só no ogol, incluído em SECOND STAGE: Princesa 2-1 América-AM (1996-07-24)
+- Primeira fase: Nacional-AM +2 ponto(s) (tabela da página: 14 pontos com 3 V e 3 E; a página fala em pontos de bônus)
+- Primeira fase: Cliper +2 ponto(s) (tabela da página: 8 pontos com 1 V e 3 E; a página fala em pontos de bônus)
 
 ### 1997
 
@@ -687,7 +692,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1998
 
-- sem ocorrências
+- Primeira fase: São Raimundo +3 ponto(s) (tabela da página: 15 pontos com 3 V e 3 E; punição ou bônus)
 
 ### 1999
 
@@ -706,6 +711,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2001
 
 - jogo anulado fica de fora (1): América None-None Sul América — abandonado aos 50' por falta de luz (1-0) e refeito em 09/05 (BRAM1-002)
+- Primeira fase: Nacional-AM -3 ponto(s) (tabela da página: 19 pontos com 7 V e 1 E; punição ou bônus)
+- Primeira fase: Libermorro +1 ponto(s) (tabela da página: 3 pontos com 0 V e 2 E; punição ou bônus)
 
 ### 2002
 
@@ -722,10 +729,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2004
 
 - tabela publicada x jogos — Primeira fase / -: Sul América tabela [9, 3, 2, 4, 11, 16] jogos [9, 4, 2, 3, 12, 15] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- Segunda fase: Libermorro +3 ponto(s) (tabela da página: 12 pontos com 3 V e 0 E; punição ou bônus)
 
 ### 2005
 
-- sem ocorrências
+- 1º Turno: Rio Negro-AM +1 ponto(s) (tabela da página: 8 pontos com 2 V e 1 E; punição ou bônus)
 
 ### 2006
 
@@ -751,6 +759,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando invertido no ogol — RSSSF São Raimundo 1-1 Fast-AM, ogol Fast-AM 1-1 São Raimundo (2008-03-09); fica a RSSSF
 - placar corrigido pelo ogol — Nacional-AM x Fast-AM (2008-03-16): RSSSF 1-2, ogol 2-1; fica o do ogol, que fecha com a tabela publicada
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Sul América x Libermorro, ogol 2008-03-13); fica a do ogol
+- 2º Turno / Grupo 1: CEPE Iranduba +1 ponto(s) (tabela da página: 5 pontos com 1 V e 1 E; punição ou bônus)
 
 ### 2009
 
@@ -766,6 +775,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em 2. Turno - First Phase / Group 1: Sul América 0-3 América-AM (2009-05-28)
 - jogo só no ogol, incluído em 2. Turno - Stage Semifinals:: Fast-AM 1-0 Nacional-AM (2009-06-13)
 - jogo só no ogol, incluído em Final: Fast-AM 1-1 América-AM (2009-06-21)
+- classificação geral da página: Rio Negro-AM -1 ponto(s) no total (6 pontos com 1 V e 4 E)
 - vice pela Wikipédia: Nacional-AM (Futebol Nacional (Nacional) e Wikipédia (Nacional); o 2º da tabela é o Fast-AM)
 
 ### 2010
@@ -779,6 +789,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar corrigido pelo ogol — Princesa x Sul América (2010-03-07): RSSSF 1-3, ogol 1-2; fica o do ogol, que fecha com a tabela publicada
 - placar corrigido pelo ogol — Penarol-AM x América-AM (2010-03-17): RSSSF 2-0, ogol 2-1; fica o do ogol, que fecha com a tabela publicada
 - jogo só no ogol, incluído em 2. Turno - First Phase / Group 1: Fast-AM 1-1 São Raimundo (2010-04-04)
+- 2º Turno / Grupo 2: Manaus Compensão +1 ponto(s) (tabela da página: 6 pontos com 1 V e 2 E; punição ou bônus)
+- classificação geral da página: Sul América +1 ponto(s) no total (17 pontos com 5 V e 1 E)
+- classificação geral da página: CDC da Amazônia -3 ponto(s) no total (10 pontos com 4 V e 1 E)
 
 ### 2011
 
@@ -942,6 +955,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2023
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Amazonas x Manauara EC, ogol 2023-04-23); fica a do ogol
+- Primeira fase: Princesa +2 ponto(s) (tabela da página: 16 pontos com 4 V e 2 E; punição ou bônus)
 
 ### 2024
 

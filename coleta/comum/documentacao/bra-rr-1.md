@@ -201,7 +201,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- nenhuma
+- 1998: São Raimundo-RR 1
+- 1999: Rio Negro-RR 1
+- 2009: Atlético Roraima -1
+- 2014: Rio Negro-RR -3
 
 ## 7. Correções e decisões (com o motivo)
 

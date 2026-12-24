@@ -317,6 +317,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Internacional — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Internacional-PR)
 - Universal — clube que o ogol não tem; entra só pela RSSSF
 - 6 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Coritiba 1-4 Palestra Itália
+- 1º Turno: Coritiba com 7 pontos na tabela (-12), fora da ordem da tabela (erro da página?): sem ajuste
+- 1º Turno: Universal-PR com 0 pontos na tabela (-2), mas a linha não fecha com os jogos lidos: sem ajuste
+- 2º Turno: Coritiba com 13 pontos na classificação geral (+2), mas a linha não fecha com os jogos lidos: sem ajuste
+- 2º Turno: Coritiba com 13 pontos na classificação geral (+2), mas a linha não fecha com os jogos lidos: sem ajuste
+- 2º Turno: Universal-PR com 0 pontos na classificação geral (-2), mas a linha não fecha com os jogos lidos: sem ajuste
 - vice de VICES_MANUAIS (Operário-PR) não está nos jogos; ninguém leva "vice" na classificação
 
 ### 1924
@@ -778,6 +783,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Jacarezinho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jacarezinho)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
 - 3 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Guarani-PR 1957-06-02 -> 1956-06-02, Futebol Nacional (ano a mais, ou dia e mês trocados, na leitura da página; BRAPR1-004))
+- 2º Turno: Monte Alegre +1 ponto(s) (tabela da página: 18 pontos com 8 V e 1 E; punição ou bônus)
+- 2º Turno: Ferroviário-PR -1 ponto(s) (tabela da página: 11 pontos com 4 V e 4 E; punição ou bônus)
 
 ### 1957
 
@@ -1182,6 +1189,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - União Olímpico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União Olímpico)
 - Uraí — clube que o ogol não tem; entra só pela RSSSF
 - apucarana — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Apucarana)
+- 1º Turno / Norte Velho: Cambará +1 ponto(s) (tabela da página: 14 pontos com 6 V e 1 E; punição ou bônus)
+- 1º Turno / Norte Velho: Platinense -1 ponto(s) (tabela da página: 11 pontos com 5 V e 2 E; punição ou bônus)
+- 2º Turno / Norte Novo: Mandaguari com 20 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
+- 2º Turno / Norte Novo: Arapongas FC com 22 pontos na classificação geral (+1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1964
 
@@ -2113,6 +2124,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Pontagrossense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pontagrossense)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
 - 28 datas corrigidas (datas_corrigidas.csv; ex.: Londrina x Pontagrossense 1972-11-21 -> 1971-11-21, Futebol Nacional (ano a mais, ou dia e mês trocados, na leitura da página; BRAPR1-004))
+- Primeira fase: Colorado-PR -1 ponto(s) (tabela da página: 40 pontos com 16 V e 9 E; punição ou bônus)
+- classificação geral da página: Coritiba -1 ponto(s) no total (71 pontos com 31 V e 10 E)
 
 ### 1973
 
@@ -2208,6 +2221,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
 - Umuarama — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Umuarama)
 - 7 datas corrigidas (datas_corrigidas.csv; ex.: Londrina x Colorado-PR 1976-03-06 -> 1977-03-06, Futebol Nacional (ano a mais, ou dia e mês trocados, na leitura da página; BRAPR1-004))
+- Fase final: Coritiba +2 ponto(s) (tabela da página: 10 pontos com 2 V e 4 E; punição ou bônus)
+- Fase final: Colorado-PR +1 ponto(s) (tabela da página: 8 pontos com 2 V e 3 E; punição ou bônus)
+- Fase final: Colorado-PR com 52 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 1977
 
@@ -2333,6 +2349,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Londrina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Londrina)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
 - Umuarama — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Umuarama)
+- Segunda fase: Matsubara +2 ponto(s) (tabela da página: 24 pontos com 9 V e 4 E; punição ou bônus)
+- Fase final: Coritiba +1 ponto(s) (tabela da página: 10 pontos com 4 V e 1 E; punição ou bônus)
+- Fase final: Colorado-PR +2 ponto(s) (tabela da página: 8 pontos com 2 V e 2 E; punição ou bônus)
+- Fase final: Coritiba com 69 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
+- Fase final: Colorado-PR com 70 pontos na tabela (+2), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 1980
 
@@ -2407,6 +2428,7 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - Londrina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Londrina)
 - Paranavaí — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paranavaí)
 - Pato Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pato Branco)
+- Primeira fase: Grêmio Maringá com 36 pontos na classificação geral (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1983
 
@@ -2458,6 +2480,10 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - Londrina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Londrina)
 - Pato Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Pato Branco)
 - vencedor da final pelos jogos (União Bandeirante) diferente do campeão oficial (Athletico-PR); fica o oficial
+- Fase final: Athletico-PR +1 ponto(s) (tabela da página: 3 pontos com 1 V e 0 E; a página fala em pontos de bônus)
+- Fase final: Colorado-PR +1 ponto(s) (tabela da página: 5 pontos com 0 V e 4 E; a página fala em pontos de bônus)
+- Fase final: Coritiba +1 ponto(s) (tabela da página: 8 pontos com 2 V e 3 E; a página fala em pontos de bônus)
+- Fase final: Londrina +1 ponto(s) (tabela da página: 6 pontos com 2 V e 1 E; a página fala em pontos de bônus)
 - vice pela Wikipédia: Coritiba (Futebol Nacional (Coritiba) e Wikipédia (Coritiba); o 2º da tabela é o União Bandeirante)
 
 ### 1984
@@ -2557,6 +2583,11 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - Coritiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Coritiba)
 - Londrina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Londrina)
 - Platinense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Platinense)
+- Segunda fase: Pinheiros-PR +1 ponto(s) (tabela da página: 8 pontos com 1 V e 5 E; a página fala em pontos de bônus)
+- Segunda fase: Coritiba +1 ponto(s) (tabela da página: 10 pontos com 3 V e 3 E; punição ou bônus)
+- Fase final: Coritiba com 41 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
+- Fase final: Pinheiros-PR com 47 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
+- classificação geral da página: Cascavel -2 ponto(s) no total (36 pontos com 12 V e 14 E)
 
 ### 1987
 
@@ -2585,6 +2616,8 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - 123 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Matsubara  -> 1987-02-08, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 - 26 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - campeão pela lista oficial, Pinheiros-PR; o 1º pela soma dos jogos da última fase é Athletico-PR (desempate, jogo extra ou pontos tirados fora de campo)
+- 2º Turno: Pinheiros-PR +1 ponto(s) (tabela da página: 16 pontos com 6 V e 3 E; a página fala em pontos de bônus)
+- 2º Turno: Athletico-PR +1 ponto(s) (tabela da página: 15 pontos com 5 V e 4 E; a página fala em pontos de bônus)
 
 ### 1988
 
@@ -2602,6 +2635,8 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - Platinense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Platinense)
 - 111 datas corrigidas (datas_corrigidas.csv; ex.: Pinheiros-PR x Cascavel 1988-07-03 -> 1988-07-09, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 - 23 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- classificação geral da página: Apucarana +1 ponto(s) no total (22 pontos com 6 V e 9 E)
+- classificação geral da página: Pato Branco -1 ponto(s) no total (19 pontos com 6 V e 8 E)
 
 ### 1989
 
@@ -2690,6 +2725,10 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - 211 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Paraná  -> 1990-02-04, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 - 56 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Athletico-PR
+- 2º Turno: Athletico-PR com 6 pontos na tabela (-11), fora da ordem da tabela (erro da página?): sem ajuste
+- 2º Turno: Grêmio Maringá +1 ponto(s) (tabela da página: 7 pontos com 1 V e 4 E; a página fala em pontos de bônus)
+- 2º Turno: Coritiba +2 ponto(s) (tabela da página: 9 pontos com 2 V e 3 E; a página fala em pontos de bônus)
+- Final: Grêmio Maringá com 38 pontos na tabela (+2), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 1991
 
@@ -2782,6 +2821,8 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - 191 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Platinense  -> 1992-06-14, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 - 30 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - 12 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Cascavel 1-1 Batel
+- 2º Turno / GRUPO B: Athletico-PR +1 ponto(s) (tabela da página: 10 pontos com 4 V e 1 E; punição ou bônus)
+- 2º Turno / GRUPO B: Coritiba +1 ponto(s) (tabela da página: 5 pontos com 2 V e 0 E; punição ou bônus)
 - "Os quatro piores disputam um Quadrangular para dec" na página, mas Batel joga a edição seguinte: não marcado
 - "Os quatro piores disputam um Quadrangular para dec" na página, mas Foz do Iguaçu EC joga a edição seguinte: não marcado
 - rebaixados pela regra escrita na página (os últimos da classificação final): Comercial-PR
@@ -2812,6 +2853,12 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - 228 datas corrigidas (datas_corrigidas.csv; ex.: Londrina x Apucarana  -> 1993-01-31, Futebol Nacional (jogo sem data na página; BRAPR1-005))
 - 50 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - 3 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Londrina 1-1 Paraná
+- Terceira fase / GRUPO 1: Matsubara +1 ponto(s) (tabela da página: 9 pontos com 4 V e 0 E; punição ou bônus)
+- Terceira fase / GRUPO 1: Cascavel +1 ponto(s) (tabela da página: 4 pontos com 1 V e 1 E; punição ou bônus)
+- Terceira fase / GRUPO 2: Paraná +1 ponto(s) (tabela da página: 9 pontos com 3 V e 2 E; punição ou bônus)
+- Terceira fase / GRUPO 2: Coritiba +1 ponto(s) (tabela da página: 4 pontos com 1 V e 1 E; punição ou bônus)
+- Torneio de rebaixamento: Goioerê -1 ponto(s) (tabela da página: 5 pontos com 1 V e 4 E; punição ou bônus)
+- Torneio de rebaixamento: Paranavaí -5 ponto(s) (tabela da página: 4 pontos com 2 V e 5 E; punição ou bônus)
 
 ### 1994
 
@@ -2943,6 +2990,9 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - Platinense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Platinense)
 - Ponta Grossa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ponta Grossa)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
+- Primeira fase / Grupo B: Iguaçu -5 ponto(s) (tabela da página: 1 pontos com 1 V e 3 E; punição ou bônus)
+- Fase final: Athletico-PR +2 ponto(s) (tabela da página: 32 pontos com 9 V e 3 E; punição ou bônus)
+- Fase final: Coritiba +1 ponto(s) (tabela da página: 31 pontos com 9 V e 3 E; punição ou bônus)
 
 ### 1998
 
@@ -2978,6 +3028,8 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Athletico-PR x Paraná 1998-05-24 -> 1998-05-31, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- Primeira fase: Athletico-PR +1 ponto(s) (tabela da página: 7 pontos com 2 V e 0 E; a página fala em pontos de bônus)
+- Segunda fase: Athletico-PR +1 ponto(s) (tabela da página: 8 pontos com 2 V e 1 E; a página fala em pontos de bônus)
 
 ### 1999
 
@@ -3014,6 +3066,8 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - Paraná — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paraná)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Athletico-PR
+- Primeira fase: Francisco Beltrão -3 ponto(s) (tabela da página: 4 pontos com 1 V e 4 E; punição ou bônus)
+- Segunda fase / Grupo B: Londrina -1 ponto(s) (tabela da página: 3 pontos com 1 V e 1 E; punição ou bônus)
 
 ### 2001
 
@@ -3074,6 +3128,9 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Cascavel CR x Engenheiro Beltrão, ogol 2007-01-21); fica a do ogol
 - jogo só no ogol, incluído em First Phase: Iguaçu 0-0 Nacional-PR (2007-02-25)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Cascavel CR x Engenheiro Beltrão 2007-01-21 -> 2007-02-21, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
+- Primeira fase: Portuguesa Londrinense com 13 pontos na tabela (+1), mas a linha não fecha com os jogos lidos: sem ajuste
+- Fase final: Paraná com 42 pontos na tabela (-1), fora da ordem da tabela (erro da página?): sem ajuste
+- Fase final: Portuguesa Londrinense com 13 pontos na classificação geral (+1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2008
 
@@ -3082,6 +3139,8 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 ### 2009
 
 - campeão pela lista oficial, Athletico-PR; o 1º pela soma dos jogos da última fase é J.Malucelli (desempate, jogo extra ou pontos tirados fora de campo)
+- Segunda fase: Athletico-PR +2 ponto(s) (tabela da página: 17 pontos com 5 V e 0 E; punição ou bônus)
+- Segunda fase: Coritiba +1 ponto(s) (tabela da página: 15 pontos com 4 V e 2 E; punição ou bônus)
 
 ### 2010
 
@@ -3091,6 +3150,8 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - tabela publicada x jogos — Primeira fase / -: Engenheiro Beltrão tabela [13, 1, 2, 10, 11, 32] jogos [13, 1, 2, 10, 11, 29] — placar diverge entre RSSSF e ogol em J.Malucelli x Engenheiro Beltrão (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase final / -: J.Malucelli tabela [20, 5, 6, 9, 23, 35] jogos [20, 5, 6, 9, 20, 35] — placar diverge entre RSSSF e ogol em J.Malucelli x Engenheiro Beltrão (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase final / -: Engenheiro Beltrão tabela [13, 1, 2, 10, 11, 32] jogos [13, 1, 2, 10, 11, 29] — placar diverge entre RSSSF e ogol em J.Malucelli x Engenheiro Beltrão (None-None x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- Segunda fase: Coritiba +2 ponto(s) (tabela da página: 23 pontos com 7 V e 0 E; punição ou bônus)
+- Segunda fase: Athletico-PR +1 ponto(s) (tabela da página: 17 pontos com 5 V e 1 E; punição ou bônus)
 
 ### 2011
 
@@ -3135,13 +3196,14 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 
 ### 2016
 
-- sem ocorrências
+- Primeira fase: Londrina -6 ponto(s) (tabela da página: 15 pontos com 6 V e 3 E; punição ou bônus)
 
 ### 2017
 
 - jogo anulado ou cancelado fica de fora: Londrina 1-3 J Malucelli (2017-04-02) [Cancelled]  (O J Malucelli perdeu 16 pontos na 1ª Fase, sendo eliminado da competição. Este jogo foi cancelado posteriormente)]
 - só na RSSSF (não achado no ogol): Londrina 4-1 Cianorte (2017-04-30)
 - só na RSSSF (não achado no ogol): Cianorte 1-1 Londrina (2017-05-07)
+- Primeira fase: J.Malucelli -16 ponto(s) (tabela da página: 3 pontos com 5 V e 4 E; punição ou bônus)
 
 ### 2018
 
@@ -3171,6 +3233,7 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 ### 2021
 
 - placar corrigido pelo ogol — Londrina x Cianorte (2021-03-21): RSSSF 0-3, ogol 3-3; fica o do ogol, que fecha com a tabela publicada
+- Final: FC Cascavel com 27 pontos na tabela (-6), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 2022
 

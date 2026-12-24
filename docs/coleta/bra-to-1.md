@@ -132,6 +132,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - tabela publicada x jogos — Final / -: Araguaína tabela [18, 8, 7, 3, 27, 20] jogos [20, 9, 8, 3, 31, 23] — a tabela conta 18 jogos e as fontes trazem 20
 - tabela publicada x jogos — Final / -: Tocantinópolis tabela [18, 12, 3, 3, 46, 20] jogos [20, 12, 4, 4, 48, 24] — a tabela conta 18 jogos e as fontes trazem 20
 - tabela publicada x jogos — Final / -: Colinas tabela [18, 7, 4, 7, 30, 34] jogos [18, 7, 4, 7, 30, 22] — há jogo do clube sem conferência no ogol
+- Primeira fase: Intercap -1 ponto(s) (tabela da página: 6 pontos com 1 V e 4 E; punição ou bônus)
 
 ### 2007
 
@@ -140,7 +141,8 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 2008
 
-- sem ocorrências
+- Primeira fase / Grupo A: Interporto -6 ponto(s) (tabela da página: 6 pontos com 3 V e 3 E; punição ou bônus)
+- Segunda fase / Grupo C: Alvorada-TO -6 ponto(s) (tabela da página: 4 pontos com 3 V e 1 E; punição ou bônus)
 
 ### 2009
 
@@ -149,7 +151,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 2010
 
-- sem ocorrências
+- Primeira fase: Palmas -3 ponto(s) (tabela da página: 2 pontos com 1 V e 2 E; punição ou bônus)
 
 ### 2011
 
@@ -238,6 +240,9 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - tabela publicada x jogos — Fase final / -: União Atlético tabela [7, 2, 4, 1, 6, 3] jogos [7, 2, 4, 1, 3, 3] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Interporto tabela [7, 2, 1, 4, 5, 6] jogos [7, 2, 1, 4, 2, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Palmas tabela [7, 0, 0, 7, 0, 21] jogos [7, 0, 0, 7, 0, 0] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- Primeira fase: Tocantins Miracema -3 ponto(s) (tabela da página: 9 pontos com 4 V e 0 E; a página fala em pontos descontados)
+- Primeira fase: União Atlético -4 ponto(s) (tabela da página: 6 pontos com 2 V e 4 E; a página fala em pontos descontados)
+- Primeira fase: Interporto -3 ponto(s) (tabela da página: 4 pontos com 2 V e 1 E; a página fala em pontos descontados)
 
 ### 2024
 

@@ -243,7 +243,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- nenhuma
+- 1995: Juventus-AC 2
+- 1995: Atlético-AC 2
+- 2010: Plácido de Castro -6
 
 ## 7. Correções e decisões (com o motivo)
 

@@ -38,7 +38,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1976,6,Flamengo-RO,12,2,4,6,11,26,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1976,7,Cruzeiro-RO,7,2,1,4,7,18,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1976,8,Vasco da Gama-RO,10,2,1,7,14,25,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1976,9,EC Rondônia,6,0,2,4,8,19,2,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1976,9,EC Rondônia,6,0,2,4,8,19,1,-1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1982,1,Flamengo-RO,5,5,0,0,13,3,10,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1982,2,Ferroviário-RO,5,2,2,1,6,2,6,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1982,3,Ypiranga-RO,4,2,0,2,6,8,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -122,9 +122,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1993,9,Jaru FC,18,3,5,10,14,19,11,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1993,10,Cerejeiras,8,1,2,5,9,15,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1993,11,Operário-RO,8,1,2,5,7,21,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1994,1,SE Ariquemes,18,9,2,7,29,11,20,0,campeao,RSSSF (classificação geral publicada),
+1994,1,SE Ariquemes,18,9,2,7,29,11,21,1,campeao,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1994,2,Ji-Paraná,18,10,5,3,24,8,25,0,vice,RSSSF (classificação geral publicada),
-1994,3,Flamengo-RO,18,9,4,5,19,16,22,0,,RSSSF (classificação geral publicada),
+1994,3,Flamengo-RO,18,9,4,5,19,16,23,1,,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1994,4,Pimentense,18,6,3,9,11,22,15,0,,RSSSF (classificação geral publicada),
 1994,5,Vila Nova (Ji-Paraná),12,4,3,5,9,12,11,0,,RSSSF (classificação geral publicada),
 1994,6,Palmares-RO,12,3,3,6,7,12,9,0,,RSSSF (classificação geral publicada),
@@ -230,7 +230,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008,5,Genus,14,6,1,7,28,25,19,0,,RSSSF (classificação geral publicada),
 2008,6,Ariquemes,14,2,7,5,12,18,13,0,,RSSSF (classificação geral publicada),
 2008,7,Pimentense,14,2,6,6,11,25,12,0,,RSSSF (classificação geral publicada),
-2008,8,União Cacoalense,14,1,6,7,11,21,9,0,rebaixado,RSSSF (classificação geral publicada),
+2008,8,União Cacoalense,14,1,6,7,11,21,11,2,rebaixado,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 2009,1,Vilhena,18,13,3,2,44,16,42,0,campeao,RSSSF (classificação geral publicada),
 2009,2,Genus,18,8,6,4,42,27,30,0,vice,RSSSF (classificação geral publicada),
 2009,3,Ariquemes,16,8,2,6,40,31,26,0,,RSSSF (classificação geral publicada),
@@ -264,7 +264,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013,1,Vilhena,16,7,3,6,24,18,24,0,campeao,RSSSF (classificação geral publicada),
 2013,2,Pimentense,16,8,3,5,30,25,27,0,vice,RSSSF (classificação geral publicada),
 2013,3,Genus,14,5,6,3,26,20,21,0,,RSSSF (classificação geral publicada),
-2013,4,Ariquemes,14,5,7,2,17,15,22,0,,RSSSF (classificação geral publicada),
+2013,4,Ariquemes,14,5,7,2,17,15,19,-3,,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 2013,5,Rolim de Moura,12,5,0,7,14,23,15,0,,RSSSF (classificação geral publicada),
 2013,6,Espigão,12,4,3,5,16,19,15,0,,RSSSF (classificação geral publicada),
 2013,7,Ji-Paraná,12,1,4,7,12,19,7,0,rebaixado,RSSSF (classificação geral publicada),
@@ -283,8 +283,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2016,1,Rondoniense,18,10,8,0,35,9,38,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2016,2,Genus,18,10,4,4,38,15,34,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2016,3,Real Ariquemes,14,7,4,3,21,10,25,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2016,4,Ji-Paraná,14,5,4,5,22,21,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2016,5,Guajará,14,5,4,5,16,22,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2016,4,Guajará,14,5,4,5,16,22,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2016,5,Ji-Paraná,14,5,4,5,22,21,16,-3,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2016,6,Ariquemes,14,4,2,8,14,25,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2016,7,Armazém Morumbi,14,2,3,9,12,41,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2016,8,Rolim de Moura,14,1,3,10,10,25,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -300,7 +300,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2018,2,Barcelona-RO,18,7,6,5,26,27,27,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2018,3,Rondoniense,16,8,4,4,23,16,28,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2018,4,Vilhenense,16,7,4,5,23,16,25,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2018,5,Guajará,14,6,4,4,14,14,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2018,5,Guajará,14,6,4,4,14,14,16,-6,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2018,6,Ji-Paraná,14,4,1,9,20,23,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2018,7,Genus,14,4,2,8,17,25,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2018,8,Vilhena,14,4,0,10,11,23,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -335,8 +335,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2021,8,Genus,6,0,0,6,2,18,0,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2022,1,Real Ariquemes,11,6,3,2,15,9,21,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2022,2,União Cacoalense,11,4,5,2,13,8,17,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2022,3,Gazin Porto Velho EC,7,3,3,1,17,10,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2022,4,Genus,7,2,3,2,8,7,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2022,3,Genus,7,2,3,2,8,7,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2022,4,Gazin Porto Velho EC,7,3,3,1,17,10,6,-6,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2022,5,Rondoniense,5,1,0,4,8,14,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2022,6,Pimentense,5,0,0,5,5,18,0,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2023,1,Gazin Porto Velho EC,11,7,2,2,16,7,23,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",

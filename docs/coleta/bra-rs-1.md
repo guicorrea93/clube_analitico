@@ -700,6 +700,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - RIO GRANDE — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Grande)
 - 102 datas corrigidas (datas_corrigidas.csv; ex.: Brasil de Pelotas x Guarany de Bagé  -> 1964-05-02, Futebol Nacional (jogo sem data na página; BRARS1-005))
 - 29 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 2º Turno: Aimoré com 1 pontos na classificação geral (-17), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1965
 
@@ -1141,6 +1142,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - São Luiz — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Luiz)
 - 11 datas corrigidas (datas_corrigidas.csv; ex.: Grêmio x Internacional  -> 1976-07-28, Futebol Nacional (jogo sem data na página; BRARS1-005))
 - 2 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- Fase preliminar / Grupo 1: Ferro Carril -1 ponto(s) (tabela da página: 8 pontos com 3 V e 3 E; punição ou bônus)
+- Fase preliminar / Grupo 2: Guarany de Bagé -1 ponto(s) (tabela da página: 9 pontos com 3 V e 4 E; punição ou bônus)
+- Fase preliminar / Grupo 2: Farroupilha -1 ponto(s) (tabela da página: 8 pontos com 3 V e 3 E; punição ou bônus)
 
 ### 1977
 
@@ -1187,6 +1191,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 97 jogos (ex.: Grêmio x Caxias, ogol 1980-07-20); fica a do ogol
 - mando invertido no ogol — RSSSF Grêmio 0-0 Internacional, ogol Internacional 0-0 Grêmio (1980-11-23); fica a RSSSF
 - 5 datas corrigidas (datas_corrigidas.csv; ex.: Grêmio x Internacional  -> 1980-11-05, Futebol Nacional (jogo sem data na página; BRARS1-005))
+- Fase final: Grêmio +1 ponto(s) (tabela da página: 18 pontos com 7 V e 3 E; punição ou bônus)
+- Fase final: Internacional +1 ponto(s) (tabela da página: 17 pontos com 7 V e 2 E; punição ou bônus)
 
 ### 1981
 
@@ -1272,6 +1278,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em FASE FINAL: SE São Borja 1-0 Grêmio (1983-10-23)
 - jogo só no ogol, incluído em FASE FINAL: Internacional 2-0 Brasil de Pelotas (1983-10-26)
 - jogo só no ogol, incluído em FASE FINAL: Novo Hamburgo 2-1 Grêmio (1983-11-23)
+- Fase final: Internacional +1 ponto(s) (tabela da página: 22 pontos com 7 V e 7 E; punição ou bônus)
+- Fase final: São Paulo-RS +2 ponto(s) (tabela da página: 11 pontos com 2 V e 5 E; punição ou bônus)
 
 ### 1984
 
@@ -1290,6 +1298,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Santa Cruz-RS tabela [13, 3, 8, 2, 12, 16] jogos [13, 3, 8, 2, 12, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: SE São Borja tabela [13, 4, 3, 6, 10, 18] jogos [13, 4, 3, 6, 16, 18] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Esportivo-RS tabela [13, 3, 3, 7, 12, 26] jogos [13, 3, 3, 7, 12, 20] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- Fase final: Grêmio +1 ponto(s) (tabela da página: 11 pontos com 4 V e 2 E; punição ou bônus)
+- Fase final: Internacional +1 ponto(s) (tabela da página: 8 pontos com 2 V e 3 E; punição ou bônus)
 
 ### 1987
 
@@ -1346,6 +1356,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em SECOND STAGE(SECOND TURN): Inter de Santa Maria 0-2 Juventude (1987-06-13)
 - jogo só no ogol, incluído em CHAMPIONSHIP TOURNAMENT: Grêmio 3-0 Internacional (1987-06-14)
 - jogo só no ogol, incluído em CHAMPIONSHIP TOURNAMENT: Grêmio 0-0 Internacional (1987-06-16)
+- Fase final: Caxias com 48 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
+- classificação geral da página: Internacional +1 ponto(s) no total (57 pontos com 21 V e 14 E)
+- classificação geral da página: Caxias +1 ponto(s) no total (10 pontos com 2 V e 5 E)
 
 ### 1988
 
@@ -1425,6 +1438,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 41 datas corrigidas (datas_corrigidas.csv; ex.: Pelotas x Brasil de Pelotas  -> 1988-03-06, Futebol Nacional (jogo sem data na página; BRARS1-005))
 - 17 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
+- Fase final: Grêmio +2 ponto(s) (tabela da página: 15 pontos com 4 V e 5 E; a página fala em pontos de bônus)
 
 ### 1989
 
@@ -1519,6 +1533,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Aimoré 1-1 Santa Cruz-RS (1989-08-13)
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 - vencedor da final pelos jogos (Juventude) diferente do campeão oficial (Grêmio); fica o oficial
+- classificação geral da página: Passo Fundo -1 ponto(s) no total (3 pontos com 1 V e 2 E)
 - vice pela Wikipédia: Internacional (Futebol Nacional (Internacional) e Wikipédia (Internacional-RS); o 2º da tabela é o Juventude)
 - "The Last two are relegated" na página, mas Passo Fundo joga a edição seguinte: não marcado
 - rebaixados pela regra escrita na página (os últimos da classificação final): Inter de Santa Maria
@@ -1560,6 +1575,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 12 datas corrigidas (datas_corrigidas.csv; ex.: Aimoré x Ypiranga-RS  -> 1990-04-15, Futebol Nacional (jogo sem data na página; BRARS1-005))
 - 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Caxias 1-1 Juventude
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
+- classificação geral da página: Grêmio +1 ponto(s) no total (10 pontos com 3 V e 3 E)
 
 ### 1991
 
@@ -1612,6 +1628,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Grêmio x Grêmio Santanense, ogol 1993-06-11); fica a do ogol
 - adversário diferente no ogol — RSSSF Guarany-RS 1-1 Lajeadense, ogol GA Guarany 1-1 Lajeadense (1993-03-03); fica a RSSSF
 - adversário diferente no ogol — RSSSF Santa Cruz-RS 2-2 Brasil de Pelotas, ogol São Luiz 2-2 Brasil de Pelotas (1993-03-28); fica a RSSSF
+- Fase final: Lajeadense -5 ponto(s) (tabela da página: 7 pontos com 4 V e 4 E; punição ou bônus)
 
 ### 1994
 
@@ -2031,6 +2048,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): São Luiz 1-5 Internacional (1995-07-22)
 - 79 datas corrigidas (datas_corrigidas.csv; ex.: São Luiz x Internacional 1995-07-22 -> 1995-04-08, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 - 47 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- Primeira fase: Grêmio com 43 pontos na classificação geral (+1), mas a linha não fecha com os jogos lidos: sem ajuste
+- Primeira fase: Veranópolis com 31 pontos na classificação geral (+1), mas a linha não fecha com os jogos lidos: sem ajuste
+- Fase final: São Luiz com 42 pontos na tabela (-1), fora da ordem da tabela (erro da página?): sem ajuste
+- Fase final: Grêmio com 64 pontos na classificação geral (+1), mas a linha não fecha com os jogos lidos: sem ajuste
+- Fase final: Veranópolis com 31 pontos na classificação geral (+1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1996
 
@@ -2167,6 +2189,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Rio Grande 2-1 São Paulo-RS (None)
 - 82 datas corrigidas (datas_corrigidas.csv; ex.: Taquariense x Aimoré  -> 1996-02-04, Futebol Nacional (jogo sem data na página; BRARS1-005))
 - 18 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- Segunda fase / Grupo 2: Grêmio com 5 pontos na tabela (-1), mas a linha não fecha com os jogos lidos: sem ajuste
+- Segunda fase / Grupo 2: Veranópolis -1 ponto(s) (tabela da página: 4 pontos com 1 V e 2 E; punição ou bônus)
+- classificação geral da página: Brasil de Pelotas +1 ponto(s) no total (14 pontos com 4 V e 1 E)
+- classificação geral da página: Passo Fundo +1 ponto(s) no total (9 pontos com 2 V e 2 E)
 
 ### 1997
 
@@ -2212,6 +2238,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 44 datas corrigidas (datas_corrigidas.csv; ex.: Passo Fundo x SE São Borja  -> 1997-02-02, Futebol Nacional (jogo sem data na página; BRARS1-005))
 - 5 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Guarani V. Aires 3-1 Novo Hamburgo
+- Primeira fase / Grupo A: Esportivo-RS -1 ponto(s) (tabela da página: 7 pontos com 1 V e 5 E; punição ou bônus)
+- Segunda fase / Grupo 3: 15 de Novembro +1 ponto(s) (tabela da página: 5 pontos com 1 V e 1 E; punição ou bônus)
+- Segunda fase / Grupo 4: Guarani V. Aires +1 ponto(s) (tabela da página: 14 pontos com 4 V e 1 E; punição ou bônus)
+- Primeira fase / Grupo I: Caxias +1 ponto(s) (tabela da página: 8 pontos com 1 V e 4 E; punição ou bônus)
 
 ### 1998
 
@@ -2223,6 +2253,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - placar diferente no ogol — Grêmio x Pelotas (1999-05-09): RSSSF 2-0, ogol 3-0; fica o da RSSSF
 - só na RSSSF (não achado no ogol): Grêmio 2-1 Veranópolis (1999-06-09)
+- Segunda fase / Grupo 5: Santo Ângelo +1 ponto(s) (tabela da página: 9 pontos com 2 V e 2 E; punição ou bônus)
+- Segunda fase / Grupo 6: Caxias +1 ponto(s) (tabela da página: 9 pontos com 2 V e 2 E; punição ou bônus)
 
 ### 2000
 
@@ -2260,12 +2292,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2003
 
-- sem ocorrências
+- Primeira fase / Grupo 2: Palmeirense -2 ponto(s) (tabela da página: 19 pontos com 5 V e 6 E; punição ou bônus)
+- Primeira fase / Grupo 2: São Luiz -1 ponto(s) (tabela da página: 17 pontos com 4 V e 6 E; punição ou bônus)
 
 ### 2004
 
 - placar diferente no ogol — Internacional x Juventude (2004-03-14): RSSSF 0-0, ogol 1-1; fica o da RSSSF
 - vencedor da final pelos jogos (Canoas) diferente do campeão oficial (Internacional); fica o oficial
+- Fase final / Grupo B: São Gabriel +1 ponto(s) (tabela da página: 35 pontos com 9 V e 7 E; punição ou bônus)
 
 ### 2005
 
@@ -2289,7 +2323,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2008
 
-- sem ocorrências
+- classificação geral da página: Inter de Santa Maria -3 ponto(s) no total (29 pontos com 9 V e 5 E)
 
 ### 2009
 
@@ -2335,6 +2369,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Final / -: Ypiranga-RS tabela [15, 2, 6, 7, 11, 18] jogos [8, 0, 3, 5, 6, 12] — a tabela conta 15 jogos e as fontes trazem 8
 - mando invertido no ogol — RSSSF Caxias 1-1 Grêmio, ogol Grêmio 1-1 Caxias (2012-02-26); fica a RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos (ex.: Caxias x São José-RS, ogol 2012-02-22); fica a do ogol
+- Final: Cruzeiro-RS com 8 pontos na tabela (-6), fora da ordem da tabela (erro da página?): sem ajuste
+- classificação geral da página: Cruzeiro-RS -6 ponto(s) no total (8 pontos com 4 V e 2 E)
 
 ### 2013
 
@@ -2347,7 +2383,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2014
 
-- sem ocorrências
+- Primeira fase: Esportivo-RS -3 ponto(s) (tabela da página: 13 pontos com 4 V e 4 E; punição ou bônus)
 
 ### 2015
 
@@ -2379,6 +2415,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Grêmio 1-1 Internacional (None)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Grêmio x Internacional  -> 2021-05-23, Futebol Nacional (jogo sem data na página; BRARS1-005))
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
+- classificação geral da página: Internacional +1 ponto(s) no total (28 pontos com 8 V e 3 E)
 
 ### 2022
 

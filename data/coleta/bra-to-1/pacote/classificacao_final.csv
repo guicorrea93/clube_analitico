@@ -118,7 +118,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2006,7,Alvorada-TO,10,3,3,4,10,19,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2006,8,Tocantins Miracema,10,2,4,4,11,12,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2006,9,Miracema,10,2,2,6,9,26,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2006,10,Intercap,10,1,4,5,11,18,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2006,10,Intercap,10,1,4,5,11,18,6,-1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2006,11,Tocantins-TO,10,0,1,9,7,37,1,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2007,1,Palmas,20,11,5,4,35,20,38,0,campeao,RSSSF (classificação geral publicada),
 2007,2,Araguaína,20,13,1,6,36,22,40,0,vice,RSSSF (classificação geral publicada),
@@ -137,14 +137,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008,3,Palmas,20,7,10,3,24,16,31,0,,RSSSF (classificação geral publicada),
 2008,4,Juventude-TO,20,8,5,7,24,21,29,0,,RSSSF (classificação geral publicada),
 2008,5,Tubarão-TO,16,9,2,5,20,17,29,0,,RSSSF (classificação geral publicada),
-2008,6,Alvorada-TO,18,9,4,5,30,26,31,0,,RSSSF (classificação geral publicada),
+2008,6,Alvorada-TO,18,9,4,5,30,26,25,-6,,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 2008,7,Araguaína,16,7,4,5,21,16,25,0,,RSSSF (classificação geral publicada),
 2008,8,Kaburé,16,5,4,7,21,28,19,0,,RSSSF (classificação geral publicada),
 2008,9,Ipiranga-TO,12,3,5,4,17,20,14,0,,RSSSF (classificação geral publicada),
 2008,10,Tocantinópolis,10,2,2,6,14,15,8,0,,RSSSF (classificação geral publicada),
 2008,11,Paraíso,12,2,2,8,7,17,8,0,,RSSSF (classificação geral publicada),
 2008,12,São José-TO,10,2,1,7,10,21,7,0,rebaixado,RSSSF (classificação geral publicada),
-2008,13,Interporto,12,3,3,6,20,21,12,0,rebaixado,RSSSF (classificação geral publicada),
+2008,13,Interporto,12,3,3,6,20,21,6,-6,rebaixado,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 2009,1,Araguaína,24,14,6,4,42,23,48,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2009,2,Palmas,24,12,8,4,36,24,44,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2009,3,Gurupi,22,12,4,6,39,26,40,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -162,7 +162,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2010,5,Paraíso,7,2,3,2,10,9,9,0,,RSSSF (classificação geral publicada),
 2010,6,São José-TO,7,2,1,4,9,13,7,0,,RSSSF (classificação geral publicada),
 2010,7,Tubarão-TO,7,1,3,3,11,15,6,0,rebaixado,RSSSF (classificação geral publicada),
-2010,8,Palmas,7,1,2,4,11,18,5,0,rebaixado,RSSSF (classificação geral publicada),
+2010,8,Palmas,7,1,2,4,11,18,2,-3,rebaixado,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 2011,1,Gurupi,15,10,1,4,29,17,31,0,campeao,RSSSF (classificação geral publicada),
 2011,2,Interporto,15,7,4,4,24,19,25,0,vice,RSSSF (classificação geral publicada),
 2011,3,Guaraí,13,6,2,5,25,15,20,0,,RSSSF (classificação geral publicada),
@@ -264,10 +264,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2023,1,Tocantinópolis,11,8,3,0,25,6,27,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2023,2,Capital FC,11,2,6,3,12,13,12,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2023,3,Bela Vista-TO,9,3,5,1,8,6,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2023,4,Tocantins Miracema,9,4,0,5,5,18,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2023,5,União Atlético,7,2,4,1,3,3,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2023,6,Gurupi,7,2,3,2,3,6,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2023,7,Interporto,7,2,1,4,2,6,7,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2023,4,Tocantins Miracema,9,4,0,5,5,18,9,-3,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+2023,5,Gurupi,7,2,3,2,3,6,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2023,6,União Atlético,7,2,4,1,3,3,6,-4,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+2023,7,Interporto,7,2,1,4,2,6,4,-3,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2023,8,Palmas,7,0,0,7,0,0,0,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2024,1,União Atlético,11,8,3,0,16,5,27,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2024,2,Tocantinópolis,11,6,2,3,14,9,20,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",

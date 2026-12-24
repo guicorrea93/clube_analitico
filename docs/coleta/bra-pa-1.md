@@ -720,6 +720,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Sport Belém — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport Belém)
 - Sporting — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sporting-PA)
 - Tuna Luso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tuna Luso)
+- Fase final: Remo com 30 pontos na classificação geral (+1), mas a linha não fecha com os jogos lidos: sem ajuste
+- Fase final: Tuna Luso com 20 pontos na classificação geral (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1975
 
@@ -745,6 +747,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Sport Belém — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport Belém)
 - Sporting — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sporting-PA)
 - Tuna Luso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tuna Luso)
+- 2º Turno: Remo +2 ponto(s) (tabela da página: 11 pontos com 4 V e 1 E; punição ou bônus)
+- 2º Turno: Paysandu +1 ponto(s) (tabela da página: 8 pontos com 3 V e 1 E; punição ou bônus)
 
 ### 1976
 
@@ -807,6 +811,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Santarém — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santarém)
 - Sport Belém — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport Belém)
 - Tuna Luso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tuna Luso)
+- Fase final: Remo +2 ponto(s) (tabela da página: 13 pontos com 5 V e 1 E; punição ou bônus)
+- Fase final: Tuna Luso +1 ponto(s) (tabela da página: 4 pontos com 1 V e 1 E; punição ou bônus)
 
 ### 1978
 
@@ -876,6 +882,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Remo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Remo)
 - Sport Belém — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport Belém)
 - Tuna Luso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tuna Luso)
+- Fase final: Paysandu +1 ponto(s) (tabela da página: 7 pontos com 3 V e 0 E; punição ou bônus)
+- Fase final: Tuna Luso +2 ponto(s) (tabela da página: 4 pontos com 1 V e 0 E; punição ou bônus)
+- Fase final: Tuna Luso com 35 pontos na tabela (+2), fora da ordem da tabela (erro da página?): sem ajuste
+- vice pela Wikipédia: Remo (Wikipédia (Clube do Remo) e a página (2º do quadrangular final, empatado em 4 pontos com a Tuna Luso, que tinha 2 de bônus, com mais vitórias); com os bônus (revisão de 23/12, item 3) o desempate pelo total dava a Tuna)
 
 ### 1981
 
@@ -903,7 +913,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Remo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Remo)
 - Sport Belém — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport Belém)
 - Tuna Luso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tuna Luso)
-- vice pela Wikipédia: Remo (Futebol Nacional (Remo) e Wikipédia (Clube do Remo); o 2º da tabela é o Izabelense)
+- classificação geral da página: Paysandu +2 ponto(s) no total (36 pontos com 15 V e 4 E)
+- classificação geral da página: Remo +2 ponto(s) no total (32 pontos com 14 V e 2 E)
 
 ### 1982
 
@@ -930,6 +941,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Remo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Remo)
 - Sport Belém — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport Belém)
 - Tuna Luso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tuna Luso)
+- Fase final: Remo +1 ponto(s) (tabela da página: 3 pontos com 1 V e 0 E; a página fala em pontos de bônus)
+- Fase final: Paysandu +1 ponto(s) (tabela da página: 6 pontos com 2 V e 1 E; a página fala em pontos de bônus)
 
 ### 1983
 
@@ -954,6 +967,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Sport Belém — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport Belém)
 - Tuna Luso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tuna Luso)
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
+- 1º Turno - Segunda fase: Paysandu +1 ponto(s) (tabela da página: 4 pontos com 1 V e 1 E; punição ou bônus)
+- 2º Turno - Segunda fase: Remo +1 ponto(s) (tabela da página: 7 pontos com 3 V e 0 E; punição ou bônus)
+- 2º Turno - Segunda fase: Paysandu +1 ponto(s) (tabela da página: 4 pontos com 1 V e 1 E; punição ou bônus)
+- Fase final: Remo +1 ponto(s) (tabela da página: 7 pontos com 3 V e 0 E; a página fala em pontos de bônus)
+- Fase final: Paysandu +1 ponto(s) (tabela da página: 5 pontos com 2 V e 0 E; a página fala em pontos de bônus)
 
 ### 1984
 
@@ -991,6 +1009,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Santa Rosa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Rosa)
 - Sport Belém — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport Belém)
 - Tuna Luso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tuna Luso)
+- Fase final: Paysandu +1 ponto(s) (tabela da página: 10 pontos com 4 V e 1 E; punição ou bônus)
+- Fase final: Remo +1 ponto(s) (tabela da página: 9 pontos com 3 V e 2 E; punição ou bônus)
 
 ### 1986
 
@@ -1013,6 +1033,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Santa Rosa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Rosa)
 - Sport Belém — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport Belém)
 - Tuna Luso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tuna Luso)
+- Fase final: Remo +1 ponto(s) (tabela da página: 7 pontos com 3 V e 0 E; punição ou bônus)
+- Fase final: Tuna Luso +1 ponto(s) (tabela da página: 5 pontos com 2 V e 0 E; punição ou bônus)
 
 ### 1987
 
@@ -1063,6 +1085,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Sport Belém — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport Belém)
 - Tuna Luso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tuna Luso)
 - vencedor da final pelos jogos (Remo) diferente do campeão oficial (Tuna Luso); fica o oficial
+- 1º Turno - Fase final: Paysandu com 1 pontos na tabela (-7), fora da ordem da tabela (erro da página?): sem ajuste
+- 1º Turno - Fase final: Remo com 4 pontos na classificação geral (-3), mas a linha não fecha com os jogos lidos: sem ajuste
+- classificação geral da página: Tuna Luso +3 ponto(s) no total (7 pontos com 2 V e 0 E)
 
 ### 1989
 
@@ -1111,6 +1136,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Santa Rosa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Rosa)
 - Sport Belém — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport Belém)
 - Tuna Luso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tuna Luso)
+- classificação geral da página: Remo +1 ponto(s) no total (36 pontos com 16 V e 3 E)
+- classificação geral da página: Paysandu +2 ponto(s) no total (35 pontos com 14 V e 5 E)
 
 ### 1991
 
@@ -1146,6 +1173,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Santa Rosa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Rosa)
 - Sport Belém — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport Belém)
 - Tuna Luso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tuna Luso)
+- classificação geral da página: Remo +4 ponto(s) no total (45 pontos com 19 V e 3 E)
+- classificação geral da página: Tuna Luso +1 ponto(s) no total (29 pontos com 11 V e 6 E)
+- classificação geral da página: Paysandu +1 ponto(s) no total (29 pontos com 10 V e 8 E)
 
 ### 1992
 
@@ -1253,6 +1283,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Sport Belém — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport Belém)
 - Tuna Luso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tuna Luso)
 - Vila Rica — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Rica)
+- Segunda fase: Remo com 10 pontos na tabela (+1), mas a linha não fecha com os jogos lidos: sem ajuste
+- Segunda fase: Remo com 10 pontos na tabela (+1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1997
 
@@ -1292,6 +1324,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Santa Rosa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Rosa)
 - Sport Belém — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport Belém)
 - Tuna Luso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tuna Luso)
+- Fase final: Paysandu +1 ponto(s) (tabela da página: 7 pontos com 2 V e 0 E; a página fala em pontos de bônus)
 
 ### 1998
 
@@ -1317,6 +1350,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Santa Rosa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Rosa)
 - Sport Belém — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sport Belém)
 - Tuna Luso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tuna Luso)
+- Segunda fase: Remo +1 ponto(s) (tabela da página: 7 pontos com 2 V e 0 E; a página fala em pontos de bônus)
+- Segunda fase: Paysandu +1 ponto(s) (tabela da página: 4 pontos com 0 V e 3 E; a página fala em pontos de bônus)
 
 ### 1999
 
@@ -1353,6 +1388,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Tuna Luso — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tuna Luso)
 - Águia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Águia)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Remo
+- Fase final: Remo com 53 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
+- Fase final: Paysandu com 54 pontos na tabela (+2), fora da ordem da tabela (erro da página?): sem ajuste
+- classificação geral da página: Paysandu +1 ponto(s) no total (27 pontos com 7 V e 5 E)
+- classificação geral da página: Tuna Luso +1 ponto(s) no total (31 pontos com 9 V e 3 E)
 
 ### 2000
 
@@ -1437,6 +1476,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em 2º Turno / Group B: São Raimundo-PA 0-3 Remo (2006-03-26)
 - só na RSSSF (não achado no ogol): Remo 1-1 Paysandu (2006-02-19)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Paysandu
+- 2º Turno / Grupo B: Remo com 14 pontos na classificação geral (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2007
 
@@ -1587,6 +1627,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2018
 
 - tabela publicada x jogos — Primeira fase / -: Paragominas tabela [10, 3, 2, 5, 3, 12] jogos [10, 2, 5, 3, 12, 12] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- Primeira fase: Paragominas -3 ponto(s) (tabela da página: 8 pontos com 3 V e 2 E; a página fala em pontos descontados)
 
 ### 2019
 

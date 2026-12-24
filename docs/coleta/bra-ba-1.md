@@ -160,6 +160,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Internacional de Cricket 4-0 Bahiano (1906-05-13)
 - só na RSSSF (não achado no ogol): São Salvador-BA 1-0 Internacional de Cricket (1906-05-27)
 - só na RSSSF (não achado no ogol): Vitória 2-1 Internacional de Cricket (1906-06-10)
+- Fase única: Bahiano com 0 pontos na tabela (-2), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1907
 
@@ -647,6 +648,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Guarany — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
 - São Cristóvão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Cristóvão-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
+- Final: Galícia com 25 pontos na tabela (+10), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 1948
 
@@ -674,6 +676,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Guarany — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
 - São Cristóvão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Cristóvão-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
+- 1º Turno: São Cristóvão-BA com 4 pontos na tabela (+2), mas a linha não fecha com os jogos lidos: sem ajuste
+- Fase final: São Cristóvão-BA com 14 pontos na classificação geral (+2), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1949
 
@@ -722,6 +726,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - São Cristóvão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Cristóvão-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Ypiranga-BA
+- 2º Turno: Guarany-BA com 5 pontos na classificação geral (-2), mas a linha não fecha com os jogos lidos: sem ajuste
+- classificação geral da página: Guarany-BA -2 ponto(s) no total (10 pontos com 4 V e 4 E)
 
 ### 1952
 
@@ -927,6 +933,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
 - São Cristóvão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Cristóvão-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
+- classificação geral da página: Botafogo-BA -2 ponto(s) no total (24 pontos com 11 V e 4 E)
 
 ### 1966
 
@@ -977,6 +984,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - São Cristóvão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Cristóvão-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 - Vitória de Ilhéus — clube que o ogol não tem; entra só pela RSSSF
+- *mando de campo invertido por decisão dos clubes: Galícia com 20 pontos na classificação geral (+1), mas a linha não fecha com os jogos lidos: sem ajuste
+- *mando de campo invertido por decisão dos clubes: Leônico-BA com 9 pontos na classificação geral (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1968
 
@@ -1204,6 +1213,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
 - Redenção — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Redenção)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
+- 1º Turno - Segunda fase: Galícia +1 ponto(s) (tabela da página: 6 pontos com 2 V e 1 E; punição ou bônus)
+- 1º Turno - Segunda fase: Vitória -1 ponto(s) (tabela da página: 2 pontos com 1 V e 1 E; punição ou bônus)
+- 2º Turno - Segunda fase: Bahia +1 ponto(s) (tabela da página: 8 pontos com 3 V e 1 E; punição ou bônus)
+- 2º Turno - Segunda fase: Itabuna-BA -1 ponto(s) (tabela da página: 2 pontos com 1 V e 1 E; punição ou bônus)
 - vice pela Wikipédia: Botafogo-BA (Futebol Nacional (Botafogo) e Wikipédia (Botafogo); o 2º da tabela é o Vitória)
 
 ### 1978
@@ -1365,6 +1378,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
 - Redenção — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Redenção)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
+- 1º Turno: Bahia -2 ponto(s) (tabela da página: 6 pontos com 3 V e 2 E; punição ou bônus)
+- 2º Turno - Segunda fase / Grupo B: Ypiranga-BA com 5 pontos na classificação geral (-2), mas a linha não fecha com os jogos lidos: sem ajuste
+- vice pela Wikipédia: Bahia (Wikipédia (Bahia); a tabela do 1º turno dá ao Bahia 6 pontos com 3 vitórias e 2 empates (8 pela conta), sem nota na página, e com os 2 a menos (revisão de 23/12, item 3) o 2º da soma é o Catuense)
 
 ### 1986
 
@@ -1386,6 +1402,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 - campeão pela lista oficial, Bahia; o 1º pela soma dos jogos da última fase é Vitória (desempate, jogo extra ou pontos tirados fora de campo)
+- 3º Turno - Fase final: Bahia com 11 pontos na classificação geral (+4), mas a linha não fecha com os jogos lidos: sem ajuste
 - vice pela Wikipédia: Catuense (Futebol Nacional (AE Catuense) e Wikipédia (Catuense); o 2º da tabela é o Vitória)
 
 ### 1987
@@ -1440,6 +1457,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Itabuna — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Itabuna-BA)
 - Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
+- 2º Turno - Fase final: Serrano-BA +1 ponto(s) (tabela da página: 4 pontos com 1 V e 1 E; a página fala em pontos de bônus)
+- Fase final: Bahia +3 ponto(s) (tabela da página: 12 pontos com 4 V e 1 E; punição ou bônus)
+- Fase final: Vitória +1 ponto(s) (tabela da página: 10 pontos com 4 V e 1 E; punição ou bônus)
 
 ### 1989
 
@@ -1455,6 +1475,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Itabuna — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Itabuna-BA)
 - Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
+- Fase final: Vitória +2 ponto(s) (tabela da página: 11 pontos com 3 V e 3 E; punição ou bônus)
+- Fase final: Bahia +2 ponto(s) (tabela da página: 9 pontos com 2 V e 3 E; punição ou bônus)
 
 ### 1990
 
@@ -1589,6 +1611,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): São Francisco 1996 0-1 Bahia (None)
 - só na RSSSF (não achado no ogol): Bahia 5-1 São Francisco 1996 (None)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Jequié x Itabuna-BA 1997-04-21 -> 1997-04-24, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
+- classificação geral da página: São Francisco 1996 -5 ponto(s) no total (6 pontos com 3 V e 2 E)
 
 ### 1998
 
@@ -1680,6 +1703,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Cruzeiro-BA 2-1 Catuense (2002-06-12)
 - só na RSSSF (não achado no ogol): Fluminense-BA 0-0 Vitória (2002-06-16)
 - só na RSSSF (não achado no ogol): Vitória 5-0 Fluminense-BA (2002-06-20)
+- Primeira fase: Colo Colo-BA com 22 pontos na tabela (-1), mas a linha não fecha com os jogos lidos: sem ajuste
+- Primeira fase: Poções com 15 pontos na tabela (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2003
 
@@ -1742,6 +1767,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Itabuna-BA x Vitória (2008-02-17): RSSSF 2-1, ogol 2-0; fica o da RSSSF
 - placar diferente no ogol — Ipitanga x Vitória da Conquista (2008-03-16): RSSSF 1-2, ogol 0-2; fica o da RSSSF
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Camaçari x Fluminense-BA 2008-03-05 -> 2008-03-08, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
+- Primeira fase: Fluminense-BA -6 ponto(s) (tabela da página: 16 pontos com 4 V e 10 E; punição ou bônus)
 
 ### 2009
 
@@ -1751,6 +1777,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Semi-Final: Bahia 1-2 Vitória (2009-04-26)
 - jogo só no ogol, incluído em Final: Vitória 2-2 Bahia (2009-05-03)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Vitória
+- Primeira fase: Madre de Deus -6 ponto(s) (tabela da página: 20 pontos com 6 V e 8 E; punição ou bônus)
+- Primeira fase: Feirense -6 ponto(s) (tabela da página: 18 pontos com 6 V e 6 E; punição ou bônus)
 
 ### 2010
 

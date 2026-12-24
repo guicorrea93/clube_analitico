@@ -28,6 +28,7 @@ import clubes_sp1  # noqa: E402
 import fpf_sp1  # noqa: E402
 import gols as gols_rsssf  # noqa: E402
 import rsssf_sp1  # noqa: E402
+import punicoes  # noqa: E402
 import wiki  # noqa: E402
 from edicoes import ANOS, NOME_OFICIAL, NOME_PADRAO, PACOTE, PASTA_DADOS, RELATORIO, SLUG  # noqa: E402
 from observacao import penaltis_nomeados, separar_notas  # noqa: E402
@@ -995,7 +996,7 @@ def ajustes_wiki(ano: int, ids_do_ano: set[str]) -> dict[str, int]:
 
 
 def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes: dict[str, int], campeao: str | None,
-                  log: list[str]) -> list[dict]:
+                  log: list[str], ajustes_fase: dict | None = None) -> list[dict]:
     """Fase alcançada, depois pontos (com punições), vitórias, saldo e gols pró; o campeão e o vice da final em cima.
     Quando a RSSSF publica a classificação geral com todos os clubes e ela fecha com os jogos, vale a ordem dela."""
     camp = campanha(partidas)
@@ -1024,6 +1025,7 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
     # FASE_DECISIVA: a última fase de liga em grupos, antes da final (decisão D-02 A)
     if str(ano) in FASE_DECISIVA:
         fd = FASE_DECISIVA[str(ano)][0]
+        fase_cff = fd
         ff = [p for p in partidas if p.fase == fd]
         # sem jogos com o nome da fase (1978: a página grava os três turnos como uma fase só), vale a tabela publicada dela
         cff = campanha(ff) if ff else {c: v for tb, linhas, _ in tabs if tb.fase == fd for c, v in linhas.items()}
@@ -1031,6 +1033,7 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
             raise ValueError(f"{ano}: FASE_DECISIVA sem jogos nem tabela: {fd}")
     else:
         ff = [p for p in partidas if p.fase == "Fase final"]
+        fase_cff = "Fase final"
         cff = campanha(ff) if ff and len({p.grupo for p in ff}) == 1 else {}
     saldo_antes = str(ano) in CRITERIO_SALDO
     # empate em pontos com a posição dividida na tabela publicada: vale a ordem em que a página lista (SP-003)
@@ -1045,7 +1048,8 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
     def chave(c):
         x, y = camp[c], cff.get(c, [0] * 6)
         desempate = (-(x[4] - x[5]), -x[1]) if saldo_antes else (-x[1], -(x[4] - x[5]))
-        return (c != campeao, c != vice, -alcance[c], -(pv * y[1] + y[2]), -pts(c), na_tabela.get(c, 999), *desempate, -x[4],
+        aj = sum(d for (f, k), d in (ajustes_fase or {}).items() if k == c and f == fase_cff) if c in cff else 0
+        return (c != campeao, c != vice, -alcance[c], -(pv * y[1] + y[2] + aj), -pts(c), na_tabela.get(c, 999), *desempate, -x[4],
                 nome(c))
     # classificação geral publicada pela RSSSF (todos os clubes da edição)
     geral = [(tb, linhas) for tb, linhas, _ in tabs if len(linhas) >= len(camp) and len(tb.linhas) >= len(camp)]
@@ -1262,7 +1266,6 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         if p.gols and p.gm is not None and len(p.gols) != p.gm + p.gv:
             p.gols = []
     ids = {x for p in partidas for x in (p.mandante, p.visitante)}
-    ajustes = {}   # Paulista: sem punições lidas da Wikipédia
     # campeão: vencedor da final; conferido com a RSSSF e a Wikipédia (final empatada sem pênaltis: vale a lista oficial)
     campeao = vencedor_final(partidas)
     oficial = campeao_oficial(ano, partidas, rs_campeoes, wk_campeoes)
@@ -1280,7 +1283,10 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     elif oficial and campeao != oficial:
         log.append(f"{ano}: vencedor da final pelos jogos ({nome(campeao)}) diferente do campeão oficial ({nome(oficial)}); fica o oficial")
         campeao = oficial
-    final = classificacao(ano, partidas, tabs, ajustes, campeao, log)
+    # punições e bônus de pontos pelas tabelas publicadas (revisão de 23/12, item 3; coleta/comum/punicoes.py)
+    ajustes_fase = punicoes.das_tabelas(ano, partidas, tabs, pontos_vitoria(ano), campanha, nome, log)
+    ajustes = punicoes.total(ajustes_fase)
+    final = classificacao(ano, partidas, tabs, ajustes, campeao, log, ajustes_fase)
     conf = conferir(ano, partidas, tabs)
     return {"partidas": partidas, "tabelas": tabelas, "tabs": tabs, "final": final, "conf": conf, "rs": rs, "og": og,
             "mapa": mapa, "campeao": campeao, "ajustes": ajustes}

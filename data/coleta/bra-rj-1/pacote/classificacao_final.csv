@@ -6,7 +6,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1906,5,Bangu,10,3,0,7,13,18,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1906,6,Football and Athletic,11,2,0,9,7,57,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1906,7,Riachuelo-RJ,1,0,0,1,2,5,0,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1907,1,Fluminense,6,5,0,1,15,5,10,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1907,1,Fluminense,6,5,0,1,15,5,8,-2,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1907,2,Botafogo,6,5,0,1,14,9,10,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1907,3,Football and Athletic,6,1,0,5,2,9,2,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1907,4,Paysandu-RJ,6,1,0,5,7,15,2,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -120,8 +120,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1920,4,Botafogo,18,10,1,7,56,34,21,0,,RSSSF (classificação geral publicada),
 1920,5,Andarahy,18,9,2,7,36,26,20,0,,RSSSF (classificação geral publicada),
 1920,6,Bangu,18,8,1,9,51,42,17,0,,RSSSF (classificação geral publicada),
-1920,7,São Cristóvão,18,8,1,9,49,37,17,0,,RSSSF (classificação geral publicada),
-1920,8,Villa Isabel,18,4,1,13,31,53,9,0,,RSSSF (classificação geral publicada),
+1920,7,São Cristóvão,18,8,1,9,49,37,15,-2,,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
+1920,8,Villa Isabel,18,4,1,13,31,53,11,2,,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1920,9,Palmeiras-RJ,18,3,2,13,24,64,8,0,,RSSSF (classificação geral publicada),
 1920,10,Mangueira,18,3,0,15,24,74,6,0,,RSSSF (classificação geral publicada),
 1921,1,Flamengo,13,6,5,2,35,25,17,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -962,7 +962,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1987,1,Vasco,31,19,9,3,61,15,47,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1987,2,Flamengo,31,15,12,4,37,16,42,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1987,3,Bangu,31,15,10,6,41,27,40,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1987,4,Fluminense,29,15,11,3,33,14,41,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1987,4,Fluminense,29,15,11,3,33,14,36,-5,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1987,5,Americano-RJ,26,11,8,7,25,17,30,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1987,6,Goytacaz,26,11,7,8,29,25,29,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1987,7,Botafogo,26,9,10,7,20,18,28,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -1048,17 +1048,17 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1992,13,Bonsucesso,24,8,8,8,21,23,24,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1992,14,América de Três Rios,24,7,9,8,28,32,23,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1992,15,Mesquita,24,7,8,9,19,21,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1992,16,Madureira,25,6,10,9,15,30,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1992,17,Barra Mansa,24,6,9,9,18,22,21,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1992,18,Americano-RJ,24,6,9,9,23,28,21,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1992,16,Americano-RJ,24,6,9,9,23,28,22,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1992,17,Madureira,25,6,10,9,15,30,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1992,18,Barra Mansa,24,6,9,9,18,22,21,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1992,19,Volta Redonda,24,6,9,9,20,28,21,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1992,20,União Nacional,24,6,8,10,14,23,20,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1992,21,Olympico FC,24,6,6,12,35,43,18,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1992,22,Campo Grande-RJ,25,5,5,15,16,35,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1992,23,América-RJ,24,3,9,12,19,33,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1992,24,Paduano,24,4,6,14,15,31,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1992,25,Itaperuna,24,4,6,14,17,41,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1992,26,AA Cabofriense,24,3,6,15,9,34,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1992,25,AA Cabofriense,24,3,6,15,9,34,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1992,26,Itaperuna,24,4,6,14,17,41,8,-6,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1993,1,Vasco,25,16,5,4,47,19,37,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1993,2,Fluminense,25,14,7,4,36,20,35,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1993,3,Flamengo,22,13,6,3,50,23,32,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -1082,10 +1082,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1993,21,Entrerriense,22,4,7,11,16,22,15,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1993,22,Olympico FC,22,4,5,13,15,29,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1993,23,São Cristóvão,22,2,8,12,14,33,12,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1993,24,América de Três Rios,22,1,7,14,13,38,9,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1994,1,Vasco,18,12,5,1,28,9,29,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1993,24,América de Três Rios,22,1,7,14,13,38,-1,-10,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1994,1,Vasco,18,12,5,1,28,9,31,2,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1994,2,Flamengo,17,10,4,3,33,20,24,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1994,3,Fluminense,18,8,6,4,32,18,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1994,3,Fluminense,18,8,6,4,32,18,23,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1994,4,Botafogo,17,6,4,7,24,25,16,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1994,5,Bangu,11,5,4,2,13,6,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1994,6,Americano-RJ,11,2,7,2,6,8,11,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -1124,7 +1124,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1996,10,Volta Redonda,22,5,6,11,14,23,21,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1996,11,Madureira,22,5,5,12,17,35,20,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1996,12,Barreira,22,4,5,13,18,43,17,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1997,1,Botafogo,27,19,5,3,46,19,62,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1997,1,Botafogo,27,19,5,3,46,19,66,4,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1997,2,Vasco,26,15,4,7,37,22,49,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1997,3,Fluminense,24,11,7,6,33,27,40,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1997,4,Americano-RJ,23,8,5,10,22,28,29,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -1225,7 +1225,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2004,8,Portuguesa-RJ,11,2,4,5,11,15,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2004,9,Cabofriense,11,2,4,5,12,19,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2004,10,Madureira,11,2,3,6,15,23,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2004,11,Olaria,11,1,5,5,4,11,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2004,11,Olaria,11,1,5,5,4,11,7,-1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2004,12,Bangu,11,1,2,8,9,22,5,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2005,1,Fluminense,15,8,3,4,40,23,27,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2005,2,Volta Redonda,16,9,3,4,27,19,30,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -1281,7 +1281,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008,16,Cardoso Moreira,15,2,3,10,15,33,9,0,rebaixado,RSSSF (classificação geral publicada),
 2009,1,Flamengo,20,12,6,2,38,22,42,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2009,2,Botafogo,21,13,4,4,50,23,43,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2009,3,Vasco,16,12,2,2,35,13,38,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2009,3,Vasco,16,12,2,2,35,13,32,-6,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2009,4,Fluminense,17,9,4,4,29,17,31,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2009,5,Macaé,15,6,2,7,24,20,20,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2009,6,Bangu,15,6,2,7,21,27,20,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -1296,7 +1296,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2009,15,Cabofriense,15,4,3,8,19,27,15,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2009,16,Mesquita,15,2,2,11,17,31,8,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2010,1,Botafogo,19,15,2,2,44,26,47,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2010,2,Flamengo,18,14,2,2,46,23,44,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2010,2,Flamengo,18,14,2,2,46,23,42,-2,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2010,3,Fluminense,17,11,3,3,38,17,36,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2010,4,Vasco,18,11,2,5,34,16,35,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2010,5,América-RJ,15,7,3,5,25,19,24,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -1390,7 +1390,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2015,13,Cabofriense,15,3,3,9,13,27,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2015,14,Bonsucesso,15,2,5,8,8,18,11,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2015,15,Tigres do Brasil,15,1,8,6,10,22,11,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2015,16,Barra Mansa,15,1,6,8,14,27,9,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2015,16,Barra Mansa,15,1,6,8,14,27,-6,-15,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2016,1,Vasco,18,13,5,0,30,9,44,0,campeao,RSSSF (classificação geral publicada),
 2016,2,Botafogo,18,12,4,2,22,9,40,0,vice,RSSSF (classificação geral publicada),
 2016,3,Flamengo,16,9,4,3,29,10,31,0,,RSSSF (classificação geral publicada),
@@ -1495,7 +1495,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2022,5,Nova Iguaçu,15,6,4,5,16,18,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2022,6,Resende,15,4,6,5,15,20,18,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2022,7,Portuguesa-RJ,13,3,4,6,13,15,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2022,8,Boavista-RJ,11,3,4,4,13,16,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2022,8,Boavista-RJ,11,3,4,4,13,16,6,-7,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2022,9,Audax Rio,13,3,2,8,11,18,11,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2022,10,Madureira,11,3,2,6,9,17,11,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2022,11,Bangu,11,2,3,6,5,17,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",

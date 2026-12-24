@@ -167,6 +167,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - título dividido entre Fluminense e Botafogo: terminaram empatados (Botafogo 10 pontos e Fluminense 8 na tabela da RSSSF, os dois com 2 pontos perdidos), não houve acordo sobre o desempate e a LMSA acabou sem declarar campeão; em 1996 a FERJ declarou os dois campeões (RSSSF; Lance; Wikipédia). O pacote tem o Fluminense em campeao, o Botafogo em co_campeao e o vice vazio (D-07, como o Paulista 1973)
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Paysandu-RJ x Fluminense, ogol 1907-06-16); fica a do ogol
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Paysandu-RJ x Fluminense 1907-06-16 -> 1907-06-23, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
+- Fase única: Fluminense -2 ponto(s) (tabela da página: 8 pontos com 5 V e 0 E; punição ou bônus)
 
 ### 1908
 
@@ -356,6 +357,8 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 ### 1920
 
 - W.O. do ogol incluído: Bangu x São Cristóvão (1920-12-12), vitória do Bangu pela tabela publicada
+- Fase única: São Cristóvão -2 ponto(s) (tabela da página: 15 pontos com 8 V e 1 E; punição ou bônus)
+- Fase única: Villa Isabel +2 ponto(s) (tabela da página: 11 pontos com 4 V e 1 E; punição ou bônus)
 
 ### 1921
 
@@ -935,6 +938,8 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 
 - tabela publicada x jogos — Fase única / -: São Cristóvão tabela [18, 5, 4, 9, 27, 37] jogos [18, 6, 3, 9, 25, 35] — placar diverge entre RSSSF e ogol em São Cristóvão x Madureira (None-None x 2-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase única / -: Madureira tabela [18, 2, 3, 13, 21, 49] jogos [18, 2, 2, 14, 19, 47] — placar diverge entre RSSSF e ogol em São Cristóvão x Madureira (None-None x 2-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- Fase única: São Cristóvão com 15 pontos na tabela (+1), mas a linha não fecha com os jogos lidos: sem ajuste
+- Fase única: Madureira com 6 pontos na tabela (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1946
 
@@ -1274,6 +1279,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - tabela publicada x jogos — Final / -: Flamengo tabela [13, 7, 5, 1, 1, 15] jogos [7, 5, 1, 1, 15, 6] — a tabela conta 13 jogos e as fontes trazem 7
 - placar diferente no ogol — São Cristóvão x Olaria (1979-06-02): RSSSF 1-1, ogol 0-0; fica o da RSSSF
 - vencedor da final pelos jogos (Vasco) diferente do campeão oficial (Flamengo); fica o oficial
+- Final: Flamengo com 6 pontos na tabela (-13), fora da ordem da tabela (erro da página?): sem ajuste
 - special: placar diferente no ogol — Americano-RJ x Fluminense (1979-02-11): RSSSF 2-2, ogol 2-3; fica o da RSSSF
 - special: placar diferente no ogol — Fluminense Nova Friburgo x América-RJ (1979-04-29): RSSSF 1-4, ogol 4-1; fica o da RSSSF
 
@@ -1673,6 +1679,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - placar diferente no ogol — Portuguesa-RJ x Mesquita (1987-05-30): RSSSF 2-3, ogol 3-2; fica o da RSSSF
 - placar diferente no ogol — América-RJ x Americano-RJ (1987-05-31): RSSSF 2-0, ogol 0-2; fica o da RSSSF
 - placar diferente no ogol — AA Cabofriense x Fluminense (1987-06-18): RSSSF 0-1, ogol 1-0; fica o da RSSSF
+- 3º Turno: Fluminense -5 ponto(s) (tabela da página: -2 pontos com 1 V e 1 E; punição ou bônus)
 
 ### 1988
 
@@ -2120,6 +2127,9 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - só na RSSSF (não achado no ogol): Barra Mansa 4-0 Paduano (1992-12-13)
 - só na RSSSF (não achado no ogol): Olympico FC 9-1 AA Cabofriense (1992-12-20)
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Volta Redonda x Americano-RJ 1992-09-30 -> 1992-08-30, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
+- 1º Turno / Grupo A: Itaperuna -5 ponto(s) (tabela da página: 0 pontos com 1 V e 3 E; punição ou bônus)
+- 2º Turno / Grupo A: Americano-RJ +1 ponto(s) (tabela da página: 15 pontos com 3 V e 8 E; punição ou bônus)
+- 2º Turno / Grupo A: Itaperuna -1 ponto(s) (tabela da página: 8 pontos com 3 V e 3 E; punição ou bônus)
 
 ### 1993
 
@@ -2300,6 +2310,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - só na RSSSF (não achado no ogol): Vasco 0-0 Fluminense (1993-06-16)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Vasco x América-RJ 1993-05-26 -> 1993-04-26, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
+- 1º Turno / Grupo A: América de Três Rios -10 ponto(s) (tabela da página: -7 pontos com 0 V e 3 E; punição ou bônus)
 
 ### 1994
 
@@ -2317,6 +2328,8 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Americano-RJ x Olaria, ogol 1994-03-20); fica a do ogol
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Americano-RJ x Olaria 1994-03-20 -> 1994-02-20, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - vencedor da final pelos jogos (Flamengo) diferente do campeão oficial (Vasco); fica o oficial
+- Fase final: Vasco +2 ponto(s) (tabela da página: 10 pontos com 3 V e 2 E; punição ou bônus)
+- Fase final: Fluminense +1 ponto(s) (tabela da página: 7 pontos com 2 V e 2 E; punição ou bônus)
 
 ### 1995
 
@@ -2401,6 +2414,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Flamengo x Americano (1997-06-01)
 - 4 datas corrigidas (datas_corrigidas.csv; ex.: Americano-RJ x Flamengo 1997-05-14 -> 1997-07-01, RSSSF ("rescheduled to Jul 1; Flamengo didn't play") e Futebol Nacional (01/07); BRARJ1-010)
 - 2 placares corrigidos (placares_corrigidos.csv, RSSSF e Futebol Nacional ("rescheduled to Jul 1; Flamengo didn't play"; D-59 A, BRARJ1-010))
+- Final: Botafogo +4 ponto(s) (tabela da página: 7 pontos com 1 V e 0 E; a página fala em pontos de bônus)
 
 ### 1998
 
@@ -2633,6 +2647,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - placar diferente no ogol — Olaria x Cabofriense (2004-03-21): RSSSF 0-0, ogol 3-0; fica o da RSSSF
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Vasco x Flamengo 2004-02-14 -> 2004-02-15, RSSSF e Futebol Nacional (semifinal da Taça Guanabara em 15/02; BRARJ1-015))
 - 6 fases corrigidas (fases_corrigidas.csv, Futebol Nacional (semifinal da Taça Guanabara; BRARJ1-015))
+- 1º Turno / Grupo A: Olaria -1 ponto(s) (tabela da página: 1 pontos com 0 V e 2 E; punição ou bônus)
 
 ### 2005
 
@@ -2702,6 +2717,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - tabela publicada x jogos — Fase final / -: Resende tabela [15, 5, 2, 8, 17, 27] jogos [17, 6, 2, 9, 20, 31] — a tabela conta 15 jogos e as fontes trazem 17
 - placar diferente no ogol — Resende x Boavista-RJ (2009-03-25): RSSSF 3-0, ogol 3-1; fica o da RSSSF
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Flamengo
+- 1º Turno / Grupo A: Vasco -6 ponto(s) (tabela da página: 8 pontos com 4 V e 2 E; punição ou bônus)
 
 ### 2010
 
@@ -2720,6 +2736,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - tabela publicada x jogos — Fase final / -: Friburguense tabela [15, 3, 3, 9, 13, 26] jogos [19, 3, 6, 10, 14, 29] — a tabela conta 15 jogos e as fontes trazem 19
 - tabela publicada x jogos — Fase final / -: Resende tabela [15, 3, 3, 9, 17, 34] jogos [19, 3, 6, 10, 20, 38] — a tabela conta 15 jogos e as fontes trazem 19
 - campeão pela lista oficial, Botafogo; o 1º pela soma dos jogos da última fase é Duque de Caxias (desempate, jogo extra ou pontos tirados fora de campo)
+- 1º Turno / Grupo A: Flamengo -2 ponto(s) (tabela da página: 17 pontos com 6 V e 1 E; punição ou bônus)
 
 ### 2011
 
@@ -2791,6 +2808,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 
 ### 2015
 
+- Primeira fase: Barra Mansa -15 ponto(s) (tabela da página: -6 pontos com 1 V e 6 E; punição ou bônus)
 - "Os dois últimos da 1ª Fase são rebaixad" na página, mas Tigres do Brasil joga a edição seguinte: não marcado
 - rebaixados pelo nome escrito no texto da página: Nova Iguaçu
 - rebaixados pela regra escrita na página (os últimos da classificação final): Barra Mansa
@@ -2916,6 +2934,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - tabela publicada x jogos — Primeira fase / -: Portuguesa-RJ tabela [7, 2, 3, 2, 5, 5] jogos [13, 3, 4, 6, 13, 15] — a tabela conta 7 jogos e as fontes trazem 13
 - tabela publicada x jogos — Primeira fase / -: Bangu tabela [7, 1, 3, 3, 4, 7] jogos [11, 2, 3, 6, 5, 17] — a tabela conta 7 jogos e as fontes trazem 11
 - tabela publicada x jogos — Primeira fase / -: Volta Redonda tabela [7, 1, 2, 4, 9, 9] jogos [11, 1, 3, 7, 11, 21] — a tabela conta 7 jogos e as fontes trazem 11
+- classificação geral da página: Boavista-RJ -7 ponto(s) no total (6 pontos com 3 V e 4 E)
 
 ### 2023
 

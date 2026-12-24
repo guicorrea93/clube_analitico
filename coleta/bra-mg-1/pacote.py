@@ -177,7 +177,7 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
         if str(ano) in VICES_MANUAIS and str(ano) not in SEM_VICE:   # vice dado à mão (revisão de 03/12: BRAPR1-001)
             vice = VICES_MANUAIS[str(ano)][0]
         fontes = " + ".join(x for x, ok in (("RSSSF Brasil", bool(e["rs"])), ("ogol", bool(e["og"])),
-                                               ("ESPN", any("espn:" in p.fonte_id for p in ps)), ("Wikipédia", bool(e["ajustes"]))) if ok)
+                                               ("ESPN", any("espn:" in p.fonte_id for p in ps)), ("Wikipédia", bool(e.get("ajustes_wiki")))) if ok)
         obs = list(OBS_EDICAO.get(str(ano), []))
         # título dividido (D-07): o outro campeão na coluna co_campeao (formato do agente 1, 23/11)
         co_campeao = " / ".join(n for n in CAMPEOES_DIVIDIDOS.get(str(ano), []) if n != (nome(campeao) if campeao else ""))

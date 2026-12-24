@@ -223,7 +223,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- nenhuma
+- 1913 LPF: Germânia 1
+- 1921: SC Internacional-SP -2
+- 1929 LAF: Independência-SP 2
+- 1938: Ypiranga-SP -1
+- 1974: Guarani -1
+- 1976: Guarani 1
+- 1993: Palmeiras 1
+- 1995: Portuguesa 1
+- 2005: América-SP -6
+- 2008: São Paulo -3
 
 ## 7. Correções e decisões (com o motivo)
 

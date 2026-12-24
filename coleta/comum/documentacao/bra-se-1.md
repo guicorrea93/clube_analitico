@@ -221,7 +221,35 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- nenhuma
+- 1975: Confiança -1
+- 1980: Itabaiana 1
+- 1980: Estanciano 1
+- 1981: Itabaiana 4
+- 1990: Estanciano -5
+- 1991: Sergipe 4
+- 1991: Confiança 2
+- 1992: Sergipe 4
+- 1992: Confiança 2
+- 1993: Sergipe 4
+- 1993: Vasco-SE 2
+- 1994: Sergipe 4
+- 1994: Confiança 2
+- 1997: Vasco-SE 3
+- 1998: Vasco-SE 1
+- 2000: Coritiba-SE 1
+- 2005: Maruinense -3
+- 2007: América-SE 1
+- 2007: Confiança 2
+- 2008: Confiança 2
+- 2008: Sergipe 1
+- 2009: Itabaiana -1
+- 2009: Olímpico-SE -6
+- 2010: Sergipe -3
+- 2010: Guarany-SE -3
+- 2010: Sete de Junho -3
+- 2010: Riachuelo-SE -3
+- 2012: São Domingos-SE -3
+- 2015: Coritiba-SE 3
 
 ## 7. Correções e decisões (com o motivo)
 

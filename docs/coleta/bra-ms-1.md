@@ -85,10 +85,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1981
 
 - tabela publicada x jogos — 2º Turno - Final / -: Operário-MS tabela [8, 7, 1, 0, 23, 2] jogos [18, 13, 3, 2, 42, 13] — a tabela conta 8 jogos e as fontes trazem 18
+- classificação geral da página: Operário-MS +1 ponto(s) no total (30 pontos com 13 V e 3 E)
+- classificação geral da página: Comercial-MS +1 ponto(s) no total (22 pontos com 9 V e 3 E)
 
 ### 1982
 
-- sem ocorrências
+- Semifinal: Operário-MS +1 ponto(s) (tabela da página: 9 pontos com 3 V e 2 E; punição ou bônus)
+- Semifinal: Corumbaense +1 ponto(s) (tabela da página: 8 pontos com 3 V e 1 E; punição ou bônus)
 
 ### 1983
 
@@ -97,6 +100,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 1º Turno - Fase final / -: Operário-MS tabela [6, 4, 1, 1, 12, 4] jogos [6, 4, 1, 1, 14, 2] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 1º Turno - Fase final / -: Taveirópolis tabela [6, 0, 1, 5, 3, 14] jogos [6, 0, 1, 5, 1, 16] — há jogo do clube sem conferência no ogol
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Operário-MS
+- classificação geral da página: Operário-MS +1 ponto(s) no total (50 pontos com 20 V e 9 E)
 
 ### 1984
 
@@ -172,6 +176,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo anulado ou cancelado fica de fora: Ubiratan - Comercial (1996-06-02) [cancelled: Ubiratan forfeited the tournament; abandoned at halftime in 0-0 due to]
 - jogo anulado ou cancelado fica de fora: Operário/CG 1-1 Ubiratan (1996-06-09) [cancelled: Ubiratan forfeited the tournament]
 - jogo anulado ou cancelado fica de fora: Ubiratan - Marítimos (1996-06-23) [cancelled: Ubiratan forfeited the tournament]
+- Primeira fase: Operário de Dourados -1 ponto(s) (tabela da página: 2 pontos com 1 V e 0 E; punição ou bônus)
 
 ### 1997
 
@@ -208,16 +213,19 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / Grupo E: Operário-MS tabela [2, 0, 2, 0, 2, 2] jogos [6, 1, 4, 1, 7, 5] — a tabela conta 2 jogos e as fontes trazem 6
 - tabela publicada x jogos — Segunda fase / Grupo E: Ivinhema AC tabela [2, 0, 1, 1, 2, 3] jogos [6, 0, 4, 2, 5, 7] — a tabela conta 2 jogos e as fontes trazem 6
 - tabela publicada x jogos — Segunda fase / Grupo D: Ponta Porã tabela [6, 1, 2, 3, 6, 8] jogos [6, 1, 3, 2, 6, 8] — há jogo do clube sem conferência no ogol
+- Fase classificatória / Grupo A: Moreninhas -3 ponto(s) (tabela da página: 4 pontos com 2 V e 1 E; punição ou bônus)
 
 ### 2002
 
 - tabela publicada x jogos — Primeira fase / Grupo B: Paranaibense tabela [8, 4, 2, 2, 13, 12] jogos [8, 4, 2, 2, 12, 11] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / Grupo B: Misto tabela [8, 0, 2, 6, 4, 11] jogos [8, 0, 2, 6, 4, 12] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / Grupo E: Coxim tabela [4, 0, 3, 1, 4, 11] jogos [4, 0, 1, 3, 4, 11] — há jogo do clube sem conferência no ogol
+- Primeira fase / Grupo C: Moreninhas +1 ponto(s) (tabela da página: 6 pontos com 1 V e 2 E; punição ou bônus)
+- Segunda fase / Grupo H: Ponta Porã -1 ponto(s) (tabela da página: 7 pontos com 2 V e 2 E; punição ou bônus)
 
 ### 2003
 
-- sem ocorrências
+- Primeira fase: Pantanal -3 ponto(s) (tabela da página: 7 pontos com 3 V e 1 E; punição ou bônus)
 
 ### 2004
 
@@ -241,11 +249,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / -: SERC tabela [10, 6, 2, 2, 19, 16] jogos [10, 5, 2, 3, 19, 16] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: SERC tabela [20, 11, 4, 5, 45, 30] jogos [20, 10, 4, 6, 45, 30] — há jogo do clube sem conferência no ogol
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Águia Negra
+- classificação geral da página: Coxim -6 ponto(s) no total (32 pontos com 12 V e 2 E)
 
 ### 2008
 
 - mando invertido no ogol — RSSSF Ivinhema 3-1 Aquidauanense, ogol Aquidauanense 1-3 Ivinhema (2008-02-10); fica a RSSSF
 - placar diferente no ogol — Corumbaense x Misto (2008-05-18): RSSSF 1-2, ogol 0-2; fica o da RSSSF
+- Primeira fase: Misto +2 ponto(s) (tabela da página: 19 pontos com 5 V e 2 E; punição ou bônus)
 
 ### 2009
 
@@ -343,6 +353,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Novoperário x Comercial-MS 2018-02-10 -> 2018-01-24, página da RSSSF ("[Jan 24]") e Futebol Nacional (24/01/2018); o ogol dá 10/02, o dia de Operário 4-1 Comercial)
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Operário-MS
+- Primeira fase: Costa Rica EC -13 ponto(s) (tabela da página: -2 pontos com 3 V e 2 E; punição ou bônus)
 
 ### 2019
 
@@ -358,6 +369,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2021
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Novoperário x Dourados AC, ogol 2021-03-06); fica a do ogol
+- Fase final: Costa Rica EC -3 ponto(s) (tabela da página: 22 pontos com 8 V e 1 E; punição ou bônus)
 
 ### 2022
 
@@ -369,7 +381,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - jogos do Futebol Nacional (54): a página do Futebol Nacional tem 40 dos 54 jogos do Futebol Nacional (D-60; só a 1ª fase, atualizada em 20/3/2023)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Costa Rica EC
-- rebaixados pela regra escrita na página (os últimos da classificação final): Comercial-MS, Operário de Dourados
+- rebaixados pela regra por grupo escrita na página (os últimos de cada grupo da 1ª fase): Comercial-MS, Operário de Dourados
 
 ### 2024
 

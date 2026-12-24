@@ -291,7 +291,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1951,3,Bahia,18,9,4,5,41,28,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1951,4,Galícia,18,9,1,8,38,26,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1951,5,Botafogo-BA,18,5,5,8,24,29,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1951,6,Guarany-BA,18,4,4,10,28,44,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1951,6,Guarany-BA,18,4,4,10,28,44,10,-2,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1951,7,São Cristóvão-BA,18,4,2,12,17,50,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1952,1,Bahia,22,16,3,3,49,22,35,0,campeao,RSSSF (classificação geral publicada),
 1952,2,Ypiranga-BA,22,14,4,4,41,24,32,0,vice,RSSSF (classificação geral publicada),
@@ -395,7 +395,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1964,8,Guarany-BA,14,1,1,12,8,58,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1964,9,São Cristóvão-BA,13,0,1,12,5,34,1,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1965,1,Vitória,19,11,4,4,25,11,26,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1965,2,Botafogo-BA,20,11,4,5,34,17,26,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1965,2,Botafogo-BA,20,11,4,5,34,17,24,-2,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1965,3,Fluminense-BA,17,10,0,7,24,18,20,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1965,4,Ypiranga-BA,18,9,2,7,30,26,20,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1965,5,Galícia,16,6,3,7,14,18,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -522,11 +522,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1976,10,Leônico-BA,25,5,6,14,23,44,16,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1976,11,Humaitá-BA,22,2,8,12,16,49,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1976,12,Redenção,22,0,6,16,13,57,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1977,1,Bahia,38,26,10,2,71,11,62,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1977,1,Bahia,38,26,10,2,71,11,63,1,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1977,2,Botafogo-BA,34,16,10,8,54,27,42,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1977,3,Vitória,34,16,11,7,51,21,43,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1977,4,Galícia,34,16,5,13,42,35,37,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1977,5,Itabuna-BA,30,12,10,8,44,26,34,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1977,3,Vitória,34,16,11,7,51,21,42,-1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1977,4,Galícia,34,16,5,13,42,35,38,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1977,5,Itabuna-BA,30,12,10,8,44,26,33,-1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1977,6,Atlético-BA,30,12,7,11,33,35,31,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1977,7,Fluminense-BA,26,8,7,11,26,29,23,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1977,8,Ypiranga-BA,25,7,8,10,28,25,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -602,7 +602,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1984,9,Atlético-BA,21,5,7,9,20,27,17,0,,RSSSF (classificação geral publicada),
 1984,10,Redenção,18,0,0,18,7,49,0,0,,RSSSF (classificação geral publicada),
 1985,1,Vitória,34,19,10,5,64,31,48,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1985,2,Bahia,32,17,7,8,51,29,41,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1985,2,Bahia,32,17,7,8,51,29,39,-2,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1985,3,Catuense,34,16,9,9,52,33,41,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1985,4,Serrano-BA,28,14,5,9,25,27,33,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1985,5,Itabuna-BA,24,9,12,3,26,15,30,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -637,18 +637,18 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1987,10,Galícia,22,4,4,14,15,32,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1987,11,Ypiranga-BA,22,2,8,12,11,33,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1987,12,Bahia de Feira,22,2,4,16,20,55,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1988,1,Bahia,37,21,10,6,74,21,52,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1988,2,Vitória,34,18,9,7,42,30,45,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1988,1,Bahia,37,21,10,6,74,21,55,3,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1988,2,Vitória,34,18,9,7,42,30,46,1,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1988,3,Fluminense-BA,30,12,9,9,34,29,33,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1988,4,Catuense,33,10,13,10,33,26,33,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1988,5,Serrano-BA,24,6,9,9,23,24,21,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1988,5,Serrano-BA,24,6,9,9,23,24,22,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1988,6,Itabuna-BA,18,7,6,5,15,11,20,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1988,7,Botafogo-BA,21,6,4,11,21,39,16,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1988,8,Atlético-BA,18,5,5,8,13,24,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1988,9,Leônico-BA,18,3,4,11,13,28,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1988,10,Atlanta-BA,21,4,1,16,15,51,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1989,1,Vitória,34,20,8,6,49,27,48,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1989,2,Bahia,36,17,13,6,47,23,47,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1989,1,Vitória,34,20,8,6,49,27,50,2,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1989,2,Bahia,36,17,13,6,47,23,49,2,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1989,3,Catuense,30,12,9,9,35,27,33,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1989,4,Leônico-BA,30,7,10,13,24,37,24,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1989,5,Fluminense-BA,25,10,8,7,25,20,28,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -722,7 +722,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1997,1,Vitória,22,17,3,2,62,17,54,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1997,2,Bahia,24,16,4,4,49,24,52,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1997,3,Juazeiro,16,5,6,5,26,22,21,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1997,4,São Francisco 1996,16,7,4,5,15,18,25,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1997,4,São Francisco 1996,16,7,4,5,15,18,20,-5,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1997,5,Poções,19,5,6,8,18,26,21,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1997,6,São Francisco-BA,4,1,1,2,3,7,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1997,7,Galícia,14,7,4,3,18,12,25,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -860,7 +860,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008,7,Ipitanga,22,8,4,10,32,35,28,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2008,8,Feirense,22,7,7,8,30,28,28,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2008,9,Camaçari,22,5,7,10,27,39,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2008,10,Fluminense-BA,22,4,10,8,30,35,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2008,10,Fluminense-BA,22,4,10,8,30,35,16,-6,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2008,11,Poções,22,3,4,15,17,42,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2008,12,Juazeiro,22,2,3,17,20,53,9,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2009,1,Vitória,26,19,3,4,65,19,60,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -869,11 +869,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2009,4,Atlético-BA,24,11,5,8,37,38,38,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2009,5,Vitória da Conquista,22,11,3,8,31,24,36,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2009,6,Itabuna-BA,22,8,4,10,34,39,28,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2009,7,Madre de Deus,22,6,8,8,27,32,26,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2009,8,Feirense,22,6,6,10,27,32,24,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2009,9,Colo Colo-BA,22,7,1,14,20,32,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2009,10,Camaçari,22,6,4,12,27,42,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2009,11,Ipitanga,22,6,3,13,23,34,21,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2009,7,Colo Colo-BA,22,7,1,14,20,32,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2009,8,Camaçari,22,6,4,12,27,42,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2009,9,Ipitanga,22,6,3,13,23,34,21,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2009,10,Madre de Deus,22,6,8,8,27,32,20,-6,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+2009,11,Feirense,22,6,6,10,27,32,18,-6,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 2009,12,Poções,22,5,3,14,18,50,18,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2010,1,Vitória,22,14,4,4,43,18,46,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2010,2,Bahia,22,13,6,3,44,23,45,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",

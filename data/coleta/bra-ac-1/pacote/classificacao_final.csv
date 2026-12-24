@@ -114,9 +114,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1994,6,Andirá-AC,1,0,0,1,0,2,0,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1994,7,ADESG,1,0,0,1,0,5,0,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1994,8,Grêmio Acreano,2,0,0,2,0,5,0,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1995,1,Juventus-AC,12,7,3,2,26,12,24,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1995,1,Juventus-AC,12,7,3,2,26,12,26,2,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1995,2,Rio Branco-AC,14,6,5,3,21,12,23,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1995,3,Atlético-AC,12,7,4,1,16,7,25,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1995,3,Atlético-AC,12,7,4,1,16,7,27,2,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1995,4,ADESG,10,3,1,6,12,17,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1995,5,Independência,7,2,3,2,9,7,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1995,6,Vasco da Gama-AC,7,1,2,4,8,14,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -225,7 +225,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2010,3,Atlético-AC,11,5,3,3,25,16,18,0,,RSSSF (classificação geral publicada),
 2010,4,Juventus-AC,11,5,0,6,23,18,15,0,,RSSSF (classificação geral publicada),
 2010,5,Alto Acre,9,4,1,4,12,12,13,0,,RSSSF (classificação geral publicada),
-2010,6,Plácido de Castro,9,5,2,2,15,11,17,0,,RSSSF (classificação geral publicada),
+2010,6,Plácido de Castro,9,5,2,2,15,11,11,-6,,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 2010,7,Independência,9,2,2,5,17,29,8,0,,RSSSF (classificação geral publicada),
 2010,8,ADESG,9,2,1,6,16,25,7,0,,RSSSF (classificação geral publicada),
 2010,9,Vasco da Gama-AC,9,2,0,7,11,24,6,0,rebaixado,RSSSF (classificação geral publicada),

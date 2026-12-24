@@ -224,7 +224,37 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- nenhuma
+- 1976: Guarany de Bagé -1
+- 1976: Ferro Carril -1
+- 1976: Farroupilha -1
+- 1980: Grêmio 1
+- 1980: Internacional 1
+- 1983: Internacional 1
+- 1983: São Paulo-RS 2
+- 1986: Grêmio 1
+- 1986: Internacional 1
+- 1987: Internacional 1
+- 1987: Caxias 1
+- 1988: Grêmio 2
+- 1989: Passo Fundo -1
+- 1990: Grêmio 1
+- 1993: Lajeadense -5
+- 1996: Brasil de Pelotas 1
+- 1996: Passo Fundo 1
+- 1996: Veranópolis -1
+- 1997: Guarani V. Aires 1
+- 1997: 15 de Novembro 1
+- 1997: Caxias 1
+- 1997: Esportivo-RS -1
+- 1999: Caxias 1
+- 1999: Santo Ângelo 1
+- 2003: Palmeirense -2
+- 2003: São Luiz -1
+- 2004: São Gabriel 1
+- 2008: Inter de Santa Maria -3
+- 2012: Cruzeiro-RS -6
+- 2014: Esportivo-RS -3
+- 2021: Internacional 1
 
 ## 7. Correções e decisões (com o motivo)
 

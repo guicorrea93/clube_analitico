@@ -785,6 +785,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo anulado ou cancelado fica de fora: Esporte 1-1 Campinense (1976-06-13) [match annulled and rescheduled by the Paraíba Sports Court]
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santos
 - Santos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos-PB)
+- 1º Turno: Treze com 20 pontos na classificação geral (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1977
 
@@ -959,6 +960,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santos
 - Santos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos-PB)
 - 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Treze 2-2 Botafogo-PB
+- 1º Turno: Auto Esporte com 11 pontos na tabela (-2), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 1989
 
@@ -970,11 +972,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santos
 - Santos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos-PB)
+- 2º Turno - Final: Auto Esporte +1 ponto(s) (tabela da página: 9 pontos com 4 V e 0 E; punição ou bônus)
+- 2º Turno - Final: Nacional-PB +1 ponto(s) (tabela da página: 9 pontos com 3 V e 2 E; punição ou bônus)
 
 ### 1991
 
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santos
 - Santos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos-PB)
+- Fase final: Nacional-PB +1 ponto(s) (tabela da página: 7 pontos com 3 V e 0 E; punição ou bônus)
+- Fase final: Auto Esporte +1 ponto(s) (tabela da página: 7 pontos com 2 V e 2 E; punição ou bônus)
 
 ### 1992
 
@@ -1012,6 +1018,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Atalaia — clube que o ogol não tem; entra só pela RSSSF
 - Socremo — clube que o ogol não tem; entra só pela RSSSF
 - 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Botafogo-PB 1-1 Auto Esporte
+- 3º Turno: Socremo -10 ponto(s) (tabela da página: 0 pontos com 4 V e 2 E; punição ou bônus)
 
 ### 1994
 
@@ -1046,6 +1053,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Sociedade — clube que o ogol não tem; entra só pela RSSSF
 - Socremo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Socremo)
 - Vila Branca — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Branca)
+- Fase final: Atlético-PB com 52 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
+- Fase final: Botafogo-PB com 65 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
+- classificação geral da página: Sousa +1 ponto(s) no total (57 pontos com 21 V e 14 E)
 - vice pela Wikipédia: Atlético-PB (Wikipédia e a classificação final da página (Atlético, "Final stage runners-up"); o 2º da tabela é o Botafogo)
 
 ### 1995
@@ -1074,6 +1084,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Sociedade — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sociedade)
 - Socremo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Socremo)
 - Vila Branca — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Branca)
+- 2º Turno - Fase final: Santa Cruz-PB com 16 pontos na tabela (+1), mas a linha não fecha com os jogos lidos: sem ajuste
+- 2º Turno - Fase final: Sousa +1 ponto(s) (tabela da página: 11 pontos com 3 V e 1 E; punição ou bônus)
+- 2º Turno - Final: Santa Cruz-PB com 53 pontos na classificação geral (+1), mas a linha não fecha com os jogos lidos: sem ajuste
+- 2º Turno - Final: Sousa com 47 pontos na classificação geral (+1), mas a linha não fecha com os jogos lidos: sem ajuste
 - vice pela Wikipédia: Sousa (Wikipédia e Futebol Nacional (Sousa); o 2º da tabela é o Botafogo)
 
 ### 1996
@@ -1095,6 +1109,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ouro Velho — clube que o ogol não tem; entra só pela RSSSF
 - SOCREMO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Socremo)
 - Vila Branca — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Branca)
+- classificação geral da página: Guarabira EC -5 ponto(s) no total (8 pontos com 3 V e 4 E)
 - vice pela Wikipédia: Botafogo-PB (Wikipédia e a tabela da fase final da página, com o ponto de bônus (Botafogo); o 2º da tabela é o Sousa)
 
 ### 1997
@@ -1187,6 +1202,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Treze tabela [9, 7, 0, 2, 25, 7] jogos [9, 7, 2, 0, 25, 7] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Socremo
 - Socremo — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Socremo)
+- Primeira fase: Treze com 23 pontos na tabela (+2), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2001
 
@@ -1302,6 +1318,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 6 jogos (ex.: Campinense x Botafogo-PB, ogol 2016-02-10); fica a do ogol
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Campinense
+- Primeira fase: Santa Cruz-PB -1 ponto(s) (tabela da página: 7 pontos com 2 V e 2 E; punição ou bônus)
 
 ### 2017
 
@@ -1322,6 +1339,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Fase final / -: Campinense tabela [14, 7, 3, 4, 19, 11] jogos [14, 6, 4, 4, 19, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Sousa tabela [12, 4, 4, 4, 14, 14] jogos [12, 4, 5, 3, 14, 14] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- Fase final: Campinense com 22 pontos na tabela (-2), fora da ordem da tabela (erro da página?): sem ajuste
+- Fase final: Sousa com 17 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 2021
 
