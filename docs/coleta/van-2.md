@@ -4,7 +4,7 @@ Gerado por `python coleta/van-2/importar.py`. Pacote em `data/coleta/van-2/pacot
 
 ## Resumo
 
-- 17 edições (2009/10 a 2025/26), 16 com jogos; 1011 jogos, 3201 gols, 107 com autor; 20 clubes (10 novos: Mauriki, Mauwia, Naka, Narak Tegapu, North Efate United, Pango Green Bird, Penama, Siaraga Port Vila, Westtan Broncos, Yatel).
+- 17 edições (2009/10 a 2025/26), 17 com jogos; 1067 jogos, 3385 gols, 107 com autor; 20 clubes (10 novos: Mauriki, Mauwia, Naka, Narak Tegapu, North Efate United, Pango Green Bird, Penama, Siaraga Port Vila, Westtan Broncos, Yatel).
 - Escopo aprovado pelo Guilherme em 23/12/2026: a recomendação da pesquisa de 22/12 (`coleta/comum-oceania/pesquisa-fase3-2026-12-22.md`, seção "Vanuatu", opção A), inclusive as decisões menores (docstring de `coleta/van-2/edicoes.py`):
   - Vanuatu nunca teve 2ª divisão nacional; o 2º nível é a 1ª divisão da liga de Port Vila (Premia Divisen; Super League desde 2024/25), que classifica para o campeonato nacional (`van-1`), de 2009/10 a 2025/26;
   - campeão pela lista da RSSSF (temporada regular); o Top-4 de 2016 a 2019/20 como fase "Desempate da vaga (Top-4)", fora da tabela, sem mudar o campeão; repescagens com a 2ª divisão de Port Vila fora;
@@ -24,11 +24,13 @@ Gerado por `python coleta/van-2/importar.py`. Pacote em `data/coleta/van-2/pacot
 - `vanuatu09`, linha 272: "[date?]" -> "[date unknown]": data desconhecida: sem isso o "[date?]" ia para os autores do jogo de cima e o jogo de baixo herdava a data anterior.
 - `vanuatu09`, linha 287: "Moved Match [Mar 2]" -> "Round 99 [Mar 2]": jogo remarcado, de rodada desconhecida (o leitor o punha na 13ª).
 - `vanuatu2018`, linha 149: "[Mar 2,3?]" -> "[Mar 2 or 3]": dois dias possíveis: os jogos ficam sem data, com "data: 2 ou 3/03" na observação (antes ficavam com 02/03).
+- `ogol`, linha 1977244: o ogol dá 4-0; a tabela da RSSSF conta 3-0 (o Spirit 08 com 18 gols pró e o Teouma com 36 contra).
 - `vanuatu2018`, linha 154: W.O. dado ao Shepherds United por 0-3, não 0-1: a decisão de 17/04 deu 0-1 e a de 17/05 mudou para 0-3 (regulamento), o que deu o título ao Tupuji Imere no saldo (nota da página; a tabela final conta o 0-3).
 - 2009/10: Seveners United rebaixado: caiu na repescagem com a 2ª divisão ("Challengers Battle", fora daqui; nota da RSSSF).
 - 2009/10: Westtan Broncos rebaixado: caiu na repescagem com a 2ª divisão ("Challengers Battle", fora daqui; nota da RSSSF).
 - 2010/11: Yatel rebaixado: "Relegated: Yatel FC" (nota da RSSSF).
 - 2011/12: Teouma Academy rebaixado: "Relegated: Teouma Academy" (nota da RSSSF).
+- 2012/13: Seveners United rebaixado: jogou a 2ª divisão de Port Vila em 2013/14 (RSSSF vanuatu2014: "PVFA Lik - Fes Divisen"); a página de 2012/13 não diz como caiu (talvez na repescagem, como em 2009/10).
 - 2013/14: Yatel rebaixado: "Yatel relegated" (nota da RSSSF).
 - 2017/18: Siaraga Port Vila rebaixado: perdeu a repescagem com o Yatel, da 2ª divisão (0-1 e 2-2, fora daqui; nota da RSSSF).
 - 2018/19: Shepherds United rebaixado: caiu, provavelmente na repescagem ("presumably after playoff against Shepherds, who were relegated", nota da RSSSF).
@@ -44,7 +46,7 @@ Gerado por `python coleta/van-2/importar.py`. Pacote em `data/coleta/van-2/pacot
 
 ## Divergências que ficam
 
-- nenhuma
+- **2011/12:** os jogos são do ogol; a tabela da RSSSF difere em 1 gol no Spirit 08 e no Teouma Academy, do mesmo jogo (Spirit 08 4-0 Teouma Academy, 26/11/2011: a tabela conta 3-0); pontos e V/E/D iguais nos 8 clubes.
 
 ## Edição a edição
 
@@ -52,7 +54,7 @@ Gerado por `python coleta/van-2/importar.py`. Pacote em `data/coleta/van-2/pacot
 |---|---|---|---|---|---|---|---|---|---|
 | 2009/10 | jogos incompletos: pontos corridos (turno e returno, 8 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 27 | 55 | 74 | 26 | Amicale | Tafea |  | os 5 primeiros foram ao campeonato nacional de 2010 (National Soccer League); Teouma Academy é a seleção de base do país (provavelmente sub-17), admitida na liga; a RSSSF só tem parte dos jogos (a 1ª rodada e as rodadas 10 a 14) |
 | 2010/11 | pontos corridos (turno e returno, 8 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 56 | 56 | 196 | 79 | Amicale | Tafea |  | os 5 primeiros foram ao campeonato nacional de 2011 |
-| 2011/12 | só a tabela final (sem jogos): pontos corridos (turno e returno, 8 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 0 | 0 | 0 | 0 | Amicale | Tafea |  | os 5 primeiros foram ao campeonato nacional de 2012; a RSSSF só tem a tabela final |
+| 2011/12 | pontos corridos (turno e returno, 8 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 56 | 56 | 184 | 0 | Amicale | Tafea |  | os 5 primeiros foram ao campeonato nacional de 2012; os 56 jogos são do ogol (a RSSSF só tem a tabela final), conferidos com ela (VAN2-002) |
 | 2012/13 | pontos corridos (turno e returno, 8 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 56 | 56 | 158 | 0 | Amicale | Erakor Golden Star |  | os 3 primeiros foram ao campeonato nacional de 2013 (National Super League); a liga foi toda jogada de setembro a dezembro de 2012 |
 | 2013/14 | pontos corridos (turno e returno, 8 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 56 | 56 | 163 | 0 | Amicale | Erakor Golden Star |  | os 4 primeiros foram ao campeonato nacional de 2014; a 1ª rodada foi jogada em dezembro, depois da 7ª |
 | 2014/15 | pontos corridos (turno e returno, 8 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 56 | 56 | 150 | 0 | Amicale | Erakor Golden Star |  | os 4 primeiros foram ao campeonato nacional de 2015; rodadas fora de ordem (ciclone Pam e a Liga dos Campeões da OFC) |

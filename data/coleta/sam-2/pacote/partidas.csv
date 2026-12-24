@@ -45,16 +45,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0044,2004,Fase única,,9,2004-09-18,,Vikings,Apia Youth,,,,,wo,,,,RSSSF,rsssf:samoa04:557,,"W.O.: pontos para o Apia Youth (o Vikings não compareceu); sem gols, como a tabela conta"
 2004-0045,2004,Fase única,,9,2004-09-18,,Togafuafua,Vaipuna,,,,,wo,,,,RSSSF,rsssf:samoa04:558,,"W.O.: pontos para o Vaipuna (o Togafuafua não compareceu); sem gols, como a tabela conta"
 2010-11-0001,2010/11,Fase única,,1,2010-09-01,,Lotopa,Vaimoso,1,11,,,,,,,RSSSF,rsssf:samoa2011:271,,
-2010-11-0002,2010/11,Fase única,,1,2010-09-01,,Vaiala,Fa'atoia United,0,0,,,,,,,RSSSF,rsssf:samoa2011:272,,
+2010-11-0002,2010/11,Fase única,,1,2010-09-01,,Vaiala,Fa'atoia United,0,0,,,,,,,RSSSF,rsssf:samoa2011:272,,a RSSSF põe o Fa'atoia United em dois jogos neste dia: data duvidosa
 2010-11-0003,2010/11,Fase única,,1,2010-09-07,,One Way Wind,Moata'a B,6,3,,,,,,,RSSSF,rsssf:samoa2011:274,,
-2010-11-0004,2010/11,Fase única,,1,2010-09-18,,Kiwi B,Adidas B,1,5,,,,,,,RSSSF,rsssf:samoa2011:276,,
-2010-11-0005,2010/11,Fase única,,1,2010-09-18,,Leauvaa,Lupe ole Soaga,1,6,,,,,,,RSSSF,rsssf:samoa2011:277,,
+2010-11-0004,2010/11,Fase única,,1,2010-09-18,,Kiwi B,Adidas B,1,5,,,,,,,RSSSF,rsssf:samoa2011:276,,a RSSSF põe o Kiwi B e o Adidas B em dois jogos neste dia: data duvidosa
+2010-11-0005,2010/11,Fase única,,1,2010-09-18,,Leauvaa,Lupe ole Soaga,1,6,,,,,,,RSSSF,rsssf:samoa2011:277,,a RSSSF põe o Leauvaa em dois jogos neste dia: data duvidosa
 2010-11-0006,2010/11,Fase única,,1,2010-09-18,,Vaitele-Uta,Vaipuna,0,3,,,,,,,RSSSF,rsssf:samoa2011:278,,
-2010-11-0007,2010/11,Fase única,,2,2010-09-01,,Fa'atoia United,Lupe ole Soaga,0,0,,,,,,,RSSSF,rsssf:samoa2011:282,,
+2010-11-0007,2010/11,Fase única,,2,2010-09-01,,Fa'atoia United,Lupe ole Soaga,0,0,,,,,,,RSSSF,rsssf:samoa2011:282,,a RSSSF põe o Fa'atoia United em dois jogos neste dia: data duvidosa
 2010-11-0008,2010/11,Fase única,,2,2010-09-02,,Vaipuna,Lotopa,4,0,,,,,,,RSSSF,rsssf:samoa2011:284,,
 2010-11-0009,2010/11,Fase única,,2,2010-09-02,,Vaimoso,Vaiala,6,0,,,,,,,RSSSF,rsssf:samoa2011:285,,
-2010-11-0010,2010/11,Fase única,,2,2010-09-18,,Adidas B,One Way Wind,0,2,,,,,,,RSSSF,rsssf:samoa2011:287,,
-2010-11-0011,2010/11,Fase única,,2,2010-09-18,,Leauvaa,Kiwi B,1,4,,,,,,,RSSSF,rsssf:samoa2011:288,,
+2010-11-0010,2010/11,Fase única,,2,2010-09-18,,Adidas B,One Way Wind,0,2,,,,,,,RSSSF,rsssf:samoa2011:287,,a RSSSF põe o Adidas B em dois jogos neste dia: data duvidosa
+2010-11-0011,2010/11,Fase única,,2,2010-09-18,,Leauvaa,Kiwi B,1,4,,,,,,,RSSSF,rsssf:samoa2011:288,,a RSSSF põe o Leauvaa e o Kiwi B em dois jogos neste dia: data duvidosa
 2010-11-0012,2010/11,Fase única,,2,2010-12-18,,Moata'a B,Vaitele-Uta,3,1,,,,,,,RSSSF,rsssf:samoa2011:290,,
 2010-11-0013,2010/11,Fase única,,3,2010-10-02,,Fa'atoia United,Leauvaa,6,0,,,,,,,RSSSF,rsssf:samoa2011:294,,
 2010-11-0014,2010/11,Fase única,,3,2010-10-02,,One Way Wind,Kiwi B,5,0,,,,,,,RSSSF,rsssf:samoa2011:295,,
@@ -79,7 +79,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0033,2010/11,Fase única,,6,2010-10-30,,One Way Wind,Lotopa,6,1,,,,,,,RSSSF,rsssf:samoa2011:333,,
 2010-11-0034,2010/11,Fase única,,6,2010-10-30,,Leauvaa,Vaitele-Uta,3,4,,,,,,,RSSSF,rsssf:samoa2011:334,,
 2010-11-0035,2010/11,Fase única,,6,2010-10-30,,Vaipuna,Vaimoso,1,4,,,,,,,RSSSF,rsssf:samoa2011:335,,
-2010-11-0036,2010/11,Fase única,,6,2011-02-03,,Moata'a B,Fa'atoia United,2,3,,,,,,,RSSSF,rsssf:samoa2011:337,,
+2010-11-0036,2010/11,Fase única,,6,2011-02-03,,Moata'a B,Fa'atoia United,2,3,,,,,,,RSSSF,rsssf:samoa2011:337,,a RSSSF põe o Moata'a B em dois jogos neste dia: data duvidosa
 2010-11-0037,2010/11,Fase única,,7,2010-11-02,,Vaimoso,Moata'a B,7,0,,,,,,,RSSSF,rsssf:samoa2011:341,,
 2010-11-0038,2010/11,Fase única,,7,2010-11-04,,Vaipuna,Leauvaa,2,0,,,,,,,RSSSF,rsssf:samoa2011:343,,
 2010-11-0039,2010/11,Fase única,,7,2010-11-05,,Fa'atoia United,Adidas B,2,0,,,,,,,RSSSF,rsssf:samoa2011:345,,
@@ -130,29 +130,29 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0084,2010/11,Fase única,,15,2011-02-22,,Lupe ole Soaga,Vaipuna,8,1,,,,,,,RSSSF,rsssf:samoa2011:445,,
 2010-11-0085,2010/11,Fase única,,15,2011-02-23,,Vaiala,Moata'a B,2,1,,,,,,,RSSSF,rsssf:samoa2011:447,,
 2010-11-0086,2010/11,Fase única,,15,2011-02-23,,One Way Wind,Leauvaa,5,0,,,,,,,RSSSF,rsssf:samoa2011:448,,
-2010-11-0087,2010/11,Fase única,,16,2011-02-07,,Moata'a B,Lupe ole Soaga,1,7,,,,,,,RSSSF,rsssf:samoa2011:455,,
+2010-11-0087,2010/11,Fase única,,16,2011-02-07,,Moata'a B,Lupe ole Soaga,1,7,,,,,,,RSSSF,rsssf:samoa2011:455,,a RSSSF põe o Lupe ole Soaga em dois jogos neste dia: data duvidosa
 2010-11-0088,2010/11,Fase única,,16,2011-02-26,,Leauvaa,Vaimoso,1,5,,,,,,,RSSSF,rsssf:samoa2011:457,,
 2010-11-0089,2010/11,Fase única,,16,2011-03-02,,Adidas B,Vaiala,3,0,,,,,,,RSSSF,rsssf:samoa2011:459,,
 2010-11-0090,2010/11,Fase única,,16,2011-03-02,,Vaipuna,Fa'atoia United,0,3,,,,,,,RSSSF,rsssf:samoa2011:460,,
-2010-11-0091,2010/11,Fase única,,17,2011-02-02,,Lupe ole Soaga,Adidas B,6,1,,,,,,,RSSSF,rsssf:samoa2011:467,,
-2010-11-0092,2010/11,Fase única,,17,2011-02-02,,Vaiala,Kiwi B,6,0,,,,,,,RSSSF,rsssf:samoa2011:468,,
+2010-11-0091,2010/11,Fase única,,17,2011-02-02,,Lupe ole Soaga,Adidas B,6,1,,,,,,,RSSSF,rsssf:samoa2011:467,,a RSSSF põe o Lupe ole Soaga em dois jogos neste dia: data duvidosa
+2010-11-0092,2010/11,Fase única,,17,2011-02-02,,Vaiala,Kiwi B,6,0,,,,,,,RSSSF,rsssf:samoa2011:468,,a RSSSF põe o Vaiala em dois jogos neste dia: data duvidosa
 2010-11-0093,2010/11,Fase única,,17,2011-02-02,,Vaitele-Uta,Leauvaa,1,6,,,,,,,RSSSF,rsssf:samoa2011:469,,
 2010-11-0094,2010/11,Fase única,,17,2011-02-03,,Lotopa,One Way Wind,0,3,,,,,,,RSSSF,rsssf:samoa2011:471,,
-2010-11-0095,2010/11,Fase única,,17,2011-02-03,,Vaimoso,Vaipuna,3,0,,,,,,,RSSSF,rsssf:samoa2011:472,,
+2010-11-0095,2010/11,Fase única,,17,2011-02-03,,Vaimoso,Vaipuna,3,0,,,,,,,RSSSF,rsssf:samoa2011:472,,a RSSSF põe o Vaimoso em dois jogos neste dia: data duvidosa
 2010-11-0096,2010/11,Fase única,,17,2011-02-19,,Fa'atoia United,Moata'a B,3,2,,,,,,,RSSSF,rsssf:samoa2011:474,,
-2010-11-0097,2010/11,Fase única,,18,2011-02-01,,Adidas B,Fa'atoia United,2,3,,,,,,,RSSSF,rsssf:samoa2011:478,,
+2010-11-0097,2010/11,Fase única,,18,2011-02-01,,Adidas B,Fa'atoia United,2,3,,,,,,,RSSSF,rsssf:samoa2011:478,,a RSSSF põe o Fa'atoia United em dois jogos neste dia: data duvidosa
 2010-11-0098,2010/11,Fase única,,18,2011-02-05,,Leauvaa,Vaipuna,0,0,,,,,,,RSSSF,rsssf:samoa2011:480,,
 2010-11-0099,2010/11,Fase única,,18,2011-02-05,,Vaitele-Uta,Lotopa,0,0,,,,,,,RSSSF,rsssf:samoa2011:481,,
 2010-11-0100,2010/11,Fase única,,18,2011-02-05,,Moata'a B,Vaimoso,1,10,,,,,,,RSSSF,rsssf:samoa2011:482,,
 2010-11-0101,2010/11,Fase única,,18,2011-02-05,,One Way Wind,Vaiala,3,0,,,,,,,RSSSF,rsssf:samoa2011:483,,
 2010-11-0102,2010/11,Fase única,,18,2011-03-01,,Kiwi B,Lupe ole Soaga,1,4,,,,,,,RSSSF,rsssf:samoa2011:485,,
-2010-11-0103,2010/11,Fase única,,19,2011-02-07,,Lupe ole Soaga,One Way Wind,5,2,,,,,,,RSSSF,rsssf:samoa2011:489,,
+2010-11-0103,2010/11,Fase única,,19,2011-02-07,,Lupe ole Soaga,One Way Wind,5,2,,,,,,,RSSSF,rsssf:samoa2011:489,,a RSSSF põe o Lupe ole Soaga em dois jogos neste dia: data duvidosa
 2010-11-0104,2010/11,Fase única,,19,2011-02-09,,Vaiala,Vaitele-Uta,6,2,,,,,,,RSSSF,rsssf:samoa2011:491,,
 2010-11-0105,2010/11,Fase única,,19,2011-02-09,,Vaimoso,Adidas B,9,2,,,,,,,RSSSF,rsssf:samoa2011:492,,
 2010-11-0106,2010/11,Fase única,,19,2011-02-09,,Vaipuna,Moata'a B,4,2,,,,,,,RSSSF,rsssf:samoa2011:493,,
 2010-11-0107,2010/11,Fase única,,19,2011-02-10,,Lotopa,Leauvaa,0,3,,,,,,,RSSSF,rsssf:samoa2011:495,,
 2010-11-0108,2010/11,Fase única,,20,2010-12-06,,Lotopa,Vaiala,0,0,,,,,,,RSSSF,rsssf:samoa2011:501,,
-2010-11-0109,2010/11,Fase única,,20,2011-02-01,,One Way Wind,Fa'atoia United,2,2,,,,,,,RSSSF,rsssf:samoa2011:503,,
+2010-11-0109,2010/11,Fase única,,20,2011-02-01,,One Way Wind,Fa'atoia United,2,2,,,,,,,RSSSF,rsssf:samoa2011:503,,a RSSSF põe o Fa'atoia United em dois jogos neste dia: data duvidosa
 2010-11-0110,2010/11,Fase única,,20,2011-02-11,,Adidas B,Vaipuna,1,2,,,,,,,RSSSF,rsssf:samoa2011:505,,
 2010-11-0111,2010/11,Fase única,,20,2011-02-12,,Kiwi B,Vaimoso,0,5,,,,,,,RSSSF,rsssf:samoa2011:507,,
 2010-11-0112,2010/11,Fase única,,20,2011-02-12,,Vaitele-Uta,Lupe ole Soaga,0,8,,,,,,,RSSSF,rsssf:samoa2011:508,,
@@ -162,9 +162,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0116,2010/11,Fase única,,21,2011-02-15,,Vaimoso,One Way Wind,3,1,,,,,,,RSSSF,rsssf:samoa2011:516,,
 2010-11-0117,2010/11,Fase única,,21,2011-02-16,,Leauvaa,Vaiala,2,5,,,,,,,RSSSF,rsssf:samoa2011:518,,
 2010-11-0118,2010/11,Fase única,,21,2011-02-16,,Moata'a B,Adidas B,1,7,,,,,,,RSSSF,rsssf:samoa2011:519,,
-2010-11-0119,2010/11,Fase única,,22,2011-02-02,,Vaiala,Lupe ole Soaga,0,3,,,,,,,RSSSF,rsssf:samoa2011:525,,
-2010-11-0120,2010/11,Fase única,,22,2011-02-03,,Kiwi B,Moata'a B,8,1,,,,,,,RSSSF,rsssf:samoa2011:527,,
-2010-11-0121,2010/11,Fase única,,22,2011-02-03,,Vaitele-Uta,Vaimoso,0,13,,,,,,,RSSSF,rsssf:samoa2011:528,,
+2010-11-0119,2010/11,Fase única,,22,2011-02-02,,Vaiala,Lupe ole Soaga,0,3,,,,,,,RSSSF,rsssf:samoa2011:525,,a RSSSF põe o Vaiala e o Lupe ole Soaga em dois jogos neste dia: data duvidosa
+2010-11-0120,2010/11,Fase única,,22,2011-02-03,,Kiwi B,Moata'a B,8,1,,,,,,,RSSSF,rsssf:samoa2011:527,,a RSSSF põe o Moata'a B em dois jogos neste dia: data duvidosa
+2010-11-0121,2010/11,Fase única,,22,2011-02-03,,Vaitele-Uta,Vaimoso,0,13,,,,,,,RSSSF,rsssf:samoa2011:528,,a RSSSF põe o Vaimoso em dois jogos neste dia: data duvidosa
 2010-11-0122,2010/11,Fase única,,22,2011-02-18,,One Way Wind,Vaipuna,3,0,,,,,,,RSSSF,rsssf:samoa2011:530,,
 2010-11-0123,2010/11,Fase única,,22,2011-02-19,,Adidas B,Leauvaa,3,2,,,,,,,RSSSF,rsssf:samoa2011:532,,
 2018-0001,2018,Fase única,,1,2018-08-03,,YWAM,Kiwi B,3,2,,,,,,,RSSSF,rsssf:samoa2018:361,,

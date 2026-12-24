@@ -737,14 +737,39 @@ def montar(e: E) -> dict:
             "sem_res": sem_res, "difs2": difs2, "compara": compara, "fases": list(dict.fromkeys(fases_com)), "ncl": ncl}
 
 
+def _tah1() -> dict[int, set[str]]:
+    """Clubes da tah-1 por ano de início da temporada (do pacote da tah-1)."""
+    ini = {r["temporada"]: int(r["ano_inicio"]) for r in csv.DictReader(open(RAIZ / "data/coleta/tah-1/pacote/edicoes.csv",
+                                                                               encoding="utf-8"))}
+    out: dict[int, set[str]] = defaultdict(set)
+    for r in csv.DictReader(open(RAIZ / "data/coleta/tah-1/pacote/partidas.csv", encoding="utf-8")):
+        out[ini[r["temporada"]]].update((r["mandante"], r["visitante"]))
+    for r in csv.DictReader(open(RAIZ / "data/coleta/tah-1/pacote/classificacao_final.csv", encoding="utf-8")):
+        out[ini[r["temporada"]]].add(r["clube"])
+    return out
+
+
+_T1 = None
+
+
+def subiu(clube: str, e) -> bool:
+    """O clube que está na tah-1 da temporada seguinte e não na desta (revisão de 23/12/2026, TAH2-001): todo promovido
+    leva a situação "acesso", também o vice (o painel só mostra como "subiu" quem tem a marca)."""
+    global _T1
+    _T1 = _T1 if _T1 is not None else _tah1()
+    # só com as duas temporadas da tah-1 conhecidas (a deste ano e a do ano seguinte; 1964-1966 e 1972 só com o campeão)
+    atual, seguinte = _T1.get(e.ai, set()), _T1.get(e.ai + 1, set())
+    return len(atual) > 2 and len(seguinte) > 2 and clube in seguinte and clube not in atual and not clube.endswith(" B")
+
+
 def situacao(r: dict, d: dict) -> str:
     e = d["e"]
     if r["clube"] == d["campeao"]:
         return "campeao"
+    if r["clube"] in e.promovidos or subiu(r["clube"], e):
+        return "acesso"
     if r["clube"] == d["vice"]:
         return "vice"
-    if r["clube"] in e.promovidos:
-        return "acesso"
     if r["clube"] in e.rebaixados:
         return "rebaixado"
     return ""

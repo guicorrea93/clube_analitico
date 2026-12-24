@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 17 (17 com placar); **gols:** 90; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 16; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 4 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 66d93b53.
+- **No banco:** ainda não; **último commit do pacote:** f6744817.
 - **Observação da competição:** A copa em mata-mata da federação da Samoa Americana (FFAS): 2010, 2012, 2013 e 2014. A de 2010 completa; das outras, só a final.
 
 ## 2. Edições, fontes e regras

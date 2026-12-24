@@ -1662,3 +1662,62 @@ na 1ª fase e o Ultimate NZ Soccer dá folga e 0-2 com o Technical na 2ª (a cop
    - **abertos:** TGAC-002 (o site fora do ar) e FIJC-002 (pede imprensa);
    - **para o agente 1:** TUVC-003.
 8. **Próxima:** a parte 6, as 2ªs divisões (tah-2, ncl-2, van-2, fij-2, asa-2, sam-2 e tga-2).
+
+## Revisão de 23/12, parte 6 de 6: as 2ªs divisões — 24/12/2026
+
+1. **O que foi feito:**
+   - **tah-2:**
+     - **TAH2-001 (alto):** todo promovido tem a situação "acesso", também os vices (18 linhas: os 17 da revisão e o AS
+       PTT de 1971, já da lista de promovidos). A regra fica no código: sobe quem está na tah-1 do ano seguinte e não
+       estava na deste, com as duas temporadas da tah-1 conhecidas;
+     - **TAH2-002:** na tah-1 e na tah-copa, o "AS Pueu" de 2020/21 em diante é o AS Taravao AC renomeado ("AS Taravao AC
+       were renamed AS Pueu", RSSSF tahiti2021; Wikipédias en e fr). O Pueu de 1969-1970 da tah-copa fica à parte.
+   - **ncl-2:**
+     - **NCL2-002:** sai o "AS Wet 2-0 Thio Sport [?]" de 20/10/2007, porque o Thio Sport jogava a 1ª divisão. A nota vai
+       na edição;
+     - **D-173 (NCL2-004):** o "ES Nengone" (PH Maré 2026) fica à parte do CS Nengone da copa;
+     - **D-172 (NCL2-005):** o FC Thuahaïck continua separado do SC Thuahaïck, com a dúvida registrada;
+     - **D-171 (NCL2-001):** foi feita na parte 5.
+   - **van-2:**
+     - **D-174 (VAN2-001):** o Seveners United rebaixado em 2012/13, com a nota;
+     - **VAN2-002:** os 56 jogos de 2011/12 do ogol (edição 33111; `coleta/van-2/baixar_ogol.py`, em
+       `data/coleta/van-2/ogol/`). Conferidos com a tabela da RSSSF: só o Spirit 08 4-0 Teouma Academy difere (a tabela
+       conta 3-0), com a nota;
+     - **VAN2-003:** 2022/23 com o Mauriki (27 pontos) em 7º e o Erakor Golden Star (26) em 8º, com a nota. A tabela
+       publicada fica como a página (`explicacoes.REORDENA`).
+   - **fij-2:**
+     - **FIJ2-006:** os dois "awd" sem motivo na fonte dizem "placar da tabela oficial, motivo não publicado";
+     - **FIJ2-010:** a data aproximada que põe o clube em dois jogos no mesmo dia fica vazia (2023, Nadogo x Taveuni);
+     - **FIJ2-003:** a observação de 2018 conta o triangular de acesso (Fiji Village e FBC).
+   - **asa-2:**
+     - **ASA2-003:** o "Vaitogi United lt Green Bay" de 21/10/2015 é provável W.O. ("wo", com a nota);
+     - **ASA2-004:** uma regra só para a asa-2 e a sam-2. O clube excluído com todos os resultados anulados fica fora da
+       classificação, como o Tafuna Jets de 2015 e os da sam-2 de 2021. O excluído com os jogos valendo fica no fim, com a
+       nota, como o Vaitogi United.
+   - **sam-2:** **SAM2-005**, nota nos 17 jogos de 2010/11 em que a RSSSF põe o mesmo clube em dois jogos no mesmo dia.
+   - **tga-2:** **TGA2-002**, as cidades do Longolongo (Nuku'alofa) e do Fua'amotu.
+2. **Commit:** "Coleta Oceania: revisão de 23/12, parte 6 (2ªs divisões)".
+3. **Teste de carga:** OK nas 9 (tah-1, tah-copa, tah-2, ncl-2, van-2, fij-2, asa-2, sam-2, tga-2).
+4. **Pedidos ao banco e ao painel (agente 1):**
+   - recarregar a **tah-1**, que está no site (o AS Pueu de 2020 em diante passa a ser o AS Taravao AC);
+   - carregar as 2ªs divisões quando entrarem;
+   - calcular o `tem_acesso` por edição. Isso fica com ele (TAH2-001, parte do painel): com a marca em todos os promovidos,
+     a aba "Subiram" já sai certa.
+5. **Decisões:**
+   - Do Guilherme (23/12): D-172, D-173 e D-174, pela recomendação.
+   - Do agente:
+     - a regra do excluído com os resultados anulados, a mesma nas duas ligas;
+     - na van-2 de 2022/23, a classificação pela ordem dos pontos, com a tabela publicada como a página;
+     - o FIJ2-004 fica como a revisão sugeriu: sem mudança.
+6. **Ainda não feito:**
+   - **FIJ2-011:** os artilheiros de 2026. Só tenho a plataforma; a lista da Wikipédia de 2026 não está baixada, e o
+     artilheiro pede duas fontes (D-75).
+   - **VAN2-004:** o 0-1 do ogol no jogo de 2018/19. O ogol põe o jogo em 30/03/2019, e a RSSSF em 09/02/2019: pode ser o
+     outro jogo entre os dois. Fica a vitória sem placar.
+7. **Ids corrigidos (para a revisão reconferir):**
+   - **completos:** TAH2-001, TAH2-002, NCL2-002, NCL2-004, NCL2-005 (como a D-172 manda: separado), VAN2-001, VAN2-002,
+     VAN2-003, FIJ2-003, FIJ2-006, FIJ2-010, ASA2-003, ASA2-004, SAM2-005 e TGA2-002;
+   - **sem mudança, como a revisão sugeriu:** FIJ2-004;
+   - **abertos:** FIJ2-011 e VAN2-004 (o placar do ogol).
+8. **Próxima:** as 6 partes do parecer estão feitas. Falta a revisão reconferir os ids das partes 1 a 6, que estão nos
+   recados acima, e o agente 1 recarregar o banco.

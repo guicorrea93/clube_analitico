@@ -198,7 +198,9 @@ EDICOES = [
        obs="das zonas só os vencedores (Viti Levu: Tavua; Vanua Levu: Seaqaqa) e a final", repescagem="o Tavua subiu"),
     Ed(2018, "Vodafone Senior League 2018", "Nasinu",
        obs="a RSSSF só diz \"Promoted: Nasinu\" (fiji2018, linha 163) e a Wikipédia dá o Nasinu como vencedor de Viti Levu e "
-           "promovido; a final (se houve) não é conhecida", repescagem="o Nasinu subiu"),
+           "promovido; o acesso foi decidido num triangular de ida e volta entre Nasinu, Lami e Savusavu (Fiji Village, 13 e "
+           "21/08/2018: Nasinu 1-0 Savusavu, Nasinu 1-0 Lami; a FBC dá o 1-1 com o Lami em Nausori, que deu o acesso); a ordem do "
+           "Lami e do Savusavu não é conhecida (FIJ2-003)", repescagem="o Nasinu subiu"),
     Ed(2019, "Vodafone Senior League 2019", "Navua",
        trechos=_t("fiji2019", (200, 210, P, "Viti Levu"), (212, 222, P, "Vanua Levu"), (224, 266, QA, "")),
        extras=[("wiki", "sl2019", 0, P, "Viti Levu"), ("plataforma", "2019-vanua-levu", P, "Vanua Levu")],
@@ -253,14 +255,14 @@ CORRIGE_PLAT = {
                                "marca \"Forfeit\"; a tabela da RSSSF e a da plataforma contam 3-0)"},
     "2025-vanua-levu:Match 28": {"esp": "awd", "gm": 0, "gv": 0, "obs": "decidido fora de campo; placar em campo 2-3 (os dois "
                                  "escalaram jogador irregular, diz a plataforma; a tabela da RSSSF e a da plataforma contam 0-0)"},
-    "2025-vanua-levu:Match 30": {"esp": "awd", "gm": 3, "gv": 0, "obs": "decidido fora de campo; placar em campo 1-1 (a tabela "
-                                 "da RSSSF e a da plataforma contam 3-0 para o Seaqaqa; o motivo não aparece)"},
+    "2025-vanua-levu:Match 30": {"esp": "awd", "gm": 3, "gv": 0, "obs": "placar da tabela oficial (3-0 para o Seaqaqa, na tabela "
+                                 "da RSSSF e na da plataforma), motivo não publicado; placar no jogo: 1-1 (FIJ2-006)"},
 }
 # jogos da matriz da Wikipédia: id -> correção (o mesmo critério)
 CORRIGE_WIKI = {
-    "sl2019:TAN-NTA": {"esp": "awd", "gm": 3, "gv": 0, "obs": "decidido fora de campo; placar em campo 0-1 (matriz da "
-                       "Wikipédia; a tabela da RSSSF e a da própria Wikipédia contam 3-0 para o Tailevu Naitasiri; o motivo não "
-                       "aparece)"},
+    "sl2019:TAN-NTA": {"esp": "awd", "gm": 3, "gv": 0, "obs": "placar da tabela oficial (3-0 para o Tailevu Naitasiri, na tabela "
+                       "da RSSSF e na da própria Wikipédia), motivo não publicado; placar no jogo: 0-1 (matriz da Wikipédia; pode "
+                       "ser erro de digitação dela) (FIJ2-006)"},
 }
 # jogos que o leitor comum não lê (sem placar): (página, linha) -> (mandante, visitante, fase, grupo, rodada, data, esp, obs)
 JOGOS_SEM_PLACAR = {
@@ -677,6 +679,17 @@ def main() -> None:
         wv = wiki_venc.get(e.ano)
         if e.ano >= 2014 and wv and e.campeao not in wv:
             avisos.append(f"{e.ano}: campeão {e.campeao} fora dos vencedores das zonas na Wikipédia {sorted(wv)}")
+        # data aproximada que põe um clube em dois jogos no mesmo dia: fica vazia (revisão de 23/12/2026, FIJ2-010)
+        no_dia: dict[tuple, int] = defaultdict(int)
+        for j in jogos:
+            if j.data:
+                no_dia[(j.mandante, j.data)] += 1
+                no_dia[(j.visitante, j.data)] += 1
+        for j in jogos:
+            if j.data and "data aproximada (RSSSF)" in j.obs and (no_dia[(j.mandante, j.data)] > 1 or no_dia[(j.visitante, j.data)] > 1):
+                j.obs = [o for o in j.obs if o != "data aproximada (RSSSF)"] + [
+                    f"data desconhecida (RSSSF: \"{j.data[8:10]}/{j.data[5:7]}?\", o dia de outro jogo do clube)"]
+                j.data = None
         # partidas e gols
         n_gols = n_autor = 0
         for n, j in enumerate(jogos, 1):

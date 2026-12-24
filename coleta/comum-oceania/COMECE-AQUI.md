@@ -357,7 +357,7 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    de 2025 à parte (D-175), "Final Table:" não é a final, nome com número nas tabelas, notas da RSSSF. tuv-1: artilheiro de
    2019 (D-75) e "defaulted". Leitor comum novo: `plataforma_comet.py` (páginas em `data/coleta/<slug>/plataforma/`). Carga
    OK nas quatro. Recado no fim de `docs/coleta/pedidos-oceania.md` ("Revisão de 23/12, parte 4").
-46. **Correções da revisão de 23/12, parte 5 de 6: as copas (ordem do Guilherme, 23/12; feito em 24/12).** D-169 (cok-copa
+46. **Correções da revisão de 23/12, parte 5 de 6: as copas (ordem do Guilherme, 23/12; feito em 24/12).** No GitHub (f6744817). D-169 (cok-copa
    1984 só com o campeão), D-170 (tga-copa 2020: o Nukuhetulu nos pênaltis), D-171 (AS Wet = AS Wetr, da Grande Terre, na
    ncl-copa, ncl-1 e ncl-2; o ES Wetr de Lifou à parte). O CORRIGE da cok-copa, tga-copa e ncl-copa aceita também a chave
    (página, linha) e os campos data, placar e autores. Cook Islands News (2011, 2013, 2016, 2017, 2024), Les Nouvelles
@@ -365,6 +365,16 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    PTT; tuv-copa sem o artilheiro de 2020 (D-75); documentar.py: a ficha das copas. Abertos: TGAC-002 (tongafootball.to
    fora do ar) e FIJC-002 (pede imprensa). Carga OK nas 9. Recado no fim de `docs/coleta/pedidos-oceania.md` ("Revisão de
    23/12, parte 5").
+47. **Correções da revisão de 23/12, parte 6 de 6: as 2ªs divisões (ordem do Guilherme, 23/12; feito em 24/12).** tah-2:
+   "acesso" em todo promovido (`importar.subiu`: está na tah-1 do ano seguinte e não na deste); o AS Pueu de 2020 em diante =
+   AS Taravao AC (tah-1, tah-copa). ncl-2: sai o jogo do Thio Sport de 2007/08; ES Nengone à parte (D-173); Thuahaïck
+   separados (D-172). van-2: Seveners United rebaixado em 2012/13 (D-174); 2011/12 com os 56 jogos do ogol
+   (`baixar_ogol.py`, `data/coleta/van-2/ogol/`); 2022/23 na ordem dos pontos (`explicacoes.REORDENA`). fij-2: texto dos
+   "awd" sem motivo, data aproximada que bate com outro jogo do clube, o triangular de 2018. asa-2: provável W.O. de
+   21/10/2015; o excluído com todos os resultados anulados fica fora da classificação (a regra da sam-2 de 2021). sam-2: nota
+   nos jogos com o clube duas vezes no dia. tga-2: cidades. Abertos: FIJ2-011, VAN2-004 (placar do ogol). Carga OK nas 9.
+   **As 6 partes do parecer de 23/12 estão feitas**: falta a revisão reconferir e o agente 1 recarregar. Recado no fim de
+   `docs/coleta/pedidos-oceania.md` ("Revisão de 23/12, parte 6").
 
 ### Decisões do Guilherme (23/11)
 

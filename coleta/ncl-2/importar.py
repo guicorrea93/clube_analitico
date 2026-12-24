@@ -185,6 +185,9 @@ CONSERTA = {
     ("newcal03", 572): ("[postponed matches, rescheduled Jan 25]", "[Jan 25, postponed matches, rescheduled]"),
     ("newcal2009", 576): ("18  9  2 10 39-39", "18  9  2  7 39-39"),   # 9+2+10 = 21: a conta (pontos e jogos) dá 7 derrotas
     ("newcal2026", 527): ("Horizon Patho 2 ", "Horizon Patho II"),     # nome com número quebra a linha da tabela
+    # NCL2-002 (revisão de 23/12/2026): o Thio Sport jogava a 1ª divisão em 2007/08 (ncl-1); o "AS Wet 2-0 Thio Sport [?]"
+    # não é jogo da PH Sud (a tabela não o tem; amistoso ou copa): sai, com a nota na edição
+    ("newcal08", 758): ("AS Wet              2-0 Thio Sport            [?]", ""),
 }
 # jogos sem rodada conhecida no meio de uma rodada (2007/08, PH Sud: resultados soltos do AS Kunié e do AS Wet)
 SEM_RODADA = {("newcal08", n) for n in range(747, 762)}
@@ -208,7 +211,9 @@ OBS = {
                "Sport (57 pontos; o Stade Koniambo desistiu antes do começo e o JS Tiéta foi rebaixado por W.O.); a PH Nord "
                "não tem tabela final (a última é de 25/03)",
     "2007/08": "PH Nord: campeão Hienghène Sport (sem tabela final; o RS Koumac virou AS Grand Nord); PH Sud: 1º e promovido "
-               "AS Mouli (Mouli Sport), AS Wet rebaixado; a PH Sud só tem o topo da tabela final",
+               "AS Mouli (Mouli Sport), AS Wet rebaixado; a PH Sud só tem o topo da tabela final; fica fora o \"AS Wet 2-0 Thio "
+               "Sport [?]\" de 20/10/2007, que a RSSSF põe entre os jogos da PH Sud com \"?\": o Thio Sport jogava a 1ª "
+               "divisão (NCL2-002)",
     "2008/09": "PH Nord: 1º e promovido RC Poindimié; PH Sud: 1º e promovido Gaïtcha FC (o JS Maré foi excluído por dívidas "
                "e todos os jogos dele anulados); deduções de pontos por falta de treinadores e de times de base",
     "2009": "PH Nord: 1º e promovido JS Baco (US Gélima rebaixado); PH Sud: 1º e promovido AS Kunié (o JS Ny caiu no lugar "

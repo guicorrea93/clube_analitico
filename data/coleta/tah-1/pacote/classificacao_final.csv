@@ -279,7 +279,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2020/21,2,AS Vénus,6,5,1,0,14,1,22,,vice,"RSSSF (tahiti2021, linha 243)",campanha na playoff do título
 2020/21,3,AS Dragon,6,3,0,3,19,16,15,,,"RSSSF (tahiti2021, linha 243)",campanha na playoff do título
 2020/21,4,AS Tefana,6,3,0,3,20,12,15,,,"RSSSF (tahiti2021, linha 243)",campanha na playoff do título
-2020/21,5,AS Pueu,6,2,2,2,17,25,14,,,"RSSSF (tahiti2021, linha 243)",campanha na playoff do título
+2020/21,5,AS Taravao AC,6,2,2,2,17,25,14,,,"RSSSF (tahiti2021, linha 243)",campanha na playoff do título
 2020/21,6,AS Tiare Tahiti,6,0,2,4,10,28,8,,,"RSSSF (tahiti2021, linha 243)",campanha na playoff do título
 2020/21,7,Central Sport,6,0,1,5,7,20,7,,,"RSSSF (tahiti2021, linha 243)",campanha na playoff do título
 2020/21,8,AS Olympic Mahina,10,8,2,0,23,10,36,,,"RSSSF (tahiti2021, linha 325)",campanha na grupo do rebaixamento
@@ -294,7 +294,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2021/22,4,AS Tefana,22,14,5,3,71,27,69,,,"RSSSF (tahiti2022, linha 41)",
 2021/22,5,AS Tamarii Punaruu,22,10,3,9,40,38,54,-1,,"RSSSF (tahiti2022, linha 41)",[P]
 2021/22,6,Central Sport,22,10,2,10,44,50,54,,,"RSSSF (tahiti2022, linha 41)",
-2021/22,7,AS Pueu,22,9,1,12,50,48,50,,,"RSSSF (tahiti2022, linha 41)",
+2021/22,7,AS Taravao AC,22,9,1,12,50,48,50,,,"RSSSF (tahiti2022, linha 41)",
 2021/22,8,AS Tamarii Temanava,22,7,1,14,45,68,42,-2,,"RSSSF (tahiti2022, linha 41)",[P]
 2021/22,9,AS Olympic Mahina,22,6,1,15,31,86,41,,,"RSSSF (tahiti2022, linha 41)",
 2021/22,10,AS Tiare Tahiti,22,6,2,14,29,54,40,-2,,"RSSSF (tahiti2022, linha 41)",Withdrew
@@ -307,7 +307,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2022/23,5,AS Dragon,10,4,1,5,22,30,23,,,"RSSSF (tahiti2023, linha 193)",campanha na playoff do título
 2022/23,6,AS Tamarii Temanava,10,1,0,9,13,36,12,-1,,"RSSSF (tahiti2023, linha 193)",campanha na playoff do título
 2022/23,7,Central Sport,10,10,0,0,40,10,40,,,"RSSSF (tahiti2023, linha 282)",campanha na grupo do rebaixamento
-2022/23,8,AS Pueu,10,5,1,4,24,17,26,,,"RSSSF (tahiti2023, linha 282)",campanha na grupo do rebaixamento
+2022/23,8,AS Taravao AC,10,5,1,4,24,17,26,,,"RSSSF (tahiti2023, linha 282)",campanha na grupo do rebaixamento
 2022/23,9,AS Olympic Mahina,10,4,3,3,19,16,23,-2,,"RSSSF (tahiti2023, linha 282)",campanha na grupo do rebaixamento
 2022/23,10,AS Jeunes Tahitiens,10,2,4,4,13,23,20,,,"RSSSF (tahiti2023, linha 282)",campanha na grupo do rebaixamento; [P]
 2022/23,11,AS Taiarapu,10,2,1,7,18,32,17,,rebaixado,"RSSSF (tahiti2023, linha 282)",campanha na grupo do rebaixamento; [P] Relegation Playoff
@@ -319,7 +319,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2023/24,5,Central Sport,10,2,2,6,15,40,18,,,"RSSSF (tahiti2024, linha 196)",campanha na playoff do título
 2023/24,6,AS Tamarii Punaruu,10,0,1,9,11,32,11,,,"RSSSF (tahiti2024, linha 196)",campanha na playoff do título
 2023/24,7,AS Taiarapu,10,7,2,1,35,15,33,,,"RSSSF (tahiti2024, linha 281)",campanha na grupo do rebaixamento
-2023/24,8,AS Pueu,10,6,1,3,26,14,28,-1,,"RSSSF (tahiti2024, linha 281)",campanha na grupo do rebaixamento
+2023/24,8,AS Taravao AC,10,6,1,3,26,14,28,-1,,"RSSSF (tahiti2024, linha 281)",campanha na grupo do rebaixamento
 2023/24,9,AS Jeunes Tahitiens,10,5,3,2,40,28,28,,rebaixado,"RSSSF (tahiti2024, linha 281)",campanha na grupo do rebaixamento; Relegation Playoff
 2023/24,10,AS Tamarii Temanava,10,5,1,4,33,17,25,-1,rebaixado,"RSSSF (tahiti2024, linha 281)",campanha na grupo do rebaixamento; Relegated
 2023/24,11,AS Papenoo,10,3,0,7,20,40,19,,rebaixado,"RSSSF (tahiti2024, linha 281)",campanha na grupo do rebaixamento; [P] Relegated
@@ -331,7 +331,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2024/25,5,AS Mira,27,11,3,13,62,54,62,-1,,"RSSSF (tahiti2025, linha 39)",[P]
 2024/25,6,Central Sport,27,9,3,15,52,68,57,,,"RSSSF (tahiti2025, linha 39)",
 2024/25,7,AS Tamarii Punaruu,27,8,5,14,46,68,56,,,"RSSSF (tahiti2025, linha 39)",
-2024/25,8,AS Pueu,27,9,2,16,63,77,56,,,"RSSSF (tahiti2025, linha 39)",
+2024/25,8,AS Taravao AC,27,9,2,16,63,77,56,,,"RSSSF (tahiti2025, linha 39)",
 2024/25,9,AS Taiarapu,27,4,0,23,39,101,37,-2,,"RSSSF (tahiti2025, linha 39)",
 2024/25,10,AS Manu-Ura,27,0,1,26,27,201,27,-1,rebaixado,"RSSSF (tahiti2025, linha 39)",[P] Relegated
 2025/26,1,AS Tefana,15,12,1,2,61,15,52,,campeao,"RSSSF (tahiti2026, linha 160)",campanha na playoff do título; Champions
@@ -343,5 +343,5 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2025/26,7,AS Dragon,12,11,1,0,77,10,46,,,"RSSSF (tahiti2026, linha 295)",campanha na grupo do rebaixamento
 2025/26,8,AS Jeunes Tahitiens,12,6,2,4,27,39,32,,,"RSSSF (tahiti2026, linha 295)",campanha na grupo do rebaixamento; [P]
 2025/26,9,Central Sport,12,5,4,3,31,28,31,,,"RSSSF (tahiti2026, linha 295)",campanha na grupo do rebaixamento
-2025/26,10,AS Pueu,12,4,1,7,21,34,25,,,"RSSSF (tahiti2026, linha 295)",campanha na grupo do rebaixamento
+2025/26,10,AS Taravao AC,12,4,1,7,21,34,25,,,"RSSSF (tahiti2026, linha 295)",campanha na grupo do rebaixamento
 2025/26,11,AS Taiarapu,12,0,0,12,14,59,11,-1,,"RSSSF (tahiti2026, linha 295)",campanha na grupo do rebaixamento

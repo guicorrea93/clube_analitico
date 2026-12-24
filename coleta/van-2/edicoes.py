@@ -56,7 +56,8 @@ _ED: list[tuple] = [
     ("2010/11", 2010, 2011, "Premia Divisen 2010/11", [("vanuatu2011", 171, 344, UNICA, "")], "turno e returno",
      "os 5 primeiros foram ao campeonato nacional de 2011", ""),
     ("2011/12", 2011, 2012, "Premia Divisen 2011/12", [("vanuatu2012", 17, 36, UNICA, "")], "turno e returno",
-     "os 5 primeiros foram ao campeonato nacional de 2012", "a RSSSF só tem a tabela final"),
+     "os 5 primeiros foram ao campeonato nacional de 2012; os 56 jogos são do ogol (a RSSSF só tem a tabela final), "
+     "conferidos com ela (VAN2-002)", ""),
     ("2012/13", 2012, 2013, "Premia Divisen 2012/13", [("vanuatu2013", 19, 162, UNICA, "")], "turno e returno",
      "os 3 primeiros foram ao campeonato nacional de 2013 (National Super League); a liga foi toda jogada de "
      "setembro a dezembro de 2012", ""),

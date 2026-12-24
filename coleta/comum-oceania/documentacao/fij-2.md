@@ -189,7 +189,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2015: quatro subzonas (só as tabelas; a Oeste com um jogo a menos), as finais de Viti Levu e de Vanua Levu e a final; o Dreketi foi campeão pelo gol fora de casa (2-2 e 0-0); acesso: o Dreketi subiu
 - 2016: três zonas (só as tabelas) e o triangular de acesso entre os campeões; acesso: o Rakiraki subiu
 - 2017: das zonas só os vencedores (Viti Levu: Tavua; Vanua Levu: Seaqaqa) e a final; acesso: o Tavua subiu
-- 2018: a RSSSF só diz "Promoted: Nasinu" (fiji2018, linha 163) e a Wikipédia dá o Nasinu como vencedor de Viti Levu e promovido; a final (se houve) não é conhecida; acesso: o Nasinu subiu
+- 2018: a RSSSF só diz "Promoted: Nasinu" (fiji2018, linha 163) e a Wikipédia dá o Nasinu como vencedor de Viti Levu e promovido; o acesso foi decidido num triangular de ida e volta entre Nasinu, Lami e Savusavu (Fiji Village, 13 e 21/08/2018: Nasinu 1-0 Savusavu, Nasinu 1-0 Lami; a FBC dá o 1-1 com o Lami em Nausori, que deu o acesso); a ordem do Lami e do Savusavu não é conhecida (FIJ2-003); acesso: o Nasinu subiu
 - 2019: zonas de Viti Levu (jogos da matriz da Wikipédia, sem data) e de Vanua Levu (jogos da plataforma da OFC, com data e estádio) e o quadrangular de acesso entre os dois primeiros de cada zona (RSSSF); acesso: o Navua subiu
 - 2020: jogos das zonas pela plataforma da federação (data, hora e estádio); tabelas e final pela RSSSF; acesso: o Nadroga subiu
 - 2021: não houve final: os times de Vanua Levu abriram mão do mata-mata com o campeão de Viti Levu, e o Tailevu Naitasiri subiu direto; o Nasinu, 2º de Viti Levu, também subiu (a 1ª divisão passou a 10 clubes); Vanua Levu em turno único

@@ -129,6 +129,7 @@ def linhas(pagina: str) -> tuple[str, ...]:
     return tuple(ls)
 
 
+OGOL = {"2011/12": "2011-12.json"}   # temporada -> arquivo de data/coleta/van-2/ogol/ (baixar_ogol.py)
 _TAB_PARCIAL = re.compile(r"halfway|top of table|half-way|after round|\(\w{3} \d", re.I)
 
 
@@ -182,6 +183,12 @@ def ler(e: Edicao) -> tuple[list[J], list[T]]:
                 assert etapa, (e.temporada, j.secao)
             jogos.append(J(pg, ini + j.linha, fase, grupo or j.grupo, j.mandante, j.visitante, j.gm, j.gv, j.rodada if fase == UNICA or fase == TOP4 else None,
                            j.data, j.especial, nota, gt, j.pen_m, j.pen_v, j.prorrogacao, j.gm_of, j.gv_of, etapa=etapa, sem_placar=sem))
+    if e.temporada in OGOL:   # a RSSSF só tem a tabela final: os jogos vêm do ogol (revisão de 23/12/2026, VAN2-002)
+        import json
+        for x in json.loads((Path(__file__).resolve().parent.parent.parent / "data" / "coleta" / "van-2" / "ogol" / OGOL[e.temporada]).read_text(encoding="utf-8")):
+            if x["gols_mandante"] is not None:
+                jogos.append(J("ogol", int(x["id"]), UNICA, "", x["mandante"], x["visitante"], x["gols_mandante"],
+                               x["gols_visitante"], x["rodada"], x["data"]))
     saida = []
     for j in jogos:
         c = CORRIGE.get((j.pagina, j.linha), ...)

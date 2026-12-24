@@ -4,8 +4,8 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 ## 1. O que temos
 
-- **Edições:** 17, de 2009/10 a 2025/26; 1 sem jogos.
-- **Jogos:** 1011 (1002 com placar); **gols:** 3201; **gols com autor:** 107 (3%); **cartões:** 0.
+- **Edições:** 17, de 2009/10 a 2025/26; 0 sem jogos.
+- **Jogos:** 1067 (1058 com placar); **gols:** 3385; **gols com autor:** 107 (3%); **cartões:** 0.
 - **Clubes:** 20; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 17 edições; **tabelas publicadas guardadas para conferência:** 149 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 66d93b53.
@@ -44,8 +44,8 @@ linhas do texto puro (rsssf_oce.texto, a partir de 0).
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
 - **Edições em que todas as tabelas fecham com os jogos:** 15.
-- **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
-- **Edições sem tabela para conferir** (2): 2009/10, 2011/12.
+- **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 2011/12.
+- **Edições sem tabela para conferir** (1): 2009/10.
 - **Edições com menos jogos que o esperado:** 2009/10 (27 de 55).
 
 ## 4. Cobertura de cada campo, por década
@@ -55,7 +55,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 2000s | 1 | 27 | 81% | 0% | 81% | 0% | 100% | 0% | 35% | 0.0 |
-| 2010s | 10 | 543 | 99% | 0% | 97% | 0% | 100% | 0% | 5% | 0.0 |
+| 2010s | 10 | 599 | 99% | 0% | 97% | 0% | 100% | 0% | 4% | 0.0 |
 | 2020s | 6 | 441 | 100% | 0% | 100% | 0% | 100% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
@@ -83,9 +83,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Formato** (fases na ordem, do edicoes.csv):
 
 - 2009/10: jogos incompletos: pontos corridos (turno e returno, 8 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
-- 2010/11: pontos corridos (turno e returno, 8 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
-- 2011/12: só a tabela final (sem jogos): pontos corridos (turno e returno, 8 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
-- 2012/13 a 2014/15: pontos corridos (turno e returno, 8 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
+- 2010/11 a 2014/15: pontos corridos (turno e returno, 8 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota
 - 2016: pontos corridos (turno e returno, 9 clubes) + Top-4 (vaga na Liga dos Campeões da OFC; fora da tabela, não muda o campeão); 3 pontos por vitória, 1 por empate e 0 por derrota
 - 2017 a 2018/19: pontos corridos (turno e returno, 8 clubes) + Top-4 (vaga na Liga dos Campeões da OFC; fora da tabela, não muda o campeão); 3 pontos por vitória, 1 por empate e 0 por derrota
 - 2019/20: pontos corridos (turno e returno, 8 clubes) + Top-4 (vaga no campeonato nacional; fora da tabela, não muda o campeão); 3 pontos por vitória, 1 por empate e 0 por derrota
@@ -110,7 +108,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 2009/10: os 5 primeiros foram ao campeonato nacional de 2010 (National Soccer League); Teouma Academy é a seleção de base do país (provavelmente sub-17), admitida na liga; a RSSSF só tem parte dos jogos (a 1ª rodada e as rodadas 10 a 14)
 - 2010/11: os 5 primeiros foram ao campeonato nacional de 2011
-- 2011/12: os 5 primeiros foram ao campeonato nacional de 2012; a RSSSF só tem a tabela final
+- 2011/12: os 5 primeiros foram ao campeonato nacional de 2012; os 56 jogos são do ogol (a RSSSF só tem a tabela final), conferidos com ela (VAN2-002)
 - 2012/13: os 3 primeiros foram ao campeonato nacional de 2013 (National Super League); a liga foi toda jogada de setembro a dezembro de 2012
 - 2013/14: os 4 primeiros foram ao campeonato nacional de 2014; a 1ª rodada foi jogada em dezembro, depois da 7ª
 - 2014/15: os 4 primeiros foram ao campeonato nacional de 2015; rodadas fora de ordem (ciclone Pam e a Liga dos Campeões da OFC)
@@ -158,7 +156,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | ABM Galaxy | Ifira Black Bird |
 | 2025/26 | ABM Galaxy | Yatel |
 
-**Rebaixados marcados na classificação:** 24 em 14 edições (só onde a tabela publicada marca a queda); quem mais caiu: Seveners United (3), Yatel (3), Shepherds United (3), Mauriki (2), Siaraga Port Vila (2).
+**Rebaixados marcados na classificação:** 25 em 15 edições (só onde a tabela publicada marca a queda); quem mais caiu: Seveners United (4), Yatel (3), Shepherds United (3), Mauriki (2), Siaraga Port Vila (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -176,9 +174,14 @@ Registradas em `coleta/van-2/explicacoes.py`; cada uma também aparece no relat�
 - **vanuatu09 · 287:** «Moved Match [Mar 2]» → «Round 99 [Mar 2]»: jogo remarcado, de rodada desconhecida (o leitor o punha na 13ª)
 - **vanuatu2018 · 149:** «[Mar 2,3?]» → «[Mar 2 or 3]»: dois dias possíveis: os jogos ficam sem data, com "data: 2 ou 3/03" na observação (antes ficavam com 02/03)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 1)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 2)
 
+- **ogol · 1977244:** ({}, 'o ogol dá 4-0; a tabela da RSSSF conta 3-0 (o Spirit 08 com 18 gols pró e o Teouma com 36 contra)')
 - **vanuatu2018 · 154:** ({'gm_of': 0, 'gv_of': 3}, 'W.O. dado ao Shepherds United por 0-3, não 0-1: a decisão de 17/04 deu 0-1 e a de 17/05 mudou para 0-3 (regulamento), o que deu o título ao Tupuji Imere no saldo (nota da página; a tabela final conta o 0-3)')
+
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 1)
+
+- **2011/12:** os jogos são do ogol; a tabela da RSSSF difere em 1 gol no Spirit 08 e no Teouma Academy, do mesmo jogo (Spirit 08 4-0 Teouma Academy, 26/11/2011: a tabela conta 3-0); pontos e V/E/D iguais nos 8 clubes
 
 ### Identidade dos clubes
 
@@ -202,7 +205,7 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 
 ## 8. O que não deu para coletar
 
-- **Edições sem jogos** (1): 2011/12.
+- **Edições sem jogos** (0): nenhuma.
 - **Décadas com menos da metade dos gols com autor:** 2000s, 2010s, 2020s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
@@ -226,17 +229,19 @@ Código em `coleta/van-2/`:
 
 | Arquivo | O que faz |
 |---|---|
+| `baixar_ogol.py` | Baixa do ogol o calendário das edições da Premia Divisen de Port Vila (competição "Liga Vanuatu", 1748) que a RSSSF tem só |
 | `clubes_van2.py` | Identidade dos clubes da liga de Port Vila (van-2): os que já estão na van-1 ficam com o nome de lá (clubes_van.py, carregado |
 | `edicoes.py` | Edições do 2º nível de Vanuatu (van-2): a 1ª divisão da liga de Port Vila (PVFA Lik - Premia Divisen; Super League desde |
 | `explicacoes.py` | Correções e decisões da coleta da liga de Port Vila (van-2), sempre com o motivo. |
 | `importar.py` | Liga de Port Vila (van-2), o 2º nível de Vanuatu: a 1ª divisão da liga de Port Vila (PVFA Lik - Premia Divisen; Super |
 | `ler.py` | Lê os jogos e as tabelas de cada edição da liga de Port Vila (van-2) nas páginas da RSSSF da van-1 (data/coleta/van-1/ |
 
-- Fontes baixadas: `data/coleta/van-2/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-oceania/`.
+- Fontes baixadas: `data/coleta/van-2/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-oceania/`, do ogol em `data/cache/ogol-van-2/`.
 - Pacote: `data/coleta/van-2/pacote/`; relatório: `docs/coleta/van-2.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 
 ```
+python coleta/van-2/baixar_ogol.py
 python coleta/van-2/importar.py
 python coleta/van-2/conferir.py [-v temporada]   # divergências
 python coleta/comum-oceania/testar_carga.py van-2 <scratchpad>

@@ -7,7 +7,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Edições:** 4, de 2012 a 2015; 0 sem jogos.
 - **Jogos:** 102 (96 com placar); **gols:** 448; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 13; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 4 edições; **tabelas publicadas guardadas para conferência:** 25 linhas.
+- **Classificação final:** 4 edições; **tabelas publicadas guardadas para conferência:** 24 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 66d93b53.
 - **Observação da competição:** 2ª divisão da Samoa Americana: a Division 2 da FFAS Senior League, a única que o país teve (2012 a 2015; antes e depois, uma liga só). 4 edições, pela RSSSF; 2012 e 2013 completas, com o playoff de acesso de 2013 contra o 7º da Divisão 1; 2014 e 2015 com parte dos jogos.
 
@@ -101,7 +101,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2012: Divisão 2 da FFAS Senior League, 8 clubes, turno e returno; o 1º (FC SKBC) e o 2º (Taputimu Youth) foram ao playoff de acesso com o 7º e o 8º da Divisão 1 (Pago Youth B e Kiwi Soccers): os jogos não são conhecidos, mas o FC SKBC e o Taputimu Youth estão na Divisão 1 de 2013 (RSSSF; a Wikipédia, "2012 FFAS Senior League", só confirma o formato)
 - 2013: Divisão 2 da FFAS Senior League, 6 clubes, turno único; o PanSa subiu direto; o Vaiala Tongan (2º) ganhou o playoff de acesso do Black Roses (7º da Divisão 1), 3-1, e subiu (a data, "Dec 14?", é aproximada)
 - 2014: Divisão 2 da FFAS Senior League, 6 clubes, turno e returno; o Ilaoa & To'omata subiu; faltam as rodadas 7 a 9 ("Rounds 7-9 not available"); a tabela final só com os números dos 3 primeiros
-- 2015: Divisão 2 da FFAS Senior League, 5 clubes (o Pago Youth e o Tafuna Jets voltaram depois de ficar fora em 2014); Tafuna Jets e Vaitogi United excluídos depois de 2 W.O. (os jogos do Tafuna Jets foram anulados); em 2016 as duas divisões viraram uma liga só (FFAS National League), com os clubes da Divisão 2 marcados [P] pela RSSSF; a RSSSF só tem as rodadas 1 a 4 e um jogo de 07/11; a classificação final só com os pontos dos 2 primeiros
+- 2015: Divisão 2 da FFAS Senior League, 5 clubes (o Pago Youth e o Tafuna Jets voltaram depois de ficar fora em 2014); Tafuna Jets e Vaitogi United excluídos depois de 2 W.O. (os jogos do Tafuna Jets foram anulados, e ele fica fora da classificação; o Vaitogi, com os jogos valendo, fica no fim); em 2016 as duas divisões viraram uma liga só (FFAS National League), com os clubes da Divisão 2 marcados [P] pela RSSSF; a RSSSF só tem as rodadas 1 a 4 e um jogo de 07/11; a classificação final só com os pontos dos 2 primeiros
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 

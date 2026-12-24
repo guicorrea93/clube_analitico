@@ -72,7 +72,9 @@ FINAL_MANUAL = {
                                   ("Vaitogi United", 10, 5, 2, 3, 17), ("Black Roses",), ("Green Bay (Faga'alu)",),
                                   ("Vaiala Tongan B",)]),
     2015: (("amsamoa2015", 142), [("Pago Youth", None, None, None, None, 12), ("Black Roses", None, None, None, None, 10),
-                                  ("Green Bay (Faga'alu)",), ("Vaitogi United",), ("Tafuna Jets",)]),
+                                  ("Green Bay (Faga'alu)",), ("Vaitogi United",)]),
+    # o Tafuna Jets, excluído com todos os jogos anulados, fica fora (só na observação), como os excluídos da sam-2 de 2021
+    # (revisão de 23/12/2026, ASA2-004: uma regra só para os dois pacotes)
 }
 # tabelas do meio da temporada: conferidas com os jogos de cima, fora das tabelas publicadas
 TABELAS_MEIO = {("amsamoa2014", 127): "depois da 6ª rodada", ("amsamoa2015", 129): "depois da 4ª rodada"}
@@ -83,6 +85,8 @@ CORRIGE: dict[tuple[str, int], tuple[dict, str]] = {
     ("amsamoa2015", 109): ({"especial": "anulado"}, "jogo do Tafuna Jets, anulado com a exclusão dele (a tabela da página "
                                                       "não o conta: o Green Bay tem 2 jogos, 0-0 em gols)"),
     ("amsamoa2015", 138): ({"rodada": None}, "jogo de 07/11, depois da tabela da 4ª rodada: a RSSSF não dá a rodada"),
+    ("amsamoa2015", 117): ({"especial": "wo_v"}, "provável W.O.: a RSSSF dá só o vencedor (\"lt\"), e o Vaitogi United foi "
+                                                 "excluído depois de dois W.O. (ASA2-003)"),
 }
 NOTA_NP = {("amsamoa2015", 115): "não jogado: W.O. do Tafuna Jets (\"Tafuna Jets forfeited\"), anulado com a exclusão dele",
            ("amsamoa2015", 122): "não jogado: W.O. dos dois (\"both teams forfeited the match\"), anulado com a exclusão do "
@@ -107,7 +111,8 @@ OBS = {
           "playoff de acesso do Black Roses (7º da Divisão 1), 3-1, e subiu (a data, \"Dec 14?\", é aproximada)",
     2014: "Divisão 2 da FFAS Senior League, 6 clubes, turno e returno; o Ilaoa & To'omata subiu",
     2015: "Divisão 2 da FFAS Senior League, 5 clubes (o Pago Youth e o Tafuna Jets voltaram depois de ficar fora em 2014); "
-          "Tafuna Jets e Vaitogi United excluídos depois de 2 W.O. (os jogos do Tafuna Jets foram anulados); em 2016 as "
+          "Tafuna Jets e Vaitogi United excluídos depois de 2 W.O. (os jogos do Tafuna Jets foram anulados, e ele fica fora da "
+          "classificação; o Vaitogi, com os jogos valendo, fica no fim); em 2016 as "
           "duas divisões viraram uma liga só (FFAS National League), com os clubes da Divisão 2 marcados [P] pela RSSSF",
 }
 INCOMPLETA = {2014: "faltam as rodadas 7 a 9 (\"Rounds 7-9 not available\"); a tabela final só com os números dos 3 primeiros",
@@ -159,9 +164,10 @@ def placar(j) -> tuple:
     gm, gv, esp = j.gm, j.gv, ""
     if j.especial in rsssf_oce.COM_VENCEDOR:
         venc = j.mandante_ex if j.especial[-1] == "m" else j.visitante_ex
-        obs.append(f"vitória do {venc} sem placar conhecido (a RSSSF diz só quem venceu)")
-        gm = gv = None
         esp = j.especial if j.especial in rsssf_oce.VITORIA else "wo"
+        obs.append(f"vitória do {venc} sem placar conhecido (a RSSSF diz só quem venceu)" if esp != "wo" else
+                   f"W.O. a favor do {venc}" + (f"; {j.correcao}" if j.correcao else ""))
+        gm = gv = None
     elif j.especial == "anulado":
         obs.append(f"jogo anulado (placar em campo {j.gm}-{j.gv}) com a exclusão do Tafuna Jets; não vale na tabela")
         gm = gv = None

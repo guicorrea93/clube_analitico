@@ -79,7 +79,8 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"^phenix$", "AS Phénix", 1900, 2100),
     (r"^pirae$", "AS Pirae", 1900, 2100),
     (r"^ptt$", "AS PTT", 1900, 2100),
-    (r"^pueu$", "AS Pueu", 1900, 2100),
+    (r"^(as )?pueu$", "AS Taravao AC", 2020, 2100),   # "AS Taravao AC were renamed AS Pueu" (RSSSF tahiti2021; TAH2-002)
+    (r"^pueu$", "AS Pueu", 1900, 2019),
     (r"^racing$", "AS Racing", 1900, 2100),
     (r"^roniu$", "AS Roniu", 1900, 2100),
     (r"^taiarapu( fc)?$", "AS Taiarapu", 1900, 2100),

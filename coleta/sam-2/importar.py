@@ -231,6 +231,16 @@ def ler_jogos(temp: str, ed: dict) -> tuple[list[dict], list[str]]:
         if "abandoned at" in j.nota:
             x["obs"].append("abandonado com 2-3 por uma contusão grave; o resultado ficou (\"result stood\")")
         jogos.append(x)
+    # clube em dois jogos no mesmo dia: a data é a da página, rodada a rodada; fica com a nota (revisão de 23/12/2026, SAM2-005)
+    no_dia: dict[tuple, int] = defaultdict(int)
+    for x in jogos:
+        if x["data"]:
+            no_dia[(x["m"], x["data"])] += 1
+            no_dia[(x["v"], x["data"])] += 1
+    for x in jogos:
+        dois = [c for c in (x["m"], x["v"]) if x["data"] and no_dia[(c, x["data"])] > 1]
+        if dois:
+            x["obs"].append(f"a RSSSF põe o {' e o '.join(dois)} em dois jogos neste dia: data duvidosa")
     return jogos, sem
 
 

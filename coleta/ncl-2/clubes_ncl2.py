@@ -16,7 +16,8 @@ Ordem: ANTES (regras que vêm antes da copa, por grafia e ano), depois a copa, d
 - "Sporting Ponérihouen" (2002) = SC Ponérihouen; "Olympique Nea" (2017) = Olympique Nouméa; "AS Tonnerre Tchami" (2017)
   = Tonnerre de Tchamba; "Trio Sport Kejëny" = Trio Kedeigne; "ASS Etoile de Banoutr" = Étoile de Banoutr; "UJ Wedrumel"
   = USJ Wédrumel; "SJB Hnathalo" = Saint Jean-Baptiste Nathalo; "Inter Bounaca" = Inter Bounatcha; "ES Nengone" (Maré
-  2026) = "CS Nengone" da copa (o mesmo clube de Maré; a copa de 2023-2026 escreve CS); "Central" (Maré 2026) e "Central
+  2026) à parte do "CS Nengone" da copa (D-173, 23/12/2026: nenhuma fonte liga os dois; "ES" costuma ser "Entente Sportive");
+  o "FC Thuahaïck" fica à parte do "SC Thuahaïck" (D-172); "Central" (Maré 2026) e "Central
   Sport" (Maré 2022) = "Central Sport de la Roche" (o nome completo, que a RSSSF dá em 2016; "Central Sport" já é um
   clube do Taiti no banco); "USPC" = US Pénélo-Cuaden; "ASC Emo" = AS Emo Bélep; "FC Mahamate" (2017) = AS Mahamaté
   (2004/05); "FC Bourail" separado do "AC Bourail" e do "CS Bourail" (3º nível);
@@ -49,7 +50,7 @@ S, N, IL = "Sud", "Nord", "Îles Loyauté"
 EXTRA: dict[str, tuple[str, str]] = {
     "AS Diahot-Bondé": ("Ouégoa", N), "AS Mahamaté": ("", N), "AS Méhoué": ("Kouaoua", N), "AS Paouta": ("", N),
     "FC Méa": ("Kouaoua", N), "ESN": ("Nouméa", S), "UF Païta": ("Païta", S),
-    "SC Gohapin": ("Poya", N), "ASL Nickel Népoui": ("Poya", N), "Ravel'sport": ("Nouméa", S), "FC Thuahaïck": ("", S),
+    "ES Nengone": ("Maré", IL), "SC Gohapin": ("Poya", N), "ASL Nickel Népoui": ("Poya", N), "Ravel'sport": ("Nouméa", S), "FC Thuahaïck": ("", S),
     "Kanala Sports": ("Canala", N), "Iaai Nord": ("", S), "Entente Nord Kwengnii": ("", S), "AS Xaracuu": ("", S),
     "JS Kongouma": ("", N), "AS Pwaola": ("", N), "SC Iaai Dumbéa": ("Dumbéa", S), "RC Ouitchambo": ("", S),
     "FC Lito": ("Lifou", IL), "JS Xépénéhé": ("Lifou", IL), "Frégate Nakéty": ("Canala", N), "JS Diahot": ("Ouégoa", N),
@@ -74,7 +75,8 @@ ANTES: list[tuple[str, str, int, int]] = [
     (r"^(uj|usj) wedrumel$", "USJ Wédrumel", 1900, 2100),
     (r"^sjb h?nathalo$", "Saint Jean-Baptiste Nathalo", 1900, 2100),
     (r"^inter boun?a(tc|c)ha?$|^inter bunaca$", "Inter Bounatcha", 1900, 2100),
-    (r"^(es|cs) nengone$", "CS Nengone", 1900, 2100),
+    (r"^cs nengone$", "CS Nengone", 1900, 2100),
+    (r"^es nengone$", "ES Nengone", 1900, 2100),   # D-173: o "ES Nengone" da PH Maré (2026) à parte do CS Nengone da copa
     (r"^central( sport)?( de la roche)?$", "Central Sport de la Roche", 1900, 2100),
     (r"^uspc$", "US Pénélo-Cuaden", 1900, 2100),
     (r"^asc emo$", "AS Emo Bélep", 1900, 2100),

@@ -212,7 +212,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0056,2019,Primeira fase,Viti Levu,,,,Tailevu Naitasiri,Lami,0,2,,,,,,,Wikipédia,wiki:sl2019:TAN-LAM,,matriz de resultados da Wikipédia (sem data)
 2019-0057,2019,Primeira fase,Viti Levu,,,,Tailevu Naitasiri,Nadroga,2,2,,,,,,,Wikipédia,wiki:sl2019:TAN-NAD,,matriz de resultados da Wikipédia (sem data)
 2019-0058,2019,Primeira fase,Viti Levu,,,,Tailevu Naitasiri,Navua,2,7,,,,,,,Wikipédia,wiki:sl2019:TAN-NAV,,matriz de resultados da Wikipédia (sem data)
-2019-0059,2019,Primeira fase,Viti Levu,,,,Tailevu Naitasiri,Tailevu North,3,0,,,awd,,,,Wikipédia,wiki:sl2019:TAN-NTA,,matriz de resultados da Wikipédia (sem data); decidido fora de campo; placar em campo 0-1 (matriz da Wikipédia; a tabela da RSSSF e a da própria Wikipédia contam 3-0 para o Tailevu Naitasiri; o motivo não aparece)
+2019-0059,2019,Primeira fase,Viti Levu,,,,Tailevu Naitasiri,Tailevu North,3,0,,,awd,,,,Wikipédia,wiki:sl2019:TAN-NTA,,"matriz de resultados da Wikipédia (sem data); placar da tabela oficial (3-0 para o Tailevu Naitasiri, na tabela da RSSSF e na da própria Wikipédia), motivo não publicado; placar no jogo: 0-1 (matriz da Wikipédia; pode ser erro de digitação dela) (FIJ2-006)"
 2019-0060,2019,Primeira fase,Viti Levu,,,,Tailevu Naitasiri,Rakiraki,6,3,,,,,,,Wikipédia,wiki:sl2019:TAN-RAK,,matriz de resultados da Wikipédia (sem data)
 2019-0061,2019,Quadrangular de acesso,,1,2019-08-18,,Dreketi,Savusavu,1,1,,,,,,,RSSSF,rsssf:fiji2019:235,,
 2019-0062,2019,Quadrangular de acesso,,1,2019-08-18,,Navua,Lami,1,0,,,,,,,RSSSF,rsssf:fiji2019:236,,
@@ -337,7 +337,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0010,2023,Primeira fase,Vanua Levu,4,2023-06-18,,Bua,Nadogo,3,0,,,,,,,RSSSF,rsssf:fiji2023:352,,
 2023-0011,2023,Primeira fase,Vanua Levu,4,2023-06-24,,Dreketi,Taveuni,0,0,,,,,,,RSSSF,rsssf:fiji2023:354,,
 2023-0012,2023,Primeira fase,Vanua Levu,4,2023-06-24,,Seaqaqa,Savusavu,1,1,,,,,,,RSSSF,rsssf:fiji2023:355,,
-2023-0013,2023,Primeira fase,Vanua Levu,5,2023-06-24,,Nadogo,Taveuni,1,0,,,,,,,RSSSF,rsssf:fiji2023:359,,data aproximada (RSSSF)
+2023-0013,2023,Primeira fase,Vanua Levu,5,,,Nadogo,Taveuni,1,0,,,,,,,RSSSF,rsssf:fiji2023:359,,"data desconhecida (RSSSF: ""24/06?"", o dia de outro jogo do clube)"
 2023-0014,2023,Primeira fase,Vanua Levu,5,2023-07-01,,Seaqaqa,Dreketi,1,1,,,,,,,RSSSF,rsssf:fiji2023:361,,
 2023-0015,2023,Primeira fase,Vanua Levu,5,2023-07-02,,Bua,Savusavu,2,3,,,,,,,RSSSF,rsssf:fiji2023:363,,
 2023-0016,2023,Primeira fase,Vanua Levu,6,2023-07-15,,Nadogo,Dreketi,2,0,,,,,,,RSSSF,rsssf:fiji2023:367,,
@@ -454,7 +454,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0027,2025,Primeira fase,Vanua Levu,9,2025-07-26,15:10,Seaqaqa,Bua,0,2,,,,Labasa College Ground,,,Federação de Fiji (plataforma de resultados),plataforma:2025-vanua-levu:Match 27,,
 2025-0028,2025,Primeira fase,Vanua Levu,10,2025-07-27,15:30,Nadogo,Dreketi,0,0,,,awd,Bocalevu Primary School,,,Federação de Fiji (plataforma de resultados),plataforma:2025-vanua-levu:Match 28,,"plataforma: ""Dreketi FC had filled in a ineligible player #16 Mataqia Nadogo fielded an unregistered player""; decidido fora de campo; placar em campo 2-3 (os dois escalaram jogador irregular, diz a plataforma; a tabela da RSSSF e a da plataforma contam 0-0)"
 2025-0029,2025,Primeira fase,Vanua Levu,10,2025-07-27,11:20,Savusavu,Bua,0,1,,,,Bocalevu Primary School,,,Federação de Fiji (plataforma de resultados),plataforma:2025-vanua-levu:Match 29,,
-2025-0030,2025,Primeira fase,Vanua Levu,10,2025-07-27,14:30,Seaqaqa,Taveuni,3,0,,,awd,Bocalevu Primary School,,,Federação de Fiji (plataforma de resultados),plataforma:2025-vanua-levu:Match 30,,decidido fora de campo; placar em campo 1-1 (a tabela da RSSSF e a da plataforma contam 3-0 para o Seaqaqa; o motivo não aparece)
+2025-0030,2025,Primeira fase,Vanua Levu,10,2025-07-27,14:30,Seaqaqa,Taveuni,3,0,,,awd,Bocalevu Primary School,,,Federação de Fiji (plataforma de resultados),plataforma:2025-vanua-levu:Match 30,,"placar da tabela oficial (3-0 para o Seaqaqa, na tabela da RSSSF e na da plataforma), motivo não publicado; placar no jogo: 1-1 (FIJ2-006)"
 2025-0031,2025,Primeira fase,Viti Levu,1,2025-03-16,13:00,Tailevu North,Tailevu Naitasiri,1,0,,,,"Fiji FA Academy, Suva",,,Federação de Fiji (plataforma de resultados),plataforma:2025-viti-levu:Match 1,,
 2025-0032,2025,Primeira fase,Viti Levu,1,2025-03-16,15:00,Lami,Rakiraki,1,0,,,,"Fiji FA Academy, Suva",,,Federação de Fiji (plataforma de resultados),plataforma:2025-viti-levu:Match 2,,
 2025-0033,2025,Primeira fase,Viti Levu,2,2025-03-23,15:05,Tailevu Naitasiri,Rakiraki,8,2,,,,"Fiji FA Academy, Suva",,,Federação de Fiji (plataforma de resultados),plataforma:2025-viti-levu:Match 3,,

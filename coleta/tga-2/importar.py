@@ -127,7 +127,8 @@ NOVOS: dict[str, str] = {
     "Houmakelikao Steelers": "Houmakelikao", "Houmakelikao Zion": "Houmakelikao", "Havelu": "", "Hihifo Young Stars": "",
     "Manuka B": "", "Longoteme B": "Longoteme", "Lavengatonga B": "Lavengatonga",
 }
-DA_COPA: dict[str, str] = {"Lapaha": "", "Longolongo": "", "Halatahi": "", "Fua'amotu": "", "Ha'amoko United B": ""}   # tga-copa
+# tga-copa; Longolongo e Fua'amotu pela tabela de participantes da RSSSF tonga2019 (revisão de 23/12/2026, TGA2-002)
+DA_COPA: dict[str, str] = {"Lapaha": "", "Longolongo": "Nuku'alofa", "Halatahi": "", "Fua'amotu": "Fua'amotu", "Ha'amoko United B": ""}
 NOME_CHAVE = {
     "navutoka punjas": "Navutoka", "warlord": "Ngele'ia", "warlords": "Ngele'ia",
     "houmakelikao steeler": "Houmakelikao Steelers", "houmakelikao steelers": "Houmakelikao Steelers",

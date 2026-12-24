@@ -27,6 +27,8 @@ NOTAS: dict[tuple[str, int], str] = {
 }
 
 CORRIGE: dict[tuple, tuple[dict, str] | None] = {
+    # VAN2-002: o único jogo de 2011/12 do ogol que não fecha com a tabela da RSSSF (Spirit 08 19-20 x 18-20, Teouma 13-37 x 13-36)
+    ("ogol", 1977244): ({}, "o ogol dá 4-0; a tabela da RSSSF conta 3-0 (o Spirit 08 com 18 gols pró e o Teouma com 36 contra)"),
     ("vanuatu2018", 154): ({"gm_of": 0, "gv_of": 3}, "W.O. dado ao Shepherds United por 0-3, não 0-1: a decisão de 17/04 deu 0-1 e a "
                                                     "de 17/05 mudou para 0-3 (regulamento), o que deu o título ao Tupuji Imere no saldo "
                                                     "(nota da página; a tabela final conta o 0-3)"),
@@ -39,6 +41,9 @@ REBAIXADOS: dict[str, dict[str, str]] = {
                 for c in ("Seveners United", "Westtan Broncos")},
     "2010/11": {"Yatel": "\"Relegated: Yatel FC\" (nota da RSSSF)"},
     "2011/12": {"Teouma Academy": "\"Relegated: Teouma Academy\" (nota da RSSSF)"},
+    # D-174 (23/12/2026, pela recomendação): o Seveners United jogou a 2ª divisão de Port Vila em 2013/14
+    "2012/13": {"Seveners United": "jogou a 2ª divisão de Port Vila em 2013/14 (RSSSF vanuatu2014: \"PVFA Lik - Fes Divisen\"); "
+                                   "a página de 2012/13 não diz como caiu (talvez na repescagem, como em 2009/10)"},
     "2013/14": {"Yatel": "\"Yatel relegated\" (nota da RSSSF)"},
     "2017/18": {"Siaraga Port Vila": "perdeu a repescagem com o Yatel, da 2ª divisão (0-1 e 2-2, fora daqui; nota da RSSSF)"},
     "2018/19": {"Shepherds United": "caiu, provavelmente na repescagem (\"presumably after playoff against Shepherds, who were "
@@ -54,4 +59,14 @@ TRADUZ: list[tuple[str, str]] = [
     (r"^award of 3-0 revoked$", "o W.O. de 3-0 foi revogado: vale o placar de campo (RSSSF)"),
 ]
 
-EXPLICACOES: dict[str, str] = {}
+# classificação fora da ordem da tabela publicada (a tabela fica como a página): temporada -> (ordem certa, motivo)
+REORDENA: dict[str, tuple[list[str], str]] = {
+    "2022/23": (["Mauriki", "Erakor Golden Star"],
+                "a RSSSF lista o Erakor Golden Star (26 pontos) à frente do Mauriki (27), sem punição; os jogos fecham com os "
+                "pontos (revisão de 23/12/2026, VAN2-003)"),
+}
+
+EXPLICACOES: dict[str, str] = {
+    "2011/12": "os jogos são do ogol; a tabela da RSSSF difere em 1 gol no Spirit 08 e no Teouma Academy, do mesmo jogo (Spirit 08 "
+               "4-0 Teouma Academy, 26/11/2011: a tabela conta 3-0); pontos e V/E/D iguais nos 8 clubes",
+}

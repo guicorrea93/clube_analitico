@@ -97,7 +97,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0003,2015,Fase única,,2,2015-09-26,,Green Bay,Tafuna Jets,,,,,n/p,,,,RSSSF,rsssf:amsamoa2015:109,,jogo anulado (placar em campo 3-2) com a exclusão do Tafuna Jets; não vale na tabela
 2015-0004,2015,Fase única,,2,2015-09-26,,Pago Youth,Black Roses,4,3,,,,,,,RSSSF,rsssf:amsamoa2015:110,,
 2015-0005,2015,Fase única,,3,2015-10-03,,Tafuna Jets,Pago Youth,,,,,n/p,,,,RSSSF,rsssf:amsamoa2015:115,,"não jogado: W.O. do Tafuna Jets (""Tafuna Jets forfeited""), anulado com a exclusão dele"
-2015-0006,2015,Fase única,,3,2015-10-21,,Vaitogi United,Green Bay,,,,,vit_v,,,,RSSSF,rsssf:amsamoa2015:117,,vitória do Green Bay sem placar conhecido (a RSSSF diz só quem venceu)
+2015-0006,2015,Fase única,,3,2015-10-21,,Vaitogi United,Green Bay,,,,,wo,,,,RSSSF,rsssf:amsamoa2015:117,,"W.O. a favor do Green Bay; provável W.O.: a RSSSF dá só o vencedor (""lt""), e o Vaitogi United foi excluído depois de dois W.O. (ASA2-003)"
 2015-0007,2015,Fase única,,4,2015-10-24,,Green Bay,Black Roses,0,0,,,,,,,RSSSF,rsssf:amsamoa2015:121,,
 2015-0008,2015,Fase única,,4,2015-10-24,,Tafuna Jets,Vaitogi United,,,,,n/p,,,,RSSSF,rsssf:amsamoa2015:122,,"não jogado: W.O. dos dois (""both teams forfeited the match""), anulado com a exclusão do Tafuna Jets"
 2015-0009,2015,Fase única,,,2015-11-07,,Black Roses,Pago Youth,,,,,vit_m,,,,RSSSF,rsssf:amsamoa2015:138,,vitória do Black Roses sem placar conhecido (a RSSSF diz só quem venceu)

@@ -4,8 +4,8 @@ Gerado por `python coleta/ncl-2/importar.py`. Pacote em `data/coleta/ncl-2/pacot
 
 ## Resumo
 
-- 21 edições, 1288 jogos, 6499 gols, 107 clubes na PH (107 no pacote, com os da Super Ligue que só jogam a barragem; 28 que não estão na ncl-copa nem na ncl-1).
-- Parte 1 (2002-2010): 10 edições, 1162 jogos, 5886 gols, 57 clubes.
+- 21 edições, 1287 jogos, 6497 gols, 107 clubes na PH (107 no pacote, com os da Super Ligue que só jogam a barragem; 29 que não estão na ncl-copa nem na ncl-1).
+- Parte 1 (2002-2010): 10 edições, 1161 jogos, 5884 gols, 57 clubes.
 - Parte 2 (2013-2026): 11 edições, 126 jogos, 613 gols, 74 clubes.
 - Sem campeão em todas (D-31): o 1º de cada grupo está na tabela do grupo e na observação.
 - Escopo aprovado pelo Guilherme em 23/12/2026 (docstring de `coleta/ncl-2/importar.py`).
@@ -24,7 +24,7 @@ Gerado por `python coleta/ncl-2/importar.py`. Pacote em `data/coleta/ncl-2/pacot
 | 2004/05 | 129 | 695 | 17 | PH Sud: Thio Sport; PH Nord: Hienghène Sport | Promotion d'Honneur em 2 grupos (PH Nord 7, PH Sud 10 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota |
 | 2005/06 | 117 | 503 | 18 | PH Sud: AS Lössi; PH Nord: AS Témala-Ouélisse | jogos incompletos: Promotion d'Honneur em 2 grupos (PH Nord 8, PH Sud 10 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota |
 | 2006/07 | 130 | 687 | 19 | PH Sud: Gaïtcha FC; PH Nord: Hienghène Sport | jogos incompletos: Promotion d'Honneur em 2 grupos (PH Nord 9, PH Sud 10 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota |
-| 2007/08 | 121 | 738 | 21 | PH Nord: Hienghène Sport; PH Sud: AS Mouli | jogos incompletos: Promotion d'Honneur em 2 grupos (PH Nord 10, PH Sud 11 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota |
+| 2007/08 | 120 | 736 | 20 | PH Nord: Hienghène Sport; PH Sud: AS Mouli | jogos incompletos: Promotion d'Honneur em 2 grupos (PH Nord 10, PH Sud 10 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota |
 | 2008/09 | 188 | 1033 | 21 | PH Nord: RC Poindimié; PH Sud: Gaïtcha FC | Promotion d'Honneur em 2 grupos (PH Nord 11, PH Sud 10 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota |
 | 2009 | 146 | 737 | 18 | PH Nord: JS Baco; PH Sud: AS Kunié | Promotion d'Honneur em 2 grupos (PH Nord 8, PH Sud 10 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota |
 | 2010 | 41 | 176 | 18 | - | jogos incompletos: Promotion d'Honneur em 2 grupos (PH Nord 8, PH Sud 10 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota |
@@ -48,7 +48,7 @@ Gerado por `python coleta/ncl-2/importar.py`. Pacote em `data/coleta/ncl-2/pacot
 - **2004/05**: PH Sud: 1º Thio Sport; PH Nord: 1º Hienghène Sport, mas nem ele nem o JS Tiéta (2º) cumpriam as condições para a Division d'Honneur, e o Stade Koniambo (3º) foi convidado a subir; a tabela da PH Nord não tem os gols da 5ª rodada.
 - **2005/06**: PH Sud: 1º e promovido AS Lössi (o AS Auteuil foi excluído depois de 3 faltas e os jogos dele do 2º turno foram anulados); PH Nord: 1º e promovido AS Témala-Ouélisse (o AS Paouta foi excluído); só o topo das tabelas finais.
 - **2006/07**: PH Sud: 1º e promovido Gaïtcha FC (Tiga Sport e Olympique rebaixados); PH Nord: campeão e promovido Hienghène Sport (57 pontos; o Stade Koniambo desistiu antes do começo e o JS Tiéta foi rebaixado por W.O.); a PH Nord não tem tabela final (a última é de 25/03).
-- **2007/08**: PH Nord: campeão Hienghène Sport (sem tabela final; o RS Koumac virou AS Grand Nord); PH Sud: 1º e promovido AS Mouli (Mouli Sport), AS Wet rebaixado; a PH Sud só tem o topo da tabela final.
+- **2007/08**: PH Nord: campeão Hienghène Sport (sem tabela final; o RS Koumac virou AS Grand Nord); PH Sud: 1º e promovido AS Mouli (Mouli Sport), AS Wet rebaixado; a PH Sud só tem o topo da tabela final; fica fora o "AS Wet 2-0 Thio Sport [?]" de 20/10/2007, que a RSSSF põe entre os jogos da PH Sud com "?": o Thio Sport jogava a 1ª divisão (NCL2-002).
 - **2008/09**: PH Nord: 1º e promovido RC Poindimié; PH Sud: 1º e promovido Gaïtcha FC (o JS Maré foi excluído por dívidas e todos os jogos dele anulados); deduções de pontos por falta de treinadores e de times de base.
 - **2009**: PH Nord: 1º e promovido JS Baco (US Gélima rebaixado); PH Sud: 1º e promovido AS Kunié (o JS Ny caiu no lugar do FC Thuahaïck); deduções por falta de árbitros e de times de base.
 - **2010**: só as primeiras rodadas (PH Nord até a 3ª, PH Sud até a 6ª); sem o 1º de cada grupo; o FC Thuahaïck foi excluído da PH Sud e os jogos dele anulados; em 2010 os campeões das PH jogavam um "play-in" com os dois últimos da Super Ligue (Wikipédia em francês), sem fonte dos jogos.
@@ -88,7 +88,7 @@ Quase todas as edições têm parte dos jogos ("-", "ppd" e rodadas sem resultad
 
 ## Clubes novos (não estão na ncl-copa nem na ncl-1)
 
-AS Diahot-Bondé, AS Mahamaté, AS Méhoué, AS Paouta, AS Perruche, AS Pwaola, AS Xaracuu, ASL Nickel Népoui, Central Sport de la Roche, ESN, Entente Nord Kwengnii, FC Bourail, FC Lito, FC Méa, FC Thuahaïck, Frégate Nakéty, Horizon Patho 2, Iaai Nord, JS Diahot, JS Kongouma, JS Xépénéhé, Kanala Sports, OC Hmeleck (Lifou), RC Ouitchambo, Ravel'sport, SC Gohapin, SC Iaai Dumbéa, UF Païta
+AS Diahot-Bondé, AS Mahamaté, AS Méhoué, AS Paouta, AS Perruche, AS Pwaola, AS Xaracuu, ASL Nickel Népoui, Central Sport de la Roche, ES Nengone, ESN, Entente Nord Kwengnii, FC Bourail, FC Lito, FC Méa, FC Thuahaïck, Frégate Nakéty, Horizon Patho 2, Iaai Nord, JS Diahot, JS Kongouma, JS Xépénéhé, Kanala Sports, OC Hmeleck (Lifou), RC Ouitchambo, Ravel'sport, SC Gohapin, SC Iaai Dumbéa, UF Païta
 
 ## O que não deu para coletar
 

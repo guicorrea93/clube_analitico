@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 ## 1. O que temos
 
 - **Edições:** 21, de 2002 a 2026; 2 sem jogos.
-- **Jogos:** 1288 (1171 com placar); **gols:** 6499; **gols com autor:** 0 (0%); **cartões:** 0.
+- **Jogos:** 1287 (1170 com placar); **gols:** 6497; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 107; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 0 edições; **tabelas publicadas guardadas para conferência:** 267 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 66d93b53.
+- **No banco:** ainda não; **último commit do pacote:** f6744817.
 - **Observação da competição:** 2º nível da Nova Caledônia, abaixo da Division d'Honneur / Super Ligue: a Promotion d'Honneur, sempre regional e em paralelo (PH Nord e PH Sud da Grande Terre, ou a PH Grande Terre única em 2013-2015; desde 2012 o Championnat des Îles entre os campeões das PH de Lifou, Maré e Ouvéa), que aqui são os grupos de uma edição por temporada, de 2002 a 2026 (sem 2011, 2012, 2021, 2024 e 2025), com a barragem com a Super Ligue quando houve. Sem campeão (não há decisão entre os grupos): o 1º de cada um está na tabela do grupo. Jogos e tabelas da RSSSF; muitas edições com parte dos jogos ou só os promovidos. Pontuação de 4 pontos por vitória, 2 por empate e 1 por derrota.
 
 ## 2. Edições, fontes e regras
@@ -66,7 +66,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2000s | 9 | 1121 | 90% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 9 | 1120 | 90% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 8 | 57 | 95% | 0% | 72% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 4 | 110 | 96% | 0% | 83% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -82,7 +82,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2004/05: 17 clubes
 - 2005/06: 18 clubes
 - 2006/07: 19 clubes
-- 2007/08 a 2008/09: 21 clubes
+- 2007/08: 20 clubes
+- 2008/09: 21 clubes
 - 2009 a 2010: 18 clubes
 - 2013: 3 clubes
 - 2014: 12 clubes
@@ -112,7 +113,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2004/05: Promotion d'Honneur em 2 grupos (PH Nord 7, PH Sud 10 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota
 - 2005/06: jogos incompletos: Promotion d'Honneur em 2 grupos (PH Nord 8, PH Sud 10 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota
 - 2006/07: jogos incompletos: Promotion d'Honneur em 2 grupos (PH Nord 9, PH Sud 10 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota
-- 2007/08: jogos incompletos: Promotion d'Honneur em 2 grupos (PH Nord 10, PH Sud 11 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota
+- 2007/08: jogos incompletos: Promotion d'Honneur em 2 grupos (PH Nord 10, PH Sud 10 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota
 - 2008/09: Promotion d'Honneur em 2 grupos (PH Nord 11, PH Sud 10 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota
 - 2009: Promotion d'Honneur em 2 grupos (PH Nord 8, PH Sud 10 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota
 - 2010: jogos incompletos: Promotion d'Honneur em 2 grupos (PH Nord 8, PH Sud 10 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota
@@ -148,7 +149,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2004/05: PH Sud: 1º Thio Sport; PH Nord: 1º Hienghène Sport, mas nem ele nem o JS Tiéta (2º) cumpriam as condições para a Division d'Honneur, e o Stade Koniambo (3º) foi convidado a subir; a tabela da PH Nord não tem os gols da 5ª rodada; sem campeão: não houve decisão entre os grupos (D-31)
 - 2005/06: PH Sud: 1º e promovido AS Lössi (o AS Auteuil foi excluído depois de 3 faltas e os jogos dele do 2º turno foram anulados); PH Nord: 1º e promovido AS Témala-Ouélisse (o AS Paouta foi excluído); só o topo das tabelas finais; sem campeão: não houve decisão entre os grupos (D-31)
 - 2006/07: PH Sud: 1º e promovido Gaïtcha FC (Tiga Sport e Olympique rebaixados); PH Nord: campeão e promovido Hienghène Sport (57 pontos; o Stade Koniambo desistiu antes do começo e o JS Tiéta foi rebaixado por W.O.); a PH Nord não tem tabela final (a última é de 25/03); sem campeão: não houve decisão entre os grupos (D-31)
-- 2007/08: PH Nord: campeão Hienghène Sport (sem tabela final; o RS Koumac virou AS Grand Nord); PH Sud: 1º e promovido AS Mouli (Mouli Sport), AS Wet rebaixado; a PH Sud só tem o topo da tabela final; sem campeão: não houve decisão entre os grupos (D-31)
+- 2007/08: PH Nord: campeão Hienghène Sport (sem tabela final; o RS Koumac virou AS Grand Nord); PH Sud: 1º e promovido AS Mouli (Mouli Sport), AS Wet rebaixado; a PH Sud só tem o topo da tabela final; fica fora o "AS Wet 2-0 Thio Sport [?]" de 20/10/2007, que a RSSSF põe entre os jogos da PH Sud com "?": o Thio Sport jogava a 1ª divisão (NCL2-002); sem campeão: não houve decisão entre os grupos (D-31)
 - 2008/09: PH Nord: 1º e promovido RC Poindimié; PH Sud: 1º e promovido Gaïtcha FC (o JS Maré foi excluído por dívidas e todos os jogos dele anulados); deduções de pontos por falta de treinadores e de times de base; sem campeão: não houve decisão entre os grupos (D-31)
 - 2009: PH Nord: 1º e promovido JS Baco (US Gélima rebaixado); PH Sud: 1º e promovido AS Kunié (o JS Ny caiu no lugar do FC Thuahaïck); deduções por falta de árbitros e de times de base; sem campeão: não houve decisão entre os grupos (D-31)
 - 2010: só as primeiras rodadas (PH Nord até a 3ª, PH Sud até a 6ª); sem o 1º de cada grupo; o FC Thuahaïck foi excluído da PH Sud e os jogos dele anulados; em 2010 os campeões das PH jogavam um "play-in" com os dois últimos da Super Ligue (Wikipédia em francês), sem fonte dos jogos; sem campeão: não houve decisão entre os grupos (D-31)
@@ -229,7 +230,8 @@ Ordem: ANTES (regras que vêm antes da copa, por grafia e ano), depois a copa, d
 - "Sporting Ponérihouen" (2002) = SC Ponérihouen; "Olympique Nea" (2017) = Olympique Nouméa; "AS Tonnerre Tchami" (2017)
   = Tonnerre de Tchamba; "Trio Sport Kejëny" = Trio Kedeigne; "ASS Etoile de Banoutr" = Étoile de Banoutr; "UJ Wedrumel"
   = USJ Wédrumel; "SJB Hnathalo" = Saint Jean-Baptiste Nathalo; "Inter Bounaca" = Inter Bounatcha; "ES Nengone" (Maré
-  2026) = "CS Nengone" da copa (o mesmo clube de Maré; a copa de 2023-2026 escreve CS); "Central" (Maré 2026) e "Central
+  2026) à parte do "CS Nengone" da copa (D-173, 23/12/2026: nenhuma fonte liga os dois; "ES" costuma ser "Entente Sportive");
+  o "FC Thuahaïck" fica à parte do "SC Thuahaïck" (D-172); "Central" (Maré 2026) e "Central
   Sport" (Maré 2022) = "Central Sport de la Roche" (o nome completo, que a RSSSF dá em 2016; "Central Sport" já é um
   clube do Taiti no banco); "USPC" = US Pénélo-Cuaden; "ASC Emo" = AS Emo Bélep; "FC Mahamate" (2017) = AS Mahamaté
   (2004/05); "FC Bourail" separado do "AC Bourail" e do "CS Bourail" (3º nível);

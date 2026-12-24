@@ -29,7 +29,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2012/13,4,Spirit 08,14,6,1,7,20,17,19,,,"RSSSF (vanuatu2013, linha 24)",
 2012/13,5,Shepherds United,14,5,4,5,24,24,19,,,"RSSSF (vanuatu2013, linha 24)",
 2012/13,6,Tupuji Imere,14,5,1,8,17,21,16,,,"RSSSF (vanuatu2013, linha 24)",
-2012/13,7,Seveners United,14,3,2,9,14,32,11,,,"RSSSF (vanuatu2013, linha 24)",
+2012/13,7,Seveners United,14,3,2,9,14,32,11,,rebaixado,"RSSSF (vanuatu2013, linha 24)","jogou a 2ª divisão de Port Vila em 2013/14 (RSSSF vanuatu2014: ""PVFA Lik - Fes Divisen""); a página de 2012/13 não diz como caiu (talvez na repescagem, como em 2009/10)"
 2012/13,8,Ifira Black Bird,14,1,3,10,15,34,6,,,"RSSSF (vanuatu2013, linha 24)",
 2013/14,1,Amicale,14,9,3,2,35,10,30,,campeao,"RSSSF (vanuatu2014, linha 192)",
 2013/14,2,Erakor Golden Star,14,8,5,1,25,17,29,,vice,"RSSSF (vanuatu2014, linha 192)",
@@ -114,8 +114,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2022/23,4,North Efate United,22,10,3,9,43,33,33,,,"RSSSF (vanuatu2023, linha 197)",
 2022/23,5,Tupuji Imere,22,10,3,9,36,34,33,,,"RSSSF (vanuatu2023, linha 197)",
 2022/23,6,Tafea,22,8,6,8,23,21,30,,,"RSSSF (vanuatu2023, linha 197)",
-2022/23,7,Erakor Golden Star,22,7,5,10,30,31,26,,,"RSSSF (vanuatu2023, linha 197)",
-2022/23,8,Mauriki,22,8,3,11,32,30,27,,,"RSSSF (vanuatu2023, linha 197)",
+2022/23,7,Mauriki,22,8,3,11,32,30,27,,,"RSSSF (vanuatu2023, linha 197)","a RSSSF lista o Erakor Golden Star (26 pontos) à frente do Mauriki (27), sem punição; os jogos fecham com os pontos (revisão de 23/12/2026, VAN2-003)"
+2022/23,8,Erakor Golden Star,22,7,5,10,30,31,26,,,"RSSSF (vanuatu2023, linha 197)","a RSSSF lista o Erakor Golden Star (26 pontos) à frente do Mauriki (27), sem punição; os jogos fecham com os pontos (revisão de 23/12/2026, VAN2-003)"
 2022/23,9,Penama,22,7,3,12,23,34,24,,,"RSSSF (vanuatu2023, linha 197)",
 2022/23,10,Seveners United,22,6,4,12,25,46,22,,,"RSSSF (vanuatu2023, linha 197)",
 2022/23,11,Shepherds United,22,7,1,14,23,48,22,,rebaixado,"RSSSF (vanuatu2023, linha 197)",

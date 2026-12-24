@@ -34,7 +34,7 @@ Gerado por `python coleta/asa-2/importar.py`. Pacote em `data/coleta/asa-2/pacot
 - 2012: Divisão 2 da FFAS Senior League, 8 clubes, turno e returno; o 1º (FC SKBC) e o 2º (Taputimu Youth) foram ao playoff de acesso com o 7º e o 8º da Divisão 1 (Pago Youth B e Kiwi Soccers): os jogos não são conhecidos, mas o FC SKBC e o Taputimu Youth estão na Divisão 1 de 2013 (RSSSF; a Wikipédia, "2012 FFAS Senior League", só confirma o formato).
 - 2013: Divisão 2 da FFAS Senior League, 6 clubes, turno único; o PanSa subiu direto; o Vaiala Tongan (2º) ganhou o playoff de acesso do Black Roses (7º da Divisão 1), 3-1, e subiu (a data, "Dec 14?", é aproximada).
 - 2014: Divisão 2 da FFAS Senior League, 6 clubes, turno e returno; o Ilaoa & To'omata subiu.
-- 2015: Divisão 2 da FFAS Senior League, 5 clubes (o Pago Youth e o Tafuna Jets voltaram depois de ficar fora em 2014); Tafuna Jets e Vaitogi United excluídos depois de 2 W.O. (os jogos do Tafuna Jets foram anulados); em 2016 as duas divisões viraram uma liga só (FFAS National League), com os clubes da Divisão 2 marcados [P] pela RSSSF.
+- 2015: Divisão 2 da FFAS Senior League, 5 clubes (o Pago Youth e o Tafuna Jets voltaram depois de ficar fora em 2014); Tafuna Jets e Vaitogi United excluídos depois de 2 W.O. (os jogos do Tafuna Jets foram anulados, e ele fica fora da classificação; o Vaitogi, com os jogos valendo, fica no fim); em 2016 as duas divisões viraram uma liga só (FFAS National League), com os clubes da Divisão 2 marcados [P] pela RSSSF.
 - 2014: faltam as rodadas 7 a 9 ("Rounds 7-9 not available"); a tabela final só com os números dos 3 primeiros.
 - 2015: a RSSSF só tem as rodadas 1 a 4 e um jogo de 07/11; a classificação final só com os pontos dos 2 primeiros.
 - "bt"/"lt" (só o vencedor) = vitória sem placar (`vit_m`/`vit_v`); o "Shield"/"Cup Match" (troféu de desafio dentro da liga) sai da nota, como na asa-1.
@@ -43,6 +43,7 @@ Gerado por `python coleta/asa-2/importar.py`. Pacote em `data/coleta/asa-2/pacot
 
 - 2015, Tafuna Jets x Black Roses (amsamoa2015, linha 104): jogo do Tafuna Jets, anulado com a exclusão dele (a tabela da página não o conta: o Black Roses tem 2 jogos, 3-4 em gols)
 - 2015, Green Bay x Tafuna Jets (amsamoa2015, linha 109): jogo do Tafuna Jets, anulado com a exclusão dele (a tabela da página não o conta: o Green Bay tem 2 jogos, 0-0 em gols)
+- 2015, Vaitogi United x Green Bay (amsamoa2015, linha 117): provável W.O.: a RSSSF dá só o vencedor ("lt"), e o Vaitogi United foi excluído depois de dois W.O. (ASA2-003)
 - 2015, Black Roses x Pago Youth (amsamoa2015, linha 138): jogo de 07/11, depois da tabela da 4ª rodada: a RSSSF não dá a rodada
 
 ## O que não deu para coletar

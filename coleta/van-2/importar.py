@@ -208,7 +208,8 @@ def gravar(eds: list[dict]) -> list[list]:
                 n_autor += gm + gv
             pa_l.append([pid, e.temporada, j.fase, j.grupo, j.rodada or "", j.data or "", "", j.mandante, j.visitante,
                          "" if gm is None else gm, "" if gv is None else gv, "" if j.pen_m is None else j.pen_m,
-                         "" if j.pen_v is None else j.pen_v, esp, "", "Port Vila", "", "RSSSF", f"rsssf:{j.pagina}:{j.linha}",
+                         "" if j.pen_v is None else j.pen_v, esp, "", "Port Vila", "", "ogol" if j.pagina == "ogol" else "RSSSF",
+                         f"ogol:{j.linha}" if j.pagina == "ogol" else f"rsssf:{j.pagina}:{j.linha}",
                          j.gols_texto if j.gols_texto and not sep else "", "; ".join(obs)])
         d["n_gols"], d["n_autor"] = n_gols, n_autor
         fases = [UNICA] + ([TOP4] if d["top4"] else [])
@@ -234,6 +235,14 @@ def gravar(eds: list[dict]) -> list[list]:
                 obs_r.append(f"{aj} ponto{'s' if abs(aj) > 1 else ''} de ajuste na tabela publicada")
             cls.append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"], r["pts"], aj or "",
                         sit, f"RSSSF ({d['tabela'].pagina}, linha {d['tabela'].linha})", "; ".join(obs_r)])
+        if e.temporada in ex.REORDENA:   # a ordem pelos pontos onde a página erra a ordem (VAN2-003)
+            certos, motivo = ex.REORDENA[e.temporada]
+            pos = sorted(c[1] for c in cls if c[2] in certos)
+            por_clube = {c[2]: c for c in cls}
+            for k, nome in zip(pos, certos):
+                por_clube[nome][1] = k
+                por_clube[nome][13] = "; ".join(x for x in (por_clube[nome][13], motivo) if x)
+            cls.sort(key=lambda c: c[1])
         assert [c[1] for c in cls] == list(range(1, len(cls) + 1)), e.temporada
         cl_l += cls
         d["n_clubes"] = len(cls)

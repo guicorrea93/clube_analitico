@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 55 (47 com placar); **gols:** 292; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 32; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 17 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 66d93b53.
+- **No banco:** ainda não; **último commit do pacote:** f6744817.
 - **Observação da competição:** As copas de clubes da federação de Tonga (clubes de Tongatapu), pela lista de copas da RSSSF: Tonga Chronicle Cup (anos 1980), Coca-Cola Trophy (1994), Knock-Out Competition (2002), TFA Cup (2003, 2009) e Challenge Cup (2011, 2020, 2024/25). Quase só campeões e finais.
 
 ## 2. Edições, fontes e regras
