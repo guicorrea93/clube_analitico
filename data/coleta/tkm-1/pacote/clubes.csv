@@ -3,10 +3,9 @@ Ahal,Ahal,Änew,TKM,ogol:Ahal:2012-2026|rsssf:Akhal Akdashayak:1992|rsssf:Akhal 
 Altyn Asyr,Aşgabat,Aşgabat,TKM,ogol:Altyn Asyr:2012-2026|rsssf:Altyn Asyr (Aşgabat):2008-2026|rsssf:FK Altyn Asyr (Aşgabat):2018-2019|rsssf:Altyn Asyr FK (Aşgabat):2020-2024
 Arkadag,Ahal,Arkadag,TKM,ogol:Arkadag:2023-2026|rsssf:Arkadag FK (Arkadag):2023-2024|rsssf:FC Arkadag:2025-2026
 Arkaç Gyzylarbat,Balkan,Gyzylarbat,TKM,rsssf:Arkach Kizyl-Arvat:1992
-Arlan Nebit-Dag,Balkan,Balkanabat,TKM,rsssf:Arlan Nebit-Dag:1992|rsssf:Balkan Nebit-Dag:1993
 Asudalyk,Aşgabat,Aşgabat,TKM,rsssf:Galkan Ashgabat:2000-2002|rsssf:Asudalyk Ashgabat:2003|rsssf:Asudalyk Asgabat:2004
 Babadaýhan,Ahal,Babadaýhan,TKM,rsssf:Babadayhan Babadayhansky Etrap:1994
-Balkan (1997/98),Balkan,Balkanabat,TKM,rsssf:Balkan:1997
+Balkan Nebit-Dag,Balkan,Balkanabat,TKM,rsssf:Arlan Nebit-Dag:1992|rsssf:Balkan Nebit-Dag:1993|rsssf:Balkan:1997
 Bereket Tejen,Ahal,Tejen,TKM,rsssf:Bereket Tedzhen:1992
 Büzmeýin,Aşgabat,Büzmeýin,TKM,rsssf:Sport Byuzmeyin:1992|rsssf:Byuzmeyin:1993-1994|rsssf:Bezmeyin:1995-1997|rsssf:Bezmein:1996
 Dagdan,Aşgabat,Aşgabat,TKM,rsssf:Dagdam:1997|rsssf:Dagdan Ashkhabad:1997-1998|rsssf:Dagdan Ashgabat:2000
@@ -17,6 +16,7 @@ Gazçy Gazojak,Lebap,Gazojak,TKM,rsssf:Gazchi Gaz-Achak:2003|rsssf:Gazcy Gaz-Aca
 HTTU,Aşgabat,Aşgabat,TKM,ogol:FK HTTU:2012-2015|rsssf:ITTU Asgabat:2004|rsssf:HTTU Asgabat:2005|rsssf:HTTU Aşgabat:2006-2007|rsssf:HTTU (Aşgabat):2008-2015|rsssf:Ýedigen (Aşgabat):2016
 Hazyna,Aşgabat,Aşgabat,TKM,ogol:Hazyna:2015|rsssf:Hazyna (Aşgabat):2015
 Jeýhun Seýdi,Lebap,Seýdi,TKM,rsssf:Dzheikhun Seidi:1992
+Khazar Türkmenbaşy,Balkan,Türkmenbaşy,TKM,rsssf:Khazar Krasnovodsk:1992|rsssf:Khazar Turkmenbashi:1993
 Kolhozçy Türkmengala,Mary,Türkmengala,TKM,rsssf:Kolkhozchi Turkmen-Kala:1992|rsssf:Kolkozchi Turkmen-Kala:1993
 Köpetdag,Aşgabat,Aşgabat,TKM,ogol:Kopetdag FC:2017-2026|rsssf:Kopetdag Ashabad:1992-1994|rsssf:Kopet-Dag Ashgabat:1995-2000|rsssf:Kopet-Dag Ashkhabad:1996-1998|rsssf:Kopetdag Ashgabat:2001-2003|rsssf:Kopetdag Asgabat:2004|rsssf:Köpetdag Asgabat:2005|rsssf:Köpetdag Aşgabat:2006-2007|rsssf:Köpetdag (Aşgabat):2016-2026|rsssf:FK Köpetdag (Aşgabat):2018-2019|rsssf:Köpetdag FK (Aşgabat):2020-2024
 Köpetdag-2,Aşgabat,Aşgabat,TKM,rsssf:Kopet-Dag-2 Ashkhabad:1997
@@ -31,4 +31,4 @@ Talyp Sporty,Aşgabat,Aşgabat,TKM,ogol:Talyp Sporty:2012-2014|rsssf:Talyp Sport
 Turan Daşoguz,Daşoguz,Daşoguz,TKM,ogol:FK Dasoguz:2013-2017|rsssf:Zarya-MALS Dashkovuz:1992|rsssf:Dashkovuz Tashauz:1993|rsssf:Turan Tashauz:1994-1998|rsssf:Turan Dashhowuz:2000-2003|rsssf:Turan Dashowuz:2004|rsssf:Turan Dasoguz:2005|rsssf:Turan Daşoguz:2006-2007|rsssf:Turan (Daşoguz):2008-2017|rsssf:FK Daşoguz:2010-2015
 Umyt Baýramaly,Mary,Baýramaly,TKM,rsssf:Umid Bairam-Ali:1992
 Ýalkym Gazojak,Lebap,Gazojak,TKM,rsssf:Yalkym:1997
-Şagadam,Balkan,Türkmenbaşy,TKM,ogol:FK Sagadam:2012-2026|rsssf:Khazar Krasnovodsk:1992|rsssf:Khazar Turkmenbashi:1993|rsssf:Shagadam Turkmenbashi:1994-2002|rsssf:Shagadam Krasnovodsk:1997-1998|rsssf:Shagadam Turkmenbashy:2003|rsssf:Sagadam Turkmenbasy:2004|rsssf:Sagadam Türkmenbasy:2005|rsssf:Şagadam Türkmenbaşy:2006-2007|rsssf:Şagadam (Türkmenbaşy):2008-2026|rsssf:FK Şagadam (Türkmenbaşy):2018-2019|rsssf:Şagadam FK (Türkmenbaşy):2020-2024
+Şagadam,Balkan,Türkmenbaşy,TKM,ogol:FK Sagadam:2012-2026|rsssf:Shagadam Turkmenbashi:1994-2002|rsssf:Shagadam Krasnovodsk:1997-1998|rsssf:Shagadam Turkmenbashy:2003|rsssf:Sagadam Turkmenbasy:2004|rsssf:Sagadam Türkmenbasy:2005|rsssf:Şagadam Türkmenbaşy:2006-2007|rsssf:Şagadam (Türkmenbaşy):2008-2026|rsssf:FK Şagadam (Türkmenbaşy):2018-2019|rsssf:Şagadam FK (Türkmenbaşy):2020-2024

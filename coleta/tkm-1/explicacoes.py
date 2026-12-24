@@ -11,6 +11,7 @@
   com a divergência.
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada (a chave
   "temporada/assunto" para uma segunda nota).
+- NOTA_CLUBE, OBS_LINHA: notas de todas as linhas de um clube e de uma linha da classificação (notas_clube junta as duas).
 """
 from __future__ import annotations
 
@@ -67,7 +68,7 @@ ARTILHEIRO: dict = {
 # o vice trocado por outra fonte: temporada -> (vice, motivo)
 VICE: dict = {}
 TABELA_RSSSF: dict = {
-    "1993": "na classificação, o 5º (Turan Daşoguz, 23 pontos nas duas fases) fica acima do 6º (Arlan Nebit-Dag, 30): o "
+    "1993": "na classificação, o 5º (Turan Daşoguz, 23 pontos nas duas fases) fica acima do 6º (Balkan Nebit-Dag, 30): o "
             "5º é o último do grupo do título e o 6º o primeiro do grupo do rebaixamento, como a RSSSF numera",
     "1992": "a tabela de confrontos da RSSSF não fecha com a tabela final dela em 4 clubes, por 1 gol (3 no Nebitçi): o "
             "Nebitçi tem 96 gols pró na tabela e 93 nos confrontos, e o TSHT Aşgabat, o Lebap e o Umyt Baýramaly, 1 gol "
@@ -97,3 +98,19 @@ TABELA_RSSSF: dict = {
     "2026": "a tabela da Wikipédia é de antes da última rodada (26 e 27 jogos por clube); fica a da RSSSF, que fecha com os "
             "jogos",
 }
+# Khazar ≠ Şagadam (decisão do Guilherme de 24/12/2026): a nota nos dois
+_KHAZAR = ("o Şagadam conta o Hazar/Khazar de 1992 e 1993 na sua história (Wikipédias en e ru), mas em 1993 os dois "
+           "jogaram ao mesmo tempo, o Khazar na 1ª divisão e o Shagadam na 2ª (RSSSF turkm93; a \"История футбольных "
+           "клубов\" traz dois clubes), e em 1994 o Shagadam subiu no lugar do Khazar, que \"disappeared\": dois cadastros "
+           "(D-29 a; decisão do Guilherme de 24/12/2026)")
+NOTA_CLUBE = {"Khazar Türkmenbaşy": _KHAZAR, "Şagadam": _KHAZAR}
+OBS_LINHA = {
+    ("1997/98", "Balkan Nebit-Dag"): "o \"Balkan\" da fase preliminar é o Balkan Nebit-Dag, ex-Arlan e Shazada (a "
+                                     "\"История футбольных клубов\": «Балкан» (Небит-Даг) 1992-1998), e não o Nebitçi "
+                                     "(decisão do Guilherme de 24/12/2026)",
+}
+
+
+def notas_clube(tp: str, c: str) -> list[str]:
+    """As notas de uma linha da classificação: a da linha (OBS_LINHA) e a do clube (NOTA_CLUBE)."""
+    return [n for n in (OBS_LINHA.get((tp, c)), NOTA_CLUBE.get(c)) if n]

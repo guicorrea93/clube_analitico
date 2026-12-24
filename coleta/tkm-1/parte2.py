@@ -26,6 +26,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 import ler_rsssf as L  # noqa: E402
+from explicacoes import notas_clube  # noqa: E402
 
 FASES: dict[str, list[dict]] = {
     "1993": [
@@ -190,7 +191,7 @@ def classificacao(tp: str, of: dict, grupos_fase: list, r: dict, I) -> tuple[lis
                     "ajuste_pontos": ajuste or "", "situacao": "campeao" if camp and c == camp else "rebaixado" if caiu else "",
                     "fonte": "RSSSF (" + ("a tabela do campeonato" if tp == "1997/98" else "as duas fases somadas") +
                              "; a ordem pela fase alcançada)",
-                    "observacao": notas.get(c, "")})
+                    "observacao": "; ".join(n for n in (notas.get(c, ""), *notas_clube(tp, c)) if n)})
     r["obs"].append("classificação: " + ("os 8 do campeonato pela tabela dele (20 das 28 rodadas), depois os eliminados "
                                          "na fase preliminar" if tp == "1997/98" else
                                          "o grupo do título (1º a 5º) e o do rebaixamento (6º a 10º), com os números das "

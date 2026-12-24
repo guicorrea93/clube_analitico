@@ -31,7 +31,7 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_tkm import CLUBES, clube  # noqa: E402
-from explicacoes import ARTILHEIRO, AWD, AWD_SEM_GOLS, JOGO_CORRIGE, TABELA_RSSSF, VICE  # noqa: E402
+from explicacoes import ARTILHEIRO, AWD, AWD_SEM_GOLS, JOGO_CORRIGE, TABELA_RSSSF, VICE, notas_clube  # noqa: E402
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -534,7 +534,7 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
                     "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "ajuste_pontos": ajuste,
                     "situacao": sit, "fonte": r["fonte_tabela"] + (" (com o campeão da lista em cima)" if camp else ""),
-                    "observacao": obs_linha.get(x["clube"], "")})
+                    "observacao": "; ".join(n for n in (obs_linha.get(x["clube"], ""), *notas_clube(tp, x["clube"])) if n)})
     return clf, pub
 
 

@@ -23,9 +23,10 @@ quando o nome sozinho é genérico (Turan Daşoguz, Energetik Mary). Identidade 
 pelas notas de troca de nome da RSSSF e pelo código do clube no ogol (motivos no `coleta/tkm-1/clubes_tkm.py`): Nebitçi
 = FC Balkan (2010 a 2018); Lebap = Exkavatorshchik-Lebap = Jeýhun = Garagum = Bagtyýarlyk = Bagtyýarlyk-Lebap; Turan
 Daşoguz = Zarya-MALS Dashkovuz = FK Daşoguz; Ahal = Akhal Akdashayak = Ahal Annau; HTTU = ITTU = Ýedigen; Asudalyk =
-Galkan; Büzmeýin = Sport Byuzmeyin = Bezmeyin; Şagadam = Khazar Krasnovodsk (a confirmar: a RSSSF tem os dois em 1993, em
-divisões diferentes); Pagtaçy Çärjew = Hlopkovik (a confirmar); separados: Dagdan e Köpetdag-2 (times B do Köpetdag),
-Arlan Nebit-Dag (o "Balkan Nebit-Dag" de 1993) ≠ Nebitçi, Jeýhun Seýdi ≠ Lebap.
+Galkan; Büzmeýin = Sport Byuzmeyin = Bezmeyin; Pagtaçy Çärjew = Hlopkovik (confirmado em 24/12/2026); Balkan Nebit-Dag =
+Arlan = Shazada (1992, 1993 e o "Balkan" de 1997/98; decisão do Guilherme de 24/12/2026); separados: Khazar Türkmenbaşy
+(1992 e 1993) ≠ Şagadam (a RSSSF tem os dois em 1993, em divisões diferentes; decisão do Guilherme de 24/12/2026, com a
+nota nos dois), Dagdan e Köpetdag-2 (times B do Köpetdag), Balkan Nebit-Dag ≠ Nebitçi, Jeýhun Seýdi ≠ Lebap.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; de 2012 em diante a RSSSF dá os jogos dados sem gols
 ("awarded 0-0 win to X"), e a tabela conta a vitória sem os gols: o jogo fica sem placar, com o vencedor na observação;
@@ -95,7 +96,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 - Formato: primeira fase, segunda fase (2 grupos).
 - Jogos: RSSSF.
-- na classificação, o 5º (Turan Daşoguz, 23 pontos nas duas fases) fica acima do 6º (Arlan Nebit-Dag, 30): o 5º é o último do grupo do título e o 6º o primeiro do grupo do rebaixamento, como a RSSSF numera.
+- na classificação, o 5º (Turan Daşoguz, 23 pontos nas duas fases) fica acima do 6º (Balkan Nebit-Dag, 30): o 5º é o último do grupo do título e o 6º o primeiro do grupo do rebaixamento, como a RSSSF numera.
 - classificação: o grupo do título (1º a 5º) e o do rebaixamento (6º a 10º), com os números das duas fases somados.
 
 ### 1994

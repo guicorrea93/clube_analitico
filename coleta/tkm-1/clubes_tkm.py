@@ -37,13 +37,15 @@ pelos números):
     linha inteira ("has taken part in the championship of Turkmenistan since 1992 ... From 1996 the club added
     Eskavatorshik to their name ... Jeyhun ... Since 2002, the club has been called Garagum ... did not participate in the
     championship of Turkmenistan until 2008 ... Bagtyyarlyk-Lebap"); ≠ Jeýhun Seýdi (1992, o clube de Seýdi);
-  - Şagadam = Khazar Krasnovodsk/Turkmenbashi (1992 e 1993) = Shagadam Turkmenbashi (de 1994 em diante): o artigo
-    "Şagadam FK" põe o Hazar na história do clube ("In 1992, until June, they were playing under the name Neftyanik and
-    then – Hazar. In August 1993 the club was renamed Şagadam"), e as tabelas de 1992 e 1993 da Wikipédia ligam o "Hazar"
-    ao Şagadam; a confirmar: a RSSSF de 1993 tem ao mesmo tempo o Khazar Turkmenbashi na 1ª divisão e o "Shagadam
-    Turkmenbashi" na 2ª ("Shagadam Krasnovodsk to Shagadam Turkmenbashi"), e diz que em 1994 o Khazar "desapareceu" e o
-    Shagadam subiu no lugar dele; como o clube conta o Hazar como a sua história, fica um clube só (D-29 a: o novo fica com
-    a história do antigo);
+  - Şagadam = Shagadam Krasnovodsk/Turkmenbashi (na 2ª divisão em 1993; na 1ª de 1994 em diante); o Khazar de 1992 e
+    1993 é outro clube (separados, abaixo);
+  - Balkan Nebit-Dag = Arlan Nebit-Dag (1992) = Shazada Nebit-Dag (1992 até 1/7/1993) = Balkan Nebit-Dag (de 1/7/1993 a
+    1998; na 1ª divisão em 1992, 1993 e 1997/98, o "Balkan" da fase preliminar): decisão do Guilherme de 24/12/2026, pela
+    "История футбольных клубов" (lena-dvorkina.narod.ru, Turkmen.html, cópia do Archive de 2016), que traz o bloco
+    «Балкан» (Небит-Даг) 1992-1998 com os nomes «Арлан» (1992), «Шазада» (1992 até 01/07/1993) e «Балкан» (01/07/1993 a
+    1998), e pela RSSSF de 1993 ("Arlan Nebit-Dag to Shazada Nebit-Dag to Balkan Nebit-Dag"); o "disappeared" da RSSSF
+    de 1994 é a saída da 1ª divisão, e não o fim do clube; fica o último nome; não é o Nebitçi/FC Balkan, que a mesma
+    fonte põe à parte (o bloco «Балкан» (Балканабад), o ex-Nebitchi);
   - Büzmeýin = Sport Byuzmeyin (1992) = Byuzmeyin (1993: "Sport Byuzmeyin to Byuzmeyin") = Bezmeyin/Bezmein (de 1995 a
     1997/98);
   - Nisa = Nissa Ashabad (1994, "apparently newly formed"; o artigo: "founded 1994") = Nisa-Çandybil (2006);
@@ -52,7 +54,9 @@ pelos números):
     2003); fica o nome HTTU, o dos quatro títulos na lista de campeões da RSSSF e da Wikipédia;
   - Asudalyk = Galkan Ashgabat (2000 a 2002: "Galkan renamed Asudalyk; they represent the police");
   - Pagtaçy Çärjew = Khlopkovik/Hlopkovik Chardzhou (1994) = Pakhtachi Charjou (1996, "Pagatchi" na lista da 1ª rodada):
-    "hlopkovik" (russo) e "pagtaçy" (turcomeno) são a mesma palavra ("cotonicultor"), na mesma cidade; a confirmar;
+    "hlopkovik" (russo) e "pagtaçy" (turcomeno) são a mesma palavra ("cotonicultor"), na mesma cidade; confirmado em
+    24/12/2026 pela "История футбольных клубов" (lena-dvorkina.narod.ru, Turkmen.html, cópia do Archive de 2016): um
+    clube só, «Пахтачи» (Чарджоу) 1993-1996, com o nome «Хлопковик» em 1993 e 1994 e «Пахтачи» em 1996;
   - Babadaýhan = Gaiya Babadayhan (1993, na 2ª divisão; 1994: "Gaiya Babadayhan to Babadayhan");
   - Energetik Mary = Energetik (Mary) da RSSSF (2015 a 2024; o artigo "FC Energetik Mary": fundado em 2010 como Kuwwat,
     Mary GES em 2014, Energetik em 2015; as tabelas da Wikipédia de 2015 a 2018 ligam ao redirecionamento "FC Energetik
@@ -60,9 +64,18 @@ pelos números):
 - separados:
   - Dagdan ≠ Köpetdag ("Dagdan is in fact Kopet-Dag's B-team", 1997/98; jogou a 1ª divisão de 1997/98 a 2000) ≠
     Köpetdag-2 (o outro time do Köpetdag na fase preliminar de 1997/98, que tinha também o Dagdan);
-  - Arlan Nebit-Dag (1992; "Arlan Nebit-Dag to Shazada Nebit-Dag to Balkan Nebit-Dag" em 1993, e "desapareceu" em 1994)
-    ≠ Nebitçi/FC Balkan; o "Balkan" da fase preliminar de 1997/98 é outro clube sem ligação conhecida com os dois (Balkan
-    (1997/98), a confirmar);
+  - Khazar Türkmenbaşy (Khazar Krasnovodsk em 1992, Khazar Turkmenbashi em 1993) ≠ Şagadam: decisão do Guilherme de
+    24/12/2026. A RSSSF de 1993 (turkm93) tem no mesmo ano o "Khazar Turkmenbashi", 7º da 1ª divisão, e o "Shagadam
+    Turkmenbashi", 7º da 2ª, com as trocas de nome separadas ("Khazar Krasnovodsk to Khazar Turkmenbashi" e "Shagadam
+    Krasnovodsk to Shagadam Turkmenbashi"), e diz para 1994 que "Balkan, Khazar, Kolkozchi and TSHT disappeared, and
+    were replaced by ... Shagadam Turkmenbashi (7th in the 1st division)"; a "История футбольных клубов" (Turkmen.html,
+    cópia do Archive de 2016) traz dois clubes, o «Хазар» (Красноводск/Туркменбашы) de 1992 e 1993 e o «Шагадам»
+    (Туркменбашы), com "1993 — ФК «Шагадам» впервые выступил в чемпионате". Dois times no mesmo ano não são troca de
+    nome: o Shagadam ficou com a vaga, e não com o clube. Contra: as Wikipédias en ("Şagadam FK": "In 1992, until June,
+    they were playing under the name Neftyanik and then – Hazar. In August 1993 the club was renamed Şagadam") e ru
+    põem o Hazar na história do Şagadam, sem explicar os dois times de 1993; a nota vai na classificação dos dois
+    (explicacoes.NOTA_CLUBE);
+  - Balkan Nebit-Dag ≠ Nebitçi/FC Balkan;
   - Altyn Asyr (fundado em 2008), FK Aşgabat (2006), Talyp Sporty (2007), Gara Altyn (2008; em 2011 "was called Balkan in
     the first round"), Hazyna (2015, extinto em 2016) e Arkadag (fundado em 2023: "Arkadag are a newly founded club from
     the new city of Arkadag") são clubes novos, sem ligação com os antigos;
@@ -80,10 +93,9 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Altyn Asyr": ("Aşgabat", "Aşgabat", "TKM"),
     "Arkadag": ("Arkadag", "Ahal", "TKM"),
     "Arkaç Gyzylarbat": ("Gyzylarbat", "Balkan", "TKM"),
-    "Arlan Nebit-Dag": ("Balkanabat", "Balkan", "TKM"),
     "Asudalyk": ("Aşgabat", "Aşgabat", "TKM"),
     "Babadaýhan": ("Babadaýhan", "Ahal", "TKM"),
-    "Balkan (1997/98)": ("Balkanabat", "Balkan", "TKM"),
+    "Balkan Nebit-Dag": ("Balkanabat", "Balkan", "TKM"),
     "Bereket Tejen": ("Tejen", "Ahal", "TKM"),
     "Büzmeýin": ("Büzmeýin", "Aşgabat", "TKM"),
     "Dagdan": ("Aşgabat", "Aşgabat", "TKM"),
@@ -94,6 +106,7 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "HTTU": ("Aşgabat", "Aşgabat", "TKM"),
     "Hazyna": ("Aşgabat", "Aşgabat", "TKM"),
     "Jeýhun Seýdi": ("Seýdi", "Lebap", "TKM"),
+    "Khazar Türkmenbaşy": ("Türkmenbaşy", "Balkan", "TKM"),
     "Kolhozçy Türkmengala": ("Türkmengala", "Mary", "TKM"),
     "Köpetdag": ("Aşgabat", "Aşgabat", "TKM"),
     "Köpetdag-2": ("Aşgabat", "Aşgabat", "TKM"),
@@ -123,11 +136,11 @@ REGRAS: list[tuple[str, str]] = [
     (rf"^dagda[nm]{CIDADES}$", "Dagdan"),
     (rf"^(nebitchi|nebitci|neb){CIDADES}$", "Nebitçi"),
     (r"^balkan balkanabat$", "Nebitçi"),
-    (rf"^(arlan|shazada){CIDADES}$", "Arlan Nebit-Dag"),
+    (rf"^(arlan|shazada){CIDADES}$", "Balkan Nebit-Dag"),
     (rf"^(akhal|ahal)(?: (?:akdashayak|ak dashayak|akdasayak|ak dasayak))?{CIDADES}$", "Ahal"),
     (rf"^(merv|merw|mer){CIDADES}$", "Merw"),
     (r"^(sport )?(byuzmeyin|bezmeyin|bezmein|buzmeyin|byuzmein|buz)$", "Büzmeýin"),
-    (rf"^(khazar|hazar|kha){CIDADES}$", "Şagadam"),
+    (rf"^(khazar|hazar|kha){CIDADES}$", "Khazar Türkmenbaşy"),   # 1992 e 1993 (decisão de 24/12/2026)
     (rf"^(shagadam|sagadam){CIDADES}$", "Şagadam"),
     (r"^(zarya mals dashkovuz|zarya mals dasoguz|zar|dashkovuz|dashkovuz tashauz|das)$", "Turan Daşoguz"),
     (rf"^(turan|tur){CIDADES}$", "Turan Daşoguz"),
@@ -173,10 +186,13 @@ def chave(nome: str) -> str:
 
 def _pela_temporada(k: str, tp: str | None) -> str | None:
     tp = tp or ""
-    if k in ("balkan", "bal", "balkan nebit dag", "balkan nebitdag", "balkan balkanabat"):
-        # 1993: o Arlan, que virou Shazada e Balkan Nebit-Dag; 1997/98: o "Balkan" da fase preliminar; de 2010 a 2018 o
-        # Nebitçi (FC Balkan; em 2011, o "Balkan" da 1ª rodada era o Gara Altyn, mas a RSSSF de 2011 só tem a tabela)
-        return "Arlan Nebit-Dag" if tp == "1993" else "Balkan (1997/98)" if tp == "1997/98" else "Nebitçi"
+    if k in ("balkan nebit dag", "balkan nebitdag"):   # Nebit-Dag é o nome da cidade até 2000: só o ex-Arlan
+        return "Balkan Nebit-Dag"
+    if k in ("balkan", "bal", "balkan balkanabat"):
+        # 1993 e 1997/98 (o "Balkan" da fase preliminar): o Balkan Nebit-Dag, ex-Arlan e Shazada (decisão de 24/12/2026);
+        # de 2010 a 2018 o Nebitçi (FC Balkan; em 2011, o "Balkan" da 1ª rodada era o Gara Altyn, mas a RSSSF de 2011 só
+        # tem a tabela)
+        return "Balkan Nebit-Dag" if tp in ("1993", "1997/98") else "Nebitçi"
     return None
 
 
