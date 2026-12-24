@@ -1,0 +1,21 @@
+== edicoes.csv: 62 -> 62 linhas; saíram 0, entraram 0
+== classificacao_final.csv: 317 -> 317 linhas; saíram 0, entraram 0
+== fases.csv: 41 -> 41 linhas; saíram 0, entraram 0
+== clubes.csv: 50 -> 50 linhas; saíram 0, entraram 0
+== tabelas_publicadas.csv: 312 -> 312 linhas; saíram 0, entraram 0
+== artilheiros.csv: 1 -> 1 linhas; saíram 0, entraram 0
+== gols.csv: 1 -> 1 linhas; saíram 0, entraram 0
+== partidas.csv: 1343 -> 1343
+  só no antigo: 0 | só no novo: 0
+  ~  ('1988', 'Guinness Stars', 'CJ Harve Stars', 1) data: '1988-08-05' -> ''; observacao: '' -> 'data entre 05/08/1988 e 07/08/1988 (a página dá só o intervalo)'
+  ~  ('1988', 'Harlem United', 'Pointe Michel FC', 1) data: '1988-08-05' -> ''; observacao: '' -> 'data entre 05/08/1988 e 07/08/1988 (a página dá só o intervalo)'
+  ~  ('1988', 'JD Rocks', 'Kensborough United', 1) data: '1988-08-05' -> ''; observacao: '' -> 'data entre 05/08/1988 e 07/08/1988 (a página dá só o intervalo)'
+  ~  ('2006/07', 'ACS Zebians', 'Portsmouth Bombers', 1) data: '2006-10-14' -> ''; observacao: "abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 64'" -> "abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 64'; data entre 14/10/2006 e 15/10/2006 (a página dá só o intervalo)"
+  ~  ('2006/07', 'Bath Estate FC', 'Portsmouth Bombers', 1) data: '2007-02-17' -> ''
+  ~  ('2006/07', 'Dublanc FC', 'Bath Estate FC', 1) data: '2006-10-14' -> ''; observacao: '' -> 'data entre 14/10/2006 e 15/10/2006 (a página dá só o intervalo)'
+  ~  ('2006/07', 'Harlem United', 'Pointe Michel FC', 1) data: '2006-10-14' -> ''; observacao: '' -> 'data entre 14/10/2006 e 15/10/2006 (a página dá só o intervalo)'
+  ~  ('2006/07', 'Kensborough United', 'South East FC', 1) data: '2006-10-14' -> ''; observacao: '' -> 'data entre 14/10/2006 e 15/10/2006 (a página dá só o intervalo)'
+  ~  ('2006/07', 'Pointe Michel FC', 'South East FC', 1) data: '2007-02-10' -> ''; observacao: '' -> 'data entre 10/02/2007 e 11/02/2007 (a página dá só o intervalo)'
+  ~  ('2006/07', 'Portsmouth Bombers', 'Harlem United', 1) data: '2007-02-10' -> ''; observacao: '' -> 'data entre 10/02/2007 e 11/02/2007 (a página dá só o intervalo)'
+campos mudados: {'data': 10, 'observacao': 9}
+por edição: {'1988': {'data': 3, 'observacao': 3}, '2006/07': {'data': 7, 'observacao': 6}}

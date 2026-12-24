@@ -1,0 +1,37 @@
+aia-1: 27 edições, 653 jogos (652 com placar), 22 clubes, 12 gols com autor, 1 artilheiros, 161 linhas de classificação
+resultado_especial: Counter({'': 633, 'awd': 19, 'abd': 1})
+jogos sem data: 13 | com pênaltis: 3
+situações: Counter({'': 114, 'campeao': 26, 'vice': 21})
+países dos clubes: Counter({'AIA': 22})
+
+temporada | campeão | vice | jogos/placar | classif. | rebaixados | acesso | formato | artilheiro
+1997/98 | Spartans International | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1998/99 | Attackers (Anguila) | Spartans International | 0/0 | 7 | - | - | sem jogos (só a tabela final) | -
+2000/01 | Roaring Lions | Attackers (Anguila) | 0/0 | 5 | - | - | sem jogos (só a tabela final) | -
+2001/02 | Roaring Lions | Spartans International | 0/0 | 5 | - | - | sem jogos (só a tabela final) | -
+2002/03 | Roaring Lions | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+2004 | Spartans International | Cool Runnings | 1/1 | 2 | - | - | jogos incompletos; final única (o resto da temporada não é conhecido) | -
+2005/06 | Roaring Lions | Attackers (Anguila) | 1/1 | 2 | - | - | jogos incompletos; pontos corridos + final (mata-mata) | -
+2006/07 | Kicks United | Attackers (Anguila) | 11/11 | 7 | - | - | jogos incompletos; pontos corridos | -
+2007/08 | Attackers (Anguila) | Kicks United | 14/14 | 6 | - | - | jogos incompletos; pontos corridos | -
+2008/09 | Attackers (Anguila) | Kicks United | 7/7 | 3 | - | - | jogos incompletos; pontos corridos | -
+2009/10 | Roaring Lions | Kicks United | 2/2 | 3 | - | - | jogos incompletos; pontos corridos | -
+2010/11 | Kicks United | Roaring Lions | 0/0 | 3 | - | - | sem jogos (só a tabela final) | Glenville Allen (Kicks United) 14
+2011/12 | Kicks United | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+2012/13 | Attackers (Anguila) | Roaring Lions | 30/30 | 6 | - | - | pontos corridos | -
+2013/14 | Roaring Lions | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+2014/15 | Kicks United | Roaring Lions | 42/42 | 7 | - | - | pontos corridos | -
+2015/16 | Salsa Ballers | Diamond FC | 20/20 | 5 | - | - | pontos corridos | -
+2016/17 | Roaring Lions | - | 16/16 | 9 | - | - | jogos incompletos; pontos corridos | -
+2018 | Kicks United | Roaring Lions | 27/27 | 8 | - | - | pontos corridos | -
+2019 | - | - | 0/0 | 9 | - | - | jogos incompletos; pontos corridos (abandonado) | -
+2020 | Roaring Lions | Doc's United | 49/49 | 10 | - | - | pontos corridos + mata-mata | -
+2021 | Roaring Lions | Kicks United | 46/46 | 11 | - | - | pontos corridos | -
+2022 | Roaring Lions | Attackers (Anguila) | 62/62 | 11 | - | - | pontos corridos + mata-mata | -
+2023 | Doc's United | Roaring Lions | 72/72 | 9 | - | - | pontos corridos | -
+2024 | Doc's United | Roaring Lions | 73/72 | 9 | - | - | pontos corridos | -
+2025 | Roaring Lions | Attackers (Anguila) | 90/90 | 10 | - | - | pontos corridos | -
+2026 | Attackers (Anguila) | Roaring Lions | 90/90 | 10 | - | - | pontos corridos | -
+
+gols com autor: problemas 0 []
+autores com caractere suspeito: 0 []

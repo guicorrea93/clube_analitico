@@ -97,8 +97,8 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
 
 ## 4. Números do `achados.csv` (23/12/2026)
 
-- 2706 achados: 1136 abertos (114 altos, 470 médios, 552 baixos), 1212 corrigidos, 358 `nao-e-erro`.
-- Abertos por quem corrige: banco e painel 102, Brasil 172, CONCACAF 133, África 186, Europa 48,
+- 2958 achados: 1190 abertos (132 altos, 471 médios, 587 baixos), 1336 corrigidos, 432 `nao-e-erro`.
+- Abertos por quem corrige: banco e painel 107, Brasil 172, CONCACAF 182, África 186, Europa 48,
   América do Sul 270, Oceania 116, Ásia 109.
 - "Corrigido" quer dizer certo no pacote; se a nota termina em "banco/site: falta recarga", o banco e o site ainda não têm.
 
@@ -142,12 +142,15 @@ Números de 03/12 (4ª rodada):
    `recado-rc6-2026-12-15.md`; roteiro: `revisao/RC5/brief-reconf5.md` com regressão contra `773deb0b`; consolidação:
    `python -I revisao/RC6/consolidar.py <SCRATCH> <dd/mm> <grupos>`). Oceania e Brasil já commitaram parte dos consertos:
    reconferir quando pedirem. 1ª revisão feita (16/12): lby-1, tha-1, swe-1, mas-1, guy-1, cgo-1, zam-1, cub-1, gui-1, pur-1, aus-1, ven-2, bol-2,
-   lca-1, uzb-1, atg-1, bot-1, vin-1, uru-3, mtn-1, sen-1, arg-3, chn-1. Sem revisão (não pedidas): rou-1.
+   lca-1, uzb-1, atg-1, bot-1, vin-1, uru-3, mtn-1, sen-1, arg-3, chn-1. Sem revisão (não pedidas): rou-1, qat-1.
    Oceania completa revisada em 23/12 (22 competições novas e as 9 antigas; seção 12 do relatório;
    roteiro em revisao/RC6/brutos/brief-oce-23-12.md). Brasil revisado em 23/12 (1ª revisão dos 13 estaduais novos,
    inclusive o bra-rn-1, e reconferência dos já tratados; seção 13; roteiro em revisao/RC6/brutos/brief-bra-23-12.md).
    América do Sul revisada em 23/12 (1ª revisão de 27 competições novas, inclusive chi-2 e per-2, e reconferência das
-   pendências; seção 14; roteiro em revisao/RC6/brutos/brief-sul-23-12.md). Decisões até D-209, todas respondidas.
+   pendências; seção 14; roteiro em revisao/RC6/brutos/brief-sul-23-12.md). CONCACAF revisada em 24/12 (1ª revisão das
+   21 ligas novas, inclusive nca-1, e reconferência de 56be6d25; seção 15; roteiro em revisao/RC6/brutos/brief-cc-24-12.md;
+   cuidado: um revisor que lança subagentes e devolve cedo deixa os subagentes vivos: não relance sem ver ListAgents).
+   Decisões até D-226, todas respondidas.
    Primeira revisão: roteiro `revisao/rodada4/briefing-revisao-v4.md` (modelo `civ-1.md`); juntar com
    `python -I revisao/RC6/consolidar_novas.py <SCRATCH> <PREFIXO>`.
    **5ª rodada concluída em 11/12** (etapas 1 a 3; TUN1-002 fechado pela D-61 estrita). Próximo: reconferir cada agente

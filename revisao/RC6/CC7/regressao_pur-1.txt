@@ -1,0 +1,144 @@
+### pur-1: 2fd710ea -> atual
+2fd710ea: edições 88, jogos 1197, clubes 80, gols c/autor 223, artilheiros 0, tabelas 230, fases 69, sem data 26, 'data entre' 0
+atual: edições 90, jogos 1228, clubes 78, gols c/autor 223, artilheiros 0, tabelas 238, fases 74, sem data 38, 'data entre' 9
+
+== mudanças por edição 2fd710ea -> atual
+  1915: campeao: 'San Juan FC (1915–1920)' -> 'Real San Juan FC'
+  1920: campeao: 'San Juan FC (1915–1920)' -> 'Real San Juan FC'
+  1959: campeao: 'Millionarios FC' -> 'Millonarios FC'
+  1964: campeao: 'Interguayamés FC' -> 'Guayama FC'
+  1976: campeao: 'Atlético Guayamés' -> 'Guayama FC'
+  1977: campeao: 'Atlético Guayamés' -> 'Guayama FC'
+  1982: edição nova
+  1983: campeao: 'Brujos de Guayama' -> 'Guayama FC'
+  1985: campeao: 'Brujos de Guayama' -> 'Guayama FC'
+  1987: campeao: 'Brujos de Guayama' -> 'Guayama FC'
+  1990: edição nova
+  1994: observação mudou
+  1998/99: vice: '' -> 'Academia Quintana'; pontos_vitoria: '2' -> '3'; sem_data: 17 -> 21; clas: 1 -> 2; data_entre: 0 -> 4
+  2000/01: observação mudou
+  2005: formato: 'pontos corridos + mata-mata' -> '2 grupos + mata-mata'; sem_data: 6 -> 8
+  2007: sem_data: 0 -> 5; data_entre: 0 -> 5
+  2010: vice: '' -> 'Puerto Rico Islanders'; num_clubes: '0' -> '8'; formato: 'sem jogos (só a tabela final)' -> '2 grupos + mata-mata'; jogos: 0 -> 31; gols: 0 -> 116; sem_data: 0 -> 1; clas: 1 -> 8; terceiro:  -> Sevilla FC (Porto Rico); observação mudou
+  2011: formato: 'jogos incompletos; pontos corridos + mata-mata' -> 'jogos incompletos; mata-mata'
+  2014: observação mudou
+  2016: clas: 2 -> 14; terceiro:  -> Academia Quintana; observação mudou
+  2024: edição sumiu
+  2024 Apertura: edição nova
+  2025: edição sumiu
+  2025 Clausura: edição nova
+  clubes sumidos: ['Atlético Guayamés', 'Brujos de Guayama', 'Interguayamés FC', 'Millionarios FC', 'San Juan FC (1915–1920)', 'Vaqueros de Bayamón']
+  clubes novos: ['CF Maunabo', 'Fajardo FC', 'Millonarios FC', 'Puerto Rico Islanders']
+  clube Academia Quintana: nomes_fonte 'ogol:Academia Quintana:2022-2025|rsssf:Academia:2008-2009|rsssf:Academia Quintana:2013-2026|rsssf:Academia de Quintana:2006|rsssf:Académica:2009|rsssf:Quintana:1998-2023' -> 'ogol:Academia Quintana:2022-2025|rsssf:Academia:2008-2009|rsssf:Academia Quintana:2013-2026|rsssf:Academia Quintana FC:1975-1997|rsssf:Academia de Quintana:2006|rsssf:Académica:2009|rsssf:Quintana:1998-2023'
+  clube América FC (Porto Rico): nomes_fonte 'wikipedia:América FC (Porto Rico):1946-1948' -> 'rsssf:América FC:1946-1948'
+  clube Arecibo FC: nomes_fonte 'wikipedia:Arecibo FC:1934-1935' -> 'rsssf:Arecibo FC:1934-1935'
+  clube Arqueros Verdes: nomes_fonte 'wikipedia:Arqueros Verdes:1949-1958' -> 'rsssf:Arqueros Verdes:1949-1958'
+  clube Atlético de Añasco: nomes_fonte 'wikipedia:Atlético de Añasco:1961-1965' -> 'rsssf:Atlético de Añasco:1961-1965'
+  clube Bayamón FC: nomes_fonte 'ogol:Bayamón FC:2022-2023|rsssf:Bayamón:2009-2024|rsssf:Bayamón FC:2013' -> 'ogol:Bayamón FC:2022-2023|rsssf:Bayamón:2009-2024|rsssf:Bayamón FC:2013|rsssf:Vaqueros:2005'
+  clube Bucaneros de Arroyo: nomes_fonte 'wikipedia:Bucaneros de Arroyo:1992-1993' -> 'rsssf:Bucaneros de Arroyo:1992-1993'
+  clube Caribes FC: nomes_fonte 'wikipedia:Caribes FC:1956-1957' -> 'rsssf:Caribes FC:1956-1957'
+  clube Celtics FC: nomes_fonte 'wikipedia:Celtics FC:1914' -> 'rsssf:Celtics FC:1914'
+  clube Deportivo Español (Porto Rico): nomes_fonte 'wikipedia:Deportivo Español (Porto Rico):1963' -> 'rsssf:Deportivo Español:1963'
+  clube Don Bosco (Porto Rico): cidade 'Bayamón' -> 'San Juan'
+  clube Don Bosco (Porto Rico): regiao 'Bayamón' -> 'San Juan'
+  clube Don Bosco (Porto Rico): nomes_fonte 'ogol:Don Bosco:2023|rsssf:Don Bosco:2018-2023' -> 'ogol:Don Bosco:2023|rsssf:Don Bosco:2018-2023|rsssf:Don Bosco FC:1963-1994'
+  clube España FC (Porto Rico): nomes_fonte 'wikipedia:España FC (Porto Rico):1921-1930' -> 'rsssf:España FC:1921-1930'
+  clube Guayama FC: nomes_fonte 'ogol:Guayama FC:2023-2025|rsssf:Guayama:2015-2026|rsssf:Guayama FC:2013-2014' -> 'futbolboricua:Brujos de Guayama:1982|futbolboricua:Guayama Cruz Azul:1990|ogol:Guayama FC:2023-2025|rsssf:Atlético Guayamés:1976-1977|rsssf:Brujos de Guayama:1983-1987|rsssf:Guayama:2015-2026|rsssf:Guayama FC:1971-2014|rsssf:Interguayamés FC:1964'
+  clube Guaynabo FC: nomes_fonte 'rsssf:Guaynabo:2023-2026' -> 'rsssf:Guaynabo:2024-2026'
+  clube Guaynabo Fluminense: nomes_fonte 'rsssf:Fluminense:2008-2009' -> 'rsssf:Fluminense:2008-2010'
+  clube Guaynabo Gol: nomes_fonte 'ogol:Guaynabo Gol:2023|rsssf:Guaynabo Gol:2018-2022' -> 'ogol:Guaynabo Gol:2023|rsssf:Guaynabo:2023|rsssf:Guaynabo Gol:2018-2022'
+  clube Huracanes de Caguas: nomes_fonte 'rsssf:Caguas Huracán:2006|rsssf:Huracanes:2005|rsssf:Huracán:2007-2009' -> 'rsssf:Caguas Huracán:2006|rsssf:Huracanes:2005|rsssf:Huracán:2007-2010'
+  clube Leones de Maunabo: nomes_fonte 'rsssf:Leones:2015|rsssf:Leones de Maunabo:2013|rsssf:Maunabo:2001' -> 'rsssf:Leones:2015|rsssf:Leones de Maunabo:2013'
+  clube Minerva FC: nomes_fonte 'wikipedia:Minerva FC:1911' -> 'rsssf:Minerva FC:1911'
+  clube Puerto Rico United: cidade 'San Juan' -> 'Aguada'
+  clube Puerto Rico United: regiao 'San Juan' -> 'Aguada'
+  clube Puerto Rico United: nomes_fonte 'rsssf:PR United:2014' -> 'rsssf:PR United:2014|rsssf:United:2010'
+  clube Real San Juan FC: nomes_fonte 'wikipedia:Real San Juan FC:1922-1936' -> 'rsssf:Real San Juan FC:1922-1936|rsssf:San Juan FC:1915-1920'
+  clube Remanso FC: nomes_fonte 'wikipedia:Remanso FC:1979' -> 'rsssf:Remanso FC:1979'
+  clube River Plate Ponce: nomes_fonte 'rsssf:River Plate:2008-2009|rsssf:River Plate PR:2011' -> 'rsssf:River Plate:2008-2010|rsssf:River Plate PR:2011'
+  clube Roosevelt FC: nomes_fonte 'rsssf:Roosevelt:1998-2001' -> 'rsssf:Roosevelt:1998-2001|rsssf:Roosevelt FC:1967-1973'
+  clube Santurce FC: nomes_fonte 'wikipedia:Santurce FC:1953' -> 'rsssf:Santurce FC:1953'
+  clube Sevilla FC (Porto Rico): nomes_fonte 'rsssf:Sevilla:2008-2009|rsssf:Sevilla FC:2011-2013' -> 'rsssf:Sevilla:2008-2010|rsssf:Sevilla FC:2011-2013'
+  clube Suizos FC: nomes_fonte 'wikipedia:Suizos FC:1960' -> 'rsssf:Suizos FC:1960'
+  clube YaMa Sun Oil: nomes_fonte 'wikipedia:YaMa Sun Oil:1980' -> 'rsssf:YaMa Sun Oil:1980'
+  jogos: ids sumidos 138, novos 169
+  campos mudados: {'data': 11, 'observacao': 10, 'visitante': 17, 'mandante': 12, 'grupo': 15, 'rodada': 6, 'fase': 4, 'gols_mandante': 1, 'gols_visitante': 1}
+    [data] 1998/99 1999-02-13 Sporting San Juan 3-1 Vega Alta FC (Fase única//12/)  ->   Sporting San Juan 3-1 Vega Alta FC (Fase única//12/)
+    [data] 1998/99 1999-02-13 Fraigcomar 2-0 Roosevelt FC (Fase única//12/)  ->   Fraigcomar 2-0 Roosevelt FC (Fase única//12/)
+    [data] 1998/99 1999-02-13 Nacional de Carolina 6-3 Piratas de Cabo Rojo (Fase única//12/)  ->   Nacional de Carolina 6-3 Piratas de Cabo Rojo (Fase única//12/)
+    [data] 1998/99 1999-02-13 Guayacanes de Guayanilla 5-0 Atléticos de Río Piedras (Fase única//12/)  ->   Guayacanes de Guayanilla 5-0 Atléticos de Río Piedras (Fase única//12/)
+    [data] 2005 2005-10-23 Huracanes de Caguas 1-0 Mayagüez FC (Primeira fase//1/)  ->   Huracanes de Caguas 1-0 Mayagüez FC (Primeira fase/1/1/)
+    [data] 2005 2005-10-23 Academia Quintana 1-0 Magic de San Juan (Primeira fase//1/)  ->   Academia Quintana 1-0 Magic de San Juan (Primeira fase/1/1/)
+    [data] 2007 2007-06-23 Galaxy (San Juan) 1-4 Atléticos de Levittown (Primeira fase//6/)  ->   Galaxy (San Juan) 1-4 Atléticos de Levittown (Primeira fase//6/)
+    [data] 2007 2007-06-23 Huracanes de Caguas 0-2 Fraigcomar (Primeira fase//6/)  ->   Huracanes de Caguas 0-2 Fraigcomar (Primeira fase//6/)
+    [data] 2007 2007-06-23 San Francisco Guaynabo 2-1 Tornados de Humacao (Primeira fase//6/)  ->   San Francisco Guaynabo 2-1 Tornados de Humacao (Primeira fase//6/)
+    [data] 2007 2007-07-28 Atléticos de Levittown 5-0 Galaxy (San Juan) (Quartas de final///)  ->   Atléticos de Levittown 5-0 Galaxy (San Juan) (Quartas de final///)
+    [data] 2007 2007-07-28 Huracanes de Caguas 5-0 Tornados de Humacao (Quartas de final///)  ->   Huracanes de Caguas 5-0 Tornados de Humacao (Quartas de final///)
+    [mandante] 2001/02 2001-10-21 Leones de Maunabo 0-4 Academia Quintana (Fase única//2/)  ->  2001-10-21 CF Maunabo 0-4 Academia Quintana (Fase única//2/)
+    [mandante] 2001/02 2001-11-04 Leones de Maunabo 4-4 Roosevelt FC (Fase única//4/)  ->  2001-11-04 CF Maunabo 4-4 Roosevelt FC (Fase única//4/)
+    [mandante] 2001/02 2001-11-21 Leones de Maunabo 0-2 Sporting San Juan (Fase única//6/)  ->  2001-11-21 CF Maunabo 0-2 Sporting San Juan (Fase única//6/)
+    [mandante] 2001/02 2001-11-25 Leones de Maunabo 3-2 Bayamón-Lincoln (Fase única//7/)  ->  2001-11-25 CF Maunabo 3-2 Bayamón-Lincoln (Fase única//7/)
+    [mandante] 2001/02 2001-12-02 Leones de Maunabo 0-1 Nacional de Carolina (Fase única//8/)  ->  2001-12-02 CF Maunabo 0-1 Nacional de Carolina (Fase única//8/)
+    [mandante] 2001/02 2001-12-16 Leones de Maunabo 5-0 Atléticos de Río Piedras (Fase única//10/)  ->  2001-12-16 CF Maunabo 5-0 Atléticos de Río Piedras (Fase única//10/)
+    [mandante] 2001/02 2002-01-20 Leones de Maunabo 9-0 Vega Alta FC (Fase única//12/)  ->  2002-01-20 CF Maunabo 9-0 Vega Alta FC (Fase única//12/)
+    [mandante] 2005 2005-11-20 Vaqueros de Bayamón 1-4 Gigantes de Carolina (Primeira fase//3/)  ->  2005-11-20 Bayamón FC 1-4 Gigantes de Carolina (Primeira fase/2/3/)
+    [mandante] 2023 Apertura 2023-09-23 Guaynabo FC 0-14 Academia Quintana (Primeira fase//3/)  ->  2023-09-23 Guaynabo Gol 0-14 Academia Quintana (Primeira fase//3/)
+    [mandante] 2023 Apertura 2023-09-30 Guaynabo FC 0-5 Caguas Sporting FC (Primeira fase//4/)  ->  2023-09-30 Guaynabo Gol 0-5 Caguas Sporting FC (Primeira fase//4/)
+    [mandante] 2025 Apertura 2025-08-10 DS Edusoccer 2-2 San Juan FC (Primeira fase//1/)  ->  2025-08-10 San Juan FC 2-2 DS Edusoccer (Primeira fase//1/)
+    [mandante] 2025 Apertura 2025-10-04 San Juan FC 2-3 DS Edusoccer (Primeira fase//10/)  ->  2025-10-04 DS Edusoccer 3-2 San Juan FC (Primeira fase//10/)
+    [visitante] 2001/02 2001-10-14 Nacional de Carolina 4-1 Leones de Maunabo (Fase única//1/)  ->  2001-10-14 Nacional de Carolina 4-1 CF Maunabo (Fase única//1/)
+    [visitante] 2001/02 2001-10-28 Atléticos de Río Piedras 0-0 Leones de Maunabo (Fase única//3/)  ->  2001-10-28 Atléticos de Río Piedras 0-0 CF Maunabo (Fase única//3/)
+    [visitante] 2001/02 2001-11-11 Vega Alta FC 1-2 Leones de Maunabo (Fase única//5/)  ->  2001-11-11 Vega Alta FC 1-2 CF Maunabo (Fase única//5/)
+    [visitante] 2001/02 2001-12-12 Academia Quintana 7-1 Leones de Maunabo (Fase única//9/)  ->  2001-12-12 Academia Quintana 7-1 CF Maunabo (Fase única//9/)
+    [visitante] 2001/02 2002-01-13 Roosevelt FC 0-4 Leones de Maunabo (Fase única//11/)  ->  2002-01-13 Roosevelt FC 0-4 CF Maunabo (Fase única//11/)
+    [visitante] 2001/02 2002-01-27 Sporting San Juan 3-0 Leones de Maunabo (Fase única//13/)  ->  2002-01-27 Sporting San Juan 3-0 CF Maunabo (Fase única//13/)
+    [visitante] 2001/02 2002-02-03 Bayamón-Lincoln 2-3 Leones de Maunabo (Fase única//14/)  ->  2002-02-03 Bayamón-Lincoln 2-3 CF Maunabo (Fase única//14/)
+    [visitante] 2005  Fraigcomar 5-0 Vaqueros de Bayamón (Primeira fase//4/)  ->   Fraigcomar 5-0 Bayamón FC (Primeira fase/2//)
+    [visitante] 2005  Atléticos de Levittown 5-1 Vaqueros de Bayamón (Primeira fase//4/)  ->   Atléticos de Levittown 5-1 Bayamón FC (Primeira fase/2//)
+    [visitante] 2005 2005-11-27 Fraigcomar 8-0 Vaqueros de Bayamón (Primeira fase//4/)  ->  2005-11-27 Fraigcomar 8-0 Bayamón FC (Primeira fase/2/4/)
+    [visitante] 2023 Apertura 2023-09-09 Puerto Rico Sol 5-1 Guaynabo FC (Primeira fase//1/)  ->  2023-09-09 Puerto Rico Sol 5-1 Guaynabo Gol (Primeira fase//1/)
+    [visitante] 2023 Apertura 2023-09-16 Bayamón FC 3-0 Guaynabo FC (Primeira fase//2/)  ->  2023-09-16 Bayamón FC 3-0 Guaynabo Gol (Primeira fase//2/)
+    [visitante] 2023 Apertura 2023-10-14 Don Bosco (Porto Rico) 1-2 Guaynabo FC (Primeira fase//5/)  ->  2023-10-14 Don Bosco (Porto Rico) 1-2 Guaynabo Gol (Primeira fase//5/)
+    [visitante] 2023 Apertura 2023-09-02 Metropolitan FA 9-0 Guaynabo FC (Primeira fase//6/)  ->  2023-09-02 Metropolitan FA 9-0 Guaynabo Gol (Primeira fase//6/)
+    [visitante] 2023 Apertura 2023-11-04 Guayama FC 3-2 Guaynabo FC (Primeira fase//7/)  ->  2023-11-04 Guayama FC 3-2 Guaynabo Gol (Primeira fase//7/)
+    [visitante] 2025 Apertura 2025-08-10 DS Edusoccer 2-2 San Juan FC (Primeira fase//1/)  ->  2025-08-10 San Juan FC 2-2 DS Edusoccer (Primeira fase//1/)
+    [visitante] 2025 Apertura 2025-10-04 San Juan FC 2-3 DS Edusoccer (Primeira fase//10/)  ->  2025-10-04 DS Edusoccer 3-2 San Juan FC (Primeira fase//10/)
+    [gols_mandante] 2025 Apertura 2025-10-04 San Juan FC 2-3 DS Edusoccer (Primeira fase//10/)  ->  2025-10-04 DS Edusoccer 3-2 San Juan FC (Primeira fase//10/)
+    [gols_visitante] 2025 Apertura 2025-10-04 San Juan FC 2-3 DS Edusoccer (Primeira fase//10/)  ->  2025-10-04 DS Edusoccer 3-2 San Juan FC (Primeira fase//10/)
+    [fase] 2011 2011-07-27 River Plate Ponce 4-1 Mayagüez FC (Primeira fase///)  ->  2011-07-27 River Plate Ponce 4-1 Mayagüez FC (Quartas de final///)
+    [fase] 2011 2011-07-29 Leones FC (Ponce) 2-1 River Plate Ponce (Primeira fase///)  ->  2011-07-29 Leones FC (Ponce) 2-1 River Plate Ponce (Semifinal///)
+    [fase] 2023 Clausura 2023-05-20 Puerto Rico Sol 5-1 Caguas Sporting FC (Fase final//1/)  ->  2023-05-20 Puerto Rico Sol 5-1 Caguas Sporting FC (Quartas de final///)
+    [fase] 2023 Clausura 2023-05-20 Don Bosco (Porto Rico) 3-2 Mayagüez FC (Fase final//1/)  ->  2023-05-20 Don Bosco (Porto Rico) 3-2 Mayagüez FC (Quartas de final///)
+    [rodada] 2005  Gigantes de Carolina 3-1 Atléticos de Levittown (Primeira fase//4/)  ->   Gigantes de Carolina 3-1 Atléticos de Levittown (Primeira fase/2//)
+    [rodada] 2005  Fraigcomar 5-0 Vaqueros de Bayamón (Primeira fase//4/)  ->   Fraigcomar 5-0 Bayamón FC (Primeira fase/2//)
+    [rodada] 2005  Atléticos de Levittown 5-1 Vaqueros de Bayamón (Primeira fase//4/)  ->   Atléticos de Levittown 5-1 Bayamón FC (Primeira fase/2//)
+    [rodada] 2005  Fraigcomar - Gigantes de Carolina (Primeira fase//4/wo)  ->   Fraigcomar - Gigantes de Carolina (Primeira fase/2//wo)
+    [rodada] 2023 Clausura 2023-05-20 Puerto Rico Sol 5-1 Caguas Sporting FC (Fase final//1/)  ->  2023-05-20 Puerto Rico Sol 5-1 Caguas Sporting FC (Quartas de final///)
+    [rodada] 2023 Clausura 2023-05-20 Don Bosco (Porto Rico) 3-2 Mayagüez FC (Fase final//1/)  ->  2023-05-20 Don Bosco (Porto Rico) 3-2 Mayagüez FC (Quartas de final///)
+    [grupo] 2005 2005-10-23 Huracanes de Caguas 1-0 Mayagüez FC (Primeira fase//1/)  ->   Huracanes de Caguas 1-0 Mayagüez FC (Primeira fase/1/1/)
+    [grupo] 2005 2005-10-23 Academia Quintana 1-0 Magic de San Juan (Primeira fase//1/)  ->   Academia Quintana 1-0 Magic de San Juan (Primeira fase/1/1/)
+    [grupo] 2005  Huracanes de Caguas 1-0 Academia Quintana (Primeira fase//2/)  ->   Huracanes de Caguas 1-0 Academia Quintana (Primeira fase/1/2/)
+    [grupo] 2005  Magic de San Juan 3-0 Mayagüez FC (Primeira fase//2/)  ->   Magic de San Juan 3-0 Mayagüez FC (Primeira fase/1/2/)
+    [grupo] 2005 2005-11-20 Academia Quintana 2-0 Magic de San Juan (Primeira fase//3/)  ->  2005-11-20 Academia Quintana 2-0 Magic de San Juan (Primeira fase/1/3/)
+    [grupo] 2005 2005-11-20 Mayagüez FC 0-1 Huracanes de Caguas (Primeira fase//3/)  ->  2005-11-20 Mayagüez FC 0-1 Huracanes de Caguas (Primeira fase/1/3/)
+    [grupo] 2005 2005-11-27 Academia Quintana 2-0 Huracanes de Caguas (Primeira fase//4/)  ->  2005-11-27 Academia Quintana 2-0 Huracanes de Caguas (Primeira fase/1/4/)
+    [grupo] 2005  Gigantes de Carolina 3-1 Atléticos de Levittown (Primeira fase//4/)  ->   Gigantes de Carolina 3-1 Atléticos de Levittown (Primeira fase/2//)
+    [grupo] 2005  Fraigcomar 5-0 Vaqueros de Bayamón (Primeira fase//4/)  ->   Fraigcomar 5-0 Bayamón FC (Primeira fase/2//)
+    [grupo] 2005  Atléticos de Levittown 5-1 Vaqueros de Bayamón (Primeira fase//4/)  ->   Atléticos de Levittown 5-1 Bayamón FC (Primeira fase/2//)
+    [grupo] 2005  Fraigcomar - Gigantes de Carolina (Primeira fase//4/wo)  ->   Fraigcomar - Gigantes de Carolina (Primeira fase/2//wo)
+    [grupo] 2005 2005-11-20 Vaqueros de Bayamón 1-4 Gigantes de Carolina (Primeira fase//3/)  ->  2005-11-20 Bayamón FC 1-4 Gigantes de Carolina (Primeira fase/2/3/)
+    [grupo] 2005 2005-11-20 Atléticos de Levittown 0-2 Fraigcomar (Primeira fase//3/)  ->  2005-11-20 Atléticos de Levittown 0-2 Fraigcomar (Primeira fase/2/3/)
+    [grupo] 2005 2005-11-27 Gigantes de Carolina 7-2 Atléticos de Levittown (Primeira fase//4/)  ->  2005-11-27 Gigantes de Carolina 7-2 Atléticos de Levittown (Primeira fase/2/4/)
+    [grupo] 2005 2005-11-27 Fraigcomar 8-0 Vaqueros de Bayamón (Primeira fase//4/)  ->  2005-11-27 Fraigcomar 8-0 Bayamón FC (Primeira fase/2/4/)
+  datas que existiam e sumiram: 11
+    1998/99 1999-02-13 Fraigcomar x Roosevelt FC | obs nova: data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)
+    1998/99 1999-02-13 Guayacanes de Guayanilla x Atléticos de Río Piedras | obs nova: data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)
+    1998/99 1999-02-13 Sporting San Juan x Vega Alta FC | obs nova: data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)
+    1998/99 1999-02-13 Nacional de Carolina x Piratas de Cabo Rojo | obs nova: data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)
+    2005 2005-10-23 Huracanes de Caguas x Mayagüez FC | obs nova: 
+    2005 2005-10-23 Academia Quintana x Magic de San Juan | obs nova: 
+    2007 2007-06-23 Huracanes de Caguas x Fraigcomar | obs nova: data entre 23/06/2007 e 24/06/2007 (a página dá só o intervalo)
+    2007 2007-06-23 San Francisco Guaynabo x Tornados de Humacao | obs nova: data entre 23/06/2007 e 24/06/2007 (a página dá só o intervalo)
+    2007 2007-06-23 Galaxy (San Juan) x Atléticos de Levittown | obs nova: data entre 23/06/2007 e 24/06/2007 (a página dá só o intervalo)
+    2007 2007-07-28 Huracanes de Caguas x Tornados de Humacao | obs nova: data entre 28/07/2007 e 29/07/2007 (a página dá só o intervalo)
+    2007 2007-07-28 Atléticos de Levittown x Galaxy (San Juan) | obs nova: data entre 28/07/2007 e 29/07/2007 (a página dá só o intervalo)

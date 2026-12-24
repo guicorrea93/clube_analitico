@@ -1,0 +1,6 @@
+colunas de clubes no banco: ['clube_id', 'nome', 'pais_id', 'regiao', 'cidade', 'nome_completo', 'escudo', 'observacao', 'pais']
+Traceback (most recent call last):
+  File "C:\Users\guilhermecorrea\Downloads\Gui\GitHub\clube_analitico\revisao\SKN1\clubes_e_gols.py", line 27, in <module>
+    PAIS = {r['clube']: r['pais'] for r in csv.DictReader(open('data/coleta/'+SLUG+'/pacote/clubes.csv', encoding='utf-8'))}
+                                                                              ^^^^
+NameError: name 'SLUG' is not defined

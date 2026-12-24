@@ -1,0 +1,476 @@
+EDICAO 2011/12 {'ogol': 132, 'casados': 106, 'data diferente (±10)': 20, 'placar igual': 99, 'sem par no pacote': 26, 'mando trocado': 4, 'placar diferente': 7, 'casado com jogo SEM data no pacote': 2}
+EDICAO 2017/18 {'ogol': 50, 'casados': 48, 'data diferente (±10)': 20, 'placar igual': 48, 'sem par no pacote': 2}
+EDICAO 2018/19 {'ogol': 50, 'casados': 44, 'placar igual': 44, 'data diferente (±10)': 12, 'sem par no pacote': 6}
+EDICAO 2020/21 {'ogol': 98, 'nome sem mapa': 26, 'sem par no pacote': 72}
+EDICAO 2021/22 {'ogol': 88, 'casados': 83, 'data diferente (±10)': 3, 'placar igual': 78, 'ogol sem placar': 4, 'placar diferente': 1, 'sem par no pacote': 5}
+EDICAO 2022/23 {'ogol': 150, 'sem par no pacote': 13, 'casados': 137, 'placar igual': 135, 'pacote sem placar': 2}
+EDICAO 2023/24 {'ogol': 182, 'casados': 181, 'placar igual': 176, 'placar diferente': 5, 'data diferente (±10)': 8, 'sem par no pacote': 1}
+EDICAO 2024/25 {'ogol': 182, 'sem par no pacote': 182}
+EDICAO 2025/26 {'ogol': 182, 'nome sem mapa': 50, 'sem par no pacote': 132}
+TOTAL {'ogol': 1114, 'casados': 599, 'data diferente (±10)': 63, 'placar igual': 580, 'sem par no pacote': 439, 'mando trocado': 4, 'placar diferente': 13, 'casado com jogo SEM data no pacote': 2, 'nome sem mapa': 76, 'ogol sem placar': 4, 'pacote sem placar': 2}
+nomes do ogol sem mapa: [(('Loyola', 'Ol. de Cayenne'), 1), (('Arc en Ciel', 'US Matoury'), 1), (('Loyola', 'AJ Saint-Georges'), 1), (('CSC de Cayenne', 'Arc en Ciel'), 1), (('Arc en Ciel', 'ASC Ouest'), 1), (('ASC Rémire', 'Arc en Ciel'), 1), (('ASC Agouado', 'Loyola'), 1), (('US Sinnamary', 'Loyola'), 1), (('AJ Saint-Georges', 'Loyola'), 1), (('US Matoury', 'Arc en Ciel'), 1), (('Loyola', 'Etoile Matoury'), 1), (('Arc en Ciel', 'CSC de Cayenne'), 1), (('Loyola', 'SC Kourou'), 1), (('Loyola', 'Oyapock'), 1), (('ASC Ouest', 'Arc en Ciel'), 1), (('Etoile Matoury', 'Loyola'), 1), (('SC Kourou', 'Loyola'), 1), (('Arc en Ciel', 'ASC Le Geldar'), 1), (('Arc en Ciel', 'Grand Santi'), 1), (('Loyola', 'US Sinnamary'), 1), (('Oyapock', 'Loyola'), 1), (('Grand Santi', 'Arc en Ciel'), 1), (('Arc en Ciel', 'ASC Rémire'), 1), (('Loyola', 'ASC Agouado'), 1), (('ASC Le Geldar', 'Arc en Ciel'), 1), (('Ol. de Cayenne', 'Loyola'), 1), (('ASC Armire', 'ASC Le Geldar'), 1), (('ASC Agouado', "Aigles D'Or De Mana"), 1), (('CSC de Cayenne', 'ASC Armire'), 1), (("Aigles D'Or De Mana", 'ASC Rémire'), 1)]
+sem par | 2011/12 | 2011-09-17 | Olympique de Cayenne | FC Oyapock | 0-0 | https://www.ogol.com.br/jogo/2011-09-17-ol-de-cayenne-oyapock/1922273
+sem par | 2011/12 | 2011-10-01 | CSC de Cayenne | FC Oyapock | 4-0 | https://www.ogol.com.br/jogo/2011-10-01-csc-de-cayenne-oyapock/1922279
+mando | 2011/12 | 2011-10-28 | AOJ Mana | CSC de Cayenne | 2-2 | https://www.ogol.com.br/jogo/2011-10-22-csc-de-cayenne-ao-javouhey-de-mana/1922352
+placar | 2011/12 | 2011-10-28 | AOJ Mana | CSC de Cayenne | pacote 2-2 | ogol 1-1 |  |  | https://www.ogol.com.br/jogo/2011-10-22-csc-de-cayenne-ao-javouhey-de-mana/1922352
+sem par | 2011/12 | 2011-10-22 | ASC Le Geldar | FC Oyapock | 4-0 | https://www.ogol.com.br/jogo/2011-10-22-asc-le-geldar-oyapock/1922285
+placar | 2011/12 | 2011-11-05 | ASC Black Stars | CSC de Cayenne | pacote 1-0 | ogol 1-1 |  |  | https://www.ogol.com.br/jogo/2011-10-29-asc-black-stars-csc-de-cayenne/1922294
+sem par | 2011/12 | 2011-10-29 | FC Oyapock | EF Iracoubo | 0-1 | https://www.ogol.com.br/jogo/2011-10-29-oyapock-ef-iracoubo/1922290
+sem par | 2011/12 | 2011-11-05 | FC Oyapock | AOJ Mana | 1-0 | https://www.ogol.com.br/jogo/2011-11-05-oyapock-ao-javouhey-de-mana/1922297
+mando | 2011/12 | 2011-11-26 | CSC de Cayenne | ASC Remire | 3-3 | https://www.ogol.com.br/jogo/2011-11-18-asc-remire-csc-de-cayenne/1922366
+placar | 2011/12 | 2011-11-26 | CSC de Cayenne | ASC Remire | pacote 3-3 | ogol 0-4 |  |  | https://www.ogol.com.br/jogo/2011-11-18-asc-remire-csc-de-cayenne/1922366
+sem par | 2011/12 | 2011-11-19 | ASC Black Stars | FC Oyapock | 1-0 | https://www.ogol.com.br/jogo/2011-11-19-asc-black-stars-oyapock/1922304
+sem par | 2011/12 | 2011-11-27 | ASC Agouado | FC Oyapock | 3-1 | https://www.ogol.com.br/jogo/2011-11-27-asc-agouado-oyapock/1922311
+sem par | 2011/12 | 2011-12-03 | FC Oyapock | ASC Remire | 1-2 | https://www.ogol.com.br/jogo/2011-12-03-oyapock-asc-remire/1922317
+mando | 2011/12 | 2011-12-14 | CSC de Cayenne | AJ Saint-Georges | 0-3 | https://www.ogol.com.br/jogo/2011-12-09-aj-saint-georges-csc-de-cayenne/1922386
+placar | 2011/12 | 2011-12-14 | CSC de Cayenne | AJ Saint-Georges | pacote 0-3 | ogol 0-1 | awd | decidido fora de campo; awarded 0-3, originally 4-0 | https://www.ogol.com.br/jogo/2011-12-09-aj-saint-georges-csc-de-cayenne/1922386
+sem par | 2011/12 | 2011-12-10 | FC Oyapock | US Macouria | 2-1 | https://www.ogol.com.br/jogo/2011-12-10-oyapock-us-macouria/1922323
+sem par | 2011/12 | 2011-12-16 | CSC de Cayenne | ASC Le Geldar | 1-2 | https://www.ogol.com.br/jogo/2011-12-16-csc-de-cayenne-asc-le-geldar/1922396
+sem par | 2011/12 | 2012-01-21 | AJ Saint-Georges | FC Oyapock | 4-1 | https://www.ogol.com.br/jogo/2012-01-21-aj-saint-georges-oyapock/1922333
+placar | 2011/12 | 2012-02-02 | US Matoury | ASC Black Stars | pacote 2-0 | ogol 2-1 |  |  | https://www.ogol.com.br/jogo/2012-02-02-us-matoury-asc-black-stars/1922336
+sem par | 2011/12 | 2012-02-11 | AOJ Mana | CSC de Cayenne | 2-0 | https://www.ogol.com.br/jogo/2012-02-11-ao-javouhey-de-mana-csc-de-cayenne/1922291
+sem par | 2011/12 | 2012-02-11 | FC Oyapock | ASC Le Geldar | 0-4 | https://www.ogol.com.br/jogo/2012-02-11-oyapock-asc-le-geldar/1922343
+sem par | 2011/12 | 2012-02-18 | US Matoury | FC Oyapock | 2-1 | https://www.ogol.com.br/jogo/2012-02-18-us-matoury-oyapock/1922328
+sem par | 2011/12 | 2012-03-03 | EF Iracoubo | FC Oyapock | 3-0 | https://www.ogol.com.br/jogo/2012-03-03-ef-iracoubo-oyapock/1922351
+placar | 2011/12 | 2012-03-17 | CSC de Cayenne | ASC Black Stars | pacote 1-1 | ogol 1-2 |  |  | https://www.ogol.com.br/jogo/2012-03-09-csc-de-cayenne-asc-black-stars/1922358
+sem par | 2011/12 | 2012-03-17 | AOJ Mana | FC Oyapock | 0-1 | https://www.ogol.com.br/jogo/2012-03-17-ao-javouhey-de-mana-oyapock/1922357
+mando | 2011/12 | 2012-03-30 | ASC Remire | CSC de Cayenne | 1-1 | https://www.ogol.com.br/jogo/2012-03-23-csc-de-cayenne-asc-remire/1922306
+placar | 2011/12 | 2012-03-30 | ASC Remire | CSC de Cayenne | pacote 1-1 | ogol 1-0 |  |  | https://www.ogol.com.br/jogo/2012-03-23-csc-de-cayenne-asc-remire/1922306
+sem par | 2011/12 | 2012-03-24 | FC Oyapock | ASC Black Stars | 0-1 | https://www.ogol.com.br/jogo/2012-03-24-oyapock-asc-black-stars/1922364
+sem par | 2011/12 | 2012-03-31 | FC Oyapock | ASC Agouado | 0-0 | https://www.ogol.com.br/jogo/2012-03-31-oyapock-asc-agouado/1922370
+sem par | 2011/12 | 2012-04-14 | ASC Remire | FC Oyapock | 3-0 | https://www.ogol.com.br/jogo/2012-04-14-asc-remire-oyapock/1922377
+sem par | 2011/12 | 2012-04-20 | CSC de Cayenne | AJ Saint-Georges | 0-2 | https://www.ogol.com.br/jogo/2012-04-20-csc-de-cayenne-aj-saint-georges/1922324
+sem par | 2011/12 | 2012-04-21 | US Macouria | FC Oyapock | 0-2 | https://www.ogol.com.br/jogo/2012-04-21-us-macouria-oyapock/1922383
+sem par | 2011/12 | 2012-04-28 | FC Oyapock | CSC de Cayenne | 1-1 | https://www.ogol.com.br/jogo/2012-04-28-oyapock-csc-de-cayenne/1922339
+sem par | 2011/12 | 2012-05-05 | ASC Le Geldar | CSC de Cayenne | 5-0 | https://www.ogol.com.br/jogo/2012-05-05-asc-le-geldar-csc-de-cayenne/1922271
+sem par | 2011/12 | 2012-05-05 | FC Oyapock | US Matoury | 1-2 | https://www.ogol.com.br/jogo/2012-05-05-oyapock-us-matoury/1922388
+sem par | 2011/12 | 2012-05-12 | FC Oyapock | AJ Saint-Georges | 3-0 | https://www.ogol.com.br/jogo/2012-05-12-oyapock-aj-saint-georges/1922393
+sem par | 2011/12 | 2012-05-19 | FC Oyapock | Olympique de Cayenne | 1-2 | https://www.ogol.com.br/jogo/2012-05-19-oyapock-ol-de-cayenne/1922398
+sem par | 2017/18 | 2017-11-25 | Kourou FC | ASU Grand Santi | 1-3 | https://www.ogol.com.br/jogo/2017-11-25-kourou-fc-grand-santi/6070239
+sem par | 2017/18 | 2017-11-25 | US Sinnamary | CSC de Cayenne | 1-0 | https://www.ogol.com.br/jogo/2017-11-25-us-sinnamary-csc-de-cayenne/6070244
+sem par | 2018/19 | 2018-10-20 | ASC Ouest | ASC Agouado | 0-1 | https://www.ogol.com.br/jogo/2018-10-20-asc-ouest-asc-agouado/7205491
+sem par | 2018/19 | 2018-10-20 | US Sinnamary | ASC Le Geldar | 1-1 | https://www.ogol.com.br/jogo/2018-10-20-us-sinnamary-asc-le-geldar/7205492
+sem par | 2018/19 | 2018-10-20 | AS Etoile Matoury | US Matoury | 2-0 | https://www.ogol.com.br/jogo/2018-10-20-etoile-matoury-us-matoury/7205493
+sem par | 2018/19 | 2018-11-03 | Kourou FC | ASU Grand Santi | 2-0 | https://www.ogol.com.br/jogo/2018-11-03-kourou-fc-grand-santi/7205505
+sem par | 2018/19 | 2018-11-10 | ASU Grand Santi | US Matoury | 2-1 | https://www.ogol.com.br/jogo/2018-11-10-grand-santi-us-matoury/7205511
+sem par | 2018/19 | 2018-11-24 | ASC Agouado | AJ Saint-Georges | 2-1 | https://www.ogol.com.br/jogo/2018-11-24-asc-agouado-aj-saint-georges/7205517
+sem par | 2020/21 | 2020-11-20 | CSC de Cayenne | ASC Remire | 1-1 | https://www.ogol.com.br/jogo/2020-11-20-csc-de-cayenne-asc-remire/7881595
+sem par | 2020/21 | 2020-11-21 | SC Kouroucien | ASC Agouado | 3-4 | https://www.ogol.com.br/jogo/2020-11-21-sc-kourou-asc-agouado/7881597
+sem par | 2020/21 | 2020-11-27 | Olympique de Cayenne | SC Kouroucien | 4-2 | https://www.ogol.com.br/jogo/2020-11-27-ol-de-cayenne-sc-kourou/7881599
+sem par | 2020/21 | 2020-11-28 | ASC Le Geldar | CSC de Cayenne | 2-0 | https://www.ogol.com.br/jogo/2020-11-28-asc-le-geldar-csc-de-cayenne/7881601
+sem par | 2020/21 | 2020-11-28 | ASC Agouado | AS Etoile Matoury | 4-4 | https://www.ogol.com.br/jogo/2020-11-28-asc-agouado-etoile-matoury/7881603
+sem par | 2020/21 | 2020-12-05 | US Matoury | ASU Grand Santi | 0-1 | https://www.ogol.com.br/jogo/2020-12-05-us-matoury-grand-santi/7881605
+sem par | 2020/21 | 2020-12-05 | ASC Ouest | ASC Le Geldar | 0-2 | https://www.ogol.com.br/jogo/2020-12-05-asc-ouest-asc-le-geldar/7881606
+sem par | 2020/21 | 2020-12-05 | AJ Saint-Georges | FC Oyapock | 3-1 | https://www.ogol.com.br/jogo/2020-12-05-aj-saint-georges-oyapock/7881607
+sem par | 2020/21 | 2020-12-05 | US Sinnamary | ASC Agouado | 5-1 | https://www.ogol.com.br/jogo/2020-12-05-us-sinnamary-asc-agouado/7881608
+sem par | 2020/21 | 2020-12-06 | AS Etoile Matoury | Olympique de Cayenne | 0-3 | https://www.ogol.com.br/jogo/2020-12-06-etoile-matoury-ol-de-cayenne/7881609
+sem par | 2020/21 | 2020-12-12 | SC Kouroucien | AJ Saint-Georges | 0-1 | https://www.ogol.com.br/jogo/2020-12-12-sc-kourou-aj-saint-georges/7881613
+sem par | 2020/21 | 2020-12-12 | Olympique de Cayenne | US Sinnamary | 2-0 | https://www.ogol.com.br/jogo/2020-12-12-ol-de-cayenne-us-sinnamary/7881615
+sem par | 2020/21 | 2021-01-23 | AJ Saint-Georges | US Sinnamary | 1-1 | https://www.ogol.com.br/jogo/2021-01-23-aj-saint-georges-us-sinnamary/7881619
+sem par | 2020/21 | 2021-02-06 | ASC Le Geldar | ASU Grand Santi | 0-2 | https://www.ogol.com.br/jogo/2021-02-06-asc-le-geldar-grand-santi/7881622
+sem par | 2020/21 | 2021-02-06 | ASC Ouest | CSC de Cayenne | 2-1 | https://www.ogol.com.br/jogo/2021-02-06-asc-ouest-csc-de-cayenne/7881623
+sem par | 2020/21 | 2021-02-06 | FC Oyapock | Olympique de Cayenne | 3-2 | https://www.ogol.com.br/jogo/2021-02-06-oyapock-ol-de-cayenne/7881625
+sem par | 2020/21 | 2021-02-06 | AS Etoile Matoury | SC Kouroucien | 2-2 | https://www.ogol.com.br/jogo/2021-02-06-etoile-matoury-sc-kourou/7881626
+sem par | 2020/21 | 2021-02-27 | ASC Le Geldar | ASC Remire | 1-1 | https://www.ogol.com.br/jogo/2021-02-27-asc-le-geldar-asc-remire/7881629
+sem par | 2020/21 | 2021-02-27 | AS Etoile Matoury | AJ Saint-Georges | 1-0 | https://www.ogol.com.br/jogo/2021-02-27-etoile-matoury-aj-saint-georges/7881631
+sem par | 2020/21 | 2021-02-27 | SC Kouroucien | US Sinnamary | 0-1 | https://www.ogol.com.br/jogo/2021-02-27-sc-kourou-us-sinnamary/7881632
+sem par | 2020/21 | 2021-02-27 | Olympique de Cayenne | ASC Agouado | 3-0 | https://www.ogol.com.br/jogo/2021-02-27-ol-de-cayenne-asc-agouado/7881634
+sem par | 2020/21 | 2021-02-27 | ASC Ouest | US Matoury | 1-1 | https://www.ogol.com.br/jogo/2021-02-27-asc-ouest-us-matoury/7881630
+sem par | 2020/21 | 2021-03-05 | AJ Saint-Georges | Olympique de Cayenne | 3-1 | https://www.ogol.com.br/jogo/2021-03-05-aj-saint-georges-ol-de-cayenne/7881637
+sem par | 2020/21 | 2021-03-06 | US Matoury | ASC Le Geldar | 4-2 | https://www.ogol.com.br/jogo/2021-03-06-us-matoury-asc-le-geldar/7881638
+sem par | 2020/21 | 2021-03-06 | ASU Grand Santi | CSC de Cayenne | 1-0 | https://www.ogol.com.br/jogo/2021-03-06-grand-santi-csc-de-cayenne/7881639
+sem par | 2020/21 | 2021-03-06 | FC Oyapock | SC Kouroucien | 4-2 | https://www.ogol.com.br/jogo/2021-03-06-oyapock-sc-kourou/7881641
+sem par | 2020/21 | 2021-03-06 | US Sinnamary | AS Etoile Matoury | 4-0 | https://www.ogol.com.br/jogo/2021-03-06-us-sinnamary-etoile-matoury/7881642
+sem par | 2020/21 | 2021-03-10 | ASC Ouest | ASU Grand Santi | 3-4 | https://www.ogol.com.br/jogo/2021-03-10-asc-ouest-grand-santi/7881618
+sem par | 2020/21 | 2021-03-13 | AS Etoile Matoury | FC Oyapock | 4-0 | https://www.ogol.com.br/jogo/2021-03-13-etoile-matoury-oyapock/7881620
+sem par | 2020/21 | 2021-03-16 | ASC Remire | US Matoury | 0-5 | https://www.ogol.com.br/jogo/2021-03-16-asc-remire-us-matoury/7881628
+sem par | 2020/21 | 2021-03-20 | CSC de Cayenne | ASC Le Geldar | 0-3 | https://www.ogol.com.br/jogo/2021-03-20-csc-de-cayenne-asc-le-geldar/7881645
+sem par | 2020/21 | 2021-03-20 | AS Etoile Matoury | ASC Agouado | 3-1 | https://www.ogol.com.br/jogo/2021-03-20-etoile-matoury-asc-agouado/7881647
+sem par | 2020/21 | 2021-03-20 | US Sinnamary | FC Oyapock | DA | https://www.ogol.com.br/jogo/2021-03-20-us-sinnamary-oyapock/7881648
+sem par | 2020/21 | 2021-03-21 | SC Kouroucien | Olympique de Cayenne | 1-0 | https://www.ogol.com.br/jogo/2021-03-21-sc-kourou-ol-de-cayenne/7881646
+sem par | 2020/21 | 2021-03-27 | FC Oyapock | AJ Saint-Georges | 4-2 | https://www.ogol.com.br/jogo/2021-03-27-oyapock-aj-saint-georges/7881654
+sem par | 2020/21 | 2021-04-03 | ASU Grand Santi | ASC Remire | 3-1 | https://www.ogol.com.br/jogo/2021-04-03-grand-santi-asc-remire/7881612
+sem par | 2020/21 | 2021-04-09 | Olympique de Cayenne | AS Etoile Matoury | 3-0 | https://www.ogol.com.br/jogo/2021-04-09-ol-de-cayenne-etoile-matoury/7881656
+sem par | 2020/21 | 2021-04-10 | ASC Agouado | US Sinnamary | 1-3 | https://www.ogol.com.br/jogo/2021-04-10-asc-agouado-us-sinnamary/7881655
+sem par | 2020/21 | 2021-04-10 | US Matoury | CSC de Cayenne | 2-2 | https://www.ogol.com.br/jogo/2021-04-10-us-matoury-csc-de-cayenne/7881660
+sem par | 2020/21 | 2021-04-23 | AJ Saint-Georges | SC Kouroucien | 4-4 | https://www.ogol.com.br/jogo/2021-04-23-aj-saint-georges-sc-kourou/7881657
+sem par | 2020/21 | 2021-04-24 | US Sinnamary | Olympique de Cayenne | 2-2 | https://www.ogol.com.br/jogo/2021-04-24-us-sinnamary-ol-de-cayenne/7881659
+sem par | 2020/21 | 2021-05-01 | FC Oyapock | US Sinnamary | 2-0 | https://www.ogol.com.br/jogo/2021-05-01-oyapock-us-sinnamary/7881602
+sem par | 2020/21 | 2021-05-08 | Olympique de Cayenne | FC Oyapock | 4-1 | https://www.ogol.com.br/jogo/2021-05-08-ol-de-cayenne-oyapock/7881666
+sem par | 2020/21 | 2021-05-12 | CSC de Cayenne | US Matoury | 0-5 | https://www.ogol.com.br/jogo/2021-05-12-csc-de-cayenne-us-matoury/7881617
+sem par | 2020/21 | 2021-05-13 | ASC Remire | ASU Grand Santi | ANU | https://www.ogol.com.br/jogo/2021-05-13-asc-remire-grand-santi/7881662
+sem par | 2020/21 | 2021-05-15 | AJ Saint-Georges | ASC Agouado | ANU | https://www.ogol.com.br/jogo/2021-05-15-aj-saint-georges-asc-agouado/7881624
+sem par | 2020/21 | 2021-05-15 | ASU Grand Santi | US Matoury | ANU | https://www.ogol.com.br/jogo/2021-05-15-grand-santi-us-matoury/7881651
+sem par | 2020/21 | 2021-05-15 | ASC Le Geldar | ASC Ouest | ANU | https://www.ogol.com.br/jogo/2021-05-15-asc-le-geldar-asc-ouest/7881652
+sem par | 2020/21 | 2021-05-22 | ASC Remire | ASC Ouest | ANU | https://www.ogol.com.br/jogo/2021-05-22-asc-remire-asc-ouest/7881600
+sem par | 2020/21 | 2021-05-22 | ASC Agouado | FC Oyapock | ANU | https://www.ogol.com.br/jogo/2021-05-22-asc-agouado-oyapock/7881614
+sem par | 2020/21 | 2021-05-22 | FC Oyapock | ASC Agouado | ANU | https://www.ogol.com.br/jogo/2021-05-22-oyapock-asc-agouado/7881658
+sem par | 2020/21 | 2021-05-29 | ASC Agouado | AJ Saint-Georges | ANU | https://www.ogol.com.br/jogo/2021-05-29-asc-agouado-aj-saint-georges/7881665
+sem par | 2020/21 | 2021-05-29 | SC Kouroucien | AS Etoile Matoury | ANU | https://www.ogol.com.br/jogo/2021-05-29-sc-kourou-etoile-matoury/7881667
+sem par | 2020/21 | 2021-05-29 | US Matoury | ASC Remire | ANU | https://www.ogol.com.br/jogo/2021-05-29-us-matoury-asc-remire/7881668
+sem par | 2020/21 | 2021-05-29 | ASU Grand Santi | ASC Le Geldar | ANU | https://www.ogol.com.br/jogo/2021-05-29-grand-santi-asc-le-geldar/7881669
+sem par | 2020/21 | 2021-05-29 | ASC Ouest | ASC Remire | ANU | https://www.ogol.com.br/jogo/2021-05-29-asc-ouest-asc-remire/7881644
+sem par | 2020/21 | 2021-05-29 | CSC de Cayenne | ASC Ouest | ANU | https://www.ogol.com.br/jogo/2021-05-29-csc-de-cayenne-asc-ouest/7881670
+sem par | 2020/21 | 2021-06-05 | ASC Remire | ASC Le Geldar | ANU | https://www.ogol.com.br/jogo/2021-06-05-asc-remire-asc-le-geldar/7881671
+sem par | 2020/21 | 2021-06-05 | US Matoury | ASC Ouest | ANU | https://www.ogol.com.br/jogo/2021-06-05-us-matoury-asc-ouest/7881673
+sem par | 2020/21 | 2021-06-05 | ASC Agouado | Olympique de Cayenne | ANU | https://www.ogol.com.br/jogo/2021-06-05-asc-agouado-ol-de-cayenne/7881675
+sem par | 2020/21 | 2021-06-05 | US Sinnamary | SC Kouroucien | ANU | https://www.ogol.com.br/jogo/2021-06-05-us-sinnamary-sc-kourou/7881676
+sem par | 2020/21 | 2021-06-06 | AJ Saint-Georges | AS Etoile Matoury | ANU | https://www.ogol.com.br/jogo/2021-06-06-aj-saint-georges-etoile-matoury/7881672
+sem par | 2020/21 | 2021-06-12 | CSC de Cayenne | ASU Grand Santi | ANU | https://www.ogol.com.br/jogo/2021-06-12-csc-de-cayenne-grand-santi/7881679
+sem par | 2020/21 | 2021-06-12 | SC Kouroucien | FC Oyapock | ANU | https://www.ogol.com.br/jogo/2021-06-12-sc-kourou-oyapock/7881682
+sem par | 2020/21 | 2021-06-12 | AS Etoile Matoury | US Sinnamary | ANU | https://www.ogol.com.br/jogo/2021-06-12-etoile-matoury-us-sinnamary/7881683
+sem par | 2020/21 | 2021-06-12 | ASC Le Geldar | US Matoury | ANU | https://www.ogol.com.br/jogo/2021-06-12-asc-le-geldar-us-matoury/7881684
+sem par | 2020/21 | 2021-06-13 | Olympique de Cayenne | AJ Saint-Georges | ANU | https://www.ogol.com.br/jogo/2021-06-13-ol-de-cayenne-aj-saint-georges/7881680
+sem par | 2020/21 | 2021-06-19 | ASU Grand Santi | ASC Ouest | ANU | https://www.ogol.com.br/jogo/2021-06-19-grand-santi-asc-ouest/7881685
+sem par | 2020/21 | 2021-06-19 | ASC Remire | CSC de Cayenne | ANU | https://www.ogol.com.br/jogo/2021-06-19-asc-remire-csc-de-cayenne/7881686
+sem par | 2020/21 | 2021-06-19 | ASC Agouado | SC Kouroucien | ANU | https://www.ogol.com.br/jogo/2021-06-19-asc-agouado-sc-kourou/7881691
+sem par | 2020/21 | 2021-06-19 | US Sinnamary | AJ Saint-Georges | ANU | https://www.ogol.com.br/jogo/2021-06-19-us-sinnamary-aj-saint-georges/7881688
+sem par | 2020/21 | 2021-06-19 | FC Oyapock | AS Etoile Matoury | ANU | https://www.ogol.com.br/jogo/2021-06-19-oyapock-etoile-matoury/7881689
+placar | 2021/22 | 2022-02-05 | FC Oyapock | AJ Saint-Georges | pacote 0-3 | ogol 0-2 | awd | decidido fora de campo; awarded 0-3 | https://www.ogol.com.br/jogo/2022-02-05-oyapock-aj-saint-georges/8545805
+sem par | 2021/22 | 2022-03-30 | US Sinnamary | EF Iracoubo | 1-0 | https://www.ogol.com.br/jogo/2022-03-30-us-sinnamary-ef-iracoubo/8545804
+sem par | 2021/22 | 2022-04-30 | ASC Agouado | US Matoury |  | https://www.ogol.com.br/jogo/2022-04-30-asc-agouado-us-matoury/8545833
+sem par | 2021/22 | 2022-05-15 | EF Iracoubo | AJ Saint-Georges |  | https://www.ogol.com.br/jogo/2022-05-15-ef-iracoubo-aj-saint-georges/8545825
+sem par | 2021/22 | 2022-05-21 | ASC Agouado | AJ Saint-Georges |  | https://www.ogol.com.br/jogo/2022-05-21-asc-agouado-aj-saint-georges/8545795
+sem par | 2021/22 | 2022-05-29 | AJ Saint-Georges | ASC Agouado |  | https://www.ogol.com.br/jogo/2022-05-29-aj-saint-georges-asc-agouado/8545820
+sem par | 2022/23 | 2022-01-14 | SC Kouroucien | CSC de Cayenne | 0-3 | https://www.ogol.com.br/jogo/2022-01-14-sc-kourou-csc-de-cayenne/9973709
+sem par | 2022/23 | 2022-01-14 | AS Etoile Matoury | ASC Agouado | 9-1 | https://www.ogol.com.br/jogo/2022-01-14-etoile-matoury-asc-agouado/9973713
+sem par | 2022/23 | 2022-01-14 | Olympique de Cayenne | US Sinnamary | 2-4 | https://www.ogol.com.br/jogo/2022-01-14-ol-de-cayenne-us-sinnamary/9973648
+sem par | 2022/23 | 2022-01-15 | ASU Grand Santi | Dynamo de Soula | 1-1 | https://www.ogol.com.br/jogo/2022-01-15-grand-santi-dynamo-de-soula/9973638
+sem par | 2022/23 | 2022-01-18 | CSC de Cayenne | AJ Saint-Georges | 2-2 | https://www.ogol.com.br/jogo/2022-01-18-csc-de-cayenne-aj-saint-georges/9973714
+sem par | 2022/23 | 2022-01-21 | ASC Remire | ASU Grand Santi | 0-3 | https://www.ogol.com.br/jogo/2022-01-21-asc-remire-grand-santi/9973649
+sem par | 2022/23 | 2022-01-21 | ASC Agouado | CSC de Cayenne | 2-1 | https://www.ogol.com.br/jogo/2022-01-21-asc-agouado-csc-de-cayenne/9973726
+sem par | 2022/23 | 2022-01-21 | US Matoury | AJ Saint-Georges | 0-4 | https://www.ogol.com.br/jogo/2022-01-21-us-matoury-aj-saint-georges/9973727
+sem par | 2022/23 | 2022-02-11 | USL Montjoly | Loyola OC | 0-8 | https://www.ogol.com.br/jogo/2022-02-11-montjoly-loyola-omnisports/9973728
+sem par | 2022/23 | 2022-02-18 | Dynamo de Soula | ASC Le Geldar | 1-4 | https://www.ogol.com.br/jogo/2022-02-18-dynamo-de-soula-asc-le-geldar/9973650
+sem par | 2022/23 | 2022-03-05 | USC Montsinery | ASC Le Geldar | 3-0 | https://www.ogol.com.br/jogo/2022-03-05-montsinery-asc-le-geldar/9973634
+sem par | 2022/23 | 2022-03-11 | AS Etoile Matoury | ASC Ouest | 1-0 | https://www.ogol.com.br/jogo/2022-03-11-etoile-matoury-asc-ouest/9973729
+sem par | 2022/23 | 2022-06-07 | AS Etoile Matoury | ASC Le Geldar | 3-0 | https://www.ogol.com.br/jogo/2022-06-07-etoile-matoury-asc-le-geldar/9974025
+pacote sem placar | 2022/23 | 2023-02-18 | ASC Agouado | USL Montjoly | awd | ogol 0-0 | decidido fora de campo; derrota dada aos dois clubes (0-0 para o ASC Agouado e 0 | https://www.ogol.com.br/jogo/2023-02-18-asc-agouado-montjoly/9973747
+pacote sem placar | 2022/23 | 2023-05-06 | ASC Agouado | AJ Saint-Georges | awd | ogol 5-0 | placar em campo 5-0; derrota dada aos dois clubes (0-0 para o ASC Agouado e 0-5  | https://www.ogol.com.br/jogo/2023-05-06-asc-agouado-aj-saint-georges/9973739
+placar | 2023/24 | 2024-01-27 | USC Montsinery | ASC Remire | pacote 0-3 | ogol 0-0 | awd | decidido fora de campo; awarded 0-3 | https://www.ogol.com.br/jogo/2024-01-27-montsinery-asc-remire/10175545
+placar | 2023/24 | 2024-02-10 | AJ Saint-Georges | CSC de Cayenne | pacote 0-3 | ogol 3-3 | awd | decidido fora de campo; awarded 0-3 | https://www.ogol.com.br/jogo/2024-02-10-aj-saint-georges-csc-de-cayenne/10175549
+placar | 2023/24 | 2024-02-24 | ASC Remire | ASC Karib | pacote 3-0 | ogol 0-1 | awd | decidido fora de campo; awarded 3-0, originally 0-1 | https://www.ogol.com.br/jogo/2024-02-24-asc-remire-asc-karib/10175551
+placar | 2023/24 | 2024-03-17 | Olympique de Cayenne | ASL Sport Guyanais | pacote 0-3 | ogol 4-2 | awd | decidido fora de campo; awarded 0-3, originally 4-2 | https://www.ogol.com.br/jogo/2024-03-17-ol-de-cayenne-sport-guyanais/10175573
+sem par | 2023/24 | 2024-04-20 | ASU Grand Santi | USC Montsinery | 0-3 | https://www.ogol.com.br/jogo/2024-04-20-grand-santi-montsinery/10175579
+placar | 2023/24 | 2024-04-28 | SC Kouroucien | Loyola OC | pacote 0-3 | ogol 3-1 | awd | decidido fora de campo; awarded 0-3, originally 3-1 | https://www.ogol.com.br/jogo/2024-04-28-sc-kourou-loyola-omnisports/10175595
+sem par | 2024/25 | 2024-09-12 | ASC Remire | Olympique de Cayenne | 1-3 | https://www.ogol.com.br/jogo/2024-09-12-asc-remire-ol-de-cayenne/10786931
+sem par | 2024/25 | 2024-09-14 | SC Kouroucien | ASU Grand Santi | 3-2 | https://www.ogol.com.br/jogo/2024-09-14-sc-kourou-grand-santi/10786932
+sem par | 2024/25 | 2024-09-14 | CSC de Cayenne | Loyola OC | 2-1 | https://www.ogol.com.br/jogo/2024-09-14-csc-de-cayenne-loyola-omnisports/10786933
+sem par | 2024/25 | 2024-09-14 | ASC Karib | USC Montsinery | 4-1 | https://www.ogol.com.br/jogo/2024-09-14-asc-karib-montsinery/10786934
+sem par | 2024/25 | 2024-09-14 | US Matoury | US Sinnamary | 1-1 | https://www.ogol.com.br/jogo/2024-09-14-us-matoury-us-sinnamary/10786935
+sem par | 2024/25 | 2024-09-14 | ASC Agouado | ASC Le Geldar | 4-1 | https://www.ogol.com.br/jogo/2024-09-14-asc-agouado-asc-le-geldar/10786936
+sem par | 2024/25 | 2024-09-21 | US Sinnamary | ASC Remire | 3-1 | https://www.ogol.com.br/jogo/2024-09-21-us-sinnamary-asc-remire/10786939
+sem par | 2024/25 | 2024-09-28 | Olympique de Cayenne | CSC de Cayenne | 1-2 | https://www.ogol.com.br/jogo/2024-09-28-ol-de-cayenne-csc-de-cayenne/10786941
+sem par | 2024/25 | 2024-09-28 | USC Montsinery | US Matoury | 2-7 | https://www.ogol.com.br/jogo/2024-09-28-montsinery-us-matoury/10786942
+sem par | 2024/25 | 2024-09-28 | ASC Le Geldar | ASC Karib | 1-2 | https://www.ogol.com.br/jogo/2024-09-28-asc-le-geldar-asc-karib/10786943
+sem par | 2024/25 | 2024-10-12 | AJ Saint-Georges | ASU Grand Santi | 1-0 | https://www.ogol.com.br/jogo/2024-10-12-aj-saint-georges-grand-santi/10786947
+sem par | 2024/25 | 2024-10-12 | SC Kouroucien | Olympique de Cayenne | 3-3 | https://www.ogol.com.br/jogo/2024-10-12-sc-kourou-ol-de-cayenne/10786948
+sem par | 2024/25 | 2024-10-13 | AS Etoile Matoury | Loyola OC | 1-2 | https://www.ogol.com.br/jogo/2024-10-13-etoile-matoury-loyola-omnisports/10786949
+sem par | 2024/25 | 2024-10-13 | ASC Karib | ASC Agouado | 1-1 | https://www.ogol.com.br/jogo/2024-10-13-asc-karib-asc-agouado/10786950
+sem par | 2024/25 | 2024-10-17 | ASC Remire | USC Montsinery | 2-0 | https://www.ogol.com.br/jogo/2024-10-17-asc-remire-montsinery/10786951
+sem par | 2024/25 | 2024-10-19 | ASC Agouado | US Matoury | 2-0 | https://www.ogol.com.br/jogo/2024-10-19-asc-agouado-us-matoury/10786952
+sem par | 2024/25 | 2024-10-19 | USC Montsinery | CSC de Cayenne | 0-3 | https://www.ogol.com.br/jogo/2024-10-19-montsinery-csc-de-cayenne/10786953
+sem par | 2024/25 | 2024-10-19 | ASC Le Geldar | ASC Remire | 2-1 | https://www.ogol.com.br/jogo/2024-10-19-asc-le-geldar-asc-remire/10786954
+sem par | 2024/25 | 2024-10-19 | Loyola OC | ASU Grand Santi | 1-1 | https://www.ogol.com.br/jogo/2024-10-19-loyola-omnisports-grand-santi/10786955
+sem par | 2024/25 | 2024-10-19 | US Sinnamary | SC Kouroucien | 3-1 | https://www.ogol.com.br/jogo/2024-10-19-us-sinnamary-sc-kourou/10786956
+sem par | 2024/25 | 2024-10-19 | ASC Karib | AJ Saint-Georges | 4-2 | https://www.ogol.com.br/jogo/2024-10-19-asc-karib-aj-saint-georges/10786957
+sem par | 2024/25 | 2024-10-19 | Olympique de Cayenne | AS Etoile Matoury | 0-1 | https://www.ogol.com.br/jogo/2024-10-19-ol-de-cayenne-etoile-matoury/10786958
+sem par | 2024/25 | 2024-10-26 | Loyola OC | SC Kouroucien | 4-0 | https://www.ogol.com.br/jogo/2024-10-26-loyola-omnisports-sc-kourou/10786940
+sem par | 2024/25 | 2024-11-02 | AJ Saint-Georges | Loyola OC | 1-1 | https://www.ogol.com.br/jogo/2024-11-02-aj-saint-georges-loyola-omnisports/10786959
+sem par | 2024/25 | 2024-11-02 | ASU Grand Santi | Olympique de Cayenne | 1-1 | https://www.ogol.com.br/jogo/2024-11-02-grand-santi-ol-de-cayenne/10786962
+sem par | 2024/25 | 2024-11-02 | CSC de Cayenne | ASC Le Geldar | 0-4 | https://www.ogol.com.br/jogo/2024-11-02-csc-de-cayenne-asc-le-geldar/10786963
+sem par | 2024/25 | 2024-11-02 | ASC Remire | ASC Agouado | 3-6 | https://www.ogol.com.br/jogo/2024-11-02-asc-remire-asc-agouado/10786964
+sem par | 2024/25 | 2024-11-02 | SC Kouroucien | USC Montsinery | 6-1 | https://www.ogol.com.br/jogo/2024-11-02-sc-kourou-montsinery/10786965
+sem par | 2024/25 | 2024-11-03 | US Matoury | ASC Karib | 2-1 | https://www.ogol.com.br/jogo/2024-11-03-us-matoury-asc-karib/10786960
+sem par | 2024/25 | 2024-11-09 | ASC Karib | ASC Remire | 0-2 | https://www.ogol.com.br/jogo/2024-11-09-asc-karib-asc-remire/10786966
+sem par | 2024/25 | 2024-11-09 | ASC Agouado | CSC de Cayenne | 3-2 | https://www.ogol.com.br/jogo/2024-11-09-asc-agouado-csc-de-cayenne/10786967
+sem par | 2024/25 | 2024-11-09 | US Sinnamary | ASU Grand Santi | 2-1 | https://www.ogol.com.br/jogo/2024-11-09-us-sinnamary-grand-santi/10786969
+sem par | 2024/25 | 2024-11-09 | ASC Le Geldar | SC Kouroucien | 3-0 | https://www.ogol.com.br/jogo/2024-11-09-asc-le-geldar-sc-kourou/10786970
+sem par | 2024/25 | 2024-11-09 | US Matoury | AJ Saint-Georges | 2-2 | https://www.ogol.com.br/jogo/2024-11-09-us-matoury-aj-saint-georges/10786971
+sem par | 2024/25 | 2024-11-09 | Olympique de Cayenne | Loyola OC | 4-1 | https://www.ogol.com.br/jogo/2024-11-09-ol-de-cayenne-loyola-omnisports/10786972
+sem par | 2024/25 | 2024-11-23 | CSC de Cayenne | ASC Karib | 1-2 | https://www.ogol.com.br/jogo/2024-11-23-csc-de-cayenne-asc-karib/10786974
+sem par | 2024/25 | 2024-11-23 | ASC Remire | US Matoury | 2-0 | https://www.ogol.com.br/jogo/2024-11-23-asc-remire-us-matoury/10786975
+sem par | 2024/25 | 2024-11-24 | AJ Saint-Georges | Olympique de Cayenne | 0-2 | https://www.ogol.com.br/jogo/2024-11-24-aj-saint-georges-ol-de-cayenne/10786973
+sem par | 2024/25 | 2024-12-01 | ASC Le Geldar | ASU Grand Santi | 2-0 | https://www.ogol.com.br/jogo/2024-12-01-asc-le-geldar-grand-santi/10786980
+sem par | 2024/25 | 2024-12-01 | US Sinnamary | Olympique de Cayenne | 3-0 | https://www.ogol.com.br/jogo/2024-12-01-us-sinnamary-ol-de-cayenne/10786981
+sem par | 2024/25 | 2024-12-01 | US Matoury | CSC de Cayenne | 1-1 | https://www.ogol.com.br/jogo/2024-12-01-us-matoury-csc-de-cayenne/10786983
+sem par | 2024/25 | 2024-12-01 | ASC Karib | SC Kouroucien | 4-2 | https://www.ogol.com.br/jogo/2024-12-01-asc-karib-sc-kourou/10786985
+sem par | 2024/25 | 2024-12-04 | ASC Remire | AJ Saint-Georges | 5-1 | https://www.ogol.com.br/jogo/2024-12-04-asc-remire-aj-saint-georges/10786982
+sem par | 2024/25 | 2024-12-07 | CSC de Cayenne | ASC Remire | 1-0 | https://www.ogol.com.br/jogo/2024-12-07-csc-de-cayenne-asc-remire/10786987
+sem par | 2024/25 | 2024-12-07 | ASU Grand Santi | ASC Agouado | 0-2 | https://www.ogol.com.br/jogo/2024-12-07-grand-santi-asc-agouado/10786988
+sem par | 2024/25 | 2024-12-07 | AS Etoile Matoury | ASC Karib | 0-2 | https://www.ogol.com.br/jogo/2024-12-07-etoile-matoury-asc-karib/10786989
+sem par | 2024/25 | 2024-12-07 | SC Kouroucien | US Matoury | 1-4 | https://www.ogol.com.br/jogo/2024-12-07-sc-kourou-us-matoury/10786990
+sem par | 2024/25 | 2024-12-07 | US Sinnamary | AJ Saint-Georges | 5-0 | https://www.ogol.com.br/jogo/2024-12-07-us-sinnamary-aj-saint-georges/10786991
+sem par | 2024/25 | 2024-12-08 | Olympique de Cayenne | USC Montsinery | 9-0 | https://www.ogol.com.br/jogo/2024-12-08-ol-de-cayenne-montsinery/10786992
+sem par | 2024/25 | 2024-12-11 | Loyola OC | ASC Le Geldar | 0-2 | https://www.ogol.com.br/jogo/2024-12-11-loyola-omnisports-asc-le-geldar/10786993
+sem par | 2024/25 | 2024-12-15 | ASU Grand Santi | AS Etoile Matoury | 0-2 | https://www.ogol.com.br/jogo/2024-12-15-grand-santi-etoile-matoury/10786944
+sem par | 2024/25 | 2024-12-19 | AJ Saint-Georges | AS Etoile Matoury | 0-5 | https://www.ogol.com.br/jogo/2024-12-19-aj-saint-georges-etoile-matoury/10786937
+sem par | 2024/25 | 2024-12-21 | US Matoury | ASC Le Geldar | 1-1 | https://www.ogol.com.br/jogo/2024-12-21-us-matoury-asc-le-geldar/10786945
+sem par | 2024/25 | 2024-12-21 | SC Kouroucien | ASC Agouado | 1-4 | https://www.ogol.com.br/jogo/2024-12-21-sc-kourou-asc-agouado/10786976
+sem par | 2024/25 | 2024-12-21 | Loyola OC | US Sinnamary | 0-3 | https://www.ogol.com.br/jogo/2024-12-21-loyola-omnisports-us-sinnamary/10786979
+sem par | 2024/25 | 2025-01-11 | ASC Agouado | AJ Saint-Georges | 3-0 | https://www.ogol.com.br/jogo/2025-01-11-asc-agouado-aj-saint-georges/10786938
+sem par | 2024/25 | 2025-01-11 | ASC Remire | SC Kouroucien | 2-3 | https://www.ogol.com.br/jogo/2025-01-11-asc-remire-sc-kourou/10786996
+sem par | 2024/25 | 2025-01-11 | US Matoury | AS Etoile Matoury | 1-2 | https://www.ogol.com.br/jogo/2025-01-11-us-matoury-etoile-matoury/10786997
+sem par | 2024/25 | 2025-01-11 | ASC Le Geldar | Olympique de Cayenne | 3-2 | https://www.ogol.com.br/jogo/2025-01-11-asc-le-geldar-ol-de-cayenne/10786998
+sem par | 2024/25 | 2025-01-18 | Olympique de Cayenne | ASC Agouado | 2-2 | https://www.ogol.com.br/jogo/2025-01-18-ol-de-cayenne-asc-agouado/10787001
+sem par | 2024/25 | 2025-01-18 | SC Kouroucien | CSC de Cayenne | 0-1 | https://www.ogol.com.br/jogo/2025-01-18-sc-kourou-csc-de-cayenne/10787003
+sem par | 2024/25 | 2025-01-18 | US Sinnamary | ASC Le Geldar | 5-1 | https://www.ogol.com.br/jogo/2025-01-18-us-sinnamary-asc-le-geldar/10787004
+sem par | 2024/25 | 2025-01-18 | ASU Grand Santi | US Matoury | 2-0 | https://www.ogol.com.br/jogo/2025-01-18-grand-santi-us-matoury/10787005
+sem par | 2024/25 | 2025-01-18 | Loyola OC | ASC Karib | 1-2 | https://www.ogol.com.br/jogo/2025-01-18-loyola-omnisports-asc-karib/10787006
+sem par | 2024/25 | 2025-01-28 | AS Etoile Matoury | ASC Remire | 3-0 | https://www.ogol.com.br/jogo/2025-01-28-etoile-matoury-asc-remire/10787002
+sem par | 2024/25 | 2025-02-01 | ASC Agouado | US Sinnamary | 1-2 | https://www.ogol.com.br/jogo/2025-02-01-asc-agouado-us-sinnamary/10787009
+sem par | 2024/25 | 2025-02-01 | CSC de Cayenne | AS Etoile Matoury | 1-2 | https://www.ogol.com.br/jogo/2025-02-01-csc-de-cayenne-etoile-matoury/10787011
+sem par | 2024/25 | 2025-02-01 | US Matoury | Loyola OC | 1-0 | https://www.ogol.com.br/jogo/2025-02-01-us-matoury-loyola-omnisports/10787012
+sem par | 2024/25 | 2025-02-02 | SC Kouroucien | AJ Saint-Georges | 1-2 | https://www.ogol.com.br/jogo/2025-02-02-sc-kourou-aj-saint-georges/10787010
+sem par | 2024/25 | 2025-02-08 | Loyola OC | ASC Remire | 2-3 | https://www.ogol.com.br/jogo/2025-02-08-loyola-omnisports-asc-remire/10787015
+sem par | 2024/25 | 2025-02-08 | AS Etoile Matoury | SC Kouroucien | 3-2 | https://www.ogol.com.br/jogo/2025-02-08-etoile-matoury-sc-kourou/10787016
+sem par | 2024/25 | 2025-02-08 | ASC Le Geldar | AJ Saint-Georges | 4-1 | https://www.ogol.com.br/jogo/2025-02-08-asc-le-geldar-aj-saint-georges/10787019
+sem par | 2024/25 | 2025-02-08 | Olympique de Cayenne | US Matoury | 1-3 | https://www.ogol.com.br/jogo/2025-02-08-ol-de-cayenne-us-matoury/10787020
+sem par | 2024/25 | 2025-02-08 | US Sinnamary | ASC Karib | 3-0 | https://www.ogol.com.br/jogo/2025-02-08-us-sinnamary-asc-karib/10787021
+sem par | 2024/25 | 2025-02-15 | US Sinnamary | CSC de Cayenne | 3-0 | https://www.ogol.com.br/jogo/2025-02-15-us-sinnamary-csc-de-cayenne/10786946
+sem par | 2024/25 | 2025-02-15 | Loyola OC | USC Montsinery | 4-0 | https://www.ogol.com.br/jogo/2025-02-15-loyola-omnisports-montsinery/10786984
+sem par | 2024/25 | 2025-02-19 | US Matoury | USC Montsinery | 2-0 | https://www.ogol.com.br/jogo/2025-02-19-us-matoury-montsinery/10787024
+sem par | 2024/25 | 2025-02-22 | AS Etoile Matoury | ASU Grand Santi | 3-1 | https://www.ogol.com.br/jogo/2025-02-22-etoile-matoury-grand-santi/10787022
+sem par | 2024/25 | 2025-02-22 | SC Kouroucien | Loyola OC | 1-1 | https://www.ogol.com.br/jogo/2025-02-22-sc-kourou-loyola-omnisports/10787027
+sem par | 2024/25 | 2025-03-01 | CSC de Cayenne | Olympique de Cayenne | 1-4 | https://www.ogol.com.br/jogo/2025-03-01-csc-de-cayenne-ol-de-cayenne/10787023
+sem par | 2024/25 | 2025-03-08 | USC Montsinery | US Sinnamary | 2-9 | https://www.ogol.com.br/jogo/2025-03-08-montsinery-us-sinnamary/10786995
+sem par | 2024/25 | 2025-03-08 | ASC Agouado | Loyola OC | 3-0 | https://www.ogol.com.br/jogo/2025-03-08-asc-agouado-loyola-omnisports/10786999
+sem par | 2024/25 | 2025-03-15 | ASC Le Geldar | US Matoury | 3-1 | https://www.ogol.com.br/jogo/2025-03-15-asc-le-geldar-us-matoury/10787029
+sem par | 2024/25 | 2025-03-15 | ASC Agouado | ASC Karib | 1-2 | https://www.ogol.com.br/jogo/2025-03-15-asc-agouado-asc-karib/10787030
+sem par | 2024/25 | 2025-03-15 | ASU Grand Santi | AJ Saint-Georges | 2-0 | https://www.ogol.com.br/jogo/2025-03-15-grand-santi-aj-saint-georges/10787033
+sem par | 2024/25 | 2025-03-15 | Olympique de Cayenne | SC Kouroucien | 3-2 | https://www.ogol.com.br/jogo/2025-03-15-ol-de-cayenne-sc-kourou/10787034
+sem par | 2024/25 | 2025-03-16 | CSC de Cayenne | US Sinnamary | 0-3 | https://www.ogol.com.br/jogo/2025-03-16-csc-de-cayenne-us-sinnamary/10787035
+sem par | 2024/25 | 2025-03-19 | Loyola OC | AS Etoile Matoury | 0-2 | https://www.ogol.com.br/jogo/2025-03-19-loyola-omnisports-etoile-matoury/10787032
+sem par | 2024/25 | 2025-03-22 | SC Kouroucien | US Sinnamary | 2-4 | https://www.ogol.com.br/jogo/2025-03-22-sc-kourou-us-sinnamary/10787037
+sem par | 2024/25 | 2025-03-22 | US Matoury | ASC Agouado | 3-1 | https://www.ogol.com.br/jogo/2025-03-22-us-matoury-asc-agouado/10787039
+sem par | 2024/25 | 2025-03-22 | AS Etoile Matoury | Olympique de Cayenne | 1-0 | https://www.ogol.com.br/jogo/2025-03-22-etoile-matoury-ol-de-cayenne/10787041
+sem par | 2024/25 | 2025-03-26 | ASC Remire | ASC Le Geldar | 2-0 | https://www.ogol.com.br/jogo/2025-03-26-asc-remire-asc-le-geldar/10787042
+sem par | 2024/25 | 2025-03-29 | ASU Grand Santi | USC Montsinery | 3-0 | https://www.ogol.com.br/jogo/2025-03-29-grand-santi-montsinery/10786977
+sem par | 2024/25 | 2025-04-05 | SC Kouroucien | ASC Le Geldar | ADI | https://www.ogol.com.br/jogo/2025-04-05-sc-kourou-asc-le-geldar/10787050
+sem par | 2024/25 | 2025-04-05 | ASC Remire | ASC Karib | ADI | https://www.ogol.com.br/jogo/2025-04-05-asc-remire-asc-karib/10787051
+sem par | 2024/25 | 2025-04-05 | Loyola OC | Olympique de Cayenne | ADI | https://www.ogol.com.br/jogo/2025-04-05-loyola-omnisports-ol-de-cayenne/10787052
+sem par | 2024/25 | 2025-04-05 | CSC de Cayenne | ASC Agouado | ADI | https://www.ogol.com.br/jogo/2025-04-05-csc-de-cayenne-asc-agouado/10787053
+sem par | 2024/25 | 2025-04-05 | AS Etoile Matoury | USC Montsinery | ADI | https://www.ogol.com.br/jogo/2025-04-05-etoile-matoury-montsinery/10787054
+sem par | 2024/25 | 2025-04-05 | AJ Saint-Georges | US Matoury | ADI | https://www.ogol.com.br/jogo/2025-04-05-aj-saint-georges-us-matoury/10787055
+sem par | 2024/25 | 2025-04-05 | ASU Grand Santi | US Sinnamary | ADI | https://www.ogol.com.br/jogo/2025-04-05-grand-santi-us-sinnamary/10787056
+sem par | 2024/25 | 2025-04-12 | ASC Le Geldar | AS Etoile Matoury | ADI | https://www.ogol.com.br/jogo/2025-04-12-asc-le-geldar-etoile-matoury/10787058
+sem par | 2024/25 | 2025-04-12 | AS Etoile Matoury | US Sinnamary | 2-1 | https://www.ogol.com.br/jogo/2025-04-12-etoile-matoury-us-sinnamary/10786961
+sem par | 2024/25 | 2025-04-12 | ASC Remire | ASU Grand Santi | 3-1 | https://www.ogol.com.br/jogo/2025-04-12-asc-remire-grand-santi/10787008
+sem par | 2024/25 | 2025-04-13 | CSC de Cayenne | AJ Saint-Georges | 1-4 | https://www.ogol.com.br/jogo/2025-04-13-csc-de-cayenne-aj-saint-georges/10787000
+sem par | 2024/25 | 2025-04-19 | USC Montsinery | AS Etoile Matoury | 0-3 | https://www.ogol.com.br/jogo/2025-04-19-montsinery-etoile-matoury/10786968
+sem par | 2024/25 | 2025-04-19 | ASC Karib | ASU Grand Santi | 2-1 | https://www.ogol.com.br/jogo/2025-04-19-asc-karib-grand-santi/10786994
+sem par | 2024/25 | 2025-04-20 | USC Montsinery | Loyola OC | ADI | https://www.ogol.com.br/jogo/2025-04-20-montsinery-loyola-omnisports/10787066
+sem par | 2024/25 | 2025-04-26 | AS Etoile Matoury | ASC Le Geldar | 5-2 | https://www.ogol.com.br/jogo/2025-04-26-etoile-matoury-asc-le-geldar/10786978
+sem par | 2024/25 | 2025-04-26 | AJ Saint-Georges | ASC Agouado | 3-0 | https://www.ogol.com.br/jogo/2025-04-26-aj-saint-georges-asc-agouado/10787025
+sem par | 2024/25 | 2025-04-26 | USC Montsinery | ASC Remire | 1-7 | https://www.ogol.com.br/jogo/2025-04-26-montsinery-asc-remire/10787031
+sem par | 2024/25 | 2025-05-03 | USC Montsinery | SC Kouroucien | ADI | https://www.ogol.com.br/jogo/2025-05-03-montsinery-sc-kourou/10787044
+sem par | 2024/25 | 2025-05-03 | ASC Karib | US Matoury | ADI | https://www.ogol.com.br/jogo/2025-05-03-asc-karib-us-matoury/10787045
+sem par | 2024/25 | 2025-05-03 | ASC Agouado | ASC Remire | ADI | https://www.ogol.com.br/jogo/2025-05-03-asc-agouado-asc-remire/10787046
+sem par | 2024/25 | 2025-05-03 | US Sinnamary | AS Etoile Matoury | ADI | https://www.ogol.com.br/jogo/2025-05-03-us-sinnamary-etoile-matoury/10787048
+sem par | 2024/25 | 2025-05-03 | Loyola OC | AJ Saint-Georges | ADI | https://www.ogol.com.br/jogo/2025-05-03-loyola-omnisports-aj-saint-georges/10787049
+sem par | 2024/25 | 2025-05-03 | AJ Saint-Georges | US Sinnamary | ADI | https://www.ogol.com.br/jogo/2025-05-03-aj-saint-georges-us-sinnamary/10787071
+sem par | 2024/25 | 2025-05-03 | US Matoury | SC Kouroucien | ADI | https://www.ogol.com.br/jogo/2025-05-03-us-matoury-sc-kourou/10787072
+sem par | 2024/25 | 2025-05-03 | USC Montsinery | Olympique de Cayenne | ADI | https://www.ogol.com.br/jogo/2025-05-03-montsinery-ol-de-cayenne/10787073
+sem par | 2024/25 | 2025-05-03 | ASC Agouado | ASU Grand Santi | ADI | https://www.ogol.com.br/jogo/2025-05-03-asc-agouado-grand-santi/10787074
+sem par | 2024/25 | 2025-05-03 | ASC Karib | AS Etoile Matoury | ADI | https://www.ogol.com.br/jogo/2025-05-03-asc-karib-etoile-matoury/10787075
+sem par | 2024/25 | 2025-05-03 | ASC Remire | CSC de Cayenne | ADI | https://www.ogol.com.br/jogo/2025-05-03-asc-remire-csc-de-cayenne/10787076
+sem par | 2024/25 | 2025-05-03 | ASC Le Geldar | Loyola OC | ADI | https://www.ogol.com.br/jogo/2025-05-03-asc-le-geldar-loyola-omnisports/10787077
+sem par | 2024/25 | 2025-05-03 | ASC Le Geldar | USC Montsinery | 10-0 | https://www.ogol.com.br/jogo/2025-05-03-asc-le-geldar-montsinery/10787013
+sem par | 2024/25 | 2025-05-03 | ASU Grand Santi | Loyola OC | 2-1 | https://www.ogol.com.br/jogo/2025-05-03-grand-santi-loyola-omnisports/10787040
+sem par | 2024/25 | 2025-05-07 | ASC Karib | Olympique de Cayenne | 3-2 | https://www.ogol.com.br/jogo/2025-05-07-asc-karib-ol-de-cayenne/10787014
+sem par | 2024/25 | 2025-05-10 | ASC Agouado | AS Etoile Matoury | 3-3 | https://www.ogol.com.br/jogo/2025-05-10-asc-agouado-etoile-matoury/10786986
+sem par | 2024/25 | 2025-05-10 | AJ Saint-Georges | USC Montsinery | 5-2 | https://www.ogol.com.br/jogo/2025-05-10-aj-saint-georges-montsinery/10787007
+sem par | 2024/25 | 2025-05-10 | ASU Grand Santi | CSC de Cayenne | 7-1 | https://www.ogol.com.br/jogo/2025-05-10-grand-santi-csc-de-cayenne/10787017
+sem par | 2024/25 | 2025-05-10 | ASC Karib | ASC Le Geldar | 0-2 | https://www.ogol.com.br/jogo/2025-05-10-asc-karib-asc-le-geldar/10787026
+sem par | 2024/25 | 2025-05-10 | ASC Remire | US Sinnamary | 0-5 | https://www.ogol.com.br/jogo/2025-05-10-asc-remire-us-sinnamary/10787028
+sem par | 2024/25 | 2025-05-15 | AJ Saint-Georges | ASC Karib | 1-5 | https://www.ogol.com.br/jogo/2025-05-15-aj-saint-georges-asc-karib/10787038
+sem par | 2024/25 | 2025-05-17 | ASC Agouado | Olympique de Cayenne | ADI | https://www.ogol.com.br/jogo/2025-05-17-asc-agouado-ol-de-cayenne/10787085
+sem par | 2024/25 | 2025-05-17 | ASC Karib | Loyola OC | ADI | https://www.ogol.com.br/jogo/2025-05-17-asc-karib-loyola-omnisports/10787086
+sem par | 2024/25 | 2025-05-17 | US Matoury | ASU Grand Santi | ADI | https://www.ogol.com.br/jogo/2025-05-17-us-matoury-grand-santi/10787087
+sem par | 2024/25 | 2025-05-17 | ASC Le Geldar | US Sinnamary | ADI | https://www.ogol.com.br/jogo/2025-05-17-asc-le-geldar-us-sinnamary/10787088
+sem par | 2024/25 | 2025-05-17 | USC Montsinery | AJ Saint-Georges | ADI | https://www.ogol.com.br/jogo/2025-05-17-montsinery-aj-saint-georges/10787089
+sem par | 2024/25 | 2025-05-17 | CSC de Cayenne | SC Kouroucien | ADI | https://www.ogol.com.br/jogo/2025-05-17-csc-de-cayenne-sc-kourou/10787090
+sem par | 2024/25 | 2025-05-17 | ASC Remire | AS Etoile Matoury | ADI | https://www.ogol.com.br/jogo/2025-05-17-asc-remire-etoile-matoury/10787091
+sem par | 2024/25 | 2025-05-22 | CSC de Cayenne | USC Montsinery | 3-0 | https://www.ogol.com.br/jogo/2025-05-22-csc-de-cayenne-montsinery/10787036
+sem par | 2024/25 | 2025-05-24 | USC Montsinery | ASC Agouado | 0-0 | https://www.ogol.com.br/jogo/2025-05-24-montsinery-asc-agouado/10787018
+sem par | 2024/25 | 2025-05-31 | Olympique de Cayenne | ASU Grand Santi | ADI | https://www.ogol.com.br/jogo/2025-05-31-ol-de-cayenne-grand-santi/10787043
+sem par | 2024/25 | 2025-05-31 | ASC Remire | Loyola OC | ADI | https://www.ogol.com.br/jogo/2025-05-31-asc-remire-loyola-omnisports/10787099
+sem par | 2024/25 | 2025-05-31 | ASC Karib | US Sinnamary | ADI | https://www.ogol.com.br/jogo/2025-05-31-asc-karib-us-sinnamary/10787100
+sem par | 2024/25 | 2025-05-31 | CSC de Cayenne | ASU Grand Santi | ADI | https://www.ogol.com.br/jogo/2025-05-31-csc-de-cayenne-grand-santi/10787101
+sem par | 2024/25 | 2025-05-31 | SC Kouroucien | AS Etoile Matoury | ADI | https://www.ogol.com.br/jogo/2025-05-31-sc-kourou-etoile-matoury/10787102
+sem par | 2024/25 | 2025-05-31 | AJ Saint-Georges | ASC Le Geldar | ADI | https://www.ogol.com.br/jogo/2025-05-31-aj-saint-georges-asc-le-geldar/10787103
+sem par | 2024/25 | 2025-05-31 | ASC Agouado | USC Montsinery | ADI | https://www.ogol.com.br/jogo/2025-05-31-asc-agouado-montsinery/10787104
+sem par | 2024/25 | 2025-05-31 | US Matoury | Olympique de Cayenne | ADI | https://www.ogol.com.br/jogo/2025-05-31-us-matoury-ol-de-cayenne/10787105
+sem par | 2024/25 | 2025-05-31 | ASC Le Geldar | CSC de Cayenne | ADI | https://www.ogol.com.br/jogo/2025-05-31-asc-le-geldar-csc-de-cayenne/10787047
+sem par | 2024/25 | 2025-06-14 | ASC Karib | CSC de Cayenne | ADI | https://www.ogol.com.br/jogo/2025-06-14-asc-karib-csc-de-cayenne/10787057
+sem par | 2024/25 | 2025-06-14 | USC Montsinery | ASU Grand Santi | ADI | https://www.ogol.com.br/jogo/2025-06-14-montsinery-grand-santi/10787059
+sem par | 2024/25 | 2025-06-14 | US Sinnamary | Loyola OC | ADI | https://www.ogol.com.br/jogo/2025-06-14-us-sinnamary-loyola-omnisports/10787060
+sem par | 2024/25 | 2025-06-14 | US Matoury | ASC Remire | ADI | https://www.ogol.com.br/jogo/2025-06-14-us-matoury-asc-remire/10787061
+sem par | 2024/25 | 2025-06-14 | ASC Agouado | SC Kouroucien | ADI | https://www.ogol.com.br/jogo/2025-06-14-asc-agouado-sc-kourou/10787062
+sem par | 2024/25 | 2025-06-14 | Olympique de Cayenne | AJ Saint-Georges | ADI | https://www.ogol.com.br/jogo/2025-06-14-ol-de-cayenne-aj-saint-georges/10787063
+sem par | 2024/25 | 2025-06-23 | AS Etoile Matoury | ASC Agouado | ADI | https://www.ogol.com.br/jogo/2025-06-23-etoile-matoury-asc-agouado/10787067
+sem par | 2024/25 | 2025-06-23 | AJ Saint-Georges | ASC Remire | ADI | https://www.ogol.com.br/jogo/2025-06-23-aj-saint-georges-asc-remire/10787068
+sem par | 2024/25 | 2025-06-23 | SC Kouroucien | ASC Karib | ADI | https://www.ogol.com.br/jogo/2025-06-23-sc-kourou-asc-karib/10787070
+sem par | 2024/25 | 2025-06-23 | Olympique de Cayenne | US Sinnamary | 1-0 | https://www.ogol.com.br/jogo/2025-06-23-ol-de-cayenne-us-sinnamary/10787064
+sem par | 2024/25 | 2025-06-23 | CSC de Cayenne | US Matoury | 0-1 | https://www.ogol.com.br/jogo/2025-06-23-csc-de-cayenne-us-matoury/10787065
+sem par | 2024/25 | 2025-06-23 | ASU Grand Santi | ASC Le Geldar | 1-0 | https://www.ogol.com.br/jogo/2025-06-23-grand-santi-asc-le-geldar/10787069
+sem par | 2024/25 | 2025-06-25 | AJ Saint-Georges | CSC de Cayenne | ADI | https://www.ogol.com.br/jogo/2025-06-25-aj-saint-georges-csc-de-cayenne/10787078
+sem par | 2024/25 | 2025-06-25 | SC Kouroucien | ASC Remire | ADI | https://www.ogol.com.br/jogo/2025-06-25-sc-kourou-asc-remire/10787079
+sem par | 2024/25 | 2025-06-25 | Olympique de Cayenne | ASC Le Geldar | ADI | https://www.ogol.com.br/jogo/2025-06-25-ol-de-cayenne-asc-le-geldar/10787080
+sem par | 2024/25 | 2025-06-25 | US Sinnamary | USC Montsinery | ADI | https://www.ogol.com.br/jogo/2025-06-25-us-sinnamary-montsinery/10787081
+sem par | 2024/25 | 2025-06-25 | ASU Grand Santi | ASC Karib | ADI | https://www.ogol.com.br/jogo/2025-06-25-grand-santi-asc-karib/10787082
+sem par | 2024/25 | 2025-06-25 | Loyola OC | ASC Agouado | ADI | https://www.ogol.com.br/jogo/2025-06-25-loyola-omnisports-asc-agouado/10787083
+sem par | 2024/25 | 2025-06-25 | AS Etoile Matoury | US Matoury | ADI | https://www.ogol.com.br/jogo/2025-06-25-etoile-matoury-us-matoury/10787084
+sem par | 2024/25 | 2025-06-27 | US Sinnamary | ASC Agouado | ADI | https://www.ogol.com.br/jogo/2025-06-27-us-sinnamary-asc-agouado/10787092
+sem par | 2024/25 | 2025-06-27 | USC Montsinery | ASC Le Geldar | ANU | https://www.ogol.com.br/jogo/2025-06-27-montsinery-asc-le-geldar/10787093
+sem par | 2024/25 | 2025-06-27 | Loyola OC | US Matoury | ADI | https://www.ogol.com.br/jogo/2025-06-27-loyola-omnisports-us-matoury/10787094
+sem par | 2024/25 | 2025-06-27 | AJ Saint-Georges | SC Kouroucien | ADI | https://www.ogol.com.br/jogo/2025-06-27-aj-saint-georges-sc-kourou/10787095
+sem par | 2024/25 | 2025-06-27 | Olympique de Cayenne | ASC Karib | ADI | https://www.ogol.com.br/jogo/2025-06-27-ol-de-cayenne-asc-karib/10787096
+sem par | 2024/25 | 2025-06-27 | ASU Grand Santi | ASC Remire | ANU | https://www.ogol.com.br/jogo/2025-06-27-grand-santi-asc-remire/10787097
+sem par | 2024/25 | 2025-06-27 | AS Etoile Matoury | CSC de Cayenne | ADI | https://www.ogol.com.br/jogo/2025-06-27-etoile-matoury-csc-de-cayenne/10787098
+sem par | 2024/25 | 2025-06-29 | AS Etoile Matoury | AJ Saint-Georges | ANU | https://www.ogol.com.br/jogo/2025-06-29-etoile-matoury-aj-saint-georges/10787106
+sem par | 2024/25 | 2025-06-29 | Loyola OC | CSC de Cayenne | ANU | https://www.ogol.com.br/jogo/2025-06-29-loyola-omnisports-csc-de-cayenne/10787107
+sem par | 2024/25 | 2025-06-29 | Olympique de Cayenne | ASC Remire | ANU | https://www.ogol.com.br/jogo/2025-06-29-ol-de-cayenne-asc-remire/10787108
+sem par | 2024/25 | 2025-06-29 | US Sinnamary | US Matoury | ANU | https://www.ogol.com.br/jogo/2025-06-29-us-sinnamary-us-matoury/10787109
+sem par | 2024/25 | 2025-06-29 | USC Montsinery | ASC Karib | ANU | https://www.ogol.com.br/jogo/2025-06-29-montsinery-asc-karib/10787110
+sem par | 2024/25 | 2025-06-29 | ASC Le Geldar | ASC Agouado | ANU | https://www.ogol.com.br/jogo/2025-06-29-asc-le-geldar-asc-agouado/10787111
+sem par | 2024/25 | 2025-06-29 | ASU Grand Santi | SC Kouroucien | ANU | https://www.ogol.com.br/jogo/2025-06-29-grand-santi-sc-kourou/10787112
+sem par | 2025/26 | 2025-08-16 | US Matoury | ASC Remire | 3-3 | https://www.ogol.com.br/jogo/2025-08-16-us-matoury-asc-remire/11417955
+sem par | 2025/26 | 2025-08-16 | Olympique de Cayenne | US Sinnamary | 3-7 | https://www.ogol.com.br/jogo/2025-08-16-ol-de-cayenne-us-sinnamary/11417956
+sem par | 2025/26 | 2025-08-16 | ASU Grand Santi | Cosma Foot | 0-0 | https://www.ogol.com.br/jogo/2025-08-16-grand-santi-cosma-foot/11417957
+sem par | 2025/26 | 2025-08-17 | ASC Karib | AS Etoile Matoury | 2-0 | https://www.ogol.com.br/jogo/2025-08-17-asc-karib-etoile-matoury/11417953
+sem par | 2025/26 | 2025-08-20 | Loyola OC | CSC de Cayenne | 2-0 | https://www.ogol.com.br/jogo/2025-08-20-loyola-omnisports-csc-de-cayenne/11417959
+sem par | 2025/26 | 2025-08-30 | US Sinnamary | ASC Agouado | 1-1 | https://www.ogol.com.br/jogo/2025-08-30-us-sinnamary-asc-agouado/11417961
+sem par | 2025/26 | 2025-08-30 | AS Etoile Matoury | ASU Grand Santi | 3-0 | https://www.ogol.com.br/jogo/2025-08-30-etoile-matoury-grand-santi/11417962
+sem par | 2025/26 | 2025-08-30 | ASC Le Geldar | ASC Karib | 1-1 | https://www.ogol.com.br/jogo/2025-08-30-asc-le-geldar-asc-karib/11417963
+sem par | 2025/26 | 2025-08-30 | Loyola OC | US Matoury | 1-0 | https://www.ogol.com.br/jogo/2025-08-30-loyola-omnisports-us-matoury/11417964
+sem par | 2025/26 | 2025-08-30 | Cosma Foot | Olympique de Cayenne | 3-2 | https://www.ogol.com.br/jogo/2025-08-30-cosma-foot-ol-de-cayenne/11417965
+sem par | 2025/26 | 2025-09-13 | ASC Remire | US Sinnamary | 1-1 | https://www.ogol.com.br/jogo/2025-09-13-asc-remire-us-sinnamary/11417967
+sem par | 2025/26 | 2025-09-13 | ASC Agouado | Cosma Foot | 4-1 | https://www.ogol.com.br/jogo/2025-09-13-asc-agouado-cosma-foot/11417968
+sem par | 2025/26 | 2025-09-13 | ASU Grand Santi | ASC Le Geldar | 1-0 | https://www.ogol.com.br/jogo/2025-09-13-grand-santi-asc-le-geldar/11417971
+sem par | 2025/26 | 2025-09-14 | Olympique de Cayenne | AS Etoile Matoury | 0-0 | https://www.ogol.com.br/jogo/2025-09-14-ol-de-cayenne-etoile-matoury/11417970
+sem par | 2025/26 | 2025-09-14 | ASC Karib | CSC de Cayenne | 2-1 | https://www.ogol.com.br/jogo/2025-09-14-asc-karib-csc-de-cayenne/11417973
+sem par | 2025/26 | 2025-09-25 | Loyola OC | ASC Karib | 0-0 | https://www.ogol.com.br/jogo/2025-09-25-loyola-omnisports-asc-karib/11417977
+sem par | 2025/26 | 2025-09-27 | Cosma Foot | ASC Remire | 4-0 | https://www.ogol.com.br/jogo/2025-09-27-cosma-foot-asc-remire/11417974
+sem par | 2025/26 | 2025-09-27 | ASC Le Geldar | Olympique de Cayenne | 3-2 | https://www.ogol.com.br/jogo/2025-09-27-asc-le-geldar-ol-de-cayenne/11417980
+sem par | 2025/26 | 2025-09-27 | CSC de Cayenne | ASU Grand Santi | 2-4 | https://www.ogol.com.br/jogo/2025-09-27-csc-de-cayenne-grand-santi/11417975
+sem par | 2025/26 | 2025-10-11 | ASU Grand Santi | Loyola OC | 2-2 | https://www.ogol.com.br/jogo/2025-10-11-grand-santi-loyola-omnisports/11417984
+sem par | 2025/26 | 2025-10-11 | ASC Agouado | ASC Le Geldar | 1-2 | https://www.ogol.com.br/jogo/2025-10-11-asc-agouado-asc-le-geldar/11417986
+sem par | 2025/26 | 2025-10-12 | Olympique de Cayenne | CSC de Cayenne | 0-0 | https://www.ogol.com.br/jogo/2025-10-12-ol-de-cayenne-csc-de-cayenne/11417982
+sem par | 2025/26 | 2025-10-16 | ASC Remire | AS Etoile Matoury | 0-6 | https://www.ogol.com.br/jogo/2025-10-16-asc-remire-etoile-matoury/11417985
+sem par | 2025/26 | 2025-10-23 | Loyola OC | Olympique de Cayenne | 2-0 | https://www.ogol.com.br/jogo/2025-10-23-loyola-omnisports-ol-de-cayenne/11417991
+sem par | 2025/26 | 2025-10-25 | Cosma Foot | US Sinnamary | 0-4 | https://www.ogol.com.br/jogo/2025-10-25-cosma-foot-us-sinnamary/11417990
+sem par | 2025/26 | 2025-10-25 | ASC Le Geldar | ASC Remire | 9-1 | https://www.ogol.com.br/jogo/2025-10-25-asc-le-geldar-asc-remire/11417992
+sem par | 2025/26 | 2025-10-26 | CSC de Cayenne | ASC Agouado | 1-5 | https://www.ogol.com.br/jogo/2025-10-26-csc-de-cayenne-asc-agouado/11417993
+sem par | 2025/26 | 2025-10-26 | ASC Karib | US Matoury | 3-0 | https://www.ogol.com.br/jogo/2025-10-26-asc-karib-us-matoury/11417994
+sem par | 2025/26 | 2025-11-08 | ASU Grand Santi | ASC Karib | 1-0 | https://www.ogol.com.br/jogo/2025-11-08-grand-santi-asc-karib/11417995
+sem par | 2025/26 | 2025-11-08 | ASC Remire | CSC de Cayenne | 0-0 | https://www.ogol.com.br/jogo/2025-11-08-asc-remire-csc-de-cayenne/11417996
+sem par | 2025/26 | 2025-11-08 | ASC Agouado | Loyola OC | 3-1 | https://www.ogol.com.br/jogo/2025-11-08-asc-agouado-loyola-omnisports/11417997
+sem par | 2025/26 | 2025-11-08 | US Sinnamary | AS Etoile Matoury | 2-3 | https://www.ogol.com.br/jogo/2025-11-08-us-sinnamary-etoile-matoury/11417998
+sem par | 2025/26 | 2025-11-08 | US Matoury | Cosma Foot | 0-2 | https://www.ogol.com.br/jogo/2025-11-08-us-matoury-cosma-foot/11418000
+sem par | 2025/26 | 2025-11-19 | Loyola OC | ASC Remire | 0-0 | https://www.ogol.com.br/jogo/2025-11-19-loyola-omnisports-asc-remire/11418004
+sem par | 2025/26 | 2025-11-22 | ASU Grand Santi | US Matoury | 2-3 | https://www.ogol.com.br/jogo/2025-11-22-grand-santi-us-matoury/11418002
+sem par | 2025/26 | 2025-11-22 | AS Etoile Matoury | Cosma Foot | 2-0 | https://www.ogol.com.br/jogo/2025-11-22-etoile-matoury-cosma-foot/11418003
+sem par | 2025/26 | 2025-11-23 | ASC Karib | Olympique de Cayenne | 2-1 | https://www.ogol.com.br/jogo/2025-11-23-asc-karib-ol-de-cayenne/11418008
+sem par | 2025/26 | 2025-11-29 | ASC Agouado | ASC Karib | 0-1 | https://www.ogol.com.br/jogo/2025-11-29-asc-agouado-asc-karib/11418011
+sem par | 2025/26 | 2025-11-29 | US Sinnamary | CSC de Cayenne | 2-0 | https://www.ogol.com.br/jogo/2025-11-29-us-sinnamary-csc-de-cayenne/11418012
+sem par | 2025/26 | 2025-11-30 | Olympique de Cayenne | ASU Grand Santi | 1-3 | https://www.ogol.com.br/jogo/2025-11-30-ol-de-cayenne-grand-santi/11418013
+sem par | 2025/26 | 2025-12-02 | US Matoury | AS Etoile Matoury | 1-1 | https://www.ogol.com.br/jogo/2025-12-02-us-matoury-etoile-matoury/11418014
+sem par | 2025/26 | 2025-12-06 | ASC Le Geldar | AS Etoile Matoury | 1-2 | https://www.ogol.com.br/jogo/2025-12-06-asc-le-geldar-etoile-matoury/11418016
+sem par | 2025/26 | 2025-12-06 | Loyola OC | US Sinnamary | 3-2 | https://www.ogol.com.br/jogo/2025-12-06-loyola-omnisports-us-sinnamary/11418017
+sem par | 2025/26 | 2025-12-06 | ASU Grand Santi | ASC Agouado | 2-0 | https://www.ogol.com.br/jogo/2025-12-06-grand-santi-asc-agouado/11418019
+sem par | 2025/26 | 2025-12-06 | CSC de Cayenne | Cosma Foot | 3-3 | https://www.ogol.com.br/jogo/2025-12-06-csc-de-cayenne-cosma-foot/11418020
+sem par | 2025/26 | 2025-12-06 | Olympique de Cayenne | US Matoury | 0-1 | https://www.ogol.com.br/jogo/2025-12-06-ol-de-cayenne-us-matoury/11418021
+sem par | 2025/26 | 2025-12-10 | ASC Karib | ASC Remire | 2-1 | https://www.ogol.com.br/jogo/2025-12-10-asc-karib-asc-remire/11418022
+sem par | 2025/26 | 2025-12-13 | ASC Remire | ASU Grand Santi | 0-1 | https://www.ogol.com.br/jogo/2025-12-13-asc-remire-grand-santi/11418026
+sem par | 2025/26 | 2025-12-13 | ASC Agouado | Olympique de Cayenne | 4-2 | https://www.ogol.com.br/jogo/2025-12-13-asc-agouado-ol-de-cayenne/11418028
+sem par | 2025/26 | 2025-12-13 | AS Etoile Matoury | CSC de Cayenne | 2-1 | https://www.ogol.com.br/jogo/2025-12-13-etoile-matoury-csc-de-cayenne/11418029
+sem par | 2025/26 | 2025-12-16 | US Matoury | ASC Le Geldar | 2-2 | https://www.ogol.com.br/jogo/2025-12-16-us-matoury-asc-le-geldar/11418024
+sem par | 2025/26 | 2026-01-10 | ASC Le Geldar | US Sinnamary | ADI | https://www.ogol.com.br/jogo/2026-01-10-asc-le-geldar-us-sinnamary/11418007
+sem par | 2025/26 | 2026-01-10 | AS Etoile Matoury | ASC Agouado | 1-0 | https://www.ogol.com.br/jogo/2026-01-10-etoile-matoury-asc-agouado/11417979
+sem par | 2025/26 | 2026-01-14 | Loyola OC | AS Etoile Matoury | 1-1 | https://www.ogol.com.br/jogo/2026-01-14-loyola-omnisports-etoile-matoury/11418031
+sem par | 2025/26 | 2026-01-17 | ASC Agouado | US Matoury | 2-1 | https://www.ogol.com.br/jogo/2026-01-17-asc-agouado-us-matoury/11418032
+sem par | 2025/26 | 2026-01-18 | ASC Karib | US Sinnamary | 3-2 | https://www.ogol.com.br/jogo/2026-01-18-asc-karib-us-sinnamary/11418033
+sem par | 2025/26 | 2026-01-18 | CSC de Cayenne | ASC Le Geldar | 2-5 | https://www.ogol.com.br/jogo/2026-01-18-csc-de-cayenne-asc-le-geldar/11418035
+sem par | 2025/26 | 2026-01-24 | US Matoury | US Sinnamary | 1-2 | https://www.ogol.com.br/jogo/2026-01-24-us-matoury-us-sinnamary/11417983
+sem par | 2025/26 | 2026-01-31 | ASC Remire | ASC Agouado | 1-1 | https://www.ogol.com.br/jogo/2026-01-31-asc-remire-asc-agouado/11418039
+sem par | 2025/26 | 2026-01-31 | US Sinnamary | ASU Grand Santi | 2-2 | https://www.ogol.com.br/jogo/2026-01-31-us-sinnamary-grand-santi/11418041
+sem par | 2025/26 | 2026-01-31 | ASC Le Geldar | Loyola OC | 2-2 | https://www.ogol.com.br/jogo/2026-01-31-asc-le-geldar-loyola-omnisports/11418043
+sem par | 2025/26 | 2026-02-01 | CSC de Cayenne | US Matoury | 0-2 | https://www.ogol.com.br/jogo/2026-02-01-csc-de-cayenne-us-matoury/11418038
+sem par | 2025/26 | 2026-02-07 | Cosma Foot | ASC Le Geldar | ADI | https://www.ogol.com.br/jogo/2026-02-07-cosma-foot-asc-le-geldar/11418010
+sem par | 2025/26 | 2026-02-10 | US Matoury | Loyola OC | 5-0 | https://www.ogol.com.br/jogo/2026-02-10-us-matoury-loyola-omnisports/11418046
+sem par | 2025/26 | 2026-02-14 | Cosma Foot | ASC Karib | 3-0 | https://www.ogol.com.br/jogo/2026-02-14-cosma-foot-asc-karib/11418040
+sem par | 2025/26 | 2026-02-14 | ASC Agouado | US Sinnamary | 4-1 | https://www.ogol.com.br/jogo/2026-02-14-asc-agouado-us-sinnamary/11418047
+sem par | 2025/26 | 2026-03-01 | Olympique de Cayenne | Cosma Foot | 2-5 | https://www.ogol.com.br/jogo/2026-03-01-ol-de-cayenne-cosma-foot/11418049
+sem par | 2025/26 | 2026-03-08 | Olympique de Cayenne | ASC Remire | 1-0 | https://www.ogol.com.br/jogo/2026-03-08-ol-de-cayenne-asc-remire/11418030
+sem par | 2025/26 | 2026-03-20 | Cosma Foot | ASC Agouado | ADI | https://www.ogol.com.br/jogo/2026-03-20-cosma-foot-asc-agouado/11418055
+sem par | 2025/26 | 2026-03-21 | AS Etoile Matoury | Olympique de Cayenne | 2-0 | https://www.ogol.com.br/jogo/2026-03-21-etoile-matoury-ol-de-cayenne/11418051
+sem par | 2025/26 | 2026-03-21 | ASC Le Geldar | ASU Grand Santi | 0-0 | https://www.ogol.com.br/jogo/2026-03-21-asc-le-geldar-grand-santi/11418052
+sem par | 2025/26 | 2026-03-21 | US Sinnamary | ASC Remire | 4-0 | https://www.ogol.com.br/jogo/2026-03-21-us-sinnamary-asc-remire/11418057
+sem par | 2025/26 | 2026-03-22 | CSC de Cayenne | ASC Karib | 0-4 | https://www.ogol.com.br/jogo/2026-03-22-csc-de-cayenne-asc-karib/11418053
+sem par | 2025/26 | 2026-04-11 | ASC Agouado | AS Etoile Matoury | 1-3 | https://www.ogol.com.br/jogo/2026-04-11-asc-agouado-etoile-matoury/11418059
+sem par | 2025/26 | 2026-04-11 | ASU Grand Santi | CSC de Cayenne | 1-1 | https://www.ogol.com.br/jogo/2026-04-11-grand-santi-csc-de-cayenne/11418061
+sem par | 2025/26 | 2026-04-11 | ASC Remire | Cosma Foot | 2-2 | https://www.ogol.com.br/jogo/2026-04-11-asc-remire-cosma-foot/11418060
+sem par | 2025/26 | 2026-04-12 | ASC Karib | Loyola OC | 2-0 | https://www.ogol.com.br/jogo/2026-04-12-asc-karib-loyola-omnisports/11418058
+sem par | 2025/26 | 2026-04-12 | Olympique de Cayenne | ASC Le Geldar | 0-4 | https://www.ogol.com.br/jogo/2026-04-12-ol-de-cayenne-asc-le-geldar/11418063
+sem par | 2025/26 | 2026-04-18 | Loyola OC | ASU Grand Santi | 2-2 | https://www.ogol.com.br/jogo/2026-04-18-loyola-omnisports-grand-santi/11418068
+sem par | 2025/26 | 2026-04-18 | ASC Le Geldar | ASC Agouado | 1-0 | https://www.ogol.com.br/jogo/2026-04-18-asc-le-geldar-asc-agouado/11418071
+sem par | 2025/26 | 2026-04-18 | CSC de Cayenne | Olympique de Cayenne | 1-2 | https://www.ogol.com.br/jogo/2026-04-18-csc-de-cayenne-ol-de-cayenne/11418070
+sem par | 2025/26 | 2026-04-25 | ASC Agouado | CSC de Cayenne | ANU | https://www.ogol.com.br/jogo/2026-04-25-asc-agouado-csc-de-cayenne/11418076
+sem par | 2025/26 | 2026-04-26 | ASC Remire | ASC Le Geldar | 0-9 | https://www.ogol.com.br/jogo/2026-04-26-asc-remire-asc-le-geldar/11418072
+sem par | 2025/26 | 2026-04-26 | Olympique de Cayenne | Loyola OC | 2-1 | https://www.ogol.com.br/jogo/2026-04-26-ol-de-cayenne-loyola-omnisports/11418077
+sem par | 2025/26 | 2026-04-29 | US Matoury | ASC Karib | 2-1 | https://www.ogol.com.br/jogo/2026-04-29-us-matoury-asc-karib/11418075
+sem par | 2025/26 | 2026-05-09 | Cosma Foot | US Matoury | 1-1 | https://www.ogol.com.br/jogo/2026-05-09-cosma-foot-us-matoury/11418080
+sem par | 2025/26 | 2026-05-09 | Loyola OC | ASC Agouado | 1-4 | https://www.ogol.com.br/jogo/2026-05-09-loyola-omnisports-asc-agouado/11418082
+sem par | 2025/26 | 2026-05-09 | AS Etoile Matoury | US Sinnamary | 1-3 | https://www.ogol.com.br/jogo/2026-05-09-etoile-matoury-us-sinnamary/11418085
+sem par | 2025/26 | 2026-05-10 | CSC de Cayenne | ASC Remire | 0-1 | https://www.ogol.com.br/jogo/2026-05-10-csc-de-cayenne-asc-remire/11418081
+sem par | 2025/26 | 2026-05-16 | US Sinnamary | US Matoury | 1-1 | https://www.ogol.com.br/jogo/2026-05-16-us-sinnamary-us-matoury/11418066
+sem par | 2025/26 | 2026-05-16 | AS Etoile Matoury | ASC Remire | 9-0 | https://www.ogol.com.br/jogo/2026-05-16-etoile-matoury-asc-remire/11418067
+sem par | 2025/26 | 2026-05-17 | Cosma Foot | Loyola OC | ADI | https://www.ogol.com.br/jogo/2026-05-17-cosma-foot-loyola-omnisports/11418023
+sem par | 2025/26 | 2026-05-17 | ASC Karib | ASU Grand Santi | 3-2 | https://www.ogol.com.br/jogo/2026-05-17-asc-karib-grand-santi/11418083
+sem par | 2025/26 | 2026-05-23 | Cosma Foot | AS Etoile Matoury | 3-2 | https://www.ogol.com.br/jogo/2026-05-23-cosma-foot-etoile-matoury/11418088
+sem par | 2025/26 | 2026-05-23 | US Matoury | ASU Grand Santi | 2-2 | https://www.ogol.com.br/jogo/2026-05-23-us-matoury-grand-santi/11418092
+sem par | 2025/26 | 2026-05-23 | US Sinnamary | ASC Le Geldar | 0-1 | https://www.ogol.com.br/jogo/2026-05-23-us-sinnamary-asc-le-geldar/11418086
+sem par | 2025/26 | 2026-05-24 | Olympique de Cayenne | ASC Karib | 0-2 | https://www.ogol.com.br/jogo/2026-05-24-ol-de-cayenne-asc-karib/11418087
+sem par | 2025/26 | 2026-05-30 | ASU Grand Santi | AS Etoile Matoury | ADI | https://www.ogol.com.br/jogo/2026-05-30-grand-santi-etoile-matoury/11418045
+sem par | 2025/26 | 2026-05-30 | ASC Karib | ASC Le Geldar | ADI | https://www.ogol.com.br/jogo/2026-05-30-asc-karib-asc-le-geldar/11418050
+sem par | 2025/26 | 2026-05-30 | US Sinnamary | Cosma Foot | 3-6 | https://www.ogol.com.br/jogo/2026-05-30-us-sinnamary-cosma-foot/11418078
+sem par | 2025/26 | 2026-05-30 | ASC Remire | Loyola OC | 0-2 | https://www.ogol.com.br/jogo/2026-05-30-asc-remire-loyola-omnisports/11418089
+sem par | 2025/26 | 2026-06-06 | CSC de Cayenne | US Sinnamary | ADI | https://www.ogol.com.br/jogo/2026-06-06-csc-de-cayenne-us-sinnamary/11418094
+sem par | 2025/26 | 2026-06-06 | ASC Le Geldar | Cosma Foot | ADI | https://www.ogol.com.br/jogo/2026-06-06-asc-le-geldar-cosma-foot/11418095
+sem par | 2025/26 | 2026-06-06 | ASU Grand Santi | Olympique de Cayenne | ADI | https://www.ogol.com.br/jogo/2026-06-06-grand-santi-ol-de-cayenne/11418096
+sem par | 2025/26 | 2026-06-06 | ASC Karib | ASC Agouado | ADI | https://www.ogol.com.br/jogo/2026-06-06-asc-karib-asc-agouado/11418097
+sem par | 2025/26 | 2026-06-06 | AS Etoile Matoury | US Matoury | ADI | https://www.ogol.com.br/jogo/2026-06-06-etoile-matoury-us-matoury/11418098
+sem par | 2025/26 | 2026-06-10 | US Matoury | Olympique de Cayenne | ANU | https://www.ogol.com.br/jogo/2026-06-10-us-matoury-ol-de-cayenne/11418100
+sem par | 2025/26 | 2026-06-10 | Cosma Foot | CSC de Cayenne | ANU | https://www.ogol.com.br/jogo/2026-06-10-cosma-foot-csc-de-cayenne/11418101
+sem par | 2025/26 | 2026-06-10 | US Sinnamary | Loyola OC | ANU | https://www.ogol.com.br/jogo/2026-06-10-us-sinnamary-loyola-omnisports/11418102
+sem par | 2025/26 | 2026-06-10 | AS Etoile Matoury | ASC Le Geldar | ANU | https://www.ogol.com.br/jogo/2026-06-10-etoile-matoury-asc-le-geldar/11418103
+sem par | 2025/26 | 2026-06-10 | ASC Agouado | ASU Grand Santi | ANU | https://www.ogol.com.br/jogo/2026-06-10-asc-agouado-grand-santi/11418105
+sem par | 2025/26 | 2026-06-10 | ASC Remire | ASC Karib | ANU | https://www.ogol.com.br/jogo/2026-06-10-asc-remire-asc-karib/11418106
+sem par | 2025/26 | 2026-06-13 | Loyola OC | Cosma Foot | ANU | https://www.ogol.com.br/jogo/2026-06-13-loyola-omnisports-cosma-foot/11418107
+sem par | 2025/26 | 2026-06-13 | ASU Grand Santi | ASC Remire | ANU | https://www.ogol.com.br/jogo/2026-06-13-grand-santi-asc-remire/11418110
+sem par | 2025/26 | 2026-06-13 | ASC Le Geldar | US Matoury | ANU | https://www.ogol.com.br/jogo/2026-06-13-asc-le-geldar-us-matoury/11418111
+sem par | 2025/26 | 2026-06-13 | CSC de Cayenne | AS Etoile Matoury | ANU | https://www.ogol.com.br/jogo/2026-06-13-csc-de-cayenne-etoile-matoury/11418112
+sem par | 2025/26 | 2026-06-13 | Olympique de Cayenne | ASC Agouado | ANU | https://www.ogol.com.br/jogo/2026-06-13-ol-de-cayenne-asc-agouado/11418113
+sem par | 2025/26 | 2026-06-17 | ASC Le Geldar | CSC de Cayenne | ANU | https://www.ogol.com.br/jogo/2026-06-17-asc-le-geldar-csc-de-cayenne/11418114
+sem par | 2025/26 | 2026-06-17 | US Sinnamary | ASC Karib | ANU | https://www.ogol.com.br/jogo/2026-06-17-us-sinnamary-asc-karib/11418115
+sem par | 2025/26 | 2026-06-17 | US Matoury | ASC Agouado | ANU | https://www.ogol.com.br/jogo/2026-06-17-us-matoury-asc-agouado/11418117
+sem par | 2025/26 | 2026-06-17 | ASC Remire | Olympique de Cayenne | ANU | https://www.ogol.com.br/jogo/2026-06-17-asc-remire-ol-de-cayenne/11418118
+sem par | 2025/26 | 2026-06-17 | AS Etoile Matoury | Loyola OC | ANU | https://www.ogol.com.br/jogo/2026-06-17-etoile-matoury-loyola-omnisports/11418119
+sem par | 2025/26 | 2026-06-20 | US Matoury | CSC de Cayenne | ANU | https://www.ogol.com.br/jogo/2026-06-20-us-matoury-csc-de-cayenne/11418121
+sem par | 2025/26 | 2026-06-20 | ASC Agouado | ASC Remire | ANU | https://www.ogol.com.br/jogo/2026-06-20-asc-agouado-asc-remire/11418122
+sem par | 2025/26 | 2026-06-20 | ASU Grand Santi | US Sinnamary | ANU | https://www.ogol.com.br/jogo/2026-06-20-grand-santi-us-sinnamary/11418123
+sem par | 2025/26 | 2026-06-20 | Loyola OC | ASC Le Geldar | ANU | https://www.ogol.com.br/jogo/2026-06-20-loyola-omnisports-asc-le-geldar/11418124
+sem par | 2025/26 | 2026-06-20 | ASC Karib | Cosma Foot | ANU | https://www.ogol.com.br/jogo/2026-06-20-asc-karib-cosma-foot/11418126
+sem par | 2025/26 | 2026-06-27 | Cosma Foot | ASU Grand Santi | ANU | https://www.ogol.com.br/jogo/2026-06-27-cosma-foot-grand-santi/11418129
+sem par | 2025/26 | 2026-06-27 | CSC de Cayenne | Loyola OC | ANU | https://www.ogol.com.br/jogo/2026-06-27-csc-de-cayenne-loyola-omnisports/11418131
+sem par | 2025/26 | 2026-06-27 | AS Etoile Matoury | ASC Karib | ANU | https://www.ogol.com.br/jogo/2026-06-27-etoile-matoury-asc-karib/11418132
+sem par | 2025/26 | 2026-06-27 | ASC Remire | US Matoury | ANU | https://www.ogol.com.br/jogo/2026-06-27-asc-remire-us-matoury/11418133
+sem par | 2025/26 | 2026-06-27 | US Sinnamary | Olympique de Cayenne | ANU | https://www.ogol.com.br/jogo/2026-06-27-us-sinnamary-ol-de-cayenne/11418134
+jogos do pacote (nas edições que o ogol tem) sem par no ogol: {'2011/12': 26, '2017/18': 108, '2018/19': 88, '2021/22': 1, '2022/23': 27, '2023/24': 1}
+datas (ogol - pacote, em dias) 2011/12 {-8: 2, -7: 2, -6: 1, -5: 1, -1: 4, 0: 84, 1: 10}
+datas (ogol - pacote, em dias) 2017/18 {-1: 1, 0: 28, 1: 9, 2: 9, 3: 1}
+datas (ogol - pacote, em dias) 2018/19 {-3: 1, -1: 3, 0: 32, 1: 3, 2: 4, 3: 1}
+datas (ogol - pacote, em dias) 2021/22 {-2: 1, -1: 1, 0: 80, 1: 1}
+datas (ogol - pacote, em dias) 2022/23 {0: 137}
+datas (ogol - pacote, em dias) 2023/24 {0: 173, 1: 7, 4: 1}

@@ -1,0 +1,56 @@
+### cub-1: varreduras
+  data fora da temporada: 1956 1955-12-18 Casino Español Diablos Rojos (Santiago de Cuba)
+  posição repetida: ('1956', '3') 2 ['Deportivo Minas', 'Juventud Católica de Placetas'] | ['semifinalista; 3º lugar dividido (D-02)']
+  posição repetida: ('2013', '3') 2 ['La Habana', 'Camagüey'] | ['']
+
+### cub-1: intervalo de datas (título da página x data do pacote)
+  {'título sem': 1629, 'dia único ok': 2005, 'página sem calibragem': 1, 'título outro': 6, 'intervalo ok': 42, "intervalo SEM data e SEM 'data entre'": 7, 'dia único SEM data': 38, 'intervalo COM data (sem fonte da data)': 1}
+  -- intervalo sem nota: 7
+     2001/02 s/d Sancti Spíritus - Guantánamo [wo] (rsssf:cuba02:135; título: Round 9 [returns round 8] [Sep 29,30]) obs: vitória do Sancti Spíritus sem placar conhecido (a página diz só quem venceu); jogo interz
+     2001/02 s/d Isla de la Juventud - Villa Clara [wo] (rsssf:cuba02:136; título: Round 9 [returns round 8] [Sep 29,30]) obs: vitória do Villa Clara sem placar conhecido (a página diz só quem venceu); jogo interzonal
+     2003 s/d Santiago de Cuba - Sancti Spíritus [wo] (rsssf:cuba03a:117; título: Round 11 [Sep 6,7]) obs: vitória do Santiago de Cuba sem placar conhecido (a página diz só quem venceu); jogo inter
+     2003 s/d Industriales (1999) - Provincia de La Habana [wo] (rsssf:cuba03a:119; título: Round 11 [Sep 6,7]) obs: vitória do Provincia de La Habana sem placar conhecido (a página diz só quem venceu); jogo
+     2003 s/d Matanzas - Pinar del Río [wo] (rsssf:cuba03a:120; título: Round 11 [Sep 6,7]) obs: vitória do Matanzas sem placar conhecido (a página diz só quem venceu); jogo interzonal
+     2003 s/d Cienfuegos - Isla de la Juventud [wo] (rsssf:cuba03a:121; título: Round 11 [Sep 6,7]) obs: vitória do Cienfuegos sem placar conhecido (a página diz só quem venceu); jogo interzonal
+     2003 s/d Las Tunas - Holguín [wo] (rsssf:cuba03a:122; título: Round 11 [Sep 6,7]) obs: vitória do Holguín sem placar conhecido (a página diz só quem venceu); jogo interzonal
+  -- dia único sem data: 38
+     2001/02 s/d Villa Clara 2-0 La Habana [] (rsssf:cuba02:267; título: Round 5 [Nov 14?]) obs: 
+     2001/02 s/d Industriales (1999) 1-1 Pinar del Río [] (rsssf:cuba02:268; título: Round 5 [Nov 14?]) obs: PRI on pen (?)
+     2001/02 s/d Holguín 1-0 Sancti Spíritus [] (rsssf:cuba02:269; título: Round 5 [Nov 14?]) obs: 
+     2001/02 s/d Granma 1-0 Santiago de Cuba [] (rsssf:cuba02:270; título: Round 5 [Nov 14?]) obs: 
+     2001/02 s/d Ciego de Ávila 2-0 Cienfuegos [] (rsssf:cuba02:271; título: Round 5 [Nov 14?]) obs: 
+     2001/02 s/d Villa Clara 2-0 Pinar del Río [] (rsssf:cuba02:274; título: Round 6 [Nov 18?]) obs: 
+     2001/02 s/d La Habana 1-0 Industriales (1999) [] (rsssf:cuba02:275; título: Round 6 [Nov 18?]) obs: 
+     2001/02 s/d Santiago de Cuba 1-1 Granma [] (rsssf:cuba02:276; título: Round 6 [Nov 18?]) obs: GRM on pen
+     2001/02 s/d Sancti Spíritus 0-0 Cienfuegos [] (rsssf:cuba02:277; título: Round 6 [Nov 18?]) obs: CFG on pen
+     2001/02 s/d Ciego de Ávila 1-0 Holguín [] (rsssf:cuba02:278; título: Round 6 [Nov 18?]) obs: 
+     2001/02 s/d Pinar del Río 3-2 Holguín [] (rsssf:cuba02:302; título: Round 10 [Dec 2?]) obs: 
+     2001/02 s/d La Habana 3-0 Cienfuegos [] (rsssf:cuba02:303; título: Round 10 [Dec 2?]) obs: 
+     2001/02 s/d Santiago de Cuba 3-0 Industriales (1999) [] (rsssf:cuba02:304; título: Round 10 [Dec 2?]) obs: 
+     2001/02 s/d Villa Clara 2-0 Granma [] (rsssf:cuba02:305; título: Round 10 [Dec 2?]) obs: 
+     2001/02 s/d Ciego de Ávila 1-0 Sancti Spíritus [] (rsssf:cuba02:306; título: Round 10 [Dec 2?]) obs: 
+     2002/03 s/d Granma 1-2 Holguín [] (rsssf:cuba03:65; título: proprio [Aug 9?]) obs: Aug 9?
+     2002/03 s/d Holguín 0-1 Villa Clara [] (rsssf:cuba03:346; título: Round 10 [Nov 2?]) obs: 
+     2002/03 s/d Provincia de La Habana 1-2 La Habana [] (rsssf:cuba03:347; título: Round 10 [Nov 2?]) obs: 
+     2002/03 s/d Cienfuegos 1-2 Granma [] (rsssf:cuba03:348; título: Round 10 [Nov 2?]) obs: 
+     2002/03 s/d Ciego de Ávila - Camagüey [wo] (rsssf:cuba03:349; título: Round 10 [Nov 2?]) obs: vitória do Camagüey sem placar conhecido (a página diz só quem venceu)
+     2002/03 s/d Ciego de Ávila 0-0 Villa Clara [] (rsssf:cuba03:360; título: Round 12 [Nov 9?]) obs: CAV on pen
+     2002/03 s/d Camagüey 1-2 Cienfuegos [] (rsssf:cuba03:361; título: Round 12 [Nov 9?]) obs: 
+     2002/03 s/d La Habana 2-0 Granma [] (rsssf:cuba03:362; título: Round 12 [Nov 9?]) obs: 
+     2002/03 s/d Pinar del Río 0-3 Holguín [awd] (rsssf:cuba03:363; título: Round 12 [Nov 9?]) obs: decidido fora de campo; awarded 0-3
+     2002/03 s/d Villa Clara 2-1 Sancti Spíritus [] (rsssf:cuba03:410; título: Round 18 [Dec 17?]) obs: 
+     2002/03 s/d Holguín 0-0 Camagüey [] (rsssf:cuba03:411; título: Round 18 [Dec 17?]) obs: 2-4 pen
+     2002/03 s/d Granma 1-1 Ciego de Ávila [] (rsssf:cuba03:412; título: Round 18 [Dec 17?]) obs: 2-4 pen
+     2002/03 s/d Provincia de La Habana 1-0 Cienfuegos [] (rsssf:cuba03:413; título: Round 18 [Dec 17?]) obs: 
+     2003 s/d La Habana 4-1 Industriales (1999) [] (rsssf:cuba03a:57; título: Round ? [Aug 16]) obs: jogo interzonal
+     2003 s/d La Habana 1-0 Industriales (1999) [] (rsssf:cuba03a:58; título: Round ? [Aug 16]) obs: jogo interzonal
+     2003 s/d Camagüey 1-1 Santiago de Cuba [] (rsssf:cuba03a:59; título: Round ? [Aug 16]) obs: jogo interzonal
+     2003 s/d Camagüey 0-2 Santiago de Cuba [] (rsssf:cuba03a:60; título: Round ? [Aug 16]) obs: jogo interzonal
+     2004/05 s/d Matanzas 0-1 Cienfuegos [] (rsssf:cuba04:93; título: [Aug 9?]) obs: 
+     2004/05 s/d Las Tunas 3-0 Holguín [] (rsssf:cuba04:609; título: First Leg [Jan 26?]) obs: at Manatí
+     2005/06 s/d Granma 0-0 Matanzas [] (rsssf:cuba05:300; título: [Jan 4?]) obs: 
+     2005/06 s/d Santiago de Cuba 3-1 La Habana [] (rsssf:cuba05:301; título: [Jan 4?]) obs: 
+     2007/08 s/d Pinar del Río 0-0 Guantánamo [] (rsssf:cuba08:111; título: [Dec 5?]) obs: 
+     2007/08 s/d Camagüey 3-3 La Habana [] (rsssf:cuba08:210; título: [Nov 7?]) obs: 
+  -- intervalo COM data: 1
+     2009/10 2009-10-17 Holguín 0-2 Sancti Spíritus [] (rsssf:cuba2010:146; título: [Yenier Marquez 2, 89; Boris González 36pen]) obs: 

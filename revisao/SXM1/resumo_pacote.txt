@@ -1,0 +1,25 @@
+sxm-1: 15 edições, 344 jogos (323 com placar), 24 clubes, 1 gols com autor, 0 artilheiros, 70 linhas de classificação
+resultado_especial: Counter({'': 313, 'wo': 19, 'awd': 10, 'n/p': 2})
+jogos sem data: 16 | com pênaltis: 0
+situações: Counter({'': 46, 'campeao': 14, 'vice': 10})
+países dos clubes: Counter({'SXM': 23, 'SMN': 1})
+
+temporada | campeão | vice | jogos/placar | classif. | rebaixados | acesso | formato | artilheiro
+1975/76 | PSV (Sint Maarten) | S.A.S. | 3/3 | 7 | - | - | jogos incompletos; pontos corridos | -
+2001 | - | - | 0/0 | 0 | - | - | sem jogos (só a tabela final) | -
+2002 | Victory Boys (Sint Maarten) | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+2005 | C&D Connection | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+2005/06 | C&D Connection | NAGICO | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+2006/07 | D&P Connection | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+2015 | Flames United | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+2016/17 | Reggae Lions | Flames United | 72/72 | 9 | - | - | pontos corridos | -
+2018/19 | C&D Connection | Soualiga | 50/38 | 10 | - | - | jogos incompletos; pontos corridos + mata-mata | -
+2020/21 | Flames United | SCSA Eagles | 90/90 | 10 | - | - | pontos corridos | -
+2021/22 | SCSA Eagles | C&D Connection | 42/42 | 7 | - | - | pontos corridos | -
+2022/23 | SCSA Eagles | 758 Boyz | 18/9 | 4 | - | - | jogos incompletos; pontos corridos | -
+2023/24 | SCSA Eagles | Belvedere (Sint Maarten) | 24/24 | 4 | - | - | pontos corridos | -
+2024/25 | SCSA Eagles | United Super Stars | 45/45 | 6 | - | - | pontos corridos | -
+2025/26 | SCSA Eagles | 758 Boyz | 0/0 | 7 | - | - | sem jogos (só a tabela final) | -
+
+gols com autor: problemas 0 []
+autores com caractere suspeito: 0 []

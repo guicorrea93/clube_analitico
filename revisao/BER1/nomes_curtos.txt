@@ -1,0 +1,87 @@
+'BAA'            -> BAA (3 jogos)
+'Blazers'        -> Boulevard Blazers (47 jogos)
+'Boulevard'      -> Boulevard Blazers (4 jogos)
+'Casuals'        -> Casuals SC (2 jogos)
+'Colts'          -> Devonshire Colts (38 jogos)
+'Cougars'        -> Devonshire Cougars (90 jogos)
+'Dev Colts'      -> Devonshire Colts (18 jogos)
+'Eagles'         -> Somerset Eagles (25 jogos)
+'Hornets'        -> Dandy Town Hornets (30 jogos)
+'Hotels'         -> Hotels International (9 jogos)
+'PHC'            -> BAA (1 jogos)
+'PHC'            -> Devonshire Colts (1 jogos)
+'PHC'            -> Devonshire Cougars (1 jogos)
+'PHC'            -> Hotels International (1 jogos)
+'PHC'            -> North Village Community Club (1 jogos)
+'PHC'            -> PHC Zebras (19 jogos)
+'PHC'            -> Somerset Trojans (1 jogos)
+'PHC'            -> Southampton Rangers (1 jogos)
+'PHC'            -> Warwick (1 jogos)
+'PHC'            -> Young Men's Social Club (1 jogos)
+'Police'         -> Police RC (2 jogos)
+'Rangers'        -> Southampton Rangers (61 jogos)
+'St G Colts'     -> St. George's Colts (18 jogos)
+'Trojans'        -> Somerset Trojans (84 jogos)
+'Vasco'          -> Vasco da Gama (Bermudas) (35 jogos)
+'Wolves'         -> Wolves SC (91 jogos)
+'YMSC'           -> BAA (1 jogos)
+'YMSC'           -> Devonshire Cougars (2 jogos)
+'YMSC'           -> Hotels International (1 jogos)
+'YMSC'           -> North Village Community Club (1 jogos)
+'YMSC'           -> PHC Zebras (1 jogos)
+'YMSC'           -> Somerset Trojans (1 jogos)
+'YMSC'           -> Southampton Rangers (1 jogos)
+'YMSC'           -> Warwick (1 jogos)
+'YMSC'           -> Young Men's Social Club (13 jogos)
+'Zebras'         -> PHC Zebras (30 jogos)
+
+NOME CURTO QUE SERVE A MAIS DE UM CLUBE DA EDIÇÃO:
+1974/75 | PHC | North Village Community Club | ['PHC Zebras'] | PHC             3-0 0-0 NVCC
+1974/75 | PHC | Devonshire Colts | ['PHC Zebras'] | PHC             0-1 2-0 Colts
+1974/75 | PHC | Young Men's Social Club | ['PHC Zebras'] | PHC             1-1 1-1 YMSC
+1974/75 | PHC | Somerset Trojans | ['PHC Zebras'] | PHC             1-3 2-2 Trojans
+1974/75 | PHC | Southampton Rangers | ['PHC Zebras'] | PHC             1-1 1-1 Rangers
+1974/75 | PHC | Hotels International | ['PHC Zebras'] | PHC             2-2 2-3 Hotels
+1974/75 | PHC | Devonshire Cougars | ['PHC Zebras'] | PHC             0-1 4-1 Cougars
+1974/75 | PHC | Warwick | ['PHC Zebras'] | PHC             0-1 2-2 Warwick
+1974/75 | PHC | BAA | ['PHC Zebras'] | PHC             7-2 3-0 BAA
+1996/97 | Dev Colts | Devonshire Colts | ["St. George's Colts"] | Dev Colts  2-1 Blazers
+1996/97 | St G Colts | St. George's Colts | ['Devonshire Colts'] | St G Colts 0-5 Rangers
+1996/97 | St G Colts | St. George's Colts | ['Devonshire Colts'] | Zebras     4-0 St G Colts   [Zebras used 4 subs; match void; Zebras 3 
+1996/97 | Dev Colts | Devonshire Colts | ["St. George's Colts"] | Dev Colts  0-1 Vasco         deducted; later decision reversed]
+1996/97 | Dev Colts | Devonshire Colts | ["St. George's Colts"] | Dev Colts  0-1 Hornets
+1996/97 | St G Colts | St. George's Colts | ['Devonshire Colts'] | St G Colts 0-0 St Davids
+1996/97 | Dev Colts | Devonshire Colts | ["St. George's Colts"] | Rangers    1-2 Dev Colts
+1996/97 | St G Colts | St. George's Colts | ['Devonshire Colts'] | Red Devils 2-1 St G Colts
+1996/97 | St G Colts | St. George's Colts | ['Devonshire Colts'] | Vasco      1-1 St G Colts
+1996/97 | Dev Colts | Devonshire Colts | ["St. George's Colts"] | Dev Colts  0-1 Zebras
+1996/97 | Dev Colts | Devonshire Colts | ["St. George's Colts"] | St Davids  1-3 Dev Colts
+1996/97 | St G Colts | St. George's Colts | ['Devonshire Colts'] | St G Colts 0-1 Cougars
+1996/97 | Dev Colts | Devonshire Colts | ["St. George's Colts"] | Dev Colts  2-0 Red Devils
+1996/97 | St G Colts | St. George's Colts | ['Devonshire Colts'] | Blazers    4-0 St G Colts
+1996/97 | St G Colts | St. George's Colts | ['Devonshire Colts'] | St G Colts 0-7 Dev Colts
+1996/97 | Dev Colts | Devonshire Colts | ["St. George's Colts"] | St G Colts 0-7 Dev Colts
+1996/97 | St G Colts | St. George's Colts | ['Devonshire Colts'] | Hornets    2-1 St G Colts
+1996/97 | Dev Colts | Devonshire Colts | ["St. George's Colts"] | Cougars    1-3 Dev Colts
+1996/97 | Dev Colts | Devonshire Colts | ["St. George's Colts"] | Blazers    2-2 Dev Colts
+1996/97 | St G Colts | St. George's Colts | ['Devonshire Colts'] | Rangers    2-1 St G Colts
+1996/97 | Dev Colts | Devonshire Colts | ["St. George's Colts"] | Vasco      0-2 Dev Colts
+1996/97 | St G Colts | St. George's Colts | ['Devonshire Colts'] | St G Colts 3-3 Zebras
+1996/97 | St G Colts | St. George's Colts | ['Devonshire Colts'] | St G Colts 1-5 St Davids
+1996/97 | Dev Colts | Devonshire Colts | ["St. George's Colts"] | Hornets    1-2 Dev Colts
+1996/97 | Dev Colts | Devonshire Colts | ["St. George's Colts"] | Dev Colts  0-0 Rangers
+1996/97 | St G Colts | St. George's Colts | ['Devonshire Colts'] | St G Colts 2-2 Red Devils
+1996/97 | Dev Colts | Devonshire Colts | ["St. George's Colts"] | Zebras     0-3 Dev Colts
+1996/97 | St G Colts | St. George's Colts | ['Devonshire Colts'] | St G Colts 0-6 Vasco
+1996/97 | Dev Colts | Devonshire Colts | ["St. George's Colts"] | St Davids  0-3 Dev Colts
+1996/97 | St G Colts | St. George's Colts | ['Devonshire Colts'] | Cougars    4-2 St G Colts
+1996/97 | St G Colts | St. George's Colts | ['Devonshire Colts'] | St G Colts 0-1 Blazers
+1996/97 | Dev Colts | Devonshire Colts | ["St. George's Colts"] | Red Devils 1-2 Dev Colts
+1996/97 | Dev Colts | Devonshire Colts | ["St. George's Colts"] | Dev Colts  4-0 St G Colts
+1996/97 | St G Colts | St. George's Colts | ['Devonshire Colts'] | Dev Colts  4-0 St G Colts
+1996/97 | St G Colts | St. George's Colts | ['Devonshire Colts'] | St G Colts 0-7 Hornets
+1996/97 | Dev Colts | Devonshire Colts | ["St. George's Colts"] | Dev Colts  5-0 Cougars
+2001/02 | Colts | Devonshire Colts | ["St. George's Colts"] | Colts           3-0     St. George's
+2001/02 | Colts | Devonshire Colts | ["St. George's Colts"] | Colts           0-5     North Village
+2001/02 | Colts | Devonshire Colts | ["St. George's Colts"] | Dandy Town      1-1     Colts
+2001/02 | Colts | Devonshire Colts | ["St. George's Colts"] | Trojans         4-0     Colts

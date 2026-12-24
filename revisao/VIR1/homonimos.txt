@@ -1,0 +1,9 @@
+vir-1: 18 clubes; país da liga VIR
+IGUAL SEM O SUFIXO: Haitian Stars (Ilhas Virgens Americanas) (VIR) | banco: [] | pacotes: [('Haitian Stars (Ilhas Virgens Britânicas)', 'VGB', 'vgb-1')]
+IGUAL SEM O SUFIXO: Rovers (Ilhas Virgens Americanas) (VIR) | banco: [('Rovers (Invercargill)', 'NZL')] | pacotes: [('Rovers (Barbados)', 'BRB', 'brb-1'), ('Rovers (Invercargill)', 'NZL', 'nzl-copa')]
+1ª PALAVRA (CONCACAF, outro país): Chelsea United -> [('Chelsea (São Cristóvão e Névis)', 'SKN'), ('Chelsea', 'ENG'), ('Chelsea (Auckland)', 'NZL'), ('Chelsea (Lesoto)', 'LES'), ('Chelsea de Grootfontein', 'NAM')]
+1ª PALAVRA (CONCACAF, outro país): Haitian Stars (Ilhas Virgens Americanas) -> [('Haitian Stars (Ilhas Virgens Britânicas)', 'VGB')]
+1ª PALAVRA (CONCACAF, outro país): Haitian Victory -> [('Haitian Stars (Ilhas Virgens Britânicas)', 'VGB')]
+1ª PALAVRA (CONCACAF, outro país): Positive Vibes -> [('Positive FC', 'VGB')]
+1ª PALAVRA (CONCACAF, outro país): Positive Vibes Victory -> [('Positive FC', 'VGB')]
+1ª PALAVRA (CONCACAF, outro país): Rovers (Ilhas Virgens Americanas) -> [('Rovers AC', 'CUB'), ('Rovers FC', 'MEX'), ('Rovers FC (São Cristóvão e Névis)', 'SKN'), ('Rovers United', 'LCA'), ('Rovers (Barbados)', 'BRB'), ('Rovers (Invercargill)', 'NZL'), ('Rovers FC (Guam)', 'GUM')]

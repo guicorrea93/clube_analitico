@@ -1,0 +1,307 @@
+EDICAO 2011/12 {'ogol': 84, 'sem par no pacote': 84}
+EDICAO 2012/13 {'ogol': 84, 'casados': 84, 'placar igual': 84, 'data diferente (±1)': 46}
+EDICAO 2013/14 {'ogol': 84, 'casados': 79, 'placar igual': 79, 'sem par no pacote': 4, 'mando trocado': 6, 'data diferente (±1)': 13, 'nome sem mapa': 1}
+EDICAO 2014/15 {'ogol': 84, 'casados': 83, 'placar igual': 83, 'data diferente (±1)': 49, 'mando trocado': 2, 'sem par no pacote': 1}
+EDICAO 2015/16 {'ogol': 84, 'casados': 81, 'placar igual': 80, 'data diferente (±1)': 38, 'placar diferente': 1, 'mando trocado': 1, 'sem par no pacote': 3, 'casado com jogo SEM data no pacote': 3}
+EDICAO 2016/17 {'ogol': 84, 'casados': 60, 'placar igual': 60, 'mando trocado': 4, 'sem par no pacote': 23, 'nome sem mapa': 1, 'data diferente (±1)': 1}
+EDICAO 2017/18 {'ogol': 91, 'casados': 89, 'data diferente (±1)': 46, 'placar igual': 81, 'mando trocado': 4, 'placar diferente': 8, 'casado com jogo SEM data no pacote': 1, 'sem par no pacote': 2}
+EDICAO 2018/19 {'ogol': 91, 'sem par no pacote': 29, 'casados': 62, 'placar igual': 62, 'data diferente (±1)': 39}
+EDICAO 2019/20 {'ogol': 66, 'casados': 53, 'placar igual': 53, 'data diferente (±1)': 26, 'sem par no pacote': 13, 'casado com jogo SEM data no pacote': 5}
+EDICAO 2020/21 {'ogol': 90, 'casados': 90, 'placar igual': 90}
+EDICAO 2023/24 {'ogol': 56, 'casados': 56, 'placar igual': 47, 'data diferente (±1)': 47, 'placar diferente': 9}
+EDICAO 2024/25 {'ogol': 77, 'sem par no pacote': 77}
+EDICAO 2025/26 {'ogol': 132, 'casados': 130, 'placar igual': 122, 'data diferente (±1)': 91, 'placar diferente': 5, 'ogol sem placar': 3, 'sem par no pacote': 2, 'mando trocado': 1}
+TOTAL {'ogol': 1107, 'sem par no pacote': 238, 'casados': 867, 'placar igual': 841, 'data diferente (±1)': 396, 'mando trocado': 18, 'nome sem mapa': 2, 'placar diferente': 23, 'casado com jogo SEM data no pacote': 9, 'ogol sem placar': 3}
+nomes do ogol sem mapa: [(('North Side', 'George Town SC'), 1), (('Sunset', 'Roma United'), 1)]
+sem par | 2011/12 | 2011-09-18 | George Town SC | Future SC | 3-2 | https://www.ogol.com.br/jogo/2011-09-18-george-town-sc-future-sc/2050600
+sem par | 2011/12 | 2011-09-18 | Scholars International | Cayman Athletic SC | 5-2 | https://www.ogol.com.br/jogo/2011-09-18-scholars-international-cayman-athletic-sc/2050601
+sem par | 2011/12 | 2011-09-18 | Roma United | Elite SC | 1-0 | https://www.ogol.com.br/jogo/2011-09-18-roma-united-elite-sc/2050602
+sem par | 2011/12 | 2011-09-18 | Tigers FC | Bodden Town FC | 3-3 | https://www.ogol.com.br/jogo/2011-09-18-tigers-fc-bodden-town-fc/2050603
+sem par | 2011/12 | 2011-09-25 | Roma United | Future SC | 2-0 | https://www.ogol.com.br/jogo/2011-09-25-roma-united-future-sc/2050604
+sem par | 2011/12 | 2011-09-25 | Scholars International | George Town SC | 2-1 | https://www.ogol.com.br/jogo/2011-09-25-scholars-international-george-town-sc/2050605
+sem par | 2011/12 | 2011-09-25 | Elite SC | Tigers FC | 3-1 | https://www.ogol.com.br/jogo/2011-09-25-elite-sc-tigers-fc/2050606
+sem par | 2011/12 | 2011-09-25 | Cayman Athletic SC | Bodden Town FC | 1-2 | https://www.ogol.com.br/jogo/2011-09-25-cayman-athletic-sc-bodden-town-fc/2050607
+sem par | 2011/12 | 2011-10-02 | Future SC | Tigers FC | 1-3 | https://www.ogol.com.br/jogo/2011-10-02-future-sc-tigers-fc/2050608
+sem par | 2011/12 | 2011-10-02 | Bodden Town FC | George Town SC | 4-0 | https://www.ogol.com.br/jogo/2011-10-02-bodden-town-fc-george-town-sc/2050609
+sem par | 2011/12 | 2011-10-02 | Scholars International | Elite SC | 2-2 | https://www.ogol.com.br/jogo/2011-10-02-scholars-international-elite-sc/2050610
+sem par | 2011/12 | 2011-10-02 | Cayman Athletic SC | Roma United | 3-1 | https://www.ogol.com.br/jogo/2011-10-02-cayman-athletic-sc-roma-united/2050611
+sem par | 2011/12 | 2011-10-16 | Roma United | Scholars International | 0-2 | https://www.ogol.com.br/jogo/2011-10-16-roma-united-scholars-international/2050612
+sem par | 2011/12 | 2011-10-16 | Future SC | Cayman Athletic SC | 0-0 | https://www.ogol.com.br/jogo/2011-10-16-future-sc-cayman-athletic-sc/2050613
+sem par | 2011/12 | 2011-10-16 | Tigers FC | George Town SC | 1-1 | https://www.ogol.com.br/jogo/2011-10-16-tigers-fc-george-town-sc/2050614
+sem par | 2011/12 | 2011-10-16 | Elite SC | Bodden Town FC | 4-2 | https://www.ogol.com.br/jogo/2011-10-16-elite-sc-bodden-town-fc/2050615
+sem par | 2011/12 | 2011-10-23 | Future SC | Elite SC | 1-2 | https://www.ogol.com.br/jogo/2011-10-23-future-sc-elite-sc/2050616
+sem par | 2011/12 | 2011-10-23 | Tigers FC | Roma United | 1-1 | https://www.ogol.com.br/jogo/2011-10-23-tigers-fc-roma-united/2050617
+sem par | 2011/12 | 2011-10-24 | Scholars International | Bodden Town FC | 3-2 | https://www.ogol.com.br/jogo/2011-10-24-scholars-international-bodden-town-fc/2050618
+sem par | 2011/12 | 2011-10-24 | Cayman Athletic SC | George Town SC | 1-2 | https://www.ogol.com.br/jogo/2011-10-24-cayman-athletic-sc-george-town-sc/2050619
+sem par | 2011/12 | 2011-10-30 | Elite SC | Cayman Athletic SC | 10-1 | https://www.ogol.com.br/jogo/2011-10-30-elite-sc-cayman-athletic-sc/2050620
+sem par | 2011/12 | 2011-10-31 | Tigers FC | Scholars International | 1-4 | https://www.ogol.com.br/jogo/2011-10-31-tigers-fc-scholars-international/2050623
+sem par | 2011/12 | 2011-11-06 | Tigers FC | Cayman Athletic SC | 1-0 | https://www.ogol.com.br/jogo/2011-11-06-tigers-fc-cayman-athletic-sc/2050624
+sem par | 2011/12 | 2011-11-06 | George Town SC | Elite SC | 1-2 | https://www.ogol.com.br/jogo/2011-11-06-george-town-sc-elite-sc/2050625
+sem par | 2011/12 | 2011-11-07 | Future SC | Scholars International | 0-0 | https://www.ogol.com.br/jogo/2011-11-07-future-sc-scholars-international/2050626
+sem par | 2011/12 | 2011-11-07 | Bodden Town FC | Roma United | 4-0 | https://www.ogol.com.br/jogo/2011-11-07-bodden-town-fc-roma-united/2050627
+sem par | 2011/12 | 2011-11-16 | Bodden Town FC | Future SC | 6-1 | https://www.ogol.com.br/jogo/2011-11-16-bodden-town-fc-future-sc/2050621
+sem par | 2011/12 | 2011-11-16 | Roma United | George Town SC | 0-3 | https://www.ogol.com.br/jogo/2011-11-16-roma-united-george-town-sc/2050622
+sem par | 2011/12 | 2011-11-20 | Elite SC | Roma United | 2-0 | https://www.ogol.com.br/jogo/2011-11-20-elite-sc-roma-united/2050628
+sem par | 2011/12 | 2011-11-20 | Future SC | George Town SC | 0-1 | https://www.ogol.com.br/jogo/2011-11-20-future-sc-george-town-sc/2050629
+sem par | 2011/12 | 2011-11-21 | Bodden Town FC | Tigers FC | 5-0 | https://www.ogol.com.br/jogo/2011-11-21-bodden-town-fc-tigers-fc/2050630
+sem par | 2011/12 | 2011-11-21 | Cayman Athletic SC | Scholars International | 2-2 | https://www.ogol.com.br/jogo/2011-11-21-cayman-athletic-sc-scholars-international/2050631
+sem par | 2011/12 | 2011-11-27 | Bodden Town FC | Cayman Athletic SC | 3-0 | https://www.ogol.com.br/jogo/2011-11-27-bodden-town-fc-cayman-athletic-sc/2050632
+sem par | 2011/12 | 2011-11-27 | Future SC | Roma United | 1-1 | https://www.ogol.com.br/jogo/2011-11-27-future-sc-roma-united/2050633
+sem par | 2011/12 | 2011-11-28 | George Town SC | Scholars International | 1-3 | https://www.ogol.com.br/jogo/2011-11-28-george-town-sc-scholars-international/2050634
+sem par | 2011/12 | 2011-11-28 | Tigers FC | Elite SC | 1-2 | https://www.ogol.com.br/jogo/2011-11-28-tigers-fc-elite-sc/2050635
+sem par | 2011/12 | 2011-12-04 | Tigers FC | Future SC | 2-1 | https://www.ogol.com.br/jogo/2011-12-04-tigers-fc-future-sc/2050636
+sem par | 2011/12 | 2011-12-04 | Roma United | Cayman Athletic SC | 0-2 | https://www.ogol.com.br/jogo/2011-12-04-roma-united-cayman-athletic-sc/2050637
+sem par | 2011/12 | 2011-12-05 | George Town SC | Bodden Town FC | 1-2 | https://www.ogol.com.br/jogo/2011-12-05-george-town-sc-bodden-town-fc/2050638
+sem par | 2011/12 | 2011-12-05 | Elite SC | Scholars International | 0-0 | https://www.ogol.com.br/jogo/2011-12-05-elite-sc-scholars-international/2050639
+sem par | 2011/12 | 2011-12-18 | Cayman Athletic SC | Future SC | 0-2 | https://www.ogol.com.br/jogo/2011-12-18-cayman-athletic-sc-future-sc/2050640
+sem par | 2011/12 | 2011-12-18 | George Town SC | Tigers FC | 2-1 | https://www.ogol.com.br/jogo/2011-12-18-george-town-sc-tigers-fc/2050641
+sem par | 2011/12 | 2011-12-19 | Bodden Town FC | Elite SC | 0-2 | https://www.ogol.com.br/jogo/2011-12-19-bodden-town-fc-elite-sc/2050642
+sem par | 2011/12 | 2011-12-19 | Scholars International | Roma United | 4-0 | https://www.ogol.com.br/jogo/2011-12-19-scholars-international-roma-united/2050643
+sem par | 2011/12 | 2012-01-08 | Elite SC | Future SC | 6-3 | https://www.ogol.com.br/jogo/2012-01-08-elite-sc-future-sc/2050644
+sem par | 2011/12 | 2012-01-08 | Roma United | Tigers FC | 0-3 | https://www.ogol.com.br/jogo/2012-01-08-roma-united-tigers-fc/2050645
+sem par | 2011/12 | 2012-01-09 | Bodden Town FC | Scholars International | 1-2 | https://www.ogol.com.br/jogo/2012-01-09-bodden-town-fc-scholars-international/2050646
+sem par | 2011/12 | 2012-01-09 | George Town SC | Cayman Athletic SC | 1-0 | https://www.ogol.com.br/jogo/2012-01-09-george-town-sc-cayman-athletic-sc/2050647
+sem par | 2011/12 | 2012-01-22 | Future SC | Bodden Town FC | 1-2 | https://www.ogol.com.br/jogo/2012-01-22-future-sc-bodden-town-fc/2050648
+sem par | 2011/12 | 2012-01-22 | Scholars International | Tigers FC | 0-1 | https://www.ogol.com.br/jogo/2012-01-22-scholars-international-tigers-fc/2050649
+sem par | 2011/12 | 2012-01-23 | Cayman Athletic SC | Elite SC | 0-0 | https://www.ogol.com.br/jogo/2012-01-23-cayman-athletic-sc-elite-sc/2050650
+sem par | 2011/12 | 2012-01-23 | George Town SC | Roma United | 1-0 | https://www.ogol.com.br/jogo/2012-01-23-george-town-sc-roma-united/2050651
+sem par | 2011/12 | 2012-01-29 | Cayman Athletic SC | Tigers FC | 3-2 | https://www.ogol.com.br/jogo/2012-01-29-cayman-athletic-sc-tigers-fc/2050654
+sem par | 2011/12 | 2012-01-29 | Elite SC | George Town SC | 0-0 | https://www.ogol.com.br/jogo/2012-01-29-elite-sc-george-town-sc/2050655
+sem par | 2011/12 | 2012-01-30 | Roma United | Bodden Town FC | 1-3 | https://www.ogol.com.br/jogo/2012-01-30-roma-united-bodden-town-fc/2050652
+sem par | 2011/12 | 2012-01-30 | Scholars International | Future SC | 3-1 | https://www.ogol.com.br/jogo/2012-01-30-scholars-international-future-sc/2050653
+sem par | 2011/12 | 2012-02-12 | Roma United | Elite SC | 0-1 | https://www.ogol.com.br/jogo/2012-02-12-roma-united-elite-sc/2050656
+sem par | 2011/12 | 2012-02-13 | Tigers FC | Bodden Town FC | 0-1 | https://www.ogol.com.br/jogo/2012-02-13-tigers-fc-bodden-town-fc/2050659
+sem par | 2011/12 | 2012-02-14 | Scholars International | Cayman Athletic SC | 2-0 | https://www.ogol.com.br/jogo/2012-02-14-scholars-international-cayman-athletic-sc/2050657
+sem par | 2011/12 | 2012-03-04 | Scholars International | George Town SC | 2-0 | https://www.ogol.com.br/jogo/2012-03-04-scholars-international-george-town-sc/2050660
+sem par | 2011/12 | 2012-03-04 | Roma United | Future SC | 4-2 | https://www.ogol.com.br/jogo/2012-03-04-roma-united-future-sc/2050661
+sem par | 2011/12 | 2012-03-05 | Elite SC | Tigers FC | 3-1 | https://www.ogol.com.br/jogo/2012-03-05-elite-sc-tigers-fc/2050662
+sem par | 2011/12 | 2012-03-05 | Cayman Athletic SC | Bodden Town FC | 1-5 | https://www.ogol.com.br/jogo/2012-03-05-cayman-athletic-sc-bodden-town-fc/2050663
+sem par | 2011/12 | 2012-03-18 | Cayman Athletic SC | Roma United | 3-0 | https://www.ogol.com.br/jogo/2012-03-18-cayman-athletic-sc-roma-united/2050664
+sem par | 2011/12 | 2012-03-18 | Future SC | Tigers FC | 0-0 | https://www.ogol.com.br/jogo/2012-03-18-future-sc-tigers-fc/2050665
+sem par | 2011/12 | 2012-03-19 | Scholars International | Elite SC | 0-0 | https://www.ogol.com.br/jogo/2012-03-19-scholars-international-elite-sc/2050666
+sem par | 2011/12 | 2012-03-19 | Bodden Town FC | George Town SC | 2-2 | https://www.ogol.com.br/jogo/2012-03-19-bodden-town-fc-george-town-sc/2050667
+sem par | 2011/12 | 2012-04-08 | Future SC | Cayman Athletic SC | 1-1 | https://www.ogol.com.br/jogo/2012-04-08-future-sc-cayman-athletic-sc/2050668
+sem par | 2011/12 | 2012-04-08 | Tigers FC | George Town SC | 1-1 | https://www.ogol.com.br/jogo/2012-04-08-tigers-fc-george-town-sc/2050669
+sem par | 2011/12 | 2012-04-08 | Elite SC | Bodden Town FC | 5-1 | https://www.ogol.com.br/jogo/2012-04-08-elite-sc-bodden-town-fc/2050670
+sem par | 2011/12 | 2012-04-08 | Roma United | Scholars International | 0-5 | https://www.ogol.com.br/jogo/2012-04-08-roma-united-scholars-international/2050671
+sem par | 2011/12 | 2012-04-18 | George Town SC | Future SC | 5-0 | https://www.ogol.com.br/jogo/2012-04-18-george-town-sc-future-sc/2050658
+sem par | 2011/12 | 2012-04-22 | Future SC | Elite SC | 1-5 | https://www.ogol.com.br/jogo/2012-04-22-future-sc-elite-sc/2050672
+sem par | 2011/12 | 2012-04-22 | Tigers FC | Roma United | 3-1 | https://www.ogol.com.br/jogo/2012-04-22-tigers-fc-roma-united/2050673
+sem par | 2011/12 | 2012-04-22 | Scholars International | Bodden Town FC | 1-1 | https://www.ogol.com.br/jogo/2012-04-22-scholars-international-bodden-town-fc/2050674
+sem par | 2011/12 | 2012-04-22 | Cayman Athletic SC | George Town SC | 1-2 | https://www.ogol.com.br/jogo/2012-04-22-cayman-athletic-sc-george-town-sc/2050675
+sem par | 2011/12 | 2012-05-03 | Elite SC | Cayman Athletic SC | 1-1 | https://www.ogol.com.br/jogo/2012-05-03-elite-sc-cayman-athletic-sc/2050676
+sem par | 2011/12 | 2012-05-03 | Tigers FC | Scholars International | 0-4 | https://www.ogol.com.br/jogo/2012-05-03-tigers-fc-scholars-international/2050678
+sem par | 2011/12 | 2012-05-03 | Bodden Town FC | Future SC | 3-0 | https://www.ogol.com.br/jogo/2012-05-03-bodden-town-fc-future-sc/2050679
+sem par | 2011/12 | 2012-05-04 | Roma United | George Town SC | 1-3 | https://www.ogol.com.br/jogo/2012-05-04-roma-united-george-town-sc/2050677
+sem par | 2011/12 | 2012-05-09 | George Town SC | Elite SC | 2-2 | https://www.ogol.com.br/jogo/2012-05-09-george-town-sc-elite-sc/2050680
+sem par | 2011/12 | 2012-05-09 | Tigers FC | Cayman Athletic SC | 3-1 | https://www.ogol.com.br/jogo/2012-05-09-tigers-fc-cayman-athletic-sc/2050681
+sem par | 2011/12 | 2012-05-09 | Future SC | Scholars International | 0-3 | https://www.ogol.com.br/jogo/2012-05-09-future-sc-scholars-international/2050682
+sem par | 2011/12 | 2012-05-09 | Bodden Town FC | Roma United | 3-1 | https://www.ogol.com.br/jogo/2012-05-09-bodden-town-fc-roma-united/2050683
+sem par | 2013/14 | 2013-10-20 | Bodden Town FC | Sunset FC | 0-0 | https://www.ogol.com.br/jogo/2013-10-20-bodden-town-fc-sunset-fc/4080150
+mando | 2013/14 | 2013-12-15 | North Side SC | Scholars International | 1-3 | https://www.ogol.com.br/jogo/2013-12-15-scholars-international-northside/4080178
+mando | 2013/14 | 2014-02-02 | Bodden Town FC | Cayman Athletic SC | 4-2 | https://www.ogol.com.br/jogo/2014-02-02-cayman-athletic-sc-bodden-town-fc/4080187
+mando | 2013/14 | 2014-02-02 | North Side SC | Academy SC | 0-1 | https://www.ogol.com.br/jogo/2014-02-02-academy-sc-northside/4080190
+mando | 2013/14 | 2014-03-23 | Academy SC | George Town SC | 1-1 | https://www.ogol.com.br/jogo/2014-03-23-george-town-sc-academy-sc/4080203
+sem par | 2013/14 | 2014-03-23 | Bodden Town FC | Sunset FC | 3-0 | https://www.ogol.com.br/jogo/2014-03-23-bodden-town-fc-sunset-fc/4080206
+sem par | 2013/14 | 2014-04-06 | North Side SC | Bodden Town FC | 0-9 | https://www.ogol.com.br/jogo/2014-04-06-northside-bodden-town-fc/4080208
+sem par | 2013/14 | 2014-04-06 | Elite SC | George Town SC | 2-2 | https://www.ogol.com.br/jogo/2014-04-06-elite-sc-george-town-sc/4080210
+mando | 2013/14 | 2014-05-04 | North Side SC | Cayman Athletic SC | 2-3 | https://www.ogol.com.br/jogo/2014-05-04-cayman-athletic-sc-northside/4080223
+mando | 2013/14 | 2014-05-04 | George Town SC | Scholars International | 0-10 | https://www.ogol.com.br/jogo/2014-05-04-scholars-international-george-town-sc/4080224
+mando | 2014/15 | 2014-10-26 | Scholars International | George Town SC | 0-0 | https://www.ogol.com.br/jogo/2014-10-27-george-town-sc-scholars-international/4138189
+sem par | 2014/15 | 2015-04-09 | Cayman Brac FC | Sunset FC | 2-0 | https://www.ogol.com.br/jogo/2015-04-09-cayman-brac-sunset-fc/4138226
+mando | 2014/15 | 2015-04-19 | Bodden Town FC | Elite SC | 2-3 | https://www.ogol.com.br/jogo/2015-04-19-elite-sc-bodden-town-fc/4138243
+placar | 2015/16 | 2015-11-08 | Academy SC | Cayman Athletic SC | pacote 5-1 | ogol 4-1 |  |  | https://www.ogol.com.br/jogo/2015-11-09-academy-sc-cayman-athletic-sc/4801493
+mando | 2015/16 | 2015-11-15 | Elite SC | George Town SC | 2-1 | https://www.ogol.com.br/jogo/2015-11-15-george-town-sc-elite-sc/4801496
+sem par | 2015/16 | 2016-03-13 | Elite SC | Scholars International | 0-0 | https://www.ogol.com.br/jogo/2016-03-13-elite-sc-scholars-international/4801531
+sem par | 2015/16 | 2016-05-31 | Sunset FC | Academy SC | 1-3 | https://www.ogol.com.br/jogo/2016-05-31-sunset-fc-academy-sc/4801560
+sem par | 2015/16 | 2016-05-31 | Roma United | Cayman Athletic SC | 1-5 | https://www.ogol.com.br/jogo/2016-05-31-roma-united-cayman-athletic-sc/4801561
+mando | 2016/17 | 2016-10-16 | Roma United | Academy SC | 1-2 | https://www.ogol.com.br/jogo/2016-10-16-academy-sc-roma-united/5890555
+sem par | 2016/17 | 2016-10-30 | Sunset FC | Cayman Athletic SC | 4-2 | https://www.ogol.com.br/jogo/2016-10-30-sunset-fc-cayman-athletic-sc/5890560
+sem par | 2016/17 | 2017-01-15 | Latinos FC | Sunset FC | 1-0 | https://www.ogol.com.br/jogo/2017-01-15-latinos-fc-sunset-fc/5890580
+mando | 2016/17 | 2017-01-15 | Bodden Town FC | Scholars International | 1-0 | https://www.ogol.com.br/jogo/2017-01-15-scholars-international-bodden-town-fc/5890581
+mando | 2016/17 | 2017-01-15 | Elite SC | Cayman Athletic SC | 3-0 | https://www.ogol.com.br/jogo/2017-01-15-cayman-athletic-sc-elite-sc/5890583
+sem par | 2016/17 | 2017-01-29 | Latinos FC | Roma United | 0-1 | https://www.ogol.com.br/jogo/2017-01-29-latinos-fc-roma-united/5890588
+mando | 2016/17 | 2017-03-05 | Latinos FC | Bodden Town FC | 1-2 | https://www.ogol.com.br/jogo/2017-03-05-bodden-town-fc-latinos-fc/5890596
+sem par | 2016/17 | 2017-03-05 | Sunset FC | Academy SC | 0-2 | https://www.ogol.com.br/jogo/2017-03-05-sunset-fc-academy-sc/5890599
+sem par | 2016/17 | 2017-03-12 | Bodden Town FC | Cayman Athletic SC | 1-0 | https://www.ogol.com.br/jogo/2017-03-12-bodden-town-fc-cayman-athletic-sc/5890602
+sem par | 2016/17 | 2017-03-12 | Academy SC | Elite SC | 0-0 | https://www.ogol.com.br/jogo/2017-03-12-academy-sc-elite-sc/5890603
+sem par | 2016/17 | 2017-03-19 | Elite SC | Cayman Athletic SC | 0-1 | https://www.ogol.com.br/jogo/2017-03-19-elite-sc-cayman-athletic-sc/5890605
+sem par | 2016/17 | 2017-03-19 | Roma United | Academy SC | 0-2 | https://www.ogol.com.br/jogo/2017-03-19-roma-united-academy-sc/5890606
+sem par | 2016/17 | 2017-03-19 | Bodden Town FC | Scholars International | 0-0 | https://www.ogol.com.br/jogo/2017-03-19-bodden-town-fc-scholars-international/5890607
+sem par | 2016/17 | 2017-03-26 | Latinos FC | Bodden Town FC | 2-4 | https://www.ogol.com.br/jogo/2017-03-26-latinos-fc-bodden-town-fc/5890609
+sem par | 2016/17 | 2017-03-26 | Elite SC | Sunset FC | 1-2 | https://www.ogol.com.br/jogo/2017-03-26-elite-sc-sunset-fc/5890610
+sem par | 2016/17 | 2017-03-26 | Scholars International | Academy SC | 0-1 | https://www.ogol.com.br/jogo/2017-03-26-scholars-international-academy-sc/5890611
+sem par | 2016/17 | 2017-04-02 | Latinos FC | Elite SC | 1-1 | https://www.ogol.com.br/jogo/2017-04-02-latinos-fc-elite-sc/5890613
+sem par | 2016/17 | 2017-04-02 | Roma United | Bodden Town FC | 1-0 | https://www.ogol.com.br/jogo/2017-04-02-roma-united-bodden-town-fc/5890614
+sem par | 2016/17 | 2017-04-02 | Scholars International | Sunset FC | 4-0 | https://www.ogol.com.br/jogo/2017-04-02-scholars-international-sunset-fc/5890615
+sem par | 2016/17 | 2017-04-30 | Sunset FC | Bodden Town FC | 4-1 | https://www.ogol.com.br/jogo/2017-04-30-sunset-fc-bodden-town-fc/5890617
+sem par | 2016/17 | 2017-04-30 | Roma United | Elite SC | 0-3 | https://www.ogol.com.br/jogo/2017-04-30-roma-united-elite-sc/5890618
+sem par | 2016/17 | 2017-04-30 | Cayman Athletic SC | Scholars International | 1-3 | https://www.ogol.com.br/jogo/2017-04-30-cayman-athletic-sc-scholars-international/5890619
+sem par | 2016/17 | 2017-05-14 | Sunset FC | Elite SC | 1-2 | https://www.ogol.com.br/jogo/2017-05-14-sunset-fc-elite-sc/5890621
+sem par | 2016/17 | 2017-05-14 | Roma United | Latinos FC | 1-1 | https://www.ogol.com.br/jogo/2017-05-14-roma-united-latinos-fc/5890622
+sem par | 2016/17 | 2017-05-14 | Academy SC | Bodden Town FC | 1-3 | https://www.ogol.com.br/jogo/2017-05-14-academy-sc-bodden-town-fc/5890623
+sem par | 2016/17 | 2017-05-21 | Latinos FC | Scholars International | 0-0 | https://www.ogol.com.br/jogo/2017-05-21-latinos-fc-scholars-international/5890626
+sem par | 2016/17 | 2017-05-21 | Scholars International | Roma United | 1-2 | https://www.ogol.com.br/jogo/2017-05-21-scholars-international-roma-united/5890627
+mando | 2017/18 | 2017-10-14 | North Side SC | Sunset FC | 1-3 | https://www.ogol.com.br/jogo/2017-10-14-sunset-fc-northside/5883407
+placar | 2017/18 | 2017-11-19 | East End United | Scholars International | pacote 0-3 | ogol 1-2 |  |  | https://www.ogol.com.br/jogo/2017-11-19-east-end-united-scholars-international/5883432
+placar | 2017/18 | 2017-11-19 | Future SC | North Side SC | pacote 0-0 | ogol 1-1 |  |  | https://www.ogol.com.br/jogo/2017-11-19-future-sc-northside/5883433
+placar | 2017/18 | 2017-12-02 | Cayman Athletic SC | Tigers FC | pacote 5-1 | ogol 2-1 |  |  | https://www.ogol.com.br/jogo/2017-12-02-cayman-athletic-sc-tigers-fc/5883442
+placar | 2017/18 |  | Cayman Brac FC | Bodden Town FC | pacote 0-3 | ogol 0-1 |  |  | https://www.ogol.com.br/jogo/2017-12-03-cayman-brac-bodden-town-fc/5883443
+mando | 2017/18 | 2018-01-27 | Scholars International | Latinos FC | 1-0 | https://www.ogol.com.br/jogo/2018-01-27-latinos-fc-scholars-international/5883456
+placar | 2017/18 | 2018-01-28 | North Side SC | Roma United | pacote 1-4 | ogol 0-2 |  |  | https://www.ogol.com.br/jogo/2018-01-28-northside-roma-united/5883458
+placar | 2017/18 | 2018-02-21 | Sunset FC | East End United | pacote 4-0 | ogol 2-1 |  |  | https://www.ogol.com.br/jogo/2018-02-21-sunset-fc-east-end-united/5883438
+sem par | 2017/18 | 2018-02-25 | Cayman Brac FC | North Side SC | 3-0 | https://www.ogol.com.br/jogo/2018-02-25-cayman-brac-northside/5883470
+mando | 2017/18 | 2018-03-07 | Academy SC | Bodden Town FC | 8-2 | https://www.ogol.com.br/jogo/2018-03-08-bodden-town-fc-academy-sc/5883419
+sem par | 2017/18 | 2018-03-19 | East End United | Elite SC | 1-8 | https://www.ogol.com.br/jogo/2018-03-19-east-end-united-elite-sc/5883490
+mando | 2017/18 | 2018-03-25 | Sunset FC | Cayman Athletic SC | 3-2 | https://www.ogol.com.br/jogo/2018-03-25-cayman-athletic-sc-sunset-fc/5883418
+placar | 2017/18 | 2018-04-07 | Latinos FC | Cayman Brac FC | pacote 1-1 | ogol 0-0 |  |  | https://www.ogol.com.br/jogo/2018-04-08-latinos-fc-cayman-brac/5883491
+placar | 2017/18 | 2018-04-07 | North Side SC | Cayman Athletic SC | pacote 3-5 | ogol 3-3 |  |  | https://www.ogol.com.br/jogo/2018-04-08-northside-cayman-athletic-sc/5883494
+sem par | 2018/19 | 2018-11-10 | Future SC | Bodden Town FC | 1-0 | https://www.ogol.com.br/jogo/2018-11-10-future-sc-bodden-town-fc/6511876
+sem par | 2018/19 | 2018-11-10 | Scholars International | Roma United | 1-1 | https://www.ogol.com.br/jogo/2018-11-10-scholars-international-roma-united/6511877
+sem par | 2018/19 | 2018-11-10 | Academy SC | Sunset FC | 4-2 | https://www.ogol.com.br/jogo/2018-11-10-academy-sc-sunset-fc/6511878
+sem par | 2018/19 | 2018-11-10 | Elite SC | Latinos FC | 3-2 | https://www.ogol.com.br/jogo/2018-11-10-elite-sc-latinos-fc/6511879
+sem par | 2018/19 | 2018-11-10 | Tigers FC | North Side SC | 0-3 | https://www.ogol.com.br/jogo/2018-11-10-tigers-fc-northside/6511880
+sem par | 2018/19 | 2018-11-10 | Cayman Athletic SC | George Town SC | 4-0 | https://www.ogol.com.br/jogo/2018-11-10-cayman-athletic-sc-george-town-sc/6511881
+sem par | 2018/19 | 2018-11-10 | East End United | Alliance FC | 5-1 | https://www.ogol.com.br/jogo/2018-11-10-east-end-united-alliance-fc/6511882
+sem par | 2018/19 | 2018-11-17 | Latinos FC | Future SC | 2-1 | https://www.ogol.com.br/jogo/2018-11-17-latinos-fc-future-sc/6511883
+sem par | 2018/19 | 2018-11-17 | Tigers FC | Bodden Town FC | 0-6 | https://www.ogol.com.br/jogo/2018-11-17-tigers-fc-bodden-town-fc/6511884
+sem par | 2018/19 | 2018-11-17 | East End United | George Town SC | 0-2 | https://www.ogol.com.br/jogo/2018-11-17-east-end-united-george-town-sc/6511885
+sem par | 2018/19 | 2018-11-17 | Roma United | Academy SC | 1-1 | https://www.ogol.com.br/jogo/2018-11-17-roma-united-academy-sc/6511886
+sem par | 2018/19 | 2018-11-17 | Elite SC | Alliance FC | 12-2 | https://www.ogol.com.br/jogo/2018-11-17-elite-sc-alliance-fc/6511887
+sem par | 2018/19 | 2018-11-17 | Scholars International | North Side SC | 3-0 | https://www.ogol.com.br/jogo/2018-11-17-scholars-international-northside/6511888
+sem par | 2018/19 | 2018-11-17 | Sunset FC | Cayman Athletic SC | 2-0 | https://www.ogol.com.br/jogo/2018-11-17-sunset-fc-cayman-athletic-sc/6511889
+sem par | 2018/19 | 2018-11-24 | Latinos FC | East End United | 13-0 | https://www.ogol.com.br/jogo/2018-11-24-latinos-fc-east-end-united/6511890
+sem par | 2018/19 | 2018-11-24 | Roma United | Tigers FC | 10-0 | https://www.ogol.com.br/jogo/2018-11-24-roma-united-tigers-fc/6511891
+sem par | 2018/19 | 2018-11-24 | Sunset FC | Scholars International | 0-4 | https://www.ogol.com.br/jogo/2018-11-24-sunset-fc-scholars-international/6511892
+sem par | 2018/19 | 2018-11-24 | Future SC | North Side SC | 5-0 | https://www.ogol.com.br/jogo/2018-11-24-future-sc-northside/6511893
+sem par | 2018/19 | 2018-11-24 | George Town SC | Academy SC | 2-2 | https://www.ogol.com.br/jogo/2018-11-24-george-town-sc-academy-sc/6511894
+sem par | 2018/19 | 2018-11-24 | Bodden Town FC | Elite SC | 3-3 | https://www.ogol.com.br/jogo/2018-11-24-bodden-town-fc-elite-sc/6511895
+sem par | 2018/19 | 2018-11-24 | Cayman Athletic SC | Alliance FC | 5-0 | https://www.ogol.com.br/jogo/2018-11-24-cayman-athletic-sc-alliance-fc/6511896
+sem par | 2018/19 | 2018-12-01 | Alliance FC | Academy SC | 0-12 | https://www.ogol.com.br/jogo/2018-12-01-alliance-fc-academy-sc/6511897
+sem par | 2018/19 | 2018-12-01 | Cayman Athletic SC | Latinos FC | 1-3 | https://www.ogol.com.br/jogo/2018-12-01-cayman-athletic-sc-latinos-fc/6511898
+sem par | 2018/19 | 2018-12-01 | Tigers FC | Sunset FC | 2-3 | https://www.ogol.com.br/jogo/2018-12-01-tigers-fc-sunset-fc/6511899
+sem par | 2018/19 | 2018-12-01 | Bodden Town FC | East End United | 6-2 | https://www.ogol.com.br/jogo/2018-12-01-bodden-town-fc-east-end-united/6511900
+sem par | 2018/19 | 2018-12-01 | Elite SC | North Side SC | 3-0 | https://www.ogol.com.br/jogo/2018-12-01-elite-sc-northside/6511901
+sem par | 2018/19 | 2018-12-01 | George Town SC | Scholars International | 0-3 | https://www.ogol.com.br/jogo/2018-12-01-george-town-sc-scholars-international/6511902
+sem par | 2018/19 | 2018-12-01 | Roma United | Future SC | 1-0 | https://www.ogol.com.br/jogo/2018-12-01-roma-united-future-sc/6511903
+sem par | 2018/19 | 2018-12-08 | Alliance FC | Future SC | 0-5 | https://www.ogol.com.br/jogo/2018-12-08-alliance-fc-future-sc/6511910
+sem par | 2019/20 | 2019-11-30 | Future SC | Latinos FC | 0-5 | https://www.ogol.com.br/jogo/2019-11-30-future-sc-latinos-fc/7937015
+sem par | 2019/20 | 2019-11-30 | Bodden Town FC | Sunset FC | 3-0 | https://www.ogol.com.br/jogo/2019-11-30-bodden-town-fc-sunset-fc/7937016
+sem par | 2019/20 | 2019-11-30 | Elite SC | North Side SC | 2-1 | https://www.ogol.com.br/jogo/2019-11-30-elite-sc-northside/7937017
+sem par | 2019/20 | 2019-11-30 | Alliance FC | East End United | 3-3 | https://www.ogol.com.br/jogo/2019-11-30-alliance-fc-east-end-united/7937018
+sem par | 2019/20 | 2019-11-30 | Scholars International | George Town SC | 1-0 | https://www.ogol.com.br/jogo/2019-11-30-scholars-international-george-town-sc/7937019
+sem par | 2019/20 | 2019-11-30 | Academy SC | Roma United | 2-0 | https://www.ogol.com.br/jogo/2019-11-30-academy-sc-roma-united/7937020
+sem par | 2019/20 | 2020-01-25 | Future SC | Scholars International | 0-2 | https://www.ogol.com.br/jogo/2020-01-25-future-sc-scholars-international/7937039
+sem par | 2019/20 | 2020-01-25 | North Side SC | Sunset FC | 0-4 | https://www.ogol.com.br/jogo/2020-01-25-northside-sunset-fc/7937040
+sem par | 2019/20 | 2020-01-25 | Latinos FC | Roma United | 1-1 | https://www.ogol.com.br/jogo/2020-01-25-latinos-fc-roma-united/7937041
+sem par | 2019/20 | 2020-01-25 | Academy SC | Bodden Town FC | 1-0 | https://www.ogol.com.br/jogo/2020-01-25-academy-sc-bodden-town-fc/7937042
+sem par | 2019/20 | 2020-01-25 | Alliance FC | Elite SC | 0-7 | https://www.ogol.com.br/jogo/2020-01-25-alliance-fc-elite-sc/7937043
+sem par | 2019/20 | 2020-01-25 | East End United | George Town SC | 1-0 | https://www.ogol.com.br/jogo/2020-01-25-east-end-united-george-town-sc/7937044
+sem par | 2019/20 | 2020-02-08 | Bodden Town FC | George Town SC | 2-0 | https://www.ogol.com.br/jogo/2020-02-08-bodden-town-fc-george-town-sc/7937050
+placar | 2023/24 | 2024-01-28 | Roma United | Bodden Town FC | pacote 2-2 | ogol 0-0 |  |  | https://www.ogol.com.br/jogo/2024-01-29-roma-united-bodden-town-fc/10282393
+placar | 2023/24 | 2024-04-07 | 345 FC | Elite SC | pacote 2-1 | ogol 0-0 |  |  | https://www.ogol.com.br/jogo/2024-04-08-345-fc-elite-sc/10282404
+placar | 2023/24 | 2024-04-07 | Roma United | Academy SC | pacote 2-3 | ogol 0-0 |  |  | https://www.ogol.com.br/jogo/2024-04-08-roma-united-academy-sc/10282405
+placar | 2023/24 | 2024-04-07 | Future SC | Scholars International | pacote 1-4 | ogol 0-0 |  |  | https://www.ogol.com.br/jogo/2024-04-08-future-sc-scholars-international/10282406
+placar | 2023/24 | 2024-04-07 | Bodden Town FC | Alliance FC | pacote 2-0 | ogol 0-0 |  |  | https://www.ogol.com.br/jogo/2024-04-08-bodden-town-fc-alliance-fc/10282407
+placar | 2023/24 | 2024-04-28 | Roma United | Elite SC | pacote 1-5 | ogol 2-1 |  |  | https://www.ogol.com.br/jogo/2024-04-29-roma-united-elite-sc/10282417
+placar | 2023/24 | 2024-04-28 | Future SC | Alliance FC | pacote 4-6 | ogol 0-0 |  |  | https://www.ogol.com.br/jogo/2024-04-29-future-sc-alliance-fc/10282418
+placar | 2023/24 | 2024-04-28 | 345 FC | Scholars International | pacote 1-3 | ogol 2-0 |  |  | https://www.ogol.com.br/jogo/2024-04-29-345-fc-scholars-international/10282416
+placar | 2023/24 | 2024-04-28 | Academy SC | Bodden Town FC | pacote 2-5 | ogol 0-0 |  |  | https://www.ogol.com.br/jogo/2024-04-29-academy-sc-bodden-town-fc/10282419
+sem par | 2024/25 | 2023-11-05 | Elite SC | Future SC | 5-0 | https://www.ogol.com.br/jogo/2023-11-05-elite-sc-future-sc/11108940
+sem par | 2024/25 | 2023-11-06 | Bodden Town FC | Roma United | 4-0 | https://www.ogol.com.br/jogo/2023-11-06-bodden-town-fc-roma-united/11108941
+sem par | 2024/25 | 2023-11-06 | Scholars International | Alliance FC | 2-2 | https://www.ogol.com.br/jogo/2023-11-06-scholars-international-alliance-fc/11108942
+sem par | 2024/25 | 2023-11-06 | Academy SC | 345 FC | 3-4 | https://www.ogol.com.br/jogo/2023-11-06-academy-sc-345-fc/11108943
+sem par | 2024/25 | 2023-11-26 | Alliance FC | Academy SC | 0-3 | https://www.ogol.com.br/jogo/2023-11-26-alliance-fc-academy-sc/11108945
+sem par | 2024/25 | 2023-11-26 | Future SC | Roma United | 1-2 | https://www.ogol.com.br/jogo/2023-11-26-future-sc-roma-united/11108947
+sem par | 2024/25 | 2023-11-27 | 345 FC | Bodden Town FC | 2-0 | https://www.ogol.com.br/jogo/2023-11-27-345-fc-bodden-town-fc/11108944
+sem par | 2024/25 | 2023-11-27 | Scholars International | Elite SC | 1-0 | https://www.ogol.com.br/jogo/2023-11-27-scholars-international-elite-sc/11108946
+sem par | 2024/25 | 2023-12-04 | Bodden Town FC | Future SC | 2-1 | https://www.ogol.com.br/jogo/2023-12-04-bodden-town-fc-future-sc/11108950
+sem par | 2024/25 | 2023-12-04 | Academy SC | Elite SC | 1-0 | https://www.ogol.com.br/jogo/2023-12-04-academy-sc-elite-sc/11108948
+sem par | 2024/25 | 2023-12-04 | 345 FC | Alliance FC | 4-1 | https://www.ogol.com.br/jogo/2023-12-04-345-fc-alliance-fc/11108949
+sem par | 2024/25 | 2023-12-04 | Roma United | Scholars International | 1-5 | https://www.ogol.com.br/jogo/2023-12-04-roma-united-scholars-international/11108951
+sem par | 2024/25 | 2023-12-10 | Elite SC | 345 FC | 2-1 | https://www.ogol.com.br/jogo/2023-12-10-elite-sc-345-fc/11108952
+sem par | 2024/25 | 2023-12-11 | Alliance FC | Bodden Town FC | 1-3 | https://www.ogol.com.br/jogo/2023-12-11-alliance-fc-bodden-town-fc/11108953
+sem par | 2024/25 | 2023-12-11 | Academy SC | Roma United | 0-4 | https://www.ogol.com.br/jogo/2023-12-11-academy-sc-roma-united/11108955
+sem par | 2024/25 | 2023-12-17 | 345 FC | Roma United | 1-0 | https://www.ogol.com.br/jogo/2023-12-17-345-fc-roma-united/11108958
+sem par | 2024/25 | 2023-12-18 | Bodden Town FC | Scholars International | 1-1 | https://www.ogol.com.br/jogo/2023-12-18-bodden-town-fc-scholars-international/11108959
+sem par | 2024/25 | 2023-12-18 | Alliance FC | Elite SC | 2-2 | https://www.ogol.com.br/jogo/2023-12-18-alliance-fc-elite-sc/11108956
+sem par | 2024/25 | 2023-12-18 | Future SC | Academy SC | 1-8 | https://www.ogol.com.br/jogo/2023-12-18-future-sc-academy-sc/11108957
+sem par | 2024/25 | 2024-01-15 | 345 FC | Future SC | 7-2 | https://www.ogol.com.br/jogo/2024-01-15-345-fc-future-sc/11108960
+sem par | 2024/25 | 2024-01-15 | Roma United | Alliance FC | 2-3 | https://www.ogol.com.br/jogo/2024-01-15-roma-united-alliance-fc/11108961
+sem par | 2024/25 | 2024-01-15 | Elite SC | Bodden Town FC | 2-2 | https://www.ogol.com.br/jogo/2024-01-15-elite-sc-bodden-town-fc/11108962
+sem par | 2024/25 | 2024-01-21 | Elite SC | Roma United | 4-2 | https://www.ogol.com.br/jogo/2024-01-21-elite-sc-roma-united/11108966
+sem par | 2024/25 | 2024-01-22 | Alliance FC | Future SC | 5-0 | https://www.ogol.com.br/jogo/2024-01-22-alliance-fc-future-sc/11108967
+sem par | 2024/25 | 2024-01-22 | Bodden Town FC | Academy SC | 2-2 | https://www.ogol.com.br/jogo/2024-01-22-bodden-town-fc-academy-sc/11108964
+sem par | 2024/25 | 2024-01-22 | Scholars International | 345 FC | 3-4 | https://www.ogol.com.br/jogo/2024-01-22-scholars-international-345-fc/11108965
+sem par | 2024/25 | 2024-01-25 | Scholars International | Future SC | 9-0 | https://www.ogol.com.br/jogo/2024-01-25-scholars-international-future-sc/11108954
+sem par | 2024/25 | 2024-01-28 | 345 FC | Academy SC | 1-2 | https://www.ogol.com.br/jogo/2024-01-28-345-fc-academy-sc/11108968
+sem par | 2024/25 | 2024-01-29 | Future SC | Elite SC | 0-0 | https://www.ogol.com.br/jogo/2024-01-29-future-sc-elite-sc/11108970
+sem par | 2024/25 | 2024-01-29 | Alliance FC | Scholars International | 2-1 | https://www.ogol.com.br/jogo/2024-01-29-alliance-fc-scholars-international/11108971
+sem par | 2024/25 | 2024-02-01 | Academy SC | Scholars International | 0-2 | https://www.ogol.com.br/jogo/2024-02-01-academy-sc-scholars-international/11108963
+sem par | 2024/25 | 2024-02-19 | Bodden Town FC | 345 FC | 3-2 | https://www.ogol.com.br/jogo/2024-02-19-bodden-town-fc-345-fc/11108972
+sem par | 2024/25 | 2024-02-19 | Academy SC | Alliance FC | 9-0 | https://www.ogol.com.br/jogo/2024-02-19-academy-sc-alliance-fc/11108973
+sem par | 2024/25 | 2024-02-19 | Roma United | Future SC | 1-0 | https://www.ogol.com.br/jogo/2024-02-19-roma-united-future-sc/11108974
+sem par | 2024/25 | 2024-02-19 | Elite SC | Scholars International | 1-2 | https://www.ogol.com.br/jogo/2024-02-19-elite-sc-scholars-international/11108975
+sem par | 2024/25 | 2024-02-25 | Scholars International | Roma United | 6-1 | https://www.ogol.com.br/jogo/2024-02-25-scholars-international-roma-united/11108977
+sem par | 2024/25 | 2024-02-25 | Future SC | Bodden Town FC | 0-5 | https://www.ogol.com.br/jogo/2024-02-25-future-sc-bodden-town-fc/11108979
+sem par | 2024/25 | 2024-02-26 | Alliance FC | 345 FC | 1-5 | https://www.ogol.com.br/jogo/2024-02-26-alliance-fc-345-fc/11108978
+sem par | 2024/25 | 2024-04-08 | 345 FC | Elite SC | 0-0 | https://www.ogol.com.br/jogo/2024-04-08-345-fc-elite-sc/11108980
+sem par | 2024/25 | 2024-04-08 | Roma United | Academy SC | 0-0 | https://www.ogol.com.br/jogo/2024-04-08-roma-united-academy-sc/11108981
+sem par | 2024/25 | 2024-04-08 | Future SC | Scholars International | 0-0 | https://www.ogol.com.br/jogo/2024-04-08-future-sc-scholars-international/11108982
+sem par | 2024/25 | 2024-04-08 | Bodden Town FC | Alliance FC | 0-0 | https://www.ogol.com.br/jogo/2024-04-08-bodden-town-fc-alliance-fc/11108983
+sem par | 2024/25 | 2024-04-11 | Elite SC | Academy SC | 2-1 | https://www.ogol.com.br/jogo/2024-04-11-elite-sc-academy-sc/11108976
+sem par | 2024/25 | 2024-04-14 | Elite SC | Alliance FC | 8-1 | https://www.ogol.com.br/jogo/2024-04-14-elite-sc-alliance-fc/11108987
+sem par | 2024/25 | 2024-04-15 | Roma United | 345 FC | 1-5 | https://www.ogol.com.br/jogo/2024-04-15-roma-united-345-fc/11108984
+sem par | 2024/25 | 2024-04-15 | Academy SC | Future SC | 2-0 | https://www.ogol.com.br/jogo/2024-04-15-academy-sc-future-sc/11108985
+sem par | 2024/25 | 2024-04-15 | Scholars International | Bodden Town FC | 1-1 | https://www.ogol.com.br/jogo/2024-04-15-scholars-international-bodden-town-fc/11108986
+sem par | 2024/25 | 2024-04-21 | Future SC | 345 FC | 1-8 | https://www.ogol.com.br/jogo/2024-04-21-future-sc-345-fc/11108988
+sem par | 2024/25 | 2024-04-21 | Alliance FC | Roma United | 5-4 | https://www.ogol.com.br/jogo/2024-04-21-alliance-fc-roma-united/11108991
+sem par | 2024/25 | 2024-04-22 | Scholars International | Academy SC | 1-0 | https://www.ogol.com.br/jogo/2024-04-22-scholars-international-academy-sc/11108989
+sem par | 2024/25 | 2024-04-22 | Bodden Town FC | Elite SC | 1-0 | https://www.ogol.com.br/jogo/2024-04-22-bodden-town-fc-elite-sc/11108990
+sem par | 2024/25 | 2024-04-28 | Roma United | Elite SC | 2-1 | https://www.ogol.com.br/jogo/2024-04-28-roma-united-elite-sc/11108993
+sem par | 2024/25 | 2024-04-29 | Future SC | Alliance FC | 0-0 | https://www.ogol.com.br/jogo/2024-04-29-future-sc-alliance-fc/11108994
+sem par | 2024/25 | 2024-04-29 | 345 FC | Scholars International | 2-0 | https://www.ogol.com.br/jogo/2024-04-29-345-fc-scholars-international/11108992
+sem par | 2024/25 | 2024-04-29 | Academy SC | Bodden Town FC | 0-0 | https://www.ogol.com.br/jogo/2024-04-29-academy-sc-bodden-town-fc/11108995
+sem par | 2024/25 | 2024-12-01 | Scholars International | Tigers FC | 1-1 | https://www.ogol.com.br/jogo/2024-12-01-scholars-international-savannah-tigers/10779366
+sem par | 2024/25 | 2024-12-02 | Future SC | Sunset FC | 0-1 | https://www.ogol.com.br/jogo/2024-12-02-future-sc-sunset-fc/10779364
+sem par | 2024/25 | 2024-12-02 | Academy SC | Elite SC | 1-1 | https://www.ogol.com.br/jogo/2024-12-02-academy-sc-elite-sc/10779365
+sem par | 2024/25 | 2024-12-02 | 345 FC | East End United | 5-0 | https://www.ogol.com.br/jogo/2024-12-02-345-fc-east-end-united/10779367
+sem par | 2024/25 | 2024-12-08 | Future SC | Academy SC | 0-8 | https://www.ogol.com.br/jogo/2024-12-08-future-sc-academy-sc/10779369
+sem par | 2024/25 | 2024-12-09 | 345 FC | Elite SC | 2-1 | https://www.ogol.com.br/jogo/2024-12-09-345-fc-elite-sc/10779368
+sem par | 2024/25 | 2024-12-09 | Scholars International | East End United | 1-1 | https://www.ogol.com.br/jogo/2024-12-09-scholars-international-east-end-united/10779370
+sem par | 2024/25 | 2024-12-16 | East End United | Elite SC | 1-2 | https://www.ogol.com.br/jogo/2024-12-16-east-end-united-elite-sc/10779373
+sem par | 2024/25 | 2024-12-16 | Future SC | 345 FC | 3-8 | https://www.ogol.com.br/jogo/2024-12-16-future-sc-345-fc/10779374
+sem par | 2024/25 | 2025-01-13 | Future SC | Roma United | 1-4 | https://www.ogol.com.br/jogo/2025-01-13-future-sc-roma-united/10779375
+sem par | 2024/25 | 2025-01-13 | East End United | Bodden Town FC | 1-2 | https://www.ogol.com.br/jogo/2025-01-13-east-end-united-bodden-town-fc/10779377
+sem par | 2024/25 | 2025-01-27 | Scholars International | Elite SC | 2-3 | https://www.ogol.com.br/jogo/2025-01-27-scholars-international-elite-sc/10779371
+sem par | 2024/25 | 2025-01-27 | Future SC | East End United | 1-3 | https://www.ogol.com.br/jogo/2025-01-27-future-sc-east-end-united/10779379
+sem par | 2024/25 | 2025-02-02 | 345 FC | Academy SC | 5-2 | https://www.ogol.com.br/jogo/2025-02-02-345-fc-academy-sc/10779378
+sem par | 2024/25 | 2025-02-03 | Scholars International | Future SC | 9-0 | https://www.ogol.com.br/jogo/2025-02-03-scholars-international-future-sc/10779376
+sem par | 2024/25 | 2025-02-03 | East End United | Roma United | 0-0 | https://www.ogol.com.br/jogo/2025-02-03-east-end-united-roma-united/10779381
+sem par | 2024/25 | 2025-02-09 | Elite SC | Cayman Brac FC | 4-0 | https://www.ogol.com.br/jogo/2025-02-09-elite-sc-cayman-brac/10779380
+sem par | 2024/25 | 2025-02-09 | Future SC | Tigers FC | 0-6 | https://www.ogol.com.br/jogo/2025-02-09-future-sc-savannah-tigers/10779383
+sem par | 2024/25 | 2025-02-10 | Roma United | Academy SC | 2-5 | https://www.ogol.com.br/jogo/2025-02-10-roma-united-academy-sc/10779372
+sem par | 2024/25 | 2025-02-10 | Scholars International | 345 FC | 2-0 | https://www.ogol.com.br/jogo/2025-02-10-scholars-international-345-fc/10779382
+sem par | 2024/25 | 2025-02-10 | East End United | Sunset FC | 4-1 | https://www.ogol.com.br/jogo/2025-02-10-east-end-united-sunset-fc/10779384
+sem par | 2024/25 | 2025-02-24 | Roma United | Bodden Town FC | 0-0 | https://www.ogol.com.br/jogo/2025-02-24-roma-united-bodden-town-fc/11108969
+placar | 2025/26 | 2025-11-23 | Academy SC | Elite SC | pacote 1-2 | ogol 1-1 |  |  | https://www.ogol.com.br/jogo/2025-11-23-academy-sc-elite-sc/12027245
+placar | 2025/26 | 2026-01-18 | Sunset FC | Latinos FC | pacote 3-0 | ogol 2-0 |  |  | https://www.ogol.com.br/jogo/2026-01-19-sunset-fc-latinos-fc/12027272
+sem par | 2025/26 | 2026-05-11 | Academy SC | 345 FC | 5-0 | https://www.ogol.com.br/jogo/2026-05-11-academy-sc-345-fc/12027330
+placar | 2025/26 | 2026-05-17 | Latinos FC | Sunset FC | pacote 1-5 | ogol 1-6 |  |  | https://www.ogol.com.br/jogo/2026-05-18-latinos-fc-sunset-fc/12027339
+mando | 2025/26 | 2026-05-24 | Future SC | Cayman Athletic SC | 2-1 | https://www.ogol.com.br/jogo/2026-05-25-cayman-athletic-sc-future-sc/12027285
+placar | 2025/26 | 2026-05-24 | Future SC | Cayman Athletic SC | pacote 2-1 | ogol 1-7 |  |  | https://www.ogol.com.br/jogo/2026-05-25-cayman-athletic-sc-future-sc/12027285
+sem par | 2025/26 | 2026-05-25 | Cayman Athletic SC | Future SC | 1-2 | https://www.ogol.com.br/jogo/2026-05-25-cayman-athletic-sc-future-sc/12027343
+placar | 2025/26 | 2026-05-31 | Sunset FC | Cayman Athletic SC | pacote 4-1 | ogol 0-4 |  |  | https://www.ogol.com.br/jogo/2026-06-01-sunset-fc-cayman-athletic-sc/12027352
+jogos do pacote (nas edições que o ogol tem) sem par no ogol: {'2013/14': 5, '2014/15': 1, '2015/16': 4, '2016/17': 24, '2017/18': 2, '2018/19': 29, '2019/20': 13, '2023/24': 1, '2025/26': 2}
+datas (ogol - pacote, em dias) 2012/13 {0: 38, 1: 46}
+datas (ogol - pacote, em dias) 2013/14 {-1: 13, 0: 66}
+datas (ogol - pacote, em dias) 2014/15 {-1: 1, 0: 34, 1: 48}
+datas (ogol - pacote, em dias) 2015/16 {-1: 2, 0: 40, 1: 37}
+datas (ogol - pacote, em dias) 2016/17 {0: 59, 1: 1}
+datas (ogol - pacote, em dias) 2017/18 {-1: 2, 0: 42, 1: 44}
+datas (ogol - pacote, em dias) 2018/19 {-1: 39, 0: 23}
+datas (ogol - pacote, em dias) 2019/20 {-1: 26, 0: 22}
+datas (ogol - pacote, em dias) 2020/21 {0: 90}
+datas (ogol - pacote, em dias) 2023/24 {0: 9, 1: 47}
+datas (ogol - pacote, em dias) 2024/25 {0: 13, 1: 42}
+datas (ogol - pacote, em dias) 2025/26 {0: 39, 1: 92}

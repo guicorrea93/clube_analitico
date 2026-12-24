@@ -1,0 +1,43 @@
+### guy-1: e3514d61 -> atual
+e3514d61: edições 22, jogos 1036, clubes 45, gols c/autor 469, artilheiros 0, tabelas 140, fases 38, sem data 12, 'data entre' 0
+atual: edições 22, jogos 1036, clubes 44, gols c/autor 472, artilheiros 2, tabelas 140, fases 38, sem data 15, 'data entre' 3
+
+== mudanças por edição e3514d61 -> atual
+  1991/92: observação mudou
+  1992: formato: 'pontos corridos + mata-mata' -> 'mata-mata'
+  1994/95: observação mudou
+  1995/96: observação mudou
+  1998: formato: 'pontos corridos + mata-mata' -> 'mata-mata'; observação mudou
+  2000/01: observação mudou
+  2009/10: nome_oficial: 'GFF Super League 2009/10' -> 'GFF Super League 2009'; observação mudou
+  2010: observação mudou
+  2015/16: formato: 'pontos corridos + mata-mata' -> 'pontos corridos + mata-mata + pontos corridos + mata-mata'; sem_data: 0 -> 3; data_entre: 0 -> 3
+  2016/17: observação mudou
+  clubes sumidos: ['Pouderoyen', 'YSM Beacons']
+  clubes novos: ['Beacons (Bartica)']
+  clube Den Amstel: cidade 'Pouderoyen' -> 'Den Amstel'
+  clube Seawall United: cidade '' -> 'Pouderoyen'
+  clube Seawall United: nomes_fonte 'rsssf:Seawall:2010-2012|rsssf:Seawall United:2009' -> 'rsssf:Pouderoyen:1992-1998|rsssf:Seawall:2010-2012|rsssf:Seawall United:2009'
+  jogos: ids sumidos 0, novos 0
+  campos mudados: {'mandante': 6, 'visitante': 5, 'resultado_especial': 3, 'observacao': 10, 'data': 3}
+    [data] 2015/16 2015-11-13 Georgetown FC 0-3 Guyana Defence Force (Genesis//13/)  ->   Georgetown FC 0-3 Guyana Defence Force (Genesis//13/)
+    [data] 2015/16 2015-11-13 Monedderlust 3-1 Pele FC (Genesis//13/)  ->   Monedderlust 3-1 Pele FC (Genesis//13/)
+    [data] 2015/16 2015-11-13 Buxton United 3-4 Alpha United (Genesis//13/)  ->   Buxton United 3-4 Alpha United (Genesis//13/)
+    [mandante] 1992 1992-11-15 Pouderoyen 4-2 Golden Star (Primeira fase//1/)  ->  1992-11-15 Seawall United 4-2 Golden Star (Primeira fase//1/)
+    [mandante] 1994/95  Pouderoyen 4-1 Botafogo (Guiana) (Primeira fase///)  ->   Seawall United 4-1 Botafogo (Guiana) (Primeira fase///)
+    [mandante] 1994/95 1994-10-23 Pouderoyen 3-2 Pele FC (Primeira fase///)  ->  1994-10-23 Seawall United 3-2 Pele FC (Primeira fase///)
+    [mandante] 1998  YSM Beacons 3-2 Pouderoyen (Primeira fase//1/)  ->   Beacons (Bartica) 3-2 Seawall United (Primeira fase//1/)
+    [mandante] 1998 1998-10-25 Pouderoyen 2-0 YSM Beacons (Primeira fase//1/)  ->  1998-10-25 Seawall United 2-0 Beacons (Bartica) (Primeira fase//1/)
+    [mandante] 1998 1998-11-08 Pouderoyen 2-4 Santos (Guiana) (Quartas de final///)  ->  1998-11-08 Seawall United 2-4 Santos (Guiana) (Quartas de final///)
+    [visitante] 1992 1992-11-20 Topp XX - YSM Beacons (Primeira fase//1/wo)  ->  1992-11-20 Topp XX - Beacons (Bartica) (Primeira fase//1/wo)
+    [visitante] 1994/95 1994-10-16 Cougars 2-1 Pouderoyen (Primeira fase///)  ->  1994-10-16 Cougars 2-1 Seawall United (Primeira fase///)
+    [visitante] 1998  YSM Beacons 3-2 Pouderoyen (Primeira fase//1/)  ->   Beacons (Bartica) 3-2 Seawall United (Primeira fase//1/)
+    [visitante] 1998 1998-10-25 Pouderoyen 2-0 YSM Beacons (Primeira fase//1/)  ->  1998-10-25 Seawall United 2-0 Beacons (Bartica) (Primeira fase//1/)
+    [visitante] 1998 1998-11-18 Santos (Guiana) 2-1 Pouderoyen (Quartas de final///)  ->  1998-11-18 Santos (Guiana) 2-1 Seawall United (Quartas de final///)
+    [resultado_especial] 1995/96 1996-01-21 Uitvlugt - Pele FC (Primeira fase///abd)  ->  1996-01-21 Uitvlugt - Pele FC (Primeira fase///wo)
+    [resultado_especial] 1995/96 1996-02-19 Cougars - Uitvlugt (Primeira fase///abd)  ->  1996-02-19 Cougars - Uitvlugt (Primeira fase///wo)
+    [resultado_especial] 2000/01 2000-12-05 Milerock - Santos (Guiana) (Fase única///n/p)  ->  2000-12-05 Milerock - Santos (Guiana) (Fase única///wo)
+  datas que existiam e sumiram: 3
+    2015/16 2015-11-13 Georgetown FC x Guyana Defence Force | obs nova: data entre 13/11/2015 e 15/11/2015 (a página dá só o intervalo)
+    2015/16 2015-11-13 Buxton United x Alpha United | obs nova: data entre 13/11/2015 e 15/11/2015 (a página dá só o intervalo)
+    2015/16 2015-11-13 Monedderlust x Pele FC | obs nova: data entre 13/11/2015 e 15/11/2015 (a página dá só o intervalo)

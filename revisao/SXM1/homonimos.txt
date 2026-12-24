@@ -1,0 +1,17 @@
+sxm-1: 24 clubes; país da liga SXM
+NOME IGUAL: Antillian Racing Club (SXM) | banco: [] | pacotes: [('Antillian Racing Club', 'SXM', 'smn-1')]
+IGUAL SEM O SUFIXO: Belvedere (Sint Maarten) (SXM) | banco: [('Belvedere', 'URU')] | pacotes: [('Belvedere', 'URU', 'uru-1')]
+PAÍS DIFERENTE DA LIGA: Flamingo (Saint-Martin) SMN | nomes_fonte: rsssf:Flamingo:1975
+IGUAL SEM O SUFIXO: Flamingo (Saint-Martin) (SMN) | banco: [] | pacotes: [('Flamingo (Bonaire)', 'BOE', 'bon-1')]
+IGUAL SEM O SUFIXO: Funmakers (Sint Maarten) (SXM) | banco: [('Funmakers', 'SUR')] | pacotes: [('Funmakers', 'SUR', 'sur-1')]
+NOME IGUAL: Hot Spurs (SXM) | banco: [('Hotspurs', 'GHA')] | pacotes: [('Hotspurs', 'GHA', 'gha-1')]
+IGUAL SEM O SUFIXO: Hot Spurs (SXM) | banco: [('Hotspurs (São Vicente)', 'VIN')] | pacotes: [('Hotspurs (São Vicente)', 'VIN', 'vin-1')]
+IGUAL SEM O SUFIXO: PSV (Sint Maarten) (SXM) | banco: [('PSV', 'NED')] | pacotes: [('PSV', 'NED', 'ned-1')]
+NOME IGUAL: Shell (Sint Maarten) (SXM) | banco: [] | pacotes: [('Shell (Sint Maarten)', 'SXM', 'smn-1')]
+IGUAL SEM O SUFIXO: Veendam (Sint Maarten) (SXM) | banco: [('Veendam', 'NED')] | pacotes: [('Veendam', 'NED', 'ned-1')]
+IGUAL SEM O SUFIXO: Victory Boys (Sint Maarten) (SXM) | banco: [('Victory Boys', 'CUW')] | pacotes: [('Victory Boys', 'CUW', 'cuw-1')]
+1ª PALAVRA (CONCACAF, outro país): Belvedere (Sint Maarten) -> [('Belvedere', 'URU')]
+1ª PALAVRA (CONCACAF, outro país): Flamingo (Saint-Martin) -> [('Flamingo de Mendoza', 'DOM'), ('Flamingo (Bonaire)', 'BOE'), ('Flamingo FC', 'TCA')]
+1ª PALAVRA (CONCACAF, outro país): Funmakers (Sint Maarten) -> [('Funmakers', 'SUR')]
+1ª PALAVRA (CONCACAF, outro país): Veendam (Sint Maarten) -> [('Veendam de Willemstad', 'CUW'), ('Veendam', 'NED')]
+1ª PALAVRA (CONCACAF, outro país): Victory Boys (Sint Maarten) -> [('Victory', 'HAI'), ('Victory Boys', 'CUW'), ('Victory Eagles SC', 'LCA'), ('Victory (Saipan)', 'NMI'), ('Victory SC (Colombo)', 'SRI'), ('Victory Sports Club', 'MDV')]

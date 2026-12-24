@@ -1,0 +1,25 @@
+== ogol 128970.json -> 2018: ogol 72 jogos, pacote 72; {'casados': 72, 'placar igual': 71, 'sem placar em um dos dois': 1}; dias ogol-pacote {0: 72}; pacote sem par no ogol 0; sem nome: {}
+    | SEM PLACAR | 2018-05-20 | One Love United | Islanders FC | n/p | ogol 0-0 | https://www.ogol.com.br/jogo/2018-05-20-one-love-united-islanders-fc/6324146
+== ogol 150581.json -> 2019/20: ogol 90 jogos, pacote 100; {'casados': 90, 'placar igual': 90}; dias ogol-pacote {0: 90}; pacote sem par no ogol 10; sem nome: {}
+== ogol 165055.json -> 2021: ogol 61 jogos, pacote 62; {'casados': 61, 'placar igual': 61}; dias ogol-pacote {0: 61}; pacote sem par no ogol 1; sem nome: {}
+== ogol 166177.json -> 2021/22: ogol 90 jogos, pacote 90; {'casados': 90, 'placar igual': 90}; dias ogol-pacote {0: 90}; pacote sem par no ogol 0; sem nome: {}
+== ogol 184127.json -> 2022/23: ogol 100 jogos, pacote 101; {'clube sem nome do ogol': 19, 'casados': 81, 'placar igual': 81}; dias ogol-pacote {'>7': 4, 0: 77}; pacote sem par no ogol 20; sem nome: {'Rhe Vibe CT105': 19}
+    | DATA | 2023-01-08 | 2022-01-08 | -365 | One Caribbean | Virgin Gorda United | Fase única | https://www.ogol.com.br/jogo/2022-01-08-one-caribbean-vg-united-fc/9973526
+    | DATA | 2023-01-08 | 2022-01-08 | -365 | Rebels FC | One Love United | Fase única | https://www.ogol.com.br/jogo/2022-01-08-rebels-fc-one-love-united/9973540
+    | DATA | 2023-01-21 | 2022-01-21 | -365 | Lion Heart (Ilhas Virgens Britânicas) | Old Madrid | Fase única | https://www.ogol.com.br/jogo/2022-01-21-lion-heart-old-madrid/9973541
+    | DATA | 2023-01-28 | 2022-01-28 | -365 | One Love United | Virgin Gorda United | Fase única | https://www.ogol.com.br/jogo/2022-01-28-one-love-united-vg-united-fc/9973531
+== ogol 192792.json -> 2024/25: ogol 110 jogos, pacote 110; {'casados': 110, 'placar igual': 103, 'placar diferente': 7, 'mando trocado': 24}; dias ogol-pacote {1: 59, 0: 51}; pacote sem par no ogol 0; sem nome: {}
+    | PLACAR | 2025-01-11 | Islanders FC | One Love United | pacote 2-2  | ogol 0-0 |  | https://www.ogol.com.br/jogo/2025-01-12-islanders-fc-one-love-united/10749704
+    | PLACAR | 2025-01-12 | Avengers FC | Rebels FC | pacote 0-3 awd | ogol 0-0 | decidido fora de campo; awarded 0-3 | https://www.ogol.com.br/jogo/2025-01-12-avengers-rebels-fc/10749701
+    | PLACAR | 2025-01-12 | Wolues FC | Panthers FC | pacote 2-1  | ogol 1-0 |  | https://www.ogol.com.br/jogo/2025-01-12-wolues-fc-hba-panthers/10749700
+    | PLACAR | 2025-01-12 | Lion Heart (Ilhas Virgens Britânicas) | Old Madrid | pacote 3-1  | ogol 0-0 |  | https://www.ogol.com.br/jogo/2025-01-13-lion-heart-old-madrid/10749702
+    | PLACAR | 2025-01-12 | Positive FC | Virgin Gorda United | pacote 1-4  | ogol 0-0 |  | https://www.ogol.com.br/jogo/2025-01-13-fc-positive-vg-united-fc/10749713
+    | PLACAR | 2025-01-19 | Avengers FC | Wolues FC | pacote 0-5  | ogol 5-0 |  | https://www.ogol.com.br/jogo/2025-01-19-wolues-fc-avengers/10749716
+    | PLACAR | 2025-03-29 | Positive FC | Lion Heart (Ilhas Virgens Britânicas) | pacote 5-1  | ogol 0-1 |  | https://www.ogol.com.br/jogo/2025-03-30-lion-heart-fc-positive/10855971
+== ogol 209644.json -> 2025/26: ogol 108 jogos, pacote 110; {'casados': 108, 'placar igual': 104, 'sem placar em um dos dois': 2, 'mando trocado': 28, 'placar diferente': 2}; dias ogol-pacote {-1: 6, 0: 71, 1: 30, '>7': 1}; pacote sem par no ogol 2; sem nome: {}
+    | SEM PLACAR | 2025-10-12 | Positive FC | One Love United | awd | ogol DA | https://www.ogol.com.br/jogo/2025-10-13-fc-positive-one-love-united/11806944
+    | PLACAR | 2025-12-13 | Positive FC | Avengers FC | pacote 0-3 awd | ogol 0-0 | decidido fora de campo; awarded 0-3, Positive forfeited | https://www.ogol.com.br/jogo/2025-12-14-fc-positive-avengers/11859674
+    | SEM PLACAR | 2025-12-14 | Sugar Boys FC | Panthers FC |  | ogol DA | https://www.ogol.com.br/jogo/2025-12-14-sugar-boys-fc-hba-panthers/11806943
+    | DATA | 2026-04-12 | 2026-05-10 | 28 | Positive FC | Old Madrid | Fase única | https://www.ogol.com.br/jogo/2026-05-10-fc-positive-old-madrid/12814482
+    | PLACAR | 2026-04-12 | Positive FC | Old Madrid | pacote 0-3 awd | ogol 0-0 | decidido fora de campo; awarded 0-3 | https://www.ogol.com.br/jogo/2026-05-10-fc-positive-old-madrid/12814482
+TOTAL vgb-1 {'casados': 612, 'placar igual': 600, 'sem placar em um dos dois': 3, 'clube sem nome do ogol': 19, 'placar diferente': 9, 'mando trocado': 52}

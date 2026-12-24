@@ -1,0 +1,37 @@
+TOTAL: {'perdeu a data': 1583, 'data antiga = 1º dia': 1577, 'página: cab-intervalo': 1496, 'página: jogo': 81, 'já sem data, ganhou a nota': 6, 'data mudou/ganhou': 4, 'SEM a nota': 6}
+===== mex-1: {}
+  por edição: 
+===== crc-1: {'perdeu a data': 458, 'data antiga = 1º dia': 458, 'página: cab-intervalo': 458}
+  por edição: 1996/97 110, 1997/98 156, 1998/99 7, 1999/00 9, 2002/03 91, 2003/04 85
+===== hon-1: {'perdeu a data': 286, 'data antiga = 1º dia': 286, 'página: cab-intervalo': 226, 'página: jogo': 60}
+  por edição: 1996/97 86, 1997 Apertura 54, 1998 Clausura 63, 1999 79, 2001 Apertura 4
+===== gua-1: {'perdeu a data': 242, 'data antiga = 1º dia': 242, 'página: cab-intervalo': 242}
+  por edição: 1996/97 131, 1997/98 68, 1998/99 39, 1999 Apertura 4
+===== slv-1: {'perdeu a data': 211, 'data antiga = 1º dia': 211, 'página: cab-intervalo': 190, 'página: jogo': 21}
+  por edição: 1996/97 97, 1997/98 74, 1998/99 5, 2002 Apertura 20, 2003 Apertura 10, 2004 Clausura 5
+===== pan-1: {'perdeu a data': 181, 'data antiga = 1º dia': 181, 'página: cab-intervalo': 181, 'já sem data, ganhou a nota': 1}
+  por edição: 1996/97 76, 1997/98 83, 2005 Clausura 7, 2006 Apertura 5, 2006 Clausura 10
+===== jam-1: {'perdeu a data': 59, 'data antiga = 1º dia': 59, 'página: cab-intervalo': 59}
+  por edição: 1997/98 50, 2000/01 5, 2001/02 4
+===== tri-1: {'perdeu a data': 16, 'data antiga = 1º dia': 16, 'página: cab-intervalo': 16}
+  por edição: 1998 8, 2002 8
+===== hai-1: {'perdeu a data': 26, 'data antiga = 1º dia': 26, 'página: cab-intervalo': 26}
+  por edição: 2002 Clôture 9, 2002 Ouverture 9, 2003 Clôture 8
+===== sur-1: {'perdeu a data': 30, 'data antiga = 1º dia': 30, 'página: cab-intervalo': 30}
+  por edição: 1961 3, 1962 11, 2004/05 12, 2009/10 4
+===== cuw-1: {'já sem data, ganhou a nota': 5, 'perdeu a data': 4, 'data antiga = 1º dia': 4, 'página: cab-intervalo': 4}
+  por edição: 2000 4
+===== dom-1: {'perdeu a data': 10, 'data antiga = 1º dia': 10, 'página: cab-intervalo': 10, 'data mudou/ganhou': 4}
+  por edição: 2005 4, 2006 6
+    data mudou 2018 Atlético San Francisco x Atlético Vega Real (rsssf:domrep2018:318): '' -> '2018-09-16'; 
+    data mudou 2018 Atlético Pantoja x Moca FC (rsssf:domrep2018:322): '2018-09-17' -> '2018-09-18'; 
+    data mudou 2024 Atlético Pantoja x Cibao FC (rsssf:domrep2024:118): '2024-05-04' -> '2024-05-05'; 
+    data mudou 2024 Atlético Vega Real x Moca FC (rsssf:domrep2024:119): '2024-05-04' -> '2024-05-05'; 
+===== cub-1: {'perdeu a data': 60, 'data antiga = 1º dia': 54, 'página: cab-intervalo': 54, 'SEM a nota': 6}
+  por edição: 1999/00 7, 2001/02 31, 2003 17, 2004/05 5
+    SEM NOTA 2001/02 2001-09-29 Sancti Spíritus x Guantánamo (rsssf:cuba02:135): obs 'vitória do Sancti Spíritus sem placar conhecido (a página diz só quem venceu); jogo interzonal'
+    SEM NOTA 2001/02 2001-09-29 Isla de la Juventud x Villa Clara (rsssf:cuba02:136): obs 'vitória do Villa Clara sem placar conhecido (a página diz só quem venceu); jogo interzonal'
+    SEM NOTA 2003 2003-09-06 Santiago de Cuba x Sancti Spíritus (rsssf:cuba03a:117): obs 'vitória do Santiago de Cuba sem placar conhecido (a página diz só quem venceu); jogo interzonal'
+    SEM NOTA 2003 2003-09-06 Matanzas x Pinar del Río (rsssf:cuba03a:120): obs 'vitória do Matanzas sem placar conhecido (a página diz só quem venceu); jogo interzonal'
+    SEM NOTA 2003 2003-09-06 Cienfuegos x Isla de la Juventud (rsssf:cuba03a:121): obs 'vitória do Cienfuegos sem placar conhecido (a página diz só quem venceu); jogo interzonal'
+    SEM NOTA 2003 2003-09-06 Las Tunas x Holguín (rsssf:cuba03a:122): obs 'vitória do Holguín sem placar conhecido (a página diz só quem venceu); jogo interzonal'

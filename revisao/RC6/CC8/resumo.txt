@@ -1,0 +1,17 @@
+RC6 / CC8 (24/12/2026): reconferência de cub-1 e lca-1 (1ªs revisões de 16/12) contra o 56be6d25 (23/12)
+
+Comparação: pacote da 1ª revisão (cub-1 1c8d53b2, lca-1 d131a004) = 56be6d25^ (igual, sem mudança) -> atual (56be6d25).
+Scripts: regressao.py (saídas regressao_<slug>_completo.txt), varreduras.py (varreduras_<slug>.txt), gera_saidas.py.
+
+cub-1: 107 edições; jogos 3724 -> 3729 (+5 de 1912, CUB1-018); clubes 48 -> 55 (D-109 a D-111 e 4 novos de 1912/1948/1949);
+  classificação 493 -> 525; artilheiros 7 -> 11 (CUB1-013); sem data 225 -> 299 ('data entre' 0 -> 63: decisão de 23/12).
+  Toda mudança explicada (CUB1-001 a 020, D-109 a D-113, intervalo de 23/12), menos: 7 jogos 'bt/lt' que perderam a
+  data sem a nota 'data entre' (CC8-N01). 1982: Provincia 5º e Camagüey 6º trocaram (agora é a ordem da página cuba82).
+  2013: La Habana e Camagüey em 3º (cuba2013: "Camagüey and La Habana share third place").
+  Varreduras: sem clube x ele mesmo, jogo repetido, 2 jogos no mesmo dia, vice sem campeão, nome quebrado, ano 0000;
+  data fora: 1956 1955-12-18 (já em 16/12, final do Torneo Nacional de dez/1955).
+lca-1: 26 edições; jogos 538 -> 536 (LCA1-005); clubes 52 (Orion -> Orion (Santa Lúcia)); classificação 161 -> 165
+  (2010, LCA1-001); 'data entre' 0 -> 2. Tudo explicado, menos o GSYO x VSADC de 2003/04 sem data e sem 'data entre'
+  (CC8-N02). Varreduras limpas (só o 3º repetido de 2017, LCA1-013).
+Banco/site: sem painel/dados/cub-1.js nem lca-1.js no git e fora da LIBERADAS (gerar_dashboard_v2.py): nenhuma das duas
+  está no site; o agente 1 não recarregou depois de 23/12.

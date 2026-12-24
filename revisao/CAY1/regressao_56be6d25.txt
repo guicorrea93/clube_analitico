@@ -1,0 +1,5 @@
+jogos antes/depois: 3074 3074 | só antes: 0 | só depois: 0
+275 ('data -> vazia + "data entre"',) | ex.: (('1970/71', 'rsssf:cayman71:132', 'Police (Ilhas Cayman)', 'West Bay United'), {'data': ('1971-01-23', ''), 'observacao': ('', 'data entre 23/01/1971 e 24/01/1971 (a página dá só o intervalo)')})
+classificacao_final.csv | linhas que mudaram: [('1989/90', '7', 'Nissan United', '7', '2', '1', '4', '5', '14', '5', '0', '', 'RSSSF (cayman90, Table (Jan 19))', ''), ('2024/25', '10', 'Future SC', '20', '3', '1', '16', '17', '71', '10', '0', '', 'RSSSF (cayman2025, Final Table)', '')]
+clubes.csv | linhas que mudaram: []
+edicoes.csv | linhas que mudaram: []

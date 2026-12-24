@@ -1,0 +1,79 @@
+### dom-1: 1623 jogos, 48 edições, 52 clubes
+  clube contra ele mesmo: 0
+  jogo repetido: 0
+  clube com 2 jogos no dia: 0
+  vice sem campeão: 0
+  data fora da temporada: 1
+     2023 2024-03-03 Atlántico FC 1-1 Atlético Pantoja (Disputa do 3º lugar//) 2-4 pen (no extra time played)
+  nome estranho: 0
+  ano 0000: 0
+  clube sem cadastro: 0
+  classificação sem cadastro: 0
+  mesmo mando 2x na fase (liga): 115
+     (('2005', 'Primeira fase', '', 'Don Bosco Jarabacoa', 'Domingo Savio'), 2)
+     (('2005', 'Primeira fase', '', 'Moca FC B', 'Castillo'), 2)
+     (('2005', 'Primeira fase', '', 'Puerto Plata', 'Salcedo'), 2)
+     (('2005', 'Primeira fase', '', 'Bayaguana', 'La Romana'), 2)
+     (('2005', 'Primeira fase', '', 'Moca FC B', 'Mao'), 2)
+     (('2005', 'Primeira fase', '', 'Puerto Plata', 'Mao'), 2)
+     (('2007', 'Fase única', '', 'Barcelona Atlético', 'San Cristóbal FC (República Dominicana)'), 2)
+     (('2007', 'Fase única', '', 'Don Bosco Jarabacoa', 'Montellano'), 2)
+     (('2007', 'Fase única', '', 'Atlético Pantoja', 'Casa de España'), 2)
+     (('2007', 'Fase única', '', 'Don Bosco Jarabacoa', 'Atlético Pantoja'), 2)
+     (('2007', 'Fase única', '', 'San Cristóbal FC (República Dominicana)', 'Montellano'), 2)
+     (('2007', 'Fase única', '', 'Moca FC', 'Barcelona Atlético'), 2)
+     (('2007', 'Fase única', '', 'Casa de España', 'La Romana'), 2)
+     (('2007', 'Fase única', '', 'Montellano', 'Moca FC'), 2)
+     (('2007', 'Fase única', '', 'Atlético Pantoja', 'San Cristóbal FC (República Dominicana)'), 2)
+### guy-1: 1036 jogos, 22 edições, 44 clubes
+  clube contra ele mesmo: 0
+  jogo repetido: 0
+  clube com 2 jogos no dia: 0
+  vice sem campeão: 0
+  data fora da temporada: 0
+  nome estranho: 0
+  ano 0000: 0
+  clube sem cadastro: 0
+  classificação sem cadastro: 0
+  mesmo mando 2x na fase (liga): 29
+     (('1995/96', 'Primeira fase', '', 'Uitvlugt', 'Pele FC'), 2)
+     (('2000/01', 'Fase única', '', 'Topp XX', 'Victoria Kings'), 2)
+     (('2000/01', 'Fase única', '', 'Fruta Conquerors', 'Santos (Guiana)'), 2)
+     (('2000/01', 'Fase única', '', 'Georgetown FC', 'Camptown'), 2)
+     (('2000/01', 'Fase única', '', 'Western Tigers (Guiana)', 'Paradise'), 2)
+     (('2000/01', 'Fase única', '', 'Camptown', 'Western Tigers (Guiana)'), 2)
+     (('2000/01', 'Fase única', '', 'Fruta Conquerors', 'Uitvlugt'), 2)
+     (('2000/01', 'Fase única', '', 'Beacon FC', 'Camptown'), 2)
+     (('2000/01', 'Fase única', '', 'Fruta Conquerors', 'Milerock'), 2)
+     (('2000/01', 'Fase única', '', 'Topp XX', 'Paradise'), 2)
+     (('2000/01', 'Fase única', '', 'Fruta Conquerors', 'Western Tigers (Guiana)'), 2)
+     (('2000/01', 'Fase única', '', 'Netrockers', 'Santos (Guiana)'), 2)
+     (('2000/01', 'Fase única', '', 'Milerock', 'Santos (Guiana)'), 2)
+     (('2000/01', 'Fase única', '', 'Fruta Conquerors', 'Netrockers'), 2)
+     (('2000/01', 'Fase única', '', 'Georgetown FC', 'Beacon FC'), 2)
+### pur-1: 1228 jogos, 90 edições, 78 clubes
+  clube contra ele mesmo: 0
+  jogo repetido: 0
+  clube com 2 jogos no dia: 0
+  vice sem campeão: 0
+  data fora da temporada: 0
+  nome estranho: 0
+  ano 0000: 0
+  clube sem cadastro: 0
+  classificação sem cadastro: 0
+  mesmo mando 2x na fase (liga): 38
+     (('1998/99', 'Fase única', '', 'Nacional de Carolina', 'Sporting San Juan'), 2)
+     (('1998/99', 'Fase única', '', 'Nacional de Carolina', 'Academia Quintana'), 2)
+     (('1998/99', 'Fase única', '', 'Atléticos de Río Piedras', 'Piratas de Cabo Rojo'), 2)
+     (('2006', 'Primeira fase', '', 'Huracanes de Caguas', 'San Francisco Guaynabo'), 2)
+     (('2006', 'Primeira fase', '', 'Huracanes de Caguas', 'Fraigcomar'), 2)
+     (('2007', 'Primeira fase', '', 'Tornados de Humacao', 'Atléticos de Levittown'), 2)
+     (('2007', 'Primeira fase', '', 'San Francisco Guaynabo', 'Huracanes de Caguas'), 2)
+     (('2018/19', 'Primeira fase', '', 'Mayagüez FC', 'Mirabelli Soccer Academy'), 2)
+     (('2018/19', 'Primeira fase', '', 'Guaynabo Gol', 'Caguas Sporting FC'), 2)
+     (('2018/19', 'Primeira fase', '', 'Bayamón FC', 'Metropolitan FA'), 2)
+     (('2018/19', 'Primeira fase', '', 'Don Bosco (Porto Rico)', 'Bayamón FC'), 2)
+     (('2018/19', 'Primeira fase', '', 'Mirabelli Soccer Academy', 'Caguas Sporting FC'), 2)
+     (('2018/19', 'Primeira fase', '', 'Guayama FC', 'Guaynabo Gol'), 2)
+     (('2018/19', 'Primeira fase', '', 'Mirabelli Soccer Academy', 'Bayamón FC'), 2)
+     (('2018/19', 'Primeira fase', '', 'Bayamón FC', 'Guaynabo Gol'), 2)

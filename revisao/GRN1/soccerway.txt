@@ -1,0 +1,32 @@
+== 2007 -> 2007 soccerway 90 {'2007': 90} {'casados': 90, 'data igual': 90, 'placar igual': 90}
+== 2010 -> 2010 soccerway 84 {'2011': 2, '2010': 82} {'casados': 84, 'data igual': 83, 'placar igual': 84, 'data ±1': 1, 'mando trocado': 2}
+   | MANDO | 2010-11-06 | Hard Rock FC | Paradise FC
+   | MANDO | 2010-11-08 | Hurricanes FC | GBSS
+== 2023-2024 -> 2023/24 soccerway 89 {'2024': 24, '2023': 65} {'casados': 89, 'data >1': 1, 'placar igual': 72, 'data igual': 85, 'placar diferente': 1, 'sem placar': 16, 'data ±1': 3}
+   | DATA | 2023-09-06 | 2023-06-06 | 92 | Happy Hill SC | Mount Rich SC
+   | PLACAR | 2023-07-01 | Hurricanes FC | FC Camerhogne | pac 3-0 | sw 2-0 |  | also reported 2-0
+   | SEM PLACAR | 2023-09-23 | Happy Hill SC | Hurricanes FC | pac - n/p | sw 0-1
+   | SEM PLACAR | 2023-09-23 | Sunsetters | Mount Rich SC | pac - n/p | sw 0-1
+   | SEM PLACAR | 2023-10-08 | Mount Rich SC | Happy Hill SC | pac - n/p | sw 3-0
+   | SEM PLACAR | 2023-10-08 | Queens Park Rangers | Sunsetters | pac - n/p | sw 4-1
+   | SEM PLACAR | 2023-10-15 | Sunsetters | St. John's Sports | pac - n/p | sw 1-1
+   | SEM PLACAR | 2023-10-22 | Happy Hill SC | Hard Rock FC | pac - n/p | sw 1-0
+   | SEM PLACAR | 2023-10-29 | SAB Spartans | Sunsetters | pac - n/p | sw 5-3
+   | SEM PLACAR | 2023-11-26 | Queens Park Rangers | Happy Hill SC | pac - n/p | sw 8-0
+   | SEM PLACAR | 2024-01-21 | Happy Hill SC | FC Camerhogne | pac - n/p | sw 0-3
+   | SEM PLACAR | 2024-01-21 | Sunsetters | Hurricanes FC | pac - n/p | sw 0-8
+   | SEM PLACAR | 2024-01-28 | Hard Rock FC | Sunsetters | pac - n/p | sw 3-0
+   | SEM PLACAR | 2024-01-28 | St. John's Sports | Happy Hill SC | pac - n/p | sw 3-0
+   | SEM PLACAR | 2024-02-04 | Happy Hill SC | Paradise FC | pac - n/p | sw 0-3
+   | SEM PLACAR | 2024-02-04 | Sunsetters | FC Camerhogne | pac - n/p | sw 0-3
+   | SEM PLACAR | 2024-02-18 | Paradise FC | Sunsetters | pac - n/p | sw 3-0
+   | SEM PLACAR | 2024-02-18 | SAB Spartans | Happy Hill SC | pac - n/p | sw 3-0
+== 2024-2025 -> 2024/25 soccerway 90 {'2025': 16, '2024': 74} {'casados': 90, 'data igual': 82, 'placar igual': 86, 'data ±1': 6, 'data >1': 2, 'placar diferente': 4}
+   | DATA | 2024-09-29 | 2024-05-19 | 133 | Mount Rich SC | FC Camerhogne
+   | PLACAR | 2024-09-29 | Mount Rich SC | FC Camerhogne | pac 0-14 | sw 0-2 |  | 
+   | PLACAR | 2024-06-23 | Fontenoy United | Queens Park Rangers | pac 3-0 | sw 0-3 | awd | decidido fora de campo; awarded 3-0; originally 0-
+   | PLACAR | 2024-09-01 | Fontenoy United | Mount Rich SC | pac 0-3 | sw 2-1 | awd | decidido fora de campo; awarded 0-3; originally 2-
+   | DATA | 2024-05-19 | 2024-09-29 | 133 | FC Camerhogne | Mount Rich SC
+   | PLACAR | 2024-05-19 | FC Camerhogne | Mount Rich SC | pac 2-0 | sw 14-0 |  | 
+== atual -> 2025 soccerway 88 {'2025': 88} {'casados': 88, 'data igual': 86, 'placar igual': 87, 'placar diferente': 1, 'data ±1': 2}
+   | PLACAR | 2025-07-16 | St. John's Sports | Hard Rock FC | pac 1-1 | sw 0-0 |  | 

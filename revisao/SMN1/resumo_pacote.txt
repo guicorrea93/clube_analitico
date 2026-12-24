@@ -1,0 +1,64 @@
+smn-1: 54 edições, 308 jogos (285 com placar), 22 clubes, 0 gols com autor, 2 artilheiros, 146 linhas de classificação
+resultado_especial: Counter({'': 254, 'awd': 32, 'wo': 19, 'n/p': 3})
+jogos sem data: 55 | com pênaltis: 0
+situações: Counter({'': 82, 'campeao': 52, 'vice': 12})
+países dos clubes: Counter({'SMN': 20, 'SXM': 2})
+
+temporada | campeão | vice | jogos/placar | classif. | rebaixados | acesso | formato | artilheiro
+1970 | - | - | 0/0 | 10 | - | - | sem jogos (só a tabela final) | -
+1970/71 | Junior Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1971/72 | Junior Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1972/73 | Junior Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1973/74 | Saint-Louis Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1974/75 | Saint-Louis Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1975/76 | Saint-Louis Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1976/77 | Saint-Louis Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1977/78 | Saint-Louis Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1978/79 | Saint-Louis Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1979/80 | Junior Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1980/81 | Junior Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1981/82 | Saint-Louis Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1982/83 | Saint-Louis Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1983/84 | Saint-Louis Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1984/85 | Saint-Louis Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1985/86 | Junior Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1986/87 | Saint-Louis Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1987/88 | Saint-Louis Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1988/89 | Saint-Louis Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1989/90 | Junior Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1990/91 | Junior Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1991/92 | Saint-Louis Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1992/93 | Saint-Louis Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1993/94 | Saint-Louis Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1994/95 | Saint-Louis Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1995/96 | Saint-Louis Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1996/97 | Saint-Louis Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1997/98 | Jah Rebels | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1998/99 | Jah Rebels | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1999/00 | Junior Stars | Sporting Club (Saint-Martin) | 6/5 | 6 | - | - | jogos incompletos; pontos corridos + quadrangular final | -
+2000/01 | Sporting Club (Saint-Martin) | Saint-Louis Stars | 0/0 | 8 | - | - | sem jogos (só a tabela final) | -
+2001/02 | Orléans Attackers | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+2002/03 | Junior Stars | Orléans Attackers | 1/0 | 3 | - | - | jogos incompletos; pontos corridos | -
+2003/04 | Juventus de Saint-Martin | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+2004/05 | Orléans Attackers | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+2005/06 | Orléans Attackers | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+2006/07 | Orléans Attackers | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+2007/08 | Orléans Attackers | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+2008/09 | Saint-Louis Stars | FC Concordia | 10/10 | 10 | - | - | jogos incompletos; pontos corridos | -
+2009/10 | Orléans Attackers | - | 9/9 | 6 | - | - | jogos incompletos; pontos corridos | -
+2010/11 | Junior Stars | Juventus de Saint-Martin | 35/25 | 7 | - | - | jogos incompletos; pontos corridos | John Addi "Cham" (Junior Stars) 14; Ryan Steward (Junior Stars) 14
+2011/12 | FC Concordia | Orléans Attackers | 33/29 | 7 | - | - | jogos incompletos; pontos corridos | -
+2012/13 | Orléans Attackers | - | 10/10 | 8 | - | - | jogos incompletos; pontos corridos | -
+2013/14 | Junior Stars | FC Concordia | 63/62 | 7 | - | - | pontos corridos | -
+2014/15 | Orléans Attackers | Saint-Louis Stars | 24/22 | 6 | - | - | jogos incompletos; pontos corridos + mata-mata | -
+2015/16 | FC Concordia | FC Marigot | 37/35 | 6 | - | - | pontos corridos + fase final (grupos, semifinais, 3º lugar e final) | -
+2016/17 | FC Marigot | Saint-Louis Stars | 42/42 | 7 | - | - | pontos corridos | -
+2018/19 | - | - | 5/5 | 7 | - | - | pontos corridos (abandonado) | -
+2020/21 | Junior Stars | Phoenicks | 32/30 | 6 | - | - | pontos corridos + mata-mata | -
+2021/22 | Junior Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+2023 | Junior Stars | - | 1/1 | 1 | - | - | jogos incompletos; pontos corridos | -
+2023/24 | Junior Stars | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+2024/25 | Junior Stars | Saint-Louis Stars | 0/0 | 4 | - | - | sem jogos (só a tabela final) | -
+
+gols com autor: problemas 0 []
+autores com caractere suspeito: 0 []

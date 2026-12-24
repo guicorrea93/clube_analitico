@@ -174,6 +174,7 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
   oficiais; D-180 B e D-181 B no Potiguar; D-183 C no Paraibano).
 - **D-195 a D-209 (América do Sul, respondidas em 23/12):** recomendação em todas (D-195 B: Copa de la Superliga à
   parte, muda o escopo de 23/12; D-199 B, D-202 B, D-203 B, D-204 B e D-205 B).
+- **D-210 a D-226 (CONCACAF, respondidas em 24/12):** recomendação em todas (D-218 a B e b A; D-221 B; D-226 B).
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -3264,6 +3265,320 @@ recomendação.**
 - **Recomendação:** A. Mesmo município pequeno e mesma associação (Oruro), nomes que só diferem no "Deportivo" (D-29 a, troca
   só de nome = mesmo clube); separar só se aparecer prova de outro clube.
 - **Ids:** BOL3-010.
+
+## Decisões novas (24/12/2026, CONCACAF)
+
+1ªs revisões de 21 ligas da CONCACAF (os territórios e as ilhas menores; recado da coleta de 24/12). **Todas respondidas
+em 24/12: recomendação.**
+
+| D | Competição | Pergunta | Recomendação |
+|---|---|---|---|
+| D-210 | São Cristóvão e Névis | O SPD United (2012/13 a 2016/17) e o Saddlers United (2017/18 a 2023) são o mesmo clube? | A: SPD United = Saddlers United, um clube só (D-29 a 3) (**respondida 24/12: recomendação**) |
+| D-211 | Bermudas | West End Rovers (1963/64) é o Somerset Trojans? | A: West End Rovers (1963/64) é o Somerset Trojans (**respondida 24/12: recomendação**) |
+| D-212 | Bermudas | Devonshire Recreation Club é o Devonshire Cougars? | A: Devonshire Recreation Club = Devonshire Cougars (**respondida 24/12: recomendação**) |
+| D-213 | Barbados | Vice de 1999: Youth Milan (tabela mais recente) ou ninguém? | A: vice de 1999 Youth Milan (tabela mais recente) (**respondida 24/12: recomendação**) |
+| D-214 | Granada | Granadino 2016: o título fica sem dono ou é do Hard Rock? | A: 2016 sem título, com a dúvida na observação (**respondida 24/12: recomendação**) |
+| D-215 | Dominica | O "Bottlers Saint Joseph" (1987-88) e o "Starrin and Sons St. Joseph" (2009/10) são o Kubuli All Stars? | A: os dois St. Joseph juntos com o Kubuli All Stars, com observação (**respondida 24/12: recomendação**) |
+| D-216 | Dominica | Houve título nacional em 2010/11 (Northern Concrete & Steel Bombers)? | A: 2010/11 fora até haver 2ª fonte (**respondida 24/12: recomendação**) |
+| D-217 | Martinica | 1983 e 1986/87: campeão desconhecido ou o da Wikipédia fr? | A: 1983 e 1986/87 com campeão desconhecido, alternativa na nota (**respondida 24/12: recomendação**) |
+| D-218 | Guadalupe | 1996/97 (liga conjunta das Antilhas): quais jogos e que vice ficam na glp-1? | a B (só os 83 jogos com clube de Guadalupe) e b A (vice Red Star, com nota) (**respondida 24/12: recomendação**) |
+| D-219 | Guiana Francesa | AS Javouhey (ASJ Mana, campeão de 1994/95 e 1997/98) e AOJ Mana (de 2005 em diante) são o mesmo clube? | A: AS Javouhey = AOJ Mana (**respondida 24/12: recomendação**) |
+| D-220 | Guiana Francesa | 2024/25 (e 2020/21): importar os jogos do ogol? | A: 2024/25 com os 112 jogos do ogol (2020/21 não) (**respondida 24/12: recomendação**) |
+| D-221 | Belize | A Super League of Belize (2006 a 2011) entra? | B: a Super League of Belize (2006-2011) fica fora (**respondida 24/12: recomendação**) |
+| D-222 | Belize | O La Victoria (1991 a 2002/03) é o Nizhee Corozal (2008 a 2009)? | A: La Victoria = Nizhee Corozal (**respondida 24/12: recomendação**) |
+| D-223 | Belize | Benque Viejo United (2005/06, 2006 e de 2022 em diante) e Benque Viejo DC United (2008) | A: Benque de 2008 = o de 2005/06; o de 2022 à parte (**respondida 24/12: recomendação**) |
+| D-224 | Belize | O Toledo Ambassadors (vice de 2010 Apertura) é o Freedom Fighters? | A: Toledo Ambassadors = Freedom Fighters, com nota ("possibly") (**respondida 24/12: recomendação**) |
+| D-225 | Saint-Martin | 2018/19: o Junior Stars é o campeão (declarado)? | A: 2018/19 com o Junior Stars campeão declarado, com nota (**respondida 24/12: recomendação**) |
+| D-226 | Turks e Caicos | O Academy Eagles de 2021/22 em diante é o antigo AFC Academy (Jaguars) ou o júnior de 2018? | B: como está, tirando o nome do ogol repetido nos dois cadastros (**respondida 24/12: recomendação**) |
+
+#### D-210 (SKN1-D1) O SPD United (2012/13 a 2016/17) e o Saddlers United (2017/18 a 2023) são o mesmo clube?
+- **Hoje:** dois clubes, separados "sem fonte de continuidade" (`coleta/skn-1/clubes_skn.py`). O Saddlers FC de 2000/01 é um terceiro.
+- **Opções:**
+  - A) um clube só, "Saddlers United", com "SPD United" como nome de época (2012/13 a 2016/17) e na observação a origem
+    (SPD = Saddlers, Parsons e Dieppe Bay, 2010). O Saddlers FC de 2000/01 fica à parte (não há prova que ligue os dois por
+    cima da fusão de 2010);
+  - B) como está (dois clubes).
+- **Prova:**
+  - a Wikipédia en, artigo "SPD United FC", diz: "Saddlers United Football Club (formerly known as SPD United FC)":
+    https://en.wikipedia.org/wiki/SPD_United_FC ;
+  - a SKNFA usa o mesmo patrocinador nos dois nomes, "Fast Cash SPD United" em 2015/16 e 2016/17 e "Fast Cash Saddlers
+    United" de 2017/18 em diante (eventos da Premier League em https://sknfa.com/wp-json/sportspress/v2/events?leagues=19);
+  - a RSSSF diz "SPD = Saddler Parsons and Dieppe Bay" (https://www.rsssf.org/tabless/stkitts2011.html). Em 2016/17 o SPD
+    (8º) não caiu (caíram o United Old Road Jets e o Sandy Point, stkitts2017); em 2017/18 ele some e o Saddlers United
+    entra no lugar (stkitts2018);
+  - (complemento de 24/12) a própria RSSSF escreve, na tabela de 2017/18: "[*] SPD United were renamed Saddlers United"
+    (https://www.rsssf.org/tabless/stkitts2018.html, l.38 e l.308);
+  - (complemento de 24/12) na SKNFA os dois nomes são o MESMO cadastro de clube (team id 144, endereço
+    https://sknfa.com/team/fast-cash-spd-united/, hoje com o nome "MBT/Fast Cash Saddlers United").
+- **Recomendação:** A. Pela D-29 a, item 3 (troca só de nome na mesma cidade = mesmo clube). A fonte diz que é o mesmo clube,
+  e a sequência das tabelas fecha. Com o "renamed" da RSSSF e o cadastro único da SKNFA, a prova é direta: a D-29 a já
+  resolve, e a pergunta fica só para confirmar.
+- **Ids:** SKN1-011.
+
+#### D-211 (BER1-D1) West End Rovers (1963/64) é o Somerset Trojans?
+- **Hoje:** o West End Rovers é um clube à parte, só com 1963/64 (3º lugar, não rebaixado). O Somerset Trojans (Somerset
+  Cricket Club) entra na 1ª divisão em 1964/65 direto em 3º, sem ter subido.
+- **Opções:**
+  - A) o West End Rovers de 1963/64 passa a ser o Somerset Trojans, com a observação "West End Rovers; fundiu-se com o
+    Somerset Colts em 1964 (Somerset Cricket Club)". É a D-29 a (4): fusão é continuação quando o clube resultante assume a
+    história de um dos dois;
+  - B) ficam separados, como hoje (fusão = clube novo).
+- **Prova:**
+  - Wikipédia en, https://en.wikipedia.org/wiki/Somerset_Trojans: "Trojans were formed in 1964 after a merger between West
+    End Rovers and 2nd division Somerset Colts. Rovers were founded as West End SC in the 1930s." A história do clube começa
+    pelo Rovers;
+  - RSSSF, https://www.rsssf.org/tablesb/bermfound.html: "West End Rovers [founded as West End SC; merged 196? with Somerset
+    Colts to Somerset Cricket Club]" e "1964 Somerset Cricket Club [aka Trojans; merger of West End Rovers and Somerset Colts]";
+  - https://www.rsssf.org/tablesb/berm64.html e berm65.html: sobem Devonshire Lions e Bombardiers, e o Somerset CC fica com a
+    vaga do West End Rovers na 1ª divisão.
+- **Recomendação:** A. O clube novo ficou com a vaga e com a história do Rovers (a Wikipédia conta a do Trojans a partir dela).
+- **Ids:** BER1-012.
+
+#### D-212 (BER1-D2) Devonshire Recreation Club é o Devonshire Cougars?
+- **Hoje:** dois clubes. O Devonshire Recreation Club tem 1964/65 (rebaixado) e o vice de 1978/79 da lista da RSSSF; o
+  Devonshire Cougars tem de 1972/73 em diante (4 títulos).
+- **Opções:**
+  - A) um clube só (Devonshire Cougars), com a observação "Devonshire Recreation Club (Devonshire Lions) nos anos 1960". É a
+    D-29 a (3), troca de nome no mesmo clube;
+  - B) um clube só só a partir de 1978/79 (o vice da lista é o time dos Cougars) e o de 1964/65 à parte;
+  - C) separados, como hoje.
+- **Prova:**
+  - Wikipédia en, https://en.wikipedia.org/wiki/Devonshire_Cougars: "full_name = Devonshire Recreation Club Inc", fundado em
+    1945, campo "Devonshire Recreation Club";
+  - Royal Gazette, 15/03/2007, https://www.royalgazette.com/?p=159479: "Devonshire Recreation Club's Cougars" (campeões de
+    2006/07);
+  - RSSSF, https://www.rsssf.org/tablesb/bermfound.html: "1945 Devonshire Lions" e "1971 Devonshire Cougars FC" (a data de 1971
+    é a do time com esse nome); o Devonshire Lions sobe em 1963/64 (berm64) e o "Devonshire RC" joga a 1ª em 1964/65 (berm65);
+  - a lista de campeões da RSSSF (bermchamp) usa o nome do clube social para os outros também (Somerset Cricket Club = Somerset
+    Trojans, Pembroke Hamilton Club = PHC Zebras), e o Devonshire Cougars foi campeão da 2ª divisão em 1975/76
+    (https://www.rsssf.org/tablesb/bermlowchamp.html), dois anos antes do vice de 1978/79.
+- **Recomendação:** A. As três fontes ligam o nome do clube social (Devonshire Recreation Club, antes Devonshire Lions) ao time
+  dos Cougars. Se preferir cautela com os anos 1960, B.
+- **Ids:** BER1-013.
+
+#### D-213 (BRB1-D1) Vice de 1999: Youth Milan (tabela mais recente) ou ninguém?
+- **Hoje:** o pacote usa a "Table (mid-April)" da página como classificação: vice Pride of Gall Hill (21 pontos), 3º Paradise.
+- **Opção A:** vice Youth Milan e 3º Paradise, pelo "Top of table" que a página dá depois de 16/05 (Notre Dame 27,
+  Youth Milan 26, Paradise 24). Do 4º para baixo fica a ordem de abril, com uma observação. É o que o pacote já faz nos
+  outros anos com tabela parcial (1950, 1952, 2000): o vice vem da última tabela da página.
+- **Opção B:** sem vice. A classificação de 1999 fica só com o campeão e os rebaixados (Clarke's Hill e Empire), porque a
+  tabela final não é conhecida. Faltam os jogos de 23/05 e 30/05 na conta, e em 1999 os empates iam aos pênaltis.
+- **Prova:** https://www.rsssf.org/tablesb/barb99.html (linhas 42-63: "Table (mid-April)" e "Top of table"; linha 77:
+  "Champions 1998/99: Notre Dame"; linha 78: os rebaixados). A Wikipedia en
+  (https://en.wikipedia.org/wiki/Barbados_Premier_League) dá só o campeão. Não achei 2ª fonte para o vice.
+- **Recomendação:** A. É a informação mais recente da página e segue a regra já usada em 1950, 1952 e 2000. O Gall Hill,
+  que está hoje como vice, já estava atrás de dois clubes na tabela de 16/05.
+- **Ids:** BRB1-003 (e BRB1-002, o rebaixado que falta no mesmo ano).
+
+#### D-214 (GRN1-D1) Granadino 2016: o título fica sem dono ou é do Hard Rock?
+- **Hoje:** 2016 sem campeão nem vice ("not finished", escopo A de 16/12, D-31). A classificação é a da fase regular (Paradise 1º, Hard Rock 2º).
+- **Opções:** A) como está: sem título, com a frase da Wikipédia en na observação ("by default, Hard Rock won the league title"; "St. John's was the default runner-up"); na classificação, a soma das duas fases (GRN1-005), com o Hard Rock em 1º pela fase alcançada; B) Hard Rock campeão e St. John's Sports vice, como a página da temporada da Wikipédia en.
+- **Prova:** https://en.wikipedia.org/wiki/2016_GFA_Premier_Division (infobox "champions: Hard Rock"; o texto diz que a final e o 3º lugar não foram jogados porque Paradise e Mount Rich não jogaram a semifinal), https://en.wikipedia.org/wiki/Hard_Rock_FC (4 títulos: 2011, 2012, 2013, 2016). Do outro lado: https://www.rsssf.org/tablesg/grenada2016.html (l.240-243: "it is not clear whether Hard Rock were awarded the title"), https://www.rsssf.org/tablesg/grenadachamp.html ([*3]: "unclear whether the title was awarded to Paradise ..., to Hard Rock ... or was withheld") e a lista da própria Wikipédia en (https://en.wikipedia.org/wiki/GFA_Premier_League: "2016: not finished"). Não achei a GFA nem a imprensa local (o site da GFA não tem histórico).
+- **Recomendação:** A. A Wikipédia en se contradiz e não cita fonte para o "by default". A RSSSF, que é a lista que o escopo segue, deixa em aberto. A nota explica a dúvida a quem olhar.
+- **Ids:** GRN1-006, GRN1-005.
+
+#### D-215 (DMA1-D1) O "Bottlers Saint Joseph" (1987-88) e o "Starrin and Sons St. Joseph" (2009/10) são o Kubuli All Stars?
+- **Hoje:** o pacote junta os dois ao Kubuli All Stars, campeão de 2001/02 ("St. Joseph" na página). A ligação é só pelo
+  nome da vila e do patrocinador. A coleta mesma pede para a revisão olhar (recado de fim de coleta, item 7).
+- **Opções:**
+  - A) deixar junto, com a observação "ligado pelo nome da vila (Saint Joseph) e do patrocinador";
+  - B) separar: "Saint Joseph (1987)" para 1987-88 e "St. Joseph (2009)" para 2009/10, cada um à parte do Kubuli All
+    Stars de 1997-2002 (caso Pas Hamedan).
+- **Prova:**
+  - https://www.rsssf.org/tablesd/domi97.html: "Kubuli All Stars - St. Joseph", 4º de 1997. https://www.rsssf.org/tablesd/domi02.html
+    e https://www.rsssf.org/tablesd/domichamp.html: o campeão de 2001/02 é o "St. Joseph" na página e o "Kubuli All Stars FC
+    (Saint Joseph)" na lista. De 1997 a 2002 a ligação tem prova;
+  - https://www.rsssf.org/tablesd/domifound.html: a lista de fundação tem um só clube da vila antes do Exodus (2010), o
+    "Saint Joseph FC", de 1978. Isso favorece a opção A para 1987-88;
+  - https://sundominica.com/articles/sen-joes-basketball-score-sheet-4899: o The Sun lista entre os times de futebol da
+    vila o "St. Joseph" e o "All Stars", separados. Isso favorece a opção B;
+  - https://www.rsssf.org/tablesd/domi87.html e domi88.html ("Bottlers Saint Joseph (Saint Joseph)"), e domi2010.html
+    ("Starrin and Sons St. Joseph"): nenhuma nota de troca de nome.
+- **Recomendação:** A, com a observação. O "Saint Joseph FC" de 1978 é o único clube da vila na lista de fundação, e os
+  nomes trocam com o patrocinador, como os de todos os clubes da liga (D-29 a, item 3). O The Sun conta a história do
+  basquete da vila e cita os times de futebol de passagem, sem datas. Se o Guilherme quiser o critério estrito do Pas
+  Hamedan, a escolha é B.
+- **Ids:** DMA1-005.
+
+#### D-216 (DMA1-D2) Houve título nacional em 2010/11 (Northern Concrete & Steel Bombers)?
+- **Hoje:** 2010/11 fica fora do pacote porque não está na lista da RSSSF. A RSSSF não tem liga nacional nessa temporada:
+  a página domi2011 só traz ligas locais. O Portsmouth Bombers tem 1 título no pacote (2013/14).
+- **Opções:**
+  - A) deixar 2010/11 de fora, como está, e pedir à coleta que procure uma 2ª fonte (Dominica News Online de 2011, The
+    Chronicle, DFA);
+  - B) criar a edição 2010/11 só com o campeão Portsmouth Bombers, com a observação "campeão pela imprensa (The Sun,
+    2013); a RSSSF não tem a temporada".
+- **Prova:**
+  - http://sundominica.com/articles/premier-league-179/ (The Sun, 11/03/2013): "Sam Martin Pointe Michel beat the
+    2010-2011 champions Northern Concrete & Steel Bombers 2-1". No mesmo texto, o Harlem é o "2011-2012 champions", e
+    isso confere com a lista;
+  - http://sundominica.com/articles/harlem-primed-for-2013-campaign-145/ (The Sun, 28/01/2013): "former champions and
+    current Football Association knockout champions, Northern Concrete & Steel Bombers";
+  - https://www.rsssf.org/tablesd/domi2011.html (só ligas locais) e https://www.rsssf.org/tablesd/domichamp.html (pula de
+    2010 para 2011/12);
+  - https://en.wikipedia.org/wiki/Portsmouth_Bombers_FC: dá o 2013/14 como o 1º título do clube.
+- **Recomendação:** A. Só um jornal diz isso, em duas notas de passagem, e pode estar falando de outro torneio. Pela D-75,
+  o mesmo critério das duas fontes vale para o título. Vale procurar a 2ª fonte antes de decidir.
+- **Ids:** DMA1-004.
+
+#### D-217 (MTQ1-D1) 1983 e 1986/87: campeão desconhecido ou o da Wikipédia fr?
+- **Hoje:** as duas edições estão sem campeão, como na lista da RSSSF ("not known"). O RC Rivière-Pilote tem 4 títulos e o
+  Excelsior tem 2. A própria RSSSF não sabe o ano do título que dá ao RC Rivière-Pilote ("1982 [1981/82 or 1982/83?]").
+- **Opções:**
+  - A) manter as duas sem campeão e escrever na observação de cada uma: "a Wikipédia fr e o ogol dão o RC Rivière-Pilote" (1983)
+    e "o Excelsior" (1986/87);
+  - B) RC Rivière-Pilote campeão em 1983 e Excelsior em 1986/87, com a nota "a RSSSF dá 'not known'". Os dois clubes passam a 5 e a 3
+    títulos, como na Wikipédia fr.
+- **Prova:**
+  - a favor de B: a lista da Wikipédia fr, https://fr.wikipedia.org/wiki/Championnat_de_Martinique_de_football , diz "1983 : Racing
+    Club de Rivière-Pilote" e "1987 : Excelsior". Os artigos do RC Rivière-Pilote dizem o mesmo:
+    https://fr.wikipedia.org/wiki/Racing_Club_de_Rivi%C3%A8re-Pilote (5 títulos) e https://en.wikipedia.org/wiki/RC_Rivi%C3%A8re-Pilote
+    ("1982, 1983, 2008, 2010, 2012"). O RC Rivière-Pilote está entre os inscritos da Copa dos Campeões de 1984
+    (https://en.wikipedia.org/wiki/1984_CONCACAF_Champions%27_Cup) e o Excelsior jogou a de 1988
+    (https://en.wikipedia.org/wiki/1988_CONCACAF_Champions%27_Cup). O ogol dá os mesmos campeões, mas parece copiar a fr: em 1984/85
+    ele não tem o Olympique, e os rótulos dos anos mudam no meio da lista;
+  - a favor de A: a RSSSF, https://www.rsssf.org/tablesm/martinchamp.html , e a Wikipédia en, que copia a RSSSF:
+    https://en.wikipedia.org/wiki/Martinique_Championnat_National ("1982–83 not known", "1986–87 not known"). Na lista de Guadalupe, a
+    mesma Wikipédia fr erra 3 campeões que o ogol e a Copa dos Campeões desmentem (GLP1-008). O "Bilan" da página da Martinica dá ao
+    Assaut os anos da Gauloise (1944, 1950, 1951, 1955).
+- **Recomendação:** A. As fontes de B são da mesma linhagem (a Wikipédia fr e o que copia dela) e nenhuma cita de onde tirou os dois
+  títulos. A Copa dos Campeões só mostra quem foi inscrito, não por qual título. Se aparecer a Ligue de Football de la Martinique ou
+  o France-Antilles com os dois campeões, a resposta passa a ser B.
+- **Ids:** MTQ1-004.
+
+#### D-218 (GLP1-D1) 1996/97 (liga conjunta das Antilhas): quais jogos e que vice ficam na glp-1?
+- **Hoje:** a glp-1 tem os mesmos 107 jogos da mtq-1, iguais um a um: 60 são entre um clube de Guadalupe e um da Martinica, 23 entre
+  dois de Guadalupe e 24 entre dois da Martinica. A classificação tem só os 6 clubes de Guadalupe, na ordem da tabela conjunta: o
+  Etoile é o campeão (3º na conjunta) e o Red Star é o vice (4º). O num_clubes diz 12. Na mtq-1 a temporada é a liga inteira, com o
+  campeão Club Franciscain e os 12 clubes na tabela. Os nomes e os países dos 12 clubes são os mesmos nas duas ligas.
+- **Opções:**
+  - a) jogos:
+    - A) como está: os 107 nas duas ligas. Os 24 jogos da Martinica contra a Martinica ficam também no campeonato de Guadalupe, e os
+      107 aparecem duas vezes no banco (uma por competição);
+    - B) na glp-1, só os 83 jogos com pelo menos um clube de Guadalupe. A mtq-1 fica com os 107, porque a liga conjunta é o título da
+      lista da Martinica;
+  - b) vice:
+    - A) Red Star, com a nota "2º clube de Guadalupe; 4º na tabela conjunta";
+    - B) sem vice: a lista da RSSSF só dá o campeão (nota [*2]).
+- **Prova:** https://www.rsssf.org/tablesg/guadchamp.html , nota [*2]: "Etoile (Morne-á-l'Eau) finished highest (3rd) of the
+  Guadeloupe clubs in the combined league with Martinique"; https://www.rsssf.org/tablesm/martinguad97.html (tabela conjunta "1.Club
+  Franciscain 72 ... 3.Etoile 61 4.Red Star 57"); Wikipédia fr, https://fr.wikipedia.org/wiki/Championnat_de_Guadeloupe_de_football
+  ("1996-97 : Étoile"). O escopo A de 23/12 diz "os 6 da Martinica entram como adversários" (coleta/comum-concacaf/COMECE-AQUI.md,
+  seção 6, Guadalupe).
+- **Recomendação:** a) B. Um jogo entre dois clubes da Martinica não tem adversário de Guadalupe e já está na mtq-1. Assim a glp-1
+  fica com o que o escopo pediu e os 24 jogos não contam duas vezes. b) A. O Red Star é o 2º da classificação que a própria glp-1
+  monta (só os clubes de Guadalupe), e a nota diz de onde veio. Pela recomendação, o num_clubes da edição passa a 6.
+- **Ids:** GLP1-003.
+
+#### D-219 (GUF1-D1) AS Javouhey (ASJ Mana, campeão de 1994/95 e 1997/98) e AOJ Mana (de 2005 em diante) são o mesmo clube?
+- **Hoje:** dois cadastros. O "AS Jahouvey" (grafia da RSSSF) fica com o ASJ Mana de 1996/97 a 2000/01, os dois títulos
+  e o "Mana" de 1990/91 e 1992/93 (presumido pela coleta). O "AOJ Mana" fica com o "Mana" de 2005 em diante (2008/09 a 2016/17
+  na 1ª divisão). A regra da coleta corta em 2004.
+- **Opções:**
+  - A) um clube só, "AS Javouhey", com o AOJ Mana como nome de época (D-29 a, item 3: troca de nome ou de sociedade na mesma
+    cidade = mesmo clube). O clube fica com os 2 títulos e todas as temporadas de Mana, menos o Mana SMA (1985/86) e o FC
+    Charvein;
+  - B) manter separados (regra do Pas Hamedan: sem prova de continuidade, separado), só trocando a grafia para "AS Javouhey".
+- **Prova:**
+  - a Wikipédia fr tem um artigo só, "Association omnisports Javouhey de Mana" (o AOJ), com o infobox do "AS Javouhey" e os
+    dois títulos de 1994/95 e 1997/98: https://fr.wikipedia.org/wiki/AS_Javouhey ;
+  - o ogol chama o AOJ Mana de 2011/12 de "AO Javouhey de Mana" (equipe 63594; `data/cache/ogol-guf-1/27605.json`);
+  - a Wikipédia en liga o campeão de 1994/95 e 1997/98 a "AS Javouhey Mana":
+    https://en.wikipedia.org/wiki/French_Guiana_R%C3%A9gional_1 ;
+  - a RSSSF escreve "AS Jahouvey (Mana)" na lista e "ASJ Mana", "Mana" e "AOJ Mana" nas páginas:
+    https://www.rsssf.org/tablesf/frguychamp.html , https://www.rsssf.org/tablesf/frguy98.html ,
+    https://www.rsssf.org/tablesf/frguy2010.html .
+- **Recomendação:** A. Uma fonte diz com todas as letras que é o mesmo clube (Wikipédia fr), o ogol usa o mesmo nome
+  "Javouhey de Mana", e nenhuma fonte fala em clube novo. Também resolve a presunção do "Mana" de 1990/91 e 1992/93. Se
+  preferir esperar uma 2ª fonte da continuidade (a Ligue de Football de la Guyane ou o France-Guyane), responda B: o nome
+  passa a "AS Javouhey" do mesmo jeito.
+- **Ids:** GUF1-003.
+
+#### D-220 (GUF1-D2) 2024/25 (e 2020/21): importar os jogos do ogol?
+- **Hoje:** a 2024/25 tem só a tabela da RSSSF das 16 rodadas jogadas (as 10 últimas foram canceladas), sem jogos. A 2020/21
+  (abandonada, sem título) tem só as tabelas dos dois grupos na parada.
+- **Opções:**
+  - A) importar os 112 jogos das rodadas 1 a 16 da 2024/25 do ogol (cache da coleta), com fonte "ogol"; a tabela da RSSSF
+    continua a classificação; os jogos que a liga deu a um lado (W.O., pontos tirados) ficam com a observação da diferença;
+  - B) A, e também os 60 jogos com placar da 2020/21;
+  - C) como está, só as tabelas.
+- **Prova:** `data/cache/ogol-guf-1/189053.json` (2024/25; ex.: https://www.ogol.com.br/jogo/2025-06-29-grand-santi-sc-kourou/10787112,
+  rodada 26 "ANU") e `150135.json` (2020/21). A soma dos 112 jogos dá a tabela da RSSSF
+  (https://www.rsssf.org/tablesf/frguy2025.html) em vitórias, empates e derrotas em 9 dos 14 clubes, e exata em 2; as
+  diferenças maiores são dos clubes com pontos tirados (SC Kouroucien -13, USC Montsinery -4), que o ogol mostra com o placar de
+  campo. Na 2020/21, 8 de 15 linhas exatas. Nas temporadas que os dois têm, o ogol deu 580 de 599 placares iguais ao pacote
+  (`revisao/GUF1/comparar_ogol_10dias.txt`). Precedentes: D-78 (civ-1, Soccerway) e D-139 (atg-1 2011/12, ogol), em que a
+  soma fechava melhor (7 de 10 clubes, diferença de 1 gol).
+- **Recomendação:** A. O ogol é bom nesta liga e a 2024/25 é um título. A diferença com a tabela é maior que na D-139, mas
+  tem causa conhecida (jogos dados pela liga), e a classificação não muda, porque fica a da RSSSF. A 2020/21 é edição sem título
+  e com jogos de menos: não vale o trabalho agora.
+- **Ids:** GUF1-002.
+
+#### D-221 (BLZ1-D1) A Super League of Belize (2006 a 2011) entra?
+- **Hoje:** fica fora. O código a chama de "2ª divisão (Super League)". A 2011 Clausura (a BPFL com 4 clubes, abandonada antes da final, quando a liga saiu da federação) fica sem campeão.
+- **Opções:**
+  - A) entram as temporadas da Super League como 1ª divisão paralela, como a BPFL dissidente de 2002/03 a 2004 (que entrou). Seriam pelo menos a 2011 (campeão Placencia Assassin, 8 clubes, 68 jogos) e talvez de 2007 a 2010;
+  - B) fica fora, como na lista da RSSSF e na contagem da federação. Só se troca o texto "2ª divisão" por "liga não filiada (Super League of Belize, 2006 a 2011)".
+- **Prova:** https://en.wikipedia.org/wiki/Super_League_of_Belize ("no affiliation with the national federation"; dissolvida em 2011 na fusão com a BPFL que criou a Premier League of Belize; campeões de 2007 a 2011); https://en.wikipedia.org/wiki/2011_Super_League_of_Belize ; https://www.rsssf.org/tablesb/belizechamp.html (não a lista).
+- **Recomendação:** B. Ela não era da federação nem tinha os clubes da liga nacional (a BPFL dissidente tinha). A RSSSF não a conta, e a única fonte dos jogos seria a Wikipédia en.
+- **Ids:** BLZ1-008.
+
+#### D-222 (BLZ1-D2) O La Victoria (1991 a 2002/03) é o Nizhee Corozal (2008 a 2009)?
+- **Hoje:** são dois clubes, o La Victoria com 3 títulos e o Nizhee Corozal com 1.
+- **Opções:**
+  - A) juntar, com o nome de exibição "Nizhee Corozal" e La Victoria como nome de época (4 títulos);
+  - B) manter separados.
+- **Prova:** https://www.rsssf.org/tablesb/belizefound.html ("1985 Nishee Corozal FC (Corozal Town) [founded as La Victoria FC]"); https://en.wikipedia.org/wiki/Nizhee_Corozal ("founded as La Victoria FC in 1985"; títulos "1991–92, 1993–94 as La Victoria FC, 2009 (Spring)"). Os anos não se sobrepõem: o La Victoria sai em 2002/03 e o Nizhee entra em 2008.
+- **Recomendação:** A. Duas fontes dizem que é o mesmo clube (D-29 a). A história da en mistura nomes de outros clubes (Midsouth, Sagitún), mas isso não muda a ligação La Victoria = Nizhee, que a RSSSF também dá.
+- **Ids:** BLZ1-003.
+
+#### D-223 (BLZ1-D3) Benque Viejo United (2005/06, 2006 e de 2022 em diante) e Benque Viejo DC United (2008)
+- **Hoje:** o de 2005/06 e 2006 e o de 2022 em diante são um clube só; o de 2008 é outro.
+- **Opções:**
+  - A) o DC United de 2008 é o mesmo de 2005/06 e 2006, e o de 2022 em diante fica separado;
+  - B) os três são um clube só;
+  - C) como hoje.
+- **Prova:** https://en.wikipedia.org/wiki/Benque_D.C._United ("founded in July, 2004 as Benque Viejo Del Carmen UNITED ... During the 2005–06 season, Benque DC UNITED competed in the RFG Insurance Cup and in 2008 they played in the Super League"); https://en.wikipedia.org/wiki/2022%E2%80%9323_Premier_League_of_Belize (o Benque Viejo United de 2022 "played under the license of Police United"); https://www.rsssf.org/tablesb/belizefound.html ("1990 Benque DC United [founded as Benque FC]").
+- **Recomendação:** A. A en liga 2005/06 a 2008. Nenhuma fonte liga o clube de 2022 ao de 2004, e pelo caso Pas Hamedan, sem prova de continuidade, os clubes ficam separados.
+- **Ids:** BLZ1-004.
+
+#### D-224 (BLZ1-D4) O Toledo Ambassadors (vice de 2010 Apertura) é o Freedom Fighters?
+- **Hoje:** são dois clubes.
+- **Opções:**
+  - A) juntar no Freedom Fighters, com Toledo Ambassadors como nome de época em 2010/11;
+  - B) manter separados.
+- **Prova:** a página da RSSSF de 2010/11 ("Toledo Ambassadors (possibly new name for Paradise Freedom Fighters)"); https://en.wikipedia.org/wiki/Toledo_Ambassadors (redireciona para Valley Pride Freedom Fighters, de Punta Gorda, no distrito de Toledo, fundado em 2008 como Freedom Fighters). O Freedom Fighters joga a 2010 Clausura e volta em 2012; o Toledo Ambassadors joga só a 2010 Apertura.
+- **Recomendação:** A, com uma nota de que a RSSSF diz "possibly". O redirecionamento da en e os anos que se encaixam são a segunda prova.
+- **Ids:** BLZ1-005.
+
+#### D-225 (SMN1-D1) 2018/19: o Junior Stars é o campeão (declarado)?
+- **Hoje:** 2018/19 está como abandonada, sem campeão; a observação cita a RSSSF: "according to some sources Junior were
+  declared champions".
+- **Opções:** A) Junior Stars campeão declarado de 2018/19, sem vice, com a observação "campeonato interrompido; campeão
+  declarado" (como o Roaring Lions de 2021 na aia-1); B) como está, sem campeão.
+- **Prova:** Le Pélican, 03/12/2019, sobre a Sxm Unity Champions League: "Les équipes engagées Saint-Martin : Junior Stars
+  (Champion 2018/2019)",
+  http://www.lepelican-journal.com/saint-martin/sport/Sxm-Unity-Champions-League-une-nouvelle-competition-pour-promouvoir-le-foot-local-18087.html ;
+  Wikipédia en, lista de campeões (Junior Stars em 2018–19, com essa referência): https://en.wikipedia.org/wiki/Saint-Martin_Senior_League ;
+  RSSSF: https://www.rsssf.org/tablesf/frant2019.html e https://www.rsssf.org/tabless/stmartinchamp.html ("abandoned").
+- **Recomendação:** A. São duas fontes além da RSSSF (a imprensa local, meses depois, e a Wikipédia), e a própria RSSSF diz
+  que houve declaração. A aia-1 (2021) já tem um campeão declarado de temporada abandonada.
+- **Ids:** SMN1-001.
+
+#### D-226 (TCA1-D1) O Academy Eagles de 2021/22 em diante é o antigo AFC Academy (Jaguars) ou o júnior de 2018?
+- **Hoje:** de 2021/22 a 2025/26 o "Academy Eagles" está no cadastro do AFC Academy / Academy Jaguars (campeão de 2009/10 a 2019),
+  e leva os títulos de 2023/24 e 2025/26; o time júnior que estreou em 2018 como "Academy Eagles" e jogou com o Jaguars em 2018,
+  2019 e 2019/20 é o "Academy Eagles (2018)", que termina em 2019/20.
+- **Opções:** A) passar 2021/22 a 2025/26 para o "Academy Eagles (2018)" (os 2 títulos vão com ele); B) como está.
+- **Prova:** ogol: em 2018 e 2019 há dois clubes, "AFC Academy" (id 62325, o de 2010 a 2019) e "Academy Eagles" (id 224537, novo em
+  2018); de 2021/22 em diante só o 224537 joga (cache da coleta: data/cache/ogol-tca-1/120832.json, 141640.json, 181741.json;
+  https://www.ogol.com.br/edicao/liga-ilhas-turcas-e-caicos-2021-22/181741). Do outro lado, a lista da RSSSF soma os títulos
+  ("8 Academy Eagles (includes AFC Academy, Academy Jaguars)", https://www.rsssf.org/tablest/turkscaicoschamp.html) e a
+  Wikipédia en também ("AFC Academy (Academy Jaguars & Academy Eagles)", https://en.wikipedia.org/wiki/Provo_Premier_League).
+- **Recomendação:** B. A RSSSF e a Wikipédia contam um clube só (o mesmo projeto, a AFC Academy, com o 1º time trocando de
+  nome); o ogol só mostra que a base dele criou outro cadastro em 2018. Nos dois casos, o nome do ogol "Academy Eagles" sai de um
+  dos dois cadastros no clubes.csv, para o escudo não ir aos dois.
+- **Ids:** TCA1-001.
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

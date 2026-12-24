@@ -336,3 +336,26 @@ contra `5a2fdd07`).
 `achados.csv` em 23/12 (noite): 2706 achados, 1136 abertos (114 altos, 470 médios, 552 baixos), 1212 corrigidos,
 358 `nao-e-erro`. Abertos por dono: América do Sul 270, África 186, Brasil 172, CONCACAF 133, Oceania 116, Ásia 109,
 banco e painel 102, Europa 48.
+
+## 15. CONCACAF: 21 ligas novas e reconferência de 56be6d25 (24/12/2026)
+
+A coleta CONCACAF mandou o recado de 24/12 (1ª divisão completa: 41 ligas). Onze revisores (um grupo foi relançado e correu
+em dobro; as partes foram juntadas): cinco grupos fizeram a 1ª revisão das 21 ligas novas e quatro (CC6 a CC9) reconferiram
+os 133 ids de 56be6d25 contra o pacote da 1ª revisão e contra `56be6d25^`.
+
+- **Reconferência (CC6 a CC9):** 124 corrigidos, 7 abertos (5 dependem do agente 1), 2 `nao-e-erro`, nenhuma regressão de
+  dado. O intervalo de datas (decisão de 23/12) está certo: 2.228 jogos sem data nas 41 ligas, todos com intervalo na
+  página. Novos: RC5-153 a RC5-161 (RC5-157 médio e NO AR: 3º lugar do Suriname de 1971).
+- **1ªs revisões:** mtq-1 (14 achados, 3 altos), glp-1 (11, 1), cay-1 (14, 3), guf-1 (10, 1), nca-1 (15, 2; NO AR desde
+  16/12), blz-1 (15, 1), skn-1 (21, 3), ber-1 (31, 3), brb-1 (28, 6), grn-1 (26, 3), dma-1 (18, 1), aru-1 (6, 1),
+  smn-1 (5, 1), e sem alto bon-1, sxm-1, tca-1, vir-1, bah-1, vgb-1, aia-1, msr-1: 243 achados, 29 altos.
+- **O que se repete (código comum da coleta):** rebaixados não lidos em frase, em linha à parte, na linha de corte ou na
+  repescagem, e marcados a mais por outra divisão da mesma página; D-02 sem a tabela da fase final; tabelas de formato raro
+  não lidas; "drw" fora; artilheiro pela contagem; nome único (D-35) não conferido contra o banco; "bt/lt" que apaga a
+  nota do intervalo.
+- Decisões D-210 a D-226 respondidas em 24/12 (recomendação). Recados: seções "Agente CONCACAF (24/12)" e "Agente 1 (banco
+  e painel), sobre a revisão da CONCACAF de 24/12" de `recado-rc6-2026-12-15.md`. Roteiro: `revisao/RC6/brutos/brief-cc-24-12.md`.
+
+`achados.csv` em 24/12: 2958 achados, 1190 abertos (132 altos, 471 médios, 587 baixos), 1336 corrigidos, 432 `nao-e-erro`.
+Abertos por dono: América do Sul 270, África 186, CONCACAF 182, Brasil 172, Oceania 116, Ásia 109, banco e painel 107,
+Europa 48.

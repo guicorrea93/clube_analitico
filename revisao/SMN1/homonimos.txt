@@ -1,0 +1,14 @@
+smn-1: 22 clubes; país da liga SMN
+PAÍS DIFERENTE DA LIGA: Antillian Racing Club SXM | nomes_fonte: rsssf:Antillian Racing Club:1970
+NOME IGUAL: Antillian Racing Club (SXM) | banco: [] | pacotes: [('Antillian Racing Club', 'SXM', 'sxm-1')]
+IGUAL SEM O SUFIXO: Dynamo (Saint-Martin) (SMN) | banco: [] | pacotes: [('Dynamo', 'GLP', 'glp-1')]
+NOME IGUAL: Panam (SMN) | banco: [] | pacotes: [('Pan Am', 'ARU', 'aru-1')]
+PAÍS DIFERENTE DA LIGA: Shell (Sint Maarten) SXM | nomes_fonte: rsssf:Shell (Sint Maarten):1970
+NOME IGUAL: Shell (Sint Maarten) (SXM) | banco: [] | pacotes: [('Shell (Sint Maarten)', 'SXM', 'sxm-1')]
+IGUAL SEM O SUFIXO: Sporting Club (Saint-Martin) (SMN) | banco: [('Sporting Club', 'TRI')] | pacotes: [('Sporting Club', 'TRI', 'tri-1')]
+1ª PALAVRA (CONCACAF, outro país): Apollo Stars -> [('Apollo United', 'MWI')]
+1ª PALAVRA (CONCACAF, outro país): Dynamo (Saint-Martin) -> [('Dynamo', 'GLP'), ('Dynamo Brest', 'BLR'), ('Dynamo Douala', 'CMR'), ('Dynamo Dresden', 'GER'), ('Dynamo Kyiv', 'UKR'), ('Dynamo Makhachkala', 'RUS'), ('Dynamo Moscow', 'RUS'), ('Dynamo Odesa', 'UKR'), ('Dynamo Puerto', 'VEN'), ('Dynamo Rostov-on-Don', 'RUS')]
+1ª PALAVRA (CONCACAF, outro país): Jeunesse (Saint-Martin) -> [('Jeunesse Canach', 'LUX'), ("Jeunesse Club d'Abidjan", 'CIV'), ('Jeunesse Club de Bobo-Dioulasso', 'BFA'), ('Jeunesse Echternach', 'LUX'), ('Jeunesse Esch', 'LUX'), ('Jeunesse Evolution', 'GLP'), ('Jeunesse Wasserbillig', 'LUX'), ('Jeunesse de Boko', 'CGO'), ('Jeunesse de Trois-Rivières', 'GLP')]
+1ª PALAVRA (CONCACAF, outro país): Junior Stars -> [('Junior Club', 'MEX'), ('Junior de Managua', 'NCA'), ('Junior (Equador)', 'ECU'), ('Junior Professional', 'LBR'), ('Junior de Barranquilla', 'COL'), ('Junior de Barranquilla (reservas)', 'COL')]
+1ª PALAVRA (CONCACAF, outro país): Juventus de Saint-Martin -> [('Juventus (Santa Lúcia)', 'LCA'), ('Juventus de Managua', 'NCA'), ('Juventus des Cayes', 'HAI'), ('Juventus', 'ITA'), ('Juventus (Belize)', 'BLZ'), ('Juventus (Bonaire)', 'BOE'), ('Juventus (Guadalupe)', 'GLP'), ('Juventus (Ilhas Cayman)', 'CAY'), ('Juventus (Porto União)', 'BRA'), ('Juventus Audax', 'ITA')]
+1ª PALAVRA (CONCACAF, outro país): Tigers (Saint-Martin) -> [('Tigers FC', 'CAY'), ('Tigers FC (Guam)', 'GUM')]

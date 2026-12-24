@@ -1,0 +1,91 @@
+clubes no banco + outros pacotes: 32089
+
+## Ball Dogs
+
+## Ball Wizzards
+
+## Boca Juniors (Granada)
+  BASE IGUAL : [('Boca Juniors', 'ARG', 'arg-1'), ('Boca Juniors', 'ARG', 'arg-copa'), ('Boca Juniors', 'ARG', 'arg-copa-liga'), ('Boca Juniors', 'ARG', 'arg-supercopa'), ('Boca Juniors', 'ARG', 'arg-supercopa-internacional'), ('Boca Juniors', 'ARG', 'arg-trofeo-campeones'), ('Boca Juniors', 'ARG', 'banco'), ('Boca Juniors (Ilhas Cayman)', 'CAY', 'cay-1'), ('Boca Juniors (reservas)', 'ARG', 'arg-2'), ('Boca Juniors (reservas)', 'ARG', 'banco')]
+  1ª palavra : [('Boca Alumni', 'ARG', 'arg-1'), ('Boca Alumni', 'ARG', 'arg-2'), ('Boca Alumni', 'ARG', 'banco'), ('Boca FC (Bahamas)', 'BAH', 'bah-1'), ('Boca FC (Belize)', 'BLZ', 'blz-1'), ('Boca Gibraltar', 'GIB', 'gib-1'), ('Boca Juniors de Cali', 'COL', 'banco'), ('Boca Juniors de Cali', 'COL', 'col-1'), ('Boca Juniors de Cali', 'COL', 'col-copa'), ('Boca Juniors de Cali (refundado)', 'COL', 'banco')] ...
+
+## Carenage FC
+
+## Chantimelle FC
+
+## Eagles Super Strikers
+  1ª palavra : [('Eagles', 'VIN', 'banco'), ('Eagles', 'VIN', 'vin-1'), ('Eagles FC', 'TRI', 'banco'), ('Eagles FC', 'TRI', 'tri-1'), ('Eagles United', 'GUY', 'banco'), ('Eagles United', 'GUY', 'guy-1'), ('Eagles de Chitungwiza', 'ZIM', 'zim-1')] 
+
+## FC Camerhogne
+
+## Five Stars
+  1ª palavra : [('Five FC', 'MAD', 'mad-1'), ('Five Islands', 'ATG', 'atg-1'), ('Five Islands', 'ATG', 'banco')] 
+
+## Fontenoy United
+
+## GBSS
+
+## Gouyave FC
+
+## Green Street
+  1ª palavra : [('Green Archers United', 'PHI', 'phi-1'), ('Green Bay', 'ASA', 'asa-1'), ('Green Bay', 'ASA', 'asa-2'), ('Green Bay', 'ASA', 'asa-copa'), ('Green Bay', 'ASA', 'banco'), ('Green Bay-Titirangi', 'NZL', 'banco'), ('Green Bay-Titirangi', 'NZL', 'nzl-copa'), ('Green Berets', 'KEN', 'ken-1'), ('Green Buffaloes', 'ZAM', 'banco'), ('Green Buffaloes', 'ZAM', 'zam-1')] ...
+
+## Happy Hill SC
+  1ª palavra : [('Happy End Camenca', 'MDA', 'mda-1'), ('Happy Valley', 'HKG', 'hkg-1'), ('Happy Valley (Zimbábue)', 'ZIM', 'zim-1')] 
+
+## Hard Rock FC
+  CHAVE IGUAL: [('Hardrock FC', 'ZIM', 'zim-1')]
+
+## Honved
+  CHAVE IGUAL: [('Honvéd', 'HUN', 'banco'), ('Honvéd', 'HUN', 'hun-1')]
+
+## Hurricanes FC
+
+## Morne Jaloux
+
+## Mount Rich SC
+  1ª palavra : [('Mount Albert', 'NZL', 'banco'), ('Mount Albert', 'NZL', 'nzl-2'), ('Mount Albert', 'NZL', 'nzl-copa'), ('Mount Albert Grammar', 'NZL', 'banco'), ('Mount Albert Grammar', 'NZL', 'nzl-copa'), ('Mount Albert Grammar Old Boys', 'NZL', 'banco'), ('Mount Albert Grammar Old Boys', 'NZL', 'nzl-copa'), ('Mount Aureol', 'SLE', 'sle-1'), ('Mount Cameroon', 'CMR', 'banco'), ('Mount Cameroon', 'CMR', 'cmr-1')] ...
+
+## New Hampshire United
+
+## North Stars
+  1ª palavra : [('North Beach Parklands', 'NZL', 'banco'), ('North Beach Parklands', 'NZL', 'nzl-copa'), ('North Beach United', 'NZL', 'banco'), ('North Beach United', 'NZL', 'nzl-copa'), ('North Bougainville', 'PNG', 'banco'), ('North Bougainville', 'PNG', 'png-1'), ('North Canterbury United', 'NZL', 'banco'), ('North Canterbury United', 'NZL', 'nzl-copa'), ('North China', 'CHN', 'chn-1'), ('North District', 'HKG', 'hkg-1')] ...
+
+## Paradise FC
+  BASE IGUAL : [('Paradise', 'GUY', 'banco'), ('Paradise', 'GUY', 'guy-1'), ('Paradise (Barbados)', 'BRB', 'brb-1')]
+
+## Police (Granada)
+  BASE IGUAL : [('Police', 'VAN', 'banco'), ('Police', 'VAN', 'van-1'), ('Police (Antígua)', 'ATG', 'atg-1'), ('Police (Antígua)', 'ATG', 'banco'), ('Police (Hong Kong)', 'HKG', 'hkg-1'), ('Police (Ilhas Cayman)', 'CAY', 'cay-1'), ('Police (Montserrat)', 'MSR', 'msr-1'), ('Police (Santa Lúcia)', 'LCA', 'banco'), ('Police (Santa Lúcia)', 'LCA', 'lca-1'), ('Police FC', 'TRI', 'banco'), ('Police FC', 'TRI', 'tri-1'), ('Police FC (Ruanda)', 'RWA', 'rwa-1')]
+  1ª palavra : [('Police - Air', 'NZL', 'banco'), ('Police - Air', 'NZL', 'nzl-copa'), ("Police Nationale d'Haïti", 'HAI', 'banco'), ("Police Nationale d'Haïti", 'HAI', 'hai-1'), ('Police RC', 'BER', 'ber-1'), ('Police Tero', 'THA', 'banco'), ('Police Tero', 'THA', 'tha-1'), ('Police XI', 'BOT', 'banco'), ('Police XI', 'BOT', 'bot-1'), ('Police de Maseru', 'LES', 'les-1')] 
+
+## Queens Park Rangers
+  1ª palavra : [("Queen's Island", 'NIR', 'nir-1'), ("Queen's Park", 'SCO', 'banco'), ("Queen's Park", 'SCO', 'sco-1'), ("Queen's Park de Port of Spain", 'TRI', 'banco'), ("Queen's Park de Port of Spain", 'TRI', 'tri-1'), ("Queen's Royal College", 'TRI', 'banco'), ("Queen's Royal College", 'TRI', 'tri-1'), ('Queens Bohemians', 'USA', 'banco'), ('Queens Bohemians', 'USA', 'usa-1'), ('Queens Park (Invercargill)', 'NZL', 'banco')] ...
+
+## SAB Spartans
+
+## SAFL
+
+## Seven Seas Rock City
+  1ª palavra : [('Seven Stars', 'RSA', 'banco'), ('Seven Stars', 'RSA', 'rsa-1')] 
+
+## Shamrock (Granada)
+  BASE IGUAL : [('Shamrock', 'TRI', 'banco'), ('Shamrock', 'TRI', 'tri-1'), ('Shamrock (Christchurch)', 'NZL', 'banco'), ('Shamrock (Christchurch)', 'NZL', 'nzl-2'), ('Shamrock (Christchurch)', 'NZL', 'nzl-copa'), ('Shamrock (Dominica)', 'DMA', 'dma-1'), ("Shamrock (Hawke's Bay)", 'NZL', 'banco'), ("Shamrock (Hawke's Bay)", 'NZL', 'nzl-copa')]
+  1ª palavra : [('Shamrock 101', 'GIB', 'gib-1'), ('Shamrock Rovers', 'IRL', 'irl-1')] 
+
+## South Stars
+  1ª palavra : [('South Auckland Rangers', 'NZL', 'banco'), ('South Auckland Rangers', 'NZL', 'nzl-2'), ('South Auckland Rangers', 'NZL', 'nzl-copa'), ('South Avenue', 'SGP', 'sgp-1'), ('South Canterbury Thistle', 'NZL', 'banco'), ('South Canterbury Thistle', 'NZL', 'nzl-copa'), ('South Canterbury United', 'NZL', 'banco'), ('South Canterbury United', 'NZL', 'nzl-2'), ('South Canterbury United', 'NZL', 'nzl-copa'), ('South Castries', 'LCA', 'banco')] ...
+
+## Springs
+
+## St. David's United
+  BASE IGUAL : [("St. David's", 'BER', 'ber-1')]
+
+## St. John's Sports
+
+## Sunsetters
+
+## TAMCC
+
+## Uprising Roots
+  1ª palavra : [('Uprising', 'AIA', 'aia-1'), ('Uprising Youths', 'TRI', 'banco'), ('Uprising Youths', 'TRI', 'tri-1')] 
+
+## Willis Youths

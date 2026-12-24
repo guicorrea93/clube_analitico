@@ -1,0 +1,25 @@
+2010 Apertura (en_s2010_11.json, "Opening season"): pacote 56 jogos; matriz 0: 0 iguais, 0 diferentes; tabela 3 de 8 linhas iguais; códigos sem clube: []
+   TABELA Toledo Ambassadors: wiki (7, 3, 4, 21, 16) | pacote (7, 3, 4, 24, 16)
+   TABELA Griga United: wiki (6, 4, 4, 15, 13) | pacote (6, 4, 4, 18, 13)
+   TABELA San Felipe Barcelona: wiki (6, 3, 5, 19, 21) | pacote (6, 3, 5, 22, 21)
+   TABELA Belmopan Blaze: wiki (4, 2, 8, 15, 28) | pacote (4, 2, 8, 18, 28)
+   TABELA Verdes FC: wiki (3, 4, 7, 10, 17) | pacote (3, 4, 7, 13, 17)
+2013 Apertura (en_s2013_14.json, "Opening season"): pacote 42 jogos; matriz 0: 0 iguais, 0 diferentes; tabela 7 de 7 linhas iguais; códigos sem clube: []
+2014 Clausura (en_s2013_14.json, "Closing season"): pacote 42 jogos; matriz 0: 0 iguais, 0 diferentes; tabela 5 de 7 linhas iguais; códigos sem clube: []
+   TABELA Belmopan Bandits: wiki (4, 6, 2, 13, 7) | pacote (4, 6, 2, 13, 8)
+   TABELA FC Belize: wiki (3, 3, 6, 12, 22) | pacote (3, 3, 6, 13, 22)
+2016 Apertura (en_s2016_17.json, "Opening season"): pacote 72 jogos; matriz 72: 70 iguais, 2 diferentes; tabela 9 de 9 linhas iguais; códigos sem clube: []
+   JOGO 2016-10-09 Freedom Fighters x FC Belize: pacote (0, 2)  | wiki (1, 6)
+   JOGO 2016-12-04 FC Belize x Freedom Fighters: pacote (6, 1)  | wiki (2, 0)
+2017 Clausura (en_s2016_17.json, "Closing season"): pacote 56 jogos; matriz 56: 54 iguais, 2 diferentes; tabela 8 de 8 linhas iguais; códigos sem clube: []
+   JOGO 2017-02-08 Police United (Belize) x Belmopan Bandits: pacote (0, 0)  | wiki (1, 1)
+   JOGO 2017-03-18 Belmopan Bandits x Police United (Belize): pacote (1, 1)  | wiki (0, 0)
+2018 Apertura (en_s2018_19.json, "Opening Season"): pacote 56 jogos; matriz 56: 56 iguais, 0 diferentes; tabela 8 de 8 linhas iguais; códigos sem clube: []
+2019 Clausura (en_s2018_19.json, "Closing Season"): pacote 56 jogos; matriz 56: 56 iguais, 0 diferentes; tabela 8 de 8 linhas iguais; códigos sem clube: []
+2021 Apertura (en_s2021_22.json, "Opening season"): pacote 30 jogos; matriz 30: 30 iguais, 0 diferentes; tabela 6 de 6 linhas iguais; códigos sem clube: []
+2022 Clausura (en_s2021_22.json, "Closing season"): pacote 30 jogos; matriz 30: 30 iguais, 0 diferentes; tabela 6 de 6 linhas iguais; códigos sem clube: []
+2022 Apertura (en_s2022_23.json, "Opening season"): pacote 56 jogos; matriz 56: 56 iguais, 0 diferentes; tabela 8 de 8 linhas iguais; códigos sem clube: []
+2023 Clausura (en_s2022_23.json, "Closing season"): pacote 58 jogos; matriz 56: 56 iguais, 2 diferentes; tabela 8 de 8 linhas iguais; códigos sem clube: []
+   JOGO 2023-03-19 Port Layola x Verdes FC: pacote None abd | wiki (0, 2)
+   JOGO 2023-04-08 San Pedro Pirates x Verdes FC: pacote None n/p | wiki (0, 3)
+{'jogos': 414, 'iguais': 408, 'tab': 83, 'tab_ok': 76}

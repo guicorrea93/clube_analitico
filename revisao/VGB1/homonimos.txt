@@ -1,0 +1,11 @@
+vgb-1: 18 clubes; país da liga VGB
+IGUAL SEM O SUFIXO: Haitian Stars (Ilhas Virgens Britânicas) (VGB) | banco: [] | pacotes: [('Haitian Stars (Ilhas Virgens Americanas)', 'VIR', 'vir-1')]
+IGUAL SEM O SUFIXO: Islanders FC (VGB) | banco: [] | pacotes: [('Islanders FC (Guam)', 'GUM', 'gum-1')]
+IGUAL SEM O SUFIXO: Lion Heart (Ilhas Virgens Britânicas) (VGB) | banco: [('Lion Heart', 'ASA')] | pacotes: [('Lion Heart', 'ASA', 'asa-1'), ('Lion Heart', 'ASA', 'asa-copa')]
+1ª PALAVRA (CONCACAF, outro país): East End Eagles -> [('East Auckland', 'NZL'), ('East Bengal', 'IND'), ('East Central FC', 'DMA'), ('East China', 'CHN'), ('East China Sports Institute', 'CHN'), ('East Coast Bays', 'NZL'), ('East End Club', 'BAN'), ('East End Lions', 'SLE'), ('East End Tigers', 'SLE'), ('East End United', 'CAY')]
+1ª PALAVRA (CONCACAF, outro país): Haitian Stars (Ilhas Virgens Britânicas) -> [('Haitian Stars (Ilhas Virgens Americanas)', 'VIR'), ('Haitian Victory', 'VIR')]
+1ª PALAVRA (CONCACAF, outro país): Islanders FC -> [('Islanders FC (Guam)', 'GUM')]
+1ª PALAVRA (CONCACAF, outro país): Lion Heart (Ilhas Virgens Britânicas) -> [('Lion Hill Spliff', 'ATG'), ('Lion Blessé', 'CMR'), ('Lion City Sailors', 'SGP'), ('Lion Heart', 'ASA'), ('Lion Heart B', 'ASA'), ('Lion Squad', 'CAM'), ('Lion Yaoundé', 'CMR'), ('Lion of Judah', 'SAM'), ('Lion of Judah B', 'SAM')]
+1ª PALAVRA (CONCACAF, outro país): Panthers FC -> [('Panthers', 'CAY')]
+1ª PALAVRA (CONCACAF, outro país): Positive FC -> [('Positive Vibes', 'VIR'), ('Positive Vibes Victory', 'VIR')]
+1ª PALAVRA (CONCACAF, outro país): Rebels FC -> [('Rebels de Windhoek', 'NAM')]

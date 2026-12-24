@@ -1,0 +1,37 @@
+tca-1: 27 edições, 885 jogos (855 com placar), 45 clubes, 21 gols com autor, 0 artilheiros, 158 linhas de classificação
+resultado_especial: Counter({'': 827, 'awd': 28, 'n/p': 22, 'wo': 5, 'abd': 3})
+jogos sem data: 20 | com pênaltis: 2
+situações: Counter({'': 104, 'campeao': 27, 'vice': 27})
+países dos clubes: Counter({'TCA': 45})
+
+temporada | campeão | vice | jogos/placar | classif. | rebaixados | acesso | formato | artilheiro
+1999 | Tropic All Stars | Fleches Rapides | 12/12 | 4 | - | - | pontos corridos | -
+2000 | Masters | Beaches FC | 9/9 | 4 | - | - | jogos incompletos; pontos corridos | -
+2001 | SWA Sharks FC | Projetech | 52/47 | 10 | - | - | pontos corridos + mata-mata | -
+2002 | Beaches FC | Barefoot FC | 31/30 | 8 | - | - | 2 grupos + mata-mata | -
+2002/03 | Caribbean All Stars FC | RMC Master Hammer FC | 31/30 | 5 | - | - | pontos corridos | -
+2003/04 | PWC Athletic | Caribbean All Stars FC | 30/29 | 5 | - | - | pontos corridos | -
+2004/05 | PWC Athletic | Caribbean All Stars FC | 28/28 | 5 | - | - | pontos corridos | -
+2005/06 | Cost Right FC | Beaches FC | 25/25 | 6 | - | - | jogos incompletos; pontos corridos | -
+2006/07 | Beaches FC | Provo Haitian Stars FC | 29/29 | 6 | - | - | pontos corridos | -
+2007/08 | PWC Athletic | Beaches FC | 0/0 | 5 | - | - | sem jogos (só a tabela final) | -
+2008/09 | Digi FC | OHS Express | 30/30 | 5 | - | - | pontos corridos | -
+2009/10 | Academy Eagles | Provopool FC | 24/24 | 4 | - | - | pontos corridos | -
+2010/11 | Provopool FC | Academy Eagles | 24/24 | 4 | - | - | pontos corridos | -
+2012 | Cheshire Hall | SWA Sharks FC | 20/20 | 5 | - | - | pontos corridos | -
+2013 | Cheshire Hall | Rozo FC | 20/20 | 5 | - | - | pontos corridos | -
+2014 | Academy Eagles | Cheshire Hall | 43/42 | 7 | - | - | pontos corridos | -
+2014/15 | Academy Eagles | Beaches FC | 44/30 | 6 | - | - | pontos corridos | -
+2016 | Academy Eagles | Full Physic FC | 42/42 | 7 | - | - | pontos corridos | -
+2017 | Beaches FC | Academy Eagles | 41/41 | 7 | - | - | pontos corridos + mata-mata + pontos corridos + mata-mata | -
+2018 | Academy Eagles | Cheshire Hall | 30/30 | 6 | - | - | pontos corridos | -
+2019 | Academy Eagles | Beaches FC | 35/35 | 6 | - | - | pontos corridos + mata-mata | -
+2019/20 | SWA Sharks FC | Academy Eagles | 47/47 | 7 | - | - | pontos corridos | -
+2021/22 | SWA Sharks FC | Blue Hills FC | 61/60 | 6 | - | - | pontos corridos + mata-mata | -
+2022/23 | SWA Sharks FC | Academy Eagles | 45/39 | 5 | - | - | pontos corridos | -
+2023/24 | Academy Eagles | SWA Sharks FC | 32/32 | 5 | - | - | pontos corridos | -
+2024/25 | SWA Sharks FC | Academy Eagles | 43/43 | 7 | - | - | pontos corridos + mata-mata | -
+2025/26 | Academy Eagles | SWA Sharks FC | 57/57 | 8 | - | - | pontos corridos + mata-mata | -
+
+gols com autor: problemas 0 []
+autores com caractere suspeito: 0 []

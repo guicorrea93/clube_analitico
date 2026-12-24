@@ -1,0 +1,56 @@
+===== mex-1: {'simples': 26280, 'data na linha do jogo': 12}
+===== crc-1: {'simples': 6420, 'data na linha do jogo': 24, 'lista de meses': 6}
+    [lista de meses] 1997/98 1998-02-28 Pérez Zeledón x Herediano (rsssf:cos98:316): cab 'Round 6 [Feb 28, Mar 1]'
+    [lista de meses] 1997/98 1998-02-28 Municipal Puntarenas x Belén (rsssf:cos98:317): cab 'Round 6 [Feb 28, Mar 1]'
+    [lista de meses] 1997/98 1998-02-28 Santa Bárbara x Cartaginés (rsssf:cos98:318): cab 'Round 6 [Feb 28, Mar 1]'
+    [lista de meses] 1997/98 1998-02-28 Ramonense x Alajuelense (rsssf:cos98:319): cab 'Round 6 [Feb 28, Mar 1]'
+    [lista de meses] 1997/98 1998-02-28 Goicoechea x San Carlos (rsssf:cos98:320): cab 'Round 6 [Feb 28, Mar 1]'
+    [lista de meses] 1997/98 1998-02-28 Saprissa x Carmelita (rsssf:cos98:321): cab 'Round 6 [Feb 28, Mar 1]'
+===== hon-1: {'lista de meses': 10, 'data na linha do jogo': 70, 'simples': 5005}
+    [lista de meses] 1996/97 1996-08-31 Independiente de Honduras x Marathón (rsssf:hond97:50): cab 'Round 1 [Aug 31, Sep 1,5]'
+    [lista de meses] 1996/97 1996-08-31 Real Maya x Platense de Puerto Cortés (rsssf:hond97:51): cab 'Round 1 [Aug 31, Sep 1,5]'
+    [lista de meses] 1996/97 1996-08-31 Vida x Motagua (rsssf:hond97:52): cab 'Round 1 [Aug 31, Sep 1,5]'
+    [lista de meses] 1996/97 1996-08-31 Universidad x Olimpia de Tegucigalpa (rsssf:hond97:53): cab 'Round 1 [Aug 31, Sep 1,5]'
+    [lista de meses] 1996/97 1996-08-31 Victoria x Real España (rsssf:hond97:54): cab 'Round 1 [Aug 31, Sep 1,5]'
+    [lista de meses] 1999 1999-03-31 Real Maya x Marathón (rsssf:hond99:117): cab 'Round 13 [Mar 31, Apr 7]'
+    [lista de meses] 1999 1999-03-31 Victoria x Real España (rsssf:hond99:118): cab 'Round 13 [Mar 31, Apr 7]'
+    [lista de meses] 1999 1999-03-31 Vida x Universidad (rsssf:hond99:119): cab 'Round 13 [Mar 31, Apr 7]'
+    [lista de meses] 1999 1999-03-31 Olimpia de Tegucigalpa x Broncos (rsssf:hond99:120): cab 'Round 13 [Mar 31, Apr 7]'
+    [lista de meses] 1999 1999-03-31 Platense de Puerto Cortés x Motagua (rsssf:hond99:121): cab 'Round 13 [Mar 31, Apr 7]'
+===== gua-1: {'simples': 6453, 'data na linha do jogo': 7, 'lista de meses': 9}
+    [lista de meses] 1996/97 1996-11-30 Azucareros x Xelajú MC (rsssf:guat97:110): cab 'Round 11 [Nov 30,Dec 1]'
+    [lista de meses] 1996/97 1996-11-30 Municipal x Izabal JC (rsssf:guat97:111): cab 'Round 11 [Nov 30,Dec 1]'
+    [lista de meses] 1996/97 1996-11-30 Zacapa x Amatitlán (rsssf:guat97:112): cab 'Round 11 [Nov 30,Dec 1]'
+    [lista de meses] 1996/97 1996-11-30 Suchitepéquez x Aurora de Guatemala (rsssf:guat97:113): cab 'Round 11 [Nov 30,Dec 1]'
+    [lista de meses] 1996/97 1996-11-30 Tally Juca x Comunicaciones (rsssf:guat97:114): cab 'Round 11 [Nov 30,Dec 1]'
+    [lista de meses] 1996/97 1996-11-30 Sacachispas x Escuintla (rsssf:guat97:115): cab 'Round 11 [Nov 30,Dec 1]'
+    [lista de meses] 1997/98 1998-02-28 Suchitepéquez x Municipal (rsssf:guat98:225): cab 'Round 1 [Feb 28, Mar 2]'
+    [lista de meses] 1997/98 1998-02-28 Xelajú MC x Comunicaciones (rsssf:guat98:226): cab 'Round 1 [Feb 28, Mar 2]'
+    [lista de meses] 1997/98 1998-02-28 Aurora de Guatemala x Cobán Imperial (rsssf:guat98:227): cab 'Round 1 [Feb 28, Mar 2]'
+===== slv-1: {'simples': 5623, 'lista de meses': 9}
+    [lista de meses] 1997/98 1998-01-31 Alianza de El Salvador x Luis Ángel Firpo (rsssf:elsal98:107): cab 'Round 11 [Jan 31, Feb 1]'
+    [lista de meses] 1997/98 1998-01-31 ADET x Municipal Limeño (rsssf:elsal98:108): cab 'Round 11 [Jan 31, Feb 1]'
+    [lista de meses] 1997/98 1998-01-31 El Roble x Águila (rsssf:elsal98:109): cab 'Round 11 [Jan 31, Feb 1]'
+    [lista de meses] 1997/98 1998-01-31 Dragón x Atlético Marte (rsssf:elsal98:110): cab 'Round 11 [Jan 31, Feb 1]'
+    [lista de meses] 1997/98 1998-01-31 Sonsonate FC x FAS (rsssf:elsal98:111): cab 'Round 11 [Jan 31, Feb 1]'
+    [lista de meses] 1997/98 1998-02-28 Atlético Marte x Luis Ángel Firpo (rsssf:elsal98:147): cab '[Feb 28, Mar 1]'
+    [lista de meses] 1997/98 1998-02-28 Municipal Limeño x FAS (rsssf:elsal98:148): cab '[Feb 28, Mar 1]'
+    [lista de meses] 1997/98 1998-02-28 Alianza de El Salvador x ADET (rsssf:elsal98:149): cab '[Feb 28, Mar 1]'
+    [lista de meses] 1997/98 1998-02-28 Sonsonate FC x El Roble (rsssf:elsal98:150): cab '[Feb 28, Mar 1]'
+===== pan-1: {'simples': 3965, 'data na linha do jogo': 6}
+===== jam-1: {'simples': 5306, 'data na linha do jogo': 6, 'intervalo': 5}
+    [intervalo] 2001/02 2001-11-04 Portmore United x Harbour View (rsssf:jam02:64): cab 'Round 5 [Nov 4, ppd to Nov 13,14 due to hurricane Michelle]'
+    [intervalo] 2001/02 2001-11-04 Reno x Wadadah (rsssf:jam02:65): cab 'Round 5 [Nov 4, ppd to Nov 13,14 due to hurricane Michelle]'
+    [intervalo] 2001/02 2001-11-04 Arnett Gardens x Waterhouse (rsssf:jam02:66): cab 'Round 5 [Nov 4, ppd to Nov 13,14 due to hurricane Michelle]'
+    [intervalo] 2001/02 2001-11-04 Village United x Constant Spring (rsssf:jam02:67): cab 'Round 5 [Nov 4, ppd to Nov 13,14 due to hurricane Michelle]'
+    [intervalo] 2001/02 2001-11-04 Duhaney Park x Tivoli Gardens (rsssf:jam02:68): cab 'Round 5 [Nov 4, ppd to Nov 13,14 due to hurricane Michelle]'
+===== tri-1: {'simples': 2522, 'data na linha do jogo': 11, 'lista de meses': 4}
+    [lista de meses] 1999 1999-06-30 San Juan Jabloteh x Doc's Khelwalaas (rsssf:trin99:86): cab 'Round 10 [Jun 30, Jul 1]'
+    [lista de meses] 1999 1999-06-30 Joe Public x Police FC (rsssf:trin99:87): cab 'Round 10 [Jun 30, Jul 1]'
+    [lista de meses] 1999 1999-06-30 W Connection x Futgof (rsssf:trin99:88): cab 'Round 10 [Jun 30, Jul 1]'
+    [lista de meses] 1999 1999-06-30 Defence Force x Point Fortin Civic (rsssf:trin99:89): cab 'Round 10 [Jun 30, Jul 1]'
+===== hai-1: {'simples': 4178}
+===== sur-1: {'simples': 3892, 'data na linha do jogo': 11}
+===== cuw-1: {'simples': 2817, 'data na linha do jogo': 8}
+===== dom-1: {'simples': 1594}
+===== cub-1: {'simples': 3361, 'nada': 67, 'data na linha do jogo': 2}

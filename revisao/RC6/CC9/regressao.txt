@@ -1,0 +1,216 @@
+
+================ atg-1: a73b43a4 (1ª revisão = 56be6d25^) -> atual (56be6d25)
+  edicoes: 53 -> 53
+  partidas: 2328 -> 2433
+  classificacao_final: 308 -> 315
+  clubes: 48 -> 46
+  gols: 1360 -> 1367
+  artilheiros: 0 -> 7
+  fases: 28 -> 32
+  conferencia: 53 -> 53
+  1983: vice '' -> 'Empire'; clas 1 -> 2
+  1983/84: campeao 'Villa Lions' -> 'Aston Villa (Antígua)'
+  1984/85: terceiro '' -> 'Tryum'; clas 1 -> 2
+  1985/86: campeao 'Villa Lions' -> 'Aston Villa (Antígua)'; clas 1 -> 2; rebaix [] -> ['Tryum']
+  1997/98: clas 4 -> 6; vazias 18 -> 23; rebaix [] -> ['Hoppers', 'Swamp']
+  1998/99: gols 58 -> 60; clas 2 -> 4; rebaix [] -> ['Attackers', 'Glanvilles']
+  1999/00: jogos 67 -> 74; vazias 35 -> 58; rebaix [] -> ['Liberta Black Hawks']
+  2000/01: jogos 104 -> 109; vazias 41 -> 76
+  2001/02: jogos 90 -> 91; vazias 64 -> 74
+  2002/03: jogos 88 -> 90; vazias 3 -> 5; rebaix [] -> ['Aston Villa (Antígua)', 'Freemansville', 'Liberta Black Hawks', 'Lion Hill Spliff']
+  2010/11: rebaix ['Smitty', 'Villa Lions'] -> ['Aston Villa (Antígua)', 'Smitty']; gols_autor 241 -> 248
+  2011/12: jogos 0 -> 90; gols 0 -> 256; vazias 0 -> 90
+  2012/13: rebaix ['Celtics', 'Sea View Farm'] -> ['Sea View Farm', 'Smitty']
+  2022/23: rebaix ['Blue Jays', 'Five Islands'] -> ['Blue Jays', 'Five Islands', 'Liberta Black Hawks']
+  clubes sumidos: ['Celtics', 'Villa Lions']
+  clubes novos: []
+  clube mudou Aston Villa (Antígua): {'regiao': ('', "St. John's"), 'cidade': ('', "St. John's"), 'nomes_fonte': ('ogol:Aston Villa Lions:2018-2025|rsssf:Aston Villa:2018-2025', 'ogol:Aston Villa Lions:2018-2025|ogol:Villa Lions:2007-2010|rsssf:Aston Villa:1974-2025|rsssf:FC Villa Lions:1999|rsssf:Villa:1999-2004|rsssf:Villa Lions:1985-2010|rsssf:Villa Lions FC:1983-2002')}
+  clube mudou Atomic: {'nomes_fonte': ('wikipedia:Atomic:1961', 'rsssf:Atomic:1961')}
+  clube mudou Bassa: {'nomes_fonte': ('ogol:Bassa SC:2007-2014|rsssf:Bassa:1997-2014', 'ogol:Bassa SC:2007-2014|rsssf:Bassa:1997-2014|rsssf:Bassa FC:2001-2004')}
+  clube mudou Bullets: {'nomes_fonte': ('ogol:Pigotts Bullets:2011-2025|rsssf:Bullets:2000-2025', 'ogol:Pigotts Bullets:2011-2025|rsssf:Bullets:2000-2025|rsssf:Bullets FC:2001')}
+  clube mudou Empire: {'nomes_fonte': ('ogol:Empire FC:2007-2023|rsssf:Empire:1997-2023', 'ogol:Empire FC:2007-2023|rsssf:Empire:1969-2023|rsssf:Empire FC:2001-2004|rsssf:Instrade Empire:1974')}
+  clube mudou English Harbour: {'nomes_fonte': ('rsssf:English H:2000-2002|rsssf:English Harbour:1997-2004', 'rsssf:English H:2000-2002|rsssf:English Harbour:1994-2004|rsssf:English Harbour FC:1999-2004')}
+  clube mudou Five Islands: {'nomes_fonte': ('ogol:Five Islands:2014-2024|rsssf:Five Islands:2014-2024', 'ogol:Five Islands:2014-2024|rsssf:Club Caribbee Five Islands:1974|rsssf:Five Islands:1977-2024')}
+  clube mudou Freemansville: {'nomes_fonte': ('ogol:Freemansville FC:2007-2008|rsssf:Freemansville:2001-2008', 'ogol:Freemansville FC:2007-2008|rsssf:Freemansville:2001-2008|rsssf:Freemansville FC:2001-2002')}
+  clube mudou Hoppers: {'nomes_fonte': ('ogol:Hoppers FC:2007-2024|rsssf:Hoppers:1997-2024', 'ogol:Hoppers FC:2007-2024|rsssf:Hoppers:1997-2024|rsssf:Hoppers FC:2001-2004|rsssf:Seejay Hoppers:1974')}
+  clube mudou Jennings United: {'nomes_fonte': ('ogol:Jennings United FC:2025|rsssf:Jennings:1999-2001|rsssf:Jennings United:2008-2025', 'ogol:Jennings United FC:2025|rsssf:Jennings:1999-2001|rsssf:Jennings United:2008-2025|rsssf:Jennings United FC:1999-2001')}
+  clube mudou Liberta Black Hawks: {'nomes_fonte': ('ogol:Liberta SC:2007-2022|rsssf:Liberta:1997-2022', 'ogol:Liberta SC:2007-2022|rsssf:Liberta:1997-2022|rsssf:Liberta FC:1999')}
+  clube mudou Liberta FC: {'nomes_fonte': ('wikipedia:Liberta FC:1984-1986', 'rsssf:Liberta FC:1984-1986')}
+  clube mudou Lion Hill Spliff: {'nomes_fonte': ('rsssf:Lion Hill:1999-2002', 'rsssf:Lion Hill:1999-2002|rsssf:Lion Hill Spliff:1999-2002|rsssf:Lion Hill Spliff FC:1983-1993')}
+  clube mudou Old Road: {'nomes_fonte': ('ogol:Old Road:2008-2025|rsssf:Old Road:1997-2025', 'ogol:Old Road:2008-2025|rsssf:Old Road:1997-2025|rsssf:Old Road FC:1999-2003')}
+  clube mudou Pan Am Jets: {'nomes_fonte': ('wikipedia:Pan Am Jets:1962-1967', 'rsssf:Arsenal:1962|rsssf:Pan Am Jets:1967')}
+  clube mudou Parham FC: {'nomes_fonte': ('ogol:Parham FC:2007-2024|rsssf:Parham:1997-2024', 'ogol:Parham FC:2007-2024|rsssf:J and J Construction:1989|rsssf:Parham:1997-2024|rsssf:Parham FC:1999-2004')}
+  clube mudou Police (Antígua): {'nomes_fonte': ('rsssf:Police:2000-2003', 'rsssf:Police:2000-2003|rsssf:Police FC:2003')}
+  clube mudou Potters Tigers: {'nomes_fonte': ('ogol:Potters Tigers:2007-2025|rsssf:Potters:2007-2009|rsssf:Potters Tigers:2013-2025', 'ogol:Potters Tigers:2007-2025|rsssf:Potters:2007-2009|rsssf:Potters Tigers:2009-2025')}
+  clube mudou SAP: {'nomes_fonte': ('ogol:SAP FC:2007-2023|rsssf:SAP:2006-2023|rsssf:Sap:1997-2005', 'ogol:SAP FC:2007-2023|rsssf:SAP:1988-2023|rsssf:Sap:1997-2005|rsssf:Sap FC:2001-2004')}
+  clube mudou Smitty: {'nomes_fonte': ('ogol:Goldsmitty Celtic:2009-2012|rsssf:Goldsmitty:2009|rsssf:Smitty:2010', 'ogol:Goldsmitty Celtic:2009-2012|rsssf:Celtics:2012|rsssf:Goldsmitty:2009|rsssf:Smitty:2010')}
+  clube mudou Supa Stars: {'nomes_fonte': ('rsssf:National Supastars:1974|rsssf:Supa Stars:1974|wikipedia:Supa Stars:1975-1976', 'rsssf:National Supastars:1974|rsssf:Supa Stars:1975-1976')}
+  clube mudou Swamp: {'regiao': ('', 'Old Road'), 'cidade': ('', 'Old Road')}
+  clube mudou Tryum: {'nomes_fonte': ('ogol:Tryum:2016-2023|rsssf:Tryum:2016-2022', 'ogol:Tryum:2016-2023|rsssf:Tryum:1984-2022')}
+  clube mudou West Ham (Antígua): {'regiao': ('', 'Point'), 'cidade': ('', 'Point')}
+  datas perdidas por temporada: {'1997/98': 5, '1999/00': 15, '2000/01': 31, '2001/02': 9, '2002/03': 2}
+  datas perdidas SEM nota de intervalo: [(('2000/01', 'Lion Hill Spliff', 'Bullets', '', ''), '2000-11-17'), (('2000/01', 'Empire', 'Parham FC', '', ''), '2001-01-12'), (('2000/01', 'Bassa', 'English Harbour', '', ''), '2000-11-17'), (('2000/01', 'English Harbour', 'Lion Hill Spliff', '', ''), '2000-12-16'), (('2002/03', 'Freemansville', 'Lion Hill Spliff', '', ''), '2002-12-07'), (('2000/01', 'Jennings United', 'Bassa', '', ''), '2001-02-17'), (('2000/01', 'Police (Antígua)', 'Parham FC', '', ''), '2001-02-17'), (('2002/03', 'Liberta Black Hawks', 'English Harbour', '', ''), '2002-12-14'), (('2000/01', 'Bassa', 'Jennings United', '', ''), '2000-11-03'), (('2000/01', 'Empire', 'Lion Hill Spliff', '', ''), '2000-11-03'), (('2000/01', 'Parham FC', 'SAP', '', ''), '2000-11-17'), (('2000/01', 'SAP', 'Bullets', '', ''), '2000-11-03')]
+  datas ganhas por temporada: {}
+  datas trocadas por temporada: {'2014/15': 3}
+  jogos (temporada, mandante, visitante, placar) só no antigo: 1; só no atual: 106
+    - ('1998/99', 'Parham FC', 'Liberta Black Hawks', '', '') x 1
+    + ('1998/99', 'Parham FC', 'Liberta Black Hawks', '2', '0') x 1
+    + ('1999/00', 'Empire', 'English Harbour', '', '') x 1
+    + ('1999/00', 'Liberta Black Hawks', 'Jennings United', '', '') x 1
+    + ('1999/00', 'Liberta Black Hawks', 'Lion Hill Spliff', '', '') x 1
+    + ('1999/00', 'Lion Hill Spliff', 'English Harbour', '', '') x 1
+    + ('1999/00', 'Lion Hill Spliff', 'Liberta Black Hawks', '', '') x 1
+    + ('1999/00', 'Parham FC', 'Liberta Black Hawks', '', '') x 1
+    + ('1999/00', 'SAP', 'Liberta Black Hawks', '', '') x 1
+    + ('2000/01', 'Bullets', 'Parham FC', '', '') x 1
+    + ('2000/01', 'English Harbour', 'Police (Antígua)', '', '') x 1
+    + ('2000/01', 'Jennings United', 'Old Road', '', '') x 1
+    + ('2000/01', 'Old Road', 'Police (Antígua)', '', '') x 1
+    + ('2000/01', 'SAP', 'Aston Villa (Antígua)', '', '') x 1
+    + ('2001/02', 'Bullets', 'Hoppers', '', '') x 1
+    + ('2002/03', 'Bassa', 'Aston Villa (Antígua)', '', '') x 1
+    + ('2002/03', 'Freemansville', 'English Harbour', '', '') x 1
+
+### Varreduras no pacote atual (atg-1)
+  total de ocorrências: 0
+
+================ vin-1: b4f244c8 (1ª revisão = 56be6d25^) -> atual (56be6d25)
+  edicoes: 19 -> 18
+  partidas: 768 -> 839
+  classificacao_final: 153 -> 171
+  clubes: 34 -> 35
+  gols: 228 -> 229
+  artilheiros: 2 -> 0
+  fases: 18 -> 19
+  conferencia: 19 -> 18
+  2003/04: campeao 'Hope International' -> 'Samba'; vice 'System 3' -> 'Hope International'; jogos 16 -> 1; gols 44 -> 1; num_clubes '9' -> '2'; gols_autor 0 -> 1
+  2004/05: campeao 'Samba' -> 'Hope International'; vice '' -> 'System 3'; terceiro '' -> 'Prospect United'; jogos 1 -> 44; gols 1 -> 97; clas 1 -> 9; vazias 0 -> 28; num_clubes '2' -> '9'
+  2005/06: EDIÇÃO SUMIU (era {'campeao': 'Hope International', 'vice': 'System 3', 'terceiro': 'Prospect United', 'jogos': 36, 'gols': 72, 'clas': 9, 'vazias': 36, 'fora': 0, 'rebaix': [], 'num_clubes': '9', 'gols_autor': 0})
+  2009/10: vazias 0 -> 2
+  2010/11: clas 1 -> 4; num_clubes '11' -> '12'
+  2012: vice '' -> 'BESCO Pastures'; terceiro '' -> 'Layou FC'; clas 1 -> 3
+  2013/14: terceiro 'Camdonia Chelsea' -> 'System 3'; jogos 26 -> 27; gols 78 -> 91
+  2014/15: vice '' -> 'Camdonia Chelsea'; terceiro '' -> 'System 3'; jogos 0 -> 77; gols 0 -> 325; clas 1 -> 15; num_clubes '0' -> '16'
+  2016: rebaix ['Doves', 'Parkside Rollers'] -> ['Doves', 'Jugglers', 'Parkside Rollers', 'Prospect United']
+  2017: vazias 2 -> 7
+  2018/19: jogos 127 -> 128
+  clubes sumidos: []
+  clubes novos: ['Richmond Hill']
+  clube mudou Buccament Bay Warriors: {'nomes_fonte': ('rsssf:Buccament:2003|rsssf:Buccament Warriors:2007|rsssf:Metrocint General Buccament Warriors:2004', 'rsssf:Buccament:2004|rsssf:Buccament Warriors:2007')}
+  clube mudou Eagles: {'nomes_fonte': ('wikipedia:Eagles:1961', 'rsssf:Eagles:1961')}
+  clube mudou Hope International: {'nomes_fonte': ('ogol:Hope International FC:2014-2022|rsssf:Hope International:2003-2026|rsssf:Nemwil:1998|rsssf:Nemwil Hope International:2009', 'ogol:Hope International FC:2014-2022|rsssf:Hope International:2004-2026|rsssf:Nemwil:1998|rsssf:Nemwil Hope International:2009')}
+  clube mudou Hotspurs (São Vicente): {'nomes_fonte': ('rsssf:Hotspurs:2003-2007', 'rsssf:Hotspurs:2004-2007')}
+  clube mudou Prospect United: {'nomes_fonte': ('ogol:Prospect United FC:2014|rsssf:Prospect:2003|rsssf:Prospect United:2007-2016', 'ogol:Prospect United FC:2014|rsssf:Prospect:2004|rsssf:Prospect United:2007-2016')}
+  clube mudou Rose Place: {'nomes_fonte': ('rsssf:Rose Place:2003', 'rsssf:Rose Place:2004')}
+  clube mudou SVG Under-20: {'nomes_fonte': ('rsssf:National U-20:2010|rsssf:Under-20:2003', 'rsssf:National U-20:2010|rsssf:Under-20:2004')}
+  clube mudou Samba: {'nomes_fonte': ('rsssf:Samba:2003-2007|rsssf:Universal Mufflers Samba FC:2004', 'rsssf:Samba:2004-2007')}
+  clube mudou Stingers: {'nomes_fonte': ('rsssf:JG & Sons Stingers FC:2009|rsssf:JG Stingers:2007-2010|rsssf:JG Stingers FC:2009|rsssf:Stingers:2003-2010', 'rsssf:JG & Sons Stingers FC:2009|rsssf:JG Stingers:2007-2010|rsssf:JG Stingers FC:2009|rsssf:Stingers:2004-2010')}
+  clube mudou System 3: {'nomes_fonte': ('ogol:System 3:2014-2019|rsssf:St Vincent Motors S.3:2003|rsssf:System Three:2007-2026', 'ogol:System 3:2014-2019|rsssf:St Vincent Motors S.3:2004|rsssf:System Three:2007-2026')}
+  datas perdidas por temporada: {'2009/10': 2, '2017': 5}
+  datas perdidas SEM nota de intervalo: []
+  datas ganhas por temporada: {}
+  datas trocadas por temporada: {}
+  jogos (temporada, mandante, visitante, placar) só no antigo: 53; só no atual: 124
+    - ('2003/04', 'System 3', 'Buccament Bay Warriors', '2', '1') x 1
+    - ('2003/04', 'System 3', 'Buccament Bay Warriors', '3', '1') x 1
+    - ('2003/04', 'System 3', 'Hope International', '0', '3') x 1
+    - ('2003/04', 'System 3', 'Hope International', '1', '4') x 1
+    - ('2003/04', 'System 3', 'Hotspurs (São Vicente)', '3', '1') x 1
+    - ('2003/04', 'System 3', 'Hotspurs (São Vicente)', '5', '0') x 1
+    - ('2003/04', 'System 3', 'Prospect United', '0', '2') x 1
+    - ('2003/04', 'System 3', 'Prospect United', '2', '1') x 1
+    - ('2003/04', 'System 3', 'Rose Place', '1', '0') x 1
+    - ('2003/04', 'System 3', 'Rose Place', '3', '0') x 1
+    - ('2003/04', 'System 3', 'SVG Under-20', '1', '1') x 1
+    - ('2003/04', 'System 3', 'SVG Under-20', '2', '1') x 1
+    - ('2003/04', 'System 3', 'Samba', '0', '0') x 1
+    - ('2003/04', 'System 3', 'Samba', '1', '0') x 1
+    - ('2003/04', 'System 3', 'Stingers', '1', '2') x 1
+    - ('2003/04', 'System 3', 'Stingers', '2', '0') x 1
+    - ('2005/06', 'Buccament Bay Warriors', 'Hotspurs (São Vicente)', '2', '0') x 1
+    - ('2005/06', 'Buccament Bay Warriors', 'Rose Place', '3', '3') x 1
+    - ('2005/06', 'Hope International', 'Buccament Bay Warriors', '0', '0') x 1
+    - ('2005/06', 'Hope International', 'Hotspurs (São Vicente)', '4', '0') x 1
+    - ('2005/06', 'Hope International', 'Prospect United', '0', '0') x 1
+    - ('2005/06', 'Hope International', 'Rose Place', '', '') x 1
+    - ('2005/06', 'Hope International', 'SVG Under-20', '1', '0') x 1
+    - ('2005/06', 'Hope International', 'Samba', '3', '1') x 1
+    - ('2005/06', 'Hope International', 'Stingers', '4', '1') x 1
+    - ('2005/06', 'Hope International', 'System 3', '3', '0') x 1
+    - ('2005/06', 'Hotspurs (São Vicente)', 'Rose Place', '', '') x 1
+    - ('2005/06', 'Prospect United', 'Buccament Bay Warriors', '2', '1') x 1
+    - ('2005/06', 'Prospect United', 'Hotspurs (São Vicente)', '1', '1') x 1
+    - ('2005/06', 'Prospect United', 'Rose Place', '', '') x 1
+    - ('2005/06', 'Prospect United', 'SVG Under-20', '1', '1') x 1
+    - ('2005/06', 'Prospect United', 'System 3', '2', '0') x 1
+    - ('2005/06', 'SVG Under-20', 'Buccament Bay Warriors', '3', '1') x 1
+    - ('2005/06', 'SVG Under-20', 'Hotspurs (São Vicente)', '2', '1') x 1
+    - ('2005/06', 'SVG Under-20', 'Rose Place', '', '') x 1
+    - ('2005/06', 'Samba', 'Buccament Bay Warriors', '1', '0') x 1
+    - ('2005/06', 'Samba', 'Hotspurs (São Vicente)', '1', '0') x 1
+    - ('2005/06', 'Samba', 'Prospect United', '0', '0') x 1
+    - ('2005/06', 'Samba', 'Rose Place', '', '') x 1
+    - ('2005/06', 'Samba', 'SVG Under-20', '2', '1') x 1
+    - ('2005/06', 'Samba', 'Stingers', '4', '0') x 1
+    - ('2005/06', 'Samba', 'System 3', '0', '1') x 1
+    - ('2005/06', 'Stingers', 'Buccament Bay Warriors', '1', '0') x 1
+    - ('2005/06', 'Stingers', 'Hotspurs (São Vicente)', '', '') x 1
+    - ('2005/06', 'Stingers', 'Prospect United', '2', '2') x 1
+    - ('2005/06', 'Stingers', 'Rose Place', '3', '0') x 1
+    - ('2005/06', 'Stingers', 'SVG Under-20', '0', '0') x 1
+    - ('2005/06', 'Stingers', 'System 3', '2', '1') x 1
+    - ('2005/06', 'System 3', 'Buccament Bay Warriors', '3', '1') x 1
+    - ('2005/06', 'System 3', 'Hotspurs (São Vicente)', '5', '0') x 1
+    - ('2005/06', 'System 3', 'Rose Place', '1', '0') x 1
+    - ('2005/06', 'System 3', 'SVG Under-20', '', '') x 1
+    - ('2013/14', 'Jebelle', 'Avenues United', '', '') x 1
+    + ('2003/04', 'Samba', 'Hope International', '1', '0') x 1
+    + ('2004/05', 'Buccament Bay Warriors', 'Hotspurs (São Vicente)', '2', '0') x 1
+    + ('2004/05', 'Buccament Bay Warriors', 'Rose Place', '3', '3') x 1
+    + ('2004/05', 'Hope International', 'Buccament Bay Warriors', '0', '0') x 1
+    + ('2004/05', 'Hope International', 'Hotspurs (São Vicente)', '4', '0') x 1
+    + ('2004/05', 'Hope International', 'Prospect United', '0', '0') x 1
+    + ('2004/05', 'Hope International', 'Rose Place', '', '') x 1
+    + ('2004/05', 'Hope International', 'SVG Under-20', '1', '0') x 1
+    + ('2004/05', 'Hope International', 'Samba', '3', '1') x 1
+    + ('2004/05', 'Hope International', 'Stingers', '4', '1') x 1
+    + ('2004/05', 'Hope International', 'System 3', '3', '0') x 1
+    + ('2004/05', 'Hotspurs (São Vicente)', 'Rose Place', '', '') x 1
+    + ('2004/05', 'Prospect United', 'Buccament Bay Warriors', '2', '1') x 1
+    + ('2004/05', 'Prospect United', 'Hotspurs (São Vicente)', '1', '1') x 1
+    + ('2004/05', 'Prospect United', 'Rose Place', '', '') x 1
+    + ('2004/05', 'Prospect United', 'SVG Under-20', '1', '1') x 1
+    + ('2004/05', 'Prospect United', 'System 3', '2', '0') x 1
+    + ('2004/05', 'SVG Under-20', 'Buccament Bay Warriors', '3', '1') x 1
+    + ('2004/05', 'SVG Under-20', 'Hotspurs (São Vicente)', '2', '1') x 1
+    + ('2004/05', 'SVG Under-20', 'Rose Place', '', '') x 1
+    + ('2004/05', 'Samba', 'Hotspurs (São Vicente)', '1', '0') x 1
+    + ('2004/05', 'Samba', 'Prospect United', '0', '0') x 1
+    + ('2004/05', 'Samba', 'Rose Place', '', '') x 1
+    + ('2004/05', 'Samba', 'SVG Under-20', '2', '1') x 1
+    + ('2004/05', 'Samba', 'Stingers', '4', '0') x 1
+    + ('2004/05', 'Samba', 'System 3', '0', '1') x 1
+    + ('2004/05', 'Stingers', 'Buccament Bay Warriors', '1', '0') x 1
+    + ('2004/05', 'Stingers', 'Hotspurs (São Vicente)', '', '') x 1
+    + ('2004/05', 'Stingers', 'Prospect United', '2', '2') x 1
+    + ('2004/05', 'Stingers', 'Rose Place', '3', '0') x 1
+    + ('2004/05', 'Stingers', 'SVG Under-20', '0', '0') x 1
+    + ('2004/05', 'Stingers', 'System 3', '2', '1') x 1
+    + ('2004/05', 'System 3', 'Buccament Bay Warriors', '2', '1') x 1
+    + ('2004/05', 'System 3', 'Buccament Bay Warriors', '3', '1') x 1
+    + ('2004/05', 'System 3', 'Hope International', '1', '4') x 1
+    + ('2004/05', 'System 3', 'Hotspurs (São Vicente)', '3', '1') x 1
+    + ('2004/05', 'System 3', 'Hotspurs (São Vicente)', '5', '0') x 1
+    + ('2004/05', 'System 3', 'Prospect United', '2', '1') x 1
+    + ('2004/05', 'System 3', 'Rose Place', '1', '0') x 1
+    + ('2004/05', 'System 3', 'Rose Place', '3', '0') x 1
+    + ('2004/05', 'System 3', 'SVG Under-20', '1', '1') x 1
+    + ('2004/05', 'System 3', 'SVG Under-20', '2', '1') x 1
+    + ('2004/05', 'System 3', 'Samba', '0', '0') x 1
+    + ('2004/05', 'System 3', 'Stingers', '2', '0') x 1
+    + ('2013/14', 'Camdonia Chelsea', 'Layou FC', '8', '2') x 1
+    + ('2013/14', 'Jebelle', 'Avenues United', '0', '3') x 1
+    + ('2018/19', 'Camdonia Chelsea', 'Bequia United', '', '') x 1
+
+### Varreduras no pacote atual (vin-1)
+  total de ocorrências: 0

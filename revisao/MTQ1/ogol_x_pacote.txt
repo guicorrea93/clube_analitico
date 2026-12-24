@@ -1,0 +1,593 @@
+{'sem par no pacote': 563, 'casados': 1106, 'placar igual': 1095, 'placar diferente': 11, 'nome do ogol sem mapa': 1, 'mando trocado': 8, 'casado com jogo sem data': 24}
+sem par por temporada: {'2011/12': 7, '2012/13': 1, '2014/15': 1, '2017/18': 7, '2021/22': 185, '2022/23': 2, '2023/24': 1, '2024/25': 182, '2025/26': 177}
+casados 2011/12 {'casados': 175, 'placar igual': 171, 'placar diferente': 4} datas (ogol - pacote, dias): {-2: 6, -1: 5, 0: 115, 1: 32, 2: 1}
+casados 2012/13 {'casados': 181, 'placar igual': 180, 'placar diferente': 1} datas (ogol - pacote, dias): {-1: 1, 0: 92, 1: 76, 2: 4}
+casados 2013/14 {'casados': 182, 'placar igual': 181, 'placar diferente': 1} datas (ogol - pacote, dias): {-1: 1, 0: 135, 1: 46}
+casados 2014/15 {'casados': 149, 'placar igual': 148, 'placar diferente': 1} datas (ogol - pacote, dias): {-3: 1, -1: 1, 0: 107, 1: 37, 3: 3}
+casados 2017/18 {'casados': 43, 'placar igual': 43} datas (ogol - pacote, dias): {-10: 1, -7: 1, 0: 20, 1: 20, 3: 1}
+casados 2021/22 {'casados': 5, 'placar igual': 5} datas (ogol - pacote, dias): {0: 1, 1: 4}
+casados 2022/23 {'casados': 190, 'placar igual': 190} datas (ogol - pacote, dias): {0: 190}
+casados 2023/24 {'casados': 181, 'placar igual': 177, 'placar diferente': 4} datas (ogol - pacote, dias): {0: 96, 1: 85}
+placar | 2023/24 | 2023-09-23 | r2 | Club Péléen | RC Saint-Joseph | pacote 3-0 | ogol 3-3 | awd | decidido fora de campo; awarded 3-0 | https://www.ogol.com.br/jogo/2023-09-23-club-peleen-st-joseph/10302780
+placar | 2023/24 | 2023-11-04 | r7 | RC Saint-Joseph | Golden Star (Martinica) | pacote 0-3 | ogol 1-1 | awd | decidido fora de campo; awarded 0-3 | https://www.ogol.com.br/jogo/2023-11-04-st-joseph-golden-star/10302814
+placar | 2023/24 | 2024-02-24 | r16 | Samaritaine | Golden Lion | pacote 3-0 | ogol 0-0 | awd | decidido fora de campo; awarded 3-0 | https://www.ogol.com.br/jogo/2024-02-24-as-samaritaine-golden-lion/10302881
+placar | 2023/24 | 2024-04-13 | r21 | US Riveraine | Club Péléen | pacote 1-0 | ogol 6-1 |  |  | https://www.ogol.com.br/jogo/2024-04-13-us-riveraine-club-peleen/10302917
+sem nome | 2021/22 | Entente Lucéenne | AC Vert-Pré
+mando | 2021/22 | 2022-06-24 | r | Club Franciscain | Golden Lion | 1-3 | https://www.ogol.com.br/jogo/2022-06-25-golden-lion-club-franciscain/8744418
+placar | 2014/15 | 2015-04-24 | r22 | Aiglon du Lamentin | Samaritaine | pacote 4-2 | ogol 4-1 |  |  | https://www.ogol.com.br/jogo/2015-04-25-aiglon-as-samaritaine/4447750
+mando | 2013/14 | 2013-09-28 | r2 | US Marinoise | Golden Lion | 0-3 | https://www.ogol.com.br/jogo/2013-09-28-golden-lion-us-marinoise/3287557
+placar | 2013/14 | 2013-11-30 | r9 | US Marinoise | Essor-Préchotain | pacote 4-2 | ogol 4-0 |  |  | https://www.ogol.com.br/jogo/2013-11-30-us-marinoise-essor-prechotain/3287603
+mando | 2013/14 | 2013-12-04 | r4 | RC Rivière-Pilote | US Robert | 2-1 | https://www.ogol.com.br/jogo/2013-12-04-us-robert-riviere-pilote/3287608
+mando | 2013/14 | 2014-03-01 | r15 | Golden Lion | US Marinoise | 1-0 | https://www.ogol.com.br/jogo/2014-03-01-us-marinoise-golden-lion/3287649
+mando | 2012/13 | 2012-11-04 | r3 | RC Rivière-Pilote | Good Luck | 1-1 | https://www.ogol.com.br/jogo/2012-11-04-good-luck-riviere-pilote/2513148
+mando | 2012/13 | 2013-01-05 | r8 | Golden Star (Martinica) | Aiglon du Lamentin | 1-2 | https://www.ogol.com.br/jogo/2013-01-05-aiglon-golden-star/2513278
+placar | 2012/13 | 2013-02-09 | r12 | Aiglon du Lamentin | Good Luck | pacote 3-0 | ogol 3-1 |  |  | https://www.ogol.com.br/jogo/2013-02-09-aiglon-good-luck/2513209
+mando | 2012/13 | 2013-03-21 | r16 | Good Luck | RC Rivière-Pilote | 0-0 | https://www.ogol.com.br/jogo/2013-03-22-riviere-pilote-good-luck/2513237
+placar | 2011/12 | 2011-08-27 | r1 | Club Colonial | Essor-Préchotain | pacote 3-2 | ogol 4-2 |  |  | https://www.ogol.com.br/jogo/2011-08-27-club-colonial-essor-prechotain/2025023
+placar | 2011/12 | 2011-09-11 | r3 | Essor-Préchotain | Etoile de Basse-Pointe | pacote 1-2 | ogol 1-0 |  |  | https://www.ogol.com.br/jogo/2011-09-10-essor-prechotain-as-etoile/2025035
+mando | 2011/12 | 2011-10-22 | r7 | RC Rivière-Pilote | Golden Lion | 1-0 | https://www.ogol.com.br/jogo/2011-10-23-golden-lion-riviere-pilote/2025066
+placar | 2011/12 | s/d | r22 | Golden Star (Martinica) | Essor-Préchotain | pacote 1-1 | ogol 1-0 |  |  | https://www.ogol.com.br/jogo/2012-04-14-golden-star-essor-prechotain/2025169
+placar | 2011/12 | 2012-05-06 | r24 | US Diamantinoise | Essor-Préchotain | pacote 2-0 | ogol 3-0 |  |  | https://www.ogol.com.br/jogo/2012-05-06-us-diamantinoise-essor-prechotain/2025185
+sem par | 2025/26 | 2025-09-13 | CO Trénelle | Inter de Sainte-Anne | 3 | 0 | https://www.ogol.com.br/jogo/2025-09-13-trenelle-inter-de-sainte-anne/11511071
+sem par | 2025/26 | 2025-09-13 | Club Colonial | Golden Star (Martinica) | 1 | 0 | https://www.ogol.com.br/jogo/2025-09-13-club-colonial-golden-star/11511072
+sem par | 2025/26 | 2025-09-13 | AS Morne-des-Esses | Club Franciscain | 1 | 2 | https://www.ogol.com.br/jogo/2025-09-13-morne-esses-club-franciscain/11511073
+sem par | 2025/26 | 2025-09-13 | Espoir de Sainte-Luce | Emulation | 0 | 3 | https://www.ogol.com.br/jogo/2025-09-13-espoir-sainte-luce-emulation/11511074
+sem par | 2025/26 | 2025-09-13 | Aiglon du Lamentin | Samaritaine | 0 | 4 | https://www.ogol.com.br/jogo/2025-09-13-aiglon-as-samaritaine/11511075
+sem par | 2025/26 | 2025-09-13 | Club Péléen | US Robert | 2 | 0 | https://www.ogol.com.br/jogo/2025-09-13-club-peleen-us-robert/11511070
+sem par | 2025/26 | 2025-09-13 | RC Saint-Joseph | Golden Lion | 2 | 0 | https://www.ogol.com.br/jogo/2025-09-13-st-joseph-golden-lion/11511076
+sem par | 2025/26 | 2025-09-20 | Club Franciscain | Golden Star (Martinica) | 2 | 0 | https://www.ogol.com.br/jogo/2025-09-20-club-franciscain-golden-star/11511078
+sem par | 2025/26 | 2025-09-20 | CO Trénelle | Club Colonial | 2 | 2 | https://www.ogol.com.br/jogo/2025-09-20-trenelle-club-colonial/11511079
+sem par | 2025/26 | 2025-09-20 | Emulation | AS Morne-des-Esses | 1 | 2 | https://www.ogol.com.br/jogo/2025-09-20-emulation-morne-esses/11511080
+sem par | 2025/26 | 2025-09-20 | Golden Lion | Espoir de Sainte-Luce | 2 | 1 | https://www.ogol.com.br/jogo/2025-09-20-golden-lion-espoir-sainte-luce/11511083
+sem par | 2025/26 | 2025-09-20 | US Robert | RC Saint-Joseph | 0 | 4 | https://www.ogol.com.br/jogo/2025-09-20-us-robert-st-joseph/11511077
+sem par | 2025/26 | 2025-09-20 | Inter de Sainte-Anne | Aiglon du Lamentin | 4 | 0 | https://www.ogol.com.br/jogo/2025-09-20-inter-de-sainte-anne-aiglon/11511081
+sem par | 2025/26 | 2025-09-21 | Samaritaine | Club Péléen | 3 | 1 | https://www.ogol.com.br/jogo/2025-09-21-as-samaritaine-club-peleen/11511082
+sem par | 2025/26 | 2025-09-27 | Espoir de Sainte-Luce | US Robert | 1 | 2 | https://www.ogol.com.br/jogo/2025-09-27-espoir-sainte-luce-us-robert/11511087
+sem par | 2025/26 | 2025-09-27 | Aiglon du Lamentin | CO Trénelle | 2 | 2 | https://www.ogol.com.br/jogo/2025-09-27-aiglon-trenelle/11511088
+sem par | 2025/26 | 2025-09-27 | Club Colonial | Club Franciscain | 1 | 0 | https://www.ogol.com.br/jogo/2025-09-27-club-colonial-club-franciscain/11511090
+sem par | 2025/26 | 2025-09-28 | AS Morne-des-Esses | Golden Lion | 0 | 1 | https://www.ogol.com.br/jogo/2025-09-28-morne-esses-golden-lion/11511084
+sem par | 2025/26 | 2025-09-28 | Club Péléen | Inter de Sainte-Anne | 3 | 1 | https://www.ogol.com.br/jogo/2025-09-28-club-peleen-inter-de-sainte-anne/11511085
+sem par | 2025/26 | 2025-09-28 | Golden Star (Martinica) | Emulation | 2 | 0 | https://www.ogol.com.br/jogo/2025-09-28-golden-star-emulation/11511089
+sem par | 2025/26 | 2025-10-11 | Samaritaine | Espoir de Sainte-Luce | 6 | 2 | https://www.ogol.com.br/jogo/2025-10-11-as-samaritaine-espoir-sainte-luce/11511091
+sem par | 2025/26 | 2025-10-11 | Aiglon du Lamentin | Club Colonial | 1 | 2 | https://www.ogol.com.br/jogo/2025-10-11-aiglon-club-colonial/11511094
+sem par | 2025/26 | 2025-10-11 | Emulation | Club Franciscain | 1 | 3 | https://www.ogol.com.br/jogo/2025-10-11-emulation-club-franciscain/11511096
+sem par | 2025/26 | 2025-10-11 | Inter de Sainte-Anne | RC Saint-Joseph | 0 | 2 | https://www.ogol.com.br/jogo/2025-10-11-inter-de-sainte-anne-st-joseph/11511097
+sem par | 2025/26 | 2025-10-12 | CO Trénelle | Club Péléen | 2 | 3 | https://www.ogol.com.br/jogo/2025-10-12-trenelle-club-peleen/11511093
+sem par | 2025/26 | 2025-10-18 | RC Saint-Joseph | CO Trénelle | 5 | 2 | https://www.ogol.com.br/jogo/2025-10-18-st-joseph-trenelle/11511098
+sem par | 2025/26 | 2025-10-18 | Club Colonial | Emulation | 3 | 1 | https://www.ogol.com.br/jogo/2025-10-18-club-colonial-emulation/11511100
+sem par | 2025/26 | 2025-10-19 | Golden Star (Martinica) | US Robert | 2 | 2 | https://www.ogol.com.br/jogo/2025-10-19-golden-star-us-robert/11511101
+sem par | 2025/26 | 2025-10-19 | Espoir de Sainte-Luce | Inter de Sainte-Anne | 4 | 1 | https://www.ogol.com.br/jogo/2025-10-19-espoir-sainte-luce-inter-de-sainte-anne/11511102
+sem par | 2025/26 | 2025-10-19 | Club Franciscain | Golden Lion | 2 | 0 | https://www.ogol.com.br/jogo/2025-10-19-club-franciscain-golden-lion/11511099
+sem par | 2025/26 | 2025-10-25 | Club Péléen | Club Colonial | 0 | 1 | https://www.ogol.com.br/jogo/2025-10-25-club-peleen-club-colonial/11511103
+sem par | 2025/26 | 2025-10-25 | CO Trénelle | Espoir de Sainte-Luce | 1 | 1 | https://www.ogol.com.br/jogo/2025-10-25-trenelle-espoir-sainte-luce/11511104
+sem par | 2025/26 | 2025-10-25 | Samaritaine | Golden Star (Martinica) | 5 | 0 | https://www.ogol.com.br/jogo/2025-10-25-as-samaritaine-golden-star/11511105
+sem par | 2025/26 | 2025-10-25 | Aiglon du Lamentin | RC Saint-Joseph | 3 | 8 | https://www.ogol.com.br/jogo/2025-10-25-aiglon-st-joseph/11511107
+sem par | 2025/26 | 2025-10-25 | Emulation | Golden Lion | 0 | 2 | https://www.ogol.com.br/jogo/2025-10-25-emulation-golden-lion/11511190
+sem par | 2025/26 | 2025-10-25 | US Robert | Club Franciscain | 1 | 2 | https://www.ogol.com.br/jogo/2025-10-25-us-robert-club-franciscain/11511108
+sem par | 2025/26 | 2025-11-01 | US Robert | AS Morne-des-Esses | 0 | 1 | https://www.ogol.com.br/jogo/2025-11-01-us-robert-morne-esses/11511092
+sem par | 2025/26 | 2025-11-08 | Club Colonial | Golden Lion | 0 | 3 | https://www.ogol.com.br/jogo/2025-11-08-club-colonial-golden-lion/11511109
+sem par | 2025/26 | 2025-11-08 | Espoir de Sainte-Luce | Aiglon du Lamentin | 1 | 0 | https://www.ogol.com.br/jogo/2025-11-08-espoir-sainte-luce-aiglon/11511110
+sem par | 2025/26 | 2025-11-08 | AS Morne-des-Esses | CO Trénelle | 3 | 4 | https://www.ogol.com.br/jogo/2025-11-08-morne-esses-trenelle/11511112
+sem par | 2025/26 | 2025-11-08 | Emulation | US Robert | 1 | 1 | https://www.ogol.com.br/jogo/2025-11-08-emulation-us-robert/11511113
+sem par | 2025/26 | 2025-11-08 | Club Franciscain | Samaritaine | 0 | 0 | https://www.ogol.com.br/jogo/2025-11-08-club-franciscain-as-samaritaine/11511111
+sem par | 2025/26 | 2025-11-08 | Golden Star (Martinica) | Inter de Sainte-Anne | 0 | 1 | https://www.ogol.com.br/jogo/2025-11-08-golden-star-inter-de-sainte-anne/11511114
+sem par | 2025/26 | 2025-11-22 | Aiglon du Lamentin | AS Morne-des-Esses | 2 | 3 | https://www.ogol.com.br/jogo/2025-11-22-aiglon-morne-esses/11511115
+sem par | 2025/26 | 2025-11-22 | CO Trénelle | Golden Star (Martinica) | 0 | 1 | https://www.ogol.com.br/jogo/2025-11-22-trenelle-golden-star/11511117
+sem par | 2025/26 | 2025-11-22 | US Robert | Golden Lion | 2 | 4 | https://www.ogol.com.br/jogo/2025-11-22-us-robert-golden-lion/11511119
+sem par | 2025/26 | 2025-11-22 | Inter de Sainte-Anne | Club Franciscain | 1 | 1 | https://www.ogol.com.br/jogo/2025-11-22-inter-de-sainte-anne-club-franciscain/11511120
+sem par | 2025/26 | 2025-11-22 | Samaritaine | Emulation | 4 | 0 | https://www.ogol.com.br/jogo/2025-11-22-as-samaritaine-emulation/11511116
+sem par | 2025/26 | 2025-11-22 | Club Péléen | Espoir de Sainte-Luce | 2 | 1 | https://www.ogol.com.br/jogo/2025-11-22-club-peleen-espoir-sainte-luce/11511118
+sem par | 2025/26 | 2025-11-30 | Golden Lion | Samaritaine | 1 | 1 | https://www.ogol.com.br/jogo/2025-11-30-golden-lion-as-samaritaine/11511126
+sem par | 2025/26 | 2025-12-03 | Club Franciscain | CO Trénelle | 2 | 1 | https://www.ogol.com.br/jogo/2025-12-03-club-franciscain-trenelle/11511121
+sem par | 2025/26 | 2025-12-03 | Golden Star (Martinica) | Aiglon du Lamentin | 2 | 1 | https://www.ogol.com.br/jogo/2025-12-03-golden-star-aiglon/11511122
+sem par | 2025/26 | 2025-12-03 | AS Morne-des-Esses | Club Péléen | 2 | 2 | https://www.ogol.com.br/jogo/2025-12-03-morne-esses-club-peleen/11511123
+sem par | 2025/26 | 2025-12-03 | Club Colonial | US Robert | 1 | 0 | https://www.ogol.com.br/jogo/2025-12-03-club-colonial-us-robert/11511124
+sem par | 2025/26 | 2025-12-03 | Emulation | Inter de Sainte-Anne | 0 | 1 | https://www.ogol.com.br/jogo/2025-12-03-emulation-inter-de-sainte-anne/11511125
+sem par | 2025/26 | 2025-12-06 | Espoir de Sainte-Luce | Club Colonial | 0 | 1 | https://www.ogol.com.br/jogo/2025-12-06-espoir-sainte-luce-club-colonial/11511128
+sem par | 2025/26 | 2025-12-06 | RC Saint-Joseph | AS Morne-des-Esses | 1 | 1 | https://www.ogol.com.br/jogo/2025-12-06-st-joseph-morne-esses/11511129
+sem par | 2025/26 | 2025-12-06 | Samaritaine | US Robert | 1 | 1 | https://www.ogol.com.br/jogo/2025-12-06-as-samaritaine-us-robert/11511132
+sem par | 2025/26 | 2025-12-06 | Aiglon du Lamentin | Club Franciscain | 1 | 7 | https://www.ogol.com.br/jogo/2025-12-06-aiglon-club-franciscain/11511133
+sem par | 2025/26 | 2025-12-06 | Club Péléen | Golden Star (Martinica) | 1 | 6 | https://www.ogol.com.br/jogo/2025-12-06-club-peleen-golden-star/11511134
+sem par | 2025/26 | 2025-12-06 | Inter de Sainte-Anne | Golden Lion | 1 | 2 | https://www.ogol.com.br/jogo/2025-12-06-inter-de-sainte-anne-golden-lion/11511130
+sem par | 2025/26 | 2025-12-06 | CO Trénelle | Emulation | 6 | 1 | https://www.ogol.com.br/jogo/2025-12-06-trenelle-emulation/11511131
+sem par | 2025/26 | 2025-12-10 | Espoir de Sainte-Luce | RC Saint-Joseph | 0 | 0 | https://www.ogol.com.br/jogo/2025-12-10-espoir-sainte-luce-st-joseph/11511127
+sem par | 2025/26 | 2025-12-11 | Club Franciscain | Club Péléen | 3 | 1 | https://www.ogol.com.br/jogo/2025-12-11-club-franciscain-club-peleen/11511140
+sem par | 2025/26 | 2025-12-13 | Emulation | Aiglon du Lamentin | 1 | 1 | https://www.ogol.com.br/jogo/2025-12-13-emulation-aiglon/11511135
+sem par | 2025/26 | 2025-12-13 | Club Colonial | Samaritaine | 2 | 3 | https://www.ogol.com.br/jogo/2025-12-13-club-colonial-as-samaritaine/11511139
+sem par | 2025/26 | 2025-12-13 | Golden Lion | CO Trénelle | 2 | 2 | https://www.ogol.com.br/jogo/2025-12-13-golden-lion-trenelle/11511141
+sem par | 2025/26 | 2025-12-13 | US Robert | Inter de Sainte-Anne | 2 | 1 | https://www.ogol.com.br/jogo/2025-12-13-us-robert-inter-de-sainte-anne/11511136
+sem par | 2025/26 | 2025-12-13 | AS Morne-des-Esses | Espoir de Sainte-Luce | 2 | 3 | https://www.ogol.com.br/jogo/2025-12-13-morne-esses-espoir-sainte-luce/11511137
+sem par | 2025/26 | 2025-12-13 | Golden Star (Martinica) | RC Saint-Joseph | 1 | 5 | https://www.ogol.com.br/jogo/2025-12-13-golden-star-st-joseph/11511138
+sem par | 2025/26 | 2025-12-19 | Club Péléen | Emulation | 1 | 0 | https://www.ogol.com.br/jogo/2025-12-19-club-peleen-emulation/11511142
+sem par | 2025/26 | 2025-12-19 | CO Trénelle | US Robert | 0 | 1 | https://www.ogol.com.br/jogo/2025-12-19-trenelle-us-robert/11511148
+sem par | 2025/26 | 2025-12-20 | Aiglon du Lamentin | Golden Lion | 0 | 11 | https://www.ogol.com.br/jogo/2025-12-20-aiglon-golden-lion/11511143
+sem par | 2025/26 | 2025-12-20 | AS Morne-des-Esses | Club Colonial | 0 | 3 | https://www.ogol.com.br/jogo/2025-12-20-morne-esses-club-colonial/11511146
+sem par | 2025/26 | 2025-12-20 | Espoir de Sainte-Luce | Golden Star (Martinica) | 0 | 4 | https://www.ogol.com.br/jogo/2025-12-20-espoir-sainte-luce-golden-star/11511147
+sem par | 2025/26 | 2025-12-20 | Inter de Sainte-Anne | Samaritaine | 1 | 1 | https://www.ogol.com.br/jogo/2025-12-20-inter-de-sainte-anne-as-samaritaine/11511144
+sem par | 2025/26 | 2025-12-20 | RC Saint-Joseph | Club Franciscain | 2 | 0 | https://www.ogol.com.br/jogo/2025-12-20-st-joseph-club-franciscain/11511145
+sem par | 2025/26 | 2026-01-10 | Club Franciscain | Espoir de Sainte-Luce | 5 | 0 | https://www.ogol.com.br/jogo/2026-01-10-club-franciscain-espoir-sainte-luce/11511149
+sem par | 2025/26 | 2026-01-10 | US Robert | Aiglon du Lamentin | 1 | 0 | https://www.ogol.com.br/jogo/2026-01-10-us-robert-aiglon/11511151
+sem par | 2025/26 | 2026-01-10 | Samaritaine | CO Trénelle | 0 | 1 | https://www.ogol.com.br/jogo/2026-01-10-as-samaritaine-trenelle/11511153
+sem par | 2025/26 | 2026-01-10 | Golden Lion | Club Péléen | 2 | 3 | https://www.ogol.com.br/jogo/2026-01-10-golden-lion-club-peleen/11511154
+sem par | 2025/26 | 2026-01-10 | Emulation | RC Saint-Joseph | 0 | 4 | https://www.ogol.com.br/jogo/2026-01-10-emulation-st-joseph/11511155
+sem par | 2025/26 | 2026-01-10 | Inter de Sainte-Anne | Club Colonial | 1 | 3 | https://www.ogol.com.br/jogo/2026-01-10-inter-de-sainte-anne-club-colonial/11511150
+sem par | 2025/26 | 2026-01-14 | Golden Star (Martinica) | AS Morne-des-Esses | 1 | 1 | https://www.ogol.com.br/jogo/2026-01-14-golden-star-morne-esses/11511152
+sem par | 2025/26 | 2026-01-17 | RC Saint-Joseph | Samaritaine | 0 | 0 | https://www.ogol.com.br/jogo/2026-01-17-st-joseph-as-samaritaine/11511086
+sem par | 2025/26 | 2026-01-17 | Golden Lion | Golden Star (Martinica) | 3 | 0 | https://www.ogol.com.br/jogo/2026-01-17-golden-lion-golden-star/11511095
+sem par | 2025/26 | 2026-01-24 | RC Saint-Joseph | US Robert | 2 | 0 | https://www.ogol.com.br/jogo/2026-01-24-st-joseph-us-robert/11511156
+sem par | 2025/26 | 2026-01-24 | Club Péléen | Samaritaine | 1 | 2 | https://www.ogol.com.br/jogo/2026-01-24-club-peleen-as-samaritaine/11511157
+sem par | 2025/26 | 2026-01-24 | Espoir de Sainte-Luce | Golden Lion | 2 | 0 | https://www.ogol.com.br/jogo/2026-01-24-espoir-sainte-luce-golden-lion/11511158
+sem par | 2025/26 | 2026-01-24 | AS Morne-des-Esses | Emulation | 1 | 0 | https://www.ogol.com.br/jogo/2026-01-24-morne-esses-emulation/11511160
+sem par | 2025/26 | 2026-01-24 | Club Colonial | CO Trénelle | 5 | 1 | https://www.ogol.com.br/jogo/2026-01-24-club-colonial-trenelle/11511162
+sem par | 2025/26 | 2026-01-24 | Aiglon du Lamentin | Inter de Sainte-Anne | 0 | 4 | https://www.ogol.com.br/jogo/2026-01-24-aiglon-inter-de-sainte-anne/11511159
+sem par | 2025/26 | 2026-01-24 | Golden Star (Martinica) | Club Franciscain | 1 | 4 | https://www.ogol.com.br/jogo/2026-01-24-golden-star-club-franciscain/11511161
+sem par | 2025/26 | 2026-02-07 | Emulation | Golden Star (Martinica) | 0 | 2 | https://www.ogol.com.br/jogo/2026-02-07-emulation-golden-star/11511163
+sem par | 2025/26 | 2026-02-07 | Golden Lion | AS Morne-des-Esses | 0 | 0 | https://www.ogol.com.br/jogo/2026-02-07-golden-lion-morne-esses/11511164
+sem par | 2025/26 | 2026-02-07 | CO Trénelle | Aiglon du Lamentin | 1 | 1 | https://www.ogol.com.br/jogo/2026-02-07-trenelle-aiglon/11511165
+sem par | 2025/26 | 2026-02-07 | Club Franciscain | Club Colonial | 1 | 0 | https://www.ogol.com.br/jogo/2026-02-07-club-franciscain-club-colonial/11511168
+sem par | 2025/26 | 2026-02-07 | US Robert | Espoir de Sainte-Luce | 1 | 3 | https://www.ogol.com.br/jogo/2026-02-07-us-robert-espoir-sainte-luce/11511166
+sem par | 2025/26 | 2026-02-07 | Inter de Sainte-Anne | Club Péléen | 0 | 0 | https://www.ogol.com.br/jogo/2026-02-07-inter-de-sainte-anne-club-peleen/11511169
+sem par | 2025/26 | 2026-02-07 | Samaritaine | RC Saint-Joseph | 1 | 1 | https://www.ogol.com.br/jogo/2026-02-07-as-samaritaine-st-joseph/11511167
+sem par | 2025/26 | 2026-02-28 | AS Morne-des-Esses | US Robert | 1 | 1 | https://www.ogol.com.br/jogo/2026-02-28-morne-esses-us-robert/11511171
+sem par | 2025/26 | 2026-02-28 | Espoir de Sainte-Luce | Samaritaine | 0 | 2 | https://www.ogol.com.br/jogo/2026-02-28-espoir-sainte-luce-as-samaritaine/11511172
+sem par | 2025/26 | 2026-02-28 | Club Péléen | CO Trénelle | 1 | 1 | https://www.ogol.com.br/jogo/2026-02-28-club-peleen-trenelle/11511175
+sem par | 2025/26 | 2026-02-28 | Golden Star (Martinica) | Golden Lion | 0 | 3 | https://www.ogol.com.br/jogo/2026-02-28-golden-star-golden-lion/11511170
+sem par | 2025/26 | 2026-02-28 | Club Franciscain | Emulation | 2 | 0 | https://www.ogol.com.br/jogo/2026-02-28-club-franciscain-emulation/11511173
+sem par | 2025/26 | 2026-02-28 | Club Colonial | Aiglon du Lamentin | 6 | 1 | https://www.ogol.com.br/jogo/2026-02-28-club-colonial-aiglon/11511176
+sem par | 2025/26 | 2026-03-07 | CO Trénelle | RC Saint-Joseph | 1 | 1 | https://www.ogol.com.br/jogo/2026-03-07-trenelle-st-joseph/11511180
+sem par | 2025/26 | 2026-03-07 | Emulation | Club Colonial | 0 | 0 | https://www.ogol.com.br/jogo/2026-03-07-emulation-club-colonial/11511181
+sem par | 2025/26 | 2026-03-07 | Samaritaine | AS Morne-des-Esses | 4 | 0 | https://www.ogol.com.br/jogo/2026-03-07-as-samaritaine-morne-esses/11511182
+sem par | 2025/26 | 2026-03-07 | Aiglon du Lamentin | Club Péléen | 2 | 3 | https://www.ogol.com.br/jogo/2026-03-07-aiglon-club-peleen/11511183
+sem par | 2025/26 | 2026-03-07 | Inter de Sainte-Anne | Espoir de Sainte-Luce | 2 | 2 | https://www.ogol.com.br/jogo/2026-03-07-inter-de-sainte-anne-espoir-sainte-luce/11511177
+sem par | 2025/26 | 2026-03-07 | US Robert | Golden Star (Martinica) | 0 | 1 | https://www.ogol.com.br/jogo/2026-03-07-us-robert-golden-star/11511178
+sem par | 2025/26 | 2026-03-07 | Golden Lion | Club Franciscain | 1 | 4 | https://www.ogol.com.br/jogo/2026-03-07-golden-lion-club-franciscain/11511179
+sem par | 2025/26 | 2026-03-14 | Espoir de Sainte-Luce | CO Trénelle | 1 | 1 | https://www.ogol.com.br/jogo/2026-03-14-espoir-sainte-luce-trenelle/11511184
+sem par | 2025/26 | 2026-03-14 | Golden Star (Martinica) | Samaritaine | 0 | 3 | https://www.ogol.com.br/jogo/2026-03-14-golden-star-as-samaritaine/11511186
+sem par | 2025/26 | 2026-03-14 | AS Morne-des-Esses | Inter de Sainte-Anne | 1 | 0 | https://www.ogol.com.br/jogo/2026-03-14-morne-esses-inter-de-sainte-anne/11511187
+sem par | 2025/26 | 2026-03-14 | RC Saint-Joseph | Aiglon du Lamentin | 2 | 0 | https://www.ogol.com.br/jogo/2026-03-14-st-joseph-aiglon/11511188
+sem par | 2025/26 | 2026-03-14 | Club Colonial | Club Péléen | 3 | 2 | https://www.ogol.com.br/jogo/2026-03-14-club-colonial-club-peleen/11511189
+sem par | 2025/26 | 2026-03-14 | Emulation | Golden Lion | 2 | 0 | https://www.ogol.com.br/jogo/2026-03-14-emulation-golden-lion/11511106
+sem par | 2025/26 | 2026-03-14 | Club Franciscain | US Robert | 3 | 0 | https://www.ogol.com.br/jogo/2026-03-14-club-franciscain-us-robert/11511185
+sem par | 2025/26 | 2026-03-21 | Aiglon du Lamentin | Espoir de Sainte-Luce | 2 | 1 | https://www.ogol.com.br/jogo/2026-03-21-aiglon-espoir-sainte-luce/11511191
+sem par | 2025/26 | 2026-03-21 | Golden Lion | Club Colonial | 2 | 0 | https://www.ogol.com.br/jogo/2026-03-21-golden-lion-club-colonial/11511193
+sem par | 2025/26 | 2026-03-21 | CO Trénelle | AS Morne-des-Esses | 0 | 0 | https://www.ogol.com.br/jogo/2026-03-21-trenelle-morne-esses/11511195
+sem par | 2025/26 | 2026-03-21 | US Robert | Emulation | 0 | 0 | https://www.ogol.com.br/jogo/2026-03-21-us-robert-emulation/11511192
+sem par | 2025/26 | 2026-03-21 | Inter de Sainte-Anne | Golden Star (Martinica) | 1 | 1 | https://www.ogol.com.br/jogo/2026-03-21-inter-de-sainte-anne-golden-star/11511196
+sem par | 2025/26 | 2026-03-21 | Samaritaine | Club Franciscain | 1 | 2 | https://www.ogol.com.br/jogo/2026-03-21-as-samaritaine-club-franciscain/11511194
+sem par | 2025/26 | 2026-03-21 | Club Péléen | RC Saint-Joseph | 0 | 3 | https://www.ogol.com.br/jogo/2026-03-21-club-peleen-st-joseph/11511197
+sem par | 2025/26 | 2026-04-05 | RC Saint-Joseph | Inter de Sainte-Anne | 2 | 1 | https://www.ogol.com.br/jogo/2026-04-05-st-joseph-inter-de-sainte-anne/11511174
+sem par | 2025/26 | 2026-04-11 | Emulation | Samaritaine | 0 | 0 | https://www.ogol.com.br/jogo/2026-04-11-emulation-as-samaritaine/11511198
+sem par | 2025/26 | 2026-04-11 | Espoir de Sainte-Luce | Club Péléen | 2 | 0 | https://www.ogol.com.br/jogo/2026-04-11-espoir-sainte-luce-club-peleen/11511200
+sem par | 2025/26 | 2026-04-11 | Golden Star (Martinica) | CO Trénelle | 1 | 2 | https://www.ogol.com.br/jogo/2026-04-11-golden-star-trenelle/11511201
+sem par | 2025/26 | 2026-04-11 | Golden Lion | US Robert | 2 | 1 | https://www.ogol.com.br/jogo/2026-04-11-golden-lion-us-robert/11511203
+sem par | 2025/26 | 2026-04-12 | Club Colonial | RC Saint-Joseph | 0 | 1 | https://www.ogol.com.br/jogo/2026-04-12-club-colonial-st-joseph/11511199
+sem par | 2025/26 | 2026-04-12 | Club Franciscain | Inter de Sainte-Anne | 0 | 0 | https://www.ogol.com.br/jogo/2026-04-12-club-franciscain-inter-de-sainte-anne/11511202
+sem par | 2025/26 | 2026-04-12 | AS Morne-des-Esses | Aiglon du Lamentin | 2 | 1 | https://www.ogol.com.br/jogo/2026-04-12-morne-esses-aiglon/11511204
+sem par | 2025/26 | 2026-04-18 | CO Trénelle | Club Franciscain | 0 | 1 | https://www.ogol.com.br/jogo/2026-04-18-trenelle-club-franciscain/11511205
+sem par | 2025/26 | 2026-04-18 | Club Péléen | AS Morne-des-Esses | 3 | 0 | https://www.ogol.com.br/jogo/2026-04-18-club-peleen-morne-esses/11511207
+sem par | 2025/26 | 2026-04-18 | RC Saint-Joseph | Espoir de Sainte-Luce | 4 | 0 | https://www.ogol.com.br/jogo/2026-04-18-st-joseph-espoir-sainte-luce/11511208
+sem par | 2025/26 | 2026-04-18 | Aiglon du Lamentin | Golden Star (Martinica) | 1 | 0 | https://www.ogol.com.br/jogo/2026-04-18-aiglon-golden-star/11511211
+sem par | 2025/26 | 2026-04-18 | Inter de Sainte-Anne | Emulation | 2 | 2 | https://www.ogol.com.br/jogo/2026-04-18-inter-de-sainte-anne-emulation/11511206
+sem par | 2025/26 | 2026-04-18 | US Robert | Club Colonial | 0 | 2 | https://www.ogol.com.br/jogo/2026-04-18-us-robert-club-colonial/11511209
+sem par | 2025/26 | 2026-04-19 | Samaritaine | Golden Lion | 2 | 3 | https://www.ogol.com.br/jogo/2026-04-19-as-samaritaine-golden-lion/11511210
+sem par | 2025/26 | 2026-04-25 | Golden Lion | Inter de Sainte-Anne | 2 | 0 | https://www.ogol.com.br/jogo/2026-04-25-golden-lion-inter-de-sainte-anne/11511213
+sem par | 2025/26 | 2026-04-25 | Golden Star (Martinica) | Club Péléen | 0 | 0 | https://www.ogol.com.br/jogo/2026-04-25-golden-star-club-peleen/11511215
+sem par | 2025/26 | 2026-04-25 | Club Franciscain | Aiglon du Lamentin | 3 | 0 | https://www.ogol.com.br/jogo/2026-04-25-club-franciscain-aiglon/11511216
+sem par | 2025/26 | 2026-04-25 | Emulation | CO Trénelle | 0 | 1 | https://www.ogol.com.br/jogo/2026-04-25-emulation-trenelle/11511217
+sem par | 2025/26 | 2026-04-25 | AS Morne-des-Esses | RC Saint-Joseph | 0 | 2 | https://www.ogol.com.br/jogo/2026-04-25-morne-esses-st-joseph/11511218
+sem par | 2025/26 | 2026-04-25 | US Robert | Samaritaine | 1 | 1 | https://www.ogol.com.br/jogo/2026-04-25-us-robert-as-samaritaine/11511212
+sem par | 2025/26 | 2026-04-30 | Club Colonial | Espoir de Sainte-Luce | 0 | 1 | https://www.ogol.com.br/jogo/2026-04-30-club-colonial-espoir-sainte-luce/11511214
+sem par | 2025/26 | 2026-05-09 | CO Trénelle | Golden Lion | 0 | 0 | https://www.ogol.com.br/jogo/2026-05-09-trenelle-golden-lion/11511223
+sem par | 2025/26 | 2026-05-09 | Samaritaine | Club Colonial | 2 | 3 | https://www.ogol.com.br/jogo/2026-05-09-as-samaritaine-club-colonial/11511219
+sem par | 2025/26 | 2026-05-09 | Espoir de Sainte-Luce | AS Morne-des-Esses | 2 | 0 | https://www.ogol.com.br/jogo/2026-05-09-espoir-sainte-luce-morne-esses/11511221
+sem par | 2025/26 | 2026-05-09 | Aiglon du Lamentin | Emulation | 5 | 2 | https://www.ogol.com.br/jogo/2026-05-09-aiglon-emulation/11511225
+sem par | 2025/26 | 2026-05-09 | Inter de Sainte-Anne | US Robert | 3 | 0 | https://www.ogol.com.br/jogo/2026-05-09-inter-de-sainte-anne-us-robert/11511220
+sem par | 2025/26 | 2026-05-10 | RC Saint-Joseph | Golden Star (Martinica) | 1 | 0 | https://www.ogol.com.br/jogo/2026-05-10-st-joseph-golden-star/11511222
+sem par | 2025/26 | 2026-05-10 | Club Péléen | Club Franciscain | 0 | 2 | https://www.ogol.com.br/jogo/2026-05-10-club-peleen-club-franciscain/11511224
+sem par | 2025/26 | 2026-05-16 | Samaritaine | Inter de Sainte-Anne | 0 | 1 | https://www.ogol.com.br/jogo/2026-05-16-as-samaritaine-inter-de-sainte-anne/11511226
+sem par | 2025/26 | 2026-05-16 | Emulation | Club Péléen | 1 | 4 | https://www.ogol.com.br/jogo/2026-05-16-emulation-club-peleen/11511227
+sem par | 2025/26 | 2026-05-16 | Golden Lion | Aiglon du Lamentin | 1 | 2 | https://www.ogol.com.br/jogo/2026-05-16-golden-lion-aiglon/11511228
+sem par | 2025/26 | 2026-05-16 | Club Colonial | AS Morne-des-Esses | 3 | 1 | https://www.ogol.com.br/jogo/2026-05-16-club-colonial-morne-esses/11511229
+sem par | 2025/26 | 2026-05-16 | Golden Star (Martinica) | Espoir de Sainte-Luce | 3 | 1 | https://www.ogol.com.br/jogo/2026-05-16-golden-star-espoir-sainte-luce/11511231
+sem par | 2025/26 | 2026-05-16 | US Robert | CO Trénelle | 4 | 1 | https://www.ogol.com.br/jogo/2026-05-16-us-robert-trenelle/11511230
+sem par | 2025/26 | 2026-05-17 | Club Franciscain | RC Saint-Joseph | 0 | 2 | https://www.ogol.com.br/jogo/2026-05-17-club-franciscain-st-joseph/11511232
+sem par | 2025/26 | 2026-05-30 | Club Péléen | Golden Lion | 1 | 2 | https://www.ogol.com.br/jogo/2026-05-30-club-peleen-golden-lion/11511233
+sem par | 2025/26 | 2026-05-30 | AS Morne-des-Esses | Golden Star (Martinica) | 4 | 1 | https://www.ogol.com.br/jogo/2026-05-30-morne-esses-golden-star/11511234
+sem par | 2025/26 | 2026-05-30 | Club Colonial | Inter de Sainte-Anne | 0 | 2 | https://www.ogol.com.br/jogo/2026-05-30-club-colonial-inter-de-sainte-anne/11511235
+sem par | 2025/26 | 2026-05-30 | Aiglon du Lamentin | US Robert | 2 | 0 | https://www.ogol.com.br/jogo/2026-05-30-aiglon-us-robert/11511236
+sem par | 2025/26 | 2026-05-30 | RC Saint-Joseph | Emulation | 6 | 0 | https://www.ogol.com.br/jogo/2026-05-30-st-joseph-emulation/11511237
+sem par | 2025/26 | 2026-05-30 | CO Trénelle | Samaritaine | 2 | 0 | https://www.ogol.com.br/jogo/2026-05-30-trenelle-as-samaritaine/11511238
+sem par | 2025/26 | 2026-05-30 | Espoir de Sainte-Luce | Club Franciscain | 0 | 1 | https://www.ogol.com.br/jogo/2026-05-30-espoir-sainte-luce-club-franciscain/11511239
+sem par | 2025/26 | 2026-06-06 | Golden Lion | RC Saint-Joseph | 0 | 1 | https://www.ogol.com.br/jogo/2026-06-06-golden-lion-st-joseph/11511246
+sem par | 2025/26 | 2026-06-06 | Samaritaine | Aiglon du Lamentin | 1 | 4 | https://www.ogol.com.br/jogo/2026-06-06-as-samaritaine-aiglon/11511240
+sem par | 2025/26 | 2026-06-06 | Inter de Sainte-Anne | CO Trénelle | 3 | 0 | https://www.ogol.com.br/jogo/2026-06-06-inter-de-sainte-anne-trenelle/11511241
+sem par | 2025/26 | 2026-06-06 | Club Franciscain | AS Morne-des-Esses | 2 | 1 | https://www.ogol.com.br/jogo/2026-06-06-club-franciscain-morne-esses/11511242
+sem par | 2025/26 | 2026-06-06 | US Robert | Club Péléen | 2 | 4 | https://www.ogol.com.br/jogo/2026-06-06-us-robert-club-peleen/11511243
+sem par | 2025/26 | 2026-06-06 | Golden Star (Martinica) | Club Colonial | 3 | 2 | https://www.ogol.com.br/jogo/2026-06-06-golden-star-club-colonial/11511244
+sem par | 2025/26 | 2026-06-06 | Emulation | Espoir de Sainte-Luce | 4 | 1 | https://www.ogol.com.br/jogo/2026-06-06-emulation-espoir-sainte-luce/11511245
+sem par | 2024/25 | 2024-09-14 | Club Colonial | Samaritaine | 1 | 2 | https://www.ogol.com.br/jogo/2024-09-14-club-colonial-as-samaritaine/10302953
+sem par | 2024/25 | 2024-09-14 | Club Franciscain | Aiglon du Lamentin | 4 | 1 | https://www.ogol.com.br/jogo/2024-09-14-club-franciscain-aiglon/10302954
+sem par | 2024/25 | 2024-09-14 | RC Saint-Joseph | Emulation | 2 | 0 | https://www.ogol.com.br/jogo/2024-09-14-st-joseph-emulation/10302955
+sem par | 2024/25 | 2024-09-14 | Golden Star (Martinica) | Club Péléen | 2 | 2 | https://www.ogol.com.br/jogo/2024-09-14-golden-star-club-peleen/10302956
+sem par | 2024/25 | 2024-09-14 | New Club (Martinica) | CO Trénelle | 1 | 2 | https://www.ogol.com.br/jogo/2024-09-14-as-new-club-trenelle/10302957
+sem par | 2024/25 | 2024-09-14 | US Diamantinoise | Espoir de Sainte-Luce | 3 | 1 | https://www.ogol.com.br/jogo/2024-09-14-us-diamantinoise-espoir-sainte-luce/10302958
+sem par | 2024/25 | 2024-09-14 | CS Case-Pilote | Golden Lion | 0 | 0 | https://www.ogol.com.br/jogo/2024-09-14-case-pilote-golden-lion/10302959
+sem par | 2024/25 | 2024-09-21 | Samaritaine | New Club (Martinica) | 5 | 0 | https://www.ogol.com.br/jogo/2024-09-21-as-samaritaine-as-new-club/10302962
+sem par | 2024/25 | 2024-09-21 | Club Péléen | US Diamantinoise | 3 | 0 | https://www.ogol.com.br/jogo/2024-09-21-club-peleen-us-diamantinoise/10302963
+sem par | 2024/25 | 2024-09-21 | RC Saint-Joseph | CS Case-Pilote | 2 | 1 | https://www.ogol.com.br/jogo/2024-09-21-st-joseph-case-pilote/10302966
+sem par | 2024/25 | 2024-09-21 | Emulation | Club Colonial | 3 | 0 | https://www.ogol.com.br/jogo/2024-09-21-emulation-club-colonial/10302960
+sem par | 2024/25 | 2024-09-21 | CO Trénelle | Club Franciscain | 2 | 4 | https://www.ogol.com.br/jogo/2024-09-21-trenelle-club-franciscain/10302965
+sem par | 2024/25 | 2024-09-22 | Aiglon du Lamentin | Golden Star (Martinica) | 0 | 0 | https://www.ogol.com.br/jogo/2024-09-22-aiglon-golden-star/10302961
+sem par | 2024/25 | 2024-09-22 | Espoir de Sainte-Luce | Golden Lion | 0 | 0 | https://www.ogol.com.br/jogo/2024-09-22-espoir-sainte-luce-golden-lion/10302964
+sem par | 2024/25 | 2024-09-28 | Golden Lion | Club Péléen | 1 | 2 | https://www.ogol.com.br/jogo/2024-09-28-golden-lion-club-peleen/10302967
+sem par | 2024/25 | 2024-09-28 | US Diamantinoise | Aiglon du Lamentin | 1 | 2 | https://www.ogol.com.br/jogo/2024-09-28-us-diamantinoise-aiglon/10302969
+sem par | 2024/25 | 2024-09-28 | New Club (Martinica) | Emulation | 0 | 3 | https://www.ogol.com.br/jogo/2024-09-28-as-new-club-emulation/10302970
+sem par | 2024/25 | 2024-09-28 | Club Franciscain | Samaritaine | 0 | 0 | https://www.ogol.com.br/jogo/2024-09-28-club-franciscain-as-samaritaine/10302971
+sem par | 2024/25 | 2024-09-28 | CS Case-Pilote | Espoir de Sainte-Luce | 0 | 1 | https://www.ogol.com.br/jogo/2024-09-28-case-pilote-espoir-sainte-luce/10302973
+sem par | 2024/25 | 2024-09-29 | Club Colonial | RC Saint-Joseph | 0 | 0 | https://www.ogol.com.br/jogo/2024-09-29-club-colonial-st-joseph/10302972
+sem par | 2024/25 | 2024-10-05 | Club Colonial | CS Case-Pilote | 5 | 2 | https://www.ogol.com.br/jogo/2024-10-05-club-colonial-case-pilote/10302974
+sem par | 2024/25 | 2024-10-05 | Aiglon du Lamentin | Golden Lion | 1 | 1 | https://www.ogol.com.br/jogo/2024-10-05-aiglon-golden-lion/10302975
+sem par | 2024/25 | 2024-10-05 | Emulation | Club Franciscain | 0 | 3 | https://www.ogol.com.br/jogo/2024-10-05-emulation-club-franciscain/10302980
+sem par | 2024/25 | 2024-10-06 | Samaritaine | Golden Star (Martinica) | 4 | 2 | https://www.ogol.com.br/jogo/2024-10-06-as-samaritaine-golden-star/10302976
+sem par | 2024/25 | 2024-10-06 | CO Trénelle | US Diamantinoise | 0 | 0 | https://www.ogol.com.br/jogo/2024-10-06-trenelle-us-diamantinoise/10302977
+sem par | 2024/25 | 2024-10-06 | Club Péléen | Espoir de Sainte-Luce | 0 | 1 | https://www.ogol.com.br/jogo/2024-10-06-club-peleen-espoir-sainte-luce/10302978
+sem par | 2024/25 | 2024-10-06 | RC Saint-Joseph | New Club (Martinica) | 3 | 0 | https://www.ogol.com.br/jogo/2024-10-06-st-joseph-as-new-club/10302979
+sem par | 2024/25 | 2024-10-19 | New Club (Martinica) | Club Colonial | 0 | 2 | https://www.ogol.com.br/jogo/2024-10-19-as-new-club-club-colonial/10302981
+sem par | 2024/25 | 2024-10-19 | Club Franciscain | RC Saint-Joseph | 1 | 2 | https://www.ogol.com.br/jogo/2024-10-19-club-franciscain-st-joseph/10302982
+sem par | 2024/25 | 2024-10-19 | Golden Lion | CO Trénelle | 3 | 2 | https://www.ogol.com.br/jogo/2024-10-19-golden-lion-trenelle/10302983
+sem par | 2024/25 | 2024-10-19 | Golden Star (Martinica) | Emulation | 1 | 0 | https://www.ogol.com.br/jogo/2024-10-19-golden-star-emulation/10302985
+sem par | 2024/25 | 2024-10-19 | CS Case-Pilote | Club Péléen | 4 | 4 | https://www.ogol.com.br/jogo/2024-10-19-case-pilote-club-peleen/10302987
+sem par | 2024/25 | 2024-10-26 | Club Colonial | Club Franciscain | 1 | 1 | https://www.ogol.com.br/jogo/2024-10-26-club-colonial-club-franciscain/10302988
+sem par | 2024/25 | 2024-10-26 | Aiglon du Lamentin | Club Péléen | 0 | 1 | https://www.ogol.com.br/jogo/2024-10-26-aiglon-club-peleen/10302991
+sem par | 2024/25 | 2024-10-26 | Emulation | US Diamantinoise | 1 | 1 | https://www.ogol.com.br/jogo/2024-10-26-emulation-us-diamantinoise/10302994
+sem par | 2024/25 | 2024-10-31 | US Diamantinoise | RC Saint-Joseph | 0 | 2 | https://www.ogol.com.br/jogo/2024-10-31-us-diamantinoise-st-joseph/10302998
+sem par | 2024/25 | 2024-11-01 | Espoir de Sainte-Luce | Samaritaine | 2 | 3 | https://www.ogol.com.br/jogo/2024-11-01-espoir-sainte-luce-as-samaritaine/10302996
+sem par | 2024/25 | 2024-11-01 | Golden Lion | Emulation | 6 | 1 | https://www.ogol.com.br/jogo/2024-11-01-golden-lion-emulation/10302999
+sem par | 2024/25 | 2024-11-01 | Club Franciscain | New Club (Martinica) | 3 | 0 | https://www.ogol.com.br/jogo/2024-11-01-club-franciscain-as-new-club/10303001
+sem par | 2024/25 | 2024-11-03 | Golden Star (Martinica) | Club Colonial | 3 | 1 | https://www.ogol.com.br/jogo/2024-11-03-golden-star-club-colonial/10302995
+sem par | 2024/25 | 2024-11-03 | CS Case-Pilote | Aiglon du Lamentin | 0 | 4 | https://www.ogol.com.br/jogo/2024-11-03-case-pilote-aiglon/10302997
+sem par | 2024/25 | 2024-11-09 | Club Colonial | US Diamantinoise | 0 | 1 | https://www.ogol.com.br/jogo/2024-11-09-club-colonial-us-diamantinoise/10303002
+sem par | 2024/25 | 2024-11-09 | RC Saint-Joseph | Golden Lion | 1 | 4 | https://www.ogol.com.br/jogo/2024-11-09-st-joseph-golden-lion/10303004
+sem par | 2024/25 | 2024-11-09 | New Club (Martinica) | Golden Star (Martinica) | 0 | 2 | https://www.ogol.com.br/jogo/2024-11-09-as-new-club-golden-star/10303005
+sem par | 2024/25 | 2024-11-09 | Samaritaine | Club Péléen | 1 | 2 | https://www.ogol.com.br/jogo/2024-11-09-as-samaritaine-club-peleen/10303006
+sem par | 2024/25 | 2024-11-09 | Club Franciscain | CS Case-Pilote | 5 | 0 | https://www.ogol.com.br/jogo/2024-11-09-club-franciscain-case-pilote/10303007
+sem par | 2024/25 | 2024-11-09 | Emulation | Espoir de Sainte-Luce | 1 | 0 | https://www.ogol.com.br/jogo/2024-11-09-emulation-espoir-sainte-luce/10303008
+sem par | 2024/25 | 2024-11-09 | CO Trénelle | Aiglon du Lamentin | 2 | 1 | https://www.ogol.com.br/jogo/2024-11-09-trenelle-aiglon/10303003
+sem par | 2024/25 | 2024-11-13 | Espoir de Sainte-Luce | Aiglon du Lamentin | 2 | 0 | https://www.ogol.com.br/jogo/2024-11-13-espoir-sainte-luce-aiglon/10302986
+sem par | 2024/25 | 2024-11-13 | New Club (Martinica) | CS Case-Pilote | 2 | 3 | https://www.ogol.com.br/jogo/2024-11-13-as-new-club-case-pilote/10302989
+sem par | 2024/25 | 2024-11-14 | Golden Star (Martinica) | CO Trénelle | 0 | 3 | https://www.ogol.com.br/jogo/2024-11-14-golden-star-trenelle/10302968
+sem par | 2024/25 | 2024-11-23 | Golden Lion | Club Colonial | 3 | 3 | https://www.ogol.com.br/jogo/2024-11-23-golden-lion-club-colonial/10303009
+sem par | 2024/25 | 2024-11-23 | Club Péléen | Emulation | 2 | 0 | https://www.ogol.com.br/jogo/2024-11-23-club-peleen-emulation/10303010
+sem par | 2024/25 | 2024-11-23 | Aiglon du Lamentin | Samaritaine | 0 | 1 | https://www.ogol.com.br/jogo/2024-11-23-aiglon-as-samaritaine/10303011
+sem par | 2024/25 | 2024-11-23 | Golden Star (Martinica) | Club Franciscain | 1 | 1 | https://www.ogol.com.br/jogo/2024-11-23-golden-star-club-franciscain/10303012
+sem par | 2024/25 | 2024-11-23 | US Diamantinoise | New Club (Martinica) | 2 | 2 | https://www.ogol.com.br/jogo/2024-11-23-us-diamantinoise-as-new-club/10303013
+sem par | 2024/25 | 2024-11-23 | CS Case-Pilote | CO Trénelle | 0 | 0 | https://www.ogol.com.br/jogo/2024-11-23-case-pilote-trenelle/10303015
+sem par | 2024/25 | 2024-11-30 | Club Colonial | Espoir de Sainte-Luce | 3 | 2 | https://www.ogol.com.br/jogo/2024-11-30-club-colonial-espoir-sainte-luce/10303016
+sem par | 2024/25 | 2024-11-30 | New Club (Martinica) | Golden Lion | 1 | 5 | https://www.ogol.com.br/jogo/2024-11-30-as-new-club-golden-lion/10303017
+sem par | 2024/25 | 2024-11-30 | Samaritaine | CO Trénelle | 3 | 1 | https://www.ogol.com.br/jogo/2024-11-30-as-samaritaine-trenelle/10303020
+sem par | 2024/25 | 2024-11-30 | Club Franciscain | US Diamantinoise | 1 | 1 | https://www.ogol.com.br/jogo/2024-11-30-club-franciscain-us-diamantinoise/10303021
+sem par | 2024/25 | 2024-11-30 | Emulation | Aiglon du Lamentin | 0 | 2 | https://www.ogol.com.br/jogo/2024-11-30-emulation-aiglon/10303022
+sem par | 2024/25 | 2024-11-30 | Golden Star (Martinica) | CS Case-Pilote | 3 | 1 | https://www.ogol.com.br/jogo/2024-11-30-golden-star-case-pilote/10303018
+sem par | 2024/25 | 2024-12-07 | Club Péléen | Club Colonial | 2 | 1 | https://www.ogol.com.br/jogo/2024-12-07-club-peleen-club-colonial/10303023
+sem par | 2024/25 | 2024-12-07 | Espoir de Sainte-Luce | New Club (Martinica) | 0 | 1 | https://www.ogol.com.br/jogo/2024-12-07-espoir-sainte-luce-as-new-club/10303024
+sem par | 2024/25 | 2024-12-07 | Golden Lion | Club Franciscain | 1 | 2 | https://www.ogol.com.br/jogo/2024-12-07-golden-lion-club-franciscain/10303025
+sem par | 2024/25 | 2024-12-07 | US Diamantinoise | Golden Star (Martinica) | 0 | 2 | https://www.ogol.com.br/jogo/2024-12-07-us-diamantinoise-golden-star/10303026
+sem par | 2024/25 | 2024-12-07 | CO Trénelle | Emulation | 4 | 2 | https://www.ogol.com.br/jogo/2024-12-07-trenelle-emulation/10303027
+sem par | 2024/25 | 2024-12-07 | Aiglon du Lamentin | RC Saint-Joseph | 0 | 1 | https://www.ogol.com.br/jogo/2024-12-07-aiglon-st-joseph/10303028
+sem par | 2024/25 | 2024-12-07 | CS Case-Pilote | Samaritaine | 2 | 2 | https://www.ogol.com.br/jogo/2024-12-07-case-pilote-as-samaritaine/10303029
+sem par | 2024/25 | 2024-12-11 | US Diamantinoise | Samaritaine | 0 | 1 | https://www.ogol.com.br/jogo/2024-12-11-us-diamantinoise-as-samaritaine/10302984
+sem par | 2024/25 | 2024-12-11 | CO Trénelle | Espoir de Sainte-Luce | 3 | 0 | https://www.ogol.com.br/jogo/2024-12-11-trenelle-espoir-sainte-luce/10302993
+sem par | 2024/25 | 2024-12-14 | Club Colonial | Aiglon du Lamentin | 0 | 1 | https://www.ogol.com.br/jogo/2024-12-14-club-colonial-aiglon/10303030
+sem par | 2024/25 | 2024-12-14 | New Club (Martinica) | Club Péléen | 2 | 1 | https://www.ogol.com.br/jogo/2024-12-14-as-new-club-club-peleen/10303031
+sem par | 2024/25 | 2024-12-14 | RC Saint-Joseph | CO Trénelle | 3 | 1 | https://www.ogol.com.br/jogo/2024-12-14-st-joseph-trenelle/10303033
+sem par | 2024/25 | 2024-12-14 | US Diamantinoise | CS Case-Pilote | 2 | 3 | https://www.ogol.com.br/jogo/2024-12-14-us-diamantinoise-case-pilote/10303034
+sem par | 2024/25 | 2024-12-14 | Club Franciscain | Espoir de Sainte-Luce | 5 | 0 | https://www.ogol.com.br/jogo/2024-12-14-club-franciscain-espoir-sainte-luce/10303035
+sem par | 2024/25 | 2024-12-14 | Emulation | Samaritaine | 0 | 0 | https://www.ogol.com.br/jogo/2024-12-14-emulation-as-samaritaine/10303036
+sem par | 2024/25 | 2024-12-14 | Golden Star (Martinica) | Golden Lion | 1 | 0 | https://www.ogol.com.br/jogo/2024-12-14-golden-star-golden-lion/10303032
+sem par | 2024/25 | 2024-12-21 | CO Trénelle | Club Colonial | 1 | 2 | https://www.ogol.com.br/jogo/2024-12-21-trenelle-club-colonial/10303037
+sem par | 2024/25 | 2024-12-21 | Aiglon du Lamentin | New Club (Martinica) | 3 | 2 | https://www.ogol.com.br/jogo/2024-12-21-aiglon-as-new-club/10303039
+sem par | 2024/25 | 2024-12-21 | Emulation | CS Case-Pilote | 1 | 1 | https://www.ogol.com.br/jogo/2024-12-21-emulation-case-pilote/10303043
+sem par | 2024/25 | 2025-01-09 | Club Péléen | CO Trénelle | 3 | 2 | https://www.ogol.com.br/jogo/2025-01-09-club-peleen-trenelle/10303000
+sem par | 2024/25 | 2025-01-11 | Samaritaine | Golden Lion | 0 | 3 | https://www.ogol.com.br/jogo/2025-01-11-as-samaritaine-golden-lion/10302990
+sem par | 2024/25 | 2025-01-11 | RC Saint-Joseph | Golden Star (Martinica) | 3 | 0 | https://www.ogol.com.br/jogo/2025-01-11-st-joseph-golden-star/10302992
+sem par | 2024/25 | 2025-01-11 | Club Péléen | Club Franciscain | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-11-club-peleen-club-franciscain/10303041
+sem par | 2024/25 | 2025-01-18 | New Club (Martinica) | Samaritaine | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-18-as-new-club-as-samaritaine/10303045
+sem par | 2024/25 | 2025-01-18 | US Diamantinoise | Club Péléen | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-18-us-diamantinoise-club-peleen/10303046
+sem par | 2024/25 | 2025-01-18 | Golden Star (Martinica) | Aiglon du Lamentin | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-18-golden-star-aiglon/10303047
+sem par | 2024/25 | 2025-01-18 | Golden Lion | Espoir de Sainte-Luce | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-18-golden-lion-espoir-sainte-luce/10303048
+sem par | 2024/25 | 2025-01-18 | Club Franciscain | CO Trénelle | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-18-club-franciscain-trenelle/10303049
+sem par | 2024/25 | 2025-01-18 | CS Case-Pilote | RC Saint-Joseph | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-18-case-pilote-st-joseph/10303050
+sem par | 2024/25 | 2025-01-22 | Espoir de Sainte-Luce | RC Saint-Joseph | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-22-espoir-sainte-luce-st-joseph/10303014
+sem par | 2024/25 | 2025-01-22 | Golden Lion | US Diamantinoise | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-22-golden-lion-us-diamantinoise/10303040
+sem par | 2024/25 | 2025-01-22 | Club Colonial | Emulation | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-22-club-colonial-emulation/10303044
+sem par | 2024/25 | 2025-01-25 | Aiglon du Lamentin | US Diamantinoise | 3 | 0 | https://www.ogol.com.br/jogo/2025-01-25-aiglon-us-diamantinoise/10303052
+sem par | 2024/25 | 2025-01-25 | Espoir de Sainte-Luce | CS Case-Pilote | 2 | 1 | https://www.ogol.com.br/jogo/2025-01-25-espoir-sainte-luce-case-pilote/10303055
+sem par | 2024/25 | 2025-01-26 | Samaritaine | Club Franciscain | 0 | 2 | https://www.ogol.com.br/jogo/2025-01-26-as-samaritaine-club-franciscain/10303054
+sem par | 2024/25 | 2025-01-29 | RC Saint-Joseph | Club Colonial | 5 | 0 | https://www.ogol.com.br/jogo/2025-01-29-st-joseph-club-colonial/10303051
+sem par | 2024/25 | 2025-01-29 | CO Trénelle | Golden Star (Martinica) | 2 | 0 | https://www.ogol.com.br/jogo/2025-01-29-trenelle-golden-star/10303053
+sem par | 2024/25 | 2025-01-29 | Emulation | New Club (Martinica) | 3 | 2 | https://www.ogol.com.br/jogo/2025-01-29-emulation-as-new-club/10303057
+sem par | 2024/25 | 2025-01-29 | Club Péléen | Golden Lion | 1 | 1 | https://www.ogol.com.br/jogo/2025-01-29-club-peleen-golden-lion/10303056
+sem par | 2024/25 | 2025-02-08 | CS Case-Pilote | Club Colonial | 1 | 1 | https://www.ogol.com.br/jogo/2025-02-08-case-pilote-club-colonial/10303058
+sem par | 2024/25 | 2025-02-08 | Club Franciscain | Emulation | 6 | 1 | https://www.ogol.com.br/jogo/2025-02-08-club-franciscain-emulation/10303059
+sem par | 2024/25 | 2025-02-08 | Espoir de Sainte-Luce | Club Péléen | 0 | 3 | https://www.ogol.com.br/jogo/2025-02-08-espoir-sainte-luce-club-peleen/10303060
+sem par | 2024/25 | 2025-02-08 | Golden Lion | Aiglon du Lamentin | 1 | 0 | https://www.ogol.com.br/jogo/2025-02-08-golden-lion-aiglon/10303062
+sem par | 2024/25 | 2025-02-08 | New Club (Martinica) | RC Saint-Joseph | 0 | 11 | https://www.ogol.com.br/jogo/2025-02-08-as-new-club-st-joseph/10303063
+sem par | 2024/25 | 2025-02-08 | US Diamantinoise | CO Trénelle | 0 | 7 | https://www.ogol.com.br/jogo/2025-02-08-us-diamantinoise-trenelle/10303064
+sem par | 2024/25 | 2025-02-09 | Golden Star (Martinica) | Samaritaine | 1 | 1 | https://www.ogol.com.br/jogo/2025-02-09-golden-star-as-samaritaine/10303061
+sem par | 2024/25 | 2025-02-12 | RC Saint-Joseph | Club Péléen | 2 | 0 | https://www.ogol.com.br/jogo/2025-02-12-st-joseph-club-peleen/10303019
+sem par | 2024/25 | 2025-02-15 | Samaritaine | US Diamantinoise | 7 | 0 | https://www.ogol.com.br/jogo/2025-02-15-as-samaritaine-us-diamantinoise/10303065
+sem par | 2024/25 | 2025-02-15 | Club Colonial | New Club (Martinica) | 1 | 1 | https://www.ogol.com.br/jogo/2025-02-15-club-colonial-as-new-club/10303066
+sem par | 2024/25 | 2025-02-15 | RC Saint-Joseph | Club Franciscain | 0 | 0 | https://www.ogol.com.br/jogo/2025-02-15-st-joseph-club-franciscain/10303067
+sem par | 2024/25 | 2025-02-15 | Club Péléen | CS Case-Pilote | 4 | 0 | https://www.ogol.com.br/jogo/2025-02-15-club-peleen-case-pilote/10303069
+sem par | 2024/25 | 2025-02-15 | Aiglon du Lamentin | Espoir de Sainte-Luce | 1 | 1 | https://www.ogol.com.br/jogo/2025-02-15-aiglon-espoir-sainte-luce/10303070
+sem par | 2024/25 | 2025-02-15 | Emulation | Golden Star (Martinica) | 0 | 4 | https://www.ogol.com.br/jogo/2025-02-15-emulation-golden-star/10303071
+sem par | 2024/25 | 2025-02-16 | CO Trénelle | Golden Lion | 2 | 0 | https://www.ogol.com.br/jogo/2025-02-16-trenelle-golden-lion/10303068
+sem par | 2024/25 | 2025-02-22 | US Diamantinoise | Emulation | 1 | 3 | https://www.ogol.com.br/jogo/2025-02-22-us-diamantinoise-emulation/10303073
+sem par | 2024/25 | 2025-02-22 | Golden Lion | Samaritaine | 1 | 0 | https://www.ogol.com.br/jogo/2025-02-22-golden-lion-as-samaritaine/10303074
+sem par | 2024/25 | 2025-02-22 | Espoir de Sainte-Luce | CO Trénelle | 5 | 1 | https://www.ogol.com.br/jogo/2025-02-22-espoir-sainte-luce-trenelle/10303076
+sem par | 2024/25 | 2025-02-22 | Golden Star (Martinica) | RC Saint-Joseph | 1 | 3 | https://www.ogol.com.br/jogo/2025-02-22-golden-star-st-joseph/10303077
+sem par | 2024/25 | 2025-02-22 | CS Case-Pilote | New Club (Martinica) | 1 | 0 | https://www.ogol.com.br/jogo/2025-02-22-case-pilote-as-new-club/10303078
+sem par | 2024/25 | 2025-02-22 | Club Péléen | Aiglon du Lamentin | 2 | 2 | https://www.ogol.com.br/jogo/2025-02-22-club-peleen-aiglon/10303075
+sem par | 2024/25 | 2025-02-23 | Club Franciscain | Club Colonial | 0 | 0 | https://www.ogol.com.br/jogo/2025-02-23-club-franciscain-club-colonial/10303072
+sem par | 2024/25 | 2025-02-26 | Espoir de Sainte-Luce | Golden Star (Martinica) | 1 | 3 | https://www.ogol.com.br/jogo/2025-02-26-espoir-sainte-luce-golden-star/10303042
+sem par | 2024/25 | 2025-02-27 | Samaritaine | RC Saint-Joseph | 0 | 2 | https://www.ogol.com.br/jogo/2025-02-27-as-samaritaine-st-joseph/10303038
+sem par | 2024/25 | 2025-03-15 | Club Colonial | Golden Star (Martinica) | 2 | 2 | https://www.ogol.com.br/jogo/2025-03-15-club-colonial-golden-star/10303079
+sem par | 2024/25 | 2025-03-15 | Aiglon du Lamentin | CS Case-Pilote | 2 | 4 | https://www.ogol.com.br/jogo/2025-03-15-aiglon-case-pilote/10303080
+sem par | 2024/25 | 2025-03-15 | RC Saint-Joseph | US Diamantinoise | 2 | 0 | https://www.ogol.com.br/jogo/2025-03-15-st-joseph-us-diamantinoise/10303081
+sem par | 2024/25 | 2025-03-15 | Samaritaine | Espoir de Sainte-Luce | 2 | 2 | https://www.ogol.com.br/jogo/2025-03-15-as-samaritaine-espoir-sainte-luce/10303083
+sem par | 2024/25 | 2025-03-15 | New Club (Martinica) | Club Franciscain | 0 | 2 | https://www.ogol.com.br/jogo/2025-03-15-as-new-club-club-franciscain/10303084
+sem par | 2024/25 | 2025-03-15 | Emulation | Golden Lion | 0 | 2 | https://www.ogol.com.br/jogo/2025-03-15-emulation-golden-lion/10303085
+sem par | 2024/25 | 2025-03-29 | US Diamantinoise | Club Colonial | 2 | 2 | https://www.ogol.com.br/jogo/2025-03-29-us-diamantinoise-club-colonial/10303086
+sem par | 2024/25 | 2025-03-29 | Golden Lion | RC Saint-Joseph | 3 | 3 | https://www.ogol.com.br/jogo/2025-03-29-golden-lion-st-joseph/10303087
+sem par | 2024/25 | 2025-03-29 | Golden Star (Martinica) | New Club (Martinica) | 2 | 2 | https://www.ogol.com.br/jogo/2025-03-29-golden-star-as-new-club/10303088
+sem par | 2024/25 | 2025-03-29 | Aiglon du Lamentin | CO Trénelle | 2 | 1 | https://www.ogol.com.br/jogo/2025-03-29-aiglon-trenelle/10303089
+sem par | 2024/25 | 2025-03-29 | Espoir de Sainte-Luce | Emulation | 2 | 0 | https://www.ogol.com.br/jogo/2025-03-29-espoir-sainte-luce-emulation/10303090
+sem par | 2024/25 | 2025-03-29 | Club Péléen | Samaritaine | 1 | 1 | https://www.ogol.com.br/jogo/2025-03-29-club-peleen-as-samaritaine/10303091
+sem par | 2024/25 | 2025-03-29 | CS Case-Pilote | Club Franciscain | 0 | 1 | https://www.ogol.com.br/jogo/2025-03-29-case-pilote-club-franciscain/10303092
+sem par | 2024/25 | 2025-04-05 | Club Franciscain | Golden Star (Martinica) | 2 | 0 | https://www.ogol.com.br/jogo/2025-04-05-club-franciscain-golden-star/10303094
+sem par | 2024/25 | 2025-04-05 | CO Trénelle | CS Case-Pilote | 5 | 1 | https://www.ogol.com.br/jogo/2025-04-05-trenelle-case-pilote/10303095
+sem par | 2024/25 | 2025-04-05 | RC Saint-Joseph | Espoir de Sainte-Luce | 0 | 0 | https://www.ogol.com.br/jogo/2025-04-05-st-joseph-espoir-sainte-luce/10303096
+sem par | 2024/25 | 2025-04-05 | New Club (Martinica) | US Diamantinoise | 5 | 1 | https://www.ogol.com.br/jogo/2025-04-05-as-new-club-us-diamantinoise/10303097
+sem par | 2024/25 | 2025-04-05 | Samaritaine | Aiglon du Lamentin | 0 | 1 | https://www.ogol.com.br/jogo/2025-04-05-as-samaritaine-aiglon/10303098
+sem par | 2024/25 | 2025-04-06 | Emulation | Club Péléen | 1 | 0 | https://www.ogol.com.br/jogo/2025-04-06-emulation-club-peleen/10303099
+sem par | 2024/25 | 2025-04-06 | Club Colonial | Golden Lion | 0 | 3 | https://www.ogol.com.br/jogo/2025-04-06-club-colonial-golden-lion/10303093
+sem par | 2024/25 | 2025-04-12 | Espoir de Sainte-Luce | Club Colonial | 1 | 1 | https://www.ogol.com.br/jogo/2025-04-12-espoir-sainte-luce-club-colonial/10303100
+sem par | 2024/25 | 2025-04-12 | Aiglon du Lamentin | Emulation | 2 | 0 | https://www.ogol.com.br/jogo/2025-04-12-aiglon-emulation/10303101
+sem par | 2024/25 | 2025-04-12 | Golden Lion | New Club (Martinica) | 3 | 0 | https://www.ogol.com.br/jogo/2025-04-12-golden-lion-as-new-club/10303103
+sem par | 2024/25 | 2025-04-12 | US Diamantinoise | Club Franciscain | 0 | 3 | https://www.ogol.com.br/jogo/2025-04-12-us-diamantinoise-club-franciscain/10303104
+sem par | 2024/25 | 2025-04-12 | CO Trénelle | Samaritaine | 2 | 2 | https://www.ogol.com.br/jogo/2025-04-12-trenelle-as-samaritaine/10303105
+sem par | 2024/25 | 2025-04-12 | CS Case-Pilote | Golden Star (Martinica) | 4 | 2 | https://www.ogol.com.br/jogo/2025-04-12-case-pilote-golden-star/10303106
+sem par | 2024/25 | 2025-04-12 | Club Péléen | RC Saint-Joseph | 1 | 1 | https://www.ogol.com.br/jogo/2025-04-12-club-peleen-st-joseph/10303102
+sem par | 2024/25 | 2025-04-18 | CO Trénelle | Club Péléen | 1 | 0 | https://www.ogol.com.br/jogo/2025-04-18-trenelle-club-peleen/10303082
+sem par | 2024/25 | 2025-04-26 | Club Franciscain | Golden Lion | 2 | 0 | https://www.ogol.com.br/jogo/2025-04-26-club-franciscain-golden-lion/10303107
+sem par | 2024/25 | 2025-04-26 | RC Saint-Joseph | Aiglon du Lamentin | 5 | 1 | https://www.ogol.com.br/jogo/2025-04-26-st-joseph-aiglon/10303108
+sem par | 2024/25 | 2025-04-26 | New Club (Martinica) | Espoir de Sainte-Luce | 2 | 1 | https://www.ogol.com.br/jogo/2025-04-26-as-new-club-espoir-sainte-luce/10303109
+sem par | 2024/25 | 2025-04-26 | Club Colonial | Club Péléen | 1 | 2 | https://www.ogol.com.br/jogo/2025-04-26-club-colonial-club-peleen/10303110
+sem par | 2024/25 | 2025-04-26 | Samaritaine | CS Case-Pilote | 4 | 2 | https://www.ogol.com.br/jogo/2025-04-26-as-samaritaine-case-pilote/10303111
+sem par | 2024/25 | 2025-04-26 | Emulation | CO Trénelle | 0 | 2 | https://www.ogol.com.br/jogo/2025-04-26-emulation-trenelle/10303113
+sem par | 2024/25 | 2025-04-30 | Golden Star (Martinica) | US Diamantinoise | 5 | 0 | https://www.ogol.com.br/jogo/2025-04-30-golden-star-us-diamantinoise/10303112
+sem par | 2024/25 | 2025-05-03 | Aiglon du Lamentin | Club Colonial | 0 | 2 | https://www.ogol.com.br/jogo/2025-05-03-aiglon-club-colonial/10303114
+sem par | 2024/25 | 2025-05-03 | Samaritaine | Emulation | 2 | 2 | https://www.ogol.com.br/jogo/2025-05-03-as-samaritaine-emulation/10303115
+sem par | 2024/25 | 2025-05-03 | Club Péléen | New Club (Martinica) | 6 | 0 | https://www.ogol.com.br/jogo/2025-05-03-club-peleen-as-new-club/10303116
+sem par | 2024/25 | 2025-05-03 | CO Trénelle | RC Saint-Joseph | 0 | 2 | https://www.ogol.com.br/jogo/2025-05-03-trenelle-st-joseph/10303117
+sem par | 2024/25 | 2025-05-03 | Espoir de Sainte-Luce | Club Franciscain | 1 | 5 | https://www.ogol.com.br/jogo/2025-05-03-espoir-sainte-luce-club-franciscain/10303118
+sem par | 2024/25 | 2025-05-03 | CS Case-Pilote | US Diamantinoise | 1 | 9 | https://www.ogol.com.br/jogo/2025-05-03-case-pilote-us-diamantinoise/10303120
+sem par | 2024/25 | 2025-05-03 | Golden Lion | Golden Star (Martinica) | 5 | 0 | https://www.ogol.com.br/jogo/2025-05-03-golden-lion-golden-star/10303119
+sem par | 2024/25 | 2025-05-10 | Golden Star (Martinica) | Espoir de Sainte-Luce | 0 | 3 | https://www.ogol.com.br/jogo/2025-05-10-golden-star-espoir-sainte-luce/10303124
+sem par | 2024/25 | 2025-05-10 | New Club (Martinica) | Aiglon du Lamentin | 2 | 4 | https://www.ogol.com.br/jogo/2025-05-10-as-new-club-aiglon/10303125
+sem par | 2024/25 | 2025-05-10 | CS Case-Pilote | Emulation | 2 | 1 | https://www.ogol.com.br/jogo/2025-05-10-case-pilote-emulation/10303127
+sem par | 2024/25 | 2025-05-11 | Club Colonial | CO Trénelle | 3 | 5 | https://www.ogol.com.br/jogo/2025-05-11-club-colonial-trenelle/10303121
+sem par | 2024/25 | 2025-05-11 | Club Franciscain | Club Péléen | 1 | 1 | https://www.ogol.com.br/jogo/2025-05-11-club-franciscain-club-peleen/10303122
+sem par | 2024/25 | 2025-05-11 | RC Saint-Joseph | Samaritaine | 1 | 1 | https://www.ogol.com.br/jogo/2025-05-11-st-joseph-as-samaritaine/10303123
+sem par | 2024/25 | 2025-05-11 | US Diamantinoise | Golden Lion | 2 | 5 | https://www.ogol.com.br/jogo/2025-05-11-us-diamantinoise-golden-lion/10303126
+sem par | 2024/25 | 2025-05-17 | Emulation | RC Saint-Joseph | 0 | 1 | https://www.ogol.com.br/jogo/2025-05-17-emulation-st-joseph/10303128
+sem par | 2024/25 | 2025-05-17 | Club Péléen | Golden Star (Martinica) | 1 | 0 | https://www.ogol.com.br/jogo/2025-05-17-club-peleen-golden-star/10303129
+sem par | 2024/25 | 2025-05-17 | Golden Lion | CS Case-Pilote | 6 | 2 | https://www.ogol.com.br/jogo/2025-05-17-golden-lion-case-pilote/10303130
+sem par | 2024/25 | 2025-05-17 | Espoir de Sainte-Luce | US Diamantinoise | 4 | 2 | https://www.ogol.com.br/jogo/2025-05-17-espoir-sainte-luce-us-diamantinoise/10303131
+sem par | 2024/25 | 2025-05-17 | CO Trénelle | New Club (Martinica) | 2 | 1 | https://www.ogol.com.br/jogo/2025-05-17-trenelle-as-new-club/10303132
+sem par | 2024/25 | 2025-05-17 | Aiglon du Lamentin | Club Franciscain | 1 | 5 | https://www.ogol.com.br/jogo/2025-05-17-aiglon-club-franciscain/10303133
+sem par | 2024/25 | 2025-05-17 | Samaritaine | Club Colonial | 3 | 3 | https://www.ogol.com.br/jogo/2025-05-17-as-samaritaine-club-colonial/10303134
+sem par | 2023/24 | 2024-05-29 | Aiglon du Lamentin | RC Saint-Joseph | 0 | 1 | https://www.ogol.com.br/jogo/2024-05-29-aiglon-st-joseph/10302951
+sem par | 2022/23 | 2022-01-25 | Golden Star (Martinica) | Golden Lion | 1 | 2 | https://www.ogol.com.br/jogo/2022-01-25-golden-star-golden-lion/9959037
+sem par | 2022/23 | 2022-01-28 | Club Péléen | CO Trénelle | 0 | 1 | https://www.ogol.com.br/jogo/2022-01-28-club-peleen-trenelle/9959038
+sem par | 2021/22 | 2021-11-20 | Golden Lion | US Robert | 2 | 1 | https://www.ogol.com.br/jogo/2021-11-20-golden-lion-us-robert/8561517
+sem par | 2021/22 | 2021-11-20 | Olympique (Martinica) | CO Trénelle | 0 | 4 | https://www.ogol.com.br/jogo/2021-11-20-olympique-du-marin-trenelle/8561518
+sem par | 2021/22 | 2021-11-20 | Samaritaine | Eclair (Martinica) | None | None | https://www.ogol.com.br/jogo/2021-11-20-as-samaritaine-eclair/8561519
+sem par | 2021/22 | 2021-11-20 | US Diamantinoise | RC Saint-Joseph | 2 | 2 | https://www.ogol.com.br/jogo/2021-11-20-us-diamantinoise-st-joseph/8561520
+sem par | 2021/22 | 2021-11-20 | Rapid Club Lorrain | RC Rivière-Pilote | 1 | 4 | https://www.ogol.com.br/jogo/2021-11-20-rc-lorrain-riviere-pilote/8561521
+sem par | 2021/22 | 2021-11-20 | Assaut | Aiglon du Lamentin | 0 | 3 | https://www.ogol.com.br/jogo/2021-11-20-l-assaut-saint-pierre-aiglon/8561579
+sem par | 2021/22 | 2021-11-20 | Club Franciscain | CS Case-Pilote | 2 | 0 | https://www.ogol.com.br/jogo/2021-11-20-club-franciscain-case-pilote/8561580
+sem par | 2021/22 | 2021-11-20 | US Riveraine | Essor-Préchotain | 3 | 0 | https://www.ogol.com.br/jogo/2021-11-20-us-riveraine-essor-prechotain/8561581
+sem par | 2021/22 | 2021-11-20 | UJ Monnérot | New Star (Martinica) | 0 | 0 | https://www.ogol.com.br/jogo/2021-11-20-monnerot-new-star/8561582
+sem par | 2021/22 | 2021-11-20 | Golden Star (Martinica) | Club Colonial | 0 | 3 | https://www.ogol.com.br/jogo/2021-11-20-golden-star-club-colonial/8561583
+sem par | 2021/22 | 2021-12-11 | RC Rivière-Pilote | Golden Lion | 1 | 5 | https://www.ogol.com.br/jogo/2021-12-11-riviere-pilote-golden-lion/8561532
+sem par | 2021/22 | 2021-12-11 | Eclair (Martinica) | US Robert | 1 | 2 | https://www.ogol.com.br/jogo/2021-12-11-eclair-us-robert/8561533
+sem par | 2021/22 | 2021-12-11 | CO Trénelle | US Diamantinoise | 2 | 1 | https://www.ogol.com.br/jogo/2021-12-11-trenelle-us-diamantinoise/8561534
+sem par | 2021/22 | 2021-12-11 | Rapid Club Lorrain | Samaritaine | 0 | 1 | https://www.ogol.com.br/jogo/2021-12-11-rc-lorrain-as-samaritaine/8561535
+sem par | 2021/22 | 2021-12-11 | New Star (Martinica) | Assaut | 0 | 1 | https://www.ogol.com.br/jogo/2021-12-11-new-star-l-assaut-saint-pierre/8561594
+sem par | 2021/22 | 2021-12-11 | CS Case-Pilote | US Riveraine | 1 | 1 | https://www.ogol.com.br/jogo/2021-12-11-case-pilote-us-riveraine/8561595
+sem par | 2021/22 | 2021-12-11 | UJ Monnérot | Golden Star (Martinica) | 0 | 1 | https://www.ogol.com.br/jogo/2021-12-11-monnerot-golden-star/8561596
+sem par | 2021/22 | 2021-12-12 | RC Saint-Joseph | Olympique (Martinica) | 0 | 0 | https://www.ogol.com.br/jogo/2021-12-12-st-joseph-olympique-du-marin/8561536
+sem par | 2021/22 | 2021-12-18 | US Robert | RC Rivière-Pilote | 1 | 2 | https://www.ogol.com.br/jogo/2021-12-18-us-robert-riviere-pilote/8561537
+sem par | 2021/22 | 2021-12-18 | Golden Lion | RC Saint-Joseph | 2 | 1 | https://www.ogol.com.br/jogo/2021-12-18-golden-lion-st-joseph/8561538
+sem par | 2021/22 | 2021-12-18 | Olympique (Martinica) | Rapid Club Lorrain | 2 | 2 | https://www.ogol.com.br/jogo/2021-12-18-olympique-du-marin-rc-lorrain/8561539
+sem par | 2021/22 | 2021-12-18 | US Diamantinoise | Samaritaine | 1 | 1 | https://www.ogol.com.br/jogo/2021-12-18-us-diamantinoise-as-samaritaine/8561540
+sem par | 2021/22 | 2021-12-18 | CO Trénelle | Eclair (Martinica) | 4 | 1 | https://www.ogol.com.br/jogo/2021-12-18-trenelle-eclair/8561541
+sem par | 2021/22 | 2021-12-18 | Aiglon du Lamentin | New Star (Martinica) | 6 | 0 | https://www.ogol.com.br/jogo/2021-12-18-aiglon-new-star/8561599
+sem par | 2021/22 | 2021-12-18 | Assaut | Essor-Préchotain | 2 | 2 | https://www.ogol.com.br/jogo/2021-12-18-l-assaut-saint-pierre-essor-prechotain/8561600
+sem par | 2021/22 | 2021-12-18 | US Riveraine | Golden Star (Martinica) | 0 | 1 | https://www.ogol.com.br/jogo/2021-12-18-us-riveraine-golden-star/8561601
+sem par | 2021/22 | 2021-12-18 | CS Case-Pilote | Club Colonial | 0 | 2 | https://www.ogol.com.br/jogo/2021-12-18-case-pilote-club-colonial/8561602
+sem par | 2021/22 | 2021-12-19 | Club Franciscain | UJ Monnérot | 5 | 0 | https://www.ogol.com.br/jogo/2021-12-19-club-franciscain-monnerot/8561603
+sem par | 2021/22 | 2022-01-08 | CS Case-Pilote | Assaut | 1 | 0 | https://www.ogol.com.br/jogo/2022-01-08-case-pilote-l-assaut-saint-pierre/8561584
+sem par | 2021/22 | 2022-01-08 | Aiglon du Lamentin | US Riveraine | 1 | 0 | https://www.ogol.com.br/jogo/2022-01-08-aiglon-us-riveraine/8561585
+sem par | 2021/22 | 2022-01-09 | CO Trénelle | Golden Lion | 1 | 1 | https://www.ogol.com.br/jogo/2022-01-09-trenelle-golden-lion/8561522
+sem par | 2021/22 | 2022-01-09 | RC Rivière-Pilote | Samaritaine | 0 | 2 | https://www.ogol.com.br/jogo/2022-01-09-riviere-pilote-as-samaritaine/8561523
+sem par | 2021/22 | 2022-01-15 | RC Rivière-Pilote | CO Trénelle | 0 | 3 | https://www.ogol.com.br/jogo/2022-01-15-riviere-pilote-trenelle/8561542
+sem par | 2021/22 | 2022-01-15 | Samaritaine | Olympique (Martinica) | 1 | 1 | https://www.ogol.com.br/jogo/2022-01-15-as-samaritaine-olympique-du-marin/8561543
+sem par | 2021/22 | 2022-01-15 | RC Saint-Joseph | US Robert | 2 | 2 | https://www.ogol.com.br/jogo/2022-01-15-st-joseph-us-robert/8561544
+sem par | 2021/22 | 2022-01-15 | New Star (Martinica) | CS Case-Pilote | 0 | 4 | https://www.ogol.com.br/jogo/2022-01-15-new-star-case-pilote/8561604
+sem par | 2021/22 | 2022-01-22 | Samaritaine | RC Saint-Joseph | 1 | 1 | https://www.ogol.com.br/jogo/2022-01-22-as-samaritaine-st-joseph/8561527
+sem par | 2021/22 | 2022-01-22 | Olympique (Martinica) | RC Rivière-Pilote | 2 | 0 | https://www.ogol.com.br/jogo/2022-01-22-olympique-du-marin-riviere-pilote/8561528
+sem par | 2021/22 | 2022-01-22 | Golden Star (Martinica) | Essor-Préchotain | 4 | 2 | https://www.ogol.com.br/jogo/2022-01-22-golden-star-essor-prechotain/8561589
+sem par | 2021/22 | 2022-01-22 | Aiglon du Lamentin | CS Case-Pilote | 2 | 1 | https://www.ogol.com.br/jogo/2022-01-22-aiglon-case-pilote/8561590
+sem par | 2021/22 | 2022-01-29 | US Diamantinoise | Olympique (Martinica) | 2 | 0 | https://www.ogol.com.br/jogo/2022-01-29-us-diamantinoise-olympique-du-marin/8561547
+sem par | 2021/22 | 2022-01-29 | US Robert | Rapid Club Lorrain | 2 | 1 | https://www.ogol.com.br/jogo/2022-01-29-us-robert-rc-lorrain/8561548
+sem par | 2021/22 | 2022-01-29 | CO Trénelle | RC Saint-Joseph | 1 | 1 | https://www.ogol.com.br/jogo/2022-01-29-trenelle-st-joseph/8561549
+sem par | 2021/22 | 2022-01-29 | Golden Lion | Samaritaine | 1 | 0 | https://www.ogol.com.br/jogo/2022-01-29-golden-lion-as-samaritaine/8561550
+sem par | 2021/22 | 2022-01-29 | Eclair (Martinica) | RC Rivière-Pilote | 1 | 2 | https://www.ogol.com.br/jogo/2022-01-29-eclair-riviere-pilote/8561551
+sem par | 2021/22 | 2022-01-29 | US Riveraine | Club Franciscain | 1 | 1 | https://www.ogol.com.br/jogo/2022-01-29-us-riveraine-club-franciscain/8561609
+sem par | 2021/22 | 2022-01-29 | Aiglon du Lamentin | UJ Monnérot | 1 | 0 | https://www.ogol.com.br/jogo/2022-01-29-aiglon-monnerot/8561610
+sem par | 2021/22 | 2022-01-29 | Club Colonial | New Star (Martinica) | 3 | 0 | https://www.ogol.com.br/jogo/2022-01-29-club-colonial-new-star/8561611
+sem par | 2021/22 | 2022-02-02 | Essor-Préchotain | UJ Monnérot | 3 | 2 | https://www.ogol.com.br/jogo/2022-02-02-essor-prechotain-monnerot/8561586
+sem par | 2021/22 | 2022-02-02 | Club Colonial | US Riveraine | 2 | 0 | https://www.ogol.com.br/jogo/2022-02-02-club-colonial-us-riveraine/8561605
+sem par | 2021/22 | 2022-02-05 | Rapid Club Lorrain | CO Trénelle | 0 | 1 | https://www.ogol.com.br/jogo/2022-02-05-rc-lorrain-trenelle/8561552
+sem par | 2021/22 | 2022-02-05 | Olympique (Martinica) | Golden Lion | 0 | 4 | https://www.ogol.com.br/jogo/2022-02-05-olympique-du-marin-golden-lion/8561553
+sem par | 2021/22 | 2022-02-05 | Samaritaine | US Robert | 1 | 2 | https://www.ogol.com.br/jogo/2022-02-05-as-samaritaine-us-robert/8561554
+sem par | 2021/22 | 2022-02-05 | US Diamantinoise | RC Rivière-Pilote | 3 | 0 | https://www.ogol.com.br/jogo/2022-02-05-us-diamantinoise-riviere-pilote/8561555
+sem par | 2021/22 | 2022-02-05 | Golden Star (Martinica) | Aiglon du Lamentin | 0 | 0 | https://www.ogol.com.br/jogo/2022-02-05-golden-star-aiglon/8561614
+sem par | 2021/22 | 2022-02-05 | Essor-Préchotain | Club Colonial | 0 | 1 | https://www.ogol.com.br/jogo/2022-02-05-essor-prechotain-club-colonial/8561615
+sem par | 2021/22 | 2022-02-05 | US Riveraine | New Star (Martinica) | 2 | 0 | https://www.ogol.com.br/jogo/2022-02-05-us-riveraine-new-star/8561616
+sem par | 2021/22 | 2022-02-05 | UJ Monnérot | CS Case-Pilote | 1 | 3 | https://www.ogol.com.br/jogo/2022-02-05-monnerot-case-pilote/8561617
+sem par | 2021/22 | 2022-02-09 | Eclair (Martinica) | Olympique (Martinica) | 1 | 0 | https://www.ogol.com.br/jogo/2022-02-09-eclair-olympique-du-marin/8561524
+sem par | 2021/22 | 2022-02-09 | New Star (Martinica) | Golden Star (Martinica) | 0 | 0 | https://www.ogol.com.br/jogo/2022-02-09-new-star-golden-star/8561587
+sem par | 2021/22 | 2022-02-11 | Club Colonial | UJ Monnérot | 2 | 0 | https://www.ogol.com.br/jogo/2022-02-11-club-colonial-monnerot/8561619
+sem par | 2021/22 | 2022-02-12 | US Robert | Olympique (Martinica) | 0 | 0 | https://www.ogol.com.br/jogo/2022-02-12-us-robert-olympique-du-marin/8561557
+sem par | 2021/22 | 2022-02-12 | Eclair (Martinica) | Rapid Club Lorrain | 1 | 2 | https://www.ogol.com.br/jogo/2022-02-12-eclair-rc-lorrain/8561558
+sem par | 2021/22 | 2022-02-12 | RC Rivière-Pilote | RC Saint-Joseph | 2 | 3 | https://www.ogol.com.br/jogo/2022-02-12-riviere-pilote-st-joseph/8561559
+sem par | 2021/22 | 2022-02-12 | CO Trénelle | Samaritaine | 0 | 2 | https://www.ogol.com.br/jogo/2022-02-12-trenelle-as-samaritaine/8561560
+sem par | 2021/22 | 2022-02-12 | Golden Lion | US Diamantinoise | 6 | 1 | https://www.ogol.com.br/jogo/2022-02-12-golden-lion-us-diamantinoise/8561561
+sem par | 2021/22 | 2022-02-12 | Aiglon du Lamentin | Club Franciscain | 2 | 1 | https://www.ogol.com.br/jogo/2022-02-12-aiglon-club-franciscain/8561620
+sem par | 2021/22 | 2022-02-12 | New Star (Martinica) | Essor-Préchotain | 2 | 1 | https://www.ogol.com.br/jogo/2022-02-12-new-star-essor-prechotain/8561621
+sem par | 2021/22 | 2022-02-12 | CS Case-Pilote | Golden Star (Martinica) | 1 | 1 | https://www.ogol.com.br/jogo/2022-02-12-case-pilote-golden-star/8561622
+sem par | 2021/22 | 2022-02-12 | Assaut | US Riveraine | 0 | 0 | https://www.ogol.com.br/jogo/2022-02-12-l-assaut-saint-pierre-us-riveraine/8561623
+sem par | 2021/22 | 2022-02-19 | RC Saint-Joseph | Rapid Club Lorrain | 0 | 1 | https://www.ogol.com.br/jogo/2022-02-19-st-joseph-rc-lorrain/8561525
+sem par | 2021/22 | 2022-02-19 | US Robert | CO Trénelle | 0 | 3 | https://www.ogol.com.br/jogo/2022-02-19-us-robert-trenelle/8561529
+sem par | 2021/22 | 2022-02-19 | Assaut | Club Colonial | 1 | 1 | https://www.ogol.com.br/jogo/2022-02-19-l-assaut-saint-pierre-club-colonial/8561591
+sem par | 2021/22 | 2022-02-19 | US Riveraine | UJ Monnérot | 1 | 1 | https://www.ogol.com.br/jogo/2022-02-19-us-riveraine-monnerot/8561592
+sem par | 2021/22 | 2022-02-19 | Essor-Préchotain | Aiglon du Lamentin | 1 | 1 | https://www.ogol.com.br/jogo/2022-02-19-essor-prechotain-aiglon/8561606
+sem par | 2021/22 | 2022-02-19 | Club Franciscain | New Star (Martinica) | 4 | 0 | https://www.ogol.com.br/jogo/2022-02-19-club-franciscain-new-star/8561593
+sem par | 2021/22 | 2022-02-25 | Rapid Club Lorrain | Golden Lion | 2 | 4 | https://www.ogol.com.br/jogo/2022-02-25-rc-lorrain-golden-lion/8561546
+sem par | 2021/22 | 2022-02-25 | Club Colonial | Club Franciscain | 4 | 4 | https://www.ogol.com.br/jogo/2022-02-25-club-colonial-club-franciscain/8561588
+sem par | 2021/22 | 2022-02-26 | UJ Monnérot | Assaut | 0 | 2 | https://www.ogol.com.br/jogo/2022-02-26-monnerot-l-assaut-saint-pierre/8561607
+sem par | 2021/22 | 2022-02-26 | CS Case-Pilote | Essor-Préchotain | 2 | 1 | https://www.ogol.com.br/jogo/2022-02-26-case-pilote-essor-prechotain/8561612
+sem par | 2021/22 | 2022-02-26 | RC Saint-Joseph | Eclair (Martinica) | 4 | 0 | https://www.ogol.com.br/jogo/2022-02-26-st-joseph-eclair/8561556
+sem par | 2021/22 | 2022-03-05 | US Diamantinoise | Rapid Club Lorrain | 2 | 2 | https://www.ogol.com.br/jogo/2022-03-05-us-diamantinoise-rc-lorrain/8561531
+sem par | 2021/22 | 2022-03-05 | Essor-Préchotain | Club Franciscain | 0 | 9 | https://www.ogol.com.br/jogo/2022-03-05-essor-prechotain-club-franciscain/8561598
+sem par | 2021/22 | 2022-03-05 | Assaut | Golden Star (Martinica) | 1 | 2 | https://www.ogol.com.br/jogo/2022-03-05-l-assaut-saint-pierre-golden-star/8561613
+sem par | 2021/22 | 2022-03-05 | Club Colonial | Aiglon du Lamentin | 3 | 1 | https://www.ogol.com.br/jogo/2022-03-05-club-colonial-aiglon/8561597
+sem par | 2021/22 | 2022-03-12 | US Robert | US Diamantinoise | 1 | 0 | https://www.ogol.com.br/jogo/2022-03-12-us-robert-us-diamantinoise/8561526
+sem par | 2021/22 | 2022-03-16 | Eclair (Martinica) | Golden Lion | 1 | 9 | https://www.ogol.com.br/jogo/2022-03-16-eclair-golden-lion/8561530
+sem par | 2021/22 | 2022-03-18 | Aiglon du Lamentin | Assaut | 0 | 1 | https://www.ogol.com.br/jogo/2022-03-18-aiglon-l-assaut-saint-pierre/8561624
+sem par | 2021/22 | 2022-03-18 | New Star (Martinica) | UJ Monnérot | 2 | 1 | https://www.ogol.com.br/jogo/2022-03-18-new-star-monnerot/8561628
+sem par | 2021/22 | 2022-03-18 | Club Colonial | Golden Star (Martinica) | 2 | 1 | https://www.ogol.com.br/jogo/2022-03-18-club-colonial-golden-star/8561626
+sem par | 2021/22 | 2022-03-19 | US Robert | Golden Lion | 0 | 2 | https://www.ogol.com.br/jogo/2022-03-19-us-robert-golden-lion/8561562
+sem par | 2021/22 | 2022-03-19 | CS Case-Pilote | Club Franciscain | 0 | 3 | https://www.ogol.com.br/jogo/2022-03-19-case-pilote-club-franciscain/8561625
+sem par | 2021/22 | 2022-03-19 | Essor-Préchotain | US Riveraine | None | None | https://www.ogol.com.br/jogo/2022-03-19-essor-prechotain-us-riveraine/8561627
+sem par | 2021/22 | 2022-03-19 | Eclair (Martinica) | Samaritaine | 0 | 5 | https://www.ogol.com.br/jogo/2022-03-19-eclair-as-samaritaine/8561564
+sem par | 2021/22 | 2022-03-19 | RC Rivière-Pilote | Rapid Club Lorrain | 0 | 1 | https://www.ogol.com.br/jogo/2022-03-19-riviere-pilote-rc-lorrain/8561566
+sem par | 2021/22 | 2022-03-19 | RC Saint-Joseph | US Diamantinoise | 2 | 1 | https://www.ogol.com.br/jogo/2022-03-19-st-joseph-us-diamantinoise/8561565
+sem par | 2021/22 | 2022-03-23 | Golden Star (Martinica) | Club Franciscain | 0 | 2 | https://www.ogol.com.br/jogo/2022-03-23-golden-star-club-franciscain/8561608
+sem par | 2021/22 | 2022-03-25 | Eclair (Martinica) | US Diamantinoise | 1 | 1 | https://www.ogol.com.br/jogo/2022-03-25-eclair-us-diamantinoise/8561545
+sem par | 2021/22 | 2022-03-25 | Rapid Club Lorrain | RC Saint-Joseph | 1 | 1 | https://www.ogol.com.br/jogo/2022-03-25-rc-lorrain-st-joseph/8561570
+sem par | 2021/22 | 2022-03-26 | UJ Monnérot | Essor-Préchotain | 1 | 3 | https://www.ogol.com.br/jogo/2022-03-26-monnerot-essor-prechotain/8561629
+sem par | 2021/22 | 2022-03-26 | Golden Star (Martinica) | New Star (Martinica) | 1 | 1 | https://www.ogol.com.br/jogo/2022-03-26-golden-star-new-star/8561630
+sem par | 2021/22 | 2022-04-01 | CS Case-Pilote | Aiglon du Lamentin | 3 | 1 | https://www.ogol.com.br/jogo/2022-04-01-case-pilote-aiglon/8561635
+sem par | 2021/22 | 2022-04-01 | Club Colonial | Assaut | 2 | 1 | https://www.ogol.com.br/jogo/2022-04-01-club-colonial-l-assaut-saint-pierre/8561637
+sem par | 2021/22 | 2022-04-01 | New Star (Martinica) | Club Franciscain | 1 | 5 | https://www.ogol.com.br/jogo/2022-04-01-new-star-club-franciscain/8561638
+sem par | 2021/22 | 2022-04-02 | Rapid Club Lorrain | US Diamantinoise | 2 | 2 | https://www.ogol.com.br/jogo/2022-04-02-rc-lorrain-us-diamantinoise/8561576
+sem par | 2021/22 | 2022-04-02 | CO Trénelle | US Robert | 1 | 0 | https://www.ogol.com.br/jogo/2022-04-02-trenelle-us-robert/8561575
+sem par | 2021/22 | 2022-04-02 | Golden Lion | Eclair (Martinica) | 0 | 2 | https://www.ogol.com.br/jogo/2022-04-02-golden-lion-eclair/8561573
+sem par | 2021/22 | 2022-04-02 | Essor-Préchotain | Golden Star (Martinica) | 1 | 4 | https://www.ogol.com.br/jogo/2022-04-02-essor-prechotain-golden-star/8561634
+sem par | 2021/22 | 2022-04-02 | UJ Monnérot | US Riveraine | 1 | 3 | https://www.ogol.com.br/jogo/2022-04-02-monnerot-us-riveraine/8561636
+sem par | 2021/22 | 2022-04-02 | RC Saint-Joseph | Samaritaine | 1 | 2 | https://www.ogol.com.br/jogo/2022-04-02-st-joseph-as-samaritaine/8561572
+sem par | 2021/22 | 2022-04-02 | RC Rivière-Pilote | Olympique (Martinica) | 0 | 2 | https://www.ogol.com.br/jogo/2022-04-02-riviere-pilote-olympique-du-marin/8561574
+sem par | 2021/22 | 2022-04-07 | CO Trénelle | Olympique (Martinica) | 2 | 1 | https://www.ogol.com.br/jogo/2022-04-07-trenelle-olympique-du-marin/8561563
+sem par | 2021/22 | 2022-04-07 | Club Franciscain | Assaut | 3 | 1 | https://www.ogol.com.br/jogo/2022-04-07-club-franciscain-l-assaut-saint-pierre/8561618
+sem par | 2021/22 | 2022-04-09 | Aiglon du Lamentin | Club Colonial | 0 | 3 | https://www.ogol.com.br/jogo/2022-04-09-aiglon-club-colonial/8623892
+sem par | 2021/22 | 2022-04-09 | Golden Star (Martinica) | UJ Monnérot | 3 | 0 | https://www.ogol.com.br/jogo/2022-04-09-golden-star-monnerot/8623893
+sem par | 2021/22 | 2022-04-09 | US Diamantinoise | CO Trénelle | 2 | 1 | https://www.ogol.com.br/jogo/2022-04-09-us-diamantinoise-trenelle/8613342
+sem par | 2021/22 | 2022-04-09 | Golden Lion | RC Rivière-Pilote | 5 | 1 | https://www.ogol.com.br/jogo/2022-04-09-golden-lion-riviere-pilote/8561577
+sem par | 2021/22 | 2022-04-09 | US Robert | Eclair (Martinica) | 4 | 0 | https://www.ogol.com.br/jogo/2022-04-09-us-robert-eclair/8561578
+sem par | 2021/22 | 2022-04-09 | Samaritaine | Rapid Club Lorrain | 3 | 0 | https://www.ogol.com.br/jogo/2022-04-09-as-samaritaine-rc-lorrain/8613343
+sem par | 2021/22 | 2022-04-09 | Olympique (Martinica) | RC Saint-Joseph | 1 | 4 | https://www.ogol.com.br/jogo/2022-04-09-olympique-du-marin-st-joseph/8613344
+sem par | 2021/22 | 2022-04-09 | US Riveraine | CS Case-Pilote | 2 | 3 | https://www.ogol.com.br/jogo/2022-04-09-us-riveraine-case-pilote/8561639
+sem par | 2021/22 | 2022-04-09 | Assaut | New Star (Martinica) | 2 | 1 | https://www.ogol.com.br/jogo/2022-04-09-l-assaut-saint-pierre-new-star/8561640
+sem par | 2021/22 | 2022-04-09 | Club Franciscain | Essor-Préchotain | 4 | 1 | https://www.ogol.com.br/jogo/2022-04-09-club-franciscain-essor-prechotain/8623891
+sem par | 2021/22 | 2022-04-16 | Olympique (Martinica) | Eclair (Martinica) | 3 | 0 | https://www.ogol.com.br/jogo/2022-04-16-olympique-du-marin-eclair/8561567
+sem par | 2021/22 | 2022-04-16 | Samaritaine | RC Rivière-Pilote | 5 | 1 | https://www.ogol.com.br/jogo/2022-04-16-as-samaritaine-riviere-pilote/8561569
+sem par | 2021/22 | 2022-04-16 | US Diamantinoise | US Robert | 0 | 0 | https://www.ogol.com.br/jogo/2022-04-16-us-diamantinoise-us-robert/8561571
+sem par | 2021/22 | 2022-04-16 | Assaut | CS Case-Pilote | 2 | 1 | https://www.ogol.com.br/jogo/2022-04-16-l-assaut-saint-pierre-case-pilote/8561632
+sem par | 2021/22 | 2022-04-16 | US Riveraine | Aiglon du Lamentin | 0 | 1 | https://www.ogol.com.br/jogo/2022-04-16-us-riveraine-aiglon/8561633
+sem par | 2021/22 | 2022-04-16 | Club Franciscain | Club Colonial | 2 | 2 | https://www.ogol.com.br/jogo/2022-04-16-club-franciscain-club-colonial/8561631
+sem par | 2021/22 | 2022-04-23 | RC Rivière-Pilote | US Robert | 0 | 2 | https://www.ogol.com.br/jogo/2022-04-23-riviere-pilote-us-robert/8613345
+sem par | 2021/22 | 2022-04-23 | Eclair (Martinica) | CO Trénelle | 1 | 1 | https://www.ogol.com.br/jogo/2022-04-23-eclair-trenelle/8613349
+sem par | 2021/22 | 2022-04-23 | New Star (Martinica) | Aiglon du Lamentin | 1 | 1 | https://www.ogol.com.br/jogo/2022-04-23-new-star-aiglon/8623896
+sem par | 2021/22 | 2022-04-23 | Club Colonial | CS Case-Pilote | 2 | 1 | https://www.ogol.com.br/jogo/2022-04-23-club-colonial-case-pilote/8623898
+sem par | 2021/22 | 2022-04-23 | Rapid Club Lorrain | Olympique (Martinica) | 2 | 1 | https://www.ogol.com.br/jogo/2022-04-23-rc-lorrain-olympique-du-marin/8613347
+sem par | 2021/22 | 2022-04-23 | Samaritaine | US Diamantinoise | 0 | 0 | https://www.ogol.com.br/jogo/2022-04-23-as-samaritaine-us-diamantinoise/8613348
+sem par | 2021/22 | 2022-04-23 | UJ Monnérot | Club Franciscain | 0 | 3 | https://www.ogol.com.br/jogo/2022-04-23-monnerot-club-franciscain/8623895
+sem par | 2021/22 | 2022-04-23 | Golden Star (Martinica) | US Riveraine | 2 | 1 | https://www.ogol.com.br/jogo/2022-04-23-golden-star-us-riveraine/8623897
+sem par | 2021/22 | 2022-04-23 | Essor-Préchotain | Assaut | 1 | 3 | https://www.ogol.com.br/jogo/2022-04-23-essor-prechotain-l-assaut-saint-pierre/8623894
+sem par | 2021/22 | 2022-04-27 | RC Saint-Joseph | Golden Lion | 1 | 1 | https://www.ogol.com.br/jogo/2022-04-27-st-joseph-golden-lion/8613346
+sem par | 2021/22 | 2022-04-30 | CO Trénelle | RC Rivière-Pilote | 4 | 1 | https://www.ogol.com.br/jogo/2022-04-30-trenelle-riviere-pilote/8613350
+sem par | 2021/22 | 2022-04-30 | US Diamantinoise | Eclair (Martinica) | 2 | 0 | https://www.ogol.com.br/jogo/2022-04-30-us-diamantinoise-eclair/8613354
+sem par | 2021/22 | 2022-04-30 | Aiglon du Lamentin | Essor-Préchotain | 2 | 0 | https://www.ogol.com.br/jogo/2022-04-30-aiglon-essor-prechotain/8623899
+sem par | 2021/22 | 2022-04-30 | Club Franciscain | Golden Star (Martinica) | 0 | 0 | https://www.ogol.com.br/jogo/2022-04-30-club-franciscain-golden-star/8623902
+sem par | 2021/22 | 2022-04-30 | Assaut | UJ Monnérot | 0 | 0 | https://www.ogol.com.br/jogo/2022-04-30-l-assaut-saint-pierre-monnerot/8623903
+sem par | 2021/22 | 2022-04-30 | Olympique (Martinica) | Samaritaine | 1 | 1 | https://www.ogol.com.br/jogo/2022-04-30-olympique-du-marin-as-samaritaine/8613351
+sem par | 2021/22 | 2022-04-30 | US Robert | RC Saint-Joseph | 1 | 0 | https://www.ogol.com.br/jogo/2022-04-30-us-robert-st-joseph/8613352
+sem par | 2021/22 | 2022-04-30 | Golden Lion | Rapid Club Lorrain | 3 | 0 | https://www.ogol.com.br/jogo/2022-04-30-golden-lion-rc-lorrain/8613353
+sem par | 2021/22 | 2022-04-30 | CS Case-Pilote | New Star (Martinica) | 1 | 1 | https://www.ogol.com.br/jogo/2022-04-30-case-pilote-new-star/8623900
+sem par | 2021/22 | 2022-04-30 | US Riveraine | Club Colonial | 0 | 2 | https://www.ogol.com.br/jogo/2022-04-30-us-riveraine-club-colonial/8623901
+sem par | 2021/22 | 2022-05-07 | Rapid Club Lorrain | US Robert | 0 | 1 | https://www.ogol.com.br/jogo/2022-05-07-rc-lorrain-us-robert/8613356
+sem par | 2021/22 | 2022-05-07 | RC Rivière-Pilote | Eclair (Martinica) | 2 | 1 | https://www.ogol.com.br/jogo/2022-05-07-riviere-pilote-eclair/8613359
+sem par | 2021/22 | 2022-05-07 | Club Franciscain | US Riveraine | 2 | 1 | https://www.ogol.com.br/jogo/2022-05-07-club-franciscain-us-riveraine/8623904
+sem par | 2021/22 | 2022-05-07 | Golden Star (Martinica) | Assaut | 1 | 1 | https://www.ogol.com.br/jogo/2022-05-07-golden-star-l-assaut-saint-pierre/8623907
+sem par | 2021/22 | 2022-05-07 | New Star (Martinica) | Club Colonial | 0 | 0 | https://www.ogol.com.br/jogo/2022-05-07-new-star-club-colonial/8623908
+sem par | 2021/22 | 2022-05-07 | Olympique (Martinica) | US Diamantinoise | 1 | 1 | https://www.ogol.com.br/jogo/2022-05-07-olympique-du-marin-us-diamantinoise/8613355
+sem par | 2021/22 | 2022-05-07 | RC Saint-Joseph | CO Trénelle | 0 | 1 | https://www.ogol.com.br/jogo/2022-05-07-st-joseph-trenelle/8613357
+sem par | 2021/22 | 2022-05-07 | UJ Monnérot | Aiglon du Lamentin | 1 | 2 | https://www.ogol.com.br/jogo/2022-05-07-monnerot-aiglon/8623905
+sem par | 2021/22 | 2022-05-07 | Essor-Préchotain | CS Case-Pilote | 4 | 2 | https://www.ogol.com.br/jogo/2022-05-07-essor-prechotain-case-pilote/8623906
+sem par | 2021/22 | 2022-05-08 | Samaritaine | Golden Lion | 1 | 4 | https://www.ogol.com.br/jogo/2022-05-08-as-samaritaine-golden-lion/8613358
+sem par | 2021/22 | 2022-05-12 | Golden Lion | CO Trénelle | 1 | 1 | https://www.ogol.com.br/jogo/2022-05-12-golden-lion-trenelle/8561568
+sem par | 2021/22 | 2022-05-14 | CO Trénelle | Rapid Club Lorrain | 2 | 1 | https://www.ogol.com.br/jogo/2022-05-14-trenelle-rc-lorrain/8613360
+sem par | 2021/22 | 2022-05-14 | Golden Lion | Olympique (Martinica) | 4 | 2 | https://www.ogol.com.br/jogo/2022-05-14-golden-lion-olympique-du-marin/8613361
+sem par | 2021/22 | 2022-05-14 | US Robert | Samaritaine | 1 | 0 | https://www.ogol.com.br/jogo/2022-05-14-us-robert-as-samaritaine/8613362
+sem par | 2021/22 | 2022-05-14 | RC Rivière-Pilote | US Diamantinoise | 1 | 3 | https://www.ogol.com.br/jogo/2022-05-14-riviere-pilote-us-diamantinoise/8613363
+sem par | 2021/22 | 2022-05-14 | Eclair (Martinica) | RC Saint-Joseph | 0 | 4 | https://www.ogol.com.br/jogo/2022-05-14-eclair-st-joseph/8613364
+sem par | 2021/22 | 2022-05-14 | New Star (Martinica) | US Riveraine | 1 | 1 | https://www.ogol.com.br/jogo/2022-05-14-new-star-us-riveraine/8623909
+sem par | 2021/22 | 2022-05-14 | Assaut | Club Franciscain | 3 | 4 | https://www.ogol.com.br/jogo/2022-05-14-l-assaut-saint-pierre-club-franciscain/8623911
+sem par | 2021/22 | 2022-05-14 | Aiglon du Lamentin | Golden Star (Martinica) | 4 | 1 | https://www.ogol.com.br/jogo/2022-05-14-aiglon-golden-star/8623912
+sem par | 2021/22 | 2022-05-14 | Club Colonial | Essor-Préchotain | 7 | 1 | https://www.ogol.com.br/jogo/2022-05-14-club-colonial-essor-prechotain/8623913
+sem par | 2021/22 | 2022-05-21 | Olympique (Martinica) | US Robert | 1 | 2 | https://www.ogol.com.br/jogo/2022-05-21-olympique-du-marin-us-robert/8613365
+sem par | 2021/22 | 2022-05-21 | Rapid Club Lorrain | Eclair (Martinica) | None | None | https://www.ogol.com.br/jogo/2022-05-21-rc-lorrain-eclair/8613366
+sem par | 2021/22 | 2022-05-21 | RC Saint-Joseph | RC Rivière-Pilote | 1 | 1 | https://www.ogol.com.br/jogo/2022-05-21-st-joseph-riviere-pilote/8613367
+sem par | 2021/22 | 2022-05-21 | Samaritaine | CO Trénelle | 2 | 1 | https://www.ogol.com.br/jogo/2022-05-21-as-samaritaine-trenelle/8613368
+sem par | 2021/22 | 2022-05-21 | US Diamantinoise | Golden Lion | 1 | 1 | https://www.ogol.com.br/jogo/2022-05-21-us-diamantinoise-golden-lion/8613369
+sem par | 2021/22 | 2022-05-21 | Golden Star (Martinica) | CS Case-Pilote | 0 | 1 | https://www.ogol.com.br/jogo/2022-05-21-golden-star-case-pilote/8623914
+sem par | 2021/22 | 2022-05-21 | Club Franciscain | Aiglon du Lamentin | 1 | 2 | https://www.ogol.com.br/jogo/2022-05-21-club-franciscain-aiglon/8623915
+sem par | 2021/22 | 2022-05-21 | UJ Monnérot | Club Colonial | 0 | 5 | https://www.ogol.com.br/jogo/2022-05-21-monnerot-club-colonial/8623916
+sem par | 2021/22 | 2022-05-21 | Essor-Préchotain | New Star (Martinica) | 1 | 0 | https://www.ogol.com.br/jogo/2022-05-21-essor-prechotain-new-star/8623917
+sem par | 2021/22 | 2022-05-21 | US Riveraine | Assaut | 2 | 1 | https://www.ogol.com.br/jogo/2022-05-21-us-riveraine-l-assaut-saint-pierre/8623918
+sem par | 2021/22 | 2022-06-02 | CS Case-Pilote | UJ Monnérot | None | None | https://www.ogol.com.br/jogo/2022-06-02-case-pilote-monnerot/8623910
+sem par | 2021/22 | 2022-06-18 | Rapid Club Lorrain | New Star (Martinica) | 4 | 3 | https://www.ogol.com.br/jogo/2022-06-18-rc-lorrain-new-star/8887190
+sem par | 2021/22 | 2022-06-18 | AS Morne-des-Esses | Good Luck | 0 | 2 | https://www.ogol.com.br/jogo/2022-06-18-morne-esses-good-luck/8887192
+sem par | 2021/22 | 2022-06-18 | US Riveraine | Olympique (Martinica) | 2 | 3 | https://www.ogol.com.br/jogo/2022-06-18-us-riveraine-olympique-du-marin/8887191
+sem par | 2021/22 | 2022-06-25 | Olympique (Martinica) | AC Vert-Pré | 1 | 2 | https://www.ogol.com.br/jogo/2022-06-25-olympique-du-marin-ac-vert-pre/8887195
+sem par | 2021/22 | 2022-06-26 | Rapid Club Lorrain | Good Luck | 0 | 0 | https://www.ogol.com.br/jogo/2022-06-26-rc-lorrain-good-luck/8887194
+sem par | 2017/18 | 2017-09-23 | Good Luck | New Star (Martinica) | 2 | 2 | https://www.ogol.com.br/jogo/2017-09-23-good-luck-new-star/6057310
+sem par | 2017/18 | 2017-09-23 | Samaritaine | RC Rivière-Pilote | 3 | 2 | https://www.ogol.com.br/jogo/2017-09-23-as-samaritaine-riviere-pilote/6057311
+sem par | 2017/18 | 2017-09-23 | JS Eucalyptus | Club Colonial | 1 | 2 | https://www.ogol.com.br/jogo/2017-09-23-eucalyptus-club-colonial/6057312
+sem par | 2017/18 | 2017-09-23 | Golden Lion | Aiglon du Lamentin | 2 | 3 | https://www.ogol.com.br/jogo/2017-09-23-golden-lion-aiglon/6057313
+sem par | 2017/18 | 2017-09-23 | Essor-Préchotain | Golden Star (Martinica) | 2 | 2 | https://www.ogol.com.br/jogo/2017-09-23-essor-prechotain-golden-star/6057314
+sem par | 2017/18 | 2017-09-23 | CS Case-Pilote | RC Saint-Joseph | 3 | 0 | https://www.ogol.com.br/jogo/2017-09-23-case-pilote-st-joseph/6057315
+sem par | 2017/18 | 2017-09-23 | Emulation | Club Franciscain | 1 | 2 | https://www.ogol.com.br/jogo/2017-09-23-emulation-club-franciscain/6057316
+sem par | 2014/15 | 2014-12-06 | US Marinoise | Club Franciscain | 0 | 0 | https://www.ogol.com.br/jogo/2014-12-06-us-marinoise-club-franciscain/4447650
+sem par | 2012/13 | 2013-05-06 | Club Franciscain | Golden Lion | 5 | 2 | https://www.ogol.com.br/jogo/2013-05-06-club-franciscain-golden-lion/2513257
+sem par | 2011/12 | 2011-12-03 | Golden Star (Martinica) | Emulation | 3 | 2 | https://www.ogol.com.br/jogo/2011-12-03-golden-star-emulation/2025097
+sem par | 2011/12 | 2011-12-03 | Golden Lion | Essor-Préchotain | 4 | 4 | https://www.ogol.com.br/jogo/2011-12-03-golden-lion-essor-prechotain/2025098
+sem par | 2011/12 | 2011-12-03 | Club Franciscain | CS Case-Pilote | 3 | 2 | https://www.ogol.com.br/jogo/2011-12-03-club-franciscain-case-pilote/2025099
+sem par | 2011/12 | 2011-12-03 | US Marinoise | US Robert | 1 | 1 | https://www.ogol.com.br/jogo/2011-12-03-us-marinoise-us-robert/2025100
+sem par | 2011/12 | 2011-12-03 | US Diamantinoise | Etoile de Basse-Pointe | 3 | 1 | https://www.ogol.com.br/jogo/2011-12-03-us-diamantinoise-as-etoile/2025101
+sem par | 2011/12 | 2011-12-03 | RC Rivière-Pilote | La Gauloise de Trinité | 4 | 2 | https://www.ogol.com.br/jogo/2011-12-03-riviere-pilote-gauloise/2025102
+sem par | 2011/12 | 2011-12-03 | Aiglon du Lamentin | Club Colonial | 4 | 2 | https://www.ogol.com.br/jogo/2011-12-03-aiglon-club-colonial/2025103

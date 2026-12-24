@@ -151,3 +151,12 @@ RC5-149,SA5-N01,arg-2,baixa,coleta-sulamerica
 RC5-150,SA5-N02,arg-1,media,coleta-sulamerica
 RC5-151,SA5-N03,arg-3,baixa,coleta-sulamerica
 RC5-152,SA6-N01,col-copa,baixa,coleta-sulamerica
+RC5-153,CC9-N01,atg-1,baixa,coleta-concacaf
+RC5-154,CC9-N02,vin-1,baixa,coleta-concacaf
+RC5-155,CC7-N01,dom-1,baixa,coleta-concacaf
+RC5-156,CC7-N02,dom-1,baixa,coleta-concacaf
+RC5-157,CC6-N01,sur-1,media,coleta-concacaf
+RC5-158,CC6-N02,mex-1,media,coleta-concacaf
+RC5-159,CC6-N03,crc-1; hon-1; gua-1; slv-1; tri-1; blz-1; cay-1,baixa,coleta-concacaf
+RC5-160,CC6-N04,jam-1,baixa,coleta-concacaf
+RC5-161,CC6-N06,hai-1; sur-1,baixa,coleta-concacaf

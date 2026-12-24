@@ -1,0 +1,586 @@
+{'sem par no pacote': 579, 'casados': 517, 'placar igual': 517, 'casado com jogo sem data': 1}
+sem par por temporada: {'2017/18': 11, '2018/19': 22, '2021/22': 180, '2022/23': 2, '2024/25': 182, '2025/26': 182}
+casados 1944/45 {'casados': 1, 'placar igual': 1} datas (ogol - pacote, dias): {}
+casados 2017/18 {'casados': 171, 'placar igual': 171} datas (ogol - pacote, dias): {-8: 1, -7: 1, -1: 13, 0: 132, 1: 22, 3: 1, 10: 1}
+casados 2018/19 {'casados': 160, 'placar igual': 160} datas (ogol - pacote, dias): {-7: 6, -4: 1, -1: 70, 0: 78, 1: 5}
+casados 2021/22 {'casados': 11, 'placar igual': 11} datas (ogol - pacote, dias): {0: 10, 1: 1}
+casados 2022/23 {'casados': 174, 'placar igual': 174} datas (ogol - pacote, dias): {0: 174}
+sem par | 2025/26 | 2025-08-30 | AS Le Moule | Etoile de Morne-à-l'Eau | 1 | 1 | https://www.ogol.com.br/jogo/2025-08-30-as-le-moule-etoile-morne/11393150
+sem par | 2025/26 | 2025-08-30 | La Gauloise de Basse-Terre | SC Baie-Mahault | 3 | 0 | https://www.ogol.com.br/jogo/2025-08-30-la-gauloise-sc-baie-mahault/11393149
+sem par | 2025/26 | 2025-08-30 | Arsenal (Guadalupe) | CS Moulien | 3 | 2 | https://www.ogol.com.br/jogo/2025-08-30-arsenal-club-de-petit-bourg-cs-moulien/11393152
+sem par | 2025/26 | 2025-08-31 | Jeunesse Evolution | Siroco | 1 | 1 | https://www.ogol.com.br/jogo/2025-08-31-jeunesse-evolution-siroco-les-abymes/11393153
+sem par | 2025/26 | 2025-08-31 | Dynamo | AS Gosier | 0 | 1 | https://www.ogol.com.br/jogo/2025-08-31-dynamo-le-moule-as-gosier/11488480
+sem par | 2025/26 | 2025-08-31 | Stade Lamentinois | AO Gourbeyrienne | 0 | 1 | https://www.ogol.com.br/jogo/2025-08-31-stade-lamentinois-ao-gourbeyrienne/11393148
+sem par | 2025/26 | 2025-09-06 | Etoile de Morne-à-l'Eau | Jeunesse Evolution | 2 | 1 | https://www.ogol.com.br/jogo/2025-09-06-etoile-morne-jeunesse-evolution/11393156
+sem par | 2025/26 | 2025-09-06 | La Gauloise de Basse-Terre | Stade Lamentinois | 3 | 0 | https://www.ogol.com.br/jogo/2025-09-06-la-gauloise-stade-lamentinois/11393154
+sem par | 2025/26 | 2025-09-07 | Siroco | Amical Club | 2 | 0 | https://www.ogol.com.br/jogo/2025-09-07-siroco-les-abymes-amical-club/11393155
+sem par | 2025/26 | 2025-09-07 | AS Gosier | AS Le Moule | 3 | 1 | https://www.ogol.com.br/jogo/2025-09-07-as-gosier-as-le-moule/11393157
+sem par | 2025/26 | 2025-09-07 | SC Baie-Mahault | Dynamo | 1 | 1 | https://www.ogol.com.br/jogo/2025-09-07-sc-baie-mahault-dynamo-le-moule/11393159
+sem par | 2025/26 | 2025-09-07 | CS Moulien | AO Gourbeyrienne | 3 | 0 | https://www.ogol.com.br/jogo/2025-09-07-cs-moulien-ao-gourbeyrienne/11393160
+sem par | 2025/26 | 2025-09-11 | CERFA | Amical Club | 2 | 1 | https://www.ogol.com.br/jogo/2025-09-11-cerfa-fc-amical-club/11393151
+sem par | 2025/26 | 2025-09-20 | Arsenal (Guadalupe) | Siroco | 3 | 4 | https://www.ogol.com.br/jogo/2025-09-20-arsenal-club-de-petit-bourg-siroco-les-abymes/11393161
+sem par | 2025/26 | 2025-09-20 | Dynamo | La Gauloise de Basse-Terre | 0 | 1 | https://www.ogol.com.br/jogo/2025-09-20-dynamo-le-moule-la-gauloise/11393164
+sem par | 2025/26 | 2025-09-20 | Amical Club | Etoile de Morne-à-l'Eau | 1 | 2 | https://www.ogol.com.br/jogo/2025-09-20-amical-club-etoile-morne/11558024
+sem par | 2025/26 | 2025-09-20 | Stade Lamentinois | CS Moulien | 2 | 2 | https://www.ogol.com.br/jogo/2025-09-20-stade-lamentinois-cs-moulien/11558025
+sem par | 2025/26 | 2025-09-21 | Jeunesse Evolution | AS Gosier | 2 | 1 | https://www.ogol.com.br/jogo/2025-09-21-jeunesse-evolution-as-gosier/11558026
+sem par | 2025/26 | 2025-09-21 | AO Gourbeyrienne | CERFA | 3 | 2 | https://www.ogol.com.br/jogo/2025-09-21-ao-gourbeyrienne-cerfa-fc/11393162
+sem par | 2025/26 | 2025-09-27 | CERFA | Arsenal (Guadalupe) | 0 | 3 | https://www.ogol.com.br/jogo/2025-09-27-cerfa-fc-arsenal-club-de-petit-bourg/11393158
+sem par | 2025/26 | 2025-10-02 | AS Le Moule | SC Baie-Mahault | 1 | 5 | https://www.ogol.com.br/jogo/2025-10-02-as-le-moule-sc-baie-mahault/11393163
+sem par | 2025/26 | 2025-10-04 | CERFA | CS Moulien | 1 | 4 | https://www.ogol.com.br/jogo/2025-10-04-cerfa-fc-cs-moulien/11393166
+sem par | 2025/26 | 2025-10-04 | La Gauloise de Basse-Terre | AS Le Moule | 6 | 2 | https://www.ogol.com.br/jogo/2025-10-04-la-gauloise-as-le-moule/11393167
+sem par | 2025/26 | 2025-10-05 | Etoile de Morne-à-l'Eau | Arsenal (Guadalupe) | 2 | 3 | https://www.ogol.com.br/jogo/2025-10-05-etoile-morne-arsenal-club-de-petit-bourg/11393165
+sem par | 2025/26 | 2025-10-05 | SC Baie-Mahault | Jeunesse Evolution | 1 | 0 | https://www.ogol.com.br/jogo/2025-10-05-sc-baie-mahault-jeunesse-evolution/11393168
+sem par | 2025/26 | 2025-10-05 | Siroco | AO Gourbeyrienne | 2 | 0 | https://www.ogol.com.br/jogo/2025-10-05-siroco-les-abymes-ao-gourbeyrienne/11558027
+sem par | 2025/26 | 2025-10-05 | AS Gosier | Amical Club | 3 | 1 | https://www.ogol.com.br/jogo/2025-10-05-as-gosier-amical-club/11558028
+sem par | 2025/26 | 2025-10-05 | Dynamo | Stade Lamentinois | 1 | 0 | https://www.ogol.com.br/jogo/2025-10-05-dynamo-le-moule-stade-lamentinois/11393169
+sem par | 2025/26 | 2025-10-16 | Siroco | CERFA | 3 | 2 | https://www.ogol.com.br/jogo/2025-10-16-siroco-les-abymes-cerfa-fc/11558031
+sem par | 2025/26 | 2025-10-18 | AS Le Moule | Dynamo | 2 | 3 | https://www.ogol.com.br/jogo/2025-10-18-as-le-moule-dynamo-le-moule/11393170
+sem par | 2025/26 | 2025-10-18 | Amical Club | SC Baie-Mahault | 0 | 1 | https://www.ogol.com.br/jogo/2025-10-18-amical-club-sc-baie-mahault/11393171
+sem par | 2025/26 | 2025-10-18 | Arsenal (Guadalupe) | AS Gosier | 1 | 5 | https://www.ogol.com.br/jogo/2025-10-18-arsenal-club-de-petit-bourg-as-gosier/11393172
+sem par | 2025/26 | 2025-10-19 | CS Moulien | Siroco | 1 | 1 | https://www.ogol.com.br/jogo/2025-10-19-cs-moulien-siroco-les-abymes/11393173
+sem par | 2025/26 | 2025-10-19 | Jeunesse Evolution | La Gauloise de Basse-Terre | 1 | 3 | https://www.ogol.com.br/jogo/2025-10-19-jeunesse-evolution-la-gauloise/11393174
+sem par | 2025/26 | 2025-10-19 | AO Gourbeyrienne | Etoile de Morne-à-l'Eau | 0 | 2 | https://www.ogol.com.br/jogo/2025-10-19-ao-gourbeyrienne-etoile-morne/11393175
+sem par | 2025/26 | 2025-10-25 | Dynamo | Jeunesse Evolution | 3 | 0 | https://www.ogol.com.br/jogo/2025-10-25-dynamo-le-moule-jeunesse-evolution/11393177
+sem par | 2025/26 | 2025-10-25 | AS Gosier | AO Gourbeyrienne | 4 | 1 | https://www.ogol.com.br/jogo/2025-10-25-as-gosier-ao-gourbeyrienne/11393176
+sem par | 2025/26 | 2025-10-25 | AS Le Moule | Stade Lamentinois | 2 | 0 | https://www.ogol.com.br/jogo/2025-10-25-as-le-moule-stade-lamentinois/11393180
+sem par | 2025/26 | 2025-10-25 | SC Baie-Mahault | Arsenal (Guadalupe) | 1 | 2 | https://www.ogol.com.br/jogo/2025-10-25-sc-baie-mahault-arsenal-club-de-petit-bourg/11558030
+sem par | 2025/26 | 2025-10-30 | Etoile de Morne-à-l'Eau | CS Moulien | 1 | 1 | https://www.ogol.com.br/jogo/2025-10-30-etoile-morne-cs-moulien/11393179
+sem par | 2025/26 | 2025-10-31 | La Gauloise de Basse-Terre | Amical Club | 4 | 0 | https://www.ogol.com.br/jogo/2025-10-31-la-gauloise-amical-club/11393178
+sem par | 2025/26 | 2025-11-08 | CERFA | Etoile de Morne-à-l'Eau | 2 | 2 | https://www.ogol.com.br/jogo/2025-11-08-cerfa-fc-etoile-morne/11393181
+sem par | 2025/26 | 2025-11-08 | Amical Club | Dynamo | 0 | 2 | https://www.ogol.com.br/jogo/2025-11-08-amical-club-dynamo-le-moule/11393182
+sem par | 2025/26 | 2025-11-08 | Arsenal (Guadalupe) | La Gauloise de Basse-Terre | 1 | 1 | https://www.ogol.com.br/jogo/2025-11-08-arsenal-club-de-petit-bourg-la-gauloise/11393183
+sem par | 2025/26 | 2025-11-08 | Stade Lamentinois | Siroco | 2 | 1 | https://www.ogol.com.br/jogo/2025-11-08-stade-lamentinois-siroco-les-abymes/11393184
+sem par | 2025/26 | 2025-11-09 | CS Moulien | AS Gosier | 2 | 3 | https://www.ogol.com.br/jogo/2025-11-09-cs-moulien-as-gosier/11393185
+sem par | 2025/26 | 2025-11-09 | Jeunesse Evolution | AS Le Moule | 1 | 1 | https://www.ogol.com.br/jogo/2025-11-09-jeunesse-evolution-as-le-moule/11558032
+sem par | 2025/26 | 2025-11-09 | AO Gourbeyrienne | SC Baie-Mahault | 0 | 2 | https://www.ogol.com.br/jogo/2025-11-09-ao-gourbeyrienne-sc-baie-mahault/11393186
+sem par | 2025/26 | 2025-11-15 | Jeunesse Evolution | Stade Lamentinois | 2 | 1 | https://www.ogol.com.br/jogo/2025-11-15-jeunesse-evolution-stade-lamentinois/11393194
+sem par | 2025/26 | 2025-11-15 | Etoile de Morne-à-l'Eau | Siroco | 2 | 0 | https://www.ogol.com.br/jogo/2025-11-15-etoile-morne-siroco-les-abymes/11393195
+sem par | 2025/26 | 2025-11-15 | Dynamo | Arsenal (Guadalupe) | 1 | 2 | https://www.ogol.com.br/jogo/2025-11-15-dynamo-le-moule-arsenal-club-de-petit-bourg/11558034
+sem par | 2025/26 | 2025-11-16 | La Gauloise de Basse-Terre | AO Gourbeyrienne | 0 | 0 | https://www.ogol.com.br/jogo/2025-11-16-la-gauloise-ao-gourbeyrienne/11393196
+sem par | 2025/26 | 2025-11-16 | AS Le Moule | Amical Club | 2 | 1 | https://www.ogol.com.br/jogo/2025-11-16-as-le-moule-amical-club/11393197
+sem par | 2025/26 | 2025-11-19 | Stade Lamentinois | CERFA | 3 | 1 | https://www.ogol.com.br/jogo/2025-11-19-stade-lamentinois-cerfa-fc/11558029
+sem par | 2025/26 | 2025-11-22 | CERFA | SC Baie-Mahault | 0 | 3 | https://www.ogol.com.br/jogo/2025-11-22-cerfa-fc-sc-baie-mahault/11393198
+sem par | 2025/26 | 2025-11-22 | CS Moulien | La Gauloise de Basse-Terre | 0 | 0 | https://www.ogol.com.br/jogo/2025-11-22-cs-moulien-la-gauloise/11393199
+sem par | 2025/26 | 2025-11-22 | Siroco | AS Gosier | 2 | 2 | https://www.ogol.com.br/jogo/2025-11-22-siroco-les-abymes-as-gosier/11393203
+sem par | 2025/26 | 2025-11-22 | Amical Club | Jeunesse Evolution | 3 | 2 | https://www.ogol.com.br/jogo/2025-11-22-amical-club-jeunesse-evolution/11393200
+sem par | 2025/26 | 2025-11-22 | Stade Lamentinois | Etoile de Morne-à-l'Eau | 0 | 3 | https://www.ogol.com.br/jogo/2025-11-22-stade-lamentinois-etoile-morne/11393201
+sem par | 2025/26 | 2025-11-22 | Arsenal (Guadalupe) | AS Le Moule | 4 | 0 | https://www.ogol.com.br/jogo/2025-11-22-arsenal-club-de-petit-bourg-as-le-moule/11393202
+sem par | 2025/26 | 2025-11-23 | AO Gourbeyrienne | Dynamo | 1 | 3 | https://www.ogol.com.br/jogo/2025-11-23-ao-gourbeyrienne-dynamo-le-moule/11393204
+sem par | 2025/26 | 2025-11-26 | AS Gosier | CERFA | 5 | 1 | https://www.ogol.com.br/jogo/2025-11-26-as-gosier-cerfa-fc/11558033
+sem par | 2025/26 | 2025-11-29 | Dynamo | CS Moulien | 2 | 1 | https://www.ogol.com.br/jogo/2025-11-29-dynamo-le-moule-cs-moulien/11393206
+sem par | 2025/26 | 2025-11-29 | Amical Club | Stade Lamentinois | 3 | 1 | https://www.ogol.com.br/jogo/2025-11-29-amical-club-stade-lamentinois/11393208
+sem par | 2025/26 | 2025-11-30 | AS Le Moule | AO Gourbeyrienne | 2 | 1 | https://www.ogol.com.br/jogo/2025-11-30-as-le-moule-ao-gourbeyrienne/11393209
+sem par | 2025/26 | 2025-11-30 | SC Baie-Mahault | Siroco | 1 | 1 | https://www.ogol.com.br/jogo/2025-11-30-sc-baie-mahault-siroco-les-abymes/11393210
+sem par | 2025/26 | 2025-12-04 | Jeunesse Evolution | Arsenal (Guadalupe) | 3 | 2 | https://www.ogol.com.br/jogo/2025-12-04-jeunesse-evolution-arsenal-club-de-petit-bourg/11393205
+sem par | 2025/26 | 2025-12-04 | AS Le Moule | CERFA | 3 | 0 | https://www.ogol.com.br/jogo/2025-12-04-as-le-moule-cerfa-fc/11393188
+sem par | 2025/26 | 2025-12-06 | Etoile de Morne-à-l'Eau | SC Baie-Mahault | 1 | 2 | https://www.ogol.com.br/jogo/2025-12-06-etoile-morne-sc-baie-mahault/11393212
+sem par | 2025/26 | 2025-12-06 | Arsenal (Guadalupe) | Amical Club | 2 | 0 | https://www.ogol.com.br/jogo/2025-12-06-arsenal-club-de-petit-bourg-amical-club/11393215
+sem par | 2025/26 | 2025-12-06 | Stade Lamentinois | AS Gosier | 0 | 3 | https://www.ogol.com.br/jogo/2025-12-06-stade-lamentinois-as-gosier/11393216
+sem par | 2025/26 | 2025-12-07 | Siroco | La Gauloise de Basse-Terre | 1 | 2 | https://www.ogol.com.br/jogo/2025-12-07-siroco-les-abymes-la-gauloise/11393217
+sem par | 2025/26 | 2025-12-07 | CS Moulien | AS Le Moule | 0 | 1 | https://www.ogol.com.br/jogo/2025-12-07-cs-moulien-as-le-moule/11393214
+sem par | 2025/26 | 2025-12-07 | AO Gourbeyrienne | Jeunesse Evolution | 1 | 0 | https://www.ogol.com.br/jogo/2025-12-07-ao-gourbeyrienne-jeunesse-evolution/11393218
+sem par | 2025/26 | 2025-12-10 | SC Baie-Mahault | CS Moulien | 1 | 0 | https://www.ogol.com.br/jogo/2025-12-10-sc-baie-mahault-cs-moulien/11558035
+sem par | 2025/26 | 2025-12-13 | Jeunesse Evolution | CS Moulien | 0 | 1 | https://www.ogol.com.br/jogo/2025-12-13-jeunesse-evolution-cs-moulien/11393192
+sem par | 2025/26 | 2025-12-13 | SC Baie-Mahault | AS Gosier | 0 | 1 | https://www.ogol.com.br/jogo/2025-12-13-sc-baie-mahault-as-gosier/11393190
+sem par | 2025/26 | 2025-12-13 | La Gauloise de Basse-Terre | Etoile de Morne-à-l'Eau | 0 | 0 | https://www.ogol.com.br/jogo/2025-12-13-la-gauloise-etoile-morne/11393187
+sem par | 2025/26 | 2025-12-13 | Arsenal (Guadalupe) | Stade Lamentinois | 0 | 1 | https://www.ogol.com.br/jogo/2025-12-13-arsenal-club-de-petit-bourg-stade-lamentinois/11393191
+sem par | 2025/26 | 2025-12-13 | Amical Club | AO Gourbeyrienne | 0 | 0 | https://www.ogol.com.br/jogo/2025-12-13-amical-club-ao-gourbeyrienne/11393193
+sem par | 2025/26 | 2025-12-14 | Dynamo | Siroco | 0 | 2 | https://www.ogol.com.br/jogo/2025-12-14-dynamo-le-moule-siroco-les-abymes/11393189
+sem par | 2025/26 | 2025-12-20 | Etoile de Morne-à-l'Eau | Dynamo | 1 | 1 | https://www.ogol.com.br/jogo/2025-12-20-etoile-morne-dynamo-le-moule/11393220
+sem par | 2025/26 | 2025-12-20 | AO Gourbeyrienne | Arsenal (Guadalupe) | 1 | 1 | https://www.ogol.com.br/jogo/2025-12-20-ao-gourbeyrienne-arsenal-club-de-petit-bourg/11393225
+sem par | 2025/26 | 2025-12-21 | CS Moulien | Amical Club | 2 | 1 | https://www.ogol.com.br/jogo/2025-12-21-cs-moulien-amical-club/11393223
+sem par | 2025/26 | 2025-12-21 | Siroco | AS Le Moule | 1 | 1 | https://www.ogol.com.br/jogo/2025-12-21-siroco-les-abymes-as-le-moule/11393224
+sem par | 2025/26 | 2026-01-10 | Dynamo | SC Baie-Mahault | 0 | 0 | https://www.ogol.com.br/jogo/2026-01-10-dynamo-le-moule-sc-baie-mahault/11393227
+sem par | 2025/26 | 2026-01-10 | Jeunesse Evolution | Etoile de Morne-à-l'Eau | 1 | 1 | https://www.ogol.com.br/jogo/2026-01-10-jeunesse-evolution-etoile-morne/11393231
+sem par | 2025/26 | 2026-01-10 | Arsenal (Guadalupe) | CERFA | 1 | 1 | https://www.ogol.com.br/jogo/2026-01-10-arsenal-club-de-petit-bourg-cerfa-fc/11393228
+sem par | 2025/26 | 2026-01-10 | Amical Club | Siroco | 1 | 2 | https://www.ogol.com.br/jogo/2026-01-10-amical-club-siroco-les-abymes/11393229
+sem par | 2025/26 | 2026-01-10 | Stade Lamentinois | La Gauloise de Basse-Terre | 0 | 1 | https://www.ogol.com.br/jogo/2026-01-10-stade-lamentinois-la-gauloise/11393230
+sem par | 2025/26 | 2026-01-11 | AS Le Moule | AS Gosier | 1 | 2 | https://www.ogol.com.br/jogo/2026-01-11-as-le-moule-as-gosier/11393226
+sem par | 2025/26 | 2026-01-11 | AO Gourbeyrienne | CS Moulien | 1 | 3 | https://www.ogol.com.br/jogo/2026-01-11-ao-gourbeyrienne-cs-moulien/11393232
+sem par | 2025/26 | 2026-01-15 | AS Gosier | Etoile de Morne-à-l'Eau | 0 | 0 | https://www.ogol.com.br/jogo/2026-01-15-as-gosier-etoile-morne/11393211
+sem par | 2025/26 | 2026-01-17 | CS Moulien | Stade Lamentinois | 3 | 0 | https://www.ogol.com.br/jogo/2026-01-17-cs-moulien-stade-lamentinois/11393235
+sem par | 2025/26 | 2026-01-17 | La Gauloise de Basse-Terre | Dynamo | 0 | 1 | https://www.ogol.com.br/jogo/2026-01-17-la-gauloise-dynamo-le-moule/11393233
+sem par | 2025/26 | 2026-01-17 | Siroco | Arsenal (Guadalupe) | 2 | 1 | https://www.ogol.com.br/jogo/2026-01-17-siroco-les-abymes-arsenal-club-de-petit-bourg/11393236
+sem par | 2025/26 | 2026-01-17 | Etoile de Morne-à-l'Eau | Amical Club | 1 | 2 | https://www.ogol.com.br/jogo/2026-01-17-etoile-morne-amical-club/11393238
+sem par | 2025/26 | 2026-01-17 | AS Gosier | Jeunesse Evolution | 2 | 0 | https://www.ogol.com.br/jogo/2026-01-17-as-gosier-jeunesse-evolution/11393239
+sem par | 2025/26 | 2026-01-18 | CERFA | AO Gourbeyrienne | 3 | 3 | https://www.ogol.com.br/jogo/2026-01-18-cerfa-fc-ao-gourbeyrienne/11393234
+sem par | 2025/26 | 2026-01-21 | CERFA | Dynamo | 1 | 3 | https://www.ogol.com.br/jogo/2026-01-21-cerfa-fc-dynamo-le-moule/11393213
+sem par | 2025/26 | 2026-01-22 | SC Baie-Mahault | Stade Lamentinois | 3 | 0 | https://www.ogol.com.br/jogo/2026-01-22-sc-baie-mahault-stade-lamentinois/11393221
+sem par | 2025/26 | 2026-01-24 | AS Le Moule | La Gauloise de Basse-Terre | 3 | 1 | https://www.ogol.com.br/jogo/2026-01-24-as-le-moule-la-gauloise/11393244
+sem par | 2025/26 | 2026-01-24 | Arsenal (Guadalupe) | Etoile de Morne-à-l'Eau | 0 | 1 | https://www.ogol.com.br/jogo/2026-01-24-arsenal-club-de-petit-bourg-etoile-morne/11393240
+sem par | 2025/26 | 2026-01-24 | Stade Lamentinois | Dynamo | 1 | 1 | https://www.ogol.com.br/jogo/2026-01-24-stade-lamentinois-dynamo-le-moule/11393241
+sem par | 2025/26 | 2026-01-24 | Amical Club | AS Gosier | 1 | 2 | https://www.ogol.com.br/jogo/2026-01-24-amical-club-as-gosier/11393243
+sem par | 2025/26 | 2026-01-25 | CS Moulien | CERFA | 3 | 1 | https://www.ogol.com.br/jogo/2026-01-25-cs-moulien-cerfa-fc/11393242
+sem par | 2025/26 | 2026-01-25 | AO Gourbeyrienne | Siroco | 0 | 1 | https://www.ogol.com.br/jogo/2026-01-25-ao-gourbeyrienne-siroco-les-abymes/11393245
+sem par | 2025/26 | 2026-01-25 | Jeunesse Evolution | SC Baie-Mahault | 1 | 1 | https://www.ogol.com.br/jogo/2026-01-25-jeunesse-evolution-sc-baie-mahault/11393246
+sem par | 2025/26 | 2026-01-29 | CERFA | Jeunesse Evolution | 0 | 0 | https://www.ogol.com.br/jogo/2026-01-29-cerfa-fc-jeunesse-evolution/11393219
+sem par | 2025/26 | 2026-01-29 | AS Gosier | La Gauloise de Basse-Terre | 1 | 1 | https://www.ogol.com.br/jogo/2026-01-29-as-gosier-la-gauloise/11393222
+sem par | 2025/26 | 2026-01-31 | La Gauloise de Basse-Terre | CERFA | 3 | 2 | https://www.ogol.com.br/jogo/2026-01-31-la-gauloise-cerfa-fc/11393207
+sem par | 2025/26 | 2026-02-07 | SC Baie-Mahault | Amical Club | 1 | 0 | https://www.ogol.com.br/jogo/2026-02-07-sc-baie-mahault-amical-club/11393252
+sem par | 2025/26 | 2026-02-07 | CERFA | Stade Lamentinois | 1 | 1 | https://www.ogol.com.br/jogo/2026-02-07-cerfa-fc-stade-lamentinois/11393253
+sem par | 2025/26 | 2026-02-07 | La Gauloise de Basse-Terre | Jeunesse Evolution | 1 | 2 | https://www.ogol.com.br/jogo/2026-02-07-la-gauloise-jeunesse-evolution/11393249
+sem par | 2025/26 | 2026-02-08 | AS Gosier | Arsenal (Guadalupe) | 0 | 2 | https://www.ogol.com.br/jogo/2026-02-08-as-gosier-arsenal-club-de-petit-bourg/11393247
+sem par | 2025/26 | 2026-02-08 | Siroco | CS Moulien | 1 | 1 | https://www.ogol.com.br/jogo/2026-02-08-siroco-les-abymes-cs-moulien/11393248
+sem par | 2025/26 | 2026-02-08 | Etoile de Morne-à-l'Eau | AO Gourbeyrienne | 2 | 0 | https://www.ogol.com.br/jogo/2026-02-08-etoile-morne-ao-gourbeyrienne/11393250
+sem par | 2025/26 | 2026-02-08 | Dynamo | AS Le Moule | 1 | 2 | https://www.ogol.com.br/jogo/2026-02-08-dynamo-le-moule-as-le-moule/11393251
+sem par | 2025/26 | 2026-02-21 | Amical Club | La Gauloise de Basse-Terre | 1 | 4 | https://www.ogol.com.br/jogo/2026-02-21-amical-club-la-gauloise/11393254
+sem par | 2025/26 | 2026-02-21 | Arsenal (Guadalupe) | SC Baie-Mahault | 0 | 0 | https://www.ogol.com.br/jogo/2026-02-21-arsenal-club-de-petit-bourg-sc-baie-mahault/11393255
+sem par | 2025/26 | 2026-02-21 | Stade Lamentinois | AS Le Moule | 0 | 0 | https://www.ogol.com.br/jogo/2026-02-21-stade-lamentinois-as-le-moule/11393256
+sem par | 2025/26 | 2026-02-21 | CS Moulien | Etoile de Morne-à-l'Eau | 3 | 0 | https://www.ogol.com.br/jogo/2026-02-21-cs-moulien-etoile-morne/11393258
+sem par | 2025/26 | 2026-02-21 | AO Gourbeyrienne | AS Gosier | 3 | 1 | https://www.ogol.com.br/jogo/2026-02-21-ao-gourbeyrienne-as-gosier/11393259
+sem par | 2025/26 | 2026-02-22 | Jeunesse Evolution | Dynamo | 2 | 0 | https://www.ogol.com.br/jogo/2026-02-22-jeunesse-evolution-dynamo-le-moule/11393257
+sem par | 2025/26 | 2026-03-04 | CERFA | Siroco | 0 | 6 | https://www.ogol.com.br/jogo/2026-03-04-cerfa-fc-siroco-les-abymes/11393260
+sem par | 2025/26 | 2026-03-05 | SC Baie-Mahault | AS Le Moule | 2 | 1 | https://www.ogol.com.br/jogo/2026-03-05-sc-baie-mahault-as-le-moule/11393237
+sem par | 2025/26 | 2026-03-07 | Etoile de Morne-à-l'Eau | CERFA | 5 | 3 | https://www.ogol.com.br/jogo/2026-03-07-etoile-morne-cerfa-fc/11393262
+sem par | 2025/26 | 2026-03-07 | AS Le Moule | Jeunesse Evolution | 2 | 3 | https://www.ogol.com.br/jogo/2026-03-07-as-le-moule-jeunesse-evolution/11393261
+sem par | 2025/26 | 2026-03-07 | La Gauloise de Basse-Terre | Arsenal (Guadalupe) | 1 | 0 | https://www.ogol.com.br/jogo/2026-03-07-la-gauloise-arsenal-club-de-petit-bourg/11393263
+sem par | 2025/26 | 2026-03-08 | AS Gosier | CS Moulien | 1 | 1 | https://www.ogol.com.br/jogo/2026-03-08-as-gosier-cs-moulien/11393264
+sem par | 2025/26 | 2026-03-08 | SC Baie-Mahault | AO Gourbeyrienne | 5 | 1 | https://www.ogol.com.br/jogo/2026-03-08-sc-baie-mahault-ao-gourbeyrienne/11393267
+sem par | 2025/26 | 2026-03-08 | Siroco | Stade Lamentinois | 6 | 0 | https://www.ogol.com.br/jogo/2026-03-08-siroco-les-abymes-stade-lamentinois/11393265
+sem par | 2025/26 | 2026-03-08 | Dynamo | Amical Club | 2 | 2 | https://www.ogol.com.br/jogo/2026-03-08-dynamo-le-moule-amical-club/11393266
+sem par | 2025/26 | 2026-03-14 | CERFA | AS Gosier | 1 | 1 | https://www.ogol.com.br/jogo/2026-03-14-cerfa-fc-as-gosier/11393270
+sem par | 2025/26 | 2026-03-14 | Siroco | Etoile de Morne-à-l'Eau | 4 | 0 | https://www.ogol.com.br/jogo/2026-03-14-siroco-les-abymes-etoile-morne/11393273
+sem par | 2025/26 | 2026-03-14 | Arsenal (Guadalupe) | Dynamo | 0 | 1 | https://www.ogol.com.br/jogo/2026-03-14-arsenal-club-de-petit-bourg-dynamo-le-moule/11393268
+sem par | 2025/26 | 2026-03-14 | Stade Lamentinois | Jeunesse Evolution | 1 | 2 | https://www.ogol.com.br/jogo/2026-03-14-stade-lamentinois-jeunesse-evolution/11393271
+sem par | 2025/26 | 2026-03-14 | Amical Club | AS Le Moule | 3 | 0 | https://www.ogol.com.br/jogo/2026-03-14-amical-club-as-le-moule/11393272
+sem par | 2025/26 | 2026-03-15 | CS Moulien | SC Baie-Mahault | 3 | 0 | https://www.ogol.com.br/jogo/2026-03-15-cs-moulien-sc-baie-mahault/11393269
+sem par | 2025/26 | 2026-03-15 | AO Gourbeyrienne | La Gauloise de Basse-Terre | 0 | 2 | https://www.ogol.com.br/jogo/2026-03-15-ao-gourbeyrienne-la-gauloise/11393274
+sem par | 2025/26 | 2026-03-22 | SC Baie-Mahault | CERFA | 3 | 0 | https://www.ogol.com.br/jogo/2026-03-22-sc-baie-mahault-cerfa-fc/11393279
+sem par | 2025/26 | 2026-03-28 | Etoile de Morne-à-l'Eau | Stade Lamentinois | 2 | 0 | https://www.ogol.com.br/jogo/2026-03-28-etoile-morne-stade-lamentinois/11393275
+sem par | 2025/26 | 2026-03-28 | AS Le Moule | Arsenal (Guadalupe) | 0 | 2 | https://www.ogol.com.br/jogo/2026-03-28-as-le-moule-arsenal-club-de-petit-bourg/11393276
+sem par | 2025/26 | 2026-03-28 | La Gauloise de Basse-Terre | CS Moulien | 1 | 4 | https://www.ogol.com.br/jogo/2026-03-28-la-gauloise-cs-moulien/11393278
+sem par | 2025/26 | 2026-03-29 | Dynamo | AO Gourbeyrienne | 1 | 0 | https://www.ogol.com.br/jogo/2026-03-29-dynamo-le-moule-ao-gourbeyrienne/11393277
+sem par | 2025/26 | 2026-03-29 | AS Gosier | Siroco | 1 | 2 | https://www.ogol.com.br/jogo/2026-03-29-as-gosier-siroco-les-abymes/11393280
+sem par | 2025/26 | 2026-03-29 | Jeunesse Evolution | Amical Club | 1 | 1 | https://www.ogol.com.br/jogo/2026-03-29-jeunesse-evolution-amical-club/11393281
+sem par | 2025/26 | 2026-04-18 | CS Moulien | Dynamo | 4 | 0 | https://www.ogol.com.br/jogo/2026-04-18-cs-moulien-dynamo-le-moule/11393282
+sem par | 2025/26 | 2026-04-18 | Etoile de Morne-à-l'Eau | AS Gosier | 5 | 4 | https://www.ogol.com.br/jogo/2026-04-18-etoile-morne-as-gosier/11393283
+sem par | 2025/26 | 2026-04-18 | Arsenal (Guadalupe) | Jeunesse Evolution | 0 | 2 | https://www.ogol.com.br/jogo/2026-04-18-arsenal-club-de-petit-bourg-jeunesse-evolution/11393284
+sem par | 2025/26 | 2026-04-18 | Stade Lamentinois | Amical Club | 1 | 2 | https://www.ogol.com.br/jogo/2026-04-18-stade-lamentinois-amical-club/11393285
+sem par | 2025/26 | 2026-04-18 | Siroco | SC Baie-Mahault | 2 | 1 | https://www.ogol.com.br/jogo/2026-04-18-siroco-les-abymes-sc-baie-mahault/11393286
+sem par | 2025/26 | 2026-04-18 | AO Gourbeyrienne | AS Le Moule | 1 | 3 | https://www.ogol.com.br/jogo/2026-04-18-ao-gourbeyrienne-as-le-moule/11393288
+sem par | 2025/26 | 2026-04-23 | CERFA | La Gauloise de Basse-Terre | 1 | 2 | https://www.ogol.com.br/jogo/2026-04-23-cerfa-fc-la-gauloise/11393287
+sem par | 2025/26 | 2026-04-25 | AS Le Moule | CS Moulien | 1 | 1 | https://www.ogol.com.br/jogo/2026-04-25-as-le-moule-cs-moulien/11393294
+sem par | 2025/26 | 2026-04-25 | Amical Club | Arsenal (Guadalupe) | None | None | https://www.ogol.com.br/jogo/2026-04-25-amical-club-arsenal-club-de-petit-bourg/11393291
+sem par | 2025/26 | 2026-04-25 | La Gauloise de Basse-Terre | Siroco | 0 | 0 | https://www.ogol.com.br/jogo/2026-04-25-la-gauloise-siroco-les-abymes/11393290
+sem par | 2025/26 | 2026-04-26 | Dynamo | CERFA | 4 | 3 | https://www.ogol.com.br/jogo/2026-04-26-dynamo-le-moule-cerfa-fc/11393289
+sem par | 2025/26 | 2026-04-26 | AS Gosier | Stade Lamentinois | 6 | 0 | https://www.ogol.com.br/jogo/2026-04-26-as-gosier-stade-lamentinois/11393292
+sem par | 2025/26 | 2026-04-26 | Jeunesse Evolution | AO Gourbeyrienne | 1 | 0 | https://www.ogol.com.br/jogo/2026-04-26-jeunesse-evolution-ao-gourbeyrienne/11393293
+sem par | 2025/26 | 2026-04-26 | SC Baie-Mahault | Etoile de Morne-à-l'Eau | 0 | 0 | https://www.ogol.com.br/jogo/2026-04-26-sc-baie-mahault-etoile-morne/11393295
+sem par | 2025/26 | 2026-05-02 | Stade Lamentinois | Arsenal (Guadalupe) | 1 | 2 | https://www.ogol.com.br/jogo/2026-05-02-stade-lamentinois-arsenal-club-de-petit-bourg/11393296
+sem par | 2025/26 | 2026-05-02 | Etoile de Morne-à-l'Eau | La Gauloise de Basse-Terre | 1 | 1 | https://www.ogol.com.br/jogo/2026-05-02-etoile-morne-la-gauloise/11393297
+sem par | 2025/26 | 2026-05-02 | CS Moulien | Jeunesse Evolution | 4 | 1 | https://www.ogol.com.br/jogo/2026-05-02-cs-moulien-jeunesse-evolution/11393298
+sem par | 2025/26 | 2026-05-02 | AO Gourbeyrienne | Amical Club | 3 | 0 | https://www.ogol.com.br/jogo/2026-05-02-ao-gourbeyrienne-amical-club/11393301
+sem par | 2025/26 | 2026-05-03 | Siroco | Dynamo | 4 | 2 | https://www.ogol.com.br/jogo/2026-05-03-siroco-les-abymes-dynamo-le-moule/11393300
+sem par | 2025/26 | 2026-05-03 | CERFA | AS Le Moule | 1 | 5 | https://www.ogol.com.br/jogo/2026-05-03-cerfa-fc-as-le-moule/11393302
+sem par | 2025/26 | 2026-05-07 | AS Gosier | SC Baie-Mahault | 1 | 4 | https://www.ogol.com.br/jogo/2026-05-07-as-gosier-sc-baie-mahault/11393299
+sem par | 2025/26 | 2026-05-10 | Arsenal (Guadalupe) | AO Gourbeyrienne | 1 | 1 | https://www.ogol.com.br/jogo/2026-05-10-arsenal-club-de-petit-bourg-ao-gourbeyrienne/11393303
+sem par | 2025/26 | 2026-05-10 | La Gauloise de Basse-Terre | AS Gosier | 2 | 1 | https://www.ogol.com.br/jogo/2026-05-10-la-gauloise-as-gosier/11393304
+sem par | 2025/26 | 2026-05-10 | Stade Lamentinois | SC Baie-Mahault | 0 | 1 | https://www.ogol.com.br/jogo/2026-05-10-stade-lamentinois-sc-baie-mahault/11393305
+sem par | 2025/26 | 2026-05-10 | Amical Club | CS Moulien | 0 | 0 | https://www.ogol.com.br/jogo/2026-05-10-amical-club-cs-moulien/11393306
+sem par | 2025/26 | 2026-05-10 | Jeunesse Evolution | CERFA | 4 | 2 | https://www.ogol.com.br/jogo/2026-05-10-jeunesse-evolution-cerfa-fc/11393307
+sem par | 2025/26 | 2026-05-10 | AS Le Moule | Siroco | 0 | 3 | https://www.ogol.com.br/jogo/2026-05-10-as-le-moule-siroco-les-abymes/11393308
+sem par | 2025/26 | 2026-05-10 | Dynamo | Etoile de Morne-à-l'Eau | 1 | 2 | https://www.ogol.com.br/jogo/2026-05-10-dynamo-le-moule-etoile-morne/11393309
+sem par | 2025/26 | 2026-05-16 | AO Gourbeyrienne | Stade Lamentinois | 2 | 2 | https://www.ogol.com.br/jogo/2026-05-16-ao-gourbeyrienne-stade-lamentinois/11393311
+sem par | 2025/26 | 2026-05-16 | Amical Club | CERFA | 3 | 3 | https://www.ogol.com.br/jogo/2026-05-16-amical-club-cerfa-fc/11393312
+sem par | 2025/26 | 2026-05-16 | AS Gosier | Dynamo | 3 | 2 | https://www.ogol.com.br/jogo/2026-05-16-as-gosier-dynamo-le-moule/11393310
+sem par | 2025/26 | 2026-05-16 | Etoile de Morne-à-l'Eau | AS Le Moule | 1 | 1 | https://www.ogol.com.br/jogo/2026-05-16-etoile-morne-as-le-moule/11393313
+sem par | 2025/26 | 2026-05-16 | CS Moulien | Arsenal (Guadalupe) | 1 | 0 | https://www.ogol.com.br/jogo/2026-05-16-cs-moulien-arsenal-club-de-petit-bourg/11393314
+sem par | 2025/26 | 2026-05-16 | SC Baie-Mahault | La Gauloise de Basse-Terre | 2 | 0 | https://www.ogol.com.br/jogo/2026-05-16-sc-baie-mahault-la-gauloise/11393315
+sem par | 2025/26 | 2026-05-16 | Siroco | Jeunesse Evolution | 3 | 1 | https://www.ogol.com.br/jogo/2026-05-16-siroco-les-abymes-jeunesse-evolution/11393316
+sem par | 2024/25 | 2024-08-31 | CS Moulien | Siroco | 1 | 0 | https://www.ogol.com.br/jogo/2024-08-31-cs-moulien-siroco-les-abymes/10480095
+sem par | 2024/25 | 2024-08-31 | La Gauloise de Basse-Terre | Dynamo | 0 | 0 | https://www.ogol.com.br/jogo/2024-08-31-la-gauloise-dynamo-le-moule/10480093
+sem par | 2024/25 | 2024-09-01 | AS Le Moule | SC Baie-Mahault | 1 | 1 | https://www.ogol.com.br/jogo/2024-09-01-as-moulienne-sc-baie-mahault/10480091
+sem par | 2024/25 | 2024-09-01 | US Baie-Mahault | AS Gosier | 0 | 3 | https://www.ogol.com.br/jogo/2024-09-01-us-baie-mahault-as-gosier/10480094
+sem par | 2024/25 | 2024-09-01 | Jeunesse Evolution | Etoile de Morne-à-l'Eau | 4 | 5 | https://www.ogol.com.br/jogo/2024-09-01-jeunesse-evolution-etoile-morne/10480089
+sem par | 2024/25 | 2024-09-01 | Phare du Canal | AO Gourbeyrienne | 0 | 3 | https://www.ogol.com.br/jogo/2024-09-01-phare-du-canal-ao-gourbeyrienne/10480092
+sem par | 2024/25 | 2024-09-14 | US Cambrefort | CERFA | None | None | https://www.ogol.com.br/jogo/2024-09-14-us-cambrefort-cerfa-fc/10480090
+sem par | 2024/25 | 2024-09-21 | AO Gourbeyrienne | AS Gosier | 1 | 3 | https://www.ogol.com.br/jogo/2024-09-21-ao-gourbeyrienne-as-gosier/10480100
+sem par | 2024/25 | 2024-09-21 | Phare du Canal | AS Le Moule | 2 | 2 | https://www.ogol.com.br/jogo/2024-09-21-phare-du-canal-as-moulienne/10480101
+sem par | 2024/25 | 2024-09-22 | SC Baie-Mahault | US Cambrefort | None | None | https://www.ogol.com.br/jogo/2024-09-22-sc-baie-mahault-us-cambrefort/10480099
+sem par | 2024/25 | 2024-09-22 | Dynamo | CS Moulien | 3 | 1 | https://www.ogol.com.br/jogo/2024-09-22-dynamo-le-moule-cs-moulien/10480097
+sem par | 2024/25 | 2024-09-22 | Siroco | US Baie-Mahault | 1 | 1 | https://www.ogol.com.br/jogo/2024-09-22-siroco-les-abymes-us-baie-mahault/10480102
+sem par | 2024/25 | 2024-09-22 | CERFA | Jeunesse Evolution | 1 | 2 | https://www.ogol.com.br/jogo/2024-09-22-cerfa-fc-jeunesse-evolution/10480098
+sem par | 2024/25 | 2024-09-26 | Etoile de Morne-à-l'Eau | La Gauloise de Basse-Terre | 0 | 0 | https://www.ogol.com.br/jogo/2024-09-26-etoile-morne-la-gauloise/10480096
+sem par | 2024/25 | 2024-10-05 | AS Le Moule | AO Gourbeyrienne | 1 | 0 | https://www.ogol.com.br/jogo/2024-10-05-as-moulienne-ao-gourbeyrienne/10480104
+sem par | 2024/25 | 2024-10-05 | US Cambrefort | Phare du Canal | None | None | https://www.ogol.com.br/jogo/2024-10-05-us-cambrefort-phare-du-canal/10480106
+sem par | 2024/25 | 2024-10-05 | US Baie-Mahault | Dynamo | 2 | 1 | https://www.ogol.com.br/jogo/2024-10-05-us-baie-mahault-dynamo-le-moule/10480103
+sem par | 2024/25 | 2024-10-05 | Jeunesse Evolution | SC Baie-Mahault | 3 | 1 | https://www.ogol.com.br/jogo/2024-10-05-jeunesse-evolution-sc-baie-mahault/10480105
+sem par | 2024/25 | 2024-10-05 | CS Moulien | Etoile de Morne-à-l'Eau | 3 | 1 | https://www.ogol.com.br/jogo/2024-10-05-cs-moulien-etoile-morne/10480107
+sem par | 2024/25 | 2024-10-05 | La Gauloise de Basse-Terre | CERFA | 1 | 1 | https://www.ogol.com.br/jogo/2024-10-05-la-gauloise-cerfa-fc/10480109
+sem par | 2024/25 | 2024-10-06 | AS Gosier | Siroco | 1 | 0 | https://www.ogol.com.br/jogo/2024-10-06-as-gosier-siroco-les-abymes/10480108
+sem par | 2024/25 | 2024-10-12 | AO Gourbeyrienne | Siroco | 0 | 0 | https://www.ogol.com.br/jogo/2024-10-12-ao-gourbeyrienne-siroco-les-abymes/10480120
+sem par | 2024/25 | 2024-10-13 | US Baie-Mahault | CERFA | 1 | 1 | https://www.ogol.com.br/jogo/2024-10-13-us-baie-mahault-cerfa-fc/10480113
+sem par | 2024/25 | 2024-10-19 | Dynamo | AS Gosier | 0 | 0 | https://www.ogol.com.br/jogo/2024-10-19-dynamo-le-moule-as-gosier/10480118
+sem par | 2024/25 | 2024-10-19 | AS Le Moule | US Cambrefort | None | None | https://www.ogol.com.br/jogo/2024-10-19-as-moulienne-us-cambrefort/10480117
+sem par | 2024/25 | 2024-10-27 | La Gauloise de Basse-Terre | Phare du Canal | 0 | 0 | https://www.ogol.com.br/jogo/2024-10-27-la-gauloise-phare-du-canal/10480110
+sem par | 2024/25 | 2024-10-27 | AS Gosier | Etoile de Morne-à-l'Eau | 0 | 3 | https://www.ogol.com.br/jogo/2024-10-27-as-gosier-etoile-morne/10480116
+sem par | 2024/25 | 2024-10-31 | Etoile de Morne-à-l'Eau | Siroco | 1 | 1 | https://www.ogol.com.br/jogo/2024-10-31-etoile-morne-siroco-les-abymes/10480125
+sem par | 2024/25 | 2024-11-01 | Jeunesse Evolution | AS Le Moule | 0 | 0 | https://www.ogol.com.br/jogo/2024-11-01-jeunesse-evolution-as-moulienne/10480114
+sem par | 2024/25 | 2024-11-01 | Phare du Canal | CS Moulien | 2 | 2 | https://www.ogol.com.br/jogo/2024-11-01-phare-du-canal-cs-moulien/10480126
+sem par | 2024/25 | 2024-11-01 | SC Baie-Mahault | US Baie-Mahault | 3 | 0 | https://www.ogol.com.br/jogo/2024-11-01-sc-baie-mahault-us-baie-mahault/10480130
+sem par | 2024/25 | 2024-11-03 | AO Gourbeyrienne | Dynamo | 2 | 2 | https://www.ogol.com.br/jogo/2024-11-03-ao-gourbeyrienne-dynamo-le-moule/10480129
+sem par | 2024/25 | 2024-11-07 | AS Le Moule | La Gauloise de Basse-Terre | 1 | 0 | https://www.ogol.com.br/jogo/2024-11-07-as-moulienne-la-gauloise/10480124
+sem par | 2024/25 | 2024-11-09 | La Gauloise de Basse-Terre | US Cambrefort | None | None | https://www.ogol.com.br/jogo/2024-11-09-la-gauloise-us-cambrefort/10480134
+sem par | 2024/25 | 2024-11-09 | Siroco | CERFA | 3 | 1 | https://www.ogol.com.br/jogo/2024-11-09-siroco-les-abymes-cerfa-fc/10480131
+sem par | 2024/25 | 2024-11-09 | AS Gosier | SC Baie-Mahault | 0 | 1 | https://www.ogol.com.br/jogo/2024-11-09-as-gosier-sc-baie-mahault/10480133
+sem par | 2024/25 | 2024-11-09 | Dynamo | Etoile de Morne-à-l'Eau | 0 | 0 | https://www.ogol.com.br/jogo/2024-11-09-dynamo-le-moule-etoile-morne/10480137
+sem par | 2024/25 | 2024-11-10 | US Baie-Mahault | Phare du Canal | 1 | 1 | https://www.ogol.com.br/jogo/2024-11-10-us-baie-mahault-phare-du-canal/10480135
+sem par | 2024/25 | 2024-11-16 | Siroco | Dynamo | 0 | 1 | https://www.ogol.com.br/jogo/2024-11-16-siroco-les-abymes-dynamo-le-moule/10480115
+sem par | 2024/25 | 2024-11-16 | US Cambrefort | AO Gourbeyrienne | None | None | https://www.ogol.com.br/jogo/2024-11-16-us-cambrefort-ao-gourbeyrienne/10480111
+sem par | 2024/25 | 2024-11-23 | CERFA | Dynamo | 1 | 2 | https://www.ogol.com.br/jogo/2024-11-23-cerfa-fc-dynamo-le-moule/10480144
+sem par | 2024/25 | 2024-11-23 | US Cambrefort | CS Moulien | None | None | https://www.ogol.com.br/jogo/2024-11-23-us-cambrefort-cs-moulien/10480141
+sem par | 2024/25 | 2024-11-23 | Phare du Canal | AS Gosier | 2 | 5 | https://www.ogol.com.br/jogo/2024-11-23-phare-du-canal-as-gosier/10480142
+sem par | 2024/25 | 2024-11-24 | AS Le Moule | US Baie-Mahault | 2 | 1 | https://www.ogol.com.br/jogo/2024-11-24-as-moulienne-us-baie-mahault/10480140
+sem par | 2024/25 | 2024-11-24 | SC Baie-Mahault | Siroco | 2 | 0 | https://www.ogol.com.br/jogo/2024-11-24-sc-baie-mahault-siroco-les-abymes/10480143
+sem par | 2024/25 | 2024-11-24 | AO Gourbeyrienne | Etoile de Morne-à-l'Eau | 1 | 4 | https://www.ogol.com.br/jogo/2024-11-24-ao-gourbeyrienne-etoile-morne/10480138
+sem par | 2024/25 | 2024-11-28 | Etoile de Morne-à-l'Eau | US Baie-Mahault | 3 | 1 | https://www.ogol.com.br/jogo/2024-11-28-etoile-morne-us-baie-mahault/10480122
+sem par | 2024/25 | 2024-11-28 | CERFA | CS Moulien | 2 | 2 | https://www.ogol.com.br/jogo/2024-11-28-cerfa-fc-cs-moulien/10480123
+sem par | 2024/25 | 2024-11-30 | AS Gosier | AS Le Moule | 2 | 0 | https://www.ogol.com.br/jogo/2024-11-30-as-gosier-as-moulienne/10480146
+sem par | 2024/25 | 2024-11-30 | Dynamo | SC Baie-Mahault | 0 | 0 | https://www.ogol.com.br/jogo/2024-11-30-dynamo-le-moule-sc-baie-mahault/10480150
+sem par | 2024/25 | 2024-11-30 | La Gauloise de Basse-Terre | AO Gourbeyrienne | 3 | 2 | https://www.ogol.com.br/jogo/2024-11-30-la-gauloise-ao-gourbeyrienne/10480145
+sem par | 2024/25 | 2024-12-01 | US Baie-Mahault | US Cambrefort | None | None | https://www.ogol.com.br/jogo/2024-12-01-us-baie-mahault-us-cambrefort/10480148
+sem par | 2024/25 | 2024-12-01 | Siroco | Phare du Canal | 0 | 0 | https://www.ogol.com.br/jogo/2024-12-01-siroco-les-abymes-phare-du-canal/10480151
+sem par | 2024/25 | 2024-12-01 | Etoile de Morne-à-l'Eau | CERFA | 1 | 1 | https://www.ogol.com.br/jogo/2024-12-01-etoile-morne-cerfa-fc/10480147
+sem par | 2024/25 | 2024-12-05 | SC Baie-Mahault | La Gauloise de Basse-Terre | 0 | 0 | https://www.ogol.com.br/jogo/2024-12-05-sc-baie-mahault-la-gauloise/10480119
+sem par | 2024/25 | 2024-12-05 | CERFA | AS Gosier | 0 | 1 | https://www.ogol.com.br/jogo/2024-12-05-cerfa-fc-as-gosier/10480127
+sem par | 2024/25 | 2024-12-05 | CS Moulien | AS Le Moule | 5 | 1 | https://www.ogol.com.br/jogo/2024-12-05-cs-moulien-as-moulienne/10480132
+sem par | 2024/25 | 2024-12-06 | Phare du Canal | Jeunesse Evolution | 0 | 1 | https://www.ogol.com.br/jogo/2024-12-06-phare-du-canal-jeunesse-evolution/10480121
+sem par | 2024/25 | 2024-12-07 | US Cambrefort | AS Gosier | None | None | https://www.ogol.com.br/jogo/2024-12-07-us-cambrefort-as-gosier/10480159
+sem par | 2024/25 | 2024-12-07 | La Gauloise de Basse-Terre | CS Moulien | 1 | 1 | https://www.ogol.com.br/jogo/2024-12-07-la-gauloise-cs-moulien/10480160
+sem par | 2024/25 | 2024-12-08 | AS Le Moule | Siroco | 0 | 2 | https://www.ogol.com.br/jogo/2024-12-08-as-moulienne-siroco-les-abymes/10480163
+sem par | 2024/25 | 2024-12-08 | SC Baie-Mahault | Etoile de Morne-à-l'Eau | 2 | 0 | https://www.ogol.com.br/jogo/2024-12-08-sc-baie-mahault-etoile-morne/10480165
+sem par | 2024/25 | 2024-12-08 | Phare du Canal | Dynamo | 1 | 2 | https://www.ogol.com.br/jogo/2024-12-08-phare-du-canal-dynamo-le-moule/10480161
+sem par | 2024/25 | 2024-12-08 | Jeunesse Evolution | US Baie-Mahault | 1 | 2 | https://www.ogol.com.br/jogo/2024-12-08-jeunesse-evolution-us-baie-mahault/10480164
+sem par | 2024/25 | 2024-12-12 | CS Moulien | AO Gourbeyrienne | 0 | 2 | https://www.ogol.com.br/jogo/2024-12-12-cs-moulien-ao-gourbeyrienne/10480158
+sem par | 2024/25 | 2024-12-14 | AS Gosier | Jeunesse Evolution | 0 | 0 | https://www.ogol.com.br/jogo/2024-12-14-as-gosier-jeunesse-evolution/10480153
+sem par | 2024/25 | 2024-12-14 | US Baie-Mahault | La Gauloise de Basse-Terre | 1 | 2 | https://www.ogol.com.br/jogo/2024-12-14-us-baie-mahault-la-gauloise/10480154
+sem par | 2024/25 | 2024-12-14 | Etoile de Morne-à-l'Eau | Phare du Canal | 1 | 0 | https://www.ogol.com.br/jogo/2024-12-14-etoile-morne-phare-du-canal/10480155
+sem par | 2024/25 | 2024-12-14 | Dynamo | AS Le Moule | 2 | 1 | https://www.ogol.com.br/jogo/2024-12-14-dynamo-le-moule-as-moulienne/10480156
+sem par | 2024/25 | 2024-12-15 | Siroco | US Cambrefort | None | None | https://www.ogol.com.br/jogo/2024-12-15-siroco-les-abymes-us-cambrefort/10480152
+sem par | 2024/25 | 2024-12-15 | CS Moulien | SC Baie-Mahault | 2 | 1 | https://www.ogol.com.br/jogo/2024-12-15-cs-moulien-sc-baie-mahault/10480112
+sem par | 2024/25 | 2024-12-20 | Phare du Canal | CERFA | 1 | 1 | https://www.ogol.com.br/jogo/2024-12-20-phare-du-canal-cerfa-fc/10480167
+sem par | 2024/25 | 2024-12-21 | CS Moulien | US Baie-Mahault | 2 | 0 | https://www.ogol.com.br/jogo/2024-12-21-cs-moulien-us-baie-mahault/10480170
+sem par | 2024/25 | 2024-12-21 | US Cambrefort | Dynamo | None | None | https://www.ogol.com.br/jogo/2024-12-21-us-cambrefort-dynamo-le-moule/10480166
+sem par | 2024/25 | 2024-12-22 | AS Le Moule | Etoile de Morne-à-l'Eau | 2 | 1 | https://www.ogol.com.br/jogo/2024-12-22-as-moulienne-etoile-morne/10480172
+sem par | 2024/25 | 2024-12-29 | US Cambrefort | Jeunesse Evolution | None | None | https://www.ogol.com.br/jogo/2024-12-29-us-cambrefort-jeunesse-evolution/10480128
+sem par | 2024/25 | 2025-01-09 | CS Moulien | Jeunesse Evolution | 0 | 2 | https://www.ogol.com.br/jogo/2025-01-09-cs-moulien-jeunesse-evolution/10480149
+sem par | 2024/25 | 2025-01-11 | CERFA | AS Le Moule | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-11-cerfa-fc-as-moulienne/10480173
+sem par | 2024/25 | 2025-01-11 | Dynamo | Jeunesse Evolution | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-11-dynamo-le-moule-jeunesse-evolution/10480175
+sem par | 2024/25 | 2025-01-11 | AO Gourbeyrienne | US Baie-Mahault | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-11-ao-gourbeyrienne-us-baie-mahault/10480177
+sem par | 2024/25 | 2025-01-11 | AS Gosier | CS Moulien | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-11-as-gosier-cs-moulien/10480178
+sem par | 2024/25 | 2025-01-11 | Siroco | La Gauloise de Basse-Terre | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-11-siroco-les-abymes-la-gauloise/10480179
+sem par | 2024/25 | 2025-01-12 | Etoile de Morne-à-l'Eau | US Cambrefort | None | None | https://www.ogol.com.br/jogo/2025-01-12-etoile-morne-us-cambrefort/10480176
+sem par | 2024/25 | 2025-01-12 | SC Baie-Mahault | Phare du Canal | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-12-sc-baie-mahault-phare-du-canal/10480174
+sem par | 2024/25 | 2025-01-18 | AS Le Moule | Phare du Canal | 2 | 0 | https://www.ogol.com.br/jogo/2025-01-18-as-moulienne-phare-du-canal/10480180
+sem par | 2024/25 | 2025-01-18 | US Baie-Mahault | Siroco | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-18-us-baie-mahault-siroco-les-abymes/10480185
+sem par | 2024/25 | 2025-01-18 | AO Gourbeyrienne | SC Baie-Mahault | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-18-ao-gourbeyrienne-sc-baie-mahault/10480168
+sem par | 2024/25 | 2025-01-18 | La Gauloise de Basse-Terre | AS Gosier | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-18-la-gauloise-as-gosier/10480171
+sem par | 2024/25 | 2025-01-19 | Jeunesse Evolution | CERFA | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-19-jeunesse-evolution-cerfa-fc/10480186
+sem par | 2024/25 | 2025-01-23 | CERFA | AO Gourbeyrienne | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-23-cerfa-fc-ao-gourbeyrienne/10480242
+sem par | 2024/25 | 2025-01-25 | Dynamo | US Baie-Mahault | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-25-dynamo-le-moule-us-baie-mahault/10480192
+sem par | 2024/25 | 2025-01-25 | Etoile de Morne-à-l'Eau | CS Moulien | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-25-etoile-morne-cs-moulien/10480187
+sem par | 2024/25 | 2025-01-25 | AO Gourbeyrienne | AS Le Moule | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-25-ao-gourbeyrienne-as-moulienne/10480188
+sem par | 2024/25 | 2025-01-26 | Phare du Canal | US Cambrefort | None | None | https://www.ogol.com.br/jogo/2025-01-26-phare-du-canal-us-cambrefort/10480191
+sem par | 2024/25 | 2025-01-26 | SC Baie-Mahault | Jeunesse Evolution | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-26-sc-baie-mahault-jeunesse-evolution/10480189
+sem par | 2024/25 | 2025-01-26 | Siroco | AS Gosier | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-26-siroco-les-abymes-as-gosier/10480190
+sem par | 2024/25 | 2025-01-26 | CERFA | La Gauloise de Basse-Terre | 0 | 0 | https://www.ogol.com.br/jogo/2025-01-26-cerfa-fc-la-gauloise/10480193
+sem par | 2024/25 | 2025-01-30 | AS Gosier | CERFA | 1 | 0 | https://www.ogol.com.br/jogo/2025-01-30-as-gosier-cerfa-fc/10480208
+sem par | 2024/25 | 2025-02-01 | US Cambrefort | SC Baie-Mahault | None | None | https://www.ogol.com.br/jogo/2025-02-01-us-cambrefort-sc-baie-mahault/10480181
+sem par | 2024/25 | 2025-02-01 | La Gauloise de Basse-Terre | Etoile de Morne-à-l'Eau | 0 | 1 | https://www.ogol.com.br/jogo/2025-02-01-la-gauloise-etoile-morne/10480182
+sem par | 2024/25 | 2025-02-02 | AS Gosier | AO Gourbeyrienne | 4 | 2 | https://www.ogol.com.br/jogo/2025-02-02-as-gosier-ao-gourbeyrienne/10480183
+sem par | 2024/25 | 2025-02-02 | CS Moulien | Dynamo | 1 | 0 | https://www.ogol.com.br/jogo/2025-02-02-cs-moulien-dynamo-le-moule/10480184
+sem par | 2024/25 | 2025-02-06 | Jeunesse Evolution | La Gauloise de Basse-Terre | 1 | 2 | https://www.ogol.com.br/jogo/2025-02-06-jeunesse-evolution-la-gauloise/10480139
+sem par | 2024/25 | 2025-02-06 | CERFA | SC Baie-Mahault | 2 | 4 | https://www.ogol.com.br/jogo/2025-02-06-cerfa-fc-sc-baie-mahault/10480157
+sem par | 2024/25 | 2025-02-08 | Siroco | AO Gourbeyrienne | 1 | 1 | https://www.ogol.com.br/jogo/2025-02-08-siroco-les-abymes-ao-gourbeyrienne/10480207
+sem par | 2024/25 | 2025-02-08 | US Cambrefort | AS Le Moule | None | None | https://www.ogol.com.br/jogo/2025-02-08-us-cambrefort-as-moulienne/10480201
+sem par | 2024/25 | 2025-02-08 | La Gauloise de Basse-Terre | SC Baie-Mahault | 1 | 0 | https://www.ogol.com.br/jogo/2025-02-08-la-gauloise-sc-baie-mahault/10480205
+sem par | 2024/25 | 2025-02-09 | Jeunesse Evolution | Phare du Canal | 0 | 1 | https://www.ogol.com.br/jogo/2025-02-09-jeunesse-evolution-phare-du-canal/10480202
+sem par | 2024/25 | 2025-02-09 | CS Moulien | CERFA | 2 | 1 | https://www.ogol.com.br/jogo/2025-02-09-cs-moulien-cerfa-fc/10480203
+sem par | 2024/25 | 2025-02-13 | Jeunesse Evolution | AO Gourbeyrienne | 2 | 2 | https://www.ogol.com.br/jogo/2025-02-13-jeunesse-evolution-ao-gourbeyrienne/10480136
+sem par | 2024/25 | 2025-02-15 | Dynamo | Siroco | 1 | 1 | https://www.ogol.com.br/jogo/2025-02-15-dynamo-le-moule-siroco-les-abymes/10480198
+sem par | 2024/25 | 2025-02-15 | Etoile de Morne-à-l'Eau | AS Gosier | 1 | 0 | https://www.ogol.com.br/jogo/2025-02-15-etoile-morne-as-gosier/10480200
+sem par | 2024/25 | 2025-02-16 | AS Le Moule | Jeunesse Evolution | 0 | 1 | https://www.ogol.com.br/jogo/2025-02-16-as-moulienne-jeunesse-evolution/10480194
+sem par | 2024/25 | 2025-02-16 | Phare du Canal | La Gauloise de Basse-Terre | 1 | 1 | https://www.ogol.com.br/jogo/2025-02-16-phare-du-canal-la-gauloise/10480196
+sem par | 2024/25 | 2025-02-16 | SC Baie-Mahault | CS Moulien | 1 | 0 | https://www.ogol.com.br/jogo/2025-02-16-sc-baie-mahault-cs-moulien/10480199
+sem par | 2024/25 | 2025-02-16 | AO Gourbeyrienne | US Cambrefort | None | None | https://www.ogol.com.br/jogo/2025-02-16-ao-gourbeyrienne-us-cambrefort/10480195
+sem par | 2024/25 | 2025-02-16 | CERFA | US Baie-Mahault | 4 | 1 | https://www.ogol.com.br/jogo/2025-02-16-cerfa-fc-us-baie-mahault/10480197
+sem par | 2024/25 | 2025-02-22 | Dynamo | AO Gourbeyrienne | 1 | 0 | https://www.ogol.com.br/jogo/2025-02-22-dynamo-le-moule-ao-gourbeyrienne/10480210
+sem par | 2024/25 | 2025-02-22 | Siroco | Etoile de Morne-à-l'Eau | 2 | 2 | https://www.ogol.com.br/jogo/2025-02-22-siroco-les-abymes-etoile-morne/10480209
+sem par | 2024/25 | 2025-02-22 | La Gauloise de Basse-Terre | AS Le Moule | 6 | 2 | https://www.ogol.com.br/jogo/2025-02-22-la-gauloise-as-moulienne/10480211
+sem par | 2024/25 | 2025-02-22 | CS Moulien | Phare du Canal | 4 | 0 | https://www.ogol.com.br/jogo/2025-02-22-cs-moulien-phare-du-canal/10480213
+sem par | 2024/25 | 2025-02-22 | US Baie-Mahault | SC Baie-Mahault | 0 | 3 | https://www.ogol.com.br/jogo/2025-02-22-us-baie-mahault-sc-baie-mahault/10480214
+sem par | 2024/25 | 2025-02-23 | Jeunesse Evolution | US Cambrefort | None | None | https://www.ogol.com.br/jogo/2025-02-23-jeunesse-evolution-us-cambrefort/10480212
+sem par | 2024/25 | 2025-02-26 | US Baie-Mahault | Etoile de Morne-à-l'Eau | 0 | 3 | https://www.ogol.com.br/jogo/2025-02-26-us-baie-mahault-etoile-morne/10480206
+sem par | 2024/25 | 2025-03-08 | La Gauloise de Basse-Terre | US Cambrefort | None | None | https://www.ogol.com.br/jogo/2025-03-08-la-gauloise-us-cambrefort/10480215
+sem par | 2024/25 | 2025-03-08 | Jeunesse Evolution | AO Gourbeyrienne | 2 | 0 | https://www.ogol.com.br/jogo/2025-03-08-jeunesse-evolution-ao-gourbeyrienne/10480218
+sem par | 2024/25 | 2025-03-09 | US Baie-Mahault | Phare du Canal | 2 | 2 | https://www.ogol.com.br/jogo/2025-03-09-us-baie-mahault-phare-du-canal/10480221
+sem par | 2024/25 | 2025-03-15 | La Gauloise de Basse-Terre | Jeunesse Evolution | 2 | 1 | https://www.ogol.com.br/jogo/2025-03-15-la-gauloise-jeunesse-evolution/10480223
+sem par | 2024/25 | 2025-03-15 | US Baie-Mahault | AS Le Moule | 0 | 0 | https://www.ogol.com.br/jogo/2025-03-15-us-baie-mahault-as-moulienne/10480225
+sem par | 2024/25 | 2025-03-15 | Dynamo | CERFA | 3 | 2 | https://www.ogol.com.br/jogo/2025-03-15-dynamo-le-moule-cerfa-fc/10480226
+sem par | 2024/25 | 2025-03-15 | Etoile de Morne-à-l'Eau | AO Gourbeyrienne | 0 | 1 | https://www.ogol.com.br/jogo/2025-03-15-etoile-morne-ao-gourbeyrienne/10480227
+sem par | 2024/25 | 2025-03-16 | CS Moulien | US Cambrefort | None | None | https://www.ogol.com.br/jogo/2025-03-16-cs-moulien-us-cambrefort/10480228
+sem par | 2024/25 | 2025-03-22 | AS Le Moule | CERFA | 1 | 2 | https://www.ogol.com.br/jogo/2025-03-22-as-moulienne-cerfa-fc/10480259
+sem par | 2024/25 | 2025-03-26 | AS Gosier | Dynamo | 5 | 0 | https://www.ogol.com.br/jogo/2025-03-26-as-gosier-dynamo-le-moule/10480204
+sem par | 2024/25 | 2025-03-29 | Phare du Canal | Siroco | 0 | 4 | https://www.ogol.com.br/jogo/2025-03-29-phare-du-canal-siroco-les-abymes/10480235
+sem par | 2024/25 | 2025-03-29 | US Cambrefort | US Baie-Mahault | None | None | https://www.ogol.com.br/jogo/2025-03-29-us-cambrefort-us-baie-mahault/10480231
+sem par | 2024/25 | 2025-03-29 | Jeunesse Evolution | CS Moulien | 1 | 3 | https://www.ogol.com.br/jogo/2025-03-29-jeunesse-evolution-cs-moulien/10480229
+sem par | 2024/25 | 2025-03-29 | AS Le Moule | AS Gosier | 2 | 4 | https://www.ogol.com.br/jogo/2025-03-29-as-moulienne-as-gosier/10480230
+sem par | 2024/25 | 2025-03-29 | CERFA | Etoile de Morne-à-l'Eau | 0 | 3 | https://www.ogol.com.br/jogo/2025-03-29-cerfa-fc-etoile-morne/10480232
+sem par | 2024/25 | 2025-03-29 | SC Baie-Mahault | Dynamo | 0 | 1 | https://www.ogol.com.br/jogo/2025-03-29-sc-baie-mahault-dynamo-le-moule/10480233
+sem par | 2024/25 | 2025-03-29 | AO Gourbeyrienne | La Gauloise de Basse-Terre | 1 | 1 | https://www.ogol.com.br/jogo/2025-03-29-ao-gourbeyrienne-la-gauloise/10480234
+sem par | 2024/25 | 2025-04-02 | Siroco | CERFA | 0 | 2 | https://www.ogol.com.br/jogo/2025-04-02-siroco-les-abymes-cerfa-fc/10480217
+sem par | 2024/25 | 2025-04-02 | AS Gosier | Phare du Canal | 3 | 1 | https://www.ogol.com.br/jogo/2025-04-02-as-gosier-phare-du-canal/10480224
+sem par | 2024/25 | 2025-04-05 | Siroco | AS Le Moule | 0 | 1 | https://www.ogol.com.br/jogo/2025-04-05-siroco-les-abymes-as-moulienne/10480236
+sem par | 2024/25 | 2025-04-05 | CS Moulien | La Gauloise de Basse-Terre | 0 | 0 | https://www.ogol.com.br/jogo/2025-04-05-cs-moulien-la-gauloise/10480241
+sem par | 2024/25 | 2025-04-06 | AS Gosier | US Cambrefort | None | None | https://www.ogol.com.br/jogo/2025-04-06-as-gosier-us-cambrefort/10480238
+sem par | 2024/25 | 2025-04-06 | US Baie-Mahault | Jeunesse Evolution | 1 | 4 | https://www.ogol.com.br/jogo/2025-04-06-us-baie-mahault-jeunesse-evolution/10480237
+sem par | 2024/25 | 2025-04-06 | Etoile de Morne-à-l'Eau | SC Baie-Mahault | 0 | 1 | https://www.ogol.com.br/jogo/2025-04-06-etoile-morne-sc-baie-mahault/10480239
+sem par | 2024/25 | 2025-04-06 | AO Gourbeyrienne | CERFA | 3 | 1 | https://www.ogol.com.br/jogo/2025-04-06-ao-gourbeyrienne-cerfa-fc/10480162
+sem par | 2024/25 | 2025-04-06 | Dynamo | Phare du Canal | 4 | 2 | https://www.ogol.com.br/jogo/2025-04-06-dynamo-le-moule-phare-du-canal/10480240
+sem par | 2024/25 | 2025-04-10 | Jeunesse Evolution | Siroco | 1 | 0 | https://www.ogol.com.br/jogo/2025-04-10-jeunesse-evolution-siroco-les-abymes/10480169
+sem par | 2024/25 | 2025-04-10 | Dynamo | Etoile de Morne-à-l'Eau | 1 | 1 | https://www.ogol.com.br/jogo/2025-04-10-dynamo-le-moule-etoile-morne/10480216
+sem par | 2024/25 | 2025-04-10 | CS Moulien | AS Le Moule | 0 | 2 | https://www.ogol.com.br/jogo/2025-04-10-cs-moulien-as-moulienne/10480219
+sem par | 2024/25 | 2025-04-10 | AS Gosier | SC Baie-Mahault | 1 | 3 | https://www.ogol.com.br/jogo/2025-04-10-as-gosier-sc-baie-mahault/10480220
+sem par | 2024/25 | 2025-04-12 | US Cambrefort | Siroco | None | None | https://www.ogol.com.br/jogo/2025-04-12-us-cambrefort-siroco-les-abymes/10480243
+sem par | 2024/25 | 2025-04-12 | La Gauloise de Basse-Terre | US Baie-Mahault | 5 | 0 | https://www.ogol.com.br/jogo/2025-04-12-la-gauloise-us-baie-mahault/10480248
+sem par | 2024/25 | 2025-04-13 | AS Le Moule | Dynamo | 2 | 2 | https://www.ogol.com.br/jogo/2025-04-13-as-moulienne-dynamo-le-moule/10480244
+sem par | 2024/25 | 2025-04-13 | Phare du Canal | Etoile de Morne-à-l'Eau | 0 | 4 | https://www.ogol.com.br/jogo/2025-04-13-phare-du-canal-etoile-morne/10480245
+sem par | 2024/25 | 2025-04-13 | Jeunesse Evolution | AS Gosier | 2 | 1 | https://www.ogol.com.br/jogo/2025-04-13-jeunesse-evolution-as-gosier/10480246
+sem par | 2024/25 | 2025-04-13 | SC Baie-Mahault | CERFA | 0 | 0 | https://www.ogol.com.br/jogo/2025-04-13-sc-baie-mahault-cerfa-fc/10480249
+sem par | 2024/25 | 2025-04-13 | AO Gourbeyrienne | CS Moulien | 0 | 1 | https://www.ogol.com.br/jogo/2025-04-13-ao-gourbeyrienne-cs-moulien/10480247
+sem par | 2024/25 | 2025-04-17 | CERFA | Phare du Canal | 0 | 1 | https://www.ogol.com.br/jogo/2025-04-17-cerfa-fc-phare-du-canal/10480255
+sem par | 2024/25 | 2025-04-26 | US Baie-Mahault | CS Moulien | 2 | 3 | https://www.ogol.com.br/jogo/2025-04-26-us-baie-mahault-cs-moulien/10480254
+sem par | 2024/25 | 2025-04-27 | Dynamo | US Cambrefort | None | None | https://www.ogol.com.br/jogo/2025-04-27-dynamo-le-moule-us-cambrefort/10480252
+sem par | 2024/25 | 2025-04-27 | AS Gosier | La Gauloise de Basse-Terre | 3 | 1 | https://www.ogol.com.br/jogo/2025-04-27-as-gosier-la-gauloise/10480250
+sem par | 2024/25 | 2025-04-27 | SC Baie-Mahault | AO Gourbeyrienne | 1 | 0 | https://www.ogol.com.br/jogo/2025-04-27-sc-baie-mahault-ao-gourbeyrienne/10480251
+sem par | 2024/25 | 2025-04-27 | Siroco | Jeunesse Evolution | 1 | 0 | https://www.ogol.com.br/jogo/2025-04-27-siroco-les-abymes-jeunesse-evolution/10480256
+sem par | 2024/25 | 2025-04-30 | Etoile de Morne-à-l'Eau | AS Le Moule | 2 | 2 | https://www.ogol.com.br/jogo/2025-04-30-etoile-morne-as-moulienne/10480253
+sem par | 2024/25 | 2025-05-01 | Siroco | SC Baie-Mahault | 1 | 1 | https://www.ogol.com.br/jogo/2025-05-01-siroco-les-abymes-sc-baie-mahault/10480222
+sem par | 2024/25 | 2025-05-03 | US Cambrefort | Etoile de Morne-à-l'Eau | None | None | https://www.ogol.com.br/jogo/2025-05-03-us-cambrefort-etoile-morne/10480263
+sem par | 2024/25 | 2025-05-03 | La Gauloise de Basse-Terre | Siroco | 2 | 2 | https://www.ogol.com.br/jogo/2025-05-03-la-gauloise-siroco-les-abymes/10480257
+sem par | 2024/25 | 2025-05-03 | CS Moulien | AS Gosier | 2 | 0 | https://www.ogol.com.br/jogo/2025-05-03-cs-moulien-as-gosier/10480258
+sem par | 2024/25 | 2025-05-03 | Jeunesse Evolution | Dynamo | 4 | 6 | https://www.ogol.com.br/jogo/2025-05-03-jeunesse-evolution-dynamo-le-moule/10480260
+sem par | 2024/25 | 2025-05-03 | US Baie-Mahault | AO Gourbeyrienne | 1 | 1 | https://www.ogol.com.br/jogo/2025-05-03-us-baie-mahault-ao-gourbeyrienne/10480261
+sem par | 2024/25 | 2025-05-03 | Phare du Canal | SC Baie-Mahault | 0 | 3 | https://www.ogol.com.br/jogo/2025-05-03-phare-du-canal-sc-baie-mahault/10480262
+sem par | 2024/25 | 2025-05-10 | CERFA | US Cambrefort | None | None | https://www.ogol.com.br/jogo/2025-05-10-cerfa-fc-us-cambrefort/10480269
+sem par | 2024/25 | 2025-05-10 | AS Gosier | US Baie-Mahault | 5 | 0 | https://www.ogol.com.br/jogo/2025-05-10-as-gosier-us-baie-mahault/10480264
+sem par | 2024/25 | 2025-05-10 | AO Gourbeyrienne | Phare du Canal | 4 | 1 | https://www.ogol.com.br/jogo/2025-05-10-ao-gourbeyrienne-phare-du-canal/10480265
+sem par | 2024/25 | 2025-05-10 | Siroco | CS Moulien | 3 | 1 | https://www.ogol.com.br/jogo/2025-05-10-siroco-les-abymes-cs-moulien/10480266
+sem par | 2024/25 | 2025-05-10 | Dynamo | La Gauloise de Basse-Terre | 2 | 1 | https://www.ogol.com.br/jogo/2025-05-10-dynamo-le-moule-la-gauloise/10480267
+sem par | 2024/25 | 2025-05-10 | SC Baie-Mahault | AS Le Moule | 3 | 2 | https://www.ogol.com.br/jogo/2025-05-10-sc-baie-mahault-as-moulienne/10480268
+sem par | 2024/25 | 2025-05-10 | Etoile de Morne-à-l'Eau | Jeunesse Evolution | 6 | 0 | https://www.ogol.com.br/jogo/2025-05-10-etoile-morne-jeunesse-evolution/10480270
+sem par | 2022/23 | 2023-12-10 | Siroco | AO Gourbeyrienne | 0 | 1 | https://www.ogol.com.br/jogo/2023-12-10-siroco-les-abymes-ao-gourbeyrienne/9959655
+sem par | 2022/23 | 2023-12-10 | Juventus (Guadalupe) | Stade Lamentinois | 3 | 1 | https://www.ogol.com.br/jogo/2023-12-10-asc-juventus-sainte-anne-stade-lamentinois/9959656
+sem par | 2021/22 | 2022-01-07 | Red Star (Guadalupe) | La Gauloise de Basse-Terre | 1 | 0 | https://www.ogol.com.br/jogo/2022-01-07-asc-red-star-la-gauloise/8537248
+sem par | 2021/22 | 2022-01-08 | USR | CS Moulien | 0 | 5 | https://www.ogol.com.br/jogo/2022-01-08-usr-sainte-rose-cs-moulien/8537339
+sem par | 2021/22 | 2022-01-08 | CA Marquisat | Siroco | 0 | 6 | https://www.ogol.com.br/jogo/2022-01-08-ca-marquisat-siroco-les-abymes/8537340
+sem par | 2021/22 | 2022-01-08 | Phare du Canal | Juventus (Guadalupe) | 2 | 1 | https://www.ogol.com.br/jogo/2022-01-08-phare-du-canal-asc-juventus-sainte-anne/8537249
+sem par | 2021/22 | 2022-01-08 | SC Baie-Mahault | Etoile de Morne-à-l'Eau | 2 | 3 | https://www.ogol.com.br/jogo/2022-01-08-sc-baie-mahault-etoile-morne/8537250
+sem par | 2021/22 | 2022-01-08 | Jeunesse Evolution | Arsenal (Guadalupe) | 2 | 1 | https://www.ogol.com.br/jogo/2022-01-08-jeunesse-evolution-arsenal-club-de-petit-bourg/8537251
+sem par | 2021/22 | 2022-01-08 | CERFA | AS Gosier | 1 | 5 | https://www.ogol.com.br/jogo/2022-01-08-cerfa-fc-as-gosier/8537341
+sem par | 2021/22 | 2022-01-15 | Juventus (Guadalupe) | Red Star (Guadalupe) | 2 | 1 | https://www.ogol.com.br/jogo/2022-01-15-asc-juventus-sainte-anne-asc-red-star/8537255
+sem par | 2021/22 | 2022-01-15 | CS Moulien | CERFA | 3 | 1 | https://www.ogol.com.br/jogo/2022-01-15-cs-moulien-cerfa-fc/8537344
+sem par | 2021/22 | 2022-01-15 | US Baie-Mahault | CA Marquisat | 3 | 2 | https://www.ogol.com.br/jogo/2022-01-15-us-baie-mahault-ca-marquisat/8537345
+sem par | 2021/22 | 2022-01-15 | AS Gosier | JS Vieux-Habitants | 3 | 2 | https://www.ogol.com.br/jogo/2022-01-15-as-gosier-js-vieux-habitants/8537346
+sem par | 2021/22 | 2022-01-16 | La Gauloise de Basse-Terre | Jeunesse Evolution | 1 | 1 | https://www.ogol.com.br/jogo/2022-01-16-la-gauloise-jeunesse-evolution/8537256
+sem par | 2021/22 | 2022-01-22 | Etoile de Morne-à-l'Eau | Amical Club | 0 | 0 | https://www.ogol.com.br/jogo/2022-01-22-etoile-morne-amical-club/8537259
+sem par | 2021/22 | 2022-01-22 | Stade Lamentinois | La Gauloise de Basse-Terre | 1 | 2 | https://www.ogol.com.br/jogo/2022-01-22-stade-lamentinois-la-gauloise/8537260
+sem par | 2021/22 | 2022-01-22 | Phare du Canal | Red Star (Guadalupe) | 6 | 0 | https://www.ogol.com.br/jogo/2022-01-22-phare-du-canal-asc-red-star/8537261
+sem par | 2021/22 | 2022-01-22 | AS Gosier | CS Moulien | 0 | 0 | https://www.ogol.com.br/jogo/2022-01-22-as-gosier-cs-moulien/8537348
+sem par | 2021/22 | 2022-01-22 | CERFA | Siroco | 2 | 1 | https://www.ogol.com.br/jogo/2022-01-22-cerfa-fc-siroco-les-abymes/8537349
+sem par | 2021/22 | 2022-01-22 | CA Marquisat | Solidarité Scolaire | 1 | 4 | https://www.ogol.com.br/jogo/2022-01-22-ca-marquisat-solidarite-scolaire-cs/8537350
+sem par | 2021/22 | 2022-01-22 | JS Vieux-Habitants | Racing Club (Guadalupe) | 2 | 0 | https://www.ogol.com.br/jogo/2022-01-22-js-vieux-habitants-as-racing-club/8537351
+sem par | 2021/22 | 2022-01-29 | Amical Club | Phare du Canal | 0 | 0 | https://www.ogol.com.br/jogo/2022-01-29-amical-club-phare-du-canal/8537263
+sem par | 2021/22 | 2022-01-29 | Red Star (Guadalupe) | Jeunesse Evolution | 1 | 2 | https://www.ogol.com.br/jogo/2022-01-29-asc-red-star-jeunesse-evolution/8537264
+sem par | 2021/22 | 2022-01-29 | Juventus (Guadalupe) | Stade Lamentinois | 2 | 1 | https://www.ogol.com.br/jogo/2022-01-29-asc-juventus-sainte-anne-stade-lamentinois/8537265
+sem par | 2021/22 | 2022-01-29 | Racing Club (Guadalupe) | CA Marquisat | 1 | 2 | https://www.ogol.com.br/jogo/2022-01-29-as-racing-club-ca-marquisat/8537353
+sem par | 2021/22 | 2022-01-29 | Siroco | AS Gosier | 2 | 2 | https://www.ogol.com.br/jogo/2022-01-29-siroco-les-abymes-as-gosier/8537354
+sem par | 2021/22 | 2022-01-29 | CS Moulien | JS Vieux-Habitants | 0 | 0 | https://www.ogol.com.br/jogo/2022-01-29-cs-moulien-js-vieux-habitants/8537355
+sem par | 2021/22 | 2022-01-30 | La Gauloise de Basse-Terre | SC Baie-Mahault | 2 | 1 | https://www.ogol.com.br/jogo/2022-01-30-la-gauloise-sc-baie-mahault/8537266
+sem par | 2021/22 | 2022-01-30 | Solidarité Scolaire | USR | 7 | 0 | https://www.ogol.com.br/jogo/2022-01-30-solidarite-scolaire-cs-usr-sainte-rose/8537356
+sem par | 2021/22 | 2022-02-05 | Amical Club | Arsenal (Guadalupe) | 0 | 0 | https://www.ogol.com.br/jogo/2022-02-05-amical-club-arsenal-club-de-petit-bourg/8537267
+sem par | 2021/22 | 2022-02-05 | Etoile de Morne-à-l'Eau | La Gauloise de Basse-Terre | 4 | 2 | https://www.ogol.com.br/jogo/2022-02-05-etoile-morne-la-gauloise/8537268
+sem par | 2021/22 | 2022-02-05 | Stade Lamentinois | Red Star (Guadalupe) | 2 | 0 | https://www.ogol.com.br/jogo/2022-02-05-stade-lamentinois-asc-red-star/8537269
+sem par | 2021/22 | 2022-02-05 | Phare du Canal | Jeunesse Evolution | 4 | 0 | https://www.ogol.com.br/jogo/2022-02-05-phare-du-canal-jeunesse-evolution/8537270
+sem par | 2021/22 | 2022-02-05 | CS Moulien | Siroco | 6 | 0 | https://www.ogol.com.br/jogo/2022-02-05-cs-moulien-siroco-les-abymes/8537357
+sem par | 2021/22 | 2022-02-05 | AS Gosier | US Baie-Mahault | 8 | 1 | https://www.ogol.com.br/jogo/2022-02-05-as-gosier-us-baie-mahault/8537358
+sem par | 2021/22 | 2022-02-05 | CERFA | Solidarité Scolaire | 0 | 3 | https://www.ogol.com.br/jogo/2022-02-05-cerfa-fc-solidarite-scolaire-cs/8537359
+sem par | 2021/22 | 2022-02-05 | USR | Racing Club (Guadalupe) | 0 | 0 | https://www.ogol.com.br/jogo/2022-02-05-usr-sainte-rose-as-racing-club/8537360
+sem par | 2021/22 | 2022-02-05 | JS Vieux-Habitants | CA Marquisat | 2 | 2 | https://www.ogol.com.br/jogo/2022-02-05-js-vieux-habitants-ca-marquisat/8537361
+sem par | 2021/22 | 2022-02-05 | SC Baie-Mahault | Juventus (Guadalupe) | 1 | 0 | https://www.ogol.com.br/jogo/2022-02-05-sc-baie-mahault-asc-juventus-sainte-anne/8537271
+sem par | 2021/22 | 2022-02-12 | Juventus (Guadalupe) | Etoile de Morne-à-l'Eau | 0 | 1 | https://www.ogol.com.br/jogo/2022-02-12-asc-juventus-sainte-anne-etoile-morne/8537272
+sem par | 2021/22 | 2022-02-12 | La Gauloise de Basse-Terre | Amical Club | 0 | 2 | https://www.ogol.com.br/jogo/2022-02-12-la-gauloise-amical-club/8537273
+sem par | 2021/22 | 2022-02-12 | Arsenal (Guadalupe) | Phare du Canal | 0 | 0 | https://www.ogol.com.br/jogo/2022-02-12-arsenal-club-de-petit-bourg-phare-du-canal/8537274
+sem par | 2021/22 | 2022-02-12 | CA Marquisat | USR | 5 | 1 | https://www.ogol.com.br/jogo/2022-02-12-ca-marquisat-usr-sainte-rose/8537362
+sem par | 2021/22 | 2022-02-12 | Racing Club (Guadalupe) | CERFA | 1 | 4 | https://www.ogol.com.br/jogo/2022-02-12-as-racing-club-cerfa-fc/8537363
+sem par | 2021/22 | 2022-02-12 | Solidarité Scolaire | AS Gosier | 0 | 0 | https://www.ogol.com.br/jogo/2022-02-12-solidarite-scolaire-cs-as-gosier/8537364
+sem par | 2021/22 | 2022-02-12 | US Baie-Mahault | CS Moulien | 1 | 2 | https://www.ogol.com.br/jogo/2022-02-12-us-baie-mahault-cs-moulien/8537365
+sem par | 2021/22 | 2022-02-12 | Siroco | JS Vieux-Habitants | 1 | 0 | https://www.ogol.com.br/jogo/2022-02-12-siroco-les-abymes-js-vieux-habitants/8537366
+sem par | 2021/22 | 2022-02-12 | Jeunesse Evolution | Stade Lamentinois | 1 | 1 | https://www.ogol.com.br/jogo/2022-02-12-jeunesse-evolution-stade-lamentinois/8537275
+sem par | 2021/22 | 2022-02-13 | Red Star (Guadalupe) | SC Baie-Mahault | 3 | 2 | https://www.ogol.com.br/jogo/2022-02-13-asc-red-star-sc-baie-mahault/8537276
+sem par | 2021/22 | 2022-02-18 | Arsenal (Guadalupe) | La Gauloise de Basse-Terre | 0 | 2 | https://www.ogol.com.br/jogo/2022-02-18-arsenal-club-de-petit-bourg-la-gauloise/8537280
+sem par | 2021/22 | 2022-02-18 | CERFA | CA Marquisat | 4 | 4 | https://www.ogol.com.br/jogo/2022-02-18-cerfa-fc-ca-marquisat/8537367
+sem par | 2021/22 | 2022-02-19 | Amical Club | Juventus (Guadalupe) | 0 | 0 | https://www.ogol.com.br/jogo/2022-02-19-amical-club-asc-juventus-sainte-anne/8537277
+sem par | 2021/22 | 2022-02-19 | Etoile de Morne-à-l'Eau | Red Star (Guadalupe) | 2 | 2 | https://www.ogol.com.br/jogo/2022-02-19-etoile-morne-asc-red-star/8537278
+sem par | 2021/22 | 2022-02-19 | Stade Lamentinois | Phare du Canal | 2 | 1 | https://www.ogol.com.br/jogo/2022-02-19-stade-lamentinois-phare-du-canal/8537279
+sem par | 2021/22 | 2022-02-19 | SC Baie-Mahault | Jeunesse Evolution | 1 | 1 | https://www.ogol.com.br/jogo/2022-02-19-sc-baie-mahault-jeunesse-evolution/8537281
+sem par | 2021/22 | 2022-02-19 | AS Gosier | Racing Club (Guadalupe) | 4 | 0 | https://www.ogol.com.br/jogo/2022-02-19-as-gosier-as-racing-club/8537368
+sem par | 2021/22 | 2022-02-19 | USR | JS Vieux-Habitants | 0 | 5 | https://www.ogol.com.br/jogo/2022-02-19-usr-sainte-rose-js-vieux-habitants/8537369
+sem par | 2021/22 | 2022-02-19 | Siroco | US Baie-Mahault | 0 | 0 | https://www.ogol.com.br/jogo/2022-02-19-siroco-les-abymes-us-baie-mahault/8537370
+sem par | 2021/22 | 2022-02-19 | CS Moulien | Solidarité Scolaire | 0 | 0 | https://www.ogol.com.br/jogo/2022-02-19-cs-moulien-solidarite-scolaire-cs/8537371
+sem par | 2021/22 | 2022-02-23 | SC Baie-Mahault | Arsenal (Guadalupe) | 3 | 2 | https://www.ogol.com.br/jogo/2022-02-23-sc-baie-mahault-arsenal-club-de-petit-bourg/8537257
+sem par | 2021/22 | 2022-02-23 | Siroco | USR | 2 | 0 | https://www.ogol.com.br/jogo/2022-02-23-siroco-les-abymes-usr-sainte-rose/8537343
+sem par | 2021/22 | 2022-02-26 | Stade Lamentinois | SC Baie-Mahault | 5 | 1 | https://www.ogol.com.br/jogo/2022-02-26-stade-lamentinois-sc-baie-mahault/8537283
+sem par | 2021/22 | 2022-02-26 | Juventus (Guadalupe) | Arsenal (Guadalupe) | 0 | 2 | https://www.ogol.com.br/jogo/2022-02-26-asc-juventus-sainte-anne-arsenal-club-de-petit-bourg/8537284
+sem par | 2021/22 | 2022-02-26 | Red Star (Guadalupe) | Amical Club | 2 | 1 | https://www.ogol.com.br/jogo/2022-02-26-asc-red-star-amical-club/8537285
+sem par | 2021/22 | 2022-02-26 | Racing Club (Guadalupe) | CS Moulien | 0 | 2 | https://www.ogol.com.br/jogo/2022-02-26-as-racing-club-cs-moulien/8537374
+sem par | 2021/22 | 2022-02-26 | Solidarité Scolaire | Siroco | 4 | 1 | https://www.ogol.com.br/jogo/2022-02-26-solidarite-scolaire-cs-siroco-les-abymes/8537375
+sem par | 2021/22 | 2022-02-26 | CA Marquisat | AS Gosier | 1 | 2 | https://www.ogol.com.br/jogo/2022-02-26-ca-marquisat-as-gosier/8537373
+sem par | 2021/22 | 2022-02-27 | Jeunesse Evolution | Etoile de Morne-à-l'Eau | 1 | 1 | https://www.ogol.com.br/jogo/2022-02-27-jeunesse-evolution-etoile-morne/8537282
+sem par | 2021/22 | 2022-02-27 | Phare du Canal | La Gauloise de Basse-Terre | 1 | 0 | https://www.ogol.com.br/jogo/2022-02-27-phare-du-canal-la-gauloise/8537286
+sem par | 2021/22 | 2022-02-27 | JS Vieux-Habitants | US Baie-Mahault | 1 | 3 | https://www.ogol.com.br/jogo/2022-02-27-js-vieux-habitants-us-baie-mahault/8537376
+sem par | 2021/22 | 2022-03-05 | Arsenal (Guadalupe) | Red Star (Guadalupe) | 1 | 1 | https://www.ogol.com.br/jogo/2022-03-05-arsenal-club-de-petit-bourg-asc-red-star/8537290
+sem par | 2021/22 | 2022-03-05 | US Baie-Mahault | Solidarité Scolaire | 1 | 4 | https://www.ogol.com.br/jogo/2022-03-05-us-baie-mahault-solidarite-scolaire-cs/8537377
+sem par | 2021/22 | 2022-03-05 | Amical Club | Jeunesse Evolution | 0 | 2 | https://www.ogol.com.br/jogo/2022-03-05-amical-club-jeunesse-evolution/8537287
+sem par | 2021/22 | 2022-03-05 | Etoile de Morne-à-l'Eau | Stade Lamentinois | 3 | 0 | https://www.ogol.com.br/jogo/2022-03-05-etoile-morne-stade-lamentinois/8537288
+sem par | 2021/22 | 2022-03-05 | AS Gosier | USR | 0 | 0 | https://www.ogol.com.br/jogo/2022-03-05-as-gosier-usr-sainte-rose/8537378
+sem par | 2021/22 | 2022-03-06 | SC Baie-Mahault | Phare du Canal | 1 | 1 | https://www.ogol.com.br/jogo/2022-03-06-sc-baie-mahault-phare-du-canal/8537291
+sem par | 2021/22 | 2022-03-06 | CS Moulien | CA Marquisat | 3 | 0 | https://www.ogol.com.br/jogo/2022-03-06-cs-moulien-ca-marquisat/8537379
+sem par | 2021/22 | 2022-03-06 | Siroco | Racing Club (Guadalupe) | 3 | 2 | https://www.ogol.com.br/jogo/2022-03-06-siroco-les-abymes-as-racing-club/8537380
+sem par | 2021/22 | 2022-03-06 | La Gauloise de Basse-Terre | Juventus (Guadalupe) | 2 | 1 | https://www.ogol.com.br/jogo/2022-03-06-la-gauloise-asc-juventus-sainte-anne/8537289
+sem par | 2021/22 | 2022-03-06 | CERFA | JS Vieux-Habitants | 0 | 4 | https://www.ogol.com.br/jogo/2022-03-06-cerfa-fc-js-vieux-habitants/8537381
+sem par | 2021/22 | 2022-03-10 | Stade Lamentinois | Amical Club | 2 | 1 | https://www.ogol.com.br/jogo/2022-03-10-stade-lamentinois-amical-club/8537247
+sem par | 2021/22 | 2022-03-10 | Etoile de Morne-à-l'Eau | Phare du Canal | 2 | 0 | https://www.ogol.com.br/jogo/2022-03-10-etoile-morne-phare-du-canal/8537254
+sem par | 2021/22 | 2022-03-10 | Jeunesse Evolution | Juventus (Guadalupe) | 0 | 0 | https://www.ogol.com.br/jogo/2022-03-10-jeunesse-evolution-asc-juventus-sainte-anne/8537258
+sem par | 2021/22 | 2022-03-10 | JS Vieux-Habitants | Solidarité Scolaire | 4 | 3 | https://www.ogol.com.br/jogo/2022-03-10-js-vieux-habitants-solidarite-scolaire-cs/8537338
+sem par | 2021/22 | 2022-03-12 | Amical Club | Stade Lamentinois | 3 | 1 | https://www.ogol.com.br/jogo/2022-03-12-amical-club-stade-lamentinois/8537293
+sem par | 2021/22 | 2022-03-12 | Etoile de Morne-à-l'Eau | SC Baie-Mahault | 0 | 1 | https://www.ogol.com.br/jogo/2022-03-12-etoile-morne-sc-baie-mahault/8537292
+sem par | 2021/22 | 2022-03-12 | Arsenal (Guadalupe) | Jeunesse Evolution | 0 | 4 | https://www.ogol.com.br/jogo/2022-03-12-arsenal-club-de-petit-bourg-jeunesse-evolution/8537294
+sem par | 2021/22 | 2022-03-12 | La Gauloise de Basse-Terre | Red Star (Guadalupe) | 4 | 0 | https://www.ogol.com.br/jogo/2022-03-12-la-gauloise-asc-red-star/8537295
+sem par | 2021/22 | 2022-03-12 | Juventus (Guadalupe) | Phare du Canal | 3 | 1 | https://www.ogol.com.br/jogo/2022-03-12-asc-juventus-sainte-anne-phare-du-canal/8537296
+sem par | 2021/22 | 2022-03-13 | Solidarité Scolaire | JS Vieux-Habitants | 1 | 0 | https://www.ogol.com.br/jogo/2022-03-13-solidarite-scolaire-cs-js-vieux-habitants/8537382
+sem par | 2021/22 | 2022-03-13 | CS Moulien | USR | 4 | 0 | https://www.ogol.com.br/jogo/2022-03-13-cs-moulien-usr-sainte-rose/8537383
+sem par | 2021/22 | 2022-03-13 | Siroco | CA Marquisat | 1 | 2 | https://www.ogol.com.br/jogo/2022-03-13-siroco-les-abymes-ca-marquisat/8537384
+sem par | 2021/22 | 2022-03-13 | Racing Club (Guadalupe) | US Baie-Mahault | 1 | 2 | https://www.ogol.com.br/jogo/2022-03-13-as-racing-club-us-baie-mahault/8537337
+sem par | 2021/22 | 2022-03-13 | AS Gosier | CERFA | 3 | 0 | https://www.ogol.com.br/jogo/2022-03-13-as-gosier-cerfa-fc/8537386
+sem par | 2021/22 | 2022-03-17 | SC Baie-Mahault | Amical Club | 0 | 1 | https://www.ogol.com.br/jogo/2022-03-17-sc-baie-mahault-amical-club/8537299
+sem par | 2021/22 | 2022-03-19 | Stade Lamentinois | Arsenal (Guadalupe) | 1 | 0 | https://www.ogol.com.br/jogo/2022-03-19-stade-lamentinois-arsenal-club-de-petit-bourg/8537298
+sem par | 2021/22 | 2022-03-19 | Red Star (Guadalupe) | Juventus (Guadalupe) | 3 | 0 | https://www.ogol.com.br/jogo/2022-03-19-asc-red-star-asc-juventus-sainte-anne/8537297
+sem par | 2021/22 | 2022-03-19 | Jeunesse Evolution | La Gauloise de Basse-Terre | 2 | 0 | https://www.ogol.com.br/jogo/2022-03-19-jeunesse-evolution-la-gauloise/8537301
+sem par | 2021/22 | 2022-03-19 | USR | Siroco | 1 | 3 | https://www.ogol.com.br/jogo/2022-03-19-usr-sainte-rose-siroco-les-abymes/8537387
+sem par | 2021/22 | 2022-03-19 | CA Marquisat | US Baie-Mahault | 3 | 4 | https://www.ogol.com.br/jogo/2022-03-19-ca-marquisat-us-baie-mahault/8537389
+sem par | 2021/22 | 2022-03-19 | JS Vieux-Habitants | AS Gosier | 1 | 1 | https://www.ogol.com.br/jogo/2022-03-19-js-vieux-habitants-as-gosier/8537391
+sem par | 2021/22 | 2022-03-19 | Amical Club | SC Baie-Mahault | 1 | 0 | https://www.ogol.com.br/jogo/2022-03-19-amical-club-sc-baie-mahault/8537253
+sem par | 2021/22 | 2022-03-24 | US Baie-Mahault | Racing Club (Guadalupe) | 1 | 0 | https://www.ogol.com.br/jogo/2022-03-24-us-baie-mahault-as-racing-club/8537385
+sem par | 2021/22 | 2022-03-26 | Siroco | CERFA | 1 | 0 | https://www.ogol.com.br/jogo/2022-03-26-siroco-les-abymes-cerfa-fc/8537394
+sem par | 2021/22 | 2022-03-26 | Arsenal (Guadalupe) | SC Baie-Mahault | 4 | 2 | https://www.ogol.com.br/jogo/2022-03-26-arsenal-club-de-petit-bourg-sc-baie-mahault/8537303
+sem par | 2021/22 | 2022-03-26 | La Gauloise de Basse-Terre | Stade Lamentinois | 2 | 1 | https://www.ogol.com.br/jogo/2022-03-26-la-gauloise-stade-lamentinois/8537304
+sem par | 2021/22 | 2022-03-26 | USR | US Baie-Mahault | 0 | 2 | https://www.ogol.com.br/jogo/2022-03-26-usr-sainte-rose-us-baie-mahault/8537347
+sem par | 2021/22 | 2022-03-26 | Amical Club | Etoile de Morne-à-l'Eau | 2 | 2 | https://www.ogol.com.br/jogo/2022-03-26-amical-club-etoile-morne/8537302
+sem par | 2021/22 | 2022-03-27 | Racing Club (Guadalupe) | JS Vieux-Habitants | 0 | 1 | https://www.ogol.com.br/jogo/2022-03-27-as-racing-club-js-vieux-habitants/8537396
+sem par | 2021/22 | 2022-03-31 | US Baie-Mahault | USR | 5 | 0 | https://www.ogol.com.br/jogo/2022-03-31-us-baie-mahault-usr-sainte-rose/8537395
+sem par | 2021/22 | 2022-04-02 | SC Baie-Mahault | La Gauloise de Basse-Terre | 1 | 1 | https://www.ogol.com.br/jogo/2022-04-02-sc-baie-mahault-la-gauloise/8537311
+sem par | 2021/22 | 2022-04-02 | Etoile de Morne-à-l'Eau | Arsenal (Guadalupe) | 4 | 2 | https://www.ogol.com.br/jogo/2022-04-02-etoile-morne-arsenal-club-de-petit-bourg/8537308
+sem par | 2021/22 | 2022-04-02 | Stade Lamentinois | Juventus (Guadalupe) | 2 | 2 | https://www.ogol.com.br/jogo/2022-04-02-stade-lamentinois-asc-juventus-sainte-anne/8537309
+sem par | 2021/22 | 2022-04-02 | AS Gosier | Siroco | 2 | 0 | https://www.ogol.com.br/jogo/2022-04-02-as-gosier-siroco-les-abymes/8537397
+sem par | 2021/22 | 2022-04-02 | CA Marquisat | Racing Club (Guadalupe) | 2 | 3 | https://www.ogol.com.br/jogo/2022-04-02-ca-marquisat-as-racing-club/8537398
+sem par | 2021/22 | 2022-04-02 | USR | Solidarité Scolaire | None | None | https://www.ogol.com.br/jogo/2022-04-02-usr-sainte-rose-solidarite-scolaire-cs/8537399
+sem par | 2021/22 | 2022-04-03 | Jeunesse Evolution | Red Star (Guadalupe) | 1 | 0 | https://www.ogol.com.br/jogo/2022-04-03-jeunesse-evolution-asc-red-star/8537307
+sem par | 2021/22 | 2022-04-03 | Phare du Canal | Amical Club | 3 | 1 | https://www.ogol.com.br/jogo/2022-04-03-phare-du-canal-amical-club/8537310
+sem par | 2021/22 | 2022-04-03 | US Baie-Mahault | CERFA | 1 | 1 | https://www.ogol.com.br/jogo/2022-04-03-us-baie-mahault-cerfa-fc/8537352
+sem par | 2021/22 | 2022-04-03 | JS Vieux-Habitants | CS Moulien | 1 | 1 | https://www.ogol.com.br/jogo/2022-04-03-js-vieux-habitants-cs-moulien/8537400
+sem par | 2021/22 | 2022-04-06 | USR | CERFA | 1 | 2 | https://www.ogol.com.br/jogo/2022-04-06-usr-sainte-rose-cerfa-fc/8537372
+sem par | 2021/22 | 2022-04-06 | Solidarité Scolaire | CA Marquisat | 1 | 0 | https://www.ogol.com.br/jogo/2022-04-06-solidarite-scolaire-cs-ca-marquisat/8537392
+sem par | 2021/22 | 2022-04-07 | Arsenal (Guadalupe) | Stade Lamentinois | 2 | 3 | https://www.ogol.com.br/jogo/2022-04-07-arsenal-club-de-petit-bourg-stade-lamentinois/8537252
+sem par | 2021/22 | 2022-04-07 | Juventus (Guadalupe) | Jeunesse Evolution | 1 | 0 | https://www.ogol.com.br/jogo/2022-04-07-asc-juventus-sainte-anne-jeunesse-evolution/8537305
+sem par | 2021/22 | 2022-04-07 | Red Star (Guadalupe) | Phare du Canal | 0 | 4 | https://www.ogol.com.br/jogo/2022-04-07-asc-red-star-phare-du-canal/8537306
+sem par | 2021/22 | 2022-04-09 | La Gauloise de Basse-Terre | Etoile de Morne-à-l'Eau | 5 | 0 | https://www.ogol.com.br/jogo/2022-04-09-la-gauloise-etoile-morne/8537313
+sem par | 2021/22 | 2022-04-09 | US Baie-Mahault | AS Gosier | 2 | 0 | https://www.ogol.com.br/jogo/2022-04-09-us-baie-mahault-as-gosier/8537406
+sem par | 2021/22 | 2022-04-10 | Arsenal (Guadalupe) | Amical Club | 0 | 0 | https://www.ogol.com.br/jogo/2022-04-10-arsenal-club-de-petit-bourg-amical-club/8537312
+sem par | 2021/22 | 2022-04-10 | Juventus (Guadalupe) | SC Baie-Mahault | 0 | 1 | https://www.ogol.com.br/jogo/2022-04-10-asc-juventus-sainte-anne-sc-baie-mahault/8537314
+sem par | 2021/22 | 2022-04-10 | Solidarité Scolaire | CERFA | 3 | 0 | https://www.ogol.com.br/jogo/2022-04-10-solidarite-scolaire-cs-cerfa-fc/8537403
+sem par | 2021/22 | 2022-04-10 | Racing Club (Guadalupe) | USR | 1 | 2 | https://www.ogol.com.br/jogo/2022-04-10-as-racing-club-usr-sainte-rose/8537404
+sem par | 2021/22 | 2022-04-10 | CA Marquisat | JS Vieux-Habitants | 2 | 2 | https://www.ogol.com.br/jogo/2022-04-10-ca-marquisat-js-vieux-habitants/8537405
+sem par | 2021/22 | 2022-04-10 | Jeunesse Evolution | Phare du Canal | 0 | 0 | https://www.ogol.com.br/jogo/2022-04-10-jeunesse-evolution-phare-du-canal/8537315
+sem par | 2021/22 | 2022-04-14 | Red Star (Guadalupe) | Stade Lamentinois | 2 | 0 | https://www.ogol.com.br/jogo/2022-04-14-asc-red-star-stade-lamentinois/8537316
+sem par | 2021/22 | 2022-04-14 | Siroco | CS Moulien | 2 | 4 | https://www.ogol.com.br/jogo/2022-04-14-siroco-les-abymes-cs-moulien/8537402
+sem par | 2021/22 | 2022-04-15 | Arsenal (Guadalupe) | Etoile de Morne-à-l'Eau | 0 | 0 | https://www.ogol.com.br/jogo/2022-04-15-arsenal-club-de-petit-bourg-etoile-morne/8537262
+sem par | 2021/22 | 2022-04-15 | CERFA | Racing Club (Guadalupe) | 6 | 1 | https://www.ogol.com.br/jogo/2022-04-15-cerfa-fc-as-racing-club/8537411
+sem par | 2021/22 | 2022-04-21 | Solidarité Scolaire | Racing Club (Guadalupe) | 4 | 0 | https://www.ogol.com.br/jogo/2022-04-21-solidarite-scolaire-cs-as-racing-club/8537342
+sem par | 2021/22 | 2022-04-23 | Phare du Canal | Arsenal (Guadalupe) | 1 | 0 | https://www.ogol.com.br/jogo/2022-04-23-phare-du-canal-arsenal-club-de-petit-bourg/8537320
+sem par | 2021/22 | 2022-04-23 | SC Baie-Mahault | Red Star (Guadalupe) | 2 | 1 | https://www.ogol.com.br/jogo/2022-04-23-sc-baie-mahault-asc-red-star/8537321
+sem par | 2021/22 | 2022-04-23 | JS Vieux-Habitants | Siroco | 0 | 1 | https://www.ogol.com.br/jogo/2022-04-23-js-vieux-habitants-siroco-les-abymes/8537410
+sem par | 2021/22 | 2022-04-23 | Stade Lamentinois | Jeunesse Evolution | 0 | 0 | https://www.ogol.com.br/jogo/2022-04-23-stade-lamentinois-jeunesse-evolution/8537317
+sem par | 2021/22 | 2022-04-23 | Racing Club (Guadalupe) | Solidarité Scolaire | 0 | 5 | https://www.ogol.com.br/jogo/2022-04-23-as-racing-club-solidarite-scolaire-cs/8537388
+sem par | 2021/22 | 2022-04-23 | CS Moulien | US Baie-Mahault | 0 | 0 | https://www.ogol.com.br/jogo/2022-04-23-cs-moulien-us-baie-mahault/8537409
+sem par | 2021/22 | 2022-04-24 | Amical Club | La Gauloise de Basse-Terre | 0 | 2 | https://www.ogol.com.br/jogo/2022-04-24-amical-club-la-gauloise/8537319
+sem par | 2021/22 | 2022-04-24 | Etoile de Morne-à-l'Eau | Juventus (Guadalupe) | 3 | 0 | https://www.ogol.com.br/jogo/2022-04-24-etoile-morne-asc-juventus-sainte-anne/8537318
+sem par | 2021/22 | 2022-04-24 | USR | CA Marquisat | 3 | 1 | https://www.ogol.com.br/jogo/2022-04-24-usr-sainte-rose-ca-marquisat/8537407
+sem par | 2021/22 | 2022-04-28 | Phare du Canal | Etoile de Morne-à-l'Eau | 1 | 0 | https://www.ogol.com.br/jogo/2022-04-28-phare-du-canal-etoile-morne/8537300
+sem par | 2021/22 | 2022-04-28 | CERFA | CS Moulien | 0 | 0 | https://www.ogol.com.br/jogo/2022-04-28-cerfa-fc-cs-moulien/8537390
+sem par | 2021/22 | 2022-04-30 | La Gauloise de Basse-Terre | Arsenal (Guadalupe) | 2 | 0 | https://www.ogol.com.br/jogo/2022-04-30-la-gauloise-arsenal-club-de-petit-bourg/8537322
+sem par | 2021/22 | 2022-04-30 | US Baie-Mahault | Siroco | 1 | 0 | https://www.ogol.com.br/jogo/2022-04-30-us-baie-mahault-siroco-les-abymes/8537415
+sem par | 2021/22 | 2022-04-30 | Red Star (Guadalupe) | Etoile de Morne-à-l'Eau | 0 | 1 | https://www.ogol.com.br/jogo/2022-04-30-asc-red-star-etoile-morne/8537323
+sem par | 2021/22 | 2022-04-30 | Juventus (Guadalupe) | Amical Club | 2 | 1 | https://www.ogol.com.br/jogo/2022-04-30-asc-juventus-sainte-anne-amical-club/8537325
+sem par | 2021/22 | 2022-04-30 | Jeunesse Evolution | SC Baie-Mahault | 3 | 0 | https://www.ogol.com.br/jogo/2022-04-30-jeunesse-evolution-sc-baie-mahault/8537326
+sem par | 2021/22 | 2022-04-30 | Solidarité Scolaire | CS Moulien | 0 | 1 | https://www.ogol.com.br/jogo/2022-04-30-solidarite-scolaire-cs-cs-moulien/8537412
+sem par | 2021/22 | 2022-04-30 | Racing Club (Guadalupe) | AS Gosier | 0 | 4 | https://www.ogol.com.br/jogo/2022-04-30-as-racing-club-as-gosier/8537413
+sem par | 2021/22 | 2022-04-30 | CA Marquisat | CERFA | 1 | 1 | https://www.ogol.com.br/jogo/2022-04-30-ca-marquisat-cerfa-fc/8537414
+sem par | 2021/22 | 2022-05-01 | JS Vieux-Habitants | USR | 1 | 2 | https://www.ogol.com.br/jogo/2022-05-01-js-vieux-habitants-usr-sainte-rose/8537416
+sem par | 2021/22 | 2022-05-05 | CS Moulien | AS Gosier | 1 | 3 | https://www.ogol.com.br/jogo/2022-05-05-cs-moulien-as-gosier/8537393
+sem par | 2021/22 | 2022-05-07 | Phare du Canal | Stade Lamentinois | 7 | 1 | https://www.ogol.com.br/jogo/2022-05-07-phare-du-canal-stade-lamentinois/8537324
+sem par | 2021/22 | 2022-05-08 | CERFA | US Baie-Mahault | 1 | 0 | https://www.ogol.com.br/jogo/2022-05-08-cerfa-fc-us-baie-mahault/8537401
+sem par | 2021/22 | 2022-05-08 | AS Gosier | Solidarité Scolaire | 0 | 0 | https://www.ogol.com.br/jogo/2022-05-08-as-gosier-solidarite-scolaire-cs/8537408
+sem par | 2021/22 | 2022-05-14 | La Gauloise de Basse-Terre | Phare du Canal | 2 | 1 | https://www.ogol.com.br/jogo/2022-05-14-la-gauloise-phare-du-canal/8537327
+sem par | 2021/22 | 2022-05-14 | SC Baie-Mahault | Stade Lamentinois | 1 | 1 | https://www.ogol.com.br/jogo/2022-05-14-sc-baie-mahault-stade-lamentinois/8537328
+sem par | 2021/22 | 2022-05-14 | Etoile de Morne-à-l'Eau | Jeunesse Evolution | 1 | 0 | https://www.ogol.com.br/jogo/2022-05-14-etoile-morne-jeunesse-evolution/8537329
+sem par | 2021/22 | 2022-05-14 | Amical Club | Red Star (Guadalupe) | 1 | 3 | https://www.ogol.com.br/jogo/2022-05-14-amical-club-asc-red-star/8537330
+sem par | 2021/22 | 2022-05-14 | Arsenal (Guadalupe) | Juventus (Guadalupe) | 0 | 1 | https://www.ogol.com.br/jogo/2022-05-14-arsenal-club-de-petit-bourg-asc-juventus-sainte-anne/8537331
+sem par | 2021/22 | 2022-05-15 | US Baie-Mahault | JS Vieux-Habitants | 5 | 0 | https://www.ogol.com.br/jogo/2022-05-15-us-baie-mahault-js-vieux-habitants/8537417
+sem par | 2021/22 | 2022-05-15 | CERFA | USR | 3 | 0 | https://www.ogol.com.br/jogo/2022-05-15-cerfa-fc-usr-sainte-rose/8537418
+sem par | 2021/22 | 2022-05-15 | AS Gosier | CA Marquisat | 7 | 0 | https://www.ogol.com.br/jogo/2022-05-15-as-gosier-ca-marquisat/8537419
+sem par | 2021/22 | 2022-05-15 | CS Moulien | Racing Club (Guadalupe) | None | None | https://www.ogol.com.br/jogo/2022-05-15-cs-moulien-as-racing-club/8537420
+sem par | 2021/22 | 2022-05-15 | Siroco | Solidarité Scolaire | 2 | 3 | https://www.ogol.com.br/jogo/2022-05-15-siroco-les-abymes-solidarite-scolaire-cs/8537421
+sem par | 2021/22 | 2022-05-21 | Juventus (Guadalupe) | La Gauloise de Basse-Terre | 0 | 2 | https://www.ogol.com.br/jogo/2022-05-21-asc-juventus-sainte-anne-la-gauloise/8537332
+sem par | 2021/22 | 2022-05-21 | Red Star (Guadalupe) | Arsenal (Guadalupe) | 2 | 1 | https://www.ogol.com.br/jogo/2022-05-21-asc-red-star-arsenal-club-de-petit-bourg/8537333
+sem par | 2021/22 | 2022-05-21 | Jeunesse Evolution | Amical Club | 2 | 0 | https://www.ogol.com.br/jogo/2022-05-21-jeunesse-evolution-amical-club/8537334
+sem par | 2021/22 | 2022-05-21 | Stade Lamentinois | Etoile de Morne-à-l'Eau | 1 | 0 | https://www.ogol.com.br/jogo/2022-05-21-stade-lamentinois-etoile-morne/8537335
+sem par | 2021/22 | 2022-05-21 | Phare du Canal | SC Baie-Mahault | 3 | 2 | https://www.ogol.com.br/jogo/2022-05-21-phare-du-canal-sc-baie-mahault/8537336
+sem par | 2021/22 | 2022-05-21 | Solidarité Scolaire | US Baie-Mahault | 3 | 1 | https://www.ogol.com.br/jogo/2022-05-21-solidarite-scolaire-cs-us-baie-mahault/8537422
+sem par | 2021/22 | 2022-05-21 | Racing Club (Guadalupe) | Siroco | 0 | 3 | https://www.ogol.com.br/jogo/2022-05-21-as-racing-club-siroco-les-abymes/8537423
+sem par | 2021/22 | 2022-05-21 | CA Marquisat | CS Moulien | 5 | 7 | https://www.ogol.com.br/jogo/2022-05-21-ca-marquisat-cs-moulien/8537424
+sem par | 2021/22 | 2022-05-21 | USR | AS Gosier | 0 | 1 | https://www.ogol.com.br/jogo/2022-05-21-usr-sainte-rose-as-gosier/8537425
+sem par | 2021/22 | 2022-05-21 | JS Vieux-Habitants | CERFA | 3 | 2 | https://www.ogol.com.br/jogo/2022-05-21-js-vieux-habitants-cerfa-fc/8537426
+sem par | 2018/19 | 2018-09-16 | CS Moulien | AS Gosier | 2 | 0 | https://www.ogol.com.br/jogo/2018-09-16-cs-moulien-as-gosier/7205602
+sem par | 2018/19 | 2018-09-16 | Arsenal (Guadalupe) | Stade Lamentinois | 0 | 0 | https://www.ogol.com.br/jogo/2018-09-16-arsenal-club-de-petit-bourg-stade-lamentinois/7205603
+sem par | 2018/19 | 2018-09-16 | Amical Club | Phare du Canal | 0 | 0 | https://www.ogol.com.br/jogo/2018-09-16-amical-club-phare-du-canal/7205604
+sem par | 2018/19 | 2018-09-16 | Solidarité Scolaire | US Baie-Mahault | 1 | 4 | https://www.ogol.com.br/jogo/2018-09-16-solidarite-scolaire-cs-us-baie-mahault/7205605
+sem par | 2018/19 | 2018-09-16 | Etoile de Morne-à-l'Eau | Siroco | 2 | 3 | https://www.ogol.com.br/jogo/2018-09-16-etoile-morne-siroco-les-abymes/7205606
+sem par | 2018/19 | 2018-09-16 | USR | La Gauloise de Basse-Terre | 2 | 2 | https://www.ogol.com.br/jogo/2018-09-16-usr-sainte-rose-la-gauloise/7205607
+sem par | 2018/19 | 2018-09-16 | UNAR | Red Star (Guadalupe) | 1 | 1 | https://www.ogol.com.br/jogo/2018-09-16-unar-asc-red-star/7205608
+sem par | 2018/19 | 2018-09-21 | Arsenal (Guadalupe) | Red Star (Guadalupe) | 2 | 0 | https://www.ogol.com.br/jogo/2018-09-21-arsenal-club-de-petit-bourg-asc-red-star/7205615
+sem par | 2018/19 | 2018-11-04 | Phare du Canal | Siroco | 2 | 0 | https://www.ogol.com.br/jogo/2018-11-04-phare-du-canal-siroco-les-abymes/7205642
+sem par | 2018/19 | 2018-11-04 | AS Gosier | Stade Lamentinois | 2 | 7 | https://www.ogol.com.br/jogo/2018-11-04-as-gosier-stade-lamentinois/7205643
+sem par | 2018/19 | 2018-11-23 | UNAR | Solidarité Scolaire | 1 | 4 | https://www.ogol.com.br/jogo/2018-11-23-unar-solidarite-scolaire-cs/7205657
+sem par | 2018/19 | 2018-11-30 | Arsenal (Guadalupe) | Phare du Canal | 0 | 1 | https://www.ogol.com.br/jogo/2018-11-30-arsenal-club-de-petit-bourg-phare-du-canal/7205664
+sem par | 2018/19 | 2018-12-08 | Amical Club | Solidarité Scolaire | 1 | 1 | https://www.ogol.com.br/jogo/2018-12-08-amical-club-solidarite-scolaire-cs/7205671
+sem par | 2018/19 | 2018-12-15 | Red Star (Guadalupe) | Stade Lamentinois | 2 | 0 | https://www.ogol.com.br/jogo/2018-12-15-asc-red-star-stade-lamentinois/7205678
+sem par | 2018/19 | 2019-03-16 | AS Gosier | La Gauloise de Basse-Terre | 0 | 0 | https://www.ogol.com.br/jogo/2019-03-16-as-gosier-la-gauloise/7205734
+sem par | 2018/19 | 2019-03-27 | Amical Club | Etoile de Morne-à-l'Eau | 3 | 0 | https://www.ogol.com.br/jogo/2019-03-27-amical-club-etoile-morne/7205743
+sem par | 2018/19 | 2019-03-27 | Phare du Canal | Red Star (Guadalupe) | 1 | 0 | https://www.ogol.com.br/jogo/2019-03-27-phare-du-canal-asc-red-star/7205744
+sem par | 2018/19 | 2019-03-27 | UNAR | La Gauloise de Basse-Terre | 2 | 1 | https://www.ogol.com.br/jogo/2019-03-27-unar-la-gauloise/7205745
+sem par | 2018/19 | 2019-03-27 | US Baie-Mahault | Stade Lamentinois | 0 | 0 | https://www.ogol.com.br/jogo/2019-03-27-us-baie-mahault-stade-lamentinois/7205746
+sem par | 2018/19 | 2019-03-27 | CS Moulien | Arsenal (Guadalupe) | 1 | 2 | https://www.ogol.com.br/jogo/2019-03-27-cs-moulien-arsenal-club-de-petit-bourg/7205747
+sem par | 2018/19 | 2019-03-27 | AS Gosier | Siroco | 2 | 1 | https://www.ogol.com.br/jogo/2019-03-27-as-gosier-siroco-les-abymes/7205748
+sem par | 2018/19 | 2019-04-06 | Etoile de Morne-à-l'Eau | CS Moulien | 1 | 2 | https://www.ogol.com.br/jogo/2019-04-06-etoile-morne-cs-moulien/7205741
+sem par | 2017/18 | 2017-09-23 | CS Capesterrien | Arsenal (Guadalupe) | 0 | 2 | https://www.ogol.com.br/jogo/2017-09-23-cs-capesterre-arsenal-club-de-petit-bourg/6057492
+sem par | 2017/18 | 2017-09-23 | Racing Club (Guadalupe) | AO Gourbeyrienne | 1 | 1 | https://www.ogol.com.br/jogo/2017-09-23-as-racing-club-ao-gourbeyrienne/6057493
+sem par | 2017/18 | 2017-09-23 | Siroco | Etoile de Morne-à-l'Eau | 1 | 0 | https://www.ogol.com.br/jogo/2017-09-23-siroco-les-abymes-etoile-morne/6057494
+sem par | 2017/18 | 2017-09-23 | US Baie-Mahault | Solidarité Scolaire | 1 | 2 | https://www.ogol.com.br/jogo/2017-09-23-us-baie-mahault-solidarite-scolaire-cs/6057495
+sem par | 2017/18 | 2017-09-23 | USR | La Gauloise de Basse-Terre | 0 | 2 | https://www.ogol.com.br/jogo/2017-09-23-usr-sainte-rose-la-gauloise/6057496
+sem par | 2017/18 | 2017-09-23 | Phare du Canal | CS Moulien | 1 | 3 | https://www.ogol.com.br/jogo/2017-09-23-phare-du-canal-cs-moulien/6057497
+sem par | 2017/18 | 2017-09-23 | Amical Club | Juventus (Guadalupe) | 2 | 3 | https://www.ogol.com.br/jogo/2017-09-23-amical-club-asc-juventus-sainte-anne/6057498
+sem par | 2017/18 | 2017-10-14 | USR | CS Moulien | 0 | 0 | https://www.ogol.com.br/jogo/2017-10-14-usr-sainte-rose-cs-moulien/6057512
+sem par | 2017/18 | 2017-10-28 | CS Moulien | La Gauloise de Basse-Terre | 4 | 1 | https://www.ogol.com.br/jogo/2017-10-28-cs-moulien-la-gauloise/6057519
+sem par | 2017/18 | 2018-01-20 | Racing Club (Guadalupe) | Solidarité Scolaire | 1 | 0 | https://www.ogol.com.br/jogo/2018-01-20-as-racing-club-solidarite-scolaire-cs/6057575
+sem par | 2017/18 | 2018-04-14 | Arsenal (Guadalupe) | USR | 1 | 2 | https://www.ogol.com.br/jogo/2018-04-14-arsenal-club-de-petit-bourg-usr-sainte-rose/6057624

@@ -1,0 +1,123 @@
+### lca-1: d131a004 -> atual
+d131a004: edições 26, jogos 538, clubes 52, gols c/autor 155, artilheiros 1, classificação 161, tabelas 109, fases 36, sem data 147, 'data entre' 0, wo 8
+atual: edições 26, jogos 536, clubes 52, gols c/autor 155, artilheiros 1, classificação 165, tabelas 109, fases 36, sem data 148, 'data entre' 2, wo 9
+
+== mudanças por edição d131a004 -> atual
+  1999: observação mudou
+  2002: formato: 'jogos incompletos; pontos corridos' -> 'jogos incompletos; 2 grupos'
+  2003/04: jogos: 26 -> 24; gols: 73 -> 66; sem_data: 16 -> 17; data_entre: 0 -> 2; observação mudou
+  2010: clas: 4 -> 8; rebaixados: -[] +['GSYO', 'Roots Alley Ballers']
+  2016: wo: 0 -> 1; observação mudou
+  2017: terceiro: Ti Rocher -> Ti Rocher/VSADC
+  2018: observação mudou
+  clubes sumidos: ['Orion']
+  clubes novos: ['Orion (Santa Lúcia)']
+  clube 1987 All Starz: cidade '' -> 'Anse La Raye'
+  clube 1987 All Starz: regiao '' -> 'Anse La Raye'
+  clube 1987 All Starz: observacao None -> ''
+  clube Allez: cidade '' -> 'Anse La Raye'
+  clube Allez: regiao '' -> 'Anse La Raye'
+  clube Allez: observacao None -> ''
+  clube Anse La Raye: observacao None -> ''
+  clube Aux Lyons United: observacao None -> ''
+  clube B1 FC: cidade '' -> 'Marchand'
+  clube B1 FC: regiao '' -> 'Marchand'
+  clube B1 FC: observacao None -> ''
+  clube BAYS FC: observacao None -> ''
+  clube Big Players: observacao None -> ''
+  clube Canaries: observacao None -> ''
+  clube Challengers: observacao None -> ''
+  clube Choppers: observacao None -> ''
+  clube Ciceron Seagulls: observacao None -> ''
+  clube DCYO: observacao None -> ''
+  clube Desruisseaux: observacao None -> ''
+  clube El Niños FC: observacao None -> ''
+  clube FC Platinum (Babonneau): observacao None -> 'o FC Platinum da liga de Babonneau (zona Norte de 2005/06; um "FC Platinum" joga a Silver Division de 2010 e 2011 com clubes de Castries). Fica separado do Platinum FC de Vieux Fort, campeão de 2018, 2019 e 2021: a lista de fundações da RSSSF e o ogol põem esse campeão em Babonneau, mas quatro fontes o põem em Vieux Fort (decisão D-133)'
+  clube Faux a Chaux: observacao None -> ''
+  clube Fire Strikers: cidade '' -> 'Desruisseaux'
+  clube Fire Strikers: regiao '' -> 'Desruisseaux'
+  clube Fire Strikers: observacao None -> ''
+  clube GMC United: cidade '' -> 'Gros Islet'
+  clube GMC United: regiao '' -> 'Gros Islet'
+  clube GMC United: observacao None -> ''
+  clube GSYO: observacao None -> ''
+  clube Ghetto Lions: observacao None -> ''
+  clube Gros Islet: observacao None -> ''
+  clube Juventus (Santa Lúcia): observacao None -> ''
+  clube Knights SC: cidade '' -> 'Vieux Fort'
+  clube Knights SC: regiao '' -> 'Vieux Fort'
+  clube Knights SC: observacao None -> ''
+  clube Laborie: observacao None -> ''
+  clube Lancers: observacao None -> ''
+  clube Mabouya Valley: observacao None -> ''
+  clube Micoud: observacao None -> ''
+  clube Mon Repos: observacao None -> ''
+  clube Monchy United: observacao None -> ''
+  clube NYAH: observacao None -> ''
+  clube Northern United (Santa Lúcia): observacao None -> ''
+  clube Nyabinghi: observacao None -> ''
+  clube Pakis: observacao None -> ''
+  clube Pioneers FC: observacao None -> ''
+  clube Platinum FC: observacao None -> 'clube de Vieux Fort, campeão de 2018, 2019 e 2021: a lista de campeões da RSSSF ("Platinum FC (Vieux Fort North)"), a RSSSF de 2015 (Southern Zone), a Wikipédia en ("based in Vieux Fort") e o The Voice de 20/07/2017 o põem em Vieux Fort; a lista de fundações da RSSSF ("2005 Platinum FC (Babonneau)") e o ogol (equipe 29125, "FC Platinum Babonneau") o dão como o clube de Babonneau fundado em 2005. Sem prova de continuidade, fica separado do FC Platinum (Babonneau) de 2005/06 (decisão D-133)'
+  clube Police (Santa Lúcia): observacao None -> ''
+  clube Roots Alley Ballers: observacao None -> ''
+  clube Roseau Valley: observacao None -> ''
+  clube Roseau Valley Juniors: observacao None -> ''
+  clube Rovers United: observacao None -> ''
+  clube South Castries: observacao None -> ''
+  clube Square United: observacao None -> ''
+  clube Survivals FC: observacao None -> ''
+  clube T-Valley FC: cidade '' -> 'Bois Dinde Jacmel'
+  clube T-Valley FC: regiao '' -> 'Bois Dinde Jacmel'
+  clube T-Valley FC: observacao None -> ''
+  clube Ti Rocher: observacao None -> ''
+  clube Uptown Rebels: observacao None -> ''
+  clube VSADC: observacao None -> ''
+  clube Victory Eagles SC: cidade '' -> 'Vieux Fort'
+  clube Victory Eagles SC: regiao '' -> 'Vieux Fort'
+  clube Victory Eagles SC: observacao None -> ''
+  clube Vieux Fort North: observacao None -> ''
+  clube Vieux Fort South: observacao None -> ''
+  clube Young Roots: observacao None -> ''
+  jogos: sumidos 2, novos 0
+    [sumiu] 2003/04  Orion 3-0 Pakis (rsssf:stlucia03:74)
+    [sumiu] 2003/04  Northern United (Santa Lúcia) 4-0 Nyabinghi (rsssf:stlucia03:75)
+  campos mudados: {'visitante': 3, 'mandante': 3, 'fase': 1, 'grupo': 1, 'data': 5, 'observacao': 10, 'rodada': 13, 'resultado_especial': 1}
+    [data] 2003/04 2003-11-15 GSYO - VSADC (Fase única///wo)  ->   GSYO - VSADC (Fase única///wo)
+    [data] 2003/04 2003-11-29 Northern United (Santa Lúcia) 4-0 Nyabinghi (Fase única///)  ->   Northern United (Santa Lúcia) 4-0 Nyabinghi (Fase única///)
+    [data] 2003/04 2003-11-29 Orion 3-0 Pakis (Fase única///)  ->   Orion (Santa Lúcia) 3-0 Pakis (Fase única///)
+    [data] 2011 2011-07-09 Big Players 1-1 Square United (Fase única//4/)  ->  2011-07-10 Big Players 1-1 Square United (Fase única//4/)
+    [data] 2011 2011-07-09 Lancers 3-2 Rovers United (Fase única//4/)  ->  2011-07-10 Lancers 3-2 Rovers United (Fase única//4/)
+    [mandante] 2001 2001-09-12 Orion 2-0 Roots Alley Ballers (Quartas de final///)  ->  2001-09-12 Orion (Santa Lúcia) 2-0 Roots Alley Ballers (Quartas de final///)
+    [mandante] 2001  Orion 3-3 GSYO (Semifinal///)  ->   Orion (Santa Lúcia) 3-3 GSYO (Semifinal///)
+    [mandante] 2003/04 2003-11-29 Orion 3-0 Pakis (Fase única///)  ->   Orion (Santa Lúcia) 3-0 Pakis (Fase única///)
+    [visitante] 2000  Square United - Orion (Quartas de final///wo)  ->   Square United - Orion (Santa Lúcia) (Quartas de final///wo)
+    [visitante] 2001  Lancers 4-2 Orion (Disputa do 3º lugar///)  ->   Lancers 4-2 Orion (Santa Lúcia) (Disputa do 3º lugar///)
+    [visitante] 2003/04  Roots Alley Ballers 2-0 Orion (Fase única///)  ->   Roots Alley Ballers 2-0 Orion (Santa Lúcia) (Fase única///)
+    [resultado_especial] 2016 2016-11-13 Platinum FC - Ciceron Seagulls (Fase única//2/n/p)  ->  2016-11-13 Platinum FC - Ciceron Seagulls (Fase única///wo)
+    [fase] 2002 2002-08-25 Northern United (Santa Lúcia) 3-1 Challengers (Fase única///)  ->  2002-08-25 Northern United (Santa Lúcia) 3-1 Challengers (Primeira fase/B//)
+    [rodada] 2011 2011-09-11 Pakis - Big Players (Fase única//10/wo)  ->  2011-09-11 Pakis - Big Players (Fase única///wo)
+    [rodada] 2011 2011-09-18 Pakis 2-1 Lancers (Fase única//10/)  ->  2011-09-18 Pakis 2-1 Lancers (Fase única///)
+    [rodada] 2011 2011-09-18 Square United 2-0 Challengers (Fase única//10/)  ->  2011-09-18 Square United 2-0 Challengers (Fase única///)
+    [rodada] 2011 2011-09-21 VSADC 3-0 Lancers (Fase única//10/)  ->  2011-09-21 VSADC 3-0 Lancers (Fase única///)
+    [rodada] 2011 2011-09-25 Square United 2-3 Pakis (Fase única//10/)  ->  2011-09-25 Square United 2-3 Pakis (Fase única///)
+    [rodada] 2011 2011-09-25 Challengers 1-2 Northern United (Santa Lúcia) (Fase única//10/)  ->  2011-09-25 Challengers 1-2 Northern United (Santa Lúcia) (Fase única///)
+    [rodada] 2011 2011-09-25 Rovers United 1-2 Big Players (Fase única//10/)  ->  2011-09-25 Rovers United 1-2 Big Players (Fase única///)
+    [rodada] 2016  Young Roots 2-0 Platinum FC (Fase única//2/)  ->   Young Roots 2-0 Platinum FC (Fase única///)
+    [rodada] 2016 2016-11-13 Young Roots 1-1 Roseau Valley Juniors (Fase única//2/)  ->  2016-11-13 Young Roots 1-1 Roseau Valley Juniors (Fase única///)
+    [rodada] 2016 2016-11-13 Platinum FC - Ciceron Seagulls (Fase única//2/n/p)  ->  2016-11-13 Platinum FC - Ciceron Seagulls (Fase única///wo)
+    [rodada] 2016 2016-11-26 Northern United (Santa Lúcia) 3-1 Young Roots (Fase única//2/)  ->  2016-11-26 Northern United (Santa Lúcia) 3-1 Young Roots (Fase única///)
+    [rodada] 2016 2016-12-14 Survivals FC 2-1 Young Roots (Fase única//2/)  ->  2016-12-14 Survivals FC 2-1 Young Roots (Fase única///)
+    [rodada] 2016 2016-12-14 Platinum FC 3-0 Roseau Valley Juniors (Fase única//2/)  ->  2016-12-14 Platinum FC 3-0 Roseau Valley Juniors (Fase única///)
+    [grupo] 2002 2002-08-25 Northern United (Santa Lúcia) 3-1 Challengers (Fase única///)  ->  2002-08-25 Northern United (Santa Lúcia) 3-1 Challengers (Primeira fase/B//)
+  datas que existiam e sumiram: 3 (com 'data entre' na obs nova: 2)
+    2003/04 2003-11-15 GSYO x VSADC | obs nova: vitória do GSYO sem placar conhecido (a página diz só quem venceu)
+    2003/04 2003-11-29 Orion x Pakis | obs nova: data entre 29/11/2003 e 30/11/2003 (a página dá só o intervalo)
+    2003/04 2003-11-29 Northern United (Santa Lúcia) x Nyabinghi | obs nova: data entre 29/11/2003 e 30/11/2003 (a página dá só o intervalo)
+  classificação: linhas que mudaram
+    2000: -8º Orion | +8º Orion (Santa Lúcia) 10j 17p aj1 
+    2001: -4º Orion | +4º Orion (Santa Lúcia) j p aj 
+    2010: +6º Challengers 4j 7p aj  | +8º GSYO 4j 1p aj rebaixado | +7º Roots Alley Ballers 6j 3p aj rebaixado | +5º Rovers United 7j 9p aj 
+    2017: VSADC: posicao 4->3
+  artilheiros sumidos: [('2017', 'Teran John')]
+  artilheiros novos: [('2021', 'Sherwin Simon')]

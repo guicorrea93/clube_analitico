@@ -1,0 +1,64 @@
+=== pacote atual x banco ===
+edições: pacote 95 banco 94 | só no pacote: ['2026 Apertura'] | só no banco: []
+jogos: pacote 4776 banco 4678
+  só no pacote: 203 | só no banco: 105
+  só no pacote por temporada: {'2004 Apertura': 35, '2005 Clausura': 10, '2005/06': 35, '2006/07': 25, '2026 Apertura': 98}
+  só no banco por temporada: {'2004 Apertura': 35, '2005 Clausura': 10, '2005/06': 35, '2006/07': 25}
+  diferença além da data: só no pacote 98 | só no banco 0
+    P ('2026 Apertura', 'Diriangén', 'San Marcos FC', '3', '0', 'awd', 'Primeira fase')
+    P ('2026 Apertura', 'Real Estelí', 'UNAN Managua', '1', '1', '', 'Primeira fase')
+    P ('2026 Apertura', 'ART Jalapa', 'Walter Ferretti', '1', '0', '', 'Primeira fase')
+    P ('2026 Apertura', 'Managua FC', 'Rancho Santana', '2', '1', '', 'Primeira fase')
+    P ('2026 Apertura', 'Matagalpa FC', 'Club Sport Sébaco', '0', '3', '', 'Primeira fase')
+    P ('2026 Apertura', 'Walter Ferretti', 'Diriangén', '1', '3', '', 'Primeira fase')
+    P ('2026 Apertura', 'Club Sport Sébaco', 'San Marcos FC', '1', '1', '', 'Primeira fase')
+    P ('2026 Apertura', 'Managua FC', 'ART Jalapa', '3', '0', '', 'Primeira fase')
+    P ('2026 Apertura', 'Real Estelí', 'Matagalpa FC', '2', '0', '', 'Primeira fase')
+    P ('2026 Apertura', 'UNAN Managua', 'Rancho Santana', '2', '0', '', 'Primeira fase')
+    P ('2026 Apertura', 'ART Jalapa', 'Real Estelí', '0', '1', '', 'Primeira fase')
+    P ('2026 Apertura', 'Diriangén', 'UNAN Managua', '1', '1', '', 'Primeira fase')
+    P ('2026 Apertura', 'San Marcos FC', 'Managua FC', '1', '4', '', 'Primeira fase')
+    P ('2026 Apertura', 'Rancho Santana', 'Club Sport Sébaco', '0', '1', '', 'Primeira fase')
+    P ('2026 Apertura', 'Walter Ferretti', 'Matagalpa FC', '4', '1', '', 'Primeira fase')
+classificação: pacote 461 banco 451
+  CLASSIF ('2005/06', 'Deportivo Bluefields') pacote ('6', '32', '5', '10', '17', '40', '84', '25', '0', '') banco ('8', '32', '5', '10', '17', '40', '84', '25', '0', '')
+  CLASSIF ('2005/06', 'Walter Ferretti') pacote ('7', '27', '10', '5', '12', '34', '45', '35', '0', '') banco ('6', '27', '10', '5', '12', '34', '45', '35', '0', '')
+  CLASSIF ('2005/06', 'Deportivo Jalapa') pacote ('8', '27', '8', '5', '14', '36', '46', '29', '0', '') banco ('7', '27', '8', '5', '14', '36', '46', '29', '0', '')
+  CLASSIF ('2009/10', 'Diriangén') pacote ('3', '40', '18', '8', '14', '62', '36', '62', '0', '') banco ('4', '40', '18', '8', '14', '62', '36', '62', '0', '')
+  CLASSIF ('2009/10', 'VCP Chinandega') pacote ('4', '40', '13', '9', '18', '45', '69', '48', '0', '') banco ('3', '40', '13', '9', '18', '45', '69', '48', '0', '')
+  CLASSIF ('2014/15', 'Juventus de Managua') pacote ('5', '38', '13', '11', '14', '51', '65', '50', '0', '') banco ('6', '38', '13', '11', '14', '51', '65', '50', '0', '')
+  CLASSIF ('2014/15', 'Managua FC') pacote ('6', '36', '13', '11', '12', '50', '40', '50', '0', '') banco ('5', '36', '13', '11', '12', '50', '40', '50', '0', '')
+  CLASSIF ('2026 Apertura', 'Real Estelí') pacote ('1', '23', '14', '4', '5', '44', '20', '46', '0', 'campeao') banco None
+  CLASSIF ('2026 Apertura', 'Managua FC') pacote ('2', '22', '17', '2', '3', '60', '21', '53', '0', 'vice') banco None
+  CLASSIF ('2026 Apertura', 'Diriangén') pacote ('3', '20', '14', '2', '4', '39', '18', '44', '0', '') banco None
+  CLASSIF ('2026 Apertura', 'UNAN Managua') pacote ('4', '21', '9', '4', '8', '23', '33', '31', '0', '') banco None
+  CLASSIF ('2026 Apertura', 'Walter Ferretti') pacote ('5', '19', '7', '4', '8', '38', '31', '25', '0', '') banco None
+  CLASSIF ('2026 Apertura', 'Club Sport Sébaco') pacote ('6', '19', '7', '3', '9', '27', '39', '24', '0', '') banco None
+  CLASSIF ('2026 Apertura', 'San Marcos FC') pacote ('7', '18', '5', '2', '11', '18', '31', '17', '0', '') banco None
+  CLASSIF ('2026 Apertura', 'ART Jalapa') pacote ('8', '18', '4', '3', '11', '17', '25', '15', '0', '') banco None
+  CLASSIF ('2026 Apertura', 'Rancho Santana') pacote ('9', '18', '3', '4', '11', '16', '35', '13', '0', '') banco None
+  CLASSIF ('2026 Apertura', 'Matagalpa FC') pacote ('10', '18', '4', '0', '14', '12', '41', '12', '0', '') banco None
+  linhas de classificação diferentes: 17
+gols com autor: pacote 3389 banco 3389
+=== pacote e3514d61 x banco ===
+edições: pacote 94 banco 94 | só no pacote: [] | só no banco: []
+jogos: pacote 4678 banco 4678
+  só no pacote: 0 | só no banco: 0
+  só no pacote por temporada: {}
+  só no banco por temporada: {}
+  diferença além da data: só no pacote 0 | só no banco 0
+classificação: pacote 451 banco 451
+  linhas de classificação diferentes: 0
+gols com autor: pacote 3389 banco 3389
+=== site x pacote atual === (site igual ao painel local)
+edições: pacote 95 site 94 | só no pacote: ['2026 Apertura'] | só no site: []
+  ORDEM 1988 pacote [('América de Managua', '1'), ('Diriangén', '2')] | site [('América de Managua', '1'), ('Diriangén', '2'), ('Real Estelí', 'None')]
+  ORDEM 1989 pacote [('Diriangén', '1')] | site [('Diriangén', '1'), ('América de Managua', 'None'), ('Real Estelí', 'None')]
+  ORDEM 1990 pacote [('América de Managua', '1'), ('Walter Ferretti', '2')] | site [('América de Managua', '1'), ('Walter Ferretti', '2'), ('Diriangén', 'None'), ('Real Estelí', 'None')]
+  ORDEM 1991 pacote [('Real Estelí', '1'), ('Diriangén', '2')] | site [('Real Estelí', '1'), ('Diriangén', '2'), ('Hermanos Molina', 'None')]
+  ORDEM 1995/96 pacote [('Diriangén', '1'), ('Deportivo Bautista', '2')] | site [('Diriangén', '1'), ('Deportivo Bautista', '2'), ('Juventus de Managua', 'None'), ('San Marcos FC', 'None')]
+  ORDEM 1996/97 pacote [('Diriangén', '1'), ('Real Estelí', '2')] | site [('Diriangén', '1'), ('Real Estelí', '2'), ('Deportivo Masachapa', 'None'), ('Walter Ferretti', 'None')]
+  NÚMEROS 1997/98 10 [(('Walter Ferretti', '1', '27', '14', '5', '8', '', ''), ('Walter Ferretti', '1', '27', '14', '5', '8', '0', '0')), (('Deportivo Masachapa', '2', '27', '19', '4', '4', '', ''), ('Deportivo Masachapa', '2', '27', '19', '4', '4', '0', '0')), (('Diriangén', '3', '27', '20', '1', '6', '', ''), ('Diriangén', '3', '27', '20', '1', '6', '0', '0'))]
+  ORDEM 2005/06 pacote [('Diriangén', '1'), ('Real Estelí', '2'), ('Masatepe', '3'), ('Scorpión', '4'), ('América de Managua', '5'), ('Deportivo Bluefields', '6'), ('Walter Ferretti', '7'), ('Deportivo Jalapa', '8')] | site [('Diriangén', '1'), ('Real Estelí', '2'), ('Masatepe', '3'), ('Scorpión', '4'), ('América de Managua', '5'), ('Walter Ferretti', '6'), ('Deportivo Jalapa', '7'), ('Deportivo Bluefields', '8')]
+  ORDEM 2009/10 pacote [('Real Estelí', '1'), ('Walter Ferretti', '2'), ('Diriangén', '3'), ('VCP Chinandega', '4'), ('Xilotepelt', '5'), ('Deportivo Ocotal', '6'), ('Real Madriz', '7'), ('Chinandega FC', '8')] | site [('Real Estelí', '1'), ('Walter Ferretti', '2'), ('VCP Chinandega', '3'), ('Diriangén', '4'), ('Xilotepelt', '5'), ('Deportivo Ocotal', '6'), ('Real Madriz', '7'), ('Chinandega FC', '8')]
+  ORDEM 2014/15 pacote [('Walter Ferretti', '1'), ('Real Estelí', '2'), ('Diriangén', '3'), ('ART Jalapa', '4'), ('Juventus de Managua', '5'), ('Managua FC', '6'), ('Deportivo Ocotal', '7'), ('Real Madriz', '8')] | site [('Walter Ferretti', '1'), ('Real Estelí', '2'), ('Diriangén', '3'), ('ART Jalapa', '4'), ('Managua FC', '5'), ('Juventus de Managua', '6'), ('Deportivo Ocotal', '7'), ('Real Madriz', '8')]

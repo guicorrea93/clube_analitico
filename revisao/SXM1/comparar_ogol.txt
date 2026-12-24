@@ -1,0 +1,8 @@
+== ogol 125620.json -> 2016/17: ogol 72 jogos, pacote 72; {'casados': 56, 'placar igual': 56, 'clube sem nome do ogol': 16}; dias ogol-pacote {0: 56}; pacote sem par no ogol 16; sem nome: {'Veendam FC': 16}
+== ogol 141639.json -> 2018/19: ogol 2 jogos, pacote 50; {'casados': 2, 'placar igual': 2}; dias ogol-pacote {0: 2}; pacote sem par no ogol 48; sem nome: {}
+== ogol 163993.json -> 2020/21: ogol 90 jogos, pacote 90; {'casados': 90, 'placar igual': 90}; dias ogol-pacote {'>7': 1, 0: 89}; pacote sem par no ogol 0; sem nome: {}
+    | DATA | 2021-01-09 | 2020-01-09 | -366 | C&D Connection | Hot Spurs | Fase única | https://www.ogol.com.br/jogo/2020-01-09-c-d-connection-hottspurs/8651662
+== ogol 165063.json -> 2021/22: ogol 42 jogos, pacote 42; {'casados': 42, 'placar igual': 42}; dias ogol-pacote {0: 42}; pacote sem par no ogol 0; sem nome: {}
+== ogol 82947.json -> None: ogol 1 jogos, pacote 0; {'sem par no pacote': 1}; dias ogol-pacote {}; pacote sem par no ogol 0; sem nome: {}
+    | SEM PAR | 2006-02-25 | C&D Connection | NAGICO | 0-0 (3-1 Pen.) | F | https://www.ogol.com.br/jogo/2006-02-25-c-d-connection-nagico/4460611
+TOTAL sxm-1 {'casados': 190, 'placar igual': 190, 'clube sem nome do ogol': 16, 'sem par no pacote': 1}

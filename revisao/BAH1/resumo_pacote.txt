@@ -1,0 +1,37 @@
+bah-1: 27 edições, 916 jogos (884 com placar), 29 clubes, 122 gols com autor, 3 artilheiros, 172 linhas de classificação
+resultado_especial: Counter({'': 841, 'awd': 43, 'wo': 19, 'n/p': 12, 'abd': 1})
+jogos sem data: 12 | com pênaltis: 0
+situações: Counter({'': 127, 'campeao': 26, 'vice': 18, 'rebaixado': 1})
+países dos clubes: Counter({'BAH': 29})
+
+temporada | campeão | vice | jogos/placar | classif. | rebaixados | acesso | formato | artilheiro
+1991/92 | United FC | Foto Factory Snappers | 1/1 | 2 | - | - | mata-mata | -
+1992/93 | United FC | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1993/94 | United FC | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1994/95 | United FC | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1995/96 | Freeport RFC | United FC | 1/1 | 2 | - | - | mata-mata | -
+1996/97 | Cavalier FC | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1997/98 | Cavalier FC | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1998/99 | Cavalier FC | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1999/00 | Abacom United | Cavalier FC | 1/1 | 2 | - | - | mata-mata | -
+2000/01 | Cavalier FC | Abacom United | 1/1 | 2 | - | - | mata-mata | B. Monestone (Abacom United) 1; K. Davies (Cavalier FC) 1; L. Havven (Cavalier FC) 1
+2002/03 | Bears FC | Abacom United | 1/1 | 2 | - | - | mata-mata | -
+2008/09 | Bears FC | Caledonia FC | 42/42 | 7 | - | - | pontos corridos | -
+2009/10 | Bears FC | Lyford Cay FC | 47/34 | 9 | - | - | jogos incompletos; pontos corridos | -
+2011 | Bears FC | Lyford Cay FC | 42/42 | 7 | - | - | pontos corridos | -
+2011/12 | Bears FC | Cavalier FC | 56/56 | 8 | - | - | pontos corridos | -
+2013 | Bears FC | Lyford Cay FC | 35/35 | 10 | VBS FC | - | pontos corridos | -
+2013/14 | Lyford Cay FC | United FC | 96/94 | 11 | - | - | pontos corridos | -
+2014/15 | Western Warriors SC | - | 36/36 | 13 | - | - | 2 grupos | -
+2015/16 | Bears FC | Western Warriors SC | 6/6 | 8 | - | - | jogos incompletos; pontos corridos | -
+2016/17 | Western Warriors SC | - | 23/18 | 10 | - | - | jogos incompletos; 2 grupos + pontos corridos | -
+2017/18 | University of the Bahamas FC | Western Warriors SC | 49/45 | 10 | - | - | pontos corridos | -
+2018/19 | Dynamos FC | Cavalier FC | 84/84 | 11 | - | - | pontos corridos + mata-mata | -
+2020 | - | - | 27/27 | 10 | - | - | pontos corridos | -
+2022/23 | Western Warriors SC | United FC | 90/90 | 10 | - | - | pontos corridos | -
+2023/24 | Western Warriors SC | University of the Bahamas FC | 110/110 | 11 | - | - | pontos corridos | -
+2024/25 | Western Warriors SC | Dynamos FC | 96/96 | 12 | - | - | pontos corridos + 2 grupos | -
+2025/26 | University of the Bahamas FC | Lyford Cay FC | 72/64 | 9 | - | - | pontos corridos | -
+
+gols com autor: problemas 0 []
+autores com caractere suspeito: 0 []

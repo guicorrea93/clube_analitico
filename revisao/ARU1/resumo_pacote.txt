@@ -1,0 +1,99 @@
+aru-1: 89 edições, 2481 jogos (2414 com placar), 49 clubes, 802 gols com autor, 0 artilheiros, 540 linhas de classificação
+resultado_especial: Counter({'': 2394, 'n/p': 41, 'awd': 27, 'wo': 17, 'abd': 2})
+jogos sem data: 172 | com pênaltis: 3
+situações: Counter({'': 332, 'campeao': 86, 'vice': 77, 'rebaixado': 45})
+países dos clubes: Counter({'ARU': 49})
+
+temporada | campeão | vice | jogos/placar | classif. | rebaixados | acesso | formato | artilheiro
+1930/31 | Lago FC | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1933/34 | - | - | 23/23 | 9 | - | - | jogos incompletos; pontos corridos | -
+1934/35 | Hollandia (Aruba) | Aruba Juniors | 19/14 | 4 | - | - | pontos corridos + mata-mata | -
+1938 | Racing Club Aruba | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1939 | Racing Club Aruba | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1940 | Racing Club Aruba | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1941 | Racing Club Aruba | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1942 | Racing Club Aruba | Volharding (Aruba) | 0/0 | 5 | - | - | sem jogos (só a tabela final) | -
+1943 | Hollandia (Aruba) | Racing Club Aruba | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1944 | - | - | 0/0 | 0 | - | - | sem jogos (só a tabela final) | -
+1945 | Racing Club Aruba | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1946 | Racing Club Aruba | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1947 | Racing Club Aruba | Aruba Juniors | 23/17 | 7 | - | - | pontos corridos | -
+1948 | Racing Club Aruba | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1949 | Aruba Juniors | Racing Club Aruba | 0/0 | 7 | - | - | sem jogos (só a tabela final) | -
+1950 | Racing Club Aruba | Hollandia (Aruba) | 16/6 | 3 | - | - | pontos corridos | -
+1951 | Racing Club Aruba | Aruba Juniors | 0/0 | 8 | - | - | sem jogos (só a tabela final) | -
+1952/53 | Racing Club Aruba | Aruba Juniors | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1953/54 | Aruba Juniors | Racing Club Aruba | 0/0 | 10 | - | - | sem jogos (só a tabela final) | -
+1954 | Racing Club Aruba | Trappers (Aruba) | 20/13 | 4 | - | - | pontos corridos + desempate | -
+1955/56 | Aruba Juniors | Racing Club Aruba | 0/0 | 5 | - | - | sem jogos (só a tabela final) | -
+1956 | Racing Club Aruba | San Nicolas Juniors | 0/0 | 7 | Trappers (Aruba) | - | sem jogos (só a tabela final) | -
+1957 | Racing Club Aruba | Aruba Juniors | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1958 | Aruba Juniors | Dakota | 0/0 | 6 | La Fama | - | sem jogos (só a tabela final) | -
+1959 | Racing Club Aruba | Aruba Juniors | 0/0 | 6 | - | - | sem jogos (só a tabela final) | -
+1960 | Racing Club Aruba | Estrella (Aruba) | 0/0 | 6 | San Nicolas Juniors | - | sem jogos (só a tabela final) | -
+1961 | Dakota | Estrella (Aruba) | 0/0 | 6 | - | - | sem jogos (só a tabela final) | -
+1962/63 | Dakota | Racing Club Aruba | 0/0 | 8 | Riverplate | - | sem jogos (só a tabela final) | -
+1963/64 | Dakota | Racing Club Aruba | 0/0 | 8 | Aruba Juniors | - | sem jogos (só a tabela final) | -
+1964/65 | Racing Club Aruba | Tropical | 0/0 | 8 | Juventud Millonarios | - | sem jogos (só a tabela final) | -
+1965/66 | Dakota | Estrella (Aruba) | 0/0 | 8 | Aruba Juniors | - | sem jogos (só a tabela final) | -
+1966/67 | Dakota | Bubali | 0/0 | 8 | Jong Aruba | - | sem jogos (só a tabela final) | -
+1967/68 | Racing Club Aruba | Estrella (Aruba) | 0/0 | 8 | Tropical | - | sem jogos (só a tabela final) | -
+1968/69 | Estrella (Aruba) | Racing Club Aruba | 56/56 | 8 | San Nicolas Juniors | - | pontos corridos | -
+1969/70 | Dakota | Estrella (Aruba) | 0/0 | 8 | Sportboys | - | sem jogos (só a tabela final) | -
+1970/71 | Dakota | Estrella (Aruba) | 0/0 | 8 | Jong Aruba | - | sem jogos (só a tabela final) | -
+1971/72 | Dakota | Estrella (Aruba) | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1973 | Estrella (Aruba) | S.C.A. | 0/0 | 8 | San Nicolas Juniors, Aruba Juniors | - | sem jogos (só a tabela final) | -
+1974 | Dakota | Estrella (Aruba) | 0/0 | 8 | La Fama | - | sem jogos (só a tabela final) | -
+1975 | Bubali | S.C.A. | 7/6 | 8 | Sportboys | - | jogos incompletos; mata-mata | -
+1976 | Dakota | Estrella (Aruba) | 0/0 | 8 | La Fama, Atlantico Deportivo | - | sem jogos (só a tabela final) | -
+1977 | Estrella (Aruba) | Racing Club Aruba | 14/14 | 8 | CD Rooi Afo | - | jogos incompletos; pontos corridos | -
+1978 | Racing Club Aruba | Estrella (Aruba) | 2/2 | 2 | - | - | jogos incompletos; mata-mata | -
+1979 | Racing Club Aruba | Dakota | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1980 | Dakota | Racing Club Aruba | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1981 | Dakota | Estrella (Aruba) | 12/12 | 8 | - | - | jogos incompletos; pontos corridos | -
+1982 | Dakota | Racing Club Aruba | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1983 | Dakota | Racing Club Aruba | 4/3 | 6 | - | - | jogos incompletos; mata-mata | -
+1984 | San Luis Deportivo | Dakota | 13/11 | 4 | - | - | jogos incompletos; pontos corridos + mata-mata | -
+1985 | Estrella (Aruba) | Dakota | 55/54 | 6 | San Luis Deportivo | - | pontos corridos + mata-mata | -
+1986 | Racing Club Aruba | Bubali | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1987 | Racing Club Aruba | Estrella (Aruba) | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1988 | Estrella (Aruba) | Dakota | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1989 | Estrella (Aruba) | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1990 | Estrella (Aruba) | Jong San Nicolas | 21/18 | 6 | Sportboys | - | jogos incompletos; pontos corridos + mata-mata | -
+1991 | Racing Club Aruba | Dakota | 32/30 | 2 | - | - | jogos incompletos; pontos corridos | -
+1992 | Estrella (Aruba) | Racing Club Aruba | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1993 | Riverplate | Racing Club Aruba | 3/3 | 8 | Jong Aruba | - | jogos incompletos; mata-mata | -
+1994 | Racing Club Aruba | Deportivo Nacional (Aruba) | 2/2 | 8 | - | - | jogos incompletos; mata-mata | -
+1995 | Dakota | Estrella (Aruba) | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1996 | Estrella (Aruba) | Racing Club Aruba | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1997 | Riverplate | Racing Club Aruba | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1998 | Estrella (Aruba) | Dakota | 10/9 | 4 | - | - | jogos incompletos; pontos corridos + mata-mata | -
+1999 | Estrella (Aruba) | Deportivo Nacional (Aruba) | 28/24 | 4 | - | - | jogos incompletos; pontos corridos + mata-mata | -
+2000 | Deportivo Nacional (Aruba) | Dakota | 27/25 | 4 | - | - | jogos incompletos; pontos corridos + mata-mata | -
+2001 | Deportivo Nacional (Aruba) | Racing Club Aruba | 48/45 | 8 | - | - | jogos incompletos; pontos corridos + mata-mata | -
+2002 | Racing Club Aruba | Deportivo Nacional (Aruba) | 45/44 | 10 | Brazil Juniors | - | jogos incompletos; pontos corridos | -
+2003/04 | Deportivo Nacional (Aruba) | Estrella (Aruba) | 107/107 | 10 | - | - | pontos corridos + desempate + mata-mata | -
+2004/05 | Britannia | Racing Club Aruba | 47/47 | 10 | Juventud Tanki Leendert, Jong Aruba | - | jogos incompletos; pontos corridos | -
+2005/06 | Estrella (Aruba) | Britannia | 105/105 | 10 | - | - | pontos corridos + mata-mata | -
+2006/07 | Deportivo Nacional (Aruba) | Racing Club Aruba | 105/105 | 10 | Caiquetio | - | pontos corridos + mata-mata | -
+2007/08 | Racing Club Aruba | Britannia | 104/104 | 10 | Independiente Caravel, Estudiantes (Aruba) | - | pontos corridos + mata-mata | -
+2008/09 | Britannia | La Fama | 105/105 | 10 | Trupial, Jong Aruba | - | pontos corridos + mata-mata | -
+2009/10 | Britannia | Estrella (Aruba) | 105/105 | 10 | Dakota | - | pontos corridos + mata-mata | -
+2010/11 | Racing Club Aruba | Deportivo Nacional (Aruba) | 105/104 | 10 | Sporting (Aruba) | - | pontos corridos + mata-mata | -
+2011/12 | Racing Club Aruba | La Fama | 2/2 | 10 | Juventud Tanki Leendert | - | jogos incompletos; mata-mata | -
+2012/13 | La Fama | Britannia | 110/103 | 9 | - | - | pontos corridos + mata-mata | -
+2013/14 | Britannia | Racing Club Aruba | 105/105 | 10 | Independiente Caravel | - | pontos corridos + mata-mata | -
+2014/15 | Racing Club Aruba | Estrella (Aruba) | 104/104 | 10 | Brazil Juniors | - | pontos corridos + mata-mata | -
+2015/16 | Racing Club Aruba | Dakota | 104/104 | 10 | FC San Nicolas | - | pontos corridos + mata-mata | -
+2016/17 | Deportivo Nacional (Aruba) | Racing Club Aruba | 96/87 | 9 | - | - | pontos corridos + mata-mata | -
+2017/18 | Dakota | Deportivo Nacional (Aruba) | 104/104 | 10 | Juventud Tanki Leendert | - | pontos corridos + mata-mata | -
+2018/19 | Racing Club Aruba | Deportivo Nacional (Aruba) | 105/105 | 10 | Caiquetio, Riverplate | - | pontos corridos + mata-mata | -
+2019/20 | - | - | 55/55 | 10 | - | - | pontos corridos | -
+2021/22 | Dakota | Racing Club Aruba | 104/104 | 10 | Bubali | - | pontos corridos + mata-mata | -
+2022/23 | Racing Club Aruba | Dakota | 83/82 | 10 | - | - | pontos corridos + mata-mata | -
+2023/24 | Britannia | Dakota | 82/82 | 10 | Bubali, Caiquetio | - | pontos corridos + mata-mata | -
+2024/25 | Britannia | Dakota | 82/82 | 10 | Jong Aruba, Unistars | - | pontos corridos + mata-mata | -
+2025/26 | Britannia | Sporting (Aruba) | 82/82 | 10 | Real Koyari | - | pontos corridos + mata-mata | -
+
+gols com autor: problemas 0 []
+autores com caractere suspeito: 0 []

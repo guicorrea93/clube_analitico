@@ -1,0 +1,38 @@
+== ogol 120798.json -> 2016/17: ogol 7 jogos, pacote 94; {'casados': 7, 'placar igual': 7}; dias ogol-pacote {0: 7}; pacote sem par no ogol 87; sem nome: {}
+== ogol 128938.json -> 2017/18: ogol 94 jogos, pacote 94; {'casados': 94, 'placar igual': 94}; dias ogol-pacote {0: 93, 'sem data': 1}; pacote sem par no ogol 0; sem nome: {}
+== ogol 139336.json -> 2018/19: ogol 56 jogos, pacote 56; {'casados': 56, 'placar igual': 55, 'sem placar em um dos dois': 1}; dias ogol-pacote {0: 5, -1: 10, '2-7': 26, '>7': 14, 1: 1}; pacote sem par no ogol 0; sem nome: {}
+    | DATA | 2018-11-23 | 2018-11-02 | -21 | Uruguay (Bonaire) | Atlétiko Tera Corá | Fase única | https://www.ogol.com.br/jogo/2018-11-02-sv-uruguay-atletiko-tera-cora/7205417
+    | DATA | 2018-12-15 | 2018-12-07 | -8 | Estrellas | Atlétiko Tera Corá | Fase única | https://www.ogol.com.br/jogo/2018-12-07-sv-estrellas-atletiko-tera-cora/7205429
+    | DATA | 2019-01-26 | 2019-01-18 | -8 | Vespo | Juventus (Bonaire) | Fase única | https://www.ogol.com.br/jogo/2019-01-18-sv-vespo-sv-juventus/7205437
+    | DATA | 2019-02-02 | 2019-01-25 | -8 | Juventus (Bonaire) | Atlétiko Flamingo | Fase única | https://www.ogol.com.br/jogo/2019-01-25-sv-juventus-atletiko-flamingo/7205440
+    | DATA | 2019-02-03 | 2019-01-25 | -9 | Vitesse (Bonaire) | Vespo | Fase única | https://www.ogol.com.br/jogo/2019-01-25-sv-vitesse-sv-vespo/7205441
+    | DATA | 2019-03-08 | 2019-02-15 | -21 | Juventus (Bonaire) | Atlétiko Tera Corá | Fase única | https://www.ogol.com.br/jogo/2019-02-15-sv-juventus-atletiko-tera-cora/7205448
+    | DATA | 2019-03-09 | 2019-02-15 | -22 | Uruguay (Bonaire) | Vitesse (Bonaire) | Fase única | https://www.ogol.com.br/jogo/2019-02-15-sv-uruguay-sv-vitesse/7205449
+    | DATA | 2019-03-29 | 2019-03-15 | -14 | Estrellas | Real Rincon | Fase única | https://www.ogol.com.br/jogo/2019-03-15-sv-estrellas-real-rincon/7205451
+    | DATA | 2019-03-30 | 2019-03-15 | -15 | Uruguay (Bonaire) | Juventus (Bonaire) | Fase única | https://www.ogol.com.br/jogo/2019-03-15-sv-uruguay-sv-juventus/7205452
+    | DATA | 2019-03-31 | 2019-03-15 | -16 | Vitesse (Bonaire) | Atlétiko Tera Corá | Fase única | https://www.ogol.com.br/jogo/2019-03-15-sv-vitesse-atletiko-tera-cora/7205453
+    | DATA | 2019-04-26 | 2019-04-05 | -21 | Real Rincon | Atlétiko Flamingo | Fase única | https://www.ogol.com.br/jogo/2019-04-05-real-rincon-atletiko-flamingo/7205457
+    | DATA | 2019-04-20 | 2019-04-12 | -8 | Estrellas | Juventus (Bonaire) | Fase única | https://www.ogol.com.br/jogo/2019-04-12-sv-estrellas-sv-juventus/7205460
+    | DATA | 2019-05-18 | 2019-04-12 | -36 | Vitesse (Bonaire) | Real Rincon | Fase única | https://www.ogol.com.br/jogo/2019-04-12-sv-vitesse-real-rincon/7205461
+    | DATA | 2019-05-24 | 2019-05-10 | -14 | Atlétiko Flamingo | Juventus (Bonaire) | Fase única | https://www.ogol.com.br/jogo/2019-05-10-atletiko-flamingo-sv-juventus/7205469
+    | SEM PLACAR | 2019-05-24 | Atlétiko Flamingo | Juventus (Bonaire) | n/p | ogol 0-0 | https://www.ogol.com.br/jogo/2019-05-10-atletiko-flamingo-sv-juventus/7205469
+== ogol 165052.json -> 2021: ogol 50 jogos, pacote 53; {'casados': 50, 'placar igual': 50}; dias ogol-pacote {0: 50}; pacote sem par no ogol 3; sem nome: {}
+== ogol 179343.json -> 2022: ogol 67 jogos, pacote 67; {'casados': 67, 'placar igual': 67}; dias ogol-pacote {0: 67}; pacote sem par no ogol 0; sem nome: {}
+== ogol 78370.json -> 2014: ogol 72 jogos, pacote 87; {'casados': 72, 'placar igual': 67, 'placar diferente': 5, 'mando trocado': 7}; dias ogol-pacote {0: 21, '2-7': 42, '>7': 9}; pacote sem par no ogol 15; sem nome: {}
+    | DATA | 2014-05-07 | 2014-04-27 | -10 | Real Rincon | Vitesse (Bonaire) | Primeira fase | https://www.ogol.com.br/jogo/2014-04-27-real-rincon-sv-vitesse/4320694
+    | DATA | 2014-07-18 | 2014-06-25 | -23 | Arriba Perú | Estrellas | Primeira fase | https://www.ogol.com.br/jogo/2014-06-25-sv-arriba-peru-sv-estrellas/4320714
+    | DATA | 2014-07-20 | 2014-07-04 | -16 | Real Rincon | Atlétiko Flamingo | Primeira fase | https://www.ogol.com.br/jogo/2014-07-04-real-rincon-atletiko-flamingo/4320718
+    | DATA | 2014-07-02 | 2014-07-11 | 9 | Arriba Perú | Real Rincon | Primeira fase | https://www.ogol.com.br/jogo/2014-07-11-sv-arriba-peru-real-rincon/4320719
+    | PLACAR | 2014-08-17 | Uruguay (Bonaire) | Vespo | pacote 2-1  | ogol 10-0 |  | https://www.ogol.com.br/jogo/2014-08-17-sv-uruguay-sv-vespo/4320730
+    | DATA | 2014-09-20 | 2014-09-12 | -8 | Real Rincon | Vespo | Primeira fase | https://www.ogol.com.br/jogo/2014-09-12-real-rincon-sv-vespo/4320734
+    | PLACAR | 2014-10-13 | Real Rincon | Atlétiko Tera Corá | pacote 8-0  | ogol 0-8 |  | https://www.ogol.com.br/jogo/2014-10-10-atletiko-tera-cora-real-rincon/4320748
+    | DATA | 2014-10-29 | 2014-10-10 | -19 | Atlétiko Flamingo | Juventus (Bonaire) | Primeira fase | https://www.ogol.com.br/jogo/2014-10-10-atletiko-flamingo-sv-juventus/4320750
+    | PLACAR | 2014-10-14 | Vespo | Vitesse (Bonaire) | pacote 3-0 awd | ogol 15-0 | decidido fora de campo; awarded 3-0; originally 2-3 | https://www.ogol.com.br/jogo/2014-10-14-sv-vespo-sv-vitesse/4320749
+    | DATA | 2014-10-26 | 2014-10-15 | -11 | Vitesse (Bonaire) | Real Rincon | Primeira fase | https://www.ogol.com.br/jogo/2014-10-15-sv-vitesse-real-rincon/4320754
+    | DATA | 2014-11-02 | 2014-10-20 | -13 | Vitesse (Bonaire) | Estrellas | Primeira fase | https://www.ogol.com.br/jogo/2014-10-20-sv-vitesse-sv-estrellas/4320758
+    | DATA | 2014-08-20 | 2014-10-27 | 68 | Real Rincon | Atlétiko Flamingo | Primeira fase | https://www.ogol.com.br/jogo/2014-10-27-atletiko-flamingo-real-rincon/4320759
+    | PLACAR | 2014-08-20 | Real Rincon | Atlétiko Flamingo | pacote 10-0  | ogol 0-10 |  | https://www.ogol.com.br/jogo/2014-10-27-atletiko-flamingo-real-rincon/4320759
+    | PLACAR | 2014-11-03 | Juventus (Bonaire) | Vespo | pacote 2-0  | ogol 18-0 |  | https://www.ogol.com.br/jogo/2014-11-03-sv-juventus-sv-vespo/4320762
+== ogol 99303.json -> None: ogol 1 jogos, pacote 0; {'sem par no pacote': 1}; dias ogol-pacote {}; pacote sem par no ogol 0; sem nome: {}
+    | SEM PAR | 2016-08-08 | Atlétiko Flamingo | Real Rincon | 4-3 | F | https://www.ogol.com.br/jogo/2016-08-08-atletiko-flamingo-real-rincon/5072325
+TOTAL bon-1 {'casados': 346, 'placar igual': 340, 'sem placar em um dos dois': 1, 'placar diferente': 5, 'mando trocado': 7, 'sem par no pacote': 1}

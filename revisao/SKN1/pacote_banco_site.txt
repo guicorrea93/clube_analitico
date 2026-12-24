@@ -1,0 +1,11 @@
+edições: pacote 50 banco 50 | só no pacote: [] | só no banco: []
+jogos: pacote 2295 banco 2295
+  diferentes (pacote -> banco): 0 0
+  grupos no banco que o pacote não tem: {}
+  diferença além do grupo: 0 []
+classificação: pacote 261 banco 261
+gols com autor: pacote 906 banco 906
+painel/dados/skn-1.js existe: False
+observação dos jogos diferente: pacote [('2007/08', '2007-10-25', 'Conaree', 'Mantab', "abandonado ou suspenso; não vale na tabela; abandoned at 2-0 in 68' due to heavy rain")] | banco [('2007/08', '2007-10-25', 'Conaree', 'Mantab', "abandonado ou suspenso; não vale na tabela; abandoned at 2-0 in 68' due to")]
+fases.csv 74
+tabelas_publicadas.csv 328

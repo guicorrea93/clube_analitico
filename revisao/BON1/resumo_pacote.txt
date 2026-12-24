@@ -1,0 +1,62 @@
+bon-1: 52 edições, 1258 jogos (1242 com placar), 15 clubes, 379 gols com autor, 0 artilheiros, 250 linhas de classificação
+resultado_especial: Counter({'': 1221, 'awd': 22, 'n/p': 13, 'abd': 1, 'wo': 1})
+jogos sem data: 44 | com pênaltis: 2
+situações: Counter({'': 154, 'campeao': 51, 'vice': 44, 'rebaixado': 1})
+países dos clubes: Counter({'BOE': 15})
+
+temporada | campeão | vice | jogos/placar | classif. | rebaixados | acesso | formato | artilheiro
+1960/61 | Deportivo (Bonaire) | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1961/62 | Estrellas | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1962/63 | Estrellas | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1963/64 | Estrellas | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1965/66 | Estrellas | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1967/68 | Vitesse (Bonaire) | Estrellas | 0/0 | 4 | - | - | sem jogos (só a tabela final) | -
+1968/69 | Vitesse (Bonaire) | Real Rincon | 19/18 | 4 | - | - | pontos corridos | -
+1969/70 | Vitesse (Bonaire) | Estrellas | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1970/71 | Vitesse (Bonaire) | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1971/72 | Real Rincon | Estrellas | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1973 | Real Rincon | Vitesse (Bonaire) | 0/0 | 6 | Teach United | - | sem jogos (só a tabela final) | -
+1974/75 | Estrellas | Real Rincon | 0/0 | 6 | - | - | sem jogos (só a tabela final) | -
+1976 | Juventus (Bonaire) | Real Rincon | 3/3 | 2 | - | - | jogos incompletos; pontos corridos + desempate | -
+1977 | Juventus (Bonaire) | Real Rincon | 10/10 | 5 | - | - | jogos incompletos; pontos corridos | -
+1978 | Estrellas | Real Rincon | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1979 | Real Rincon | Juventus (Bonaire) | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1980/81 | Vitesse (Bonaire) | Real Rincon | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1983 | Uruguay (Bonaire) | Estrellas | 2/2 | 7 | - | - | jogos incompletos; mata-mata | -
+1984 | Juventus (Bonaire) | Real Rincon | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1984/85 | Juventus (Bonaire) | Vitesse (Bonaire) | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1986 | Real Rincon | Vitesse (Bonaire) | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1987 | Juventus (Bonaire) | Estrellas | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1988 | Estrellas | Juventus (Bonaire) | 1/0 | 8 | - | - | jogos incompletos; mata-mata | -
+1989 | Juventus (Bonaire) | Estrellas | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1990/91 | Vitesse (Bonaire) | Real Rincon | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1992 | Juventus (Bonaire) | Vespo | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1993 | Vitesse (Bonaire) | Vespo | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1994 | Juventus (Bonaire) | Vitesse (Bonaire) | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1995 | Vespo | Juventus (Bonaire) | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1996 | Real Rincon | Vespo | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+1997 | Real Rincon | Estrellas | 1/1 | 2 | - | - | jogos incompletos; mata-mata | -
+1998/99 | Estrellas | - | 0/0 | 1 | - | - | sem jogos (só a tabela final) | -
+1999/00 | Estrellas | Uruguay (Bonaire) | 0/0 | 7 | - | - | sem jogos (só a tabela final) | -
+2001/02 | Estrellas | Real Rincon | 6/4 | 7 | - | - | jogos incompletos; pontos corridos + mata-mata | -
+2003/04 | Real Rincon | Estrellas | 55/55 | 7 | - | - | pontos corridos + mata-mata | -
+2004/05 | Juventus (Bonaire) | Estrellas | 19/19 | 7 | - | - | jogos incompletos; pontos corridos + mata-mata | -
+2006/07 | Vespo | Real Rincon | 76/75 | 7 | - | - | pontos corridos + mata-mata | -
+2007/08 | Juventus (Bonaire) | Real Rincon | 79/79 | 9 | - | - | pontos corridos + mata-mata | -
+2009 | Juventus (Bonaire) | Real Rincon | 86/86 | 9 | - | - | pontos corridos + mata-mata | -
+2010 | Juventus (Bonaire) | Real Rincon | 70/70 | 8 | - | - | pontos corridos + mata-mata | -
+2012 | Juventus (Bonaire) | Estrellas | 0/0 | 2 | - | - | sem jogos (só a tabela final) | -
+2013 | Juventus (Bonaire) | Real Rincon | 85/85 | 9 | - | - | pontos corridos + mata-mata | -
+2014 | Real Rincon | Estrellas | 87/86 | 9 | - | - | pontos corridos + mata-mata | -
+2015/16 | Atlétiko Flamingo | Real Rincon | 86/78 | 8 | - | - | pontos corridos + mata-mata | -
+2016/17 | Real Rincon | Juventus (Bonaire) | 94/94 | 9 | - | - | pontos corridos + mata-mata | -
+2017/18 | Real Rincon | Juventus (Bonaire) | 94/94 | 9 | - | - | pontos corridos + mata-mata | -
+2018/19 | Real Rincon | Estrellas | 56/55 | 8 | - | - | pontos corridos | -
+2019/20 | - | - | 55/55 | 10 | - | - | pontos corridos | -
+2021 | Real Rincon | Vespo | 53/52 | 10 | - | - | pontos corridos + mata-mata | -
+2022 | Real Rincon | Atlétiko Flamingo | 67/67 | 10 | - | - | pontos corridos + mata-mata | -
+2023/24 | Real Rincon | Vespo | 77/77 | 11 | - | - | pontos corridos + mata-mata | -
+2024/25 | Real Rincon | Atlétiko Flamingo | 77/77 | 11 | - | - | pontos corridos + mata-mata | -
+
+gols com autor: problemas 0 []
+autores com caractere suspeito: 0 []
