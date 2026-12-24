@@ -43,14 +43,16 @@ vêm vazias; em `data/coleta/yem-1/ogol/` e `data/cache/ogol-yem-1/`); Wikipédi
 campeões, vices, 3º e artilheiros; os artigos das temporadas, com a tabela, parcial em 1998-99, 2000-01 e 2002; os
 artigos dos clubes, em `data/coleta/yem-1/wikipedia/clubes/`).
 
-**Clubes:** 52, todos do Iêmen. Nome da RSSSF, com hífen no "Al-"; com a cidade em português quando o nome se
+**Clubes:** 51, todos do Iêmen. Nome da RSSSF, com hífen no "Al-"; com a cidade em português quando o nome se
 repete no país ou já existe em outro país (Al-Ahli de Sanaa, de Taiz, de Hodeida e de Ghayl Ba Wazir; Al-Wahda de Sanaa
 e de Áden; Al-Sha'ab de Ibb e de Sanaa; Al-Hilal de Hodeida; Al-Ittihad de Ibb; Al-Taliya de Taiz e de Lahij; Al-Shorta,
-Al-Minaa e Al-Nasr de Áden...); com o país quando a cidade não é conhecida (os clubes da fase regional de 2019/20: Al-Ain,
-Al-Intilaq, Al-Fath e Al-Tadamun "(Iêmen)"). Identidade pela regra D-29 a (motivos no `coleta/yem-1/clubes_yem.py`):
+Al-Minaa de Áden...); os clubes da fase regional de 2019/20 com a cidade que o YemSport (a fonte da RSSSF) põe no nome
+(Al-Ain de Abyan, Al-Intilaq de Lahij, Al-Fath de Dhamar, Al-Tadamun de Al-Qaida; decisão do Guilherme de 24/12/2026).
+Identidade pela regra D-29 a (motivos no `coleta/yem-1/clubes_yem.py`):
 Al-Yarmuk Al-Rawda = Al-Yarmouk (Sanaa); Al-Shula = Al-Shoala = Shula; 22 May = May 22; Al-Tadamun Hadramaut = Al-Tadamon
 (Mukalla); Al-Samoon = Al-Samoun (Shihr) (a confirmar); Al-Salam de Al-Garfa = o Al-Salam do grupo de Mukalla de 2019/20
-(a confirmar); separados: Al-Ahli de Hodeida ≠ Al-Hilal de Hodeida (a Wikipédia liga o primeiro ao artigo do segundo
+(confirmado pelo YemSport); Al-Nasir de Al-Dhale = o "Al-Nasr (Aden)" da RSSSF no grupo Aden 2 de 2019/20 (o YemSport:
+"Nasr Al-Dhale"; decisão do Guilherme de 24/12/2026); separados: Al-Ahli de Hodeida ≠ Al-Hilal de Hodeida (a Wikipédia liga o primeiro ao artigo do segundo
 em quatro temporadas, um erro: os dois estão na tabela de 2000/01), Al-Mukalla ≠ Al-Sha'ab Hadramaut.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogos anulados e de clubes excluídos ficam de fora, e o

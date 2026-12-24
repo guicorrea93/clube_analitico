@@ -6,8 +6,9 @@ dentro do país (Al-Ahli, Al-Wahda, Al-Sha'ab, Al-Taliya, Al-Tadamun) e com outr
 Al-Ittihad, Al-Shabab, Al-Shorta, Al-Minaa, Al-Majd, Al-Najma, Al-Nasr, Al-Salam, Al-Rasheed, Al-Taawun, Al-Urooba,
 Al-Ain, Al-Intilaq, Al-Fath já estão no banco ou nos pacotes): esses levam a cidade em português, "Al-Ahli de Sanaa",
 "Al-Wahda de Áden", "Al-Sha'ab de Ibb", "Al-Hilal de Hodeida". Os nomes que já dizem a região ficam como são
-("Al-Sha'ab Hadramaut", "Al-Tadamun Hadramaut", "Hassan Abyan"). Sem a cidade conhecida, o país: "Al-Ain (Iêmen)",
-"Al-Intilaq (Iêmen)", "Al-Fath (Iêmen)", "Al-Tadamun (Iêmen)" (clubes que só aparecem na fase regional de 2019/20).
+("Al-Sha'ab Hadramaut", "Al-Tadamun Hadramaut", "Hassan Abyan"). Os clubes que só aparecem na fase regional de
+2019/20 levam a cidade que o YemSport (a fonte da RSSSF) põe no nome: "Al-Ain de Abyan", "Al-Intilaq de Lahij", "Al-Fath
+de Dhamar", "Al-Tadamun de Al-Qaida" (antes "(Iêmen)", sem a cidade; decisão do Guilherme de 24/12/2026).
 
 As páginas abreviam muito, com a cidade numa letra: "Wahda S" (Sanaa) e "Wahda A" (Áden), "Sha'ab I" (Ibb), "Sha'ab M"
 ou "Sha'ab H" (Hadramaut, de Mukalla), "Sha'ab S" (Sanaa), "Ahli H" (Hodeida), "Ahli T" (Taiz), "Shabab B" (Al-Bayda),
@@ -36,14 +37,25 @@ pelos números:
   - Al-Samoon = Al-Samoun (Shihr) (1990/91, 1991/92) = Samoon (2023/24): o mesmo nome, de Hadramaut (a confirmar: a
     Wikipédia liga a um artigo de desambiguação, "Samaon");
   - Al-Salam de Al-Garfa = Salam (al-Garfa) (2009/10, 2023/24) = Al-Salam do grupo de Mukalla da fase regional de
-    2019/20 (o grupo de Hadramaut, com o Al-Shibam; a confirmar);
+    2019/20 (o grupo de Hadramaut, com o Al-Shibam). Confirmado em 24/12/2026 pelo YemSport, a fonte da RSSSF
+    (yemsport.com/t.asp?id=212, cópias do Archive de 2021): o "تجمع المكلا" tem o "سلام الغرفة" (Salam Al-Garfa) e
+    os jogos dele (2-1 no Al-Jazaa em 20/09/2019, 0-3 com o Sha'ab Hadramaut);
   - Al-Ahli de Hodeida = Al-Ahly (Hudayda) (2019/20);
+  - Al-Nasir de Al-Dhale = Al-Nasir (al-Dalaa) (2007) = "Al-Nasr (Aden)" do grupo Aden 2 da fase regional de 2019/20:
+    o YemSport (t.asp?id=212, cópias do Archive de 2021) dá "نصر الضالع" (Nasr Al-Dhale) na lista e nos jogos do grupo
+    (Wahda Aden 4-1 Nasr Al-Dhale, 05/08/2019) e nenhum Nasr de Áden; a lista de fundação da RSSSF tem "1945 Al-Nassr
+    SC (Ad-Dali)". Decisão do Guilherme de 24/12/2026 (antes, um "Al-Nasr de Áden" à parte);
+- as cidades da fase regional de 2019/20, pelo YemSport (t.asp?id=212&S=0 e &S=-2, em data/cache/ident-yem-1/): "العين
+  أبين" (Al-Ain de Abyan, grupo Aden 2), "الإنطلاق لحج" (Al-Intilaq de Lahij, grupo Aden 1), "فتح ذمار" (Al-Fath de
+  Dhamar, grupo Sanaa 2; a RSSSF yemenfound tem "1970 Fath (Dhamar)"), "تضامن القاعدة" (Al-Tadamun de Al-Qaida, de
+  Al-Qa'idah, grupo de Ibb) e "الجزع المهرة" (o Al-Jazaa, de Al-Mahra, no grupo de Mukalla); os jogos batem com a RSSSF
+  (Shamsan 4-0 Intilaq, 22 May 7-1 Fath, Ittihad Ibb 3-1 Tadamun). Decisão do Guilherme de 24/12/2026;
 - separados (os dois na mesma tabela): Al-Ahli de Hodeida ≠ Al-Hilal de Hodeida (os dois em 2000/01 e no grupo de
   Hudaydah de 2019/20; a Wikipédia de 1983-84, 1994-95, 1997-98 e 1999-2000 liga o "Al-Ahli Hudayda" ao artigo do
   Al-Hilal Al-Sahili, um erro, e o ogol de 2021 chama o Al-Hilal de "Al Ahli Hudayda"); Al-Mukalla ≠ Al-Sha'ab
   Hadramaut (1990/91); Al-Wahda de Sanaa ≠ Al-Wahda de Áden; Al-Sha'ab de Ibb ≠ Al-Sha'ab de Sanaa ≠ Al-Sha'ab
   Hadramaut; Al-Ahli de Sanaa ≠ de Taiz ≠ de Hodeida ≠ de Ghayl Ba Wazir; Al-Taliya de Taiz ≠ Al-Taliya de Lahij;
-  Al-Tadamun Hadramaut ≠ Al-Tadamun de Shabwa ≠ Al-Tadamun (Iêmen) (o do grupo de Ibb de 2019/20); Shabab Al-Jeel
+  Al-Tadamun Hadramaut ≠ Al-Tadamun de Shabwa ≠ Al-Tadamun de Al-Qaida (o do grupo de Ibb de 2019/20); Shabab Al-Jeel
   (Hodeida) ≠ Al-Jeel Al-Saeid (Abyan) ≠ Al-Shabab de Hodeida (1990/91) ≠ Al-Shabab de Al-Bayda;
 - nenhuma compra de vaga ou refundação conhecida entre os clubes do pacote.
 """
@@ -59,12 +71,12 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Al-Ahli de Hodeida": ("Hodeida", "Hodeida", "YEM"),
     "Al-Ahli de Sanaa": ("Sanaa", "Sanaa", "YEM"),
     "Al-Ahli de Taiz": ("Taiz", "Taiz", "YEM"),
-    "Al-Ain (Iêmen)": ("", "Áden", "YEM"),
-    "Al-Fath (Iêmen)": ("", "", "YEM"),
+    "Al-Ain de Abyan": ("", "Abyan", "YEM"),
+    "Al-Fath de Dhamar": ("Dhamar", "Dhamar", "YEM"),
     "Al-Hilal de Hodeida": ("Hodeida", "Hodeida", "YEM"),
-    "Al-Intilaq (Iêmen)": ("", "Áden", "YEM"),
+    "Al-Intilaq de Lahij": ("", "Lahij", "YEM"),
     "Al-Ittihad de Ibb": ("Ibb", "Ibb", "YEM"),
-    "Al-Jazaa": ("", "Hadramaut", "YEM"),
+    "Al-Jazaa": ("", "Al-Mahra", "YEM"),
     "Al-Jeel Al-Saeid": ("", "Abyan", "YEM"),
     "Al-Khanfar": ("Jaar", "Abyan", "YEM"),
     "Al-Majd de Sanaa": ("Sanaa", "Sanaa", "YEM"),
@@ -72,7 +84,6 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Al-Mukalla": ("Mukalla", "Hadramaut", "YEM"),
     "Al-Najma de Dhamar": ("Dhamar", "Dhamar", "YEM"),
     "Al-Nasir de Al-Dhale": ("Al-Dhale", "Al-Dhale", "YEM"),
-    "Al-Nasr de Áden": ("Áden", "Áden", "YEM"),
     "Al-Rasheed de Taiz": ("Taiz", "Taiz", "YEM"),
     "Al-Salam de Al-Garfa": ("Al-Garfa", "Hadramaut", "YEM"),
     "Al-Samoon": ("Al-Shihr", "Hadramaut", "YEM"),
@@ -88,7 +99,7 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Al-Shula": ("Áden", "Áden", "YEM"),
     "Al-Siham": ("", "Hodeida", "YEM"),
     "Al-Taawun de Ba'dan": ("Ba'dan", "Ibb", "YEM"),
-    "Al-Tadamun (Iêmen)": ("", "Ibb", "YEM"),
+    "Al-Tadamun de Al-Qaida": ("Al-Qa'idah", "Ibb", "YEM"),
     "Al-Tadamun Hadramaut": ("Mukalla", "Hadramaut", "YEM"),
     "Al-Tadamun de Shabwa": ("", "Shabwa", "YEM"),
     "Al-Taliya de Lahij": ("Lahij", "Lahij", "YEM"),
@@ -184,15 +195,15 @@ REGRAS: list[tuple[str, str | None, str]] = [
     (r"^taaw[ou]n( (baadan|badan))?$", None, "Al-Taawun de Ba'dan"),
     (r"^rash[e]?ee?d( (taizz|taiz|ta izz))?$", None, "Al-Rasheed de Taiz"),
     (r"^nasi?r$", "dal", "Al-Nasir de Al-Dhale"),
-    (r"^nasr$", "ade", "Al-Nasr de Áden"),
+    (r"^nasr$", "ade", "Al-Nasir de Al-Dhale"),   # o "Al-Nasr (Aden)" de 2019/20 é o "نصر الضالع" (YemSport)
     (r"^(urooba|oruba)( zabid)?$", None, "Al-Urooba de Zabid"),
     (r"^salam( (garfa|al garfa|al gharfa))?$", None, "Al-Salam de Al-Garfa"),
     (r"^naji?m sa?ba+$", None, "Najm Saba"),
     (r"^najm sba$", None, "Najm Saba"),
     (r"^fahman( (abyan|scc))?$", None, "Fahman"),
-    (r"^ain$", None, "Al-Ain (Iêmen)"),
-    (r"^intilaq$", None, "Al-Intilaq (Iêmen)"),
-    (r"^fath$", None, "Al-Fath (Iêmen)"),
+    (r"^ain$", None, "Al-Ain de Abyan"),
+    (r"^intilaq$", None, "Al-Intilaq de Lahij"),
+    (r"^fath$", None, "Al-Fath de Dhamar"),
     (r"^shibam$", None, "Al-Shibam"),
     (r"^jazaa$", None, "Al-Jazaa"),
 ]
@@ -251,7 +262,7 @@ def _sem_cidade(k: str, tp: str | None) -> str | None:
         return None
     if k == "tadamun" or k == "tadamon":
         if tp == "2019/20":   # o do grupo de Ibb da fase regional
-            return "Al-Tadamun (Iêmen)"
+            return "Al-Tadamun de Al-Qaida"
         if tp == "2006":   # "Tadamun" e "Tadamun S": o de Shabwa, o único Al-Tadamun da tabela
             return "Al-Tadamun de Shabwa"
         return None
