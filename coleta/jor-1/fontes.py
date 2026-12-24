@@ -8,7 +8,8 @@ a da lista de campeões da RSSSF ("1980", "1991/92", "2020/21").
   na fase "Desempate do título", com os pênaltis. Os abandonados sem placar dado e os anulados ficam de fora;
 - rsssf_tabelas(tp): a tabela final da liga (a de mais jogos da página; a "Halfway Table" tem menos), com as notas entre
   colchetes tiradas da observação;
-- ogol(tp): jogos do calendário do ogol (só algumas temporadas; só a liga; sem os sem placar);
+- ogol(tp): jogos do calendário do ogol (só algumas temporadas; só a liga; sem os sem placar), com a hora passada para a
+  de Amã (_hora);
 - wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
 """
 from __future__ import annotations
@@ -26,7 +27,22 @@ import wiki  # noqa: E402
 from clubes_jor import clube  # noqa: E402
 from explicacoes import OGOL_CORRIGE, SEM_DATA_RODADA  # noqa: E402
 
+sys.path.insert(0, str(AQUI.parent / "comum-asia"))
+from ogol import hora_local  # noqa: E402
+
 DADOS = AQUI.parent.parent / "data" / "coleta" / "jor-1"
+
+
+def _hora(data: str | None, hora: str | None) -> str | None:
+    """Hora do ogol (a de Brasília) na hora da Jordânia (Asia/Amman, UTC+3 desde 2022). Decisão de 24/12/2026: converter.
+
+    Prova: o Soccerway (feed da página de resultados, início em UTC) dá a mesma hora em UTC em 174 de 174 jogos (90 de
+    2024/25, de setembro a abril; 84 de 2025/26; Ma'an x Al-Sareeh 26/10/2024: ogol "13:45", 16:45 UTC, 19:45 em Amã). O
+    transfermarkt bate em 177 de 260; nos outros, quase todos de março a outubro de 2024/25, fica 1 h antes (o mesmo erro
+    nos jogos em que o Soccerway bate com o ogol). As 266 horas convertidas ficam entre 16:00 e 22:00 (antes, entre
+    10:00 e 16:00).
+    """
+    return hora_local(data, hora, "Asia/Amman")
 DESEMPATE = re.compile(r"(?i)^championship play-?off")
 MATA_MATA = re.compile(r"(?i)^(quarter|semi|final(?! (table|standings))|third place|first round|1/8)")
 FASE_OGOL = re.compile(r"^(R\d+|C|1F)$")
@@ -194,7 +210,7 @@ def ogol(tp: str) -> list[dict]:
             continue
         m, v = (OGOL_CORRIGE.get((tp, n), {}).get("clube") or _c(n, tp) for n in (o["mandante"], o["visitante"]))
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"],
-                           o["data"], "ogol", f"ogol:{o['id']}", hora=o.get("hora"), rodada=o.get("rodada"),
+                           o["data"], "ogol", f"ogol:{o['id']}", hora=_hora(o["data"], o.get("hora")), rodada=o.get("rodada"),
                            secao=o.get("fase")))
     return saida
 
