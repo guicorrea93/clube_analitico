@@ -7,7 +7,8 @@ a da lista de campeões da RSSSF ("2003", "1999/00", "2023/24").
   placar dado ficam de fora;
 - rsssf_tabelas(tp): a tabela final da liga (a de mais jogos da página; a "Halfway Table" tem menos), com as notas entre
   colchetes tiradas da observação;
-- ogol(tp): jogos do calendário do ogol (de 2009 em diante; só a liga; sem os sem placar);
+- ogol(tp): jogos do calendário do ogol (de 2009 em diante; só a liga; sem os sem placar), com a hora passada para a
+  do Vietnã (hora_local, comum-asia/ogol.py);
 - wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
 """
 from __future__ import annotations
@@ -19,13 +20,22 @@ from collections import defaultdict
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI.parent / "comum-asia"))
 sys.path.insert(0, str(AQUI))
 import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from clubes_vie import clube  # noqa: E402
 from explicacoes import OGOL_CORRIGE, SEM_DATA_RODADA  # noqa: E402
+from ogol import hora_local  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "vie-1"
+# Hora: o ogol dá a de Brasília (com o horário de verão de antes de 2019); vai no fuso do Vietnã (hora_local, +9 ou
+# +10 h). Só 2011 e 2012 têm hora do ogol no pacote. Conferida em 24/12/2026 com o Soccerway (data/cache/sw-vie-1/, hora
+# em UTC; o transfermarkt não tem os jogos dessas temporadas): dos 149 jogos casados com hora, 97 dão a mesma hora em
+# UTC; 29 são das rodadas em que o ogol dá 12:00 ou 13:00 (22:00 ou 23:00 no Vietnã; o Soccerway dá 16:00 ou 17:00,
+# como as outras rodadas) e ficam vazios pelo teto de 21:00; os outros 23 diferem quase sempre em 1 h ou 30 min. Ex.:
+# 2011 Hoàng Anh Gia Lai x Navibank Sài Gòn (17/04), ogol 06:00, Soccerway 09:00 UTC, 16:00 em Hanói.
+FUSO, HORA_MAXIMA = "Asia/Ho_Chi_Minh", 21
 # clubes com todos os jogos anulados que a página não marca um a um (1999/00: "NB: Vinh Long's matches annulled"; o
 # Vĩnh Long desistiu depois de 13 rodadas)
 ANULADOS = {"1999/00": {"Vĩnh Long"}}
@@ -198,7 +208,8 @@ def ogol(tp: str) -> list[dict]:
             continue
         m, v = (OGOL_CORRIGE.get((tp, n), {}).get("clube") or _c(n, tp) for n in (o["mandante"], o["visitante"]))
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"],
-                           o["data"], "ogol", f"ogol:{o['id']}", hora=o.get("hora"), rodada=o.get("rodada"),
+                           o["data"], "ogol", f"ogol:{o['id']}",
+                           hora=hora_local(o["data"], o.get("hora"), FUSO, maximo=HORA_MAXIMA), rodada=o.get("rodada"),
                            secao=o.get("fase")))
     return saida
 
