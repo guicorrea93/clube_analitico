@@ -17758,9 +17758,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0131,1998,Torneio de rebaixamento,,6,1998-04-19,,Inter de Limeira,Juventus-SP,5,3,,,,,,,RSSSF Brasil,,,
 1998-0132,1998,Torneio de rebaixamento,,6,1998-04-19,,Portuguesa Santista,Araçatuba,1,0,,,,,,,RSSSF Brasil,,,
 1998-0133,1998,Semifinal,,,1998-04-18,,Portuguesa,Corinthians,1,1,,,,,,,RSSSF Brasil,ogol:2532843,,
-1998-0134,1998,Semifinal,,,1998-04-19,,Palmeiras,São Paulo,1,2,,,,,,,RSSSF Brasil,ogol:2532844,,
-1998-0135,1998,Semifinal,,,1998-04-25,,Corinthians,Portuguesa,2,2,,,,,,,RSSSF Brasil,ogol:2532845,,Corinthians classificado pela melhor campanha
-1998-0136,1998,Semifinal,,,1998-04-26,,São Paulo,Palmeiras,3,1,,,,,,,RSSSF Brasil,ogol:2532846,,
+1998-0134,1998,Semifinal,,,1998-04-18,,Palmeiras,São Paulo,1,2,,,,,,,RSSSF Brasil,ogol:2532844,,
+1998-0135,1998,Semifinal,,,1998-04-25,,São Paulo,Palmeiras,3,1,,,,,,,RSSSF Brasil,ogol:2532846,,
+1998-0136,1998,Semifinal,,,1998-04-25,,Corinthians,Portuguesa,2,2,,,,,,,RSSSF Brasil,ogol:2532845,,Corinthians classificado pela melhor campanha
 1998-0137,1998,Final,,,1998-05-03,,Corinthians,São Paulo,2,1,,,,,,,RSSSF Brasil,ogol:2532847,"[24' Marcelinho, 67' Cris; 36' Fabiano]",
 1998-0138,1998,Final,,,1998-05-10,16:00,São Paulo,Corinthians,3,1,,,,,,,RSSSF Brasil,ogol:2532848,"[30' Rai, 46' e 83' Franca; 50' Didi]",
 1999-0001,1999,Primeira fase,Grupo 1,1,1999-01-24,,Ituano,Inter de Limeira,0,1,,,,,,,RSSSF Brasil,ogol:2521743,,
@@ -21699,7 +21699,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0025,2025,Primeira fase,Grupo B,1,2025-01-15,19:30,Guarani,Botafogo-SP,2,0,,,,,,,RSSSF Brasil,ogol:10657561,,
 2025-0026,2025,Primeira fase,Grupo B,1,2025-01-16,19:30,Bragantino,Corinthians,1,2,,,,,,,RSSSF Brasil,ogol:10657564,[Lucas Evangelista 8' / Talles Magno 49' e Pedro Raul 78'],
 2025-0027,2025,Primeira fase,Grupo B,1,2025-01-16,21:30,Santos,Mirassol,2,1,,,,,,,RSSSF Brasil,ogol:10657568,[Guilherme 45' + 2' e 85' / Iuri Castilho (p) 90' + 5'],
-2025-0028,2025,Primeira fase,Grupo B,1,2025-01-18,20:30,Portuguesa,Novorizontino,2,2,,,,,,,RSSSF Brasil,ogol:10657576,[Cristiano (p) 21' e Maceió 31' / Pedro Balotelli 46' e Pablo Dyego 85'] [Jan19],
+2025-0028,2025,Primeira fase,Grupo B,1,2025-01-18,20:30,Portuguesa,Novorizontino,2,2,,,,,,,RSSSF Brasil,ogol:10657576,[Cristiano (p) 21' e Maceió 31' / Pedro Balotelli 46' e Pablo Dyego 85'],
 2025-0029,2025,Primeira fase,Grupo B,3,2025-01-22,18:30,Bragantino,Velo Clube,1,0,,,,,,,RSSSF Brasil,ogol:10657582,,
 2025-0030,2025,Primeira fase,Grupo B,3,2025-01-22,21:35,Santos,Palmeiras,1,2,,,,,,,RSSSF Brasil,ogol:10657583,[Guilherme 35' / Thalys 67' e Richard Rios 90' + 2'],
 2025-0031,2025,Primeira fase,Grupo B,4,2025-01-26,20:30,Guarani,Noroeste,2,0,,,,,,,RSSSF Brasil,ogol:10657587,,

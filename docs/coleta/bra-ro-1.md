@@ -379,8 +379,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Primeira fase / Grupo B: Ji-Paraná tabela [8, 5, 3, 0, 11, 1] jogos [8, 4, 4, 0, 11, 1] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / Grupo B: União Cacoalense tabela [8, 0, 3, 5, 5, 19] jogos [8, 0, 4, 4, 5, 19] — há jogo do clube sem conferência no ogol
-- 1 datas corrigidas (datas_corrigidas.csv; ex.: Ji-Paraná x Cruzeiro-RO 1999-10-14 -> 1999-10-17, Futebol Nacional (17/10/1999); a página dá os dois jogos da semifinal na mesma linha de data (14/10))
-- 2 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 1 linha(s) do datas_corrigidas.csv já com a data certa pela página (o leitor lê a data): podem sair do arquivo
+- 0 datas corrigidas (datas_corrigidas.csv; ex.: Ji-Paraná x Cruzeiro-RO 1999-10-14 -> 1999-10-17, Futebol Nacional (17/10/1999); a página dá os dois jogos da semifinal na mesma linha de data (14/10))
 
 ### 2000
 

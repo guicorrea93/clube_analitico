@@ -467,7 +467,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ipiranga — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ipiranga-GO)
 - Nacional — clube que o ogol não tem; entra só pela RSSSF
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
-- 3 datas corrigidas (datas_corrigidas.csv; ex.: Nacional-GO x Anápolis 1968-06-27 -> 1968-06-30, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
+- 3 linha(s) do datas_corrigidas.csv já com a data certa pela página (o leitor lê a data): podem sair do arquivo
+- 0 datas corrigidas (datas_corrigidas.csv; ex.: Nacional-GO x Anápolis 1968-06-27 -> 1968-06-30, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 
 ### 1969
 
@@ -1380,7 +1381,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Jataiense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jataiense)
 - Santa Helena — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Helena)
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
-- 30 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 24 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - vice pela Wikipédia: CRAC (Futebol Nacional (CRAC) e Wikipédia (CRAC); o 2º da tabela é o Jataiense)
 
 ### 1998

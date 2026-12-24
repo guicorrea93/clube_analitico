@@ -105,7 +105,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2003 | RSSSF + ogol | 10 | 48 (48) | 150 | 0 | 2 / 2 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 14 | 98 (98) | 304 | 290 | 2 / 1 | Potiguar | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 12 | 74 (74) | 235 | 219 | 3 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 12 | 84 (80) | 229 | 202 | 1 / 0 | Baraúnas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 12 | 83 (80) | 224 | 202 | 1 / 0 | Baraúnas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 12 | 80 (80) | 219 | 214 | 1 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 12 | 81 (81) | 230 | 0 | 4 / 4 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 11 | 89 (89) | 255 | 211 | 3 / 0 | ASSU | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -933,16 +933,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo anulado ou cancelado fica de fora: Baraúnas 1-3 Potiguar/M (2006-04-09) [annulled]
 - placar diferente no ogol — São Gonçalo-RN x Macau (2006-02-12): RSSSF 3-0, ogol 3-1; fica o da RSSSF
 - placar diferente no ogol — Baraúnas x Alecrim (2006-03-12): RSSSF 4-1, ogol 3-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 59 jogos (ex.: ABC x Macau, ogol 2006-02-05); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 54 jogos (ex.: ABC x Macau, ogol 2006-02-05); fica a do ogol
 - mando invertido e placar diferente no ogol — RSSSF ABC 1-1 Alecrim, ogol Alecrim 1-1 ABC (2006-02-05); fica a RSSSF
+- mando invertido no ogol — RSSSF Alecrim 3-2 São Gonçalo-RN, ogol São Gonçalo-RN 2-3 Alecrim (2006-03-08); fica a RSSSF
 - jogo só no ogol, incluído em First Phase: Baraúnas 2-1 Potiguar (2006-02-19)
 - jogo só no ogol, incluído em First Phase: América-RN 2-1 Alecrim (2006-02-25)
-- jogo só no ogol, incluído em First Phase: São Gonçalo-RN 2-3 Alecrim (2006-03-08)
 - jogo só no ogol, incluído em First Phase: Macau 1-2 ASSU (2006-03-08)
 - só na RSSSF (não achado no ogol): Alecrim 1-2 América-RN (2006-02-12)
 - só na RSSSF (não achado no ogol): Potiguar 1-2 Baraúnas (2006-02-12)
 - só na RSSSF (não achado no ogol): ASSU 2-1 Macau (2006-02-22)
-- só na RSSSF (não achado no ogol): Alecrim 3-2 São Gonçalo-RN (2006-03-02)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Baraúnas
 
 ### 2007

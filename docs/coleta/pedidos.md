@@ -3523,3 +3523,38 @@ Do parecer de 23/12 (`docs/revisao/bra-<uf>-1.md`), o item 3 (punições), nos 2
 
 **Agente 1:** recarregar os 27 estaduais (classificação final e tabelas publicadas). **Revisão:** os ids acima ficam para
 reconferir; os 103 "sem ajuste" e os 67 "fora da ordem" estão no log de cada estado, se quiser conferir.
+
+
+## Parecer da revisão de 23/12 (13 estaduais), parte 4: datas (item 5) — 24/12/2026
+
+Do parecer de 23/12 (`docs/revisao/bra-<uf>-1.md`), o item 5 (datas), no leitor comum: os 27 estaduais, Série C, Série D,
+Copa do Brasil e A2. Regras novas no `coleta/comum/COMECE-AQUI.md`, seção 6, "Datas".
+
+1. **O leitor comum (`rsssf.ler`):**
+   - **a rodada sem data não herda a de cima** (DF, MS e SE 1997, RO 1999, RR 2023; BRSE1-007, BRRR1-004). Nenhuma
+     página põe a data antes da linha da rodada; conferi nas páginas de todas as coletas do Brasil;
+   - **a data na linha do título dos jogos** vale para os jogos de baixo: "First Leg [Jul 13]", "Leg 1 [Jan 24, 1954]",
+     "First Legs [May 28]" (BRSE1-006, BRDF1-010, BRMS1-005). "Desempate [..]" continua título de fase;
+   - **o ano no fim de várias datas vale para todas:** "[Mar 04 and 11, 1951]", "[Apr 12, 19 and 26, 1953]"
+     (BRSE1-005; as finais de 1950 e 1952 do SE saem com o ano certo);
+   - **o dia colado ao mês** ("[Apr13]", SE 2006) é lido.
+2. **`datas_corrigidas.aplicar`:**
+   - a linha que a página agora já resolve vai para o log ("podem sair do arquivo": 10 linhas, em ES, GO, RO, SC e SE;
+     ficam no arquivo por enquanto);
+   - a linha cujo jogo perdeu a data herdada vale para o único jogo do confronto, com o mesmo placar, sem data (RS 1995,
+     SC 1963, PR 1998).
+3. **Números:**
+   - 176 confrontos mudam de data nos estaduais, 73 deles no SE;
+   - jogos que entravam duas vezes (a versão da página sem data e a do ogol com data) agora se juntam: BA 1997, na
+     semifinal Bahia x São Francisco (8.637 → 8.635 jogos), e RN 2006, com Alecrim x São Gonçalo (5.740 → 5.739);
+   - Série C 1992: duas datas mudam um dia, pela página ("Leg 2 [Jun 14]", "Leg 1 [May 10]"; antes valia o ogol);
+   - Série D, Copa do Brasil e A2 iguais;
+   - teste de carga OK nas 31 competições.
+4. **Para o item 6 (junção com o ogol), anotados aqui:**
+   - **PB 1963:** a página escreve "1963" no bloco de janeiro inteiro, inclusive nas finais; o Futebol Nacional dá as
+     finais em 1964. Ficou a página; é o caso "FN contra a página";
+   - **AL 1997:** o CSA 1-2 CRB de 02/06 (2º turno) ganha a data do ogol de outro jogo (18/06);
+   - **RN 2006:** o Alecrim 3-2 São Gonçalo fica sem data, porque o jogo do ogol (08/03, mando invertido) se junta, mas
+     a data dele não entra.
+
+**Agente 1:** recarregar os 27 estaduais e a Série C. **Revisão:** os ids acima ficam para reconferir.

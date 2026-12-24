@@ -1687,8 +1687,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Joinville — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Joinville)
 - Marcílio Dias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Marcílio Dias)
 - Tubarão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Tubarão FC)
-- 13 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
-- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Tubarão FC 1-0 Chapecoense
 
 ### 1998
 
@@ -2179,12 +2177,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Juventus Jaraguá tabela [11, 1, 4, 6, 7, 18] jogos [10, 1, 4, 5, 7, 16] — a tabela conta 11 jogos e as fontes trazem 10
 - tabela publicada x jogos — Final / -: Barra-SC tabela [11, 3, 1, 7, 12, 14] jogos [12, 3, 1, 8, 12, 16] — a tabela conta 11 jogos e as fontes trazem 12
 - tabela publicada x jogos — Final / -: Juventus Jaraguá tabela [11, 1, 4, 6, 7, 18] jogos [10, 1, 4, 5, 7, 16] — a tabela conta 11 jogos e as fontes trazem 10
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 37 jogos (ex.: Juventus Jaraguá x Avaí, ogol 2022-02-03); fica a do ogol
 - adversário diferente no ogol — RSSSF Chapecoense 2-0 Barra-SC, ogol Chapecoense 2-0 Juventus Jaraguá (2022-01-30); fica a RSSSF
 - jogo só no ogol, incluído em First Phase: Juventus Jaraguá 1-2 Brusque (2022-02-13)
 - jogo só no ogol, incluído em First Phase: Brusque 3-1 Barra-SC (2022-02-20)
 - jogo só no ogol, incluído em QUARTER-FINALS: Figueirense 1-1 Camboriú (2022-03-23)
-- 3 datas corrigidas (datas_corrigidas.csv; ex.: Barra-SC x Concórdia 2022-01-30 -> 2022-02-02, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
+- 3 linha(s) do datas_corrigidas.csv já com a data certa pela página (o leitor lê a data): podem sair do arquivo
+- 0 datas corrigidas (datas_corrigidas.csv; ex.: Barra-SC x Concórdia 2022-01-30 -> 2022-02-02, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Brusque
 
 ### 2023

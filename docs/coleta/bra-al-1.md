@@ -779,20 +779,20 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / Grupo B: CRB tabela [3, 2, 1, 0, 4, 2] jogos [5, 3, 0, 2, 10, 7] — a tabela conta 3 jogos e as fontes trazem 5
 - tabela publicada x jogos — 2º Turno / Grupo B: São Domingos tabela [4, 1, 0, 3, 3, 9] jogos [6, 2, 1, 3, 6, 11] — a tabela conta 4 jogos e as fontes trazem 6
 - tabela publicada x jogos — 2º Turno / Grupo B: Capela tabela [3, 0, 0, 3, 1, 4] jogos [6, 1, 0, 5, 4, 9] — a tabela conta 3 jogos e as fontes trazem 6
-- placar diferente no ogol — CSA x CRB (1997-06-18): RSSSF 1-2, ogol 1-1; fica o da RSSSF
 - placar diferente no ogol — CSA x Miguelense (1997-04-13): RSSSF 2-0, ogol 1-1; fica o da RSSSF
 - placar diferente no ogol — ASA x CRB (1997-04-13): RSSSF 1-1, ogol 2-0; fica o da RSSSF
 - placar diferente no ogol — CRB x CSA (1997-06-14): RSSSF 1-0, ogol 0-1; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos (ex.: Comercial-AL x ASA, ogol 1997-03-26); fica a do ogol
+- placar diferente no ogol — CSA x CRB (1997-06-18): RSSSF 1-2, ogol 1-1; fica o da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 5 jogos (ex.: Comercial-AL x ASA, ogol 1997-03-26); fica a do ogol
 - jogo só no ogol, incluído em 2. Turno - Semifinals: CRB 1-0 ASA (1997-05-28)
 - jogo só no ogol, incluído em 2. Turno - Semifinals: ASA 1-2 CRB (1997-05-28)
-- só na RSSSF (não achado no ogol): CRB 0-1 CSA (None)
-- só na RSSSF (não achado no ogol): CSA 1-1 CRB (None)
+- só na RSSSF (não achado no ogol): CRB 0-1 CSA (1997-06-14)
+- só na RSSSF (não achado no ogol): CSA 1-1 CRB (1997-06-18)
 
 ### 1998
 
+- mando da RSSSF trocado pelo do ogol (a página escreve as partidas de CSA x CRB na Championship Playoff sempre na mesma ordem) — ogol CRB 2-2 CSA (1998-06-21)
 - placar diferente no ogol — São Domingos x ASA (1998-04-22): RSSSF 0-2, ogol 0-1; fica o da RSSSF
-- mando invertido no ogol — RSSSF CSA 2-2 CRB, ogol CRB 2-2 CSA (1998-06-21); fica a RSSSF
 - só na RSSSF (não achado no ogol): Capela None-None Corinthians-AL (1998-06-14)
 
 ### 1999

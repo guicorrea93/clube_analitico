@@ -18,7 +18,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 1905 | RSSSF + ogol | 4 | 12 (12) | 36 | 1 | 2 / 0 | Internacional de Cricket | RSSSF (classificação geral publicada) |
+| 1905 | RSSSF + ogol | 4 | 12 (12) | 36 | 0 | 2 / 0 | Internacional de Cricket | RSSSF (classificação geral publicada) |
 | 1906 | RSSSF + ogol | 5 | 15 (12) | 36 | 0 | 0 / 2 | São Salvador-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1907 | RSSSF + ogol | 4 | 12 (12) | 43 | 0 | 2 / 0 | São Salvador-BA | RSSSF (classificação geral publicada) |
 | 1908 | RSSSF | 3 | 6 (0) | 10 | 6 | 0 / 2 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -110,7 +110,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1994 | RSSSF | 3 | 6 (0) | 17 | 2 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 13 | 186 (0) | 438 | 0 | 9 / 2 | Vitória | RSSSF (classificação geral publicada) |
 | 1996 | RSSSF | 14 | 140 (0) | 367 | 0 | 0 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF + ogol | 15 | 114 (110) | 300 | 0 | 4 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF + ogol | 15 | 112 (110) | 293 | 0 | 4 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF + ogol | 12 | 78 (78) | 216 | 0 | 5 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF + ogol | 10 | 59 (59) | 166 | 0 | 4 / 1 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF + ogol | 10 | 96 (96) | 272 | 0 | 0 / 3 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -145,7 +145,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1905
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Bahiano x Internacional de Cricket, ogol 1905-07-23); fica a do ogol
+- sem ocorrências
 
 ### 1906
 
@@ -1589,12 +1589,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1997
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 12 jogos (ex.: Bahia x Conquista-BA, ogol 1997-02-02); fica a do ogol
 - adversário diferente no ogol — RSSSF Bahia 2-0 São Francisco 1996, ogol Bahia 2-0 São Francisco-BA (1997-01-26); fica a RSSSF
 - adversário diferente no ogol — RSSSF São Francisco 1996 2-1 Eunápolis, ogol São Francisco-BA 2-1 Eunápolis (1997-02-16); fica a RSSSF
 - adversário diferente no ogol — RSSSF River Ilheense 0-1 São Francisco 1996, ogol River Ilheense 0-1 São Francisco-BA (1997-03-02); fica a RSSSF
 - adversário diferente no ogol — RSSSF Jequié 0-1 São Francisco 1996, ogol Jequié 0-1 São Francisco-BA (1997-03-09); fica a RSSSF
 - adversário diferente no ogol — RSSSF Catuense 0-0 São Francisco 1996, ogol Catuense 0-0 São Francisco-BA (1997-03-16); fica a RSSSF
+- adversário diferente no ogol — RSSSF São Francisco 1996 0-1 Bahia, ogol São Francisco-BA 0-1 Bahia (1997-03-23); fica a RSSSF
+- adversário diferente no ogol — RSSSF Bahia 5-1 São Francisco 1996, ogol Bahia 5-1 São Francisco-BA (1997-03-30); fica a RSSSF
 - adversário diferente no ogol — RSSSF São Francisco 1996 1-0 Catuense, ogol São Francisco-BA 1-0 Catuense (1997-04-16); fica a RSSSF
 - adversário diferente no ogol — RSSSF São Francisco 1996 1-0 Jequié, ogol São Francisco-BA 1-0 Jequié (1997-04-20); fica a RSSSF
 - adversário diferente no ogol — RSSSF São Francisco 1996 1-1 Bahia, ogol São Francisco-BA 1-1 Bahia (1997-04-27); fica a RSSSF
@@ -1604,12 +1605,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - adversário diferente no ogol — RSSSF Poções 4-2 São Francisco 1996, ogol Poções 4-2 São Francisco-BA (1997-05-24); fica a RSSSF
 - jogo só no ogol, incluído em First Phase: São Francisco-BA 0-0 Poções (1997-02-02)
 - jogo só no ogol, incluído em First Phase: São Francisco-BA 2-1 Ypiranga-BA (1997-02-23)
-- jogo só no ogol, incluído em Semi-Finals:: São Francisco-BA 0-1 Bahia (1997-03-23)
-- jogo só no ogol, incluído em Semi-Finals:: Bahia 5-1 São Francisco-BA (1997-03-30)
-- só na RSSSF (não achado no ogol): São Francisco 1996 0-0 Poções (1997-01-26)
-- só na RSSSF (não achado no ogol): São Francisco 1996 2-1 Ypiranga-BA (1997-02-16)
-- só na RSSSF (não achado no ogol): São Francisco 1996 0-1 Bahia (None)
-- só na RSSSF (não achado no ogol): Bahia 5-1 São Francisco 1996 (None)
+- só na RSSSF (não achado no ogol): São Francisco 1996 0-0 Poções (None)
+- só na RSSSF (não achado no ogol): São Francisco 1996 2-1 Ypiranga-BA (None)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Jequié x Itabuna-BA 1997-04-21 -> 1997-04-24, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - classificação geral da página: São Francisco 1996 -5 ponto(s) no total (6 pontos com 3 V e 2 E)
 

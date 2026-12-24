@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 122, de 1905 a 2026; sem nenhum jogo: 1938, 1971, 1974, 1982.
-- **Jogos:** 8637; **gols:** 24437; **gols com autor:** 3171 (13%); **cartões:** 0.
+- **Jogos:** 8635; **gols:** 24430; **gols com autor:** 3170 (13%); **cartões:** 0.
 - **Clubes:** 82; **artilheiros:** 61 temporadas com artilheiro (69 linhas, com empates).
 - **Classificação final:** 118 temporadas; **rodada a rodada:** 18 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1915 linhas.
@@ -33,7 +33,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|
-| 1900s | 51 | 100% | 0% | 47% | 0% | 0% | 0% | 5% | 0.0 |
+| 1900s | 51 | 100% | 0% | 47% | 0% | 0% | 0% | 4% | 0.0 |
 | 1910s | 198 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1920s | 503 | 100% | 0% | 0% | 0% | 0% | 0% | 2% | 0.0 |
 | 1930s | 333 | 100% | 0% | 0% | 0% | 0% | 0% | 10% | 0.0 |
@@ -42,12 +42,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 922 | 100% | 0% | 0% | 0% | 0% | 0% | 4% | 0.0 |
 | 1970s | 1107 | 99% | 0% | 0% | 0% | 0% | 0% | 1% | 0.0 |
 | 1980s | 1426 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 884 | 100% | 0% | 34% | 0% | 0% | 0% | 5% | 0.0 |
+| 1990s | 882 | 100% | 0% | 34% | 0% | 0% | 0% | 5% | 0.0 |
 | 2000s | 1068 | 100% | 28% | 82% | 0% | 0% | 0% | 19% | 0.0 |
 | 2010s | 795 | 100% | 99% | 88% | 0% | 0% | 0% | 75% | 0.0 |
 | 2020s | 353 | 100% | 100% | 64% | 14% | 0% | 0% | 62% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 6940; Futebol Nacional: 1560; ogol: 137.
+**Fonte de cada jogo:** RSSSF Brasil: 6940; Futebol Nacional: 1560; ogol: 135.
 
 ## 5. Formato ao longo do tempo
 

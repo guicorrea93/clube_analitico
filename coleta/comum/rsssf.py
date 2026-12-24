@@ -43,8 +43,9 @@ SEM_PLACAR = re.compile(r"^\s*(?P<m>[^\[\d].*?)\s{2,}-\s{2,}(?P<v>\S.*?)\s*$")
 # "[Sep 12]", "[Sep 12, 1971]", "[Feb 2/72]", e ida e volta "[Feb 2 and 9]" / "[Feb 26 and Mar 2]"
 MES_EN = r"(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)"
 MES_PT = r"(?:jan(?:eiro)?|fev(?:ereiro)?|mar(?:ço|co)?|abr(?:il)?|mai(?:o)?|jun(?:ho)?|jul(?:ho)?|ago(?:sto)?|set(?:embro)?|out(?:ubro)?|nov(?:embro)?|dez(?:embro)?)"
-DATA = re.compile(r"^\s*\[(?:(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*,?\s+)?(?P<mes>" + MES_EN + "|" + MES_PT + r")\.?\s+(?P<dia>\d{1,2})(?:[,/ ]\s*(?P<ano>\d{2,4})(?!\d))?"
+DATA = re.compile(r"^\s*\[(?:(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*,?\s+)?(?P<mes>" + MES_EN + "|" + MES_PT + r")\.?\s*(?P<dia>\d{1,2})(?:[,/ ]\s*(?P<ano>\d{2,4})(?!\d))?"
                   r"(?:\s*(?:and|e|&|,)\s*(?:(?P<mes2>" + MES_EN + "|" + MES_PT + r")\.?\s+)?(?P<dia2>\d{1,2})(?:/(?P<ano2>\d{2,4}))?)?[^\]]*\]\s*$", re.I)
+# (o dia pode vir colado ao mês: "[Apr13]", se2006; antes a rodada herdava a data de cima)
 # ida e volta numa linha: "A  1-0  0-2  B" = A 1-0 B (mando de A) e B 2-0 A (mando de B)
 IDA_VOLTA = re.compile(r"^\s*(?P<m>\S.*?)\s+(?P<a1>\d{1,2})-(?P<b1>\d{1,2})\s+(?P<a2>\d{1,2})-(?P<b2>\d{1,2})\s+(?P<v>[^\d\[].*?)\s*(?:\[(?P<nota>.*?)\]?)?\s*$")
 # série de três jogos (1997): "ABC  2-2  0-3  1-3  Gama" = 1º jogo com mando do primeiro, os outros dois fora
@@ -63,6 +64,9 @@ GRUPO = re.compile(r"^(?:group|grupo|chave|zone|zona|series|série|section|pool|
 # fase de copa: "First Round", "Second Round" (Copa do Brasil); "Round 3" é rodada (RODADA)
 RODADA_COPA = re.compile(r"^(first|second|third|fourth|fifth|1st|2nd|3rd|4th|5th|preliminary)\s+round\b", re.I)
 FASE = re.compile(r"(phase|fase|stage|final|semi|quarter|knockout|play-?off|repescagem|turno|returno|eliminat|round of|octav|oitavas|quartas|decis|triangular|quadrangular|hexagonal|torneio)", re.I)
+TITULO_COM_DATA = re.compile(r"^(?:(?:first|second|third|1st|2nd|3rd)\s+legs?|leg\s*\d|(?:\d\w*\s+)?(?:jogo|partida|game|match)"
+                             r"(?:\s*\d)?)\s*:?\s*"   # não "Desempate [..]": é título de fase (PB 1940)
+                             r"(?P<d>\[[^\]]{3,40}\])\s*$", re.I)
 IGNORAR_TITULO = re.compile(r"^(table|tabela|participants|participantes|moved match|moved matches|first leg|second leg|third leg|about this|ficha|top ?scorer|artilh|notes?|obs)", re.I)
 
 
@@ -550,6 +554,10 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
                 ano_data, explicito = ano_escrito(int(m["ano"]), ano, ano_data), True
             elif m["ano"]:
                 dia2, mes2_txt = m["ano"], None
+            # o ano no fim de várias datas vale para todas: "[Mar 04 and 11, 1951]", "[Apr 12, 19 and 26, 1953]" (antes o
+            # ano se perdia, e as finais de 1950 e 1952 do Sergipano ficavam um ano antes; revisão de 23/12, BRSE1-005)
+            if not explicito and (ma := re.search(r"(?:and|e|&|,)\s*\d{1,2}\s*,\s*(\d{4})\s*\]\s*$", txt)):
+                ano_data, explicito = ano_escrito(int(ma[1]), ano, ano_data), True
         elif (mn := DATA_NUM.match(txt)):
             d_, m_, a_ = int(mn["dia"]), int(mn["mes"]), int(mn["ano"])
             if not (1 <= d_ <= 31 and 1 <= m_ <= 12):
@@ -636,9 +644,16 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
             continue
         r = RODADA.match(s)
         if r and len(s) <= 60:   # "Round 3 [Aug 12-17]": o período tem cara de placar
-            rodada, ultimo, iniciou = int(r.group(1) or r.group(2)), None, True
+            # a rodada sem data não herda a da rodada de cima (revisão de 23/12, item 5: DF, MS e SE 1997, RO 1999, RR
+            # 2023); nenhuma página põe a data antes da linha da rodada
+            rodada, ultimo, iniciou, data, data2 = int(r.group(1) or r.group(2)), None, True, None, None
             if (dr := re.search(r"\[[^\]]+\]", s)) and not re.search(r"\d-\d", dr[0]):   # "Round 1 [set 18]": a data vem junto
                 ler_data(dr[0])
+            continue
+        # data na linha do título dos jogos de ida e volta ("First Leg [Jul 13]", "Leg 1 [Jan 24, 1954]"; revisão de 23/12,
+        # item 5: BRSE1-006, BRDF1-010, BRMS1-005): a data vale para os jogos de baixo
+        if (mt := TITULO_COM_DATA.match(s)) and not re.search(r"\d\s*-\s*\d", mt["d"]) and ler_data(mt["d"]):
+            ultimo, ficha = None, False
             continue
         lt = linha_tabela(bruta) if COMECA_COM_POSICAO.match(bruta) or re.match(r"^\s*\d{1,2}[^\d\s]", bruta) else None
         if lt:   # linha de tabela começa com a posição ("1." / "12-"): vale antes de jogo
@@ -747,7 +762,7 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
         if len(s) <= 60 and not s.endswith(".") and not s.startswith(("[", "(")) and not IGNORAR_TITULO.match(s):
             r = RODADA.match(s)
             if r:
-                rodada = int(r.group(1) or r.group(2)); iniciou = True
+                rodada, data, data2 = int(r.group(1) or r.group(2)), None, None; iniciou = True   # sem herdar a data
                 continue
             if GRUPO.search(s):
                 # "Table:" seguido do título do grupo: a tabela aberta (ainda vazia ou do grupo anterior) fecha aqui

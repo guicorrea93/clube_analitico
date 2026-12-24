@@ -582,7 +582,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Brazlândia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Braz FC)
 - Guará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guará)
 - 5 datas corrigidas (datas_corrigidas.csv; ex.: Brasília x Taguatinga 1999-06-03 -> 1999-06-06, Futebol Nacional (06/06/1999): a página da RSSSF dá a mesma data, 03/06, a duas rodadas seguidas)
-- 2 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 2000
 

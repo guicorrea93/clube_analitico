@@ -258,8 +258,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paulistano — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paulistano-SE)
 - Socialista — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Socialista)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
-- 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
-- 5 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Sergipe 6-1 Vasco-SE
 
 ### 1946
 
@@ -277,7 +275,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Rio Branco — clube que o ogol não tem; entra só pela RSSSF
 - Socialista — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Socialista)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
-- 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Rio Branco-SE None-None Ipiranga (Maruim)
 
 ### 1947
 
@@ -318,7 +315,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Socialista — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Socialista)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
 - 2 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
-- 3 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Rio Branco-SE 1-1 Ipiranga (Maruim)
 
 ### 1949
 
@@ -346,8 +342,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-SE)
 - Socialista — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Socialista)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
-- 4 datas corrigidas (datas_corrigidas.csv; ex.: Palestra-SE x Passagem 1949-05-07 -> 1950-05-07, página da RSSSF ("[May 07, 14 and 21, 1950]" e "Leg 4 [May 28]") e Futebol Nacional: as finais de 1949 foram em 1950)
-- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Ipiranga (Maruim) 2-5 Passagem
+- 2 linha(s) do datas_corrigidas.csv já com a data certa pela página (o leitor lê a data): podem sair do arquivo
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: Palestra-SE x Passagem 1949-05-07 -> 1950-05-07, página da RSSSF ("[May 07, 14 and 21, 1950]" e "Leg 4 [May 28]") e Futebol Nacional: as finais de 1949 foram em 1950)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Palestra-SE
 
 ### 1950
@@ -368,7 +364,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-SE)
 - Socialista — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Socialista)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
-- 3 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Riachuelo-SE 2-1 Passagem
 
 ### 1951
 
@@ -388,7 +383,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-SE)
 - Socialista — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Socialista)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
-- 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Passagem 5-1 Ipiranga (Maruim)
 - vice pela Wikipédia: Passagem (Wikipédia e Futebol Nacional (Passagem, campeão do interior); o 2º da tabela é o Olímpico)
 
 ### 1952
@@ -406,7 +400,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paulistano — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paulistano-SE)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
 - 2 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
-- 3 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Riachuelo-SE None-None Passagem
 
 ### 1953
 
@@ -450,8 +443,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paulistano — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paulistano-SE)
 - Propriá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Propriá)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
-- 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
-- 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Sergipe 0-1 Vasco-SE
 
 ### 1954
 
@@ -471,8 +462,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Passagem — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Passagem)
 - Paulistano — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paulistano-SE)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
-- 2 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
-- 6 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Paulistano-SE 1-1 Confiança
 - vice pela Wikipédia: Passagem (Wikipédia e Futebol Nacional (Passagem, campeão do interior; a página junta a final estadual à do interior); o 2º da tabela é o Olímpico)
 
 ### 1955
@@ -518,7 +507,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-SE)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
 - 2 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
-- 6 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Paulistano-SE 2-1 Sergipe
 
 ### 1957
 
@@ -542,7 +530,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-SE)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
 - 2 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
-- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Propriá 0-2 Santa Cruz (Estância)
 - campeão pela lista oficial, Santa Cruz (Estância); o 1º pela soma dos jogos da última fase é Cotinguiba (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1958
@@ -571,8 +558,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Palestra — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Palestra-SE)
 - Paulistano — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paulistano-SE)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
-- 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
-- 3 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Paulistano-SE 2-1 Confiança
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Santa Cruz (Estância)
 
 ### 1959
@@ -619,7 +604,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paulistano — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paulistano-SE)
 - Propriá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Propriá)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
-- 4 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1961
 
@@ -631,7 +615,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paulistano — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paulistano-SE)
 - Propriá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Propriá)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
-- 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1962
 
@@ -900,7 +883,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vasco
 - Cotinguiba — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cotinguiba)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
-- 9 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Sergipe 2-0 Confiança
 
 ### 1983
 
@@ -1041,7 +1023,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): União
 - Gararu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gararu)
 - União — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União-SE)
-- 3 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Sergipe 0-0 Confiança
 - 2º Turno - Final: Sergipe +4 ponto(s) (tabela da página: 14 pontos com 5 V e 0 E; punição ou bônus)
 - 2º Turno - Final: Confiança +2 ponto(s) (tabela da página: 8 pontos com 2 V e 2 E; punição ou bônus)
 
@@ -1677,7 +1658,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Primeira fase / -: Confiança tabela [6, 5, 0, 1, 10, 5] jogos [7, 5, 0, 2, 10, 6] — a tabela conta 6 jogos e as fontes trazem 7
 - tabela publicada x jogos — Primeira fase / -: Itabaiana tabela [6, 3, 0, 3, 9, 8] jogos [7, 4, 0, 3, 10, 8] — a tabela conta 6 jogos e as fontes trazem 7
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 5 jogos (ex.: Atlético Gloriense x América-SE, ogol 2024-03-02); fica a do ogol
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Confiança
 
 ### 2025

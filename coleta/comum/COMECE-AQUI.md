@@ -10,7 +10,8 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
 Última atualização: 24/12/2026 (revisão de 23/12, item 2: rebaixados pelo texto da página; item 3: punições e bônus
-pelas tabelas publicadas; seção 6, "Rebaixados pelo texto da página" e "Punições e bônus pelas tabelas publicadas"). Antes: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; páginas do Internet Archive conferidas com o site; revisão de 23/12, itens 1 e 4 (linhas não lidas, pênaltis e
+pelas tabelas publicadas; item 5: datas; seção 6, "Rebaixados pelo texto da página", "Punições e bônus pelas tabelas
+publicadas" e "Datas"). Antes: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; páginas do Internet Archive conferidas com o site; revisão de 23/12, itens 1 e 4 (linhas não lidas, pênaltis e
 prorrogação; seção 6, "Linhas que o leitor não lê"); seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
@@ -1097,6 +1098,24 @@ nunca chegaram aos estaduais).
 
 O DF 1974 (BRDF1-002) não é punição: os jogos do Unidos de Sobradinho tiveram os pontos revertidos. Ele vai jogo a jogo,
 pela D-15, com os altos do DF.
+
+**Datas (revisão de 23/12, item 5)**
+
+O leitor comum (`rsssf.ler`) mudou em quatro pontos:
+- **A rodada sem data não herda a de cima.** "Round N" (e "Rodada N") limpa a data. Nenhuma página põe a data antes da
+  linha da rodada (conferido nas páginas de todas as coletas do Brasil). O jogo fica sem data, e o ogol ou o Futebol
+  Nacional completam quando têm.
+- **A data na linha do título dos jogos** vale para os jogos de baixo (`rsssf.TITULO_COM_DATA`): "First Leg [Jul 13]",
+  "Leg 1 [Jan 24, 1954]", "Jogo 2 [..]", "Replay [..]", "Desempate [..]".
+- **O ano no fim de várias datas vale para todas:** "[Mar 04 and 11, 1951]", "[Apr 12, 19 and 26, 1953]".
+- **O dia colado ao mês é lido:** "[Apr13]" (se2006; antes a rodada herdava a data de 09/04).
+
+O `datas_corrigidas.aplicar` aceita as duas consequências:
+- a linha que a página agora já resolve (o jogo está com a `data_certa`) vai para o log, como "pode sair do arquivo";
+- a linha cujo jogo perdeu a data herdada vale para o único jogo do confronto, com o mesmo placar, que ficou sem data.
+
+Efeito colateral bom: jogos que entravam duas vezes (a versão da página sem data e a do ogol com data) agora se juntam
+(BA 1997, semifinal Bahia x São Francisco; RN 2006, Alecrim x São Gonçalo).
 
 ## 7. Decisões do Guilherme já tomadas
 

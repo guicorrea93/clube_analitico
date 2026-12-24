@@ -392,7 +392,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1941-0024,1941,2º Turno,,,1941-09-14,,Treze,Palmeiras-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Treze; Palmeiras gave away the points of the match
 1941-0025,1941,2º Turno,,,1941-09-21,,Palmeiras-PB,Felipeia,4,1,,,,,,,RSSSF Brasil,,,
 1941-0026,1941,2º Turno,,,1941-09-21,,Treze,Auto Esporte,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Treze; Auto Esporte gave away the points of the match
-1941-0027,1941,Final,,,1941-11-25,,Felipeia,Treze,2,5,,,,,,,RSSSF Brasil,,,
+1941-0027,1941,Final,,,1941-11-23,,Felipeia,Treze,2,5,,,,,,,RSSSF Brasil,,,
 1941-0028,1941,Final,,,1941-11-30,,Treze,Felipeia,0,2,,,,,,,RSSSF Brasil,,,
 1941-0029,1941,Final,,,1941-12-14,,Treze,Felipeia,4,1,,,,,,,RSSSF Brasil,,,
 1942-0001,1942,1º Turno,,,1942-03-29,,Cabo Branco,Treze,0,3,,,,,,,RSSSF Brasil,,,
@@ -411,8 +411,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1942-0014,1942,2º Turno,,,1942-08-09,,Palmeiras-PB,Astréa,1,6,,,,,,,RSSSF Brasil,,,
 1942-0015,1942,2º Turno,,,1942-08-16,,Dolaport,Treze,1,0,,,,,,,RSSSF Brasil,,,
 1942-0016,1942,2º Turno,,,1942-08-23,,Astréa,Dolaport,3,2,,,,,,,RSSSF Brasil,,,
-1942-0017,1942,Final,,,,,Astréa,Treze,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Astréa
-1942-0018,1942,Final,,,,,Astréa,Treze,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Astréa
+1942-0017,1942,Final,,,1942-09-06,,Astréa,Treze,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Astréa
+1942-0018,1942,Final,,,1942-09-07,,Astréa,Treze,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Astréa
 1943-0001,1943,1º Turno,,1,1943-06-06,,19 de Março,Astréa,2,7,,,,,,,RSSSF Brasil,,,
 1943-0002,1943,1º Turno,,1,1943-06-13,,Palmeiras-PB,Felipeia,2,5,,,,,,,RSSSF Brasil,,,
 1943-0003,1943,1º Turno,,2,1943-06-20,,Felipeia,19 de Março,2,2,,,,,,,RSSSF Brasil,,,
@@ -541,9 +541,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1948-0020,1948,2º Turno,,3,1949-01-02,,Central-PB,Auto Esporte,1,6,,,,,,,RSSSF Brasil,,,
 1948-0021,1948,2º Turno,,4,1949-01-09,,Botafogo-PB,Central-PB,5,2,,,,,,,RSSSF Brasil,,,
 1948-0022,1948,2º Turno,,5,1949-01-16,,Ipiranga-PB,Auto Esporte,2,1,,,,,,,RSSSF Brasil,,,
-1948-0023,1948,Final,,,1948-01-23,,Auto Esporte,Botafogo-PB,1,0,,,,,,,RSSSF Brasil,,,
-1948-0024,1948,Final,,,1948-01-30,,Botafogo-PB,Auto Esporte,4,2,,,,,,,RSSSF Brasil,,,
-1948-0025,1948,Final,,,1948-02-06,,Botafogo-PB,Auto Esporte,1,0,,,,,,,RSSSF Brasil,,,
+1948-0023,1948,Final,,,1949-01-23,,Auto Esporte,Botafogo-PB,1,0,,,,,,,RSSSF Brasil,,,
+1948-0024,1948,Final,,,1949-01-30,,Botafogo-PB,Auto Esporte,4,2,,,,,,,RSSSF Brasil,,,
+1948-0025,1948,Final,,,1949-02-06,,Botafogo-PB,Auto Esporte,1,0,,,,,,,RSSSF Brasil,,,
 1949-0001,1949,1º Turno,,,1949-05-08,,19 de Março,Central-PB,3,4,,,,,,,RSSSF Brasil,,,
 1949-0002,1949,1º Turno,,,1949-05-15,,Auto Esporte,Ipiranga-PB,6,0,,,,,,,RSSSF Brasil,,,
 1949-0003,1949,1º Turno,,,1949-05-22,,AFA,Botafogo-PB,3,3,,,,,,,RSSSF Brasil,,,
@@ -680,11 +680,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1956-0023,1956,2º Turno,,,1956-09-15,,Santos-PB,Vasco da Gama-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Santos-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
 1956-0024,1956,2º Turno,,,1956-09-16,,Auto Esporte,Botafogo-PB,1,3,,,,,,,RSSSF Brasil,,,
 1956-0025,1956,2º Turno,,,1957-01-06,,Vasco da Gama-PB,Auto Esporte,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Auto Esporte; Vasco once again did not show
-1956-0026,1956,Desempate do 2º turno,,,,,Auto Esporte,Santos-PB,0,0,,,,,,,RSSSF Brasil,,,
-1956-0027,1956,Desempate do 2º turno,,,,,Santos-PB,Auto Esporte,,,,,awd,,,,RSSSF Brasil,,"[1] Santos gave away the points of the replay match to Auto Esporte, who qualified for the tiebreak final. [1] O Santos entregou os pontos ao Auto Esporte, que classificou-se para decidir o returno contra o Botafogo. Match 2 [Mar 24]",W.O.: vitória do Auto Esporte
-1956-0028,1956,Desempate do 2º turno,,,,,Auto Esporte,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Auto Esporte
-1956-0029,1956,Final,,,,,Botafogo-PB,Auto Esporte,1,2,,,,,,,RSSSF Brasil,,,
-1956-0030,1956,Final,,,,,Auto Esporte,Botafogo-PB,2,1,,,,,,,RSSSF Brasil,,,
+1956-0026,1956,Desempate do 2º turno,,,1957-03-10,,Auto Esporte,Santos-PB,0,0,,,,,,,RSSSF Brasil,,,
+1956-0027,1956,Desempate do 2º turno,,,1957-03-10,,Santos-PB,Auto Esporte,,,,,awd,,,,RSSSF Brasil,,"[1] Santos gave away the points of the replay match to Auto Esporte, who qualified for the tiebreak final. [1] O Santos entregou os pontos ao Auto Esporte, que classificou-se para decidir o returno contra o Botafogo. Match 2 [Mar 24]",W.O.: vitória do Auto Esporte
+1956-0028,1956,Desempate do 2º turno,,,1957-03-10,,Auto Esporte,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Auto Esporte
+1956-0029,1956,Final,,,1957-03-02,,Botafogo-PB,Auto Esporte,1,2,,,,,,,RSSSF Brasil,,,
+1956-0030,1956,Final,,,1957-03-09,,Auto Esporte,Botafogo-PB,2,1,,,,,,,RSSSF Brasil,,,
 1957-0001,1957,Fase única,,1,1957-08-10,,Botafogo-PB,Oitizeiro,8,0,,,,,,,RSSSF Brasil,,,
 1957-0002,1957,Fase única,,1,1957-08-18,,Auto Esporte,Santos-PB,3,0,,,,,,,RSSSF Brasil,,,
 1957-0003,1957,Fase única,,2,1957-08-25,,Oitizeiro,Estrela do Mar-PB,1,4,,,,,,,RSSSF Brasil,,,
@@ -985,9 +985,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1963-0040,1963,2º Turno,,,1963-12-11,,Santos-PB,Campinense,0,2,,,,,,,RSSSF Brasil,,,
 1963-0041,1963,2º Turno,,,1963-12-11,,Treze,Botafogo-PB,2,1,,,,,,,RSSSF Brasil,,,
 1963-0042,1963,2º Turno,,,1963-12-15,,Red Cross,Campinense,1,5,,,,,,,RSSSF Brasil,,,
-1963-0043,1963,Final,,,1964-01-30,,Treze,Campinense,1,1,,,,,,,RSSSF Brasil,,,
-1963-0044,1963,Final,,,1964-02-02,,Campinense,Treze,2,0,,,,,,,RSSSF Brasil,,,
-1963-0045,1963,Final,,,1964-02-06,,Campinense,Treze,2,2,,,,,,,RSSSF Brasil,,,
+1963-0043,1963,Final,,,1963-01-30,,Treze,Campinense,1,1,,,,,,,RSSSF Brasil,,,
+1963-0044,1963,Final,,,1963-02-02,,Campinense,Treze,2,0,,,,,,,RSSSF Brasil,,,
+1963-0045,1963,Final,,,1963-02-06,,Campinense,Treze,2,2,,,,,,,RSSSF Brasil,,,
 1964-0001,1964,Fase única,,,1964-07-05,,Campinense,União-PB,3,0,,,,,,,RSSSF Brasil,,,
 1964-0002,1964,Fase única,,,1964-07-05,,Botafogo-PB,5 de Agosto,1,0,,,,,,,RSSSF Brasil,,,
 1964-0003,1964,Fase única,,,1964-07-08,,Santos-PB,Auto Esporte,1,3,,,,,,,RSSSF Brasil,,,
@@ -1064,7 +1064,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1964-0074,1964,2º Turno,,,1965-01-31,,Santos-PB,Guarabira EC,3,3,,,,,,,RSSSF Brasil,,,
 1964-0075,1964,Final,,,1965-02-03,,Campinense,Treze,1,2,,,,,,,RSSSF Brasil,,,
 1964-0076,1964,Final,,,1965-02-06,,Treze,Campinense,1,2,,,,,,,RSSSF Brasil,,,
-1964-0077,1964,Final,,,1965-05-08,,Campinense,Treze,2,1,,,,,,,RSSSF Brasil,,,
+1964-0077,1964,Final,,,1965-02-08,,Campinense,Treze,2,1,,,,,,,RSSSF Brasil,,,
 1965-0001,1965,1º Turno,,,1965-05-30,,Guarabira EC,5 de Agosto,4,2,,,,,,,RSSSF Brasil,,,
 1965-0002,1965,1º Turno,,,1965-05-30,,União-PB,Nacional-PB,3,1,,,,,,,RSSSF Brasil,,,
 1965-0003,1965,1º Turno,,,1965-06-02,,Santos-PB,Botafogo-PB,0,4,,,,,,,RSSSF Brasil,,,
@@ -1385,7 +1385,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1968-0088,1968,3º Turno,,10,1968-07-21,,Campinense,Nacional-PB,3,2,,,,,,,RSSSF Brasil,,,
 1968-0089,1968,3º Turno,,10,1968-07-28,,Treze,Botafogo-PB,1,0,,,,,,,RSSSF Brasil,,,
 1968-0090,1968,Final,,,1968-08-01,,Botafogo-PB,Treze,3,1,,,,,,,RSSSF Brasil,,,
-1968-0091,1968,Final,,,1968-08-05,,Treze,Botafogo-PB,1,1,,,,,,,RSSSF Brasil,,,
+1968-0091,1968,Final,,,1968-08-04,,Treze,Botafogo-PB,1,1,,,,,,,RSSSF Brasil,,,
 1969-0001,1969,Fase classificatória,Grupo A,1,1969-03-09,,Botafogo-PB,Auto Esporte,2,2,,,,,,,RSSSF Brasil,,,
 1969-0002,1969,Fase classificatória,Grupo A,1,1969-03-12,,União-PB,Santos-PB,0,1,,,,,,,RSSSF Brasil,,,
 1969-0003,1969,Fase classificatória,Grupo A,2,1969-03-16,,União-PB,Botafogo-PB,1,2,,,,,,,RSSSF Brasil,,,
@@ -2922,9 +2922,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1983-0218,1983,2º Turno - Fase final,,10,1983-11-27,,Botafogo-PB,Nacional-PB,2,0,,,,,,,RSSSF Brasil,,,
 1983-0219,1983,2º Turno - Fase final,,10,1983-11-30,,Nacional-PB,Guarabira EC,1,0,,,,,,,RSSSF Brasil,,,
 1983-0220,1983,2º Turno - Final,,,1983-12-04,,Treze,Campinense,0,0,,,,,,,RSSSF Brasil,,,
-1983-0221,1983,2º Turno - Final,,,,,Treze,Campinense,0,0,,,,,,,RSSSF Brasil,,,
-1983-0222,1983,2º Turno - Final,,,,,Treze,Campinense,2,0,,,,,,,RSSSF Brasil,,,
-1983-0223,1983,2º Turno - Final,,,,,Campinense,Treze,1,2,,,,,,,RSSSF Brasil,,,
+1983-0221,1983,2º Turno - Final,,,1983-12-08,,Treze,Campinense,0,0,,,,,,,RSSSF Brasil,,,
+1983-0222,1983,2º Turno - Final,,,1983-12-11,,Treze,Campinense,2,0,,,,,,,RSSSF Brasil,,,
+1983-0223,1983,2º Turno - Final,,,1983-12-18,,Campinense,Treze,1,2,,,,,,,RSSSF Brasil,,,
 1984-0001,1984,1º Turno,,,1984-04-29,,Botafogo-PB,Santa Cruz-PB,1,0,,,,,,,RSSSF Brasil,,,
 1984-0002,1984,1º Turno,,,1984-04-29,,Guarabira EC,Nacional-PB,0,0,,,,,,,RSSSF Brasil,,,
 1984-0003,1984,1º Turno,,,1984-04-29,,Auto Esporte,Nacional de Cabedelo,0,0,,,,,,,RSSSF Brasil,,,

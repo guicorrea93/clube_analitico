@@ -1686,7 +1686,6 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 2001
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 5 jogos (ex.: Náutico x AGA, ogol 2001-03-05); fica a do ogol
 - jogo só no ogol, incluído em Second Stage: Náutico 0-1 Santa Cruz (2001-07-05)
 - só na RSSSF (não achado no ogol): Vitória das Tabocas 0-0 Ferroviário Serra Talhada (2001-05-27)
 - só na RSSSF (não achado no ogol): Centro Limoeirense 1-4 Santo Amaro-PE (2001-05-27)
@@ -1781,7 +1780,6 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 2007
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Ypiranga-PE x Belo Jardim, ogol 2007-04-01); fica a do ogol
 - jogo só no ogol, incluído em SECOND STAGE - Taça Confederação Do Equador:: Vera Cruz-PE 0-0 Ypiranga-PE (2007-03-25)
 - jogo só no ogol, incluído em SECOND STAGE - Taça Confederação Do Equador:: Náutico 2-1 Santa Cruz (2007-03-25)
 - jogo só no ogol, incluído em SECOND STAGE - Taça Confederação Do Equador:: Serrano-PE 2-1 Cabense (2007-04-01)

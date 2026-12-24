@@ -774,14 +774,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2024
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 6 jogos (ex.: Rio Branco-ES x Desportiva-ES, ogol 2024-01-24); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 3 jogos (ex.: Vitória-ES x Rio Branco de Venda Nova, ogol 2024-03-23); fica a do ogol
 - jogo só no ogol, incluído em Final: Rio Branco de Venda Nova 1-2 Rio Branco-ES (2024-04-07)
 - jogo só no ogol, incluído em Final: Rio Branco-ES 0-1 Rio Branco de Venda Nova (2024-04-13)
-- 1 datas corrigidas (datas_corrigidas.csv; ex.: Vitória-ES x Serra 2024-01-20 -> 2024-01-23, ogol (23/01/2024, 2ª rodada); a página dá 20/01, o dia do Vitória 2-0 Estrela do Norte da 1ª rodada)
+- 1 linha(s) do datas_corrigidas.csv já com a data certa pela página (o leitor lê a data): podem sair do arquivo
+- 0 datas corrigidas (datas_corrigidas.csv; ex.: Vitória-ES x Serra 2024-01-20 -> 2024-01-23, ogol (23/01/2024, 2ª rodada); a página dá 20/01, o dia do Vitória 2-0 Estrela do Norte da 1ª rodada)
 
 ### 2025
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 10 jogos (ex.: Capixaba x Nova Venécia FC, ogol 2025-01-24); fica a do ogol
 - jogo só no ogol, incluído em FIRST STAGE:: Rio Branco de Venda Nova 1-1 Vitória-ES (2025-01-29)
 - jogo só no ogol, incluído em FIRST STAGE:: Rio Branco de Venda Nova 1-0 Capixaba (2025-02-05)
 - jogo só no ogol, incluído em Quartas de Final (jogos de volta): Rio Branco-ES 2-1 Capixaba (2025-03-07)

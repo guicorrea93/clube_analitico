@@ -285,7 +285,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Felipeia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Felipeia)
 - Palmeiras — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Palmeiras-PB)
 - União — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União-PB)
-- 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1939
 
@@ -331,7 +330,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Palmeiras
 - Felipeia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Felipeia)
 - Palmeiras — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Palmeiras-PB)
-- 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1942
 
@@ -349,7 +347,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Cabo Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cabo Branco)
 - Dolaport — clube que o ogol não tem; entra só pela RSSSF
 - Palmeiras — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Palmeiras-PB)
-- 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Astréa None-None Treze
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Astréa
 
 ### 1943
@@ -389,7 +386,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Felipeia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Felipeia)
 - Palmeiras — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Palmeiras-PB)
 - União — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União-PB)
-- 2 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1946
 
@@ -417,7 +413,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ipiranga — clube que o ogol não tem; entra só pela RSSSF
 - Palmeiras — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Palmeiras-PB)
 - União — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União-PB)
-- 1 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1948
 
@@ -433,7 +428,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Central — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Central-PB)
 - Equador — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Equador-PB)
 - Ipiranga — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ipiranga-PB)
-- 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1949
 
@@ -476,7 +470,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paulistano — clube que o ogol não tem; entra só pela RSSSF
 - Red Cross — clube que o ogol não tem; entra só pela RSSSF
 - Rio Tinto — clube que o ogol não tem; entra só pela RSSSF
-- 2 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - vencedor da final pelos jogos (Botafogo-PB) diferente do campeão oficial (Red Cross); fica o oficial
 
 ### 1953
@@ -510,7 +503,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Oitizeiro — clube que o ogol não tem; entra só pela RSSSF
 - Santos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos-PB)
 - União — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União-PB)
-- 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1956
 
@@ -532,7 +524,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Arsenal — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Arsenal-PB)
 - Oitizeiro — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Oitizeiro)
 - Santos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos-PB)
-- 5 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Auto Esporte 0-0 Santos-PB
 
 ### 1957
 
@@ -578,7 +569,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Red Cross — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Red Cross)
 - Santos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos-PB)
 - Íbis — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Íbis-PB)
-- 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - vencedor da final pelos jogos (Auto Esporte) diferente do campeão oficial (Estrela do Mar-PB); fica o oficial
 
 ### 1960
@@ -617,7 +607,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Red Cross — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Red Cross)
 - Santos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos-PB)
 - União — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União-PB)
-- 2 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1963
 
@@ -629,7 +618,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Red Cross — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Red Cross)
 - Santos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos-PB)
 - União — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União-PB)
-- 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1964
 
@@ -643,7 +631,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Red Cross — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Red Cross)
 - Santos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos-PB)
 - União — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União-PB)
-- 6 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1965
 
@@ -670,7 +657,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 5 de Agosto — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (5 de Agosto)
 - Santos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos-PB)
 - União — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União-PB)
-- 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1966
 
@@ -702,7 +688,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): União
 - Santos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos-PB)
 - União — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União-PB)
-- 4 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1969
 
@@ -710,7 +695,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): União
 - Santos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos-PB)
 - União — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União-PB)
-- 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1970
 
@@ -725,7 +709,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): União
 - Santos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos-PB)
 - União — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (União-PB)
-- 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 
 ### 1972
 
@@ -876,7 +859,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Nacional-PB tabela [52, 20, 16, 16, 68, 57] jogos [52, 20, 16, 16, 68, 56] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santos
 - Santos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos-PB)
-- 3 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Treze 0-0 Campinense
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
 
 ### 1984

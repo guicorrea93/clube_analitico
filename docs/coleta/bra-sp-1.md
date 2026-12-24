@@ -1822,7 +1822,6 @@ como na RSSSF.
 
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Inter Limeira
 - Inter Limeira — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Inter Limeira)
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 2 jogos (ex.: Palmeiras x Santos, ogol 2000-06-03); fica a do ogol
 - só na RSSSF (não achado no ogol): Matonense None-None Portuguesa (2000-01-26)
 
 ### 2001
@@ -2166,7 +2165,7 @@ como na RSSSF.
 - jogo só no ogol, incluído em FIRST STAGE:: Palmeiras 1-0 São Paulo (2025-03-11)
 - jogo só no ogol, incluído em FIRST STAGE:: Palmeiras 0-1 Corinthians (2025-03-16)
 - jogo só no ogol, incluído em FIRST STAGE:: Corinthians 0-0 Palmeiras (2025-03-28)
-- data da FPF (oficial) em 12 jogos (QS-008): São Paulo x Inter de Limeira 2025-02-11 -> 2025-02-10; Mirassol x EC Água Santa 2025-01-18 -> 2025-01-19; São Bernardo x Bragantino 2025-01-18 -> 2025-01-19; Corinthians x Velo Clube 2025-01-18 -> 2025-01-19; Ponte Preta x Santos 2025-01-18 -> 2025-01-19; Noroeste x Botafogo-SP 2025-01-24 -> 2025-01-23; Santos x Botafogo-SP 2025-02-06 -> 2025-02-05; Corinthians x Santos 2025-02-13 -> 2025-02-12; São Paulo x Velo Clube 2025-02-14 -> 2025-02-13; Portuguesa x São Bernardo 2025-02-21 -> 2025-02-20; Palmeiras x São Paulo 2025-03-11 -> 2025-03-10; Corinthians x Palmeiras 2025-03-28 -> 2025-03-27
+- data da FPF (oficial) em 8 jogos (QS-008): São Paulo x Inter de Limeira 2025-02-11 -> 2025-02-10; Noroeste x Botafogo-SP 2025-01-24 -> 2025-01-23; Santos x Botafogo-SP 2025-02-06 -> 2025-02-05; Corinthians x Santos 2025-02-13 -> 2025-02-12; São Paulo x Velo Clube 2025-02-14 -> 2025-02-13; Portuguesa x São Bernardo 2025-02-21 -> 2025-02-20; Palmeiras x São Paulo 2025-03-11 -> 2025-03-10; Corinthians x Palmeiras 2025-03-28 -> 2025-03-27
 
 ### 2026
 

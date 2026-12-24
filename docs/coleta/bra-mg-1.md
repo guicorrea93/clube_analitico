@@ -652,7 +652,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 
 - tabela publicada x jogos — OVERALL TABLE - FIRST AND SECOND STAGES / -: Cruzeiro tabela [16, 12, 2, 2, 44, 17] jogos [22, 13, 4, 5, 49, 23] — a tabela conta 16 jogos e as fontes trazem 22
 - tabela publicada x jogos — OVERALL TABLE - FIRST AND SECOND STAGES / -: Atlético-MG tabela [16, 12, 2, 2, 28, 14] jogos [22, 15, 4, 3, 34, 19] — a tabela conta 16 jogos e as fontes trazem 22
-- mando invertido no ogol — RSSSF Atlético-MG 2-0 Cruzeiro, ogol Cruzeiro 0-2 Atlético-MG (1955-05-01); fica a RSSSF
+- mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Atlético-MG x Cruzeiro na LEAGUE FINALS sempre na mesma ordem) — ogol Cruzeiro 0-2 Atlético-MG (1955-05-01)
 - só na RSSSF (não achado no ogol): Sete de Setembro-MG 1-3 Asas (1955-01-16)
 
 ### 1955
@@ -1036,9 +1036,9 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Guarani-MG 0-0 Uberlândia (1976-06-30)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Guarani-MG 5-1 URT (1976-07-02)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Uberlândia 4-2 URT (1976-07-04)
-- só na RSSSF (não achado no ogol): Cruzeiro None-None Guarani-MG (1976-07-25)
-- só na RSSSF (não achado no ogol): Atlético-MG None-None Caldense (1976-07-25)
-- só na RSSSF (não achado no ogol): América-MG None-None Uberlândia (1976-07-25)
+- só na RSSSF (não achado no ogol): Cruzeiro None-None Guarani-MG (None)
+- só na RSSSF (não achado no ogol): Atlético-MG None-None Caldense (None)
+- só na RSSSF (não achado no ogol): América-MG None-None Uberlândia (None)
 - 73 datas corrigidas (datas_corrigidas.csv; ex.: América-MG x Democrata-GV 1976-03-07 -> 1976-03-11, página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002))
 - 1º Turno: Sport-MG com 2 pontos na tabela (-2), mas a linha não fecha com os jogos lidos: sem ajuste
 
@@ -1358,7 +1358,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 
 ### 1998
 
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 5 jogos (ex.: Guarani-MG x América-MG, ogol 1998-04-08); fica a do ogol
+- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos (ex.: Guarani-MG x América-MG, ogol 1998-04-08); fica a do ogol
 
 ### 1999
 
@@ -1383,7 +1383,6 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 
 - tabela publicada x jogos — Primeira fase / -: Rio Branco-MG tabela [11, 4, 4, 3, 11, 14] jogos [11, 4, 4, 3, 12, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Rio Branco-MG tabela [11, 4, 4, 3, 11, 14] jogos [11, 4, 4, 3, 12, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos (ex.: Ipatinga x Caldense, ogol 2001-05-13); fica a do ogol
 
 ### 2002
 

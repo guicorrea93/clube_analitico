@@ -1784,7 +1784,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Ypiranga-RS 4-1 Pelotas (1995-03-12)
 - só na RSSSF (não achado no ogol): Veranópolis 0-1 Glória (1995-03-05)
 - só na RSSSF (não achado no ogol): Grêmio Santanense 1-0 Caxias (1995-03-12)
-- só na RSSSF (não achado no ogol): Grêmio 4-3 Ypiranga-RS (1995-03-12)
+- só na RSSSF (não achado no ogol): Grêmio 4-3 Ypiranga-RS (None)
 - só na RSSSF (não achado no ogol): Internacional 1-0 Santa Cruz-RS (1995-03-19)
 - só na RSSSF (não achado no ogol): Pelotas 0-2 Internacional (1995-03-15)
 - só na RSSSF (não achado no ogol): Veranópolis 1-1 Grêmio (1995-04-21)
@@ -2204,7 +2204,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar corrigido pelo ogol — Farroupilha x Novo Hamburgo (1997-02-08): RSSSF 0-0, ogol 2-0; fica o do ogol, que fecha com a tabela publicada
 - placar diferente no ogol — Santa Cruz-RS x Grêmio (1997-06-11): RSSSF 0-1, ogol 1-1; fica o da RSSSF
 - data com dia e mês trocados na RSSSF em 1 jogos (ex.: Brasil de Pelotas x Brasil de Farroupilha); fica a data do ogol
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 14 jogos (ex.: Caxias x Glória, ogol 1997-02-19); fica a do ogol
 - só na RSSSF (não achado no ogol): SE São Borja 3-2 São José-RS (None)
 - só na RSSSF (não achado no ogol): Palmeirense 1-0 Novo Hamburgo (None)
 - só na RSSSF (não achado no ogol): 14 de Julho 1-1 GA Guarany (None)

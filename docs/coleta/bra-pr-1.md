@@ -3027,7 +3027,6 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - Ponta Grossa — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ponta Grossa)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Athletico-PR x Paraná 1998-05-24 -> 1998-05-31, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
-- 3 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - Primeira fase: Athletico-PR +1 ponto(s) (tabela da página: 7 pontos com 2 V e 0 E; a página fala em pontos de bônus)
 - Segunda fase: Athletico-PR +1 ponto(s) (tabela da página: 8 pontos com 2 V e 1 E; a página fala em pontos de bônus)
 
