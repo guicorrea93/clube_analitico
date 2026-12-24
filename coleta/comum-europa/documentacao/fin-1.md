@@ -284,10 +284,6 @@ Registradas em `coleta/fin-1/importar.py`; cada uma também aparece no relatóri
 - **2010 · Tampere United:** banido de todas as competições nacionais em 2011 por causa da ligação com uma empresa de apostas ilegais (RSSSF, finhist.html: "TamU Tampere were banned from all domestic competitions")
 - **2010 · AC Oulu:** não recebeu a licença para 2011 e jogou a 2ª divisão (RSSSF, finhist.html: "AC Oulu did not get a licence to the Premier Division and played in Division One instead")
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive|show)|would not travel|refused|give up|, re.IGNORECASE)
-
 ## 8. O que não deu para coletar
 
 - **Datas de 1930 a 1990 e de 1993 a 1997:** a matriz não tem as datas e a RSSSF só tem as tabelas (fora os desempates e o mata-mata de 1984, 1985 e 1990, sem data); 1911, 1915 e a copa de 1945 também sem data.

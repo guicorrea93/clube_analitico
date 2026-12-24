@@ -140,10 +140,6 @@ Registradas em `coleta/srb-1/importar.py`; cada uma também aparece no relatóri
 - **2006/07 · Mladost Apatin:** desistiu no fim de julho de 2007, por problemas financeiros, e foi substituído pelo Napredak (RSSSF, serv08.html: "withdrew at the end of July for financial problems and were replaced by Napredak")
 - **2012/13 · Hajduk Kula:** dissolvido em 30/07/2013 por problemas financeiros (RSSSF, serv2013.html: "Hajduk Kula were dissolved because of financial problems")
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused', re.IGNORECASE)
-
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
 - **2007/08:** a tabela da Wikipédia marca o Banat e o Bežanija como rebaixados; o quadro do artigo dá Bežanija, Mladost Lučani e Smederevo, os que não estão em 2008/09 (o Banat está)

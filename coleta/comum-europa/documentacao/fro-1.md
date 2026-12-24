@@ -137,10 +137,6 @@ Registradas em `coleta/fro-1/importar.py`; cada uma também aparece no relatóri
 - **2016 · TB Tvøroyri:** fusão: o TB, o FC Suðuroy e o Royn formaram o TB/FC Suðuroy/Royn de 2017, que ficou com a vaga (Wikipédia, "TB/FC Suðuroy/Royn": "a merger between all three clubs from the island of Suðuroy"; o TB foi 7º)
 - **2018 · TB/FC Suðuroy/Royn:** fim da fusão: em 2019 jogou o TB (Wikipédia, "2019 Faroe Islands Premier League", e RSSSF, far2019.html); o TB/FC Suðuroy/Royn foi 7º, fora da zona de queda
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive|show)|would not travel|refused|give up|, re.IGNORECASE)
-
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
 - **1960:** um clube em dois jogos no mesmo dia nas datas da RSSSF (erro da fonte; sem outra fonte com as datas dessa temporada, ficam as dela): o KÍ em 22/05, KÍ 3-3 B36 e TB 2-1 KÍ, os dois na rodada 2 da far60.html

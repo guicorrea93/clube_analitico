@@ -159,10 +159,6 @@ Registradas em `coleta/geo-1/importar.py`; cada uma também aparece no relatóri
 - **1995/96 · Shevardeni-1906 Tbilisi:** fundiu-se com o Universiteti Tbilisi e jogou a temporada seguinte como TSU Tbilisi (Wikipédia, 1995/96: "Shevardeni were merged with Universiteti Tbilisi and from the following season played as TSU Tbilisi"), que a Wikipédia não liga ao mesmo artigo
 - **2002/03 · Merani Tbilisi:** o Merani-Olimpi mudou de nome para FC Tbilisi (RSSSF, geor04.html: "Merani-Olimpi Tbilisi changed name to FC Tbilisi"), que a Wikipédia liga a outro artigo (FC Tbilisi)
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|declared invalid|official (?:home|away) win|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|ar, re.IGNORECASE)
-
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
 - **2025:** Dinamo Tbilisi x Gagra: a matriz da Wikipédia põe no campo do outro clube o 1-1 da 15ª rodada (Gagra mandante) e o 2-4 da 33ª (Dinamo mandante); fica o mando do ogol, que é o da RSSSF (geor2025.html, com as datas e os autores dos gols), e as tabelas fecham

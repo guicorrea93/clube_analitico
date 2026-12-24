@@ -183,10 +183,6 @@ Registradas em `coleta/nir-1/importar.py`; cada uma também aparece no relatóri
 - **2007/08 · Portadown:** tinha a licença, mas ficou fora da nova IFA Premiership por entregar a candidatura 29 minutos depois do prazo (Wikipédia, 2007–08 Irish Premier League: "submitting their application for the IFA Premiership 29 minutes past the deadline")
 - **2007/08 · Donegal Celtic:** tinha a licença, mas ficou em 13º na lista de entrada da nova IFA Premiership de 12 clubes (pontos pelos resultados das três últimas temporadas e por critérios de fora de campo; Wikipédia, 2007–08 Irish Premier League: "obtained a licence, but were ranked thirteenth in the entry list, and thus missed out by one place")
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused', re.IGNORECASE)
-
 ### Jogos decididos fora de campo, com o placar oficial dado à mão (`DECIDIDOS`)
 
 - **2016/17 · Coleraine · Portadown · 2016-08-06:** [3, 0] dado ao Coleraine porque o Portadown estava suspenso de toda atividade por não pagar uma multa (Wikipédia, nota da matriz: "Match awarded 3–0 to Coleraine due to Portadown forfeiting the game"; RSSSF, nil2017.html: "awarded 3-0, Portadown suspended")

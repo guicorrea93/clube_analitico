@@ -155,10 +155,6 @@ Registradas em `coleta/mda-1/importar.py`; cada uma também aparece no relatóri
 - **2022/23 · Sfîntul Gheorghe:** o clube acabou depois da temporada (RSSSF, mold2024.html: "Sfîntul Gheorghe (Suruceni) has ceased to be")
 - **2022/23 · Dinamo-Auto Tiraspol:** ficou na Super Liga pelo grupo de acesso (3º, "[SL]"), mas não obteve a licença (RSSSF, mold2024.html: "Dinamo-Auto (Tiraspol) has failed to obtain the Super Liga license")
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused', re.IGNORECASE)
-
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
 - **1992:** Zimbru e Tiligul-Tiras terminaram empatados em pontos (35); o título ficou com o Zimbru porque o Tiligul se recusou a jogar o desempate (RSSSF, mold92.html: "Zimbru were awarded the championship after Tiligul refused to participate in a playoff"); a ordem é a oficial, não a de um critério calculado

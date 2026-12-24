@@ -111,10 +111,6 @@ Registradas em `coleta/mne-1/importar.py`; cada uma também aparece no relatóri
 
 - **2013/14 · Čelik Nikšić:** 3º colocado, desistiu antes de 2014/15 por problemas financeiros, e o Mornar, que tinha perdido a barragem, ficou com a vaga (RSSSF, monteg2014.html: "as Čelik (Nikšić) withdrew before the 2014/15 season for financial reasons, Mornar remained at the top level"; Wikipédia: "Mornar were saved from the relegation due to the withdrawal of Čelik"); desistência não é queda em campo (D-18)
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused', re.IGNORECASE)
-
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
 - **2006/07:** a tabela da RSSSF dá ao Zeta 78 pontos (1 a menos pelo W.O. da 4ª rodada: "Zeta 1 point deducted for not playing in round 4") e a da Wikipédia 79, sem a punição; a classificação fica com os 78 (PONTOS_OFICIAIS), e a conferência da RSSSF diverge só nesse ponto (ela compara com o ajuste da tabela da Wikipédia, zero) / dois jogos ficam sem os autores dos gols, que a RSSSF escreve com erro (Petrovac 3-2 Jedinstvo, "Vukotić 69. 89"; Zeta 2-1 Berane, com três grupos de autores)

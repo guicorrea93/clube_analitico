@@ -184,10 +184,6 @@ Registradas em `coleta/irl-1/importar.py`; cada uma também aparece no relatóri
 - **2009 · Derry City:** expulso da Premier Division por pagar os jogadores com contratos paralelos, decisão tomada depois do fim da temporada (Wikipédia: "Derry City were expelled from Premier Division after accusations of making extra payments to players using unofficial secondary contracts"); o clube recomeçou na First Division de 2010; o Bray Wanderers, que tinha perdido a barragem, ficou
 - **2010 · Sporting Fingal:** desistiu da liga por problemas financeiros pouco antes da temporada de 2011 e se dissolveu (Wikipédia, tabela de 2010: "Sporting Fingal withdrew from League of Ireland due to financial difficulties shortly before the 2011 League of Ireland Premier Division")
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused', re.IGNORECASE)
-
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
 - **1940/41:** Cork United e Waterford empataram em 30 pontos; o jogo extra pelo título (Mardyke, 11/05/1941) não houve: o Waterford recusou as condições, e o título foi dado ao Cork United (Wikipédia: "Waterford refused to compete due to a failure to agree terms for the playoff and Cork United were subsequently awarded the title")

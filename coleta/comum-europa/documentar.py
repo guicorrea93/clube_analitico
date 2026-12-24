@@ -1952,7 +1952,7 @@ def ficha(slug: str) -> tuple[str, dict]:
     achou = False
     for nome, rotulo in DICIONARIOS.items():
         v = getattr(imp, nome, None)
-        if not v:
+        if not v or isinstance(v, re.Pattern):   # (FORA_DE_CAMPO também é o nome de uma regex em vários importadores)
             continue
         achou = True
         out += [f"### {rotulo} (`{nome}`)", ""]

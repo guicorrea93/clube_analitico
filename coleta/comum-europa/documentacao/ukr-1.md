@@ -135,10 +135,6 @@ Registradas em `coleta/ukr-1/importar.py`; cada uma também aparece no relatóri
 - **2023/24 · Dnipro-1:** faliu e desistiu de todas as competições de 2024/25, depois de terminar em 4º (Wikipédia: "withdrew from all tournaments of the 2024–25 season due to financial hardship")
 - **2025/26 · Rukh Lviv:** desistiu da Premier League depois da temporada (Wikipédia: "Rukh Lviv (withdrew)"; a barragem de rebaixamento ficou com o Oleksandriya no lugar dele)
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused', re.IGNORECASE)
-
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
 - **1992/93:** o rebaixamento foi cancelado depois da temporada (Wikipédia: "Relegation was canceled after the season was over"); a marca "R" de Veres Rivne e Zorya Luhansk na tabela está riscada, e os dois jogaram 1993/94

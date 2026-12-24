@@ -119,10 +119,6 @@ Registradas em `coleta/svk-1/importar.py`; cada uma também aparece no relatóri
 
 - **2007/08 · Senec:** fundiu-se com o DAC Dunajská Streda, que ficou com a vaga dele na Superliga de 2008/09 (Wikipédia: "merged with FC Senec and took their place in Superliga")
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused', re.IGNORECASE)
-
 ## 8. O que não deu para coletar
 
 - **Datas de 1993/94 a 2001/02:** o ogol não tem os jogos; a Wikipédia só tem a matriz.

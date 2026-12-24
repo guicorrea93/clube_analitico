@@ -131,10 +131,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/bih-1/importar.py`; cada uma também aparece no relatório, na temporada.
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused', re.IGNORECASE)
-
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
 - **1994/95:** a liga de 1995/96 foi formada com 16 clubes; os 7 de 1994/95 que não estão nela (Bosna Visoko, Slaven Živinice, Rudar Zenica, Natron Maglaj, Budućnost Banovići, Vrbanjuša Sarajevo e Usora Žabljak) ficam como rebaixados pela regra (quem não está na seguinte); as fontes não falam em rebaixamento num torneio de grupos / os grupos regionais (e o grupo final, em Zenica) foram jogados numa cidade só; o mando dos quadros da Wikipédia e o da RSSSF diferem em 17 jogos: fica o da Wikipédia, que dá as datas

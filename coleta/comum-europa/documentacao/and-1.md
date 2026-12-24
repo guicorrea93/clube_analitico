@@ -152,10 +152,6 @@ Registradas em `coleta/and-1/importar.py`; cada uma também aparece no relatóri
 - **1999/00 · Constel·lació Esportiva:** a FAF o proibiu de jogar 2000/01 e, em 21/11/2000, o rebaixou e suspendeu por sete anos, por compra de votos e irregularidades financeiras (RSSSF, ando00.html: "the Andorran FA first forbade Constel-lació to participate in the 2000/01 competition and on November 21, 2000, relegated the club and suspended it for seven (7!) years"); o Sporting d'Escaldes, 7º e último, ficou na 1ª divisão por isso
 - **2025/26 · UE Santa Coloma:** 2º colocado, não caiu em campo: a tabela da Wikipédia o marca como rebaixado à Segona Divisió de 2026/27 ("Relegation to the 2026–27 Segona Divisió"), com a nota "UE Santa Coloma and Rànger's failed to obtain a UEFA license"; o calendário de 2026/27 do ogol não o tem (e tem o Sporting Club d'Escaldes, 2º da Segona Divisió, no lugar); nenhuma fonte dá o motivo inteiro (a licença?), a confirmar
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused', re.IGNORECASE)
-
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
 - **1996/97:** Principat 1-0 FC Santa Coloma (20ª rodada): resultado dado ao Principat, porque o Santa Coloma escalou um jogador irregular (RSSSF, ando97.html: "awarded 1-0, S Coloma used ineligible player"; nota da matriz da Wikipédia: "Match rated due to the use of an unauthorized player")

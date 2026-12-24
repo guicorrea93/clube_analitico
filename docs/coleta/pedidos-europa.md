@@ -4284,3 +4284,14 @@ Para o agente 1 (banco e painel) e o agente de revisão. Decisões do Guilherme 
 2. **gib-1:** o St Joseph's passa a se chamar "St Joseph's (Gibraltar)" na exibição, porque o "St. Joseph's" do hkg-1 só difere pelo ponto. A chave do cadastro não muda; o nome muda em todos os arquivos do pacote.
 
 Os dois passaram no teste de carga, e o importador dá o mesmo pacote em duas execuções. Commit: o destas correções.
+
+## Pendências da Europa, etapa 1 — 24/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão. O levantamento completo está em `docs/coleta/pendencias-europa.md`. Nesta etapa, sem decisão de conteúdo:
+
+1. **"1 ponto a menos":** a tradução das notas de punição fazia "1 pontos a menos"; corrigida no `notas_wiki.py`. Pacotes refeitos: alb-1, cyp-1, gre-1, isr-1, ita-1, mda-1, mne-1 e svn-1 (no gre-1 e no ita-1 também os nomes de jogadores do conserto de 16/12, que ainda não estavam nesses pacotes).
+2. **bul-1:** os clubes de Skopje passam a usar as chaves do yug-1 e do mkd-1: "Vardar Skopje" -> "Vardar" e "Makedonia Skopje" -> "Gragjanski Skopje" (os mesmos artigos da Wikipédia). Os jogos, os gols e os clubes são os mesmos; os ids dos jogos foram renumerados e a ordem de empatados do mata-mata de 1940/41 mudou.
+3. **clubes_yug.py:** o padrão do Trepča apontava para uma chave que não existe; corrigido, sem mudança nos pacotes.
+4. **Fichas (`coleta/comum-europa/documentacao/`):** a seção falsa "Rebaixamentos fora de campo" (uma regex com o nome de um dicionário) saiu de 27 fichas.
+
+Os pacotes refeitos passaram no teste de carga e pedem recarga se já estiverem no banco. Commit: o desta etapa.

@@ -236,10 +236,6 @@ Registradas em `coleta/isr-1/importar.py`; cada uma também aparece no relatóri
 
 - **1998/99 · Maccabi Ironi Ashdod:** fundiu-se com o Hapoel Ashdod no F.C. Ashdod, que ficou com a vaga dele em 1999/2000 (Wikipédia, 1999/2000)
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused', re.IGNORECASE)
-
 ## 8. O que não deu para coletar
 
 - **Datas de 1949/50 a 1984/85:** o ogol não tem os jogos; a Wikipédia e a RSSSF só têm a matriz e as tabelas.

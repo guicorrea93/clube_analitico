@@ -2,7 +2,9 @@
 
 Chave: o nome de exibição no painel, o nome do artigo da Wikipédia sem a sigla (FC, PFC, OFC, POFC, SK) e com a cidade
 ("Levski Sofia", "Botev Plovdiv"); os nomes que não dizem o clube ficam com o nome de sempre ("Litex Lovech", artigo FC
-Lovech; "Tundzha Yambol", artigo FC Yambol; "Makedonia Skopje", artigo Gragjanski Skopje). Os refundados mantêm o que os
+Lovech; "Tundzha Yambol", artigo FC Yambol). Os clubes de Skopje usam as chaves do clubes_yug.py, que são as mesmas do
+mkd-1 (24/12/2026): o "Makedonia Skopje" das tabelas é o "Gragjanski Skopje" (artigo Gragjanski Skopje) e o FK Vardar é o
+"Vardar". Os refundados mantêm o que os
 separa: "Etar Veliko Tarnovo" (até 2003), "Etar 1924 Veliko Tarnovo" (2012/13) e "SFC Etar Veliko Tarnovo" (desde
 2013); "Chernomorets Burgas" (o antigo) e "PSFC Chernomorets Burgas" (de 2005); "Naftex Burgas" (o Neftochimic dos
 anos 1990 e 2000), "Neftochimic 1986" e "Neftochimic Burgas"; "Pirin Blagoevgrad" e "Pirin 1922 Blagoevgrad"; "CSKA
@@ -57,7 +59,7 @@ CLUBES: dict[str, list] = {
     "Lokomotiv Mezdra": ["Mezdra", "BUL"], "Lokomotiv Pernik": ["Pernik", "BUL"], "Lokomotiv Plovdiv": ["Plovdiv", "BUL"],
     "Lokomotiv Ruse": ["Ruse", "BUL"], "Lokomotiv Sofia": ["Sofia", "BUL"], "Lokomotiv Stara Zagora": ["Stara Zagora", "BUL"],
     "Ludogorets Razgrad": ["Razgrad", "BUL"], "Lyubimets": ["Lyubimets", "BUL"], "Makedonia Bitola": ["Bitola", "MKD"],
-    "Makedonia Skopje": ["Skopje", "MKD"], "Marek Dupnitsa": ["Dupnitsa", "BUL"], "Maritsa Plovdiv": ["Plovdiv", "BUL"],
+    "Gragjanski Skopje": ["Skopje", "MKD"], "Marek Dupnitsa": ["Dupnitsa", "BUL"], "Maritsa Plovdiv": ["Plovdiv", "BUL"],
     "Metalurg Pernik": ["Pernik", "BUL"], "Minyor Pernik": ["Pernik", "BUL"], "Montana": ["Montana", "BUL"],
     "Naftex Burgas": ["Burgas", "BUL"], "Napredak Ruse": ["Ruse", "BUL"], "Neftochimic 1986": ["Burgas", "BUL"],
     "Neftochimic Burgas": ["Burgas", "BUL"], "Nesebar": ["Nesebar", "BUL"], "Olimpik Galata": ["Galata", "BUL"],
@@ -76,7 +78,7 @@ CLUBES: dict[str, list] = {
     "Ticha Varna": ["Varna", "BUL"], "Torpedo Pleven": ["Pleven", "BUL"], "Trayana Stara Zagora": ["Stara Zagora", "BUL"],
     "Tsar Krum Byala Slatina": ["Byala Slatina", "BUL"], "Tsarsko Selo Sofia": ["Sofia", "BUL"], "Tundzha Yambol": ["Yambol", "BUL"],
     "Urli Harmanli": ["Harmanli", "BUL"], "VSO Sofia": ["Sofia", "BUL"], "VVS Sofia": ["Sofia", "BUL"],
-    "Vardar Skopje": ["Skopje", "MKD"], "Velbazhd Kyustendil": ["Kyustendil", "BUL"], "Vereya": ["Stara Zagora", "BUL"],
+    "Vardar": ["Skopje", "MKD"], "Velbazhd Kyustendil": ["Kyustendil", "BUL"], "Vereya": ["Stara Zagora", "BUL"],
     "Vidima-Rakovski Sevlievo": ["Sevlievo", "BUL"], "Vihren Sandanski": ["Sandanski", "BUL"], "Viktoria 23 Vidin": ["Vidin", "BUL"],
     "Vitosha Bistritsa": ["Bistritsa", "BUL"], "Vladislav Varna": ["Varna", "BUL"], "Volov Shumen": ["Shumen", "BUL"],
     "Yantra Gabrovo": ["Gabrovo", "BUL"], "Zavod 12 Sofia": ["Sofia", "BUL"], "ZhSK Skopje": ["Skopje", "MKD"],
@@ -126,7 +128,7 @@ LINKS = {
     "FC Vihren Sandanski": "Vihren Sandanski", "FC Vitosha Bistritsa": "Vitosha Bistritsa",
     "FC Volov Shumen": "Volov Shumen", "FC Yantra": "Yantra Gabrovo",
     "FC Yantra Gabrovo": "Yantra Gabrovo", "FC Zavod 12 Sofia": "Zavod 12 Sofia",
-    "FK 13 Sofia": "FK 13 Sofia", "FK Vardar": "Vardar Skopje",
+    "FK 13 Sofia": "FK 13 Sofia", "FK Vardar": "Vardar",
     "Galata,_Lovech_Province": "Olimpik Galata", "Georgi Drazhev Yambol": "Tundzha Yambol",
     "Gotse Delchev Prilep": "Gotse Delchev Prilep", "Hadzhi Slavchev Pavlikeni": "Hadzhi Slavchev Pavlikeni",
     "Han Omurtag Shumen": "Han Omurtag Shumen", "Himik Dimitrovgrad": "Himik Dimitrovgrad",
@@ -137,7 +139,7 @@ LINKS = {
     "Levski Plovdiv": "Lokomotiv Plovdiv", "Levski Ruse": "Dunav Ruse",
     "Levski Svilengrad": "Levski Svilengrad", "Lokomotiv Pernik": "Lokomotiv Pernik",
     "Lokomotiv Ruse": "Lokomotiv Ruse", "Lyubimetz 2007": "Lyubimets",
-    "Makedonia Bitolya": "Makedonia Bitola", "Makedonia Skopie": "Makedonia Skopje",
+    "Makedonia Bitolya": "Makedonia Bitola", "Makedonia Skopie": "Gragjanski Skopje",
     "Maria Luisa Lom": "Dunav Lom", "Minyor Pernik": "Minyor Pernik",
     "Napredak Ruse": "Napredak Ruse", "OFC Akademik Svishtov": "Akademik Svishtov",
     "OFC Belasitsa Petrich": "Belasitsa Petrich", "OFC Nesebar": "Nesebar",

@@ -131,7 +131,7 @@ ALIAS: dict[str, str] = {
     "obilic vel beckerek": "Obilić Veliki Bečkerek", "obilic velbeckerek": "Obilić Veliki Bečkerek",
     "obilic veliki beckerek": "Obilić Veliki Bečkerek", "zsk veliki beckerek": "ŽSK Veliki Bečkerek",
     "psk pancevo": "PSK Pančevo", "sindjelic nis": "Sinđelić Niš", "jedinstvo smederevo": "Jedinstvo Smederevo",
-    "jedinstvo s": "Jedinstvo Smederevo", "pristina": "Prishtina", "trepca kos mitrovica": "Trepča",
+    "jedinstvo s": "Jedinstvo Smederevo", "pristina": "Prishtina", "trepca kos mitrovica": "Trepça",
     "dinamo zagreb": "Dinamo Zagreb", "dinamo zg": "Dinamo Zagreb", "hajduk split": "Hajduk Split", "rijeka": "Rijeka", "kvarner rijeka": "Rijeka",
     "osijek": "Osijek", "proleter osijek": "Osijek", "nk zagreb": "NK Zagreb", "zagreb": "NK Zagreb",
     "lokomotiva zagreb": "Lokomotiva Zagreb", "dinamo vinkovci": "Cibalia", "split": "RNK Split", "rnk split": "RNK Split",

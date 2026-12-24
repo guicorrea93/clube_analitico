@@ -1,0 +1,427 @@
+# Pendências da coleta Europa
+
+Levantamento de 24/12/2026, depois da fase 1 (a 1ª divisão das 55 federações e as competições à parte). Junta o que os
+agentes de coleta devolveram em aberto (lotes 1 a 4 do multiagente), os achados da revisão ainda abertos para a coleta
+Europa (`docs/revisao/achados.csv`) e as regras que ficaram sem padrão entre as ligas. A **fase 2 (copas) só começa com
+a ordem do Guilherme**.
+
+Ordem combinada com o Guilherme (24/12/2026):
+
+1. Erros que não dependem de decisão (seção 1) e este arquivo.
+2. Os achados abertos da revisão (seção 4).
+3. As decisões (seções 2 e 3), num documento só, com a recomendação em cada uma.
+4. As fontes que ficaram para depois (seção 5).
+5. Os recados ao agente 1 e o pedido da 1ª revisão das ligas que não a tiveram (seções 6 e 7).
+
+## 1. Erros consertados sem decisão (etapa 1, 24/12/2026)
+
+- **"1 pontos a menos":** a regra de tradução do `notas_wiki.py` não fazia o singular (`_menos`); refeitos os pacotes
+   que tinham o texto: alb-1, cyp-1, gre-1, isr-1, ita-1, mda-1, mne-1 e svn-1. No gre-1 e no ita-1 entraram também os
+   nomes de jogadores consertados pelo `nomes_jogadores.py` em 16/12 (commit 887d7250), que ainda não estavam nesses
+   pacotes.
+- **Mesmo clube com duas chaves:** o `clubes_bul.py` usava "Vardar Skopje" (artigo FK Vardar) e "Makedonia Skopje"
+   (artigo Gragjanski Skopje); agora usa as chaves do `clubes_yug.py` e do mkd-1, "Vardar" e "Gragjanski Skopje". O
+   bul-1 foi refeito: os mesmos jogos, gols e clubes, com os ids dos jogos renumerados e a ordem de empatados do
+   mata-mata de 1940/41 mudada (ela vai pelo nome).
+- **Padrão do Trepča:** o `clubes_yug.py` tinha "trepca kos mitrovica" -> "Trepča" (č), e a chave é "Trepça" (ç).
+   Corrigido; o yug-1, o kvx-1, o mkd-1 e o mne-1 refeitos, sem mudança nos pacotes.
+- **Fichas com uma seção falsa:** em 27 importadores, `FORA_DE_CAMPO` é uma regex, e o `documentar.py` a listava como o
+   dicionário "Rebaixamentos fora de campo". Agora ele pula as regex.
+- Já feitos antes, no lote 4 e em 24/12: o `paises.csv` do kvx-1 (BIH -> KVX), a observação do mkd-1 (magyarfutball), os
+   grupos mistos do lux-1 e o "St Joseph's (Gibraltar)" do gib-1.
+
+## 2. Regras sem padrão entre as ligas (decisão do Guilherme)
+
+- **PE-T1, hora dos jogos:** o rus-1 converte a hora do ogol (horário de Brasília) para a de Moscou, com a ESPN na
+   frente; as outras ligas guardam a hora do ogol como vem (o defeito conhecido THA1-012 / AUS1-013); o irl-1 usa a hora
+   da ESPN convertida para o fuso local quando falta a do ogol, e mistura os dois.
+- **PE-T2, mando de campo quando as fontes discordam:** mlt-1, a RSSSF decide sozinha; wal-1, só com o ogol e a RSSSF
+   juntos; alb-1, só nos pares com os dois jogos trocados; geo-1 (1990 a 1993/94, 433 jogos), fica a Wikipédia.
+- **PE-T3, nome de exibição:** o fin-1 usa o título do artigo sem a sigla ("Helsingin Jalkapalloklubi", "Turun
+   Palloseura"); a isl-1 usa os nomes curtos (HJK, TPS).
+- **PE-T4, desempates além do escopo aprovado:** entraram como fase "Desempate" pela regra dos jogos entre dois clubes
+   da 1ª divisão: alb-1 (1957, 1961, 1965/66, 1977/78, 2002/03, 2005/06 e o da Intertoto de 1999/00), blr-1 (2002 e
+   2004), mda-1 (2015/16), isl-1 (o "Finale" de 1916), nir-1 (o split de 2002/03), est-1 (o play-off do 5º lugar de
+   2020).
+- **PE-T5, D-18 em casos novos:** perda de licença (mda-1 Dinamo-Auto 2022/23; and-1 UE Santa Coloma 2025/26),
+   desistência na zona de queda (wal-1 Cardiff Grange Harlequins 2005/06), fusão (blr-1 Dnepr 2018, mkd-1 Vardar
+   2010/11).
+
+## 3. Decisões por liga (o que os agentes deixaram para o Guilherme)
+
+51 itens (os que já estão nas regras da seção 2 ficaram só lá); a etapa 3 os junta com a recomendação em cada um.
+
+- **PE-01 (alb-1):** Confirmar os desempates que entraram além dos aprovados. Pelo mesmo critério do de 1937 (dois
+   clubes da 1ª divisão), entraram também: os pelo título de 1957, 1961 e 1965/66; os pela queda de 1977/78, 2002/03 e
+   2005/06; e o da Intertoto de 1999/00.
+- **PE-02 (alb-1):** Confirmar o mando de 1930 a 1949. Em 55 pares (110 jogos), ficou o mando da matriz da RSSSF, porque
+   a Wikipédia, que a cita como fonte, troca de casa os dois jogos do par.
+- **PE-03 (alb-1):** Confirmar, pela D-18, os excluídos que não caíram: Bylis em 2013/14 e Kamza em 2018/19 (expulsos da
+   liga), Dinamo Vlora em 1952 (substituída pela Dinamo Durrës) e a Vlora em 1948 (excluída depois de 2 rodadas em
+   1949).
+- **PE-04 (and-1):** Decisão do Guilherme sobre o Veterans d'Andorra (1996/97 e 1997/98; o "FC Andorra" da RSSSF em
+   1997/98). As tabelas da Wikipédia o ligam ao artigo FC Andorra (o clube da liga espanhola), com o rótulo "Veterans
+   Andorra", mas o artigo não fala dele. Pela identidade 1 estrita, seria o FC Andorra; deixei com chave própria,
+   seguindo o pedido de não juntar sem fonte.
+- **PE-05 (and-1):** Decisão do Guilherme sobre o Spordany Juvenil. O pedido dava Spordany Juvenil = Sporting
+   d'Escaldes, pela nota da RSSSF ("formerly Spordany Juvenil"). Mas os dois jogaram juntos em 1995/96 e 1996/97, a
+   Wikipédia os liga a artigos diferentes, e o artigo do Sporting Club d'Escaldes diz que ele foi fundado como Sporting
+   Club d'Engordany e renomeado em 1998. Por isso o Sporting Engordany ficou no Sporting d'Escaldes e o Spordany Juvenil
+   ficou separado.
+- **PE-06 (and-1):** O escopo dizia que 1996/97 ficaria sem datas, mas a RSSSF dá a data de parte das rodadas: 83 jogos
+   de 1996/97 ficaram com a data da rodada. Confirmar se isso fica.
+- **PE-07 (arm-1):** Decisão do Guilherme: o Kilikia de 1992 (um clube que se fundiu ao Malatia em 1993) fica no mesmo
+   clube do Kilikia de 1999 a 2010, porque as temporadas ligam os dois ao mesmo artigo ("Kilikia FC", que diz "founded
+   in 1992... revived in 1997"). Se ele quiser separar, é uma entrada em LINK_TEMPORADA.
+- **PE-08 (arm-1):** Confirmar com o Guilherme: o Karabakh Stepanakert de 1999 ficou no Lernayin Artsakh (link da
+   Wikipédia de 1999). Ele e o Yerazank têm país ARM, com a observação na coluna observacao do clubes.csv. Essa coluna é
+   escrita pelo próprio importador (obs_clubes), porque o pacote.py comum não a grava; o carregador a lê.
+- **PE-09 (bih-1):** Decisão do Guilherme: em 1994/95 (torneio de grupos), os 7 clubes que não estão na liga de 1995/96
+   (Bosna Visoko, Slaven Živinice, Rudar Zenica, Natron Maglaj, Budućnost Banovići, Vrbanjuša Sarajevo e Usora Žabljak)
+   ficaram como rebaixados pela regra, sem fonte de queda. O Bosna Visoko foi 3º no grupo final. Manter, ou tratar como
+   não rebaixados (D-18)?
+- **PE-10 (bih-1):** Decisão do Guilherme: nos anos do play-off (1997/98 e 1999/00), a classificação traz o campeão e o
+   vice da final, depois os outros clubes do play-off (pela posição no grupo) e depois o resto da liga, com os números
+   da liga e do play-off somados. Os croatas só têm os jogos do play-off. Confirmar esse formato.
+- **PE-11 (blr-1):** Decisão do Guilherme ou da revisão: os 6 pontos a menos do Belshina em 2013 vêm da RSSSF e da
+   Wikipédia em russo; a Wikipédia em inglês não traz a punição. A classificação ficou com os 47 pontos da RSSSF, e o
+   Belshina segue em 7º.
+- **PE-12 (est-1):** Decisão: o Tartu Kalev (1992), o EsDAG (1992/93 e 1993/94) e o DAG (1994/95) estão juntos num clube
+   só ('Tartu DAG'), pelo artigo da Wikipédia em estoniano 'Tartu FC DAG'. Os três são links vermelhos na Wikipédia em
+   inglês; pela regra estrita dos links vermelhos, seriam três clubes. Confirmar.
+- **PE-13 (fin-1):** Identidade: juntei o clube poliesportivo e o futebol de HIFK, Ilves e TPS, porque o mesmo time
+   aparece ligado aos dois artigos na mesma temporada (a tabela num, a matriz noutro). Isso contraria o pedido literal
+   de 'Ilves e Ilves (football) separados'. Preciso do ok do Guilherme. IKissat, Ilves e Tampere United ficaram
+   separados.
+- **PE-14 (fin-1):** Era de copa: em 5 das 72 semifinais e finais (1909, 1911, 1913, 1918 e 1929), fiquei com a
+   Wikipédia em finlandês, que cita os jornais da época, e não com a RSSSF. Precisa do ok do Guilherme ou de uma 3ª
+   fonte.
+- **PE-15 (fro-1):** Nome de 2026, para o Guilherme decidir: usei Meistaradeildin, porque o artigo da liga na Wikipédia
+   diz "since 2026 Meistaradeildin menn"; a far2026.html da RSSSF ainda escreve Betrideildin.
+- **PE-16 (fro-1):** Chaves dos clubes, para o Guilherme confirmar: nos artigos de nome por extenso, usei a sigla com a
+   cidade, como os artigos das temporadas mostram o clube (HB Tórshavn, KÍ Klaksvík, TB Tvøroyri, VB Vágur, GÍ Gøta, ÍF
+   Fuglafjørður, SÍ Sørvágur, MB Miðvágur, EB Eiði, AB Argir). Nos outros, o título sem o FC ou o ÍF (Suðuroy, Skála,
+   Hoyvík). Nos links vermelhos de 1942 e 1943, a sigla com a cidade (SVB Sandvík, TGB Trongisvágur, BF Sandur, FB
+   Fámjin, ØB Øravík).
+- **PE-17 (fro-1):** 2018: o TB/FC Suðuroy/Royn ficou como não rebaixado (fim da fusão), porque em 2019 jogou o TB,
+   segundo a Wikipédia e a RSSSF. As fontes não dizem que a fusão foi desfeita; vale confirmar.
+- **PE-18 (geo-1):** 2016 não tem classificação oficial completa. Do 1º ao 6º, a ordem sai dos play-offs; daí para
+   baixo, da posição no grupo, depois pontos e saldo (ordem_playoffs). Vale confirmar com o Guilherme.
+- **PE-19 (geo-1):** Identidade, para o Guilherme confirmar: o "FC Merani Tbilisi (2015)" ficou com a chave "Merani
+   Tbilisi (2015)", porque o nome colide com o FC Merani Tbilisi dissolvido em 2009. O TSU Tbilisi (link vermelho) ficou
+   separado do Shevardeni-1906 Tbilisi, embora a RSSSF diga que é o mesmo clube renomeado em 1996/97, porque a Wikipédia
+   liga o Shevardeni a outro artigo.
+- **PE-20 (gib-1):** Decisão do Guilherme: o Europa do artigo único (College Cosmos e College Europa incluídos, como
+   aprovado) contradiz o artigo do College 1975, que diz que o College Cosmos era ele. Se o Guilherme preferir o College
+   1975, a mudança é só no clubes_gib.py.
+- **PE-21 (gib-1):** Decisão do Guilherme: o Pegasus FC de 2000/01 e 2001/02 ficou no Europa Pegasus porque o título
+   "Pegasus F.C. (Gibraltar)" redireciona para ele. É uma inferência por redirecionamento, sem link nas temporadas.
+- **PE-22 (gib-1):** Decisão do Guilherme: em 2025/26, o Magpies e o Manchester 62 ficaram com os números das tabelas
+   publicadas, pela regra PUBLICADOS_CONFIRMADOS do kvx-1. Os jogos mantêm o 2-2 do ogol e da matriz. A alternativa é
+   contar esse jogo como W.O. 0-3, mas nenhuma fonte dá o motivo.
+- **PE-23 (irl-1):** 1950/51 ficou sem jogos, porque a matriz da Wikipédia é cópia da de 1949/50. Decidir se vale
+   procurar outra fonte: o artigo cita o foot.dk, e a RSSSF não tem a página da temporada.
+- **PE-24 (irl-1):** Os jogos anulados do Dublin City (2006) e do Monaghan United (2012) estão nas rodadas da RSSSF
+   (ier06, ier2012). Decidir se entram como n/p, sem placar, com o resultado de campo na observação.
+- **PE-25 (irl-1):** Nomes de exibição com "(Dublin)" para Dolphin, Olympia e St Patrick's Athletic, porque o carregador
+   recusa um nome que já existe em outro país (NGA, SUR, NZL). Confirmar se é a forma desejada. A chave do Bohemians
+   segue o artigo: "Bohemian".
+- **PE-26 (isl-1):** O desempate de 1912 ficou com o 3-1 da RSSSF, como o Guilherme decidiu, com a nota do 3-2 da
+   Wikipédia. Falta uma 3ª fonte.
+- **PE-27 (kaz-1):** Três escolhas em que fiquei com a RSSSF contra a Wikipédia: a punição de 3 pontos do Akzhayik em
+   2012, a do Irtysh em 2013 (a Wikipédia a dá ao Ordabasy) e as linhas trocadas do Aktobe e do Shakhter em 2002. Vale o
+   Guilherme confirmar.
+- **PE-28 (kvx-1):** Identidade, a confirmar pelo Guilherme: (1) o "Kitka" da tabela de 1996/97 foi posto no KF Kika
+   (não há artigo "KF Kitka"; o nome de 1999/00 é Kika e o artigo dá ao Kika o vice de 1992/93); (2) o "Skenderaj" de
+   1996/97 ficou separado do KF Drenica, que é da mesma cidade; nenhuma fonte liga os dois.
+- **PE-29 (ltu-1):** Decisão do Guilherme: o 'Sakalas Šiauliai' de 2001 a 2003, e o de antes da guerra, ficou com o FK
+   Kareda, pela nota do topo do artigo FC Šiauliai, para onde o link redireciona. A RSSSF (lito01.html) diz que o de
+   2001 é o Klevas Šiauliai renomeado. As opções são manter, separar como 'Sakalas Šiauliai' ou seguir o
+   redirecionamento ao pé da letra (FC Šiauliai).
+- **PE-30 (ltu-1):** Decisão do Guilherme: as renomeações que a RSSSF dá como o mesmo clube ficaram separadas pela
+   identidade 1 (Mažeikiai/ROMAR, Žalgiris-2/Žalgiris-Volmeta/Geležinis Vilkas, Lokomotyvas/Ardena-Polonia). Nessas
+   trocas, os clubes não caem, e a regra D-18 está aplicada.
+- **PE-31 (lux-1):** Decisão do Guilherme: a 1909/10 entrou como aprovada, só com a tabela e o jogo final. Mas a RSSSF
+   (lux1910.html, já baixada em data/coleta/lux-1/rsssf/) tem as rodadas conhecidas com as datas. Dá para incluir os
+   jogos, se ele quiser.
+- **PE-32 (lux-1):** Decisão do Guilherme: em 1924/25, o Spora é o 1º da classificação como campeão pela federação, mas
+   com os números dos jogos (21 pontos, como o Stade). O livro da federação dá 20 pontos ao Stade e 18 ao Jeunesse.
+   Aplicar esses ajustes poria o Jeunesse à frente do Fola.
+- **PE-33 (lux-1):** Decisão do Guilherme: as datas de 1910/11 a 1915/16 vêm das rodadas das páginas da RSSSF (lux1911 a
+   lux1916), onde o par e o placar casam. O escopo falava em datas só desde 1996/97, e a pesquisa não tinha visto essas
+   páginas.
+- **PE-34 (lva-1):** Precisa de decisão ou de fonte: o Cēsu VB (final de 1924) e o Cēsu Sporta biedrība (1931) ficaram
+   separados; o Kvadrāts (1995) e o Sarkanais Kvadrāts (1991) também. Já o Riga US (1935-36) e o Universitātes Sports
+   (1937/38-1939/40) ficaram juntos, pelo US da RSSSF. Todos são links vermelhos.
+- **PE-35 (mda-1):** Decidir: 2002/03, o FC Hîncești (desistiu no inverno, resultados anulados) ficou fora do pacote
+   pela mesma regra aprovada para 2007/08 e 2014/15. O escopo não citava este caso.
+- **PE-36 (mkd-1):** 2024/25: o escopo aprovado falava em deixar fora os jogos anulados do Gostivari e do Voska Sport,
+   mas as fontes não anulam nada. Os jogos que faltavam valeram 3-0 W.O. para os adversários (a matriz, a RSSSF e a
+   tabela oficial com 33 jogos), e assim ficaram, marcados "awd". Falta o Guilherme confirmar.
+- **PE-37 (mkd-1):** 2009/10: o Makedonija G.P. e o Sloga Jugomagnat ficaram com 0 ponto, como na RSSSF ("forfeited all
+   their points gained in rounds 1-11"), atrás do Milano (9º). A tabela da Wikipédia dá 19 e 11 pontos e os põe à
+   frente. Falta confirmar.
+- **PE-38 (mlt-1):** O -5 do Qormi em 2020/21 e os -2 de 1999/2000 (Ħamrun, por incidentes no jogo com o Marsa) que o
+   escopo listava são da 2ª divisão (RSSSF, malt2021.html e malt00.html). Não foram aplicados: confirmar com o
+   Guilherme.
+- **PE-39 (mlt-1):** Chaves que valem decisão: "Hamrun Spartans" é o título do artigo, sem o Ħ. "Malta Police" ficou com
+   chave própria, porque o link vai para o artigo da polícia; o escopo citava só o KOMR e a Malta University.
+- **PE-40 (mne-1):** Decisão para o Guilherme: a chave do campeão de 2015/16 ficou "OFK Titograd", com a sigla, como o
+   OFK Beograd. "Titograd" sozinho é o nome antigo da cidade e confundiria com o "Budućnost Titograd" da Iugoslávia.
+   Pela regra geral seria "Titograd".
+- **PE-41 (nir-1):** 1905/06: a pesquisa de escopo, já aprovada, dava os desempates como 0-0 e 3-3 (nilhist). Usei o 2-2
+   do 2º jogo, que está na ficha da Wikipédia com a reportagem do Belfast News Letter de 31/05/1906 e os quatro autores.
+   O Guilherme confirma ou manda voltar ao 3-3.
+- **PE-42 (nir-1):** 2007/08, na passagem de 16 para 12 clubes: Larne, Portadown e Donegal Celtic ficaram como não
+   rebaixados (D-18: não se candidatou, perdeu o prazo, 13º na lista de entrada). Armagh City e Limavady United ficaram
+   como rebaixados (últimos, sem a licença, com a marca R da Wikipédia). Confirmar.
+- **PE-43 (rus-1):** Decisão de identidade para o Guilherme: Torpedo-ZIL (2001 a 2003) e FC Moscow (2004 a 2009). A
+   Wikipédia tem um artigo para cada um ("used it to form a new club"), e a identidade 1 os separa. A RSSSF fala em
+   troca de nome ("The name change became official on May 28"). Se for para juntar, basta uma FAMILIAS no clubes_rus.py.
+- **PE-44 (smr-1):** Guilherme: confirmar o vice de 2022/23 e 2023/24. O pacote usa o 2º da liga (Cosmos e La Fiorita);
+   a lista de campeões da RSSSF dá o vencedor do play-off do 2º lugar (La Fiorita e Tre Penne), que ficou fora do
+   escopo.
+- **PE-45 (smr-1):** Guilherme ou revisão: confirmar que os clubes da Serie A2 que jogaram o play-off do título (1987/88
+   a 1995/96) ficam na classificação final, com uma observação. O vice de 1987/88 (Virtus) e o campeão de 1995/96
+   (Libertas) eram clubes da A2.
+- **PE-46 (urs-1):** Confirmar com o Guilherme a identidade de 1938: o Stalinets Leningrad e o Zenit Leningrad jogaram a
+   mesma temporada e os links dos dois levam ao artigo do Zenit. O Stalinets ficou como "Zenit Saint Petersburg", que é
+   a linhagem pela nota da RSSSF de 1940, e o Zenit de 1938 ficou à parte, como "Zenit Leningrad" (o precedente do
+   lux-1).
+- **PE-47 (urs-1):** Krylia Sovetov Moscow: os dois links vermelhos de grafias diferentes ("FC Krylia Sovetov Moscow" em
+   1938 e 1940; "SC Krylia Sovetov Moscow" de 1945 a 1948) viraram um clube só, porque a RSSSF chama os dois de "Krylya
+   Sovetov Moskva". O Guilherme deve confirmar. O MVO, sem link nem artigo, ficou como "MVO Moscow".
+- **PE-48 (wal-1):** País do The New Saints e do Oswestry Town: pus WAL, porque os dois são da federação galesa e jogam
+   a liga galesa, com a cidade Oswestry, que fica na Inglaterra. O irl-1 deu ao Derry City o país da sede (NIR). Se o
+   Guilherme preferir a sede, os dois passam para ENG, e o ENG tem de entrar no paises.csv.
+- **PE-49 (yug-1):** Decisão do Guilherme: o escopo aprovado falava em 64 edições, mas pede 62 + 1945 + 1945/46 +
+   1991/92 = 65. A RSSSF conta os 62 sem o 1945 (da Srbija), e a pesquisa de escopo errou na conta. O pacote tem 65
+   edições. Se ele quiser 64, a saída é tirar o 1945 ou outra edição.
+- **PE-50 (yug-1):** Identidade a confirmar: o 'Prishtina' dos anos 1980 (artigo FC Prishtina, país KVX) ficou separado
+   do 'Priština' do srb-1 (artigo FK Priština). São dois artigos na Wikipédia, mas podem ser o mesmo clube na história
+   do banco.
+- **PE-51 (yug-1):** Identidade a confirmar: o HAŠK ficou como um clube só, embora os links das temporadas alternem
+   entre 'HAŠK' (a sociedade) e 'NK HAŠK' (o clube); o 'HAŠK Mladost' de 1933 também entra nele.
+
+## 4. Achados da revisão abertos para a coleta Europa
+
+48 abertos em `docs/revisao/achados.csv` (24/12/2026): 3 de gravidade alta, 22 de gravidade media, 23 de gravidade
+baixa.
+
+- **CRO1-001** (alta, cro-1, 1995/96; 1997/98; 1998/99): B classificação (temporadas com fases)
+- **CRO1-002** (alta, cro-1, 2005/06; 2009/10; 2010/11; 2011/12): B classificação (desempate)
+- **SWE1-001** (alta, swe-1, 1919): B classificação (copa)
+- **CRO1-003** (media, cro-1, 1992/93): C jogos (placar)
+- **CRO1-004** (media, cro-1, 1995/96): C jogos (mando)
+- **CRO1-005** (media, cro-1, 2009/10): C jogos (mando e data trocados)
+- **CRO1-006** (media, cro-1, 2005/06 a 2025/26): C jogos (datas)
+- **CRO1-007** (media, cro-1, 1995/96): C jogos (datas, pendência da coleta)
+- **CRO1-009** (media, cro-1, 2012/13): D artilheiros
+- **CZE1-002** (media, cze-1, 1993/94-2005/06): C datas (ogol)
+- **RC5-129** (media, cze-1, 1999/00): C datas (cabeçalho de 2 dias da RSSSF)
+- **FR-009** (media, fra-1, 1948/49-1998/99 (lista)): C datas
+- **RC5-128** (media, hun-1, 1910/11; 1916/17; 1999/00; 2001/02): E nomes da fonte trocados (regressão do 908f4d62)
+- **RC5-130** (media, ita-1, 1921/22 (CCI)): C jogos duplicados e placar (Giornata zero)
+- **PT-010** (media, por-1, 1938/39; 1939/40; 1979/80; 1993/94; 1997/98): C datas impossíveis
+- **SWE1-002** (media, swe-1, 1991; 1992): B classificação (D-74)
+- **SWE1-003** (media, swe-1, 1991; 1992): B classificação rodada a rodada
+- **SWE1-004** (media, swe-1, 1982; 1984; 1990): B classificação (D-02, play-off do título)
+- **SWE1-005** (media, swe-1, 1984; 1989): C placar (play-off do título)
+- **SWE1-006** (media, swe-1, 2004): C jogo decidido fora de campo
+- **SWE1-007** (media, swe-1, 1943/44; 1953/54): B classificação (números publicados)
+- **SWE1-008** (media, swe-1, 1998; 2000; 2003; 2004; 2005; 2007; 2008; 2016 a 2019): C datas (ogol)
+- **SWE1-009** (media, swe-1, 1905): E identidade (copa)
+- **SWE1-010** (media, swe-1, 1917): E identidade (copa, D-29 a)
+- **SWE1-011** (media, swe-1, 1905): C jogo anulado (copa)
+- **BEL1-005** (baixa, bel-1, 1976/77; 2014/15; 1946/47; 1951/52; 1962/63; 2015/16; 2021/22; 2022/23): D artilheiros
+- **CRO1-008** (baixa, cro-1, 2016/17; 2023/24; 2024/25; 2025/26): C jogos (rodada)
+- **CRO1-010** (baixa, cro-1, 1997/98): D artilheiros
+- **CRO1-011** (baixa, cro-1, todas): D artilheiros (nomes)
+- **CRO1-012** (baixa, cro-1, 2011/12): B classificação (clube excluído)
+- **DEN1-003** (baixa, den-1, 1931/32-1935/36; 1940/41-1944/45; 1953/54; 1956/57; 1989; 2013/14): D artilheiros faltando
+   e em dúvida
+- **FR-017** (baixa, fra-1, 1935/36; 1937/38; 1945/46; 1950/51): C placares com fontes divididas
+- **CL4-036** (baixa, gdr-1, 1948-1990/91): E escudos faltando
+- **DE-010** (baixa, ger-1, 2001/02 a 2024/25 (36 jogos)): D gols sem autor
+- **HUN1-020** (baixa, hun-1, 1945/46; 1970/71; 1988/89; 2000/01; 2001/02): F textos (punição, ficha)
+- **RC5-126** (baixa, hun-1, 2001/02): C datas e W.O. (grupo de rebaixamento)
+- **RC5-127** (baixa, hun-1, 2014/15; 2015/16; 2020/21; 2023/24; 2025/26): C rodada trocada (ogol)
+- **RC4-007** (baixa, ita-1, 1906-1924/25 (14 edições)): C datas (eras antigas)
+- **RC5-131** (baixa, nor-1; tur-1; gre-1; por-1, nor-1 2001; tur-1 2018/19-2023/24; gre-1 2020/21; por-1 2010/11): D
+   nomes de jogador com caractere quebrado (fora do RC5-044)
+- **POL1-004** (baixa, pol-1, 1927-1962): C limite de fonte reaberto (datas, público, autores 1927-1962)
+- **PT-020** (baixa, por-1, todas): C cobertura (árbitro)
+- **SUI1-004** (baixa, sui-1, 1952/53; 1953/54; 1954/55; 1958/59): C rodadas no mesmo dia
+- **SWE1-012** (baixa, swe-1, 1915): C jogo a mais (copa)
+- **SWE1-013** (baixa, swe-1, 2026): D artilheiro
+- **SWE1-014** (baixa, swe-1, 1933/34): B classificação (clube excluído)
+- **SWE1-015** (baixa, swe-1, 1905): C observação (copa)
+- **SWE1-016** (baixa, swe-1, 1905 a 1925): E cidade (copa)
+- **RC5-132** (baixa, tur-1; ger-1; por-1, tur-1 1932-1949; ger-1 1971/72, 1975/76 e outras; por-1 2000/01): D texto da
+   fonte no lugar do nome do jogador
+
+## 5. Fontes que ficaram para depois
+
+- **and-1:** Os artilheiros só existem desde 2011/12 (10 temporadas, 11 linhas) e em 6 delas falta o clube. As listas da
+   RSSSF ("Topscorer" em algumas páginas) e as tabelas "Regular season top goalscorers" dos artigos ficaram como fonte
+   possível para depois.
+- **arm-1:** Fonte possível para depois: os autores dos gols na RSSSF (2000, 2002 a 2010 e desde 2022/23). Não foram
+   lidos.
+- **fin-1:** Artilheiros vazios: a lista de artilheiros da RSSSF não foi baixada (fonte possível para depois).
+- **kaz-1:** Possível para depois: os autores dos gols de 1997 a 1999 nas rodadas da RSSSF, em outro formato
+   ("Antonov'54", "Sveshnikov(15)").
+- **ltu-1:** Os autores dos gols da RSSSF (em algumas temporadas desde 2004) não foram lidos, como na lva-1.
+- **lva-1:** kazhe.lv para os jogos de antes da guerra (1922-1939/40): ficou para depois, como foi decidido. Pede um
+   leitor novo e a conferência da cobertura.
+- **lva-1:** Autores dos gols: a RSSSF tem os de 2002-2006, 2022 e 2026 nas páginas das temporadas. É fonte possível
+   para uma rodada futura.
+- **rus-1:** Autores dos gols de 1992 a 2006: a RSSSF os traz em todas as rodadas. Fica como fonte possível para um
+   leitor próprio depois.
+
+## 6. Para a revisão (falta uma 3ª fonte ou é para conferir)
+
+- **alb-1:** 1961: a RSSSF marca o Vllaznia e o Tomori como rebaixados, mas os dois jogaram a 1962/63 (a liga passou a
+   12 clubes). Pela regra do projeto, não caíram.
+- **alb-1:** Final Four (2023/24 e 2024/25): os jogos ficam com o mando do ogol (campo neutro, a Arena Kombëtare). A
+   RSSSF, por exemplo, escreve Egnatia 1-0 Partizani, e o pacote dá Partizani 0-1 Egnatia.
+- **and-1:** 1995/96: a RSSSF dá 25 pontos ao Aldosa (Montanbaldosa), 3 a menos que o V-E-D, sem dar o motivo; a
+   Wikipédia dá 28. Ficou o número da RSSSF, com ajuste -3 e nota. A identificação do Montanbaldosa com o Aldosa se
+   apoia só no código "ALD" da tabela da Wikipédia e na sequência das tabelas; é fraca.
+- **and-1:** Divergências de tabelas publicadas, sem 3ª fonte; ficou a Wikipédia, que fecha com os jogos. 2014/15: a
+   RSSSF tira 3 pontos do Encamp, sem o motivo. 2015/16: a Wikipédia tira 3 pontos da Penya Encarnada. 2025/26: a tabela
+   da RSSSF dá ao UE Santa Coloma e ao Esperança números que equivalem a um 3-0 ao contrário num jogo entre os dois, e a
+   RSSSF não tem as rodadas para conferir.
+- **arm-1:** 2024/25: os W.O. do West Armenia e o Gandzasar x Ararat ("DA" no ogol, "Technical result" na RSSSF) ficaram
+   com a data do ogol. Alguns tiveram placar de campo anulado; não deu para saber quais não foram jogados.
+- **bih-1:** 1995/96: as tabelas da Wikipédia e da RSSSF, iguais entre si, diferem dos jogos (a matriz e a RSSSF, também
+   iguais entre si) nos gols de 7 clubes, de 1 a 2 gols. Ficaram os números publicados; falta uma 3ª fonte.
+- **bih-1:** 1994/95: Natron Maglaj x Sloboda Tuzla é 3-4 na Wikipédia e 1-3 na RSSSF (Sloboda - Natron 3-1). Ficou o da
+   Wikipédia; falta uma 3ª fonte.
+- **bih-1:** Artilheiros: Emir Obuća (2002/03) tem 24 gols na ficha do artigo e 23 na tabela do mesmo artigo (ficou 24).
+   Faltam o clube de Muharemović (2000/01) e o de Huljev (2001/02), e os artilheiros de 1994/95, 1998/99 e 1999/00.
+- **blr-1:** Conferir as chaves: "Rechitsa" é o artigo FC Rechitsa-2014, sem o ano porque o clube foi refundado.
+   "SKA-1938 Minsk" fica com o número, porque ele é parte do nome atual do clube (o Energetik-BGU) e não marca uma
+   refundação.
+- **blr-1:** 2022: na derrota para os dois, a RSSSF conta 3 gols contra o Shakhtyor e contra o Belshina; o pacote grava
+   sem gols, como manda o plano. Por isso os gols sofridos dos dois ficam 3 abaixo da RSSSF.
+- **est-1:** Lelle SK: pela nota da RSSSF, o de 1996/97 ficou no Pärnu Tervis e o de 1997/98 a 1999 no FC Lelle. O
+   artigo FC Lelle da Wikipédia em inglês diz que o Lelle SK é outro clube, renomeado depois JK Tervis Pärnu. Vale a
+   revisão olhar.
+- **est-1:** 1924: a fase segue a Wikipédia em estoniano (eliminação dupla em quatro rodadas e a final 1-1 e 2-0). A
+   RSSSF conta quatro jogos Sport x Kalev como final em melhor de três. Os placares são os mesmos.
+- **est-1:** Pela identidade 1, ficam separados o FC Valga (2000-2005) e o Warrior Valga (2006), e o Viljandi Tulevik e
+   o FC Viljandi (2011-2012). A RSSSF dá os dois casos como troca de nome.
+- **est-1:** 1939/40: os rebaixados seguem a marca da Wikipédia (o SS Kalev Pärnu), porque a temporada seguinte no
+   escopo é 1992.
+- **fin-1:** Nove temporadas de matriz (1951, 1953, 1958, 1963, 1971, 1973, 1987, 1989 e 1994) e a liga interna da SPL
+   de 1946/47 ficam com os números publicados. A matriz da Wikipédia em finlandês é igual à inglesa e não resolve.
+- **fin-1:** 1945: 'Visa' (adversário do Porvoon Veikot) e 'T. Yritys' vêm sem link e ficaram com o nome do artigo. A
+   qualificação do TUL (Toukolan Teräs 5-1 Käpylän Kunto) só aparece no texto do artigo e entrou sem data.
+- **fro-1:** 1994 sem 3ª fonte jogo a jogo: a classificação fica com os números publicados em 4 clubes (GÍ, B68, B36 e
+   TB).
+- **fro-1:** 1983 e 2004: a ordem oficial veio da RSSSF (POSICAO_OFICIAL), e não da Wikipédia, porque só a da RSSSF
+   fecha com os jogos e com o critério de saldo.
+- **fro-1:** As datas da RSSSF com um clube em dois jogos no mesmo dia (1960, 1966, 1970, 1971 e 1978) ficaram como
+   estão, explicadas. Não há outra fonte com as datas desses anos.
+- **geo-1:** 2005/06, Kakheti x Sioni (21ª rodada): o ogol e a matriz da Wikipédia dão 0-2, e ficou o 1-2 da RSSSF, que
+   é o único placar que fecha as tabelas da Wikipédia e da RSSSF. É a única troca feita com uma fonte só contra duas; a
+   revisão deve olhar.
+- **gib-1:** Para a revisão: em 2001/02, 2009/10, 2010/11 e 1998/99, os rebaixados saíram só pela regra, sem motivo nas
+   fontes. Em 2001/02 a liga caiu de 8 para 6 clubes, e o Rock Wolves, 6º, saiu enquanto o Lions, 7º, ficou.
+- **irl-1:** 1992/93: os rótulos trocados do grupo de cima foram corrigidos por dedução, porque os cinco clubes fecham
+   exatamente com as tabelas da RSSSF da 1ª e da 2ª fase e com a da Wikipédia. No grupo de baixo, falta um gol num
+   Shamrock Rovers x Bray Wanderers, sem dar para saber qual dos dois jogos: ficam os números publicados.
+- **isl-1:** Os desempates de 1966 e 1979: a página da temporada da RSSSF dá Valur 2-2 e 2-1 ÍBK em 1966 e Valur 0-0 ÍA
+   e ÍA 2-1 Valur em 1979; a ijshist dá 1-1 e 2-1 em 1966 e 0-0 e 3-1 em 1979. Fica a página da temporada, que tem as
+   datas. Falta uma 3ª fonte (a base histórica da KSÍ não foi verificada).
+- **isl-1:** Datas e rodadas: o desempate de vaga europeia de 1972 ("[Mar 1973]" na RSSSF) e o de 1980 ficaram sem data,
+   e 1 jogo de 1969 também ("[ ]" na RSSSF). Os 8 choques de data que sobraram têm as fontes de acordo.
+- **isl-1:** Nome oficial por época (Íslandsmót até 1954, 1. deild de 1955 a 1996, Úrvalsdeild de 1997 a 2021, Besta
+   deild karla desde 2022): saiu das páginas da RSSSF. O ano da troca para Úrvalsdeild (1997) não foi conferido numa 2ª
+   fonte.
+- **kaz-1:** 2011, Aktobe x Astana (10/09/2011): o ogol e a matriz da Wikipédia dão 1-0, mas as tabelas da Wikipédia e
+   da RSSSF contam um empate. Ficou o 1-0, porque não há 3ª fonte jogo a jogo.
+- **kaz-1:** 2022, Taraz: não está em 2023 e a Wikipédia o marca como rebaixado sem nota, mas a RSSSF não. Ficou
+   rebaixado pela regra (não está na temporada seguinte); o motivo está em aberto.
+- **kaz-1:** Identidade de 1992 e 1993: a RSSSF diz que o Kokshetau (o Okzhetpes) virou o Azhar em 1993. Os links da
+   Wikipédia põem o Azhar no artigo do Zenit. Segui os links, e o Okzhetpes de 1992 aparece como não rebaixado, com
+   nota.
+- **kvx-1:** 2025/26: as duas tabelas, a da Wikipédia e a da RSSSF, contam o Prishtina e Re 0-0 Drenica (12ª rodada,
+   02/11/2025) como 3-0. O ogol e a matriz dão 0-0, e nenhuma fonte diz o motivo. O jogo ficou 0-0 e a classificação
+   desses dois clubes ficou com os números publicados (PUBLICADOS_CONFIRMADOS). Se aparecer a fonte do resultado de
+   mesa, o jogo pode virar W.O.
+- **kvx-1:** 2013/14: segui a nota da Wikipédia (Prishtina -6, por não ter jogado a 33ª rodada, citando o borozani.com;
+   fica em 3º com 51 pontos). A RSSSF dá 57 pontos e o Prishtina em 2º. Precisa de uma 3ª fonte.
+- **kvx-1:** 2010/11: a RSSSF (tabela e rodadas) e a Wikipédia (tabela e matriz) discordam em 3 placares: Ballkani x
+   Ferizaj 5-1 ou 3-1, Liria x Drenica 2-1 ou 2-0, Ballkani x Trepça 6-0 ou 1-0. Ficou a Wikipédia; falta uma 3ª fonte.
+- **ltu-1:** 1992/93: Neris 1-1 Kareda no grupo de rebaixamento da matriz da Wikipédia, mas as duas tabelas pedem 2-1.
+   Falta uma 3ª fonte jogo a jogo (wildstat ou lfe.lt) para corrigir com fonte.
+- **lva-1:** Interskonto 1994: ficou como não rebaixado (8º de 12, fora da zona de queda). Ele não está em 1995 e as
+   fontes não dizem por quê. A suposição é que a vaga foi para o Skonto/Metāls, mas falta uma fonte.
+- **lva-1:** 1992 e 1993: a matriz da Wikipédia não fecha com a tabela da RSSSF (1992) nem com as duas (1993), e não há
+   3ª fonte jogo a jogo.
+- **lva-1:** 2026: o Riga FC começa 2027 com −3 pontos (RSSSF). Isso não entra no pacote; fica como aviso para quando
+   2027 entrar.
+- **mda-1:** Conferir na revisão os links que a identidade 1 juntou: o Victoria Cahul de 1996/97 e 1997/98 liga a
+   "CSCA-Rapid Chișinău" (fica no Rapid Ghidighici); o Haiduc-Sporting de 2000/01 liga a "FC Politehnica Chișinău" (fica
+   no Politehnica UTM); o FC Hîncești de 2001 a 2003 redireciona para o Petrocub; o Steaua de 2004/05 liga ao "FC Rapid
+   Ghidighici (2005–2008)", e o CSCA-Steaua de 2007/08, ao FC Rapid Ghidighici.
+- **mda-1:** 1992/93: a RSSSF dá 22 pontos ao FC Tighina, e os jogos e a Wikipédia dão 24 (a punição está só comentada
+   na Wikipédia). Ficou 24, sem mudar a ordem; falta uma 3ª fonte.
+- **mlt-1:** 2009/10: a Wikipédia dá -10 ao Msida Saint-Joseph, com nota e fonte, e a RSSSF não dá a punição (11
+   pontos). Fica a Wikipédia. O Msida caiu dos dois jeitos.
+- **mlt-1:** 2011/12: Marsaxlokk 2-2 Tarxien Rainbows (12/02/2012) no ogol e na matriz, mas as duas tabelas contam
+   vitória do Tarxien por 2-0. Fica a divergência, sem uma fonte que explique.
+- **mlt-1:** 1939/40: o "Tigers" da RSSSF tem link na Wikipédia para o Xewkija Tigers F.C., um clube de Gozo. Segui o
+   link (identidade 1), mas parece duvidoso.
+- **mne-1:** Para a revisão: em 2008/09 as duas tabelas publicadas não concordam entre si em 4 jogos (Petrovac x Rudar,
+   Dečić x Kom, Zeta x Lovćen e Jedinstvo x Lovćen). Ficaram os placares do ogol, cada um com outra fonte a favor; uma
+   4ª fonte jogo a jogo resolveria.
+- **mne-1:** Para a revisão: em 2023/24 a ficha da Wikipédia dá 16 gols ao Žarko Korać e a RSSSF dá 18; ficou a
+   Wikipédia. Em 2024/25 a tabela "Top goalscorers" dá 8 gols a ele e a ficha dá 16 (a RSSSF também dá 16).
+- **nir-1:** 1983/84 (Larne, 2 pontos) e 1993/94 (Omagh Town, 9 pontos): a Wikipédia desconta os pontos e a RSSSF não, e
+   a classificação ficou com a Wikipédia. Para a revisão.
+- **nir-1:** A ESPN de 2025/26 só tem 54 jogos, vários com placar 0-0 de reserva. Esses jogos só aparecem como 'placar
+   diferente na ESPN' no relatório, sem mudar nada.
+- **rus-1:** Regra nova de datas até 2006: fica a da RSSSF quando difere 2 dias ou mais da do ogol (179 jogos). As 314
+   diferenças de um dia ficam com o ogol, sem 3ª fonte.
+- **rus-1:** ESPN com erro em 3 jogos de 2011/12 (2 com o mando invertido e um CSKA 3-2 Dinamo que não houve) e no Anzhi
+   x Lokomotiv de 2010: esses jogos ficaram sem a ESPN, e o placar é o do ogol com a RSSSF e a matriz.
+- **smr-1:** 1985/86, 1986/87 e 1992/93: a matriz da Wikipédia é a única fonte dos jogos e não fecha com as tabelas, que
+   concordam entre si; a classificação fica com os números publicados. Só uma fonte nova jogo a jogo resolveria. Em
+   1985/86 seria preciso o resto das rodadas, que a RSSSF não tem.
+- **smr-1:** Sem artilheiros no pacote: a RSSSF só os dá em 1990/91, 1997/98, 1998/99, 2003/04 e 2004/05, e a Wikipédia
+   em poucos artigos. Ficou de fora por ser parcial.
+- **smr-1:** Para a revisão: a ordem dos empatados segue a RSSSF (pelo confronto direto) e não a Wikipédia em 3 tabelas
+   (2014/15 grupo A, 2018/19 grupo Q1, 2020/21).
+- **urs-1:** Os jogos anulados do CDSA (1952, 3 jogos) e do MVO (1953, 6 jogos) não estão na RSSSF, na matriz da
+   Wikipédia nem no ogol (vazio antes de 1970). Ficaram de fora, com a explicação no relatório. A tarefa pedia esses
+   jogos como n/p, mas só os do Lokomotiv Tbilisi (1940) e o do Žalgiris (1990) existem nas fontes.
+- **urs-1:** 1991: a tabela não marca rebaixados, porque a URSS acabou. Ficou sem rebaixados, com a explicação no
+   relatório.
+- **urs-1:** Para a revisão (erro de outra fonte, não de outra liga): a matriz da Wikipédia de 1980 está errada em 91
+   placares, e o ogol confirma a RSSSF em todos. A tabela da RSSSF de 1960 conta o CSKA x Dinamo Kiev (vitória dada ao
+   Dinamo, segundo a Wikipédia) como empate.
+- **yug-1:** Identidade sem fonte: o Jedinstvo (Smederevo) de 1945/46 (o antigo Železničar Smederevo, segundo a RSSSF)
+   ficou com chave própria, porque não há artigo do 1945/46 com o link.
+- **yug-1:** 1987/88: a matriz da Wikipédia não fecha com as tabelas (que concordam entre si) no Partizan, no Sloboda
+   Tuzla e no Vardar. Ficam os números publicados; falta uma 3ª fonte jogo a jogo.
+- **yug-1:** 1990/91 e 1991/92: 3 empates sem o vencedor dos pênaltis. A classificação fica com os pontos oficiais da
+   tabela, com a observação na linha.
+- **yug-1:** O mata-mata (1923 a 1926, 1932, 1936 e 1945) não foi conferido com as chaves da Wikipédia: a única fonte
+   jogo a jogo é a RSSSF.
+
+## 7. Para o agente 1 e para a revisão
+
+- **1ª revisão:** 35 das 58 ligas da Europa ainda não a tiveram (rou-1, ukr-1, aze-1, isr-1, svn-1, svk-1, bul-1, srb-1,
+   yug-1, rus-1 e as 25 do multiagente além delas: isl, irl, arm, lva, bih, kvx, fin, kaz, mda, fro, alb, mkd, blr, ltu,
+   gib, and, mlt, est, geo, nir, lux, mne, wal, smr e urs). Pela regra do projeto, liga nova só vai ao site depois dela.
+- **Carga:** as ligas da fase 1 ainda não carregadas; os pacotes refeitos em 24/12 (alb, bul, cyp, gre, isr, ita, lux,
+   gib, mda, mne, svn) pedem recarga se já estiverem no banco.
+- **Mesmo clube em dois pacotes:** Bohemian, Shelbourne e Derry City (irl-1 e nir-1), Vardar e Gragjanski Skopje (bul-1,
+   yug-1, mkd-1) e os 40 clubes da URSS com as chaves das ex-repúblicas: conferir que o carregador os junta.
+- **Meio ponto:** o lux-1 (1987/88 a 1993/94) tem 20 linhas com os pontos vazios, esperando o banco aceitar fração (como
+   o chn-1).
+- **Pamir (urs-1):** a chave "Pamir Dushanbe" do tjk-1, mas o link da Wikipédia do Pamir soviético vai para o artigo
+   "CSKA Pamir Dushanbe": combinar com o agente da Ásia.
+

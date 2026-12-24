@@ -773,6 +773,12 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    Liechtenstein não tem) e as competições à parte da Tchecoslováquia, da Alemanha Oriental, da Iugoslávia e da URSS. A
    próxima fase do plano de coleta (docs/coleta/plano-de-coleta.md) só começa com a ordem do Guilherme.
 
+   **Pendências (24/12/2026):** o levantamento de tudo o que ficou aberto na Europa está em
+   `docs/coleta/pendencias-europa.md` (erros consertados, regras sem padrão PE-T1 a PE-T5, decisões PE-01 a PE-51,
+   achados da revisão, fontes para depois e o que é do agente 1). Ordem combinada: etapa 1 (erros sem decisão, feita em
+   24/12), 2 (achados da revisão), 3 (decisões, num documento só), 4 (fontes) e 5 (agente 1 e 1ª revisão). A fase 2
+   (copas) só com a ordem do Guilherme.
+
    **Correções do plano (seção 3 e regras da seção 2.2), feitas em 25/11/2026:**
    - colunas `pontos_empate` e `pontos_derrota` preenchidas no 3-2-1 da Grécia (até 1972/73 e na era antiga) e da Turquia
      antiga;

@@ -1175,7 +1175,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0059,Panathinaikos,Rodrigues Gabriel,22,,normal,ESPN
 2008-0059,Panionios,Bennard Kumordzi,67,,normal,ESPN
 2008-0059,Panathinaikos,Giannis Goumas,84,,normal,ESPN
-2008-0060,Asteras Tripolis,Anderson Da Silva Marcelao,67,,normal,ESPN
+2008-0060,Asteras Tripolis,Marcelão,67,,normal,ESPN
 2008-0060,AEK Atenas,Daniel Majstorovic,89,,normal,ESPN
 2008-0060,AEK Atenas,Rafik Djebbour,90,,normal,ESPN
 2008-0061,Iraklis,Serge Die,4,,penalti,ESPN
@@ -1266,7 +1266,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0105,Iraklis,Panagiotis Kone,78,,normal,ESPN
 2008-0105,Asteras Tripolis,Lucio Filomeno,85,,normal,ESPN
 2008-0106,Olympiacos,Fernando Daniel Belluschi,52,,normal,ESPN
-2008-0106,Larissa, Nolberto Solano,74,,normal,ESPN
+2008-0106,Larissa,Nolberto Solano,74,,normal,ESPN
 2008-0107,PAOK,Ibrahima Bakayoko,62,,normal,ESPN
 2008-0108,Aris Salônica,Antonio Calvo,39,,normal,ESPN
 2008-0108,AEK Atenas,Arnaldo Edinho,71,,normal,ESPN
@@ -1379,8 +1379,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0159,Panserraikos,Nino Bule,54,,normal,ESPN
 2008-0161,Aris Salônica,Sanel Jahic,15,,normal,ESPN
 2008-0162,Asteras Tripolis,Vangelis Kaounos,19,,normal,ESPN
-2008-0162,Asteras Tripolis,Anderson Da Silva Marcelao,49,,normal,ESPN
-2008-0162,Asteras Tripolis,Anderson Da Silva Marcelao,88,,penalti,ESPN
+2008-0162,Asteras Tripolis,Marcelão,49,,normal,ESPN
+2008-0162,Asteras Tripolis,Marcelão,88,,penalti,ESPN
 2008-0163,Olympiacos,Fernando Daniel Belluschi,27,,normal,ESPN
 2008-0163,Olympiacos,Luciano Galletti,45,,normal,ESPN
 2008-0164,Iraklis,Emmanouil Papastergianos,52,,normal,ESPN
@@ -1404,7 +1404,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0171,Olympiacos,Luciano Galletti,74,,normal,ESPN
 2008-0171,Aris Salônica,Vasilis Torosidis,90,,contra,ESPN
 2008-0174,OFI Creta,Zdravko Popovic,38,,normal,ESPN
-2008-0174,Asteras Tripolis,Anderson Da Silva Marcelao,47,,penalti,ESPN
+2008-0174,Asteras Tripolis,Marcelão,47,,penalti,ESPN
 2008-0175,Panserraikos,Tasos Papazoglou,89,,normal,ESPN
 2008-0176,Larissa,Stelios Giannakopoulos,35,,normal,ESPN
 2008-0177,PAOK,Pablo Contreras,79,,normal,ESPN
@@ -1436,7 +1436,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0191,PAOK,Ibrahima Bakayoko,75,,normal,ESPN
 2008-0191,PAOK,Ibrahima Bakayoko,90,,normal,ESPN
 2008-0193,Asteras Tripolis,Adrián Bastía,27,,normal,ESPN
-2008-0193,Asteras Tripolis,Anderson Da Silva Marcelao,55,,normal,ESPN
+2008-0193,Asteras Tripolis,Marcelão,55,,normal,ESPN
 2008-0193,Asteras Tripolis,Vangelis Kaounos,78,,normal,ESPN
 2008-0193,Asteras Tripolis,Horacio Cardozo,90,,normal,ESPN
 2008-0194,Iraklis,Anastasios Agritis,10,,normal,ESPN
@@ -1556,7 +1556,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0002,Panathinaikos,Sebastián Leto,40,,normal,ESPN
 2009-0002,Panathinaikos,Sebastián Leto,90,,normal,ESPN
 2009-0003,PAS Giannina,Minas Tzanis,35,,normal,ESPN
-2009-0003,Xanthi,Marcelinho ,58,,normal,ESPN
+2009-0003,Xanthi,Marcelinho,58,,normal,ESPN
 2009-0005,Kavala,Sinisa Dobrasinovic,28,,normal,ESPN
 2009-0006,Iraklis,Dica,29,,normal,ESPN
 2009-0006,Panthrakikos,Mitu,69,,normal,ESPN
@@ -1631,11 +1631,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0042,PAS Giannina,Giorgos Saitiotis,21,,normal,ESPN
 2009-0042,PAS Giannina,Giorgos Saitiotis,83,,normal,ESPN
 2009-0042,Kavala,Elias Ioannou,90,,normal,ESPN
-2009-0043,Panthrakikos,Joao Paulo Silva Freitas Fajardo,12,,penalti,ESPN
+2009-0043,Panthrakikos,Fajardo,12,,penalti,ESPN
 2009-0043,Aris Salônica,Flavio De Souza,45,,normal,ESPN
 2009-0044,Ergotelis,Maris Verpakovskis,17,,normal,ESPN
 2009-0044,Ergotelis,Maris Verpakovskis,22,,normal,ESPN
-2009-0044,Asteras Tripolis,Anderson Da Silva Marcelao,45,,normal,ESPN
+2009-0044,Asteras Tripolis,Marcelão,45,,normal,ESPN
 2009-0044,Asteras Tripolis,Danijel Cesarec,63,,normal,ESPN
 2009-0044,Ergotelis,Dimitris Orfanos,77,,normal,ESPN
 2009-0044,Ergotelis,Deividas Cesnauskis,90,,normal,ESPN
@@ -1651,7 +1651,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0050,Olympiacos,Olof Mellberg,35,,normal,ESPN
 2009-0050,Olympiacos,Kostas Mitroglou,53,,normal,ESPN
 2009-0050,Olympiacos,Jaouad Zairi,67,,normal,ESPN
-2009-0051,PAOK,Dorvalino Alves Maciel Lino,43,,normal,ESPN
+2009-0051,PAOK,Lino,43,,normal,ESPN
 2009-0051,PAOK,Nikos Arabatzis,45,,normal,ESPN
 2009-0052,Panthrakikos,Bedi Buval,26,,normal,ESPN
 2009-0052,AEK Atenas,Daniel Majstorovic,28,,normal,ESPN
@@ -1826,7 +1826,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0122,Kavala,Benjamin Onwuachi,66,,normal,ESPN
 2009-0122,Levadiakos,Stefano Napoleoni,71,,normal,ESPN
 2009-0123,Larissa,Jorge Kasas,27,,normal,ESPN
-2009-0124,Panthrakikos,Joao Paulo Silva Freitas Fajardo,42,,normal,ESPN
+2009-0124,Panthrakikos,Fajardo,42,,normal,ESPN
 2009-0124,Iraklis,Stelios Iliadis,48,,normal,ESPN
 2009-0124,Iraklis,Victoras Iacob,53,,normal,ESPN
 2009-0124,Iraklis,Mauro Milano,59,,normal,ESPN
@@ -1840,7 +1840,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0128,Panathinaikos,Djibril Cissé,66,,normal,ESPN
 2009-0128,Panathinaikos,Sebastián Leto,90,,normal,ESPN
 2009-0130,PAOK,Vladimir Ivic,11,,normal,ESPN
-2009-0130,PAOK,Dorvalino Alves Maciel Lino,82,,normal,ESPN
+2009-0130,PAOK,Lino,82,,normal,ESPN
 2009-0131,Panathinaikos,Djibril Cissé,26,,normal,ESPN
 2009-0131,Panathinaikos,Djibril Cissé,88,,normal,ESPN
 2009-0131,Xanthi,Dimitris Souanis,89,,normal,ESPN
@@ -1856,7 +1856,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0133,Aris Salônica,Javier Campora,54,,normal,ESPN
 2009-0133,Aris Salônica,Antonio Calvo,56,,normal,ESPN
 2009-0133,Iraklis,Mauro Milano,87,,normal,ESPN
-2009-0134,Asteras Tripolis,Anderson Da Silva Marcelao,62,,normal,ESPN
+2009-0134,Asteras Tripolis,Marcelão,62,,normal,ESPN
 2009-0135,Olympiacos,Enzo Maresca,37,,normal,ESPN
 2009-0135,Olympiacos,Luciano Galletti,40,,normal,ESPN
 2009-0135,Larissa,Antonis Nikopolidis,81,,contra,ESPN
@@ -1985,7 +1985,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0194,Larissa,Jan Blazek,55,,normal,ESPN
 2009-0195,PAOK,Stelios Malezas,24,,normal,ESPN
 2009-0195,PAOK,Olivier Sorlin,42,,normal,ESPN
-2009-0195,PAOK,Dorvalino Alves Maciel Lino,79,,normal,ESPN
+2009-0195,PAOK,Lino,79,,normal,ESPN
 2009-0196,Ergotelis,Marek Saganowski,82,,contra,ESPN
 2009-0196,Atromitos,Stelios Sfakianakis,90,,normal,ESPN
 2009-0197,Iraklis,Bogdan Mara,6,,penalti,ESPN
@@ -2122,7 +2122,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0013,AEK Atenas,Pantelis Kafes,70,,normal,ESPN
 2010-0015,Ergotelis,Mario Budimir,68,,normal,ESPN
 2010-0016,Panionios,Sito Riera,10,,normal,ESPN
-2010-0016,Xanthi,Marcelinho ,51,,penalti,ESPN
+2010-0016,Xanthi,Marcelinho,51,,penalti,ESPN
 2010-0017,Ergotelis,Romano,63,,normal,ESPN
 2010-0018,Iraklis,Daniel Cousin,29,,contra,ESPN
 2010-0019,Panathinaikos,Djibril Cissé,12,,normal,ESPN
@@ -2189,7 +2189,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0046,Olympiacos Volos,Peter Dolezaj,83,,normal,ESPN
 2010-0047,Iraklis,Karim Soltani,11,,normal,ESPN
 2010-0047,Panserraikos,Tasos Papazoglou,90,,normal,ESPN
-2010-0048,Asteras Tripolis,Bruno Conceicao Carvalho Santos Cris,39,,normal,ESPN
+2010-0048,Asteras Tripolis,Cris,39,,normal,ESPN
 2010-0048,Asteras Tripolis,Felix Calmon Roberto,41,,normal,ESPN
 2010-0051,Olympiacos Volos,Vicente Monje,21,,normal,ESPN
 2010-0051,Larissa,Tumer Metin,79,,normal,ESPN
@@ -2261,7 +2261,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0081,Panathinaikos,Djibril Cissé,45,,normal,ESPN
 2010-0081,Panathinaikos,Djibril Cissé,50,,normal,ESPN
 2010-0081,Panathinaikos,Antonis Petropoulos,75,,normal,ESPN
-2010-0082,Xanthi,Marcelinho ,69,,normal,ESPN
+2010-0082,Xanthi,Marcelinho,69,,normal,ESPN
 2010-0082,Xanthi,Nathan Ellington,79,,normal,ESPN
 2010-0083,Aris Salônica,Danijel Cesarec,34,,normal,ESPN
 2010-0083,Aris Salônica,Alvaro Portilla,90,,normal,ESPN
@@ -2301,7 +2301,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0103,PAOK,Pablo Contreras,11,,normal,ESPN
 2010-0103,Larissa,Daniel Cousin,18,,normal,ESPN
 2010-0103,PAOK,Stefanos Athanasiadis,72,,normal,ESPN
-2010-0104,Xanthi,Marcelinho ,57,,normal,ESPN
+2010-0104,Xanthi,Marcelinho,57,,normal,ESPN
 2010-0105,Aris Salônica,Darcy Neto,20,,normal,ESPN
 2010-0105,Olympiacos Volos,Peter Dolezaj,40,,normal,ESPN
 2010-0106,PAOK,Vieirinha,10,,normal,ESPN
@@ -2369,7 +2369,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0138,Olympiacos,Albert Riera,70,,penalti,ESPN
 2010-0138,Olympiacos,Marko Pantelic,85,,normal,ESPN
 2010-0138,Olympiacos,Albert Riera,89,,normal,ESPN
-2010-0139,PAOK,Dorvalino Alves Maciel Lino,20,,normal,ESPN
+2010-0139,PAOK,Lino,20,,normal,ESPN
 2010-0139,PAOK,Vieirinha,43,,normal,ESPN
 2010-0139,PAOK,Dimitris Salpingidis,87,,normal,ESPN
 2010-0140,Panionios,Kostas Mitroglou,19,,normal,ESPN
@@ -2511,7 +2511,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0202,Panathinaikos,Lazaros Christodoulopoulos,83,,normal,ESPN
 2010-0203,Panserraikos,Tasos Papazoglou,39,,normal,ESPN
 2010-0203,Panserraikos,Maurice Dalé,54,,normal,ESPN
-2010-0203,Xanthi,Marcelinho ,87,,penalti,ESPN
+2010-0203,Xanthi,Marcelinho,87,,penalti,ESPN
 2010-0204,AEK Atenas,Nacho Scocco,88,,normal,ESPN
 2010-0205,AO Kerkyra,Goran Maznov,7,,normal,ESPN
 2010-0205,Aris Salônica,Ricardo Faty,26,,normal,ESPN
@@ -2536,7 +2536,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0209,Aris Salônica,Nery Castillo,39,,normal,ESPN
 2010-0209,Aris Salônica,Darcy Neto,42,,normal,ESPN
 2010-0210,Atromitos,Stelios Sfakianakis,13,,normal,ESPN
-2010-0210,PAOK,Dorvalino Alves Maciel Lino,19,,normal,ESPN
+2010-0210,PAOK,Lino,19,,normal,ESPN
 2010-0210,PAOK,Nabil El Zhar,51,,normal,ESPN
 2010-0210,Atromitos,Stelios Sfakianakis,89,,normal,ESPN
 2010-0211,Panionios,Kostas Mitroglou,39,,normal,ESPN
@@ -2557,7 +2557,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0215,Panathinaikos,Lazaros Christodoulopoulos,34,,normal,ESPN
 2010-0215,Panathinaikos,Djibril Cissé,39,,normal,ESPN
 2010-0215,AO Kerkyra,Ieroklis Stoltidis,45,,normal,ESPN
-2010-0216,Xanthi,Marcelinho ,65,,normal,ESPN
+2010-0216,Xanthi,Marcelinho,65,,normal,ESPN
 2010-0217,AEK Atenas,Guerreiro Roger,33,,normal,ESPN
 2010-0218,Panionios,Kostas Mitroglou,30,,normal,ESPN
 2010-0218,AO Kerkyra,Denis Epstein,64,,penalti,ESPN
@@ -2825,7 +2825,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0057,AEK Atenas,Christos Aravidis,35,,normal,ESPN
 2015-0057,AEK Atenas,Ronald Vargas,60,,normal,ESPN
 2015-0057,Iraklis,Apostolos Vellios,64,,normal,ESPN
-2015-0057,AEK Atenas,Jorge Leal Rodrigues Helder Barbosa,66,,normal,ESPN
+2015-0057,AEK Atenas,Hélder Barbosa,66,,normal,ESPN
 2015-0057,AEK Atenas,Diego Rende Mario Buonanotte,89,,normal,ESPN
 2015-0059,Platanias,Luka Milunovic,30,,normal,ESPN
 2015-0059,Panetolikos,Leandro Kappel,49,,normal,ESPN
@@ -2917,7 +2917,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0104,Atromitos,Eduardo Brito,65,,normal,ESPN
 2015-0104,Panetolikos,Lucas Martin Villafanez,69,,normal,ESPN
 2015-0106,Panionios,Olivier Boumal,38,,normal,ESPN
-2015-0106,AEK Atenas,Jorge Leal Rodrigues Helder Barbosa,56,,normal,ESPN
+2015-0106,AEK Atenas,Hélder Barbosa,56,,normal,ESPN
 2015-0107,PAS Giannina,Evripidis Giakos,17,,normal,ESPN
 2015-0108,Atromitos,Fernando Usero,90,4,normal,ESPN
 2015-0109,Olympiacos,Alejandro Domínguez,45,5,normal,ESPN
@@ -2951,8 +2951,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0124,Panionios,Spiros Risvanis,63,,normal,ESPN
 2015-0124,Olympiacos,Felipe Pardo,73,,normal,ESPN
 2015-0124,Olympiacos,Brown Ideye,79,,normal,ESPN
-2015-0125,AEK Atenas,Jorge Leal Rodrigues Helder Barbosa,26,,normal,ESPN
-2015-0125,AEK Atenas,Jorge Leal Rodrigues Helder Barbosa,31,,normal,ESPN
+2015-0125,AEK Atenas,Hélder Barbosa,26,,normal,ESPN
+2015-0125,AEK Atenas,Hélder Barbosa,31,,normal,ESPN
 2015-0125,AEK Atenas,Rafik Djebbour,81,,normal,ESPN
 2015-0126,Panetolikos,Lucas Martin Villafanez,2,,normal,ESPN
 2015-0126,Panathinaikos,Mehdi Abeid,6,,normal,ESPN
@@ -2962,7 +2962,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0126,Panathinaikos,Mehdi Abeid,90,2,normal,ESPN
 2015-0127,AEK Atenas,Christos Aravidis,10,,normal,ESPN
 2015-0127,Xanthi,Karim Soltani,17,,normal,ESPN
-2015-0127,AEK Atenas,Jorge Leal Rodrigues Helder Barbosa,53,,normal,ESPN
+2015-0127,AEK Atenas,Hélder Barbosa,53,,normal,ESPN
 2015-0130,Olympiacos,Brown Ideye,16,,normal,ESPN
 2015-0130,Olympiacos,Felipe Pardo,42,,normal,ESPN
 2015-0130,Olympiacos,Alejandro Domínguez,56,,normal,ESPN
@@ -2989,7 +2989,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0139,Veria,Radoslaw Majewski,65,,normal,ESPN
 2015-0139,PAOK,Stefanos Athanasiadis,74,,normal,ESPN
 2015-0140,AEK Atenas,Ronald Vargas,6,,normal,ESPN
-2015-0140,AEK Atenas,Jorge Leal Rodrigues Helder Barbosa,59,,normal,ESPN
+2015-0140,AEK Atenas,Hélder Barbosa,59,,normal,ESPN
 2015-0142,Platanias,Leonardo Ramos,35,,normal,ESPN
 2015-0142,Olympiacos,Kostas Fortounis,72,,normal,ESPN
 2015-0143,PAOK,Giannis Mystakidis,31,,normal,ESPN
@@ -4464,7 +4464,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0102,Olympiacos,Jagos Vukovic,76,,normal,ESPN
 2018-0103,Panetolikos,Willyan,3,,normal,ESPN
 2018-0103,Panetolikos,Vlad Morar,25,,normal,ESPN
-2018-0103,Apollon Smyrnis,Thomás ,48,,normal,ESPN
+2018-0103,Apollon Smyrnis,Thomás,48,,normal,ESPN
 2018-0104,Levadiakos,Fotis Ioannidis,41,,normal,ESPN
 2018-0104,Panionios,Roland Alberg,90,5,normal,ESPN
 2018-0105,Panetolikos,Alexandros Malis,63,,normal,ESPN
@@ -4477,7 +4477,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0107,Panionios,Fiorin Durmishaj,82,,normal,ESPN
 2018-0107,PAS Giannina,Euripidis Giakos,83,,normal,ESPN
 2018-0107,PAS Giannina,Euripidis Giakos,88,,penalti,ESPN
-2018-0108,Apollon Smyrnis,Thomás ,59,,normal,ESPN
+2018-0108,Apollon Smyrnis,Thomás,59,,normal,ESPN
 2018-0110,Olympiacos,Miguel Guerrero,32,,normal,ESPN
 2018-0110,Olympiacos,Ioannis Fetfatzidis,46,,normal,ESPN
 2018-0110,Olympiacos,Omar Elabdellaoui,51,,normal,ESPN
@@ -5487,7 +5487,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0062,Panetolikos,Javier Mendoza,90,4,penalti,ESPN
 2020-0063,Apollon Smyrnis,Sotiris Tsiloulis,43,,normal,ESPN
 2020-0063,Apollon Smyrnis,Domingues,48,,normal,ESPN
-2020-0063,Apollon Smyrnis,Thomás ,55,,normal,ESPN
+2020-0063,Apollon Smyrnis,Thomás,55,,normal,ESPN
 2020-0063,Volos NFC,Tasos Douvikas,60,,normal,ESPN
 2020-0063,Volos NFC,Julián Bartolo,79,,normal,ESPN
 2020-0063,Volos NFC,Rodrigo Colombo,90,2,normal,ESPN
@@ -5674,7 +5674,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0144,Panetolikos,Gboly Ariyibi,16,,normal,ESPN
 2020-0144,PAS Giannina,Sandi Krizman,54,,penalti,ESPN
 2020-0144,PAS Giannina,Giannis Kargas,84,,normal,ESPN
-2020-0145,Apollon Smyrnis,Thomás ,42,,normal,ESPN
+2020-0145,Apollon Smyrnis,Thomás,42,,normal,ESPN
 2020-0145,Apollon Smyrnis,Abiola Dauda,67,,normal,ESPN
 2020-0145,Atromitos,Theofanis Mavromatis,90,,normal,ESPN
 2020-0148,Volos NFC,Juan Perea,3,,normal,ESPN

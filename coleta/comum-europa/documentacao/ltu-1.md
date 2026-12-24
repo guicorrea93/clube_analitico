@@ -213,10 +213,6 @@ Registradas em `coleta/ltu-1/importar.py`; cada uma também aparece no relatóri
 - **1938/39 · Švyturys Klaipėda:** saiu no meio da temporada, com a anexação de Klaipėda pela Alemanha em março de 1939 (RSSSF, litohist.html: "Germany Invasion in Klaipeda"; 7 jogos): não caiu em campo
 - **1990 · Sirijietis Klaipėda:** 3º da Aukščiausioji lyga, classificado para a liga de 1991 (Wikipédia en: "Qualification to ... the 1991 LFF Lyga"), que ele não jogou; as fontes não dizem por quê: não caiu em campo
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused', re.IGNORECASE)
-
 ### Jogos decididos fora de campo, com o placar oficial dado à mão (`DECIDIDOS`)
 
 - **2015 · Kruoja Pakruojis · Stumbras · 2015-09-16:** [0, 3] W.O. ("walkover" na matriz da Wikipédia; RSSSF, lito2015.html: "Kruoja 0-3 Stumbras", 27ª rodada); o ogol dá o jogo com o mando invertido e sem placar ("DA")

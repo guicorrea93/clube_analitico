@@ -125,10 +125,6 @@ Registradas em `coleta/kvx-1/importar.py`; cada uma também aparece no relatóri
 - **2006/07 · Ferizaj:** excluído da competição depois da 25ª rodada, com os jogos que faltavam dados por 0-3 (RSSSF, kosovo07.html: "Ferizaji excluded from competition after round 25"); exclusão não é queda em campo (D-18)
 - **2013/14 · Hysi:** desistiu na pausa de inverno, com os jogos que faltavam dados por 0-3 (RSSSF, kosovo2014.html: "Hysi withdrew during winter break"; Wikipédia: "Match awarded due to the exclusion of Hysi"); desistência não é queda em campo (D-18)
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused', re.IGNORECASE)
-
 ## 8. O que não deu para coletar
 
 - **1991/92 a 1995/96:** só o campeão (nenhuma fonte acessível tem a tabela ou os jogos; o livro da FFK "Futbolli 1991–2011" no web.archive.org é a única fonte candidata, não conferida).

@@ -115,10 +115,6 @@ Registradas em `coleta/rus-1/importar.py`; cada uma também aparece no relatóri
 - **2017/18 · Amkar Perm:** ficou sem a licença da Premier Liga e da 2ª divisão, por dívidas, e saiu da liga (RSSSF, rus2019.html: "Amcar Perm was denied both RFPL and FNL licences ... Thus, Anji Makhachkala are saved from relegation")
 - **2024/25 · Khimki:** ficou sem a licença da Premier Liga e foi para a 2ª divisão (RSSSF, rus2026.html: "FC Hímki were denied the RPL license and relegated to First League")
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused', re.IGNORECASE)
-
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
 - **1993:** Luch Vladivostok e Okean Nakhodka (15º e 16º) caíram no torneio por 3 vagas com clubes da 2ª divisão, que o Krylia Sovetov (14º) passou (RSSSF, rus93.html: "Tournament for 3 places in the Supreme League'94", fora do escopo); a marca da Wikipédia só traz os dois últimos

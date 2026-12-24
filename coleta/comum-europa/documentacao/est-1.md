@@ -164,10 +164,6 @@ Registradas em `coleta/est-1/importar.py`; cada uma também aparece no relatóri
 - **2021 · Viljandi Tulevik:** desistiu por problemas financeiros depois da temporada, o que manteve o Vaprus na liga (RSSSF, est2021.html: "after the season, Viljandi Tulevik voluntary withdrew because of financial reasons; because of this Pärnu Vaprus remained at the top level")
 - **1999 · Lelle:** ganhou a barragem, mas o Flora o trocou pelo FC Valga no seu sistema de clubes (RSSSF, est99.html: "As FC Flora decided to replace Lelle SK by FC Valga in their system, FC Valga will replace Lelle SK in Meistriiliga 2000")
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused', re.IGNORECASE)
-
 ### Jogos decididos fora de campo, com o placar oficial dado à mão (`DECIDIDOS`)
 
 - **1999 · Levadia Tallinn · Eesti Põlevkivi Jõhvi · 1999-10-27:** [3, 0] W.O.: o Eesti Põlevkivi não apareceu (nota da matriz da Wikipédia: "The victory was awarded to Levadia, as the Eesti Põlevkivi Jõhvi did not show up")

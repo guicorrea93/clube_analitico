@@ -113,10 +113,6 @@ Registradas em `coleta/svn-1/importar.py`; cada uma também aparece no relatóri
 - **2004/05 · Olimpija Ljubljana (1945):** dissolvido no meio da temporada por problemas financeiros e excluído da liga (Wikipédia: "were dissolved during the season due to the financial problems, and then were excluded from the league")
 - **2025/26 · Domžale:** desistiu depois de 18 rodadas por insolvência e foi dissolvido (Wikipédia: "withdrew from the league after 18 rounds due to financial insolvency")
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused', re.IGNORECASE)
-
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
 - **1993/94:** o Svoboda Ljubljana (Optimizem Svoboda na RSSSF) não está em 1994/95, sem o motivo nas fontes (a tabela da Wikipédia marca só o Krka e o Slovan como rebaixados): fica como rebaixado

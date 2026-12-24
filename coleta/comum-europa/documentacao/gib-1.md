@@ -226,10 +226,6 @@ Registradas em `coleta/gib-1/importar.py`; cada uma também aparece no relatóri
 - **2020/21 · Boca Gibraltar:** excluído no meio da temporada, com todos os resultados anulados (RSSSF, gib2021.html: "FC Boca Juniors Gibraltar had their license revoked and were excluded from the league"); exclusão não é queda em campo (D-18)
 - **2025/26 · Manchester 62:** o clube foi dissolvido em 2026 (artigo Manchester 62 F.C. da Wikipédia, "dissolved = 2026", consulta de 23/12/2026) e não está em 2026/27 no ogol; dissolução não é queda em campo (D-18)
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused', re.IGNORECASE)
-
 ### Jogos decididos fora de campo, com o placar oficial dado à mão (`DECIDIDOS`)
 
 - **2022/23 · St Joseph's · Mons Calpe · 2022-12-16:** [3, 0] terminou 2-2 e o resultado foi dado como 3-0 ao St Joseph's (Wikipédia, 2022–23 Gibraltar Football League: "The match between St Joseph's and Mons Calpe on 16 December 2022 originally finished 2–2, but was later awarded as a 3–0 win to St Joseph's"; o ogol dá "DA", sem placar; a RSSSF dá o 2-2 e a tabela dela conta o 2-2)

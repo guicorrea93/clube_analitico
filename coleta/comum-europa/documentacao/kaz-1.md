@@ -184,10 +184,6 @@ Registradas em `coleta/kaz-1/importar.py`; cada uma também aparece no relatóri
 - **2012 · Kaisar:** não se inscreveu para 2013 (RSSSF, kaz2012.html: "Qaysar Qizilorda do not enter 2013")
 - **2023 · Maktaaral:** ficou sem a licença para 2024 e foi para a 3ª divisão (RSSSF, kaz2024.html: "Maqtaaral (Atakent) failed to obtain the license for 2024 and were relegated. Premier League runs with 13 club")
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|declared invalid|official (?:home|away) win|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|ar, re.IGNORECASE)
-
 ### Jogos decididos fora de campo, com o placar oficial dado à mão (`DECIDIDOS`)
 
 - **2015 · Atyrau · Zhetysu · 2015-06-24:** [3, 0] W.O. dado ao Atyrau; em campo, 1-2, o placar do ogol (RSSSF, kaz2015.html: "Atirau awd Jetisu [awarded 3-0, originally 1-2]"; a matriz e a tabela da Wikipédia contam o 3-0)

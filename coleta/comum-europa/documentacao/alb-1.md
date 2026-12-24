@@ -214,10 +214,6 @@ Registradas em `coleta/alb-1/importar.py`; cada uma também aparece no relatóri
 - **2013/14 · Bylis:** excluído da liga depois do incidente violento no jogo contra o Laçi, na 24ª rodada (nota da tabela da Wikipédia: "Bylis was excluded from the league and relegated"; os jogos que faltavam foram dados aos adversários): exclusão, não queda em campo (D-18)
 - **2018/19 · Kamza:** excluído da liga depois da agressão de dirigentes e torcedores (RSSSF, alba2019.html: "Kamza excluded from the league"; os jogos que faltavam foram dados aos adversários): exclusão, não queda em campo (D-18)
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive|show)|would not travel|refused|give up|, re.IGNORECASE)
-
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
 - **1961:** a RSSSF (alba61.html) marca o Vllaznia e o Tomori como rebaixados, mas a liga seguinte (1962/63, depois de um ano sem campeonato) passou a 12 clubes e os dois a jogaram: pela regra do projeto (rebaixado = quem não está na seguinte), não caíram

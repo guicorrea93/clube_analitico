@@ -23,6 +23,12 @@ def _n(s: str) -> int:
     return int(s) if s.isdigit() else NUMEROS[s]
 
 
+def _menos(s: str) -> str:
+    """"N pontos a menos", no singular quando é 1."""
+    n = _n(s)
+    return f"{n} ponto a menos" if n == 1 else f"{n} pontos a menos"
+
+
 def _placares(s: str) -> str:
     return s.replace("–", "-").strip().rstrip(".")
 
@@ -67,7 +73,7 @@ REGRAS: list[tuple[re.Pattern, callable]] = [
     (re.compile(r"^Head-to-head away goals(?: scored)?:\s*(.*?)\.?$", re.I),
      lambda m: f"gols fora no confronto direto: {m.group(1)}"),
     (re.compile(r"^(\S[^:]{1,40}): (\d+) points?$", re.I), lambda m: f"pontos no confronto direto: {m.group(1)} {m.group(2)}"),
-    (re.compile(r"^(.+?) had (\w+) points? deducted\.?$", re.I), lambda m: f"{m.group(1)}: {_n(m.group(2))} pontos a menos"),
+    (re.compile(r"^(.+?) had (\w+) points? deducted\.?$", re.I), lambda m: f"{m.group(1)}: {_menos(m.group(2))}"),
     # confronto direto só com códigos e placares ("SEV 1–3 ATM; ATM 1–0 SEV", "OSA: 10 pts; CEL: 7 pts")
     (re.compile(r"^[A-ZÁÉÍÓÚÇ]{2,4}\b[A-ZÁÉÍÓÚÇ0-9:;,.()\s\-–→=+*]*(?:pts?\.?)?[A-ZÁÉÍÓÚÇ0-9:;,.()\s\-–→=+*pts]*$"),
      lambda m: "confronto direto: " + re.sub(r"\s*\bpts?\b\.?", "", m.group(0).replace("–", "-")).strip().rstrip(".")),
@@ -84,8 +90,8 @@ REGRAS: list[tuple[re.Pattern, callable]] = [
                + f": {_placares(m.group(5)).replace('–', '-')}"),
     # punições
     (re.compile(r"^(.+?) (?:were|was|have been|had been) (?:docked|deducted) (\w+) points?\.?$", re.I),
-     lambda m: f"{m.group(1)}: {_n(m.group(2))} pontos a menos"),
-    (re.compile(r"^(\w+) points? deducted\.?$", re.I), lambda m: f"{_n(m.group(1))} pontos a menos"),
+     lambda m: f"{m.group(1)}: {_menos(m.group(2))}"),
+    (re.compile(r"^(\w+) points? deducted\.?$", re.I), lambda m: f"{_menos(m.group(1))}"),
 ]
 
 # frases sem regra: a tradução (None = descartada). Chave = a nota como vem da Wikipédia (sem o ponto final).

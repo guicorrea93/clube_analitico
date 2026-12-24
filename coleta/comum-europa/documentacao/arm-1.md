@@ -140,10 +140,6 @@ Registradas em `coleta/arm-1/importar.py`; cada uma também aparece no relatóri
 - **2020/21 · Lori:** excluído depois de 16 jogos, com os 8 restantes dados por 0-3 contra ele (RSSSF, arme2021.html: "Lori excluded after playing 16 matches"; Wikipédia: "declared 3–0 forfeits")
 - **2012/13 · Impuls:** dissolvido no fim da temporada (RSSSF, arme2013.html: "Impuls were dissolved at the end of the season"; Wikipédia: "the team was dissolved by the decision of the owners")
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused', re.IGNORECASE)
-
 ### Jogos decididos fora de campo, com o placar oficial dado à mão (`DECIDIDOS`)
 
 - **2017/18 · Ararat Yerevan · Gandzasar Kapan · 2017-09-17:** [0, 3] W.O. dado ao Gandzasar; em campo, 0-2, o placar do ogol e da matriz da Wikipédia (RSSSF, arme2018.html: "awarded 0-3; originally 0-2"; as tabelas da Wikipédia e da RSSSF contam o 0-3)

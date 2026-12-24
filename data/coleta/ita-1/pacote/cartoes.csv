@@ -217,7 +217,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2001-0062,Brescia,Alessandro Calori,71,,amarelo,ESPN
 2001-0062,Piacenza,Francesco Matuzalem,75,,amarelo,ESPN
 2001-0062,Brescia,Antonio Filippini,90,,amarelo,ESPN
-2001-0063,Torino,Luca. Mezzano,8,,amarelo,ESPN
+2001-0063,Torino,Luca Mezzano,8,,amarelo,ESPN
 2001-0063,Perugia,Fabio Gatti,12,,amarelo,ESPN
 2001-0063,Torino,Cristiano Lucarelli,14,,amarelo,ESPN
 2001-0063,Perugia,Fabio Bazzani,22,,amarelo,ESPN
@@ -4134,7 +4134,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0095,Atalanta,Nicola Mingazzini,90,,amarelo,ESPN
 2004-0096,Messina,Rahman Rezaei,30,,amarelo,ESPN
 2004-0096,Messina,Alessandro Parisi,37,,amarelo,ESPN
-2004-0096,Bologna, Valentin Nastase,45,,amarelo,ESPN
+2004-0096,Bologna,Valentin Nastase,45,,amarelo,ESPN
 2004-0096,Messina,Alessandro Parisi,56,,vermelho,ESPN
 2004-0096,Messina,Salvatore Aronica,65,,amarelo,ESPN
 2004-0096,Bologna,Andrea Sussi,68,,amarelo,ESPN
@@ -4181,7 +4181,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0105,Atalanta,Antonio Bernardini,67,,amarelo,ESPN
 2004-0106,Bologna,Leonardo Colucci,8,,amarelo,ESPN
 2004-0106,Inter de Milão,Nicolás Burdisso,73,,amarelo,ESPN
-2004-0106,Bologna, Valentin Nastase,75,,amarelo,ESPN
+2004-0106,Bologna,Valentin Nastase,75,,amarelo,ESPN
 2004-0106,Inter de Milão,Esteban Cambiasso,84,,amarelo,ESPN
 2004-0106,Bologna,Alessandro Gamberini,90,,amarelo,ESPN
 2004-0106,Inter de Milão,Sinisa Mihajlovic,90,,amarelo,ESPN
@@ -4271,7 +4271,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0124,Reggina,Gaetano De Rosa,55,,amarelo,ESPN
 2004-0124,Reggina,Shunsuke Nakamura,74,,amarelo,ESPN
 2004-0124,Atalanta,Michele Marcolini,77,,vermelho,ESPN
-2004-0125,Bologna, Valentin Nastase,24,,amarelo,ESPN
+2004-0125,Bologna,Valentin Nastase,24,,amarelo,ESPN
 2004-0125,Lecce,Massimo Paci,28,,amarelo,ESPN
 2004-0125,Bologna,Claudio Bellucci,84,,amarelo,ESPN
 2004-0125,Bologna,Fabio Petruzzi,84,,amarelo,ESPN
@@ -4306,7 +4306,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0133,Bologna,Alessandro Gamberini,31,,amarelo,ESPN
 2004-0133,Fiorentina,Fabrizio Miccoli,39,,amarelo,ESPN
 2004-0133,Bologna,Mourad Meghni,58,,amarelo,ESPN
-2004-0133,Bologna, Valentin Nastase,64,,amarelo,ESPN
+2004-0133,Bologna,Valentin Nastase,64,,amarelo,ESPN
 2004-0133,Fiorentina,Christian Rigano,65,,amarelo,ESPN
 2004-0134,Roma,Francesco Totti,26,,amarelo,ESPN
 2004-0134,Roma,Gaetano D'Agostino,42,,amarelo,ESPN
@@ -4473,7 +4473,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2004-0173,Atalanta,Luigi Sala,60,,amarelo,ESPN
 2004-0173,Atalanta,Andrea Lazzari,68,,amarelo,ESPN
 2004-0173,Atalanta,Andrea Lazzari,90,,vermelho,ESPN
-2004-0174,Bologna, Valentin Nastase,12,,amarelo,ESPN
+2004-0174,Bologna,Valentin Nastase,12,,amarelo,ESPN
 2004-0174,Chievo,Marco Malagò,14,,amarelo,ESPN
 2004-0174,Bologna,Federico Giunti,39,,amarelo,ESPN
 2004-0174,Bologna,Claudio Bellucci,68,,amarelo,ESPN
@@ -7172,7 +7172,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0021,Messina,Mitsuo Ogasawara,71,,amarelo,ESPN
 2006-0021,Messina,Salvatore Masiello,83,,amarelo,ESPN
 2006-0021,Reggina,Rolando Bianchi,83,,amarelo,ESPN
-2006-0022,Ascoli, Valentin Nastase,43,,amarelo,ESPN
+2006-0022,Ascoli,Valentin Nastase,43,,amarelo,ESPN
 2006-0022,Ascoli,Marco Delvecchio,90,,amarelo,ESPN
 2006-0022,Milan,Massimo Ambrosini,90,1,amarelo,ESPN
 2006-0023,Fiorentina,Adrian Mutu,19,,amarelo,ESPN
@@ -7241,7 +7241,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0034,Ascoli,Marco Pecorari,12,,amarelo,ESPN
 2006-0034,Ascoli,Domenico Giampa,21,,amarelo,ESPN
 2006-0034,Sampdoria,Fabio Quagliarella,38,,amarelo,ESPN
-2006-0034,Ascoli, Valentin Nastase,45,2,amarelo,ESPN
+2006-0034,Ascoli,Valentin Nastase,45,2,amarelo,ESPN
 2006-0034,Ascoli,Aleksandar Lukovic,50,,amarelo,ESPN
 2006-0034,Sampdoria,Giulio Falcone,56,,vermelho,ESPN
 2006-0035,Empoli,Nicola Ascoli,25,,amarelo,ESPN
@@ -7310,7 +7310,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0049,Sampdoria,Luca Castellazzi,90,2,amarelo,ESPN
 2006-0050,Udinese,Antonio Di Natale,8,,amarelo,ESPN
 2006-0050,Ascoli,Simone Pesce,20,,amarelo,ESPN
-2006-0050,Ascoli, Valentin Nastase,31,,amarelo,ESPN
+2006-0050,Ascoli,Valentin Nastase,31,,amarelo,ESPN
 2006-0050,Ascoli,Viktor Budyanski,42,,amarelo,ESPN
 2006-0050,Udinese,Asamoah Gyan,45,2,amarelo,ESPN
 2006-0050,Udinese,Cesare Natali,50,,amarelo,ESPN
@@ -7439,7 +7439,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0072,Ascoli,Marco Delvecchio,10,,amarelo,ESPN
 2006-0072,Ascoli,Simone Pesce,45,,amarelo,ESPN
 2006-0072,Ascoli,Giampietro Perrulli,45,,amarelo,ESPN
-2006-0072,Ascoli, Valentin Nastase,49,,amarelo,ESPN
+2006-0072,Ascoli,Valentin Nastase,49,,amarelo,ESPN
 2006-0072,Roma,Daniele De Rossi,63,,amarelo,ESPN
 2006-0072,Roma,Simone Perrotta,65,,amarelo,ESPN
 2006-0072,Ascoli,Gianluca Pagliuca,66,,amarelo,ESPN
@@ -8048,7 +8048,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0188,Sampdoria,Fabio Bazzani,69,,amarelo,ESPN
 2006-0188,Fiorentina,Adrian Mutu,90,6,amarelo,ESPN
 2006-0189,Udinese,Raffale De Martino,41,,amarelo,ESPN
-2006-0190,Ascoli, Valentin Nastase,32,,amarelo,ESPN
+2006-0190,Ascoli,Valentin Nastase,32,,amarelo,ESPN
 2006-0190,Atalanta,Adriano Pereira Da Silva,50,,amarelo,ESPN
 2006-0190,Ascoli,Matteo Melara,58,,amarelo,ESPN
 2006-0190,Ascoli,Michele Paolucci,75,,amarelo,ESPN
@@ -8072,7 +8072,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0194,Catania,Giuseppe Colucci,24,,amarelo,ESPN
 2006-0194,Cagliari,David Suazo,36,,amarelo,ESPN
 2006-0194,Catania,Juan Manuel Vargas,45,,amarelo,ESPN
-2006-0194,Cagliari,Antonino D`Agostino,65,,amarelo,ESPN
+2006-0194,Cagliari,Antonino D'Agostino,65,,amarelo,ESPN
 2006-0194,Catania,Andrea Sottil,89,,amarelo,ESPN
 2006-0194,Catania,Gionathan Spinesi,90,1,amarelo,ESPN
 2006-0195,Empoli,Davide Moro,72,,amarelo,ESPN
@@ -8111,7 +8111,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0203,Ascoli,Gaetano Fontana,15,,amarelo,ESPN
 2006-0203,Ascoli,Matteo Melara,47,,amarelo,ESPN
 2006-0203,Ascoli,Michelangelo Minieri,48,,amarelo,ESPN
-2006-0203,Ascoli, Valentin Nastase,57,,amarelo,ESPN
+2006-0203,Ascoli,Valentin Nastase,57,,amarelo,ESPN
 2006-0203,Ascoli,Massimo Bonanni,59,,amarelo,ESPN
 2006-0203,Messina,Marco Zoro,63,,amarelo,ESPN
 2006-0203,Ascoli,Luigi Di Biagio,75,,amarelo,ESPN
@@ -8219,7 +8219,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0226,Ascoli,Paolo Foglio,21,,amarelo,ESPN
 2006-0226,Ascoli,Riccardo Corallo,23,,amarelo,ESPN
 2006-0226,Udinese,Cristián Zapata,45,1,amarelo,ESPN
-2006-0226,Ascoli, Valentin Nastase,66,,amarelo,ESPN
+2006-0226,Ascoli,Valentin Nastase,66,,amarelo,ESPN
 2006-0226,Udinese,Giampiero Pinzi,85,,amarelo,ESPN
 2006-0226,Ascoli,Stefano Guberti,85,,amarelo,ESPN
 2006-0227,Catania,Mauro Minelli,20,,amarelo,ESPN
@@ -8363,7 +8363,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0254,Roma,Ricardo Faty,26,,amarelo,ESPN
 2006-0254,Ascoli,Viktor Budyanski,37,,amarelo,ESPN
 2006-0254,Ascoli,Andrea Soncin,54,,amarelo,ESPN
-2006-0254,Ascoli, Valentin Nastase,60,,amarelo,ESPN
+2006-0254,Ascoli,Valentin Nastase,60,,amarelo,ESPN
 2006-0254,Ascoli,Dimitrios Eleftheropoulos,89,,amarelo,ESPN
 2006-0255,Palermo FC,Franco Brienza,42,,amarelo,ESPN
 2006-0255,Palermo FC,Andrea Caracciolo,61,,vermelho,ESPN
@@ -8472,7 +8472,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0276,Ascoli,Paolo Foglio,19,,amarelo,ESPN
 2006-0276,Inter de Milão,Zlatan Ibrahimović,21,,amarelo,ESPN
 2006-0276,Ascoli,Stefano Lombardi,44,,amarelo,ESPN
-2006-0276,Ascoli, Valentin Nastase,68,,amarelo,ESPN
+2006-0276,Ascoli,Valentin Nastase,68,,amarelo,ESPN
 2006-0276,Inter de Milão,Dejan Stankovic,85,,amarelo,ESPN
 2006-0276,Inter de Milão,Walter Samuel,90,2,amarelo,ESPN
 2006-0277,Chievo,Franco Semioli,24,,amarelo,ESPN
@@ -8797,7 +8797,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2006-0335,Lazio,Lamberto Zauli,90,4,amarelo,ESPN
 2006-0336,Reggina,Maurizio Lanzaro,11,,amarelo,ESPN
 2006-0336,Ascoli,Paolo Zanetti,17,,amarelo,ESPN
-2006-0336,Ascoli, Valentin Nastase,38,,amarelo,ESPN
+2006-0336,Ascoli,Valentin Nastase,38,,amarelo,ESPN
 2006-0336,Ascoli,Michelangelo Minieri,52,,amarelo,ESPN
 2006-0336,Reggina,Giacomo Tedesco,55,,amarelo,ESPN
 2006-0336,Ascoli,Stefano Lombardi,71,,amarelo,ESPN
@@ -9342,7 +9342,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0066,Cagliari,Paolo Bianco,53,,amarelo,ESPN
 2007-0066,Genoa,Marco Borriello,59,,amarelo,ESPN
 2007-0066,Genoa,Marco Di Vaio,74,,amarelo,ESPN
-2007-0066,Cagliari,Antonino D`Agostino,75,,amarelo,ESPN
+2007-0066,Cagliari,Antonino D'Agostino,75,,amarelo,ESPN
 2007-0066,Cagliari,Joaquin Larrivey,87,,amarelo,ESPN
 2007-0067,Lazio,Gaby Mudingayi,28,,amarelo,ESPN
 2007-0067,Lazio,Fernando Muslera,32,,amarelo,ESPN
@@ -22283,7 +22283,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2013-0367,Chievo,Alberto Paloschi,90,2,amarelo,ESPN
 2013-0368,Sampdoria,Shkodran Mustafi,63,,amarelo,ESPN
 2013-0369,Genoa,Andrea Bertolacci,32,,amarelo,ESPN
-2013-0369,Genoa,Cabral ,49,,amarelo,ESPN
+2013-0369,Genoa,Cabral,49,,amarelo,ESPN
 2013-0369,Sassuolo,Domenico Berardi,64,,amarelo,ESPN
 2013-0369,Genoa,Alberto Gilardino,78,,amarelo,ESPN
 2013-0369,Genoa,Nicolás Burdisso,81,,amarelo,ESPN
@@ -42787,7 +42787,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2025-0081,Milan,Matteo Gabbia,90,3,amarelo,ESPN
 2025-0082,Napoli,Mathías Olivera,26,,amarelo,ESPN
 2025-0082,Lecce,Ylber Ramadani,62,,amarelo,ESPN
-2025-0082,Lecce,Konan N’Dri,88,,amarelo,ESPN
+2025-0082,Lecce,Konan N'Dri,88,,amarelo,ESPN
 2025-0083,Parma,Mateo Pellegrino,38,,amarelo,ESPN
 2025-0083,Parma,Mariano Troilo,43,,amarelo,ESPN
 2025-0083,Parma,Christian Ordoñez,90,1,amarelo,ESPN
@@ -42936,7 +42936,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2025-0116,Inter de Milão,Hakan Çalhanoglu,61,,amarelo,ESPN
 2025-0116,Milan,Strahinja Pavlovic,72,,amarelo,ESPN
 2025-0117,Lazio,Matteo Guendouzi,79,,amarelo,ESPN
-2025-0117,Lecce,Konan N’Dri,82,,amarelo,ESPN
+2025-0117,Lecce,Konan N'Dri,82,,amarelo,ESPN
 2025-0118,Cremonese,Martín Payero,32,,amarelo,ESPN
 2025-0118,Roma,Jan Ziólkowski,45,,amarelo,ESPN
 2025-0118,Roma,,62,,amarelo,ESPN
@@ -43785,7 +43785,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2025-0333,Lecce,Ylber Ramadani,67,,amarelo,ESPN
 2025-0333,Verona,Nicolás Valentini,82,,amarelo,ESPN
 2025-0333,Lecce,Walid Cheddira,86,,amarelo,ESPN
-2025-0333,Lecce,Konan N’Dri,90,3,amarelo,ESPN
+2025-0333,Lecce,Konan N'Dri,90,3,amarelo,ESPN
 2025-0333,Lecce,Danilo Veiga,90,7,amarelo,ESPN
 2025-0334,Pisa,Simone Canestrelli,18,,amarelo,ESPN
 2025-0334,Pisa,Isak Vural,44,,amarelo,ESPN

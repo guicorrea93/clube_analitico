@@ -1262,7 +1262,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0153,Atromitos,D Luciano,79,,amarelo,ESPN
 2007-0153,Atromitos,Lucas Trejo,82,,vermelho,ESPN
 2007-0154,AEK Atenas,Tam Nsaliwa,0,,amarelo,ESPN
-2007-0154,AEK Atenas,Alves Washington Regufe Geraldo,66,,vermelho,ESPN
+2007-0154,AEK Atenas,Geraldo,66,,vermelho,ESPN
 2007-0155,Veria,Radovan Krivokapic,43,,amarelo,ESPN
 2007-0155,Veria,Miha Kline,60,,amarelo,ESPN
 2007-0155,Veria,Joost Terol,64,,amarelo,ESPN
@@ -1538,7 +1538,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2007-0203,PAOK,Lazaros Christodoulopoulos,0,,amarelo,ESPN
 2007-0204,Apollon Kalamarias,Ahilleas Sarakatsanos,0,,amarelo,ESPN
 2007-0204,AEK Atenas,Christos Bourbos,0,,amarelo,ESPN
-2007-0204,AEK Atenas,Alves Washington Regufe Geraldo,0,,amarelo,ESPN
+2007-0204,AEK Atenas,Geraldo,0,,amarelo,ESPN
 2007-0204,AEK Atenas,Tam Nsaliwa,0,,amarelo,ESPN
 2007-0205,Aris Salônica,Barbieri Marco Aurelio,0,,amarelo,ESPN
 2007-0205,Aris Salônica,Konstantinos Nebegleras,0,,amarelo,ESPN
@@ -1934,7 +1934,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0034,OFI Creta,Elini Dimoutsos,0,,amarelo,ESPN
 2008-0034,OFI Creta,Nikos Kounenakis,0,,amarelo,ESPN
 2008-0034,OFI Creta,Manolis Moniakis,0,,amarelo,ESPN
-2008-0035,Asteras Tripolis,Anderson Da Silva Marcelao,0,,amarelo,ESPN
+2008-0035,Asteras Tripolis,Marcelão,0,,amarelo,ESPN
 2008-0035,Xanthi,Diego Quintana,0,,amarelo,ESPN
 2008-0035,Xanthi,Stavros Tziortziopoulos,0,,amarelo,ESPN
 2008-0036,Olympiacos,Didier Domi,0,,amarelo,ESPN
@@ -2358,7 +2358,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0104,Panionios,Marios Nikolaou,0,,amarelo,ESPN
 2008-0104,Panionios,Sekou Berthe,0,,amarelo,ESPN
 2008-0104,Larissa,Elias Kiriakidis,0,,amarelo,ESPN
-2008-0104,Larissa, Nolberto Solano,0,,amarelo,ESPN
+2008-0104,Larissa,Nolberto Solano,0,,amarelo,ESPN
 2008-0104,Larissa,Nikos Dabizas,0,,amarelo,ESPN
 2008-0104,Panionios,Giorgos Tzavellas,90,,vermelho,ESPN
 2008-0105,Asteras Tripolis,Adrián Bastía,0,,amarelo,ESPN
@@ -2367,14 +2367,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0105,Iraklis,Costas Foufoulas,0,,amarelo,ESPN
 2008-0105,Iraklis,Costas Giannoulis,0,,amarelo,ESPN
 2008-0105,Iraklis,Miguel Garcia,0,,amarelo,ESPN
-2008-0106,Larissa, Nolberto Solano,0,,amarelo,ESPN
+2008-0106,Larissa,Nolberto Solano,0,,amarelo,ESPN
 2008-0106,Larissa,Marcelo Sarmiento,0,,amarelo,ESPN
 2008-0106,Larissa,Christian Weber,0,,amarelo,ESPN
 2008-0106,Olympiacos,Alexandro Dudu,0,,amarelo,ESPN
 2008-0106,Olympiacos,Óscar,0,,amarelo,ESPN
 2008-0106,Olympiacos,Didier Domi,0,,amarelo,ESPN
 2008-0106,Olympiacos,Avraam Papadopoulos,0,,amarelo,ESPN
-2008-0106,Larissa, Nolberto Solano,74,,vermelho,ESPN
+2008-0106,Larissa,Nolberto Solano,74,,vermelho,ESPN
 2008-0107,PAOK,Sotirios Balafas,0,,amarelo,ESPN
 2008-0107,PAOK,Vladimir Ivic,0,,amarelo,ESPN
 2008-0107,PAOK,Santos Elias Marcos Antonio,0,,amarelo,ESPN
@@ -2598,7 +2598,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0146,OFI Creta,Dimitris Arvanitis,0,,amarelo,ESPN
 2008-0146,OFI Creta,C Cornea,0,,amarelo,ESPN
 2008-0147,AEK Atenas,Juanfran,0,,amarelo,ESPN
-2008-0147,AEK Atenas,Alves Washington Regufe Geraldo,0,,amarelo,ESPN
+2008-0147,AEK Atenas,Geraldo,0,,amarelo,ESPN
 2008-0147,Panionios,Ioannis Kontoes,0,,amarelo,ESPN
 2008-0148,Aris Salônica,Sanel Jahic,0,,amarelo,ESPN
 2008-0148,Aris Salônica,Victor Vitolo,0,,amarelo,ESPN
@@ -2736,7 +2736,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0170,PAOK,Nikos Arabatzis,0,,amarelo,ESPN
 2008-0170,PAOK,Paulo Sergio Conceicao,0,,amarelo,ESPN
 2008-0170,PAOK,Vladimir Ivic,0,,amarelo,ESPN
-2008-0170,PAOK,Dorvalino Alves Maciel Lino,0,,amarelo,ESPN
+2008-0170,PAOK,Lino,0,,amarelo,ESPN
 2008-0171,Olympiacos,Paraskevas Antzas,0,,amarelo,ESPN
 2008-0171,Olympiacos,Anastasios Pantos,0,,amarelo,ESPN
 2008-0171,Olympiacos,Didier Domi,0,,amarelo,ESPN
@@ -2763,7 +2763,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0173,Panathinaikos,Simão,0,,amarelo,ESPN
 2008-0174,OFI Creta,Nikos Kounenakis,0,,amarelo,ESPN
 2008-0174,OFI Creta,Manolis Roubakis,0,,amarelo,ESPN
-2008-0174,Asteras Tripolis,Anderson Da Silva Marcelao,0,,amarelo,ESPN
+2008-0174,Asteras Tripolis,Marcelão,0,,amarelo,ESPN
 2008-0174,Asteras Tripolis,Rokas Stathis,0,,amarelo,ESPN
 2008-0174,Asteras Tripolis,Rokas Stathis,90,,vermelho,ESPN
 2008-0175,Panserraikos,Costas Kallimanis,0,,amarelo,ESPN
@@ -2802,10 +2802,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0179,OFI Creta,Kostas Stavrakakis,0,,amarelo,ESPN
 2008-0179,OFI Creta,C Cornea,0,,amarelo,ESPN
 2008-0180,Asteras Tripolis,Sokratis Fitanidis,0,,amarelo,ESPN
-2008-0180,Asteras Tripolis,Anderson Da Silva Marcelao,0,,amarelo,ESPN
+2008-0180,Asteras Tripolis,Marcelão,0,,amarelo,ESPN
 2008-0180,AEK Atenas,Nacho Scocco,0,,amarelo,ESPN
 2008-0180,AEK Atenas,Perparim Hetemaj,0,,amarelo,ESPN
-2008-0180,AEK Atenas,Alves Washington Regufe Geraldo,0,,amarelo,ESPN
+2008-0180,AEK Atenas,Geraldo,0,,amarelo,ESPN
 2008-0181,Ergotelis,Manuel Junior,0,,amarelo,ESPN
 2008-0181,Ergotelis,Lefteris Gialousis,0,,amarelo,ESPN
 2008-0182,Larissa,Franch Guela,0,,amarelo,ESPN
@@ -2890,7 +2890,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0193,Asteras Tripolis,Nikos Lazaridis,43,,amarelo,ESPN
 2008-0193,Asteras Tripolis,Sokratis Fitanidis,45,,amarelo,ESPN
 2008-0193,Aris Salônica,Antonio Calvo,52,,amarelo,ESPN
-2008-0193,Asteras Tripolis,Anderson Da Silva Marcelao,65,,amarelo,ESPN
+2008-0193,Asteras Tripolis,Marcelão,65,,amarelo,ESPN
 2008-0193,Asteras Tripolis,Lucio Filomeno,75,,amarelo,ESPN
 2008-0194,Iraklis,Serge Die,19,,amarelo,ESPN
 2008-0194,Iraklis,Panagiotis Kone,19,,amarelo,ESPN
@@ -2913,7 +2913,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0197,PAOK,Ibrahima Bakayoko,26,,amarelo,ESPN
 2008-0197,Olympiacos,Óscar,29,,amarelo,ESPN
 2008-0197,Olympiacos,Costas Mendrinos,61,,vermelho,ESPN
-2008-0197,PAOK,Dorvalino Alves Maciel Lino,68,,amarelo,ESPN
+2008-0197,PAOK,Lino,68,,amarelo,ESPN
 2008-0197,Olympiacos,Vasilis Torosidis,72,,amarelo,ESPN
 2008-0197,PAOK,Paulo Sergio Conceicao,85,,amarelo,ESPN
 2008-0197,Olympiacos,Anastasios Pantos,87,,amarelo,ESPN
@@ -2958,7 +2958,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0203,PAOK,Vieirinha,90,,amarelo,ESPN
 2008-0204,Asteras Tripolis,Filipe Ricardo dos Santos Esteves,27,,amarelo,ESPN
 2008-0204,Ergotelis,Mario Budimir,40,,amarelo,ESPN
-2008-0204,Asteras Tripolis,Anderson Da Silva Marcelao,45,,amarelo,ESPN
+2008-0204,Asteras Tripolis,Marcelão,45,,amarelo,ESPN
 2008-0204,Asteras Tripolis,Horacio Cardozo,83,,amarelo,ESPN
 2008-0205,Panionios,Bennard Kumordzi,56,,amarelo,ESPN
 2008-0205,Panionios,Manolis Skoufalis,73,,amarelo,ESPN
@@ -3061,7 +3061,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2008-0225,AEK Atenas,Daniel Majstorovic,75,,amarelo,ESPN
 2008-0225,Aris Salônica,Sergio Koke,85,,vermelho,ESPN
 2008-0225,AEK Atenas,Nathan Burns,90,,amarelo,ESPN
-2008-0225,AEK Atenas,Alves Washington Regufe Geraldo,90,,amarelo,ESPN
+2008-0225,AEK Atenas,Geraldo,90,,amarelo,ESPN
 2008-0225,Aris Salônica,Mario Pintos,90,,amarelo,ESPN
 2008-0226,Asteras Tripolis,Petros Kanakoudis,57,,amarelo,ESPN
 2008-0226,Asteras Tripolis,Leonidas Agryopoulos,74,,amarelo,ESPN
@@ -3349,7 +3349,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0039,Panthrakikos,.. Argiriou,35,,amarelo,ESPN
 2009-0039,Panthrakikos,Abdou Diallo,44,,amarelo,ESPN
 2009-0039,Ergotelis,Manuel Junior,56,,amarelo,ESPN
-2009-0039,Panthrakikos,Joao Paulo Silva Freitas Fajardo,58,,amarelo,ESPN
+2009-0039,Panthrakikos,Fajardo,58,,amarelo,ESPN
 2009-0039,Ergotelis,Michalis Fragoulakis,73,,amarelo,ESPN
 2009-0040,Kavala,Sinisa Dobrasinovic,17,,amarelo,ESPN
 2009-0040,Iraklis,Francisco Martos,35,,amarelo,ESPN
@@ -3406,7 +3406,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0050,Olympiacos,Georgios Galitsios,29,,amarelo,ESPN
 2009-0050,Asteras Tripolis,Lucas Wilchez,30,,amarelo,ESPN
 2009-0050,Olympiacos,Avraam Papadopoulos,44,,amarelo,ESPN
-2009-0050,Asteras Tripolis,Anderson Da Silva Marcelao,45,,amarelo,ESPN
+2009-0050,Asteras Tripolis,Marcelão,45,,amarelo,ESPN
 2009-0050,Asteras Tripolis,Adrián Bastía,50,,amarelo,ESPN
 2009-0050,Asteras Tripolis,Horacio Cardozo,59,,amarelo,ESPN
 2009-0050,Olympiacos,Raúl Bravo,85,,amarelo,ESPN
@@ -3508,7 +3508,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0067,Xanthi,Giannis Papadimitriou,72,,amarelo,ESPN
 2009-0067,Xanthi,Zdeno Strba,83,,amarelo,ESPN
 2009-0067,Xanthi,Kim Jaggy,89,,amarelo,ESPN
-2009-0067,PAOK,Dorvalino Alves Maciel Lino,90,,amarelo,ESPN
+2009-0067,PAOK,Lino,90,,amarelo,ESPN
 2009-0068,Ergotelis,Manolis Roubakis,39,,amarelo,ESPN
 2009-0068,Ergotelis,Manuel Junior,45,,amarelo,ESPN
 2009-0068,Ergotelis,Panagiotis Kordonouris,61,,amarelo,ESPN
@@ -3552,7 +3552,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0075,Panthrakikos,Alexis Ngambi,36,,amarelo,ESPN
 2009-0075,PAOK,Victor Vitolo,41,,amarelo,ESPN
 2009-0075,Panthrakikos,Vlasis Kazakis,90,,amarelo,ESPN
-2009-0075,PAOK,Dorvalino Alves Maciel Lino,90,,amarelo,ESPN
+2009-0075,PAOK,Lino,90,,amarelo,ESPN
 2009-0076,PAS Giannina,Elias Mihalopoulos,23,,amarelo,ESPN
 2009-0076,PAS Giannina,Giorgos Ntasios,40,,amarelo,ESPN
 2009-0076,Asteras Tripolis,Lucas Wilchez,45,,amarelo,ESPN
@@ -3621,7 +3621,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0086,Panathinaikos,Alexandros Tzorvas,61,,amarelo,ESPN
 2009-0086,Asteras Tripolis,Antonis Ladakis,63,,vermelho,ESPN
 2009-0086,Asteras Tripolis,Nikolaos Anastasopoulos,90,,amarelo,ESPN
-2009-0087,Panthrakikos,Joao Paulo Silva Freitas Fajardo,37,,amarelo,ESPN
+2009-0087,Panthrakikos,Fajardo,37,,amarelo,ESPN
 2009-0087,Panthrakikos,Filip Aresnijevic,63,,amarelo,ESPN
 2009-0087,Panionios,Fabian Estoyanoff,79,,amarelo,ESPN
 2009-0087,Panthrakikos,Zeljko Djokic,90,,amarelo,ESPN
@@ -3699,7 +3699,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0099,Olympiacos,Avraam Papadopoulos,69,,amarelo,ESPN
 2009-0099,Olympiacos,Luciano Galletti,72,,amarelo,ESPN
 2009-0099,Olympiacos,Georgios Galitsios,75,,amarelo,ESPN
-2009-0099,Xanthi,Marcelinho ,76,,amarelo,ESPN
+2009-0099,Xanthi,Marcelinho,76,,amarelo,ESPN
 2009-0099,Xanthi,Zdeno Strba,79,,amarelo,ESPN
 2009-0099,Olympiacos,Enzo Maresca,88,,amarelo,ESPN
 2009-0100,Ergotelis,Romano,32,,amarelo,ESPN
@@ -3763,7 +3763,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0110,Kavala,Douglas Ferreira,36,,amarelo,ESPN
 2009-0110,PAOK,Olivier Sorlin,43,,amarelo,ESPN
 2009-0110,Kavala,Vangelis Economou,58,,amarelo,ESPN
-2009-0110,PAOK,Dorvalino Alves Maciel Lino,59,,amarelo,ESPN
+2009-0110,PAOK,Lino,59,,amarelo,ESPN
 2009-0110,Kavala,Manolis Psomas,61,,amarelo,ESPN
 2009-0110,Kavala,Sinisa Dobrasinovic,82,,amarelo,ESPN
 2009-0111,Panionios,Carlos Castiglione,20,,amarelo,ESPN
@@ -3779,7 +3779,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0111,Larissa,Tumer Metin,90,,amarelo,ESPN
 2009-0112,Panthrakikos,Marcelo Alves,16,,amarelo,ESPN
 2009-0112,Olympiacos,Avraam Papadopoulos,29,,amarelo,ESPN
-2009-0112,Panthrakikos,Joao Paulo Silva Freitas Fajardo,35,,amarelo,ESPN
+2009-0112,Panthrakikos,Fajardo,35,,amarelo,ESPN
 2009-0112,Olympiacos,Geraldo Leonardo,63,,amarelo,ESPN
 2009-0113,Ergotelis,Dimitris Orfanos,25,,amarelo,ESPN
 2009-0113,Ergotelis,Manolis Roubakis,36,,amarelo,ESPN
@@ -3848,7 +3848,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0124,Iraklis,Victoras Iacob,71,,amarelo,ESPN
 2009-0125,AEK Atenas,Sanel Jahic,4,,amarelo,ESPN
 2009-0125,AEK Atenas,Nikos Karabelas,38,,amarelo,ESPN
-2009-0125,AEK Atenas,Alves Washington Regufe Geraldo,53,,amarelo,ESPN
+2009-0125,AEK Atenas,Geraldo,53,,amarelo,ESPN
 2009-0125,Olympiacos,Óscar,72,,amarelo,ESPN
 2009-0125,Olympiacos,Anastasios Pantos,79,,amarelo,ESPN
 2009-0125,AEK Atenas,Gustavo Manduca,86,,amarelo,ESPN
@@ -3884,7 +3884,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0130,PAOK,Nikos Arabatzis,59,,vermelho,ESPN
 2009-0131,Panathinaikos,Sebastián Leto,7,,amarelo,ESPN
 2009-0131,Panathinaikos,Kostas Katsouranis,32,,amarelo,ESPN
-2009-0131,Xanthi,Marcelinho ,38,,amarelo,ESPN
+2009-0131,Xanthi,Marcelinho,38,,amarelo,ESPN
 2009-0131,Xanthi,Giannis Papadimitriou,41,,amarelo,ESPN
 2009-0131,Panathinaikos,Georgios Karagounis,63,,amarelo,ESPN
 2009-0131,Xanthi,Konstantinos Fliskas,70,,amarelo,ESPN
@@ -3918,7 +3918,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0137,Iraklis,Panagiotis Kone,35,,amarelo,ESPN
 2009-0137,AEK Atenas,Nikos Georgeas,61,,amarelo,ESPN
 2009-0137,AEK Atenas,Carlos Araujo,68,,amarelo,ESPN
-2009-0137,AEK Atenas,Alves Washington Regufe Geraldo,75,,amarelo,ESPN
+2009-0137,AEK Atenas,Geraldo,75,,amarelo,ESPN
 2009-0137,Iraklis,Anastasios Katsabis,86,,amarelo,ESPN
 2009-0137,Iraklis,Costas Giannoulis,90,,amarelo,ESPN
 2009-0137,AEK Atenas,Carlos Araujo,90,,vermelho,ESPN
@@ -4057,7 +4057,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0160,Aris Salônica,Eddie Johnson,85,,amarelo,ESPN
 2009-0160,Aris Salônica,Michail Sifakis,90,,amarelo,ESPN
 2009-0161,Xanthi,Michael Gspurning,16,,amarelo,ESPN
-2009-0161,AEK Atenas,Alves Washington Regufe Geraldo,30,,amarelo,ESPN
+2009-0161,AEK Atenas,Geraldo,30,,amarelo,ESPN
 2009-0161,Xanthi,Odai Al Saify,34,,amarelo,ESPN
 2009-0161,AEK Atenas,Nikos Georgeas,87,,amarelo,ESPN
 2009-0163,Kavala,Ebi Smolarek,69,,amarelo,ESPN
@@ -4212,7 +4212,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0186,Asteras Tripolis,Nikos Lazaridis,58,,amarelo,ESPN
 2009-0186,Asteras Tripolis,Adrián Bastía,59,,amarelo,ESPN
 2009-0187,Xanthi,D Luciano,73,,amarelo,ESPN
-2009-0187,Xanthi,Marcelinho ,84,,amarelo,ESPN
+2009-0187,Xanthi,Marcelinho,84,,amarelo,ESPN
 2009-0188,Larissa,Aleksandar Radosavljevic,3,,amarelo,ESPN
 2009-0188,Larissa,Aleksandar Radosavljevic,15,,vermelho,ESPN
 2009-0188,Larissa,Jan Blazek,26,,amarelo,ESPN
@@ -4272,7 +4272,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0198,Asteras Tripolis,Antonis Ladakis,41,,amarelo,ESPN
 2009-0198,PAS Giannina,Konstatinos Kaznaferis,48,,amarelo,ESPN
 2009-0198,Asteras Tripolis,Shaloze Chikoze,58,,amarelo,ESPN
-2009-0198,Asteras Tripolis,Anderson Da Silva Marcelao,71,,amarelo,ESPN
+2009-0198,Asteras Tripolis,Marcelão,71,,amarelo,ESPN
 2009-0198,Asteras Tripolis,Adrián Bastía,76,,vermelho,ESPN
 2009-0198,Asteras Tripolis,Efstathios Rokkas,89,,amarelo,ESPN
 2009-0198,PAS Giannina,Paraskevas Andralas,90,,amarelo,ESPN
@@ -4282,7 +4282,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2009-0199,Levadiakos,Zubiaurre Iker Begona,77,,amarelo,ESPN
 2009-0200,Xanthi,Konstantinos Fliskas,27,,amarelo,ESPN
 2009-0200,Panionios,Edin Cocalic,44,,amarelo,ESPN
-2009-0200,Xanthi,Marcelinho ,53,,amarelo,ESPN
+2009-0200,Xanthi,Marcelinho,53,,amarelo,ESPN
 2009-0200,Panionios,Bennard Kumordzi,64,,amarelo,ESPN
 2009-0200,Xanthi,Stavros Stamatis,70,,amarelo,ESPN
 2009-0200,Xanthi,Marek Zienczuk,73,,amarelo,ESPN
@@ -4623,7 +4623,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0017,Ergotelis,Lefteris Gialousis,55,,amarelo,ESPN
 2010-0017,Xanthi,Emmaouil Bertos,64,,vermelho,ESPN
 2010-0017,Ergotelis,Dimitris Orfanos,89,,amarelo,ESPN
-2010-0017,Xanthi,Marcelinho ,89,,amarelo,ESPN
+2010-0017,Xanthi,Marcelinho,89,,amarelo,ESPN
 2010-0018,Larissa,Stathis Tavlaridis,7,,amarelo,ESPN
 2010-0018,Larissa,Stelios Venetidis,28,,amarelo,ESPN
 2010-0018,Iraklis,Victoras Iacob,70,,amarelo,ESPN
@@ -4712,7 +4712,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0032,PAOK,Pablo Contreras,25,,amarelo,ESPN
 2010-0032,Xanthi,Theodoros Vasilakakis,29,,amarelo,ESPN
 2010-0032,PAOK,Stelios Malezas,52,,amarelo,ESPN
-2010-0032,Xanthi,Marcelinho ,53,,amarelo,ESPN
+2010-0032,Xanthi,Marcelinho,53,,amarelo,ESPN
 2010-0032,PAOK,Pablo Contreras,73,,vermelho,ESPN
 2010-0032,Xanthi,George Boateng,90,,amarelo,ESPN
 2010-0032,PAOK,Nabil El Zhar,90,,amarelo,ESPN
@@ -5199,7 +5199,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0118,Xanthi,Manolis Bertos,15,,amarelo,ESPN
 2010-0118,Xanthi,Kim Jaggy,34,,amarelo,ESPN
 2010-0118,Aris Salônica,Kristi Vangeli,35,,amarelo,ESPN
-2010-0118,Xanthi,Marcelinho ,35,,amarelo,ESPN
+2010-0118,Xanthi,Marcelinho,35,,amarelo,ESPN
 2010-0118,Aris Salônica,Kristi Vangeli,35,,vermelho,ESPN
 2010-0118,Aris Salônica,Danijel Cesarec,51,,amarelo,ESPN
 2010-0118,Xanthi,Dimitris Souanis,63,,amarelo,ESPN
@@ -5400,7 +5400,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0154,Panathinaikos,Loukas Vyntra,34,,amarelo,ESPN
 2010-0154,Ergotelis,Romano,35,,amarelo,ESPN
 2010-0154,Panathinaikos,Cedric Kante,68,,amarelo,ESPN
-2010-0155,Xanthi,Marcelinho ,29,,amarelo,ESPN
+2010-0155,Xanthi,Marcelinho,29,,amarelo,ESPN
 2010-0155,AEK Atenas,Nikos Liberopoulos,29,,amarelo,ESPN
 2010-0155,AEK Atenas,Pereira Leonardo,36,,amarelo,ESPN
 2010-0155,Xanthi,Spiros Vallas,65,,amarelo,ESPN
@@ -5666,7 +5666,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0199,Ergotelis,Giorgos Alexopoulos,52,,amarelo,ESPN
 2010-0199,Ergotelis,Michalis Fragoulakis,80,,amarelo,ESPN
 2010-0200,Ergotelis,Sergio Leal,15,,amarelo,ESPN
-2010-0200,PAOK,Dorvalino Alves Maciel Lino,63,,amarelo,ESPN
+2010-0200,PAOK,Lino,63,,amarelo,ESPN
 2010-0200,Ergotelis,Maris Verpakovskis,79,,amarelo,ESPN
 2010-0200,PAOK,Nabil El Zhar,80,,amarelo,ESPN
 2010-0200,Ergotelis,Mario Hieblinger,80,,amarelo,ESPN
@@ -5679,7 +5679,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2010-0202,Iraklis,Pablo Lima,74,,amarelo,ESPN
 2010-0202,Panathinaikos,Cedric Kante,78,,amarelo,ESPN
 2010-0202,Panathinaikos,Gilberto Silva,82,,amarelo,ESPN
-2010-0203,Xanthi,Marcelinho ,3,,amarelo,ESPN
+2010-0203,Xanthi,Marcelinho,3,,amarelo,ESPN
 2010-0203,Panserraikos,Constantinos Mousikakis,33,,amarelo,ESPN
 2010-0203,Panserraikos,Dimitris Anakoglou,43,,amarelo,ESPN
 2010-0203,Xanthi,Mauro Poy,55,,amarelo,ESPN
@@ -5912,7 +5912,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2011-0178,Levadiakos,Lucas Favalli,24,,amarelo,ESPN
 2011-0190,Panetolikos,David Addy,67,,amarelo,ESPN
 2011-0224,Xanthi,Mauro Poy,34,,amarelo,ESPN
-2011-0224,Xanthi,Marcelinho ,41,,amarelo,ESPN
+2011-0224,Xanthi,Marcelinho,41,,amarelo,ESPN
 2011-0224,Levadiakos,Zdravko Popovic,41,,amarelo,ESPN
 2011-0224,Levadiakos,Christos Lisgaras,49,,amarelo,ESPN
 2011-0224,Xanthi,Michal Stasiak,62,,amarelo,ESPN
@@ -5944,7 +5944,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2012-0005,OFI Creta,Manolis Moniakis,8,,amarelo,ESPN
 2012-0005,Xanthi,Ricardo Dani,43,,amarelo,ESPN
 2012-0005,OFI Creta,Vassilis Koutsianikoulis,48,,amarelo,ESPN
-2012-0005,Xanthi,Marcelinho ,69,,amarelo,ESPN
+2012-0005,Xanthi,Marcelinho,69,,amarelo,ESPN
 2012-0005,OFI Creta,Panayiotis Zormbas,78,,amarelo,ESPN
 2012-0005,OFI Creta,Vandinho,88,,amarelo,ESPN
 2012-0006,Panthrakikos,Adrian Oscar Lucero,2,,amarelo,ESPN
@@ -6372,9 +6372,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0043,Panathinaikos,Mehdi Abeid,60,,amarelo,ESPN
 2015-0043,Panathinaikos,Nikos Karelis,77,,amarelo,ESPN
 2015-0043,Panathinaikos,Anastasios Lagos,90,4,amarelo,ESPN
-2015-0044,Atromitos,Marcelinho ,7,,amarelo,ESPN
+2015-0044,Atromitos,Marcelinho,7,,amarelo,ESPN
 2015-0044,Atromitos,Fernando Godoy,17,,amarelo,ESPN
-2015-0044,AEK Atenas,Jorge Leal Rodrigues Helder Barbosa,20,,amarelo,ESPN
+2015-0044,AEK Atenas,Hélder Barbosa,20,,amarelo,ESPN
 2015-0044,Atromitos,Kyriakos Kivrakidis,47,,amarelo,ESPN
 2015-0044,Atromitos,Fernando Usero,49,,amarelo,ESPN
 2015-0044,AEK Atenas,Brito Rodrigo Galo,52,,amarelo,ESPN
@@ -6406,7 +6406,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0049,Olympiacos,Dimitrios Siovas,38,,amarelo,ESPN
 2015-0049,Olympiacos,Alberto Botía,44,,amarelo,ESPN
 2015-0049,AEK Atenas,Miguel Angel Cordero,45,3,amarelo,ESPN
-2015-0049,AEK Atenas,Jorge Leal Rodrigues Helder Barbosa,59,,amarelo,ESPN
+2015-0049,AEK Atenas,Hélder Barbosa,59,,amarelo,ESPN
 2015-0049,Olympiacos,Fuka Arthur Masuaku,67,,amarelo,ESPN
 2015-0049,Olympiacos,Leandro Salino,90,1,amarelo,ESPN
 2015-0049,AEK Atenas,Brito Rodrigo Galo,90,3,amarelo,ESPN
@@ -6509,7 +6509,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0076,Asteras Tripolis,Manuel Lanzarote,45,2,amarelo,ESPN
 2015-0076,AEK Atenas,Ronald Vargas,45,3,vermelho,ESPN
 2015-0076,Asteras Tripolis,Walter Iglesias,58,,amarelo,ESPN
-2015-0076,AEK Atenas,Jorge Leal Rodrigues Helder Barbosa,60,,amarelo,ESPN
+2015-0076,AEK Atenas,Hélder Barbosa,60,,amarelo,ESPN
 2015-0076,Asteras Tripolis,Facundo Bertoglio,64,,amarelo,ESPN
 2015-0076,AEK Atenas,Brito Rodrigo Galo,74,,amarelo,ESPN
 2015-0076,AEK Atenas,Petros Mandalos,79,,amarelo,ESPN
@@ -6559,7 +6559,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0084,PAOK,Demetris Pelekas,62,,amarelo,ESPN
 2015-0084,Panetolikos,Georgios Kousas,63,,amarelo,ESPN
 2015-0084,PAOK,Jairo de Macedo da Silva,90,5,amarelo,ESPN
-2015-0085,AEK Atenas,Jorge Leal Rodrigues Helder Barbosa,15,,amarelo,ESPN
+2015-0085,AEK Atenas,Hélder Barbosa,15,,amarelo,ESPN
 2015-0085,Panthrakikos,Dimitris Chasomeris,25,,amarelo,ESPN
 2015-0085,Panthrakikos,Alexandros Paschalakis,60,,amarelo,ESPN
 2015-0085,AEK Atenas,Diego Rende Mario Buonanotte,79,,amarelo,ESPN
@@ -6862,7 +6862,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0146,Panionios,Panagiotis Korbos,35,,amarelo,ESPN
 2015-0146,Asteras Tripolis,Aleksandar Stanisavljevic,45,1,amarelo,ESPN
 2015-0147,PAOK,Stefanos Athanasiadis,9,,amarelo,ESPN
-2015-0147,AEK Atenas,Jorge Leal Rodrigues Helder Barbosa,31,,amarelo,ESPN
+2015-0147,AEK Atenas,Hélder Barbosa,31,,amarelo,ESPN
 2015-0147,PAOK,Róbert Mak,33,,amarelo,ESPN
 2015-0147,AEK Atenas,Dídac Vilà,36,,amarelo,ESPN
 2015-0147,PAOK,Dimitar Berbatov,66,,amarelo,ESPN
@@ -7053,7 +7053,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2015-0177,Asteras Tripolis,Giorgos Zisopoulos,37,,amarelo,ESPN
 2015-0177,PAS Giannina,Brana Ilic,61,,amarelo,ESPN
 2015-0177,Asteras Tripolis,Nikos Ioannidis,68,,amarelo,ESPN
-2015-0178,AEK Atenas,Jorge Leal Rodrigues Helder Barbosa,26,,amarelo,ESPN
+2015-0178,AEK Atenas,Hélder Barbosa,26,,amarelo,ESPN
 2015-0178,Iraklis,Romano,29,,amarelo,ESPN
 2015-0178,AEK Atenas,Cesar Amporta Arzo,36,,amarelo,ESPN
 2015-0178,Iraklis,Pavlos Kyriakidis,41,,amarelo,ESPN
@@ -10206,7 +10206,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0046,OFI Creta,Vouho,88,,amarelo,ESPN
 2018-0047,PAOK,Maurício,24,,amarelo,ESPN
 2018-0047,Apollon Smyrnis,Giannis Kontoes,36,,amarelo,ESPN
-2018-0047,Apollon Smyrnis,Thomás ,43,,amarelo,ESPN
+2018-0047,Apollon Smyrnis,Thomás,43,,amarelo,ESPN
 2018-0047,PAOK,Diego Biseswar,78,,amarelo,ESPN
 2018-0047,Apollon Smyrnis,Klodian Gjino,87,,amarelo,ESPN
 2018-0047,PAOK,Vieirinha,90,2,amarelo,ESPN
@@ -10523,7 +10523,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0102,Olympiacos,Pape Abou Cissé,90,8,amarelo,ESPN
 2018-0102,Xanthi,Okan Chatziterzoglou,90,12,amarelo,ESPN
 2018-0103,Panetolikos,Adrián Lucero,13,,amarelo,ESPN
-2018-0103,Apollon Smyrnis,Thomás ,28,,amarelo,ESPN
+2018-0103,Apollon Smyrnis,Thomás,28,,amarelo,ESPN
 2018-0103,Apollon Smyrnis,Giannis Kontoes,33,,amarelo,ESPN
 2018-0103,Panetolikos,Willyan,39,,amarelo,ESPN
 2018-0103,Panetolikos,Nikolaos Marinakis,41,,amarelo,ESPN
@@ -10555,7 +10555,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0107,Panionios,Sotiris Tsiloulis,75,,amarelo,ESPN
 2018-0107,PAS Giannina,Stefanos Athanasiadis,87,,amarelo,ESPN
 2018-0108,Apollon Smyrnis,Adam Tzanetopoulos,52,,amarelo,ESPN
-2018-0108,Apollon Smyrnis,Thomás ,59,,amarelo,ESPN
+2018-0108,Apollon Smyrnis,Thomás,59,,amarelo,ESPN
 2018-0108,Apollon Smyrnis,Andrej Lukic,63,,amarelo,ESPN
 2018-0108,Apollon Smyrnis,Klodian Gjino,77,,amarelo,ESPN
 2018-0108,Xanthi,Petar Durickovic,80,,amarelo,ESPN
@@ -10636,7 +10636,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0121,Apollon Smyrnis,Klodian Gjino,76,,amarelo,ESPN
 2018-0121,Levadiakos,Vladimir Bajic,85,,amarelo,ESPN
 2018-0121,Levadiakos,Fotis Ioannidis,87,,amarelo,ESPN
-2018-0121,Apollon Smyrnis,Thomás ,90,1,amarelo,ESPN
+2018-0121,Apollon Smyrnis,Thomás,90,1,amarelo,ESPN
 2018-0121,Levadiakos,Zisis Karachalios,90,4,amarelo,ESPN
 2018-0122,PAOK,Maurício,17,,amarelo,ESPN
 2018-0122,Panionios,Peter Makrillos,34,,amarelo,ESPN
@@ -10687,7 +10687,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0128,Panathinaikos,Federico Macheda,55,,amarelo,ESPN
 2018-0128,Panathinaikos,Mattias Johansson,68,,amarelo,ESPN
 2018-0128,Panathinaikos,Ergys Kaçe,79,,amarelo,ESPN
-2018-0129,Apollon Smyrnis,Thomás ,4,,amarelo,ESPN
+2018-0129,Apollon Smyrnis,Thomás,4,,amarelo,ESPN
 2018-0129,PAS Giannina,Alexios Michail,7,,amarelo,ESPN
 2018-0129,PAS Giannina,Apostolos Skondras,52,,amarelo,ESPN
 2018-0129,PAS Giannina,Andi Lila,65,,amarelo,ESPN
@@ -10744,7 +10744,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0138,Apollon Smyrnis,Michalis Kyrgias,23,,amarelo,ESPN
 2018-0138,Lamia,Elini Dimoutsos,34,,amarelo,ESPN
 2018-0138,Lamia,Konstantinos Bouloulis,59,,amarelo,ESPN
-2018-0138,Apollon Smyrnis,Thomás ,85,,amarelo,ESPN
+2018-0138,Apollon Smyrnis,Thomás,85,,amarelo,ESPN
 2018-0138,Lamia,Jerónimo Barrales,90,3,amarelo,ESPN
 2018-0139,Larissa,Nikolaos Karanikas,14,,amarelo,ESPN
 2018-0139,Larissa,Nikos Golias,15,,amarelo,ESPN
@@ -10916,7 +10916,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0168,OFI Creta,Panagiotis Deligiannidis,81,,vermelho,ESPN
 2018-0168,Lamia,Vasilios Pliatsikas,84,,amarelo,ESPN
 2018-0169,AEK Atenas,Marko Livaja,49,,amarelo,ESPN
-2018-0169,Apollon Smyrnis,Thomás ,51,,amarelo,ESPN
+2018-0169,Apollon Smyrnis,Thomás,51,,amarelo,ESPN
 2018-0169,Apollon Smyrnis,Ioannis Varkas,62,,amarelo,ESPN
 2018-0169,Apollon Smyrnis,Huanderson Silva,74,,amarelo,ESPN
 2018-0169,AEK Atenas,Uros Cosic,74,,amarelo,ESPN
@@ -11010,7 +11010,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0187,OFI Creta,Juan Ángel Neira,28,,amarelo,ESPN
 2018-0187,OFI Creta,Marko Mihojevic,34,,amarelo,ESPN
 2018-0187,Apollon Smyrnis,Hilal El-Helwe,40,,amarelo,ESPN
-2018-0187,Apollon Smyrnis,Thomás ,42,,amarelo,ESPN
+2018-0187,Apollon Smyrnis,Thomás,42,,amarelo,ESPN
 2018-0187,OFI Creta,Ricardo Vaz,59,,amarelo,ESPN
 2018-0187,OFI Creta,Vasebah Sakor,61,,amarelo,ESPN
 2018-0187,OFI Creta,Miguel Mellado,79,,amarelo,ESPN
@@ -11100,8 +11100,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0207,Xanthi,William,73,,amarelo,ESPN
 2018-0207,PAOK,Sérgio Oliveira,85,,amarelo,ESPN
 2018-0207,Xanthi,Jorge Casado,90,,amarelo,ESPN
-2018-0208,Apollon Smyrnis,Thomás ,28,,amarelo,ESPN
-2018-0208,Apollon Smyrnis,Thomás ,54,,vermelho,ESPN
+2018-0208,Apollon Smyrnis,Thomás,28,,amarelo,ESPN
+2018-0208,Apollon Smyrnis,Thomás,54,,vermelho,ESPN
 2018-0208,Panathinaikos,Konstantinos Apostolakis,72,,amarelo,ESPN
 2018-0208,Panathinaikos,Dimitrios Kourbelis,74,,amarelo,ESPN
 2018-0208,Apollon Smyrnis,Christos Agrodimos,76,,amarelo,ESPN
@@ -11223,7 +11223,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2018-0232,Apollon Smyrnis,Iraklis Garoufalias,80,,amarelo,ESPN
 2018-0232,Apollon Smyrnis,Giannis Kontoes,86,,amarelo,ESPN
 2018-0232,Xanthi,Zivko Zivkovic,90,2,amarelo,ESPN
-2018-0232,Apollon Smyrnis,Thomás ,90,2,amarelo,ESPN
+2018-0232,Apollon Smyrnis,Thomás,90,2,amarelo,ESPN
 2018-0234,Xanthi,Jean Barrientos,43,,amarelo,ESPN
 2018-0234,Aris Salônica,Javier Matilla,50,,amarelo,ESPN
 2018-0234,Aris Salônica,Manolis Tzanakakis,52,,amarelo,ESPN
@@ -12858,7 +12858,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0043,Panathinaikos,Yohan Mollo,90,,vermelho,ESPN
 2020-0043,Panathinaikos,Sokratis Dioudis,90,2,amarelo,ESPN
 2020-0043,Apollon Smyrnis,Savvas Tsabouris,90,3,amarelo,ESPN
-2020-0043,Apollon Smyrnis,Thomás ,90,4,amarelo,ESPN
+2020-0043,Apollon Smyrnis,Thomás,90,4,amarelo,ESPN
 2020-0044,PAS Giannina,Alexandros Lolis,12,,amarelo,ESPN
 2020-0044,Larissa,Vangelis Platellas,27,,amarelo,ESPN
 2020-0044,PAS Giannina,Alexandros Lolis,55,,vermelho,ESPN
@@ -12929,7 +12929,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0055,Volos NFC,Amr Warda,85,,amarelo,ESPN
 2020-0055,OFI Creta,Miguel Mellado,85,,amarelo,ESPN
 2020-0056,Apollon Smyrnis,Diamantis Chouchoumis,59,,amarelo,ESPN
-2020-0056,Apollon Smyrnis,Thomás ,67,,amarelo,ESPN
+2020-0056,Apollon Smyrnis,Thomás,67,,amarelo,ESPN
 2020-0056,Apollon Smyrnis,Israel Coll,72,,amarelo,ESPN
 2020-0056,Asteras Tripolis,Walter Iglesias,88,,amarelo,ESPN
 2020-0057,Olympiacos,Rúben Semedo,40,,amarelo,ESPN
@@ -12961,7 +12961,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0063,Apollon Smyrnis,Fatjon Andoni,33,,amarelo,ESPN
 2020-0063,Volos NFC,Stergios Dimopoulos,65,,amarelo,ESPN
 2020-0063,Volos NFC,Sotiris Ninis,77,,amarelo,ESPN
-2020-0063,Apollon Smyrnis,Thomás ,82,,amarelo,ESPN
+2020-0063,Apollon Smyrnis,Thomás,82,,amarelo,ESPN
 2020-0063,Apollon Smyrnis,Davino Verhulst,86,,amarelo,ESPN
 2020-0063,Volos NFC,Juan Perea,90,4,amarelo,ESPN
 2020-0063,Apollon Smyrnis,Dimos Baxevanidis,90,4,amarelo,ESPN
@@ -12990,7 +12990,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0068,OFI Creta,Juan Ángel Neira,20,,amarelo,ESPN
 2020-0068,Apollon Smyrnis,Diamantis Chouchoumis,21,,amarelo,ESPN
 2020-0068,Apollon Smyrnis,Fatjon Andoni,49,,amarelo,ESPN
-2020-0068,Apollon Smyrnis,Thomás ,66,,amarelo,ESPN
+2020-0068,Apollon Smyrnis,Thomás,66,,amarelo,ESPN
 2020-0068,Apollon Smyrnis,Savvas Tsabouris,86,,amarelo,ESPN
 2020-0069,Asteras Tripolis,Rubén García Canales,23,,amarelo,ESPN
 2020-0069,PAOK,Dimitris Giannoulis,28,,amarelo,ESPN
@@ -13364,7 +13364,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0134,Panathinaikos,Yohan Mollo,80,,amarelo,ESPN
 2020-0134,Lamia,Roman Lazar,90,5,amarelo,ESPN
 2020-0135,Olympiacos,Mohamed Camara,5,,amarelo,ESPN
-2020-0135,Apollon Smyrnis,Thomás ,43,,amarelo,ESPN
+2020-0135,Apollon Smyrnis,Thomás,43,,amarelo,ESPN
 2020-0135,Olympiacos,Thanasis Androutsos,55,,amarelo,ESPN
 2020-0135,Apollon Smyrnis,Savvas Tsabouris,56,,amarelo,ESPN
 2020-0135,Apollon Smyrnis,Sotiris Tsiloulis,72,,amarelo,ESPN
@@ -13464,7 +13464,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0158,Apollon Smyrnis,Dimos Baxevanidis,29,,amarelo,ESPN
 2020-0158,Volos NFC,Gerasimos Mitoglou,31,,amarelo,ESPN
 2020-0158,Apollon Smyrnis,Abiola Dauda,76,,amarelo,ESPN
-2020-0158,Apollon Smyrnis,Thomás ,79,,amarelo,ESPN
+2020-0158,Apollon Smyrnis,Thomás,79,,amarelo,ESPN
 2020-0159,Panathinaikos,Lucas Villafañez,36,,amarelo,ESPN
 2020-0159,Panetolikos,Delvin N'Dinga,57,,amarelo,ESPN
 2020-0159,Panetolikos,Nikolaos Vergos,90,1,amarelo,ESPN
@@ -13602,7 +13602,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0189,AEK Atenas,Yevhen Shakhov,79,,amarelo,ESPN
 2020-0189,PAOK,Omar El Kaddouri,87,,amarelo,ESPN
 2020-0189,PAOK,Alexandros Paschalakis,90,4,amarelo,ESPN
-2020-0190,Apollon Smyrnis,Thomás ,67,,amarelo,ESPN
+2020-0190,Apollon Smyrnis,Thomás,67,,amarelo,ESPN
 2020-0190,Atromitos,Javier Umbides,86,,amarelo,ESPN
 2020-0191,Lamia,Daniel Adejo,57,,amarelo,ESPN
 2020-0191,Lamia,Danny Bejarano,74,,amarelo,ESPN
@@ -13817,7 +13817,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-0231,Asteras Tripolis,Pepe Castaño,90,2,amarelo,ESPN
 2020-0232,PAOK,Amr Warda,7,,amarelo,ESPN
 2020-0232,Olympiacos,Mathieu Valbuena,83,,amarelo,ESPN
-2020-0233,Apollon Smyrnis,Thomás ,45,2,amarelo,ESPN
+2020-0233,Apollon Smyrnis,Thomás,45,2,amarelo,ESPN
 2020-0233,Apollon Smyrnis,Nikolaos Ioannidis,77,,amarelo,ESPN
 2020-0234,Atromitos,Patrick Salomon,58,,amarelo,ESPN
 2020-0234,Volos NFC,Fausto Grillo,62,,amarelo,ESPN
@@ -13910,8 +13910,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0011,Asteras Tripolis,Dani Santafé,77,,amarelo,ESPN
 2021-0012,Panetolikos,Diamantis Chouchoumis,34,,amarelo,ESPN
 2021-0012,Atromitos,Patrick Salomon,48,,amarelo,ESPN
-2021-0012,Atromitos,Thomás ,79,,amarelo,ESPN
-2021-0012,Atromitos,Thomás ,83,,vermelho,ESPN
+2021-0012,Atromitos,Thomás,79,,amarelo,ESPN
+2021-0012,Atromitos,Thomás,83,,vermelho,ESPN
 2021-0013,Lamia,Roman Lazar,42,,amarelo,ESPN
 2021-0013,Lamia,Kyriakos Mazoulouxis,70,,amarelo,ESPN
 2021-0014,OFI Creta,Bruce Kamau,31,,amarelo,ESPN
@@ -14143,7 +14143,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0057,Apollon Smyrnis,Antonis Ntentakis,86,,amarelo,ESPN
 2021-0057,Apollon Smyrnis,Edwin Castro,90,,amarelo,ESPN
 2021-0058,OFI Creta,Fiorin Durmishaj,33,,amarelo,ESPN
-2021-0058,Atromitos,Thomás ,55,,amarelo,ESPN
+2021-0058,Atromitos,Thomás,55,,amarelo,ESPN
 2021-0058,OFI Creta,Apostolos Diamantis,60,,amarelo,ESPN
 2021-0058,OFI Creta,Nikolaos Marinakis,90,,amarelo,ESPN
 2021-0059,Panetolikos,Alexandros Malis,32,,amarelo,ESPN
@@ -14458,7 +14458,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2021-0126,Apollon Smyrnis,Giannis Gianniotas,90,6,amarelo,ESPN
 2021-0126,Asteras Tripolis,Nikos Papadopoulos,90,6,amarelo,ESPN
 2021-0126,Asteras Tripolis,Asier Benito,90,8,amarelo,ESPN
-2021-0127,Atromitos,Thomás ,35,,amarelo,ESPN
+2021-0127,Atromitos,Thomás,35,,amarelo,ESPN
 2021-0127,Ionikos,José Cañas,43,,amarelo,ESPN
 2021-0127,Atromitos,Efthymis Koulouris,70,,amarelo,ESPN
 2021-0127,Ionikos,Georgios Valerianos,76,,amarelo,ESPN

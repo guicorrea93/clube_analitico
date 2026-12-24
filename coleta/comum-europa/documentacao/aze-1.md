@@ -139,10 +139,6 @@ Registradas em `coleta/aze-1/importar.py`; cada uma também aparece no relatóri
 - **2015/16 · Rəvan Bakı:** teve a licença para 2016/17 negada, e nenhum clube da 2ª divisão ficou com a vaga (Wikipédia, 13/06/2016)
 - **2014/15 · Simurq Zaqatala:** recusou-se a disputar 2015/16 por problemas financeiros e foi substituído pelo Rəvan Bakı (Wikipédia, 21/06/2015)
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused', re.IGNORECASE)
-
 ### Jogos decididos fora de campo, com o placar oficial dado à mão (`DECIDIDOS`)
 
 - **2025/26 · İmişli · Sumqayıt · 2025-09-13:** [0, 3] resultado técnico, 0-3; o placar de campo, 1-0, foi anulado (RSSSF: "Technical result. Original score (1-0) canceled"); as tabelas da Wikipédia e da RSSSF contam o 0-3, e a matriz da Wikipédia ainda dá o 1-0

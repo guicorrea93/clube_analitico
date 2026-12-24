@@ -174,10 +174,6 @@ Registradas em `coleta/lva-1/importar.py`; cada uma também aparece no relatóri
 - **2024 · Valmiera:** 9 pontos a menos por quebra das regras de licença e sem licença para 2025: rebaixado à força para a 3ª divisão, o que salvou o FS Jelgava (RSSSF, let2024.html: "denied a license of the 2025 season and forcibly relegated to the third level; because of that, FS Jelgava were reprieved from relegation"); o rebaixamento à força não é queda em campo (D-18)
 - **1936 · V Kuze:** jogou a temporada seguinte (1937/38) e desistiu depois de 7 rodadas (RSSSF, lethist.html: "V. Kuze withdrew after 7 rounds"): não caiu em 1936
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused', re.IGNORECASE)
-
 ### Jogos decididos fora de campo, com o placar oficial dado à mão (`DECIDIDOS`)
 
 - **2009 · Dinaburg · Olimps · 2009-11-01:** [0, 3] W.O. depois da exclusão do Dinaburg (RSSSF, let09.html: "awarded 3-0, Dinaburg excluded", com o Olimps/RFS como mandante; o mando fica o do ogol e da matriz da Wikipédia)

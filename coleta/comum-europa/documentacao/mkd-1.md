@@ -142,10 +142,6 @@ Registradas em `coleta/mkd-1/importar.py`; cada uma também aparece no relatóri
 - **2024/25 · Gostivari:** abandonou o campeonato depois de deixar o campo, com 18 pontos descontados, e foi banido da temporada 2025/26 (RSSSF, nmkd2025.html: "withdrew after walking off ... they are banned from the 2025/26 season and will have to restart at the lowest league level in 2026/27")
 - **2024/25 · Voska Sport:** abandonou o campeonato depois de deixar o campo, com 18 pontos descontados, e foi banido da temporada 2025/26 (RSSSF, nmkd2025.html: "withdrew after walking off ... they are banned from the 2025/26 season and will have to restart at the lowest league level in 2026/27")
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused', re.IGNORECASE)
-
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
 - **1993/94:** a matriz da Wikipédia dá ao Sileks 55 gols pró e ao Borec 42 contra; as duas tabelas publicadas (iguais entre si, e com a soma dos gols fechando) dão 56 e 43: um gol a mais num jogo entre os dois, sem 3ª fonte jogo a jogo (a RSSSF só tem a tabela). A classificação fica com os números publicados

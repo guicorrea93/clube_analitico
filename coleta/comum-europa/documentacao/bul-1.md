@@ -226,10 +226,6 @@ Registradas em `coleta/bul-1/importar.py`; cada uma também aparece no relatóri
 - **1966/67 · Spartak Plovdiv:** fundiu-se com o Botev Plovdiv e o Akademik Plovdiv no Trakia Plovdiv, que ficou com a vaga do Botev; o Maritsa Plovdiv subiu na vaga do Spartak (RSSSF)
 - **1967/68 · Spartak Sofia:** jogou o 1º turno de 1968/69 e fundiu-se com o Levski no Levski-Spartak no inverno; o Akademik Sofia ficou com os pontos dele (RSSSF; a tabela da Wikipédia de 1968/69 traz o Akademik)
 
-### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
-
-- re.compile('(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused', re.IGNORECASE)
-
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
 - **1939/40:** a Divisão Nacional acabou depois de 1939/40 (o campeonato voltou ao mata-mata até 1947/48): os rebaixados são os da marca da Wikipédia (Dunav Ruse e Vladislav Varna)
