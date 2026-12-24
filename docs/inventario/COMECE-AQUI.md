@@ -301,33 +301,36 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
-**Etapa 2 (Europa), bloco 2: feito em 23/12/2026, ainda sem commit** (o Guilherme dá o "sim").
+**Etapa 2 (Europa), bloco 2: feito em 23/12/2026.** No GitHub: 61a02361. A revisão das dúvidas está descrita abaixo.
 - Frentes (workflow `docs/inventario/workflow-europa-bloco2.js`, já com as regras do bloco 1: `divisao` pelo nível
   nacional, uma linha por nível histórico, copas de condado, não repetir `uefa.csv` nem as Gauligen de `ger.csv`): Bélgica,
   Holanda, Turquia, Grécia, Tchéquia com a Tchecoslováquia, Polônia, e Noruega com Dinamarca.
 - 7 arquivos: `bel`, `ned`, `tur`, `gre`, `cze`, `pol` e `nor-den` (263 linhas depois da repetida tirada).
-- Por país (competições, partes, quantas já temos):
+- Por país, depois da revisão (competições, partes, quantas já temos; a linha UEFA nova está na conta da UEFA):
 
 | Onde | Competições | Partes | Já temos |
 |---|---|---|---|
-| Bélgica | 15 | 0 | 1 |
-| Holanda | 22 | 1 | 1 |
-| Turquia | 24 | 4 | 1 |
-| Grécia | 29 | 1 | 1 |
-| Tchéquia | 33 | 0 | 1 |
-| Tchecoslováquia | 12 | 0 | 1 |
-| Polônia | 67 | 1 | 1 |
-| Noruega | 30 | 0 | 1 |
-| Dinamarca | 21 | 3 | 1 |
+| Bélgica | 16 | 0 | 1 |
+| Holanda | 21 | 1 | 1 |
+| Turquia | 24 | 3 | 1 |
+| Grécia | 28 | 2 | 1 |
+| Tchéquia | 31 | 0 | 1 |
+| Tchecoslováquia | 13 | 0 | 1 |
+| Polônia | 75 | 1 | 1 |
+| Noruega | 29 | 0 | 1 |
+| Dinamarca | 26 | 3 | 1 |
 
-- Total do inventário: 1.973 linhas, com 1.787 competições e 186 partes. **A página tem 4,1 MB:** o próximo bloco deve
+- Total do inventário (depois da revisão): 1.984 linhas, com 1.798 competições e 186 partes. **A página tem 4,2 MB:** o próximo bloco deve
   passar de 5 MB, e aí é preciso gerar um HTML por confederação (seção 5.4).
-- Decisões da junção e as 104 dúvidas (das frentes e da conferência, ainda não revistas) em `duvidas.md`, "Etapa 2,
-  Europa, bloco 2". As fases finais nacionais (Holanda até 1956, Polônia até 1947, Grécia até 1959, Dinamarca até 1927)
+- Decisões da junção e as 104 dúvidas (das frentes e da conferência) em `duvidas.md`, "Etapa 2, Europa, bloco 2".
+- **Revisão das dúvidas (24/12, 7 revisores e 7 aplicadores, uma frente cada):** decisões em `europa-bloco2-decisoes.md`,
+  resumo em `duvidas.md`, "Revisão das dúvidas do bloco 2". As federações étnicas e paralelas saíram, como o ATSB; os
+  recados para a frente da Eslováquia estão lá. Lição: com ~250 decisões, um agente por frente aplicando só no próprio
+  bruto (e devolvendo partes e subdivisões para quem junta) é mais seguro que um script único. As fases finais nacionais (Holanda até 1956, Polônia até 1947, Grécia até 1959, Dinamarca até 1927)
   entraram como partes da liga de hoje, como a alemã. Os campeonatos turcos de antes de 1959 que a TFF não conta também
   são partes, porque o pacote tur-1 já os tem como edições não oficiais.
 
-**Próximo passo:** revisar as dúvidas do bloco 2 (como no bloco 1) ou seguir para o bloco 3, na ordem do ranking.
+**Próximo passo:** o bloco 3, na ordem do ranking, já gerando um HTML por confederação (a página vai passar de 5 MB).
 
 **Etapa 2 (Europa), bloco 1: feito em 23/12/2026.** No GitHub: 4873ed79. A revisão das dúvidas está descrita abaixo.
 - Frentes (workflow `docs/inventario/workflow-europa-bloco1.js`): UEFA e internacionais, Inglaterra, Itália, Espanha,

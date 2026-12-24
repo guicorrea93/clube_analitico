@@ -295,6 +295,9 @@ PARTES = {"BRA": [
     ("", "Panellinio Protathlima", "Super League 1",
      "Fase nacional entre os campeões das associações regionais, que deu o título grego de 1927-28 a 1958-59; a HFF conta "
      "esses títulos como campeonato grego. No pacote gre-1, já são edições.", True),
+    ("", "Periferiako Protathlima", "Panellinio Protathlima",
+     "Fase prévia do Panellinio Protathlima para os clubes do interior (1953-1959): não dava título; o vencedor de cada "
+     "grupo ia à fase final.", False),
 ],
     "DEN": [
     ("", "Landsfodboldturneringen", "Superligaen",

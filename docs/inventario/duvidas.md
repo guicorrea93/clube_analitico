@@ -514,6 +514,38 @@ Seis subagentes revisaram as dúvidas abaixo, uma frente cada. As decisões, uma
   fase final). Fica linha própria, como os regionais alemães.
 - **Divisão pelo nível de hoje:** Eerste provinciale belga 6, Tweede provinciale 7.
 
+### Revisão das dúvidas do bloco 2 (24/12/2026)
+
+Sete subagentes revisaram as dúvidas abaixo, uma frente cada, e outros sete aplicaram as decisões, cada um só no bruto da
+sua frente. As decisões, uma por linha e com fonte, estão em `europa-bloco2-decisoes.md`, nesta pasta. O inventário foi de
+1.787 para 1.798 competições, com 186 partes.
+- **Saíram:**
+  - as federações étnicas e paralelas: os campeonatos do DFV da Boêmia e da Morávia-Silésia (como o ATSB alemão); a
+    federação católica holandesa (RKF), a liga flamenga VVB e o campeonato amador tchecoslovaco continuam sem linha;
+  - a KNVB Districtsbeker (amadora, só dá vaga na copa), o Millî Lig baraj (grupo de acesso), a Süper Final turca de 2011-12
+    e a edição de 1978 da copa da liga polonesa (convite);
+  - repetidas: a Nordnorsk seriemesterskap (eram os grupos do Norte das divisões nacionais), a Klasa okręgowa (1966-2000)
+    e a Klasa wojewódzka (1951-1952) polonesas.
+- **Entraram:** a Beker van Vlaanderen; o Challenge International du Nord (UEFA, 1898-1913); o Mistrovství žup (1919-1924);
+  a G' Katigoria EPS e o Kypello Poleon gregos; o Türkiye Gruplararası Şampiyonluğu; a IV liga makroregionalna e 10
+  campeonatos de okręg poloneses do pós-guerra; e cinco linhas dinamarquesas (Danmarkspokalturneringen, Medaille
+  Fodbold-Konkurrencen, Viasat Cup, Reserveligaen e Future Cup).
+- **Parte nova:** o Periferiako Protathlima (os dois interregionais gregos, numa linha só) dentro do Panellinio Protathlima.
+- **Corrigidas:** cerca de 110 linhas em nomes, anos e observações (nomes do 1º nível belga até 1952, temporadas de guerra,
+  ligas de cidade turcas que seguiram como 2º nível depois de 1959, níveis das ligas das EPS gregas, Kretsserier
+  norueguesas, a Liga Cup'en dinamarquesa só com 1996, 2005 e 2006).
+- **Para a frente da Eslováquia (bloco 3):** a SNL e a II. SNFL ficam em TCH (não criar linha); os grupos eslovacos da
+  Divize e os krajské přebory eslovacos do período federal e as župy eslovacas de 1919-1924 são dela; o Slovenský pohár da
+  TCH sai como repetida da copa eslovaca, que começa em 1969.
+
+**Continuam abertas (detalhe em `europa-bloco2-decisoes.md`):**
+- Bélgica: o ano de criação da Tweede provinciale; um campeonato nacional de reservas sem limite de idade.
+- Holanda: as ligas das onderbonden antes de 1954; as reservas antes de 1992 e a Reservecompetitie desde 2016.
+- Turquia: o 2. Amatör Küme; até quando as ligas de cidade davam acesso.
+- Grécia: a Δ' Katigoria EPS (1949-1962).
+- Tchéquia: níveis e início da I. A třída, I. B třída e Okresní přebor.
+- Noruega e Dinamarca: o início da 4. divisjon nos kretser do Norte e da Bornholmsserien; o fim das copas das uniões.
+
 ### Da conferência
 
 - POL, cadeia da liga okręgowa: 'Liga okręgowa (1957-1966)' (linha 25), 'Klasa okręgowa (1966-2000)' (linha 27) e 'Klasa okręgowa' (linha 28, desde 2000) parecem a mesma competição partida por período. As próprias linhas dizem 'passou a 4º nível' e 'passou a 5º nível'. Duas saídas: juntar tudo numa linha só, com o nível de cada época na observação (como a Promotion belga e a Eerste Klasse amadora holandesa), ou manter separadas por causa das reformas das voivodias (1975 e 1999). O caso igual da Klasa A: 'Klasa A (1945-1948)' (linha 30) continua como 'Klasa A (desde 1949)' (linha 31). E as Klasa A estaduais de cada okręg de antes da guerra continuam no agregado de 1945-1948, que está em outra granularidade (estadual x regional).
