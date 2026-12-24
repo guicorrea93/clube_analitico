@@ -333,13 +333,13 @@ def formato(tp: str, r: dict, grupos_fase: list) -> str:
 
 def _ogol_regular(tp: str, r: dict) -> list[dict]:
     """2025/26: os jogos com placar da fase regular no calendário do ogol (as rodadas R1 a R22), com as correções de
-    explicacoes.JOGO_CORRIGE (mando, placar ou data, com a prova)."""
+    explicacoes.JOGO_CORRIGE (mando, placar ou data, com a prova). A hora do ogol vai para a de Beirute (fontes._hora)."""
     saida = []
     for o in F._ogol_bruto(tp):
         if o.get("gols_mandante") is None or not o.get("rodada"):
             continue
         j = F._novo(F._c(o["mandante"], tp), F._c(o["visitante"], tp), o["gols_mandante"], o["gols_visitante"],
-                    o["data"], "ogol", f"ogol:{o['id']}", hora=o.get("hora"), rodada=o.get("rodada"),
+                    o["data"], "ogol", f"ogol:{o['id']}", hora=F._hora(o["data"], o.get("hora")), rodada=o.get("rodada"),
                     fase="Primeira fase", grupo="")
         c = JOGO_CORRIGE.get((tp, j["data"], j["mandante"], j["visitante"]))
         if c:

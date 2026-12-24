@@ -8,7 +8,7 @@ a da lista de campeões, sempre com dois anos ("1933/34", "1999/00").
   "Desempate do rebaixamento"; os jogos manipulados de 2000/01 ficam com a derrota por 0-2 dada aos dois ("ambos");
 - rsssf_tabelas(tp): a tabela final da liga (a de mais jogos da página; a "Halfway Table" tem menos), com as notas entre
   colchetes ("[Beirut]", "[aka Sagesse]") tiradas da observação;
-- ogol(tp): jogos do calendário do ogol (só a liga; sem os sem placar);
+- ogol(tp): jogos do calendário do ogol (só a liga; sem os sem placar), com a hora passada para a de Beirute (_hora);
 - wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
 """
 from __future__ import annotations
@@ -26,7 +26,21 @@ import wiki  # noqa: E402
 from clubes_lib import clube  # noqa: E402
 from explicacoes import OGOL_CORRIGE, RETOMADA, SEM_DATA_RODADA  # noqa: E402
 
+sys.path.insert(0, str(AQUI.parent / "comum-asia"))
+from ogol import hora_local  # noqa: E402
+
 DADOS = AQUI.parent.parent / "data" / "coleta" / "lib-1"
+
+
+def _hora(data: str | None, hora: str | None) -> str | None:
+    """Hora do ogol (a de Brasília) na hora do Líbano (Asia/Beirut, UTC+2; UTC+3 no horário de verão). Decisão de
+    24/12/2026: converter (também em parte2.py, nos jogos da fase regular de 2025/26).
+
+    Prova: o Soccerway (feed da página de resultados, início em UTC) dá a mesma hora em UTC em 73 de 74 jogos de 2025/26,
+    no inverno e no verão (Safa x Jwaya 21/12/2025: ogol "11:00", 14:00 UTC, 16:00 em Beirute); o transfermarkt, em 107
+    de 114. As 115 horas convertidas ficam entre 13:15 e 22:00 (antes, entre 08:15 e 16:00).
+    """
+    return hora_local(data, hora, "Asia/Beirut")
 # clubes com todos os jogos anulados que a página não marca um a um (nenhum: a RSSSF marca cada jogo anulado)
 ANULADOS: dict = {}
 # desempates jogados depois da liga: (regex do título, fase)
@@ -215,7 +229,7 @@ def ogol(tp: str) -> list[dict]:
             continue
         m, v = (OGOL_CORRIGE.get((tp, n), {}).get("clube") or _c(n, tp) for n in (o["mandante"], o["visitante"]))
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"],
-                           o["data"], "ogol", f"ogol:{o['id']}", hora=o.get("hora"), rodada=o.get("rodada"),
+                           o["data"], "ogol", f"ogol:{o['id']}", hora=_hora(o["data"], o.get("hora")), rodada=o.get("rodada"),
                            secao=o.get("fase")))
     return saida
 
