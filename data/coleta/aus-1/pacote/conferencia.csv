@@ -5,25 +5,25 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1980,182,182,1,0,513,0,1980-03-16 Adelaide City 0-0 Brisbane City (Wikipédia 1-1)
 1981,240,240,1,0,626,0,
 1982,240,240,1,0,701,0,
-1983,240,240,1,1,638,0,"1983-03-26 St George 1-1 Preston Lions (Wikipédia 1-2); 1983-04-24 Brisbane City 3-0 South Melbourne (Wikipédia 2-0); tabela, APIA Leichhardt: RSSSF {'jogos': 30, 'vitorias': 11, 'empates': 6, 'derrotas': 13, 'gols_pro': 42, 'gols_contra': 36}, jogos {'jogos': 30, 'vitorias': 11, 'empates': 6, 'derrotas': 13, 'gols_pro': 43, 'gols_contra': 36}"
+1983,240,240,1,0,638,0,1983-03-26 St George 1-1 Preston Lions (Wikipédia 1-2); 1983-04-24 Brisbane City 3-0 South Melbourne (Wikipédia 2-0)
 1984,14,,0,0,51,0,
-1985,14,,0,0,35,0,
+1985,278,264,1,0,757,694,1985-06-30 Sydney Olympic 1-0 Wollongong Wolves (Wikipédia 2-0)
 1986,0,,0,0,0,0,
-1987,30,156,0,0,78,0,None Heidelberg United 3-0 Footscray JUST (Wikipédia 0-3)
-1988,6,,0,0,16,16,
-1989,6,,0,0,11,0,
-1989/90,0,,0,0,0,0,
-1990/91,0,,0,0,0,0,
-1991/92,6,,0,0,8,8,
-1992/93,9,,0,0,27,27,
-1993/94,9,,0,0,24,24,
-1994/95,9,,0,0,25,21,
-1995/96,9,,0,0,22,18,
-1996/97,191,182,1,0,598,5,
-1997/98,182,182,1,1,517,12,"tabela, Sydney Olympic: RSSSF {'jogos': 26, 'vitorias': 10, 'empates': 5, 'derrotas': 11, 'gols_pro': 37, 'gols_contra': 43}, jogos {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 36, 'gols_contra': 44}; tabela, Newcastle Breakers: RSSSF {'jogos': 26, 'vitorias': 4, 'empates': 9, 'derrotas': 13, 'gols_pro': 30, 'gols_contra': 50}, jogos {'jogos': 26, 'vitorias': 5, 'empates': 9, 'derrotas': 12, 'gols_pro': 31, 'gols_contra': 49}"
-1998/99,210,210,1,0,607,0,
+1987,30,156,0,0,78,0,
+1988,188,182,1,0,501,489,1988-01-29 Footscray JUST 3-0 APIA Leichhardt (Wikipédia 2-0)
+1989,188,182,1,0,464,443,
+1989/90,188,182,1,0,513,497,
+1990/91,188,182,1,0,508,468,
+1991/92,188,182,1,0,430,423,
+1992/93,191,182,1,0,554,552,
+1993/94,191,182,1,0,515,509,
+1994/95,165,156,1,0,473,447,
+1995/96,207,198,1,0,599,582,
+1996/97,191,182,1,0,598,0,
+1997/98,191,182,1,1,537,0,"tabela, Sydney Olympic: RSSSF {'jogos': 26, 'vitorias': 10, 'empates': 5, 'derrotas': 11, 'gols_pro': 37, 'gols_contra': 43}, jogos {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 36, 'gols_contra': 44}; tabela, Newcastle Breakers: RSSSF {'jogos': 26, 'vitorias': 4, 'empates': 9, 'derrotas': 13, 'gols_pro': 30, 'gols_contra': 50}, jogos {'jogos': 26, 'vitorias': 5, 'empates': 9, 'derrotas': 12, 'gols_pro': 31, 'gols_contra': 49}"
+1998/99,219,210,1,0,625,0,
 1999/00,279,272,1,0,799,7,
-2000/01,244,225,1,0,797,0,
+2000/01,249,225,1,0,809,3,
 2001/02,165,156,1,0,471,1,
 2002/03,186,156,1,0,572,64,
 2003/04,165,156,1,0,438,27,

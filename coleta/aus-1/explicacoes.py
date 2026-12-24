@@ -25,6 +25,42 @@ CONSERTA_TEXTO = {
                      'Round 25\n[Mar 12]\nSouth Melbourne     1-0 Brisbane Strikers\n[Mar 7]\nAdelaide Force      2-1 Wollongong Wolves  \nNewcastle United    1-2 Football Kingz      \nNorthern Spirit     2-1 Marconi Stallions  \n[Mar 8]\nPerth Glory         3-1 Melbourne Knights  \n[Mar 9]',
                      "a RSSSF (aus03) dá a rodada 25 em fevereiro ([Feb 7], [Feb 8], [Feb 9], [Feb 12]), entre a rodada 24 "
                      "(28/02 a 02/03) e a 26: é março (com fevereiro, 5 clubes ficavam com 2 jogos no mesmo dia)"),
+    # revisão de 16/12/2026 (AUS1-006): na aushist o nome vem colado no número de jogos ("Wollongong Makedonia26") e a
+    # linha era lida como "3 jogos e 9 pontos"; o ozfootball (tabela de 1990/91) dá 26 jogos, 3-9-14, 23-53, 15 pontos
+    ("1990/91", 1): ("14. Wollongong Makedonia26     3", "14. Wollongong Makedonia 26     3",
+                     "na aushist o nome do 14º vem colado no número de jogos (\"Wollongong Makedonia26\"); com o espaço, a linha "
+                     "é a do ozfootball (26 jogos, 3-9-14, 23-53, 15 pontos; AUS1-006)"),
+    # revisão de 16/12/2026 (AUS1-017): 1983, os jogos do pacote (ogol), a tabela do ozfootball e a da Wikipédia en dão
+    # APIA 43-36 e West Adelaide 25-37; a RSSSF (aus1983) escreve 42 e 36: três contra um
+    ("1983", 1): (" 8. APIA Leichhardt          30  11  6 13  42-36  39", " 8. APIA Leichhardt          30  11  6 13  43-36  39",
+                  "a RSSSF dá o APIA com 42 gols pró; os jogos (ogol), o ozfootball e a Wikipédia en dão 43 (AUS1-017)"),
+    ("1983", 2): ("13. West Adelaide Hellas     30   7 12 11  25-36  33", "13. West Adelaide Hellas     30   7 12 11  25-37  33",
+                  "a RSSSF dá o West Adelaide com 36 gols contra; os jogos (ogol), o ozfootball e a Wikipédia en dão 37 "
+                  "(AUS1-017)"),
+}
+# Erros de digitação das páginas de resultados do ozfootball (fonte da D-124), consertados antes da leitura: chave
+# (temporada, nº) -> (texto, texto corrigido, motivo). O placar consertado é o único que fecha a tabela da RSSSF dos dois
+# clubes (o resto dos jogos deles já fecha).
+CONSERTA_OZ = {
+    ("1979", 1): ("3\n-\n!\nWest Adelaide", "3\n-\n1\nWest Adelaide",
+                  "o ozfootball escreve \"3 - !\" no Heidelberg United x West Adelaide de 08/07/1979; com 3-1 as linhas dos dois "
+                  "na tabela da RSSSF fecham (Heidelberg 44-30, West Adelaide 28-31)"),
+    ("1987", 1): ("Sunday September 13 1987Referee: Don Campbell", "Sunday September 13 1987\nReferee: Don Campbell",
+                  "a data vem colada no árbitro no Sunshine George Cross 2-2 Marconi de 13/09/1987 (rodada 22): o jogo não era "
+                  "lido"),
+    ("1989/90", 1): ("Tuesday Decemver 26 1989", "Tuesday December 26 1989",
+                     "\"Decemver\" no Preston Makedonia 3-0 Adelaide City de 26/12/1989: o jogo não era lido"),
+    ("1990/91", 1): ("Sunday March 3 1991\nSt. George Stadium, Rockdale, Sydney\nReferee: Gary Power\nAttendance: 8,120\nSydney Olympic",
+                     "SEM DATA\nSydney Olympic",
+                     "o Sydney Olympic 0-1 Parramatta (rodada 22, adiado: vem depois dos jogos de 13/03 e 27/03) está com a data "
+                     "03/03/1991, mas nesse dia os dois jogaram em Melbourne (Sunshine 0-3 Sydney Olympic e Heidelberg 2-1 "
+                     "Parramatta): entra sem data"),
+    ("1991/92", 1): ("Goals: Wade 19, Taliadoros 82\nHeidelberg United", "Goals: Wade 19, Taliadoros 82\nSEM DATA\nHeidelberg United",
+                     "o Heidelberg United 2-1 Brisbane United está sem a linha da data e do estádio (entre dois jogos de 05/01/1992); "
+                     "entra sem data; com ele as linhas dos dois na tabela da RSSSF fecham"),
+    ("1993/94", 1): ("1\n-\n`\nParramatta Eagles", "1\n-\n1\nParramatta Eagles",
+                     "o ozfootball escreve \"1 - `\" no Newcastle Breakers x Parramatta Eagles de 18/02/1994; com 1-1 as linhas dos "
+                     "dois na tabela da RSSSF fecham (Breakers 30-47, Parramatta 27-29)"),
 }
 _LIONS = ("o ogol põe o \"Brisbane Roar\" na NSL de {t}, mas o Roar só nasceu em 2004 (A-League); a tabela da RSSSF tem o "
           "Brisbane Lions (o Queensland Lions de hoje, que segue existindo à parte do Roar)")
@@ -36,10 +72,161 @@ OGOL_CORRIGE.update({(t, "North Queensland Thunder"): {"clube": "North Queenslan
                      for t in ("2009/10", "2010/11")})
 OGOL_CORRIGE[("1983", "Sydney FC")] = {"clube": "Hakoah Sydney City East", "motivo": "o ogol põe o \"Sydney FC\" (de 2004) na NSL "
                                        "de 1983; a tabela da RSSSF tem o Sydney City (o Hakoah Sydney City East de hoje)"}
-AWD: dict = {}
-JOGO_CORRIGE: dict = {}
+# AUS1-012 (revisão de 16/12/2026), prova no ozfootball (Results de 1979, 1985 e 1987) e na matriz da Wikipédia en (1987)
+_TURNER = "jogo dado ao adversário: o South Melbourne usou um jogador sem condição (Tony Turner; ozfootball 1979)"
+AWD: dict = {
+    ("1979", "Newcastle KB United", "South Melbourne"): {"gm": 3, "gv": 0, "campo": (2, 1), "motivo": _TURNER},
+    ("1979", "South Melbourne", "Sydney Olympic"): {"gm": 0, "gv": 3, "campo": (1, 0), "motivo": _TURNER},
+    ("1979", "Heidelberg United", "South Melbourne"): {"gm": 3, "gv": 0, "campo": (2, 2), "motivo": _TURNER},
+    ("1987", "Heidelberg United", "Footscray JUST"): {"gm": 0, "gv": 3, "campo": (3, 0), "motivo": "jogo dado ao Footscray JUST: o "
+                                                      "Heidelberg usou um jogador sem registro (Scott Fraser; ozfootball 1987; a "
+                                                      "matriz da Wikipédia en dá 0-3)"},
+    ("1987", "APIA Leichhardt", "Melbourne Knights"): {"gm": 3, "gv": 0, "campo": (1, 1), "motivo": "jogo dado ao APIA: o Melbourne "
+                                                       "Croatia usou um jogador sem registro (Matthew Tomas; ozfootball 1987)"},
+    # 1985: "Points awarded to APIA Leichhardt" (de campo 4-0 para o Marconi): a tabela da RSSSF conta a vitória do APIA sem
+    # os gols (Marconi 44-23, APIA 20-34): vitória sem gols (D-15), como o W.O.
+    ("1985", "Marconi Stallions", "APIA Leichhardt"): {"esp": "wo_v", "gm": None, "gv": None, "campo": (4, 0),
+                                                       "motivo": "pontos dados ao APIA: o Marconi usou um jogador suspenso (Tony "
+                                                                 "Henderson; ozfootball 1985); a tabela da RSSSF conta a vitória "
+                                                                 "do APIA sem os gols"},
+}
+# jogos do ogol com placar, mando ou data errados (chave: temporada, data no ogol, mandante, visitante)
+JOGO_CORRIGE: dict = {
+    # AUS1-004: o ogol grava "0000-00-00"; o ozfootball (Results de 1983, rodada 20) dá 30/09/1983
+    ("1983", "0000-00-00", "St George", "APIA Leichhardt"): {"data": "1983-09-30", "motivo": "o ogol não tem a data; a do "
+                                                             "ozfootball (rodada 20, 30/09/1983)"},
+    # AUS1-019: datas do ogol contra as do ozfootball, sem 3ª fonte: ficam as do ogol, com a divergência
+    ("1981", "1981-06-17", "Marconi Stallions", "Newcastle KB United"): {"motivo": "o ozfootball dá 17/05/1981; sem 3ª fonte, "
+                                                                         "fica a do ogol"},
+    ("1981", "1981-08-26", "Marconi Stallions", "Blacktown City"): {"motivo": "o ozfootball dá 16/08/1981; sem 3ª fonte, fica a "
+                                                                    "do ogol"},
+    ("1982", "1982-03-23", "Canberra City", "Wollongong Wolves"): {"motivo": "o ozfootball dá 28/03/1982; sem 3ª fonte, fica a do "
+                                                                   "ogol"},
+    # AUS1-011: o ogol dá a data marcada antes do adiamento; a RSSSF (aus2022) e o transfermarkt dão 09/01/2022
+    ("2021/22", "2021-12-22", "Melbourne City", "Western Sydney Wanderers"): {
+        "data": "2022-01-09", "motivo": "o ogol dá 22/12/2021 (data marcada antes do adiamento); a RSSSF e o transfermarkt dão "
+                                        "09/01/2022"},
+}
+# AUS1-011: jogos em que a data do ogol fica, contra a RSSSF (a regra do "dia seguinte" trocava): o transfermarkt
+# (gesamtspielplan da temporada; revisao/AUS1/datas_rsssf_tm.txt) dá a mesma data do ogol. Chave: temporada, data no
+# ogol, mandante, visitante
+DATA_OGOL_FICA = {
+    ("2010/11", "2010-08-08", "Gold Coast United", "Brisbane Roar"): "a RSSSF dá 07/08/2010",
+    ("2013/14", "2014-01-18", "Wellington Phoenix", "Melbourne Victory"): "a RSSSF dá 19/01/2014",
+    ("2021/22", "2022-02-08", "Newcastle Jets", "Melbourne City"): "a RSSSF dá 09/02/2022",
+    ("2021/22", "2022-03-05", "Western United de Melbourne", "Newcastle Jets"): "a RSSSF dá 04/03/2022",
+    ("2023/24", "2023-10-20", "Adelaide United", "Central Coast Mariners"): "a RSSSF dá 21/10/2023",
+    ("2023/24", "2023-10-22", "Western Sydney Wanderers", "Wellington Phoenix"): "a RSSSF dá 21/10/2023",
+    ("2023/24", "2023-10-22", "Perth Glory", "Newcastle Jets"): "a RSSSF dá 21/10/2023",
+}
+# jogos da RSSSF (fase final e temporadas sem o ogol) com dado errado: chave (temporada, data na RSSSF, mandante,
+# visitante) -> os campos que mudam e o motivo
+RSSSF_CORRIGE = {
+    # AUS1-011: o ogol e a Wikipédia en dão 05/05/2019
+    ("2018/19", "2019-05-04", "Adelaide United", "Melbourne City"): {"data": "2019-05-05", "motivo": "a RSSSF dá 04/05/2019; o "
+                                                                    "ogol e a Wikipédia en dão 05/05/2019"},
+}
+# AUS1-029: os dois jogos dados de 2021/22 (só a RSSSF dizia "awarded"): o Sydney FC teve menos de três jogadores sub-23
+# no banco e o resultado virou 3-0 para o adversário (APL; https://sydneyfc.com/news/sydney-fc-accept-apl-u23s-sanction/)
+AWD_FONTE = {("2021/22", "Western United de Melbourne", "Sydney FC"): "Sydney FC com menos de 3 sub-23 no banco (APL; "
+                                                                     "sydneyfc.com, \"Sydney FC accept APL U23s sanction\")",
+             ("2021/22", "Sydney FC", "Melbourne City"): "Sydney FC com menos de 3 sub-23 no banco (APL; sydneyfc.com, \"Sydney "
+                                                         "FC accept APL U23s sanction\")"}
+# AUS1-010 e AUS1-014: o motivo de cada ponto a mais ou a menos na tabela (chave: temporada, clube)
+_BONUS79 = "bônus de 1 ponto por vitória por 4 gols ou mais (regra de 1979; ozfootball e Wikipédia en)"
+AJUSTE_MOTIVO = {
+    ("1992/93", "Preston Lions"): "4 pontos tirados por punição disciplinar (briga de torcida; Wikipédia en: \"Preston Makedonia "
+                                  "deducted 4 points for crowd disturbances\"; ozfootball)",
+    ("2000/01", "Eastern Pride"): "perdeu todos os pontos por quebra de regulamento (RSSSF aus01: \"stripped of all their points "
+                                  "following a breach of regulations\")",
+    ("2006/07", "Sydney FC"): "3 pontos tirados por estourar o teto salarial (Wikipédia en: \"penalised three competition points "
+                              "following round 18 due to salary cap breaches\")",
+}
+AJUSTE_MOTIVO.update({("1979", c): _BONUS79 for c in ("Marconi Stallions", "Heidelberg United", "Brisbane City", "Adelaide City",
+                                                       "Hakoah Sydney City East", "West Adelaide", "Footscray JUST",
+                                                       "South Melbourne", "Newcastle KB United", "Canberra City",
+                                                       "St George", "APIA Leichhardt", "Brisbane Lions", "Sydney Olympic")})
+# AUS1-007: rebaixados que a tabela não marca (prova: as linhas "Relegated:" da aushist da RSSSF e as notas das tabelas
+# do ozfootball). Em 1988 a aushist põe também o Footscray, que jogou a 1989: fica sem a marca
+REBAIXADOS = {
+    "1979": ["Sydney Olympic"],   # ozfootball: "Sydney Olympic were relegated to the 1980 New South Wales State League"
+    "1981": ["Blacktown City"],   # aushist "Relegated: Blacktown"; ozfootball
+    "1984": ["Parramatta FC"],   # ozfootball: "Parramatta Eagles were relegated to the 1985 New South Wales State League"
+    "1985": ["Penrith City"],   # ozfootball: "Penrith City were relegated to the 1986 New South Wales State League"
+    "1989/90": ["West Adelaide", "Blacktown City"],   # aushist "Relegated: Blacktown and West Adelaide"; ozfootball
+    "1990/91": ["Sunshine George Cross", "Wollongong United", "St George"],   # aushist "Relegated: Sunshine George Cross,
+    #                                                                           Wollongong Makedonia and St. George"
+    "1991/92": ["APIA Leichhardt"],   # ozfootball: "relegated ... after having financial issues"
+    "1992/93": ["Preston Lions"],   # ozfootball: "Preston was relegated to the 1994 Victorian Mens Premier League"
+    "1993/94": ["Newcastle Breakers"],   # ozfootball: "Newcastle Breakers was relegated due to financial issues"
+}
+# AUS1-008 e AUS1-025: clubes que saem da liga (ou mudam no meio dela) sem ser pela tabela, com a prova
+SAIDAS = {
+    "1978": "o Western Suburbs se juntou ao APIA Leichhardt depois da temporada (ozfootball: \"Western Suburbs amalgamated with "
+            "APIA Leichhardt\")",
+    "1984": "o Newcastle KB United jogou as 7 primeiras rodadas e o Adamstown Rosebud assumiu o time, que seguiu como Newcastle "
+            "Rosebud United (ozfootball, tabela de 1984; Wikipédia en Newcastle KB United); a linha e os jogos ficam com o "
+            "Rosebud (D-29 e B)",
+    "1986": "a liga cortou 11 clubes para 1987 (Wikipédia en, National Soccer League: \"the league dumped 11 teams\"; ozfootball): "
+            "Hakoah Sydney City East, Newcastle Rosebud United, Wollongong Wolves, Blacktown City, Canberra City, "
+            "Canterbury-Marrickville, Inter Monaro, Brisbane Lions, Brisbane City, West Adelaide e Green Gully",
+    "1994/95": "Parramatta FC, Brunswick Zebras (Melbourne SC) e Heidelberg United foram excluídos da liga depois da temporada "
+               "(Wikipédia en 1995-96: \"Parramatta Eagles, Melbourne SC and Heidelberg United were excluded from the national "
+               "league\")",
+    "1996/97": "o Collingwood Warriors desistiu depois da temporada (RSSSF aus97: \"Collingwood Warriors withdrew after the "
+               "season\")",
+    "1998/99": "o West Adelaide desistiu depois da temporada (RSSSF aus99: \"West Adelaide Sharks withdrew after the season\")",
+    "1999/00": "os Newcastle Breakers foram desfeitos: a Soccer Australia cassou a licença (Wikipédia en Newcastle Jets); o "
+               "Newcastle United de 2000/01 é outro clube (D-126 a)",
+    "2000/01": "saíram depois da temporada o Canberra Cosmos (excluído; RSSSF aus01) e o Eastern Pride (rebaixado e desfeito; "
+               "Wikipédia en Falcons 2000 SC); o Carlton desistiu no meio dela",
+    "2002/03": "o Adelaide City saiu da liga depois da temporada (Wikipédia en Adelaide City FC)",
+    "2006/07": "o New Zealand Knights perdeu a licença depois da temporada (Wikipédia en New Zealand Knights FC)",
+    "2010/11": "o North Queensland Fury foi tirado da liga em 01/03/2011, depois da temporada (Wikipédia en)",
+    "2011/12": "o Gold Coast United perdeu a licença em 29/02/2012 (\"FFA revoked Palmer's Gold Coast United A-League licence\"; "
+               "Wikipédia en)",
+    "2024/25": "o Western United de Melbourne não jogou a 2025/26 (transfermarkt: \"Western United FC (- 2026)\")",
+}
+# AUS1-016: fase pós-temporada que não valia título (os jogos não entram)
+FASE_SEM_TITULO = {
+    "1978": "houve uma fase final depois da tabela (vencedor: Eastern Suburbs), que não valia o título (Wikipédia en, National "
+            "Soccer League); os jogos dela não entram",
+    "1979": "houve uma fase final com Grand Final em ida e volta (vencedor: Sydney City), que não valia o título (Wikipédia en); "
+            "os jogos dela não entram",
+    "1980": "houve uma fase final depois da tabela (vencedor: Heidelberg United), que não valia o título (Wikipédia en); os "
+            "jogos dela não entram",
+    "1982": "houve uma fase final depois da tabela (vencedor: St George), que não valia o título (Wikipédia en); os jogos dela "
+            "não entram",
+    "1987":"sem fase final pelo título (Wikipédia en: \"the league also dispensed with finals for the 1987 season\"); a Grand "
+            "Final pós-temporada (St George 4-0 APIA Leichhardt) não valia o título (ozfootball) e não entra",
+}
+# AUS1-019: datas do ogol um dia depois das do ozfootball, sem 3ª fonte (o infobox da Wikipédia en de 1977 fica 2 a 2)
+NOTA_DATAS = {
+    "1977": "datas do ogol; o ozfootball dá um dia antes em 158 dos 182 jogos, e sem 3ª fonte elas ficam (AUS1-019)",
+    "1979": "datas do ogol; o ozfootball dá um dia antes nas rodadas 1 a 6 (16 jogos), e sem 3ª fonte elas ficam (AUS1-019)",
+}
+# AUS1-005: artilheiros da fase regular onde duas fontes conferem (D-75): ozfootball (Goalscorers/TopScore), Wikipédia en
+# (infobox da temporada) e, de 1994/95 a 1998/99, a RSSSF (revisao/AUS1/artilheiros.txt). Divergem e ficam de fora: 1985,
+# 1986, 1987, 1989, 1993/94, 1999/00 (só o ozfootball), 2000/01 e 2001/02 (só a Wikipédia); a A-League espera a 2ª fonte
+_OW = "ozfootball e Wikipédia en"
+_OR = "ozfootball, RSSSF e Wikipédia en"
+ARTILHEIROS = [
+    ("1977", "John Deans", "Adelaide City", 16, _OW), ("1978", "Ken Boden", "Newcastle KB United", 14, _OW),
+    ("1978", "Clive Eaton", "Western Suburbs de Sydney", 14, _OW), ("1979", "Mark Jankovics", "Marconi Stallions", 18, _OW),
+    ("1980", "Gary Cole", "Heidelberg United", 21, _OW), ("1981", "Gary Cole", "Heidelberg United", 16, _OW),
+    ("1982", "John Kosmina", "Hakoah Sydney City East", 23, _OW), ("1983", "Doug Brown", "South Melbourne", 16, _OW),
+    ("1984", "Doug Brown", "South Melbourne", 22, _OW), ("1988", "Frank Farina", "Marconi Stallions", 17, _OW),
+    ("1989/90", "David Seal", "Sydney United", 15, _OW), ("1990/91", "David Seal", "Marconi Stallions", 19, _OW),
+    ("1991/92", "Tim Bredbury", "Sydney Olympic", 15, _OW), ("1991/92", "Kimon Taliadoros", "South Melbourne", 15, _OW),
+    ("1992/93", "Francis Awaritefe", "South Melbourne", 19, _OW), ("1994/95", "Mark Viduka", "Melbourne Knights", 18, _OR),
+    ("1995/96", "Damian Mori", "Adelaide City", 31, _OR), ("1996/97", "David Zdrilic", "Sydney United", 21, _OR),
+    ("1997/98", "Damian Mori", "Adelaide City", 19, _OR),
+    ("1998/99", "Pablo Cardozo", "Sydney Olympic", 18, "ozfootball e RSSSF (a Wikipédia en soma os jogos da fase final)"),
+    ("2002/03", "Damian Mori", "Perth Glory", 24, _OW), ("2003/04", "Ante Milicic", "Parramatta Power", 20, _OW),
+]
 TABELA_RSSSF = {
-    "2000/01": "O Carlton desistiu depois da rodada 8 e o Eastern Pride (Falcons 2000) também saiu no meio da temporada; "
-               "a RSSSF dá todos os jogos do Carlton como 3-0 para o adversário (\"all matches vs Carlton awarded 3-0 to "
-               "opponents\") e tira o Carlton da tabela; os jogos ficam como \"awd\".",
+    # AUS1-010: o Eastern Pride jogou as 30 rodadas (só o último jogo, 27/04/2001, foi dado ao Sydney Olympic); o texto
+    # antigo dizia que ele "também saiu no meio da temporada"
+    "2000/01": "O Carlton desistiu depois da rodada 8; a RSSSF dá todos os jogos do Carlton como 3-0 para o adversário "
+               "(\"all matches vs Carlton awarded 3-0 to opponents\") e tira o Carlton da tabela; os jogos ficam como \"awd\"",
 }

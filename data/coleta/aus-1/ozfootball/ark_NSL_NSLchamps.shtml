@@ -1,0 +1,222 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<BASE HREF="https://www.ozfootball.net/">
+<meta name="generator" content="BBEdit 8.2">
+<meta NAME="description" CONTENT="Full results and lineups of the National Soccer League 1977-2004">
+<meta NAME="keywords" CONTENT="Football, Soccer, Australia, A-League, NSL">
+<title>The Australian National Soccer League</title>
+<script type="text/javascript" src="interface/js/jquery-1.2.1.js"></script>
+<script type="text/javascript" src="interface/js/superfish.js"></script>
+<script type="text/javascript">
+	$(document).ready(function(){
+		$(".nav")
+		.superfish({
+			animation : { opacity:"show",height:"show"}
+		})
+		.find(">li:has(ul)") /* .find(">li[ul]") in jQuery less than v1.2 */
+			.mouseover(function(){
+				$("ul", this).bgIframe({opacity:false});
+			})
+			.find("a")
+				.focus(function(){
+					$("ul", $(".nav>li:has(ul)")).bgIframe({opacity:false});
+					/* $("ul", $(".nav>li[ul]")).bgIframe({opacity:false});
+					   in jQuery less than v1.2*/
+				});
+	});
+</script>
+
+<link rel="stylesheet" type="text/css" href="interface/css/NSLPage.css" media="screen,print">
+<link rel="stylesheet" type="text/css" href="interface/css/NSLsuperfish_horizontal.css" media="screen,print">
+</head>
+<body id="MainPageContainer">
+<div id="Banner">
+	<div id="upperBanner">
+		<TABLE border="0" cellpadding="5" cellspacing="0" width="100%">
+			<td valign="top" align="right">
+			<font color="#FFFFFF" size="6" face="Arial">
+			National Soccer League Men&nbsp;
+			</font></TD>
+		</TABLE>
+	</div>
+	<div id="menuBanner">
+		<ul class="nav">
+		<li><a href="/index.shtml">International</a>
+			<ul>
+				<li><a href="/ark/Socceroo/Socceroo.shtml">Socceroos (Mens)</a></li>
+				<li><a href="/ark/Matildas/Matildas.shtml">Matildas (Womens)</a></li>
+				<li><a href="/ark/Olympics/Olympics.shtml">Olyroos (Mens Olympic U23)</a></li>
+				<li><a href="/ark/U20/U20Games.shtml">Young Socceroos (Mens U20)</a></li>
+				<li><a href="/ark/YoungMatildas/YoungMatildas.shtml">Young Matildas (Womens U20)</a></li>
+				<li><a href="/ark/Joeys/U17Games.shtml">Joeys (Mens U17)</a></li>
+				<li><a href="/ark/WomensU17/U17.shtml">Womens Junior (U17)</a></li>
+				<li><a href="/ark/Futsalroos/Futsalroos.shtml">Futsalroos</a></li>
+			</ul>
+		</li>
+		<li><a href="/index.shtml">Domestic</a>
+			<ul>
+			<li><a href="/ark/NSL2/AL.shtml">A-League Men</a></li>
+			<li><a href="/ark/NSL/NSL.shtml">National Soccer League Men</a></li>
+			<li><a href="/ark/WNSL/ALW.shtml">A-League Women</a></li>
+			<li><a href="/ark/WNSL/NSLW.shtml">National Soccer League Women</a></li>
+			<li><a href="/ark/FFACUP/NCup.shtml">National Cups</a></li>
+			<li><a href="/ark/NYL/NYL.shtml">National Youth Leagues</a></li>
+			<li><a href="/ark/NPLFinals/NPLFinals.shtml">NPL Finals</a></li>
+			<li class="subMenu"><a href="/ark/States/States.shtml">State Leagues</a>
+			<ul>
+				<li class="subMenuAnchor"><a href="/ark/States/ACT.html">Australian Capital Territory</a></li>
+				<li class="subMenuAnchor"><a href="/ark/States/CWN.html">Central West (NSW)</a></li>
+				<li class="subMenuAnchor"><a href="/ark/States/Illawarra.html">Illawarra (NSW)</a></li>
+				<li class="subMenuAnchor"><a href="/ark/States/NSW.html">New South Wales</a></li>
+				<li class="subMenuAnchor"><a href="/ark/States/NNSW.html">Northern New South Wales</a></li>
+				<li class="subMenuAnchor"><a href="/ark/States/QLD.html">Queensland</a></li>
+				<li class="subMenuAnchor"><a href="/ark/States/SA.html">South Australia</a></li>
+				<li class="subMenuAnchor"><a href="/ark/States/TAS.html">Tasmania</a></li>
+				<li class="subMenuAnchor"><a href="/ark/States/VIC.html">Victoria</a></li>
+				<li class="subMenuAnchor"><a href="/ark/States/WA.html">Western Australia</a></li>
+			</ul>
+			</li>
+			</ul>
+	</li>
+		<li><a href="/index.shtml">Clubs & Players</a>
+			<ul>
+				<li><a href="/ark/Players/home.html">Aussie Footballers *NEW*</a></li>
+				<li><a href="/ark/Players/PIndex.html">Australian Player Database</a></li>
+				<li><a href="/ark/Abroad/index.shtml">Australians Currently Abroad</a></li>
+				<li><a href="/ark/Clubs/ClubIndex.html">Australian Club Database</a></li>
+				<li><a href="/ark/NSLclubs/Clubs.shtml">NSL CLubs</a></li>
+				<li><a href="/ark/vicfootball/index.html">vicfootball</a></li>
+				<li><a href="/ark/Clubs/VIC/Vic_Home.html">Victorian Club Archive</a></li>
+			</ul>
+		</li>
+		<li><a href="/index.shtml">Miscellaneous</a>
+			<ul>
+				<li><a href="/ark/MiscGames/Index.shtml">Tours/Representative Games</a></li>
+			</ul>
+		</li>
+		<li><a href="/index.shtml">Library</a>
+			<ul>
+				<li class="subMenu"><a href="/index.shtml">Archived Sites</a>
+					<ul>
+						<li class="subMenuAnchor"><a href="/studsup">Studs-Up</a></li>
+						<li class="subMenuAnchor"><a href="/matildas/matildas.htm">AWSA Matildas site</a></li>
+					</ul>
+				</li>
+				<li><a href="/ark/Bookshelf/index.shtml">Bookshelf</a></li>
+				<li><a href="/museum">OzFootball Museum</a></li>
+				<li class="subMenu"><a href="/index.shtml">Horrible old links</a>
+					<ul>
+						<li class="subMenuAnchor"><a href="http://www.zeta.org.au/~algor/VRML/stadium.wrl">VRML Stadium</a></li>
+						<li class="subMenuAnchor"><a href="/ark/Gallery/GaIndex.shtml">Picture Gallery</a></li>
+					</ul>
+				</li>
+				<li><a href="/ark/articles/articles.shtml">OzFootball Articles</a>
+				<li class="subMenu"><a href="/index.shtml">Multimedia</a>
+					<ul>
+						<li class="subMenuAnchor"><a href="/ark/movies/index.shtml">Videos</a></li>
+						<li class="subMenuAnchor"><a href="/ark/Studio/index.html">Photos</a></li>
+						<li class="subMenuAnchor"><a href="/ark/sounds/index.shtml">Audio</a></li>
+					</ul>
+				</li>
+			</ul>
+		</li>
+		<li><a href="/index.shtml">Home</a>
+			<ul>
+				<li><a href="/mentions/index.shtml">Mentions</a></li>
+				<li><a href="/interface/contact.shtml">Submit something</a></li>
+				<li><a href="/links/index.shtml">Links</a></li>
+				<li><a href="http://orcid.org/0000-0002-3476-7969"><img alt="ORCID logo" src="/interface/images/orcid_16x16.png" style="width: 16px; height: 16px;">0000-0002-3476-7969</a></li>
+			</ul>
+		</li>
+		</ul>
+			<br clear="both">
+		<div id="menuStripe" class="Gradient">
+		</div>
+	</div>
+</div>
+
+<!-- The Above bit is taking care of the headery bits -->
+<div id="middleBanner">
+<P>&nbsp;<P>
+<P>&nbsp;<P>
+<P>&nbsp;<P>
+<P>&nbsp;<P>
+<P>&nbsp;<P>
+<P>&nbsp;<P>
+<P>&nbsp;<P>
+
+<H1>Past League and Cup Champions</H1>
+<PRE>
+
+Year            Champion            Cup Winner
+
+1977            Sydney City         Brisbane City
+1978            West Adelaide       Brisbane City
+1979            Marconi             Adelaide City
+1980            Sydney City         Marconi
+1981            Sydney City         Brisbane Lions
+1982            Sydney City         APIA Leichhardt
+1983            St George           Sydney Olympic
+1984            South Melbourne     Newcastle Rosebud
+1985            Brunswick Juventus  Sydney Olympic
+1986            Adelaide City       Sydney City
+1987            APIA Leichhardt     Sydney CSC
+1988            Marconi             APIA Leichhardt
+1989            Marconi             Adelaide City
+1989/1990       Sydney Olympic      South Melbourne
+1990/1991       South Melbourne     Parramatta Eagles
+1991/1992       Adelaide City       Adelaide City
+1992/1993       Marconi             Heidelberg United
+1993/1994       Adelaide City       Parramatta Eagles
+1994/1995       Melbourne Knights   Melbourne Knights
+1995/1996       Melbourne Knights   South Melbourne
+1996/1997       Brisbane Strikers   Collingwood Warriors
+1997/1998       South Melbourne     competition not held
+1998/1999       South Melbourne     competition not held
+1999/2000       Wollongong          competition not held
+2000/2001       Wollongong          competition not held
+2001/2002       Sydney Olympic      competition not held
+2002/2003       Perth Glory         competition not held
+2003/2004       Perth Glory         competition not held
+
+
+Note : After the 1989 season the season was scheduled over the summer
+      months primarily to avoid conflict with the more established codes
+      of football.
+       As of the 1993/1994 season the Cup was played in preseason rather
+      than during the league.
+       As of the 1995/96 Season the Cup was played in a mid-season break
+      during January.
+       From the 1996/97 Season the Cup returned to a preseason competition.
+</PRE>
+<P>
+<HR>
+<CENTER>
+<H3>Adelaide City become 1993/94 champions</H3>
+<P>
+<IMG SRC="ark/images/adcity.gif" ALIGN=ABSMIDDLE BORDER=3>
+</CENTER>
+<P>&nbsp;<P>
+<P>&nbsp;<P>
+<P>&nbsp;<P>
+<P>&nbsp;<P>
+<P>&nbsp;<P>
+
+</div>
+<!-- This is the footer bit below -->
+<div id="newFooter">
+	<div id="menuStripe" class="Gradient">
+		<br />
+	</div>
+	<div class="footerText">
+		Copyright &copy; OzFootball 1995-2022 | <a href="/sources.shtml">Credits &amp; About this site</a> | <a href="/interface/copy/copyright_notice.shtml">Copyright Notice</a> | <a href="/interface/contact.shtml">Contact Us</a><BR>
+		This page was last updated on December 14, 2026			<br />
+	</div>
+</div>
+ 
+
+</body>
+</html>
+

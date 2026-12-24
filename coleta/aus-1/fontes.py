@@ -11,6 +11,9 @@
   (aushist.html);
 - ogol(tp): jogos do calendário do ogol (1977 a 1983 e 2005/06 em diante; só a fase regular, R1, R2...; sem os sem
   placar). A edição do ogol de cada temporada sai das datas (o rótulo do ogol está deslocado: "1976/77" é 1977);
+- oz_jogos(tp): jogos da página de resultados do ozfootball (1977 a 1993/94; ozfootball.py) e das páginas de rodada
+  (1994/95 e 1995/96), com a fase (FASE_OZ); o importar.py só usa os de 1984 a 1995/96 (1994/95 e 1995/96: D-124
+  estendida pelo Guilherme em 24/12/2026) e só se a tabela refeita fecha com a da RSSSF (D-124);
 - wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
 """
 from __future__ import annotations
@@ -23,6 +26,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import ler_rsssf  # noqa: E402
+import ozfootball  # noqa: E402
 import wiki  # noqa: E402
 from clubes_aus import clube  # noqa: E402
 from explicacoes import OGOL_CORRIGE  # noqa: E402
@@ -109,7 +113,7 @@ def rsssf_jogos(tp: str) -> list[dict]:
                            prorrogacao=bool(re.search(r"(?i)aet|asdet|extra", j["obs"])), publico=publico,
                            rodada=int(rod.group(1)) if rod and fase == "Liga" else None, autores=autores,
                            obs_fonte=j["obs"], fase=fase, secao=j["secao"], bloco=j["bloco"], awd=j.get("awd", False),
-                           wo=j.get("wo", False), campo=j.get("campo")))
+                           wo=j.get("wo", False), campo=j.get("campo"), dias=j.get("dias") or []))
     return saida
 
 
@@ -173,6 +177,38 @@ def ogol_sem_placar(tp: str) -> list[dict]:
     """Jogos do calendário do ogol sem placar (ADI adiado, DA decisão administrativa, SUSP suspenso, ANU anulado)."""
     return [dict(o, mandante=_c(o["mandante"], tp), visitante=_c(o["visitante"], tp)) for o in _ogol_bruto(tp)
             if re.match(r"^R\d+$", o.get("fase") or "") and o.get("gols_mandante") is None]
+
+
+# fase final no ozfootball: (expressão sobre o título da seção, fase), na ordem (a primeira que casa)
+FASE_OZ = [
+    (r"(?i)(conference|division) grand final", "Decisão da conferência"),
+    (r"(?i)grand final", "Final"),
+    (r"(?i)preliminary final", "Preliminar da Grand Final"),
+    (r"(?i)major semi", "Semifinal maior"),
+    (r"(?i)minor semi", "Semifinal menor"),
+    (r"(?i)(preliminary|qualifying) semi|first elimination final|second elimination final", "Semifinal de classificação"),
+    (r"(?i)elimination", "Eliminatória"),
+]
+
+
+def oz_jogos(tp: str) -> list[dict]:
+    """Jogos da página de resultados do ozfootball (ozfootball.py), com o nome de exibição e a fase. Em 1984 o Newcastle KB
+    United jogou as 7 primeiras rodadas e o Adamstown Rosebud assumiu o time (ozfootball, tabela de 1984; a RSSSF só tem o
+    Rosebud, com os 28 jogos): os jogos do KB United ficam com o Rosebud, com a observação (AUS1-025)."""
+    saida = []
+    for o in ozfootball.jogos(tp):
+        m, v = _c(o["mandante"], tp), _c(o["visitante"], tp)
+        obs = []
+        if tp == "1984" and "Newcastle KB United" in (m, v):
+            obs.append("o time jogou como Newcastle KB United (o Adamstown Rosebud assumiu depois da rodada 7; ozfootball)")
+            m, v = ("Newcastle Rosebud United" if c == "Newcastle KB United" else c for c in (m, v))
+        if o.get("nota_data"):   # 1994/95: a rodada de vários dias sem o dia do jogo
+            obs.append(o["nota_data"])
+        fase = "Liga" if o["secao"].startswith("Round") else next((f for rx, f in FASE_OZ if re.search(rx, o["secao"])), None)
+        saida.append(_novo(m, v, o["gm"], o["gv"], o["data"], "ozfootball", f"ozfootball:{ozfootball.pasta(tp)}", pm=o["pm"],
+                           pv=o["pv"], prorrogacao=o["prorrogacao"], publico=o["publico"], rodada=o["rodada"], fase=fase or "?",
+                           secao=o["secao"], obs=obs, obs_fonte=o["notas"], gols_m=o["gols_m"], gols_v=o["gols_v"]))
+    return saida
 
 
 def wiki_tabela(tp: str) -> list[dict]:

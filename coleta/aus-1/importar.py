@@ -5,10 +5,12 @@
   vencedor da Grand Final desde 1984 (antes, o primeiro da tabela); o vice é o perdedor da Grand Final; a melhor
   campanha da fase regular (Premier) na observação. A temporada é a escrita ("1977", "1989/90").
 - Jogos: da fase regular, do ogol (1977 a 1982 e 2005/06 em diante; a RSSSF completa os jogos que faltam e confere os
-  placares) e da RSSSF (1987 em parte, 1996/97 a 2003/04); de 1984 a 1995/96 só a fase final (a RSSSF não tem a fase
-  regular). A fase final vem da RSSSF.
-- Classificação: a tabela da fase regular (RSSSF; a Wikipédia quando a RSSSF só tem os pontos), com o campeão e o vice
-  em cima; em 1984, 1985 e 1986 as duas conferências juntas, pela posição e pelos pontos.
+  placares), do ozfootball (1984 a 1995/96, só nas temporadas em que a tabela refeita fecha com a da RSSSF; D-124, de
+  1984 a 1993/94; 1994/95 e 1995/96 estendida pelo Guilherme em 24/12/2026) e da RSSSF (1987 em parte, 1996/97 a
+  2003/04). A fase final vem da RSSSF (1986, 1989/90 e 1990/91: do ozfootball).
+- Classificação (D-02, revisão de 16/12/2026, AUS1-001): o campeão e o vice; depois a última fase de liga (2002/03: o
+  grupo dos 6, pela tabela publicada dele, D-74); depois os eliminados por fase alcançada e, na mesma fase, pelos pontos
+  da campanha toda; depois os outros pelos pontos. Os números somam a fase regular (tabela da RSSSF) e a fase final.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol
   nos placares; os placares que ficam contra a matriz de resultados da Wikipédia.
 
@@ -17,19 +19,23 @@ Uso: python coleta/aus-1/importar.py [temporada ...]   (ex.: 1977 2005/06)
 from __future__ import annotations
 
 import csv
+import datetime as dt
 import json
 import re
 import sys
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
+import ozfootball  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_aus import CLUBES, clube  # noqa: E402
-from explicacoes import AWD, JOGO_CORRIGE, TABELA_RSSSF  # noqa: E402
+from explicacoes import (AJUSTE_MOTIVO, ARTILHEIROS, AWD, AWD_FONTE, DATA_OGOL_FICA, FASE_SEM_TITULO, JOGO_CORRIGE,  # noqa: E402
+                         NOTA_DATAS, REBAIXADOS, RSSSF_CORRIGE, SAIDAS, TABELA_RSSSF)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -37,30 +43,99 @@ DADOS = RAIZ / "data" / "coleta" / "aus-1"
 PACOTE = DADOS / "pacote"
 ORDEM_FASE = {"Liga": 0, "Grupo do título": 1, "Semifinal de classificação": 2, "Eliminatória": 3, "Semifinal maior": 4,
               "Semifinal menor": 5, "Semifinais": 6, "Preliminar da Grand Final": 7, "Decisão da conferência": 8, "Final": 9}
+# fase alcançada (D-02): maior = mais longe. No sistema de Page, quem perde a semifinal maior vai à preliminar e quem perde
+# a menor sai ali; a decisão da conferência (1984, 1985, 1986) vem depois da preliminar
+ALCANCE = {"Eliminatória": 1, "Semifinal de classificação": 1, "Semifinal menor": 2, "Semifinal maior": 2, "Semifinais": 3,
+           "Preliminar da Grand Final": 3, "Decisão da conferência": 4, "Final": 5}
+NOME_FASE = {"Eliminatória": "eliminatória", "Semifinal de classificação": "semifinal de classificação",
+             "Semifinal menor": "semifinal menor", "Semifinal maior": "semifinal maior", "Semifinais": "semifinal",
+             "Preliminar da Grand Final": "preliminar da Grand Final", "Decisão da conferência": "decisão da conferência"}
 TEXTO_TEMPORADA = {
     "1977": "primeira edição da liga nacional; até 1983 o campeão é o primeiro da tabela",
     "1984": "duas conferências (norte e sul), cada uma com a sua fase final, e a final nacional em ida e volta",
     "1985": "duas conferências (norte e sul), cada uma com a sua fase final, e a final nacional em ida e volta",
-    "1986": "duas conferências (norte e sul); a RSSSF não tem a página da temporada (tabela das tabelas finais, "
-            "aushist.html) e os jogos da fase final não entram",
-    "1989/90": "a RSSSF não tem a página da temporada (tabela das tabelas finais, aushist.html); sem os jogos",
-    "1990/91": "a RSSSF não tem a página da temporada (tabela das tabelas finais, aushist.html); sem os jogos",
+    "1986": "duas conferências (norte e sul), cada uma com a sua fase final, e a final nacional em ida e volta; a RSSSF não "
+            "tem a página da temporada (tabela das tabelas finais, aushist.html)",
+    "1989/90": "a RSSSF não tem a página da temporada (tabela das tabelas finais, aushist.html)",
+    "1990/91": "a RSSSF não tem a página da temporada (tabela das tabelas finais, aushist.html)",
+    "1995/96": "fase regular em três turnos: 33 rodadas e cada par se enfrentou 3 vezes, um dos dois com 2 jogos em casa "
+               "(33 jogos por clube na tabela da RSSSF; as rodadas do ozfootball)",
     "2002/03": "depois da fase regular, os 6 primeiros jogaram um grupo em turno e returno (\"Championship Playoff\") e "
                "os 2 primeiros dele, a Grand Final",
     "2019/20": "temporada parada pela covid de março a julho de 2020 e terminada em agosto",
 }
+# pontos por vitória que a contagem não acha sozinha (AUS1-014 e AUS1-002), com a regra
+PONTOS_VITORIA = {"1979": 2, "1994/95": 4}
+REGRA_PONTOS = {
+    "1979": "2 pontos por vitória e 1 por empate, e 1 ponto de bônus por vitória por 4 gols ou mais (ozfootball e Wikipédia "
+            "en; o bônus está no ajuste de pontos)",
+    "1994/95": "4 pontos por vitória; o empate ia para os pênaltis: 2 pontos para quem vencia e 1 para quem perdia (RSSSF "
+               "aushist e aus95, Wikipédia en); os empates da tabela são os jogos decididos nos pênaltis",
+}
+# ozfootball (D-124): jogos da fase regular de 1984 a 1993/94 (e 1994/95 e 1995/96, pelas páginas de rodada: D-124
+# estendida pelo Guilherme em 24/12/2026) e a fase final que a RSSSF não tem
+OZ_JOGOS = {"1984", "1985", "1986", "1987", "1988", "1989", "1989/90", "1990/91", "1991/92", "1992/93", "1993/94", "1994/95",
+            "1995/96"}
+OZ_FINAIS = {"1986", "1989/90", "1990/91"}
+# rodadas do ozfootball (datas e mandos dos jogos da RSSSF; AUS1-004, AUS1-031, AUS1-032)
+OZ_RODADAS = {"1996/97", "1997/98", "1998/99", "1999/00", "2000/01", "2001/02"}
+MANDO_OZ = {"1998/99", "2000/01", "2001/02"}   # temporadas em turno e returno em que o par repetido é erro de mando
+AVISO_OZ = ("jogos da fase regular do ozfootball (arquivo de John Punshon e Greg Stock; D-124): a tabela refeita deles fecha "
+            "com a da RSSSF")
+# hora (AUS1-013): o ogol dá a hora de Brasília (America/Sao_Paulo, com o horário de verão de cada ano; 2.000 dos jogos de
+# 2009/10 em diante batem em UTC com o transfermarkt). Vira a hora local da cidade do mandante
+FUSO = {"Sydney": "Australia/Sydney", "Gosford": "Australia/Sydney", "Newcastle": "Australia/Sydney",
+        "Wollongong": "Australia/Sydney", "Canberra": "Australia/Sydney", "Queanbeyan": "Australia/Sydney",
+        "Melbourne": "Australia/Melbourne", "Morwell": "Australia/Melbourne", "Brisbane": "Australia/Brisbane",
+        "Gold Coast": "Australia/Brisbane", "Townsville": "Australia/Brisbane", "Adelaide": "Australia/Adelaide",
+        "Perth": "Australia/Perth", "Auckland": "Pacific/Auckland", "Wellington": "Pacific/Auckland"}
+SP = ZoneInfo("America/Sao_Paulo")
 
 
-def tabela(jogos: list[dict], pv: int) -> dict[str, dict]:
+def hora_local(j: dict, tp: str) -> str | None:
+    """A hora do ogol na hora local do mandante; None quando não dá para confiar: antes de 2009/10 (o ogol e o transfermarkt
+    não batem e o ogol de 2008/09 põe o dia seguinte), nos jogos fora de casa da covid (2020/21 e 2021/22, Wellington e
+    Perth; 2019/20 depois de julho de 2020, todos em Sydney) e quando a data local não é a do jogo."""
+    if j["fonte"] != "ogol" or not j.get("hora") or not j.get("data_ogol") or not j["data"] or int(tp[:4]) < 2009:
+        return None
+    cidade = CLUBES[j["mandante"]][0]
+    if tp in ("2020/21", "2021/22") and j["mandante"] in ("Wellington Phoenix", "Perth Glory"):
+        return None
+    zona = "Australia/Sydney" if tp == "2019/20" and j["data"] >= "2020-07-01" else FUSO.get(cidade)
+    if not zona:
+        return None
+    try:
+        hh, mm = map(int, j["hora"].split(":"))
+        u = dt.datetime.fromisoformat(j["data_ogol"]).replace(hour=hh, minute=mm, tzinfo=SP).astimezone(ZoneInfo(zona))
+    except ValueError:
+        return None
+    return u.strftime("%H:%M") if u.date().isoformat() == j["data"] else None
+
+
+def resultado(j: dict) -> tuple[int, int] | None:
+    """(gols do mandante, do visitante) para a conta; o W.O. sem gols (wo_m/wo_v, D-15) conta 0-0 com a vitória."""
+    if j.get("esp") in ("wo_m", "wo_v"):
+        return (0, 0)
+    return None if j["gm"] is None else (j["gm"], j["gv"])
+
+
+def tabela(jogos: list[dict], pv: int, fases: tuple = ("Liga",)) -> dict[str, dict]:
     t = defaultdict(lambda: {"jogos": 0, "vitorias": 0, "empates": 0, "derrotas": 0, "gols_pro": 0, "gols_contra": 0, "pontos": 0})
     for j in jogos:
-        if j["gm"] is None or j["fase"] != "Liga":
+        r = resultado(j)
+        if r is None or j["fase"] not in fases:
             continue
-        for c, gp, gc in ((j["mandante"], j["gm"], j["gv"]), (j["visitante"], j["gv"], j["gm"])):
+        esp = j.get("esp")
+        for c, gp, gc, lado in ((j["mandante"], r[0], r[1], "m"), (j["visitante"], r[1], r[0], "v")):
             x = t[c]
             x["jogos"] += 1
             x["gols_pro"] += gp
             x["gols_contra"] += gc
+            if esp in ("wo_m", "wo_v"):
+                ganhou = esp == f"wo_{lado}"
+                x["vitorias" if ganhou else "derrotas"] += 1
+                x["pontos"] += pv if ganhou else 0
+                continue
             x["vitorias" if gp > gc else "derrotas" if gp < gc else "empates"] += 1
             x["pontos"] += pv if gp > gc else 1 if gp == gc else 0
     return t
@@ -74,7 +149,17 @@ def pontos_vitoria(tab: list[dict]) -> int | None:
     return None
 
 
+def pontos_esperados(x: dict, pv: int) -> int:
+    """Os pontos da linha pela regra (1994/95: 2 e 1 nos empates decididos nos pênaltis)."""
+    if x.get("empates_pen"):
+        vp, dp = x["empates_pen"]
+        return pv * x["v"] + 2 * vp + dp
+    return pv * x["v"] + x["e"]
+
+
 def vencedor(j: dict) -> str | None:
+    if j.get("esp") in ("wo_m", "wo_v"):
+        return j["mandante"] if j["esp"] == "wo_m" else j["visitante"]
     if j["gm"] != j["gv"]:
         return j["mandante"] if j["gm"] > j["gv"] else j["visitante"]
     if j["pm"] is not None and j["pm"] != j["pv"]:
@@ -98,6 +183,34 @@ def casar(a: list[dict], b: list[dict]) -> dict[int, dict]:
     return saida
 
 
+def casar_oz(a: list[dict], b: list[dict]) -> dict[int, tuple[dict, bool]]:
+    """id(jogo de a) -> (jogo de b, invertido): o jogo do ozfootball do mesmo par (em qualquer mando) e com o mesmo placar
+    (o invertido com o placar invertido), com a data mais perto; o do mesmo mando primeiro."""
+    por_par = defaultdict(list)
+    for x in b:
+        por_par[frozenset((x["mandante"], x["visitante"]))].append(x)
+
+    def dist(j, x):
+        return abs((date.fromisoformat(j["data"]) - date.fromisoformat(x["data"])).days) if j["data"] and x["data"] else 500
+
+    pares = []
+    for k, j in enumerate(a):
+        if j["gm"] is None:
+            continue
+        for i, x in enumerate(por_par.get(frozenset((j["mandante"], j["visitante"])), [])):
+            mesmo = (x["mandante"], x["gm"], x["gv"]) == (j["mandante"], j["gm"], j["gv"])
+            inv = (x["mandante"], x["gm"], x["gv"]) == (j["visitante"], j["gv"], j["gm"])
+            if mesmo or inv:
+                pares.append((dist(j, x) + (0 if mesmo else 1000), k, i, j, x, inv and not mesmo))
+    pares.sort(key=lambda t: t[:3])
+    saida, usados = {}, set()
+    for _, _, _, j, x, inv in pares:
+        if id(j) not in saida and id(x) not in usados:
+            saida[id(j)] = (x, inv)
+            usados.add(id(x))
+    return saida
+
+
 def tabela_da_wiki(tp: str) -> list[dict]:
     """A tabela da Wikipédia no formato das linhas da RSSSF (1997, quando a RSSSF não tem a página)."""
     return [{"pos": x["pos"], "nome": x["nome"], "clube": x["clube"], "jogos": x["jogos"], "v": x["v"], "e": x["e"],
@@ -105,14 +218,140 @@ def tabela_da_wiki(tp: str) -> list[dict]:
              "secao": "tabela da Wikipédia"} for x in F.wiki_tabela(tp)]
 
 
+def gols_oz(j: dict) -> list[dict]:
+    """Os autores do jogo do ozfootball, quando a lista da página fecha com o placar."""
+    a, b = ozfootball.gols(j.get("gols_m") or ""), ozfootball.gols(j.get("gols_v") or "")
+    if a is None or b is None or j["gm"] is None or (len(a), len(b)) != (j["gm"], j["gv"]) or not (a or b):
+        return []
+    gols = []
+    for clube_, lista_ in ((j["mandante"], a), (j["visitante"], b)):
+        for nome, mi, tipo in lista_:
+            gols.append({"clube": clube_, "jogador": nome, "minuto": min(mi, 90) if mi is not None and j["fase"] == "Liga"
+                         else (mi if mi is None or mi <= 120 else 120), "acrescimo": (mi - 90) if mi and mi > 90 and j["fase"] == "Liga"
+                         else None, "tipo": tipo, "fonte": "ozfootball"})
+    return gols
+
+
+def fecha_oz(js: list[dict], tab0: dict, pv: int, r: dict) -> list[str]:
+    """Confere os jogos da fase regular do ozfootball com a tabela da RSSSF. Onde a lista de gols da própria página dá outro
+    placar e, com ele, a tabela fica mais perto da RSSSF, fica o placar da lista (várias passadas). Devolve as linhas que
+    não fecham (vazio = fecha)."""
+    def erros() -> int:
+        calc = tabela(js, pv)
+        return sum(abs(calc[c][k] - x[q]) for c, x in tab0.items()
+                   for k, q in (("jogos", "jogos"), ("vitorias", "v"), ("empates", "e"), ("derrotas", "d"), ("gols_pro", "gp"),
+                                ("gols_contra", "gc")))
+    base = erros()
+    trocou = True
+    while trocou and base:
+        trocou = False
+        for j in js:
+            if j.get("awd") or j.get("esp"):
+                continue
+            a, b = ozfootball.gols(j.get("gols_m") or ""), ozfootball.gols(j.get("gols_v") or "")
+            if a is None or b is None or (len(a), len(b)) == (j["gm"], j["gv"]):
+                continue
+            antes = (j["gm"], j["gv"])
+            j["gm"], j["gv"] = len(a), len(b)
+            novo = erros()
+            if novo < base:
+                base, trocou = novo, True
+                j["obs"].append(f"placar da lista de gols da página do ozfootball ({j['gm']}-{j['gv']}; o placar escrito é "
+                                f"{antes[0]}-{antes[1]}): com ele a tabela da RSSSF fecha")
+                r["obs_oz"].append(f"{j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} ({j['data']}): placar da lista de gols "
+                                   f"da página (o ozfootball escreve {antes[0]}-{antes[1]})")
+            else:
+                j["gm"], j["gv"] = antes
+    calc = tabela(js, pv)
+    resto = []
+    for c, x in tab0.items():
+        cc = calc.get(c, {})
+        pub = (x["jogos"], x["v"], x["e"], x["d"], x["gp"], x["gc"])
+        cal = tuple(cc.get(k, 0) for k in ("jogos", "vitorias", "empates", "derrotas", "gols_pro", "gols_contra"))
+        if pub != cal:
+            resto.append(f"{c} {pub[0]} {pub[1]}-{pub[2]}-{pub[3]} {pub[4]}-{pub[5]} na RSSSF, {cal[0]} {cal[1]}-{cal[2]}-{cal[3]} "
+                         f"{cal[4]}-{cal[5]} nos jogos")
+    # 1994/95: os empates decididos nos pênaltis (vitórias e derrotas) também têm de fechar com os da RSSSF
+    pen = defaultdict(lambda: [0, 0])
+    for j in js:
+        if j["pm"] is not None and j["pm"] != j["pv"]:
+            pen[j["mandante"] if j["pm"] > j["pv"] else j["visitante"]][0] += 1
+            pen[j["visitante"] if j["pm"] > j["pv"] else j["mandante"]][1] += 1
+    for c, x in tab0.items():
+        if x.get("empates_pen") and tuple(x["empates_pen"]) != tuple(pen[c]):
+            resto.append(f"{c} {x['empates_pen'][0]}-{x['empates_pen'][1]} nos pênaltis na RSSSF, {pen[c][0]}-{pen[c][1]} nos jogos")
+    return resto
+
+
+def rodadas_oz(tp: str, jogos: list[dict], r: dict) -> None:
+    """Datas e mandos dos jogos da RSSSF pelas rodadas do ozfootball (D-124): a data onde a RSSSF não tem (AUS1-004); o dia
+    do jogo no cabeçalho de vários dias ("[Oct 14,15]", AUS1-032); o mando invertido do par que a RSSSF dá com o mesmo
+    mandante nos dois turnos (AUS1-031)."""
+    oz = []
+    for o in ozfootball.rodadas(tp):
+        oz.append(dict(o, mandante=F._c(o["mandante"], tp), visitante=F._c(o["visitante"], tp)))
+    rs = [j for j in jogos if j["fonte"] == "RSSSF"]
+    idx = casar_oz(rs, oz)
+    datas = dias = sem_casar = 0
+    for j in rs:
+        x, inv = idx.get(id(j), (None, False))
+        if j.get("dias"):
+            d1, d2 = j["dias"][0], j["dias"][-1]
+            faixa = f"{d1[8:]}/{d1[5:7]} a {d2[8:]}/{d2[5:7]}" if len(j["dias"]) > 2 else f"{d1[8:]} e {d2[8:]}/{d2[5:7]}"
+            if x and x["data"] in j["dias"]:
+                if x["data"] != j["data"]:
+                    j["obs"].append(f"dia do ozfootball (a RSSSF dá a rodada de {faixa})")
+                    j["data"] = x["data"]
+                    dias += 1
+            else:
+                j["obs"].append(f"a RSSSF dá a rodada de {faixa}, sem o dia do jogo; fica o 1º dia"
+                                + (f" (o ozfootball dá {x['data'][8:]}/{x['data'][5:7]}/{x['data'][:4]}, fora desses dias)" if x else ""))
+                sem_casar += 1
+        elif not j["data"] and x:
+            j["data"] = x["data"]
+            j["obs"].append("data do ozfootball (a RSSSF não tem)")
+            datas += 1
+    if datas:
+        r["obs"].append(f"{datas} data(s) do ozfootball, que a RSSSF não tem (D-124)")
+    if dias:
+        r["obs"].append(f"{dias} jogo(s) com o dia do ozfootball dentro da rodada de vários dias da RSSSF")
+    if sem_casar:
+        r["obs"].append(f"{sem_casar} jogo(s) da rodada de vários dias da RSSSF ficam no 1º dia (sem o dia no ozfootball)")
+    if tp not in MANDO_OZ:
+        return
+    inv_n = 0
+    for j in rs:
+        x, inv = idx.get(id(j), (None, False))
+        if not inv or j["fase"] != "Liga" or j.get("awd"):
+            continue
+        n_ida = sum(1 for y in rs if y["fase"] == "Liga" and (y["mandante"], y["visitante"]) == (j["mandante"], j["visitante"]))
+        n_volta = sum(1 for y in rs if y["fase"] == "Liga" and (y["mandante"], y["visitante"]) == (j["visitante"], j["mandante"]))
+        if n_ida > 1 and n_volta == 0:   # o par com o mesmo mandante nos dois turnos: o ozfootball dá o outro mando
+            j["obs"].append(f"mando do ozfootball ({j['visitante']} {j['gv']}-{j['gm']} {j['mandante']}): a RSSSF dá o mesmo "
+                            "mandante nos dois jogos do par")
+            j.update(mandante=j["visitante"], visitante=j["mandante"], gm=j["gv"], gv=j["gm"], corrigido=True)
+            inv_n += 1
+        else:
+            j["obs"].append(f"divergência: o ozfootball dá o outro mando ({j['visitante']} {j['gv']}-{j['gm']} {j['mandante']})")
+    if inv_n:
+        r["obs"].append(f"{inv_n} mando(s) invertido(s) pelo ozfootball (o par tinha o mesmo mandante nos dois turnos)")
+
+
 def edicao(of: dict) -> dict:
     tp = of["temporada"]
     r = {"of": of, "tp": tp, "jogos": [], "clf": [], "pub": [], "fases": [], "difs": [], "obs": [], "conf": {},
-         "fonte_jogos": "nenhuma", "fonte_tabela": "RSSSF", "pv": None, "esperados": None, "formato": "", "n": 0}
+         "fonte_jogos": "nenhuma", "fonte_tabela": "RSSSF", "pv": None, "esperados": None, "formato": "", "n": 0,
+         "obs_oz": []}
     if tp in TEXTO_TEMPORADA:
         r["obs"].append(TEXTO_TEMPORADA[tp])
     if tp in TABELA_RSSSF:
         r["obs"].append(TABELA_RSSSF[tp])
+    if tp in REGRA_PONTOS:
+        r["obs"].append(REGRA_PONTOS[tp])
+    if tp in FASE_SEM_TITULO:
+        r["obs"].append(FASE_SEM_TITULO[tp])
+    if tp in NOTA_DATAS:
+        r["obs"].append(NOTA_DATAS[tp])
     tabs = F.rsssf_tabelas(tp)
     tab = [x for t in tabs for x in t] if tp in F.CONFERENCIAS else (tabs[0] if tabs else [])
     if not tab or all(x.get("v") is None for x in tab):
@@ -121,9 +360,14 @@ def edicao(of: dict) -> dict:
             tab, r["fonte_tabela"] = w, "Wikipédia"
             r["obs"].append("tabela da Wikipédia (a RSSSF só tem os pontos ou não tem a tabela inteira)")
     r["n"] = len(tab)
-    pv = pontos_vitoria(tab)
+    pv = PONTOS_VITORIA.get(tp) or pontos_vitoria(tab)
     r["pv"] = pv
     rj = F.rsssf_jogos(tp)
+    for j in rj:   # correções com prova nos jogos da RSSSF (explicacoes.RSSSF_CORRIGE)
+        c = RSSSF_CORRIGE.get((tp, j["data"], j["mandante"], j["visitante"]))
+        if c:
+            j.update({k: v for k, v in c.items() if k in ("mandante", "visitante", "gm", "gv", "data")}, corrigido=True)
+            j["obs"].append("corrigido: " + c["motivo"])
     pt = [j for j in rj if j["fase"] == "Grupo do título"]
     if 0 < len(pt) <= 2:   # 1984 e 1985: o "Championship Playoff" é a final nacional, em ida e volta
         for j in pt:
@@ -131,6 +375,8 @@ def edicao(of: dict) -> dict:
     extra = [j for j in rj if j["fase"] != "Liga"]
     rj = [j for j in rj if j["fase"] == "Liga"]
     og = F.ogol(tp)
+    for j in og:
+        j["data_ogol"] = j["data"]
     # correções com prova (explicacoes.py), antes de casar o ogol com a RSSSF (o mando trocado não casaria)
     for j in og:
         c = JOGO_CORRIGE.get((tp, j["data"], j["mandante"], j["visitante"]))
@@ -166,14 +412,17 @@ def edicao(of: dict) -> dict:
                                 rodada=o.get("rodada"), awd=True, campo=d.get("campo"), obs=[d["motivo"]]))
             r["obs"].append(f"{o['mandante']} {d['gm']}-{d['gv']} {o['visitante']} ({o['data']}), decidido fora de campo: "
                             + d["motivo"])
-    # jogo do ogol com o placar de campo de um jogo decidido fora de campo (explicacoes.AWD)
+    # jogo do ogol (ou da RSSSF, sem a nota) com o placar de campo de um jogo decidido fora de campo (explicacoes.AWD)
     for j in liga:
-        if j["fonte"] != "ogol":
+        if j["fonte"] not in ("ogol", "RSSSF"):
             continue
         d = AWD.get((tp, j["mandante"], j["visitante"]))
-        if d and not j["awd"]:
+        if d and not j["awd"] and not d.get("esp"):
+            if (j["gm"], j["gv"]) != (d["gm"], d["gv"]) and not d.get("campo"):
+                d = dict(d, campo=(j["gm"], j["gv"]))
             j.update(gm=d["gm"], gv=d["gv"], awd=True, campo=d.get("campo"), corrigido=True)
             j["obs"].append(d["motivo"])
+            r["obs"].append(f"{j['mandante']} {d['gm']}-{d['gv']} {j['visitante']}, decidido fora de campo: {d['motivo']}")
     # jogo decidido fora de campo na RSSSF ("awd"): vale o placar dado, também sobre o ogol
     for x in (x for x in rj if x["awd"]):
         alvo = next((j for j in liga if (j["mandante"], j["visitante"]) == (x["mandante"], x["visitante"])), None)
@@ -181,9 +430,79 @@ def edicao(of: dict) -> dict:
             if (alvo["gm"], alvo["gv"]) != (x["gm"], x["gv"]):
                 alvo["obs"].append(f"o ogol dá {alvo['gm']}-{alvo['gv']} (placar de campo)")
             alvo.update(gm=x["gm"], gv=x["gv"], awd=True, campo=x["campo"] or (alvo["gm"], alvo["gv"]), obs_fonte=x["obs_fonte"])
+    for j in liga:   # a prova de fora da RSSSF do jogo dado (AUS1-029)
+        if j.get("awd") and (tp, j["mandante"], j["visitante"]) in AWD_FONTE:
+            j["obs"].append("confirmado: " + AWD_FONTE[(tp, j["mandante"], j["visitante"])])
+    tab0 = {x["clube"]: x for x in tab if x.get("v") is not None and x.get("gp") is not None}
+    # ozfootball (D-124): a fase regular de 1984 a 1993/94 (e 1994/95 e 1995/96, estendida pelo Guilherme em 24/12/2026),
+    # só se a tabela refeita fecha com a da RSSSF
+    oz_final = []
+    if tp in OZ_JOGOS:
+        oz = F.oz_jogos(tp)
+        for j in oz:
+            d = AWD.get((tp, j["mandante"], j["visitante"]))
+            if d and j["fase"] == "Liga":
+                if d.get("esp"):
+                    j.update(esp=d["esp"], gm=None, gv=None, campo=d.get("campo"))
+                else:
+                    j.update(gm=d["gm"], gv=d["gv"], awd=True, campo=d.get("campo"))
+                j["obs"].append(d["motivo"])
+        oz_liga = [j for j in oz if j["fase"] == "Liga"]
+        oz_final = [j for j in oz if j["fase"] not in ("Liga", "?")]
+        resto = fecha_oz(oz_liga, tab0, pv, r) if tab0 and pv and len(tab0) == len(tab) else ["sem a tabela completa da RSSSF"]
+        if not resto:
+            rs = [j for j in liga if j["fonte"] == "RSSSF" and j["fase"] == "Liga"]
+            if rs:   # 1987: os 30 jogos da RSSSF conferem os do ozfootball
+                ix = casar(rs, oz_liga)
+                ok = sum(1 for j in rs if ix.get(id(j)) and resultado(ix[id(j)]) == resultado(j))
+                r["conf"]["RSSSF"] = (ok, len(rs) - ok)
+                for j in rs:
+                    x = ix.get(id(j))
+                    if x and resultado(x) != resultado(j):
+                        r["difs"].append(f"{x['data']} {x['mandante']} x {x['visitante']}: ozfootball {x['gm']}-{x['gv']}, "
+                                         f"RSSSF {j['gm']}-{j['gv']}")
+            liga, r["fonte_jogos"] = oz_liga, "ozfootball"
+            r["obs"].append(AVISO_OZ + (f"; {len(r['obs_oz'])} placar(es) pela lista de gols da página: "
+                                        + "; ".join(r["obs_oz"]) if r["obs_oz"] else ""))
+            for j in liga:
+                j["gols"] = gols_oz(j)
+            n1 = sum(1 for j in liga if any("fica o 1º dia" in o for o in j["obs"]))
+            if n1:   # 1994/95: a página da rodada só dá os dias da rodada
+                r["obs"].append(f"{n1} jogo(s) da rodada de vários dias do ozfootball ficam no 1º dia (a página não dá o dia "
+                                "do jogo)")
+            if tp in OZ_FINAIS and not extra:
+                for j in oz_final:
+                    j["gols"] = gols_oz(j)
+                extra = oz_final
+                r["obs"].append("fase final do ozfootball (a RSSSF não tem os jogos)")
+        else:
+            r["obs"].append(f"o ozfootball tem os {len(oz_liga)} jogos da fase regular, mas a tabela refeita deles não fecha com a "
+                            f"da RSSSF ({'; '.join(resto[:4])}{'...' if len(resto) > 4 else ''}): ficam de fora (D-124)")
+            r["oz_fora"] = resto
+        # datas e mandos da fase final da RSSSF pelo ozfootball (AUS1-004 e AUS1-020)
+        if extra and oz_final and extra is not oz_final:
+            ix = casar_oz(extra, oz_final)
+            for j in extra:
+                x, inv = ix.get(id(j), (None, False))
+                if not x:
+                    continue
+                if not j["data"]:
+                    j["data"] = x["data"]
+                    j["obs"].append("data do ozfootball (a RSSSF não tem)")
+                if inv:
+                    j["obs"].append(f"divergência: o ozfootball dá o outro mando ({x['mandante']} {x['gm']}-{x['gv']} "
+                                    f"{x['visitante']}, {x['data']}); fica o da RSSSF, sem 3ª fonte")
+        if r["fonte_jogos"] == "RSSSF":   # 1987, sem o ozfootball: as datas dos 30 jogos da RSSSF
+            ix = casar_oz([j for j in liga if not j["data"]], oz_liga)
+            for j in liga:
+                x, _ = ix.get(id(j), (None, False))
+                if x and not j["data"]:
+                    j["data"] = x["data"]
+                    j["obs"].append("data do ozfootball (a RSSSF não tem)")
+    if tp in OZ_RODADAS:
+        rodadas_oz(tp, liga + extra, r)
     # onde o ogol discorda da RSSSF ou da matriz de resultados da Wikipédia, fica o placar que fecha a tabela da RSSSF
     # (2011 e 2012 não têm os jogos na RSSSF: a Wikipédia é a segunda fonte)
-    tab0 = {x["clube"]: x for x in tab if x.get("v") is not None and x.get("gp") is not None}
     idx = casar(liga, rj)
     wr = F.wiki_resultados(tp)
     if r["fonte_jogos"] == "ogol" and (rj or wr) and tab0 and pv:
@@ -215,13 +534,19 @@ def edicao(of: dict) -> dict:
                         break
                     j["gm"], j["gv"] = antes
     # data da RSSSF nos jogos do ogol quando difere de 1 dia (o ogol grava o dia seguinte nos jogos da noite; revisão
-    # de 03/12/2026, IRN1-002 e UAE1-006) ou quando a do ogol cai fora da temporada
+    # de 03/12/2026, IRN1-002 e UAE1-006) ou quando a do ogol cai fora da temporada. Não troca: a data corrigida com prova,
+    # a que o transfermarkt confirma (DATA_OGOL_FICA, AUS1-011) e a da rodada de vários dias da RSSSF (AUS1-032)
     if r["fonte_jogos"] == "ogol":
         ini, fim = anos(tp)
         trocadas = 0
         for j in liga:
             x = idx.get(id(j))
-            if j["fonte"] != "ogol" or not j["data"] or not x or not x["data"]:
+            if j["fonte"] != "ogol" or not j["data"] or not x or not x["data"] or j.get("corrigido") or len(x.get("dias") or []) > 1:
+                continue
+            fica = DATA_OGOL_FICA.get((tp, j["data"], j["mandante"], j["visitante"]))
+            if fica:
+                if x["data"] != j["data"]:
+                    j["obs"].append(f"data do ogol, que o transfermarkt confirma ({fica})")
                 continue
             fora = not (f"{ini}-01-01" <= j["data"] <= f"{fim + (1 if ini == fim else 0)}-08-31")
             dias = abs((date.fromisoformat(x["data"]) - date.fromisoformat(j["data"])).days)
@@ -237,7 +562,7 @@ def edicao(of: dict) -> dict:
         trocadas = 0
         for j in liga:
             x = idx.get(id(j))
-            if j["fonte"] != "ogol" or not x or not x["data"] or x["data"] == j["data"]:
+            if j["fonte"] != "ogol" or not x or not x["data"] or x["data"] == j["data"] or j.get("corrigido"):
                 continue
             dobra = any(dias_do_clube[(c, j["data"])] > 1 for c in (j["mandante"], j["visitante"]))
             livre = all(dias_do_clube[(c, x["data"])] == 0 for c in (j["mandante"], j["visitante"]))
@@ -265,12 +590,11 @@ def edicao(of: dict) -> dict:
                     r["difs"].append(f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} (RSSSF {x['gm']}-{x['gv']})")
         r["conf"]["RSSSF"] = (ok, dif)
     # placares que ficam x a matriz de resultados da Wikipédia
-    wr = F.wiki_resultados(tp)
     if wr and liga:
         ok = dif = 0
         for j in liga:
             w = wr.get((j["mandante"], j["visitante"]))
-            if w is None or j.get("awd"):
+            if w is None or j.get("awd") or j.get("esp"):
                 continue
             if w == (j["gm"], j["gv"]):
                 ok += 1
@@ -278,6 +602,16 @@ def edicao(of: dict) -> dict:
                 dif += 1
                 r["difs"].append(f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} (Wikipédia {w[0]}-{w[1]})")
         r["conf"]["Wikipédia"] = (ok, dif)
+    # hora local (AUS1-013)
+    n_hora = 0
+    for j in liga:
+        if j["fonte"] == "ogol" and j.get("hora"):
+            h = hora_local(j, tp)
+            j["hora"] = h
+            n_hora += 1 if h else 0
+    if any(j["fonte"] == "ogol" for j in liga) and int(tp[:4]) >= 2005:
+        r["obs"].append("hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora "
+                        "de casa da covid e quando a data local não é a do jogo" + (f" ({n_hora} jogos com hora)" if n_hora else ""))
     liga += extra
     # autores (RSSSF)
     for j in liga:
@@ -303,7 +637,10 @@ def edicao(of: dict) -> dict:
             if w and w["jogos"] == x["jogos"] and (w["v"], w["e"], w["d"], w["gp"], w["gc"]) != (x["v"], x["e"], x["d"], x["gp"], x["gc"]):
                 r["difs"].append(f"tabela RSSSF x Wikipédia, {c}: {x['jogos']} {x['v']}-{x['e']}-{x['d']} {x['gp']}-{x['gc']} x "
                                  f"{w['jogos']} {w['v']}-{w['e']}-{w['d']} {w['gp']}-{w['gc']}")
+    if tp in SAIDAS:
+        r["obs"].append(SAIDAS[tp])
     r["clf"], r["pub"] = classificacao(tp, of, tab, liga, pv, r)
+    r["n"] = max(r["n"], len(r["clf"]))   # 2000/01: o Carlton, fora da tabela publicada, também jogou (AUS1-009)
     r["jogos"] = liga
     r["fases"] = fases(liga, bool(tab or liga), tp)
     r["formato"] = formato(tp, r)
@@ -325,6 +662,16 @@ def autores(j: dict) -> tuple[list[dict], str]:
     return gols, ""
 
 
+def grupo_titulo(tp: str) -> list[dict]:
+    """2002/03: a tabela publicada do "Championship Playoff" (RSSSF aus03, com o bônus da fase regular entre colchetes)."""
+    vistos, saida = set(), []
+    for x in F.ler_rsssf.pagina(tp)["tabelas"]:
+        if not x["fora"] and re.match(r"(?i)^championship playoff", x["bloco"]) and x["pos"] not in vistos:
+            vistos.add(x["pos"])
+            saida.append(dict(x, clube=F._c(x["nome"], tp)))
+    return saida
+
+
 def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: dict) -> tuple[list, list]:
     camp, vice = of["campeao"], of["vice"]
     fonte_pub = (lambda x: f"RSSSF ({F.ler_rsssf.ARQUIVO.get(tp, 'aushist.html')[:-5]}: {x['secao'][:40]})") if r["fonte_tabela"] == "RSSSF" \
@@ -332,41 +679,106 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
     pub = [{"fase": "Liga", "grupo": x.get("conferencia", ""), "posicao": x["pos"], "nome_fonte": x["nome"], "clube": x["clube"],
             "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"], "gols_pro": x["gp"],
             "gols_contra": x["gc"], "pontos": x["pontos"], "fonte": fonte_pub(x)} for x in tab]
-    obs_linha = {}
-    # duas conferências (1984 a 1986): os de mesma posição juntos, pelos pontos
-    ordem = sorted(tab, key=lambda x: (x["pos"], -(x["pontos"] or 0))) if len({x["secao"] + x.get("bloco", "") for x in tab}) > 1 \
-        and len({x["pos"] for x in tab}) < len(tab) else list(tab)
+    gt = grupo_titulo(tp) if tp == "2002/03" else []
+    pub += [{"fase": "Grupo do título", "grupo": "", "posicao": x["pos"], "nome_fonte": x["nome"], "clube": x["clube"],
+             "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"], "gols_pro": x["gp"],
+             "gols_contra": x["gc"], "pontos": x["pontos"], "fonte": "RSSSF (aus03: Championship Playoff, com o bônus da fase "
+                                                                      "regular)"} for x in gt]
+    obs_linha = defaultdict(list)
+    finais = [j for j in liga if j["fase"] not in ("Liga", "Grupo do título")]
     final = next((j for j in liga if j["fase"] == "Final"), None)
     if not vice and final:   # a NSL não tem o vice na lista: o perdedor da Grand Final (a ida e a volta em 1984 e 1985)
-        js = [j for j in liga if j["fase"] == "Final"]
-        cl = {c for j in js for c in (j["mandante"], j["visitante"])}
+        cl = {c for j in liga if j["fase"] == "Final" for c in (j["mandante"], j["visitante"])}
         vice = next((c for c in cl if c != camp), None)
-    if final:
-        premier = (tab[0]["clube"] if tab else None)
-        if premier and premier != camp:
-            r["obs"].append(f"melhor campanha da fase regular (Premier): {premier}; o campeão é o vencedor da Grand Final")
-    if not vice and not final and int(tp[:4]) <= 1983 and len(ordem) > 1:   # até 1983, sem fase final: o 2º da tabela
-        vice = next((x["clube"] for x in ordem if x["clube"] != camp), None)
+    # a melhor campanha da fase regular (Premier): o 1º da tabela (de cada conferência), também sem os jogos da final
+    # (AUS1-015)
+    if int(tp[:4]) >= 1984 and tp != "1987" and tab:
+        if tp in F.CONFERENCIAS:
+            prem = [(x.get("conferencia", ""), x["clube"]) for x in tab if x["pos"] == 1]
+            if any(c != camp for _, c in prem):
+                r["obs"].append("melhor campanha da fase regular (Premier): " + " e ".join(
+                    f"{c} ({g.replace('Conferência ', 'conferência ').lower()})" for g, c in prem) + "; o campeão é o vencedor da "
+                    "Grand Final")
+        else:
+            premier = min(tab, key=lambda x: x["pos"])["clube"]
+            if premier != camp:
+                r["obs"].append(f"melhor campanha da fase regular (Premier): {premier}; o campeão é o vencedor da Grand Final")
+    if not vice and not final and int(tp[:4]) <= 1983 and len(tab) > 1:   # até 1983, sem fase final: o 2º da tabela
+        vice = next((x["clube"] for x in sorted(tab, key=lambda x: x["pos"]) if x["clube"] != camp), None)
     r["vice"] = vice
-    topo = [c for c in (camp, vice) if c]
-    if topo:
-        ordem = sorted(ordem, key=lambda x: topo.index(x["clube"]) if x["clube"] in topo else len(topo))
-        if final:
-            obs_linha[camp] = "campeão (venceu a Grand Final)"
-            if vice:
-                obs_linha[vice] = "vice (perdeu a Grand Final)"
+    # números (D-02): a linha da tabela da fase regular + os jogos da fase final (e do grupo do título)
+    extra = tabela(liga, pv or 3, fases=tuple(f for f in ORDEM_FASE if f != "Liga"))
+    alc = defaultdict(int)
+    elim = {}
+    for j in finais:
+        for c in (j["mandante"], j["visitante"]):
+            a = ALCANCE.get(j["fase"], 1)
+            if a >= alc[c]:
+                alc[c], elim[c] = a, j["fase"]
+    linhas = []
+    for x in tab:
+        e = extra.get(x["clube"], {})
+        n = {"jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"], "gols_pro": x["gp"],
+             "gols_contra": x["gc"], "pontos": x["pontos"]}
+        if e:
+            for k in n:
+                if n[k] is not None:
+                    n[k] += e[k]
+            if n["pontos"] is not None and x["pontos"] is not None:
+                n["pontos"] = x["pontos"] + e["pontos"]
+        linhas.append((x, n))
+    # quem jogou e não está na tabela publicada (2000/01: o Carlton): no fim, pelos jogos (regra comum do RSA1-006; AUS1-009)
+    na_tab = {x["clube"] for x in tab}
+    fora_tab = sorted({c for j in liga if j["fase"] == "Liga" for c in (j["mandante"], j["visitante"])} - na_tab)
+    calc = tabela(liga, pv or 3)
+    ordem_gt = {x["clube"]: x["pos"] for x in gt}
+    if camp or vice or finais or gt:
+        def chave(t):
+            x, n = t
+            c = x["clube"]
+            if not alc.get(c) and tp not in F.CONFERENCIAS:   # fora da fase final: a ordem da tabela publicada
+                return (c != camp, c != vice, ordem_gt.get(c, 99), 0, 0, 0, 0, x["pos"])
+            return (c != camp, c != vice, ordem_gt.get(c, 99), -alc.get(c, 0),
+                    -(n["pontos"] or 0), -((n["gols_pro"] or 0) - (n["gols_contra"] or 0)), -(n["gols_pro"] or 0), x["pos"])
+        linhas.sort(key=chave)
     clf = []
-    for i, x in enumerate(ordem, 1):
+    for x, n in linhas:
+        c = x["clube"]
         ajuste = ""
         if pv and x.get("v") is not None and x["pontos"] is not None and x["pontos"] != pv * x["v"] + x["e"]:
             ajuste = x["pontos"] - (pv * x["v"] + x["e"])
-            r["obs"].append(f"{x['clube']}: {ajuste:+d} ponto(s) na tabela ({r['fonte_tabela']}; punição ou bônus)")
-        caiu = re.search(r"(?i)relegat", x.get("obs") or "") and not re.search(r"(?i)playoff", x.get("obs") or "")
-        sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else ""
-        clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
-                    "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "ajuste_pontos": ajuste,
-                    "situacao": sit, "fonte": r["fonte_tabela"] + (" (com o campeão e o vice da lista em cima)" if camp else ""),
-                    "observacao": obs_linha.get(x["clube"], "")})
+            if x.get("empates_pen") and x["pontos"] == pontos_esperados(x, pv):   # 1994/95: o ponto a mais da vitória nos pênaltis
+                obs_linha[c].append(f"{ajuste:+d} ponto(s): {x['empates_pen'][0]} vitória(s) nos pênaltis (2 pontos; o empate "
+                                    f"perdido nos pênaltis vale 1)")
+            else:
+                motivo = AJUSTE_MOTIVO.get((tp, c))
+                r["obs"].append(f"{c}: {ajuste:+d} ponto(s) na tabela ({r['fonte_tabela']}; " + (motivo or "punição ou bônus") + ")")
+                if motivo:
+                    obs_linha[c].append(f"{ajuste:+d} ponto(s): {motivo}")
+        caiu = (re.search(r"(?i)relegat", x.get("obs") or "") and not re.search(r"(?i)playoff", x.get("obs") or "")) \
+            or c in REBAIXADOS.get(tp, [])
+        if c in REBAIXADOS.get(tp, []) and not re.search(r"(?i)relegat", x.get("obs") or ""):
+            obs_linha[c].append("rebaixado (RSSSF aushist e ozfootball)")
+        if final and c == camp:
+            obs_linha[c].insert(0, "campeão (venceu a Grand Final)")
+        elif final and c == vice:
+            obs_linha[c].insert(0, "vice (perdeu a Grand Final)")
+        elif c in ordem_gt:
+            obs_linha[c].insert(0, f"{ordem_gt[c]}º do grupo do título (tabela publicada, D-74)")
+        elif c in elim and finais:
+            obs_linha[c].insert(0, f"eliminado na {NOME_FASE.get(elim[c], elim[c].lower())}")
+        sit = "campeao" if camp and c == camp else "rebaixado" if caiu else ""
+        fonte = r["fonte_tabela"] + (" (fase regular) + jogos da fase final (D-02)" if c in extra else "")
+        clf.append({"posicao": len(clf) + 1, "clube": c, "ajuste_pontos": ajuste, "situacao": sit, "fonte": fonte,
+                    "observacao": "; ".join(obs_linha[c]), **n})
+    for c in fora_tab:
+        n = calc[c]
+        clf.append({"posicao": len(clf) + 1, "clube": c, "ajuste_pontos": "", "situacao": "", **n,
+                    "fonte": "jogos (fora da tabela publicada)",
+                    "observacao": "fora da tabela publicada: " + ("desistiu depois da rodada 8 e todos os jogos foram dados 3-0 aos "
+                                                                   "adversários, também os 8 jogados (RSSSF aus01: 8 jogos, "
+                                                                   "3-4-1, 13-9)" if tp == "2000/01" else "jogou e não está na "
+                                                                   "tabela da RSSSF")})
     return clf, pub
 
 
@@ -387,7 +799,7 @@ def fases(jogos: list, tem: bool, tp: str = "") -> list[tuple]:
 
 def formato(tp: str, r: dict) -> str:
     s = f"pontos corridos, {r['n']} clubes"
-    if int(tp[:4]) >= 1984:
+    if int(tp[:4]) >= 1984 and tp != "1987":   # 1987 sem fase final pelo título (AUS1-016)
         s += ", e fase final (Grand Final)" if tp != "2002/03" else ", grupo dos 6 primeiros e Grand Final"
     if int(tp[:4]) in (1984, 1985, 1986):
         s = s.replace("pontos corridos,", "duas conferências (norte e sul),")
@@ -396,6 +808,8 @@ def formato(tp: str, r: dict) -> str:
         s += " (sem os jogos da fase regular)"
     elif r["esperados"] and n_liga < r["esperados"]:
         s += " (jogos incompletos)"
+    if r["fonte_jogos"] == "ozfootball":
+        s += " (jogos do ozfootball, conferidos com a tabela da RSSSF)"
     return s
 
 
@@ -422,12 +836,14 @@ def main() -> None:
     for r in res:
         of, tp = r["of"], r["tp"]
         ini, fim = anos(tp)
+        fontes_txt = "lista de campeões (RSSSF)" + (f"; jogos: {r['fonte_jogos']}" if r["jogos"] else "") + \
+            (f"; tabela: {r['fonte_tabela']}" if r["pub"] else "")
+        if r["fonte_jogos"] != "ozfootball" and any(j["fonte"] == "ozfootball" for j in r["jogos"]):
+            fontes_txt += "; fase final: ozfootball"
         ed_l.append({"temporada": tp, "ano_inicio": ini, "ano_fim": fim, "nome_oficial": nome_oficial(tp, titulos),
                      "num_clubes": r["n"] or "", "pontos_vitoria": r["pv"] or "", "formato": r["formato"],
                      "campeao": of["campeao"] or "", "vice": r.get("vice") or of["vice"] or "",
-                     "fontes": "lista de campeões (RSSSF)" + (f"; jogos: {r['fonte_jogos']}" if r["jogos"] else "") +
-                               (f"; tabela: {r['fonte_tabela']}" if r["pub"] else ""),
-                     "observacao": "; ".join(r["obs"])})
+                     "fontes": fontes_txt, "observacao": "; ".join(r["obs"])})
         for o, (f, tipo, serie, ng) in enumerate(r["fases"], 1):
             fa_l.append({"temporada": tp, "ordem": o, "fase": f, "tipo": tipo, "num_grupos": ng, "formato_serie": serie,
                          "criterio": "pontos, saldo de gols, gols pró" if tipo != "mata_mata" else "prorrogação e pênaltis"})
@@ -441,11 +857,14 @@ def main() -> None:
             if j["pm"] is not None:
                 obs.append(f"{j['mandante'] if j['pm'] > j['pv'] else j['visitante']} venceu nos pênaltis por "
                            f"{max(j['pm'], j['pv'])}-{min(j['pm'], j['pv'])}")
-            esp = ""
+            esp = j.get("esp") or ""
             if j.get("awd"):
                 esp = "awd"
                 obs.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo" if j.get("campo") else "")
-                           + (f" (RSSSF: {j['obs_fonte']})" if j.get("obs_fonte") else ""))
+                           + (f" (RSSSF: {j['obs_fonte']})" if j.get("obs_fonte") and j["fonte"] == "RSSSF" else ""))
+            elif esp:
+                obs.append("decidido fora de campo, sem gols (D-15)" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo"
+                                                                        if j.get("campo") else ""))
             pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": j["data"],
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
@@ -464,24 +883,18 @@ def main() -> None:
             pu_l.append(dict(p, temporada=tp))
             usados.add(p["clube"])
             nomes_fonte[p["clube"]]["rsssf" if r["fonte_tabela"] == "RSSSF" else "wikipedia"].add((p["nome_fonte"], ini))
-        if gols_ed and autores_ed >= 0.95 * gols_ed:
-            por = defaultdict(Counter)
-            for j in jogos:
-                for g in j["gols"]:
-                    if g["tipo"] != "contra":
-                        por[g["jogador"]][g["clube"]] += 1
-            if por:
-                topo = max(sum(c.values()) for c in por.values())
-                for p_, c in por.items():
-                    if sum(c.values()) == topo:
-                        ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
         n_liga = sum(1 for j in jogos if j["fase"] == "Liga")
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados"] or "") if n_liga else "",
                      "tabelas_conferidas": 1 if conferida else 0,
                      "tabelas_divergentes": 1 if any(d.startswith("tabela,") for d in r["difs"]) else 0, "gols": gols_ed,
                      "gols_com_autor": autores_ed, "observacao": "; ".join(r["difs"][:3])})
+    # artilheiros (AUS1-005): só os da lista com duas fontes que conferem (D-75); a soma dos gols com autor não entra
+    # (as 6 linhas de antes eram só da fase final)
+    for tp, jogador, cl, n, fonte in ARTILHEIROS:
+        if not so or tp in so:
+            ar_l.append({"temporada": tp, "jogador": jogador, "clube": cl, "gols": n, "fonte": f"{fonte} (fase regular; D-75)"})
+            usados.add(cl)
     for e in json.loads((DADOS / "ogol" / "edicoes.json").read_text(encoding="utf-8")):
         if not e["primeira"]:
             continue

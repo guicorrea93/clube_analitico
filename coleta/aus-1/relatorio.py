@@ -30,8 +30,12 @@ W-League / A-League Women e os campeonatos de antes de 1977.
 **Fontes:** RSSSF (`data/coleta/aus-1/rsssf/`, pasta `tablesa/`: uma página por temporada, menos 1986, 1989/90 e
 1990/91, que vêm das tabelas finais `aushist.html`; jogos da fase regular de 1987 em parte e de 1996/97 a 2003/04, e da
 fase final de todas); ogol (competição "liga-australiana", jogos da fase regular de 1977 a 1983 e de 2005/06 em diante:
-`data/coleta/aus-1/ogol/` e `data/cache/ogol-aus-1/`); Wikipédia em inglês (lista de campeões com o vice, artigos das
-temporadas e dos clubes, em `data/coleta/aus-1/wikipedia/`). A ESPN e o transfermarkt não foram usados.
+`data/coleta/aus-1/ogol/` e `data/cache/ogol-aus-1/`); ozfootball.net (arquivo de John Punshon e Greg Stock, aceito na
+D-124: os jogos da fase regular de 1984 a 1993/94, e de 1994/95 e 1995/96 (estendida pelo Guilherme em 24/12/2026),
+nas temporadas em que a tabela refeita fecha com a da RSSSF, a fase final de 1989/90 e 1990/91, as datas e os mandos que
+faltam na RSSSF e os artilheiros; `data/coleta/aus-1/ozfootball/`);
+Wikipédia em inglês (lista de campeões com o vice, artigos das temporadas e dos clubes, em `data/coleta/aus-1/wikipedia/`).
+A ESPN não foi usada; o transfermarkt só confirma datas (revisão AUS1).
 
 **Clubes:** {n_cl}, com o país (os da Nova Zelândia: Football Kingz, New Zealand Knights, Wellington Phoenix e Auckland
 FC). Nome atual (ou o último); homônimos de outro país com a cidade (Western United de Melbourne, Carlton de Melbourne,
@@ -39,7 +43,8 @@ Western Suburbs de Sydney). Identidade pela regra D-29 a, pelos artigos dos club
 `coleta/aus-1/clubes_aus.py`): trocas de nome (Hakoah Sydney City East = Eastern Suburbs = Sydney City; South Melbourne;
 Melbourne Knights = Melbourne Croatia; Sydney United = Sydney Croatia; Brisbane Roar = Queensland Roar; Melbourne City =
 Melbourne Heart; Newcastle Jets = o Newcastle United da NSL...); separados: Newcastle KB United, Rosebud United,
-Breakers e Jets; Football Kingz e New Zealand Knights; Brisbane Lions e Brisbane Roar.
+Breakers e Jets; Football Kingz e New Zealand Knights; Brisbane Lions e Brisbane Roar (D-125 e D-126). O clube de
+Morwell da NSL tem o nome de exibição "Eastern Pride", o último dele (D-126 c; antes, "Falcons 2000").
 
 **Regras:** placar oficial; jogo decidido fora de campo (`awd`) com o placar dado e o de campo na observação (2000/01:
 todos os jogos do Carlton, que desistiu). A fase final em fases próprias ("Eliminatória", "Semifinal maior", "Semifinal
@@ -47,8 +52,11 @@ menor", "Preliminar da Grand Final", "Final"...), na ordem das datas; 2002/03 co
 1984 e 1985 com a "Decisão da conferência" e a final nacional em ida e volta. Jogos: do ogol onde ele tem, da RSSSF nos
 outros anos; o ogol e a RSSSF são casados pelo par e pela data mais perto; onde o ogol discorda da RSSSF ou da matriz da
 Wikipédia, fica o placar que fecha a tabela da RSSSF; a data da RSSSF entra quando a do ogol é a do dia seguinte ou põe
-um clube em dois jogos no dia. Correções com prova em `coleta/aus-1/explicacoes.py`. Classificação: o campeão e o vice
-em cima, os demais pela tabela da fase regular (1984 a 1986: as duas conferências, pela posição e pelos pontos).
+um clube em dois jogos no dia (menos onde o transfermarkt confirma a do ogol). Correções com prova em
+`coleta/aus-1/explicacoes.py`. Classificação (D-02): o campeão e o vice; em 2002/03 o grupo dos 6 pela tabela publicada
+(D-74); depois os eliminados por fase alcançada e, na mesma fase, pelos pontos da campanha toda; os outros pela tabela.
+Os números somam a fase regular (tabela da RSSSF) e a fase final. Artilheiros só onde duas fontes conferem (D-75). Hora:
+a local da cidade do mandante, de 2009/10 em diante (o ogol dá a de Brasília).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.

@@ -1,0 +1,230 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<BASE HREF="https://www.ozfootball.net/">
+<meta name="generator" content="BBEdit 8.2">
+<meta NAME="description" CONTENT="Full results and lineups of the National Soccer League 1977-2004">
+<meta NAME="keywords" CONTENT="Football, Soccer, Australia, A-League, NSL">
+<link rel="apple-touch-icon" sizes="57x57" href="https://www.ozfootball.net/ark/vicfootball/Icons/apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="https://www.ozfootball.net/ark/vicfootball/Icons/apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="https://www.ozfootball.net/ark/vicfootball/Icons/apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="https://www.ozfootball.net/ark/vicfootball/Icons/apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="https://www.ozfootball.net/ark/vicfootball/Icons/apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="https://www.ozfootball.net/ark/vicfootball/Icons/apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="https://www.ozfootball.net/ark/vicfootball/Icons/apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="https://www.ozfootball.net/ark/vicfootball/Icons/apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://www.ozfootball.net/ark/vicfootball/Icons/apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192"  href="https://www.ozfootball.net/ark/vicfootball/Icons/android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://www.ozfootball.net/ark/vicfootball/Icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="https://www.ozfootball.net/ark/vicfootball/Icons/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://www.ozfootball.net/ark/vicfootball/Icons/favicon-16x16.png">
+<link rel="manifest" href="https://www.ozfootball.net/ark/vicfootball/Icons/manifest.json">
+<title>National Soccer League Men's Archive</title>
+<script type="text/javascript" src="interface/js/jquery-1.2.1.js"></script>
+<script type="text/javascript" src="interface/js/superfish.js"></script>
+<script type="text/javascript">
+	$(document).ready(function(){
+		$(".nav")
+		.superfish({
+			animation : { opacity:"show",height:"show"}
+		})
+		.find(">li:has(ul)") /* .find(">li[ul]") in jQuery less than v1.2 */
+			.mouseover(function(){
+				$("ul", this).bgIframe({opacity:false});
+			})
+			.find("a")
+				.focus(function(){
+					$("ul", $(".nav>li:has(ul)")).bgIframe({opacity:false});
+					/* $("ul", $(".nav>li[ul]")).bgIframe({opacity:false});
+					   in jQuery less than v1.2*/
+				});
+	});
+</script>
+
+<link rel="stylesheet" type="text/css" href="interface/css/NSLPage.css" media="screen,print">
+<link rel="stylesheet" type="text/css" href="interface/css/NSLsuperfish_horizontal.css" media="screen,print">
+</head>
+<body id="MainPageContainer">
+<div id="Banner">
+	<div id="upperBanner">
+		<TABLE border="0" cellpadding="5" cellspacing="0" width="100%">
+			<td valign="top" align="right">
+			<font color="#FFFFFF" size="6" face="Arial">
+			National Soccer League Men&nbsp;
+			</font></TD>
+		</TABLE>
+	</div>
+	<div id="menuBanner">
+		<ul class="nav">
+		<li><a href="/index.shtml">International</a>
+			<ul>
+				<li><a href="/ark/Socceroo/Socceroo.shtml">Socceroos (Mens)</a></li>
+				<li><a href="/ark/Matildas/Matildas.shtml">Matildas (Womens)</a></li>
+				<li><a href="/ark/Olympics/Olympics.shtml">Olyroos (Mens Olympic U23)</a></li>
+				<li><a href="/ark/U20/U20Games.shtml">Young Socceroos (Mens U20)</a></li>
+				<li><a href="/ark/YoungMatildas/YoungMatildas.shtml">Young Matildas (Womens U20)</a></li>
+				<li><a href="/ark/Joeys/U17Games.shtml">Joeys (Mens U17)</a></li>
+				<li><a href="/ark/WomensU17/U17.shtml">Womens Junior (U17)</a></li>
+				<li><a href="/ark/Futsalroos/Futsalroos.shtml">Futsalroos</a></li>
+			</ul>
+		</li>
+		<li><a href="/index.shtml">Domestic</a>
+			<ul>
+			<li><a href="/ark/NSL2/AL.shtml">A-League Men</a></li>
+			<li><a href="/ark/NSL/NSL.shtml">National Soccer League Men</a></li>
+			<li><a href="/ark/WNSL/ALW.shtml">A-League Women</a></li>
+			<li><a href="/ark/WNSL/NSLW.shtml">National Soccer League Women</a></li>
+			<li><a href="/ark/FFACUP/NCup.shtml">National Cups</a></li>
+			<li><a href="/ark/NYL/NYL.shtml">National Youth Leagues</a></li>
+			<li><a href="/ark/NPLFinals/NPLFinals.shtml">NPL Finals</a></li>
+			<li class="subMenu"><a href="/ark/States/States.shtml">State Leagues</a>
+			<ul>
+				<li class="subMenuAnchor"><a href="/ark/States/ACT.html">Australian Capital Territory</a></li>
+				<li class="subMenuAnchor"><a href="/ark/States/CWN.html">Central West (NSW)</a></li>
+				<li class="subMenuAnchor"><a href="/ark/States/Illawarra.html">Illawarra (NSW)</a></li>
+				<li class="subMenuAnchor"><a href="/ark/States/NSW.html">New South Wales</a></li>
+				<li class="subMenuAnchor"><a href="/ark/States/NNSW.html">Northern New South Wales</a></li>
+				<li class="subMenuAnchor"><a href="/ark/States/QLD.html">Queensland</a></li>
+				<li class="subMenuAnchor"><a href="/ark/States/SA.html">South Australia</a></li>
+				<li class="subMenuAnchor"><a href="/ark/States/TAS.html">Tasmania</a></li>
+				<li class="subMenuAnchor"><a href="/ark/States/VIC.html">Victoria</a></li>
+				<li class="subMenuAnchor"><a href="/ark/States/WA.html">Western Australia</a></li>
+			</ul>
+			</li>
+			</ul>
+	</li>
+		<li><a href="/index.shtml">Clubs & Players</a>
+			<ul>
+				<li><a href="/ark/Players/home.html">Aussie Footballers *NEW*</a></li>
+				<li><a href="/ark/Players/PIndex.html">Australian Player Database</a></li>
+				<li><a href="/ark/Abroad/index.shtml">Australians Currently Abroad</a></li>
+				<li><a href="/ark/Clubs/ClubIndex.html">Australian Club Database</a></li>
+				<li><a href="/ark/NSLclubs/Clubs.shtml">NSL CLubs</a></li>
+				<li><a href="/ark/vicfootball/index.html">vicfootball</a></li>
+				<li><a href="/ark/Clubs/VIC/Vic_Home.html">Victorian Club Archive</a></li>
+			</ul>
+		</li>
+		<li><a href="/index.shtml">Miscellaneous</a>
+			<ul>
+				<li><a href="/ark/MiscGames/Index.shtml">Tours/Representative Games</a></li>
+			</ul>
+		</li>
+		<li><a href="/index.shtml">Library</a>
+			<ul>
+				<li class="subMenu"><a href="/index.shtml">Archived Sites</a>
+					<ul>
+						<li class="subMenuAnchor"><a href="/studsup">Studs-Up</a></li>
+						<li class="subMenuAnchor"><a href="/matildas/matildas.htm">AWSA Matildas site</a></li>
+					</ul>
+				</li>
+				<li><a href="/ark/Bookshelf/index.shtml">Bookshelf</a></li>
+				<li><a href="/museum">OzFootball Museum</a></li>
+				<li class="subMenu"><a href="/index.shtml">Horrible old links</a>
+					<ul>
+						<li class="subMenuAnchor"><a href="http://www.zeta.org.au/~algor/VRML/stadium.wrl">VRML Stadium</a></li>
+						<li class="subMenuAnchor"><a href="/ark/Gallery/GaIndex.shtml">Picture Gallery</a></li>
+					</ul>
+				</li>
+				<li><a href="/ark/articles/articles.shtml">OzFootball Articles</a>
+				<li class="subMenu"><a href="/index.shtml">Multimedia</a>
+					<ul>
+						<li class="subMenuAnchor"><a href="/ark/movies/index.shtml">Videos</a></li>
+						<li class="subMenuAnchor"><a href="/ark/Studio/index.html">Photos</a></li>
+						<li class="subMenuAnchor"><a href="/ark/sounds/index.shtml">Audio</a></li>
+					</ul>
+				</li>
+			</ul>
+		</li>
+		<li><a href="/index.shtml">Home</a>
+			<ul>
+				<li><a href="/mentions/index.shtml">Mentions</a></li>
+				<li><a href="/interface/contact.shtml">Submit something</a></li>
+				<li><a href="/links/index.shtml">Links</a></li>
+				<li><a href="http://orcid.org/0000-0002-3476-7969"><img alt="ORCID logo" src="/interface/images/orcid_16x16.png" style="width: 16px; height: 16px;">0000-0002-3476-7969</a></li>
+			</ul>
+		</li>
+		</ul>
+			<br clear="both">
+		<div id="menuStripe" class="Gradient">
+		</div>
+	</div>
+</div>
+
+<!-- The Above bit is taking care of the headery bits -->
+<div id="middleBanner">
+<P>&nbsp;<P>
+<P>&nbsp;<P>
+<P>&nbsp;<P>
+<P>&nbsp;<P>
+
+<table border="0" cellpadding="5" cellspacing="0" width="100%">
+	<tr>
+		<TD colspan="2">
+		<BR>
+		<FONT COLOR=#0000FF SIZE=3><B>A brief history</B></FONT><BR><BR>
+The National Soccer League was Australia's first domestic national league competition, introduced in 1977 as the Phillips Soccer League with fourteen clubs from New South Wales, Queensland, Victoria, South Australia and the nation's capital. The competition expanded to sixteen teams over the next few seasons, but remained the same for the most part, with a traditional first-past-the-post system earning the club that finished at the top of the table the coveted prize of National Soccer League champion. Waning attendances and the escalating costs associated with travelling interstate witnessed a significant change in 1984, with the league expanding to 24 teams and two conferences, with finals series in each conference and a two-legged Grand Final used to determine the NSL champion. <BR><BR>
+
+It proved to be a short-lived experiment as the conference model was binned in 1987, but the league took on a familiar look, with teams from New South Wales and Victoria dominating the makeup of the competition. The biggest change in Australian football since the NSL's inception would follow in 1989, with a move to a summer season, avoiding the inevitable clash with Australian Rules football in the southern states and the rugby codes north of the Murray. The injection of new clubs from across the country breathed new life into the competition at times, but while some experienced success, others fell by the wayside in an all too familiar tale.<BR><BR>
+
+Flagging attendances, crippling finances and the absence of a supportive commercial broadcast partner ultimately witnessed the league's demise in 2004, with the National Soccer League wound-up amid a host of changes emanating from the Crawford report. The demise of the NSL witnessed the birth of the A-League, albeit with a host of new clubs aimed at cornering a broader market. More on that competition can be found in the equivalent A-League archive.<BR><BR>
+
+	</TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#0000FF SIZE=3><B>Summer Seasons</B></FONT></TD></TR>
+		<TR><TD WIDTH=100%><FONT COLOR=#006400 SIZE=3>&nbsp</td></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#0000FF SIZE=3>2003-2004</FONT> | <a href="ark/NSL/20032004/NSL.html">Results</A> | <a href="ark/NSL/20032004/ALTable.html">Table</a> | <a href="ark/NSL/20032004/TopScore.html">Top Scorers</a> | Squads</TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#0000FF SIZE=3>2002-2003</FONT> | <a href="ark/NSL/20022003/NSL.html">Results</A> | <a href="ark/NSL/20022003/ALTable.html">Table</a> | <a href="ark/NSL/20022003/TopScore.html">Top Scorers</a> | Squads</TD></TR>	
+	<TR><TD WIDTH=100%><FONT COLOR=#0000FF SIZE=3>2001-2002</FONT> | <a href="ark/NSL/20012002/NSL.html">Results</A> | <a href="ark/NSL/20012002/ALTable.html">Table</a> | <a href="ark/NSL/20012002/TopScore.html">Top Scorers</a> | Squads</TD></TR>		
+	<TR><TD WIDTH=100%><FONT COLOR=#0000FF SIZE=3>2000-2001</FONT> | <a href="ark/NSL/20002001/NSL.html">Results</A> | <a href="ark/NSL/20002001/ALTable.html">Table</a> | <a href="ark/NSL/20002001/TopScore.html">Top Scorers</a> | Squads</TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#0000FF SIZE=3>1999-2000</FONT> | <a href="ark/NSL/19992000/NSL.html">Results</A> | <a href="ark/NSL/19992000/ALTable.html">Table</a> | <a href="ark/NSL/19992000/TopScore.html">Top Scorers</a> | Squads</TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#0000FF SIZE=3>1998-1999</FONT> | <a href="ark/NSL/9899/NSL.html">Results</A> | <a href="ark/NSL/9899/ALTable.html">Table</a> | <a href="ark/NSL/9899/TopScore.html">Top Scorers</a> | Squads</TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#0000FF SIZE=3>1997-1998</FONT> | <a href="ark/NSL/9798/NSL.html">Results</A> | <a href="ark/NSL/9798/ALTable.html">Table</a> | <a href="ark/NSL/9798/TopScore.html">Top Scorers</a> | Squads</TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#0000FF SIZE=3>1996-1997</FONT> | <a href="ark/NSL/9697/NSL.html">Results</A> | <a href="ark/NSL/9697/ALTable.html">Table</a> | <a href="ark/NSL/9697/TopScore.html">Top Scorers</a> | Squads | <a href="ark/NSL/9697/NSLCup.html">Cup Results</A></TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#0000FF SIZE=3>1995-1996</FONT> | <a href="ark/NSL/9596/NSL.html">Results</A> | <a href="ark/NSL/9596/ALTable.html">Table</a> | <a href="ark/NSL/9596/TopScore.html">Top Scorers</a> | Squads | <a href="ark/NSL/9596/NSLCup.html">Cup Results</A></TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#0000FF SIZE=3>1994-1995</FONT> | <a href="ark/NSL/9495/NSL.html">Results</A> | <a href="ark/NSL/9495/NSLTable.html">Table</a> | <a href="ark/NSL/9495/TopScore.html">Top Scorers</a> | Squads | <a href="ark/NSL/9495/ncup9495.html">Cup Results</A></TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#0000FF SIZE=3>1993-1994</FONT> | <a href="ark/NSL/9394/199394NSLResults.html">Results</A> | <a href="ark/NSL/9394/199394NSLTable.html">Table</a> | <a href="ark/NSL/9394/199394NSLGoalscorers.html">Top Scorers</a> | Squads | <a href="ark/NSL/9394/199394NSLCup.html">Cup Results</A></TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#0000FF SIZE=3>1992-1993</FONT> | <a href="ark/NSL/9293/199293NSLResults.html">Results</A> | <a href="ark/NSL/9293/199293NSLTable.html">Table</a> | <a href="ark/NSL/9293/199293NSLGoalscorers.html">Top Scorers</a> | Squads | <a href="ark/NSL/9293/199293NSLCup.html">Cup Results</A></TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#0000FF SIZE=3>1991-1992</FONT> | <a href="ark/NSL/9192/199192NSLResults.html">Results</A> | <a href="ark/NSL/9192/199192NSLTable.html">Table</a> | <a href="ark/NSL/9192/199192NSLGoalscorers.html">Top Scorers</a> | Squads | <a href="ark/NSL/9192/199192NSLCup.html">Cup Results</A></TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#0000FF SIZE=3>1990-1991</FONT> | <a href="ark/NSL/9091/199091NSLResults.html">Results</A> | <a href="ark/NSL/9091/199091NSLTable.html">Table</a> | <a href="ark/NSL/9091/199091NSLGoalscorers.html">Top Scorers</a> | Squads | <a href="ark/NSL/9091/199091NSLCup.html">Cup Results</A></TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#0000FF SIZE=3>1989-1990</FONT> | <a href="ark/NSL/8990/198990NSLResults.html">Results</A> | <a href="ark/NSL/8990/198990NSLTable.html">Table</a> | <a href="ark/NSL/8990/198990NSLGoalscorers.html">Top Scorers</a> | Squads | <a href="ark/NSL/8990/198990NSLCup.html">Cup Results</A></TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#006400 SIZE=3>&nbsp</td></TR>	
+	<TR><TD WIDTH=100%><FONT COLOR=#006400 SIZE=3><B>Winter Seasons</B></FONT></TD></TR>
+		<TR><TD WIDTH=100%><FONT COLOR=#006400 SIZE=3>&nbsp</td></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#006400 SIZE=3>1989</FONT> | <a href="ark/NSL/1989/1989NSLResults.html">Results</A> | <a href="ark/NSL/1989/1989NSLTable.html">Table</a> | <a href="ark/NSL/1989/1989NSLGoalscorers.html">Top Scorers</a> | Squads | <a href="ark/NSL/1989/1989NSLCup.html">Cup Results</A></TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#006400 SIZE=3>1988</FONT> | <a href="ark/NSL/1988/1988NSLResults.html">Results</A> | <a href="ark/NSL/1988/1988NSLTable.html">Table</a> | <a href="ark/NSL/1988/1988NSLGoalscorers.html">Top Scorers</a> | Squads | <a href="ark/NSL/1988/1988NSLCup.html">Cup Results</A></TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#006400 SIZE=3>1987</FONT> | <a href="ark/NSL/1987/1987NSLResults.html">Results</A> | <a href="ark/NSL/1987/1987NSLTable.html">Table</a> | <a href="ark/NSL/1987/1987NSLGoalscorers.html">Top Scorers</a> | Squads | <a href="ark/NSL/1987/1987NSLCup.html">Cup Results</A></TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#006400 SIZE=3>1986</FONT> | <a href="ark/NSL/1986/1986NSLResults.html">Results</A> | <a href="ark/NSL/1986/1986NSLTable.html">Table</a> | <a href="ark/NSL/1986/1986NSLGoalscorers.html">Top Scorers</a> | Squads | <a href="ark/NSL/1986/1986NSLCup.html">Cup Results</A></TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#006400 SIZE=3>1985</FONT> | <a href="ark/NSL/1985/1985NSLResults.html">Results</A> | <a href="ark/NSL/1985/1985NSLTable.html">Table</a> | <a href="ark/NSL/1985/1985NSLGoalscorers.html">Top Scorers</a> | Squads | <a href="ark/NSL/1985/1985NSLCup.html">Cup Results</A></TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#006400 SIZE=3>1984</FONT> | <a href="ark/NSL/1984/1984NSLResults.html">Results</A> | <a href="ark/NSL/1984/1984NSLTable.html">Table</a> | <a href="ark/NSL/1984/1984NSLGoalscorers.html">Top Scorers</a> | Squads | <a href="ark/NSL/1984/1984NSLCup.html">Cup Results</A></TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#006400 SIZE=3>1983</FONT> | <a href="ark/NSL/1983/1983NSLResults.html">Results</A> | <a href="ark/NSL/1983/1983NSLTable.html">Table</a> | <a href="ark/NSL/1983/1983NSLGoalscorers.html">Top Scorers</a> | Squads | <a href="ark/NSL/1983/1983NSLCup.html">Cup Results</A></TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#006400 SIZE=3>1982</FONT> | <a href="ark/NSL/1982/1982NSLResults.html">Results</A> | <a href="ark/NSL/1982/1982NSLTable.html">Table</a> | <a href="ark/NSL/1982/1982NSLGoalscorers.html">Top Scorers</a> | <a href="ark/NSL/1982/1982NSLSquads_AC.html">Squads</a> | <a href="ark/NSL/1982/1982NSLCup.html">Cup Results</A></TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#006400 SIZE=3>1981</FONT> | <a href="ark/NSL/1981/1981NSLResults.html">Results</A> | <a href="ark/NSL/1981/1981NSLTable.html">Table</a> | <a href="ark/NSL/1981/1981NSLGoalscorers.html">Top Scorers</a> | <a href="ark/NSL/1981/1981NSLSquads_AC.html">Squads</a> | <a href="ark/NSL/1981/1981NSLCup.html">Cup Results</A></TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#006400 SIZE=3>1980</FONT> | <a href="ark/NSL/1980/1980NSLResults.html">Results</A> | <a href="ark/NSL/1980/1980NSLTable.html">Table</a> | <a href="ark/NSL/1980/1980NSLGoalscorers.html">Top Scorers</a> | <a href="ark/NSL/1980/1980NSLSquads_AC.html">Squads</a> | <a href="ark/NSL/1980/1980NSLCup.html">Cup Results</A></TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#006400 SIZE=3>1979</FONT> | <a href="ark/NSL/1979/1979NSLResults.html">Results</A> | <a href="ark/NSL/1979/1979NSLTable.html">Table</a> | <a href="ark/NSL/1979/1979NSLGoalscorers.html">Top Scorers</a> | <a href="ark/NSL/1979/1979NSLSquads_AC.html">Squads</a> | <a href="ark/NSL/1979/1979NSLCup.html">Cup Results</A></TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#006400 SIZE=3>1978</FONT> | <a href="ark/NSL/1978/1978NSLResults.html">Results</A> | <a href="ark/NSL/1978/1978NSLTable.html">Table</a> | <a href="ark/NSL/1978/1978NSLGoalscorers.html">Top Scorers</a> | <a href="ark/NSL/1978/1978NSLSquads_AC.html">Squads</a> | <a href="ark/NSL/1978/1978NSLCup.html">Cup Results</A></TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#006400 SIZE=3>1977</FONT> | <a href="ark/NSL/1977/1977NSLResults.html">Results</a> | <a href="ark/NSL/1977/1977NSLTable.html">Table</a> | <a href="ark/NSL/1977/1977NSLGoalscorers.html">Top Scorers</a> | <a href="ark/NSL/1977/1977NSLSquads_AC.html">Squads</a> | <a href="ark/NSL/1977/1977NSLCup.html">Cup Results</A></TD></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#006400 SIZE=3>&nbsp</td></TR>
+	<TR><TD WIDTH=100%><FONT COLOR=#0000FF SIZE=3><B>Summary</B></FONT> | <a href="ark/NSL/NSLchamps.shtml">Champions and Premiers</a> | <a href="ark/NSL/NSLchamps.shtml">Cup Winners</a> | <a href="ark/NSL/NSLawards.shtml">Individual Award Winners</a><BR></TD></TR>
+</table>
+
+<P>&nbsp;<P>
+<P>&nbsp;<P>
+<P>&nbsp;<P>
+<P>&nbsp;<P>
+<P>&nbsp;<P>
+</div>
+<!-- This is the footer bit below -->
+<div id="newFooter">
+	<div id="menuStripe" class="Gradient">
+		<br />
+	</div>
+	<div class="footerText">
+		Copyright &copy; OzFootball 1995-2022 | <a href="/sources.shtml">Credits &amp; About this site</a> | <a href="/interface/copy/copyright_notice.shtml">Copyright Notice</a> | <a href="/interface/contact.shtml">Contact Us</a><BR>
+		This page was last updated on December 14, 2026			<br />
+	</div>
+</div>
+ 
+
+</body>
+</html>
+

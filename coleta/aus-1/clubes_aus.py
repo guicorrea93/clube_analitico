@@ -13,7 +13,7 @@ na Wikipédia em inglês (data/coleta/aus-1/wikipedia/clubes/, consulta de 16/12
   CSC; Sydney Olympic = UTS Olympic = Olympic Sharks; Marconi Stallions = Marconi Fairfield; Adelaide City = Adelaide
   Juventus (1977, o nome Adelaide City) = Adelaide City Force; West Adelaide = West Adelaide Hellas = Adelaide Sharks;
   Heidelberg United = Fitzroy United Alexander (o "Fitzroy" de 1977 a 1979); Wollongong Wolves = Wollongong City;
-  Preston Lions = Preston Makedonia; Falcons 2000 = Morwell Falcons = Gippsland Falcons = Eastern Pride; Brunswick
+  Preston Lions = Preston Makedonia; Eastern Pride = Morwell Falcons = Gippsland Falcons; Brunswick
   Zebras = Brunswick Juventus = Melbourne Zebras; Parramatta FC = Parramatta Melita Eagles ("Melita"); Canberra City =
   Canberra Arrows; Brisbane Strikers = Brisbane United ("founded 1991 as Brisbane United"); Brisbane Roar = Queensland
   Roar; Melbourne City = Melbourne Heart; Newcastle Jets = Newcastle United (NSL de 2000/01 a 2003/04; "founded 1
@@ -23,9 +23,16 @@ na Wikipédia em inglês (data/coleta/aus-1/wikipedia/clubes/, consulta de 16/12
   "replaced" o Kingz) ≠ Wellington Phoenix ≠ Auckland FC; Canberra City ≠ Canberra Cosmos (1995-2001); Parramatta FC ≠
   Parramatta Power (1999-2004); Wollongong Wolves ≠ Wollongong United (o "Wollongong Macedonia"); North Queensland Fury
   (2009-2011) ≠ North Queensland Thunder;
-- a confirmar: o "Newcastle United" de 1984 fica com o Rosebud United (que tomou a vaga do KB United em 1984); o
-  Brisbane Lions (o Queensland Lions, 1957, ainda em atividade) fica separado do Brisbane Roar (2004), embora o artigo
-  do Roar diga "founded 1957 as Hollandia-Inala".
+- o "Newcastle United" de 1984 fica com o Rosebud United (que tomou a vaga do KB United em 1984; os jogos das 7 primeiras
+  rodadas, que o ozfootball dá ao KB United, também ficam com ele, com a observação; AUS1-025).
+Decisões do Guilherme de 16/12/2026 (revisão AUS1):
+- D-125 (AUS1-D2) B: o Brisbane Lions (o Queensland Lions, 1957, ainda em atividade, com a história da NSL) fica separado
+  do Brisbane Roar (franquia nova da A-League, 2004, que o Lions dirigiu três anos e largou; D-29 a 2);
+- D-126 (AUS1-D3) a e b, A: Newcastle Breakers ≠ Newcastle Jets (licença cassada e clube novo de Con Constantine em 2000)
+  e Football Kingz ≠ New Zealand Knights (o Kingz foi desfeito e trocado por uma licença nova);
+- D-126 c, A: o clube de Morwell da NSL (Morwell Falcons 1992/93-1994/95, Gippsland Falcons, Eastern Pride 2000/01) tem o
+  nome de exibição "Eastern Pride", o último dele; o "Falcons 2000" é o clube refundado em 2001, que nunca jogou a NSL
+  (Wikipédia en Falcons 2000 SC: "dissolved = 2001 as Eastern Pride"; refundação = outro clube, D-29 a 2).
 """
 from __future__ import annotations
 
@@ -50,7 +57,7 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Carlton de Melbourne": ("Melbourne", "Victoria", "AUS"),
     "Central Coast Mariners": ("Gosford", "New South Wales", "AUS"),
     "Collingwood Warriors": ("Melbourne", "Victoria", "AUS"),
-    "Falcons 2000": ("Morwell", "Victoria", "AUS"),
+    "Eastern Pride": ("Morwell", "Victoria", "AUS"),   # D-126 c (era "Falcons 2000")
     "Football Kingz": ("Auckland", "Auckland", "NZL"),
     "Footscray JUST": ("Melbourne", "Victoria", "AUS"),
     "Gold Coast United": ("Gold Coast", "Queensland", "AUS"),
@@ -116,18 +123,18 @@ REGRAS: list[tuple[str, str]] = [
     (r"^(brisbane|queensland) roar$|^queensland$", "Brisbane Roar"),
     (r"^brisbane (strikers|united)$", "Brisbane Strikers"),
     (r"^(brunswick( juventus| pumas)?|melbourne (zebras|sc))$", "Brunswick Zebras"),
-    (r"^canberra (city|arrows)$", "Canberra City"),
+    (r"^canberra (city|arrows|city olympians)$", "Canberra City"),   # "Canberra City Olympians" (ozfootball 1985, 1986)
     (r"^canberra cosmos$", "Canberra Cosmos"),
     (r"^canterbury (m|marrickville)$", "Canterbury-Marrickville"),
-    (r"^carlton( blues)?$", "Carlton de Melbourne"),
+    (r"^carlton( blues| sc)?$", "Carlton de Melbourne"),
     (r"^(cc marin(e|er)s?|central coast( mariners)?)$", "Central Coast Mariners"),
     (r"^collingwood warriors$", "Collingwood Warriors"),
-    (r"^((gippsland|morwell) falcons|gippsland|eastern pride|eastern)$", "Falcons 2000"),
+    (r"^((gippsland|morwell) falcons|gippsland|eastern pride|eastern)$", "Eastern Pride"),
     (r"^(football kingz( auckland)?|auckland kingz( nw zealand)?|kingz)$", "Football Kingz"),
-    (r"^(footscray( just)?|melbourne just)$", "Footscray JUST"),
+    (r"^(footscray( just)?|melbourne (city )?just)$", "Footscray JUST"),   # "Melbourne City JUST" (ozfootball 1989)
     (r"^gold coast( united)?$", "Gold Coast United"),
     (r"^green gully$", "Green Gully"),
-    (r"^(eastern suburbs|sydney city|hakoah)$", "Hakoah Sydney City East"),
+    (r"^(eastern suburbs( hakoah)?|sydney city|hakoah)$", "Hakoah Sydney City East"),
     (r"^(heidelberg (united|utd)|fitzroy( united)?)$", "Heidelberg United"),
     (r"^inter monaro$", "Inter Monaro"),
     (r"^macarthur$", "Macarthur FC"),
@@ -144,7 +151,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^north queensland fury$|^north queensland$", "North Queensland Fury"),
     (r"^north queensland thunder$", "North Queensland Thunder"),
     (r"^northern( spirit)?$", "Northern Spirit"),
-    (r"^(parramatta eagles|melita( eagles)?)$", "Parramatta FC"),
+    (r"^((parramatta )?melita( eagles)?|parramatta eagles)$", "Parramatta FC"),
     (r"^parramatta( power)?$", "Parramatta Power"),
     (r"^penrith( city)?$", "Penrith City"),
     (r"^perth( glory)?$", "Perth Glory"),
@@ -153,10 +160,10 @@ REGRAS: list[tuple[str, str]] = [
     (r"^st ?george( budapest| city fa)?$|^budapest st george$", "St George"),
     (r"^sunshine (gc|george cr|george cross|gold coast)$", "Sunshine George Cross"),
     (r"^sydney$|^sydney fc$", None),   # resolvido por POR_ANO ("sydney") ou é o Sydney FC
-    (r"^(sydney olympic( sharks)?|sydney ol|uts olympic|olympic uts|olympic sharks)$", "Sydney Olympic"),
+    (r"^(sydney olympics?( sharks)?|sydney ol|uts olympic|olympic uts|olympic sharks)$", "Sydney Olympic"),
     (r"^sydney (united( pumas)?|utd|croatia|csc)$", "Sydney United"),
     (r"^wellington( phoenix)?$", "Wellington Phoenix"),
-    (r"^west adelaide( hellas| sharks)?$|^adelaide sharks$", "West Adelaide"),
+    (r"^west adelaide( hellas| sharks)?$|^adelaide (sharks|hellas)$", "West Adelaide"),   # "Adelaide Hellas" (ozfootball 1986)
     (r"^western suburbs$", "Western Suburbs de Sydney"),
     (r"^(western sydney wanderers|ws wanderers)$", "Western Sydney Wanderers"),
     (r"^western united$", "Western United de Melbourne"),
