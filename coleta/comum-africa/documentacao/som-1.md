@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 1313 (1304 com placar); **gols:** 3990; **gols com autor:** 4 (0%); **cartões:** 0.
 - **Clubes:** 33; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 48 edições; **tabelas publicadas guardadas para conferência:** 146 linhas.
-- **No banco:** ainda não; **último commit do pacote:** nenhum (pacote ainda não commitado).
+- **No banco:** ainda não; **último commit do pacote:** 4a6ec72d7.
 - **Observação da competição:** Campeonato nacional da Somália (First Division, Somali Football League, Somali Premier League) de 1967 a 2025/26, como a lista de campeões da RSSSF: 48 campeões. A era colonial italiana e a tutela da ONU (1933 a 1959/60) e os anos sem campeão conhecido (1961-66, 1974/75, 2008/09) ficam de fora. De 1967 a 2002, em 2007 e em 2009/10 só o campeão; 2003 só com a tabela final; os jogos vão de 2004/06 (incompleta) e de 2011 em diante.
 
 ## 2. Edições, fontes e regras

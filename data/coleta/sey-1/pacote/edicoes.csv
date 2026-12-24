@@ -1,0 +1,47 @@
+temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,pontos_empate,pontos_derrota,formato,campeao,vice,co_campeao,fontes,observacao
+1979,1979,1979,First Division,1,2,,,sem jogos (só o campeão),Saint Louis FC,,,,a RSSSF só traz o campeão (não há página da temporada)
+1980,1980,1980,First Division,1,2,,,sem jogos (só o campeão),Saint Louis FC,,,,a RSSSF só traz o campeão (não há página da temporada)
+1981,1981,1981,First Division,1,2,,,sem jogos (só o campeão),Saint Louis FC,,,,a RSSSF só traz o campeão (não há página da temporada)
+1982,1982,1982,First Division,1,2,,,sem jogos (só o campeão),Mont Fleuri,,,,"era da regionalização (""time of regionalisation""): a liga era disputada por times de distrito; a RSSSF só traz o campeão (não há página da temporada)"
+1983,1983,1983,First Division,1,2,,,sem jogos (só o campeão),Saint Louis FC,,,,"era da regionalização (""time of regionalisation""): a liga era disputada por times de distrito; a RSSSF só traz o campeão (não há página da temporada)"
+1984,1984,1984,First Division,1,2,,,sem jogos (só o campeão),Mont Fleuri,,,,"era da regionalização (""time of regionalisation""): a liga era disputada por times de distrito; a RSSSF só traz o campeão (não há página da temporada)"
+1985,1985,1985,First Division,1,2,,,sem jogos (só o campeão),Saint Louis FC,,,,"era da regionalização (""time of regionalisation""): a liga era disputada por times de distrito; a RSSSF só traz o campeão (não há página da temporada)"
+1986,1986,1986,First Division,1,2,,,sem jogos (só o campeão),Saint Louis FC,,,,"era da regionalização (""time of regionalisation""): a liga era disputada por times de distrito; a RSSSF só traz o campeão (não há página da temporada)"
+1987,1987,1987,First Division,1,2,,,sem jogos (só o campeão),Saint Louis FC,,,,"era da regionalização (""time of regionalisation""): a liga era disputada por times de distrito; a RSSSF só traz o campeão (não há página da temporada)"
+1988,1988,1988,First Division,10,2,,,sem jogos (só a classificação incompleta),Saint Louis FC,Plaisance FC,,,"era da regionalização (""time of regionalisation""): times de distrito; a tabela final da RSSSF só traz jogos, gols e pontos, e a página avisa que ela não fecha (""2 points less than fits; total goal difference -3"")"
+1989,1989,1989,First Division,1,2,,,sem jogos (só o campeão),Saint Louis FC,,,,"era da regionalização (""time of regionalisation""): a liga era disputada por times de distrito; a RSSSF só traz o campeão (não há página da temporada)"
+1990,1990,1990,First Division,9,2,,,sem jogos (só a classificação incompleta),Saint Louis FC,Mont Buxton,,Wikipédia,"era da regionalização (""time of regionalisation""): times de distrito; a tabela final da RSSSF tem 10 times, mas o 10º vem sem nome (""[unknown]"", 18 jogos, saldo -38, 4 pontos) e fica de fora"
+1991,1991,1991,First Division,1,2,,,sem jogos (só o campeão),Saint Louis FC,,,,"era da regionalização (""time of regionalisation""): a liga era disputada por times de distrito; a RSSSF só traz o campeão (não há página da temporada)"
+1992,1992,1992,First Division,1,2,,,sem jogos (só o campeão),Saint Louis FC,,,,"era da regionalização (""time of regionalisation""): a liga era disputada por times de distrito; a RSSSF só traz o campeão (não há página da temporada)"
+1994,1994,1994,First Division,12,2,,,sem jogos (só a tabela final),Saint Louis FC,Red Star de Anse-aux-Pins,,RSSSF; Wikipédia,"""classification league"" de 21 times, depois da volta dos clubes; a página só traz a parte de cima da tabela (12 times; os outros 9, ""with far worse records"", caíram: Mont Buxton, Mont Fleuri, Anse Royale, Grande Anse, Western Tigers, Foresters, Anse-aux-Pins, Bel Ombre e La Passe); a página não sabe por que o Beau Vallon tem 31 pontos (""[33?]"") nem por que o Plaisance está em 9º, e não em 7º"
+1995,1995,1995,First Division,12,3,,,sem jogos (só a classificação incompleta),Sunshine SC,Saint Michel United,,Wikipédia,"a RSSSF só traz a tabela final (""Reported Final Table""), que não fecha (""total GD -15""; o Falcons com a nota ""[5 9 7 24?]""); a linha do St. Louis também não fecha (14 vitórias, 2 empates e 7 derrotas em 22 jogos) e fica só com os jogos, os gols e os pontos"
+1996,1996,1996,First Division,1,3,,,sem jogos (só o campeão),Saint Michel United,,,,"a página da RSSSF só traz o campeão (Saint Michel United) e o play-off de acesso (Bel Air x Ascot, fora da coleta)"
+1997,1997,1997,First Division,10,3,,,jogos incompletos (só os resultados que a página traz),Saint Michel United,Sunshine SC,,RSSSF; Wikipédia,"a página só traz a tabela final e três resultados (dois deles só com o vencedor); a linha do Western Tigers não fecha (5 vitórias, 3 empates e 8 derrotas em 18 jogos; a página: ""2 more losses than wins""), e a classificação é a da página, com os jogos e os pontos dele"
+1998,1998,1998,First Division,9,3,,,jogos incompletos (só os resultados que a página traz),Red Star de Anse-aux-Pins,Saint Michel United,,RSSSF; Wikipédia,a página só traz a tabela final e 18 resultados
+1999,1999,1999,First Division,8,3,,,jogos incompletos (só os resultados que a página traz),Saint Michel United,Red Star de Anse-aux-Pins,,RSSSF; Wikipédia,a página traz a tabela final e 84 dos 112 resultados
+2000,2000,2000,First Division,9,3,,,pontos corridos,Saint Michel United,Red Star de Anse-aux-Pins,,RSSSF; Wikipédia,
+2001,2001,2001,First Division,8,3,,,jogos incompletos (só os resultados que a página traz),Red Star de Anse-aux-Pins,Saint Michel United,,RSSSF; Wikipédia,a página traz a tabela final e 77 dos 112 resultados
+2002,2002,2002,First Division,9,3,,,pontos corridos,La Passe FC,,Saint Michel United,RSSSF; Wikipédia,"título dividido: a federação declarou campeões o La Passe e o St Michel United (""[shared]""), depois que o Anse Réunion x St Michel não foi jogado; o La Passe, 1º na tabela, fica como campeão e o St Michel como co-campeão"
+2003,2003,2003,First Division,10,3,,,jogos incompletos (só os resultados que a página traz),Saint Michel United,Anse Réunion FC,,RSSSF; Wikipédia,"a página traz a tabela final e 90 resultados, alguns sem os gols"
+2004,2004,2004,First Division,10,3,,,pontos corridos,La Passe FC,Saint Louis FC,,RSSSF; Wikipédia,
+2005,2005,2005,First Division,10,3,,,pontos corridos,La Passe FC,Saint Louis FC,,RSSSF; Wikipédia,
+2006,2006,2006,First Division,10,3,,,pontos corridos,Anse Réunion FC,Saint Michel United,,RSSSF; Wikipédia,
+2007,2007,2007,First Division,9,3,,,pontos corridos,Saint Michel United,Super Magic Brothers,,RSSSF; Wikipédia,
+2008,2008,2008,Barclays League Division One,8,3,,,pontos corridos,Saint Michel United,La Passe FC,,RSSSF; Wikipédia,
+2009,2009,2009,Barclays League Division One,8,3,,,pontos corridos + grupos do título e do rebaixamento,La Passe FC,Saint Michel United,,RSSSF; Wikipédia,
+2010,2010,2010,Barclays League Division One,8,3,,,pontos corridos,Saint Michel United,La Passe FC,,RSSSF; ogol; Wikipédia,
+2011,2011,2011,Barclays League Division One,10,3,,,pontos corridos,Saint Michel United,La Passe FC,,RSSSF; ogol; Wikipédia,
+2012,2012,2012,Barclays League Division One,10,3,,,pontos corridos,Saint Michel United,La Passe FC,,RSSSF; ogol; Wikipédia,
+2013,2013,2013,Barclays League Division One,10,3,,,pontos corridos,Côte d'Or FC,La Passe FC,,RSSSF; ogol; Wikipédia,
+2014,2014,2014,Barclays League Division One,10,3,,,pontos corridos,Saint Michel United,La Passe FC,,RSSSF; Wikipédia,
+2015,2015,2015,Barclays League Division One,10,3,,,pontos corridos,Saint Michel United,Saint Louis Suns United,,RSSSF; Wikipédia,"a página traz 84 dos 90 jogos e a tabela deles (17 das 18 rodadas): ""unclear whether any of the remaining matches were played""; ninguém caiu (a liga passou a 12 clubes em 2016)"
+2016,2016,2016,Barclays League Division One,12,3,,,jogos incompletos (só os resultados que a página traz),Côte d'Or FC,Saint Michel United,,RSSSF; Wikipédia,"a tabela da página é ""based on known results"": faltam 7 jogos (""tba"") e os 10 jogos do Plaisance no returno, dados 0-2 contra ele depois da exclusão (""indicated as byes for their opponents""), que a página não lista (sem o mando, ficam de fora); a classificação é a tabela da página"
+2017,2017,2017,Barclays League Division One,12,3,,,pontos corridos,Saint Louis Suns United,Côte d'Or FC,,RSSSF; ogol; Wikipédia,
+2018,2018,2018,Barclays League Division One,12,3,,,pontos corridos,Côte d'Or FC,Red Star Defence Forces,,RSSSF; ogol; Wikipédia,
+2019/20,2019,2020,Seypearl Premier League,12,3,,,pontos corridos,Foresters,Côte d'Or FC,,RSSSF; ogol; Wikipédia,
+2020/21,2020,2021,Seypearl Premier League,12,3,,,temporada não terminada,,,,RSSSF; Wikipédia,"temporada abandonada em 25/02/2021 pela Covid-19 (""abandoned""), sem campeão: ficam as tabelas dos dois grupos na interrupção, e o playoff final foi cancelado"
+2021/22,2021,2022,Premier League,14,3,,,2 grupos + grupos do título e do rebaixamento,La Passe FC,Saint Michel United,,RSSSF; ogol; Wikipédia,
+2022/23,2022,2023,Premier League,18,3,,,3 grupos + grupos do título e do rebaixamento,Foresters,Côte d'Or FC,,RSSSF; ogol; Wikipédia,
+2023/24,2023,2024,Premier League,10,3,,,pontos corridos,Saint Louis Suns United,Foresters,,RSSSF; Wikipédia,
+2024/25,2024,2025,Premier League,10,3,,,pontos corridos,Côte d'Or FC,Anse Réunion FC,,RSSSF; Wikipédia,
+2025/26,2025,2026,Premier League,10,3,,,pontos corridos,Foresters,Côte d'Or FC,,RSSSF; Wikipédia,

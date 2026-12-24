@@ -128,7 +128,7 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | 51 | — | 194 | São Tomé e Príncipe (STP) | `stp-1` | pronto |
 | 52 | — | 195 | Djibuti (DJI) | `dji-1` | pronto |
 | 53 | — | 199 | Somália (SOM) | `som-1` | pronto |
-| 54 | — | 205 | Seicheles (SEY) | `sey-1` |  |
+| 54 | — | 205 | Seicheles (SEY) | `sey-1` | pronto |
 
 | Competição | Edições | Jogos | Clubes | Commit do pacote | No banco |
 |---|---|---|---|---|---|
@@ -184,7 +184,8 @@ federações da CAF para as competições de clubes, o de 5 anos que distribui a
 | `eri-1` Eritreu | 25 (1994/95–2025/26) | 338 | 46 | "Coleta Eritreia (eri-1)..." (24/12; teste OK) | sim (24/12) |
 | `stp-1` Santomense | 40 (1975/76–2026) | 41 | 17 | "Coleta São Tomé e Príncipe (stp-1)..." (24/12; teste OK) | sim (24/12) |
 | `dji-1` Djibutiano | 36 (1987–2025/26) | 1.421 | 48 | "Coleta Djibuti (dji-1)..." (24/12; teste OK) | sim (24/12) |
-| `som-1` Somali | 48 (1967–2025/26) | 1.313 | 33 | pronto em 24/12, sem commit (teste de carga OK) | não |
+| `som-1` Somali | 48 (1967–2025/26) | 1.313 | 33 | "Coleta Somália (som-1)..." (24/12; teste OK) | sim (24/12) |
+| `sey-1` Seichelense | 46 (1979–2025/26) | 2.708 | 44 | pronto em 24/12, sem commit (teste de carga OK) | não |
 
 Os números de gols, conferência e cobertura estão em `documentacao/README.md`.
 
@@ -384,7 +385,14 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
 13an. `som-1` (Somália): escopo aprovado pelo Guilherme em 24/12, opção A em todas as decisões. São 48 edições de 1967 a
     2025/26, todas com campeão. Ficam fora a era colonial, a tutela da ONU, 1961-66, 1974/75 e 2008/09. De 1967 a 2002,
     em 2007 e em 2009/10 só o campeão; 2003 só com a tabela final; 2004/06 é uma edição só. Pacote pronto em 24/12
-    (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push com o ok do Guilherme.
+    (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); no GitHub (4a6ec72d).
+13ao. `sey-1` (Seicheles): escopo aprovado pelo Guilherme em 24/12, opção A em todas as decisões. São 46 edições de 1979
+    a 2025/26: 45 campeões, com o título dividido de 2002 (La Passe campeão, St Michel United co-campeão), e a 2020/21
+    sem campeão (abandonada). Ficam fora o 1976, 1993, a transição de 2019 e a 2026/27. A era da regionalização (1982 a
+    1992) entra; de 1979 a 1996 não há jogos, e de 2020/21 a 2022/23 entram os grupos, a fase final e os playoffs de
+    baixo. Pacote pronto em 24/12 (teste de carga OK; recado no fim de `docs/coleta/pedidos-africa.md`); commit e push
+    com o ok do Guilherme. **Com ela, a fase 1 está concluída (24/12): as 54 federações da CAF têm a 1ª divisão.** A
+    fase 2 (copas nacionais) só começa com a ordem do Guilherme.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -642,6 +650,42 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - ogol: competição `liga-maliana` (id 673; rotula os anos de um ano só como duas metades: "2002" = "2001/02"); jogos só
   em 2008/09, 2009/10 e de 2019/20 em diante; ligado pelo rótulo (`edicoes._liga_ogol`).
 - Wikipédia: "AAAA–AA Malian Première Division" / "AAAA Malian Première Division", tabela de 14 temporadas.
+
+**Seicheles (`sey-1`):**
+- **Escopo (pesquisa de 24/12; o Guilherme aprovou em 24/12, opção A em todas as decisões):** a 1ª divisão desde 1979, como a lista da RSSSF (`tabless/seychamp.html`, "45 (of which 1 shared, so 46 winners); since 1979"). Nomes da liga: First Division, Barclays League Division One, Seypearl Premier League e Premier League. São 46 edições: 45 com campeão e a 2020/21 sem campeão, abandonada pela Covid-19. Temporadas: ano civil de 1979 a 2018, sem 1993 (não houve competição), e duas metades de 2019/20 a 2025/26. A sey2020 é a 2019/20 e a sey2026 é a 2025/26. Fora:
+  - 1941 a 1978 (campeão desconhecido) e o 1976, que a RSSSF não conta;
+  - 2019 e a 2026/27;
+  - as copas, a 2ª e a 3ª divisão, o "Premier League Tournament" de 2025/26 e o play-off de acesso ("Promotion/Relegation Playoff"), pela regra da moz-1.
+- **Decisões do Guilherme (24/12, opção A):**
+  - a era da regionalização (1982 a 1992, times de distrito) e a "classification league" de 1994 entram;
+  - 2019 (transição, "no official championship") fica fora;
+  - 2002: La Passe campeão e St Michel United co-campeão, na coluna `co_campeao` e sem vice, como no D-07 (`Edicao.co_campeao`, conferido com a lista no `importar.py`);
+  - de 2020/21 a 2022/23 entram todas as fases, com o campeão pela fase final;
+  - Saint Louis FC, Sunshine SC e Saint Louis Suns United ficam separados, e o Mont Fleuri (1982 e 1984) fica separado do Foresters e do Mont Fleuri FC;
+  - os W.O. de 2019/20 com data fictícia ficam sem data (`DATA_FICTICIA` no `ler_rsssf.py`; `SEM_DATA` e `OBS_JOGO` no `explicacoes.py`).
+- **De 1979 a 1996 não há jogos:**
+  - só o campeão em 13 edições;
+  - 1988, 1990, 1995 e 1997 entram como classificação incompleta (`parcial`): 1988 não tem vitórias, empates e derrotas; 1990 vem sem o 10º, "[unknown]"; em 1995 e 1997 há uma linha que não fecha;
+  - 1994 só tem a tabela parcial (`tabelas`);
+  - "jogos incompletos" em 1997, 1998, 1999, 2001, 2003 e 2016.
+- **Pontos:** 2 por vitória até 1994, 3 de 1995 em diante.
+- **Casos especiais:**
+  - 2009: os playoffs do título e do rebaixamento com a metade dos pontos levada (`TABELAS_CLASS` e `AJUSTE_OBS`, novo no `importar.py`);
+  - 2021/22: dois trechos, para tirar o play-off de acesso que fica no meio dos playoffs de baixo;
+  - 2021/22 e 2022/23: abaixo da fase final, os clubes vêm pela última tabela de cada um (`RESTO_PELA_ULTIMA`, novo);
+  - 2010 e 2021/22: ninguém caiu (`SITUACAO_FIXA`);
+  - 2008 e 2016: correções no `CORRIGE`.
+- **Grupos:** "Mahé League", "Inner-Island League" e os "Bottom Playoff" viram "Group M/M1/M2/I" no `linhas()`, e o pacote mostra o nome por extenso (`NOME_GRUPO`).
+- **Identidade** pelas notas da RSSSF ("were renamed", "merged into", "aka"; ver `clubes_sey.py`). Nomes genéricos levam a cidade ("Red Star de Anse-aux-Pins", "The Lions de Cascade", "Santos de Baie Sainte Anne", "Real Maldives de Anse Etoile") ou, sem cidade, o país ("Rovers (Seicheles)", "Falcons (Seicheles)").
+- **ogol** ("Liga Seicheles", competição 1833; o menu vem da edição 184236, com o canonical conferido). Até 2018 o rótulo é o ano anterior e o ano: "2009/10" é a de 2010 (`ROTULO` no `baixar_ogol.py`). 811 jogos casados. O `outras_fontes.casar` ganhou dois passos:
+  - o 3º: mesmo par e mesmo placar, sem limite de data;
+  - o 4º: o mando trocado, marcado e explicado sozinho no relatório.
+
+  O ogol chama o Saint Louis Suns United de "Saint Louis FC" e o Red Star Defence Forces de "Red Star Anse". Troca o mando em 22 jogos (2012 e 2013), não tem a 3ª rodada de 2012 e repete a 13ª de 2013.
+- **Wikipédia:**
+  - lista de campeões do artigo fr "Championnat des Seychelles de football", a 2ª fonte do campeão: bate em 45 de 45. A en bate em 44 de 44 e a pt em 35 de 35;
+  - os artigos fr de temporada ("Foot classement") são a 3ª fonte da tabela;
+  - artilheiros com duas fontes em 2 anos (2006 e 2008).
 
 **Somália (`som-1`):**
 - **Escopo (pesquisa de 24/12; o Guilherme aprovou em 24/12, opção A em todas as decisões):**
@@ -2172,6 +2216,23 @@ numa fonte entra à mão (`EXTRAS`) só quando há outra prova do placar (lista 
 - **Grupos misturados por rodada** (2016, 2019/20, 2021): `GRUPO_PELA_TABELA`; "Carré d'As" é a fase final.
 - Resultados sem placar: "bt"/"lt" e "V-D"/"D-V" viram vitória sem gols; "drw"/"tie"/"draw" viram empate sem placar ("emp").
 - Clubes desclassificados com os jogos anulados (2014/15): `ANULA_CLUBE`.
+
+**RSSSF (Seicheles):**
+- **Onde a 1ª divisão começa e acaba:**
+  - até 2006 a página começa direto na tabela; depois, no título ("First Division", "Barclays League Division One", "Seypearl Premier League", "Premier League"). De 2010 em diante o topo repete os títulos num índice: vale o último dos 40 primeiros, e as linhas de índice com " | " ficam vazias;
+  - acaba no play-off de acesso ("Promotion/Relegation Playoff"), nas copas (Homemakers, Land Marine, Airtel, President's, Intelvision, PillayR, GranKaz, SFF Cup) e nas divisões de baixo;
+  - em 2021/22 o play-off de acesso fica no meio dos playoffs de baixo, por isso a edição tem dois trechos.
+- **Formatos de linha:**
+  - "n/p ... [awarded 2-0]" (os W.O. de 2019/20) e "abd ... [abandoned at 1-1 in 55', awarded 2-0]" (1998) viram "awd";
+  - a tabela traz o clube excluído sem posição ("-.Victoria City", 2019/20; Plaisance em 2016; Anse Royale em 2022/23), e ele ganha a posição seguinte;
+  - a continuação recuada de uma nota ("    National Champions League", 2022/23) era lida como título de fase.
+- **Erros de digitação** (`CONSERTA_TEXTO`): "May 24[?]" e "[Oct]" em 1999, "{Jun 15]" em 2021/22.
+- **Tabelas que não fecham na própria página:**
+  - 1995: St. Louis com 14+2+7 em 22 jogos, e o Falcons "[5 9 7 24?]";
+  - 1997: Western Tigers com 5+3+8 em 18 jogos;
+  - 1994: Beau Vallon "[33?]";
+  - 1988: "2 points less than fits".
+- **2008:** a tabela vem com os números "reported" entre colchetes.
 
 **RSSSF (Somália):**
 - A lista `tabless/somachamp.html` tem três blocos: "as Italian colony", "as UN trust area" e "since independence". O

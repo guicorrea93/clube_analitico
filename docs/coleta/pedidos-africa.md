@@ -3370,3 +3370,68 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 8. **Próxima competição:** a definir pelo agente da África.
 
 País novo: Somália (SOM).
+
+## Recado de fim de coleta — sey-1 — 24/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:**
+   - `sey-1` (Campeonato Seichelense): 46 edições de 1979 a 2025/26, 45 com campeão. Em 2002 o título foi dividido: o La Passe é o campeão e o Saint Michel United o co-campeão. A 2020/21 não tem campeão (abandonada).
+   - 2.708 jogos, todos da RSSSF: 65 decididos fora de campo, 14 só com o vencedor, 13 abandonados, 5 empates sem placar e 4 não jogados.
+   - 8.677 gols, 580 com autor; 0 cartões.
+   - 44 clubes, todos novos.
+   - Artilheiros em 2 anos, só os que têm duas fontes, como no COD1-009.
+   - Fontes:
+     - RSSSF: a lista de campeões, sem vice, e as páginas de temporada. De 1988 a 1995 só há tabelas; de 1997 em diante há jogos.
+     - ogol (Liga Seicheles): 811 jogos casados, de 2010 a 2013, 2017, 2018, 2019/20 e das fases finais de 2021/22 e 2022/23, para conferir.
+     - Wikipédia: a lista de campeões do artigo fr (conferida também com a en e a pt), os artigos fr de temporada como 3ª fonte e a lista de artilheiros do artigo en.
+2. **Commit:** o deste recado (`Coleta Seicheles (sey-1): 46 edições, 2.708 jogos`).
+3. **Teste de carga:** `sey-1: 46 edições, 2708 jogos, 44 clubes novos -> OK` (numa cópia do banco de 16/12).
+4. **Pedidos ao banco e ao painel:**
+   - carregar o `sey-1`; **país novo: SEY (Seicheles, CAF)**, criado pelo `competicao.json` (conferir a bandeira);
+   - **temporadas**: ano civil de 1979 a 2018 e duas metades de 2019/20 a 2025/26; não há edição de 1976, 1993 nem 2019;
+   - **2 pontos por vitória até 1994**, 3 de 1995 em diante;
+   - **título dividido em 2002**: a coluna `co_campeao` do `edicoes.csv` traz o Saint Michel United, e a edição fica sem vice, como no D-07. É a primeira liga da África com essa coluna;
+   - **17 edições sem jogos**:
+     - 13 só com o campeão;
+     - 1988, 1990 e 1995 com a classificação incompleta da página;
+     - 1994 só com os 12 primeiros dos 21;
+   - **6 edições com "jogos incompletos"**: 1997, 1998, 1999, 2001, 2003 e 2016;
+   - **2009**: o "Championship Playoff" e o "Relegation Playoff" somam a metade dos pontos da fase regular; ela aparece no `ajuste_pontos`;
+   - **de 2020/21 a 2022/23**: grupos Mahé e Inner-Island (nas partidas, o grupo vem por extenso: "Mahé", "Mahé 1", "Mahé 2", "Inner-Island"), fase final e playoffs de baixo. A 2020/21 entra sem campeão;
+   - **2019/20**: 23 W.O. ficam sem data, porque a data de 30/06 é fictícia; o Victoria City, excluído, fica em 12º.
+5. **Decisões tomadas:**
+   - O escopo e as decisões do Guilherme (24/12, opção A em todas).
+   - Pela regra da moz-1, o play-off de acesso fica fora em todos os anos.
+   - Identidade pelas notas das páginas:
+     - Super Magic Brothers = Seychelles Marketing Board = SMB;
+     - Red Star Defence Forces = Defence Forces FC, separado do Red Star de Anse-aux-Pins;
+     - Saint John Bosco = Bosco FC;
+     - Saint Michel United = Saint Michel FC;
+     - Light Stars = Lightstars;
+     - Rivière Anglaise = English River.
+   - Os times de distrito dos anos 1980 são o mesmo clube que os de mesmo nome depois de 1993. A exceção é o Mont Fleuri, separado por decisão.
+   - Correções de resultado:
+     - 2008: o St Michel x Foresters ("later awarded 2-0?") fica no 2-1, que é o placar com que a tabela fecha;
+     - 2016: o Plaisance x St Michel "n/p" vale 0-2 pela tabela;
+     - 1995 e 1997: as linhas de tabela que não fecham entram só com jogos, gols e pontos.
+   - Nada espera o Guilherme nesta liga.
+6. **O que não deu para coletar:**
+   - os jogos de 1979 a 1996, que a RSSSF não tem;
+   - a maior parte dos jogos de 1997 e 1998 e parte dos de 1999, 2001 e 2003;
+   - 7 jogos de 2016 ("tba") e os 10 W.O. do Plaisance no returno, que a página dá só como folga, sem o mando;
+   - os 9 últimos da "classification league" de 1994 e o 10º de 1990, que vem sem nome;
+   - quase todos os autores dos gols (só 2008 a 2010 e uns jogos de 2017) e os cartões.
+
+   Fonte que resolveria: o arquivo da Seychelles Football Federation ou o jornal Seychelles Nation.
+7. **Onde a revisão deve olhar primeiro:**
+   - 2000: Saint Louis x Ascot, com um gol a mais de cada lado na tabela;
+   - 1994, 1995 e 1997: as tabelas que não fecham;
+   - 2016;
+   - os W.O. de 2019/20;
+   - a ordem abaixo da fase final em 2021/22 e 2022/23;
+   - a identidade dos times de distrito com os clubes (Plaisance, Bel Air, Anse Royale, Beau Vallon, Rivière Anglaise) e a do Red Star com o Red Star Defence Forces;
+   - o ogol: troca o mando em 22 jogos de 2012 e 2013, não tem a 3ª rodada de 2012 e repete a 13ª de 2013.
+8. **Próxima competição:** a definir pelo agente da África.
+
+País novo: Seicheles (SEY).

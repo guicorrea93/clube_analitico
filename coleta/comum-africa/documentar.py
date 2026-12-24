@@ -26,10 +26,10 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 RAIZ = AQUI.parent.parent
 SAIDA = AQUI / "documentacao"
-LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1", "lbr-1", "eth-1", "les-1", "cta-1", "ssd-1", "mri-1", "cha-1", "eri-1", "stp-1", "dji-1", "som-1"]
+LIGAS: list[str] = ["egy-1", "mar-1", "tun-1", "alg-1", "rsa-1", "nga-1", "gha-1", "cmr-1", "tan-1", "ang-1", "cod-1", "sdn-1", "mli-1", "civ-1", "lby-1", "cgo-1", "zam-1", "gui-1", "mtn-1", "bot-1", "sen-1", "ken-1", "uga-1", "moz-1", "tog-1", "nig-1", "swz-1", "bfa-1", "cpv-1", "ben-1", "gab-1", "com-1", "gam-1", "eqg-1", "mad-1", "gnb-1", "rwa-1", "zim-1", "nam-1", "mwi-1", "sle-1", "bdi-1", "lbr-1", "eth-1", "les-1", "cta-1", "ssd-1", "mri-1", "cha-1", "eri-1", "stp-1", "dji-1", "som-1", "sey-1"]
 PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1": "alg", "rsa-1": "rsa", "nga-1": "nga", "gha-1": "gha",
                        "cmr-1": "cmr", "tan-1": "tan", "ang-1": "ang", "cod-1": "cod",
-                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi", "lbr-1": "lbr", "eth-1": "eth", "les-1": "les", "cta-1": "cta", "ssd-1": "ssd", "mri-1": "mri", "cha-1": "cha", "eri-1": "eri", "stp-1": "stp", "dji-1": "dji", "som-1": "som"}
+                       "sdn-1": "sdn", "mli-1": "mli", "civ-1": "civ", "lby-1": "lby", "cgo-1": "cgo", "zam-1": "zam", "gui-1": "gui", "mtn-1": "mtn", "bot-1": "bot", "sen-1": "sen", "ken-1": "ken", "uga-1": "uga", "moz-1": "moz", "tog-1": "tog", "nig-1": "nig", "swz-1": "swz", "bfa-1": "bfa", "cpv-1": "cpv", "ben-1": "ben", "gab-1": "gab", "com-1": "com", "gam-1": "gam", "eqg-1": "eqg", "mad-1": "mad", "gnb-1": "gnb", "rwa-1": "rwa", "zim-1": "zim", "nam-1": "nam", "mwi-1": "mwi", "sle-1": "sle", "bdi-1": "bdi", "lbr-1": "lbr", "eth-1": "eth", "les-1": "les", "cta-1": "cta", "ssd-1": "ssd", "mri-1": "mri", "cha-1": "cha", "eri-1": "eri", "stp-1": "stp", "dji-1": "dji", "som-1": "som", "sey-1": "sey"}
 
 # o que falta em cada competição (manter à mão; os achados abertos da revisão entram sozinhos; a ordem geral está em
 # COMECE-AQUI.md)
@@ -1161,6 +1161,30 @@ PENDENCIAS: dict[str, list[str]] = {
         "GASCO = Kesco; Badbaado = Muqdisho FC; Jazeera SC = Mogadishu United = KIGS SC. Madbacadda = National "
         "Printing Agency vem do nome somali, do ogol e da Wikipédia en (a RSSSF não liga os dois). O Dalsan de 2003 "
         "(\"[Horseed?]\") fica separado do Horseed.",
+    ],
+    "sey-1": [
+        "De 1979 a 1996 não há jogos: de 1979 a 1987, em 1989, 1991, 1992 e 1996 só o campeão. 1988, 1990 e 1995 só "
+        "com a classificação incompleta da página: 1988 sem vitórias, empates e derrotas; 1990 sem o 10º, "
+        "\"[unknown]\"; 1995 com a linha do St. Louis que não fecha. 1994 só com os 12 primeiros dos 21 da "
+        "\"classification league\". De 1997 a 2003 (menos 2000 e 2002) e em 2016, jogos incompletos. Fonte que "
+        "resolveria: o arquivo da Seychelles Football Federation ou o Seychelles Nation.",
+        "Decisões do Guilherme (24/12, opção A em todas): começa em 1979, com o 1976 fora; a era da regionalização "
+        "(1982 a 1992) e a \"classification league\" de 1994 entram; 2019 (transição não oficial) fica fora; 2002 com o"
+        " La Passe campeão e o St Michel United co-campeão (coluna co_campeao); de 2020/21 a 2022/23 entram os "
+        "grupos, a fase final e os playoffs de baixo; os W.O. de 2019/20 ficam sem data. Fora também o play-off de "
+        "acesso de todos os anos.",
+        "2000 com uma divergência pequena, sem terceira fonte: Saint Louis e Ascot com um gol a mais de cada lado na "
+        "tabela. 2008: o St Michel x Foresters (\"later awarded 2-0?\") fica no 2-1, com que a tabela fecha. 2016: a "
+        "tabela é \"based on known results\"; faltam 7 jogos e os 10 W.O. do Plaisance no returno, que vêm sem o mando."
+        " 2021/22 e 2022/23: a ordem abaixo da fase final sai da posição no playoff de baixo e dos pontos.",
+        "Artilheiros com duas fontes em 2 anos (2006 e 2008; COD1-009); autores dos gols só em 2008, 2009, 2010 e em "
+        "uns jogos de 2017; cartões, nenhum.",
+        "Identidade a conferir: os times de distrito dos anos 1980 estão juntos aos clubes de mesmo nome (Saint "
+        "Louis, Plaisance, Bel Air, Beau Vallon, Rivière Anglaise, Anse Royale); a exceção é o Mont Fleuri, separado "
+        "do Foresters e do Mont Fleuri FC. Saint Louis FC, Sunshine SC e Saint Louis Suns United separados. Red Star "
+        "de Anse-aux-Pins separado do Red Star Defence Forces (= Defence Forces FC). Super Magic Brothers = SMB; "
+        "Saint John Bosco = Bosco FC. O ogol troca o mando em 22 jogos (2012 e 2013), não tem a 3ª rodada de 2012 e "
+        "repete a 13ª de 2013.",
     ],
 }
 

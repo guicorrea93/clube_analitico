@@ -1,0 +1,581 @@
+partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
+2008-0001,Super Magic Brothers,Colin Laporte,50,,normal,RSSSF
+2008-0001,Anse Réunion FC,Yelvanny Rose,18,,normal,RSSSF
+2008-0002,Saint Michel United,Philip Zialor,61,,normal,RSSSF
+2008-0002,Saint Michel United,Michel Ange Tall,63,,normal,RSSSF
+2008-0002,Foresters,Alpha Baldé,74,,normal,RSSSF
+2008-0003,Saint Louis Suns United,Bibi,54,,normal,RSSSF
+2008-0003,Plaisance FC,Andy Mougal,8,,normal,RSSSF
+2008-0003,Plaisance FC,Andy Mougal,45,,normal,RSSSF
+2008-0003,Plaisance FC,Eddy Samedi,38,,normal,RSSSF
+2008-0004,La Passe FC,Asman Abdou,,,normal,RSSSF
+2008-0005,Saint Michel United,Philip Zialor,18,,normal,RSSSF
+2008-0005,Saint Michel United,Philip Zialor,30,,normal,RSSSF
+2008-0005,Saint Michel United,Don Anacoura,40,,normal,RSSSF
+2008-0005,Saint Michel United,Pascal Razakanantenaina,53,,penalti,RSSSF
+2008-0005,Saint Michel United,Darrel Lesperance,90,,normal,RSSSF
+2008-0006,Foresters,Aaron Jean,40,,normal,RSSSF
+2008-0006,Foresters,Denis Zialor,49,,normal,RSSSF
+2008-0006,Foresters,Francis Nourrice,51,,normal,RSSSF
+2008-0007,Anse Réunion FC,Ricky Rose,30,,penalti,RSSSF
+2008-0007,Saint Michel United,Philip Zialor,27,,normal,RSSSF
+2008-0007,Saint Michel United,Pascal Razakanantenaina,49,,normal,RSSSF
+2008-0008,Saint Louis Suns United,Jonathan Mbanze,49,,normal,RSSSF
+2008-0008,Saint Louis Suns United,Jonathan Mbanze,86,,normal,RSSSF
+2008-0009,Light Stars,Senky Vidot,,,normal,RSSSF
+2008-0010,Plaisance FC,Eddy Samedi,61,,normal,RSSSF
+2008-0010,Light Stars,Senky Vidot,4,,normal,RSSSF
+2008-0010,Light Stars,Bertrand Esther,29,,penalti,RSSSF
+2008-0011,Anse Réunion FC,James Omondy,,,normal,RSSSF
+2008-0011,Anse Réunion FC,Yelvanny Rose,,,normal,RSSSF
+2008-0011,Light Stars,Magnifique Ndikumana,,,normal,RSSSF
+2008-0012,Saint Louis Suns United,Jonathan Mbanze,45,,normal,RSSSF
+2008-0012,Saint Louis Suns United,Jonathan Mbanze,77,,normal,RSSSF
+2008-0012,Saint Louis Suns United,Trevor Poiret,52,,normal,RSSSF
+2008-0012,Saint Louis Suns United,Fabien Cadeau,54,,normal,RSSSF
+2008-0012,Saint Louis Suns United,Denis Barbé,70,,normal,RSSSF
+2008-0013,Saint Michel United,Don Anacoura,30,,normal,RSSSF
+2008-0013,Saint Michel United,Philip Zialor,57,,normal,RSSSF
+2008-0013,Saint Michel United,Philip Zialor,90,,normal,RSSSF
+2008-0013,Saint Michel United,Pascal Razakanantenaina,75,,normal,RSSSF
+2008-0013,Saint Michel United,Pascal Razakanantenaina,83,,normal,RSSSF
+2008-0013,Saint Michel United,Nelson Laurence,85,,normal,RSSSF
+2008-0013,Saint Michel United,Nelson Laurence,90,,normal,RSSSF
+2008-0014,La Passe FC,Asman Abdou,,,normal,RSSSF
+2008-0015,Foresters,Alpha Baldé,28,,normal,RSSSF
+2008-0015,Foresters,Jason Denise,66,,normal,RSSSF
+2008-0015,Super Magic Brothers,Gerald Basset,75,,normal,RSSSF
+2008-0016,Anse Réunion FC,Jude Bibi,,,normal,RSSSF
+2008-0016,Saint Louis Suns United,Jonathan Bibi,,,normal,RSSSF
+2008-0016,Saint Louis Suns United,Ryan Antat,,,normal,RSSSF
+2008-0017,Light Stars,Renick Esther,,,normal,RSSSF
+2008-0018,La Passe FC,Eric Rajaobery,36,,normal,RSSSF
+2008-0018,La Passe FC,Asman Abdou,52,,normal,RSSSF
+2008-0021,Anse Réunion FC,Zablon Amanaka,,,normal,RSSSF
+2008-0022,Foresters,Aaron Jean,58,,normal,RSSSF
+2008-0022,Foresters,Ian Mellie,83,,normal,RSSSF
+2008-0022,Light Stars,Ismaël Nutumbera,30,,normal,RSSSF
+2008-0022,Light Stars,Magnifique Ndikumana,38,,normal,RSSSF
+2008-0022,Light Stars,Renick Esther,49,,normal,RSSSF
+2008-0023,Saint Louis Suns United,Jinathan Mbanze,30,,normal,RSSSF
+2008-0023,Saint Louis Suns United,Denis Barbé,58,,normal,RSSSF
+2008-0023,Saint Louis Suns United,Freddy Andosango,66,,normal,RSSSF
+2008-0023,Saint Louis Suns United,Trevor Poiret,90,2,normal,RSSSF
+2008-0023,Saint Louis Suns United,Ryan Antat,90,4,normal,RSSSF
+2008-0026,Anse Réunion FC,Jocelyn,,,normal,RSSSF
+2008-0026,Anse Réunion FC,Jude Bibi,,,normal,RSSSF
+2008-0026,Foresters,Francis Nourrice,,,normal,RSSSF
+2008-0027,Super Magic Brothers,Marcus Labiche,21,,normal,RSSSF
+2008-0027,Super Magic Brothers,Marcus Labiche,31,,normal,RSSSF
+2008-0027,Super Magic Brothers,Marcus Labiche,46,,normal,RSSSF
+2008-0027,Super Magic Brothers,Colin Laporte,48,,normal,RSSSF
+2008-0027,Super Magic Brothers,Colin Laporte,50,,normal,RSSSF
+2008-0027,Super Magic Brothers,Colin Laporte,81,,normal,RSSSF
+2008-0029,Super Magic Brothers,David Dorby,,,normal,RSSSF
+2008-0030,Saint Louis Suns United,Jonathan Mbanze,5,,normal,RSSSF
+2008-0030,Saint Louis Suns United,Jonathan Mbanze,26,,normal,RSSSF
+2008-0030,Saint Louis Suns United,Jonathan Mbanze,30,,normal,RSSSF
+2008-0030,Saint Louis Suns United,Jonathan Mbanze,68,,normal,RSSSF
+2008-0030,Saint Louis Suns United,Jimmy Radafison,24,,normal,RSSSF
+2008-0030,Saint Louis Suns United,Trevor Poiret,39,,normal,RSSSF
+2008-0030,Saint Louis Suns United,Freddy Andosango,52,,normal,RSSSF
+2008-0032,Plaisance FC,Andy Mougal,25,,normal,RSSSF
+2008-0032,Plaisance FC,Alain Alexis,75,,normal,RSSSF
+2008-0032,La Passe FC,Judicael Mohisoa,35,,normal,RSSSF
+2008-0033,Anse Réunion FC,Aseke Milison,,,normal,RSSSF
+2008-0033,Anse Réunion FC,Aseke Milison,,,normal,RSSSF
+2008-0034,Saint Michel United,Philip Zialor,11,,normal,RSSSF
+2008-0034,Saint Michel United,Philip Zialor,80,,normal,RSSSF
+2008-0034,Anse Réunion FC,Aseke Milison,60,,normal,RSSSF
+2008-0035,La Passe FC,Asman Abdou,,,normal,RSSSF
+2008-0035,La Passe FC,Melvin Uranie,,,normal,RSSSF
+2008-0035,Saint Louis Suns United,Jimmy Radafison,,,normal,RSSSF
+2008-0036,Saint Michel United,Philip Zialor,,,normal,RSSSF
+2008-0036,Saint Michel United,Philip Zialor,,,normal,RSSSF
+2008-0036,Saint Michel United,Philip Zialor,,,normal,RSSSF
+2008-0036,Saint Michel United,Pascal Razakanantenaina,,,normal,RSSSF
+2008-0036,Saint Michel United,Pascal Razakanantenaina,,,normal,RSSSF
+2008-0036,Saint Michel United,Don Anacoura,,,normal,RSSSF
+2008-0036,Saint Michel United,Don Anacoura,,,normal,RSSSF
+2008-0036,Saint Michel United,Leeroy Corallie,,,normal,RSSSF
+2008-0038,La Passe FC,Eric Rajaobery,,,normal,RSSSF
+2008-0038,La Passe FC,Eric Rajaobery,,,normal,RSSSF
+2008-0038,Plaisance FC,Andy Mougal,,,normal,RSSSF
+2008-0041,Anse Réunion FC,Yelvanny Rose,64,,normal,RSSSF
+2008-0041,La Passe FC,Norris Ladouce,15,,normal,RSSSF
+2008-0041,La Passe FC,Bruno Saindina,20,,normal,RSSSF
+2008-0042,Saint Louis Suns United,Trevor Poiret,85,,normal,RSSSF
+2008-0042,Saint Michel United,Don Anacoura,18,,normal,RSSSF
+2008-0042,Saint Michel United,Henny Dufresne,38,,normal,RSSSF
+2008-0043,Light Stars,Rennick Esther,,,normal,RSSSF
+2008-0043,Light Stars,Rennick Esther,,,normal,RSSSF
+2008-0043,Light Stars,Kenneth Radegonde,,,normal,RSSSF
+2008-0043,Light Stars,Bertrand Esther,,,normal,RSSSF
+2008-0043,Light Stars,Jerry Bristol,,,normal,RSSSF
+2008-0043,Plaisance FC,Andy Mougal,,,normal,RSSSF
+2008-0043,Plaisance FC,Ralid,,,penalti,RSSSF
+2008-0043,Plaisance FC,Robert Suzette,,,normal,RSSSF
+2008-0044,Saint Louis Suns United,Jonathan Mbanze,36,,normal,RSSSF
+2008-0044,Saint Louis Suns United,Jonathan Mbanze,40,,normal,RSSSF
+2008-0044,Anse Réunion FC,Milison Yiasere,13,,normal,RSSSF
+2008-0045,Saint Michel United,Pascal Razakanantenaina,19,,normal,RSSSF
+2008-0045,Saint Michel United,Pascal Razakanantenaina,28,,normal,RSSSF
+2008-0045,Saint Michel United,Don Anacoura,49,,normal,RSSSF
+2008-0045,Saint Michel United,Don Anacoura,79,,normal,RSSSF
+2008-0046,La Passe FC,Eric Rajaobery,,,normal,RSSSF
+2008-0046,La Passe FC,Norris Ladouce,,,normal,RSSSF
+2008-0046,La Passe FC,Norris Ladouce,,,normal,RSSSF
+2008-0046,Foresters,Roland Antat,,,normal,RSSSF
+2008-0046,Foresters,Denis Zialor,,,normal,RSSSF
+2008-0047,Super Magic Brothers,Marcelin Joseph,49,,normal,RSSSF
+2008-0047,Super Magic Brothers,Rannes Vel,90,,normal,RSSSF
+2008-0048,Plaisance FC,Kenny Marie,44,,normal,RSSSF
+2008-0048,Plaisance FC,Darrel Pouponneau,60,,normal,RSSSF
+2008-0048,Anse Réunion FC,Jocelyn,45,,normal,RSSSF
+2008-0048,Anse Réunion FC,Jocelyn,85,,normal,RSSSF
+2008-0048,Anse Réunion FC,Armantal Ernesta,66,,normal,RSSSF
+2008-0048,Anse Réunion FC,Jude Bibi,88,,normal,RSSSF
+2008-0048,Anse Réunion FC,Gwada Sylla,90,,normal,RSSSF
+2008-0050,Foresters,Denis Zialor,47,,penalti,RSSSF
+2008-0050,Anse Réunion FC,Milison Niasere,13,,normal,RSSSF
+2008-0050,Anse Réunion FC,Milison Niasere,32,,normal,RSSSF
+2008-0051,Plaisance FC,Andy Mougal,1,,normal,RSSSF
+2008-0051,Saint Michel United,Alfredo Manou,27,,normal,RSSSF
+2008-0051,Saint Michel United,Alfredo Manou,63,,normal,RSSSF
+2008-0051,Saint Michel United,Don Anacoura,32,,normal,RSSSF
+2008-0051,Saint Michel United,Don Anacoura,45,,normal,RSSSF
+2008-0051,Saint Michel United,Don Anacoura,72,,penalti,RSSSF
+2008-0051,Saint Michel United,Alex Nibourette,39,,normal,RSSSF
+2008-0051,Saint Michel United,Philip Zialor,52,,normal,RSSSF
+2008-0051,Saint Michel United,Philip Zialor,79,,normal,RSSSF
+2008-0051,Saint Michel United,Philip Zialor,90,,normal,RSSSF
+2008-0051,Saint Michel United,Leeroy Corallie,81,,normal,RSSSF
+2008-0052,La Passe FC,Bruno Saindina,3,,normal,RSSSF
+2008-0052,La Passe FC,Achille Henriette,79,,normal,RSSSF
+2008-0052,Saint Michel United,Godfrey Denis,30,,penalti,RSSSF
+2008-0055,Super Magic Brothers,Kevin Quatre,23,,normal,RSSSF
+2008-0055,Super Magic Brothers,Ranes Vel,68,,normal,RSSSF
+2008-0055,Anse Réunion FC,Yelvanny Rose,63,,normal,RSSSF
+2008-0055,Anse Réunion FC,Yelvanny Rose,85,,normal,RSSSF
+2008-0056,Light Stars,Bertrand Esther,,,penalti,RSSSF
+2008-0056,Light Stars,Bertrand Esther,90,,normal,RSSSF
+2008-0056,La Passe FC,Assam Abdou,,,normal,RSSSF
+2008-0057,Saint Michel United,Philip Zialor,66,,normal,RSSSF
+2008-0057,Saint Michel United,Philip Zialor,78,,normal,RSSSF
+2008-0057,Saint Michel United,Pascal Razakanantenaina,90,,normal,RSSSF
+2008-0057,Foresters,Norvil Gaspard,75,,normal,RSSSF
+2008-0058,Saint Louis Suns United,Jonathan Mbanze,8,,normal,RSSSF
+2008-0058,Saint Louis Suns United,Denis Barbé,23,,normal,RSSSF
+2008-0058,Saint Louis Suns United,Yannick Charlette,45,,normal,RSSSF
+2008-0058,Saint Louis Suns United,Nerrick Athanase,70,,normal,RSSSF
+2008-0059,Saint Michel United,Don Anacoura,60,,normal,RSSSF
+2008-0060,Plaisance FC,Rhalida,36,,penalti,RSSSF
+2008-0060,Plaisance FC,Eddy Samedi,52,,normal,RSSSF
+2008-0060,Foresters,Aaron Jean,30,,normal,RSSSF
+2008-0061,Saint Louis Suns United,Jonathan Mbanze,73,,normal,RSSSF
+2008-0061,Saint Louis Suns United,Yannick Charlette,84,,normal,RSSSF
+2008-0062,Anse Réunion FC,Zablon Amanaka,20,,normal,RSSSF
+2008-0062,Anse Réunion FC,Roderick Rose,28,,normal,RSSSF
+2008-0062,Anse Réunion FC,Yelvanny Rose,63,,normal,RSSSF
+2008-0062,Light Stars,Jerry Bristol,12,,normal,RSSSF
+2008-0062,Light Stars,Evans Esther,14,,normal,RSSSF
+2008-0062,Light Stars,Magnifique Ndikumana,78,,normal,RSSSF
+2008-0064,Saint Louis Suns United,Trevor Poiret,9,,normal,RSSSF
+2008-0064,Saint Louis Suns United,Trevor Poiret,56,,normal,RSSSF
+2008-0064,Saint Louis Suns United,Trevor Poiret,66,,normal,RSSSF
+2008-0064,Saint Louis Suns United,Jonathan Mbanze,24,,normal,RSSSF
+2008-0064,Saint Louis Suns United,Jonathan Mbanze,37,,normal,RSSSF
+2008-0064,Saint Louis Suns United,Jonathan Mbanze,76,,normal,RSSSF
+2008-0064,Saint Louis Suns United,Eddie Bistoé,86,,normal,RSSSF
+2008-0064,Saint Louis Suns United,Jonathan Bibi,87,,penalti,RSSSF
+2008-0064,Foresters,Alpha Baldé,22,,normal,RSSSF
+2008-0064,Foresters,Alpha Baldé,77,,normal,RSSSF
+2008-0065,Light Stars,Hughes Jeanne,,,normal,RSSSF
+2008-0066,Saint Michel United,Philip Zialor,27,,normal,RSSSF
+2008-0066,Saint Michel United,Laurence,64,,normal,RSSSF
+2008-0066,Anse Réunion FC,Yelvanny Rose,12,,normal,RSSSF
+2008-0067,Light Stars,Vincent Randriamantha,10,,normal,RSSSF
+2008-0067,Light Stars,Vincent Randriamantha,32,,normal,RSSSF
+2008-0067,Light Stars,Kenneth Radegonde,88,,normal,RSSSF
+2008-0067,Plaisance FC,Etienne Jean,15,,normal,RSSSF
+2008-0067,Plaisance FC,Dean Rath,90,,normal,RSSSF
+2008-0068,Super Magic Brothers,Marty Fanny,76,,normal,RSSSF
+2008-0068,Super Magic Brothers,Yannick Julie,88,,normal,RSSSF
+2008-0068,Foresters,Ian Mellie,45,,normal,RSSSF
+2008-0068,Foresters,Ian Mellie,66,,normal,RSSSF
+2008-0069,Saint Michel United,Don Anacoura,9,,normal,RSSSF
+2008-0069,Saint Michel United,Nelson Laurence,43,,normal,RSSSF
+2008-0070,Anse Réunion FC,Milison Niasere,,,normal,RSSSF
+2008-0072,Saint Louis Suns United,Jonathan Mbanze,27,,normal,RSSSF
+2008-0072,Saint Louis Suns United,Jonathan Mbanze,80,,normal,RSSSF
+2008-0072,Saint Louis Suns United,Yannick Charlette,57,,normal,RSSSF
+2008-0072,Saint Louis Suns United,Trevor Poiret,64,,normal,RSSSF
+2008-0072,Saint Louis Suns United,Denis Barbé,77,,normal,RSSSF
+2008-0072,Anse Réunion FC,Milison Niasere,5,,normal,RSSSF
+2008-0072,Anse Réunion FC,Milison Niasere,7,,normal,RSSSF
+2008-0072,Anse Réunion FC,Yelvanny Rose,29,,normal,RSSSF
+2008-0073,Saint Michel United,Pascal Razakanantenaina,25,,normal,RSSSF
+2008-0073,Saint Michel United,Pascal Razakanantenaina,26,,normal,RSSSF
+2008-0073,Saint Michel United,Pascal Razakanantenaina,69,,normal,RSSSF
+2008-0073,Saint Michel United,Leeroy Corallie,83,,normal,RSSSF
+2008-0073,Light Stars,Magnifique Ndikumana,66,,penalti,RSSSF
+2008-0073,Light Stars,Magnifique Ndikumana,90,,penalti,RSSSF
+2008-0074,Super Magic Brothers,Colin Laporte,22,,normal,RSSSF
+2008-0074,Super Magic Brothers,Colin Laporte,57,,normal,RSSSF
+2008-0074,Plaisance FC,Eddy Samedi,12,,normal,RSSSF
+2008-0074,Plaisance FC,Eddy Samedi,32,,normal,RSSSF
+2008-0075,Light Stars,Collin Esther,14,,normal,RSSSF
+2008-0075,Light Stars,Patrick Ramsamimanana,38,,normal,RSSSF
+2008-0076,Anse Réunion FC,Milison Niasere,45,,normal,RSSSF
+2008-0076,Anse Réunion FC,Milison Niasere,90,,normal,RSSSF
+2008-0076,Anse Réunion FC,Brian Dorby,74,,normal,RSSSF
+2008-0076,Plaisance FC,Andy Mougal,19,,normal,RSSSF
+2008-0076,Plaisance FC,Andy Mougal,90,,normal,RSSSF
+2008-0077,Saint Louis Suns United,Yannick Charlette,4,,normal,RSSSF
+2008-0077,Saint Louis Suns United,Trevor Poiret,25,,normal,RSSSF
+2008-0077,Saint Louis Suns United,Trevor Poiret,69,,normal,RSSSF
+2008-0077,Saint Louis Suns United,Rodney Stravens,90,,contra,RSSSF
+2008-0077,Super Magic Brothers,Colin Laporte,27,,normal,RSSSF
+2008-0078,La Passe FC,Achille Henriette,49,,normal,RSSSF
+2008-0078,La Passe FC,Achille Henriette,78,,penalti,RSSSF
+2008-0078,La Passe FC,Asman Abdou,69,,normal,RSSSF
+2008-0078,Saint Michel United,Don Anacoura,3,,normal,RSSSF
+2008-0078,Saint Michel United,Don Laramé,51,,normal,RSSSF
+2008-0079,Anse Réunion FC,Milison Niasere,30,,normal,RSSSF
+2008-0081,La Passe FC,Hamed Adrienne,23,,normal,RSSSF
+2008-0081,La Passe FC,Asman Abdou,44,,normal,RSSSF
+2008-0081,La Passe FC,Bruno Saindina,64,,normal,RSSSF
+2008-0081,La Passe FC,Achille Henriette,90,,normal,RSSSF
+2008-0081,Super Magic Brothers,Kevin Quatre,26,,penalti,RSSSF
+2008-0082,Saint Louis Suns United,Yannick Charlette,22,,normal,RSSSF
+2008-0082,Saint Louis Suns United,Yannick Charlette,62,,normal,RSSSF
+2008-0082,Light Stars,Joel Esther,46,,normal,RSSSF
+2008-0082,Light Stars,Vincent Randriamanantena,65,,normal,RSSSF
+2008-0083,La Passe FC,Steven Gomme,25,,normal,RSSSF
+2008-0083,La Passe FC,Eric Rajaobery,31,,normal,RSSSF
+2008-0083,La Passe FC,Rick Bibi,70,,normal,RSSSF
+2008-0083,La Passe FC,Collin Bibi,76,,normal,RSSSF
+2008-0083,Super Magic Brothers,Yannick Julie,50,,normal,RSSSF
+2008-0083,Super Magic Brothers,Gerard Basset,54,,normal,RSSSF
+2008-0083,Super Magic Brothers,Gerard Basset,90,1,normal,RSSSF
+2008-0083,Super Magic Brothers,Rannes Vel,79,,normal,RSSSF
+2009-0001,Saint Michel United,Francis Nourrice,17,,normal,RSSSF
+2009-0001,Saint Michel United,Nestor Benahovy,72,,penalti,RSSSF
+2009-0001,Saint Michel United,Don Anacoura,84,,normal,RSSSF
+2009-0001,Saint Michel United,Pascal,90,,normal,RSSSF
+2009-0001,Northern Dynamo,Collin Marie,60,,normal,RSSSF
+2009-0002,Light Stars,Warren Esther,,,normal,RSSSF
+2009-0002,Light Stars,Warren Esther,,,normal,RSSSF
+2009-0003,Anse Réunion FC,Milison Niasere,43,,normal,RSSSF
+2009-0005,Saint Louis Suns United,Rijaniaina Hasinarivola,16,,normal,RSSSF
+2009-0005,Saint Louis Suns United,Rijaniaina Hasinarivola,84,,normal,RSSSF
+2009-0005,Saint Louis Suns United,Mervin Mathiot,29,,normal,RSSSF
+2009-0006,Light Stars,Andrew Jean,,,normal,RSSSF
+2009-0006,La Passe FC,Asman Abdou,,,normal,RSSSF
+2009-0007,Super Magic Brothers,Andy Samedi,22,,normal,RSSSF
+2009-0007,Super Magic Brothers,Andy Samedi,62,,normal,RSSSF
+2009-0007,Super Magic Brothers,Rodney Stravens,33,,normal,RSSSF
+2009-0008,Anse Réunion FC,Yelvanny Rose,53,,normal,RSSSF
+2009-0008,Anse Réunion FC,Yelvanny Rose,67,,normal,RSSSF
+2009-0008,Saint Michel United,Francis Nourrice,5,,normal,RSSSF
+2009-0008,Saint Michel United,Philip Zialor,39,,normal,RSSSF
+2009-0008,Saint Michel United,Philip Zialor,60,,normal,RSSSF
+2009-0008,Saint Michel United,Philip Zialor,73,,normal,RSSSF
+2009-0009,Saint Michel United,Pascal,9,,normal,RSSSF
+2009-0009,Saint Michel United,Pascal,72,,normal,RSSSF
+2009-0009,Saint Michel United,Dereck Agathine,13,,normal,RSSSF
+2009-0009,Saint Michel United,Alex Nibourette,31,,normal,RSSSF
+2009-0009,Saint Michel United,Philip Zialor,32,,normal,RSSSF
+2009-0009,Foresters,Ian Mellie,88,,normal,RSSSF
+2009-0010,Super Magic Brothers,Collin Laporte,6,,normal,RSSSF
+2009-0010,Super Magic Brothers,Andy Samedi,36,,normal,RSSSF
+2009-0010,Northern Dynamo,Asman Todisoa,16,,normal,RSSSF
+2009-0010,Northern Dynamo,Evans Télémaque,49,,normal,RSSSF
+2009-0012,La Passe FC,Asman Abdou,,,normal,RSSSF
+2009-0014,Super Magic Brothers,David Dorby,,,normal,RSSSF
+2009-0014,Super Magic Brothers,Andy Samedi,,,normal,RSSSF
+2009-0015,Northern Dynamo,Asman Todisoa,34,,normal,RSSSF
+2009-0015,La Passe FC,Ahmed Adrienne,56,,normal,RSSSF
+2009-0017,Light Stars,Senky Vidot,45,,normal,RSSSF
+2009-0017,Light Stars,Warren Esther,77,,normal,RSSSF
+2009-0017,Light Stars,Patrick Rasamimanana,,,normal,RSSSF
+2009-0018,Northern Dynamo,Steve Henriette,22,,penalti,RSSSF
+2009-0018,Northern Dynamo,Evans Télémaque,49,,normal,RSSSF
+2009-0018,Anse Réunion FC,Yelvanny Rose,84,,penalti,RSSSF
+2009-0019,Saint Louis Suns United,Jimmy Radafison,61,,normal,RSSSF
+2009-0019,Saint Michel United,Alex Nibourette,4,,normal,RSSSF
+2009-0019,Saint Michel United,Don Anacoura,10,,normal,RSSSF
+2009-0019,Saint Michel United,Francis Nourrice,,,normal,RSSSF
+2009-0019,Saint Michel United,Philip Zialor,49,,normal,RSSSF
+2009-0020,La Passe FC,Eric Rajaobery,,,penalti,RSSSF
+2009-0020,La Passe FC,Archille Henriette,,,normal,RSSSF
+2009-0020,Super Magic Brothers,Marty Fanny,,,normal,RSSSF
+2009-0021,Super Magic Brothers,Rodney Stravens,83,,normal,RSSSF
+2009-0021,Saint Louis Suns United,Wilnes Brutus,25,,normal,RSSSF
+2009-0021,Saint Louis Suns United,Wilnes Brutus,65,,normal,RSSSF
+2009-0021,Saint Louis Suns United,Wilnes Brutus,90,2,normal,RSSSF
+2009-0021,Saint Louis Suns United,Andy Mougal,55,,normal,RSSSF
+2009-0022,Saint Michel United,Nelson Laurence,10,,normal,RSSSF
+2009-0022,Saint Michel United,Don Anacoura,79,,penalti,RSSSF
+2009-0022,La Passe FC,Asman Abdou,21,,normal,RSSSF
+2009-0022,La Passe FC,Hubert Ernesta,44,,normal,RSSSF
+2009-0023,Light Stars,Rennick Esther,,,normal,RSSSF
+2009-0023,Light Stars,Rennick Esther,,,normal,RSSSF
+2009-0023,Light Stars,Rennick Esther,,,normal,RSSSF
+2009-0023,Light Stars,Andrew Jean,,,penalti,RSSSF
+2009-0023,Light Stars,Andrew Jean,,,normal,RSSSF
+2009-0023,Light Stars,Warren Esther,,,normal,RSSSF
+2009-0023,Light Stars,Colin Esther,,,normal,RSSSF
+2009-0024,Anse Réunion FC,Yelvanny Rose,,,normal,RSSSF
+2009-0024,Anse Réunion FC,Milison Niasere,,,normal,RSSSF
+2009-0024,Foresters,Derrick Figaro,,,normal,RSSSF
+2009-0024,Foresters,Roland Antat,,,normal,RSSSF
+2009-0025,Super Magic Brothers,Evans Samedi,,,normal,RSSSF
+2009-0025,Saint Michel United,Pascal,70,,normal,RSSSF
+2009-0025,Saint Michel United,Francis Nourrice,76,,normal,RSSSF
+2009-0026,Foresters,Ian Mellie,61,,normal,RSSSF
+2009-0027,Saint Louis Suns United,Yannick Charlette,21,,normal,RSSSF
+2009-0027,La Passe FC,Bruno Saindini,28,,normal,RSSSF
+2009-0028,Anse Réunion FC,Yelvanny Rose,,,normal,RSSSF
+2009-0028,Anse Réunion FC,Jocelyn,,,normal,RSSSF
+2009-0029,Foresters,Ina Mellie,3,,normal,RSSSF
+2009-0029,La Passe FC,Bruno Saindina,24,,penalti,RSSSF
+2009-0029,La Passe FC,Bruno Saindina,61,,normal,RSSSF
+2009-0029,La Passe FC,Eric Rajaobery,25,,normal,RSSSF
+2009-0029,La Passe FC,Hubert Ernesta,49,,normal,RSSSF
+2009-0029,La Passe FC,Archille Henriette,60,,normal,RSSSF
+2009-0030,Northern Dynamo,Asman Todisoa,85,,normal,RSSSF
+2009-0030,Northern Dynamo,Asman Todisoa,88,,normal,RSSSF
+2009-0030,Saint Michel United,Leeroy Corallie,22,,normal,RSSSF
+2009-0030,Saint Michel United,Don Anacoura,32,,normal,RSSSF
+2009-0030,Saint Michel United,Teddy Cupidon,36,,contra,RSSSF
+2009-0032,Anse Réunion FC,Jocelyn,,,normal,RSSSF
+2009-0033,Saint Louis Suns United,Jonathan Bibi,88,,normal,RSSSF
+2009-0033,Northern Dynamo,Jonathan Bibi,81,,contra,RSSSF
+2009-0034,Saint Michel United,Philip Zialor,71,,normal,RSSSF
+2009-0035,Super Magic Brothers,Che Dorasamy,30,,normal,RSSSF
+2009-0035,Super Magic Brothers,Che Dorasamy,61,,normal,RSSSF
+2009-0035,Foresters,Leeroy Gomme,29,,normal,RSSSF
+2009-0037,Northern Dynamo,Damien Damoo,10,,normal,RSSSF
+2009-0037,Northern Dynamo,Asman Todisoa,81,,normal,RSSSF
+2009-0037,Northern Dynamo,Asman Todisoa,90,,normal,RSSSF
+2009-0037,Super Magic Brothers,Colin Laporte,56,,normal,RSSSF
+2009-0037,Super Magic Brothers,Che Dorasamy,61,,penalti,RSSSF
+2009-0038,Foresters,Jason Fred,12,,normal,RSSSF
+2009-0038,Saint Michel United,Leeroy Corallie,9,,normal,RSSSF
+2009-0038,Saint Michel United,Don Anacoura,25,,normal,RSSSF
+2009-0038,Saint Michel United,Julio Toulon,36,,contra,RSSSF
+2009-0038,Saint Michel United,Godfrey Denis,81,,normal,RSSSF
+2009-0039,Saint Louis Suns United,Alpha Baldé,,,normal,RSSSF
+2009-0039,Saint Louis Suns United,Jude Nancy,,,normal,RSSSF
+2009-0040,Anse Réunion FC,Francisco Ramsy,,,normal,RSSSF
+2009-0041,Saint Michel United,Don Anacoura,11,,normal,RSSSF
+2009-0041,Saint Michel United,Don Anacoura,42,,normal,RSSSF
+2009-0041,Saint Michel United,Francis Nourrice,35,,normal,RSSSF
+2009-0041,Saint Michel United,Alex Nibourette,73,,normal,RSSSF
+2009-0041,Saint Michel United,Leeroy Corallie,85,,normal,RSSSF
+2009-0041,Light Stars,Renick Esther,67,,normal,RSSSF
+2009-0042,Saint Louis Suns United,Wilnes Brutus,76,,normal,RSSSF
+2009-0042,Saint Louis Suns United,Yannick Charlette,81,,normal,RSSSF
+2009-0043,Super Magic Brothers,Rodney Stravens,33,,normal,RSSSF
+2009-0043,Super Magic Brothers,Marcus Labiche,57,,normal,RSSSF
+2009-0043,Anse Réunion FC,Yelvanny Rose,69,,normal,RSSSF
+2009-0044,La Passe FC,Bruno Saindina,,,penalti,RSSSF
+2009-0044,La Passe FC,Bruno Saindina,,,normal,RSSSF
+2009-0044,La Passe FC,Colin Bibi,,,normal,RSSSF
+2009-0045,Super Magic Brothers,Gerald Basset,45,,normal,RSSSF
+2009-0045,La Passe FC,Bruno Saindina,57,,normal,RSSSF
+2009-0046,Saint Michel United,Philip Zialor,22,,normal,RSSSF
+2009-0046,Saint Michel United,Francis Nourrice,53,,normal,RSSSF
+2009-0046,Saint Louis Suns United,Trevor Poiret,87,,penalti,RSSSF
+2009-0047,Light Stars,Joel Esther,,,normal,RSSSF
+2009-0047,Light Stars,Ernesto Doway,,,normal,RSSSF
+2009-0048,Anse Réunion FC,Jocelyn,,,normal,RSSSF
+2009-0049,Saint Louis Suns United,Mervin Mathiot,6,,normal,RSSSF
+2009-0049,Saint Louis Suns United,Jude Nancy,51,,normal,RSSSF
+2009-0049,Saint Louis Suns United,Alpha Baldé,54,,normal,RSSSF
+2009-0049,Saint Louis Suns United,Wilnes Brutus,74,,normal,RSSSF
+2009-0049,Super Magic Brothers,Gerard Basset,85,,normal,RSSSF
+2009-0050,Northern Dynamo,Steve Henriette,13,,penalti,RSSSF
+2009-0050,Northern Dynamo,Evans Télémaque,14,,normal,RSSSF
+2009-0050,Northern Dynamo,Asman Todisoa,54,,normal,RSSSF
+2009-0050,Light Stars,Hugh Jeanne,1,,normal,RSSSF
+2009-0050,Light Stars,Colin Esther,67,,normal,RSSSF
+2009-0050,Light Stars,Renick Esther,75,,normal,RSSSF
+2009-0051,Anse Réunion FC,Ricky Rose,27,,penalti,RSSSF
+2009-0052,La Passe FC,Hubert Ernesta,5,,normal,RSSSF
+2009-0052,La Passe FC,Hubert Ernesta,30,,normal,RSSSF
+2009-0052,La Passe FC,Collin Bibi,,,normal,RSSSF
+2009-0052,Saint Michel United,Don Anacoura,,,penalti,RSSSF
+2009-0053,Foresters,Dean Rath,29,,penalti,RSSSF
+2009-0053,Northern Dynamo,Steve Henriette,17,,normal,RSSSF
+2009-0053,Northern Dynamo,Steve Henriette,87,,normal,RSSSF
+2009-0053,Northern Dynamo,Asman Todisoa,21,,normal,RSSSF
+2009-0054,Saint Michel United,Pascal,26,,normal,RSSSF
+2009-0054,Saint Michel United,Pascal,90,,normal,RSSSF
+2009-0054,Saint Michel United,Leeroy Corallie,45,,normal,RSSSF
+2009-0054,Saint Michel United,Leeroy Corallie,79,,normal,RSSSF
+2009-0054,Saint Michel United,Nelson Laurence,90,,normal,RSSSF
+2009-0054,Super Magic Brothers,Yannick Julie,61,,normal,RSSSF
+2009-0056,La Passe FC,Hubert Ernesta,,,normal,RSSSF
+2009-0056,La Passe FC,Asman Abdou,,,normal,RSSSF
+2009-0057,Foresters,Jean-Paul Louis-Marie,23,,normal,RSSSF
+2009-0057,Super Magic Brothers,Marty Fanny,22,,normal,RSSSF
+2009-0057,Super Magic Brothers,Marcus Labiche,26,,normal,RSSSF
+2009-0057,Super Magic Brothers,Colin Laporte,47,,normal,RSSSF
+2009-0057,Super Magic Brothers,Colin Laporte,56,,normal,RSSSF
+2009-0059,Super Magic Brothers,Kevin Quatre,56,,penalti,RSSSF
+2009-0059,Northern Dynamo,Asman Todisoa,3,,normal,RSSSF
+2009-0059,Northern Dynamo,Asman Todisoa,64,,normal,RSSSF
+2009-0059,Northern Dynamo,Evans Telemaque,48,,normal,RSSSF
+2009-0059,Northern Dynamo,Darrel Damoo,68,,normal,RSSSF
+2009-0060,Light Stars,Collin Esther,,,normal,RSSSF
+2009-0060,Light Stars,Mario Ravo,,,normal,RSSSF
+2009-0061,Light Stars,Mario Ravo,25,,normal,RSSSF
+2009-0061,Light Stars,Mario Ravo,87,,normal,RSSSF
+2009-0061,Light Stars,Mario Ravo,90,,normal,RSSSF
+2009-0061,Light Stars,Collin Esther,55,,normal,RSSSF
+2009-0062,Northern Dynamo,Steve Henriette,16,,normal,RSSSF
+2009-0062,Northern Dynamo,Asman Todisoa,34,,penalti,RSSSF
+2009-0062,Northern Dynamo,Asman Todisoa,69,,normal,RSSSF
+2009-0062,Northern Dynamo,Asman Todisoa,76,,normal,RSSSF
+2009-0062,Northern Dynamo,Francis Moumou,36,,normal,RSSSF
+2009-0062,Northern Dynamo,Francis Moumou,90,,normal,RSSSF
+2009-0062,Northern Dynamo,Collin Marie,57,,normal,RSSSF
+2009-0063,Northern Dynamo,Evans Telemaque,17,,normal,RSSSF
+2009-0063,Northern Dynamo,Evans Telemaque,69,,normal,RSSSF
+2009-0065,Super Magic Brothers,Kevin Quatre,25,,penalti,RSSSF
+2009-0065,Super Magic Brothers,Kevin Quatre,82,,normal,RSSSF
+2009-0065,Super Magic Brothers,Kilindo,54,,normal,RSSSF
+2009-0065,Super Magic Brothers,Yannick Duval,84,,normal,RSSSF
+2009-0065,Super Magic Brothers,Gerard Basset,85,,normal,RSSSF
+2009-0065,Super Magic Brothers,David Dorby,90,,normal,RSSSF
+2009-0066,Light Stars,Mario Elvis Ravo,,,normal,RSSSF
+2009-0066,Light Stars,Bertrand Esther,,,normal,RSSSF
+2009-0069,La Passe FC,Asman Abdou,,,normal,RSSSF
+2009-0069,La Passe FC,Collin Bibi,,,normal,RSSSF
+2009-0069,Anse Réunion FC,Philip Zialor,,,normal,RSSSF
+2009-0069,Anse Réunion FC,Jocelyn,,,normal,RSSSF
+2009-0070,Saint Louis Suns United,Alpha Baldé,27,,normal,RSSSF
+2009-0070,Saint Michel United,Francis Nourrice,23,,normal,RSSSF
+2009-0071,Saint Michel United,Alex Nibourette,4,,normal,RSSSF
+2009-0071,La Passe FC,Asman Abdou,25,,normal,RSSSF
+2009-0071,La Passe FC,Zablon Amanaka,48,,normal,RSSSF
+2009-0072,Anse Réunion FC,Philip Zialor,,,penalti,RSSSF
+2009-0072,Anse Réunion FC,Jocelyn,,,normal,RSSSF
+2009-0072,Anse Réunion FC,Julius Adrienne,,,normal,RSSSF
+2009-0072,Saint Louis Suns United,Trevor Poiret,2,,normal,RSSSF
+2009-0073,Saint Louis Suns United,Alpha Balde,87,,penalti,RSSSF
+2009-0073,La Passe FC,Bruno Saindini,13,,normal,RSSSF
+2009-0073,La Passe FC,Eric Rajaobery,71,,normal,RSSSF
+2009-0074,Anse Réunion FC,Milison Miasere,,,normal,RSSSF
+2009-0074,Anse Réunion FC,Francisco Ramsy,,,normal,RSSSF
+2009-0075,Saint Michel United,Pascal,34,,normal,RSSSF
+2009-0075,Saint Michel United,Pascal,35,,normal,RSSSF
+2009-0075,Saint Michel United,Francis Nourrice,67,,normal,RSSSF
+2009-0075,Saint Michel United,Nelson Laurence,90,,normal,RSSSF
+2009-0075,Saint Louis Suns United,Trevor Poiret,56,,normal,RSSSF
+2009-0075,Saint Louis Suns United,Trevor Poiret,90,,normal,RSSSF
+2009-0076,Anse Réunion FC,Philip Zialor,,,normal,RSSSF
+2009-0076,Anse Réunion FC,Milison Niasere,,,normal,RSSSF
+2009-0076,La Passe FC,Edd,,,contra,RSSSF
+2009-0076,La Passe FC,Bruno Saindini,,,normal,RSSSF
+2009-0077,Saint Louis Suns United,Trevor Poiret,32,,normal,RSSSF
+2009-0077,Saint Louis Suns United,Trevor Poiret,54,,normal,RSSSF
+2009-0077,Anse Réunion FC,Philip Zialor,3,,normal,RSSSF
+2009-0078,La Passe FC,Achille Henriette,65,,normal,RSSSF
+2009-0078,La Passe FC,Ted Esther,90,,normal,RSSSF
+2009-0078,Saint Michel United,Don Anacoura,48,,normal,RSSSF
+2009-0079,Saint Michel United,Pascal,10,,normal,RSSSF
+2009-0079,Saint Michel United,Pascal,49,,normal,RSSSF
+2009-0079,Saint Michel United,Pascal,77,,normal,RSSSF
+2009-0079,Saint Michel United,Alex Nibourette,13,,normal,RSSSF
+2009-0079,Saint Michel United,Alex Nibourette,85,,normal,RSSSF
+2009-0079,Saint Michel United,Francis Nourrice,17,,normal,RSSSF
+2009-0079,Anse Réunion FC,Philip Zialor,78,,normal,RSSSF
+2009-0080,La Passe FC,Eric Rajaobery,,,normal,RSSSF
+2009-0080,Saint Louis Suns United,Stephen Gomme,,,contra,RSSSF
+2010-0001,Saint Michel United,Wilnes Brutus,19,,normal,RSSSF
+2010-0001,Saint Michel United,Don Anacoura,31,,normal,RSSSF
+2010-0001,Saint Michel United,Don Anacoura,54,,penalti,RSSSF
+2010-0002,Saint Louis Suns United,Elijah Tamboo,50,,normal,RSSSF
+2010-0002,Saint Louis Suns United,Fabien Cadeau,56,,normal,RSSSF
+2010-0002,Saint Louis Suns United,Fabien Cadeau,57,,normal,RSSSF
+2010-0003,Anse Réunion FC,Yelvanny Rose,,,normal,RSSSF
+2010-0003,Anse Réunion FC,Philip Zialor,,,normal,RSSSF
+2010-0003,Northern Dynamo,Damien Tamboo,,,normal,RSSSF
+2010-0004,Saint Francis de Baie Lazare,Evans Esther,,,normal,RSSSF
+2010-0005,Northern Dynamo,Marcus Maria,46,,normal,RSSSF
+2010-0005,Northern Dynamo,Asman Todisoa,65,,normal,RSSSF
+2010-0005,Saint Francis de Baie Lazare,Roddy Monthy,47,,normal,RSSSF
+2010-0005,Saint Francis de Baie Lazare,Michael Payet,79,,normal,RSSSF
+2010-0006,Saint Michel United,Wilnes Brutus,3,,normal,RSSSF
+2010-0006,Saint Michel United,Wilnes Brutus,28,,normal,RSSSF
+2010-0006,Saint Michel United,Wilnes Brutus,36,,normal,RSSSF
+2010-0006,Saint Michel United,Wilnes Brutus,44,,normal,RSSSF
+2010-0006,Saint Michel United,Alex Nibourette,23,,normal,RSSSF
+2010-0006,Saint Michel United,Don Anacoura,57,,normal,RSSSF
+2010-0006,Saint Michel United,Don Anacoura,80,,normal,RSSSF
+2010-0007,Light Stars,Collin Esther,,,normal,RSSSF
+2010-0007,Light Stars,Baggio Rakotomanga,,,normal,RSSSF
+2010-0007,Light Stars,Ernesto Doway,,,normal,RSSSF
+2010-0007,Saint Roch United,Brian Ravinia,,,penalti,RSSSF
+2010-0008,La Passe FC,Achille Henriette,,,normal,RSSSF
+2010-0009,Saint Michel United,Jimmy Radafison,82,,normal,RSSSF
+2010-0009,Saint Michel United,Carl Hall,89,,normal,RSSSF
+2010-0010,Saint Louis Suns United,Andy Mougal,25,,normal,RSSSF
+2010-0010,Saint Louis Suns United,Fabien Cadeau,62,,normal,RSSSF
+2010-0010,Saint Louis Suns United,Trevor Poiret,64,,penalti,RSSSF
+2010-0010,Saint Louis Suns United,Ryan Antat,81,,normal,RSSSF
+2010-0010,Saint Louis Suns United,Ryan Antat,84,,normal,RSSSF
+2010-0011,Saint Francis de Baie Lazare,Randy Onezime,77,,normal,RSSSF
+2010-0011,Saint Francis de Baie Lazare,Robert Edmond,79,,normal,RSSSF
+2010-0011,Light Stars,Collin Esther,1,,normal,RSSSF
+2010-0012,Anse Réunion FC,Philip Zialor,,,normal,RSSSF
+2010-0012,Anse Réunion FC,Yelvanny Rose,,,normal,RSSSF
+2010-0012,La Passe FC,Eric Rajaobery,,,normal,RSSSF
+2010-0013,Northern Dynamo,Steve Henriette,44,,normal,RSSSF
+2010-0013,Northern Dynamo,Asman Todisoa,58,,normal,RSSSF
+2010-0013,Northern Dynamo,Marcus Maria,65,,normal,RSSSF
+2010-0014,Saint Michel United,Nestor Benahovy,3,,normal,RSSSF
+2010-0014,Saint Michel United,Wilnes Brutus,32,,normal,RSSSF
+2010-0014,Saint Francis de Baie Lazare,Stephane Barallon,49,,normal,RSSSF
+2010-0014,Saint Francis de Baie Lazare,Stephane Barallon,90,,normal,RSSSF
+2010-0015,Saint Louis Suns United,Denis Barbé,43,,normal,RSSSF
+2010-0015,Anse Réunion FC,Philip Zialor,14,,normal,RSSSF
+2010-0015,Anse Réunion FC,Philip Zialor,35,,normal,RSSSF
+2010-0015,Anse Réunion FC,Yelvanny Rose,70,,normal,RSSSF
+2010-0016,La Passe FC,Ted Esther,,,normal,RSSSF
+2010-0016,La Passe FC,Eric Rajaobery,,,normal,RSSSF
+2010-0016,La Passe FC,Asman Abdou,,,normal,RSSSF
+2010-0017,Saint Roch United,Nelson Renaud,58,,normal,RSSSF
+2010-0017,Saint Roch United,Steve Savy,90,4,normal,RSSSF
+2010-0017,La Passe FC,Jean-Paul Adela,30,,normal,RSSSF
+2010-0017,La Passe FC,Eric Rajaobery,55,,normal,RSSSF
+2010-0017,La Passe FC,Achille Henriette,86,,penalti,RSSSF
+2010-0018,Saint Louis Suns United,Denis Barbé,8,,normal,RSSSF
+2010-0018,Saint Louis Suns United,Kevin Quatre,21,,contra,RSSSF
+2010-0018,Saint Louis Suns United,Andy Mougal,86,,normal,RSSSF
+2010-0018,Northern Dynamo,Evans Télémaque,60,,normal,RSSSF
+2010-0018,Northern Dynamo,Evans Télémaque,67,,normal,RSSSF
+2010-0019,Saint Michel United,Wilnes Brutus,,,normal,RSSSF
+2010-0020,Anse Réunion FC,Yelvanny Rose,,,normal,RSSSF
+2010-0020,Saint Francis de Baie Lazare,Radley Monthy,,,normal,RSSSF
+2010-0021,Saint Francis de Baie Lazare,Robert Edmond,59,,penalti,RSSSF
+2010-0021,Saint Francis de Baie Lazare,Nicolas Attala,90,1,normal,RSSSF
+2010-0021,Saint Roch United,Nerrick Athanase,63,,normal,RSSSF
+2010-0022,Northern Dynamo,Evans Télémaque,43,,normal,RSSSF
+2010-0022,Northern Dynamo,Steven Henriette,54,,normal,RSSSF
+2010-0022,Northern Dynamo,Darrel Damoo,86,,normal,RSSSF
+2010-0022,La Passe FC,Melvin Uranie,9,,normal,RSSSF
+2010-0022,La Passe FC,Asman Abdou,64,,normal,RSSSF
+2010-0024,Anse Réunion FC,Jean Del Or Tsaralaza,,,normal,RSSSF
+2010-0024,Anse Réunion FC,Ahmed Adrienne,,,normal,RSSSF
+2010-0024,Light Stars,Mario Ravo,,,normal,RSSSF
+2010-0025,Saint Louis Suns United,Andy Mougal,83,,normal,RSSSF
+2010-0026,Anse Réunion FC,Milison Niasera,65,,normal,RSSSF
+2010-0026,Anse Réunion FC,Milison Niasera,80,,normal,RSSSF
+2010-0028,La Passe FC,Melvin Uranie,33,,normal,RSSSF
+2010-0028,La Passe FC,Stephan Morel,,,normal,RSSSF
+2017-0087,Anse Réunion FC,M. Rosa,,,normal,RSSSF
+2017-0089,Saint Louis Suns United,D. Saveljic,84,,normal,RSSSF

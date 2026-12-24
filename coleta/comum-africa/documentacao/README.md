@@ -58,7 +58,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Eritreu | 25 (1994/95–2025/26) | 13 | 338 | 17 | 0 | 46 | 1 / 1 | não | 2c37ed7c1 | 0 | [eri-1](eri-1.md) |
 | Campeonato Santomense | 40 (1975/76–2026) | 13 | 41 | 91 | 0 | 17 | 0 / 0 | não | 2290997cb | 0 | [stp-1](stp-1.md) |
 | Campeonato Djibutiano | 36 (1987–2025/26) | 12 | 1421 | 0 | 0 | 48 | 15 / 0 | não | d8210e61c | 0 | [dji-1](dji-1.md) |
-| Campeonato Somali | 48 (1967–2025/26) | 33 | 1313 | 4 | 0 | 33 | 15 / 0 | não | — | 0 | [som-1](som-1.md) |
+| Campeonato Somali | 48 (1967–2025/26) | 33 | 1313 | 4 | 0 | 33 | 15 / 0 | não | 4a6ec72d7 | 0 | [som-1](som-1.md) |
+| Campeonato Seichelense | 46 (1979–2025/26) | 17 | 2708 | 580 | 0 | 44 | 22 / 1 | não | — | 0 | [sey-1](sey-1.md) |
 
 ## Pendências de todas as competições
 
@@ -335,6 +336,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **som-1:** 2022: o Midnimo, o Raadsan e o Jeenyo desistiram (jogos anulados; ficam no fim da classificação). O ogol diverge da RSSSF em três pontos: 29 placares do returno de 2023/24 (vários impossíveis), a 2024/25 com as datas um ano antes e o mando trocado em 2 jogos (2024/25 e 2025/26). Fica a RSSSF, que fecha com as tabelas.
 - **som-1:** Sem artilheiros: a Wikipédia en só tem 2023/24 e 2024/25, sem 2ª fonte (COD1-009). Autores dos gols só em 2 jogos de 2004/06; nenhum cartão; nenhum vice de 1967 a 2002.
 - **som-1:** Identidade a conferir: Mogadishu City Club = Conis = Banaadir Telecom = Banaadir SC = Mogadishu Municipality; Dekedda = Ports Authority = Ports FC (o Marine Club de 1984, "related to Dekadaha?", fica separado); Sahafi Hotel = SITT Daallo = Sahafi FC; LLPP Jeenyo = Lavori Publici = Jeenyo United; Gasko = GASCO = Kesco; Badbaado = Muqdisho FC; Jazeera SC = Mogadishu United = KIGS SC. Madbacadda = National Printing Agency vem do nome somali, do ogol e da Wikipédia en (a RSSSF não liga os dois). O Dalsan de 2003 ("[Horseed?]") fica separado do Horseed.
+- **sey-1:** De 1979 a 1996 não há jogos: de 1979 a 1987, em 1989, 1991, 1992 e 1996 só o campeão. 1988, 1990 e 1995 só com a classificação incompleta da página: 1988 sem vitórias, empates e derrotas; 1990 sem o 10º, "[unknown]"; 1995 com a linha do St. Louis que não fecha. 1994 só com os 12 primeiros dos 21 da "classification league". De 1997 a 2003 (menos 2000 e 2002) e em 2016, jogos incompletos. Fonte que resolveria: o arquivo da Seychelles Football Federation ou o Seychelles Nation.
+- **sey-1:** Decisões do Guilherme (24/12, opção A em todas): começa em 1979, com o 1976 fora; a era da regionalização (1982 a 1992) e a "classification league" de 1994 entram; 2019 (transição não oficial) fica fora; 2002 com o La Passe campeão e o St Michel United co-campeão (coluna co_campeao); de 2020/21 a 2022/23 entram os grupos, a fase final e os playoffs de baixo; os W.O. de 2019/20 ficam sem data. Fora também o play-off de acesso de todos os anos.
+- **sey-1:** 2000 com uma divergência pequena, sem terceira fonte: Saint Louis e Ascot com um gol a mais de cada lado na tabela. 2008: o St Michel x Foresters ("later awarded 2-0?") fica no 2-1, com que a tabela fecha. 2016: a tabela é "based on known results"; faltam 7 jogos e os 10 W.O. do Plaisance no returno, que vêm sem o mando. 2021/22 e 2022/23: a ordem abaixo da fase final sai da posição no playoff de baixo e dos pontos.
+- **sey-1:** Artilheiros com duas fontes em 2 anos (2006 e 2008; COD1-009); autores dos gols só em 2008, 2009, 2010 e em uns jogos de 2017; cartões, nenhum.
+- **sey-1:** Identidade a conferir: os times de distrito dos anos 1980 estão juntos aos clubes de mesmo nome (Saint Louis, Plaisance, Bel Air, Beau Vallon, Rivière Anglaise, Anse Royale); a exceção é o Mont Fleuri, separado do Foresters e do Mont Fleuri FC. Saint Louis FC, Sunshine SC e Saint Louis Suns United separados. Red Star de Anse-aux-Pins separado do Red Star Defence Forces (= Defence Forces FC). Super Magic Brothers = SMB; Saint John Bosco = Bosco FC. O ogol troca o mando em 22 jogos (2012 e 2013), não tem a 3ª rodada de 2012 e repete a 13ª de 2013.
 
 ## Próximas competições
 
