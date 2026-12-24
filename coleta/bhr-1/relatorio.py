@@ -50,7 +50,7 @@ a RSSSF: "Riffa (includes West Riffa)"); Bahrain Club = Bahrain (+ Al-Khaleej em
 2002 do Qalali e do Hidd, rebatizada Al-Hadd em 2006/07; o clube guarda a fundação do Hidd, 1945); Al-Najma de Manama =
 Al-Hilal (1996-2001) = Al-Wehda (1977-1996) = Al-Arabi, o campeão de 1974/75 (a linhagem do artigo em árabe do Al-Najma,
 com a fonte do jornal Al-Ayam, e do artigo da liga na Wikipédia em inglês, "Al-Arabi (Al-Najma SC now)"; o "Al-Arabi"
-da fusão do Al-Ittifaq de 2002 é outro, o de Daraz, de 1984; a confirmar); separados: Al-Qadisiya de Manama, Qalali,
+da fusão do Al-Ittifaq de 2002 é outro, o de Daraz, de 1984; confirmado pelas conquistas do Al-Najma no Al-Ayam); separados: Al-Qadisiya de Manama, Qalali,
 Jidhafs (no Al-Shabab de 2001), Al-Ittifaq de Maqaba e Al-Tadamun de Buri (fusões de 2002), East Riffa.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem o resultado mantido fica de fora;

@@ -32,8 +32,11 @@ pelas tabelas dos artigos das temporadas:
   campeão de 1974/75 como "Al-Arabi (Al-Najma SC now)". Fica um clube só: Al-Najma de Manama = Al-Hilal (1996-2001) =
   Al-Wehda (1977-1996) = Al-Arabi (o campeão de 1974/75). A RSSSF diz que o Al-Ittifaq de 2002 tem um "Al-Arabi" entre
   os fundadores: é outro Al-Arabi, o de Daraz, de 1984 (o artigo em inglês do Al-Arabi: "another franchise of Al-Arabi
-  formed from mergers of several clubs with Al Ittifaq Daraz in 1984"). A confirmar (a RSSSF conta o título de 1974/75
-  como do "Al-Arabi", sem dizer de quem é hoje);
+  formed from mergers of several clubs with Al Ittifaq Daraz in 1984"). Confirmado em 24/12/2026 pelo próprio
+  artigo do Al-Ayam (Abdullah Al-Babtain, "com base nos registros oficiais do Reino do Bahrein"; cópia do Archive de
+  31/05/2023): nas conquistas do Al-Najma está "الدوري العام ... 1974-1975م" (o título de 1974/75 é da linhagem e o
+  clube ficou com a história, D-29 a). A RSSSF conta o título como do "Al-Arabi", sem dizer de quem é hoje; o site
+  da federação (BFA) e o kooora não foram achados;
 - separados: Al-Qadisiya de Manama (Salmaniya; entrou no Al-Najma em 2001) ≠ Al-Najma; Qalali ≠ Al-Hidd (entrou no
   Al-Sahel em 2002 e voltou a jogar com o próprio nome na 1ª divisão em 2008/09); Al-Shabab de Manama (2001, fusão de
   sete clubes, entre eles o Jidhafs: clube novo, "founded 2001") ≠ Jidhafs; Al-Ittifaq de Maqaba e Al-Tadamun de Buri
