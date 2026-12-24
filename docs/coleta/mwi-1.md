@@ -39,7 +39,7 @@ Gerado por `python coleta/mwi-1/importar.py`. Pacote em `data/coleta/mwi-1/pacot
 | 2002/03 | 16 | 111 (111) | 360 | 0 | 0 / 0 | Nyasa Big Bullets | jogos incompletos (só os resultados que a página traz) |
 | 2004 | 8 | 104 (104) | 194 | 1 | 0 / 0 | Nyasa Big Bullets | jogos incompletos (só os resultados que a página traz) |
 | 2005/06 | 14 | 118 (118) | 306 | 153 | 0 / 0 | Nyasa Big Bullets | jogos incompletos (só os resultados que a página traz) |
-| 2006 | 15 | 162 (162) | 308 | 0 | 0 / 0 | Mighty Wanderers | jogos incompletos (só os resultados que a página traz) |
+| 2006 | 15 | 162 (162) | 305 | 0 | 0 / 0 | Mighty Wanderers | jogos incompletos (só os resultados que a página traz) |
 | 2007 | 15 | 210 (210) | 468 | 296 | 1 / 0 | ESCOM United | pontos corridos |
 | 2008 | 15 | 212 (212) | 501 | 0 | 1 / 0 | Silver Strikers | pontos corridos |
 | 2009/10 | 15 | 210 (210) | 521 | 0 | 1 / 0 | Silver Strikers | pontos corridos |
@@ -154,10 +154,10 @@ Gerado por `python coleta/mwi-1/importar.py`. Pacote em `data/coleta/mwi-1/pacot
 ### 2002/03
 
 - jogos incompletos (só os resultados que a página traz)
-- decidido fora de campo — MDC United Nyasa Big Bullets (2003-03-10): finished 0-3 but awarded to MDC because of ineligble player (Aaron Nyasulu) for Bullets
+- W.O./pontos para o mandante — MDC United Nyasa Big Bullets (2003-03-10): finished 0-3 but awarded to MDC because of ineligble player (Aaron Nyasulu) for Bullets
 - abandonado/suspenso, sem valer — Nchalo United Nyasa Big Bullets (2003-04-26): abandoned at 0-1 in 41'
-- não jogado — CIVO United Nyasa Big Bullets (2003-07-12)
-- não jogado — Mighty Wanderers Nyasa Big Bullets (2003-07-13): Bullets dns having already left for a training trip to England; later apparently awarded to Wanderers
+- não jogado — CIVO United Nyasa Big Bullets (2003-07-12): CIVO dns after having been communicated the venue of the match very late
+- W.O./pontos para o mandante — Mighty Wanderers Nyasa Big Bullets (2003-07-13): Bullets dns having already left for a training trip to England; later apparently awarded to Wanderers
 
 ### 2004
 
@@ -199,9 +199,9 @@ Gerado por `python coleta/mwi-1/importar.py`. Pacote em `data/coleta/mwi-1/pacot
 - W.O./pontos para o visitante — Mighty Tigers Red Lions de Zomba (2006-06-11): lt
 - W.O./pontos para o visitante — Cobbe Barracks ESCOM United (2006-06-14): lt
 - W.O./pontos para o visitante — Sammy's United Dwangwa United (2006-07-01): lt
-- decidido fora de campo — Nchalo United Mzuzu Central Hospital (2006-07-09): awarded to Mzuzu original fixture not played Jul 9 when Nchalo failed to show due
+- W.O./pontos para o visitante — Nchalo United Mzuzu Central Hospital (2006-07-09): awarded to Mzuzu original fixture not played Jul 9 when Nchalo failed to show due
 - W.O./pontos para o visitante — Dwangwa United Mighty Wanderers (2006-07-15): lt
-- decidido fora de campo — CIVO United Silver Strikers (2006-08-06): awarded to Silver, originally 2-1
+- W.O./pontos para o visitante — CIVO United Silver Strikers (2006-08-06): awarded to Silver, originally 2-1
 - decidido fora de campo — Red Lions de Zomba Sammy's United (2006-08-06): awarded, Sammy s dns
 - decidido fora de campo — Silver Strikers Dwangwa United (s/d): awarded, Dwangwa dns
 

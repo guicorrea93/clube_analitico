@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 56, de 1970 a 2025/26; 30 sem jogos.
-- **Jogos:** 3667 (3636 com placar); **gols:** 8237; **gols com autor:** 3 (0%); **cartões:** 0.
+- **Jogos:** 3667 (3635 com placar); **gols:** 8236; **gols com autor:** 3 (0%); **cartões:** 0.
 - **Clubes:** 55; **artilheiros:** 4 edições com artilheiro (4 linhas, com empates).
 - **Classificação final:** 56 edições; **tabelas publicadas guardadas para conferência:** 385 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 8156d6153.
@@ -69,7 +69,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 66 | 83% | 0% | 18% | 0% | 0% | 0% | 2% | 0.0 |
-| 2000s | 11 | 881 | 100% | 0% | 87% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 11 | 881 | 99% | 0% | 87% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 10 | 1513 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 5 | 1207 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 

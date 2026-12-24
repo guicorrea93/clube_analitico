@@ -53,7 +53,7 @@ Gerado por `python coleta/bfa-1/importar.py`. Pacote em `data/coleta/bfa-1/pacot
 | 1997 | 1 | 0 (0) | 0 | 0 | 0 / 0 | RC Bobo-Dioulasso | sem jogos (só o campeão) |
 | 1997/98 | 2 | 20 (20) | 58 | 0 | 0 / 0 | US Forces Armées | jogos incompletos (só os resultados que a página traz) |
 | 1998/99 | 12 | 116 (116) | 288 | 0 | 0 / 0 | ASFA-Yennenga | jogos incompletos (só os resultados que a página traz) |
-| 2000 | 12 | 123 (123) | 294 | 0 | 0 / 0 | US Forces Armées | jogos incompletos (só os resultados que a página traz) |
+| 2000 | 12 | 123 (123) | 292 | 0 | 0 / 0 | US Forces Armées | jogos incompletos (só os resultados que a página traz) |
 | 2001 | 12 | 132 (132) | 325 | 0 | 1 / 0 | Étoile Filante de Ouagadougou | pontos corridos |
 | 2002 | 12 | 133 (133) | 276 | 0 | 1 / 0 | ASFA-Yennenga | pontos corridos |
 | 2002/03 | 12 | 132 (132) | 292 | 0 | 1 / 0 | ASFA-Yennenga | pontos corridos |
@@ -253,7 +253,7 @@ Gerado por `python coleta/bfa-1/importar.py`. Pacote em `data/coleta/bfa-1/pacot
 - tabela burkf00:168 fora da conferência: tabela depois da 19ª rodada (de 22): não é a final
 - tabela burkf00:207 fora da conferência: linha da tabela final incompleta (a classificação é a tabela final da página, lida inteira)
 - tabela burkf00:209 fora da conferência: linha da tabela final incompleta (a classificação é a tabela final da página, lida inteira)
-- decidido fora de campo — ASF Bobo-Dioulasso Santos FC (2000-02-27): awarded to ASFB, originally 0-2
+- W.O./pontos para o mandante — ASF Bobo-Dioulasso Santos FC (2000-02-27): awarded to ASFB, originally 0-2
 - W.O./pontos para o mandante — Étoile Filante de Ouagadougou ASEC Koudougou (2000-04-30): bt
 - W.O./pontos para o visitante — US Comoé USFRAN (2000-04-30): lt
 - W.O./pontos para o visitante — Jeunesse Club de Bobo-Dioulasso US Comoé (2000-05-07): lt

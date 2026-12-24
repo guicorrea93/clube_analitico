@@ -185,7 +185,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0050,2007,Primeira fase,2,6,2007-11-11,,Etoile du Congo de Brazzaville,CS La Mancha,,,,,n/p,,,,RSSSF,rsssf:kong07:149,,
 2007-0051,2007,Primeira fase,2,6,2007-11-12,,AS Cheminots de Pointe-Noire,JS Bougainvillées,0,3,,,,,,,RSSSF,rsssf:kong07:151,,
 2007-0052,2007,Primeira fase,2,6,2007-11-12,,Ajax de Ouenzé,ASDP d'Oyo,4,1,,,,,,,RSSSF,rsssf:kong07:152,,
-2007-0053,2007,Primeira fase,2,7,2007-11-15,,Diables Noirs,Etoile du Congo de Brazzaville,2,0,,,,,,,RSSSF,rsssf:kong07:156,match also played for the trophée AJSC (Association des journalistes de sports du Congo),
+2007-0053,2007,Primeira fase,2,7,2007-11-15,,Diables Noirs,Etoile du Congo de Brazzaville,2,0,,,,,,,RSSSF,rsssf:kong07:156,,match also played for the trophée AJSC (Association des journalistes de sports du Congo)
 2007-0054,2007,Primeira fase,2,7,2007-11-15,,Saint Michel de Ouenzé,CS La Mancha,,,,,n/p,,,,RSSSF,rsssf:kong07:159,,
 2007-0055,2007,Primeira fase,2,7,2007-11-16,,AS Cheminots de Pointe-Noire,Ajax de Ouenzé,,,,,emp,,,,RSSSF,rsssf:kong07:161,,empate sem placar conhecido (a página diz só que foi empate)
 2007-0056,2007,Primeira fase,2,7,2007-11-16,,JS Bougainvillées,ASDP d'Oyo,,,,,wo,,,,RSSSF,rsssf:kong07:162,,vitória do JS Bougainvillées sem placar conhecido (a página diz só quem venceu)
@@ -1466,7 +1466,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0280,2016,Fase única,,28,2016-09-25,,AC Léopards de Dolisie,AS Ponténégrine,5,1,,,,,,,RSSSF,rsssf:kong2016:529,,
 2016-0281,2016,Fase única,,28,2016-10-06,,FC Kondzo,AS Kimbonguéla de Kinkala,0,0,,,,,,,RSSSF,rsssf:kong2016:531,,
 2016-0282,2016,Fase única,,29,2016-08-04,,Tongo FC,Munisport,5,0,,,,,,,RSSSF,rsssf:kong2016:535,,
-2016-0283,2016,Fase única,,29,2016-08-04,,CS La Mancha,FC Kondzo,0,0,,,,,,,RSSSF,rsssf:kong2016:537,,
+2016-0283,2016,Fase única,,29,,,CS La Mancha,FC Kondzo,0,0,,,,,,,RSSSF,rsssf:kong2016:537,,Aug 4 or 5
 2016-0284,2016,Fase única,,29,2016-08-05,,Inter Club de Brazzaville,Jeunes Fauves de Dolisie,4,0,,,,,,,RSSSF,rsssf:kong2016:539,,
 2016-0285,2016,Fase única,,29,2016-08-06,,AS Cheminots de Pointe-Noire,Etoile du Congo de Brazzaville,1,1,,,,,,,RSSSF,rsssf:kong2016:541,,
 2016-0286,2016,Fase única,,29,2016-08-08,,Patronage Sainte-Anne,Diables Noirs,1,5,,,,,,,RSSSF,rsssf:kong2016:543,,
@@ -2040,7 +2040,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0166,2018,Fase única,,21,2018-07-22,,V.Club Mokanda,JS Poto-Poto,1,1,,,,,,,RSSSF,rsssf:kong2018:348,,
 2018-0167,2018,Fase única,,21,2018-07-22,,AC Léopards de Dolisie,CS La Mancha,1,2,,,,,,,RSSSF,rsssf:kong2018:349,,
 2018-0168,2018,Fase única,,21,2018-07-22,,Etoile du Congo de Brazzaville,AS Otohô,0,3,,,awd,,,,RSSSF,rsssf:kong2018:350,,decidido fora de campo; awarded 0-3] [*
-2018-0169,2018,Fase única,,21,2018-07-23,,CARA,JS Talangaï,3,0,,,,,,,RSSSF,rsssf:kong2018:352,*,
+2018-0169,2018,Fase única,,21,2018-07-23,,CARA,JS Talangaï,3,0,,,,,,,RSSSF,rsssf:kong2018:352,,"*] referees were insulted and threatened by trainer, captain and medicals of"
 2018-0170,2018,Fase única,,22,2018-07-30,,FC Kondzo,JS Talangaï,1,2,,,,,,,RSSSF,rsssf:kong2018:360,,
 2018-0171,2018,Fase única,,22,2018-07-30,,Etoile du Congo de Brazzaville,AS Cheminots de Pointe-Noire,4,1,,,,,,,RSSSF,rsssf:kong2018:361,,
 2018-0172,2018,Fase única,,22,2018-07-31,,CS La Mancha,AS Otohô,0,1,,,,,,,RSSSF,rsssf:kong2018:363,,

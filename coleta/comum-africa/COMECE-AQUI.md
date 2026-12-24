@@ -402,6 +402,9 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     do laço dos jogos (só mexia no último jogo da página). Com ele no lugar, 2002, 2003 e 2020/21 ficam com o grupo das
     tabelas (CIV1-010 e CIV1-011); 2020/21 passa a "2 grupos + fase final". A `moz-1` e a `ken-1` têm o mesmo erro de
     lugar, mas o conjunto delas é vazio (sem efeito); as outras 8 ligas com o conjunto preenchido estavam certas.
+    **Parte 2 feita:** o código comum consertado com as sugestões dos agentes (ver a seção 4, "Conserto do código comum
+    de 24/12"); 32 ligas regeradas, cada diferença conferida na página; nenhuma tabela passou a divergir e duas passaram
+    a fechar.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -433,6 +436,35 @@ tem jogos, ogol onde ela só tem a tabela"). Módulos:
 | `outras_fontes.py` | casa os jogos da RSSSF com o ogol (rodada, data, nome do clube no ogol) |
 | `importar.py` | monta o pacote e o relatório; a classificação é a tabela publicada (ou as de `TABELAS_CLASS`, emendadas) |
 | `ver.py` | jogos entre dois clubes numa edição, com a linha da página |
+
+**Conserto do código comum de 24/12 (pendências, parte 2; as sugestões dos agentes do multiagente):** antes, as 54
+ligas foram regeradas com o código de antes (pacotes iguais aos do GitHub); depois do conserto, regeradas de novo, com cada
+diferença conferida na página. Nenhuma tabela publicada passou a divergir; duas passaram a fechar (cmr-1 2015, sen-1
+2023/24). O que mudou:
+- **`rsssf_africa.linha_tabela(l, frouxa=False)`:** só o cabeçalho "Team"/"Teams" é recusado ("Team Rhino" entra, gam-1);
+  `frouxa=True` (também em `ler(..., frouxa=True)`) aceita a linha que não soma, com "[soma]" na observação (nam-1).
+- **Datas:** "[Nov 4?, 2006]" fica com o ano (som-1); cabeçalho com dois dias ou intervalo ("[Apr 20,30?]", "[Nov 21 or
+  22]", "[May 27-Jun 9]") é cabeçalho sem dia: os jogos ficam sem data e o texto vai para a observação (sle-1); o "9" do
+  fim deixou de ser cortado (só o "[later9"); o cabeçalho sem dia vale também com um jogo sem placar logo abaixo (eth-1).
+- **Rodada:** "Round ?" zera a rodada (dji-1); o jogo sem rodada entre jogos que o `_rodadas_em_ordem` passou para o ano
+  de fim vai junto (`_sem_rodada_entre_vizinhos`, cta-1 2015/16).
+- **Grupos (`_GRUPO`):** a letra do grupo tem de ser maiúscula ("Zone de N'Djaména" não é o grupo "DE", cha-1); "Group
+  A-B" e "Zone A/B" valem como o grupo "A-B" (ssd-1, ben-1); a linha de índice "Group A | Group B" não é título.
+- **Jogo:** nome de letra e número ("Q5", dji-1); nota em texto corrido sem minuto vai para a observação do jogo de cima,
+  não para os autores (dji-1); o "anulado" que vem com o resto da nota do jogo de cima passa para ele, conferido com a
+  nota inteira (ssd-1, ken-1, tan-1; "annulled a change of decision" não anula, nga-1); o resto da nota em duas colunas
+  é juntado até 4 linhas abaixo, ou até 8 se o pedaço fecha o colchete (cmr-1 2024/25).
+- **`oficial()`:** "awarded to X" sem placar dado (o placar que vem é o de campo, "originally 1-1") vira W.O. para X, e
+  não derrota para os dois (gam-1, som-1 e mais 11 ligas); decisão incerta ("possibly", "awarded to X?") fica como
+  estava; decisão revogada ("award revoked", "decision was revoked") deixa valer o placar de campo; sem placar de campo
+  e com o jogo a refazer, fica "n/p"; se a nota dá outra decisão depois da revogação, vale a última (cmr-1 2024/25). O
+  `_continuados` não trata o W.O. como jogo repetido (les-1 2006/07).
+- **`acerta_anos(..., semestre=True)`:** `semestre=False` desliga a regra do começo entre janeiro e junho (mwi-1).
+- **`ogol.calendario(..., slug=None)`:** com o nome da edição, as tentativas alternam o endereço curto e o com o nome
+  (gnb-1, les-1).
+- **`wikipedia.lista_campeoes`:** cabeçalho com "|" e texto em negrito ("| '''Année'''", eth-1, cta-1).
+- **Não mudou** (fica na liga): o "Inter-Group Stage" da eth-1 (o comum trata "Inter-group" como a fase entre grupos, que
+  vale nas outras ligas) e os `autores.py`, que são cópias por liga (stp-1 "June 45", eri-1 "(10)").
 
 **Regras que valem para todas as ligas (revisão de 03/12, aplicadas em 09/12 nas 13 ligas; use na liga nova):**
 - **Ano da data:** `rsssf_africa.acerta_anos` (chamado pelo `_acerta_anos` do `ler_rsssf.py` no fim do `ler()`, com a

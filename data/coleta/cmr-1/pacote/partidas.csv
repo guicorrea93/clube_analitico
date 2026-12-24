@@ -685,7 +685,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0217,2001,Fase única,,27,,,Unisport du Haut-Nkam,Dynamo Douala,1,0,,,,,,,RSSSF,rsssf:kam01:353,,
 2001-0218,2001,Fase única,,28,2001-10-07,,Olympic Mvolyé,Sable Batié,1,1,,,,,,,RSSSF,rsssf:kam01:356,,
 2001-0219,2001,Fase única,,28,2001-10-07,,Cintra Yaoundé,Girondins Ngaoundéré,2,2,,,,,,,RSSSF,rsssf:kam01:357,,
-2001-0220,2001,Fase única,,28,2001-10-07,,Dynamo Douala,Mount Cameroon,,,,,awd,,,,RSSSF,rsssf:kam01:358,"Dynamo refused to play, in a protest against a decision by the Cameroon",decidido fora de campo
+2001-0220,2001,Fase única,,28,2001-10-07,,Dynamo Douala,Mount Cameroon,,,,,awd,,,,RSSSF,rsssf:kam01:358,,"decidido fora de campo; Dynamo refused to play, in a protest against a decision by the Cameroon"
 2001-0221,2001,Fase única,,28,2001-10-07,,Espérance Guider,Racing Bafoussam,3,0,,,,,,,RSSSF,rsssf:kam01:362,,
 2001-0222,2001,Fase única,,28,2001-10-07,,Fovu Baham,Unisport du Haut-Nkam,0,0,,,,,,,RSSSF,rsssf:kam01:363,,
 2001-0223,2001,Fase única,,28,2001-10-07,,Kumbo Strikers,Canon Yaoundé,0,0,,,,,,,RSSSF,rsssf:kam01:364,,
@@ -1483,7 +1483,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0032,2005,Fase única,,4,2005-04-03,,Tonnerre Yaoundé,University FC Ngaoundéré,1,2,,,,,,,RSSSF,rsssf:kam05:111 ogol:188144,,
 2005-0033,2005,Fase única,,4,2005-04-03,,Les Astres,Canon Yaoundé,2,1,,,,,,,RSSSF,rsssf:kam05:113 ogol:188145,,
 2005-0034,2005,Fase única,,4,2005-04-03,,Sahel Maroua,Unisport du Haut-Nkam,3,0,,,,,,,RSSSF,rsssf:kam05:115 ogol:188146,,
-2005-0035,2005,Fase única,,4,2005-04-04,,Kadji Sport Academy,Foudre Akonolinga,3,0,,,n/p,,,,RSSSF,rsssf:kam05:118,,decidido fora de campo; awarded 3-0; Foudre dns; Foudre 3 pts deducted; later decision revoked; to be replayed
+2005-0035,2005,Fase única,,4,2005-04-04,,Kadji Sport Academy,Foudre Akonolinga,,,,,n/p,,,,RSSSF,rsssf:kam05:118,,awarded 3-0; Foudre dns; Foudre 3 pts deducted; later decision revoked; to be replayed
 2005-0036,2005,Fase única,,4,2005-04-04,,Espérance Guider,PWD Bamenda,0,0,,,,,,,RSSSF,rsssf:kam05:119 ogol:188147,,
 2005-0037,2005,Fase única,,4,2005-05-14,,Kadji Sport Academy,Foudre Akonolinga,1,1,,,,,,,RSSSF,rsssf:kam05:121 ogol:188148,,
 2005-0038,2005,Fase única,,5,2005-04-06,,Sable Batié,University FC Ngaoundéré,2,0,,,,,,,RSSSF,rsssf:kam05:126 ogol:188149,,
@@ -3792,7 +3792,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0049,2015,Fase única,,6,2015-03-15,,Tonnerre Yaoundé,Unisport du Haut-Nkam,2,1,,,,,,,RSSSF,rsssf:kam2015:122,,
 2015-0050,2015,Fase única,,6,2015-03-15,,Lion Blessé,Botafogo de Douala,3,2,,,,,,,RSSSF,rsssf:kam2015:123,,
 2015-0051,2015,Fase única,,6,2015-03-15,,YOSA Bamenda,Dragon Yaoundé,2,0,,,,,,,RSSSF,rsssf:kam2015:124,,
-2015-0052,2015,Fase única,,6,2015-03-15,,Fovu Baham,Canon Yaoundé,3,0,,,awd,,,,RSSSF,rsssf:kam2015:125,,"placar em campo 1-1; awarded 3-0; originally 1-1, Canon used an ineligible player (Kohn Jean Calvin); award revoked after the end of the season (sic)"
+2015-0052,2015,Fase única,,6,2015-03-15,,Fovu Baham,Canon Yaoundé,1,1,,,,,,,RSSSF,rsssf:kam2015:125,,"awarded 3-0; originally 1-1, Canon used an ineligible player (Kohn Jean Calvin); award revoked after the end of the season (sic)"
 2015-0053,2015,Fase única,,6,2015-03-25,,Les Astres,Bamboutos Mbouda,1,2,,,,,,,RSSSF,rsssf:kam2015:127,,
 2015-0054,2015,Fase única,,6,2015-03-25,,UMS de Loum,Cosmos Bafia,1,2,,,,,,,RSSSF,rsssf:kam2015:128,,
 2015-0055,2015,Fase única,,7,2015-03-22,,Coton Sport,YOSA Bamenda,2,0,,,,,,,RSSSF,rsssf:kam2015:132,,
@@ -6536,7 +6536,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-25-0156,2024/25,Fase única,,20,2025-04-20,,Dynamo Douala,Canon Yaoundé,2,0,,,,,,,RSSSF,rsssf:kam2025:303 ogol:10648571,,
 2024-25-0157,2024/25,Fase única,,20,2025-04-20,,YOSA Bamenda,Panthère du Ndé,0,1,,,,,,,RSSSF,rsssf:kam2025:304 ogol:10648580,,
 2024-25-0158,2024/25,Fase única,,20,2025-04-23,,Aigle Royal du Moungo,Coton Sport,2,3,,,,,,,RSSSF,rsssf:kam2025:306 ogol:10648704,,
-2024-25-0159,2024/25,Fase única,,20,2025-04-23,,Stade Renard,Colombe Sportive,0,3,,,awd,,,,RSSSF,rsssf:kam2025:307 ogol:10648592,,decidido fora de campo; awarded 0-3; abandoned at 0-1 at half-time due to crowd trouble; originally the result stood and Stade Renard had one point deducted but that decision was revoked and a replay ordered; that never was fixtured and at the end of the
+2024-25-0159,2024/25,Fase única,,20,2025-04-23,,Stade Renard,Colombe Sportive,0,3,,,awd,,,,RSSSF,rsssf:kam2025:307 ogol:10648592,,"decidido fora de campo; awarded 0-3; abandoned at 0-1 at half-time due to crowd trouble; originally the result stood and Stade Renard had one point deducted but that decision was revoked and a replay ordered; that never was fixtured and at the end of the season, the match was awarded 0-3 to Colombe"
 2024-25-0160,2024/25,Fase única,,20,2025-04-23,,Les Astres,Gazelle FA,1,0,,,,,,,RSSSF,rsssf:kam2025:308 ogol:10648676,,
 2024-25-0161,2024/25,Fase única,,20,2025-04-24,,Union Douala,AS Fortuna,0,0,,,,,,,RSSSF,rsssf:kam2025:310 ogol:10648561,,
 2024-25-0162,2024/25,Fase única,,21,2025-04-26,,Victoria United,Fauve Azur,1,0,,,,,,,RSSSF,rsssf:kam2025:314 ogol:10648680,,

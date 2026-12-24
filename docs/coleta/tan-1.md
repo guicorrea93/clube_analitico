@@ -50,7 +50,7 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 | 1998 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Young Africans | sem jogos (só a tabela final) |
 | 1999 | 16 | 236 (236) | 503 | 0 | 1 / 0 | Mtibwa Sugar | pontos corridos |
 | 2000 | 20 | 133 (133) | 305 | 0 | 0 / 0 | Mtibwa Sugar | jogos incompletos (três jogos dos grupos sem resultado na página) |
-| 2001 | 24 | 273 (273) | 600 | 0 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase) |
+| 2001 | 24 | 273 (273) | 603 | 0 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase) |
 | 2002 | 24 | 156 (156) | 302 | 0 | 0 / 0 | Young Africans | jogos incompletos (faltam resultados da 1ª fase e três do "Super 8") |
 | 2003 | 24 | 132 (132) | 242 | 0 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase e gols do "Super Eight") |
 | 2004 | 20 | 165 (165) | 229 | 100 | 0 / 0 | Simba | jogos incompletos (faltam resultados da 1ª fase e do "Super Eight") |
@@ -293,7 +293,6 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - anulado — Tanzania Prisons 6-0 Kagera Stars (2001-03-07): annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
 - abandonado/suspenso, sem valer — Mtibwa Sugar Nazareth (2001-03-07): abd at 0-0 in 58' due to rain
 - anulado — CDA Dodoma Kagera Stars (2001-03-10): awarded 2-0; abd at 0-1 in 70', four Kagera players sent off - annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
-- anulado — Moro United 2-1 Reli Morogoro (2001-03-10)
 - decidido fora de campo — Mji Mpwapwa Milambo (2001-03-10): abd at 4-1, awarded 2-0 (inferred)
 - anulado — Young Africans 4-0 Kagera Stars (2001-03-15): annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados
 - decidido fora de campo — Arusha FC Milambo (2001-03-15): Milambo dns, awarded 2-0

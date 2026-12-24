@@ -1,7 +1,7 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
 1997-98-0001,1997/98,Fase única,,1,1997-12-07,,Ebusua Dwarfs,Afienya United,0,0,,,,,,,RSSSF,rsssf:gha98:13,,
 1997-98-0002,1997/98,Fase única,,1,1997-12-07,,GHAPOHA Readers,Hearts of Oak,1,0,,,,,,,RSSSF,rsssf:gha98:14,,
-1997-98-0003,1997/98,Fase única,,1,1997-12-07,,Asante Kotoko,Dawu Youngstars,,,,,awd,,,,RSSSF,rsssf:gha98:15,,"decidido fora de campo; apparently awarded to Kotoko, originally reported 2-3"
+1997-98-0003,1997/98,Fase única,,1,1997-12-07,,Asante Kotoko,Dawu Youngstars,,,,,wo,,,,RSSSF,rsssf:gha98:15,,"W.O.: vitória do Asante Kotoko (a tabela conta a vitória sem gols); apparently awarded to Kotoko, originally reported 2-3"
 1997-98-0004,1997/98,Fase única,,1,1997-12-07,,Ashanti Gold,Eleven Wise,3,0,,,,,,,RSSSF,rsssf:gha98:16,,
 1997-98-0005,1997/98,Fase única,,1,1997-12-07,,Hasaacas,Okwahu United,1,0,,,,,,,RSSSF,rsssf:gha98:17,,
 1997-98-0006,1997/98,Fase única,,1,1997-12-07,,Real Tamale United,King Faisal Babes,3,1,,,,,,,RSSSF,rsssf:gha98:18,,

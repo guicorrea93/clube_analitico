@@ -125,7 +125,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1972-0090,1972,Fase única,,,1972-06-25,,Kalulushi Modern Stars,Zambia Police,1,2,,,,,,,RSSSF,rsssf:zamb72:169,,
 1972-0091,1972,Fase única,,,1972-06-25,,City of Lusaka,Nkana,3,1,,,,,,,RSSSF,rsssf:zamb72:170,,
 1972-0092,1972,Fase única,,,1972-06-28,,Kabwe Warriors,Green Buffaloes,3,4,,,,,,,RSSSF,rsssf:zamb72:173,,
-1972-0093,1972,Fase única,,,1972-07-02,,Green Buffaloes,Kalulushi Modern Stars,,,,,awd,,,,RSSSF,rsssf:zamb72:176,,decidido fora de campo; points awarded to Army; Kalulushi dns twice
+1972-0093,1972,Fase única,,,1972-07-02,,Green Buffaloes,Kalulushi Modern Stars,,,,,wo,,,,RSSSF,rsssf:zamb72:176,,W.O.: vitória do Green Buffaloes (a tabela conta a vitória sem gols); points awarded to Army; Kalulushi dns twice
 1972-0094,1972,Fase única,,,1972-07-02,,Kabwe Warriors,Nkana,1,4,,,,,,,RSSSF,rsssf:zamb72:177,,
 1972-0095,1972,Fase única,,,1972-07-08,,Ndola United,City of Lusaka,1,2,,,,,,,RSSSF,rsssf:zamb72:180,,
 1972-0096,1972,Fase única,,,1972-07-08,,Kitwe United,Butondo Western Tigers,3,0,,,,,,,RSSSF,rsssf:zamb72:181,,
@@ -157,7 +157,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1972-0122,1972,Fase única,,,1972-08-19,,City of Lusaka,Zambia Police,3,1,,,,,,,RSSSF,rsssf:zamb72:224,,
 1972-0123,1972,Fase única,,,1972-08-23,,Nkana,Mufulira Blackpool,8,2,,,,,,,RSSSF,rsssf:zamb72:227,,
 1972-0124,1972,Fase única,,,1972-08-26,,City of Lusaka,Kalulushi Modern Stars,3,1,,,,,,,RSSSF,rsssf:zamb72:230,,
-1972-0125,1972,Fase única,,,1972-08-26,,Kabwe Warriors,Mufulira Blackpool,,,,,awd,,,,RSSSF,rsssf:zamb72:231,,decidido fora de campo; points awarded to Warriors; Blackpool dns due to bus breaking down on the way
+1972-0125,1972,Fase única,,,1972-08-26,,Kabwe Warriors,Mufulira Blackpool,,,,,wo,,,,RSSSF,rsssf:zamb72:231,,W.O.: vitória do Kabwe Warriors (a tabela conta a vitória sem gols); points awarded to Warriors; Blackpool dns due to bus breaking down on the way
 1972-0126,1972,Fase única,,,1972-08-26,,Butondo Western Tigers,Green Buffaloes,2,1,,,,,,,RSSSF,rsssf:zamb72:232,,
 1972-0127,1972,Fase única,,,1972-08-26,,Ndola United,Zambia Police,3,0,,,,,,,RSSSF,rsssf:zamb72:233,,
 1972-0128,1972,Fase única,,,1972-08-27,,Ndola United,Kabwe Warriors,2,2,,,,,,,RSSSF,rsssf:zamb72:235,,
@@ -180,7 +180,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1972-0145,1972,Fase única,,,1972-11-11,,Kitwe United,Kabwe Warriors,1,1,,,,,,,RSSSF,rsssf:zamb72:268,,
 1972-0146,1972,Fase única,,,1972-11-12,,Kabwe Warriors,City of Lusaka,9,2,,,,,,,RSSSF,rsssf:zamb72:270,,
 1972-0147,1972,Fase única,,,1972-11-18,,Kalulushi Modern Stars,Kabwe Warriors,2,4,,,,,,,RSSSF,rsssf:zamb72:273,,
-1972-0148,1972,Fase única,,,1972-11-19,,Kabwe Warriors,Roan United,,,,,abd,,,,RSSSF,rsssf:zamb72:275,,abandonado ou suspenso; não vale na tabela; abandoned after 30'; awarded to Warriors
+1972-0148,1972,Fase única,,,1972-11-19,,Kabwe Warriors,Roan United,,,,,wo,,,,RSSSF,rsssf:zamb72:275,,W.O.: vitória do Kabwe Warriors (a tabela conta a vitória sem gols); abandoned after 30'; awarded to Warriors
 1972-0149,1972,Fase única,,,1972-11-26,,Kabwe Warriors,Kitwe United,4,0,,,,,,,RSSSF,rsssf:zamb72:278,,
 1973-0001,1973,Fase única,,,1973-06-23,,Lusaka Tigers,Green Buffaloes,3,2,,,,,,,RSSSF,rsssf:zamb73:15,,
 1975-0001,1975,Fase única,,,1975-04-06,,Mufulira Blackpool,Green Buffaloes,1,0,,,,,,,RSSSF,rsssf:zamb75:21,"This loss ended Army s run of 44 unbeaten matches since Jun 23, 1973",
@@ -223,7 +223,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0014,1999,Fase única,,,1999-04-10,,Mufulira Blackpool,Nkana,1,6,,,,,,,RSSSF,rsssf:zamb99:34,,
 1999-0015,1999,Fase única,,,1999-04-10,,Ndola Wanderers,Kalulushi Modern Stars,0,0,,,,,,,RSSSF,rsssf:zamb99:35,,
 1999-0016,1999,Fase única,,,1999-04-10,,Roan United,Green Buffaloes,2,1,,,,,,,RSSSF,rsssf:zamb99:36,,
-1999-0017,1999,Fase única,,,,,Nkana,Roan United,,,,,awd,,,,RSSSF,rsssf:zamb99:39,,decidido fora de campo; awarded to Nkana
+1999-0017,1999,Fase única,,,,,Nkana,Roan United,,,,,wo,,,,RSSSF,rsssf:zamb99:39,,W.O.: vitória do Nkana (a tabela conta a vitória sem gols); awarded to Nkana
 1999-0018,1999,Fase única,,,1999-04-14,,Nkwazi,Power Dynamos,2,1,,,,,,,RSSSF,rsssf:zamb99:42,,
 1999-0019,1999,Fase única,,,1999-04-14,,Lusaka Tigers,Mufulira Blackpool,1,0,,,,,,,RSSSF,rsssf:zamb99:43,,
 1999-0020,1999,Fase única,,,1999-04-21,,Mufulira Wanderers,Nkana,2,1,,,,,,,RSSSF,rsssf:zamb99:45,,

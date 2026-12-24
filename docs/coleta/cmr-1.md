@@ -58,7 +58,7 @@ Gerado por `python coleta/cmr-1/importar.py`. Pacote em `data/coleta/cmr-1/pacot
 | 2002 | 16 | 243 (243) | 445 | 0 | 1 / 0 | Canon Yaoundé | pontos corridos |
 | 2003 | 16 | 240 (240) | 464 | 0 | 1 / 0 | Coton Sport | pontos corridos |
 | 2004 | 18 | 260 (260) | 538 | 528 | 4 / 0 | Coton Sport | 2 grupos + grupos do título e do rebaixamento |
-| 2005 | 18 | 308 (308) | 630 | 603 | 1 / 0 | Coton Sport | pontos corridos |
+| 2005 | 18 | 308 (308) | 627 | 603 | 1 / 0 | Coton Sport | pontos corridos |
 | 2006 | 16 | 241 (241) | 476 | 0 | 1 / 0 | Coton Sport | pontos corridos |
 | 2007 | 18 | 306 (306) | 605 | 0 | 1 / 0 | Coton Sport | pontos corridos |
 | 2007/08 | 16 | 241 (241) | 415 | 0 | 1 / 0 | Coton Sport | pontos corridos |
@@ -68,7 +68,7 @@ Gerado por `python coleta/cmr-1/importar.py`. Pacote em `data/coleta/cmr-1/pacot
 | 2011/12 | 14 | 182 (182) | 372 | 0 | 1 / 0 | Union Douala | pontos corridos |
 | 2013 | 14 | 182 (182) | 345 | 0 | 1 / 0 | Coton Sport | pontos corridos |
 | 2014 | 19 | 342 (342) | 685 | 0 | 0 / 1 | Coton Sport | pontos corridos |
-| 2015 | 18 | 309 (309) | 560 | 0 | 0 / 1 | Coton Sport | pontos corridos |
+| 2015 | 18 | 309 (309) | 559 | 0 | 1 / 0 | Coton Sport | pontos corridos |
 | 2016 | 18 | 307 (307) | 560 | 0 | 1 / 0 | UMS de Loum | pontos corridos |
 | 2017 | 18 | 307 (307) | 555 | 0 | 1 / 0 | Eding Sport | pontos corridos |
 | 2018 | 18 | 306 (306) | 575 | 0 | 1 / 0 | Coton Sport | pontos corridos |
@@ -292,7 +292,7 @@ Gerado por `python coleta/cmr-1/importar.py`. Pacote em `data/coleta/cmr-1/pacot
 - W.O./pontos para o mandante — Racing Bafoussam Cintra Yaoundé (2001-08-30): bt; inferred
 - W.O./pontos para o visitante — Girondins Ngaoundéré Unisport du Haut-Nkam (2001-08-30): lt; inferred
 - decidido fora de campo — Mount Cameroon Coton Sport (s/d): originally 2-0, awarded 0-3 to Cotonsport as Mt Cameroon fielded a player who changed his surname (Ndong Mpesa)?!
-- decidido fora de campo — Dynamo Douala Mount Cameroon (2001-10-07)
+- decidido fora de campo — Dynamo Douala Mount Cameroon (2001-10-07): Dynamo refused to play, in a protest against a decision by the Cameroon
 - abandonado/suspenso, sem valer — Tonnerre Yaoundé Racing Bafoussam (2001-10-21): abandoned due to poor light at 2-0
 - decidido fora de campo — Mount Cameroon Olympic Mvolyé (2001-10-21): Olympic dns; awarded 3-0
 
@@ -461,10 +461,6 @@ Gerado por `python coleta/cmr-1/importar.py`. Pacote em `data/coleta/cmr-1/pacot
 
 ### 2015
 
-- tabela publicada x jogos — kam2015:24: Canon Yaoundé tabela [34, 8, 15, 11, 34, 41] jogos [34, 8, 14, 12, 33, 43] — a Wikipédia traz [34, 8, 14, 12, 33, 41]
-- tabela publicada x jogos — kam2015:24: Fovu Baham tabela [34, 8, 14, 12, 30, 37] jogos [34, 9, 13, 12, 32, 36] — a Wikipédia traz [34, 9, 13, 12, 30, 36]
-- provável jogo da diferença: Fovu Baham 3-0 Canon Yaoundé (2015-03-15, kam2015:125); com 1-1 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
-- decidido fora de campo — Fovu Baham 1-1 Canon Yaoundé (2015-03-15): awarded 3-0; originally 1-1, Canon used an ineligible player (Kohn Jean Calvin); award revoked after the end of the season (sic)
 - abandonado/suspenso, sem valer — Tonnerre Yaoundé APEJES Academy (2015-04-04): abandoned at 0-1 in 15' due to rain
 - decidido fora de campo — Coton Sport Tonnerre Yaoundé (2015-05-27): awarded 3-0, Tonnerre dns; Tonnerre 3 points deducted
 - abandonado/suspenso, sem valer — Cosmos Bafia Njalla Quan (2015-07-26): abandoned due to heavy rain
@@ -574,7 +570,7 @@ Gerado por `python coleta/cmr-1/importar.py`. Pacote em `data/coleta/cmr-1/pacot
 - corrigido — Coton Sport x Canon Yaoundé (2025-05-04): jogo válido: a nota "award of 3-0 annulled, match refixtured" continua a do Dynamo Douala x Aigle Royal, da linha de cima
 - abandonado/suspenso, sem valer — PWD Bamenda Fauve Azur (2025-02-09): abandoned at 1-1 at half-time due to nearby gunshots
 - decidido fora de campo — Fauve Azur Bamboutos Mbouda (2025-04-20): awarded 3-0, Bamboutos dns
-- decidido fora de campo — Stade Renard Colombe Sportive (2025-04-23): awarded 0-3; abandoned at 0-1 at half-time due to crowd trouble; originally the result stood and Stade Renard had one point deducted but that decision was revoked and a replay ordered; that never was fixtured and at the end of the
+- decidido fora de campo — Stade Renard Colombe Sportive (2025-04-23): awarded 0-3; abandoned at 0-1 at half-time due to crowd trouble; originally the result stood and Stade Renard had one point deducted but that decision was revoked and a replay ordered; that never was fixtured and at the end of the season, the match was awarded 0-3 to Colombe
 - não jogado — PWD Bamenda Bamboutos Mbouda (2025-04-27): Bamboutos dns, refixtured
 - não jogado — Dynamo Douala Aigle Royal du Moungo (2025-05-04): Aigle Royal dns due to food poisoning numerous players; award of 3-0 annulled, match refixtured
 - não jogado — Bamboutos Mbouda Colombe Sportive (2025-05-04): Bamboutos dns, match refixtured

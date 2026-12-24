@@ -132,7 +132,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1978-0005,1978,Fase única,,,1978-05-27,,Imara FC,Kahawa Cannons,0,0,,,,,,,RSSSF,rsssf:kenya78:46,,
 1978-0006,1978,Fase única,,,1978-06-04,,Imara FC,Mwenge,1,2,,,,,,,RSSSF,rsssf:kenya78:48,,
 1978-0007,1978,Fase única,,,1978-06-10,,Imara FC,Luo Stars,4,2,,,,,,,RSSSF,rsssf:kenya78:50,,
-1978-0008,1978,Fase única,,,1978-06-28,,Imara FC,Kahawa Cannons,,,,,awd,,,,RSSSF,rsssf:kenya78:52,,decidido fora de campo; originally 1-1; awarded to Maragoli after protest
+1978-0008,1978,Fase única,,,1978-06-28,,Imara FC,Kahawa Cannons,,,,,wo,,,,RSSSF,rsssf:kenya78:52,,W.O.: vitória do Imara FC (a tabela conta a vitória sem gols); originally 1-1; awarded to Maragoli after protest
 1978-0009,1978,Fase única,,,1978-07-08,,Imara FC,Kisumu All Stars,4,3,,,,,,,RSSSF,rsssf:kenya78:54,,
 1978-0010,1978,Fase única,,,1978-07-09,,Imara FC,Motcom,3,2,,,,,,,RSSSF,rsssf:kenya78:56,,
 1978-0011,1978,Fase única,,,1978-07-15,,Imara FC,Motcom,1,2,,,,,,,RSSSF,rsssf:kenya78:58,,
@@ -866,7 +866,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-0057,1992,Fase única,,,1992-03-22,,Re-Union,Kisumu All Stars,2,0,,,,,,,RSSSF,rsssf:kenya92:158,,
 1992-0058,1992,Fase única,,,1992-03-22,,Transcom,Shabana,2,2,,,,,,,RSSSF,rsssf:kenya92:160,,
 1992-0059,1992,Fase única,,,1992-03-22,,Mumias Sugar,Bata Bullets,3,0,,,,,,,RSSSF,rsssf:kenya92:162,,
-1992-0060,1992,Fase única,,,1992-03-22,,Kisumu Telkom,Eldoret FC,,,,,awd,,,,RSSSF,rsssf:kenya92:164,,decidido fora de campo; Rivatex fail to show up - match awarded to Kisumu Posta
+1992-0060,1992,Fase única,,,1992-03-22,,Kisumu Telkom,Eldoret FC,,,,,wo,,,,RSSSF,rsssf:kenya92:164,,W.O.: vitória do Kisumu Telkom (a tabela conta a vitória sem gols); Rivatex fail to show up - match awarded to Kisumu Posta
 1992-0061,1992,Fase única,,,1992-04-05,,AFC Leopards,Tusker FC,2,0,,,,,,,RSSSF,rsssf:kenya92:168,,
 1992-0062,1992,Fase única,,,1992-04-05,,Kisumu Telkom,Kisumu All Stars,1,1,,,,,,,RSSSF,rsssf:kenya92:170,,
 1992-0063,1992,Fase única,,,1992-04-05,,Bandari de Mombasa,Shabana,1,0,,,,,,,RSSSF,rsssf:kenya92:172,,
@@ -1243,7 +1243,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0177,1998,Fase única,,,1998-09-12,,Oserian,Kisumu Telkom,2,1,,,,,,,RSSSF,rsssf:kenya98:314,,
 1998-0178,1998,Fase única,,,1998-09-12,,Mafuko Bombers,Shabana,1,0,,,,,,,RSSSF,rsssf:kenya98:315,,
 1998-0179,1998,Fase única,,,1998-09-12,,Nzoia Sugar,Green Berets,2,1,,,,,,,RSSSF,rsssf:kenya98:316,,
-1998-0180,1998,Fase única,,,1998-09-12,,AFC Leopards,Mumias Sugar,2,0,,,n/p,,,,RSSSF,rsssf:kenya98:317,,"decidido fora de campo; first awarded 2-0; not played due to temporary suspension Mumias; award revoked, to be replayed"
+1998-0180,1998,Fase única,,,1998-09-12,,AFC Leopards,Mumias Sugar,,,,,n/p,,,,RSSSF,rsssf:kenya98:317,,"first awarded 2-0; not played due to temporary suspension Mumias; award revoked, to be replayed"
 1998-0181,1998,Fase única,,,1998-09-13,,AFC Leopards,Ulinzi Stars,2,0,,,,,,,RSSSF,rsssf:kenya98:320,,
 1998-0182,1998,Fase única,,,1998-09-13,,Utalii FC,Kisumu Telkom,1,0,,,,,,,RSSSF,rsssf:kenya98:321,,
 1998-0183,1998,Fase única,,,1998-09-13,,Re-Union,Eldoret FC,1,0,,,,,,,RSSSF,rsssf:kenya98:322,,Sep 14?
@@ -2665,7 +2665,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0042,2003/04,Primeira fase,,,2003-12-12,,Chemelil Sugar,Pan Paper,1,0,,,,,,,RSSSF,rsssf:kenya04:119,,
 2003-04-0043,2003/04,Primeira fase,,,2003-12-12,,Re-Union,Kangemi United,4,2,,,,,,,RSSSF,rsssf:kenya04:120,,
 2003-04-0044,2003/04,Primeira fase,,,2003-12-13,,Ulinzi Stars,Mombasa Heroes,,,,,n/p,,,,RSSSF,rsssf:kenya04:122,,"decidido fora de campo; jogo anulado; Cook N Lite dns, awarded 2-0; to be annulled?; Cook 'N Lite excluído em meados de janeiro por não ir aos jogos fora (""Cook 'N Lite were excluded mid-January""); a tabela da página não conta os jogos dele"
-2003-04-0045,2003/04,Primeira fase,,,2003-12-13,,Administration Police,Coast Stars,,,,,n/p,,,,RSSSF,rsssf:kenya04:123,Ali Kaju 28,jogo anulado (0-1)
+2003-04-0045,2003/04,Primeira fase,,,2003-12-13,,Administration Police,Coast Stars,0,1,,,,,,,RSSSF,rsssf:kenya04:123,,
 2003-04-0046,2003/04,Primeira fase,,,2003-12-20,,Coast Stars,Securicor,3,1,,,,,,,RSSSF,rsssf:kenya04:129,,
 2003-04-0047,2003/04,Primeira fase,,,2003-12-20,,Red Berets,Pan Paper,2,0,,,,,,,RSSSF,rsssf:kenya04:130,,
 2003-04-0048,2003/04,Primeira fase,,,2003-12-20,,Re-Union,Kisumu Telkom,2,1,,,,,,,RSSSF,rsssf:kenya04:132,,
@@ -2762,13 +2762,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0139,2003/04,Primeira fase,B,,2003-09-16,,Coast Stars,Kenya Pipeline,0,2,,,,,,,RSSSF,rsssf:kenya04:700,,
 2003-04-0140,2003/04,Jogos de classificação,,,2004-09-18,,Chemelil Sugar,Kenya Pipeline,1,1,4,3,,,,,RSSSF,rsssf:kenya04:708,,"aet, 4-3 pen"
 2003-04-0141,2003/04,Final,,,2004-09-18,,Ulinzi Stars,Tusker FC,2,2,4,3,,,,,RSSSF,rsssf:kenya04:712,,"aet, 4-3 pen"
-2004-05-0001,2004/05,Primeira fase,A,,2004-09-25,,Mumias Sugar,Ulinzi Stars,0,2,,,awd,,,,RSSSF,rsssf:kenya05:60,,"placar em campo 0-0; announced to be awarded 0-2 to Ulinzi, Mumias used outdated player cards; award revoked"
+2004-05-0001,2004/05,Primeira fase,A,,2004-09-25,,Mumias Sugar,Ulinzi Stars,0,0,,,,,,,RSSSF,rsssf:kenya05:60,,"announced to be awarded 0-2 to Ulinzi, Mumias used outdated player cards; award revoked"
 2004-05-0002,2004/05,Primeira fase,A,,2004-09-25,,Kisumu Telkom,National Bank of Kenya,2,2,,,,,,,RSSSF,rsssf:kenya05:61,,
 2004-05-0003,2004/05,Primeira fase,A,,2004-09-25,,Re-Union,AFC Leopards,0,0,,,,,,,RSSSF,rsssf:kenya05:62,,
 2004-05-0004,2004/05,Primeira fase,A,,2004-09-26,,Nzoia Sugar,Ulinzi Stars,1,1,,,,,,,RSSSF,rsssf:kenya05:64,,
 2004-05-0005,2004/05,Primeira fase,A,,2004-09-26,,Shabana,National Bank of Kenya,1,1,,,,,,,RSSSF,rsssf:kenya05:66,,
 2004-05-0006,2004/05,Primeira fase,A,,2004-09-26,,Gor Mahia,Kangemi United,1,2,,,,,,,RSSSF,rsssf:kenya05:68,,
-2004-05-0007,2004/05,Primeira fase,B,,2004-09-25,,Thika United,Pan Paper,0,2,,,awd,,,,RSSSF,rsssf:kenya05:72,James Omondi 47,"placar em campo 1-0; announced to be awarded 0-2 to Panpaper, Thika used outdated player cards; award revoked"
+2004-05-0007,2004/05,Primeira fase,B,,2004-09-25,,Thika United,Pan Paper,1,0,,,,,,,RSSSF,rsssf:kenya05:72,,"announced to be awarded 0-2 to Panpaper, Thika used outdated player cards; award revoked"
 2004-05-0008,2004/05,Primeira fase,B,,2004-09-25,,Sony Sugar,Administration Police,1,0,,,,,,,RSSSF,rsssf:kenya05:74,,
 2004-05-0009,2004/05,Primeira fase,B,,2004-09-25,,Nairobi City Stars,Kenya Pipeline,1,1,,,,,,,RSSSF,rsssf:kenya05:76,,
 2004-05-0010,2004/05,Primeira fase,B,,2004-09-25,,Red Berets,Tusker FC,2,1,,,,,,,RSSSF,rsssf:kenya05:78,,
@@ -3607,7 +3607,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0220,2006/07,Fase única,,,2006-09-02,,Agro-Chemical,Tusker FC,0,0,,,,,,,RSSSF,rsssf:kenya07:574,,
 2006-07-0221,2006/07,Fase única,,,2006-09-02,,Homegrown,Gor Mahia,0,0,,,,,,,RSSSF,rsssf:kenya07:575,,
 2006-07-0222,2006/07,Fase única,,,2006-09-02,,Mathare United,Kangemi United,,,,,n/p,,,,RSSSF,rsssf:kenya07:576,,"decidido fora de campo; jogo anulado; awarded 2-0; abandoned at 1-1, Kangemi walked off; annulled; desclassificado, com todos os resultados anulados (""disqualied; all results annulled"")"
-2006-07-0223,2006/07,Fase única,,,2006-09-02,,Red Berets,Thika United,,,,,n/p,,,,RSSSF,rsssf:kenya07:577,,jogo anulado (1-0)
+2006-07-0223,2006/07,Fase única,,,2006-09-02,,Red Berets,Thika United,1,0,,,,,,,RSSSF,rsssf:kenya07:577,,
 2006-07-0224,2006/07,Fase única,,,2006-09-09,,Homegrown,Chemelil Sugar,1,2,,,,,,,RSSSF,rsssf:kenya07:580,,
 2006-07-0225,2006/07,Fase única,,,2006-09-09,,Gor Mahia,Mahakama,1,3,,,,,,,RSSSF,rsssf:kenya07:581,,
 2006-07-0226,2006/07,Fase única,,,2006-09-09,,Agro-Chemical,Red Berets,3,1,,,,,,,RSSSF,rsssf:kenya07:582,,

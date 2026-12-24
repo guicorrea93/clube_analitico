@@ -436,7 +436,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0092,2002/03,Fase única,,,2003-01-18,,MDC United,Mzuzu University,6,2,,,,,,,RSSSF,rsssf:malaw03:210,,
 2002-03-0093,2002/03,Fase única,,,2003-01-19,,Chilomoni Rangers,Mzuzu University,2,2,,,,,,,RSSSF,rsssf:malaw03:212,,
 2002-03-0094,2002/03,Fase única,,,2003-02-15,,University FC de Blantyre,Nyasa Big Bullets,2,4,,,,,,,RSSSF,rsssf:malaw03:226,,
-2002-03-0095,2002/03,Fase única,,,2003-03-10,,MDC United,Nyasa Big Bullets,,,,,awd,,,,RSSSF,rsssf:malaw03:229,,decidido fora de campo; finished 0-3 but awarded to MDC because of ineligble player (Aaron Nyasulu) for Bullets
+2002-03-0095,2002/03,Fase única,,,2003-03-10,,MDC United,Nyasa Big Bullets,,,,,wo,,,,RSSSF,rsssf:malaw03:229,,W.O.: vitória do MDC United (a tabela conta a vitória sem gols); finished 0-3 but awarded to MDC because of ineligble player (Aaron Nyasulu) for Bullets
 2002-03-0096,2002/03,Fase única,,,2003-03-15,,Nchalo United,Blue Eagles de Lilongwe,1,0,,,,,,,RSSSF,rsssf:malaw03:234,,
 2002-03-0097,2002/03,Fase única,,,2003-03-16,,Nchalo United,Chilomoni Rangers,6,2,,,,,,,RSSSF,rsssf:malaw03:236,,
 2002-03-0098,2002/03,Fase única,,,2003-03-16,,Mighty Wanderers,Michiru Castles,3,0,,,,,,,RSSSF,rsssf:malaw03:237,,
@@ -450,8 +450,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0106,2002/03,Fase única,,,2003-06-18,,Mighty Tigers,Nyasa Big Bullets,2,2,,,,,,,RSSSF,rsssf:malaw03:271,,
 2002-03-0107,2002/03,Fase única,,,2003-06-21,,Michiru Castles,Silver Strikers,0,3,,,,,,,RSSSF,rsssf:malaw03:273,,
 2002-03-0108,2002/03,Fase única,,,2003-06-22,,Nyasa Big Bullets,Silver Strikers,0,0,,,,,,,RSSSF,rsssf:malaw03:275,,
-2002-03-0109,2002/03,Fase única,,,2003-07-12,,CIVO United,Nyasa Big Bullets,,,,,n/p,,,,RSSSF,rsssf:malaw03:277,CIVO dns after having been communicated the venue of the match very late,
-2002-03-0110,2002/03,Fase única,,,2003-07-13,,Mighty Wanderers,Nyasa Big Bullets,,,,,n/p,,,,RSSSF,rsssf:malaw03:280,,Bullets dns having already left for a training trip to England; later apparently awarded to Wanderers
+2002-03-0109,2002/03,Fase única,,,2003-07-12,,CIVO United,Nyasa Big Bullets,,,,,n/p,,,,RSSSF,rsssf:malaw03:277,,CIVO dns after having been communicated the venue of the match very late
+2002-03-0110,2002/03,Fase única,,,2003-07-13,,Mighty Wanderers,Nyasa Big Bullets,,,,,wo,,,,RSSSF,rsssf:malaw03:280,,W.O.: vitória do Mighty Wanderers (a tabela conta a vitória sem gols); Bullets dns having already left for a training trip to England; later apparently awarded to Wanderers
 2002-03-0111,2002/03,Fase única,,,2003-08-30,,CIVO United,Nyasa Big Bullets,0,4,,,,,,,RSSSF,rsssf:malaw03:284,,
 2004-0001,2004,Fase única,,1,2004-01-10,,Nyasa Big Bullets,Mighty Tigers,,,,,wo,,,,RSSSF,rsssf:malaw04:16,,vitória do Nyasa Big Bullets sem placar conhecido (a página diz só quem venceu)
 2004-0002,2004,Fase única,,1,2004-01-10,,Dwangwa United,Silver Strikers,,,,,wo,,,,RSSSF,rsssf:malaw04:17,,vitória do Silver Strikers sem placar conhecido (a página diz só quem venceu)
@@ -496,7 +496,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0041,2004,Fase única,,,2004-02-01,,CIVO United,MZADD Rangers,1,0,,,,,,,RSSSF,rsssf:malaw04:89,,
 2004-0042,2004,Fase única,,,2004-02-01,,ESCOM United,Nchalo United,1,0,,,,,,,RSSSF,rsssf:malaw04:90,,
 2004-0043,2004,Fase única,,,2004-02-01,,MDC United,Moyale Barracks,1,1,,,,,,,RSSSF,rsssf:malaw04:91,,
-2004-0044,2004,Fase única,,,2004-01-26,,Nyasa Big Bullets,Sammy's United,2,2,,,,,,,RSSSF,rsssf:malaw04:94,,
+2004-0044,2004,Fase única,,,,,Nyasa Big Bullets,Sammy's United,2,2,,,,,,,RSSSF,rsssf:malaw04:94,,Jan 26-Feb 1?
 2004-0045,2004,Fase única,,,2004-02-07,,Blue Eagles de Lilongwe,Nyasa Big Bullets,1,2,,,,,,,RSSSF,rsssf:malaw04:101,,
 2004-0046,2004,Fase única,,,2004-02-07,,CIVO United,MDC United,1,0,,,,,,,RSSSF,rsssf:malaw04:102,,
 2004-0047,2004,Fase única,,,2004-02-07,,Nchalo United,Mighty Wanderers,0,4,,,,,,,RSSSF,rsssf:malaw04:103,,
@@ -764,7 +764,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0087,2006,Fase única,,10,2006-07-02,,Mighty Wanderers,CIVO United,1,0,,,,,,,RSSSF,rsssf:malaw06:173,,
 2006-0088,2006,Fase única,,10,2006-07-02,,Silver Strikers,Blue Eagles de Lilongwe,2,1,,,,,,,RSSSF,rsssf:malaw06:174,,
 2006-0089,2006,Fase única,,10,2006-07-02,,Moyale Barracks,ESCOM United,0,0,,,,,,,RSSSF,rsssf:malaw06:175,,
-2006-0090,2006,Fase única,,10,2006-07-09,,Nchalo United,Mzuzu Central Hospital,,,,,awd,,,,RSSSF,rsssf:malaw06:178,,decidido fora de campo; awarded to Mzuzu original fixture not played Jul 9 when Nchalo failed to show due
+2006-0090,2006,Fase única,,10,2006-07-09,,Nchalo United,Mzuzu Central Hospital,,,,,wo,,,,RSSSF,rsssf:malaw06:178,,W.O.: vitória do Mzuzu Central Hospital (a tabela conta a vitória sem gols); awarded to Mzuzu original fixture not played Jul 9 when Nchalo failed to show due
 2006-0091,2006,Fase única,,11,2006-07-15,,ESCOM United,Nchalo United,2,1,,,,,,,RSSSF,rsssf:malaw06:185,,
 2006-0092,2006,Fase única,,11,2006-07-15,,Silver Strikers,Mighty Tigers,,,,,emp,,,,RSSSF,rsssf:malaw06:186,,empate sem placar conhecido (a página diz só que foi empate)
 2006-0093,2006,Fase única,,11,2006-07-15,,Dwangwa United,Mighty Wanderers,,,,,wo,,,,RSSSF,rsssf:malaw06:187,,vitória do Mighty Wanderers sem placar conhecido (a página diz só quem venceu)
@@ -775,7 +775,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0098,2006,Fase única,,12,2006-08-05,,Silver Strikers,Eagle Beaks,2,0,,,,,,,RSSSF,rsssf:malaw06:199,,
 2006-0099,2006,Fase única,,12,2006-08-06,,Mighty Wanderers,Nchalo United,3,1,,,,,,,RSSSF,rsssf:malaw06:202,,
 2006-0100,2006,Fase única,,12,2006-08-06,,Cobbe Barracks,Nyasa Big Bullets,0,1,,,,,,,RSSSF,rsssf:malaw06:203,,
-2006-0101,2006,Fase única,,12,2006-08-06,,CIVO United,Silver Strikers,2,1,,,awd,,,,RSSSF,rsssf:malaw06:204,,"decidido fora de campo; awarded to Silver, originally 2-1"
+2006-0101,2006,Fase única,,12,2006-08-06,,CIVO United,Silver Strikers,,,,,wo,,,,RSSSF,rsssf:malaw06:204,,"W.O.: vitória do Silver Strikers (a tabela conta a vitória sem gols); awarded to Silver, originally 2-1"
 2006-0102,2006,Fase única,,12,2006-08-06,,Red Lions de Zomba,Sammy's United,,,,,awd,,,,RSSSF,rsssf:malaw06:205,,"decidido fora de campo; awarded, Sammy s dns"
 2006-0103,2006,Fase única,,13,2006-08-12,,Dwangwa United,Nyasa Big Bullets,1,0,,,,,,,RSSSF,rsssf:malaw06:209,,
 2006-0104,2006,Fase única,,13,2006-08-12,,CIVO United,Sammy's United,1,1,,,,,,,RSSSF,rsssf:malaw06:210,,

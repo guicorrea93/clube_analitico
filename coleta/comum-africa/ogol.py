@@ -22,12 +22,15 @@ def _texto(v: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", v))).strip()
 
 
-def calendario(ed: int, cache: Path, prefixo: str) -> list[dict]:
+def calendario(ed: int, cache: Path, prefixo: str, slug: str | None = None) -> list[dict]:
+    """slug: o nome da edição no endereço ("liga-guine-bissau-2022-23"). Com ele, as tentativas alternam o endereço curto
+    (/edicao/-/<id>/calendario) e o com o nome, que às vezes vem certo quando o curto devolve outra página (gnb-1, les-1)."""
     jogos, vistos = [], set()
     for pagina in range(1, 60):
         arq = cache / f"{prefixo}_{ed}_p{pagina}.html"
         for tentativa in range(4):
-            t = pegar(f"{BASE}/edicao/-/{ed}/calendario?page={pagina}", arq, espera=2.5)
+            meio = slug if slug and tentativa % 2 else "-"
+            t = pegar(f"{BASE}/edicao/{meio}/{ed}/calendario?page={pagina}", arq, espera=2.5)
             if t and b"<title>Calend" in t and re.search(rb'href="/edicao/[^"/]*/' + str(ed).encode() + rb'/calendario', t):
                 break
             # o ogol às vezes responde com a página "Competições" (limite de ritmo) ou com o calendário de outra edição:

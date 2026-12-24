@@ -76,7 +76,9 @@ def lista_campeoes(texto: str, secao: str | None = None) -> list[tuple[str, str,
                 celulas += [(x[0], y) for y in x[1:].split(sep)]
             if not celulas:
                 continue
-            if cab is None and all(t == "!" for t, _ in celulas):
+            # cabeçalho com "!" ou, na fr, com "|" e o texto em negrito ("| '''Année''' || '''Champion'''": eth-1, cta-1)
+            negrito = all(re.fullmatch(r"\s*(?:[^|']*\|)?\s*'''[^']+'''\s*", y) for _, y in celulas)
+            if cab is None and (all(t == "!" for t, _ in celulas) or negrito):
                 cab = [_limpa_celula(y).lower() for _, y in celulas]
                 continue
             corpo.append([y for _, y in celulas])

@@ -351,10 +351,10 @@ Gerado por `python coleta/nig-1/importar.py`. Pacote em `data/coleta/nig-1/pacot
 - decidido fora de campo — Malbaza FC Sahel SC (s/d): dates (early Mar)?; awarded 0-3
 - decidido fora de campo — Malbaza FC Ader FC (2011-04-15): awarded 0-3
 - decidido fora de campo — Jangorzo FC Malbaza FC (2011-04-22): awarded 3-0
-- W.O./pontos para o visitante — US Gendarmerie Nationale 1-1 AS Douanes de Niamey (2011-04-22): win awarded to Douanes; goal records not affected
+- W.O./pontos para o visitante — US Gendarmerie Nationale AS Douanes de Niamey (2011-04-22): placar em campo 1-1; win awarded to Douanes; goal records not affected
 - decidido fora de campo — Malbaza FC Racing FC de Boukoki (2011-04-28): awarded 0-3
-- W.O./pontos para o mandante — ASN Nigelec 0-2 AS FAN (2011-04-28): win awarded to NIGELEC; goal records not affected
-- W.O./pontos para o visitante — Urana FC 1-0 Alkali Nassara (2011-05-05): win awarded to Alkali; goal records not affected
+- W.O./pontos para o mandante — ASN Nigelec AS FAN (2011-04-28): placar em campo 0-2; win awarded to NIGELEC; goal records not affected
+- W.O./pontos para o visitante — Urana FC Alkali Nassara (2011-05-05): placar em campo 1-0; win awarded to Alkali; goal records not affected
 - decidido fora de campo — Malbaza FC AS GNN (2011-05-05): awarded 0-3
 - decidido fora de campo — Sahel SC Malbaza FC (2011-05-12): awarded 3-0
 - decidido fora de campo — ASN Nigelec Malbaza FC (2011-07-03): awarded 3-0

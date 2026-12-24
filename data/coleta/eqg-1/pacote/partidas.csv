@@ -73,7 +73,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0024,2012,Fase única,,3,2012-04-21,,Leones Vegetarianos,Deportivo Mongomo,0,2,,,,,,,RSSSF,rsssf:eqguinea2012:72,,
 2012-0025,2012,Fase única,,7,,,Real Sanidad (Evinayong),Deportivo Mongomo,,,,,wo,,,,RSSSF,rsssf:eqguinea2012:100,,vitória do Real Sanidad (Evinayong) sem placar conhecido (a página diz só quem venceu)
 2012-0026,2012,Fase única,,8,2012-05-17,,Atlético Malabo,Real Sanidad (Evinayong),2,0,,,,,,,RSSSF,rsssf:eqguinea2012:105,,
-2012-0027,2012,Fase única,,8,2012-05-17,,Sony de Elá Nguema,Leones Vegetarianos,0,0,,,,,,,RSSSF,rsssf:eqguinea2012:114,,
+2012-0027,2012,Fase única,,,,,Sony de Elá Nguema,Leones Vegetarianos,0,0,,,,,,,RSSSF,rsssf:eqguinea2012:114,,
 2012-0028,2012,Fase única,,10,2012-05-29,,Real Equis Balompié (Malabo),The Panther (Luba),0,6,,,,,,,RSSSF,rsssf:eqguinea2012:117,,
 2012-0029,2012,Fase única,,11,,,Deportivo Mongomo,The Panther (Luba),0,0,,,,,,,RSSSF,rsssf:eqguinea2012:120,,
 2012-0030,2012,Fase única,,12,2012-06-03,,Atlético Semu,The Panther (Luba),1,2,,,,,,,RSSSF,rsssf:eqguinea2012:123,,
@@ -82,7 +82,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0033,2012,Fase única,,28,2012-09-27,,Nsok-Nsomo FC,Atlético Semu,1,1,,,,,,,RSSSF,rsssf:eqguinea2012:138,,
 2012-0034,2012,Fase única,,28,2012-09-27,,Real Castel (Mongomo),San Pablo de Nsork,,,,,wo,,,,RSSSF,rsssf:eqguinea2012:139,,vitória do San Pablo de Nsork sem placar conhecido (a página diz só quem venceu)
 2012-0035,2012,Fase única,,28,2012-09-27,,Leones Vegetarianos,Real Sanidad (Evinayong),0,0,,,,,,,RSSSF,rsssf:eqguinea2012:140,,
-2012-0036,2012,Fase única,,28,2012-10-03,,Sony de Elá Nguema,Nsok-Nsomo FC,5,1,,,,,,,RSSSF,rsssf:eqguinea2012:155,,
+2012-0036,2012,Fase única,,,2012-10-03,,Sony de Elá Nguema,Nsok-Nsomo FC,5,1,,,,,,,RSSSF,rsssf:eqguinea2012:155,,
 2013-0001,2013,Primeira fase,Continental,1,2013-05-04,,Atlético Campo Amor,Águilas Verdes de Guadalupe,0,2,,,,,,,RSSSF,rsssf:eqguinea2013:58,,also reported 0-2
 2013-0002,2013,Primeira fase,Continental,1,2013-05-04,,Dragón FC de Bata,Deportivo Mongomo,,,,,awd,,,,RSSSF,rsssf:eqguinea2013:59,,decidido fora de campo; awarded 0-3 against both teams; Dragón FC and Dep. Mongomo dns
 2013-0003,2013,Primeira fase,Continental,1,2013-05-04,,Akonanguí FC,Real Castel (Mongomo),3,0,,,awd,,,,RSSSF,rsssf:eqguinea2013:60,,decidido fora de campo; awarded 3-0; Real Castel dns

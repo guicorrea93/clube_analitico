@@ -909,7 +909,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0127,2010/11,Fase única,,16,2011-04-15,,US Gendarmerie Nationale,Jangorzo FC,1,1,,,,,,,RSSSF,rsssf:niger2011:262,,
 2010-11-0128,2010/11,Fase única,,16,2011-04-15,,Malbaza FC,Ader FC,0,3,,,awd,,,,RSSSF,rsssf:niger2011:263,,decidido fora de campo; awarded 0-3
 2010-11-0129,2010/11,Fase única,,17,2011-04-22,,Jangorzo FC,Malbaza FC,3,0,,,awd,,,,RSSSF,rsssf:niger2011:266,,decidido fora de campo; awarded 3-0
-2010-11-0130,2010/11,Fase única,,17,2011-04-22,,US Gendarmerie Nationale,AS Douanes de Niamey,,,,,awd,,,,RSSSF,rsssf:niger2011:267,,pontos para o AS Douanes de Niamey (decisão fora de campo); placar em campo 1-1; win awarded to Douanes; goal records not affected
+2010-11-0130,2010/11,Fase única,,17,2011-04-22,,US Gendarmerie Nationale,AS Douanes de Niamey,,,,,wo,,,,RSSSF,rsssf:niger2011:267,,W.O.: vitória do AS Douanes de Niamey (a tabela conta a vitória sem gols); placar em campo 1-1; win awarded to Douanes; goal records not affected
 2010-11-0131,2010/11,Fase única,,17,2011-04-22,,AS Police de Niamey,Ader FC,3,3,,,,,,,RSSSF,rsssf:niger2011:268,,
 2010-11-0132,2010/11,Fase única,,17,2011-04-22,,Alkali Nassara,Dan Kassawa FC,1,1,,,,,,,RSSSF,rsssf:niger2011:269,,
 2010-11-0133,2010/11,Fase única,,17,2011-04-22,,Olympic FC,Urana FC,0,0,,,,,,,RSSSF,rsssf:niger2011:270,,
@@ -922,10 +922,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0140,2010/11,Fase única,,18,2011-04-28,,AS Douanes de Niamey,Olympic FC,2,2,,,,,,,RSSSF,rsssf:niger2011:279,,
 2010-11-0141,2010/11,Fase única,,18,2011-04-28,,Dan Kassawa FC,AS GNN,1,2,,,,,,,RSSSF,rsssf:niger2011:280,,
 2010-11-0142,2010/11,Fase única,,18,2011-04-28,,Akokana FC,Alkali Nassara,1,0,,,,,,,RSSSF,rsssf:niger2011:281,,
-2010-11-0143,2010/11,Fase única,,18,2011-04-28,,ASN Nigelec,AS FAN,,,,,awd,,,,RSSSF,rsssf:niger2011:282,,pontos para o ASN Nigelec (decisão fora de campo); placar em campo 0-2; win awarded to NIGELEC; goal records not affected
+2010-11-0143,2010/11,Fase única,,18,2011-04-28,,ASN Nigelec,AS FAN,,,,,wo,,,,RSSSF,rsssf:niger2011:282,,W.O.: vitória do ASN Nigelec (a tabela conta a vitória sem gols); placar em campo 0-2; win awarded to NIGELEC; goal records not affected
 2010-11-0144,2010/11,Fase única,,18,2011-04-28,,AS Police de Niamey,Sahel SC,2,1,,,,,,,RSSSF,rsssf:niger2011:283,,
 2010-11-0145,2010/11,Fase única,,19,2011-05-05,,Akokana FC,Jangorzo FC,0,0,,,,,,,RSSSF,rsssf:niger2011:286,,
-2010-11-0146,2010/11,Fase única,,19,2011-05-05,,Urana FC,Alkali Nassara,,,,,awd,,,,RSSSF,rsssf:niger2011:287,,pontos para o Alkali Nassara (decisão fora de campo); placar em campo 1-0; win awarded to Alkali; goal records not affected
+2010-11-0146,2010/11,Fase única,,19,2011-05-05,,Urana FC,Alkali Nassara,,,,,wo,,,,RSSSF,rsssf:niger2011:287,,W.O.: vitória do Alkali Nassara (a tabela conta a vitória sem gols); placar em campo 1-0; win awarded to Alkali; goal records not affected
 2010-11-0147,2010/11,Fase única,,19,2011-05-05,,Ader FC,ASN Nigelec,1,1,,,,,,,RSSSF,rsssf:niger2011:288,,
 2010-11-0148,2010/11,Fase única,,19,2011-05-05,,Dan Kassawa FC,AS Police de Niamey,0,1,,,,,,,RSSSF,rsssf:niger2011:289,,
 2010-11-0149,2010/11,Fase única,,19,2011-05-05,,Sahel SC,US Gendarmerie Nationale,2,0,,,,,,,RSSSF,rsssf:niger2011:290,,

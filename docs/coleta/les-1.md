@@ -53,7 +53,7 @@ Gerado por `python coleta/les-1/importar.py`. Pacote em `data/coleta/les-1/pacot
 | 2003/04 | 1 | 14 (14) | 28 | 0 | 0 / 0 | Lesotho Defence Force | jogos incompletos (só os resultados que a página traz) |
 | 2004/05 | 16 | 10 (10) | 34 | 0 | 0 / 0 | Likhopo | jogos incompletos (só os resultados que a página traz) |
 | 2005/06 | 16 | 50 (50) | 117 | 0 | 0 / 0 | Likhopo | jogos incompletos (só os resultados que a página traz) |
-| 2006/07 | 16 | 37 (37) | 104 | 0 | 0 / 0 | Lesotho Correctional Services | jogos incompletos (só os resultados que a página traz) |
+| 2006/07 | 16 | 37 (37) | 103 | 0 | 0 / 0 | Lesotho Correctional Services | jogos incompletos (só os resultados que a página traz) |
 | 2007/08 | 16 | 243 (243) | 549 | 0 | 1 / 0 | Lesotho Correctional Services | pontos corridos |
 | 2008/09 | 16 | 244 (244) | 569 | 0 | 1 / 0 | Lioli | pontos corridos |
 | 2009/10 | 16 | 243 (243) | 558 | 0 | 0 / 1 | Matlama | pontos corridos |
@@ -254,7 +254,7 @@ Gerado por `python coleta/les-1/importar.py`. Pacote em `data/coleta/les-1/pacot
 - jogos incompletos (só os resultados que a página traz)
 - a página traz a tabela final de 16 clubes, mas só uns 44 dos 240 jogos: a tabela é a classificação
 - linha lida como jogo e descartada (clube não reconhecido): leso07:119 «Teyateyaneng x Lioli»
-- decidido fora de campo — Roma Rovers Lesotho Correctional Services (2007-02-11): awarded to LCS; abandoned at 0-1
+- W.O./pontos para o visitante — Roma Rovers Lesotho Correctional Services (2007-02-11): awarded to LCS; abandoned at 0-1
 - W.O./pontos para o visitante — LMPS de Mafeteng Lesotho Correctional Services (2007-04-28): lt
 
 ### 2007/08

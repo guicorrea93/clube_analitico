@@ -237,7 +237,7 @@ Gerado por `python coleta/gha-1/importar.py`. Pacote em `data/coleta/gha-1/pacot
 ### 1997/98
 
 - jogos incompletos (só os resultados que a página traz)
-- decidido fora de campo — Asante Kotoko Dawu Youngstars (1997-12-07): apparently awarded to Kotoko, originally reported 2-3
+- W.O./pontos para o mandante — Asante Kotoko Dawu Youngstars (1997-12-07): apparently awarded to Kotoko, originally reported 2-3
 - decidido fora de campo — Great Olympics Swedru All Blacks (1997-12-07): apparently home win, originally reported 0-1
 
 ### 1999

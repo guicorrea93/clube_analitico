@@ -233,7 +233,7 @@ Gerado por `python coleta/nga-1/importar.py`. Pacote em `data/coleta/nga-1/pacot
 
 ### 2004
 
-- decidido fora de campo — Julius Berger Kano Pillars (s/d): awarded 0-3
+- decidido fora de campo — Julius Berger Kano Pillars (s/d): awarded 0-3 The organizing and disciplinary committee of the NFA had ordered a
 - decidido fora de campo — El-Kanemi Warriors Wikki Tourists (2004-06-05): awarded 0-3; abandoned at 1-1 around 75' when home fans stormed the pitch attacking match officials and the visiting team, who had at least five players injured; match was played at Damataru
 - decidido fora de campo — Gombe United Plateau United (2004-06-20): awarded 3-0; abandoned at 0-1 the appeal committee of NFA have awarded Gombe United the match 3-0
 - decidido fora de campo — Bendel Insurance El-Kanemi Warriors (2004-06-26): awarded 3-0; originally abandoned at 4-0 (!); El-Kanemi walked off

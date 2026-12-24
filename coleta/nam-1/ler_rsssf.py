@@ -199,7 +199,7 @@ _LINHA_TAB_ORIG = rsssf_africa.linha_tabela
 MARCA_SOMA = "[a página: vitórias, empates e derrotas não somam os jogos]"
 
 
-def _linha_tabela_frouxa(l: str) -> dict | None:
+def _linha_tabela_frouxa(l: str, frouxa: bool = False) -> dict | None:   # (o 2º argumento é o do comum; não muda nada)
     """rsssf_africa.linha_tabela, aceitando também a linha de 7 números em que V+E+D não é J (" 7.Orlando Pirates  30
     10 12  7  56-43  32", 1991): a observação leva MARCA_SOMA."""
     r = _LINHA_TAB_ORIG(l)

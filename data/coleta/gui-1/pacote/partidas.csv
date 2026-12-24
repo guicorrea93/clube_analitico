@@ -393,8 +393,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0021,2008,Fase única,,10,2008-04-13,,Hafia FC,Horoya AC,2,0,,,,,,,RSSSF,rsssf:guinea08:116,,
 2008-0022,2008,Fase única,,10,2008-04-13,,CO Kakandé,ASM Sangarédi,0,1,,,,,,,RSSSF,rsssf:guinea08:117,,
 2008-0023,2008,Fase única,,10,2008-04-16,,Ashanti GB,Milo FC de Kankan,2,1,,,,,,,RSSSF,rsssf:guinea08:119,,also reported 1-0
-2008-0024,2008,Fase única,,10,2008-04-16,,ASFAG,Fello Star,1,0,,,,,,,RSSSF,rsssf:guinea08:122,,
-2008-0025,2008,Fase única,,10,2008-04-16,,ASFAG,Hafia FC,1,0,,,,,,,RSSSF,rsssf:guinea08:125,,
+2008-0024,2008,Fase única,,,,,ASFAG,Fello Star,1,0,,,,,,,RSSSF,rsssf:guinea08:122,,
+2008-0025,2008,Fase única,,,,,ASFAG,Hafia FC,1,0,,,,,,,RSSSF,rsssf:guinea08:125,,
 2008-0026,2008,Fase única,,11,,,Satellite FC de Conakry,CI Kamsar,1,1,,,,,,,RSSSF,rsssf:guinea08:128,,
 2008-0027,2008,Fase única,,11,,,AS Baraka Djoma,ASFAG,0,1,,,,,,,RSSSF,rsssf:guinea08:129,,
 2008-0028,2008,Fase única,,11,,,Satellite FC de Conakry,Fello Star,0,1,,,,,,,RSSSF,rsssf:guinea08:134,,
@@ -405,9 +405,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0033,2008,Fase única,,12,2008-04-20,,CI Kamsar,Horoya AC,1,0,,,,,,,RSSSF,rsssf:guinea08:154,,
 2008-0034,2008,Fase única,,12,2008-04-20,,AS Kaloum Star,Fello Star,,,,,n/p,,,,RSSSF,rsssf:guinea08:155,,"jogo anulado (0-0); excluído na 1ª rodada (""annulled; Kaloum excluded""; a tabela da rodada 2: ""excluded""; a copa também: ""AS Kaloum Star excluded"") e rebaixado; os 4 jogos dele que a página traz depois, marcados ""(?!)"" (dois com o Fello Star em dois dias), ficam anulados com os outros"
 2008-0035,2008,Fase única,,12,2008-04-22,,CO Kakandé,Hafia FC,1,2,,,,,,,RSSSF,rsssf:guinea08:157,,
-2008-0036,2008,Fase única,,12,2008-04-22,,AS Kaloum Star,Fello Star,,,,,n/p,,,,RSSSF,rsssf:guinea08:160,,"jogo anulado (2-2); excluído na 1ª rodada (""annulled; Kaloum excluded""; a tabela da rodada 2: ""excluded""; a copa também: ""AS Kaloum Star excluded"") e rebaixado; os 4 jogos dele que a página traz depois, marcados ""(?!)"" (dois com o Fello Star em dois dias), ficam anulados com os outros"
-2008-0037,2008,Fase única,,12,2008-04-22,,ASFAG,Horoya AC,0,0,,,,,,,RSSSF,rsssf:guinea08:161,,
-2008-0038,2008,Fase única,,12,2008-04-22,,Hafia FC,Satellite FC de Conakry,0,0,,,,,,,RSSSF,rsssf:guinea08:162,,
+2008-0036,2008,Fase única,,,,,AS Kaloum Star,Fello Star,,,,,n/p,,,,RSSSF,rsssf:guinea08:160,,"jogo anulado (2-2); excluído na 1ª rodada (""annulled; Kaloum excluded""; a tabela da rodada 2: ""excluded""; a copa também: ""AS Kaloum Star excluded"") e rebaixado; os 4 jogos dele que a página traz depois, marcados ""(?!)"" (dois com o Fello Star em dois dias), ficam anulados com os outros"
+2008-0037,2008,Fase única,,,,,ASFAG,Horoya AC,0,0,,,,,,,RSSSF,rsssf:guinea08:161,,
+2008-0038,2008,Fase única,,,,,Hafia FC,Satellite FC de Conakry,0,0,,,,,,,RSSSF,rsssf:guinea08:162,,
 2008-0039,2008,Fase única,,18,2008-05-11,,AS Kaloum Star,Hafia FC,,,,,n/p,,,,RSSSF,rsssf:guinea08:169,,"jogo anulado (2-1); excluído na 1ª rodada (""annulled; Kaloum excluded""; a tabela da rodada 2: ""excluded""; a copa também: ""AS Kaloum Star excluded"") e rebaixado; os 4 jogos dele que a página traz depois, marcados ""(?!)"" (dois com o Fello Star em dois dias), ficam anulados com os outros"
 2008-0040,2008,Fase única,,18,2008-05-11,,Ashanti GB,Satellite FC de Conakry,0,2,,,,,,,RSSSF,rsssf:guinea08:170,,
 2008-0041,2008,Fase única,,18,2008-05-11,,Fello Star,Milo FC de Kankan,3,0,,,,,,,RSSSF,rsssf:guinea08:171,,

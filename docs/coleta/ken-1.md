@@ -54,16 +54,16 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 | 1995 | 1 | 14 (14) | 33 | 0 | 0 / 0 | Gor Mahia | jogos incompletos (só os resultados que a página traz) |
 | 1996 | 18 | 0 (0) | 0 | 0 | 0 / 0 | Tusker FC | sem jogos (só a tabela final) |
 | 1997 | 17 | 20 (20) | 47 | 0 | 0 / 0 | Utalii FC | jogos incompletos (só os resultados que a página traz) |
-| 1998 | 19 | 268 (268) | 512 | 0 | 0 / 0 | AFC Leopards | jogos incompletos (só os resultados que a página traz) |
+| 1998 | 19 | 268 (268) | 510 | 0 | 0 / 0 | AFC Leopards | jogos incompletos (só os resultados que a página traz) |
 | 1999 | 21 | 299 (299) | 595 | 0 | 0 / 0 | Tusker FC | jogos incompletos (só os resultados que a página traz) |
 | 2000 | 23 | 167 (167) | 345 | 0 | 0 / 0 | Tusker FC | jogos incompletos (só os resultados que a página traz) |
 | 2001 | 20 | 356 (356) | 734 | 0 | 0 / 1 | Oserian | pontos corridos |
 | 2002 | 22 | 213 (213) | 453 | 4 | 0 / 0 | Oserian | jogos incompletos (só os resultados que a página traz) |
 | 2002/03 | 24 | 254 (254) | 487 | 23 | 2 / 0 | Ulinzi Stars | 2 grupos + jogos de classificação + mata-mata |
-| 2003/04 | 17 | 141 (141) | 229 | 126 | 0 / 0 | Ulinzi Stars | jogos incompletos (só os resultados que a página traz) |
-| 2004/05 | 24 | 264 (264) | 486 | 137 | 0 / 0 | Ulinzi Stars | jogos incompletos (só os resultados que a página traz) |
+| 2003/04 | 17 | 141 (141) | 230 | 127 | 0 / 0 | Ulinzi Stars | jogos incompletos (só os resultados que a página traz) |
+| 2004/05 | 24 | 264 (264) | 483 | 138 | 0 / 0 | Ulinzi Stars | jogos incompletos (só os resultados que a página traz) |
 | 2005/06 | 20 | 359 (359) | 707 | 105 | 0 / 0 | Sony Sugar | jogos incompletos (só os resultados que a página traz) |
-| 2006/07 | 20 | 294 (294) | 489 | 4 | 0 / 1 | Tusker FC | pontos corridos |
+| 2006/07 | 20 | 294 (294) | 490 | 4 | 0 / 1 | Tusker FC | pontos corridos |
 | 2008 | 16 | 242 (242) | 451 | 0 | 1 / 0 | Mathare United | pontos corridos |
 | 2009 | 16 | 241 (241) | 487 | 10 | 1 / 0 | Sofapaka | pontos corridos |
 | 2010 | 16 | 242 (242) | 455 | 77 | 1 / 0 | Ulinzi Stars | pontos corridos |
@@ -158,7 +158,7 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 ### 1978
 
 - jogos incompletos (só os resultados que a página traz)
-- decidido fora de campo — Imara FC Kahawa Cannons (1978-06-28): originally 1-1; awarded to Maragoli after protest
+- W.O./pontos para o mandante — Imara FC Kahawa Cannons (1978-06-28): originally 1-1; awarded to Maragoli after protest
 
 ### 1979
 
@@ -219,7 +219,7 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 
 - jogos incompletos (só os resultados que a página traz)
 - abandonado/suspenso, sem valer — Transcom 1-1 Eldoret KCC (1992-03-15): Abandoned - ruling not clear
-- decidido fora de campo — Kisumu Telkom Eldoret FC (1992-03-22): Rivatex fail to show up - match awarded to Kisumu Posta
+- W.O./pontos para o mandante — Kisumu Telkom Eldoret FC (1992-03-22): Rivatex fail to show up - match awarded to Kisumu Posta
 
 ### 1993
 
@@ -424,7 +424,6 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 - não jogado — Coast Stars Chemelil Sugar (2003-11-29): Mombasa stadium being renovated, fixture not communicated
 - anulado — Mombasa Heroes Chemelil Sugar (2003-11-30): Cook 'N Lite excluído em meados de janeiro por não ir aos jogos fora ("Cook 'N Lite were excluded mid-January"); a tabela da página não conta os jogos dele
 - anulado — Ulinzi Stars Mombasa Heroes (2003-12-13): Cook N Lite dns, awarded 2-0; to be annulled?; Cook 'N Lite excluído em meados de janeiro por não ir aos jogos fora ("Cook 'N Lite were excluded mid-January"); a tabela da página não conta os jogos dele
-- anulado — Administration Police 0-1 Coast Stars (2003-12-13)
 - anulado — Mombasa Heroes 1-1 Securicor (2003-12-21): to be annulled?; Cook 'N Lite excluído em meados de janeiro por não ir aos jogos fora ("Cook 'N Lite were excluded mid-January"); a tabela da página não conta os jogos dele
 - decidido fora de campo — Sony Sugar Coast Stars (2004-01-10): Coast Stars dns, awarded 2-0
 - anulado — Shabana Mombasa Heroes (2004-01-10): Cook N Lite dns, awarded 2-0; to be annulled?; Cook 'N Lite excluído em meados de janeiro por não ir aos jogos fora ("Cook 'N Lite were excluded mid-January"); a tabela da página não conta os jogos dele
@@ -452,8 +451,6 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 ### 2004/05
 
 - jogos incompletos (só os resultados que a página traz)
-- decidido fora de campo — Mumias Sugar 0-0 Ulinzi Stars (2004-09-25): announced to be awarded 0-2 to Ulinzi, Mumias used outdated player cards; award revoked
-- decidido fora de campo — Thika United 1-0 Pan Paper (2004-09-25): announced to be awarded 0-2 to Panpaper, Thika used outdated player cards; award revoked
 - decidido fora de campo — Karuturi Sports 0-1 Thika United (2004-10-16): awarded 2-0 to Sher but Sher have announced an appeal, stating that they used outdated player cards like Thika as endorsed by the Normalization
 - decidido fora de campo — Mumias Sugar Shabana (2004-10-24): awarded 2-0; abandoned at 0-0 in 67'; Shabana walked off as a penalty was awarded to Mumias
 - decidido fora de campo — Mumias Sugar Dubai Bank (2005-01-15): awarded 2-0 (?); abandoned at 3-0 in 2nd half, Dubai Bank walked off
@@ -511,9 +508,8 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 ### 2006/07
 
 - tabela publicada x jogos — kenya07:14: Sony Sugar tabela [30, 14, 13, 3, 35, 15] jogos [30, 13, 13, 4, 33, 17] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- tabela publicada x jogos — kenya07:14: Red Berets tabela [30, 13, 7, 10, 35, 35] jogos [30, 13, 7, 10, 37, 37] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — kenya07:14: Red Berets tabela [30, 13, 7, 10, 35, 35] jogos [31, 14, 7, 10, 38, 37] — sobram 1 jogo(s) do clube na fonte dos jogos
 - tabela publicada x jogos — kenya07:14: Nairobi City Stars tabela [30, 11, 9, 10, 32, 29] jogos [30, 11, 8, 11, 31, 30] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- tabela publicada x jogos — kenya07:14: Thika United tabela [30, 8, 15, 7, 24, 21] jogos [29, 8, 15, 6, 24, 20] — faltam 1 jogo(s) do clube na fonte dos jogos
 - tabela publicada x jogos — kenya07:14: Coast Stars tabela [30, 7, 7, 16, 31, 49] jogos [31, 9, 6, 16, 36, 49] — sobram 1 jogo(s) do clube na fonte dos jogos
 - jogos do Kangemi United anulados: desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
 - jogos do Mumias Sugar anulados: dissolvido em junho de 2007, com todos os resultados anulados ("disbanded; all results annulled")
@@ -575,7 +571,6 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 - anulado — Chemelil Sugar 3-0 Kangemi United (2007-08-19): annulled; desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
 - anulado — Kangemi United 1-2 Thika United (2007-08-25): annulled; desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
 - anulado — Mathare United Kangemi United (2006-09-02): awarded 2-0; abandoned at 1-1, Kangemi walked off; annulled; desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
-- anulado — Red Berets 1-0 Thika United (2006-09-02)
 - decidido fora de campo — Ulinzi Stars Coast Stars (2006-09-15): awarded 2-0; Coast Stars dns
 - anulado — Karuturi Sports 2-0 Kangemi United (2006-09-16): annulled; desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
 - anulado — Kangemi United 1-2 Tusker FC (2006-09-30): annulled; desclassificado, com todos os resultados anulados ("disqualied; all results annulled")

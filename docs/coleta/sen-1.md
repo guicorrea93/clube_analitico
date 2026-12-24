@@ -77,7 +77,7 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 | 2021 | 14 | 182 (182) | 354 | 0 | 1 / 0 | Teungueth FC | pontos corridos |
 | 2021/22 | 14 | 182 (182) | 311 | 0 | 1 / 0 | Casa Sports | pontos corridos |
 | 2022/23 | 14 | 182 (182) | 309 | 0 | 1 / 0 | Génération Foot | pontos corridos |
-| 2023/24 | 14 | 184 (184) | 306 | 0 | 0 / 1 | Teungueth FC | pontos corridos |
+| 2023/24 | 14 | 184 (184) | 307 | 0 | 1 / 0 | Teungueth FC | pontos corridos |
 | 2024/25 | 16 | 240 (240) | 413 | 0 | 1 / 0 | ASC Jaraaf | pontos corridos |
 | 2025/26 | 16 | 240 (240) | 382 | 0 | 0 / 1 | Teungueth FC | pontos corridos |
 
@@ -614,14 +614,9 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 ### 2023/24
 
 - ogol: 182 jogos casados (edição 181388 do ogol, 182 jogos)
-- tabela publicada x jogos — sene2024:30: ASC Jaraaf tabela [26, 10, 12, 4, 28, 18] jogos [26, 10, 11, 5, 26, 19] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- tabela publicada x jogos — sene2024:30: Stade de Mbour tabela [26, 4, 14, 8, 20, 23] jogos [26, 5, 13, 8, 21, 21] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- provável jogo da diferença: ASC Jaraaf 0-3 Stade de Mbour (2023-12-30, sene2024:157); com 2-2 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
-- provável jogo da diferença: Stade de Mbour 3-0 ASC Jaraaf (2024-05-13, sene2024:324); com 2-2 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 - não jogado — Diambars Sonacos (2023-11-05): award of 0-3 annulled
 - não jogado — Génération Foot US Gorée (2023-11-06): award of 0-3 annulled
 - decidido fora de campo — Génération Foot Jamono Fatick (2023-11-13): awarded 0-3; Génération Foot forfeited after match was moved to Thiès
-- decidido fora de campo — ASC Jaraaf 2-2 Stade de Mbour (2023-12-30): awarded 0-3 in May(!), award revoked in June
 - decidido fora de campo — Stade de Mbour Jamono Fatick (2024-03-03): awarded 0-3; originally 2-2, Stade used ineligible player
 - decidido fora de campo — Stade de Mbour ASC Jaraaf (2024-05-13): awarded 3-0; originally 0-2
 - decidido fora de campo — ASC Jaraaf Jamono Fatick (2024-05-19): awarded 0-3; originally 0-0

@@ -213,7 +213,7 @@ Gerado por `python coleta/uga-1/importar.py`. Pacote em `data/coleta/uga-1/pacot
 ### 1998
 
 - jogos incompletos (só os resultados que a página traz)
-- abandonado/suspenso, sem valer — SC Villa Express FC (s/d): abandoned at 1-1 in 85' and awarded to Villa
+- W.O./pontos para o mandante — SC Villa Express FC (s/d): abandoned at 1-1 in 85' and awarded to Villa
 
 ### 1999
 

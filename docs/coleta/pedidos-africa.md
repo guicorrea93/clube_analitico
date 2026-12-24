@@ -3454,3 +3454,30 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 6. **O que não deu para coletar:** nada novo.
 7. **Onde a revisão deve olhar primeiro:** CIV1-010 e CIV1-011 (reconferir).
 8. **Próxima competição:** nenhuma; seguem as pendências (parte 2: o código comum).
+
+## Correção — código comum da África (32 ligas) — 24/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** o leitor comum (`coleta/comum-africa/rsssf_africa.py`, `ogol.py`, `wikipedia.py`) ganhou as
+   correções que os agentes do multiagente pediram (lista na seção 4 do `coleta/comum-africa/COMECE-AQUI.md`). As 54
+   ligas foram regeradas; mudaram 32, sempre em poucos jogos:
+   - **W.O. no lugar de "decidido fora de campo" sem placar** ("awarded to X"): bfa, com, gha, ken, les, mwi, nig, uga,
+     zam (a tabela conta a vitória sem gols);
+   - **decisão revogada:** vale o placar de campo (cmr 2015, ken 2004/05, sen 2023/24) ou "n/p" quando o jogo seria
+     refeito (cmr 2005, ken 1998);
+   - **"anulado" no jogo certo** (ken 2003/04 e 2006/07, tan 2001: era o jogo de baixo);
+   - **datas:** jogos com dois dias possíveis ("[Nov 1 or 2]") ficam sem data, com o texto na observação (bot, cgo, les,
+     mwi, nam, rwa, sey, swz, tan, uga, zim, dji); "Round ?" deixa os jogos sem rodada (cta, egy, eqg, gnb, gui, moz);
+   - **grupos:** ben 2021 e 2021/22 (grupo "A-B" e "C-D" do rebaixamento, nos jogos e nas tabelas); lby 2025/26 (as
+     tabelas da fase final deixam de ser da 1ª fase, e a classificação dos 12 da fase final segue a fase final);
+   - **notas** que estavam nos autores passam para a observação (cgo, cmr, cod, mli, nga, sey, tan, uga).
+2. **Commit:** o deste recado (`África: conserto do código comum (sugestões do multiagente), 32 ligas regeradas`).
+3. **Teste de carga:** as 54 ligas juntas numa cópia do banco: OK.
+4. **Pedidos ao banco e ao painel:** recarregar as 32 ligas: ben, bfa, bot, cgo, civ, cmr, cod, com, cta, dji, egy, eqg,
+   gha, gnb, gui, ken, lby, les, mli, moz, mwi, nam, nga, nig, rwa, sen, sey, swz, tan, uga, zam, zim (todas `-1`).
+5. **Decisões tomadas:** só regras de leitura; nenhuma decisão de escopo.
+6. **O que não deu para coletar:** nada novo.
+7. **Onde a revisão deve olhar primeiro:** a classificação de lby 2025/26 (LBY1-003); os W.O. novos; os jogos que
+   perderam a data por ter dois dias possíveis.
+8. **Próxima competição:** nenhuma; seguem as pendências (parte 3: os achados da revisão das 8 ligas revisadas).

@@ -11,8 +11,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0007,1998,Fase única,,,1998-09-29,,Saint Michel United,Western Tigers de Anse Boileau,8,0,,,,,,,RSSSF,rsssf:sey98:39,,
 1998-0008,1998,Fase única,,,1998-10-10,,La Passe FC,Ascot United,3,2,,,,,,,RSSSF,rsssf:sey98:41,,
 1998-0009,1998,Fase única,,,1998-10-13,,Saint Michel United,Saint Louis FC,1,1,,,,,,,RSSSF,rsssf:sey98:43,,
-1998-0010,1998,Fase única,,,1998-10-10,,Ascot United,Falcons (Seicheles),6,1,,,,,,,RSSSF,rsssf:sey98:45,,
-1998-0011,1998,Fase única,,,1998-10-10,,Saint Louis FC,Foresters,3,0,,,,,,,RSSSF,rsssf:sey98:46,,
+1998-0010,1998,Fase única,,,,,Ascot United,Falcons (Seicheles),6,1,,,,,,,RSSSF,rsssf:sey98:45,,"Oct 10,11?"
+1998-0011,1998,Fase única,,,,,Saint Louis FC,Foresters,3,0,,,,,,,RSSSF,rsssf:sey98:46,,"Oct 10,11?"
 1998-0012,1998,Fase única,,,1998-10-25,,Red Star de Anse-aux-Pins,Foresters,1,0,,,,,,,RSSSF,rsssf:sey98:48,,
 1998-0013,1998,Fase única,,,1998-10-28,,Falcons (Seicheles),Saint Louis FC,2,5,,,,,,,RSSSF,rsssf:sey98:50,,
 1998-0014,1998,Fase única,,,1998-11-01,,Red Star de Anse-aux-Pins,Western Tigers de Anse Boileau,2,1,,,,,,,RSSSF,rsssf:sey98:52,,
@@ -94,10 +94,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0072,1999,Fase única,,,1999-09-17,,Saint Louis FC,La Passe FC,,,,,abd,,,,RSSSF,rsssf:sey99:148,,abandonado ou suspenso; não vale na tabela; abd at 0-0 in 82' Replay Sep 21
 1999-0073,1999,Fase única,,,1999-09-17,,Red Star de Anse-aux-Pins,Sunshine SC,0,0,,,,,,,RSSSF,rsssf:sey99:150,,
 1999-0074,1999,Fase única,,,1999-09-17,,Saint Michel United,Rivière Anglaise,8,0,,,,,,,RSSSF,rsssf:sey99:151,,
-1999-0075,1999,Fase única,,,1999-09-25,,Saint Louis FC,Rovers (Seicheles),1,1,,,,,,,RSSSF,rsssf:sey99:154,,
-1999-0076,1999,Fase única,,,1999-09-25,,Red Star de Anse-aux-Pins,Rivière Anglaise,4,1,,,,,,,RSSSF,rsssf:sey99:155,,
-1999-0077,1999,Fase única,,,1999-09-25,,La Passe FC,Ascot United,3,1,,,,,,,RSSSF,rsssf:sey99:156,,
-1999-0078,1999,Fase única,,,1999-09-25,,Saint Michel United,Sunshine SC,2,1,,,,,,,RSSSF,rsssf:sey99:157,,
+1999-0075,1999,Fase única,,,,,Saint Louis FC,Rovers (Seicheles),1,1,,,,,,,RSSSF,rsssf:sey99:154,,"Sep 25,26?"
+1999-0076,1999,Fase única,,,,,Red Star de Anse-aux-Pins,Rivière Anglaise,4,1,,,,,,,RSSSF,rsssf:sey99:155,,"Sep 25,26?"
+1999-0077,1999,Fase única,,,,,La Passe FC,Ascot United,3,1,,,,,,,RSSSF,rsssf:sey99:156,,"Sep 25,26?"
+1999-0078,1999,Fase única,,,,,Saint Michel United,Sunshine SC,2,1,,,,,,,RSSSF,rsssf:sey99:157,,"Sep 25,26?"
 1999-0079,1999,Fase única,,,1999-10-03,,Red Star de Anse-aux-Pins,La Passe FC,2,0,,,,,,,RSSSF,rsssf:sey99:174,,
 1999-0080,1999,Fase única,,,,,Saint Michel United,Rivière Anglaise,3,0,,,,,,,RSSSF,rsssf:sey99:179,,
 1999-0081,1999,Fase única,,,1999-10-24,,Sunshine SC,Rivière Anglaise,6,1,,,,,,,RSSSF,rsssf:sey99:182,,
@@ -386,7 +386,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0090,2002,Fase única,,23,2002-08-24,,La Passe FC,Light Stars,1,1,,,,,,,RSSSF,rsssf:sey02:259,,
 2002-0091,2002,Fase única,,23,2002-08-24,,Anse Réunion FC,Saint Michel United,,,,,n/p,,,,RSSSF,rsssf:sey02:260,,annulled; originally 4-1 but replayed
 2002-0092,2002,Fase única,,23,2002-08-25,,Saint Louis FC,Ascot United,5,0,,,,,,,RSSSF,rsssf:sey02:262,,
-2002-0093,2002,Fase única,,23,2002-12-17,,Anse Réunion FC,Saint Michel United,,,,,n/p,,,,RSSSF,rsssf:sey02:264,"after the match had been rescheduled various times, the federation thought it better not to play it at all and declare two champions",
+2002-0093,2002,Fase única,,23,2002-12-17,,Anse Réunion FC,Saint Michel United,,,,,n/p,,,,RSSSF,rsssf:sey02:264,,"after the match had been rescheduled various times, the federation thought it better not to play it at all and declare two champions"
 2002-0094,2002,Fase única,,23,2002-08-28,,Red Star de Anse-aux-Pins,La Passe FC,1,0,,,,,,,RSSSF,rsssf:sey02:270,,
 2002-0095,2002,Fase única,,24,2002-08-30,,Saint Louis FC,Anse Réunion FC,1,1,,,,,,,RSSSF,rsssf:sey02:274,,
 2002-0096,2002,Fase única,,24,2002-08-31,,Ascot United,Northern Dynamo,1,2,,,,,,,RSSSF,rsssf:sey02:276,,

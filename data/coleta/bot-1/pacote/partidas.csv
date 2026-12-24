@@ -467,7 +467,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0007,2003,Primeira fase,,4,,,Police XI,FC Satmos,,,,,wo,,,,RSSSF,rsssf:bots03:50,,vitória do Police XI sem placar conhecido (a página diz só quem venceu)
 2003-0008,2003,Primeira fase,,5,2003-04-05,,TAFIC,Mochudi Centre Chiefs,2,3,,,,,,,RSSSF,rsssf:bots03:57,,
 2003-0009,2003,Primeira fase,,,2003-04-11,,Mochudi Centre Chiefs,TASC,,,,,n/p,,,,RSSSF,rsssf:bots03:66,,stadium booked for rugby match
-2003-0010,2003,Primeira fase,,,2003-04-12,,Mochudi Centre Chiefs,Extension Gunners,2,0,,,,,,,RSSSF,rsssf:bots03:72,,
+2003-0010,2003,Primeira fase,,,,,Mochudi Centre Chiefs,Extension Gunners,2,0,,,,,,,RSSSF,rsssf:bots03:72,,
 2003-0011,2003,Primeira fase,,,2003-04-26,,Police XI,Mochudi Centre Chiefs,0,1,,,,,,,RSSSF,rsssf:bots03:84,,
 2003-0012,2003,Primeira fase,,,2003-04-26,,TAFIC,Extension Gunners,3,1,,,,,,,RSSSF,rsssf:bots03:85,,
 2003-0013,2003,Primeira fase,,,2003-05-03,,Mogoditshane Fighters,Gilport Lions,2,0,,,,,,,RSSSF,rsssf:bots03:93,,
@@ -537,7 +537,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0061,2003/04,Fase única,,,2004-01-17,,Mogoditshane Fighters,Notwane FC,2,1,,,,,,,RSSSF,rsssf:bots04:173,,
 2003-04-0062,2003/04,Fase única,,,2004-01-18,,BDF XI,Gilport Lions,2,1,,,,,,,RSSSF,rsssf:bots04:175,,
 2003-04-0063,2003/04,Fase única,,,2004-01-24,,Prisons XI,Notwane FC,1,0,,,,,,,RSSSF,rsssf:bots04:177,,
-2003-04-0064,2003/04,Fase única,,,2004-01-24,,TASC,BDF XI,2,1,,,,,,,RSSSF,rsssf:bots04:179,,
+2003-04-0064,2003/04,Fase única,,,,,TASC,BDF XI,2,1,,,,,,,RSSSF,rsssf:bots04:179,,"Jan 24,25?"
 2003-04-0065,2003/04,Fase única,,,2004-01-31,,Gilport Lions,TASC,1,1,,,,,,,RSSSF,rsssf:bots04:181,,
 2003-04-0066,2003/04,Fase única,,,2004-01-31,,BDF XI,Mogoditshane Fighters,0,0,,,,,,,RSSSF,rsssf:bots04:182,,
 2003-04-0067,2003/04,Fase única,,,2004-01-31,,FC Satmos,Notwane FC,1,2,,,,,,,RSSSF,rsssf:bots04:183,,
@@ -819,12 +819,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0212,2004/05,Fase única,,,2005-07-23,,Prisons XI,Police XI,0,4,,,,,,,RSSSF,rsssf:bots05:398,,
 2004-05-0213,2004/05,Fase única,,,2005-07-23,,Union Flamengo Santos,Police XI,1,2,,,,,,,RSSSF,rsssf:bots05:399,,
 2004-05-0214,2004/05,Fase única,,,2005-07-24,,Township Rollers,Orapa Wanderers,3,0,,,,,,,RSSSF,rsssf:bots05:401,,
-2004-05-0215,2004/05,Fase única,,,2005-07-30,,Extension Gunners,TAFIC,4,1,,,,,,,RSSSF,rsssf:bots05:404,,
-2004-05-0216,2004/05,Fase única,,,2005-07-30,,ECCO City Greens,FC Satmos,2,3,,,,,,,RSSSF,rsssf:bots05:405,,
-2004-05-0217,2004/05,Fase única,,,2005-07-30,,Orapa Wanderers,Police XI,3,5,,,,,,,RSSSF,rsssf:bots05:406,,
-2004-05-0218,2004/05,Fase única,,,2005-07-30,,Notwane FC,Gilport Lions,1,1,,,,,,,RSSSF,rsssf:bots05:407,,"inferred, reported 0-0"
-2004-05-0219,2004/05,Fase única,,,2005-07-30,,TASC,BDF XI,0,0,,,,,,,RSSSF,rsssf:bots05:408,,
-2004-05-0220,2004/05,Fase única,,,2005-07-30,,ECCO City Greens,Nico United,1,1,,,,,,,RSSSF,rsssf:bots05:409,,inferred
+2004-05-0215,2004/05,Fase única,,,,,Extension Gunners,TAFIC,4,1,,,,,,,RSSSF,rsssf:bots05:404,,"Jul 30,31?"
+2004-05-0216,2004/05,Fase única,,,,,ECCO City Greens,FC Satmos,2,3,,,,,,,RSSSF,rsssf:bots05:405,,"Jul 30,31?"
+2004-05-0217,2004/05,Fase única,,,,,Orapa Wanderers,Police XI,3,5,,,,,,,RSSSF,rsssf:bots05:406,,"Jul 30,31?"
+2004-05-0218,2004/05,Fase única,,,,,Notwane FC,Gilport Lions,1,1,,,,,,,RSSSF,rsssf:bots05:407,,"Jul 30,31?; inferred, reported 0-0"
+2004-05-0219,2004/05,Fase única,,,,,TASC,BDF XI,0,0,,,,,,,RSSSF,rsssf:bots05:408,,"Jul 30,31?"
+2004-05-0220,2004/05,Fase única,,,,,ECCO City Greens,Nico United,1,1,,,,,,,RSSSF,rsssf:bots05:409,,"Jul 30,31?; inferred"
 2004-05-0221,2004/05,Fase única,,,2005-07-31,,Mochudi Centre Chiefs,Township Rollers,1,0,,,,,,,RSSSF,rsssf:bots05:411,,
 2005-06-0001,2005/06,Fase única,,1,2005-10-14,,Gaborone United,Township Rollers,1,1,,,,,,,RSSSF,rsssf:bots06:37,,
 2005-06-0002,2005/06,Fase única,,1,2005-10-15,,Gilport Lions,BDF XI,1,1,,,,,,,RSSSF,rsssf:bots06:39,,
@@ -872,8 +872,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0044,2005/06,Fase única,,6,2005-11-19,,TASC,Mogoditshane Fighters,1,0,,,,,,,RSSSF,rsssf:bots06:110,,
 2005-06-0045,2005/06,Fase única,,6,2005-11-20,,ECCO City Greens,Mosquito,3,2,,,,,,,RSSSF,rsssf:bots06:112,,
 2005-06-0046,2005/06,Fase única,,6,2005-11-20,,Extension Gunners,Police XI,1,1,,,,,,,RSSSF,rsssf:bots06:113,,
-2005-06-0047,2005/06,Fase única,,6,2005-11-19,,BDF XI,Gaborone United,2,2,,,,,,,RSSSF,rsssf:bots06:115,,
-2005-06-0048,2005/06,Fase única,,6,2005-11-19,,Gilport Lions,Naughty Boys,2,1,,,,,,,RSSSF,rsssf:bots06:116,,
+2005-06-0047,2005/06,Fase única,,6,,,BDF XI,Gaborone United,2,2,,,,,,,RSSSF,rsssf:bots06:115,,"Nov 19,20?"
+2005-06-0048,2005/06,Fase única,,6,,,Gilport Lions,Naughty Boys,2,1,,,,,,,RSSSF,rsssf:bots06:116,,"Nov 19,20?"
 2005-06-0049,2005/06,Fase única,,6,2005-11-23,,Township Rollers,BDF XI,2,1,,,,,,,RSSSF,rsssf:bots06:119,,
 2005-06-0050,2005/06,Fase única,,6,2005-11-23,,Mosquito,TASC,0,1,,,,,,,RSSSF,rsssf:bots06:120,,
 2005-06-0051,2005/06,Fase única,,7,2005-11-26,,Police XI,Prisons XI,1,0,,,,,,,RSSSF,rsssf:bots06:124,,
@@ -1429,7 +1429,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0114,2007/08,Fase única,,,2008-01-26,,Mogoditshane Fighters,Boteti Young Fighters,2,3,,,,,,,RSSSF,rsssf:bots08:244,,
 2007-08-0115,2007/08,Fase única,,,2008-01-26,,ECCO City Greens,Jwaneng Comets,3,1,,,,,,,RSSSF,rsssf:bots08:245,,
 2007-08-0116,2007/08,Fase única,,,2008-01-26,,Notwane FC,BDF XI,2,1,,,,,,,RSSSF,rsssf:bots08:246,,
-2007-08-0117,2007/08,Fase única,,,2008-01-26,,Nico United,TASC,1,1,,,,,,,RSSSF,rsssf:bots08:248,,
+2007-08-0117,2007/08,Fase única,,,,,Nico United,TASC,1,1,,,,,,,RSSSF,rsssf:bots08:248,,"Jan 26,27?"
 2007-08-0118,2007/08,Fase única,,,2008-01-27,,TAFIC,Gaborone United,3,3,,,,,,,RSSSF,rsssf:bots08:250,,
 2007-08-0119,2007/08,Fase única,,,2008-02-02,,Gilport Lions,Mochudi Centre Chiefs,1,2,,,,,,,RSSSF,rsssf:bots08:253,,
 2007-08-0120,2007/08,Fase única,,,2008-02-03,,Notwane FC,ECCO City Greens,1,1,,,,,,,RSSSF,rsssf:bots08:255,,

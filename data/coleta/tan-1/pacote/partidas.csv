@@ -553,7 +553,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0061,2001,Primeira fase,A,6,2001-03-10,,Singida United,Young Africans,1,4,,,,,,,RSSSF,rsssf:tanz01:146,,
 2001-0062,2001,Primeira fase,A,6,2001-03-10,,Lipuli,KJ977 Meru Warriors,1,1,,,,,,,RSSSF,rsssf:tanz01:147,,
 2001-0063,2001,Primeira fase,A,6,2001-03-10,,CDA Dodoma,Kagera Stars,,,,,n/p,,,,RSSSF,rsssf:tanz01:148,,"decidido fora de campo; jogo anulado; awarded 2-0; abd at 0-1 in 70', four Kagera players sent off - annulled; o Kagera Stars foi excluído por não comparecer a 3 jogos; todos os seus jogos foram anulados"
-2001-0064,2001,Primeira fase,A,6,2001-03-10,,Moro United,Reli Morogoro,,,,,n/p,,,,RSSSF,rsssf:tanz01:149,,jogo anulado (2-1)
+2001-0064,2001,Primeira fase,A,6,2001-03-10,,Moro United,Reli Morogoro,2,1,,,,,,,RSSSF,rsssf:tanz01:149,,
 2001-0065,2001,Primeira fase,A,6,2001-03-10,,Kariakoo,Pamba,1,0,,,,,,,RSSSF,rsssf:tanz01:151,,
 2001-0066,2001,Primeira fase,B,6,2001-03-10,,Tukuyu Stars,Toto Africans,1,0,,,,,,,RSSSF,rsssf:tanz01:153,,
 2001-0067,2001,Primeira fase,B,6,2001-03-10,,Bandari,Nazareth,1,0,,,,,,,RSSSF,rsssf:tanz01:154,,
@@ -908,7 +908,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0143,2002,Fase final,,10,2002-10-30,,Moro United,Tanzania Prisons,0,3,,,,,,,RSSSF,rsssf:tanz02:432,,
 2002-0144,2002,Fase final,,11,2002-09-22,,Tukuyu Stars,Tanzania Prisons,0,1,,,,,,,RSSSF,rsssf:tanz02:436,,
 2002-0145,2002,Fase final,,11,2002-09-25,,Simba,Kahama United,3,0,,,,,,,RSSSF,rsssf:tanz02:438,,
-2002-0146,2002,Fase final,,11,2002-10-29,,Mtibwa Sugar,Young Africans,1,2,,,,,,,RSSSF,rsssf:tanz02:440,date unknown but already played,
+2002-0146,2002,Fase final,,11,2002-10-29,,Mtibwa Sugar,Young Africans,1,2,,,,,,,RSSSF,rsssf:tanz02:440,,
 2002-0147,2002,Fase final,,12,2002-10-29,,Simba,Reli Morogoro,4,1,,,,,,,RSSSF,rsssf:tanz02:446,,
 2002-0148,2002,Fase final,,12,2002-11-13,,Kahama United,Mtibwa Sugar,0,0,,,,,,,RSSSF,rsssf:tanz02:450,,
 2002-0149,2002,Fase final,,12,2002-11-13,,Tanzania Prisons,Young Africans,1,4,,,,,,,RSSSF,rsssf:tanz02:451,,
@@ -1095,7 +1095,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0042,2004,Fase única,B,5,2004-05-01,,Moro United,Kariakoo,,,,,n/p,,,,RSSSF,rsssf:tanz04:158,"Azizi Hunter 39, Tito Andrew 49",jogo anulado (2-0); annulled; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
 2004-0043,2004,Fase única,B,5,2004-05-01,,Twiga Sports,Pallsons,,,,,n/p,,,,RSSSF,rsssf:tanz04:160,,jogo anulado (2-1); in Tanga; annulled; o Pallsons desistiu em 3/6; a campanha foi anulada
 2004-0044,2004,Fase única,B,5,2004-05-01,,Mji Mpwapwa,Kahama United,0,0,,,,,,,RSSSF,rsssf:tanz04:161,,
-2004-0045,2004,Fase única,B,5,2004-05-01,,Mtibwa Sugar,JKT Tanzania,1,1,,,,,,,RSSSF,rsssf:tanz04:163,,
+2004-0045,2004,Fase única,B,5,,,Mtibwa Sugar,JKT Tanzania,1,1,,,,,,,RSSSF,rsssf:tanz04:163,,May 1 or 2
 2004-0046,2004,Fase única,A,5,2004-05-01,,Vijana,Maji Maji,2,0,,,,,,,RSSSF,rsssf:tanz04:165,,
 2004-0047,2004,Fase única,A,5,2004-05-02,,Tanzania Prisons,Polisi Dodoma,1,0,,,,,,,RSSSF,rsssf:tanz04:167,,
 2004-0048,2004,Fase única,A,5,2004-05-05,,Arusha FC,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:170,,jogo anulado (2-0); inferred; 2-1?; annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
@@ -1196,7 +1196,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0143,2004,Fase única,A,,2004-07-21,,Bandari,Polisi Dodoma,2,3,,,,,,,RSSSF,rsssf:tanz04:385,,inferred
 2004-0144,2004,Fase única,A,,2004-07-03,,Vijana,Reli Kigoma,,,,,n/p,,,,RSSSF,rsssf:tanz04:388,,jogo anulado; Reli dns; in Tanga; o Reli foi desclassificado em 5/7; a campanha foi anulada
 2004-0145,2004,Fase única,B,,2004-07-04,,JKT Tanzania,Mtibwa Sugar,1,0,,,,,,,RSSSF,rsssf:tanz04:390,,
-2004-0146,2004,Fase única,A,,2004-07-03,,Maji Maji,Polisi Dodoma,1,0,,,,,,,RSSSF,rsssf:tanz04:392,,
+2004-0146,2004,Fase única,A,,,,Maji Maji,Polisi Dodoma,1,0,,,,,,,RSSSF,rsssf:tanz04:392,,"Jul 3,4?"
 2004-0147,2004,Fase única,A,,,,Transit Camp,Polisi Dodoma,2,3,,,,,,,RSSSF,rsssf:tanz04:395,,inferred; Jul 26?
 2004-0148,2004,Fase única,A,,,,Vijana,Transit Camp,0,0,,,,,,,RSSSF,rsssf:tanz04:396,,inferred
 2004-0149,2004,Fase única,B,,,,Kahama United,Mji Mpwapwa,1,0,,,,,,,RSSSF,rsssf:tanz04:397,,inferred

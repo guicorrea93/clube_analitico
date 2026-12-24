@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 64, de 1960/61 a 2025/26; 35 sem jogos.
-- **Jogos:** 5502 (5451 com placar); **gols:** 10282; **gols com autor:** 189 (2%); **cartões:** 0.
+- **Jogos:** 5502 (5450 com placar); **gols:** 10280; **gols com autor:** 189 (2%); **cartões:** 0.
 - **Clubes:** 48; **artilheiros:** 7 edições com artilheiro (8 linhas, com empates).
 - **Classificação final:** 64 edições; **tabelas publicadas guardadas para conferência:** 450 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 18006a11b.

@@ -182,7 +182,7 @@ Gerado por `python coleta/sey-1/importar.py`. Pacote em `data/coleta/sey-1/pacot
 - O Anse Réunion x St Michel do returno foi jogado (4-1), anulado e mandado repetir; a repetição (17/12) não foi jogada, e a federação deu o título aos dois líderes: os dois jogos entram como não jogados, e a tabela (St Michel e Anse Réunion com 31 jogos) fecha assim.
 - título dividido: a federação declarou campeões o La Passe e o St Michel United ("[shared]"), depois que o Anse Réunion x St Michel não foi jogado; o La Passe, 1º na tabela, fica como campeão e o St Michel como co-campeão
 - não jogado — Anse Réunion FC Saint Michel United (2002-08-24): annulled; originally 4-1 but replayed
-- não jogado — Anse Réunion FC Saint Michel United (2002-12-17)
+- não jogado — Anse Réunion FC Saint Michel United (2002-12-17): after the match had been rescheduled various times, the federation thought it better not to play it at all and declare two champions
 - decidido fora de campo — Saint Louis FC Saint Michel United (2002-10-30): abandoned at 1-0 in 55'; St. Louis walked off; awarded 0-2 to St Michel
 
 ### 2003

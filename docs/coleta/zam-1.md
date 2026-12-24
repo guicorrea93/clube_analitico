@@ -129,9 +129,9 @@ Gerado por `python coleta/zam-1/importar.py`. Pacote em `data/coleta/zam-1/pacot
 ### 1972
 
 - jogos incompletos (só os resultados que a página traz)
-- decidido fora de campo — Green Buffaloes Kalulushi Modern Stars (1972-07-02): points awarded to Army; Kalulushi dns twice
-- decidido fora de campo — Kabwe Warriors Mufulira Blackpool (1972-08-26): points awarded to Warriors; Blackpool dns due to bus breaking down on the way
-- abandonado/suspenso, sem valer — Kabwe Warriors Roan United (1972-11-19): abandoned after 30'; awarded to Warriors
+- W.O./pontos para o mandante — Green Buffaloes Kalulushi Modern Stars (1972-07-02): points awarded to Army; Kalulushi dns twice
+- W.O./pontos para o mandante — Kabwe Warriors Mufulira Blackpool (1972-08-26): points awarded to Warriors; Blackpool dns due to bus breaking down on the way
+- W.O./pontos para o mandante — Kabwe Warriors Roan United (1972-11-19): abandoned after 30'; awarded to Warriors
 
 ### 1973
 
@@ -246,7 +246,7 @@ Gerado por `python coleta/zam-1/importar.py`. Pacote em `data/coleta/zam-1/pacot
 - tabela zamb99:233 fora da conferência: tabela do meio da temporada ("Table around this stage")
 - tabela zamb99:236 fora da conferência: tabela do meio da temporada ("Table around this stage", continuação)
 - W.O./pontos para o visitante — Mufulira Blackpool Nchanga Rangers (1999-03-06): lt
-- decidido fora de campo — Nkana Roan United (s/d): awarded to Nkana
+- W.O./pontos para o mandante — Nkana Roan United (s/d): awarded to Nkana
 - decidido fora de campo — Lusaka Tigers Railway Express (1999-11-10): R.E. used unregistered player
 - abandonado/suspenso, sem valer — Ndola Wanderers Green Buffaloes (1999-11-21)
 

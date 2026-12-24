@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 66, de 1961 a 2026; 37 sem jogos.
-- **Jogos:** 6805 (6752 com placar); **gols:** 13636; **gols com autor:** 1137 (8%); **cartões:** 0.
+- **Jogos:** 6805 (6751 com placar); **gols:** 13632; **gols com autor:** 1137 (8%); **cartões:** 0.
 - **Clubes:** 86; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 66 edições; **tabelas publicadas guardadas para conferência:** 675 linhas.
 - **No banco:** sim; **último commit do pacote:** 1127f788c.
@@ -45,8 +45,8 @@ Pontos: como as tabelas da RSSSF contam (Edicao.pontos).
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 22.
-- **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 2001, 2014, 2015.
+- **Edições em que todas as tabelas fecham com os jogos:** 23.
+- **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 2001, 2014.
 - **Edições sem tabela para conferir** (41): 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1981, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2010/11.
 - **Edições com menos jogos que o esperado:** nenhuma.
 
