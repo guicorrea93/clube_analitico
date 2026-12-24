@@ -382,6 +382,40 @@ PARTES = {"BRA": [
      "Mata-mata de acesso entre os primeiros das ligas das federações locais: é a fase final do 5º nível, e os vencedores "
      "sobem à D' Katigoria (1986-2015) e à Epilekti STOK (desde 2016).", False),
 ],
+    # Europa, bloco 4 (24/12/2026)
+    "YUG": [
+    ("", "Prvenstvo Jugoslavije 1945", "Prva savezna liga",
+     "Torneio de setembro de 1945 entre as seleções das seis repúblicas, da Voivodina e do Exército; a RSSSF o põe em nota na "
+     "lista de campeões iugoslavos e o pacote yug-1 o tem como edição de 1945. Não é título de clube.", True),
+],
+    "FIN": [
+    ("", "Mestaruussarja", "Veikkausliiga",
+     "1ª divisão finlandesa de 1930 a 1989. Não houve unificação formal, mas o SPL e a RSSSF contam os títulos numa lista só, "
+     "e o pacote fin-1 já os tem como edições.", True),
+    ("", "Jalkapallon SM-kilpailu (cup)", "Veikkausliiga",
+     "Campeonato finlandês do SPL decidido em mata-mata (1908-1929, 1940 e 1942); os vencedores são campeões finlandeses na "
+     "lista do SPL. No pacote fin-1, já são edições.", True),
+    ("", "Jalkapallon SM-kilpailu (1945-1947)", "Veikkausliiga",
+     "Fase final entre os clubes do SPL e do TUL que deu o título finlandês de 1945 a 1947. No pacote fin-1, já são edições.", True),
+],
+    "LVA": [
+    ("", "Latvijas čempionāts futbolā", "Virslīga",
+     "Campeonato letão da LFS de 1921 a 1926, antes da Virslīga; a RSSSF conta os títulos de 1922 a 1926 na lista de "
+     "campeões. No pacote lva-1, já são edições.", True),
+],
+    "BIH": [
+    ("", "Prva liga NS BiH", "Premijer liga Bosne i Hercegovine",
+     "Liga da NS BiH, a federação reconhecida pela FIFA (1996) e pela UEFA (1998), de 1994-95 a 1999-2000; os títulos contam "
+     "como nacionais. No pacote bih-1, já são edições.", True),
+    ("", "Doigravanje za prvaka Bosne i Hercegovine", "Premijer liga Bosne i Hercegovine",
+     "Play-off do título entre os primeiros da NS BiH e da Herceg-Bosna em 1997-98 e 1999-2000; deu o título nacional e as "
+     "vagas da UEFA. No pacote bih-1, já faz parte dessas edições.", True),
+],
+    "RUS": [
+    ("", "Kubok PFL", "Vtoraya liga Divizion A",
+     "Turno único entre os vencedores das zonas da 2ª divisão (2003-2010), da PFL, para apontar o vencedor geral do 3º nível; "
+     "é uma fase final da divisão, não uma copa à parte.", False),
+],
 }
 
 # turnos cujo pai não é a 1ª divisão da subdivisão (ou a 1ª nacional): (UF ou "", turno) -> nome do pai
@@ -389,4 +423,6 @@ PAI_DO_TURNO = {"BRA": {("RJ", "Taça Santos Dumont"): "Campeonato Carioca - Sé
                         ("AM", "Taça FAF"): "Campeonato Amazonense - Série B"},
                 "CHI": {("", "Torneo de Apertura de la Primera B de Chile"): "Primera B de Chile",
                         ("", "Torneo de Clausura de la Primera B de Chile"): "Primera B de Chile"},
-                "UKR": {("", "Chempionat URSR (zona URSR klasu B i druhoi lihy)"): "Chempionat URSR"}}
+                "UKR": {("", "Chempionat URSR (zona URSR klasu B i druhoi lihy)"): "Chempionat URSR"},
+                "RUS": {("", "Pervenstvo RSFSR po futbolu sredi klubnykh komand"): "Pervenstvo RSFSR po futbolu sredi KFK"},
+                "KAZ": {("", "Chempionat Kazakhskoi SSR (zona Kazakhstana klassa B i vtoroi ligi)"): "Chempionat Kazakhskoi SSR"}}

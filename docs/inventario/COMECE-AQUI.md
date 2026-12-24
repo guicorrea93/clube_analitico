@@ -306,6 +306,25 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
+**Etapa 2 (Europa), bloco 4: feito em 24/12/2026, ainda sem commit** (o Guilherme dá o "sim").
+- Frentes (workflow `docs/inventario/workflow-europa-bloco4.js`): Sérvia e Iugoslávia, Rússia e URSS, Islândia e Irlanda,
+  Armênia e Letônia, Bósnia e Kosovo, Finlândia e Cazaquistão, Liechtenstein, Moldávia e Faroé (15 países). O corte de
+  tempo segue os pacotes: YUG até 1991-92 (yug-1), SRB desde 1992-93, com a RF Iugoslávia e Sérvia e Montenegro (srb-1);
+  URS de 1936 a 1991 (urs-1), RUS desde 1992 (rus-1); o Império Russo e as ligas de cidade (Moscou, São Petersburgo) são RUS.
+- 7 arquivos: `srb-yug`, `rus-urs`, `isl-irl`, `arm-lva`, `bih-kvx`, `fin-kaz` e `lie-mda-fro` (193 linhas depois das
+  saídas). Por país (competições / partes): Sérvia 17/0, Iugoslávia 9/1, Rússia 17/2, URSS 12/0, Islândia 9/0, Irlanda 17/0,
+  Armênia 9/0, Letônia 11/1, Bósnia 31/2, Kosovo 8/0, Finlândia 15/3, Cazaquistão 9/1, Liechtenstein 2/0, Moldávia 8/0,
+  Faroé 7/0, e uma linha da Macedônia do Norte e uma de Montenegro (as subassociações de Skopje e Cetinje, da frente YUG).
+  As 15 ligas principais ganharam o slug do pacote.
+- Total do inventário: 2.515 linhas, com 2.301 competições e 214 partes. Páginas: UEFA 3,6 MB, CONMEBOL 2,1 MB.
+- Decisões da junção e as 114 dúvidas (ainda não revistas) em `duvidas.md`, "Etapa 2, Europa, bloco 4". Saíram as ligas
+  sênior irlandesas (amadoras, sem acesso) e duas repetidas da Bósnia; as fases antigas que davam título (Finlândia,
+  Letônia, Bósnia dos anos 1990, Iugoslávia 1945) viraram partes.
+
+**Próximo passo:** revisar as dúvidas do bloco 4 ou seguir para o bloco 5 (o resto da UEFA: Macedônia do Norte, Albânia,
+Belarus, Lituânia, Gibraltar, Andorra, Malta, Estônia, Geórgia, Irlanda do Norte, Luxemburgo, Montenegro, País de Gales,
+San Marino).
+
 **Etapa 2 (Europa), bloco 3: feito em 24/12/2026.** No GitHub: b5e3b158. A revisão das dúvidas está descrita abaixo.
 - Antes do bloco, a página foi dividida: índice `inventario.html` e uma página por confederação (seção 5.4).
 - Frentes (workflow `docs/inventario/workflow-europa-bloco3.js`): Chipre e Israel, Suíça e Áustria, Hungria e Eslováquia,
@@ -325,8 +344,7 @@ contas e acusa erro de JavaScript e rolagem lateral.
   nomes ucranianos passaram à escrita latina. **Lição:** nomes em escrita não latina deixam a chave do juntar vazia e viram
   "repetidas"; peça às frentes o nome em escrita latina, com o original na observação.
 
-**Próximo passo:** o bloco 4, na ordem do ranking (Sérvia com a Iugoslávia, Rússia com a União Soviética e os seguintes),
-com os recados da revisão do bloco 3.
+Os recados da revisão do bloco 3 para a Rússia e a URSS foram para o recorte do bloco 4.
 
 **Etapa 2 (Europa), bloco 2: feito em 23/12/2026.** No GitHub: 61a02361. A revisão das dúvidas está descrita abaixo.
 - Frentes (workflow `docs/inventario/workflow-europa-bloco2.js`, já com as regras do bloco 1: `divisao` pelo nível
