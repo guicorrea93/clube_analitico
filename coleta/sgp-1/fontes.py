@@ -8,7 +8,8 @@
   pênaltis do jogo;
 - rsssf_tabelas(tp): a tabela final da liga (a de mais jogos da página), com as notas entre colchetes tiradas da
   observação;
-- ogol(tp): jogos do calendário do ogol (de 2008 em diante; só a liga; sem os sem placar);
+- ogol(tp): jogos do calendário do ogol (de 2008 em diante; só a liga; sem os sem placar), com a hora passada para a
+  de Singapura (hora_local, comum-asia/ogol.py);
 - wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
 """
 from __future__ import annotations
@@ -19,13 +20,21 @@ import sys
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI.parent / "comum-asia"))
 sys.path.insert(0, str(AQUI))
 import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from clubes_sgp import clube  # noqa: E402
 from explicacoes import OGOL_CORRIGE, SEM_DATA_RODADA  # noqa: E402
+from ogol import hora_local  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "sgp-1"
+# Hora: o ogol dá a de Brasília (com o horário de verão de antes de 2019); vai no fuso de Singapura (hora_local, +10 ou
+# +11 h). Só 2011 tem hora do ogol no pacote. Conferida em 24/12/2026 com o transfermarkt (data/cache/tm-sgp-1/2010.html,
+# hora da Europa Central): dos 189 jogos casados com hora nas duas fontes, 168 (89%) dão a mesma hora em UTC; os outros
+# 21 diferem em 15 min a 1 h (9 em agosto, mês do Ramadã: 19:30 no ogol, 20:00 no transfermarkt). Ex.: Woodlands
+# Wellington x Albirex Niigata (S) (21/02/2011), ogol 08:30, transfermarkt 12:30 PM, 19:30 em Singapura.
+FUSO = "Asia/Singapore"
 # clubes com todos os jogos anulados que a página não marca um a um (nenhum em Singapura: a RSSSF marca cada jogo)
 ANULADOS: dict = {}
 DESEMPATE = re.compile(r"(?i)^championship play-?off")
@@ -146,7 +155,8 @@ def ogol(tp: str) -> list[dict]:
             continue
         m, v = (OGOL_CORRIGE.get((tp, n), {}).get("clube") or _c(n, tp) for n in (o["mandante"], o["visitante"]))
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"],
-                           o["data"], "ogol", f"ogol:{o['id']}", hora=o.get("hora"), rodada=o.get("rodada"),
+                           o["data"], "ogol", f"ogol:{o['id']}", hora=hora_local(o["data"], o.get("hora"), FUSO),
+                           rodada=o.get("rodada"),
                            secao=o.get("fase")))
     return saida
 
