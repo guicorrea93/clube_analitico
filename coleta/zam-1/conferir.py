@@ -99,7 +99,7 @@ def preparar(e: Edicao) -> dict:
                 jg["j"].data = c["data"]
             if "nota" in c:
                 jg["j"].nota = c["nota"]
-            log.append(f"corrigido — {jg['m']} x {jg['v']} ({jg['j'].data}): {c['motivo']}")
+            log.append(f"corrigido — {jg['m']} x {jg['v']} ({jg['j'].data or 's/d'}): {c['motivo']}")
     jogos = [jg for jg in jogos if not jg.get("descartar")]
     anula = ANULA_CLUBE.get(e.temporada, [])   # clubes que desistiram ou foram excluídos: jogos anulados
     for quem, motivo in ([anula] if isinstance(anula, tuple) else anula):

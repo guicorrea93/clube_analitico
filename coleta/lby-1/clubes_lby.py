@@ -6,8 +6,9 @@
 - as páginas abreviam e mudam a grafia ("Ahly B", "Ahly T", "Al-Ahli Bengh.", "Socour", "Suqoor", "Sokour", "Sweahly",
   "Swehly", "Shawehly", "Tersana", "Tirsana", "Murooj", "Moroug", "Mourouje", "Afriki", "Afriqi", "Africy", "Agdar",
   "Akdhar", "Olomby", "Olympic"): cada grafia na regra do clube;
-- o mesmo clube com outro nome é um só (decisão D-29 a): Al-Shurta = Ittihad Al-Shurta = Polic (o clube da polícia de
-  Trípoli); Al-Ittihad Al-Askari = Ittihad Askari = Al-Ittihad Military; That Al-Remal = Al-Remal; Al-Shabab Al-Arabe =
+- o mesmo clube com outro nome é um só (decisão D-29 a): Al-Shurta = Ittihad Al-Shurta = Polic = Al-Amen Al-Aam (o clube
+  da polícia de Trípoli; 2008/09, D-87 a); Al-Tahra (2001/02) = Al-Dhahra (D-87 b); Al-Bashaer (1982/83) = Al-Bashayer de
+  Misrata (D-87 c); o Al-Wiffak de Benghazi (1998/99) fica separado do Al-Wifaq de Sabratha (D-87 d); Al-Ittihad Al-Askari = Ittihad Askari = Al-Ittihad Military; That Al-Remal = Al-Remal; Al-Shabab Al-Arabe =
   Al-Shabab (1974/75 a 1987); VPG Rafik = Rafik de Sorman;
 - "Al-Ahli" sozinho (1998/99 a 2006/07) é o de Trípoli ou o de Benghazi conforme a edição: vai no Edicao.nomes.
 
@@ -54,7 +55,10 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Al-Ahli de Benghazi", _A + r"ahl[iy]" + _F + r" (?:b|bengh|benghazi|bengazi)$", BEN, 1900, 2100),
     ("Al-Ahli de Trípoli", _A + r"ahl[iy]" + _F + r" (?:t|tr|tripoli)$", TRI, 1900, 2100),
     ("Al-Ittihad Al-Askari", _A + r"ittihad (?:al )?(?:askari|military)" + _F + "$|military union" + _F + "$", TRI, 1900, 2100),
-    ("Al-Shurta", _A + r"(?:ittihad (?:al )?)?(?:shurta|shorta)(?: tripoli)?$|polic[e]?$", TRI, 1900, 2100),
+    # (2008/09: "Ittihad Al-Shurta (Police Unit) were renamed Ittihad Al-Amen Al-'Aam (Public Security Unit) before the
+    # season", lib09: troca só de nome, D-87 a / LBY1-012)
+    ("Al-Shurta", _A + r"(?:ittihad (?:al )?)?(?:shurta|shorta)(?: tripoli)?$|polic[e]?$|"
+     + _A + r"(?:ittihad (?:al )?)?amen(?: al aam)?$", TRI, 1900, 2100),
     ("Al-Ittihad de Misrata", _A + r"ittihad" + _F + r" (?:misrata|misurata)$", MIS, 1900, 2100),
     ("Al-Ittihad de Gharyan", _A + r"ittihad" + _F + r" (?:gharyan|gheryan)$|ittihad gheryan$", GHA, 1900, 2100),
     ("Ittihad Tawergha", r"ittihad tawergha$", MIS, 1900, 2100),
@@ -71,11 +75,14 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Al-Akhdar", _A + r"(?:akhdara?|akdhar|agdar)" + _F + r"(?: (?:al bayda|darnah|benghazi))?$", BAY, 1900, 2100),
     ("Al-Afriqi", _A + r"(?:africy|afriki|afriqi|afreeki)(?: derna)?$", DER, 1900, 2100),
     ("Darnes", r"darnes" + _F + r"(?: derna)?$", DER, 1900, 2100),
-    ("Al-Swihli", _A + r"(?:swihl[iy]|sweahly|swehly|shawehly|shawely|as?swehly)" + _F + r"(?: (?:misrata|misurata))?$", MIS, 1900, 2100),
+    ("Al-Swihli", _A + r"(?:swihl[iy]|sweahly|swehly|shawehly|shawely|as?swehly|sowaihili)" + _F + r"(?: (?:misrata|misurata))?$", MIS, 1900, 2100),
     ("Al-Olympique", _A + r"(?:olympique|olympic|olomby)" + _F + r"(?: (?:az zwiyah|azzaweya|tripoli))?$", ZAW, 1900, 2100),
     ("Al-Soukour", _A + r"(?:soukour|sokour|socour|suqoor|soukour)" + _F + r"(?: tobruk)?$", TOB, 1900, 2100),
     ("Al-Mahalla", _A + r"(?:mahalah?|mahalla|mahalia)" + _F + r"(?: tripoli)?$", TRI, 1900, 2100),
     ("Al-Dhahra", _A + r"(?:dhahra|dahra)" + _F + r"(?: tripoli)?$", TRI, 1900, 2100),
+    # 2001/02: o "Al-Tahra [Tarhurah?]" (11º) é o Al-Dhahra, que continua em 2002/03 com a mesma nota (lib03) sem ter
+    # subido; a Wikipédia fr dá a linha como "Al Dhahra Tripoli" (D-87 b / LBY1-013)
+    ("Al-Dhahra", _A + r"tahra(?: tarhurah)?$", TRI, 2001, 2001),
     ("Al-Shat", r"(?:(?:al |ash |as )?(?:shat|shaat)|aschat)" + _F + r"(?: tripoli)?$", TRI, 1900, 2100),
     ("Al-Tersana", _A + r"(?:tersanah?|tirsana)" + _F + r"(?: ?tripoli)?$", TRI, 1900, 2100),
     ("Al-Murooj", _A + r"(?:murooj|mourouje?|moroug)" + _F + r"(?: al marj)?$", MAR, 1900, 2100),
@@ -98,8 +105,9 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Al-Khums", _A + r"khums" + _F + "$", KHU, 1900, 2100),
     ("Abu Salim", r"abu salim" + _F + r"(?: tripoli)?$", TRI, 1900, 2100),
     ("Asarya", r"asar[iy]a" + _F + "$", NADA, 1900, 2100),
-    ("Al-Bashayer", _A + r"bashayer(?: misrata)?$|" + _A + r"bashaer club$", MIS, 1900, 2100),
-    ("Al-Bashaer", _A + r"bashaer$", NADA, 1900, 2100),
+    # (o Al-Bashaer de 1982/83 é o Al-Bashayer de Misrata: a Wikipédia ar conta 3 temporadas do "نادي البشائر مصراتة",
+    # D-87 c / LBY1-014)
+    ("Al-Bashayer", _A + r"bashayer(?: misrata)?$|" + _A + r"bashaer(?: club)?$", MIS, 1900, 2100),
     ("Al-Kudos", _A + r"kudos$", NADA, 1900, 2100),
     ("Al-Tayaran", _A + r"tayaran$", TRI, 1900, 2100),
     ("Al-Soahel", _A + r"soahel$", NADA, 1900, 2100),
@@ -108,12 +116,10 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Al-Hyad", _A + r"hyad$", NADA, 1900, 2100),
     ("Al-Jadida", _A + r"jadida(?: benghazi)?$", BEN, 1900, 2100),
     ("Al-Jazeera", _A + r"jazeera$", NADA, 1900, 2100),
-    ("Al-Amen Al-Aam", _A + r"amen(?: al aam)?$", NADA, 1900, 2100),
     ("Al-Uruba", _A + r"uruba$", NADA, 1900, 2100),
     ("Al-Mustaqbal", _A + r"mustaqbal$", NADA, 1900, 2100),
     ("Al-Sawaed", _A + r"sawaed$", NADA, 1900, 2100),
     ("Al-Thahra", _A + r"t?hahra$", NADA, 1900, 2100),
-    ("Al-Tahra", _A + r"tahra(?: tarhurah)?$", NADA, 1900, 2100),
     ("Abe Al-Ashhar", r"abe al ashhar$|abelashhar" + _F + "$", NADA, 1900, 2100),
     ("Al-Andalus", _A + r"andalus$", NADA, 1900, 2100),
     ("Al-Ansar Al-Bayda", _A + r"ansar(?: al bayda)?" + _F + "$", BAY, 1900, 2100),

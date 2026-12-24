@@ -370,9 +370,10 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 
 ### 2000/01
 
-- Al-Ittihad de Alexandria x Sohag: a página põe o Al-Ittihad em casa na ida (1-0, 28/09) e na volta (3-1, 18/01); a revisão de 10/12 diz que o transfermarkt dá a ida com o mando invertido, mas o ogol não tem os jogos do Sohag e o transfermarkt não abriu aqui: o mando fica o da página (EGY1-008)
+- três jogos da ida em que a página repete o mandante da volta (Al-Mokawloon x El-Qanah, Al-Masry x Dina Farms, Al-Ittihad de Alexandria x Sohag) entram com o mando invertido: o transfermarkt (e o ogol, nos dois primeiros) dá o outro clube em casa; o placar da RSSSF fica na observação (EGY1-008)
 - ogol: 148 jogos casados (edição 37342 do ogol, 182 jogos)
 - corrigido — El-Qanah x Al-Mokawloon Al-Arab (2000-09-15): mando invertido: o ogol (El Qanah 0-1 El Mokawloon, 15/09/2000) e o transfermarkt dão o El-Qanah em casa na ida (EGY1-008)
+- corrigido — Sohag x Al-Ittihad de Alexandria (2000-09-28): mando invertido: o transfermarkt (rodada 3: 'SH Sohag 0:1 Ittihad Alex', 27/09/2000, no mesmo bloco de 'Dina Farms 0:1 El Masry') dá o Sohag em casa na ida; a página põe o Al-Ittihad em casa nos dois turnos (EGY1-008)
 - corrigido — Dina Farms x Al-Masry (2000-09-28): mando invertido: o ogol (Dina Farms 0-1 Al-Masry, 27/09/2000) e o transfermarkt dão o Dina Farms em casa na ida (EGY1-008)
 - placar diferente no ogol — El-Qanah x Al-Mokawloon Al-Arab (2000-09-15): RSSSF 1-0, ogol 0-1; fica o da RSSSF
 - placar diferente no ogol — Dina Farms x Al-Masry (2000-09-28): RSSSF 1-0, ogol 0-1; fica o da RSSSF
@@ -491,7 +492,8 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 
 ### 2018/19
 
-- ogol: 300 jogos casados (edição 125798 do ogol, 306 jogos)
+- ogol: 301 jogos casados (edição 125798 do ogol, 306 jogos)
+- corrigido — Al-Ahly x Zamalek (2019-07-28): Al-Ahly 1-0 Zamalek da rodada 34 é de 28/07/2019 (a página: 'Round 34 ... [Jun 3] ... [Jul 28] Ahly 1-0 Zamalek'); o acerto de ano pela janela dava 2018-07-28, antes da 1ª rodada (EGY1-001)
 - data diferente no ogol — El-Dakhleya x Haras El-Hodoud: RSSSF 2019-01-14, ogol 2019-01-05; fica a da RSSSF
 
 ### 2019/20

@@ -4,11 +4,11 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 
 ## 1. O que temos
 
-- **Edições:** 67, de 1960 a 2025/26; 35 sem jogos.
-- **Jogos:** 5007 (4907 com placar); **gols:** 10372; **gols com autor:** 218 (2%); **cartões:** 0.
-- **Clubes:** 58; **artilheiros:** 15 edições com artilheiro (15 linhas, com empates).
+- **Edições:** 67, de 1960 a 2025/26; 33 sem jogos.
+- **Jogos:** 5218 (5116 com placar); **gols:** 10809; **gols com autor:** 235 (2%); **cartões:** 0.
+- **Clubes:** 59; **artilheiros:** 21 edições com artilheiro (21 linhas, com empates).
 - **Classificação final:** 67 edições; **tabelas publicadas guardadas para conferência:** 504 linhas.
-- **No banco:** sim; **último commit do pacote:** be7e95428.
+- **No banco:** sim; **último commit do pacote:** 1eb8e3459.
 - **Observação da competição:** Campeonato nacional da Costa do Marfim de 1960 a 2025/26, como a lista de campeões da RSSSF (Championnat National; Ligue 1 desde 2008): ano civil até 2012, duas metades de 2012/13 em diante. Sem a era colonial (1956 e 1958).
 
 ## 2. Edições, fontes e regras
@@ -49,9 +49,9 @@ Pontos: como as tabelas da RSSSF contam (Edicao.pontos): 3-2-1 até 1987/88 ("3-
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
 - **Edições em que todas as tabelas fecham com os jogos:** 23.
-- **Edições com alguma tabela divergente** (5; motivo no relatório, na edição): 1999, 2000, 2003, 2005, 2006.
+- **Edições com alguma tabela divergente** (5; motivo no relatório, na edição): 2000, 2003, 2005, 2006, 2023/24.
 - **Edições sem tabela para conferir** (39): 1960, 1961, 1962, 1963, 1963/64, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1986/87, 1987/88, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 2011, 2012.
-- **Edições com menos jogos que o esperado:** nenhuma.
+- **Edições com menos jogos que o esperado:** 1999 (201 de 210).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -62,9 +62,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 1 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 23 | 4% | 0% | 96% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 485 | 99% | 0% | 100% | 0% | 0% | 0% | 6% | 0.0 |
+| 1990s | 10 | 485 | 98% | 0% | 100% | 2% | 5% | 0% | 7% | 0.0 |
 | 2000s | 10 | 1657 | 98% | 0% | 100% | 0% | 0% | 0% | 5% | 0.0 |
-| 2010s | 11 | 1598 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 11 | 1809 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1243 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na África: nenhuma fonte em lote tem.
@@ -85,7 +85,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1986/87: 16 clubes
 - 1987/88 a 1990: 1 clubes
 - 1991: 16 clubes
-- 1992 a 1993: 1 clubes
+- 1992: 1 clubes
+- 1993: 16 clubes
 - 1994 a 1995: 6 clubes
 - 1996: 1 clubes
 - 1997 a 1998: 16 clubes
@@ -122,15 +123,18 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1987/88: jogos incompletos (só as rodadas 2 e 16)
 - 1989 a 1990: sem jogos (só o campeão)
 - 1991: sem jogos (só a tabela final)
-- 1992 a 1993: sem jogos (só o campeão)
+- 1992: sem jogos (só o campeão)
+- 1993: sem jogos (só os participantes e o campeão)
 - 1994 a 1995: sem jogos (só a tabela final)
 - 1996: sem jogos (só o campeão)
-- 1997 a 1999: 2 grupos + fase final
-- 2000: 2 grupos + desempate + fase final
+- 1997 a 1998: 2 grupos + fase final
+- 1999: jogos incompletos (faltam 9 jogos da 1ª fase)
+- 2000: 2 grupos + fase final + desempate
 - 2001: pontos corridos
 - 2002 a 2003: 2 grupos + fase final
 - 2004 a 2010: pontos corridos
-- 2011 a 2012: sem jogos (só a tabela final)
+- 2011: jogos incompletos (faltam 9 jogos da 1ª fase e os 6 do grupo do rebaixamento)
+- 2012: jogos incompletos (faltam 14 jogos da 1ª fase)
 - 2012/13 a 2019/20: pontos corridos
 - 2020/21: 2 grupos + fase final
 - 2021/22 a 2025/26: pontos corridos
@@ -140,9 +144,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1997: Primeira fase (grupos, 2 grupos); Fase final (liga)
 - 1998: Primeira fase (grupos, 2 grupos); Fase final (liga)
 - 1999: Primeira fase (grupos, 2 grupos); Fase final (liga)
-- 2000: Primeira fase (grupos, 2 grupos); Desempate do 2º lugar (mata_mata, jogo_unico); Fase final (liga)
+- 2000: Primeira fase (grupos, 2 grupos); Fase final (liga); Desempate do 2º lugar (mata_mata, jogo_unico)
 - 2002: Primeira fase (grupos, 2 grupos); Fase final (liga)
 - 2003: Primeira fase (grupos, 2 grupos); Fase final (liga)
+- 2011: Primeira fase (grupos, 2 grupos); Fase final (liga)
+- 2012: Primeira fase (grupos, 2 grupos); Grupo do rebaixamento (liga); Fase final (liga)
 - 2020/21: Primeira fase (grupos, 2 grupos); Fase final (liga)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
@@ -186,12 +192,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1990: a RSSSF só traz o campeão
 - 1991: a RSSSF só traz a tabela final
 - 1992: a RSSSF só traz o campeão
-- 1993: a RSSSF só traz o campeão
+- 1993: a RSSSF só traz os participantes (dois grupos de 8 e os 8 da fase final, sem a ordem) e o campeão
 - 1994: a RSSSF só traz a tabela da fase final (a "Super Division")
 - 1995: a RSSSF só traz a tabela da fase final (a "Super Division")
 - 1996: a RSSSF só traz o campeão
-- 2011: a RSSSF só traz as tabelas (1ª fase em dois grupos, grupo do título e grupo do rebaixamento)
-- 2012: a RSSSF só traz as tabelas (1ª fase em dois grupos, grupo do título e grupo do rebaixamento)
+- 2011: a RSSSF só traz as tabelas (1ª fase em dois grupos, grupo do título e grupo do rebaixamento); os jogos vêm do Soccerway (decisão D-78)
+- 2012: a RSSSF só traz as tabelas (1ª fase em dois grupos, grupo do título e grupo do rebaixamento); os jogos vêm do Soccerway (decisão D-78)
+- 2019/20: interrompida em março de 2020 (Covid-19) depois de 20 das 26 rodadas (último jogo em 08/03/2020) e encerrada em 25/06/2020 com o título para o líder (L'Équipe, 26/06/2020; RSSSF: "Table at abandonment"); no começo foi anunciado que ninguém cairia, mas WAC e Issia Wazi foram rebaixados
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
@@ -229,7 +236,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1973 | ASEC Mimosas | — |
 | 1974 | ASEC Mimosas | — |
 | 1975 | ASEC Mimosas | — |
-| 1976 | SC Gagnoa | Gonfreville Alliance de Bouaké |
+| 1976 | SC Gagnoa | Alliance Bouaké |
 | 1977 | Africa Sports | — |
 | 1978 | Africa Sports | — |
 | 1979 | Stella Club d'Adjamé | — |
@@ -253,7 +260,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1997 | ASEC Mimosas | SOA |
 | 1998 | ASEC Mimosas | FC Man |
 | 1999 | Africa Sports | ASEC Mimosas |
-| 2000 | ASEC Mimosas | Sabé Sports |
+| 2000 | ASEC Mimosas | Africa Sports |
 | 2001 | ASEC Mimosas | Satellite FC |
 | 2002 | ASEC Mimosas | Jeunesse Club d'Abidjan |
 | 2003 | ASEC Mimosas | Africa Sports |
@@ -281,7 +288,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Stade d'Abidjan | ASEC Mimosas |
 | 2025/26 | ASEC Mimosas | FC San-Pédro |
 
-**Rebaixados marcados na classificação:** 68 em 28 edições (só onde a tabela publicada marca a queda); quem mais caiu: USC Bassam (4), Réveil Club de Daloa (4), SC Gagnoa (3), Issia Wazi (3), Séwé Sport (3).
+**Rebaixados marcados na classificação:** 66 em 27 edições (só onde a tabela publicada marca a queda); quem mais caiu: Réveil Club de Daloa (3), Issia Wazi (3), SC Gagnoa (3), USC Bassam (3), Séwé Sport (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -291,12 +298,51 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/civ-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 2)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 41)
 
 - **2002 · ivo02:232:** [wo_v, gm = None, gv = None] "awarded to Daloa; originally 3-1" sem placar: vitória do Daloa sem gols, como a tabela conta ("[*14] w/o goals awarded match round 14")
 - **2006 · ivo06:71:** [oficial = (0, 3)] "n/p" na página, mas com "awarded 0-3; Africa forfait": o 0-3 dado vale (a tabela conta o jogo)
+- **1998 · ivo98:176:** [troca_mando = True, obs = mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)] mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- **1999 · ivo99:379:** [troca_mando = True, obs = mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)] mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- **1999 · ivo99:419:** [troca_mando = True, obs = mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)] mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- **1999 · ivo99:421:** [troca_mando = True, obs = mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)] mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- **1999 · ivo99:425:** [troca_mando = True, obs = mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)] mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- **1999 · ivo99:434:** [troca_mando = True, obs = mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)] mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- **1999 · ivo99:435:** [troca_mando = True, obs = mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)] mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- **2000 · ivo00:118:** [troca_mando = True, obs = mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)] mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- **2000 · ivo00:126:** [troca_mando = True, obs = mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)] mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- **2000 · ivo00:130:** [troca_mando = True, obs = mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)] mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- **2000 · ivo00:203:** [troca_mando = True, obs = mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)] mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- **2000 · ivo00:205:** [troca_mando = True, obs = mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)] mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- **2000 · ivo00:263:** [troca_mando = True, obs = mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)] mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- **2001 · ivo01:151:** [troca_mando = True, obs = mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)] mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- **2001 · ivo01:186:** [troca_mando = True, obs = mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)] mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- **1999 · ivo99:440:** [gm = 1, gv = 4, obs = RSSSF 4-1; a tabela da RSSSF e a matriz da Wikipédia fr dão 1-4] a página dá 4-1, mas a tabela dela (Bassam 8-21, Korhogo 8-26) só fecha com 1-4, o placar da matriz de resultados da Wikipédia fr
+- **2023/24 · ivo2024:440:** [gm = 3, gv = 0, obs = RSSSF 2-0; Soccerway e as tabelas da Wikipédia (en e fr) dão 3-0] a RSSSF dá 2-0 (e a tabela dela segue o 2-0); o Soccerway dá 3-0 e as tabelas da Wikipédia en e fr (SOL 32-31, ASI 27-47) fecham com o 3-0
+- **2012 · soccerway:dU2hZrCc:** [wo_m, gm = 2, gv = 2, gcp = (0, 5), obs = Soccerway 3-0; a tabela da RSSSF conta 2-2 para o ASI e 0-5 para o SOA] 2-2 em campo, vitória dada ao ASI (com 2-2) e derrota por 0-5 ao SOA (nota da RSSSF); o Soccerway dá 3-0
+- **1999 · ivo99:194:** [abandonado] "[abandoned]" sem "result stood" nem placar dado: abandonado, não vale na tabela (como os outros abandonados)
+- **1999 · ivo99:271:** [wo_v, gm = 0, gv = 0, nota = o Gagnoa escalou um jogador irregular e perdeu os pontos (decisão de 19/08)] "[awarded*]": 0-0 em campo e derrota do Gagnoa por jogador irregular (nota do asterisco)
+- **1999 · ivo99:281:** [gols_texto = ] a nota do asterisco do Gagnoa x San Pedro não é autor de gol
+- **1997 · ivo97:84:** [data = 1997-03-18] "played Mar 18"
+- **1997 · ivo97:102:** [data = 1997-04-10] "played Apr 10"
+- **1997 · ivo97:172:** [data = 1997-05-21] "played May 21"
+- **1997 · ivo97:191:** [data = 1997-06-04] "played Jun 4"
+- **1999 · ivo99:196:** [data = 1999-06-03] "[Jun 3 - inferred]"
+- **1997 · ivo97:90:** [data = None] "played later" / "later": jogado depois, sem data na página
+- **1997 · ivo97:101:** [data = None] "played later" / "later": jogado depois, sem data na página
+- **1997 · ivo97:126:** [data = None] "played later" / "later": jogado depois, sem data na página
+- **1999 · ivo99:245:** [data = None] "played later" / "later": jogado depois, sem data na página
+- **2000 · ivo00:145:** [data = None] "played later" / "later": jogado depois, sem data na página
+- **1999 · ivo99:154:** [data = 1999-08-19, nota = replay em 19/08; o 1º jogo (22/05) foi abandonado aos 75 min, com o Stade vencendo por 1-0, quando o assistente foi ferido por um objeto atirado da arquibancada] "[Aug 19 *]": o 0-2 é o do replay de 19/08 (nota do asterisco)
+- **1999 · ivo99:164:** [nota = ] a nota do asterisco (replay em 19/08) é do Daoukro x Stade
+- **2001 · ivo01:76:** [data = None, nota = a página dá a rodada 6 em "Mar 7-9", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): provável erro de digitação de 7 a 9/04; data deixada em branco] "Round 6 [Mar 7-9]", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): data deixada em branco
+- **2001 · ivo01:77:** [data = None, nota = a página dá a rodada 6 em "Mar 7-9", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): provável erro de digitação de 7 a 9/04; data deixada em branco] "Round 6 [Mar 7-9]", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): data deixada em branco
+- **2001 · ivo01:78:** [data = None, nota = a página dá a rodada 6 em "Mar 7-9", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): provável erro de digitação de 7 a 9/04; data deixada em branco] "Round 6 [Mar 7-9]", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): data deixada em branco
+- **2001 · ivo01:79:** [data = None, nota = a página dá a rodada 6 em "Mar 7-9", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): provável erro de digitação de 7 a 9/04; data deixada em branco] "Round 6 [Mar 7-9]", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): data deixada em branco
+- **2001 · ivo01:80:** [data = None, nota = a página dá a rodada 6 em "Mar 7-9", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): provável erro de digitação de 7 a 9/04; data deixada em branco] "Round 6 [Mar 7-9]", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): data deixada em branco
+- **2001 · ivo01:81:** [data = None, nota = a página dá a rodada 6 em "Mar 7-9", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): provável erro de digitação de 7 a 9/04; data deixada em branco] "Round 6 [Mar 7-9]", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): data deixada em branco
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 14)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 21)
 
 - **1998:** W.O. com dois placares (regra da federação marfinense): o vencedor fica com o placar dado a ele ("awarded 2-0 to the winners") e a tabela conta 0-5 contra o perdedor ("and 0-5 against the losers"). O jogo fica com o placar do vencedor e a observação diz os 0-5; a conferência conta os 5 gols sofridos do perdedor
 - **2003:** ASEC Mimosas e SOA não fecham com a tabela por um gol: com o ASEC 8-1 SOA ou o SOA 1-3 ASEC sem o gol do SOA (8-0 ou 0-3) as duas linhas fechariam; só a tabela indica isso e não diz qual dos dois jogos, então o placar fica o da página
@@ -305,11 +351,18 @@ Registradas em `coleta/civ-1/explicacoes.py`; cada uma também aparece no relat�
 - **2009:** W.O. com dois placares (regra da federação marfinense): o vencedor fica com o placar dado a ele ("awarded 2-0 to the winners") e a tabela conta 0-5 contra o perdedor ("and 0-5 against the losers"). O jogo fica com o placar do vencedor e a observação diz os 0-5; a conferência conta os 5 gols sofridos do perdedor
 - **2012/13:** W.O. com dois placares (regra da federação marfinense): o vencedor fica com o placar dado a ele ("awarded 2-0 to the winners") e a tabela conta 0-5 contra o perdedor ("and 0-5 against the losers"). O jogo fica com o placar do vencedor e a observação diz os 0-5; a conferência conta os 5 gols sofridos do perdedor
 - **2015/16:** W.O. com dois placares (regra da federação marfinense): o vencedor fica com o placar dado a ele ("awarded 2-0 to the winners") e a tabela conta 0-5 contra o perdedor ("and 0-5 against the losers"). O jogo fica com o placar do vencedor e a observação diz os 0-5; a conferência conta os 5 gols sofridos do perdedor (cinco jogos com 3-0 e 0-5). A tabela da Wikipédia conta 0-3 para o perdedor
-- **1997:** as tabelas dos dois grupos da 1ª fase só têm pontos e saldo: os clubes que não foram à "Super Division" ficam na ordem calculada com os jogos, e os rebaixados (Daloa, Oumé, Bassam e Lazer) vêm da página
-- **1999:** as listas dos dois grupos da 1ª fase só têm a ordem e os pontos: os clubes que não foram à "Super Division" ficam na ordem calculada com os jogos, e os seis rebaixados vêm da página ("[relegated]")
+- **1997:** as tabelas dos dois grupos da 1ª fase só têm pontos e saldo (e os jogos têm muitos "w-l" e "tie" sem placar): os clubes que não foram à "Super Division" entram com os pontos da página, sem os números calculados com os jogos (classificação parcial, CIV1-004), na ordem dos pontos e do saldo (D-02); o Lazer, que desistiu ("withdrew"), fica no fim; os rebaixados (Daloa, Oumé, Bassam e Lazer) vêm da página
+- **1997:** o "Bassam" rebaixado é o JS Bassam, não o USC Bassam, que estava na 2ª divisão e subiu para 1998 (decisão D-76; Wikipédia fr 1997)
+- **1999:** as listas dos dois grupos da 1ª fase só têm a ordem e os pontos (o grupo B nem os pontos: "There were too many missing results to reconstruct the final table in Pool B"): os clubes que não foram à "Super Division" entram com a posição no grupo e os pontos que a página dá, sem os números calculados com os jogos (classificação parcial, CIV1-004); sem os pontos do grupo B, a ordem é a da posição no grupo (o 4º do A, o 4º do B, o 5º do A...); os seis rebaixados vêm da página ("[relegated]")
+- **1999:** faltam 9 jogos da 1ª fase (a página marca as rodadas sem resultado: "[*15,18]"): 171 de 180 (CIV1-005)
 - **1999:** na "Super Division" os autores dos gols vêm sem colchetes, numa coluna à direita do placar
-- **1999:** USC Bassam e CO Korhogo não fecham com a tabela da "Super Division": com o Korhogo 4-1 Bassam da última rodada invertido (1-4) as duas linhas fechariam, mas só a tabela indica isso (não há outra fonte); o placar fica o da página
+- **1999:** Korhogo x Bassam da última rodada: a página dá 4-1, mas a tabela da "Super Division" só fecha com 1-4, o placar da matriz de resultados da Wikipédia fr; fica 1-4 (CIV1-007)
 - **2000:** o Alliance Bouaké não fecha com a tabela do grupo A: a própria página avisa que "other tables suggest 1st round match SOA vs Alliance finished 0-4 instead of 4-4" (o jogo traz "[0-4?]"), mas nem com 0-4 a linha fecha; o placar fica o da página (4-4)
+- **2000:** Africa Sports e Sabé terminaram a fase final com 16 pontos; o desempate do 2º lugar (Africa 2-2 Sabé, 3-0 nos pênaltis, 28/11) dá o 2º lugar ao Africa (CIV1-001); a classificação fica com os números da fase final
+- **2011:** os jogos vêm do Soccerway (decisão D-78): 105 dos 120; o grupo do título tem os 30 jogos e fecha com a tabela da RSSSF; da 1ª fase faltam 9 jogos (75 de 84) e do grupo do rebaixamento os 6. Os jogos que o feed traz fecham com as tabelas dos grupos da RSSSF (as diferenças são só os jogos que faltam). A classificação segue as tabelas da RSSSF
+- **2012:** os jogos vêm do Soccerway (decisão D-78): 106 dos 120; o grupo do título (30) e o do rebaixamento (6) estão completos e fecham com a RSSSF, fora o ASI x SOA (Soccerway 3-0): a RSSSF diz que o jogo terminou 2-2 e foi dado ao ASI (vitória com 2-2 para ele, derrota por 0-5 para o SOA); da 1ª fase faltam 14 jogos (70 de 84). A classificação segue as tabelas da RSSSF
+- **2012:** grupo A da 1ª fase: a RSSSF diz que o Africa Sports e o EF Yéo Martial tiveram um jogo dado por 0-5 contra eles que tinha terminado em vitória de 1-0 do adversário; o Soccerway não diz qual (o Africa perdeu por 1-0 do Bassam e do ASI) e os jogos ficam com o placar de campo
+- **2023/24:** SOL FC x AS Indenié da última rodada: a RSSSF dá 2-0, o Soccerway dá 3-0 e as tabelas da Wikipédia en e fr (SOL 32-31, ASI 27-47) fecham com o 3-0; fica 3-0 (CIV1-008). A tabela da RSSSF segue o 2-0 e não fecha nas linhas dos dois; a classificação usa os números dos jogos, e o SOL (32-31) fica em 9º, à frente do CO Korhogo (31-31), os dois com 40 pontos
 - **2005:** Stade d'Abidjan e Stella Club d'Adjamé não fecham com a tabela (uma vitória e 3 gols trocados entre eles), mas nenhum dos dois jogos entre eles (1-1 e 1-0) explica a diferença sozinho; sem outra fonte, os placares ficam os da página
 - **2006:** o Africa Sports x Stella Club d'Adjamé não foi jogado: 0-3 dado ao Stella e "5 goals deducted" do Africa; a tabela tira os 5 gols marcados do Africa (19 em vez dos 24 dos jogos), o que nenhum placar mostra
 
@@ -329,7 +382,9 @@ Identidade dos clubes marfinenses: cada grafia de cada fonte (RSSSF, Wikipédia)
   - AS Indenié = ASI d'Abengourou ("ASI", "Abengourou"); o "ASI Abengourou Issia-Wazzi" de 1991 e 1993 entra como o AS
     Indenié (o Issia Wazi aparece separado de 1995 em diante);
   - AS Denguélé = Denguélé d'Odienné; Sabé Sports = Sabé SC de Bouna; Réveil Club de Daloa = RC Daloa;
-  - Alliance Bouaké = SC Renaissance Alliance de Bouaké; ASC Bouaké = AS Bouaké ("Bouaké" sozinho até 2013); o Bouaké FC
+  - o "Bassam" de 1997 é o JS Bassam (rebaixado), outro clube (D-76);
+  - Alliance Bouaké = SC Renaissance Alliance de Bouaké = Gonfreville Alliance de Bouaké (vice de 1976, D-77 a);
+    ASC Bouaké = AS Bouaké ("Bouaké" sozinho até 2013, também o 6º de 1981, D-77 b); o Bouaké FC
     (2014 em diante) é outro clube;
   - SC Gagnoa = Sporting Club de Gagnoa (= o "ASC Gagnoa" de 1998);
   - SOA = Société Omnisports de l'Armée (em Abidjan nos anos 1990, depois em Yamoussoukro: o mesmo clube);
@@ -343,7 +398,7 @@ ano_inicio da temporada.
 ## 8. O que não deu para coletar
 
 - **Fora do pacote:** a era colonial (1956 e 1958, "before independence"), 2026/27 (em andamento), a copa, a supercopa e as divisões de baixo.
-- **Edições sem jogos** (35): 1960, 1961, 1962, 1963, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1985, 1986, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 2011, 2012.
+- **Edições sem jogos** (33): 1960, 1961, 1962, 1963, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1985, 1986, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996.
 - **Décadas com menos da metade dos gols com autor:** 1960s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1960s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
@@ -351,11 +406,12 @@ ano_inicio da temporada.
 ## 9. Pendências e próximos passos
 
 - 1960 a 1996: quase só o campeão da RSSSF (o vice só em 1976); a tabela final de 1981 e 1991, a da fase final ("Super Division") de 1994 e 1995 e a final de 1963/64 e de 1984. 1986/87 só com a última rodada e a tabela de pontos; 1987/88 só com duas rodadas (a classificação fica só com o campeão). Fonte que resolveria: o jornal Fraternité Matin (Abidjan) ou o arquivo da FIF.
-- 1997 e 1999: os grupos da 1ª fase só têm pontos e saldo (ou só a ordem): os clubes fora da "Super Division" ficam na ordem calculada com os jogos; os rebaixados vêm da página. 2011 e 2012: só as tabelas (1ª fase, grupo do título e grupo do rebaixamento).
+- 1997 e 1999: os grupos da 1ª fase só têm pontos e saldo (ou só a ordem): os clubes fora da "Super Division" ficam na ordem dos grupos da página (CIV1-004); os rebaixados vêm da página. 2011 e 2012: os jogos vêm do Soccerway (105 e 106, incompletos; CIV1-023); a classificação é a das tabelas.
 - Divergências sem terceira fonte (o placar fica o da página; o jogo provável está no relatório): 1999 (Korhogo x Bassam), 2000 (Alliance; a própria página duvida do SOA 4-4 Alliance), 2003 (ASEC x SOA), 2005 (Stade e Stella). 2006: os 5 gols descontados do Africa Sports só estão na tabela.
 - W.O. com dois placares (1998 a 2016: 2-0 ou 3-0 para o vencedor e 0-5 contra o perdedor): o jogo fica com o placar do vencedor; os 0-5 estão na observação e na conferência.
-- Autores dos gols só na fase final de 1999 e em 2008 (parte de 2009); cartões, nenhum. Nos nomes dos jogadores, o apóstrofo vira espaço ("N Da Kouadio"), como no mli-1. Artilheiros em 15 temporadas (1992 a 2011), onde a lista da RSSSF ou a página da temporada confere com a Wikipédia; as outras linhas da Wikipédia ficaram de fora. O ogol e a ESPN não têm a liga.
+- Autores dos gols só na fase final de 1999 e em 2008 (parte de 2009); cartões, nenhum. Os nomes dos jogadores levam o apóstrofo ("N'Da Kouadio", CIV1-015). Artilheiros em 15 temporadas (1992 a 2011), onde a lista da RSSSF ou a página da temporada confere com a Wikipédia; as outras linhas da Wikipédia ficaram de fora. O ogol e a ESPN não têm a liga.
 - Identidade a conferir: USC Bassam = Onze Frères (campeão de 1960 e 1961); o "ASI Abengourou Issia-Wazzi" de 1991 e 1993 entrou como AS Indenié; "San Pedro" até 2014 é o Séwé Sport e depois o FC San-Pédro; "Bouaké" até 2013 é o ASC Bouaké (o Alliance em 1998, pela tabela) e depois o Bouaké FC; AS Dibo e Lazer sem cidade.
+- Revisão de 24/12 (CIV1-001 a 023): feita, menos o CIV1-013 (datas de 9 jogos de 2017/18, 2019/20 e 2024/25 e o mando de Issia x Stella de 2008 diferentes no Soccerway; fica a RSSSF até uma 3ª fonte). Faltam jogos: 1999, 9 da 1ª fase; 2011, 9 da 1ª fase e os 6 do grupo do rebaixamento; 2012, 14 da 1ª fase. 2012, grupo A: não se sabe que jogos do Africa Sports e do EF Yéo Martial foram dados por 0-5 (ficam com o placar de campo).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/civ-1.md`):
 
@@ -399,6 +455,7 @@ Código em `coleta/civ-1/`:
 | `importar.py` | Junta as fontes do campeonato nacional da Costa do Marfim e grava o pacote em data/coleta/civ-1/pacote/ e o relatório |
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/civ-1/rsssf/) com o leitor comum (rsssf_africa), |
 | `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
+| `soccerway.py` | Soccerway (2ª fonte dos jogos de 2011 e 2012, decisão D-78 / D-CIV1-3 do Guilherme, 16/12/2026): o feed de resultados |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/civ-1/wikipedia/en_<temporada>.txt). A |
 

@@ -131,11 +131,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0124,1997/98,Fase única,,,1998-06-28,,Oshakati City,United Africa Tigers,0,0,,,,,,,RSSSF,rsssf:nami98:236,,
 1997-98-0125,1997/98,Fase única,,,,,United Africa Tigers,Black Africa,1,3,,,,,,,RSSSF,rsssf:nami98:239,,0-3?
 1997-98-0126,1997/98,Fase única,,,,,Orlando Pirates de Windhoek,United Africa Tigers,2,1,,,,,,,RSSSF,rsssf:nami98:240,,
-1997-98-0127,1997/98,Fase única,,,,,African Stars,Liverpool de Okahandja,,,,,wo,,,,RSSSF,rsssf:nami98:241,,vitória do Liverpool de Okahandja sem placar conhecido (a página diz só quem venceu); 2-3?
+1997-98-0127,1997/98,Fase única,,,,,African Stars,Liverpool de Okahandja,,,,,vit_v,,,,RSSSF,rsssf:nami98:241,,vitória do Liverpool de Okahandja sem placar conhecido (a página diz só quem venceu); 2-3?
 1997-98-0128,1997/98,Fase única,,,,,Desert Rollers,African Stars,0,1,,,,,,,RSSSF,rsssf:nami98:243,,
 1997-98-0129,1997/98,Fase única,,,,,Oshakati City,Life Fighters,,,,,emp,,,,RSSSF,rsssf:nami98:244,,empate sem placar conhecido (a página diz só que foi empate); 0-0?
-1997-98-0130,1997/98,Fase única,,,1998-07-04,,Desert Rollers,Chief Santos,,,,,wo,,,,RSSSF,rsssf:nami98:247,,vitória do Chief Santos sem placar conhecido (a página diz só quem venceu); away win
-1997-98-0131,1997/98,Fase única,,,1998-07-04,,Liverpool de Okahandja,Blue Waters,,,,,wo,,,,RSSSF,rsssf:nami98:248,,vitória do Liverpool de Okahandja sem placar conhecido (a página diz só quem venceu); home win
+1997-98-0130,1997/98,Fase única,,,1998-07-04,,Desert Rollers,Chief Santos,,,,,vit_v,,,,RSSSF,rsssf:nami98:247,,vitória do Chief Santos sem placar conhecido (a página diz só quem venceu); away win
+1997-98-0131,1997/98,Fase única,,,1998-07-04,,Liverpool de Okahandja,Blue Waters,,,,,vit_m,,,,RSSSF,rsssf:nami98:248,,vitória do Liverpool de Okahandja sem placar conhecido (a página diz só quem venceu); home win
 1997-98-0132,1997/98,Fase única,,,1998-07-05,,Chief Santos,Young Ones de Windhoek,4,0,,,,,,,RSSSF,rsssf:nami98:250,,
 1997-98-0133,1997/98,Fase única,,,1998-07-05,,Desert Rollers,Civics,1,5,,,,,,,RSSSF,rsssf:nami98:251,,
 1999-0001,1999,Fase única,,1,1999-06-12,,African Stars,Blue Waters,2,1,,,,,,,RSSSF,rsssf:nami99:37,,
@@ -645,9 +645,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0018,2002/03,Fase única,,3,,,Blue Waters,Eleven Arrows,4,0,,,,,,,RSSSF,rsssf:nami03:57,,
 2002-03-0019,2002/03,Fase única,,4,2002-09-25,,Orlando Pirates de Windhoek,Civics,1,1,,,,,,,RSSSF,rsssf:nami03:61,,
 2002-03-0020,2002/03,Fase única,,4,2002-09-25,,Young Ones de Windhoek,Black Africa,2,2,,,,,,,RSSSF,rsssf:nami03:62,,
-2002-03-0021,2002/03,Fase única,,4,2002-09-28,,United Africa Tigers,Friends de Rehoboth,,,,,wo,,,,RSSSF,rsssf:nami03:64,,vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu)
+2002-03-0021,2002/03,Fase única,,4,2002-09-28,,United Africa Tigers,Friends de Rehoboth,,,,,vit_m,,,,RSSSF,rsssf:nami03:64,,vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu)
 2002-03-0022,2002/03,Fase única,,4,2002-09-28,,Blue Waters,Benfica de Tsumeb,6,3,,,,,,,RSSSF,rsssf:nami03:65,,
-2002-03-0023,2002/03,Fase única,,4,2002-09-28,,African Stars,Life Fighters,,,,,wo,,,,RSSSF,rsssf:nami03:69,,vitória do African Stars sem placar conhecido (a página diz só quem venceu)
+2002-03-0023,2002/03,Fase única,,4,2002-09-28,,African Stars,Life Fighters,,,,,vit_m,,,,RSSSF,rsssf:nami03:69,,vitória do African Stars sem placar conhecido (a página diz só quem venceu)
 2002-03-0024,2002/03,Fase única,,5,2002-09-29,,Black Africa,Friends de Rehoboth,4,1,,,,,,,RSSSF,rsssf:nami03:72,,
 2002-03-0025,2002/03,Fase única,,5,2002-09-29,,Blue Waters,Oshakati City,2,1,,,,,,,RSSSF,rsssf:nami03:73,,
 2002-03-0026,2002/03,Fase única,,6,2002-10-04,,Civics,Liverpool de Okahandja,3,1,,,,,,,RSSSF,rsssf:nami03:83,,
@@ -672,7 +672,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0045,2002/03,Fase única,,10,2002-10-19,,Civics,United Africa Tigers,2,2,,,,,,,RSSSF,rsssf:nami03:118,,
 2002-03-0046,2002/03,Fase única,,10,2002-10-19,,African Stars,Black Africa,2,2,,,,,,,RSSSF,rsssf:nami03:119,,
 2002-03-0047,2002/03,Fase única,,10,2002-10-19,,Cuca Tops,Eleven Arrows,2,3,,,,,,,RSSSF,rsssf:nami03:120,,
-2002-03-0048,2002/03,Fase única,,10,,,Ramblers de Windhoek,Friends de Rehoboth,,,,,wo,,,,RSSSF,rsssf:nami03:122,,vitória do Friends de Rehoboth sem placar conhecido (a página diz só quem venceu); jogo repetido (o primeiro foi suspenso)
+2002-03-0048,2002/03,Fase única,,10,,,Ramblers de Windhoek,Friends de Rehoboth,,,,,vit_v,,,,RSSSF,rsssf:nami03:122,,vitória do Friends de Rehoboth sem placar conhecido (a página diz só quem venceu); jogo repetido (o primeiro foi suspenso)
 2002-03-0049,2002/03,Fase única,,11,2002-10-20,,Chief Santos,Eleven Arrows,2,0,,,,,,,RSSSF,rsssf:nami03:126,,
 2002-03-0050,2002/03,Fase única,,11,2002-10-20,,Cuca Tops,Blue Waters,0,1,,,,,,,RSSSF,rsssf:nami03:127,,
 2002-03-0051,2002/03,Fase única,,11,2002-10-20,,Liverpool de Okahandja,Friends de Rehoboth,0,3,,,,,,,RSSSF,rsssf:nami03:128,,
@@ -692,7 +692,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0065,2002/03,Fase única,,13,2002-11-03,,Chief Santos,Civics,1,3,,,,,,,RSSSF,rsssf:nami03:151,,
 2002-03-0066,2002/03,Fase única,,13,2002-11-03,,Ramblers de Windhoek,Life Fighters,2,2,,,,,,,RSSSF,rsssf:nami03:152,,
 2002-03-0067,2002/03,Fase única,,13,2002-11-03,,Liverpool de Okahandja,Orlando Pirates de Windhoek,,,,,n/p,,,,RSSSF,rsssf:nami03:153,,match officials dns replay or awarded?; between Feb 2 and 8
-2002-03-0068,2002/03,Fase única,,13,2002-11-03,,Liverpool de Okahandja,Orlando Pirates de Windhoek,,,,,wo,,,,RSSSF,rsssf:nami03:155,,vitória do Orlando Pirates de Windhoek sem placar conhecido (a página diz só quem venceu); by 2 goals?
+2002-03-0068,2002/03,Fase única,,13,2002-11-03,,Liverpool de Okahandja,Orlando Pirates de Windhoek,,,,,vit_v,,,,RSSSF,rsssf:nami03:155,,vitória do Orlando Pirates de Windhoek sem placar conhecido (a página diz só quem venceu); by 2 goals?
 2002-03-0069,2002/03,Fase única,,14,2002-11-09,,United Africa Tigers,Chief Santos,0,3,,,,,,,RSSSF,rsssf:nami03:159,,
 2002-03-0070,2002/03,Fase única,,14,2002-11-09,,Black Africa,Cuca Tops,4,1,,,,,,,RSSSF,rsssf:nami03:160,,4-0?
 2002-03-0071,2002/03,Fase única,,14,2002-11-09,,Life Fighters,Friends de Rehoboth,0,3,,,,,,,RSSSF,rsssf:nami03:161,,
@@ -712,10 +712,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0085,2002/03,Fase única,,16,2003-02-01,,Chief Santos,Benfica de Tsumeb,1,0,,,,,,,RSSSF,rsssf:nami03:181,,
 2002-03-0086,2002/03,Fase única,,16,2003-02-01,,Cuca Tops,Oshakati City,,,,,emp,,,,RSSSF,rsssf:nami03:182,,empate sem placar conhecido (a página diz só que foi empate)
 2002-03-0087,2002/03,Fase única,,16,2003-02-01,,Civics,Friends de Rehoboth,4,2,,,,,,,RSSSF,rsssf:nami03:183,,
-2002-03-0088,2002/03,Fase única,,16,2003-02-01,,African Stars,Young Ones de Windhoek,,,,,wo,,,,RSSSF,rsssf:nami03:184,,vitória do African Stars sem placar conhecido (a página diz só quem venceu); by 1 goal
+2002-03-0088,2002/03,Fase única,,16,2003-02-01,,African Stars,Young Ones de Windhoek,,,,,vit_m,,,,RSSSF,rsssf:nami03:184,,vitória do African Stars sem placar conhecido (a página diz só quem venceu); by 1 goal
 2002-03-0089,2002/03,Fase única,,16,2003-02-01,,Blue Waters,Orlando Pirates de Windhoek,0,1,,,,,,,RSSSF,rsssf:nami03:185,,
-2002-03-0090,2002/03,Fase única,,16,2003-02-01,,Eleven Arrows,Life Fighters,,,,,wo,,,,RSSSF,rsssf:nami03:186,,vitória do Life Fighters sem placar conhecido (a página diz só quem venceu); by 1 goal
-2002-03-0091,2002/03,Fase única,,16,2003-02-01,,United Africa Tigers,Liverpool de Okahandja,,,,,wo,,,,RSSSF,rsssf:nami03:187,,vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu); by 2 goals
+2002-03-0090,2002/03,Fase única,,16,2003-02-01,,Eleven Arrows,Life Fighters,,,,,vit_v,,,,RSSSF,rsssf:nami03:186,,vitória do Life Fighters sem placar conhecido (a página diz só quem venceu); by 1 goal
+2002-03-0091,2002/03,Fase única,,16,2003-02-01,,United Africa Tigers,Liverpool de Okahandja,,,,,vit_m,,,,RSSSF,rsssf:nami03:187,,vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu); by 2 goals
 2002-03-0092,2002/03,Fase única,,16,2003-02-20,,Black Africa,Ramblers de Windhoek,4,0,,,,,,,RSSSF,rsssf:nami03:189,,
 2002-03-0093,2002/03,Fase única,,17,2003-02-02,,Chief Santos,Oshakati City,2,0,,,,,,,RSSSF,rsssf:nami03:193,,
 2002-03-0094,2002/03,Fase única,,17,2003-02-02,,Cuca Tops,Benfica de Tsumeb,,,,,emp,,,,RSSSF,rsssf:nami03:194,,empate sem placar conhecido (a página diz só que foi empate); probably 1-1
@@ -726,21 +726,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0099,2002/03,Fase única,,17,2003-02-02,,Black Africa,Liverpool de Okahandja,,,,,emp,,,,RSSSF,rsssf:nami03:199,,empate sem placar conhecido (a página diz só que foi empate)
 2002-03-0100,2002/03,Fase única,,17,2003-02-21,,United Africa Tigers,Ramblers de Windhoek,3,0,,,,,,,RSSSF,rsssf:nami03:201,,
 2002-03-0101,2002/03,Fase única,,18,2003-02-08,,Civics,Orlando Pirates de Windhoek,2,0,,,,,,,RSSSF,rsssf:nami03:227,,
-2002-03-0102,2002/03,Fase única,,18,2003-02-08,,Liverpool de Okahandja,Chief Santos,,,,,wo,,,,RSSSF,rsssf:nami03:228,,vitória do Chief Santos sem placar conhecido (a página diz só quem venceu); by 1 goal
+2002-03-0102,2002/03,Fase única,,18,2003-02-08,,Liverpool de Okahandja,Chief Santos,,,,,vit_v,,,,RSSSF,rsssf:nami03:228,,vitória do Chief Santos sem placar conhecido (a página diz só quem venceu); by 1 goal
 2002-03-0103,2002/03,Fase única,,18,2003-02-08,,Black Africa,Young Ones de Windhoek,,,,,emp,,,,RSSSF,rsssf:nami03:229,,empate sem placar conhecido (a página diz só que foi empate)
 2002-03-0104,2002/03,Fase única,,18,2003-02-08,,Friends de Rehoboth,United Africa Tigers,,,,,emp,,,,RSSSF,rsssf:nami03:230,,empate sem placar conhecido (a página diz só que foi empate)
 2002-03-0105,2002/03,Fase única,,18,2003-02-08,,Benfica de Tsumeb,Blue Waters,,,,,emp,,,,RSSSF,rsssf:nami03:231,,empate sem placar conhecido (a página diz só que foi empate)
-2002-03-0106,2002/03,Fase única,,18,2003-02-08,,Oshakati City,Eleven Arrows,,,,,wo,,,,RSSSF,rsssf:nami03:232,,vitória do Eleven Arrows sem placar conhecido (a página diz só quem venceu); by 1 goal
-2002-03-0107,2002/03,Fase única,,18,2003-02-08,,Ramblers de Windhoek,Cuca Tops,,,,,wo,,,,RSSSF,rsssf:nami03:233,,vitória do Ramblers de Windhoek sem placar conhecido (a página diz só quem venceu); by 3 goals
-2002-03-0108,2002/03,Fase única,,18,2003-02-08,,Life Fighters,African Stars,,,,,wo,,,,RSSSF,rsssf:nami03:234,,vitória do Life Fighters sem placar conhecido (a página diz só quem venceu); by 2 goals
+2002-03-0106,2002/03,Fase única,,18,2003-02-08,,Oshakati City,Eleven Arrows,,,,,vit_v,,,,RSSSF,rsssf:nami03:232,,vitória do Eleven Arrows sem placar conhecido (a página diz só quem venceu); by 1 goal
+2002-03-0107,2002/03,Fase única,,18,2003-02-08,,Ramblers de Windhoek,Cuca Tops,,,,,vit_m,,,,RSSSF,rsssf:nami03:233,,vitória do Ramblers de Windhoek sem placar conhecido (a página diz só quem venceu); by 3 goals
+2002-03-0108,2002/03,Fase única,,18,2003-02-08,,Life Fighters,African Stars,,,,,vit_m,,,,RSSSF,rsssf:nami03:234,,vitória do Life Fighters sem placar conhecido (a página diz só quem venceu); by 2 goals
 2002-03-0109,2002/03,Fase única,,19,2003-02-09,,Life Fighters,Civics,0,3,,,,,,,RSSSF,rsssf:nami03:237,,
 2002-03-0110,2002/03,Fase única,,19,2003-02-09,,Ramblers de Windhoek,Chief Santos,1,1,,,,,,,RSSSF,rsssf:nami03:238,,
-2002-03-0111,2002/03,Fase única,,19,2003-02-09,,Friends de Rehoboth,Black Africa,,,,,wo,,,,RSSSF,rsssf:nami03:239,,vitória do Black Africa sem placar conhecido (a página diz só quem venceu); by 3 goals
-2002-03-0112,2002/03,Fase única,,19,2003-02-09,,Oshakati City,Blue Waters,,,,,wo,,,,RSSSF,rsssf:nami03:240,,vitória do Oshakati City sem placar conhecido (a página diz só quem venceu); by 1 goal
-2002-03-0113,2002/03,Fase única,,19,2003-02-09,,Benfica de Tsumeb,Eleven Arrows,,,,,wo,,,,RSSSF,rsssf:nami03:241,,vitória do Benfica de Tsumeb sem placar conhecido (a página diz só quem venceu); by 1 goal
-2002-03-0114,2002/03,Fase única,,19,2003-02-09,,Liverpool de Okahandja,Cuca Tops,,,,,wo,,,,RSSSF,rsssf:nami03:242,,vitória do Liverpool de Okahandja sem placar conhecido (a página diz só quem venceu); by 2 goals
-2002-03-0115,2002/03,Fase única,,19,2003-02-09,,Orlando Pirates de Windhoek,African Stars,,,,,wo,,,,RSSSF,rsssf:nami03:243,,vitória do Orlando Pirates de Windhoek sem placar conhecido (a página diz só quem venceu); by 3 goals
-2002-03-0116,2002/03,Fase única,,19,2003-02-09,,United Africa Tigers,Young Ones de Windhoek,,,,,wo,,,,RSSSF,rsssf:nami03:244,,vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu); by 4 goals
+2002-03-0111,2002/03,Fase única,,19,2003-02-09,,Friends de Rehoboth,Black Africa,,,,,vit_v,,,,RSSSF,rsssf:nami03:239,,vitória do Black Africa sem placar conhecido (a página diz só quem venceu); by 3 goals
+2002-03-0112,2002/03,Fase única,,19,2003-02-09,,Oshakati City,Blue Waters,,,,,vit_m,,,,RSSSF,rsssf:nami03:240,,vitória do Oshakati City sem placar conhecido (a página diz só quem venceu); by 1 goal
+2002-03-0113,2002/03,Fase única,,19,2003-02-09,,Benfica de Tsumeb,Eleven Arrows,,,,,vit_m,,,,RSSSF,rsssf:nami03:241,,vitória do Benfica de Tsumeb sem placar conhecido (a página diz só quem venceu); by 1 goal
+2002-03-0114,2002/03,Fase única,,19,2003-02-09,,Liverpool de Okahandja,Cuca Tops,,,,,vit_m,,,,RSSSF,rsssf:nami03:242,,vitória do Liverpool de Okahandja sem placar conhecido (a página diz só quem venceu); by 2 goals
+2002-03-0115,2002/03,Fase única,,19,2003-02-09,,Orlando Pirates de Windhoek,African Stars,,,,,vit_m,,,,RSSSF,rsssf:nami03:243,,vitória do Orlando Pirates de Windhoek sem placar conhecido (a página diz só quem venceu); by 3 goals
+2002-03-0116,2002/03,Fase única,,19,2003-02-09,,United Africa Tigers,Young Ones de Windhoek,,,,,vit_m,,,,RSSSF,rsssf:nami03:244,,vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu); by 4 goals
 2002-03-0117,2002/03,Fase única,,20,2003-03-08,,Liverpool de Okahandja,Civics,2,2,,,,,,,RSSSF,rsssf:nami03:271,,
 2002-03-0118,2002/03,Fase única,,21,2003-03-09,,Civics,Ramblers de Windhoek,1,2,,,,,,,RSSSF,rsssf:nami03:274,,
 2002-03-0119,2002/03,Fase única,,22,2003-03-29,,United Africa Tigers,Orlando Pirates de Windhoek,7,2,,,,,,,RSSSF,rsssf:nami03:284,,
@@ -802,7 +802,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0009,2003/04,Fase única,,2,2003-10-12,,African Stars,Chief Santos,3,1,,,,,,,RSSSF,rsssf:nami04:53,,
 2003-04-0010,2003/04,Fase única,,2,2003-10-12,,Civics,Golden Bees,1,3,,,,,,,RSSSF,rsssf:nami04:55,,
 2003-04-0011,2003/04,Fase única,,2,2003-10-12,,Liverpool de Okahandja,Orlando Pirates de Windhoek,4,3,,,,,,,RSSSF,rsssf:nami04:56,,
-2003-04-0012,2003/04,Fase única,,2,2003-10-12,,United Africa Tigers,Friends de Rehoboth,,,,,wo,,,,RSSSF,rsssf:nami04:58,,"vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu); inferred, played later"
+2003-04-0012,2003/04,Fase única,,2,2003-10-12,,United Africa Tigers,Friends de Rehoboth,,,,,vit_m,,,,RSSSF,rsssf:nami04:58,,"vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu); inferred, played later"
 2003-04-0013,2003/04,Fase única,,2,2003-10-12,,Benfica de Tsumeb,Eleven Arrows,1,2,,,,,,,RSSSF,rsssf:nami04:59,,
 2003-04-0014,2003/04,Fase única,,2,2003-10-12,,Oshakati City,Blue Waters,1,2,,,,,,,RSSSF,rsssf:nami04:60,,
 2003-04-0015,2003/04,Fase única,,2,2003-10-12,,Life Fighters,My Dae Chiefs,8,2,,,,,,,RSSSF,rsssf:nami04:62,,
@@ -821,20 +821,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0028,2003/04,Fase única,,4,2003-10-19,,Golden Bees,Life Fighters,4,2,,,,,,,RSSSF,rsssf:nami04:88,,
 2003-04-0029,2003/04,Fase única,,4,2003-10-19,,Black Africa,African Stars,2,0,,,,,,,RSSSF,rsssf:nami04:90,,
 2003-04-0030,2003/04,Fase única,,4,2003-10-19,,My Dae Chiefs,Civics,0,5,,,,,,,RSSSF,rsssf:nami04:91,,
-2003-04-0031,2003/04,Fase única,,4,2003-10-19,,Friends de Rehoboth,Oshakati City,,,,,wo,,,,RSSSF,rsssf:nami04:92,,vitória do Friends de Rehoboth sem placar conhecido (a página diz só quem venceu); by 2 goals
+2003-04-0031,2003/04,Fase única,,4,2003-10-19,,Friends de Rehoboth,Oshakati City,,,,,vit_m,,,,RSSSF,rsssf:nami04:92,,vitória do Friends de Rehoboth sem placar conhecido (a página diz só quem venceu); by 2 goals
 2003-04-0032,2003/04,Fase única,,4,2003-10-19,,Orlando Pirates de Windhoek,Benfica de Tsumeb,1,1,,,,,,,RSSSF,rsssf:nami04:93,,
 2003-04-0033,2003/04,Fase única,,,2003-10-25,,Blue Waters,Friends de Rehoboth,4,1,,,,,,,RSSSF,rsssf:nami04:96,,"inferred, Oct 25"
 2003-04-0034,2003/04,Fase única,,,2003-10-26,,Blue Waters,Orlando Pirates de Windhoek,1,0,,,,,,,RSSSF,rsssf:nami04:97,,
 2003-04-0035,2003/04,Fase única,,,2003-10-25,,Orlando Pirates de Windhoek,Eleven Arrows,5,1,,,,,,,RSSSF,rsssf:nami04:98,,Oct 25; 4-1
 2003-04-0036,2003/04,Fase única,,,2003-10-26,,Eleven Arrows,Friends de Rehoboth,4,3,,,,,,,RSSSF,rsssf:nami04:99,,
-2003-04-0037,2003/04,Fase única,,,2003-10-25,,Civics,Life Fighters,,,,,wo,,,,RSSSF,rsssf:nami04:100,,vitória do Civics sem placar conhecido (a página diz só quem venceu); 1-0 or 2-1
-2003-04-0038,2003/04,Fase única,,,2003-10-25,,Civics,Ramblers de Windhoek,,,,,wo,,,,RSSSF,rsssf:nami04:101,,vitória do Civics sem placar conhecido (a página diz só quem venceu); 3-1 or 2-0
+2003-04-0037,2003/04,Fase única,,,2003-10-25,,Civics,Life Fighters,,,,,vit_m,,,,RSSSF,rsssf:nami04:100,,vitória do Civics sem placar conhecido (a página diz só quem venceu); 1-0 or 2-1
+2003-04-0038,2003/04,Fase única,,,2003-10-25,,Civics,Ramblers de Windhoek,,,,,vit_m,,,,RSSSF,rsssf:nami04:101,,vitória do Civics sem placar conhecido (a página diz só quem venceu); 3-1 or 2-0
 2003-04-0039,2003/04,Fase única,,,2003-10-25,,African Stars,Ramblers de Windhoek,,,,,emp,,,,RSSSF,rsssf:nami04:102,,empate sem placar conhecido (a página diz só que foi empate); 0-0 or 1-1
-2003-04-0040,2003/04,Fase única,,,2003-10-25,,Life Fighters,African Stars,,,,,wo,,,,RSSSF,rsssf:nami04:103,,vitória do Life Fighters sem placar conhecido (a página diz só quem venceu); 3-2 or 2-1
-2003-04-0041,2003/04,Fase única,,,2003-10-25,,Benfica de Tsumeb,Liverpool de Okahandja,,,,,wo,,,,RSSSF,rsssf:nami04:104,,vitória do Benfica de Tsumeb sem placar conhecido (a página diz só quem venceu); by 2 goals
-2003-04-0042,2003/04,Fase única,,,2003-10-25,,Benfica de Tsumeb,United Africa Tigers,,,,,wo,,,,RSSSF,rsssf:nami04:105,,vitória do Benfica de Tsumeb sem placar conhecido (a página diz só quem venceu); by 1 goal
-2003-04-0043,2003/04,Fase única,,,2003-10-25,,Liverpool de Okahandja,Oshakati City,,,,,wo,,,,RSSSF,rsssf:nami04:106,,vitória do Liverpool de Okahandja sem placar conhecido (a página diz só quem venceu); by 1 goal
-2003-04-0044,2003/04,Fase única,,,2003-10-25,,Oshakati City,United Africa Tigers,,,,,wo,,,,RSSSF,rsssf:nami04:107,,vitória do Oshakati City sem placar conhecido (a página diz só quem venceu); by 1 goal
+2003-04-0040,2003/04,Fase única,,,2003-10-25,,Life Fighters,African Stars,,,,,vit_m,,,,RSSSF,rsssf:nami04:103,,vitória do Life Fighters sem placar conhecido (a página diz só quem venceu); 3-2 or 2-1
+2003-04-0041,2003/04,Fase única,,,2003-10-25,,Benfica de Tsumeb,Liverpool de Okahandja,,,,,vit_m,,,,RSSSF,rsssf:nami04:104,,vitória do Benfica de Tsumeb sem placar conhecido (a página diz só quem venceu); by 2 goals
+2003-04-0042,2003/04,Fase única,,,2003-10-25,,Benfica de Tsumeb,United Africa Tigers,,,,,vit_m,,,,RSSSF,rsssf:nami04:105,,vitória do Benfica de Tsumeb sem placar conhecido (a página diz só quem venceu); by 1 goal
+2003-04-0043,2003/04,Fase única,,,2003-10-25,,Liverpool de Okahandja,Oshakati City,,,,,vit_m,,,,RSSSF,rsssf:nami04:106,,vitória do Liverpool de Okahandja sem placar conhecido (a página diz só quem venceu); by 1 goal
+2003-04-0044,2003/04,Fase única,,,2003-10-25,,Oshakati City,United Africa Tigers,,,,,vit_m,,,,RSSSF,rsssf:nami04:107,,vitória do Oshakati City sem placar conhecido (a página diz só quem venceu); by 1 goal
 2003-04-0045,2003/04,Fase única,,,2003-10-25,,Chief Santos,Black Africa,2,2,,,,,,,RSSSF,rsssf:nami04:108,,
 2003-04-0046,2003/04,Fase única,,,2003-10-25,,Chief Santos,My Dae Chiefs,2,2,,,,,,,RSSSF,rsssf:nami04:109,,
 2003-04-0047,2003/04,Fase única,,,2003-10-25,,Golden Bees,Black Africa,1,0,,,,,,,RSSSF,rsssf:nami04:110,,
@@ -850,17 +850,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0057,2003/04,Fase única,,8,2003-11-07,,Orlando Pirates de Windhoek,Civics,1,0,,,,,,,RSSSF,rsssf:nami04:133,,
 2003-04-0058,2003/04,Fase única,,8,2003-11-07,,United Africa Tigers,Ramblers de Windhoek,0,5,,,,,,,RSSSF,rsssf:nami04:135,,
 2003-04-0059,2003/04,Fase única,,8,2003-11-07,,Friends de Rehoboth,African Stars,0,5,,,,,,,RSSSF,rsssf:nami04:138,,
-2003-04-0060,2003/04,Fase única,,8,2003-11-07,,Liverpool de Okahandja,Life Fighters,,,,,wo,,,,RSSSF,rsssf:nami04:139,,vitória do Life Fighters sem placar conhecido (a página diz só quem venceu)
+2003-04-0060,2003/04,Fase única,,8,2003-11-07,,Liverpool de Okahandja,Life Fighters,,,,,vit_v,,,,RSSSF,rsssf:nami04:139,,vitória do Life Fighters sem placar conhecido (a página diz só quem venceu)
 2003-04-0061,2003/04,Fase única,,8,2003-11-07,,Blue Waters,My Dae Chiefs,5,0,,,,,,,RSSSF,rsssf:nami04:140,,
-2003-04-0062,2003/04,Fase única,,8,2003-11-07,,Eleven Arrows,Black Africa,,,,,wo,,,,RSSSF,rsssf:nami04:141,,vitória do Eleven Arrows sem placar conhecido (a página diz só quem venceu)
+2003-04-0062,2003/04,Fase única,,8,2003-11-07,,Eleven Arrows,Black Africa,,,,,vit_m,,,,RSSSF,rsssf:nami04:141,,vitória do Eleven Arrows sem placar conhecido (a página diz só quem venceu)
 2003-04-0063,2003/04,Fase única,,8,2003-11-07,,Oshakati City,Chief Santos,0,1,,,,,,,RSSSF,rsssf:nami04:142,,
-2003-04-0064,2003/04,Fase única,,8,2003-11-07,,Benfica de Tsumeb,Golden Bees,,,,,wo,,,,RSSSF,rsssf:nami04:143,,vitória do Benfica de Tsumeb sem placar conhecido (a página diz só quem venceu); inferred
+2003-04-0064,2003/04,Fase única,,8,2003-11-07,,Benfica de Tsumeb,Golden Bees,,,,,vit_m,,,,RSSSF,rsssf:nami04:143,,vitória do Benfica de Tsumeb sem placar conhecido (a página diz só quem venceu); inferred
 2003-04-0065,2003/04,Fase única,,9,2003-11-09,,Orlando Pirates de Windhoek,African Stars,3,2,,,,,,,RSSSF,rsssf:nami04:146,,
 2003-04-0066,2003/04,Fase única,,9,2003-11-09,,Friends de Rehoboth,Civics,0,3,,,,,,,RSSSF,rsssf:nami04:148,,
 2003-04-0067,2003/04,Fase única,,9,2003-11-09,,Liverpool de Okahandja,Ramblers de Windhoek,0,1,,,,,,,RSSSF,rsssf:nami04:149,,
 2003-04-0068,2003/04,Fase única,,9,2003-11-09,,United Africa Tigers,Life Fighters,5,0,,,,,,,RSSSF,rsssf:nami04:151,,
 2003-04-0069,2003/04,Fase única,,9,2003-11-09,,Blue Waters,Black Africa,0,0,,,,,,,RSSSF,rsssf:nami04:154,,
-2003-04-0070,2003/04,Fase única,,9,2003-11-09,,Eleven Arrows,My Dae Chiefs,,,,,wo,,,,RSSSF,rsssf:nami04:155,,vitória do Eleven Arrows sem placar conhecido (a página diz só quem venceu)
+2003-04-0070,2003/04,Fase única,,9,2003-11-09,,Eleven Arrows,My Dae Chiefs,,,,,vit_m,,,,RSSSF,rsssf:nami04:155,,vitória do Eleven Arrows sem placar conhecido (a página diz só quem venceu)
 2003-04-0071,2003/04,Fase única,,9,2003-11-09,,Benfica de Tsumeb,Chief Santos,1,1,,,,,,,RSSSF,rsssf:nami04:156,? 89pen; Gerros Urikhob,
 2003-04-0072,2003/04,Fase única,,10,2003-11-29,,Ramblers de Windhoek,Friends de Rehoboth,10,3,,,,,,,RSSSF,rsssf:nami04:162,,
 2003-04-0073,2003/04,Fase única,,10,2003-11-29,,Civics,United Africa Tigers,3,2,,,,,,,RSSSF,rsssf:nami04:163,,
@@ -869,28 +869,28 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0076,2003/04,Fase única,,10,2003-11-29,,Chief Santos,Blue Waters,1,1,,,,,,,RSSSF,rsssf:nami04:166,,
 2003-04-0077,2003/04,Fase única,,10,2003-11-29,,Oshakati City,Black Africa,2,2,,,,,,,RSSSF,rsssf:nami04:167,,
 2003-04-0078,2003/04,Fase única,,10,2003-11-29,,Benfica de Tsumeb,My Dae Chiefs,5,0,,,,,,,RSSSF,rsssf:nami04:168,,
-2003-04-0079,2003/04,Fase única,,10,2004-01-31,,Life Fighters,Orlando Pirates de Windhoek,,,,,wo,,,,RSSSF,rsssf:nami04:170,,vitória do Orlando Pirates de Windhoek sem placar conhecido (a página diz só quem venceu)
+2003-04-0079,2003/04,Fase única,,10,2004-01-31,,Life Fighters,Orlando Pirates de Windhoek,,,,,vit_v,,,,RSSSF,rsssf:nami04:170,,vitória do Orlando Pirates de Windhoek sem placar conhecido (a página diz só quem venceu)
 2003-04-0080,2003/04,Fase única,,11,2003-11-30,,Life Fighters,Friends de Rehoboth,2,0,,,,,,,RSSSF,rsssf:nami04:174,,
 2003-04-0081,2003/04,Fase única,,11,2003-11-30,,Civics,Liverpool de Okahandja,4,1,,,,,,,RSSSF,rsssf:nami04:175,,
-2003-04-0082,2003/04,Fase única,,11,2003-11-30,,African Stars,United Africa Tigers,,,,,wo,,,,RSSSF,rsssf:nami04:176,,vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu)
+2003-04-0082,2003/04,Fase única,,11,2003-11-30,,African Stars,United Africa Tigers,,,,,vit_v,,,,RSSSF,rsssf:nami04:176,,vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu)
 2003-04-0083,2003/04,Fase única,,11,2003-11-30,,Golden Bees,Blue Waters,1,2,,,,,,,RSSSF,rsssf:nami04:177,,
 2003-04-0084,2003/04,Fase única,,11,2003-11-30,,Chief Santos,Eleven Arrows,6,0,,,,,,,RSSSF,rsssf:nami04:178,,
 2003-04-0085,2003/04,Fase única,,11,2003-11-30,,Benfica de Tsumeb,Black Africa,1,0,,,,,,,RSSSF,rsssf:nami04:179,,
-2003-04-0086,2003/04,Fase única,,11,2003-11-30,,Oshakati City,My Dae Chiefs,,,,,wo,,,,RSSSF,rsssf:nami04:180,,vitória do Oshakati City sem placar conhecido (a página diz só quem venceu)
+2003-04-0086,2003/04,Fase única,,11,2003-11-30,,Oshakati City,My Dae Chiefs,,,,,vit_m,,,,RSSSF,rsssf:nami04:180,,vitória do Oshakati City sem placar conhecido (a página diz só quem venceu)
 2003-04-0087,2003/04,Fase única,,11,2004-01-31,,Ramblers de Windhoek,Orlando Pirates de Windhoek,2,4,,,,,,,RSSSF,rsssf:nami04:182,,
-2003-04-0088,2003/04,Fase única,,12,2004-02-07,,Blue Waters,Life Fighters,,,,,wo,,,,RSSSF,rsssf:nami04:185,,vitória do Blue Waters sem placar conhecido (a página diz só quem venceu)
+2003-04-0088,2003/04,Fase única,,12,2004-02-07,,Blue Waters,Life Fighters,,,,,vit_m,,,,RSSSF,rsssf:nami04:185,,vitória do Blue Waters sem placar conhecido (a página diz só quem venceu)
 2003-04-0089,2003/04,Fase única,,12,2004-02-07,,Eleven Arrows,Ramblers de Windhoek,,,,,emp,,,,RSSSF,rsssf:nami04:186,,empate sem placar conhecido (a página diz só que foi empate)
-2003-04-0090,2003/04,Fase única,,12,2004-02-07,,Benfica de Tsumeb,African Stars,,,,,wo,,,,RSSSF,rsssf:nami04:188,,vitória do Benfica de Tsumeb sem placar conhecido (a página diz só quem venceu)
-2003-04-0091,2003/04,Fase única,,12,2004-02-07,,Golden Bees,Orlando Pirates de Windhoek,,,,,wo,,,,RSSSF,rsssf:nami04:189,,vitória do Orlando Pirates de Windhoek sem placar conhecido (a página diz só quem venceu)
-2003-04-0092,2003/04,Fase única,,12,2004-02-07,,Chief Santos,Friends de Rehoboth,,,,,wo,,,,RSSSF,rsssf:nami04:190,,vitória do Chief Santos sem placar conhecido (a página diz só quem venceu)
-2003-04-0093,2003/04,Fase única,,12,2004-02-07,,United Africa Tigers,My Dae Chiefs,,,,,wo,,,,RSSSF,rsssf:nami04:191,,vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu)
+2003-04-0090,2003/04,Fase única,,12,2004-02-07,,Benfica de Tsumeb,African Stars,,,,,vit_m,,,,RSSSF,rsssf:nami04:188,,vitória do Benfica de Tsumeb sem placar conhecido (a página diz só quem venceu)
+2003-04-0091,2003/04,Fase única,,12,2004-02-07,,Golden Bees,Orlando Pirates de Windhoek,,,,,vit_v,,,,RSSSF,rsssf:nami04:189,,vitória do Orlando Pirates de Windhoek sem placar conhecido (a página diz só quem venceu)
+2003-04-0092,2003/04,Fase única,,12,2004-02-07,,Chief Santos,Friends de Rehoboth,,,,,vit_m,,,,RSSSF,rsssf:nami04:190,,vitória do Chief Santos sem placar conhecido (a página diz só quem venceu)
+2003-04-0093,2003/04,Fase única,,12,2004-02-07,,United Africa Tigers,My Dae Chiefs,,,,,vit_m,,,,RSSSF,rsssf:nami04:191,,vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu)
 2003-04-0094,2003/04,Fase única,,12,2004-02-07,,Liverpool de Okahandja,Black Africa,,,,,emp,,,,RSSSF,rsssf:nami04:192,,empate sem placar conhecido (a página diz só que foi empate)
-2003-04-0095,2003/04,Fase única,,13,2004-02-08,,Blue Waters,Ramblers de Windhoek,,,,,wo,,,,RSSSF,rsssf:nami04:195,,vitória do Ramblers de Windhoek sem placar conhecido (a página diz só quem venceu)
-2003-04-0096,2003/04,Fase única,,13,2004-02-08,,Eleven Arrows,Life Fighters,,,,,wo,,,,RSSSF,rsssf:nami04:196,,vitória do Eleven Arrows sem placar conhecido (a página diz só quem venceu)
+2003-04-0095,2003/04,Fase única,,13,2004-02-08,,Blue Waters,Ramblers de Windhoek,,,,,vit_v,,,,RSSSF,rsssf:nami04:195,,vitória do Ramblers de Windhoek sem placar conhecido (a página diz só quem venceu)
+2003-04-0096,2003/04,Fase única,,13,2004-02-08,,Eleven Arrows,Life Fighters,,,,,vit_m,,,,RSSSF,rsssf:nami04:196,,vitória do Eleven Arrows sem placar conhecido (a página diz só quem venceu)
 2003-04-0097,2003/04,Fase única,,13,2004-02-08,,Oshakati City,African Stars,,,,,emp,,,,RSSSF,rsssf:nami04:197,,empate sem placar conhecido (a página diz só que foi empate)
 2003-04-0098,2003/04,Fase única,,13,2004-02-08,,Chief Santos,Orlando Pirates de Windhoek,1,5,,,,,,,RSSSF,rsssf:nami04:200,,
-2003-04-0099,2003/04,Fase única,,13,2004-02-08,,United Africa Tigers,Black Africa,,,,,wo,,,,RSSSF,rsssf:nami04:201,,vitória do Black Africa sem placar conhecido (a página diz só quem venceu)
-2003-04-0100,2003/04,Fase única,,13,2004-02-08,,Liverpool de Okahandja,My Dae Chiefs,,,,,wo,,,,RSSSF,rsssf:nami04:202,,vitória do Liverpool de Okahandja sem placar conhecido (a página diz só quem venceu)
+2003-04-0099,2003/04,Fase única,,13,2004-02-08,,United Africa Tigers,Black Africa,,,,,vit_v,,,,RSSSF,rsssf:nami04:201,,vitória do Black Africa sem placar conhecido (a página diz só quem venceu)
+2003-04-0100,2003/04,Fase única,,13,2004-02-08,,Liverpool de Okahandja,My Dae Chiefs,,,,,vit_m,,,,RSSSF,rsssf:nami04:202,,vitória do Liverpool de Okahandja sem placar conhecido (a página diz só quem venceu)
 2003-04-0101,2003/04,Fase única,,14,2004-02-14,,Black Africa,Orlando Pirates de Windhoek,1,1,,,,,,,RSSSF,rsssf:nami04:209,,
 2003-04-0102,2003/04,Fase única,,14,2004-02-14,,My Dae Chiefs,Friends de Rehoboth,3,4,,,,,,,RSSSF,rsssf:nami04:210,,
 2003-04-0103,2003/04,Fase única,,14,2004-02-14,,African Stars,Blue Waters,0,1,,,,,,,RSSSF,rsssf:nami04:211,,
@@ -919,9 +919,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0126,2003/04,Fase única,,17,2004-03-28,,Orlando Pirates de Windhoek,Liverpool de Okahandja,3,1,,,,,,,RSSSF,rsssf:nami04:240,,
 2003-04-0127,2003/04,Fase única,,17,2004-03-28,,Friends de Rehoboth,United Africa Tigers,2,2,,,,,,,RSSSF,rsssf:nami04:241,,
 2003-04-0128,2003/04,Fase única,,17,2004-03-28,,Golden Bees,Civics,0,5,,,,,,,RSSSF,rsssf:nami04:242,,
-2003-04-0129,2003/04,Fase única,,17,2004-03-28,,Chief Santos,African Stars,,,,,wo,,,,RSSSF,rsssf:nami04:243,,vitória do Chief Santos sem placar conhecido (a página diz só quem venceu)
+2003-04-0129,2003/04,Fase única,,17,2004-03-28,,Chief Santos,African Stars,,,,,vit_m,,,,RSSSF,rsssf:nami04:243,,vitória do Chief Santos sem placar conhecido (a página diz só quem venceu)
 2003-04-0130,2003/04,Fase única,,17,2004-03-28,,Eleven Arrows,Benfica de Tsumeb,4,0,,,,,,,RSSSF,rsssf:nami04:244,,
-2003-04-0131,2003/04,Fase única,,17,2004-03-28,,My Dae Chiefs,Life Fighters,,,,,wo,,,,RSSSF,rsssf:nami04:245,,vitória do Life Fighters sem placar conhecido (a página diz só quem venceu)
+2003-04-0131,2003/04,Fase única,,17,2004-03-28,,My Dae Chiefs,Life Fighters,,,,,vit_v,,,,RSSSF,rsssf:nami04:245,,vitória do Life Fighters sem placar conhecido (a página diz só quem venceu)
 2003-04-0132,2003/04,Fase única,,17,2004-03-28,,Black Africa,Ramblers de Windhoek,2,1,,,,,,,RSSSF,rsssf:nami04:246,,
 2003-04-0133,2003/04,Fase única,,18,2004-04-03,,Oshakati City,Orlando Pirates de Windhoek,0,2,,,,,,,RSSSF,rsssf:nami04:250,,
 2003-04-0134,2003/04,Fase única,,18,2004-04-03,,Benfica de Tsumeb,Friends de Rehoboth,3,1,,,,,,,RSSSF,rsssf:nami04:251,,
@@ -930,7 +930,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0137,2003/04,Fase única,,18,2004-04-03,,African Stars,My Dae Chiefs,4,2,,,,,,,RSSSF,rsssf:nami04:254,,
 2003-04-0138,2003/04,Fase única,,18,2004-04-03,,Life Fighters,Chief Santos,1,1,,,,,,,RSSSF,rsssf:nami04:255,,
 2003-04-0139,2003/04,Fase única,,18,2004-04-03,,Ramblers de Windhoek,Golden Bees,5,1,,,,,,,RSSSF,rsssf:nami04:256,,
-2003-04-0140,2003/04,Fase única,,18,,,Civics,Black Africa,,,,,wo,,,,RSSSF,rsssf:nami04:258,,vitória do Civics sem placar conhecido (a página diz só quem venceu)
+2003-04-0140,2003/04,Fase única,,18,,,Civics,Black Africa,,,,,vit_m,,,,RSSSF,rsssf:nami04:258,,vitória do Civics sem placar conhecido (a página diz só quem venceu)
 2003-04-0141,2003/04,Fase única,,19,2004-04-04,,Friends de Rehoboth,Oshakati City,4,1,,,,,,,RSSSF,rsssf:nami04:261,,
 2003-04-0142,2003/04,Fase única,,19,2004-04-04,,Orlando Pirates de Windhoek,Benfica de Tsumeb,3,1,,,,,,,RSSSF,rsssf:nami04:262,,
 2003-04-0143,2003/04,Fase única,,19,2004-04-04,,Blue Waters,United Africa Tigers,1,0,,,,,,,RSSSF,rsssf:nami04:263,,
@@ -962,7 +962,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0169,2003/04,Fase única,,27,2004-06-12,,Orlando Pirates de Windhoek,Golden Bees,7,1,,,,,,,RSSSF,rsssf:nami04:352,,
 2003-04-0170,2003/04,Fase única,,,2004-06-13,,Black Africa,Liverpool de Okahandja,2,2,,,,,,,RSSSF,rsssf:nami04:354,,
 2003-04-0171,2003/04,Fase única,,,2004-06-18,,Orlando Pirates de Windhoek,Black Africa,2,1,,,,,,,RSSSF,rsssf:nami04:358,,
-2003-04-0172,2003/04,Fase única,,,2004-06-18,,African Stars,Civics,,,,,wo,,,,RSSSF,rsssf:nami04:359,,vitória do Civics sem placar conhecido (a página diz só quem venceu)
+2003-04-0172,2003/04,Fase única,,,2004-06-18,,African Stars,Civics,,,,,vit_v,,,,RSSSF,rsssf:nami04:359,,vitória do Civics sem placar conhecido (a página diz só quem venceu)
 2003-04-0173,2003/04,Fase única,,,2004-06-19,,Blue Waters,African Stars,2,0,,,,,,,RSSSF,rsssf:nami04:361,,
 2003-04-0174,2003/04,Fase única,,,2004-06-19,,Civics,Eleven Arrows,2,0,,,,,,,RSSSF,rsssf:nami04:363,,
 2003-04-0175,2003/04,Fase única,,,2004-06-19,,Liverpool de Okahandja,Golden Bees,2,3,,,,,,,RSSSF,rsssf:nami04:365,,
@@ -985,7 +985,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0007,2004/05,Fase única,,1,2004-10-09,,Eleven Arrows,Ramblers de Windhoek,1,0,,,,,,,RSSSF,rsssf:nami05:52,,
 2004-05-0008,2004/05,Fase única,,1,2004-10-09,,Blue Waters,Black Africa,3,0,,,,,,,RSSSF,rsssf:nami05:53,,
 2004-05-0009,2004/05,Fase única,,2,2004-10-10,,Deportivo Alaves de Rehoboth,Life Fighters,3,0,,,,,,,RSSSF,rsssf:nami05:56,,
-2004-05-0010,2004/05,Fase única,,2,2004-10-10,,Friends de Rehoboth,Golden Bees,,,,,wo,,,,RSSSF,rsssf:nami05:57,,vitória do Friends de Rehoboth sem placar conhecido (a página diz só quem venceu)
+2004-05-0010,2004/05,Fase única,,2,2004-10-10,,Friends de Rehoboth,Golden Bees,,,,,vit_m,,,,RSSSF,rsssf:nami05:57,,vitória do Friends de Rehoboth sem placar conhecido (a página diz só quem venceu)
 2004-05-0011,2004/05,Fase única,,2,2004-10-10,,Oshakati City,African Stars,1,0,,,,,,,RSSSF,rsssf:nami05:58,,
 2004-05-0012,2004/05,Fase única,,2,2004-10-10,,King Kauluma Palace,Orlando Pirates de Windhoek,0,1,,,,,,,RSSSF,rsssf:nami05:59,,
 2004-05-0013,2004/05,Fase única,,2,2004-10-10,,United Africa Tigers,Chief Santos,1,0,,,,,,,RSSSF,rsssf:nami05:60,,
@@ -1021,7 +1021,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0043,2004/05,Fase única,,6,2004-10-24,,Eleven Arrows,African Stars,2,0,,,,,,,RSSSF,rsssf:nami05:98,,
 2004-05-0044,2004/05,Fase única,,6,2004-10-24,,Blue Waters,Orlando Pirates de Windhoek,2,0,,,,,,,RSSSF,rsssf:nami05:99,,
 2004-05-0045,2004/05,Fase única,,6,2004-10-24,,Civics,Life Fighters,4,1,,,,,,,RSSSF,rsssf:nami05:100,,
-2004-05-0046,2004/05,Fase única,,6,2004-10-24,,United Africa Tigers,Golden Bees,,,,,wo,,,,RSSSF,rsssf:nami05:101,,vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu)
+2004-05-0046,2004/05,Fase única,,6,2004-10-24,,United Africa Tigers,Golden Bees,,,,,vit_m,,,,RSSSF,rsssf:nami05:101,,vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu)
 2004-05-0047,2004/05,Fase única,,6,2004-10-24,,King Kauluma Palace,Benfica de Tsumeb,1,1,,,,,,,RSSSF,rsssf:nami05:102,,
 2004-05-0048,2004/05,Fase única,,6,2004-10-24,,Oshakati City,Chief Santos,2,0,,,,,,,RSSSF,rsssf:nami05:103,,
 2004-05-0049,2004/05,Fase única,,7,2004-10-30,,African Stars,Friends de Rehoboth,1,0,,,,,,,RSSSF,rsssf:nami05:106,,
@@ -1033,37 +1033,37 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0055,2004/05,Fase única,,7,2004-10-30,,Ramblers de Windhoek,Civics,0,1,,,,,,,RSSSF,rsssf:nami05:112,,
 2004-05-0056,2004/05,Fase única,,7,2004-10-30,,Black Africa,United Africa Tigers,2,2,,,,,,,RSSSF,rsssf:nami05:113,,
 2004-05-0057,2004/05,Fase única,,8,2004-10-31,,African Stars,Deportivo Alaves de Rehoboth,3,1,,,,,,,RSSSF,rsssf:nami05:116,,
-2004-05-0058,2004/05,Fase única,,8,2004-10-31,,Orlando Pirates de Windhoek,Friends de Rehoboth,,,,,wo,,,,RSSSF,rsssf:nami05:117,,vitória do Orlando Pirates de Windhoek sem placar conhecido (a página diz só quem venceu)
-2004-05-0059,2004/05,Fase única,,8,2004-10-31,,Life Fighters,King Kauluma Palace,,,,,wo,,,,RSSSF,rsssf:nami05:118,,vitória do Life Fighters sem placar conhecido (a página diz só quem venceu)
+2004-05-0058,2004/05,Fase única,,8,2004-10-31,,Orlando Pirates de Windhoek,Friends de Rehoboth,,,,,vit_m,,,,RSSSF,rsssf:nami05:117,,vitória do Orlando Pirates de Windhoek sem placar conhecido (a página diz só quem venceu)
+2004-05-0059,2004/05,Fase única,,8,2004-10-31,,Life Fighters,King Kauluma Palace,,,,,vit_m,,,,RSSSF,rsssf:nami05:118,,vitória do Life Fighters sem placar conhecido (a página diz só quem venceu)
 2004-05-0060,2004/05,Fase única,,8,2004-10-31,,Golden Bees,Oshakati City,2,0,,,,,,,RSSSF,rsssf:nami05:119,,
 2004-05-0061,2004/05,Fase única,,8,2004-10-31,,Chief Santos,Eleven Arrows,2,1,,,,,,,RSSSF,rsssf:nami05:120,,
 2004-05-0062,2004/05,Fase única,,8,2004-10-31,,Benfica de Tsumeb,Blue Waters,0,0,,,,,,,RSSSF,rsssf:nami05:121,,
 2004-05-0063,2004/05,Fase única,,8,2004-10-31,,Ramblers de Windhoek,United Africa Tigers,2,4,,,,,,,RSSSF,rsssf:nami05:122,,
 2004-05-0064,2004/05,Fase única,,8,2004-10-31,,Black Africa,Civics,2,2,,,,,,,RSSSF,rsssf:nami05:123,,
 2004-05-0065,2004/05,Fase única,,9,2004-11-06,,Blue Waters,Friends de Rehoboth,2,0,,,,,,,RSSSF,rsssf:nami05:126,,
-2004-05-0066,2004/05,Fase única,,9,2004-11-06,,Eleven Arrows,Deportivo Alaves de Rehoboth,,,,,wo,,,,RSSSF,rsssf:nami05:127,,vitória do Eleven Arrows sem placar conhecido (a página diz só quem venceu)
-2004-05-0067,2004/05,Fase única,,9,2004-11-06,,Oshakati City,United Africa Tigers,,,,,wo,,,,RSSSF,rsssf:nami05:128,,vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu)
-2004-05-0068,2004/05,Fase única,,9,2004-11-06,,King Kauluma Palace,Civics,,,,,wo,,,,RSSSF,rsssf:nami05:129,,vitória do Civics sem placar conhecido (a página diz só quem venceu)
-2004-05-0069,2004/05,Fase única,,9,2004-11-06,,Ramblers de Windhoek,Benfica de Tsumeb,,,,,wo,,,,RSSSF,rsssf:nami05:131,,vitória do Ramblers de Windhoek sem placar conhecido (a página diz só quem venceu)
-2004-05-0070,2004/05,Fase única,,9,2004-11-06,,Life Fighters,Orlando Pirates de Windhoek,,,,,wo,,,,RSSSF,rsssf:nami05:133,,vitória do Orlando Pirates de Windhoek sem placar conhecido (a página diz só quem venceu)
+2004-05-0066,2004/05,Fase única,,9,2004-11-06,,Eleven Arrows,Deportivo Alaves de Rehoboth,,,,,vit_m,,,,RSSSF,rsssf:nami05:127,,vitória do Eleven Arrows sem placar conhecido (a página diz só quem venceu)
+2004-05-0067,2004/05,Fase única,,9,2004-11-06,,Oshakati City,United Africa Tigers,,,,,vit_v,,,,RSSSF,rsssf:nami05:128,,vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu)
+2004-05-0068,2004/05,Fase única,,9,2004-11-06,,King Kauluma Palace,Civics,,,,,vit_v,,,,RSSSF,rsssf:nami05:129,,vitória do Civics sem placar conhecido (a página diz só quem venceu)
+2004-05-0069,2004/05,Fase única,,9,2004-11-06,,Ramblers de Windhoek,Benfica de Tsumeb,,,,,vit_m,,,,RSSSF,rsssf:nami05:131,,vitória do Ramblers de Windhoek sem placar conhecido (a página diz só quem venceu)
+2004-05-0070,2004/05,Fase única,,9,2004-11-06,,Life Fighters,Orlando Pirates de Windhoek,,,,,vit_v,,,,RSSSF,rsssf:nami05:133,,vitória do Orlando Pirates de Windhoek sem placar conhecido (a página diz só quem venceu)
 2004-05-0071,2004/05,Fase única,,10,2004-11-07,,Blue Waters,Deportivo Alaves de Rehoboth,11,0,,,,,,,RSSSF,rsssf:nami05:136,,
-2004-05-0072,2004/05,Fase única,,10,2004-11-07,,Eleven Arrows,Friends de Rehoboth,,,,,wo,,,,RSSSF,rsssf:nami05:137,,vitória do Eleven Arrows sem placar conhecido (a página diz só quem venceu)
-2004-05-0073,2004/05,Fase única,,10,2004-11-07,,Oshakati City,Civics,,,,,wo,,,,RSSSF,rsssf:nami05:138,,vitória do Civics sem placar conhecido (a página diz só quem venceu)
+2004-05-0072,2004/05,Fase única,,10,2004-11-07,,Eleven Arrows,Friends de Rehoboth,,,,,vit_m,,,,RSSSF,rsssf:nami05:137,,vitória do Eleven Arrows sem placar conhecido (a página diz só quem venceu)
+2004-05-0073,2004/05,Fase única,,10,2004-11-07,,Oshakati City,Civics,,,,,vit_v,,,,RSSSF,rsssf:nami05:138,,vitória do Civics sem placar conhecido (a página diz só quem venceu)
 2004-05-0074,2004/05,Fase única,,10,2004-11-07,,King Kauluma Palace,United Africa Tigers,,,,,emp,,,,RSSSF,rsssf:nami05:139,,empate sem placar conhecido (a página diz só que foi empate)
 2004-05-0075,2004/05,Fase única,,10,2004-11-07,,Ramblers de Windhoek,Chief Santos,,,,,emp,,,,RSSSF,rsssf:nami05:141,,empate sem placar conhecido (a página diz só que foi empate)
-2004-05-0076,2004/05,Fase única,,10,2004-11-07,,Golden Bees,Orlando Pirates de Windhoek,,,,,wo,,,,RSSSF,rsssf:nami05:142,,vitória do Orlando Pirates de Windhoek sem placar conhecido (a página diz só quem venceu)
+2004-05-0076,2004/05,Fase única,,10,2004-11-07,,Golden Bees,Orlando Pirates de Windhoek,,,,,vit_v,,,,RSSSF,rsssf:nami05:142,,vitória do Orlando Pirates de Windhoek sem placar conhecido (a página diz só quem venceu)
 2004-05-0077,2004/05,Fase única,,11,2004-11-12,,Orlando Pirates de Windhoek,Black Africa,1,2,,,,,,,RSSSF,rsssf:nami05:150,,
-2004-05-0078,2004/05,Fase única,,11,2004-11-13,,Blue Waters,Oshakati City,,,,,wo,,,,RSSSF,rsssf:nami05:152,,vitória do Blue Waters sem placar conhecido (a página diz só quem venceu)
+2004-05-0078,2004/05,Fase única,,11,2004-11-13,,Blue Waters,Oshakati City,,,,,vit_m,,,,RSSSF,rsssf:nami05:152,,vitória do Blue Waters sem placar conhecido (a página diz só quem venceu)
 2004-05-0079,2004/05,Fase única,,11,2004-11-13,,Eleven Arrows,King Kauluma Palace,0,1,,,,,,,RSSSF,rsssf:nami05:153,,
-2004-05-0080,2004/05,Fase única,,11,2004-11-13,,African Stars,Ramblers de Windhoek,,,,,wo,,,,RSSSF,rsssf:nami05:154,,vitória do Ramblers de Windhoek sem placar conhecido (a página diz só quem venceu)
-2004-05-0081,2004/05,Fase única,,11,2004-11-13,,Deportivo Alaves de Rehoboth,Civics,,,,,wo,,,,RSSSF,rsssf:nami05:155,,vitória do Civics sem placar conhecido (a página diz só quem venceu)
-2004-05-0082,2004/05,Fase única,,11,2004-11-13,,Friends de Rehoboth,United Africa Tigers,,,,,wo,,,,RSSSF,rsssf:nami05:156,,vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu)
-2004-05-0083,2004/05,Fase única,,12,2004-11-14,,Blue Waters,King Kauluma Palace,,,,,wo,,,,RSSSF,rsssf:nami05:161,,vitória do Blue Waters sem placar conhecido (a página diz só quem venceu)
-2004-05-0084,2004/05,Fase única,,12,2004-11-14,,Eleven Arrows,Oshakati City,,,,,wo,,,,RSSSF,rsssf:nami05:162,,vitória do Eleven Arrows sem placar conhecido (a página diz só quem venceu)
+2004-05-0080,2004/05,Fase única,,11,2004-11-13,,African Stars,Ramblers de Windhoek,,,,,vit_v,,,,RSSSF,rsssf:nami05:154,,vitória do Ramblers de Windhoek sem placar conhecido (a página diz só quem venceu)
+2004-05-0081,2004/05,Fase única,,11,2004-11-13,,Deportivo Alaves de Rehoboth,Civics,,,,,vit_v,,,,RSSSF,rsssf:nami05:155,,vitória do Civics sem placar conhecido (a página diz só quem venceu)
+2004-05-0082,2004/05,Fase única,,11,2004-11-13,,Friends de Rehoboth,United Africa Tigers,,,,,vit_v,,,,RSSSF,rsssf:nami05:156,,vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu)
+2004-05-0083,2004/05,Fase única,,12,2004-11-14,,Blue Waters,King Kauluma Palace,,,,,vit_m,,,,RSSSF,rsssf:nami05:161,,vitória do Blue Waters sem placar conhecido (a página diz só quem venceu)
+2004-05-0084,2004/05,Fase única,,12,2004-11-14,,Eleven Arrows,Oshakati City,,,,,vit_m,,,,RSSSF,rsssf:nami05:162,,vitória do Eleven Arrows sem placar conhecido (a página diz só quem venceu)
 2004-05-0085,2004/05,Fase única,,12,2004-11-14,,Orlando Pirates de Windhoek,Ramblers de Windhoek,2,2,,,,,,,RSSSF,rsssf:nami05:163,,
 2004-05-0086,2004/05,Fase única,,12,2004-11-14,,African Stars,Black Africa,0,0,,,,,,,RSSSF,rsssf:nami05:164,,
-2004-05-0087,2004/05,Fase única,,12,2004-11-14,,Friends de Rehoboth,Civics,,,,,wo,,,,RSSSF,rsssf:nami05:165,,vitória do Civics sem placar conhecido (a página diz só quem venceu)
-2004-05-0088,2004/05,Fase única,,12,2004-11-14,,Deportivo Alaves de Rehoboth,United Africa Tigers,,,,,wo,,,,RSSSF,rsssf:nami05:166,,vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu)
+2004-05-0087,2004/05,Fase única,,12,2004-11-14,,Friends de Rehoboth,Civics,,,,,vit_v,,,,RSSSF,rsssf:nami05:165,,vitória do Civics sem placar conhecido (a página diz só quem venceu)
+2004-05-0088,2004/05,Fase única,,12,2004-11-14,,Deportivo Alaves de Rehoboth,United Africa Tigers,,,,,vit_v,,,,RSSSF,rsssf:nami05:166,,vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu)
 2004-05-0089,2004/05,Fase única,,13,2004-11-20,,Civics,Blue Waters,3,1,,,,,,,RSSSF,rsssf:nami05:175,,
 2004-05-0090,2004/05,Fase única,,13,2004-11-20,,United Africa Tigers,Eleven Arrows,2,2,,,,,,,RSSSF,rsssf:nami05:176,,
 2004-05-0091,2004/05,Fase única,,13,2004-11-20,,Oshakati City,Deportivo Alaves de Rehoboth,2,2,,,,,,,RSSSF,rsssf:nami05:177,,
@@ -1103,7 +1103,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0125,2004/05,Fase única,,17,2005-01-30,,Benfica de Tsumeb,Civics,2,3,,,,,,,RSSSF,rsssf:nami05:226,,
 2004-05-0126,2004/05,Fase única,,17,2005-01-30,,Chief Santos,United Africa Tigers,2,3,,,,,,,RSSSF,rsssf:nami05:227,,
 2004-05-0127,2004/05,Fase única,,17,2005-01-30,,Life Fighters,Deportivo Alaves de Rehoboth,3,0,,,,,,,RSSSF,rsssf:nami05:228,,
-2004-05-0128,2004/05,Fase única,,17,2005-01-30,,Golden Bees,Friends de Rehoboth,,,,,wo,,,,RSSSF,rsssf:nami05:229,,vitória do Golden Bees sem placar conhecido (a página diz só quem venceu)
+2004-05-0128,2004/05,Fase única,,17,2005-01-30,,Golden Bees,Friends de Rehoboth,,,,,vit_m,,,,RSSSF,rsssf:nami05:229,,vitória do Golden Bees sem placar conhecido (a página diz só quem venceu)
 2004-05-0129,2004/05,Fase única,,17,2005-03-06,,Ramblers de Windhoek,Blue Waters,3,1,,,,,,,RSSSF,rsssf:nami05:231,,
 2004-05-0130,2004/05,Fase única,,18,2005-02-04,,Civics,Orlando Pirates de Windhoek,2,1,,,,,,,RSSSF,rsssf:nami05:235,,
 2004-05-0131,2004/05,Fase única,,18,2005-02-04,,United Africa Tigers,African Stars,2,0,,,,,,,RSSSF,rsssf:nami05:236,,

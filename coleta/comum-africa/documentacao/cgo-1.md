@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 53, de 1961 a 2025; 21 sem jogos.
-- **Jogos:** 3290 (3205 com placar); **gols:** 7187; **gols com autor:** 300 (4%); **cartões:** 0.
-- **Clubes:** 93; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 52 edições; **tabelas publicadas guardadas para conferência:** 335 linhas.
-- **No banco:** sim; **último commit do pacote:** d85d18d2a.
+- **Jogos:** 3491 (3407 com placar); **gols:** 7657; **gols com autor:** 303 (4%); **cartões:** 0.
+- **Clubes:** 92; **artilheiros:** 14 edições com artilheiro (16 linhas, com empates).
+- **Classificação final:** 52 edições; **tabelas publicadas guardadas para conferência:** 357 linhas.
+- **No banco:** sim; **último commit do pacote:** 1eb8e3459.
 - **Observação da competição:** Campeonato nacional do Congo (Brazzaville) de 1961 a 2025, como a lista de campeões da RSSSF: 49 campeões e 4 edições sem campeão (1994, 2014 e 2015 abandonados; 2025, um torneio "ad hoc" abandonado); playoff entre os campeões regionais ou liga nacional, conforme o ano. Sem o campeonato do Moyen-Congo (1953 e 1958) e o Stanley Pool, de antes da independência.
 
 ## 2. Edições, fontes e regras
@@ -33,12 +33,12 @@ Fontes dos jogos por edição:
 - trechos: [(página da RSSSF, linha inicial, linha final)]: cada página traz também a liga de Brazzaville (LIFOBRA), as
   ligas regionais, a copa e as repescagens; o trecho do campeonato nacional vai com as linhas de cada página.
 - parcial: a classificação só com a ordem e os pontos ("Final Standings", 1979 a 1991; "Final Ranking" de 2002).
-Pontos: como as tabelas da RSSSF contam (Edicao.pontos): 3-1-0.
+Pontos: como as tabelas da RSSSF contam (Edicao.pontos): 2-1-0 até 1991 (CGO1-007), 3-1-0 depois.
 ```
 
 **Edições:** 53, de 1961 a 2025, como a lista de campeões da RSSSF (`kongchamp.html`, "since independence"): 49 campeões e 4 sem campeão (1994, 2014 e 2015 abandonados; 2025, o "ad hoc tournament" abandonado). Ano civil, fora 1970/71, 1977/78, 1981/82, 1982/83 e de 2018/19 a 2023/24. Pesquisa de 16/12/2026, aprovada pelo Guilherme em 16/12.
 
-**Fontes:** RSSSF (lista de campeões, com o vice e, de 1967 a 1977/78, o 3º; página de cada temporada de 1976 em diante: jogos, tabelas, classificação só com pontos de 1979 a 1991); Wikipédia em inglês (lista de campeões, 2ª fonte). O ogol não tem a liga.
+**Fontes:** RSSSF (lista de campeões, com o vice e, de 1967 a 1977/78, o 3º; página de cada temporada de 1976 em diante: jogos, tabelas, classificação só com pontos de 1979 a 1991); Wikipédia em inglês (lista de campeões, 2ª fonte); Soccerway (os jogos das poules de 2011 e 2012, que a RSSSF não traz, e a conferência dos jogos de 2013 em diante: a data que falta na RSSSF vem dele, o placar diferente vai na observação); Wikipédia fr (o artilheiro, só onde bate com o da RSSSF, D-75). O ogol não tem a liga.
 
 **Clubes:** o nome mais usado (a RSSSF recente), com a cidade quando o nome se repete ("Inter Club de Brazzaville", "AS Cheminots de Pointe-Noire"). Regras em `coleta/cgo-1/clubes_cgo.py`.
 
@@ -48,9 +48,9 @@ Pontos: como as tabelas da RSSSF contam (Edicao.pontos): 3-1-0.
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 14.
+- **Edições em que todas as tabelas fecham com os jogos:** 16.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
-- **Edições sem tabela para conferir** (39): 1961, 1967, 1968, 1969, 1970/71, 1973, 1975, 1976, 1977/78, 1979, 1980, 1981/82, 1982/83, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1994, 1995, 1996, 1997, 1998, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2008, 2009, 2011, 2012, 2015.
+- **Edições sem tabela para conferir** (37): 1961, 1967, 1968, 1969, 1970/71, 1973, 1975, 1976, 1977/78, 1979, 1980, 1981/82, 1982/83, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1994, 1995, 1996, 1997, 1998, 2000, 2001, 2003, 2004, 2005, 2006, 2008, 2009, 2011, 2012.
 - **Edições com menos jogos que o esperado:** nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -63,8 +63,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 6 | 1 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 30 | 3% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 7 | 2 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 499 | 93% | 0% | 85% | 0% | 0% | 0% | 23% | 0.0 |
-| 2010s | 11 | 1918 | 99% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 499 | 92% | 0% | 80% | 0% | 0% | 0% | 23% | 0.0 |
+| 2010s | 11 | 2119 | 99% | 0% | 90% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 5 | 840 | 100% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na África: nenhuma fonte em lote tem.
@@ -74,9 +74,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Número de clubes:**
 
 - 1961: 2 clubes
-- 1967 a 1975: 3 clubes
-- 1976: 2 clubes
-- 1977/78: 3 clubes
+- 1967 a 1977/78: 3 clubes
 - 1979: 13 clubes
 - 1980: 12 clubes
 - 1981/82: 13 clubes
@@ -89,27 +87,28 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2000: 3 clubes
 - 2001: 9 clubes
 - 2002: 15 clubes
-- 2003: 17 clubes
-- 2004: 3 clubes
-- 2005: 18 clubes
-- 2006: 9 clubes
+- 2003: 16 clubes
+- 2004: 7 clubes
+- 2005 a 2006: 20 clubes
 - 2007: 16 clubes
 - 2008: 23 clubes
 - 2009: 18 clubes
-- 2010: 8 clubes
-- 2011: 23 clubes
-- 2012: 27 clubes
+- 2010: 21 clubes
+- 2011: 24 clubes
+- 2012: 28 clubes
 - 2013: 18 clubes
 - 2014: 16 clubes
-- 2015 a 2016: 20 clubes
+- 2015: 18 clubes
+- 2016: 20 clubes
 - 2017: 18 clubes
 - 2018: 16 clubes
 - 2018/19 a 2023/24: 14 clubes
-- 2025: 26 clubes
+- 2025: 21 clubes
 
 **Pontos por vitória:**
 
-- 1961 a 2025: 3
+- 1961 a 1991: 2
+- 1994 a 2025: 3
 
 **Nome oficial:**
 
@@ -132,16 +131,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1998: pontos corridos
 - 2000: jogos incompletos (só os resultados conhecidos)
 - 2001: pontos corridos + jogos de classificação + mata-mata
-- 2002: jogos incompletos (faltam os jogos do Patronage d'Impfondo no grupo D)
+- 2002: 4 grupos + jogos de classificação + mata-mata
 - 2003: jogos incompletos (faltam 4 jogos dos grupos A e B)
 - 2004: mata-mata
-- 2005: pontos corridos + jogos de classificação + mata-mata
+- 2005: 4 grupos + jogos de classificação + mata-mata
 - 2006: pontos corridos + mata-mata
 - 2007: 2 grupos + jogos de classificação + mata-mata
 - 2008: jogos incompletos (falta o Inter Club de Brazzaville x Engouali d'Ewo da poule D)
 - 2009: jogos incompletos (falta 1 jogo, de Inter Club de Nkayi x JS Bougainvillées)
-- 2010: 2 grupos + mata-mata
-- 2011 a 2012: jogos incompletos (só o playoff do título; as poules só com as tabelas)
+- 2010: fase final + mata-mata
+- 2011 a 2012: jogos incompletos (o playoff do título pela RSSSF; das poules, só os jogos do fim da temporada, pelo Soccerway; a classificação é a das tabelas da RSSSF)
 - 2013: pontos corridos
 - 2014 a 2015: temporada não terminada
 - 2016 a 2023/24: pontos corridos
@@ -153,20 +152,19 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2002: Primeira fase (grupos, 4 grupos); Jogos de classificação (liga); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2003: Primeira fase (grupos, 4 grupos); Jogos de classificação (liga); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2004: Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 2005: Primeira fase (liga); Jogos de classificação (liga); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2005: Primeira fase (grupos, 4 grupos); Jogos de classificação (liga); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2006: Primeira fase (liga); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2007: Primeira fase (grupos, 2 grupos); Jogos de classificação (liga); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 2008: Primeira fase (grupos, 4 grupos); Desempate do grupo (mata_mata, jogo_unico); Jogos de classificação (liga); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 2010: Primeira fase (grupos, 2 grupos); Final (mata_mata, jogo_unico)
-- 2011: Semifinal (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
-- 2012: Semifinal (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
+- 2008: Primeira fase (grupos, 8 grupos); Desempate do grupo (mata_mata, jogo_unico); Jogos de classificação (liga); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2010: Fase final (grupos, 2 grupos); Final (mata_mata, jogo_unico)
+- 2011: Primeira fase (grupos, 2 grupos); Semifinal (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
+- 2012: Primeira fase (grupos, 2 grupos); Semifinal (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 34 edições
+- RSSSF: 35 edições
 - lista de campeões da RSSSF: 11 edições
 - calculada com os jogos que a página traz: 6 edições
-- calculada: 1 edições
 
 **Observações das edições:**
 
@@ -195,9 +193,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1995: a RSSSF só traz o campeão e o vice
 - 1996: a RSSSF só traz o campeão e o vice
 - 1997: a RSSSF só traz o campeão e o vice
+- 2005: sem vice: os dois finalistas (Saint Michel de Ouenzé e Diables Noirs) foram declarados perdedores depois dos distúrbios na final (abandonada aos 87', 2-2); título dado ao AS Police, vencedor do jogo do 3º lugar (decisão D-102)
 - 2014: abandonado, sem campeão
 - 2015: abandonado, sem campeão
-- 2025: torneio "ad hoc" em duas zonas, abandonado, sem campeão
+- 2025: torneio "ad hoc" em duas zonas, organizado pela comissão ad hoc do ministério dos esportes; não reconhecido pela FECOFOOT, CAF e FIFA; abandonado, sem campeão
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
@@ -254,7 +253,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2002 | AS Police de Brazzaville | Etoile du Congo de Brazzaville |
 | 2003 | Saint Michel de Ouenzé | CS La Mancha |
 | 2004 | Diables Noirs | AS Police de Brazzaville |
-| 2005 | AS Police de Brazzaville | Saint Michel de Ouenzé |
+| 2005 | AS Police de Brazzaville | — |
 | 2006 | Etoile du Congo de Brazzaville | CS La Mancha |
 | 2007 | Diables Noirs | AS Ponténégrine |
 | 2008 | CARA | FC Bilombé |
@@ -276,7 +275,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2023/24 | AC Léopards de Dolisie | AS Otohô |
 | 2025 | — | — |
 
-**Rebaixados marcados na classificação:** 35 em 20 edições (só onde a tabela publicada marca a queda); quem mais caiu: AC Léopards de Dolisie (4), V.Club Mokanda (2), US Saint-Pierre (2), Munisport (2), Inter Club de Pointe-Noire (1).
+**Rebaixados marcados na classificação:** 51 em 23 edições (só onde a tabela publicada marca a queda); quem mais caiu: AC Léopards de Dolisie (4), V.Club Mokanda (3), US Comirail (2), US Saint-Pierre (2), JS Bougainvillées (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -287,6 +286,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2009: AS Cheminots de Pointe-Noire -2
 - 2009: Inter Club de Nkayi -1
 - 2014: Diables Noirs -1
+- 2015: JS Talangaï -3
+- 2015: Diables Noirs -2
+- 2015: Tongo FC +1
+- 2015: Nico-Nicoyé -3
+- 2015: FC Bilombé +2
+- 2015: CARA -1
+- 2015: CS La Mancha +2
 - 2017: Etoile du Congo de Brazzaville -1
 - 2017: Diables Noirs -1
 - 2017: FC Nathaly's -1
@@ -298,6 +304,40 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 ## 7. Correções e decisões (com o motivo)
 
 Registradas em `coleta/cgo-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
+
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 15)
+
+- **kong02 · 29:** «[datas unknown, before Nov 7]» → «[dates unknown]»: cabeçalho de data sem dia ("before Nov 7"): os dois jogos de baixo ficam sem data
+- **kong03 · 23:** «[Sep ?]» → «»: cabeçalho de data sem dia e sem jogo embaixo
+- **kong03 · 61:** «3  0  0  2  4-28» → «3  0  0  3  4-28»: a página erra o V+E+D do Socobois (0-0-2 em 3 jogos); os 3 jogos dela são derrotas, 4-28 (CGO1-009)
+- **kong05 · 78:** «[at complexe sportif Alphonse Massamba-Débat]» → «»: local dos dois jogos de baixo (vai na observação deles), não autor do AS Police 2-0 V.Club
+- **kong09 · 702:** «[tba]» → «[date?]»: "tba": data do jogo de baixo não conhecida
+- **kong2015 · 22:** «Halfway Table (May 14; based on known results):» → «Final Table (season abandoned after 17 rounds, May 14; based on known results):»: a temporada foi abandonada depois do 1º turno: a tabela da metade é a final
+- **kong2015 · 316:** «Halfway Table (May 14; based on known results):» → «Final Table (season abandoned after 17 rounds, May 14; based on known results):»: a temporada foi abandonada depois do 1º turno: a tabela da metade é a final
+- **kong08 · 907:** «Group A» → «Group 1A»: poule A do Groupe 1 (Pointe-Noire)
+- **kong08 · 917:** «Group B» → «Group 1B»: poule B do Groupe 1 (Pointe-Noire)
+- **kong08 · 925:** «Group C» → «Group 1C»: poule C do Groupe 1 (Pointe-Noire)
+- **kong08 · 931:** «Group D» → «Group 1D»: poule D do Groupe 1 (Pointe-Noire)
+- **kong08 · 940:** «Group A» → «Group 2A»: poule A do Groupe 2 (Brazzaville)
+- **kong08 · 946:** «Group B» → «Group 2B»: poule B do Groupe 2 (Brazzaville)
+- **kong08 · 955:** «Group C» → «Group 2C»: poule C do Groupe 2 (Brazzaville)
+- **kong08 · 961:** «Group D» → «Group 2D»: poule D do Groupe 2 (Brazzaville)
+
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 9)
+
+- **2008 · kong08:867:** [grupo = 1A] jogo da poule A do Groupe 1 (Pointe-Noire); CARA de Djambala não compareceu
+- **2008 · kong08:881:** [grupo = 1A] jogo da poule A do Groupe 1 (Pointe-Noire)
+- **2008 · kong08:894:** [grupo = 1A] jogo da poule A do Groupe 1 (Pointe-Noire)
+- **2008 · kong08:923:** [fase = Desempate do grupo, grupo = ] desempate da poule B do Groupe 1 ("Pointe-Noire Poule B Playoff")
+- **1989 · kong89:33:** [nota = a página escreve "Kotoko de Mfoa"; a tabela de 12 tem o CS Kahounga, não o Kotoko (rebaixado em 1988 e na repescagem de acesso de 1989): decisão D-104 c] "Kotoko de Mfoa" = CS Kahounga (D-104 c)
+- **1989 · kong89:40:** [nota = a página escreve "Kotoko de Mfoa"; a tabela de 12 tem o CS Kahounga, não o Kotoko (rebaixado em 1988 e na repescagem de acesso de 1989): decisão D-104 c] "Kotoko de Mfoa" = CS Kahounga (D-104 c)
+- **1989 · kong89:51:** [nota = a página escreve "Kotoko de Mfoa"; a tabela de 12 tem o CS Kahounga, não o Kotoko (rebaixado em 1988 e na repescagem de acesso de 1989): decisão D-104 c] "Kotoko de Mfoa" = CS Kahounga (D-104 c)
+- **1989 · kong89:59:** [nota = a página escreve "Kotoko de Mfoa"; a tabela de 12 tem o CS Kahounga, não o Kotoko (rebaixado em 1988 e na repescagem de acesso de 1989): decisão D-104 c] "Kotoko de Mfoa" = CS Kahounga (D-104 c)
+- **1991 · kong91:13:** [nota = jogo decisivo do título: a última rodada, adiada duas vezes (o Etoile seria campeão com o empate)] "Final Match": jogo da liga, não uma final
+
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 1)
+
+- **2011:** Pigeon Vert: os jogos do Soccerway dão 2 empates (JS Bougainvillées 0-0 e AS Ponténégrine 1-1) e a tabela da RSSSF só 1 ("22 10 1 11 28-33 31", como a da Wikipédia fr): um desses placares é diferente numa das fontes; sem 3ª fonte, ficam os dois (o jogo do Soccerway e a tabela da RSSSF, que é a classificação)
 
 ### Identidade dos clubes
 
@@ -315,8 +355,10 @@ Identidade dos clubes do Congo (Brazzaville): cada grafia de cada fonte (RSSSF, 
   Victoria Club]" na lista); CS La Mancha = Manchester ("Cercle Sportif La Mancha (aka Manchester)"); Tongo FC = Tongo FC
   Jambon = FC Jambon; AS Ponténégrine = ASP; JS Bougainvillées = JSB; Saint Michel de Ouenzé = SMO; Union Sport Mbingui =
   Union Sport = US Mbingui; AS Jeunesse Unie de Kintélé = AS JUK; Arc-en-Ciel Morandzambé = ACM;
-- ficaram separados (sem fonte que os junte): AS Kondzo (2006 a 2012) e FC Kondzo (2013 em diante); Elecsport de Bouansa
-  (1985 a 1991) e Elecsport de Nkayi (2003, 2005); Olympic de Nkayi, de Pokola, de Mouyondzi e Olympic Vision;
+- AS Kondzo = FC Kondzo (decisão D-103) e TP Zala = Arc-en-Ciel Morandzambé ("renamed", kong2010), nome de época no
+  nomes_fonte; o "Abeilles [Lékana]" de 2003 é o Abeilles de Lékana (D-104 a);
+- ficaram separados (sem fonte que os junte): Elecsport de Bouansa (1985 a 1991) e Elecsport de Nkayi (2003, 2005)
+  (decisão D-104 b); Olympic de Nkayi, de Pokola, de Mouyondzi e Olympic Vision;
 - "Olympic" e "CARA" sozinhos em 2002 e 2003: vão no Edicao.nomes.
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale. O ano é o
@@ -334,10 +376,11 @@ ano_inicio da temporada.
 ## 9. Pendências e próximos passos
 
 - Edições sem jogos: 1961 a 1977/78 (fora 1976, só a final) e 1995 a 1997 (só o campeão e o vice da lista; o 3º de 1967 a 1977/78); 1979 a 1991: só a classificação final com os pontos (os jogos de 1982/83, 1988, 1989 e 1991 em parte). Fonte que resolveria: o blog gabiotahotaho (fonte das páginas da RSSSF dos anos 1980), o arquivo da FECOFOOT ou o jornal La Semaine Africaine.
-- Jogos incompletos (a página não traz todos): 2000, 2002, 2003, 2008, 2009 (um jogo), 2011 e 2012 (as poules só com as tabelas). 1994: abandonado; o torneio de copa da mesma página fica fora.
+- Jogos incompletos (a página não traz todos): 2000, 2002, 2003, 2008, 2009 (um jogo), 2011 e 2012 (as poules com os jogos do Soccerway, incompletos). 1994: abandonado; o torneio de copa da mesma página fica fora.
 - Cada página traz também a liga de Brazzaville (LIFOBRA), as ligas regionais, a copa e as repescagens: o trecho do campeonato nacional vai com as linhas de cada página (edicoes._TRECHO); conferir quando a RSSSF mudar a página.
-- Autores dos gols em parte dos jogos (sobretudo nas finais); cartões, nenhum; artilheiros, nenhum conferido. O ogol não tem a liga; a Wikipédia en só tem a lista de campeões.
-- Identidade a conferir: AS Kondzo (2006 a 2012) e FC Kondzo (2013 em diante) separados; Elecsport de Bouansa e de Nkayi separados; V.Club Mokanda = Victoria Club = Vita Club; CS La Mancha = Manchester; Tongo FC = FC Jambon; "Olympic" sozinho é o de Nkayi (2002, 2003) ou o de Mouyondzi (2008); o "CARA" de 2002 é o de Djambala.
+- Autores dos gols em parte dos jogos (sobretudo nas finais); cartões, nenhum; artilheiros em 16 temporadas (duas fontes, D-75). O ogol não tem a liga; a Wikipédia en só tem a lista de campeões.
+- Identidade a conferir: AS Kondzo (2006 a 2012) = FC Kondzo (2013 em diante), D-103; Elecsport de Bouansa e de Nkayi separados; V.Club Mokanda = Victoria Club = Vita Club; CS La Mancha = Manchester; Tongo FC = FC Jambon; "Olympic" sozinho é o de Nkayi (2002, 2003) ou o de Mouyondzi (2008); o "CARA" de 2002 é o de Djambala.
+- Revisão de 24/12 (CGO1-001 a 027): feita (o CGO1-017 fica como está, pela D-104 b). Ficam: 2011, Pigeon Vert (o Soccerway tem 2 empates, a RSSSF 1); 2009: autores sem o lado ("Botalé 26, Mandé 48", "Rudy Guelord Bhebey Ndey 28") só no texto dos gols; 2004: os 4 clubes de Brazzaville "assumed" fora da classificação; as 103 datas e os 13 mandos diferentes do Soccerway ficam como na RSSSF. 2025: aviso "não reconhecido pela FECOFOOT, CAF e FIFA" (D-105). Fontes novas: o Soccerway (2011 e 2012) e 14 artigos da Wikipédia fr.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cgo-1.md`):
 
@@ -385,6 +428,7 @@ Código em `coleta/cgo-1/`:
 | `importar.py` | Junta as fontes do campeonato nacional do Congo (Brazzaville) e grava o pacote em data/coleta/cgo-1/pacote/ e o |
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/cgo-1/rsssf/) com o leitor comum (rsssf_africa), |
 | `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
+| `soccerway.py` | Soccerway (2ª fonte dos jogos do Congo, 2011 a 2025): o feed de resultados embutido na página |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/cgo-1/wikipedia/en_<temporada>.txt). A |
 

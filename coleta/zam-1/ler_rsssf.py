@@ -30,7 +30,9 @@ FASES = [
     (r"^(Final Stage|Second Stage|Championship Stage)\b", "Fase final"),
     (r"^Promotion/Relegation\b", "Grupo do rebaixamento"),   # (2005/06)
     (r"^(Relegation (Group|Round|Stage|Pool|Section|Play-?off)|Poule de relégation|Play-?out)\b", "Grupo do rebaixamento"),
-    (r"^(Championship (Group|Round|Stage|Pool|Play-?off)|Final (Group|Round|Stage|Tournament)|Poule finale)\b", "Fase final"),
+    # (sem "Final Round": na Zâmbia é a última rodada da liga, não uma fase, 1981 e 1997; e "final round" aparece numa
+    # nota "NB:" de 2019/20, que abria uma fase falsa com as rodadas 26 e 27: ZAM1-009)
+    (r"^(Championship (Group|Round|Stage|Pool|Play-?off)|Final (Group|Stage|Tournament)|Poule finale)\b", "Fase final"),
     (r"^(Carr[ée] d.As|Second Stage \(Carr[ée] d.As\)|Playoff Stage)", "Fase final"),
     (r"^(First Stage|First Phase|Regular (Season|Stage)|Group Stage)\b", ""),
     (r"^(Final Placing Matches|\w+ Place Match)", "Jogos de classificação"),
@@ -65,6 +67,9 @@ def linhas(pagina: str) -> tuple[str, ...]:
     fase2 = False
     for l in ls:
         l = l.replace("\t", "    ")
+        # "Week 16" (1999, 2000 e 2003): o leitor comum só conhece "Round"; sem isso a rodada ficava vazia e a rodada sem
+        # data herdava a data da rodada de cima (ZAM1-010). "Week ?" vira "Round ?" (rodada e data desconhecidas)
+        l = re.sub(r"^(\s*)Week(?=\s+(?:\d{1,2}|\?)(?:\s*\[|\s*$))", r"\1Round", l)
         # grupos da 2ª fase ("Final Stage" / "Super Division" / "Championship Playoff" com "Group 1", "Group 2"): o leitor
         # comum volta à 1ª fase num "Group 1" depois da fase final (nas outras ligas ela é mata-mata); com o parêntese o
         # título fica na fase em vigor
@@ -215,6 +220,11 @@ def _acerta_anos(jogos: list, e: Edicao) -> None:
 FIM_SEMPRE = (r"^(Cups?\s*$|Cup Tournaments|[A-Z][^\[\]0-9]*\b(Cup|Shield)\b|(National )?Division (One|1|II|III|Two)\b|"
               r"Second Division|Provincial (Leagues|Cups)|Promotion/Relegation|\d{4}\.?\s*$|list of (super )?c)")
 IGNORAR: list[str] = []
+# páginas com linha de tabela em que vitórias, empates e derrotas não somam os jogos: a linha entra como a página publica,
+# com a marca "[soma]" na observação (o leitor comum a recusava e a tabela se partia em duas): 1979 ("12.Kabwe United
+# 24 5 11 9", "16.Mufulira Blackpool 22 4 4 11", ZAM1-007), 1997 ("15.Lifebuoy Strikers 30 5 10 14", ZAM1-002) e 1999
+# ("10.Lusaka Tigers 28 11 6 12", ZAM1-003)
+FROUXA = {"zamb79", "zamb97", "zamb99"}
 
 
 def fim_padrao(ls: tuple[str, ...], ini: int) -> int:
@@ -321,7 +331,8 @@ def ler(e: Edicao) -> tuple[list[rsssf_africa.Jogo], list[rsssf_africa.Tabela]]:
     for pagina, ini, fim in e.trechos:
         trecho, ini, fim = _trecho(pagina, ini, fim)
         trecho, voltas = _ida_e_volta(trecho)
-        j, t = rsssf_africa.ler(trecho, e.ano_inicio, e.ano_fim, fases=e.fases + FASES, ignorar=IGNORAR)
+        j, t = rsssf_africa.ler(trecho, e.ano_inicio, e.ano_fim, fases=e.fases + FASES, ignorar=IGNORAR,
+                                frouxa=pagina in FROUXA)
         for x in j:
             x.texto = f"{pagina}:{x.linha}"
         if pagina in AUTORES_EM_COLUNA:
@@ -337,7 +348,8 @@ def ler(e: Edicao) -> tuple[list[rsssf_africa.Jogo], list[rsssf_africa.Tabela]]:
         tabelas += t
     for pagina, ini, fim in e.tabelas:
         trecho, ini, fim = _trecho(pagina, ini, fim)
-        tabelas += rsssf_africa.ler(trecho, e.ano_inicio, e.ano_fim, fases=e.fases + FASES, ignorar=IGNORAR)[1]
+        tabelas += rsssf_africa.ler(trecho, e.ano_inicio, e.ano_fim, fases=e.fases + FASES, ignorar=IGNORAR,
+                                    frouxa=pagina in FROUXA)[1]
     if e.hist:   # tabela final da lista de tabelas finais (ghahist.html, 1958 a 2000)
         ini, fim = secao_hist(e)
         for t in rsssf_africa.ler([""] * ini + list(linhas(e.hist)[ini:fim]), e.ano_inicio, e.ano_fim)[1]:

@@ -202,7 +202,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0158,1999,Fase única,,25,1999-06-28,,Panthère du Ndé,Racing Bafoussam,0,0,,,,,,,RSSSF,rsssf:kam99:252,,
 1999-0159,1999,Fase única,,25,1999-06-28,,Fovu Baham,Girondins Ngaoundéré,1,0,,,,,,,RSSSF,rsssf:kam99:253,,
 1999-0160,1999,Fase única,,25,1999-06-28,,Dynamo Douala,Aigle Royal du Moungo,,,,,abd,,,,RSSSF,rsssf:kam99:254,,abandonado ou suspenso; não vale na tabela
-1999-0161,1999,Fase única,,25,1999-06-28,,Coton Sport,Free Boys Bamenda,,,,,wo,,,,RSSSF,rsssf:kam99:255,,vitória do Coton Sport sem placar conhecido (a página diz só quem venceu); ?
+1999-0161,1999,Fase única,,25,1999-06-28,,Coton Sport,Free Boys Bamenda,,,,,vit_m,,,,RSSSF,rsssf:kam99:255,,vitória do Coton Sport sem placar conhecido (a página diz só quem venceu); ?
 1999-0162,1999,Fase única,,26,1999-07-05,,Girondins Ngaoundéré,Racing Bafoussam,0,1,,,,,,,RSSSF,rsssf:kam99:258,,
 1999-0163,1999,Fase única,,26,1999-07-05,,Kumbo Strikers,Sable Batié,0,1,,,,,,,RSSSF,rsssf:kam99:259,,
 1999-0164,1999,Fase única,,26,1999-07-05,,Fovu Baham,Coton Sport,1,1,,,,,,,RSSSF,rsssf:kam99:260,,
@@ -235,7 +235,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0191,1999,Fase única,,29,1999-08-15,,Aigle Royal du Moungo,Free Boys Bamenda,5,1,,,,,,,RSSSF,rsssf:kam99:295,,
 1999-0192,1999,Fase única,,30,1999-08-18,,Olympic Mvolyé,Sable Batié,4,1,,,,,,,RSSSF,rsssf:kam99:298,,
 1999-0193,1999,Fase única,,30,1999-08-18,,Dynamo Douala,Canon Yaoundé,2,1,,,,,,,RSSSF,rsssf:kam99:299,,
-1999-0194,1999,Fase única,,30,1999-08-18,,Coton Sport,Racing Bafoussam,,,,,wo,,,,RSSSF,rsssf:kam99:300,,vitória do Coton Sport sem placar conhecido (a página diz só quem venceu)
+1999-0194,1999,Fase única,,30,1999-08-18,,Coton Sport,Racing Bafoussam,,,,,vit_m,,,,RSSSF,rsssf:kam99:300,,vitória do Coton Sport sem placar conhecido (a página diz só quem venceu)
 2000-0001,2000,Fase única,,1,2000-01-15,,Girondins Ngaoundéré,Panthère du Ndé,2,0,,,,,,,RSSSF,rsssf:kam00:36,,
 2000-0002,2000,Fase única,,1,2000-01-15,,Union Douala,Stade Bandjoun,3,1,,,,,,,RSSSF,rsssf:kam00:37,,
 2000-0003,2000,Fase única,,1,2000-01-15,,Caïman Douala,Coton Sport,2,1,,,,,,,RSSSF,rsssf:kam00:38,,
@@ -642,7 +642,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0174,2001,Fase única,,22,2001-08-05,,Cintra Yaoundé,Sable Batié,1,1,,,,,,,RSSSF,rsssf:kam01:293,,
 2001-0175,2001,Fase única,,22,2001-08-05,,Olympic Mvolyé,Stade Bandjoun,4,0,,,,,,,RSSSF,rsssf:kam01:294,,
 2001-0176,2001,Fase única,,22,2001-08-05,,Girondins Ngaoundéré,Coton Sport,1,0,,,,,,,RSSSF,rsssf:kam01:295,,
-2001-0177,2001,Fase única,,22,2001-08-06,,Racing Bafoussam,Dynamo Douala,,,,,wo,,,,RSSSF,rsssf:kam01:297,,vitória do Racing Bafoussam sem placar conhecido (a página diz só quem venceu); inferred
+2001-0177,2001,Fase única,,22,2001-08-06,,Racing Bafoussam,Dynamo Douala,,,,,vit_m,,,,RSSSF,rsssf:kam01:297,,vitória do Racing Bafoussam sem placar conhecido (a página diz só quem venceu); inferred
 2001-0178,2001,Fase única,,23,2001-08-08,,Olympic Mvolyé,Tonnerre Yaoundé,0,3,,,,,,,RSSSF,rsssf:kam01:301,,
 2001-0179,2001,Fase única,,23,2001-08-08,,Racing Bafoussam,Mount Cameroon,2,0,,,,,,,RSSSF,rsssf:kam01:302,,
 2001-0180,2001,Fase única,,23,2001-08-08,,Kumbo Strikers,Girondins Ngaoundéré,2,0,,,,,,,RSSSF,rsssf:kam01:303,,
@@ -673,8 +673,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0205,2001,Fase única,,26,2001-08-29,,Canon Yaoundé,Union Douala,1,2,,,,,,,RSSSF,rsssf:kam01:338,,
 2001-0206,2001,Fase única,,26,2001-08-29,,Dynamo Douala,Coton Sport,2,0,,,,,,,RSSSF,rsssf:kam01:339,,
 2001-0207,2001,Fase única,,26,2001-08-29,,Fovu Baham,Olympic Mvolyé,0,0,,,,,,,RSSSF,rsssf:kam01:340,,
-2001-0208,2001,Fase única,,26,2001-08-30,,Racing Bafoussam,Cintra Yaoundé,,,,,wo,,,,RSSSF,rsssf:kam01:342,,vitória do Racing Bafoussam sem placar conhecido (a página diz só quem venceu); inferred
-2001-0209,2001,Fase única,,26,2001-08-30,,Girondins Ngaoundéré,Unisport du Haut-Nkam,,,,,wo,,,,RSSSF,rsssf:kam01:343,,vitória do Unisport du Haut-Nkam sem placar conhecido (a página diz só quem venceu); inferred
+2001-0208,2001,Fase única,,26,2001-08-30,,Racing Bafoussam,Cintra Yaoundé,,,,,vit_m,,,,RSSSF,rsssf:kam01:342,,vitória do Racing Bafoussam sem placar conhecido (a página diz só quem venceu); inferred
+2001-0209,2001,Fase única,,26,2001-08-30,,Girondins Ngaoundéré,Unisport du Haut-Nkam,,,,,vit_v,,,,RSSSF,rsssf:kam01:343,,vitória do Unisport du Haut-Nkam sem placar conhecido (a página diz só quem venceu); inferred
 2001-0210,2001,Fase única,,27,,,Cintra Yaoundé,Olympic Mvolyé,1,0,,,,,,,RSSSF,rsssf:kam01:346,,
 2001-0211,2001,Fase única,,27,,,Mount Cameroon,Coton Sport,0,3,,,awd,,,,RSSSF,rsssf:kam01:347,,"decidido fora de campo; originally 2-0, awarded 0-3 to Cotonsport as Mt Cameroon fielded a player who changed his surname (Ndong Mpesa)?!"
 2001-0212,2001,Fase única,,27,,,Union Douala,Espérance Guider,3,1,,,,,,,RSSSF,rsssf:kam01:348,,

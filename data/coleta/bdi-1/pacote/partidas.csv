@@ -10,9 +10,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0001,1999,Semifinal,,,1999-10-30,,Inter Star,Vital'ô,1,0,,,,,,,RSSSF,rsssf:buru99:17 ogol:4688999,,
 1999-0002,1999,Semifinal,,,1999-10-30,,Maniema Fantastique,Chanic,2,0,,,,,,,RSSSF,rsssf:buru99:18 ogol:4689000,,
 1999-0003,1999,Semifinal,,,1999-11-07,,Vital'ô,Inter Star,1,0,,,,,,,RSSSF,rsssf:buru99:21 ogol:4689001,,Vital O won on penalties
-1999-0004,1999,Semifinal,,,1999-11-07,,Chanic,Maniema Fantastique,,,,,wo,,,,RSSSF,rsssf:buru99:22 ogol:4689002,,vitória do Chanic sem placar conhecido (a página diz só quem venceu)
+1999-0004,1999,Semifinal,,,1999-11-07,,Chanic,Maniema Fantastique,,,,,vit_m,,,,RSSSF,rsssf:buru99:22 ogol:4689002,,vitória do Chanic sem placar conhecido (a página diz só quem venceu)
 1999-0005,1999,Jogos de classificação,,,1999-11-14,,Maniema Fantastique,Inter Star,,,,,n/p,,,,RSSSF,rsssf:buru99:25,,
-1999-0006,1999,Final,,,1999-11-21,,Vital'ô,Chanic,,,,,wo,,,,RSSSF,rsssf:buru99:34 ogol:4688998,,vitória do Vital'ô sem placar conhecido (a página diz só quem venceu)
+1999-0006,1999,Final,,,1999-11-21,,Vital'ô,Chanic,,,,,vit_m,,,,RSSSF,rsssf:buru99:34 ogol:4688998,,vitória do Vital'ô sem placar conhecido (a página diz só quem venceu)
 2003-0001,2003,Fase única,,1,2003-05-03,,Prince Louis,Rumuri,2,0,,,,,,,RSSSF,rsssf:buru03:26,,
 2003-0002,2003,Fase única,,1,2003-05-04,,FC Touba de Bujumbura,Lorenzia,2,0,,,,,,,RSSSF,rsssf:buru03:28,,
 2003-0003,2003,Fase única,,1,2003-05-04,,Inter Star,Africa Sport de Bujumbura,2,2,,,,,,,RSSSF,rsssf:buru03:29,,
@@ -29,20 +29,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0001,2006,Semifinal,,,,,AS Freedom de Muremera,Prince Louis,0,1,,,,,,,RSSSF,rsssf:buru06:66,,
 2006-0002,2006,Semifinal,,,,,Zèbres de Gitega,Vital'ô,0,0,,,,,,,RSSSF,rsssf:buru06:68,,
 2006-0003,2006,Final,,,2006-11-18,,Vital'ô,Prince Louis,1,0,,,,,,,RSSSF,rsssf:buru06:75,,
-2007-0001,2007,Primeira fase,A,1,2007-09-22,,Zèbres de Gitega,Athlético Olympique,,,,,wo,,,,RSSSF,rsssf:buru07:140,,vitória do Athlético Olympique sem placar conhecido (a página diz só quem venceu)
-2007-0002,2007,Primeira fase,A,1,2007-09-22,,Vital'ô,Musongati,,,,,wo,,,,RSSSF,rsssf:buru07:141,,vitória do Vital'ô sem placar conhecido (a página diz só quem venceu)
+2007-0001,2007,Primeira fase,A,1,2007-09-22,,Zèbres de Gitega,Athlético Olympique,,,,,vit_v,,,,RSSSF,rsssf:buru07:140,,vitória do Athlético Olympique sem placar conhecido (a página diz só quem venceu)
+2007-0002,2007,Primeira fase,A,1,2007-09-22,,Vital'ô,Musongati,,,,,vit_m,,,,RSSSF,rsssf:buru07:141,,vitória do Vital'ô sem placar conhecido (a página diz só quem venceu)
 2007-0003,2007,Primeira fase,A,2,2007-09-29,,Vital'ô,Athlético Olympique,,,,,emp,,,,RSSSF,rsssf:buru07:144,,empate sem placar conhecido (a página diz só que foi empate)
 2007-0004,2007,Primeira fase,A,2,2007-09-29,,Musongati,Zèbres de Gitega,,,,,emp,,,,RSSSF,rsssf:buru07:145,,empate sem placar conhecido (a página diz só que foi empate)
 2007-0005,2007,Primeira fase,A,3,2007-10-27,,Zèbres de Gitega,Vital'ô,2,1,,,,,,,RSSSF,rsssf:buru07:149,,
 2007-0006,2007,Primeira fase,A,3,2007-10-28,,Musongati,Athlético Olympique,2,0,,,,,,,RSSSF,rsssf:buru07:151,,
-2007-0007,2007,Primeira fase,B,1,2007-09-23,,Wazee de Rumonge,Inter Star,,,,,wo,,,,RSSSF,rsssf:buru07:164,,vitória do Inter Star sem placar conhecido (a página diz só quem venceu)
-2007-0008,2007,Primeira fase,B,1,2007-09-23,,Volontaires de Kanyosha,Flamengo de Ngagara,,,,,wo,,,,RSSSF,rsssf:buru07:165,,vitória do Flamengo de Ngagara sem placar conhecido (a página diz só quem venceu)
-2007-0009,2007,Primeira fase,B,2,2007-09-30,,Wazee de Rumonge,Volontaires de Kanyosha,,,,,wo,,,,RSSSF,rsssf:buru07:169,,vitória do Volontaires de Kanyosha sem placar conhecido (a página diz só quem venceu)
-2007-0010,2007,Primeira fase,B,2,2007-10-01,,Inter Star,Flamengo de Ngagara,,,,,wo,,,,RSSSF,rsssf:buru07:171,,vitória do Inter Star sem placar conhecido (a página diz só quem venceu)
+2007-0007,2007,Primeira fase,B,1,2007-09-23,,Wazee de Rumonge,Inter Star,,,,,vit_v,,,,RSSSF,rsssf:buru07:164,,vitória do Inter Star sem placar conhecido (a página diz só quem venceu)
+2007-0008,2007,Primeira fase,B,1,2007-09-23,,Volontaires de Kanyosha,Flamengo de Ngagara,,,,,vit_v,,,,RSSSF,rsssf:buru07:165,,vitória do Flamengo de Ngagara sem placar conhecido (a página diz só quem venceu)
+2007-0009,2007,Primeira fase,B,2,2007-09-30,,Wazee de Rumonge,Volontaires de Kanyosha,,,,,vit_v,,,,RSSSF,rsssf:buru07:169,,vitória do Volontaires de Kanyosha sem placar conhecido (a página diz só quem venceu)
+2007-0010,2007,Primeira fase,B,2,2007-10-01,,Inter Star,Flamengo de Ngagara,,,,,vit_m,,,,RSSSF,rsssf:buru07:171,,vitória do Inter Star sem placar conhecido (a página diz só quem venceu)
 2007-0011,2007,Semifinal,,,2007-11-03,,Vital'ô,Flamengo de Ngagara,5,1,,,,,,,RSSSF,rsssf:buru07:187,,
-2007-0012,2007,Semifinal,,,2007-11-04,,Inter Star,Athlético Olympique,,,,,wo,,,,RSSSF,rsssf:buru07:189,,vitória do Inter Star sem placar conhecido (a página diz só quem venceu)
+2007-0012,2007,Semifinal,,,2007-11-04,,Inter Star,Athlético Olympique,,,,,vit_m,,,,RSSSF,rsssf:buru07:189,,vitória do Inter Star sem placar conhecido (a página diz só quem venceu)
 2007-0013,2007,Final,,,2007-11-17,,Vital'ô,Inter Star,1,0,,,,,,,RSSSF,rsssf:buru07:192,,
-2008-0001,2008,Fase única,,1,2008-01-27,,Flamengo de Ngagara,Vital'ô,,,,,wo,,,,RSSSF,rsssf:buru08:36,,vitória do Flamengo de Ngagara sem placar conhecido (a página diz só quem venceu)
+2008-0001,2008,Fase única,,1,2008-01-27,,Flamengo de Ngagara,Vital'ô,,,,,vit_m,,,,RSSSF,rsssf:buru08:36,,vitória do Flamengo de Ngagara sem placar conhecido (a página diz só quem venceu)
 2008-0002,2008,Fase única,,1,2008-01-27,,Inter Star,Alsafa Onze Africain,1,0,,,,,,,RSSSF,rsssf:buru08:37,,
 2008-0003,2008,Fase única,,1,2008-01-27,,Athlético Olympique,LLB S4A,5,1,,,,,,,RSSSF,rsssf:buru08:38,,
 2008-0004,2008,Fase única,,2,2008-02-02,,Zèbres de Gitega,Vital'ô,0,1,,,,,,,RSSSF,rsssf:buru08:41,,
@@ -114,10 +114,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0070,2008,Fase única,,28,2008-10-25,,Santos de Cibitoke,Olympic Star de Muyinga,0,1,,,,,,,RSSSF,rsssf:buru08:208,,
 2008-0071,2008,Fase única,,28,2008-10-25,,Etoile de l'Est de Ruyigi,Volontaires de Kanyosha,1,1,,,,,,,RSSSF,rsssf:buru08:209,,
 2008-0072,2008,Fase única,,28,2008-10-25,,Athlético Olympique,Alsafa Onze Africain,2,1,,,,,,,RSSSF,rsssf:buru08:210,,
-2008-0073,2008,Fase única,,29,,,Vital'ô,Zèbres de Gitega,,,,,wo,,,,RSSSF,rsssf:buru08:233,,vitória do Vital'ô sem placar conhecido (a página diz só quem venceu)
-2008-0074,2008,Fase única,,29,,,Inter Star,Olympic Star de Muyinga,,,,,wo,,,,RSSSF,rsssf:buru08:234,,vitória do Inter Star sem placar conhecido (a página diz só quem venceu)
-2008-0075,2008,Fase única,,30,,,Inter Star,Alsafa Onze Africain,,,,,wo,,,,RSSSF,rsssf:buru08:237,,vitória do Inter Star sem placar conhecido (a página diz só quem venceu)
-2008-0076,2008,Fase única,,30,,,Vital'ô,Flamengo de Ngagara,,,,,wo,,,,RSSSF,rsssf:buru08:238,,vitória do Vital'ô sem placar conhecido (a página diz só quem venceu)
+2008-0073,2008,Fase única,,29,,,Vital'ô,Zèbres de Gitega,,,,,vit_m,,,,RSSSF,rsssf:buru08:233,,vitória do Vital'ô sem placar conhecido (a página diz só quem venceu)
+2008-0074,2008,Fase única,,29,,,Inter Star,Olympic Star de Muyinga,,,,,vit_m,,,,RSSSF,rsssf:buru08:234,,vitória do Inter Star sem placar conhecido (a página diz só quem venceu)
+2008-0075,2008,Fase única,,30,,,Inter Star,Alsafa Onze Africain,,,,,vit_m,,,,RSSSF,rsssf:buru08:237,,vitória do Inter Star sem placar conhecido (a página diz só quem venceu)
+2008-0076,2008,Fase única,,30,,,Vital'ô,Flamengo de Ngagara,,,,,vit_m,,,,RSSSF,rsssf:buru08:238,,vitória do Vital'ô sem placar conhecido (a página diz só quem venceu)
 2009-0001,2009,Fase única,,2,2009-03-01,,Vital'ô,Muzinga,1,0,,,,,,,RSSSF,rsssf:buru09:20,,
 2009-0002,2009,Fase única,,2,2009-03-01,,Académie Tchité,Volontaires de Kanyosha,2,1,,,,,,,RSSSF,rsssf:buru09:21,,
 2009-0003,2009,Fase única,,2,2009-03-01,,Inter Star,Wazee de Rumonge,1,1,,,,,,,RSSSF,rsssf:buru09:22,,

@@ -135,6 +135,11 @@ def linhas(pagina: str) -> tuple[str, ...]:
         if m:
             l = (f"{m.group(1)}  {m.group(2)} {m.group(6)} {m.group(7)} {m.group(8)} {m.group(4)}-{m.group(5)} {m.group(3)}"
                  f"{m.group(9)}")
+        # "[tba]" e "[Apr ??]" sozinhos na linha (GUI1-007, GUI1-006): cabeçalho de data sem dia dos jogos de baixo; o
+        # leitor comum os lia como autores dos gols do jogo de cima (o "tba" virava jogador) e os jogos de baixo herdavam a
+        # data de cima. Viram "[?]", que o leitor comum lê como "data desconhecida"
+        if re.fullmatch(r"\s*\[(?:tba|(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s*\?\?)\]\s*", l):
+            l = "[?]"
         # "FC Samartex 1996": o ano no fim do nome confunde o leitor (lido como número da tabela)
         l = re.sub(r"\bSamartex 1996\b", "Samartex", l)
         # "3SC" (Shooting Stars) numa linha de tabela: o leitor comum não aceita nome que começa por número
@@ -298,6 +303,37 @@ def _trecho(pagina: str, ini: int, fim: int | None) -> tuple[list[str], int, int
 # contaminava os jogos seguintes)
 GRUPO_PELA_TABELA: set[str] = set()
 
+# trechos em que o leitor comum herda a data, a rodada ou o grupo do título de cima (a página não repete o título):
+# (página, primeira linha, última linha, {campo: valor}, motivo). Campos: "data", "rodada" (None = vazio) e "grupo"
+AJUSTE_FAIXA: list[tuple[str, int, int, dict, str]] = [
+    ("guinea00", 33, 38, {"data": None}, "\"Other known results\" do grupo A, sem data (GUI1-006; herdavam o 28/11 da rodada 1)"),
+    ("guinea00", 69, 80, {"data": None}, "\"Other known results\" do grupo B, sem data (GUI1-006; herdavam o 28/11 da rodada 1)"),
+    ("guinea02", 46, 57, {"data": None, "rodada": None, "grupo": "A"},
+     "\"Results Satellite: First Stage\", sem data e sem rodada; os adversários do Satellite FC (Horoya, ASM Sangarédi, "
+     "Hafia, Gangan, Niandan, Fello Star) são todos do grupo A, como o \"Satellite Football Club bye\" da rodada 1 "
+     "(GUI1-005, GUI1-006, GUI1-012; herdavam o grupo B, o 21/04 e a rodada 2 de cima)"),
+    ("guinea02", 60, 64, {"data": None, "rodada": None},
+     "jogos do Satellite FC na Super-Division, sem data e sem rodada (GUI1-006, GUI1-012; herdavam o 21/04 e a rodada 2)"),
+    ("guinea02", 67, 70, {"rodada": None}, "final e jogo de novo, sem rodada (GUI1-012; herdavam a rodada 2)"),
+    ("guinea03", 60, 70, {"rodada": None},
+     "\"Other results Satellite\", sem rodada (GUI1-012; a \"Round 8 [May 24,25]\" de cima está vazia na página)"),
+    ("guinea05", 71, 74, {"grupo": "B"},
+     "rodada 5, \"[Feb ?]\": os 8 clubes são do grupo B e a lista termina com \"Satellite bye\" (GUI1-005; a página não "
+     "repete o \"Group B\" e os jogos ficavam no grupo A)"),
+    ("guinea08", 169, 174, {"data": None},
+     "\"Round 18 [before May 11]\": a data escrita não é a dos jogos (GUI1-012; ficavam em 11/05)"),
+]
+
+
+def _ajusta_faixas(jogos: list[rsssf_africa.Jogo], pagina: str) -> None:
+    for pg, a, b, campos, _motivo in AJUSTE_FAIXA:
+        if pg != pagina:
+            continue
+        for x in jogos:
+            if a <= x.linha <= b:
+                for k, v in campos.items():
+                    setattr(x, k, v)
+
 
 # página em que, de um título em diante, os autores vêm sem colchetes, numa coluna à direita do placar, e continuam na
 # linha de baixo, bem recuados ("Africa   11-0 Korhogo     Fadel Kéita (2), Koné Ibrahim (pen.), ..."): a fase final de 1999
@@ -329,6 +365,7 @@ def ler(e: Edicao) -> tuple[list[rsssf_africa.Jogo], list[rsssf_africa.Tabela]]:
         j, t = rsssf_africa.ler(trecho, e.ano_inicio, e.ano_fim, fases=e.fases + FASES, ignorar=IGNORAR)
         for x in j:
             x.texto = f"{pagina}:{x.linha}"
+        _ajusta_faixas(j, pagina)
         if pagina in AUTORES_EM_COLUNA:
             _autores_em_coluna(j, pagina)
             if e.temporada in GRUPO_PELA_TABELA and x.fase == "":
@@ -580,9 +617,18 @@ def parcial(e: Edicao) -> list[dict]:
     gp, gc, pts, obs}], com None no que a página não traz."""
     if not e.parcial:
         return []
-    pagina, ini, fim = e.parcial
+    return parcial_trecho(*e.parcial)
+
+
+def parcial_trecho(pagina: str, ini: int, fim: int) -> list[dict]:
+    """Classificação incompleta das linhas ini a fim da página (parcial); cada linha leva o grupo do título "Group X" em
+    vigor ("grupo")."""
     saida = []
+    grupo = ""
     for l in linhas(pagina)[ini:fim]:
+        if (mg := re.match(r"^\s*Group ([A-Z])\s*$", l)):
+            grupo = mg.group(1)
+            continue
         m = re.match(r"^\s*(\d{1,2})\.\s*(\S.*?)(?:\s{2,}(.*))?$", l)
         if not m and saida:   # "   USY      30     57": empatado com o de cima, sem o número da posição
             m = re.match(rf"^\s+()([A-Z]\S.*?)\s{{2,}}(\d.*)$", l)
@@ -590,7 +636,7 @@ def parcial(e: Edicao) -> list[dict]:
             continue
         cheia = rsssf_africa.linha_tabela(l)
         if cheia:
-            saida.append({**cheia, "obs": cheia.get("obs", "")})
+            saida.append({**cheia, "obs": cheia.get("obs", ""), "grupo": grupo})
             continue
         nome, resto = m.group(2).strip(), (m.group(3) or "")
         if (mn := re.search(r"\s\d", nome)):   # "Olympique Casablanca 30 17 12  1   76": o nome acaba no primeiro número
@@ -618,7 +664,7 @@ def parcial(e: Edicao) -> list[dict]:
                       "cidade": cid.group(1) if cid else None, "j": j,
                       "v": ved[0], "e": ved[1], "d": ved[2],
                       "gp": int(gols.group(1)) if gols else None, "gc": int(gols.group(2)) if gols else None, "pts": pts,
-                      "obs": obs})
+                      "obs": obs, "grupo": grupo})
     return saida
 
 

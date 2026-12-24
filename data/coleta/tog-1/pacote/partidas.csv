@@ -323,7 +323,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0203,2002,Fase única,,28,2002-08-18,,Abou Ossé,FC La Semeuse,1,1,,,,,,,RSSSF,rsssf:togo02:360,,
 2002-0204,2002,Fase única,,28,2002-08-18,,ASKO Kara,AS OTR,,,,,awd,,,,RSSSF,rsssf:togo02:361,,"decidido fora de campo; 0-3, awarded; ASKO shows irregular player; originally, 0-0"
 2002-0205,2002,Fase única,,28,2002-08-18,,OC Agaza,Doumbé,0,1,,,,,,,RSSSF,rsssf:togo02:362,,
-2002-0206,2002,Fase única,,28,2002-08-19,,Maranatha,Etoile Filante de Lomé,,,,,wo,,,,RSSSF,rsssf:togo02:364,,vitória do Maranatha sem placar conhecido (a página diz só quem venceu)
+2002-0206,2002,Fase única,,28,2002-08-19,,Maranatha,Etoile Filante de Lomé,,,,,vit_m,,,,RSSSF,rsssf:togo02:364,,vitória do Maranatha sem placar conhecido (a página diz só quem venceu)
 2002-0207,2002,Fase única,,29,2002-08-21,,AS OTR,Dynamic Togolais,0,1,,,,,,,RSSSF,rsssf:togo02:368,,
 2002-0208,2002,Fase única,,29,2002-08-21,,ASKO Kara,AC Semassi,1,1,,,,,,,RSSSF,rsssf:togo02:369,,
 2002-0209,2002,Fase única,,29,2002-08-21,,Togo Telecom,Kakadlé,2,1,,,,,,,RSSSF,rsssf:togo02:370,,

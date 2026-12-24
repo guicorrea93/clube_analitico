@@ -1,6 +1,6 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
-1997-0001,1997,Fase única,,,,,La Passe FC,Falcons (Seicheles),,,,,wo,,,,RSSSF,rsssf:sey97:33,,vitória do La Passe FC sem placar conhecido (a página diz só quem venceu)
-1997-0002,1997,Fase única,,,,,La Passe FC,Red Star de Anse-aux-Pins,,,,,wo,,,,RSSSF,rsssf:sey97:34,,vitória do La Passe FC sem placar conhecido (a página diz só quem venceu)
+1997-0001,1997,Fase única,,,,,La Passe FC,Falcons (Seicheles),,,,,vit_m,,,,RSSSF,rsssf:sey97:33,,vitória do La Passe FC sem placar conhecido (a página diz só quem venceu)
+1997-0002,1997,Fase única,,,,,La Passe FC,Red Star de Anse-aux-Pins,,,,,vit_m,,,,RSSSF,rsssf:sey97:34,,vitória do La Passe FC sem placar conhecido (a página diz só quem venceu)
 1997-0003,1997,Fase única,,,,,Saint Louis FC,Plaisance FC,3,1,,,,,,,RSSSF,rsssf:sey97:36,,
 1998-0001,1998,Fase única,,,,,Sunshine SC,Saint Louis FC,8,1,,,,,,,RSSSF,rsssf:sey98:29,,
 1998-0002,1998,Fase única,,,1998-06-23,,Red Star de Anse-aux-Pins,Saint Michel United,2,0,,,awd,,,,RSSSF,rsssf:sey98:31,,"decidido fora de campo; abandoned at 1-1 in 55', awarded 2-0"
@@ -462,18 +462,18 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0021,2003,Fase única,,,2003-07-12,,La Passe FC,Saint Louis FC,5,1,,,,,,,RSSSF,rsssf:sey03:72,,
 2003-0022,2003,Fase única,,,2003-07-16,,Sunshine SC,Northern Dynamo,1,0,,,,,,,RSSSF,rsssf:sey03:75,,
 2003-0023,2003,Fase única,,,2003-07-17,,Saint Michel United,Anse Réunion FC,,,,,emp,,,,RSSSF,rsssf:sey03:77,,empate sem placar conhecido (a página diz só que foi empate)
-2003-0024,2003,Fase única,,,,,Saint Michel United,Ascot United,,,,,wo,,,,RSSSF,rsssf:sey03:80,,vitória do Saint Michel United sem placar conhecido (a página diz só quem venceu); inferred
-2003-0025,2003,Fase única,,,,,Saint Michel United,Light Stars,,,,,wo,,,,RSSSF,rsssf:sey03:81,,vitória do Saint Michel United sem placar conhecido (a página diz só quem venceu); inferred
+2003-0024,2003,Fase única,,,,,Saint Michel United,Ascot United,,,,,vit_m,,,,RSSSF,rsssf:sey03:80,,vitória do Saint Michel United sem placar conhecido (a página diz só quem venceu); inferred
+2003-0025,2003,Fase única,,,,,Saint Michel United,Light Stars,,,,,vit_m,,,,RSSSF,rsssf:sey03:81,,vitória do Saint Michel United sem placar conhecido (a página diz só quem venceu); inferred
 2003-0026,2003,Fase única,,,,,Anse Réunion FC,La Passe FC,,,,,emp,,,,RSSSF,rsssf:sey03:82,,empate sem placar conhecido (a página diz só que foi empate); inferred
-2003-0027,2003,Fase única,,,,,Ascot United,La Passe FC,,,,,wo,,,,RSSSF,rsssf:sey03:83,,vitória do La Passe FC sem placar conhecido (a página diz só quem venceu); inferred
-2003-0028,2003,Fase única,,,,,La Passe FC,Northern Dynamo,,,,,wo,,,,RSSSF,rsssf:sey03:84,,vitória do La Passe FC sem placar conhecido (a página diz só quem venceu); inferred
-2003-0029,2003,Fase única,,,,,Ascot United,Red Star de Anse-aux-Pins,,,,,wo,,,,RSSSF,rsssf:sey03:85,,vitória do Red Star de Anse-aux-Pins sem placar conhecido (a página diz só quem venceu); inferred
-2003-0030,2003,Fase única,,,,,Sunshine SC,Plaisance FC,,,,,wo,,,,RSSSF,rsssf:sey03:86,,vitória do Plaisance FC sem placar conhecido (a página diz só quem venceu); inferred
-2003-0031,2003,Fase única,,,,,Plaisance FC,Saint Louis FC,,,,,wo,,,,RSSSF,rsssf:sey03:87,,vitória do Saint Louis FC sem placar conhecido (a página diz só quem venceu); inferred
-2003-0032,2003,Fase única,,,,,Light Stars,Northern Dynamo,,,,,wo,,,,RSSSF,rsssf:sey03:88,,vitória do Light Stars sem placar conhecido (a página diz só quem venceu); inferred
+2003-0027,2003,Fase única,,,,,Ascot United,La Passe FC,,,,,vit_v,,,,RSSSF,rsssf:sey03:83,,vitória do La Passe FC sem placar conhecido (a página diz só quem venceu); inferred
+2003-0028,2003,Fase única,,,,,La Passe FC,Northern Dynamo,,,,,vit_m,,,,RSSSF,rsssf:sey03:84,,vitória do La Passe FC sem placar conhecido (a página diz só quem venceu); inferred
+2003-0029,2003,Fase única,,,,,Ascot United,Red Star de Anse-aux-Pins,,,,,vit_v,,,,RSSSF,rsssf:sey03:85,,vitória do Red Star de Anse-aux-Pins sem placar conhecido (a página diz só quem venceu); inferred
+2003-0030,2003,Fase única,,,,,Sunshine SC,Plaisance FC,,,,,vit_v,,,,RSSSF,rsssf:sey03:86,,vitória do Plaisance FC sem placar conhecido (a página diz só quem venceu); inferred
+2003-0031,2003,Fase única,,,,,Plaisance FC,Saint Louis FC,,,,,vit_v,,,,RSSSF,rsssf:sey03:87,,vitória do Saint Louis FC sem placar conhecido (a página diz só quem venceu); inferred
+2003-0032,2003,Fase única,,,,,Light Stars,Northern Dynamo,,,,,vit_m,,,,RSSSF,rsssf:sey03:88,,vitória do Light Stars sem placar conhecido (a página diz só quem venceu); inferred
 2003-0033,2003,Fase única,,,,,Northern Dynamo,Light Stars,,,,,emp,,,,RSSSF,rsssf:sey03:89,,empate sem placar conhecido (a página diz só que foi empate); inferred
-2003-0034,2003,Fase única,,,,,Ascot United,Light Stars,,,,,wo,,,,RSSSF,rsssf:sey03:90,,vitória do Light Stars sem placar conhecido (a página diz só quem venceu); inferred
-2003-0035,2003,Fase única,,,,,Light Stars,Plaisance FC,,,,,wo,,,,RSSSF,rsssf:sey03:91,,vitória do Light Stars sem placar conhecido (a página diz só quem venceu); inferred
+2003-0034,2003,Fase única,,,,,Ascot United,Light Stars,,,,,vit_v,,,,RSSSF,rsssf:sey03:90,,vitória do Light Stars sem placar conhecido (a página diz só quem venceu); inferred
+2003-0035,2003,Fase única,,,,,Light Stars,Plaisance FC,,,,,vit_m,,,,RSSSF,rsssf:sey03:91,,vitória do Light Stars sem placar conhecido (a página diz só quem venceu); inferred
 2003-0036,2003,Fase única,,,2003-07-19,,Light Stars,Sunshine SC,3,1,,,,,,,RSSSF,rsssf:sey03:94,,
 2003-0037,2003,Fase única,,,2003-07-23,,Red Star de Anse-aux-Pins,Anse Réunion FC,1,0,,,,,,,RSSSF,rsssf:sey03:97,,
 2003-0038,2003,Fase única,,,2003-07-25,,Northern Dynamo,Ascot United,6,3,,,,,,,RSSSF,rsssf:sey03:100,,
@@ -1435,7 +1435,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0042,2014,Fase única,,9,2014-05-31,,Anse Réunion FC,The Lions de Cascade,3,2,,,,,,,RSSSF,rsssf:sey2014:123,,
 2014-0043,2014,Fase única,,9,2014-05-31,,Saint Louis Suns United,Côte d'Or FC,1,1,,,,,,,RSSSF,rsssf:sey2014:124,,
 2014-0044,2014,Fase única,,9,2014-06-20,,Northern Dynamo,La Passe FC,0,0,,,,,,,RSSSF,rsssf:sey2014:126,,
-2014-0045,2014,Fase única,,9,,,Light Stars,Saint Francis de Baie Lazare,,,,,wo,,,,RSSSF,rsssf:sey2014:128,,vitória do Light Stars sem placar conhecido (a página diz só quem venceu)
+2014-0045,2014,Fase única,,9,,,Light Stars,Saint Francis de Baie Lazare,,,,,vit_m,,,,RSSSF,rsssf:sey2014:128,,vitória do Light Stars sem placar conhecido (a página diz só quem venceu)
 2014-0046,2014,Fase única,,10,2014-07-25,,Northern Dynamo,Light Stars,0,0,,,,,,,RSSSF,rsssf:sey2014:132,,
 2014-0047,2014,Fase única,,10,2014-07-25,,Côte d'Or FC,Saint Francis de Baie Lazare,4,0,,,,,,,RSSSF,rsssf:sey2014:133,,
 2014-0048,2014,Fase única,,10,2014-07-26,,Saint Michel United,The Lions de Cascade,4,0,,,,,,,RSSSF,rsssf:sey2014:135,,
@@ -1578,7 +1578,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0010,2016,Fase única,,2,2016-03-19,,Light Stars,The Lions de Cascade,2,1,,,,,,,RSSSF,rsssf:sey2016:59,,
 2016-0011,2016,Fase única,,2,2016-03-19,,Anse Réunion FC,Côte d'Or FC,0,1,,,,,,,RSSSF,rsssf:sey2016:60,,
 2016-0012,2016,Fase única,,2,2016-05-14,,Saint John Bosco,Plaisance FC,3,2,,,,,,,RSSSF,rsssf:sey2016:62,,
-2016-0013,2016,Fase única,,3,2016-03-31,,Saint Louis Suns United,Saint John Bosco,,,,,wo,,,,RSSSF,rsssf:sey2016:66,,vitória do Saint Louis Suns United sem placar conhecido (a página diz só quem venceu)
+2016-0013,2016,Fase única,,3,2016-03-31,,Saint Louis Suns United,Saint John Bosco,,,,,vit_m,,,,RSSSF,rsssf:sey2016:66,,vitória do Saint Louis Suns United sem placar conhecido (a página diz só quem venceu)
 2016-0014,2016,Fase única,,3,2016-04-01,,Northern Dynamo,Plaisance FC,2,1,,,,,,,RSSSF,rsssf:sey2016:68,,
 2016-0015,2016,Fase única,,3,2016-04-01,,Light Stars,Côte d'Or FC,0,1,,,,,,,RSSSF,rsssf:sey2016:69,,
 2016-0016,2016,Fase única,,3,2016-04-02,,Saint Michel United,Anse Réunion FC,2,0,,,,,,,RSSSF,rsssf:sey2016:71,,

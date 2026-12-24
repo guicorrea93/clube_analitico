@@ -114,7 +114,7 @@ for _t in ("1988", "1990", "1991", "1992", "1993", "1998", "1999"):
     _POR[_t].trechos = []
 _PARCIAL = {"1988": ("maur89", 15, 27), "1991": ("maur91", 15, 20), "1992": ("maur92", 13, 23),
             "1993": ("maur93", 15, 21), "2000": ("maur00", 21, 23), "2002": ("maur02", 91, 93),
-            "2004": ("maur04", 18, 30)}
+            "2004": ("maur04", 18, 33)}
 for _t, _pc in _PARCIAL.items():
     _POR[_t].parcial = _pc
 _POR["1988"].obs = ("a RSSSF só traz a tabela final, com os pontos (\"Final(?) Table\", a página: \"1988 (1988/89?)\"); "
@@ -136,16 +136,27 @@ for _t in ("2000", "2001", "2002", "2003", "2004"):
 # jogos sem resultado; a classificação é a tabela oficial ("Table (on Oct 5)": jogos, saldo e pontos), sem o ASC Gendrim e
 # o Terrouzi FC, que desistiram (rebaixados)
 _POR["2004"].obs = ("a classificação é a tabela da página \"on Oct 5\" (só os jogos, o saldo e os pontos); o ASC Gendrim e "
-                    "o Terrouzi FC desistiram (só os jogos do 1º turno contam) e foram rebaixados: não estão nela")
-_POR["2001"].obs = "a RSSSF só traz as seis primeiras rodadas e o campeão (FC Nouadhibou)"
+                    "o Terrouzi FC desistiram (problemas financeiros; só os jogos do 1º turno contam) e foram rebaixados: "
+                    "estão no fim, em 13º e 14º, sem números (a página os lista sem posição, \"[forfeit] Relegated\")")
+_POR["2001"].obs = ("a RSSSF só traz as seis primeiras rodadas e o campeão (FC Nouadhibou); o SMCP e o ASC SNIM foram "
+                    "rebaixados, segundo a página (\"SMCP (Nouadhibou) and ASC SNIM (Nouadhibou) were apparently "
+                    "relegated\")")
 _POR["2002"].obs = ("a RSSSF só traz algumas rodadas (o campeonato teve 36, quatro turnos) e os dois primeiros da "
                     "tabela final")
 # 2005/06: 1ª fase em dois grupos; os dois primeiros de cada vão ao "Play-Off" (o título) e os dois últimos ao "Play-down"
 _POR["2005/06"].fases = [(r"^Play-?down\b", "Grupo do rebaixamento")]
+# notas do número de clubes (MTN1-017) e do "Play-down" que não terminou (MTN1-002)
+_POR["2005/06"].obs = ("o ASC Air Mauritanie e o FC Nouadhibou desistiram (\"NB: ASC Air Mauritanie (Nouakchott) and FC "
+                       "Nouadhibou withdrew\"): 12 clubes; o \"Play-down\" parou na 2ª rodada (a 3ª ficou sem resultado) e "
+                       "a página não diz quem caiu: o ACAS Teyarett e o ASC Oasis d'Atar não jogam a 2006/07 (sem a marca "
+                       "de rebaixado)")
+_POR["2010/11"].obs = ("o ASC Nasr (Nouakchott King's), o ASC Mauritel e o ACAS Teyarett foram excluídos por não cumprirem o "
+                       "regulamento (\"excluded for failing to comply with regulations\"): 9 clubes")
+_POR["2015/16"].obs = "o ASC Guemeul desistiu (\"FC Guemeul de Satara (Rosso) withdrew\"): 13 clubes"
 _POR["2024/25"].obs = ("o Al-Hilal de Omdurman e o Al-Merreikh, do Sudão, jogaram como convidados, por causa da guerra no "
                        "Sudão, sem poder ganhar o título (\"hors concours\"): o Al-Hilal terminou em 1º (\"champion "
-                       "d'honneur\") e o campeão é o FC Nouadhibou, 2º (decisão do Guilherme, 16/12/2026: os jogos e a "
-                       "tabela como a página); em 2025/26 os dois foram jogar a liga de Ruanda")
+                       "d'honneur\") e o campeão é o FC Nouadhibou, 2º (decisão do Guilherme, 16/12/2026, D-147 A: os jogos e "
+                       "a tabela como a página); em 2025/26 os dois foram jogar a liga de Ruanda")
 
 # ---------------------------------------------------------------------------------------------------- sistema de pontos
 # 2-1-0 até 1993 (1988: 12 clubes em turno único, 66 jogos, 132 pontos; 1992: 10 clubes em turno e returno, 90 jogos,

@@ -71,8 +71,9 @@ def linhas(pagina: str) -> tuple[str, ...]:
         # grupos da 2ª fase ("Final Stage" / "Super Division" / "Championship Playoff" com "Group 1", "Group 2"): o leitor
         # comum volta à 1ª fase num "Group 1" depois da fase final (nas outras ligas ela é mata-mata); com o parêntese o
         # título fica na fase em vigor
+        # ("Deuxième Phase" de 2010: os "Group A" e "Group B" dela voltavam à 1ª fase, CGO1-013)
         if re.match(r"^\s*(Final Stage|Second Stage|Super Division|Championship (Round|Stage|Group|Playoff)|"
-                    r"Relegation (Playoff|Round|Group|Stage)|Promotion/Relegation)\b", l):
+                    r"Relegation (Playoff|Round|Group|Stage)|Promotion/Relegation|Deuxi[eè]me Phase)\b", l):
             fase2 = True
         elif re.match(r"^\s*(First Stage|Group Stage|Cup|Super Cup|Premier League|League Division)\s*$", l):
             fase2 = False
@@ -136,6 +137,13 @@ def linhas(pagina: str) -> tuple[str, ...]:
         if m:
             l = (f"{m.group(1)}  {m.group(2)} {m.group(6)} {m.group(7)} {m.group(8)} {m.group(4)}-{m.group(5)} {m.group(3)}"
                  f"{m.group(9)}")
+        # "3.Club 57  6 2 3 1 11- 4 9": o número do nome era lido como número da tabela e a linha sumia (2007, CGO1-005);
+        # na linha de tabela vira "Club Cinquante-Sept", e o nome da página volta ao número depois da leitura (ler)
+        l = re.sub(r"^(\s*\d{1,2}\.\s*)Club 57\b(?=.*\d+-\s*\d+)", r"\1Club Cinquante-Sept", l)
+        # "[p:32]" depois dos pontos (2015, "actual number of points (reportedly) obtained"): os pontos da tabela são os
+        # do "[p:]" (a ordem da página segue eles); os pontos pelos resultados ficam na nota (CGO1-006)
+        l = re.sub(r"^(\s*\d{1,2}\..*?\d+-\s*\d+\s+)(\d+)(\s+)\[p:(\d+)\]",
+                   lambda m: f"{m[1]}{m[4]}{m[3]}[pelos resultados: {m[2]}]", l)
         # "FC Samartex 1996": o ano no fim do nome confunde o leitor (lido como número da tabela)
         l = re.sub(r"\bSamartex 1996\b", "Samartex", l)
         # "3SC" (Shooting Stars) numa linha de tabela: o leitor comum não aceita nome que começa por número
@@ -150,8 +158,9 @@ def linhas(pagina: str) -> tuple[str, ...]:
             k = l.find(t["nome"]) + len(t["nome"])
             l = l[:k] + f" ({mc.group(1)})" + l[k:mc.start()] + l[mc.end():]
         # "Poule de Brazzaville" / "Poule de Pointe-Noire" (2010 a 2012): os dois grupos da 1ª fase
-        l = re.sub(r"^\s*Poule de Brazzaville\s*$", "Group A", l)
-        l = re.sub(r"^\s*Poule de Pointe-Noire\s*$", "Group B", l)
+        # (na "Deuxième Phase" de 2010 os grupos ficam na fase final, CGO1-013)
+        l = re.sub(r"^\s*Poule de Brazzaville\s*$", "Group A (Final Stage)" if fase2 else "Group A", l)
+        l = re.sub(r"^\s*Poule de Pointe-Noire\s*$", "Group B (Final Stage)" if fase2 else "Group B", l)
         if not rsssf_africa.linha_tabela(l):
             # "COD Meknes     - SA Sale           5-2" (placar no fim, 1990s): volta ao "A  5-2  B"
             m = re.match(r"^(\S.*?\S)\s+-\s+(\S.*?\S)\s{2,}(\d{1,2}-\d{1,2})(.*)$", l)
@@ -182,6 +191,11 @@ def linhas(pagina: str) -> tuple[str, ...]:
         if pg == pagina:
             assert antes in saida[n], f"{pagina}:{n} mudou: {saida[n]!r}"
             saida[n] = saida[n].replace(antes, depois)
+    from explicacoes import APAGA_LINHAS
+    for (pg, a, b), _motivo in APAGA_LINHAS.items():   # (escalação e árbitro: não são autores; a numeração fica)
+        if pg == pagina:
+            for n in range(a, b + 1):
+                saida[n] = ""
     return tuple(saida)
 
 
@@ -289,6 +303,10 @@ def _trecho(pagina: str, ini: int, fim: int | None) -> tuple[list[str], int, int
     return [""] * ini + _limpa(list(ls[ini:fim])), ini, fim   # mantém o número da linha da página
 
 
+# edições com os jogos das poules do Soccerway (soccerway.py; a RSSSF só traz as tabelas): D-78 / D-88, CGO1-019
+SOCCERWAY_POULES: set[str] = {"2011", "2012"}
+
+
 # edições em que as rodadas da 1ª fase misturam os dois grupos sem dizer qual é qual (o título "Group B" da tabela
 # contaminava os jogos seguintes)
 GRUPO_PELA_TABELA: set[str] = set()
@@ -349,8 +367,20 @@ def ler(e: Edicao) -> tuple[list[rsssf_africa.Jogo], list[rsssf_africa.Tabela]]:
         jogos += matriz_grupos(e.matriz)
     elif e.matriz:
         jogos += matriz(e.matriz, tabelas)
+    # 2011 e 2012: os jogos das poules (a RSSSF só traz as tabelas) vêm do Soccerway, com data e rodada (CGO1-019); o
+    # playoff do título fica o da RSSSF
+    if e.temporada in SOCCERWAY_POULES:
+        import soccerway
+        sw = sorted((g for g in soccerway.jogos(e.temporada) if g["fase"] == "" and g["gm"] is not None),
+                    key=lambda g: (g["data"] or "", g["id"]))
+        for k, g in enumerate(sw):
+            jogos.append(rsssf_africa.Jogo(linha=10 ** 5 + k, mandante=g["m"], visitante=g["v"], gm=g["gm"], gv=g["gv"],
+                                           rodada=g["rodada"], data=g["data"], ano_fixo=True, texto=f"soccerway:{g['id']}"))
     # ano das datas pela janela da temporada, com a edição inteira (a fase final não define o começo)
-    _acerta_anos([x for x in jogos if not x.texto.startswith("ogol")], e)
+    _acerta_anos([x for x in jogos if not x.texto.startswith(("ogol", "soccerway"))], e)
+    for t in tabelas:   # o nome da página de volta ("Club Cinquante-Sept" só para a leitura da linha, CGO1-005)
+        for r in t.linhas:
+            r["nome"] = r["nome"].replace("Club Cinquante-Sept", "Club 57")
     return jogos, tabelas
 
 

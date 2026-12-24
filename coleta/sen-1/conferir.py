@@ -145,7 +145,9 @@ def preparar(e: Edicao) -> dict:
             ls_ = linhas_pag(pag0)
             for k in range(t.linha - 1, max(-1, t.linha - 40), -1):
                 if re.search(r"Halfway|Half-way|Table after|First half", ls_[k], re.I):
-                    parcial = True
+                    # "Halfway Table (and at abandonment)" (2019/20, abandonada na metade): é a tabela final, a ordem
+                    # oficial (SEN1-004)
+                    parcial = not re.search(r"at abandonment", ls_[k], re.I)
                     break
                 if re.search(r"Final Tables?|^\s*Tables?:|Standings", ls_[k], re.I):
                     break

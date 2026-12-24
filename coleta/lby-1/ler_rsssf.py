@@ -292,9 +292,11 @@ def _trecho(pagina: str, ini: int, fim: int | None) -> tuple[list[str], int, int
     return [""] * ini + _limpa(list(ls[ini:fim])), ini, fim   # mantém o número da linha da página
 
 
-# edições em que as rodadas da 1ª fase misturam os dois grupos sem dizer qual é qual (o título "Group B" da tabela
-# contaminava os jogos seguintes)
-GRUPO_PELA_TABELA: set[str] = set()
+# edições em que as rodadas da 1ª fase misturam os grupos sem dizer qual é qual: o grupo de cada jogo da 1ª fase sai das
+# tabelas dos grupos da 1ª fase (conferir.preparar; cada clube está num grupo só). 2013/14: o título "Group B" da tabela
+# contaminava os jogos seguintes (os 112 no "B", LBY1-010); 2025/26: as fases "1" e "2" do ogol misturam os grupos 1 e 2
+# da RSSSF (35 jogos do grupo 2 no "1", LBY1-009)
+GRUPO_PELA_TABELA: set[str] = {"2013/14", "2025/26"}
 
 
 # página em que, de um título em diante, os autores vêm sem colchetes, numa coluna à direita do placar, e continuam na
@@ -321,16 +323,22 @@ def ler(e: Edicao) -> tuple[list[rsssf_africa.Jogo], list[rsssf_africa.Tabela]]:
     jogos, tabelas = [], []
     if e.ogol is not None:
         jogos += ogol_jogos(e)
+        if e.temporada in GRUPO_PELA_TABELA:
+            for x in jogos:
+                if x.fase == "":
+                    x.grupo = ""
+    if e.soccerway:
+        jogos += soccerway_jogos(e)
     for pagina, ini, fim in e.trechos:
         trecho, ini, fim = _trecho(pagina, ini, fim)
         trecho, voltas = _ida_e_volta(trecho)
         j, t = rsssf_africa.ler(trecho, e.ano_inicio, e.ano_fim, fases=e.fases + FASES, ignorar=IGNORAR)
         for x in j:
             x.texto = f"{pagina}:{x.linha}"
-        if pagina in AUTORES_EM_COLUNA:
-            _autores_em_coluna(j, pagina)
             if e.temporada in GRUPO_PELA_TABELA and x.fase == "":
                 x.grupo = ""   # a conferência tira o grupo das tabelas (cada clube está num grupo só)
+        if pagina in AUTORES_EM_COLUNA:
+            _autores_em_coluna(j, pagina)
         for i, m, v, gm, gv in voltas:   # o jogo de volta, com a fase e o grupo do de ida
             ida = next((x for x in j if x.linha == i), None)
             j.append(rsssf_africa.Jogo(linha=i, mandante=m, visitante=v, gm=gm, gv=gv, fase=ida.fase if ida else "",
@@ -353,8 +361,26 @@ def ler(e: Edicao) -> tuple[list[rsssf_africa.Jogo], list[rsssf_africa.Tabela]]:
     elif e.matriz:
         jogos += matriz(e.matriz, tabelas)
     # ano das datas pela janela da temporada, com a edição inteira (a fase final não define o começo)
-    _acerta_anos([x for x in jogos if not x.texto.startswith("ogol")], e)
+    _acerta_anos([x for x in jogos if not x.texto.startswith(("ogol", "soccerway"))], e)
     return jogos, tabelas
+
+
+def soccerway_jogos(e: Edicao) -> list[rsssf_africa.Jogo]:
+    """Jogos do Soccerway (data/coleta/lby-1/soccerway/<rótulo>.json, de baixar_soccerway.py) como jogos (texto
+    "soccerway:<id do jogo>"): todos os do rótulo, ou só os ids de Edicao.soccerway[1] (os que faltam na outra fonte).
+    "Round 12" é a 12ª rodada; o jogo sem placar fica de fora."""
+    rotulo, ids = e.soccerway
+    arq = PASTA_DADOS / "soccerway" / f"{rotulo}.json"
+    saida = []
+    for k, g in enumerate(json.loads(arq.read_text(encoding="utf-8"))):
+        if (ids and g["id"] not in ids) or g["gols_mandante"] is None:
+            continue
+        rod = re.fullmatch(r"Round (\d+)", g.get("rodada") or "")
+        saida.append(rsssf_africa.Jogo(linha=k, mandante=g["mandante"], visitante=g["visitante"], gm=g["gols_mandante"],
+                                       gv=g["gols_visitante"], rodada=int(rod.group(1)) if rod else None,
+                                       data=g["data"], fase="", grupo="", texto=f"soccerway:{g['id']}"))
+    assert not ids or len(saida) == len(ids), (e.temporada, ids)
+    return saida
 
 
 def secao_hist(e: Edicao) -> tuple[int, int]:

@@ -5108,7 +5108,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0016,2000/01,Fase única,,3,2000-09-28,,Tersana,Ismaily,3,3,,,,,,,RSSSF,rsssf:egy01:62 ogol:11797116,,
 2000-01-0017,2000/01,Fase única,,3,2000-09-28,,Ghazl El-Mahalla,Al-Ahly,0,2,,,,,,,RSSSF,rsssf:egy01:65 ogol:11797115,,
 2000-01-0018,2000/01,Fase única,,3,2000-09-28,,El-Qanah,El-Mansoura,2,0,,,,,,,RSSSF,rsssf:egy01:67 ogol:11797117,,
-2000-01-0019,2000/01,Fase única,,3,2000-09-28,,Al-Ittihad de Alexandria,Sohag,1,0,,,,,,,RSSSF,rsssf:egy01:69,,
+2000-01-0019,2000/01,Fase única,,3,2000-09-28,,Sohag,Al-Ittihad de Alexandria,0,1,,,,,,,RSSSF,rsssf:egy01:69,,"a RSSSF dá Al-Ittihad de Alexandria 1-0 Sohag (o mesmo mando da volta, 3-1 em 18/01/2001)"
 2000-01-0020,2000/01,Fase única,,3,2000-09-28,,Dina Farms,Al-Masry,0,1,,,,,,,RSSSF,rsssf:egy01:71 ogol:11797120,,"a RSSSF dá Al-Masry 1-0 Dina Farms (o mesmo mando da volta, 18/01/2001)"
 2000-01-0021,2000/01,Fase única,,3,2000-09-28,,El-Koroum,Al-Mokawloon Al-Arab,1,1,,,,,,,RSSSF,rsssf:egy01:73 ogol:11797118,,
 2000-01-0022,2000/01,Fase única,,4,2000-10-13,,Al-Masry,El-Qanah,3,1,,,,,,,RSSSF,rsssf:egy01:78 ogol:11797122,,
@@ -9495,7 +9495,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0303,2018/19,Fase única,,34,2019-06-03,,Al-Ittihad de Alexandria,Smouha,3,1,,,,,,,RSSSF,rsssf:egy2019:595 ogol:6910925,,
 2018-19-0304,2018/19,Fase única,,34,2019-06-03,,El-Entag El-Harby,Wadi Degla,1,2,,,,,,,RSSSF,rsssf:egy2019:596 ogol:6910924,,
 2018-19-0305,2018/19,Fase única,,34,2019-06-03,,Petrojet,Al-Mokawloon Al-Arab,0,0,,,,,,,RSSSF,rsssf:egy2019:597 ogol:6910923,,
-2018-19-0306,2018/19,Fase única,,34,2018-07-28,,Al-Ahly,Zamalek,1,0,,,,,,,RSSSF,rsssf:egy2019:599,,
+2018-19-0306,2018/19,Fase única,,34,2019-07-28,,Al-Ahly,Zamalek,1,0,,,,,,,RSSSF,rsssf:egy2019:599 ogol:6910926,,
 2019-20-0001,2019/20,Fase única,,1,2019-09-21,,El-Gaish,Al-Mokawloon Al-Arab,0,1,,,,,,,RSSSF,rsssf:egy2020:48 ogol:7095553,,
 2019-20-0002,2019/20,Fase única,,1,2019-09-21,,El-Gouna,Ismaily,0,1,,,,,,,RSSSF,rsssf:egy2020:49 ogol:7095554,,
 2019-20-0003,2019/20,Fase única,,1,2019-09-21,,Pyramids,ENPPI,4,0,,,,,,,RSSSF,rsssf:egy2020:50 ogol:7095555,,

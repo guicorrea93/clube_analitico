@@ -26,6 +26,13 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("ghahist", 717): ("22  15  2  2", "22  15  5  2", "Asante Kotoko: 15+2+2 não dá 22 jogos; 35 pontos e 15 vitórias dão 5 empates"),
     ("gha09", 54): ("30 10 10 13", "30 10  7 13", "AshantiGold: 10+10+13 não dá 30 jogos; 37 pontos e 10 vitórias dão 7 empates"),
     ("gha09", 418): ("30 10 10 13", "30 10  7 13", "AshantiGold (a tabela repetida no fim da página): o mesmo erro"),
+    # 2004/05: o cabeçalho do jogo do título com a data se parte em duas linhas ("Championship Playoff [Apr 3, 2005, Ohene
+    # Djan Sports Stadium, Accra;" / "att: 40,000]"); sem o "]" a data não era lida e o jogo ficava com a do 3º lugar
+    # (13/03/2005) (RC5-085, RC5-121)
+    ("gha04", 316): ("Accra;", "Accra; att: 40,000]",
+                     "cabeçalho do jogo do título partido em duas linhas: a 2ª linha (o público) vem para a 1ª, que fecha o "
+                     "colchete; assim a data (3/4/2005) é lida"),
+    ("gha04", 317): ("att: 40,000]", "", "a continuação do cabeçalho do jogo do título, que foi para a linha de cima"),
 }
 # 2003: a tabela conta oito jogos como resultado dado ("the table above has the following eight matches counted as
 # awarded"); a nota que os lista (linhas 41 a 48, repetida em 436 a 443) era lida como jogos

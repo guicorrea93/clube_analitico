@@ -12,11 +12,21 @@
   ASC Police = ASF Police = AS Police; ASFA = AS Forces Armées;
 - nomes que já existiam no banco levam a cidade: "AS Douanes de Dakar" e "ASC Police de Dakar" (os da Mauritânia estão
   na mtn-1);
-- ficaram separados (sem fonte que os junte): SEIB Diourbel e Sonacos (a lista da RSSSF soma os títulos do SEIB ao Sonacos,
-  "includes SEIB", mas os dois jogaram a liga de 1988/89: fusão = clube novo); Espoir de Saint-Louis (campeão de 1967) e ASC La Linguère; Olympique de
+- decisões da revisão (docs/revisao/decisoes-guilherme.md):
+  - D-150 C (SEN1-D2): o Sonacos de 1992/93 em diante continua o SEIB Diourbel (RSSSF "Sonacos (Diourbel) [includes
+    SEIB; now called Suneor]"; Wikipédia fr "1941-1991 : SEIB Diourbel; 1991-2006 : Sonacos; 2006- Suneor"): um clube
+    "Sonacos", com "SEIB" como nome da época até 1990/91 (4 títulos); o SONACOS que jogou a 1988/89 ao lado do SEIB é
+    outro clube, à parte ("Sonacos (1988)");
+  - D-151 A (SEN1-D3): ASC Niayes (Pikine) = AS Pikine (Wikipédia fr: "En 2006 ... le club change de nom, est prend
+    celui de l'AS Pikine"): um clube "AS Pikine", com "ASC Niayes" / "ASC Niayes-Pikine" como nome da época até 2006
+    (o ETICS de Mboro, que em 2023 virou "Niayes FC", é outro clube);
+  - D-152 A (SEN1-D4): Touré Kunda = Mbour Petite Côte ("merger between Touré Kunda and several other clubs in Mbour":
+    o Touré Kunda absorveu clubes das divisões de baixo, ficou com a vaga e com a data de fundação): um clube "Mbour
+    Petite Côte", com "Touré Kunda" como nome da época até 2013/14;
+- ficaram separados (sem fonte que os junte): Espoir de Saint-Louis (campeão de 1967) e ASC La Linguère; Olympique de
   Thiès e US Rail; SOTRAC e US Ouakam (a fusão de 1995); Renaissance de Dakar e Renaissance Sportive de Yoff (os dois
-  na mesma tabela de 2010/11); Touré Kunda e Mbour Petite Côte ("merger between Touré Kunda and several other clubs in
-  Mbour", clube novo); Stade de Mbour e Mbour Petite Côte; ASC Niayes (Pikine) e AS Pikine;
+  na mesma tabela de 2010/11); Stade de Mbour e Mbour Petite Côte; "Le Luqator de Mbour" (8º em 1984; a Wikipédia fr põe
+  o Stade de Mbour nesse lugar, mas sem 2ª fonte não se junta: SEN1-019);
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale. O ano é o
 ano_inicio da temporada.
@@ -61,7 +71,9 @@ PAIS: dict[str, str] = {}
 _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("ASC Jaraaf", r"(?:asc )?(?:jaraaf|jaaraf|diaraf)" + _C + r"$|foyer france(?: senegal)?" + _C + r"$", DKR, 1900, 2100),
     ("ASC Jeanne d'Arc", r"(?:asc |as )?(?:jeanne|jne|je) d ?arc" + _C + r"$", DKR, 1900, 2100),
-    ("SEIB Diourbel", r"seib" + _C + r"$", DIO, 1900, 2100),
+    # (D-150 C: o SEIB é o Sonacos com o nome da época; o SONACOS de 1988/89, que jogou ao lado do SEIB, é outro clube)
+    ("Sonacos", r"seib" + _C + r"$", DIO, 1900, 1991),
+    ("Sonacos (1988)", r"(?:asc )?sonacos" + _C + r"$", DIO, 1988, 1988),
     ("Sonacos", r"(?:asc )?sonacos(?: bfp)?" + _C + r"$|(?:asc )?suneor" + _C + r"$", DIO, 1900, 2100),
     ("Port Autonome", r"(?:ucst )?port(?: autonome)?" + _C + r"$", DKR, 1900, 2100),
     ("AS Douanes de Dakar", r"(?:as |asc )?(?:des )?douanes?" + _C + r"$", DKR, 1900, 2100),
@@ -81,18 +93,18 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Teungueth FC", r"teungueth(?: fc)?" + _C + r"$", RUF, 1900, 2100),
     ("Diambars", r"diambars(?: de saly)?" + _C + r"$", ("Saly", "Thiès"), 1900, 2100),
     ("AS Pikine", r"(?:as )?pikine$", PIK, 1900, 2100),
-    ("ASC Niayes", r"(?:asc )?niay[eè]s(?: pikine)?" + _C + r"$", PIK, 1900, 2100),
+    # (D-151 A: o ASC Niayes é o AS Pikine com o nome de antes de 2006; o "Niayes FC" de 2023 é o ETICS, fora daqui)
+    ("AS Pikine", r"(?:asc )?niay[eè]s(?: pikine)?" + _C + r"$", PIK, 1900, 2009),
     ("Guédiawaye FC", r"guediawaye(?: fc)?" + _C + r"$|gfc$", GUE, 1900, 2100),
     ("Guédiawaye FC", r"grand yoff(?: fc)?$", GUE, 2006, 2007),   # "Guédiawaye FC changed name to Grand Yoff FC"
     ("Dakar Sacré-Cœur", r"(?:dakar )?sacre c(?:oe|œ)?ur$", DKR, 1900, 2100),
     ("DUC", r"duc" + _C + r"$|dakar u(?:niversite )?c(?:lub)?(?: duc)?$", DKR, 1900, 2100),
     ("CSS Richard-Toll", r"css" + _C + r"$|css richard toll$|assur" + _C + r"$", RTL, 1900, 2100),
     ("Stade de Mbour", r"stade (?:de )?m ?bour" + _C + r"$|mbour$", MBO, 1900, 2100),
-    # o ogol dá o nome de hoje aos anos de antes da fusão ("Mbour Petite Cote" em 2010/11 e 2011/12, o Touré Kunda das
-    # tabelas da RSSSF)
-    ("Touré Kunda", r"mbour (?:pc|petite cote)$", MBO, 1900, 2012),
+    # (D-152 A: o Touré Kunda é o Mbour Petite Côte com o nome de antes da fusão de 2014; o ogol já dá o nome de hoje em
+    # 2010/11 e 2011/12)
     ("Mbour Petite Côte", r"mbour (?:pc|petite cote)$", MBO, 1900, 2100),
-    ("Touré Kunda", r"toure k(?:o)?unda" + _C + r"$", MBO, 1900, 2100),
+    ("Mbour Petite Côte", r"toure k(?:o)?unda" + _C + r"$", MBO, 1900, 2100),
     ("ASC HLM", r"(?:asc )?hlm" + _C + r"$", DKR, 1900, 2100),
     ("ASC Niary Tally", r"(?:asc |ngb )?niary tally" + _C + r"$", DKR, 1900, 2100),
     ("ASC Yeggo", r"(?:asc )?yeggo" + _C + r"$", DKR, 1900, 2100),
@@ -119,7 +131,7 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("ER Guet-Ndarou", r"(?:er )?guet ndarou(?: mool)?" + _C + r"$", SLO, 1900, 2100),
     ("SODEFITEX", r"sodefitex" + _C + r"$", TAM, 1900, 2100),
     ("SIDEC", r"sidec" + _C + r"$", DKR, 1900, 2100),
-    ("Saltigue", r"saltigue$", NADA, 1900, 2100),
+    ("Saltigue", r"saltigue$", RUF, 1900, 2100),   # "Saltigue (Rufisque)", sene89 (SEN1-019)
     ("Damels de Tivaouane", r"damels?" + _C + r"$", TIV, 1900, 2100),
     ("Racing de Dakar", r"racing de dakar$", DKR, 1900, 2100),
     ("Talba", r"talba$", NADA, 1900, 2100),

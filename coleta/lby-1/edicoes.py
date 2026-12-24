@@ -62,6 +62,8 @@ class Edicao:
     sistema: tuple[int, int, int] = (3, 1, 0)
     ogol_id: int | None = None                                    # edição do ogol (2ª fonte: data, rodada, placar)
     ogol_fases: dict[str, tuple[str, str]] = field(default_factory=dict)   # fase do ogol ("1", "A", "F") -> (fase, grupo)
+    # jogos do Soccerway (data/coleta/lby-1/soccerway/<rótulo>.json): (rótulo, ids); ids vazio = todos os do rótulo
+    soccerway: tuple[str, frozenset[str]] | None = None
 
     @property
     def pontos(self) -> tuple[int, int, int]:
@@ -73,7 +75,7 @@ class Edicao:
 
     @property
     def sem_jogos(self) -> bool:
-        return not self.trechos and self.ogol is None and self.matriz is None
+        return not self.trechos and self.ogol is None and self.matriz is None and self.soccerway is None
 
 
 def _duas(a: int) -> str:
@@ -117,7 +119,11 @@ _POR["1978/79"].obs = ("a RSSSF dá \"not finished\" (sem página do ano); a Wik
                        "the LFF\": aqui vale a RSSSF, sem campeão (decisão do Guilherme, 16/12/2026)")
 _POR["2010/11"].cancelada = "abandonado (guerra civil), sem campeão"
 _POR["2010/11"].tabelas, _POR["2010/11"].trechos = [("lib2011", 0, None)], []
-_POR["2010/11"].obs = "a RSSSF só traz a tabela no abandono"
+_POR["2010/11"].obs = ("a classificação é a tabela no abandono da RSSSF; os jogos são do Soccerway (decisão D-88), de "
+                       "24/10/2010 a 04/02/2011")
+# (D-88 / LBY1-015: os 104 jogos do Soccerway, conferidos com a tabela no abandono da RSSSF, que fica a classificação)
+_POR["2010/11"].soccerway = ("2010-2011", frozenset())
+_POR["2010/11"].incompleta = "jogos incompletos: 104 dos 119"
 _POR["2018/19"].cancelada = "abandonado, sem campeão"
 # só as tabelas dos grupos e o jogo do título
 for _t in ("1993/94", "1996/97"):
@@ -131,6 +137,26 @@ _POR["1987/88"].incompleta = "jogos incompletos (só as rodadas 1 a 3, sem tabel
 _POR["2007/08"].trechos = [("lib08", 0, 496)]
 _POR["2007/08"].obs = ("a repescagem de julho/agosto (Al-Tahaddi, 13º, com três clubes da 2ª divisão) fica fora: o Al-Tahaddi "
                        "caiu e o Al-Wifaq de Sabratha subiu")
+# as outras repescagens contra a 2ª divisão também ficam fora (plano 2.2; LBY1-006)
+_POR["2003/04"].trechos = [("lib04", 0, 336)]   # (antes de "Play Off [May 21]")
+_POR["2003/04"].obs = ("o play-off de 21/05 (Al-Charara, 12º, 1-1 Al-Shat, da 2ª divisão, 2-4 nos pênaltis) fica fora: o "
+                       "Al-Charara caiu e o Al-Shat subiu (\"Promoted: Al-Uruba, Al-Mustaqbal and Al-Shat\")")
+_POR["2009/10"].trechos = [("lib2010", 0, 414)]   # (antes de "Promotion/Relegation Playoff")
+_POR["2009/10"].obs = ("a repescagem de junho (Al-Olympique, 11º, 1-0 e 2-1 contra o Al-Wahda de Trípoli, da 2ª divisão) "
+                       "fica fora: o Al-Olympique ficou; depois todos os rebaixados foram perdoados e a liga passou a 16 "
+                       "clubes, com o Al-Wahda (\"later all relegated teams were reprieved and the top level extended to 16 "
+                       "clubs\"; \"later Wahda were also promoted\")")
+_POR["2021/22"].trechos = [("lib2022", 0, 542)]   # (antes de "Promotion/Relegation Playoff")
+_POR["2021/22"].obs = ("a repescagem de junho/julho (Al-Khums e Shabab Al-Jabal contra Al-Thahra e Al-Wefaq de Ajdabiya, da "
+                       "2ª divisão) fica fora: \"all clubs remain at former level\"")
+# 2017/18: o "2018 CAF Competitions Playoff" de novembro de 2017 (os 4 líderes dos grupos na metade da 1ª fase, em
+# mata-mata, pela vaga nos torneios da CAF) não é jogo do campeonato: fica fora (LBY1-005)
+_POR["2017/18"].trechos = [("lib2018", 0, 669), ("lib2018", 681, None)]
+_POR["2017/18"].obs = ("fica fora o \"2018 CAF Competitions Playoff\" (16 e 25/11/2017: os líderes dos grupos na metade da 1ª "
+                       "fase, em mata-mata, pelas vagas nos torneios da CAF; Al-Tahaddi 2-1 Al-Ittihad de Trípoli na final)")
+# 1970/71: a tabela final traz três clubes que desistiram, sem jogos (LBY1-011)
+_POR["1970/71"].obs = ("Al-Charara, Al-Swihli e Al-Shabab Al-Arabe desistiram (\"Withdrew\" na tabela final, sem jogos): ficam "
+                       "fora da classificação")
 # 2024/25: depois dos grupos da fase final ("Final Stage"), o "Championship Playoff" entre os 6 primeiros, em turno único
 # (na Itália): outra fase
 _POR["2024/25"].fases = [(r"^Championship Playoff\b", "Hexagonal final")]   # (6 clubes, com rodadas)
@@ -173,3 +199,7 @@ _POR["2025/26"].ogol = _POR["2025/26"].ogol_id
 _POR["2025/26"].tabelas, _POR["2025/26"].trechos = _POR["2025/26"].trechos, []
 _POR["2025/26"].ogol_fases = {**{g: ("", g) for g in "1234"}, "A": ("Fase final", "1"), "B": ("Fase final", "2"),
                               "F": ("Final", "")}
+# (o grupo de cada jogo da 1ª fase sai das tabelas da RSSSF: ler_rsssf.GRUPO_PELA_TABELA, LBY1-009)
+# 5 jogos sem placar no ogol ("ANU" nos 4 do Al-Soukour, "DA" no Al-Ittihad de Gharyan x Al-Ittihad de Trípoli): o placar
+# vem do Soccerway; com eles os 7 clubes fecham com a tabela da RSSSF (LBY1-008)
+_POR["2025/26"].soccerway = ("2025-2026", frozenset({"CYw6BfTO", "OYbNxhqL", "MoMVW1e2", "lhfzeEsh", "hUderybn"}))

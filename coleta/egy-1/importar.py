@@ -29,7 +29,7 @@ import wiki_tabelas  # noqa: E402
 from clubes_egy import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
-from explicacoes import EXPLICACOES  # noqa: E402
+from explicacoes import CORRIGE, EXPLICACOES  # noqa: E402
 from ler_rsssf import campeoes  # noqa: E402
 from rsssf_africa import chave, reposiciona_pelos_pontos  # noqa: E402
 
@@ -267,7 +267,9 @@ def gravar(eds: list[dict]) -> None:
             x = j["j"]
             ex = j.get("extra")
             usados |= {j["m"], j["v"]}
-            if x:
+            # jogo com o mandante ou o visitante trocado à mão (explicacoes.CORRIGE "m"/"v"): o nome da página é o do outro
+            # clube, e não entra nos nomes da fonte (o "Dina" do Al-Masry x Dina Farms de 2000/01 virava nome do Al-Masry)
+            if x and "m" not in CORRIGE.get((e.temporada, x.texto), {}):
                 pref = "ogol" if x.texto.startswith("ogol:") else "rsssf"
                 nomes_fonte[j["m"]][f"{pref}:{x.mandante}"].append(e.ano_inicio)
                 nomes_fonte[j["v"]][f"{pref}:{x.visitante}"].append(e.ano_inicio)

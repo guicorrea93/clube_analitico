@@ -11,8 +11,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0010,1999,Primeira fase,2,3,,,Mogas 90,Buffles du Borgou,3,0,,,,,,,RSSSF,rsssf:benin99:31,,
 1999-0011,1999,Primeira fase,4,3,,,Requins de l'Atlantique,Panthères de Djougou,1,0,,,,,,,RSSSF,rsssf:benin99:32,,en queue de poisson
 1999-0012,1999,Primeira fase,3,3,,,Postel Sport,Antilopes de Kouandé,4,2,,,,,,,RSSSF,rsssf:benin99:33,,
-1999-0013,1999,Semifinal,,3,1999-11-24,,Dragons de l'Ouémé,Requins de l'Atlantique,,,,,wo,,,,RSSSF,rsssf:benin99:58,,vitória do Dragons de l'Ouémé sem placar conhecido (a página diz só quem venceu)
-1999-0014,1999,Semifinal,,3,1999-11-24,,Mogas 90,ASACO,,,,,wo,,,,RSSSF,rsssf:benin99:59,,vitória do Mogas 90 sem placar conhecido (a página diz só quem venceu)
+1999-0013,1999,Semifinal,,3,1999-11-24,,Dragons de l'Ouémé,Requins de l'Atlantique,,,,,vit_m,,,,RSSSF,rsssf:benin99:58,,vitória do Dragons de l'Ouémé sem placar conhecido (a página diz só quem venceu)
+1999-0014,1999,Semifinal,,3,1999-11-24,,Mogas 90,ASACO,,,,,vit_m,,,,RSSSF,rsssf:benin99:59,,vitória do Mogas 90 sem placar conhecido (a página diz só quem venceu)
 1999-0015,1999,Final,,3,1999-11-28,,Dragons de l'Ouémé,Mogas 90,0,0,3,2,,,,,RSSSF,rsssf:benin99:66,,3-2 on pen
 2001-02-0001,2001/02,Primeira fase,A,1,2001-10-13,,Étoile Sportive de Porto-Novo,Postel Sport,1,4,,,,,,,RSSSF,rsssf:benin02:53,,
 2001-02-0002,2001/02,Primeira fase,A,1,2001-10-14,,Buffles du Borgou,Energie FC,2,0,,,,,,,RSSSF,rsssf:benin02:55,,
@@ -571,7 +571,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0062,2005/06,Primeira fase,B,9,2005-12-04,,Panthères de Djougou,Soleil FC,0,0,,,,,,,RSSSF,rsssf:benin05:234,,
 2005-06-0063,2005/06,Primeira fase,B,9,2005-12-04,,Avrankou Omnisport,USC,1,0,,,,,,,RSSSF,rsssf:benin05:235,,
 2005-06-0064,2005/06,Primeira fase,B,9,2005-12-04,,Buffles du Borgou,Postel Sport,,,,,wo,,,,RSSSF,rsssf:benin05:236,,"W.O.: vitória do Buffles du Borgou (a tabela conta a vitória sem gols); win without goals given to Buffles, forfait Postel"
-2005-06-0065,2005/06,Primeira fase,B,10,2005-12-18,,JA Missérété,Avrankou Omnisport,,,,,wo,,,,RSSSF,rsssf:benin05:252,,vitória do Avrankou Omnisport sem placar conhecido (a página diz só quem venceu)
+2005-06-0065,2005/06,Primeira fase,B,10,2005-12-18,,JA Missérété,Avrankou Omnisport,,,,,vit_v,,,,RSSSF,rsssf:benin05:252,,vitória do Avrankou Omnisport sem placar conhecido (a página diz só quem venceu)
 2005-06-0066,2005/06,Primeira fase,A,11,2005-12-21,,UAC,Dragons de l'Ouémé,0,0,,,,,,,RSSSF,rsssf:benin05:257,,
 2005-06-0067,2005/06,Primeira fase,A,11,2005-12-21,,Tonnerre d'Abomey,Dynamo de Parakou,0,0,,,,,,,RSSSF,rsssf:benin05:258,,
 2005-06-0068,2005/06,Primeira fase,A,11,2005-12-21,,Requins de l'Atlantique,JA Kétou,2,1,,,,,,,RSSSF,rsssf:benin05:259,,
@@ -585,7 +585,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0076,2005/06,Primeira fase,B,12,2005-12-24,,Espoir de Savalou,Mogas 90,1,1,,,,,,,RSSSF,rsssf:benin05:278,,
 2005-06-0077,2005/06,Primeira fase,B,12,2005-12-24,,USC,Buffles du Borgou,1,1,,,,,,,RSSSF,rsssf:benin05:279,,
 2005-06-0078,2005/06,Primeira fase,B,12,2005-12-24,,Panthères de Djougou,Postel Sport,,,,,wo,,,,RSSSF,rsssf:benin05:280,,"W.O.: vitória do Panthères de Djougou (a tabela conta a vitória sem gols); win without goals given to Panthères, forfait Postel"
-2005-06-0079,2005/06,Primeira fase,B,12,,,Soleil FC,Avrankou Omnisport,,,,,wo,,,,RSSSF,rsssf:benin05:282,,vitória do Avrankou Omnisport sem placar conhecido (a página diz só quem venceu)
+2005-06-0079,2005/06,Primeira fase,B,12,,,Soleil FC,Avrankou Omnisport,,,,,vit_v,,,,RSSSF,rsssf:benin05:282,,vitória do Avrankou Omnisport sem placar conhecido (a página diz só quem venceu)
 2005-06-0080,2005/06,Primeira fase,A,13,2005-12-28,,UAC,Tonnerre d'Abomey,3,2,,,,,,,RSSSF,rsssf:benin05:288,,
 2005-06-0081,2005/06,Primeira fase,A,13,2005-12-28,,Mambas Noirs,Requins de l'Atlantique,1,1,,,,,,,RSSSF,rsssf:benin05:289,,
 2005-06-0082,2005/06,Primeira fase,A,13,2005-12-29,,Energie FC,Dynamo de Parakou,2,0,,,,,,,RSSSF,rsssf:benin05:291,,
@@ -618,7 +618,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0109,2005/06,Primeira fase,B,17,2006-01-15,,Soleil FC,Postel Sport,2,0,,,,,,,RSSSF,rsssf:benin05:366,,
 2005-06-0110,2005/06,Primeira fase,B,17,2006-01-15,,Panthères de Djougou,Espoir de Savalou,1,0,,,,,,,RSSSF,rsssf:benin05:367,,
 2005-06-0111,2005/06,Primeira fase,B,17,2006-01-15,,Mogas 90,Avrankou Omnisport,1,0,,,,,,,RSSSF,rsssf:benin05:368,,
-2005-06-0112,2005/06,Primeira fase,B,18,2006-01-18,,USC,Avrankou Omnisport,,,,,wo,,,,RSSSF,rsssf:benin05:381,,vitória do Avrankou Omnisport sem placar conhecido (a página diz só quem venceu)
+2005-06-0112,2005/06,Primeira fase,B,18,2006-01-18,,USC,Avrankou Omnisport,,,,,vit_v,,,,RSSSF,rsssf:benin05:381,,vitória do Avrankou Omnisport sem placar conhecido (a página diz só quem venceu)
 2005-06-0113,2005/06,Grupo do rebaixamento,,1,2006-03-08,,Espoir de Savalou,JA Missérété,,,,,wo,,,,RSSSF,rsssf:benin05:613,,"W.O.: vitória do Espoir de Savalou (a tabela conta a vitória sem gols); win without goals given to Espoir, forfait JA Missérété"
 2005-06-0114,2005/06,Grupo do rebaixamento,,1,2006-03-09,,Postel Sport,USC,2,1,,,,,,,RSSSF,rsssf:benin05:615,,
 2005-06-0115,2005/06,Grupo do rebaixamento,,1,2006-04-16,,Mambas Noirs,Dynamo de Parakou,1,1,,,,,,,RSSSF,rsssf:benin05:617,,
@@ -2859,13 +2859,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0345,2021,Grupo do rebaixamento,C-D,9,2021-06-06,,AS Sobemap,JA Kétou,1,0,,,,,,,RSSSF,rsssf:benin2021:1173 ogol:8372726,,
 2021-0346,2021,Grupo do rebaixamento,C-D,9,2021-06-06,,Adjidja FC,Avrankou Omnisport,0,1,,,,,,,RSSSF,rsssf:benin2021:1174 ogol:8372729,,
 2021-0347,2021,Grupo do rebaixamento,A-B,10,2021-06-09,,Réal Sport de Parakou,Dadjè FC,,,,,emp,,,,RSSSF,rsssf:benin2021:1213 ogol:8372731,,empate sem placar conhecido (a página diz só que foi empate)
-2021-0348,2021,Grupo do rebaixamento,A-B,10,2021-06-09,,Energie FC,Coton Sport de Ouidah,,,,,wo,,,,RSSSF,rsssf:benin2021:1214 ogol:8372735,,vitória do Energie FC sem placar conhecido (a página diz só quem venceu)
-2021-0349,2021,Grupo do rebaixamento,A-B,10,2021-06-10,,AS Cavaliers de Nikki,Tonnerre d'Abomey,,,,,wo,,,,RSSSF,rsssf:benin2021:1216 ogol:8372733,,vitória do Tonnerre d'Abomey sem placar conhecido (a página diz só quem venceu)
-2021-0350,2021,Grupo do rebaixamento,A-B,10,2021-06-10,,Panthères de Djougou,Dynamo d'Abomey,,,,,wo,,,,RSSSF,rsssf:benin2021:1217 ogol:8372737,,vitória do Dynamo d'Abomey sem placar conhecido (a página diz só quem venceu); by 1 goal
-2021-0351,2021,Grupo do rebaixamento,A-B,10,2021-06-10,,Espoir de Savalou,Dynamique de Djougou,,,,,wo,,,,RSSSF,rsssf:benin2021:1218 ogol:8372738,,vitória do Espoir de Savalou sem placar conhecido (a página diz só quem venceu)
+2021-0348,2021,Grupo do rebaixamento,A-B,10,2021-06-09,,Energie FC,Coton Sport de Ouidah,,,,,vit_m,,,,RSSSF,rsssf:benin2021:1214 ogol:8372735,,vitória do Energie FC sem placar conhecido (a página diz só quem venceu)
+2021-0349,2021,Grupo do rebaixamento,A-B,10,2021-06-10,,AS Cavaliers de Nikki,Tonnerre d'Abomey,,,,,vit_v,,,,RSSSF,rsssf:benin2021:1216 ogol:8372733,,vitória do Tonnerre d'Abomey sem placar conhecido (a página diz só quem venceu)
+2021-0350,2021,Grupo do rebaixamento,A-B,10,2021-06-10,,Panthères de Djougou,Dynamo d'Abomey,,,,,vit_v,,,,RSSSF,rsssf:benin2021:1217 ogol:8372737,,vitória do Dynamo d'Abomey sem placar conhecido (a página diz só quem venceu); by 1 goal
+2021-0351,2021,Grupo do rebaixamento,A-B,10,2021-06-10,,Espoir de Savalou,Dynamique de Djougou,,,,,vit_m,,,,RSSSF,rsssf:benin2021:1218 ogol:8372738,,vitória do Espoir de Savalou sem placar conhecido (a página diz só quem venceu)
 2021-0352,2021,Grupo do rebaixamento,C-D,10,2021-06-09,,JA Kétou,ASVO,,,,,emp,,,,RSSSF,rsssf:benin2021:1222 ogol:8372732,,empate sem placar conhecido (a página diz só que foi empate)
 2021-0353,2021,Grupo do rebaixamento,C-D,10,2021-06-09,,Djèffa FC,ASPAC,,,,,emp,,,,RSSSF,rsssf:benin2021:1223 ogol:8372736,,empate sem placar conhecido (a página diz só que foi empate)
-2021-0354,2021,Grupo do rebaixamento,C-D,10,2021-06-10,,Soleil FC,AS Sobemap,,,,,wo,,,,RSSSF,rsssf:benin2021:1225 ogol:8372734,,vitória do AS Sobemap sem placar conhecido (a página diz só quem venceu); by 2 goals?
+2021-0354,2021,Grupo do rebaixamento,C-D,10,2021-06-10,,Soleil FC,AS Sobemap,,,,,vit_v,,,,RSSSF,rsssf:benin2021:1225 ogol:8372734,,vitória do AS Sobemap sem placar conhecido (a página diz só quem venceu); by 2 goals?
 2021-0355,2021,Grupo do rebaixamento,C-D,10,2021-06-10,,Adjidja FC,JS Pobè,,,,,emp,,,,RSSSF,rsssf:benin2021:1226 ogol:8372739,,empate sem placar conhecido (a página diz só que foi empate)
 2021-0356,2021,Grupo do rebaixamento,C-D,10,2021-06-10,,Avrankou Omnisport,AS Police Républicaine,1,1,,,,,,,RSSSF,rsssf:benin2021:1227 ogol:8372740,,
 2021-0357,2021,Grupo do rebaixamento,A-B,11,2021-06-12,,Espoir de Savalou,Réal Sport de Parakou,3,0,,,,,,,RSSSF,rsssf:benin2021:1233 ogol:8372741,,

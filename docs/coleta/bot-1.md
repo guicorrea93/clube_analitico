@@ -4,7 +4,7 @@ Gerado por `python coleta/bot-1/importar.py`. Pacote em `data/coleta/bot-1/pacot
 
 **Edições:** 51, de 1967 a 2025/26, como a lista de campeões da RSSSF (`botschamp.html`): 51 campeões. Temporadas como as páginas: ano civil até 1999 e em 2003, duas metades de 1999/2000 em diante; a lista usa o ano do fim (o "2000" é a 1999/00 ... o "2026" a 2025/26). Pesquisa de 16/12/2026, aprovada pelo Guilherme em 16/12.
 
-**Decisões do Guilherme (16/12, opção A nas duas):** a mini liga de transição de 1999 entra, com a nota da RSSSF ("this title may not be official"); 1967, 1969 e 1970 entram sem jogos, só com o campeão.
+**Decisões do Guilherme (16/12, opção A nas duas):** a mini liga de transição de 1999 entra, com a nota da RSSSF ("this title may not be official"; D-141 = BOT1-D1, opção A); 1967, 1969 e 1970 entram sem jogos, só com o campeão. 2003/04: classificação incompleta (D-142 = BOT1-D2, opção A).
 
 **Fora do pacote:** a liga da época colonial (Bechuanaland Union, 1949 a 1977), os anos sem campeão conhecido (1966, 1968, 1971 a 1977), a 2020/21 (não teve campeonato), a 2026/27 (em andamento), as copas e as divisões de baixo.
 
@@ -12,39 +12,39 @@ Gerado por `python coleta/bot-1/importar.py`. Pacote em `data/coleta/bot-1/pacot
 
 **Clubes:** o nome de hoje ou o mais usado pela RSSSF recente; os que mudaram de nome são um só, pelas notas das páginas. Regras em `coleta/bot-1/clubes_bot.py`.
 
-**Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos); nos anos de grupos e fase final, a tabela da fase final abre a classificação. Jogo com só o vencedor conhecido ("bt", "lt") entra sem placar; empate sem placar ("drw", "tie") entra sem placar, com o resultado especial "emp" (a conferência conta o empate, sem gols).
+**Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos); nos anos de grupos e fase final, a tabela da fase final abre a classificação. Jogo com só o vencedor conhecido ("bt", "lt") entra sem placar, com o resultado especial "vit_m"/"vit_v" (vitória sem placar, não W.O.); empate sem placar ("drw", "tie") entra sem placar, com o resultado especial "emp" (a conferência conta o empate, sem gols).
 
 | Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Formato |
 |---|---|---|---|---|---|---|---|
-| 1967 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Gaborone United | sem jogos (só o campeão) |
-| 1969 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Gaborone United | sem jogos (só o campeão) |
-| 1970 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Gaborone United | sem jogos (só o campeão) |
-| 1978 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Notwane FC | sem jogos (só o campeão) |
-| 1979 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Township Rollers | sem jogos (só o campeão) |
-| 1980 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Township Rollers | sem jogos (só o campeão e o vice) |
-| 1981 | 2 | 0 (0) | 0 | 0 | 0 / 0 | BDF XI | sem jogos (só o campeão e o vice) |
-| 1982 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Township Rollers | sem jogos (só o campeão) |
-| 1983 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Township Rollers | sem jogos (só o campeão) |
-| 1984 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Township Rollers | sem jogos (só o campeão) |
-| 1985 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Township Rollers | sem jogos (só o campeão) |
-| 1986 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Gaborone United | sem jogos (só o campeão) |
-| 1987 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Township Rollers | sem jogos (só o campeão) |
+| 1967 | — | 0 (0) | 0 | 0 | 0 / 0 | Gaborone United | sem jogos (só o campeão) |
+| 1969 | — | 0 (0) | 0 | 0 | 0 / 0 | Gaborone United | sem jogos (só o campeão) |
+| 1970 | — | 0 (0) | 0 | 0 | 0 / 0 | Gaborone United | sem jogos (só o campeão) |
+| 1978 | — | 0 (0) | 0 | 0 | 0 / 0 | Notwane FC | sem jogos (só o campeão) |
+| 1979 | — | 0 (0) | 0 | 0 | 0 / 0 | Township Rollers | sem jogos (só o campeão) |
+| 1980 | — | 0 (0) | 0 | 0 | 0 / 0 | Township Rollers | sem jogos (só o campeão e o vice) |
+| 1981 | — | 0 (0) | 0 | 0 | 0 / 0 | BDF XI | sem jogos (só o campeão e o vice) |
+| 1982 | — | 0 (0) | 0 | 0 | 0 / 0 | Township Rollers | sem jogos (só o campeão) |
+| 1983 | — | 0 (0) | 0 | 0 | 0 / 0 | Township Rollers | sem jogos (só o campeão) |
+| 1984 | — | 0 (0) | 0 | 0 | 0 / 0 | Township Rollers | sem jogos (só o campeão) |
+| 1985 | — | 0 (0) | 0 | 0 | 0 / 0 | Township Rollers | sem jogos (só o campeão) |
+| 1986 | — | 0 (0) | 0 | 0 | 0 / 0 | Gaborone United | sem jogos (só o campeão) |
+| 1987 | — | 0 (0) | 0 | 0 | 0 / 0 | Township Rollers | sem jogos (só o campeão) |
 | 1988 | 12 | 0 (0) | 0 | 0 | 0 / 0 | BDF XI | sem jogos (só a tabela final) |
-| 1989 | 1 | 0 (0) | 0 | 0 | 0 / 0 | BDF XI | sem jogos (só o campeão) |
-| 1990 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Gaborone United | sem jogos (só a classificação incompleta) |
-| 1991 | 1 | 0 (0) | 0 | 0 | 0 / 0 | BDF XI | sem jogos (só o campeão) |
+| 1989 | — | 0 (0) | 0 | 0 | 0 / 0 | BDF XI | sem jogos (só o campeão) |
+| 1990 | — | 0 (0) | 0 | 0 | 0 / 0 | Gaborone United | sem jogos (só a classificação incompleta) |
+| 1991 | — | 0 (0) | 0 | 0 | 0 / 0 | BDF XI | sem jogos (só o campeão) |
 | 1992 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Extension Gunners | sem jogos (só a tabela final) |
-| 1993 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Extension Gunners | sem jogos (só a classificação incompleta) |
-| 1994 | 5 | 0 (0) | 0 | 0 | 0 / 0 | Extension Gunners | sem jogos (só a classificação incompleta) |
-| 1995 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Township Rollers | sem jogos (só o campeão) |
-| 1996 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Notwane FC | sem jogos (só o campeão) |
+| 1993 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Extension Gunners | sem jogos (só a classificação incompleta) |
+| 1994 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Extension Gunners | sem jogos (só a classificação incompleta) |
+| 1995 | — | 0 (0) | 0 | 0 | 0 / 0 | Township Rollers | sem jogos (só o campeão) |
+| 1996 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Notwane FC | sem jogos (só o campeão) |
 | 1997 | 12 | 0 (0) | 0 | 0 | 0 / 0 | BDF XI | sem jogos (só a tabela final) |
 | 1998 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Notwane FC | sem jogos (só a tabela final) |
 | 1999 | 12 | 66 (66) | 190 | 0 | 0 / 0 | Mogoditshane Fighters | jogos incompletos (só os resultados que a página traz) |
-| 1999/00 | 12 | 129 (129) | 328 | 0 | 0 / 0 | Mogoditshane Fighters | jogos incompletos (só os resultados que a página traz) |
+| 1999/00 | 12 | 126 (126) | 325 | 0 | 0 / 0 | Mogoditshane Fighters | jogos incompletos (só os resultados que a página traz) |
 | 2000/01 | 12 | 132 (132) | 431 | 0 | 1 / 0 | Mogoditshane Fighters | pontos corridos |
 | 2001/02 | 12 | 132 (132) | 330 | 0 | 1 / 0 | BDF XI | pontos corridos |
-| 2003 | 2 | 16 (16) | 35 | 0 | 0 / 0 | Mogoditshane Fighters | jogos incompletos (só os resultados que a página traz) |
+| 2003 | 12 | 16 (16) | 35 | 0 | 0 / 0 | Mogoditshane Fighters | jogos incompletos (só os resultados que a página traz) |
 | 2003/04 | 12 | 131 (131) | 278 | 0 | 0 / 0 | BDF XI | jogos incompletos (só os resultados que a página traz) |
 | 2004/05 | 16 | 221 (221) | 545 | 0 | 0 / 0 | Township Rollers | jogos incompletos (só os resultados que a página traz) |
 | 2005/06 | 16 | 243 (243) | 640 | 0 | 1 / 0 | Police XI | pontos corridos |
@@ -132,7 +132,7 @@ Gerado por `python coleta/bot-1/importar.py`. Pacote em `data/coleta/bot-1/pacot
 
 ### 1990
 
-- a RSSSF só traz os dois primeiros da tabela final e dois jogos da fase final
+- a RSSSF só traz os dois primeiros da tabela final e dois jogos da fase final; rebaixado: Nico United ("NB: Nico United were relegated"), fora da classificação: a página não diz a posição nem o número de clubes da liga
 
 ### 1991
 
@@ -169,19 +169,23 @@ Gerado por `python coleta/bot-1/importar.py`. Pacote em `data/coleta/bot-1/pacot
 ### 1999
 
 - jogos incompletos (só os resultados que a página traz)
-- "Mini League" de transição, em turno único, sem acesso nem rebaixamento; a RSSSF avisa que o título "may not be official" (entra como a lista da RSSSF a conta; decisão do Guilherme, 16/12/2026)
+- "Mini League" de transição, em turno único, sem acesso nem rebaixamento; a RSSSF avisa que o título "may not be official" (entra como a lista da RSSSF a conta; decisão do Guilherme, 16/12/2026, D-141)
+- texto da página corrigido — bots99:99 «[May 16-29;» -> «[May 16-May 29;»: intervalo de datas (16 a 29/05): o dia de cada jogo não é conhecido
+- texto da página corrigido — bots99:120 «[ppd]» -> «[postponed]»: jogo adiado: a data não é a de cima (e o "ppd" não é autor de gol do jogo de cima)
 
 ### 1999/00
 
 - jogos incompletos (só os resultados que a página traz)
 - vários jogos com o placar incerto na página ("[?]", "[inferred]", "also reported") e alguns sem resultado; a classificação é a tabela final
+- corrigido — Mogoditshane Fighters x BDF XI (None): jogo de "Other Matches" (sem data) que repete o da rodada 9 (BDF XI 1-2 Fighters; a página diz só "Fighters bt BDF [?]"): fica o da rodada
+- corrigido — Jwaneng Comets x Township Rollers (None): jogo de "Other Matches" (sem data) que repete o da rodada 7 (Comets 0-0 Rollers): fica o da rodada
+- corrigido — Jwaneng Comets x Extension Gunners (None): jogo de "Other Matches" (sem data) que repete o da rodada 9 (Gunners 1-2 Comets [inferred]; o Comets manda o 2º jogo em 15/03): fica o da rodada
 - W.O./pontos para o visitante — Jwaneng Comets Police XI (1999-09-04): lt
 - W.O./pontos para o mandante — FC Satmos Police XI (s/d): bt
-- W.O./pontos para o mandante — Mogoditshane Fighters BDF XI (s/d): bt; ?
 
 ### 2000/01
 
-- sem ocorrências
+- texto da página corrigido — bots01:170 «[between Feb 26 and Mar 9]» -> «[between Feb 26-Mar 9]»: intervalo de datas: o dia não é conhecido
 
 ### 2001/02
 
@@ -202,7 +206,7 @@ Gerado por `python coleta/bot-1/importar.py`. Pacote em `data/coleta/bot-1/pacot
 ### 2003/04
 
 - jogos incompletos (só os resultados que a página traz)
-- a página só traz uma tabela "reportada" (20 a 22 jogos por clube, com os resultados conhecidos desde 10 de maio); o campeão (BDF XI) e o vice (Police XI) são os que a página dá abaixo dela; o Jwaneng Comets e o Mochudi Centre Chiefs foram à repescagem com a 2ª divisão (fora do pacote), e o Comets caiu
+- a página só traz uma tabela "reportada" (20 a 22 jogos por clube, com os resultados conhecidos desde 10 de maio), que não é a final: a classificação é incompleta (D-142): o campeão (BDF XI) e o vice (Police XI) que a página dá abaixo dela e, no fim, os dois últimos, que foram à repescagem com a 2ª divisão (fora do pacote): o Jwaneng Comets caiu e o Mochudi Centre Chiefs ficou; do 3º ao 10º a ordem final não é conhecida (a tabela reportada fica nas tabelas publicadas)
 - W.O./pontos para o visitante — Jwaneng Comets Police XI (2003-09-27): lt
 - não jogado — Gilport Lions Notwane FC (2003-11-15): no referees
 - não jogado — Prisons XI TASC (2003-11-15): no referees
@@ -218,6 +222,7 @@ Gerado por `python coleta/bot-1/importar.py`. Pacote em `data/coleta/bot-1/pacot
 
 - jogos incompletos (só os resultados que a página traz)
 - faltam alguns jogos na página (221 de 240); a classificação é a tabela final
+- texto da página corrigido — bots05:353 «[inferred, before Jun 28]» -> «[played before Jun 28; inferred]»: antes de 28/06: o dia não é conhecido (o texto não é autor de gol do jogo de cima)
 - decidido fora de campo — BDF XI 1-0 Gilport Lions (s/d): dates, home/away not known; awarded 0-0 win to BDF?
 - decidido fora de campo — TAFIC 0-2 TASC (2005-06-05): inferred (awarded?), reported 1-0
 - W.O./pontos para o mandante — FC Satmos Gilport Lions (2005-07-23): bt
@@ -266,6 +271,8 @@ Gerado por `python coleta/bot-1/importar.py`. Pacote em `data/coleta/bot-1/pacot
 - tabela publicada x jogos — bots2012:22: FC Satmos tabela [30, 4, 4, 22, 33, 74] jogos [30, 5, 4, 21, 37, 72] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
 - provável jogo da diferença: Union Flamengo Santos 2-0 Mogoditshane Fighters (2011-08-28, ogol:2132322); com 2-1 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 - provável jogo da diferença: Mogoditshane Fighters 2-1 Union Flamengo Santos (2012-07-07, ogol:2132428); com 3-1 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
+- corrigido — Township Rollers x Gilport Lions (2012-07-03): data do Soccerway (03/07/2012; o ogol dá 04/07)
+- corrigido — Mogoditshane Fighters x Gaborone United (2012-07-03): data do Soccerway (03/07/2012; o ogol dá 07/07, o mesmo dia de outro jogo do Mogoditshane)
 
 ### 2012/13
 
@@ -279,7 +286,9 @@ Gerado por `python coleta/bot-1/importar.py`. Pacote em `data/coleta/bot-1/pacot
 
 ### 2013/14
 
-- ogol: 232 jogos casados (edição 63048 do ogol, 240 jogos)
+- ogol: 240 jogos casados (edição 63048 do ogol, 240 jogos)
+- texto da página corrigido — bots2014:401 «[Mar 11]» -> «[Apr 11]»: rodada 28 em abril (Soccerway: 11/04/2014), não em março
+- texto da página corrigido — bots2014:403 «[Mar 12]» -> «[Apr 12]»: rodada 28 em abril (Soccerway: 12/04/2014), não em março
 - placar diferente no ogol — Motlakase Power Dynamos x FC Satmos (2013-11-09): RSSSF 5-2, ogol 3-2; fica o da RSSSF
 - decidido fora de campo — Motlakase Power Dynamos Gilport Lions (2013-09-14): awarded 2-0 on Dec 17; BMC showed with 2 teams
 
@@ -296,6 +305,7 @@ Gerado por `python coleta/bot-1/importar.py`. Pacote em `data/coleta/bot-1/pacot
 
 - o Centre Chiefs terminou 1 ponto à frente, mas a federação mandou jogar um desempate (o título não pode vir só de jogos decididos fora de campo): Township Rollers 5-1 no Centre Chiefs, campeão
 - ogol: 241 jogos casados (edição 96693 do ogol, 241 jogos)
+- corrigido — Mochudi Centre Chiefs x Township Rollers (2016-08-11): desempate em campo neutro (bots2016: "[Aug 11, Lobatse Sports Complex]")
 - placar diferente no ogol — FC Satmos x Gilport Lions (2016-05-08): RSSSF 1-9, ogol 1-0; fica o da RSSSF
 - decidido fora de campo — FC Satmos Green Lovers (2015-09-18): awarded 0-2, originally 3-0; Satmos fielded ineligible player Sadiki Takunda
 - decidido fora de campo — Gilport Lions Township Rollers (2016-02-14): awarded 2-0, originally 0-3

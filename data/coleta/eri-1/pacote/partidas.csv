@@ -274,7 +274,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0002,2008,Fase única,,2,2008-03-30,,Tesfa,Adulis,1,2,,,,,,,RSSSF,rsssf:erit08:24,,
 2008-0003,2008,Fase única,,3,2008-04-03,,Tesfa,Ghedem,1,1,,,,,,,RSSSF,rsssf:erit08:28,,
 2008-0004,2008,Fase única,,4,2008-04-08,,Tesfa,Hintsa,2,2,,,,,,,RSSSF,rsssf:erit08:32,,
-2008-0005,2008,Fase única,,7,,,Tesfa,Key Baher,,,,,wo,,,,RSSSF,rsssf:erit08:35,,vitória do Tesfa sem placar conhecido (a página diz só quem venceu)
+2008-0005,2008,Fase única,,7,,,Tesfa,Key Baher,,,,,vit_m,,,,RSSSF,rsssf:erit08:35,,vitória do Tesfa sem placar conhecido (a página diz só quem venceu)
 2008-0006,2008,Fase única,,8,2008-06-03,,Tesfa,Al-Tahrir,2,1,,,,,,,RSSSF,rsssf:erit08:39,,
 2008-0007,2008,Fase única,,9,2008-06-10,,Tesfa,Mdlaw Megbi,1,1,,,,,,,RSSSF,rsssf:erit08:43,,
 2008-0008,2008,Fase única,,10,2008-06-15,,Tesfa,Akria,0,0,,,,,,,RSSSF,rsssf:erit08:47,,
@@ -302,8 +302,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0004,2025,Primeira fase,,7,2025-05-10,,Asmara Brewery,Gash-Barka,2,0,,,,,,,RSSSF,rsssf:erit2025:43,,
 2025-0005,2025,Primeira fase,,9,2025-05-14,,Al-Hilal (Eritreia),Anseba,0,0,,,,,,,RSSSF,rsssf:erit2025:60,,
 2025-0006,2025,Jogos de classificação,,,2025-05-18,,Al-Tahrir,Asmara Brewery,2,1,,,,,,,RSSSF,rsssf:erit2025:81,,
-2025-0007,2025,Semifinal,,,2025-05-16,,Denden,Al-Tahrir,,,,,wo,,,,RSSSF,rsssf:erit2025:77,,vitória do Denden sem placar conhecido (a página diz só quem venceu)
-2025-0008,2025,Semifinal,,,2025-05-16,,Key Baher,Asmara Brewery,,,,,wo,,,,RSSSF,rsssf:erit2025:78,,vitória do Key Baher sem placar conhecido (a página diz só quem venceu)
+2025-0007,2025,Semifinal,,,2025-05-16,,Denden,Al-Tahrir,,,,,vit_m,,,,RSSSF,rsssf:erit2025:77,,vitória do Denden sem placar conhecido (a página diz só quem venceu)
+2025-0008,2025,Semifinal,,,2025-05-16,,Key Baher,Asmara Brewery,,,,,vit_m,,,,RSSSF,rsssf:erit2025:78,,vitória do Key Baher sem placar conhecido (a página diz só quem venceu)
 2025-0009,2025,Final,,,2025-05-18,,Denden,Key Baher,0,0,5,4,,,,,RSSSF,rsssf:erit2025:84,,5-4 pen; no extra time played
 2025-26-0001,2025/26,Primeira fase,1,,2026-08-20,,Agordat,Al-Nasr de Keren,0,0,,,,,,,RSSSF,rsssf:erit2026:73,,
 2025-26-0002,2025/26,Primeira fase,1,,2026-08-20,,Al-Tahrir,Key Baher,1,1,,,,,,,RSSSF,rsssf:erit2026:74,,
@@ -315,7 +315,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-26-0008,2025/26,Primeira fase,2,,2026-08-23,,Senafe,Al-Hilal (Eritreia),2,0,,,,,,,RSSSF,rsssf:erit2026:85,,
 2025-26-0009,2025/26,Primeira fase,2,,2026-08-23,,Adulis,Cemento,5,2,,,,,,,RSSSF,rsssf:erit2026:86,,
 2025-26-0010,2025/26,Primeira fase,2,,2026-08-23,,Denden,Anseba,1,0,,,,,,,RSSSF,rsssf:erit2026:87,,
-2025-26-0011,2025/26,Primeira fase,1,,2026-08-24,,Dankalia,Agordat,,,,,wo,,,,RSSSF,rsssf:erit2026:89,,vitória do Agordat sem placar conhecido (a página diz só quem venceu); 1-4?
+2025-26-0011,2025/26,Primeira fase,1,,2026-08-24,,Dankalia,Agordat,,,,,vit_v,,,,RSSSF,rsssf:erit2026:89,,vitória do Agordat sem placar conhecido (a página diz só quem venceu); 1-4?
 2025-26-0012,2025/26,Primeira fase,1,,2026-08-24,,Key Baher,Al-Nasr de Keren,7,1,,,,,,,RSSSF,rsssf:erit2026:90,,
 2025-26-0013,2025/26,Primeira fase,1,,2026-08-24,,LaSalle (Eritreia),Al-Tahrir,1,2,,,,,,,RSSSF,rsssf:erit2026:91,,
 2025-26-0014,2025/26,Primeira fase,2,,2026-08-26,,Anseba,Cemento,5,1,,,,,,,RSSSF,rsssf:erit2026:93,,

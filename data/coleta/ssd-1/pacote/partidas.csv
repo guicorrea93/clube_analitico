@@ -17,12 +17,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0010,2014,Primeira fase,2,3,2014-11-12,,Tiger de Kuajok,Salam de Abyei,1,0,,,,,,,RSSSF,rsssf:zsoed2014:57,,
 2014-0011,2014,Primeira fase,2,3,2014-11-12,,Salam de Aweil,Salam de Raja,3,0,,,,,,,RSSSF,rsssf:zsoed2014:58,,
 2014-0012,2014,Primeira fase,1,3,2014-11-13,,Villa United de Yambio,Yei Central,3,3,,,,,,,RSSSF,rsssf:zsoed2014:60,,
-2014-0013,2014,Primeira fase,1,4,2014-11-14,,Al-Malakia de Juba,Volcano de Torit,,,,,wo,,,,RSSSF,rsssf:zsoed2014:64,,vitória do Al-Malakia de Juba sem placar conhecido (a página diz só quem venceu)
+2014-0013,2014,Primeira fase,1,4,2014-11-14,,Al-Malakia de Juba,Volcano de Torit,,,,,vit_m,,,,RSSSF,rsssf:zsoed2014:64,,vitória do Al-Malakia de Juba sem placar conhecido (a página diz só quem venceu)
 2014-0014,2014,Primeira fase,1,5,2014-11-16,,Al-Malakia de Juba,Yei Central,2,4,,,,,,,RSSSF,rsssf:zsoed2014:71,,
 2014-0015,2014,Primeira fase,1,5,2014-11-16,,Volcano de Torit,White Bull,2,0,,,,,,,RSSSF,rsssf:zsoed2014:72,,
 2014-0016,2014,Primeira fase,2,5,2014-11-16,,Salam de Aweil,Salam de Abyei,5,0,,,,,,,RSSSF,rsssf:zsoed2014:73,,
-2014-0017,2014,Fase final,,1,2014-11-22,,Al-Malakia de Juba,Tiger de Kuajok,,,,,wo,,,,RSSSF,rsssf:zsoed2014:83,,vitória do Al-Malakia de Juba sem placar conhecido (a página diz só quem venceu)
-2014-0018,2014,Fase final,,1,2014-11-22,,Black Eagle de Wau,Villa United de Yambio,,,,,wo,,,,RSSSF,rsssf:zsoed2014:84,,vitória do Black Eagle de Wau sem placar conhecido (a página diz só quem venceu)
+2014-0017,2014,Fase final,,1,2014-11-22,,Al-Malakia de Juba,Tiger de Kuajok,,,,,vit_m,,,,RSSSF,rsssf:zsoed2014:83,,vitória do Al-Malakia de Juba sem placar conhecido (a página diz só quem venceu)
+2014-0018,2014,Fase final,,1,2014-11-22,,Black Eagle de Wau,Villa United de Yambio,,,,,vit_m,,,,RSSSF,rsssf:zsoed2014:84,,vitória do Black Eagle de Wau sem placar conhecido (a página diz só quem venceu)
 2014-0019,2014,Fase final,,2,2014-11-25,,Villa United de Yambio,Tiger de Kuajok,1,0,,,,,,,RSSSF,rsssf:zsoed2014:87,,
 2014-0020,2014,Fase final,,2,2014-11-25,,Black Eagle de Wau,Al-Malakia de Juba,0,2,,,,,,,RSSSF,rsssf:zsoed2014:88,,
 2014-0021,2014,Fase final,,3,2014-11-27,,Black Eagle de Wau,Tiger de Kuajok,0,1,,,,,,,RSSSF,rsssf:zsoed2014:91,,
@@ -58,7 +58,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0007,2018,Primeira fase,B,,2018-10-11,,Zalan,Al-Hilal de Wau,0,1,,,,,,,RSSSF,rsssf:zsoed2018:96,,
 2018-0008,2018,Primeira fase,B,,2018-10-13,,Salam de Kuajok,Al-Hilal de Wau,1,1,,,,,,,RSSSF,rsssf:zsoed2018:98,,
 2018-0009,2018,Primeira fase,B,,2018-10-14,,Zalan,Aweil United,2,1,,,,,,,RSSSF,rsssf:zsoed2018:100,,
-2018-0010,2018,Primeira fase,B,,2018-10-16,,Salam de Kuajok,Zalan,,,,,wo,,,,RSSSF,rsssf:zsoed2018:102,,vitória do Zalan sem placar conhecido (a página diz só quem venceu)
+2018-0010,2018,Primeira fase,B,,2018-10-16,,Salam de Kuajok,Zalan,,,,,vit_v,,,,RSSSF,rsssf:zsoed2018:102,,vitória do Zalan sem placar conhecido (a página diz só quem venceu)
 2018-0011,2018,Primeira fase,B,,2018-10-17,,Al-Hilal de Wau,Aweil United,2,0,,,,,,,RSSSF,rsssf:zsoed2018:104,,
 2018-0012,2018,Desempate do grupo A2,A2,,2018-10-19,,Young Stars de Torit,Lizira Super Star,4,2,,,,,,,RSSSF,rsssf:zsoed2018:80,,
 2018-0013,2018,Final do grupo A,A,,2018-10-21,,Al-Merikh de Juba,Young Stars de Torit,2,2,4,1,,,,,RSSSF,rsssf:zsoed2018:85,,4-1 pen

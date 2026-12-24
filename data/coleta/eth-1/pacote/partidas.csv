@@ -1,5 +1,5 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
-1944-0001,1944,Final,,,,,BMME,Fortitudo de Addis Abeba,,,,,wo,,,,RSSSF,rsssf:ethi44:23,,vitória do BMME sem placar conhecido (a página diz só quem venceu)
+1944-0001,1944,Final,,,,,BMME,Fortitudo de Addis Abeba,,,,,vit_m,,,,RSSSF,rsssf:ethi44:23,,vitória do BMME sem placar conhecido (a página diz só quem venceu)
 1953-0001,1953,Final,,,1953-12-01,,Mekelakeya,Asmara Brewery,4,3,,,,,,,RSSSF,rsssf:ethi53:20 ogol:4867242,,
 1964-0001,1964,Fase única,,,1964-04-26,,Omedla,Tele SC,3,1,,,,,,,RSSSF,rsssf:ethi64:16,,
 1964-0002,1964,Fase única,,,1964-04-26,,Ethio-Cement,Gessete,7,0,,,,,,,RSSSF,rsssf:ethi64:17,,
@@ -8,7 +8,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1964-0005,1964,Fase única,,,1964-05-03,,Ethio-Cement,Omedla,1,1,,,,,,,RSSSF,rsssf:ethi64:21,,
 1996-0001,1996,Jogos de classificação,,,1996-11-17,,Omedla,Ethiopian Coffee,1,0,,,,,,,RSSSF,rsssf:ethi96:15,,
 1996-0002,1996,Final,,,1996-11-17,,Saint George,Dire Dawa Railway,3,0,,,,,,,RSSSF,rsssf:ethi96:18,,
-1997-0001,1997,Semifinal,,,,,Wolayta Toussa,Amhara Development Association,,,,,wo,,,,RSSSF,rsssf:ethi97:15,,vitória do Wolayta Toussa sem placar conhecido (a página diz só quem venceu)
+1997-0001,1997,Semifinal,,,,,Wolayta Toussa,Amhara Development Association,,,,,vit_m,,,,RSSSF,rsssf:ethi97:15,,vitória do Wolayta Toussa sem placar conhecido (a página diz só quem venceu)
 1997-0002,1997,Semifinal,,,,,Ethiopian Coffee,Ethio Electric,1,0,,,,,,,RSSSF,rsssf:ethi97:16,,
 1997-0003,1997,Final,,,1997-12-01,,Ethiopian Coffee,Wolayta Toussa,3,0,,,,,,,RSSSF,rsssf:ethi97:19 ogol:4867207,,
 1997-98-0001,1997/98,Fase única,,,,,Hawassa City,Ethiopian Coffee,1,1,,,,,,,RSSSF,rsssf:ethi98:19:1,,
@@ -258,7 +258,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-00-0099,1999/00,Fase única,,17,2000-05-10,,Dire Dawa Textiles,Guna Trading,0,2,,,,,,,RSSSF,rsssf:ethi00:189,,
 1999-00-0100,1999/00,Fase única,,17,2000-06-06,,Trans Ethiopia,Ethiopian Coffee,1,3,,,,,,,RSSSF,rsssf:ethi00:191,,
 1999-00-0101,1999/00,Fase única,,17,,,Dire Dawa Railway,Muger Cement,1,0,,,,,,,RSSSF,rsssf:ethi00:193,,inferred
-1999-00-0102,1999/00,Fase única,,17,,,Hawassa City,Adama City,,,,,wo,,,,RSSSF,rsssf:ethi00:194,,vitória do Hawassa City sem placar conhecido (a página diz só quem venceu); inferred
+1999-00-0102,1999/00,Fase única,,17,,,Hawassa City,Adama City,,,,,vit_m,,,,RSSSF,rsssf:ethi00:194,,vitória do Hawassa City sem placar conhecido (a página diz só quem venceu); inferred
 1999-00-0103,1999/00,Fase única,,18,2000-05-17,,Saint George,Muger Cement,4,2,,,,,,,RSSSF,rsssf:ethi00:198,,
 1999-00-0104,1999/00,Fase única,,18,2000-05-17,,Dire Dawa Railway,Ethio Electric,0,3,,,,,,,RSSSF,rsssf:ethi00:199,,
 1999-00-0105,1999/00,Fase única,,18,2000-05-17,,Dire Dawa Textiles,Ethiopia Medhin,2,5,,,,,,,RSSSF,rsssf:ethi00:200,,
@@ -276,13 +276,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-00-0117,1999/00,Fase única,,20,,,Commercial Bank of Ethiopia,Guna Trading,1,1,,,,,,,RSSSF,rsssf:ethi00:224,,
 1999-00-0118,1999/00,Fase única,,20,2000-06-13,,Dire Dawa Textiles,Ethiopian Coffee,0,1,,,,,,,RSSSF,rsssf:ethi00:226,,
 1999-00-0119,1999/00,Fase única,,20,2000-06-18,,Muger Cement,Hawassa City,2,1,,,,,,,RSSSF,rsssf:ethi00:228,,
-1999-00-0120,1999/00,Fase única,,20,,,Dire Dawa Railway,Trans Ethiopia,,,,,wo,,,,RSSSF,rsssf:ethi00:230,,vitória do Trans Ethiopia sem placar conhecido (a página diz só quem venceu); inferred
+1999-00-0120,1999/00,Fase única,,20,,,Dire Dawa Railway,Trans Ethiopia,,,,,vit_v,,,,RSSSF,rsssf:ethi00:230,,vitória do Trans Ethiopia sem placar conhecido (a página diz só quem venceu); inferred
 1999-00-0121,1999/00,Fase única,,21,,,Commercial Bank of Ethiopia,Ethiopia Medhin,1,1,,,,,,,RSSSF,rsssf:ethi00:234,,
 1999-00-0122,1999/00,Fase única,,21,2000-06-04,,Trans Ethiopia,Muger Cement,0,0,,,,,,,RSSSF,rsssf:ethi00:236,,
 1999-00-0123,1999/00,Fase única,,21,2000-06-06,,Hawassa City,Ethio Electric,1,2,,,,,,,RSSSF,rsssf:ethi00:238,,
 1999-00-0124,1999/00,Fase única,,21,2000-06-18,,Saint George,Ethiopian Coffee,2,0,,,,,,,RSSSF,rsssf:ethi00:240,,
 1999-00-0125,1999/00,Fase única,,21,2000-06-18,,Dire Dawa Railway,Guna Trading,1,0,,,,,,,RSSSF,rsssf:ethi00:241,,
-1999-00-0126,1999/00,Fase única,,21,,,Adama City,Dire Dawa Textiles,,,,,wo,,,,RSSSF,rsssf:ethi00:243,,vitória do Adama City sem placar conhecido (a página diz só quem venceu); inferred
+1999-00-0126,1999/00,Fase única,,21,,,Adama City,Dire Dawa Textiles,,,,,vit_m,,,,RSSSF,rsssf:ethi00:243,,vitória do Adama City sem placar conhecido (a página diz só quem venceu); inferred
 1999-00-0127,1999/00,Fase única,,22,2000-05-17,,Adama City,Ethiopian Coffee,1,1,,,,,,,RSSSF,rsssf:ethi00:247,,
 1999-00-0128,1999/00,Fase única,,22,2000-06-21,,Dire Dawa Railway,Ethiopia Medhin,2,1,,,,,,,RSSSF,rsssf:ethi00:249,,
 1999-00-0129,1999/00,Fase única,,22,2000-06-21,,Trans Ethiopia,Ethio Electric,0,2,,,,,,,RSSSF,rsssf:ethi00:250,,
@@ -586,21 +586,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0144,2001/02,Fase única,,21,2002-04-03,,Wonji Sugar,Saint George,0,1,,,,,,,RSSSF,rsssf:ethi02:252,,
 2001-02-0145,2001/02,Fase única,,21,2002-04-03,,Dire Dawa Railway,Guna Trading,0,0,,,,,,,RSSSF,rsssf:ethi02:253,,
 2001-02-0146,2001/02,Fase única,,21,2002-04-03,,Commercial Bank of Ethiopia,Muger Cement,4,1,,,,,,,RSSSF,rsssf:ethi02:254,,
-2001-02-0147,2001/02,Fase única,,21,,,Trans Ethiopia,Hawassa City,,,,,wo,,,,RSSSF,rsssf:ethi02:256,,vitória do Trans Ethiopia sem placar conhecido (a página diz só quem venceu)
+2001-02-0147,2001/02,Fase única,,21,,,Trans Ethiopia,Hawassa City,,,,,vit_m,,,,RSSSF,rsssf:ethi02:256,,vitória do Trans Ethiopia sem placar conhecido (a página diz só quem venceu)
 2001-02-0148,2001/02,Fase única,,22,2002-04-06,,Ethio Electric,Hawassa City,5,0,,,,,,,RSSSF,rsssf:ethi02:260,,
 2001-02-0149,2001/02,Fase única,,22,2002-04-06,,Nyala,Wonji Sugar,1,0,,,,,,,RSSSF,rsssf:ethi02:261,,
 2001-02-0150,2001/02,Fase única,,22,2002-04-07,,Ethiopia Medhin,Arba Minch City,3,1,,,,,,,RSSSF,rsssf:ethi02:263,,
 2001-02-0151,2001/02,Fase única,,22,2002-04-07,,Saint George,Muger Cement,2,3,,,,,,,RSSSF,rsssf:ethi02:264,,
 2001-02-0152,2001/02,Fase única,,22,2002-04-07,,Adama City,Guna Trading,1,1,,,,,,,RSSSF,rsssf:ethi02:265,,
 2001-02-0153,2001/02,Fase única,,22,2002-04-07,,Trans Ethiopia,Commercial Bank of Ethiopia,0,0,,,,,,,RSSSF,rsssf:ethi02:266,,
-2001-02-0154,2001/02,Fase única,,22,,,Dire Dawa Railway,Ethiopian Coffee,,,,,wo,,,,RSSSF,rsssf:ethi02:268,,vitória do Ethiopian Coffee sem placar conhecido (a página diz só quem venceu); by 1 goal?
+2001-02-0154,2001/02,Fase única,,22,,,Dire Dawa Railway,Ethiopian Coffee,,,,,vit_v,,,,RSSSF,rsssf:ethi02:268,,vitória do Ethiopian Coffee sem placar conhecido (a página diz só quem venceu); by 1 goal?
 2001-02-0155,2001/02,Fase única,,23,2002-04-17,,Guna Trading,Ethio Electric,1,0,,,,,,,RSSSF,rsssf:ethi02:272,,
 2001-02-0156,2001/02,Fase única,,23,2002-04-17,,Adama City,Ethiopian Coffee,1,2,,,,,,,RSSSF,rsssf:ethi02:273,,
 2001-02-0157,2001/02,Fase única,,23,2002-04-17,,Saint George,Trans Ethiopia,2,0,,,,,,,RSSSF,rsssf:ethi02:274,,
-2001-02-0158,2001/02,Fase única,,23,,,Ethiopia Medhin,Wonji Sugar,,,,,wo,,,,RSSSF,rsssf:ethi02:276,,vitória do Ethiopia Medhin sem placar conhecido (a página diz só quem venceu); by 1 goal?
-2001-02-0159,2001/02,Fase única,,23,,,Dire Dawa Railway,Arba Minch City,,,,,wo,,,,RSSSF,rsssf:ethi02:277,,vitória do Dire Dawa Railway sem placar conhecido (a página diz só quem venceu); by 6 goals?
-2001-02-0160,2001/02,Fase única,,23,,,Nyala,Muger Cement,,,,,wo,,,,RSSSF,rsssf:ethi02:278,,vitória do Muger Cement sem placar conhecido (a página diz só quem venceu); by 1 goal?
-2001-02-0161,2001/02,Fase única,,23,,,Hawassa City,Commercial Bank of Ethiopia,,,,,wo,,,,RSSSF,rsssf:ethi02:279,,vitória do Hawassa City sem placar conhecido (a página diz só quem venceu); by 1 goal?
+2001-02-0158,2001/02,Fase única,,23,,,Ethiopia Medhin,Wonji Sugar,,,,,vit_m,,,,RSSSF,rsssf:ethi02:276,,vitória do Ethiopia Medhin sem placar conhecido (a página diz só quem venceu); by 1 goal?
+2001-02-0159,2001/02,Fase única,,23,,,Dire Dawa Railway,Arba Minch City,,,,,vit_m,,,,RSSSF,rsssf:ethi02:277,,vitória do Dire Dawa Railway sem placar conhecido (a página diz só quem venceu); by 6 goals?
+2001-02-0160,2001/02,Fase única,,23,,,Nyala,Muger Cement,,,,,vit_v,,,,RSSSF,rsssf:ethi02:278,,vitória do Muger Cement sem placar conhecido (a página diz só quem venceu); by 1 goal?
+2001-02-0161,2001/02,Fase única,,23,,,Hawassa City,Commercial Bank of Ethiopia,,,,,vit_m,,,,RSSSF,rsssf:ethi02:279,,vitória do Hawassa City sem placar conhecido (a página diz só quem venceu); by 1 goal?
 2001-02-0162,2001/02,Fase única,,24,2002-04-21,,Hawassa City,Saint George,0,2,,,,,,,RSSSF,rsssf:ethi02:283,,
 2001-02-0163,2001/02,Fase única,,24,2002-04-21,,Guna Trading,Ethiopian Coffee,0,1,,,,,,,RSSSF,rsssf:ethi02:284,,
 2001-02-0164,2001/02,Fase única,,24,2002-04-21,,Commercial Bank of Ethiopia,Ethio Electric,0,2,,,,,,,RSSSF,rsssf:ethi02:285,,
@@ -608,13 +608,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0166,2001/02,Fase única,,24,2002-04-21,,Dire Dawa Railway,Wonji Sugar,4,1,,,,,,,RSSSF,rsssf:ethi02:287,,
 2001-02-0167,2001/02,Fase única,,24,2002-04-21,,Muger Cement,Ethiopia Medhin,1,0,,,,,,,RSSSF,rsssf:ethi02:288,,
 2001-02-0168,2001/02,Fase única,,24,,,Adama City,Arba Minch City,,,,,emp,,,,RSSSF,rsssf:ethi02:290,,empate sem placar conhecido (a página diz só que foi empate)
-2001-02-0169,2001/02,Fase única,,25,2002-04-28,,Commercial Bank of Ethiopia,Saint George,,,,,wo,,,,RSSSF,rsssf:ethi02:293,,vitória do Saint George sem placar conhecido (a página diz só quem venceu)
-2001-02-0170,2001/02,Fase única,,25,2002-04-28,,Trans Ethiopia,Ethiopia Medhin,,,,,wo,,,,RSSSF,rsssf:ethi02:294,,vitória do Ethiopia Medhin sem placar conhecido (a página diz só quem venceu)
+2001-02-0169,2001/02,Fase única,,25,2002-04-28,,Commercial Bank of Ethiopia,Saint George,,,,,vit_v,,,,RSSSF,rsssf:ethi02:293,,vitória do Saint George sem placar conhecido (a página diz só quem venceu)
+2001-02-0170,2001/02,Fase única,,25,2002-04-28,,Trans Ethiopia,Ethiopia Medhin,,,,,vit_v,,,,RSSSF,rsssf:ethi02:294,,vitória do Ethiopia Medhin sem placar conhecido (a página diz só quem venceu)
 2001-02-0171,2001/02,Fase única,,25,2002-04-28,,Ethiopian Coffee,Ethio Electric,1,0,,,,,,,RSSSF,rsssf:ethi02:295,,
-2001-02-0172,2001/02,Fase única,,25,2002-04-28,,Hawassa City,Nyala,,,,,wo,,,,RSSSF,rsssf:ethi02:296,,vitória do Hawassa City sem placar conhecido (a página diz só quem venceu)
+2001-02-0172,2001/02,Fase única,,25,2002-04-28,,Hawassa City,Nyala,,,,,vit_m,,,,RSSSF,rsssf:ethi02:296,,vitória do Hawassa City sem placar conhecido (a página diz só quem venceu)
 2001-02-0173,2001/02,Fase única,,25,2002-04-28,,Guna Trading,Arba Minch City,,,,,emp,,,,RSSSF,rsssf:ethi02:297,,empate sem placar conhecido (a página diz só que foi empate)
-2001-02-0174,2001/02,Fase única,,25,2002-04-28,,Muger Cement,Dire Dawa Railway,,,,,wo,,,,RSSSF,rsssf:ethi02:298,,vitória do Muger Cement sem placar conhecido (a página diz só quem venceu)
-2001-02-0175,2001/02,Fase única,,25,2002-04-28,,Wonji Sugar,Adama City,,,,,wo,,,,RSSSF,rsssf:ethi02:299,,vitória do Adama City sem placar conhecido (a página diz só quem venceu)
+2001-02-0174,2001/02,Fase única,,25,2002-04-28,,Muger Cement,Dire Dawa Railway,,,,,vit_m,,,,RSSSF,rsssf:ethi02:298,,vitória do Muger Cement sem placar conhecido (a página diz só quem venceu)
+2001-02-0175,2001/02,Fase única,,25,2002-04-28,,Wonji Sugar,Adama City,,,,,vit_v,,,,RSSSF,rsssf:ethi02:299,,vitória do Adama City sem placar conhecido (a página diz só quem venceu)
 2001-02-0176,2001/02,Fase única,,26,2002-05-05,,Ethiopian Coffee,Arba Minch City,2,1,,,,,,,RSSSF,rsssf:ethi02:302,,
 2001-02-0177,2001/02,Fase única,,26,2002-05-05,,Nyala,Commercial Bank of Ethiopia,4,3,,,,,,,RSSSF,rsssf:ethi02:303,,
 2001-02-0178,2001/02,Fase única,,26,2002-05-05,,Hawassa City,Ethiopia Medhin,2,1,,,,,,,RSSSF,rsssf:ethi02:304,,
@@ -741,10 +741,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0117,2002/03,Fase única,,17,2003-03-02,,Muger Cement,Commercial Bank of Ethiopia,0,0,,,,,,,RSSSF,rsssf:ethi03:214,,
 2002-03-0118,2002/03,Fase única,,17,2003-03-02,,Hawassa City,Trans Ethiopia,1,0,,,,,,,RSSSF,rsssf:ethi03:215,,
 2002-03-0119,2002/03,Fase única,,17,2003-03-09,,Saint George,Ethiopia Medhin,0,0,,,,,,,RSSSF,rsssf:ethi03:217,,
-2002-03-0120,2002/03,Fase única,,18,2003-04-23,,Commercial Bank of Ethiopia,Ethio Electric,,,,,wo,,,,RSSSF,rsssf:ethi03:221,,vitória do Ethio Electric sem placar conhecido (a página diz só quem venceu); reported 0-0
+2002-03-0120,2002/03,Fase única,,18,2003-04-23,,Commercial Bank of Ethiopia,Ethio Electric,,,,,vit_v,,,,RSSSF,rsssf:ethi03:221,,vitória do Ethio Electric sem placar conhecido (a página diz só quem venceu); reported 0-0
 2002-03-0121,2002/03,Fase única,,18,2003-04-23,,Trans Ethiopia,Saint George,1,2,,,,,,,RSSSF,rsssf:ethi03:222,,
 2002-03-0122,2002/03,Fase única,,18,2003-04-23,,Dire Dawa Railway,Harar Beer,,,,,emp,,,,RSSSF,rsssf:ethi03:223,,empate sem placar conhecido (a página diz só que foi empate); reported 1-0
-2002-03-0123,2002/03,Fase única,,18,2003-04-23,,Adama City,Hawassa City,,,,,wo,,,,RSSSF,rsssf:ethi03:224,,vitória do Hawassa City sem placar conhecido (a página diz só quem venceu); reported 2-2
+2002-03-0123,2002/03,Fase única,,18,2003-04-23,,Adama City,Hawassa City,,,,,vit_v,,,,RSSSF,rsssf:ethi03:224,,vitória do Hawassa City sem placar conhecido (a página diz só quem venceu); reported 2-2
 2002-03-0124,2002/03,Fase única,,18,2003-04-23,,Arba Minch City,Berhanena Selam,1,1,,,,,,,RSSSF,rsssf:ethi03:225,,
 2002-03-0125,2002/03,Fase única,,18,,,Ethiopia Medhin,Nyala,4,1,,,,,,,RSSSF,rsssf:ethi03:227,,
 2002-03-0126,2002/03,Fase única,,18,,,Ethiopian Coffee,Muger Cement,2,0,,,,,,,RSSSF,rsssf:ethi03:228,,
@@ -1937,7 +1937,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0240,2009/10,Fase única,,27,2010-04-25,,Metehara Sugar,Dedebit,2,1,,,,,,,RSSSF,rsssf:ethi2010:402,,
 2009-10-0241,2009/10,Fase única,,27,2010-04-25,,Meta Abo Brewery,Southern Police de Hawassa,1,0,,,,,,,RSSSF,rsssf:ethi2010:403,,
 2009-10-0242,2009/10,Fase única,,27,2010-04-25,,Commercial Bank of Ethiopia,Mekelakeya,1,1,,,,,,,RSSSF,rsssf:ethi2010:404,,
-2009-10-0243,2009/10,Fase única,,27,,,Harar Beer,Sidama Coffee,,,,,wo,,,,RSSSF,rsssf:ethi2010:406,,vitória do Harar Beer sem placar conhecido (a página diz só quem venceu); by 1 goal
+2009-10-0243,2009/10,Fase única,,27,,,Harar Beer,Sidama Coffee,,,,,vit_m,,,,RSSSF,rsssf:ethi2010:406,,vitória do Harar Beer sem placar conhecido (a página diz só quem venceu); by 1 goal
 2009-10-0244,2009/10,Fase única,,28,2010-04-28,,Trans Ethiopia,Ethiopian Coffee,0,1,,,,,,,RSSSF,rsssf:ethi2010:410,,
 2009-10-0245,2009/10,Fase única,,28,2010-04-29,,Dire Dawa City,Hawassa City,2,0,,,,,,,RSSSF,rsssf:ethi2010:412,,
 2009-10-0246,2009/10,Fase única,,28,2010-04-29,,Harar Beer,Muger Cement,0,0,,,,,,,RSSSF,rsssf:ethi2010:413,,

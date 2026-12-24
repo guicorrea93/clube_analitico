@@ -84,7 +84,12 @@ def preparar(e: Edicao) -> dict:
     for jg in jogos:
         c = CORRIGE.get((e.temporada, jg["j"].texto))
         if c:
-            jg.update({k: v for k, v in c.items() if k not in ("motivo", "data", "nota", "oficial")})
+            jg.update({k: v for k, v in c.items() if k not in ("motivo", "data", "nota", "oficial", "obs", "inverte")})
+            if c.get("inverte"):   # mando invertido na página: mandante, visitante e placar trocados (no jogo lido também)
+                x = jg["j"]
+                jg["m"], jg["v"], jg["gm"], jg["gv"] = jg["v"], jg["m"], jg["gv"], jg["gm"]
+                x.mandante, x.visitante, x.gm, x.gv = x.visitante, x.mandante, x.gv, x.gm
+                x.gm_of, x.gv_of, x.pen_m, x.pen_v = x.gv_of, x.gm_of, x.pen_v, x.pen_m
             if c.get("oficial", 0) is None:   # resultado dado que não valeu: fica o placar de campo
                 jg["j"].gm_of = jg["j"].gv_of = None
                 jg["j"].especial = jg["esp"] = ""

@@ -56,6 +56,10 @@ _CIDADES = (r"Dakar|Thi[èe]s|Saint[- ]Louis|St\.? Louis|Ziguinchor|Kaolack|Loug
             r"S[ée]dhiou|Matam|Fatick|Kédougou|K[ée]dougou|Yoff|Grand Dakar|Medina|Déni Biram Ndao|Sangalkam")
 
 
+# primeira linha de uma escalação: "[Clube: Jogador, Jogador, ..." (a nota "[NB: ..." não)
+_RE_ESCALACAO = re.compile(r"^\s*\[(?!NB\b|N\.B\.)[A-Z][^\]\[:\d]{1,30}:\s")
+
+
 @lru_cache(maxsize=None)
 def linhas(pagina: str) -> tuple[str, ...]:
     """Texto puro da página, com os erros de digitação corrigidos (explicacoes.CONSERTA_TEXTO, cada um com o motivo) e
@@ -66,8 +70,18 @@ def linhas(pagina: str) -> tuple[str, ...]:
     modo, pos = "", 0
     anulado = False
     fase2 = False
+    escalacao = False
     for l in ls:
         l = l.replace("\t", "    ")
+        # escalação das finais ("[AS Douanes: Issa Ndiaye, Mor Diouf, ...", várias linhas até o "]"; 2008 e 2009): o leitor
+        # comum a juntava aos autores do jogo (a final de 2008 ficava sem os 3 autores, as de 2009 com a escalação no texto
+        # dos gols; SEN1-027). Sai da leitura até o "]" (ou a linha em branco); a linha fica vazia para não mudar a numeração
+        if escalacao and not l.strip():
+            escalacao = False
+        if escalacao or (_RE_ESCALACAO.match(l) and l.count(",") >= 2):
+            escalacao = "]" not in l
+            saida.append("")
+            continue
         # grupos da 2ª fase ("Final Stage" / "Super Division" / "Championship Playoff" com "Group 1", "Group 2"): o leitor
         # comum volta à 1ª fase num "Group 1" depois da fase final (nas outras ligas ela é mata-mata); com o parêntese o
         # título fica na fase em vigor
@@ -335,6 +349,10 @@ def ler(e: Edicao) -> tuple[list[rsssf_africa.Jogo], list[rsssf_africa.Tabela]]:
         j, t = rsssf_africa.ler(trecho, e.ano_inicio, e.ano_fim, fases=e.fases + FASES, ignorar=IGNORAR)
         for x in j:
             x.texto = f"{pagina}:{x.linha}"
+            # as páginas não dão rodada às finais e ao jogo do 3º lugar ("Championship Final", "Final", "Third Place
+            # Match"): a rodada herdada da 1ª fase sai (SEN1-012)
+            if x.fase in ("Final", "Jogos de classificação"):
+                x.rodada = None
         if pagina in AUTORES_EM_COLUNA:
             _autores_em_coluna(j, pagina)
             if e.temporada in GRUPO_PELA_TABELA and x.fase == "":

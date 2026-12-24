@@ -17,7 +17,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1974,1,ASEC Mimosas,,,,,,,,,campeao,lista de campeões da RSSSF (ivochamp.html),
 1975,1,ASEC Mimosas,,,,,,,,,campeao,lista de campeões da RSSSF (ivochamp.html),
 1976,1,SC Gagnoa,,,,,,,,,campeao,lista de campeões da RSSSF (ivochamp.html),
-1976,2,Gonfreville Alliance de Bouaké,,,,,,,,,vice,lista de campeões da RSSSF (ivochamp.html),
+1976,2,Alliance Bouaké,,,,,,,,,vice,lista de campeões da RSSSF (ivochamp.html),nome na época: Gonfreville Alliance de Bouaké (lista de campeões da RSSSF; D-77 a)
 1977,1,Africa Sports,,,,,,,,,campeao,lista de campeões da RSSSF (ivochamp.html),
 1978,1,Africa Sports,,,,,,,,,campeao,lista de campeões da RSSSF (ivochamp.html),
 1979,1,Stella Club d'Adjamé,,,,,,,,,campeao,lista de campeões da RSSSF (ivochamp.html),
@@ -75,6 +75,21 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1991,16,AS Indenié,30,4,9,17,15,43,17,0,,"RSSSF (ivo91, linha 15)",
 1992,1,ASEC Mimosas,,,,,,,,,campeao,lista de campeões da RSSSF (ivochamp.html),
 1993,1,ASEC Mimosas,,,,,,,,,campeao,lista de campeões da RSSSF (ivochamp.html),
+1993,2,Africa Sports,,,,,,,,,,"RSSSF (ivo93, participantes da fase final)",fase final (ordem desconhecida: a página só dá os participantes)
+1993,3,ASC Bouaké,,,,,,,,,,"RSSSF (ivo93, participantes da fase final)",fase final (ordem desconhecida: a página só dá os participantes)
+1993,4,Sabé Sports,,,,,,,,,,"RSSSF (ivo93, participantes da fase final)",fase final (ordem desconhecida: a página só dá os participantes)
+1993,5,Sacraboutou Sports,,,,,,,,,,"RSSSF (ivo93, participantes da fase final)",fase final (ordem desconhecida: a página só dá os participantes)
+1993,6,SC Gagnoa,,,,,,,,,,"RSSSF (ivo93, participantes da fase final)",fase final (ordem desconhecida: a página só dá os participantes)
+1993,7,SOA,,,,,,,,,,"RSSSF (ivo93, participantes da fase final)",fase final (ordem desconhecida: a página só dá os participantes)
+1993,8,Stella Club d'Adjamé,,,,,,,,,,"RSSSF (ivo93, participantes da fase final)",fase final (ordem desconhecida: a página só dá os participantes)
+1993,9,Abidjan Université Club,,,,,,,,,,"RSSSF (ivo93, participantes da 1ª fase)",eliminado na 1ª fase (ordem desconhecida: a página só dá os participantes)
+1993,10,Alliance Bouaké,,,,,,,,,,"RSSSF (ivo93, participantes da 1ª fase)",eliminado na 1ª fase (ordem desconhecida: a página só dá os participantes)
+1993,11,AS Denguélé,,,,,,,,,,"RSSSF (ivo93, participantes da 1ª fase)",eliminado na 1ª fase (ordem desconhecida: a página só dá os participantes)
+1993,12,AS Indenié,,,,,,,,,,"RSSSF (ivo93, participantes da 1ª fase)",eliminado na 1ª fase (ordem desconhecida: a página só dá os participantes)
+1993,13,Djibetade Tabou,,,,,,,,,,"RSSSF (ivo93, participantes da 1ª fase)",eliminado na 1ª fase (ordem desconhecida: a página só dá os participantes)
+1993,14,Rio Sports d'Anyama,,,,,,,,,,"RSSSF (ivo93, participantes da 1ª fase)",eliminado na 1ª fase (ordem desconhecida: a página só dá os participantes)
+1993,15,Séwé Sport,,,,,,,,,,"RSSSF (ivo93, participantes da 1ª fase)",eliminado na 1ª fase (ordem desconhecida: a página só dá os participantes)
+1993,16,Stade d'Abidjan,,,,,,,,,,"RSSSF (ivo93, participantes da 1ª fase)",eliminado na 1ª fase (ordem desconhecida: a página só dá os participantes)
 1994,1,ASEC Mimosas,10,9,0,1,32,7,18,0,campeao,"RSSSF (ivo94, linha 20)",
 1994,2,Africa Sports,10,9,0,1,27,7,18,0,vice,"RSSSF (ivo94, linha 20)",
 1994,3,SOA,10,3,3,4,13,19,9,0,,"RSSSF (ivo94, linha 20)",
@@ -94,16 +109,16 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1997,4,Issia Wazi,10,2,4,4,13,14,10,0,,"RSSSF (ivo97, linha 322)",
 1997,5,Stade d'Abidjan,10,2,4,4,17,26,10,0,,"RSSSF (ivo97, linha 322)",
 1997,6,Sabé Sports,10,2,2,6,10,24,8,0,,"RSSSF (ivo97, linha 322)",
-1997,7,FC Man,14,6,5,3,12,9,23,0,,calculada (fora das tabelas publicadas),
-1997,8,AS Indenié,14,6,4,4,10,6,22,0,,calculada (fora das tabelas publicadas),
-1997,9,Séwé Sport,14,4,6,4,10,4,18,0,,calculada (fora das tabelas publicadas),
-1997,10,Stella Club d'Adjamé,14,5,2,7,9,11,17,0,,calculada (fora das tabelas publicadas),
-1997,11,ASC Bouaké,14,4,4,6,4,8,16,0,,calculada (fora das tabelas publicadas),
-1997,12,USC Bassam,14,4,3,7,5,4,15,0,rebaixado,calculada (fora das tabelas publicadas),
-1997,13,SC Gagnoa,14,3,5,6,6,17,14,0,,calculada (fora das tabelas publicadas),
-1997,14,Réveil Club de Daloa,14,1,9,4,4,9,12,0,rebaixado,calculada (fora das tabelas publicadas),
-1997,15,AS Oumé,14,2,3,9,5,16,9,0,rebaixado,calculada (fora das tabelas publicadas),
-1997,16,Lazer,14,0,3,11,1,23,3,0,rebaixado,calculada (fora das tabelas publicadas),
+1997,7,FC Man,,,,,,,23,,,"RSSSF (ivo97, linha 34; lista do grupo B, classificação parcial)","1ª fase, grupo B (4º): só a posição, os pontos e o saldo (+2) na página"
+1997,8,AS Indenié,,,,,,,22,,,"RSSSF (ivo97, linha 35; lista do grupo B, classificação parcial)","1ª fase, grupo B (5º): só a posição, os pontos e o saldo (+3) na página"
+1997,9,Stella Club d'Adjamé,,,,,,,17,,,"RSSSF (ivo97, linha 36; lista do grupo B, classificação parcial)","1ª fase, grupo B (6º): só a posição, os pontos e o saldo (-5) na página"
+1997,10,Séwé Sport,,,,,,,16,,,"RSSSF (ivo97, linha 21; lista do grupo A, classificação parcial)","1ª fase, grupo A (4º): só a posição, os pontos e o saldo (+3) na página"
+1997,11,ASC Bouaké,,,,,,,16,,,"RSSSF (ivo97, linha 22; lista do grupo A, classificação parcial)","1ª fase, grupo A (5º): só a posição, os pontos e o saldo (-4) na página"
+1997,12,JS Bassam,,,,,,,15,,rebaixado,"RSSSF (ivo97, linha 38; lista do grupo B, classificação parcial)","1ª fase, grupo B (7º): só a posição, os pontos e o saldo (-1) na página"
+1997,13,SC Gagnoa,,,,,,,14,,,"RSSSF (ivo97, linha 23; lista do grupo A, classificação parcial)","1ª fase, grupo A (6º): só a posição, os pontos e o saldo (-13) na página"
+1997,14,Réveil Club de Daloa,,,,,,,13,,rebaixado,"RSSSF (ivo97, linha 25; lista do grupo A, classificação parcial)","1ª fase, grupo A (7º): só a posição, os pontos e o saldo (-3) na página"
+1997,15,AS Oumé,,,,,,,9,,rebaixado,"RSSSF (ivo97, linha 26; lista do grupo A, classificação parcial)","1ª fase, grupo A (8º): só a posição, os pontos e o saldo (-13) na página"
+1997,16,Lazer,,,,,,,,,rebaixado,"RSSSF (ivo97, linha 39; lista do grupo B, classificação parcial)","1ª fase, grupo B (8º): desistiu (""withdrew"")"
 1998,1,ASEC Mimosas,10,7,3,0,19,2,24,0,campeao,"RSSSF (ivo98, linha 309)",
 1998,2,FC Man,10,4,4,2,12,10,16,0,vice,"RSSSF (ivo98, linha 309)",
 1998,3,Africa Sports,10,3,4,3,10,10,13,0,,"RSSSF (ivo98, linha 309)",
@@ -113,8 +128,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1998,7,Stade d'Abidjan,14,5,7,2,18,13,22,0,,"RSSSF (ivo98, linha 30)",
 1998,8,Issia Wazi,14,5,5,4,17,10,20,0,,"RSSSF (ivo98, linha 16)",
 1998,9,Séwé Sport,14,5,4,5,15,17,19,0,,"RSSSF (ivo98, linha 16)",
-1998,10,AS Indenié,14,4,3,7,11,23,15,0,,"RSSSF (ivo98, linha 30)",
-1998,11,Rio Sports d'Anyama,14,4,4,6,15,18,16,0,,"RSSSF (ivo98, linha 16)",
+1998,10,Rio Sports d'Anyama,14,4,4,6,15,18,16,0,,"RSSSF (ivo98, linha 16)",
+1998,11,AS Indenié,14,4,3,7,11,23,15,0,,"RSSSF (ivo98, linha 30)",
 1998,12,SC Gagnoa,14,3,5,6,12,16,14,0,,"RSSSF (ivo98, linha 30)",
 1998,13,Stella Club d'Adjamé,14,2,5,7,12,22,11,0,,"RSSSF (ivo98, linha 16)",
 1998,14,CO Korhogo,14,2,4,8,11,22,10,0,,"RSSSF (ivo98, linha 30)",
@@ -126,23 +141,23 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1999,4,USC Bassam,10,3,1,6,8,21,10,0,,"RSSSF (ivo99, linha 444)",
 1999,5,CO Korhogo,10,2,1,7,8,26,7,0,,"RSSSF (ivo99, linha 444)",
 1999,6,Sabé Sports,10,0,2,8,7,21,2,0,,"RSSSF (ivo99, linha 444)",
-1999,7,RFC Daoukro,17,7,5,5,16,18,26,0,,calculada (fora das tabelas publicadas),
-1999,8,SOA,17,7,4,6,20,13,25,0,,calculada (fora das tabelas publicadas),
-1999,9,Stella Club d'Adjamé,16,6,7,3,9,10,25,0,,calculada (fora das tabelas publicadas),
-1999,10,Séwé Sport,18,6,6,6,22,19,24,0,,calculada (fora das tabelas publicadas),
-1999,11,ASC Bouaké,17,6,4,7,12,17,22,0,,calculada (fora das tabelas publicadas),
-1999,12,Satellite FC,17,6,3,8,20,14,21,0,,calculada (fora das tabelas publicadas),
-1999,13,Alliance Bouaké,17,6,2,9,14,24,20,0,,calculada (fora das tabelas publicadas),
-1999,14,FC Man,16,3,7,6,11,16,16,0,,calculada (fora das tabelas publicadas),
-1999,15,Réveil Club de Daloa,17,3,7,7,10,10,16,0,rebaixado,calculada (fora das tabelas publicadas),
-1999,16,AS Indenié,17,5,0,12,7,16,15,0,rebaixado,calculada (fora das tabelas publicadas),
-1999,17,AS Oumé,17,3,6,8,7,17,15,0,rebaixado,calculada (fora das tabelas publicadas),
-1999,18,SC Gagnoa,16,3,4,9,7,18,13,0,rebaixado,calculada (fora das tabelas publicadas),
-1999,19,Issia Wazi,17,1,9,7,5,14,12,0,rebaixado,calculada (fora das tabelas publicadas),
-1999,20,Rio Sports d'Anyama,17,1,6,10,7,24,9,0,rebaixado,calculada (fora das tabelas publicadas),
+1999,7,Séwé Sport,,,,,,,27,,,"RSSSF (ivo99, linha 20; lista do grupo A, classificação parcial)","1ª fase, grupo A (4º): só a posição, os pontos e o saldo (+3) na página"
+1999,8,SOA,,,,,,,,,,"RSSSF (ivo99, linha 38; lista do grupo B, classificação parcial)","1ª fase, grupo B (4º): só a posição na página (faltam resultados demais para a tabela)"
+1999,9,RFC Daoukro,,,,,,,26,,,"RSSSF (ivo99, linha 21; lista do grupo A, classificação parcial)","1ª fase, grupo A (5º): só a posição e os pontos na página (faltam resultados que mudam os pontos)"
+1999,10,Stella Club d'Adjamé,,,,,,,,,,"RSSSF (ivo99, linha 39; lista do grupo B, classificação parcial)","1ª fase, grupo B (5º): só a posição na página (faltam resultados demais para a tabela)"
+1999,11,Alliance Bouaké,,,,,,,20,,,"RSSSF (ivo99, linha 22; lista do grupo A, classificação parcial)","1ª fase, grupo A (6º): só a posição e os pontos na página (faltam resultados que mudam os pontos)"
+1999,12,Satellite FC,,,,,,,,,,"RSSSF (ivo99, linha 40; lista do grupo B, classificação parcial)","1ª fase, grupo B (6º): só a posição na página (faltam resultados demais para a tabela)"
+1999,13,FC Man,,,,,,,16,,,"RSSSF (ivo99, linha 23; lista do grupo A, classificação parcial)","1ª fase, grupo A (7º): só a posição e os pontos na página (faltam resultados que mudam os pontos)"
+1999,14,ASC Bouaké,,,,,,,,,,"RSSSF (ivo99, linha 41; lista do grupo B, classificação parcial)","1ª fase, grupo B (7º): só a posição na página (faltam resultados demais para a tabela)"
+1999,15,AS Indenié,,,,,,,16,,rebaixado,"RSSSF (ivo99, linha 25; lista do grupo A, classificação parcial)","1ª fase, grupo A (8º): só a posição e os pontos na página (faltam resultados que mudam os pontos)"
+1999,16,Issia Wazi,,,,,,,,,rebaixado,"RSSSF (ivo99, linha 43; lista do grupo B, classificação parcial)","1ª fase, grupo B (8º): só a posição na página (faltam resultados demais para a tabela)"
+1999,17,SC Gagnoa,,,,,,,15,,rebaixado,"RSSSF (ivo99, linha 26; lista do grupo A, classificação parcial)","1ª fase, grupo A (9º): só a posição e os pontos na página (faltam resultados que mudam os pontos)"
+1999,18,AS Oumé,,,,,,,,,rebaixado,"RSSSF (ivo99, linha 44; lista do grupo B, classificação parcial)","1ª fase, grupo B (9º): só a posição na página (faltam resultados demais para a tabela)"
+1999,19,Réveil Club de Daloa,,,,,,,13,,rebaixado,"RSSSF (ivo99, linha 27; lista do grupo A, classificação parcial)","1ª fase, grupo A (10º): só a posição e os pontos na página (faltam resultados que mudam os pontos)"
+1999,20,Rio Sports d'Anyama,,,,,,,,,rebaixado,"RSSSF (ivo99, linha 45; lista do grupo B, classificação parcial)","1ª fase, grupo B (10º): só a posição na página (faltam resultados demais para a tabela)"
 2000,1,ASEC Mimosas,10,6,3,1,19,6,21,0,campeao,"RSSSF (ivo00, linha 320)",
-2000,2,Sabé Sports,10,5,1,4,14,10,16,0,vice,"RSSSF (ivo00, linha 320)",
-2000,3,Africa Sports,10,4,4,2,12,8,16,0,,"RSSSF (ivo00, linha 320)",
+2000,2,Africa Sports,10,4,4,2,12,8,16,0,vice,"RSSSF (ivo00, linha 320)","2º pelo desempate do 2º lugar com o Sabé (2-2, 3-0 nos pênaltis, 28/11); os dois com 16 pontos na fase final"
+2000,3,Sabé Sports,10,5,1,4,14,10,16,0,,"RSSSF (ivo00, linha 320)","3º: perdeu o desempate do 2º lugar para o Africa Sports (2-2, 0-3 nos pênaltis, 28/11)"
 2000,4,Stade d'Abidjan,10,4,2,4,14,15,14,0,,"RSSSF (ivo00, linha 320)",
 2000,5,Satellite FC,10,3,4,3,13,12,13,0,,"RSSSF (ivo00, linha 320)",
 2000,6,CO Korhogo,10,0,2,8,5,26,2,0,,"RSSSF (ivo00, linha 320)",
@@ -166,8 +181,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001,8,FC Man,22,6,6,10,22,26,24,0,,"RSSSF (ivo01, linha 14)",
 2001,9,CO Korhogo,22,4,8,10,22,33,20,0,,"RSSSF (ivo01, linha 14)",
 2001,10,CO Bouaflé,22,5,5,12,17,38,20,0,,"RSSSF (ivo01, linha 14)",
-2001,11,Toumodi FC,22,2,6,14,22,44,12,0,rebaixado,"RSSSF (ivo01, linha 14)",
-2001,12,Réveil Club de Daloa,22,3,3,16,19,51,12,0,rebaixado,"RSSSF (ivo01, linha 14)",
+2001,11,Toumodi FC,22,2,6,14,22,44,12,0,,"RSSSF (ivo01, linha 14)",rebaixado em campo; ficou com o aumento da liga para 16 clubes em 2002
+2001,12,Réveil Club de Daloa,22,3,3,16,19,51,12,0,,"RSSSF (ivo01, linha 14)",rebaixado em campo; ficou com o aumento da liga para 16 clubes em 2002
 2002,1,ASEC Mimosas,10,7,1,2,20,8,22,0,campeao,"RSSSF (ivo02, linha 357)",
 2002,2,Jeunesse Club d'Abidjan,10,5,3,2,19,10,18,0,vice,"RSSSF (ivo02, linha 357)",
 2002,3,Satellite FC,10,5,1,4,16,15,16,0,,"RSSSF (ivo02, linha 357)",
@@ -176,11 +191,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2002,6,Africa Sports,10,2,1,7,8,17,7,0,,"RSSSF (ivo02, linha 357)",
 2002,7,Sabé Sports,14,5,4,5,11,12,19,0,,"RSSSF (ivo02, linha 32)",
 2002,8,Toumodi FC,14,5,3,6,13,20,18,0,,"RSSSF (ivo02, linha 17)",
-2002,9,FC Man,14,4,4,6,14,16,16,0,,"RSSSF (ivo02, linha 17)",
-2002,10,CO Bouaflé,14,4,3,7,13,16,15,0,,"RSSSF (ivo02, linha 32)",
-2002,11,RFC Daoukro,14,3,7,4,10,11,16,0,,"RSSSF (ivo02, linha 17)",
-2002,12,Réveil Club de Daloa,14,3,5,6,10,16,14,0,,"RSSSF (ivo02, linha 32)",
-2002,13,Rio Sports d'Anyama,14,4,3,7,16,21,15,0,,"RSSSF (ivo02, linha 17)",
+2002,9,RFC Daoukro,14,3,7,4,10,11,16,0,,"RSSSF (ivo02, linha 17)",
+2002,10,FC Man,14,4,4,6,14,16,16,0,,"RSSSF (ivo02, linha 17)",
+2002,11,CO Bouaflé,14,4,3,7,13,16,15,0,,"RSSSF (ivo02, linha 32)",
+2002,12,Rio Sports d'Anyama,14,4,3,7,16,21,15,0,,"RSSSF (ivo02, linha 17)",
+2002,13,Réveil Club de Daloa,14,3,5,6,10,16,14,0,,"RSSSF (ivo02, linha 32)",
 2002,14,CO Korhogo,14,3,4,7,11,20,13,0,,"RSSSF (ivo02, linha 32)",
 2002,15,ASC Bouaké,14,2,6,6,12,15,12,0,rebaixado,"RSSSF (ivo02, linha 32)",
 2002,16,Alliance Bouaké,14,2,3,9,10,27,9,0,rebaixado,"RSSSF (ivo02, linha 17)",
@@ -191,17 +206,17 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2003,5,Sabé Sports,10,2,3,5,10,20,9,0,,"RSSSF (ivo03, linha 421)",
 2003,6,Satellite FC,10,0,2,8,7,24,2,0,,"RSSSF (ivo03, linha 421)",
 2003,7,Jeunesse Club d'Abidjan,14,6,4,4,21,16,22,0,,"RSSSF (ivo03, linha 65)",
-2003,8,CO Bouaflé,14,5,3,6,17,24,18,0,,"RSSSF (ivo03, linha 47)",
-2003,9,ES Bingerville,14,5,4,5,19,20,19,0,,"RSSSF (ivo03, linha 65)",
-2003,10,FC Man,14,5,2,7,17,24,17,0,,"RSSSF (ivo03, linha 47)",
-2003,11,Réveil Club de Daloa,14,5,2,7,15,18,17,0,,"RSSSF (ivo03, linha 65)",
+2003,8,ES Bingerville,14,5,4,5,19,20,19,0,,"RSSSF (ivo03, linha 65)",
+2003,9,CO Bouaflé,14,5,3,6,17,24,18,0,,"RSSSF (ivo03, linha 47)",
+2003,10,Réveil Club de Daloa,14,5,2,7,15,18,17,0,,"RSSSF (ivo03, linha 65)",
+2003,11,FC Man,14,5,2,7,17,24,17,0,,"RSSSF (ivo03, linha 47)",
 2003,12,CO Korhogo,14,3,4,7,15,26,13,0,,"RSSSF (ivo03, linha 47)",
 2003,13,Rio Sports d'Anyama,14,4,1,9,8,28,13,0,rebaixado,"RSSSF (ivo03, linha 47)",
 2003,14,Toumodi FC,14,2,3,9,9,25,9,0,rebaixado,"RSSSF (ivo03, linha 65)",
 2003,15,RFC Daoukro,14,1,4,9,9,26,7,0,rebaixado,"RSSSF (ivo03, linha 65)",
 2003,16,SOA,14,1,4,9,10,37,7,0,rebaixado,"RSSSF (ivo03, linha 47)",
 2004,1,ASEC Mimosas,26,21,5,0,60,7,68,0,campeao,"RSSSF (ivo04, linha 18)",
-2004,2,Africa Sports,26,15,9,2,38,16,48,-6,vice,"RSSSF (ivo04, linha 18)",punição/bônus de pontos (tabela publicada)
+2004,2,Africa Sports,26,15,9,2,38,16,48,-6,vice,"RSSSF (ivo04, linha 18)",-6 pts por decisão da FIFA (salário não pago do ex-técnico suíço Christian Zermatten)
 2004,3,Stella Club d'Adjamé,26,11,10,5,32,21,43,0,,"RSSSF (ivo04, linha 18)",
 2004,4,Jeunesse Club d'Abidjan,26,8,11,7,34,25,35,0,,"RSSSF (ivo04, linha 18)",
 2004,5,Sabé Sports,26,8,11,7,21,18,35,0,,"RSSSF (ivo04, linha 18)",
@@ -447,8 +462,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2020/21,7,Bouaké FC,12,3,5,4,8,8,14,0,,"RSSSF (ivo2021, linha 43)",
 2020/21,8,SC Gagnoa,12,3,4,5,12,13,13,0,,"RSSSF (ivo2021, linha 32)",
 2020/21,9,SOL FC,12,3,4,5,10,11,13,0,,"RSSSF (ivo2021, linha 43)",
-2020/21,10,USC Bassam,12,2,6,4,12,14,12,0,,"RSSSF (ivo2021, linha 32)",
-2020/21,11,Stella Club d'Adjamé,12,4,1,7,11,20,13,0,,"RSSSF (ivo2021, linha 43)",
+2020/21,10,Stella Club d'Adjamé,12,4,1,7,11,20,13,0,,"RSSSF (ivo2021, linha 43)",
+2020/21,11,USC Bassam,12,2,6,4,12,14,12,0,,"RSSSF (ivo2021, linha 32)",
 2020/21,12,AS Indenié,12,2,6,4,8,10,12,0,,"RSSSF (ivo2021, linha 32)",
 2020/21,13,Africa Sports,12,2,5,5,10,16,11,0,rebaixado,"RSSSF (ivo2021, linha 32)",
 2020/21,14,AS Tanda,12,3,1,8,8,15,10,0,rebaixado,"RSSSF (ivo2021, linha 43)",
@@ -490,14 +505,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2023/24,6,Zoman FC,30,11,10,9,29,27,43,0,,"RSSSF (ivo2024, linha 26)",
 2023/24,7,AFAD Djékanou,30,11,9,10,29,27,42,0,,"RSSSF (ivo2024, linha 26)",
 2023/24,8,SOA,30,11,9,10,33,32,42,0,,"RSSSF (ivo2024, linha 26)",
-2023/24,9,CO Korhogo,30,10,10,10,31,31,40,0,,"RSSSF (ivo2024, linha 26)",
-2023/24,10,SOL FC,30,10,10,10,31,31,40,0,,"RSSSF (ivo2024, linha 26)",
+2023/24,9,SOL FC,30,10,10,10,32,31,40,0,,"RSSSF (ivo2024, linha 26); números dos jogos (a tabela da Wikipédia confirma os jogos)",
+2023/24,10,CO Korhogo,30,10,10,10,31,31,40,0,,"RSSSF (ivo2024, linha 26)",
 2023/24,11,LYS Sassandra,30,9,9,12,32,32,36,0,,"RSSSF (ivo2024, linha 26)",
 2023/24,12,AS Denguélé,30,9,9,12,31,47,36,0,,"RSSSF (ivo2024, linha 26)",
 2023/24,13,Bouaké FC,30,8,9,13,29,39,33,0,,"RSSSF (ivo2024, linha 26)",
 2023/24,14,Mouna FC,30,8,8,14,26,43,32,0,,"RSSSF (ivo2024, linha 26)",
 2023/24,15,SC Gagnoa,30,6,10,14,19,37,28,0,rebaixado,"RSSSF (ivo2024, linha 26)",
-2023/24,16,AS Indenié,30,6,8,16,27,46,26,0,rebaixado,"RSSSF (ivo2024, linha 26)",
+2023/24,16,AS Indenié,30,6,8,16,27,47,26,0,rebaixado,"RSSSF (ivo2024, linha 26); números dos jogos (a tabela da Wikipédia confirma os jogos)",
 2024/25,1,Stade d'Abidjan,30,19,5,6,47,26,62,0,campeao,"RSSSF (ivo2025, linha 26)",
 2024/25,2,ASEC Mimosas,30,17,8,5,46,21,59,0,vice,"RSSSF (ivo2025, linha 26)",
 2024/25,3,AFAD Djékanou,30,16,7,7,38,24,55,0,,"RSSSF (ivo2025, linha 26)",

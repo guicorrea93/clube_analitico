@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 109, de 1907 a 2025/26; 54 sem jogos.
-- **Jogos:** 8322 (8309 com placar); **gols:** 17617; **gols com autor:** 777 (4%); **cartões:** 0.
+- **Jogos:** 8322 (8309 com placar); **gols:** 17617; **gols com autor:** 780 (4%); **cartões:** 0.
 - **Clubes:** 73; **artilheiros:** 71 edições com artilheiro (82 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 1118 linhas.
 - **No banco:** sim; **último commit do pacote:** 1127f788c.
@@ -468,9 +468,11 @@ Registradas em `coleta/tun-1/explicacoes.py`; cada uma também aparece no relat�
 
 - **tun06 · 20:** «12  9  3 37-19 47» → «12 11  3 37-19 47»: Club Africain: 12+9+3 dá 24 jogos (são 26) e 47 pontos só fecham com 11 empates; a linha não era lida e a tabela se partia em duas
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 3)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 5)
 
 - **2006/07 · tun07:186:** [oficial = (2, 0), nota = 2-0 dado ao CS Hammam-Lif: o US Monastir escalou jogador irregular] 2-0 dado ao CS Hammam-Lif (jogador irregular do US Monastir); em campo 0-0
+- **2010/11 · tun2011:317:** [gols_texto = Nidhal Nefzi 70, Fakhreddine Galbi 71; Amir Bouzgarou 7] nota em duas colunas: o autor do gol do AS Marsa (Amir Bouzgarou 7, na 3ª linha) se perdia e o jogo ficava sem autores (RC5-080)
+- **2010/11 · tun2011:453:** [gols_texto = Bilel Ben Messaoud 63pen; Kwasy Marisal 70, nota = awarded 0-2; actual score 1-1 but Marsa used ineligible player (Hassene Bejaoui)] nota em duas colunas: o autor Kwasy Marisal 70 (coluna da esquerda) estava na observação (RC5-122)
 - **2025/26 · ogol:11155620:** [oficial = (0, 2), nota = 2-0 dado ao Club Africain por tumulto da torcida do CA Bizertin] 2-0 dado ao Club Africain por tumulto da torcida do CA Bizertin (Wikipédia); em campo 0-1
 - **2025/26 · ogol:12046043:** [oficial = (0, 2), nota = 2-0 dado ao Olympique Béja: o Stade Tunisien pôs 5 estrangeiros em campo ao mesmo tempo] 2-0 dado ao Olympique Béja porque o Stade Tunisien pôs 5 estrangeiros em campo ao mesmo tempo (Wikipédia); em campo 3-2
 
@@ -541,6 +543,7 @@ ano_inicio da temporada.
 - Autores dos gols quase só em 2004/05 e 2010/11 (a RSSSF da Tunísia quase não traz) e nenhum cartão. Fonte que resolveria: o ogol jogo a jogo (2005/06 em diante).
 - Identidade a conferir: Railway Sports de Sfax (colonial) = Sfax Railways Sports; US Ferryville = USM Bourguiba; Olympique Tunis = US Musulmane Olympique; "ES" de 1949/50 lido como Espérance de Tunis.
 - 1909/10: a Wikipédia dá um título ao Racing Club de Tunis; a RSSSF diz que não houve campeonato (ficou de fora).
+- Revisão de 24/12: RC5-080 e RC5-122 feitos.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tun-1.md`):
 

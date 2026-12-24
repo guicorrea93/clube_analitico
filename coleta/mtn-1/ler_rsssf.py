@@ -582,7 +582,8 @@ def parcial(e: Edicao) -> list[dict]:
     pagina, ini, fim = e.parcial
     saida = []
     for l in linhas(pagina)[ini:fim]:
-        m = re.match(r"^\s*(\d{1,2})\.\s*(\S.*?)(?:\s{2,}(.*))?$", l)
+        # ("-. ASC Gendrim (Nouakchott)   [forfeit] Relegated": clube sem posição, depois dos outros, 2004; MTN1-002)
+        m = re.match(r"^\s*(\d{1,2}|-)\.\s*(\S.*?)(?:\s{2,}(.*))?$", l)
         if not m and saida:   # "   USY      30     57": empatado com o de cima, sem o número da posição
             m = re.match(rf"^\s+()([A-Z]\S.*?)\s{{2,}}(\d.*)$", l)
         if not m:
@@ -613,7 +614,8 @@ def parcial(e: Edicao) -> list[dict]:
             ved = nums[1:4]
         if gols and len(nums) == 4 and nums[1] + nums[2] + nums[3] == j:   # "22 19 3 0 52- 6 60"
             ved = nums[1:4]
-        saida.append({"pos": int(m.group(1)) if m.group(1) else saida[-1]["pos"], "nome": nome,
+        pos = (saida[-1]["pos"] + 1 if saida else 1) if m.group(1) == "-" else int(m.group(1)) if m.group(1) else saida[-1]["pos"]
+        saida.append({"pos": pos, "nome": nome,
                       "cidade": cid.group(1) if cid else None, "j": j,
                       "v": ved[0], "e": ved[1], "d": ved[2],
                       "gp": int(gols.group(1)) if gols else None, "gc": int(gols.group(2)) if gols else None, "pts": pts,

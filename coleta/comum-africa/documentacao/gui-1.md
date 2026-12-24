@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 55, de 1965 a 2025/26; 27 sem jogos.
-- **Jogos:** 3271 (3184 com placar); **gols:** 6544; **gols com autor:** 23 (0%); **cartões:** 0.
-- **Clubes:** 40; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
+- **Jogos:** 3274 (3185 com placar); **gols:** 6549; **gols com autor:** 18 (0%); **cartões:** 0.
+- **Clubes:** 42; **artilheiros:** 8 edições com artilheiro (8 linhas, com empates).
 - **Classificação final:** 54 edições; **tabelas publicadas guardadas para conferência:** 297 linhas.
-- **No banco:** sim; **último commit do pacote:** 529901ab5.
+- **No banco:** sim; **último commit do pacote:** 1eb8e3459.
 - **Observação da competição:** Campeonato nacional da Guiné de 1965 a 2025/26, como a lista de campeões da RSSSF (Championnat National, Ligue 1): 54 campeões e 1997 cancelado. Sem o campeonato de antes da independência (1937 a 1957); 1973 a 1977 e 1999 não tiveram campeonato; 2004 não teve, e o Fello Star, vencedor da copa, é o campeão pela federação.
 
 ## 2. Edições, fontes e regras
@@ -43,14 +43,14 @@ Pontos: como as tabelas da RSSSF contam (Edicao.pontos): 2-1-0 até 1992, 3-1-0 
 
 **Clubes:** o nome mais usado (a RSSSF recente). Regras em `coleta/gui-1/clubes_gui.py`.
 
-**Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos); nos anos de grupos e fase final, a tabela da fase final abre a classificação. Jogo com só o vencedor conhecido ("bt", "lt") entra sem placar; empate sem placar ("drw", "tie") entra sem placar, com o resultado especial "emp" (a conferência conta o empate, sem gols).
+**Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos); nos anos de grupos e fase final, a tabela da fase final abre a classificação. Jogo com só o vencedor conhecido ("bt", "lt") entra sem placar, com o resultado especial "vit_m"/"vit_v" (vitória sem placar, não W.O.); empate sem placar ("drw", "tie") entra sem placar, com o resultado especial "emp" (a conferência conta o empate, sem gols). "[tba]" e "[Apr ??]" sozinhos na linha são cabeçalho de data sem dia: os jogos de baixo ficam sem data (não são autores de gols, GUI1-007). Clubes que jogaram e estão fora de uma classificação incompleta ficam sem posição, na lista embaixo (D-38).
 
 ## 3. Conferência
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 16.
-- **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 2008/09, 2009/10, 2017/18.
+- **Edições em que todas as tabelas fecham com os jogos:** 17.
+- **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 2008/09, 2009/10.
 - **Edições sem tabela para conferir** (36): 1965, 1966, 1967/68, 1968/69, 1970, 1971, 1972, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1987/88, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999/00, 2001, 2002, 2003, 2004, 2004/05, 2007, 2008.
 - **Edições com menos jogos que o esperado:** nenhuma.
 
@@ -63,9 +63,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 4 | 1 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 5 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 10 | 28 | 93% | 0% | 21% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 707 | 85% | 0% | 92% | 0% | 0% | 0% | 2% | 0.0 |
-| 2010s | 10 | 1438 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 28 | 29% | 0% | 21% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 709 | 82% | 0% | 91% | 0% | 0% | 0% | 2% | 0.0 |
+| 2010s | 10 | 1439 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1097 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na África: nenhuma fonte em lote tem.
@@ -74,25 +74,27 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Número de clubes:**
 
-- 1965 a 1967/68: 1 clubes
+- 1965 a 1967/68:  clubes
 - 1968/69: 2 clubes
-- 1970 a 1991: 1 clubes
+- 1970 a 1991:  clubes
 - 1992: 10 clubes
-- 1993 a 1996: 1 clubes
-- 1997: 0 clubes
-- 1998 a 2004: 1 clubes
-- 2004/05: 6 clubes
+- 1993 a 1997:  clubes
+- 1998: 12 clubes
+- 1999/00 a 2002: 14 clubes
+- 2003: 16 clubes
+- 2004:  clubes
+- 2004/05: 18 clubes
 - 2006: 20 clubes
-- 2007: 4 clubes
-- 2008: 3 clubes
-- 2008/09 a 2009/10: 14 clubes
+- 2007: 16 clubes
+- 2008 a 2009/10: 14 clubes
 - 2010/11 a 2015/16: 12 clubes
 - 2016/17 a 2025/26: 14 clubes
 
 **Pontos por vitória:**
 
 - 1965 a 1992: 2
-- 1993 a 2025/26: 3
+- 1993 a 1997: 
+- 1998 a 2025/26: 3
 
 **Nome oficial:**
 
@@ -103,7 +105,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1965 a 1967/68: sem jogos (só o campeão)
 - 1968/69: mata-mata
-- 1970 a 1991: sem jogos (só o campeão)
+- 1970 a 1979: sem jogos (só o campeão)
+- 1980: sem jogos (só o campeão e o vice)
+- 1981: sem jogos (só o campeão)
+- 1982 a 1983: sem jogos (só o campeão e o vice)
+- 1984 a 1991: sem jogos (só o campeão)
 - 1992: sem jogos (só a tabela final)
 - 1993 a 1996: sem jogos (só o campeão)
 - 1997: temporada não terminada
@@ -112,7 +118,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2004/05: jogos incompletos (só os resultados que a página traz)
 - 2006: 2 grupos + fase final
 - 2007 a 2008: jogos incompletos (só os resultados que a página traz)
-- 2008/09 a 2025/26: pontos corridos
+- 2008/09 a 2014/15: pontos corridos
+- 2015/16: pontos corridos + desempate
+- 2016/17 a 2025/26: pontos corridos
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -122,6 +130,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2003: Primeira fase (grupos, 2 grupos); Fase final (liga)
 - 2004/05: Primeira fase (grupos, 2 grupos); Fase final (liga)
 - 2006: Primeira fase (grupos, 2 grupos); Fase final (liga)
+- 2015/16: Fase única (liga); Desempate do rebaixamento (mata_mata, jogo_unico)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
@@ -131,7 +140,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Observações das edições:**
 
-- 1965: a RSSSF só traz a final (Conakry II 2-1 Kindia); a Wikipédia en dá o AS Kaloum Star campeão; aqui vale a RSSSF (decisão do Guilherme, 16/12/2026, como a D-44)
+- 1965: a RSSSF só traz a final (Conakry II 2-1 Kindia); a Wikipédia en dá o AS Kaloum Star campeão; aqui vale a RSSSF (decisão do Guilherme, 16/12/2026, como a D-44); sem vice: o "Kindia" da final é a seleção do distrito (a RSSSF: "between independence and 1970, teams were formed at district level"), não um clube
 - 1966: a RSSSF só traz o campeão
 - 1967/68: a RSSSF só traz o campeão
 - 1968/69: a RSSSF só traz a final; a Wikipédia en dá ainda um título de 1969 ao AS Kaloum Star e os de 1973 a 1977 ao Hafia FC, anos em que a RSSSF não tem campeonato (vale a RSSSF; decisão do Guilherme, 16/12/2026, como a D-44)
@@ -140,10 +149,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1972: a RSSSF só traz o campeão
 - 1978: a RSSSF só traz o campeão
 - 1979: a RSSSF só traz o campeão
-- 1980: a RSSSF só traz o campeão (final: AS Kaloum Star 1-0 Gbessia FC)
+- 1980: a RSSSF só traz o campeão e a final (AS Kaloum Star 1-0 Gbessia FC; vice pela D-115 A)
 - 1981: a RSSSF só traz o campeão
-- 1982: a RSSSF só traz o campeão (final: AS Kaloum Star 2-1 Kakimbo FC); a Wikipédia en dá o Hafia FC campeão; aqui vale a RSSSF (decisão do Guilherme, 16/12/2026, como a D-44)
-- 1983: a RSSSF só traz o campeão (final: Hafia FC 1-1, 3-3 e 1-0 Horoya AC)
+- 1982: a RSSSF só traz o campeão e a final (vice pela D-115 A; AS Kaloum Star 2-1 Kakimbo FC); a Wikipédia en dá o Hafia FC campeão; aqui vale a RSSSF (decisão do Guilherme, 16/12/2026, como a D-44)
+- 1983: a RSSSF só traz o campeão e a final (Hafia FC 1-1, 3-3 e 1-0 Horoya AC; vice pela D-115 A)
 - 1984: a RSSSF só traz o campeão
 - 1985: a RSSSF só traz o campeão
 - 1986: a RSSSF só traz o campeão
@@ -153,13 +162,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1990: a RSSSF só traz o campeão
 - 1991: a RSSSF só traz o campeão
 - 1992: a RSSSF só traz a tabela final (Makona e Dinguiraye desistiram; os jogos deles valeram derrota)
-- 1993: a RSSSF só traz o campeão
-- 1994: a RSSSF só traz o campeão
-- 1995: a RSSSF só traz o campeão
-- 1996: a RSSSF só traz o campeão
-- 1997: campeonato cancelado, sem campeão; a RSSSF só traz o campeão
-- 2004: não houve campeonato: o Fello Star ganhou a copa de 2004 e foi à Champions League da CAF de 2005, e a federação o considera campeão (a RSSSF o conta; a Wikipédia en dá "not held"; decisão do Guilherme, 16/12/2026)
-- 2019/20: abandonado logo depois da metade; o líder, Horoya AC, foi à Champions League da CAF e é o campeão pela federação
+- 1993: a RSSSF só traz o campeão; sistema de pontos sem fonte (só o campeão, sem tabela)
+- 1994: a RSSSF só traz o campeão; sistema de pontos sem fonte (só o campeão, sem tabela)
+- 1995: a RSSSF só traz o campeão; sistema de pontos sem fonte (só o campeão, sem tabela)
+- 1996: a RSSSF só traz o campeão; sistema de pontos sem fonte (só o campeão, sem tabela)
+- 1997: campeonato cancelado, sem campeão; a RSSSF só traz o campeão; sistema de pontos sem fonte (só o campeão, sem tabela)
+- 2004: não houve campeonato: o Fello Star ganhou a copa de 2004 e foi à Champions League da CAF de 2005, e a federação o considera campeão (a RSSSF o conta, nota [*1]); as Wikipédias en ("not held") e fr ("annulé") não contam esse título (decisão D-114 A)
+- 2019/20: abandonado logo depois da metade; o líder, Horoya AC, foi à Champions League da CAF e é o campeão pela federação (a RSSSF, nota [*2]); a Wikipédia fr cita o presidente da LGFP ("aucun titre ne sera décerné", 30/04/2020), mas o palmarès da fr e a en contam o Horoya (decisão D-114 A)
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
@@ -188,10 +197,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1972 | Hafia FC | — |
 | 1978 | Hafia FC | — |
 | 1979 | Hafia FC | — |
-| 1980 | AS Kaloum Star | — |
+| 1980 | AS Kaloum Star | Gbessia FC |
 | 1981 | AS Kaloum Star | — |
-| 1982 | AS Kaloum Star | — |
-| 1983 | Hafia FC | — |
+| 1982 | AS Kaloum Star | Kakimbo FC |
+| 1983 | Hafia FC | Horoya AC |
 | 1984 | AS Kaloum Star | — |
 | 1985 | Hafia FC | — |
 | 1986 | Horoya AC | — |
@@ -208,8 +217,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1997 | — | — |
 | 1998 | AS Kaloum Star | — |
 | 1999/00 | Horoya AC | — |
-| 2001 | Horoya AC | — |
-| 2002 | Satellite FC de Conakry | — |
+| 2001 | Horoya AC | Satellite FC de Conakry |
+| 2002 | Satellite FC de Conakry | AS Kaloum Star |
 | 2003 | ASFAG | — |
 | 2004 | Fello Star | — |
 | 2004/05 | Satellite FC de Conakry | Fello Star |
@@ -235,7 +244,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Horoya AC | Hafia FC |
 | 2025/26 | Horoya AC | Hafia FC |
 
-**Rebaixados marcados na classificação:** 43 em 18 edições (só onde a tabela publicada marca a queda); quem mais caiu: FC Séquence (4), Gangan FC (3), Etoile de Guinée (2), Soumba FC (2), Milo FC de Kankan (2).
+**Rebaixados marcados na classificação:** 50 em 21 edições (só onde a tabela publicada marca a queda); quem mais caiu: Gangan FC (4), FC Séquence (4), Etoile de Guinée (3), ASM Sangarédi (2), CI Kamsar (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -245,7 +254,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/gui-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 6)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 11)
 
 - **guinea06 · 406:** «abd Athlético» → «awd Athlético»: AS Kaloum Star x Atlético Coléah, abandonado aos 85' (0-0), foi dado 3-0 ao Kaloum ("3-0 awarded"): vale o placar dado, que a tabela da fase final conta
 - **guinea06 · 147:** «w-l  Soumba  [bt]» → «l-w  Soumba  [lt]»: CI Kamsar x Soumba FC (rodada 7): a página dá "bt" (vitória do Kamsar), mas a tabela da 1ª fase dos dois clubes conta vitória do Soumba (Kamsar 5 vitórias e 7 derrotas, Soumba 3 e 7); só o vencedor é conhecido, os gols não mudam
@@ -253,20 +262,33 @@ Registradas em `coleta/gui-1/explicacoes.py`; cada uma também aparece no relat�
 - **guinea08 · 42:** «annulled; Kaloum excluded]» → «»: (continuação da nota da linha de cima; sem isso o Horoya AC x Atlético Coléah saía anulado)
 - **guinea09 · 122:** «abd AS Baraka» → «0-1 AS Baraka»: Espoir de Labé x AS Baraka Djoma, abandonado aos 88' com 0-1: "result stood" (o placar valeu, e a tabela da página conta o jogo)
 - **guinea2011 · 158:** «1-2 Ashanti GB» → «0-1 Ashanti GB»: ASFAG x Ashanti GB: a página dá 1-2 "[or 0-1?]"; o 0-1 fecha com a tabela final dos dois clubes (18-16 e 19-17)
+- **guinea05 · 315:** «Horoya AC       1t  Fello Star» → «Horoya AC  l-w  Fello Star  [lt]»: Horoya AC x Fello Star (rodada 9 da fase final): "1t" é "lt" (vitória do visitante); o Fello Star vai de 12 para 15 pontos nas "Top table" de antes e de depois da rodada
+- **guinea05 · 316:** «AS Kaloum       1t  Hafia FC» → «AS Kaloum  l-w  Hafia FC  [lt]»: AS Kaloum Star x Hafia FC (rodada 9 da fase final): "1t" é "lt" (vitória do visitante); o AS Kaloum fica com 11 pontos nas "Top table" de antes e de depois da rodada
+- **guinea2023 · 332:** «[Apr 26]» → «[May 26]»: rodada 22: "Apr" é "May" (entre a rodada 21, até 20/05, e a 23, de 31/05; o Soccerway dá 26/05/2023)
+- **guinea2023 · 334:** «[Apr 27]» → «[May 27]»: rodada 22: "Apr" é "May" (o Soccerway dá 27/05/2023)
+- **guinea2023 · 338:** «[Apr 28]» → «[May 28]»: rodada 22: "Apr" é "May" (o Soccerway dá 28/05/2023)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 14)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 3)
+
+- **2017/18 · guinea2018:134:** [oficial = None, nota = possibly later awarded 2-0 (a página não confirma; a tabela conta o 3-2 do campo)] Hafia FC 3-2 Fello Star: o "possibly later awarded 2-0" não é certo; a tabela da RSSSF e a da Wikipédia en contam o 3-2 do campo (GUI1-008)
+- **2018/19 · guinea2019:304:** [data = 2019-05-02, nota = data do Soccerway (a página: "[dates?]")] Eléphant Coléah x AS Kaloum Star (rodada 20, "[dates?]"): data do Soccerway, 02/05/2019 (GUI1-013)
+- **2018/19 · guinea2019:305:** [data = 2019-05-02, nota = data do Soccerway (a página: "[dates?]")] ASFAG x Satellite FC (rodada 20, "[dates?]"): data do Soccerway, 02/05/2019 (GUI1-013)
+
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 16)
 
 - **1998:** só 3 jogos e as tabelas dos grupos com os pontos (sem a ordem final): a classificação é só o campeão da lista (AS Kaloum Star)
 - **1999/00:** jogos dos dois grupos incompletos e tabelas sem números (só a ordem): a classificação é só o campeão da lista (Horoya AC)
-- **2001:** só os jogos do Satellite FC e a final (Horoya AC 3-1 Satellite FC): a classificação é só o campeão da lista
-- **2002:** só os jogos do Satellite FC, as duas primeiras rodadas e a final (abandonada; no jogo de novo, Satellite FC 3-2 AS Kaloum Star): a classificação é só o campeão da lista
+- **2001:** só os jogos do Satellite FC e a final (Horoya AC 3-1 Satellite FC): a classificação é só o campeão da lista e o vice, o perdedor da final (GUI1-003; a página de 2004/05: "runners-up in 2001")
+- **2002:** só os jogos do Satellite FC, as duas primeiras rodadas e a final (abandonada; no jogo de novo, Satellite FC 3-2 AS Kaloum Star): a classificação é só o campeão da lista e o vice, o perdedor da final (GUI1-003)
 - **2003:** só os jogos do Satellite FC e as tabelas da rodada 7 (só os pontos): a classificação é só o campeão da lista; a página: "ASFAG entered African Champions league 2004 so presumably won championship"
-- **2004/05:** a classificação é a tabela final da fase final (6 clubes, só os pontos; a 2ª volta foi boicotada pelos clubes); os rebaixados da 1ª fase (ASM Sangarédi, Gangan FC, CI Kamsar e Etoile de Guinée) não estão nela
-- **2007:** a página só traz o 1º e o 2º da tabela final (AS Kaloum Star 62, Fello Star 57) e os rebaixados (Soumba FC e Sifo FC)
-- **2008:** a página só traz os três primeiros da tabela final (Fello Star 49, Horoya AC 45, CI Kamsar 45); rebaixados pela página: CO Kakandé e AS Kaloum Star (excluído na 1ª rodada; os jogos dele foram anulados), fora da classificação
+- **2004/05:** a classificação (D-74 A) é a tabela final da fase final em 1º a 6º (só os pontos; a 2ª volta foi boicotada pelos clubes) e, depois, os 12 eliminados da 1ª fase pela tabela da rodada 16 (guinea05, linhas 181 a 205): primeiro os que têm pontos na página, pelos pontos (D-02 A), depois os sem pontos, pela posição no grupo (o grupo A antes do B no empate); rebaixados pela lista da página ("Relegated: ...", linhas 241 a 244): ASM Sangarédi, Gangan FC, CI Kamsar e Etoile de Guinée (GUI1-001)
+- **2007:** a página só traz o 1º e o 2º da tabela final (AS Kaloum Star 62, Fello Star 57) e os rebaixados, 15º e 16º (Soumba FC e Sifo FC): ficam nessas posições (GUI1-002) e os outros 12 clubes vão para a lista dos que jogaram fora da classificação final (D-38)
+- **2008:** a página só traz os três primeiros da tabela final (Fello Star 49, Horoya AC 45, CI Kamsar 45); os outros 9 clubes vão para a lista dos que jogaram fora da classificação final (D-38); rebaixados pela página ("Relegated: Club Olympique de Kankande and AS du Kaloum Star"), no fim, com a marca e a nota "posição desconhecida": CO Kakandé em 13º (o último na tabela de 3 de junho; a de 17 de junho põe o ASM Sangarédi em 13º, sem o resto) e AS Kaloum Star em 14º (excluído na 1ª rodada; os jogos dele foram anulados) (GUI1-001)
+- **2015/16:** rebaixado o Flamme Olympique, 12º, que perdeu a repescagem para o Ashanti GB, 11º (2-0 em 03/08/2016; a página: "NB: Flamme Olympique relegated"); o jogo fica fora da tabela final, na fase "Desempate do rebaixamento" (GUI1-001)
+- **2006:** os eliminados da 1ª fase (7º a 20º) pelos pontos da campanha toda, depois o saldo e os gols pró (D-02 A; GUI1-010)
 - **2008/09:** a classificação é a "Reported Final Table" (só os pontos e o saldo); a tabela com os números é a "based on known results", que a conferência usa: o Espoir de Labé fica com 1 gol sofrido a menos ("also reported" nos placares do clube; sem terceira fonte)
 - **2009/10:** AS Baté Nafadji: 1 gol sofrido a mais nos jogos que na tabela (a página avisa: "missing goals of a number of matches"); sem terceira fonte
-- **2017/18:** Hafia FC e Fello Star não fecham com a tabela (44-23 x 43-21 e 27-32 x 25-31), que a Wikipédia confirma: o Hafia FC 3-2 Fello Star ("possibly later awarded 2-0") ou o Fello Star 0-2 Hafia FC está diferente na fonte da tabela; sem fonte para dizer qual, ficam os placares da página
+- **2017/18:** Hafia FC 3-2 Fello Star (03/12/2017) fica com o placar do campo: o "possibly later awarded 2-0" da página não é certo, e a tabela da RSSSF e a da Wikipédia en contam o 3-2 (Hafia 44-23, Fello Star 27-32); o Soccerway confirma o returno (Fello Star 0-2 Hafia FC, 14/04/2018). Com isso as duas linhas fecham (GUI1-008)
 - **2012/13:** mando repetido em algum confronto (é o da página; a tabela fecha)
 - **2013/14:** mando repetido em algum confronto (é o da página; a tabela fecha)
 - **2014/15:** mando repetido em algum confronto (é o da página; a tabela fecha)
@@ -313,6 +335,7 @@ ano_inicio da temporada.
 - Divergências que ficam (sem terceira fonte): 2008/09 Espoir de Labé (1 gol), 2009/10 AS Baté Nafadji (1 gol), 2017/18 Hafia FC x Fello Star (a Wikipédia confirma a tabela).
 - Campeões em que a Wikipédia en diverge (1965, 1970, 1982; e os títulos de 1969 e 1973 a 1977, anos sem campeonato na RSSSF): vale a RSSSF (decisão do Guilherme, 16/12, como a D-44). Artilheiros só nas 5 temporadas com duas fontes (COD1-009); autores dos gols quase nenhum; cartões, nenhum. O ogol não tem a liga.
 - Identidade a conferir: Conakry II = Hafia FC, Conakry I = AS Kaloum Star (o Conakry 2e arrondissement de 1970 separado); CO Coyah = Académie SOAR; Renaissance FC = FC Renaissance de Conakry; Baraka SSG e AS Baraka Djoma separados (fusão de 2008); Atlético Coléah e Eléphant Coléah separados. 2008: o AS Kaloum Star excluído, com os jogos anulados (os 4 "(?!)" também).
+- Revisão de 24/12 (GUI1-001 a 017 e 020): feita (o GUI1-018 é do agente 1; 019, 021 e 022 estavam certos). Ficam: 2004/05, os eliminados sem pontos pela posição no grupo da rodada 16 (a ordem entre os grupos não tem fonte); 2008, o CO Kakandé em 13º por inferência e o Kaloum (excluído) em 14º, "posição desconhecida"; as diferenças com o Soccerway (4 placares, 35 mandos, cerca de 100 datas) esperam uma 3ª fonte.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/gui-1.md`):
 

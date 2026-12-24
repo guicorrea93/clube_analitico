@@ -1,38 +1,33 @@
 clube,regiao,cidade,pais,nomes_fonte
 Afrisports,Copperbelt,Kitwe,ZAM,rsssf:Afrisports FC:2005|rsssf:Afrisports FC (Kitwe):2005
 Atletico Lusaka,Lusaka,Lusaka,ZAM,rsssf:Atletico Lusaka:2024
-Bancroft North End,Copperbelt,Chililabombwe,ZAM,rsssf:Bancroft North End:1962-1964
-Broken Hill Warriors,Central,Kabwe,ZAM,rsssf:Broken Hill Warriors:1962-1965
 Buildcon,Copperbelt,Ndola,ZAM,rsssf:Buildcon:2017-2022|rsssf:Buildcon (Ndola):2017-2022
 Butondo Western Tigers,,,ZAM,rsssf:Butondo Western Tigers:1972-1979
 Chambishi,Copperbelt,Kitwe,ZAM,rsssf:Chambishi:1993-2022|rsssf:Chambishi Blackburn:2003|rsssf:Chambishi FC:2004-2009
-Chibuluma Modern Stars,Copperbelt,Kalulushi,ZAM,rsssf:Chibuluma:2001|rsssf:Chibuluma Modern St:2001|rsssf:Chibuluma Modern Stars:2001|rsssf:Chibuluma Modern Stars (Kalulushi):2001
 Chilanga Heroes,,,ZAM,rsssf:Chilanga Heroes:2005
 Choma Eagles,Southern,Choma,ZAM,rsssf:Choma Eagles:2009-2010|rsssf:Choma Eagles (Choma):2009-2010
 Circuit Chiefs,,,ZAM,rsssf:Circuit Chiefs:1994
 Circuit City,Lusaka,Lusaka,ZAM,rsssf:Circuit City:2019|rsssf:Circuit City (Lusaka):2019
 City Snipers,,,ZAM,rsssf:City Snipers:1997|rsssf:Snipers:1997
 City of Lusaka,Lusaka,Lusaka,ZAM,rsssf:City of L:1997|rsssf:City of Lusaka:1962-2017|rsssf:Lusaka C:1993
-FC Leopards,Central,Kabwe,ZAM,rsssf:FC Leopards (Kabwe):2025|rsssf:Leopards:2025
 FC MUZA,Southern,Mazabuka,ZAM,rsssf:FC MUZA (Mazabuka):2019-2025|rsssf:MUZA:2019-2025
 Forest Rangers,Copperbelt,Ndola,ZAM,rsssf:Forest R:1993|rsssf:Forest Rangers:1994-2024|rsssf:Forest Rangers (Ndola):2002-2024
 Green Buffaloes,Lusaka,Lusaka,ZAM,rsssf:Buffaloes:2001|rsssf:Green Buffaloes:1979-2025|rsssf:Green Buffaloes (Lusaka):1999-2025|rsssf:Zambia Army:1972-1975
 Green Eagles,Southern,Choma,ZAM,rsssf:Green Eagles:1991-2025|rsssf:Green Eagles (Choma):2011-2025|rsssf:Green Eagles (Kabwe):2008
 Indeni,Copperbelt,Ndola,ZAM,rsssf:Indeni:1997-2024|rsssf:Indeni (Ndola):1997-2024
 Kabwe United,Central,Kabwe,ZAM,rsssf:Kabwe United:1968-1985
-Kabwe Warriors,Central,Kabwe,ZAM,rsssf:Kabwe:1997-2001|rsssf:Kabwe W:2000|rsssf:Kabwe Warr:1993|rsssf:Kabwe Warriors:1968-2025|rsssf:Kabwe warriors:2005-2009
+Kabwe Warriors,Central,Kabwe,ZAM,rsssf:Broken Hill Warriors:1962-1965|rsssf:Kabwe:1997-2001|rsssf:Kabwe W:2000|rsssf:Kabwe Warr:1993|rsssf:Kabwe Warriors:1968-2025|rsssf:Kabwe warriors:2005-2009|epoca:Broken Hill Warriors:1962-1965
 Kabwe Youth Academy,Central,Kabwe,ZAM,rsssf:Kabwe Youth Academy:2018-2019|rsssf:Kabwe Youth Soccer Academy:2018
-Kafue Celtic,Lusaka,Kafue,ZAM,rsssf:Kafue Celtic:2021
+Kafue Celtic,Lusaka,Kafue,ZAM,rsssf:Kafue Celtic:2021|rsssf:Lusaka Celtic:2004-2006|epoca:Lusaka Celtic:2004-2006
 Kalewa,Copperbelt,Ndola,ZAM,rsssf:Kalewa:2011|rsssf:Kalewa (Ndola):2011
-Kalulushi Modern Stars,Copperbelt,Kalulushi,ZAM,rsssf:Kalulushi:1993-1999|rsssf:Kalulushi M. Stars:1972|rsssf:Kalulushi Modern St:1999|rsssf:Kalulushi Modern Stars:1971-2013|rsssf:Kululushi:1991
+Kalulushi Modern Stars,Copperbelt,Kalulushi,ZAM,rsssf:Chibuluma:2001|rsssf:Chibuluma Modern St:2001|rsssf:Chibuluma Modern Stars:2001|rsssf:Chibuluma Modern Stars (Kalulushi):2001|rsssf:Kalulushi:1993-1999|rsssf:Kalulushi M. Stars:1972|rsssf:Kalulushi Modern St:1999|rsssf:Kalulushi Modern Stars:1971-2013|rsssf:Kululushi:1991|epoca:Chibuluma Modern Stars:2001
 Kansanshi Dynamos,North-Western,Solwezi,ZAM,rsssf:Kansanshi Dynamos:2019-2025
 Kitwe United,Copperbelt,Kitwe,ZAM,rsssf:Kitwe United:1962-2020
-Konkola Blades,Copperbelt,Chililabombwe,ZAM,rsssf:Konjola Blades:2000|rsssf:Konkola:2001|rsssf:Konkola Bl:1993|rsssf:Konkola Blades:1979-2025|rsssf:Konkola Blades (Chililabombwe):2002-2017
+Konkola Blades,Copperbelt,Chililabombwe,ZAM,rsssf:Bancroft North End:1962-1964|rsssf:Konjola Blades:2000|rsssf:Konkola:2001|rsssf:Konkola Bl:1993|rsssf:Konkola Blades:1979-2025|rsssf:Konkola Blades (Chililabombwe):2002-2017|epoca:Bancroft North End:1962-1964
 Konkola Mine Police,Copperbelt,Chililabombwe,ZAM,rsssf:Konkola Mine Police:2012-2014|rsssf:Konkola Mine Police (Chililabombwe):2012-2014
 Lifebuoy Strikers,,,ZAM,rsssf:Lifebuoy:1997|rsssf:Lifebuoy Strikers:1997
 Lime Hotspurs,Copperbelt,Ndola,ZAM,rsssf:Lime Hotspurs:2011-2013|rsssf:Lime Hotspurs (Ndola):2011-2013
 Lumwana Radiants,North-Western,Lumwana,ZAM,rsssf:Lumwana Radiants:2016-2024
-Lusaka Celtic,Lusaka,Lusaka,ZAM,rsssf:Lusaka Celtic:2004-2006
 Lusaka City Council,Lusaka,Lusaka,ZAM,rsssf:Lusaka CC:2001|rsssf:Lusaka City Council:1997-2002
 Lusaka Dynamos,Lusaka,Lusaka,ZAM,rsssf:Lukaka Dynamos:2000|rsssf:Lusaka Dynamos:1979-2021
 Lusaka Queens Park,Lusaka,Lusaka,ZAM,rsssf:Lusaka Queens Park:1962-1963
@@ -43,20 +38,21 @@ Mufulira Blackpool,Copperbelt,Mufulira,ZAM,rsssf:Mufulira Blackpool:1963-2016
 Mufulira United,Copperbelt,Mufulira,ZAM,rsssf:Mufulira United:1962
 Mufulira Wanderers,Copperbelt,Mufulira,ZAM,rsssf:Mufulira:1991-2001|rsssf:Mufulira W:2000|rsssf:Mufulira Wanderers:1962-2025
 Mutondo Stars,Copperbelt,Kitwe,ZAM,rsssf:Mutondo:1991|rsssf:Mutondo Stars:1979-2025
-NAPSA Stars,Lusaka,Lusaka,ZAM,rsssf:NAPSA Stars:2012-2025|rsssf:NAPSA Stars (Lusaka):2012-2025
+NAPSA Stars,Lusaka,Lusaka,ZAM,rsssf:NAPSA Stars:2012-2025|rsssf:NAPSA Stars (Lusaka):2012-2025|rsssf:Profound:1993|rsssf:Profound Warriors:1995|rsssf:Profund W:2000|rsssf:Profund Warriors:1987-2000|rsssf:Profund Warriors (Lusaka):2000|epoca:Profund Warriors:1987-2011
 Nakambala Leopards,Southern,Mazabuka,ZAM,rsssf:Nakambala Leopards:2006-2019|rsssf:Nakambala Leopards (Mazabuka):2006-2019
 National Assembly,Lusaka,Lusaka,ZAM,rsssf:National Assembly:2003-2018|rsssf:National Assembly (Lusaka):2003-2018|rsssf:National Assembly FC:2005|rsssf:National Assembly FC (Lusaka):2005
-Nchanga Rangers,Copperbelt,Chingola,ZAM,rsssf:N Changa R:1993|rsssf:Nchanga:1972-2001|rsssf:Nchanga R:2000|rsssf:Nchanga Ranchers:2000|rsssf:Nchanga Ranches:2000|rsssf:Nchanga Rangers:1962-2025|rsssf:Nchanga Rangers (Chingola):2003-2025
+Nchanga Rangers,Copperbelt,Chingola,ZAM,rsssf:N Changa R:1993|rsssf:Nchanga:1972-2001|rsssf:Nchanga R:2000|rsssf:Nchanga Ranchers:2000|rsssf:Nchanga Rangers:1962-2025|rsssf:Nchanga Rangers (Chingola):2003-2025
 Nchanga Sports,Copperbelt,Chingola,ZAM,rsssf:Nchanga Sports:1962
-Ndola United,Copperbelt,Ndola,ZAM,rsssf:Ndola:2001|rsssf:Ndola FC:1962|rsssf:Ndola United:1962-2001|rsssf:Ndola Utd:1993
+Ndola FC,Copperbelt,Ndola,ZAM,rsssf:Ndola FC:1962
+Ndola United,Copperbelt,Ndola,ZAM,rsssf:Ndola:2001|rsssf:Ndola United:1962-2001|rsssf:Ndola Utd:1993
 Ndola Wanderers,Copperbelt,Ndola,ZAM,rsssf:Nadola Wanderers:1999|rsssf:Ndola Wanderers:1999
 New Monze Swallows,Southern,Monze,ZAM,rsssf:New Monze Swallows:2018|rsssf:New Monze Swallows (Monze):2018
 Nkana,Copperbelt,Kitwe,ZAM,rsssf:N Kana Red D:1993|rsssf:Nkana:1994-2025|rsssf:Nkana (Kitwe):2010-2025|rsssf:Nkana FC:1984-2003|rsssf:Nkana FC (Kitwe):1999-2008|rsssf:Nkana Red Devils:1982-1991|rsssf:Rhokana United:1962-1979|rsssf:Rokana:1981|rsssf:Rokana United:1972
 Nkonkola Eagles,,,ZAM,rsssf:Nkonkola Eagles:1991
-Nkwazi,Lusaka,Lusaka,ZAM,rsssf:Nkhwazi:1999|rsssf:Nkwazi:1984-2025|rsssf:Nkwazi (Lusaka):2002-2025|rsssf:Nkwazi FC:2005|rsssf:Nkwiza:2000|rsssf:Nkwiza (Kitwe):2000
+Nkwazi,Lusaka,Lusaka,ZAM,rsssf:Nkhwazi:1999|rsssf:Nkwazi:1984-2025|rsssf:Nkwazi (Lusaka):2002-2025|rsssf:Nkwazi FC:2005
+Nkwiza,Copperbelt,Kitwe,ZAM,rsssf:Nkwiza:2000|rsssf:Nkwiza (Kitwe):2000
 Power Dynamos,Copperbelt,Kitwe,ZAM,rsssf:Dynamos:1993|rsssf:Poer Dynamos:2000|rsssf:Power:1997|rsssf:Power Dyn:2001|rsssf:Power Dynamos:1981-2025|rsssf:Power Dynamos (Kitwe):1999-2025
-Prison Leopards,Central,Kabwe,ZAM,rsssf:Prison Leopards:2003-2023|rsssf:Prison Leopards (Kabwe):2003-2023|rsssf:Prisons Leopards:2003
-Profund Warriors,Lusaka,Lusaka,ZAM,rsssf:Profound:1993|rsssf:Profound Warriors:1995|rsssf:Profund W:2000|rsssf:Profund Warriors:1987-2000|rsssf:Profund Warriors (Lusaka):2000
+Prison Leopards,Central,Kabwe,ZAM,rsssf:FC Leopards (Kabwe):2025|rsssf:Leopards:2025|rsssf:Prison Leopards:2003-2023|rsssf:Prison Leopards (Kabwe):2003-2023|rsssf:Prisons Leopards:2003|epoca:FC Leopards:2025
 Railway Express,Copperbelt,Ndola,ZAM,rsssf:Rail Express:1993-2000|rsssf:Railway Express:1994-2000|rsssf:Railway Express (Ndola):1999-2000
 Real Nakonde,Muchinga,Nakonde,ZAM,rsssf:Real Nakonde:2017
 Red Arrows,Lusaka,Lusaka,ZAM,rsssf:Red Arrows:1979-2025|rsssf:Red Arrows (Lusaka):2001-2025

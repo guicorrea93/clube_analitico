@@ -24,10 +24,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0016,2001,Primeira fase,A,5,,,Dan Gourmou FC,Entente FC,2,1,,,,,,,RSSSF,rsssf:niger01:78,,
 2001-0017,2001,Primeira fase,A,6,,,Entente FC,Espoir FC,1,0,,,,,,,RSSSF,rsssf:niger01:90,,
 2001-0018,2001,Primeira fase,B,6,,,Urana FC,AS CBK,5,1,,,,,,,RSSSF,rsssf:niger01:96,,
-2001-0019,2001,Primeira fase,A,8,,,JS Ténéré,Espoir FC,,,,,wo,,,,RSSSF,rsssf:niger01:116,,vitória do JS Ténéré sem placar conhecido (a página diz só quem venceu)
+2001-0019,2001,Primeira fase,A,8,,,JS Ténéré,Espoir FC,,,,,vit_m,,,,RSSSF,rsssf:niger01:116,,vitória do JS Ténéré sem placar conhecido (a página diz só quem venceu)
 2001-0020,2001,Primeira fase,B,8,,,Urana FC,Alkali Nassara,,,,,emp,,,,RSSSF,rsssf:niger01:119,,empate sem placar conhecido (a página diz só que foi empate)
 2001-0021,2001,Primeira fase,B,8,,,Liberté FC,US Gendarmerie Nationale,,,,,wo,,,,RSSSF,rsssf:niger01:120,,W.O.: vitória do Liberté FC (a tabela conta a vitória sem gols); forfait Gendarmerie
-2001-0022,2001,Primeira fase,B,8,,,Dan Baskoré,AS CBK,,,,,wo,,,,RSSSF,rsssf:niger01:121,,vitória do Dan Baskoré sem placar conhecido (a página diz só quem venceu)
+2001-0022,2001,Primeira fase,B,8,,,Dan Baskoré,AS CBK,,,,,vit_m,,,,RSSSF,rsssf:niger01:121,,vitória do Dan Baskoré sem placar conhecido (a página diz só quem venceu)
 2001-0023,2001,Primeira fase,A,9,2001-06-03,,Dan Gourmou FC,Espoir FC,2,0,,,,,,,RSSSF,rsssf:niger01:125,,
 2001-0024,2001,Primeira fase,A,9,2001-06-03,,Entente FC,JS Ténéré,0,1,,,,,,,RSSSF,rsssf:niger01:126,,
 2001-0025,2001,Primeira fase,A,9,2001-06-03,,Akokana FC,Jangorzo FC,0,0,,,,,,,RSSSF,rsssf:niger01:127,,
@@ -49,9 +49,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0041,2001,Fase final,,1,2001-08-18,,Akokana FC,Alkali Nassara,2,3,,,,,,,RSSSF,rsssf:niger01:194,,
 2001-0042,2001,Fase final,,1,2001-08-18,,JS Ténéré,Urana FC,1,2,,,,,,,RSSSF,rsssf:niger01:195,,
 2001-0043,2001,Fase final,,1,2001-08-20,,Jangorzo FC,Dan Baskoré,2,1,,,,,,,RSSSF,rsssf:niger01:197,,
-2001-0044,2001,Fase final,,2,2001-08-22,,Alkali Nassara,Urana FC,,,,,wo,,,,RSSSF,rsssf:niger01:200,,vitória do Alkali Nassara sem placar conhecido (a página diz só quem venceu); by 1 goal
-2001-0045,2001,Fase final,,2,2001-08-22,,Jangorzo FC,Akokana FC,,,,,wo,,,,RSSSF,rsssf:niger01:201,,vitória do Jangorzo FC sem placar conhecido (a página diz só quem venceu)
-2001-0046,2001,Fase final,,2,2001-08-22,,JS Ténéré,Dan Baskoré,,,,,wo,,,,RSSSF,rsssf:niger01:202,,vitória do JS Ténéré sem placar conhecido (a página diz só quem venceu); by 1 goal
+2001-0044,2001,Fase final,,2,2001-08-22,,Alkali Nassara,Urana FC,,,,,vit_m,,,,RSSSF,rsssf:niger01:200,,vitória do Alkali Nassara sem placar conhecido (a página diz só quem venceu); by 1 goal
+2001-0045,2001,Fase final,,2,2001-08-22,,Jangorzo FC,Akokana FC,,,,,vit_m,,,,RSSSF,rsssf:niger01:201,,vitória do Jangorzo FC sem placar conhecido (a página diz só quem venceu)
+2001-0046,2001,Fase final,,2,2001-08-22,,JS Ténéré,Dan Baskoré,,,,,vit_m,,,,RSSSF,rsssf:niger01:202,,vitória do JS Ténéré sem placar conhecido (a página diz só quem venceu); by 1 goal
 2001-0047,2001,Fase final,,3,2001-08-24,,Jangorzo FC,Alkali Nassara,1,1,,,,,,,RSSSF,rsssf:niger01:205,,
 2001-0048,2001,Fase final,,3,2001-08-24,,Dan Baskoré,Urana FC,1,1,,,,,,,RSSSF,rsssf:niger01:206,,
 2001-0049,2001,Fase final,,3,2001-08-24,,Akokana FC,JS Ténéré,1,1,,,,,,,RSSSF,rsssf:niger01:207,,
@@ -80,7 +80,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0017,2003,Primeira fase,B,2,2003-02-22,,Urana FC,AS CBK,2,0,,,,,,,RSSSF,rsssf:niger03:84,,
 2003-0018,2003,Primeira fase,B,2,2003-02-22,,Jangorzo FC,Olympic FC,,,,,wo,,,,RSSSF,rsssf:niger03:85,,W.O.: vitória do Jangorzo FC (a tabela conta a vitória sem gols); awarded to Jangorzo; originally 2-2; Olympic 1 point deducted
 2003-0019,2003,Primeira fase,B,2,2003-02-22,,Aigle d'Agadez,Zumunta AC,0,4,,,,,,,RSSSF,rsssf:niger03:86,,
-2003-0020,2003,Primeira fase,B,2,2003-02-26,,Alkali Nassara,National Dendi,,,,,wo,,,,RSSSF,rsssf:niger03:88,,vitória do Alkali Nassara sem placar conhecido (a página diz só quem venceu)
+2003-0020,2003,Primeira fase,B,2,2003-02-26,,Alkali Nassara,National Dendi,,,,,vit_m,,,,RSSSF,rsssf:niger03:88,,vitória do Alkali Nassara sem placar conhecido (a página diz só quem venceu)
 2003-0021,2003,Primeira fase,A,3,2003-03-01,,Espoir FC,Gourama FC,3,0,,,,,,,RSSSF,rsssf:niger03:93,,
 2003-0022,2003,Primeira fase,A,3,2003-03-01,,Entente FC,Dan Baskoré,1,0,,,,,,,RSSSF,rsssf:niger03:94,,
 2003-0023,2003,Primeira fase,A,3,2003-03-12,,AS GNN,Liberté FC,1,0,,,,,,,RSSSF,rsssf:niger03:96,,
@@ -200,7 +200,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0137,2003,Primeira fase,B,14,2003-06-01,,US Gendarmerie Nationale,Zumunta AC,1,0,,,,,,,RSSSF,rsssf:niger03:292,,
 2003-0138,2003,Primeira fase,B,14,2003-06-01,,AS CBK,Jangorzo FC,0,1,,,,,,,RSSSF,rsssf:niger03:293,,
 2003-0139,2003,Primeira fase,B,14,2003-06-22,,JS Ténéré,Alkali Nassara,0,0,,,,,,,RSSSF,rsssf:niger03:295,,
-2003-0140,2003,Primeira fase,B,14,,,Olympic FC,National Dendi,,,,,wo,,,,RSSSF,rsssf:niger03:297,,vitória do Olympic FC sem placar conhecido (a página diz só quem venceu)
+2003-0140,2003,Primeira fase,B,14,,,Olympic FC,National Dendi,,,,,vit_m,,,,RSSSF,rsssf:niger03:297,,vitória do Olympic FC sem placar conhecido (a página diz só quem venceu)
 2003-0141,2003,Primeira fase,A,15,2003-06-07,,Entente FC,AS GNN,0,1,,,,,,,RSSSF,rsssf:niger03:302,,
 2003-0142,2003,Primeira fase,A,15,2003-06-07,,Liberté FC,Espoir FC,1,3,,,,,,,RSSSF,rsssf:niger03:303,,
 2003-0143,2003,Primeira fase,A,15,2003-06-07,,Dan Baskoré,Akokana FC,0,2,,,,,,,RSSSF,rsssf:niger03:304,,
@@ -546,8 +546,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0030,2008,Primeira fase,B,5,2008-05-14,,AS Police de Niamey,Sahel SC,1,0,,,,,,,RSSSF,rsssf:niger08:143,,
 2008-0031,2008,Primeira fase,B,7,2008-05-17,,AS GNN,Sahel SC,0,1,,,,,,,RSSSF,rsssf:niger08:147,,
 2008-0032,2008,Primeira fase,B,7,2008-05-17,,Soniantcha FC,US Gendarmerie Nationale,0,1,,,,,,,RSSSF,rsssf:niger08:148,,
-2008-0033,2008,Primeira fase,B,6,2008-05-21,,Sahel SC,AS Police de Niamey,,,,,wo,,,,RSSSF,rsssf:niger08:152,,vitória do Sahel SC sem placar conhecido (a página diz só quem venceu)
-2008-0034,2008,Primeira fase,B,6,2008-05-21,,AS GNN,Soniantcha FC,,,,,wo,,,,RSSSF,rsssf:niger08:153,,vitória do AS GNN sem placar conhecido (a página diz só quem venceu)
+2008-0033,2008,Primeira fase,B,6,2008-05-21,,Sahel SC,AS Police de Niamey,,,,,vit_m,,,,RSSSF,rsssf:niger08:152,,vitória do Sahel SC sem placar conhecido (a página diz só quem venceu)
+2008-0034,2008,Primeira fase,B,6,2008-05-21,,AS GNN,Soniantcha FC,,,,,vit_m,,,,RSSSF,rsssf:niger08:153,,vitória do AS GNN sem placar conhecido (a página diz só quem venceu)
 2008-0035,2008,Primeira fase,B,8,2008-05-24,,Soniantcha FC,AS Police de Niamey,0,3,,,,,,,RSSSF,rsssf:niger08:157,,
 2008-0036,2008,Primeira fase,B,8,2008-05-24,,US Gendarmerie Nationale,AS GNN,0,1,,,,,,,RSSSF,rsssf:niger08:158,,
 2008-0037,2008,Primeira fase,B,9,2008-06-01,,AS Police de Niamey,US Gendarmerie Nationale,1,1,,,,,,,RSSSF,rsssf:niger08:162,,
@@ -569,7 +569,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0053,2008,Primeira fase,C,6,2008-05-17,,Dan Baskoré,Lada FC,2,0,,,,,,,RSSSF,rsssf:niger08:221,,
 2008-0054,2008,Primeira fase,C,6,2008-05-17,,Jangorzo FC,ASAF,2,0,,,,,,,RSSSF,rsssf:niger08:222,,
 2008-0055,2008,Primeira fase,C,8,2008-05-24,,Espoir FC,Dan Baskoré,1,0,,,,,,,RSSSF,rsssf:niger08:227,,
-2008-0056,2008,Primeira fase,C,8,2008-06-04,,Lada FC,Jangorzo FC,,,,,wo,,,,RSSSF,rsssf:niger08:229,,vitória do Jangorzo FC sem placar conhecido (a página diz só quem venceu)
+2008-0056,2008,Primeira fase,C,8,2008-06-04,,Lada FC,Jangorzo FC,,,,,vit_v,,,,RSSSF,rsssf:niger08:229,,vitória do Jangorzo FC sem placar conhecido (a página diz só quem venceu)
 2008-0057,2008,Primeira fase,C,9,2008-06-01,,ASAF,Dan Baskoré,1,3,,,,,,,RSSSF,rsssf:niger08:233,,
 2008-0058,2008,Primeira fase,C,9,2008-06-01,,Lada FC,Espoir FC,2,4,,,,,,,RSSSF,rsssf:niger08:234,,
 2008-0059,2008,Primeira fase,C,10,2008-06-08,,Dan Baskoré,Jangorzo FC,0,1,,,,,,,RSSSF,rsssf:niger08:238,,
@@ -633,7 +633,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0003,2009,Primeira fase,B,1,2009-04-08,,AS FAN,Soniantcha FC,4,1,,,,,,,RSSSF,rsssf:niger09:96,,
 2009-0004,2009,Primeira fase,B,1,2009-04-08,,ASN Nigelec,AS Douanes de Niamey,1,1,,,,,,,RSSSF,rsssf:niger09:97,,
 2009-0005,2009,Primeira fase,C,1,2009-04-08,,Jangorzo FC,AS Madaoua,0,0,,,,,,,RSSSF,rsssf:niger09:101,,
-2009-0006,2009,Primeira fase,C,1,,,Espoir FC,ASAF,,,,,wo,,,,RSSSF,rsssf:niger09:103,,"vitória do ASAF sem placar conhecido (a página diz só quem venceu); ASAF won, possibly awarded"
+2009-0006,2009,Primeira fase,C,1,,,Espoir FC,ASAF,,,,,vit_v,,,,RSSSF,rsssf:niger09:103,,"vitória do ASAF sem placar conhecido (a página diz só quem venceu); ASAF won, possibly awarded"
 2009-0007,2009,Primeira fase,D,1,2009-04-08,,Akokana FC,Urana FC,0,0,,,,,,,RSSSF,rsssf:niger09:106,,
 2009-0008,2009,Primeira fase,D,1,2009-04-08,,Dan Gourmou FC,Entente FC,0,0,,,,,,,RSSSF,rsssf:niger09:107,,
 2009-0009,2009,Primeira fase,A,2,2009-04-12,,Kandadji Sport,AS Police de Niamey,0,3,,,,,,,RSSSF,rsssf:niger09:112,,
@@ -726,10 +726,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0096,2009,Fase final,,3,2009-06-14,,Sahel SC,AS Madaoua,3,1,,,,,,,RSSSF,rsssf:niger09:331,,
 2009-0097,2009,Fase final,,3,2009-06-14,,AS FAN,Akokana FC,0,3,,,,,,,RSSSF,rsssf:niger09:332,,
 2009-0098,2009,Fase final,,3,2009-06-14,,AS GNN,Urana FC,4,0,,,,,,,RSSSF,rsssf:niger09:333,,
-2009-0099,2009,Fase final,,4,2009-06-21,,Akokana FC,AS Douanes de Niamey,,,,,wo,,,,RSSSF,rsssf:niger09:337,,vitória do Akokana FC sem placar conhecido (a página diz só quem venceu); by 3 goals?
-2009-0100,2009,Fase final,,4,2009-06-21,,Jangorzo FC,AS FAN,,,,,wo,,,,RSSSF,rsssf:niger09:338,,vitória do Jangorzo FC sem placar conhecido (a página diz só quem venceu)
+2009-0099,2009,Fase final,,4,2009-06-21,,Akokana FC,AS Douanes de Niamey,,,,,vit_m,,,,RSSSF,rsssf:niger09:337,,vitória do Akokana FC sem placar conhecido (a página diz só quem venceu); by 3 goals?
+2009-0100,2009,Fase final,,4,2009-06-21,,Jangorzo FC,AS FAN,,,,,vit_m,,,,RSSSF,rsssf:niger09:338,,vitória do Jangorzo FC sem placar conhecido (a página diz só quem venceu)
 2009-0101,2009,Fase final,,4,2009-06-21,,Urana FC,Sahel SC,,,,,emp,,,,RSSSF,rsssf:niger09:339,,empate sem placar conhecido (a página diz só que foi empate)
-2009-0102,2009,Fase final,,4,2009-06-28,,AS Madaoua,AS GNN,,,,,wo,,,,RSSSF,rsssf:niger09:341,,vitória do AS GNN sem placar conhecido (a página diz só quem venceu)
+2009-0102,2009,Fase final,,4,2009-06-28,,AS Madaoua,AS GNN,,,,,vit_v,,,,RSSSF,rsssf:niger09:341,,vitória do AS GNN sem placar conhecido (a página diz só quem venceu)
 2009-0103,2009,Fase final,,5,2009-06-24,,Akokana FC,Sahel SC,0,0,,,,,,,RSSSF,rsssf:niger09:344,,
 2009-0104,2009,Fase final,,5,2009-06-24,,AS Madaoua,AS FAN,0,3,,,,,,,RSSSF,rsssf:niger09:345,,
 2009-0105,2009,Fase final,,5,2009-06-24,,Jangorzo FC,AS GNN,0,0,,,,,,,RSSSF,rsssf:niger09:346,,
@@ -1181,7 +1181,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0030,2012/13,Fase única,,5,2013-01-12,,AS GNN,Jangorzo FC,3,0,,,,,,,RSSSF,rsssf:niger2013:67,,
 2012-13-0031,2012/13,Fase única,,5,2013-01-12,,Espoir FC,Alkali Nassara,1,0,,,,,,,RSSSF,rsssf:niger2013:68,,
 2012-13-0032,2012/13,Fase única,,5,2013-01-19,,Akokana FC,US Gendarmerie Nationale,0,0,,,,,,,RSSSF,rsssf:niger2013:70,,
-2012-13-0033,2012/13,Fase única,,5,2013-01-23,,Dan Kassawa FC,AS Douanes de Niamey,,,,,wo,,,,RSSSF,rsssf:niger2013:72,,vitória do AS Douanes de Niamey sem placar conhecido (a página diz só quem venceu)
+2012-13-0033,2012/13,Fase única,,5,2013-01-23,,Dan Kassawa FC,AS Douanes de Niamey,,,,,vit_v,,,,RSSSF,rsssf:niger2013:72,,vitória do AS Douanes de Niamey sem placar conhecido (a página diz só quem venceu)
 2012-13-0034,2012/13,Fase única,,5,2013-01-24,,Urana FC,Zumunta AC,1,0,,,,,,,RSSSF,rsssf:niger2013:74,,
 2012-13-0035,2012/13,Fase única,,6,2013-01-15,,AS Douanes de Niamey,Jangorzo FC,6,0,,,,,,,RSSSF,rsssf:niger2013:80,,
 2012-13-0036,2012/13,Fase única,,7,2013-01-26,,Espoir FC,Dan Kassawa FC,3,0,,,,,,,RSSSF,rsssf:niger2013:88,,also reported 1-0
@@ -1202,7 +1202,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0051,2012/13,Fase única,,9,2013-02-10,,Urana FC,Akokana FC,0,1,,,,,,,RSSSF,rsssf:niger2013:115,,
 2012-13-0052,2012/13,Fase única,,9,2013-02-10,,Olympic FC,ASN Nigelec,0,0,,,,,,,RSSSF,rsssf:niger2013:116,,
 2012-13-0053,2012/13,Fase única,,9,2013-02-10,,Sahel SC,US Gendarmerie Nationale,1,0,,,,,,,RSSSF,rsssf:niger2013:117,,
-2012-13-0054,2012/13,Fase única,,9,2013-02-11,,Zumunta AC,AS GNN,,,,,wo,,,,RSSSF,rsssf:niger2013:119,,vitória do AS GNN sem placar conhecido (a página diz só quem venceu)
+2012-13-0054,2012/13,Fase única,,9,2013-02-11,,Zumunta AC,AS GNN,,,,,vit_v,,,,RSSSF,rsssf:niger2013:119,,vitória do AS GNN sem placar conhecido (a página diz só quem venceu)
 2012-13-0055,2012/13,Fase única,,10,2013-02-17,,ASN Nigelec,Alkali Nassara,2,0,,,,,,,RSSSF,rsssf:niger2013:123,,
 2012-13-0056,2012/13,Fase única,,10,2013-02-17,,Espoir FC,US Gendarmerie Nationale,0,0,,,,,,,RSSSF,rsssf:niger2013:124,,
 2012-13-0057,2012/13,Fase única,,10,2013-02-17,,Urana FC,Dan Kassawa FC,0,0,,,,,,,RSSSF,rsssf:niger2013:125,,

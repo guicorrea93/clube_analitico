@@ -404,7 +404,16 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     lugar, mas o conjunto delas é vazio (sem efeito); as outras 8 ligas com o conjunto preenchido estavam certas.
     **Parte 2 feita:** o código comum consertado com as sugestões dos agentes (ver a seção 4, "Conserto do código comum
     de 24/12"); 32 ligas regeradas, cada diferença conferida na página; nenhuma tabela passou a divergir e duas passaram
-    a fechar.
+    a fechar. **Parte 3 feita:** os achados da revisão (186 da coleta da África) corrigidos por um multiagente de 9
+    agentes, um por liga (civ, lby, cgo, zam, gui, mtn, bot, sen) e um para os espalhados (egy, gha, cod, tun, cmr): 179
+    corrigidos ou já resolvidos, 4 sem fonte (CIV1-013, MTN1-011, SEN1-017, CMR1-004) e os 3 do "vit_m" feitos à parte
+    em todas as ligas; também o `_LINHA_TAB` comum. As pendências de cada liga estão no `documentar.py`. **Ficam para
+    depois** (sugestões dos agentes ao comum, que cada liga já contornou): a nota em duas colunas com autores na coluna
+    da esquerda (RC5-122: rsa-1 2006/07 e tan-1 2007/08 ainda com o defeito); "Championship Final" sem data no
+    `_MATA_SEM_DATA` (LBY1-017); intervalo no mesmo mês ("[May 16-29]"), "[between Feb 26 and Mar 9]", "[inferred,
+    before Jun 28]" e "[ppd]" como cabeçalho sem dia (BOT1-006); "Week N" como rodada (zam-1); "played <data>" na nota
+    como data (CIV1-012); a ordem dos eliminados pela D-02 nas ligas que ainda usam a posição no grupo (CIV1-019). Fora
+    da África: o `futebol/carregar_pacotes.py` só renomeia o país quando o nome é igual ao código (BOT1-013, agente 1).
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -463,6 +472,10 @@ diferença conferida na página. Nenhuma tabela publicada passou a divergir; dua
 - **`ogol.calendario(..., slug=None)`:** com o nome da edição, as tentativas alternam o endereço curto e o com o nome
   (gnb-1, les-1).
 - **`wikipedia.lista_campeoes`:** cabeçalho com "|" e texto em negrito ("| '''Année'''", eth-1, cta-1).
+- **`_LINHA_TAB` (parte 3, 24/12):** linha de tabela com a posição sem o ponto (" 3 Ajax de Ouenzé  22 ...", CGO1-002) e
+  com o número de jogos colado no fim do nome ("(Nouakchott)19", MTN1-001).
+- **Vitória sem placar conhecido ("A bt B"):** o `importar.py` de cada liga grava `vit_m`/`vit_v` (o código que a
+  Oceania, a Europa e o painel já usam), e não mais `wo`; o W.O. de verdade ("awarded", "w/o") segue `wo` (CIV1-014).
 - **Não mudou** (fica na liga): o "Inter-Group Stage" da eth-1 (o comum trata "Inter-group" como a fase entre grupos, que
   vale nas outras ligas) e os `autores.py`, que são cópias por liga (stp-1 "June 45", eri-1 "(10)").
 

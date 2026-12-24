@@ -11,31 +11,31 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,pontos_empat
 1986,1986,1986,Championnat National de Première Division,1,2,,,sem jogos (só o campeão),ASC Police,,,a RSSSF só traz o campeão
 1987,1987,1987,Championnat National de Première Division,1,2,,,sem jogos (só o campeão),ASC Police,,,a RSSSF só traz o campeão
 1988,1988,1988,Championnat National de Première Division,12,2,,,sem jogos (só a classificação incompleta),ASC Police,ASC Air Mauritanie,,"a RSSSF só traz a tabela final, com os pontos (""Final(?) Table"", a página: ""1988 (1988/89?)""); 12 clubes em turno único (a soma dos pontos, 132, é a de 66 jogos com 2 pontos)"
-1990,1990,1990,Championnat National de Première Division,1,2,,,sem jogos (só o campeão),ASC Police,,,a RSSSF só traz o campeão e os outros clubes da 1ª divisão
+1990,1990,1990,Championnat National de Première Division,12,2,,,sem jogos (só o campeão),ASC Police,,,a RSSSF só traz o campeão e os outros clubes da 1ª divisão
 1991,1991,1991,Championnat National de Première Division,5,2,,,sem jogos (só a classificação incompleta),ASC Police,Port Autonome de Nouadhibou,,"a RSSSF só traz os cinco primeiros da tabela final, sem números"
 1992,1992,1992,Championnat National de Première Division,10,2,,,sem jogos (só a classificação incompleta),FC Ksar,ASC Air Mauritanie,,"a RSSSF só traz a tabela final com os jogos e os pontos (10 clubes, turno e returno)"
 1993,1993,1993,Championnat National de Première Division,6,2,,,sem jogos (só a classificação incompleta),FC Ksar,AS Garde Nationale,,"a RSSSF só traz os seis primeiros da tabela final, sem números"
-1994,1994,1994,Championnat National de Première Division,1,3,,,sem jogos (só o campeão),AS Garde Nationale,,,a RSSSF só traz o campeão
-1995,1995,1995,Championnat National de Première Division,1,3,,,sem jogos (só o campeão),ASC Sonalec,,,a RSSSF só traz o campeão
-1998,1998,1998,Championnat National de Première Division,1,3,,,sem jogos (só o campeão),AS Garde Nationale,,,a RSSSF só traz o campeão e os outros clubes da 1ª divisão
-1999,1999,1999,Championnat National de Première Division,1,3,,,sem jogos (só o campeão),SDPA Trarza,,,a RSSSF só traz o campeão e os outros clubes da 1ª divisão
-2000,2000,2000,Championnat National de Première Division,2,3,,,jogos incompletos (só os resultados que a página traz),ASC Mauritel,ASC Air Mauritanie,RSSSF,"a RSSSF só traz a fase final (""Championship Playoff"", quatro clubes, um deles sem nome na página): a classificação são os dois primeiros"
-2001,2001,2001,Championnat National de Première Division,1,3,,,jogos incompletos (só os resultados que a página traz),FC Nouadhibou,,RSSSF,a RSSSF só traz as seis primeiras rodadas e o campeão (FC Nouadhibou)
-2002,2002,2002,Championnat National de Première Division,2,3,,,jogos incompletos (só os resultados que a página traz),FC Nouadhibou,Nouakchott King's,RSSSF,"a RSSSF só traz algumas rodadas (o campeonato teve 36, quatro turnos) e os dois primeiros da tabela final"
+1994,1994,1994,Championnat National de Première Division,1,,,,sem jogos (só o campeão),AS Garde Nationale,,,a RSSSF só traz o campeão
+1995,1995,1995,Championnat National de Première Division,1,,,,sem jogos (só o campeão),ASC Sonalec,,,a RSSSF só traz o campeão
+1998,1998,1998,Championnat National de Première Division,11,,,,sem jogos (só o campeão),AS Garde Nationale,,,a RSSSF só traz o campeão e os outros clubes da 1ª divisão
+1999,1999,1999,Championnat National de Première Division,11,,,,sem jogos (só o campeão),SDPA Trarza,,,a RSSSF só traz o campeão e os outros clubes da 1ª divisão
+2000,2000,2000,Championnat National de Première Division,11,3,,,jogos incompletos (só os resultados que a página traz),ASC Mauritel,ASC Air Mauritanie,RSSSF,"a RSSSF só traz a fase final (""Championship Playoff"", quatro clubes, um deles sem nome na página): a classificação são os dois primeiros"
+2001,2001,2001,Championnat National de Première Division,9,3,,,jogos incompletos (só os resultados que a página traz),FC Nouadhibou,,RSSSF,"a RSSSF só traz as seis primeiras rodadas e o campeão (FC Nouadhibou); o SMCP e o ASC SNIM foram rebaixados, segundo a página (""SMCP (Nouadhibou) and ASC SNIM (Nouadhibou) were apparently relegated"")"
+2002,2002,2002,Championnat National de Première Division,10,3,,,jogos incompletos (só os resultados que a página traz),FC Nouadhibou,Nouakchott King's,RSSSF,"a RSSSF só traz algumas rodadas (o campeonato teve 36, quatro turnos) e os dois primeiros da tabela final"
 2003,2003,2003,Championnat National de Première Division,14,3,,,jogos incompletos (só os resultados que a página traz),Nouakchott King's,ASAC Concorde,RSSSF,
-2004,2004,2004,Championnat National de Première Division,12,3,,,jogos incompletos (só os resultados que a página traz),FC Ksar,Nouakchott King's,RSSSF,"a classificação é a tabela da página ""on Oct 5"" (só os jogos, o saldo e os pontos); o ASC Gendrim e o Terrouzi FC desistiram (só os jogos do 1º turno contam) e foram rebaixados: não estão nela"
+2004,2004,2004,Championnat National de Première Division,14,3,,,jogos incompletos (só os resultados que a página traz),FC Ksar,Nouakchott King's,RSSSF,"a classificação é a tabela da página ""on Oct 5"" (só os jogos, o saldo e os pontos); o ASC Gendrim e o Terrouzi FC desistiram (problemas financeiros; só os jogos do 1º turno contam) e foram rebaixados: estão no fim, em 13º e 14º, sem números (a página os lista sem posição, ""[forfeit] Relegated"")"
 2005,2005,2005,Championnat National de Première Division,14,3,,,pontos corridos,Nouakchott King's,Chemal FC,RSSSF,
-2005/06,2005,2006,Championnat National de Première Division,12,3,,,2 grupos + grupos do título e do rebaixamento,ASC Mauritel,ASC Entente Sebkha,RSSSF; ogol,
+2005/06,2005,2006,Championnat National de Première Division,12,3,,,2 grupos + grupos do título e do rebaixamento,ASC Mauritel,ASC Entente Sebkha,RSSSF; ogol,"o ASC Air Mauritanie e o FC Nouadhibou desistiram (""NB: ASC Air Mauritanie (Nouakchott) and FC Nouadhibou withdrew""): 12 clubes; o ""Play-down"" parou na 2ª rodada (a 3ª ficou sem resultado) e a página não diz quem caiu: o ACAS Teyarett e o ASC Oasis d'Atar não jogam a 2006/07 (sem a marca de rebaixado)"
 2006/07,2006,2007,Championnat National de Première Division,12,3,,,pontos corridos,Nouakchott King's,ASC SNIM,RSSSF,
 2007/08,2007,2008,Championnat National de Première Division,12,3,,,pontos corridos,ASAC Concorde,FC Ksar,RSSSF,
 2009,2009,2009,Championnat National de Première Division,12,3,,,pontos corridos,ASC SNIM,ASAC Concorde,RSSSF,
 2010,2010,2010,Championnat National de Première Division,12,3,,,pontos corridos,ASC SNIM,FC Tevragh-Zeïne,RSSSF,
-2010/11,2010,2011,Championnat National de Première Division,9,3,,,pontos corridos,FC Nouadhibou,FC Tevragh-Zeïne,RSSSF; Wikipédia,
+2010/11,2010,2011,Championnat National de Première Division,9,3,,,pontos corridos,FC Nouadhibou,FC Tevragh-Zeïne,RSSSF; Wikipédia,"o ASC Nasr (Nouakchott King's), o ASC Mauritel e o ACAS Teyarett foram excluídos por não cumprirem o regulamento (""excluded for failing to comply with regulations""): 9 clubes"
 2011/12,2011,2012,Championnat National de Première Division,14,3,,,pontos corridos,FC Tevragh-Zeïne,FC Nouadhibou,RSSSF,
 2012/13,2012,2013,Championnat National de Première Division,14,3,,,pontos corridos,FC Nouadhibou,FC Ksar,RSSSF,
 2013/14,2013,2014,Championnat National de Première Division,14,3,,,2 grupos + grupos do título e do rebaixamento,FC Nouadhibou,ASAC Concorde,RSSSF,
 2014/15,2014,2015,Ligue 1 (Super D1),14,3,,,pontos corridos,FC Tevragh-Zeïne,ASC SNIM,RSSSF; Wikipédia,
-2015/16,2015,2016,Ligue 1 (Super D1),13,3,,,pontos corridos,FC Tevragh-Zeïne,FC Nouadhibou,RSSSF; Wikipédia,
+2015/16,2015,2016,Ligue 1 (Super D1),13,3,,,pontos corridos,FC Tevragh-Zeïne,FC Nouadhibou,RSSSF; Wikipédia,"o ASC Guemeul desistiu (""FC Guemeul de Satara (Rosso) withdrew""): 13 clubes"
 2016/17,2016,2017,Ligue 1 (Super D1),14,3,,,pontos corridos,ASAC Concorde,FC Tevragh-Zeïne,RSSSF; Wikipédia,
 2017/18,2017,2018,Ligue 1 (Super D1),14,3,,,pontos corridos,FC Nouadhibou,ASC Kédia,RSSSF; ogol; Wikipédia,
 2018/19,2018,2019,Ligue 1 (Super D1),14,3,,,pontos corridos,FC Nouadhibou,ASAC Concorde,RSSSF; ogol; Wikipédia,
@@ -44,5 +44,5 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,pontos_empat
 2021/22,2021,2022,Ligue 1 (Super D1),14,3,,,pontos corridos,FC Nouadhibou,FC Tevragh-Zeïne,RSSSF; ogol,
 2022/23,2022,2023,Ligue 1 (Super D1),14,3,,,pontos corridos,FC Nouadhibou,Chemal FC,RSSSF; ogol; Wikipédia,
 2023/24,2023,2024,Ligue 1 (Super D1),14,3,,,pontos corridos,FC Nouadhibou,AS Douanes,RSSSF; ogol; Wikipédia,
-2024/25,2024,2025,Ligue 1 (Super D1),16,3,,,pontos corridos,FC Nouadhibou,Chemal FC,RSSSF; ogol; Wikipédia,"o Al-Hilal de Omdurman e o Al-Merreikh, do Sudão, jogaram como convidados, por causa da guerra no Sudão, sem poder ganhar o título (""hors concours""): o Al-Hilal terminou em 1º (""champion d'honneur"") e o campeão é o FC Nouadhibou, 2º (decisão do Guilherme, 16/12/2026: os jogos e a tabela como a página); em 2025/26 os dois foram jogar a liga de Ruanda"
+2024/25,2024,2025,Ligue 1 (Super D1),16,3,,,pontos corridos,FC Nouadhibou,Chemal FC,RSSSF; ogol; Wikipédia,"o Al-Hilal de Omdurman e o Al-Merreikh, do Sudão, jogaram como convidados, por causa da guerra no Sudão, sem poder ganhar o título (""hors concours""): o Al-Hilal terminou em 1º (""champion d'honneur"") e o campeão é o FC Nouadhibou, 2º (decisão do Guilherme, 16/12/2026, D-147 A: os jogos e a tabela como a página); em 2025/26 os dois foram jogar a liga de Ruanda"
 2025/26,2025,2026,Ligue 1 (Super D1),14,3,,,pontos corridos,FC Nouadhibou,FC Nzidane,RSSSF; ogol,

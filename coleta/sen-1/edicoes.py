@@ -18,8 +18,12 @@ Fontes dos jogos por edição:
   repetem o título no índice do topo); linha final None: a copa ou outra divisão (FIM_PADRAO).
 - o ogol (Ligue 1) tem os jogos de 2010/11 a 2025/26: a base dos jogos de 2010/11 e 2011/12 (a RSSSF só traz a tabela
   e poucos jogos) e a 2ª fonte (data e placar) dos outros anos, casado em outras_fontes.
-Pontos: 3-2-1 em 1959/60 (a página: "3-2-1 points system"); 2-1-0 de 1964 a 1990/91 (as tabelas de 1981 e 1990/91 contam
-assim); 3-1-0 desde 1991/92.
+Pontos: 3-2-1 em 1959/60 (a página: "3-2-1 points system"); 2-1-0 de 1964 a 1991/92 (as tabelas de 1981, 1990/91 e
+1991/92 contam assim: ASEC Ndiambour 14-13-3 = 41 em 1991/92; a Wikipédia fr 1991-1992: "Victoire : 2 points", SEN1-003);
+3-1-0 desde 1992/93 (a fr 1992-1993: "Victoire : 3 points").
+
+Decisões da revisão (docs/revisao/decisoes-guilherme.md): D-149 A (SEN1-D1, escopo confirmado como está, com a nota de
+1962 na observação de 1964); a temporada entre a 1988/89 e a 1990/91 é a "1989/90" (a lista diz "1990"; SEN1-016).
 """
 from __future__ import annotations
 
@@ -81,7 +85,7 @@ def _duas(a: int) -> str:
 
 
 _LISTA = (["1959/60", "1964", "1965"] + [str(a) for a in range(1966, 1989)]
-          + ["1988/89", "1990", "1990/91", "1991/92", "1992/93", "1993/94"] + [str(a) for a in range(1995, 2001)]
+          + ["1988/89", "1989/90", "1990/91", "1991/92", "1992/93", "1993/94"] + [str(a) for a in range(1995, 2001)]
           + [_duas(a) for a in range(2000, 2004)] + ["2005", "2006", "2006/07", "2008", "2009", "2010", "2010/11",
           "2011/12", "2013"] + [_duas(a) for a in range(2013, 2020)] + ["2021"] + [_duas(a) for a in range(2021, 2026)])
 _PAG = {"1959/60": "sene60", "1981": "sene81", "1982": "sene82", "1984": "sene84", "1988/89": "sene89",
@@ -92,7 +96,8 @@ _PAG.update({_duas(a - 1): f"sene{a % 100:02d}" for a in (2001, 2002, 2003, 2004
 _PAG["2010"] = "sene2010"
 _PAG.update({_duas(a - 1): f"sene{a}" for a in list(range(2014, 2021)) + list(range(2022, 2027))})
 # rótulo da lista de campeões da RSSSF -> rótulo da edição (a lista usa o ano do fim; a página dá as duas metades)
-ROTULO_LISTA = {"1960": "1959/60", "1989": "1988/89", "1991": "1990/91", "1992": "1991/92", "1993": "1992/93",
+# ("1990": a temporada entre a 1988/89 e a 1990/91, páginas de duas metades, é a 1989/90; SEN1-016)
+ROTULO_LISTA = {"1960": "1959/60", "1989": "1988/89", "1990": "1989/90", "1991": "1990/91", "1992": "1991/92", "1993": "1992/93",
                 "1994": "1993/94", "2007": "2006/07", "2011": "2010/11", "2012": "2011/12",
                 **{str(a): _duas(a - 1) for a in (2001, 2002, 2003, 2004)},
                 **{str(a): _duas(a - 1) for a in list(range(2014, 2021)) + list(range(2022, 2027))}}
@@ -120,7 +125,37 @@ _POR["2019/20"].cancelada = "campeonato abandonado (covid-19), sem campeão"
 _POR["1966"].obs = ("a RSSSF só traz o campeão; \"some sources list Olympique (Thiès) as 1966 champions\" (a Wikipédia en "
                     "também): vale a RSSSF (decisão do Guilherme, 16/12/2026, como a D-44)")
 _POR["1964"].obs = ("a RSSSF só traz o campeão; \"some sources list US Rail (Thiès) as 1962 champions but omit the 1964 "
-                    "title of Olympique (Thiès)\": vale a RSSSF")
+                    "title of Olympique (Thiès)\" (a Wikipédia fr e o transfermarkt dão o US Rail campeão de 1962): vale a "
+                    "RSSSF (D-149 A)")
+_POR["1965"].obs = ("a RSSSF só diz que o título não foi atribuído (decisão do Guilherme, 16/12/2026, confirmada na D-149 A: "
+                    "entra sem campeão)")
+# nome da época do campeão (SEN1-015): a lista da RSSSF dá o nome de então
+_POR["1968"].obs = ("a RSSSF só traz o campeão, com o nome Foyer France Sénégal (o ASC Jaraaf nasceu em 1969 da fusão do "
+                    "Foyer France com os Espoirs de Dakar, de quem é o herdeiro: \"ASC Jaraaf (Dakar) [includes Foyer France]\")")
+_POR["1979"].obs = "a RSSSF só traz o campeão (com o nome ASF Police) e o vice"
+# rótulo da temporada (SEN1-016): a lista usa só o ano do fim
+_POR["1989/90"].obs = ("a RSSSF só traz o campeão e o vice; a lista diz \"1990\": é a temporada entre a 1988/89 e a 1990/91, "
+                       "que as páginas dão em duas metades")
+_POR["1988"].obs = ("a RSSSF só traz o campeão; a lista diz \"1988\": provavelmente a temporada 1987/88 (sem fonte que diga; "
+                    "a 1988/89 é a seguinte)")
+# notas das páginas que explicam o que a classificação mostra (SEN1-018)
+_POR["2002/03"].obs = ("sem rebaixamento: depois da polêmica da queda da ASC Police (pelo jogo da 26ª rodada dado fora de "
+                       "campo), a federação passou a liga para 20 clubes e subiram 6 da 2ª divisão")
+_POR["2006"].obs = ("o CSS Richard-Toll caiu: a página diz que ele terminou em 9º do grupo A com 14 pontos (\"source of error "
+                    "not clear\"), embora a tabela dê 17 pontos e o 7º lugar; o ASEC Ndiambour, 9º da tabela, ficou")
+_POR["2006/07"].obs = ("8 clubes foram excluídos de todas as competições nacionais no meio da temporada (ASC Jaraaf, ASC Jeanne "
+                       "d'Arc, Port Autonome, DUC, ASC Yakaar, Renaissance de Dakar, US Gorée e ASC HLM; Jaraaf, Port, DUC e "
+                       "Yakaar rebaixados pela comissão disciplinar): ficam na classificação dos grupos, sem a marca, porque "
+                       "todos voltam em 2008")
+_POR["2009"].obs = ("a página diz que, \"apparently\", o CSS Richard-Toll ganhou depois um jogo fora de campo e terminou em 2º "
+                    "do grupo A; a classificação fica com a tabela da página (4º do grupo)")
+_POR["2014/15"].obs = ("título no confronto direto: AS Douanes e ASC Niary Tally terminaram com 43 pontos, e os Douanes ganharam "
+                       "no confronto direto, com os mesmos 3 pontos e mais gols (6-4)")
+_POR["2016/17"].obs = ("a ASC La Linguère (13ª) escapou da queda porque o US Ouakam foi rebaixado como punição pelos incidentes "
+                       "da final da Copa da Liga de 2017 (8 mortos); o Ouakam foi readmitido depois, no recurso à CAS, e "
+                       "jogou a 2017/18")
+_POR["2017/18"].obs = ("15 clubes: o US Ouakam, rebaixado à força em 2016/17, foi readmitido no recurso à CAS (a página dá a "
+                       "notícia depois da 8ª rodada)")
 
 # ------------------------------------------------------------------------------------------------ fonte de cada período
 # 1959/60: só uma tabela da 5ª rodada e o campeão; 1982 e 1984: o topo da tabela final; 1981 e 1990/91: só a tabela final
@@ -154,11 +189,12 @@ _POR["1984"].obs = "a RSSSF só traz a tabela final com os pontos (os números c
 # 1993/94: dois grupos e a final; só a 1ª rodada e a final ("No more data")
 _POR["1993/94"].incompleta = "jogos incompletos (só os resultados que a página traz)"
 _POR["1993/94"].obs = ("dois grupos de 10 e a final entre os vencedores (Ndiambour 0-0 Rail, 4-3 nos pênaltis); a página só "
-                       "traz a 1ª rodada e a final")
+                       "traz a 1ª rodada e a final (\"No more data\"): a classificação é incompleta, só o campeão, o vice e os "
+                       "4 rebaixados (2 de cada grupo, na ordem da página)")
 
 # ---------------------------------------------------------------------------------------------------- sistema de pontos
 for _x in EDICOES:
-    if _x.ano_inicio <= 1990:
+    if _x.ano_inicio <= 1991:   # (a 1991/92 também: SEN1-003)
         _x.sistema = (2, 1, 0)
 _POR["1959/60"].sistema = (3, 2, 1)
 

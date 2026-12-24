@@ -2,8 +2,8 @@
 
 - o nome de exibição é o nome atual ou o mais usado pela RSSSF recente ("FC Nouadhibou", "ASC SNIM", "ASAC Concorde");
 - as páginas abreviam os nomes nas rodadas ("Garde", "Armée", "Police", "Ksar", "King s", "Nouadhibou"): cada grafia na
-  regra do clube; "Trarza" sozinho é o Trarza da 1ª divisão do ano (FC Trarza até 2009, FC Legwareb-Trarza em 2011/12 e
-  2012/13, FC Trarza Nadi Sporting em 2013/14);
+  regra do clube; "Trarza" sozinho é o Trarza da 1ª divisão do ano (FC Trarza até 2009, FC Trarza Nadi Sporting, que se
+  chamava FC Legwareb-Trarza, de 2011/12 a 2013/14);
 - o mesmo clube com outro nome é um só (decisão D-29 a), pelas notas das páginas da RSSSF:
   ASC SNIM = CF Cansado ("ASC SNIM were renamed CF Cansado", 2010; a lista: "CF Cansado (includes ASC SNIM)"; de 2014/15
   em diante, ASC SNIM de novo) = Port de la SNIM de l'Armée (1991 a 1993: o vencedor da copa de 1992, que a página de 2000
@@ -18,11 +18,23 @@
   ASC Police = ASC Corpus Police (o nome da RSSSF de 2011/12 a 2022/23; a mesma polícia de Nouakchott, "Police" nas
   rodadas); AS Armée Nationale = ASC Armée = AS Forces Armées (ASFA, 1988 a 1991: os 10 clubes de 1991 e de 1992 são os
   mesmos, com a ASFA no lugar do ASC Armée); Trarza AC Médine = FC Médine Trarza (o ogol: "Médine Trarza", 2019 a 2023);
+  ASC Gendrim = AS Gendarmerie ("ASC Gendrim is Gendarmerie team", 2004; as rodadas de 2002 usam os dois nomes; MTN1-004);
+  FC Trarza Nadi Sporting = FC Legwareb-Trarza ("Le FC Legwareb-Trarza change de nom durant l'intersaison et devient le
+  Nadi Sporting Trarza", Wikipédia fr 2013-2014; MTN1-005);
 - os dois clubes do Sudão de 2024/25 (convidados) levam o nome que já têm no banco (sdn-1): "Al-Hilal de Omdurman" e
   "Al-Merreikh" (PAIS: SDN);
-- ficaram separados (sem fonte que os junte): SDPA Trarza (campeão de 1999), FC Trarza (2006/07 a 2009), FC
-  Legwareb-Trarza, FC Trarza Nadi Sporting e Trarza AC Médine (todos de Rosso); Amicale Douanes (1988) e AS Douanes (2021
-  em diante); Ittihad Assaba (Kiffa) e ASC Itihad de Sélibaby; Port Autonome de Nouadhibou e FC Nouadhibou.
+- ficaram separados (sem fonte que os junte): SDPA Trarza (campeão de 1999), FC Trarza (2006/07 a 2009), FC Trarza
+  Nadi Sporting e Trarza AC Médine (todos de Rosso); Amicale Douanes (1988) e AS Douanes (2021 em diante); Ittihad Assaba
+  (Kiffa) e ASC Itihad de Sélibaby; Port Autonome de Nouadhibou e FC Nouadhibou. Decisão do Guilherme D-148 A (MTN1-D2,
+  MTN1-019): separados, até uma fonte que diga "mudou de nome", nestes quatro pares:
+  - FC Trarza (2006/07 a 2009; caiu em 2009) x FC Trarza Nadi Sporting (o FC Legwareb-Trarza subiu em 2011, "Promu de
+    D2"): o Soccerway usa o mesmo clube (id QaV9tzgs) para o FC Trarza de 2009 e o de 2011-2012, mas confunde clubes
+    nesta liga (chama o Zem Zem de "Teyarett" em 2011-2012);
+  - Trarza AC Médine (subiu em 2019 como "ASC Médine (Rosso)") x FC Trarza Nadi Sporting: a Wikipédia en liga o "ASC
+    Médine Trarza" a um esboço confuso ("ASC Trarza Nadi Sporting");
+  - ADK Moderne (Kaédi; caiu em 2015) x Kaédi FC (subiu em 2017 como campeão da 2ª divisão): o Soccerway usa o mesmo
+    clube ("Kaedi", id ETK1WIMp);
+  - Amicale Douanes (1988; "AS Amical Douanes" de 1998 a 2000) x AS Douanes (2021/22 em diante): só o nome.
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale. O ano é o
 ano_inicio da temporada.
@@ -70,7 +82,9 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("AS Armée Nationale", r"(?:asc |as |sc )?armee(?: nationale)?(?: mauritanienne)?" + _C + r"$|"
                            r"as forces armees(?: asfa)?$", NKC, 1900, 2100),
     ("ASAC Concorde", r"(?:asac |asa |as |asc )?concorde" + _C + r"$", NKC, 1900, 2100),
-    ("ASC Gendrim", r"(?:asc )?gendrim" + _C + r"$", NKC, 1900, 2100),
+    # (o "AS Gendarmerie" das rodadas 21, 25 e 27 de 2002 é o ASC Gendrim: "ASC Gendrim is Gendarmerie team", maur04;
+    # MTN1-004)
+    ("ASC Gendrim", r"(?:asc )?gendrim" + _C + r"$|(?:as )?gendarmerie$", NKC, 1900, 2100),
     ("ASC Kédia", r"(?:asc )?kedia(?: de)?" + _C + r"$", ZOU, 1900, 2100),
     ("ASC Mauritel", r"(?:asc )?mauritel(?: mobiles?)?(?: fc)?" + _C + r"$", NKC, 1900, 2100),
     ("ASC Air Mauritanie", r"(?:asc )?air mauritanie(?: ascam)?" + _C + r"$|ascam$", NKC, 1900, 2100),
@@ -81,8 +95,10 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("ACAS Teyarett", r"teyarett$", NKC, 2005, 2005),
     ("SDPA Trarza", r"s[dp][pd]a (?:trarza|rosso)" + _C + r"$", ROS, 1900, 2100),
     ("Trarza AC Médine", r"(?:fc )?medine trarza$|trarza ac(?: medine(?: de rosso)?)?$", ROS, 1900, 2100),
-    ("FC Legwareb-Trarza", r"(?:fc )?legwareb trarza" + _C + r"$", ROS, 1900, 2100),
-    ("FC Legwareb-Trarza", r"trarza$", ROS, 2011, 2012),
+    # (o FC Legwareb-Trarza de 2011/12 e 2012/13 é o FC Trarza Nadi Sporting: "Le FC Legwareb-Trarza change de nom durant
+    # l'intersaison et devient le Nadi Sporting Trarza", Wikipédia fr 2013-2014; MTN1-005)
+    ("FC Trarza Nadi Sporting", r"(?:fc )?legwareb trarza" + _C + r"$", ROS, 1900, 2100),
+    ("FC Trarza Nadi Sporting", r"trarza$", ROS, 2011, 2012),
     ("FC Trarza Nadi Sporting", r"(?:fc )?trarza nadi sporting" + _C + r"$|nadi sporting trarza$", ROS, 1900, 2100),
     ("FC Trarza Nadi Sporting", r"trarza$", ROS, 2013, 2013),
     ("FC Trarza", r"(?:fc )?trarza" + _C + r"$", ROS, 1900, 2010),
@@ -96,7 +112,7 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("FC Deuz", r"(?:fc )?deuz$", NKC, 1900, 2100),
     ("FC Teïssir", r"(?:fc )?teissir(?: d atar)?$", ATA, 1900, 2100),
     ("FC Toujounine", r"(?:fc )?toujounine$", NKC, 1900, 2100),
-    ("FC Sahel", r"(?:fc )?sahel$", NADA, 1900, 2100),
+    ("FC Sahel", r"(?:fc )?sahel$", NDB, 1900, 2100),   # ("FC Sahel (Nouadhibou) ... Promoted", maur2019; MTN1-018)
     ("JAHE El Mina", r"jahe(?: el mina)?$", NKC, 1900, 2100),
     ("FC Gourel Sangué", r"(?:fc )?gourel sangue" + _C + r"$", KAE, 1900, 2100),
     ("FC Inter Nouakchott", r"(?:fc )?inter nouakchott$", NKC, 1900, 2100),
@@ -110,11 +126,10 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Nouakchott Académie", r"nouakchott academ(?:ie|y)$", NKC, 1900, 2100),
     ("ASC Dar Naïm", r"(?:asc )?dar naim$", NKC, 1900, 2100),
     ("ASC Dar El Barka", r"(?:asc )?dar el barka$", NADA, 1900, 2100),
-    ("AMSME", r"amsme$", NADA, 1900, 2100),
+    ("AMSME", r"amsme$", NKC, 1900, 2100),   # ("AMSME d El Mina (Sebkha)", maur07: El Mina, Nouakchott; MTN1-018)
     ("JA SOCOGIM", r"(?:ja )?(?:asc )?socogim$", NKC, 1900, 2100),
     ("ASC Oasis d'Atar", r"(?:asc )?oasis(?: d atar)?$", ATA, 1900, 2100),
     ("SMCP", r"smcp" + _C + r"$", NDB, 1900, 2100),
-    ("AS Gendarmerie", r"(?:as )?gendarmerie$", NKC, 1900, 2100),
     ("ASC CNSS", r"(?:asc )?cnss$|caisse nationale securite sociale(?: cnss)?$", NKC, 1900, 2100),
     ("ASC PTT", r"(?:asc |as )?ptt$|as postes telegrammes telephones$", NKC, 1900, 2100),
     ("Gharmata", r"gharmata$", NADA, 1900, 2100),

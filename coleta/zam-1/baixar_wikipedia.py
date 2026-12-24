@@ -1,6 +1,7 @@
-"""Baixa da Wikipédia em inglês (wikitexto, pela API) o artigo da liga ("Libyan Premier League") e o de cada temporada
-("Libyan Premier League 1968-69", "2013–14 Libyan Premier League"), para data/coleta/zam-1/wikipedia/. Os artigos de
-temporada trazem a tabela final: é a terceira fonte quando a tabela da RSSSF e os jogos não fecham.
+"""Baixa da Wikipédia em inglês (wikitexto, pela API) o artigo da liga ("Zambia Super League") e o de cada temporada
+("2014 Zambia Super League", "2019–20 Zambia Super League"), para data/coleta/zam-1/wikipedia/. Os artigos de
+temporada trazem a tabela final: é a terceira fonte quando a tabela da RSSSF e os jogos não fecham. (Antes de 24/12 o
+arquivo pedia os artigos da liga da Líbia, copiado do lby-1: ZAM1-028; a coleta só guardou o artigo da liga.)
 
 Os artigos são pedidos em lote (até 50 títulos por pedido, com os redirecionamentos), para não esbarrar no limite de ritmo.
 
@@ -59,7 +60,7 @@ def lote(titulos: list[str]) -> dict[str, str]:
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     PASTA.mkdir(parents=True, exist_ok=True)
-    for nome, titulo in (("liga", "Libyan Premier League"),):
+    for nome, titulo in (("liga", "Zambia Super League"),):
         if not arquivo(nome).exists():
             arquivo(nome).write_text(wikitexto("en", titulo) or "", encoding="utf-8")
     pedidos = {}
@@ -70,10 +71,10 @@ if __name__ == "__main__":
         else:
             yy = str(e.ano_fim)[-2:]
             rotulos = [f"{e.ano_inicio}–{yy}", f"{e.ano_inicio}–{e.ano_fim}"]
-        for r in rotulos:   # "Libyan Premier League 1968-69" (anos antigos) e "2013–14 Libyan Premier League"
-            pedidos[f"{r} Libyan Premier League"] = e.temporada
-            pedidos[f"Libyan Premier League {r}"] = e.temporada
-            pedidos[f"Libyan Premier League {r.replace('–', '-')}"] = e.temporada
+        for r in rotulos:   # "2014 Zambia Super League", "2019–20 Zambia Super League"
+            pedidos[f"{r} Zambia Super League"] = e.temporada
+            pedidos[f"{r} Zambian Premier League"] = e.temporada
+            pedidos[f"{r.replace('–', '-')} Zambia Super League"] = e.temporada
     achados: dict[str, str] = {}
     titulos = list(pedidos)
     for k in range(0, len(titulos), 50):

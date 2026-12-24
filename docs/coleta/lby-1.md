@@ -20,7 +20,7 @@ Gerado por `python coleta/lby-1/importar.py`. Pacote em `data/coleta/lby-1/pacot
 | 1966/68 | 3 | 7 (7) | 25 | 0 | 1 / 0 | Al-Tahaddi | fase final + mata-mata |
 | 1968/69 | 12 | 132 (132) | 450 | 0 | 0 / 1 | Al-Ittihad de Trípoli | pontos corridos |
 | 1969/70 | 2 | 2 (2) | 6 | 0 | 0 / 0 | Al-Ahli de Benghazi | mata-mata |
-| 1970/71 | 11 | 110 (110) | 258 | 0 | 0 / 0 | Al-Ahli de Trípoli | pontos corridos |
+| 1970/71 | 11 | 110 (110) | 258 | 0 | 1 / 0 | Al-Ahli de Trípoli | pontos corridos |
 | 1971/72 | 11 | 110 (110) | 249 | 0 | 1 / 0 | Al-Ahli de Benghazi | pontos corridos |
 | 1972/73 | 11 | 111 (111) | 230 | 0 | 1 / 0 | Al-Ahli de Trípoli | pontos corridos + mata-mata |
 | 1973/74 | 11 | 110 (110) | 230 | 0 | 1 / 0 | Al-Ahli de Trípoli | pontos corridos |
@@ -30,7 +30,7 @@ Gerado por `python coleta/lby-1/importar.py`. Pacote em `data/coleta/lby-1/pacot
 | 1977/78 | 3 | 6 (6) | 12 | 0 | 1 / 0 | Al-Ahli de Trípoli | fase final |
 | 1978/79 | 0 | 0 (0) | 0 | 0 | 0 / 0 | — | temporada não terminada |
 | 1982/83 | 16 | 117 (117) | 268 | 0 | 2 / 0 | Al-Madina de Trípoli | 2 grupos + mata-mata |
-| 1983/84 | 16 | 113 (113) | 240 | 0 | 1 / 1 | Al-Ahli de Trípoli | 2 grupos + mata-mata |
+| 1983/84 | 16 | 113 (113) | 240 | 0 | 2 / 0 | Al-Ahli de Trípoli | 2 grupos + mata-mata |
 | 1984/85 | 16 | 117 (117) | 227 | 0 | 2 / 0 | Al-Dhahra | 2 grupos + mata-mata |
 | 1985/86 | 4 | 5 (5) | 17 | 0 | 0 / 0 | Al-Ittihad de Trípoli | mata-mata |
 | 1987 | 18 | 153 (153) | 314 | 0 | 1 / 0 | Al-Nasr de Benghazi | pontos corridos |
@@ -50,24 +50,24 @@ Gerado por `python coleta/lby-1/importar.py`. Pacote em `data/coleta/lby-1/pacot
 | 2000/01 | 2 | 1 (1) | 2 | 0 | 0 / 0 | Al-Madina de Trípoli | mata-mata |
 | 2001/02 | 16 | 240 (240) | 631 | 0 | 1 / 0 | Al-Ittihad de Trípoli | pontos corridos |
 | 2002/03 | 14 | 182 (182) | 465 | 0 | 0 / 1 | Al-Ittihad de Trípoli | pontos corridos |
-| 2003/04 | 15 | 183 (183) | 366 | 0 | 0 / 1 | Al-Olympique | pontos corridos |
+| 2003/04 | 14 | 182 (182) | 364 | 0 | 0 / 1 | Al-Olympique | pontos corridos |
 | 2004/05 | 14 | 182 (182) | 307 | 0 | 1 / 0 | Al-Ittihad de Trípoli | pontos corridos |
-| 2005/06 | 20 | 234 (234) | 510 | 0 | 5 / 0 | Al-Ittihad de Trípoli | 2 grupos + grupos do título e do rebaixamento |
+| 2005/06 | 18 | 234 (234) | 510 | 0 | 5 / 0 | Al-Ittihad de Trípoli | 2 grupos + grupos do título e do rebaixamento |
 | 2006/07 | 14 | 168 (168) | 332 | 0 | 1 / 0 | Al-Ittihad de Trípoli | pontos corridos |
 | 2007/08 | 16 | 241 (241) | 618 | 0 | 1 / 0 | Al-Ittihad de Trípoli | pontos corridos |
 | 2008/09 | 16 | 242 (242) | 576 | 0 | 1 / 0 | Al-Ittihad de Trípoli | pontos corridos |
-| 2009/10 | 15 | 184 (184) | 444 | 0 | 1 / 0 | Al-Ittihad de Trípoli | pontos corridos + grupos do título e do rebaixamento |
-| 2010/11 | 16 | 0 (0) | 0 | 0 | 0 / 0 | — | temporada não terminada |
-| 2013/14 | 16 | 127 (127) | 294 | 0 | 3 / 0 | Al-Ahli de Trípoli | pontos corridos + fase final |
+| 2009/10 | 14 | 182 (182) | 440 | 0 | 1 / 0 | Al-Ittihad de Trípoli | pontos corridos |
+| 2010/11 | 16 | 104 (104) | 236 | 0 | 0 / 0 | — | temporada não terminada (jogos incompletos: 104 dos 119) |
+| 2013/14 | 16 | 127 (127) | 294 | 0 | 3 / 0 | Al-Ahli de Trípoli | 2 grupos + fase final |
 | 2016 | 21 | 112 (112) | 265 | 0 | 3 / 0 | Al-Ahli de Trípoli | 2 grupos + fase final |
-| 2017/18 | 28 | 196 (196) | 460 | 0 | 6 / 0 | Al-Nasr de Benghazi | 4 grupos + grupos do título e do rebaixamento + mata-mata |
+| 2017/18 | 28 | 193 (193) | 452 | 0 | 6 / 0 | Al-Nasr de Benghazi | 4 grupos + grupos do título e do rebaixamento |
 | 2018/19 | 24 | 124 (124) | 211 | 0 | 2 / 0 | — | temporada não terminada |
 | 2021 | 24 | 268 (268) | 559 | 0 | 2 / 0 | Al-Ittihad de Trípoli | 2 grupos + mata-mata |
-| 2021/22 | 22 | 200 (200) | 428 | 3 | 3 / 0 | Al-Ittihad de Trípoli | 2 grupos + grupos do título e do rebaixamento + mata-mata |
+| 2021/22 | 20 | 196 (196) | 419 | 3 | 3 / 0 | Al-Ittihad de Trípoli | 2 grupos + fase final + mata-mata |
 | 2022/23 | 20 | 195 (195) | 384 | 0 | 3 / 0 | Al-Ahli de Trípoli | 2 grupos + fase final |
 | 2023/24 | 21 | 216 (216) | 476 | 0 | 3 / 0 | Al-Nasr de Benghazi | 2 grupos + fase final |
 | 2024/25 | 35 | 371 (371) | 917 | 0 | 9 / 0 | Al-Ahli de Trípoli | 4 grupos + grupos do título e do rebaixamento + pontos corridos |
-| 2025/26 | 36 | 316 (316) | 739 | 0 | 2 / 4 | Al-Swihli | 4 grupos + fase final + mata-mata |
+| 2025/26 | 36 | 321 (321) | 753 | 0 | 3 / 3 | Al-Swihli | 4 grupos + fase final + mata-mata |
 
 ## Conferência e correções, edição a edição
 
@@ -100,6 +100,7 @@ Gerado por `python coleta/lby-1/importar.py`. Pacote em `data/coleta/lby-1/pacot
 
 ### 1970/71
 
+- Al-Charara, Al-Swihli e Al-Shabab Al-Arabe desistiram ("Withdrew" na tabela final, sem jogos): ficam fora da classificação
 - decidido fora de campo — Al-Ittihad de Trípoli Al-Tahaddi (1971-06-25): awarded 0-2; penalty for no show
 
 ### 1971/72
@@ -137,14 +138,14 @@ Gerado por `python coleta/lby-1/importar.py`. Pacote em `data/coleta/lby-1/pacot
 
 ### 1982/83
 
-- não jogado — Al-Bashaer Al-Shabab Al-Arabe (1983-07-15)
+- não jogado — Al-Bashayer Al-Shabab Al-Arabe (1983-07-15)
 - decidido fora de campo — Al-Swihli Al-Kudos (1983-05-21): awarded 2-0; Al-Kudos dns
 
 ### 1983/84
 
-- Al-Dhahra e Darnes não fecham com a tabela do grupo B (uma vitória e 3 gols trocados), mas os dois jogos entre eles (3-0 e 0-3 para o Al-Dhahra) não explicam a diferença; sem terceira fonte de jogos (o ogol não tem a edição; a tabela da Wikipédia en confirma a da RSSSF): os placares ficam os da página
-- tabela publicada x jogos — lib84:155: Al-Dhahra tabela [14, 9, 2, 3, 27, 12] jogos [14, 8, 2, 4, 27, 15] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — lib84:155: Darnes tabela [14, 1, 2, 11, 7, 23] jogos [14, 2, 2, 10, 7, 20] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- dois placares do Al-Nasr de Benghazi vêm da tabela de confrontos do grupo A, na própria página (l.167-175): Al-Nasr 0-1 Al-Dhahra (20/04) e Al-Nasr 3-1 Darnes (19/06); a lista de jogos troca os dois placares, e com os da tabela de confrontos os 8 clubes do grupo fecham com a tabela final (os outros 54 jogos do grupo batem com ela)
+- corrigido — Al-Nasr de Benghazi x Al-Dhahra (1984-04-20): a lista de jogos dá 3-1; a tabela de confrontos da página dá 0-1 (com ela o grupo A fecha com a tabela)
+- corrigido — Al-Nasr de Benghazi x Darnes (1984-06-19): a lista de jogos dá 0-1; a tabela de confrontos da página dá 3-1 (com ela o grupo A fecha com a tabela)
 - decidido fora de campo — Al-Ittihad de Trípoli Al-Kudos (1984-06-07): awarded 2-0; Al-Kudos dns
 - decidido fora de campo — Al-Ahli de Benghazi Al-Charara (1984-05-24): awarded 2-0; Al-Charara dns
 - decidido fora de campo — Al-Afriqi Al-Wahda de Trípoli (1984-06-06): awarded 2-0; Al-Wahda dns
@@ -233,6 +234,7 @@ Gerado por `python coleta/lby-1/importar.py`. Pacote em `data/coleta/lby-1/pacot
 ### 2000
 
 - jogos incompletos (só parte das rodadas dos grupos; a classificação é a das tabelas)
+- corrigido — Al-Ahli de Trípoli x Al-Hilal de Benghazi (s/d): a "Championship Final" não tem data na página (herdava a data e a rodada do "Round 9 [May 12]")
 - W.O./pontos para o mandante — Al-Mahalla Al-Shat (s/d): bt
 - W.O./pontos para o visitante — Al-Shat Al-Jadida (s/d): lt
 
@@ -255,6 +257,7 @@ Gerado por `python coleta/lby-1/importar.py`. Pacote em `data/coleta/lby-1/pacot
 ### 2003/04
 
 - Al-Akhdar não fecha com a tabela por um gol (26-28 x 25-27); sem terceira fonte de jogos (o ogol não tem a edição; a tabela da Wikipédia en confirma a da RSSSF): os placares ficam os da página. Quatro jogos de setembro e o da volta têm o mesmo mandante na página (mando não conferível)
+- o play-off de 21/05 (Al-Charara, 12º, 1-1 Al-Shat, da 2ª divisão, 2-4 nos pênaltis) fica fora: o Al-Charara caiu e o Al-Shat subiu ("Promoted: Al-Uruba, Al-Mustaqbal and Al-Shat")
 - tabela publicada x jogos — lib04:15: Al-Akhdar tabela [26, 6, 11, 9, 26, 28] jogos [26, 6, 11, 9, 25, 27] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 
 ### 2004/05
@@ -312,7 +315,9 @@ Gerado por `python coleta/lby-1/importar.py`. Pacote em `data/coleta/lby-1/pacot
 
 ### 2005/06
 
-- o grupo de acesso e rebaixamento ("Promotion/Relegation") juntou os 4º a 8º de cada grupo da 1ª fase com dois clubes da 2ª divisão (Al-Soukour e Al-Harati); os jogos ficam (decidem o rebaixamento) e os dois clubes entram na classificação, depois dos clubes da 1ª fase
+- o grupo de acesso e rebaixamento ("Promotion/Relegation") juntou os 4º a 8º de cada grupo da 1ª fase com dois clubes da 2ª divisão (Al-Soukour e Al-Harati): os jogos ficam na fase (decidem o rebaixamento), mas os dois clubes ficam fora da classificação final (plano de coleta 2.2; o Al-Soukour subiu, o Al-Harati não). A classificação: a Super Division (1º a 6º), os que ficaram pelo grupo de acesso e rebaixamento (7º a 11º, pelos pontos do grupo), os cinco que caíram nele (12º a 16º) e os 9ºs da 1ª fase (17º e 18º), como a D-02
+- Al-Soukour fora da classificação final: clube da 2ª divisão no "Promotion/Relegation" (plano de coleta 2.2)
+- Al-Harati fora da classificação final: clube da 2ª divisão no "Promotion/Relegation" (plano de coleta 2.2)
 - decidido fora de campo — Al-Shat Al-Wifaq de Sabratha (2005-09-24): awarded 0-2; originally 1-0
 - decidido fora de campo — Al-Akhdar Al-Ittihad de Trípoli (2006-04-18): awarded 0-2; 1 point deducted; 0-1, suspended at 75'
 
@@ -348,6 +353,7 @@ Gerado por `python coleta/lby-1/importar.py`. Pacote em `data/coleta/lby-1/pacot
 
 ### 2009/10
 
+- a repescagem de junho (Al-Olympique, 11º, 1-0 e 2-1 contra o Al-Wahda de Trípoli, da 2ª divisão) fica fora: o Al-Olympique ficou; depois todos os rebaixados foram perdoados e a liga passou a 16 clubes, com o Al-Wahda ("later all relegated teams were reprieved and the top level extended to 16 clubs"; "later Wahda were also promoted")
 - ogol: 181 jogos casados (edição 12333 do ogol, 182 jogos)
 - placar diferente no ogol — Al-Najma x Al-Ahli de Trípoli (2010-02-03): RSSSF 0-1, ogol 1-2; fica o da RSSSF
 - placar diferente no ogol — Al-Akhdar x Al-Hilal de Benghazi (2010-05-26): RSSSF 2-0, ogol 2-1; fica o da RSSSF
@@ -370,8 +376,11 @@ Gerado por `python coleta/lby-1/importar.py`. Pacote em `data/coleta/lby-1/pacot
 
 ### 2010/11
 
+- os 104 jogos vêm do Soccerway (decisão D-88): todas as rodadas de 3 a 15 (a 14ª com 7 jogos) e um jogo da 1ª; faltam 15 dos 119 jogos da tabela no abandono da RSSSF, que fica a classificação (sem campeão). A soma dos 104 jogos cabe na tabela em todos os 16 clubes (nenhum número passa do da tabela; faltam 1 ou 2 jogos por clube). Na revisão de 16/12, a tabela de confrontos da Wikipédia fr bateu com o Soccerway em 102 dos 104 jogos
 - abandonado (guerra civil), sem campeão
-- a RSSSF só traz a tabela no abandono
+- jogos incompletos: 104 dos 119
+- a classificação é a tabela no abandono da RSSSF; os jogos são do Soccerway (decisão D-88), de 24/10/2010 a 04/02/2011
+- Soccerway (2010-2011): 104 jogos (data/coleta/lby-1/soccerway/2010-2011.json)
 
 ### 2013/14
 
@@ -383,6 +392,7 @@ Gerado por `python coleta/lby-1/importar.py`. Pacote em `data/coleta/lby-1/pacot
 
 ### 2017/18
 
+- fica fora o "2018 CAF Competitions Playoff" (16 e 25/11/2017: os líderes dos grupos na metade da 1ª fase, em mata-mata, pelas vagas nos torneios da CAF; Al-Tahaddi 2-1 Al-Ittihad de Trípoli na final)
 - decidido fora de campo — Al-Ahli de Benghazi Al-Ta'awon (2018-03-31): awarded 2-0
 - decidido fora de campo — Al-Andalus Al-Nasr de Benghazi (2017-09-15): awarded 0-2, originally 0-0
 - não jogado — Al-Ahli de Benghazi Al-Ittihad de Trípoli (2018-05-27): local security personnel and Saiqa Force fighters attacked the away team prior to the match
@@ -404,12 +414,15 @@ Gerado por `python coleta/lby-1/importar.py`. Pacote em `data/coleta/lby-1/pacot
 
 ### 2021/22
 
+- a repescagem de junho/julho (Al-Khums e Shabab Al-Jabal contra Al-Thahra e Al-Wefaq de Ajdabiya, da 2ª divisão) fica fora: "all clubs remain at former level"
 - ogol: 196 jogos casados (edição 167845 do ogol, 196 jogos)
 - decidido fora de campo — Al-Hilal de Benghazi Shabab Al-Jabal (2022-05-14): awarded 0-2; originally 1-0
 
 ### 2022/23
 
 - ogol: 190 jogos casados (edição 186142 do ogol, 195 jogos)
+- corrigido — Al-Ittihad de Trípoli x Al-Ahli de Trípoli (2023-07-13): a nota da página vem em duas colunas ("[awarded 0-2, Ittihad dns]  [in Radès]")
+- corrigido — Al-Ahli de Benghazi x Abu Salim (2023-07-13): a nota da página vem em duas colunas ("[awarded 0-2, Ahly B dns]   [in Monastir]")
 - placar diferente no ogol — Al-Hilal de Benghazi x Al-Ahli de Benghazi (2023-02-26): RSSSF 0-1, ogol 2-1; fica o da RSSSF
 - placar diferente no ogol — Al-Swihli x Al-Olympique (2023-05-19): RSSSF 2-1, ogol 2-0; fica o da RSSSF
 - placar diferente no ogol — Al-Ahli de Trípoli x Al-Nasr de Benghazi (2023-06-25): RSSSF 3-1, ogol 1-2; fica o da RSSSF
@@ -420,8 +433,8 @@ Gerado por `python coleta/lby-1/importar.py`. Pacote em `data/coleta/lby-1/pacot
 - decidido fora de campo — Al-Khums Al-Swihli (2023-02-11): awarded 0-2, Khums dns
 - não jogado — Al-Mahalla Al-Madina de Trípoli (2023-02-12): neither showed; match declared void
 - decidido fora de campo — Al-Ittihad de Trípoli Al-Olympique (2023-02-13): awarded 0-2, Ittihad Tripoli dns
-- decidido fora de campo — Al-Ittihad de Trípoli Al-Ahli de Trípoli (2023-07-13): awarded 0-2, Ittihad dns]  [in Radès
-- decidido fora de campo — Al-Ahli de Benghazi Abu Salim (2023-07-13): awarded 0-2, Ahly B dns]   [in Monastir
+- decidido fora de campo — Al-Ittihad de Trípoli Al-Ahli de Trípoli (2023-07-13): awarded 0-2, Ittihad dns; in Radès
+- decidido fora de campo — Al-Ahli de Benghazi Abu Salim (2023-07-13): awarded 0-2, Ahly B dns; in Monastir
 
 ### 2023/24
 
@@ -437,6 +450,8 @@ Gerado por `python coleta/lby-1/importar.py`. Pacote em `data/coleta/lby-1/pacot
 ### 2024/25
 
 - ogol: 371 jogos casados (edição 193564 do ogol, 371 jogos)
+- corrigido — Al-Ahli de Trípoli x Al-Ahli de Benghazi (2025-07-25): a nota da página continua na linha de baixo, depois do local do outro jogo
+- corrigido — Al-Ittihad de Trípoli x Al-Akhdar (2025-07-25): o fim da nota da linha de cima ("result apparently stood]") estava junto do local
 - placar diferente no ogol — Al-Hilal de Benghazi x Al-Ahli de Benghazi (2025-01-06): RSSSF 0-1, ogol 0-0; fica o da RSSSF
 - placar diferente no ogol — Al-Ittihad de Misrata x Abe Al-Ashhar (2025-01-17): RSSSF 2-0, ogol 0-0; fica o da RSSSF
 - placar diferente no ogol — Al-Watan x Al-Dhahra (2025-01-22): RSSSF 3-0, ogol 0-0; fica o da RSSSF
@@ -451,26 +466,18 @@ Gerado por `python coleta/lby-1/importar.py`. Pacote em `data/coleta/lby-1/pacot
 
 ### 2025/26
 
-- os jogos vêm do ogol (a página da RSSSF só traz as tabelas e a final); o ogol não dá placar a 5 jogos ("ANU" em 4 jogos do Al-Soukour, "DA" em Al-Ittihad de Gharyan x Al-Ittihad de Trípoli), que a tabela conta, e difere da tabela em alguns placares (os prováveis estão abaixo); sem terceira fonte, ficam os do ogol
+- os jogos vêm do ogol (a página da RSSSF só traz as tabelas e a final); o ogol não dá placar a 5 jogos ("ANU" em 4 jogos do Al-Soukour, "DA" em Al-Ittihad de Gharyan x Al-Ittihad de Trípoli), que vêm do Soccerway (LBY1-008: com eles os 7 clubes fecham com a tabela); o Al-Ahli de Trípoli x Al-Madina de 14/05 fica com o placar e o mando do Soccerway (Al-Madina 0-1 Al-Ahli, o que fecha a tabela da fase final). O grupo de cada jogo da 1ª fase vem das tabelas da RSSSF (as fases "1" e "2" do ogol misturavam os grupos 1 e 2, LBY1-009). O ogol ainda difere da tabela em alguns placares (os prováveis estão abaixo); sem terceira fonte, ficam os do ogol
 - ogol: base dos jogos (316 jogos)
+- Soccerway (2025-2026): 5 jogos (data/coleta/lby-1/soccerway/2025-2026.json)
 - tabela publicada x jogos — lib2026:30: Al-Madina de Trípoli tabela [18, 8, 4, 6, 23, 22] jogos [18, 7, 4, 7, 21, 23] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
 - tabela publicada x jogos — lib2026:30: Al-Khums tabela [18, 5, 5, 8, 19, 31] jogos [18, 5, 6, 7, 19, 30] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
 - tabela publicada x jogos — lib2026:30: Al-Qadisiyah de Bani Walid tabela [18, 6, 2, 10, 11, 24] jogos [18, 6, 3, 9, 12, 23] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- tabela publicada x jogos — lib2026:47: Al-Ittihad de Trípoli tabela [16, 13, 3, 0, 35, 9] jogos [15, 12, 3, 0, 33, 9] — faltam 1 jogo(s) do clube na fonte dos jogos
-- tabela publicada x jogos — lib2026:47: Al-Ittihad de Gharyan tabela [16, 2, 4, 10, 10, 25] jogos [15, 2, 4, 9, 10, 23] — faltam 1 jogo(s) do clube na fonte dos jogos
-- tabela publicada x jogos — lib2026:63: Al-Ittihad Al-Askari tabela [16, 10, 5, 1, 26, 9] jogos [15, 10, 4, 1, 25, 8] — faltam 1 jogo(s) do clube na fonte dos jogos
-- tabela publicada x jogos — lib2026:63: Al-Hilal de Benghazi tabela [16, 10, 4, 2, 20, 11] jogos [15, 9, 4, 2, 18, 10] — faltam 1 jogo(s) do clube na fonte dos jogos
 - tabela publicada x jogos — lib2026:63: Al-Ta'awon tabela [16, 7, 5, 4, 19, 14] jogos [16, 8, 5, 3, 22, 13] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
 - tabela publicada x jogos — lib2026:63: Darnes tabela [16, 5, 5, 6, 16, 16] jogos [16, 4, 5, 7, 15, 19] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- tabela publicada x jogos — lib2026:63: Al-Sadaqa tabela [16, 5, 4, 7, 16, 17] jogos [15, 5, 3, 7, 14, 15] — faltam 1 jogo(s) do clube na fonte dos jogos
-- tabela publicada x jogos — lib2026:63: Al-Anwar tabela [16, 1, 8, 7, 12, 23] jogos [15, 0, 8, 7, 10, 22] — faltam 1 jogo(s) do clube na fonte dos jogos
-- tabela publicada x jogos — lib2026:63: Al-Soukour tabela [16, 1, 3, 12, 13, 35] jogos [12, 1, 1, 10, 8, 28] — faltam 4 jogo(s) do clube na fonte dos jogos
 - tabela publicada x jogos — lib2026:99: Al-Swihli tabela [5, 4, 1, 0, 9, 1] jogos [5, 4, 1, 0, 8, 1] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- tabela publicada x jogos — lib2026:99: Al-Ahli de Trípoli tabela [5, 3, 2, 0, 4, 1] jogos [5, 2, 2, 1, 3, 2] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
 - tabela publicada x jogos — lib2026:99: Al-Ittihad de Trípoli tabela [5, 2, 2, 1, 5, 5] jogos [5, 2, 2, 1, 5, 4] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- tabela publicada x jogos — lib2026:99: Al-Madina de Trípoli tabela [5, 1, 1, 3, 5, 9] jogos [5, 2, 1, 2, 6, 8] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- provável jogo da diferença: Al-Ahli de Trípoli 0-1 Al-Madina de Trípoli (2026-05-14, ogol:12214308); com 1-0 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 - provável jogo da diferença: Al-Swihli 2-0 Al-Khums (2025-12-25, ogol:11969937); com 3-0 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
-- provável jogo da diferença: Al-Ittihad de Trípoli 0-1 Al-Swihli (2026-05-14, ogol:12214317); com 0-2 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 - provável jogo da diferença: Al-Ta'awon 3-1 Darnes (2026-02-26, ogol:12067458); com 0-2 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
+- provável jogo da diferença: Al-Ittihad de Trípoli 0-1 Al-Swihli (2026-05-14, ogol:12214317); com 0-2 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
+- corrigido — Al-Madina de Trípoli x Al-Ahli de Trípoli (2026-05-14): o ogol dá Al-Ahli 0-1 Al-Madina; o Soccerway dá Al-Madina 0-1 Al-Ahli, que fecha os dois clubes com a tabela da fase final
 

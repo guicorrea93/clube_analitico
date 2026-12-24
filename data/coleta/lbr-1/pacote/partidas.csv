@@ -62,11 +62,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0057,2002,Fase final,,5,2002-10-20,,Invincible Eleven,Alliance FC (Libéria),1,0,,,,,,,RSSSF,rsssf:liber02:246,,
 2002-0058,2002,Fase final,,5,2002-10-20,,LISCR FC,MC Breweries,3,0,,,,,,,RSSSF,rsssf:liber02:247,,
 2002-0059,2002,Fase final,,5,2002-10-20,,Mark Professionals,Shoes FC,1,1,,,,,,,RSSSF,rsssf:liber02:248,,
-2002-0060,2002,Fase final,,6,2002-10-26,,LISCR FC,Mark Professionals,,,,,wo,,,,RSSSF,rsssf:liber02:263,,vitória do Mark Professionals sem placar conhecido (a página diz só quem venceu)
+2002-0060,2002,Fase final,,6,2002-10-26,,LISCR FC,Mark Professionals,,,,,vit_v,,,,RSSSF,rsssf:liber02:263,,vitória do Mark Professionals sem placar conhecido (a página diz só quem venceu)
 2002-0061,2002,Fase final,,6,2002-10-27,,LPRC Oilers,Invincible Eleven,0,0,,,,,,,RSSSF,rsssf:liber02:265,,
 2002-0062,2002,Fase final,,6,2002-10-27,,Shoes FC,Mighty Barrolle,0,3,,,,,,,RSSSF,rsssf:liber02:266,,
 2002-0063,2002,Fase final,,7,2002-10-31,,Shoes FC,LPRC Oilers,0,2,,,,,,,RSSSF,rsssf:liber02:273,,
-2002-0064,2002,Fase final,,7,2002-11-01,,Mighty Barrolle,LISCR FC,,,,,wo,,,,RSSSF,rsssf:liber02:275,,vitória do LISCR FC sem placar conhecido (a página diz só quem venceu)
+2002-0064,2002,Fase final,,7,2002-11-01,,Mighty Barrolle,LISCR FC,,,,,vit_v,,,,RSSSF,rsssf:liber02:275,,vitória do LISCR FC sem placar conhecido (a página diz só quem venceu)
 2003-0001,2003,Fase única,,1,2003-04-12,,LPRC Oilers,Mark Professionals,2,1,,,,,,,RSSSF,rsssf:liber03:39,,
 2003-0002,2003,Fase única,,1,2003-04-16,,Shoes FC,Invincible Eleven,3,3,,,,,,,RSSSF,rsssf:liber03:41,,
 2003-0003,2003,Fase única,,1,2003-04-17,,LISCR FC,MC Breweries,1,2,,,,,,,RSSSF,rsssf:liber03:43,,
@@ -82,15 +82,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0001,2004,Fase única,,1,2004-03-07,,LPRC Oilers,Shoes FC,0,0,,,,,,,RSSSF,rsssf:liber04:36,,
 2004-0002,2004,Fase única,,1,2004-03-13,,Alliance FC (Libéria),LISCR FC,1,1,,,,,,,RSSSF,rsssf:liber04:38,,
 2004-0003,2004,Fase única,,1,2004-03-14,,MC Breweries,Invincible Eleven,0,1,,,,,,,RSSSF,rsssf:liber04:40,,
-2004-0004,2004,Fase única,,2,,,Mighty Barrolle,Alliance FC (Libéria),,,,,wo,,,,RSSSF,rsssf:liber04:44,,vitória do Mighty Barrolle sem placar conhecido (a página diz só quem venceu)
-2004-0005,2004,Fase única,,3,,,LPRC Oilers,Mighty Barrolle,,,,,wo,,,,RSSSF,rsssf:liber04:47,,vitória do Mighty Barrolle sem placar conhecido (a página diz só quem venceu)
-2004-0006,2004,Fase única,,3,,,Alliance FC (Libéria),Invincible Eleven,,,,,wo,,,,RSSSF,rsssf:liber04:48,,vitória do Invincible Eleven sem placar conhecido (a página diz só quem venceu)
+2004-0004,2004,Fase única,,2,,,Mighty Barrolle,Alliance FC (Libéria),,,,,vit_m,,,,RSSSF,rsssf:liber04:44,,vitória do Mighty Barrolle sem placar conhecido (a página diz só quem venceu)
+2004-0005,2004,Fase única,,3,,,LPRC Oilers,Mighty Barrolle,,,,,vit_v,,,,RSSSF,rsssf:liber04:47,,vitória do Mighty Barrolle sem placar conhecido (a página diz só quem venceu)
+2004-0006,2004,Fase única,,3,,,Alliance FC (Libéria),Invincible Eleven,,,,,vit_v,,,,RSSSF,rsssf:liber04:48,,vitória do Invincible Eleven sem placar conhecido (a página diz só quem venceu)
 2004-0007,2004,Fase única,,4,,,Mighty Barrolle,MC Breweries,1,2,,,,,,,RSSSF,rsssf:liber04:51,,
 2004-0008,2004,Fase única,,4,,,Invincible Eleven,LPRC Oilers,,,,,wo,,,,RSSSF,rsssf:liber04:52,,W.O.: vitória do LPRC Oilers (a tabela conta a vitória sem gols); awarded to LPRC Oilers; IE forfeit
 2004-0009,2004,Fase única,,5,2004-05-28,,Shoes FC,LISCR FC,1,3,,,,,,,RSSSF,rsssf:liber04:56,,
 2004-0010,2004,Fase única,,5,2004-05-30,,Invincible Eleven,Mighty Barrolle,,,,,awd,,,,RSSSF,rsssf:liber04:60,,pontos para o Invincible Eleven (decisão fora de campo); placar em campo 0-0; decidido fora de campo; awarded to IE; abandoned at 0-0
 2004-0011,2004,Fase única,,6,2004-06-11,,LPRC Oilers,Alliance FC (Libéria),0,1,,,,,,,RSSSF,rsssf:liber04:65,,
-2004-0012,2004,Fase única,,6,2004-06-12,,Mighty Barrolle,Shoes FC,,,,,wo,,,,RSSSF,rsssf:liber04:67,,vitória do Mighty Barrolle sem placar conhecido (a página diz só quem venceu)
+2004-0012,2004,Fase única,,6,2004-06-12,,Mighty Barrolle,Shoes FC,,,,,vit_m,,,,RSSSF,rsssf:liber04:67,,vitória do Mighty Barrolle sem placar conhecido (a página diz só quem venceu)
 2004-0013,2004,Fase única,,6,2004-06-13,,Invincible Eleven,LISCR FC,1,1,,,,,,,RSSSF,rsssf:liber04:69,,
 2004-0014,2004,Fase única,,7,2004-06-18,,LISCR FC,Mighty Barrolle,2,3,,,,,,,RSSSF,rsssf:liber04:74,,
 2004-0015,2004,Fase única,,7,2004-06-20,,Invincible Eleven,Shoes FC,1,1,,,,,,,RSSSF,rsssf:liber04:78,,
@@ -109,17 +109,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0028,2004,Fase única,,,2004-09-26,,MC Breweries,LPRC Oilers,0,1,,,,,,,RSSSF,rsssf:liber04:121,,
 2005-0001,2005,Fase única,,1,2005-02-19,,LPRC Oilers,Mighty Barrolle,1,0,,,,,,,RSSSF,rsssf:liber05:33,,
 2005-0002,2005,Fase única,,1,2005-02-20,,NPA Anchors,Invincible Eleven,1,0,,,,,,,RSSSF,rsssf:liber05:35,,
-2005-0003,2005,Fase única,,1,,,Alliance FC (Libéria),LISCR FC,,,,,wo,,,,RSSSF,rsssf:liber05:37,,vitória do LISCR FC sem placar conhecido (a página diz só quem venceu)
+2005-0003,2005,Fase única,,1,,,Alliance FC (Libéria),LISCR FC,,,,,vit_v,,,,RSSSF,rsssf:liber05:37,,vitória do LISCR FC sem placar conhecido (a página diz só quem venceu)
 2005-0004,2005,Fase única,,2,2005-03-20,,NPA Anchors,Mighty Barrolle,1,0,,,,,,,RSSSF,rsssf:liber05:42,,
 2005-0005,2005,Fase única,,2,2005-03-20,,LPRC Oilers,Roots FC,1,1,,,,,,,RSSSF,rsssf:liber05:43,,
 2005-0006,2005,Fase única,,2,2005-03-20,,Invincible Eleven,Alliance FC (Libéria),,,,,emp,,,,RSSSF,rsssf:liber05:44,,empate sem placar conhecido (a página diz só que foi empate)
 2005-0007,2005,Fase única,,3,2005-03-25,,NPA Anchors,Roots FC,3,1,,,,,,,RSSSF,rsssf:liber05:49,,
 2005-0008,2005,Fase única,,3,2005-04-02,,Invincible Eleven,LISCR FC,1,0,,,,,,,RSSSF,rsssf:liber05:51,,
 2005-0009,2005,Fase única,,3,2005-04-03,,Mighty Barrolle,MC Breweries,2,2,,,,,,,RSSSF,rsssf:liber05:53,,
-2005-0010,2005,Fase única,,3,2005-04-03,,Alliance FC (Libéria),LPRC Oilers,,,,,wo,,,,RSSSF,rsssf:liber05:54,,vitória do LPRC Oilers sem placar conhecido (a página diz só quem venceu)
+2005-0010,2005,Fase única,,3,2005-04-03,,Alliance FC (Libéria),LPRC Oilers,,,,,vit_v,,,,RSSSF,rsssf:liber05:54,,vitória do LPRC Oilers sem placar conhecido (a página diz só quem venceu)
 2005-0011,2005,Fase única,,4,2005-04-10,,Mighty Barrolle,Alliance FC (Libéria),2,1,,,,,,,RSSSF,rsssf:liber05:58,,
 2005-0012,2005,Fase única,,4,2005-04-17,,NPA Anchors,LPRC Oilers,1,1,,,,,,,RSSSF,rsssf:liber05:60,,
-2005-0013,2005,Fase única,,4,2005-04-17,,Invincible Eleven,MC Breweries,,,,,wo,,,,RSSSF,rsssf:liber05:62,,vitória do MC Breweries sem placar conhecido (a página diz só quem venceu)
+2005-0013,2005,Fase única,,4,2005-04-17,,Invincible Eleven,MC Breweries,,,,,vit_v,,,,RSSSF,rsssf:liber05:62,,vitória do MC Breweries sem placar conhecido (a página diz só quem venceu)
 2005-0014,2005,Fase única,,5,2005-04-24,,Mighty Barrolle,Invincible Eleven,0,1,,,,,,,RSSSF,rsssf:liber05:66,,
 2005-0015,2005,Fase única,,5,2005-04-24,,Roots FC,Alliance FC (Libéria),0,0,,,,,,,RSSSF,rsssf:liber05:67,,
 2005-0016,2005,Fase única,,5,2005-04-30,,LPRC Oilers,LISCR FC,0,1,,,,,,,RSSSF,rsssf:liber05:69,,
@@ -135,11 +135,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0026,2005,Fase única,,8,2005-06-10,,Mighty Barrolle,LPRC Oilers,1,1,,,,,,,RSSSF,rsssf:liber05:94,,
 2005-0027,2005,Fase única,,8,,,Invincible Eleven,NPA Anchors,0,0,,,,,,,RSSSF,rsssf:liber05:96,,
 2005-0028,2005,Fase única,,9,2005-07-03,,Mighty Barrolle,NPA Anchors,4,1,,,,,,,RSSSF,rsssf:liber05:101,,
-2005-0029,2005,Fase única,,9,2005-07-05,,Alliance FC (Libéria),Invincible Eleven,,,,,wo,,,,RSSSF,rsssf:liber05:104,,vitória do Alliance FC (Libéria) sem placar conhecido (a página diz só quem venceu)
+2005-0029,2005,Fase única,,9,2005-07-05,,Alliance FC (Libéria),Invincible Eleven,,,,,vit_m,,,,RSSSF,rsssf:liber05:104,,vitória do Alliance FC (Libéria) sem placar conhecido (a página diz só quem venceu)
 2005-0030,2005,Fase única,,10,2005-07-08,,Roots FC,NPA Anchors,4,2,,,,,,,RSSSF,rsssf:liber05:109,,
 2005-0031,2005,Fase única,,10,2005-07-08,,LISCR FC,Invincible Eleven,,,,,emp,,,,RSSSF,rsssf:liber05:110,,empate sem placar conhecido (a página diz só que foi empate)
 2005-0032,2005,Fase única,,10,2005-07-08,,MC Breweries,Mighty Barrolle,,,,,emp,,,,RSSSF,rsssf:liber05:111,,empate sem placar conhecido (a página diz só que foi empate)
-2005-0033,2005,Fase única,,10,2005-07-08,,LPRC Oilers,Alliance FC (Libéria),,,,,wo,,,,RSSSF,rsssf:liber05:112,,vitória do LPRC Oilers sem placar conhecido (a página diz só quem venceu)
+2005-0033,2005,Fase única,,10,2005-07-08,,LPRC Oilers,Alliance FC (Libéria),,,,,vit_m,,,,RSSSF,rsssf:liber05:112,,vitória do LPRC Oilers sem placar conhecido (a página diz só quem venceu)
 2005-0034,2005,Fase única,,11,2005-07-17,,Alliance FC (Libéria),Mighty Barrolle,1,0,,,,,,,RSSSF,rsssf:liber05:116,,
 2005-0035,2005,Fase única,,11,2005-07-27,,LISCR FC,Roots FC,2,2,,,,,,,RSSSF,rsssf:liber05:118,,
 2005-0036,2005,Fase única,,11,2005-07-30,,LPRC Oilers,NPA Anchors,2,0,,,,,,,RSSSF,rsssf:liber05:120,,
@@ -150,12 +150,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0041,2005,Fase única,,12,2005-09-04,,LISCR FC,LPRC Oilers,1,2,,,,,,,RSSSF,rsssf:liber05:131,,
 2005-0042,2005,Fase única,,13,2005-08-21,,LPRC Oilers,Invincible Eleven,1,0,,,,,,,RSSSF,rsssf:liber05:135,,
 2005-0043,2005,Fase única,,13,2005-08-21,,Roots FC,Mighty Barrolle,0,4,,,,,,,RSSSF,rsssf:liber05:136,,
-2005-0044,2005,Fase única,,13,,,MC Breweries,Alliance FC (Libéria),,,,,wo,,,,RSSSF,rsssf:liber05:138,,vitória do MC Breweries sem placar conhecido (a página diz só quem venceu)
-2005-0045,2005,Fase única,,13,,,NPA Anchors,LISCR FC,,,,,wo,,,,RSSSF,rsssf:liber05:139,,vitória do NPA Anchors sem placar conhecido (a página diz só quem venceu)
+2005-0044,2005,Fase única,,13,,,MC Breweries,Alliance FC (Libéria),,,,,vit_m,,,,RSSSF,rsssf:liber05:138,,vitória do MC Breweries sem placar conhecido (a página diz só quem venceu)
+2005-0045,2005,Fase única,,13,,,NPA Anchors,LISCR FC,,,,,vit_m,,,,RSSSF,rsssf:liber05:139,,vitória do NPA Anchors sem placar conhecido (a página diz só quem venceu)
 2005-0046,2005,Fase única,,14,2005-08-28,,LPRC Oilers,MC Breweries,2,0,,,,,,,RSSSF,rsssf:liber05:143,,
-2005-0047,2005,Fase única,,14,2005-08-28,,Alliance FC (Libéria),NPA Anchors,,,,,wo,,,,RSSSF,rsssf:liber05:144,,vitória do NPA Anchors sem placar conhecido (a página diz só quem venceu)
-2005-0048,2005,Fase única,,14,,,Invincible Eleven,Roots FC,,,,,wo,,,,RSSSF,rsssf:liber05:146,,vitória do Invincible Eleven sem placar conhecido (a página diz só quem venceu)
-2005-0049,2005,Fase única,,14,,,LISCR FC,Mighty Barrolle,,,,,wo,,,,RSSSF,rsssf:liber05:147,,vitória do Mighty Barrolle sem placar conhecido (a página diz só quem venceu)
+2005-0047,2005,Fase única,,14,2005-08-28,,Alliance FC (Libéria),NPA Anchors,,,,,vit_v,,,,RSSSF,rsssf:liber05:144,,vitória do NPA Anchors sem placar conhecido (a página diz só quem venceu)
+2005-0048,2005,Fase única,,14,,,Invincible Eleven,Roots FC,,,,,vit_m,,,,RSSSF,rsssf:liber05:146,,vitória do Invincible Eleven sem placar conhecido (a página diz só quem venceu)
+2005-0049,2005,Fase única,,14,,,LISCR FC,Mighty Barrolle,,,,,vit_v,,,,RSSSF,rsssf:liber05:147,,vitória do Mighty Barrolle sem placar conhecido (a página diz só quem venceu)
 2006-0001,2006,Fase única,,,2006-02-26,,LPRC Oilers,Watanga FC,1,0,,,,,,,RSSSF,rsssf:liber06:31,,
 2006-0002,2006,Fase única,,,2006-03-08,,Mighty Barrolle,MC Breweries,3,2,,,,,,,RSSSF,rsssf:liber06:33,,
 2006-0003,2006,Fase única,,,2006-03-15,,Mighty Barrolle,Watanga FC,3,1,,,,,,,RSSSF,rsssf:liber06:36,,
@@ -260,18 +260,18 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0061,2007,Fase única,,,2007-06-09,,LPRC Oilers,Mark Professionals,1,1,,,,,,,RSSSF,rsssf:liber07:184,,
 2007-0062,2007,Fase única,,,2007-06-09,,Mighty Blue Angels,Watanga FC,0,0,,,,,,,RSSSF,rsssf:liber07:186,,
 2007-0063,2007,Fase única,,,2007-06-10,,NPA Anchors,Mighty Barrolle,0,0,,,,,,,RSSSF,rsssf:liber07:188,,
-2007-0064,2007,Fase única,,,,,MC Breweries,Mark Professionals,,,,,wo,,,,RSSSF,rsssf:liber07:208,,vitória do MC Breweries sem placar conhecido (a página diz só quem venceu); inferred
-2007-0065,2007,Fase única,,,,,MC Breweries,Roots FC,,,,,wo,,,,RSSSF,rsssf:liber07:209,,vitória do MC Breweries sem placar conhecido (a página diz só quem venceu); inferred
+2007-0064,2007,Fase única,,,,,MC Breweries,Mark Professionals,,,,,vit_m,,,,RSSSF,rsssf:liber07:208,,vitória do MC Breweries sem placar conhecido (a página diz só quem venceu); inferred
+2007-0065,2007,Fase única,,,,,MC Breweries,Roots FC,,,,,vit_m,,,,RSSSF,rsssf:liber07:209,,vitória do MC Breweries sem placar conhecido (a página diz só quem venceu); inferred
 2007-0066,2007,Fase única,,,2007-07-18,,Monrovia Black Star,LISCR FC,2,1,,,,,,,RSSSF,rsssf:liber07:231,,
 2007-0067,2007,Fase única,,,2007-07-18,,Roots FC,Watanga FC,1,3,,,,,,,RSSSF,rsssf:liber07:233,,
 2007-0068,2007,Fase única,,,2007-07-20,,Gedi & Sons,MC Breweries,1,2,,,,,,,RSSSF,rsssf:liber07:236,,
 2007-0069,2007,Fase única,,,,,Mighty Barrolle,NPA Anchors,,,,,emp,,,,RSSSF,rsssf:liber07:239,,empate sem placar conhecido (a página diz só que foi empate)
 2007-0070,2007,Fase única,,,,,LPRC Oilers,Invincible Eleven,,,,,emp,,,,RSSSF,rsssf:liber07:240,,empate sem placar conhecido (a página diz só que foi empate); inferred
-2007-0071,2007,Fase única,,,2007-08-01,,Mark Professionals,LPRC Oilers,,,,,wo,,,,RSSSF,rsssf:liber07:243,,vitória do LPRC Oilers sem placar conhecido (a página diz só quem venceu)
-2007-0072,2007,Fase única,,,2007-08-01,,Mighty Barrolle,Roots FC,,,,,wo,,,,RSSSF,rsssf:liber07:244,,vitória do Mighty Barrolle sem placar conhecido (a página diz só quem venceu)
+2007-0071,2007,Fase única,,,2007-08-01,,Mark Professionals,LPRC Oilers,,,,,vit_v,,,,RSSSF,rsssf:liber07:243,,vitória do LPRC Oilers sem placar conhecido (a página diz só quem venceu)
+2007-0072,2007,Fase única,,,2007-08-01,,Mighty Barrolle,Roots FC,,,,,vit_m,,,,RSSSF,rsssf:liber07:244,,vitória do Mighty Barrolle sem placar conhecido (a página diz só quem venceu)
 2007-0073,2007,Fase única,,,2007-08-02,,NPA Anchors,LISCR FC,2,1,,,,,,,RSSSF,rsssf:liber07:246,,
 2007-0074,2007,Fase única,,,2007-08-02,,Watanga FC,Gedi & Sons,1,1,,,,,,,RSSSF,rsssf:liber07:247,,
-2007-0075,2007,Fase única,,,2007-08-04,,Invincible Eleven,Mighty Blue Angels,,,,,wo,,,,RSSSF,rsssf:liber07:250,,vitória do Mighty Blue Angels sem placar conhecido (a página diz só quem venceu)
+2007-0075,2007,Fase única,,,2007-08-04,,Invincible Eleven,Mighty Blue Angels,,,,,vit_v,,,,RSSSF,rsssf:liber07:250,,vitória do Mighty Blue Angels sem placar conhecido (a página diz só quem venceu)
 2007-0076,2007,Fase única,,,2007-08-04,,LPRC Oilers,NPA Anchors,1,1,,,,,,,RSSSF,rsssf:liber07:251,,
 2007-0077,2007,Fase única,,,2007-08-04,,MC Breweries,Mark Professionals,1,0,,,,,,,RSSSF,rsssf:liber07:253,,
 2007-0078,2007,Fase única,,,2007-08-05,,Monrovia Black Star,Roots FC,5,0,,,,,,,RSSSF,rsssf:liber07:255,,
@@ -298,7 +298,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0099,2007,Fase única,,,2007-09-11,,Mighty Barrolle,Invincible Eleven,0,1,,,,,,,RSSSF,rsssf:liber07:337,,
 2007-0100,2007,Fase única,,,2007-10-04,,LISCR FC,LPRC Oilers,2,2,,,,,,,RSSSF,rsssf:liber07:361,,
 2007-0101,2007,Fase única,,,2007-10-07,,Invincible Eleven,Gedi & Sons,,,,,emp,,,,RSSSF,rsssf:liber07:363,,empate sem placar conhecido (a página diz só que foi empate)
-2007-0102,2007,Fase única,,,2007-10-07,,Mighty Barrolle,MC Breweries,,,,,wo,,,,RSSSF,rsssf:liber07:364,,vitória do Mighty Barrolle sem placar conhecido (a página diz só quem venceu)
+2007-0102,2007,Fase única,,,2007-10-07,,Mighty Barrolle,MC Breweries,,,,,vit_m,,,,RSSSF,rsssf:liber07:364,,vitória do Mighty Barrolle sem placar conhecido (a página diz só quem venceu)
 2008-0001,2008,Fase única,,1,2008-07-20,,FC AK Liberia,NPA Anchors,2,0,,,awd,,,,RSSSF,rsssf:liber08:35,,decidido fora de campo; NPA dns
 2008-0002,2008,Fase única,,1,2008-07-20,,Invincible Eleven,Mighty Blue Angels,,,,,n/p,,,,RSSSF,rsssf:liber08:36,,MBA dns
 2008-0003,2008,Fase única,,1,2008-07-20,,Mighty Barrolle,USA Invaders,0,1,,,,,,,RSSSF,rsssf:liber08:37,,
@@ -573,7 +573,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0037,2010/11,Fase única,,,2011-01-29,,Roots FC,LISCR FC,2,2,,,,,,,RSSSF,rsssf:liber2010:99,,
 2010-11-0038,2010/11,Fase única,,,2011-02-17,,Barrack Young Controllers,LPRC Oilers,1,2,,,,,,,RSSSF,rsssf:liber2010:105,,
 2010-11-0039,2010/11,Fase única,,,2011-02-18,,Devereux FC,Jubilee FC,0,1,,,,,,,RSSSF,rsssf:liber2010:110,,
-2010-11-0040,2010/11,Fase única,,,2011-02-19,,Monrovia Black Star,LISCR FC,,,,,wo,,,,RSSSF,rsssf:liber2010:113,,vitória do LISCR FC sem placar conhecido (a página diz só quem venceu)
+2010-11-0040,2010/11,Fase única,,,2011-02-19,,Monrovia Black Star,LISCR FC,,,,,vit_v,,,,RSSSF,rsssf:liber2010:113,,vitória do LISCR FC sem placar conhecido (a página diz só quem venceu)
 2010-11-0041,2010/11,Fase única,,,2011-02-19,,USA Invaders,Watanga FC,0,4,,,,,,,RSSSF,rsssf:liber2010:114,,
 2010-11-0042,2010/11,Fase única,,,2011-02-20,,Gedi & Sons,Mighty Barrolle,,,,,emp,,,,RSSSF,rsssf:liber2010:117,,empate sem placar conhecido (a página diz só que foi empate)
 2010-11-0043,2010/11,Fase única,,,2011-02-20,,Nimba FC,Barrack Young Controllers,0,3,,,,,,,RSSSF,rsssf:liber2010:120,,
@@ -880,30 +880,30 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0060,2016,Fase única,,12,2016-04-30,,Mighty Dragons,ELWA United,0,0,,,,,,,RSSSF,rsssf:liber2016:193,,
 2016-0061,2016,Fase única,,13,2016-05-04,,Barrack Young Controllers,Holder FC,4,1,,,,,,,RSSSF,rsssf:liber2016:198,,
 2016-0062,2016,Fase única,,13,2016-05-05,,LISCR FC,FC Fassell de Sanniquellie,0,2,,,,,,,RSSSF,rsssf:liber2016:200,,
-2016-0063,2016,Fase única,,13,2016-05-05,,ELWA United,LPRC Oilers,,,,,wo,,,,RSSSF,rsssf:liber2016:201,,vitória do LPRC Oilers sem placar conhecido (a página diz só quem venceu); probably 0-1
-2016-0064,2016,Fase única,,13,2016-05-05,,Watanga FC,Mighty Dragons,,,,,wo,,,,RSSSF,rsssf:liber2016:202,,vitória do Watanga FC sem placar conhecido (a página diz só quem venceu); probably 4-0
+2016-0063,2016,Fase única,,13,2016-05-05,,ELWA United,LPRC Oilers,,,,,vit_v,,,,RSSSF,rsssf:liber2016:201,,vitória do LPRC Oilers sem placar conhecido (a página diz só quem venceu); probably 0-1
+2016-0064,2016,Fase única,,13,2016-05-05,,Watanga FC,Mighty Dragons,,,,,vit_m,,,,RSSSF,rsssf:liber2016:202,,vitória do Watanga FC sem placar conhecido (a página diz só quem venceu); probably 4-0
 2016-0065,2016,Fase única,,13,2016-05-08,,NPA Anchors,Nimba United,3,1,,,,,,,RSSSF,rsssf:liber2016:204,,
 2016-0066,2016,Fase única,,14,2016-05-18,,Keitrace FC,Holder FC,1,0,,,,,,,RSSSF,rsssf:liber2016:209,,
-2016-0067,2016,Fase única,,14,,,FC Fassell de Sanniquellie,NPA Anchors,,,,,wo,,,,RSSSF,rsssf:liber2016:211,,vitória do FC Fassell de Sanniquellie sem placar conhecido (a página diz só quem venceu); probably 4-1
-2016-0068,2016,Fase única,,14,,,Nimba United,Mighty Dragons,,,,,wo,,,,RSSSF,rsssf:liber2016:212,,vitória do Nimba United sem placar conhecido (a página diz só quem venceu); probably 1-0
+2016-0067,2016,Fase única,,14,,,FC Fassell de Sanniquellie,NPA Anchors,,,,,vit_m,,,,RSSSF,rsssf:liber2016:211,,vitória do FC Fassell de Sanniquellie sem placar conhecido (a página diz só quem venceu); probably 4-1
+2016-0068,2016,Fase única,,14,,,Nimba United,Mighty Dragons,,,,,vit_m,,,,RSSSF,rsssf:liber2016:212,,vitória do Nimba United sem placar conhecido (a página diz só quem venceu); probably 1-0
 2016-0069,2016,Fase única,,14,,,Barrack Young Controllers,Watanga FC,,,,,emp,,,,RSSSF,rsssf:liber2016:213,,empate sem placar conhecido (a página diz só que foi empate); probably 0-0
 2016-0070,2016,Fase única,,14,,,LISCR FC,LPRC Oilers,,,,,emp,,,,RSSSF,rsssf:liber2016:214,,empate sem placar conhecido (a página diz só que foi empate); probably 0-0
-2016-0071,2016,Fase única,,15,,,LISCR FC,Watanga FC,,,,,wo,,,,RSSSF,rsssf:liber2016:219,,vitória do Watanga FC sem placar conhecido (a página diz só quem venceu); probably 1-2
+2016-0071,2016,Fase única,,15,,,LISCR FC,Watanga FC,,,,,vit_v,,,,RSSSF,rsssf:liber2016:219,,vitória do Watanga FC sem placar conhecido (a página diz só quem venceu); probably 1-2
 2016-0072,2016,Fase única,,15,,,Nimba United,FC Fassell de Sanniquellie,,,,,emp,,,,RSSSF,rsssf:liber2016:220,,empate sem placar conhecido (a página diz só que foi empate); probably 2-2
 2016-0073,2016,Fase única,,15,,,ELWA United,Keitrace FC,,,,,emp,,,,RSSSF,rsssf:liber2016:221,,empate sem placar conhecido (a página diz só que foi empate); probably 0-0
 2016-0074,2016,Fase única,,15,,,Holder FC,LPRC Oilers,,,,,emp,,,,RSSSF,rsssf:liber2016:222,,empate sem placar conhecido (a página diz só que foi empate); probably 0-0
 2016-0075,2016,Fase única,,15,2016-07-07,,NPA Anchors,Mighty Dragons,1,2,,,,,,,RSSSF,rsssf:liber2016:224,,
 2016-0076,2016,Fase única,,16,2016-06-10,,Keitrace FC,NPA Anchors,1,0,,,,,,,RSSSF,rsssf:liber2016:229,,
 2016-0077,2016,Fase única,,16,2016-06-10,,FC Fassell de Sanniquellie,Watanga FC,4,1,,,,,,,RSSSF,rsssf:liber2016:230,,
-2016-0078,2016,Fase única,,16,,,LISCR FC,Barrack Young Controllers,,,,,wo,,,,RSSSF,rsssf:liber2016:232,,vitória do LISCR FC sem placar conhecido (a página diz só quem venceu); probably 2-0
-2016-0079,2016,Fase única,,16,,,ELWA United,Nimba United,,,,,wo,,,,RSSSF,rsssf:liber2016:233,,vitória do Nimba United sem placar conhecido (a página diz só quem venceu); probably 0-2
-2016-0080,2016,Fase única,,16,,,Mighty Dragons,Holder FC,,,,,wo,,,,RSSSF,rsssf:liber2016:234,,vitória do Mighty Dragons sem placar conhecido (a página diz só quem venceu); probably 1-0
+2016-0078,2016,Fase única,,16,,,LISCR FC,Barrack Young Controllers,,,,,vit_m,,,,RSSSF,rsssf:liber2016:232,,vitória do LISCR FC sem placar conhecido (a página diz só quem venceu); probably 2-0
+2016-0079,2016,Fase única,,16,,,ELWA United,Nimba United,,,,,vit_v,,,,RSSSF,rsssf:liber2016:233,,vitória do Nimba United sem placar conhecido (a página diz só quem venceu); probably 0-2
+2016-0080,2016,Fase única,,16,,,Mighty Dragons,Holder FC,,,,,vit_m,,,,RSSSF,rsssf:liber2016:234,,vitória do Mighty Dragons sem placar conhecido (a página diz só quem venceu); probably 1-0
 2016-0081,2016,Fase única,,17,2016-06-17,,ELWA United,FC Fassell de Sanniquellie,1,0,,,,,,,RSSSF,rsssf:liber2016:239,,
 2016-0082,2016,Fase única,,17,2016-06-17,,NPA Anchors,Holder FC,0,0,,,,,,,RSSSF,rsssf:liber2016:240,,
 2016-0083,2016,Fase única,,17,2016-06-18,,Watanga FC,Nimba United,1,0,,,,,,,RSSSF,rsssf:liber2016:242,,
 2016-0084,2016,Fase única,,18,2016-06-26,,FC Fassell de Sanniquellie,Keitrace FC,0,0,,,,,,,RSSSF,rsssf:liber2016:246,,
 2016-0085,2016,Fase única,,20,2016-07-08,,Barrack Young Controllers,ELWA United,2,1,,,,,,,RSSSF,rsssf:liber2016:250,,
-2016-0086,2016,Fase única,,21,2016-07-16,,NPA Anchors,Barrack Young Controllers,,,,,wo,,,,RSSSF,rsssf:liber2016:254,,vitória do Barrack Young Controllers sem placar conhecido (a página diz só quem venceu)
+2016-0086,2016,Fase única,,21,2016-07-16,,NPA Anchors,Barrack Young Controllers,,,,,vit_v,,,,RSSSF,rsssf:liber2016:254,,vitória do Barrack Young Controllers sem placar conhecido (a página diz só quem venceu)
 2016-0087,2016,Fase única,,22,2016-07-24,,Barrack Young Controllers,Keitrace FC,2,0,,,,,,,RSSSF,rsssf:liber2016:257,,
 2016-0088,2016,Fase única,,22,2016-07-24,,LPRC Oilers,Nimba United,1,0,,,,,,,RSSSF,rsssf:liber2016:258,,4th consecutive loss for Nimba United
 2016-0089,2016,Fase única,,22,2016-07-24,,FC Fassell de Sanniquellie,Mighty Dragons,4,1,,,,,,,RSSSF,rsssf:liber2016:259,,

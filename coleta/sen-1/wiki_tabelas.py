@@ -148,9 +148,43 @@ ARTILHEIROS_2: dict[str, tuple[str, list[tuple[str, str]], int, str]] = {
 }
 
 
+# artilheiros com duas fontes fora da página da RSSSF (SEN1-014, pela D-75: duas fontes que se conferem): a lista "Top
+# goalscorers" da Wikipédia en e a "Meilleurs buteurs" do artigo da liga na fr (mesmos gols), ou o "Topscorer" da página
+# da RSSSF e a fr (2021). Ressalva: a fr pode ter copiado a en. O jogador como a fr (a en escreve "Abdoulie Hassama",
+# "Omar Jobe" e "Amadou Dia N'Diaye"). 2023/24 fica de fora: as duas divergem (en Mbaye Jacques Ndiaye 8, fr Souleymane
+# Cissé 10); 2000 e 2005: sem os gols
+ARTILHEIROS_WIKI: dict[str, tuple[list[tuple[str, str]], int, str | None, str, str | None]] = {
+    # temporada: ([(jogador, clube)], gols, rótulo da en (None: sem a en), rótulo da fr, página da RSSSF (None: sem ela))
+    "2013/14": ([("Ibrahima Diop", "ASC Jaraaf")], 16, "2013–14", "2013-2014", None),
+    "2015/16": ([("Pape Ibnou Ba", "ASC La Linguère")], 17, "2015–16", "2015-2016", None),
+    "2016/17": ([("Ibrahima Niane", "Génération Foot")], 19, "2016–17", "2016-2017", None),
+    "2017/18": ([("Amadou Dia Ndiaye", "Génération Foot")], 16, "2017–18", "2017-2018", None),
+    "2018/19": ([("Pa Omar Jobe", "ASEC Ndiambour")], 12, "2018–19", "2018-2019", None),
+    "2021": ([("Jean Louis Barthélémy Diouf", "Génération Foot")], 12, None, "2020-2021", "sene2021"),
+    "2022/23": ([("Abdoulie Kassama", "Casa Sports")], 12, "2022–23", "2022-2023", None),
+}
+
+
+def _artilheiros_fr() -> dict[str, int]:
+    """Lista "Meilleurs buteurs" do artigo da liga na Wikipédia fr: rótulo ("2013-2014") -> gols."""
+    arq = arquivo("liga", "fr")
+    if not arq.exists():
+        return {}
+    t = arq.read_text(encoding="utf-8")
+    t = t[t.index("== Meilleurs buteurs =="):]
+    t = t[:t.index("\n|}")]
+    saida = {}
+    for l in t.splitlines():
+        l = re.sub(r"<ref[^>]*/>|<ref[^>]*>.*?</ref>", "", l)
+        if (m := re.match(r"^\|\s*align=center\|\s*\[\[[^\]|]*\|(\d{4}-\d{4})\]\].*\|\|\s*(\d+)\s*$", l.strip())):
+            saida[m.group(1)] = int(m.group(2))
+    return saida
+
+
 def artilheiros() -> dict[str, list[tuple[str, str, int, str]]]:
-    """Artilheiros de ARTILHEIROS_2 (duas fontes), conferidos com a lista da Wikipédia en (mesmo rótulo e mesmos gols):
-    temporada -> [(jogador, clube, gols, fonte)]. Nos outros anos, o artilheiro sai da contagem dos gols com autor."""
+    """Artilheiros de ARTILHEIROS_2 (duas fontes), conferidos com a lista da Wikipédia en (mesmo rótulo e mesmos gols),
+    e os de ARTILHEIROS_WIKI (en e fr, ou RSSSF e fr), conferidos com as duas listas: temporada -> [(jogador, clube, gols,
+    fonte)]. Nos outros anos, o artilheiro sai da contagem dos gols com autor."""
     arq = arquivo("liga")
     if not arq.exists() or not ARTILHEIROS_2:
         return {}
@@ -169,6 +203,18 @@ def artilheiros() -> dict[str, list[tuple[str, str, int, str]]]:
     for rot, (temp, jogs, gols, pag) in ARTILHEIROS_2.items():
         assert wiki.get(rot) == gols, (rot, wiki.get(rot), gols)
         saida[temp] = [(jog, clu, gols, f"RSSSF ({pag}) e Wikipédia (en)") for jog, clu in jogs]
+    fr = _artilheiros_fr()
+    for temp, (jogs, gols, rot_en, rot_fr, pag) in ARTILHEIROS_WIKI.items():
+        assert fr.get(rot_fr) == gols, (temp, fr.get(rot_fr), gols)
+        if rot_en:
+            assert wiki.get(rot_en) == gols, (temp, wiki.get(rot_en), gols)
+        if pag:   # "Topscorer:" / "12 Jean Louis Barthélémy Diouf (Génération Foot)"
+            from ler_rsssf import linhas
+            ls = linhas(pag)
+            k = next(i for i, l in enumerate(ls) if l.strip().startswith("Topscorer"))
+            assert any(re.match(rf"^\s*{gols}\s+{re.escape(jogs[0][0].split()[0])}", l) for l in ls[k:k + 3]), (temp, pag)
+        fonte = f"RSSSF ({pag}) e Wikipédia (fr)" if pag else "Wikipédia (en) e Wikipédia (fr)"
+        saida[temp] = [(jog, clu, gols, fonte) for jog, clu in jogs]
     return saida
 
 if __name__ == "__main__":

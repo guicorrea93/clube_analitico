@@ -41,9 +41,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1992,9,Nico United,22,5,9,8,28,28,19,0,,"RSSSF (bots92, linha 19)",
 1992,10,Mochudi Centre Chiefs,22,5,9,8,24,33,19,0,,"RSSSF (bots92, linha 19)",
 1992,11,Notwane FC,22,6,6,10,25,25,18,0,,"RSSSF (bots92, linha 19)",
-1992,12,Jwaneng Comets,22,2,6,14,17,41,10,0,,"RSSSF (bots92, linha 19)",
+1992,12,Jwaneng Comets,22,2,6,14,17,41,10,0,rebaixado,"RSSSF (bots92, linha 19)",rebaixado: abaixo da linha de corte da tabela (bots92)
 1993,1,Extension Gunners,22,,,,,,29,,campeao,"RSSSF (bots93, classificação incompleta)",
 1993,2,Gaborone United,22,,,,,,29,,vice,"RSSSF (bots93, classificação incompleta)",
+1993,11,Mogoditshane Fighters,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação incompleta),"posição desconhecida (11º ou 12º); rebaixado: bots93, ""Relegated: Fighters, Prisons"""
+1993,12,Prisons XI,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação incompleta),"posição desconhecida (11º ou 12º); rebaixado: bots93, ""Relegated: Fighters, Prisons"""
 1994,1,Extension Gunners,,,,,,,,,campeao,"RSSSF (bots94, classificação incompleta)",
 1994,2,Township Rollers,,,,,,,,,vice,"RSSSF (bots94, classificação incompleta)",
 1994,3,Gilport Lions,,,,,,,,,,"RSSSF (bots94, classificação incompleta)",
@@ -51,6 +53,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1994,12,Jwaneng Comets,,,,,,,,,rebaixado,"RSSSF (bots94, classificação incompleta)",
 1995,1,Township Rollers,,,,,,,,,campeao,lista de campeões da RSSSF (botschamp.html),
 1996,1,Notwane FC,,,,,,,,,campeao,lista de campeões da RSSSF (botschamp.html),
+1996,11,TASC,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação incompleta),"posição desconhecida (11º ou 12º); rebaixado: bots96, ""Relegated: Tasc and Boteti Young Fighters"""
+1996,12,Boteti Young Fighters,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação incompleta),"posição desconhecida (11º ou 12º); rebaixado: bots96, ""Relegated: Tasc and Boteti Young Fighters"""
 1997,1,BDF XI,22,12,4,6,39,29,40,0,campeao,"RSSSF (bots97, linha 15)",
 1997,2,Gaborone United,22,10,5,7,35,24,35,0,vice,"RSSSF (bots97, linha 15)",
 1997,3,Notwane FC,22,9,8,5,36,29,35,0,,"RSSSF (bots97, linha 15)",
@@ -109,8 +113,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2000/01,8,Township Rollers,22,7,7,8,35,45,28,0,,"RSSSF (bots01, linha 17)",
 2000/01,9,Notwane FC,22,7,4,11,36,41,25,0,,"RSSSF (bots01, linha 17)",
 2000/01,10,Extension Gunners,22,5,5,12,24,29,20,0,,"RSSSF (bots01, linha 17)",
-2000/01,11,Gilport Lions,22,3,5,14,22,49,14,0,,"RSSSF (bots01, linha 17)",
-2000/01,12,FC Satmos,22,2,6,14,30,62,12,0,,"RSSSF (bots01, linha 17)",
+2000/01,11,Gilport Lions,22,3,5,14,22,49,14,0,rebaixado,"RSSSF (bots01, linha 17)",rebaixado: abaixo da linha de corte da tabela (bots01)
+2000/01,12,FC Satmos,22,2,6,14,30,62,12,0,rebaixado,"RSSSF (bots01, linha 17)",rebaixado: abaixo da linha de corte da tabela (bots01)
 2001/02,1,BDF XI,22,14,5,3,32,13,47,0,campeao,"RSSSF (bots02, linha 16)",
 2001/02,2,Mogoditshane Fighters,22,11,5,6,38,27,38,0,vice,"RSSSF (bots02, linha 16)",
 2001/02,3,Mochudi Centre Chiefs,22,10,6,6,33,23,36,0,,"RSSSF (bots02, linha 16)",
@@ -125,18 +129,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001/02,12,Township Rollers,22,4,8,10,29,42,20,0,rebaixado,"RSSSF (bots02, linha 16)",
 2003,1,Mogoditshane Fighters,,,,,,,24,,campeao,"RSSSF (bots03, classificação incompleta)",
 2003,2,Police XI,,,,,,,25,,vice,"RSSSF (bots03, classificação incompleta)",
-2003/04,1,BDF XI,21,11,5,5,30,15,38,0,campeao,"RSSSF (bots04, linha 16)",
-2003/04,2,Police XI,20,9,6,5,28,18,33,0,vice,"RSSSF (bots04, linha 16)",
-2003/04,3,TASC,22,12,3,7,31,26,39,0,,"RSSSF (bots04, linha 16)",
-2003/04,4,Notwane FC,21,10,4,7,35,19,34,0,,"RSSSF (bots04, linha 16)",
-2003/04,5,Gilport Lions,22,7,9,6,30,25,30,0,,"RSSSF (bots04, linha 16)",
-2003/04,6,Extension Gunners,22,8,6,8,25,27,30,0,,"RSSSF (bots04, linha 16)",
-2003/04,7,Mogoditshane Fighters,20,7,7,6,19,18,28,0,,"RSSSF (bots04, linha 16)",
-2003/04,8,FC Satmos,21,7,6,8,28,31,27,0,,"RSSSF (bots04, linha 16)",
-2003/04,9,Jwaneng Comets,22,7,4,11,17,26,25,0,rebaixado,"RSSSF (bots04, linha 16)",
-2003/04,10,TAFIC,22,6,6,10,22,32,24,0,,"RSSSF (bots04, linha 16)",
-2003/04,11,Prisons XI,21,6,5,10,20,27,23,0,,"RSSSF (bots04, linha 16)",
-2003/04,12,Mochudi Centre Chiefs,22,4,7,11,15,36,19,0,,"RSSSF (bots04, linha 16)",
+2003/04,1,BDF XI,,,,,,,,,campeao,"RSSSF (bots04, classificação incompleta)","campeão (bots04: ""Champions: Botswane Defence Force""); na tabela reportada: 21 jogos, 38 pontos"
+2003/04,2,Police XI,,,,,,,,,vice,"RSSSF (bots04, classificação incompleta)","vice (bots04: ""Runners-Up: Police XI""); na tabela reportada: 20 jogos, 33 pontos"
+2003/04,11,Jwaneng Comets,,,,,,,,,rebaixado,"RSSSF (bots04, classificação incompleta)","11º: um dos dois últimos, foi à repescagem com a 2ª divisão e caiu (bots04: ""4.Jwaneng Comets ... Relegated""); na tabela reportada: 22 jogos, 25 pontos"
+2003/04,12,Mochudi Centre Chiefs,,,,,,,,,,"RSSSF (bots04, classificação incompleta)","12º: um dos dois últimos, foi à repescagem com a 2ª divisão e ficou (bots04: 1º do grupo sul da repescagem); na tabela reportada: 22 jogos, 19 pontos"
 2004/05,1,Township Rollers,30,14,10,6,42,25,52,0,campeao,"RSSSF (bots05, linha 16)",
 2004/05,2,Police XI,30,16,3,11,61,39,51,0,vice,"RSSSF (bots05, linha 16)",
 2004/05,3,Mochudi Centre Chiefs,30,11,12,7,37,31,45,0,,"RSSSF (bots05, linha 16)",
@@ -150,7 +146,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2004/05,11,FC Satmos,30,11,6,13,35,46,39,0,,"RSSSF (bots05, linha 16)",
 2004/05,12,Gilport Lions,30,9,11,10,41,32,38,0,,"RSSSF (bots05, linha 16)",
 2004/05,13,Extension Gunners,30,11,5,14,30,43,38,0,,"RSSSF (bots05, linha 16)",
-2004/05,14,Union Flamengo Santos,30,9,9,12,26,32,36,0,,"RSSSF (bots05, linha 16)",
+2004/05,14,Union Flamengo Santos,30,9,9,12,26,32,36,0,rebaixado,"RSSSF (bots05, linha 16)","rebaixado: perdeu a repescagem com a 2ª divisão (bots05: ""1.Naughty Boys ... Promoted"")"
 2004/05,15,TAFIC,30,6,9,15,27,47,27,0,rebaixado,"RSSSF (bots05, linha 16)",
 2004/05,16,Orapa Wanderers,30,5,11,14,35,51,26,0,rebaixado,"RSSSF (bots05, linha 16)",
 2005/06,1,Police XI,30,20,6,4,54,25,66,0,campeao,"RSSSF (bots06, linha 16)",
@@ -166,7 +162,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2005/06,11,Gaborone United,30,10,8,12,41,37,38,0,,"RSSSF (bots06, linha 16)",
 2005/06,12,Extension Gunners,30,9,8,13,34,40,35,0,,"RSSSF (bots06, linha 16)",
 2005/06,13,FC Satmos,30,8,11,11,39,52,35,0,,"RSSSF (bots06, linha 16)",
-2005/06,14,Mogoditshane Fighters,30,10,4,16,33,37,34,0,,"RSSSF (bots06, linha 16)",
+2005/06,14,Mogoditshane Fighters,30,10,4,16,33,37,34,0,rebaixado,"RSSSF (bots06, linha 16)","rebaixado: perdeu a repescagem com a 2ª divisão (bots06: ""3.Mogoditshane Fighters ... Relegated"")"
 2005/06,15,Naughty Boys,30,7,6,17,30,50,27,0,rebaixado,"RSSSF (bots06, linha 16)",
 2005/06,16,Mosquito,30,1,6,23,27,77,9,0,rebaixado,"RSSSF (bots06, linha 16)",
 2006/07,1,ECCO City Greens,30,21,4,5,65,37,67,0,campeao,"RSSSF (bots07, linha 16)",
@@ -214,7 +210,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008/09,11,Union Flamengo Santos,30,10,6,14,52,49,36,0,,"RSSSF (bots09, linha 16)",
 2008/09,12,Notwane FC,30,9,9,12,43,53,36,0,,"RSSSF (bots09, linha 16)",
 2008/09,13,Nico United,30,10,4,16,49,67,34,0,,"RSSSF (bots09, linha 16)",
-2008/09,14,Mogoditshane Fighters,30,7,9,14,34,50,30,0,,"RSSSF (bots09, linha 16)",
+2008/09,14,Mogoditshane Fighters,30,7,9,14,34,50,30,0,rebaixado,"RSSSF (bots09, linha 16)","rebaixado: perdeu a repescagem com a 2ª divisão (bots09: ""3.Mogoditshane Fighters ... Relegated"")"
 2008/09,15,Great North Tigers,30,5,4,21,29,69,19,0,rebaixado,"RSSSF (bots09, linha 16)",
 2008/09,16,Naughty Boys,30,4,2,24,24,73,14,0,rebaixado,"RSSSF (bots09, linha 16)",
 2009/10,1,Township Rollers,30,25,3,2,83,23,78,0,campeao,"RSSSF (bots2010, linha 26)",
@@ -230,7 +226,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2009/10,11,Police XI,30,7,9,14,25,34,30,0,,"RSSSF (bots2010, linha 26)",
 2009/10,12,Motlakase Power Dynamos,30,8,5,17,37,62,29,0,,"RSSSF (bots2010, linha 26)",
 2009/10,13,Gilport Lions,30,6,10,14,36,46,28,0,,"RSSSF (bots2010, linha 26)",
-2009/10,14,Killer Giants,30,7,7,16,31,59,28,0,,"RSSSF (bots2010, linha 26)",
+2009/10,14,Killer Giants,30,7,7,16,31,59,28,0,rebaixado,"RSSSF (bots2010, linha 26)","rebaixado: perdeu a repescagem com a 2ª divisão (bots2010: ""2.Killer Giants ... Relegated"")"
 2009/10,15,Jwaneng Comets,30,6,9,15,31,54,27,0,rebaixado,"RSSSF (bots2010, linha 26)",
 2009/10,16,Boteti Young Fighters,30,6,8,16,38,64,26,0,rebaixado,"RSSSF (bots2010, linha 26)",
 2010/11,1,Township Rollers,30,24,4,2,79,24,76,0,campeao,"RSSSF (bots2011, linha 26)",
@@ -246,7 +242,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2010/11,11,Notwane FC,30,9,9,12,42,46,36,0,,"RSSSF (bots2011, linha 26)",
 2010/11,12,Extension Gunners,30,10,4,16,36,47,34,0,,"RSSSF (bots2011, linha 26)",
 2010/11,13,Miscellaneous,30,6,8,16,38,60,26,0,,"RSSSF (bots2011, linha 26)",
-2010/11,14,Motlakase Power Dynamos,30,5,9,16,37,58,24,0,,"RSSSF (bots2011, linha 26)",
+2010/11,14,Motlakase Power Dynamos,30,5,9,16,37,58,24,0,rebaixado,"RSSSF (bots2011, linha 26)","rebaixado: perdeu a repescagem com a 2ª divisão (Wikipédia fr, ""Tableau d'honneur""; não joga a 2011/12)"
 2010/11,15,TASC,30,5,9,16,27,51,24,0,rebaixado,"RSSSF (bots2011, linha 26)",
 2010/11,16,Black Peril,30,4,3,23,33,79,15,0,rebaixado,"RSSSF (bots2011, linha 26)",
 2011/12,1,Mochudi Centre Chiefs,30,25,3,2,96,26,78,0,campeao,"RSSSF (bots2012, linha 22)",
@@ -258,11 +254,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2011/12,7,BDF XI,30,14,6,10,41,36,48,0,,"RSSSF (bots2012, linha 22)",
 2011/12,8,Mogoditshane Fighters,30,12,4,14,38,60,40,0,,"RSSSF (bots2012, linha 22)",
 2011/12,9,Extension Gunners,30,10,8,12,40,44,38,0,,"RSSSF (bots2012, linha 22)",
-2011/12,10,Police XI,30,9,9,12,35,48,36,0,,"RSSSF (bots2012, linha 22)",
+2011/12,10,Police XI,30,9,9,12,35,48,36,0,rebaixado,"RSSSF (bots2012, linha 22)","rebaixado fora de campo: não pagou a inscrição (bots2012: ""refused admission for failure to pay subscription fees"")"
 2011/12,11,Miscellaneous,30,11,1,18,34,52,34,0,,"RSSSF (bots2012, linha 22)",
 2011/12,12,TAFIC,30,9,6,15,40,53,33,0,,"RSSSF (bots2012, linha 22)",
 2011/12,13,Union Flamengo Santos,30,8,4,18,31,56,28,0,,"RSSSF (bots2012, linha 22)",
-2011/12,14,Notwane FC,30,8,2,20,35,51,26,0,rebaixado,"RSSSF (bots2012, linha 22)",
+2011/12,14,Notwane FC,30,8,2,20,35,51,26,0,,"RSSSF (bots2012, linha 22)","reintegrado (vaga do Police XI): bots2012, ""Notwane were later reinstated"""
 2011/12,15,Great North Tigers,30,6,8,16,22,49,26,0,rebaixado,"RSSSF (bots2012, linha 22)",
 2011/12,16,FC Satmos,30,4,4,22,33,74,16,0,rebaixado,"RSSSF (bots2012, linha 22)",
 2012/13,1,Mochudi Centre Chiefs,30,20,6,4,69,31,66,0,campeao,"RSSSF (bots2013, linha 24)",

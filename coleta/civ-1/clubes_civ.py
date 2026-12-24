@@ -9,7 +9,9 @@
   - AS Indenié = ASI d'Abengourou ("ASI", "Abengourou"); o "ASI Abengourou Issia-Wazzi" de 1991 e 1993 entra como o AS
     Indenié (o Issia Wazi aparece separado de 1995 em diante);
   - AS Denguélé = Denguélé d'Odienné; Sabé Sports = Sabé SC de Bouna; Réveil Club de Daloa = RC Daloa;
-  - Alliance Bouaké = SC Renaissance Alliance de Bouaké; ASC Bouaké = AS Bouaké ("Bouaké" sozinho até 2013); o Bouaké FC
+  - o "Bassam" de 1997 é o JS Bassam (rebaixado), outro clube (D-76);
+  - Alliance Bouaké = SC Renaissance Alliance de Bouaké = Gonfreville Alliance de Bouaké (vice de 1976, D-77 a);
+    ASC Bouaké = AS Bouaké ("Bouaké" sozinho até 2013, também o 6º de 1981, D-77 b); o Bouaké FC
     (2014 em diante) é outro clube;
   - SC Gagnoa = Sporting Club de Gagnoa (= o "ASC Gagnoa" de 1998);
   - SOA = Société Omnisports de l'Armée (em Abidjan nos anos 1990, depois em Yamoussoukro: o mesmo clube);
@@ -49,16 +51,22 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("FC San-Pédro", r"(fc )?san[ -]pedro( fc)?$", SPE, 1900, 2100),
     ("AS Tanda", r"(as )?tanda$", ("Tanda", "Zanzan"), 1900, 2100),
     ("Racing Club d'Abidjan", r"racing club( d ?abidjan| abidjan)?$|rca$|rc abidjan$", ABJ, 1900, 2100),
-    ("SC Gagnoa", r"(a?sc |sporting club de |sporting de |sporting |sp )?gagnoa$", GAG, 1900, 2100),
-    ("AS Indenié", r"asi( abengourou)?( issia ?wazzi)?$|(as )?indenie( d ?abengourou)?$|abengourou$", ABG, 1900, 2100),
+    ("SC Gagnoa", r"(a?sc |as |sporting club de |sporting de |sporting |sp )?gagnoa$", GAG, 1900, 2100),
+    ("AS Indenié", r"asi( abengourou)?( issia ?wazzi)?$|(as )?indenie( d ?abengourou| abengourou)?$|abengourou$", ABG, 1900, 2100),
     ("Issia Wazi", r"issia( wazi| wazy)?( fc)?$|wazi$", ("Issia", "Sassandra-Marahoué"), 1900, 2100),
+    # 1997: o "Bassam" rebaixado da 1ª fase é o JS Bassam; o USC Bassam estava na 2ª divisão e subiu para 1998 (decisão
+    # D-76 / D-CIV1-1 do Guilherme; Wikipédia fr 1997: "Relégués: ... JS Bassam", "Promus: USC Bassam ...")
+    ("JS Bassam", r"(js )?bassam$", GBS, 1997, 1997),
     ("USC Bassam", r"(us|usc) bassam$|bassam$|onze freres( de bassam)?$", GBS, 1900, 2100),
     ("AFAD Djékanou", r"afad( djekanou)?$|acad\.? ?f\.? amadou diallo$|djekanou$|academie de foot(ball)? amadou diallo$",
      ("Djékanou", "Lacs"), 1900, 2100),
     ("Jeunesse Club d'Abidjan", r"jeunesse club( d ?abidjan)?$|jeunesse( d ?abidjan)?$|jc abidjan$|jcat?$", ABJ, 1900, 2100),
     ("CO Korhogo", r"(co |co de )?korhogo$", ("Korhogo", "Savanes"), 1900, 2100),
     ("CO Bouaflé", r"(co |co de )?bouafle$", ("Bouaflé", "Sassandra-Marahoué"), 1900, 2100),
-    ("Alliance Bouaké", r"alliance( bouake)?$|sc renaissance alliance bouake$|renaissance alliance( bouake)?$", BKE, 1900, 2100),
+    # "Gonfreville Alliance de Bouaké" (vice de 1976 na lista da RSSSF) é o mesmo clube, com o nome da época (decisão D-77 a /
+    # D-CIV1-2 do Guilherme: troca de nome na mesma cidade, D-29 a)
+    ("Alliance Bouaké", r"alliance( bouake)?$|sc renaissance alliance bouake$|renaissance alliance( bouake)?$|"
+                        r"gonfreville( alliance( de)? bouake)?$", BKE, 1900, 2100),
     ("ASC Bouaké", r"(as |asc )?bouake$", BKE, 1900, 2013),
     ("Bouaké FC", r"bouake( fc)?$", BKE, 2014, 2100),
     ("AS Denguélé", r"(as )?dengu[eé]l[eé]( sports?)?( d ?odienne| odienne)?$", ("Odienné", "Denguélé"), 1900, 2100),
@@ -66,7 +74,7 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Satellite FC", r"satellite( fc)?( du plateau)?$", ABJ, 1900, 2100),
     ("Réveil Club de Daloa", r"(rc |reveil( club)?( de)? |reveille club )?daloa$|rc daloa$|reveil$", DAL, 1900, 2100),
     ("RFC Daoukro", r"(rfc )?daoukro$", ("Daoukro", "Lacs"), 1900, 2100),
-    ("Rio Sports d'Anyama", r"rio( sports?)?( d ?anyama)?$|(rio )?anyama( rio sports)?$", ("Anyama", "Abidjan"), 1900, 2100),
+    ("Rio Sports d'Anyama", r"rio( sports?)?( d ?anyama| anyama)?$|(rio )?anyama( rio sports)?$", ("Anyama", "Abidjan"), 1900, 2100),
     ("Toumodi FC", r"(fc )?toumodi( fc)?$", ("Toumodi", "Lacs"), 1900, 2100),
     ("FC Man", r"(fc )?man( fc)?$", ("Man", "Montagnes"), 1900, 2100),
     ("ES Bingerville", r"(es |entente sportive de )?bingerville$", ("Bingerville", "Abidjan"), 1900, 2100),
@@ -94,9 +102,9 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Socraff Dabou", r"(socraff )?dabou$", ("Dabou", "Lagunes"), 1900, 2100),
     ("AS EECI", r"(as )?eeci$", ABJ, 1900, 2100),
     ("USY Yamoussoukro", r"usy( yamoussoukro)?$|yamoussoukro$", YAM, 1900, 2000),
-    ("Abidjan Université Club", r"abidjan universite club$|auc$", ABJ, 1900, 2100),
+    ("Abidjan Université Club", r"(auc )?abidjan universite club$|auc$", ABJ, 1900, 2100),
+    ("Djibetade Tabou", r"djibetade( tabou)?$", ("Tabou", "Bas-Sassandra"), 1900, 2100),   # 1993 (só na lista de participantes)
     ("Unisport de Bouaké", r"unisport( de)?( bouake)?$", BKE, 1900, 2100),
-    ("Gonfreville Alliance de Bouaké", r"gonfreville( alliance( de)? bouake)?$", BKE, 1900, 2100),
     ("AS Dibo", r"(as )?dibo$", ("", ""), 1900, 2100),
     ("Touba", r"touba$", ("Touba", "Woroba"), 1900, 2100),
     ("Lazer", r"lazer$", ("", ""), 1900, 2100),

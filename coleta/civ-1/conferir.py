@@ -56,13 +56,29 @@ def soma(jogos: list, clubes: set[str]) -> dict[str, list[int]]:
         gcp = j.get("gcp")   # regra marfinense: a tabela conta 0-5 contra o perdedor do W.O. (Jogo.gc_perdedor)
         for a, b, ga, gb, r in ((j["m"], j["v"], gm, gv, res), (j["v"], j["m"], gv, gm, -res)):
             if gcp is not None and r < 0:
-                gb = gcp
+                # (par: os gols do perdedor também são os da decisão, "a 0-5 loss to SOA" num jogo de 2-2, 2012)
+                ga, gb = gcp if isinstance(gcp, tuple) else (ga, gcp)
             x = t[a]
             x[0] += 1
             x[1 + (0 if r > 0 else 1 if r == 0 else 2)] += 1
             x[4] += ga
             x[5] += gb
     return t
+
+
+def _troca_mando(j: rsssf_africa.Jogo) -> None:
+    """Inverte mandante e visitante do jogo lido, com o placar (do ponto de vista do novo mandante) e os autores (as duas
+    metades, quando a página as separa com ";" ou " - ")."""
+    j.mandante, j.visitante = j.visitante, j.mandante
+    j.gm, j.gv = j.gv, j.gm
+    j.gm_of, j.gv_of = j.gv_of, j.gm_of
+    j.pen_m, j.pen_v = j.pen_v, j.pen_m
+    t = j.gols_texto or ""
+    for sep in (";", " - "):
+        if sep in t:
+            a, b = t.split(sep, 1)
+            j.gols_texto = f"{b.strip()}{sep if sep == ' - ' else '; '}{a.strip()}"
+            break
 
 
 def preparar(e: Edicao) -> dict:
@@ -84,7 +100,15 @@ def preparar(e: Edicao) -> dict:
     for jg in jogos:
         c = CORRIGE.get((e.temporada, jg["j"].texto))
         if c:
-            jg.update({k: v for k, v in c.items() if k not in ("motivo", "data", "nota", "oficial")})
+            if c.get("troca_mando"):   # a página repete o mandante do turno no returno: mando da 2ª fonte (CIV1-006)
+                _troca_mando(jg["j"])
+                jg["m"], jg["v"] = nome(jg["j"].mandante), nome(jg["j"].visitante)
+                jg["gm"], jg["gv"] = (jg["j"].gm_of, jg["j"].gv_of) if jg["j"].gm_of is not None else (jg["j"].gm, jg["j"].gv)
+            jg.update({k: v for k, v in c.items() if k not in ("motivo", "data", "nota", "oficial", "troca_mando", "gols_texto", "obs")})
+            if "gols_texto" in c:
+                jg["j"].gols_texto = c["gols_texto"]
+            if c.get("obs"):   # observação que vai para o jogo no pacote
+                jg["obs"] = c["obs"]
             if c.get("oficial", 0) is None:   # resultado dado que não valeu: fica o placar de campo
                 jg["j"].gm_of = jg["j"].gv_of = None
                 jg["j"].especial = jg["esp"] = ""
@@ -115,7 +139,7 @@ def preparar(e: Edicao) -> dict:
                       "grupo": "", "esp": x.get("esp", ""), "extra": x, "j": None})
     # linha de nota que repete um jogo já listado ("Vélez Sarsfield 1-0 Boca Juniors." no resumo das decisões): sai
     pares = Counter((jg["m"], jg["v"]) for jg in jogos)
-    for jg in [jg for jg in jogos if pares[(jg["m"], jg["v"])] > 1 and jg["j"] and not jg["j"].texto.startswith(("wiki", "ogol", "espn"))]:
+    for jg in [jg for jg in jogos if pares[(jg["m"], jg["v"])] > 1 and jg["j"] and not jg["j"].texto.startswith(("wiki", "ogol", "espn", "soccerway"))]:
         texto = linhas_pag(jg["j"].texto.split(":")[0])[int(jg["j"].texto.split(":")[1])].rstrip()
         # (abreviação com ponto no fim, "Rampla Jrs.", "Huracan B.", é jogo de verdade)
         if texto.endswith(".") and not re.search(r"\]\s*\.$", texto) and re.search(r"[A-Za-zÀ-ÿ]{5}\.$", texto):

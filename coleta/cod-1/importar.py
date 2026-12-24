@@ -353,6 +353,7 @@ def gravar(eds: list[dict]) -> None:
                 else:
                     if x and so_vencedor(x.nota):   # "A bt B": a página diz só quem venceu
                         obs.append(f"vitória do {venc} sem placar conhecido (a página diz só quem venceu)")
+                        esp = "vit_m" if j["esp"] == "wo_m" else "vit_v"   # vitória sem placar, não W.O. (CIV1-014)
                     else:
                         obs.append(f"W.O.: vitória do {venc} (a tabela conta a vitória sem gols)")
                 gm = gv = None
@@ -428,7 +429,9 @@ def gravar(eds: list[dict]) -> None:
             for jog, ctxt, ng in tops:
                 L["artilheiros"].append([e.temporada, jog, clube(ctxt, e.ano_inicio) or clube(re.sub(r"^(El|Al)[- ]", "", ctxt), e.ano_inicio)
                                          or ctxt, ng, "Wikipédia fr (lista de artilheiros)"])
-        elif gols_ed and autor_ed >= 0.95 * gols_ed:
+        # (a contagem só vale com a edição inteira: em 1988 só a final é conhecida, e o autor do único gol virava o
+        # artilheiro da temporada; COD1-009)
+        elif gols_ed and autor_ed >= 0.95 * gols_ed and sum(1 for r in L["partidas"] if r[0].startswith(eid + "-")) >= 10:
             cont = Counter((r[2], r[1]) for r in L["gols"] if r[0].startswith(eid + "-") and r[5] != "contra")
             if cont:
                 topo = max(cont.values())

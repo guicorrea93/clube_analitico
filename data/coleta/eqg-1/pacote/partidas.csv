@@ -17,8 +17,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0002,2004,Fase final,,,,,Akonanguí FC,Sony de Elá Nguema,1,0,,,,,,,RSSSF,rsssf:eqguinea04:39,,Bata
 2004-0003,2004,Fase final,,,,,Sony de Elá Nguema,Akonanguí FC,2,1,,,,,,,RSSSF,rsssf:eqguinea04:40,,Malabo
 2005-0001,2005,Primeira fase,,1,,,Akonanguí FC,Dragón FC de Bata,,,,,emp,,,,RSSSF,rsssf:eqguinea05:22,,empate sem placar conhecido (a página diz só que foi empate)
-2005-0002,2005,Primeira fase,,,,,Dragón FC de Bata,Akonanguí FC,,,,,wo,,,,RSSSF,rsssf:eqguinea05:25,,vitória do Dragón FC de Bata sem placar conhecido (a página diz só quem venceu)
-2005-0003,2005,Primeira fase,,,,,Dragón FC de Bata,Deportivo Mongomo,,,,,wo,,,,RSSSF,rsssf:eqguinea05:26,,vitória do Dragón FC de Bata sem placar conhecido (a página diz só quem venceu)
+2005-0002,2005,Primeira fase,,,,,Dragón FC de Bata,Akonanguí FC,,,,,vit_m,,,,RSSSF,rsssf:eqguinea05:25,,vitória do Dragón FC de Bata sem placar conhecido (a página diz só quem venceu)
+2005-0003,2005,Primeira fase,,,,,Dragón FC de Bata,Deportivo Mongomo,,,,,vit_m,,,,RSSSF,rsssf:eqguinea05:26,,vitória do Dragón FC de Bata sem placar conhecido (a página diz só quem venceu)
 2005-0004,2005,Primeira fase,,,,,Deportivo Mongomo,Dragón FC de Bata,,,,,emp,,,,RSSSF,rsssf:eqguinea05:27,,empate sem placar conhecido (a página diz só que foi empate)
 2005-0005,2005,Primeira fase,,,,,Atlético Malabo,Sony de Elá Nguema,4,2,,,,,,,RSSSF,rsssf:eqguinea05:42,protest Sony against use of too many foreigners,
 2005-0006,2005,Fase final,,1,,,Renacimiento FC,Akonanguí FC,1,0,,,,,,,RSSSF,rsssf:eqguinea05:60,,
@@ -71,16 +71,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0022,2012,Fase única,,3,2012-04-21,,Robella Inter,Atlético Malabo,1,4,,,,,,,RSSSF,rsssf:eqguinea2012:70,,Robella Inter protested
 2012-0023,2012,Fase única,,3,2012-04-21,,Nsok-Nsomo FC,Real Equis Balompié (Malabo),1,0,,,,,,,RSSSF,rsssf:eqguinea2012:71,,
 2012-0024,2012,Fase única,,3,2012-04-21,,Leones Vegetarianos,Deportivo Mongomo,0,2,,,,,,,RSSSF,rsssf:eqguinea2012:72,,
-2012-0025,2012,Fase única,,7,,,Real Sanidad (Evinayong),Deportivo Mongomo,,,,,wo,,,,RSSSF,rsssf:eqguinea2012:100,,vitória do Real Sanidad (Evinayong) sem placar conhecido (a página diz só quem venceu)
+2012-0025,2012,Fase única,,7,,,Real Sanidad (Evinayong),Deportivo Mongomo,,,,,vit_m,,,,RSSSF,rsssf:eqguinea2012:100,,vitória do Real Sanidad (Evinayong) sem placar conhecido (a página diz só quem venceu)
 2012-0026,2012,Fase única,,8,2012-05-17,,Atlético Malabo,Real Sanidad (Evinayong),2,0,,,,,,,RSSSF,rsssf:eqguinea2012:105,,
 2012-0027,2012,Fase única,,,,,Sony de Elá Nguema,Leones Vegetarianos,0,0,,,,,,,RSSSF,rsssf:eqguinea2012:114,,
 2012-0028,2012,Fase única,,10,2012-05-29,,Real Equis Balompié (Malabo),The Panther (Luba),0,6,,,,,,,RSSSF,rsssf:eqguinea2012:117,,
 2012-0029,2012,Fase única,,11,,,Deportivo Mongomo,The Panther (Luba),0,0,,,,,,,RSSSF,rsssf:eqguinea2012:120,,
 2012-0030,2012,Fase única,,12,2012-06-03,,Atlético Semu,The Panther (Luba),1,2,,,,,,,RSSSF,rsssf:eqguinea2012:123,,
 2012-0031,2012,Fase única,,12,2012-06-03,,Sony de Elá Nguema,Atlético Malabo,1,2,,,,,,,RSSSF,rsssf:eqguinea2012:124,,Sony first loss
-2012-0032,2012,Fase única,,19,,,Deportivo Mongomo,Sony de Elá Nguema,,,,,wo,,,,RSSSF,rsssf:eqguinea2012:134,,vitória do Deportivo Mongomo sem placar conhecido (a página diz só quem venceu)
+2012-0032,2012,Fase única,,19,,,Deportivo Mongomo,Sony de Elá Nguema,,,,,vit_m,,,,RSSSF,rsssf:eqguinea2012:134,,vitória do Deportivo Mongomo sem placar conhecido (a página diz só quem venceu)
 2012-0033,2012,Fase única,,28,2012-09-27,,Nsok-Nsomo FC,Atlético Semu,1,1,,,,,,,RSSSF,rsssf:eqguinea2012:138,,
-2012-0034,2012,Fase única,,28,2012-09-27,,Real Castel (Mongomo),San Pablo de Nsork,,,,,wo,,,,RSSSF,rsssf:eqguinea2012:139,,vitória do San Pablo de Nsork sem placar conhecido (a página diz só quem venceu)
+2012-0034,2012,Fase única,,28,2012-09-27,,Real Castel (Mongomo),San Pablo de Nsork,,,,,vit_v,,,,RSSSF,rsssf:eqguinea2012:139,,vitória do San Pablo de Nsork sem placar conhecido (a página diz só quem venceu)
 2012-0035,2012,Fase única,,28,2012-09-27,,Leones Vegetarianos,Real Sanidad (Evinayong),0,0,,,,,,,RSSSF,rsssf:eqguinea2012:140,,
 2012-0036,2012,Fase única,,,2012-10-03,,Sony de Elá Nguema,Nsok-Nsomo FC,5,1,,,,,,,RSSSF,rsssf:eqguinea2012:155,,
 2013-0001,2013,Primeira fase,Continental,1,2013-05-04,,Atlético Campo Amor,Águilas Verdes de Guadalupe,0,2,,,,,,,RSSSF,rsssf:eqguinea2013:58,,also reported 0-2
@@ -171,7 +171,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0042,2014,Primeira fase,Insular,5,2014-04-12,,Santa Rosa (Guiné Equatorial),Atlético Malabo,0,2,,,,,,,RSSSF,rsssf:eqguinea2014:171,,
 2014-0043,2014,Primeira fase,Insular,5,2014-04-12,,Inter Junior (Guiné Equatorial),Real Equis Balompié (Malabo),1,0,,,,,,,RSSSF,rsssf:eqguinea2014:172,,
 2014-0044,2014,Primeira fase,Insular,5,2014-04-13,,Deportivo Unidad (Malabo),Atlético Semu,1,0,,,,,,,RSSSF,rsssf:eqguinea2014:174,,
-2014-0045,2014,Primeira fase,Insular,5,2014-05-07,,The Panther (Luba),Sony de Elá Nguema,,,,,wo,,,,RSSSF,rsssf:eqguinea2014:178,,vitória do Sony de Elá Nguema sem placar conhecido (a página diz só quem venceu)
+2014-0045,2014,Primeira fase,Insular,5,2014-05-07,,The Panther (Luba),Sony de Elá Nguema,,,,,vit_v,,,,RSSSF,rsssf:eqguinea2014:178,,vitória do Sony de Elá Nguema sem placar conhecido (a página diz só quem venceu)
 2014-0046,2014,Primeira fase,Insular,6,2014-04-16,,San Pablo de Nsork,Deportivo Unidad (Malabo),0,2,,,,,,,RSSSF,rsssf:eqguinea2014:182,,
 2014-0047,2014,Primeira fase,Insular,6,2014-04-16,,Atlético Semu,Sony de Elá Nguema,1,1,,,,,,,RSSSF,rsssf:eqguinea2014:183,,
 2014-0048,2014,Primeira fase,Insular,6,2014-04-16,,Real Equis Balompié (Malabo),Deportivo Ebenezer,1,2,,,,,,,RSSSF,rsssf:eqguinea2014:184,,
@@ -203,8 +203,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0074,2014,Fase final,,1,2014-06-29,,AD Mongomo,Sony de Elá Nguema,1,3,,,,,,,RSSSF,rsssf:eqguinea2014:292,,
 2014-0075,2014,Fase final,,1,2014-06-29,,Akonanguí FC,Atlético Semu,0,0,,,,,,,RSSSF,rsssf:eqguinea2014:293,,
 2014-0076,2014,Fase final,,1,2014-06-29,,Racing de Micomeseng,Leones Vegetarianos,0,0,,,,,,,RSSSF,rsssf:eqguinea2014:294,,
-2014-0077,2014,Fase final,,2,2014-07-01,,Akonanguí FC,Sony de Elá Nguema,,,,,wo,,,,RSSSF,rsssf:eqguinea2014:297,,vitória do Sony de Elá Nguema sem placar conhecido (a página diz só quem venceu)
-2014-0078,2014,Fase final,,2,2014-07-01,,Dragón FC de Bata,Atlético Semu,,,,,wo,,,,RSSSF,rsssf:eqguinea2014:298,,vitória do Dragón FC de Bata sem placar conhecido (a página diz só quem venceu)
+2014-0077,2014,Fase final,,2,2014-07-01,,Akonanguí FC,Sony de Elá Nguema,,,,,vit_v,,,,RSSSF,rsssf:eqguinea2014:297,,vitória do Sony de Elá Nguema sem placar conhecido (a página diz só quem venceu)
+2014-0078,2014,Fase final,,2,2014-07-01,,Dragón FC de Bata,Atlético Semu,,,,,vit_m,,,,RSSSF,rsssf:eqguinea2014:298,,vitória do Dragón FC de Bata sem placar conhecido (a página diz só quem venceu)
 2014-0079,2014,Fase final,,2,2014-07-01,,AD Mongomo,Leones Vegetarianos,,,,,emp,,,,RSSSF,rsssf:eqguinea2014:299,,empate sem placar conhecido (a página diz só que foi empate)
 2014-0080,2014,Fase final,,2,2014-07-01,,Racing de Micomeseng,Deportivo Unidad (Malabo),,,,,emp,,,,RSSSF,rsssf:eqguinea2014:300,,empate sem placar conhecido (a página diz só que foi empate)
 2014-0081,2014,Fase final,,2,2014-07-01,,Deportivo Mongomo,The Panther (Luba),,,,,emp,,,,RSSSF,rsssf:eqguinea2014:301,,empate sem placar conhecido (a página diz só que foi empate)
@@ -289,7 +289,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0073,2015,Fase final,,6,2015-08-01,,Leones Vegetarianos,Racing de Micomeseng,1,2,,,,,,,RSSSF,rsssf:eqguinea2015:296,,
 2015-0074,2015,Fase final,,6,2015-08-01,,Sony de Elá Nguema,Deportivo Mongomo,,,,,emp,,,,RSSSF,rsssf:eqguinea2015:297,,empate sem placar conhecido (a página diz só que foi empate)
 2015-16-0001,2015/16,Primeira fase,Continental,1,2015-12-20,,Akonanguí FC,Real Sanidad (Evinayong),1,1,,,,,,,RSSSF,rsssf:eqguinea2016:68,,
-2015-16-0002,2015/16,Primeira fase,Continental,1,,,15 de Agosto (Akonibe),Águilas Verdes de Guadalupe,,,,,wo,,,,RSSSF,rsssf:eqguinea2016:71,,vitória do 15 de Agosto (Akonibe) sem placar conhecido (a página diz só quem venceu)
+2015-16-0002,2015/16,Primeira fase,Continental,1,,,15 de Agosto (Akonibe),Águilas Verdes de Guadalupe,,,,,vit_m,,,,RSSSF,rsssf:eqguinea2016:71,,vitória do 15 de Agosto (Akonibe) sem placar conhecido (a página diz só quem venceu)
 2015-16-0003,2015/16,Primeira fase,Continental,1,2016-03-03,,Fundación Bata,Racing de Micomeseng,1,2,,,,,,,RSSSF,rsssf:eqguinea2016:73,,
 2015-16-0004,2015/16,Primeira fase,Continental,2,2016-01-09,,Real Sanidad (Evinayong),Racing de Micomeseng,0,5,,,,,,,RSSSF,rsssf:eqguinea2016:77,,
 2015-16-0005,2015/16,Primeira fase,Continental,2,2016-01-10,,Águilas Verdes de Guadalupe,Akonanguí FC,1,1,,,,,,,RSSSF,rsssf:eqguinea2016:79,,
@@ -315,9 +315,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0025,2015/16,Primeira fase,Continental,9,2016-03-05,,Akonanguí FC,Fundación Bata,0,0,,,,,,,RSSSF,rsssf:eqguinea2016:128,,
 2015-16-0026,2015/16,Primeira fase,Continental,9,2016-03-06,,15 de Agosto (Akonibe),Racing de Micomeseng,0,5,,,,,,,RSSSF,rsssf:eqguinea2016:130,,
 2015-16-0027,2015/16,Primeira fase,Continental,9,,,Real Sanidad (Evinayong),Águilas Verdes de Guadalupe,,,,,emp,,,,RSSSF,rsssf:eqguinea2016:132,,empate sem placar conhecido (a página diz só que foi empate)
-2015-16-0028,2015/16,Primeira fase,Continental,10,2016-03-12,,Real Sanidad (Evinayong),Fundación Bata,,,,,wo,,,,RSSSF,rsssf:eqguinea2016:136,,vitória do Fundación Bata sem placar conhecido (a página diz só quem venceu)
+2015-16-0028,2015/16,Primeira fase,Continental,10,2016-03-12,,Real Sanidad (Evinayong),Fundación Bata,,,,,vit_v,,,,RSSSF,rsssf:eqguinea2016:136,,vitória do Fundación Bata sem placar conhecido (a página diz só quem venceu)
 2015-16-0029,2015/16,Primeira fase,Continental,10,2016-03-12,,Racing de Micomeseng,Águilas Verdes de Guadalupe,1,0,,,,,,,RSSSF,rsssf:eqguinea2016:137,,
-2015-16-0030,2015/16,Primeira fase,Continental,10,2016-03-13,,15 de Agosto (Akonibe),Akonanguí FC,,,,,wo,,,,RSSSF,rsssf:eqguinea2016:139,,vitória do 15 de Agosto (Akonibe) sem placar conhecido (a página diz só quem venceu)
+2015-16-0030,2015/16,Primeira fase,Continental,10,2016-03-13,,15 de Agosto (Akonibe),Akonanguí FC,,,,,vit_m,,,,RSSSF,rsssf:eqguinea2016:139,,vitória do 15 de Agosto (Akonibe) sem placar conhecido (a página diz só quem venceu)
 2015-16-0031,2015/16,Primeira fase,Insular,1,2015-12-20,,Deportivo Ebenezer,Sony de Elá Nguema,0,3,,,,,,,RSSSF,rsssf:eqguinea2016:170,,
 2015-16-0032,2015/16,Primeira fase,Insular,1,2015-12-20,,Atlético Semu,Deportivo Unidad (Malabo),0,0,,,,,,,RSSSF,rsssf:eqguinea2016:171,,
 2015-16-0033,2015/16,Primeira fase,Insular,1,2015-12-20,,Leones Vegetarianos,San Kuma Sport,4,1,,,,,,,RSSSF,rsssf:eqguinea2016:172,,
@@ -460,7 +460,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0089,2016/17,Primeira fase,Continental,11,2017-04-15,,Unión Vesper,Atlético Bata,1,1,,,,,,,RSSSF,rsssf:eqguinea2017:328,,
 2016-17-0090,2016/17,Primeira fase,Continental,11,2017-04-16,,Fundación Bata,Racing de Micomeseng,3,0,,,,,,,RSSSF,rsssf:eqguinea2017:330,,
 2016-17-0091,2016/17,Primeira fase,Continental,11,2017-04-16,,15 de Agosto (Akonibe),Futuro Kings,1,2,,,,,,,RSSSF,rsssf:eqguinea2017:331,,
-2016-17-0092,2016/17,Primeira fase,Continental,11,,,Nsok-Nsomo FC,Real Bumudi (Guiné Equatorial),,,,,wo,,,,RSSSF,rsssf:eqguinea2017:333,,vitória do Nsok-Nsomo FC sem placar conhecido (a página diz só quem venceu)
+2016-17-0092,2016/17,Primeira fase,Continental,11,,,Nsok-Nsomo FC,Real Bumudi (Guiné Equatorial),,,,,vit_m,,,,RSSSF,rsssf:eqguinea2017:333,,vitória do Nsok-Nsomo FC sem placar conhecido (a página diz só quem venceu)
 2016-17-0093,2016/17,Primeira fase,Insular,11,2017-04-15,,UD Santa María (Guiné Equatorial),Sony de Elá Nguema,1,1,,,,,,,RSSSF,rsssf:eqguinea2017:336,,
 2016-17-0094,2016/17,Primeira fase,Insular,11,2017-04-15,,Recreativo Lampert,Real Equis Balompié (Malabo),2,2,,,,,,,RSSSF,rsssf:eqguinea2017:337,,
 2016-17-0095,2016/17,Primeira fase,Insular,11,2017-04-16,,Atlético Semu,Deportivo Unidad (Malabo),0,1,,,,,,,RSSSF,rsssf:eqguinea2017:339,,
@@ -959,26 +959,26 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0030,2023,Primeira fase,Insular,8,2023-04-30,,The Panther (Luba),Sony de Elá Nguema,0,2,,,,,,,RSSSF,rsssf:eqguinea2023:113,,
 2023-0031,2023,Primeira fase,Insular,8,2023-04-30,,Deportivo Ebenezer,Deportivo Unidad (Malabo),1,1,,,,,,,RSSSF,rsssf:eqguinea2023:114,,
 2023-0032,2023,Primeira fase,Insular,8,2023-05-01,,Cano Sport Academy,Leones Vegetarianos,1,1,,,,,,,RSSSF,rsssf:eqguinea2023:116,,
-2023-0033,2023,Primeira fase,Insular,9,,,Deportivo Unidad (Malabo),The Panther (Luba),,,,,wo,,,,RSSSF,rsssf:eqguinea2023:120,,vitória do Deportivo Unidad (Malabo) sem placar conhecido (a página diz só quem venceu)
-2023-0034,2023,Primeira fase,Insular,9,,,Leones Vegetarianos,Real Teka (Lampert),,,,,wo,,,,RSSSF,rsssf:eqguinea2023:121,,vitória do Leones Vegetarianos sem placar conhecido (a página diz só quem venceu)
+2023-0033,2023,Primeira fase,Insular,9,,,Deportivo Unidad (Malabo),The Panther (Luba),,,,,vit_m,,,,RSSSF,rsssf:eqguinea2023:120,,vitória do Deportivo Unidad (Malabo) sem placar conhecido (a página diz só quem venceu)
+2023-0034,2023,Primeira fase,Insular,9,,,Leones Vegetarianos,Real Teka (Lampert),,,,,vit_m,,,,RSSSF,rsssf:eqguinea2023:121,,vitória do Leones Vegetarianos sem placar conhecido (a página diz só quem venceu)
 2023-0035,2023,Primeira fase,Insular,9,,,Atlético Semu,Deportivo Ebenezer,,,,,emp,,,,RSSSF,rsssf:eqguinea2023:122,,empate sem placar conhecido (a página diz só que foi empate)
-2023-0036,2023,Primeira fase,Insular,10,,,Real Teka (Lampert),Deportivo Ebenezer,,,,,wo,,,,RSSSF,rsssf:eqguinea2023:125,,vitória do Real Teka (Lampert) sem placar conhecido (a página diz só quem venceu)
+2023-0036,2023,Primeira fase,Insular,10,,,Real Teka (Lampert),Deportivo Ebenezer,,,,,vit_m,,,,RSSSF,rsssf:eqguinea2023:125,,vitória do Real Teka (Lampert) sem placar conhecido (a página diz só quem venceu)
 2023-0037,2023,Primeira fase,Insular,10,,,The Panther (Luba),Atlético Semu,,,,,emp,,,,RSSSF,rsssf:eqguinea2023:126,,empate sem placar conhecido (a página diz só que foi empate)
 2023-0038,2023,Primeira fase,Insular,10,,,Cano Sport Academy,Deportivo Unidad (Malabo),0,1,,,,,,,RSSSF,rsssf:eqguinea2023:127,,
 2023-0039,2023,Primeira fase,Insular,10,,,Leones Vegetarianos,Sony de Elá Nguema,1,1,,,,,,,RSSSF,rsssf:eqguinea2023:128,,
 2023-0040,2023,Primeira fase,Insular,11,,,Sony de Elá Nguema,Real Teka (Lampert),1,1,,,,,,,RSSSF,rsssf:eqguinea2023:131,,
 2023-0041,2023,Primeira fase,Insular,11,,,Atlético Semu,Cano Sport Academy,2,1,,,,,,,RSSSF,rsssf:eqguinea2023:132,,
 2023-0042,2023,Primeira fase,Insular,11,,,Deportivo Unidad (Malabo),Leones Vegetarianos,,,,,emp,,,,RSSSF,rsssf:eqguinea2023:133,,empate sem placar conhecido (a página diz só que foi empate)
-2023-0043,2023,Primeira fase,Insular,11,,,Deportivo Ebenezer,The Panther (Luba),,,,,wo,,,,RSSSF,rsssf:eqguinea2023:134,,vitória do Deportivo Ebenezer sem placar conhecido (a página diz só quem venceu)
+2023-0043,2023,Primeira fase,Insular,11,,,Deportivo Ebenezer,The Panther (Luba),,,,,vit_m,,,,RSSSF,rsssf:eqguinea2023:134,,vitória do Deportivo Ebenezer sem placar conhecido (a página diz só quem venceu)
 2023-0044,2023,Primeira fase,Insular,12,,,Real Teka (Lampert),The Panther (Luba),1,2,,,,,,,RSSSF,rsssf:eqguinea2023:137,,
 2023-0045,2023,Primeira fase,Insular,12,,,Leones Vegetarianos,Atlético Semu,2,2,,,,,,,RSSSF,rsssf:eqguinea2023:138,,
 2023-0046,2023,Primeira fase,Insular,12,,,Sony de Elá Nguema,Deportivo Unidad (Malabo),1,2,,,,,,,RSSSF,rsssf:eqguinea2023:139,,
 2023-0047,2023,Primeira fase,Insular,12,,,Cano Sport Academy,Deportivo Ebenezer,5,1,,,,,,,RSSSF,rsssf:eqguinea2023:140,,
-2023-0048,2023,Primeira fase,Insular,13,,,The Panther (Luba),Cano Sport Academy,,,,,wo,,,,RSSSF,rsssf:eqguinea2023:143,,vitória do Cano Sport Academy sem placar conhecido (a página diz só quem venceu)
+2023-0048,2023,Primeira fase,Insular,13,,,The Panther (Luba),Cano Sport Academy,,,,,vit_v,,,,RSSSF,rsssf:eqguinea2023:143,,vitória do Cano Sport Academy sem placar conhecido (a página diz só quem venceu)
 2023-0049,2023,Primeira fase,Insular,13,,,Deportivo Ebenezer,Leones Vegetarianos,0,2,,,,,,,RSSSF,rsssf:eqguinea2023:144,,
 2023-0050,2023,Primeira fase,Insular,13,,,Real Teka (Lampert),Deportivo Unidad (Malabo),1,3,,,,,,,RSSSF,rsssf:eqguinea2023:145,,
 2023-0051,2023,Primeira fase,Insular,13,,,Atlético Semu,Sony de Elá Nguema,1,0,,,,,,,RSSSF,rsssf:eqguinea2023:146,,
-2023-0052,2023,Primeira fase,Insular,14,2023-05-15,,Deportivo Unidad (Malabo),Atlético Semu,,,,,wo,,,,RSSSF,rsssf:eqguinea2023:150,,vitória do Atlético Semu sem placar conhecido (a página diz só quem venceu)
+2023-0052,2023,Primeira fase,Insular,14,2023-05-15,,Deportivo Unidad (Malabo),Atlético Semu,,,,,vit_v,,,,RSSSF,rsssf:eqguinea2023:150,,vitória do Atlético Semu sem placar conhecido (a página diz só quem venceu)
 2023-0053,2023,Primeira fase,Insular,14,2023-05-16,,Leones Vegetarianos,The Panther (Luba),2,1,,,,,,,RSSSF,rsssf:eqguinea2023:152,,
 2023-0054,2023,Primeira fase,Insular,14,2023-05-16,,Cano Sport Academy,Real Teka (Lampert),5,0,,,,,,,RSSSF,rsssf:eqguinea2023:153,,
 2023-0055,2023,Primeira fase,Insular,14,2023-05-16,,Sony de Elá Nguema,Deportivo Ebenezer,1,0,,,,,,,RSSSF,rsssf:eqguinea2023:154,,
@@ -1021,8 +1021,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0092,2023,Primeira fase,Continental,13,,,Deportivo Evinayong,Futuro Kings,0,1,,,,,,,RSSSF,rsssf:eqguinea2023:279,,
 2023-0093,2023,Primeira fase,Continental,13,,,Deportivo Mongomo,Fundación Bata,3,0,,,,,,,RSSSF,rsssf:eqguinea2023:280,,
 2023-0094,2023,Primeira fase,Continental,13,,,Estrella de Futuro (Guiné Equatorial),Dragón FC de Bata,1,3,,,,,,,RSSSF,rsssf:eqguinea2023:281,,
-2023-0095,2023,Primeira fase,Continental,14,,,Dragón FC de Bata,Deportivo Mongomo,,,,,wo,,,,RSSSF,rsssf:eqguinea2023:285,,vitória do Deportivo Mongomo sem placar conhecido (a página diz só quem venceu)
-2023-0096,2023,Primeira fase,Continental,14,,,Futuro Kings,Akonanguí FC,,,,,wo,,,,RSSSF,rsssf:eqguinea2023:286,,vitória do Akonanguí FC sem placar conhecido (a página diz só quem venceu)
+2023-0095,2023,Primeira fase,Continental,14,,,Dragón FC de Bata,Deportivo Mongomo,,,,,vit_v,,,,RSSSF,rsssf:eqguinea2023:285,,vitória do Deportivo Mongomo sem placar conhecido (a página diz só quem venceu)
+2023-0096,2023,Primeira fase,Continental,14,,,Futuro Kings,Akonanguí FC,,,,,vit_v,,,,RSSSF,rsssf:eqguinea2023:286,,vitória do Akonanguí FC sem placar conhecido (a página diz só quem venceu)
 2023-0097,2023,Fase final,,1,2023-05-22,,Deportivo Mongomo,Cano Sport Academy,0,0,,,,,,,RSSSF,rsssf:eqguinea2023:312 ogol:9975448,,
 2023-0098,2023,Fase final,,1,2023-05-22,,Deportivo Unidad (Malabo),Fundación Bata,2,1,,,,,,,RSSSF,rsssf:eqguinea2023:313 ogol:9975449,,
 2023-0099,2023,Fase final,,1,2023-05-22,,Leones Vegetarianos,Dragón FC de Bata,0,2,,,,,,,RSSSF,rsssf:eqguinea2023:314 ogol:9975450,,

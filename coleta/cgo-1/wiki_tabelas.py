@@ -130,9 +130,32 @@ def campeoes() -> dict[str, tuple[str, str]]:
     return casar_temporadas(lista, [e.temporada for e in EDICOES], TEMPORADA_WIKI)
 
 
-def artilheiros() -> dict[str, list[tuple[str, str, int, str]]]:
-    """Sem lista de artilheiros conferida ainda: o artilheiro sai da contagem dos gols com autor."""
-    return {}
+# artilheiros onde a RSSSF ("Topscorer(s)" da página da temporada) e a Wikipédia fr (infobox "meilleur buteur" do artigo
+# da temporada, data/coleta/cgo-1/wikipedia/fr_<temporada>.json) dão o mesmo jogador e os mesmos gols (D-75; CGO1-025).
+# O nome e o clube são os da RSSSF; sem gols quando nenhuma das duas dá. Ficam de fora os que só uma fonte dá (1983: o
+# "Nsa (Telesport)" da RSSSF; 1988, 2007, 2015 e 2021/22, só a RSSSF).
+_TOPS_D75: dict[str, list[tuple[str, str, int | None, str]]] = {
+    "1979": [("Gaspard Ngouété", "Inter Club (Brazzaville)", 16, "kong79"), ("Joseph Wamba", "Diables Noirs", 16, "kong79")],
+    "1980": [("Jacques Ndomba", "Etoile du Congo", 12, "kong80")],
+    "1982/83": [("Daniel Ebomoua", "Patronage", 21, "kong83")],
+    "1983": [("Mandounou Maganga", "Inter Club (Brazzaville)", 14, "kong83a")],
+    "1984": [("Ange Ngapy", "CARA", 17, "kong84")],
+    "1985": [("Ekiembolé", "Etoile", 19, "kong85")],
+    "1986": [("Pongui", "Cheminots", 13, "kong86")],
+    "1990": [("Dinzebi", "Patronage", None, "kong90"), ("Bakana", "Diables Noirs", None, "kong90")],
+    "1991": [("Amouzoud", "Etoile", None, "kong91")],
+    "2002": [("Lepaye Wawa", "AS Police", 18, "kong02")],
+    "2008": [("Alfred Mfoungang", "Diables Noirs", 7, "kong08")],
+    "2009": [("Éric Niemba", "Diables Noirs", 22, "kong09")],
+    "2016": [("Rox Thoury Oyoh", "Saint Michel de Ouenzé", 22, "kong2016")],
+    "2017": [("Bercyl Obassi Ngatsongo", "Otohô", 16, "kong2017")],
+}
+
+
+def artilheiros() -> dict[str, list[tuple[str, str, int | None, str]]]:
+    """Artilheiros conferidos nas duas fontes (D-75): temporada -> [(jogador, clube como a página, gols, fonte)]."""
+    return {t: [(j, c, g, f"RSSSF ({pg}) e Wikipédia fr (artigo da temporada); D-75") for j, c, g, pg in xs]
+            for t, xs in _TOPS_D75.items()}
 
 
 if __name__ == "__main__":

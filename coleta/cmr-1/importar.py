@@ -72,6 +72,19 @@ SITUACAO_FIXA: dict[str, dict[str, str]] = {
     # 2026: perdeu o desempate com o 2º da Elite Two ("APEJES FC de Mfou promoted, AS Fortuna de Mfou relegated")
     "2026": {"AS Fortuna": "rebaixado"},
 }
+# observação de uma linha da classificação (divergência entre as tabelas publicadas)
+_KAM01 = ("a tabela oficial da FECAFOOT (kam01, linha 44) dá {}; ela não fecha (a página: \"2 more losses than wins; total "
+          "goal difference +29\") e nenhuma nota fala em desconto de pontos do clube: valem os números dos jogos, que a "
+          "tabela dos resultados conhecidos da RSSSF (kam01, linha 16) e a da Wikipédia confirmam, {} (RC5-125)")
+NOTA_CLASS: dict[str, dict[str, str]] = {
+    "2001": {"Coton Sport": _KAM01.format("19-4-7, 41-17 e 58 pontos (3 a menos que 19 vitórias e 4 empates)",
+                                          "46-19 e 61 pontos"),
+             "Olympic Mvolyé": _KAM01.format("7-10-13, 30-29 e 28 pontos (3 a menos que 7 vitórias e 10 empates)",
+                                             "6-11-13, 34-41 e 29 pontos"),
+             "Unisport du Haut-Nkam": ("desconto de 3 pontos (1 pelo abandono da 4ª rodada e 2 por indisciplina, nota da "
+                                       "página; a tabela dos resultados conhecidos e a da Wikipédia trazem o desconto); "
+                                       "a tabela oficial da FECAFOOT dá 10-9-10, 20-28 e 36 pontos (RC5-125)")},
+}
 
 
 def anulados(temporada: str) -> dict[str, str]:
@@ -176,6 +189,14 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     linhas: list[dict] = []
     vistos: set[str] = set()
     errada = {(c, tuple(pub)) for _, c, pub, calc_ in difs if wk.get(c) == calc_}
+    # pontos da tabela da Wikipédia (com o desconto que ela traz): a linha trocada pelos números dos jogos fica com eles, e
+    # o desconto de pontos que a tabela da Wikipédia confirma não se perde (2001: Unisport -3; RC5-125)
+    wpts: dict[str, int] = {}
+    for wt in wiki_tabelas.tabelas(e.temporada):
+        for wr in wt:
+            wc = clube(wr["nome"], e.ano_inicio) or clube(re.sub(r"^(El|Al)[- ]", "", wr["nome"]), e.ano_inicio)
+            if wc and wr.get("pts") is not None:
+                wpts.setdefault(wc, wr["pts"])
 
     def da_tabela(r: dict, tb: dict, nota: str = "") -> dict:
         nums = [r[k] for k in ("j", "v", "e", "d", "gp", "gc")]
@@ -183,7 +204,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         if (r["clube"], tuple(nums)) in errada:
             nums = calc[r["clube"]]
             fonte += "; números dos jogos (a tabela da Wikipédia confirma os jogos)"
-        pts = r["pts"] if (r["clube"], tuple([r[k] for k in ("j", "v", "e", "d", "gp", "gc")])) not in errada else             pontos_de(e, nums[1], nums[2], nums[3])
+        pts = r["pts"] if (r["clube"], tuple([r[k] for k in ("j", "v", "e", "d", "gp", "gc")])) not in errada else \
+            wpts.get(r["clube"], pontos_de(e, nums[1], nums[2], nums[3]))
         return {"clube": r["clube"], "j": nums[0], "v": nums[1], "e": nums[2], "d": nums[3], "gp": nums[4], "gc": nums[5],
                 "pts": pts, "ajuste": pts - pontos_de(e, nums[1], nums[2], nums[3]), "obs": (r.get("obs", "") + " " + nota).strip(),
                 "fonte": fonte}
@@ -369,6 +391,7 @@ def gravar(eds: list[dict]) -> None:
                 else:
                     if x and so_vencedor(x.nota):   # "A bt B": a página diz só quem venceu
                         obs.append(f"vitória do {venc} sem placar conhecido (a página diz só quem venceu)")
+                        esp = "vit_m" if j["esp"] == "wo_m" else "vit_v"   # vitória sem placar, não W.O. (CIV1-014)
                     else:
                         obs.append(f"W.O.: vitória do {venc} (a tabela conta a vitória sem gols)")
                 gm = gv = None
@@ -424,7 +447,8 @@ def gravar(eds: list[dict]) -> None:
                                              r["pts"], r["ajuste"],
                                              SITUACAO_FIXA.get(e.temporada, {}).get(r["clube"],
                                                  situacao(r, d["campeao"], r["pos"], bool(e.cancelada))),
-                                             r["fonte"], r.get("anulado") or ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "")])
+                                             r["fonte"], NOTA_CLASS.get(e.temporada, {}).get(r["clube"]) or r.get("anulado")
+                                             or ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "")])
         # tabelas publicadas (as da página da RSSSF)
         vistas = set()
         for tb in p["tabelas"]:

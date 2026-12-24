@@ -18,7 +18,7 @@ from clubes_lby import clube  # noqa: E402
 from edicoes import EDICOES, Edicao  # noqa: E402
 from edicoes import PASTA_DADOS  # noqa: E402
 from explicacoes import ANULA_CLUBE, CORRIGE, EXTRAS, TABELAS_FORA  # noqa: E402
-from ler_rsssf import ler  # noqa: E402
+from ler_rsssf import GRUPO_PELA_TABELA, ler  # noqa: E402
 from ler_rsssf import linhas as linhas_pag  # noqa: E402
 import re  # noqa: E402
 import rsssf_africa  # noqa: E402
@@ -84,7 +84,10 @@ def preparar(e: Edicao) -> dict:
     for jg in jogos:
         c = CORRIGE.get((e.temporada, jg["j"].texto))
         if c:
-            jg.update({k: v for k, v in c.items() if k not in ("motivo", "data", "nota", "oficial")})
+            jg.update({k: v for k, v in c.items() if k not in ("motivo", "data", "nota", "oficial", "inverte", "rodada")})
+            if c.get("inverte"):   # mando trocado na fonte: os clubes trocam de lado (o placar vem do CORRIGE)
+                jg["m"], jg["v"] = jg["v"], jg["m"]
+                jg["j"].mandante, jg["j"].visitante = jg["j"].visitante, jg["j"].mandante
             if c.get("oficial", 0) is None:   # resultado dado que não valeu: fica o placar de campo
                 jg["j"].gm_of = jg["j"].gv_of = None
                 jg["j"].especial = jg["esp"] = ""
@@ -99,7 +102,9 @@ def preparar(e: Edicao) -> dict:
                 jg["j"].data = c["data"]
             if "nota" in c:
                 jg["j"].nota = c["nota"]
-            log.append(f"corrigido — {jg['m']} x {jg['v']} ({jg['j'].data}): {c['motivo']}")
+            if "rodada" in c:
+                jg["j"].rodada = c["rodada"]
+            log.append(f"corrigido — {jg['m']} x {jg['v']} ({jg['j'].data or 's/d'}): {c['motivo']}")
     jogos = [jg for jg in jogos if not jg.get("descartar")]
     anula = ANULA_CLUBE.get(e.temporada, [])   # clubes que desistiram ou foram excluídos: jogos anulados
     for quem, motivo in ([anula] if isinstance(anula, tuple) else anula):
@@ -115,7 +120,7 @@ def preparar(e: Edicao) -> dict:
                       "grupo": "", "esp": x.get("esp", ""), "extra": x, "j": None})
     # linha de nota que repete um jogo já listado ("Vélez Sarsfield 1-0 Boca Juniors." no resumo das decisões): sai
     pares = Counter((jg["m"], jg["v"]) for jg in jogos)
-    for jg in [jg for jg in jogos if pares[(jg["m"], jg["v"])] > 1 and jg["j"] and not jg["j"].texto.startswith(("wiki", "ogol", "espn"))]:
+    for jg in [jg for jg in jogos if pares[(jg["m"], jg["v"])] > 1 and jg["j"] and not jg["j"].texto.startswith(("wiki", "ogol", "espn", "soccerway"))]:
         texto = linhas_pag(jg["j"].texto.split(":")[0])[int(jg["j"].texto.split(":")[1])].rstrip()
         # (abreviação com ponto no fim, "Rampla Jrs.", "Huracan B.", é jogo de verdade)
         if texto.endswith(".") and not re.search(r"\]\s*\.$", texto) and re.search(r"[A-Za-zÀ-ÿ]{5}\.$", texto):
@@ -153,7 +158,8 @@ def preparar(e: Edicao) -> dict:
                         "desempate": desempate, "parcial": parcial})
     # zonas sem marca nos jogos (a página lista as rodadas juntas): o grupo sai da tabela de cada zona
     zonas: dict[str, set] = {}
-    for tb in tabelas:
+    # (GRUPO_PELA_TABELA: só as tabelas dos grupos da 1ª fase; os grupos da fase final repetem os rótulos "1" e "2")
+    for tb in [tb for tb in tabelas if tb["t"].fase == ""] if e.temporada in GRUPO_PELA_TABELA else tabelas:
         if tb["t"].grupo and tb["t"].grupo != "Interzonal" and len(tb["linhas"]) >= 3:
             zonas.setdefault(tb["t"].grupo, set()).update(r["clube"] for r in tb["linhas"] if r["clube"])
     if len(zonas) >= 2 and not any(set(a) & set(b) for k1, a in zonas.items() for k2, b in zonas.items() if k1 < k2):

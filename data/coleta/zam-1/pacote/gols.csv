@@ -4,7 +4,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0001,Konkola Blades,Joseph Bwalya,11,,normal,RSSSF
 2000-0002,Green Buffaloes,Paul Chellah,23,,normal,RSSSF
 2000-0002,Green Buffaloes,Peter Mutale,39,,normal,RSSSF
-2000-0002,Nkwazi,George Phiri,85,,normal,RSSSF
+2000-0002,Nkwiza,George Phiri,85,,normal,RSSSF
 2000-0004,Railway Express,Zifa Nkhoma,40,,normal,RSSSF
 2000-0004,Power Dynamos,Best Chongo,39,,normal,RSSSF
 2000-0005,Lusaka Dynamos,Pao Lirembu,,,normal,RSSSF
@@ -27,8 +27,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0016,Nkana,Clement Mulenga,45,,normal,RSSSF
 2000-0016,Nkana,Kenneth Malitoli,55,,normal,RSSSF
 2000-0016,Nkana,Solomon Banda,90,,normal,RSSSF
-2000-0027,Nkwazi,Gaston Sakala,,,normal,RSSSF
-2000-0027,Nkwazi,Gaston Sakala,,,normal,RSSSF
+2000-0027,Nkwiza,Gaston Sakala,,,normal,RSSSF
+2000-0027,Nkwiza,Gaston Sakala,,,normal,RSSSF
 2000-0027,Konkola Blades,Stanley Bowa,,,normal,RSSSF
 2000-0027,Konkola Blades,Kunda Chalwe,,,normal,RSSSF
 2000-0028,Roan United,Ken Mwaba,25,,normal,RSSSF
@@ -37,251 +37,251 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0030,Nkana,Fred Mwila Jnr,40,,normal,RSSSF
 2000-0031,Zanaco,Cosmas Banda,55,,normal,RSSSF
 2000-0031,Green Buffaloes,Henry Mwape,72,,normal,RSSSF
-2000-0041,Nkana,Douglas Chiwaya,,,normal,RSSSF
-2000-0041,Nkana,Musole Sakulanda,,,normal,RSSSF
-2000-0041,Nkana,Kenneth Malitoli,,,normal,RSSSF
-2000-0041,Zanaco,Boyd Mulwanda,,,normal,RSSSF
-2000-0041,Zanaco,Edward Kangwa,,,normal,RSSSF
-2000-0052,Nkana,Musole Sakulanda,,,normal,RSSSF
-2000-0052,Nkana,Kenneth Malitoli,,,normal,RSSSF
-2000-0052,Nkana,Douglas Chiwaya,,,normal,RSSSF
-2000-0052,Roan United,Bwalya,,,normal,RSSSF
-2000-0052,Roan United,Abraham Mutwila,,,normal,RSSSF
-2000-0061,Power Dynamos,Kellies Mwaba,12,,normal,RSSSF
-2000-0061,Power Dynamos,Kellies Mwaba,71,,normal,RSSSF
-2000-0066,Mufulira Wanderers,Peter Mutale,,,normal,RSSSF
-2000-0066,Mufulira Wanderers,Peter Mutale,,,normal,RSSSF
-2000-0067,Nkana,Douglas Chiwaya,33,,normal,RSSSF
-2000-0067,Nkana,Frazer Kamwandi,72,,penalti,RSSSF
-2000-0067,Railway Express,Clive Hachilensa,,,normal,RSSSF
-2000-0068,Zamsure,Elijah Mwansanga,35,,normal,RSSSF
-2000-0069,Indeni,Austin Mhone,47,,normal,RSSSF
-2000-0069,Zanaco,Chaswe Nsofwa,49,,normal,RSSSF
-2000-0070,Konkola Blades,Aaron Kale,85,,normal,RSSSF
-2000-0070,Roan United,Abraham Mutwila,60,,normal,RSSSF
-2000-0071,Kabwe Warriors,Vias Mwendabai,19,,normal,RSSSF
-2000-0071,Kabwe Warriors,January Zyambo,44,,normal,RSSSF
-2000-0072,Nchanga Rangers,Sileni Phiri,40,,penalti,RSSSF
-2000-0072,Nchanga Rangers,Elijah Tana,44,,normal,RSSSF
-2000-0073,Power Dynamos,Mabvuto Zulu,65,,normal,RSSSF
-2000-0074,Zanaco,Emmanuel Zulu,49,,normal,RSSSF
-2000-0074,Zanaco,Chanda Mwape,85,,normal,RSSSF
-2000-0074,Zanaco,Kabamba Kalande,89,,penalti,RSSSF
-2000-0074,Nkwazi,Guston Sakala,32,,normal,RSSSF
-2000-0075,Kabwe Warriors,Vias Mwendabai,53,,normal,RSSSF
-2000-0076,Power Dynamos,Amos Nzima,90,,normal,RSSSF
-2000-0077,Roan United,Chibwe,30,,normal,RSSSF
-2000-0077,Roan United,Changa Chaiwa,70,,normal,RSSSF
-2000-0078,Nchanga Rangers,James Kachinga,70,,normal,RSSSF
-2000-0079,Railway Express,Simwanza,42,,normal,RSSSF
-2000-0079,Lusaka Dynamos,Musonda,63,,normal,RSSSF
-2000-0080,Mufulira Wanderers,Gondwe,49,,normal,RSSSF
-2000-0080,Nkana,Kenneth Malitoli,19,,normal,RSSSF
-2000-0081,Zamsure,Joel Kabemba,70,,normal,RSSSF
-2000-0082,Lusaka Dynamos,Robins Kilambe,65,,penalti,RSSSF
-2000-0082,Lusaka Dynamos,Philemon Chipeta,84,,normal,RSSSF
-2000-0086,Nkwazi,Gaston Sakala,75,,normal,RSSSF
-2000-0088,Zanaco,Masauso Tembo,90,,normal,RSSSF
-2000-0090,Nchanga Rangers,Harry Milanzi,11,,normal,RSSSF
-2000-0090,Nchanga Rangers,Harry Milanzi,23,,normal,RSSSF
-2000-0090,Nchanga Rangers,Sylvester Musonda,63,,normal,RSSSF
-2000-0091,Power Dynamos,Mwenya Chipepo,8,,normal,RSSSF
-2000-0091,Power Dynamos,Mabvuto Zulu,15,,normal,RSSSF
-2000-0091,Power Dynamos,Sunday Kalunga,69,,normal,RSSSF
-2000-0092,Mufulira Wanderers,Abraham Lungu,45,,normal,RSSSF
-2000-0092,Mufulira Wanderers,Justin Sakala,85,,penalti,RSSSF
-2000-0092,Konkola Blades,Kunda Chalwe,35,,normal,RSSSF
-2000-0093,Railway Express,Clive Hachilensa,78,,normal,RSSSF
-2000-0094,Roan United,Alex Mulenga,,,normal,RSSSF
-2000-0094,Roan United,Charles Kafula,,,normal,RSSSF
-2000-0096,Zamsure,Shy Kumwenda,35,,normal,RSSSF
-2000-0097,Green Buffaloes,Kamiza,1,,normal,RSSSF
-2000-0097,Green Buffaloes,Peter Mutale,3,,normal,RSSSF
-2000-0097,Green Buffaloes,Dudley Fichite,64,,normal,RSSSF
-2000-0098,Konkola Blades,Kunda Chalwe,80,,normal,RSSSF
-2000-0100,Nchanga Rangers,Harry Milanzi,40,,normal,RSSSF
-2000-0102,Nkwazi,Ben Phiri,,,normal,RSSSF
-2000-0102,Zamsure,Shy Kumwenda,,,normal,RSSSF
-2000-0102,Zamsure,Kasongo,,,normal,RSSSF
-2000-0102,Zamsure,Joel Kabemba,,,normal,RSSSF
-2000-0102,Zamsure,Joel Kabemba,,,normal,RSSSF
-2000-0102,Zamsure,Joel Kabemba,,,normal,RSSSF
-2000-0103,Lusaka Dynamos,Austrila Mweemba,55,,normal,RSSSF
-2000-0103,Lusaka Dynamos,Bernard Simakweze,65,,normal,RSSSF
-2000-0103,Nkana,Frazer Kamwandi,33,,penalti,RSSSF
-2000-0104,Kabwe Warriors,Owen Mwendalubi,3,,normal,RSSSF
-2000-0105,Green Buffaloes,F.Kamiza,38,,normal,RSSSF
-2000-0107,Power Dynamos,Kellies Mwaba,80,,normal,RSSSF
-2000-0108,Indeni,Fred Kabeya,15,,normal,RSSSF
-2000-0108,Indeni,Collins Kasula,86,,normal,RSSSF
-2000-0109,Railway Express,Ben Michelo,4,,normal,RSSSF
-2000-0109,Nkwazi,Sunday Phiri,60,,normal,RSSSF
-2000-0109,Nkwazi,Sunday Phiri,62,,normal,RSSSF
-2000-0112,Zamsure,Joel Kabemba,23,,normal,RSSSF
-2000-0112,Zamsure,Joel Kabemba,34,,normal,RSSSF
-2000-0114,Zanaco,Newa Mwewa,88,,normal,RSSSF
-2000-0115,Indeni,Steven Tembo,1,,normal,RSSSF
-2000-0116,Konkola Blades,Aaron Kale,4,,normal,RSSSF
-2000-0116,Konkola Blades,Aaron Kale,16,,normal,RSSSF
-2000-0116,Lusaka Dynamos,Billy Mwanza,5,,penalti,RSSSF
-2000-0116,Lusaka Dynamos,Philemon Chipeta,85,,normal,RSSSF
-2000-0117,Profund Warriors,Edwin Phiri,67,,normal,RSSSF
-2000-0117,Nkana,Musole Sakulanda,2,,normal,RSSSF
-2000-0118,Nkwazi,Guston Sakala,35,,normal,RSSSF
-2000-0118,Nkwazi,Maybin Ngosa,89,,normal,RSSSF
-2000-0118,Mufulira Wanderers,Thom Chisha,5,,normal,RSSSF
-2000-0118,Mufulira Wanderers,Boas Chibwe,55,,normal,RSSSF
-2000-0119,Lusaka Tigers,Peter Chilela,84,,penalti,RSSSF
-2000-0119,Railway Express,Ben Michelo,35,,normal,RSSSF
-2000-0119,Railway Express,Kelvin Mwansa,80,,normal,RSSSF
-2000-0120,Zanaco,Newa Mwewa,55,,normal,RSSSF
-2000-0120,Zanaco,Newa Mwewa,70,,normal,RSSSF
-2000-0120,Zamsure,Sam Gondwe,20,,normal,RSSSF
-2000-0121,Profund Warriors,M Mwale,,,penalti,RSSSF
-2000-0121,Lusaka Dynamos,Billy Mwanza,20,,penalti,RSSSF
-2000-0122,Kabwe Warriors,January Zyambo,31,,normal,RSSSF
-2000-0122,Kabwe Warriors,Vias Mwendalubi,55,,normal,RSSSF
-2000-0126,Nkwazi,Gaston Sakala,75,,normal,RSSSF
-2000-0126,Green Buffaloes,Dudley Fichite,25,,normal,RSSSF
-2000-0126,Green Buffaloes,Dudley Fichite,82,,normal,RSSSF
-2000-0126,Green Buffaloes,Henry Mwape,85,,normal,RSSSF
-2000-0128,Konkola Blades,Aaron Kale,30,,normal,RSSSF
-2000-0128,Konkola Blades,Frank Miti,69,,normal,RSSSF
-2000-0129,Indeni,Josphat Nkhoma,17,,normal,RSSSF
-2000-0131,Green Buffaloes,Dudley Fichite,20,,normal,RSSSF
-2000-0131,Green Buffaloes,Peter Mutale,35,,normal,RSSSF
-2000-0131,Lusaka Tigers,Chilela,15,,normal,RSSSF
-2000-0131,Lusaka Tigers,Chilela,32,,normal,RSSSF
-2000-0134,Zamsure,Sydney Mambwe,88,,normal,RSSSF
-2000-0134,Nchanga Rangers,Israel Mwanza,19,,normal,RSSSF
-2000-0136,Profund Warriors,Mwale,7,,normal,RSSSF
-2000-0136,Profund Warriors,Mulenga,,,normal,RSSSF
-2000-0136,Kabwe Warriors,Humphrey Malikoni,2,,normal,RSSSF
-2000-0136,Kabwe Warriors,Kampamba Chintu,74,,penalti,RSSSF
-2000-0137,Railway Express,Best Chongo,81,,normal,RSSSF
-2000-0138,Lusaka Tigers,Ngulube,53,,normal,RSSSF
-2000-0138,Lusaka Tigers,Chalela,80,,normal,RSSSF
-2000-0138,Nkana,Marks Sinyangwe,44,,normal,RSSSF
-2000-0138,Nkana,Douglas Chiwaya,63,,normal,RSSSF
-2000-0140,Roan United,Harrison Tembo,30,,normal,RSSSF
-2000-0140,Zamsure,Shy Kumwenda,42,,normal,RSSSF
-2000-0141,Zanaco,Edward Kangwa,53,,normal,RSSSF
-2000-0141,Zanaco,Kelvin Kaindu,80,,normal,RSSSF
-2000-0141,Mufulira Wanderers,Allan Kamwanga,60,,normal,RSSSF
-2000-0142,Nkwazi,Dears Kakunta,4,,normal,RSSSF
-2000-0145,Green Buffaloes,Mwila Matete,29,,normal,RSSSF
-2000-0145,Green Buffaloes,Peter Mutale,45,,normal,RSSSF
-2000-0146,Power Dynamos,Lombe Kaluba,16,,normal,RSSSF
-2000-0147,Lusaka Dynamos,Australia Mweemba,50,,normal,RSSSF
-2000-0147,Lusaka Dynamos,Australia Mweemba,70,,normal,RSSSF
-2000-0148,Roan United,Gamma Mwewa,22,,normal,RSSSF
-2000-0149,Profund Warriors,John Lomani,7,,normal,RSSSF
-2000-0149,Profund Warriors,John Lomani,59,,normal,RSSSF
-2000-0149,Indeni,Norbet Mupasa,,,normal,RSSSF
-2000-0150,Mufulira Wanderers,Austin Mhone,44,,normal,RSSSF
-2000-0150,Nchanga Rangers,Joe Sakala,13,,normal,RSSSF
-2000-0150,Nchanga Rangers,Sylvester Musonda,60,,normal,RSSSF
-2000-0150,Nchanga Rangers,Harry Milanzi,74,,normal,RSSSF
-2000-0152,Zamsure,Alick Nguni,48,,normal,RSSSF
-2000-0152,Railway Express,Justin Mwilima,33,,normal,RSSSF
-2000-0153,Roan United,Ken Mwaba,75,,normal,RSSSF
-2000-0153,Roan United,Alex Mulenga,90,,normal,RSSSF
-2000-0153,Mufulira Wanderers,Abraham Lungu,62,,normal,RSSSF
-2000-0155,Profund Warriors,Emmanuel Njovu,40,,normal,RSSSF
-2000-0156,Indeni,Emmanuel Chimfwembe,20,,normal,RSSSF
-2000-0166,Green Buffaloes,Peter Mutale,10,,normal,RSSSF
-2000-0166,Roan United,Alex Mulenga,75,,normal,RSSSF
-2000-0170,Roan United,Ken Mwaba,,,penalti,RSSSF
-2000-0170,Nkana,Reuben Sinkonde,78,,normal,RSSSF
-2000-0170,Nkana,Frazer Kamwandi,,,normal,RSSSF
-2000-0173,Power Dynamos,Kellies Mwaba,16,,normal,RSSSF
-2000-0173,Power Dynamos,Sunday Kalunga,83,,normal,RSSSF
-2000-0173,Power Dynamos,Derrick Shapande,,,normal,RSSSF
-2000-0173,Profund Warriors,John Lomani,50,,normal,RSSSF
-2000-0175,Kabwe Warriors,Davies Phiri,86,,normal,RSSSF
-2000-0176,Nkana,Ken Katala,,,normal,RSSSF
-2000-0177,Mufulira Wanderers,Fred Kabeya,35,,normal,RSSSF
-2000-0178,Green Buffaloes,Dudley Fichite,19,,normal,RSSSF
-2000-0178,Green Buffaloes,F.Kaminza,90,,normal,RSSSF
-2000-0179,Roan United,Alex Mulenga,58,,normal,RSSSF
-2000-0179,Roan United,Ken Mwaba,90,,normal,RSSSF
-2000-0181,Zanaco,Aaron Simutowe,20,,normal,RSSSF
-2000-0181,Zanaco,Edward Kangwa,,,normal,RSSSF
-2000-0183,Nkwazi,Nelson Musumali,21,,normal,RSSSF
-2000-0183,Nkwazi,George Phiri,25,,normal,RSSSF
-2000-0183,Lusaka Tigers,Bwalya Chomba,63,,normal,RSSSF
-2000-0184,Lusaka Tigers,Hastings Mwaba,15,,normal,RSSSF
-2000-0184,Kabwe Warriors,Mike Kaira,28,,normal,RSSSF
-2000-0184,Kabwe Warriors,Musonda Mweuke,76,,normal,RSSSF
-2000-0185,Nkana,Musole Sakulanda,54,,normal,RSSSF
-2000-0185,Nkana,Frazer Kamwandi,60,,normal,RSSSF
-2000-0187,Mufulira Wanderers,Thom Chisha,30,,normal,RSSSF
-2000-0187,Mufulira Wanderers,Austin Mhone,32,,normal,RSSSF
-2000-0187,Green Buffaloes,Casper Mambwe,42,,normal,RSSSF
-2000-0188,Power Dynamos,Mwenya Chipepo,20,,normal,RSSSF
-2000-0188,Power Dynamos,Chissy Mbewe,70,,normal,RSSSF
-2000-0188,Power Dynamos,Chris Mwamba,84,,normal,RSSSF
-2000-0190,Roan United,Harrison Tembo,,,normal,RSSSF
-2000-0192,Power Dynamos,Kellies Mwaba,40,,normal,RSSSF
-2000-0192,Power Dynamos,Chissy Mbewe,58,,normal,RSSSF
-2000-0192,Power Dynamos,Zifa Nkhoma,70,,normal,RSSSF
-2000-0193,Nkwazi,Nelson Musumali,75,,normal,RSSSF
-2000-0193,Nkwazi,Mabvuto Zulu,88,,penalti,RSSSF
-2000-0193,Zanaco,Comas Banda,25,,normal,RSSSF
-2000-0193,Zanaco,Kelvin Kaindu,44,,normal,RSSSF
-2000-0194,Indeni,S. Tembo,47,,normal,RSSSF
-2000-0194,Nchanga Rangers,Ernest Selembe,36,,normal,RSSSF
-2000-0195,Profund Warriors,John Lomani,15,,normal,RSSSF
-2000-0195,Profund Warriors,John Lomani,84,,normal,RSSSF
-2000-0195,Roan United,Adam Mbasela,35,,normal,RSSSF
-2000-0195,Roan United,Alex Mulenga,56,,normal,RSSSF
-2000-0196,Konkola Blades,Ken Muma,52,,normal,RSSSF
-2000-0196,Konkola Blades,Ken Muma,72,,normal,RSSSF
-2000-0196,Zamsure,Shy Kumwenda,1,,normal,RSSSF
-2000-0197,Railway Express,Simon Zulu,35,,normal,RSSSF
-2000-0198,Green Buffaloes,Dudley Fichite,70,,normal,RSSSF
-2000-0199,Nkana,Frazer Kamwandi,53,,normal,RSSSF
-2000-0213,Nkwazi,Felix Mwamba,30,,contra,RSSSF
-2000-0213,Nkwazi,Mabvuto Zulu,40,,normal,RSSSF
-2000-0213,Roan United,Alex Mulenga,58,,normal,RSSSF
-2000-0217,Nchanga Rangers,Sileni Phiri,42,,normal,RSSSF
-2000-0217,Nchanga Rangers,Sileni Phiri,80,,normal,RSSSF
-2000-0217,Power Dynamos,Sunday Kalunga,62,,normal,RSSSF
-2000-0217,Power Dynamos,Alex Namazaba,86,,normal,RSSSF
-2000-0218,Nkana,Douglas Chiwaya,38,,normal,RSSSF
-2000-0218,Nkana,Kennedy Mubanga,82,,normal,RSSSF
-2000-0223,Mufulira Wanderers,Austin Mhone,11,,normal,RSSSF
-2000-0223,Mufulira Wanderers,Austin Mhone,24,,normal,RSSSF
-2000-0223,Mufulira Wanderers,Abraham Lungu,64,,normal,RSSSF
-2000-0223,Mufulira Wanderers,Abraham Lungu,80,,normal,RSSSF
-2000-0223,Mufulira Wanderers,Abraham Lungu,89,,normal,RSSSF
-2000-0223,Mufulira Wanderers,Godfrey Sipeka,13,,normal,RSSSF
-2000-0223,Mufulira Wanderers,Justin Kunda,62,,normal,RSSSF
-2000-0224,Konkola Blades,Joseph Musonda,1,,contra,RSSSF
-2000-0224,Konkola Blades,Kunda Chalwe,85,,penalti,RSSSF
-2000-0224,Nkana,Fred Mwila Jnr,31,,normal,RSSSF
-2000-0226,Green Buffaloes,Peter Mutale,32,,normal,RSSSF
-2000-0226,Green Buffaloes,Maganizo Kaira,49,,normal,RSSSF
-2000-0227,Indeni,S. Sijamba,63,,normal,RSSSF
-2000-0227,Mufulira Wanderers,Allan Kamwanga,3,,normal,RSSSF
-2000-0228,Railway Express,Rogers Mwansa,72,,normal,RSSSF
-2000-0228,Railway Express,Simson Mwila,80,,normal,RSSSF
-2000-0229,Zamsure,Elijah Mwansanga,75,,normal,RSSSF
-2000-0230,Power Dynamos,Kellies Mwaba,40,,normal,RSSSF
-2000-0230,Roan United,Alex Mulenga,55,,normal,RSSSF
-2000-0231,Zanaco,Newa Mwewa,45,,normal,RSSSF
-2000-0233,Nkana,Zeddy Saileti,87,,penalti,RSSSF
-2000-0235,Mufulira Wanderers,Austin Mhone,7,,normal,RSSSF
-2000-0235,Mufulira Wanderers,Austin Mhone,25,,normal,RSSSF
-2000-0235,Mufulira Wanderers,Austin Mhone,56,,normal,RSSSF
-2000-0235,Mufulira Wanderers,Abraham Lungu,27,,normal,RSSSF
-2000-0235,Mufulira Wanderers,Abraham Lungu,52,,normal,RSSSF
-2000-0235,Mufulira Wanderers,Godfrey Sipeka,50,,normal,RSSSF
-2000-0235,Mufulira Wanderers,Godfrey Sipeka,89,,normal,RSSSF
-2000-0235,Mufulira Wanderers,Glad Kilambe,,,normal,RSSSF
-2000-0236,Railway Express,Brian Michelo,10,,normal,RSSSF
-2000-0239,Kabwe Warriors,Vias Mwendalubi,1,,normal,RSSSF
-2000-0239,Kabwe Warriors,Charles Lota,9,,normal,RSSSF
+2000-0040,Nkana,Douglas Chiwaya,,,normal,RSSSF
+2000-0040,Nkana,Musole Sakulanda,,,normal,RSSSF
+2000-0040,Nkana,Kenneth Malitoli,,,normal,RSSSF
+2000-0040,Zanaco,Boyd Mulwanda,,,normal,RSSSF
+2000-0040,Zanaco,Edward Kangwa,,,normal,RSSSF
+2000-0051,Nkana,Musole Sakulanda,,,normal,RSSSF
+2000-0051,Nkana,Kenneth Malitoli,,,normal,RSSSF
+2000-0051,Nkana,Douglas Chiwaya,,,normal,RSSSF
+2000-0051,Roan United,Bwalya,,,normal,RSSSF
+2000-0051,Roan United,Abraham Mutwila,,,normal,RSSSF
+2000-0060,Power Dynamos,Kellies Mwaba,12,,normal,RSSSF
+2000-0060,Power Dynamos,Kellies Mwaba,71,,normal,RSSSF
+2000-0065,Mufulira Wanderers,Peter Mutale,,,normal,RSSSF
+2000-0065,Mufulira Wanderers,Peter Mutale,,,normal,RSSSF
+2000-0066,Nkana,Douglas Chiwaya,33,,normal,RSSSF
+2000-0066,Nkana,Frazer Kamwandi,72,,penalti,RSSSF
+2000-0066,Railway Express,Clive Hachilensa,,,normal,RSSSF
+2000-0067,Zamsure,Elijah Mwansanga,35,,normal,RSSSF
+2000-0068,Indeni,Austin Mhone,47,,normal,RSSSF
+2000-0068,Zanaco,Chaswe Nsofwa,49,,normal,RSSSF
+2000-0069,Konkola Blades,Aaron Kale,85,,normal,RSSSF
+2000-0069,Roan United,Abraham Mutwila,60,,normal,RSSSF
+2000-0070,Kabwe Warriors,Vias Mwendabai,19,,normal,RSSSF
+2000-0070,Kabwe Warriors,January Zyambo,44,,normal,RSSSF
+2000-0071,Nchanga Rangers,Sileni Phiri,40,,penalti,RSSSF
+2000-0071,Nchanga Rangers,Elijah Tana,44,,normal,RSSSF
+2000-0072,Power Dynamos,Mabvuto Zulu,65,,normal,RSSSF
+2000-0073,Zanaco,Emmanuel Zulu,49,,normal,RSSSF
+2000-0073,Zanaco,Chanda Mwape,85,,normal,RSSSF
+2000-0073,Zanaco,Kabamba Kalande,89,,penalti,RSSSF
+2000-0073,Nkwiza,Guston Sakala,32,,normal,RSSSF
+2000-0074,Kabwe Warriors,Vias Mwendabai,53,,normal,RSSSF
+2000-0075,Power Dynamos,Amos Nzima,90,,normal,RSSSF
+2000-0076,Roan United,Chibwe,30,,normal,RSSSF
+2000-0076,Roan United,Changa Chaiwa,70,,normal,RSSSF
+2000-0077,Nchanga Rangers,James Kachinga,70,,normal,RSSSF
+2000-0078,Railway Express,Simwanza,42,,normal,RSSSF
+2000-0078,Lusaka Dynamos,Musonda,63,,normal,RSSSF
+2000-0079,Mufulira Wanderers,Gondwe,49,,normal,RSSSF
+2000-0079,Nkana,Kenneth Malitoli,19,,normal,RSSSF
+2000-0080,Zamsure,Joel Kabemba,70,,normal,RSSSF
+2000-0081,Lusaka Dynamos,Robins Kilambe,65,,penalti,RSSSF
+2000-0081,Lusaka Dynamos,Philemon Chipeta,84,,normal,RSSSF
+2000-0085,Nkwiza,Gaston Sakala,75,,normal,RSSSF
+2000-0087,Zanaco,Masauso Tembo,90,,normal,RSSSF
+2000-0089,Nchanga Rangers,Harry Milanzi,11,,normal,RSSSF
+2000-0089,Nchanga Rangers,Harry Milanzi,23,,normal,RSSSF
+2000-0089,Nchanga Rangers,Sylvester Musonda,63,,normal,RSSSF
+2000-0090,Power Dynamos,Mwenya Chipepo,8,,normal,RSSSF
+2000-0090,Power Dynamos,Mabvuto Zulu,15,,normal,RSSSF
+2000-0090,Power Dynamos,Sunday Kalunga,69,,normal,RSSSF
+2000-0091,Mufulira Wanderers,Abraham Lungu,45,,normal,RSSSF
+2000-0091,Mufulira Wanderers,Justin Sakala,85,,penalti,RSSSF
+2000-0091,Konkola Blades,Kunda Chalwe,35,,normal,RSSSF
+2000-0092,Railway Express,Clive Hachilensa,78,,normal,RSSSF
+2000-0093,Roan United,Alex Mulenga,,,normal,RSSSF
+2000-0093,Roan United,Charles Kafula,,,normal,RSSSF
+2000-0095,Zamsure,Shy Kumwenda,35,,normal,RSSSF
+2000-0096,Green Buffaloes,Kamiza,1,,normal,RSSSF
+2000-0096,Green Buffaloes,Peter Mutale,3,,normal,RSSSF
+2000-0096,Green Buffaloes,Dudley Fichite,64,,normal,RSSSF
+2000-0097,Konkola Blades,Kunda Chalwe,80,,normal,RSSSF
+2000-0099,Nchanga Rangers,Harry Milanzi,40,,normal,RSSSF
+2000-0101,Nkwiza,Ben Phiri,,,normal,RSSSF
+2000-0101,Zamsure,Shy Kumwenda,,,normal,RSSSF
+2000-0101,Zamsure,Kasongo,,,normal,RSSSF
+2000-0101,Zamsure,Joel Kabemba,,,normal,RSSSF
+2000-0101,Zamsure,Joel Kabemba,,,normal,RSSSF
+2000-0101,Zamsure,Joel Kabemba,,,normal,RSSSF
+2000-0102,Lusaka Dynamos,Austrila Mweemba,55,,normal,RSSSF
+2000-0102,Lusaka Dynamos,Bernard Simakweze,65,,normal,RSSSF
+2000-0102,Nkana,Frazer Kamwandi,33,,penalti,RSSSF
+2000-0103,Kabwe Warriors,Owen Mwendalubi,3,,normal,RSSSF
+2000-0104,Green Buffaloes,F.Kamiza,38,,normal,RSSSF
+2000-0106,Power Dynamos,Kellies Mwaba,80,,normal,RSSSF
+2000-0107,Indeni,Fred Kabeya,15,,normal,RSSSF
+2000-0107,Indeni,Collins Kasula,86,,normal,RSSSF
+2000-0108,Railway Express,Ben Michelo,4,,normal,RSSSF
+2000-0108,Nkwiza,Sunday Phiri,60,,normal,RSSSF
+2000-0108,Nkwiza,Sunday Phiri,62,,normal,RSSSF
+2000-0111,Zamsure,Joel Kabemba,23,,normal,RSSSF
+2000-0111,Zamsure,Joel Kabemba,34,,normal,RSSSF
+2000-0113,Zanaco,Newa Mwewa,88,,normal,RSSSF
+2000-0114,Indeni,Steven Tembo,1,,normal,RSSSF
+2000-0115,Konkola Blades,Aaron Kale,4,,normal,RSSSF
+2000-0115,Konkola Blades,Aaron Kale,16,,normal,RSSSF
+2000-0115,Lusaka Dynamos,Billy Mwanza,5,,penalti,RSSSF
+2000-0115,Lusaka Dynamos,Philemon Chipeta,85,,normal,RSSSF
+2000-0116,NAPSA Stars,Edwin Phiri,67,,normal,RSSSF
+2000-0116,Nkana,Musole Sakulanda,2,,normal,RSSSF
+2000-0117,Nkwiza,Guston Sakala,35,,normal,RSSSF
+2000-0117,Nkwiza,Maybin Ngosa,89,,normal,RSSSF
+2000-0117,Mufulira Wanderers,Thom Chisha,5,,normal,RSSSF
+2000-0117,Mufulira Wanderers,Boas Chibwe,55,,normal,RSSSF
+2000-0118,Lusaka Tigers,Peter Chilela,84,,penalti,RSSSF
+2000-0118,Railway Express,Ben Michelo,35,,normal,RSSSF
+2000-0118,Railway Express,Kelvin Mwansa,80,,normal,RSSSF
+2000-0119,Zanaco,Newa Mwewa,55,,normal,RSSSF
+2000-0119,Zanaco,Newa Mwewa,70,,normal,RSSSF
+2000-0119,Zamsure,Sam Gondwe,20,,normal,RSSSF
+2000-0120,NAPSA Stars,M Mwale,,,penalti,RSSSF
+2000-0120,Lusaka Dynamos,Billy Mwanza,20,,penalti,RSSSF
+2000-0121,Kabwe Warriors,January Zyambo,31,,normal,RSSSF
+2000-0121,Kabwe Warriors,Vias Mwendalubi,55,,normal,RSSSF
+2000-0125,Nkwiza,Gaston Sakala,75,,normal,RSSSF
+2000-0125,Green Buffaloes,Dudley Fichite,25,,normal,RSSSF
+2000-0125,Green Buffaloes,Dudley Fichite,82,,normal,RSSSF
+2000-0125,Green Buffaloes,Henry Mwape,85,,normal,RSSSF
+2000-0127,Konkola Blades,Aaron Kale,30,,normal,RSSSF
+2000-0127,Konkola Blades,Frank Miti,69,,normal,RSSSF
+2000-0128,Indeni,Josphat Nkhoma,17,,normal,RSSSF
+2000-0130,Green Buffaloes,Dudley Fichite,20,,normal,RSSSF
+2000-0130,Green Buffaloes,Peter Mutale,35,,normal,RSSSF
+2000-0130,Lusaka Tigers,Chilela,15,,normal,RSSSF
+2000-0130,Lusaka Tigers,Chilela,32,,normal,RSSSF
+2000-0133,Zamsure,Sydney Mambwe,88,,normal,RSSSF
+2000-0133,Nchanga Rangers,Israel Mwanza,19,,normal,RSSSF
+2000-0135,NAPSA Stars,Mwale,7,,normal,RSSSF
+2000-0135,NAPSA Stars,Mulenga,,,normal,RSSSF
+2000-0135,Kabwe Warriors,Humphrey Malikoni,2,,normal,RSSSF
+2000-0135,Kabwe Warriors,Kampamba Chintu,74,,penalti,RSSSF
+2000-0136,Railway Express,Best Chongo,81,,normal,RSSSF
+2000-0137,Lusaka Tigers,Ngulube,53,,normal,RSSSF
+2000-0137,Lusaka Tigers,Chalela,80,,normal,RSSSF
+2000-0137,Nkana,Marks Sinyangwe,44,,normal,RSSSF
+2000-0137,Nkana,Douglas Chiwaya,63,,normal,RSSSF
+2000-0139,Roan United,Harrison Tembo,30,,normal,RSSSF
+2000-0139,Zamsure,Shy Kumwenda,42,,normal,RSSSF
+2000-0140,Zanaco,Edward Kangwa,53,,normal,RSSSF
+2000-0140,Zanaco,Kelvin Kaindu,80,,normal,RSSSF
+2000-0140,Mufulira Wanderers,Allan Kamwanga,60,,normal,RSSSF
+2000-0141,Nkwiza,Dears Kakunta,4,,normal,RSSSF
+2000-0144,Green Buffaloes,Mwila Matete,29,,normal,RSSSF
+2000-0144,Green Buffaloes,Peter Mutale,45,,normal,RSSSF
+2000-0145,Power Dynamos,Lombe Kaluba,16,,normal,RSSSF
+2000-0146,Lusaka Dynamos,Australia Mweemba,50,,normal,RSSSF
+2000-0146,Lusaka Dynamos,Australia Mweemba,70,,normal,RSSSF
+2000-0147,Roan United,Gamma Mwewa,22,,normal,RSSSF
+2000-0148,NAPSA Stars,John Lomani,7,,normal,RSSSF
+2000-0148,NAPSA Stars,John Lomani,59,,normal,RSSSF
+2000-0148,Indeni,Norbet Mupasa,,,normal,RSSSF
+2000-0149,Mufulira Wanderers,Austin Mhone,44,,normal,RSSSF
+2000-0149,Nchanga Rangers,Joe Sakala,13,,normal,RSSSF
+2000-0149,Nchanga Rangers,Sylvester Musonda,60,,normal,RSSSF
+2000-0149,Nchanga Rangers,Harry Milanzi,74,,normal,RSSSF
+2000-0151,Zamsure,Alick Nguni,48,,normal,RSSSF
+2000-0151,Railway Express,Justin Mwilima,33,,normal,RSSSF
+2000-0152,Roan United,Ken Mwaba,75,,normal,RSSSF
+2000-0152,Roan United,Alex Mulenga,90,,normal,RSSSF
+2000-0152,Mufulira Wanderers,Abraham Lungu,62,,normal,RSSSF
+2000-0154,NAPSA Stars,Emmanuel Njovu,40,,normal,RSSSF
+2000-0155,Indeni,Emmanuel Chimfwembe,20,,normal,RSSSF
+2000-0165,Green Buffaloes,Peter Mutale,10,,normal,RSSSF
+2000-0165,Roan United,Alex Mulenga,75,,normal,RSSSF
+2000-0169,Roan United,Ken Mwaba,,,penalti,RSSSF
+2000-0169,Nkana,Reuben Sinkonde,78,,normal,RSSSF
+2000-0169,Nkana,Frazer Kamwandi,,,normal,RSSSF
+2000-0172,Power Dynamos,Kellies Mwaba,16,,normal,RSSSF
+2000-0172,Power Dynamos,Sunday Kalunga,83,,normal,RSSSF
+2000-0172,Power Dynamos,Derrick Shapande,,,normal,RSSSF
+2000-0172,NAPSA Stars,John Lomani,50,,normal,RSSSF
+2000-0174,Kabwe Warriors,Davies Phiri,86,,normal,RSSSF
+2000-0175,Nkana,Ken Katala,,,normal,RSSSF
+2000-0176,Mufulira Wanderers,Fred Kabeya,35,,normal,RSSSF
+2000-0177,Green Buffaloes,Dudley Fichite,19,,normal,RSSSF
+2000-0177,Green Buffaloes,F.Kaminza,90,,normal,RSSSF
+2000-0178,Roan United,Alex Mulenga,58,,normal,RSSSF
+2000-0178,Roan United,Ken Mwaba,90,,normal,RSSSF
+2000-0180,Zanaco,Aaron Simutowe,20,,normal,RSSSF
+2000-0180,Zanaco,Edward Kangwa,,,normal,RSSSF
+2000-0182,Nkwiza,Nelson Musumali,21,,normal,RSSSF
+2000-0182,Nkwiza,George Phiri,25,,normal,RSSSF
+2000-0182,Lusaka Tigers,Bwalya Chomba,63,,normal,RSSSF
+2000-0183,Lusaka Tigers,Hastings Mwaba,15,,normal,RSSSF
+2000-0183,Kabwe Warriors,Mike Kaira,28,,normal,RSSSF
+2000-0183,Kabwe Warriors,Musonda Mweuke,76,,normal,RSSSF
+2000-0184,Nkana,Musole Sakulanda,54,,normal,RSSSF
+2000-0184,Nkana,Frazer Kamwandi,60,,normal,RSSSF
+2000-0186,Mufulira Wanderers,Thom Chisha,30,,normal,RSSSF
+2000-0186,Mufulira Wanderers,Austin Mhone,32,,normal,RSSSF
+2000-0186,Green Buffaloes,Casper Mambwe,42,,normal,RSSSF
+2000-0187,Power Dynamos,Mwenya Chipepo,20,,normal,RSSSF
+2000-0187,Power Dynamos,Chissy Mbewe,70,,normal,RSSSF
+2000-0187,Power Dynamos,Chris Mwamba,84,,normal,RSSSF
+2000-0189,Roan United,Harrison Tembo,,,normal,RSSSF
+2000-0191,Power Dynamos,Kellies Mwaba,40,,normal,RSSSF
+2000-0191,Power Dynamos,Chissy Mbewe,58,,normal,RSSSF
+2000-0191,Power Dynamos,Zifa Nkhoma,70,,normal,RSSSF
+2000-0192,Nkwiza,Nelson Musumali,75,,normal,RSSSF
+2000-0192,Nkwiza,Mabvuto Zulu,88,,penalti,RSSSF
+2000-0192,Zanaco,Comas Banda,25,,normal,RSSSF
+2000-0192,Zanaco,Kelvin Kaindu,44,,normal,RSSSF
+2000-0193,Indeni,S. Tembo,47,,normal,RSSSF
+2000-0193,Nchanga Rangers,Ernest Selembe,36,,normal,RSSSF
+2000-0194,NAPSA Stars,John Lomani,15,,normal,RSSSF
+2000-0194,NAPSA Stars,John Lomani,84,,normal,RSSSF
+2000-0194,Roan United,Adam Mbasela,35,,normal,RSSSF
+2000-0194,Roan United,Alex Mulenga,56,,normal,RSSSF
+2000-0195,Konkola Blades,Ken Muma,52,,normal,RSSSF
+2000-0195,Konkola Blades,Ken Muma,72,,normal,RSSSF
+2000-0195,Zamsure,Shy Kumwenda,1,,normal,RSSSF
+2000-0196,Railway Express,Simon Zulu,35,,normal,RSSSF
+2000-0197,Green Buffaloes,Dudley Fichite,70,,normal,RSSSF
+2000-0198,Nkana,Frazer Kamwandi,53,,normal,RSSSF
+2000-0212,Nkwiza,Felix Mwamba,30,,contra,RSSSF
+2000-0212,Nkwiza,Mabvuto Zulu,40,,normal,RSSSF
+2000-0212,Roan United,Alex Mulenga,58,,normal,RSSSF
+2000-0216,Nchanga Rangers,Sileni Phiri,42,,normal,RSSSF
+2000-0216,Nchanga Rangers,Sileni Phiri,80,,normal,RSSSF
+2000-0216,Power Dynamos,Sunday Kalunga,62,,normal,RSSSF
+2000-0216,Power Dynamos,Alex Namazaba,86,,normal,RSSSF
+2000-0217,Nkana,Douglas Chiwaya,38,,normal,RSSSF
+2000-0217,Nkana,Kennedy Mubanga,82,,normal,RSSSF
+2000-0222,Mufulira Wanderers,Austin Mhone,11,,normal,RSSSF
+2000-0222,Mufulira Wanderers,Austin Mhone,24,,normal,RSSSF
+2000-0222,Mufulira Wanderers,Abraham Lungu,64,,normal,RSSSF
+2000-0222,Mufulira Wanderers,Abraham Lungu,80,,normal,RSSSF
+2000-0222,Mufulira Wanderers,Abraham Lungu,89,,normal,RSSSF
+2000-0222,Mufulira Wanderers,Godfrey Sipeka,13,,normal,RSSSF
+2000-0222,Mufulira Wanderers,Justin Kunda,62,,normal,RSSSF
+2000-0223,Konkola Blades,Joseph Musonda,1,,contra,RSSSF
+2000-0223,Konkola Blades,Kunda Chalwe,85,,penalti,RSSSF
+2000-0223,Nkana,Fred Mwila Jnr,31,,normal,RSSSF
+2000-0225,Green Buffaloes,Peter Mutale,32,,normal,RSSSF
+2000-0225,Green Buffaloes,Maganizo Kaira,49,,normal,RSSSF
+2000-0226,Indeni,S. Sijamba,63,,normal,RSSSF
+2000-0226,Mufulira Wanderers,Allan Kamwanga,3,,normal,RSSSF
+2000-0227,Railway Express,Rogers Mwansa,72,,normal,RSSSF
+2000-0227,Railway Express,Simson Mwila,80,,normal,RSSSF
+2000-0228,Zamsure,Elijah Mwansanga,75,,normal,RSSSF
+2000-0229,Power Dynamos,Kellies Mwaba,40,,normal,RSSSF
+2000-0229,Roan United,Alex Mulenga,55,,normal,RSSSF
+2000-0230,Zanaco,Newa Mwewa,45,,normal,RSSSF
+2000-0232,Nkana,Zeddy Saileti,87,,penalti,RSSSF
+2000-0234,Mufulira Wanderers,Austin Mhone,7,,normal,RSSSF
+2000-0234,Mufulira Wanderers,Austin Mhone,25,,normal,RSSSF
+2000-0234,Mufulira Wanderers,Austin Mhone,56,,normal,RSSSF
+2000-0234,Mufulira Wanderers,Abraham Lungu,27,,normal,RSSSF
+2000-0234,Mufulira Wanderers,Abraham Lungu,52,,normal,RSSSF
+2000-0234,Mufulira Wanderers,Godfrey Sipeka,50,,normal,RSSSF
+2000-0234,Mufulira Wanderers,Godfrey Sipeka,89,,normal,RSSSF
+2000-0234,Mufulira Wanderers,Glad Kilambe,,,normal,RSSSF
+2000-0235,Railway Express,Brian Michelo,10,,normal,RSSSF
+2000-0238,Kabwe Warriors,Vias Mwendalubi,1,,normal,RSSSF
+2000-0238,Kabwe Warriors,Charles Lota,9,,normal,RSSSF
 2001-0001,Green Buffaloes,Patrick Masosa,15,,normal,RSSSF
 2001-0001,Green Buffaloes,Dudley Fichite,46,,normal,RSSSF
 2001-0002,Kalulushi Modern Stars,Oliver Mwaba,56,,normal,RSSSF
@@ -324,7 +324,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0025,Mufulira Wanderers,Samson Mwila,10,,normal,RSSSF
 2001-0025,Mufulira Wanderers,Boas Chibwe,55,,normal,RSSSF
 2001-0025,Mufulira Wanderers,Glad Kilambe,57,,normal,RSSSF
-2001-0026,Chibuluma Modern Stars,Joe Banda,40,,normal,RSSSF
+2001-0026,Kalulushi Modern Stars,Joe Banda,40,,normal,RSSSF
 2001-0026,Kabwe Warriors,Vias Mwendalubi,49,,normal,RSSSF
 2001-0027,Nkana,Gamma Mwelwa,47,,normal,RSSSF
 2001-0027,Nkana,Musole Sakulanda,65,,normal,RSSSF
@@ -337,8 +337,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0032,Zanaco,Kerick Siame,14,,normal,RSSSF
 2001-0032,Zanaco,Peter Chitila,70,,normal,RSSSF
 2001-0032,Zanaco,Edward Kangwa,90,,normal,RSSSF
-2001-0033,Chibuluma Modern Stars,Ernest Ngambi,20,,normal,RSSSF
-2001-0033,Chibuluma Modern Stars,Oliver Mwaba,85,,normal,RSSSF
+2001-0033,Kalulushi Modern Stars,Ernest Ngambi,20,,normal,RSSSF
+2001-0033,Kalulushi Modern Stars,Oliver Mwaba,85,,normal,RSSSF
 2001-0034,Kabwe Warriors,Vias Mwendalubi,7,,normal,RSSSF
 2001-0034,Kabwe Warriors,Mulunda Kashinga,17,,normal,RSSSF
 2001-0034,Kabwe Warriors,Noah Chivuta,37,,normal,RSSSF
@@ -388,7 +388,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0073,Lusaka Dynamos,Bernard Simakweze,,,normal,RSSSF
 2001-0074,Kabwe Warriors,Musonda Mweuke,,,normal,RSSSF
 2001-0074,Kabwe Warriors,Noah Chivuta,,,normal,RSSSF
-2001-0074,Chibuluma Modern Stars,Christopher Katongo,50,,normal,RSSSF
+2001-0074,Kalulushi Modern Stars,Christopher Katongo,50,,normal,RSSSF
 2001-0075,Green Buffaloes,Australia Mweemba,87,,normal,RSSSF
 2001-0076,Nchanga Rangers,Sileni Phiri,3,,penalti,RSSSF
 2001-0076,Konkola Blades,Stanley Bowa,5,,normal,RSSSF
@@ -436,8 +436,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0098,Red Arrows,Lubinda,15,,normal,RSSSF
 2001-0099,Power Dynamos,Rotson Kilambe,1,,normal,RSSSF
 2001-0099,Power Dynamos,John Lomani,19,,normal,RSSSF
-2001-0100,Chibuluma Modern Stars,Christopher Katongo,40,,normal,RSSSF
-2001-0100,Chibuluma Modern Stars,Rogers Kamwandi,80,,normal,RSSSF
+2001-0100,Kalulushi Modern Stars,Christopher Katongo,40,,normal,RSSSF
+2001-0100,Kalulushi Modern Stars,Rogers Kamwandi,80,,normal,RSSSF
 2001-0102,Nkana,Frazer Kamwandi,70,,normal,RSSSF
 2001-0102,Ndola United,Chishimba Kapota,15,,normal,RSSSF
 2001-0103,Green Buffaloes,Peter Mutale,70,,normal,RSSSF
@@ -454,7 +454,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0120,Lusaka Dynamos,Philimon Chipeta,28,,normal,RSSSF
 2001-0120,Lusaka Dynamos,Philimon Chipeta,53,,normal,RSSSF
 2001-0120,Lusaka Dynamos,Clive Mwale,48,,normal,RSSSF
-2001-0145,Chibuluma Modern Stars,Oliver Mwaba,13,,normal,RSSSF
+2001-0145,Kalulushi Modern Stars,Oliver Mwaba,13,,normal,RSSSF
 2001-0146,Kabwe Warriors,Noah Chivuta,29,,normal,RSSSF
 2001-0147,Nkana,Douglas Chiwaya,74,,normal,RSSSF
 2001-0148,Nchanga Rangers,Elijah Tana,20,,normal,RSSSF
@@ -471,7 +471,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0152,Mufulira Wanderers,Allan Kamwanga,65,,normal,RSSSF
 2001-0152,Mufulira Wanderers,Glad Kilambe,62,,normal,RSSSF
 2001-0153,Mufulira Wanderers,Glad Kilambe,7,,normal,RSSSF
-2001-0153,Chibuluma Modern Stars,R. Chewe,2,,normal,RSSSF
+2001-0153,Kalulushi Modern Stars,R. Chewe,2,,normal,RSSSF
 2001-0154,Lusaka Dynamos,Billy Mwanza,49,,normal,RSSSF
 2001-0154,Lusaka Dynamos,Philimon Chipeta,55,,normal,RSSSF
 2001-0154,Lusaka Dynamos,Philimon Chipeta,75,,normal,RSSSF
@@ -496,10 +496,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0168,Lusaka Dynamos,David Phiri,,,normal,RSSSF
 2001-0170,Ndola United,George Bwalya,85,,normal,RSSSF
 2001-0174,Indeni,F. Lungu,,,normal,RSSSF
-2001-0174,Chibuluma Modern Stars,Davies Malama,17,,normal,RSSSF
+2001-0174,Kalulushi Modern Stars,Davies Malama,17,,normal,RSSSF
 2001-0175,Indeni,Maybin Ngosa,23,,normal,RSSSF
 2001-0175,Indeni,Mutale,85,,normal,RSSSF
-2001-0176,Chibuluma Modern Stars,Ndumba Samakai,90,,normal,RSSSF
+2001-0176,Kalulushi Modern Stars,Ndumba Samakai,90,,normal,RSSSF
 2001-0176,Nchanga Rangers,Francis Kombe,17,,normal,RSSSF
 2001-0176,Nchanga Rangers,Francis Kombe,56,,normal,RSSSF
 2001-0176,Nchanga Rangers,Sileni Phiri,77,,normal,RSSSF
@@ -534,7 +534,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0192,Green Buffaloes,Peter Mutale,85,,normal,RSSSF
 2001-0192,Lusaka Dynamos,Mabuvto Mwale,73,,normal,RSSSF
 2001-0193,Konkola Blades,S. Mumba,43,,normal,RSSSF
-2001-0193,Chibuluma Modern Stars,Oliver Mwaba,5,,normal,RSSSF
+2001-0193,Kalulushi Modern Stars,Oliver Mwaba,5,,normal,RSSSF
 2001-0195,Mufulira Wanderers,Dan Kayi,60,,normal,RSSSF
 2001-0195,Power Dynamos,Nelson Musumali,44,,normal,RSSSF
 2001-0195,Power Dynamos,John Lomani,90,,normal,RSSSF
@@ -551,7 +551,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0199,Red Arrows,Ronald Mbambara,,,normal,RSSSF
 2001-0199,Red Arrows,Songwe Chalwe,88,,normal,RSSSF
 2001-0200,Power Dynamos,John Lomani,14,,normal,RSSSF
-2001-0200,Chibuluma Modern Stars,Davies Malama,26,,normal,RSSSF
+2001-0200,Kalulushi Modern Stars,Davies Malama,26,,normal,RSSSF
 2001-0201,Green Buffaloes,Kunda Chalwe,6,,normal,RSSSF
 2001-0201,Green Buffaloes,Mosley Mupondwa,42,,normal,RSSSF
 2001-0201,Green Buffaloes,Australia Mweemba,46,,normal,RSSSF
@@ -584,8 +584,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0218,Zanaco,Emmanuel Chibale,23,,normal,RSSSF
 2001-0218,Zanaco,Emmanuel Chibale,88,,penalti,RSSSF
 2001-0218,Zanaco,Chaswe Nsofwa,32,,normal,RSSSF
-2001-0219,Chibuluma Modern Stars,Oliver Mwaba,,,normal,RSSSF
-2001-0219,Chibuluma Modern Stars,Ngambi,,,normal,RSSSF
+2001-0219,Kalulushi Modern Stars,Oliver Mwaba,,,normal,RSSSF
+2001-0219,Kalulushi Modern Stars,Ngambi,,,normal,RSSSF
 2001-0220,Lusaka City Council,Vincent Mutale,10,,normal,RSSSF
 2001-0221,Mufulira Wanderers,Sylvester Bwalya,35,,penalti,RSSSF
 2001-0230,Power Dynamos,Andrew Mulenga,32,,normal,RSSSF
@@ -1398,7 +1398,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0033,National Assembly,Given Singulume,42,,normal,RSSSF
 2004-0034,Konkola Blades,Prince Mubita,5,,normal,RSSSF
 2004-0034,Konkola Blades,Chipulu Chileya,30,,normal,RSSSF
-2004-0034,Lusaka Celtic,Francis Lusambo,80,,penalti,RSSSF
+2004-0034,Kafue Celtic,Francis Lusambo,80,,penalti,RSSSF
 2004-0035,Nkana,Kalililo Kakonje,78,,normal,RSSSF
 2004-0035,Power Dynamos,John Munkonje,6,,normal,RSSSF
 2004-0035,Power Dynamos,John Munkonje,67,,normal,RSSSF
@@ -1439,7 +1439,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0057,Konkola Blades,Felix Nsunzu Jr,65,,normal,RSSSF
 2004-0057,Zesco United,Francis Kasonde,10,,normal,RSSSF
 2004-0058,National Assembly,Kelvin Simbeye,36,,normal,RSSSF
-2004-0059,Lusaka Celtic,Mathews Tembo,3,,normal,RSSSF
+2004-0059,Kafue Celtic,Mathews Tembo,3,,normal,RSSSF
 2004-0062,Power Dynamos,Sylvester Bwalya,3,,normal,RSSSF
 2004-0062,Power Dynamos,Norman Munthali,44,,normal,RSSSF
 2004-0062,Power Dynamos,Lameck Mwale,55,,normal,RSSSF
@@ -1469,7 +1469,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0074,Chambishi,Davies Mwape,4,,normal,RSSSF
 2004-0074,Chambishi,Fred Yumba,8,,normal,RSSSF
 2004-0074,Zesco United,Ben Michelo,29,,normal,RSSSF
-2004-0075,Lusaka Celtic,Jack Chileshe,26,,normal,RSSSF
+2004-0075,Kafue Celtic,Jack Chileshe,26,,normal,RSSSF
 2004-0075,Red Arrows,Danny Hangunyu,42,,normal,RSSSF
 2004-0075,Red Arrows,Kamzati Kabwe,61,,normal,RSSSF
 2004-0075,Red Arrows,Victor Lupiya,82,,normal,RSSSF
@@ -1506,7 +1506,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0094,Power Dynamos,Slyvester Bwalya,55,,normal,RSSSF
 2004-0094,Forest Rangers,Bizwell Phiri Jr,20,,normal,RSSSF
 2004-0095,Nchanga Rangers,Israel Mwanza,,,normal,RSSSF
-2004-0096,Lusaka Celtic,Daniel Zulu,19,,contra,RSSSF
+2004-0096,Kafue Celtic,Daniel Zulu,19,,contra,RSSSF
 2004-0096,Kabwe Warriors,Musonda Mweuke,32,,normal,RSSSF
 2004-0096,Kabwe Warriors,Felix Simukonda,34,,normal,RSSSF
 2004-0097,Forest Rangers,Juma Luipa,18,,normal,RSSSF
@@ -1528,7 +1528,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0104,Green Buffaloes,Sebastian Mwansa,85,,normal,RSSSF
 2004-0105,National Assembly,Dennis Makinka,83,,penalti,RSSSF
 2004-0105,National Assembly,Phumulo Mwangala,86,,normal,RSSSF
-2004-0107,Lusaka Celtic,Evans Chisulo,73,,contra,RSSSF
+2004-0107,Kafue Celtic,Evans Chisulo,73,,contra,RSSSF
 2004-0107,Zanaco,Gift Chibuye,26,,normal,RSSSF
 2004-0107,Zanaco,Cosmas Banda,57,,normal,RSSSF
 2004-0107,Zanaco,Tony Mukwasa,80,,normal,RSSSF
@@ -1605,12 +1605,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0147,Green Buffaloes,Noel Mwandila,43,,normal,RSSSF
 2004-0147,Green Buffaloes,Peter Mutale,67,,normal,RSSSF
 2004-0148,Red Arrows,Sam Gondwe,67,,normal,RSSSF
-2004-0151,Lusaka Celtic,Isaac Lungu,54,,normal,RSSSF
+2004-0151,Kafue Celtic,Isaac Lungu,54,,normal,RSSSF
 2004-0152,Kitwe United,Buchizya Mfune,48,,normal,RSSSF
 2004-0153,National Assembly,James Chamanga,8,,normal,RSSSF
 2004-0153,National Assembly,Ackon Phiri,10,,normal,RSSSF
 2004-0153,Green Buffaloes,Peter Mutale,82,,normal,RSSSF
-2004-0154,Lusaka Celtic,Francis Lusambo,15,,penalti,RSSSF
+2004-0154,Kafue Celtic,Francis Lusambo,15,,penalti,RSSSF
 2004-0156,Young Arrows,Dube Phiri,77,,normal,RSSSF
 2004-0156,Zesco United,Clement Mulenga,46,,normal,RSSSF
 2004-0156,Zesco United,Bruce Banda,60,,normal,RSSSF
@@ -1634,12 +1634,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0167,Green Buffaloes,Felix Chepeshi,22,,normal,RSSSF
 2004-0167,Green Buffaloes,Noel Mwandila,47,,normal,RSSSF
 2004-0167,Green Buffaloes,Peter Mutale,55,,normal,RSSSF
-2004-0167,Lusaka Celtic,Richard Tembo,1,,normal,RSSSF
-2004-0167,Lusaka Celtic,Gerard Bwalya,58,,normal,RSSSF
-2004-0167,Lusaka Celtic,Augustine Chanda,85,,normal,RSSSF
+2004-0167,Kafue Celtic,Richard Tembo,1,,normal,RSSSF
+2004-0167,Kafue Celtic,Gerard Bwalya,58,,normal,RSSSF
+2004-0167,Kafue Celtic,Augustine Chanda,85,,normal,RSSSF
 2004-0168,Kitwe United,Felix Mangwato,20,,normal,RSSSF
 2004-0168,Kitwe United,Joseph Bwalya,73,,normal,RSSSF
-2004-0169,Lusaka Celtic,Francis Lusambo,50,,normal,RSSSF
+2004-0169,Kafue Celtic,Francis Lusambo,50,,normal,RSSSF
 2004-0169,Zesco United,Kelvin Muzungu,88,,normal,RSSSF
 2004-0170,Konkola Blades,Precious Mpondela,5,,normal,RSSSF
 2004-0170,Konkola Blades,Precious Mpondela,87,,normal,RSSSF
@@ -1689,7 +1689,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0191,Zanaco,Gift Chibuye,87,,normal,RSSSF
 2004-0192,Power Dynamos,Mulunda Kashinga,79,,normal,RSSSF
 2004-0192,Kabwe Warriors,Owen Mwendabai,74,,normal,RSSSF
-2004-0193,Lusaka Celtic,Augustine Chanda,6,,normal,RSSSF
+2004-0193,Kafue Celtic,Augustine Chanda,6,,normal,RSSSF
 2004-0195,Young Arrows,Juma Luipa,5,,normal,RSSSF
 2004-0195,Young Arrows,Juma Luipa,87,,normal,RSSSF
 2004-0195,Young Arrows,Juma Luipa,88,,normal,RSSSF
@@ -1749,7 +1749,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0224,Chambishi,Hope Simwinga,8,,normal,RSSSF
 2004-0224,Power Dynamos,John Lomami,52,,normal,RSSSF
 2004-0224,Power Dynamos,George Phiri,90,,normal,RSSSF
-2004-0225,Lusaka Celtic,Isaac Lungu,34,,normal,RSSSF
+2004-0225,Kafue Celtic,Isaac Lungu,34,,normal,RSSSF
 2004-0226,Nkwazi,Arnold Kawanu,89,,penalti,RSSSF
 2004-0227,Forest Rangers,Sydney Kalaba,37,,normal,RSSSF
 2004-0227,National Assembly,Pumulo Mwangala,4,,normal,RSSSF
@@ -1766,7 +1766,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0232,Zanaco,Cosmas Banda,50,,normal,RSSSF
 2004-0232,Zanaco,Kelvin Kaindu,84,,normal,RSSSF
 2004-0232,Zanaco,Kelvin Kaindu,88,,normal,RSSSF
-2004-0232,Lusaka Celtic,Francis Lusambo,75,,penalti,RSSSF
+2004-0232,Kafue Celtic,Francis Lusambo,75,,penalti,RSSSF
 2004-0234,Nkwazi,Arnold Kawanu,42,,penalti,RSSSF
 2004-0235,Red Arrows,Sam Gondwe,3,,normal,RSSSF
 2004-0235,Red Arrows,Sam Gondwe,67,,penalti,RSSSF
@@ -1785,7 +1785,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0238,Power Dynamos,Nephias Banda,11,,normal,RSSSF
 2004-0239,Young Arrows,Bruce Msiska,5,,normal,RSSSF
 2004-0239,Young Arrows,Victor Chiakaila,9,,normal,RSSSF
-2004-0240,Lusaka Celtic,Kennedy Mudenda,26,,normal,RSSSF
+2004-0240,Kafue Celtic,Kennedy Mudenda,26,,normal,RSSSF
 2004-0240,Forest Rangers,Bizwell Phiri Jr,60,,normal,RSSSF
 2005-0001,Afrisports,asautso Phiri,45,2,normal,RSSSF
 2005-0001,Afrisports,Jackson Mwanza,67,,normal,RSSSF
@@ -2298,7 +2298,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0010,Power Dynamos,Mathew Kalunga,90,,normal,RSSSF
 2006-0011,Kabwe Warriors,Maonga Kabuku,20,,normal,RSSSF
 2006-0011,Kabwe Warriors,Siloni Jere,83,,normal,RSSSF
-2006-0011,Lusaka Celtic,Dan Masumba,62,,normal,RSSSF
+2006-0011,Kafue Celtic,Dan Masumba,62,,normal,RSSSF
 2006-0012,Nkwazi,Friday Kabubi,66,,penalti,RSSSF
 2006-0013,National Assembly,Kelvin Simbeye,30,,normal,RSSSF
 2006-0013,National Assembly,Kelvin Simbeye,78,,normal,RSSSF
@@ -2318,7 +2318,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0020,Kabwe Warriors,Maonga Kabuku,87,,normal,RSSSF
 2006-0021,Green Buffaloes,Newa Mwewa,15,,normal,RSSSF
 2006-0021,Green Buffaloes,Sebastian Mwansa,65,,normal,RSSSF
-2006-0022,Lusaka Celtic,Dan Masumba,7,,normal,RSSSF
+2006-0022,Kafue Celtic,Dan Masumba,7,,normal,RSSSF
 2006-0023,Zanaco,Ignatius Lwipa,73,,normal,RSSSF
 2006-0024,Zesco United,Nicholas Zulu,33,,normal,RSSSF
 2006-0024,Kitwe United,William Chinse,1,,penalti,RSSSF
@@ -2357,7 +2357,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0039,Power Dynamos,Isaac Lungu,87,,normal,RSSSF
 2006-0039,Nkwazi,Friday Kabubi,14,,normal,RSSSF
 2006-0039,Nkwazi,Friday Kabubi,53,,normal,RSSSF
-2006-0040,Lusaka Celtic,Mathews Macha,,,normal,RSSSF
+2006-0040,Kafue Celtic,Mathews Macha,,,normal,RSSSF
 2006-0040,Kitwe United,Anthony Shula,45,,normal,RSSSF
 2006-0042,National Assembly,Kelvin Simbeye,16,,normal,RSSSF
 2006-0042,National Assembly,Given Singuluma,56,,normal,RSSSF
@@ -2413,7 +2413,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0064,Power Dynamos,Norman Munthali,14,,normal,RSSSF
 2006-0064,Power Dynamos,Luka Lungu,61,,normal,RSSSF
 2006-0065,Kabwe Warriors,Musonda Mweuke,60,,normal,RSSSF
-2006-0066,Lusaka Celtic,Chomba Sikazwe,49,,normal,RSSSF
+2006-0066,Kafue Celtic,Chomba Sikazwe,49,,normal,RSSSF
 2006-0067,Forest Rangers,Prince Mubita,55,,normal,RSSSF
 2006-0068,Nakambala Leopards,Kelly Kumwenda,4,,normal,RSSSF
 2006-0068,Nakambala Leopards,Ken Mwaba,60,,normal,RSSSF
@@ -2454,10 +2454,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0088,Red Arrows,Moffat Mtonga,21,,normal,RSSSF
 2006-0088,Konkola Blades,Thomas Nyirenda,67,,normal,RSSSF
 2006-0089,Zanaco,Ignatius Lwipa,52,,normal,RSSSF
-2006-0090,Lusaka Celtic,Mathews Macha,5,,normal,RSSSF
-2006-0090,Lusaka Celtic,Francis Lusambo,55,,normal,RSSSF
-2006-0090,Lusaka Celtic,Justin Bwalya,69,,normal,RSSSF
-2006-0090,Lusaka Celtic,Manasseh Mwale,90,,normal,RSSSF
+2006-0090,Kafue Celtic,Mathews Macha,5,,normal,RSSSF
+2006-0090,Kafue Celtic,Francis Lusambo,55,,normal,RSSSF
+2006-0090,Kafue Celtic,Justin Bwalya,69,,normal,RSSSF
+2006-0090,Kafue Celtic,Manasseh Mwale,90,,normal,RSSSF
 2006-0091,Nkwazi,Keegan Phiri,5,,normal,RSSSF
 2006-0092,Power Dynamos,John Munkonje,65,,normal,RSSSF
 2006-0092,Power Dynamos,Elson Mukandawire,90,,normal,RSSSF
@@ -2473,7 +2473,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0097,Zanaco,Mumamba Numba,82,,normal,RSSSF
 2006-0097,Zanaco,Jack Chileshe,45,,normal,RSSSF
 2006-0097,Nakambala Leopards,Ephraim Banda,5,,normal,RSSSF
-2006-0099,Lusaka Celtic,Chomba Sikazwe,76,,normal,RSSSF
+2006-0099,Kafue Celtic,Chomba Sikazwe,76,,normal,RSSSF
 2006-0100,Lusaka Dynamos,Leonard Kabubi,16,,contra,RSSSF
 2006-0100,Lusaka Dynamos,Donwell Yobe,27,,normal,RSSSF
 2006-0101,Nchanga Rangers,Elvis Kataya,18,,normal,RSSSF
@@ -2483,7 +2483,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0103,Zesco United,Clive Hachilensa,46,,normal,RSSSF
 2006-0106,Nakambala Leopards,Lazati Njombo,74,,normal,RSSSF
 2006-0106,Power Dynamos,Elson Mkandawire,6,,normal,RSSSF
-2006-0108,Lusaka Celtic,Mathews Macha,68,,normal,RSSSF
+2006-0108,Kafue Celtic,Mathews Macha,68,,normal,RSSSF
 2006-0108,Nchanga Rangers,Brian Chilando,3,,normal,RSSSF
 2006-0108,Nchanga Rangers,Thomas Chisha,66,,normal,RSSSF
 2006-0109,Konkola Blades,Enoch Monta,5,,normal,RSSSF
@@ -2502,7 +2502,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0116,Green Buffaloes,Geofrey Nsama,80,,normal,RSSSF
 2006-0117,Red Arrows,Stanley Banda,2,,normal,RSSSF
 2006-0117,Red Arrows,Kelvin Kanyenga,10,,normal,RSSSF
-2006-0117,Lusaka Celtic,Mannase Mwale,15,,penalti,RSSSF
+2006-0117,Kafue Celtic,Mannase Mwale,15,,penalti,RSSSF
 2006-0118,Nkwazi,Keegan Phiri,44,,normal,RSSSF
 2006-0118,National Assembly,David Kalandanya,18,,normal,RSSSF
 2006-0118,National Assembly,David Kalandanya,23,,normal,RSSSF
@@ -2597,7 +2597,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0170,Forest Rangers,Bright Sichone,45,,normal,RSSSF
 2006-0170,Forest Rangers,Lombe Kaluba,85,,normal,RSSSF
 2006-0170,Nkwazi,Gregory Chikwete,76,,normal,RSSSF
-2006-0171,Lusaka Celtic,Mathew Macha,30,,normal,RSSSF
+2006-0171,Kafue Celtic,Mathew Macha,30,,normal,RSSSF
 2006-0171,National Assembly,Kelvin Mwelwa,17,,normal,RSSSF
 2006-0172,Red Arrows,Phumulo Mwangala,48,,normal,RSSSF
 2006-0172,Red Arrows,Phumulo Mwangala,85,,normal,RSSSF
@@ -2629,7 +2629,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0183,National Assembly,Rogers Kola,36,,normal,RSSSF
 2006-0183,Nakambala Leopards,Masautso Banda,36,,normal,RSSSF
 2006-0183,Nakambala Leopards,Ken Mwaba,44,,normal,RSSSF
-2006-0185,Lusaka Celtic,Mutale Mubanga,57,,normal,RSSSF
+2006-0185,Kafue Celtic,Mutale Mubanga,57,,normal,RSSSF
 2006-0185,Chambishi,Bobby Chola,50,,normal,RSSSF
 2006-0186,Nakambala Leopards,Agrippa Mbewe,46,,normal,RSSSF
 2006-0187,Power Dynamos,Francis Kombe,5,,penalti,RSSSF
@@ -2647,7 +2647,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0195,Konkola Blades,Felix Nsunzu Jr,34,,normal,RSSSF
 2006-0195,Konkola Blades,Thomas Nyirenda,77,,normal,RSSSF
 2006-0195,Red Arrows,Stanley Banda,1,,normal,RSSSF
-2006-0196,Lusaka Celtic,Isaac Lungu,18,,normal,RSSSF
+2006-0196,Kafue Celtic,Isaac Lungu,18,,normal,RSSSF
 2006-0196,Zanaco,Mumamba Numba,4,,normal,RSSSF
 2006-0196,Zanaco,Jack Chileshe,37,,normal,RSSSF
 2006-0196,Zanaco,Kelvin Kaindu,55,,penalti,RSSSF
@@ -2671,7 +2671,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0203,Chambishi,Elasto Kayumba,26,,normal,RSSSF
 2006-0203,Konkola Blades,Felix Nsunzu Jnr,6,,normal,RSSSF
 2006-0204,Nchanga Rangers,Brian Chilando,14,,normal,RSSSF
-2006-0205,Lusaka Celtic,Isaac Lungu,60,,normal,RSSSF
+2006-0205,Kafue Celtic,Isaac Lungu,60,,normal,RSSSF
 2006-0206,Green Buffaloes,Morgan Hanjema,56,,normal,RSSSF
 2006-0207,Nakambala Leopards,Kelvin Muyunda,12,,normal,RSSSF
 2006-0208,Zanaco,Winstone Kalengo,90,,normal,RSSSF
@@ -2703,7 +2703,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0218,Green Buffaloes,Morgan Hanjeema,11,,normal,RSSSF
 2006-0218,Green Buffaloes,Morgan Hanjeema,40,,normal,RSSSF
 2006-0218,Green Buffaloes,Ezekiel Lungu,78,,normal,RSSSF
-2006-0219,Lusaka Celtic,Chabby Bwalya,89,,normal,RSSSF
+2006-0219,Kafue Celtic,Chabby Bwalya,89,,normal,RSSSF
 2006-0219,Power Dynamos,Elson Mukandawire,2,,normal,RSSSF
 2006-0223,Nkwazi,Keegan Phiri,77,,normal,RSSSF
 2006-0225,Zanaco,Mumamba Numba,23,,normal,RSSSF
@@ -2717,8 +2717,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0227,Green Buffaloes,Morgan Hanjeema,79,,normal,RSSSF
 2006-0227,Lusaka Dynamos,Simon Bwalya,81,,normal,RSSSF
 2006-0228,Nchanga Rangers,Boyd Chanda,43,,normal,RSSSF
-2006-0228,Lusaka Celtic,Chomba Sikazwe,38,,normal,RSSSF
-2006-0228,Lusaka Celtic,Isaac Lungu,,,normal,RSSSF
+2006-0228,Kafue Celtic,Chomba Sikazwe,38,,normal,RSSSF
+2006-0228,Kafue Celtic,Isaac Lungu,,,normal,RSSSF
 2006-0229,Nkwazi,Kando Matobosa,20,,normal,RSSSF
 2006-0230,Red Arrows,Dube Phiri,46,,normal,RSSSF
 2006-0230,Red Arrows,Phumulo Mwangala,63,,normal,RSSSF
@@ -2734,7 +2734,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0235,Nchanga Rangers,Timothy Kapepula,20,,normal,RSSSF
 2006-0236,Green Buffaloes,Jimmy Mumba,8,,normal,RSSSF
 2006-0236,Green Buffaloes,Sebastian Mwansa,45,,normal,RSSSF
-2006-0237,Lusaka Celtic,Chomba Sikazwe,90,,normal,RSSSF
+2006-0237,Kafue Celtic,Chomba Sikazwe,90,,normal,RSSSF
 2006-0237,Red Arrows,Lawrence Pondani,18,,normal,RSSSF
 2006-0237,Red Arrows,Lawrence Pondani,78,,normal,RSSSF
 2006-0239,Chambishi,Arthur Siwale,45,,normal,RSSSF
@@ -12303,7 +12303,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-26-0038,Konkola Blades,Clive Biyeta,3,,normal,RSSSF
 2025-26-0039,Kabwe Warriors,Francis Banda,9,,normal,RSSSF
 2025-26-0040,Mufulira Wanderers,Owen Mwamba,62,,normal,RSSSF
-2025-26-0041,FC Leopards,Thomas Sakala,41,,normal,RSSSF
+2025-26-0041,Prison Leopards,Thomas Sakala,41,,normal,RSSSF
 2025-26-0041,Mutondo Stars,Nicholas Mudonda,90,,normal,RSSSF
 2025-26-0042,Zanaco,Araina Lambert,47,,normal,RSSSF
 2025-26-0043,NAPSA Stars,Rally Bwalya,70,,normal,RSSSF
@@ -12316,8 +12316,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-26-0049,Red Arrows,Albert Kangwanda,76,,normal,RSSSF
 2025-26-0051,Green Eagles,Chipo Kanumena,50,,normal,RSSSF
 2025-26-0051,Green Eagles,Boris Tchatou,89,,normal,RSSSF
-2025-26-0051,FC Leopards,Gibson Banda,20,,normal,RSSSF
-2025-26-0051,FC Leopards,Eric Etienne,90,,normal,RSSSF
+2025-26-0051,Prison Leopards,Gibson Banda,20,,normal,RSSSF
+2025-26-0051,Prison Leopards,Eric Etienne,90,,normal,RSSSF
 2025-26-0052,Mines United,Nicholas Mulilo,50,,normal,RSSSF
 2025-26-0052,Nchanga Rangers,Lukeza Sema,6,,normal,RSSSF
 2025-26-0052,Nchanga Rangers,Mwiza Siwale,84,,normal,RSSSF
@@ -12351,7 +12351,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-26-0067,Red Arrows,Alassane Diarra,20,,normal,RSSSF
 2025-26-0067,Red Arrows,Albert Kangwanda,43,,normal,RSSSF
 2025-26-0067,Red Arrows,Angel Lubamba,88,,normal,RSSSF
-2025-26-0067,FC Leopards,Gibson Banda,82,,normal,RSSSF
+2025-26-0067,Prison Leopards,Gibson Banda,82,,normal,RSSSF
 2025-26-0068,Zanaco,Brian Kabika,82,,normal,RSSSF
 2025-26-0069,FC MUZA,Lewis Kasono,69,,normal,RSSSF
 2025-26-0070,Mutondo Stars,Isaac Mpundu,17,,normal,RSSSF
@@ -12383,8 +12383,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-26-0085,Green Eagles,Collins Sikombe,9,,penalti,RSSSF
 2025-26-0086,Mines United,Emmanuel Sichela,31,,normal,RSSSF
 2025-26-0086,Mines United,Panji Mwanza,54,,normal,RSSSF
-2025-26-0086,FC Leopards,Thomas Sakala,45,,normal,RSSSF
-2025-26-0086,FC Leopards,Emmanuel Chabula,64,,penalti,RSSSF
+2025-26-0086,Prison Leopards,Thomas Sakala,45,,normal,RSSSF
+2025-26-0086,Prison Leopards,Emmanuel Chabula,64,,penalti,RSSSF
 2025-26-0087,Kabwe Warriors,Timothy Sakala,39,,normal,RSSSF
 2025-26-0089,Green Buffaloes,Christopher Kumwenda,66,,normal,RSSSF
 2025-26-0089,Green Buffaloes,Chilimba Moonga,79,,penalti,RSSSF
@@ -12395,8 +12395,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-26-0094,Nkwazi,Christopher Zulu,60,,normal,RSSSF
 2025-26-0094,Nkwazi,Lameck Manda,64,,normal,RSSSF
 2025-26-0094,Mines United,Joram Kapoba,86,,normal,RSSSF
-2025-26-0095,FC Leopards,Maximilian Elembi,45,,normal,RSSSF
-2025-26-0095,FC Leopards,Landu Miete,85,,penalti,RSSSF
+2025-26-0095,Prison Leopards,Maximilian Elembi,45,,normal,RSSSF
+2025-26-0095,Prison Leopards,Landu Miete,85,,penalti,RSSSF
 2025-26-0096,Red Arrows,Alassane Diarra,35,,normal,RSSSF
 2025-26-0097,Kansanshi Dynamos,Willy Bikongo,68,,normal,RSSSF
 2025-26-0099,Zanaco,Chaniza Zulu,12,,normal,RSSSF
@@ -12438,7 +12438,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-26-0123,NAPSA Stars,Evans Kayombo,13,,normal,RSSSF
 2025-26-0123,NAPSA Stars,Timothy Sichalwe,82,,normal,RSSSF
 2025-26-0124,FC MUZA,Lewis Kasonso,82,,normal,RSSSF
-2025-26-0124,FC Leopards,Kondwani Mhango,66,,contra,RSSSF
+2025-26-0124,Prison Leopards,Kondwani Mhango,66,,contra,RSSSF
 2025-26-0125,Nchanga Rangers,Jacob Kaunda,85,,normal,RSSSF
 2025-26-0125,Nkana,Idris Mbombo,29,,normal,RSSSF
 2025-26-0126,Power Dynamos,Moses Shumah,85,,normal,RSSSF
@@ -12471,7 +12471,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-26-0138,Zesco United,Abraham Siankombo,24,,normal,RSSSF
 2025-26-0139,Green Buffaloes,Christopher Kumwenda,39,,normal,RSSSF
 2025-26-0139,Green Buffaloes,Christopher Kumwenda,72,,normal,RSSSF
-2025-26-0139,FC Leopards,Roderick Khembo,62,,penalti,RSSSF
+2025-26-0139,Prison Leopards,Roderick Khembo,62,,penalti,RSSSF
 2025-26-0140,Kansanshi Dynamos,Kalonji Mwepu,7,,normal,RSSSF
 2025-26-0142,Nkana,Nduna Zulu,89,,normal,RSSSF
 2025-26-0145,Red Arrows,Angel Lubamba,36,,normal,RSSSF
@@ -12495,7 +12495,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-26-0160,Kansanshi Dynamos,Brighton Kabumba,75,,normal,RSSSF
 2025-26-0161,FC MUZA,Lewis Kasonso,70,,normal,RSSSF
 2025-26-0162,Konkola Blades,Stephen Mutama,21,,normal,RSSSF
-2025-26-0164,FC Leopards,Wilmore Hatembo,5,,normal,RSSSF
+2025-26-0164,Prison Leopards,Wilmore Hatembo,5,,normal,RSSSF
 2025-26-0165,Kansanshi Dynamos,Francisco Mandanga,37,,normal,RSSSF
 2025-26-0166,Nkana,Idris Mbombo,63,,normal,RSSSF
 2025-26-0167,Mines United,Davies Sinyinza,,,normal,RSSSF
@@ -12545,7 +12545,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-26-0186,Nchanga Rangers,Christopher Itaka,39,,normal,RSSSF
 2025-26-0186,Red Arrows,Albert Kangwanda,57,,normal,RSSSF
 2025-26-0187,Kabwe Warriors,Field Kandela,24,,normal,RSSSF
-2025-26-0188,FC Leopards,Kelvin Mavinga,26,,normal,RSSSF
+2025-26-0188,Prison Leopards,Kelvin Mavinga,26,,normal,RSSSF
 2025-26-0188,Konkola Blades,Boyd Musonda,88,,penalti,RSSSF
 2025-26-0189,Zesco United,Amine Hiver,82,,normal,RSSSF
 2025-26-0189,Mufulira Wanderers,Joseph Tembwe,4,,normal,RSSSF
@@ -12578,9 +12578,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-26-0202,Red Arrows,Joseph Phiri,80,,normal,RSSSF
 2025-26-0204,Nkana,Charles Zulu,30,,normal,RSSSF
 2025-26-0204,Nkana,Lazarus Kambole,55,,normal,RSSSF
-2025-26-0205,FC Leopards,Maximilian Elembi,60,,normal,RSSSF
-2025-26-0205,FC Leopards,Emmanuel Okutu,72,,normal,RSSSF
-2025-26-0205,FC Leopards,Emmanuel Chabula,90,,normal,RSSSF
+2025-26-0205,Prison Leopards,Maximilian Elembi,60,,normal,RSSSF
+2025-26-0205,Prison Leopards,Emmanuel Okutu,72,,normal,RSSSF
+2025-26-0205,Prison Leopards,Emmanuel Chabula,90,,normal,RSSSF
 2025-26-0206,Nkwazi,Carlos Kaoma,38,,normal,RSSSF
 2025-26-0206,Mutondo Stars,Joseph Kiala,76,,normal,RSSSF
 2025-26-0207,NAPSA Stars,Mathews Topola,54,,normal,RSSSF
@@ -12631,7 +12631,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-26-0232,Zanaco,Eliya Mandanji,40,,normal,RSSSF
 2025-26-0237,Zesco United,Abraham Siankombo,24,,normal,RSSSF
 2025-26-0238,Power Dynamos,Moses Shumah,35,,normal,RSSSF
-2025-26-0238,FC Leopards,Emmanuel Chabula,90,,normal,RSSSF
+2025-26-0238,Prison Leopards,Emmanuel Chabula,90,,normal,RSSSF
 2025-26-0239,Kansanshi Dynamos,Zeliat Nkhoma,13,,normal,RSSSF
 2025-26-0239,Kansanshi Dynamos,Kalonji Makeup,54,,normal,RSSSF
 2025-26-0239,Kansanshi Dynamos,Brian Mwila,83,,penalti,RSSSF
@@ -12639,9 +12639,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-26-0239,NAPSA Stars,Dickson Chapa,58,,normal,RSSSF
 2025-26-0240,Konkola Blades,Stephen Mutama,5,,normal,RSSSF
 2025-26-0240,Mutondo Stars,Osmond Chita,19,,normal,RSSSF
-2025-26-0242,FC Leopards,Joy Yolamu,7,,normal,RSSSF
-2025-26-0242,FC Leopards,Emmanuel Chabula,45,,penalti,RSSSF
-2025-26-0242,FC Leopards,Emmanuel Kunda,90,,normal,RSSSF
+2025-26-0242,Prison Leopards,Joy Yolamu,7,,normal,RSSSF
+2025-26-0242,Prison Leopards,Emmanuel Chabula,45,,penalti,RSSSF
+2025-26-0242,Prison Leopards,Emmanuel Kunda,90,,normal,RSSSF
 2025-26-0243,Zesco United,Emmanuel Mwanza,44,,normal,RSSSF
 2025-26-0244,Kabwe Warriors,Saith Sakala,86,,normal,RSSSF
 2025-26-0244,Kabwe Warriors,Jackson Kampamba,90,3,normal,RSSSF
@@ -12678,7 +12678,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-26-0262,Zesco United,Emmanuel Manda,65,,normal,RSSSF
 2025-26-0263,Konkola Blades,Boyd Musonda,67,,normal,RSSSF
 2025-26-0263,Konkola Blades,Raphael Silwimba,90,,normal,RSSSF
-2025-26-0264,FC Leopards,Maximilian Elembi,28,,penalti,RSSSF
+2025-26-0264,Prison Leopards,Maximilian Elembi,28,,penalti,RSSSF
 2025-26-0275,Kansanshi Dynamos,Garry Mwelwa,30,,normal,RSSSF
 2025-26-0276,Konkola Blades,Kelly Kayembe,42,,normal,RSSSF
 2025-26-0276,Power Dynamos,Chifundo Mphasi,17,,normal,RSSSF
@@ -12722,7 +12722,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-26-0296,Mutondo Stars,Scotch Mwanza,90,,normal,RSSSF
 2025-26-0296,Mines United,James Sichitalwe,76,,normal,RSSSF
 2025-26-0297,Power Dynamos,Ismael Ankobo,11,,normal,RSSSF
-2025-26-0300,FC Leopards,Joshua Mapande,56,,normal,RSSSF
+2025-26-0300,Prison Leopards,Joshua Mapande,56,,normal,RSSSF
 2025-26-0301,Nkwazi,Shaun Oduro,15,,normal,RSSSF
 2025-26-0302,Mines United,Maximilian Mushimba,74,,normal,RSSSF
 2025-26-0303,Red Arrows,Saddam Yussef Phiri,46,,normal,RSSSF
@@ -12742,5 +12742,5 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-26-0308,FC MUZA,Given Kalusa,28,,normal,RSSSF
 2025-26-0308,FC MUZA,Given Kalusa,45,,normal,RSSSF
 2025-26-0308,Kabwe Warriors,Tryson Banda,72,,normal,RSSSF
-2025-26-0309,FC Leopards,Joshua Mapande,40,,normal,RSSSF
+2025-26-0309,Prison Leopards,Joshua Mapande,40,,normal,RSSSF
 2025-26-0310,NAPSA Stars,Mathews Topola,68,,normal,RSSSF

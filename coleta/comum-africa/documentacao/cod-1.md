@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 
 - **Edições:** 63, de 1964 a 2025/26; 21 sem jogos.
 - **Jogos:** 4451 (4286 com placar); **gols:** 9964; **gols com autor:** 643 (6%); **cartões:** 0.
-- **Clubes:** 126; **artilheiros:** 6 edições com artilheiro (6 linhas, com empates).
+- **Clubes:** 126; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 620 linhas.
-- **No banco:** sim; **último commit do pacote:** dfcdd90fb.
+- **No banco:** sim; **último commit do pacote:** 1eb8e3459.
 - **Observação da competição:** Campeonato nacional da RD Congo (ex-Zaire) de 1964 a 2025/26, como a lista de campeões da RSSSF: a Coupe du Congo/Zaïre entre os campeões regionais (1964 a 1989 e 1992 a 1997) e a liga nacional (LINAFOOT: 1990, 1991 e 1998 em diante). 1969, 1970 e 2022/23 sem campeão. Pontos 2-1-0 (vitória, empate, derrota) até 1994 e 3-1-0 desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -330,12 +330,19 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/cod-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 5)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 12)
 
 - **2013 · zaire2013:44:** [descartado] nota sobre resultados dados lida como jogo ("TC Elima had all 13 matches awarded 0-3 losses against them")
 - **2013 · zaire2013:256:** [descartado] nota sobre resultados dados lida como jogo ("TC Elima had all 13 matches awarded 0-3 losses against them")
 - **2023/24 · zaire2024:325:** [descartado] nota sobre resultados dados lida como jogo
 - **2023/24 · zaire2024:430:** [descartado] nota sobre resultados dados lida como jogo
+- **2001 · zaire01:163:** [gols_texto = , nota = the match was originally scheduled for Oct 14, but DCMP had asked for it to be postponed (without sending Lupopo a copy of the request); LINAFOOT (national league) granted the postponement but sent match officials to Lubumbashi for the match on Oct 14, who then noted that DCMP did not show; LINAFOOT set a new date of Oct 18 but were overruled by the Fécofa (national FA), who disqualified DCMP based on the reports (i.e. DCMP not showing) of the match officials of LINAFOOT in spite of the latter organisation having granted a postponement; Fécofa suspended the LINAFOOT organisation committee upon which the vice-president of LINAFOOT has appealed to the sports minister] a nota da página (linhas 164 a 172) estava como autores dos gols
+- **2007/08 · zaire08:121:** [gols_texto = , nota = stade Lumumba, Kindu; match cancelled; both clubs progress to second stage (qualifying round)] a nota da página estava como autores dos gols
+- **2007/08 · zaire08:135:** [gols_texto = , nota = stade de la Kenya, Lubumbashi; match cancelled; both clubs progress to second stage (qualifying round)] a nota da página estava como autores dos gols
+- **2023/24 · zaire2024:378:** [gols_texto = , nota = awarded 0-3; abandoned at 1-2 in 87'; match initially stopped by referee after 87' due to error in time keeping; after some minutes he wanted to restart the match for the remaining time but Rangers refused to continue] a nota da página (linhas 379 a 381) estava como autores dos gols
+- **2006/07 · zaire07:288:** [gols_texto = Taddi Amisi 45, Djuma 55; Kabengele 34, nota = awarded 0-3; originally 2-1, Kabasha fielded ineligible player Ikuku Ajiribonda] nota em duas colunas: o autor Kabengele 34 (da coluna da esquerda) estava na observação (RC5-122)
+- **2006/07 · zaire07:343:** [nota = DCMP were late for the match in Aug 12 due to a delay with their flight; Kabasha refused to play on Aug 13] nota em duas colunas: o meio da nota ("to a delay with their flight; Kabasha") estava perdido (RC5-124)
+- **2006/07 · zaire07:345:** [data = 2007-10-03, nota = remarcado para 3/10/2007, em Lukala, com portões fechados; de novo não jogado] o jogo remarcado é de 3/10/2007 ("[Oct 3, in Lukala, closed doors]", na coluna da esquerda, entre as duas linhas do jogo); estava com a data de 12/08 (RC5-124)
 - **2013 · zaire2013:79:** [decidido fora de campo, gm = None, gv = None, nota = derrota dada aos dois; 2-2 em campo] "awarded 0-3 against both, originally 2-2": derrota para os dois (o leitor tinha lido vitória do TC Elima)
 
 ### Tabelas da página que não são da edição (`TABELAS_FORA`, 2)
@@ -392,6 +399,7 @@ ano_inicio da temporada.
 - Rebaixamento só onde a tabela marca; a LINAFOOT mudou de formato e de número de clubes quase todo ano.
 - Autores dos gols em poucos jogos; cartões, nenhum. O ogol só tem jogos de 2017/18 em diante. Artilheiros só de 2003, 2006/07, 2007/08, 2013 e 2015/16 (a lista da Wikipédia fr onde ela se confirma: a RSSSF dá o mesmo ou a linha cita fonte); nas outras temporadas a fr não cita fonte ou a RSSSF dá outro (2004, 2005), e o 2000 da fr é o da liga de Kinshasa.
 - Identidade a conferir: TP Mazembe = TP Englebert; DC Motema Pembe = CS Imana; AS Dragons = AS Bilima; US Tshinkunku = Union Saint-Gilloise; Tshipepele = FC Renaissance de Kananga; FC Tshisekedi Kasalu = FC Tshikas; o FC e o OC Renaissance du Congo separados.
+- Revisão de 24/12: RC5-080, RC5-122, RC5-124 e COD1-009 feitos (saiu o artilheiro de 1988, sem 2ª fonte).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cod-1.md`):
 

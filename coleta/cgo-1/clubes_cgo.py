@@ -9,8 +9,10 @@
   Victoria Club]" na lista); CS La Mancha = Manchester ("Cercle Sportif La Mancha (aka Manchester)"); Tongo FC = Tongo FC
   Jambon = FC Jambon; AS Ponténégrine = ASP; JS Bougainvillées = JSB; Saint Michel de Ouenzé = SMO; Union Sport Mbingui =
   Union Sport = US Mbingui; AS Jeunesse Unie de Kintélé = AS JUK; Arc-en-Ciel Morandzambé = ACM;
-- ficaram separados (sem fonte que os junte): AS Kondzo (2006 a 2012) e FC Kondzo (2013 em diante); Elecsport de Bouansa
-  (1985 a 1991) e Elecsport de Nkayi (2003, 2005); Olympic de Nkayi, de Pokola, de Mouyondzi e Olympic Vision;
+- AS Kondzo = FC Kondzo (decisão D-103) e TP Zala = Arc-en-Ciel Morandzambé ("renamed", kong2010), nome de época no
+  nomes_fonte; o "Abeilles [Lékana]" de 2003 é o Abeilles de Lékana (D-104 a);
+- ficaram separados (sem fonte que os junte): Elecsport de Bouansa (1985 a 1991) e Elecsport de Nkayi (2003, 2005)
+  (decisão D-104 b); Olympic de Nkayi, de Pokola, de Mouyondzi e Olympic Vision;
 - "Olympic" e "CARA" sozinhos em 2002 e 2003: vão no Edicao.nomes.
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale. O ano é o
@@ -57,7 +59,7 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Inter Club de Pointe-Noire", r"inter(?: ?club)? (?:de )?pointe ?noire$", PNR, 1900, 2100),
     ("Inter Club de Brazzaville", r"inter(?: ?club)?(?: (?:de )?(?:brazzaville|b))?$", BZV, 1900, 2100),
     ("CARA de Djambala", r"cara (?:lekana )?(?:de )?djambala$", DJA, 1900, 2100),
-    ("CARA", r"cara(?: (?:de )?brazzaville)?$", BZV, 1900, 2100),
+    ("CARA", r"cara(?: (?:de )?brazzaville)?$|club athletique renaissance aiglon(?: (?:de )?brazzaville)?$", BZV, 1900, 2100),
     ("Etoile d'Impfondo", r"etoile d impfondo$", IMP, 1900, 2100),
     ("Etoile d'Owando", r"etoile d owando$", OWA, 1900, 2100),
     ("Etoile du Congo de Brazzaville", r"(?:fc )?etoile(?: du congo)?" + _C + "$", BZV, 1900, 2100),
@@ -78,14 +80,19 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("CS La Mancha", r"(?:cs |cf )?(?:la )?mancha" + _C + "$|cercle sportif la mancha(?: aka manchester)?$|manchester" + _C + "$",
      PNR, 1900, 2100),
     ("Tongo FC", r"tongo(?: fc)?(?: jambon)?$|(?:fc )?jambon$", BZV, 1900, 2100),
-    ("AS Ponténégrine", r"(?:as )?pontenegrine(?: asp)?" + _C + "$|asp(?: de pointe ?noire)?$", PNR, 1900, 2100),
+    ("AS Ponténégrine", r"(?:as )?pontenegrine(?: asp)?" + _C + "$|as ?p(?: de pointe ?noire)?$", PNR, 1900, 2100),
     ("JS Bougainvillées", r"(?:js )?(?:jeunesse sportive )?(?:les )?bougainvillees?(?: jsb)?" + _C + "$|jsb(?: de pointe ?noire)?$",
      PNR, 1900, 2100),
     ("Union Sport Mbingui", r"(?:union|us)(?: sport)?(?: mbingui)?(?: brazzaville)?$", BZV, 1900, 2100),
     ("AS Jeunesse Unie de Kintélé", r"(?:as )?(?:jeunesse unie de kintele|juk)$", ("Kintélé", "Pool"), 1900, 2100),
-    ("Arc-en-Ciel Morandzambé", r"arc en ciel morandzambe(?: acm)?$|acm$", NADA, 1900, 2100),
+    # (TP Zala = Arc-en-Ciel Morandzambé: "[*] TP Zala were renamed Arc-en-Ciel Morandzambé", kong2010; troca só de nome,
+    # D-29 a, CGO1-014; "TP Zala" fica como nome de época no nomes_fonte)
+    ("Arc-en-Ciel Morandzambé", r"arc en ciel morandzambe(?: acm)?$|acm$|(?:tp|tout puissant) zala(?: de brazzaville)?$", BZV,
+     1900, 2100),
     ("AC Léopards de Dolisie", r"(?:ac )?leopards?(?: (?:de )?dolisie)?$", DOL, 1900, 2100),
     ("AS Otohô", r"(?:as )?otoho(?: d oyo)?$", OYO, 1900, 2100),
+    # (o "Abeilles ... [Lékana]" de 2003, dos Plateaux, é outro clube: decisão D-104 a, CGO1-016; vai pelo Edicao.nomes)
+    ("Abeilles de Lékana", r"abeilles (?:de )?lekana$", ("Lékana", "Plateaux"), 1900, 2100),
     ("Abeilles", r"(?:fc )?abeilles(?: fc)?" + _C + "$", PNR, 1900, 2100),
     ("Kotoko Mfoa", r"kotoko(?: de)?(?: mfoa)?" + _C + "$", BZV, 1900, 2100),
     ("Telesport", r"telesport" + _C + "$", BZV, 1900, 2100),
@@ -105,20 +112,20 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Socobois", r"socobois(?: de)?" + _C + "$", DOL, 1900, 2100),
     ("Régie Financière de Sibiti", r"regie fin(?:anciere)?(?: de)?(?: sibiti)?$", SIB, 1900, 2100),
     ("Tout Puissant Mystère", r"(?:tp|tout puissant) mystere(?: de brazzaville)?$", BZV, 1900, 2100),
-    ("Tout Puissant Zala", r"(?:tp|tout puissant) zala(?: de brazzaville)?$", BZV, 1900, 2100),
-    ("Club 57", r"club 57$", BZV, 1900, 2100),
+    ("Club 57", r"club 57" + _C + "$", BZV, 1900, 2100),
+    ("FAC Sport de Makabana", r"fac sport(?: de makabana)?$", ("Makabana", "Niari"), 1900, 2100),
     ("FC Bilombé", r"(?:fc )?bilombe" + _C + "$", PNR, 1900, 2100),
     ("US Saint-Pierre", r"(?:us )?saint pierre" + _C + "$", PNR, 1900, 2100),
     ("Nico-Nicoyé", r"nico nicoye" + _C + "$", PNR, 1900, 2100),
     ("JS Talangaï", r"(?:js|jeunesse sportive de) talangai$", BZV, 1900, 2100),
     ("JS Poto-Poto", r"(?:js )?poto poto$", BZV, 1900, 2100),
-    ("FC Kondzo", r"fc kondzo$", BZV, 2013, 2100),
-    ("AS Kondzo", r"(?:as |fc )?kondzo$", BZV, 1900, 2100),
+    # (AS Kondzo = FC Kondzo: a RSSSF usa os dois nomes na mesma temporada, decisão D-103 A, CGO1-015; "AS Kondzo" fica
+    # como nome de época)
+    ("FC Kondzo", r"(?:as |fc )?kondzo$", BZV, 1900, 2100),
     ("Carpillon de Sibiti", r"carpillon(?: de sibiti| lekoumou)?$", SIB, 1900, 2100),
     ("Ajax de Ouenzé", r"ajax de ouenze" + _C + "$", BZV, 1900, 2100),
     ("ASDP d'Oyo", r"asdp d oyo$", OYO, 1900, 2100),
     ("ASICO Sport de Dolisie", r"asico sport de dolisie$", DOL, 1900, 2100),
-    ("ASJB", r"asjb$", NADA, 1900, 2100),
     ("Avenir FC", r"avenir(?: fc)?$", NADA, 1900, 2100),
     ("Bana Nouvelle Génération", r"bana nouvelle generation$|bng$", BZV, 1900, 2100),
     ("US Bantou de Dolisie", r"(?:us )?bantou(?: de dolisie)?$", DOL, 1900, 2100),
@@ -128,7 +135,8 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Epéna de la Likouala", r"epena(?: de la likouala)?$", ("Epéna", "Likouala"), 1900, 2100),
     ("Ismaël de Nkayi", r"ismael de nkayi$", NKY, 1900, 2100),
     ("Jeunes Fauves de Dolisie", r"jeunes fauves(?: de dolisie)?$", DOL, 1900, 2100),
-    ("Jeunesse de Boko", r"jeunesse de boko$", ("Boko", "Pool"), 1900, 2100),
+    # ("14. ASJB [Pool]" do Final Ranking de 2002 = "4.Jeunesse de Boko ... [region Pool]" do grupo C, CGO1-008)
+    ("Jeunesse de Boko", r"jeunesse de boko$|asjb$", ("Boko", "Pool"), 1900, 2100),
     ("AS Kimbonguéla de Kinkala", r"(?:as )?kimbonguela(?: de kinkala)?$", KIN, 1900, 2100),
     ("Kouilou Football Académie", r"kouilou football academie$", PNR, 1900, 2100),
     ("AS Nabemba de Ouesso", r"(?:as )?nabemba(?: de ouesso)?$", OUE, 1900, 2100),

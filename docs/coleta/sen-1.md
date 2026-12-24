@@ -4,7 +4,9 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 
 **Edições:** 64, de 1959/60 a 2025/26, como a lista de campeões da RSSSF (`senechamp.html`, "since independence"): 62 campeões, e 1965 e 2019/20 sem campeão. Temporadas como as páginas (ano civil ou duas metades); a lista usa o ano do fim (o "1960" é a 1959/60, o "2001" a 2000/01 ... o "2026" a 2025/26). Pesquisa de 16/12/2026, aprovada pelo Guilherme em 16/12.
 
-**Decisões do Guilherme (16/12, opção A nas duas):** o campeonato de antes da independência (1955/56 a 1958/59) fica de fora, como na Guiné; 1965 ("not awarded") e 2019/20 ("abandoned") entram sem campeão. 1966: vale a RSSSF (Saint-Louisienne), com a nota de que algumas fontes, como a Wikipédia, dão o Olympique de Thiès (como a D-44).
+**Decisões do Guilherme (16/12, opção A nas duas):** o campeonato de antes da independência (1955/56 a 1958/59) fica de fora, como na Guiné; 1965 ("not awarded") e 2019/20 ("abandoned") entram sem campeão. 1966: vale a RSSSF (Saint-Louisienne), com a nota de que algumas fontes, como a Wikipédia, dão o Olympique de Thiès (como a D-44). O escopo foi confirmado na revisão (D-149 A), com a nota de 1962 ("some sources list US Rail (Thiès) as 1962 champions") na observação de 1964.
+
+**Identidade (decisões da revisão):** D-150 C (o Sonacos continua o SEIB Diourbel; o SONACOS de 1988/89 fica à parte, "Sonacos (1988)"), D-151 A (ASC Niayes = AS Pikine) e D-152 A (Touré Kunda = Mbour Petite Côte).
 
 **Fora do pacote:** o campeonato de antes da independência, 1961 a 1963 (sem campeonato), a 2026/27 (em andamento), as copas e as divisões de baixo.
 
@@ -33,17 +35,17 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 | 1977 | 1 | 0 (0) | 0 | 0 | 0 / 0 | ASC Jaraaf | sem jogos (só o campeão) |
 | 1978 | 1 | 0 (0) | 0 | 0 | 0 / 0 | US Gorée | sem jogos (só o campeão) |
 | 1979 | 2 | 0 (0) | 0 | 0 | 0 / 0 | ASC Police de Dakar | sem jogos (só o campeão e o vice) |
-| 1980 | 1 | 0 (0) | 0 | 0 | 0 / 0 | SEIB Diourbel | sem jogos (só o campeão) |
+| 1980 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Sonacos | sem jogos (só o campeão) |
 | 1981 | 14 | 0 (0) | 0 | 0 | 0 / 0 | US Gorée | sem jogos (só a tabela final) |
 | 1982 | 2 | 0 (0) | 0 | 0 | 0 / 0 | ASC Jaraaf | sem jogos (só a classificação incompleta) |
-| 1983 | 1 | 0 (0) | 0 | 0 | 0 / 0 | SEIB Diourbel | sem jogos (só o campeão) |
+| 1983 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Sonacos | sem jogos (só o campeão) |
 | 1984 | 14 | 0 (0) | 0 | 0 | 0 / 0 | US Gorée | sem jogos (só a classificação incompleta) |
 | 1985 | 1 | 0 (0) | 0 | 0 | 0 / 0 | ASC Jeanne d'Arc | sem jogos (só o campeão) |
 | 1986 | 1 | 0 (0) | 0 | 0 | 0 / 0 | ASC Jeanne d'Arc | sem jogos (só o campeão) |
-| 1987 | 1 | 0 (0) | 0 | 0 | 0 / 0 | SEIB Diourbel | sem jogos (só o campeão) |
+| 1987 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Sonacos | sem jogos (só o campeão) |
 | 1988 | 1 | 0 (0) | 0 | 0 | 0 / 0 | ASC Jeanne d'Arc | sem jogos (só o campeão) |
 | 1988/89 | 16 | 54 (54) | 74 | 0 | 0 / 0 | ASC Jaraaf | jogos incompletos (só os resultados que a página traz) |
-| 1990 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Port Autonome | sem jogos (só o campeão e o vice) |
+| 1989/90 | 2 | 0 (0) | 0 | 0 | 0 / 0 | Port Autonome | sem jogos (só o campeão e o vice) |
 | 1990/91 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Port Autonome | sem jogos (só a tabela final) |
 | 1991/92 | 16 | 235 (235) | 177 | 0 | 0 / 0 | ASEC Ndiambour | jogos incompletos (só os resultados que a página traz) |
 | 1992/93 | 15 | 165 (165) | 205 | 0 | 0 / 0 | AS Douanes de Dakar | jogos incompletos (só os resultados que a página traz) |
@@ -52,7 +54,7 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 | 1996 | 16 | 105 (105) | 90 | 3 | 0 / 0 | Sonacos | jogos incompletos (só os resultados que a página traz) |
 | 1997 | 14 | 56 (56) | 69 | 0 | 0 / 0 | AS Douanes de Dakar | jogos incompletos (só os resultados que a página traz) |
 | 1998 | 14 | 83 (83) | 126 | 0 | 0 / 0 | ASEC Ndiambour | jogos incompletos (só os resultados que a página traz) |
-| 1999 | 14 | 182 (182) | 305 | 0 | 0 / 1 | ASC Jeanne d'Arc | pontos corridos |
+| 1999 | 14 | 182 (182) | 305 | 0 | 1 / 0 | ASC Jeanne d'Arc | pontos corridos |
 | 2000 | 12 | 132 (132) | 194 | 0 | 0 / 1 | ASC Jaraaf | pontos corridos |
 | 2000/01 | 14 | 183 (183) | 221 | 40 | 1 / 0 | ASC Jeanne d'Arc | pontos corridos |
 | 2001/02 | 14 | 174 (174) | 263 | 0 | 1 / 0 | ASC Jeanne d'Arc | pontos corridos |
@@ -61,9 +63,9 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 | 2005 | 18 | 314 (314) | 519 | 0 | 0 / 1 | Port Autonome | pontos corridos |
 | 2006 | 18 | 157 (157) | 244 | 0 | 3 / 0 | AS Douanes de Dakar | 2 grupos + fase final |
 | 2006/07 | 18 | 172 (172) | 289 | 27 | 1 / 2 | AS Douanes de Dakar | 2 grupos + fase final |
-| 2008 | 20 | 182 (182) | 286 | 72 | 2 / 0 | AS Douanes de Dakar | 2 grupos + jogos de classificação + mata-mata |
+| 2008 | 20 | 182 (182) | 286 | 75 | 2 / 0 | AS Douanes de Dakar | 2 grupos + jogos de classificação + mata-mata |
 | 2009 | 18 | 146 (146) | 227 | 86 | 2 / 0 | ASC La Linguère | 2 grupos + mata-mata |
-| 2010 | 18 | 146 (146) | 257 | 95 | 2 / 0 | ASC Jaraaf | 2 grupos + mata-mata |
+| 2010 | 18 | 146 (146) | 257 | 97 | 2 / 0 | ASC Jaraaf | 2 grupos + mata-mata |
 | 2010/11 | 16 | 240 (240) | 369 | 0 | 0 / 1 | US Ouakam | pontos corridos |
 | 2011/12 | 16 | 124 (124) | 194 | 0 | 3 / 0 | Casa Sports | 2 grupos + fase final |
 | 2013 | 16 | 241 (241) | 388 | 0 | 1 / 0 | Diambars | pontos corridos |
@@ -73,13 +75,13 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 | 2016/17 | 14 | 182 (182) | 403 | 0 | 1 / 0 | Génération Foot | pontos corridos |
 | 2017/18 | 15 | 210 (210) | 456 | 0 | 1 / 0 | ASC Jaraaf | pontos corridos |
 | 2018/19 | 14 | 182 (182) | 362 | 0 | 1 / 0 | Génération Foot | pontos corridos |
-| 2019/20 | 14 | 91 (91) | 169 | 0 | 0 / 0 | — | temporada não terminada |
+| 2019/20 | 14 | 91 (91) | 169 | 0 | 1 / 0 | — | temporada não terminada |
 | 2021 | 14 | 182 (182) | 354 | 0 | 1 / 0 | Teungueth FC | pontos corridos |
 | 2021/22 | 14 | 182 (182) | 311 | 0 | 1 / 0 | Casa Sports | pontos corridos |
 | 2022/23 | 14 | 182 (182) | 309 | 0 | 1 / 0 | Génération Foot | pontos corridos |
 | 2023/24 | 14 | 184 (184) | 307 | 0 | 1 / 0 | Teungueth FC | pontos corridos |
 | 2024/25 | 16 | 240 (240) | 413 | 0 | 1 / 0 | ASC Jaraaf | pontos corridos |
-| 2025/26 | 16 | 240 (240) | 382 | 0 | 0 / 1 | Teungueth FC | pontos corridos |
+| 2025/26 | 16 | 240 (240) | 383 | 0 | 1 / 0 | Teungueth FC | pontos corridos |
 
 ## Conferência e correções, edição a edição
 
@@ -89,12 +91,12 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 
 ### 1964
 
-- a RSSSF só traz o campeão; "some sources list US Rail (Thiès) as 1962 champions but omit the 1964 title of Olympique (Thiès)": vale a RSSSF
+- a RSSSF só traz o campeão; "some sources list US Rail (Thiès) as 1962 champions but omit the 1964 title of Olympique (Thiès)" (a Wikipédia fr e o transfermarkt dão o US Rail campeão de 1962): vale a RSSSF (D-149 A)
 
 ### 1965
 
 - título não atribuído ("not awarded"), sem campeão
-- a RSSSF só diz que o título não foi atribuído (decisão do Guilherme, 16/12/2026: entra sem campeão)
+- a RSSSF só diz que o título não foi atribuído (decisão do Guilherme, 16/12/2026, confirmada na D-149 A: entra sem campeão)
 
 ### 1966
 
@@ -107,7 +109,7 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 
 ### 1968
 
-- a RSSSF só traz o campeão
+- a RSSSF só traz o campeão, com o nome Foyer France Sénégal (o ASC Jaraaf nasceu em 1969 da fusão do Foyer France com os Espoirs de Dakar, de quem é o herdeiro: "ASC Jaraaf (Dakar) [includes Foyer France]")
 
 ### 1969
 
@@ -151,7 +153,7 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 
 ### 1979
 
-- a RSSSF só traz o campeão
+- a RSSSF só traz o campeão (com o nome ASF Police) e o vice
 
 ### 1980
 
@@ -187,16 +189,16 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 
 ### 1988
 
-- a RSSSF só traz o campeão
+- a RSSSF só traz o campeão; a lista diz "1988": provavelmente a temporada 1987/88 (sem fonte que diga; a 1988/89 é a seguinte)
 
 ### 1988/89
 
 - jogos incompletos (só os resultados que a página traz)
 - a página começa na 10ª rodada; a classificação é a tabela final, só com os pontos
 
-### 1990
+### 1989/90
 
-- a RSSSF só traz o campeão
+- a RSSSF só traz o campeão e o vice; a lista diz "1990": é a temporada entre a 1988/89 e a 1990/91, que as páginas dão em duas metades
 
 ### 1990/91
 
@@ -206,68 +208,68 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 
 - jogos incompletos (só os resultados que a página traz)
 - muitos jogos sem os gols ("missing goals for various matches"); a classificação é a tabela final reportada
-- W.O./pontos para o mandante — AS Douanes de Dakar Damels de Tivaouane (s/d): bt
-- W.O./pontos para o mandante — ASC La Linguère US Rail (s/d): bt
-- W.O./pontos para o visitante — Casa Sports US Ouakam (s/d): lt
-- W.O./pontos para o visitante — ASEC Ndiambour Dial Diop SC (s/d): lt
-- W.O./pontos para o visitante — ETICS de Mboro US Gorée (s/d): lt
-- W.O./pontos para o mandante — US Rail SOTRAC (s/d): bt
-- W.O./pontos para o visitante — ASC Mbosse AS Douanes de Dakar (s/d): lt
-- W.O./pontos para o mandante — ASEC Ndiambour ASC Jeanne d'Arc (s/d): bt
-- W.O./pontos para o visitante — US Gorée US Rail (s/d): lt
-- W.O./pontos para o mandante — SOTRAC Damels de Tivaouane (s/d): bt
-- W.O./pontos para o visitante — US Ouakam ASC La Linguère (s/d): lt
-- W.O./pontos para o mandante — Damels de Tivaouane US Ouakam (s/d): bt
-- W.O./pontos para o mandante — US Rail Dial Diop SC (s/d): bt
-- W.O./pontos para o visitante — SOTRAC ASC Jaraaf (s/d): lt
-- W.O./pontos para o visitante — AS Douanes de Dakar ASEC Ndiambour (s/d): lt
-- W.O./pontos para o mandante — ASC Jaraaf US Gorée (s/d): bt
-- W.O./pontos para o mandante — ASEC Ndiambour ASC La Linguère (s/d): bt
-- W.O./pontos para o visitante — US Ouakam Port Autonome (s/d): lt
-- W.O./pontos para o mandante — Port Autonome Stade de Mbour (s/d): bt
-- W.O./pontos para o visitante — Dial Diop SC AS Douanes de Dakar (s/d): lt
-- W.O./pontos para o mandante — SOTRAC ETICS de Mboro (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — AS Douanes de Dakar Damels de Tivaouane (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC La Linguère US Rail (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — Casa Sports US Ouakam (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASEC Ndiambour Dial Diop SC (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ETICS de Mboro US Gorée (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Rail SOTRAC (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Mbosse AS Douanes de Dakar (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASEC Ndiambour ASC Jeanne d'Arc (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Gorée US Rail (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — SOTRAC Damels de Tivaouane (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Ouakam ASC La Linguère (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — Damels de Tivaouane US Ouakam (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Rail Dial Diop SC (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — SOTRAC ASC Jaraaf (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — AS Douanes de Dakar ASEC Ndiambour (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Jaraaf US Gorée (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASEC Ndiambour ASC La Linguère (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Ouakam Port Autonome (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — Port Autonome Stade de Mbour (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — Dial Diop SC AS Douanes de Dakar (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — SOTRAC ETICS de Mboro (s/d): bt
 - abandonado/suspenso, sem valer — ASC Jeanne d'Arc ASC Jaraaf (1992-03-21)
-- W.O./pontos para o mandante — ASC Jeanne d'Arc ASC Jaraaf (s/d): bt; replay
-- W.O./pontos para o visitante — Dial Diop SC Casa Sports (s/d): lt
-- W.O./pontos para o visitante — US Gorée ASC Jeanne d'Arc (s/d): lt
-- W.O./pontos para o mandante — SOTRAC US Ouakam (s/d): bt
-- W.O./pontos para o mandante — AS Douanes de Dakar ETICS de Mboro (s/d): bt
-- W.O./pontos para o visitante — Casa Sports ASEC Ndiambour (s/d): lt
-- W.O./pontos para o visitante — Stade de Mbour ASC La Linguère (s/d): lt
-- W.O./pontos para o mandante — Port Autonome ASC Jeanne d'Arc (s/d): bt
-- W.O./pontos para o mandante — ASC Jeanne d'Arc ASC La Linguère (s/d): bt
-- W.O./pontos para o mandante — AS Douanes de Dakar US Rail (s/d): bt
-- W.O./pontos para o mandante — Port Autonome SOTRAC (s/d): bt
-- W.O./pontos para o mandante — Casa Sports US Gorée (s/d): bt
-- W.O./pontos para o mandante — ASEC Ndiambour ASC Jaraaf (s/d): bt
-- W.O./pontos para o visitante — US Ouakam ASC Jeanne d'Arc (s/d): lt
-- W.O./pontos para o visitante — US Gorée Port Autonome (s/d): lt
-- W.O./pontos para o visitante — Casa Sports AS Douanes de Dakar (s/d): lt
-- W.O./pontos para o mandante — ASC Mbosse ASC Jaraaf (s/d): bt
-- W.O./pontos para o mandante — ASEC Ndiambour Stade de Mbour (s/d): bt
-- W.O./pontos para o mandante — Dial Diop SC ASC La Linguère (s/d): bt
-- W.O./pontos para o mandante — SOTRAC US Rail (s/d): bt
-- W.O./pontos para o mandante — ASC Jeanne d'Arc Dial Diop SC (s/d): bt
-- W.O./pontos para o visitante — US Gorée ASC Jaraaf (s/d): lt
-- W.O./pontos para o mandante — SOTRAC AS Douanes de Dakar (s/d): bt
-- W.O./pontos para o visitante — US Rail ETICS de Mboro (s/d): lt
-- W.O./pontos para o mandante — ASC La Linguère ASEC Ndiambour (s/d): bt
-- W.O./pontos para o mandante — Port Autonome US Ouakam (s/d): bt
-- W.O./pontos para o mandante — ASC Jeanne d'Arc Damels de Tivaouane (s/d): bt
-- W.O./pontos para o visitante — Casa Sports US Rail (s/d): lt
-- W.O./pontos para o mandante — ASEC Ndiambour US Gorée (s/d): bt
-- W.O./pontos para o mandante — ASC Jaraaf ASC La Linguère (s/d): bt
-- W.O./pontos para o mandante — Stade de Mbour Port Autonome (s/d): bt
-- W.O./pontos para o visitante — AS Douanes de Dakar Dial Diop SC (s/d): lt
-- W.O./pontos para o mandante — Dial Diop SC SOTRAC (s/d): bt
-- W.O./pontos para o mandante — Damels de Tivaouane US Gorée (s/d): bt
-- W.O./pontos para o visitante — ASC Jeanne d'Arc Casa Sports (s/d): lt
-- W.O./pontos para o visitante — AS Douanes de Dakar ASC Jaraaf (s/d): lt
-- W.O./pontos para o mandante — Stade de Mbour US Ouakam (s/d): bt
-- W.O./pontos para o mandante — US Gorée Dial Diop SC (1992-08-09): bt
-- W.O./pontos para o visitante — US Rail ASC Jaraaf (1992-08-09): lt
-- W.O./pontos para o visitante — Port Autonome ASC La Linguère (1992-08-09): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Jeanne d'Arc ASC Jaraaf (s/d): bt; replay
+- vitória sem placar conhecido (a página diz só quem venceu) — Dial Diop SC Casa Sports (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Gorée ASC Jeanne d'Arc (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — SOTRAC US Ouakam (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — AS Douanes de Dakar ETICS de Mboro (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — Casa Sports ASEC Ndiambour (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — Stade de Mbour ASC La Linguère (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — Port Autonome ASC Jeanne d'Arc (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Jeanne d'Arc ASC La Linguère (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — AS Douanes de Dakar US Rail (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — Port Autonome SOTRAC (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — Casa Sports US Gorée (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASEC Ndiambour ASC Jaraaf (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Ouakam ASC Jeanne d'Arc (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Gorée Port Autonome (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — Casa Sports AS Douanes de Dakar (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Mbosse ASC Jaraaf (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASEC Ndiambour Stade de Mbour (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — Dial Diop SC ASC La Linguère (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — SOTRAC US Rail (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Jeanne d'Arc Dial Diop SC (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Gorée ASC Jaraaf (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — SOTRAC AS Douanes de Dakar (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Rail ETICS de Mboro (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC La Linguère ASEC Ndiambour (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — Port Autonome US Ouakam (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Jeanne d'Arc Damels de Tivaouane (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — Casa Sports US Rail (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASEC Ndiambour US Gorée (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Jaraaf ASC La Linguère (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — Stade de Mbour Port Autonome (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — AS Douanes de Dakar Dial Diop SC (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — Dial Diop SC SOTRAC (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — Damels de Tivaouane US Gorée (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Jeanne d'Arc Casa Sports (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — AS Douanes de Dakar ASC Jaraaf (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — Stade de Mbour US Ouakam (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Gorée Dial Diop SC (1992-08-09): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Rail ASC Jaraaf (1992-08-09): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — Port Autonome ASC La Linguère (1992-08-09): lt
 
 ### 1992/93
 
@@ -275,26 +277,26 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 - a classificação é a tabela final, só com os jogos e os pontos; o Dial Diop SC foi desclassificado depois de dois W.O., com os jogos anulados; não houve rebaixamento
 - jogos do Dial Diop SC anulados: desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - anulado — SODEFITEX Dial Diop SC (s/d): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
-- W.O./pontos para o mandante — US Rail ASC Jeanne d'Arc (s/d): bt
-- W.O./pontos para o mandante — ASC Jaraaf ETICS de Mboro (s/d): bt
-- W.O./pontos para o visitante — US Ouakam ASC Mbosse (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Rail ASC Jeanne d'Arc (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Jaraaf ETICS de Mboro (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Ouakam ASC Mbosse (s/d): lt
 - anulado — Dial Diop SC SOTRAC (s/d): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
-- W.O./pontos para o visitante — ASC La Linguère AS Douanes de Dakar (s/d): lt
-- W.O./pontos para o mandante — ASC Mbosse ASEC Ndiambour (s/d): bt
-- W.O./pontos para o mandante — ASC Jeanne d'Arc Sonacos (s/d): bt
-- W.O./pontos para o mandante — ETICS de Mboro US Ouakam (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC La Linguère AS Douanes de Dakar (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Mbosse ASEC Ndiambour (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Jeanne d'Arc Sonacos (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ETICS de Mboro US Ouakam (s/d): bt
 - anulado — Stade de Mbour Dial Diop SC (s/d): bt; desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - anulado — Dial Diop SC 0-4 US Rail (1993-01-02): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - anulado — ASC Jeanne d'Arc 1-0 Dial Diop SC (1993-01-15): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - anulado — ASC La Linguère Dial Diop SC (s/d): bt; desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
-- W.O./pontos para o visitante — Casa Sports Sonacos (s/d): lt
-- W.O./pontos para o mandante — ASC Jaraaf ASEC Ndiambour (s/d): bt
-- W.O./pontos para o mandante — US Ouakam SODEFITEX (s/d): bt
-- W.O./pontos para o mandante — US Rail US Ouakam (s/d): bt
-- W.O./pontos para o visitante — Port Autonome ASC Jeanne d'Arc (s/d): lt
-- W.O./pontos para o mandante — ASEC Ndiambour ETICS de Mboro (s/d): bt
-- W.O./pontos para o mandante — ASC Jaraaf ASC La Linguère (s/d): bt
-- W.O./pontos para o mandante — AS Douanes de Dakar ASC Mbosse (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — Casa Sports Sonacos (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Jaraaf ASEC Ndiambour (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Ouakam SODEFITEX (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Rail US Ouakam (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — Port Autonome ASC Jeanne d'Arc (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASEC Ndiambour ETICS de Mboro (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Jaraaf ASC La Linguère (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — AS Douanes de Dakar ASC Mbosse (s/d): bt
 - anulado — Dial Diop SC Casa Sports (s/d): lt; desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - anulado — ETICS de Mboro 1-0 Dial Diop SC (1993-02-13): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - anulado — Dial Diop SC 1-1 ASC Mbosse (1993-03-06): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
@@ -307,8 +309,8 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 - anulado — US Rail 0-0 Dial Diop SC (1993-05-22): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - anulado — Dial Diop SC 0-1 ASC Jeanne d'Arc (1993-05-29): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - anulado — Dial Diop SC 0-1 ASC La Linguère (1993-06-05): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
-- W.O./pontos para o mandante — ASEC Ndiambour ASC Jaraaf (1993-06-05): bt; also reported 0-2
-- W.O./pontos para o mandante — SODEFITEX US Ouakam (1993-06-27): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASEC Ndiambour ASC Jaraaf (1993-06-05): bt; also reported 0-2
+- vitória sem placar conhecido (a página diz só quem venceu) — SODEFITEX US Ouakam (1993-06-27): bt
 - anulado — Casa Sports 2-0 Dial Diop SC (1993-06-19): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - anulado — Dial Diop SC 0-2 ETICS de Mboro (1993-07-03): desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - anulado — ASC Mbosse Dial Diop SC (s/d): lt; desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
@@ -319,79 +321,80 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 ### 1993/94
 
 - jogos incompletos (só os resultados que a página traz)
-- dois grupos de 10 e a final entre os vencedores (Ndiambour 0-0 Rail, 4-3 nos pênaltis); a página só traz a 1ª rodada e a final
+- dois grupos de 10 e a final entre os vencedores (Ndiambour 0-0 Rail, 4-3 nos pênaltis); a página só traz a 1ª rodada e a final ("No more data"): a classificação é incompleta, só o campeão, o vice e os 4 rebaixados (2 de cada grupo, na ordem da página)
+- corrigido — ASEC Ndiambour x US Rail (None): a página não dá a data da final ("Championship Final", sem data); ficava com a da 1ª rodada, 19/12/1993 (SEN1-007)
 
 ### 1995
 
 - tabela publicada x jogos — sene95:306: US Ouakam tabela [16, 8, 5, 3, 21, 12] jogos [16, 8, 6, 2, 21, 10] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — sene95:306: SODEFITEX tabela [16, 4, 6, 6, 8, 10] jogos [16, 3, 7, 6, 6, 10] — a Wikipédia traz [16, 4, 6, 6, 7, 10]
 - provável jogo da diferença: SODEFITEX 0-0 US Ouakam (1995-03-18, sene95:181); com 2-0 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
-- W.O./pontos para o visitante — ASC Diamono ASC Jaraaf (s/d): lt
-- W.O./pontos para o mandante — US Rail ETICS de Mboro (s/d): bt
-- W.O./pontos para o mandante — AS Douanes de Dakar US Gorée (s/d): bt
-- W.O./pontos para o mandante — ER Guet-Ndarou ASC La Linguère (s/d): bt
-- W.O./pontos para o visitante — ASC Jeanne d'Arc ETICS de Mboro (1995-02-22): lt
-- W.O./pontos para o mandante — Espoirs de Bignona ASC Diamono (s/d): bt
-- W.O./pontos para o mandante — US Rail Sonacos (s/d): bt
-- W.O./pontos para o visitante — ETICS de Mboro SODEFITEX (s/d): lt
-- W.O./pontos para o visitante — ER Guet-Ndarou Port Autonome (s/d): lt
-- W.O./pontos para o mandante — ASFA ASC La Linguère (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Diamono ASC Jaraaf (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Rail ETICS de Mboro (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — AS Douanes de Dakar US Gorée (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ER Guet-Ndarou ASC La Linguère (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Jeanne d'Arc ETICS de Mboro (1995-02-22): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — Espoirs de Bignona ASC Diamono (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Rail Sonacos (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ETICS de Mboro SODEFITEX (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ER Guet-Ndarou Port Autonome (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASFA ASC La Linguère (s/d): bt
 - decidido fora de campo — SODEFITEX US Ouakam (1995-03-18): ? 2-0 awarded; originally 0-0
 - decidido fora de campo — US Rail ASC Jaraaf (1995-04-09): awarded 2-0; Diaraf forfait
-- W.O./pontos para o mandante — US Ouakam ASC Jeanne d'Arc (s/d): bt
-- W.O./pontos para o visitante — ASC Jaraaf ETICS de Mboro (s/d): lt
-- W.O./pontos para o mandante — US Rail ASC Diamono (s/d): bt
-- W.O./pontos para o mandante — Sonacos SODEFITEX (s/d): bt
-- W.O./pontos para o visitante — ASFA US Gorée (s/d): lt
-- W.O./pontos para o visitante — ASEC Ndiambour ASC La Linguère (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Ouakam ASC Jeanne d'Arc (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Jaraaf ETICS de Mboro (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Rail ASC Diamono (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — Sonacos SODEFITEX (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASFA US Gorée (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASEC Ndiambour ASC La Linguère (s/d): lt
 - decidido fora de campo — ASFA ER Guet-Ndarou (1995-05-12): awarded 2-0; Guet-Ndarou forfait
 
 ### 1996
 
 - jogos incompletos (só os resultados que a página traz)
 - dois grupos de 8 e a final entre os vencedores (Sonacos 3-0 e 0-1 ASC La Linguère); a página traz as tabelas depois da 13ª rodada (a 14ª sem resultados) e a fase final sem as semifinais
-- W.O./pontos para o visitante — US Rail Sonacos (s/d): lt
-- W.O./pontos para o mandante — ASC La Linguère ASC Jaraaf (s/d): bt
-- W.O./pontos para o mandante — ASEC Ndiambour US Ouakam (s/d): bt
-- W.O./pontos para o visitante — ASC Yeggo ASC Jeanne d'Arc (s/d): lt
-- W.O./pontos para o mandante — AS Douanes de Dakar CSS Richard-Toll (s/d): bt
-- W.O./pontos para o mandante — ETICS de Mboro US Gorée (1996-02-14): bt
-- W.O./pontos para o mandante — ASC La Linguère ASC Niayes (s/d): bt
-- W.O./pontos para o visitante — ASFA Sonacos (s/d): lt
-- W.O./pontos para o mandante — US Rail Port Autonome (s/d): bt
-- W.O./pontos para o visitante — Espoirs de Bignona ASC Jaraaf (s/d): lt
-- W.O./pontos para o visitante — ASEC Ndiambour ASC Jeanne d'Arc (s/d): lt
-- W.O./pontos para o mandante — ETICS de Mboro US Ouakam (s/d): bt
-- W.O./pontos para o mandante — AS Douanes de Dakar ASC Yeggo (s/d): bt
-- W.O./pontos para o mandante — CSS Richard-Toll US Gorée (s/d): bt
-- W.O./pontos para o visitante — Sonacos US Rail (s/d): lt
-- W.O./pontos para o visitante — US Ouakam ASEC Ndiambour (s/d): lt
-- W.O./pontos para o visitante — ASC Jeanne d'Arc ASC Yeggo (s/d): lt
-- W.O./pontos para o visitante — Sonacos ASC Jaraaf (s/d): lt
-- W.O./pontos para o mandante — Espoirs de Bignona Port Autonome (s/d): bt
-- W.O./pontos para o mandante — ASC Niayes US Rail (s/d): bt
-- W.O./pontos para o visitante — CSS Richard-Toll US Ouakam (s/d): lt
-- W.O./pontos para o mandante — ASC Jeanne d'Arc AS Douanes de Dakar (s/d): bt
-- W.O./pontos para o visitante — US Gorée ASEC Ndiambour (s/d): lt
-- W.O./pontos para o mandante — ASC Niayes Espoirs de Bignona (s/d): bt
-- W.O./pontos para o mandante — ASC Jaraaf US Rail (s/d): bt
-- W.O./pontos para o visitante — US Ouakam AS Douanes de Dakar (s/d): lt
-- W.O./pontos para o visitante — ASC Yeggo US Gorée (s/d): lt
-- W.O./pontos para o visitante — ASFA ASC Jaraaf (s/d): lt
-- W.O./pontos para o mandante — Sonacos ASC Niayes (s/d): bt
-- W.O./pontos para o mandante — ASC Yeggo ASEC Ndiambour (s/d): bt
-- W.O./pontos para o visitante — US Gorée US Ouakam (s/d): lt
-- W.O./pontos para o mandante — AS Douanes de Dakar ETICS de Mboro (s/d): bt
-- W.O./pontos para o visitante — CSS Richard-Toll ASC Jeanne d'Arc (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Rail Sonacos (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC La Linguère ASC Jaraaf (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASEC Ndiambour US Ouakam (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Yeggo ASC Jeanne d'Arc (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — AS Douanes de Dakar CSS Richard-Toll (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ETICS de Mboro US Gorée (1996-02-14): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC La Linguère AS Pikine (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASFA Sonacos (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Rail Port Autonome (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — Espoirs de Bignona ASC Jaraaf (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASEC Ndiambour ASC Jeanne d'Arc (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ETICS de Mboro US Ouakam (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — AS Douanes de Dakar ASC Yeggo (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — CSS Richard-Toll US Gorée (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — Sonacos US Rail (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Ouakam ASEC Ndiambour (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Jeanne d'Arc ASC Yeggo (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — Sonacos ASC Jaraaf (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — Espoirs de Bignona Port Autonome (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — AS Pikine US Rail (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — CSS Richard-Toll US Ouakam (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Jeanne d'Arc AS Douanes de Dakar (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Gorée ASEC Ndiambour (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — AS Pikine Espoirs de Bignona (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Jaraaf US Rail (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Ouakam AS Douanes de Dakar (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Yeggo US Gorée (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASFA ASC Jaraaf (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — Sonacos AS Pikine (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Yeggo ASEC Ndiambour (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — US Gorée US Ouakam (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — AS Douanes de Dakar ETICS de Mboro (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — CSS Richard-Toll ASC Jeanne d'Arc (s/d): lt
 
 ### 1997
 
 - jogos incompletos (só os resultados que a página traz)
 - a classificação é a tabela final, só com os jogos e os pontos
-- W.O./pontos para o visitante — ASEC Ndiambour ASC Jaraaf (1997-12-29): lt; reported 0-0
-- W.O./pontos para o visitante — CSS Richard-Toll AS Douanes de Dakar (s/d): lt
-- W.O./pontos para o mandante — ASC Jeanne d'Arc Sonacos (s/d): bt
-- W.O./pontos para o mandante — ASC Jaraaf US Ouakam (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASEC Ndiambour ASC Jaraaf (1997-12-29): lt; reported 0-0
+- vitória sem placar conhecido (a página diz só quem venceu) — CSS Richard-Toll AS Douanes de Dakar (s/d): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Jeanne d'Arc Sonacos (s/d): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Jaraaf US Ouakam (s/d): bt
 
 ### 1998
 
@@ -400,8 +403,6 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 
 ### 1999
 
-- tabela publicada x jogos — sene99:14: ASEC Ndiambour tabela [26, 13, 7, 6, 27, 15] jogos [27, 13, 7, 7, 27, 17] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — sene99:14: ASC Niayes tabela [26, 7, 12, 7, 19, 21] jogos [25, 7, 12, 6, 19, 19] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - decidido fora de campo — ASEC Ndiambour 0-1 ASC Jeanne d'Arc (1999-09-08): awarded; abd at 0-1 in 76'
 
 ### 2000
@@ -410,11 +411,11 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 - tabela publicada x jogos — sene00:14: ASC Jeanne d'Arc tabela [22, 8, 8, 6, 21, 13] jogos [22, 8, 9, 5, 22, 12] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — sene00:14: CSS Richard-Toll tabela [22, 8, 7, 7, 21, 16] jogos [22, 7, 9, 6, 19, 15] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
 - tabela publicada x jogos — sene00:14: AS Douanes de Dakar tabela [22, 7, 6, 9, 16, 17] jogos [22, 6, 7, 9, 14, 17] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — sene00:14: ASC Niayes tabela [22, 5, 9, 8, 11, 15] jogos [22, 5, 9, 8, 11, 14] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — sene00:14: AS Pikine tabela [22, 5, 9, 8, 11, 15] jogos [22, 5, 9, 8, 11, 14] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — sene00:14: AS Cambérène tabela [22, 3, 8, 11, 9, 23] jogos [22, 3, 9, 10, 10, 22] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - provável jogo da diferença: US Gorée 1-1 ASC Jeanne d'Arc (2000-07-27, sene00:204); com 2-0 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 - decidido fora de campo — CSS Richard-Toll 0-2 AS Douanes de Dakar (2000-04-16): awarded; originally 0-0
-- decidido fora de campo — CSS Richard-Toll 2-0 ASC Niayes (2000-06-25): awarded; was abandoned at 1-0 in 70'
+- decidido fora de campo — CSS Richard-Toll 2-0 AS Pikine (2000-06-25): awarded; was abandoned at 1-0 in 70'
 - decidido fora de campo — CSS Richard-Toll 2-0 AS Cambérène (2000-07-23): awarded; originally 1-1; Ofuokwu Ndu Buisi ineligible
 - decidido fora de campo — US Gorée 2-0 ASC Jeanne d'Arc (2000-07-27): awarded; originally 1-1; Emile Badiane ineligible
 
@@ -431,9 +432,10 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 
 ### 2002/03
 
+- sem rebaixamento: depois da polêmica da queda da ASC Police (pelo jogo da 26ª rodada dado fora de campo), a federação passou a liga para 20 clubes e subiram 6 da 2ª divisão
 - decidido fora de campo — US Rail ASC La Linguère (2002-12-15): awarded 2-0, originally 0-0
 - decidido fora de campo — ASFA AS Douanes de Dakar (2003-06-22): awarded 0-2; abandoned at 0-0 in 65' after attack on referee by ASFA player Laba Camara
-- decidido fora de campo — AS Douanes de Dakar Port Autonome (2003-06-29): awarded 0-2 (on Aug 11), originally 1-1; Port contested the eligibility of René Charles Ndiaye, formerly known as Jean René Charles Ndiaye;
+- decidido fora de campo — AS Douanes de Dakar Port Autonome (2003-06-29): awarded 0-2 (on Aug 11), originally 1-1; Port contested the eligibility of René Charles Ndiaye, formerly known as Jean René Charles Ndiaye; as the license showing that name is unavailable, Douanes will appeal
 
 ### 2003/04
 
@@ -442,10 +444,10 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 - abandonado/suspenso, sem valer — ASC Jaraaf ASEC Ndiambour (2004-01-17): 0-0 abd at 45'; due artificial light; to be replayed
 - decidido fora de campo — ASC Saloum 0-2 AS Douanes de Dakar (2004-06-16): awarded 0-2; abd at 1-2
 - abandonado/suspenso, sem valer — ASC La Linguère ASC HLM (2004-08-01): 0-0 abd at 17' due to rain
-- W.O./pontos para o mandante — ASEC Ndiambour ASC Khombole (2004-08-30): bt
-- W.O./pontos para o visitante — ASC Khombole US Rail (2004-09-06): lt
-- W.O./pontos para o mandante — CSS Richard-Toll ASFA (2004-09-06): bt
-- W.O./pontos para o mandante — Sonacos ASC Jeanne d'Arc (2004-09-29): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASEC Ndiambour ASC Khombole (2004-08-30): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Khombole US Rail (2004-09-06): lt
+- vitória sem placar conhecido (a página diz só quem venceu) — CSS Richard-Toll ASFA (2004-09-06): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — Sonacos ASC Jeanne d'Arc (2004-09-29): bt
 
 ### 2005
 
@@ -463,11 +465,13 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 
 ### 2006
 
+- o CSS Richard-Toll caiu: a página diz que ele terminou em 9º do grupo A com 14 pontos ("source of error not clear"), embora a tabela dê 17 pontos e o 7º lugar; o ASEC Ndiambour, 9º da tabela, ficou
 - não jogado — ASC Yakaar Sonacos (2006-01-04): police dns
 
 ### 2006/07
 
 - 9 jogos com derrota por 0-2 para os dois clubes ("both 0-2 awarded", os dois não foram): entram sem placar, como derrota dos dois; a tabela da página conta os 2 gols sofridos de cada lado, e por isso os gols sofridos de ASC Jeanne d'Arc, ASC HLM, ASC Jaraaf, US Gorée, DUC, Renaissance de Dakar e ASC Yakaar ficam abaixo da tabela; 8 clubes foram excluídos de todas as competições nacionais (ficam na classificação dos grupos) e jogaram o "Tournoi du CCPC", fora do pacote
+- 8 clubes foram excluídos de todas as competições nacionais no meio da temporada (ASC Jaraaf, ASC Jeanne d'Arc, Port Autonome, DUC, ASC Yakaar, Renaissance de Dakar, US Gorée e ASC HLM; Jaraaf, Port, DUC e Yakaar rebaixados pela comissão disciplinar): ficam na classificação dos grupos, sem a marca, porque todos voltam em 2008
 - tabela publicada x jogos — sene07:52: ASC Jeanne d'Arc tabela [16, 5, 5, 6, 18, 21] jogos [16, 5, 5, 6, 18, 19] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — sene07:52: ASC HLM tabela [16, 2, 7, 7, 8, 16] jogos [16, 2, 7, 7, 8, 14] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — sene07:66: ASC Jaraaf tabela [16, 5, 3, 8, 10, 18] jogos [16, 5, 3, 8, 10, 14] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
@@ -506,6 +510,7 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 
 ### 2008
 
+- corrigido — Guédiawaye FC x CNEPS Excellence (None): data desconhecida ("date? - between Aug 12 and 22"): sem data, com a nota (SEN1-007)
 - abandonado/suspenso, sem valer — Sonacos ASC Xam-Xam (2008-07-25): abandoned at 1-1 in 45' due to rain
 - decidido fora de campo — Stade de Mbour Casa Sports (2008-08-04): awarded 2-0; abandoned at 1-1 in 87'; Casa walked off
 - abandonado/suspenso, sem valer — CNEPS Excellence Stade de Mbour (2008-08-31): abandoned at 0-0 in 80' due to rain
@@ -514,6 +519,7 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 
 ### 2009
 
+- a página diz que, "apparently", o CSS Richard-Toll ganhou depois um jogo fora de campo e terminou em 2º do grupo A; a classificação fica com a tabela da página (4º do grupo)
 - decidido fora de campo — Casa Sports Port Autonome (2009-05-17): awarded 2-0; Port and referees dns due to security concerns
 - decidido fora de campo — AS Douanes de Dakar US Ouakam (2009-07-14): awarded 0-2, originally 0-0
 - decidido fora de campo — Guédiawaye FC ASC Jeanne d'Arc (2009-07-19): awarded 0-2, originally 1-0; GFC appealed award
@@ -524,8 +530,8 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 
 ### 2010
 
-- W.O./pontos para o mandante — ASC La Linguère Port Autonome (2010-07-18): bt; by 1 goal
-- W.O./pontos para o mandante — ASC Jeanne d'Arc Stade de Mbour (2010-07-20): bt; by 1 goal
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC La Linguère Port Autonome (2010-07-18): bt; by 1 goal
+- vitória sem placar conhecido (a página diz só quem venceu) — ASC Jeanne d'Arc Stade de Mbour (2010-07-20): bt; by 1 goal
 - decidido fora de campo — ASC Yakaar US Gorée (2010-04-02): awarded 2-0, originally 0-1
 - decidido fora de campo — ASC Jaraaf Casa Sports (2010-06-10): awarded 2-0; not played due to colour clash; Casa did not have a reserve set in time
 - decidido fora de campo — US Ouakam AS Pikine (2010-07-03): awarded 0-2; match abandoned
@@ -546,24 +552,27 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 
 ### 2011/12
 
-- os jogos vêm do ogol (a página da RSSSF só traz as tabelas): os 12 jogos da fase final ("Championship Playoff") estão nas rodadas 1 a 6 do ogol, depois do fim dos grupos (20/05/2012), e vão para a fase final pela data; o ogol dá o nome de hoje ("Mbour Petite Cote") ao Touré Kunda
+- os jogos vêm do ogol (a página da RSSSF só traz as tabelas): os 12 jogos da fase final ("Championship Playoff") estão nas rodadas 1 a 6 do ogol, depois do fim dos grupos (20/05/2012), e vão para a fase final pela data; o ogol dá o nome de hoje ("Mbour Petite Cote") ao Touré Kunda, que é o mesmo clube (D-152 A)
 - ogol: base dos jogos (124 jogos)
 
 ### 2013
 
-- ogol: 208 jogos casados (edição 56439 do ogol, 240 jogos)
+- com o Touré Kunda no mesmo clube do Mbour Petite Côte (D-152 A), os jogos dele casam com o ogol (que já usa o nome de hoje); o placar diferente do DUC x Mbour Petite Côte (RSSSF 1-0, ogol 2-1) fica com a RSSSF, cuja tabela final fecha com os jogos
+- ogol: 239 jogos casados (edição 56439 do ogol, 240 jogos)
+- placar diferente no ogol — DUC x Mbour Petite Côte (2013-01-19): RSSSF 1-0, ogol 2-1; fica o da RSSSF
 - placar diferente no ogol — US Ouakam x ASC La Linguère (2013-01-19): RSSSF 1-1, ogol 0-0; fica o da RSSSF
 - placar diferente no ogol — Guédiawaye FC x Olympique de Ngor (2013-01-26): RSSSF 0-1, ogol 0-2; fica o da RSSSF
 - abandonado/suspenso, sem valer — US Gorée Casa Sports (2013-06-17): abandoned at 1-0
 
 ### 2013/14
 
-- ogol: 156 jogos casados (edição 75429 do ogol, 182 jogos)
+- ogol: 182 jogos casados (edição 75429 do ogol, 182 jogos)
 - placar diferente no ogol — ASC Jaraaf x ASC Niary Tally (2014-03-02): RSSSF 2-3, ogol 1-3; fica o da RSSSF
 - decidido fora de campo — ASC Jaraaf Casa Sports (2014-02-01): awarded 2-0; abandoned at 2-0 in 70' due to crowd trouble
 
 ### 2014/15
 
+- título no confronto direto: AS Douanes e ASC Niary Tally terminaram com 43 pontos, e os Douanes ganharam no confronto direto, com os mesmos 3 pontos e mais gols (6-4)
 - ogol: 180 jogos casados (edição 91995 do ogol, 182 jogos)
 - placar diferente no ogol — ASC La Linguère x Port Autonome (2015-05-02): RSSSF 2-1, ogol 1-0; fica o da RSSSF
 - placar diferente no ogol — ASC Niary Tally x Casa Sports (2015-05-24): RSSSF 0-1, ogol 3-0; fica o da RSSSF
@@ -578,11 +587,13 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 
 ### 2016/17
 
+- a ASC La Linguère (13ª) escapou da queda porque o US Ouakam foi rebaixado como punição pelos incidentes da final da Copa da Liga de 2017 (8 mortos); o Ouakam foi readmitido depois, no recurso à CAS, e jogou a 2017/18
 - ogol: 182 jogos casados (edição 107914 do ogol, 182 jogos)
 - decidido fora de campo — Casa Sports Guédiawaye FC (2017-05-03): awarded 0-3; match forbidden by local authorities
 
 ### 2017/18
 
+- 15 clubes: o US Ouakam, rebaixado à força em 2016/17, foi readmitido no recurso à CAS (a página dá a notícia depois da 8ª rodada)
 - ogol: 210 jogos casados (edição 125370 do ogol, 210 jogos)
 - decidido fora de campo — Stade de Mbour US Ouakam (2018-06-10): awarded 0-3, Stade Mbour forfeited
 
@@ -629,10 +640,6 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 ### 2025/26
 
 - ogol: 240 jogos casados (edição 207598 do ogol, 240 jogos)
-- tabela publicada x jogos — sene2026:28: Guédiawaye FC tabela [30, 7, 8, 15, 29, 34] jogos [30, 7, 8, 15, 28, 34] — a Wikipédia traz [21, 6, 5, 10, 21, 23]
-- tabela publicada x jogos — sene2026:28: Sonacos tabela [30, 4, 13, 13, 18, 39] jogos [30, 4, 13, 13, 18, 38] — a Wikipédia traz [21, 3, 8, 10, 13, 31]
-- provável jogo da diferença: Guédiawaye FC 0-2 Sonacos (2025-11-30, sene2026:102); com 1-2 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
-- provável jogo da diferença: Sonacos 0-3 Guédiawaye FC (2026-03-26, sene2026:289); com 0-4 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
-- decidido fora de campo — Guédiawaye FC 1-2 Sonacos (2025-11-30): abandoned at 1-2 in injury time due to crowd trouble; initially awarded 0-2; on appeal the original result stood
+- corrigido — Guédiawaye FC x Sonacos (2025-11-30): "initially awarded 0-2; on appeal the original result stood": vale o 1-2 de campo (a tabela da página fecha com ele: Guédiawaye 29 gols pró, Sonacos 39 contra); SEN1-005
 - decidido fora de campo — AS Pikine 0-0 ASC HLM (2026-02-15): awarded 2-0; originally 0-0, HLM included six amateur players on the match sheet whereas only two are allowed
 

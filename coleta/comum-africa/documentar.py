@@ -35,18 +35,20 @@ PAIS: dict[str, str] = {"egy-1": "egy", "mar-1": "mar", "tun-1": "tun", "alg-1":
 # COMECE-AQUI.md)
 PENDENCIAS: dict[str, list[str]] = {
     "egy-1": [
-        "1948/49 a 1963/64 sem jogos (nenhuma fonte pública tem): só a tabela final, e a final ou o desempate do título quando "
-        "a página da RSSSF traz (1948/49, 1957/58, 1962/63, 1963/64, 1975/76). As listas \"Results Ahly\" (só os jogos do "
-        "Al-Ahly, sem data nem mando) ficaram de fora. Fonte que resolveria: o site do Dr. Tarek Said (drtareksaid.net, "
-        "arquivado) ou jornais egípcios da época.",
+        "1948/49 a 1963/64 sem jogos (nenhuma fonte pública tem): só a tabela final, e a final ou o desempate do "
+        "título quando a página da RSSSF traz (1948/49, 1957/58, 1962/63, 1963/64, 1975/76). As listas \"Results Ahly\""
+        " (só os jogos do Al-Ahly, sem data nem mando) ficaram de fora. Fonte que resolveria: o site do Dr. Tarek "
+        "Said (drtareksaid.net, arquivado) ou jornais egípcios da época.",
         "1954/55, 1971/72 e 1973/74 (não terminadas): nenhuma fonte tem jogos nem tabela; entram só com a observação.",
-        "Autores dos gols só onde a RSSSF traz (1998/99 a 2006/07, nem sempre a temporada inteira); de 2007/08 em diante a "
-        "página não tem autores e a ESPN não cobre a liga. Fonte que resolveria: o ogol jogo a jogo (página de cada partida).",
-        "Divergências entre a tabela da RSSSF e os jogos do ogol sem terceira fonte (1979/80, 1980/81) e as que a Wikipédia "
-        "confirma a tabela (1977/78 Zamalek, 1991/92 Damanhour 0-0 Zamalek = 1-2?, 2010/11): o jogo provável está no "
-        "relatório; nenhum placar foi mudado.",
+        "Autores dos gols só onde a RSSSF traz (1998/99 a 2006/07, nem sempre a temporada inteira); de 2007/08 em "
+        "diante a página não tem autores e a ESPN não cobre a liga. Fonte que resolveria: o ogol jogo a jogo (página "
+        "de cada partida).",
+        "Divergências entre a tabela da RSSSF e os jogos do ogol sem terceira fonte (1979/80, 1980/81) e as que a "
+        "Wikipédia confirma a tabela (1977/78 Zamalek, 1991/92 Damanhour 0-0 Zamalek = 1-2?, 2010/11): o jogo "
+        "provável está no relatório; nenhum placar foi mudado.",
         "Identidade a conferir: o \"Sohag Railways\" de 2000/01 e o \"Sohag\" de 2001/02 entraram como um clube só; o "
         "Al-Shourta de 1975/76 entrou como Ittihad El-Shorta; o \"Suez Club\" do ogol é o Ittihad Suez só em 1965/66.",
+        "Revisão de 24/12: EGY1-001, EGY1-008 e RC5-123 feitos.",
     ],
     "mar-1": [
         "Era colonial (1915/16 a 1954/55): 9 anos sem página da RSSSF (só o campeão); nos outros, jogos incompletos (ligas "
@@ -66,24 +68,27 @@ PENDENCIAS: dict[str, list[str]] = {
         "(erro da lista; avisar a RSSSF?).",
     ],
     "tun-1": [
-        "Era colonial (1907 a 1954/55): só 9 anos têm jogos na RSSSF, e só a final ou o mata-mata (1949/50: os resultados "
-        "conhecidos); os outros, só o campeão. 1951/52 (abandonado) tem só a tabela do abandono. Fonte que resolveria: os "
-        "jornais da época (La Dépêche tunisienne, Le Petit Matin) na Gallica (BnF).",
-        "1955/56 a 1995/96: só a tabela final (lista de tabelas finais da RSSSF), fora os anos da tabela de confrontos "
-        "(1968/69, 1970/71, 1977/78, 1980/81, 1982/83 e 1987/88 a 1995/96), que não têm data nem rodada, 1962/63 (tabela de "
-        "resultados da Wikipédia fr, que cita o kawarji.com; D-61) e 1986/87 (resultados das rodadas 13 a 26 da RSSSF). O "
-        "ogol só tem jogos de 2005/06 em diante.",
-        "Wikipédia fr com a tabela de resultados e sem fonte que se confira (ficam só com a tabela final, pela leitura estrita da D-61, 10/12): 1981/82, 1983/84, "
-        "1984/85 e 1985/86 citam páginas da RSSSF que não existem (tun82, tun84, tun85, tun86 dão 404); 1955/56 e 1956/57 "
-        "não citam fonte; 1986/87 cita a tun87, que só tem as rodadas 13 a 26.",
-        "Tabelas de confrontos que não fecham com a tabela final da página: um par de jogos em 1968/69, 1977/78, 1980/81, "
-        "1982/83, 1987/88 a 1990/91 e 1993/94; 1994/95 em 13 dos 14 clubes. Sem terceira fonte; nenhum placar mudado (jogo "
-        "provável no relatório).",
-        "Autores dos gols quase só em 2004/05 e 2010/11 (a RSSSF da Tunísia quase não traz) e nenhum cartão. Fonte que "
-        "resolveria: o ogol jogo a jogo (2005/06 em diante).",
-        "Identidade a conferir: Railway Sports de Sfax (colonial) = Sfax Railways Sports; US Ferryville = USM Bourguiba; "
-        "Olympique Tunis = US Musulmane Olympique; \"ES\" de 1949/50 lido como Espérance de Tunis.",
-        "1909/10: a Wikipédia dá um título ao Racing Club de Tunis; a RSSSF diz que não houve campeonato (ficou de fora).",
+        "Era colonial (1907 a 1954/55): só 9 anos têm jogos na RSSSF, e só a final ou o mata-mata (1949/50: os "
+        "resultados conhecidos); os outros, só o campeão. 1951/52 (abandonado) tem só a tabela do abandono. Fonte que"
+        " resolveria: os jornais da época (La Dépêche tunisienne, Le Petit Matin) na Gallica (BnF).",
+        "1955/56 a 1995/96: só a tabela final (lista de tabelas finais da RSSSF), fora os anos da tabela de "
+        "confrontos (1968/69, 1970/71, 1977/78, 1980/81, 1982/83 e 1987/88 a 1995/96), que não têm data nem rodada, "
+        "1962/63 (tabela de resultados da Wikipédia fr, que cita o kawarji.com; D-61) e 1986/87 (resultados das "
+        "rodadas 13 a 26 da RSSSF). O ogol só tem jogos de 2005/06 em diante.",
+        "Wikipédia fr com a tabela de resultados e sem fonte que se confira (ficam só com a tabela final, pela "
+        "leitura estrita da D-61, 10/12): 1981/82, 1983/84, 1984/85 e 1985/86 citam páginas da RSSSF que não existem "
+        "(tun82, tun84, tun85, tun86 dão 404); 1955/56 e 1956/57 não citam fonte; 1986/87 cita a tun87, que só tem as"
+        " rodadas 13 a 26.",
+        "Tabelas de confrontos que não fecham com a tabela final da página: um par de jogos em 1968/69, 1977/78, "
+        "1980/81, 1982/83, 1987/88 a 1990/91 e 1993/94; 1994/95 em 13 dos 14 clubes. Sem terceira fonte; nenhum "
+        "placar mudado (jogo provável no relatório).",
+        "Autores dos gols quase só em 2004/05 e 2010/11 (a RSSSF da Tunísia quase não traz) e nenhum cartão. Fonte "
+        "que resolveria: o ogol jogo a jogo (2005/06 em diante).",
+        "Identidade a conferir: Railway Sports de Sfax (colonial) = Sfax Railways Sports; US Ferryville = USM "
+        "Bourguiba; Olympique Tunis = US Musulmane Olympique; \"ES\" de 1949/50 lido como Espérance de Tunis.",
+        "1909/10: a Wikipédia dá um título ao Racing Club de Tunis; a RSSSF diz que não houve campeonato (ficou de "
+        "fora).",
+        "Revisão de 24/12: RC5-080 e RC5-122 feitos.",
     ],
     "alg-1": [
         "1964/65 a 1998/99: a lista de jogos da RSSSF não fecha com a tabela da mesma página em vários clubes por ano "
@@ -130,32 +135,38 @@ PENDENCIAS: dict[str, list[str]] = {
         "United.",
     ],
     "gha-1": [
-        "1958 a 1996/97: só a tabela final (lista de tabelas finais até 1987; página do ano de 1989/90 a 1996/97); 1988/89 "
-        "só o campeão (\"Final table missing\"); 1989/90 só posição, jogos e pontos. 1997/98 e 2006/07: parte dos jogos; "
-        "2011/12: só a tabela. O ogol só tem jogos de 2008/09 a 2010/11 e de 2015 em diante. Fonte que resolveria: jornais "
-        "ganeses (Daily Graphic) ou o arquivo da GFA.",
+        "1958 a 1996/97: só a tabela final (lista de tabelas finais até 1987; página do ano de 1989/90 a 1996/97); "
+        "1988/89 só o campeão (\"Final table missing\"); 1989/90 só posição, jogos e pontos. 1997/98 e 2006/07: parte "
+        "dos jogos; 2011/12: só a tabela. O ogol só tem jogos de 2008/09 a 2010/11 e de 2015 em diante. Fonte que "
+        "resolveria: jornais ganeses (Daily Graphic) ou o arquivo da GFA.",
         "2010/11: os jogos do ogol não fecham com a tabela da RSSSF em sete clubes; nenhum placar mudado.",
         "Rebaixamento marcado onde a tabela ou a nota diz; em vários anos dos 1960 e 1970 a lista não diz.",
         "Autores dos gols quase nenhum; artilheiros e cartões, nenhum.",
-        "Identidade a conferir: Ashanti Gold = Goldfields; Ebusua Dwarfs = Mysterious Dwarfs; Swedru All Blacks = Gamba All "
-        "Blacks; Wa All Stars = All Stars (2007-2011); Holy Stars de Techiman (1986) x Basake Holy Stars (2024/25).",
+        "Identidade a conferir: Ashanti Gold = Goldfields; Ebusua Dwarfs = Mysterious Dwarfs; Swedru All Blacks = "
+        "Gamba All Blacks; Wa All Stars = All Stars (2007-2011); Holy Stars de Techiman (1986) x Basake Holy Stars "
+        "(2024/25).",
+        "Revisão de 24/12: RC5-085 e RC5-121 feitos (datas de 2004/05). Fica: na final de 2004/05 o texto dos gols "
+        "traz o começo da escalação, e o gol de Prince Tagoe não entra com autor.",
     ],
     "cmr-1": [
-        "1961 a 1998: só o campeão (1961 a 1977/78, 1984/85, 1986/87 e 1992), só os primeiros colocados ou só posição, "
-        "jogos e pontos (1978/79 a 1985/86, 1993 e 1996) ou só a tabela final (os outros anos); 1987/88, 1999 e 2000: "
-        "parte dos jogos. Fonte que resolveria: jornais camaroneses (Cameroon Tribune) ou o arquivo da FECAFOOT.",
-        "2010/11: a RSSSF só traz a tabela; os jogos vêm do ogol, que junta o Union e o Caïman Douala num clube só (os "
-        "jogos dos dois ficam de fora).",
-        "2001: a classificação é a tabela oficial da FECAFOOT, que não fecha com os jogos (a página traz também a tabela "
-        "pelos resultados conhecidos).",
-        "Autores dos gols só em 2004 e 2005; artilheiros só desses dois anos; cartões, nenhum. Fonte que resolveria: o "
-        "ogol jogo a jogo (2005 em diante, fora 2013 a 2016).",
-        "Identidade a conferir: os dois Aigle Royal (\"Aigle\" sozinho até 2004 = o do Moungo, de Nkongsamba; de 2005 a "
-        "2023 = o da Menoua, de Dschang; 2024/25 = o do Moungo); PWD Bamenda x PWD Kumba; Unisport du Haut-Nkam = "
+        "1961 a 1998: só o campeão (1961 a 1977/78, 1984/85, 1986/87 e 1992), só os primeiros colocados ou só "
+        "posição, jogos e pontos (1978/79 a 1985/86, 1993 e 1996) ou só a tabela final (os outros anos); 1987/88, "
+        "1999 e 2000: parte dos jogos. Fonte que resolveria: jornais camaroneses (Cameroon Tribune) ou o arquivo da "
+        "FECAFOOT.",
+        "2010/11: a RSSSF só traz a tabela; os jogos vêm do ogol, que junta o Union e o Caïman Douala num clube só "
+        "(os jogos dos dois ficam de fora).",
+        "2001: a classificação é a tabela oficial da FECAFOOT, que não fecha com os jogos (a página traz também a "
+        "tabela pelos resultados conhecidos).",
+        "Autores dos gols só em 2004 e 2005; artilheiros só desses dois anos; cartões, nenhum. Fonte que resolveria: "
+        "o ogol jogo a jogo (2005 em diante, fora 2013 a 2016).",
+        "Identidade a conferir: os dois Aigle Royal (\"Aigle\" sozinho até 2004 = o do Moungo, de Nkongsamba; de 2005 a"
+        " 2023 = o da Menoua, de Dschang; 2024/25 = o do Moungo); PWD Bamenda x PWD Kumba; Unisport du Haut-Nkam = "
         "Unisport de Bafang. O Botafogo de Buéa (2004) e o de Douala (2015-2016) são dois clubes (D-66 b).",
-        "Datas de 2017 (33 jogos) e 2018 (12) diferentes no ogol: fica a RSSSF (CMR1-004). A única 3ª fonte achada (a "
-        "Wikipédia en de 2017, Union Douala 3-3 YOSA em 22/03) dá a data da RSSSF; o worldfootball.net recusa o acesso. "
-        "Fonte que resolveria: o Cameroon Tribune ou a FECAFOOT.",
+        "Datas de 2017 (33 jogos) e 2018 (12) diferentes no ogol: fica a RSSSF (CMR1-004). A única 3ª fonte achada (a"
+        " Wikipédia en de 2017, Union Douala 3-3 YOSA em 22/03) dá a data da RSSSF; o worldfootball.net recusa o "
+        "acesso. Fonte que resolveria: o Cameroon Tribune ou a FECAFOOT.",
+        "Revisão de 24/12: RC5-125 feito (2001: Unisport com -3; os pontos de Coton Sport e Olympic Mvolyé pelos "
+        "jogos, com a tabela oficial na observação). Fica o CMR1-004.",
     ],
     "tan-1": [
         "1965 a 1998: só o campeão (1966 a 1982 e 1990 a 1995), só os primeiros colocados (1965, 1983, 1995/96) ou só a "
@@ -187,19 +198,21 @@ PENDENCIAS: dict[str, list[str]] = {
         "Huambo = Estrela Vermelha = Mambroa.",
     ],
     "cod-1": [
-        "1964 a 1997 (a era da copa): só o campeão e o vice em 21 edições (a RSSSF não tem página); nas outras, só os jogos "
-        "da fase nacional que a página traz (a final, o mini-grupo, às vezes as rodadas de qualificação). 1990: tabela sem "
-        "gols. Fonte que resolveria: jornais de Kinshasa (Elima, Salongo) ou o arquivo da FECOFA/LINAFOOT.",
+        "1964 a 1997 (a era da copa): só o campeão e o vice em 21 edições (a RSSSF não tem página); nas outras, só os"
+        " jogos da fase nacional que a página traz (a final, o mini-grupo, às vezes as rodadas de qualificação). "
+        "1990: tabela sem gols. Fonte que resolveria: jornais de Kinshasa (Elima, Salongo) ou o arquivo da "
+        "FECOFA/LINAFOOT.",
         "1998 a 2010: a fase nacional da LINAFOOT com parte dos jogos (\"known results\"); 1999 e 2001 marcados como "
         "jogos incompletos; nos outros anos as linhas que não fecham ficam no relatório.",
         "Rebaixamento só onde a tabela marca; a LINAFOOT mudou de formato e de número de clubes quase todo ano.",
-        "Autores dos gols em poucos jogos; cartões, nenhum. O ogol só tem jogos de 2017/18 em diante. Artilheiros só de "
-        "2003, 2006/07, 2007/08, 2013 e 2015/16 (a lista da Wikipédia fr onde ela se confirma: a RSSSF dá o mesmo ou a linha "
-        "cita fonte); nas outras temporadas a fr não cita fonte ou a RSSSF dá outro (2004, 2005), e o 2000 da fr é o da "
-        "liga de Kinshasa.",
+        "Autores dos gols em poucos jogos; cartões, nenhum. O ogol só tem jogos de 2017/18 em diante. Artilheiros só "
+        "de 2003, 2006/07, 2007/08, 2013 e 2015/16 (a lista da Wikipédia fr onde ela se confirma: a RSSSF dá o mesmo "
+        "ou a linha cita fonte); nas outras temporadas a fr não cita fonte ou a RSSSF dá outro (2004, 2005), e o 2000"
+        " da fr é o da liga de Kinshasa.",
         "Identidade a conferir: TP Mazembe = TP Englebert; DC Motema Pembe = CS Imana; AS Dragons = AS Bilima; US "
-        "Tshinkunku = Union Saint-Gilloise; Tshipepele = FC Renaissance de Kananga; FC Tshisekedi Kasalu = FC Tshikas; "
-        "o FC e o OC Renaissance du Congo separados.",
+        "Tshinkunku = Union Saint-Gilloise; Tshipepele = FC Renaissance de Kananga; FC Tshisekedi Kasalu = FC "
+        "Tshikas; o FC e o OC Renaissance du Congo separados.",
+        "Revisão de 24/12: RC5-080, RC5-122, RC5-124 e COD1-009 feitos (saiu o artilheiro de 1988, sem 2ª fonte).",
     ],
     "sdn-1": [
         "2026: título decidido fora de campo. A RSSSF dá o Al-Merreikh (clássico de 10/06 dado 2-0 em 13/07); o comitê de "
@@ -231,144 +244,190 @@ PENDENCIAS: dict[str, list[str]] = {
         "página da RSSSF traz (9 temporadas, de 1998/99 a 2021/22).",
     ],
     "civ-1": [
-        "1960 a 1996: quase só o campeão da RSSSF (o vice só em 1976); a tabela final de 1981 e 1991, a da fase final "
-        "(\"Super Division\") de 1994 e 1995 e a final de 1963/64 e de 1984. 1986/87 só com a última rodada e a tabela de "
-        "pontos; 1987/88 só com duas rodadas (a classificação fica só com o campeão). Fonte que resolveria: o jornal "
-        "Fraternité Matin (Abidjan) ou o arquivo da FIF.",
+        "1960 a 1996: quase só o campeão da RSSSF (o vice só em 1976); a tabela final de 1981 e 1991, a da fase final"
+        " (\"Super Division\") de 1994 e 1995 e a final de 1963/64 e de 1984. 1986/87 só com a última rodada e a tabela"
+        " de pontos; 1987/88 só com duas rodadas (a classificação fica só com o campeão). Fonte que resolveria: o "
+        "jornal Fraternité Matin (Abidjan) ou o arquivo da FIF.",
         "1997 e 1999: os grupos da 1ª fase só têm pontos e saldo (ou só a ordem): os clubes fora da \"Super Division\" "
-        "ficam na ordem calculada com os jogos; os rebaixados vêm da página. 2011 e 2012: só as tabelas (1ª fase, grupo "
-        "do título e grupo do rebaixamento).",
-        "Divergências sem terceira fonte (o placar fica o da página; o jogo provável está no relatório): 1999 (Korhogo x "
-        "Bassam), 2000 (Alliance; a própria página duvida do SOA 4-4 Alliance), 2003 (ASEC x SOA), 2005 (Stade e "
-        "Stella). 2006: os 5 gols descontados do Africa Sports só estão na tabela.",
+        "ficam na ordem dos grupos da página (CIV1-004); os rebaixados vêm da página. 2011 e 2012: os jogos vêm do "
+        "Soccerway (105 e 106, incompletos; CIV1-023); a classificação é a das tabelas.",
+        "Divergências sem terceira fonte (o placar fica o da página; o jogo provável está no relatório): 1999 "
+        "(Korhogo x Bassam), 2000 (Alliance; a própria página duvida do SOA 4-4 Alliance), 2003 (ASEC x SOA), 2005 "
+        "(Stade e Stella). 2006: os 5 gols descontados do Africa Sports só estão na tabela.",
         "W.O. com dois placares (1998 a 2016: 2-0 ou 3-0 para o vencedor e 0-5 contra o perdedor): o jogo fica com o "
         "placar do vencedor; os 0-5 estão na observação e na conferência.",
-        "Autores dos gols só na fase final de 1999 e em 2008 (parte de 2009); cartões, nenhum. Nos nomes dos jogadores, o "
-        "apóstrofo vira espaço (\"N Da Kouadio\"), como no mli-1. Artilheiros em 15 temporadas (1992 a 2011), onde a "
-        "lista da RSSSF ou a página da temporada confere com a Wikipédia; as outras linhas da Wikipédia ficaram de fora. "
-        "O ogol e a ESPN não têm a liga.",
+        "Autores dos gols só na fase final de 1999 e em 2008 (parte de 2009); cartões, nenhum. Os nomes dos jogadores"
+        " levam o apóstrofo (\"N'Da Kouadio\", CIV1-015). Artilheiros em 15 temporadas (1992 a 2011), onde a lista da "
+        "RSSSF ou a página da temporada confere com a Wikipédia; as outras linhas da Wikipédia ficaram de fora. O "
+        "ogol e a ESPN não têm a liga.",
         "Identidade a conferir: USC Bassam = Onze Frères (campeão de 1960 e 1961); o \"ASI Abengourou Issia-Wazzi\" de "
         "1991 e 1993 entrou como AS Indenié; \"San Pedro\" até 2014 é o Séwé Sport e depois o FC San-Pédro; \"Bouaké\" "
         "até 2013 é o ASC Bouaké (o Alliance em 1998, pela tabela) e depois o Bouaké FC; AS Dibo e Lazer sem cidade.",
+        "Revisão de 24/12 (CIV1-001 a 023): feita, menos o CIV1-013 (datas de 9 jogos de 2017/18, 2019/20 e 2024/25 e"
+        " o mando de Issia x Stella de 2008 diferentes no Soccerway; fica a RSSSF até uma 3ª fonte). Faltam jogos: "
+        "1999, 9 da 1ª fase; 2011, 9 da 1ª fase e os 6 do grupo do rebaixamento; 2012, 14 da 1ª fase. 2012, grupo A: "
+        "não se sabe que jogos do Africa Sports e do EF Yéo Martial foram dados por 0-5 (ficam com o placar de "
+        "campo).",
     ],
     "lby-1": [
-        "Edições sem jogos: 1988/89 a 1990/91, 1994/95, 1995/96 e 1997/98 (só o campeão da lista da RSSSF); 1987/88 só "
-        "com as 3 primeiras rodadas (a classificação fica só com o campeão); 1993/94 e 1996/97 só com o jogo do título (a "
-        "classificação é a das tabelas dos grupos); 1998/99 só com a rodada 10 e 2000 só com parte das rodadas (as tabelas "
-        "dão a classificação). Fonte que resolveria: o arquivo da federação líbia (LFF) ou jornais de Trípoli e Benghazi.",
-        "1992/93: os jogos vêm da tabela de confrontos da página (sem datas, 10 células em branco), que não fecha com a "
-        "tabela final em nenhum clube; sem outra fonte, fica a tabela de confrontos.",
-        "2025/26: os jogos vêm do ogol (a RSSSF só tem as tabelas); 5 jogos sem placar no ogol (\"ANU\", \"DA\") e alguns "
-        "placares diferentes da tabela da RSSSF.",
+        "Edições sem jogos: 1988/89 a 1990/91, 1994/95, 1995/96 e 1997/98 (só o campeão da lista da RSSSF); 1987/88 "
+        "só com as 3 primeiras rodadas (a classificação fica só com o campeão); 1993/94 e 1996/97 só com o jogo do "
+        "título (a classificação é a das tabelas dos grupos); 1998/99 só com a rodada 10 e 2000 só com parte das "
+        "rodadas (as tabelas dão a classificação). Fonte que resolveria: o arquivo da federação líbia (LFF) ou "
+        "jornais de Trípoli e Benghazi.",
+        "1992/93: os jogos vêm da tabela de confrontos da página (sem datas, 10 células em branco), que não fecha com"
+        " a tabela final em nenhum clube; sem outra fonte, fica a tabela de confrontos.",
+        "2025/26: os jogos vêm do ogol (a RSSSF só tem as tabelas); 5 jogos sem placar no ogol (\"ANU\", \"DA\") e alguns"
+        " placares diferentes da tabela da RSSSF.",
         "Divergências pequenas sem terceira fonte de jogos (a tabela da Wikipédia en confirma a da RSSSF): 1968/69 "
-        "(Darnes), 1983/84 (Al-Dhahra e Darnes), 2002/03 (Al-Tersana e Al-Dhahra, um gol), 2003/04 (Al-Akhdar, um gol). "
-        "Mando repetido na página em alguns pares (2000, 2003/04, 2008/09, 2017/18, 2021/22): não muda a tabela.",
-        "2005/06: dois clubes da 2ª divisão (Al-Soukour e Al-Harati) jogaram o grupo de acesso e rebaixamento e entram na "
-        "classificação. 2007/08: a repescagem com clubes da 2ª divisão ficou fora. 1978/79: sem campeão (RSSSF); a "
-        "Wikipédia dá o Darnes por votação da LFF (decisão do Guilherme, 16/12).",
-        "Autores dos gols quase só nos jogos do título (as páginas não trazem); cartões, nenhum; artilheiros, nenhum "
-        "conferido. O ogol só tem jogos de 2009/10 e de 2020/21 em diante (conferência e, em 2025/26, a base).",
+        "(Darnes), 1983/84 (Al-Dhahra e Darnes), 2002/03 (Al-Tersana e Al-Dhahra, um gol), 2003/04 (Al-Akhdar, um "
+        "gol). Mando repetido na página em alguns pares (2000, 2003/04, 2008/09, 2017/18, 2021/22): não muda a "
+        "tabela.",
+        "2005/06: dois clubes da 2ª divisão (Al-Soukour e Al-Harati) jogaram o grupo de acesso e rebaixamento: os "
+        "jogos ficam na fase e os dois ficam fora da classificação (LBY1-004). 2007/08: a repescagem com clubes da 2ª"
+        " divisão ficou fora. 1978/79: sem campeão (RSSSF); a Wikipédia dá o Darnes por votação da LFF (decisão do "
+        "Guilherme, 16/12).",
+        "Autores dos gols quase só nos jogos do título (as páginas não trazem); cartões, nenhum; artilheiros só em "
+        "2003/04 e 2008/09 (duas fontes, D-75). O ogol só tem jogos de 2009/10 e de 2020/21 em diante (conferência e,"
+        " em 2025/26, a base).",
         "Identidade a conferir: \"Al-Ahli\" sozinho é o de Trípoli ou o de Benghazi pela tabela do ano (1998/99: "
-        "Benghazi; 2001/02 a 2004/05: Trípoli); Al-Shurta = Ittihad Al-Shurta = Polic; Al-Ittihad Al-Askari = Military "
-        "Union (ogol); Al-Bashaer (1982/83) e Al-Bashayer (2023/24) ficaram separados; Al-Wiffak de Benghazi (1998/99) e "
-        "Al-Wifaq de Sabratha separados; Al-Tahra (2001/02, \"[Tarhurah?]\") e Al-Thahra (2021/22) separados.",
+        "Benghazi; 2001/02 a 2004/05: Trípoli); Al-Shurta = Ittihad Al-Shurta = Polic; Al-Ittihad Al-Askari = "
+        "Military Union (ogol); Al-Bashaer (1982/83) e Al-Bashayer (2023/24) ficaram separados; Al-Wiffak de Benghazi"
+        " (1998/99) e Al-Wifaq de Sabratha separados; Al-Tahra (2001/02, \"[Tarhurah?]\") e Al-Thahra (2021/22) "
+        "separados.",
+        "Revisão de 24/12 (LBY1-001 a 020): feita. Ficam: os artilheiros de 2007/08 e 2009/10 só nas Wikipédias en e "
+        "fr (mesma linhagem; a en de 2009/10 se contradiz); 2024/25: pela D-02, o Al-Bashayer (rebaixado no "
+        "Relegation Playoff) fica acima do Khaleej Surt; 2025/26: Al-Madina, Al-Khums, Al-Qadisiyah, Al-Ta'awon, "
+        "Darnes, Swihli e Ittihad ainda não fecham com a tabela (placares do ogol, sem 3ª fonte); 2009/10: o Al-Ahli "
+        "de Trípoli (desclassificado) segue calculado e sem marca. Fonte nova: o Soccerway (2010/11, 104 jogos; "
+        "2025/26, 5).",
     ],
     "cgo-1": [
-        "Edições sem jogos: 1961 a 1977/78 (fora 1976, só a final) e 1995 a 1997 (só o campeão e o vice da lista; o 3º de "
-        "1967 a 1977/78); 1979 a 1991: só a classificação final com os pontos (os jogos de 1982/83, 1988, 1989 e 1991 em "
-        "parte). Fonte que resolveria: o blog gabiotahotaho (fonte das páginas da RSSSF dos anos 1980), o arquivo da "
-        "FECOFOOT ou o jornal La Semaine Africaine.",
-        "Jogos incompletos (a página não traz todos): 2000, 2002, 2003, 2008, 2009 (um jogo), 2011 e 2012 (as poules só "
-        "com as tabelas). 1994: abandonado; o torneio de copa da mesma página fica fora.",
-        "Cada página traz também a liga de Brazzaville (LIFOBRA), as ligas regionais, a copa e as repescagens: o trecho do "
-        "campeonato nacional vai com as linhas de cada página (edicoes._TRECHO); conferir quando a RSSSF mudar a página.",
-        "Autores dos gols em parte dos jogos (sobretudo nas finais); cartões, nenhum; artilheiros, nenhum conferido. O ogol "
-        "não tem a liga; a Wikipédia en só tem a lista de campeões.",
-        "Identidade a conferir: AS Kondzo (2006 a 2012) e FC Kondzo (2013 em diante) separados; Elecsport de Bouansa e de "
-        "Nkayi separados; V.Club Mokanda = Victoria Club = Vita Club; CS La Mancha = Manchester; Tongo FC = FC Jambon; "
-        "\"Olympic\" sozinho é o de Nkayi (2002, 2003) ou o de Mouyondzi (2008); o \"CARA\" de 2002 é o de Djambala.",
+        "Edições sem jogos: 1961 a 1977/78 (fora 1976, só a final) e 1995 a 1997 (só o campeão e o vice da lista; o "
+        "3º de 1967 a 1977/78); 1979 a 1991: só a classificação final com os pontos (os jogos de 1982/83, 1988, 1989 "
+        "e 1991 em parte). Fonte que resolveria: o blog gabiotahotaho (fonte das páginas da RSSSF dos anos 1980), o "
+        "arquivo da FECOFOOT ou o jornal La Semaine Africaine.",
+        "Jogos incompletos (a página não traz todos): 2000, 2002, 2003, 2008, 2009 (um jogo), 2011 e 2012 (as poules "
+        "com os jogos do Soccerway, incompletos). 1994: abandonado; o torneio de copa da mesma página fica fora.",
+        "Cada página traz também a liga de Brazzaville (LIFOBRA), as ligas regionais, a copa e as repescagens: o "
+        "trecho do campeonato nacional vai com as linhas de cada página (edicoes._TRECHO); conferir quando a RSSSF "
+        "mudar a página.",
+        "Autores dos gols em parte dos jogos (sobretudo nas finais); cartões, nenhum; artilheiros em 16 temporadas "
+        "(duas fontes, D-75). O ogol não tem a liga; a Wikipédia en só tem a lista de campeões.",
+        "Identidade a conferir: AS Kondzo (2006 a 2012) = FC Kondzo (2013 em diante), D-103; Elecsport de Bouansa e "
+        "de Nkayi separados; V.Club Mokanda = Victoria Club = Vita Club; CS La Mancha = Manchester; Tongo FC = FC "
+        "Jambon; \"Olympic\" sozinho é o de Nkayi (2002, 2003) ou o de Mouyondzi (2008); o \"CARA\" de 2002 é o de "
+        "Djambala.",
+        "Revisão de 24/12 (CGO1-001 a 027): feita (o CGO1-017 fica como está, pela D-104 b). Ficam: 2011, Pigeon Vert"
+        " (o Soccerway tem 2 empates, a RSSSF 1); 2009: autores sem o lado (\"Botalé 26, Mandé 48\", \"Rudy Guelord "
+        "Bhebey Ndey 28\") só no texto dos gols; 2004: os 4 clubes de Brazzaville \"assumed\" fora da classificação; as "
+        "103 datas e os 13 mandos diferentes do Soccerway ficam como na RSSSF. 2025: aviso \"não reconhecido pela "
+        "FECOFOOT, CAF e FIFA\" (D-105). Fontes novas: o Soccerway (2011 e 2012) e 14 artigos da Wikipédia fr.",
     ],
     "zam-1": [
         "1962 a 1998 (fora 1972): poucos jogos (\"Known results\"), só a tabela final (1979, 1984, 1985, 1987, 1991, "
-        "1993 a 1995) ou só a ordem dos primeiros; 1992 e 1996 sem página (só o campeão). Fonte que resolveria: o Times of "
-        "Zambia e o Zambia Daily Mail, ou o arquivo da FAZ.",
-        "1972, 1999, 2000 e 2001: jogos incompletos (1999 com muitos jogos sem resultado; a classificação é a \"Last Table "
-        "Known\"). 2006: o Nkwazi não fecha com a tabela por um gol.",
+        "1993 a 1995) ou só a ordem dos primeiros; 1992 e 1996 sem página (só o campeão). Fonte que resolveria: o "
+        "Times of Zambia e o Zambia Daily Mail, ou o arquivo da FAZ.",
+        "1972, 1999, 2000 e 2001: jogos incompletos (1999 com muitos jogos sem resultado; a classificação é a \"Last "
+        "Table Known\"). 2006: o Nkwazi não fecha com a tabela por um gol.",
         "Mando repetido na própria página em 1972 e 1999 (a página lista assim; não muda a tabela).",
-        "Autores dos gols em boa parte dos jogos de 2000 em diante; cartões, nenhum. A lista da RSSSF não tem vice (sai da "
-        "tabela). O ogol não tem a liga; a Wikipédia en dá os campeões por clube (65 de 65 iguais).",
-        "Identidade a conferir: Nkana = Nkana Red Devils = Rhokana United; Green Buffaloes = Zambia Army; City of Lusaka e "
-        "Lusaka City Council separados; o \"Dynamos\" de 1993 é o Power Dynamos (o Lusaka Dynamos subiu para 1994).",
+        "Autores dos gols em boa parte dos jogos de 2000 em diante; cartões, nenhum. A lista da RSSSF não tem vice: "
+        "sai da tabela e, nas edições antigas sem tabela, só onde a página dá o 2º (ZAM1-001). O ogol não tem a liga;"
+        " a Wikipédia en dá os campeões por clube (65 de 65 iguais).",
+        "Identidade a conferir: Nkana = Nkana Red Devils = Rhokana United; Green Buffaloes = Zambia Army; City of "
+        "Lusaka e Lusaka City Council separados; o \"Dynamos\" de 1993 é o Power Dynamos (o Lusaka Dynamos subiu para "
+        "1994).",
+        "Revisão de 24/12 (ZAM1-001 a 028): feita. Ficam: 2000 e 2001 conferidas com a Final Table, com 16 e 15 "
+        "linhas divergentes (faltam 2 e 3 jogos na página e há placares que não fecham; a página avisa); 2013 com a "
+        "ordem da RSSSF (Red Arrows, 47, acima do Zanaco, 49), com nota.",
     ],
     "gui-1": [
-        "1965 a 1996 (fora 1968/69 e 1992): só o campeão (a RSSSF não tem página do ano; 1968/69 só com a final, 1992 só "
-        "com a tabela final, 1987/88 com uma tabela do meio da temporada). Fonte que resolveria: o arquivo da FGF, o "
-        "Horoya (jornal) ou a imprensa de Conakry.",
-        "1998 a 2008: jogos incompletos (os do Satellite FC, algumas rodadas) e tabelas só com os pontos; de 1998 a 2003 a "
-        "classificação é só o campeão; 2004/05, 2007, 2008 e 2008/09 com a classificação incompleta (só a ordem e os "
-        "pontos). 2004: sem campeonato, o Fello Star campeão pela federação (decisão do Guilherme, 16/12).",
-        "Divergências que ficam (sem terceira fonte): 2008/09 Espoir de Labé (1 gol), 2009/10 AS Baté Nafadji (1 gol), "
-        "2017/18 Hafia FC x Fello Star (a Wikipédia confirma a tabela).",
-        "Campeões em que a Wikipédia en diverge (1965, 1970, 1982; e os títulos de 1969 e 1973 a 1977, anos sem campeonato "
-        "na RSSSF): vale a RSSSF (decisão do Guilherme, 16/12, como a D-44). Artilheiros só nas 5 temporadas com duas "
-        "fontes (COD1-009); autores dos gols quase nenhum; cartões, nenhum. O ogol não tem a liga.",
-        "Identidade a conferir: Conakry II = Hafia FC, Conakry I = AS Kaloum Star (o Conakry 2e arrondissement de 1970 "
-        "separado); CO Coyah = Académie SOAR; Renaissance FC = FC Renaissance de Conakry; Baraka SSG e AS Baraka Djoma "
-        "separados (fusão de 2008); Atlético Coléah e Eléphant Coléah separados. 2008: o AS Kaloum Star excluído, com os "
-        "jogos anulados (os 4 \"(?!)\" também).",
+        "1965 a 1996 (fora 1968/69 e 1992): só o campeão (a RSSSF não tem página do ano; 1968/69 só com a final, 1992"
+        " só com a tabela final, 1987/88 com uma tabela do meio da temporada). Fonte que resolveria: o arquivo da "
+        "FGF, o Horoya (jornal) ou a imprensa de Conakry.",
+        "1998 a 2008: jogos incompletos (os do Satellite FC, algumas rodadas) e tabelas só com os pontos; de 1998 a "
+        "2003 a classificação é só o campeão; 2004/05, 2007, 2008 e 2008/09 com a classificação incompleta (só a "
+        "ordem e os pontos). 2004: sem campeonato, o Fello Star campeão pela federação (decisão do Guilherme, 16/12).",
+        "Divergências que ficam (sem terceira fonte): 2008/09 Espoir de Labé (1 gol), 2009/10 AS Baté Nafadji (1 "
+        "gol), 2017/18 Hafia FC x Fello Star (a Wikipédia confirma a tabela).",
+        "Campeões em que a Wikipédia en diverge (1965, 1970, 1982; e os títulos de 1969 e 1973 a 1977, anos sem "
+        "campeonato na RSSSF): vale a RSSSF (decisão do Guilherme, 16/12, como a D-44). Artilheiros só nas 5 "
+        "temporadas com duas fontes (COD1-009); autores dos gols quase nenhum; cartões, nenhum. O ogol não tem a "
+        "liga.",
+        "Identidade a conferir: Conakry II = Hafia FC, Conakry I = AS Kaloum Star (o Conakry 2e arrondissement de "
+        "1970 separado); CO Coyah = Académie SOAR; Renaissance FC = FC Renaissance de Conakry; Baraka SSG e AS Baraka"
+        " Djoma separados (fusão de 2008); Atlético Coléah e Eléphant Coléah separados. 2008: o AS Kaloum Star "
+        "excluído, com os jogos anulados (os 4 \"(?!)\" também).",
+        "Revisão de 24/12 (GUI1-001 a 017 e 020): feita (o GUI1-018 é do agente 1; 019, 021 e 022 estavam certos). "
+        "Ficam: 2004/05, os eliminados sem pontos pela posição no grupo da rodada 16 (a ordem entre os grupos não tem"
+        " fonte); 2008, o CO Kakandé em 13º por inferência e o Kaloum (excluído) em 14º, \"posição desconhecida\"; as "
+        "diferenças com o Soccerway (4 placares, 35 mandos, cerca de 100 datas) esperam uma 3ª fonte.",
     ],
     "mtn-1": [
-        "1976 a 1999: quase só o campeão (a RSSSF não tem página de 1976 a 1987, 1994 e 1995; 1988 e 1992 só com a tabela "
-        "final e os pontos, 1991 e 1993 só com a ordem do topo, 1990, 1998 e 1999 só com os clubes). Fonte que resolveria: "
-        "o arquivo da FFRIM ou a imprensa de Nouakchott (Horizons, Chaab).",
-        "2000 a 2004: jogos incompletos (2000 só a fase final, 2001 seis rodadas, 2002 algumas rodadas, 2003 e 2004 muitos "
-        "jogos sem resultado); 2001 só o campeão; 2000, 2002 e 2004 com a classificação incompleta.",
-        "Divergências que ficam (sem terceira fonte; tabelas sem alguns gols, a página avisa): 2005 ASAC Concorde (1 gol), "
-        "2005/06 ASAC Concorde (2 gols).",
-        "2024/25: o Al-Hilal de Omdurman e o Al-Merreikh (Sudão) jogaram como convidados, fora da disputa do título; o "
-        "Al-Hilal terminou em 1º e o campeão é o FC Nouadhibou, 2º (decisão do Guilherme, 16/12, opção A); os dois são os "
-        "clubes da sdn-1. Artilheiros só nas 8 temporadas com duas fontes (COD1-009); autores dos gols quase nenhum; "
-        "cartões, nenhum.",
-        "Identidade a conferir: ASC SNIM = CF Cansado; FC Tevragh-Zeïne = FC Khaïry; Chemal FC = ASC Tidjikja = El Ahmedi; "
-        "Nouakchott King's = ASC Zem-Zem = NASR de Sebkha; FC Ksar = ACS Ksar; ASC Police = ASC Corpus Police; AS Armée "
-        "Nationale = AS Forces Armées (ASFA); separados: os cinco Trarza de Rosso (SDPA, FC Trarza, Legwareb, Nadi Sporting, "
-        "Médine), Amicale Douanes e AS Douanes, Ittihad Assaba e ASC Itihad de Sélibaby.",
+        "1976 a 1999: quase só o campeão (a RSSSF não tem página de 1976 a 1987, 1994 e 1995; 1988 e 1992 só com a "
+        "tabela final e os pontos, 1991 e 1993 só com a ordem do topo, 1990, 1998 e 1999 só com os clubes). Fonte que"
+        " resolveria: o arquivo da FFRIM ou a imprensa de Nouakchott (Horizons, Chaab).",
+        "2000 a 2004: jogos incompletos (2000 só a fase final, 2001 seis rodadas, 2002 algumas rodadas, 2003 e 2004 "
+        "muitos jogos sem resultado); 2001 só o campeão; 2000, 2002 e 2004 com a classificação incompleta.",
+        "Divergências que ficam (sem terceira fonte; tabelas sem alguns gols, a página avisa): 2005 ASAC Concorde (1 "
+        "gol), 2005/06 ASAC Concorde (2 gols).",
+        "2024/25: o Al-Hilal de Omdurman e o Al-Merreikh (Sudão) jogaram como convidados, fora da disputa do título; "
+        "o Al-Hilal terminou em 1º e o campeão é o FC Nouadhibou, 2º (decisão do Guilherme, 16/12, opção A); os dois "
+        "são os clubes da sdn-1. Artilheiros só nas 8 temporadas com duas fontes (COD1-009); autores dos gols quase "
+        "nenhum; cartões, nenhum.",
+        "Identidade a conferir: ASC SNIM = CF Cansado; FC Tevragh-Zeïne = FC Khaïry; Chemal FC = ASC Tidjikja = El "
+        "Ahmedi; Nouakchott King's = ASC Zem-Zem = NASR de Sebkha; FC Ksar = ACS Ksar; ASC Police = ASC Corpus "
+        "Police; AS Armée Nationale = AS Forces Armées (ASFA); separados: os cinco Trarza de Rosso (SDPA, FC Trarza, "
+        "Legwareb, Nadi Sporting, Médine), Amicale Douanes e AS Douanes, Ittihad Assaba e ASC Itihad de Sélibaby.",
+        "Revisão de 24/12 (MTN1-001 a 022): feita, menos o MTN1-011 (diferenças com o Soccerway, sem 3ª fonte). Ficam"
+        " com nota: o 1-0 da RSSSF do MTN1-009 (falta outra fonte) e os 2 jogos de 2019/20 do MTN1-010 com o mando "
+        "provavelmente invertido. 2024/25: a tabela publicada diverge no AS Pompiers e no FC Nzidane (2-2 de três "
+        "fontes contra o 1-1 da RSSSF), explicado no relatório.",
     ],
     "bot-1": [
-        "1967 a 1998: quase só o campeão (a RSSSF não tem página de 1967 a 1979, 1982, 1984 a 1987, 1989 e 1995; 1980 e "
-        "1981 com o vice; 1983, 1991 e 1996 com uma tabela do meio da temporada; 1990, 1993 e 1994 com o topo da tabela; "
-        "1988, 1992, 1997 e 1998 com a tabela final). Fonte que resolveria: o arquivo da BFA ou o Mmegi e o Daily News.",
-        "Jogos incompletos ou incertos em 1999, 1999/00 (placares [?] e [inferred]), 2003 (a mini liga), 2003/04 (só uma "
-        "tabela reportada; campeão e vice pela página) e 2004/05 (221 de 240 jogos). 2011/12: os jogos vêm do ogol (a "
-        "RSSSF só traz a tabela); seis clubes não fecham por 1 a 4 gols (sem terceira fonte).",
-        "Decisões do Guilherme (16/12, opção A): a mini liga de transição de 1999 entra, com a nota (a RSSSF: this title "
-        "may not be official); 1967, 1969 e 1970 entram sem jogos. Desempates do título: 2003 (Fighters x Police) e "
-        "2015/16 (Township Rollers x Centre Chiefs).",
-        "A lista de campeões da Wikipédia en copia a da RSSSF (não é fonte independente). Artilheiros só nas 4 temporadas "
-        "com duas fontes (COD1-009); autores dos gols em parte dos jogos; cartões, nenhum.",
-        "Identidade a conferir: Extension Gunners = LCS Gunners = Lobtrans Gunners; Gilport Lions = BMC; Police XI = Wonder "
-        "Sporting; Molepolole City Stars = Sharps Shooting Stars; MR Highlanders = BR Highlanders; Security Systems = "
-        "Tsholofelo Rolling Boys; Union Flamengo Santos = Gabane Santos; separados: Orapa Wanderers e Orapa United (fusão "
-        "de 2012), Boteti e Mokgosi Young Fighters. Nome com a cidade: Black Lions de Gaborone (o da Jamaica está na jam-1).",
+        "1967 a 1998: quase só o campeão (a RSSSF não tem página de 1967 a 1979, 1982, 1984 a 1987, 1989 e 1995; 1980"
+        " e 1981 com o vice; 1983, 1991 e 1996 com uma tabela do meio da temporada; 1990, 1993 e 1994 com o topo da "
+        "tabela; 1988, 1992, 1997 e 1998 com a tabela final). Fonte que resolveria: o arquivo da BFA ou o Mmegi e o "
+        "Daily News.",
+        "Jogos incompletos ou incertos em 1999, 1999/00 (placares [?] e [inferred]), 2003 (a mini liga), 2003/04 (só "
+        "uma tabela reportada; campeão e vice pela página) e 2004/05 (221 de 240 jogos). 2011/12: os jogos vêm do "
+        "ogol (a RSSSF só traz a tabela); seis clubes não fecham por 1 a 4 gols (sem terceira fonte).",
+        "Decisões do Guilherme (16/12, opção A): a mini liga de transição de 1999 entra, com a nota (a RSSSF: this "
+        "title may not be official); 1967, 1969 e 1970 entram sem jogos. Desempates do título: 2003 (Fighters x "
+        "Police) e 2015/16 (Township Rollers x Centre Chiefs).",
+        "A lista de campeões da Wikipédia en copia a da RSSSF (não é fonte independente). Artilheiros só nas 4 "
+        "temporadas com duas fontes (COD1-009); autores dos gols em parte dos jogos; cartões, nenhum.",
+        "Identidade a conferir: Extension Gunners = LCS Gunners = Lobtrans Gunners; Gilport Lions = BMC; Police XI = "
+        "Wonder Sporting; Molepolole City Stars = Sharps Shooting Stars; MR Highlanders = BR Highlanders; Security "
+        "Systems = Tsholofelo Rolling Boys; Union Flamengo Santos = Gabane Santos; separados: Orapa Wanderers e Orapa"
+        " United (fusão de 2012), Boteti e Mokgosi Young Fighters. Nome com a cidade: Black Lions de Gaborone (o da "
+        "Jamaica está na jam-1).",
+        "Revisão de 24/12 (BOT1-001 a 017): feita. Ficam: 1990, o Nico United rebaixado só na observação da edição "
+        "(sem posição conhecida); os 2 confrontos triplos de 1999/00 (Fighters x Gunners, Satmos x Chiefs), com a "
+        "nota, e os jogos que faltam na página de 1999/00.",
     ],
     "sen-1": [
-        "1959/60 a 1988: quase só o campeão (a RSSSF não tem página da maioria dos anos; 1981 com a tabela final, 1982 e "
-        "1984 com o topo ou os pontos; 1971, 1979 e 1990 com o vice na lista). Fonte que resolveria: o arquivo da FSF ou "
-        "a imprensa de Dakar (Le Soleil).",
-        "1988/89 a 1998: jogos incompletos (rodadas que faltam, jogos só com o vencedor, tabelas sem alguns gols); 1988/89, "
-        "1992/93, 1997 e 1998 com a classificação só com os pontos. 2010/11 e 2011/12: os jogos vêm do ogol (a RSSSF só "
-        "traz as tabelas).",
+        "1959/60 a 1988: quase só o campeão (a RSSSF não tem página da maioria dos anos; 1981 com a tabela final, "
+        "1982 e 1984 com o topo ou os pontos; 1971, 1979 e 1990 com o vice na lista). Fonte que resolveria: o arquivo"
+        " da FSF ou a imprensa de Dakar (Le Soleil).",
+        "1988/89 a 1998: jogos incompletos (rodadas que faltam, jogos só com o vencedor, tabelas sem alguns gols); "
+        "1988/89, 1992/93, 1997 e 1998 com a classificação só com os pontos. 2010/11 e 2011/12: os jogos vêm do ogol "
+        "(a RSSSF só traz as tabelas).",
         "Decisões do Guilherme (16/12, opção A nas duas): antes da independência fora; 1965 (not awarded) e 2019/20 "
-        "(abandonado) sem campeão. 1966: vale a RSSSF (Saint-Louisienne), a Wikipédia dá o Olympique de Thiès (como a "
-        "D-44). A lista de campeões da Wikipédia en copia a da RSSSF.",
-        "Divergências que ficam (sem terceira fonte): 1995, 1999, 2000, 2005, 2010/11, 2023/24 e 2025/26 (1 a 2 gols); "
-        "2006/07: os 9 jogos com 0-2 para os dois (a tabela conta os gols). Artilheiros só nas 4 temporadas com duas "
-        "fontes (COD1-009); autores dos gols em parte dos jogos; cartões, nenhum.",
-        "Identidade a conferir: ASC Jaraaf = Diaraf = Foyer France; Sonacos = Suneor (o SEIB separado: os dois na liga de "
-        "1988/89); Guédiawaye FC = GFC = Grand Yoff FC; US Ouakam = ESO; CSS = Assur; o ogol chama de Mbour Petite Cote o "
-        "Touré Kunda de 2010/11 e 2011/12; separados: Espoir de Saint-Louis e ASC La Linguère, Renaissance de Dakar e RS "
-        "Yoff, Touré Kunda e Mbour Petite Côte. Nomes com a cidade: AS Douanes de Dakar e ASC Police de Dakar (os da "
-        "Mauritânia estão na mtn-1).",
+        "(abandonado) sem campeão. 1966: vale a RSSSF (Saint-Louisienne), a Wikipédia dá o Olympique de Thiès (como a"
+        " D-44). A lista de campeões da Wikipédia en copia a da RSSSF.",
+        "Divergências que ficam (sem terceira fonte): 1995, 1999, 2000, 2005, 2010/11, 2023/24 e 2025/26 (1 a 2 "
+        "gols); 2006/07: os 9 jogos com 0-2 para os dois (a tabela conta os gols). Artilheiros só nas 4 temporadas "
+        "com duas fontes (COD1-009); autores dos gols em parte dos jogos; cartões, nenhum.",
+        "Identidade a conferir: ASC Jaraaf = Diaraf = Foyer France; Sonacos = Suneor = SEIB Diourbel (D-150 C; o "
+        "SONACOS de 1988/89 é o \"Sonacos (1988)\"); Guédiawaye FC = GFC = Grand Yoff FC; US Ouakam = ESO; CSS = Assur;"
+        " o ogol chama de Mbour Petite Cote o Touré Kunda de 2010/11 e 2011/12; separados: Espoir de Saint-Louis e "
+        "ASC La Linguère, Renaissance de Dakar e RS Yoff, Touré Kunda e Mbour Petite Côte. Nomes com a cidade: AS "
+        "Douanes de Dakar e ASC Police de Dakar (os da Mauritânia estão na mtn-1).",
+        "Revisão de 24/12 (SEN1-001 a 027): feita, menos o SEN1-017 (rebaixados de 1988/89, CSS e \"Sonacos (1988)\", "
+        "só na Wikipédia fr: espera uma 2ª fonte). 2013: com o Touré Kunda juntado ao Mbour Petite Côte, o ogol casa "
+        "todos os jogos; o DUC x Mbour PC diverge (RSSSF 1-0, ogol 2-1), fica a RSSSF (a tabela fecha). Identidade "
+        "pela D-150 C, D-151 A e D-152 A.",
     ],
     "ken-1": [
         "1963 a 1999: jogos incompletos ou só a tabela (a RSSSF não tem página de 1966, 1969, 1972 e 1988 a 1991); 1965, "

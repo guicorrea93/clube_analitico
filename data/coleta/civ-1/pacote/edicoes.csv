@@ -15,7 +15,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,pontos_empat
 1973,1973,1973,Championnat National,1,3,2,1,sem jogos (só o campeão),ASEC Mimosas,,,"a RSSSF só traz o campeão; pontos 3-2-1 (vitória, empate, derrota)"
 1974,1974,1974,Championnat National,1,3,2,1,sem jogos (só o campeão),ASEC Mimosas,,,"a RSSSF só traz o campeão; pontos 3-2-1 (vitória, empate, derrota)"
 1975,1975,1975,Championnat National,1,3,2,1,sem jogos (só o campeão),ASEC Mimosas,,,"a RSSSF só traz o campeão; pontos 3-2-1 (vitória, empate, derrota)"
-1976,1976,1976,Championnat National,2,3,2,1,sem jogos (só o campeão e o vice),SC Gagnoa,Gonfreville Alliance de Bouaké,,"a RSSSF só traz o campeão; pontos 3-2-1 (vitória, empate, derrota)"
+1976,1976,1976,Championnat National,2,3,2,1,sem jogos (só o campeão e o vice),SC Gagnoa,Alliance Bouaké,,"a RSSSF só traz o campeão; pontos 3-2-1 (vitória, empate, derrota)"
 1977,1977,1977,Championnat National,1,3,2,1,sem jogos (só o campeão),Africa Sports,,,"a RSSSF só traz o campeão; pontos 3-2-1 (vitória, empate, derrota)"
 1978,1978,1978,Championnat National,1,3,2,1,sem jogos (só o campeão),Africa Sports,,,"a RSSSF só traz o campeão; pontos 3-2-1 (vitória, empate, derrota)"
 1979,1979,1979,Championnat National,1,3,2,1,sem jogos (só o campeão),Stella Club d'Adjamé,,,"a RSSSF só traz o campeão; pontos 3-2-1 (vitória, empate, derrota)"
@@ -32,14 +32,14 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,pontos_empat
 1990,1990,1990,Championnat National,1,2,,,sem jogos (só o campeão),ASEC Mimosas,,,a RSSSF só traz o campeão
 1991,1991,1991,Championnat National,16,2,,,sem jogos (só a tabela final),ASEC Mimosas,Africa Sports,RSSSF,a RSSSF só traz a tabela final
 1992,1992,1992,Championnat National,1,2,,,sem jogos (só o campeão),ASEC Mimosas,,,a RSSSF só traz o campeão
-1993,1993,1993,Championnat National,1,2,,,sem jogos (só o campeão),ASEC Mimosas,,,a RSSSF só traz o campeão
+1993,1993,1993,Championnat National,16,2,,,sem jogos (só os participantes e o campeão),ASEC Mimosas,,RSSSF,"a RSSSF só traz os participantes (dois grupos de 8 e os 8 da fase final, sem a ordem) e o campeão"
 1994,1994,1994,Championnat National,6,2,,,sem jogos (só a tabela final),ASEC Mimosas,Africa Sports,RSSSF,"a RSSSF só traz a tabela da fase final (a ""Super Division"")"
 1995,1995,1995,Championnat National,6,3,,,sem jogos (só a tabela final),ASEC Mimosas,SOA,RSSSF,"a RSSSF só traz a tabela da fase final (a ""Super Division"")"
 1996,1996,1996,Championnat National,1,3,,,sem jogos (só o campeão),Africa Sports,,,a RSSSF só traz o campeão
 1997,1997,1997,Championnat National,16,3,,,2 grupos + fase final,ASEC Mimosas,SOA,RSSSF,
 1998,1998,1998,Championnat National,16,3,,,2 grupos + fase final,ASEC Mimosas,FC Man,RSSSF,
-1999,1999,1999,Championnat National,20,3,,,2 grupos + fase final,Africa Sports,ASEC Mimosas,RSSSF,
-2000,2000,2000,Championnat National,16,3,,,2 grupos + desempate + fase final,ASEC Mimosas,Sabé Sports,RSSSF,
+1999,1999,1999,Championnat National,20,3,,,jogos incompletos (faltam 9 jogos da 1ª fase),Africa Sports,ASEC Mimosas,RSSSF,
+2000,2000,2000,Championnat National,16,3,,,2 grupos + fase final + desempate,ASEC Mimosas,Africa Sports,RSSSF,
 2001,2001,2001,Championnat National,12,3,,,pontos corridos,ASEC Mimosas,Satellite FC,RSSSF,
 2002,2002,2002,Championnat National,16,3,,,2 grupos + fase final,ASEC Mimosas,Jeunesse Club d'Abidjan,RSSSF,
 2003,2003,2003,Championnat National,16,3,,,2 grupos + fase final,ASEC Mimosas,Africa Sports,RSSSF,
@@ -50,8 +50,8 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,pontos_empat
 2008,2008,2008,Ligue 1,14,3,,,pontos corridos,Africa Sports,ASEC Mimosas,RSSSF; Wikipédia,
 2009,2009,2009,Ligue 1,14,3,,,pontos corridos,ASEC Mimosas,Africa Sports,RSSSF; Wikipédia,
 2010,2010,2010,Ligue 1,14,3,,,pontos corridos,ASEC Mimosas,Jeunesse Club d'Abidjan,RSSSF; Wikipédia,
-2011,2011,2011,Ligue 1,14,3,,,sem jogos (só a tabela final),Africa Sports,AFAD Djékanou,RSSSF,"a RSSSF só traz as tabelas (1ª fase em dois grupos, grupo do título e grupo do rebaixamento)"
-2012,2012,2012,Ligue 1,14,3,,,sem jogos (só a tabela final),Séwé Sport,AFAD Djékanou,RSSSF,"a RSSSF só traz as tabelas (1ª fase em dois grupos, grupo do título e grupo do rebaixamento)"
+2011,2011,2011,Ligue 1,14,3,,,jogos incompletos (faltam 9 jogos da 1ª fase e os 6 do grupo do rebaixamento),Africa Sports,AFAD Djékanou,RSSSF; Soccerway,"a RSSSF só traz as tabelas (1ª fase em dois grupos, grupo do título e grupo do rebaixamento); os jogos vêm do Soccerway (decisão D-78)"
+2012,2012,2012,Ligue 1,14,3,,,jogos incompletos (faltam 14 jogos da 1ª fase),Séwé Sport,AFAD Djékanou,RSSSF; Soccerway,"a RSSSF só traz as tabelas (1ª fase em dois grupos, grupo do título e grupo do rebaixamento); os jogos vêm do Soccerway (decisão D-78)"
 2012/13,2012,2013,Ligue 1,14,3,,,pontos corridos,Séwé Sport,ASEC Mimosas,RSSSF; Wikipédia,
 2013/14,2013,2014,Ligue 1,14,3,,,pontos corridos,Séwé Sport,SC Gagnoa,RSSSF,
 2014/15,2014,2015,Ligue 1,14,3,,,pontos corridos,AS Tanda,ASEC Mimosas,RSSSF; Wikipédia,
@@ -59,7 +59,7 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,pontos_empat
 2016/17,2016,2017,Ligue 1,14,3,,,pontos corridos,ASEC Mimosas,Williamsville AC,RSSSF; Wikipédia,
 2017/18,2017,2018,Ligue 1,14,3,,,pontos corridos,ASEC Mimosas,SC Gagnoa,RSSSF; Wikipédia,
 2018/19,2018,2019,Ligue 1,14,3,,,pontos corridos,SOA,FC San-Pédro,RSSSF; Wikipédia,
-2019/20,2019,2020,Ligue 1,14,3,,,pontos corridos,Racing Club d'Abidjan,FC San-Pédro,RSSSF; Wikipédia,
+2019/20,2019,2020,Ligue 1,14,3,,,pontos corridos,Racing Club d'Abidjan,FC San-Pédro,RSSSF; Wikipédia,"interrompida em março de 2020 (Covid-19) depois de 20 das 26 rodadas (último jogo em 08/03/2020) e encerrada em 25/06/2020 com o título para o líder (L'Équipe, 26/06/2020; RSSSF: ""Table at abandonment""); no começo foi anunciado que ninguém cairia, mas WAC e Issia Wazi foram rebaixados"
 2020/21,2020,2021,Ligue 1,14,3,,,2 grupos + fase final,ASEC Mimosas,FC San-Pédro,RSSSF,
 2021/22,2021,2022,Ligue 1,14,3,,,pontos corridos,ASEC Mimosas,SC Gagnoa,RSSSF,
 2022/23,2022,2023,Ligue 1,16,3,,,pontos corridos,ASEC Mimosas,SOA,RSSSF; Wikipédia,

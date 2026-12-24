@@ -154,6 +154,11 @@ ARTILHEIROS_2: dict[str, tuple[str, list[tuple[str, str]], int, str]] = {
 }
 
 
+# observação da fonte do artilheiro: 2003 é o da 1ª fase ("Top scorer (first stage)", maur03 l.277; a fase final teve mais
+# 10 jogos; MTN1-016)
+NOTA_ARTILHEIRO: dict[str, str] = {"2003": ", só a 1ª fase: \"Top scorer (first stage)\""}
+
+
 def artilheiros() -> dict[str, list[tuple[str, str, int, str]]]:
     """Artilheiros de ARTILHEIROS_2 (duas fontes), conferidos com a lista da Wikipédia en (mesmo rótulo e mesmos gols):
     temporada -> [(jogador, clube, gols, fonte)]. Nos outros anos, o artilheiro sai da contagem dos gols com autor."""
@@ -171,7 +176,7 @@ def artilheiros() -> dict[str, list[tuple[str, str, int, str]]]:
     saida: dict[str, list] = {}
     for rot, (temp, jogs, gols, pag) in ARTILHEIROS_2.items():
         assert wiki.get(rot) == gols, (rot, wiki.get(rot), gols)
-        saida[temp] = [(jog, clu, gols, f"RSSSF ({pag}) e Wikipédia (en)") for jog, clu in jogs]
+        saida[temp] = [(jog, clu, gols, f"RSSSF ({pag}{NOTA_ARTILHEIRO.get(temp, '')}) e Wikipédia (en)") for jog, clu in jogs]
     return saida
 
 if __name__ == "__main__":

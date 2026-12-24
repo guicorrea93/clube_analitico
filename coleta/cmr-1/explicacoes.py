@@ -74,7 +74,14 @@ EXPLICACOES: dict[str, list[str]] = {
              "Wikipédia confirma a tabela, que é a classificação. Os placares ficam como a página traz.",
              "Jogos incompletos: " + _R21 + "."],
     "2001": ["A página traz duas tabelas: uma montada pelos resultados conhecidos e a oficial da FECAFOOT. A classificação "
-             "é a oficial (pontos e ordem da federação); a dos resultados conhecidos fica como conferência."],
+             "é a oficial (pontos e ordem da federação); a dos resultados conhecidos fica como conferência.",
+             "A tabela oficial não fecha (a própria página: \"2 more losses than wins; total goal difference +29\"): nas "
+             "linhas em que a tabela da Wikipédia confirma os jogos, valem os números dos jogos e os pontos da Wikipédia, "
+             "que trazem os descontos das notas da página. Coton Sport e Olympic Mvolyé têm na oficial 3 pontos a menos "
+             "do que as vitórias e os empates dão (58 e 28), sem nota de punição: ficam 61 e 29, como na tabela dos "
+             "resultados conhecidos e na da Wikipédia; o Unisport fica com o desconto de 3 pontos (1 pelo abandono da 4ª "
+             "rodada e 2 por indisciplina), 38 pontos e 10º lugar (a oficial: 36 e 11º). Campeão, vice e rebaixados não "
+             "mudam (RC5-125)."],
     "2007": ["O Bamboutos foi excluído no fim do campeonato (a tabela o põe à parte, sem posição); os jogos que não fez "
              "contam como W.O. para os adversários."],
     "2014": ["Douala AC x Coton Sport: os dois clubes se recusaram a jogar; a federação deu derrota por 0-0 aos dois e "

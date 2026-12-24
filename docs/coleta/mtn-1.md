@@ -40,9 +40,9 @@ Gerado por `python coleta/mtn-1/importar.py`. Pacote em `data/coleta/mtn-1/pacot
 | 2001 | 1 | 14 (14) | 17 | 1 | 0 / 0 | FC Nouadhibou | jogos incompletos (só os resultados que a página traz) |
 | 2002 | 2 | 24 (24) | 48 | 0 | 0 / 0 | FC Nouadhibou | jogos incompletos (só os resultados que a página traz) |
 | 2003 | 14 | 99 (99) | 204 | 0 | 0 / 0 | Nouakchott King's | jogos incompletos (só os resultados que a página traz) |
-| 2004 | 12 | 125 (125) | 238 | 0 | 0 / 0 | FC Ksar | jogos incompletos (só os resultados que a página traz) |
-| 2005 | 14 | 153 (153) | 238 | 0 | 1 / 1 | Nouakchott King's | pontos corridos |
-| 2005/06 | 12 | 68 (68) | 134 | 1 | 3 / 1 | ASC Mauritel | 2 grupos + grupos do título e do rebaixamento |
+| 2004 | 14 | 124 (124) | 238 | 0 | 0 / 0 | FC Ksar | jogos incompletos (só os resultados que a página traz) |
+| 2005 | 14 | 153 (153) | 238 | 0 | 0 / 1 | Nouakchott King's | pontos corridos |
+| 2005/06 | 12 | 68 (68) | 134 | 0 | 3 / 1 | ASC Mauritel | 2 grupos + grupos do título e do rebaixamento |
 | 2006/07 | 12 | 133 (133) | 305 | 0 | 1 / 0 | Nouakchott King's | pontos corridos |
 | 2007/08 | 12 | 132 (132) | 259 | 35 | 1 / 0 | ASAC Concorde | pontos corridos |
 | 2009 | 12 | 132 (132) | 267 | 0 | 1 / 0 | ASC SNIM | pontos corridos |
@@ -61,7 +61,7 @@ Gerado por `python coleta/mtn-1/importar.py`. Pacote em `data/coleta/mtn-1/pacot
 | 2021/22 | 14 | 182 (182) | 419 | 0 | 1 / 0 | FC Nouadhibou | pontos corridos |
 | 2022/23 | 14 | 183 (183) | 391 | 0 | 1 / 0 | FC Nouadhibou | pontos corridos |
 | 2023/24 | 14 | 182 (182) | 433 | 0 | 1 / 0 | FC Nouadhibou | pontos corridos |
-| 2024/25 | 16 | 240 (240) | 511 | 0 | 1 / 0 | FC Nouadhibou | pontos corridos |
+| 2024/25 | 16 | 240 (240) | 513 | 0 | 0 / 1 | FC Nouadhibou | pontos corridos |
 | 2025/26 | 14 | 182 (182) | 452 | 0 | 1 / 0 | FC Nouadhibou | pontos corridos |
 
 ## Conferência e correções, edição a edição
@@ -156,7 +156,7 @@ Gerado por `python coleta/mtn-1/importar.py`. Pacote em `data/coleta/mtn-1/pacot
 ### 2001
 
 - jogos incompletos (só os resultados que a página traz)
-- a RSSSF só traz as seis primeiras rodadas e o campeão (FC Nouadhibou)
+- a RSSSF só traz as seis primeiras rodadas e o campeão (FC Nouadhibou); o SMCP e o ASC SNIM foram rebaixados, segundo a página ("SMCP (Nouadhibou) and ASC SNIM (Nouadhibou) were apparently relegated")
 
 ### 2002
 
@@ -167,7 +167,7 @@ Gerado por `python coleta/mtn-1/importar.py`. Pacote em `data/coleta/mtn-1/pacot
 
 ### 2003
 
-- 1ª fase em dois grupos e fase final de seis clubes; muitos jogos da 1ª fase sem resultado na página ("---") e as tabelas dos grupos são de antes do fim dela (a do Delta FC fecha com os seus seis primeiros jogos, sem a vitória da rodada 13 sobre o ASC SNIM): a classificação abre com a tabela final da fase final e segue com os grupos, pela posição; rebaixados pela página: ASC Gendrim e AS Armée Nationale
+- 1ª fase em dois grupos e fase final de seis clubes; muitos jogos da 1ª fase sem resultado na página ("---") e as tabelas dos grupos são de antes do fim dela (a do Delta FC fecha com os seus seis primeiros jogos, sem a vitória da rodada 13 sobre o ASC SNIM): a classificação abre com a tabela final da fase final e segue com os grupos, pelos pontos (D-02 A: os eliminados na mesma fase pelos pontos, depois saldo e gols pró; MTN1-012); rebaixados pela página ("Relegated: A: ASC Gendrim; B: ASC Armée"): só o AS Armée Nationale fica com a marca; o ASC Gendrim joga a 1ª divisão de 2004 e fica sem ela, com a nota (D-140 A; MTN1-003); o ASC Kédia não joga a 2004 (sem fonte do motivo), sem marca
 - jogos incompletos (só os resultados que a página traz)
 - decidido fora de campo — AS Garde Nationale FC Ksar (2003-06-27): awarded; Garde Nationale dns
 - W.O./pontos para o mandante — FC Nouadhibou Delta FC (s/d): bt
@@ -178,8 +178,10 @@ Gerado por `python coleta/mtn-1/importar.py`. Pacote em `data/coleta/mtn-1/pacot
 ### 2004
 
 - a tabela com os números ("based on known results") é a dos resultados que a página conhece, sem alguns jogos decididos fora de campo e só com o vencedor: fica de fora da conferência (jogos incompletos)
+- o ASC Gendrim e o Terrouzi FC desistiram ("[forfeit] Relegated", sem números na tabela "on Oct 5"): entram em 13º e 14º, sem números, rebaixados (MTN1-002)
 - jogos incompletos (só os resultados que a página traz)
-- a classificação é a tabela da página "on Oct 5" (só os jogos, o saldo e os pontos); o ASC Gendrim e o Terrouzi FC desistiram (só os jogos do 1º turno contam) e foram rebaixados: não estão nela
+- a classificação é a tabela da página "on Oct 5" (só os jogos, o saldo e os pontos); o ASC Gendrim e o Terrouzi FC desistiram (problemas financeiros; só os jogos do 1º turno contam) e foram rebaixados: estão no fim, em 13º e 14º, sem números (a página os lista sem posição, "[forfeit] Relegated")
+- corrigido — ASC SNIM x ASC Mauritel (2004-07-02): o SNIM 0-0 Mauritel de 02/07/2004 está duas vezes na página ("Moved Matches" da rodada 16, l.242, e rodada 18, l.257): fica o da rodada 18 (MTN1-006)
 - W.O./pontos para o mandante — ASC Entente Sebkha ASC Police (2004-02-24): bt
 - não jogado — FC Ksar Terrouzi FC (2004-06-18)
 - não jogado — ASC Police Terrouzi FC (2004-06-26): Terrouzi forfeit
@@ -203,6 +205,7 @@ Gerado por `python coleta/mtn-1/importar.py`. Pacote em `data/coleta/mtn-1/pacot
 ### 2005/06
 
 - ASAC Concorde: 2 gols marcados a menos nos jogos que na tabela da 1ª fase ("Tables (w/o some goals)"; alguns jogos só com o vencedor); sem terceira fonte
+- o ASC Air Mauritanie e o FC Nouadhibou desistiram ("NB: ASC Air Mauritanie (Nouakchott) and FC Nouadhibou withdrew"): 12 clubes; o "Play-down" parou na 2ª rodada (a 3ª ficou sem resultado) e a página não diz quem caiu: o ACAS Teyarett e o ASC Oasis d'Atar não jogam a 2006/07 (sem a marca de rebaixado)
 - ogol: 12 jogos casados (edição 92623 do ogol, 12 jogos)
 - tabela publicada x jogos — maur06:160: ASAC Concorde tabela [10, 6, 2, 2, 24, 5] jogos [10, 6, 2, 2, 22, 5] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
 - W.O./pontos para o visitante — ACAS Teyarett Nouakchott King's (2006-02-04): lt
@@ -227,6 +230,7 @@ Gerado por `python coleta/mtn-1/importar.py`. Pacote em `data/coleta/mtn-1/pacot
 
 ### 2009
 
+- corrigido — Chemal FC x FC Tevragh-Zeïne (2009-05-09): mando invertido: o Tevragh-Zeïne já era o mandante no 1º turno (18/04/2009); o Soccerway dá Chemal 1-0 Tevragh-Zeïne em 09/05/2009 (MTN1-010)
 - decidido fora de campo — ASC Kédia FC Trarza (2009-04-03): awarded 3-0, forfait Trarza
 - decidido fora de campo — ASC SNIM AS Garde Nationale (2009-07-10): awarded 3-0, forfait Garde
 - decidido fora de campo — FC Nouadhibou ASAC Concorde (2009-07-25): awarded 0-3
@@ -240,14 +244,15 @@ Gerado por `python coleta/mtn-1/importar.py`. Pacote em `data/coleta/mtn-1/pacot
 
 ### 2010/11
 
+- o ASC Nasr (Nouakchott King's), o ASC Mauritel e o ACAS Teyarett foram excluídos por não cumprirem o regulamento ("excluded for failing to comply with regulations"): 9 clubes
 - decidido fora de campo — ASC Kédia 0-3 FC Nouadhibou (2010-12-24): originally reported 0-2; Aldiouma Diallo 90pen, Almami Traoré 90+] apparently awarded 0-3
 - decidido fora de campo — FC Nouadhibou ASC Imraguens (2011-02-18): awarded 3-0; originally 0-0; Imraguens used suspended player
 
 ### 2011/12
 
-- não jogado — FC Legwareb-Trarza ASC Police (2011-12-23): postponed due to traffic accident involving Police
+- não jogado — FC Trarza Nadi Sporting ASC Police (2011-12-23): postponed due to traffic accident involving Police
 - decidido fora de campo — ASAC Concorde FC Tevragh-Zeïne (2012-03-17): awarded 3-0; originally 1-2; Tevragh-Zeïne fielded ineligible player
-- abandonado/suspenso, sem valer — FC Legwareb-Trarza Nouakchott King's (2012-05-05): abd 20' Mohamed Lemine M boye (Zem Zem) died victim of cardiac arrest, after being taken to hospital
+- abandonado/suspenso, sem valer — FC Trarza Nadi Sporting Nouakchott King's (2012-05-05): abd 20' Mohamed Lemine M boye (Zem Zem) died victim of cardiac arrest, after being taken to hospital
 
 ### 2012/13
 
@@ -270,6 +275,7 @@ Gerado por `python coleta/mtn-1/importar.py`. Pacote em `data/coleta/mtn-1/pacot
 
 ### 2015/16
 
+- o ASC Guemeul desistiu ("FC Guemeul de Satara (Rosso) withdrew"): 13 clubes
 - decidido fora de campo — FC Ksar ASC SNIM (2015-12-13): awarded 0-3; originally 0-1, Ksar fielded ineligible player
 
 ### 2016/17
@@ -278,7 +284,8 @@ Gerado por `python coleta/mtn-1/importar.py`. Pacote em `data/coleta/mtn-1/pacot
 
 ### 2017/18
 
-- ogol: 158 jogos casados (edição 125155 do ogol, 169 jogos)
+- ogol: 157 jogos casados (edição 125155 do ogol, 169 jogos)
+- corrigido — Chemal FC x ASAC Concorde (2018-04-14): mando invertido: o Concorde já era o mandante no 1º turno (20/11/2017); o Soccerway dá Chemal 1-0 Concorde em 14/04/2018 (MTN1-010)
 - data diferente no ogol — FC Nouadhibou x Chemal FC: RSSSF 2017-12-21, ogol 2017-12-17; fica a da RSSSF
 - data diferente no ogol — FC Nouadhibou x Nouakchott King's: RSSSF 2018-02-16, ogol 2018-02-11; fica a da RSSSF
 - data diferente no ogol — ASC Kédia x FC Tevragh-Zeïne: RSSSF 2018-03-17, ogol 2018-03-21; fica a da RSSSF
@@ -288,7 +295,10 @@ Gerado por `python coleta/mtn-1/importar.py`. Pacote em `data/coleta/mtn-1/pacot
 
 ### 2018/19
 
-- ogol: 179 jogos casados (edição 133550 do ogol, 182 jogos)
+- ogol: 176 jogos casados (edição 133550 do ogol, 182 jogos)
+- corrigido — AS Armée Nationale x ASC Police (2019-01-25): mando invertido: o Police já era o mandante no 1º turno (28/09/2018); o Soccerway dá Armée 1-2 Police em 27/01/2019 (MTN1-010)
+- corrigido — AS Garde Nationale x Nouakchott King's (2019-01-27): mando invertido: o King's já era o mandante no 1º turno (30/09/2018); o Soccerway dá Garde 1-1 King's em 27/01/2019 (MTN1-010)
+- corrigido — FC Tevragh-Zeïne x Chemal FC (2019-01-27): mando invertido: o Chemal já era o mandante no 1º turno (29/09/2018); o Soccerway dá Tevragh-Zeïne 2-2 Chemal em 27/01/2019 (MTN1-010)
 - data diferente no ogol — AS Garde Nationale x Kaédi FC: RSSSF 2018-10-23, ogol 2018-10-19; fica a da RSSSF
 - data diferente no ogol — FC Nouadhibou x Nouakchott King's: RSSSF 2018-10-25, ogol 2018-10-19; fica a da RSSSF
 - data diferente no ogol — Nouakchott King's x JAHE El Mina: RSSSF 2018-10-30, ogol 2018-10-26; fica a da RSSSF
@@ -305,13 +315,17 @@ Gerado por `python coleta/mtn-1/importar.py`. Pacote em `data/coleta/mtn-1/pacot
 
 ### 2019/20
 
+- dois jogos adiados do FC Nouadhibou (rodadas 7 e 8) foram jogados em setembro de 2020, depois da parada da covid-19: as datas vão pelo CORRIGE (MTN1-007)
 - ogol: 168 jogos casados (edição 154160 do ogol, 182 jogos)
+- corrigido — JAHE El Mina x FC Nouadhibou (2020-09-15): jogo adiado da rodada 7 ("[Sep 15]" depois dos jogos de 23 e 24/10/2019), jogado depois da parada da covid-19: 15/09/2020, como o Soccerway (MTN1-007)
+- corrigido — FC Sahel x FC Nouadhibou (2020-09-20): jogo adiado da rodada 8 ("[Sep 20]" depois dos jogos de 02 e 03/11/2019), jogado depois da parada da covid-19: 20/09/2020, como o Soccerway (MTN1-007)
 - data diferente no ogol — Chemal FC x FC Nouadhibou: RSSSF 2020-01-04, ogol 2019-12-31; fica a da RSSSF
 - data diferente no ogol — Kaédi FC x FC Nouadhibou: RSSSF 2020-02-15, ogol 2020-02-11; fica a da RSSSF
 - decidido fora de campo — FC Nouadhibou JAHE El Mina (2020-09-06): awarded 3-0; originally 3-1
 
 ### 2020/21
 
+- o FC Sahel (8º) foi excluído ou desistiu ("AS Garde Nationale apparently remained at the top level due to the exclusion or withdrawal of FC Sahel"): rebaixado, fora de campo; o AS Garde Nationale (13º) ficou na 1ª divisão (MTN1-002)
 - ogol: 176 jogos casados (edição 154235 do ogol, 176 jogos)
 - placar diferente no ogol — FC Ksar x AS Armée Nationale (2021-04-26): RSSSF 2-0, ogol 0-0; fica o da RSSSF
 - decidido fora de campo — FC Nouadhibou FC Ksar (2021-05-17): awarded 3-0; originally 2-1, Ksar fielded ineligible player
@@ -334,17 +348,21 @@ Gerado por `python coleta/mtn-1/importar.py`. Pacote em `data/coleta/mtn-1/pacot
 
 ### 2024/25
 
-- o Al-Hilal de Omdurman e o Al-Merreikh, do Sudão, jogaram como convidados, por causa da guerra no Sudão, sem poder ganhar o título ("hors concours"): o Al-Hilal terminou em 1º ("champion d'honneur") e o campeão é o FC Nouadhibou, 2º (decisão do Guilherme, 16/12/2026: os jogos e a tabela como a página); em 2025/26 os dois foram jogar a liga de Ruanda
+- FC Nzidane x AS Pompiers (rodada 27): 2-2, como o ogol, o Soccerway e a tabela da Wikipédia fr (a RSSSF dá 1-1); a classificação fica com os números dos jogos nesses dois clubes, um gol a mais para cada um que a tabela da RSSSF (Pompiers 31-30, Nzidane 31-42; pontos e posições iguais) (MTN1-008)
+- o Al-Hilal de Omdurman e o Al-Merreikh, do Sudão, jogaram como convidados, por causa da guerra no Sudão, sem poder ganhar o título ("hors concours"): o Al-Hilal terminou em 1º ("champion d'honneur") e o campeão é o FC Nouadhibou, 2º (decisão do Guilherme, 16/12/2026, D-147 A: os jogos e a tabela como a página); em 2025/26 os dois foram jogar a liga de Ruanda
 - ogol: 235 jogos casados (edição 189439 do ogol, 240 jogos)
+- tabela publicada x jogos — maur2025:24: AS Pompiers tabela [30, 9, 11, 10, 30, 29] jogos [30, 9, 11, 10, 31, 30] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — maur2025:24: FC Nzidane tabela [30, 6, 12, 12, 30, 41] jogos [30, 6, 12, 12, 31, 42] — a tabela da Wikipédia fecha com os jogos: erro de digitação da tabela da RSSSF (a classificação usa os números dos jogos)
+- corrigido — FC Nzidane x AS Pompiers (2025-05-03): placar 2-2 (ogol, Soccerway e a tabela da Wikipédia fr 2024-2025); a RSSSF dá 1-1 (MTN1-008)
 - placar diferente no ogol — ASC SNIM x Nouakchott King's (2024-10-19): RSSSF 0-1, ogol 1-1; fica o da RSSSF
 - placar diferente no ogol — ASC SNIM x FC Tevragh-Zeïne (2024-12-14): RSSSF 1-1, ogol 0-0; fica o da RSSSF
-- placar diferente no ogol — FC Nzidane x AS Pompiers (2025-05-03): RSSSF 1-1, ogol 2-2; fica o da RSSSF
 - placar diferente no ogol — AS Pompiers x AS Garde Nationale (2025-05-14): RSSSF 1-3, ogol 3-1; fica o da RSSSF
 - decidido fora de campo — AS Garde Nationale FC Nzidane (2024-10-28): awarded 0-3; originally 0-0
 - decidido fora de campo — FC Ksar Al-Hilal de Omdurman (2025-04-25): awarded 3-0; originally 1-1, Hilal fielded six foreign players; five are allowed
 
 ### 2025/26
 
+- Kaédi FC 1-0 Nouakchott King's (rodada 13): RSSSF e ogol 1-0; o Soccerway e a tabela da Wikipédia fr dão 0-0: fica o da RSSSF, com a nota no jogo, até uma 5ª fonte (MTN1-009)
 - ogol: 182 jogos casados (edição 206677 do ogol, 182 jogos)
 - decidido fora de campo — Kaédi FC ASC Gendrim (2025-12-07): awarded 3-0, originally 0-0; Gendrim fielded six foreigners
 - decidido fora de campo — FC Tevragh-Zeïne ASC Gendrim (2025-12-13): awarded 3-0, originally 1-2; Gendrim fielded six foreigners

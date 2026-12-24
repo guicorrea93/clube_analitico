@@ -19,6 +19,10 @@ _CONTRA = re.compile(r"\(?\b(o\.?\s?g\.?|o/g|own goal|og|e\.?c\.?|autogol|en con
 _PEN = re.compile(r"\(?\b(pen\.?|p\.?|pk|penalty|penal)\)?$", re.I)
 
 
+# o mesmo jogador com outra grafia na página -> a grafia da lista de artilheiros (CIV1-015: o artilheiro de 2008)
+MESMO_JOGADOR = {"Gohi Bi Cyriac": "Gohi Bi Zoro Cyriac", "Gogi Bi Zoro Cyriac": "Gohi Bi Zoro Cyriac"}
+
+
 def publico(texto: str) -> int | None:
     m = re.search(r"(?:tickets|att(?:endance)?\.?|público|espectadores)\s*:?\s*~?([\d.,]{3,})", texto, re.I)
     return int(re.sub(r"\D", "", m.group(1))) if m else None
@@ -50,6 +54,7 @@ def _lado(lado: str) -> list[dict] | None:
     ultimo: dict | None = None
     for item in _partes(lado):
         item = item.strip(" .;")
+        item = re.sub(r"\((\d)\s*/\s*(\d)\s*pen\.?\)", r"(\1, \2 pen)", item)   # "Aruna (2/1 pen.)": 2 gols, 1 de pênalti (CIV1-015)
         item = re.sub(r"\]\s*[A-Za-z][^\[\]\d]*$", "", item).strip()   # "57] result stood": a nota depois do "]" (RC5-080)
         if not item or re.fullmatch(r"later|\?+|date\s*\?|(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?|fev|abr|mai|ago|set|out|dez)\.?\s*\d{1,2}\s*\??(\s+or\s+.*)?", item, re.I):
             continue   # item que é só nota ("later", "date?", "Jun 30?", "Oct 4 or Nov ?"): sai, o resto vale
@@ -100,6 +105,7 @@ def _lado(lado: str) -> list[dict] | None:
         if limpo is None:
             return None
         nome, m2, a2, p2 = limpo
+        nome = MESMO_JOGADOR.get(nome, nome)
         if m2 is not None and minuto is None:
             minuto, acr = m2, a2
         if p2 and pens == 0:
@@ -200,6 +206,7 @@ def _corta_nota(texto: str) -> str:
         if not re.fullmatch(r"\s*(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?|fev|abr|mai|ago|set|out|dez)\.?\s*\d{1,2}\s*", antes, re.I):
             t = t[:i]
     t = re.sub(r"[,;]?\s*\b(?:due to|result stood|revoked|abandoned|awarded)\b.*$", "", t, flags=re.I)
+    t = re.sub(r"[,;]?\s*\batt(?:endance)?\.?\s*:?\s*~?[\d.,]{3,}\s*$", "", t, flags=re.I)   # "; att: 50,000" (público, CIV1-015)
     t = re.sub(r"\s+penalties\s*:.*$", "", t, flags=re.I)
     t = re.sub(r"(?:;\s*|\s+)(?:red cards?\s*:.*|[^;,\d]*\(\w{1,4}\)\s*red cards?\b.*)$", "", t, flags=re.I)
     t = re.sub(r";\s*(?:NB\b|N\.B\.|[^;]*\bstoppage\b).*$", "", t, flags=re.I)

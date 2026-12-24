@@ -115,7 +115,8 @@ def preparar(e: Edicao) -> dict:
                       "grupo": "", "esp": x.get("esp", ""), "extra": x, "j": None})
     # linha de nota que repete um jogo já listado ("Vélez Sarsfield 1-0 Boca Juniors." no resumo das decisões): sai
     pares = Counter((jg["m"], jg["v"]) for jg in jogos)
-    for jg in [jg for jg in jogos if pares[(jg["m"], jg["v"])] > 1 and jg["j"] and not jg["j"].texto.startswith(("wiki", "ogol", "espn"))]:
+    for jg in [jg for jg in jogos if pares[(jg["m"], jg["v"])] > 1 and jg["j"] and
+               not jg["j"].texto.startswith(("wiki", "ogol", "espn", "soccerway"))]:
         texto = linhas_pag(jg["j"].texto.split(":")[0])[int(jg["j"].texto.split(":")[1])].rstrip()
         # (abreviação com ponto no fim, "Rampla Jrs.", "Huracan B.", é jogo de verdade)
         if texto.endswith(".") and not re.search(r"\]\s*\.$", texto) and re.search(r"[A-Za-zÀ-ÿ]{5}\.$", texto):

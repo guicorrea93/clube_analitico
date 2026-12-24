@@ -19,8 +19,9 @@ Fontes dos jogos por edição:
   título no índice do topo); linha final None: a copa ou outra divisão (FIM_PADRAO).
 - o ogol (Botswana Premier League) tem os jogos de 2009/10 a 2025/26: a base dos jogos de 2011/12 (a RSSSF só traz a
   tabela final) e a 2ª fonte (data e placar) dos outros anos, casado em outras_fontes.
-Pontos: 2-1-0 até 1992 (as tabelas de 1988 e 1992 contam assim); 3-1-0 desde 1993 (a tabela do meio de 1996: 9 vitórias
-= 27 pontos; a de 1997: 12 vitórias e 4 empates = 40); 1993 a 1995 sem tabela com as vitórias.
+Pontos: 2-1-0 até 1995 (as tabelas de 1988 e 1992 contam assim; em 1993 o campeão fez 29 pontos em 22 jogos, número de 2
+por vitória; 1994 e 1995 sem tabela com os pontos); 3-1-0 desde 1996 (a tabela do meio de 1996: 9 vitórias = 27 pontos; a
+de 1997: 12 vitórias e 4 empates = 40).
 """
 from __future__ import annotations
 
@@ -128,7 +129,9 @@ _POR["1981"].obs = ("a RSSSF só traz o campeão e o vice (o BDF XI ganhou o tí
                     "que escalou jogador irregular; o Centre Chiefs terminou um ponto atrás)")
 _POR["1983"].obs = ("a RSSSF só traz o campeão e uma tabela de novembro, do meio da temporada (o BDF XI na frente); o "
                     "campeão foi o Township Rollers")
-_POR["1990"].obs = "a RSSSF só traz os dois primeiros da tabela final e dois jogos da fase final"
+_POR["1990"].obs = ("a RSSSF só traz os dois primeiros da tabela final e dois jogos da fase final; rebaixado: Nico United "
+                    "(\"NB: Nico United were relegated\"), fora da classificação: a página não diz a posição nem o número "
+                    "de clubes da liga")
 _POR["1991"].obs = "a RSSSF só traz o campeão e uma tabela de agosto, do meio da temporada"
 _POR["1993"].obs = "a RSSSF só traz os dois primeiros da tabela final (empatados em pontos) e um jogo"
 _POR["1994"].obs = "a RSSSF só traz os três primeiros e os dois últimos da tabela final, sem números"
@@ -137,9 +140,10 @@ _POR["1988"].obs = "a RSSSF só traz a tabela final (\"Reported Final Table\")"
 _POR["1992"].obs = "a RSSSF só traz a tabela final"
 _POR["1997"].obs = "a RSSSF só traz a tabela final"
 _POR["1998"].obs = "a RSSSF só traz a tabela final"
-# 1999: a "Mini League" de transição (decisão do Guilherme, 16/12/2026, opção A)
+# 1999: a "Mini League" de transição (decisão do Guilherme, 16/12/2026, opção A; registrada na revisão como D-141 =
+# BOT1-D1, opção A: o título fica, com a nota)
 _POR["1999"].obs = ("\"Mini League\" de transição, em turno único, sem acesso nem rebaixamento; a RSSSF avisa que o título "
-                    "\"may not be official\" (entra como a lista da RSSSF a conta; decisão do Guilherme, 16/12/2026)")
+                    "\"may not be official\" (entra como a lista da RSSSF a conta; decisão do Guilherme, 16/12/2026, D-141)")
 _POR["1999"].incompleta = "jogos incompletos (só os resultados que a página traz)"
 # 2003: a "Mini-League" (turno único) depois da briga entre a BFA e a BOSA, com desempate do título
 _POR["2003"].fases = [(r"^Championship Playoff\b", "Desempate do título")]
@@ -154,9 +158,10 @@ for _t in ("1999/00", "2003/04", "2004/05"):
 _POR["1999/00"].obs = ("vários jogos com o placar incerto na página (\"[?]\", \"[inferred]\", \"also reported\") e alguns sem "
                        "resultado; a classificação é a tabela final")
 _POR["2003/04"].obs = ("a página só traz uma tabela \"reportada\" (20 a 22 jogos por clube, com os resultados conhecidos "
-                       "desde 10 de maio); o campeão (BDF XI) e o vice (Police XI) são os que a página dá abaixo dela; o "
-                       "Jwaneng Comets e o Mochudi Centre Chiefs foram à repescagem com a 2ª divisão (fora do pacote), e o "
-                       "Comets caiu")
+                       "desde 10 de maio), que não é a final: a classificação é incompleta (D-142): o campeão (BDF XI) e o "
+                       "vice (Police XI) que a página dá abaixo dela e, no fim, os dois últimos, que foram à repescagem com "
+                       "a 2ª divisão (fora do pacote): o Jwaneng Comets caiu e o Mochudi Centre Chiefs ficou; do 3º ao 10º "
+                       "a ordem final não é conhecida (a tabela reportada fica nas tabelas publicadas)")
 _POR["2004/05"].obs = "faltam alguns jogos na página (221 de 240); a classificação é a tabela final"
 # 2003/04: "Relegation Playoff: Comets, Centre Chiefs" é a observação da tabela (os dois foram à repescagem com a 2ª
 # divisão, que fica de fora), não o título de uma fase
@@ -169,10 +174,11 @@ _POR["2019/20"].obs = ("abandonado em 14 de junho de 2020 (covid-19); a tabela d
                        "campeão)")
 
 # ---------------------------------------------------------------------------------------------------- sistema de pontos
-# 2-1-0 até 1992 (1988: 13 vitórias e 5 empates = 31 pontos; 1992: 13 e 4 = 30); 3-1-0 desde 1993 (1996, tabela do meio
-# da temporada: 9 vitórias = 27; 1997: 12 vitórias e 4 empates = 40)
+# 2-1-0 até 1995 (1988: 13 vitórias e 5 empates = 31 pontos; 1992: 13 e 4 = 30; 1993: o campeão com 29 pontos em 22 jogos,
+# número de 2 por vitória, BOT1-010); 3-1-0 desde 1996 (1996, tabela do meio da temporada: 9 vitórias = 27; 1997: 12
+# vitórias e 4 empates = 40). 1994 e 1995 sem tabela com os pontos: fica o sistema anterior até a 1ª prova de 3 (1996)
 for _x in EDICOES:
-    if _x.ano_inicio <= 1992:
+    if _x.ano_inicio <= 1995:
         _x.sistema = (2, 1, 0)
 
 

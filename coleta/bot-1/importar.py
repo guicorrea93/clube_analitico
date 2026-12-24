@@ -26,10 +26,10 @@ sys.path.insert(0, str(AQUI))
 import autores  # noqa: E402
 import outras_fontes  # noqa: E402
 import wiki_tabelas  # noqa: E402
-from clubes_bot import CLUBES, PAIS, clube  # noqa: E402
+from clubes_bot import CLUBES, OBS_CLUBE, PAIS, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
-from explicacoes import EXPLICACOES  # noqa: E402
+from explicacoes import EXPLICACOES, POSSIVEL_REPETIDO  # noqa: E402
 from ler_rsssf import campeoes, parcial  # noqa: E402
 from rsssf_africa import chave, reposiciona_pelos_pontos, sem_marca, so_vencedor  # noqa: E402
 
@@ -48,15 +48,74 @@ TABELAS_CLASS: dict[str, list[str]] = {}
 # tabelas que fecham a classificação, depois dos clubes que só jogaram a 1ª fase
 TABELAS_FIM: dict[str, list[str]] = {}
 # ordem final decidida fora das tabelas: a lista inteira, ou só o topo (os outros clubes vêm depois, na ordem calculada)
-ORDEM_FINAL: dict[str, list[str]] = {
-    # a tabela "reportada" não é a final: "Champions: Botswane Defence Force / Runners-Up: Police XI"
-    "2003/04": ["BDF XI", "Police XI"],
+ORDEM_FINAL: dict[str, list[str]] = {}
+# classificação incompleta escrita à mão (a página não tem a ordem final): (posição, clube, observação); os outros clubes da
+# edição ficam fora da classificação (D-38: a lista "jogaram nesta edição, fora da classificação final")
+CLASS_PARCIAL: dict[str, list[tuple[int, str, str]]] = {
+    # 2003/04 (D-142 = BOT1-D2, opção A; BOT1-003): a página só tem a tabela "reportada" (20 a 22 jogos por clube, "progressed
+    # with known results since May 10"), que não é a final; abaixo dela: "Champions: Botswane Defence Force / Runners-Up:
+    # Police XI / Relegation Playoff: Comets, Centre Chiefs" e "bottom-2 clubs to play with 6 second level teams". Os dois
+    # da repescagem são os dois últimos: o Centre Chiefs é o 12º (19 pontos em 22 jogos, abaixo de todos os outros, que já
+    # tinham 23 ou mais) e o Comets o 11º. Do 3º ao 10º a ordem final não é conhecida (a tabela reportada fica nas tabelas
+    # publicadas)
+    "2003/04": [(1, "BDF XI", "campeão (bots04: \"Champions: Botswane Defence Force\"); na tabela reportada: 21 jogos, 38 pontos"),
+                (2, "Police XI", "vice (bots04: \"Runners-Up: Police XI\"); na tabela reportada: 20 jogos, 33 pontos"),
+                (11, "Jwaneng Comets", "11º: um dos dois últimos, foi à repescagem com a 2ª divisão e caiu (bots04: \"4.Jwaneng "
+                                       "Comets ... Relegated\"); na tabela reportada: 22 jogos, 25 pontos"),
+                (12, "Mochudi Centre Chiefs", "12º: um dos dois últimos, foi à repescagem com a 2ª divisão e ficou (bots04: 1º "
+                                              "do grupo sul da repescagem); na tabela reportada: 22 jogos, 19 pontos")],
 }
-# rebaixamento que a tabela não diz (ou diz errado)
+# rebaixamento que a tabela não diz (ou diz errado); "" tira a marca (reintegrado)
 SITUACAO_FIXA: dict[str, dict[str, str]] = {
-    # o Comets caiu na repescagem com a 2ª divisão ("4.Jwaneng Comets ... Relegated"; o Centre Chiefs ficou)
+    # abaixo da linha de corte da tabela final (bots92: "-----" antes do 12.Comets; "Promoted: Fighters"; bots01: antes do
+    # BMC e do Satmos), sem a palavra "Relegated" na linha (BOT1-001)
+    "1992": {"Jwaneng Comets": "rebaixado"},
+    "2000/01": {"Gilport Lions": "rebaixado", "FC Satmos": "rebaixado"},
+    # o 14º foi à repescagem com a 2ª divisão e perdeu (BOT1-001; Wikipédia fr, "Tableau d'honneur", relégué3)
     "2003/04": {"Jwaneng Comets": "rebaixado"},
+    "2004/05": {"Union Flamengo Santos": "rebaixado"},
+    "2005/06": {"Mogoditshane Fighters": "rebaixado"},
+    "2008/09": {"Mogoditshane Fighters": "rebaixado"},
+    "2009/10": {"Killer Giants": "rebaixado"},
+    "2010/11": {"Motlakase Power Dynamos": "rebaixado"},
+    # 2011/12 (BOT1-001, BOT1-002): "NB: Notwane were later reinstated as both Police XI and promoted side Security Systems
+    # ... were refused admission for failure to pay subscription fees" e "BR Highlanders ... (thanks to demotion Police XI and
+    # Security Systems)"; a Wikipédia fr: relégués FC Satmos, Great North Tigers e Police XI
+    "2011/12": {"Notwane FC": "", "Police XI": "rebaixado"},
 }
+# observação da linha da classificação (o porquê da SITUACAO_FIXA)
+OBS_FIXA: dict[str, dict[str, str]] = {
+    "1992": {"Jwaneng Comets": "rebaixado: abaixo da linha de corte da tabela (bots92)"},
+    "2000/01": {"Gilport Lions": "rebaixado: abaixo da linha de corte da tabela (bots01)",
+                "FC Satmos": "rebaixado: abaixo da linha de corte da tabela (bots01)"},
+    "2004/05": {"Union Flamengo Santos": "rebaixado: perdeu a repescagem com a 2ª divisão (bots05: \"1.Naughty Boys ... "
+                                         "Promoted\")"},
+    "2005/06": {"Mogoditshane Fighters": "rebaixado: perdeu a repescagem com a 2ª divisão (bots06: \"3.Mogoditshane Fighters "
+                                         "... Relegated\")"},
+    "2008/09": {"Mogoditshane Fighters": "rebaixado: perdeu a repescagem com a 2ª divisão (bots09: \"3.Mogoditshane Fighters "
+                                         "... Relegated\")"},
+    "2009/10": {"Killer Giants": "rebaixado: perdeu a repescagem com a 2ª divisão (bots2010: \"2.Killer Giants ... "
+                                 "Relegated\")"},
+    "2010/11": {"Motlakase Power Dynamos": "rebaixado: perdeu a repescagem com a 2ª divisão (Wikipédia fr, \"Tableau "
+                                           "d'honneur\"; não joga a 2011/12)"},
+    "2011/12": {"Notwane FC": "reintegrado (vaga do Police XI): bots2012, \"Notwane were later reinstated\"",
+                "Police XI": "rebaixado fora de campo: não pagou a inscrição (bots2012: \"refused admission for failure to "
+                             "pay subscription fees\")"},
+}
+# rebaixados que a página dá e que estão fora da classificação incompleta: (clube, posição, nota). Entram no fim, sem
+# números (D-134 A, D-38; BOT1-001), na posição dos últimos da liga de 12 (1993: 22 jogos por clube; 1996: a tabela do meio
+# da temporada tem 12 clubes); a ordem entre os dois não é conhecida
+REBAIXADOS_FORA: dict[str, list[tuple[str, int, str]]] = {
+    "1993": [("Mogoditshane Fighters", 11, "posição desconhecida (11º ou 12º); rebaixado: bots93, \"Relegated: Fighters, Prisons\""),
+             ("Prisons XI", 12, "posição desconhecida (11º ou 12º); rebaixado: bots93, \"Relegated: Fighters, Prisons\"")],
+    "1996": [("TASC", 11, "posição desconhecida (11º ou 12º); rebaixado: bots96, \"Relegated: Tasc and Boteti Young Fighters\""),
+             ("Boteti Young Fighters", 12, "posição desconhecida (11º ou 12º); rebaixado: bots96, \"Relegated: Tasc and "
+                                           "Boteti Young Fighters\"")],
+}
+# número de clubes que a classificação não mostra (BOT1-011): 1993 (22 jogos por clube: liga de 12), 1994 ("11.Centre
+# Chiefs / 12.Comets"), 1996 (tabela do meio da temporada com 12), 2003 (bots03: os 12 da "Mini-League") e 2003/04 (a
+# tabela reportada). As edições só com o campeão, o topo ou uma tabela do meio da temporada ficam sem o número
+NUM_CLUBES: dict[str, int] = {"1993": 12, "1994": 12, "1996": 12, "2003": 12, "2003/04": 12}
 # edição com tão poucos jogos que a classificação calculada não diz nada: só o campeão da lista
 SO_CAMPEAO: dict[str, str] = {}
 # convidados fora da disputa do título ("hors concours"): ficam na posição da tabela, sem situação; o campeão é o
@@ -83,7 +142,11 @@ def id_edicao(e: Edicao) -> str:
     return re.sub(r"[^0-9a-z]+", "-", chave(e.temporada))
 
 
-def especial(esp: str) -> str:
+def especial(esp: str, so_venc: bool = False) -> str:
+    """Código do resultado especial no pacote. "A bt B" / "A lt B" (só o vencedor, sem placar): "vit_m" / "vit_v", vitória
+    sem placar conhecido, não W.O. (BOT1-012 = CIV1-014; o código que o painel já conhece, como na Oceania)."""
+    if so_venc and esp in ("wo_m", "wo_v"):
+        return "vit_m" if esp == "wo_m" else "vit_v"
     return {"wo_m": "wo", "wo_v": "wo", "awd": "awd", "abd": "abd", "anulado": "n/p", "n/p": "n/p", "emp": "emp"}.get(esp, "")
 
 
@@ -135,6 +198,13 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
             log.append(f"campeão diferente na Wikipédia: {wc} (RSSSF: {campeao})")
     wk = wiki_por_clube(e)
     final = classificacao(e, p, calc, nivel, campeao, vice, clubes, difs, wk, log)
+    # rebaixados fora da classificação incompleta: no fim, sem números, com a marca (BOT1-001)
+    for c, pos, nota in REBAIXADOS_FORA.get(e.temporada, []):
+        assert c not in {r["clube"] for r in final}, (e.temporada, c)
+        assert not final or pos > final[-1]["pos"], (e.temporada, c)
+        final.append({"clube": c, "pos": pos, "j": None, "v": None, "e": None, "d": None, "gp": None, "gc": None, "pts": None,
+                      "ajuste": None, "obs": "relegated", "nota": nota, "sem_pos": True,
+                      "fonte": "RSSSF (rebaixado fora da classificação incompleta)"})
     return {"e": e, "p": p, "difs": difs, "log": log, "clubes": clubes, "campeao": campeao, "camp_txt": camp_txt,
             "final": final, "fases": fases, "wiki": wk}
 
@@ -153,6 +223,13 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     vezes jogos e pontos), ela é a classificação. O campeão da lista oficial fica em 1º e o vice (desde 1956/57) em 2º."""
     if e.parcial:
         return parcial_class(e, campeao, vice, log)
+    if e.temporada in CLASS_PARCIAL:   # (2003/04, D-142 A)
+        linhas = [{"clube": c, "pos": pos, "j": None, "v": None, "e": None, "d": None, "gp": None, "gc": None, "pts": None,
+                   "ajuste": None, "obs": "", "nota": nota, "fonte": f"RSSSF ({e.trechos[0][0]}, classificação incompleta)"}
+                  for pos, c, nota in CLASS_PARCIAL[e.temporada]]
+        assert linhas[0]["clube"] == campeao and (not vice or linhas[1]["clube"] == vice), e.temporada
+        assert {r["clube"] for r in linhas} <= set(clubes), e.temporada
+        return linhas
     if e.temporada in SO_CAMPEAO:
         return podio([], campeao, vice, log)
     tabs = [tb for tb in p["tabelas"] if not tb.get("acumulada") and not tb.get("parcial") and not tb.get("desempate")]
@@ -313,10 +390,10 @@ def gravar(eds: list[dict]) -> None:
     PACOTE.mkdir(parents=True, exist_ok=True)
     (PACOTE / "competicao.json").write_text(json.dumps({
         "slug": SLUG, "nome": "Campeonato Botsuanês", "nome_curto": "Botsuanês", "tipo": "liga", "nivel": 1,
-        "pais": "BOT", "pais_nome": "Botswana", "regiao": None, "confederacao": "CAF", "rotulo_painel": "Botsuanês",
-        "menu_painel": "Botswana · 1ª divisão", "do_painel": "do Campeonato Botsuanês",
+        "pais": "BOT", "pais_nome": "Botsuana", "regiao": None, "confederacao": "CAF", "rotulo_painel": "Botsuanês",
+        "menu_painel": "Botsuana · 1ª divisão", "do_painel": "do Campeonato Botsuanês",
         "o_painel": "o Campeonato Botsuanês",
-        "observacao": "Campeonato nacional de Botswana de 1967 a 2025/26, como a lista de campeões da RSSSF (Castle "
+        "observacao": "Campeonato nacional de Botsuana de 1967 a 2025/26, como a lista de campeões da RSSSF (Castle "
                       "Super League, Premier League, FNB Premiership): 51 campeões. 1966, 1968 e 1971 a 1977 sem campeão "
                       "conhecido; 2020/21 não teve campeonato. 1999 é a mini liga de transição (o título talvez não seja "
                       "oficial) e 2003 a mini liga depois da briga entre as duas federações."},
@@ -368,8 +445,13 @@ def gravar(eds: list[dict]) -> None:
                 nomes_fonte[j["m"]][f"{pref}:{x.mandante}"].append(e.ano_inicio)
                 nomes_fonte[j["v"]][f"{pref}:{x.visitante}"].append(e.ano_inicio)
             gm, gv = j["gm"], j["gv"]
-            esp = especial(j["esp"])
+            esp = especial(j["esp"], bool(x and so_vencedor(x.nota) and gm is None))
             obs = []
+            # placar deduzido pela RSSSF para fechar a tabela ("[inferred]") e mando incerto ("home/away unclear") (BOT1-007)
+            if x and re.search(r"\binferred\b", x.nota or "", re.I):
+                obs.append("resultado inferido pela RSSSF")
+            if x and re.search(r"home/away (unclear|unknown)", x.nota or "", re.I):
+                obs.append("mando incerto")
             if j["esp"] in ("wo_m", "wo_v"):
                 venc = j["m"] if j["esp"] == "wo_m" else j["v"]
                 if gm is not None:
@@ -398,6 +480,8 @@ def gravar(eds: list[dict]) -> None:
                 obs.append(sem_marca(x.nota))
             if ex and ex.get("obs"):
                 obs.append(ex["obs"])
+            if x and (rep := POSSIVEL_REPETIDO.get((e.temporada, x.texto))):
+                obs.append(rep)
             texto_autores = x.gols_texto if x else ""
             sep = None
             if x and gm is not None and esp == "" and autores.eh_autores(texto_autores):
@@ -423,6 +507,14 @@ def gravar(eds: list[dict]) -> None:
                 fonte_id += f" ogol:{go['id']}"
                 rodada = rodada or go.get("rodada")
                 data = data or (go["data"] if go["data"][:4] != "0000" else None)
+            # desempate do título fora da liga: sem rodada (a da liga vinha herdada da última lida; BOT1-009)
+            if j["fase"].startswith("Desempate"):
+                rodada = None
+            # 2013/14: até 28/01/2014 o Police XI era o Wonder Sporting, que subiu da 1ª divisão sul (bots2014: "Wonder
+            # Sporting were renamed Police XI on Jan 29"; fusão com o Police XI, D-29: um cadastro só) (BOT1-016)
+            if e.temporada == "2013/14" and "Police XI" in (j["m"], j["v"]) and (not data or data < "2014-01-29"):
+                obs.append("o Police XI jogava como Wonder Sporting (renomeado Police XI em 29/01/2014, depois da fusão)"
+                           + ("" if data else "; data desconhecida"))
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, None, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, None,
@@ -432,17 +524,19 @@ def gravar(eds: list[dict]) -> None:
         # classificação final (o vice é o primeiro depois do campeão que não é convidado fora da disputa do título)
         final = d["final"]
         fora = FORA_DO_TITULO.get(e.temporada, {})
-        vice = next((r["clube"] for r in final if r["clube"] != d["campeao"] and r["clube"] not in fora), "") \
-            if len(final) > 1 and d["campeao"] else ""
+        # (o rebaixado sem posição conhecida, REBAIXADOS_FORA, não é vice)
+        vice = next((r["clube"] for r in final if r["clube"] != d["campeao"] and r["clube"] not in fora and not r.get("sem_pos")),
+                    "") if len(final) > 1 and d["campeao"] else ""
         for r in final:
             usados.add(r["clube"])
+            obs_l = [OBS_FIXA.get(e.temporada, {}).get(r["clube"]), r.get("nota"),
+                     r.get("anulado") or fora.get(r["clube"]) or ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "")]
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
                                              r["pts"], r["ajuste"],
                                              SITUACAO_FIXA.get(e.temporada, {}).get(r["clube"],
                                                  situacao(r, d["campeao"], vice, bool(e.cancelada), fora)),
                                              FONTE_TITULO.get(e.temporada, r["fonte"]) if r["pos"] == 1 else r["fonte"],
-                                             r.get("anulado") or fora.get(r["clube"]) or
-                                             ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "")])
+                                             "; ".join(x for x in obs_l if x)])
         # tabelas publicadas (as da página da RSSSF)
         vistas = set()
         for tb in p["tabelas"]:
@@ -480,8 +574,19 @@ def gravar(eds: list[dict]) -> None:
         d["formato"] = formato_
         pv, pe, pd = e.pontos
         sistema = f"pontos {pv}-{pe}-{pd} (vitória, empate, derrota)" if pd or pe != 1 else ""
-        obs_ed = "; ".join(x for x in (e.cancelada, e.obs, sistema) if x)
-        L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(final) or len(d["clubes"]), e.pontos_vitoria,
+        # placares deduzidos pela RSSSF para fechar a tabela ("[inferred]"): o aviso vai também na edição (BOT1-007)
+        n_inf = sum(1 for j in p["jogos"] if j["j"] and re.search(r"\binferred\b", j["j"].nota or "", re.I))
+        inferidos = f"parte dos resultados é inferida pela RSSSF ({n_inf} jogo{'s' if n_inf > 1 else ''})" if n_inf else ""
+        obs_ed = "; ".join(x for x in (e.cancelada, e.obs, sistema, inferidos) if x)
+        # número de clubes (BOT1-011): o da liga quando a página o dá (NUM_CLUBES); sem classificação completa, vazio
+        if e.temporada in NUM_CLUBES:
+            n_clubes = NUM_CLUBES[e.temporada]
+        elif e.sem_jogos and not e.tabelas:
+            n_clubes = None
+        else:
+            n_clubes = len(final) or len(d["clubes"])
+        d["n_clubes"] = n_clubes
+        L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, n_clubes, e.pontos_vitoria,
                              # empate e derrota só quando não são 1 e 0 (vazias valem 1 e 0)
                              *(e.pontos[1:] if e.pontos[1:] != (1, 0) else ("", "")),
                              formato_, d["campeao"] or "", vice,
@@ -500,8 +605,8 @@ def gravar(eds: list[dict]) -> None:
         for nf, anos in sorted(nomes_fonte[c].items()):
             a = sorted(set(anos))
             partes.append(f"{nf}:{a[0]}" + (f"-{a[-1]}" if a[-1] != a[0] else ""))
-        L["clubes"].append([c, prov or None, cid or None, PAIS.get(c, "BOT"), "|".join(partes)])
-    _csv("clubes.csv", ["clube", "regiao", "cidade", "pais", "nomes_fonte"], L["clubes"])
+        L["clubes"].append([c, prov or None, cid or None, PAIS.get(c, "BOT"), "|".join(partes), OBS_CLUBE.get(c)])
+    _csv("clubes.csv", ["clube", "regiao", "cidade", "pais", "nomes_fonte", "observacao"], L["clubes"])
     _csv("edicoes.csv", ["temporada", "ano_inicio", "ano_fim", "nome_oficial", "num_clubes", "pontos_vitoria", "pontos_empate", "pontos_derrota",
                          "formato", "campeao", "vice",
                          "fontes", "observacao"], L["edicoes"])
@@ -612,7 +717,8 @@ def relatorio(eds: list[dict]) -> None:
               "a lista usa o ano do fim (o \"2000\" é a 1999/00 ... o \"2026\" a 2025/26). Pesquisa de 16/12/2026, "
               "aprovada pelo Guilherme em 16/12.", "",
               "**Decisões do Guilherme (16/12, opção A nas duas):** a mini liga de transição de 1999 entra, com a nota da "
-              "RSSSF (\"this title may not be official\"); 1967, 1969 e 1970 entram sem jogos, só com o campeão.", "",
+              "RSSSF (\"this title may not be official\"; D-141 = BOT1-D1, opção A); 1967, 1969 e 1970 entram sem jogos, só "
+              "com o campeão. 2003/04: classificação incompleta (D-142 = BOT1-D2, opção A).", "",
               "**Fora do pacote:** a liga da época colonial (Bechuanaland Union, 1949 a 1977), os anos sem campeão conhecido "
               "(1966, 1968, 1971 a 1977), a 2020/21 (não teve campeonato), a 2026/27 (em andamento), as copas e as divisões "
               "de baixo.", "",
@@ -626,7 +732,8 @@ def relatorio(eds: list[dict]) -> None:
               "notas das páginas. Regras em `coleta/bot-1/clubes_bot.py`.", "",
               "**Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos); nos anos de "
               "grupos e fase final, a tabela da fase final abre a classificação. Jogo com só o vencedor conhecido "
-              "(\"bt\", \"lt\") entra sem placar; empate sem placar (\"drw\", \"tie\") entra sem placar, com o resultado "
+              "(\"bt\", \"lt\") entra sem placar, com o resultado especial \"vit_m\"/\"vit_v\" (vitória sem placar, não "
+              "W.O.); empate sem placar (\"drw\", \"tie\") entra sem placar, com o resultado "
               "especial \"emp\" (a conferência conta o empate, sem gols).", "",
               "| Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Formato |",
               "|---|---|---|---|---|---|---|---|"]
@@ -634,7 +741,7 @@ def relatorio(eds: list[dict]) -> None:
     for d in eds:
         e = d["e"]
         c = conf[e.temporada]
-        linhas.append(f"| {e.temporada} | {len(d['final']) or len(d['clubes'])} | {c[1]} ({c[2]}) | {c[5]} | {c[6]} | {c[3]} / {c[4]} | "
+        linhas.append(f"| {e.temporada} | {d.get('n_clubes') or '—'} | {c[1]} ({c[2]}) | {c[5]} | {c[6]} | {c[3]} / {c[4]} | "
                       f"{d['campeao'] or '—'} | {d.get('formato', '')} |")
     linhas += ["", "## Conferência e correções, edição a edição", ""]
     for d in eds:
@@ -655,7 +762,11 @@ def relatorio(eds: list[dict]) -> None:
             fontes.append(f"ogol: {len(og['ligado'])} jogos casados (edição {og['edicao']} do ogol, {og.get('n', 0)} jogos)")
         extras = [f"jogo acrescentado à mão — {j['m']} {j['gm']}-{j['gv']} {j['v']}: {j['extra'].get('obs') or j['extra']['fonte_id']}"
                   for j in d["p"]["jogos"] if j.get("extra")]
-        itens = EXPLICACOES.get(e.temporada, []) + [x for x in (e.cancelada, e.incompleta, e.obs) if x] + fontes + extras + \
+        from explicacoes import CONSERTA_TEXTO
+        pags = {pg for pg, *_ in e.trechos + e.tabelas}
+        consertos = [f"texto da página corrigido — {pg}:{n} «{a}» -> «{b}»: {m}"
+                     for (pg, n), (a, b, m) in CONSERTA_TEXTO.items() if pg in pags]
+        itens = EXPLICACOES.get(e.temporada, []) + [x for x in (e.cancelada, e.incompleta, e.obs) if x] + fontes + extras + consertos + \
             diagnostico(d) + d["log"] + especiais
         linhas.append(f"### {e.temporada}")
         linhas.append("")

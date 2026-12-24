@@ -50,7 +50,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0034,2002,Fase final,,6,2002-10-31,,AS Adema,Stade Olympique de l'Emyrne,149,0,,,,,,,RSSSF,rsssf:madag02:123,,"o SOE marcou 149 gols contra em protesto contra uma decisão do árbitro (""SOE scored 149 own goals in protest over a refereeing decision""); a tabela da página conta o placar"
 2003-0001,2003,Primeira fase,A,1,2003-08-08,,Tanambao FC,Espoir Afoma,4,1,,,,,,,RSSSF,rsssf:madag03:20,,
 2003-0002,2003,Primeira fase,A,1,2003-08-08,,Pêche et Froid de l'Océan Indien,Ecoredipharm,0,1,,,,,,,RSSSF,rsssf:madag03:21,,
-2003-0003,2003,Primeira fase,A,1,,,Aigles de Sakaraha,ASA de Marovoay,,,,,wo,,,,RSSSF,rsssf:madag03:23,,vitória do Aigles de Sakaraha sem placar conhecido (a página diz só quem venceu)
+2003-0003,2003,Primeira fase,A,1,,,Aigles de Sakaraha,ASA de Marovoay,,,,,vit_m,,,,RSSSF,rsssf:madag03:23,,vitória do Aigles de Sakaraha sem placar conhecido (a página diz só quem venceu)
 2003-0004,2003,Primeira fase,A,2,2003-08-10,,Pêche et Froid de l'Océan Indien,ASA de Marovoay,1,1,,,,,,,RSSSF,rsssf:madag03:26,,
 2003-0005,2003,Primeira fase,A,2,2003-08-10,,Espoir Afoma,Ecoredipharm,1,7,,,,,,,RSSSF,rsssf:madag03:27,,
 2003-0006,2003,Primeira fase,A,2,2003-08-10,,Tanambao FC,Aigles de Sakaraha,1,1,,,,,,,RSSSF,rsssf:madag03:28,,
@@ -197,7 +197,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0017,2005,Primeira fase,C,,,,St Paul Marovoay,FC Jirama de Antsirabe,0,0,,,,,,,RSSSF,rsssf:madag05:47,,
 2005-0018,2005,Primeira fase,C,,,,USCA Foot,FC Avenir Ihorombe,1,0,,,,,,,RSSSF,rsssf:madag05:48,,
 2005-0019,2005,Primeira fase,D,,,,Ecoredipharm,SUCA Ambalavao,6,0,,,,,,,RSSSF,rsssf:madag05:52,,
-2005-0020,2005,Primeira fase,D,,,,FC2A Amboasary Atsimo,EFFI PMU Itasy,,,,,wo,,,,RSSSF,rsssf:madag05:53,,vitória do FC2A Amboasary Atsimo sem placar conhecido (a página diz só quem venceu)
+2005-0020,2005,Primeira fase,D,,,,FC2A Amboasary Atsimo,EFFI PMU Itasy,,,,,vit_m,,,,RSSSF,rsssf:madag05:53,,vitória do FC2A Amboasary Atsimo sem placar conhecido (a página diz só quem venceu)
 2005-0021,2005,Primeira fase,D,,,,FC2A Amboasary Atsimo,Ecoredipharm,1,1,,,,,,,RSSSF,rsssf:madag05:56,,
 2005-0022,2005,Primeira fase,D,,,,EFFI PMU Itasy,SUCA Ambalavao,3,0,,,,,,,RSSSF,rsssf:madag05:58,,
 2005-0023,2005,Primeira fase,D,,,,FC2A Amboasary Atsimo,VKT Vangaindrano,5,0,,,,,,,RSSSF,rsssf:madag05:59,,
@@ -262,7 +262,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0082,2005,Final,,5,2006-06-04,,USJF/Ravinala,USCA Foot,,,,,wo,,,,RSSSF,rsssf:madag05:225,,W.O.: vitória do USCA Foot (a tabela conta a vitória sem gols); w/o
 2006-0001,2006,Primeira fase,1,1,2006-09-13,,FC Jirama de Sava,AS Spoutnik,0,1,,,,,,,RSSSF,rsssf:madag06:21,,
 2006-0002,2006,Primeira fase,1,1,2006-09-13,,Varatraza,COSPN,0,1,,,,,,,RSSSF,rsssf:madag06:22,,
-2006-0003,2006,Primeira fase,1,2,2006-09-15,,FC Jirama de Sava,Varatraza,,,,,wo,,,,RSSSF,rsssf:madag06:25,,vitória do FC Jirama de Sava sem placar conhecido (a página diz só quem venceu)
+2006-0003,2006,Primeira fase,1,2,2006-09-15,,FC Jirama de Sava,Varatraza,,,,,vit_m,,,,RSSSF,rsssf:madag06:25,,vitória do FC Jirama de Sava sem placar conhecido (a página diz só quem venceu)
 2006-0004,2006,Primeira fase,1,3,2006-09-17,,Varatraza,AS Spoutnik,1,0,,,,,,,RSSSF,rsssf:madag06:29,,
 2006-0005,2006,Primeira fase,1,3,2006-09-17,,FC Jirama de Sava,COSPN,2,2,,,,,,,RSSSF,rsssf:madag06:30,,
 2006-0006,2006,Primeira fase,2,1,2006-09-13,,ASCUM,AS Andry,2,1,,,,,,,RSSSF,rsssf:madag06:37,,
@@ -287,10 +287,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0025,2006,Primeira fase,6,1,2006-09-13,,Aigles de Sakaraha,AS Espoir Ambovombe,2,4,,,,,,,RSSSF,rsssf:madag06:99,,
 2006-0026,2006,Primeira fase,6,1,2006-09-13,,FC Fort Dauphin,FSF Fianarantsoa,0,2,,,,,,,RSSSF,rsssf:madag06:100,,
 2006-0027,2006,Primeira fase,6,3,2006-09-17,,AS Espoir Ambovombe,FC Fort Dauphin,0,0,,,,,,,RSSSF,rsssf:madag06:107,,
-2006-0028,2006,Primeira fase,7,1,2006-09-13,,FC Tigre de Morondava,MTM Maintirano,,,,,wo,,,,RSSSF,rsssf:madag06:115,,vitória do MTM Maintirano sem placar conhecido (a página diz só quem venceu)
+2006-0028,2006,Primeira fase,7,1,2006-09-13,,FC Tigre de Morondava,MTM Maintirano,,,,,vit_v,,,,RSSSF,rsssf:madag06:115,,vitória do MTM Maintirano sem placar conhecido (a página diz só quem venceu)
 2006-0029,2006,Primeira fase,7,1,2006-09-13,,FC Tiko,Ajesaia,1,0,,,,,,,RSSSF,rsssf:madag06:116,,
 2006-0030,2006,Primeira fase,7,2,2006-09-15,,FC Tigre de Morondava,FC Tiko,1,0,,,,,,,RSSSF,rsssf:madag06:119,,
-2006-0031,2006,Primeira fase,7,2,2006-09-15,,MTM Maintirano,Ajesaia,,,,,wo,,,,RSSSF,rsssf:madag06:120,,vitória do Ajesaia sem placar conhecido (a página diz só quem venceu)
+2006-0031,2006,Primeira fase,7,2,2006-09-15,,MTM Maintirano,Ajesaia,,,,,vit_v,,,,RSSSF,rsssf:madag06:120,,vitória do Ajesaia sem placar conhecido (a página diz só quem venceu)
 2006-0032,2006,Primeira fase,7,3,2006-09-17,,MTM Maintirano,FC Tiko,1,0,,,,,,,RSSSF,rsssf:madag06:123,,
 2006-0033,2006,Primeira fase,7,3,2006-09-17,,Ajesaia,FC Tigre de Morondava,1,0,,,,,,,RSSSF,rsssf:madag06:124,,
 2006-0034,2006,Primeira fase,8,1,2006-09-13,,AS Fortior,FCMM Mananara,3,1,,,,,,,RSSSF,rsssf:madag06:131,,
@@ -366,7 +366,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0024,2007,Primeira fase,5,3,2007-09-02,,FC JEM Manakara,FC Imango,,,,,n/p,,,,RSSSF,rsssf:madag07:118,,"jogo anulado; w/o; excluído depois de não comparecer à 1ª rodada (""FC Imango excluded after no show in first round""); a tabela do grupo 5 não conta os três W.O."
 2007-0025,2007,Primeira fase,5,3,2007-09-02,,Fomela Club,Espoir Afoma,0,0,,,,,,,RSSSF,rsssf:madag07:119,,
 2007-0026,2007,Primeira fase,6,1,2007-08-29,,FC Fagnany,FC Betroka,3,1,,,,,,,RSSSF,rsssf:madag07:132,,
-2007-0027,2007,Primeira fase,6,2,2007-08-31,,COSRM 21,FC Betroka,,,,,wo,,,,RSSSF,rsssf:madag07:135,,vitória do COSRM 21 sem placar conhecido (a página diz só quem venceu)
+2007-0027,2007,Primeira fase,6,2,2007-08-31,,COSRM 21,FC Betroka,,,,,vit_m,,,,RSSSF,rsssf:madag07:135,,vitória do COSRM 21 sem placar conhecido (a página diz só quem venceu)
 2007-0028,2007,Primeira fase,6,3,2007-09-02,,FC Fagnany,COSRM 21,3,0,,,,,,,RSSSF,rsssf:madag07:138,,
 2007-0029,2007,Primeira fase,7,1,2007-08-29,,SC Menabe,FC Bemaraha,2,1,,,,,,,RSSSF,rsssf:madag07:150,,
 2007-0030,2007,Primeira fase,7,3,2007-09-02,,SC Menabe,FC Tiko,0,1,,,,,,,RSSSF,rsssf:madag07:156,,
@@ -501,12 +501,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0007,2009,Primeira fase,D,1,2009-09-02,,AS Andry,AS Fortior,2,0,,,,,,,RSSSF,rsssf:madag09:45,,
 2009-0008,2009,Primeira fase,F,1,2009-09-02,,Ajesaia,3FA Antalaha,5,1,,,,,,,RSSSF,rsssf:madag09:49,,also reported 4-1
 2009-0009,2009,Primeira fase,F,1,2009-09-02,,Varatraza,Olympique Sporting de la Basse Sambirano,3,2,,,,,,,RSSSF,rsssf:madag09:50,,
-2009-0010,2009,Primeira fase,D,2,2009-09-04,,AS Andry,Voromaherin'Alaotra,,,,,wo,,,,RSSSF,rsssf:madag09:54,,vitória do AS Andry sem placar conhecido (a página diz só quem venceu)
-2009-0011,2009,Primeira fase,D,2,2009-09-04,,AS Fortior,AS Mananara,,,,,wo,,,,RSSSF,rsssf:madag09:55,,vitória do AS Fortior sem placar conhecido (a página diz só quem venceu)
-2009-0012,2009,Primeira fase,D,3,2009-09-06,,AS Andry,AS Mananara,,,,,wo,,,,RSSSF,rsssf:madag09:61,,vitória do AS Andry sem placar conhecido (a página diz só quem venceu)
+2009-0010,2009,Primeira fase,D,2,2009-09-04,,AS Andry,Voromaherin'Alaotra,,,,,vit_m,,,,RSSSF,rsssf:madag09:54,,vitória do AS Andry sem placar conhecido (a página diz só quem venceu)
+2009-0011,2009,Primeira fase,D,2,2009-09-04,,AS Fortior,AS Mananara,,,,,vit_m,,,,RSSSF,rsssf:madag09:55,,vitória do AS Fortior sem placar conhecido (a página diz só quem venceu)
+2009-0012,2009,Primeira fase,D,3,2009-09-06,,AS Andry,AS Mananara,,,,,vit_m,,,,RSSSF,rsssf:madag09:61,,vitória do AS Andry sem placar conhecido (a página diz só quem venceu)
 2009-0013,2009,Primeira fase,D,3,2009-09-06,,AS Fortior,Voromaherin'Alaotra,,,,,abd,,,,RSSSF,rsssf:madag09:62,,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 74'
 2009-0014,2009,Primeira fase,D,3,2009-09-15,,AS Fortior,Voromaherin'Alaotra,0,2,,,,,,,RSSSF,rsssf:madag09:64,,replay; jogo repetido (o primeiro foi suspenso)
-2009-0015,2009,Primeira fase,E,3,2009-09-15,,ASCUM,Cottonline FC,,,,,wo,,,,RSSSF,rsssf:madag09:66,,vitória do ASCUM sem placar conhecido (a página diz só quem venceu)
+2009-0015,2009,Primeira fase,E,3,2009-09-15,,ASCUM,Cottonline FC,,,,,vit_m,,,,RSSSF,rsssf:madag09:66,,vitória do ASCUM sem placar conhecido (a página diz só quem venceu)
 2009-0016,2009,Desempate,,3,2009-09-08,,Varatraza,3FA Antalaha,1,2,,,,,,,RSSSF,rsssf:madag09:112,,
 2009-0017,2009,Desempate,,3,2009-10-01,,AS Andry,Akon'Ambatomena,1,2,,,,,,,RSSSF,rsssf:madag09:194,,aet
 2009-0018,2009,Segunda fase,G,1,2009-09-25,,ASCUM,3FA Antalaha,3,1,,,,,,,RSSSF,rsssf:madag09:148,,
@@ -690,9 +690,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0021,2012,Primeira fase,B,3,2012-08-15,,CNaPS Sport,AS Andry,3,0,,,,,,,RSSSF,rsssf:madag2012:105,,
 2012-0022,2012,Primeira fase,B,3,2012-08-15,,Toamasina FC,Hery Fenerive Mitambatra,3,0,,,,,,,RSSSF,rsssf:madag2012:106,,
 2012-0023,2012,Primeira fase,B,3,2012-08-15,,Voromaherin'Alaotra,Tana FC Formation,1,3,,,,,,,RSSSF,rsssf:madag2012:107,,
-2012-0024,2012,Primeira fase,B,4,2012-08-17,,CNaPS Sport,Voromaherin'Alaotra,,,,,wo,,,,RSSSF,rsssf:madag2012:110,,vitória do CNaPS Sport sem placar conhecido (a página diz só quem venceu); by 5 goals?
-2012-0025,2012,Primeira fase,B,4,2012-08-17,,Hery Fenerive Mitambatra,Tana FC Formation,,,,,wo,,,,RSSSF,rsssf:madag2012:111,,vitória do Tana FC Formation sem placar conhecido (a página diz só quem venceu); by 3 goals?
-2012-0026,2012,Primeira fase,B,4,2012-08-17,,Toamasina FC,AS Andry,,,,,wo,,,,RSSSF,rsssf:madag2012:112,,vitória do Toamasina FC sem placar conhecido (a página diz só quem venceu); by 1 goal?
+2012-0024,2012,Primeira fase,B,4,2012-08-17,,CNaPS Sport,Voromaherin'Alaotra,,,,,vit_m,,,,RSSSF,rsssf:madag2012:110,,vitória do CNaPS Sport sem placar conhecido (a página diz só quem venceu); by 5 goals?
+2012-0025,2012,Primeira fase,B,4,2012-08-17,,Hery Fenerive Mitambatra,Tana FC Formation,,,,,vit_v,,,,RSSSF,rsssf:madag2012:111,,vitória do Tana FC Formation sem placar conhecido (a página diz só quem venceu); by 3 goals?
+2012-0026,2012,Primeira fase,B,4,2012-08-17,,Toamasina FC,AS Andry,,,,,vit_m,,,,RSSSF,rsssf:madag2012:112,,vitória do Toamasina FC sem placar conhecido (a página diz só quem venceu); by 1 goal?
 2012-0027,2012,Primeira fase,B,5,2012-08-19,,AS Andry,Tana FC Formation,0,2,,,,,,,RSSSF,rsssf:madag2012:115,,
 2012-0028,2012,Primeira fase,B,5,2012-08-19,,Toamasina FC,CNaPS Sport,0,0,3,4,,,,,RSSSF,rsssf:madag2012:116,,3-4 pen
 2012-0029,2012,Primeira fase,B,5,2012-08-19,,Voromaherin'Alaotra,Hery Fenerive Mitambatra,2,0,,,,,,,RSSSF,rsssf:madag2012:117,,
@@ -702,8 +702,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0033,2012,Primeira fase,C,2,2012-08-12,,FC Vakinankaratra,FC Zanaboay,1,0,,,,,,,RSSSF,rsssf:madag2012:138,,
 2012-0034,2012,Primeira fase,C,3,2012-08-15,,AS Adema,Sporting de Miandrivazo,6,2,,,,,,,RSSSF,rsssf:madag2012:142,,
 2012-0035,2012,Primeira fase,C,3,2012-08-15,,FC Zanaboay,AS Jirama de Fianarantsoa,2,4,,,,,,,RSSSF,rsssf:madag2012:143,,
-2012-0036,2012,Primeira fase,C,4,2012-08-17,,AS Adema,AS Jirama de Fianarantsoa,,,,,wo,,,,RSSSF,rsssf:madag2012:147,,vitória do AS Adema sem placar conhecido (a página diz só quem venceu); by 3 goals?
-2012-0037,2012,Primeira fase,C,4,2012-08-17,,FC Vakinankaratra,Sporting de Miandrivazo,,,,,wo,,,,RSSSF,rsssf:madag2012:148,,vitória do FC Vakinankaratra sem placar conhecido (a página diz só quem venceu); by 1 goal?
+2012-0036,2012,Primeira fase,C,4,2012-08-17,,AS Adema,AS Jirama de Fianarantsoa,,,,,vit_m,,,,RSSSF,rsssf:madag2012:147,,vitória do AS Adema sem placar conhecido (a página diz só quem venceu); by 3 goals?
+2012-0037,2012,Primeira fase,C,4,2012-08-17,,FC Vakinankaratra,Sporting de Miandrivazo,,,,,vit_m,,,,RSSSF,rsssf:madag2012:148,,vitória do FC Vakinankaratra sem placar conhecido (a página diz só quem venceu); by 1 goal?
 2012-0038,2012,Primeira fase,C,5,2012-08-19,,FC Vakinankaratra,AS Adema,0,3,,,,,,,RSSSF,rsssf:madag2012:152,,
 2012-0039,2012,Primeira fase,C,5,2012-08-19,,FC Zanaboay,Sporting de Miandrivazo,0,3,,,,,,,RSSSF,rsssf:madag2012:153,,
 2012-0040,2012,Primeira fase,D,1,2012-08-10,,AS Comato,TMT Vangaindrano,5,0,,,,,,,RSSSF,rsssf:madag2012:169,,
@@ -712,7 +712,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0043,2012,Primeira fase,D,2,2012-08-12,,Tanora Heranton'i Manakara FC,TMT Vangaindrano,2,0,,,,,,,RSSSF,rsssf:madag2012:175,,
 2012-0044,2012,Primeira fase,D,3,2012-08-15,,AS Comato,FCA Ilakaka,2,1,,,,,,,RSSSF,rsssf:madag2012:179,,
 2012-0045,2012,Primeira fase,D,3,2012-08-15,,FC2A Amboasary Atsimo,TMT Vangaindrano,2,0,,,,,,,RSSSF,rsssf:madag2012:180,,
-2012-0046,2012,Primeira fase,D,4,2012-08-17,,Tanora Heranton'i Manakara FC,FC2A Amboasary Atsimo,,,,,wo,,,,RSSSF,rsssf:madag2012:184,,vitória do FC2A Amboasary Atsimo sem placar conhecido (a página diz só quem venceu); by 1 goal
+2012-0046,2012,Primeira fase,D,4,2012-08-17,,Tanora Heranton'i Manakara FC,FC2A Amboasary Atsimo,,,,,vit_v,,,,RSSSF,rsssf:madag2012:184,,vitória do FC2A Amboasary Atsimo sem placar conhecido (a página diz só quem venceu); by 1 goal
 2012-0047,2012,Primeira fase,D,5,2012-08-19,,FC2A Amboasary Atsimo,FCA Ilakaka,0,0,1,2,,,,,RSSSF,rsssf:madag2012:189,,1-2 pen
 2012-0048,2012,Primeira fase,D,5,2012-08-19,,Tanora Heranton'i Manakara FC,AS Comato,4,1,,,,,,,RSSSF,rsssf:madag2012:190,,
 2012-0049,2012,Segunda fase,1,1,2012-09-14,,Toamasina FC,FC Vakinankaratra,2,0,,,,,,,RSSSF,rsssf:madag2012:211,,

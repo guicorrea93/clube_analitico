@@ -134,7 +134,8 @@ def campeoes() -> dict[str, tuple[str, str]]:
 
 # artilheiros com duas fontes (COD1-009: só os de duas fontes): a lista "Top goalscorers" do artigo da liga na Wikipédia
 # en e o "Topscorer(s)" da página da RSSSF da temporada (o nome e o clube como a RSSSF). Os outros anos da lista da
-# Wikipédia (2014/15, 2016/17, 2018/19, 2020/21, 2021/22, 2022/23) não têm artilheiro na página da RSSSF: ficam de fora
+# Wikipédia (2014/15, 2016/17, 2018/19, 2020/21, 2021/22, 2022/23) não têm artilheiro na página da RSSSF: ficam de fora,
+# menos os que a Wikipédia fr confere (ARTILHEIROS_WIKI)
 ARTILHEIROS_2: dict[str, tuple[str, str, str, int, str]] = {
     # rótulo da Wikipédia: (temporada, jogador, clube, gols, página da RSSSF)
     "2007": ("2007", 'Abdoul Karim "Domingo" Keita', "AS Kaloum Star", 18, "guinea07"),
@@ -142,6 +143,14 @@ ARTILHEIROS_2: dict[str, tuple[str, str, str, int, str]] = {
     "2013–14": ("2013/14", "Oscar Tahi Georges", "Atlético Coléah", 11, "guinea2014"),
     "2015–16": ("2015/16", "Aboubacar Kilé Bangoura", "Horoya AC", 11, "guinea2016"),
     "2017–18": ("2017/18", "Ibrahima Sory Oularé", "Wakriya AC", 13, "guinea2018"),
+}
+# (GUI1-015, D-75) anos sem artilheiro na RSSSF em que a lista da Wikipédia en e a infobox da fr de cada temporada
+# ("meilleur buteur") se conferem (jogador e gols; o clube é o da en); 2018/19 diverge (en Yakhouba Gnagna Barry 17, fr
+# Yacouba Barry 16) e fica fora. Ressalva: as duas Wikipédias podem copiar uma da outra
+ARTILHEIROS_WIKI: dict[str, tuple[str, str, str, int]] = {
+    "2014–15": ("2014/15", "Aboubacar Kilé Bangoura", "Soumba FC", 13),
+    "2016–17": ("2016/17", "Momo Yansané", "Hafia FC", 14),
+    "2020–21": ("2020/21", "Elhadj Bah", "CI Kamsar", 21),
 }
 
 
@@ -164,6 +173,9 @@ def artilheiros() -> dict[str, list[tuple[str, str, int, str]]]:
     for rot, (temp, jog, clu, gols, pag) in ARTILHEIROS_2.items():
         assert wiki.get(rot) == gols, (rot, wiki.get(rot), gols)
         saida[temp] = [(jog, clu, gols, f"RSSSF ({pag}) e Wikipédia (en)")]
+    for rot, (temp, jog, clu, gols) in ARTILHEIROS_WIKI.items():
+        assert wiki.get(rot) == gols, (rot, wiki.get(rot), gols)
+        saida[temp] = [(jog, clu, gols, "Wikipédia (en) e Wikipédia (fr)")]
     return saida
 
 

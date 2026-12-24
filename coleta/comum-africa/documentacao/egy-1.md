@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 11574 (11573 com placar); **gols:** 24477; **gols com autor:** 3068 (13%); **cartões:** 0.
 - **Clubes:** 74; **artilheiros:** 58 edições com artilheiro (64 linhas, com empates).
 - **Classificação final:** 70 edições; **tabelas publicadas guardadas para conferência:** 1083 linhas.
-- **No banco:** sim; **último commit do pacote:** dfcdd90fb.
+- **No banco:** sim; **último commit do pacote:** 1eb8e3459.
 - **Observação da competição:** 1ª divisão egípcia (Egyptian Premier League) de 1948/49, a primeira liga nacional, a 2025/26. Sem as temporadas não disputadas (1951/52 e 1967/68 a 1970/71); as não terminadas (1954/55, 1971/72, 1973/74, 1989/90, 2011/12 e 2012/13) entram sem campeão. Sem a Copa do Egito, a Liga do Cairo e o campeonato da U.I.S.S.E. (1913-1914), que a federação não reconhece.
 
 ## 2. Edições, fontes e regras
@@ -325,7 +325,7 @@ Registradas em `coleta/egy-1/explicacoes.py`; cada uma também aparece no relat�
 
 - **egy94 · 27:** «13.Marrekh       26  2 14  9» → «13.Marrekh       26  3 14  9»: a linha soma 25 jogos e não era lida; com 3 vitórias fecha os 26 jogos e os 20 pontos (2 por vitória em 1993/94), como os jogos do ogol e a tabela da Wikipédia em inglês (a fr diz 2-14-10, que dá 18 pontos) (EGY1-003)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 18)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 20)
 
 - **2010/11 · ogol:1277607:** [gm = 1, gv = 0, nota = a Wikipédia en (matriz de resultados) e o transfermarkt dão Haras El-Hodoud 1-0 Wadi Degla; o ogol dá Wadi Degla 0-1 Haras El-Hodoud (mando trocado), m = Haras El-Hodoud, v = Wadi Degla] a Wikipédia en (matriz de resultados) e o transfermarkt dão 1-0; o ogol dá Wadi Degla 0-1 Haras El-Hodoud (mando trocado)
 - **2010/11 · ogol:1277727:** [gm = 0, gv = 5, nota = a Wikipédia en (matriz de resultados) e o transfermarkt dão Wadi Degla 0-5 Haras El-Hodoud; o ogol dá Haras El-Hodoud 5-0 Wadi Degla (mando trocado), m = Wadi Degla, v = Haras El-Hodoud] a Wikipédia en (matriz de resultados) e o transfermarkt dão 0-5; o ogol dá Haras El-Hodoud 5-0 Wadi Degla (mando trocado)
@@ -337,6 +337,8 @@ Registradas em `coleta/egy-1/explicacoes.py`; cada uma também aparece no relat�
 - **2010/11 · ogol:1277660:** [gm = 1, gv = 1, nota = a Wikipédia en (matriz de resultados) e o transfermarkt dão El-Entag El-Harby 1-1 Al-Mokawloon Al-Arab; o ogol dá El-Entag El-Harby 1-1 Misr Lel Makkasa, m = El-Entag El-Harby, v = Al-Mokawloon Al-Arab] a Wikipédia en (matriz de resultados) e o transfermarkt dão 1-1; o ogol dá El-Entag El-Harby 1-1 Misr Lel Makkasa
 - **2000/01 · egy01:36:** [m = El-Qanah, v = Al-Mokawloon Al-Arab, gm = 0, gv = 1, nota = a RSSSF dá Al-Mokawloon Al-Arab 1-0 El-Qanah (o mesmo mando da volta, 24/12)] mando invertido: o ogol (El Qanah 0-1 El Mokawloon, 15/09/2000) e o transfermarkt dão o El-Qanah em casa na ida (EGY1-008)
 - **2000/01 · egy01:71:** [m = Dina Farms, v = Al-Masry, gm = 0, gv = 1, nota = a RSSSF dá Al-Masry 1-0 Dina Farms (o mesmo mando da volta, 18/01/2001)] mando invertido: o ogol (Dina Farms 0-1 Al-Masry, 27/09/2000) e o transfermarkt dão o Dina Farms em casa na ida (EGY1-008)
+- **2000/01 · egy01:69:** [m = Sohag, v = Al-Ittihad de Alexandria, gm = 0, gv = 1, nota = a RSSSF dá Al-Ittihad de Alexandria 1-0 Sohag (o mesmo mando da volta, 3-1 em 18/01/2001)] mando invertido: o transfermarkt (rodada 3: 'SH Sohag 0:1 Ittihad Alex', 27/09/2000, no mesmo bloco de 'Dina Farms 0:1 El Masry') dá o Sohag em casa na ida; a página põe o Al-Ittihad em casa nos dois turnos (EGY1-008)
+- **2018/19 · egy2019:599:** [data = 2019-07-28] Al-Ahly 1-0 Zamalek da rodada 34 é de 28/07/2019 (a página: 'Round 34 ... [Jun 3] ... [Jul 28] Ahly 1-0 Zamalek'); o acerto de ano pela janela dava 2018-07-28, antes da 1ª rodada (EGY1-001)
 - **1948/49 · egy49:43:** [data = None] desempate do 2º lugar sem data na página (a data lida era a da rodada de cima)
 - **2023/24 · egy2024:479:** [descartado] Pyramids x Smouha (28/6/2025) foi interrompido aos 50' com 1-1 (incêndio no estádio) e completado em 2/7: fica só a linha da continuação, com o placar final
 - **2023/24 · egy2024:485:** [nota = interrompido aos 50' com 1-1 em 28/6/2025 (incêndio no estádio); os 40 minutos que faltavam foram jogados em 2/7/2025] a página escreve o jogo em duas linhas (interrupção e continuação)
@@ -363,7 +365,7 @@ Registradas em `coleta/egy-1/explicacoes.py`; cada uma também aparece no relat�
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 3)
 
-- **2000/01:** Al-Ittihad de Alexandria x Sohag: a página põe o Al-Ittihad em casa na ida (1-0, 28/09) e na volta (3-1, 18/01); a revisão de 10/12 diz que o transfermarkt dá a ida com o mando invertido, mas o ogol não tem os jogos do Sohag e o transfermarkt não abriu aqui: o mando fica o da página (EGY1-008)
+- **2000/01:** três jogos da ida em que a página repete o mandante da volta (Al-Mokawloon x El-Qanah, Al-Masry x Dina Farms, Al-Ittihad de Alexandria x Sohag) entram com o mando invertido: o transfermarkt (e o ogol, nos dois primeiros) dá o outro clube em casa; o placar da RSSSF fica na observação (EGY1-008)
 - **1992/93:** a tabela da RSSSF dá 26 jogos a El-Merreikh e El-Minya, com uma derrota a mais para cada um (e 5 gols sofridos a mais para o Merreikh); o ogol e a tabela da Wikipédia dão 25 jogos aos dois. O jogo entre eles não aparece em nenhuma fonte de jogos (provavelmente decidido fora de campo, com derrota para os dois). A classificação usa os números dos jogos; faltam 1 dos 182 jogos esperados pela tabela da RSSSF
 - **1974/75:** a tabela da RSSSF troca os números de Plastic e Suez (12º e 13º, os dois com 28 pontos); o ogol e a tabela da Wikipédia dão a cada um os seus. A classificação usa os números dos jogos
 
@@ -415,6 +417,7 @@ ano_inicio da temporada.
 - Autores dos gols só onde a RSSSF traz (1998/99 a 2006/07, nem sempre a temporada inteira); de 2007/08 em diante a página não tem autores e a ESPN não cobre a liga. Fonte que resolveria: o ogol jogo a jogo (página de cada partida).
 - Divergências entre a tabela da RSSSF e os jogos do ogol sem terceira fonte (1979/80, 1980/81) e as que a Wikipédia confirma a tabela (1977/78 Zamalek, 1991/92 Damanhour 0-0 Zamalek = 1-2?, 2010/11): o jogo provável está no relatório; nenhum placar foi mudado.
 - Identidade a conferir: o "Sohag Railways" de 2000/01 e o "Sohag" de 2001/02 entraram como um clube só; o Al-Shourta de 1975/76 entrou como Ittihad El-Shorta; o "Suez Club" do ogol é o Ittihad Suez só em 1965/66.
+- Revisão de 24/12: EGY1-001, EGY1-008 e RC5-123 feitos.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/egy-1.md`):
 

@@ -1,0 +1,956 @@
+[
+{
+"id": "O8DrINf5",
+"data": "2026-03-15",
+"rodada": "",
+"mandante": "Al Madina",
+"visitante": "Asswehly",
+"gols_mandante": 0,
+"gols_visitante": 3
+},
+{
+"id": "OzhTL5et",
+"data": "2026-03-15",
+"rodada": "",
+"mandante": "Al Borouq",
+"visitante": "Al Suqoor",
+"gols_mandante": 3,
+"gols_visitante": 1
+},
+{
+"id": "W0eyKqQh",
+"data": "2026-03-15",
+"rodada": "",
+"mandante": "Military Union",
+"visitante": "Al Taawun",
+"gols_mandante": 3,
+"gols_visitante": 2
+},
+{
+"id": "dMBjG1PH",
+"data": "2026-03-15",
+"rodada": "",
+"mandante": "Al Dahra",
+"visitante": "Al Qadisiyah",
+"gols_mandante": 2,
+"gols_visitante": 3
+},
+{
+"id": "0bEB3OuC",
+"data": "2026-03-16",
+"rodada": "",
+"mandante": "Al Malaab El Libby",
+"visitante": "Al Khmes",
+"gols_mandante": 2,
+"gols_visitante": 0
+},
+{
+"id": "8OHJ12AO",
+"data": "2026-03-16",
+"rodada": "",
+"mandante": "Assabah",
+"visitante": "Abu Salim",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "EsG35pBa",
+"data": "2026-03-16",
+"rodada": "",
+"mandante": "Ittihad Gharyan",
+"visitante": "Al Majd",
+"gols_mandante": 0,
+"gols_visitante": 2
+},
+{
+"id": "tUHe76tm",
+"data": "2026-03-16",
+"rodada": "",
+"mandante": "Al-Tirsana",
+"visitante": "Al Shomooa",
+"gols_mandante": 3,
+"gols_visitante": 1
+},
+{
+"id": "AoRPCSIP",
+"data": "2026-03-17",
+"rodada": "",
+"mandante": "Al Ittihad Misurata",
+"visitante": "Abi Al Ashar",
+"gols_mandante": 2,
+"gols_visitante": 0
+},
+{
+"id": "tCnt5GaJ",
+"data": "2026-03-17",
+"rodada": "",
+"mandante": "Shabab Al Ghar",
+"visitante": "Olympic Azzaweya",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "hhwl8Cig",
+"data": "2026-03-18",
+"rodada": "",
+"mandante": "Al Ahly Benghazi",
+"visitante": "Al Anwar",
+"gols_mandante": 2,
+"gols_visitante": 0
+},
+{
+"id": "GlJwQgrI",
+"data": "2026-04-08",
+"rodada": "Round 15",
+"mandante": "Al Hilal Benghazi",
+"visitante": "Al Anwar",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "Qse3tFSb",
+"data": "2026-04-08",
+"rodada": "Round 15",
+"mandante": "Darnes",
+"visitante": "Al Borouq",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "d6BcWz4b",
+"data": "2026-04-08",
+"rodada": "Round 15",
+"mandante": "Al Khmes",
+"visitante": "Assabah",
+"gols_mandante": 2,
+"gols_visitante": 2
+},
+{
+"id": "25HoOXCU",
+"data": "2026-04-09",
+"rodada": "Round 15",
+"mandante": "Al Taawun",
+"visitante": "Al Sadaqa",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "ILuPUNSg",
+"data": "2026-04-09",
+"rodada": "Round 15",
+"mandante": "Al Ahly Tripoli",
+"visitante": "Al Dahra",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "bDdvRuSI",
+"data": "2026-04-09",
+"rodada": "Round 15",
+"mandante": "Al Qadisiyah",
+"visitante": "Al Madina",
+"gols_mandante": 0,
+"gols_visitante": 2
+},
+{
+"id": "hUderybn",
+"data": "2026-04-09",
+"rodada": "Round 15",
+"mandante": "Al Suqoor",
+"visitante": "Military Union",
+"gols_mandante": 1,
+"gols_visitante": 1
+},
+{
+"id": "jmgWS1c6",
+"data": "2026-04-09",
+"rodada": "Round 15",
+"mandante": "Asswehly",
+"visitante": "Al Malaab El Libby",
+"gols_mandante": 2,
+"gols_visitante": 0
+},
+{
+"id": "lt8kYdZo",
+"data": "2026-04-09",
+"rodada": "Round 15",
+"mandante": "Abu Salim",
+"visitante": "Al Watan",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "0YreiibE",
+"data": "2026-04-10",
+"rodada": "Round 12",
+"mandante": "Al Andalus",
+"visitante": "Al Akhdar",
+"gols_mandante": 0,
+"gols_visitante": 2
+},
+{
+"id": "IwNqaQw2",
+"data": "2026-04-10",
+"rodada": "Round 15",
+"mandante": "Olympic Azzaweya",
+"visitante": "Al-Tirsana",
+"gols_mandante": 3,
+"gols_visitante": 0
+},
+{
+"id": "UVsYq9jl",
+"data": "2026-04-10",
+"rodada": "Round 12",
+"mandante": "Al Afreeki",
+"visitante": "Khaleej Sirte",
+"gols_mandante": 3,
+"gols_visitante": 3
+},
+{
+"id": "rHEVMTV8",
+"data": "2026-04-10",
+"rodada": "Round 15",
+"mandante": "Abi Al Ashar",
+"visitante": "Ittihad Gharyan",
+"gols_mandante": 0,
+"gols_visitante": 1
+},
+{
+"id": "ADJy1n9k",
+"data": "2026-04-11",
+"rodada": "Round 15",
+"mandante": "Al Shomooa",
+"visitante": "Al Ittihad Misurata",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "EsY568oS",
+"data": "2026-04-11",
+"rodada": "Round 15",
+"mandante": "Al Ittihad",
+"visitante": "Shabab Al Ghar",
+"gols_mandante": 4,
+"gols_visitante": 1
+},
+{
+"id": "YRj9Tm67",
+"data": "2026-04-11",
+"rodada": "Round 12",
+"mandante": "Wefaq Ajdabiya",
+"visitante": "Al Nasr",
+"gols_mandante": 2,
+"gols_visitante": 1
+},
+{
+"id": "Yos3kVSQ",
+"data": "2026-04-11",
+"rodada": "Round 12",
+"mandante": "Al Tahaddi",
+"visitante": "Al Murooj",
+"gols_mandante": 3,
+"gols_visitante": 1
+},
+{
+"id": "23E5UEYA",
+"data": "2026-04-13",
+"rodada": "Round 16",
+"mandante": "Al Ahly Tripoli",
+"visitante": "Abu Salim",
+"gols_mandante": 7,
+"gols_visitante": 1
+},
+{
+"id": "6JgwqEm4",
+"data": "2026-04-13",
+"rodada": "Round 16",
+"mandante": "Al Malaab El Libby",
+"visitante": "Al Qadisiyah",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "6a3qNWQp",
+"data": "2026-04-13",
+"rodada": "Round 16",
+"mandante": "Al Dahra",
+"visitante": "Al Madina",
+"gols_mandante": 3,
+"gols_visitante": 3
+},
+{
+"id": "Y5eVpzJi",
+"data": "2026-04-13",
+"rodada": "Round 16",
+"mandante": "Al Watan",
+"visitante": "Al Khmes",
+"gols_mandante": 0,
+"gols_visitante": 1
+},
+{
+"id": "zHCDSh3N",
+"data": "2026-04-13",
+"rodada": "Round 16",
+"mandante": "Assabah",
+"visitante": "Asswehly",
+"gols_mandante": 0,
+"gols_visitante": 3
+},
+{
+"id": "Mo2lXAko",
+"data": "2026-04-14",
+"rodada": "Round 16",
+"mandante": "Military Union",
+"visitante": "Darnes",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "QFGIxXRN",
+"data": "2026-04-14",
+"rodada": "Round 16",
+"mandante": "Al Anwar",
+"visitante": "Al Taawun",
+"gols_mandante": 2,
+"gols_visitante": 2
+},
+{
+"id": "Y7bBvgcB",
+"data": "2026-04-14",
+"rodada": "Round 16",
+"mandante": "Al Borouq",
+"visitante": "Al Ahly Benghazi",
+"gols_mandante": 0,
+"gols_visitante": 2
+},
+{
+"id": "lhfzeEsh",
+"data": "2026-04-14",
+"rodada": "Round 16",
+"mandante": "Al Sadaqa",
+"visitante": "Al Suqoor",
+"gols_mandante": 2,
+"gols_visitante": 2
+},
+{
+"id": "27tRbHqJ",
+"data": "2026-04-15",
+"rodada": "Round 16",
+"mandante": "Al Majd",
+"visitante": "Abi Al Ashar",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "E3y34LFs",
+"data": "2026-04-15",
+"rodada": "Round 16",
+"mandante": "Al-Tirsana",
+"visitante": "Al Ittihad",
+"gols_mandante": 0,
+"gols_visitante": 2
+},
+{
+"id": "MTvB2apf",
+"data": "2026-04-15",
+"rodada": "Round 16",
+"mandante": "Al Ittihad Misurata",
+"visitante": "Olympic Azzaweya",
+"gols_mandante": 1,
+"gols_visitante": 1
+},
+{
+"id": "UgrJ0wF6",
+"data": "2026-04-15",
+"rodada": "Round 16",
+"mandante": "Ittihad Gharyan",
+"visitante": "Al Shomooa",
+"gols_mandante": 1,
+"gols_visitante": 1
+},
+{
+"id": "6VR5b85s",
+"data": "2026-04-16",
+"rodada": "Round 13",
+"mandante": "Al Murooj",
+"visitante": "Al Andalus",
+"gols_mandante": 3,
+"gols_visitante": 0
+},
+{
+"id": "A9qltRkD",
+"data": "2026-04-16",
+"rodada": "Round 13",
+"mandante": "Al Akhdar",
+"visitante": "Al Afreeki",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "xGyz4UsK",
+"data": "2026-04-16",
+"rodada": "Round 13",
+"mandante": "Al Tahaddi",
+"visitante": "Wefaq Ajdabiya",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "xdotrmL0",
+"data": "2026-04-16",
+"rodada": "Round 13",
+"mandante": "Khaleej Sirte",
+"visitante": "Al Nasr",
+"gols_mandante": 1,
+"gols_visitante": 2
+},
+{
+"id": "dWtPZ9Aj",
+"data": "2026-04-17",
+"rodada": "Round 17",
+"mandante": "Al Madina",
+"visitante": "Al Malaab El Libby",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "00eguWnT",
+"data": "2026-04-18",
+"rodada": "Round 17",
+"mandante": "Asswehly",
+"visitante": "Al Watan",
+"gols_mandante": 0,
+"gols_visitante": 1
+},
+{
+"id": "GpiIeiX9",
+"data": "2026-04-18",
+"rodada": "Round 17",
+"mandante": "Al Qadisiyah",
+"visitante": "Assabah",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "OxZAcD2c",
+"data": "2026-04-18",
+"rodada": "Round 17",
+"mandante": "Abu Salim",
+"visitante": "Al Dahra",
+"gols_mandante": 1,
+"gols_visitante": 2
+},
+{
+"id": "hzhoshIG",
+"data": "2026-04-18",
+"rodada": "Round 17",
+"mandante": "Al Khmes",
+"visitante": "Al Ahly Tripoli",
+"gols_mandante": 1,
+"gols_visitante": 3
+},
+{
+"id": "ELINYNQk",
+"data": "2026-04-19",
+"rodada": "Round 17",
+"mandante": "Darnes",
+"visitante": "Al Sadaqa",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "MoMVW1e2",
+"data": "2026-04-19",
+"rodada": "Round 17",
+"mandante": "Al Suqoor",
+"visitante": "Al Anwar",
+"gols_mandante": 1,
+"gols_visitante": 2
+},
+{
+"id": "UVejiWtH",
+"data": "2026-04-19",
+"rodada": "Round 17",
+"mandante": "Al Taawun",
+"visitante": "Al Hilal Benghazi",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "dIcrghC4",
+"data": "2026-04-19",
+"rodada": "Round 17",
+"mandante": "Al Ahly Benghazi",
+"visitante": "Military Union",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "6yybDGbC",
+"data": "2026-04-20",
+"rodada": "Round 17",
+"mandante": "Shabab Al Ghar",
+"visitante": "Al-Tirsana",
+"gols_mandante": 3,
+"gols_visitante": 3
+},
+{
+"id": "QcZsHbam",
+"data": "2026-04-20",
+"rodada": "Round 17",
+"mandante": "Olympic Azzaweya",
+"visitante": "Ittihad Gharyan",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "bBXkFxUa",
+"data": "2026-04-20",
+"rodada": "Round 17",
+"mandante": "Al Shomooa",
+"visitante": "Al Majd",
+"gols_mandante": 2,
+"gols_visitante": 0
+},
+{
+"id": "fFrCMKyQ",
+"data": "2026-04-20",
+"rodada": "Round 17",
+"mandante": "Al Ittihad",
+"visitante": "Al Ittihad Misurata",
+"gols_mandante": 1,
+"gols_visitante": 1
+},
+{
+"id": "fZWTh4ZI",
+"data": "2026-04-22",
+"rodada": "Round 14",
+"mandante": "Wefaq Ajdabiya",
+"visitante": "Khaleej Sirte",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "n9TLfQ46",
+"data": "2026-04-22",
+"rodada": "Round 14",
+"mandante": "Al Afreeki",
+"visitante": "Al Murooj",
+"gols_mandante": 5,
+"gols_visitante": 0
+},
+{
+"id": "nTJFG7RP",
+"data": "2026-04-22",
+"rodada": "Round 14",
+"mandante": "Al Andalus",
+"visitante": "Al Tahaddi",
+"gols_mandante": 0,
+"gols_visitante": 4
+},
+{
+"id": "vqQDdnzf",
+"data": "2026-04-22",
+"rodada": "Round 14",
+"mandante": "Al Nasr",
+"visitante": "Al Akhdar",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "6HUc8UGF",
+"data": "2026-04-23",
+"rodada": "Round 18",
+"mandante": "Al Dahra",
+"visitante": "Al Malaab El Libby",
+"gols_mandante": 1,
+"gols_visitante": 2
+},
+{
+"id": "K0WkAjn3",
+"data": "2026-04-23",
+"rodada": "Round 18",
+"mandante": "Al Watan",
+"visitante": "Al Qadisiyah",
+"gols_mandante": 4,
+"gols_visitante": 3
+},
+{
+"id": "Kttdl9Pq",
+"data": "2026-04-23",
+"rodada": "Round 18",
+"mandante": "Assabah",
+"visitante": "Al Madina",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "S6q4nmfd",
+"data": "2026-04-23",
+"rodada": "Round 18",
+"mandante": "Abu Salim",
+"visitante": "Al Khmes",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "lbkQgV1M",
+"data": "2026-04-23",
+"rodada": "Round 18",
+"mandante": "Al Ahly Tripoli",
+"visitante": "Asswehly",
+"gols_mandante": 1,
+"gols_visitante": 2
+},
+{
+"id": "G8eFvEE8",
+"data": "2026-04-24",
+"rodada": "Round 18",
+"mandante": "Al Sadaqa",
+"visitante": "Al Ahly Benghazi",
+"gols_mandante": 0,
+"gols_visitante": 2
+},
+{
+"id": "OYbNxhqL",
+"data": "2026-04-24",
+"rodada": "Round 18",
+"mandante": "Al Hilal Benghazi",
+"visitante": "Al Suqoor",
+"gols_mandante": 2,
+"gols_visitante": 1
+},
+{
+"id": "Q1m1V9ye",
+"data": "2026-04-24",
+"rodada": "Round 18",
+"mandante": "Al Anwar",
+"visitante": "Darnes",
+"gols_mandante": 0,
+"gols_visitante": 1
+},
+{
+"id": "hlkgXV6r",
+"data": "2026-04-24",
+"rodada": "Round 18",
+"mandante": "Military Union",
+"visitante": "Al Borouq",
+"gols_mandante": 2,
+"gols_visitante": 1
+},
+{
+"id": "SpEFVcEt",
+"data": "2026-04-25",
+"rodada": "Round 18",
+"mandante": "Al Ittihad Misurata",
+"visitante": "Shabab Al Ghar",
+"gols_mandante": 2,
+"gols_visitante": 0
+},
+{
+"id": "ryLVRFD5",
+"data": "2026-04-25",
+"rodada": "Round 18",
+"mandante": "Abi Al Ashar",
+"visitante": "Al Shomooa",
+"gols_mandante": 0,
+"gols_visitante": 8
+},
+{
+"id": "zBHNTyqg",
+"data": "2026-04-25",
+"rodada": "Round 18",
+"mandante": "Al Majd",
+"visitante": "Olympic Azzaweya",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "CYw6BfTO",
+"data": "2026-04-26",
+"rodada": "Round 18",
+"mandante": "Ittihad Gharyan",
+"visitante": "Al Ittihad",
+"gols_mandante": 0,
+"gols_visitante": 2
+},
+{
+"id": "0psOvFYj",
+"data": "2026-05-06",
+"rodada": "Round 1",
+"mandante": "Al Madina",
+"visitante": "Olympic Azzaweya",
+"gols_mandante": 3,
+"gols_visitante": 2
+},
+{
+"id": "U1jhpyBT",
+"data": "2026-05-06",
+"rodada": "Round 1",
+"mandante": "Asswehly",
+"visitante": "Al Ittihad Misurata",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "61zQbzQM",
+"data": "2026-05-07",
+"rodada": "Round 1",
+"mandante": "Al Akhdar",
+"visitante": "Al Nasr",
+"gols_mandante": 1,
+"gols_visitante": 1
+},
+{
+"id": "QNY92IQc",
+"data": "2026-05-07",
+"rodada": "Round 1",
+"mandante": "Al Afreeki",
+"visitante": "Al Hilal Benghazi",
+"gols_mandante": 0,
+"gols_visitante": 1
+},
+{
+"id": "byXH0deA",
+"data": "2026-05-07",
+"rodada": "Round 1",
+"mandante": "Al Ahly Benghazi",
+"visitante": "Military Union",
+"gols_mandante": 2,
+"gols_visitante": 1
+},
+{
+"id": "dlhpnctH",
+"data": "2026-05-07",
+"rodada": "Round 1",
+"mandante": "Al Ittihad",
+"visitante": "Al Ahly Tripoli",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "61S6kE2F",
+"data": "2026-05-10",
+"rodada": "Round 2",
+"mandante": "Al Ahly Tripoli",
+"visitante": "Al Ittihad Misurata",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "pEhnVqH0",
+"data": "2026-05-10",
+"rodada": "Round 2",
+"mandante": "Asswehly",
+"visitante": "Olympic Azzaweya",
+"gols_mandante": 3,
+"gols_visitante": 1
+},
+{
+"id": "xlkvX5nl",
+"data": "2026-05-10",
+"rodada": "Round 2",
+"mandante": "Al Ittihad",
+"visitante": "Al Madina",
+"gols_mandante": 2,
+"gols_visitante": 1
+},
+{
+"id": "SUBOCs0t",
+"data": "2026-05-11",
+"rodada": "Round 2",
+"mandante": "Al Hilal Benghazi",
+"visitante": "Al Nasr",
+"gols_mandante": 2,
+"gols_visitante": 3
+},
+{
+"id": "x6WEhvFO",
+"data": "2026-05-11",
+"rodada": "Round 2",
+"mandante": "Al Afreeki",
+"visitante": "Military Union",
+"gols_mandante": 0,
+"gols_visitante": 1
+},
+{
+"id": "zeFWALUh",
+"data": "2026-05-11",
+"rodada": "Round 2",
+"mandante": "Al Ahly Benghazi",
+"visitante": "Al Akhdar",
+"gols_mandante": 1,
+"gols_visitante": 2
+},
+{
+"id": "EmZBo51s",
+"data": "2026-05-14",
+"rodada": "Round 3",
+"mandante": "Al Ittihad",
+"visitante": "Asswehly",
+"gols_mandante": 0,
+"gols_visitante": 1
+},
+{
+"id": "jBefTNoD",
+"data": "2026-05-14",
+"rodada": "Round 3",
+"mandante": "Al Madina",
+"visitante": "Al Ahly Tripoli",
+"gols_mandante": 0,
+"gols_visitante": 1
+},
+{
+"id": "r5rtiRwK",
+"data": "2026-05-14",
+"rodada": "Round 3",
+"mandante": "Al Ittihad Misurata",
+"visitante": "Olympic Azzaweya",
+"gols_mandante": 0,
+"gols_visitante": 2
+},
+{
+"id": "2kFf5HbU",
+"data": "2026-05-15",
+"rodada": "Round 3",
+"mandante": "Al Hilal Benghazi",
+"visitante": "Al Ahly Benghazi",
+"gols_mandante": 1,
+"gols_visitante": 2
+},
+{
+"id": "88Dv9aa5",
+"data": "2026-05-15",
+"rodada": "Round 3",
+"mandante": "Al Afreeki",
+"visitante": "Al Nasr",
+"gols_mandante": 1,
+"gols_visitante": 2
+},
+{
+"id": "fPBn7wUH",
+"data": "2026-05-15",
+"rodada": "Round 3",
+"mandante": "Military Union",
+"visitante": "Al Akhdar",
+"gols_mandante": 1,
+"gols_visitante": 1
+},
+{
+"id": "I1k4PKqn",
+"data": "2026-05-19",
+"rodada": "Round 4",
+"mandante": "Al Afreeki",
+"visitante": "Al Akhdar",
+"gols_mandante": 2,
+"gols_visitante": 3
+},
+{
+"id": "QRhCNbEb",
+"data": "2026-05-19",
+"rodada": "Round 4",
+"mandante": "Al Nasr",
+"visitante": "Al Ahly Benghazi",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "WOeKLxqB",
+"data": "2026-05-19",
+"rodada": "Round 4",
+"mandante": "Military Union",
+"visitante": "Al Hilal Benghazi",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "8lRL34NP",
+"data": "2026-05-20",
+"rodada": "Round 4",
+"mandante": "Al Ittihad Misurata",
+"visitante": "Al Ittihad",
+"gols_mandante": 1,
+"gols_visitante": 1
+},
+{
+"id": "MDxKqqWg",
+"data": "2026-05-20",
+"rodada": "Round 4",
+"mandante": "Al Madina",
+"visitante": "Asswehly",
+"gols_mandante": 0,
+"gols_visitante": 3
+},
+{
+"id": "trZZu1VI",
+"data": "2026-05-20",
+"rodada": "Round 4",
+"mandante": "Al Ahly Tripoli",
+"visitante": "Olympic Azzaweya",
+"gols_mandante": 2,
+"gols_visitante": 1
+},
+{
+"id": "2BIi3USq",
+"data": "2026-05-23",
+"rodada": "Round 5",
+"mandante": "Al Afreeki",
+"visitante": "Al Ahly Benghazi",
+"gols_mandante": 1,
+"gols_visitante": 4
+},
+{
+"id": "AyMa18cd",
+"data": "2026-05-23",
+"rodada": "Round 5",
+"mandante": "Al Akhdar",
+"visitante": "Al Hilal Benghazi",
+"gols_mandante": 2,
+"gols_visitante": 0
+},
+{
+"id": "xrEoPBk3",
+"data": "2026-05-23",
+"rodada": "Round 5",
+"mandante": "Al Nasr",
+"visitante": "Military Union",
+"gols_mandante": 2,
+"gols_visitante": 1
+},
+{
+"id": "4KCibrom",
+"data": "2026-05-24",
+"rodada": "Round 5",
+"mandante": "Al Ahly Tripoli",
+"visitante": "Asswehly",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "CpGadMFa",
+"data": "2026-05-24",
+"rodada": "Round 5",
+"mandante": "Al Madina",
+"visitante": "Al Ittihad Misurata",
+"gols_mandante": 1,
+"gols_visitante": 1
+},
+{
+"id": "fRzSsN06",
+"data": "2026-05-24",
+"rodada": "Round 5",
+"mandante": "Olympic Azzaweya",
+"visitante": "Al Ittihad",
+"gols_mandante": 1,
+"gols_visitante": 2
+},
+{
+"id": "hYjgaXR7",
+"data": "2026-06-06",
+"rodada": "Final",
+"mandante": "Asswehly",
+"visitante": "Al Nasr",
+"gols_mandante": 2,
+"gols_visitante": 1
+}
+]

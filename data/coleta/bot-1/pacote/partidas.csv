@@ -24,15 +24,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0023,1999,Fase única,,,1999-04-24,,Jwaneng Comets,FC Satmos,1,1,,,,,,,RSSSF,rsssf:bots99:59,,
 1999-0024,1999,Fase única,,,1999-04-24,,Gaborone United,Notwane FC,1,2,,,,,,,RSSSF,rsssf:bots99:60,,
 1999-0025,1999,Fase única,,,,,Gaborone United,Mochudi Centre Chiefs,2,2,,,,,,,RSSSF,rsssf:bots99:63,,
-1999-0026,1999,Fase única,,,,,BDF XI,Jwaneng Comets,6,3,,,,,,,RSSSF,rsssf:bots99:66,,inferred scores (home/away unclear)
-1999-0027,1999,Fase única,,,,,Mochudi Centre Chiefs,Jwaneng Comets,7,1,,,,,,,RSSSF,rsssf:bots99:67,,inferred scores (home/away unclear)
-1999-0028,1999,Fase única,,,,,TAFIC,Mochudi Centre Chiefs,1,0,,,,,,,RSSSF,rsssf:bots99:68,,inferred scores (home/away unclear)
-1999-0029,1999,Fase única,,,,,Extension Gunners,Jwaneng Comets,0,0,,,,,,,RSSSF,rsssf:bots99:69,,inferred scores (home/away unclear)
-1999-0030,1999,Fase única,,,,,Prisons XI,Township Rollers,2,0,,,,,,,RSSSF,rsssf:bots99:70,,inferred scores (home/away unclear)
-1999-0031,1999,Fase única,,,,,Extension Gunners,Gaborone United,3,1,,,,,,,RSSSF,rsssf:bots99:71,,inferred scores (home/away unclear)
-1999-0032,1999,Fase única,,,,,Notwane FC,Prisons XI,3,1,,,,,,,RSSSF,rsssf:bots99:72,,inferred scores (home/away unclear)
-1999-0033,1999,Fase única,,,,,Gaborone United,FC Satmos,3,3,,,,,,,RSSSF,rsssf:bots99:73,,inferred scores (home/away unclear)
-1999-0034,1999,Fase única,,,,,Police XI,Township Rollers,2,2,,,,,,,RSSSF,rsssf:bots99:74,,inferred scores (home/away unclear)
+1999-0026,1999,Fase única,,,,,BDF XI,Jwaneng Comets,6,3,,,,,,,RSSSF,rsssf:bots99:66,,resultado inferido pela RSSSF; mando incerto; inferred scores (home/away unclear)
+1999-0027,1999,Fase única,,,,,Mochudi Centre Chiefs,Jwaneng Comets,7,1,,,,,,,RSSSF,rsssf:bots99:67,,resultado inferido pela RSSSF; mando incerto; inferred scores (home/away unclear)
+1999-0028,1999,Fase única,,,,,TAFIC,Mochudi Centre Chiefs,1,0,,,,,,,RSSSF,rsssf:bots99:68,,resultado inferido pela RSSSF; mando incerto; inferred scores (home/away unclear)
+1999-0029,1999,Fase única,,,,,Extension Gunners,Jwaneng Comets,0,0,,,,,,,RSSSF,rsssf:bots99:69,,resultado inferido pela RSSSF; mando incerto; inferred scores (home/away unclear)
+1999-0030,1999,Fase única,,,,,Prisons XI,Township Rollers,2,0,,,,,,,RSSSF,rsssf:bots99:70,,resultado inferido pela RSSSF; mando incerto; inferred scores (home/away unclear)
+1999-0031,1999,Fase única,,,,,Extension Gunners,Gaborone United,3,1,,,,,,,RSSSF,rsssf:bots99:71,,resultado inferido pela RSSSF; mando incerto; inferred scores (home/away unclear)
+1999-0032,1999,Fase única,,,,,Notwane FC,Prisons XI,3,1,,,,,,,RSSSF,rsssf:bots99:72,,resultado inferido pela RSSSF; mando incerto; inferred scores (home/away unclear)
+1999-0033,1999,Fase única,,,,,Gaborone United,FC Satmos,3,3,,,,,,,RSSSF,rsssf:bots99:73,,resultado inferido pela RSSSF; mando incerto; inferred scores (home/away unclear)
+1999-0034,1999,Fase única,,,,,Police XI,Township Rollers,2,2,,,,,,,RSSSF,rsssf:bots99:74,,resultado inferido pela RSSSF; mando incerto; inferred scores (home/away unclear)
 1999-0035,1999,Fase única,,,1999-05-01,,Mogoditshane Fighters,Prisons XI,0,0,,,,,,,RSSSF,rsssf:bots99:77,,
 1999-0036,1999,Fase única,,,1999-05-01,,Mochudi Centre Chiefs,Police XI,0,0,,,,,,,RSSSF,rsssf:bots99:78,,
 1999-0037,1999,Fase única,,,1999-05-01,,Gaborone United,BDF XI,1,1,,,,,,,RSSSF,rsssf:bots99:79,,
@@ -49,151 +49,148 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0048,1999,Fase única,,,1999-05-13,,Mochudi Centre Chiefs,Notwane FC,2,0,,,,,,,RSSSF,rsssf:bots99:94,,
 1999-0049,1999,Fase única,,,1999-05-13,,BDF XI,TAFIC,1,0,,,,,,,RSSSF,rsssf:bots99:95,,
 1999-0050,1999,Fase única,,,1999-05-16,,Police XI,FC Satmos,5,2,,,,,,,RSSSF,rsssf:bots99:97,,
-1999-0051,1999,Fase única,,,1999-05-16,,Mogoditshane Fighters,Jwaneng Comets,2,0,,,,,,,RSSSF,rsssf:bots99:100,,
-1999-0052,1999,Fase única,,,1999-05-16,,Notwane FC,Jwaneng Comets,2,1,,,,,,,RSSSF,rsssf:bots99:101,,
-1999-0053,1999,Fase única,,,1999-05-16,,Mochudi Centre Chiefs,FC Satmos,2,1,,,,,,,RSSSF,rsssf:bots99:102,,
-1999-0054,1999,Fase única,,,1999-05-16,,Gaborone United,Police XI,2,1,,,,,,,RSSSF,rsssf:bots99:103,,
-1999-0055,1999,Fase única,,,1999-05-16,,BDF XI,Township Rollers,2,1,,,,,,,RSSSF,rsssf:bots99:104,,
-1999-0056,1999,Fase única,,,1999-05-16,,BDF XI,Prisons XI,0,0,,,,,,,RSSSF,rsssf:bots99:105,,
-1999-0057,1999,Fase única,,,1999-05-16,,Gaborone United,Township Rollers,4,3,,,,,,,RSSSF,rsssf:bots99:106,,
-1999-0058,1999,Fase única,,,1999-05-16,,Jwaneng Comets,Prisons XI,3,2,,,,,,,RSSSF,rsssf:bots99:107,,4-3?
+1999-0051,1999,Fase única,,,,,Mogoditshane Fighters,Jwaneng Comets,2,0,,,,,,,RSSSF,rsssf:bots99:100,,resultado inferido pela RSSSF; mando incerto; May 16-May 29; inferred scores (home/away unclear)
+1999-0052,1999,Fase única,,,,,Notwane FC,Jwaneng Comets,2,1,,,,,,,RSSSF,rsssf:bots99:101,,resultado inferido pela RSSSF; mando incerto; May 16-May 29; inferred scores (home/away unclear)
+1999-0053,1999,Fase única,,,,,Mochudi Centre Chiefs,FC Satmos,2,1,,,,,,,RSSSF,rsssf:bots99:102,,resultado inferido pela RSSSF; mando incerto; May 16-May 29; inferred scores (home/away unclear)
+1999-0054,1999,Fase única,,,,,Gaborone United,Police XI,2,1,,,,,,,RSSSF,rsssf:bots99:103,,resultado inferido pela RSSSF; mando incerto; May 16-May 29; inferred scores (home/away unclear)
+1999-0055,1999,Fase única,,,,,BDF XI,Township Rollers,2,1,,,,,,,RSSSF,rsssf:bots99:104,,resultado inferido pela RSSSF; mando incerto; May 16-May 29; inferred scores (home/away unclear)
+1999-0056,1999,Fase única,,,,,BDF XI,Prisons XI,0,0,,,,,,,RSSSF,rsssf:bots99:105,,resultado inferido pela RSSSF; mando incerto; May 16-May 29; inferred scores (home/away unclear)
+1999-0057,1999,Fase única,,,,,Gaborone United,Township Rollers,4,3,,,,,,,RSSSF,rsssf:bots99:106,,resultado inferido pela RSSSF; mando incerto; May 16-May 29; inferred scores (home/away unclear)
+1999-0058,1999,Fase única,,,,,Jwaneng Comets,Prisons XI,3,2,,,,,,,RSSSF,rsssf:bots99:107,,resultado inferido pela RSSSF; mando incerto; May 16-May 29; inferred scores (home/away unclear); 4-3?
 1999-0059,1999,Fase única,,,1999-05-30,,Mochudi Centre Chiefs,Prisons XI,2,1,,,,,,,RSSSF,rsssf:bots99:110,,
 1999-0060,1999,Fase única,,,1999-05-30,,Gaborone United,TAFIC,4,2,,,,,,,RSSSF,rsssf:bots99:111,,
 1999-0061,1999,Fase única,,,1999-06-05,,Mogoditshane Fighters,TAFIC,2,1,,,,,,,RSSSF,rsssf:bots99:114,,
 1999-0062,1999,Fase única,,,1999-06-05,,Extension Gunners,TAFIC,2,2,,,,,,,RSSSF,rsssf:bots99:115,,
 1999-0063,1999,Fase única,,,1999-06-05,,BDF XI,Mogoditshane Fighters,1,0,,,,,,,RSSSF,rsssf:bots99:116,,
 1999-0064,1999,Fase única,,,1999-06-05,,Notwane FC,FC Satmos,2,0,,,,,,,RSSSF,rsssf:bots99:117,,
-1999-0065,1999,Fase única,,,1999-06-05,,Extension Gunners,Prisons XI,2,0,,,,,,,RSSSF,rsssf:bots99:118,ppd,
-1999-0066,1999,Fase única,,,1999-06-05,,Jwaneng Comets,Police XI,0,0,,,,,,,RSSSF,rsssf:bots99:121,,"score uncertain, possibly 1-1"
-1999-00-0001,1999/00,Fase única,,1,1999-09-04,,Jwaneng Comets,Police XI,,,,,wo,,,,RSSSF,rsssf:bots00:34,,vitória do Police XI sem placar conhecido (a página diz só quem venceu)
+1999-0065,1999,Fase única,,,1999-06-05,,Extension Gunners,Prisons XI,2,0,,,,,,,RSSSF,rsssf:bots99:118,,
+1999-0066,1999,Fase única,,,,,Jwaneng Comets,Police XI,0,0,,,,,,,RSSSF,rsssf:bots99:121,,"postponed; score uncertain, possibly 1-1"
+1999-00-0001,1999/00,Fase única,,1,1999-09-04,,Jwaneng Comets,Police XI,,,,,vit_v,,,,RSSSF,rsssf:bots00:34,,vitória do Police XI sem placar conhecido (a página diz só quem venceu)
 1999-00-0002,1999/00,Fase única,,1,1999-09-04,,Mochudi Centre Chiefs,Gaborone United,1,0,,,,,,,RSSSF,rsssf:bots00:36,,
 1999-00-0003,1999/00,Fase única,,1,1999-09-04,,FC Satmos,Prisons XI,,,,,emp,,,,RSSSF,rsssf:bots00:37,,empate sem placar conhecido (a página diz só que foi empate)
 1999-00-0004,1999/00,Fase única,,2,1999-09-08,,Notwane FC,Township Rollers,4,0,,,,,,,RSSSF,rsssf:bots00:42,,
 1999-00-0005,1999/00,Fase única,,3,,,Notwane FC,Extension Gunners,1,0,,,,,,,RSSSF,rsssf:bots00:46,,
 1999-00-0006,1999/00,Fase única,,3,,,Township Rollers,BDF XI,2,1,,,,,,,RSSSF,rsssf:bots00:47,,
-1999-00-0007,1999/00,Fase única,,3,,,FC Satmos,Mochudi Centre Chiefs,0,0,,,,,,,RSSSF,rsssf:bots00:48,,
+1999-00-0007,1999/00,Fase única,,3,,,FC Satmos,Mochudi Centre Chiefs,0,0,,,,,,,RSSSF,rsssf:bots00:48,,jogo possivelmente repetido (a página lista três FC Satmos x Mochudi Centre Chiefs)
 1999-00-0008,1999/00,Fase única,,,,,Mochudi Centre Chiefs,Police XI,2,0,,,,,,,RSSSF,rsssf:bots00:49,,
 1999-00-0009,1999/00,Fase única,,,,,Mochudi Centre Chiefs,Mogoditshane Fighters,2,0,,,,,,,RSSSF,rsssf:bots00:52,,also reported 1-0
-1999-00-0010,1999/00,Fase única,,,,,Mogoditshane Fighters,Extension Gunners,3,2,,,,,,,RSSSF,rsssf:bots00:53,,
-1999-00-0011,1999/00,Fase única,,,,,FC Satmos,Police XI,,,,,wo,,,,RSSSF,rsssf:bots00:54,,vitória do FC Satmos sem placar conhecido (a página diz só quem venceu)
+1999-00-0010,1999/00,Fase única,,,,,Mogoditshane Fighters,Extension Gunners,3,2,,,,,,,RSSSF,rsssf:bots00:53,,jogo possivelmente repetido (a página lista três Mogoditshane Fighters x Extension Gunners)
+1999-00-0011,1999/00,Fase única,,,,,FC Satmos,Police XI,,,,,vit_m,,,,RSSSF,rsssf:bots00:54,,vitória do FC Satmos sem placar conhecido (a página diz só quem venceu)
 1999-00-0012,1999/00,Fase única,,,,,FC Satmos,Gaborone United,,,,,emp,,,,RSSSF,rsssf:bots00:55,,empate sem placar conhecido (a página diz só que foi empate); ?
-1999-00-0013,1999/00,Fase única,,,,,Mogoditshane Fighters,BDF XI,,,,,wo,,,,RSSSF,rsssf:bots00:56,,vitória do Mogoditshane Fighters sem placar conhecido (a página diz só quem venceu); ?
-1999-00-0014,1999/00,Fase única,,4,,,TAFIC,BDF XI,3,2,,,,,,,RSSSF,rsssf:bots00:59,,
-1999-00-0015,1999/00,Fase única,,4,,,Police XI,Gaborone United,3,0,,,,,,,RSSSF,rsssf:bots00:60,,
-1999-00-0016,1999/00,Fase única,,4,,,Jwaneng Comets,Notwane FC,2,2,,,,,,,RSSSF,rsssf:bots00:61,,
-1999-00-0017,1999/00,Fase única,,4,,,FC Satmos,Mogoditshane Fighters,1,0,,,,,,,RSSSF,rsssf:bots00:62,,
-1999-00-0018,1999/00,Fase única,,,1999-10-23,,Extension Gunners,Police XI,3,1,,,,,,,RSSSF,rsssf:bots00:64,,
-1999-00-0019,1999/00,Fase única,,,,,Jwaneng Comets,Township Rollers,0,0,,,,,,,RSSSF,rsssf:bots00:67,,
-1999-00-0020,1999/00,Fase única,,,,,Jwaneng Comets,Extension Gunners,2,1,,,,,,,RSSSF,rsssf:bots00:68,,
-1999-00-0021,1999/00,Fase única,,,,,BDF XI,Mochudi Centre Chiefs,1,0,,,,,,,RSSSF,rsssf:bots00:72,,
-1999-00-0022,1999/00,Fase única,,5,1999-10-23,,Jwaneng Comets,Mochudi Centre Chiefs,1,0,,,,,,,RSSSF,rsssf:bots00:76,,
-1999-00-0023,1999/00,Fase única,,5,1999-10-23,,TAFIC,Township Rollers,2,2,,,,,,,RSSSF,rsssf:bots00:77,,
-1999-00-0024,1999/00,Fase única,,5,1999-10-23,,Notwane FC,Gaborone United,3,0,,,,,,,RSSSF,rsssf:bots00:78,,
-1999-00-0025,1999/00,Fase única,,5,1999-10-23,,BDF XI,Prisons XI,2,0,,,,,,,RSSSF,rsssf:bots00:79,,
-1999-00-0026,1999/00,Fase única,,6,1999-10-30,,Gaborone United,Township Rollers,3,1,,,,,,,RSSSF,rsssf:bots00:83,,
-1999-00-0027,1999/00,Fase única,,6,1999-10-30,,Jwaneng Comets,Mogoditshane Fighters,2,1,,,,,,,RSSSF,rsssf:bots00:84,,
-1999-00-0028,1999/00,Fase única,,6,1999-10-30,,BDF XI,Police XI,1,1,,,,,,,RSSSF,rsssf:bots00:85,,
-1999-00-0029,1999/00,Fase única,,6,1999-10-30,,TAFIC,FC Satmos,1,0,,,,,,,RSSSF,rsssf:bots00:86,,
-1999-00-0030,1999/00,Fase única,,6,1999-10-30,,Mochudi Centre Chiefs,Extension Gunners,2,1,,,,,,,RSSSF,rsssf:bots00:87,,
-1999-00-0031,1999/00,Fase única,,6,1999-10-30,,Notwane FC,Prisons XI,2,1,,,,,,,RSSSF,rsssf:bots00:88,,
-1999-00-0032,1999/00,Fase única,,7,1999-11-06,,Jwaneng Comets,Township Rollers,0,0,,,,,,,RSSSF,rsssf:bots00:91,,
-1999-00-0033,1999/00,Fase única,,7,1999-11-06,,TAFIC,Extension Gunners,1,0,,,,,,,RSSSF,rsssf:bots00:92,,
-1999-00-0034,1999/00,Fase única,,7,1999-11-06,,Mochudi Centre Chiefs,Prisons XI,4,3,,,,,,,RSSSF,rsssf:bots00:93,,
-1999-00-0035,1999/00,Fase única,,7,1999-11-06,,Police XI,Mogoditshane Fighters,3,1,,,,,,,RSSSF,rsssf:bots00:94,,
-1999-00-0036,1999/00,Fase única,,7,1999-11-06,,FC Satmos,BDF XI,0,0,,,,,,,RSSSF,rsssf:bots00:95,,
-1999-00-0037,1999/00,Fase única,,8,1999-11-15,,BDF XI,Jwaneng Comets,1,1,,,,,,,RSSSF,rsssf:bots00:100,,
-1999-00-0038,1999/00,Fase única,,8,1999-11-15,,TAFIC,Notwane FC,0,2,,,,,,,RSSSF,rsssf:bots00:101,,
-1999-00-0039,1999/00,Fase única,,8,1999-11-15,,Extension Gunners,FC Satmos,2,3,,,,,,,RSSSF,rsssf:bots00:102,,
-1999-00-0040,1999/00,Fase única,,8,1999-11-15,,Prisons XI,Gaborone United,2,2,,,,,,,RSSSF,rsssf:bots00:103,,
-1999-00-0041,1999/00,Fase única,,8,1999-11-15,,Police XI,Township Rollers,2,2,,,,,,,RSSSF,rsssf:bots00:104,,
-1999-00-0042,1999/00,Fase única,,8,1999-11-17,,Gaborone United,Mogoditshane Fighters,1,3,,,,,,,RSSSF,rsssf:bots00:106,,
-1999-00-0043,1999/00,Fase única,,9,1999-11-20,,FC Satmos,Mochudi Centre Chiefs,2,1,,,,,,,RSSSF,rsssf:bots00:110,,
-1999-00-0044,1999/00,Fase única,,9,1999-11-20,,Notwane FC,Police XI,0,4,,,,,,,RSSSF,rsssf:bots00:111,,
-1999-00-0045,1999/00,Fase única,,9,1999-11-20,,BDF XI,Mogoditshane Fighters,1,2,,,,,,,RSSSF,rsssf:bots00:112,,
-1999-00-0046,1999/00,Fase única,,9,1999-11-20,,Extension Gunners,Jwaneng Comets,1,2,,,,,,,RSSSF,rsssf:bots00:113,,inferred
-1999-00-0047,1999/00,Fase única,,9,1999-11-20,,Prisons XI,Township Rollers,2,4,,,,,,,RSSSF,rsssf:bots00:114,,
-1999-00-0048,1999/00,Fase única,,9,1999-12-18,,Gaborone United,TAFIC,0,0,,,,,,,RSSSF,rsssf:bots00:116,,
-1999-00-0049,1999/00,Fase única,,9,1999-11-27,,Township Rollers,Mogoditshane Fighters,4,1,,,,,,,RSSSF,rsssf:bots00:120,,
-1999-00-0050,1999/00,Fase única,,9,1999-11-27,,Prisons XI,Police XI,1,2,,,,,,,RSSSF,rsssf:bots00:121,,
-1999-00-0051,1999/00,Fase única,,9,1999-11-27,,TAFIC,Jwaneng Comets,1,0,,,,,,,RSSSF,rsssf:bots00:122,,
-1999-00-0052,1999/00,Fase única,,10,1999-12-04,,Police XI,TAFIC,1,1,,,,,,,RSSSF,rsssf:bots00:126,,
-1999-00-0053,1999/00,Fase única,,10,1999-12-04,,Extension Gunners,BDF XI,3,1,,,,,,,RSSSF,rsssf:bots00:127,,
-1999-00-0054,1999/00,Fase única,,10,1999-12-04,,Township Rollers,Mochudi Centre Chiefs,0,0,,,,,,,RSSSF,rsssf:bots00:128,,
-1999-00-0055,1999/00,Fase única,,10,1999-12-04,,Jwaneng Comets,Gaborone United,2,1,,,,,,,RSSSF,rsssf:bots00:129,,
-1999-00-0056,1999/00,Fase única,,10,,,Notwane FC,FC Satmos,0,0,,,,,,,RSSSF,rsssf:bots00:131,,inferred
-1999-00-0057,1999/00,Fase única,,10,,,Prisons XI,Mogoditshane Fighters,0,2,,,,,,,RSSSF,rsssf:bots00:132,,inferred
-1999-00-0058,1999/00,Fase única,,11,1999-12-11,,Extension Gunners,Gaborone United,0,0,,,,,,,RSSSF,rsssf:bots00:136,,
-1999-00-0059,1999/00,Fase única,,11,1999-12-11,,Township Rollers,FC Satmos,1,0,,,,,,,RSSSF,rsssf:bots00:137,,
-1999-00-0060,1999/00,Fase única,,11,1999-12-11,,TAFIC,Mochudi Centre Chiefs,1,0,,,,,,,RSSSF,rsssf:bots00:138,,
-1999-00-0061,1999/00,Fase única,,11,1999-12-11,,Mogoditshane Fighters,Notwane FC,3,0,,,,,,,RSSSF,rsssf:bots00:139,,
-1999-00-0062,1999/00,Fase única,,11,1999-12-18,,FC Satmos,Jwaneng Comets,0,1,,,,,,,RSSSF,rsssf:bots00:143,,
-1999-00-0063,1999/00,Fase única,,11,,,BDF XI,Gaborone United,1,1,,,,,,,RSSSF,rsssf:bots00:146,,inferred
-1999-00-0064,1999/00,Fase única,,12,2000-01-21,,Township Rollers,BDF XI,0,3,,,,,,,RSSSF,rsssf:bots00:150,,
-1999-00-0065,1999/00,Fase única,,12,2000-01-22,,TAFIC,FC Satmos,2,0,,,,,,,RSSSF,rsssf:bots00:152,,
-1999-00-0066,1999/00,Fase única,,12,2000-01-22,,Police XI,Mochudi Centre Chiefs,1,2,,,,,,,RSSSF,rsssf:bots00:153,,
-1999-00-0067,1999/00,Fase única,,12,2000-01-22,,Mogoditshane Fighters,Gaborone United,2,0,,,,,,,RSSSF,rsssf:bots00:154,,
-1999-00-0068,1999/00,Fase única,,12,2000-01-23,,Prisons XI,Jwaneng Comets,1,1,,,,,,,RSSSF,rsssf:bots00:156,,
-1999-00-0069,1999/00,Fase única,,12,2000-01-23,,Notwane FC,Extension Gunners,2,2,,,,,,,RSSSF,rsssf:bots00:157,,
-1999-00-0070,1999/00,Fase única,,12,,,Gaborone United,Prisons XI,2,1,,,,,,,RSSSF,rsssf:bots00:160,,
-1999-00-0071,1999/00,Fase única,,13,2000-02-03,,Mochudi Centre Chiefs,BDF XI,0,0,,,,,,,RSSSF,rsssf:bots00:163,,
-1999-00-0072,1999/00,Fase única,,13,2000-02-03,,Police XI,FC Satmos,5,1,,,,,,,RSSSF,rsssf:bots00:164,,
-1999-00-0073,1999/00,Fase única,,13,2000-02-03,,Extension Gunners,Prisons XI,3,0,,,,,,,RSSSF,rsssf:bots00:165,,
-1999-00-0074,1999/00,Fase única,,13,2000-02-03,,Township Rollers,Gaborone United,1,1,,,,,,,RSSSF,rsssf:bots00:166,,
-1999-00-0075,1999/00,Fase única,,13,2000-02-03,,Notwane FC,Jwaneng Comets,0,1,,,,,,,RSSSF,rsssf:bots00:167,,
-1999-00-0076,1999/00,Fase única,,13,2000-02-03,,Mogoditshane Fighters,TAFIC,1,1,,,,,,,RSSSF,rsssf:bots00:168,,
-1999-00-0077,1999/00,Fase única,,14,2000-02-19,,BDF XI,FC Satmos,1,1,,,,,,,RSSSF,rsssf:bots00:171,,
-1999-00-0078,1999/00,Fase única,,14,2000-02-19,,Mochudi Centre Chiefs,Extension Gunners,3,3,,,,,,,RSSSF,rsssf:bots00:172,,
-1999-00-0079,1999/00,Fase única,,14,2000-02-19,,Mogoditshane Fighters,Jwaneng Comets,1,0,,,,,,,RSSSF,rsssf:bots00:173,,
-1999-00-0080,1999/00,Fase única,,14,2000-02-19,,TAFIC,Gaborone United,2,2,,,,,,,RSSSF,rsssf:bots00:174,,
-1999-00-0081,1999/00,Fase única,,14,2000-03-01,,Notwane FC,Mogoditshane Fighters,0,2,,,,,,,RSSSF,rsssf:bots00:177,,
-1999-00-0082,1999/00,Fase única,,15,2000-03-04,,BDF XI,Extension Gunners,3,2,,,,,,,RSSSF,rsssf:bots00:180,,
-1999-00-0083,1999/00,Fase única,,15,2000-03-04,,Township Rollers,Jwaneng Comets,2,1,,,,,,,RSSSF,rsssf:bots00:181,,
-1999-00-0084,1999/00,Fase única,,15,2000-03-04,,TAFIC,Prisons XI,1,3,,,,,,,RSSSF,rsssf:bots00:182,,
-1999-00-0085,1999/00,Fase única,,15,2000-03-04,,Notwane FC,Mochudi Centre Chiefs,3,1,,,,,,,RSSSF,rsssf:bots00:183,,
-1999-00-0086,1999/00,Fase única,,15,2000-03-04,,Gaborone United,FC Satmos,3,4,,,,,,,RSSSF,rsssf:bots00:184,,
-1999-00-0087,1999/00,Fase única,,16,2000-03-11,,Extension Gunners,FC Satmos,1,0,,,,,,,RSSSF,rsssf:bots00:187,,
-1999-00-0088,1999/00,Fase única,,16,2000-03-11,,Mogoditshane Fighters,Township Rollers,2,1,,,,,,,RSSSF,rsssf:bots00:188,,
-1999-00-0089,1999/00,Fase única,,16,2000-03-11,,Mochudi Centre Chiefs,TAFIC,1,0,,,,,,,RSSSF,rsssf:bots00:189,,
-1999-00-0090,1999/00,Fase única,,16,2000-03-11,,Prisons XI,Notwane FC,1,3,,,,,,,RSSSF,rsssf:bots00:190,,
-1999-00-0091,1999/00,Fase única,,16,2000-03-11,,Police XI,Jwaneng Comets,4,0,,,,,,,RSSSF,rsssf:bots00:191,,
-1999-00-0092,1999/00,Fase única,,16,2000-03-15,,Jwaneng Comets,Extension Gunners,2,2,,,,,,,RSSSF,rsssf:bots00:194,,
-1999-00-0093,1999/00,Fase única,,16,2000-03-15,,Notwane FC,Township Rollers,3,1,,,,,,,RSSSF,rsssf:bots00:195,,
-1999-00-0094,1999/00,Fase única,,17,2000-03-24,,Township Rollers,Prisons XI,0,0,,,,,,,RSSSF,rsssf:bots00:198,,
-1999-00-0095,1999/00,Fase única,,17,2000-03-24,,Extension Gunners,TAFIC,1,1,,,,,,,RSSSF,rsssf:bots00:199,,
-1999-00-0096,1999/00,Fase única,,17,2000-03-24,,BDF XI,Police XI,4,1,,,,,,,RSSSF,rsssf:bots00:200,,
-1999-00-0097,1999/00,Fase única,,17,2000-03-24,,Gaborone United,Jwaneng Comets,1,3,,,,,,,RSSSF,rsssf:bots00:201,,
-1999-00-0098,1999/00,Fase única,,17,2000-03-29,,Police XI,Notwane FC,2,1,,,,,,,RSSSF,rsssf:bots00:204,,
-1999-00-0099,1999/00,Fase única,,18,2000-04-01,,TAFIC,Police XI,1,3,,,,,,,RSSSF,rsssf:bots00:207,,
-1999-00-0100,1999/00,Fase única,,18,2000-04-01,,Gaborone United,Notwane FC,0,2,,,,,,,RSSSF,rsssf:bots00:208,,
-1999-00-0101,1999/00,Fase única,,18,2000-04-01,,Township Rollers,Extension Gunners,1,1,,,,,,,RSSSF,rsssf:bots00:209,,
-1999-00-0102,1999/00,Fase única,,18,2000-04-01,,Jwaneng Comets,BDF XI,1,3,,,,,,,RSSSF,rsssf:bots00:210,,
-1999-00-0103,1999/00,Fase única,,18,2000-04-01,,FC Satmos,Prisons XI,1,0,,,,,,,RSSSF,rsssf:bots00:211,,
-1999-00-0104,1999/00,Fase única,,18,2000-04-12,,Mochudi Centre Chiefs,Mogoditshane Fighters,1,0,,,,,,,RSSSF,rsssf:bots00:213,,
-1999-00-0105,1999/00,Fase única,,19,2000-04-15,,Mogoditshane Fighters,Police XI,2,1,,,,,,,RSSSF,rsssf:bots00:217,,
-1999-00-0106,1999/00,Fase única,,19,2000-04-15,,BDF XI,TAFIC,3,0,,,,,,,RSSSF,rsssf:bots00:218,,
-1999-00-0107,1999/00,Fase única,,19,2000-04-15,,Mochudi Centre Chiefs,FC Satmos,1,1,,,,,,,RSSSF,rsssf:bots00:219,,
-1999-00-0108,1999/00,Fase única,,20,2000-04-21,,Township Rollers,Mochudi Centre Chiefs,0,1,,,,,,,RSSSF,rsssf:bots00:223,,
-1999-00-0109,1999/00,Fase única,,20,2000-04-21,,Jwaneng Comets,FC Satmos,1,0,,,,,,,RSSSF,rsssf:bots00:224,,
-1999-00-0110,1999/00,Fase única,,20,2000-04-22,,BDF XI,Prisons XI,3,1,,,,,,,RSSSF,rsssf:bots00:226,,
-1999-00-0111,1999/00,Fase única,,20,2000-04-23,,Police XI,Gaborone United,1,1,,,,,,,RSSSF,rsssf:bots00:228,,
-1999-00-0112,1999/00,Fase única,,,2000-04-24,,Township Rollers,FC Satmos,2,2,,,,,,,RSSSF,rsssf:bots00:232,,
-1999-00-0113,1999/00,Fase única,,,2000-04-26,,BDF XI,Mogoditshane Fighters,1,1,,,,,,,RSSSF,rsssf:bots00:234,,
-1999-00-0114,1999/00,Fase única,,,2000-04-26,,Gaborone United,Extension Gunners,0,2,,,,,,,RSSSF,rsssf:bots00:235,,
-1999-00-0115,1999/00,Fase única,,,2000-04-29,,Jwaneng Comets,TAFIC,1,0,,,,,,,RSSSF,rsssf:bots00:238,,
-1999-00-0116,1999/00,Fase única,,,2000-04-29,,Extension Gunners,Mogoditshane Fighters,2,1,,,,,,,RSSSF,rsssf:bots00:239,,?
-1999-00-0117,1999/00,Fase única,,,2000-05-01,,Notwane FC,FC Satmos,1,2,,,,,,,RSSSF,rsssf:bots00:241,,
-1999-00-0118,1999/00,Fase única,,,2000-05-01,,Gaborone United,Mochudi Centre Chiefs,2,0,,,,,,,RSSSF,rsssf:bots00:242,,
-1999-00-0119,1999/00,Fase única,,,2000-05-06,,Police XI,Extension Gunners,1,1,,,,,,,RSSSF,rsssf:bots00:245,,
-1999-00-0120,1999/00,Fase única,,,2000-05-06,,TAFIC,Notwane FC,2,2,,,,,,,RSSSF,rsssf:bots00:246,,
-1999-00-0121,1999/00,Fase única,,,2000-05-06,,BDF XI,Gaborone United,1,2,,,,,,,RSSSF,rsssf:bots00:247,,
-1999-00-0122,1999/00,Fase única,,,2000-05-06,,FC Satmos,Mogoditshane Fighters,1,3,,,,,,,RSSSF,rsssf:bots00:248,,
-1999-00-0123,1999/00,Fase única,,,2000-05-06,,Mochudi Centre Chiefs,Prisons XI,2,0,,,,,,,RSSSF,rsssf:bots00:249,,
-1999-00-0124,1999/00,Fase única,,,,,Township Rollers,Police XI,2,2,,,,,,,RSSSF,rsssf:bots00:252,,
-1999-00-0125,1999/00,Fase única,,22,2000-05-13,,BDF XI,Notwane FC,2,0,,,,,,,RSSSF,rsssf:bots00:256,,
-1999-00-0126,1999/00,Fase única,,22,2000-05-13,,Township Rollers,TAFIC,0,2,,,,,,,RSSSF,rsssf:bots00:257,,
-1999-00-0127,1999/00,Fase única,,22,2000-05-14,,Mogoditshane Fighters,Extension Gunners,2,0,,,,,,,RSSSF,rsssf:bots00:259,,
-1999-00-0128,1999/00,Fase única,,22,2000-05-14,,Mochudi Centre Chiefs,Jwaneng Comets,2,0,,,,,,,RSSSF,rsssf:bots00:260,,
-1999-00-0129,1999/00,Fase única,,22,2000-05-17,,Police XI,Prisons XI,2,1,,,,,,,RSSSF,rsssf:bots00:262,,
+1999-00-0013,1999/00,Fase única,,4,,,TAFIC,BDF XI,3,2,,,,,,,RSSSF,rsssf:bots00:59,,
+1999-00-0014,1999/00,Fase única,,4,,,Police XI,Gaborone United,3,0,,,,,,,RSSSF,rsssf:bots00:60,,
+1999-00-0015,1999/00,Fase única,,4,,,Jwaneng Comets,Notwane FC,2,2,,,,,,,RSSSF,rsssf:bots00:61,,
+1999-00-0016,1999/00,Fase única,,4,,,FC Satmos,Mogoditshane Fighters,1,0,,,,,,,RSSSF,rsssf:bots00:62,,
+1999-00-0017,1999/00,Fase única,,,1999-10-23,,Extension Gunners,Police XI,3,1,,,,,,,RSSSF,rsssf:bots00:64,,
+1999-00-0018,1999/00,Fase única,,,,,BDF XI,Mochudi Centre Chiefs,1,0,,,,,,,RSSSF,rsssf:bots00:72,,
+1999-00-0019,1999/00,Fase única,,5,1999-10-23,,Jwaneng Comets,Mochudi Centre Chiefs,1,0,,,,,,,RSSSF,rsssf:bots00:76,,
+1999-00-0020,1999/00,Fase única,,5,1999-10-23,,TAFIC,Township Rollers,2,2,,,,,,,RSSSF,rsssf:bots00:77,,
+1999-00-0021,1999/00,Fase única,,5,1999-10-23,,Notwane FC,Gaborone United,3,0,,,,,,,RSSSF,rsssf:bots00:78,,
+1999-00-0022,1999/00,Fase única,,5,1999-10-23,,BDF XI,Prisons XI,2,0,,,,,,,RSSSF,rsssf:bots00:79,,
+1999-00-0023,1999/00,Fase única,,6,1999-10-30,,Gaborone United,Township Rollers,3,1,,,,,,,RSSSF,rsssf:bots00:83,,
+1999-00-0024,1999/00,Fase única,,6,1999-10-30,,Jwaneng Comets,Mogoditshane Fighters,2,1,,,,,,,RSSSF,rsssf:bots00:84,,
+1999-00-0025,1999/00,Fase única,,6,1999-10-30,,BDF XI,Police XI,1,1,,,,,,,RSSSF,rsssf:bots00:85,,
+1999-00-0026,1999/00,Fase única,,6,1999-10-30,,TAFIC,FC Satmos,1,0,,,,,,,RSSSF,rsssf:bots00:86,,
+1999-00-0027,1999/00,Fase única,,6,1999-10-30,,Mochudi Centre Chiefs,Extension Gunners,2,1,,,,,,,RSSSF,rsssf:bots00:87,,
+1999-00-0028,1999/00,Fase única,,6,1999-10-30,,Notwane FC,Prisons XI,2,1,,,,,,,RSSSF,rsssf:bots00:88,,
+1999-00-0029,1999/00,Fase única,,7,1999-11-06,,Jwaneng Comets,Township Rollers,0,0,,,,,,,RSSSF,rsssf:bots00:91,,
+1999-00-0030,1999/00,Fase única,,7,1999-11-06,,TAFIC,Extension Gunners,1,0,,,,,,,RSSSF,rsssf:bots00:92,,
+1999-00-0031,1999/00,Fase única,,7,1999-11-06,,Mochudi Centre Chiefs,Prisons XI,4,3,,,,,,,RSSSF,rsssf:bots00:93,,
+1999-00-0032,1999/00,Fase única,,7,1999-11-06,,Police XI,Mogoditshane Fighters,3,1,,,,,,,RSSSF,rsssf:bots00:94,,
+1999-00-0033,1999/00,Fase única,,7,1999-11-06,,FC Satmos,BDF XI,0,0,,,,,,,RSSSF,rsssf:bots00:95,,
+1999-00-0034,1999/00,Fase única,,8,1999-11-15,,BDF XI,Jwaneng Comets,1,1,,,,,,,RSSSF,rsssf:bots00:100,,
+1999-00-0035,1999/00,Fase única,,8,1999-11-15,,TAFIC,Notwane FC,0,2,,,,,,,RSSSF,rsssf:bots00:101,,
+1999-00-0036,1999/00,Fase única,,8,1999-11-15,,Extension Gunners,FC Satmos,2,3,,,,,,,RSSSF,rsssf:bots00:102,,
+1999-00-0037,1999/00,Fase única,,8,1999-11-15,,Prisons XI,Gaborone United,2,2,,,,,,,RSSSF,rsssf:bots00:103,,
+1999-00-0038,1999/00,Fase única,,8,1999-11-15,,Police XI,Township Rollers,2,2,,,,,,,RSSSF,rsssf:bots00:104,,
+1999-00-0039,1999/00,Fase única,,8,1999-11-17,,Gaborone United,Mogoditshane Fighters,1,3,,,,,,,RSSSF,rsssf:bots00:106,,
+1999-00-0040,1999/00,Fase única,,9,1999-11-20,,FC Satmos,Mochudi Centre Chiefs,2,1,,,,,,,RSSSF,rsssf:bots00:110,,jogo possivelmente repetido (a página lista três FC Satmos x Mochudi Centre Chiefs)
+1999-00-0041,1999/00,Fase única,,9,1999-11-20,,Notwane FC,Police XI,0,4,,,,,,,RSSSF,rsssf:bots00:111,,
+1999-00-0042,1999/00,Fase única,,9,1999-11-20,,BDF XI,Mogoditshane Fighters,1,2,,,,,,,RSSSF,rsssf:bots00:112,,
+1999-00-0043,1999/00,Fase única,,9,1999-11-20,,Extension Gunners,Jwaneng Comets,1,2,,,,,,,RSSSF,rsssf:bots00:113,,resultado inferido pela RSSSF; inferred
+1999-00-0044,1999/00,Fase única,,9,1999-11-20,,Prisons XI,Township Rollers,2,4,,,,,,,RSSSF,rsssf:bots00:114,,
+1999-00-0045,1999/00,Fase única,,9,1999-12-18,,Gaborone United,TAFIC,0,0,,,,,,,RSSSF,rsssf:bots00:116,,
+1999-00-0046,1999/00,Fase única,,9,1999-11-27,,Township Rollers,Mogoditshane Fighters,4,1,,,,,,,RSSSF,rsssf:bots00:120,,
+1999-00-0047,1999/00,Fase única,,9,1999-11-27,,Prisons XI,Police XI,1,2,,,,,,,RSSSF,rsssf:bots00:121,,
+1999-00-0048,1999/00,Fase única,,9,1999-11-27,,TAFIC,Jwaneng Comets,1,0,,,,,,,RSSSF,rsssf:bots00:122,,
+1999-00-0049,1999/00,Fase única,,10,1999-12-04,,Police XI,TAFIC,1,1,,,,,,,RSSSF,rsssf:bots00:126,,
+1999-00-0050,1999/00,Fase única,,10,1999-12-04,,Extension Gunners,BDF XI,3,1,,,,,,,RSSSF,rsssf:bots00:127,,
+1999-00-0051,1999/00,Fase única,,10,1999-12-04,,Township Rollers,Mochudi Centre Chiefs,0,0,,,,,,,RSSSF,rsssf:bots00:128,,
+1999-00-0052,1999/00,Fase única,,10,1999-12-04,,Jwaneng Comets,Gaborone United,2,1,,,,,,,RSSSF,rsssf:bots00:129,,
+1999-00-0053,1999/00,Fase única,,10,,,Notwane FC,FC Satmos,0,0,,,,,,,RSSSF,rsssf:bots00:131,,resultado inferido pela RSSSF; inferred
+1999-00-0054,1999/00,Fase única,,10,,,Prisons XI,Mogoditshane Fighters,0,2,,,,,,,RSSSF,rsssf:bots00:132,,resultado inferido pela RSSSF; inferred
+1999-00-0055,1999/00,Fase única,,11,1999-12-11,,Extension Gunners,Gaborone United,0,0,,,,,,,RSSSF,rsssf:bots00:136,,
+1999-00-0056,1999/00,Fase única,,11,1999-12-11,,Township Rollers,FC Satmos,1,0,,,,,,,RSSSF,rsssf:bots00:137,,
+1999-00-0057,1999/00,Fase única,,11,1999-12-11,,TAFIC,Mochudi Centre Chiefs,1,0,,,,,,,RSSSF,rsssf:bots00:138,,
+1999-00-0058,1999/00,Fase única,,11,1999-12-11,,Mogoditshane Fighters,Notwane FC,3,0,,,,,,,RSSSF,rsssf:bots00:139,,
+1999-00-0059,1999/00,Fase única,,11,1999-12-18,,FC Satmos,Jwaneng Comets,0,1,,,,,,,RSSSF,rsssf:bots00:143,,
+1999-00-0060,1999/00,Fase única,,11,,,BDF XI,Gaborone United,1,1,,,,,,,RSSSF,rsssf:bots00:146,,resultado inferido pela RSSSF; inferred
+1999-00-0061,1999/00,Fase única,,12,2000-01-21,,Township Rollers,BDF XI,0,3,,,,,,,RSSSF,rsssf:bots00:150,,
+1999-00-0062,1999/00,Fase única,,12,2000-01-22,,TAFIC,FC Satmos,2,0,,,,,,,RSSSF,rsssf:bots00:152,,
+1999-00-0063,1999/00,Fase única,,12,2000-01-22,,Police XI,Mochudi Centre Chiefs,1,2,,,,,,,RSSSF,rsssf:bots00:153,,
+1999-00-0064,1999/00,Fase única,,12,2000-01-22,,Mogoditshane Fighters,Gaborone United,2,0,,,,,,,RSSSF,rsssf:bots00:154,,
+1999-00-0065,1999/00,Fase única,,12,2000-01-23,,Prisons XI,Jwaneng Comets,1,1,,,,,,,RSSSF,rsssf:bots00:156,,
+1999-00-0066,1999/00,Fase única,,12,2000-01-23,,Notwane FC,Extension Gunners,2,2,,,,,,,RSSSF,rsssf:bots00:157,,
+1999-00-0067,1999/00,Fase única,,12,,,Gaborone United,Prisons XI,2,1,,,,,,,RSSSF,rsssf:bots00:160,,
+1999-00-0068,1999/00,Fase única,,13,2000-02-03,,Mochudi Centre Chiefs,BDF XI,0,0,,,,,,,RSSSF,rsssf:bots00:163,,
+1999-00-0069,1999/00,Fase única,,13,2000-02-03,,Police XI,FC Satmos,5,1,,,,,,,RSSSF,rsssf:bots00:164,,
+1999-00-0070,1999/00,Fase única,,13,2000-02-03,,Extension Gunners,Prisons XI,3,0,,,,,,,RSSSF,rsssf:bots00:165,,
+1999-00-0071,1999/00,Fase única,,13,2000-02-03,,Township Rollers,Gaborone United,1,1,,,,,,,RSSSF,rsssf:bots00:166,,
+1999-00-0072,1999/00,Fase única,,13,2000-02-03,,Notwane FC,Jwaneng Comets,0,1,,,,,,,RSSSF,rsssf:bots00:167,,
+1999-00-0073,1999/00,Fase única,,13,2000-02-03,,Mogoditshane Fighters,TAFIC,1,1,,,,,,,RSSSF,rsssf:bots00:168,,
+1999-00-0074,1999/00,Fase única,,14,2000-02-19,,BDF XI,FC Satmos,1,1,,,,,,,RSSSF,rsssf:bots00:171,,
+1999-00-0075,1999/00,Fase única,,14,2000-02-19,,Mochudi Centre Chiefs,Extension Gunners,3,3,,,,,,,RSSSF,rsssf:bots00:172,,
+1999-00-0076,1999/00,Fase única,,14,2000-02-19,,Mogoditshane Fighters,Jwaneng Comets,1,0,,,,,,,RSSSF,rsssf:bots00:173,,
+1999-00-0077,1999/00,Fase única,,14,2000-02-19,,TAFIC,Gaborone United,2,2,,,,,,,RSSSF,rsssf:bots00:174,,
+1999-00-0078,1999/00,Fase única,,14,2000-03-01,,Notwane FC,Mogoditshane Fighters,0,2,,,,,,,RSSSF,rsssf:bots00:177,,
+1999-00-0079,1999/00,Fase única,,15,2000-03-04,,BDF XI,Extension Gunners,3,2,,,,,,,RSSSF,rsssf:bots00:180,,
+1999-00-0080,1999/00,Fase única,,15,2000-03-04,,Township Rollers,Jwaneng Comets,2,1,,,,,,,RSSSF,rsssf:bots00:181,,
+1999-00-0081,1999/00,Fase única,,15,2000-03-04,,TAFIC,Prisons XI,1,3,,,,,,,RSSSF,rsssf:bots00:182,,
+1999-00-0082,1999/00,Fase única,,15,2000-03-04,,Notwane FC,Mochudi Centre Chiefs,3,1,,,,,,,RSSSF,rsssf:bots00:183,,
+1999-00-0083,1999/00,Fase única,,15,2000-03-04,,Gaborone United,FC Satmos,3,4,,,,,,,RSSSF,rsssf:bots00:184,,
+1999-00-0084,1999/00,Fase única,,16,2000-03-11,,Extension Gunners,FC Satmos,1,0,,,,,,,RSSSF,rsssf:bots00:187,,
+1999-00-0085,1999/00,Fase única,,16,2000-03-11,,Mogoditshane Fighters,Township Rollers,2,1,,,,,,,RSSSF,rsssf:bots00:188,,
+1999-00-0086,1999/00,Fase única,,16,2000-03-11,,Mochudi Centre Chiefs,TAFIC,1,0,,,,,,,RSSSF,rsssf:bots00:189,,
+1999-00-0087,1999/00,Fase única,,16,2000-03-11,,Prisons XI,Notwane FC,1,3,,,,,,,RSSSF,rsssf:bots00:190,,
+1999-00-0088,1999/00,Fase única,,16,2000-03-11,,Police XI,Jwaneng Comets,4,0,,,,,,,RSSSF,rsssf:bots00:191,,
+1999-00-0089,1999/00,Fase única,,16,2000-03-15,,Jwaneng Comets,Extension Gunners,2,2,,,,,,,RSSSF,rsssf:bots00:194,,
+1999-00-0090,1999/00,Fase única,,16,2000-03-15,,Notwane FC,Township Rollers,3,1,,,,,,,RSSSF,rsssf:bots00:195,,
+1999-00-0091,1999/00,Fase única,,17,2000-03-24,,Township Rollers,Prisons XI,0,0,,,,,,,RSSSF,rsssf:bots00:198,,
+1999-00-0092,1999/00,Fase única,,17,2000-03-24,,Extension Gunners,TAFIC,1,1,,,,,,,RSSSF,rsssf:bots00:199,,
+1999-00-0093,1999/00,Fase única,,17,2000-03-24,,BDF XI,Police XI,4,1,,,,,,,RSSSF,rsssf:bots00:200,,
+1999-00-0094,1999/00,Fase única,,17,2000-03-24,,Gaborone United,Jwaneng Comets,1,3,,,,,,,RSSSF,rsssf:bots00:201,,
+1999-00-0095,1999/00,Fase única,,17,2000-03-29,,Police XI,Notwane FC,2,1,,,,,,,RSSSF,rsssf:bots00:204,,
+1999-00-0096,1999/00,Fase única,,18,2000-04-01,,TAFIC,Police XI,1,3,,,,,,,RSSSF,rsssf:bots00:207,,
+1999-00-0097,1999/00,Fase única,,18,2000-04-01,,Gaborone United,Notwane FC,0,2,,,,,,,RSSSF,rsssf:bots00:208,,
+1999-00-0098,1999/00,Fase única,,18,2000-04-01,,Township Rollers,Extension Gunners,1,1,,,,,,,RSSSF,rsssf:bots00:209,,
+1999-00-0099,1999/00,Fase única,,18,2000-04-01,,Jwaneng Comets,BDF XI,1,3,,,,,,,RSSSF,rsssf:bots00:210,,
+1999-00-0100,1999/00,Fase única,,18,2000-04-01,,FC Satmos,Prisons XI,1,0,,,,,,,RSSSF,rsssf:bots00:211,,
+1999-00-0101,1999/00,Fase única,,18,2000-04-12,,Mochudi Centre Chiefs,Mogoditshane Fighters,1,0,,,,,,,RSSSF,rsssf:bots00:213,,
+1999-00-0102,1999/00,Fase única,,19,2000-04-15,,Mogoditshane Fighters,Police XI,2,1,,,,,,,RSSSF,rsssf:bots00:217,,
+1999-00-0103,1999/00,Fase única,,19,2000-04-15,,BDF XI,TAFIC,3,0,,,,,,,RSSSF,rsssf:bots00:218,,
+1999-00-0104,1999/00,Fase única,,19,2000-04-15,,Mochudi Centre Chiefs,FC Satmos,1,1,,,,,,,RSSSF,rsssf:bots00:219,,jogo possivelmente repetido (a página lista três FC Satmos x Mochudi Centre Chiefs)
+1999-00-0105,1999/00,Fase única,,20,2000-04-21,,Township Rollers,Mochudi Centre Chiefs,0,1,,,,,,,RSSSF,rsssf:bots00:223,,
+1999-00-0106,1999/00,Fase única,,20,2000-04-21,,Jwaneng Comets,FC Satmos,1,0,,,,,,,RSSSF,rsssf:bots00:224,,
+1999-00-0107,1999/00,Fase única,,20,2000-04-22,,BDF XI,Prisons XI,3,1,,,,,,,RSSSF,rsssf:bots00:226,,
+1999-00-0108,1999/00,Fase única,,20,2000-04-23,,Police XI,Gaborone United,1,1,,,,,,,RSSSF,rsssf:bots00:228,,
+1999-00-0109,1999/00,Fase única,,,2000-04-24,,Township Rollers,FC Satmos,2,2,,,,,,,RSSSF,rsssf:bots00:232,,
+1999-00-0110,1999/00,Fase única,,,2000-04-26,,BDF XI,Mogoditshane Fighters,1,1,,,,,,,RSSSF,rsssf:bots00:234,,
+1999-00-0111,1999/00,Fase única,,,2000-04-26,,Gaborone United,Extension Gunners,0,2,,,,,,,RSSSF,rsssf:bots00:235,,
+1999-00-0112,1999/00,Fase única,,,2000-04-29,,Jwaneng Comets,TAFIC,1,0,,,,,,,RSSSF,rsssf:bots00:238,,
+1999-00-0113,1999/00,Fase única,,,2000-04-29,,Extension Gunners,Mogoditshane Fighters,2,1,,,,,,,RSSSF,rsssf:bots00:239,,?; jogo possivelmente repetido (a página lista três Mogoditshane Fighters x Extension Gunners)
+1999-00-0114,1999/00,Fase única,,,2000-05-01,,Notwane FC,FC Satmos,1,2,,,,,,,RSSSF,rsssf:bots00:241,,
+1999-00-0115,1999/00,Fase única,,,2000-05-01,,Gaborone United,Mochudi Centre Chiefs,2,0,,,,,,,RSSSF,rsssf:bots00:242,,
+1999-00-0116,1999/00,Fase única,,,2000-05-06,,Police XI,Extension Gunners,1,1,,,,,,,RSSSF,rsssf:bots00:245,,
+1999-00-0117,1999/00,Fase única,,,2000-05-06,,TAFIC,Notwane FC,2,2,,,,,,,RSSSF,rsssf:bots00:246,,
+1999-00-0118,1999/00,Fase única,,,2000-05-06,,BDF XI,Gaborone United,1,2,,,,,,,RSSSF,rsssf:bots00:247,,
+1999-00-0119,1999/00,Fase única,,,2000-05-06,,FC Satmos,Mogoditshane Fighters,1,3,,,,,,,RSSSF,rsssf:bots00:248,,
+1999-00-0120,1999/00,Fase única,,,2000-05-06,,Mochudi Centre Chiefs,Prisons XI,2,0,,,,,,,RSSSF,rsssf:bots00:249,,
+1999-00-0121,1999/00,Fase única,,,,,Township Rollers,Police XI,2,2,,,,,,,RSSSF,rsssf:bots00:252,,
+1999-00-0122,1999/00,Fase única,,22,2000-05-13,,BDF XI,Notwane FC,2,0,,,,,,,RSSSF,rsssf:bots00:256,,
+1999-00-0123,1999/00,Fase única,,22,2000-05-13,,Township Rollers,TAFIC,0,2,,,,,,,RSSSF,rsssf:bots00:257,,
+1999-00-0124,1999/00,Fase única,,22,2000-05-14,,Mogoditshane Fighters,Extension Gunners,2,0,,,,,,,RSSSF,rsssf:bots00:259,,jogo possivelmente repetido (a página lista três Mogoditshane Fighters x Extension Gunners)
+1999-00-0125,1999/00,Fase única,,22,2000-05-14,,Mochudi Centre Chiefs,Jwaneng Comets,2,0,,,,,,,RSSSF,rsssf:bots00:260,,
+1999-00-0126,1999/00,Fase única,,22,2000-05-17,,Police XI,Prisons XI,2,1,,,,,,,RSSSF,rsssf:bots00:262,,
 2000-01-0001,2000/01,Fase única,,1,2000-10-27,,Notwane FC,Mogoditshane Fighters,2,0,,,,,,,RSSSF,rsssf:bots01:33,,
 2000-01-0002,2000/01,Fase única,,1,2000-10-28,,TAFIC,TASC,3,0,,,,,,,RSSSF,rsssf:bots01:35,,
 2000-01-0003,2000/01,Fase única,,1,2000-10-28,,Police XI,Township Rollers,3,1,,,,,,,RSSSF,rsssf:bots01:36,,
@@ -268,9 +265,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0072,2000/01,Fase única,,14,2001-02-25,,Jwaneng Comets,TAFIC,1,2,,,,,,,RSSSF,rsssf:bots01:165,,
 2000-01-0073,2000/01,Fase única,,14,2001-02-25,,TASC,Mochudi Centre Chiefs,2,1,,,,,,,RSSSF,rsssf:bots01:166,,
 2000-01-0074,2000/01,Fase única,,14,2001-02-25,,BDF XI,Township Rollers,1,1,,,,,,,RSSSF,rsssf:bots01:167,,
-2000-01-0075,2000/01,Fase única,,14,2001-02-25,,FC Satmos,Extension Gunners,0,5,,,,,,,RSSSF,rsssf:bots01:168,between Feb 26 and Mar 9,
-2000-01-0076,2000/01,Fase única,,,2001-02-25,,TASC,FC Satmos,5,1,,,,,,,RSSSF,rsssf:bots01:171,,inferred
-2000-01-0077,2000/01,Fase única,,,2001-03-10,,Township Rollers,FC Satmos,2,2,,,,,,,RSSSF,rsssf:bots01:174,,"inferred, erroneously given as 4-1"
+2000-01-0075,2000/01,Fase única,,14,2001-02-25,,FC Satmos,Extension Gunners,0,5,,,,,,,RSSSF,rsssf:bots01:168,,
+2000-01-0076,2000/01,Fase única,,,,,TASC,FC Satmos,5,1,,,,,,,RSSSF,rsssf:bots01:171,,resultado inferido pela RSSSF; between Feb 26-Mar 9; inferred
+2000-01-0077,2000/01,Fase única,,,2001-03-10,,Township Rollers,FC Satmos,2,2,,,,,,,RSSSF,rsssf:bots01:174,,"resultado inferido pela RSSSF; inferred, erroneously given as 4-1"
 2000-01-0078,2000/01,Fase única,,,2001-03-10,,Extension Gunners,Gilport Lions,4,1,,,,,,,RSSSF,rsssf:bots01:175,,4-2?
 2000-01-0079,2000/01,Fase única,,,2001-03-10,,TASC,Notwane FC,1,0,,,,,,,RSSSF,rsssf:bots01:176,,
 2000-01-0080,2000/01,Fase única,,,2001-03-17,,Notwane FC,Mochudi Centre Chiefs,3,2,,,,,,,RSSSF,rsssf:bots01:179,,
@@ -382,7 +379,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0054,2001/02,Fase única,,11,2002-02-17,,BDF XI,Prisons XI,2,0,,,,,,,RSSSF,rsssf:bots02:134,,
 2001-02-0055,2001/02,Fase única,,11,2002-02-17,,TAFIC,Jwaneng Comets,2,0,,,,,,,RSSSF,rsssf:bots02:135,,
 2001-02-0056,2001/02,Fase única,,11,2002-02-17,,Township Rollers,Nico United,3,2,,,,,,,RSSSF,rsssf:bots02:136,,
-2001-02-0057,2001/02,Fase única,,,,,Prisons XI,Notwane FC,0,0,,,,,,,RSSSF,rsssf:bots02:141,,home/away unclear
+2001-02-0057,2001/02,Fase única,,,,,Prisons XI,Notwane FC,0,0,,,,,,,RSSSF,rsssf:bots02:141,,mando incerto; home/away unclear
 2001-02-0058,2001/02,Fase única,,,2002-02-21,,BDF XI,Extension Gunners,0,2,,,,,,,RSSSF,rsssf:bots02:143,,
 2001-02-0059,2001/02,Fase única,,,2002-02-23,,Extension Gunners,TASC,1,0,,,,,,,RSSSF,rsssf:bots02:145,,
 2001-02-0060,2001/02,Fase única,,,2002-02-23,,Mochudi Centre Chiefs,Nico United,3,0,,,,,,,RSSSF,rsssf:bots02:146,,
@@ -390,12 +387,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0062,2001/02,Fase única,,,2002-03-03,,TAFIC,Extension Gunners,2,1,,,,,,,RSSSF,rsssf:bots02:150,,
 2001-02-0063,2001/02,Fase única,,,2002-03-03,,Prisons XI,TASC,3,1,,,,,,,RSSSF,rsssf:bots02:151,,
 2001-02-0064,2001/02,Fase única,,,2002-03-03,,Mochudi Centre Chiefs,Jwaneng Comets,0,0,,,,,,,RSSSF,rsssf:bots02:152,,
-2001-02-0065,2001/02,Fase única,,,,,Mogoditshane Fighters,Extension Gunners,3,1,,,,,,,RSSSF,rsssf:bots02:154,,home/away unclear; 3-2?
+2001-02-0065,2001/02,Fase única,,,,,Mogoditshane Fighters,Extension Gunners,3,1,,,,,,,RSSSF,rsssf:bots02:154,,mando incerto; home/away unclear; 3-2?
 2001-02-0066,2001/02,Fase única,,,2002-03-17,,TASC,Police XI,2,0,,,,,,,RSSSF,rsssf:bots02:156,,
-2001-02-0067,2001/02,Fase única,,,,,BDF XI,Notwane FC,2,0,,,,,,,RSSSF,rsssf:bots02:159,,home/away unclear
-2001-02-0068,2001/02,Fase única,,,,,Mogoditshane Fighters,Nico United,4,1,,,,,,,RSSSF,rsssf:bots02:160,,home/away unclear
-2001-02-0069,2001/02,Fase única,,,,,Jwaneng Comets,TAFIC,2,2,,,,,,,RSSSF,rsssf:bots02:161,,home/away unclear; 3-3?
-2001-02-0070,2001/02,Fase única,,,,,Township Rollers,TASC,2,2,,,,,,,RSSSF,rsssf:bots02:164,,
+2001-02-0067,2001/02,Fase única,,,,,BDF XI,Notwane FC,2,0,,,,,,,RSSSF,rsssf:bots02:159,,mando incerto; home/away unclear
+2001-02-0068,2001/02,Fase única,,,,,Mogoditshane Fighters,Nico United,4,1,,,,,,,RSSSF,rsssf:bots02:160,,mando incerto; home/away unclear
+2001-02-0069,2001/02,Fase única,,,,,Jwaneng Comets,TAFIC,2,2,,,,,,,RSSSF,rsssf:bots02:161,,mando incerto; home/away unclear; 3-3?; jogo possivelmente repetido (a página lista três Jwaneng Comets x TAFIC)
+2001-02-0070,2001/02,Fase única,,,,,Township Rollers,TASC,2,2,,,,,,,RSSSF,rsssf:bots02:164,,jogo possivelmente repetido (a página lista três TASC x Township Rollers)
 2001-02-0071,2001/02,Fase única,,,2002-04-06,,BDF XI,Jwaneng Comets,2,0,,,,,,,RSSSF,rsssf:bots02:166,,
 2001-02-0072,2001/02,Fase única,,,2002-04-06,,Notwane FC,TAFIC,2,1,,,,,,,RSSSF,rsssf:bots02:167,,
 2001-02-0073,2001/02,Fase única,,,2002-04-06,,Nico United,Mochudi Centre Chiefs,2,3,,,,,,,RSSSF,rsssf:bots02:168,,
@@ -405,7 +402,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0077,2001/02,Fase única,,,2002-04-15,,Jwaneng Comets,Prisons XI,1,2,,,,,,,RSSSF,rsssf:bots02:175,,
 2001-02-0078,2001/02,Fase única,,,2002-04-15,,TASC,Mogoditshane Fighters,1,1,,,,,,,RSSSF,rsssf:bots02:176,,
 2001-02-0079,2001/02,Fase única,,,2002-04-15,,Police XI,Nico United,1,2,,,,,,,RSSSF,rsssf:bots02:177,,
-2001-02-0080,2001/02,Fase única,,,,,BDF XI,Township Rollers,3,1,,,,,,,RSSSF,rsssf:bots02:180,,home/away unclear
+2001-02-0080,2001/02,Fase única,,,,,BDF XI,Township Rollers,3,1,,,,,,,RSSSF,rsssf:bots02:180,,mando incerto; home/away unclear
 2001-02-0081,2001/02,Fase única,,,2002-04-20,,TAFIC,BDF XI,0,2,,,,,,,RSSSF,rsssf:bots02:183,,
 2001-02-0082,2001/02,Fase única,,,2002-04-20,,Mogoditshane Fighters,Prisons XI,1,0,,,,,,,RSSSF,rsssf:bots02:184,,
 2001-02-0083,2001/02,Fase única,,,2002-04-20,,Notwane FC,Jwaneng Comets,0,1,,,,,,,RSSSF,rsssf:bots02:185,,
@@ -462,9 +459,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0002,2003,Primeira fase,,1,2003-02-22,,Mogoditshane Fighters,Notwane FC,4,0,,,,,,,RSSSF,rsssf:bots03:30,,
 2003-0003,2003,Primeira fase,,1,2003-02-22,,FC Satmos,TASC,4,3,,,,,,,RSSSF,rsssf:bots03:31,,
 2003-0004,2003,Primeira fase,,1,2003-02-22,,Jwaneng Comets,BDF XI,,,,,n/p,,,,RSSSF,rsssf:bots03:32,,Comets dns
-2003-0005,2003,Primeira fase,,2,2003-03-14,,FC Satmos,Mochudi Centre Chiefs,,,,,wo,,,,RSSSF,rsssf:bots03:42,,vitória do FC Satmos sem placar conhecido (a página diz só quem venceu)
-2003-0006,2003,Primeira fase,,4,,,Mogoditshane Fighters,TASC,,,,,wo,,,,RSSSF,rsssf:bots03:49,,vitória do Mogoditshane Fighters sem placar conhecido (a página diz só quem venceu)
-2003-0007,2003,Primeira fase,,4,,,Police XI,FC Satmos,,,,,wo,,,,RSSSF,rsssf:bots03:50,,vitória do Police XI sem placar conhecido (a página diz só quem venceu)
+2003-0005,2003,Primeira fase,,2,2003-03-14,,FC Satmos,Mochudi Centre Chiefs,,,,,vit_m,,,,RSSSF,rsssf:bots03:42,,vitória do FC Satmos sem placar conhecido (a página diz só quem venceu)
+2003-0006,2003,Primeira fase,,4,,,Mogoditshane Fighters,TASC,,,,,vit_m,,,,RSSSF,rsssf:bots03:49,,vitória do Mogoditshane Fighters sem placar conhecido (a página diz só quem venceu)
+2003-0007,2003,Primeira fase,,4,,,Police XI,FC Satmos,,,,,vit_m,,,,RSSSF,rsssf:bots03:50,,vitória do Police XI sem placar conhecido (a página diz só quem venceu)
 2003-0008,2003,Primeira fase,,5,2003-04-05,,TAFIC,Mochudi Centre Chiefs,2,3,,,,,,,RSSSF,rsssf:bots03:57,,
 2003-0009,2003,Primeira fase,,,2003-04-11,,Mochudi Centre Chiefs,TASC,,,,,n/p,,,,RSSSF,rsssf:bots03:66,,stadium booked for rugby match
 2003-0010,2003,Primeira fase,,,,,Mochudi Centre Chiefs,Extension Gunners,2,0,,,,,,,RSSSF,rsssf:bots03:72,,
@@ -473,37 +470,37 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0013,2003,Primeira fase,,,2003-05-03,,Mogoditshane Fighters,Gilport Lions,2,0,,,,,,,RSSSF,rsssf:bots03:93,,
 2003-0014,2003,Primeira fase,,,2003-05-03,,Notwane FC,Jwaneng Comets,0,3,,,,,,,RSSSF,rsssf:bots03:96,,
 2003-0015,2003,Primeira fase,,,2003-06-02,,BDF XI,Jwaneng Comets,2,0,,,,,,,RSSSF,rsssf:bots03:112,,
-2003-0016,2003,Desempate do título,,5,2003-08-06,,Mogoditshane Fighters,Police XI,2,1,,,,,,,RSSSF,rsssf:bots03:130,,
+2003-0016,2003,Desempate do título,,,2003-08-06,,Mogoditshane Fighters,Police XI,2,1,,,,,,,RSSSF,rsssf:bots03:130,,
 2003-04-0001,2003/04,Fase única,,1,2003-09-27,,FC Satmos,Prisons XI,1,0,,,,,,,RSSSF,rsssf:bots04:64,,
-2003-04-0002,2003/04,Fase única,,1,2003-09-27,,Jwaneng Comets,Police XI,,,,,wo,,,,RSSSF,rsssf:bots04:66,,vitória do Police XI sem placar conhecido (a página diz só quem venceu)
+2003-04-0002,2003/04,Fase única,,1,2003-09-27,,Jwaneng Comets,Police XI,,,,,vit_v,,,,RSSSF,rsssf:bots04:66,,vitória do Police XI sem placar conhecido (a página diz só quem venceu)
 2003-04-0003,2003/04,Fase única,,2,2003-10-04,,Extension Gunners,TASC,2,0,,,,,,,RSSSF,rsssf:bots04:73,,
 2003-04-0004,2003/04,Fase única,,2,2003-10-04,,Prisons XI,Jwaneng Comets,2,1,,,,,,,RSSSF,rsssf:bots04:74,,
 2003-04-0005,2003/04,Fase única,,2,2003-10-04,,Mochudi Centre Chiefs,Gilport Lions,0,0,,,,,,,RSSSF,rsssf:bots04:75,,
 2003-04-0006,2003/04,Fase única,,2,2003-10-04,,Notwane FC,BDF XI,1,0,,,,,,,RSSSF,rsssf:bots04:76,,
 2003-04-0007,2003/04,Fase única,,2,2003-10-29,,Police XI,Mogoditshane Fighters,,,,,emp,,,,RSSSF,rsssf:bots04:78,,empate sem placar conhecido (a página diz só que foi empate)
 2003-04-0008,2003/04,Fase única,,3,2003-10-12,,Police XI,FC Satmos,3,0,,,,,,,RSSSF,rsssf:bots04:81,,
-2003-04-0009,2003/04,Fase única,,3,2003-10-12,,Jwaneng Comets,Notwane FC,2,0,,,,,,,RSSSF,rsssf:bots04:82,,inferred
+2003-04-0009,2003/04,Fase única,,3,2003-10-12,,Jwaneng Comets,Notwane FC,2,0,,,,,,,RSSSF,rsssf:bots04:82,,resultado inferido pela RSSSF; inferred
 2003-04-0010,2003/04,Fase única,,3,2003-10-12,,Extension Gunners,Prisons XI,,,,,emp,,,,RSSSF,rsssf:bots04:83,,empate sem placar conhecido (a página diz só que foi empate)
 2003-04-0011,2003/04,Fase única,,3,2003-10-12,,Mochudi Centre Chiefs,TAFIC,2,1,,,,,,,RSSSF,rsssf:bots04:84,,
 2003-04-0012,2003/04,Fase única,,4,2003-10-18,,Mochudi Centre Chiefs,Extension Gunners,0,3,,,,,,,RSSSF,rsssf:bots04:88,,
 2003-04-0013,2003/04,Fase única,,4,2003-10-18,,FC Satmos,Gilport Lions,3,3,,,,,,,RSSSF,rsssf:bots04:89,,
 2003-04-0014,2003/04,Fase única,,4,2003-10-18,,TASC,Jwaneng Comets,0,0,,,,,,,RSSSF,rsssf:bots04:91,,
-2003-04-0015,2003/04,Fase única,,4,2003-10-19,,Police XI,BDF XI,,,,,emp,,,,RSSSF,rsssf:bots04:94,,empate sem placar conhecido (a página diz só que foi empate); inferred; win BDF?
+2003-04-0015,2003/04,Fase única,,4,2003-10-19,,Police XI,BDF XI,,,,,emp,,,,RSSSF,rsssf:bots04:94,,resultado inferido pela RSSSF; empate sem placar conhecido (a página diz só que foi empate); inferred; win BDF?
 2003-04-0016,2003/04,Fase única,,5,2003-10-22,,Jwaneng Comets,Extension Gunners,2,1,,,,,,,RSSSF,rsssf:bots04:98,,
 2003-04-0017,2003/04,Fase única,,5,2003-10-25,,Gilport Lions,Prisons XI,4,2,,,,,,,RSSSF,rsssf:bots04:100,,first win for BMC
 2003-04-0018,2003/04,Fase única,,5,2003-10-25,,Mogoditshane Fighters,FC Satmos,2,1,,,,,,,RSSSF,rsssf:bots04:101,,first win for Fighters
 2003-04-0019,2003/04,Fase única,,5,2003-10-25,,Notwane FC,TASC,1,1,,,,,,,RSSSF,rsssf:bots04:102,,
 2003-04-0020,2003/04,Fase única,,5,2003-10-25,,TAFIC,BDF XI,2,1,,,,,,,RSSSF,rsssf:bots04:103,,first win for TAFIC
 2003-04-0021,2003/04,Fase única,,6,2003-11-01,,Extension Gunners,BDF XI,0,0,,,,,,,RSSSF,rsssf:bots04:106,,
-2003-04-0022,2003/04,Fase única,,6,2003-11-01,,Mochudi Centre Chiefs,FC Satmos,1,1,,,,,,,RSSSF,rsssf:bots04:107,,inferred
+2003-04-0022,2003/04,Fase única,,6,2003-11-01,,Mochudi Centre Chiefs,FC Satmos,1,1,,,,,,,RSSSF,rsssf:bots04:107,,resultado inferido pela RSSSF; inferred
 2003-04-0023,2003/04,Fase única,,6,2003-11-01,,TASC,Mogoditshane Fighters,3,0,,,,,,,RSSSF,rsssf:bots04:108,,
-2003-04-0024,2003/04,Fase única,,6,2003-11-01,,Jwaneng Comets,Gilport Lions,,,,,emp,,,,RSSSF,rsssf:bots04:109,,empate sem placar conhecido (a página diz só que foi empate); inferred
+2003-04-0024,2003/04,Fase única,,6,2003-11-01,,Jwaneng Comets,Gilport Lions,,,,,emp,,,,RSSSF,rsssf:bots04:109,,resultado inferido pela RSSSF; empate sem placar conhecido (a página diz só que foi empate); inferred
 2003-04-0025,2003/04,Fase única,,6,2003-11-01,,Police XI,Prisons XI,2,0,,,,,,,RSSSF,rsssf:bots04:110,,
 2003-04-0026,2003/04,Fase única,,6,2003-11-01,,TAFIC,Notwane FC,1,0,,,,,,,RSSSF,rsssf:bots04:111,,
 2003-04-0027,2003/04,Fase única,,7,2003-11-08,,Jwaneng Comets,BDF XI,0,3,,,,,,,RSSSF,rsssf:bots04:116,,
-2003-04-0028,2003/04,Fase única,,7,2003-11-08,,Prisons XI,TAFIC,,,,,emp,,,,RSSSF,rsssf:bots04:117,,empate sem placar conhecido (a página diz só que foi empate); inferred
+2003-04-0028,2003/04,Fase única,,7,2003-11-08,,Prisons XI,TAFIC,,,,,emp,,,,RSSSF,rsssf:bots04:117,,resultado inferido pela RSSSF; empate sem placar conhecido (a página diz só que foi empate); inferred
 2003-04-0029,2003/04,Fase única,,7,2003-11-08,,Mochudi Centre Chiefs,Notwane FC,0,5,,,,,,,RSSSF,rsssf:bots04:118,,
-2003-04-0030,2003/04,Fase única,,7,2003-11-09,,Mogoditshane Fighters,Gilport Lions,,,,,emp,,,,RSSSF,rsssf:bots04:120,,empate sem placar conhecido (a página diz só que foi empate); inferred
+2003-04-0030,2003/04,Fase única,,7,2003-11-09,,Mogoditshane Fighters,Gilport Lions,,,,,emp,,,,RSSSF,rsssf:bots04:120,,resultado inferido pela RSSSF; empate sem placar conhecido (a página diz só que foi empate); inferred
 2003-04-0031,2003/04,Fase única,,8,2003-11-15,,FC Satmos,Extension Gunners,,,,,emp,,,,RSSSF,rsssf:bots04:125,,empate sem placar conhecido (a página diz só que foi empate)
 2003-04-0032,2003/04,Fase única,,8,2003-11-15,,Gilport Lions,Notwane FC,,,,,n/p,,,,RSSSF,rsssf:bots04:126,,no referees
 2003-04-0033,2003/04,Fase única,,8,2003-11-15,,Prisons XI,TASC,,,,,n/p,,,,RSSSF,rsssf:bots04:127,,no referees
@@ -515,7 +512,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0039,2003/04,Fase única,,9,2003-11-23,,Mogoditshane Fighters,Extension Gunners,3,0,,,,,,,RSSSF,rsssf:bots04:138,,
 2003-04-0040,2003/04,Fase única,,9,2003-11-23,,TASC,TAFIC,1,2,,,,,,,RSSSF,rsssf:bots04:139,,
 2003-04-0041,2003/04,Fase única,,10,2003-11-29,,TASC,Prisons XI,4,1,,,,,,,RSSSF,rsssf:bots04:143,,
-2003-04-0042,2003/04,Fase única,,10,2003-11-29,,Gilport Lions,Police XI,,,,,emp,,,,RSSSF,rsssf:bots04:144,,empate sem placar conhecido (a página diz só que foi empate); inferred
+2003-04-0042,2003/04,Fase única,,10,2003-11-29,,Gilport Lions,Police XI,,,,,emp,,,,RSSSF,rsssf:bots04:144,,resultado inferido pela RSSSF; empate sem placar conhecido (a página diz só que foi empate); inferred
 2003-04-0043,2003/04,Fase única,,10,2003-11-29,,FC Satmos,BDF XI,0,7,,,,,,,RSSSF,rsssf:bots04:145,,
 2003-04-0044,2003/04,Fase única,,10,2003-11-29,,Mochudi Centre Chiefs,Mogoditshane Fighters,2,1,,,,,,,RSSSF,rsssf:bots04:146,,
 2003-04-0045,2003/04,Fase única,,10,2003-11-30,,Extension Gunners,Notwane FC,2,7,,,,,,,RSSSF,rsssf:bots04:148,,
@@ -526,13 +523,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0050,2003/04,Fase única,,11,2003-12-07,,FC Satmos,TASC,1,0,,,,,,,RSSSF,rsssf:bots04:157,,
 2003-04-0051,2003/04,Fase única,,11,2003-12-07,,Jwaneng Comets,TAFIC,1,0,,,,,,,RSSSF,rsssf:bots04:158,,
 2003-04-0052,2003/04,Fase única,,,2003-12-13,,TAFIC,Gilport Lions,2,2,,,,,,,RSSSF,rsssf:bots04:162,,
-2003-04-0053,2003/04,Fase única,,,2003-12-13,,Police XI,Extension Gunners,,,,,emp,,,,RSSSF,rsssf:bots04:163,,empate sem placar conhecido (a página diz só que foi empate); inferred
-2003-04-0054,2003/04,Fase única,,,2003-12-13,,Jwaneng Comets,Mogoditshane Fighters,,,,,emp,,,,RSSSF,rsssf:bots04:164,,empate sem placar conhecido (a página diz só que foi empate); inferred
+2003-04-0053,2003/04,Fase única,,,2003-12-13,,Police XI,Extension Gunners,,,,,emp,,,,RSSSF,rsssf:bots04:163,,resultado inferido pela RSSSF; empate sem placar conhecido (a página diz só que foi empate); inferred
+2003-04-0054,2003/04,Fase única,,,2003-12-13,,Jwaneng Comets,Mogoditshane Fighters,,,,,emp,,,,RSSSF,rsssf:bots04:164,,resultado inferido pela RSSSF; empate sem placar conhecido (a página diz só que foi empate); inferred
 2003-04-0055,2003/04,Fase única,,,2003-12-13,,Mochudi Centre Chiefs,Prisons XI,1,0,,,,,,,RSSSF,rsssf:bots04:165,,
-2003-04-0056,2003/04,Fase única,,,,,TASC,Police XI,2,1,,,,,,,RSSSF,rsssf:bots04:167,,inferred
-2003-04-0057,2003/04,Fase única,,,,,FC Satmos,TAFIC,,,,,emp,,,,RSSSF,rsssf:bots04:168,,empate sem placar conhecido (a página diz só que foi empate); inferred
-2003-04-0058,2003/04,Fase única,,,,,Mogoditshane Fighters,TAFIC,,,,,emp,,,,RSSSF,rsssf:bots04:169,,empate sem placar conhecido (a página diz só que foi empate); inferred
-2003-04-0059,2003/04,Fase única,,,,,Police XI,TAFIC,,,,,wo,,,,RSSSF,rsssf:bots04:170,,vitória do Police XI sem placar conhecido (a página diz só quem venceu); inferred
+2003-04-0056,2003/04,Fase única,,,,,TASC,Police XI,2,1,,,,,,,RSSSF,rsssf:bots04:167,,resultado inferido pela RSSSF; inferred
+2003-04-0057,2003/04,Fase única,,,,,FC Satmos,TAFIC,,,,,emp,,,,RSSSF,rsssf:bots04:168,,resultado inferido pela RSSSF; empate sem placar conhecido (a página diz só que foi empate); inferred
+2003-04-0058,2003/04,Fase única,,,,,Mogoditshane Fighters,TAFIC,,,,,emp,,,,RSSSF,rsssf:bots04:169,,resultado inferido pela RSSSF; empate sem placar conhecido (a página diz só que foi empate); inferred
+2003-04-0059,2003/04,Fase única,,,,,Police XI,TAFIC,,,,,vit_m,,,,RSSSF,rsssf:bots04:170,,resultado inferido pela RSSSF; vitória do Police XI sem placar conhecido (a página diz só quem venceu); inferred
 2003-04-0060,2003/04,Fase única,,,2004-01-17,,Mochudi Centre Chiefs,TASC,1,2,,,,,,,RSSSF,rsssf:bots04:172,,
 2003-04-0061,2003/04,Fase única,,,2004-01-17,,Mogoditshane Fighters,Notwane FC,2,1,,,,,,,RSSSF,rsssf:bots04:173,,
 2003-04-0062,2003/04,Fase única,,,2004-01-18,,BDF XI,Gilport Lions,2,1,,,,,,,RSSSF,rsssf:bots04:175,,
@@ -546,7 +543,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0070,2003/04,Fase única,,12,2004-02-15,,Gilport Lions,Prisons XI,1,1,,,,,,,RSSSF,rsssf:bots04:207,,
 2003-04-0071,2003/04,Fase única,,12,2004-02-15,,Extension Gunners,Police XI,2,0,,,,,,,RSSSF,rsssf:bots04:208,,
 2003-04-0072,2003/04,Fase única,,13,2004-02-21,,Jwaneng Comets,TASC,0,1,,,,,,,RSSSF,rsssf:bots04:212,,
-2003-04-0073,2003/04,Fase única,,13,2004-02-21,,TAFIC,Mogoditshane Fighters,,,,,wo,,,,RSSSF,rsssf:bots04:213,,vitória do TAFIC sem placar conhecido (a página diz só quem venceu); inferred
+2003-04-0073,2003/04,Fase única,,13,2004-02-21,,TAFIC,Mogoditshane Fighters,,,,,vit_m,,,,RSSSF,rsssf:bots04:213,,resultado inferido pela RSSSF; vitória do TAFIC sem placar conhecido (a página diz só quem venceu); inferred
 2003-04-0074,2003/04,Fase única,,13,2004-02-21,,Gilport Lions,FC Satmos,3,1,,,,,,,RSSSF,rsssf:bots04:214,,
 2003-04-0075,2003/04,Fase única,,13,2004-02-22,,Extension Gunners,Mochudi Centre Chiefs,2,0,,,,,,,RSSSF,rsssf:bots04:216,,
 2003-04-0076,2003/04,Fase única,,14,2004-02-28,,TASC,Extension Gunners,2,0,,,,,,,RSSSF,rsssf:bots04:220,,
@@ -556,7 +553,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0080,2003/04,Fase única,,15,2004-03-06,,TASC,Notwane FC,0,4,,,,,,,RSSSF,rsssf:bots04:231,,
 2003-04-0081,2003/04,Fase única,,15,2004-03-06,,Mochudi Centre Chiefs,Police XI,1,1,,,,,,,RSSSF,rsssf:bots04:232,,
 2003-04-0082,2003/04,Fase única,,15,2004-03-06,,Jwaneng Comets,FC Satmos,2,1,,,,,,,RSSSF,rsssf:bots04:233,,
-2003-04-0083,2003/04,Fase única,,15,2004-03-07,,BDF XI,Prisons XI,,,,,wo,,,,RSSSF,rsssf:bots04:235,,vitória do BDF XI sem placar conhecido (a página diz só quem venceu)
+2003-04-0083,2003/04,Fase única,,15,2004-03-07,,BDF XI,Prisons XI,,,,,vit_m,,,,RSSSF,rsssf:bots04:235,,vitória do BDF XI sem placar conhecido (a página diz só quem venceu)
 2003-04-0084,2003/04,Fase única,,15,2004-03-07,,Mogoditshane Fighters,Extension Gunners,2,1,,,,,,,RSSSF,rsssf:bots04:236,,
 2003-04-0085,2003/04,Fase única,,16,2004-03-13,,Mochudi Centre Chiefs,TASC,1,4,,,,,,,RSSSF,rsssf:bots04:240,,
 2003-04-0086,2003/04,Fase única,,16,2004-03-13,,Prisons XI,FC Satmos,1,1,,,,,,,RSSSF,rsssf:bots04:241,,
@@ -570,9 +567,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0094,2003/04,Fase única,,17,2004-03-21,,Mogoditshane Fighters,Mochudi Centre Chiefs,3,0,,,,,,,RSSSF,rsssf:bots04:254,,
 2003-04-0095,2003/04,Fase única,,18,2004-03-27,,FC Satmos,Mochudi Centre Chiefs,3,1,,,,,,,RSSSF,rsssf:bots04:258,,
 2003-04-0096,2003/04,Fase única,,18,2004-03-27,,TAFIC,Notwane FC,2,4,,,,,,,RSSSF,rsssf:bots04:259,,
-2003-04-0097,2003/04,Fase única,,18,2004-03-27,,Mogoditshane Fighters,TASC,,,,,wo,,,,RSSSF,rsssf:bots04:260,,vitória do TASC sem placar conhecido (a página diz só quem venceu); reported 1-0; away win or awarded against Fighters?
+2003-04-0097,2003/04,Fase única,,18,2004-03-27,,Mogoditshane Fighters,TASC,,,,,vit_v,,,,RSSSF,rsssf:bots04:260,,vitória do TASC sem placar conhecido (a página diz só quem venceu); reported 1-0; away win or awarded against Fighters?
 2003-04-0098,2003/04,Fase única,,18,2004-03-27,,Prisons XI,Police XI,2,1,,,,,,,RSSSF,rsssf:bots04:261,,
-2003-04-0099,2003/04,Fase única,,18,2004-03-28,,Gilport Lions,Jwaneng Comets,,,,,wo,,,,RSSSF,rsssf:bots04:263,,vitória do Gilport Lions sem placar conhecido (a página diz só quem venceu)
+2003-04-0099,2003/04,Fase única,,18,2004-03-28,,Gilport Lions,Jwaneng Comets,,,,,vit_m,,,,RSSSF,rsssf:bots04:263,,vitória do Gilport Lions sem placar conhecido (a página diz só quem venceu)
 2003-04-0100,2003/04,Fase única,,18,2004-03-28,,Extension Gunners,BDF XI,0,2,,,,,,,RSSSF,rsssf:bots04:264,,
 2003-04-0101,2003/04,Fase única,,19,2004-04-03,,BDF XI,TASC,1,0,,,,,,,RSSSF,rsssf:bots04:268,,
 2003-04-0102,2003/04,Fase única,,19,2004-04-03,,Prisons XI,Mochudi Centre Chiefs,3,0,,,,,,,RSSSF,rsssf:bots04:269,,
@@ -580,12 +577,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0104,2003/04,Fase única,,19,2004-04-03,,Gilport Lions,TAFIC,5,1,,,,,,,RSSSF,rsssf:bots04:272,,
 2003-04-0105,2003/04,Fase única,,20,2004-04-18,,TASC,Police XI,0,5,,,,,,,RSSSF,rsssf:bots04:276,,
 2003-04-0106,2003/04,Fase única,,20,2004-04-18,,Gilport Lions,Mogoditshane Fighters,1,3,,,,,,,RSSSF,rsssf:bots04:277,,
-2003-04-0107,2003/04,Fase única,,21,2004-04-24,,FC Satmos,Mogoditshane Fighters,0,0,,,,,,,RSSSF,rsssf:bots04:281,,inferred
+2003-04-0107,2003/04,Fase única,,21,2004-04-24,,FC Satmos,Mogoditshane Fighters,0,0,,,,,,,RSSSF,rsssf:bots04:281,,resultado inferido pela RSSSF; inferred
 2003-04-0108,2003/04,Fase única,,21,2004-04-25,,TASC,Gilport Lions,3,1,,,,,,,RSSSF,rsssf:bots04:284,,
 2003-04-0109,2003/04,Fase única,,,2004-05-01,,TASC,Prisons XI,1,0,,,,,,,RSSSF,rsssf:bots04:289,,
 2003-04-0110,2003/04,Fase única,,,2004-05-02,,Extension Gunners,Jwaneng Comets,2,0,,,,,,,RSSSF,rsssf:bots04:291,,
 2003-04-0111,2003/04,Fase única,,,2004-05-02,,Mogoditshane Fighters,Police XI,,,,,n/p,,,,RSSSF,rsssf:bots04:292,,or draw?
-2003-04-0112,2003/04,Fase única,,,,,BDF XI,Jwaneng Comets,,,,,wo,,,,RSSSF,rsssf:bots04:295,,vitória do BDF XI sem placar conhecido (a página diz só quem venceu); inferred
+2003-04-0112,2003/04,Fase única,,,,,BDF XI,Jwaneng Comets,,,,,vit_m,,,,RSSSF,rsssf:bots04:295,,resultado inferido pela RSSSF; vitória do BDF XI sem placar conhecido (a página diz só quem venceu); inferred
 2003-04-0113,2003/04,Fase única,,,2004-05-08,,BDF XI,FC Satmos,2,0,,,,,,,RSSSF,rsssf:bots04:298,,
 2003-04-0114,2003/04,Fase única,,,2004-05-08,,Police XI,TAFIC,2,1,,,,,,,RSSSF,rsssf:bots04:299,,
 2003-04-0115,2003/04,Fase única,,,2004-05-08,,Notwane FC,Extension Gunners,0,0,,,,,,,RSSSF,rsssf:bots04:300,,
@@ -611,7 +608,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0004,2004/05,Fase única,,1,2004-11-06,,ECCO City Greens,TASC,3,1,,,,,,,RSSSF,rsssf:bots05:44,,
 2004-05-0005,2004/05,Fase única,,1,2004-11-06,,Orapa Wanderers,FC Satmos,0,1,,,,,,,RSSSF,rsssf:bots05:45,,
 2004-05-0006,2004/05,Fase única,,1,2004-11-06,,BDF XI,Union Flamengo Santos,0,0,,,,,,,RSSSF,rsssf:bots05:46,,
-2004-05-0007,2004/05,Fase única,,1,2004-11-06,,Prisons XI,Mogoditshane Fighters,0,0,,,,,,,RSSSF,rsssf:bots05:47,,inferred
+2004-05-0007,2004/05,Fase única,,1,2004-11-06,,Prisons XI,Mogoditshane Fighters,0,0,,,,,,,RSSSF,rsssf:bots05:47,,resultado inferido pela RSSSF; inferred
 2004-05-0008,2004/05,Fase única,,1,2004-11-06,,Nico United,TAFIC,0,1,,,,,,,RSSSF,rsssf:bots05:48,,
 2004-05-0009,2004/05,Fase única,,2,2004-11-14,,Mochudi Centre Chiefs,Township Rollers,1,0,,,,,,,RSSSF,rsssf:bots05:52,,
 2004-05-0010,2004/05,Fase única,,2,2004-11-14,,Extension Gunners,Union Flamengo Santos,1,2,,,,,,,RSSSF,rsssf:bots05:53,,
@@ -629,7 +626,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0022,2004/05,Fase única,,4,2004-12-05,,Mogoditshane Fighters,Mochudi Centre Chiefs,3,0,,,,,,,RSSSF,rsssf:bots05:73,,
 2004-05-0023,2004/05,Fase única,,4,2004-12-08,,Union Flamengo Santos,Mogoditshane Fighters,0,0,,,,,,,RSSSF,rsssf:bots05:77,,
 2004-05-0024,2004/05,Fase única,,4,2004-12-08,,Mochudi Centre Chiefs,BDF XI,1,1,,,,,,,RSSSF,rsssf:bots05:78,,
-2004-05-0025,2004/05,Fase única,,4,,,Police XI,TAFIC,0,1,,,,,,,RSSSF,rsssf:bots05:80,,inferred
+2004-05-0025,2004/05,Fase única,,4,,,Police XI,TAFIC,0,1,,,,,,,RSSSF,rsssf:bots05:80,,resultado inferido pela RSSSF; inferred
 2004-05-0026,2004/05,Fase única,,5,2004-12-11,,Township Rollers,FC Satmos,1,0,,,,,,,RSSSF,rsssf:bots05:84,,
 2004-05-0027,2004/05,Fase única,,5,2004-12-11,,TASC,Extension Gunners,0,1,,,,,,,RSSSF,rsssf:bots05:85,,
 2004-05-0028,2004/05,Fase única,,5,2004-12-11,,Notwane FC,Union Flamengo Santos,0,1,,,,,,,RSSSF,rsssf:bots05:86,,
@@ -669,7 +666,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0062,2004/05,Fase única,,,2005-02-05,,TAFIC,FC Satmos,1,3,,,,,,,RSSSF,rsssf:bots05:138,,
 2004-05-0063,2004/05,Fase única,,,2005-02-06,,Mogoditshane Fighters,Police XI,1,0,,,,,,,RSSSF,rsssf:bots05:140,,
 2004-05-0064,2004/05,Fase única,,,2005-02-06,,Nico United,ECCO City Greens,0,1,,,,,,,RSSSF,rsssf:bots05:141,,
-2004-05-0065,2004/05,Fase única,,,2005-02-06,,Orapa Wanderers,TASC,1,1,,,,,,,RSSSF,rsssf:bots05:142,,inferred
+2004-05-0065,2004/05,Fase única,,,2005-02-06,,Orapa Wanderers,TASC,1,1,,,,,,,RSSSF,rsssf:bots05:142,,resultado inferido pela RSSSF; inferred
 2004-05-0066,2004/05,Fase única,,,2005-02-12,,TASC,Mochudi Centre Chiefs,0,4,,,,,,,RSSSF,rsssf:bots05:145,,
 2004-05-0067,2004/05,Fase única,,,2005-02-12,,Mogoditshane Fighters,TAFIC,1,1,,,,,,,RSSSF,rsssf:bots05:146,,
 2004-05-0068,2004/05,Fase única,,,2005-02-12,,ECCO City Greens,Extension Gunners,0,1,,,,,,,RSSSF,rsssf:bots05:147,,
@@ -678,7 +675,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0071,2004/05,Fase única,,,2005-02-13,,Notwane FC,Township Rollers,0,0,,,,,,,RSSSF,rsssf:bots05:151,,
 2004-05-0072,2004/05,Fase única,,,,,Union Flamengo Santos,Police XI,5,1,,,,,,,RSSSF,rsssf:bots05:154,,
 2004-05-0073,2004/05,Fase única,,,2005-02-19,,Mochudi Centre Chiefs,TAFIC,1,2,,,,,,,RSSSF,rsssf:bots05:157,,
-2004-05-0074,2004/05,Fase única,,,2005-02-19,,Orapa Wanderers,Police XI,2,4,,,,,,,RSSSF,rsssf:bots05:158,,inferred
+2004-05-0074,2004/05,Fase única,,,2005-02-19,,Orapa Wanderers,Police XI,2,4,,,,,,,RSSSF,rsssf:bots05:158,,resultado inferido pela RSSSF; inferred
 2004-05-0075,2004/05,Fase única,,,2005-02-19,,FC Satmos,Union Flamengo Santos,1,1,,,,,,,RSSSF,rsssf:bots05:159,,
 2004-05-0076,2004/05,Fase única,,,2005-02-20,,Extension Gunners,Prisons XI,1,3,,,,,,,RSSSF,rsssf:bots05:161,,
 2004-05-0077,2004/05,Fase única,,,2005-02-20,,ECCO City Greens,Mogoditshane Fighters,2,2,,,,,,,RSSSF,rsssf:bots05:162,,
@@ -717,7 +714,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0110,2004/05,Fase única,,,2005-04-09,,Gilport Lions,TASC,6,2,,,,,,,RSSSF,rsssf:bots05:222,,
 2004-05-0111,2004/05,Fase única,,,2005-04-09,,Township Rollers,TAFIC,4,0,,,,,,,RSSSF,rsssf:bots05:223,,
 2004-05-0112,2004/05,Fase única,,,2005-04-10,,Mochudi Centre Chiefs,Prisons XI,0,1,,,,,,,RSSSF,rsssf:bots05:225,,
-2004-05-0113,2004/05,Fase única,,,2005-04-10,,BDF XI,FC Satmos,1,0,,,,,,,RSSSF,rsssf:bots05:226,,inferred
+2004-05-0113,2004/05,Fase única,,,2005-04-10,,BDF XI,FC Satmos,1,0,,,,,,,RSSSF,rsssf:bots05:226,,resultado inferido pela RSSSF; inferred
 2004-05-0114,2004/05,Fase única,,,2005-04-16,,Orapa Wanderers,Extension Gunners,1,2,,,,,,,RSSSF,rsssf:bots05:228,,
 2004-05-0115,2004/05,Fase única,,,,,Nico United,Extension Gunners,1,2,,,,,,,RSSSF,rsssf:bots05:231,,"dates, home/away not known"
 2004-05-0116,2004/05,Fase única,,,,,BDF XI,Gilport Lions,0,0,,,awd,,,,RSSSF,rsssf:bots05:232,,"placar em campo 1-0; dates, home/away not known; awarded 0-0 win to BDF?"
@@ -732,14 +729,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0125,2004/05,Fase única,,16,2005-04-16,,TASC,Prisons XI,1,0,,,,,,,RSSSF,rsssf:bots05:244,,
 2004-05-0126,2004/05,Fase única,,,2005-04-23,,TAFIC,Nico United,1,0,,,,,,,RSSSF,rsssf:bots05:247,,
 2004-05-0127,2004/05,Fase única,,,2005-04-23,,FC Satmos,Orapa Wanderers,2,1,,,,,,,RSSSF,rsssf:bots05:248,,also reported 2-0
-2004-05-0128,2004/05,Fase única,,,2005-04-23,,Mogoditshane Fighters,Prisons XI,1,1,,,,,,,RSSSF,rsssf:bots05:249,,inferred
+2004-05-0128,2004/05,Fase única,,,2005-04-23,,Mogoditshane Fighters,Prisons XI,1,1,,,,,,,RSSSF,rsssf:bots05:249,,resultado inferido pela RSSSF; inferred
 2004-05-0129,2004/05,Fase única,,,2005-04-23,,Gilport Lions,Police XI,1,0,,,,,,,RSSSF,rsssf:bots05:250,,
 2004-05-0130,2004/05,Fase única,,,2005-04-23,,Mochudi Centre Chiefs,Notwane FC,2,0,,,,,,,RSSSF,rsssf:bots05:251,,
 2004-05-0131,2004/05,Fase única,,,2005-04-23,,BDF XI,Union Flamengo Santos,1,1,,,,,,,RSSSF,rsssf:bots05:252,,
 2004-05-0132,2004/05,Fase única,,,2005-04-24,,ECCO City Greens,TASC,1,4,,,,,,,RSSSF,rsssf:bots05:254,,
 2004-05-0133,2004/05,Fase única,,,2005-04-24,,Extension Gunners,Township Rollers,0,2,,,,,,,RSSSF,rsssf:bots05:255,,
 2004-05-0134,2004/05,Fase única,,,2005-04-30,,Gilport Lions,BDF XI,4,2,,,,,,,RSSSF,rsssf:bots05:261,,
-2004-05-0135,2004/05,Fase única,,,2005-04-30,,ECCO City Greens,Police XI,2,2,,,,,,,RSSSF,rsssf:bots05:263,,"inferred, 3-3?"
+2004-05-0135,2004/05,Fase única,,,2005-04-30,,ECCO City Greens,Police XI,2,2,,,,,,,RSSSF,rsssf:bots05:263,,"resultado inferido pela RSSSF; inferred, 3-3?"
 2004-05-0136,2004/05,Fase única,,,2005-04-30,,Extension Gunners,TASC,3,2,,,,,,,RSSSF,rsssf:bots05:264,,
 2004-05-0137,2004/05,Fase única,,,2005-04-30,,Prisons XI,FC Satmos,0,1,,,,,,,RSSSF,rsssf:bots05:265,,
 2004-05-0138,2004/05,Fase única,,,2005-05-01,,Orapa Wanderers,TAFIC,2,1,,,,,,,RSSSF,rsssf:bots05:267,,first win Orapa
@@ -754,13 +751,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0147,2004/05,Fase única,,,2005-05-08,,Mochudi Centre Chiefs,Police XI,2,1,,,,,,,RSSSF,rsssf:bots05:279,,
 2004-05-0148,2004/05,Fase única,,,2005-05-08,,BDF XI,ECCO City Greens,2,1,,,,,,,RSSSF,rsssf:bots05:280,,also reported 1-0
 2004-05-0149,2004/05,Fase única,,,2005-05-08,,Gilport Lions,Township Rollers,2,0,,,,,,,RSSSF,rsssf:bots05:281,,
-2004-05-0150,2004/05,Fase única,,,2005-05-08,,TASC,Union Flamengo Santos,2,0,,,,,,,RSSSF,rsssf:bots05:282,,inferred
+2004-05-0150,2004/05,Fase única,,,2005-05-08,,TASC,Union Flamengo Santos,2,0,,,,,,,RSSSF,rsssf:bots05:282,,resultado inferido pela RSSSF; inferred
 2004-05-0151,2004/05,Fase única,,,2005-05-11,,Mogoditshane Fighters,Extension Gunners,0,2,,,,,,,RSSSF,rsssf:bots05:285,,first win Gunners over Fighters since 1993
 2004-05-0152,2004/05,Fase única,,,2005-05-14,,Orapa Wanderers,Mochudi Centre Chiefs,2,0,,,,,,,RSSSF,rsssf:bots05:288,,
 2004-05-0153,2004/05,Fase única,,,2005-05-15,,Prisons XI,Extension Gunners,0,0,,,,,,,RSSSF,rsssf:bots05:290,,
-2004-05-0154,2004/05,Fase única,,,2005-05-21,,FC Satmos,Mogoditshane Fighters,1,0,,,,,,,RSSSF,rsssf:bots05:293,,inferred
+2004-05-0154,2004/05,Fase única,,,2005-05-21,,FC Satmos,Mogoditshane Fighters,1,0,,,,,,,RSSSF,rsssf:bots05:293,,resultado inferido pela RSSSF; inferred
 2004-05-0155,2004/05,Fase única,,,2005-05-21,,ECCO City Greens,Union Flamengo Santos,0,2,,,,,,,RSSSF,rsssf:bots05:294,,
-2004-05-0156,2004/05,Fase única,,,2005-05-21,,Orapa Wanderers,Prisons XI,2,1,,,,,,,RSSSF,rsssf:bots05:295,,inferred
+2004-05-0156,2004/05,Fase única,,,2005-05-21,,Orapa Wanderers,Prisons XI,2,1,,,,,,,RSSSF,rsssf:bots05:295,,resultado inferido pela RSSSF; inferred; jogo possivelmente repetido (a página lista três Orapa Wanderers x Prisons XI)
 2004-05-0157,2004/05,Fase única,,,2005-05-27,,Union Flamengo Santos,Gilport Lions,0,0,,,,,,,RSSSF,rsssf:bots05:298,,
 2004-05-0158,2004/05,Fase única,,,2005-05-28,,Mogoditshane Fighters,TASC,0,1,,,,,,,RSSSF,rsssf:bots05:300,,
 2004-05-0159,2004/05,Fase única,,,2005-05-28,,FC Satmos,Police XI,1,3,,,,,,,RSSSF,rsssf:bots05:301,,
@@ -769,9 +766,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0162,2004/05,Fase única,,,2005-05-29,,Township Rollers,Notwane FC,1,0,,,,,,,RSSSF,rsssf:bots05:305,,
 2004-05-0163,2004/05,Fase única,,,2005-05-29,,BDF XI,Extension Gunners,2,0,,,,,,,RSSSF,rsssf:bots05:306,,
 2004-05-0164,2004/05,Fase única,,,2005-06-02,,Mochudi Centre Chiefs,Prisons XI,2,1,,,,,,,RSSSF,rsssf:bots05:309,,
-2004-05-0165,2004/05,Fase única,,,2005-06-05,,TAFIC,TASC,1,0,,,awd,,,,RSSSF,rsssf:bots05:312,,"placar em campo 0-2; inferred (awarded?), reported 1-0"
+2004-05-0165,2004/05,Fase única,,,2005-06-05,,TAFIC,TASC,1,0,,,awd,,,,RSSSF,rsssf:bots05:312,,"resultado inferido pela RSSSF; placar em campo 0-2; inferred (awarded?), reported 1-0"
 2004-05-0166,2004/05,Fase única,,,2005-06-05,,Orapa Wanderers,BDF XI,2,1,,,,,,,RSSSF,rsssf:bots05:313,,
-2004-05-0167,2004/05,Fase única,,,2005-06-08,,Mogoditshane Fighters,Mochudi Centre Chiefs,0,0,,,,,,,RSSSF,rsssf:bots05:316,,inferred
+2004-05-0167,2004/05,Fase única,,,2005-06-08,,Mogoditshane Fighters,Mochudi Centre Chiefs,0,0,,,,,,,RSSSF,rsssf:bots05:316,,resultado inferido pela RSSSF; inferred
 2004-05-0168,2004/05,Fase única,,,2005-06-08,,BDF XI,Township Rollers,1,2,,,,,,,RSSSF,rsssf:bots05:317,,
 2004-05-0169,2004/05,Fase única,,,2005-06-08,,Gilport Lions,Prisons XI,0,0,,,,,,,RSSSF,rsssf:bots05:318,,
 2004-05-0170,2004/05,Fase única,,,2005-06-11,,Nico United,Gilport Lions,0,0,,,,,,,RSSSF,rsssf:bots05:321,,
@@ -780,10 +777,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0173,2004/05,Fase única,,,2005-06-11,,Police XI,TASC,2,0,,,,,,,RSSSF,rsssf:bots05:324,,
 2004-05-0174,2004/05,Fase única,,,2005-06-11,,Union Flamengo Santos,FC Satmos,0,1,,,,,,,RSSSF,rsssf:bots05:325,,
 2004-05-0175,2004/05,Fase única,,,2005-06-11,,TAFIC,Mogoditshane Fighters,1,1,,,,,,,RSSSF,rsssf:bots05:326,,
-2004-05-0176,2004/05,Fase única,,,2005-06-18,,Mochudi Centre Chiefs,TASC,0,1,,,,,,,RSSSF,rsssf:bots05:332,,"inferred, reported 1-0"
+2004-05-0176,2004/05,Fase única,,,2005-06-18,,Mochudi Centre Chiefs,TASC,0,1,,,,,,,RSSSF,rsssf:bots05:332,,"resultado inferido pela RSSSF; inferred, reported 1-0"
 2004-05-0177,2004/05,Fase única,,,2005-06-19,,Extension Gunners,ECCO City Greens,1,5,,,,,,,RSSSF,rsssf:bots05:334,,
-2004-05-0178,2004/05,Fase única,,,2005-06-19,,Mogoditshane Fighters,Orapa Wanderers,1,0,,,,,,,RSSSF,rsssf:bots05:335,,inferred
-2004-05-0179,2004/05,Fase única,,,2005-06-19,,TAFIC,Union Flamengo Santos,0,1,,,,,,,RSSSF,rsssf:bots05:337,,inferred; higher loss TAFIC?
+2004-05-0178,2004/05,Fase única,,,2005-06-19,,Mogoditshane Fighters,Orapa Wanderers,1,0,,,,,,,RSSSF,rsssf:bots05:335,,resultado inferido pela RSSSF; inferred
+2004-05-0179,2004/05,Fase única,,,2005-06-19,,TAFIC,Union Flamengo Santos,0,1,,,,,,,RSSSF,rsssf:bots05:337,,resultado inferido pela RSSSF; inferred; higher loss TAFIC?
 2004-05-0180,2004/05,Fase única,,,2005-06-22,,Notwane FC,Police XI,1,0,,,,,,,RSSSF,rsssf:bots05:340,,
 2004-05-0181,2004/05,Fase única,,,2005-06-25,,Notwane FC,ECCO City Greens,2,0,,,,,,,RSSSF,rsssf:bots05:343,,
 2004-05-0182,2004/05,Fase única,,,2005-06-25,,Nico United,BDF XI,1,0,,,,,,,RSSSF,rsssf:bots05:344,,
@@ -792,8 +789,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0185,2004/05,Fase única,,,2005-06-25,,Gilport Lions,TAFIC,0,1,,,,,,,RSSSF,rsssf:bots05:347,,
 2004-05-0186,2004/05,Fase única,,,2005-06-26,,FC Satmos,BDF XI,0,2,,,,,,,RSSSF,rsssf:bots05:349,,
 2004-05-0187,2004/05,Fase única,,,2005-06-26,,Union Flamengo Santos,Prisons XI,2,0,,,,,,,RSSSF,rsssf:bots05:350,,
-2004-05-0188,2004/05,Fase única,,,2005-06-26,,Mochudi Centre Chiefs,Extension Gunners,0,0,,,,,,,RSSSF,rsssf:bots05:351,"inferred, before Jun 28",
-2004-05-0189,2004/05,Fase única,,,2005-06-26,,Township Rollers,Mochudi Centre Chiefs,1,1,,,,,,,RSSSF,rsssf:bots05:354,,
+2004-05-0188,2004/05,Fase única,,,2005-06-26,,Mochudi Centre Chiefs,Extension Gunners,0,0,,,,,,,RSSSF,rsssf:bots05:351,,
+2004-05-0189,2004/05,Fase única,,,,,Township Rollers,Mochudi Centre Chiefs,1,1,,,,,,,RSSSF,rsssf:bots05:354,,resultado inferido pela RSSSF; played before Jun 28; inferred; jogo possivelmente repetido (a página lista três Township Rollers x Mochudi Centre Chiefs)
 2004-05-0190,2004/05,Fase única,,,2005-07-02,,Township Rollers,Prisons XI,1,3,,,,,,,RSSSF,rsssf:bots05:357,,
 2004-05-0191,2004/05,Fase única,,,2005-07-02,,Orapa Wanderers,Prisons XI,3,0,,,,,,,RSSSF,rsssf:bots05:359,,
 2004-05-0192,2004/05,Fase única,,,2005-07-03,,Notwane FC,BDF XI,2,1,,,,,,,RSSSF,rsssf:bots05:361,,
@@ -813,7 +810,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0206,2004/05,Fase única,,,2005-07-16,,ECCO City Greens,Gilport Lions,3,1,,,,,,,RSSSF,rsssf:bots05:388,,
 2004-05-0207,2004/05,Fase única,,,2005-07-18,,TASC,Gilport Lions,2,1,,,,,,,RSSSF,rsssf:bots05:390,,
 2004-05-0208,2004/05,Fase única,,,2005-07-23,,Township Rollers,TASC,3,0,,,,,,,RSSSF,rsssf:bots05:393,,
-2004-05-0209,2004/05,Fase única,,,2005-07-23,,FC Satmos,Gilport Lions,,,,,wo,,,,RSSSF,rsssf:bots05:394,,vitória do FC Satmos sem placar conhecido (a página diz só quem venceu)
+2004-05-0209,2004/05,Fase única,,,2005-07-23,,FC Satmos,Gilport Lions,,,,,vit_m,,,,RSSSF,rsssf:bots05:394,,vitória do FC Satmos sem placar conhecido (a página diz só quem venceu)
 2004-05-0210,2004/05,Fase única,,,2005-07-23,,Extension Gunners,Orapa Wanderers,0,0,,,,,,,RSSSF,rsssf:bots05:395,,
 2004-05-0211,2004/05,Fase única,,,2005-07-23,,TAFIC,Mochudi Centre Chiefs,0,0,,,,,,,RSSSF,rsssf:bots05:396,,
 2004-05-0212,2004/05,Fase única,,,2005-07-23,,Prisons XI,Police XI,0,4,,,,,,,RSSSF,rsssf:bots05:398,,
@@ -822,9 +819,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0215,2004/05,Fase única,,,,,Extension Gunners,TAFIC,4,1,,,,,,,RSSSF,rsssf:bots05:404,,"Jul 30,31?"
 2004-05-0216,2004/05,Fase única,,,,,ECCO City Greens,FC Satmos,2,3,,,,,,,RSSSF,rsssf:bots05:405,,"Jul 30,31?"
 2004-05-0217,2004/05,Fase única,,,,,Orapa Wanderers,Police XI,3,5,,,,,,,RSSSF,rsssf:bots05:406,,"Jul 30,31?"
-2004-05-0218,2004/05,Fase única,,,,,Notwane FC,Gilport Lions,1,1,,,,,,,RSSSF,rsssf:bots05:407,,"Jul 30,31?; inferred, reported 0-0"
+2004-05-0218,2004/05,Fase única,,,,,Notwane FC,Gilport Lions,1,1,,,,,,,RSSSF,rsssf:bots05:407,,"resultado inferido pela RSSSF; Jul 30,31?; inferred, reported 0-0"
 2004-05-0219,2004/05,Fase única,,,,,TASC,BDF XI,0,0,,,,,,,RSSSF,rsssf:bots05:408,,"Jul 30,31?"
-2004-05-0220,2004/05,Fase única,,,,,ECCO City Greens,Nico United,1,1,,,,,,,RSSSF,rsssf:bots05:409,,"Jul 30,31?; inferred"
+2004-05-0220,2004/05,Fase única,,,,,ECCO City Greens,Nico United,1,1,,,,,,,RSSSF,rsssf:bots05:409,,"resultado inferido pela RSSSF; Jul 30,31?; inferred"
 2004-05-0221,2004/05,Fase única,,,2005-07-31,,Mochudi Centre Chiefs,Township Rollers,1,0,,,,,,,RSSSF,rsssf:bots05:411,,
 2005-06-0001,2005/06,Fase única,,1,2005-10-14,,Gaborone United,Township Rollers,1,1,,,,,,,RSSSF,rsssf:bots06:37,,
 2005-06-0002,2005/06,Fase única,,1,2005-10-15,,Gilport Lions,BDF XI,1,1,,,,,,,RSSSF,rsssf:bots06:39,,
@@ -858,7 +855,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0030,2005/06,Fase única,,4,2005-11-05,,Notwane FC,Naughty Boys,2,3,,,,,,,RSSSF,rsssf:bots06:86,,
 2005-06-0031,2005/06,Fase única,,4,2005-11-06,,ECCO City Greens,Township Rollers,1,1,,,,,,,RSSSF,rsssf:bots06:88,,
 2005-06-0032,2005/06,Fase única,,4,2005-11-06,,Mochudi Centre Chiefs,Extension Gunners,2,2,,,,,,,RSSSF,rsssf:bots06:89,,
-2005-06-0033,2005/06,Fase única,,4,,,Mosquito,FC Satmos,2,2,,,,,,,RSSSF,rsssf:bots06:91,,"date, home/away?; inferred"
+2005-06-0033,2005/06,Fase única,,4,,,Mosquito,FC Satmos,2,2,,,,,,,RSSSF,rsssf:bots06:91,,"resultado inferido pela RSSSF; date, home/away?; inferred"
 2005-06-0034,2005/06,Fase única,,5,2005-11-12,,Township Rollers,TASC,2,1,,,,,,,RSSSF,rsssf:bots06:95,,
 2005-06-0035,2005/06,Fase única,,5,2005-11-12,,Mogoditshane Fighters,ECCO City Greens,2,3,,,,,,,RSSSF,rsssf:bots06:96,,
 2005-06-0036,2005/06,Fase única,,5,2005-11-12,,Police XI,Gilport Lions,2,1,,,,,,,RSSSF,rsssf:bots06:97,,
@@ -2510,9 +2507,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-12-0235,2011/12,Fase única,,29,2012-07-02,,Nico United,FC Satmos,4,2,,,,,,,ogol,ogol:2132527,,
 2011-12-0236,2011/12,Fase única,,29,2012-07-02,,Union Flamengo Santos,BDF XI,1,3,,,,,,,ogol,ogol:2132529,,
 2011-12-0237,2011/12,Fase única,,29,2012-07-02,,Notwane FC,Extension Gunners,2,3,,,,,,,ogol,ogol:2132530,,
-2011-12-0238,2011/12,Fase única,,29,2012-07-04,,Township Rollers,Gilport Lions,0,0,,,,,,,ogol,ogol:2132523,,
+2011-12-0238,2011/12,Fase única,,29,2012-07-03,,Township Rollers,Gilport Lions,0,0,,,,,,,ogol,ogol:2132523,,
 2011-12-0239,2011/12,Fase única,,17,2012-07-07,,Mogoditshane Fighters,Union Flamengo Santos,2,1,,,,,,,ogol,ogol:2132428,,
-2011-12-0240,2011/12,Fase única,,29,2012-07-07,,Mogoditshane Fighters,Gaborone United,0,4,,,,,,,ogol,ogol:2132528,,
+2011-12-0240,2011/12,Fase única,,29,2012-07-03,,Mogoditshane Fighters,Gaborone United,0,4,,,,,,,ogol,ogol:2132528,,
 2012-13-0001,2012/13,Fase única,,1,2012-09-22,,TAFIC,Mochudi Centre Chiefs,0,0,,,,,,,RSSSF,rsssf:bots2013:44 ogol:2554578,,
 2012-13-0002,2012/13,Fase única,,1,2012-09-22,,MR Highlanders,Union Flamengo Santos,1,3,,,,,,,RSSSF,rsssf:bots2013:45 ogol:2554579,,
 2012-13-0003,2012/13,Fase única,,1,2012-09-22,,Mogoditshane Fighters,Gaborone United,0,1,,,,,,,RSSSF,rsssf:bots2013:46 ogol:2554580,,
@@ -2756,7 +2753,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0241,2012/13,Fase única,,30,2013-06-01,,Mochudi Centre Chiefs,Mogoditshane Fighters,2,0,,,,,,,RSSSF,rsssf:bots2013:433 ogol:2554730,,
 2012-13-0242,2012/13,Fase única,,30,2013-06-02,,Prisons XI,MR Highlanders,1,0,,,,,,,RSSSF,rsssf:bots2013:435 ogol:2554737,,
 2013-14-0001,2013/14,Fase única,,1,2013-09-13,,Township Rollers,Extension Gunners,0,1,,,,,,,RSSSF,rsssf:bots2014:50 ogol:3079015,,
-2013-14-0002,2013/14,Fase única,,1,2013-09-14,,Notwane FC,Police XI,3,1,,,,,,,RSSSF,rsssf:bots2014:52 ogol:3079016,,
+2013-14-0002,2013/14,Fase única,,1,2013-09-14,,Notwane FC,Police XI,3,1,,,,,,,RSSSF,rsssf:bots2014:52 ogol:3079016,,"o Police XI jogava como Wonder Sporting (renomeado Police XI em 29/01/2014, depois da fusão)"
 2013-14-0003,2013/14,Fase única,,1,2013-09-14,,Orapa United,Union Flamengo Santos,2,1,,,,,,,RSSSF,rsssf:bots2014:53 ogol:3079017,,
 2013-14-0004,2013/14,Fase única,,1,2013-09-14,,ECCO City Greens,BDF XI,1,2,,,,,,,RSSSF,rsssf:bots2014:54 ogol:3079019,,
 2013-14-0005,2013/14,Fase única,,1,2013-09-14,,Nico United,TAFIC,4,0,,,,,,,RSSSF,rsssf:bots2014:55 ogol:3079020,,
@@ -2768,7 +2765,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0011,2013/14,Fase única,,2,2013-09-17,,Mochudi Centre Chiefs,TAFIC,3,1,,,,,,,RSSSF,rsssf:bots2014:65 ogol:3079025,,
 2013-14-0012,2013/14,Fase única,,2,2013-09-17,,Union Flamengo Santos,Notwane FC,1,0,,,,,,,RSSSF,rsssf:bots2014:66 ogol:3079026,,
 2013-14-0013,2013/14,Fase única,,2,2013-09-18,,Motlakase Power Dynamos,Nico United,0,0,,,,,,,RSSSF,rsssf:bots2014:68 ogol:3079027,,
-2013-14-0014,2013/14,Fase única,,2,2013-09-18,,Police XI,Gaborone United,0,1,,,,,,,RSSSF,rsssf:bots2014:69 ogol:3079028,,
+2013-14-0014,2013/14,Fase única,,2,2013-09-18,,Police XI,Gaborone United,0,1,,,,,,,RSSSF,rsssf:bots2014:69 ogol:3079028,,"o Police XI jogava como Wonder Sporting (renomeado Police XI em 29/01/2014, depois da fusão)"
 2013-14-0015,2013/14,Fase única,,2,2013-09-18,,Orapa United,Miscellaneous,2,3,,,,,,,RSSSF,rsssf:bots2014:70 ogol:3079029,,
 2013-14-0016,2013/14,Fase única,,2,2013-11-26,,Gilport Lions,Township Rollers,0,2,,,,,,,RSSSF,rsssf:bots2014:72 ogol:3079030,,
 2013-14-0017,2013/14,Fase única,,3,2013-09-20,,FC Satmos,Union Flamengo Santos,3,2,,,,,,,RSSSF,rsssf:bots2014:76 ogol:3079031,,
@@ -2777,12 +2774,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0020,2013/14,Fase única,,3,2013-09-21,,Township Rollers,Motlakase Power Dynamos,0,2,,,,,,,RSSSF,rsssf:bots2014:80 ogol:3079034,,
 2013-14-0021,2013/14,Fase única,,3,2013-09-21,,Extension Gunners,Orapa United,0,1,,,,,,,RSSSF,rsssf:bots2014:81 ogol:3079035,,
 2013-14-0022,2013/14,Fase única,,3,2013-09-21,,TAFIC,BDF XI,0,3,,,,,,,RSSSF,rsssf:bots2014:82 ogol:3079036,,
-2013-14-0023,2013/14,Fase única,,3,2013-09-22,,Mochudi Centre Chiefs,Police XI,2,1,,,,,,,RSSSF,rsssf:bots2014:84 ogol:3079038,,
+2013-14-0023,2013/14,Fase única,,3,2013-09-22,,Mochudi Centre Chiefs,Police XI,2,1,,,,,,,RSSSF,rsssf:bots2014:84 ogol:3079038,,"o Police XI jogava como Wonder Sporting (renomeado Police XI em 29/01/2014, depois da fusão)"
 2013-14-0024,2013/14,Fase única,,3,2013-11-28,,Gaborone United,Gilport Lions,1,0,,,,,,,RSSSF,rsssf:bots2014:86 ogol:3079037,,
 2013-14-0025,2013/14,Fase única,,4,2013-09-24,,Notwane FC,Township Rollers,0,4,,,,,,,RSSSF,rsssf:bots2014:90 ogol:3079039,,
 2013-14-0026,2013/14,Fase única,,4,2013-09-25,,ECCO City Greens,Extension Gunners,1,1,,,,,,,RSSSF,rsssf:bots2014:92 ogol:3079040,,
 2013-14-0027,2013/14,Fase única,,4,2013-09-25,,Motlakase Power Dynamos,Gaborone United,2,2,,,,,,,RSSSF,rsssf:bots2014:93 ogol:3079041,,
-2013-14-0028,2013/14,Fase única,,4,2013-09-25,,BDF XI,Police XI,0,0,,,,,,,RSSSF,rsssf:bots2014:94 ogol:3079042,,
+2013-14-0028,2013/14,Fase única,,4,2013-09-25,,BDF XI,Police XI,0,0,,,,,,,RSSSF,rsssf:bots2014:94 ogol:3079042,,"o Police XI jogava como Wonder Sporting (renomeado Police XI em 29/01/2014, depois da fusão)"
 2013-14-0029,2013/14,Fase única,,4,2013-09-25,,Union Flamengo Santos,Nico United,1,3,,,,,,,RSSSF,rsssf:bots2014:95 ogol:3079043,,
 2013-14-0030,2013/14,Fase única,,4,2013-09-25,,FC Satmos,Miscellaneous,4,0,,,,,,,RSSSF,rsssf:bots2014:96 ogol:3079044,,
 2013-14-0031,2013/14,Fase única,,4,2013-09-25,,Orapa United,TAFIC,1,0,,,,,,,RSSSF,rsssf:bots2014:97 ogol:3079045,,
@@ -2790,12 +2787,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0033,2013/14,Fase única,,6,2013-10-05,,Miscellaneous,Extension Gunners,1,0,,,,,,,RSSSF,rsssf:bots2014:103 ogol:3079056,,
 2013-14-0034,2013/14,Fase única,,6,2013-10-05,,FC Satmos,TAFIC,2,0,,,,,,,RSSSF,rsssf:bots2014:104 ogol:3079057,,
 2013-14-0035,2013/14,Fase única,,6,2013-10-05,,Notwane FC,Mochudi Centre Chiefs,0,1,,,,,,,RSSSF,rsssf:bots2014:105 ogol:3079058,,
-2013-14-0036,2013/14,Fase única,,6,2013-10-05,,ECCO City Greens,Police XI,0,1,,,,,,,RSSSF,rsssf:bots2014:106 ogol:3079059,,
+2013-14-0036,2013/14,Fase única,,6,2013-10-05,,ECCO City Greens,Police XI,0,1,,,,,,,RSSSF,rsssf:bots2014:106 ogol:3079059,,"o Police XI jogava como Wonder Sporting (renomeado Police XI em 29/01/2014, depois da fusão)"
 2013-14-0037,2013/14,Fase única,,6,2013-10-06,,Union Flamengo Santos,Township Rollers,0,2,,,,,,,RSSSF,rsssf:bots2014:108 ogol:3079061,,
 2013-14-0038,2013/14,Fase única,,6,2013-10-06,,Motlakase Power Dynamos,BDF XI,0,1,,,,,,,RSSSF,rsssf:bots2014:109 ogol:3079062,,
 2013-14-0039,2013/14,Fase única,,6,2013-11-19,,Orapa United,Gilport Lions,2,3,,,,,,,RSSSF,rsssf:bots2014:111 ogol:3079060,,
 2013-14-0040,2013/14,Fase única,,6,2013-12-04,,Nico United,Gaborone United,0,1,,,,,,,RSSSF,rsssf:bots2014:113 ogol:3079055,,
-2013-14-0041,2013/14,Fase única,,5,2013-10-11,,Police XI,Orapa United,2,1,,,,,,,RSSSF,rsssf:bots2014:117 ogol:3079052,,
+2013-14-0041,2013/14,Fase única,,5,2013-10-11,,Police XI,Orapa United,2,1,,,,,,,RSSSF,rsssf:bots2014:117 ogol:3079052,,"o Police XI jogava como Wonder Sporting (renomeado Police XI em 29/01/2014, depois da fusão)"
 2013-14-0042,2013/14,Fase única,,5,2013-10-11,,Gaborone United,Notwane FC,1,2,,,,,,,RSSSF,rsssf:bots2014:118 ogol:3079053,,
 2013-14-0043,2013/14,Fase única,,5,2013-10-12,,Miscellaneous,Union Flamengo Santos,0,1,,,,,,,RSSSF,rsssf:bots2014:120 ogol:3079047,,
 2013-14-0044,2013/14,Fase única,,5,2013-10-12,,Extension Gunners,FC Satmos,1,2,,,,,,,RSSSF,rsssf:bots2014:121 ogol:3079048,,
@@ -2808,11 +2805,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0051,2013/14,Fase única,,7,2013-10-16,,ECCO City Greens,Union Flamengo Santos,1,0,,,,,,,RSSSF,rsssf:bots2014:134 ogol:3079065,,
 2013-14-0052,2013/14,Fase única,,7,2013-10-16,,Miscellaneous,BDF XI,0,1,,,,,,,RSSSF,rsssf:bots2014:135 ogol:3079066,,
 2013-14-0053,2013/14,Fase única,,7,2013-10-16,,Gaborone United,TAFIC,0,0,,,,,,,RSSSF,rsssf:bots2014:136 ogol:3079070,,
-2013-14-0054,2013/14,Fase única,,7,2013-10-16,,Township Rollers,Police XI,0,0,,,,,,,RSSSF,rsssf:bots2014:137 ogol:3079068,,
+2013-14-0054,2013/14,Fase única,,7,2013-10-16,,Township Rollers,Police XI,0,0,,,,,,,RSSSF,rsssf:bots2014:137 ogol:3079068,,"o Police XI jogava como Wonder Sporting (renomeado Police XI em 29/01/2014, depois da fusão)"
 2013-14-0055,2013/14,Fase única,,7,2013-10-16,,Extension Gunners,Mochudi Centre Chiefs,0,3,,,,,,,RSSSF,rsssf:bots2014:138 ogol:3079069,,
 2013-14-0056,2013/14,Fase única,,7,2013-10-16,,Nico United,Gilport Lions,1,0,,,,,,,RSSSF,rsssf:bots2014:139 ogol:3079067,,
 2013-14-0057,2013/14,Fase única,,8,2013-10-19,,TAFIC,Miscellaneous,2,1,,,,,,,RSSSF,rsssf:bots2014:143 ogol:3079071,,
-2013-14-0058,2013/14,Fase única,,8,2013-10-19,,Police XI,FC Satmos,2,1,,,,,,,RSSSF,rsssf:bots2014:144 ogol:3079072,,
+2013-14-0058,2013/14,Fase única,,8,2013-10-19,,Police XI,FC Satmos,2,1,,,,,,,RSSSF,rsssf:bots2014:144 ogol:3079072,,"o Police XI jogava como Wonder Sporting (renomeado Police XI em 29/01/2014, depois da fusão)"
 2013-14-0059,2013/14,Fase única,,8,2013-10-19,,Gilport Lions,ECCO City Greens,0,1,,,,,,,RSSSF,rsssf:bots2014:145 ogol:3079073,,
 2013-14-0060,2013/14,Fase única,,8,2013-10-19,,Orapa United,Motlakase Power Dynamos,1,2,,,,,,,RSSSF,rsssf:bots2014:146 ogol:3079074,,
 2013-14-0061,2013/14,Fase única,,8,2013-10-19,,Gaborone United,Township Rollers,1,1,,,,,,,RSSSF,rsssf:bots2014:147 ogol:3079075,,
@@ -2822,7 +2819,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0065,2013/14,Fase única,,9,2013-10-25,,Nico United,BDF XI,1,2,,,,,,,RSSSF,rsssf:bots2014:155 ogol:3079082,,
 2013-14-0066,2013/14,Fase única,,9,2013-10-25,,Union Flamengo Santos,Gaborone United,0,2,,,,,,,RSSSF,rsssf:bots2014:156 ogol:3079079,,
 2013-14-0067,2013/14,Fase única,,9,2013-10-26,,Extension Gunners,TAFIC,0,2,,,,,,,RSSSF,rsssf:bots2014:158 ogol:3079080,,
-2013-14-0068,2013/14,Fase única,,9,2013-10-26,,Miscellaneous,Police XI,0,4,,,,,,,RSSSF,rsssf:bots2014:159 ogol:3079081,,
+2013-14-0068,2013/14,Fase única,,9,2013-10-26,,Miscellaneous,Police XI,0,4,,,,,,,RSSSF,rsssf:bots2014:159 ogol:3079081,,"o Police XI jogava como Wonder Sporting (renomeado Police XI em 29/01/2014, depois da fusão)"
 2013-14-0069,2013/14,Fase única,,9,2013-10-26,,Notwane FC,Orapa United,0,2,,,,,,,RSSSF,rsssf:bots2014:160 ogol:3079083,,
 2013-14-0070,2013/14,Fase única,,9,2013-10-26,,ECCO City Greens,Motlakase Power Dynamos,1,2,,,,,,,RSSSF,rsssf:bots2014:161 ogol:3079084,,
 2013-14-0071,2013/14,Fase única,,9,2013-10-27,,FC Satmos,Gilport Lions,1,1,,,,,,,RSSSF,rsssf:bots2014:163 ogol:3079085,,
@@ -2830,14 +2827,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0073,2013/14,Fase única,,10,2013-11-08,,Gilport Lions,Miscellaneous,2,2,,,,,,,RSSSF,rsssf:bots2014:168 ogol:3079090,,
 2013-14-0074,2013/14,Fase única,,10,2013-11-09,,Mochudi Centre Chiefs,Gaborone United,0,1,,,,,,,RSSSF,rsssf:bots2014:170 ogol:3079088,,
 2013-14-0075,2013/14,Fase única,,10,2013-11-09,,TAFIC,Union Flamengo Santos,2,1,,,,,,,RSSSF,rsssf:bots2014:171 ogol:3079087,,
-2013-14-0076,2013/14,Fase única,,10,2013-11-09,,Police XI,Extension Gunners,0,4,,,,,,,RSSSF,rsssf:bots2014:172 ogol:3079089,,
+2013-14-0076,2013/14,Fase única,,10,2013-11-09,,Police XI,Extension Gunners,0,4,,,,,,,RSSSF,rsssf:bots2014:172 ogol:3079089,,"o Police XI jogava como Wonder Sporting (renomeado Police XI em 29/01/2014, depois da fusão)"
 2013-14-0077,2013/14,Fase única,,10,2013-11-09,,Orapa United,Nico United,1,0,,,,,,,RSSSF,rsssf:bots2014:173 ogol:3079091,,
 2013-14-0078,2013/14,Fase única,,10,2013-11-09,,Motlakase Power Dynamos,FC Satmos,5,2,,,,,,,RSSSF,rsssf:bots2014:174 ogol:3079092,,
 2013-14-0079,2013/14,Fase única,,10,2013-11-10,,BDF XI,Township Rollers,0,0,,,,,,,RSSSF,rsssf:bots2014:176 ogol:3079093,,
 2013-14-0080,2013/14,Fase única,,10,2013-11-10,,ECCO City Greens,Notwane FC,7,1,,,,,,,RSSSF,rsssf:bots2014:177 ogol:3079094,,
 2013-14-0081,2013/14,Fase única,,11,2013-11-12,,Gaborone United,BDF XI,1,0,,,,,,,RSSSF,rsssf:bots2014:181 ogol:3079095,,
 2013-14-0082,2013/14,Fase única,,11,2013-11-12,,FC Satmos,Notwane FC,3,1,,,,,,,RSSSF,rsssf:bots2014:182 ogol:3079102,,
-2013-14-0083,2013/14,Fase única,,11,2013-11-13,,TAFIC,Police XI,1,1,,,,,,,RSSSF,rsssf:bots2014:184 ogol:3079096,,
+2013-14-0083,2013/14,Fase única,,11,2013-11-13,,TAFIC,Police XI,1,1,,,,,,,RSSSF,rsssf:bots2014:184 ogol:3079096,,"o Police XI jogava como Wonder Sporting (renomeado Police XI em 29/01/2014, depois da fusão)"
 2013-14-0084,2013/14,Fase única,,11,2013-11-13,,Miscellaneous,Motlakase Power Dynamos,1,2,,,,,,,RSSSF,rsssf:bots2014:185 ogol:3079097,,
 2013-14-0085,2013/14,Fase única,,11,2013-11-13,,Union Flamengo Santos,Mochudi Centre Chiefs,2,2,,,,,,,RSSSF,rsssf:bots2014:186 ogol:3079098,,
 2013-14-0086,2013/14,Fase única,,11,2013-11-13,,Extension Gunners,Gilport Lions,0,0,,,,,,,RSSSF,rsssf:bots2014:187 ogol:3079099,,
@@ -2848,7 +2845,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0091,2013/14,Fase única,,12,2013-11-16,,ECCO City Greens,Township Rollers,1,2,,,,,,,RSSSF,rsssf:bots2014:196 ogol:3079105,,
 2013-14-0092,2013/14,Fase única,,12,2013-11-16,,Notwane FC,Miscellaneous,0,1,,,,,,,RSSSF,rsssf:bots2014:197 ogol:3079106,,
 2013-14-0093,2013/14,Fase única,,12,2013-11-17,,Orapa United,Gaborone United,0,2,,,,,,,RSSSF,rsssf:bots2014:199 ogol:3079107,,
-2013-14-0094,2013/14,Fase única,,12,2013-11-17,,Police XI,Union Flamengo Santos,4,1,,,,,,,RSSSF,rsssf:bots2014:200 ogol:3079108,,
+2013-14-0094,2013/14,Fase única,,12,2013-11-17,,Police XI,Union Flamengo Santos,4,1,,,,,,,RSSSF,rsssf:bots2014:200 ogol:3079108,,"o Police XI jogava como Wonder Sporting (renomeado Police XI em 29/01/2014, depois da fusão)"
 2013-14-0095,2013/14,Fase única,,12,2013-11-17,,FC Satmos,Nico United,1,3,,,,,,,RSSSF,rsssf:bots2014:201 ogol:3079110,,
 2013-14-0096,2013/14,Fase única,,12,2013-11-17,,BDF XI,Mochudi Centre Chiefs,2,0,,,,,,,RSSSF,rsssf:bots2014:202 ogol:3079109,,
 2013-14-0097,2013/14,Fase única,,13,2013-11-22,,Union Flamengo Santos,BDF XI,0,2,,,,,,,RSSSF,rsssf:bots2014:206 ogol:3079111,,
@@ -2857,17 +2854,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0100,2013/14,Fase única,,13,2013-11-23,,TAFIC,Motlakase Power Dynamos,0,1,,,,,,,RSSSF,rsssf:bots2014:210 ogol:3079115,,
 2013-14-0101,2013/14,Fase única,,13,2013-11-23,,Extension Gunners,Notwane FC,1,0,,,,,,,RSSSF,rsssf:bots2014:211 ogol:3079116,,
 2013-14-0102,2013/14,Fase única,,13,2013-11-23,,Miscellaneous,Nico United,1,1,,,,,,,RSSSF,rsssf:bots2014:212 ogol:3079117,,
-2013-14-0103,2013/14,Fase única,,13,2013-11-24,,Police XI,Gilport Lions,2,0,,,,,,,RSSSF,rsssf:bots2014:214 ogol:3079113,,
+2013-14-0103,2013/14,Fase única,,13,2013-11-24,,Police XI,Gilport Lions,2,0,,,,,,,RSSSF,rsssf:bots2014:214 ogol:3079113,,"o Police XI jogava como Wonder Sporting (renomeado Police XI em 29/01/2014, depois da fusão)"
 2013-14-0104,2013/14,Fase única,,13,2013-11-24,,Township Rollers,FC Satmos,2,1,,,,,,,RSSSF,rsssf:bots2014:215 ogol:3079112,,
 2013-14-0105,2013/14,Fase única,,14,2013-12-06,,Township Rollers,Miscellaneous,3,0,,,,,,,RSSSF,rsssf:bots2014:219 ogol:3079119,,
 2013-14-0106,2013/14,Fase única,,14,2013-12-06,,Gaborone United,FC Satmos,1,1,,,,,,,RSSSF,rsssf:bots2014:220 ogol:3079121,,
 2013-14-0107,2013/14,Fase única,,14,2013-12-07,,Extension Gunners,Nico United,0,0,,,,,,,RSSSF,rsssf:bots2014:222 ogol:3079120,,
 2013-14-0108,2013/14,Fase única,,14,2013-12-07,,Mochudi Centre Chiefs,ECCO City Greens,3,0,,,,,,,RSSSF,rsssf:bots2014:223 ogol:3079124,,
-2013-14-0109,2013/14,Fase única,,14,2013-12-07,,Police XI,Motlakase Power Dynamos,2,1,,,,,,,RSSSF,rsssf:bots2014:224 ogol:3079123,,
+2013-14-0109,2013/14,Fase única,,14,2013-12-07,,Police XI,Motlakase Power Dynamos,2,1,,,,,,,RSSSF,rsssf:bots2014:224 ogol:3079123,,"o Police XI jogava como Wonder Sporting (renomeado Police XI em 29/01/2014, depois da fusão)"
 2013-14-0110,2013/14,Fase única,,14,2013-12-07,,TAFIC,Notwane FC,3,2,,,,,,,RSSSF,rsssf:bots2014:225 ogol:3079122,,
 2013-14-0111,2013/14,Fase única,,14,2013-12-08,,Union Flamengo Santos,Gilport Lions,0,2,,,,,,,RSSSF,rsssf:bots2014:227 ogol:3079126,,
 2013-14-0112,2013/14,Fase única,,14,2013-12-08,,BDF XI,Orapa United,1,0,,,,,,,RSSSF,rsssf:bots2014:228 ogol:3079125,,
-2013-14-0113,2013/14,Fase única,,15,2013-12-13,,Police XI,Nico United,2,1,,,,,,,RSSSF,rsssf:bots2014:232 ogol:3079130,,
+2013-14-0113,2013/14,Fase única,,15,2013-12-13,,Police XI,Nico United,2,1,,,,,,,RSSSF,rsssf:bots2014:232 ogol:3079130,,"o Police XI jogava como Wonder Sporting (renomeado Police XI em 29/01/2014, depois da fusão)"
 2013-14-0114,2013/14,Fase única,,15,2013-12-14,,Gilport Lions,Notwane FC,1,0,,,,,,,RSSSF,rsssf:bots2014:234 ogol:3079129,,
 2013-14-0115,2013/14,Fase única,,15,2013-12-14,,BDF XI,FC Satmos,1,2,,,,,,,RSSSF,rsssf:bots2014:235 ogol:3079127,,
 2013-14-0116,2013/14,Fase única,,15,2013-12-14,,Orapa United,ECCO City Greens,1,3,,,,,,,RSSSF,rsssf:bots2014:236 ogol:3079128,,
@@ -2882,7 +2879,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0125,2013/14,Fase única,,16,2013-12-18,,Notwane FC,Extension Gunners,1,0,,,,,,,RSSSF,rsssf:bots2014:249 ogol:3079139,,
 2013-14-0126,2013/14,Fase única,,16,2013-12-18,,Orapa United,Mochudi Centre Chiefs,0,1,,,,,,,RSSSF,rsssf:bots2014:250 ogol:3079140,,
 2013-14-0127,2013/14,Fase única,,16,2013-12-19,,FC Satmos,Township Rollers,0,2,,,,,,,RSSSF,rsssf:bots2014:252 ogol:3079142,,
-2013-14-0128,2013/14,Fase única,,16,2013-12-19,,Gilport Lions,Police XI,0,0,,,,,,,RSSSF,rsssf:bots2014:253 ogol:3079141,,
+2013-14-0128,2013/14,Fase única,,16,2013-12-19,,Gilport Lions,Police XI,0,0,,,,,,,RSSSF,rsssf:bots2014:253 ogol:3079141,,"o Police XI jogava como Wonder Sporting (renomeado Police XI em 29/01/2014, depois da fusão)"
 2013-14-0129,2013/14,Fase única,,17,2013-12-21,,Miscellaneous,Notwane FC,0,2,,,,,,,RSSSF,rsssf:bots2014:257 ogol:3079144,,
 2013-14-0130,2013/14,Fase única,,17,2013-12-21,,Township Rollers,ECCO City Greens,0,0,,,,,,,RSSSF,rsssf:bots2014:258 ogol:3079148,,
 2013-14-0131,2013/14,Fase única,,17,2013-12-21,,Extension Gunners,Motlakase Power Dynamos,0,1,,,,,,,RSSSF,rsssf:bots2014:259 ogol:3079145,,
@@ -2890,21 +2887,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0133,2013/14,Fase única,,17,2013-12-21,,TAFIC,Gilport Lions,1,2,,,,,,,RSSSF,rsssf:bots2014:261 ogol:3079147,,
 2013-14-0134,2013/14,Fase única,,17,2013-12-22,,Nico United,FC Satmos,1,1,,,,,,,RSSSF,rsssf:bots2014:263 ogol:3079143,,
 2013-14-0135,2013/14,Fase única,,17,2013-12-22,,Mochudi Centre Chiefs,BDF XI,1,0,,,,,,,RSSSF,rsssf:bots2014:264 ogol:3079149,,
-2013-14-0136,2013/14,Fase única,,17,2013-12-22,,Union Flamengo Santos,Police XI,2,1,,,,,,,RSSSF,rsssf:bots2014:265 ogol:3079150,,
+2013-14-0136,2013/14,Fase única,,17,2013-12-22,,Union Flamengo Santos,Police XI,2,1,,,,,,,RSSSF,rsssf:bots2014:265 ogol:3079150,,"o Police XI jogava como Wonder Sporting (renomeado Police XI em 29/01/2014, depois da fusão)"
 2013-14-0137,2013/14,Fase única,,18,2014-01-10,,Notwane FC,FC Satmos,1,1,,,,,,,RSSSF,rsssf:bots2014:269 ogol:3079151,,
 2013-14-0138,2013/14,Fase única,,18,2014-01-11,,BDF XI,Gaborone United,1,0,,,,,,,RSSSF,rsssf:bots2014:271 ogol:3079156,,
 2013-14-0139,2013/14,Fase única,,18,2014-01-11,,ECCO City Greens,Nico United,1,2,,,,,,,RSSSF,rsssf:bots2014:272 ogol:3079152,,
 2013-14-0140,2013/14,Fase única,,18,2014-01-11,,Motlakase Power Dynamos,Miscellaneous,1,1,,,,,,,RSSSF,rsssf:bots2014:273 ogol:3079153,,
 2013-14-0141,2013/14,Fase única,,18,2014-01-11,,Orapa United,Township Rollers,1,1,,,,,,,RSSSF,rsssf:bots2014:274 ogol:3079154,,
 2013-14-0142,2013/14,Fase única,,18,2014-01-11,,Gilport Lions,Extension Gunners,1,0,,,,,,,RSSSF,rsssf:bots2014:275 ogol:3079155,,
-2013-14-0143,2013/14,Fase única,,18,2014-01-11,,Police XI,TAFIC,2,1,,,,,,,RSSSF,rsssf:bots2014:276 ogol:3079157,,
+2013-14-0143,2013/14,Fase única,,18,2014-01-11,,Police XI,TAFIC,2,1,,,,,,,RSSSF,rsssf:bots2014:276 ogol:3079157,,"o Police XI jogava como Wonder Sporting (renomeado Police XI em 29/01/2014, depois da fusão)"
 2013-14-0144,2013/14,Fase única,,18,2014-01-12,,Mochudi Centre Chiefs,Union Flamengo Santos,3,0,,,,,,,RSSSF,rsssf:bots2014:278 ogol:3079158,,
 2013-14-0145,2013/14,Fase única,,19,2014-01-17,,FC Satmos,Motlakase Power Dynamos,2,0,,,,,,,RSSSF,rsssf:bots2014:282 ogol:3079159,,
 2013-14-0146,2013/14,Fase única,,19,2014-01-17,,Township Rollers,BDF XI,2,1,,,,,,,RSSSF,rsssf:bots2014:283 ogol:3079160,,
 2013-14-0147,2013/14,Fase única,,19,2014-01-18,,Notwane FC,ECCO City Greens,1,1,,,,,,,RSSSF,rsssf:bots2014:285 ogol:3079161,,
 2013-14-0148,2013/14,Fase única,,19,2014-01-18,,Nico United,Orapa United,1,0,,,,,,,RSSSF,rsssf:bots2014:286 ogol:3079162,,
 2013-14-0149,2013/14,Fase única,,19,2014-01-18,,Miscellaneous,Gilport Lions,1,1,,,,,,,RSSSF,rsssf:bots2014:287 ogol:3079163,,
-2013-14-0150,2013/14,Fase única,,19,2014-01-18,,Extension Gunners,Police XI,1,0,,,,,,,RSSSF,rsssf:bots2014:288 ogol:3079164,,
+2013-14-0150,2013/14,Fase única,,19,2014-01-18,,Extension Gunners,Police XI,1,0,,,,,,,RSSSF,rsssf:bots2014:288 ogol:3079164,,"o Police XI jogava como Wonder Sporting (renomeado Police XI em 29/01/2014, depois da fusão)"
 2013-14-0151,2013/14,Fase única,,19,2014-01-18,,Union Flamengo Santos,TAFIC,5,0,,,,,,,RSSSF,rsssf:bots2014:289 ogol:3079165,,
 2013-14-0152,2013/14,Fase única,,19,2014-01-19,,Gaborone United,Mochudi Centre Chiefs,1,1,,,,,,,RSSSF,rsssf:bots2014:291 ogol:3079166,,
 2013-14-0153,2013/14,Fase única,,20,2014-01-31,,Gaborone United,Union Flamengo Santos,4,0,,,,,,,RSSSF,rsssf:bots2014:297 ogol:3079167,,
@@ -2971,14 +2968,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0214,2013/14,Fase única,,27,2014-04-05,,Motlakase Power Dynamos,Notwane FC,1,1,,,,,,,RSSSF,rsssf:bots2014:395 ogol:3079228,,
 2013-14-0215,2013/14,Fase única,,27,2014-04-05,,Union Flamengo Santos,ECCO City Greens,2,2,,,,,,,RSSSF,rsssf:bots2014:396 ogol:3079230,,
 2013-14-0216,2013/14,Fase única,,27,2014-04-06,,Gilport Lions,Nico United,2,2,,,,,,,RSSSF,rsssf:bots2014:398 ogol:3079226,,
-2013-14-0217,2013/14,Fase única,,28,2014-03-11,,Nico United,Police XI,2,0,,,,,,,RSSSF,rsssf:bots2014:402,,
-2013-14-0218,2013/14,Fase única,,28,2014-03-12,,Extension Gunners,Gaborone United,0,2,,,,,,,RSSSF,rsssf:bots2014:404,,
-2013-14-0219,2013/14,Fase única,,28,2014-03-12,,Township Rollers,TAFIC,3,1,,,,,,,RSSSF,rsssf:bots2014:405,,
-2013-14-0220,2013/14,Fase única,,28,2014-03-12,,Miscellaneous,Mochudi Centre Chiefs,0,2,,,,,,,RSSSF,rsssf:bots2014:406,,
-2013-14-0221,2013/14,Fase única,,28,2014-03-12,,ECCO City Greens,Orapa United,2,2,,,,,,,RSSSF,rsssf:bots2014:407,,
-2013-14-0222,2013/14,Fase única,,28,2014-03-12,,Motlakase Power Dynamos,Union Flamengo Santos,1,2,,,,,,,RSSSF,rsssf:bots2014:408,,
-2013-14-0223,2013/14,Fase única,,28,2014-03-12,,FC Satmos,BDF XI,0,1,,,,,,,RSSSF,rsssf:bots2014:409,,
-2013-14-0224,2013/14,Fase única,,28,2014-03-12,,Notwane FC,Gilport Lions,1,0,,,,,,,RSSSF,rsssf:bots2014:410,,
+2013-14-0217,2013/14,Fase única,,28,2014-04-11,,Nico United,Police XI,2,0,,,,,,,RSSSF,rsssf:bots2014:402 ogol:3079234,,
+2013-14-0218,2013/14,Fase única,,28,2014-04-12,,Extension Gunners,Gaborone United,0,2,,,,,,,RSSSF,rsssf:bots2014:404 ogol:3079231,,
+2013-14-0219,2013/14,Fase única,,28,2014-04-12,,Township Rollers,TAFIC,3,1,,,,,,,RSSSF,rsssf:bots2014:405 ogol:3079232,,
+2013-14-0220,2013/14,Fase única,,28,2014-04-12,,Miscellaneous,Mochudi Centre Chiefs,0,2,,,,,,,RSSSF,rsssf:bots2014:406 ogol:3079233,,
+2013-14-0221,2013/14,Fase única,,28,2014-04-12,,ECCO City Greens,Orapa United,2,2,,,,,,,RSSSF,rsssf:bots2014:407 ogol:3079235,,
+2013-14-0222,2013/14,Fase única,,28,2014-04-12,,Motlakase Power Dynamos,Union Flamengo Santos,1,2,,,,,,,RSSSF,rsssf:bots2014:408 ogol:3079236,,
+2013-14-0223,2013/14,Fase única,,28,2014-04-12,,FC Satmos,BDF XI,0,1,,,,,,,RSSSF,rsssf:bots2014:409 ogol:3079237,,
+2013-14-0224,2013/14,Fase única,,28,2014-04-12,,Notwane FC,Gilport Lions,1,0,,,,,,,RSSSF,rsssf:bots2014:410 ogol:3079238,,
 2013-14-0225,2013/14,Fase única,,29,2014-04-18,,Gilport Lions,Motlakase Power Dynamos,4,1,,,,,,,RSSSF,rsssf:bots2014:414 ogol:3079241,,
 2013-14-0226,2013/14,Fase única,,29,2014-04-18,,Gaborone United,Miscellaneous,0,0,,,,,,,RSSSF,rsssf:bots2014:415 ogol:3079243,,
 2013-14-0227,2013/14,Fase única,,29,2014-04-18,,Extension Gunners,Township Rollers,2,2,,,,,,,RSSSF,rsssf:bots2014:416 ogol:3079245,,
@@ -3476,7 +3473,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0238,2015/16,Primeira fase,,30,2016-05-07,,Jwaneng Galaxy,Mochudi Centre Chiefs,0,0,,,,,,,RSSSF,rsssf:bots2016:441 ogol:4929846,,
 2015-16-0239,2015/16,Primeira fase,,30,2016-05-07,,Miscellaneous,MR Highlanders,0,0,,,,,,,RSSSF,rsssf:bots2016:442 ogol:4929845,,
 2015-16-0240,2015/16,Primeira fase,,30,2016-05-08,,FC Satmos,Gilport Lions,1,9,,,,,,,RSSSF,rsssf:bots2016:444 ogol:4929844,,
-2015-16-0241,2015/16,Desempate do título,,30,2016-08-11,,Mochudi Centre Chiefs,Township Rollers,1,5,,,,,,,RSSSF,rsssf:bots2016:477 ogol:5179464,,
+2015-16-0241,2015/16,Desempate do título,,,2016-08-11,,Mochudi Centre Chiefs,Township Rollers,1,5,,,,,,,RSSSF,rsssf:bots2016:477 ogol:5179464,,campo neutro: Lobatse Sports Complex (Lobatse)
 2016-17-0001,2016/17,Fase única,,1,2016-10-07,,Orapa United,Miscellaneous,4,1,,,,,,,RSSSF,rsssf:bots2017:46 ogol:5303059,,
 2016-17-0002,2016/17,Fase única,,1,2016-10-08,,Mochudi Centre Chiefs,Extension Gunners,1,1,,,,,,,RSSSF,rsssf:bots2017:48 ogol:5303060,,
 2016-17-0003,2016/17,Fase única,,1,2016-10-09,,Township Rollers,Nico United,3,0,,,,,,,RSSSF,rsssf:bots2017:50 ogol:5303061,,

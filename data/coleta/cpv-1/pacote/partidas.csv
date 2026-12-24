@@ -16,9 +16,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1984-0002,1984,Primeira fase,,1,1984-07-01,,Académica do Fogo,SC Morabeza,2,1,,,,,,,RSSSF,rsssf:kaapv84:21,,
 1984-0003,1984,Primeira fase,,1,1984-07-01,,FC Derby,Sporting do Porto Novo,2,0,,,,,,,RSSSF,rsssf:kaapv84:22,,
 1984-0004,1984,Primeira fase,,1,1984-07-01,,Sal-Rei FC,Académica do Sal,1,0,,,,,,,RSSSF,rsssf:kaapv84:23,,
-1984-0005,1984,Primeira fase,,1,1984-07-08,,SC Morabeza,Académica do Fogo,,,,,wo,,,,RSSSF,rsssf:kaapv84:27,,vitória do SC Morabeza sem placar conhecido (a página diz só quem venceu)
-1984-0006,1984,Primeira fase,,1,1984-07-08,,Sporting do Porto Novo,FC Derby,,,,,wo,,,,RSSSF,rsssf:kaapv84:28,,vitória do FC Derby sem placar conhecido (a página diz só quem venceu)
-1984-0007,1984,Primeira fase,,1,1984-07-08,,Académica do Sal,Sal-Rei FC,,,,,wo,,,,RSSSF,rsssf:kaapv84:29,,vitória do Académica do Sal sem placar conhecido (a página diz só quem venceu)
+1984-0005,1984,Primeira fase,,1,1984-07-08,,SC Morabeza,Académica do Fogo,,,,,vit_m,,,,RSSSF,rsssf:kaapv84:27,,vitória do SC Morabeza sem placar conhecido (a página diz só quem venceu)
+1984-0006,1984,Primeira fase,,1,1984-07-08,,Sporting do Porto Novo,FC Derby,,,,,vit_v,,,,RSSSF,rsssf:kaapv84:28,,vitória do FC Derby sem placar conhecido (a página diz só quem venceu)
+1984-0007,1984,Primeira fase,,1,1984-07-08,,Académica do Sal,Sal-Rei FC,,,,,vit_m,,,,RSSSF,rsssf:kaapv84:29,,vitória do Académica do Sal sem placar conhecido (a página diz só quem venceu)
 1984-0008,1984,Semifinal,,1,1984-07-15,,Sporting da Praia,FC Derby,1,0,,,,,,,RSSSF,rsssf:kaapv84:34,,
 1984-0009,1984,Semifinal,,1,1984-07-15,,SC Morabeza,Académica do Sal,0,0,,,,,,,RSSSF,rsssf:kaapv84:35,,
 1984-0010,1984,Semifinal,,1,1984-07-22,,FC Derby,Sporting da Praia,2,0,,,,,,,RSSSF,rsssf:kaapv84:38,,agg 2-1
@@ -28,7 +28,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1985-0002,1985,Quartas de final,,,,,Sporting da Praia,Sal-Rei FC,3,0,,,,,,,RSSSF,rsssf:kaapv85:24,"Julinho, Zé Maria and Reinaldo",
 1985-0003,1985,Semifinal,,,,,Sporting da Praia,Botafogo de São Filipe,2,1,,,,,,,RSSSF,rsssf:kaapv85:28,"Tutú, Zé Maria; N.N.",
 1985-0004,1985,Final,,,1985-09-29,,Sporting da Praia,SC Morabeza,2,0,,,,,,,RSSSF,rsssf:kaapv85:32,,
-1987-0001,1987,Semifinal,,,,,SC Atlético,FC Derby,,,,,wo,,,,RSSSF,rsssf:kaapv87:19,,vitória do SC Atlético sem placar conhecido (a página diz só quem venceu)
+1987-0001,1987,Semifinal,,,,,SC Atlético,FC Derby,,,,,vit_m,,,,RSSSF,rsssf:kaapv87:19,,vitória do SC Atlético sem placar conhecido (a página diz só quem venceu)
 1987-0002,1987,Final,,,,,Boavista da Praia,SC Atlético,3,1,,,,,,,RSSSF,rsssf:kaapv87:24,,
 1987-0003,1987,Final,,,1987-08-09,,SC Atlético,Boavista da Praia,0,0,,,,,,,RSSSF,rsssf:kaapv87:28,,
 1988-0001,1988,Quartas de final,,,,,Boavista da Praia,Académica do Fogo,0,0,,,,,,,RSSSF,rsssf:kaapv88:19,,
@@ -59,7 +59,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1994-0012,1994,Semifinal,,3,1994-07-10,,SC Atlético,Vulcânico do Fogo,1,0,,,,,,,RSSSF,rsssf:kaapv94:79,,
 1994-0013,1994,Final,,3,1994-07-17,,CD Travadores,SC Atlético,2,1,,,,,,,RSSSF,rsssf:kaapv94:84,,
 1994-0014,1994,Final,,3,1994-07-24,,SC Atlético,CD Travadores,0,2,,,,,,,RSSSF,rsssf:kaapv94:88,,
-1995-0001,1995,Primeira fase,A,1,1995-06-04,,SC Atlético,Académica do Mindelo,,,,,wo,,,,RSSSF,rsssf:kaapv95:31,,vitória do Académica do Mindelo sem placar conhecido (a página diz só quem venceu)
+1995-0001,1995,Primeira fase,A,1,1995-06-04,,SC Atlético,Académica do Mindelo,,,,,vit_v,,,,RSSSF,rsssf:kaapv95:31,,vitória do Académica do Mindelo sem placar conhecido (a página diz só quem venceu)
 1995-0002,1995,Primeira fase,B,1,1995-06-04,,Nô Pintcha,Académica do Fogo,,,,,emp,,,,RSSSF,rsssf:kaapv95:34,,empate sem placar conhecido (a página diz só que foi empate)
 1995-0003,1995,Primeira fase,C,1,1995-06-04,,Académica Operária,Académico do Aeroporto,,,,,emp,,,,RSSSF,rsssf:kaapv95:37,,empate sem placar conhecido (a página diz só que foi empate)
 1995-0004,1995,Primeira fase,A,2,1995-06-11,,Académica do Mindelo,Rosariense,4,0,,,,,,,RSSSF,rsssf:kaapv95:42,,
@@ -98,9 +98,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0011,1999,Primeira fase,B,3,,,Académica Operária,Onze Unidos,3,1,,,,,,,RSSSF,rsssf:kaapv99:53,,
 1999-0012,1999,Primeira fase,B,3,,,Nô Pintcha,Vulcânico do Fogo,1,2,,,,,,,RSSSF,rsssf:kaapv99:54,,
 1999-0013,1999,Primeira fase,A,4,,,Juventude do Sal,Solpontense,2,2,,,,,,,RSSSF,rsssf:kaapv99:58,,
-1999-0014,1999,Primeira fase,A,4,,,FC Ultramarina,GD Amarante,,,,,wo,,,,RSSSF,rsssf:kaapv99:59,,vitória do GD Amarante sem placar conhecido (a página diz só quem venceu)
-1999-0015,1999,Primeira fase,B,4,,,Académica Operária,Nô Pintcha,,,,,wo,,,,RSSSF,rsssf:kaapv99:61,,vitória do Académica Operária sem placar conhecido (a página diz só quem venceu)
-1999-0016,1999,Primeira fase,B,4,,,Onze Unidos,Vulcânico do Fogo,,,,,wo,,,,RSSSF,rsssf:kaapv99:62,,vitória do Onze Unidos sem placar conhecido (a página diz só quem venceu)
+1999-0014,1999,Primeira fase,A,4,,,FC Ultramarina,GD Amarante,,,,,vit_v,,,,RSSSF,rsssf:kaapv99:59,,vitória do GD Amarante sem placar conhecido (a página diz só quem venceu)
+1999-0015,1999,Primeira fase,B,4,,,Académica Operária,Nô Pintcha,,,,,vit_m,,,,RSSSF,rsssf:kaapv99:61,,vitória do Académica Operária sem placar conhecido (a página diz só quem venceu)
+1999-0016,1999,Primeira fase,B,4,,,Onze Unidos,Vulcânico do Fogo,,,,,vit_m,,,,RSSSF,rsssf:kaapv99:62,,vitória do Onze Unidos sem placar conhecido (a página diz só quem venceu)
 1999-0017,1999,Primeira fase,A,5,,,GD Amarante,Juventude do Sal,4,0,,,,,,,RSSSF,rsssf:kaapv99:66,,
 1999-0018,1999,Primeira fase,A,5,,,Solpontense,FC Ultramarina,4,0,,,,,,,RSSSF,rsssf:kaapv99:67,,
 1999-0019,1999,Primeira fase,B,5,,,Vulcânico do Fogo,Académica Operária,1,0,,,,,,,RSSSF,rsssf:kaapv99:69,,

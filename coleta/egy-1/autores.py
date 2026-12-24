@@ -53,6 +53,12 @@ def _lado(lado: str) -> list[dict] | None:
         item = re.sub(r"\]\s*[A-Za-z][^\[\]\d]*$", "", item).strip()   # "57] result stood": a nota depois do "]" (RC5-080)
         if not item or re.fullmatch(r"later|\?+|date\s*\?|(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?|fev|abr|mai|ago|set|out|dez)\.?\s*\d{1,2}\s*\??(\s+or\s+.*)?", item, re.I):
             continue   # item que é só nota ("later", "date?", "Jun 30?", "Oct 4 or Nov ?"): sai, o resto vale
+        # "one scorer missing": gol sem autor conhecido (entra sem jogador, o resto vale; RC5-123)
+        if (mf := re.fullmatch(r"(one|two|three|\d)\s+scorers?\s+(?:missing|unknown)", item, re.I)):
+            n = {"one": 1, "two": 2, "three": 3}.get(mf.group(1).lower()) or int(mf.group(1))
+            gols += [{"jogador": "", "minuto": None, "acrescimo": None, "tipo": "normal"} for _ in range(n)]
+            ultimo = None
+            continue
         item = re.sub(r"(\d)\s*(?:o\.g\.?|owngoal|own goal)$", r"\1og", item, flags=re.I)   # "71o.g", "82owngoal"
         item = re.sub(r"(\d)\s*epn$", r"\1pen", item)                    # "37epn"
         item = re.sub(r"~\s*(?=\d)", "", item)                            # "~45"

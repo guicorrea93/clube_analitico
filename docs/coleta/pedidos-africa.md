@@ -3481,3 +3481,46 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 7. **Onde a revisão deve olhar primeiro:** a classificação de lby 2025/26 (LBY1-003); os W.O. novos; os jogos que
    perderam a data por ter dois dias possíveis.
 8. **Próxima competição:** nenhuma; seguem as pendências (parte 3: os achados da revisão das 8 ligas revisadas).
+
+## Correção — achados da revisão da África (13 ligas) e "vit_m" (51 ligas) — 24/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** os achados abertos da revisão que são da coleta da África (186), por um multiagente de 9 agentes
+   (pendências, parte 3, ordem do Guilherme de 24/12).
+   - **Corrigidos ou já resolvidos (179):** CIV1-001 a 023 (menos o 013); LBY1-001 a 020; CGO1-001 a 027 (o 017 fica
+     pela D-104 b; o 021 é o "vit_m"); ZAM1-001 a 028; GUI1-001 a 017 e 020; MTN1-001 a 022 (menos o 011; o 014 é o
+     "vit_m"; 019 e 022 estavam certos); BOT1-001 a 017 (o 017 fica pela D-141 A); SEN1-001 a 027 (menos o 017; o 011 é o
+     "vit_m"); EGY1-001, EGY1-008, RC5-123 (egy); RC5-085, RC5-121 (gha); RC5-080, RC5-122, RC5-124, COD1-009 (cod);
+     RC5-080, RC5-122 (tun); RC5-125 (cmr).
+   - **Sem fonte (4), ficam como estão:** CIV1-013, MTN1-011, SEN1-017, CMR1-004 (com nga-1).
+   - **"vit_m"/"vit_v"** (CIV1-014, CGO1-021, GUI1-011, BOT1-012, MTN1-014, SEN1-011): a vitória sem placar conhecido
+     ("A bt B") passa a "vit_m"/"vit_v" em todas as ligas da África que têm esses jogos (51 importar.py; a gui-1 e a bot-1 já
+     faziam). Antes era "wo".
+   - **Código comum:** o leitor de tabela lê a posição sem ponto e o número colado no nome (cgo-1 2011 e 2012: o Ajax de
+     Ouenzé; mtn-1 2005: o ASC Mauritel; lby-1 1970/71; moz-1 1991 e 1994: tabelas de grupo).
+   - **O que muda nos dados** (nenhum campeão muda; as listas completas estão nos relatórios `docs/coleta/<slug>.md`):
+     - **vices:** civ 2000 (Africa Sports) e 1976 (Alliance Bouaké); cgo 2005 (sem vice, D-102 A); zam 1962 (City of
+       Lusaka), 1963 e 1964 (Roan United), 1982 (Mufulira Blackpool), 1997 (Nkana) e 7 edições antigas sem vice; gui 1980,
+       1982, 1983, 2001 e 2002 (vices novos); sen 1981 e 1982 (Sonacos);
+     - **rebaixados:** entram em lby (17), cgo (16), bot (13), sen (8), gui (7), zam (4), mtn (4); saem de lby (8), civ
+       (2), bot (1), mtn (1);
+     - **classificações:** lby 1998/99 e 2005/06, civ 1993/1997/1999, bot 2003/04, sen 1993/94 (incompleta), gui 2004/05 e
+       2007, zam 1997 e 1999, mtn 2004; e as posições dos eliminados pela D-02 (civ, lby, sen, gui, cgo);
+     - **jogos novos do Soccerway:** civ 2011 e 2012 (211), cgo 2011 e 2012 (202), lby 2010/11 e 2025/26 (109);
+     - **clubes juntados** (o banco apaga os cadastros que sobram): lby (4), zam (6), cgo (3), sen (3), mtn (2), civ (1);
+     - **artilheiros novos** pela D-75: cgo (16), civ (6), lby (2).
+2. **Commit:** o deste recado (`África: achados da revisão (13 ligas), vit_m e leitor de tabela`).
+3. **Teste de carga:** as 54 ligas juntas numa cópia do banco: OK (os clubes juntados saem como "sem jogo ... apagados").
+4. **Pedidos ao banco e ao painel:** recarregar as 48 ligas que mudaram (todas as da África menos gui, bot, egy e as que
+   não têm jogo "bt": ver o git do commit); o painel já mostra "vit_m"/"vit_v". BOT1-013: o
+   `futebol/carregar_pacotes.py` só renomeia o país quando o nome é igual ao código (o banco segue com "Botswana").
+   GUI1-018: a bandeira da Guiné.
+5. **Decisões tomadas:** as do `docs/revisao/decisoes-guilherme.md` citadas em cada achado; três confirmações ao
+   Guilherme (1990 do Nico United no bot-1, os artilheiros de 2007/08 e 2009/10 da lby-1, os pontos de 2001 da cmr-1),
+   com a opção A no pacote.
+6. **O que não deu para coletar:** os 4 sem fonte acima.
+7. **Onde a revisão deve olhar primeiro:** reconferir os 179; as posições pela D-02; os jogos do Soccerway (civ, cgo,
+   lby); as linhas sem posição conhecida (bot 1993 e 1996, gui 2008).
+8. **Próxima competição:** nenhuma; seguem as pendências (parte 4: as fontes de fora; parte 5: a 1ª revisão das 33 ligas
+   novas).

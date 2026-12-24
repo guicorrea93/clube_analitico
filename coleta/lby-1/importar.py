@@ -27,7 +27,7 @@ import wiki_tabelas  # noqa: E402
 from clubes_lby import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
-from explicacoes import EXPLICACOES  # noqa: E402
+from explicacoes import EXPLICACOES, OBS_JOGO  # noqa: E402
 from ler_rsssf import campeoes, parcial  # noqa: E402
 from rsssf_africa import chave, reposiciona_pelos_pontos, sem_marca, so_vencedor  # noqa: E402
 
@@ -43,20 +43,94 @@ TOPS: dict[str, list] = {}
 # classificação montada com mais de uma tabela publicada, na ordem ("página:linha"); os clubes que faltam vêm depois, pela
 # posição no grupo e pelos pontos. 1ª fase em grupos + fase final: a fase final dá as primeiras posições
 TABELAS_CLASS: dict[str, list[str]] = {
+    # 1998/99: o "Championship Playoff" (1º a 8º) e o "Relegation Playoff" (9º a 16º, com a posição final na página e os
+    # rebaixados; LBY1-003)
+    "1998/99": ["lib99:54", "lib99:66"],
+    # 2005/06: a "Super Division" (1º a 6º) e os dois grupos do "Promotion/Relegation" (sem os dois clubes da 2ª divisão:
+    # FORA_DA_CLASS; a ordem é a ORDEM_FINAL; LBY1-004)
+    "2005/06": ["lib06:481", "lib06:498", "lib06:507"],
     # 2024/25: o hexagonal do título (os 3 primeiros de cada grupo da fase final), depois os grupos da fase final
     "2024/25": ["lib2025:931", "lib2025:760", "lib2025:843"],
 }
 # tabelas que fecham a classificação, depois dos clubes que só jogaram a 1ª fase
 TABELAS_FIM: dict[str, list[str]] = {}
 # ordem final decidida fora das tabelas: a lista inteira, ou só o topo (os outros clubes vêm depois, na ordem calculada)
-ORDEM_FINAL: dict[str, list[str]] = {}
-# rebaixamento que a tabela não diz (ou diz errado)
+ORDEM_FINAL: dict[str, list[str]] = {
+    # 2005/06 (LBY1-004, D-02): a "Super Division"; depois os que ficaram na 1ª divisão pelo "Promotion/Relegation" (os 3
+    # primeiros de cada grupo, pelos pontos do grupo), os que caíram nele (idem) e os 9ºs da 1ª fase (rebaixados direto)
+    "2005/06": ["Al-Ittihad de Trípoli", "Al-Ahli de Trípoli", "Al-Akhdar", "Al-Tahaddi", "Al-Olympique",
+                "Al-Ahli de Benghazi", "Rafik de Sorman", "Al-Charara", "Al-Hilal de Benghazi", "Al-Shat",
+                "Al-Madina de Trípoli", "Al-Wahda de Trípoli", "Al-Uruba", "Al-Swihli", "Al-Mustaqbal", "Al-Majd de Trípoli",
+                "Al-Wifaq de Sabratha", "Al-Dhahra"],
+    # 2024/25 (LBY1-016, D-02): o hexagonal do título; depois os outros seis dos dois grupos da fase final, juntos pelos
+    # pontos (antes vinham grupo a grupo: o 9º Al-Tahaddi, 2 pts, acima do 10º Al-Madina, 12)
+    "2024/25": ["Al-Ahli de Trípoli", "Al-Hilal de Benghazi", "Al-Akhdar", "Al-Ittihad de Trípoli", "Al-Ahli de Benghazi",
+                "Al-Swihli", "Al-Nasr de Benghazi", "Al-Madina de Trípoli", "Al-Ittihad de Misrata", "Al-Sadaqa",
+                "Al-Olympique", "Al-Tahaddi"],
+}
+# clubes de outra divisão que jogaram a fase de acesso e rebaixamento (plano de coleta 2.2: fora da classificação final;
+# os jogos ficam na fase)
+FORA_DA_CLASS: dict[str, dict[str, str]] = {
+    "2005/06": {c: "clube da 2ª divisão no \"Promotion/Relegation\"" for c in ("Al-Soukour", "Al-Harati")},
+}
+# rebaixamento que a tabela não diz (ou diz errado); "" tira a marca "Relegated" da tabela (o clube ficou na 1ª divisão)
+_FICOU_2005 = "\"Relegated\" na tabela, mas o clube joga a 1ª divisão de 2005/06 (lib06, liga aumentada para 18 clubes)"
+_PERDAO_2010 = ("rebaixado em campo (\"Relegated\"); ficou: \"later all relegated teams were reprieved and the top level "
+                "extended to 16 clubs\" (lib2010)")
 SITUACAO_FIXA: dict[str, dict[str, str]] = {
+    # 1998/99: a página revoga o rebaixamento do Al-Nasr (LBY1-001); os outros três vêm da tabela do "Relegation Playoff"
+    "1998/99": {"Al-Nasr de Benghazi": ""},
+    # 2000: "Relegated: Al-Hyad, Al-Jadida, Al-Ahly (Benghazi)" (linha à parte, depois das tabelas dos grupos)
+    "2000": {c: "rebaixado" for c in ("Al-Hyad", "Al-Jadida", "Al-Ahli de Benghazi")},
+    # 2001/02: "apparently Al-Sawaed were relegated instead of Al-Swihli" (LBY1-001/002)
+    "2001/02": {"Al-Sawaed": "rebaixado", "Al-Swihli": ""},
+    # 2003/04: o 12º (Al-Charara) perdeu o play-off contra o Al-Shat, da 2ª divisão (o play-off fica fora)
+    "2003/04": {"Al-Charara": "rebaixado"},
+    # 2004/05: "Relegated" na tabela, mas os três estão na 1ª fase de 2005/06 (liga de 18; LBY1-002)
+    "2004/05": {c: "" for c in ("Al-Ahli de Trípoli", "Al-Swihli", "Al-Tahaddi")},
+    # 2006/07: o Al-Charara, com todos os jogos anulados, está na tabela com "Relegated" (fora da tabela: D-38)
+    "2006/07": {"Al-Charara": "rebaixado"},
     # 2007/08: o 13º (Al-Tahaddi) foi à repescagem com três clubes da 2ª divisão e caiu ("Relegated"; a repescagem fica fora)
     "2007/08": {"Al-Tahaddi": "rebaixado"},
-    # 2024/25: os dois últimos de cada grupo do "Relegation Playoff" ("Relegated"; a página diz que o Al-Dhahra e o Al-Wefaq
-    # "apparently were later reprieved")
-    "2024/25": {c: "rebaixado" for c in ("Al-Ansar Al-Bayda", "Branes", "Al-Bashayer", "Al-Dhahra")},
+    # 2009/10: "later all relegated teams were reprieved" (LBY1-002)
+    "2009/10": {c: "" for c in ("Al-Najma", "Al-Tahaddi")},
+    # 2017/18: os dois últimos do "Relegation Playoff" (a classificação usa as tabelas dos grupos da 1ª fase)
+    "2017/18": {c: "rebaixado" for c in ("Al-Najma", "Al-Tersana")},
+    # 2024/25: os dois últimos de cada grupo do "Relegation Playoff" ("Relegated"); o Al-Dhahra e o Al-Wefaq de Ajdabiya
+    # "apparently were later reprieved from relegation" e jogam 2025/26 (LBY1-002)
+    "2024/25": {**{c: "rebaixado" for c in ("Al-Ansar Al-Bayda", "Branes", "Al-Bashayer")},
+                "Al-Dhahra": "", "Al-Wefaq de Ajdabiya": ""},
+}
+# observação de um clube na classificação final: (temporada, clube) -> texto
+OBS_CLUBE: dict[tuple[str, str], str] = {
+    ("1982/83", "Al-Bashayer"): "na página como \"Al-Bashaer\", sem a cidade (D-87 c: o Al-Bashayer de Misrata)",
+    ("1998/99", "Al-Nasr de Benghazi"): ("\"Relegated\" na tabela do rebaixamento, mas \"the relegation of Al-Nasr "
+                                         "(Benghazi) was apparently revoked\" (lib99)"),
+    **{("2000", c): "\"Relegated: Al-Hyad, Al-Jadida, Al-Ahly (Benghazi)\" (lib00)"
+       for c in ("Al-Hyad", "Al-Jadida", "Al-Ahli de Benghazi")},
+    ("2001/02", "Al-Dhahra"): "na página como \"Al-Tahra [Tarhurah?]\" (D-87 b)",
+    ("2001/02", "Al-Swihli"): ("rebaixado em campo (13º, \"Relegated\"); ficou: \"apparently Al-Sawaed were relegated "
+                               "instead of Al-Swihli\" (lib02)"),
+    ("2001/02", "Al-Sawaed"): "rebaixado no lugar do Al-Swihli (\"apparently Al-Sawaed were relegated instead of Al-Swihli\", lib02)",
+    ("2003/04", "Al-Charara"): ("rebaixado no play-off contra o Al-Shat, da 2ª divisão (1-1, 2-4 nos pênaltis, 21/05/2004; "
+                                "o play-off fica fora)"),
+    **{("2004/05", c): _FICOU_2005 for c in ("Al-Swihli", "Al-Tahaddi")},
+    ("2004/05", "Al-Ahli de Trípoli"): "todos os jogos anulados no fim da temporada; " + _FICOU_2005,
+    ("2006/07", "Al-Charara"): "todos os jogos anulados em 08/01/2007 (\"all matches annulled\"; \"Relegated\", lib07)",
+    ("2008/09", "Al-Shurta"): ("com o nome Al-Amen Al-Aam (\"Ittihad Al-Shurta (Police Unit) were renamed Ittihad "
+                               "Al-Amen Al-'Aam (Public Security Unit) before the season\", lib09)"),
+    **{("2009/10", c): _PERDAO_2010 for c in ("Al-Najma", "Al-Tahaddi")},
+    **{("2017/18", c): "rebaixado no \"Relegation Playoff\" (lib2018)" for c in ("Al-Najma", "Al-Tersana")},
+    ("2024/25", "Al-Dhahra"): ("rebaixado em campo (\"Relegated\" no \"Relegation Playoff\"); ficou: \"Al-Dahra apparently "
+                               "were later reprieved from relegation\" (lib2025)"),
+    ("2024/25", "Al-Wefaq de Ajdabiya"): ("rebaixado em campo (\"Relegated\"); ficou: \"Al-Wefaq Ajdabiya apparently were "
+                                          "later reprieved from relegation\" (lib2025)"),
+}
+# artilheiros onde duas fontes se conferem (D-75): a lista da página da RSSSF e a da Wikipédia en (LBY1-019)
+ARTILHEIROS: dict[str, list[tuple]] = {
+    "2003/04": [("Ahmad Saad", "Al-Nasr de Benghazi", 14,
+                 "RSSSF (lib04, \"Topscorers\") e Wikipédia en (\"Ahmed Sa'ad\", 14)")],
+    "2008/09": [("Samir Al Wahaj", "Al-Tersana", 19, "RSSSF (lib09, \"Topscorers\") e Wikipédia en (19)")],
 }
 # edição com tão poucos jogos que a classificação calculada não diz nada: só o campeão da lista
 SO_CAMPEAO: dict[str, str] = {"1987/88": "a página só traz as 3 primeiras rodadas (de 34), sem tabela: a classificação "
@@ -201,7 +275,9 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
             if r["clube"] and r["clube"] not in vistos | do_fim and (not clubes or r["clube"] in clubes):
                 resto.append((nivel[r["clube"]], r.get("pos") or k, r["pts"], r["gp"] - r["gc"], r["gp"], r, tb))
                 vistos.add(r["clube"])
-    for *_, r, tb in sorted(resto, key=lambda x: (-x[0], x[1], -x[2], -x[3], -x[4], x[5]["clube"])):
+    # (D-02: fase alcançada e, dentro dela, pontos, saldo e gols pró da tabela; a posição no grupo só desempata o resto;
+    # LBY1-016, como o CIV1-019)
+    for *_, r, tb in sorted(resto, key=lambda x: (-x[0], -x[2], -x[3], -x[4], x[1], x[5]["clube"])):
         linhas.append(da_tabela(r, tb))
     for tb in fim:
         for r in tb["linhas"]:
@@ -223,6 +299,10 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     # (só quando a final decide o título: a "final" do grupo do rebaixamento não sobe ninguém)
     finalistas = [c for c in clubes if nivel[c] >= 6]
     finalistas = finalistas if campeao in finalistas else []
+    fora = FORA_DA_CLASS.get(e.temporada, {})
+    if fora:
+        linhas = [r for r in linhas if r["clube"] not in fora]
+        log.extend(f"{c} fora da classificação final: {m} (plano de coleta 2.2)" for c, m in fora.items())
     if e.temporada in ORDEM_FINAL:
         ordem = ORDEM_FINAL[e.temporada]
         assert set(ordem) <= {r["clube"] for r in linhas}, e.temporada
@@ -351,7 +431,7 @@ def gravar(eds: list[dict]) -> None:
             ex = j.get("extra")
             usados |= {j["m"], j["v"]}
             if x:
-                pref = "ogol" if x.texto.startswith("ogol:") else "rsssf"
+                pref = x.texto.split(":")[0] if x.texto.startswith(("ogol:", "soccerway:")) else "rsssf"
                 nomes_fonte[j["m"]][f"{pref}:{x.mandante}"].append(e.ano_inicio)
                 nomes_fonte[j["v"]][f"{pref}:{x.visitante}"].append(e.ano_inicio)
             gm, gv = j["gm"], j["gv"]
@@ -365,6 +445,7 @@ def gravar(eds: list[dict]) -> None:
                 else:
                     if x and so_vencedor(x.nota):   # "A bt B": a página diz só quem venceu
                         obs.append(f"vitória do {venc} sem placar conhecido (a página diz só quem venceu)")
+                        esp = "vit_m" if j["esp"] == "wo_m" else "vit_v"   # vitória sem placar, não W.O. (CIV1-014)
                     else:
                         obs.append(f"W.O.: vitória do {venc} (a tabela conta a vitória sem gols)")
                 gm = gv = None
@@ -385,6 +466,8 @@ def gravar(eds: list[dict]) -> None:
                 obs.append(sem_marca(x.nota))
             if ex and ex.get("obs"):
                 obs.append(ex["obs"])
+            if x and (e.temporada, x.texto) in OBS_JOGO:   # o que outra fonte diz do jogo (LBY1-020)
+                obs.append(OBS_JOGO[(e.temporada, x.texto)])
             texto_autores = x.gols_texto if x else ""
             sep = None
             if x and gm is not None and esp == "" and autores.eh_autores(texto_autores):
@@ -403,8 +486,8 @@ def gravar(eds: list[dict]) -> None:
             cidade = local if local and not loc_clube and not re.search(r"stad|estádio|ground|field|park", local, re.I) else None
             estadio = None if cidade else estadio
             rodada, data = (x.rodada, x.data) if x else (ex.get("rodada"), ex.get("data"))
-            base = ("ogol" if x.texto.startswith("ogol:") else "rsssf") if x else ex.get("base", "rsssf")
-            fonte_id = (x.texto if base == "ogol" else f"rsssf:{x.texto}") if x else ex["fonte_id"]
+            base = (x.texto.split(":")[0] if x.texto.startswith(("ogol:", "soccerway:")) else "rsssf") if x else                 ex.get("base", "rsssf")
+            fonte_id = (x.texto if base != "rsssf" else f"rsssf:{x.texto}") if x else ex["fonte_id"]
             go = og["ligado"].get(idx[id(j)])
             if go and base != "ogol":
                 fonte_id += f" ogol:{go['id']}"
@@ -413,7 +496,7 @@ def gravar(eds: list[dict]) -> None:
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, None, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, None,
-                                  "ogol" if base == "ogol" else "RSSSF", fonte_id,
+                                  {"ogol": "ogol", "soccerway": "Soccerway"}.get(base, "RSSSF"), fonte_id,
                                   "" if sep or not texto_autores or not autores.eh_autores(texto_autores) else autores.sem_nota(texto_autores),
                                   "; ".join(o for o in obs if o)])
         # classificação final
@@ -424,7 +507,9 @@ def gravar(eds: list[dict]) -> None:
                                              SITUACAO_FIXA.get(e.temporada, {}).get(r["clube"],
                                                  situacao(r, d["campeao"], r["pos"], bool(e.cancelada))),
                                              FONTE_TITULO.get(e.temporada, r["fonte"]) if r["pos"] == 1 else r["fonte"],
-                                             r.get("anulado") or ("punição/bônus de pontos (tabela publicada)" if r["ajuste"] else "")])
+                                             "; ".join(x for x in (r.get("anulado") or ("punição/bônus de pontos (tabela "
+                                                                                         "publicada)" if r["ajuste"] else ""),
+                                                                   OBS_CLUBE.get((e.temporada, r["clube"]), "")) if x)])
         # tabelas publicadas (as da página da RSSSF)
         vistas = set()
         for tb in p["tabelas"]:
@@ -470,6 +555,7 @@ def gravar(eds: list[dict]) -> None:
                              *(e.pontos[1:] if e.pontos[1:] != (1, 0) else ("", "")),
                              formato_, d["campeao"] or "", vice,
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas else []) + (["ogol"] if e.ogol is not None or og["ligado"] else [])
+                                       + (["Soccerway"] if e.soccerway else [])
                                        + (["Wikipédia"] if d["wiki"] else [])), obs_ed])
         n_tab = 0 if (e.sem_jogos or e.incompleta) else len(vistas)
         n_div = len({x[0] for x in d["difs"]})
@@ -632,6 +718,9 @@ def relatorio(eds: list[dict]) -> None:
             fontes.append(f"ogol: base dos jogos ({sum(1 for j in d['p']['jogos'] if j['j'] and j['j'].texto.startswith('ogol:'))} jogos)")
         elif og.get("ligado"):
             fontes.append(f"ogol: {len(og['ligado'])} jogos casados (edição {og['edicao']} do ogol, {og.get('n', 0)} jogos)")
+        if e.soccerway:
+            n_sw = sum(1 for j in d["p"]["jogos"] if j["j"] and j["j"].texto.startswith("soccerway:"))
+            fontes.append(f"Soccerway ({e.soccerway[0]}): {n_sw} jogos (data/coleta/lby-1/soccerway/{e.soccerway[0]}.json)")
         extras = [f"jogo acrescentado à mão — {j['m']} {j['gm']}-{j['gv']} {j['v']}: {j['extra'].get('obs') or j['extra']['fonte_id']}"
                   for j in d["p"]["jogos"] if j.get("extra")]
         itens = EXPLICACOES.get(e.temporada, []) + [x for x in (e.cancelada, e.incompleta, e.obs) if x] + fontes + extras + \
@@ -652,6 +741,7 @@ if __name__ == "__main__":
     cps = campeoes()
     WIKI.update(wiki_tabelas.campeoes())   # temporada -> (campeão, vice)
     TOPS.update(wiki_tabelas.artilheiros())
+    TOPS.update(ARTILHEIROS)
     eds = []
     for e in EDICOES:
         d = montar(e, cps)

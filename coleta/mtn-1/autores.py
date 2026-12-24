@@ -25,6 +25,9 @@ def publico(texto: str) -> int | None:
 
 
 def eh_autores(texto: str) -> bool:
+    # (o "[tba]" sozinho é o cabeçalho de data do jogo de baixo, não autor: 2005/06, El Ahmedi 1-0 Ksar; MTN1-013, GUI1-007)
+    if re.fullmatch(r"\s*\[?\s*(tba|tbd|later|date\s*\?)\s*\]?\s*", texto or "", re.I):
+        return False
     return not re.match(r"^\s*(ref\.?|referee|árbitro)\b", texto, re.I) and not re.search(r"tickets|attendance", texto, re.I)
 
 

@@ -243,6 +243,7 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 ### 2001
 
 - jogos incompletos (a 1ª fase só com os resultados conhecidos)
+- corrigido — FC Saint-Eloi Lupopo x DC Motema Pembe (2001-10-14): a nota da página (linhas 164 a 172) estava como autores dos gols
 - abandonado/suspenso, sem valer — DC Motema Pembe FC Lumière (2001-06-19): abd at 1-0 in 76'; annulled?
 - não jogado — AS Vita Club FC Lumière (2001-07-29)
 - anulado — AS Ndombe 0-1 DC Motema Pembe (2001-07-03): temporarily annulled
@@ -261,7 +262,7 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 - não jogado — SM Sanga Balende AS Saint-Luc (2001-09-09)
 - não jogado — AS Bantous SM Sanga Balende (2001-09-02)
 - não jogado — FC Saint-Eloi Lupopo SM Sanga Balende (2001-09-16)
-- decidido fora de campo — FC Saint-Eloi Lupopo DC Motema Pembe (2001-10-14)
+- decidido fora de campo — FC Saint-Eloi Lupopo DC Motema Pembe (2001-10-14): the match was originally scheduled for Oct 14, but DCMP had asked for it to be postponed (without sending Lupopo a copy of the request); LINAFOOT (national league) granted the postponement but sent match officials to Lubumbashi for the match on Oct 14, who then noted that DCMP did not show; LINAFOOT set a new date of Oct 18 but were overruled by the Fécofa (national FA), who disqualified DCMP based on the reports (i.e. DCMP not showing) of the match officials of LINAFOOT in spite of the latter organisation having granted a postponement; Fécofa suspended the LINAFOOT organisation committee upon which the vice-president of LINAFOOT has appealed to the sports minister
 
 ### 2002
 
@@ -317,15 +318,20 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 
 ### 2006/07
 
-- decidido fora de campo — AS Kabasha AS Vita Club (2007-05-13): awarded 0-3; originally 2-1, Kabasha fielded ineligible Kabengele 34]                     player Ikuku Ajiribonda
-- não jogado — AS Kabasha DC Motema Pembe (2007-08-12): DCMP were late for the match in Aug 12 due refused to play on Aug 13
-- não jogado — AS Kabasha DC Motema Pembe (2007-08-12)
+- corrigido — AS Kabasha x AS Vita Club (2007-05-13): nota em duas colunas: o autor Kabengele 34 (da coluna da esquerda) estava na observação (RC5-122)
+- corrigido — AS Kabasha x DC Motema Pembe (2007-08-12): nota em duas colunas: o meio da nota ("to a delay with their flight; Kabasha") estava perdido (RC5-124)
+- corrigido — AS Kabasha x DC Motema Pembe (2007-10-03): o jogo remarcado é de 3/10/2007 ("[Oct 3, in Lukala, closed doors]", na coluna da esquerda, entre as duas linhas do jogo); estava com a data de 12/08 (RC5-124)
+- decidido fora de campo — AS Kabasha AS Vita Club (2007-05-13): awarded 0-3; originally 2-1, Kabasha fielded ineligible player Ikuku Ajiribonda
+- não jogado — AS Kabasha DC Motema Pembe (2007-08-12): DCMP were late for the match in Aug 12 due to a delay with their flight; Kabasha refused to play on Aug 13
+- não jogado — AS Kabasha DC Motema Pembe (2007-10-03): remarcado para 3/10/2007, em Lukala, com portões fechados; de novo não jogado
 
 ### 2007/08
 
-- não jogado — AS Maniema Union AS New Soger (2007-12-23): stade Lumumba, Kindu
+- corrigido — AS Maniema Union x AS New Soger (2007-12-23): a nota da página estava como autores dos gols
+- corrigido — AS New Soger x AS Maniema Union (2008-01-06): a nota da página estava como autores dos gols
+- não jogado — AS Maniema Union AS New Soger (2007-12-23): stade Lumumba, Kindu; match cancelled; both clubs progress to second stage (qualifying round)
 - decidido fora de campo — AS Veti Club AS Momekano (2008-01-06): stade Lumumba, Matadi
-- não jogado — AS New Soger AS Maniema Union (2008-01-06): stade de la Kenya, Lubumbashi
+- não jogado — AS New Soger AS Maniema Union (2008-01-06): stade de la Kenya, Lubumbashi; match cancelled; both clubs progress to second stage (qualifying round)
 - decidido fora de campo — AS Maniema Union AS New Soger (2008-04-13): awarded 0-3; originally 1-0, Maniema fielded ineligible player Kalume Banga
 - decidido fora de campo — AS Veti Club AS Maniema Union (2008-06-15): awarded 3-0; originally 0-1, Maniema fielded suspended player
 - decidido fora de campo — AS New Soger AS Maniema Union (2008-08-06): awarded 3-0, Maniema dns
@@ -788,6 +794,7 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 - tabela publicada x jogos — zaire2024:227: DC Motema Pembe tabela [18, 6, 3, 9, 14, 27] jogos [17, 6, 3, 8, 14, 24] — faltam 1 jogo(s) do clube na fonte dos jogos
 - tabela publicada x jogos — zaire2024:227: AC Kuya Sport tabela [18, 4, 4, 10, 11, 26] jogos [17, 4, 4, 9, 11, 23] — faltam 1 jogo(s) do clube na fonte dos jogos
 - corrigido — None x None (2023-11-05): nota sobre resultados dados lida como jogo
+- corrigido — AC Rangers x Les Aigles du Congo (2023-12-04): a nota da página (linhas 379 a 381) estava como autores dos gols
 - corrigido — None x None (2024-01-24): nota sobre resultados dados lida como jogo
 - placar diferente no ogol — FC Saint-Eloi Lupopo x JS Groupe Bazano (2023-12-03): RSSSF 3-0, ogol 0-0; fica o da RSSSF
 - placar diferente no ogol — FC Saint-Eloi Lupopo x US Panda B52 (2023-12-14): RSSSF 1-0, ogol 1-6; fica o da RSSSF
@@ -819,7 +826,7 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 - decidido fora de campo — AS Maniema Union Etoile du Kivu (2023-10-19): awarded 3-0, Etoile du Kivu dns
 - decidido fora de campo — AS Dauphin Noir AC Kuya Sport (2023-10-29): awarded 3-0, Kuya forfeited
 - decidido fora de campo — Etoile du Kivu AC Rangers (2023-11-12): awarded 3-0, Rangers showed with 6 players
-- decidido fora de campo — AC Rangers Les Aigles du Congo (2023-12-04): awarded 0-3; abandoned at 1-2 in 87'
+- decidido fora de campo — AC Rangers Les Aigles du Congo (2023-12-04): awarded 0-3; abandoned at 1-2 in 87'; match initially stopped by referee after 87' due to error in time keeping; after some minutes he wanted to restart the match for the remaining time but Rangers refused to continue
 - decidido fora de campo — Etoile du Kivu AC Kuya Sport (2023-12-30): awarded 3-0, Kuya dns
 - decidido fora de campo — AS Maniema Union AC Kuya Sport (2024-01-04): awarded 3-0, Kuya dns
 - decidido fora de campo — AS Maniema Union Céleste FC (2024-01-10): awarded 3-0, Céleste dns

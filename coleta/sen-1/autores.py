@@ -175,7 +175,8 @@ def separar(texto: str, gm: int | None, gv: int | None) -> tuple[list[dict], lis
     else:
         return None
     # lado só com autor desconhecido ("? (1st half)"): fica sem autor, o outro lado vale (RC5-080)
-    sem_autor = lambda x: bool(re.fullmatch(r"\s*\?+\s*(?:\([^)]*\))?\s*", x))
+    # (com o placar parcial: "? 1-0; Abdoulaye Badiane 70, Mamadou Niang 85", sene2010, SEN1-027)
+    sem_autor = lambda x: bool(re.fullmatch(r"\s*\?+\s*(?:\d{1,2}-\d{1,2}\s*)?(?:\([^)]*\))?\s*", x))
     a = [] if sem_autor(casa) else _lado(casa.strip(" []")) if casa.strip(" []-") else []
     b = [] if sem_autor(fora) else _lado(fora.strip(" []")) if fora.strip(" []-") else []
     if a is None or b is None or (len(a) != gm and not sem_autor(casa)) or (len(b) != gv and not sem_autor(fora)):

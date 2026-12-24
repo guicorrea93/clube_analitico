@@ -88,7 +88,24 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Loubha FC", r"loubha(?: fc)?$", NADA, 1900, 2100),
     ("Guinée Foot Elite", r"guinee foot elite$", NADA, 1900, 2100),
     ("Karfamoriah FC", r"karfamoriah?(?: fc)?$", KAN, 1900, 2100),
+    # vices das finais de 1980 e 1982 (lista de campeões da RSSSF, sem a cidade; D-115 A, GUI1-003)
+    ("Gbessia FC", r"gbessia(?: fc)?$", NADA, 1900, 2100),
+    ("Kakimbo FC", r"kakimbo(?: fc)?$", NADA, 1900, 2100),
 ]
+
+# observação do cadastro (vai para o clubes.csv)
+OBS_CLUBE: dict[str, str] = {
+    # (GUI1-016, D-29 a (1)) a Wikipédia en: "formerly known as CO Coyah ... located in Ratoma", "changed its name ... in
+    # 2019"; a fr: "anciennement Club olympique de Coyah", siège Ratoma (Conakry)
+    "Académie SOAR": "CO Coyah (Coyah) até 2018; Académie SOAR (Ratoma, Conakry) desde 2019 (Wikipédias en e fr; a página "
+                     "da RSSSF de 2019/20: \"CO Coyah were renamed Académie SOAR de Guinée\")",
+    # (GUI1-017, D-116 A) um clube só, como as três fontes contam (a própria RSSSF soma os títulos)
+    "Hafia FC": "Conakry II até 1970 (a RSSSF: \"Hafia FC [includes Conakry II]\"); dissolvido em 1980 e refundado em 1983 "
+                "(RSSSF, guineachamp.html), com o mesmo nome: um clube só, como a RSSSF e as Wikipédias en e fr contam os "
+                "títulos (decisão D-116 A)",
+    "Horoya AC": "dissolvido em 1980 e refundado em 1983 (RSSSF, guineachamp.html), com o mesmo nome: um clube só, como a "
+                 "RSSSF e as Wikipédias en e fr contam (decisão D-116 A)",
+}
 
 CLUBES: dict[str, tuple[str, str]] = {nome: lugar for nome, _, lugar, _, _ in _DADOS}
 REGRAS: list[tuple[str, str, int, int]] = [(rx, nome, a0, a1) for nome, rx, _, a0, a1 in _DADOS]

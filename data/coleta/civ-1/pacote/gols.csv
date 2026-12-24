@@ -2,9 +2,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0172,Stade d'Abidjan,Michel Bassolé,,,normal,RSSSF
 1999-0172,Stade d'Abidjan,Dan Tukson,,,normal,RSSSF
 1999-0172,Stade d'Abidjan,Dan Tukson,,,normal,RSSSF
-1999-0175,Stade d'Abidjan,N Da Kouadio,,,normal,RSSSF
 1999-0175,CO Korhogo,Ousséni Traoré,,,normal,RSSSF
 1999-0175,CO Korhogo,Ousséni Traoré,,,normal,RSSSF
+1999-0175,Stade d'Abidjan,N'Da Kouadio,,,normal,RSSSF
+1999-0176,ASEC Mimosas,Chico,,,normal,RSSSF
+1999-0176,ASEC Mimosas,Aruna,,,penalti,RSSSF
+1999-0176,ASEC Mimosas,Aruna,,,normal,RSSSF
+1999-0176,ASEC Mimosas,Tony,,,normal,RSSSF
+1999-0176,ASEC Mimosas,Baky,,,normal,RSSSF
 1999-0177,Africa Sports,Kader Kéita,,,normal,RSSSF
 1999-0177,Africa Sports,Aboubacar Touré,,,normal,RSSSF
 1999-0177,Sabé Sports,Donlo Guy-Serge,,,normal,RSSSF
@@ -16,7 +21,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0181,Africa Sports,Fadel Kéita,,,normal,RSSSF
 1999-0181,Africa Sports,Koné Ibrahim,,,penalti,RSSSF
 1999-0181,Africa Sports,Adama Cloffié,,,normal,RSSSF
-1999-0181,Africa Sports,Jean Sylvestre N Kewa,,,normal,RSSSF
+1999-0181,Africa Sports,Jean Sylvestre N'Kewa,,,normal,RSSSF
 1999-0181,Africa Sports,Aboubacar Touré,,,normal,RSSSF
 1999-0181,Africa Sports,Kader Kéita,,,normal,RSSSF
 1999-0181,Africa Sports,Issouffou Danté,,,normal,RSSSF
@@ -43,6 +48,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0188,Stade d'Abidjan,Moussa Bamba,,,normal,RSSSF
 1999-0191,Africa Sports,Eric Babou,,,normal,RSSSF
 1999-0191,Africa Sports,Fadel Kéita,,,normal,RSSSF
+1999-0192,ASEC Mimosas,Aruna,,,penalti,RSSSF
+1999-0192,ASEC Mimosas,Aruna,,,normal,RSSSF
+1999-0192,ASEC Mimosas,Madhino,,,normal,RSSSF
+1999-0192,ASEC Mimosas,Zéphirin Zoko,,,normal,RSSSF
+1999-0192,ASEC Mimosas,Zéphirin Zoko,,,normal,RSSSF
+1999-0192,ASEC Mimosas,Chico,,,normal,RSSSF
+1999-0195,Africa Sports,Fadel Kéita,28,,normal,RSSSF
 1999-0196,ASEC Mimosas,Zézéto,,,normal,RSSSF
 1999-0196,ASEC Mimosas,Aruna,,,normal,RSSSF
 1999-0196,ASEC Mimosas,Baky,,,normal,RSSSF
@@ -50,9 +62,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0197,Africa Sports,Dao,,,normal,RSSSF
 1999-0197,Africa Sports,Alassane Yssouf,,,normal,RSSSF
 1999-0198,USC Bassam,Koffi Aka Miézan,,,normal,RSSSF
-1999-0199,Stade d'Abidjan,N Da Kouadio,,,penalti,RSSSF
+1999-0199,Stade d'Abidjan,N'Da Kouadio,,,penalti,RSSSF
 1999-0199,Africa Sports,Fadel Kéita,,,penalti,RSSSF
 1999-0199,Africa Sports,Zézé Tapé,,,normal,RSSSF
+1999-0200,Sabé Sports,Koffi Aboya,,,normal,RSSSF
+1999-0200,ASEC Mimosas,Aruna,,,penalti,RSSSF
+1999-0200,ASEC Mimosas,Aruna,,,normal,RSSSF
+1999-0200,ASEC Mimosas,Aruna,,,normal,RSSSF
+1999-0200,ASEC Mimosas,Baky,,,normal,RSSSF
 2008-0001,Africa Sports,Koffi Kouassi,12,,normal,RSSSF
 2008-0002,USC Bassam,Diaby Mamadou,72,,normal,RSSSF
 2008-0002,USC Bassam,Diaby Mamadou,82,,normal,RSSSF
@@ -69,13 +86,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0008,Jeunesse Club d'Abidjan,Yéo Liefra,4,,normal,RSSSF
 2008-0008,USC Bassam,Balfoto Stéphane,78,,normal,RSSSF
 2008-0008,USC Bassam,Yao Kouassi Roméo,89,,penalti,RSSSF
-2008-0009,Sabé Sports,N Goran Yao Florent,13,,normal,RSSSF
-2008-0010,Issia Wazi,Zouzou N Guessan Rodrigue,14,,normal,RSSSF
+2008-0009,Sabé Sports,N'Goran Yao Florent,13,,normal,RSSSF
+2008-0010,Issia Wazi,Zouzou N'Guessan Rodrigue,14,,normal,RSSSF
 2008-0010,Issia Wazi,Djédjé Bolou,30,,normal,RSSSF
 2008-0010,Issia Wazi,Siaka Bamba,54,,normal,RSSSF
 2008-0010,Issia Wazi,Siaka Bamba,87,,normal,RSSSF
 2008-0010,ASC Ouragahio,Gossé Guy Serges,49,,normal,RSSSF
-2008-0011,ASEC Mimosas,N Gossan Antoine,4,,penalti,RSSSF
+2008-0011,ASEC Mimosas,N'Gossan Antoine,4,,penalti,RSSSF
 2008-0011,ASEC Mimosas,Dali Frank Okahué,32,,normal,RSSSF
 2008-0011,ASEC Mimosas,Dali Frank Okahué,47,,normal,RSSSF
 2008-0011,Stella Club d'Adjamé,Ouattara Moussa,9,,contra,RSSSF
@@ -95,11 +112,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0021,Stade d'Abidjan,Tekwa Hervé,45,,normal,RSSSF
 2008-0022,USC Bassam,Kouassi Yao Hermann,32,,penalti,RSSSF
 2008-0022,AS Denguélé,Djè Bi Trazié Charles,49,,normal,RSSSF
-2008-0023,ES Bingerville,Angan N guessan,61,,normal,RSSSF
+2008-0023,ES Bingerville,Angan N'guessan,61,,normal,RSSSF
 2008-0025,Africa Sports,Koffi Kouassi,14,,normal,RSSSF
 2008-0027,Jeunesse Club d'Abidjan,Gohou Bi Goua,78,,normal,RSSSF
 2008-0027,Stade d'Abidjan,Mansou Kouakou,20,,normal,RSSSF
-2008-0027,Stade d'Abidjan,Kouadio N dri Fabrice,22,,normal,RSSSF
+2008-0027,Stade d'Abidjan,Kouadio N'dri Fabrice,22,,normal,RSSSF
 2008-0029,AS Denguélé,Koffi Mechac,24,,normal,RSSSF
 2008-0029,ASEC Mimosas,Gohi Bi Zoro Cyriac,2,,normal,RSSSF
 2008-0029,ASEC Mimosas,Gohi Bi Zoro Cyriac,28,,normal,RSSSF
@@ -107,7 +124,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0030,Stella Club d'Adjamé,Dioumacy Mohamed,20,,normal,RSSSF
 2008-0030,Stella Club d'Adjamé,Tanoh Jacques Alain,74,,normal,RSSSF
 2008-0030,Stella Club d'Adjamé,Kaba Mohamed,79,,normal,RSSSF
-2008-0030,Sabé Sports,N goran Yao Florent,33,,normal,RSSSF
+2008-0030,Sabé Sports,N'goran Yao Florent,33,,normal,RSSSF
 2008-0030,Sabé Sports,Koffi Foba,52,,normal,RSSSF
 2008-0031,Réveil Club de Daloa,Koné Abdoulaye,61,,normal,RSSSF
 2008-0031,Jeunesse Club d'Abidjan,Gohou Bi Goua,43,,normal,RSSSF
@@ -119,7 +136,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0033,SOA,Fofana Adama Nouho,79,,normal,RSSSF
 2008-0033,Issia Wazi,Siaka Bamba,74,,normal,RSSSF
 2008-0034,Africa Sports,Koffi Kouassi,37,,normal,RSSSF
-2008-0034,Africa Sports,N gouan Konan,55,,normal,RSSSF
+2008-0034,Africa Sports,N'gouan Konan,55,,normal,RSSSF
 2008-0034,Africa Sports,Olié Koffi Kan,77,,normal,RSSSF
 2008-0034,Africa Sports,Olié Koffi Kan,88,,normal,RSSSF
 2008-0035,USC Bassam,Guina Bahi Roland,38,,normal,RSSSF
@@ -135,17 +152,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0053,SOA,Koffi Kouamé Eugène,36,,normal,RSSSF
 2008-0053,Africa Sports,Zahui Thierry,40,,normal,RSSSF
 2008-0054,Sabé Sports,Koffi Foba Stevens,28,,normal,RSSSF
-2008-0054,Sabé Sports,N goran Yao Florent,90,,normal,RSSSF
+2008-0054,Sabé Sports,N'goran Yao Florent,90,,normal,RSSSF
 2008-0054,USC Bassam,Traoré Losseni,68,,normal,RSSSF
 2008-0055,ASC Ouragahio,Djahi Aubin,71,,normal,RSSSF
 2008-0065,Stella Club d'Adjamé,Tanoh Jacques,51,,normal,RSSSF
 2008-0065,Stella Club d'Adjamé,Tanoh Jacques,58,,normal,RSSSF
 2008-0065,AS Denguélé,Djê Bi Trazié Charles,80,,normal,RSSSF
-2008-0066,Stade d'Abidjan,Fabrice Kouadio N di,,,normal,RSSSF
+2008-0066,Stade d'Abidjan,Fabrice Kouadio N'di,,,normal,RSSSF
 2008-0087,ASEC Mimosas,Deblé Serges,90,1,normal,RSSSF
 2008-0092,Africa Sports,Zahui Thierry,44,,normal,RSSSF
-2008-0094,ASEC Mimosas,Alli N Dri,81,,penalti,RSSSF
-2008-0094,Sabé Sports,N Goran Yao Florent,73,,normal,RSSSF
+2008-0094,ASEC Mimosas,Alli N'Dri,81,,penalti,RSSSF
+2008-0094,Sabé Sports,N'Goran Yao Florent,73,,normal,RSSSF
 2008-0096,Issia Wazi,Irié José,5,,normal,RSSSF
 2008-0096,ES Bingerville,Krécoumou Acihelor,35,,normal,RSSSF
 2008-0099,Africa Sports,Blagnon Goué,47,,normal,RSSSF
@@ -159,12 +176,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0113,ASEC Mimosas,Bamba Sinaly,25,,normal,RSSSF
 2008-0113,ASEC Mimosas,Touré Oyala,75,,normal,RSSSF
 2008-0113,ASEC Mimosas,Brossou Kpehi Jean-Claude,,,normal,RSSSF
-2008-0120,ASEC Mimosas,Gohi Bi Cyriac,,,normal,RSSSF
-2008-0120,ASEC Mimosas,Gohi Bi Cyriac,,,normal,RSSSF
-2008-0120,ASEC Mimosas,Gohi Bi Cyriac,,,normal,RSSSF
-2008-0120,ASEC Mimosas,Gohi Bi Cyriac,,,normal,RSSSF
+2008-0120,ASEC Mimosas,Gohi Bi Zoro Cyriac,,,normal,RSSSF
+2008-0120,ASEC Mimosas,Gohi Bi Zoro Cyriac,,,normal,RSSSF
+2008-0120,ASEC Mimosas,Gohi Bi Zoro Cyriac,,,normal,RSSSF
+2008-0120,ASEC Mimosas,Gohi Bi Zoro Cyriac,,,normal,RSSSF
 2008-0124,ASEC Mimosas,Mangoua Késsé,45,,normal,RSSSF
-2008-0124,ASEC Mimosas,Gohi Bi Cyriac,69,,normal,RSSSF
+2008-0124,ASEC Mimosas,Gohi Bi Zoro Cyriac,69,,normal,RSSSF
 2008-0124,AS Denguélé,Kouassi Koutouan,43,,normal,RSSSF
 2008-0124,AS Denguélé,Trazié Charles,68,,normal,RSSSF
 2008-0128,Jeunesse Club d'Abidjan,Koné Siaka,49,,normal,RSSSF
@@ -193,7 +210,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0140,SC Gagnoa,Diaby Lamine,32,,normal,RSSSF
 2008-0140,Africa Sports,Tchaké Ndimon,84,,normal,RSSSF
 2008-0141,USC Bassam,Dago Anicet Gildas,5,,normal,RSSSF
-2008-0142,ASEC Mimosas,Gogi Bi Zoro Cyriac,47,,normal,RSSSF
+2008-0142,ASEC Mimosas,Gohi Bi Zoro Cyriac,47,,normal,RSSSF
 2008-0142,SOA,Comoé Ngoran Nguessan,32,,normal,RSSSF
 2008-0143,Jeunesse Club d'Abidjan,Guéï Kouko,90,4,normal,RSSSF
 2008-0143,ES Bingerville,Dohoun Elie Stéphane,25,,normal,RSSSF

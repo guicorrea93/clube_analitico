@@ -113,7 +113,13 @@ def secao(ls: tuple[str, ...]) -> tuple[int, int | None]:
 # temporadas com rótulo de duas metades jogadas inteiras num ano só
 ANO_UNICO: dict[str, int] = {}
 # (mês, dia) do começo da temporada, quando a 1ª rodada não diz
-INICIO_TEMPORADA: dict[str, tuple[int, int]] = {}
+# 2004/05 ("Ghana 2004"): as rodadas vão de 23/05 a 21/11/2004, o desempate do rebaixamento é de 19/12/2004 e o 3º lugar e
+# o jogo do título são de março e abril de 2005; com o começo em maio, a regra do começo entre janeiro e junho punha as
+# rodadas de maio e junho em 2005 e as outras iam atrás (RC5-085, RC5-121): fica a janela, desde 23/05 (SEM_SEMESTRE)
+INICIO_TEMPORADA: dict[str, tuple[int, int]] = {"2004/05": (5, 23)}
+# temporadas que cruzam o ano com começo entre janeiro e junho, em que vale a janela do começo até dezembro
+# (rsssf_africa.acerta_anos com semestre=False)
+SEM_SEMESTRE: set[str] = {"2004/05"}
 
 
 def _acerta_anos(jogos: list, e: Edicao) -> None:
@@ -123,7 +129,8 @@ def _acerta_anos(jogos: list, e: Edicao) -> None:
     if e.temporada in ANO_UNICO:
         rsssf_africa.acerta_anos(jogos, ANO_UNICO[e.temporada], ANO_UNICO[e.temporada])
     else:
-        rsssf_africa.acerta_anos(jogos, e.ano_inicio, e.ano_fim, INICIO_TEMPORADA.get(e.temporada))
+        rsssf_africa.acerta_anos(jogos, e.ano_inicio, e.ano_fim, INICIO_TEMPORADA.get(e.temporada),
+                                 semestre=e.temporada not in SEM_SEMESTRE)
 
 
 def fim_padrao(ls: tuple[str, ...], ini: int) -> int:

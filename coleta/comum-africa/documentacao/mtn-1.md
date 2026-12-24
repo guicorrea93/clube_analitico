@@ -5,9 +5,9 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 47, de 1976 a 2025/26; 20 sem jogos.
-- **Jogos:** 3794 (3744 com placar); **gols:** 8548; **gols com autor:** 59 (1%); **cartões:** 0.
-- **Clubes:** 59; **artilheiros:** 8 edições com artilheiro (9 linhas, com empates).
-- **Classificação final:** 47 edições; **tabelas publicadas guardadas para conferência:** 390 linhas.
+- **Jogos:** 3793 (3743 com placar); **gols:** 8550; **gols com autor:** 58 (1%); **cartões:** 0.
+- **Clubes:** 57; **artilheiros:** 8 edições com artilheiro (9 linhas, com empates).
+- **Classificação final:** 47 edições; **tabelas publicadas guardadas para conferência:** 391 linhas.
 - **No banco:** sim; **último commit do pacote:** eed56045a.
 - **Observação da competição:** Campeonato nacional da Mauritânia de 1976 a 2025/26, como a lista de campeões da RSSSF (Championnat National de Première Division, Ligue 1, Super D1): 47 campeões. Sem a fase por regiões de 1973/74 a 1975 (campeão desconhecido); 1980, 1989, 1996 e 1997 não tiveram campeonato. Em 2024/25 o Al-Hilal de Omdurman e o Al-Merreikh, do Sudão, jogaram como convidados, fora da disputa do título: o Al-Hilal terminou em 1º e o FC Nouadhibou, 2º, é o campeão.
 
@@ -50,8 +50,8 @@ Pontos: 2-1-0 até 1993 (as somas das tabelas de 1988 e 1992 fecham com 2 pontos
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 20.
-- **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 2005, 2005/06.
+- **Edições em que todas as tabelas fecham com os jogos:** 19.
+- **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 2005, 2005/06, 2024/25.
 - **Edições sem tabela para conferir** (25): 1976, 1977, 1978, 1979, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1990, 1991, 1992, 1993, 1994, 1995, 1998, 1999, 2000, 2001, 2002, 2003, 2004.
 - **Edições com menos jogos que o esperado:** nenhuma.
 
@@ -64,7 +64,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 4 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 8 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 8 | 0 | — | — | — | — | — | — | — | — |
-| 2000s | 10 | 883 | 98% | 0% | 97% | 0% | 0% | 0% | 2% | 0.0 |
+| 2000s | 10 | 882 | 98% | 0% | 97% | 0% | 0% | 0% | 2% | 0.0 |
 | 2010s | 11 | 1766 | 100% | 0% | 100% | 0% | 0% | 0% | 1% | 0.0 |
 | 2020s | 6 | 1145 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -75,18 +75,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Número de clubes:**
 
 - 1976 a 1987: 1 clubes
-- 1988: 12 clubes
-- 1990: 1 clubes
+- 1988 a 1990: 12 clubes
 - 1991: 5 clubes
 - 1992: 10 clubes
 - 1993: 6 clubes
-- 1994 a 1999: 1 clubes
-- 2000: 2 clubes
-- 2001: 1 clubes
-- 2002: 2 clubes
-- 2003: 14 clubes
-- 2004: 12 clubes
-- 2005: 14 clubes
+- 1994 a 1995: 1 clubes
+- 1998 a 2000: 11 clubes
+- 2001: 9 clubes
+- 2002: 10 clubes
+- 2003 a 2005: 14 clubes
 - 2005/06 a 2010: 12 clubes
 - 2010/11: 9 clubes
 - 2011/12 a 2014/15: 14 clubes
@@ -100,7 +97,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Pontos por vitória:**
 
 - 1976 a 1993: 2
-- 1994 a 2025/26: 3
+- 1994 a 1999: 
+- 2000 a 2025/26: 3
 
 **Nome oficial:**
 
@@ -158,10 +156,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1998: a RSSSF só traz o campeão e os outros clubes da 1ª divisão
 - 1999: a RSSSF só traz o campeão e os outros clubes da 1ª divisão
 - 2000: a RSSSF só traz a fase final ("Championship Playoff", quatro clubes, um deles sem nome na página): a classificação são os dois primeiros
-- 2001: a RSSSF só traz as seis primeiras rodadas e o campeão (FC Nouadhibou)
+- 2001: a RSSSF só traz as seis primeiras rodadas e o campeão (FC Nouadhibou); o SMCP e o ASC SNIM foram rebaixados, segundo a página ("SMCP (Nouadhibou) and ASC SNIM (Nouadhibou) were apparently relegated")
 - 2002: a RSSSF só traz algumas rodadas (o campeonato teve 36, quatro turnos) e os dois primeiros da tabela final
-- 2004: a classificação é a tabela da página "on Oct 5" (só os jogos, o saldo e os pontos); o ASC Gendrim e o Terrouzi FC desistiram (só os jogos do 1º turno contam) e foram rebaixados: não estão nela
-- 2024/25: o Al-Hilal de Omdurman e o Al-Merreikh, do Sudão, jogaram como convidados, por causa da guerra no Sudão, sem poder ganhar o título ("hors concours"): o Al-Hilal terminou em 1º ("champion d'honneur") e o campeão é o FC Nouadhibou, 2º (decisão do Guilherme, 16/12/2026: os jogos e a tabela como a página); em 2025/26 os dois foram jogar a liga de Ruanda
+- 2004: a classificação é a tabela da página "on Oct 5" (só os jogos, o saldo e os pontos); o ASC Gendrim e o Terrouzi FC desistiram (problemas financeiros; só os jogos do 1º turno contam) e foram rebaixados: estão no fim, em 13º e 14º, sem números (a página os lista sem posição, "[forfeit] Relegated")
+- 2005/06: o ASC Air Mauritanie e o FC Nouadhibou desistiram ("NB: ASC Air Mauritanie (Nouakchott) and FC Nouadhibou withdrew"): 12 clubes; o "Play-down" parou na 2ª rodada (a 3ª ficou sem resultado) e a página não diz quem caiu: o ACAS Teyarett e o ASC Oasis d'Atar não jogam a 2006/07 (sem a marca de rebaixado)
+- 2010/11: o ASC Nasr (Nouakchott King's), o ASC Mauritel e o ACAS Teyarett foram excluídos por não cumprirem o regulamento ("excluded for failing to comply with regulations"): 9 clubes
+- 2015/16: o ASC Guemeul desistiu ("FC Guemeul de Satara (Rosso) withdrew"): 13 clubes
+- 2024/25: o Al-Hilal de Omdurman e o Al-Merreikh, do Sudão, jogaram como convidados, por causa da guerra no Sudão, sem poder ganhar o título ("hors concours"): o Al-Hilal terminou em 1º ("champion d'honneur") e o campeão é o FC Nouadhibou, 2º (decisão do Guilherme, 16/12/2026, D-147 A: os jogos e a tabela como a página); em 2025/26 os dois foram jogar a liga de Ruanda
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
@@ -231,7 +232,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | FC Nouadhibou | Chemal FC |
 | 2025/26 | FC Nouadhibou | FC Nzidane |
 
-**Rebaixados marcados na classificação:** 40 em 20 edições (só onde a tabela publicada marca a queda); quem mais caiu: AS Armée Nationale (5), ASC Police (3), AS Garde Nationale (3), ASC Entente Sebkha (2), FC Inter Nouakchott (2).
+**Rebaixados marcados na classificação:** 42 em 21 edições (só onde a tabela publicada marca a queda); quem mais caiu: AS Armée Nationale (5), ASC Police (3), AS Garde Nationale (3), ASC Entente Sebkha (2), FC Inter Nouakchott (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -247,10 +248,27 @@ Registradas em `coleta/mtn-1/explicacoes.py`; cada uma também aparece no relat�
 - **maur06 · 161:** «(Nouakchott)10» → «(Nouakchott) 10»: ASC Mauritel na tabela do grupo B da 1ª fase: o nome colado no número de jogos ("(Nouakchott)10") não era lido como linha de tabela, e a tabela se partia
 - **maur04 · 18:** «24 (+18) 52 Champions (15-7-2-38-20)» → «24 15  7  2  38-20  52 Champions»: FC Ksar na tabela "on Oct 5": a campanha vem entre parênteses depois dos pontos (vitórias, empates, derrotas, gols pró e contra); vai para as colunas da tabela (sem a troca o "15-7" era lido como os gols)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 4)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 9)
 
-- **2003:** 1ª fase em dois grupos e fase final de seis clubes; muitos jogos da 1ª fase sem resultado na página ("---") e as tabelas dos grupos são de antes do fim dela (a do Delta FC fecha com os seus seis primeiros jogos, sem a vitória da rodada 13 sobre o ASC SNIM): a classificação abre com a tabela final da fase final e segue com os grupos, pela posição; rebaixados pela página: ASC Gendrim e AS Armée Nationale
+- **2004 · maur04:242:** [descartado] o SNIM 0-0 Mauritel de 02/07/2004 está duas vezes na página ("Moved Matches" da rodada 16, l.242, e rodada 18, l.257): fica o da rodada 18 (MTN1-006)
+- **2019/20 · maur2020:125:** [data = 2020-09-15] jogo adiado da rodada 7 ("[Sep 15]" depois dos jogos de 23 e 24/10/2019), jogado depois da parada da covid-19: 15/09/2020, como o Soccerway (MTN1-007)
+- **2019/20 · maur2020:137:** [data = 2020-09-20] jogo adiado da rodada 8 ("[Sep 20]" depois dos jogos de 02 e 03/11/2019), jogado depois da parada da covid-19: 20/09/2020, como o Soccerway (MTN1-007)
+- **2024/25 · maur2025:410:** [gm = 2, gv = 2, obs = RSSSF 1-1; 2-2 no ogol, no Soccerway e na tabela da Wikipédia fr] placar 2-2 (ogol, Soccerway e a tabela da Wikipédia fr 2024-2025); a RSSSF dá 1-1 (MTN1-008)
+- **2009 · maur09:195:** [inverte = True] mando invertido: o Tevragh-Zeïne já era o mandante no 1º turno (18/04/2009); o Soccerway dá Chemal 1-0 Tevragh-Zeïne em 09/05/2009 (MTN1-010)
+- **2017/18 · maur2018:335:** [inverte = True] mando invertido: o Concorde já era o mandante no 1º turno (20/11/2017); o Soccerway dá Chemal 1-0 Concorde em 14/04/2018 (MTN1-010)
+- **2018/19 · maur2019:222:** [inverte = True] mando invertido: o Police já era o mandante no 1º turno (28/09/2018); o Soccerway dá Armée 1-2 Police em 27/01/2019 (MTN1-010)
+- **2018/19 · maur2019:228:** [inverte = True] mando invertido: o King's já era o mandante no 1º turno (30/09/2018); o Soccerway dá Garde 1-1 King's em 27/01/2019 (MTN1-010)
+- **2018/19 · maur2019:229:** [inverte = True] mando invertido: o Chemal já era o mandante no 1º turno (29/09/2018); o Soccerway dá Tevragh-Zeïne 2-2 Chemal em 27/01/2019 (MTN1-010)
+
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 9)
+
+- **2003:** 1ª fase em dois grupos e fase final de seis clubes; muitos jogos da 1ª fase sem resultado na página ("---") e as tabelas dos grupos são de antes do fim dela (a do Delta FC fecha com os seus seis primeiros jogos, sem a vitória da rodada 13 sobre o ASC SNIM): a classificação abre com a tabela final da fase final e segue com os grupos, pelos pontos (D-02 A: os eliminados na mesma fase pelos pontos, depois saldo e gols pró; MTN1-012); rebaixados pela página ("Relegated: A: ASC Gendrim; B: ASC Armée"): só o AS Armée Nationale fica com a marca; o ASC Gendrim joga a 1ª divisão de 2004 e fica sem ela, com a nota (D-140 A; MTN1-003); o ASC Kédia não joga a 2004 (sem fonte do motivo), sem marca
 - **2004:** a tabela com os números ("based on known results") é a dos resultados que a página conhece, sem alguns jogos decididos fora de campo e só com o vencedor: fica de fora da conferência (jogos incompletos)
+- **2004:** o ASC Gendrim e o Terrouzi FC desistiram ("[forfeit] Relegated", sem números na tabela "on Oct 5"): entram em 13º e 14º, sem números, rebaixados (MTN1-002)
+- **2019/20:** dois jogos adiados do FC Nouadhibou (rodadas 7 e 8) foram jogados em setembro de 2020, depois da parada da covid-19: as datas vão pelo CORRIGE (MTN1-007)
+- **2020/21:** o FC Sahel (8º) foi excluído ou desistiu ("AS Garde Nationale apparently remained at the top level due to the exclusion or withdrawal of FC Sahel"): rebaixado, fora de campo; o AS Garde Nationale (13º) ficou na 1ª divisão (MTN1-002)
+- **2024/25:** FC Nzidane x AS Pompiers (rodada 27): 2-2, como o ogol, o Soccerway e a tabela da Wikipédia fr (a RSSSF dá 1-1); a classificação fica com os números dos jogos nesses dois clubes, um gol a mais para cada um que a tabela da RSSSF (Pompiers 31-30, Nzidane 31-42; pontos e posições iguais) (MTN1-008)
+- **2025/26:** Kaédi FC 1-0 Nouakchott King's (rodada 13): RSSSF e ogol 1-0; o Soccerway e a tabela da Wikipédia fr dão 0-0: fica o da RSSSF, com a nota no jogo, até uma 5ª fonte (MTN1-009)
 - **2005:** ASAC Concorde: 1 gol sofrido a mais nos jogos que na tabela ("Table (w/o some goals)": a página avisa que faltam gols); sem terceira fonte
 - **2005/06:** ASAC Concorde: 2 gols marcados a menos nos jogos que na tabela da 1ª fase ("Tables (w/o some goals)"; alguns jogos só com o vencedor); sem terceira fonte
 
@@ -263,8 +281,8 @@ Identidade dos clubes da Mauritânia: cada grafia de cada fonte (RSSSF, ogol, Wi
 
 - o nome de exibição é o nome atual ou o mais usado pela RSSSF recente ("FC Nouadhibou", "ASC SNIM", "ASAC Concorde");
 - as páginas abreviam os nomes nas rodadas ("Garde", "Armée", "Police", "Ksar", "King s", "Nouadhibou"): cada grafia na
-  regra do clube; "Trarza" sozinho é o Trarza da 1ª divisão do ano (FC Trarza até 2009, FC Legwareb-Trarza em 2011/12 e
-  2012/13, FC Trarza Nadi Sporting em 2013/14);
+  regra do clube; "Trarza" sozinho é o Trarza da 1ª divisão do ano (FC Trarza até 2009, FC Trarza Nadi Sporting, que se
+  chamava FC Legwareb-Trarza, de 2011/12 a 2013/14);
 - o mesmo clube com outro nome é um só (decisão D-29 a), pelas notas das páginas da RSSSF:
   ASC SNIM = CF Cansado ("ASC SNIM were renamed CF Cansado", 2010; a lista: "CF Cansado (includes ASC SNIM)"; de 2014/15
   em diante, ASC SNIM de novo) = Port de la SNIM de l'Armée (1991 a 1993: o vencedor da copa de 1992, que a página de 2000
@@ -279,11 +297,23 @@ Identidade dos clubes da Mauritânia: cada grafia de cada fonte (RSSSF, ogol, Wi
   ASC Police = ASC Corpus Police (o nome da RSSSF de 2011/12 a 2022/23; a mesma polícia de Nouakchott, "Police" nas
   rodadas); AS Armée Nationale = ASC Armée = AS Forces Armées (ASFA, 1988 a 1991: os 10 clubes de 1991 e de 1992 são os
   mesmos, com a ASFA no lugar do ASC Armée); Trarza AC Médine = FC Médine Trarza (o ogol: "Médine Trarza", 2019 a 2023);
+  ASC Gendrim = AS Gendarmerie ("ASC Gendrim is Gendarmerie team", 2004; as rodadas de 2002 usam os dois nomes; MTN1-004);
+  FC Trarza Nadi Sporting = FC Legwareb-Trarza ("Le FC Legwareb-Trarza change de nom durant l'intersaison et devient le
+  Nadi Sporting Trarza", Wikipédia fr 2013-2014; MTN1-005);
 - os dois clubes do Sudão de 2024/25 (convidados) levam o nome que já têm no banco (sdn-1): "Al-Hilal de Omdurman" e
   "Al-Merreikh" (PAIS: SDN);
-- ficaram separados (sem fonte que os junte): SDPA Trarza (campeão de 1999), FC Trarza (2006/07 a 2009), FC
-  Legwareb-Trarza, FC Trarza Nadi Sporting e Trarza AC Médine (todos de Rosso); Amicale Douanes (1988) e AS Douanes (2021
-  em diante); Ittihad Assaba (Kiffa) e ASC Itihad de Sélibaby; Port Autonome de Nouadhibou e FC Nouadhibou.
+- ficaram separados (sem fonte que os junte): SDPA Trarza (campeão de 1999), FC Trarza (2006/07 a 2009), FC Trarza
+  Nadi Sporting e Trarza AC Médine (todos de Rosso); Amicale Douanes (1988) e AS Douanes (2021 em diante); Ittihad Assaba
+  (Kiffa) e ASC Itihad de Sélibaby; Port Autonome de Nouadhibou e FC Nouadhibou. Decisão do Guilherme D-148 A (MTN1-D2,
+  MTN1-019): separados, até uma fonte que diga "mudou de nome", nestes quatro pares:
+  - FC Trarza (2006/07 a 2009; caiu em 2009) x FC Trarza Nadi Sporting (o FC Legwareb-Trarza subiu em 2011, "Promu de
+    D2"): o Soccerway usa o mesmo clube (id QaV9tzgs) para o FC Trarza de 2009 e o de 2011-2012, mas confunde clubes
+    nesta liga (chama o Zem Zem de "Teyarett" em 2011-2012);
+  - Trarza AC Médine (subiu em 2019 como "ASC Médine (Rosso)") x FC Trarza Nadi Sporting: a Wikipédia en liga o "ASC
+    Médine Trarza" a um esboço confuso ("ASC Trarza Nadi Sporting");
+  - ADK Moderne (Kaédi; caiu em 2015) x Kaédi FC (subiu em 2017 como campeão da 2ª divisão): o Soccerway usa o mesmo
+    clube ("Kaedi", id ETK1WIMp);
+  - Amicale Douanes (1988; "AS Amical Douanes" de 1998 a 2000) x AS Douanes (2021/22 em diante): só o nome.
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale. O ano é o
 ano_inicio da temporada.
@@ -304,6 +334,7 @@ ano_inicio da temporada.
 - Divergências que ficam (sem terceira fonte; tabelas sem alguns gols, a página avisa): 2005 ASAC Concorde (1 gol), 2005/06 ASAC Concorde (2 gols).
 - 2024/25: o Al-Hilal de Omdurman e o Al-Merreikh (Sudão) jogaram como convidados, fora da disputa do título; o Al-Hilal terminou em 1º e o campeão é o FC Nouadhibou, 2º (decisão do Guilherme, 16/12, opção A); os dois são os clubes da sdn-1. Artilheiros só nas 8 temporadas com duas fontes (COD1-009); autores dos gols quase nenhum; cartões, nenhum.
 - Identidade a conferir: ASC SNIM = CF Cansado; FC Tevragh-Zeïne = FC Khaïry; Chemal FC = ASC Tidjikja = El Ahmedi; Nouakchott King's = ASC Zem-Zem = NASR de Sebkha; FC Ksar = ACS Ksar; ASC Police = ASC Corpus Police; AS Armée Nationale = AS Forces Armées (ASFA); separados: os cinco Trarza de Rosso (SDPA, FC Trarza, Legwareb, Nadi Sporting, Médine), Amicale Douanes e AS Douanes, Ittihad Assaba e ASC Itihad de Sélibaby.
+- Revisão de 24/12 (MTN1-001 a 022): feita, menos o MTN1-011 (diferenças com o Soccerway, sem 3ª fonte). Ficam com nota: o 1-0 da RSSSF do MTN1-009 (falta outra fonte) e os 2 jogos de 2019/20 do MTN1-010 com o mando provavelmente invertido. 2024/25: a tabela publicada diverge no AS Pompiers e no FC Nzidane (2-2 de três fontes contra o 1-1 da RSSSF), explicado no relatório.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/mtn-1.md`):
 

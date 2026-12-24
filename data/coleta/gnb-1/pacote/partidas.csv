@@ -601,33 +601,33 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1977-78-0117,1977/78,Fase única,,15,1978-03-05,,FC Quínara,Atlético de Bissorã,3,1,,,,,,,RSSSF,rsssf:gbis78:249,,
 1977-78-0118,1977/78,Fase única,,15,1978-03-05,,Os Balantas de Mansôa,Sporting da Guiné-Bissau,3,2,,,,,,,RSSSF,rsssf:gbis78:250,,
 1977-78-0119,1977/78,Fase única,,15,1978-03-05,,Nuno Tristão de Bula,Desportivo de Farim,2,0,,,,,,,RSSSF,rsssf:gbis78:251,,
-1977-78-0120,1977/78,Fase única,,15,1978-03-22,,Ajuda Sport Clube,Benfica de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis78:253,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
+1977-78-0120,1977/78,Fase única,,15,1978-03-22,,Ajuda Sport Clube,Benfica de Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis78:253,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
 1977-78-0121,1977/78,Fase única,,15,,,Mavegro FC,Estrela Negra de Bissau,,,,,emp,,,,RSSSF,rsssf:gbis78:255,,empate sem placar conhecido (a página diz só que foi empate)
-1977-78-0122,1977/78,Fase única,,15,,,FC Canchungo,Sporting de Bafatá,,,,,wo,,,,RSSSF,rsssf:gbis78:256,,vitória do FC Canchungo sem placar conhecido (a página diz só quem venceu)
+1977-78-0122,1977/78,Fase única,,15,,,FC Canchungo,Sporting de Bafatá,,,,,vit_m,,,,RSSSF,rsssf:gbis78:256,,vitória do FC Canchungo sem placar conhecido (a página diz só quem venceu)
 1977-78-0123,1977/78,Fase única,,16,1978-03-12,,Nuno Tristão de Bula,Desportivo de Gabú,1,1,,,,,,,RSSSF,rsssf:gbis78:260,,
 1977-78-0124,1977/78,Fase única,,16,1978-03-12,,FC Tombali,Desportivo de Farim,3,0,,,awd,,,,RSSSF,rsssf:gbis78:261,,decidido fora de campo; awarded 3-0; Desp. Farim dns
 1977-78-0125,1977/78,Fase única,,16,1978-03-12,,FC Quínara,Sporting da Guiné-Bissau,1,3,,,,,,,RSSSF,rsssf:gbis78:262,,
 1977-78-0126,1977/78,Fase única,,16,1978-03-12,,FC Canchungo,Atlético de Bissorã,0,0,,,,,,,RSSSF,rsssf:gbis78:263,,
 1977-78-0127,1977/78,Fase única,,16,1978-03-12,,Sporting de Bafatá,Estrela Negra de Bissau,2,2,,,,,,,RSSSF,rsssf:gbis78:264,,
 1977-78-0128,1977/78,Fase única,,16,1978-04-26,,Benfica de Bissau,Os Balantas de Mansôa,3,2,,,,,,,RSSSF,rsssf:gbis78:266,,
-1977-78-0129,1977/78,Fase única,,16,,,Mavegro FC,Estrela Negra de Bolama,,,,,wo,,,,RSSSF,rsssf:gbis78:268,,vitória do Mavegro FC sem placar conhecido (a página diz só quem venceu)
-1977-78-0130,1977/78,Fase única,,16,,,Ajuda Sport Clube,UDIB,,,,,wo,,,,RSSSF,rsssf:gbis78:269,,vitória do UDIB sem placar conhecido (a página diz só quem venceu)
+1977-78-0129,1977/78,Fase única,,16,,,Mavegro FC,Estrela Negra de Bolama,,,,,vit_m,,,,RSSSF,rsssf:gbis78:268,,vitória do Mavegro FC sem placar conhecido (a página diz só quem venceu)
+1977-78-0130,1977/78,Fase única,,16,,,Ajuda Sport Clube,UDIB,,,,,vit_v,,,,RSSSF,rsssf:gbis78:269,,vitória do UDIB sem placar conhecido (a página diz só quem venceu)
 1977-78-0131,1977/78,Fase única,,17,1978-03-19,,Estrela Negra de Bolama,Estrela Negra de Bissau,2,3,,,,,,,RSSSF,rsssf:gbis78:273,,
 1977-78-0132,1977/78,Fase única,,17,1978-03-19,,Desportivo de Gabú,FC Tombali,3,1,,,,,,,RSSSF,rsssf:gbis78:274,,
 1977-78-0133,1977/78,Fase única,,17,1978-03-19,,Desportivo de Farim,Ajuda Sport Clube,2,2,,,,,,,RSSSF,rsssf:gbis78:275,,
 1977-78-0134,1977/78,Fase única,,17,1978-03-19,,Atlético de Bissorã,Sporting de Bafatá,0,1,,,,,,,RSSSF,rsssf:gbis78:276,,
 1977-78-0135,1977/78,Fase única,,17,,,Mavegro FC,Nuno Tristão de Bula,,,,,emp,,,,RSSSF,rsssf:gbis78:278,,empate sem placar conhecido (a página diz só que foi empate)
-1977-78-0136,1977/78,Fase única,,17,,,Sporting da Guiné-Bissau,FC Canchungo,,,,,wo,,,,RSSSF,rsssf:gbis78:279,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
+1977-78-0136,1977/78,Fase única,,17,,,Sporting da Guiné-Bissau,FC Canchungo,,,,,vit_m,,,,RSSSF,rsssf:gbis78:279,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
 1977-78-0137,1977/78,Fase única,,17,1978-05-10,,UDIB,Os Balantas de Mansôa,3,2,,,,,,,RSSSF,rsssf:gbis78:281,,
 1977-78-0138,1977/78,Fase única,,17,1978-05-10,,Benfica de Bissau,FC Quínara,2,0,,,,,,,RSSSF,rsssf:gbis78:282,,
 1977-78-0139,1977/78,Fase única,,18,1978-03-26,,FC Tombali,Mavegro FC,1,0,,,,,,,RSSSF,rsssf:gbis78:285,,
-1977-78-0140,1977/78,Fase única,,18,1978-03-26,,FC Quínara,UDIB,,,,,wo,,,,RSSSF,rsssf:gbis78:286,,vitória do UDIB sem placar conhecido (a página diz só quem venceu)
-1977-78-0141,1977/78,Fase única,,18,1978-03-26,,FC Canchungo,Benfica de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis78:287,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
-1977-78-0142,1977/78,Fase única,,18,1978-03-26,,Nuno Tristão de Bula,Estrela Negra de Bolama,,,,,wo,,,,RSSSF,rsssf:gbis78:288,,vitória do Nuno Tristão de Bula sem placar conhecido (a página diz só quem venceu)
-1977-78-0143,1977/78,Fase única,,18,1978-03-26,,Ajuda Sport Clube,Desportivo de Gabú,,,,,wo,,,,RSSSF,rsssf:gbis78:289,,vitória do Ajuda Sport Clube sem placar conhecido (a página diz só quem venceu)
-1977-78-0144,1977/78,Fase única,,18,1978-03-26,,Os Balantas de Mansôa,Desportivo de Farim,,,,,wo,,,,RSSSF,rsssf:gbis78:290,,vitória do Os Balantas de Mansôa sem placar conhecido (a página diz só quem venceu)
-1977-78-0145,1977/78,Fase única,,18,1978-03-26,,Estrela Negra de Bissau,Atlético de Bissorã,,,,,wo,,,,RSSSF,rsssf:gbis78:291,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu)
-1977-78-0146,1977/78,Fase única,,18,1978-03-26,,Sporting de Bafatá,Sporting da Guiné-Bissau,,,,,wo,,,,RSSSF,rsssf:gbis78:292,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
+1977-78-0140,1977/78,Fase única,,18,1978-03-26,,FC Quínara,UDIB,,,,,vit_v,,,,RSSSF,rsssf:gbis78:286,,vitória do UDIB sem placar conhecido (a página diz só quem venceu)
+1977-78-0141,1977/78,Fase única,,18,1978-03-26,,FC Canchungo,Benfica de Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis78:287,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
+1977-78-0142,1977/78,Fase única,,18,1978-03-26,,Nuno Tristão de Bula,Estrela Negra de Bolama,,,,,vit_m,,,,RSSSF,rsssf:gbis78:288,,vitória do Nuno Tristão de Bula sem placar conhecido (a página diz só quem venceu)
+1977-78-0143,1977/78,Fase única,,18,1978-03-26,,Ajuda Sport Clube,Desportivo de Gabú,,,,,vit_m,,,,RSSSF,rsssf:gbis78:289,,vitória do Ajuda Sport Clube sem placar conhecido (a página diz só quem venceu)
+1977-78-0144,1977/78,Fase única,,18,1978-03-26,,Os Balantas de Mansôa,Desportivo de Farim,,,,,vit_m,,,,RSSSF,rsssf:gbis78:290,,vitória do Os Balantas de Mansôa sem placar conhecido (a página diz só quem venceu)
+1977-78-0145,1977/78,Fase única,,18,1978-03-26,,Estrela Negra de Bissau,Atlético de Bissorã,,,,,vit_m,,,,RSSSF,rsssf:gbis78:291,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu)
+1977-78-0146,1977/78,Fase única,,18,1978-03-26,,Sporting de Bafatá,Sporting da Guiné-Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis78:292,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
 1977-78-0147,1977/78,Fase única,,19,1978-04-01,,Estrela Negra de Bissau,Nuno Tristão de Bula,3,0,,,,,,,RSSSF,rsssf:gbis78:296,,
 1977-78-0148,1977/78,Fase única,,19,1978-04-01,,Mavegro FC,Ajuda Sport Clube,5,3,,,,,,,RSSSF,rsssf:gbis78:297,,
 1977-78-0149,1977/78,Fase única,,19,1978-04-02,,UDIB,FC Canchungo,0,1,,,,,,,RSSSF,rsssf:gbis78:299,,
@@ -639,9 +639,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1977-78-0155,1977/78,Fase única,,20,1978-04-08,,Ajuda Sport Clube,Estrela Negra de Bolama,2,4,,,,,,,RSSSF,rsssf:gbis78:309,,
 1977-78-0156,1977/78,Fase única,,20,1978-04-09,,Os Balantas de Mansôa,Mavegro FC,,,,,emp,,,,RSSSF,rsssf:gbis78:311,,empate sem placar conhecido (a página diz só que foi empate)
 1977-78-0157,1977/78,Fase única,,20,1978-04-09,,FC Tombali,Nuno Tristão de Bula,3,0,,,awd,,,,RSSSF,rsssf:gbis78:312,,decidido fora de campo; awarded 3-0; Bula dns
-1977-78-0158,1977/78,Fase única,,20,1978-04-09,,FC Quínara,Desportivo de Gabú,,,,,wo,,,,RSSSF,rsssf:gbis78:313,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
-1977-78-0159,1977/78,Fase única,,20,1978-04-09,,FC Canchungo,Desportivo de Farim,,,,,wo,,,,RSSSF,rsssf:gbis78:314,,vitória do FC Canchungo sem placar conhecido (a página diz só quem venceu)
-1977-78-0160,1977/78,Fase única,,20,,,Sporting da Guiné-Bissau,Estrela Negra de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis78:316,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
+1977-78-0158,1977/78,Fase única,,20,1978-04-09,,FC Quínara,Desportivo de Gabú,,,,,vit_v,,,,RSSSF,rsssf:gbis78:313,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
+1977-78-0159,1977/78,Fase única,,20,1978-04-09,,FC Canchungo,Desportivo de Farim,,,,,vit_m,,,,RSSSF,rsssf:gbis78:314,,vitória do FC Canchungo sem placar conhecido (a página diz só quem venceu)
+1977-78-0160,1977/78,Fase única,,20,,,Sporting da Guiné-Bissau,Estrela Negra de Bissau,,,,,vit_m,,,,RSSSF,rsssf:gbis78:316,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
 1977-78-0161,1977/78,Fase única,,20,1978-05-24,,Sporting de Bafatá,UDIB,1,4,,,,,,,RSSSF,rsssf:gbis78:318,,
 1977-78-0162,1977/78,Fase única,,20,1978-05-24,,Atlético de Bissorã,Benfica de Bissau,0,2,,,,,,,RSSSF,rsssf:gbis78:319,,
 1977-78-0163,1977/78,Fase única,,21,1978-04-16,,UDIB,Atlético de Bissorã,1,0,,,,,,,RSSSF,rsssf:gbis78:323,,
@@ -740,10 +740,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1978-79-0022,1978/79,Fase única,,3,1978-10-29,,Estrela Negra de Bolama,Benfica de Bissau,1,3,,,,,,,RSSSF,rsssf:gbis79:103,,
 1978-79-0023,1978/79,Fase única,,3,1978-10-29,,FC Tombali,FC Canchungo,3,0,,,awd,,,,RSSSF,rsssf:gbis79:104,,decidido fora de campo; awarded 3-0; FC Canchungo dns
 1978-79-0024,1978/79,Fase única,,3,1978-10-29,,Desportivo de Farim,Nuno Tristão de Bula,2,1,,,,,,,RSSSF,rsssf:gbis79:105,,
-1978-79-0025,1978/79,Fase única,,3,1978-10-29,,Sporting de Bafatá,Desportivo de Gabú,,,,,wo,,,,RSSSF,rsssf:gbis79:106,,vitória do Sporting de Bafatá sem placar conhecido (a página diz só quem venceu); 2-1 or 2-0
+1978-79-0025,1978/79,Fase única,,3,1978-10-29,,Sporting de Bafatá,Desportivo de Gabú,,,,,vit_m,,,,RSSSF,rsssf:gbis79:106,,vitória do Sporting de Bafatá sem placar conhecido (a página diz só quem venceu); 2-1 or 2-0
 1978-79-0026,1978/79,Fase única,,3,1978-10-29,,Atlético de Bissorã,Os Balantas de Mansôa,1,4,,,,,,,RSSSF,rsssf:gbis79:107,,
 1978-79-0027,1978/79,Fase única,,3,1978-10-29,,Ajuda Sport Clube,FC Quínara,2,1,,,,,,,RSSSF,rsssf:gbis79:108,,
-1978-79-0028,1978/79,Fase única,,4,1978-11-04,,Benfica de Bissau,Estrela Negra de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis79:112,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu)
+1978-79-0028,1978/79,Fase única,,4,1978-11-04,,Benfica de Bissau,Estrela Negra de Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis79:112,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu)
 1978-79-0029,1978/79,Fase única,,5,1978-11-11,,Mavegro FC,Benfica de Bissau,2,3,,,,,,,RSSSF,rsssf:gbis79:122,,
 1978-79-0030,1978/79,Fase única,,5,1978-11-11,,Estrela Negra de Bissau,FC Canchungo,0,2,,,,,,,RSSSF,rsssf:gbis79:123,,
 1978-79-0031,1978/79,Fase única,,5,1978-11-12,,Sporting da Guiné-Bissau,FC Quínara,2,1,,,,,,,RSSSF,rsssf:gbis79:125,,
@@ -757,9 +757,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1978-79-0039,1978/79,Fase única,,6,1978-11-19,,Os Balantas de Mansôa,Sporting da Guiné-Bissau,2,1,,,,,,,RSSSF,rsssf:gbis79:142,,
 1978-79-0040,1978/79,Fase única,,8,,,UDIB,Mavegro FC,1,2,,,,,,,RSSSF,rsssf:gbis79:157,,
 1978-79-0041,1978/79,Fase única,,9,,,Benfica de Bissau,UDIB,1,2,,,,,,,RSSSF,rsssf:gbis79:166,,
-1978-79-0042,1978/79,Fase única,,9,,,Mavegro FC,Desportivo de Gabú,,,,,wo,,,,RSSSF,rsssf:gbis79:167,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
+1978-79-0042,1978/79,Fase única,,9,,,Mavegro FC,Desportivo de Gabú,,,,,vit_v,,,,RSSSF,rsssf:gbis79:167,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
 1978-79-0043,1978/79,Fase única,,9,,,Desportivo de Farim,Sporting de Bafatá,2,3,,,,,,,RSSSF,rsssf:gbis79:171,,
-1978-79-0044,1978/79,Fase única,,10,,,FC Quínara,Mavegro FC,,,,,wo,,,,RSSSF,rsssf:gbis79:178,,vitória do FC Quínara sem placar conhecido (a página diz só quem venceu)
+1978-79-0044,1978/79,Fase única,,10,,,FC Quínara,Mavegro FC,,,,,vit_m,,,,RSSSF,rsssf:gbis79:178,,vitória do FC Quínara sem placar conhecido (a página diz só quem venceu)
 1978-79-0045,1978/79,Fase única,,10,,,Os Balantas de Mansôa,Estrela Negra de Bissau,1,0,,,,,,,RSSSF,rsssf:gbis79:179,,
 1978-79-0046,1978/79,Fase única,,11,1979-01-20,,Benfica de Bissau,FC Quínara,4,1,,,,,,,RSSSF,rsssf:gbis79:186,,
 1978-79-0047,1978/79,Fase única,,11,1979-01-20,,Mavegro FC,Os Balantas de Mansôa,0,4,,,,,,,RSSSF,rsssf:gbis79:187,,
@@ -817,30 +817,30 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1978-79-0099,1978/79,Fase única,,17,1979-03-18,,Os Balantas de Mansôa,FC Quínara,2,0,,,,,,,RSSSF,rsssf:gbis79:303,,
 1978-79-0100,1978/79,Fase única,,17,1979-03-18,,Desportivo de Farim,FC Canchungo,1,0,,,,,,,RSSSF,rsssf:gbis79:304,,
 1978-79-0101,1978/79,Fase única,,17,1979-03-18,,Atlético de Bissorã,Estrela Negra de Bissau,0,2,,,,,,,RSSSF,rsssf:gbis79:305,,
-1978-79-0102,1978/79,Fase única,,18,1979-03-24,,Mavegro FC,Estrela Negra de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis79:327,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu)
-1978-79-0103,1978/79,Fase única,,18,1979-03-24,,UDIB,Sporting da Guiné-Bissau,,,,,wo,,,,RSSSF,rsssf:gbis79:328,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
+1978-79-0102,1978/79,Fase única,,18,1979-03-24,,Mavegro FC,Estrela Negra de Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis79:327,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu)
+1978-79-0103,1978/79,Fase única,,18,1979-03-24,,UDIB,Sporting da Guiné-Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis79:328,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
 1978-79-0104,1978/79,Fase única,,18,1979-03-24,,Benfica de Bissau,Estrela Negra de Bolama,,,,,emp,,,,RSSSF,rsssf:gbis79:329,,empate sem placar conhecido (a página diz só que foi empate)
 1978-79-0105,1978/79,Fase única,,18,1979-03-24,,FC Canchungo,FC Tombali,,,,,emp,,,,RSSSF,rsssf:gbis79:330,,empate sem placar conhecido (a página diz só que foi empate)
 1978-79-0106,1978/79,Fase única,,18,1979-03-24,,Nuno Tristão de Bula,Desportivo de Farim,,,,,emp,,,,RSSSF,rsssf:gbis79:331,,empate sem placar conhecido (a página diz só que foi empate)
-1978-79-0107,1978/79,Fase única,,18,1979-03-24,,Desportivo de Gabú,Sporting de Bafatá,,,,,wo,,,,RSSSF,rsssf:gbis79:332,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
-1978-79-0108,1978/79,Fase única,,18,1979-03-24,,Os Balantas de Mansôa,Atlético de Bissorã,,,,,wo,,,,RSSSF,rsssf:gbis79:333,,vitória do Os Balantas de Mansôa sem placar conhecido (a página diz só quem venceu)
-1978-79-0109,1978/79,Fase única,,18,1979-03-24,,FC Quínara,Ajuda Sport Clube,,,,,wo,,,,RSSSF,rsssf:gbis79:334,,vitória do FC Quínara sem placar conhecido (a página diz só quem venceu)
-1978-79-0110,1978/79,Fase única,,19,1979-04-01,,Atlético de Bissorã,Mavegro FC,,,,,wo,,,,RSSSF,rsssf:gbis79:337,,vitória do Atlético de Bissorã sem placar conhecido (a página diz só quem venceu)
-1978-79-0111,1978/79,Fase única,,19,1979-04-01,,Estrela Negra de Bissau,Benfica de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis79:338,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu)
-1978-79-0112,1978/79,Fase única,,19,1979-04-01,,Estrela Negra de Bolama,FC Canchungo,,,,,wo,,,,RSSSF,rsssf:gbis79:339,,vitória do Estrela Negra de Bolama sem placar conhecido (a página diz só quem venceu)
-1978-79-0113,1978/79,Fase única,,19,1979-04-01,,FC Tombali,Nuno Tristão de Bula,,,,,wo,,,,RSSSF,rsssf:gbis79:340,,vitória do FC Tombali sem placar conhecido (a página diz só quem venceu)
-1978-79-0114,1978/79,Fase única,,19,1979-04-01,,Desportivo de Farim,UDIB,,,,,wo,,,,RSSSF,rsssf:gbis79:341,,vitória do Desportivo de Farim sem placar conhecido (a página diz só quem venceu)
+1978-79-0107,1978/79,Fase única,,18,1979-03-24,,Desportivo de Gabú,Sporting de Bafatá,,,,,vit_m,,,,RSSSF,rsssf:gbis79:332,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
+1978-79-0108,1978/79,Fase única,,18,1979-03-24,,Os Balantas de Mansôa,Atlético de Bissorã,,,,,vit_m,,,,RSSSF,rsssf:gbis79:333,,vitória do Os Balantas de Mansôa sem placar conhecido (a página diz só quem venceu)
+1978-79-0109,1978/79,Fase única,,18,1979-03-24,,FC Quínara,Ajuda Sport Clube,,,,,vit_m,,,,RSSSF,rsssf:gbis79:334,,vitória do FC Quínara sem placar conhecido (a página diz só quem venceu)
+1978-79-0110,1978/79,Fase única,,19,1979-04-01,,Atlético de Bissorã,Mavegro FC,,,,,vit_m,,,,RSSSF,rsssf:gbis79:337,,vitória do Atlético de Bissorã sem placar conhecido (a página diz só quem venceu)
+1978-79-0111,1978/79,Fase única,,19,1979-04-01,,Estrela Negra de Bissau,Benfica de Bissau,,,,,vit_m,,,,RSSSF,rsssf:gbis79:338,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu)
+1978-79-0112,1978/79,Fase única,,19,1979-04-01,,Estrela Negra de Bolama,FC Canchungo,,,,,vit_m,,,,RSSSF,rsssf:gbis79:339,,vitória do Estrela Negra de Bolama sem placar conhecido (a página diz só quem venceu)
+1978-79-0113,1978/79,Fase única,,19,1979-04-01,,FC Tombali,Nuno Tristão de Bula,,,,,vit_m,,,,RSSSF,rsssf:gbis79:340,,vitória do FC Tombali sem placar conhecido (a página diz só quem venceu)
+1978-79-0114,1978/79,Fase única,,19,1979-04-01,,Desportivo de Farim,UDIB,,,,,vit_m,,,,RSSSF,rsssf:gbis79:341,,vitória do Desportivo de Farim sem placar conhecido (a página diz só quem venceu)
 1978-79-0115,1978/79,Fase única,,19,1979-04-01,,Sporting da Guiné-Bissau,Desportivo de Gabú,0,1,,,,,,,RSSSF,rsssf:gbis79:342,,
 1978-79-0116,1978/79,Fase única,,19,1979-04-01,,Sporting de Bafatá,FC Quínara,,,,,emp,,,,RSSSF,rsssf:gbis79:343,,empate sem placar conhecido (a página diz só que foi empate)
-1978-79-0117,1978/79,Fase única,,19,1979-04-01,,Ajuda Sport Clube,Os Balantas de Mansôa,,,,,wo,,,,RSSSF,rsssf:gbis79:344,,vitória do Ajuda Sport Clube sem placar conhecido (a página diz só quem venceu)
-1978-79-0118,1978/79,Fase única,,20,1979-04-07,,Benfica de Bissau,Mavegro FC,,,,,wo,,,,RSSSF,rsssf:gbis79:347,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
+1978-79-0117,1978/79,Fase única,,19,1979-04-01,,Ajuda Sport Clube,Os Balantas de Mansôa,,,,,vit_m,,,,RSSSF,rsssf:gbis79:344,,vitória do Ajuda Sport Clube sem placar conhecido (a página diz só quem venceu)
+1978-79-0118,1978/79,Fase única,,20,1979-04-07,,Benfica de Bissau,Mavegro FC,,,,,vit_m,,,,RSSSF,rsssf:gbis79:347,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
 1978-79-0119,1978/79,Fase única,,20,1979-04-07,,FC Canchungo,Estrela Negra de Bissau,,,,,emp,,,,RSSSF,rsssf:gbis79:348,,empate sem placar conhecido (a página diz só que foi empate)
-1978-79-0120,1978/79,Fase única,,20,1979-04-07,,FC Quínara,Sporting da Guiné-Bissau,,,,,wo,,,,RSSSF,rsssf:gbis79:349,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
-1978-79-0121,1978/79,Fase única,,20,1979-04-07,,Nuno Tristão de Bula,Estrela Negra de Bolama,,,,,wo,,,,RSSSF,rsssf:gbis79:350,,vitória do Nuno Tristão de Bula sem placar conhecido (a página diz só quem venceu)
-1978-79-0122,1978/79,Fase única,,20,1979-04-07,,UDIB,FC Tombali,,,,,wo,,,,RSSSF,rsssf:gbis79:351,,vitória do FC Tombali sem placar conhecido (a página diz só quem venceu)
-1978-79-0123,1978/79,Fase única,,20,1979-04-07,,Desportivo de Gabú,Desportivo de Farim,,,,,wo,,,,RSSSF,rsssf:gbis79:352,,vitória do Desportivo de Farim sem placar conhecido (a página diz só quem venceu)
+1978-79-0120,1978/79,Fase única,,20,1979-04-07,,FC Quínara,Sporting da Guiné-Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis79:349,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
+1978-79-0121,1978/79,Fase única,,20,1979-04-07,,Nuno Tristão de Bula,Estrela Negra de Bolama,,,,,vit_m,,,,RSSSF,rsssf:gbis79:350,,vitória do Nuno Tristão de Bula sem placar conhecido (a página diz só quem venceu)
+1978-79-0122,1978/79,Fase única,,20,1979-04-07,,UDIB,FC Tombali,,,,,vit_v,,,,RSSSF,rsssf:gbis79:351,,vitória do FC Tombali sem placar conhecido (a página diz só quem venceu)
+1978-79-0123,1978/79,Fase única,,20,1979-04-07,,Desportivo de Gabú,Desportivo de Farim,,,,,vit_v,,,,RSSSF,rsssf:gbis79:352,,vitória do Desportivo de Farim sem placar conhecido (a página diz só quem venceu)
 1978-79-0124,1978/79,Fase única,,20,1979-04-07,,Os Balantas de Mansôa,Sporting de Bafatá,,,,,emp,,,,RSSSF,rsssf:gbis79:353,,empate sem placar conhecido (a página diz só que foi empate)
-1978-79-0125,1978/79,Fase única,,20,1979-04-07,,Ajuda Sport Clube,Atlético de Bissorã,,,,,wo,,,,RSSSF,rsssf:gbis79:354,,vitória do Ajuda Sport Clube sem placar conhecido (a página diz só quem venceu)
+1978-79-0125,1978/79,Fase única,,20,1979-04-07,,Ajuda Sport Clube,Atlético de Bissorã,,,,,vit_m,,,,RSSSF,rsssf:gbis79:354,,vitória do Ajuda Sport Clube sem placar conhecido (a página diz só quem venceu)
 1978-79-0126,1978/79,Fase única,,21,1979-04-14,,Mavegro FC,FC Canchungo,1,2,,,,,,,RSSSF,rsssf:gbis79:358,,
 1978-79-0127,1978/79,Fase única,,21,1979-04-15,,Estrela Negra de Bissau,Nuno Tristão de Bula,3,1,,,,,,,RSSSF,rsssf:gbis79:360,,
 1978-79-0128,1978/79,Fase única,,21,1979-04-15,,Atlético de Bissorã,Benfica de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis79:361,,
@@ -2557,13 +2557,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1986-87-0051,1986/87,Primeira fase,B,12,1987-04-18,,Desportivo de Gabú,Nuno Tristão de Bula,3,1,,,,,,,RSSSF,rsssf:gbis87:237,,
 1986-87-0052,1986/87,Primeira fase,B,12,1987-04-18,,Desportivo de Farim,Ajuda Sport Clube,2,1,,,,,,,RSSSF,rsssf:gbis87:238,,
 1986-87-0053,1986/87,Primeira fase,B,12,1987-04-18,,Mavegro FC,Sporting da Guiné-Bissau,0,3,,,,,,,RSSSF,rsssf:gbis87:239,,
-1986-87-0054,1986/87,Primeira fase,A,13,1987-04-25,,UDIB,Estrela Negra de Bolama,,,,,wo,,,,RSSSF,rsssf:gbis87:269,,vitória do UDIB sem placar conhecido (a página diz só quem venceu)
-1986-87-0055,1986/87,Primeira fase,A,13,1987-04-25,,FC Tombali,Atlético de Bissorã,,,,,wo,,,,RSSSF,rsssf:gbis87:270,,vitória do FC Tombali sem placar conhecido (a página diz só quem venceu)
+1986-87-0054,1986/87,Primeira fase,A,13,1987-04-25,,UDIB,Estrela Negra de Bolama,,,,,vit_m,,,,RSSSF,rsssf:gbis87:269,,vitória do UDIB sem placar conhecido (a página diz só quem venceu)
+1986-87-0055,1986/87,Primeira fase,A,13,1987-04-25,,FC Tombali,Atlético de Bissorã,,,,,vit_m,,,,RSSSF,rsssf:gbis87:270,,vitória do FC Tombali sem placar conhecido (a página diz só quem venceu)
 1986-87-0056,1986/87,Primeira fase,A,13,1987-04-25,,Os Balantas de Mansôa,Estrela Negra de Bissau,0,0,,,,,,,RSSSF,rsssf:gbis87:271,,
 1986-87-0057,1986/87,Primeira fase,A,13,1987-04-25,,Benfica de Bissau,FC Quínara,3,0,,,,,,,RSSSF,rsssf:gbis87:272,,
 1986-87-0058,1986/87,Primeira fase,B,13,1987-04-26,,Sporting de Bafatá,Desportivo de Gabú,1,0,,,,,,,RSSSF,rsssf:gbis87:274,,
-1986-87-0059,1986/87,Primeira fase,B,13,1987-04-26,,Ajuda Sport Clube,Sporting da Guiné-Bissau,,,,,wo,,,,RSSSF,rsssf:gbis87:275,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
-1986-87-0060,1986/87,Primeira fase,B,13,1987-04-26,,Nuno Tristão de Bula,Desportivo de Farim,,,,,wo,,,,RSSSF,rsssf:gbis87:276,,vitória do Desportivo de Farim sem placar conhecido (a página diz só quem venceu)
+1986-87-0059,1986/87,Primeira fase,B,13,1987-04-26,,Ajuda Sport Clube,Sporting da Guiné-Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis87:275,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
+1986-87-0060,1986/87,Primeira fase,B,13,1987-04-26,,Nuno Tristão de Bula,Desportivo de Farim,,,,,vit_v,,,,RSSSF,rsssf:gbis87:276,,vitória do Desportivo de Farim sem placar conhecido (a página diz só quem venceu)
 1986-87-0061,1986/87,Primeira fase,A,14,1987-05-09,,FC Quínara,Os Balantas de Mansôa,3,0,,,,,,,RSSSF,rsssf:gbis87:282,,
 1986-87-0062,1986/87,Primeira fase,A,14,1987-05-09,,UDIB,Estrela Negra de Bissau,2,1,,,,,,,RSSSF,rsssf:gbis87:283,,
 1986-87-0063,1986/87,Primeira fase,A,14,1987-05-10,,Atlético de Bissorã,Estrela Negra de Bolama,3,0,,,,,,,RSSSF,rsssf:gbis87:285,,
@@ -2583,41 +2583,41 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1987-88-0008,1987/88,Fase única,,2,1987-10-31,,Sporting da Guiné-Bissau,UDIB,0,2,,,,,,,RSSSF,rsssf:gbis88:67,,
 1987-88-0009,1987/88,Fase única,,2,1987-11-01,,Benfica de Bissau,Sporting de Bafatá,1,3,,,,,,,RSSSF,rsssf:gbis88:69,,
 1987-88-0010,1987/88,Fase única,,2,1987-11-01,,Nuno Tristão de Bula,Atlético de Bissorã,2,1,,,,,,,RSSSF,rsssf:gbis88:70,,
-1987-88-0011,1987/88,Fase única,,3,,,Estrela Negra de Bissau,Sporting da Guiné-Bissau,,,,,wo,,,,RSSSF,rsssf:gbis88:86,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu)
-1987-88-0012,1987/88,Fase única,,3,,,UDIB,Nuno Tristão de Bula,,,,,wo,,,,RSSSF,rsssf:gbis88:87,,vitória do UDIB sem placar conhecido (a página diz só quem venceu)
-1987-88-0013,1987/88,Fase única,,3,,,Atlético de Bissorã,FC Tombali,,,,,wo,,,,RSSSF,rsssf:gbis88:88,,vitória do Atlético de Bissorã sem placar conhecido (a página diz só quem venceu)
-1987-88-0014,1987/88,Fase única,,3,,,Desportivo de Farim,Benfica de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis88:89,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
-1987-88-0015,1987/88,Fase única,,3,,,Desportivo de Gabú,Sporting de Bafatá,,,,,wo,,,,RSSSF,rsssf:gbis88:90,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
+1987-88-0011,1987/88,Fase única,,3,,,Estrela Negra de Bissau,Sporting da Guiné-Bissau,,,,,vit_m,,,,RSSSF,rsssf:gbis88:86,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu)
+1987-88-0012,1987/88,Fase única,,3,,,UDIB,Nuno Tristão de Bula,,,,,vit_m,,,,RSSSF,rsssf:gbis88:87,,vitória do UDIB sem placar conhecido (a página diz só quem venceu)
+1987-88-0013,1987/88,Fase única,,3,,,Atlético de Bissorã,FC Tombali,,,,,vit_m,,,,RSSSF,rsssf:gbis88:88,,vitória do Atlético de Bissorã sem placar conhecido (a página diz só quem venceu)
+1987-88-0014,1987/88,Fase única,,3,,,Desportivo de Farim,Benfica de Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis88:89,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
+1987-88-0015,1987/88,Fase única,,3,,,Desportivo de Gabú,Sporting de Bafatá,,,,,vit_m,,,,RSSSF,rsssf:gbis88:90,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
 1987-88-0016,1987/88,Fase única,,4,,,Nuno Tristão de Bula,Estrela Negra de Bissau,,,,,emp,,,,RSSSF,rsssf:gbis88:93,,empate sem placar conhecido (a página diz só que foi empate)
-1987-88-0017,1987/88,Fase única,,4,,,FC Tombali,UDIB,,,,,wo,,,,RSSSF,rsssf:gbis88:94,,vitória do UDIB sem placar conhecido (a página diz só quem venceu)
+1987-88-0017,1987/88,Fase única,,4,,,FC Tombali,UDIB,,,,,vit_v,,,,RSSSF,rsssf:gbis88:94,,vitória do UDIB sem placar conhecido (a página diz só quem venceu)
 1987-88-0018,1987/88,Fase única,,4,,,Benfica de Bissau,Atlético de Bissorã,0,0,,,,,,,RSSSF,rsssf:gbis88:95,,
-1987-88-0019,1987/88,Fase única,,4,,,Sporting de Bafatá,Desportivo de Farim,,,,,wo,,,,RSSSF,rsssf:gbis88:96,,vitória do Sporting de Bafatá sem placar conhecido (a página diz só quem venceu)
+1987-88-0019,1987/88,Fase única,,4,,,Sporting de Bafatá,Desportivo de Farim,,,,,vit_m,,,,RSSSF,rsssf:gbis88:96,,vitória do Sporting de Bafatá sem placar conhecido (a página diz só quem venceu)
 1987-88-0020,1987/88,Fase única,,4,,,Sporting da Guiné-Bissau,Desportivo de Gabú,4,1,,,,,,,RSSSF,rsssf:gbis88:97,,Desp. Gabú protest; later result stood
 1987-88-0021,1987/88,Fase única,,5,1988-01-09,,Sporting da Guiné-Bissau,Nuno Tristão de Bula,0,2,,,,,,,RSSSF,rsssf:gbis88:101,,
 1987-88-0022,1987/88,Fase única,,5,1988-01-09,,Estrela Negra de Bissau,FC Tombali,1,2,,,,,,,RSSSF,rsssf:gbis88:102,,
 1987-88-0023,1987/88,Fase única,,5,1988-01-10,,UDIB,Benfica de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis88:104,,
 1987-88-0024,1987/88,Fase única,,5,1988-01-10,,Atlético de Bissorã,Sporting de Bafatá,0,3,,,,,,,RSSSF,rsssf:gbis88:105,,
-1987-88-0025,1987/88,Fase única,,5,,,Desportivo de Gabú,Desportivo de Farim,,,,,wo,,,,RSSSF,rsssf:gbis88:107,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
+1987-88-0025,1987/88,Fase única,,5,,,Desportivo de Gabú,Desportivo de Farim,,,,,vit_m,,,,RSSSF,rsssf:gbis88:107,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
 1987-88-0026,1987/88,Fase única,,6,1988-01-17,,Nuno Tristão de Bula,Desportivo de Gabú,0,0,,,,,,,RSSSF,rsssf:gbis88:110,,
 1987-88-0027,1987/88,Fase única,,6,1988-01-17,,FC Tombali,Sporting da Guiné-Bissau,1,2,,,,,,,RSSSF,rsssf:gbis88:111,,
 1987-88-0028,1987/88,Fase única,,6,1988-01-17,,Benfica de Bissau,Estrela Negra de Bissau,3,0,,,,,,,RSSSF,rsssf:gbis88:112,,
 1987-88-0029,1987/88,Fase única,,6,1988-01-17,,Sporting de Bafatá,UDIB,0,0,,,,,,,RSSSF,rsssf:gbis88:113,,
 1987-88-0030,1987/88,Fase única,,6,1988-01-17,,Desportivo de Farim,Atlético de Bissorã,3,2,,,,,,,RSSSF,rsssf:gbis88:114,,
 1987-88-0031,1987/88,Fase única,,7,,,Nuno Tristão de Bula,FC Tombali,,,,,emp,,,,RSSSF,rsssf:gbis88:130,,empate sem placar conhecido (a página diz só que foi empate)
-1987-88-0032,1987/88,Fase única,,7,,,Sporting da Guiné-Bissau,Benfica de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis88:131,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
-1987-88-0033,1987/88,Fase única,,7,,,Estrela Negra de Bissau,Sporting de Bafatá,,,,,wo,,,,RSSSF,rsssf:gbis88:132,,vitória do Sporting de Bafatá sem placar conhecido (a página diz só quem venceu)
-1987-88-0034,1987/88,Fase única,,7,,,UDIB,Desportivo de Farim,,,,,wo,,,,RSSSF,rsssf:gbis88:133,,vitória do UDIB sem placar conhecido (a página diz só quem venceu)
-1987-88-0035,1987/88,Fase única,,7,,,Desportivo de Gabú,Atlético de Bissorã,,,,,wo,,,,RSSSF,rsssf:gbis88:134,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
-1987-88-0036,1987/88,Fase única,,8,,,Desportivo de Gabú,FC Tombali,,,,,wo,,,,RSSSF,rsssf:gbis88:137,,vitória do FC Tombali sem placar conhecido (a página diz só quem venceu)
-1987-88-0037,1987/88,Fase única,,8,,,Benfica de Bissau,Nuno Tristão de Bula,,,,,wo,,,,RSSSF,rsssf:gbis88:138,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
+1987-88-0032,1987/88,Fase única,,7,,,Sporting da Guiné-Bissau,Benfica de Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis88:131,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
+1987-88-0033,1987/88,Fase única,,7,,,Estrela Negra de Bissau,Sporting de Bafatá,,,,,vit_v,,,,RSSSF,rsssf:gbis88:132,,vitória do Sporting de Bafatá sem placar conhecido (a página diz só quem venceu)
+1987-88-0034,1987/88,Fase única,,7,,,UDIB,Desportivo de Farim,,,,,vit_m,,,,RSSSF,rsssf:gbis88:133,,vitória do UDIB sem placar conhecido (a página diz só quem venceu)
+1987-88-0035,1987/88,Fase única,,7,,,Desportivo de Gabú,Atlético de Bissorã,,,,,vit_m,,,,RSSSF,rsssf:gbis88:134,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
+1987-88-0036,1987/88,Fase única,,8,,,Desportivo de Gabú,FC Tombali,,,,,vit_v,,,,RSSSF,rsssf:gbis88:137,,vitória do FC Tombali sem placar conhecido (a página diz só quem venceu)
+1987-88-0037,1987/88,Fase única,,8,,,Benfica de Bissau,Nuno Tristão de Bula,,,,,vit_m,,,,RSSSF,rsssf:gbis88:138,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
 1987-88-0038,1987/88,Fase única,,8,,,Sporting de Bafatá,Sporting da Guiné-Bissau,,,,,emp,,,,RSSSF,rsssf:gbis88:139,,empate sem placar conhecido (a página diz só que foi empate)
-1987-88-0039,1987/88,Fase única,,8,,,Desportivo de Farim,Estrela Negra de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis88:140,,vitória do Desportivo de Farim sem placar conhecido (a página diz só quem venceu)
-1987-88-0040,1987/88,Fase única,,8,,,Atlético de Bissorã,UDIB,,,,,wo,,,,RSSSF,rsssf:gbis88:141,,vitória do UDIB sem placar conhecido (a página diz só quem venceu)
-1987-88-0041,1987/88,Fase única,,9,,,FC Tombali,Benfica de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis88:144,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
-1987-88-0042,1987/88,Fase única,,9,,,Nuno Tristão de Bula,Sporting de Bafatá,,,,,wo,,,,RSSSF,rsssf:gbis88:145,,vitória do Sporting de Bafatá sem placar conhecido (a página diz só quem venceu)
-1987-88-0043,1987/88,Fase única,,9,,,Sporting da Guiné-Bissau,Desportivo de Farim,,,,,wo,,,,RSSSF,rsssf:gbis88:146,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
-1987-88-0044,1987/88,Fase única,,9,,,Estrela Negra de Bissau,Atlético de Bissorã,,,,,wo,,,,RSSSF,rsssf:gbis88:147,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu)
-1987-88-0045,1987/88,Fase única,,9,,,UDIB,Desportivo de Gabú,,,,,wo,,,,RSSSF,rsssf:gbis88:148,,vitória do UDIB sem placar conhecido (a página diz só quem venceu)
+1987-88-0039,1987/88,Fase única,,8,,,Desportivo de Farim,Estrela Negra de Bissau,,,,,vit_m,,,,RSSSF,rsssf:gbis88:140,,vitória do Desportivo de Farim sem placar conhecido (a página diz só quem venceu)
+1987-88-0040,1987/88,Fase única,,8,,,Atlético de Bissorã,UDIB,,,,,vit_v,,,,RSSSF,rsssf:gbis88:141,,vitória do UDIB sem placar conhecido (a página diz só quem venceu)
+1987-88-0041,1987/88,Fase única,,9,,,FC Tombali,Benfica de Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis88:144,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
+1987-88-0042,1987/88,Fase única,,9,,,Nuno Tristão de Bula,Sporting de Bafatá,,,,,vit_v,,,,RSSSF,rsssf:gbis88:145,,vitória do Sporting de Bafatá sem placar conhecido (a página diz só quem venceu)
+1987-88-0043,1987/88,Fase única,,9,,,Sporting da Guiné-Bissau,Desportivo de Farim,,,,,vit_m,,,,RSSSF,rsssf:gbis88:146,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
+1987-88-0044,1987/88,Fase única,,9,,,Estrela Negra de Bissau,Atlético de Bissorã,,,,,vit_m,,,,RSSSF,rsssf:gbis88:147,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu)
+1987-88-0045,1987/88,Fase única,,9,,,UDIB,Desportivo de Gabú,,,,,vit_m,,,,RSSSF,rsssf:gbis88:148,,vitória do UDIB sem placar conhecido (a página diz só quem venceu)
 1987-88-0046,1987/88,Fase única,,10,1988-02-21,,FC Tombali,Sporting de Bafatá,2,1,,,,,,,RSSSF,rsssf:gbis88:152,,
 1987-88-0047,1987/88,Fase única,,10,1988-02-21,,Estrela Negra de Bissau,UDIB,2,1,,,,,,,RSSSF,rsssf:gbis88:153,,
 1987-88-0048,1987/88,Fase única,,10,1988-02-22,,Sporting da Guiné-Bissau,Atlético de Bissorã,2,1,,,,,,,RSSSF,rsssf:gbis88:155,,
@@ -2638,20 +2638,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1987-88-0063,1987/88,Fase única,,13,1988-03-12,,Desportivo de Gabú,Sporting da Guiné-Bissau,2,1,,,,,,,RSSSF,rsssf:gbis88:192,,
 1987-88-0064,1987/88,Fase única,,13,1988-03-12,,Estrela Negra de Bissau,Nuno Tristão de Bula,2,0,,,,,,,RSSSF,rsssf:gbis88:193,,
 1987-88-0065,1987/88,Fase única,,13,1988-03-12,,Desportivo de Farim,Sporting de Bafatá,0,3,,,,,,,RSSSF,rsssf:gbis88:194,,
-1987-88-0066,1987/88,Fase única,,14,1988-03-19,,Nuno Tristão de Bula,Sporting da Guiné-Bissau,,,,,wo,,,,RSSSF,rsssf:gbis88:210,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
-1987-88-0067,1987/88,Fase única,,14,1988-03-19,,FC Tombali,Estrela Negra de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis88:211,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu)
-1987-88-0068,1987/88,Fase única,,14,1988-03-19,,Benfica de Bissau,UDIB,,,,,wo,,,,RSSSF,rsssf:gbis88:212,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
-1987-88-0069,1987/88,Fase única,,14,1988-03-19,,Sporting de Bafatá,Atlético de Bissorã,,,,,wo,,,,RSSSF,rsssf:gbis88:213,,vitória do Sporting de Bafatá sem placar conhecido (a página diz só quem venceu)
-1987-88-0070,1987/88,Fase única,,14,1988-03-19,,Desportivo de Farim,Desportivo de Gabú,,,,,wo,,,,RSSSF,rsssf:gbis88:214,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
-1987-88-0071,1987/88,Fase única,,15,,,Desportivo de Gabú,Nuno Tristão de Bula,,,,,wo,,,,RSSSF,rsssf:gbis88:217,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
-1987-88-0072,1987/88,Fase única,,15,,,Sporting da Guiné-Bissau,FC Tombali,,,,,wo,,,,RSSSF,rsssf:gbis88:218,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
+1987-88-0066,1987/88,Fase única,,14,1988-03-19,,Nuno Tristão de Bula,Sporting da Guiné-Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis88:210,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
+1987-88-0067,1987/88,Fase única,,14,1988-03-19,,FC Tombali,Estrela Negra de Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis88:211,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu)
+1987-88-0068,1987/88,Fase única,,14,1988-03-19,,Benfica de Bissau,UDIB,,,,,vit_m,,,,RSSSF,rsssf:gbis88:212,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
+1987-88-0069,1987/88,Fase única,,14,1988-03-19,,Sporting de Bafatá,Atlético de Bissorã,,,,,vit_m,,,,RSSSF,rsssf:gbis88:213,,vitória do Sporting de Bafatá sem placar conhecido (a página diz só quem venceu)
+1987-88-0070,1987/88,Fase única,,14,1988-03-19,,Desportivo de Farim,Desportivo de Gabú,,,,,vit_v,,,,RSSSF,rsssf:gbis88:214,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
+1987-88-0071,1987/88,Fase única,,15,,,Desportivo de Gabú,Nuno Tristão de Bula,,,,,vit_m,,,,RSSSF,rsssf:gbis88:217,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
+1987-88-0072,1987/88,Fase única,,15,,,Sporting da Guiné-Bissau,FC Tombali,,,,,vit_m,,,,RSSSF,rsssf:gbis88:218,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
 1987-88-0073,1987/88,Fase única,,15,,,Estrela Negra de Bissau,Benfica de Bissau,,,,,emp,,,,RSSSF,rsssf:gbis88:219,,empate sem placar conhecido (a página diz só que foi empate)
 1987-88-0074,1987/88,Fase única,,15,,,UDIB,Sporting de Bafatá,,,,,emp,,,,RSSSF,rsssf:gbis88:220,,empate sem placar conhecido (a página diz só que foi empate)
-1987-88-0075,1987/88,Fase única,,15,,,Atlético de Bissorã,Desportivo de Farim,,,,,wo,,,,RSSSF,rsssf:gbis88:221,,vitória do Desportivo de Farim sem placar conhecido (a página diz só quem venceu)
+1987-88-0075,1987/88,Fase única,,15,,,Atlético de Bissorã,Desportivo de Farim,,,,,vit_v,,,,RSSSF,rsssf:gbis88:221,,vitória do Desportivo de Farim sem placar conhecido (a página diz só quem venceu)
 1987-88-0076,1987/88,Fase única,,16,,,FC Tombali,Nuno Tristão de Bula,3,0,,,awd,,,,RSSSF,rsssf:gbis88:224,,decidido fora de campo; awarded 3-0; Bula FC dns
-1987-88-0077,1987/88,Fase única,,16,,,Benfica de Bissau,Sporting da Guiné-Bissau,,,,,wo,,,,RSSSF,rsssf:gbis88:225,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
-1987-88-0078,1987/88,Fase única,,16,,,Sporting de Bafatá,Estrela Negra de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis88:226,,vitória do Sporting de Bafatá sem placar conhecido (a página diz só quem venceu)
-1987-88-0079,1987/88,Fase única,,16,,,Atlético de Bissorã,Desportivo de Gabú,,,,,wo,,,,RSSSF,rsssf:gbis88:227,,vitória do Atlético de Bissorã sem placar conhecido (a página diz só quem venceu)
+1987-88-0077,1987/88,Fase única,,16,,,Benfica de Bissau,Sporting da Guiné-Bissau,,,,,vit_m,,,,RSSSF,rsssf:gbis88:225,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
+1987-88-0078,1987/88,Fase única,,16,,,Sporting de Bafatá,Estrela Negra de Bissau,,,,,vit_m,,,,RSSSF,rsssf:gbis88:226,,vitória do Sporting de Bafatá sem placar conhecido (a página diz só quem venceu)
+1987-88-0079,1987/88,Fase única,,16,,,Atlético de Bissorã,Desportivo de Gabú,,,,,vit_m,,,,RSSSF,rsssf:gbis88:227,,vitória do Atlético de Bissorã sem placar conhecido (a página diz só quem venceu)
 1987-88-0080,1987/88,Fase única,,16,1988-05-21,,Desportivo de Farim,UDIB,1,3,,,,,,,RSSSF,rsssf:gbis88:229,,
 1987-88-0081,1987/88,Fase única,,17,1988-05-28,,FC Tombali,Desportivo de Gabú,1,1,,,,,,,RSSSF,rsssf:gbis88:233,,
 1987-88-0082,1987/88,Fase única,,17,1988-05-28,,Sporting da Guiné-Bissau,Sporting de Bafatá,0,5,,,,,,,RSSSF,rsssf:gbis88:234,,
@@ -2667,7 +2667,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-89-0003,1988/89,Fase única,,4,,,Sporting da Guiné-Bissau,Benfica de Bissau,2,0,,,,,,,RSSSF,rsssf:gbis89:68,,
 1988-89-0004,1988/89,Fase única,,5,1988-12-18,,Estrela Negra de Bissau,Sporting de Bafatá,1,2,,,,,,,RSSSF,rsssf:gbis89:80,,
 1988-89-0005,1988/89,Fase única,,7,1988-12-30,,Ajuda Sport Clube,Desportivo de Farim,0,1,,,,,,,RSSSF,rsssf:gbis89:83,,
-1988-89-0006,1988/89,Fase única,,7,1988-12-30,,Nuno Tristão de Bula,Mavegro FC,,,,,wo,,,,RSSSF,rsssf:gbis89:84,,vitória do Nuno Tristão de Bula sem placar conhecido (a página diz só quem venceu)
+1988-89-0006,1988/89,Fase única,,7,1988-12-30,,Nuno Tristão de Bula,Mavegro FC,,,,,vit_m,,,,RSSSF,rsssf:gbis89:84,,vitória do Nuno Tristão de Bula sem placar conhecido (a página diz só quem venceu)
 1988-89-0007,1988/89,Fase única,,,,,Sporting de Bafatá,UDIB,2,2,,,,,,,RSSSF,rsssf:gbis89:87,,
 1988-89-0008,1988/89,Fase única,,8,1989-01-06,,UDIB,Atlético de Bissorã,5,0,,,,,,,RSSSF,rsssf:gbis89:91,,
 1988-89-0009,1988/89,Fase única,,8,1989-01-07,,Sporting da Guiné-Bissau,Sporting de Bafatá,1,2,,,,,,,RSSSF,rsssf:gbis89:93,,
@@ -2682,7 +2682,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-89-0018,1988/89,Fase única,,13,1989-02-11,,Sporting de Bafatá,Mavegro FC,2,4,,,,,,,RSSSF,rsssf:gbis89:140,,
 1988-89-0019,1988/89,Fase única,,13,1989-02-11,,Atlético de Bissorã,Benfica de Bissau,1,2,,,,,,,RSSSF,rsssf:gbis89:141,,
 1988-89-0020,1988/89,Fase única,,13,1989-02-11,,UDIB,Desportivo de Farim,2,1,,,,,,,RSSSF,rsssf:gbis89:142,,
-1988-89-0021,1988/89,Fase única,,13,1989-02-11,,Estrela Negra de Bissau,Estrela Negra de Bolama,,,,,wo,,,,RSSSF,rsssf:gbis89:143,,vitória do Estrela Negra de Bolama sem placar conhecido (a página diz só quem venceu)
+1988-89-0021,1988/89,Fase única,,13,1989-02-11,,Estrela Negra de Bissau,Estrela Negra de Bolama,,,,,vit_v,,,,RSSSF,rsssf:gbis89:143,,vitória do Estrela Negra de Bolama sem placar conhecido (a página diz só quem venceu)
 1988-89-0022,1988/89,Fase única,,13,1989-02-11,,Sporting da Guiné-Bissau,FC Quínara,4,0,,,,,,,RSSSF,rsssf:gbis89:144,,
 1988-89-0023,1988/89,Fase única,,13,1989-02-11,,Ajuda Sport Clube,FC Canchungo,0,1,,,,,,,RSSSF,rsssf:gbis89:145,,
 1988-89-0024,1988/89,Fase única,,13,1989-02-11,,Desportivo de Gabú,Nuno Tristão de Bula,3,1,,,,,,,RSSSF,rsssf:gbis89:146,,
@@ -2708,7 +2708,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-89-0044,1988/89,Fase única,,20,1989-04-09,,FC Quínara,Nuno Tristão de Bula,0,3,,,awd,,,,RSSSF,rsssf:gbis89:215,,decidido fora de campo; awarded 0-3; federative decision
 1988-89-0045,1988/89,Fase única,,20,1989-04-09,,Sporting de Bafatá,Estrela Negra de Bissau,3,3,,,,,,,RSSSF,rsssf:gbis89:216,,
 1988-89-0046,1988/89,Fase única,,23,1989-04-30,,Sporting de Bafatá,Sporting da Guiné-Bissau,,,,,emp,,,,RSSSF,rsssf:gbis89:244,,empate sem placar conhecido (a página diz só que foi empate)
-1988-89-0047,1988/89,Fase única,,23,1989-04-30,,Benfica de Bissau,Desportivo de Farim,,,,,wo,,,,RSSSF,rsssf:gbis89:246,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
+1988-89-0047,1988/89,Fase única,,23,1989-04-30,,Benfica de Bissau,Desportivo de Farim,,,,,vit_m,,,,RSSSF,rsssf:gbis89:246,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
 1988-89-0048,1988/89,Fase única,,28,1989-07-03,,Mavegro FC,Sporting de Bafatá,3,0,,,awd,,,,RSSSF,rsssf:gbis89:263,,decidido fora de campo; awarded 3-0; Sporting Bafatá dns
 1988-89-0049,1988/89,Fase única,,28,1989-07-03,,Desportivo de Farim,UDIB,2,0,,,,,,,RSSSF,rsssf:gbis89:264,,
 1988-89-0050,1988/89,Fase única,,28,1989-07-03,,Estrela Negra de Bolama,Estrela Negra de Bissau,3,4,,,,,,,RSSSF,rsssf:gbis89:265,,
@@ -2719,8 +2719,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1989-90-0001,1989/90,Fase única,,1,1989-10-22,,Benfica de Bissau,Sporting de Bafatá,2,1,,,,,,,RSSSF,rsssf:gbis90:62,,
 1989-90-0002,1989/90,Fase única,,1,1989-10-22,,Estrela Negra de Bissau,Mavegro FC,2,2,,,,,,,RSSSF,rsssf:gbis90:63,,
 1989-90-0003,1989/90,Fase única,,1,1989-10-22,,FC Canchungo,UDIB,0,2,,,,,,,RSSSF,rsssf:gbis90:64,,
-1989-90-0004,1989/90,Fase única,,1,,,Nuno Tristão de Bula,Sporting da Guiné-Bissau,,,,,wo,,,,RSSSF,rsssf:gbis90:66,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
-1989-90-0005,1989/90,Fase única,,1,,,Desportivo de Farim,Os Balantas de Mansôa,,,,,wo,,,,RSSSF,rsssf:gbis90:67,,vitória do Desportivo de Farim sem placar conhecido (a página diz só quem venceu)
+1989-90-0004,1989/90,Fase única,,1,,,Nuno Tristão de Bula,Sporting da Guiné-Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis90:66,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
+1989-90-0005,1989/90,Fase única,,1,,,Desportivo de Farim,Os Balantas de Mansôa,,,,,vit_m,,,,RSSSF,rsssf:gbis90:67,,vitória do Desportivo de Farim sem placar conhecido (a página diz só quem venceu)
 1989-90-0006,1989/90,Fase única,,1,,,Ajuda Sport Clube,Desportivo de Gabú,0,2,,,,,,,RSSSF,rsssf:gbis90:68,,
 1989-90-0007,1989/90,Fase única,,2,1989-10-29,,Benfica de Bissau,Ajuda Sport Clube,3,1,,,,,,,RSSSF,rsssf:gbis90:72,,
 1989-90-0008,1989/90,Fase única,,2,1989-10-29,,Desportivo de Gabú,Estrela Negra de Bissau,1,0,,,,,,,RSSSF,rsssf:gbis90:73,,
@@ -2729,7 +2729,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1989-90-0011,1989/90,Fase única,,2,1989-10-29,,Sporting da Guiné-Bissau,Desportivo de Farim,2,1,,,,,,,RSSSF,rsssf:gbis90:76,,
 1989-90-0012,1989/90,Fase única,,2,1989-10-29,,Sporting de Bafatá,Nuno Tristão de Bula,,,,,abd,,,,RSSSF,rsssf:gbis90:77,tba,abandonado ou suspenso; não vale na tabela; 1-0 abd 45' due poor light; to replay
 1989-90-0013,1989/90,Fase única,,3,1989-11-04,,UDIB,Desportivo de Gabú,0,0,,,,,,,RSSSF,rsssf:gbis90:82,,
-1989-90-0014,1989/90,Fase única,,3,1989-11-04,,Os Balantas de Mansôa,Sporting da Guiné-Bissau,,,,,wo,,,,RSSSF,rsssf:gbis90:83,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
+1989-90-0014,1989/90,Fase única,,3,1989-11-04,,Os Balantas de Mansôa,Sporting da Guiné-Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis90:83,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
 1989-90-0015,1989/90,Fase única,,3,1989-11-04,,Desportivo de Farim,Sporting de Bafatá,0,0,,,,,,,RSSSF,rsssf:gbis90:84,,
 1989-90-0016,1989/90,Fase única,,3,1989-11-04,,Ajuda Sport Clube,Nuno Tristão de Bula,,,,,emp,,,,RSSSF,rsssf:gbis90:85,,empate sem placar conhecido (a página diz só que foi empate)
 1989-90-0017,1989/90,Fase única,,3,1989-11-04,,Estrela Negra de Bissau,Benfica de Bissau,0,2,,,,,,,RSSSF,rsssf:gbis90:86,,
@@ -2737,15 +2737,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1989-90-0019,1989/90,Fase única,,4,1989-11-11,,Sporting da Guiné-Bissau,FC Canchungo,5,2,,,,,,,RSSSF,rsssf:gbis90:90,,
 1989-90-0020,1989/90,Fase única,,4,1989-11-11,,Benfica de Bissau,UDIB,1,3,,,,,,,RSSSF,rsssf:gbis90:91,,
 1989-90-0021,1989/90,Fase única,,4,1989-11-11,,Mavegro FC,Desportivo de Gabú,2,2,,,,,,,RSSSF,rsssf:gbis90:92,,
-1989-90-0022,1989/90,Fase única,,4,1989-11-11,,Desportivo de Farim,Ajuda Sport Clube,,,,,wo,,,,RSSSF,rsssf:gbis90:93,,vitória do Desportivo de Farim sem placar conhecido (a página diz só quem venceu)
+1989-90-0022,1989/90,Fase única,,4,1989-11-11,,Desportivo de Farim,Ajuda Sport Clube,,,,,vit_m,,,,RSSSF,rsssf:gbis90:93,,vitória do Desportivo de Farim sem placar conhecido (a página diz só quem venceu)
 1989-90-0023,1989/90,Fase única,,4,1989-11-11,,Nuno Tristão de Bula,Estrela Negra de Bissau,4,1,,,,,,,RSSSF,rsssf:gbis90:94,,
 1989-90-0024,1989/90,Fase única,,4,1989-11-11,,Os Balantas de Mansôa,Sporting de Bafatá,1,2,,,,,,,RSSSF,rsssf:gbis90:95,,
-1989-90-0025,1989/90,Fase única,,5,1989-11-18,,Benfica de Bissau,Mavegro FC,,,,,wo,,,,RSSSF,rsssf:gbis90:115,,vitória do Mavegro FC sem placar conhecido (a página diz só quem venceu)
+1989-90-0025,1989/90,Fase única,,5,1989-11-18,,Benfica de Bissau,Mavegro FC,,,,,vit_v,,,,RSSSF,rsssf:gbis90:115,,vitória do Mavegro FC sem placar conhecido (a página diz só quem venceu)
 1989-90-0026,1989/90,Fase única,,6,1989-11-25,,Os Balantas de Mansôa,Estrela Negra de Bissau,2,2,,,,,,,RSSSF,rsssf:gbis90:124,,
 1989-90-0027,1989/90,Fase única,,6,1989-11-25,,Sporting da Guiné-Bissau,Ajuda Sport Clube,3,0,,,,,,,RSSSF,rsssf:gbis90:125,,
 1989-90-0028,1989/90,Fase única,,6,1989-11-25,,Desportivo de Gabú,Benfica de Bissau,0,3,,,,,,,RSSSF,rsssf:gbis90:126,,
 1989-90-0029,1989/90,Fase única,,6,1989-11-25,,UDIB,Desportivo de Farim,5,0,,,,,,,RSSSF,rsssf:gbis90:127,,
-1989-90-0030,1989/90,Fase única,,6,1989-11-25,,Mavegro FC,Nuno Tristão de Bula,,,,,wo,,,,RSSSF,rsssf:gbis90:128,,vitória do Nuno Tristão de Bula sem placar conhecido (a página diz só quem venceu)
+1989-90-0030,1989/90,Fase única,,6,1989-11-25,,Mavegro FC,Nuno Tristão de Bula,,,,,vit_v,,,,RSSSF,rsssf:gbis90:128,,vitória do Nuno Tristão de Bula sem placar conhecido (a página diz só quem venceu)
 1989-90-0031,1989/90,Fase única,,6,1989-11-25,,Sporting de Bafatá,FC Canchungo,2,1,,,,,Mansôa,,RSSSF,rsssf:gbis90:129,,played at Mansôa
 1989-90-0032,1989/90,Fase única,,12,1990-02-03,,Sporting de Bafatá,Benfica de Bissau,0,2,,,,,,,RSSSF,rsssf:gbis90:177,,
 1989-90-0033,1989/90,Fase única,,12,1990-02-03,,UDIB,FC Canchungo,1,1,,,,,,,RSSSF,rsssf:gbis90:178,,
@@ -2824,9 +2824,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-92-0001,1991/92,Fase única,,1,1991-10-19,,ADR Mansabá,Ajuda Sport Clube,3,0,,,,,,,RSSSF,rsssf:gbis92:17,,
 1991-92-0002,1991/92,Fase única,,1,1991-10-19,,Mavegro FC,Desportivo de Gabú,2,4,,,,,,,RSSSF,rsssf:gbis92:18,,
 1991-92-0003,1991/92,Fase única,,1,1991-10-19,,Estrela Negra de Bissau,Blofib,4,3,,,,,,,RSSSF,rsssf:gbis92:19,,
-1991-92-0004,1991/92,Fase única,,1,1991-10-23,,Sporting da Guiné-Bissau,Agril,,,,,wo,,,,RSSSF,rsssf:gbis92:21,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
-1991-92-0005,1991/92,Fase única,,1,1991-10-23,,UDIB,Portos de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis92:22,,vitória do UDIB sem placar conhecido (a página diz só quem venceu)
-1991-92-0006,1991/92,Fase única,,1,1991-10-23,,Estrela Negra de Bolama,Benfica de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis92:23,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
+1991-92-0004,1991/92,Fase única,,1,1991-10-23,,Sporting da Guiné-Bissau,Agril,,,,,vit_m,,,,RSSSF,rsssf:gbis92:21,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
+1991-92-0005,1991/92,Fase única,,1,1991-10-23,,UDIB,Portos de Bissau,,,,,vit_m,,,,RSSSF,rsssf:gbis92:22,,vitória do UDIB sem placar conhecido (a página diz só quem venceu)
+1991-92-0006,1991/92,Fase única,,1,1991-10-23,,Estrela Negra de Bolama,Benfica de Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis92:23,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
 1991-92-0007,1991/92,Fase única,,2,1991-10-26,,Estrela Negra de Bolama,ADR Mansabá,0,1,,,,,,,RSSSF,rsssf:gbis92:26,,
 1991-92-0008,1991/92,Fase única,,2,1991-10-26,,Portos de Bissau,Agril,1,0,,,,,,,RSSSF,rsssf:gbis92:27,,
 1991-92-0009,1991/92,Fase única,,2,1991-10-26,,Ajuda Sport Clube,UDIB,0,2,,,,,,,RSSSF,rsssf:gbis92:28,,
@@ -2858,12 +2858,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-92-0035,1991/92,Fase única,,12,1992-02-09,,Benfica de Bissau,Estrela Negra de Bolama,4,1,,,,,,,RSSSF,rsssf:gbis92:107,,
 1991-92-0036,1991/92,Fase única,,12,1992-02-09,,Portos de Bissau,UDIB,0,0,,,,,,,RSSSF,rsssf:gbis92:108,,
 1991-92-0037,1991/92,Fase única,,12,1992-02-09,,Sporting da Guiné-Bissau,Agril,2,1,,,,,,,RSSSF,rsssf:gbis92:109,,
-1991-92-0038,1991/92,Fase única,,13,,,ADR Mansabá,Estrela Negra de Bolama,,,,,wo,,,,RSSSF,rsssf:gbis92:112,,vitória do ADR Mansabá sem placar conhecido (a página diz só quem venceu)
-1991-92-0039,1991/92,Fase única,,13,,,Agril,Portos de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis92:113,,vitória do Portos de Bissau sem placar conhecido (a página diz só quem venceu)
+1991-92-0038,1991/92,Fase única,,13,,,ADR Mansabá,Estrela Negra de Bolama,,,,,vit_m,,,,RSSSF,rsssf:gbis92:112,,vitória do ADR Mansabá sem placar conhecido (a página diz só quem venceu)
+1991-92-0039,1991/92,Fase única,,13,,,Agril,Portos de Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis92:113,,vitória do Portos de Bissau sem placar conhecido (a página diz só quem venceu)
 1991-92-0040,1991/92,Fase única,,13,,,UDIB,Ajuda Sport Clube,,,,,emp,,,,RSSSF,rsssf:gbis92:114,,empate sem placar conhecido (a página diz só que foi empate)
-1991-92-0041,1991/92,Fase única,,13,,,Estrela Negra de Bissau,Benfica de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis92:115,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu)
-1991-92-0042,1991/92,Fase única,,13,,,Mavegro FC,Blofib,,,,,wo,,,,RSSSF,rsssf:gbis92:116,,vitória do Mavegro FC sem placar conhecido (a página diz só quem venceu)
-1991-92-0043,1991/92,Fase única,,13,,,Sporting da Guiné-Bissau,Desportivo de Gabú,,,,,wo,,,,RSSSF,rsssf:gbis92:117,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
+1991-92-0041,1991/92,Fase única,,13,,,Estrela Negra de Bissau,Benfica de Bissau,,,,,vit_m,,,,RSSSF,rsssf:gbis92:115,,vitória do Estrela Negra de Bissau sem placar conhecido (a página diz só quem venceu)
+1991-92-0042,1991/92,Fase única,,13,,,Mavegro FC,Blofib,,,,,vit_m,,,,RSSSF,rsssf:gbis92:116,,vitória do Mavegro FC sem placar conhecido (a página diz só quem venceu)
+1991-92-0043,1991/92,Fase única,,13,,,Sporting da Guiné-Bissau,Desportivo de Gabú,,,,,vit_m,,,,RSSSF,rsssf:gbis92:117,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
 1991-92-0044,1991/92,Fase única,,14,1992-03-04,,Benfica de Bissau,Mavegro FC,0,0,,,,,,,RSSSF,rsssf:gbis92:120,,
 1991-92-0045,1991/92,Fase única,,14,1992-03-04,,Blofib,Desportivo de Gabú,1,4,,,,,,,RSSSF,rsssf:gbis92:121,,
 1991-92-0046,1991/92,Fase única,,14,1992-03-04,,Ajuda Sport Clube,Agril,2,1,,,,,,,RSSSF,rsssf:gbis92:122,,
@@ -2875,7 +2875,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-92-0052,1991/92,Fase única,,15,1992-03-08,,Desportivo de Gabú,Benfica de Bissau,0,0,,,,,,,RSSSF,rsssf:gbis92:131,,
 1991-92-0053,1991/92,Fase única,,15,1992-03-08,,Agril,Estrela Negra de Bolama,3,0,,,,,,,RSSSF,rsssf:gbis92:132,,
 1991-92-0054,1991/92,Fase única,,15,1992-03-08,,Mavegro FC,ADR Mansabá,4,2,,,,,,,RSSSF,rsssf:gbis92:133,,
-1991-92-0055,1991/92,Fase única,,15,1992-03-11,,Sporting da Guiné-Bissau,Blofib,,,,,wo,,,,RSSSF,rsssf:gbis92:135,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
+1991-92-0055,1991/92,Fase única,,15,1992-03-11,,Sporting da Guiné-Bissau,Blofib,,,,,vit_m,,,,RSSSF,rsssf:gbis92:135,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
 1991-92-0056,1991/92,Fase única,,16,1992-03-15,,Mavegro FC,UDIB,1,4,,,,,,,RSSSF,rsssf:gbis92:138,,
 1991-92-0057,1991/92,Fase única,,16,1992-03-15,,ADR Mansabá,Desportivo de Gabú,2,0,,,,,,,RSSSF,rsssf:gbis92:139,,
 1991-92-0058,1991/92,Fase única,,16,1992-03-15,,Ajuda Sport Clube,Sporting da Guiné-Bissau,0,0,,,,,,,RSSSF,rsssf:gbis92:140,,
@@ -2947,7 +2947,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1993-0053,1993,Fase única,,8,1993-02-28,,Nuno Tristão de Bula,Atlético de Bissorã,4,1,,,,,,,RSSSF,rsssf:gbis93:98,,
 1993-0054,1993,Fase única,,8,1993-02-28,,ADR Mansabá,Benfica de Bissau,1,1,,,,,,,RSSSF,rsssf:gbis93:99,,
 1993-0055,1993,Fase única,,8,1993-02-28,,FC Tombali,Ajuda Sport Clube,0,2,,,,,,,RSSSF,rsssf:gbis93:100,,
-1993-0056,1993,Fase única,,8,1993-03-01,,Portos de Bissau,Os Balantas de Mansôa,,,,,wo,,,,RSSSF,rsssf:gbis93:102,,vitória do Portos de Bissau sem placar conhecido (a página diz só quem venceu)
+1993-0056,1993,Fase única,,8,1993-03-01,,Portos de Bissau,Os Balantas de Mansôa,,,,,vit_m,,,,RSSSF,rsssf:gbis93:102,,vitória do Portos de Bissau sem placar conhecido (a página diz só quem venceu)
 1993-0057,1993,Fase única,,9,1993-03-07,,Portos de Bissau,FC Canchungo,6,0,,,,,,,RSSSF,rsssf:gbis93:106,,
 1993-0058,1993,Fase única,,9,1993-03-07,,UDIB,Mavegro FC,1,2,,,,,,,RSSSF,rsssf:gbis93:107,,
 1993-0059,1993,Fase única,,9,1993-03-07,,Estrela Negra de Bolama,FC Tombali,2,1,,,,,,,RSSSF,rsssf:gbis93:108,,
@@ -2957,13 +2957,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1993-0063,1993,Fase única,,9,1993-03-07,,Ajuda Sport Clube,Nuno Tristão de Bula,4,2,,,,,,,RSSSF,rsssf:gbis93:112,,
 1993-0064,1993,Fase única,,9,1993-03-07,,Os Balantas de Mansôa,Estrela Negra de Bissau,2,2,,,,,,,RSSSF,rsssf:gbis93:113,,
 1993-0065,1993,Fase única,,10,1993-03-10,,FC Tombali,Portos de Bissau,,,,,emp,,,,RSSSF,rsssf:gbis93:117,,empate sem placar conhecido (a página diz só que foi empate)
-1993-0066,1993,Fase única,,10,1993-03-10,,ADR Mansabá,UDIB,,,,,wo,,,,RSSSF,rsssf:gbis93:118,,vitória do ADR Mansabá sem placar conhecido (a página diz só quem venceu)
+1993-0066,1993,Fase única,,10,1993-03-10,,ADR Mansabá,UDIB,,,,,vit_m,,,,RSSSF,rsssf:gbis93:118,,vitória do ADR Mansabá sem placar conhecido (a página diz só quem venceu)
 1993-0067,1993,Fase única,,10,1993-03-10,,Nuno Tristão de Bula,Estrela Negra de Bolama,,,,,emp,,,,RSSSF,rsssf:gbis93:119,,empate sem placar conhecido (a página diz só que foi empate)
-1993-0068,1993,Fase única,,10,1993-03-10,,Desportivo de Farim,Sporting de Bafatá,,,,,wo,,,,RSSSF,rsssf:gbis93:120,,vitória do Desportivo de Farim sem placar conhecido (a página diz só quem venceu)
+1993-0068,1993,Fase única,,10,1993-03-10,,Desportivo de Farim,Sporting de Bafatá,,,,,vit_m,,,,RSSSF,rsssf:gbis93:120,,vitória do Desportivo de Farim sem placar conhecido (a página diz só quem venceu)
 1993-0069,1993,Fase única,,10,1993-03-10,,Sporting da Guiné-Bissau,Benfica de Bissau,,,,,emp,,,,RSSSF,rsssf:gbis93:121,,empate sem placar conhecido (a página diz só que foi empate)
-1993-0070,1993,Fase única,,10,1993-03-10,,Desportivo de Gabú,Ajuda Sport Clube,,,,,wo,,,,RSSSF,rsssf:gbis93:122,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
+1993-0070,1993,Fase única,,10,1993-03-10,,Desportivo de Gabú,Ajuda Sport Clube,,,,,vit_m,,,,RSSSF,rsssf:gbis93:122,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
 1993-0071,1993,Fase única,,10,1993-03-10,,FC Canchungo,Os Balantas de Mansôa,,,,,emp,,,,RSSSF,rsssf:gbis93:123,,empate sem placar conhecido (a página diz só que foi empate)
-1993-0072,1993,Fase única,,10,1993-03-10,,Mavegro FC,Estrela Negra de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis93:124,,vitória do Mavegro FC sem placar conhecido (a página diz só quem venceu)
+1993-0072,1993,Fase única,,10,1993-03-10,,Mavegro FC,Estrela Negra de Bissau,,,,,vit_m,,,,RSSSF,rsssf:gbis93:124,,vitória do Mavegro FC sem placar conhecido (a página diz só quem venceu)
 1993-0073,1993,Fase única,,11,1993-03-14,,Sporting de Bafatá,Sporting da Guiné-Bissau,0,4,,,,,,,RSSSF,rsssf:gbis93:128,,
 1993-0074,1993,Fase única,,11,1993-03-14,,Os Balantas de Mansôa,Mavegro FC,0,0,,,,,,,RSSSF,rsssf:gbis93:129,,
 1993-0075,1993,Fase única,,11,1993-03-14,,Estrela Negra de Bissau,ADR Mansabá,1,1,,,,,,,RSSSF,rsssf:gbis93:130,,
@@ -2980,13 +2980,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1993-0086,1993,Fase única,,12,1993-03-21,,Benfica de Bissau,Ajuda Sport Clube,1,0,,,,,,,RSSSF,rsssf:gbis93:144,,
 1993-0087,1993,Fase única,,12,1993-03-21,,Atlético de Bissorã,Sporting de Bafatá,2,1,,,,,,,RSSSF,rsssf:gbis93:145,,
 1993-0088,1993,Fase única,,12,1993-03-21,,Desportivo de Farim,Estrela Negra de Bissau,,,,,emp,,,,RSSSF,rsssf:gbis93:146,,empate sem placar conhecido (a página diz só que foi empate)
-1993-0089,1993,Fase única,,13,1993-03-28,,Estrela Negra de Bolama,Benfica de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis93:151,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
-1993-0090,1993,Fase única,,13,1993-03-28,,Sporting de Bafatá,Ajuda Sport Clube,,,,,wo,,,,RSSSF,rsssf:gbis93:152,,vitória do Ajuda Sport Clube sem placar conhecido (a página diz só quem venceu)
-1993-0091,1993,Fase única,,13,1993-03-28,,UDIB,Atlético de Bissorã,,,,,wo,,,,RSSSF,rsssf:gbis93:153,,vitória do UDIB sem placar conhecido (a página diz só quem venceu)
-1993-0092,1993,Fase única,,13,1993-03-28,,Estrela Negra de Bissau,Sporting da Guiné-Bissau,,,,,wo,,,,RSSSF,rsssf:gbis93:154,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
+1993-0089,1993,Fase única,,13,1993-03-28,,Estrela Negra de Bolama,Benfica de Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis93:151,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
+1993-0090,1993,Fase única,,13,1993-03-28,,Sporting de Bafatá,Ajuda Sport Clube,,,,,vit_v,,,,RSSSF,rsssf:gbis93:152,,vitória do Ajuda Sport Clube sem placar conhecido (a página diz só quem venceu)
+1993-0091,1993,Fase única,,13,1993-03-28,,UDIB,Atlético de Bissorã,,,,,vit_m,,,,RSSSF,rsssf:gbis93:153,,vitória do UDIB sem placar conhecido (a página diz só quem venceu)
+1993-0092,1993,Fase única,,13,1993-03-28,,Estrela Negra de Bissau,Sporting da Guiné-Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis93:154,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
 1993-0093,1993,Fase única,,13,1993-03-28,,FC Canchungo,Desportivo de Gabú,,,,,emp,,,,RSSSF,rsssf:gbis93:155,,empate sem placar conhecido (a página diz só que foi empate)
 1993-0094,1993,Fase única,,13,1993-03-28,,FC Tombali,Nuno Tristão de Bula,,,,,emp,,,,RSSSF,rsssf:gbis93:156,,empate sem placar conhecido (a página diz só que foi empate)
-1993-0095,1993,Fase única,,13,1993-03-28,,Mavegro FC,Desportivo de Farim,,,,,wo,,,,RSSSF,rsssf:gbis93:157,,vitória do Mavegro FC sem placar conhecido (a página diz só quem venceu)
+1993-0095,1993,Fase única,,13,1993-03-28,,Mavegro FC,Desportivo de Farim,,,,,vit_m,,,,RSSSF,rsssf:gbis93:157,,vitória do Mavegro FC sem placar conhecido (a página diz só quem venceu)
 1993-0096,1993,Fase única,,14,1993-04-04,,Benfica de Bissau,Portos de Bissau,2,0,,,,,,,RSSSF,rsssf:gbis93:163,,
 1993-0097,1993,Fase única,,14,1993-04-04,,Ajuda Sport Clube,UDIB,1,0,,,,,,,RSSSF,rsssf:gbis93:164,,
 1993-0098,1993,Fase única,,14,1993-04-04,,Sporting da Guiné-Bissau,Mavegro FC,2,0,,,,,,,RSSSF,rsssf:gbis93:165,,
@@ -3027,8 +3027,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1993-0133,1993,Fase única,,30,1993-07-04,,ADR Mansabá,Os Balantas de Mansôa,4,0,,,,,,,RSSSF,rsssf:gbis93:252,,
 1993-0134,1993,Fase única,,30,1993-07-04,,Nuno Tristão de Bula,FC Tombali,1,0,,,,,,,RSSSF,rsssf:gbis93:253,,
 1993-0135,1993,Fase única,,30,1993-07-04,,Desportivo de Farim,Mavegro FC,1,2,,,,,,,RSSSF,rsssf:gbis93:254,,
-1993-0136,1993,Fase única,,31,1993-07-11,,Portos de Bissau,Benfica de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis93:278,,vitória do Portos de Bissau sem placar conhecido (a página diz só quem venceu)
-1993-0137,1993,Fase única,,31,1993-07-11,,Mavegro FC,Sporting da Guiné-Bissau,,,,,wo,,,,RSSSF,rsssf:gbis93:280,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
+1993-0136,1993,Fase única,,31,1993-07-11,,Portos de Bissau,Benfica de Bissau,,,,,vit_m,,,,RSSSF,rsssf:gbis93:278,,vitória do Portos de Bissau sem placar conhecido (a página diz só quem venceu)
+1993-0137,1993,Fase única,,31,1993-07-11,,Mavegro FC,Sporting da Guiné-Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis93:280,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
 1993-0138,1993,Fase única,,31,1993-07-11,,FC Tombali,Desportivo de Gabú,0,2,,,awd,,,,RSSSF,rsssf:gbis93:285,,decidido fora de campo; awarded 0-2; Tombali dns; Tombali disqualified because that was second dns
 1993-0139,1993,Fase única,,32,1993-07-18,,Sporting de Bafatá,Portos de Bissau,2,3,,,,,,,RSSSF,rsssf:gbis93:294,,
 1993-0140,1993,Fase única,,32,1993-07-18,,Desportivo de Gabú,Nuno Tristão de Bula,3,0,,,,,,,RSSSF,rsssf:gbis93:295,,
@@ -3349,11 +3349,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-0122,1996,Fase única,A,14,1996-05-04,,Tite,Jagudis,3,0,,,,,,,RSSSF,rsssf:gbis96:354,,
 1996-0123,1996,Fase única,A,14,1996-05-04,,FC Canchungo,UDIB,0,5,,,,,,,RSSSF,rsssf:gbis96:355,,
 1996-0124,1996,Fase única,A,14,1996-05-04,,Ingoré,Mavegro FC,2,1,,,,,,,RSSSF,rsssf:gbis96:356,,
-1997-0001,1997,Fase única,,1,1996-11-09,,Sporting da Guiné-Bissau,Portos de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis97:16,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
-1997-0002,1997,Fase única,,1,1996-11-09,,UDIB,Benfica de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis97:17,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
+1997-0001,1997,Fase única,,1,1996-11-09,,Sporting da Guiné-Bissau,Portos de Bissau,,,,,vit_m,,,,RSSSF,rsssf:gbis97:16,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
+1997-0002,1997,Fase única,,1,1996-11-09,,UDIB,Benfica de Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis97:17,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
 1997-0003,1997,Fase única,,1,1996-11-09,,Estrela Negra de Bissau,ADR Mansabá,0,3,,,awd,,,,RSSSF,rsssf:gbis97:18,,decidido fora de campo; awarded 0-3; EN Bissau dns
-1997-0004,1997,Fase única,,1,1996-11-09,,Prabis,Mavegro FC,,,,,wo,,,,RSSSF,rsssf:gbis97:19,,vitória do Mavegro FC sem placar conhecido (a página diz só quem venceu)
-1997-0005,1997,Fase única,,1,1996-11-09,,Ajuda Sport Clube,Ingoré,,,,,wo,,,,RSSSF,rsssf:gbis97:20,,vitória do Ajuda Sport Clube sem placar conhecido (a página diz só quem venceu)
+1997-0004,1997,Fase única,,1,1996-11-09,,Prabis,Mavegro FC,,,,,vit_v,,,,RSSSF,rsssf:gbis97:19,,vitória do Mavegro FC sem placar conhecido (a página diz só quem venceu)
+1997-0005,1997,Fase única,,1,1996-11-09,,Ajuda Sport Clube,Ingoré,,,,,vit_m,,,,RSSSF,rsssf:gbis97:20,,vitória do Ajuda Sport Clube sem placar conhecido (a página diz só quem venceu)
 1997-0006,1997,Fase única,,2,1997-01-25,,Mavegro FC,Portos de Bissau,0,0,,,,,,,RSSSF,rsssf:gbis97:24,,
 1997-0007,1997,Fase única,,2,1997-01-25,,Estrela Negra de Bissau,Ajuda Sport Clube,2,2,,,,,,,RSSSF,rsssf:gbis97:25,,
 1997-0008,1997,Fase única,,2,1997-01-25,,Ingoré,Prabis,2,0,,,,,,,RSSSF,rsssf:gbis97:26,,
@@ -3434,11 +3434,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0073,2000,Fase única,,15,2000-06-18,,Sporting da Guiné-Bissau,Portos de Bissau,0,1,,,,,,,RSSSF,rsssf:gbis00:154,,
 2000-0074,2000,Fase única,,15,2000-06-18,,Flamengo de Pefine,Os Balantas de Mansôa,0,2,,,,,,,RSSSF,rsssf:gbis00:155,,
 2000-0075,2000,Fase única,,15,2000-06-18,,ADR Mansabá,FC Cuntum,0,0,,,,,,,RSSSF,rsssf:gbis00:156,,
-2000-0076,2000,Fase única,,16,2000-06-21,,Os Balantas de Mansôa,Portos de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis00:159,,vitória do Portos de Bissau sem placar conhecido (a página diz só quem venceu)
-2000-0077,2000,Fase única,,16,2000-06-21,,UDIB,Sporting da Guiné-Bissau,,,,,wo,,,,RSSSF,rsssf:gbis00:160,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
-2000-0078,2000,Fase única,,16,2000-06-21,,FC Cuntum,Benfica de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis00:161,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
+2000-0076,2000,Fase única,,16,2000-06-21,,Os Balantas de Mansôa,Portos de Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis00:159,,vitória do Portos de Bissau sem placar conhecido (a página diz só quem venceu)
+2000-0077,2000,Fase única,,16,2000-06-21,,UDIB,Sporting da Guiné-Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis00:160,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
+2000-0078,2000,Fase única,,16,2000-06-21,,FC Cuntum,Benfica de Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis00:161,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
 2000-0079,2000,Fase única,,16,2000-06-21,,Flamengo de Pefine,Mavegro FC,,,,,emp,,,,RSSSF,rsssf:gbis00:162,,empate sem placar conhecido (a página diz só que foi empate)
-2000-0080,2000,Fase única,,16,2000-06-21,,ADR Mansabá,Desportivo de Farim,,,,,wo,,,,RSSSF,rsssf:gbis00:163,,vitória do ADR Mansabá sem placar conhecido (a página diz só quem venceu)
+2000-0080,2000,Fase única,,16,2000-06-21,,ADR Mansabá,Desportivo de Farim,,,,,vit_m,,,,RSSSF,rsssf:gbis00:163,,vitória do ADR Mansabá sem placar conhecido (a página diz só quem venceu)
 2000-0081,2000,Fase única,,17,2000-06-25,,UDIB,Portos de Bissau,1,0,,,,,,,RSSSF,rsssf:gbis00:167,,
 2000-0082,2000,Fase única,,17,2000-06-25,,ADR Mansabá,Sporting da Guiné-Bissau,1,2,,,,,,,RSSSF,rsssf:gbis00:168,,
 2000-0083,2000,Fase única,,17,2000-06-25,,Desportivo de Farim,Benfica de Bissau,0,3,,,,,,,RSSSF,rsssf:gbis00:169,,
@@ -3917,10 +3917,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0006,2005/06,Fase única,,1,2006-01-15,,Portos de Bissau,FC Canchungo,,,,,emp,,,,RSSSF,rsssf:gbis06:47,,empate sem placar conhecido (a página diz só que foi empate)
 2005-06-0007,2005/06,Fase única,,2,2006-01-22,,Benfica de Bissau,Mavegro FC,3,3,,,,,,,RSSSF,rsssf:gbis06:50,,
 2005-06-0008,2005/06,Fase única,,2,2006-01-22,,Os Balantas de Mansôa,Portos de Bissau,1,0,,,,,,,RSSSF,rsssf:gbis06:51,,
-2005-06-0009,2005/06,Fase única,,2,2006-01-22,,ADR Mansabá,Flamengo de Pefine,,,,,wo,,,,RSSSF,rsssf:gbis06:53,,vitória do ADR Mansabá sem placar conhecido (a página diz só quem venceu)
-2005-06-0010,2005/06,Fase única,,2,2006-01-22,,Desportivo de Farim,Atlético de Bissorã,,,,,wo,,,,RSSSF,rsssf:gbis06:54,,vitória do Desportivo de Farim sem placar conhecido (a página diz só quem venceu)
-2005-06-0011,2005/06,Fase única,,2,2006-01-22,,FC Canchungo,Sporting da Guiné-Bissau,,,,,wo,,,,RSSSF,rsssf:gbis06:55,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
-2005-06-0012,2005/06,Fase única,,2,2006-01-22,,Desportivo de Gabú,Estrela Negra de Bolama,,,,,wo,,,,RSSSF,rsssf:gbis06:56,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
+2005-06-0009,2005/06,Fase única,,2,2006-01-22,,ADR Mansabá,Flamengo de Pefine,,,,,vit_m,,,,RSSSF,rsssf:gbis06:53,,vitória do ADR Mansabá sem placar conhecido (a página diz só quem venceu)
+2005-06-0010,2005/06,Fase única,,2,2006-01-22,,Desportivo de Farim,Atlético de Bissorã,,,,,vit_m,,,,RSSSF,rsssf:gbis06:54,,vitória do Desportivo de Farim sem placar conhecido (a página diz só quem venceu)
+2005-06-0011,2005/06,Fase única,,2,2006-01-22,,FC Canchungo,Sporting da Guiné-Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis06:55,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
+2005-06-0012,2005/06,Fase única,,2,2006-01-22,,Desportivo de Gabú,Estrela Negra de Bolama,,,,,vit_m,,,,RSSSF,rsssf:gbis06:56,,vitória do Desportivo de Gabú sem placar conhecido (a página diz só quem venceu)
 2005-06-0013,2005/06,Fase única,,3,2006-01-29,,Flamengo de Pefine,Benfica de Bissau,1,0,,,,,,,RSSSF,rsssf:gbis06:59,,
 2005-06-0014,2005/06,Fase única,,3,2006-01-29,,Estrela Negra de Bolama,Portos de Bissau,3,2,,,,,,,RSSSF,rsssf:gbis06:60,,
 2005-06-0015,2005/06,Fase única,,3,2006-01-29,,ADR Mansabá,Desportivo de Farim,2,0,,,,,,,RSSSF,rsssf:gbis06:61,,
@@ -4079,7 +4079,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0035,2006/07,Fase única,,15,2007-05-06,,Estrela Negra de Bolama,Mavegro FC,3,0,,,awd,,,,RSSSF,rsssf:gbis07:134,,decidido fora de campo; awarded 3-0; Mavegro dns
 2006-07-0036,2006/07,Fase única,,17,2007-05-19,,Nuno Tristão de Bula,Sporting da Guiné-Bissau,1,0,,,,,,,RSSSF,rsssf:gbis07:144,,
 2006-07-0037,2006/07,Fase única,,17,2007-05-19,,Atlético de Bissorã,Os Balantas de Mansôa,1,1,,,,,,,RSSSF,rsssf:gbis07:146,,
-2006-07-0038,2006/07,Fase única,,18,,,UDIB,Sporting da Guiné-Bissau,,,,,wo,,,,RSSSF,rsssf:gbis07:159,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
+2006-07-0038,2006/07,Fase única,,18,,,UDIB,Sporting da Guiné-Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis07:159,,vitória do Sporting da Guiné-Bissau sem placar conhecido (a página diz só quem venceu)
 2006-07-0039,2006/07,Fase única,,19,2007-05-27,,Sporting da Guiné-Bissau,Os Balantas de Mansôa,0,1,,,,,,,RSSSF,rsssf:gbis07:162,,
 2006-07-0040,2006/07,Fase única,,19,2007-05-27,,Estrela Negra de Bolama,Atlético de Bissorã,3,0,,,,,,,RSSSF,rsssf:gbis07:163,,
 2006-07-0041,2006/07,Fase única,,19,2007-05-27,,Desportivo de Gabú,FC Canchungo,1,2,,,,,,,RSSSF,rsssf:gbis07:164,,
@@ -4098,7 +4098,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0008,2007/08,Fase única,,22,2007-07-31,,Mavegro FC,Os Balantas de Mansôa,1,2,,,,,,,RSSSF,rsssf:gbis08:64,,
 2008-09-0001,2008/09,Fase única,,12,2009-05-17,,Os Balantas de Mansôa,FC Canchungo,3,0,,,awd,,,,RSSSF,rsssf:gbis09:35,,decidido fora de campo; abd 60'; awarded 3-0 to Balantas; FC Canchungo deducted 3 points
 2008-09-0002,2008/09,Fase única,,18,2008-07-04,,Benfica de Bissau,Os Balantas de Mansôa,2,3,,,,,,,RSSSF,rsssf:gbis09:57,,
-2010-11-0001,2010/11,Fase única,,4,,,FC Cuntum,Sporting da Guiné-Bissau,,,,,wo,,,,RSSSF,rsssf:gbis2011:46,,vitória do FC Cuntum sem placar conhecido (a página diz só quem venceu)
+2010-11-0001,2010/11,Fase única,,4,,,FC Cuntum,Sporting da Guiné-Bissau,,,,,vit_m,,,,RSSSF,rsssf:gbis2011:46,,vitória do FC Cuntum sem placar conhecido (a página diz só quem venceu)
 2010-11-0002,2010/11,Fase única,,5,,,Sporting da Guiné-Bissau,Atlético de Bissorã,2,1,,,,,,,RSSSF,rsssf:gbis2011:53,,
 2010-11-0003,2010/11,Fase única,,5,,,Os Balantas de Mansôa,Binar FC,2,2,,,,,,,RSSSF,rsssf:gbis2011:54,,
 2010-11-0004,2010/11,Fase única,,5,,,FC Cuntum,Sporting de Bafatá,3,0,,,,,,,RSSSF,rsssf:gbis2011:55,,
@@ -4107,7 +4107,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0007,2010/11,Fase única,,6,2011-02-05,,Benfica de Bissau,Sporting da Guiné-Bissau,1,0,,,,,,,RSSSF,rsssf:gbis2011:60,,
 2010-11-0008,2010/11,Fase única,,6,2011-02-05,,Os Balantas de Mansôa,FC Cuntum,0,1,,,,,,,RSSSF,rsssf:gbis2011:62,,
 2010-11-0009,2010/11,Fase única,,6,2011-02-05,,Atlético de Bissorã,Sporting de Bafatá,2,0,,,,,,,RSSSF,rsssf:gbis2011:63,,
-2010-11-0010,2010/11,Fase única,,6,2011-02-05,,Portos de Bissau,Mavegro FC,,,,,wo,,,,RSSSF,rsssf:gbis2011:64,,vitória do Portos de Bissau sem placar conhecido (a página diz só quem venceu)
+2010-11-0010,2010/11,Fase única,,6,2011-02-05,,Portos de Bissau,Mavegro FC,,,,,vit_m,,,,RSSSF,rsssf:gbis2011:64,,vitória do Portos de Bissau sem placar conhecido (a página diz só quem venceu)
 2010-11-0011,2010/11,Fase única,,7,2011-02-12,,FC Cuntum,FC Canchungo,,,,,n/p,,,,RSSSF,rsssf:gbis2011:68,,"jogo anulado (3-1); desclassificado (""Canchungo abd at 72'; Canchungo disqualified""); a tabela final o põe como ""DISQUALIFIED"" e os outros com 16 jogos"
 2010-11-0012,2010/11,Fase única,,7,2011-02-12,,Binar FC,Mavegro FC,0,2,,,,,,,RSSSF,rsssf:gbis2011:69,,
 2010-11-0013,2010/11,Fase única,,7,2011-02-12,,Sporting de Bafatá,Benfica de Bissau,0,4,,,,,,,RSSSF,rsssf:gbis2011:70,,
@@ -4141,17 +4141,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0041,2010/11,Fase única,,13,2011-04-21,,Atlético de Bissorã,Portos de Bissau,1,0,,,,,,,RSSSF,rsssf:gbis2011:123,,
 2010-11-0042,2010/11,Fase única,,13,2011-04-21,,Binar FC,Sporting de Bafatá,0,2,,,,,,,RSSSF,rsssf:gbis2011:124,,
 2010-11-0043,2010/11,Fase única,,14,2011-05-08,,Atlético de Bissorã,Sporting da Guiné-Bissau,0,0,,,,,,,RSSSF,rsssf:gbis2011:127,,
-2010-11-0044,2010/11,Fase única,,14,2011-05-08,,Binar FC,Os Balantas de Mansôa,,,,,wo,,,,RSSSF,rsssf:gbis2011:128,,vitória do Os Balantas de Mansôa sem placar conhecido (a página diz só quem venceu)
-2010-11-0045,2010/11,Fase única,,14,2011-05-08,,Sporting de Bafatá,FC Cuntum,,,,,wo,,,,RSSSF,rsssf:gbis2011:129,,vitória do Sporting de Bafatá sem placar conhecido (a página diz só quem venceu)
+2010-11-0044,2010/11,Fase única,,14,2011-05-08,,Binar FC,Os Balantas de Mansôa,,,,,vit_v,,,,RSSSF,rsssf:gbis2011:128,,vitória do Os Balantas de Mansôa sem placar conhecido (a página diz só quem venceu)
+2010-11-0045,2010/11,Fase única,,14,2011-05-08,,Sporting de Bafatá,FC Cuntum,,,,,vit_m,,,,RSSSF,rsssf:gbis2011:129,,vitória do Sporting de Bafatá sem placar conhecido (a página diz só quem venceu)
 2010-11-0046,2010/11,Fase única,,14,2011-05-08,,Mavegro FC,FC Canchungo,,,,,n/p,,,,RSSSF,rsssf:gbis2011:130,,"jogo anulado; desclassificado (""Canchungo abd at 72'; Canchungo disqualified""); a tabela final o põe como ""DISQUALIFIED"" e os outros com 16 jogos"
 2010-11-0047,2010/11,Fase única,,14,2011-05-08,,Portos de Bissau,Benfica de Bissau,,,,,emp,,,,RSSSF,rsssf:gbis2011:131,,empate sem placar conhecido (a página diz só que foi empate)
-2010-11-0048,2010/11,Fase única,,15,2011-05-15,,Sporting da Guiné-Bissau,Benfica de Bissau,,,,,wo,,,,RSSSF,rsssf:gbis2011:134,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
+2010-11-0048,2010/11,Fase única,,15,2011-05-15,,Sporting da Guiné-Bissau,Benfica de Bissau,,,,,vit_v,,,,RSSSF,rsssf:gbis2011:134,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
 2010-11-0049,2010/11,Fase única,,15,2011-05-15,,FC Cuntum,Os Balantas de Mansôa,0,0,,,,,,,RSSSF,rsssf:gbis2011:135,,
 2010-11-0050,2010/11,Fase única,,15,2011-05-15,,Sporting de Bafatá,Atlético de Bissorã,2,1,,,,,,,RSSSF,rsssf:gbis2011:136,,
 2010-11-0051,2010/11,Fase única,,15,2011-05-15,,Mavegro FC,Portos de Bissau,,,,,emp,,,,RSSSF,rsssf:gbis2011:137,,empate sem placar conhecido (a página diz só que foi empate)
 2010-11-0052,2010/11,Fase única,,15,2011-05-15,,Binar FC,FC Canchungo,,,,,n/p,,,,RSSSF,rsssf:gbis2011:138,,"jogo anulado; desclassificado (""Canchungo abd at 72'; Canchungo disqualified""); a tabela final o põe como ""DISQUALIFIED"" e os outros com 16 jogos"
 2010-11-0053,2010/11,Fase única,,16,2011-05-21,,Atlético de Bissorã,Os Balantas de Mansôa,1,0,,,,,,,RSSSF,rsssf:gbis2011:142,,
-2010-11-0054,2010/11,Fase única,,16,2011-05-22,,Benfica de Bissau,Sporting de Bafatá,,,,,wo,,,,RSSSF,rsssf:gbis2011:146,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
+2010-11-0054,2010/11,Fase única,,16,2011-05-22,,Benfica de Bissau,Sporting de Bafatá,,,,,vit_m,,,,RSSSF,rsssf:gbis2011:146,,vitória do Benfica de Bissau sem placar conhecido (a página diz só quem venceu)
 2010-11-0055,2010/11,Fase única,,17,2011-05-28,,Atlético de Bissorã,FC Canchungo,,,,,n/p,,,,RSSSF,rsssf:gbis2011:165,,"jogo anulado; Canchungo abd at 72'; Canchungo disqualified; desclassificado (""Canchungo abd at 72'; Canchungo disqualified""); a tabela final o põe como ""DISQUALIFIED"" e os outros com 16 jogos"
 2010-11-0056,2010/11,Fase única,,18,2011-06-04,,Benfica de Bissau,FC Canchungo,,,,,n/p,,,,RSSSF,rsssf:gbis2011:168,,"jogo anulado; Canchungo disqualified; desclassificado (""Canchungo abd at 72'; Canchungo disqualified""); a tabela final o põe como ""DISQUALIFIED"" e os outros com 16 jogos"
 2010-11-0057,2010/11,Fase única,,18,2011-06-04,,Binar FC,Atlético de Bissorã,0,3,,,,,,,RSSSF,rsssf:gbis2011:172,,

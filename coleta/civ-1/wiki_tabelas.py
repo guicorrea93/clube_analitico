@@ -135,6 +135,7 @@ def campeoes() -> dict[str, tuple[str, str]]:
 # (nesses anos, a contagem dos gols com autor, quando há). O nome é o da Wikipédia (nome e sobrenome).
 _LISTA_R, _PAG_R = "RSSSF (lista de artilheiros, ivotops.html)", "RSSSF (página da temporada)"
 _W = "; a Wikipédia en dá o mesmo"
+_WF = "Wikipédia en (lista de artilheiros do artigo da liga) e Wikipédia fr (artigo da temporada)"
 ARTILHEIROS: dict[str, list[tuple[str, str, int, str]]] = {
     "1992": [("Abdoulaye Traoré", "ASEC", 11, _LISTA_R + _W)],
     "1993": [("Ahmed Ouattara", "Africa", 13, _LISTA_R + _W)],
@@ -151,6 +152,16 @@ ARTILHEIROS: dict[str, list[tuple[str, str, int, str]]] = {
     "2007": [("Lébry Ouraga", "Bingerville", 16, _PAG_R + _W)],
     "2008": [("Gohi Bi Zoro Cyriac", "ASEC Mimosas", 21, _PAG_R + _W)],
     "2011": [("Kévin Zougoula", "Séwé Sport", 11, _PAG_R + _W)],
+    # sem RSSSF: a lista da Wikipédia en e a infobox da Wikipédia fr da temporada ("meilleur buteur") dão o mesmo jogador
+    # (duas fontes, regra da D-75, revisão CIV1-016; a fr pode ter copiado a en). Os gols são os da en (a fr dá os mesmos
+    # quando dá o número)
+    "2001": [("Jean-Marc Bénie", "Stella", 20, _WF)],
+    "2015/16": [("Wilfried Yessoh", "Denguélé", 17, _WF + " (a fr: \"Kisito\", Nguessan Wilfried Kisito Yessoh, sem o número)")],
+    "2016/17": [("Aristide Bancé", "ASEC", 13, _WF + " (a fr sem o número de gols)")],
+    "2017/18": [("William Togui", "SC Gagnoa", 23, _WF)],
+    "2018/19": [("Mohamed Sylla", "SC Gagnoa", 13, _WF + " (a fr: Sidiki Mohamed Sylla)")],
+    "2022/23": [("Béranger Diby", "San-Pédro", 14, _WF + " (a en: \"Gautier Diby\"; o artigo da temporada, com a fonte "
+                                                      "sport-ivoire.ci, dá 14; a fr sem o número)")],
 }
 
 

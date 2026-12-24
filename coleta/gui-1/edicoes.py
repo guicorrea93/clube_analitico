@@ -114,8 +114,9 @@ _POR["1982"].obs = "a RSSSF só traz o campeão (final: AS Kaloum Star 2-1 Kakim
 _POR["2004"].obs = ("não houve campeonato: o Fello Star ganhou a copa de 2004 e foi à Champions League da CAF de 2005, e a "
                     "federação o considera campeão (a RSSSF o conta; a Wikipédia en dá \"not held\"; decisão do Guilherme, "
                     "16/12/2026)")
-_POR["1980"].obs = "a RSSSF só traz o campeão (final: AS Kaloum Star 1-0 Gbessia FC)"
-_POR["1983"].obs = "a RSSSF só traz o campeão (final: Hafia FC 1-1, 3-3 e 1-0 Horoya AC)"
+_POR["1980"].obs = "a RSSSF só traz o campeão e a final (AS Kaloum Star 1-0 Gbessia FC; vice pela D-115 A)"
+_POR["1982"].obs = _POR["1982"].obs.replace("só traz o campeão (final:", "só traz o campeão e a final (vice pela D-115 A;")
+_POR["1983"].obs = "a RSSSF só traz o campeão e a final (Hafia FC 1-1, 3-3 e 1-0 Horoya AC; vice pela D-115 A)"
 _POR["1997"].cancelada = "campeonato cancelado, sem campeão"
 
 # ------------------------------------------------------------------------------------------------ fonte de cada período
@@ -141,5 +142,19 @@ for _t, _pc in _PARCIAL.items():
 for _x in EDICOES:
     if _x.ano_inicio <= 1992:
         _x.sistema = (2, 1, 0)
+# 1993 a 1997: sem tabela nem fonte do sistema de pontos (GUI1-014): pontos vazios, com a nota
+SEM_SISTEMA = {"1993", "1994", "1995", "1996", "1997"}
 _POR["2019/20"].obs = ("abandonado logo depois da metade; o líder, Horoya AC, foi à Champions League da CAF e é o campeão "
-                       "pela federação")
+                       "pela federação (a RSSSF, nota [*2]); a Wikipédia fr cita o presidente da LGFP (\"aucun titre ne sera "
+                       "décerné\", 30/04/2020), mas o palmarès da fr e a en contam o Horoya (decisão D-114 A)")
+# 2004 e 2019/20: o título da federação, como a lista da RSSSF (decisão D-114 A, GUI1-020)
+_POR["2004"].obs = ("não houve campeonato: o Fello Star ganhou a copa de 2004 e foi à Champions League da CAF de 2005, e a "
+                    "federação o considera campeão (a RSSSF o conta, nota [*1]); as Wikipédias en (\"not held\") e fr "
+                    "(\"annulé\") não contam esse título (decisão D-114 A)")
+# 1965: a final da lista foi contra o "Kindia", seleção do distrito (D-115 A, GUI1-003): sem vice
+_POR["1965"].obs += ("; sem vice: o \"Kindia\" da final é a seleção do distrito (a RSSSF: \"between independence and 1970, "
+                     "teams were formed at district level\"), não um clube")
+# 2015/16: a repescagem do rebaixamento (Ashanti GB 2-0 Flamme Olympique), depois dos artilheiros (GUI1-001): fora da
+# tabela final (plano 2.2), na fase "Desempate do rebaixamento"
+_POR["2015/16"].trechos = _POR["2015/16"].trechos + [("guinea2016", 308, 314)]
+_POR["2015/16"].fases = [(r"^Relegation Playoff\s*$", "Desempate do rebaixamento")]

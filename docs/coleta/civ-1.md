@@ -47,14 +47,14 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 | 1990 | 1 | 0 (0) | 0 | 0 | 0 / 0 | ASEC Mimosas | sem jogos (só o campeão) |
 | 1991 | 16 | 0 (0) | 0 | 0 | 0 / 0 | ASEC Mimosas | sem jogos (só a tabela final) |
 | 1992 | 1 | 0 (0) | 0 | 0 | 0 / 0 | ASEC Mimosas | sem jogos (só o campeão) |
-| 1993 | 1 | 0 (0) | 0 | 0 | 0 / 0 | ASEC Mimosas | sem jogos (só o campeão) |
+| 1993 | 16 | 0 (0) | 0 | 0 | 0 / 0 | ASEC Mimosas | sem jogos (só os participantes e o campeão) |
 | 1994 | 6 | 0 (0) | 0 | 0 | 0 / 0 | ASEC Mimosas | sem jogos (só a tabela final) |
 | 1995 | 6 | 0 (0) | 0 | 0 | 0 / 0 | ASEC Mimosas | sem jogos (só a tabela final) |
 | 1996 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Africa Sports | sem jogos (só o campeão) |
 | 1997 | 16 | 142 (142) | 250 | 0 | 1 / 0 | ASEC Mimosas | 2 grupos + fase final |
 | 1998 | 16 | 142 (142) | 301 | 0 | 3 / 0 | ASEC Mimosas | 2 grupos + fase final |
-| 1999 | 20 | 201 (201) | 411 | 54 | 0 / 1 | Africa Sports | 2 grupos + fase final |
-| 2000 | 16 | 143 (143) | 346 | 0 | 2 / 1 | ASEC Mimosas | 2 grupos + desempate + fase final |
+| 1999 | 20 | 201 (210) | 410 | 71 | 1 / 0 | Africa Sports | jogos incompletos (faltam 9 jogos da 1ª fase) |
+| 2000 | 16 | 143 (143) | 346 | 0 | 2 / 1 | ASEC Mimosas | 2 grupos + fase final + desempate |
 | 2001 | 12 | 132 (132) | 359 | 0 | 1 / 0 | ASEC Mimosas | pontos corridos |
 | 2002 | 16 | 142 (142) | 323 | 0 | 3 / 0 | ASEC Mimosas | 2 grupos + fase final |
 | 2003 | 16 | 142 (142) | 371 | 0 | 2 / 1 | ASEC Mimosas | 2 grupos + fase final |
@@ -65,8 +65,8 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 | 2008 | 14 | 185 (185) | 395 | 155 | 1 / 0 | Africa Sports | pontos corridos |
 | 2009 | 14 | 182 (182) | 349 | 9 | 1 / 0 | ASEC Mimosas | pontos corridos |
 | 2010 | 14 | 182 (182) | 374 | 0 | 1 / 0 | ASEC Mimosas | pontos corridos |
-| 2011 | 14 | 0 (0) | 0 | 0 | 0 / 0 | Africa Sports | sem jogos (só a tabela final) |
-| 2012 | 14 | 0 (0) | 0 | 0 | 0 / 0 | Séwé Sport | sem jogos (só a tabela final) |
+| 2011 | 14 | 105 (105) | 222 | 0 | 0 / 0 | Africa Sports | jogos incompletos (faltam 9 jogos da 1ª fase e os 6 do grupo do rebaixamento) |
+| 2012 | 14 | 106 (106) | 215 | 0 | 0 / 0 | Séwé Sport | jogos incompletos (faltam 14 jogos da 1ª fase) |
 | 2012/13 | 14 | 182 (182) | 381 | 0 | 1 / 0 | Séwé Sport | pontos corridos |
 | 2013/14 | 14 | 182 (182) | 353 | 0 | 1 / 0 | Séwé Sport | pontos corridos |
 | 2014/15 | 14 | 183 (183) | 308 | 0 | 1 / 0 | AS Tanda | pontos corridos |
@@ -78,7 +78,7 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 | 2020/21 | 14 | 97 (97) | 184 | 0 | 3 / 0 | ASEC Mimosas | 2 grupos + fase final |
 | 2021/22 | 14 | 183 (183) | 391 | 0 | 1 / 0 | ASEC Mimosas | pontos corridos |
 | 2022/23 | 16 | 242 (242) | 505 | 0 | 1 / 0 | ASEC Mimosas | pontos corridos |
-| 2023/24 | 16 | 241 (241) | 516 | 0 | 1 / 0 | FC San-Pédro | pontos corridos |
+| 2023/24 | 16 | 241 (241) | 517 | 0 | 0 / 1 | FC San-Pédro | pontos corridos |
 | 2024/25 | 16 | 240 (240) | 513 | 0 | 1 / 0 | Stade d'Abidjan | pontos corridos |
 | 2025/26 | 16 | 240 (240) | 480 | 0 | 1 / 0 | ASEC Mimosas | pontos corridos |
 
@@ -218,7 +218,7 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 
 ### 1993
 
-- a RSSSF só traz o campeão
+- a RSSSF só traz os participantes (dois grupos de 8 e os 8 da fase final, sem a ordem) e o campeão
 
 ### 1994
 
@@ -234,7 +234,15 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 
 ### 1997
 
-- as tabelas dos dois grupos da 1ª fase só têm pontos e saldo: os clubes que não foram à "Super Division" ficam na ordem calculada com os jogos, e os rebaixados (Daloa, Oumé, Bassam e Lazer) vêm da página
+- as tabelas dos dois grupos da 1ª fase só têm pontos e saldo (e os jogos têm muitos "w-l" e "tie" sem placar): os clubes que não foram à "Super Division" entram com os pontos da página, sem os números calculados com os jogos (classificação parcial, CIV1-004), na ordem dos pontos e do saldo (D-02); o Lazer, que desistiu ("withdrew"), fica no fim; os rebaixados (Daloa, Oumé, Bassam e Lazer) vêm da página
+- o "Bassam" rebaixado é o JS Bassam, não o USC Bassam, que estava na 2ª divisão e subiu para 1998 (decisão D-76; Wikipédia fr 1997)
+- corrigido — ASEC Mimosas x Issia Wazi (1997-03-18): "played Mar 18"
+- corrigido — Africa Sports x Sabé Sports (None): "played later" / "later": jogado depois, sem data na página
+- corrigido — Stade d'Abidjan x Sabé Sports (None): "played later" / "later": jogado depois, sem data na página
+- corrigido — JS Bassam x FC Man (1997-04-10): "played Apr 10"
+- corrigido — Stella Club d'Adjamé x JS Bassam (None): "played later" / "later": jogado depois, sem data na página
+- corrigido — Stade d'Abidjan x JS Bassam (1997-05-21): "played May 21"
+- corrigido — Réveil Club de Daloa x Issia Wazi (1997-06-04): "played Jun 4"
 - linha lida como jogo e descartada (clube não reconhecido): ivo97:25 «7. Daloa x Relegated»
 - linha lida como jogo e descartada (clube não reconhecido): ivo97:26 «8. Oume x Relegated»
 - linha lida como jogo e descartada (clube não reconhecido): ivo97:38 «7. Bassam x Relegated»
@@ -247,43 +255,56 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 - W.O./pontos para o mandante — Réveil Club de Daloa AS Oumé (1997-03-15): +1 GD
 - W.O./pontos para o mandante — ASC Bouaké Séwé Sport (1997-03-15): +1 GD
 - W.O./pontos para o visitante — Stella Club d'Adjamé Stade d'Abidjan (1997-03-15): +1 GD
-- W.O./pontos para o mandante — AS Indenié USC Bassam (1997-03-15): +1 GD
+- W.O./pontos para o mandante — AS Indenié JS Bassam (1997-03-15): +1 GD
 - W.O./pontos para o mandante — Issia Wazi Réveil Club de Daloa (1997-04-05): +1 GD
-- W.O./pontos para o visitante — Stade d'Abidjan Sabé Sports (1997-04-05): played later; +1 GD
-- W.O./pontos para o mandante — USC Bassam FC Man (1997-04-05): played Apr 10; +2 GD
+- W.O./pontos para o visitante — Stade d'Abidjan Sabé Sports (s/d): played later; +1 GD
+- W.O./pontos para o mandante — JS Bassam FC Man (1997-04-10): played Apr 10; +2 GD
 - W.O./pontos para o visitante — Africa Sports Stade d'Abidjan (1997-04-12): +1 GD?
 - W.O./pontos para o mandante — Issia Wazi AS Oumé (1997-04-19): inferred +2 GD; reported 1-1
-- W.O./pontos para o mandante — Stella Club d'Adjamé USC Bassam (1997-04-19): played later; +1 GD?
+- W.O./pontos para o mandante — Stella Club d'Adjamé JS Bassam (s/d): played later; +1 GD?
 - W.O./pontos para o mandante — ASEC Mimosas ASC Bouaké (1997-04-26): +2 GD
 - decidido fora de campo — Stella Club d'Adjamé Lazer (1997-04-26): awarded 2-0
 - decidido fora de campo — Lazer Stade d'Abidjan (1997-05-10): awarded 0-2
 - decidido fora de campo — Lazer Africa Sports (1997-05-17): awarded 0-2
-- W.O./pontos para o mandante — Stade d'Abidjan USC Bassam (1997-05-17): played May 21; +1 GD?
+- W.O./pontos para o mandante — Stade d'Abidjan JS Bassam (1997-05-21): played May 21; +1 GD?
 - W.O./pontos para o visitante — Séwé Sport ASC Bouaké (1997-05-24): +1 GD
 - W.O./pontos para o mandante — AS Oumé Réveil Club de Daloa (1997-05-24): +1 GD
 - decidido fora de campo — FC Man Lazer (1997-05-24): awarded 2-0
 - W.O./pontos para o visitante — SC Gagnoa Séwé Sport (1997-05-31): +2 GD?
 - W.O./pontos para o mandante — Sabé Sports Stade d'Abidjan (1997-05-31): +1 GD
 - W.O./pontos para o mandante — Africa Sports Stella Club d'Adjamé (1997-05-31): +1 GD
-- W.O./pontos para o mandante — FC Man USC Bassam (1997-05-31): +1 GD
+- W.O./pontos para o mandante — FC Man JS Bassam (1997-05-31): +1 GD
 - decidido fora de campo — Lazer AS Indenié (1997-05-31): awarded 0-2
-- decidido fora de campo — USC Bassam Lazer (1997-06-07): awarded 2-0
+- decidido fora de campo — JS Bassam Lazer (1997-06-07): awarded 2-0
 - W.O./pontos para o visitante — AS Oumé Issia Wazi (1997-06-29): unknown GD
 - decidido fora de campo — Sabé Sports Lazer (1997-06-29): awarded 2-0
 
 ### 1998
 
 - W.O. com dois placares (regra da federação marfinense): o vencedor fica com o placar dado a ele ("awarded 2-0 to the winners") e a tabela conta 0-5 contra o perdedor ("and 0-5 against the losers"). O jogo fica com o placar do vencedor e a observação diz os 0-5; a conferência conta os 5 gols sofridos do perdedor
+- corrigido — Issia Wazi x USC Bassam (1998-04-29): mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
 - decidido fora de campo — AS Indenié Stade d'Abidjan (1998-01-10): awarded 1-0 to Stade and 0-5 against ASI for ineligible player; originally 2-1
 
 ### 1999
 
-- as listas dos dois grupos da 1ª fase só têm a ordem e os pontos: os clubes que não foram à "Super Division" ficam na ordem calculada com os jogos, e os seis rebaixados vêm da página ("[relegated]")
+- as listas dos dois grupos da 1ª fase só têm a ordem e os pontos (o grupo B nem os pontos: "There were too many missing results to reconstruct the final table in Pool B"): os clubes que não foram à "Super Division" entram com a posição no grupo e os pontos que a página dá, sem os números calculados com os jogos (classificação parcial, CIV1-004); sem os pontos do grupo B, a ordem é a da posição no grupo (o 4º do A, o 4º do B, o 5º do A...); os seis rebaixados vêm da página ("[relegated]")
+- faltam 9 jogos da 1ª fase (a página marca as rodadas sem resultado: "[*15,18]"): 171 de 180 (CIV1-005)
 - na "Super Division" os autores dos gols vêm sem colchetes, numa coluna à direita do placar
-- USC Bassam e CO Korhogo não fecham com a tabela da "Super Division": com o Korhogo 4-1 Bassam da última rodada invertido (1-4) as duas linhas fechariam, mas só a tabela indica isso (não há outra fonte); o placar fica o da página
-- tabela publicada x jogos — ivo99:361: USC Bassam tabela [10, 3, 1, 6, 8, 21] jogos [10, 2, 1, 7, 5, 24] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- tabela publicada x jogos — ivo99:361: CO Korhogo tabela [10, 2, 1, 7, 8, 26] jogos [10, 3, 1, 6, 11, 23] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- provável jogo da diferença: CO Korhogo 4-1 USC Bassam (1999-11-30, ivo99:440); com 1-4 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
+- Korhogo x Bassam da última rodada: a página dá 4-1, mas a tabela da "Super Division" só fecha com 1-4, o placar da matriz de resultados da Wikipédia fr; fica 1-4 (CIV1-007)
+- corrigido — RFC Daoukro x Stade d'Abidjan (1999-08-19): "[Aug 19 *]": o 0-2 é o do replay de 19/08 (nota do asterisco)
+- corrigido — CO Korhogo x Rio Sports d'Anyama (1999-05-22): a nota do asterisco (replay em 19/08) é do Daoukro x Stade
+- corrigido — CO Korhogo x Stella Club d'Adjamé (1999-05-29): "[abandoned]" sem "result stood" nem placar dado: abandonado, não vale na tabela (como os outros abandonados)
+- corrigido — SOA x Issia Wazi (1999-06-03): "[Jun 3 - inferred]"
+- corrigido — Réveil Club de Daloa x Stade d'Abidjan (None): "played later" / "later": jogado depois, sem data na página
+- corrigido — SC Gagnoa x Séwé Sport (1999-07-31): "[awarded*]": 0-0 em campo e derrota do Gagnoa por jogador irregular (nota do asterisco)
+- corrigido — AS Oumé x Rio Sports d'Anyama (1999-07-31): a nota do asterisco do Gagnoa x San Pedro não é autor de gol
+- corrigido — CO Korhogo x Stade d'Abidjan (1999-09-04): mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- corrigido — Sabé Sports x Africa Sports (1999-11-06): mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- corrigido — USC Bassam x ASEC Mimosas (1999-11-20): mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- corrigido — USC Bassam x Stade d'Abidjan (1999-11-17): mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- corrigido — CO Korhogo x Africa Sports (1999-11-24): mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- corrigido — USC Bassam x Sabé Sports (1999-11-24): mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- corrigido — CO Korhogo x USC Bassam (1999-11-30): a página dá 4-1, mas a tabela dela (Bassam 8-21, Korhogo 8-26) só fecha com 1-4, o placar da matriz de resultados da Wikipédia fr
 - W.O./pontos para o mandante — FC Man SC Gagnoa (1999-02-10): bt; inferred (by 1 goal)
 - W.O./pontos para o mandante — AS Oumé Satellite FC (1999-02-10): bt; inferred (by 2 goals)
 - W.O./pontos para o mandante — ASC Bouaké CO Korhogo (1999-02-10): bt; inferred (by 1 goal)
@@ -297,6 +318,7 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 - W.O./pontos para o mandante — Sabé Sports Issia Wazi (1999-04-24): bt; inferred (by 1 goal)
 - W.O./pontos para o mandante — SOA Satellite FC (1999-05-25): bt; inferred (by 1 goal)
 - W.O./pontos para o mandante — AS Indenié Réveil Club de Daloa (1999-05-29): bt; inferred (by 2 goals)
+- abandonado/suspenso, sem valer — CO Korhogo 1-0 Stella Club d'Adjamé (1999-05-29): abandoned
 - W.O./pontos para o mandante — RFC Daoukro Réveil Club de Daloa (1999-06-26): bt; inferred (by 1 goal)
 - W.O./pontos para o mandante — Stade d'Abidjan AS Indenié (1999-06-26): bt; inferred (by 1 goal)
 - W.O./pontos para o mandante — ASC Bouaké Rio Sports d'Anyama (1999-06-26): bt; inferred (by 5 goals?)
@@ -307,7 +329,7 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 - W.O./pontos para o mandante — USC Bassam FC Man (1999-07-04): bt
 - W.O./pontos para o mandante — Satellite FC CO Korhogo (1999-07-04): bt; inferred (by 3 goals)
 - W.O./pontos para o mandante — Stella Club d'Adjamé ASC Bouaké (1999-07-04): bt; inferred (by 5 goals?)
-- decidido fora de campo — SC Gagnoa Séwé Sport (1999-07-31): awarded*
+- W.O./pontos para o visitante — SC Gagnoa Séwé Sport (1999-07-31): o Gagnoa escalou um jogador irregular e perdeu os pontos (decisão de 19/08)
 - W.O./pontos para o mandante — Réveil Club de Daloa USC Bassam (1999-08-14): bt; inferred (by 1 goal)
 - W.O./pontos para o mandante — Séwé Sport AS Indenié (1999-08-14): bt; inferred
 - W.O./pontos para o visitante — Rio Sports d'Anyama CO Korhogo (1999-08-14): lt; inferred (by 1 goal)
@@ -317,11 +339,27 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 ### 2000
 
 - o Alliance Bouaké não fecha com a tabela do grupo A: a própria página avisa que "other tables suggest 1st round match SOA vs Alliance finished 0-4 instead of 4-4" (o jogo traz "[0-4?]"), mas nem com 0-4 a linha fecha; o placar fica o da página (4-4)
+- Africa Sports e Sabé terminaram a fase final com 16 pontos; o desempate do 2º lugar (Africa 2-2 Sabé, 3-0 nos pênaltis, 28/11) dá o 2º lugar ao Africa (CIV1-001); a classificação fica com os números da fase final
 - tabela publicada x jogos — ivo00:16: Alliance Bouaké tabela [14, 5, 4, 5, 15, 23] jogos [14, 4, 6, 4, 15, 23] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- corrigido — Africa Sports x FC Man (None): mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- corrigido — Toumodi FC x USC Bassam (None): mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- corrigido — Satellite FC x Africa Sports (2000-03-25): mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- corrigido — Africa Sports x Jeunesse Club d'Abidjan (None): "played later" / "later": jogado depois, sem data na página
+- corrigido — CO Korhogo x Satellite FC (2000-05-21): mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- corrigido — Stella Club d'Adjamé x SOA (2000-05-21): mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- corrigido — Satellite FC x Stade d'Abidjan (None): mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
 - decidido fora de campo — ASEC Mimosas Stade d'Abidjan (2000-10-18): awarded 5-0 due to forfait
 
 ### 2001
 
+- corrigido — Alliance Bouaké x Africa Sports (None): "Round 6 [Mar 7-9]", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): data deixada em branco
+- corrigido — RFC Daoukro x Toumodi FC (None): "Round 6 [Mar 7-9]", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): data deixada em branco
+- corrigido — ASEC Mimosas x CO Korhogo (None): "Round 6 [Mar 7-9]", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): data deixada em branco
+- corrigido — Réveil Club de Daloa x Sabé Sports (None): "Round 6 [Mar 7-9]", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): data deixada em branco
+- corrigido — FC Man x Stade d'Abidjan (None): "Round 6 [Mar 7-9]", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): data deixada em branco
+- corrigido — Satellite FC x CO Bouaflé (None): "Round 6 [Mar 7-9]", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): data deixada em branco
+- corrigido — ASEC Mimosas x Stade d'Abidjan (2001-08-02): mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
+- corrigido — Stade d'Abidjan x Africa Sports (2001-09-16): mando pela matriz de resultados da Wikipédia fr (a RSSSF repete o mandante do outro jogo do par)
 - W.O./pontos para o visitante — FC Man Alliance Bouaké (s/d): lt; inferred; by 1 goal?
 
 ### 2002
@@ -387,11 +425,20 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 
 ### 2011
 
-- a RSSSF só traz as tabelas (1ª fase em dois grupos, grupo do título e grupo do rebaixamento)
+- os jogos vêm do Soccerway (decisão D-78): 105 dos 120; o grupo do título tem os 30 jogos e fecha com a tabela da RSSSF; da 1ª fase faltam 9 jogos (75 de 84) e do grupo do rebaixamento os 6. Os jogos que o feed traz fecham com as tabelas dos grupos da RSSSF (as diferenças são só os jogos que faltam). A classificação segue as tabelas da RSSSF
+- jogos incompletos (faltam 9 jogos da 1ª fase e os 6 do grupo do rebaixamento)
+- a RSSSF só traz as tabelas (1ª fase em dois grupos, grupo do título e grupo do rebaixamento); os jogos vêm do Soccerway (decisão D-78)
+- Soccerway: base dos jogos (105 jogos do feed da página de resultados, coleta/civ-1/soccerway.py; decisão D-78)
 
 ### 2012
 
-- a RSSSF só traz as tabelas (1ª fase em dois grupos, grupo do título e grupo do rebaixamento)
+- os jogos vêm do Soccerway (decisão D-78): 106 dos 120; o grupo do título (30) e o do rebaixamento (6) estão completos e fecham com a RSSSF, fora o ASI x SOA (Soccerway 3-0): a RSSSF diz que o jogo terminou 2-2 e foi dado ao ASI (vitória com 2-2 para ele, derrota por 0-5 para o SOA); da 1ª fase faltam 14 jogos (70 de 84). A classificação segue as tabelas da RSSSF
+- grupo A da 1ª fase: a RSSSF diz que o Africa Sports e o EF Yéo Martial tiveram um jogo dado por 0-5 contra eles que tinha terminado em vitória de 1-0 do adversário; o Soccerway não diz qual (o Africa perdeu por 1-0 do Bassam e do ASI) e os jogos ficam com o placar de campo
+- jogos incompletos (faltam 14 jogos da 1ª fase)
+- a RSSSF só traz as tabelas (1ª fase em dois grupos, grupo do título e grupo do rebaixamento); os jogos vêm do Soccerway (decisão D-78)
+- Soccerway: base dos jogos (106 jogos do feed da página de resultados, coleta/civ-1/soccerway.py; decisão D-78)
+- corrigido — AS Indenié x SOA (2012-07-09): 2-2 em campo, vitória dada ao ASI (com 2-2) e derrota por 0-5 ao SOA (nota da RSSSF); o Soccerway dá 3-0
+- W.O./pontos para o mandante — AS Indenié 3-0 SOA (2012-07-09)
 
 ### 2012/13
 
@@ -429,7 +476,7 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 
 ### 2019/20
 
-- sem ocorrências
+- interrompida em março de 2020 (Covid-19) depois de 20 das 26 rodadas (último jogo em 08/03/2020) e encerrada em 25/06/2020 com o título para o líder (L'Équipe, 26/06/2020; RSSSF: "Table at abandonment"); no começo foi anunciado que ninguém cairia, mas WAC e Issia Wazi foram rebaixados
 
 ### 2020/21
 
@@ -447,6 +494,10 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 
 ### 2023/24
 
+- SOL FC x AS Indenié da última rodada: a RSSSF dá 2-0, o Soccerway dá 3-0 e as tabelas da Wikipédia en e fr (SOL 32-31, ASI 27-47) fecham com o 3-0; fica 3-0 (CIV1-008). A tabela da RSSSF segue o 2-0 e não fecha nas linhas dos dois; a classificação usa os números dos jogos, e o SOL (32-31) fica em 9º, à frente do CO Korhogo (31-31), os dois com 40 pontos
+- tabela publicada x jogos — ivo2024:26: SOL FC tabela [30, 10, 10, 10, 31, 31] jogos [30, 10, 10, 10, 32, 31] — a tabela da Wikipédia fecha com os jogos: erro de digitação da tabela da RSSSF (a classificação usa os números dos jogos)
+- tabela publicada x jogos — ivo2024:26: AS Indenié tabela [30, 6, 8, 16, 27, 46] jogos [30, 6, 8, 16, 27, 47] — a tabela da Wikipédia fecha com os jogos: erro de digitação da tabela da RSSSF (a classificação usa os números dos jogos)
+- corrigido — SOL FC x AS Indenié (2024-06-01): a RSSSF dá 2-0 (e a tabela dela segue o 2-0); o Soccerway dá 3-0 e as tabelas da Wikipédia en e fr (SOL 32-31, ASI 27-47) fecham com o 3-0
 - abandonado/suspenso, sem valer — SOL FC Stella Club d'Adjamé (2024-03-03): abandoned at 0-0 in 29' due to heavy rain
 - decidido fora de campo — Racing Club d'Abidjan Bouaké FC (2024-05-18): awarded 0-3; abandoned at 2-2 in 85'; Racing walked off;
 

@@ -308,8 +308,8 @@ Gerado por `python coleta/gha-1/importar.py`. Pacote em `data/coleta/gha-1/pacot
 ### 2004/05
 
 - dois grupos, jogo do título (Hearts of Oak 1-0 Asante Kotoko, abril de 2005), 3º lugar e desempate do rebaixamento
-- abandonado/suspenso, sem valer — Okwahu United Ashanti Gold (2005-09-19): abandoned at 1-0 in 18' due to rain
-- abandonado/suspenso, sem valer — King Faisal Babes Okwahu United (2005-10-03): abandoned at 1-0 at half-time due to rain
+- abandonado/suspenso, sem valer — Okwahu United Ashanti Gold (2004-09-19): abandoned at 1-0 in 18' due to rain
+- abandonado/suspenso, sem valer — King Faisal Babes Okwahu United (2004-10-03): abandoned at 1-0 at half-time due to rain
 
 ### 2005
 

@@ -255,7 +255,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0008,2001,Fase única,,,2001-04-06,,Masaka Local Council,SC Villa,0,1,,,,,,,RSSSF,rsssf:oeg01:50,,
 2001-0009,2001,Fase única,,,2001-04-06,,SCOUL,Chicago FC,0,0,,,,,,,RSSSF,rsssf:oeg01:51,,
 2001-0010,2001,Fase única,,,2001-04-07,,Horizon FC,Simba FC,0,0,,,,,,,RSSSF,rsssf:oeg01:53,,
-2001-0011,2001,Fase única,,,2001-04-08,,Uganda Police FC,Express FC,,,,,wo,,,,RSSSF,rsssf:oeg01:55,,vitória do Express FC sem placar conhecido (a página diz só quem venceu)
+2001-0011,2001,Fase única,,,2001-04-08,,Uganda Police FC,Express FC,,,,,vit_v,,,,RSSSF,rsssf:oeg01:55,,vitória do Express FC sem placar conhecido (a página diz só quem venceu)
 2001-0012,2001,Fase única,,,2001-04-09,,SC Villa,Military Police,4,2,,,,,,,RSSSF,rsssf:oeg01:58,,
 2001-0013,2001,Fase única,,,2001-04-09,,Mbarara United,Simba FC,1,2,,,,,,,RSSSF,rsssf:oeg01:59,,
 2001-0014,2001,Fase única,,,2001-04-09,,Black Rhino,Mbale Heroes,0,0,,,,,,,RSSSF,rsssf:oeg01:60,,
@@ -303,7 +303,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0056,2001,Fase única,,,2001-05-20,,Mbarara United,Chicago FC,2,2,,,,,,,RSSSF,rsssf:oeg01:135,,
 2001-0057,2001,Fase única,,,2001-05-20,,Mbale Heroes,Uganda Police FC,2,1,,,,,,,RSSSF,rsssf:oeg01:136,,
 2001-0058,2001,Fase única,,,2001-05-22,,Military Police,Mbarara United,2,3,,,,,,,RSSSF,rsssf:oeg01:138,,
-2001-0059,2001,Fase única,,,2001-05-23,,Uganda Police FC,KCCA FC,,,,,wo,,,,RSSSF,rsssf:oeg01:140,,vitória do KCCA FC sem placar conhecido (a página diz só quem venceu)
+2001-0059,2001,Fase única,,,2001-05-23,,Uganda Police FC,KCCA FC,,,,,vit_v,,,,RSSSF,rsssf:oeg01:140,,vitória do KCCA FC sem placar conhecido (a página diz só quem venceu)
 2001-0060,2001,Fase única,,,2001-05-27,,Rock Stars,Black Rhino,2,1,,,,,,,RSSSF,rsssf:oeg01:142,,
 2001-0061,2001,Fase única,,,2001-05-27,,Mbale Heroes,Chicago FC,1,0,,,,,,,RSSSF,rsssf:oeg01:143,,
 2001-0062,2001,Fase única,,,2001-05-29,,Uganda Police FC,Simba FC,3,3,,,,,,,RSSSF,rsssf:oeg01:145,,
@@ -410,7 +410,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0163,2001,Fase única,,,2001-10-10,,KCCA FC,Mbale Heroes,2,1,,,,,,,RSSSF,rsssf:oeg01:361,,
 2001-0164,2001,Fase única,,,,,Chicago FC,Express FC,0,3,,,,,,,RSSSF,rsssf:oeg01:364,,
 2001-0165,2001,Fase única,,,2001-10-11,,Express FC,Uganda Police FC,0,3,,,,,,,RSSSF,rsssf:oeg01:367,,
-2001-0166,2001,Fase única,,,2001-10-13,,Horizon FC,Mbale Heroes,,,,,wo,,,,RSSSF,rsssf:oeg01:369,,vitória do Mbale Heroes sem placar conhecido (a página diz só quem venceu)
+2001-0166,2001,Fase única,,,2001-10-13,,Horizon FC,Mbale Heroes,,,,,vit_v,,,,RSSSF,rsssf:oeg01:369,,vitória do Mbale Heroes sem placar conhecido (a página diz só quem venceu)
 2001-0167,2001,Fase única,,,2001-10-14,,Mbarara United,Mbale Heroes,3,0,,,,,,,RSSSF,rsssf:oeg01:372,,protest Heroes on eligibiliy of Mbarara player Mbula Maina
 2001-0168,2001,Fase única,,,2001-10-16,,SC Villa,Chicago FC,2,1,,,,,,,RSSSF,rsssf:oeg01:374,,
 2001-0169,2001,Fase única,,,2001-10-16,,Rock Stars,KCCA FC,0,2,,,,,,,RSSSF,rsssf:oeg01:375,,
@@ -418,12 +418,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0171,2001,Fase única,,,2001-10-16,,Simba FC,Military Police,2,1,,,,,,,RSSSF,rsssf:oeg01:377,,
 2001-0172,2001,Fase única,,,2001-10-17,,Iganga Town Council,SCOUL,1,0,,,,,,,RSSSF,rsssf:oeg01:379,,
 2001-0173,2001,Fase única,,,2001-10-17,,Uganda Police FC,Black Rhino,3,0,,,,,,,RSSSF,rsssf:oeg01:380,,
-2001-0174,2001,Fase única,,,2001-10-20,,Masaka Local Council,Iganga Town Council,,,,,wo,,,,RSSSF,rsssf:oeg01:408,,vitória do Iganga Town Council sem placar conhecido (a página diz só quem venceu)
+2001-0174,2001,Fase única,,,2001-10-20,,Masaka Local Council,Iganga Town Council,,,,,vit_v,,,,RSSSF,rsssf:oeg01:408,,vitória do Iganga Town Council sem placar conhecido (a página diz só quem venceu)
 2001-0175,2001,Fase única,,,2001-10-21,,Mbarara United,Military Police,2,1,,,,,,,RSSSF,rsssf:oeg01:411,,
 2001-0176,2001,Fase única,,,2001-10-21,,Horizon FC,Iganga Town Council,1,1,,,,,,,RSSSF,rsssf:oeg01:412,,
 2001-0177,2001,Fase única,,,2001-10-24,,Rock Stars,SCOUL,1,2,,,,,,,RSSSF,rsssf:oeg01:414,,
 2001-0178,2001,Fase única,,,2001-10-24,,Mbale Heroes,Iganga Town Council,2,0,,,,,,,RSSSF,rsssf:oeg01:415,,
-2001-0179,2001,Fase única,,,2001-10-24,,Uganda Police FC,Horizon FC,,,,,wo,,,,RSSSF,rsssf:oeg01:417,,vitória do Uganda Police FC sem placar conhecido (a página diz só quem venceu)
+2001-0179,2001,Fase única,,,2001-10-24,,Uganda Police FC,Horizon FC,,,,,vit_m,,,,RSSSF,rsssf:oeg01:417,,vitória do Uganda Police FC sem placar conhecido (a página diz só quem venceu)
 2001-0180,2001,Fase única,,,2001-10-25,,Simba FC,Chicago FC,4,0,,,,,,,RSSSF,rsssf:oeg01:419,,played 2x36 mins
 2001-0181,2001,Fase única,,,2001-10-29,,SC Villa,Black Rhino,9,0,,,,,,,RSSSF,rsssf:oeg01:423,,
 2001-0182,2001,Fase única,,,2001-10-30,,Chicago FC,Black Rhino,2,0,,,,,,,RSSSF,rsssf:oeg01:425,,
@@ -754,7 +754,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0116,2002/03,Fase única,,,2003-06-18,,Mbale Heroes,Game Boys,2,1,,,,,,,RSSSF,rsssf:oeg03:299,,
 2002-03-0117,2002/03,Fase única,,,2003-06-19,,Masaka Local Council,Akol FC,,,,,n/p,,,,RSSSF,rsssf:oeg03:301,,jogo anulado (1-0); annulled; originally 1-0
 2002-03-0118,2002/03,Fase única,,,2003-06-21,,Iganga Town Council,Buikwe Red Stars,2,0,,,,,,,RSSSF,rsssf:oeg03:303,,inferred; played later?; awarded?
-2002-03-0119,2002/03,Fase única,,,2003-06-21,,Game Boys,TOP TV,,,,,wo,,,,RSSSF,rsssf:oeg03:304,,vitória do TOP TV sem placar conhecido (a página diz só quem venceu)
+2002-03-0119,2002/03,Fase única,,,2003-06-21,,Game Boys,TOP TV,,,,,vit_v,,,,RSSSF,rsssf:oeg03:304,,vitória do TOP TV sem placar conhecido (a página diz só quem venceu)
 2002-03-0120,2002/03,Fase única,,,2003-06-22,,Mbarara United,Masaka Local Council,1,2,,,,,,,RSSSF,rsssf:oeg03:306,,
 2002-03-0121,2002/03,Fase única,,,2003-07-04,,Simba FC,KCCA FC,2,2,,,,,,,RSSSF,rsssf:oeg03:308,,
 2002-03-0122,2002/03,Fase única,,,2003-07-06,,Uganda Police FC,TOP TV,0,1,,,,,,,RSSSF,rsssf:oeg03:310,,
@@ -1134,7 +1134,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0065,2005,Grupo do rebaixamento,,,2005-08-14,,Gulu United,Kampala United,0,3,,,,,,,RSSSF,rsssf:oeg05:235,,
 2005-0066,2005,Grupo do rebaixamento,,,2005-09-04,,Kinyara Sugar Works,Kampala United,1,0,,,,,,,RSSSF,rsssf:oeg05:241,,
 2005-0067,2005,Grupo do rebaixamento,,,2005-09-06,,Kakira Sugar Works,Kinyara Sugar Works,0,4,,,,,,,RSSSF,rsssf:oeg05:243,,
-2005-0068,2005,Grupo do rebaixamento,,,2005-09-09,,Kampala United,Kakira Sugar Works,,,,,wo,,,,RSSSF,rsssf:oeg05:245,,vitória do Kampala United sem placar conhecido (a página diz só quem venceu); inferred
+2005-0068,2005,Grupo do rebaixamento,,,2005-09-09,,Kampala United,Kakira Sugar Works,,,,,vit_m,,,,RSSSF,rsssf:oeg05:245,,vitória do Kampala United sem placar conhecido (a página diz só quem venceu); inferred
 2005-0069,2005,Grupo do rebaixamento,,,2005-09-11,,Mbarara United,Kinyara Sugar Works,1,3,,,,,,,RSSSF,rsssf:oeg05:248,,
 2005-0070,2005,Grupo do rebaixamento,,,2005-09-11,,SCOUL,Kampala United,1,2,,,,,,,RSSSF,rsssf:oeg05:249,,
 2005-0071,2005,Quartas de final,,,2005-07-26,,KCCA FC,Simba FC,3,2,,,,,,,RSSSF,rsssf:oeg05:182,,

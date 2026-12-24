@@ -19,7 +19,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0018,1999,Primeira fase,,11,1999-07-18,,Roaring Lions de Maputsoe,Lesotho Correctional Services,0,2,,,,,,,RSSSF,rsssf:leso99:57,,
 1999-0019,1999,Primeira fase,,11,1999-07-18,,Roma Rovers,Lerotholi Polytechnic,2,2,,,,,,,RSSSF,rsssf:leso99:58,,
 1999-0020,1999,Primeira fase,,,1999-07-24,,Arsenal de Maseru,Roaring Lions de Maputsoe,2,1,,,,,,,RSSSF,rsssf:leso99:63,,
-1999-0021,1999,Primeira fase,,,1999-07-24,,Matlama,Lioli,,,,,wo,,,,RSSSF,rsssf:leso99:64,,vitória do Matlama sem placar conhecido (a página diz só quem venceu)
+1999-0021,1999,Primeira fase,,,1999-07-24,,Matlama,Lioli,,,,,vit_m,,,,RSSSF,rsssf:leso99:64,,vitória do Matlama sem placar conhecido (a página diz só quem venceu)
 1999-0022,1999,Primeira fase,,,1999-07-24,,Lesotho Defence Force,Lesotho Correctional Services,2,2,,,,,,,RSSSF,rsssf:leso99:65,,
 1999-0023,1999,Primeira fase,,,1999-07-24,,Lesotho Mounted Police Service,Lerotholi Polytechnic,0,0,,,,,,,RSSSF,rsssf:leso99:66,,
 1999-0024,1999,Primeira fase,,,1999-07-24,,Liphakoe,Linare,0,0,,,,,,,RSSSF,rsssf:leso99:67,,
@@ -205,7 +205,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0024,2006/07,Fase única,,,2007-04-21,,Lesotho Correctional Services,Mphatlalatsane,4,1,,,,,,,RSSSF,rsssf:leso07:142,,
 2006-07-0025,2006/07,Fase única,,,2007-04-22,,Joy de Hlotse,Majantja,1,0,,,,,,,RSSSF,rsssf:leso07:144,,
 2006-07-0026,2006/07,Fase única,,29,2007-04-28,,Matlama,Lesotho Defence Force,3,1,,,,,,,RSSSF,rsssf:leso07:147,,
-2006-07-0027,2006/07,Fase única,,29,2007-04-28,,LMPS de Mafeteng,Lesotho Correctional Services,,,,,wo,,,,RSSSF,rsssf:leso07:148,,vitória do Lesotho Correctional Services sem placar conhecido (a página diz só quem venceu)
+2006-07-0027,2006/07,Fase única,,29,2007-04-28,,LMPS de Mafeteng,Lesotho Correctional Services,,,,,vit_v,,,,RSSSF,rsssf:leso07:148,,vitória do Lesotho Correctional Services sem placar conhecido (a página diz só quem venceu)
 2006-07-0028,2006/07,Fase única,,30,2007-05-01,,Likhopo,Roma Rovers,2,0,,,,,,,RSSSF,rsssf:leso07:152,,
 2006-07-0029,2006/07,Fase única,,30,2007-05-05,,Matlama,Joy de Hlotse,6,1,,,,,,,RSSSF,rsssf:leso07:154,,
 2006-07-0030,2006/07,Fase única,,30,2007-05-05,,Lesotho Defence Force,LMPS de Mafeteng,7,0,,,,,,,RSSSF,rsssf:leso07:155,,

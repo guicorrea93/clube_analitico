@@ -108,13 +108,20 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Sua Flamingoes", r"sua flamingoes(?: sowa)?$", SOW, 1900, 2100),
     ("Matebele FC", r"matebele(?: fc)?" + _C + r"$", ("Matebeleng", "Central"), 1900, 2100),
     ("Chadibe FC", r"chadibe(?: fc)?$", ("Chadibe", "Central"), 1900, 2100),
-    ("VTM FC", r"vtm(?: fc)?$", NADA, 1900, 2100),
+    ("VTM FC", r"vtm(?: fc)?$", GAB, 1900, 2100),   # Wikipédia en, 2023-24 Botswana Premier League: "VTM FC | Gaborone"
     ("Copper Chiefs", r"copper chiefs$", SPK, 1900, 2100),
     ("W/Chiefs", r"w chiefs$", NADA, 1900, 2100),
     ("Kanye Swallows", r"kanye swallows$", KAN, 1900, 2100),
 ]
 
 CLUBES: dict[str, tuple[str, str]] = {nome: lugar for nome, _, lugar, _, _ in _DADOS}
+# observação do cadastro (clubes.csv; BOT1-015, BOT1-016)
+OBS_CLUBE: dict[str, str] = {
+    "Police XI": "fusão com o Wonder Sporting em 28/01/2014 (o Wonder Sporting, que subiu da 1ª divisão sul, jogou a "
+                 "2013/14 com esse nome até a fusão; RSSSF bots2014: \"Wonder Sporting were renamed Police XI on Jan 29\"); "
+                 "um cadastro só (D-29)",
+    "W/Chiefs": "nome como na RSSSF (bots88); cidade desconhecida",
+}
 REGRAS: list[tuple[str, str, int, int]] = [(rx, nome, a0, a1) for nome, rx, _, a0, a1 in _DADOS]
 
 

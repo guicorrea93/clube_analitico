@@ -15,7 +15,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0007,ASC Jeanne d'Arc,Jupiter Guèye,70,,normal,RSSSF
 2000-01-0009,DUC,Ababacar Séye Guéye,42,,normal,RSSSF
 2000-01-0009,DUC,Ousmane Ndao,90,,normal,RSSSF
-2000-01-0010,ASC Niayes,Cissé Seck,2,,normal,RSSSF
+2000-01-0010,AS Pikine,Cissé Seck,2,,normal,RSSSF
 2000-01-0011,Casa Sports,Idrissa Diatta,60,,normal,RSSSF
 2000-01-0011,CSS Richard-Toll,David Nunez,11,,normal,RSSSF
 2000-01-0012,ASC Jaraaf,Souleymane Niang,45,,normal,RSSSF
@@ -144,6 +144,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0178,Stade de Mbour,El Hadj Ibrahima Diallo,25,,normal,RSSSF
 2008-0181,ASC HLM,Bakary Mbaye,33,,normal,RSSSF
 2008-0181,ASC Yakaar,Pape Alioune Kassé,18,,normal,RSSSF
+2008-0182,AS Douanes de Dakar,Mor Diouf,26,,normal,RSSSF
+2008-0182,AS Douanes de Dakar,Benoit Toupane,84,,normal,RSSSF
+2008-0182,Casa Sports,Alpha Oumar Sow,52,,normal,RSSSF
 2009-0001,AS Douanes de Dakar,Ngalla Sylla,75,,normal,RSSSF
 2009-0002,ASC Jaraaf,Amadou Touré,16,,normal,RSSSF
 2009-0002,ASC Jaraaf,Ismaila Niang,75,,normal,RSSSF
@@ -285,6 +288,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0073,ASC Jaraaf,Abdou Khadre Dieylani Fall,38,,normal,RSSSF
 2010-0075,US Ouakam,Jean François Diokh,16,,normal,RSSSF
 2010-0075,US Ouakam,Meïssa Bineta Ndiaye,90,,normal,RSSSF
+2010-0076,Guédiawaye FC,Abdoulaye Badiane,70,,normal,RSSSF
+2010-0076,Guédiawaye FC,Mamadou Niang,85,,normal,RSSSF
 2010-0080,ASC Yakaar,Mamadou Ibrahima Diallo,17,,contra,RSSSF
 2010-0080,ASC Yakaar,Pape Gnagna Cissé,24,,normal,RSSSF
 2010-0080,AS Pikine,Badara Diop,66,,normal,RSSSF

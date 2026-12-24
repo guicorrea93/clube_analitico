@@ -58,6 +58,7 @@ class Edicao:
     incompleta: str = ""
     sistema: tuple[int, int, int] = (3, 1, 0)
     ogol_id: int | None = None                                    # (sem ogol na Costa do Marfim)
+    soccerway: str | None = None                                  # ano do feed do Soccerway (2011 e 2012, D-78)
 
     @property
     def pontos(self) -> tuple[int, int, int]:
@@ -69,7 +70,7 @@ class Edicao:
 
     @property
     def sem_jogos(self) -> bool:
-        return not self.trechos and self.ogol is None and self.matriz is None
+        return not self.trechos and self.ogol is None and self.matriz is None and self.soccerway is None
 
 
 # rótulos: o ano da lista, fora as três páginas de duas metades e as temporadas de 2012/13 em diante
@@ -118,8 +119,20 @@ for _t in ("1981", "1991", "1994", "1995", "2011", "2012"):
     _POR[_t].obs = "a RSSSF só traz a tabela final"
 for _t in ("1994", "1995"):
     _POR[_t].obs = "a RSSSF só traz a tabela da fase final (a \"Super Division\")"
+# 2011 e 2012: os jogos vêm do Soccerway (decisão D-78 / D-CIV1-3 do Guilherme, 16/12/2026; soccerway.py), conferidos com as
+# tabelas da RSSSF, que seguem como a classificação; o feed não traz todos os jogos
 for _t in ("2011", "2012"):
-    _POR[_t].obs = "a RSSSF só traz as tabelas (1ª fase em dois grupos, grupo do título e grupo do rebaixamento)"
+    _POR[_t].obs = ("a RSSSF só traz as tabelas (1ª fase em dois grupos, grupo do título e grupo do rebaixamento); os jogos "
+                    "vêm do Soccerway (decisão D-78)")
+    _POR[_t].soccerway = _t
+_POR["2011"].incompleta = "jogos incompletos (faltam 9 jogos da 1ª fase e os 6 do grupo do rebaixamento)"
+_POR["2012"].incompleta = "jogos incompletos (faltam 14 jogos da 1ª fase)"
+# 1993: só os participantes (dois grupos de 8 e os 8 da fase final, sem a ordem) e o campeão (CIV1-020)
+_POR["1993"].obs = "a RSSSF só traz os participantes (dois grupos de 8 e os 8 da fase final, sem a ordem) e o campeão"
+# 2019/20: interrompida pela Covid-19 depois de 20 das 26 rodadas (CIV1-018)
+_POR["2019/20"].obs = ("interrompida em março de 2020 (Covid-19) depois de 20 das 26 rodadas (último jogo em 08/03/2020) e "
+                       "encerrada em 25/06/2020 com o título para o líder (L'Équipe, 26/06/2020; RSSSF: \"Table at "
+                       "abandonment\"); no começo foi anunciado que ninguém cairia, mas WAC e Issia Wazi foram rebaixados")
 
 # 1998: nos jogos, "Bouake" é o Alliance (a tabela: "Alliance (Bouaké)"; o ASC Bouaké não jogou a 1ª divisão)
 _POR["1998"].nomes = {"Bouake": "Alliance Bouaké"}

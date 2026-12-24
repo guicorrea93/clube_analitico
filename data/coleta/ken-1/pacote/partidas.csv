@@ -1029,7 +1029,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-0220,1992,Fase única,,,1992-09-19,,Kisumu Telkom,Bata Bullets,1,0,,,,,,,RSSSF,rsssf:kenya92:544,,
 1992-0221,1992,Fase única,,,1992-09-19,,Re-Union,Bandari de Mombasa,0,0,,,,,,,RSSSF,rsssf:kenya92:546,,
 1992-0222,1992,Fase única,,,,,Gor Mahia,Maziwa,1,0,,,,,,,RSSSF,rsssf:kenya92:549,,(in March or April)
-1993-0001,1993,Fase única,,,1993-04-03,,Bandari de Mombasa,Eldoret FC,,,,,wo,,,,RSSSF,rsssf:kenya93:38,,vitória do Bandari de Mombasa sem placar conhecido (a página diz só quem venceu)
+1993-0001,1993,Fase única,,,1993-04-03,,Bandari de Mombasa,Eldoret FC,,,,,vit_m,,,,RSSSF,rsssf:kenya93:38,,vitória do Bandari de Mombasa sem placar conhecido (a página diz só quem venceu)
 1995-0001,1995,Fase única,,,1995-02-25,,Mumias Sugar,Bandari de Mombasa,2,1,,,,,,,RSSSF,rsssf:kenya95:32,,
 1995-0002,1995,Fase única,,,1995-02-25,,Shabana,Reli FC,0,1,,,,,,,RSSSF,rsssf:kenya95:35,,
 1995-0003,1995,Fase única,,,1995-02-26,,Shabana,Bandari de Mombasa,2,0,,,,,,,RSSSF,rsssf:kenya95:37,,
@@ -1087,8 +1087,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0021,1998,Fase única,,3,1998-02-15,,Eldoret KCC,Gor Mahia,0,0,,,,,,,RSSSF,rsssf:kenya98:64,,
 1998-0022,1998,Fase única,,3,1998-02-15,,Eldoret FC,Re-Union,1,0,,,,,,,RSSSF,rsssf:kenya98:65,,
 1998-0023,1998,Fase única,,3,1998-02-15,,Kisumu Telkom,Oserian,0,0,,,,,,,RSSSF,rsssf:kenya98:66,,
-1998-0024,1998,Fase única,,4,1998-02-21,,Utalii FC,Mumias Sugar,,,,,wo,,,,RSSSF,rsssf:kenya98:70,,vitória do Mumias Sugar sem placar conhecido (a página diz só quem venceu)
-1998-0025,1998,Fase única,,4,1998-02-21,,Reli FC,Nzoia Sugar,,,,,wo,,,,RSSSF,rsssf:kenya98:73,,vitória do Nzoia Sugar sem placar conhecido (a página diz só quem venceu)
+1998-0024,1998,Fase única,,4,1998-02-21,,Utalii FC,Mumias Sugar,,,,,vit_v,,,,RSSSF,rsssf:kenya98:70,,vitória do Mumias Sugar sem placar conhecido (a página diz só quem venceu)
+1998-0025,1998,Fase única,,4,1998-02-21,,Reli FC,Nzoia Sugar,,,,,vit_v,,,,RSSSF,rsssf:kenya98:73,,vitória do Nzoia Sugar sem placar conhecido (a página diz só quem venceu)
 1998-0026,1998,Fase única,,4,1998-02-21,,Ulinzi Stars,Mafuko Bombers,,,,,emp,,,,RSSSF,rsssf:kenya98:74,,empate sem placar conhecido (a página diz só que foi empate)
 1998-0027,1998,Fase única,,4,1998-02-21,,Oserian,Re-Union,,,,,emp,,,,RSSSF,rsssf:kenya98:75,,empate sem placar conhecido (a página diz só que foi empate)
 1998-0028,1998,Fase única,,4,1998-02-21,,AFC Leopards,Gor Mahia,2,1,,,,,,,RSSSF,rsssf:kenya98:77,,
@@ -1145,8 +1145,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0079,1998,Fase única,,11,1998-04-18,,Eldoret KCC,Nzoia Sugar,1,2,,,,,,,RSSSF,rsssf:kenya98:148,,
 1998-0080,1998,Fase única,,11,1998-04-18,,Gor Mahia,Sony Sugar,4,1,,,,,,,RSSSF,rsssf:kenya98:149,,
 1998-0081,1998,Fase única,,12,1998-04-25,,Re-Union,Kisumu Telkom,,,,,emp,,,,RSSSF,rsssf:kenya98:153,,empate sem placar conhecido (a página diz só que foi empate)
-1998-0082,1998,Fase única,,12,1998-04-25,,Shabana,Eldoret FC,,,,,wo,,,,RSSSF,rsssf:kenya98:155,,vitória do Eldoret FC sem placar conhecido (a página diz só quem venceu)
-1998-0083,1998,Fase única,,12,1998-04-25,,Oserian,Sony Sugar,,,,,wo,,,,RSSSF,rsssf:kenya98:157,,vitória do Oserian sem placar conhecido (a página diz só quem venceu)
+1998-0082,1998,Fase única,,12,1998-04-25,,Shabana,Eldoret FC,,,,,vit_v,,,,RSSSF,rsssf:kenya98:155,,vitória do Eldoret FC sem placar conhecido (a página diz só quem venceu)
+1998-0083,1998,Fase única,,12,1998-04-25,,Oserian,Sony Sugar,,,,,vit_m,,,,RSSSF,rsssf:kenya98:157,,vitória do Oserian sem placar conhecido (a página diz só quem venceu)
 1998-0084,1998,Fase única,,13,1998-05-02,,Reli FC,Gor Mahia,0,3,,,,,,,RSSSF,rsssf:kenya98:160,,
 1998-0085,1998,Fase única,,13,1998-05-02,,Oserian,Ulinzi Stars,0,1,,,,,,,RSSSF,rsssf:kenya98:161,,
 1998-0086,1998,Fase única,,13,1998-05-02,,Nzoia Sugar,Mumias Sugar,,,,,emp,,,,RSSSF,rsssf:kenya98:162,,empate sem placar conhecido (a página diz só que foi empate)
@@ -1556,10 +1556,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0222,1999,Fase única,,30,1999-09-18,,Shabana,Kisumu All Stars,3,0,,,,,,,RSSSF,rsssf:kenya99:449,,
 1999-0223,1999,Fase única,,30,1999-09-18,,Nzoia Sugar,Ulinzi Stars,0,2,,,,,,,RSSSF,rsssf:kenya99:450,,
 1999-0224,1999,Fase única,,30,1999-09-18,,Brooke Bond,Eldoret KCC,0,2,,,,,,,RSSSF,rsssf:kenya99:452,,
-1999-0225,1999,Fase única,,30,1999-09-18,,Shabana,Oserian,,,,,wo,,,,RSSSF,rsssf:kenya99:453,,vitória do Shabana sem placar conhecido (a página diz só quem venceu)
+1999-0225,1999,Fase única,,30,1999-09-18,,Shabana,Oserian,,,,,vit_m,,,,RSSSF,rsssf:kenya99:453,,vitória do Shabana sem placar conhecido (a página diz só quem venceu)
 1999-0226,1999,Fase única,,30,1999-09-18,,Kisumu All Stars,Ulinzi Stars,0,2,,,,,,,RSSSF,rsssf:kenya99:455,,
 1999-0227,1999,Fase única,,30,1999-09-18,,Gor Mahia,Sony Sugar,2,1,,,,,,,RSSSF,rsssf:kenya99:457,,Sep 22?
-1999-0228,1999,Fase única,,31,,,Utalii FC,Eldoret KCC,,,,,wo,,,,RSSSF,rsssf:kenya99:460,,vitória do Eldoret KCC sem placar conhecido (a página diz só quem venceu)
+1999-0228,1999,Fase única,,31,,,Utalii FC,Eldoret KCC,,,,,vit_v,,,,RSSSF,rsssf:kenya99:460,,vitória do Eldoret KCC sem placar conhecido (a página diz só quem venceu)
 1999-0229,1999,Fase única,,31,,,Shabana,Brooke Bond,2,1,,,,,,,RSSSF,rsssf:kenya99:462,,
 1999-0230,1999,Fase única,,31,,,Kisumu Telkom,Gor Mahia,1,3,,,,,,,RSSSF,rsssf:kenya99:463,,
 1999-0231,1999,Fase única,,31,,,Red Berets,Mumias Sugar,,,,,awd,,,,RSSSF,rsssf:kenya99:465,,decidido fora de campo; Red Berets didn t show; awd 0-2
@@ -1626,7 +1626,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0292,1999,Fase única,,40,1999-11-20,,Kisumu All Stars,Mathare United,0,3,,,,,,,RSSSF,rsssf:kenya99:630,,
 1999-0293,1999,Fase única,,40,1999-11-20,,Brooke Bond,Kisumu Telkom,3,0,,,,,,,RSSSF,rsssf:kenya99:631,,
 1999-0294,1999,Fase única,,,1999-11-24,,Gor Mahia,Mathare United,1,0,,,,,,,RSSSF,rsssf:kenya99:632,,
-1999-0295,1999,Fase única,,,1999-11-27,,Oserian,Tusker FC,,,,,wo,,,,RSSSF,rsssf:kenya99:644,,vitória do Tusker FC sem placar conhecido (a página diz só quem venceu)
+1999-0295,1999,Fase única,,,1999-11-27,,Oserian,Tusker FC,,,,,vit_v,,,,RSSSF,rsssf:kenya99:644,,vitória do Tusker FC sem placar conhecido (a página diz só quem venceu)
 1999-0296,1999,Fase única,,,1999-11-27,,Eldoret KCC,Mumias Sugar,,,,,emp,,,,RSSSF,rsssf:kenya99:646,,empate sem placar conhecido (a página diz só que foi empate)
 1999-0297,1999,Fase única,,,1999-11-28,,Mumias Sugar,Kisumu All Stars,10,0,,,,,,,RSSSF,rsssf:kenya99:652,,
 1999-0298,1999,Fase única,,,1999-11-28,,Mumias Sugar,Kisumu All Stars,10,0,,,,,,,RSSSF,rsssf:kenya99:664,,
@@ -1636,8 +1636,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0003,2000,Fase única,B,1,2000-03-11,,Oserian,Brooke Bond,3,0,,,,,,,RSSSF,rsssf:kenya00:71,,
 2000-0004,2000,Fase única,B,1,2000-03-11,,Utalii FC,Ulinzi Stars,3,0,,,,,,,RSSSF,rsssf:kenya00:74,,
 2000-0005,2000,Fase única,B,1,2000-03-11,,Chemelil Sugar,Pan Paper,,,,,abd,,,,RSSSF,rsssf:kenya00:75,,abandonado ou suspenso; não vale na tabela; awd 3-0 to Chemelil
-2000-0006,2000,Fase única,B,,2000-03-11,,Oserian,Brooke Bond,,,,,wo,,,,RSSSF,rsssf:kenya00:76,,vitória do Oserian sem placar conhecido (a página diz só quem venceu)
-2000-0007,2000,Fase única,B,,2000-03-11,,Eldoret KCC,Nzoia Sugar,,,,,wo,,,,RSSSF,rsssf:kenya00:77,,vitória do Nzoia Sugar sem placar conhecido (a página diz só quem venceu)
+2000-0006,2000,Fase única,B,,2000-03-11,,Oserian,Brooke Bond,,,,,vit_m,,,,RSSSF,rsssf:kenya00:76,,vitória do Oserian sem placar conhecido (a página diz só quem venceu)
+2000-0007,2000,Fase única,B,,2000-03-11,,Eldoret KCC,Nzoia Sugar,,,,,vit_v,,,,RSSSF,rsssf:kenya00:77,,vitória do Nzoia Sugar sem placar conhecido (a página diz só quem venceu)
 2000-0008,2000,Fase única,B,,2000-03-11,,Tusker FC,Re-Union,4,0,,,,,,,RSSSF,rsssf:kenya00:78,,
 2000-0009,2000,Fase única,B,,2000-03-11,,Nakuru Police,Shabana,,,,,awd,,,,RSSSF,rsssf:kenya00:81,,"decidido fora de campo; awd 3-0, Shabana dns"
 2000-0010,2000,Fase única,B,,2000-03-11,,Brooke Bond,AFC Leopards,1,2,,,,,,,RSSSF,rsssf:kenya00:83,,
@@ -1735,7 +1735,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0102,2000,Fase única,B,,2000-08-05,,Brooke Bond,Mathare United,1,0,,,,,,,RSSSF,rsssf:kenya00:235,,
 2000-0103,2000,Fase única,B,,2000-08-05,,Tusker FC,Ulinzi Stars,1,1,,,,,,,RSSSF,rsssf:kenya00:236,,
 2000-0104,2000,Fase única,B,,2000-08-05,,Re-Union,Pan Paper,0,3,,,awd,,,,RSSSF,rsssf:kenya00:237,,decidido fora de campo; awarded 0-3; originally 2-0
-2000-0105,2000,Fase única,B,,2000-08-05,,Ulinzi Stars,Kimbo FC,,,,,wo,,,,RSSSF,rsssf:kenya00:238,,vitória do Ulinzi Stars sem placar conhecido (a página diz só quem venceu)
+2000-0105,2000,Fase única,B,,2000-08-05,,Ulinzi Stars,Kimbo FC,,,,,vit_m,,,,RSSSF,rsssf:kenya00:238,,vitória do Ulinzi Stars sem placar conhecido (a página diz só quem venceu)
 2000-0106,2000,Fase única,B,,2000-08-05,,Nakuru Police,Mathare United,0,0,,,,,,,RSSSF,rsssf:kenya00:239,,
 2000-0107,2000,Fase única,B,,2000-08-05,,Administration Police,Nzoia Sugar,0,1,,,,,,,RSSSF,rsssf:kenya00:240,,
 2000-0108,2000,Fase única,B,,2000-08-20,,Mathare United,Shabana,5,0,,,,,,,RSSSF,rsssf:kenya00:254,,
@@ -2008,7 +2008,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0208,2001,Fase única,,,2001-08-18,,Shabana,Mathare United,0,1,,,,,,,RSSSF,rsssf:kenya01:334,,
 2001-0209,2001,Fase única,,,2001-08-18,,Chemelil Sugar,Nakuru Police,0,0,,,,,,,RSSSF,rsssf:kenya01:336,,
 2001-0210,2001,Fase única,,,2001-08-18,,Brooke Bond,KCB,3,1,,,,,,,RSSSF,rsssf:kenya01:337,,
-2001-0211,2001,Fase única,,,2001-08-25,,Coast Stars,Brooke Bond,,,,,wo,,,,RSSSF,rsssf:kenya01:340,,vitória do Coast Stars sem placar conhecido (a página diz só quem venceu)
+2001-0211,2001,Fase única,,,2001-08-25,,Coast Stars,Brooke Bond,,,,,vit_m,,,,RSSSF,rsssf:kenya01:340,,vitória do Coast Stars sem placar conhecido (a página diz só quem venceu)
 2001-0212,2001,Fase única,,,2001-08-25,,Mathare United,Kisima Bombers,2,1,,,,,,,RSSSF,rsssf:kenya01:344,,
 2001-0213,2001,Fase única,,,2001-08-25,,Tusker FC,Kisima Bombers,5,0,,,,,,,RSSSF,rsssf:kenya01:347,,
 2001-0214,2001,Fase única,,,2001-08-25,,Mathare United,Red Berets,3,1,,,,,,,RSSSF,rsssf:kenya01:348,,
@@ -2542,7 +2542,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0173,2002/03,Primeira fase,A,,2003-02-15,,Sony Sugar,Red Berets,1,1,,,,,,,RSSSF,rsssf:kenya03:410,,
 2002-03-0174,2002/03,Primeira fase,A,,2003-02-15,,Mombasa Heroes,Tusker FC,0,1,,,,,,,RSSSF,rsssf:kenya03:411,,
 2002-03-0175,2002/03,Primeira fase,A,,2003-02-15,,Ulinzi Stars,Nairobi City Stars,3,0,,,,,,,RSSSF,rsssf:kenya03:412,,
-2002-03-0176,2002/03,Primeira fase,A,,2003-02-15,,Pan Paper,KCB,,,,,wo,,,,RSSSF,rsssf:kenya03:413,,vitória do Pan Paper sem placar conhecido (a página diz só quem venceu); inferred; possibly played later
+2002-03-0176,2002/03,Primeira fase,A,,2003-02-15,,Pan Paper,KCB,,,,,vit_m,,,,RSSSF,rsssf:kenya03:413,,vitória do Pan Paper sem placar conhecido (a página diz só quem venceu); inferred; possibly played later
 2002-03-0177,2002/03,Primeira fase,A,,2003-02-16,,Pan Paper,Mathare United,1,1,,,,,,,RSSSF,rsssf:kenya03:415,,
 2002-03-0178,2002/03,Primeira fase,B,,2003-02-15,,Gor Mahia,Utalii FC,1,1,,,,,,,RSSSF,rsssf:kenya03:418,,
 2002-03-0179,2002/03,Primeira fase,B,,2003-02-15,,AFC Leopards,Kenya Pipeline,0,1,,,,,,,RSSSF,rsssf:kenya03:420,,
@@ -2589,7 +2589,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0220,2002/03,Primeira fase,B,,2003-03-22,,Gor Mahia,Re-Union,,,,,n/p,,,,RSSSF,rsssf:kenya03:518,,
 2002-03-0221,2002/03,Primeira fase,B,,2003-03-22,,AFC Leopards,Utalii FC,1,1,,,,,,,RSSSF,rsssf:kenya03:519,,
 2002-03-0222,2002/03,Primeira fase,B,,2003-03-23,,Kenya Pipeline,Re-Union,2,1,,,,,,,RSSSF,rsssf:kenya03:521,,
-2002-03-0223,2002/03,Primeira fase,B,,2003-03-23,,Shabana,Nzoia Sugar,,,,,wo,,,,RSSSF,rsssf:kenya03:522,,vitória do Nzoia Sugar sem placar conhecido (a página diz só quem venceu)
+2002-03-0223,2002/03,Primeira fase,B,,2003-03-23,,Shabana,Nzoia Sugar,,,,,vit_v,,,,RSSSF,rsssf:kenya03:522,,vitória do Nzoia Sugar sem placar conhecido (a página diz só quem venceu)
 2002-03-0224,2002/03,Primeira fase,B,,2003-03-23,,Mumias Sugar,Coast Stars,2,1,,,,,,,RSSSF,rsssf:kenya03:523,,2-0?
 2002-03-0225,2002/03,Primeira fase,B,,2003-03-29,,Coast Stars,Kisima Bombers,2,0,,,awd,,,,RSSSF,rsssf:kenya03:528,,decidido fora de campo; awarded 2-0; Meru dns
 2002-03-0226,2002/03,Primeira fase,B,,2003-03-29,,Karuturi Sports,Re-Union,2,1,,,,,,,RSSSF,rsssf:kenya03:529,,
@@ -2645,7 +2645,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0022,2003/04,Primeira fase,,,2003-11-08,,Mombasa Heroes,Kisumu Telkom,,,,,n/p,,,,RSSSF,rsssf:kenya04:76,,"jogo anulado (2-1); to be annulled?; Cook 'N Lite excluído em meados de janeiro por não ir aos jogos fora (""Cook 'N Lite were excluded mid-January""); a tabela da página não conta os jogos dele"
 2003-04-0023,2003/04,Primeira fase,,,2003-11-09,,Coast Stars,Kisumu Telkom,1,1,,,,,,,RSSSF,rsssf:kenya04:78,,
 2003-04-0024,2003/04,Primeira fase,,,2003-11-16,,Pan Paper,Shabana,2,0,,,awd,,,,RSSSF,rsssf:kenya04:82,,decidido fora de campo; Shabana dns; awarded 2-0
-2003-04-0025,2003/04,Primeira fase,,,2003-11-16,,Red Berets,Administration Police,,,,,wo,,,,RSSSF,rsssf:kenya04:84,,vitória do Red Berets sem placar conhecido (a página diz só quem venceu)
+2003-04-0025,2003/04,Primeira fase,,,2003-11-16,,Red Berets,Administration Police,,,,,vit_m,,,,RSSSF,rsssf:kenya04:84,,vitória do Red Berets sem placar conhecido (a página diz só quem venceu)
 2003-04-0026,2003/04,Primeira fase,,,2003-11-16,,Ulinzi Stars,Re-Union,1,1,,,,,,,RSSSF,rsssf:kenya04:85,,
 2003-04-0027,2003/04,Primeira fase,,,2003-11-22,,Shabana,Mombasa Heroes,,,,,n/p,,,,RSSSF,rsssf:kenya04:88,,"decidido fora de campo; jogo anulado; Cook N Lite dns; awarded 2-0; to be annulled?; Cook 'N Lite excluído em meados de janeiro por não ir aos jogos fora (""Cook 'N Lite were excluded mid-January""); a tabela da página não conta os jogos dele"
 2003-04-0028,2003/04,Primeira fase,,,2003-11-22,,Pan Paper,Securicor,1,0,,,,,,,RSSSF,rsssf:kenya04:90,,
@@ -3008,7 +3008,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0244,2004/05,Primeira fase,A,,2005-04-23,,Kisumu Telkom,Mumias Sugar,0,4,,,,,,,RSSSF,rsssf:kenya05:610,,
 2004-05-0245,2004/05,Primeira fase,A,,2005-04-23,,KCB,Dubai Bank,0,2,,,,,,,RSSSF,rsssf:kenya05:611,,
 2004-05-0246,2004/05,Primeira fase,A,,2005-04-23,,Kangemi United,AFC Leopards,2,2,,,,,,,RSSSF,rsssf:kenya05:612,,
-2004-05-0247,2004/05,Primeira fase,B,,2005-04-23,,Karuturi Sports,Red Berets,,,,,wo,,,,RSSSF,rsssf:kenya05:614,,vitória do Red Berets sem placar conhecido (a página diz só quem venceu)
+2004-05-0247,2004/05,Primeira fase,B,,2005-04-23,,Karuturi Sports,Red Berets,,,,,vit_v,,,,RSSSF,rsssf:kenya05:614,,vitória do Red Berets sem placar conhecido (a página diz só quem venceu)
 2004-05-0248,2004/05,Primeira fase,A,,2005-04-24,,Gor Mahia,Dubai Bank,2,0,,,,,,,RSSSF,rsssf:kenya05:617,,
 2004-05-0249,2004/05,Primeira fase,B,,2005-04-24,,Kenya Pipeline,Sony Sugar,1,1,,,,,,,RSSSF,rsssf:kenya05:619,,
 2004-05-0250,2004/05,Primeira fase,B,,2005-04-24,,Nairobi City Stars,Mathare United,1,2,,,,,,,RSSSF,rsssf:kenya05:620,,

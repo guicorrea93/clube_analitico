@@ -260,9 +260,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0046,1998,Fase única,,17,1998-06-13,,US Bitam,Stade d'Akébé,1,0,,,,,,,RSSSF,rsssf:gab98:131,,
 1998-0047,1998,Fase única,,27,1998-10-03,,Wongosport,Mangasport,2,1,,,,,,,RSSSF,rsssf:gab98:155,,
 1999-0001,1999,Fase única,,1,1999-05-08,,FC 105,Mangasport,2,2,,,,,,,RSSSF,rsssf:gab99:34,,
-1999-0002,1999,Fase única,,1,1999-05-09,,Stade d'Akébé,Munadji 76,,,,,wo,,,,RSSSF,rsssf:gab99:35,,vitória do Munadji 76 sem placar conhecido (a página diz só quem venceu); by 2 goals
+1999-0002,1999,Fase única,,1,1999-05-09,,Stade d'Akébé,Munadji 76,,,,,vit_v,,,,RSSSF,rsssf:gab99:35,,vitória do Munadji 76 sem placar conhecido (a página diz só quem venceu); by 2 goals
 1999-0003,1999,Fase única,,1,1999-05-09,,AS Scolaire,TP Akwembé,2,1,,,awd,,,,RSSSF,rsssf:gab99:36,,"placar em campo 0-3; awarded; originally, 2-1"
-1999-0004,1999,Fase única,,1,1999-05-09,,Pétrosport,Aigles Verts,,,,,wo,,,,RSSSF,rsssf:gab99:37,,vitória do Pétrosport sem placar conhecido (a página diz só quem venceu); by 3 goals
+1999-0004,1999,Fase única,,1,1999-05-09,,Pétrosport,Aigles Verts,,,,,vit_m,,,,RSSSF,rsssf:gab99:37,,vitória do Pétrosport sem placar conhecido (a página diz só quem venceu); by 3 goals
 1999-0005,1999,Fase única,,1,1999-05-09,,Wongosport,O'Mbilia Nzami,,,,,emp,,,,RSSSF,rsssf:gab99:38,,empate sem placar conhecido (a página diz só que foi empate)
 1999-0006,1999,Fase única,,1,1999-05-09,,US Bitam,Ndzimba FC,,,,,emp,,,,RSSSF,rsssf:gab99:39,,empate sem placar conhecido (a página diz só que foi empate)
 1999-0007,1999,Fase única,,1,1999-05-09,,AO Evizo,Stade Mbombey,,,,,emp,,,,RSSSF,rsssf:gab99:40,,empate sem placar conhecido (a página diz só que foi empate)
@@ -272,7 +272,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0011,1999,Fase única,,2,1999-05-16,,Mangasport,AS Scolaire,3,0,,,,,,,RSSSF,rsssf:gab99:47,,
 1999-0012,1999,Fase única,,2,1999-05-16,,Munadji 76,AO Evizo,0,1,,,,,,,RSSSF,rsssf:gab99:48,,
 1999-0013,1999,Fase única,,2,1999-05-16,,Stade Mbombey,Pétrosport,1,1,,,,,,,RSSSF,rsssf:gab99:49,,
-1999-0014,1999,Fase única,,2,1999-05-16,,Aigles Verts,FC 105,,,,,wo,,,,RSSSF,rsssf:gab99:50,,vitória do FC 105 sem placar conhecido (a página diz só quem venceu)
+1999-0014,1999,Fase única,,2,1999-05-16,,Aigles Verts,FC 105,,,,,vit_v,,,,RSSSF,rsssf:gab99:50,,vitória do FC 105 sem placar conhecido (a página diz só quem venceu)
 1999-0015,1999,Fase única,,3,1999-05-19,,AS Scolaire,Aigles Verts,,,,,emp,,,,RSSSF,rsssf:gab99:54,,empate sem placar conhecido (a página diz só que foi empate)
 1999-0016,1999,Fase única,,4,1999-05-23,,AS Scolaire,O'Mbilia Nzami,1,0,,,,,,,RSSSF,rsssf:gab99:58,,
 1999-0017,1999,Fase única,,4,1999-05-23,,Stade d'Akébé,FC 105,0,1,,,,,,,RSSSF,rsssf:gab99:59,,
@@ -435,7 +435,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0005,2001,Fase única,,1,2000-11-25,,Pétrosport,AO Evizo,1,1,,,,,,,RSSSF,rsssf:gab01:53,,
 2001-0006,2001,Fase única,,1,2000-11-25,,Stade Mbombey,Stade d'Akébé,2,1,,,,,,,RSSSF,rsssf:gab01:54,,
 2001-0007,2001,Fase única,,1,2000-11-25,,Aigles de Bélinga,O'Mbilia Nzami,0,0,,,,,,,RSSSF,rsssf:gab01:55,,
-2001-0008,2001,Fase única,,1,,,Munadji 76,AS Scolaire,,,,,wo,,,,RSSSF,rsssf:gab01:57,,vitória do Munadji 76 sem placar conhecido (a página diz só quem venceu); inferred
+2001-0008,2001,Fase única,,1,,,Munadji 76,AS Scolaire,,,,,vit_m,,,,RSSSF,rsssf:gab01:57,,vitória do Munadji 76 sem placar conhecido (a página diz só quem venceu); inferred
 2001-0009,2001,Fase única,,2,2000-12-02,,TP Akwembé,Cercle Mbéri Sportif,4,1,,,,,,,RSSSF,rsssf:gab01:61,,
 2001-0010,2001,Fase única,,2,2000-12-03,,O'Mbilia Nzami,Wongosport,2,3,,,,,,,RSSSF,rsssf:gab01:63,,
 2001-0011,2001,Fase única,,2,2000-12-03,,US Bitam,Aigles de Bélinga,2,0,,,,,,,RSSSF,rsssf:gab01:64,,
@@ -458,7 +458,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0028,2001,Fase única,,4,2000-12-10,,Aigles Verts,TP Akwembé,1,1,,,,,,,RSSSF,rsssf:gab01:90,,
 2001-0029,2001,Fase única,,4,2000-12-10,,Cercle Mbéri Sportif,Mangasport,1,7,,,,,,,RSSSF,rsssf:gab01:91,,
 2001-0030,2001,Fase única,,4,2000-12-10,,O'Mbilia Nzami,Munadji 76,0,0,,,,,,,RSSSF,rsssf:gab01:92,,
-2001-0031,2001,Fase única,,4,,,Stade Mbombey,AS Scolaire,,,,,wo,,,,RSSSF,rsssf:gab01:94,,vitória do Stade Mbombey sem placar conhecido (a página diz só quem venceu); inferred
+2001-0031,2001,Fase única,,4,,,Stade Mbombey,AS Scolaire,,,,,vit_m,,,,RSSSF,rsssf:gab01:94,,vitória do Stade Mbombey sem placar conhecido (a página diz só quem venceu); inferred
 2001-0032,2001,Fase única,,5,2000-12-16,,Stade d'Akébé,Aigles Verts,4,0,,,,,,,RSSSF,rsssf:gab01:98,,
 2001-0033,2001,Fase única,,5,2000-12-16,,TP Akwembé,AO Evizo,3,0,,,,,,,RSSSF,rsssf:gab01:99,,
 2001-0034,2001,Fase única,,5,2000-12-17,,Mangasport,Munadji 76,3,0,,,,,,,RSSSF,rsssf:gab01:101,,
@@ -466,7 +466,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0036,2001,Fase única,,5,2000-12-17,,Wongosport,Ndzimba FC,1,2,,,,,,,RSSSF,rsssf:gab01:103,,
 2001-0037,2001,Fase única,,5,2000-12-17,,FC 105,O'Mbilia Nzami,2,1,,,,,,,RSSSF,rsssf:gab01:104,,
 2001-0038,2001,Fase única,,5,2000-12-17,,Cercle Mbéri Sportif,US Bitam,1,3,,,,,,,RSSSF,rsssf:gab01:105,,
-2001-0039,2001,Fase única,,5,,,Pétrosport,AS Scolaire,,,,,wo,,,,RSSSF,rsssf:gab01:107,,vitória do Pétrosport sem placar conhecido (a página diz só quem venceu); inferred
+2001-0039,2001,Fase única,,5,,,Pétrosport,AS Scolaire,,,,,vit_m,,,,RSSSF,rsssf:gab01:107,,vitória do Pétrosport sem placar conhecido (a página diz só quem venceu); inferred
 2001-0040,2001,Fase única,,6,2000-12-20,,O'Mbilia Nzami,Aigles Verts,4,0,,,,,,,RSSSF,rsssf:gab01:118,,
 2001-0041,2001,Fase única,,6,2000-12-20,,Stade d'Akébé,US Bitam,2,2,,,,,,,RSSSF,rsssf:gab01:119,,
 2001-0042,2001,Fase única,,6,2000-12-20,,Munadji 76,Ndzimba FC,1,1,,,,,,,RSSSF,rsssf:gab01:120,,
@@ -503,7 +503,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0073,2001,Fase única,,10,2001-01-21,,US Bitam,AO Evizo,1,1,,,,,,,RSSSF,rsssf:gab01:180,,
 2001-0074,2001,Fase única,,10,2001-01-21,,TP Akwembé,Stade d'Akébé,4,1,,,,,,,RSSSF,rsssf:gab01:181,,
 2001-0075,2001,Fase única,,10,2001-01-21,,Mangasport,Aigles Verts,6,0,,,,,,,RSSSF,rsssf:gab01:182,,
-2001-0076,2001,Fase única,,10,,,Stade Mbombey,Ndzimba FC,,,,,wo,,,,RSSSF,rsssf:gab01:184,,vitória do Stade Mbombey sem placar conhecido (a página diz só quem venceu); inferred
+2001-0076,2001,Fase única,,10,,,Stade Mbombey,Ndzimba FC,,,,,vit_m,,,,RSSSF,rsssf:gab01:184,,vitória do Stade Mbombey sem placar conhecido (a página diz só quem venceu); inferred
 2001-0077,2001,Fase única,,10,,,O'Mbilia Nzami,AS Scolaire,1,1,,,,,,,RSSSF,rsssf:gab01:185,,inferred
 2001-0078,2001,Fase única,,10,,,Aigles de Bélinga,Wongosport,0,0,,,,,,,RSSSF,rsssf:gab01:186,,inferred
 2001-0079,2001,Fase única,,10,2001-05-23,,Cercle Mbéri Sportif,Munadji 76,1,3,,,,,,,RSSSF,rsssf:gab01:188,,
@@ -609,7 +609,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0179,2001,Fase única,,23,2001-05-16,,Mangasport,Wongosport,0,0,,,,,,,RSSSF,rsssf:gab01:362,,
 2001-0180,2001,Fase única,,23,2001-05-17,,US Bitam,O'Mbilia Nzami,2,0,,,,,,,RSSSF,rsssf:gab01:364,,
 2001-0181,2001,Fase única,,23,2001-06-24,,AO Evizo,Stade Mbombey,0,0,,,,,,,RSSSF,rsssf:gab01:366,,
-2001-0182,2001,Fase única,,23,,,Munadji 76,Stade d'Akébé,,,,,wo,,,,RSSSF,rsssf:gab01:368,,vitória do Munadji 76 sem placar conhecido (a página diz só quem venceu)
+2001-0182,2001,Fase única,,23,,,Munadji 76,Stade d'Akébé,,,,,vit_m,,,,RSSSF,rsssf:gab01:368,,vitória do Munadji 76 sem placar conhecido (a página diz só quem venceu)
 2001-0183,2001,Fase única,,24,2001-05-19,,Ndzimba FC,FC 105,0,6,,,,,,,RSSSF,rsssf:gab01:372,,
 2001-0184,2001,Fase única,,24,2001-05-19,,Cercle Mbéri Sportif,Pétrosport,1,2,,,,,,,RSSSF,rsssf:gab01:373,,
 2001-0185,2001,Fase única,,24,2001-05-20,,TP Akwembé,O'Mbilia Nzami,1,0,,,,,,,RSSSF,rsssf:gab01:375,,
@@ -1518,7 +1518,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0153,2006/07,Fase única,,25,2007-07-29,,Missile FC,Franceville FC,3,1,,,,,,,RSSSF,rsssf:gab07:303,,
 2006-07-0154,2006/07,Fase única,,25,2007-07-29,,Stade Mandji,FC 105,0,2,,,,,,,RSSSF,rsssf:gab07:304,,
 2006-07-0155,2006/07,Fase única,,26,2007-08-01,,Mangasport,Stade Mandji,,,,,emp,,,,RSSSF,rsssf:gab07:309,,empate sem placar conhecido (a página diz só que foi empate); 1-1?
-2006-07-0156,2006/07,Fase única,,26,2007-08-01,,FC 105,Franceville FC,,,,,wo,,,,RSSSF,rsssf:gab07:311,,vitória do FC 105 sem placar conhecido (a página diz só quem venceu); 2-1?
+2006-07-0156,2006/07,Fase única,,26,2007-08-01,,FC 105,Franceville FC,,,,,vit_m,,,,RSSSF,rsssf:gab07:311,,vitória do FC 105 sem placar conhecido (a página diz só quem venceu); 2-1?
 2007-08-0001,2007/08,Fase única,,1,2007-12-08,,FC 105,US Bitam,1,2,,,,,,,RSSSF,rsssf:gab08:52,,
 2007-08-0002,2007/08,Fase única,,1,2007-12-09,,O'Mbilia Nzami,Stade Mandji,1,2,,,,,,,RSSSF,rsssf:gab08:55,,
 2007-08-0003,2007/08,Fase única,,1,2007-12-09,,Sogéa FC,AS Commerçants de Mounana,0,1,,,,,,,RSSSF,rsssf:gab08:56,,
@@ -1876,10 +1876,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0089,2009/10,Fase única,,13,2010-02-27,,US Bitam,Sogéa FC,2,2,,,,,,,RSSSF,rsssf:gab2010:190,,
 2009-10-0090,2009/10,Fase única,,13,2010-02-27,,AS Commerçants de Mounana,Missile FC,0,5,,,,,,,RSSSF,rsssf:gab2010:191,,
 2009-10-0091,2009/10,Fase única,,14,2010-03-05,,Mangasport,AS Pélican,1,0,,,,,,,RSSSF,rsssf:gab2010:219,,
-2009-10-0092,2009/10,Fase única,,14,2010-03-05,,Cercle Mbéri Sportif,Delta Téléstar,,,,,wo,,,,RSSSF,rsssf:gab2010:220,,vitória do Cercle Mbéri Sportif sem placar conhecido (a página diz só quem venceu)
-2009-10-0093,2009/10,Fase única,,14,2010-03-05,,US Bitam,O'Mbilia Nzami,,,,,wo,,,,RSSSF,rsssf:gab2010:221,,vitória do US Bitam sem placar conhecido (a página diz só quem venceu)
-2009-10-0094,2009/10,Fase única,,14,2010-03-05,,Sogéa FC,Stade Nynois,,,,,wo,,,,RSSSF,rsssf:gab2010:222,,vitória do Sogéa FC sem placar conhecido (a página diz só quem venceu)
-2009-10-0095,2009/10,Fase única,,14,2010-03-05,,Missile FC,Variété Athletic Club,,,,,wo,,,,RSSSF,rsssf:gab2010:224,,vitória do Missile FC sem placar conhecido (a página diz só quem venceu)
+2009-10-0092,2009/10,Fase única,,14,2010-03-05,,Cercle Mbéri Sportif,Delta Téléstar,,,,,vit_m,,,,RSSSF,rsssf:gab2010:220,,vitória do Cercle Mbéri Sportif sem placar conhecido (a página diz só quem venceu)
+2009-10-0093,2009/10,Fase única,,14,2010-03-05,,US Bitam,O'Mbilia Nzami,,,,,vit_m,,,,RSSSF,rsssf:gab2010:221,,vitória do US Bitam sem placar conhecido (a página diz só quem venceu)
+2009-10-0094,2009/10,Fase única,,14,2010-03-05,,Sogéa FC,Stade Nynois,,,,,vit_m,,,,RSSSF,rsssf:gab2010:222,,vitória do Sogéa FC sem placar conhecido (a página diz só quem venceu)
+2009-10-0095,2009/10,Fase única,,14,2010-03-05,,Missile FC,Variété Athletic Club,,,,,vit_m,,,,RSSSF,rsssf:gab2010:224,,vitória do Missile FC sem placar conhecido (a página diz só quem venceu)
 2009-10-0096,2009/10,Fase única,,14,2010-03-05,,FC 105,US Oyem,1,1,,,,,,,RSSSF,rsssf:gab2010:225,,
 2009-10-0097,2009/10,Fase única,,15,2010-03-12,,AS Pélican,Stade Mandji,1,0,,,,,,,RSSSF,rsssf:gab2010:229,,
 2009-10-0098,2009/10,Fase única,,15,2010-03-12,,Missile FC,Mangasport,1,1,,,,,,,RSSSF,rsssf:gab2010:230,,
@@ -1887,12 +1887,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0100,2009/10,Fase única,,15,2010-03-12,,Stade Nynois,O'Mbilia Nzami,0,0,,,,,,,RSSSF,rsssf:gab2010:232,,
 2009-10-0101,2009/10,Fase única,,15,2010-03-12,,US Oyem,Sogéa FC,0,1,,,,,,,RSSSF,rsssf:gab2010:233,,
 2009-10-0102,2009/10,Fase única,,15,2010-03-12,,Variété Athletic Club,Delta Téléstar,1,1,,,,,,,RSSSF,rsssf:gab2010:234,,
-2009-10-0103,2009/10,Fase única,,15,,,FC 105,US Bitam,,,,,wo,,,,RSSSF,rsssf:gab2010:236,,vitória do US Bitam sem placar conhecido (a página diz só quem venceu)
-2009-10-0104,2009/10,Fase única,,16,2010-03-26,,Stade Nynois,Delta Téléstar,,,,,wo,,,,RSSSF,rsssf:gab2010:241,,vitória do Delta Téléstar sem placar conhecido (a página diz só quem venceu)
-2009-10-0105,2009/10,Fase única,,16,2010-03-26,,US Bitam,AS Pélican,,,,,wo,,,,RSSSF,rsssf:gab2010:242,,vitória do US Bitam sem placar conhecido (a página diz só quem venceu)
+2009-10-0103,2009/10,Fase única,,15,,,FC 105,US Bitam,,,,,vit_v,,,,RSSSF,rsssf:gab2010:236,,vitória do US Bitam sem placar conhecido (a página diz só quem venceu)
+2009-10-0104,2009/10,Fase única,,16,2010-03-26,,Stade Nynois,Delta Téléstar,,,,,vit_v,,,,RSSSF,rsssf:gab2010:241,,vitória do Delta Téléstar sem placar conhecido (a página diz só quem venceu)
+2009-10-0105,2009/10,Fase única,,16,2010-03-26,,US Bitam,AS Pélican,,,,,vit_m,,,,RSSSF,rsssf:gab2010:242,,vitória do US Bitam sem placar conhecido (a página diz só quem venceu)
 2009-10-0106,2009/10,Fase única,,16,2010-03-26,,Cercle Mbéri Sportif,Mangasport,1,4,,,,,,,RSSSF,rsssf:gab2010:244,,0-6?
-2009-10-0107,2009/10,Fase única,,16,2010-03-26,,Missile FC,Sogéa FC,,,,,wo,,,,RSSSF,rsssf:gab2010:245,,vitória do Missile FC sem placar conhecido (a página diz só quem venceu)
-2009-10-0108,2009/10,Fase única,,17,2010-04-11,,Missile FC,Stade Nynois,,,,,wo,,,,RSSSF,rsssf:gab2010:250,,vitória do Missile FC sem placar conhecido (a página diz só quem venceu)
+2009-10-0107,2009/10,Fase única,,16,2010-03-26,,Missile FC,Sogéa FC,,,,,vit_m,,,,RSSSF,rsssf:gab2010:245,,vitória do Missile FC sem placar conhecido (a página diz só quem venceu)
+2009-10-0108,2009/10,Fase única,,17,2010-04-11,,Missile FC,Stade Nynois,,,,,vit_m,,,,RSSSF,rsssf:gab2010:250,,vitória do Missile FC sem placar conhecido (a página diz só quem venceu)
 2009-10-0109,2009/10,Fase única,,17,2010-04-14,,Stade Mandji,Mangasport,0,0,,,,,,,RSSSF,rsssf:gab2010:253,,
 2009-10-0110,2009/10,Fase única,,17,2010-04-15,,O'Mbilia Nzami,Sogéa FC,3,1,,,,,,,RSSSF,rsssf:gab2010:255,,
 2009-10-0111,2009/10,Fase única,,17,2010-04-15,,Delta Téléstar,US Bitam,1,2,,,,,,,RSSSF,rsssf:gab2010:256,,
@@ -1903,10 +1903,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0116,2009/10,Fase única,,18,2010-04-18,,AS Commerçants de Mounana,US Bitam,0,3,,,,,,,RSSSF,rsssf:gab2010:266,,
 2009-10-0117,2009/10,Fase única,,18,2010-04-18,,Mangasport,Variété Athletic Club,6,0,,,,,,,RSSSF,rsssf:gab2010:267,,
 2009-10-0118,2009/10,Fase única,,19,2010-04-24,,US Bitam,Stade Mandji,1,0,,,,,,,RSSSF,rsssf:gab2010:284,,
-2009-10-0119,2009/10,Fase única,,19,2010-04-25,,Delta Téléstar,FC 105,,,,,wo,,,,RSSSF,rsssf:gab2010:286,,vitória do Delta Téléstar sem placar conhecido (a página diz só quem venceu)
-2009-10-0120,2009/10,Fase única,,19,2010-04-26,,Missile FC,Cercle Mbéri Sportif,,,,,wo,,,,RSSSF,rsssf:gab2010:290,,vitória do Missile FC sem placar conhecido (a página diz só quem venceu)
+2009-10-0119,2009/10,Fase única,,19,2010-04-25,,Delta Téléstar,FC 105,,,,,vit_m,,,,RSSSF,rsssf:gab2010:286,,vitória do Delta Téléstar sem placar conhecido (a página diz só quem venceu)
+2009-10-0120,2009/10,Fase única,,19,2010-04-26,,Missile FC,Cercle Mbéri Sportif,,,,,vit_m,,,,RSSSF,rsssf:gab2010:290,,vitória do Missile FC sem placar conhecido (a página diz só quem venceu)
 2009-10-0121,2009/10,Fase única,,19,2010-04-27,,O'Mbilia Nzami,Mangasport,0,3,,,,,,,RSSSF,rsssf:gab2010:293,,
-2009-10-0122,2009/10,Fase única,,20,2010-05-01,,O'Mbilia Nzami,Delta Téléstar,,,,,wo,,,,RSSSF,rsssf:gab2010:301,,vitória do O'Mbilia Nzami sem placar conhecido (a página diz só quem venceu)
+2009-10-0122,2009/10,Fase única,,20,2010-05-01,,O'Mbilia Nzami,Delta Téléstar,,,,,vit_m,,,,RSSSF,rsssf:gab2010:301,,vitória do O'Mbilia Nzami sem placar conhecido (a página diz só quem venceu)
 2009-10-0123,2009/10,Fase única,,20,2010-05-02,,Missile FC,US Bitam,1,1,,,,,,,RSSSF,rsssf:gab2010:303,,
 2009-10-0124,2009/10,Fase única,,20,2010-05-02,,FC 105,Mangasport,0,0,,,,,,,RSSSF,rsssf:gab2010:304,,
 2009-10-0125,2009/10,Fase única,,21,2010-05-08,,US Bitam,US Oyem,3,1,,,,,,,RSSSF,rsssf:gab2010:307,,

@@ -41,6 +41,19 @@ CORRIGE: dict[tuple[str, str], dict] = {
     ("2006/07", "tun07:186"): {"oficial": (2, 0),
                                "nota": "2-0 dado ao CS Hammam-Lif: o US Monastir escalou jogador irregular",
                                "motivo": "2-0 dado ao CS Hammam-Lif (jogador irregular do US Monastir); em campo 0-0"},
+    # 2010/11: nota em duas colunas ao lado dos autores, que seguem na 3ª linha ("O. Béja 2-1 AS Marsa [abandoned at 2-1 in
+    # 74';" / "[Nidhal Nefzi 70, Fakhreddine Galbi 71;  result stood]" / "Amir Bouzgarou 7]"): o leitor perdia o autor do
+    # AS Marsa e o jogo ficava sem nenhum autor (RC5-080)
+    ("2010/11", "tun2011:317"): {"gols_texto": "Nidhal Nefzi 70, Fakhreddine Galbi 71; Amir Bouzgarou 7",
+                                 "motivo": "nota em duas colunas: o autor do gol do AS Marsa (Amir Bouzgarou 7, na 3ª linha) "
+                                           "se perdia e o jogo ficava sem autores (RC5-080)"},
+    # 2010/11: o mesmo formato ("AS Marsa awd Stade Tunisien [awarded 0-2; actual score 1-1" / "[Bilel Ben Messaoud 63pen;
+    # but Marsa used ineligible" / "Kwasy Marisal 70]  player (Hassene Bejaoui)]"): o autor Kwasy Marisal 70 ia para a
+    # observação (RC5-122)
+    ("2010/11", "tun2011:453"): {"gols_texto": "Bilel Ben Messaoud 63pen; Kwasy Marisal 70",
+                                 "nota": "awarded 0-2; actual score 1-1 but Marsa used ineligible player (Hassene Bejaoui)",
+                                 "motivo": "nota em duas colunas: o autor Kwasy Marisal 70 (coluna da esquerda) estava na "
+                                           "observação (RC5-122)"},
     # 2025/26: resultados dados fora de campo (notas da tabela de confrontos da Wikipédia; a tabela da RSSSF fecha com eles)
     ("2025/26", "ogol:11155620"): {"oficial": (0, 2),
                                    "nota": "2-0 dado ao Club Africain por tumulto da torcida do CA Bizertin",

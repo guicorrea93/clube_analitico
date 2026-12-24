@@ -5,11 +5,11 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 51, de 1967 a 2025/26; 24 sem jogos.
-- **Jogos:** 5568 (5502 com placar); **gols:** 14515; **gols com autor:** 359 (2%); **cartões:** 0.
+- **Jogos:** 5565 (5500 com placar); **gols:** 14512; **gols com autor:** 359 (2%); **cartões:** 0.
 - **Clubes:** 51; **artilheiros:** 4 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 51 edições; **tabelas publicadas guardadas para conferência:** 480 linhas.
-- **No banco:** sim; **último commit do pacote:** 1b976e589.
-- **Observação da competição:** Campeonato nacional de Botswana de 1967 a 2025/26, como a lista de campeões da RSSSF (Castle Super League, Premier League, FNB Premiership): 51 campeões. 1966, 1968 e 1971 a 1977 sem campeão conhecido; 2020/21 não teve campeonato. 1999 é a mini liga de transição (o título talvez não seja oficial) e 2003 a mini liga depois da briga entre as duas federações.
+- **No banco:** sim; **último commit do pacote:** 1eb8e3459.
+- **Observação da competição:** Campeonato nacional de Botsuana de 1967 a 2025/26, como a lista de campeões da RSSSF (Castle Super League, Premier League, FNB Premiership): 51 campeões. 1966, 1968 e 1971 a 1977 sem campeão conhecido; 2020/21 não teve campeonato. 1999 é a mini liga de transição (o título talvez não seja oficial) e 2003 a mini liga depois da briga entre as duas federações.
 
 ## 2. Edições, fontes e regras
 
@@ -37,8 +37,9 @@ Fontes dos jogos por edição:
   título no índice do topo); linha final None: a copa ou outra divisão (FIM_PADRAO).
 - o ogol (Botswana Premier League) tem os jogos de 2009/10 a 2025/26: a base dos jogos de 2011/12 (a RSSSF só traz a
   tabela final) e a 2ª fonte (data e placar) dos outros anos, casado em outras_fontes.
-Pontos: 2-1-0 até 1992 (as tabelas de 1988 e 1992 contam assim); 3-1-0 desde 1993 (a tabela do meio de 1996: 9 vitórias
-= 27 pontos; a de 1997: 12 vitórias e 4 empates = 40); 1993 a 1995 sem tabela com as vitórias.
+Pontos: 2-1-0 até 1995 (as tabelas de 1988 e 1992 contam assim; em 1993 o campeão fez 29 pontos em 22 jogos, número de 2
+por vitória; 1994 e 1995 sem tabela com os pontos); 3-1-0 desde 1996 (a tabela do meio de 1996: 9 vitórias = 27 pontos; a
+de 1997: 12 vitórias e 4 empates = 40).
 ```
 
 **Edições:** 51, de 1967 a 2025/26, como a lista de campeões da RSSSF (`botschamp.html`): 51 campeões. Temporadas como as páginas: ano civil até 1999 e em 2003, duas metades de 1999/2000 em diante; a lista usa o ano do fim (o "2000" é a 1999/00 ... o "2026" a 2025/26). Pesquisa de 16/12/2026, aprovada pelo Guilherme em 16/12.
@@ -47,7 +48,7 @@ Pontos: 2-1-0 até 1992 (as tabelas de 1988 e 1992 contam assim); 3-1-0 desde 19
 
 **Clubes:** o nome de hoje ou o mais usado pela RSSSF recente; os que mudaram de nome são um só, pelas notas das páginas. Regras em `coleta/bot-1/clubes_bot.py`.
 
-**Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos); nos anos de grupos e fase final, a tabela da fase final abre a classificação. Jogo com só o vencedor conhecido ("bt", "lt") entra sem placar; empate sem placar ("drw", "tie") entra sem placar, com o resultado especial "emp" (a conferência conta o empate, sem gols).
+**Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos); nos anos de grupos e fase final, a tabela da fase final abre a classificação. Jogo com só o vencedor conhecido ("bt", "lt") entra sem placar, com o resultado especial "vit_m"/"vit_v" (vitória sem placar, não W.O.); empate sem placar ("drw", "tie") entra sem placar, com o resultado especial "emp" (a conferência conta o empate, sem gols).
 
 ## 3. Conferência
 
@@ -67,7 +68,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 2 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 3 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 11 | 195 | 79% | 0% | 54% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 11 | 192 | 76% | 0% | 55% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 1839 | 98% | 0% | 54% | 0% | 0% | 0% | 2% | 0.0 |
 | 2010s | 10 | 2328 | 100% | 0% | 100% | 0% | 0% | 0% | 4% | 0.0 |
 | 2020s | 5 | 1206 | 100% | 0% | 100% | 0% | 0% | 0% | 1% | 0.0 |
@@ -78,26 +79,18 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Número de clubes:**
 
-- 1967 a 1979: 1 clubes
-- 1980 a 1981: 2 clubes
-- 1982 a 1987: 1 clubes
+- 1967 a 1987:  clubes
 - 1988: 12 clubes
-- 1989: 1 clubes
-- 1990: 2 clubes
-- 1991: 1 clubes
-- 1992: 12 clubes
-- 1993: 2 clubes
-- 1994: 5 clubes
-- 1995 a 1996: 1 clubes
-- 1997 a 2001/02: 12 clubes
-- 2003: 2 clubes
-- 2003/04: 12 clubes
+- 1989 a 1991:  clubes
+- 1992 a 1994: 12 clubes
+- 1995:  clubes
+- 1996 a 2003/04: 12 clubes
 - 2004/05 a 2025/26: 16 clubes
 
 **Pontos por vitória:**
 
-- 1967 a 1992: 2
-- 1993 a 2025/26: 3
+- 1967 a 1995: 2
+- 1996 a 2025/26: 3
 
 **Nome oficial:**
 
@@ -153,7 +146,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1987: a RSSSF só traz o campeão
 - 1988: a RSSSF só traz a tabela final ("Reported Final Table")
 - 1989: a RSSSF só traz o campeão
-- 1990: a RSSSF só traz os dois primeiros da tabela final e dois jogos da fase final
+- 1990: a RSSSF só traz os dois primeiros da tabela final e dois jogos da fase final; rebaixado: Nico United ("NB: Nico United were relegated"), fora da classificação: a página não diz a posição nem o número de clubes da liga
 - 1991: a RSSSF só traz o campeão e uma tabela de agosto, do meio da temporada
 - 1992: a RSSSF só traz a tabela final
 - 1993: a RSSSF só traz os dois primeiros da tabela final (empatados em pontos) e um jogo
@@ -162,11 +155,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1996: a RSSSF só traz o campeão e uma tabela do meio da temporada (o Notwane na frente)
 - 1997: a RSSSF só traz a tabela final
 - 1998: a RSSSF só traz a tabela final
-- 1999: "Mini League" de transição, em turno único, sem acesso nem rebaixamento; a RSSSF avisa que o título "may not be official" (entra como a lista da RSSSF a conta; decisão do Guilherme, 16/12/2026)
-- 1999/00: vários jogos com o placar incerto na página ("[?]", "[inferred]", "also reported") e alguns sem resultado; a classificação é a tabela final
+- 1999: "Mini League" de transição, em turno único, sem acesso nem rebaixamento; a RSSSF avisa que o título "may not be official" (entra como a lista da RSSSF a conta; decisão do Guilherme, 16/12/2026, D-141); parte dos resultados é inferida pela RSSSF (17 jogos)
+- 1999/00: vários jogos com o placar incerto na página ("[?]", "[inferred]", "also reported") e alguns sem resultado; a classificação é a tabela final; parte dos resultados é inferida pela RSSSF (4 jogos)
+- 2000/01: parte dos resultados é inferida pela RSSSF (2 jogos)
 - 2003: "Mini-League" em turno único, depois da briga entre as duas federações (BFA e BOSA), que adiou a 2002/03; o Police XI terminou na frente, mas com pontos ganhos num protesto, e o regulamento pedia 4 pontos de vantagem: houve um desempate, e o Mogoditshane Fighters ganhou (2-1)
-- 2003/04: a página só traz uma tabela "reportada" (20 a 22 jogos por clube, com os resultados conhecidos desde 10 de maio); o campeão (BDF XI) e o vice (Police XI) são os que a página dá abaixo dela; o Jwaneng Comets e o Mochudi Centre Chiefs foram à repescagem com a 2ª divisão (fora do pacote), e o Comets caiu
-- 2004/05: faltam alguns jogos na página (221 de 240); a classificação é a tabela final
+- 2003/04: a página só traz uma tabela "reportada" (20 a 22 jogos por clube, com os resultados conhecidos desde 10 de maio), que não é a final: a classificação é incompleta (D-142): o campeão (BDF XI) e o vice (Police XI) que a página dá abaixo dela e, no fim, os dois últimos, que foram à repescagem com a 2ª divisão (fora do pacote): o Jwaneng Comets caiu e o Mochudi Centre Chiefs ficou; do 3º ao 10º a ordem final não é conhecida (a tabela reportada fica nas tabelas publicadas); parte dos resultados é inferida pela RSSSF (16 jogos)
+- 2004/05: faltam alguns jogos na página (221 de 240); a classificação é a tabela final; parte dos resultados é inferida pela RSSSF (18 jogos)
+- 2005/06: parte dos resultados é inferida pela RSSSF (1 jogo)
 - 2015/16: o Centre Chiefs terminou 1 ponto à frente, mas a federação mandou jogar um desempate (o título não pode vir só de jogos decididos fora de campo): Township Rollers 5-1 no Centre Chiefs, campeão
 - 2019/20: abandonado em 14 de junho de 2020 (covid-19); a tabela do abandono vale como final (Jwaneng Galaxy campeão)
 
@@ -241,7 +236,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Gaborone United | TAFIC |
 | 2025/26 | Gaborone United | Jwaneng Galaxy |
 
-**Rebaixados marcados na classificação:** 69 em 28 edições (só onde a tabela publicada marca a queda); quem mais caiu: Jwaneng Comets (4), Prisons XI (4), TAFIC (4), Gilport Lions (3), Nico United (3).
+**Rebaixados marcados na classificação:** 81 em 32 edições (só onde a tabela publicada marca a queda); quem mais caiu: Jwaneng Comets (5), Mogoditshane Fighters (5), Prisons XI (5), TASC (4), Gilport Lions (4).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -255,6 +250,24 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 ## 7. Correções e decisões (com o motivo)
 
 Registradas em `coleta/bot-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
+
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 6)
+
+- **bots2014 · 401:** «[Mar 11]» → «[Apr 11]»: rodada 28 em abril (Soccerway: 11/04/2014), não em março
+- **bots2014 · 403:** «[Mar 12]» → «[Apr 12]»: rodada 28 em abril (Soccerway: 12/04/2014), não em março
+- **bots99 · 99:** «[May 16-29;» → «[May 16-May 29;»: intervalo de datas (16 a 29/05): o dia de cada jogo não é conhecido
+- **bots99 · 120:** «[ppd]» → «[postponed]»: jogo adiado: a data não é a de cima (e o "ppd" não é autor de gol do jogo de cima)
+- **bots01 · 170:** «[between Feb 26 and Mar 9]» → «[between Feb 26-Mar 9]»: intervalo de datas: o dia não é conhecido
+- **bots05 · 353:** «[inferred, before Jun 28]» → «[played before Jun 28; inferred]»: antes de 28/06: o dia não é conhecido (o texto não é autor de gol do jogo de cima)
+
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 6)
+
+- **1999/00 · bots00:67:** [descartado] jogo de "Other Matches" (sem data) que repete o da rodada 7 (Comets 0-0 Rollers): fica o da rodada
+- **1999/00 · bots00:68:** [descartado] jogo de "Other Matches" (sem data) que repete o da rodada 9 (Gunners 1-2 Comets [inferred]; o Comets manda o 2º jogo em 15/03): fica o da rodada
+- **1999/00 · bots00:56:** [descartado] jogo de "Other Matches" (sem data) que repete o da rodada 9 (BDF XI 1-2 Fighters; a página diz só "Fighters bt BDF [?]"): fica o da rodada
+- **2011/12 · ogol:2132528:** [data = 2012-07-03] data do Soccerway (03/07/2012; o ogol dá 07/07, o mesmo dia de outro jogo do Mogoditshane)
+- **2011/12 · ogol:2132523:** [data = 2012-07-03] data do Soccerway (03/07/2012; o ogol dá 04/07)
+- **2015/16 · bots2016:477:** [nota = campo neutro: Lobatse Sports Complex (Lobatse)] desempate em campo neutro (bots2016: "[Aug 11, Lobatse Sports Complex]")
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 3)
 
@@ -306,6 +319,7 @@ ano_inicio da temporada.
 - Decisões do Guilherme (16/12, opção A): a mini liga de transição de 1999 entra, com a nota (a RSSSF: this title may not be official); 1967, 1969 e 1970 entram sem jogos. Desempates do título: 2003 (Fighters x Police) e 2015/16 (Township Rollers x Centre Chiefs).
 - A lista de campeões da Wikipédia en copia a da RSSSF (não é fonte independente). Artilheiros só nas 4 temporadas com duas fontes (COD1-009); autores dos gols em parte dos jogos; cartões, nenhum.
 - Identidade a conferir: Extension Gunners = LCS Gunners = Lobtrans Gunners; Gilport Lions = BMC; Police XI = Wonder Sporting; Molepolole City Stars = Sharps Shooting Stars; MR Highlanders = BR Highlanders; Security Systems = Tsholofelo Rolling Boys; Union Flamengo Santos = Gabane Santos; separados: Orapa Wanderers e Orapa United (fusão de 2012), Boteti e Mokgosi Young Fighters. Nome com a cidade: Black Lions de Gaborone (o da Jamaica está na jam-1).
+- Revisão de 24/12 (BOT1-001 a 017): feita. Ficam: 1990, o Nico United rebaixado só na observação da edição (sem posição conhecida); os 2 confrontos triplos de 1999/00 (Fighters x Gunners, Satmos x Chiefs), com a nota, e os jogos que faltam na página de 1999/00.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/bot-1.md`):
 

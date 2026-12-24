@@ -56,7 +56,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0034,1998/99,Fase única,,8,1999-02-14,,ASEC Koudougou,US Comoé,2,1,,,,,,,RSSSF,rsssf:burkf99:89,,
 1998-99-0035,1998/99,Fase única,,8,1999-02-14,,RC Bobo-Dioulasso,Rail Club du Kadiogo,1,0,,,,,,,RSSSF,rsssf:burkf99:90,,
 1998-99-0036,1998/99,Fase única,,8,1999-02-14,,Santos FC,Étoile Filante de Ouagadougou,0,0,,,,,,,RSSSF,rsssf:burkf99:91,,
-1998-99-0037,1998/99,Fase única,,8,1999-02-14,,Boulgou FC,US Forces Armées,,,,,wo,,,,RSSSF,rsssf:burkf99:92,,vitória do US Forces Armées sem placar conhecido (a página diz só quem venceu); by 4 or 5 goals
+1998-99-0037,1998/99,Fase única,,8,1999-02-14,,Boulgou FC,US Forces Armées,,,,,vit_v,,,,RSSSF,rsssf:burkf99:92,,vitória do US Forces Armées sem placar conhecido (a página diz só quem venceu); by 4 or 5 goals
 1998-99-0038,1998/99,Fase única,,9,1999-03-08,,Étoile Filante de Ouagadougou,Jeunesse Club de Bobo-Dioulasso,1,0,,,,,,,RSSSF,rsssf:burkf99:95,,
 1998-99-0039,1998/99,Fase única,,9,1999-03-08,,ASF Bobo-Dioulasso,US Comoé,5,1,,,,,,,RSSSF,rsssf:burkf99:96,,
 1998-99-0040,1998/99,Fase única,,9,1999-03-08,,RC Bobo-Dioulasso,Boulgou FC,6,3,,,,,,,RSSSF,rsssf:burkf99:97,,
@@ -68,13 +68,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0046,1998/99,Fase única,,10,1999-03-21,,US Forces Armées,ASEC Koudougou,2,0,,,,,,,RSSSF,rsssf:burkf99:105,,
 1998-99-0047,1998/99,Fase única,,10,1999-03-21,,Rail Club du Kadiogo,USFRAN,2,1,,,,,,,RSSSF,rsssf:burkf99:106,,
 1998-99-0048,1998/99,Fase única,,10,1999-03-21,,Jeunesse Club de Bobo-Dioulasso,US Comoé,1,1,,,,,,,RSSSF,rsssf:burkf99:107,,
-1998-99-0049,1998/99,Fase única,,10,1999-03-21,,Étoile Filante de Ouagadougou,ASF Bobo-Dioulasso,,,,,wo,,,,RSSSF,rsssf:burkf99:108,,vitória do ASF Bobo-Dioulasso sem placar conhecido (a página diz só quem venceu); won by ASFB by 3 or 4 goals
+1998-99-0049,1998/99,Fase única,,10,1999-03-21,,Étoile Filante de Ouagadougou,ASF Bobo-Dioulasso,,,,,vit_v,,,,RSSSF,rsssf:burkf99:108,,vitória do ASF Bobo-Dioulasso sem placar conhecido (a página diz só quem venceu); won by ASFB by 3 or 4 goals
 1998-99-0050,1998/99,Fase única,,11,1999-04-18,,ASF Bobo-Dioulasso,ASFA-Yennenga,0,1,,,,,,,RSSSF,rsssf:burkf99:111,,
 1998-99-0051,1998/99,Fase única,,11,1999-04-18,,Jeunesse Club de Bobo-Dioulasso,Rail Club du Kadiogo,0,2,,,,,,,RSSSF,rsssf:burkf99:112,,
 1998-99-0052,1998/99,Fase única,,11,1999-04-18,,US Comoé,Boulgou FC,4,1,,,,,,,RSSSF,rsssf:burkf99:113,,
 1998-99-0053,1998/99,Fase única,,11,1999-04-18,,Santos FC,USFRAN,3,0,,,,,,,RSSSF,rsssf:burkf99:114,,
 1998-99-0054,1998/99,Fase única,,11,1999-04-18,,RC Bobo-Dioulasso,ASEC Koudougou,1,1,,,,,,,RSSSF,rsssf:burkf99:115,,
-1998-99-0055,1998/99,Fase única,,11,1999-04-18,,US Forces Armées,Étoile Filante de Ouagadougou,,,,,wo,,,,RSSSF,rsssf:burkf99:116,,vitória do Étoile Filante de Ouagadougou sem placar conhecido (a página diz só quem venceu); by 1 or 2 goals
+1998-99-0055,1998/99,Fase única,,11,1999-04-18,,US Forces Armées,Étoile Filante de Ouagadougou,,,,,vit_v,,,,RSSSF,rsssf:burkf99:116,,vitória do Étoile Filante de Ouagadougou sem placar conhecido (a página diz só quem venceu); by 1 or 2 goals
 1998-99-0056,1998/99,Fase única,,12,1999-04-24,,Jeunesse Club de Bobo-Dioulasso,ASFA-Yennenga,0,8,,,,,,,RSSSF,rsssf:burkf99:119,,
 1998-99-0057,1998/99,Fase única,,12,1999-04-24,,Santos FC,US Forces Armées,0,4,,,,,,,RSSSF,rsssf:burkf99:120,,
 1998-99-0058,1998/99,Fase única,,12,1999-04-25,,Boulgou FC,ASEC Koudougou,1,2,,,,,,,RSSSF,rsssf:burkf99:121,,
@@ -125,10 +125,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0103,1998/99,Fase única,,20,1999-07-11,,US Comoé,ASF Bobo-Dioulasso,1,0,,,,,,,RSSSF,rsssf:burkf99:187,,
 1998-99-0104,1998/99,Fase única,,20,1999-07-11,,RC Bobo-Dioulasso,Boulgou FC,0,0,,,,,,,RSSSF,rsssf:burkf99:188,,
 1998-99-0105,1998/99,Fase única,,21,1999-07-14,,RC Bobo-Dioulasso,ASFA-Yennenga,0,1,,,,,,,RSSSF,rsssf:burkf99:191,,
-1998-99-0106,1998/99,Fase única,,21,1999-07-14,,Santos FC,Boulgou FC,,,,,wo,,,,RSSSF,rsssf:burkf99:192,,vitória do Santos FC sem placar conhecido (a página diz só quem venceu)
+1998-99-0106,1998/99,Fase única,,21,1999-07-14,,Santos FC,Boulgou FC,,,,,vit_m,,,,RSSSF,rsssf:burkf99:192,,vitória do Santos FC sem placar conhecido (a página diz só quem venceu)
 1998-99-0107,1998/99,Fase única,,21,1999-07-14,,ASEC Koudougou,US Forces Armées,,,,,emp,,,,RSSSF,rsssf:burkf99:193,,empate sem placar conhecido (a página diz só que foi empate)
-1998-99-0108,1998/99,Fase única,,21,1999-07-14,,USFRAN,Rail Club du Kadiogo,,,,,wo,,,,RSSSF,rsssf:burkf99:194,,vitória do Rail Club du Kadiogo sem placar conhecido (a página diz só quem venceu)
-1998-99-0109,1998/99,Fase única,,21,1999-07-14,,US Comoé,Jeunesse Club de Bobo-Dioulasso,,,,,wo,,,,RSSSF,rsssf:burkf99:195,,vitória do US Comoé sem placar conhecido (a página diz só quem venceu)
+1998-99-0108,1998/99,Fase única,,21,1999-07-14,,USFRAN,Rail Club du Kadiogo,,,,,vit_v,,,,RSSSF,rsssf:burkf99:194,,vitória do Rail Club du Kadiogo sem placar conhecido (a página diz só quem venceu)
+1998-99-0109,1998/99,Fase única,,21,1999-07-14,,US Comoé,Jeunesse Club de Bobo-Dioulasso,,,,,vit_m,,,,RSSSF,rsssf:burkf99:195,,vitória do US Comoé sem placar conhecido (a página diz só quem venceu)
 1998-99-0110,1998/99,Fase única,,21,1999-07-14,,ASF Bobo-Dioulasso,Étoile Filante de Ouagadougou,2,1,,,,,,,RSSSF,rsssf:burkf99:196,,
 1998-99-0111,1998/99,Fase única,,22,1999-07-18,,Boulgou FC,US Comoé,2,2,,,,,,,RSSSF,rsssf:burkf99:199,,
 1998-99-0112,1998/99,Fase única,,22,1999-07-18,,ASEC Koudougou,RC Bobo-Dioulasso,1,0,,,,,,,RSSSF,rsssf:burkf99:200,,
@@ -180,28 +180,28 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0042,2000,Fase única,,7,2000-03-27,,US Comoé,ASF Bobo-Dioulasso,,,,,emp,,,,RSSSF,rsssf:burkf00:67,,empate sem placar conhecido (a página diz só que foi empate)
 2000-0043,2000,Fase única,,8,2000-04-30,,ASFA-Yennenga,US Ouagadougou,5,0,,,,,,,RSSSF,rsssf:burkf00:70,,
 2000-0044,2000,Fase única,,8,2000-04-30,,Rail Club du Kadiogo,Santos FC,3,2,,,,,,,RSSSF,rsssf:burkf00:71,,
-2000-0045,2000,Fase única,,8,2000-04-30,,Étoile Filante de Ouagadougou,ASEC Koudougou,,,,,wo,,,,RSSSF,rsssf:burkf00:72,,vitória do Étoile Filante de Ouagadougou sem placar conhecido (a página diz só quem venceu)
+2000-0045,2000,Fase única,,8,2000-04-30,,Étoile Filante de Ouagadougou,ASEC Koudougou,,,,,vit_m,,,,RSSSF,rsssf:burkf00:72,,vitória do Étoile Filante de Ouagadougou sem placar conhecido (a página diz só quem venceu)
 2000-0046,2000,Fase única,,8,2000-04-30,,RC Bobo-Dioulasso,US Forces Armées,,,,,emp,,,,RSSSF,rsssf:burkf00:73,,empate sem placar conhecido (a página diz só que foi empate)
-2000-0047,2000,Fase única,,8,2000-04-30,,US Comoé,USFRAN,,,,,wo,,,,RSSSF,rsssf:burkf00:74,,vitória do USFRAN sem placar conhecido (a página diz só quem venceu)
+2000-0047,2000,Fase única,,8,2000-04-30,,US Comoé,USFRAN,,,,,vit_v,,,,RSSSF,rsssf:burkf00:74,,vitória do USFRAN sem placar conhecido (a página diz só quem venceu)
 2000-0048,2000,Fase única,,8,2000-05-17,,Jeunesse Club de Bobo-Dioulasso,ASF Bobo-Dioulasso,0,2,,,,,,,RSSSF,rsssf:burkf00:75,,
 2000-0049,2000,Fase única,,9,2000-05-07,,Santos FC,ASFA-Yennenga,0,1,,,,,,,RSSSF,rsssf:burkf00:78,,
 2000-0050,2000,Fase única,,9,2000-05-07,,US Ouagadougou,Étoile Filante de Ouagadougou,2,2,,,,,,,RSSSF,rsssf:burkf00:79,,
 2000-0051,2000,Fase única,,9,2000-05-07,,ASF Bobo-Dioulasso,US Forces Armées,1,1,,,,,,,RSSSF,rsssf:burkf00:80,,
 2000-0052,2000,Fase única,,9,2000-05-07,,ASEC Koudougou,RC Bobo-Dioulasso,3,1,,,,,,,RSSSF,rsssf:burkf00:81,,
 2000-0053,2000,Fase única,,9,2000-05-07,,USFRAN,Rail Club du Kadiogo,,,,,emp,,,,RSSSF,rsssf:burkf00:82,,empate sem placar conhecido (a página diz só que foi empate)
-2000-0054,2000,Fase única,,9,2000-05-07,,Jeunesse Club de Bobo-Dioulasso,US Comoé,,,,,wo,,,,RSSSF,rsssf:burkf00:83,,vitória do US Comoé sem placar conhecido (a página diz só quem venceu)
+2000-0054,2000,Fase única,,9,2000-05-07,,Jeunesse Club de Bobo-Dioulasso,US Comoé,,,,,vit_v,,,,RSSSF,rsssf:burkf00:83,,vitória do US Comoé sem placar conhecido (a página diz só quem venceu)
 2000-0055,2000,Fase única,,10,2000-05-10,,US Forces Armées,Étoile Filante de Ouagadougou,3,4,,,,,,,RSSSF,rsssf:burkf00:86,,
 2000-0056,2000,Fase única,,10,2000-05-10,,ASFA-Yennenga,ASEC Koudougou,3,1,,,,,,,RSSSF,rsssf:burkf00:87,,
-2000-0057,2000,Fase única,,10,2000-05-10,,Santos FC,US Comoé,,,,,wo,,,,RSSSF,rsssf:burkf00:88,,vitória do US Comoé sem placar conhecido (a página diz só quem venceu)
-2000-0058,2000,Fase única,,10,2000-05-10,,ASF Bobo-Dioulasso,RC Bobo-Dioulasso,,,,,wo,,,,RSSSF,rsssf:burkf00:89,,vitória do ASF Bobo-Dioulasso sem placar conhecido (a página diz só quem venceu)
-2000-0059,2000,Fase única,,10,2000-05-10,,US Ouagadougou,Rail Club du Kadiogo,,,,,wo,,,,RSSSF,rsssf:burkf00:90,,vitória do US Ouagadougou sem placar conhecido (a página diz só quem venceu)
-2000-0060,2000,Fase única,,10,2000-05-10,,USFRAN,Jeunesse Club de Bobo-Dioulasso,,,,,wo,,,,RSSSF,rsssf:burkf00:91,,vitória do USFRAN sem placar conhecido (a página diz só quem venceu)
+2000-0057,2000,Fase única,,10,2000-05-10,,Santos FC,US Comoé,,,,,vit_v,,,,RSSSF,rsssf:burkf00:88,,vitória do US Comoé sem placar conhecido (a página diz só quem venceu)
+2000-0058,2000,Fase única,,10,2000-05-10,,ASF Bobo-Dioulasso,RC Bobo-Dioulasso,,,,,vit_m,,,,RSSSF,rsssf:burkf00:89,,vitória do ASF Bobo-Dioulasso sem placar conhecido (a página diz só quem venceu)
+2000-0059,2000,Fase única,,10,2000-05-10,,US Ouagadougou,Rail Club du Kadiogo,,,,,vit_m,,,,RSSSF,rsssf:burkf00:90,,vitória do US Ouagadougou sem placar conhecido (a página diz só quem venceu)
+2000-0060,2000,Fase única,,10,2000-05-10,,USFRAN,Jeunesse Club de Bobo-Dioulasso,,,,,vit_m,,,,RSSSF,rsssf:burkf00:91,,vitória do USFRAN sem placar conhecido (a página diz só quem venceu)
 2000-0061,2000,Fase única,,11,2000-05-14,,Étoile Filante de Ouagadougou,RC Bobo-Dioulasso,1,1,,,,,,,RSSSF,rsssf:burkf00:94,,
 2000-0062,2000,Fase única,,11,2000-05-14,,ASFA-Yennenga,US Forces Armées,0,2,,,,,,,RSSSF,rsssf:burkf00:95,,
 2000-0063,2000,Fase única,,11,2000-05-14,,US Comoé,US Ouagadougou,1,4,,,,,,,RSSSF,rsssf:burkf00:96,,
-2000-0064,2000,Fase única,,11,2000-05-14,,Jeunesse Club de Bobo-Dioulasso,Santos FC,,,,,wo,,,,RSSSF,rsssf:burkf00:97,,vitória do Jeunesse Club de Bobo-Dioulasso sem placar conhecido (a página diz só quem venceu)
-2000-0065,2000,Fase única,,11,2000-05-14,,Rail Club du Kadiogo,ASEC Koudougou,,,,,wo,,,,RSSSF,rsssf:burkf00:98,,vitória do ASEC Koudougou sem placar conhecido (a página diz só quem venceu)
-2000-0066,2000,Fase única,,11,2000-05-14,,ASF Bobo-Dioulasso,USFRAN,,,,,wo,,,,RSSSF,rsssf:burkf00:99,,vitória do ASF Bobo-Dioulasso sem placar conhecido (a página diz só quem venceu)
+2000-0064,2000,Fase única,,11,2000-05-14,,Jeunesse Club de Bobo-Dioulasso,Santos FC,,,,,vit_m,,,,RSSSF,rsssf:burkf00:97,,vitória do Jeunesse Club de Bobo-Dioulasso sem placar conhecido (a página diz só quem venceu)
+2000-0065,2000,Fase única,,11,2000-05-14,,Rail Club du Kadiogo,ASEC Koudougou,,,,,vit_v,,,,RSSSF,rsssf:burkf00:98,,vitória do ASEC Koudougou sem placar conhecido (a página diz só quem venceu)
+2000-0066,2000,Fase única,,11,2000-05-14,,ASF Bobo-Dioulasso,USFRAN,,,,,vit_m,,,,RSSSF,rsssf:burkf00:99,,vitória do ASF Bobo-Dioulasso sem placar conhecido (a página diz só quem venceu)
 2000-0067,2000,Fase única,,12,2000-05-21,,ASFA-Yennenga,RC Bobo-Dioulasso,2,1,,,,,,,RSSSF,rsssf:burkf00:102,,
 2000-0068,2000,Fase única,,12,2000-05-21,,USFRAN,Santos FC,0,0,,,,,,,RSSSF,rsssf:burkf00:103,,
 2000-0069,2000,Fase única,,12,2000-05-21,,US Comoé,ASEC Koudougou,0,0,,,,,,,RSSSF,rsssf:burkf00:104,,
@@ -220,9 +220,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0082,2000,Fase única,,14,2000-06-11,,US Comoé,RC Bobo-Dioulasso,1,2,,,,,,,RSSSF,rsssf:burkf00:121,,
 2000-0083,2000,Fase única,,14,2000-06-11,,Santos FC,US Ouagadougou,1,2,,,,,,,RSSSF,rsssf:burkf00:122,,
 2000-0084,2000,Fase única,,14,2000-06-11,,USFRAN,ASEC Koudougou,2,1,,,,,,,RSSSF,rsssf:burkf00:123,,
-2000-0085,2000,Fase única,,15,2000-07-02,,ASEC Koudougou,Santos FC,,,,,wo,,,,RSSSF,rsssf:burkf00:126,,vitória do Santos FC sem placar conhecido (a página diz só quem venceu)
-2000-0086,2000,Fase única,,15,2000-07-02,,RC Bobo-Dioulasso,Jeunesse Club de Bobo-Dioulasso,,,,,wo,,,,RSSSF,rsssf:burkf00:127,,vitória do RC Bobo-Dioulasso sem placar conhecido (a página diz só quem venceu)
-2000-0087,2000,Fase única,,15,2000-07-02,,US Forces Armées,USFRAN,,,,,wo,,,,RSSSF,rsssf:burkf00:128,,vitória do US Forces Armées sem placar conhecido (a página diz só quem venceu)
+2000-0085,2000,Fase única,,15,2000-07-02,,ASEC Koudougou,Santos FC,,,,,vit_v,,,,RSSSF,rsssf:burkf00:126,,vitória do Santos FC sem placar conhecido (a página diz só quem venceu)
+2000-0086,2000,Fase única,,15,2000-07-02,,RC Bobo-Dioulasso,Jeunesse Club de Bobo-Dioulasso,,,,,vit_m,,,,RSSSF,rsssf:burkf00:127,,vitória do RC Bobo-Dioulasso sem placar conhecido (a página diz só quem venceu)
+2000-0087,2000,Fase única,,15,2000-07-02,,US Forces Armées,USFRAN,,,,,vit_m,,,,RSSSF,rsssf:burkf00:128,,vitória do US Forces Armées sem placar conhecido (a página diz só quem venceu)
 2000-0088,2000,Fase única,,15,2000-07-02,,Étoile Filante de Ouagadougou,US Comoé,4,0,,,,,,,RSSSF,rsssf:burkf00:129,,
 2000-0089,2000,Fase única,,15,2000-07-02,,ASFA-Yennenga,Rail Club du Kadiogo,4,1,,,,,,,RSSSF,rsssf:burkf00:130,,
 2000-0090,2000,Fase única,,15,2000-07-02,,US Ouagadougou,ASF Bobo-Dioulasso,2,1,,,,,,,RSSSF,rsssf:burkf00:131,23 goals in 5 matches (w/o Santos vs ASECK),
@@ -243,22 +243,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0105,2000,Fase única,,18,2000-08-02,,ASEC Koudougou,US Forces Armées,1,5,,,,,,,RSSSF,rsssf:burkf00:153,,
 2000-0106,2000,Fase única,,18,2000-08-02,,USFRAN,ASFA-Yennenga,0,0,,,,,,,RSSSF,rsssf:burkf00:154,,
 2000-0107,2000,Fase única,,18,2000-08-02,,US Ouagadougou,RC Bobo-Dioulasso,1,1,,,,,,,RSSSF,rsssf:burkf00:155,,
-2000-0108,2000,Fase única,,18,2000-08-02,,ASF Bobo-Dioulasso,US Comoé,,,,,wo,,,,RSSSF,rsssf:burkf00:156,,vitória do ASF Bobo-Dioulasso sem placar conhecido (a página diz só quem venceu)
+2000-0108,2000,Fase única,,18,2000-08-02,,ASF Bobo-Dioulasso,US Comoé,,,,,vit_m,,,,RSSSF,rsssf:burkf00:156,,vitória do ASF Bobo-Dioulasso sem placar conhecido (a página diz só quem venceu)
 2000-0109,2000,Fase única,,19,2000-08-06,,Rail Club du Kadiogo,USFRAN,,,,,emp,,,,RSSSF,rsssf:burkf00:159,,empate sem placar conhecido (a página diz só que foi empate)
 2000-0110,2000,Fase única,,19,2000-08-07,,Étoile Filante de Ouagadougou,US Ouagadougou,2,1,,,,,,,RSSSF,rsssf:burkf00:160,,
-2000-0111,2000,Fase única,,19,2000-08-06,,RC Bobo-Dioulasso,ASEC Koudougou,,,,,wo,,,,RSSSF,rsssf:burkf00:161,,vitória do RC Bobo-Dioulasso sem placar conhecido (a página diz só quem venceu)
+2000-0111,2000,Fase única,,19,2000-08-06,,RC Bobo-Dioulasso,ASEC Koudougou,,,,,vit_m,,,,RSSSF,rsssf:burkf00:161,,vitória do RC Bobo-Dioulasso sem placar conhecido (a página diz só quem venceu)
 2000-0112,2000,Fase única,,19,2000-08-06,,US Forces Armées,ASF Bobo-Dioulasso,2,0,,,,,,,RSSSF,rsssf:burkf00:162,,
 2000-0113,2000,Fase única,,19,2000-08-06,,ASFA-Yennenga,Santos FC,2,0,,,,,,,RSSSF,rsssf:burkf00:163,,
-2000-0114,2000,Fase única,,19,2000-08-06,,US Comoé,Jeunesse Club de Bobo-Dioulasso,,,,,wo,,,,RSSSF,rsssf:burkf00:164,,vitória do US Comoé sem placar conhecido (a página diz só quem venceu)
+2000-0114,2000,Fase única,,19,2000-08-06,,US Comoé,Jeunesse Club de Bobo-Dioulasso,,,,,vit_m,,,,RSSSF,rsssf:burkf00:164,,vitória do US Comoé sem placar conhecido (a página diz só quem venceu)
 2000-0115,2000,Fase única,,20,2000-08-09,,US Forces Armées,RC Bobo-Dioulasso,2,3,,,,,,,RSSSF,rsssf:burkf00:184,,
 2000-0116,2000,Fase única,,20,2000-08-09,,ASEC Koudougou,Étoile Filante de Ouagadougou,2,2,,,,,,,RSSSF,rsssf:burkf00:186,,
-2000-0117,2000,Fase única,,20,2000-08-09,,US Ouagadougou,ASFA-Yennenga,,,,,wo,,,,RSSSF,rsssf:burkf00:187,,vitória do ASFA-Yennenga sem placar conhecido (a página diz só quem venceu)
+2000-0117,2000,Fase única,,20,2000-08-09,,US Ouagadougou,ASFA-Yennenga,,,,,vit_v,,,,RSSSF,rsssf:burkf00:187,,vitória do ASFA-Yennenga sem placar conhecido (a página diz só quem venceu)
 2000-0118,2000,Fase única,,21,2000-08-17,,Étoile Filante de Ouagadougou,US Forces Armées,3,3,,,,,,,RSSSF,rsssf:burkf00:190,,
-2000-0119,2000,Fase única,,21,2000-08-17,,ASEC Koudougou,ASFA-Yennenga,,,,,wo,,,,RSSSF,rsssf:burkf00:191,,vitória do ASFA-Yennenga sem placar conhecido (a página diz só quem venceu)
+2000-0119,2000,Fase única,,21,2000-08-17,,ASEC Koudougou,ASFA-Yennenga,,,,,vit_v,,,,RSSSF,rsssf:burkf00:191,,vitória do ASFA-Yennenga sem placar conhecido (a página diz só quem venceu)
 2000-0120,2000,Fase única,,21,2000-08-17,,RC Bobo-Dioulasso,ASF Bobo-Dioulasso,,,,,emp,,,,RSSSF,rsssf:burkf00:193,,empate sem placar conhecido (a página diz só que foi empate)
 2000-0121,2000,Fase única,,22,2000-08-20,,US Forces Armées,ASFA-Yennenga,2,2,,,,,,,RSSSF,rsssf:burkf00:198,,
 2000-0122,2000,Fase única,,22,2000-08-20,,RC Bobo-Dioulasso,Étoile Filante de Ouagadougou,2,5,,,,,,,RSSSF,rsssf:burkf00:199,,
-2000-0123,2000,Fase única,,22,2000-08-20,,ASEC Koudougou,Rail Club du Kadiogo,,,,,wo,,,,RSSSF,rsssf:burkf00:202,,vitória do ASEC Koudougou sem placar conhecido (a página diz só quem venceu); by 1
+2000-0123,2000,Fase única,,22,2000-08-20,,ASEC Koudougou,Rail Club du Kadiogo,,,,,vit_m,,,,RSSSF,rsssf:burkf00:202,,vitória do ASEC Koudougou sem placar conhecido (a página diz só quem venceu); by 1
 2001-0001,2001,Fase única,,1,2000-12-23,,ASFA-Yennenga,RC Bobo-Dioulasso,4,3,,,,,,,RSSSF,rsssf:burkf01:36,,
 2001-0002,2001,Fase única,,1,2000-12-23,,ASF Bobo-Dioulasso,Étoile Filante de Ouagadougou,0,2,,,,,,,RSSSF,rsssf:burkf01:37,,
 2001-0003,2001,Fase única,,1,2000-12-23,,USFRAN,Kiko FC,2,0,,,,,,,RSSSF,rsssf:burkf01:38,,
@@ -300,13 +300,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0039,2001,Fase única,,7,2001-02-17,,ASEC Koudougou,ASFA-Yennenga,0,0,,,,,,,RSSSF,rsssf:burkf01:94,,
 2001-0040,2001,Fase única,,7,2001-02-18,,Santos FC,Étoile Filante de Ouagadougou,1,2,,,,,,,RSSSF,rsssf:burkf01:96,,
 2001-0041,2001,Fase única,,7,2001-02-18,,Kiko FC,Rail Club du Kadiogo,1,4,,,,,,,RSSSF,rsssf:burkf01:97,,
-2001-0042,2001,Fase única,,7,2001-02-18,,RC Bobo-Dioulasso,US Forces Armées,,,,,wo,,,,RSSSF,rsssf:burkf01:98,,vitória do RC Bobo-Dioulasso sem placar conhecido (a página diz só quem venceu); by 3 goals?
+2001-0042,2001,Fase única,,7,2001-02-18,,RC Bobo-Dioulasso,US Forces Armées,,,,,vit_m,,,,RSSSF,rsssf:burkf01:98,,vitória do RC Bobo-Dioulasso sem placar conhecido (a página diz só quem venceu); by 3 goals?
 2001-0043,2001,Fase única,,8,2001-02-27,,US Ouagadougou,ASFA-Yennenga,1,0,,,,,,,RSSSF,rsssf:burkf01:101,,
 2001-0044,2001,Fase única,,8,2001-02-27,,USFRAN,Étoile Filante de Ouagadougou,0,3,,,,,,,RSSSF,rsssf:burkf01:102,,
-2001-0045,2001,Fase única,,8,2001-02-27,,Olympic du Nahouri,RC Bobo-Dioulasso,,,,,wo,,,,RSSSF,rsssf:burkf01:103,,vitória do Olympic du Nahouri sem placar conhecido (a página diz só quem venceu); awarded without goals?
-2001-0046,2001,Fase única,,8,2001-02-27,,US Forces Armées,Kiko FC,,,,,wo,,,,RSSSF,rsssf:burkf01:104,,vitória do US Forces Armées sem placar conhecido (a página diz só quem venceu); by 4 goals?
+2001-0045,2001,Fase única,,8,2001-02-27,,Olympic du Nahouri,RC Bobo-Dioulasso,,,,,vit_m,,,,RSSSF,rsssf:burkf01:103,,vitória do Olympic du Nahouri sem placar conhecido (a página diz só quem venceu); awarded without goals?
+2001-0046,2001,Fase única,,8,2001-02-27,,US Forces Armées,Kiko FC,,,,,vit_m,,,,RSSSF,rsssf:burkf01:104,,vitória do US Forces Armées sem placar conhecido (a página diz só quem venceu); by 4 goals?
 2001-0047,2001,Fase única,,8,2001-02-27,,ASF Bobo-Dioulasso,ASEC Koudougou,3,0,,,,,,,RSSSF,rsssf:burkf01:105,,
-2001-0048,2001,Fase única,,8,2001-02-27,,Rail Club du Kadiogo,Santos FC,,,,,wo,,,,RSSSF,rsssf:burkf01:106,,vitória do Santos FC sem placar conhecido (a página diz só quem venceu); by 1 or 2 goals?
+2001-0048,2001,Fase única,,8,2001-02-27,,Rail Club du Kadiogo,Santos FC,,,,,vit_v,,,,RSSSF,rsssf:burkf01:106,,vitória do Santos FC sem placar conhecido (a página diz só quem venceu); by 1 or 2 goals?
 2001-0049,2001,Fase única,,9,2001-03-06,,Rail Club du Kadiogo,Étoile Filante de Ouagadougou,1,2,,,,,,,RSSSF,rsssf:burkf01:110,,
 2001-0050,2001,Fase única,,9,2001-03-06,,ASFA-Yennenga,USFRAN,3,0,,,,,,,RSSSF,rsssf:burkf01:111,,
 2001-0051,2001,Fase única,,9,2001-03-07,,US Ouagadougou,ASF Bobo-Dioulasso,2,1,,,,,,,RSSSF,rsssf:burkf01:113,,
@@ -1797,14 +1797,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0095,2009/10,Fase única,,14,2010-04-10,,US Yatenga,AS Sonabel,1,0,,,,,,,RSSSF,rsssf:burkf2010:253,,
 2009-10-0096,2009/10,Fase única,,14,2010-05-26,,US Comoé,Rail Club du Kadiogo,0,0,,,,,,,RSSSF,rsssf:burkf2010:255,,
 2009-10-0097,2009/10,Fase única,,14,2010-06-09,,RC Bobo-Dioulasso,ASFA-Yennenga,0,1,,,,,,,RSSSF,rsssf:burkf2010:257,,
-2009-10-0098,2009/10,Fase única,,14,2010-06-23,,Sourou Sport,AS Maya,,,,,wo,,,,RSSSF,rsssf:burkf2010:259,,vitória do AS Maya sem placar conhecido (a página diz só quem venceu); by 1 goal
+2009-10-0098,2009/10,Fase única,,14,2010-06-23,,Sourou Sport,AS Maya,,,,,vit_v,,,,RSSSF,rsssf:burkf2010:259,,vitória do AS Maya sem placar conhecido (a página diz só quem venceu); by 1 goal
 2009-10-0099,2009/10,Fase única,,15,2010-04-17,,Bouloumpoukou FC,Étoile Filante de Ouagadougou,0,1,,,,,,,RSSSF,rsssf:burkf2010:263,,
 2009-10-0100,2009/10,Fase única,,15,2010-04-17,,Bobo Sport,Sourou Sport,3,0,,,,,,,RSSSF,rsssf:burkf2010:264,,
 2009-10-0101,2009/10,Fase única,,15,2010-04-17,,AS Maya,US Comoé,0,1,,,,,,,RSSSF,rsssf:burkf2010:265,,
 2009-10-0102,2009/10,Fase única,,15,2010-04-17,,AS Sonabel,RC Bobo-Dioulasso,0,0,,,,,,,RSSSF,rsssf:burkf2010:266,,
 2009-10-0103,2009/10,Fase única,,15,2010-04-17,,US Forces Armées,AS Koupèla,4,0,,,,,,,RSSSF,rsssf:burkf2010:267,,
 2009-10-0104,2009/10,Fase única,,15,2010-05-12,,Rail Club du Kadiogo,US Yatenga,2,1,,,,,,,RSSSF,rsssf:burkf2010:269,,
-2009-10-0105,2009/10,Fase única,,15,2010-06-23,,ASFA-Yennenga,Sama Sport,,,,,wo,,,,RSSSF,rsssf:burkf2010:271,,vitória do ASFA-Yennenga sem placar conhecido (a página diz só quem venceu); by 3 goals?
+2009-10-0105,2009/10,Fase única,,15,2010-06-23,,ASFA-Yennenga,Sama Sport,,,,,vit_m,,,,RSSSF,rsssf:burkf2010:271,,vitória do ASFA-Yennenga sem placar conhecido (a página diz só quem venceu); by 3 goals?
 2009-10-0106,2009/10,Fase única,,16,2010-05-01,,US Forces Armées,ASFA-Yennenga,0,2,,,,,,,RSSSF,rsssf:burkf2010:274,,
 2009-10-0107,2009/10,Fase única,,16,2010-05-01,,US Comoé,Bobo Sport,1,0,,,,,,,RSSSF,rsssf:burkf2010:276,,
 2009-10-0108,2009/10,Fase única,,16,2010-05-01,,RC Bobo-Dioulasso,Rail Club du Kadiogo,2,1,,,,,,,RSSSF,rsssf:burkf2010:277,,

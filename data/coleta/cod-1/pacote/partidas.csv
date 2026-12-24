@@ -19,7 +19,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1967-68-0002,1967/68,Eliminatórias,,,,,Diables Rouges de Mbuji-Mayi,AS Dragons,3,1,,,,,,,RSSSF,rsssf:zaire67:21:volta,,
 1967-68-0003,1967/68,Eliminatórias,,1,,,TP Mazembe,Saint-Christophe de Likasi,4,1,,,,,,,RSSSF,rsssf:zaire67:23,,
 1967-68-0004,1967/68,Eliminatórias,,,,,Saint-Christophe de Likasi,TP Mazembe,1,1,,,,,,,RSSSF,rsssf:zaire67:23:volta,,
-1967-68-0005,1967/68,Eliminatórias,,2,,,AS Dragons,Diables Rouges de Mbanza-Ngungu,,,,,wo,,,,RSSSF,rsssf:zaire67:28,,vitória do AS Dragons sem placar conhecido (a página diz só quem venceu)
+1967-68-0005,1967/68,Eliminatórias,,2,,,AS Dragons,Diables Rouges de Mbanza-Ngungu,,,,,vit_m,,,,RSSSF,rsssf:zaire67:28,,vitória do AS Dragons sem placar conhecido (a página diz só quem venceu)
 1967-68-0006,1967/68,Eliminatórias,,3,,,US Tshinkunku,AS Dragons,4,2,,,,,,,RSSSF,rsssf:zaire67:34,,
 1967-68-0007,1967/68,Eliminatórias,,,,,AS Dragons,US Tshinkunku,2,5,,,,,,,RSSSF,rsssf:zaire67:34:volta,,
 1967-68-0008,1967/68,Fase final,,3,,,TP Mazembe,TS Malekesa,5,1,,,,,,,RSSSF,rsssf:zaire67:43,,
@@ -37,7 +37,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1968-0010,1968,Eliminatórias,,,,,US Tshinkunku,Union Sud-Kasaïenne,0,3,,,,,,,RSSSF,rsssf:zaire68:29:volta,,
 1968-0011,1968,Eliminatórias,,2,,,FC Saint-Eloi Lupopo,US Panda B52,2,2,,,,,,,RSSSF,rsssf:zaire68:30,,
 1968-0012,1968,Eliminatórias,,,,,US Panda B52,FC Saint-Eloi Lupopo,0,3,,,,,,,RSSSF,rsssf:zaire68:30:volta,,
-1968-0013,1968,Eliminatórias,,2,,,Standard de Mbandaka,FC IRSAC,,,,,wo,,,,RSSSF,rsssf:zaire68:31,,vitória do Standard de Mbandaka sem placar conhecido (a página diz só quem venceu)
+1968-0013,1968,Eliminatórias,,2,,,Standard de Mbandaka,FC IRSAC,,,,,vit_m,,,,RSSSF,rsssf:zaire68:31,,vitória do Standard de Mbandaka sem placar conhecido (a página diz só quem venceu)
 1968-0014,1968,Eliminatórias,,3,,,AS Vita Club,Union Sud-Kasaïenne,3,1,,,,,,,RSSSF,rsssf:zaire68:34,,
 1968-0015,1968,Eliminatórias,,,,,Union Sud-Kasaïenne,AS Vita Club,0,2,,,,,,,RSSSF,rsssf:zaire68:34:volta,,
 1968-0016,1968,Eliminatórias,,3,,,FC Saint-Eloi Lupopo,Standard de Mbandaka,11,4,,,,,,,RSSSF,rsssf:zaire68:35,,
@@ -120,7 +120,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0002,2000,Primeira fase,A,,,,DC Motema Pembe,AS Veti Club,2,0,,,awd,,,,RSSSF,rsssf:zaire00:125,,decidido fora de campo; awarded 2-0
 2000-0003,2000,Primeira fase,A,,2000-08-06,,TP Mazembe,Racing Club de Kinshasa (2000),2,0,,,awd,,,,RSSSF,rsssf:zaire00:127,,"decidido fora de campo; awarded 2-0, Raci withdrew"
 2000-0004,2000,Primeira fase,A,,2000-08-13,,DC Motema Pembe,Racing Club de Kinshasa (2000),2,0,,,awd,,,,RSSSF,rsssf:zaire00:129,,"decidido fora de campo; awarded 2-0, Raci withdrew"
-2000-0005,2000,Primeira fase,B,,,,SC Utexafrica,US Tshinkunku,,,,,wo,,,,RSSSF,rsssf:zaire00:141,,vitória do SC Utexafrica sem placar conhecido (a página diz só quem venceu)
+2000-0005,2000,Primeira fase,B,,,,SC Utexafrica,US Tshinkunku,,,,,vit_m,,,,RSSSF,rsssf:zaire00:141,,vitória do SC Utexafrica sem placar conhecido (a página diz só quem venceu)
 2000-0006,2000,Primeira fase,B,,2000-06-26,,AS Vita Club,US Tshinkunku,3,0,,,,,,,RSSSF,rsssf:zaire00:143,,
 2000-0007,2000,Primeira fase,B,,2000-06-28,,US Tshinkunku,SC Utexafrica,1,1,,,,,,,RSSSF,rsssf:zaire00:145,,
 2000-0008,2000,Primeira fase,B,,2000-07-02,,SC Utexafrica,AS Vita Club,0,0,,,,,,,RSSSF,rsssf:zaire00:147,,
@@ -175,10 +175,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0031,2001,Semifinal,,6,2001-09-30,,DC Motema Pembe,FC Saint-Eloi Lupopo,1,0,,,,,,,RSSSF,rsssf:zaire01:155,,
 2001-0032,2001,Semifinal,,6,2001-10-11,,TP Mazembe,IC Onatra,0,0,,,,,,,RSSSF,rsssf:zaire01:157,,
 2001-0033,2001,Semifinal,,6,2001-10-14,,IC Onatra,TP Mazembe,0,3,,,,,,,RSSSF,rsssf:zaire01:161,,
-2001-0034,2001,Semifinal,,6,2001-10-14,,FC Saint-Eloi Lupopo,DC Motema Pembe,,,,,awd,,,,RSSSF,rsssf:zaire01:163,"the match was originally scheduled for Oct 14, but DCMP had asked for it",decidido fora de campo
+2001-0034,2001,Semifinal,,6,2001-10-14,,FC Saint-Eloi Lupopo,DC Motema Pembe,,,,,awd,,,,RSSSF,rsssf:zaire01:163,,"decidido fora de campo; the match was originally scheduled for Oct 14, but DCMP had asked for it to be postponed (without sending Lupopo a copy of the request); LINAFOOT (national league) granted the postponement but sent match officials to Lubumbashi for the match on Oct 14, who then noted that DCMP did not show; LINAFOOT set a new date of Oct 18 but were overruled by the Fécofa (national FA), who disqualified DCMP based on the reports (i.e. DCMP not showing) of the match officials of LINAFOOT in spite of the latter organisation having granted a postponement; Fécofa suspended the LINAFOOT organisation committee upon which the vice-president of LINAFOOT has appealed to the sports minister"
 2001-0035,2001,Final,,6,2001-10-28,,FC Saint-Eloi Lupopo,TP Mazembe,0,0,,,,,,,RSSSF,rsssf:zaire01:177,,
 2001-0036,2001,Final,,6,2001-10-30,,TP Mazembe,FC Saint-Eloi Lupopo,3,1,,,,,,,RSSSF,rsssf:zaire01:180,,
-2002-0001,2002,Fase final,,1,2002-06-16,,AS Makinku,AS Saint-Luc,,,,,wo,,,,RSSSF,rsssf:zaire02:64,,vitória do AS Saint-Luc sem placar conhecido (a página diz só quem venceu)
+2002-0001,2002,Fase final,,1,2002-06-16,,AS Makinku,AS Saint-Luc,,,,,vit_v,,,,RSSSF,rsssf:zaire02:64,,vitória do AS Saint-Luc sem placar conhecido (a página diz só quem venceu)
 2002-0002,2002,Fase final,,1,2002-06-24,,SC Cilu,AS Vita Club,1,4,,,,,,,RSSSF,rsssf:zaire02:66,,
 2002-0003,2002,Fase final,,,2002-06-26,,AS Saint-Luc,TP Mazembe,0,1,,,,,,,RSSSF,rsssf:zaire02:68,,
 2002-0004,2002,Fase final,,,2002-06-30,,AS Vita Club,AS Makinku,6,2,,,,,,,RSSSF,rsssf:zaire02:70,,
@@ -186,21 +186,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0006,2002,Fase final,,,2002-07-10,,TP Mazembe,AS Makinku,8,0,,,,,,,RSSSF,rsssf:zaire02:74,,
 2002-0007,2002,Fase final,,,2002-07-10,,AS Saint-Luc,SC Cilu,0,2,,,awd,,,,RSSSF,rsssf:zaire02:75,,"decidido fora de campo; awarded 0-2 on Jul 25, originally drawn"
 2002-0008,2002,Fase final,,,2002-07-14,,AS Vita Club,TP Mazembe,1,1,,,,,,,RSSSF,rsssf:zaire02:77,,
-2002-0009,2002,Fase final,,,,,SC Cilu,AS Makinku,,,,,wo,,,,RSSSF,rsssf:zaire02:80,,vitória do SC Cilu sem placar conhecido (a página diz só quem venceu); played before Jul 14
+2002-0009,2002,Fase final,,,,,SC Cilu,AS Makinku,,,,,vit_m,,,,RSSSF,rsssf:zaire02:80,,vitória do SC Cilu sem placar conhecido (a página diz só quem venceu); played before Jul 14
 2002-0010,2002,Fase final,,,,,TP Mazembe,FC Saint-Eloi Lupopo,0,1,,,,,,,RSSSF,rsssf:zaire02:81,,played before Jul 14
 2002-0011,2002,Fase final,,5,2002-07-21,,FC Saint-Eloi Lupopo,AS Vita Club,0,1,,,,,,,RSSSF,rsssf:zaire02:85,,
 2002-0012,2002,Fase final,,5,2002-07-21,,SC Cilu,TP Mazembe,1,3,,,,,,,RSSSF,rsssf:zaire02:86,,
 2002-0013,2002,Fase final,,,2002-07-28,,FC Saint-Eloi Lupopo,AS Saint-Luc,4,1,,,,,,,RSSSF,rsssf:zaire02:89,,
-2002-0014,2002,Fase final,,,,,AS Makinku,FC Saint-Eloi Lupopo,,,,,wo,,,,RSSSF,rsssf:zaire02:95,,vitória do FC Saint-Eloi Lupopo sem placar conhecido (a página diz só quem venceu)
+2002-0014,2002,Fase final,,,,,AS Makinku,FC Saint-Eloi Lupopo,,,,,vit_v,,,,RSSSF,rsssf:zaire02:95,,vitória do FC Saint-Eloi Lupopo sem placar conhecido (a página diz só quem venceu)
 2002-0015,2002,Fase final,,,,,SC Cilu,FC Saint-Eloi Lupopo,1,2,,,,,,,RSSSF,rsssf:zaire02:96,,
 2002-0016,2002,Fase final,,6,2002-08-11,,FC Saint-Eloi Lupopo,TP Mazembe,1,1,,,,,,,RSSSF,rsssf:zaire02:99,,
 2002-0017,2002,Fase final,,6,2002-08-11,,AS Saint-Luc,AS Makinku,0,2,,,awd,,,,RSSSF,rsssf:zaire02:100,,decidido fora de campo; awarded 0-2 due to suspension St. Luc
 2002-0018,2002,Fase final,,6,2002-08-11,,AS Vita Club,SC Cilu,2,0,,,,,,,RSSSF,rsssf:zaire02:101,,
 2002-0019,2002,Fase final,,7,2002-08-18,,AS Saint-Luc,FC Saint-Eloi Lupopo,0,2,,,awd,,,,RSSSF,rsssf:zaire02:105,,decidido fora de campo; awarded 0-2 due to suspension St. Luc
 2002-0020,2002,Fase final,,7,2002-08-25,,TP Mazembe,SC Cilu,3,0,,,,,,,RSSSF,rsssf:zaire02:108,,
-2002-0021,2002,Fase final,,,2002-09-01,,FC Saint-Eloi Lupopo,SC Cilu,,,,,wo,,,,RSSSF,rsssf:zaire02:111,,vitória do FC Saint-Eloi Lupopo sem placar conhecido (a página diz só quem venceu)
-2002-0022,2002,Fase final,,,2002-09-05,,AS Makinku,SC Cilu,,,,,wo,,,,RSSSF,rsssf:zaire02:113,,vitória do SC Cilu sem placar conhecido (a página diz só quem venceu)
-2002-0023,2002,Fase final,,,2002-09-08,,AS Saint-Luc,SC Cilu,,,,,wo,,,,RSSSF,rsssf:zaire02:115,,vitória do AS Saint-Luc sem placar conhecido (a página diz só quem venceu)
+2002-0021,2002,Fase final,,,2002-09-01,,FC Saint-Eloi Lupopo,SC Cilu,,,,,vit_m,,,,RSSSF,rsssf:zaire02:111,,vitória do FC Saint-Eloi Lupopo sem placar conhecido (a página diz só quem venceu)
+2002-0022,2002,Fase final,,,2002-09-05,,AS Makinku,SC Cilu,,,,,vit_v,,,,RSSSF,rsssf:zaire02:113,,vitória do SC Cilu sem placar conhecido (a página diz só quem venceu)
+2002-0023,2002,Fase final,,,2002-09-08,,AS Saint-Luc,SC Cilu,,,,,vit_m,,,,RSSSF,rsssf:zaire02:115,,vitória do AS Saint-Luc sem placar conhecido (a página diz só quem venceu)
 2002-0024,2002,Fase final,,,2002-09-15,,AS Makinku,FC Saint-Eloi Lupopo,0,5,,,,,,,RSSSF,rsssf:zaire02:117,,
 2002-0025,2002,Fase final,,,2002-09-25,,TP Mazembe,AS Makinku,3,0,,,,,,,RSSSF,rsssf:zaire02:119,,
 2002-0026,2002,Fase final,,,2002-09-29,,TP Mazembe,AS Vita Club,3,1,,,,,,,RSSSF,rsssf:zaire02:121,,
@@ -218,7 +218,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0008,2003,Primeira fase,,,2003-07-18,,AS Saint-Luc,FC Saint-Eloi Lupopo,2,3,,,,,,,RSSSF,rsssf:zaire03:46,,
 2003-0009,2003,Primeira fase,,,2003-07-20,,SM Sanga Balende,FC Saint-Eloi Lupopo,1,1,,,,,,,RSSSF,rsssf:zaire03:48,,abandoned at 1-1; result apparently stood although Sanga Balende were responsible for abandonment
 2003-0010,2003,Primeira fase,,,2003-07-22,,FC Saint-Eloi Lupopo,AS Saint-Luc,3,0,,,,,,,RSSSF,rsssf:zaire03:50,,
-2003-0011,2003,Primeira fase,,,2003-07-24,,AS Saint-Luc,SM Sanga Balende,,,,,wo,,,,RSSSF,rsssf:zaire03:52,,vitória do AS Saint-Luc sem placar conhecido (a página diz só quem venceu)
+2003-0011,2003,Primeira fase,,,2003-07-24,,AS Saint-Luc,SM Sanga Balende,,,,,vit_m,,,,RSSSF,rsssf:zaire03:52,,vitória do AS Saint-Luc sem placar conhecido (a página diz só quem venceu)
 2003-0012,2003,Primeira fase,,,2003-07-13,,AC Dynamique,TS Malekesa,,,,,n/p,,,,RSSSF,rsssf:zaire03:62,,forfait Dynamique due to transportation problems
 2003-0013,2003,Primeira fase,,,2003-07-13,,OC Bukavu Dawa,US Bankin,4,0,,,,,,,RSSSF,rsssf:zaire03:63,,
 2003-0014,2003,Primeira fase,,,2003-07-18,,TS Malekesa,US Bankin,2,0,,,,,,,RSSSF,rsssf:zaire03:65,,
@@ -252,10 +252,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0042,2003,Segunda fase,,8,2003-10-19,,AS Saint-Luc,SC Cilu,0,3,,,awd,,,,RSSSF,rsssf:zaire03:156,,decidido fora de campo; awarded 0-3
 2003-0043,2003,Segunda fase,,9,2003-11-09,,AS Saint-Luc,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire03:160,,decidido fora de campo; awarded 0-3
 2003-0044,2003,Segunda fase,,9,2003-11-09,,SC Cilu,OC Bukavu Dawa,1,0,,,,,,,RSSSF,rsssf:zaire03:161,,
-2003-0045,2003,Segunda fase,,9,2003-11-14,,FC Saint-Eloi Lupopo,TS Malekesa,,,,,wo,,,,RSSSF,rsssf:zaire03:163,,vitória do FC Saint-Eloi Lupopo sem placar conhecido (a página diz só quem venceu); awarded?
+2003-0045,2003,Segunda fase,,9,2003-11-14,,FC Saint-Eloi Lupopo,TS Malekesa,,,,,vit_m,,,,RSSSF,rsssf:zaire03:163,,vitória do FC Saint-Eloi Lupopo sem placar conhecido (a página diz só quem venceu); awarded?
 2003-0046,2003,Segunda fase,,10,2003-11-16,,AS Vita Club,OC Bukavu Dawa,3,1,,,,,,,RSSSF,rsssf:zaire03:166,,
 2003-0047,2003,Segunda fase,,10,2003-11-16,,FC Saint-Eloi Lupopo,SC Cilu,4,0,,,,,,,RSSSF,rsssf:zaire03:168,,
-2003-0048,2003,Segunda fase,,10,2003-11-16,,AS Saint-Luc,TS Malekesa,,,,,wo,,,,RSSSF,rsssf:zaire03:169,,vitória do AS Saint-Luc sem placar conhecido (a página diz só quem venceu); awarded?
+2003-0048,2003,Segunda fase,,10,2003-11-16,,AS Saint-Luc,TS Malekesa,,,,,vit_m,,,,RSSSF,rsssf:zaire03:169,,vitória do AS Saint-Luc sem placar conhecido (a página diz só quem venceu); awarded?
 2004-0001,2004,Eliminatórias,,,2004-05-21,,SC Cilu,AS Vutuka,3,1,,,,,,,RSSSF,rsssf:zaire04:45,,
 2004-0002,2004,Eliminatórias,,,2004-05-21,,AS Vita Club,CS Imana de Matadi,4,1,,,,,,,RSSSF,rsssf:zaire04:47,,
 2004-0003,2004,Eliminatórias,,,2004-05-25,,AS Vutuka,DC Motema Pembe,0,7,,,,,,,RSSSF,rsssf:zaire04:50,,
@@ -310,7 +310,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0001,2005,Eliminatórias,A,,2005-03-13,,AS Anges Noirs,SC Cilu,0,1,,,,,,,RSSSF,rsssf:zaire05:73,,
 2005-0002,2005,Eliminatórias,A,,2005-03-13,,IC Onatra,Canon Buromeca,2,1,,,,,,,RSSSF,rsssf:zaire05:75,,
 2005-0003,2005,Eliminatórias,B,,2005-03-13,,TS Malekesa,AC Mbilingos,1,0,,,,,,,RSSSF,rsssf:zaire05:78,,
-2005-0004,2005,Eliminatórias,C,,2005-03-13,,AS Ibanda Sport,DC Virunga,,,,,wo,,,,RSSSF,rsssf:zaire05:81,,vitória do AS Ibanda Sport sem placar conhecido (a página diz só quem venceu)
+2005-0004,2005,Eliminatórias,C,,2005-03-13,,AS Ibanda Sport,DC Virunga,,,,,vit_m,,,,RSSSF,rsssf:zaire05:81,,vitória do AS Ibanda Sport sem placar conhecido (a página diz só quem venceu)
 2005-0005,2005,Eliminatórias,D,,2005-03-13,,SM Sanga Balende,AS Bakolo Mboka,2,1,,,,,,,RSSSF,rsssf:zaire05:84,,
 2005-0006,2005,Eliminatórias,D,,2005-03-13,,US Tshinkunku,OC Mbongo Sport,4,2,,,,,,,RSSSF,rsssf:zaire05:85,,
 2005-0007,2005,Eliminatórias,B,,2005-03-18,,CS Makiso,FC Lumière,4,0,,,,,,,RSSSF,rsssf:zaire05:88,,
@@ -483,7 +483,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0047,2006/07,Fase final,,2,2007-05-08,,AS Vita Club,DC Virunga,2,1,,,,,,,RSSSF,rsssf:zaire07:277,,
 2006-07-0048,2006/07,Fase final,,2,2007-07-08,,AS Kabasha,TP Mazembe,1,2,,,,,,,RSSSF,rsssf:zaire07:280,,
 2006-07-0049,2006/07,Fase final,,3,2007-05-13,,DC Motema Pembe,TP Mazembe,0,2,,,,,,,RSSSF,rsssf:zaire07:286,,
-2006-07-0050,2006/07,Fase final,,3,2007-05-13,,AS Kabasha,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire07:288,"Taddi Amisi 45, Djuma 55;","decidido fora de campo; awarded 0-3; originally 2-1, Kabasha fielded ineligible Kabengele 34]                     player Ikuku Ajiribonda"
+2006-07-0050,2006/07,Fase final,,3,2007-05-13,,AS Kabasha,AS Vita Club,0,3,,,awd,,,,RSSSF,rsssf:zaire07:288,"Taddi Amisi 45, Djuma 55; Kabengele 34","decidido fora de campo; awarded 0-3; originally 2-1, Kabasha fielded ineligible player Ikuku Ajiribonda"
 2006-07-0051,2006/07,Fase final,,3,2007-05-20,,DC Virunga,SC Cilu,0,1,,,,,,,RSSSF,rsssf:zaire07:292,,
 2006-07-0052,2006/07,Fase final,,4,2007-05-27,,DC Virunga,DC Motema Pembe,1,1,,,,,,,RSSSF,rsssf:zaire07:297,,
 2006-07-0053,2006/07,Fase final,,4,2007-05-27,,SC Cilu,AS Kabasha,0,0,,,,,,,RSSSF,rsssf:zaire07:299,,in Boma
@@ -499,8 +499,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0063,2006/07,Fase final,,7,2007-09-30,,TP Mazembe,DC Motema Pembe,1,0,,,,,,,RSSSF,rsssf:zaire07:333,,
 2006-07-0064,2006/07,Fase final,,9,2007-08-05,,DC Virunga,AS Vita Club,2,1,,,,,,,RSSSF,rsssf:zaire07:338,,
 2006-07-0065,2006/07,Fase final,,9,2007-08-12,,SC Cilu,TP Mazembe,0,3,,,,,,,RSSSF,rsssf:zaire07:341,,
-2006-07-0066,2006/07,Fase final,,9,2007-08-12,,AS Kabasha,DC Motema Pembe,,,,,n/p,,,,RSSSF,rsssf:zaire07:343,,DCMP were late for the match in Aug 12 due refused to play on Aug 13
-2006-07-0067,2006/07,Fase final,,9,2007-08-12,,AS Kabasha,DC Motema Pembe,,,,,n/p,,,,RSSSF,rsssf:zaire07:345,,
+2006-07-0066,2006/07,Fase final,,9,2007-08-12,,AS Kabasha,DC Motema Pembe,,,,,n/p,,,,RSSSF,rsssf:zaire07:343,,DCMP were late for the match in Aug 12 due to a delay with their flight; Kabasha refused to play on Aug 13
+2006-07-0067,2006/07,Fase final,,9,2007-10-03,,AS Kabasha,DC Motema Pembe,,,,,n/p,,,,RSSSF,rsssf:zaire07:345,,"remarcado para 3/10/2007, em Lukala, com portões fechados; de novo não jogado"
 2006-07-0068,2006/07,Fase final,,8,2007-08-26,,AS Vita Club,TP Mazembe,1,2,,,,,,,RSSSF,rsssf:zaire07:349,,
 2006-07-0069,2006/07,Fase final,,8,2007-08-26,,AS Kabasha,SC Cilu,2,0,,,,,,,RSSSF,rsssf:zaire07:351,,
 2006-07-0070,2006/07,Fase final,,8,2007-09-23,,DC Motema Pembe,DC Virunga,0,1,,,,,,,RSSSF,rsssf:zaire07:353,Mulenda Bwabedi 15 (other source credits goal to Kashionga),
@@ -514,7 +514,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0005,2007/08,Eliminatórias,,,2007-12-23,,OC Bukavu Dawa,AC Dynamique,2,0,,,,,,,RSSSF,rsssf:zaire08:118,,"stade de la Concorde, Bukavu"
 2007-08-0006,2007/08,Eliminatórias,,,2007-12-23,,FC Mwangaza,AS Aigle Rouge,2,1,,,,,,,RSSSF,rsssf:zaire08:119,,"stade de l'Unité, Goma"
 2007-08-0007,2007/08,Eliminatórias,,,2007-12-23,,TS Malekesa,AS Maïka,4,1,,,,,,,RSSSF,rsssf:zaire08:120,,"stade Lumumba, Kisangani"
-2007-08-0008,2007/08,Eliminatórias,,,2007-12-23,,AS Maniema Union,AS New Soger,,,,,n/p,,,,RSSSF,rsssf:zaire08:121,match cancelled; both clubs progress to second stage (qualifying round),"stade Lumumba, Kindu"
+2007-08-0008,2007/08,Eliminatórias,,,2007-12-23,,AS Maniema Union,AS New Soger,,,,,n/p,,,,RSSSF,rsssf:zaire08:121,,"stade Lumumba, Kindu; match cancelled; both clubs progress to second stage (qualifying round)"
 2007-08-0009,2007/08,Eliminatórias,,,2007-12-23,,AS Saint-Luc,AS Vita Club de Mbuji-Mayi,1,1,,,,,,,RSSSF,rsssf:zaire08:123,,"stade des Jeunes, Kananga"
 2007-08-0010,2007/08,Eliminatórias,,,2007-12-23,,Blessing FC,US Tshinkunku,1,1,,,,,,,RSSSF,rsssf:zaire08:124,,"stade de la Kenya, Lubumbashi"
 2007-08-0011,2007/08,Eliminatórias,,,2007-12-24,,AS Makinku,FC Saint-Eloi Lupopo,0,6,,,,,,,RSSSF,rsssf:zaire08:126,,"stade Tshikisha, Mbuji-Mayi"
@@ -522,7 +522,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0013,2007/08,Eliminatórias,,,2008-01-06,,AS Veti Club,AS Momekano,,,,,awd,,,,RSSSF,rsssf:zaire08:132,,"decidido fora de campo; stade Lumumba, Matadi"
 2007-08-0014,2007/08,Eliminatórias,,,2008-01-06,,AS Aigle Rouge,FC Mwangaza,0,0,,,,,,,RSSSF,rsssf:zaire08:133,,"stade Lumumba, Kisangani"
 2007-08-0015,2007/08,Eliminatórias,,,2008-01-06,,AS Maïka,TS Malekesa,2,2,,,,,,,RSSSF,rsssf:zaire08:134,,"stade de la Concorde, Bukavu"
-2007-08-0016,2007/08,Eliminatórias,,,2008-01-06,,AS New Soger,AS Maniema Union,,,,,n/p,,,,RSSSF,rsssf:zaire08:135,match cancelled; both clubs progress to second stage (qualifying round),"stade de la Kenya, Lubumbashi"
+2007-08-0016,2007/08,Eliminatórias,,,2008-01-06,,AS New Soger,AS Maniema Union,,,,,n/p,,,,RSSSF,rsssf:zaire08:135,,"stade de la Kenya, Lubumbashi; match cancelled; both clubs progress to second stage (qualifying round)"
 2007-08-0017,2007/08,Eliminatórias,,,2008-01-06,,AS Vita Club de Mbuji-Mayi,AS Saint-Luc,3,1,,,,,,,RSSSF,rsssf:zaire08:137,,"stade Tshikisha, Mbuji-Mayi"
 2007-08-0018,2007/08,Eliminatórias,,,2008-01-06,,US Tshinkunku,Blessing FC,3,1,,,,,,,RSSSF,rsssf:zaire08:138,,"stade des Jeunes, Kananga"
 2007-08-0019,2007/08,Eliminatórias,,,2008-01-08,,FC Makila Mabe,TP Molunge,2,2,,,,,,,RSSSF,rsssf:zaire08:140,,"stade du 30 juin, Kikwit"
@@ -1544,7 +1544,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0109,2015/16,Primeira fase,Ouest,12,2015-12-13,,FC Nord Sport,DC Motema Pembe,0,4,,,,,,,RSSSF,rsssf:zaire2016:325,,
 2015-16-0110,2015/16,Primeira fase,Ouest,12,2015-12-16,,AS Vita Club,Shark XI,2,1,,,,,,,RSSSF,rsssf:zaire2016:327,,
 2015-16-0111,2015/16,Primeira fase,Ouest,12,2015-12-18,,AS Dragons,FC MK Etanchéité,2,2,,,,,,,RSSSF,rsssf:zaire2016:329,,
-2015-16-0112,2015/16,Primeira fase,Ouest,12,2016-01-12,,AS Vutuka,Rojolu SC,,,,,wo,,,,RSSSF,rsssf:zaire2016:331,,vitória do Rojolu SC sem placar conhecido (a página diz só quem venceu)
+2015-16-0112,2015/16,Primeira fase,Ouest,12,2016-01-12,,AS Vutuka,Rojolu SC,,,,,vit_v,,,,RSSSF,rsssf:zaire2016:331,,vitória do Rojolu SC sem placar conhecido (a página diz só quem venceu)
 2015-16-0113,2015/16,Primeira fase,Ouest,13,2015-12-16,,Racing Club Kinshasa,AS Dragons,1,0,,,,,,,RSSSF,rsssf:zaire2016:335,,
 2015-16-0114,2015/16,Primeira fase,Ouest,13,2015-12-18,,Rojolu SC,TC Elima,3,1,,,,,,,RSSSF,rsssf:zaire2016:337,,
 2015-16-0115,2015/16,Primeira fase,Ouest,13,2015-12-20,,DC Motema Pembe,AS Vita Club,1,2,,,,,,,RSSSF,rsssf:zaire2016:339,,
@@ -1609,7 +1609,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0174,2015/16,Primeira fase,Centre-Sud,8,2015-10-29,,FC Océan Pacifique,Lubumbashi Sport,1,1,,,,,,,RSSSF,rsssf:zaire2016:516,,
 2015-16-0175,2015/16,Primeira fase,Centre-Sud,8,2015-10-29,,AS New Soger,US Tshinkunku,1,0,,,,,,,RSSSF,rsssf:zaire2016:517,,
 2015-16-0176,2015/16,Primeira fase,Centre-Sud,8,2015-10-29,,FC Saint-Eloi Lupopo,SM Sanga Balende,1,0,,,,,,,RSSSF,rsssf:zaire2016:518,,
-2015-16-0177,2015/16,Primeira fase,Centre-Sud,8,2015-10-30,,CS Don Bosco,JS Groupe Bazano,,,,,wo,,,,RSSSF,rsssf:zaire2016:520,,vitória do CS Don Bosco sem placar conhecido (a página diz só quem venceu)
+2015-16-0177,2015/16,Primeira fase,Centre-Sud,8,2015-10-30,,CS Don Bosco,JS Groupe Bazano,,,,,vit_m,,,,RSSSF,rsssf:zaire2016:520,,vitória do CS Don Bosco sem placar conhecido (a página diz só quem venceu)
 2015-16-0178,2015/16,Primeira fase,Centre-Sud,8,2015-11-22,,TP Mazembe,AS Bantous,3,0,,,awd,,,,RSSSF,rsssf:zaire2016:522,,"decidido fora de campo; awarded 3-0, AS Bantous forfeited"
 2015-16-0179,2015/16,Primeira fase,Centre-Sud,9,2015-11-05,,SM Sanga Balende,Lubumbashi Sport,0,0,,,,,,,RSSSF,rsssf:zaire2016:526,,
 2015-16-0180,2015/16,Primeira fase,Centre-Sud,9,2015-11-05,,AS Bantous,CS Don Bosco,0,2,,,,,,,RSSSF,rsssf:zaire2016:527,,
@@ -1624,7 +1624,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0189,2015/16,Primeira fase,Centre-Sud,11,2015-12-10,,CS Don Bosco,AS New Soger,5,0,,,,,,,RSSSF,rsssf:zaire2016:547,,
 2015-16-0190,2015/16,Primeira fase,Centre-Sud,11,2015-12-10,,FC Saint-Eloi Lupopo,US Tshinkunku,3,0,,,awd,,,,RSSSF,rsssf:zaire2016:548,,"decidido fora de campo; awarded 3-0, Tshinkunku dns"
 2015-16-0191,2015/16,Primeira fase,Centre-Sud,11,2015-12-10,,SM Sanga Balende,JS Groupe Bazano,0,0,,,,,,,RSSSF,rsssf:zaire2016:549,,
-2015-16-0192,2015/16,Primeira fase,Centre-Sud,11,,,Lubumbashi Sport,AS Bantous,,,,,wo,,,,RSSSF,rsssf:zaire2016:551,,vitória do Lubumbashi Sport sem placar conhecido (a página diz só quem venceu); possibly awarded
+2015-16-0192,2015/16,Primeira fase,Centre-Sud,11,,,Lubumbashi Sport,AS Bantous,,,,,vit_m,,,,RSSSF,rsssf:zaire2016:551,,vitória do Lubumbashi Sport sem placar conhecido (a página diz só quem venceu); possibly awarded
 2015-16-0193,2015/16,Primeira fase,Centre-Sud,11,2016-01-15,,TP Mazembe,FC Océan Pacifique,8,0,,,,,,,RSSSF,rsssf:zaire2016:553,,
 2015-16-0194,2015/16,Primeira fase,Centre-Sud,12,2015-12-13,,AS Bantous,SM Sanga Balende,0,1,,,,,,,RSSSF,rsssf:zaire2016:560,,
 2015-16-0195,2015/16,Primeira fase,Centre-Sud,12,2015-12-13,,AS New Soger,FC Saint-Eloi Lupopo,0,1,,,,,,,RSSSF,rsssf:zaire2016:561,,
@@ -2379,7 +2379,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0004,2018/19,Fase única,,1,2018-10-24,,CS Don Bosco,FC Renaissance du Congo,2,0,,,,,,,RSSSF,rsssf:zaire2019:58 ogol:6949527,,
 2018-19-0005,2018/19,Fase única,,1,2018-11-14,,FC Saint-Eloi Lupopo,AS Dauphin Noir,1,0,,,,,,,RSSSF,rsssf:zaire2019:60 ogol:6949528,,
 2018-19-0006,2018/19,Fase única,,1,2018-12-15,,SM Sanga Balende,AS Dragons,4,0,,,,,,,RSSSF,rsssf:zaire2019:62 ogol:6949529,,
-2018-19-0007,2018/19,Fase única,,1,2019-01-04,,FC Mont Bleu,AC Rangers,,,,,wo,,,,RSSSF,rsssf:zaire2019:64 ogol:6949530,,vitória do FC Mont Bleu sem placar conhecido (a página diz só quem venceu); possibly awarded
+2018-19-0007,2018/19,Fase única,,1,2019-01-04,,FC Mont Bleu,AC Rangers,,,,,vit_m,,,,RSSSF,rsssf:zaire2019:64 ogol:6949530,,vitória do FC Mont Bleu sem placar conhecido (a página diz só quem venceu); possibly awarded
 2018-19-0008,2018/19,Fase única,,1,2019-01-10,,AS Maniema Union,JS Groupe Bazano,2,0,,,,,,,RSSSF,rsssf:zaire2019:66 ogol:6949531,,
 2018-19-0009,2018/19,Fase única,,2,2018-09-29,,AC Rangers,CS Don Bosco,1,0,,,,,,,RSSSF,rsssf:zaire2019:70 ogol:6949532,,
 2018-19-0010,2018/19,Fase única,,2,2018-09-29,,JS Groupe Bazano,FC Mont Bleu,0,0,,,,,,,RSSSF,rsssf:zaire2019:71 ogol:6949533,,
@@ -3463,7 +3463,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-24-0151,2023/24,Primeira fase,2,,2023-11-30,,AC Rangers,AC Kuya Sport,1,2,,,,,,,RSSSF,rsssf:zaire2024:372,,
 2023-24-0152,2023/24,Primeira fase,2,,2023-11-30,,AS Vita Club,Céleste FC,1,0,,,,,,,RSSSF,rsssf:zaire2024:373 ogol:9999722,,
 2023-24-0153,2023/24,Primeira fase,2,,2023-12-02,,DC Motema Pembe,Etoile du Kivu,2,1,,,,,,,RSSSF,rsssf:zaire2024:376,,
-2023-24-0154,2023/24,Primeira fase,2,,2023-12-04,,AC Rangers,Les Aigles du Congo,0,3,,,awd,,,,RSSSF,rsssf:zaire2024:378,match initially stopped by referee after 87',decidido fora de campo; awarded 0-3; abandoned at 1-2 in 87'
+2023-24-0154,2023/24,Primeira fase,2,,2023-12-04,,AC Rangers,Les Aigles du Congo,0,3,,,awd,,,,RSSSF,rsssf:zaire2024:378,,decidido fora de campo; awarded 0-3; abandoned at 1-2 in 87'; match initially stopped by referee after 87' due to error in time keeping; after some minutes he wanted to restart the match for the remaining time but Rangers refused to continue
 2023-24-0155,2023/24,Primeira fase,2,,2023-12-06,,AS Vita Club,Etoile du Kivu,3,0,,,,,,,RSSSF,rsssf:zaire2024:383 ogol:9999584,,
 2023-24-0156,2023/24,Primeira fase,2,,2023-12-07,,DC Motema Pembe,AC Rangers,2,1,,,,,,,RSSSF,rsssf:zaire2024:385,,
 2023-24-0157,2023/24,Primeira fase,2,,2023-12-13,,Céleste FC,Les Aigles du Congo,1,0,,,,,,,RSSSF,rsssf:zaire2024:387,,

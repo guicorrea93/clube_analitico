@@ -265,42 +265,42 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0014,2003,Primeira fase,A,14,2003-09-21,,Stade Centrafricain,Olympique Réal de Bangui,4,1,,,,,,,RSSSF,rsssf:cafr03:81,,
 2003-0015,2003,Primeira fase,B,14,2003-09-21,,AS Tempête Mocaf,DFC8,3,1,,,,,,,RSSSF,rsssf:cafr03:83,,
 2003-0016,2003,Primeira fase,B,14,2003-10-12,,AS Tempête Mocaf,ASCOM Bangui,3,0,,,,,,,RSSSF,rsssf:cafr03:87,,
-2003-0017,2003,Fase final,,14,2003-11-09,,AS Tempête Mocaf,Olympique Réal de Bangui,,,,,wo,,,,RSSSF,rsssf:cafr03:113,,vitória do AS Tempête Mocaf sem placar conhecido (a página diz só quem venceu)
+2003-0017,2003,Fase final,,14,2003-11-09,,AS Tempête Mocaf,Olympique Réal de Bangui,,,,,vit_m,,,,RSSSF,rsssf:cafr03:113,,vitória do AS Tempête Mocaf sem placar conhecido (a página diz só quem venceu)
 2003-0018,2003,Fase final,,14,2003-11-11,,AS Tempête Mocaf,DFC8,5,0,,,,,,,RSSSF,rsssf:cafr03:117 ogol:4772198,,
 2003-0019,2003,Fase final,,14,2003-11-18,,Olympique Réal de Bangui,DFC8,0,0,,,,,,,RSSSF,rsssf:cafr03:121,,
-2006-0001,2006,Fase única,,1,2006-03-24,,ASCOM Bangui,AS Kpéténé Star,,,,,wo,,,,RSSSF,rsssf:cafr06:20,,vitória do AS Kpéténé Star sem placar conhecido (a página diz só quem venceu)
-2006-0002,2006,Fase única,,1,2006-03-25,,Sporting Club de Bangui,Castel Foot,,,,,wo,,,,RSSSF,rsssf:cafr06:23,,vitória do Castel Foot sem placar conhecido (a página diz só quem venceu)
-2006-0003,2006,Fase única,,1,2006-03-25,,DFC8,Anges de Fatima,,,,,wo,,,,RSSSF,rsssf:cafr06:24,,vitória do Anges de Fatima sem placar conhecido (a página diz só quem venceu)
-2006-0004,2006,Fase única,,1,2006-03-26,,TP USCA,Stade Centrafricain,,,,,wo,,,,RSSSF,rsssf:cafr06:26,,vitória do Stade Centrafricain sem placar conhecido (a página diz só quem venceu)
+2006-0001,2006,Fase única,,1,2006-03-24,,ASCOM Bangui,AS Kpéténé Star,,,,,vit_v,,,,RSSSF,rsssf:cafr06:20,,vitória do AS Kpéténé Star sem placar conhecido (a página diz só quem venceu)
+2006-0002,2006,Fase única,,1,2006-03-25,,Sporting Club de Bangui,Castel Foot,,,,,vit_v,,,,RSSSF,rsssf:cafr06:23,,vitória do Castel Foot sem placar conhecido (a página diz só quem venceu)
+2006-0003,2006,Fase única,,1,2006-03-25,,DFC8,Anges de Fatima,,,,,vit_v,,,,RSSSF,rsssf:cafr06:24,,vitória do Anges de Fatima sem placar conhecido (a página diz só quem venceu)
+2006-0004,2006,Fase única,,1,2006-03-26,,TP USCA,Stade Centrafricain,,,,,vit_v,,,,RSSSF,rsssf:cafr06:26,,vitória do Stade Centrafricain sem placar conhecido (a página diz só quem venceu)
 2006-0005,2006,Fase única,,1,2006-03-26,,AS Tempête Mocaf,Espérance du 5e Arrondissement,,,,,emp,,,,RSSSF,rsssf:cafr06:27,,empate sem placar conhecido (a página diz só que foi empate)
 2006-0006,2006,Fase única,,2,,,DFC8,Castel Foot,2,0,,,,,,,RSSSF,rsssf:cafr06:30,,
 2006-0007,2006,Fase única,,2,,,Stade Centrafricain,AS Tempête Mocaf,1,0,,,,,,,RSSSF,rsssf:cafr06:31,,
 2006-0008,2006,Fase única,,2,,,TP USCA,Espérance du 5e Arrondissement,4,0,,,,,,,RSSSF,rsssf:cafr06:32,,
 2006-0009,2006,Fase única,,2,,,Asset de Gobongo,ASCOM Bangui,2,0,,,,,,,RSSSF,rsssf:cafr06:33,,
-2006-0010,2006,Fase única,,2,,,AS Kpéténé Star,Olympique Réal de Bangui,,,,,wo,,,,RSSSF,rsssf:cafr06:35,,vitória do Olympique Réal de Bangui sem placar conhecido (a página diz só quem venceu)
-2006-0011,2006,Fase única,,3,2006-04-07,,Sporting Club de Bangui,Asset de Gobongo,,,,,wo,,,,RSSSF,rsssf:cafr06:39,,vitória do Asset de Gobongo sem placar conhecido (a página diz só quem venceu)
+2006-0010,2006,Fase única,,2,,,AS Kpéténé Star,Olympique Réal de Bangui,,,,,vit_v,,,,RSSSF,rsssf:cafr06:35,,vitória do Olympique Réal de Bangui sem placar conhecido (a página diz só quem venceu)
+2006-0011,2006,Fase única,,3,2006-04-07,,Sporting Club de Bangui,Asset de Gobongo,,,,,vit_v,,,,RSSSF,rsssf:cafr06:39,,vitória do Asset de Gobongo sem placar conhecido (a página diz só quem venceu)
 2006-0012,2006,Fase única,,3,2006-04-07,,AS Tempête Mocaf,Anges de Fatima,,,,,emp,,,,RSSSF,rsssf:cafr06:40,,empate sem placar conhecido (a página diz só que foi empate)
-2006-0013,2006,Fase única,,3,2006-04-08,,ASCOM Bangui,Olympique Réal de Bangui,,,,,wo,,,,RSSSF,rsssf:cafr06:42,,vitória do Olympique Réal de Bangui sem placar conhecido (a página diz só quem venceu)
-2006-0014,2006,Fase única,,3,2006-04-08,,Espérance du 5e Arrondissement,AS Kpéténé Star,,,,,wo,,,,RSSSF,rsssf:cafr06:43,,vitória do Espérance du 5e Arrondissement sem placar conhecido (a página diz só quem venceu)
-2006-0015,2006,Fase única,,3,2006-04-09,,DFC8,Stade Centrafricain,,,,,wo,,,,RSSSF,rsssf:cafr06:45,,vitória do DFC8 sem placar conhecido (a página diz só quem venceu)
+2006-0013,2006,Fase única,,3,2006-04-08,,ASCOM Bangui,Olympique Réal de Bangui,,,,,vit_v,,,,RSSSF,rsssf:cafr06:42,,vitória do Olympique Réal de Bangui sem placar conhecido (a página diz só quem venceu)
+2006-0014,2006,Fase única,,3,2006-04-08,,Espérance du 5e Arrondissement,AS Kpéténé Star,,,,,vit_m,,,,RSSSF,rsssf:cafr06:43,,vitória do Espérance du 5e Arrondissement sem placar conhecido (a página diz só quem venceu)
+2006-0015,2006,Fase única,,3,2006-04-09,,DFC8,Stade Centrafricain,,,,,vit_m,,,,RSSSF,rsssf:cafr06:45,,vitória do DFC8 sem placar conhecido (a página diz só quem venceu)
 2006-0016,2006,Fase única,,3,2006-04-09,,TP USCA,Castel Foot,,,,,emp,,,,RSSSF,rsssf:cafr06:46,,empate sem placar conhecido (a página diz só que foi empate)
 2006-0017,2006,Fase única,,4,2006-04-14,,Anges de Fatima,Olympique Réal de Bangui,,,,,emp,,,,RSSSF,rsssf:cafr06:50,,empate sem placar conhecido (a página diz só que foi empate)
-2006-0018,2006,Fase única,,4,2006-04-14,,Stade Centrafricain,Espérance du 5e Arrondissement,,,,,wo,,,,RSSSF,rsssf:cafr06:51,,vitória do Espérance du 5e Arrondissement sem placar conhecido (a página diz só quem venceu)
-2006-0019,2006,Fase única,,4,2006-04-15,,Asset de Gobongo,DFC8,,,,,wo,,,,RSSSF,rsssf:cafr06:54,,vitória do DFC8 sem placar conhecido (a página diz só quem venceu)
-2006-0020,2006,Fase única,,4,2006-04-16,,AS Kpéténé Star,Sporting Club de Bangui,,,,,wo,,,,RSSSF,rsssf:cafr06:56,,vitória do Sporting Club de Bangui sem placar conhecido (a página diz só quem venceu)
-2006-0021,2006,Fase única,,4,2006-04-16,,Castel Foot,ASCOM Bangui,,,,,wo,,,,RSSSF,rsssf:cafr06:57,,vitória do Castel Foot sem placar conhecido (a página diz só quem venceu)
-2006-0022,2006,Fase única,,5,,,ASCOM Bangui,Espérance du 5e Arrondissement,,,,,wo,,,,RSSSF,rsssf:cafr06:60,,vitória do Espérance du 5e Arrondissement sem placar conhecido (a página diz só quem venceu)
-2006-0023,2006,Fase única,,5,,,Anges de Fatima,Asset de Gobongo,,,,,wo,,,,RSSSF,rsssf:cafr06:61,,vitória do Anges de Fatima sem placar conhecido (a página diz só quem venceu)
-2006-0024,2006,Fase única,,5,2006-08-26,,AS Tempête Mocaf,Sporting Club de Bangui,,,,,wo,,,,RSSSF,rsssf:cafr06:63,,vitória do AS Tempête Mocaf sem placar conhecido (a página diz só quem venceu)
-2006-0025,2006,Fase única,,5,2006-08-26,,Castel Foot,Stade Centrafricain,,,,,wo,,,,RSSSF,rsssf:cafr06:64,,vitória do Stade Centrafricain sem placar conhecido (a página diz só quem venceu)
-2006-0026,2006,Fase única,,5,2006-08-27,,AS Kpéténé Star,DFC8,,,,,wo,,,,RSSSF,rsssf:cafr06:66,,vitória do DFC8 sem placar conhecido (a página diz só quem venceu)
-2006-0027,2006,Fase única,,5,2006-08-27,,TP USCA,Olympique Réal de Bangui,,,,,wo,,,,RSSSF,rsssf:cafr06:67,,vitória do Olympique Réal de Bangui sem placar conhecido (a página diz só quem venceu)
+2006-0018,2006,Fase única,,4,2006-04-14,,Stade Centrafricain,Espérance du 5e Arrondissement,,,,,vit_v,,,,RSSSF,rsssf:cafr06:51,,vitória do Espérance du 5e Arrondissement sem placar conhecido (a página diz só quem venceu)
+2006-0019,2006,Fase única,,4,2006-04-15,,Asset de Gobongo,DFC8,,,,,vit_v,,,,RSSSF,rsssf:cafr06:54,,vitória do DFC8 sem placar conhecido (a página diz só quem venceu)
+2006-0020,2006,Fase única,,4,2006-04-16,,AS Kpéténé Star,Sporting Club de Bangui,,,,,vit_v,,,,RSSSF,rsssf:cafr06:56,,vitória do Sporting Club de Bangui sem placar conhecido (a página diz só quem venceu)
+2006-0021,2006,Fase única,,4,2006-04-16,,Castel Foot,ASCOM Bangui,,,,,vit_m,,,,RSSSF,rsssf:cafr06:57,,vitória do Castel Foot sem placar conhecido (a página diz só quem venceu)
+2006-0022,2006,Fase única,,5,,,ASCOM Bangui,Espérance du 5e Arrondissement,,,,,vit_v,,,,RSSSF,rsssf:cafr06:60,,vitória do Espérance du 5e Arrondissement sem placar conhecido (a página diz só quem venceu)
+2006-0023,2006,Fase única,,5,,,Anges de Fatima,Asset de Gobongo,,,,,vit_m,,,,RSSSF,rsssf:cafr06:61,,vitória do Anges de Fatima sem placar conhecido (a página diz só quem venceu)
+2006-0024,2006,Fase única,,5,2006-08-26,,AS Tempête Mocaf,Sporting Club de Bangui,,,,,vit_m,,,,RSSSF,rsssf:cafr06:63,,vitória do AS Tempête Mocaf sem placar conhecido (a página diz só quem venceu)
+2006-0025,2006,Fase única,,5,2006-08-26,,Castel Foot,Stade Centrafricain,,,,,vit_v,,,,RSSSF,rsssf:cafr06:64,,vitória do Stade Centrafricain sem placar conhecido (a página diz só quem venceu)
+2006-0026,2006,Fase única,,5,2006-08-27,,AS Kpéténé Star,DFC8,,,,,vit_v,,,,RSSSF,rsssf:cafr06:66,,vitória do DFC8 sem placar conhecido (a página diz só quem venceu)
+2006-0027,2006,Fase única,,5,2006-08-27,,TP USCA,Olympique Réal de Bangui,,,,,vit_v,,,,RSSSF,rsssf:cafr06:67,,vitória do Olympique Réal de Bangui sem placar conhecido (a página diz só quem venceu)
 2006-0028,2006,Fase única,,6,2006-05-05,,AS Kpéténé Star,Anges de Fatima,1,2,,,,,,,RSSSF,rsssf:cafr06:71,,
 2006-0029,2006,Fase única,,6,2006-05-06,,TP USCA,Asset de Gobongo,0,2,,,,,,,RSSSF,rsssf:cafr06:73,,
 2006-0030,2006,Fase única,,6,2006-05-06,,Olympique Réal de Bangui,Stade Centrafricain,1,1,,,,,,,RSSSF,rsssf:cafr06:74,,
 2006-0031,2006,Fase única,,6,2006-05-07,,Castel Foot,AS Tempête Mocaf,1,2,,,,,,,RSSSF,rsssf:cafr06:76,,
 2006-0032,2006,Fase única,,6,2006-05-07,,Espérance du 5e Arrondissement,Sporting Club de Bangui,2,1,,,,,,,RSSSF,rsssf:cafr06:77,,
-2006-0033,2006,Fase única,,6,,,ASCOM Bangui,DFC8,,,,,wo,,,,RSSSF,rsssf:cafr06:79,,vitória do DFC8 sem placar conhecido (a página diz só quem venceu)
+2006-0033,2006,Fase única,,6,,,ASCOM Bangui,DFC8,,,,,vit_v,,,,RSSSF,rsssf:cafr06:79,,vitória do DFC8 sem placar conhecido (a página diz só quem venceu)
 2006-0034,2006,Fase única,,7,2006-05-12,,Sporting Club de Bangui,TP USCA,1,3,,,,,,,RSSSF,rsssf:cafr06:83,,
 2006-0035,2006,Fase única,,7,2006-05-13,,Anges de Fatima,Stade Centrafricain,1,0,,,,,,,RSSSF,rsssf:cafr06:85,,
 2006-0036,2006,Fase única,,7,2006-05-13,,Espérance du 5e Arrondissement,Castel Foot,0,0,,,,,,,RSSSF,rsssf:cafr06:86,,
@@ -345,7 +345,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0010,2010,Fase única,,18,2010-11-13,,Stade Centrafricain,Castel Foot,3,0,,,,,,,RSSSF,rsssf:cafr2010:71,,
 2010-0011,2010,Fase única,,18,2010-11-14,,Asset de Gobongo,Anges de Fatima,0,3,,,,,,,RSSSF,rsssf:cafr2010:73,,
 2010-0012,2010,Fase única,,18,2010-11-14,,Anégrée Freese,Espérance du 5e Arrondissement,2,2,,,,,,,RSSSF,rsssf:cafr2010:74,,
-2010-0013,2010,Fase única,,20,,,AS Tempête Mocaf,Anges de Fatima,,,,,wo,,,,RSSSF,rsssf:cafr2010:77,,vitória do AS Tempête Mocaf sem placar conhecido (a página diz só quem venceu)
+2010-0013,2010,Fase única,,20,,,AS Tempête Mocaf,Anges de Fatima,,,,,vit_m,,,,RSSSF,rsssf:cafr2010:77,,vitória do AS Tempête Mocaf sem placar conhecido (a página diz só quem venceu)
 2010-0014,2010,Fase única,,21,,,Anges de Fatima,Sica Sport,0,0,,,,,,,RSSSF,rsssf:cafr2010:81,,
 2012-0001,2012,Fase única,,19,2012-07-22,,AS Tempête Mocaf,Espérance du 5e Arrondissement,1,1,,,,,,,RSSSF,rsssf:cafr2012:51,,
 2012-0002,2012,Fase única,,19,2012-07-22,,Olympique Réal de Bangui,Sica Sport,1,1,,,,,,,RSSSF,rsssf:cafr2012:52,,
@@ -353,7 +353,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0004,2012,Fase única,,20,2012-07-27,,DFC8,Olympique Réal de Bangui,0,0,,,,,,,RSSSF,rsssf:cafr2012:65,,
 2012-0005,2012,Fase única,,21,2012-08-05,,Sica Sport,Anges de Fatima,2,1,,,,,,,RSSSF,rsssf:cafr2012:75,,
 2012-0006,2012,Fase única,,21,2012-08-05,,TP USCA,AS Tongolo,2,2,,,,,,,RSSSF,rsssf:cafr2012:76,,
-2012-0007,2012,Fase única,,21,2012-08-05,,AS Tempête Mocaf,Anégrée Freese,,,,,wo,,,,RSSSF,rsssf:cafr2012:77,,vitória do AS Tempête Mocaf sem placar conhecido (a página diz só quem venceu)
+2012-0007,2012,Fase única,,21,2012-08-05,,AS Tempête Mocaf,Anégrée Freese,,,,,vit_m,,,,RSSSF,rsssf:cafr2012:77,,vitória do AS Tempête Mocaf sem placar conhecido (a página diz só quem venceu)
 2012-0008,2012,Fase única,,21,2012-08-05,,DFC8,Stade Centrafricain,,,,,abd,,,,RSSSF,rsssf:cafr2012:78,,abandonado ou suspenso; não vale na tabela; ???
 2012-0009,2012,Fase única,,22,2012-08-16,,Olympique Réal de Bangui,Sica Sport,0,0,,,,,,,RSSSF,rsssf:cafr2012:88,,
 2012-0010,2012,Fase única,,22,2012-08-16,,DFC8,Stade Centrafricain,1,2,,,,,,,RSSSF,rsssf:cafr2012:89,,
@@ -382,11 +382,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0023,2013/14,Fase única,,5,2014-04-19,,Anégrée Freese,Anges de Fatima,2,3,,,,,,,RSSSF,rsssf:cafr2013:115,,
 2013-14-0024,2013/14,Fase única,,5,2014-04-20,,Réal Comboni,Stade Centrafricain,,,,,abd,,,,RSSSF,rsssf:cafr2013:117,,abandonado ou suspenso; não vale na tabela
 2013-14-0025,2013/14,Fase única,,5,2014-04-20,,Sica Sport,Espérance du 5e Arrondissement,2,1,,,,,,,RSSSF,rsssf:cafr2013:118,,
-2013-14-0026,2013/14,Fase única,,5,2014-04-21,,DFC8,Sporting Club de Bangui,,,,,wo,,,,RSSSF,rsssf:cafr2013:120,,vitória do DFC8 sem placar conhecido (a página diz só quem venceu)
-2013-14-0027,2013/14,Fase única,,5,,,Réal Comboni,Stade Centrafricain,,,,,wo,,,,RSSSF,rsssf:cafr2013:122,,vitória do Stade Centrafricain sem placar conhecido (a página diz só quem venceu)
-2013-14-0028,2013/14,Fase única,,6,2014-05-02,,DFC8,Réal Comboni,,,,,wo,,,,RSSSF,rsssf:cafr2013:126,,vitória do DFC8 sem placar conhecido (a página diz só quem venceu)
-2013-14-0029,2013/14,Fase única,,6,2014-05-03,,Stade Centrafricain,Sporting Club de Bangui,,,,,wo,,,,RSSSF,rsssf:cafr2013:128,,vitória do Stade Centrafricain sem placar conhecido (a página diz só quem venceu)
-2013-14-0030,2013/14,Fase única,,6,2014-05-03,,FC SOS de Gbangouma,TP USCA,,,,,wo,,,,RSSSF,rsssf:cafr2013:129,,vitória do TP USCA sem placar conhecido (a página diz só quem venceu)
+2013-14-0026,2013/14,Fase única,,5,2014-04-21,,DFC8,Sporting Club de Bangui,,,,,vit_m,,,,RSSSF,rsssf:cafr2013:120,,vitória do DFC8 sem placar conhecido (a página diz só quem venceu)
+2013-14-0027,2013/14,Fase única,,5,,,Réal Comboni,Stade Centrafricain,,,,,vit_v,,,,RSSSF,rsssf:cafr2013:122,,vitória do Stade Centrafricain sem placar conhecido (a página diz só quem venceu)
+2013-14-0028,2013/14,Fase única,,6,2014-05-02,,DFC8,Réal Comboni,,,,,vit_m,,,,RSSSF,rsssf:cafr2013:126,,vitória do DFC8 sem placar conhecido (a página diz só quem venceu)
+2013-14-0029,2013/14,Fase única,,6,2014-05-03,,Stade Centrafricain,Sporting Club de Bangui,,,,,vit_m,,,,RSSSF,rsssf:cafr2013:128,,vitória do Stade Centrafricain sem placar conhecido (a página diz só quem venceu)
+2013-14-0030,2013/14,Fase única,,6,2014-05-03,,FC SOS de Gbangouma,TP USCA,,,,,vit_v,,,,RSSSF,rsssf:cafr2013:129,,vitória do TP USCA sem placar conhecido (a página diz só quem venceu)
 2013-14-0031,2013/14,Fase única,,6,2014-05-04,,AS Tempête Mocaf,Olympique Réal de Bangui,0,1,,,,,,,RSSSF,rsssf:cafr2013:131,,
 2013-14-0032,2013/14,Fase única,,7,,,FC SOS de Gbangouma,AS Tempête Mocaf,0,0,,,,,,,RSSSF,rsssf:cafr2013:153,,
 2013-14-0033,2013/14,Fase única,,11,2014-07-06,,Sica Sport,Stade Centrafricain,2,3,,,,,,,RSSSF,rsssf:cafr2013:157,,
@@ -627,16 +627,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-20-0030,2019/20,Fase única,,13,2020-02-14,,AS Tempête Mocaf,Red Star de Bangui,4,1,,,,,,,RSSSF,rsssf:cafr2020:144,,
 2019-20-0031,2019/20,Fase única,,13,2020-02-15,,Stade Centrafricain,Espoir Club de Bégoua,4,1,,,,,,,RSSSF,rsssf:cafr2020:146,,
 2019-20-0032,2019/20,Fase única,,13,2020-02-16,,FC FDS (Bangui),Castel Foot,1,1,,,,,,,RSSSF,rsssf:cafr2020:148,,
-2019-20-0033,2019/20,Fase única,,14,2020-02-18,,TP USCA,DFC8,,,,,wo,,,,RSSSF,rsssf:cafr2020:152,,vitória do DFC8 sem placar conhecido (a página diz só quem venceu)
-2019-20-0034,2019/20,Fase única,,14,2020-02-19,,Espérance du 5e Arrondissement,Castel Foot,,,,,wo,,,,RSSSF,rsssf:cafr2020:154,,vitória do Castel Foot sem placar conhecido (a página diz só quem venceu)
+2019-20-0033,2019/20,Fase única,,14,2020-02-18,,TP USCA,DFC8,,,,,vit_v,,,,RSSSF,rsssf:cafr2020:152,,vitória do DFC8 sem placar conhecido (a página diz só quem venceu)
+2019-20-0034,2019/20,Fase única,,14,2020-02-19,,Espérance du 5e Arrondissement,Castel Foot,,,,,vit_v,,,,RSSSF,rsssf:cafr2020:154,,vitória do Castel Foot sem placar conhecido (a página diz só quem venceu)
 2019-20-0035,2019/20,Fase única,,14,2020-02-21,,AS Gbangré,FC FDS (Bangui),,,,,emp,,,,RSSSF,rsssf:cafr2020:158,,empate sem placar conhecido (a página diz só que foi empate)
-2019-20-0036,2019/20,Fase única,,14,2020-02-22,,Espoir Club de Bégoua,AS Tempête Mocaf,,,,,wo,,,,RSSSF,rsssf:cafr2020:160,,vitória do AS Tempête Mocaf sem placar conhecido (a página diz só quem venceu)
-2019-20-0037,2019/20,Fase única,,14,2020-02-23,,Red Star de Bangui,Olympique Réal de Bangui,,,,,wo,,,,RSSSF,rsssf:cafr2020:162,,vitória do Red Star de Bangui sem placar conhecido (a página diz só quem venceu)
+2019-20-0036,2019/20,Fase única,,14,2020-02-22,,Espoir Club de Bégoua,AS Tempête Mocaf,,,,,vit_v,,,,RSSSF,rsssf:cafr2020:160,,vitória do AS Tempête Mocaf sem placar conhecido (a página diz só quem venceu)
+2019-20-0037,2019/20,Fase única,,14,2020-02-23,,Red Star de Bangui,Olympique Réal de Bangui,,,,,vit_m,,,,RSSSF,rsssf:cafr2020:162,,vitória do Red Star de Bangui sem placar conhecido (a página diz só quem venceu)
 2019-20-0038,2019/20,Fase única,,15,2020-02-25,,Olympique Réal de Bangui,Stade Centrafricain,,,,,emp,,,,RSSSF,rsssf:cafr2020:166,,empate sem placar conhecido (a página diz só que foi empate)
-2019-20-0039,2019/20,Fase única,,15,2020-02-26,,Espoir Club de Bégoua,Castel Foot,,,,,wo,,,,RSSSF,rsssf:cafr2020:168,,vitória do Castel Foot sem placar conhecido (a página diz só quem venceu)
-2019-20-0040,2019/20,Fase única,,15,2020-02-27,,DFC8,FC FDS (Bangui),,,,,wo,,,,RSSSF,rsssf:cafr2020:170,,vitória do DFC8 sem placar conhecido (a página diz só quem venceu)
+2019-20-0039,2019/20,Fase única,,15,2020-02-26,,Espoir Club de Bégoua,Castel Foot,,,,,vit_v,,,,RSSSF,rsssf:cafr2020:168,,vitória do Castel Foot sem placar conhecido (a página diz só quem venceu)
+2019-20-0040,2019/20,Fase única,,15,2020-02-27,,DFC8,FC FDS (Bangui),,,,,vit_m,,,,RSSSF,rsssf:cafr2020:170,,vitória do DFC8 sem placar conhecido (a página diz só quem venceu)
 2019-20-0041,2019/20,Fase única,,15,2020-02-28,,AS Tempête Mocaf,TP USCA,0,2,,,,,,,RSSSF,rsssf:cafr2020:172,,
-2019-20-0042,2019/20,Fase única,,15,2020-02-29,,AS Gbangré,Red Star de Bangui,,,,,wo,,,,RSSSF,rsssf:cafr2020:174,,vitória do Red Star de Bangui sem placar conhecido (a página diz só quem venceu)
+2019-20-0042,2019/20,Fase única,,15,2020-02-29,,AS Gbangré,Red Star de Bangui,,,,,vit_v,,,,RSSSF,rsssf:cafr2020:174,,vitória do Red Star de Bangui sem placar conhecido (a página diz só quem venceu)
 2019-20-0043,2019/20,Fase única,,16,2020-03-03,,Red Star de Bangui,DFC8,0,1,,,,,,,RSSSF,rsssf:cafr2020:180,,
 2019-20-0044,2019/20,Fase única,,16,2020-03-05,,Espoir Club de Bégoua,Olympique Réal de Bangui,1,3,,,,,,,RSSSF,rsssf:cafr2020:184,,
 2019-20-0045,2019/20,Fase única,,16,2020-03-07,,Anges de Fatima,AS Tempête Mocaf,3,0,,,,,,,RSSSF,rsssf:cafr2020:188,,

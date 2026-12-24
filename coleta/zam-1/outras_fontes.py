@@ -1,4 +1,5 @@
-"""Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia).
+"""Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN). Na Zâmbia nem o ogol nem a
+ESPN têm a liga: sem data/coleta/zam-1/ogol/, nada é casado (ZAM1-028).
 
 ogol (data/coleta/zam-1/ogol/<id>.json): rodada e data quando a RSSSF não traz, conferência de placar e
 data, código e nome do clube no ogol (o nomes_fonte "ogol:" leva o agente 1 aos escudos).
@@ -31,7 +32,7 @@ def ogol_por_ano() -> dict[int, list[dict]]:
     if _OGOL is None:
         _OGOL = defaultdict(list)
         pasta = PASTA_DADOS / "ogol"
-        if not (pasta / "edicoes.json").exists():   # o ogol não tem a liga marfinense
+        if not (pasta / "edicoes.json").exists():   # o ogol não tem a liga zambiana
             return _OGOL
         for ed in json.loads((pasta / "edicoes.json").read_text(encoding="utf-8")):
             f = pasta / f"{ed['id']}.json"

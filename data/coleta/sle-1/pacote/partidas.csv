@@ -1,12 +1,12 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
-1980-0001,1980,Final,,,,,East End Lions,Real Republicans de Freetown,,,,,wo,,,,RSSSF,rsssf:sier80:15,,vitória do East End Lions sem placar conhecido (a página diz só quem venceu)
+1980-0001,1980,Final,,,,,East End Lions,Real Republicans de Freetown,,,,,vit_m,,,,RSSSF,rsssf:sier80:15,,vitória do East End Lions sem placar conhecido (a página diz só quem venceu)
 1981-0001,1981,Jogos de classificação,,,,,Maes,Kono,1,0,,,,,,,RSSSF,rsssf:sier81:15,,
 1981-0002,1981,Final,,,1981-11-29,,Real Republicans de Freetown,Kamboi Eagles,1,0,,,,,,,RSSSF,rsssf:sier81:18,,
-1982-0001,1982,Quartas de final,,,1982-10-16,,Real Republicans de Freetown,Kakua Warriors,,,,,wo,,,,RSSSF,rsssf:sier82:22,,vitória do Real Republicans de Freetown sem placar conhecido (a página diz só quem venceu)
+1982-0001,1982,Quartas de final,,,1982-10-16,,Real Republicans de Freetown,Kakua Warriors,,,,,vit_m,,,,RSSSF,rsssf:sier82:22,,vitória do Real Republicans de Freetown sem placar conhecido (a página diz só quem venceu)
 1982-0002,1982,Quartas de final,,,1982-10-23,,FC Kallon,Kamboi Eagles,2,0,,,,,,,RSSSF,rsssf:sier82:23,,
 1982-0003,1982,Semifinal,,,1982-10-17,,Bai Bureh Warriors,East End Lions,2,2,3,2,,,,,RSSSF,rsssf:sier82:26,,3-2 pen
-1982-0004,1982,Semifinal,,,1982-10-30,,FC Kallon,Real Republicans de Freetown,,,,,wo,,,,RSSSF,rsssf:sier82:27,,vitória do FC Kallon sem placar conhecido (a página diz só quem venceu)
-1982-0005,1982,Final,,,1982-11-03,,FC Kallon,Bai Bureh Warriors,,,,,wo,,,,RSSSF,rsssf:sier82:30,,vitória do FC Kallon sem placar conhecido (a página diz só quem venceu)
+1982-0004,1982,Semifinal,,,1982-10-30,,FC Kallon,Real Republicans de Freetown,,,,,vit_m,,,,RSSSF,rsssf:sier82:27,,vitória do FC Kallon sem placar conhecido (a página diz só quem venceu)
+1982-0005,1982,Final,,,1982-11-03,,FC Kallon,Bai Bureh Warriors,,,,,vit_m,,,,RSSSF,rsssf:sier82:30,,vitória do FC Kallon sem placar conhecido (a página diz só quem venceu)
 1992-0001,1992,Fase única,Makeni,,1992-10-09,,Mighty Blackpool,Freetown City,0,0,,,,,,,RSSSF,rsssf:sier92:25,,
 1992-0002,1992,Fase única,Makeni,,1992-10-09,,Diamond Stars,Wusum Stars,1,0,,,,,,,RSSSF,rsssf:sier92:26,,
 1992-0003,1992,Fase única,Makeni,,1992-10-10,,Mighty Blackpool,Wusum Stars,1,0,,,,,,,RSSSF,rsssf:sier92:27,,
@@ -20,8 +20,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-0011,1992,Fase única,Bo,,1992-10-11,,Real Republicans de Freetown,Bai Bureh Warriors,1,1,,,,,,,RSSSF,rsssf:sier92:42,,
 1992-0012,1992,Fase única,Bo,,1992-10-11,,East End Lions,Kamboi Eagles,2,1,,,,,,,RSSSF,rsssf:sier92:43,,
 2000-0001,2000,Eliminatórias,,,,,East End Lions,Golf Leopards,0,0,,,,,,,RSSSF,rsssf:sier00:42,,
-2000-0002,2000,Eliminatórias,,,,,Ports Authority de Freetown,Real Republicans de Freetown,,,,,wo,,,,RSSSF,rsssf:sier00:43,,vitória do Ports Authority de Freetown sem placar conhecido (a página diz só quem venceu)
-2000-0003,2000,Eliminatórias,,,,,Old Edwardians,Mighty Blackpool,,,,,wo,,,,RSSSF,rsssf:sier00:44,,vitória do Mighty Blackpool sem placar conhecido (a página diz só quem venceu)
+2000-0002,2000,Eliminatórias,,,,,Ports Authority de Freetown,Real Republicans de Freetown,,,,,vit_m,,,,RSSSF,rsssf:sier00:43,,vitória do Ports Authority de Freetown sem placar conhecido (a página diz só quem venceu)
+2000-0003,2000,Eliminatórias,,,,,Old Edwardians,Mighty Blackpool,,,,,vit_v,,,,RSSSF,rsssf:sier00:44,,vitória do Mighty Blackpool sem placar conhecido (a página diz só quem venceu)
 2000-0004,2000,Eliminatórias,,,,,FC Kallon,Wellington People,1,2,,,,,,,RSSSF,rsssf:sier00:45,,
 2000-0005,2000,Eliminatórias,,,,,East End Lions,Golf Leopards,0,0,4,5,,,,,RSSSF,rsssf:sier00:48,,4-5 pen
 2000-0006,2000,Fase final,1,,,,Golf Leopards,Ports Authority de Freetown,1,1,,,,,,,RSSSF,rsssf:sier00:62,,
@@ -31,7 +31,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0010,2000,Fase final,2,,,,Diamond Stars,Wellington People,1,0,,,,,,,RSSSF,rsssf:sier00:74,,
 2000-0011,2000,Fase final,2,,,,Mighty Blackpool,Diamond Stars,1,0,,,,,,,RSSSF,rsssf:sier00:75,,
 2001-0001,2001,Fase única,,1,2001-03-24,,East End Lions,FC Kallon,2,0,,,,,,,RSSSF,rsssf:sier01:136,,
-2001-0002,2001,Fase única,,1,2001-03-25,,Golf Leopards,Old Edwardians,,,,,wo,,,,RSSSF,rsssf:sier01:138,,vitória do Old Edwardians sem placar conhecido (a página diz só quem venceu)
+2001-0002,2001,Fase única,,1,2001-03-25,,Golf Leopards,Old Edwardians,,,,,vit_v,,,,RSSSF,rsssf:sier01:138,,vitória do Old Edwardians sem placar conhecido (a página diz só quem venceu)
 2001-0003,2001,Fase única,,1,2001-04-01,,Bo Rangers,Ports Authority de Freetown,0,1,,,,,,,RSSSF,rsssf:sier01:140,,
 2001-0004,2001,Fase única,,2,2001-04-01,,East End Lions,Old Edwardians,0,0,,,,,,,RSSSF,rsssf:sier01:144,,
 2001-0005,2001,Fase única,,2,2001-05-29,,Bo Rangers,FC Kallon,0,4,,,,,,,RSSSF,rsssf:sier01:147,,
@@ -45,8 +45,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0013,2001,Fase única,,,2001-06-15,,Diamond Stars,Old Edwardians,1,3,,,,,,,RSSSF,rsssf:sier01:168,,
 2001-0014,2001,Fase única,,,2001-06-16,,Ports Authority de Freetown,FC Kallon,1,0,,,,,,,RSSSF,rsssf:sier01:171,,
 2001-0015,2001,Fase única,,,2001-06-20,,Wellington People,Real Republicans de Freetown,1,1,,,,,,,RSSSF,rsssf:sier01:176,,
-2001-0016,2001,Fase única,,,,,Real Republicans de Freetown,FC Kallon,,,,,wo,,,,RSSSF,rsssf:sier01:179,,vitória do Real Republicans de Freetown sem placar conhecido (a página diz só quem venceu)
-2001-0017,2001,Fase única,,,,,Bo Rangers,Real Republicans de Freetown,,,,,wo,,,,RSSSF,rsssf:sier01:180,,vitória do Real Republicans de Freetown sem placar conhecido (a página diz só quem venceu)
+2001-0016,2001,Fase única,,,,,Real Republicans de Freetown,FC Kallon,,,,,vit_m,,,,RSSSF,rsssf:sier01:179,,vitória do Real Republicans de Freetown sem placar conhecido (a página diz só quem venceu)
+2001-0017,2001,Fase única,,,,,Bo Rangers,Real Republicans de Freetown,,,,,vit_v,,,,RSSSF,rsssf:sier01:180,,vitória do Real Republicans de Freetown sem placar conhecido (a página diz só quem venceu)
 2001-0018,2001,Fase única,,,2001-06-22,,Mighty Blackpool,FC Kallon,2,1,,,,,,,RSSSF,rsssf:sier01:183,,
 2001-0019,2001,Fase única,,,2001-06-23,,East End Lions,Golf Leopards,2,2,,,,,,,RSSSF,rsssf:sier01:185,,
 2001-0020,2001,Fase única,,,2001-06-23,,Bo Rangers,Old Edwardians,0,3,,,,,,,RSSSF,rsssf:sier01:186,,ppd from Jun 17
@@ -77,7 +77,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0003,2008,Fase única,,,2007-03-17,,Diamond Stars,Bo Rangers,3,0,,,,,,,RSSSF,rsssf:sier07:36,,
 2008-0004,2008,Fase única,,,2007-03-17,,Nepean Stars,East End Tigers,2,0,,,,,,,RSSSF,rsssf:sier07:37,,
 2008-0005,2008,Fase única,,,2007-03-18,,East End Lions,Mount Aureol,1,1,,,,,,,RSSSF,rsssf:sier07:39,,
-2008-0006,2008,Fase única,,,2007-03-31,,Mount Aureol,Nepean Stars,,,,,wo,,,,RSSSF,rsssf:sier07:50,,vitória do Mount Aureol sem placar conhecido (a página diz só quem venceu)
+2008-0006,2008,Fase única,,,2007-03-31,,Mount Aureol,Nepean Stars,,,,,vit_m,,,,RSSSF,rsssf:sier07:50,,vitória do Mount Aureol sem placar conhecido (a página diz só quem venceu)
 2008-0007,2008,Fase única,,,2007-04-01,,Golf Leopards,East End Lions,0,0,,,,,,,RSSSF,rsssf:sier07:52,,
 2008-0008,2008,Fase única,,,2007-04-02,,Bo Rangers,FC Kallon,0,0,,,,,,,RSSSF,rsssf:sier07:54,,
 2008-0009,2008,Fase única,,,2007-04-06,,East End Lions,Golden Dragons,3,2,,,,,,,RSSSF,rsssf:sier07:57,,
@@ -118,9 +118,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0044,2008,Fase única,,,2007-06-23,,FC Kallon,Old Edwardians,0,0,,,,,,,RSSSF,rsssf:sier07:128,,
 2008-0045,2008,Fase única,,,2007-06-23,,Wusum Stars,East End Tigers,2,1,,,,,,,RSSSF,rsssf:sier07:129,,
 2008-0046,2008,Fase única,,,2007-06-27,,East End Lions,Wilberforce Strikers,0,3,,,,,,,RSSSF,rsssf:sier07:132,,
-2008-0047,2008,Fase única,,,2007-06-29,,Golf Leopards,Wusum Stars,,,,,wo,,,,RSSSF,rsssf:sier07:135,,vitória do Golf Leopards sem placar conhecido (a página diz só quem venceu)
+2008-0047,2008,Fase única,,,2007-06-29,,Golf Leopards,Wusum Stars,,,,,vit_m,,,,RSSSF,rsssf:sier07:135,,vitória do Golf Leopards sem placar conhecido (a página diz só quem venceu)
 2008-0048,2008,Fase única,,,2007-06-30,,Nepean Stars,Diamond Stars,,,,,emp,,,,RSSSF,rsssf:sier07:137,,empate sem placar conhecido (a página diz só que foi empate)
-2008-0049,2008,Fase única,,,2007-06-30,,Golden Dragons,FC Kallon,,,,,wo,,,,RSSSF,rsssf:sier07:138,,vitória do FC Kallon sem placar conhecido (a página diz só quem venceu)
+2008-0049,2008,Fase única,,,2007-06-30,,Golden Dragons,FC Kallon,,,,,vit_v,,,,RSSSF,rsssf:sier07:138,,vitória do FC Kallon sem placar conhecido (a página diz só quem venceu)
 2008-0050,2008,Fase única,,,2007-07-01,,Mighty Blackpool,Ports Authority de Freetown,,,,,abd,,,,RSSSF,rsssf:sier07:140,,abandonado ou suspenso; não vale na tabela; abandoned at 0-1 due to heavy rain
 2008-0051,2008,Fase única,,,2007-07-06,,East End Lions,Mighty Blackpool,,,,,emp,,,,RSSSF,rsssf:sier07:146,,empate sem placar conhecido (a página diz só que foi empate)
 2008-0052,2008,Fase única,,,2007-07-06,,FC Kallon,Nepean Stars,3,1,,,,,,,RSSSF,rsssf:sier07:147,,
@@ -142,9 +142,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0068,2008,Fase única,,,2007-12-09,,Mighty Blackpool,FC Kallon,1,0,,,,,,,RSSSF,rsssf:sier07:205,,
 2008-0069,2008,Fase única,,,,,Wilberforce Strikers,Golden Dragons,3,1,,,,,,,RSSSF,rsssf:sier07:213,,
 2008-0070,2008,Fase única,,,2008-01-13,,Bo Rangers,Mighty Blackpool,0,0,,,,,,,RSSSF,rsssf:sier07:220,,
-2008-0071,2008,Fase única,,,2008-01-13,,Diamond Stars,Nepean Stars,,,,,wo,,,,RSSSF,rsssf:sier07:221,tba,vitória do Nepean Stars sem placar conhecido (a página diz só quem venceu)
-2008-0072,2008,Fase única,,,2008-02-02,,Wilberforce Strikers,Diamond Stars,,,,,wo,,,,RSSSF,rsssf:sier07:235,,vitória do Wilberforce Strikers sem placar conhecido (a página diz só quem venceu)
-2008-0073,2008,Fase única,,,,,Wilberforce Strikers,East End Tigers,,,,,wo,,,,RSSSF,rsssf:sier07:241,,vitória do East End Tigers sem placar conhecido (a página diz só quem venceu)
+2008-0071,2008,Fase única,,,2008-01-13,,Diamond Stars,Nepean Stars,,,,,vit_v,,,,RSSSF,rsssf:sier07:221,tba,vitória do Nepean Stars sem placar conhecido (a página diz só quem venceu)
+2008-0072,2008,Fase única,,,2008-02-02,,Wilberforce Strikers,Diamond Stars,,,,,vit_m,,,,RSSSF,rsssf:sier07:235,,vitória do Wilberforce Strikers sem placar conhecido (a página diz só quem venceu)
+2008-0073,2008,Fase única,,,,,Wilberforce Strikers,East End Tigers,,,,,vit_v,,,,RSSSF,rsssf:sier07:241,,vitória do East End Tigers sem placar conhecido (a página diz só quem venceu)
 2008-0074,2008,Fase única,,,,,Golden Dragons,East End Lions,1,0,,,,,,,RSSSF,rsssf:sier07:244,,"Feb/16,17 (dias incertos)"
 2008-0075,2008,Fase única,,,,,East End Tigers,Bo Rangers,1,1,,,,,,,RSSSF,rsssf:sier07:245,,"Feb/16,17 (dias incertos)"
 2008-0076,2008,Fase única,,,,,Mighty Blackpool,Golf Leopards,1,0,,,,,,,RSSSF,rsssf:sier07:246,,"Feb/16,17 (dias incertos)"
@@ -225,25 +225,25 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0051,2009,Fase única,,,2009-05-23,,Golden Dragons,Old Edwardians,,,,,emp,,,,RSSSF,rsssf:sier09:166,,empate sem placar conhecido (a página diz só que foi empate)
 2009-0052,2009,Fase única,,,2009-05-24,,Mount Aureol,Diamond Stars,,,,,emp,,,,RSSSF,rsssf:sier09:168,,empate sem placar conhecido (a página diz só que foi empate)
 2009-0053,2009,Fase única,,,2009-05-26,,Wilberforce Strikers,Golden Dragons,1,0,,,,,,,RSSSF,rsssf:sier09:170,,
-2009-0054,2009,Fase única,,,2009-05-29,,Kamboi Eagles,FC Kallon,,,,,wo,,,,RSSSF,rsssf:sier09:173,,vitória do FC Kallon sem placar conhecido (a página diz só quem venceu)
-2009-0055,2009,Fase única,,,2009-05-29,,Ports Authority de Freetown,Wusum Stars,,,,,wo,,,,RSSSF,rsssf:sier09:174,,vitória do Ports Authority de Freetown sem placar conhecido (a página diz só quem venceu)
-2009-0056,2009,Fase única,,,2009-05-29,,Diamond Stars,Golden Dragons,,,,,wo,,,,RSSSF,rsssf:sier09:175,,vitória do Diamond Stars sem placar conhecido (a página diz só quem venceu)
+2009-0054,2009,Fase única,,,2009-05-29,,Kamboi Eagles,FC Kallon,,,,,vit_v,,,,RSSSF,rsssf:sier09:173,,vitória do FC Kallon sem placar conhecido (a página diz só quem venceu)
+2009-0055,2009,Fase única,,,2009-05-29,,Ports Authority de Freetown,Wusum Stars,,,,,vit_m,,,,RSSSF,rsssf:sier09:174,,vitória do Ports Authority de Freetown sem placar conhecido (a página diz só quem venceu)
+2009-0056,2009,Fase única,,,2009-05-29,,Diamond Stars,Golden Dragons,,,,,vit_m,,,,RSSSF,rsssf:sier09:175,,vitória do Diamond Stars sem placar conhecido (a página diz só quem venceu)
 2009-0057,2009,Fase única,,,2009-05-30,,Old Edwardians,Nepean Stars,,,,,emp,,,,RSSSF,rsssf:sier09:177,,empate sem placar conhecido (a página diz só que foi empate)
-2009-0058,2009,Fase única,,,2009-05-31,,East End Lions,Wilberforce Strikers,,,,,wo,,,,RSSSF,rsssf:sier09:179,,vitória do East End Lions sem placar conhecido (a página diz só quem venceu)
+2009-0058,2009,Fase única,,,2009-05-31,,East End Lions,Wilberforce Strikers,,,,,vit_m,,,,RSSSF,rsssf:sier09:179,,vitória do East End Lions sem placar conhecido (a página diz só quem venceu)
 2009-0059,2009,Fase única,,,2009-06-01,,Bo Rangers,Real Republicans de Freetown,,,,,emp,,,,RSSSF,rsssf:sier09:181,,empate sem placar conhecido (a página diz só que foi empate); or win Bo?
-2009-0060,2009,Fase única,,,,,Mighty Blackpool,Bo Rangers,,,,,wo,,,,RSSSF,rsssf:sier09:184,,vitória do Mighty Blackpool sem placar conhecido (a página diz só quem venceu); May/27-Jun/9 (dias incertos)
-2009-0061,2009,Fase única,,,,,Mighty Blackpool,Mount Aureol,,,,,wo,,,,RSSSF,rsssf:sier09:185,,vitória do Mighty Blackpool sem placar conhecido (a página diz só quem venceu); May/27-Jun/9 (dias incertos)
-2009-0062,2009,Fase única,,,2009-06-10,,Real Republicans de Freetown,Mighty Blackpool,,,,,wo,,,,RSSSF,rsssf:sier09:188,,vitória do Mighty Blackpool sem placar conhecido (a página diz só quem venceu)
+2009-0060,2009,Fase única,,,,,Mighty Blackpool,Bo Rangers,,,,,vit_m,,,,RSSSF,rsssf:sier09:184,,vitória do Mighty Blackpool sem placar conhecido (a página diz só quem venceu); May/27-Jun/9 (dias incertos)
+2009-0061,2009,Fase única,,,,,Mighty Blackpool,Mount Aureol,,,,,vit_m,,,,RSSSF,rsssf:sier09:185,,vitória do Mighty Blackpool sem placar conhecido (a página diz só quem venceu); May/27-Jun/9 (dias incertos)
+2009-0062,2009,Fase única,,,2009-06-10,,Real Republicans de Freetown,Mighty Blackpool,,,,,vit_v,,,,RSSSF,rsssf:sier09:188,,vitória do Mighty Blackpool sem placar conhecido (a página diz só quem venceu)
 2009-0063,2009,Fase única,,,2009-06-10,,Bo Rangers,Old Edwardians,2,0,,,,,,,RSSSF,rsssf:sier09:189,,
 2009-0064,2009,Fase única,,,2009-06-12,,Golden Dragons,East End Lions,0,2,,,,,,,RSSSF,rsssf:sier09:192,,
 2009-0065,2009,Fase única,,,2009-06-12,,Old Edwardians,Wusum Stars,2,1,,,,,,,RSSSF,rsssf:sier09:193,,
 2009-0066,2009,Fase única,,,2009-06-13,,Diamond Stars,Ports Authority de Freetown,1,0,,,,,,,RSSSF,rsssf:sier09:195,,
 2009-0067,2009,Fase única,,,2009-06-13,,Kamboi Eagles,Mount Aureol,1,0,,,,,,,RSSSF,rsssf:sier09:196,,
-2009-0068,2009,Fase única,,,,,Wilberforce Strikers,Ports Authority de Freetown,,,,,wo,,,,RSSSF,rsssf:sier09:199,,vitória do Wilberforce Strikers sem placar conhecido (a página diz só quem venceu); inferred
-2009-0069,2009,Fase única,,,,,Wilberforce Strikers,Bo Rangers,,,,,wo,,,,RSSSF,rsssf:sier09:200,,vitória do Bo Rangers sem placar conhecido (a página diz só quem venceu); inferred; or draw?
-2009-0070,2009,Fase única,,,,,Ports Authority de Freetown,Nepean Stars,,,,,wo,,,,RSSSF,rsssf:sier09:201,,vitória do Ports Authority de Freetown sem placar conhecido (a página diz só quem venceu); inferred
+2009-0068,2009,Fase única,,,,,Wilberforce Strikers,Ports Authority de Freetown,,,,,vit_m,,,,RSSSF,rsssf:sier09:199,,vitória do Wilberforce Strikers sem placar conhecido (a página diz só quem venceu); inferred
+2009-0069,2009,Fase única,,,,,Wilberforce Strikers,Bo Rangers,,,,,vit_v,,,,RSSSF,rsssf:sier09:200,,vitória do Bo Rangers sem placar conhecido (a página diz só quem venceu); inferred; or draw?
+2009-0070,2009,Fase única,,,,,Ports Authority de Freetown,Nepean Stars,,,,,vit_m,,,,RSSSF,rsssf:sier09:201,,vitória do Ports Authority de Freetown sem placar conhecido (a página diz só quem venceu); inferred
 2009-0071,2009,Fase única,,,,,FC Kallon,Nepean Stars,,,,,emp,,,,RSSSF,rsssf:sier09:202,,empate sem placar conhecido (a página diz só que foi empate); inferred
-2009-0072,2009,Fase única,,,,,Golden Dragons,Real Republicans de Freetown,,,,,wo,,,,RSSSF,rsssf:sier09:203,,vitória do Golden Dragons sem placar conhecido (a página diz só quem venceu); inferred; or draw?
+2009-0072,2009,Fase única,,,,,Golden Dragons,Real Republicans de Freetown,,,,,vit_m,,,,RSSSF,rsssf:sier09:203,,vitória do Golden Dragons sem placar conhecido (a página diz só quem venceu); inferred; or draw?
 2009-0073,2009,Fase única,,,2009-06-17,,FC Kallon,Diamond Stars,1,3,,,,,,,RSSSF,rsssf:sier09:206,,
 2009-0074,2009,Fase única,,,2009-06-17,,Real Republicans de Freetown,Ports Authority de Freetown,0,0,,,,,,,RSSSF,rsssf:sier09:207,,
 2009-0075,2009,Fase única,,,2009-06-19,,Kamboi Eagles,Old Edwardians,1,0,,,,,,,RSSSF,rsssf:sier09:209,,
@@ -267,20 +267,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0002,2010,Fase única,,1,2009-10-25,,Golden Dragons,Diamond Stars,0,0,,,,,,,RSSSF,rsssf:sier2010:30,,
 2010-0003,2010,Fase única,,1,2009-10-25,,Mighty Blackpool,Ports Authority de Freetown,1,1,,,,,,,RSSSF,rsssf:sier2010:31,Pa Sallieu 1-1; ? 0-1,
 2010-0004,2010,Fase única,,1,2009-10-28,,FC Kallon,Old Edwardians,6,0,,,,,,,RSSSF,rsssf:sier2010:34,,
-2010-0005,2010,Fase única,,1,2009-10-30,,East End Tigers,Freetown City,,,,,wo,,,,RSSSF,rsssf:sier2010:36,,vitória do East End Tigers sem placar conhecido (a página diz só quem venceu)
-2010-0006,2010,Fase única,,1,2009-10-30,,Nepean Stars,Wusum Stars,,,,,wo,,,,RSSSF,rsssf:sier2010:38,,vitória do Wusum Stars sem placar conhecido (a página diz só quem venceu)
+2010-0005,2010,Fase única,,1,2009-10-30,,East End Tigers,Freetown City,,,,,vit_m,,,,RSSSF,rsssf:sier2010:36,,vitória do East End Tigers sem placar conhecido (a página diz só quem venceu)
+2010-0006,2010,Fase única,,1,2009-10-30,,Nepean Stars,Wusum Stars,,,,,vit_v,,,,RSSSF,rsssf:sier2010:38,,vitória do Wusum Stars sem placar conhecido (a página diz só quem venceu)
 2010-0007,2010,Fase única,,2,,,Ports Authority de Freetown,Golden Dragons,5,0,,,,,,,RSSSF,rsssf:sier2010:60,,
-2010-0008,2010,Fase única,,3,2009-11-06,,Nepean Stars,East End Tigers,,,,,wo,,,,RSSSF,rsssf:sier2010:64,,vitória do Nepean Stars sem placar conhecido (a página diz só quem venceu)
+2010-0008,2010,Fase única,,3,2009-11-06,,Nepean Stars,East End Tigers,,,,,vit_m,,,,RSSSF,rsssf:sier2010:64,,vitória do Nepean Stars sem placar conhecido (a página diz só quem venceu)
 2010-0009,2010,Fase única,,3,2009-11-07,,Bo Rangers,FC Kallon,0,1,,,,,,,RSSSF,rsssf:sier2010:68,,
 2010-0010,2010,Fase única,,3,2009-11-07,,Old Edwardians,Kamboi Eagles,1,2,,,,,,,RSSSF,rsssf:sier2010:70,,
 2010-0011,2010,Fase única,,3,2009-11-07,,Wusum Stars,Freetown City,1,0,,,,,,,RSSSF,rsssf:sier2010:71,,
 2010-0012,2010,Fase única,,3,2009-11-08,,Mighty Blackpool,Diamond Stars,0,0,,,,,,,RSSSF,rsssf:sier2010:73,,
 2010-0013,2010,Fase única,,4,,,Wilberforce Strikers,Golden Dragons,2,0,,,,,,,RSSSF,rsssf:sier2010:76,,
-2010-0014,2010,Fase única,,4,,,Ports Authority de Freetown,East End Lions,,,,,wo,,,,RSSSF,rsssf:sier2010:78,,vitória do Ports Authority de Freetown sem placar conhecido (a página diz só quem venceu)
+2010-0014,2010,Fase única,,4,,,Ports Authority de Freetown,East End Lions,,,,,vit_m,,,,RSSSF,rsssf:sier2010:78,,vitória do Ports Authority de Freetown sem placar conhecido (a página diz só quem venceu)
 2010-0015,2010,Fase única,,4,2009-11-13,,Nepean Stars,Bo Rangers,0,0,,,,,,,RSSSF,rsssf:sier2010:81,,
-2010-0016,2010,Fase única,,4,,,Kamboi Eagles,Wusum Stars,,,,,wo,,,,RSSSF,rsssf:sier2010:84,,vitória do Wusum Stars sem placar conhecido (a página diz só quem venceu)
-2010-0017,2010,Fase única,,,,,Ports Authority de Freetown,Wilberforce Strikers,,,,,wo,,,,RSSSF,rsssf:sier2010:85,,vitória do Ports Authority de Freetown sem placar conhecido (a página diz só quem venceu)
-2010-0018,2010,Fase única,,,,,Real Republicans de Freetown,Diamond Stars,,,,,wo,,,,RSSSF,rsssf:sier2010:86,,vitória do Diamond Stars sem placar conhecido (a página diz só quem venceu)
+2010-0016,2010,Fase única,,4,,,Kamboi Eagles,Wusum Stars,,,,,vit_v,,,,RSSSF,rsssf:sier2010:84,,vitória do Wusum Stars sem placar conhecido (a página diz só quem venceu)
+2010-0017,2010,Fase única,,,,,Ports Authority de Freetown,Wilberforce Strikers,,,,,vit_m,,,,RSSSF,rsssf:sier2010:85,,vitória do Ports Authority de Freetown sem placar conhecido (a página diz só quem venceu)
+2010-0018,2010,Fase única,,,,,Real Republicans de Freetown,Diamond Stars,,,,,vit_v,,,,RSSSF,rsssf:sier2010:86,,vitória do Diamond Stars sem placar conhecido (a página diz só quem venceu)
 2010-0019,2010,Fase única,,,,,Old Edwardians,Wilberforce Strikers,2,0,,,,,,,RSSSF,rsssf:sier2010:87,,
 2010-0020,2010,Fase única,,,2009-11-18,,Ports Authority de Freetown,Nepean Stars,0,0,,,,,,,RSSSF,rsssf:sier2010:90,,
 2010-0021,2010,Fase única,,,2009-11-20,,Bo Rangers,East End Lions,0,0,,,,,,,RSSSF,rsssf:sier2010:93,,

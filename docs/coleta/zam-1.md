@@ -18,20 +18,20 @@ Gerado por `python coleta/zam-1/importar.py`. Pacote em `data/coleta/zam-1/pacot
 | 1963 | 3 | 1 (1) | 17 | 0 | 0 / 0 | Mufulira Wanderers | jogos incompletos (só os resultados que a página traz) |
 | 1964 | 3 | 1 (1) | 13 | 0 | 0 / 0 | City of Lusaka | jogos incompletos (só os resultados que a página traz) |
 | 1965 | 2 | 10 (10) | 57 | 0 | 0 / 0 | Mufulira Wanderers | jogos incompletos (só os resultados que a página traz) |
-| 1966 | 4 | 1 (1) | 3 | 0 | 0 / 0 | Mufulira Wanderers | jogos incompletos (só os resultados que a página traz) |
-| 1967 | 3 | 1 (1) | 2 | 0 | 0 / 0 | Mufulira Wanderers | jogos incompletos (só os resultados que a página traz) |
+| 1966 | 5 | 1 (1) | 3 | 0 | 0 / 0 | Mufulira Wanderers | jogos incompletos (só os resultados que a página traz) |
+| 1967 | 1 | 1 (1) | 2 | 0 | 0 / 0 | Mufulira Wanderers | jogos incompletos (só os resultados que a página traz) |
 | 1968 | 3 | 2 (2) | 7 | 0 | 0 / 0 | Kabwe Warriors | jogos incompletos (só os resultados que a página traz) |
 | 1969 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Mufulira Wanderers | sem jogos (só o campeão) |
 | 1970 | 3 | 0 (0) | 0 | 0 | 0 / 0 | Kabwe Warriors | sem jogos (só a classificação incompleta) |
-| 1971 | 3 | 1 (1) | 3 | 0 | 0 / 0 | Kabwe Warriors | jogos incompletos (só os resultados que a página traz) |
+| 1971 | 1 | 1 (1) | 3 | 0 | 0 / 0 | Kabwe Warriors | jogos incompletos (só os resultados que a página traz) |
 | 1972 | 14 | 149 (149) | 646 | 0 | 0 / 0 | Kabwe Warriors | jogos incompletos (só os resultados que a página traz) |
-| 1973 | 2 | 1 (1) | 5 | 0 | 0 / 0 | Green Buffaloes | jogos incompletos (só os resultados que a página traz) |
+| 1973 | 1 | 1 (1) | 5 | 0 | 0 / 0 | Green Buffaloes | jogos incompletos (só os resultados que a página traz) |
 | 1974 | 4 | 0 (0) | 0 | 0 | 0 / 0 | Green Buffaloes | sem jogos (só a classificação incompleta) |
 | 1975 | 2 | 1 (1) | 1 | 0 | 0 / 0 | Green Buffaloes | jogos incompletos (só os resultados que a página traz) |
-| 1976 | 3 | 1 (1) | 3 | 0 | 0 / 0 | Mufulira Wanderers | jogos incompletos (só os resultados que a página traz) |
+| 1976 | 2 | 1 (1) | 3 | 0 | 0 / 0 | Mufulira Wanderers | jogos incompletos (só os resultados que a página traz) |
 | 1977 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Green Buffaloes | sem jogos (só o campeão) |
 | 1978 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Mufulira Wanderers | sem jogos (só o campeão) |
-| 1979 | 14 | 0 (0) | 0 | 0 | 0 / 0 | Green Buffaloes | sem jogos (só a tabela final) |
+| 1979 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Green Buffaloes | sem jogos (só a tabela final) |
 | 1980 | 2 | 2 (2) | 6 | 0 | 0 / 0 | Nchanga Rangers | jogos incompletos (só os resultados que a página traz) |
 | 1981 | 2 | 3 (3) | 13 | 0 | 0 / 0 | Green Buffaloes | jogos incompletos (só os resultados que a página traz) |
 | 1982 | 5 | 4 (4) | 8 | 2 | 0 / 0 | Nkana | jogos incompletos (só os resultados que a página traz) |
@@ -52,8 +52,8 @@ Gerado por `python coleta/zam-1/importar.py`. Pacote em `data/coleta/zam-1/pacot
 | 1997 | 16 | 13 (13) | 30 | 0 | 0 / 0 | Power Dynamos | jogos incompletos (só os resultados que a página traz) |
 | 1998 | 15 | 0 (0) | 0 | 0 | 0 / 0 | Nchanga Rangers | sem jogos (só a classificação incompleta) |
 | 1999 | 16 | 139 (139) | 274 | 0 | 0 / 0 | Nkana | jogos incompletos (só os resultados que a página traz; a classificação é a última tabela) |
-| 2000 | 16 | 239 (239) | 458 | 281 | 0 / 0 | Power Dynamos | jogos incompletos (faltam 2 jogos na página; alguns placares não fecham com a tabela) |
-| 2001 | 17 | 237 (237) | 504 | 325 | 0 / 0 | Nkana | jogos incompletos (faltam 3 jogos na página; alguns placares não fecham com a tabela) |
+| 2000 | 16 | 238 (240) | 457 | 281 | 0 / 1 | Power Dynamos | pontos corridos |
+| 2001 | 16 | 237 (240) | 504 | 325 | 0 / 1 | Nkana | pontos corridos |
 | 2002 | 16 | 241 (241) | 500 | 230 | 1 / 0 | Zanaco | pontos corridos |
 | 2003 | 16 | 240 (240) | 533 | 507 | 1 / 0 | Zanaco | pontos corridos |
 | 2004 | 16 | 241 (241) | 449 | 443 | 1 / 0 | Red Arrows | pontos corridos |
@@ -72,7 +72,7 @@ Gerado por `python coleta/zam-1/importar.py`. Pacote em `data/coleta/zam-1/pacot
 | 2017 | 20 | 381 (381) | 761 | 754 | 1 / 0 | Zesco United | pontos corridos |
 | 2018 | 20 | 380 (380) | 741 | 711 | 1 / 0 | Zesco United | pontos corridos |
 | 2019 | 20 | 183 (183) | 406 | 387 | 2 / 0 | Zesco United | pontos corridos + jogos de classificação + mata-mata |
-| 2019/20 | 18 | 245 (263) | 500 | 471 | 1 / 0 | Nkana | pontos corridos + fase final |
+| 2019/20 | 18 | 245 (245) | 500 | 471 | 1 / 0 | Nkana | pontos corridos |
 | 2020/21 | 18 | 306 (306) | 644 | 628 | 1 / 0 | Zesco United | pontos corridos |
 | 2021/22 | 18 | 306 (306) | 592 | 587 | 1 / 0 | Red Arrows | pontos corridos |
 | 2022/23 | 18 | 308 (308) | 641 | 623 | 1 / 0 | Power Dynamos | pontos corridos |
@@ -85,7 +85,7 @@ Gerado por `python coleta/zam-1/importar.py`. Pacote em `data/coleta/zam-1/pacot
 ### 1962
 
 - jogos incompletos (só os resultados que a página traz)
-- a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos)
+- a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos); vice City of Lusaka (lista de participantes da RSSSF, zambianfootball.co.zm e Wikipédia en); o "Top of table (Dec 1962)" da RSSSF dá 2º Nchanga Sports e 3º City of Lusaka
 
 ### 1963
 
@@ -94,6 +94,7 @@ Gerado por `python coleta/zam-1/importar.py`. Pacote em `data/coleta/zam-1/pacot
 ### 1964
 
 - jogos incompletos (só os resultados que a página traz)
+- 13 clubes começaram a temporada e 9 a terminaram ("13 clubs ... started the season, 9 finished it")
 
 ### 1965
 
@@ -159,7 +160,7 @@ Gerado por `python coleta/zam-1/importar.py`. Pacote em `data/coleta/zam-1/pacot
 
 ### 1979
 
-- a RSSSF só traz a tabela final
+- a RSSSF só traz a "Reported Table": tabela relatada (incompleta, 17 a 25 jogos por clube), não a final
 
 ### 1980
 
@@ -169,11 +170,14 @@ Gerado por `python coleta/zam-1/importar.py`. Pacote em `data/coleta/zam-1/pacot
 ### 1981
 
 - jogos incompletos (só os resultados que a página traz)
-- a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos)
+- a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos); rebaixado: Roan United ("Relegated: Roan United")
+- corrigido — Green Buffaloes x Ndola United (s/d): jogo da rodada final ("Final Round"), sem data na página: não herda o 02/08 do jogo de cima (ZAM1-009)
+- corrigido — Nkana x Power Dynamos (s/d): jogo da rodada final ("Final Round"), sem data na página: não herda o 02/08 do jogo de cima (ZAM1-009)
 
 ### 1982
 
 - jogos incompletos (só os resultados que a página traz)
+- a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos)
 
 ### 1983
 
@@ -237,14 +241,13 @@ Gerado por `python coleta/zam-1/importar.py`. Pacote em `data/coleta/zam-1/pacot
 
 ### 1998
 
-- a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos)
+- a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos); segundo outras fontes o Power Dynamos terminou em 2º e o Nkana em 3º; a página não diz por que o Roan United falta na tabela
 
 ### 1999
 
 - jogos incompletos (só os resultados que a página traz; a classificação é a última tabela)
 - tabela zamb99:103 fora da conferência: tabela do meio da temporada (depois da rodada 18)
 - tabela zamb99:233 fora da conferência: tabela do meio da temporada ("Table around this stage")
-- tabela zamb99:236 fora da conferência: tabela do meio da temporada ("Table around this stage", continuação)
 - W.O./pontos para o visitante — Mufulira Blackpool Nchanga Rangers (1999-03-06): lt
 - W.O./pontos para o mandante — Nkana Roan United (s/d): awarded to Nkana
 - decidido fora de campo — Lusaka Tigers Railway Express (1999-11-10): R.E. used unregistered player
@@ -252,11 +255,48 @@ Gerado por `python coleta/zam-1/importar.py`. Pacote em `data/coleta/zam-1/pacot
 
 ### 2000
 
-- jogos incompletos (faltam 2 jogos na página; alguns placares não fecham com a tabela)
+- a tabela final é conferida com os jogos (ZAM1-028): faltam 2 jogos na página (Roan United, Railway Express, Indeni e Lusaka Tigers com 29) e os outros clubes não fecham por placares; a própria página nota "[1 more goal scored than conceded]" na tabela. Sem terceira fonte (o ogol não tem a liga; o Soccerway começa em 2006), ficam os jogos e a tabela da página; a classificação é a tabela
+- faltam 2 jogos na página; alguns placares não fecham com a tabela final
+- tabela publicada x jogos — zamb00:14: Power Dynamos tabela [30, 15, 11, 4, 34, 16] jogos [30, 15, 10, 5, 33, 15] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — zamb00:14: Nkana tabela [30, 14, 10, 6, 36, 24] jogos [30, 13, 11, 6, 35, 23] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — zamb00:14: Zanaco tabela [30, 14, 8, 8, 48, 32] jogos [30, 15, 7, 8, 49, 31] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — zamb00:14: Roan United tabela [30, 13, 11, 6, 32, 22] jogos [29, 13, 10, 6, 32, 21] — faltam 1 jogo(s) do clube na fonte dos jogos
+- tabela publicada x jogos — zamb00:14: Kabwe Warriors tabela [30, 12, 13, 5, 28, 13] jogos [30, 12, 13, 5, 30, 15] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — zamb00:14: Green Buffaloes tabela [30, 14, 6, 10, 33, 24] jogos [30, 13, 6, 11, 29, 24] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — zamb00:14: Zamsure tabela [30, 9, 15, 6, 27, 18] jogos [30, 9, 15, 6, 28, 19] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — zamb00:14: Nchanga Rangers tabela [30, 9, 14, 7, 22, 17] jogos [30, 10, 12, 8, 23, 18] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — zamb00:14: Konkola Blades tabela [30, 9, 14, 7, 24, 21] jogos [30, 11, 11, 8, 29, 26] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — zamb00:14: Railway Express tabela [30, 10, 9, 11, 25, 27] jogos [29, 10, 9, 10, 26, 28] — faltam 1 jogo(s) do clube na fonte dos jogos
+- tabela publicada x jogos — zamb00:14: Indeni tabela [30, 7, 14, 9, 18, 20] jogos [29, 7, 14, 8, 16, 17] — faltam 1 jogo(s) do clube na fonte dos jogos
+- tabela publicada x jogos — zamb00:14: Lusaka Dynamos tabela [30, 9, 7, 14, 26, 33] jogos [30, 8, 7, 15, 25, 34] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — zamb00:14: Mufulira Wanderers tabela [30, 7, 10, 13, 37, 39] jogos [30, 8, 10, 12, 38, 37] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — zamb00:14: Nkwiza tabela [30, 8, 6, 16, 25, 55] jogos [30, 8, 5, 17, 26, 57] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — zamb00:14: NAPSA Stars tabela [30, 6, 10, 14, 22, 40] jogos [30, 6, 11, 13, 24, 40] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — zamb00:14: Lusaka Tigers tabela [30, 1, 8, 21, 15, 50] jogos [29, 1, 7, 21, 14, 52] — faltam 1 jogo(s) do clube na fonte dos jogos
+- provável jogo da diferença: Lusaka Dynamos 1-2 Zanaco (2000-08-05, zamb00:351); com 2-1 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
+- provável jogo da diferença: Zamsure 1-1 Nchanga Rangers (2000-07-04, zamb00:293); com 0-0 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
+- corrigido — Green Buffaloes x Nchanga Rangers (2000-04-08): linha repetida na rodada 5 ("Green Buffaloes 1-0 Nchanga Ranches", o mesmo jogo da linha 101): fica de fora (ZAM1-011)
 
 ### 2001
 
-- jogos incompletos (faltam 3 jogos na página; alguns placares não fecham com a tabela)
+- a tabela final é conferida com os jogos (ZAM1-028): faltam 3 jogos na página (Nkana, Nchanga Rangers, Power Dynamos, Konkola Blades, Zamsure e Ndola United com 29) e os outros clubes não fecham por placares; a própria página nota "1 more loss than win; odd number of draws; 5 more goals scored than conceded" e que os pontos dados e tirados não estão claros. Sem terceira fonte, ficam os jogos e a tabela da página; a classificação é a tabela
+- faltam 3 jogos na página; alguns placares não fecham com a tabela final
+- tabela publicada x jogos — zamb01:14: Nkana tabela [30, 17, 9, 4, 47, 15] jogos [29, 17, 9, 3, 46, 15] — faltam 1 jogo(s) do clube na fonte dos jogos
+- tabela publicada x jogos — zamb01:14: Zanaco tabela [30, 15, 12, 3, 50, 23] jogos [30, 15, 12, 3, 47, 23] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — zamb01:14: Kabwe Warriors tabela [30, 15, 10, 5, 51, 20] jogos [30, 15, 10, 5, 50, 21] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — zamb01:14: Nchanga Rangers tabela [30, 14, 10, 6, 29, 20] jogos [29, 13, 10, 6, 27, 17] — faltam 1 jogo(s) do clube na fonte dos jogos
+- tabela publicada x jogos — zamb01:14: Power Dynamos tabela [30, 14, 9, 7, 41, 27] jogos [29, 13, 9, 7, 38, 26] — faltam 1 jogo(s) do clube na fonte dos jogos
+- tabela publicada x jogos — zamb01:14: Mufulira Wanderers tabela [30, 9, 14, 7, 35, 31] jogos [30, 10, 13, 7, 35, 30] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — zamb01:14: Konkola Blades tabela [30, 10, 10, 10, 32, 29] jogos [29, 11, 10, 8, 34, 25] — faltam 1 jogo(s) do clube na fonte dos jogos
+- tabela publicada x jogos — zamb01:14: Red Arrows tabela [30, 7, 15, 8, 24, 29] jogos [30, 7, 15, 8, 26, 30] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — zamb01:14: Zamsure tabela [30, 10, 6, 14, 24, 38] jogos [29, 10, 6, 13, 25, 38] — faltam 1 jogo(s) do clube na fonte dos jogos
+- tabela publicada x jogos — zamb01:14: Lusaka Dynamos tabela [30, 8, 9, 13, 32, 38] jogos [30, 8, 9, 13, 33, 37] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — zamb01:14: Lusaka City Council tabela [30, 8, 9, 13, 27, 37] jogos [30, 7, 9, 14, 25, 39] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — zamb01:14: Ndola United tabela [30, 6, 9, 15, 23, 44] jogos [29, 6, 8, 15, 21, 45] — faltam 1 jogo(s) do clube na fonte dos jogos
+- tabela publicada x jogos — zamb01:14: Indeni tabela [30, 5, 14, 11, 22, 32] jogos [30, 5, 13, 12, 20, 34] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — zamb01:14: Kalulushi Modern Stars tabela [30, 6, 9, 15, 26, 41] jogos [30, 6, 9, 15, 27, 41] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — zamb01:14: Roan United tabela [30, 5, 8, 17, 19, 53] jogos [30, 5, 8, 17, 19, 52] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- provável jogo da diferença: Lusaka Dynamos 1-3 Kabwe Warriors (2001-04-16, zamb01:82); com 0-4 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
 
 ### 2002
 
@@ -325,6 +365,7 @@ Gerado por `python coleta/zam-1/importar.py`. Pacote em `data/coleta/zam-1/pacot
 
 ### 2013
 
+- a tabela da RSSSF põe o Red Arrows (47 pontos) em 4º e o Zanaco (49) em 5º, sem nota que explique; sem terceira fonte (a classificação do Soccerway é montada no navegador), fica a ordem da página (ZAM1-025)
 - decidido fora de campo — Power Dynamos Nchanga Rangers (2013-08-10): awarded 0-3; originally 0-0, Dynamos used ineligible player
 - decidido fora de campo — Konkola Blades Nkana (2013-10-27): awarded 3-0; abandoned at 1-0 in 87' due to crowd trouble
 
@@ -348,6 +389,16 @@ Gerado por `python coleta/zam-1/importar.py`. Pacote em `data/coleta/zam-1/pacot
 
 ### 2017
 
+- corrigido — City of Lusaka x Red Arrows (2017-12-02): rodada 38 sem data na RSSSF: data do Soccerway (02/12/2017, mesmos placares; ZAM1-021)
+- corrigido — Green Buffaloes x Green Eagles (2017-12-02): rodada 38 sem data na RSSSF: data do Soccerway (02/12/2017, mesmos placares; ZAM1-021)
+- corrigido — Kabwe Warriors x Power Dynamos (2017-12-02): rodada 38 sem data na RSSSF: data do Soccerway (02/12/2017, mesmos placares; ZAM1-021)
+- corrigido — Lumwana Radiants x Buildcon (2017-12-02): rodada 38 sem data na RSSSF: data do Soccerway (02/12/2017, mesmos placares; ZAM1-021)
+- corrigido — Lusaka Dynamos x NAPSA Stars (2017-12-02): rodada 38 sem data na RSSSF: data do Soccerway (02/12/2017, mesmos placares; ZAM1-021)
+- corrigido — Nchanga Rangers x Nakambala Leopards (2017-12-02): rodada 38 sem data na RSSSF: data do Soccerway (02/12/2017, mesmos placares; ZAM1-021)
+- corrigido — Nkana x Konkola Blades (2017-12-02): rodada 38 sem data na RSSSF: data do Soccerway (02/12/2017, mesmos placares; ZAM1-021)
+- corrigido — Real Nakonde x Nkwazi (2017-12-02): rodada 38 sem data na RSSSF: data do Soccerway (02/12/2017, mesmos placares; ZAM1-021)
+- corrigido — Zanaco x Forest Rangers (2017-12-02): rodada 38 sem data na RSSSF: data do Soccerway (02/12/2017, mesmos placares; ZAM1-021)
+- corrigido — Zesco United x Mufulira Wanderers (2017-12-02): rodada 38 sem data na RSSSF: data do Soccerway (02/12/2017, mesmos placares; ZAM1-021)
 - decidido fora de campo — Lusaka Dynamos Power Dynamos (2017-04-09): awarded 0-2; originally 3-3
 - abandonado/suspenso, sem valer — Nakambala Leopards Green Eagles (2017-11-15): abandoned at 1-0 in 35' due to storm and waterlogged pitch
 
@@ -409,5 +460,5 @@ Gerado por `python coleta/zam-1/importar.py`. Pacote em `data/coleta/zam-1/pacot
 - abandonado/suspenso, sem valer — Kabwe Warriors Mines United (2025-11-29): abandoned at 1-0 in 69' due to heavy rain
 - abandonado/suspenso, sem valer — Green Eagles Kansanshi Dynamos (2026-02-28): abandoned at 1-0 in 15' due to heavy rain
 - abandonado/suspenso, sem valer — Nchanga Rangers Zesco United (2026-03-19): abandoned at 0-0 after 5' due to heavy rain
-- abandonado/suspenso, sem valer — Power Dynamos FC Leopards (2026-03-19): abandoned at 0-0 after 7' due to heavy rain
+- abandonado/suspenso, sem valer — Power Dynamos Prison Leopards (2026-03-19): abandoned at 0-0 after 7' due to heavy rain
 

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 4898 (4844 com placar); **gols:** 11608; **gols com autor:** 451 (4%); **cartões:** 0.
 - **Clubes:** 65; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 42 edições; **tabelas publicadas guardadas para conferência:** 389 linhas.
-- **No banco:** ainda não; **último commit do pacote:** a47f11aae.
+- **No banco:** ainda não; **último commit do pacote:** 1eb8e3459.
 - **Observação da competição:** Campeonato nacional do Malawi (National Playoff de 1983 a 1985, Super League desde 1986) de 1983 a 2025, como a contagem "since 1983" da lista de campeões da RSSSF: 42 campeões. A era colonial (1948 a 1963/64), os regionais de Blantyre, a National Football League de 1967/68 e 1968/69 e a liga da Rodésia e Niassalândia de 1961 ficam de fora.
 
 ## 2. Edições, fontes e regras

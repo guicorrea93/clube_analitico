@@ -791,8 +791,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0117,2005/06,Fase final,,13,2006-05-21,,Pamplemousses SC,AS Port-Louis 2000,2,1,,,,,,,RSSSF,rsssf:mauri06:265,,
 2005-06-0118,2005/06,Fase final,,13,2006-05-21,,Faucon Flacq SC,Curepipe Starlight SC,1,1,,,,,,,RSSSF,rsssf:mauri06:266,,
 2005-06-0119,2005/06,Fase final,,14,2006-05-28,,Pamplemousses SC,Curepipe Starlight SC,3,1,,,,,,,RSSSF,rsssf:mauri06:270,,
-2005-06-0120,2005/06,Fase final,,14,2006-05-28,,Savanne SC,AS Port-Louis 2000,,,,,wo,,,,RSSSF,rsssf:mauri06:271,,vitória do AS Port-Louis 2000 sem placar conhecido (a página diz só quem venceu)
-2005-06-0121,2005/06,Fase final,,14,2006-05-28,,Faucon Flacq SC,AS Vacoas-Phoenix,,,,,wo,,,,RSSSF,rsssf:mauri06:272,,vitória do AS Vacoas-Phoenix sem placar conhecido (a página diz só quem venceu)
+2005-06-0120,2005/06,Fase final,,14,2006-05-28,,Savanne SC,AS Port-Louis 2000,,,,,vit_v,,,,RSSSF,rsssf:mauri06:271,,vitória do AS Port-Louis 2000 sem placar conhecido (a página diz só quem venceu)
+2005-06-0121,2005/06,Fase final,,14,2006-05-28,,Faucon Flacq SC,AS Vacoas-Phoenix,,,,,vit_v,,,,RSSSF,rsssf:mauri06:272,,vitória do AS Vacoas-Phoenix sem placar conhecido (a página diz só quem venceu)
 2006-07-0001,2006/07,Fase única,,1,2006-09-24,,Curepipe Starlight SC,AS Port-Louis 2000,0,1,,,,,,,RSSSF,rsssf:mauri07:31,,
 2006-07-0002,2006/07,Fase única,,1,2006-09-24,,Pointe-aux-Sables Mates,Petite Rivière Noire FC,2,1,,,,,,,RSSSF,rsssf:mauri07:33,,
 2006-07-0003,2006/07,Fase única,,1,2006-09-24,,Savanne SC,AS Rivière du Rempart,2,3,,,,,,,RSSSF,rsssf:mauri07:35,,

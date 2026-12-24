@@ -107,7 +107,7 @@ Gerado por `python coleta/tun-1/importar.py`. Pacote em `data/coleta/tun-1/pacot
 | 2007/08 | 14 | 186 (186) | 374 | 2 | 1 / 0 | Club Africain | pontos corridos |
 | 2008/09 | 14 | 182 (182) | 358 | 0 | 1 / 0 | Espérance de Tunis | pontos corridos |
 | 2009/10 | 14 | 182 (182) | 416 | 0 | 1 / 0 | Espérance de Tunis | pontos corridos |
-| 2010/11 | 14 | 182 (182) | 402 | 382 | 1 / 0 | Espérance de Tunis | pontos corridos |
+| 2010/11 | 14 | 182 (182) | 402 | 385 | 1 / 0 | Espérance de Tunis | pontos corridos |
 | 2011/12 | 16 | 240 (240) | 560 | 0 | 1 / 0 | Espérance de Tunis | pontos corridos |
 | 2012/13 | 16 | 130 (130) | 276 | 0 | 3 / 0 | CS Sfaxien | 2 grupos + jogos de classificação + fase final |
 | 2013/14 | 16 | 240 (240) | 440 | 0 | 1 / 0 | Espérance de Tunis | pontos corridos |
@@ -591,9 +591,11 @@ Gerado por `python coleta/tun-1/importar.py`. Pacote em `data/coleta/tun-1/pacot
 ### 2010/11
 
 - ogol: 182 jogos casados (edição 15782 do ogol, 182 jogos)
+- corrigido — Olympique Béja x AS Marsa (2011-04-17): nota em duas colunas: o autor do gol do AS Marsa (Amir Bouzgarou 7, na 3ª linha) se perdia e o jogo ficava sem autores (RC5-080)
+- corrigido — AS Marsa x Stade Tunisien (2011-06-29): nota em duas colunas: o autor Kwasy Marisal 70 (coluna da esquerda) estava na observação (RC5-122)
 - placar diferente no ogol — Olympique Béja x AS Marsa (2011-04-17): RSSSF 2-1, ogol 2-0; fica o da RSSSF
 - data diferente no ogol — ES Zarzis x Stade Tunisien: RSSSF 2011-05-12, ogol 2011-05-08; fica a da RSSSF
-- decidido fora de campo — AS Marsa Stade Tunisien (2011-06-29): awarded 0-2; actual score 1-1 but Marsa used ineligible Kwasy Marisal 70]                      player (Hassene Bejaoui)
+- decidido fora de campo — AS Marsa Stade Tunisien (2011-06-29): awarded 0-2; actual score 1-1 but Marsa used ineligible player (Hassene Bejaoui)
 
 ### 2011/12
 

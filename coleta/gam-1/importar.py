@@ -429,6 +429,7 @@ def gravar(eds: list[dict]) -> None:
                 else:
                     if x and so_vencedor(x.nota):   # "A bt B": a página diz só quem venceu
                         obs.append(f"vitória do {venc} sem placar conhecido (a página diz só quem venceu)")
+                        esp = "vit_m" if j["esp"] == "wo_m" else "vit_v"   # vitória sem placar, não W.O. (CIV1-014)
                     elif x and "award" in (x.nota or ""):   # "[awarded to Gamtel as SL Gunners used ineligible player]"
                         obs.append(f"pontos para o {venc} (decisão fora de campo), sem placar")
                         esp = "awd"

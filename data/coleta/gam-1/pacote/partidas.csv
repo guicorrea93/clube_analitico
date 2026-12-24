@@ -21,7 +21,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0014,1998/99,Fase única,,3,1998-12-23,,Banjul Hawks,Starlight Banjul,1,1,,,,,,,RSSSF,rsssf:gamb99:53,,
 1998-99-0015,1998/99,Fase única,,3,1998-12-23,,Mass Sosseh,Gambia Armed Forces,,,,,emp,,,,RSSSF,rsssf:gamb99:54,,empate sem placar conhecido (a página diz só que foi empate)
 1998-99-0016,1998/99,Fase única,,4,1998-12-30,,Gambia Armed Forces,NPE de Sukuta,,,,,emp,,,,RSSSF,rsssf:gamb99:57,,empate sem placar conhecido (a página diz só que foi empate); 0-0?
-1998-99-0017,1998/99,Fase única,,4,1998-12-30,,Mass Sosseh,Starlight Banjul,,,,,wo,,,,RSSSF,rsssf:gamb99:58,,vitória do Starlight Banjul sem placar conhecido (a página diz só quem venceu); by 1 goal
+1998-99-0017,1998/99,Fase única,,4,1998-12-30,,Mass Sosseh,Starlight Banjul,,,,,vit_v,,,,RSSSF,rsssf:gamb99:58,,vitória do Starlight Banjul sem placar conhecido (a página diz só quem venceu); by 1 goal
 1998-99-0018,1998/99,Fase única,,4,1998-12-30,,Gambia Ports Authority,Africell,1,0,,,,,,,RSSSF,rsssf:gamb99:59,,inferred
 1998-99-0019,1998/99,Fase única,,4,1998-12-30,,Banjul Hawks,Real de Banjul,1,1,,,,,,,RSSSF,rsssf:gamb99:60,,inferred
 1998-99-0020,1998/99,Fase única,,4,1998-12-30,,Wallidan,Steve Biko,3,0,,,,,,,RSSSF,rsssf:gamb99:61,,originally reported 1-4; awarded?
@@ -32,7 +32,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0025,1998/99,Fase única,,5,1999-01-06,,Africell,Gambia Armed Forces,1,1,,,,,,,RSSSF,rsssf:gamb99:68,,
 1998-99-0026,1998/99,Fase única,,6,1999-01-13,,Banjul Hawks,Steve Biko,1,0,,,,,,,RSSSF,rsssf:gamb99:71,,
 1998-99-0027,1998/99,Fase única,,6,1999-01-13,,Gambia Ports Authority,Mass Sosseh,2,1,,,,,,,RSSSF,rsssf:gamb99:72,,
-1998-99-0028,1998/99,Fase única,,6,1999-01-13,,Gambia Armed Forces,Starlight Banjul,,,,,wo,,,,RSSSF,rsssf:gamb99:73,,vitória do Gambia Armed Forces sem placar conhecido (a página diz só quem venceu); by 1 goal
+1998-99-0028,1998/99,Fase única,,6,1999-01-13,,Gambia Armed Forces,Starlight Banjul,,,,,vit_m,,,,RSSSF,rsssf:gamb99:73,,vitória do Gambia Armed Forces sem placar conhecido (a página diz só quem venceu); by 1 goal
 1998-99-0029,1998/99,Fase única,,6,1999-01-13,,Africell,NPE de Sukuta,1,0,,,,,,,RSSSF,rsssf:gamb99:74,,
 1998-99-0030,1998/99,Fase única,,6,1999-01-13,,Real de Banjul,Wallidan,0,1,,,,,,,RSSSF,rsssf:gamb99:75,,
 1998-99-0031,1998/99,Fase única,,7,1999-01-21,,Mass Sosseh,NPE de Sukuta,1,1,,,,,,,RSSSF,rsssf:gamb99:78,,
@@ -51,10 +51,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0044,1998/99,Fase única,,9,1999-02-03,,Steve Biko,Starlight Banjul,0,2,,,,,,,RSSSF,rsssf:gamb99:96,,
 1998-99-0045,1998/99,Fase única,,9,1999-05-11,,Gambia Ports Authority,Gambia Armed Forces,2,0,,,,,,,RSSSF,rsssf:gamb99:123,,
 1998-99-0046,1998/99,Fase única,,9,1999-05-23,,Wallidan,Real de Banjul,2,0,,,,,,,RSSSF,rsssf:gamb99:133,,
-1999-00-0001,1999/00,Fase única,,1,,,Banjul Hawks,Gambia Armed Forces,,,,,wo,,,,RSSSF,rsssf:gamb00:28,,vitória do Banjul Hawks sem placar conhecido (a página diz só quem venceu)
+1999-00-0001,1999/00,Fase única,,1,,,Banjul Hawks,Gambia Armed Forces,,,,,vit_m,,,,RSSSF,rsssf:gamb00:28,,vitória do Banjul Hawks sem placar conhecido (a página diz só quem venceu)
 1999-00-0002,1999/00,Fase única,,1,,,Wallidan,Starlight Banjul,1,1,,,,,,,RSSSF,rsssf:gamb00:29,,
 1999-00-0003,1999/00,Fase única,,1,,,Real de Banjul,Flamenins,2,0,,,,,,,RSSSF,rsssf:gamb00:30,,
-1999-00-0004,1999/00,Fase única,,1,,,Gambia Ports Authority,Africell,,,,,wo,,,,RSSSF,rsssf:gamb00:31,,vitória do Gambia Ports Authority sem placar conhecido (a página diz só quem venceu)
+1999-00-0004,1999/00,Fase única,,1,,,Gambia Ports Authority,Africell,,,,,vit_m,,,,RSSSF,rsssf:gamb00:31,,vitória do Gambia Ports Authority sem placar conhecido (a página diz só quem venceu)
 1999-00-0005,1999/00,Fase única,,1,,,Bakau United,Steve Biko,1,1,,,,,,,RSSSF,rsssf:gamb00:32,,
 1999-00-0006,1999/00,Fase única,,2,,,Banjul Hawks,Bakau United,0,0,,,,,,,RSSSF,rsssf:gamb00:35,,
 1999-00-0007,1999/00,Fase única,,2,,,Wallidan,Gambia Armed Forces,1,0,,,,,,,RSSSF,rsssf:gamb00:36,,
@@ -76,26 +76,26 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-00-0023,1999/00,Fase única,,5,,,Real de Banjul,Gambia Armed Forces,3,0,,,,,,,RSSSF,rsssf:gamb00:58,,
 1999-00-0024,1999/00,Fase única,,5,,,Starlight Banjul,Flamenins,2,1,,,,,,,RSSSF,rsssf:gamb00:59,,
 1999-00-0025,1999/00,Fase única,,5,,,Banjul Hawks,Gambia Ports Authority,0,1,,,,,,,RSSSF,rsssf:gamb00:60,,
-1999-00-0026,1999/00,Fase única,,,,,Gambia Ports Authority,Starlight Banjul,,,,,wo,,,,RSSSF,rsssf:gamb00:64,,vitória do Starlight Banjul sem placar conhecido (a página diz só quem venceu); all inferred
-1999-00-0027,1999/00,Fase única,,,,,Bakau United,Starlight Banjul,,,,,wo,,,,RSSSF,rsssf:gamb00:65,,vitória do Starlight Banjul sem placar conhecido (a página diz só quem venceu); all inferred
-1999-00-0028,1999/00,Fase única,,,,,Banjul Hawks,Flamenins,,,,,wo,,,,RSSSF,rsssf:gamb00:66,,vitória do Banjul Hawks sem placar conhecido (a página diz só quem venceu); all inferred
-1999-00-0029,1999/00,Fase única,,,,,Banjul Hawks,Wallidan,,,,,wo,,,,RSSSF,rsssf:gamb00:67,,vitória do Banjul Hawks sem placar conhecido (a página diz só quem venceu); all inferred
-1999-00-0030,1999/00,Fase única,,,,,Gambia Armed Forces,Africell,,,,,wo,,,,RSSSF,rsssf:gamb00:68,,vitória do Africell sem placar conhecido (a página diz só quem venceu); all inferred
-1999-00-0031,1999/00,Fase única,,,,,Steve Biko,Gambia Armed Forces,,,,,wo,,,,RSSSF,rsssf:gamb00:69,,vitória do Steve Biko sem placar conhecido (a página diz só quem venceu); all inferred
+1999-00-0026,1999/00,Fase única,,,,,Gambia Ports Authority,Starlight Banjul,,,,,vit_v,,,,RSSSF,rsssf:gamb00:64,,vitória do Starlight Banjul sem placar conhecido (a página diz só quem venceu); all inferred
+1999-00-0027,1999/00,Fase única,,,,,Bakau United,Starlight Banjul,,,,,vit_v,,,,RSSSF,rsssf:gamb00:65,,vitória do Starlight Banjul sem placar conhecido (a página diz só quem venceu); all inferred
+1999-00-0028,1999/00,Fase única,,,,,Banjul Hawks,Flamenins,,,,,vit_m,,,,RSSSF,rsssf:gamb00:66,,vitória do Banjul Hawks sem placar conhecido (a página diz só quem venceu); all inferred
+1999-00-0029,1999/00,Fase única,,,,,Banjul Hawks,Wallidan,,,,,vit_m,,,,RSSSF,rsssf:gamb00:67,,vitória do Banjul Hawks sem placar conhecido (a página diz só quem venceu); all inferred
+1999-00-0030,1999/00,Fase única,,,,,Gambia Armed Forces,Africell,,,,,vit_v,,,,RSSSF,rsssf:gamb00:68,,vitória do Africell sem placar conhecido (a página diz só quem venceu); all inferred
+1999-00-0031,1999/00,Fase única,,,,,Steve Biko,Gambia Armed Forces,,,,,vit_m,,,,RSSSF,rsssf:gamb00:69,,vitória do Steve Biko sem placar conhecido (a página diz só quem venceu); all inferred
 1999-00-0032,1999/00,Fase única,,,,,Real de Banjul,Steve Biko,,,,,emp,,,,RSSSF,rsssf:gamb00:70,,empate sem placar conhecido (a página diz só que foi empate); all inferred; Biko win?
-1999-00-0033,1999/00,Fase única,,,,,Real de Banjul,Africell,,,,,wo,,,,RSSSF,rsssf:gamb00:71,,vitória do Real de Banjul sem placar conhecido (a página diz só quem venceu); all inferred
+1999-00-0033,1999/00,Fase única,,,,,Real de Banjul,Africell,,,,,vit_m,,,,RSSSF,rsssf:gamb00:71,,vitória do Real de Banjul sem placar conhecido (a página diz só quem venceu); all inferred
 1999-00-0034,1999/00,Fase única,,,,,Wallidan,Flamenins,,,,,emp,,,,RSSSF,rsssf:gamb00:72,,empate sem placar conhecido (a página diz só que foi empate); all inferred; Wallidan win?
-1999-00-0035,1999/00,Fase única,,,2000-02-28,,Gambia Ports Authority,Bakau United,,,,,wo,,,,RSSSF,rsssf:gamb00:74,,vitória do Gambia Ports Authority sem placar conhecido (a página diz só quem venceu)
+1999-00-0035,1999/00,Fase única,,,2000-02-28,,Gambia Ports Authority,Bakau United,,,,,vit_m,,,,RSSSF,rsssf:gamb00:74,,vitória do Gambia Ports Authority sem placar conhecido (a página diz só quem venceu)
 1999-00-0036,1999/00,Fase única,,7,,,Flamenins,Bakau United,1,0,,,,,,,RSSSF,rsssf:gamb00:77,,
-1999-00-0037,1999/00,Fase única,,7,,,Steve Biko,Banjul Hawks,,,,,wo,,,,RSSSF,rsssf:gamb00:78,,vitória do Banjul Hawks sem placar conhecido (a página diz só quem venceu)
-1999-00-0038,1999/00,Fase única,,7,,,Gambia Ports Authority,Gambia Armed Forces,,,,,wo,,,,RSSSF,rsssf:gamb00:79,,vitória do Gambia Ports Authority sem placar conhecido (a página diz só quem venceu)
-1999-00-0039,1999/00,Fase única,,7,,,Wallidan,Real de Banjul,,,,,wo,,,,RSSSF,rsssf:gamb00:80,,vitória do Wallidan sem placar conhecido (a página diz só quem venceu); drw?
+1999-00-0037,1999/00,Fase única,,7,,,Steve Biko,Banjul Hawks,,,,,vit_v,,,,RSSSF,rsssf:gamb00:78,,vitória do Banjul Hawks sem placar conhecido (a página diz só quem venceu)
+1999-00-0038,1999/00,Fase única,,7,,,Gambia Ports Authority,Gambia Armed Forces,,,,,vit_m,,,,RSSSF,rsssf:gamb00:79,,vitória do Gambia Ports Authority sem placar conhecido (a página diz só quem venceu)
+1999-00-0039,1999/00,Fase única,,7,,,Wallidan,Real de Banjul,,,,,vit_m,,,,RSSSF,rsssf:gamb00:80,,vitória do Wallidan sem placar conhecido (a página diz só quem venceu); drw?
 1999-00-0040,1999/00,Fase única,,7,,,Africell,Starlight Banjul,,,,,emp,,,,RSSSF,rsssf:gamb00:81,,empate sem placar conhecido (a página diz só que foi empate)
 1999-00-0041,1999/00,Fase única,,9,,,Starlight Banjul,Banjul Hawks,1,1,,,,,,,RSSSF,rsssf:gamb00:84,,
 1999-00-0042,1999/00,Fase única,,9,,,Real de Banjul,Gambia Ports Authority,2,2,,,,,,,RSSSF,rsssf:gamb00:85,,
-1999-00-0043,1999/00,Fase única,,9,,,Bakau United,Gambia Armed Forces,,,,,wo,,,,RSSSF,rsssf:gamb00:86,,vitória do Bakau United sem placar conhecido (a página diz só quem venceu)
-1999-00-0044,1999/00,Fase única,,9,,,Wallidan,Africell,,,,,wo,,,,RSSSF,rsssf:gamb00:87,,vitória do Wallidan sem placar conhecido (a página diz só quem venceu)
-1999-00-0045,1999/00,Fase única,,9,,,Flamenins,Steve Biko,,,,,wo,,,,RSSSF,rsssf:gamb00:88,,vitória do Steve Biko sem placar conhecido (a página diz só quem venceu)
+1999-00-0043,1999/00,Fase única,,9,,,Bakau United,Gambia Armed Forces,,,,,vit_m,,,,RSSSF,rsssf:gamb00:86,,vitória do Bakau United sem placar conhecido (a página diz só quem venceu)
+1999-00-0044,1999/00,Fase única,,9,,,Wallidan,Africell,,,,,vit_m,,,,RSSSF,rsssf:gamb00:87,,vitória do Wallidan sem placar conhecido (a página diz só quem venceu)
+1999-00-0045,1999/00,Fase única,,9,,,Flamenins,Steve Biko,,,,,vit_v,,,,RSSSF,rsssf:gamb00:88,,vitória do Steve Biko sem placar conhecido (a página diz só quem venceu)
 1999-00-0046,1999/00,Fase única,,,,,Bakau United,Banjul Hawks,1,1,,,,,,,RSSSF,rsssf:gamb00:91,,
 1999-00-0047,1999/00,Fase única,,,2000-03-28,,Gambia Ports Authority,Gambia Armed Forces,3,0,,,,,,,RSSSF,rsssf:gamb00:94,,
 1999-00-0048,1999/00,Fase única,,,2000-03-28,,Real de Banjul,Gambia Ports Authority,2,0,,,,,,,RSSSF,rsssf:gamb00:98,,
@@ -126,16 +126,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0018,2000/01,Fase única,,4,2001-02-07,,Banjul Hawks,Steve Biko,1,1,,,,,,,RSSSF,rsssf:gamb01:49,,
 2000-01-0019,2000/01,Fase única,,4,2001-02-07,,Gambia Ports Authority,Starlight Banjul,1,1,,,,,,,RSSSF,rsssf:gamb01:50,,
 2000-01-0020,2000/01,Fase única,,4,2001-02-07,,Gamtel,Africell,0,0,,,,,,,RSSSF,rsssf:gamb01:51,,
-2000-01-0021,2000/01,Fase única,,5,,,Steve Biko,Africell,,,,,wo,,,,RSSSF,rsssf:gamb01:54,,vitória do Steve Biko sem placar conhecido (a página diz só quem venceu)
-2000-01-0022,2000/01,Fase única,,5,,,Starlight Banjul,Kaira Silo,,,,,wo,,,,RSSSF,rsssf:gamb01:55,,vitória do Starlight Banjul sem placar conhecido (a página diz só quem venceu)
-2000-01-0023,2000/01,Fase única,,5,,,Real de Banjul,Gamtel,,,,,wo,,,,RSSSF,rsssf:gamb01:56,,vitória do Real de Banjul sem placar conhecido (a página diz só quem venceu)
-2000-01-0024,2000/01,Fase única,,5,,,Wallidan,Bakau United,,,,,wo,,,,RSSSF,rsssf:gamb01:57,,vitória do Wallidan sem placar conhecido (a página diz só quem venceu)
-2000-01-0025,2000/01,Fase única,,5,,,Banjul Hawks,Gambia Ports Authority,,,,,wo,,,,RSSSF,rsssf:gamb01:58,,vitória do Banjul Hawks sem placar conhecido (a página diz só quem venceu)
+2000-01-0021,2000/01,Fase única,,5,,,Steve Biko,Africell,,,,,vit_m,,,,RSSSF,rsssf:gamb01:54,,vitória do Steve Biko sem placar conhecido (a página diz só quem venceu)
+2000-01-0022,2000/01,Fase única,,5,,,Starlight Banjul,Kaira Silo,,,,,vit_m,,,,RSSSF,rsssf:gamb01:55,,vitória do Starlight Banjul sem placar conhecido (a página diz só quem venceu)
+2000-01-0023,2000/01,Fase única,,5,,,Real de Banjul,Gamtel,,,,,vit_m,,,,RSSSF,rsssf:gamb01:56,,vitória do Real de Banjul sem placar conhecido (a página diz só quem venceu)
+2000-01-0024,2000/01,Fase única,,5,,,Wallidan,Bakau United,,,,,vit_m,,,,RSSSF,rsssf:gamb01:57,,vitória do Wallidan sem placar conhecido (a página diz só quem venceu)
+2000-01-0025,2000/01,Fase única,,5,,,Banjul Hawks,Gambia Ports Authority,,,,,vit_m,,,,RSSSF,rsssf:gamb01:58,,vitória do Banjul Hawks sem placar conhecido (a página diz só quem venceu)
 2000-01-0026,2000/01,Fase única,,6,2001-02-25,,Gamtel,Wallidan,1,5,,,,,,,RSSSF,rsssf:gamb01:61,,
 2000-01-0027,2000/01,Fase única,,6,2001-02-25,,Africell,Kaira Silo,0,0,,,,,,,RSSSF,rsssf:gamb01:62,,
 2000-01-0028,2000/01,Fase única,,6,2001-02-25,,Steve Biko,Gambia Ports Authority,0,0,,,,,,,RSSSF,rsssf:gamb01:63,,
 2000-01-0029,2000/01,Fase única,,6,2001-02-25,,Real de Banjul,Starlight Banjul,1,1,,,,,,,RSSSF,rsssf:gamb01:64,,
-2000-01-0030,2000/01,Fase única,,6,2001-02-25,,Banjul Hawks,Bakau United,,,,,wo,,,,RSSSF,rsssf:gamb01:65,,vitória do Banjul Hawks sem placar conhecido (a página diz só quem venceu)
+2000-01-0030,2000/01,Fase única,,6,2001-02-25,,Banjul Hawks,Bakau United,,,,,vit_m,,,,RSSSF,rsssf:gamb01:65,,vitória do Banjul Hawks sem placar conhecido (a página diz só quem venceu)
 2000-01-0031,2000/01,Fase única,,7,2001-02-28,,Steve Biko,Real de Banjul,2,0,,,,,,,RSSSF,rsssf:gamb01:68,,
 2000-01-0032,2000/01,Fase única,,7,2001-02-28,,Wallidan,Africell,1,1,,,,,,,RSSSF,rsssf:gamb01:69,,
 2000-01-0033,2000/01,Fase única,,7,2001-02-28,,Starlight Banjul,Bakau United,1,0,,,,,,,RSSSF,rsssf:gamb01:70,,
@@ -151,25 +151,25 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0043,2000/01,Fase única,,9,2001-03-09,,Africell,Starlight Banjul,1,0,,,,,,,RSSSF,rsssf:gamb01:89,,
 2000-01-0044,2000/01,Fase única,,9,2001-03-10,,Wallidan,Banjul Hawks,2,1,,,,,,,RSSSF,rsssf:gamb01:91,,
 2000-01-0045,2000/01,Fase única,,9,2001-03-11,,Gambia Ports Authority,Real de Banjul,0,1,,,,,,,RSSSF,rsssf:gamb01:93,,
-2000-01-0046,2000/01,Fase única,,10,2001-03-31,,Wallidan,Gamtel,,,,,wo,,,,RSSSF,rsssf:gamb01:97,,vitória do Wallidan sem placar conhecido (a página diz só quem venceu)
-2000-01-0047,2000/01,Fase única,,10,2001-04-04,,Gambia Ports Authority,Steve Biko,,,,,wo,,,,RSSSF,rsssf:gamb01:101,,vitória do Gambia Ports Authority sem placar conhecido (a página diz só quem venceu)
+2000-01-0046,2000/01,Fase única,,10,2001-03-31,,Wallidan,Gamtel,,,,,vit_m,,,,RSSSF,rsssf:gamb01:97,,vitória do Wallidan sem placar conhecido (a página diz só quem venceu)
+2000-01-0047,2000/01,Fase única,,10,2001-04-04,,Gambia Ports Authority,Steve Biko,,,,,vit_m,,,,RSSSF,rsssf:gamb01:101,,vitória do Gambia Ports Authority sem placar conhecido (a página diz só quem venceu)
 2000-01-0048,2000/01,Fase única,,11,2001-04-14,,Bakau United,Starlight Banjul,1,2,,,,,,,RSSSF,rsssf:gamb01:107,,
 2000-01-0049,2000/01,Fase única,,11,2001-04-14,,Gamtel,Gambia Ports Authority,1,1,,,,,,,RSSSF,rsssf:gamb01:108,,
 2000-01-0050,2000/01,Fase única,,11,2001-04-14,,Kaira Silo,Banjul Hawks,0,2,,,,,,,RSSSF,rsssf:gamb01:109,,
 2000-01-0051,2000/01,Fase única,,11,2001-04-15,,Africell,Wallidan,2,2,,,,,,,RSSSF,rsssf:gamb01:111,,
-2000-01-0052,2000/01,Fase única,,12,,,Banjul Hawks,Africell,,,,,wo,,,,RSSSF,rsssf:gamb01:117,,vitória do Banjul Hawks sem placar conhecido (a página diz só quem venceu)
-2000-01-0053,2000/01,Fase única,,12,,,Wallidan,Gambia Ports Authority,,,,,wo,,,,RSSSF,rsssf:gamb01:120,,vitória do Gambia Ports Authority sem placar conhecido (a página diz só quem venceu)
+2000-01-0052,2000/01,Fase única,,12,,,Banjul Hawks,Africell,,,,,vit_m,,,,RSSSF,rsssf:gamb01:117,,vitória do Banjul Hawks sem placar conhecido (a página diz só quem venceu)
+2000-01-0053,2000/01,Fase única,,12,,,Wallidan,Gambia Ports Authority,,,,,vit_v,,,,RSSSF,rsssf:gamb01:120,,vitória do Gambia Ports Authority sem placar conhecido (a página diz só quem venceu)
 2000-01-0054,2000/01,Fase única,,13,2001-04-22,,Africell,Steve Biko,0,2,,,,,,,RSSSF,rsssf:gamb01:123,,
 2000-01-0055,2000/01,Fase única,,13,2001-04-22,,Kaira Silo,Starlight Banjul,0,0,,,,,,,RSSSF,rsssf:gamb01:124,,
 2000-01-0056,2000/01,Fase única,,13,2001-04-22,,Gamtel,Real de Banjul,0,2,,,,,,,RSSSF,rsssf:gamb01:125,,
 2000-01-0057,2000/01,Fase única,,13,2001-04-22,,Bakau United,Wallidan,0,3,,,,,,,RSSSF,rsssf:gamb01:126,,
 2000-01-0058,2000/01,Fase única,,13,2001-04-22,,Gambia Ports Authority,Banjul Hawks,,,,,emp,,,,RSSSF,rsssf:gamb01:127,,empate sem placar conhecido (a página diz só que foi empate)
 2000-01-0059,2000/01,Fase única,,14,,,Starlight Banjul,Gambia Ports Authority,,,,,emp,,,,RSSSF,rsssf:gamb01:145,,empate sem placar conhecido (a página diz só que foi empate)
-2000-01-0060,2000/01,Fase única,,14,,,Africell,Gamtel,,,,,wo,,,,RSSSF,rsssf:gamb01:146,,vitória do Gamtel sem placar conhecido (a página diz só quem venceu)
+2000-01-0060,2000/01,Fase única,,14,,,Africell,Gamtel,,,,,vit_v,,,,RSSSF,rsssf:gamb01:146,,vitória do Gamtel sem placar conhecido (a página diz só quem venceu)
 2000-01-0061,2000/01,Fase única,,14,2001-05-05,,Wallidan,Real de Banjul,1,0,,,,,,,RSSSF,rsssf:gamb01:148,,
 2000-01-0062,2000/01,Fase única,,15,2001-05-05,,Gamtel,Steve Biko,2,1,,,,,,,RSSSF,rsssf:gamb01:151,,
-2000-01-0063,2000/01,Fase única,,15,2001-05-05,,Kaira Silo,Wallidan,,,,,wo,,,,RSSSF,rsssf:gamb01:152,,vitória do Wallidan sem placar conhecido (a página diz só quem venceu)
-2000-01-0064,2000/01,Fase única,,15,2001-05-05,,Gambia Ports Authority,Bakau United,,,,,wo,,,,RSSSF,rsssf:gamb01:153,,vitória do Bakau United sem placar conhecido (a página diz só quem venceu)
+2000-01-0063,2000/01,Fase única,,15,2001-05-05,,Kaira Silo,Wallidan,,,,,vit_v,,,,RSSSF,rsssf:gamb01:152,,vitória do Wallidan sem placar conhecido (a página diz só quem venceu)
+2000-01-0064,2000/01,Fase única,,15,2001-05-05,,Gambia Ports Authority,Bakau United,,,,,vit_v,,,,RSSSF,rsssf:gamb01:153,,vitória do Bakau United sem placar conhecido (a página diz só quem venceu)
 2000-01-0065,2000/01,Fase única,,15,2001-05-05,,Starlight Banjul,Banjul Hawks,0,4,,,,,,,RSSSF,rsssf:gamb01:154,,
 2000-01-0066,2000/01,Fase única,,16,2001-05-12,,Kaira Silo,Gambia Ports Authority,0,2,,,,,,,RSSSF,rsssf:gamb01:159,,
 2000-01-0067,2000/01,Fase única,,16,2001-05-12,,Africell,Bakau United,2,2,,,,,,,RSSSF,rsssf:gamb01:160,,
@@ -417,33 +417,33 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0061,2005,Fase única,,13,2005-04-15,,Bakau United,Banjul Hawks,0,1,,,,,,,RSSSF,rsssf:gamb05:154,,
 2005-0062,2005,Fase única,,13,2005-04-16,,Africell,Gambia Armed Forces,0,3,,,,,,,RSSSF,rsssf:gamb05:156,,
 2005-0063,2005,Fase única,,13,2005-04-16,,Wallidan,Gamtel,1,0,,,,,,,RSSSF,rsssf:gamb05:157,,
-2005-0064,2005,Fase única,,13,2005-04-17,,Kaira Silo,Real de Banjul,,,,,wo,,,,RSSSF,rsssf:gamb05:159,,vitória do Real de Banjul sem placar conhecido (a página diz só quem venceu)
+2005-0064,2005,Fase única,,13,2005-04-17,,Kaira Silo,Real de Banjul,,,,,vit_v,,,,RSSSF,rsssf:gamb05:159,,vitória do Real de Banjul sem placar conhecido (a página diz só quem venceu)
 2005-0065,2005,Fase única,,13,2005-04-17,,Gambia Ports Authority,Steve Biko,1,1,,,,,,,RSSSF,rsssf:gamb05:160,,
 2005-0066,2005,Fase única,,14,2005-04-22,,Wallidan,Africell,2,0,,,,,,,RSSSF,rsssf:gamb05:164,,
 2005-0067,2005,Fase única,,14,2005-04-23,,Steve Biko,Gamtel,0,2,,,,,,,RSSSF,rsssf:gamb05:166,,
 2005-0068,2005,Fase única,,14,2005-04-23,,Real de Banjul,Gambia Armed Forces,0,1,,,,,,,RSSSF,rsssf:gamb05:167,,
 2005-0069,2005,Fase única,,14,2005-04-24,,Banjul Hawks,Kaira Silo,1,0,,,,,,,RSSSF,rsssf:gamb05:169,,
-2005-0070,2005,Fase única,,14,2005-04-24,,Gambia Ports Authority,Bakau United,,,,,wo,,,,RSSSF,rsssf:gamb05:170,,vitória do Gambia Ports Authority sem placar conhecido (a página diz só quem venceu)
+2005-0070,2005,Fase única,,14,2005-04-24,,Gambia Ports Authority,Bakau United,,,,,vit_m,,,,RSSSF,rsssf:gamb05:170,,vitória do Gambia Ports Authority sem placar conhecido (a página diz só quem venceu)
 2005-0071,2005,Fase única,,15,2005-06-03,,Kaira Silo,Gamtel,0,0,,,,,,,RSSSF,rsssf:gamb05:174,,
 2005-0072,2005,Fase única,,15,2005-06-04,,Africell,Gambia Ports Authority,0,2,,,,,,,RSSSF,rsssf:gamb05:176,,
 2005-0073,2005,Fase única,,15,2005-06-04,,Banjul Hawks,Real de Banjul,1,1,,,,,,,RSSSF,rsssf:gamb05:177,,
 2005-0074,2005,Fase única,,15,2005-06-05,,Steve Biko,Wallidan,0,0,,,,,,,RSSSF,rsssf:gamb05:179,,
 2005-0075,2005,Fase única,,15,2005-06-05,,Gambia Armed Forces,Bakau United,0,1,,,,,,,RSSSF,rsssf:gamb05:180,,
 2005-0076,2005,Fase única,,16,2005-06-17,,Gambia Ports Authority,Real de Banjul,,,,,emp,,,,RSSSF,rsssf:gamb05:184,,empate sem placar conhecido (a página diz só que foi empate)
-2005-0077,2005,Fase única,,16,2005-06-18,,Kaira Silo,Gambia Armed Forces,,,,,wo,,,,RSSSF,rsssf:gamb05:186,,vitória do Gambia Armed Forces sem placar conhecido (a página diz só quem venceu)
+2005-0077,2005,Fase única,,16,2005-06-18,,Kaira Silo,Gambia Armed Forces,,,,,vit_v,,,,RSSSF,rsssf:gamb05:186,,vitória do Gambia Armed Forces sem placar conhecido (a página diz só quem venceu)
 2005-0078,2005,Fase única,,16,2005-06-18,,Africell,Steve Biko,2,1,,,,,,,RSSSF,rsssf:gamb05:187,,
 2005-0079,2005,Fase única,,16,2005-06-19,,Gamtel,Bakau United,1,1,,,,,,,RSSSF,rsssf:gamb05:189,,
 2005-0080,2005,Fase única,,16,2005-06-19,,Banjul Hawks,Wallidan,0,1,,,,,,,RSSSF,rsssf:gamb05:190,,
 2005-0081,2005,Fase única,,17,2005-06-24,,Kaira Silo,Bakau United,0,2,,,,,,,RSSSF,rsssf:gamb05:194,,
-2005-0082,2005,Fase única,,17,2005-06-25,,Gamtel,Gambia Ports Authority,,,,,wo,,,,RSSSF,rsssf:gamb05:196,,vitória do Gamtel sem placar conhecido (a página diz só quem venceu)
+2005-0082,2005,Fase única,,17,2005-06-25,,Gamtel,Gambia Ports Authority,,,,,vit_m,,,,RSSSF,rsssf:gamb05:196,,vitória do Gamtel sem placar conhecido (a página diz só quem venceu)
 2005-0083,2005,Fase única,,17,2005-06-25,,Africell,Banjul Hawks,,,,,emp,,,,RSSSF,rsssf:gamb05:197,,empate sem placar conhecido (a página diz só que foi empate)
 2005-0084,2005,Fase única,,17,2005-06-26,,Gambia Armed Forces,Wallidan,1,1,,,,,,,RSSSF,rsssf:gamb05:199,,
 2005-0085,2005,Fase única,,17,2005-06-26,,Real de Banjul,Steve Biko,0,2,,,,,,,RSSSF,rsssf:gamb05:200,,
-2005-0086,2005,Fase única,,18,2005-07-01,,Real de Banjul,Bakau United,,,,,wo,,,,RSSSF,rsssf:gamb05:204,,vitória do Real de Banjul sem placar conhecido (a página diz só quem venceu)
+2005-0086,2005,Fase única,,18,2005-07-01,,Real de Banjul,Bakau United,,,,,vit_m,,,,RSSSF,rsssf:gamb05:204,,vitória do Real de Banjul sem placar conhecido (a página diz só quem venceu)
 2005-0087,2005,Fase única,,18,2005-07-02,,Gamtel,Africell,1,0,,,,,,,RSSSF,rsssf:gamb05:206,,
 2005-0088,2005,Fase única,,18,2005-07-02,,Gambia Ports Authority,Wallidan,0,0,,,,,,,RSSSF,rsssf:gamb05:207,,
 2005-0089,2005,Fase única,,18,2005-07-03,,Gambia Armed Forces,Banjul Hawks,1,2,,,,,,,RSSSF,rsssf:gamb05:209,,
-2005-0090,2005,Fase única,,18,2005-07-03,,Kaira Silo,Steve Biko,,,,,wo,,,,RSSSF,rsssf:gamb05:210,,vitória do Steve Biko sem placar conhecido (a página diz só quem venceu)
+2005-0090,2005,Fase única,,18,2005-07-03,,Kaira Silo,Steve Biko,,,,,vit_v,,,,RSSSF,rsssf:gamb05:210,,vitória do Steve Biko sem placar conhecido (a página diz só quem venceu)
 2006-0001,2006,Fase única,,1,2006-02-01,,Banjul Hawks,Gamtel,3,1,,,,,,,RSSSF,rsssf:gamb06:31,,
 2006-0002,2006,Fase única,,1,2006-02-01,,Gambia Armed Forces,Gambia Ports Authority,0,0,,,,,,,RSSSF,rsssf:gamb06:32,,
 2006-0003,2006,Fase única,,1,2006-02-01,,Real de Banjul,Interior de Serrekunda,1,1,,,,,,,RSSSF,rsssf:gamb06:33,,
@@ -464,16 +464,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0018,2006,Fase única,,4,2006-02-11,,Steve Biko,Gamtel,0,1,,,,,,,RSSSF,rsssf:gamb06:60,,
 2006-0019,2006,Fase única,,4,2006-02-11,,Gambia Ports Authority,Bakau United,0,0,,,,,,,RSSSF,rsssf:gamb06:61,,
 2006-0020,2006,Fase única,,4,2006-02-12,,Banjul Hawks,Samger,0,0,,,,,,,RSSSF,rsssf:gamb06:63,,
-2006-0021,2006,Fase única,,5,2006-02-15,,Bakau United,Wallidan,,,,,wo,,,,RSSSF,rsssf:gamb06:67,,vitória do Bakau United sem placar conhecido (a página diz só quem venceu)
-2006-0022,2006,Fase única,,5,2006-02-15,,Interior de Serrekunda,Samger,,,,,wo,,,,RSSSF,rsssf:gamb06:68,,vitória do Interior de Serrekunda sem placar conhecido (a página diz só quem venceu)
-2006-0023,2006,Fase única,,5,2006-02-15,,Gamtel,Real de Banjul,,,,,wo,,,,RSSSF,rsssf:gamb06:69,,vitória do Gamtel sem placar conhecido (a página diz só quem venceu)
-2006-0024,2006,Fase única,,5,2006-02-16,,Gambia Armed Forces,Steve Biko,,,,,wo,,,,RSSSF,rsssf:gamb06:71,,vitória do Steve Biko sem placar conhecido (a página diz só quem venceu)
+2006-0021,2006,Fase única,,5,2006-02-15,,Bakau United,Wallidan,,,,,vit_m,,,,RSSSF,rsssf:gamb06:67,,vitória do Bakau United sem placar conhecido (a página diz só quem venceu)
+2006-0022,2006,Fase única,,5,2006-02-15,,Interior de Serrekunda,Samger,,,,,vit_m,,,,RSSSF,rsssf:gamb06:68,,vitória do Interior de Serrekunda sem placar conhecido (a página diz só quem venceu)
+2006-0023,2006,Fase única,,5,2006-02-15,,Gamtel,Real de Banjul,,,,,vit_m,,,,RSSSF,rsssf:gamb06:69,,vitória do Gamtel sem placar conhecido (a página diz só quem venceu)
+2006-0024,2006,Fase única,,5,2006-02-16,,Gambia Armed Forces,Steve Biko,,,,,vit_v,,,,RSSSF,rsssf:gamb06:71,,vitória do Steve Biko sem placar conhecido (a página diz só quem venceu)
 2006-0025,2006,Fase única,,5,2006-02-16,,Banjul Hawks,Gambia Ports Authority,1,0,,,,,,,RSSSF,rsssf:gamb06:72,,
 2006-0026,2006,Fase única,,6,2006-02-18,,Banjul Hawks,Gambia Armed Forces,1,1,,,,,,,RSSSF,rsssf:gamb06:76,,also reported 0-0
 2006-0027,2006,Fase única,,6,2006-02-18,,Wallidan,Gamtel,,,,,emp,,,,RSSSF,rsssf:gamb06:77,,empate sem placar conhecido (a página diz só que foi empate)
-2006-0028,2006,Fase única,,6,2006-02-18,,Samger,Gambia Ports Authority,,,,,wo,,,,RSSSF,rsssf:gamb06:78,,vitória do Gambia Ports Authority sem placar conhecido (a página diz só quem venceu)
+2006-0028,2006,Fase única,,6,2006-02-18,,Samger,Gambia Ports Authority,,,,,vit_v,,,,RSSSF,rsssf:gamb06:78,,vitória do Gambia Ports Authority sem placar conhecido (a página diz só quem venceu)
 2006-0029,2006,Fase única,,6,2006-02-19,,Steve Biko,Real de Banjul,0,0,,,,,,,RSSSF,rsssf:gamb06:80,,
-2006-0030,2006,Fase única,,6,2006-02-19,,Interior de Serrekunda,Bakau United,,,,,wo,,,,RSSSF,rsssf:gamb06:81,,vitória do Bakau United sem placar conhecido (a página diz só quem venceu)
+2006-0030,2006,Fase única,,6,2006-02-19,,Interior de Serrekunda,Bakau United,,,,,vit_v,,,,RSSSF,rsssf:gamb06:81,,vitória do Bakau United sem placar conhecido (a página diz só quem venceu)
 2006-0031,2006,Fase única,,7,2006-02-22,,Gambia Armed Forces,Gamtel,1,0,,,,,,,RSSSF,rsssf:gamb06:85,,
 2006-0032,2006,Fase única,,7,2006-02-22,,Bakau United,Samger,0,0,,,,,,,RSSSF,rsssf:gamb06:86,,
 2006-0033,2006,Fase única,,7,2006-02-22,,Real de Banjul,Wallidan,0,1,,,,,,,RSSSF,rsssf:gamb06:87,,
@@ -499,9 +499,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0053,2006,Fase única,,11,2006-03-18,,Gambia Armed Forces,Interior de Serrekunda,2,0,,,,,,,RSSSF,rsssf:gamb06:125,,
 2006-0054,2006,Fase única,,11,2006-03-19,,Wallidan,Banjul Hawks,1,1,,,,,,,RSSSF,rsssf:gamb06:127,,
 2006-0055,2006,Fase única,,11,2006-03-19,,Bakau United,Gamtel,0,1,,,,,,,RSSSF,rsssf:gamb06:128,,
-2006-0056,2006,Fase única,,12,2006-03-25,,Gamtel,Samger,,,,,wo,,,,RSSSF,rsssf:gamb06:132,,vitória do Gamtel sem placar conhecido (a página diz só quem venceu)
+2006-0056,2006,Fase única,,12,2006-03-25,,Gamtel,Samger,,,,,vit_m,,,,RSSSF,rsssf:gamb06:132,,vitória do Gamtel sem placar conhecido (a página diz só quem venceu)
 2006-0057,2006,Fase única,,12,2006-03-25,,Real de Banjul,Banjul Hawks,1,0,,,,,,,RSSSF,rsssf:gamb06:133,,
-2006-0058,2006,Fase única,,12,2006-03-25,,Gambia Ports Authority,Interior de Serrekunda,,,,,wo,,,,RSSSF,rsssf:gamb06:134,,vitória do Gambia Ports Authority sem placar conhecido (a página diz só quem venceu)
+2006-0058,2006,Fase única,,12,2006-03-25,,Gambia Ports Authority,Interior de Serrekunda,,,,,vit_m,,,,RSSSF,rsssf:gamb06:134,,vitória do Gambia Ports Authority sem placar conhecido (a página diz só quem venceu)
 2006-0059,2006,Fase única,,12,2006-03-26,,Bakau United,Gambia Armed Forces,0,0,,,,,,,RSSSF,rsssf:gamb06:136,,
 2006-0060,2006,Fase única,,12,2006-03-26,,Wallidan,Steve Biko,1,2,,,,,,,RSSSF,rsssf:gamb06:137,,
 2006-0061,2006,Fase única,,13,2006-03-29,,Banjul Hawks,Steve Biko,0,0,,,,,,,RSSSF,rsssf:gamb06:141,,
@@ -524,7 +524,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0078,2006,Fase única,,16,2006-04-12,,Gambia Armed Forces,Wallidan,1,1,,,,,,,RSSSF,rsssf:gamb06:171,,
 2006-0079,2006,Fase única,,17,2006-04-16,,Gamtel,Steve Biko,,,,,emp,,,,RSSSF,rsssf:gamb06:179,,empate sem placar conhecido (a página diz só que foi empate)
 2006-0080,2006,Fase única,,17,2006-04-16,,Bakau United,Gambia Ports Authority,0,1,,,,,,,RSSSF,rsssf:gamb06:180,,
-2006-0081,2006,Fase única,,18,,,Steve Biko,Gambia Armed Forces,,,,,wo,,,,RSSSF,rsssf:gamb06:187,,vitória do Steve Biko sem placar conhecido (a página diz só quem venceu)
+2006-0081,2006,Fase única,,18,,,Steve Biko,Gambia Armed Forces,,,,,vit_m,,,,RSSSF,rsssf:gamb06:187,,vitória do Steve Biko sem placar conhecido (a página diz só quem venceu)
 2007-0001,2007,Fase única,,1,2007-03-14,,Real de Banjul,Africell,2,1,,,,,,,RSSSF,rsssf:gamb07:50,,
 2007-0002,2007,Fase única,,1,2007-03-15,,Wallidan,Sea View,0,2,,,,,,,RSSSF,rsssf:gamb07:52,,
 2007-0003,2007,Fase única,,1,2007-03-15,,Steve Biko,Bakau United,0,0,,,,,,,RSSSF,rsssf:gamb07:53,,
@@ -589,21 +589,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0062,2007,Fase única,,13,2007-05-30,,Gambia Ports Authority,Gambia Armed Forces,0,0,,,,,,,RSSSF,rsssf:gamb07:188,,
 2007-0063,2007,Fase única,,13,2007-05-30,,Gamtel,Banjul Hawks,0,2,,,,,,,RSSSF,rsssf:gamb07:189,,
 2007-0064,2007,Fase única,,13,2007-05-31,,Bakau United,Steve Biko,,,,,emp,,,,RSSSF,rsssf:gamb07:191,,empate sem placar conhecido (a página diz só que foi empate)
-2007-0065,2007,Fase única,,13,2007-05-31,,Sea View,Wallidan,,,,,wo,,,,RSSSF,rsssf:gamb07:192,,vitória do Wallidan sem placar conhecido (a página diz só quem venceu); by 1 goal?
-2007-0066,2007,Fase única,,14,2007-06-03,,Steve Biko,Wallidan,,,,,wo,,,,RSSSF,rsssf:gamb07:195,,vitória do Wallidan sem placar conhecido (a página diz só quem venceu); by 1 goal?
+2007-0065,2007,Fase única,,13,2007-05-31,,Sea View,Wallidan,,,,,vit_v,,,,RSSSF,rsssf:gamb07:192,,vitória do Wallidan sem placar conhecido (a página diz só quem venceu); by 1 goal?
+2007-0066,2007,Fase única,,14,2007-06-03,,Steve Biko,Wallidan,,,,,vit_v,,,,RSSSF,rsssf:gamb07:195,,vitória do Wallidan sem placar conhecido (a página diz só quem venceu); by 1 goal?
 2007-0067,2007,Fase única,,14,2007-06-03,,Gambia Ports Authority,Africell,,,,,emp,,,,RSSSF,rsssf:gamb07:196,,empate sem placar conhecido (a página diz só que foi empate)
-2007-0068,2007,Fase única,,14,2007-06-03,,Real de Banjul,Banjul Hawks,,,,,wo,,,,RSSSF,rsssf:gamb07:197,,vitória do Real de Banjul sem placar conhecido (a página diz só quem venceu); by 1 goal?
-2007-0069,2007,Fase única,,14,2007-06-03,,Sea View,Gamtel,,,,,wo,,,,RSSSF,rsssf:gamb07:198,,vitória do Gamtel sem placar conhecido (a página diz só quem venceu); by 1 goal?
+2007-0068,2007,Fase única,,14,2007-06-03,,Real de Banjul,Banjul Hawks,,,,,vit_m,,,,RSSSF,rsssf:gamb07:197,,vitória do Real de Banjul sem placar conhecido (a página diz só quem venceu); by 1 goal?
+2007-0069,2007,Fase única,,14,2007-06-03,,Sea View,Gamtel,,,,,vit_v,,,,RSSSF,rsssf:gamb07:198,,vitória do Gamtel sem placar conhecido (a página diz só quem venceu); by 1 goal?
 2007-0070,2007,Fase única,,14,2007-06-03,,Bakau United,Gambia Armed Forces,,,,,emp,,,,RSSSF,rsssf:gamb07:199,,empate sem placar conhecido (a página diz só que foi empate)
 2007-0071,2007,Fase única,,15,2007-06-06,,Wallidan,Gambia Ports Authority,0,1,,,,,,,RSSSF,rsssf:gamb07:203,,
 2007-0072,2007,Fase única,,15,2007-06-06,,Gambia Armed Forces,Banjul Hawks,1,0,,,,,,,RSSSF,rsssf:gamb07:205,,
 2007-0073,2007,Fase única,,15,2007-06-06,,Africell,Gamtel,0,1,,,,,,,RSSSF,rsssf:gamb07:206,,
-2007-0074,2007,Fase única,,15,2007-06-07,,Sea View,Bakau United,,,,,wo,,,,RSSSF,rsssf:gamb07:208,,vitória do Bakau United sem placar conhecido (a página diz só quem venceu); by 2 goals?
-2007-0075,2007,Fase única,,15,2007-06-07,,Steve Biko,Real de Banjul,,,,,wo,,,,RSSSF,rsssf:gamb07:209,,vitória do Steve Biko sem placar conhecido (a página diz só quem venceu); by 1 goal?
-2007-0076,2007,Fase única,,16,2007-06-09,,Gamtel,Gambia Armed Forces,,,,,wo,,,,RSSSF,rsssf:gamb07:213,,vitória do Gamtel sem placar conhecido (a página diz só quem venceu); by 1 goal
+2007-0074,2007,Fase única,,15,2007-06-07,,Sea View,Bakau United,,,,,vit_v,,,,RSSSF,rsssf:gamb07:208,,vitória do Bakau United sem placar conhecido (a página diz só quem venceu); by 2 goals?
+2007-0075,2007,Fase única,,15,2007-06-07,,Steve Biko,Real de Banjul,,,,,vit_m,,,,RSSSF,rsssf:gamb07:209,,vitória do Steve Biko sem placar conhecido (a página diz só quem venceu); by 1 goal?
+2007-0076,2007,Fase única,,16,2007-06-09,,Gamtel,Gambia Armed Forces,,,,,vit_m,,,,RSSSF,rsssf:gamb07:213,,vitória do Gamtel sem placar conhecido (a página diz só quem venceu); by 1 goal
 2007-0077,2007,Fase única,,16,2007-06-09,,Real de Banjul,Wallidan,,,,,awd,,,,RSSSF,rsssf:gamb07:214,,"pontos para o Real de Banjul (decisão fora de campo), sem placar; awarded to Real; originally 1-1"
 2007-0078,2007,Fase única,,16,2007-06-09,,Gambia Ports Authority,Sea View,0,0,,,,,,,RSSSF,rsssf:gamb07:215,,
-2007-0079,2007,Fase única,,16,2007-06-10,,Bakau United,Africell,,,,,wo,,,,RSSSF,rsssf:gamb07:217,,vitória do Africell sem placar conhecido (a página diz só quem venceu); by 2 goals?
+2007-0079,2007,Fase única,,16,2007-06-10,,Bakau United,Africell,,,,,vit_v,,,,RSSSF,rsssf:gamb07:217,,vitória do Africell sem placar conhecido (a página diz só quem venceu); by 2 goals?
 2007-0080,2007,Fase única,,16,2007-06-10,,Steve Biko,Banjul Hawks,0,2,,,,,,,RSSSF,rsssf:gamb07:218,,
 2007-0081,2007,Fase única,,17,2007-06-13,,Africell,Steve Biko,1,1,,,,,,,RSSSF,rsssf:gamb07:222,,
 2007-0082,2007,Fase única,,17,2007-06-13,,Real de Banjul,Gambia Ports Authority,0,0,,,,,,,RSSSF,rsssf:gamb07:223,,

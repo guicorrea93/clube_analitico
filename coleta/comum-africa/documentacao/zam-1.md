@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 65, de 1962 a 2025/26; 21 sem jogos.
-- **Jogos:** 7523 (7486 com placar); **gols:** 15418; **gols com autor:** 12745 (83%); **cartões:** 0.
-- **Clubes:** 72; **artilheiros:** 20 edições com artilheiro (29 linhas, com empates).
-- **Classificação final:** 65 edições; **tabelas publicadas guardadas para conferência:** 619 linhas.
-- **No banco:** sim; **último commit do pacote:** 882db7c46.
+- **Jogos:** 7522 (7485 com placar); **gols:** 15417; **gols com autor:** 12745 (83%); **cartões:** 0.
+- **Clubes:** 68; **artilheiros:** 17 edições com artilheiro (21 linhas, com empates).
+- **Classificação final:** 65 edições; **tabelas publicadas guardadas para conferência:** 623 linhas.
+- **No banco:** sim; **último commit do pacote:** 1eb8e3459.
 - **Observação da competição:** Campeonato nacional da Zâmbia de 1962 a 2025/26, como a lista de campeões da RSSSF (National Football League, Premier League, Super League): ano civil até 2019, duas metades de 2019/20 em diante. Sem a liga da Rodésia e Niassalândia de 1961 e os campeonatos regionais de antes de 1962.
 
 ## 2. Edições, fontes e regras
@@ -47,9 +47,9 @@ Pontos: como as tabelas da RSSSF contam (Edicao.pontos).
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
 - **Edições em que todas as tabelas fecham com os jogos:** 24.
-- **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 2006.
-- **Edições sem tabela para conferir** (40): 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001.
-- **Edições com menos jogos que o esperado:** 2019/20 (245 de 263).
+- **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 2000, 2001, 2006.
+- **Edições sem tabela para conferir** (38): 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999.
+- **Edições com menos jogos que o esperado:** 2000 (238 de 240), 2001 (237 de 240).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -59,9 +59,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1960s | 8 | 33 | 55% | 0% | 18% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 153 | 99% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 10 | 9 | 78% | 0% | 0% | 0% | 0% | 0% | 7% | 0.0 |
-| 1990s | 10 | 152 | 92% | 0% | 5% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 2400 | 100% | 0% | 90% | 0% | 0% | 0% | 85% | 0.0 |
+| 1980s | 10 | 9 | 56% | 0% | 0% | 0% | 0% | 0% | 7% | 0.0 |
+| 1990s | 10 | 152 | 59% | 0% | 68% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 2399 | 100% | 0% | 100% | 0% | 0% | 0% | 85% | 0.0 |
 | 2010s | 11 | 2932 | 100% | 0% | 100% | 0% | 0% | 0% | 89% | 0.0 |
 | 2020s | 6 | 1844 | 100% | 0% | 100% | 0% | 0% | 0% | 96% | 0.0 |
 
@@ -71,21 +71,24 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Número de clubes:**
 
-- 1962 a 1964: 3 clubes
-- 1965: 2 clubes
-- 1966: 4 clubes
-- 1967 a 1968: 3 clubes
+- 1962: 13 clubes
+- 1963: 10 clubes
+- 1964: 9 clubes
+- 1965: 10 clubes
+- 1966: 12 clubes
+- 1967 a 1968:  clubes
 - 1969: 1 clubes
-- 1970 a 1971: 3 clubes
+- 1970: 3 clubes
+- 1971:  clubes
 - 1972: 14 clubes
-- 1973: 2 clubes
+- 1973:  clubes
 - 1974: 4 clubes
-- 1975: 2 clubes
-- 1976: 3 clubes
+- 1975: 14 clubes
+- 1976:  clubes
 - 1977 a 1978: 1 clubes
-- 1979: 14 clubes
-- 1980 a 1981: 2 clubes
-- 1982: 5 clubes
+- 1979: 16 clubes
+- 1980: 18 clubes
+- 1981 a 1982: 12 clubes
 - 1983: 1 clubes
 - 1984 a 1986: 12 clubes
 - 1987: 14 clubes
@@ -96,17 +99,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1996: 1 clubes
 - 1997: 16 clubes
 - 1998: 15 clubes
-- 1999 a 2000: 16 clubes
-- 2001: 17 clubes
-- 2002 a 2015: 16 clubes
+- 1999 a 2015: 16 clubes
 - 2016: 18 clubes
 - 2017 a 2019: 20 clubes
 - 2019/20 a 2025/26: 18 clubes
 
 **Pontos por vitória:**
 
-- 1962 a 1990: 2
-- 1991 a 2025/26: 3
+- 1962 a 1987: 2
+- 1988 a 2025/26: 3
 
 **Nome oficial:**
 
@@ -137,29 +138,23 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1997: jogos incompletos (só os resultados que a página traz)
 - 1998: sem jogos (só a classificação incompleta)
 - 1999: jogos incompletos (só os resultados que a página traz; a classificação é a última tabela)
-- 2000: jogos incompletos (faltam 2 jogos na página; alguns placares não fecham com a tabela)
-- 2001: jogos incompletos (faltam 3 jogos na página; alguns placares não fecham com a tabela)
-- 2002 a 2018: pontos corridos
+- 2000 a 2018: pontos corridos
 - 2019: pontos corridos + jogos de classificação + mata-mata
-- 2019/20: pontos corridos + fase final
-- 2020/21 a 2025/26: pontos corridos
+- 2019/20 a 2025/26: pontos corridos
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
-- 1981: Primeira fase (liga); Fase final (liga)
-- 1997: Primeira fase (liga); Fase final (liga)
 - 2019: Primeira fase (liga); Jogos de classificação (liga); Final (mata_mata, jogo_unico)
-- 2019/20: Primeira fase (liga); Fase final (liga)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 48 edições
-- lista de campeões da RSSSF: 14 edições
-- calculada com os jogos que a página traz: 3 edições
+- RSSSF: 53 edições
+- lista de campeões da RSSSF: 12 edições
 
 **Observações das edições:**
 
-- 1962: a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos)
+- 1962: a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos); vice City of Lusaka (lista de participantes da RSSSF, zambianfootball.co.zm e Wikipédia en); o "Top of table (Dec 1962)" da RSSSF dá 2º Nchanga Sports e 3º City of Lusaka
+- 1964: 13 clubes começaram a temporada e 9 a terminaram ("13 clubs ... started the season, 9 finished it")
 - 1965: a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos)
 - 1966: a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos)
 - 1968: a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos)
@@ -168,9 +163,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1974: a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos)
 - 1977: a RSSSF só traz o campeão
 - 1978: a RSSSF só traz o campeão
-- 1979: a RSSSF só traz a tabela final
+- 1979: a RSSSF só traz a "Reported Table": tabela relatada (incompleta, 17 a 25 jogos por clube), não a final
 - 1980: a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos)
-- 1981: a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos)
+- 1981: a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos); rebaixado: Roan United ("Relegated: Roan United")
+- 1982: a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos)
 - 1983: a RSSSF só traz o campeão
 - 1984: a RSSSF só traz a tabela final
 - 1985: a RSSSF só traz a tabela final
@@ -185,7 +181,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1994: a RSSSF só traz a tabela final
 - 1995: a RSSSF só traz a tabela final
 - 1996: a RSSSF só traz o campeão (sem página do ano)
-- 1998: a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos)
+- 1998: a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos); segundo outras fontes o Power Dynamos terminou em 2º e o Nkana em 3º; a página não diz por que o Roan United falta na tabela
+- 2000: faltam 2 jogos na página; alguns placares não fecham com a tabela final
+- 2001: faltam 3 jogos na página; alguns placares não fecham com a tabela final
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
@@ -207,27 +205,27 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Edição | Campeão | Vice |
 |---|---|---|
-| 1962 | Roan United | Nchanga Sports |
-| 1963 | Mufulira Wanderers | Mufulira Blackpool |
-| 1964 | City of Lusaka | Bancroft North End |
-| 1965 | Mufulira Wanderers | Broken Hill Warriors |
+| 1962 | Roan United | City of Lusaka |
+| 1963 | Mufulira Wanderers | Roan United |
+| 1964 | City of Lusaka | Roan United |
+| 1965 | Mufulira Wanderers | — |
 | 1966 | Mufulira Wanderers | Nkana |
-| 1967 | Mufulira Wanderers | City of Lusaka |
+| 1967 | Mufulira Wanderers | — |
 | 1968 | Kabwe Warriors | Ndola United |
 | 1969 | Mufulira Wanderers | — |
 | 1970 | Kabwe Warriors | Mufulira Wanderers |
-| 1971 | Kabwe Warriors | Kalulushi Modern Stars |
+| 1971 | Kabwe Warriors | — |
 | 1972 | Kabwe Warriors | Nchanga Rangers |
-| 1973 | Green Buffaloes | Lusaka Tigers |
+| 1973 | Green Buffaloes | — |
 | 1974 | Green Buffaloes | Mufulira Wanderers |
-| 1975 | Green Buffaloes | Mufulira Blackpool |
-| 1976 | Mufulira Wanderers | Kabwe Warriors |
+| 1975 | Green Buffaloes | — |
+| 1976 | Mufulira Wanderers | — |
 | 1977 | Green Buffaloes | — |
 | 1978 | Mufulira Wanderers | — |
 | 1979 | Green Buffaloes | Mufulira Wanderers |
-| 1980 | Nchanga Rangers | Kabwe Warriors |
+| 1980 | Nchanga Rangers | — |
 | 1981 | Green Buffaloes | Nkana |
-| 1982 | Nkana | Kabwe Warriors |
+| 1982 | Nkana | Mufulira Blackpool |
 | 1983 | Nkana | — |
 | 1984 | Power Dynamos | Mufulira Wanderers |
 | 1985 | Nkana | Mufulira Wanderers |
@@ -242,7 +240,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1994 | Power Dynamos | Zamsure |
 | 1995 | Mufulira Wanderers | Power Dynamos |
 | 1996 | Mufulira Wanderers | — |
-| 1997 | Power Dynamos | City Snipers |
+| 1997 | Power Dynamos | Nkana |
 | 1998 | Nchanga Rangers | Kabwe Warriors |
 | 1999 | Nkana | Zamsure |
 | 2000 | Power Dynamos | Nkana |
@@ -273,7 +271,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Power Dynamos | Zesco United |
 | 2025/26 | Power Dynamos | Red Arrows |
 
-**Rebaixados marcados na classificação:** 119 em 33 edições (só onde a tabela publicada marca a queda); quem mais caiu: Forest Rangers (6), Indeni (6), Nkwazi (6), Konkola Blades (5), National Assembly (5).
+**Rebaixados marcados na classificação:** 123 em 34 edições (só onde a tabela publicada marca a queda); quem mais caiu: Konkola Blades (6), Forest Rangers (6), Indeni (6), Kalulushi Modern Stars (5), Nkwazi (5).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -294,20 +292,39 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/zam-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 2)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 3)
 
 - **zamb00 · 35:** «[Mar 11, ppd to Apr 21]» → «[Apr 21, ppd from Mar 11]»: rodada 1 adiada de 11/03 para 21/04
 - **zamb00 · 52:** «[Mar 13, ppd to May 6]» → «[May 6, ppd from Mar 13]»: rodada 2 adiada de 13/03 para 06/05
+- **zamb97 · 62:** «Final Round» → «Round 30»: a rodada final ("Final Round") da liga de 16 clubes é a 30ª
 
-### Tabelas da página que não são da edição (`TABELAS_FORA`, 3)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 13)
+
+- **1981 · zamb81:18:** [data = None, nota = rodada final ("Final Round"), sem data na página] jogo da rodada final ("Final Round"), sem data na página: não herda o 02/08 do jogo de cima (ZAM1-009)
+- **1981 · zamb81:19:** [data = None, nota = rodada final ("Final Round"), sem data na página] jogo da rodada final ("Final Round"), sem data na página: não herda o 02/08 do jogo de cima (ZAM1-009)
+- **2000 · zamb00:104:** [descartado] linha repetida na rodada 5 ("Green Buffaloes 1-0 Nchanga Ranches", o mesmo jogo da linha 101): fica de fora (ZAM1-011)
+- **2017 · zamb2017:913:** [data = 2017-12-02, nota = data do Soccerway (a RSSSF não dá a data da rodada 38)] rodada 38 sem data na RSSSF: data do Soccerway (02/12/2017, mesmos placares; ZAM1-021)
+- **2017 · zamb2017:915:** [data = 2017-12-02, nota = data do Soccerway (a RSSSF não dá a data da rodada 38)] rodada 38 sem data na RSSSF: data do Soccerway (02/12/2017, mesmos placares; ZAM1-021)
+- **2017 · zamb2017:917:** [data = 2017-12-02, nota = data do Soccerway (a RSSSF não dá a data da rodada 38)] rodada 38 sem data na RSSSF: data do Soccerway (02/12/2017, mesmos placares; ZAM1-021)
+- **2017 · zamb2017:919:** [data = 2017-12-02, nota = data do Soccerway (a RSSSF não dá a data da rodada 38)] rodada 38 sem data na RSSSF: data do Soccerway (02/12/2017, mesmos placares; ZAM1-021)
+- **2017 · zamb2017:921:** [data = 2017-12-02, nota = data do Soccerway (a RSSSF não dá a data da rodada 38)] rodada 38 sem data na RSSSF: data do Soccerway (02/12/2017, mesmos placares; ZAM1-021)
+- **2017 · zamb2017:924:** [data = 2017-12-02, nota = data do Soccerway (a RSSSF não dá a data da rodada 38)] rodada 38 sem data na RSSSF: data do Soccerway (02/12/2017, mesmos placares; ZAM1-021)
+- **2017 · zamb2017:926:** [data = 2017-12-02, nota = data do Soccerway (a RSSSF não dá a data da rodada 38)] rodada 38 sem data na RSSSF: data do Soccerway (02/12/2017, mesmos placares; ZAM1-021)
+- **2017 · zamb2017:928:** [data = 2017-12-02, nota = data do Soccerway (a RSSSF não dá a data da rodada 38)] rodada 38 sem data na RSSSF: data do Soccerway (02/12/2017, mesmos placares; ZAM1-021)
+- **2017 · zamb2017:930:** [data = 2017-12-02, nota = data do Soccerway (a RSSSF não dá a data da rodada 38)] rodada 38 sem data na RSSSF: data do Soccerway (02/12/2017, mesmos placares; ZAM1-021)
+- **2017 · zamb2017:932:** [data = 2017-12-02, nota = data do Soccerway (a RSSSF não dá a data da rodada 38)] rodada 38 sem data na RSSSF: data do Soccerway (02/12/2017, mesmos placares; ZAM1-021)
+
+### Tabelas da página que não são da edição (`TABELAS_FORA`, 2)
 
 - **1999 · zamb99:103:** tabela do meio da temporada (depois da rodada 18)
 - **1999 · zamb99:233:** tabela do meio da temporada ("Table around this stage")
-- **1999 · zamb99:236:** tabela do meio da temporada ("Table around this stage", continuação)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 1)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 4)
 
 - **2006:** Nkwazi não fecha com a tabela por um gol (27-36 x 28-37); sem terceira fonte (o ogol não tem a liga), os placares ficam os da página
+- **2000:** a tabela final é conferida com os jogos (ZAM1-028): faltam 2 jogos na página (Roan United, Railway Express, Indeni e Lusaka Tigers com 29) e os outros clubes não fecham por placares; a própria página nota "[1 more goal scored than conceded]" na tabela. Sem terceira fonte (o ogol não tem a liga; o Soccerway começa em 2006), ficam os jogos e a tabela da página; a classificação é a tabela
+- **2001:** a tabela final é conferida com os jogos (ZAM1-028): faltam 3 jogos na página (Nkana, Nchanga Rangers, Power Dynamos, Konkola Blades, Zamsure e Ndola United com 29) e os outros clubes não fecham por placares; a própria página nota "1 more loss than win; odd number of draws; 5 more goals scored than conceded" e que os pontos dados e tirados não estão claros. Sem terceira fonte, ficam os jogos e a tabela da página; a classificação é a tabela
+- **2013:** a tabela da RSSSF põe o Red Arrows (47 pontos) em 4º e o Zanaco (49) em 5º, sem nota que explique; sem terceira fonte (a classificação do Soccerway é montada no navegador), fica a ordem da página (ZAM1-025)
 
 ### Identidade dos clubes
 
@@ -325,8 +342,17 @@ Identidade dos clubes da Zâmbia: cada grafia de cada fonte (RSSSF, Wikipédia) 
   (a lista da RSSSF: "Nkana FC [includes Nkana Red Devils]"); Green Buffaloes = Zambia Army ("[includes Zambia Army]");
   Profund Warriors = Profound Warriors; Railway Express = Rail Express; Green Eagles de Kabwe (2008) e de Choma (2011 em
   diante) = Green Eagles; Kabwe Youth Academy = Kabwe Youth Soccer Academy; FC MUZA = MUZA;
-- ficaram separados (sem fonte que os junte): City of Lusaka e Lusaka City Council; Chibuluma Modern Stars e Kalulushi
-  Modern Stars; Circuit Chiefs (1994) e Circuit City (2019); Prison Leopards, Nakambala Leopards e FC Leopards.
+- trocas de nome juntadas pela decisão D-106 (ZAM1-D1, opção A, 16/12; o nome da época vai no nomes_fonte como
+  "epoca:", importar.EPOCAS): Broken Hill Warriors (até 1965) = Kabwe Warriors (zamb65 "later renamed Kabwe Warriors");
+  Bancroft North End (até 1964) = Konkola Blades (zambianfootball.co.zm "now called Konkola Blades"); Profund Warriors
+  (até 2011) = NAPSA Stars (zamb2012 "Profund Warriors were renamed NAPSA Stars"); FC Leopards (2025/26) = Prison
+  Leopards (zamb2026 "Prison Leopards were renamed FC Leopards"); Chibuluma Modern Stars (2001) = Kalulushi Modern Stars
+  (zamb01 "new name for Kalulushi Modern Stars"); Lusaka Celtic (até 2006) = Kafue Celtic (zamb2010 "Lusaka Celtic
+  moved to Kafue and were renamed Kafue Celtic");
+- separados pela mesma decisão (os dois na mesma temporada): Ndola FC (1962, clube "só de brancos") e Ndola United; Nkwiza
+  (Kitwe, 2000) e Nkwazi (Lusaka, da polícia: "Relegated: ... Nkwazi" e "Promoted: ... Nkhwiza (Kitwe)" em zamb99);
+- ficaram separados (sem fonte que os junte): City of Lusaka e Lusaka City Council; Circuit Chiefs (1994) e Circuit City
+  (2019); Prison Leopards e Nakambala Leopards.
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale. O ano é o
 ano_inicio da temporada.
@@ -345,8 +371,9 @@ ano_inicio da temporada.
 - 1962 a 1998 (fora 1972): poucos jogos ("Known results"), só a tabela final (1979, 1984, 1985, 1987, 1991, 1993 a 1995) ou só a ordem dos primeiros; 1992 e 1996 sem página (só o campeão). Fonte que resolveria: o Times of Zambia e o Zambia Daily Mail, ou o arquivo da FAZ.
 - 1972, 1999, 2000 e 2001: jogos incompletos (1999 com muitos jogos sem resultado; a classificação é a "Last Table Known"). 2006: o Nkwazi não fecha com a tabela por um gol.
 - Mando repetido na própria página em 1972 e 1999 (a página lista assim; não muda a tabela).
-- Autores dos gols em boa parte dos jogos de 2000 em diante; cartões, nenhum. A lista da RSSSF não tem vice (sai da tabela). O ogol não tem a liga; a Wikipédia en dá os campeões por clube (65 de 65 iguais).
+- Autores dos gols em boa parte dos jogos de 2000 em diante; cartões, nenhum. A lista da RSSSF não tem vice: sai da tabela e, nas edições antigas sem tabela, só onde a página dá o 2º (ZAM1-001). O ogol não tem a liga; a Wikipédia en dá os campeões por clube (65 de 65 iguais).
 - Identidade a conferir: Nkana = Nkana Red Devils = Rhokana United; Green Buffaloes = Zambia Army; City of Lusaka e Lusaka City Council separados; o "Dynamos" de 1993 é o Power Dynamos (o Lusaka Dynamos subiu para 1994).
+- Revisão de 24/12 (ZAM1-001 a 028): feita. Ficam: 2000 e 2001 conferidas com a Final Table, com 16 e 15 linhas divergentes (faltam 2 e 3 jogos na página e há placares que não fecham; a página avisa); 2013 com a ordem da RSSSF (Red Arrows, 47, acima do Zanaco, 49), com nota.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/zam-1.md`):
 
@@ -385,15 +412,15 @@ Código em `coleta/zam-1/`:
 | Arquivo | O que faz |
 |---|---|
 | `autores.py` | Autores dos gols como a RSSSF escreve -> lista de gols por lado. |
-| `baixar_rsssf.py` | Baixa as páginas da RSSSF do campeonato nacional da Líbia para data/coleta/zam-1/rsssf/: a lista de campeões |
-| `baixar_wikipedia.py` | Baixa da Wikipédia em inglês (wikitexto, pela API) o artigo da liga ("Libyan Premier League") e o de cada temporada |
+| `baixar_rsssf.py` | Baixa as páginas da RSSSF do campeonato nacional da Zâmbia para data/coleta/zam-1/rsssf/: a lista de campeões |
+| `baixar_wikipedia.py` | Baixa da Wikipédia em inglês (wikitexto, pela API) o artigo da liga ("Zambia Super League") e o de cada temporada |
 | `clubes_zam.py` | Identidade dos clubes da Zâmbia: cada grafia de cada fonte (RSSSF, Wikipédia) -> um nome de exibição. |
 | `conferir.py` | Conferência de cada edição: nomes reconhecidos e soma dos jogos x tabelas publicadas pela RSSSF. |
 | `edicoes.py` | Edições do campeonato nacional da Zâmbia (zam-1): de 1962 a 2025/26, como a lista de campeões da RSSSF. |
 | `explicacoes.py` | Correções e explicações da coleta da 1ª divisão da Zâmbia, edição a edição (entram no relatório). |
 | `importar.py` | Junta as fontes do campeonato nacional da Zâmbia e grava o pacote em data/coleta/zam-1/pacote/ e o relatório em |
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/zam-1/rsssf/) com o leitor comum (rsssf_africa), |
-| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
+| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN). Na Zâmbia nem o ogol nem a |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/zam-1/wikipedia/en_<temporada>.txt). A |
 

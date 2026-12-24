@@ -63,7 +63,9 @@ CORRIGE: dict[tuple[str, str], dict] = {
     ("2010/11", "ogol:1277662"): _c2011("Wadi Degla 1-1 Al-Mokawloon Al-Arab", "1-1", "Wadi Degla", "Misr Lel Makkasa"),
     ("2010/11", "ogol:1277660"): _c2011("El-Entag El-Harby 1-1 Misr Lel Makkasa", "1-1", "El-Entag El-Harby", "Al-Mokawloon Al-Arab"),
     # 2000/01: a página põe o mesmo mandante na ida e na volta; o ogol e o transfermarkt dão a ida com o mando invertido
-    # (EGY1-008, reconferência de 10/12). O Al-Ittihad x Sohag fica: o ogol não tem o jogo (ver EXPLICACOES)
+    # (EGY1-008, reconferência de 10/12). O Al-Ittihad x Sohag: o ogol não tem o jogo, mas o transfermarkt guardado pela
+    # revisão (data/cache/revisao/AFA/tm_EGY1_2000.html, rodada 3) dá o Sohag em casa, e a página põe o Al-Ittihad em casa
+    # nos dois turnos (impossível em turno e returno)
     ("2000/01", "egy01:36"): {"m": "El-Qanah", "v": "Al-Mokawloon Al-Arab", "gm": 0, "gv": 1,
                               "nota": "a RSSSF dá Al-Mokawloon Al-Arab 1-0 El-Qanah (o mesmo mando da volta, 24/12)",
                               "motivo": "mando invertido: o ogol (El Qanah 0-1 El Mokawloon, 15/09/2000) e o transfermarkt "
@@ -72,6 +74,18 @@ CORRIGE: dict[tuple[str, str], dict] = {
                               "nota": "a RSSSF dá Al-Masry 1-0 Dina Farms (o mesmo mando da volta, 18/01/2001)",
                               "motivo": "mando invertido: o ogol (Dina Farms 0-1 Al-Masry, 27/09/2000) e o transfermarkt dão "
                                         "o Dina Farms em casa na ida (EGY1-008)"},
+    ("2000/01", "egy01:69"): {"m": "Sohag", "v": "Al-Ittihad de Alexandria", "gm": 0, "gv": 1,
+                              "nota": "a RSSSF dá Al-Ittihad de Alexandria 1-0 Sohag (o mesmo mando da volta, 3-1 em "
+                                      "18/01/2001)",
+                              "motivo": "mando invertido: o transfermarkt (rodada 3: 'SH Sohag 0:1 Ittihad Alex', 27/09/2000, "
+                                        "no mesmo bloco de 'Dina Farms 0:1 El Masry') dá o Sohag em casa na ida; a página "
+                                        "põe o Al-Ittihad em casa nos dois turnos (EGY1-008)"},
+    # 2018/19: o último jogo da rodada 34 ("[Jul 28] Ahly 1-0 Zamalek", depois de "[Jun 3]") é de 2019; o acerto de ano pela
+    # janela o punha em 2018-07-28, antes da 1ª rodada (2018-07-31) (EGY1-001, reconferência de 16/12)
+    ("2018/19", "egy2019:599"): {"data": "2019-07-28",
+                                 "motivo": "Al-Ahly 1-0 Zamalek da rodada 34 é de 28/07/2019 (a página: 'Round 34 ... [Jun 3] "
+                                           "... [Jul 28] Ahly 1-0 Zamalek'); o acerto de ano pela janela dava 2018-07-28, "
+                                           "antes da 1ª rodada (EGY1-001)"},
     ("1948/49", "egy49:43"): {"data": None, "motivo": "desempate do 2º lugar sem data na página (a data lida era a da "
                                                       "rodada de cima)"},
     ("2023/24", "egy2024:479"): {"descartar": True, "motivo": "Pyramids x Smouha (28/6/2025) foi interrompido aos 50' com 1-1 "
@@ -95,9 +109,9 @@ CORRIGE: dict[tuple[str, str], dict] = {
 }
 TABELAS_FORA: dict[tuple[str, str], str] = {}
 EXPLICACOES: dict[str, list[str]] = {
-    "2000/01": ["Al-Ittihad de Alexandria x Sohag: a página põe o Al-Ittihad em casa na ida (1-0, 28/09) e na volta (3-1, "
-                "18/01); a revisão de 10/12 diz que o transfermarkt dá a ida com o mando invertido, mas o ogol não tem os "
-                "jogos do Sohag e o transfermarkt não abriu aqui: o mando fica o da página (EGY1-008)"],
+    "2000/01": ["três jogos da ida em que a página repete o mandante da volta (Al-Mokawloon x El-Qanah, Al-Masry x Dina "
+                "Farms, Al-Ittihad de Alexandria x Sohag) entram com o mando invertido: o transfermarkt (e o ogol, nos dois "
+                "primeiros) dá o outro clube em casa; o placar da RSSSF fica na observação (EGY1-008)"],
     "1992/93": ["a tabela da RSSSF dá 26 jogos a El-Merreikh e El-Minya, com uma derrota a mais para cada um (e 5 gols "
                 "sofridos a mais para o Merreikh); o ogol e a tabela da Wikipédia dão 25 jogos aos dois. O jogo entre eles "
                 "não aparece em nenhuma fonte de jogos (provavelmente decidido fora de campo, com derrota para os dois). A "

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 6069 (6038 com placar); **gols:** 12631; **gols com autor:** 295 (2%); **cartões:** 0.
 - **Clubes:** 137; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 65 edições; **tabelas publicadas guardadas para conferência:** 1069 linhas.
-- **No banco:** sim; **último commit do pacote:** 1127f788c.
+- **No banco:** sim; **último commit do pacote:** 1eb8e3459.
 - **Observação da competição:** 1ª divisão ganesa (hoje Ghana Premier League) de 1958 a 2025/26, como a lista de campeões da RSSSF, sem o campeonato não oficial de 1956 e sem a competição especial de 2019 (não foi liga). 2018 e 2019/20 abandonados, sem campeão. Pontos 2-1-0 (vitória, empate, derrota) até 1993/94 (fora 1989/90) e 3-1-0 desde 1994/95.
 
 ## 2. Edições, fontes e regras
@@ -326,7 +326,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/gha-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 8)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 10)
 
 - **ghahist · 279:** «27  11  7 10» → «27  11  7  9»: Venomous Vipers: 11+7+10 não dá 27 jogos; 29 pontos = 11 vitórias e 7 empates, logo 9 derrotas
 - **ghahist · 493:** «38  17  5 15» → «38  17  5 16»: Bofoakwa: 17+5+15 não dá 38 jogos; 39 pontos = 17 vitórias e 5 empates, logo 16 derrotas
@@ -336,6 +336,8 @@ Registradas em `coleta/gha-1/explicacoes.py`; cada uma também aparece no relat�
 - **ghahist · 717:** «22  15  2  2» → «22  15  5  2»: Asante Kotoko: 15+2+2 não dá 22 jogos; 35 pontos e 15 vitórias dão 5 empates
 - **gha09 · 54:** «30 10 10 13» → «30 10  7 13»: AshantiGold: 10+10+13 não dá 30 jogos; 37 pontos e 10 vitórias dão 7 empates
 - **gha09 · 418:** «30 10 10 13» → «30 10  7 13»: AshantiGold (a tabela repetida no fim da página): o mesmo erro
+- **gha04 · 316:** «Accra;» → «Accra; att: 40,000]»: cabeçalho do jogo do título partido em duas linhas: a 2ª linha (o público) vem para a 1ª, que fecha o colchete; assim a data (3/4/2005) é lida
+- **gha04 · 317:** «att: 40,000]» → «»: a continuação do cabeçalho do jogo do título, que foi para a linha de cima
 
 ### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 18)
 
@@ -408,6 +410,7 @@ ano_inicio da temporada.
 - Rebaixamento marcado onde a tabela ou a nota diz; em vários anos dos 1960 e 1970 a lista não diz.
 - Autores dos gols quase nenhum; artilheiros e cartões, nenhum.
 - Identidade a conferir: Ashanti Gold = Goldfields; Ebusua Dwarfs = Mysterious Dwarfs; Swedru All Blacks = Gamba All Blacks; Wa All Stars = All Stars (2007-2011); Holy Stars de Techiman (1986) x Basake Holy Stars (2024/25).
+- Revisão de 24/12: RC5-085 e RC5-121 feitos (datas de 2004/05). Fica: na final de 2004/05 o texto dos gols traz o começo da escalação, e o gol de Prince Tagoe não entra com autor.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/gha-1.md`):
 

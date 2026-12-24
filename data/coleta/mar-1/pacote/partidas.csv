@@ -7,12 +7,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1916-17-0006,1916/17,Primeira fase,,,1917-01-07,,Sporting Club de Rabat,Union Athlétique de Kénitra,2,2,,,,,,,RSSSF,rsssf:maro1917:29,,
 1916-17-0007,1916/17,Primeira fase,,,1917-01-21,,Sporting Club de Rabat,Rabat FC,2,3,,,,,,,RSSSF,rsssf:maro1917:31,,
 1916-17-0008,1916/17,Primeira fase,,,1917-01-28,,CA Marocain,US Marocaine,0,3,,,,,,,RSSSF,rsssf:maro1917:33,,
-1916-17-0009,1916/17,Final,,,1917-04-25,,US Marocaine,Rabat FC,,,,,wo,,,,RSSSF,rsssf:maro1917:44,,vitória do US Marocaine sem placar conhecido (a página diz só quem venceu)
-1922-23-0001,1922/23,Semifinal,,,1923-03-11,,Racing Casablanca,AS Marrakech,,,,,wo,,,,RSSSF,rsssf:maro23:28,,vitória do Racing Casablanca sem placar conhecido (a página diz só quem venceu)
-1922-23-0002,1922/23,Semifinal,,,1923-03-11,,Olympique Marocain,Meknès Sports,,,,,wo,,,,RSSSF,rsssf:maro23:29,,vitória do Olympique Marocain sem placar conhecido (a página diz só quem venceu)
+1916-17-0009,1916/17,Final,,,1917-04-25,,US Marocaine,Rabat FC,,,,,vit_m,,,,RSSSF,rsssf:maro1917:44,,vitória do US Marocaine sem placar conhecido (a página diz só quem venceu)
+1922-23-0001,1922/23,Semifinal,,,1923-03-11,,Racing Casablanca,AS Marrakech,,,,,vit_m,,,,RSSSF,rsssf:maro23:28,,vitória do Racing Casablanca sem placar conhecido (a página diz só quem venceu)
+1922-23-0002,1922/23,Semifinal,,,1923-03-11,,Olympique Marocain,Meknès Sports,,,,,vit_m,,,,RSSSF,rsssf:maro23:29,,vitória do Olympique Marocain sem placar conhecido (a página diz só quem venceu)
 1922-23-0003,1922/23,Final,,,1923-03-25,,Olympique Marocain,Racing Casablanca,2,1,,,,,,,RSSSF,rsssf:maro23:32,,
 1924-25-0001,1924/25,Final,,,1925-04-19,,US Fès,Olympique Marocain,3,0,,,,,,,RSSSF,rsssf:maro25:28,,
-1928-29-0001,1928/29,Final,,,,,USA Casablanca,Racing Casablanca,,,,,wo,,,,RSSSF,rsssf:maro29:16,,vitória do USA Casablanca sem placar conhecido (a página diz só quem venceu)
+1928-29-0001,1928/29,Final,,,,,USA Casablanca,Racing Casablanca,,,,,vit_m,,,,RSSSF,rsssf:maro29:16,,vitória do USA Casablanca sem placar conhecido (a página diz só quem venceu)
 1929-30-0001,1929/30,Primeira fase,,7,1929-11-17,,Racing Casablanca,Olympique Marocain,1,0,,,,,,,RSSSF,rsssf:maro30:21,,
 1929-30-0002,1929/30,Primeira fase,,7,1929-11-17,,USA Casablanca,ASPTT Rabat,5,1,,,,,,,RSSSF,rsssf:maro30:22,,
 1929-30-0003,1929/30,Primeira fase,,7,1929-11-17,,Stade Marocain,US Marocaine,2,1,,,,,,,RSSSF,rsssf:maro30:23,,
@@ -23,14 +23,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1929-30-0008,1929/30,Quartas de final,,7,1930-03-02,,Olympique Marocain,US Fès,1,0,,,,,,,RSSSF,rsssf:maro30:48,,aet
 1929-30-0009,1929/30,Semifinal,,7,1930-03-16,,USA Casablanca,Olympique Marocain,2,3,,,,,,,RSSSF,rsssf:maro30:54,,
 1929-30-0010,1929/30,Semifinal,,7,1930-03-16,,Stade Marocain,Racing Casablanca,1,0,,,,,,,RSSSF,rsssf:maro30:55,,
-1929-30-0011,1929/30,Final,,7,1930-03-09,,Stade Marocain,ASPTT Fès,,,,,wo,,,,RSSSF,rsssf:maro30:51,,vitória do Stade Marocain sem placar conhecido (a página diz só quem venceu)
+1929-30-0011,1929/30,Final,,7,1930-03-09,,Stade Marocain,ASPTT Fès,,,,,vit_m,,,,RSSSF,rsssf:maro30:51,,vitória do Stade Marocain sem placar conhecido (a página diz só quem venceu)
 1929-30-0012,1929/30,Final,,7,1930-03-23,,Olympique Marocain,Stade Marocain,3,1,,,,,,,RSSSF,rsssf:maro30:58,,
 1930-31-0001,1930/31,Quartas de final,,,1931-05-03,,US Marocaine,ASPTT Fès,2,0,,,,,,,RSSSF,rsssf:maro31:16,,
 1930-31-0002,1930/31,Quartas de final,,,1931-05-03,,US Fès,USA Casablanca,6,2,,,,,,,RSSSF,rsssf:maro31:17,,
 1930-31-0003,1930/31,Quartas de final,,,1931-05-03,,US Safi,Stade Marocain,0,4,,,,,,,RSSSF,rsssf:maro31:18,,
 1930-31-0004,1930/31,Final,,,1931-05-17,,Stade Marocain,US Marocaine,1,1,,,,,,,RSSSF,rsssf:maro31:25,,aet
 1930-31-0005,1930/31,Final,,,1931-05-24,,US Marocaine,Stade Marocain,2,2,,,,,,,RSSSF,rsssf:maro31:28,,aet
-1930-31-0006,1930/31,Final,,,,,Stade Marocain,US Marocaine,,,,,wo,,,,RSSSF,rsssf:maro31:31,,vitória do Stade Marocain sem placar conhecido (a página diz só quem venceu)
+1930-31-0006,1930/31,Final,,,,,Stade Marocain,US Marocaine,,,,,vit_m,,,,RSSSF,rsssf:maro31:31,,vitória do Stade Marocain sem placar conhecido (a página diz só quem venceu)
 1931-32-0001,1931/32,Primeira fase,,,1931-11-15,,Roches Noires,Cheminots Casablanca,5,3,,,,,,,RSSSF,rsssf:maro32:26,,
 1931-32-0002,1931/32,Primeira fase,,,1931-11-15,,ASPTT Casablanca,Olympique Marocain,1,0,,,,,,,RSSSF,rsssf:maro32:27,,
 1931-32-0003,1931/32,Primeira fase,,,1932-01-17,,Moghreb Tanger,Olympique Marocain,,,,,abd,,,,RSSSF,rsssf:maro32:30,,abandonado ou suspenso; não vale na tabela
@@ -91,10 +91,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1933-34-0018,1933/34,Fase única,,5,1933-10-19,,ASPTT Casablanca,Olympique Marocain,3,0,,,,,,,RSSSF,rsssf:maro34:41,,
 1933-34-0019,1933/34,Fase única,,5,1933-10-19,,US Marocaine,Roches Noires,5,2,,,,,,,RSSSF,rsssf:maro34:42,,
 1933-34-0020,1933/34,Fase única,,5,1933-10-19,,Stade Marocain,SA Marrakech,2,1,,,,,,,RSSSF,rsssf:maro34:43,,
-1933-34-0021,1933/34,Fase única,,6,,,Olympique Marocain,US Marocaine,,,,,wo,,,,RSSSF,rsssf:maro34:46,,vitória do US Marocaine sem placar conhecido (a página diz só quem venceu)
+1933-34-0021,1933/34,Fase única,,6,,,Olympique Marocain,US Marocaine,,,,,vit_v,,,,RSSSF,rsssf:maro34:46,,vitória do US Marocaine sem placar conhecido (a página diz só quem venceu)
 1933-34-0022,1933/34,Fase única,,6,,,ASPTT Casablanca,Roches Noires,,,,,emp,,,,RSSSF,rsssf:maro34:47,,empate sem placar conhecido (a página diz só que foi empate)
 1933-34-0023,1933/34,Fase única,,6,,,SA Marrakech,Racing Casablanca,,,,,emp,,,,RSSSF,rsssf:maro34:48,,empate sem placar conhecido (a página diz só que foi empate)
-1933-34-0024,1933/34,Fase única,,6,,,USA Casablanca,Stade Marocain,,,,,wo,,,,RSSSF,rsssf:maro34:49,,vitória do Stade Marocain sem placar conhecido (a página diz só quem venceu)
+1933-34-0024,1933/34,Fase única,,6,,,USA Casablanca,Stade Marocain,,,,,vit_v,,,,RSSSF,rsssf:maro34:49,,vitória do Stade Marocain sem placar conhecido (a página diz só quem venceu)
 1933-34-0025,1933/34,Fase única,,7,1933-12-10,,ASPTT Casablanca,US Marocaine,0,6,,,,,,,RSSSF,rsssf:maro34:52,,
 1933-34-0026,1933/34,Fase única,,7,1933-12-10,,Stade Marocain,Racing Casablanca,3,1,,,,,,,RSSSF,rsssf:maro34:53,,
 1933-34-0027,1933/34,Fase única,,7,1933-12-10,,Olympique Marocain,Roches Noires,3,2,,,,,,,RSSSF,rsssf:maro34:54,,
@@ -118,7 +118,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1933-34-0045,1933/34,Fase única,,12,1934-02-25,,SA Marrakech,Stade Marocain,4,0,,,,,,,RSSSF,rsssf:maro34:85,,
 1933-34-0046,1933/34,Fase única,,12,1934-02-25,,USA Casablanca,Racing Casablanca,1,4,,,,,,,RSSSF,rsssf:maro34:86,,
 1933-34-0047,1933/34,Fase única,,12,1934-04-01,,Olympique Marocain,ASPTT Casablanca,1,2,,,,,,,RSSSF,rsssf:maro34:88,,
-1933-34-0048,1933/34,Fase única,,12,,,Roches Noires,US Marocaine,,,,,wo,,,,RSSSF,rsssf:maro34:90,,vitória do Roches Noires sem placar conhecido (a página diz só quem venceu)
+1933-34-0048,1933/34,Fase única,,12,,,Roches Noires,US Marocaine,,,,,vit_m,,,,RSSSF,rsssf:maro34:90,,vitória do Roches Noires sem placar conhecido (a página diz só quem venceu)
 1933-34-0049,1933/34,Fase única,,13,1934-03-11,,US Marocaine,Olympique Marocain,1,4,,,,,,,RSSSF,rsssf:maro34:93,,
 1933-34-0050,1933/34,Fase única,,13,1934-03-11,,Roches Noires,ASPTT Casablanca,0,5,,,,,,,RSSSF,rsssf:maro34:94,,
 1933-34-0051,1933/34,Fase única,,13,1934-03-11,,Racing Casablanca,SA Marrakech,2,2,,,,,,,RSSSF,rsssf:maro34:95,,
@@ -149,7 +149,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1934-35-0013,1934/35,Fase única,,4,1934-11-25,,ASPTT Casablanca,Roches Noires,4,1,,,,,,,RSSSF,rsssf:maro35:34,,
 1934-35-0014,1934/35,Fase única,,4,1934-11-25,,Racing Casablanca,Olympique Marocain,1,1,,,,,,,RSSSF,rsssf:maro35:35,,
 1934-35-0015,1934/35,Fase única,,4,1934-11-25,,Stade Marocain,US Marocaine,2,5,,,,,,,RSSSF,rsssf:maro35:36,,
-1934-35-0016,1934/35,Fase única,,4,1934-11-25,,SA Marrakech,AS Tanger-Fès,,,,,wo,,,,RSSSF,rsssf:maro35:37,,vitória do SA Marrakech sem placar conhecido (a página diz só quem venceu)
+1934-35-0016,1934/35,Fase única,,4,1934-11-25,,SA Marrakech,AS Tanger-Fès,,,,,vit_m,,,,RSSSF,rsssf:maro35:37,,vitória do SA Marrakech sem placar conhecido (a página diz só quem venceu)
 1934-35-0017,1934/35,Fase única,,5,1934-12-09,,ASPTT Casablanca,Olympique Marocain,1,0,,,,,,,RSSSF,rsssf:maro35:40,,
 1934-35-0018,1934/35,Fase única,,5,1934-12-09,,Racing Casablanca,Roches Noires,1,3,,,,,,,RSSSF,rsssf:maro35:41,,
 1934-35-0019,1934/35,Fase única,,5,1934-12-09,,Stade Marocain,SA Marrakech,2,2,,,,,,,RSSSF,rsssf:maro35:42,,
@@ -747,7 +747,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1946-47-0109,1946/47,Primeira fase,,16,1947-05-04,,AS Rabat,Roches Noires,4,1,,,,,,,RSSSF,rsssf:maro47:156,,
 1946-47-0110,1946/47,Primeira fase,,16,1947-05-04,,Stade Marocain,Fedala Sport,1,2,,,,,,,RSSSF,rsssf:maro47:157,,
 1946-47-0111,1946/47,Primeira fase,,16,1947-05-04,,AS Tanger-Fès,ASPTT Casablanca,0,2,,,,,,,RSSSF,rsssf:maro47:158,,
-1946-47-0112,1946/47,Primeira fase,,16,1947-05-04,,US Marocaine,US Fès,,,,,wo,,,,RSSSF,rsssf:maro47:159,,vitória do US Marocaine sem placar conhecido (a página diz só quem venceu); by 2 goals?
+1946-47-0112,1946/47,Primeira fase,,16,1947-05-04,,US Marocaine,US Fès,,,,,vit_m,,,,RSSSF,rsssf:maro47:159,,vitória do US Marocaine sem placar conhecido (a página diz só quem venceu); by 2 goals?
 1946-47-0113,1946/47,Primeira fase,,17,1947-02-16,,Racing Casablanca,AS Tanger-Fès,4,0,,,,,,,RSSSF,rsssf:maro47:162,,
 1946-47-0114,1946/47,Primeira fase,,17,1947-02-16,,Ideal Casablanca,AS Rabat,1,3,,,,,,,RSSSF,rsssf:maro47:163,,
 1946-47-0115,1946/47,Primeira fase,,17,1947-02-16,,US Marocaine,Stade Marocain,3,0,,,,,,,RSSSF,rsssf:maro47:164,,

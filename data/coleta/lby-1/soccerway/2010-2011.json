@@ -1,0 +1,938 @@
+[
+{
+"id": "4AVdtiLh",
+"data": "2010-10-24",
+"rodada": "Round 3",
+"mandante": "Al-Tirsana",
+"visitante": "Al Tahaddi",
+"gols_mandante": 4,
+"gols_visitante": 0
+},
+{
+"id": "dpSlrDjt",
+"data": "2010-10-24",
+"rodada": "Round 3",
+"mandante": "Al Akhdar",
+"visitante": "Al Shat",
+"gols_mandante": 4,
+"gols_visitante": 0
+},
+{
+"id": "j7RhsX5n",
+"data": "2010-10-24",
+"rodada": "Round 3",
+"mandante": "Al Hilal Benghazi",
+"visitante": "Al Olomby",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "UsrEvVk5",
+"data": "2010-10-25",
+"rodada": "Round 3",
+"mandante": "Al Najma",
+"visitante": "Al Ahly Benghazi",
+"gols_mandante": 0,
+"gols_visitante": 1
+},
+{
+"id": "bHnIwk5B",
+"data": "2010-10-25",
+"rodada": "Round 3",
+"mandante": "Al Ahly Tripoli",
+"visitante": "Al Medina",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "nZK1uBza",
+"data": "2010-10-25",
+"rodada": "Round 3",
+"mandante": "Darnes",
+"visitante": "Al Wehda",
+"gols_mandante": 1,
+"gols_visitante": 1
+},
+{
+"id": "IHgUzmkU",
+"data": "2010-10-30",
+"rodada": "Round 4",
+"mandante": "Al Sowaihili",
+"visitante": "Al Medina",
+"gols_mandante": 1,
+"gols_visitante": 1
+},
+{
+"id": "begrdWKu",
+"data": "2010-10-30",
+"rodada": "Round 4",
+"mandante": "Khaleej Sirte",
+"visitante": "Al Olomby",
+"gols_mandante": 2,
+"gols_visitante": 2
+},
+{
+"id": "fNnifAkh",
+"data": "2010-10-30",
+"rodada": "Round 4",
+"mandante": "Al Ahly Benghazi",
+"visitante": "Al Tahaddi",
+"gols_mandante": 2,
+"gols_visitante": 1
+},
+{
+"id": "xnhnejzn",
+"data": "2010-10-30",
+"rodada": "Round 4",
+"mandante": "Al Shat",
+"visitante": "Al Hilal Benghazi",
+"gols_mandante": 0,
+"gols_visitante": 1
+},
+{
+"id": "SzoahlK4",
+"data": "2010-10-31",
+"rodada": "Round 4",
+"mandante": "Al Wehda",
+"visitante": "Al Akhdar",
+"gols_mandante": 2,
+"gols_visitante": 2
+},
+{
+"id": "YDoegU4b",
+"data": "2010-10-31",
+"rodada": "Round 4",
+"mandante": "Darnes",
+"visitante": "Al Ahly Tripoli",
+"gols_mandante": 2,
+"gols_visitante": 4
+},
+{
+"id": "6B1Kkn4N",
+"data": "2010-11-03",
+"rodada": "Round 5",
+"mandante": "Al Olomby",
+"visitante": "Al Ahly Benghazi",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "Ey1Ol6JT",
+"data": "2010-11-03",
+"rodada": "Round 5",
+"mandante": "Al-Tirsana",
+"visitante": "Al Shat",
+"gols_mandante": 2,
+"gols_visitante": 0
+},
+{
+"id": "GpmjpQRp",
+"data": "2010-11-04",
+"rodada": "Round 5",
+"mandante": "Al Tahaddi",
+"visitante": "Darnes",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "M7ks994o",
+"data": "2010-11-05",
+"rodada": "Round 5",
+"mandante": "Al Hilal Benghazi",
+"visitante": "Al Sowaihili",
+"gols_mandante": 1,
+"gols_visitante": 1
+},
+{
+"id": "zBgo8TJi",
+"data": "2010-11-05",
+"rodada": "Round 5",
+"mandante": "Al Ahly Tripoli",
+"visitante": "Khaleej Sirte",
+"gols_mandante": 3,
+"gols_visitante": 1
+},
+{
+"id": "UXhk7mZc",
+"data": "2010-11-06",
+"rodada": "Round 5",
+"mandante": "Al Najma",
+"visitante": "Al Wehda",
+"gols_mandante": 0,
+"gols_visitante": 1
+},
+{
+"id": "04XwmJmq",
+"data": "2010-11-08",
+"rodada": "Round 6",
+"mandante": "Al Ahly Benghazi",
+"visitante": "Al Nasr",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "889A4oJG",
+"data": "2010-11-08",
+"rodada": "Round 6",
+"mandante": "Al-Tirsana",
+"visitante": "Al Olomby",
+"gols_mandante": 2,
+"gols_visitante": 1
+},
+{
+"id": "Cvyrnw3k",
+"data": "2010-11-08",
+"rodada": "Round 6",
+"mandante": "Al Medina",
+"visitante": "Al Tahaddi",
+"gols_mandante": 0,
+"gols_visitante": 1
+},
+{
+"id": "YgPjpHX1",
+"data": "2010-11-09",
+"rodada": "Round 6",
+"mandante": "Al Shat",
+"visitante": "Al Sowaihili",
+"gols_mandante": 1,
+"gols_visitante": 1
+},
+{
+"id": "f3QnocIe",
+"data": "2010-11-09",
+"rodada": "Round 6",
+"mandante": "Al Hilal Benghazi",
+"visitante": "Al Ahly Tripoli",
+"gols_mandante": 1,
+"gols_visitante": 1
+},
+{
+"id": "4Iuo8KP8",
+"data": "2010-11-10",
+"rodada": "Round 6",
+"mandante": "Al Wehda",
+"visitante": "Khaleej Sirte",
+"gols_mandante": 4,
+"gols_visitante": 3
+},
+{
+"id": "QRts90A2",
+"data": "2010-11-10",
+"rodada": "Round 6",
+"mandante": "Darnes",
+"visitante": "Al Najma",
+"gols_mandante": 2,
+"gols_visitante": 1
+},
+{
+"id": "0YrY0xIr",
+"data": "2010-11-20",
+"rodada": "Round 7",
+"mandante": "Al Olomby",
+"visitante": "Al Wehda",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "0pZg6bfL",
+"data": "2010-11-20",
+"rodada": "Round 7",
+"mandante": "Al Akhdar",
+"visitante": "Al-Tirsana",
+"gols_mandante": 2,
+"gols_visitante": 0
+},
+{
+"id": "SfFUadXl",
+"data": "2010-11-20",
+"rodada": "Round 7",
+"mandante": "Al Tahaddi",
+"visitante": "Al Najma",
+"gols_mandante": 1,
+"gols_visitante": 1
+},
+{
+"id": "f7Yc5I9R",
+"data": "2010-11-20",
+"rodada": "Round 7",
+"mandante": "Al Shat",
+"visitante": "Darnes",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "08Dxbz21",
+"data": "2010-11-21",
+"rodada": "Round 7",
+"mandante": "Al Sowaihili",
+"visitante": "Al Ahly Benghazi",
+"gols_mandante": 1,
+"gols_visitante": 2
+},
+{
+"id": "6oEYbGne",
+"data": "2010-11-21",
+"rodada": "Round 7",
+"mandante": "Al Nasr",
+"visitante": "Al Ahly Tripoli",
+"gols_mandante": 2,
+"gols_visitante": 1
+},
+{
+"id": "EBHtcfH7",
+"data": "2010-11-21",
+"rodada": "Round 7",
+"mandante": "Al Medina",
+"visitante": "Al Hilal Benghazi",
+"gols_mandante": 4,
+"gols_visitante": 0
+},
+{
+"id": "KWzRyTZN",
+"data": "2010-11-26",
+"rodada": "Round 3",
+"mandante": "Al Sowaihili",
+"visitante": "Al Ittihad",
+"gols_mandante": 0,
+"gols_visitante": 1
+},
+{
+"id": "x8oMx9KH",
+"data": "2010-11-26",
+"rodada": "Round 3",
+"mandante": "Khaleej Sirte",
+"visitante": "Al Nasr",
+"gols_mandante": 4,
+"gols_visitante": 1
+},
+{
+"id": "SK2GjSlH",
+"data": "2010-12-02",
+"rodada": "Round 4",
+"mandante": "Al Ittihad",
+"visitante": "Al-Tirsana",
+"gols_mandante": 1,
+"gols_visitante": 1
+},
+{
+"id": "pdDBi8ZA",
+"data": "2010-12-02",
+"rodada": "Round 4",
+"mandante": "Al Nasr",
+"visitante": "Al Najma",
+"gols_mandante": 2,
+"gols_visitante": 0
+},
+{
+"id": "SbNuKHOK",
+"data": "2010-12-04",
+"rodada": "Round 8",
+"mandante": "Al Ahly Benghazi",
+"visitante": "Al Medina",
+"gols_mandante": 2,
+"gols_visitante": 1
+},
+{
+"id": "bPIyLc9E",
+"data": "2010-12-04",
+"rodada": "Round 8",
+"mandante": "Al Olomby",
+"visitante": "Al Tahaddi",
+"gols_mandante": 2,
+"gols_visitante": 0
+},
+{
+"id": "6kMqJyvR",
+"data": "2010-12-05",
+"rodada": "Round 8",
+"mandante": "Al Wehda",
+"visitante": "Al Sowaihili",
+"gols_mandante": 2,
+"gols_visitante": 2
+},
+{
+"id": "CWbCEenr",
+"data": "2010-12-05",
+"rodada": "Round 8",
+"mandante": "Al Ahly Tripoli",
+"visitante": "Al Akhdar",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "hnfBCF1l",
+"data": "2010-12-05",
+"rodada": "Round 8",
+"mandante": "Al Hilal Benghazi",
+"visitante": "Khaleej Sirte",
+"gols_mandante": 2,
+"gols_visitante": 4
+},
+{
+"id": "QahJAgW0",
+"data": "2010-12-06",
+"rodada": "Round 8",
+"mandante": "Al Najma",
+"visitante": "Al Shat",
+"gols_mandante": 1,
+"gols_visitante": 3
+},
+{
+"id": "n9gFBZGf",
+"data": "2010-12-06",
+"rodada": "Round 8",
+"mandante": "Darnes",
+"visitante": "Al-Tirsana",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "8Oig67l4",
+"data": "2010-12-09",
+"rodada": "Round 5",
+"mandante": "Al Medina",
+"visitante": "Al Ittihad",
+"gols_mandante": 0,
+"gols_visitante": 1
+},
+{
+"id": "MRoS8X0D",
+"data": "2010-12-12",
+"rodada": "Round 9",
+"mandante": "Al Wehda",
+"visitante": "Al Ahly Tripoli",
+"gols_mandante": 1,
+"gols_visitante": 2
+},
+{
+"id": "vmbIXGwE",
+"data": "2010-12-12",
+"rodada": "Round 9",
+"mandante": "Al Hilal Benghazi",
+"visitante": "Al Akhdar",
+"gols_mandante": 1,
+"gols_visitante": 1
+},
+{
+"id": "hj2MWzgK",
+"data": "2010-12-13",
+"rodada": "Round 9",
+"mandante": "Al Sowaihili",
+"visitante": "Darnes",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "zFiRVf8Q",
+"data": "2010-12-13",
+"rodada": "Round 9",
+"mandante": "Al Najma",
+"visitante": "Al Olomby",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "plwcQYVm",
+"data": "2010-12-14",
+"rodada": "Round 9",
+"mandante": "Al-Tirsana",
+"visitante": "Al Medina",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "xOwgREGs",
+"data": "2010-12-14",
+"rodada": "Round 9",
+"mandante": "Al Ahly Benghazi",
+"visitante": "Al Ittihad",
+"gols_mandante": 1,
+"gols_visitante": 1
+},
+{
+"id": "ALkEOC00",
+"data": "2010-12-15",
+"rodada": "Round 9",
+"mandante": "Al Tahaddi",
+"visitante": "Al Nasr",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "Sd09Phof",
+"data": "2010-12-15",
+"rodada": "Round 9",
+"mandante": "Khaleej Sirte",
+"visitante": "Al Shat",
+"gols_mandante": 3,
+"gols_visitante": 1
+},
+{
+"id": "4MwIooes",
+"data": "2010-12-20",
+"rodada": "Round 1",
+"mandante": "Al Ahly Tripoli",
+"visitante": "Al Najma",
+"gols_mandante": 2,
+"gols_visitante": 0
+},
+{
+"id": "nsVk7vuF",
+"data": "2010-12-21",
+"rodada": "Round 6",
+"mandante": "Al Ittihad",
+"visitante": "Al Akhdar",
+"gols_mandante": 2,
+"gols_visitante": 0
+},
+{
+"id": "OOgINWF6",
+"data": "2010-12-23",
+"rodada": "Round 10",
+"mandante": "Al-Tirsana",
+"visitante": "Al Sowaihili",
+"gols_mandante": 2,
+"gols_visitante": 1
+},
+{
+"id": "IogMMjVC",
+"data": "2010-12-24",
+"rodada": "Round 10",
+"mandante": "Al Olomby",
+"visitante": "Darnes",
+"gols_mandante": 1,
+"gols_visitante": 1
+},
+{
+"id": "dxhQLApJ",
+"data": "2010-12-24",
+"rodada": "Round 10",
+"mandante": "Al Shat",
+"visitante": "Al Medina",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "G2bLqExQ",
+"data": "2010-12-25",
+"rodada": "Round 10",
+"mandante": "Al Ahly Tripoli",
+"visitante": "Al Ahly Benghazi",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "xCaHpfNJ",
+"data": "2010-12-25",
+"rodada": "Round 10",
+"mandante": "Khaleej Sirte",
+"visitante": "Al Tahaddi",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "WS3jvh0m",
+"data": "2010-12-26",
+"rodada": "Round 10",
+"mandante": "Al Ittihad",
+"visitante": "Al Hilal Benghazi",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "YsomuYps",
+"data": "2010-12-26",
+"rodada": "Round 10",
+"mandante": "Al Akhdar",
+"visitante": "Al Najma",
+"gols_mandante": 4,
+"gols_visitante": 1
+},
+{
+"id": "EigewCFg",
+"data": "2010-12-27",
+"rodada": "Round 10",
+"mandante": "Al Nasr",
+"visitante": "Al Wehda",
+"gols_mandante": 2,
+"gols_visitante": 0
+},
+{
+"id": "QZKByjp6",
+"data": "2010-12-31",
+"rodada": "Round 11",
+"mandante": "Al Ahly Benghazi",
+"visitante": "Khaleej Sirte",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "d0G7xWUa",
+"data": "2010-12-31",
+"rodada": "Round 11",
+"mandante": "Darnes",
+"visitante": "Al Akhdar",
+"gols_mandante": 2,
+"gols_visitante": 1
+},
+{
+"id": "4QJFzAaC",
+"data": "2011-01-01",
+"rodada": "Round 11",
+"mandante": "Al Olomby",
+"visitante": "Al Shat",
+"gols_mandante": 2,
+"gols_visitante": 2
+},
+{
+"id": "nk9KZTEI",
+"data": "2011-01-01",
+"rodada": "Round 11",
+"mandante": "Al Hilal Benghazi",
+"visitante": "Al Nasr",
+"gols_mandante": 0,
+"gols_visitante": 3
+},
+{
+"id": "GnlvsoMo",
+"data": "2011-01-02",
+"rodada": "Round 11",
+"mandante": "Al Medina",
+"visitante": "Al Wehda",
+"gols_mandante": 2,
+"gols_visitante": 1
+},
+{
+"id": "bRylI1qo",
+"data": "2011-01-02",
+"rodada": "Round 11",
+"mandante": "Al Najma",
+"visitante": "Al-Tirsana",
+"gols_mandante": 1,
+"gols_visitante": 1
+},
+{
+"id": "fwmrt5yh",
+"data": "2011-01-03",
+"rodada": "Round 11",
+"mandante": "Al Ittihad",
+"visitante": "Al Ahly Tripoli",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "zk4uuPjb",
+"data": "2011-01-03",
+"rodada": "Round 11",
+"mandante": "Al Tahaddi",
+"visitante": "Al Sowaihili",
+"gols_mandante": 1,
+"gols_visitante": 1
+},
+{
+"id": "822mw3LA",
+"data": "2011-01-06",
+"rodada": "Round 12",
+"mandante": "Al Medina",
+"visitante": "Al Olomby",
+"gols_mandante": 4,
+"gols_visitante": 0
+},
+{
+"id": "Eu3qvq64",
+"data": "2011-01-06",
+"rodada": "Round 12",
+"mandante": "Al Wehda",
+"visitante": "Al Ahly Benghazi",
+"gols_mandante": 0,
+"gols_visitante": 1
+},
+{
+"id": "8nK4ysjN",
+"data": "2011-01-07",
+"rodada": "Round 12",
+"mandante": "Al Hilal Benghazi",
+"visitante": "Al Tahaddi",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "QNUaxNzH",
+"data": "2011-01-07",
+"rodada": "Round 12",
+"mandante": "Darnes",
+"visitante": "Al Nasr",
+"gols_mandante": 2,
+"gols_visitante": 0
+},
+{
+"id": "nwJ8z15T",
+"data": "2011-01-08",
+"rodada": "Round 12",
+"mandante": "Al Sowaihili",
+"visitante": "Al Akhdar",
+"gols_mandante": 1,
+"gols_visitante": 2
+},
+{
+"id": "vVAzWKDp",
+"data": "2011-01-08",
+"rodada": "Round 12",
+"mandante": "Al Shat",
+"visitante": "Al Ittihad",
+"gols_mandante": 0,
+"gols_visitante": 4
+},
+{
+"id": "IL9vVvTj",
+"data": "2011-01-09",
+"rodada": "Round 12",
+"mandante": "Khaleej Sirte",
+"visitante": "Al Najma",
+"gols_mandante": 2,
+"gols_visitante": 1
+},
+{
+"id": "OrCVgO5i",
+"data": "2011-01-09",
+"rodada": "Round 12",
+"mandante": "Al Ahly Tripoli",
+"visitante": "Al-Tirsana",
+"gols_mandante": 2,
+"gols_visitante": 0
+},
+{
+"id": "Qanb5R3A",
+"data": "2011-01-12",
+"rodada": "Round 5",
+"mandante": "Al Akhdar",
+"visitante": "Al Nasr",
+"gols_mandante": 2,
+"gols_visitante": 1
+},
+{
+"id": "KYJXLwf8",
+"data": "2011-01-13",
+"rodada": "Round 7",
+"mandante": "Khaleej Sirte",
+"visitante": "Al Ittihad",
+"gols_mandante": 0,
+"gols_visitante": 6
+},
+{
+"id": "zJFZhrLc",
+"data": "2011-01-16",
+"rodada": "Round 13",
+"mandante": "Al Najma",
+"visitante": "Al Hilal Benghazi",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "8WDsiMkA",
+"data": "2011-01-17",
+"rodada": "Round 13",
+"mandante": "Al Nasr",
+"visitante": "Al Medina",
+"gols_mandante": 1,
+"gols_visitante": 2
+},
+{
+"id": "UuFwh2z4",
+"data": "2011-01-17",
+"rodada": "Round 13",
+"mandante": "Al Akhdar",
+"visitante": "Khaleej Sirte",
+"gols_mandante": 4,
+"gols_visitante": 1
+},
+{
+"id": "2wV2lKZS",
+"data": "2011-01-18",
+"rodada": "Round 13",
+"mandante": "Al Ahly Benghazi",
+"visitante": "Darnes",
+"gols_mandante": 2,
+"gols_visitante": 0
+},
+{
+"id": "8GVbk0KM",
+"data": "2011-01-18",
+"rodada": "Round 13",
+"mandante": "Al Olomby",
+"visitante": "Al Ittihad",
+"gols_mandante": 0,
+"gols_visitante": 1
+},
+{
+"id": "Q78njt5G",
+"data": "2011-01-18",
+"rodada": "Round 13",
+"mandante": "Al-Tirsana",
+"visitante": "Al Wehda",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "MNBZrbcj",
+"data": "2011-01-19",
+"rodada": "Round 13",
+"mandante": "Al Sowaihili",
+"visitante": "Al Ahly Tripoli",
+"gols_mandante": 0,
+"gols_visitante": 1
+},
+{
+"id": "vaMUqvrp",
+"data": "2011-01-19",
+"rodada": "Round 13",
+"mandante": "Al Shat",
+"visitante": "Al Tahaddi",
+"gols_mandante": 2,
+"gols_visitante": 3
+},
+{
+"id": "rymO9Do7",
+"data": "2011-01-23",
+"rodada": "Round 8",
+"mandante": "Al Ittihad",
+"visitante": "Al Nasr",
+"gols_mandante": 2,
+"gols_visitante": 1
+},
+{
+"id": "0EAwrICd",
+"data": "2011-01-25",
+"rodada": "Round 14",
+"mandante": "Al Tahaddi",
+"visitante": "Al Akhdar",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "rB5F51kc",
+"data": "2011-01-25",
+"rodada": "Round 14",
+"mandante": "Al Medina",
+"visitante": "Khaleej Sirte",
+"gols_mandante": 1,
+"gols_visitante": 1
+},
+{
+"id": "4QgO3uK9",
+"data": "2011-01-26",
+"rodada": "Round 14",
+"mandante": "Al Ahly Tripoli",
+"visitante": "Al Olomby",
+"gols_mandante": 3,
+"gols_visitante": 3
+},
+{
+"id": "M14J4L43",
+"data": "2011-01-26",
+"rodada": "Round 14",
+"mandante": "Darnes",
+"visitante": "Al Hilal Benghazi",
+"gols_mandante": 1,
+"gols_visitante": 0
+},
+{
+"id": "CjcW1JlM",
+"data": "2011-01-27",
+"rodada": "Round 14",
+"mandante": "Al Ahly Benghazi",
+"visitante": "Al-Tirsana",
+"gols_mandante": 2,
+"gols_visitante": 1
+},
+{
+"id": "ITcS2aZF",
+"data": "2011-01-27",
+"rodada": "Round 14",
+"mandante": "Al Wehda",
+"visitante": "Al Shat",
+"gols_mandante": 0,
+"gols_visitante": 2
+},
+{
+"id": "faKr1w4S",
+"data": "2011-01-28",
+"rodada": "Round 14",
+"mandante": "Al Ittihad",
+"visitante": "Al Najma",
+"gols_mandante": 3,
+"gols_visitante": 0
+},
+{
+"id": "860Jfysd",
+"data": "2011-02-01",
+"rodada": "Round 15",
+"mandante": "Al Shat",
+"visitante": "Al Ahly Tripoli",
+"gols_mandante": 0,
+"gols_visitante": 1
+},
+{
+"id": "Eq1FeHRk",
+"data": "2011-02-01",
+"rodada": "Round 15",
+"mandante": "Khaleej Sirte",
+"visitante": "Darnes",
+"gols_mandante": 1,
+"gols_visitante": 3
+},
+{
+"id": "6NiG17F8",
+"data": "2011-02-02",
+"rodada": "Round 15",
+"mandante": "Al Najma",
+"visitante": "Al Medina",
+"gols_mandante": 2,
+"gols_visitante": 1
+},
+{
+"id": "Kt4Nged2",
+"data": "2011-02-02",
+"rodada": "Round 15",
+"mandante": "Al Akhdar",
+"visitante": "Al Ahly Benghazi",
+"gols_mandante": 2,
+"gols_visitante": 0
+},
+{
+"id": "SWhC2m02",
+"data": "2011-02-02",
+"rodada": "Round 15",
+"mandante": "Al Wehda",
+"visitante": "Al Hilal Benghazi",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "EmeOaopL",
+"data": "2011-02-03",
+"rodada": "Round 15",
+"mandante": "Al Tahaddi",
+"visitante": "Al Ittihad",
+"gols_mandante": 2,
+"gols_visitante": 2
+},
+{
+"id": "zcdK0RUE",
+"data": "2011-02-03",
+"rodada": "Round 15",
+"mandante": "Al Sowaihili",
+"visitante": "Al Olomby",
+"gols_mandante": 0,
+"gols_visitante": 0
+},
+{
+"id": "dCpTb5aR",
+"data": "2011-02-04",
+"rodada": "Round 15",
+"mandante": "Al-Tirsana",
+"visitante": "Al Nasr",
+"gols_mandante": 1,
+"gols_visitante": 0
+}
+]

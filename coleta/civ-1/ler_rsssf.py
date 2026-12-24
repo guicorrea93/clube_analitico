@@ -301,6 +301,7 @@ def ler(e: Edicao) -> tuple[list[rsssf_africa.Jogo], list[rsssf_africa.Tabela]]:
                 x.grupo = ""   # a conferência tira o grupo das tabelas (cada clube está num grupo só)
         if pagina in AUTORES_EM_COLUNA:
             _autores_em_coluna(j, pagina)
+        _apostrofos(j, pagina)
         for i, m, v, gm, gv in voltas:   # o jogo de volta, com a fase e o grupo do de ida
             ida = next((x for x in j if x.linha == i), None)
             j.append(rsssf_africa.Jogo(linha=i, mandante=m, visitante=v, gm=gm, gv=gv, fase=ida.fase if ida else "",
@@ -326,7 +327,59 @@ def ler(e: Edicao) -> tuple[list[rsssf_africa.Jogo], list[rsssf_africa.Tabela]]:
     _acerta_anos([x for x in jogos if not x.texto.startswith("ogol")], e)
     for x in jogos:
         _regra_do_perdedor(x)
+    if e.soccerway:
+        jogos += soccerway_jogos(e, tabelas)
     return jogos, tabelas
+
+
+# nome com apóstrofo nos autores ("N'Da Kouadio", "Alli N'Dri", "N'Goran Yao Florent"): o linhas() troca o apóstrofo entre
+# letras por espaço (por causa dos nomes de clube, "Jeanne d'Arc"); nos autores ele volta, pela linha crua da página (CIV1-015)
+_APOS = re.compile(r"[A-Za-zÀ-ÿ]+['’][A-Za-zÀ-ÿ]+")
+
+
+def _apostrofos(jogos: list[rsssf_africa.Jogo], pagina: str) -> None:
+    cru = [l.replace("\t", "    ") for l in rsssf_africa.texto(PASTA / f"{pagina}.html")]
+    for x in jogos:
+        if not x.gols_texto or x.texto.count(":") != 1:
+            continue
+        trecho = " ".join(cru[x.linha:x.linha + 4])
+        for w in sorted(set(_APOS.findall(trecho)), key=len, reverse=True):
+            sem = re.sub(r"['’]", " ", w)
+            x.gols_texto = re.sub(rf"(?<![\wÀ-ÿ]){re.escape(sem)}(?![\wÀ-ÿ])", w.replace("’", "'"), x.gols_texto)
+
+
+# ------------------------------------------------------------------------------------------------ Soccerway (2011, 2012)
+
+def soccerway_jogos(e: Edicao, tabelas: list[rsssf_africa.Tabela]) -> list[rsssf_africa.Jogo]:
+    """Jogos do Soccerway da temporada (soccerway.py, decisão D-78), com a fase pelas tabelas da RSSSF: o grupo do título e
+    o do rebaixamento começam no primeiro jogo entre clubes de grupos diferentes da 1ª fase; antes dele, e nos pares do
+    mesmo grupo que não são do título nem do rebaixamento, é a 1ª fase (grupo da tabela). Texto "soccerway:<id do jogo>"."""
+    import soccerway
+    from clubes_civ import clube
+    cs = lambda t: {clube(r["nome"], e.ano_inicio, r.get("cidade")) for r in t.linhas}
+    grupo_de = {c: t.grupo for t in tabelas if t.fase == "" and t.grupo for c in cs(t)}
+    tit = next(cs(t) for t in tabelas if t.fase == "Fase final")
+    reb = next(cs(t) for t in tabelas if t.fase == "Grupo do rebaixamento")
+    js = sorted(soccerway.jogos(e.soccerway), key=lambda g: (g["data"] or "", g["id"]))
+    for g in js:
+        g["M"], g["V"] = clube(g["m"], e.ano_inicio), clube(g["v"], e.ano_inicio)
+    d0 = min(g["data"] for g in js if grupo_de.get(g["M"]) != grupo_de.get(g["V"]))
+    saida = []
+    for k, g in enumerate(js):
+        if g["gm"] is None:
+            continue
+        par = {g["M"], g["V"]}
+        if g["data"] >= d0 and par <= tit:
+            fase, grupo = "Fase final", ""
+        elif g["data"] >= d0 and par <= reb:
+            fase, grupo = "Grupo do rebaixamento", ""
+        elif grupo_de.get(g["M"]) and grupo_de.get(g["M"]) == grupo_de.get(g["V"]):
+            fase, grupo = "", grupo_de[g["M"]]
+        else:
+            raise SystemExit(f"{e.temporada}: jogo do Soccerway sem fase: {g}")
+        saida.append(rsssf_africa.Jogo(linha=k, mandante=g["m"], visitante=g["v"], gm=g["gm"], gv=g["gv"], rodada=g["rodada"],
+                                       data=g["data"], fase=fase, grupo=grupo, texto=f"soccerway:{g['id']}", ano_fixo=True))
+    return saida
 
 
 # W.O. com dois placares (regra da federação marfinense, 1998 a 2016): "awarded 1-0 to Stade and 0-5 against ASI",

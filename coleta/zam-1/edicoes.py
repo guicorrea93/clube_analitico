@@ -92,9 +92,11 @@ for _x in EDICOES:
 
 # ------------------------------------------------------------------------------------------------ fonte de cada período
 # 1962 a 1998 (fora 1972): a página traz poucos jogos ("Known results"), a tabela final ou só a ordem dos primeiros
+# (1982: a "Top Final Table" com buracos, "2.Mufulira Blackpool 3.Power Dynamos - 5.Kabwe Warriors . 12.City of Lusaka":
+# a posição é a da página, ZAM1-006)
 _PARCIAL = {"1962": ("zamb62", 63, 69), "1965": ("zamb65", 27, 33), "1966": ("zamb66", 14, 22), "1968": ("zamb68", 19, 26),
             "1970": ("zamb70", 25, 31), "1974": ("zamb74", 12, 20), "1980": ("zamb80", 20, 27), "1981": ("zamb81", 21, 26),
-            "1986": ("zamb86", 12, 28), "1998": ("zamb98", 13, 31)}
+            "1982": ("zamb82", 24, 33), "1986": ("zamb86", 12, 28), "1998": ("zamb98", 13, 31)}
 for _t, _pc in _PARCIAL.items():
     _POR[_t].parcial = _pc
     _POR[_t].obs = "a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos)"
@@ -113,9 +115,10 @@ for _t in ("1962", "1963", "1964", "1965", "1966", "1967", "1968", "1971", "1973
     _POR[_t].incompleta = "jogos incompletos (só os resultados que a página traz)"
 
 # ---------------------------------------------------------------------------------------------------- sistema de pontos
-# 2-1-0 até 1990 (as tabelas de 1972, 1979, 1984, 1985 e 1987 contam assim; 1988 a 1990 sem tabela); 3-1-0 desde 1991
+# 2-1-0 até 1987 (as tabelas de 1972, 1979, 1984, 1985 e 1987 contam assim); 3-1-0 desde 1988 (zambianfootball.co.zm, 60
+# anos da liga: "3 points for a win was introduced in 1988"; 1988 a 1990 sem tabela, só o campeão; ZAM1-024)
 for _x in EDICOES:
-    if _x.ano_inicio < 1991:
+    if _x.ano_inicio < 1988:
         _x.sistema = (2, 1, 0)
 # 1993: o "Dynamos" (2º) é o Power Dynamos (o Lusaka Dynamos só subiu para 1994: "Promoted: ... Lusaka Dynamos"); o
 # "Lusaka C." rebaixado é o City of Lusaka
@@ -123,6 +126,37 @@ _POR["1993"].nomes = {"Dynamos": "Power Dynamos", "Lusaka C.": "City of Lusaka",
 # 1972 ("Available Results") e 1999 (muitos jogos sem resultado, "-"): a página não traz todos os jogos
 _POR["1972"].incompleta = "jogos incompletos (só os resultados que a página traz)"
 _POR["1999"].incompleta = "jogos incompletos (só os resultados que a página traz; a classificação é a última tabela)"
-# 2000 e 2001: faltam 2 ou 3 jogos na página (as tabelas contam 30 para todos)
-_POR["2000"].incompleta = "jogos incompletos (faltam 2 jogos na página; alguns placares não fecham com a tabela)"
-_POR["2001"].incompleta = "jogos incompletos (faltam 3 jogos na página; alguns placares não fecham com a tabela)"
+# 2000 e 2001: faltam 2 ou 3 jogos na página (as tabelas contam 30 para todos). A "Final Table" é a classificação e é
+# conferida com os jogos (os clubes dos jogos que faltam ficam como diferença explicada; ZAM1-011 e ZAM1-028)
+_POR["2000"].obs = "faltam 2 jogos na página; alguns placares não fecham com a tabela final"
+_POR["2001"].obs = "faltam 3 jogos na página; alguns placares não fecham com a tabela final"
+
+# ------------------------------------------------------------------------------------------------ observações da edição
+# 1979: a tabela da página é a "Reported Table" (17 a 25 jogos por clube), não a final (ZAM1-007)
+_POR["1979"].obs = "a RSSSF só traz a \"Reported Table\": tabela relatada (incompleta, 17 a 25 jogos por clube), não a final"
+# 1962: vice City of Lusaka (decisão D-107, ZAM1-D2, opção A, 16/12; ZAM1-005)
+_POR["1962"].obs += ("; vice City of Lusaka (lista de participantes da RSSSF, zambianfootball.co.zm e Wikipédia en); o "
+                     "\"Top of table (Dec 1962)\" da RSSSF dá 2º Nchanga Sports e 3º City of Lusaka")
+# 1981: o rebaixado fica fora da classificação (a página só traz os dois primeiros; ZAM1-004)
+_POR["1981"].obs += "; rebaixado: Roan United (\"Relegated: Roan United\")"
+# 1998: as notas da página (ZAM1-026)
+_POR["1998"].obs += ("; segundo outras fontes o Power Dynamos terminou em 2º e o Nkana em 3º; a página não diz por que o "
+                     "Roan United falta na tabela")
+# 1964: 13 clubes começaram, 9 terminaram (ZAM1-023)
+_POR["1964"].obs = "13 clubes começaram a temporada e 9 a terminaram (\"13 clubs ... started the season, 9 finished it\")"
+
+# ------------------------------------------------------------------------------------------------ número de clubes
+# o que a página diz quando a classificação é parcial (sem isso o num_clubes era o número de linhas: 2 ou 3; ZAM1-023);
+# None: a página não diz
+NUM_CLUBES: dict[str, int | None] = {
+    "1962": 13,   # "Participating Teams (13)"
+    "1963": 10,   # "Participating teams (10)"
+    "1964": 9,    # "13 clubs ... started the season, 9 finished it"
+    "1965": 10,   # "number of participants reduced to 10"
+    "1966": 12,   # "12 participants"
+    "1967": None, "1968": None, "1971": None, "1973": None, "1976": None,
+    "1975": 14,   # "Kabwe Warriors finished 13th (of 14)"
+    "1980": 18,   # "the bottom 6 (of 18)"
+    "1981": 12,   # "Super League (12 clubs)"
+    "1982": 12,   # "12.City of Lusaka FC  22 ..." (o último da "Top Final Table", 22 jogos)
+}

@@ -1,8 +1,8 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
-1976-0001,1976,Primeira fase,C,,,,Textáfrica,Cecil de Luabo,,,,,wo,,,,RSSSF,rsssf:moz76:34,,vitória do Textáfrica sem placar conhecido (a página diz só quem venceu)
+1976-0001,1976,Primeira fase,C,,,,Textáfrica,Cecil de Luabo,,,,,vit_m,,,,RSSSF,rsssf:moz76:34,,vitória do Textáfrica sem placar conhecido (a página diz só quem venceu)
 1976-0002,1976,Primeira fase,S,,,,Ferroviário de Gaza,Académica de Maputo,0,2,,,,,,,RSSSF,rsssf:moz76:39,,
 1976-0003,1976,Primeira fase,S,,,,Académica de Maputo,Ferroviário de Gaza,4,0,,,,,,,RSSSF,rsssf:moz76:39:volta,,
-1976-0004,1976,Jogos de classificação,,,,,AD Pemba,Desportivo de Tete,,,,,wo,,,,RSSSF,rsssf:moz76:54,,vitória do AD Pemba sem placar conhecido (a página diz só quem venceu)
+1976-0004,1976,Jogos de classificação,,,,,AD Pemba,Desportivo de Tete,,,,,vit_m,,,,RSSSF,rsssf:moz76:54,,vitória do AD Pemba sem placar conhecido (a página diz só quem venceu)
 1976-0005,1976,Jogos de classificação,,,,,Académica de Maputo,AD Pemba,4,0,,,,,,,RSSSF,rsssf:moz76:57,,
 1976-0006,1976,Fase final,,,,,Textáfrica,Desportivo de Tete,2,1,,,,,,,RSSSF,rsssf:moz76:46,,
 1976-0007,1976,Fase final,,,,,Desportivo de Tete,Textáfrica,1,5,,,,,,,RSSSF,rsssf:moz76:46:volta,,
@@ -258,7 +258,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1982-0008,1982,Fase final,,6,1982-08-29,,Estrela Vermelha de Maputo,Sporting da Beira,2,0,,,,,,,RSSSF,rsssf:moz82:50,,
 1982-0009,1982,Fase final,,6,1982-08-29,,Muhaivire de Nampula,Desportivo de Maputo,0,3,,,,,,,RSSSF,rsssf:moz82:51,,
 1982-0010,1982,Fase final,,6,1982-08-29,,Ferroviário de Maputo,Maxaquene,2,2,,,,,,,RSSSF,rsssf:moz82:52,,
-1982-0011,1982,Fase final,,7,1982-09-05,,Estrela Vermelha de Maputo,Muhaivire de Nampula,,,,,wo,,,,RSSSF,rsssf:moz82:58,,vitória do Estrela Vermelha de Maputo sem placar conhecido (a página diz só quem venceu)
+1982-0011,1982,Fase final,,7,1982-09-05,,Estrela Vermelha de Maputo,Muhaivire de Nampula,,,,,vit_m,,,,RSSSF,rsssf:moz82:58,,vitória do Estrela Vermelha de Maputo sem placar conhecido (a página diz só quem venceu)
 1982-0012,1982,Fase final,,9,1982-09-19,,Têxtil do Púnguè,Estrela Vermelha de Maputo,2,1,,,,,,,RSSSF,rsssf:moz82:61,,
 1982-0013,1982,Fase final,,9,1982-09-19,,Textáfrica,Maxaquene,0,3,,,,,,,RSSSF,rsssf:moz82:62,,
 1982-0014,1982,Fase final,,9,1982-09-19,,Ferroviário de Maputo,Muhaivire de Nampula,5,1,,,,,,,RSSSF,rsssf:moz82:63,,
@@ -275,10 +275,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1982-0025,1982,Fase final,,12,1982-10-10,,Ferroviário de Maputo,Textáfrica,2,0,,,,,,,RSSSF,rsssf:moz82:91,,
 1982-0026,1982,Fase final,,12,1982-10-10,,Estrela Vermelha de Maputo,Maxaquene,0,0,,,,,,,RSSSF,rsssf:moz82:92,,
 1982-0027,1982,Fase final,,12,1982-10-10,,Muhaivire de Nampula,Sporting da Beira,1,1,,,,,,,RSSSF,rsssf:moz82:93,,
-1982-0028,1982,Fase final,,13,1982-10-17,,Textáfrica,Têxtil do Púnguè,,,,,wo,,,,RSSSF,rsssf:moz82:107,,vitória do Textáfrica sem placar conhecido (a página diz só quem venceu)
-1982-0029,1982,Fase final,,13,1982-10-17,,Maxaquene,Ferroviário de Maputo,,,,,wo,,,,RSSSF,rsssf:moz82:108,,vitória do Maxaquene sem placar conhecido (a página diz só quem venceu)
-1982-0030,1982,Fase final,,13,1982-10-17,,Sporting da Beira,Estrela Vermelha de Maputo,,,,,wo,,,,RSSSF,rsssf:moz82:109,,vitória do Estrela Vermelha de Maputo sem placar conhecido (a página diz só quem venceu)
-1982-0031,1982,Fase final,,13,1982-10-17,,Desportivo de Maputo,Muhaivire de Nampula,,,,,wo,,,,RSSSF,rsssf:moz82:110,,vitória do Desportivo de Maputo sem placar conhecido (a página diz só quem venceu)
+1982-0028,1982,Fase final,,13,1982-10-17,,Textáfrica,Têxtil do Púnguè,,,,,vit_m,,,,RSSSF,rsssf:moz82:107,,vitória do Textáfrica sem placar conhecido (a página diz só quem venceu)
+1982-0029,1982,Fase final,,13,1982-10-17,,Maxaquene,Ferroviário de Maputo,,,,,vit_m,,,,RSSSF,rsssf:moz82:108,,vitória do Maxaquene sem placar conhecido (a página diz só quem venceu)
+1982-0030,1982,Fase final,,13,1982-10-17,,Sporting da Beira,Estrela Vermelha de Maputo,,,,,vit_v,,,,RSSSF,rsssf:moz82:109,,vitória do Estrela Vermelha de Maputo sem placar conhecido (a página diz só quem venceu)
+1982-0031,1982,Fase final,,13,1982-10-17,,Desportivo de Maputo,Muhaivire de Nampula,,,,,vit_m,,,,RSSSF,rsssf:moz82:110,,vitória do Desportivo de Maputo sem placar conhecido (a página diz só quem venceu)
 1982-0032,1982,Fase final,,14,1982-10-24,,Desportivo de Maputo,Textáfrica,1,0,,,,,,,RSSSF,rsssf:moz82:113,,
 1982-0033,1982,Fase final,,14,1982-10-24,,Muhaivire de Nampula,Estrela Vermelha de Maputo,1,4,,,,,,,RSSSF,rsssf:moz82:114,,
 1982-0034,1982,Fase final,,14,1982-10-24,,Ferroviário de Maputo,Sporting da Beira,3,3,,,,,,,RSSSF,rsssf:moz82:115,,
@@ -332,7 +332,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1985-0006,1985,Primeira fase,S,9,1985-07-21,,Ferroviário de Maputo,Matchedje de Maputo,6,1,,,,,,,RSSSF,rsssf:moz85:46,,
 1985-0007,1985,Fase final,,2,1985-11-10,,Textáfrica,Sporting de Nampula,2,2,,,,,,,RSSSF,rsssf:moz85:74,,
 1985-0008,1985,Fase final,,2,1985-11-10,,Nova Aliança,Maxaquene,1,1,,,,,,,RSSSF,rsssf:moz85:75,,
-1985-0009,1985,Fase final,,4,,,Nova Aliança,Sporting de Nampula,,,,,wo,,,,RSSSF,rsssf:moz85:78,,vitória do Nova Aliança sem placar conhecido (a página diz só quem venceu)
+1985-0009,1985,Fase final,,4,,,Nova Aliança,Sporting de Nampula,,,,,vit_m,,,,RSSSF,rsssf:moz85:78,,vitória do Nova Aliança sem placar conhecido (a página diz só quem venceu)
 1985-0010,1985,Fase final,,5,,,Maxaquene,Nova Aliança,4,1,,,,,,,RSSSF,rsssf:moz85:83,,
 1985-0011,1985,Fase final,,6,,,Textáfrica,Nova Aliança,1,0,,,,,,,RSSSF,rsssf:moz85:86,,
 1985-0012,1985,Fase final,,6,,,Maxaquene,Sporting de Nampula,8,1,,,,,,,RSSSF,rsssf:moz85:87,,
@@ -412,13 +412,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1990-0003,1990,Fase única,,1,1990-04-08,,Costa do Sol,Maxaquene,0,1,,,,,,,RSSSF,rsssf:moz90:36,,
 1990-0004,1990,Fase única,,1,1990-04-08,,Textáfrica,Sporting de Nampula,3,0,,,,,,,RSSSF,rsssf:moz90:37,,
 1990-0005,1990,Fase única,,1,1990-04-08,,AD Pemba,Matchedje de Maputo,0,1,,,,,,,RSSSF,rsssf:moz90:38,,
-1990-0006,1990,Fase única,,1,1990-04-10,,Estrela Vermelha de Quelimane,Sporting da Beira,,,,,wo,,,,RSSSF,rsssf:moz90:40,,vitória do Sporting da Beira sem placar conhecido (a página diz só quem venceu)
+1990-0006,1990,Fase única,,1,1990-04-10,,Estrela Vermelha de Quelimane,Sporting da Beira,,,,,vit_v,,,,RSSSF,rsssf:moz90:40,,vitória do Sporting da Beira sem placar conhecido (a página diz só quem venceu)
 1990-0007,1990,Fase única,,2,1990-04-15,,Ferroviário de Maputo,Costa do Sol,0,3,,,,,,,RSSSF,rsssf:moz90:44,,
 1990-0008,1990,Fase única,,2,1990-04-15,,Maxaquene,AD Pemba,3,0,,,,,,,RSSSF,rsssf:moz90:45,,
 1990-0009,1990,Fase única,,2,1990-04-15,,Estrela Vermelha de Maputo,Textáfrica,2,0,,,,,,,RSSSF,rsssf:moz90:46,,
 1990-0010,1990,Fase única,,2,1990-04-15,,Sporting da Beira,Muhaivire de Nampula,3,2,,,,,,,RSSSF,rsssf:moz90:47,,
 1990-0011,1990,Fase única,,2,1990-04-15,,Sporting de Nampula,Estrela Vermelha de Quelimane,2,0,,,,,,,RSSSF,rsssf:moz90:48,,
-1990-0012,1990,Fase única,,2,1990-05-02,,Matchedje de Maputo,Desportivo de Maputo,,,,,wo,,,,RSSSF,rsssf:moz90:50,,vitória do Desportivo de Maputo sem placar conhecido (a página diz só quem venceu)
+1990-0012,1990,Fase única,,2,1990-05-02,,Matchedje de Maputo,Desportivo de Maputo,,,,,vit_v,,,,RSSSF,rsssf:moz90:50,,vitória do Desportivo de Maputo sem placar conhecido (a página diz só quem venceu)
 1990-0013,1990,Fase única,,3,1990-04-22,,Sporting de Nampula,Estrela Vermelha de Maputo,0,0,,,,,,,RSSSF,rsssf:moz90:54,,
 1990-0014,1990,Fase única,,3,1990-04-22,,Textáfrica,Matchedje de Maputo,0,2,,,,,,,RSSSF,rsssf:moz90:55,,
 1990-0015,1990,Fase única,,3,1990-04-22,,Desportivo de Maputo,Maxaquene,1,2,,,,,,,RSSSF,rsssf:moz90:56,,
@@ -435,7 +435,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1990-0026,1990,Fase única,,5,1990-05-06,,Desportivo de Maputo,Sporting da Beira,0,1,,,,,,,RSSSF,rsssf:moz90:76,,
 1990-0027,1990,Fase única,,5,1990-05-06,,AD Pemba,Muhaivire de Nampula,4,1,,,,,,,RSSSF,rsssf:moz90:77,,
 1990-0028,1990,Fase única,,5,1990-05-06,,Estrela Vermelha de Quelimane,Costa do Sol,0,1,,,,,,,RSSSF,rsssf:moz90:78,,
-1990-0029,1990,Fase única,,17,,,AD Pemba,Costa do Sol,,,,,wo,,,,RSSSF,rsssf:moz90:144,,vitória do Costa do Sol sem placar conhecido (a página diz só quem venceu)
+1990-0029,1990,Fase única,,17,,,AD Pemba,Costa do Sol,,,,,vit_v,,,,RSSSF,rsssf:moz90:144,,vitória do Costa do Sol sem placar conhecido (a página diz só quem venceu)
 1990-0030,1990,Fase única,,20,,,Costa do Sol,Sporting de Nampula,0,1,,,,,,,RSSSF,rsssf:moz90:147,,
 1990-0031,1990,Fase única,,22,,,Costa do Sol,Matchedje de Maputo,0,0,,,,,,,RSSSF,rsssf:moz90:150,,
 1991-0001,1991,Primeira fase,A,1,1991-09-22,,Sporting de Nampula,Maxaquene,0,1,,,,,,,RSSSF,rsssf:moz91:69,,
@@ -450,8 +450,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-0010,1991,Primeira fase,B,2,1991-09-25,,Costa do Sol,Estrela Vermelha de Inhambane,4,0,,,,,,,RSSSF,rsssf:moz91:97,,
 1991-0011,1991,Primeira fase,B,3,1991-09-29,,Texlom,Estrela Vermelha de Inhambane,2,1,,,,,,,RSSSF,rsssf:moz91:100,,
 1991-0012,1991,Primeira fase,B,3,1991-09-29,,Costa do Sol,Textáfrica,1,0,,,,,,,RSSSF,rsssf:moz91:101,,
-1991-0013,1991,Primeira fase,C,1,1991-09-22,,Têxtil do Púnguè,Matchedje de Lichinga,,,,,wo,,,,RSSSF,rsssf:moz91:115,,vitória do Matchedje de Lichinga sem placar conhecido (a página diz só quem venceu)
-1991-0014,1991,Primeira fase,C,1,1991-09-22,,Palmeiras de Quelimane,Ferroviário de Maputo,,,,,wo,,,,RSSSF,rsssf:moz91:116,,vitória do Ferroviário de Maputo sem placar conhecido (a página diz só quem venceu)
+1991-0013,1991,Primeira fase,C,1,1991-09-22,,Têxtil do Púnguè,Matchedje de Lichinga,,,,,vit_v,,,,RSSSF,rsssf:moz91:115,,vitória do Matchedje de Lichinga sem placar conhecido (a página diz só quem venceu)
+1991-0014,1991,Primeira fase,C,1,1991-09-22,,Palmeiras de Quelimane,Ferroviário de Maputo,,,,,vit_v,,,,RSSSF,rsssf:moz91:116,,vitória do Ferroviário de Maputo sem placar conhecido (a página diz só quem venceu)
 1991-0015,1991,Primeira fase,C,2,1991-09-25,,Ferroviário de Maputo,Matchedje de Lichinga,6,2,,,,,,,RSSSF,rsssf:moz91:119,,
 1991-0016,1991,Primeira fase,C,2,1991-09-25,,Palmeiras de Quelimane,Têxtil do Púnguè,0,2,,,,,,,RSSSF,rsssf:moz91:120,,
 1991-0017,1991,Primeira fase,C,3,1991-09-29,,Palmeiras de Quelimane,Matchedje de Lichinga,0,3,,,,,,,RSSSF,rsssf:moz91:123,,
@@ -467,8 +467,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-0027,1991,Fase final,,2,1991-10-20,,Clube de Gaza,Costa do Sol,,,,,n/p,,,,RSSSF,rsssf:moz91:31,,jogo anulado (1-1); referee s error; to replay
 1991-0028,1991,Fase final,,2,1991-10-20,,Ferroviário de Maputo,Chingale de Tete,3,2,,,,,,,RSSSF,rsssf:moz91:32,,
 1991-0029,1991,Fase final,,2,1991-11-03,,Clube de Gaza,Costa do Sol,1,2,,,,,,,RSSSF,rsssf:moz91:34,,
-1991-0030,1991,Fase final,,3,1991-10-27,,Clube de Gaza,Ferroviário de Maputo,,,,,wo,,,,RSSSF,rsssf:moz91:37,,vitória do Ferroviário de Maputo sem placar conhecido (a página diz só quem venceu)
-1991-0031,1991,Fase final,,3,1991-10-27,,Costa do Sol,Chingale de Tete,,,,,wo,,,,RSSSF,rsssf:moz91:38,,vitória do Costa do Sol sem placar conhecido (a página diz só quem venceu)
+1991-0030,1991,Fase final,,3,1991-10-27,,Clube de Gaza,Ferroviário de Maputo,,,,,vit_v,,,,RSSSF,rsssf:moz91:37,,vitória do Ferroviário de Maputo sem placar conhecido (a página diz só quem venceu)
+1991-0031,1991,Fase final,,3,1991-10-27,,Costa do Sol,Chingale de Tete,,,,,vit_m,,,,RSSSF,rsssf:moz91:38,,vitória do Costa do Sol sem placar conhecido (a página diz só quem venceu)
 1991-0032,1991,Fase final,,4,1991-11-10,,Costa do Sol,Ferroviário de Maputo,1,2,,,,,,,RSSSF,rsssf:moz91:41,,
 1991-0033,1991,Fase final,,4,1991-11-10,,Clube de Gaza,Chingale de Tete,2,0,,,,,,,RSSSF,rsssf:moz91:42,,
 1991-0034,1991,Fase final,,5,1991-11-17,,Costa do Sol,Clube de Gaza,3,1,,,,,,,RSSSF,rsssf:moz91:45,,
@@ -660,8 +660,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-0030,1995,Primeira fase,S,21,1995-07-30,,Clube de Gaza,Ferroviário de Maputo,2,1,,,,,,,RSSSF,rsssf:moz95:412,,
 1995-0031,1995,Primeira fase,S,21,1995-07-30,,Costa do Sol,Ferroviário de Gaza,5,2,,,,,,,RSSSF,rsssf:moz95:416,,
 1995-0032,1995,Segunda fase,B,1,,,Desportivo de Maputo,Ferroviário da Beira,,,,,emp,,,,RSSSF,rsssf:moz95:125,,empate sem placar conhecido (a página diz só que foi empate)
-1995-0033,1995,Segunda fase,B,1,,,Ferroviário de Maputo,Têxtil do Púnguè,,,,,wo,,,,RSSSF,rsssf:moz95:126,,vitória do Ferroviário de Maputo sem placar conhecido (a página diz só quem venceu)
-1995-0034,1995,Segunda fase,B,2,,,Desportivo de Maputo,Têxtil do Púnguè,,,,,wo,,,,RSSSF,rsssf:moz95:129,,vitória do Desportivo de Maputo sem placar conhecido (a página diz só quem venceu)
+1995-0033,1995,Segunda fase,B,1,,,Ferroviário de Maputo,Têxtil do Púnguè,,,,,vit_m,,,,RSSSF,rsssf:moz95:126,,vitória do Ferroviário de Maputo sem placar conhecido (a página diz só quem venceu)
+1995-0034,1995,Segunda fase,B,2,,,Desportivo de Maputo,Têxtil do Púnguè,,,,,vit_m,,,,RSSSF,rsssf:moz95:129,,vitória do Desportivo de Maputo sem placar conhecido (a página diz só quem venceu)
 1995-0035,1995,Segunda fase,B,2,,,Ferroviário de Maputo,Ferroviário da Beira,,,,,emp,,,,RSSSF,rsssf:moz95:130,,empate sem placar conhecido (a página diz só que foi empate)
 1995-0036,1995,Segunda fase,B,3,1995-09-10,,Desportivo de Maputo,Ferroviário de Maputo,1,1,,,,,,,RSSSF,rsssf:moz95:133,,
 1995-0037,1995,Segunda fase,B,3,1995-09-10,,Ferroviário da Beira,Têxtil do Púnguè,2,0,,,,,,,RSSSF,rsssf:moz95:134,,
@@ -682,7 +682,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-0005,1996,Fase final,,2,1996-11-06,,Costa do Sol,Ferroviário de Nampula,2,0,,,,,,,RSSSF,rsssf:moz96:28,,
 1996-0006,1996,Fase final,,2,1996-11-07,,Têxtil do Púnguè,Ferroviário de Maputo,1,1,,,,,,,RSSSF,rsssf:moz96:30,,
 1996-0007,1996,Fase final,,5,1996-11-17,,Costa do Sol,Ferroviário da Beira,4,1,,,,,,,RSSSF,rsssf:moz96:53,,
-1997-0001,1997,Fase final,,,,,Ferroviário de Maputo,Costa do Sol,,,,,wo,,,,RSSSF,rsssf:moz97:19,,vitória do Ferroviário de Maputo sem placar conhecido (a página diz só quem venceu)
+1997-0001,1997,Fase final,,,,,Ferroviário de Maputo,Costa do Sol,,,,,vit_m,,,,RSSSF,rsssf:moz97:19,,vitória do Ferroviário de Maputo sem placar conhecido (a página diz só quem venceu)
 1997-0002,1997,Fase final,,,,,Ferroviário de Maputo,Ferroviário da Beira,,,,,emp,,,,RSSSF,rsssf:moz97:20,,empate sem placar conhecido (a página diz só que foi empate)
 1997-0003,1997,Fase final,,,,,Maxaquene,Costa do Sol,,,,,emp,,,,RSSSF,rsssf:moz97:21,,empate sem placar conhecido (a página diz só que foi empate)
 1997-0004,1997,Fase final,,,,,Maxaquene,Ferroviário da Beira,,,,,emp,,,,RSSSF,rsssf:moz97:22,,empate sem placar conhecido (a página diz só que foi empate)
