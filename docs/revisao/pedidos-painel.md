@@ -817,3 +817,30 @@ Pedido do Guilherme: o painel estava lento e cada campeonato novo refazia tudo. 
 - Escudos e bandeiras com a versão no endereço (`?v=` do arquivo) e `painel/_headers`: escudos, bandeiras, dados, mapa e d3 guardados por um ano no navegador (antes `max-age=0`: a cada visita conferia as ~160 imagens uma a uma).
 - `<img>` com `loading="lazy"`: aba escondida não baixa escudo.
 - Conferido: testar_telas completo 2.128 telas, 0 erro; globo sem erro; fotos com escudos e cores.
+
+## Agente 1 (24/12/2026): Oceania no site (recado da revisão de 24/12)
+
+Recado da revisão (reconferência da coleta Oceania até c930d3c1; `reconferencia-2026-12-10.md`, seção 16). Pacotes iguais
+ao c930d3c1 (nada mudou depois nem localmente); `coleta/comum-oceania/testar_carga.py` e `coleta/comum/testar_carga.py`
+deram "-> OK" nas 30.
+
+- **vit_m / vit_v no painel:** `SEM_PLACAR` com "vitória (placar desconhecido)" e `jogoSP` com a marca do vencedor (como
+  wo_m/wo_v). Como todo jogo sem placar, fica fora das contas (D-36 a): nada de V/E/D, gols ou 0-0. No banco, 162 jogos
+  (101 vit_m, 61 vit_v), todos sem gols. LCA1-007 e VIN1-009 (CONCACAF) já podem usar o código.
+- **tem_acesso por edição (TAH2-001):** a lista "quem subiu pela fonte" vale só na edição que tem algum "acesso";
+  as outras deduzem pela divisão do ano seguinte. Fora da Oceania mudam só bra-serie-c (7 edições: 1981, 1987, 1988...)
+  e bra-sp-2 (41 edições: 1947, 1948...): nelas a fonte dá só o campeão e antes quem jogou a divisão de cima no ano
+  seguinte sem ser o campeão aparecia como "não subiu".
+- **Recarregadas** (já no site): asa-1 (ASA1-001: temporadas 1996/97, 1999/2000, 2004/05), tga-1 (D-168), nzl-1, fij-1,
+  ncl-1, tah-1, png-1, cok-1, sam-1, van-1, sol-1.
+- **Novas no site (18):** nzl-2, nzl-copa (inteira), tuv-1; copas sol, fij, ncl, tah, cok, sam, asa, tga, tuv; 2ªs
+  divisões fij-2, tah-2, van-2, sam-2, asa-2, tga-2. Gerador: quadros "maior jejum", "maior tempo fora", "mais vezes em
+  último" e "mais edições sem título" somem quando não há dado (asa-copa e asa-2: nenhum clube ganhou duas vezes).
+- **Carregada, FORA do site: ncl-2.** As 21 edições não têm campeão nem classificação final (só jogos: grupos sem
+  decisão, D-31); o painel monta tabela, pódio, participantes e curiosidades a partir da classificação, e o gerador
+  quebra. Pedido à revisão/coleta: dizer se a classificação dos grupos (tabelas publicadas) pode virar a classificação
+  final, ou se a ncl-2 espera o painel aceitar competição só com jogos.
+- **Fora:** kir-1 (KIR1-001).
+- **Pendentes comigo (sem pressa):** bandeiras de Tuvalu, Tonga e Samoa Americana (não estão no acervo), escudos dos
+  clubes novos (TGA1-004), campo neutro (TUVC-003).
+- Conferido: testar_telas 787 telas (as 31 da Oceania, bra-sp-2, bra-serie-c e duas de cada outra), 0 erro.

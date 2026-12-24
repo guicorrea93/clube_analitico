@@ -119,7 +119,8 @@ def catalogo(dados: dict) -> list[dict]:
 
 
 # pacotes que o Guilherme liberou para o painel (pacote em andamento fica no banco, mas não aparece no seletor)
-LIBERADAS = {"bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "arg-1", "eng-1", "esp-1", "uru-1", "ita-1", "chi-1", "col-1", "ger-1", "par-1", "per-1", "ecu-1", "bra-sp-2", "bol-1", "por-1", "ned-1", "ven-1", "fra-1", "sco-1", "bra-rj-1", "egy-1", "nzl-1", "bel-1", "tur-1", "usa-1", "gdr-1", "uru-copa", "par-copa", "ecu-copa", "col-copa", "arg-copa", "hon-1", "tah-1", "ncl-1", "mex-1", "jpn-1", "mar-1", "alg-1", "crc-1", "tun-1", "chi-copa", "rsa-1", "fij-1", "gua-1", "ven-copa", "kor-1", "nga-1", "gre-1", "gha-1", "png-1", "ksa-1", "slv-1", "pan-1", "cze-1", "bra-mg-1", "cmr-1", "sol-1", "tch-1", "bra-rs-1", "bra-pr-1", "bra-ce-1", "nor-1", "tan-1", "can-1", "ang-1", "bra-go-1", "bra-sc-1", "pol-1", "den-1", "cyp-1", "bra-ba-1", "bra-pe-1", "bra-al-1", "arg-2", "bra-pa-1", "van-1", "jam-1", "sui-1", "cod-1", "bra-mt-1", "col-2", "cuw-1", "sdn-1", "hai-1", "cok-1", "tri-1", "mli-1", "irn-1", "bra-am-1", "aut-1", "sam-1", "sur-1", "ecu-2", "uru-2", "uae-1", "cro-1", "civ-1", "asa-1", "qat-1", "tga-1", "hun-1", "nca-1", "dom-1", "lby-1", "guy-1", "swe-1", "pur-1"}
+LIBERADAS = {"bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "arg-1", "eng-1", "esp-1", "uru-1", "ita-1", "chi-1", "col-1", "ger-1", "par-1", "per-1", "ecu-1", "bra-sp-2", "bol-1", "por-1", "ned-1", "ven-1", "fra-1", "sco-1", "bra-rj-1", "egy-1", "nzl-1", "bel-1", "tur-1", "usa-1", "gdr-1", "uru-copa", "par-copa", "ecu-copa", "col-copa", "arg-copa", "hon-1", "tah-1", "ncl-1", "mex-1", "jpn-1", "mar-1", "alg-1", "crc-1", "tun-1", "chi-copa", "rsa-1", "fij-1", "gua-1", "ven-copa", "kor-1", "nga-1", "gre-1", "gha-1", "png-1", "ksa-1", "slv-1", "pan-1", "cze-1", "bra-mg-1", "cmr-1", "sol-1", "tch-1", "bra-rs-1", "bra-pr-1", "bra-ce-1", "nor-1", "tan-1", "can-1", "ang-1", "bra-go-1", "bra-sc-1", "pol-1", "den-1", "cyp-1", "bra-ba-1", "bra-pe-1", "bra-al-1", "arg-2", "bra-pa-1", "van-1", "jam-1", "sui-1", "cod-1", "bra-mt-1", "col-2", "cuw-1", "sdn-1", "hai-1", "cok-1", "tri-1", "mli-1", "irn-1", "bra-am-1", "aut-1", "sam-1", "sur-1", "ecu-2", "uru-2", "uae-1", "cro-1", "civ-1", "asa-1", "qat-1", "tga-1", "hun-1", "nca-1", "dom-1", "lby-1", "guy-1", "swe-1", "pur-1",
+             "nzl-2", "nzl-copa", "tuv-1", "sol-copa", "fij-copa", "ncl-copa", "tah-copa", "cok-copa", "sam-copa", "asa-copa", "tga-copa", "tuv-copa", "fij-2", "tah-2", "van-2", "sam-2", "asa-2", "tga-2"}   # Oceania (recado da revisão de 24/12)
 
 
 def competicoes_dos_pacotes() -> None:
@@ -548,8 +549,8 @@ def curiosidades(con: sqlite3.Connection, ed: list[dict], edp: list[dict], part:
         for i, pos in ps:
             ultimo[i] = max(ultimo.get(i, 0), pos)
     lanterna = Counter(c for c, ps in part.items() for i, pos in ps if pos == ultimo[i])
-    mais_lant = max(lanterna.values())
-    sem_tit = max((len(ps), c) for c, ps in part.items() if c not in anos_tit)
+    mais_lant = max(lanterna.values(), default=0)   # ncl-2: edições sem classificação final (só jogos)
+    sem_tit = max(((len(ps), c) for c, ps in part.items() if c not in anos_tit), default=(0, None))
     clubes = {
         "seguidas": quatro(seguidas),
         "sem_titulo": {"n": sem_tit[0], "c": sem_tit[1]},
@@ -560,8 +561,8 @@ def curiosidades(con: sqlite3.Connection, ed: list[dict], edp: list[dict], part:
         "der": max(camps, key=lambda x: (x["d"], -x["j"])),
         "pior": min(camps, key=lambda x: x["ap"]),
         "lanterna": {"n": mais_lant, "c": sorted(c for c, q in lanterna.items() if q == mais_lant)},
-        "volta": quatro(max((edp[b]["ano"] - edp[a]["ano"], c, edp[a]["ano"], edp[b]["ano"])
-                            for c, ps in part.items() for (a, _), (b, _) in zip(ps, ps[1:]))),
+        "volta": quatro(v_) if (v_ := max(((edp[b]["ano"] - edp[a]["ano"], c, edp[a]["ano"], edp[b]["ano"])
+                                          for c, ps in part.items() for (a, _), (b, _) in zip(ps, ps[1:])), default=None)) else None,
         "uma_vez": sum(len(ps) == 1 for ps in part.values()),
     }
 
@@ -603,7 +604,7 @@ def curiosidades(con: sqlite3.Connection, ed: list[dict], edp: list[dict], part:
             decadas[x["ano"] // 10 * 10].add(c)
     campeoes = {
         "seq": quatro(seq),
-        "jejum": quatro(max((b - a, c, a, b) for c, xs in anos_tit.items() for a, b in zip(xs, xs[1:]))),
+        "jejum": quatro(j_) if (j_ := max(((b - a, c, a, b) for c, xs in anos_tit.items() for a, b in zip(xs, xs[1:])), default=None)) else None,   # ninguém ganhou duas vezes (asa-copa)
         "invictos": [campanha(x["campeao"], i) for i, x in enumerate(ed) if x["campeao"] in j and j[x["campeao"]][i] >= 10
                      and campanha(x["campeao"], i)["d"] == 0],
         "melhor": max(camp, key=lambda x: x["ap"]), "pior": min(camp, key=lambda x: x["ap"]),
@@ -736,9 +737,10 @@ def edicoes_detalhe(con: sqlite3.Connection, edp: list[dict], part: dict, cjv: d
         partes = [x for x in nota_da_edicao(obs).rstrip(".").split("; ") if x and not COLETA_NA_LINHA.search(x)]
         if partes and (texto := "; ".join(partes)) not in ("Punição/bônus de pontos", "Punição de pontos"):   # já está no "(-3)"
             obs_linha[idx[eid]][nomes[c]] = texto[0].upper() + texto[1:] + "."
-    tem_acesso = False
+    com_acesso = set()   # edições em que a fonte diz quem subiu (por edição, não por competição: TAH2-001)
     for eid, c, sit in con.execute("SELECT edicao_nacional_id, clube_id, situacao FROM fato_classificacao_final_nacional"):
-        tem_acesso |= sit == "acesso"
+        if sit == "acesso":
+            com_acesso.add(idx[eid])
         if sit in ("acesso", "campeao"):
             subiu[idx[eid]].add(nomes[c])
         elif sit == "rebaixado":
@@ -856,7 +858,7 @@ def edicoes_detalhe(con: sqlite3.Connection, edp: list[dict], part: dict, cjv: d
                       "pv": pv, "nota": notas(con).get(chave, "") or nao_oficial.get(i) or ("" if sem_tit.get(i) is None else "Sem campeão: " + sem_tit[i] + ".") or sem_vice.get(i, "") or obs_ed.get(i, ""), "est": estreia.get(i, 0), "j": len(js) + len(xj),
                       "g": sum(x[4] + x[5] for x in js + xj), "gol": goleada.get(i, (None, None))[1], "tab": tab,
                       "grupos": grupos, "disputa": disputa, "jogos": [[g, ci[m], ci[vv], a, b, sg] + ([pen[(i, o)]] if (i, o) in pen else []) for o, g, m, vv, a, b, sg in js],
-                      "cor": corrida, "art": sorted(artilheiros[i], key=lambda x: (-x[2], x[0]))[:10], "artof": oficiais[i][:10], "ac": sorted(subiu[i]) if tem_acesso else None,
+                      "cor": corrida, "art": sorted(artilheiros[i], key=lambda x: (-x[2], x[0]))[:10], "artof": oficiais[i][:10], "ac": sorted(subiu[i]) if i in com_acesso else None,
                       "cob": round(sum(x[2] for x in artilheiros[i]) / max(1, sum(x[4] + x[5] for x in js)), 2)}
                      | ({"inc": 1} if i in incompletas else {}) | ({"sp": sem_placar[i]} if i in sem_placar else {}) | ({"co": co_ed[i]} | ({"cov": co_vice[i]} if i in co_vice else {}) if i in co_ed else {})
                      | ({"ep": ep} if ep else {})   # nome da época (D-03)
@@ -1646,8 +1648,12 @@ JS = """
 const ED = D.ED;
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 // jogo sem placar (D-36): o texto no lugar do placar; não disputado e abandonado em linha cinza; a observação vira dica
-const SEM_PLACAR = { wo: 'W.O.', awd: 'W.O.', wo_m: 'W.O.', wo_v: 'W.O.', 'n/p': 'não disputado', abd: 'abandonado', emp: 'empate' };
-const jogoSP = (esp, obs, ladoM, ladoV) => '<div class="cp-jogo' + (esp === 'wo_m' ? ' vm' : esp === 'wo_v' ? ' vv' : esp in SEM_PLACAR && esp !== 'n/p' && esp !== 'abd' ? '' : ' cinza') + '"' +
+// vit_m/vit_v: a fonte só diz quem venceu (RSSSF "bt"/"lt"); vitória sem gols, não é W.O. Como todo jogo sem placar,
+// fica fora das contas (D-36 a)
+const SEM_PLACAR = { wo: 'W.O.', awd: 'W.O.', wo_m: 'W.O.', wo_v: 'W.O.', vit_m: 'vitória (placar desconhecido)',
+  vit_v: 'vitória (placar desconhecido)', 'n/p': 'não disputado', abd: 'abandonado', emp: 'empate' };
+const jogoSP = (esp, obs, ladoM, ladoV) => '<div class="cp-jogo' + (esp === 'wo_m' || esp === 'vit_m' ? ' vm' : esp === 'wo_v' || esp === 'vit_v' ? ' vv'
+  : esp in SEM_PLACAR && esp !== 'n/p' && esp !== 'abd' ? '' : ' cinza') + '"' +
   (obs ? ' data-dica="' + esc(esc(obs)) + '"' : '') + '>' + ladoM + '<b class="sp">' + (SEM_PLACAR[esp] || 'sem placar') + (obs ? ' ⓘ' : '') + '</b>' + ladoV + '</div>';
 const cor = n => CORES[n] || ['#1ecb74', '#0b2616'];
 // texto legível sobre a cor do clube
@@ -2198,16 +2204,16 @@ function corridaPosicoes(id, medalhas) {
     const x = CL, lt = x.lanterna, ltTit = lt.c.filter(c => ED.some(e => e.campeao === c || (e.co || []).includes(c)));
     return cartoes([
       cartao('Mais temporadas seguidas', um(x.seguidas.c, x.seguidas.n, 'temporadas sem faltar'), B(x.seguidas.c) + ' · de ' + tDoAno(x.seguidas.de) + ' a ' + tDoAno(x.seguidas.ate)),
-      cartao('Mais edições sem título', um(x.sem_titulo.c, x.sem_titulo.n, 'edições sem ser campeão'), B(x.sem_titulo.c)),
+      x.sem_titulo.c && cartao('Mais edições sem título', um(x.sem_titulo.c, x.sem_titulo.n, 'edições sem ser campeão'), B(x.sem_titulo.c)),
       cartao('Mais vitórias numa edição', um(x.vit.c, x.vit.v, 'vitórias em ' + x.vit.j + ' jogos'), B(x.vit.c) + ' · ' + anoT(x.vit)),
       cartao('Mais gols numa edição', um(x.gols.c, x.gols.gp, 'gols em ' + x.gols.j + ' jogos'), B(x.gols.c) + ' · ' + anoT(x.gols)),
       cartao('Melhor saldo numa edição', um(x.saldo.c, sinal(x.saldo.gp - x.saldo.gc), 'de saldo'), B(x.saldo.c) + ' · ' + anoT(x.saldo) + ' · ' + x.saldo.gp + ' feitos, ' + x.saldo.gc + ' sofridos'),
       cartao('Melhor defesa numa edição', um(x.defesa.c, x.defesa.gc, 'gols sofridos em ' + x.defesa.j + ' jogos'), B(x.defesa.c) + ' · ' + anoT(x.defesa) + ' · ' + dec(x.defesa.gc / x.defesa.j) + ' por jogo · entre campanhas de ' + x.defesa.min + ' jogos ou mais'),
       cartao('Mais derrotas numa edição', um(x.der.c, x.der.d, 'derrotas em ' + x.der.j + ' jogos'), B(x.der.c) + ' · ' + anoT(x.der)),
       cartao('Pior campanha', um(x.pior.c, pct(x.pior.ap), 'de aproveitamento'), B(x.pior.c) + ' · ' + anoT(x.pior) + ' · ' + campanha(x.pior)),
-      cartao('Mais vezes em último', varios(lt.c, lt.n, 'vezes lanterna'),
+      lt.c.length > 0 && cartao('Mais vezes em último', varios(lt.c, lt.n, 'vezes lanterna'),
         lt.c.map(c => B(c) + (ltTit.includes(c) ? ' · e também já foi campeão (' + ED.filter(e => e.campeao === c || (e.co || []).includes(c)).map(anoT).join(', ') + ')' : '')).join('<br>')),
-      cartao('Maior tempo fora', um(x.volta.c, x.volta.n, 'anos sem jogar'), B(x.volta.c) + ' · jogou em ' + tDoAno(x.volta.de) + ' e só voltou em ' + tDoAno(x.volta.ate)),
+      x.volta && cartao('Maior tempo fora', um(x.volta.c, x.volta.n, 'anos sem jogar'), B(x.volta.c) + ' · jogou em ' + tDoAno(x.volta.de) + ' e só voltou em ' + tDoAno(x.volta.ate)),
       cartao('Uma vez e nunca mais', um(null, x.uma_vez, 'clubes jogaram uma só edição'), 'de ' + Object.keys(PART).length + ' clubes que já disputaram ' + CONF.o),
     ]);
   }
@@ -2215,7 +2221,7 @@ function corridaPosicoes(id, medalhas) {
     const x = CP, inv = x.invictos;
     return cartoes([
       cartao('Mais títulos seguidos', um(x.seq.c, x.seq.n, 'títulos seguidos'), B(x.seq.c) + ' · de ' + tDoAno(x.seq.de) + ' a ' + tDoAno(x.seq.ate)),
-      cartao('Maior jejum entre títulos', um(x.jejum.c, x.jejum.n, 'anos de espera'), B(x.jejum.c) + ' · campeão em ' + tDoAno(x.jejum.de) + ' e de novo só em ' + tDoAno(x.jejum.ate)),
+      x.jejum && cartao('Maior jejum entre títulos', um(x.jejum.c, x.jejum.n, 'anos de espera'), B(x.jejum.c) + ' · campeão em ' + tDoAno(x.jejum.de) + ' e de novo só em ' + tDoAno(x.jejum.ate)),
       cartao(inv.length === 1 ? 'Campeão invicto' : 'Campeões invictos', varios(inv.map(i => i.c), inv.map(anoT).join(', '), ''), inv.map(i => B(i.c) + ' · ' + campanha(i)).join('<br>')),
       cartao('Melhor campanha de campeão', um(x.melhor.c, pct(x.melhor.ap), 'de aproveitamento'), B(x.melhor.c) + ' · ' + anoT(x.melhor) + ' · ' + campanha(x.melhor)),
       cartao('Pior campanha de campeão', um(x.pior.c, pct(x.pior.ap), 'de aproveitamento'), B(x.pior.c) + ' · ' + anoT(x.pior) + ' · ' + campanha(x.pior)),
