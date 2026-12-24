@@ -23,8 +23,10 @@ campeões da RSSSF (rsssf/cambodchamp.html, que conta os títulos juntos onde di
   Phumin (2000, "= Royal Cambodian Armed Forces") = RCAF/"Army" (2005-2007) = National Defense Ministry (2008-2019) =
   Tiffy Army (2020-2025, patrocínio) = RCAF (2025/26). O artigo do clube: "Originally founded in 1982 as Ministry of
   Defence, the team changed its name to Royal Cambodian Armed Forces ... in 1993 and renamed again in 2008"; a RSSSF
-  conta os 3 títulos do Ministry of Defense à parte (pelo nome). O Red Eagle de 2007 ("team from National Defense
-  Ministry", RSSSF) é outro time;
+  conta os 3 títulos do Ministry of Defense à parte (pelo nome). Conferido em 24/12/2026: a lista de campeões da
+  Wikipédia khmer ("លីគកំពូលកម្ពុជា") liga os títulos de 1985, 1986 e 1993 ("ក្រសួងការពារជាតិ F.C.") ao artigo do
+  clube ("កម្ពុជាអាមី F.C.", o Tiffy Army), e esse artigo conta o título de 1993 como dele. O Red Eagle de 2007
+  ("team from National Defense Ministry", RSSSF) é outro time;
 - Preah Khan Reach Svay Rieng = Preah Khan Reach (1997, Phnom Penh) = Royal Sword (2007-2010) = Svay Rieng (2013-2015);
   em maio de 2013 o clube se mudou para Svay Rieng (regra 1; a RSSSF conta os 5 títulos juntos, com o de 2013);
 - Boeung Ket = Boeung Ket Rubber Field (2008, Kampong Cham) = Boeung Ket Angkor (2015); mudou para Kandal em 2018 e para
