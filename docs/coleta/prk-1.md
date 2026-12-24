@@ -42,7 +42,7 @@ sem "Sports Club" e sem os sinais do McCune-Reischauer. Identidade pela regra D-
 `coleta/prk-1/clubes_prk.py`): April 25 = Central Sports Training School SC (o time do Exército); Pyongyang City =
 Pyongyang Club (1991) = Pyongyang Municipal = Pyongyang SC; Kyonggongopsong = Kyonggongop = Ministry of Light Industry;
 Kigwancha = Locomotive (Sinuiju); Amnokgang = Amrokgang = Amrokkang; Chadongcha = Jadongcha (1995) = Chandongcha, o
-campeão de 1989 (mesmo nome em coreano, 자동차, e mesma cidade, Chongjin; a confirmar). Sobaeksu, Ryomyong e Jebi
+campeão de 1989 (mesmo nome em coreano, 자동차, e mesma cidade, Chongjin; confirmado pela RSSSF da Copa da Ásia de 1989/90). Sobaeksu, Ryomyong e Jebi
 (também militares) ficam separados do April 25.
 
 **Regras:** placar da RSSSF; jogos sem placar ("-", "bt", "probably won") ficam de fora, contados na observação da

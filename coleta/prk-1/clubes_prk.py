@@ -34,7 +34,9 @@ de datas de fundação da RSSSF (rsssf/nkorfound.html) e pelas tabelas das tempo
   - Chadongcha = Jadongcha (1995) = Chandongcha, o campeão de 1989 (a lista da RSSSF: "Chandongcha (Ch'ŏngjin)"; o
     artigo da liga: "Ch'andongja", que jogou a Copa dos Campeões da Ásia de 1989/90). O artigo "Chadongcha Sports Club"
     (자동차체육단, "Also spelled Jadongcha") põe o clube em Chongjin, com o campo "Chandongja Park": mesmo nome em coreano
-    (자동차, "automóvel") e mesma cidade. A confirmar (nenhuma fonte diz com todas as letras que o campeão de 1989 é ele);
+    (자동차, "automóvel") e mesma cidade. Confirmado em 24/12/2026: a RSSSF da Copa dos Campeões da Ásia de 1989/90
+    (tablesa/ascup90.html, o grupo 6 em Shenyang) dá o time norte-coreano como "Chadongcha (Jandongcha, N.Kor.)", e o
+    artigo da Wikipédia em inglês da mesma copa liga esse time ao artigo do Chadongcha Sports Club (data/cache/ident-prk-1/);
 - clubes à parte, sem ligação com outros (os artigos dizem que cada um tem o seu ministério ou a sua organização):
   Sobaeksu e Ryomyong (do Exército, como o April 25, mas o artigo do April 25 e a RSSSF os tratam como clubes
   separados), Jebi (da Força Aérea), Rimyongsu (Sariwon, polícia), Hwaebul (Pochon, fundado em 2013, da Liga da
