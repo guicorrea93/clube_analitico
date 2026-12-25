@@ -1093,6 +1093,26 @@ fonte, estão em `europa-bloco4-decisoes.md`, nesta pasta. O inventário foi de 
 - **Formato:** a IV liiga estoniana passa a divisao 6 (o nível de hoje; entra por ter sido o 5º); a George Wilson Cup
   norte-irlandesa termina em 1976-77 (desde 1977-78 foi copa de reservas).
 
+### Revisão das dúvidas do bloco 5 (24/12/2026)
+
+Por frente, um revisor decidiu e um aplicador pôs as decisões no bruto (um workflow só). As decisões, uma por linha e com
+fonte, estão em `europa-bloco5-decisoes.md`, nesta pasta. O inventário foi de 2.534 para 2.527 competições, com 222 partes.
+- **Saíram:** a Regionalna liga macedônia de 1941-1944 (era a parte macedônia das regiões búlgaras, já na linha BUL, como
+  as Gauligen dos territórios anexados); a Kubak sezona bielorrussa (sem status oficial); o Tiesos taurė lituano (repetida da
+  LFF taurė); a Apsny Superliga (Abcásia, fora da UEFA e da FIFA, como a KTFF); a Euro Cup (pré-temporada) e a Scicluna Cup
+  maltesas; as Regionalne lige de Montenegro (repetida da Treća liga) e as 3 copas regionais montenegrinas (só dão vaga na
+  copa); a Irish League B Division (é a mesma liga da Second Division / Premier Intermediate League) e três copas
+  intermediárias norte-irlandesas; a Irish News Cup (sem organizador federativo).
+- **Entraram:** os 2ºs níveis lituanos do entreguerras e da RSS; a GFA First Division Knock-Out (Gozo); as Ardal Northern e
+  Southern (no lugar da linha única das Ardal Leagues, como as Third Division North e South inglesas), as copas delas, a
+  Clwyd Football League e o FAW Trophy (copa nacional da FAW para o 3º nível para baixo, como o FA Trophy inglês).
+- **Corrigidas:** cerca de 100 linhas.
+
+**Continuam abertas (detalhe em `europa-bloco5-decisoes.md`):** o 2º nível da RSS bielorrussa; as divisões de baixo da
+Estônia antes de 1991; o início das terceiras divisões de Malta, Gibraltar e Gozo; o início do 3º ao 5º nível luxemburguês e
+da Coupe FLF; as ligas montenegrinas abaixo da liga da república (1946-1968); as ligas de zona macedônias (1946-1991) e as
+reservas da Prva liga; a North Wales Football Combination.
+
 ### Da conferência
 
 - MKD Regionalna liga (1941-1944), mkd-alb.csv linha 8: a en.wikipedia (List of Macedonian football champions) só diz 'WW2 Regional League', sem nome oficial nem organizador. Os três campeões (Makedonija e ŽSK) são de Skopje. Pode ser o campeonato da região esportiva búlgara de Skopje, que já está dentro da linha BUL A oblastna futbolna grupa (rou-bul.csv). Nesse caso, a competição é a mesma em dois países: decidir se a linha MKD fica (títulos macedônios pela RSSSF) ou se sai para a BUL.

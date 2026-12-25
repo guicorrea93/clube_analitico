@@ -509,21 +509,17 @@ BLR;BR;Brest;região
 BLR;HO;Homiel (Gomel);região
 BLR;HR;Hrodna (Grodno);região
 BLR;MA;Mahilioŭ (Mogilev);região
-BLR;HM;Minsk (cidade);região
+BLR;HM;Minsk (cidade);cidade
 BLR;MI;Minsk (voblast);região
 BLR;VI;Viciebsk (Vitebsk);região
 LTU;KU;Kaunas;distrito
 LTU;KL;Klaipėda (região de Memel);distrito
 LTU;SA;Šiauliai;distrito
 MLT;GOZ;"Gozo (ilha de Gozo e Comino), área da Gozo Football Association; código criado, porque as subdivisões ISO de Malta são os 68 conselhos locais";ilha
-GEO;AB;Abcásia;região
 GEO;TB;Tbilisi;região
 NIR;ANT;County Antrim & District FA (North East Ulster FA): Antrim e Down;associação
 NIR;MUL;Mid-Ulster Football Association: Armagh, leste de Tyrone e oeste de Down;associação
 NIR;NWI;North West of Ireland Football Association: Londonderry e parte de Tyrone;associação
-MNE;SRE;Região Centro (Srednja regija: Podgorica, Nikšić, Danilovgrad, Kolašin, Tuzi, Šavnik, Plužine);região
-MNE;SJE;Região Norte (Sjeverna regija: Pljevlja, Bijelo Polje, Berane, Rožaje, Plav, Gusinje, Mojkovac, Žabljak...);região
-MNE;JUZ;Região Sul (Južna regija: Bar, Budva, Cetinje, Herceg Novi, Kotor, Tivat, Ulcinj);região
 MNE;CLP;Subassociação de Cetinje (Cetinjski loptački podsavez), 1930-1945;subassociação
 WAL;NWC;Associação da Costa Norte de Gales (North Wales Coast FA);área
 WAL;CWA;Associação do Centro de Gales (Central Wales FA);área

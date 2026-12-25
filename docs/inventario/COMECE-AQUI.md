@@ -30,10 +30,10 @@ o que o Clube Analítico já tem e o que falta, e em que ordem buscar.
 | 0 | **Brasil**: já está feito (571 linhas). Só fechar as pendências da seção 7. |
 | 1 | **América do Sul**: os 9 países da CONMEBOL e as competições continentais da CONMEBOL. Entram também as **globais** (Mundial de Clubes da FIFA) e as **intercontinentais** (Copa Intercontinental, Interamericana, Suruga Bank, Copa Rio de 1951-52...). A Pequeña Copa del Mundo saiu em 23/12: era torneio de convite de uma empresa privada. |
 | 2 | **Europa** (UEFA): os países, as continentais da UEFA e as internacionais da região (Copa Mitropa, Copa Latina, Copa dos Bálcãs, ligas nórdicas e bálticas, BeNe League...). |
-| 3 | **CONCACAF**, do mesmo jeito. |
-| 4 | **Ásia** (AFC). |
-| 5 | **África** (CAF). |
-| 6 | **Oceania** (OFC). |
+| 3 | **Oceania** (OFC). O Guilherme trocou a ordem em 24/12/2026: a Oceania vem logo depois da Europa. |
+| 4 | **CONCACAF**, do mesmo jeito. |
+| 5 | **Ásia** (AFC). |
+| 6 | **África** (CAF). |
 
 Dentro de cada confederação, os países vão na **ordem do ranking** do plano de coleta (`docs/coleta/plano-de-coleta.md`,
 seção 1.1; a lista em ordem está na seção 3 do `coleta/comum-<confederação>/COMECE-AQUI.md` de cada uma). Os países que
@@ -306,7 +306,7 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
-**Etapa 2 (Europa), bloco 5: feito em 24/12/2026, ainda sem commit** (o Guilherme dá o "sim"). **Com ele, a UEFA está
+**Etapa 2 (Europa), bloco 5: feito em 24/12/2026.** No GitHub: 9ae21cd6e. A revisão das dúvidas está descrita abaixo. **Com ele, a UEFA está
 completa na 1ª passada:** 1.594 competições e 81 partes, em 60 códigos de país (55 federações de hoje e YUG, URS, TCH, GDR,
 SAA).
 - Frentes (workflow `docs/inventario/workflow-europa-bloco5.js`): Macedônia do Norte e Albânia, Belarus e Lituânia,
@@ -318,11 +318,15 @@ SAA).
   Luxemburgo 10/0, Montenegro 11/0 (com Cetinje), País de Gales 49/0, San Marino 5/0. As 14 ligas principais ganharam o slug.
 - Total do inventário: 2.756 linhas, com 2.534 competições e 222 partes. Páginas: UEFA 4,2 MB (perto do limite de 5 MB:
   se crescer na revisão, dividir a UEFA em duas páginas), CONMEBOL 2,1 MB.
-- Decisões da junção e as 98 dúvidas (ainda não revistas) em `duvidas.md`, "Etapa 2, Europa, bloco 5". A conferência não
+- Decisões da junção e as 98 dúvidas em `duvidas.md`, "Etapa 2, Europa, bloco 5".
+- **Revisão das dúvidas (24/12, revisor e aplicador por frente):** decisões em `europa-bloco5-decisoes.md`, resumo em
+  `duvidas.md`, "Revisão das dúvidas do bloco 5": total 2.527 competições e 222 partes; UEFA com 1.587 competições e 81
+  partes, página de 4,3 MB. **A Europa está fechada** (os 5 blocos e as 5 revisões); só restam as abertas sem fonte. A conferência não
   achou repetidas; os campeonatos antigos da Estônia e da Lituânia viraram partes, e saíram uma liga amadora lituana e uma
   copa de caridade de Belfast.
 
-**Próximo passo:** revisar as dúvidas do bloco 5 e depois a etapa 3 (CONCACAF), com o mesmo desenho.
+**Próximo passo:** a etapa 3, **Oceania** (ordem nova do Guilherme, 24/12), com o mesmo desenho: frentes por país na ordem
+do ranking, conferência, junção, revisão das dúvidas. A página da OFC vai ser `inventario-ofc.html`.
 
 **Etapa 2 (Europa), bloco 4: feito em 24/12/2026.** No GitHub: f9e3e02fc. A revisão das dúvidas está descrita abaixo.
 - Frentes (workflow `docs/inventario/workflow-europa-bloco4.js`): Sérvia e Iugoslávia, Rússia e URSS, Islândia e Irlanda,
