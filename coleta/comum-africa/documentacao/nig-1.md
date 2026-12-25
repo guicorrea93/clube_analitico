@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 3808 (3719 com placar); **gols:** 8152; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 46; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 56 edições; **tabelas publicadas guardadas para conferência:** 362 linhas.
-- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
+- **No banco:** ainda não; **último commit do pacote:** ccb16f587.
 - **Observação da competição:** Campeonato nacional do Níger (Championnat National, Ligue 1, Superligue) de 1966 a 2025/26, como a lista de campeões da RSSSF: 55 campeões e 2019/20 sem campeão (abandonada e anulada pela Covid-19). A era colonial (1952/53 a 1955/56) e os anos sem campeonato (1972, 1979, 1995 e 2002) ficam de fora. De 1966 a 1987 e em 1990, só o campeão.
 
 ## 2. Edições, fontes e regras

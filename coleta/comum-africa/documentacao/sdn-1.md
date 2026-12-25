@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 4497 (4490 com placar); **gols:** 10162; **gols com autor:** 21 (0%); **cartões:** 0.
 - **Clubes:** 54; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 61 edições; **tabelas publicadas guardadas para conferência:** 461 linhas.
-- **No banco:** sim; **último commit do pacote:** dfcdd90fb.
+- **No banco:** sim; **último commit do pacote:** ccb16f587.
 - **Observação da competição:** Aviso: a contagem de títulos usada no Sudão (as Wikipédias en, fr e ar e a imprensa) difere da lista da RSSSF nos anos 1960 e 1970 e em 1988; aqui vale a RSSSF, a única com o vice de cada ano (decisão D-44). Campeonato nacional do Sudão de 1962 a 2026, como a lista de campeões da RSSSF: o playoff entre os campeões provinciais (o "Shield") até o início dos anos 1990 e a liga nacional depois. Dois campeonatos em 1974; 2022/23 abandonado, sem campeão; sem a "Super league" de 2024 (não oficial). Pontos 3-1-0 em todas as tabelas (desde 1994).
 
 ## 2. Edições, fontes e regras
@@ -352,7 +352,7 @@ ano_inicio da temporada.
 
 ## 9. Pendências e próximos passos
 
-- 2026: título decidido fora de campo. A RSSSF dá o Al-Merreikh (clássico de 10/06 dado 2-0 em 13/07); o comitê de recursos anulou isso em novembro de 2026 e o pacote dá o Al-Hilal de Omdurman, com o 0-1 de campo. O Al-Merreikh recorreu ao CAS: quando sair a decisão, conferir e, se mudar, tirar a correção (explicacoes.py). Conferido em 10/12/2026: sem decisão do CAS (decisão D-28: fica o Al-Hilal; conferir de tempos em tempos).
+- 2026: título decidido fora de campo. A RSSSF dá o Al-Merreikh (clássico de 10/06 dado 2-0 em 13/07); o comitê de recursos anulou isso em novembro de 2026 e o pacote dá o Al-Hilal de Omdurman, com o 0-1 de campo. O Al-Merreikh recorreu ao CAS: quando sair a decisão, conferir e, se mudar, tirar a correção (explicacoes.py). Conferido em 10/12 e 25/12/2026: sem decisão do CAS nem audiência marcada (as notícias param em 11/11/2026; decisão D-28: fica o Al-Hilal; conferir de tempos em tempos).
 - 1962 a 1998 (a era do "Shield", o playoff dos campeões provinciais, e os primeiros anos da liga): só o campeão e o vice da RSSSF, mais os primeiros colocados de 1992 a 1994 e de 1998; 2001 só com a tabela; 2002 e 2003 com jogos incompletos. Fonte que resolveria: jornais de Cartum (Al-Ayam, Al-Sahafa) ou o arquivo da federação.
 - A lista de campeões da Wikipédia diverge da RSSSF nos anos 1960 e 1970 (um ano deslocada em 1967 a 1969; 1971, 1975 e 1978 cancelados; 1973) e em 1988 (Al-Mawrada); o vice de 1962 a 2006 e o de 2025 só têm a RSSSF.
 - Autores dos gols só em 21 gols de 2009; artilheiros e cartões, nenhum. O ogol só tem jogos de 2008 a 2010, 2017 e 2018 em diante.

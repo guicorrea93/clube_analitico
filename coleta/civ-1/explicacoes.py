@@ -72,6 +72,27 @@ CORRIGE: dict[tuple[str, str], dict] = {
     **{("2001", f"ivo01:{k}"): {"data": None, "nota": _R6_2001, "motivo": "\"Round 6 [Mar 7-9]\", entre a rodada 5 (31/03 a "
                                                                         "06/04) e a 7 (14/04): data deixada em branco"}
        for k in range(76, 82)},
+    # datas pela 3ª fonte (CIV1-013, pesquisa de 25/12): o Soccerway dava outra data e a imprensa marfinense decide
+    ("2019/20", "ivo2020:253"): {"data": "2020-02-07",
+                                 "motivo": "a RSSSF dá 07/01/2020; o Soccerway e o Le Kpakpato Sportif (prévia de 06/02 e "
+                                           "crônica de 07/02/2020, \"match inaugural de la 16e journée\") dão 07/02/2020 "
+                                           "(CIV1-013)"},
+    **{("2012/13", f"ivo2013:{k}"): {"data": "2013-01-27",
+                                     "motivo": "a RSSSF dá 26/01/2013; o Soccerway e a Xinhua (Abidjan.net, 28/01/2013: a "
+                                               "12ª rodada foi \"disputée vendredi et dimanche\", sem jogo no sábado) dão "
+                                               "27/01/2013 (CIV1-013)"}
+       for k in range(174, 179)},
+    ("2017/18", "ivo2018:256"): {"data": None,
+                                 "nota": "jogo adiado em março; a tabela do Fraternité Matin de 16/04/2018 ainda não o "
+                                         "conta e a de 31/05 já conta: jogado entre 17/04 e 30/05/2018, dia sem fonte",
+                                 "motivo": "a RSSSF dá 11/04 e o Soccerway 12/03, as duas erradas pelas tabelas do "
+                                           "Fraternité Matin (16/04 sem o jogo; 31/05 com ele): sem data (CIV1-013)"},
+    # mando pela 3ª fonte (CIV1-013, D do Guilherme 25/12, opção A): sport-ivoire, mondialsport, ami-sportif e afad.ci
+    # dão o ISCA como mandante na 18ª rodada, como o Soccerway (a RSSSF e o Eurosport dão o SOL)
+    ("2024/25", "ivo2025:296"): {"troca_mando": True,
+                                 "obs": "mando pela imprensa marfinense e pelo Soccerway (a RSSSF dá SOL FC x Inova SCA)",
+                                 "motivo": "mando do ISCA (sport-ivoire 16/02/2025, mondialsport, ami-sportif, afad.ci e o "
+                                           "Soccerway); a RSSSF e o Eurosport dão o SOL (CIV1-013)"},
 }
 ANULA_CLUBE: dict[str, tuple[str, str]] = {}
 TABELAS_FORA: dict[tuple[str, str], str] = {}

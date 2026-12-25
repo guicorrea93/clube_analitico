@@ -130,6 +130,8 @@ PENDENCIAS: dict[str, list[str]] = {
         "decididos de outro jeito?); nenhum placar mudado.",
         "Rebaixamento marcado só onde a página diz (tabela ou nota); nos anos 1970 e 1980, sem informação.",
         "Autores dos gols quase nenhum; artilheiros, nenhum. Fonte que resolveria: o ogol jogo a jogo (2008/09 em diante).",
+        "2008/09: 28 datas do ogol diferentes das da RSSSF; fica a RSSSF (CMR1-004, fechado em 25/12): o Soccerway "
+        "guardado no Internet Archive dá a data da RSSSF em 25 (os outros 3 sem fonte).",
         "Identidade a conferir: Heartland = Iwuanyanwu Nationale; Dolphin = Eagle Cement; Ifeanyi Ubah = Gabros "
         "International; ABS = Bukola Babes; NITEL Vasco = P&T Vasco da Gama; o \"Akwa Star...\" do ogol de 2011/12 = Akwa "
         "United.",
@@ -162,11 +164,11 @@ PENDENCIAS: dict[str, list[str]] = {
         "Identidade a conferir: os dois Aigle Royal (\"Aigle\" sozinho até 2004 = o do Moungo, de Nkongsamba; de 2005 a"
         " 2023 = o da Menoua, de Dschang; 2024/25 = o do Moungo); PWD Bamenda x PWD Kumba; Unisport du Haut-Nkam = "
         "Unisport de Bafang. O Botafogo de Buéa (2004) e o de Douala (2015-2016) são dois clubes (D-66 b).",
-        "Datas de 2017 (33 jogos) e 2018 (12) diferentes no ogol: fica a RSSSF (CMR1-004). A única 3ª fonte achada (a"
-        " Wikipédia en de 2017, Union Douala 3-3 YOSA em 22/03) dá a data da RSSSF; o worldfootball.net recusa o "
-        "acesso. Fonte que resolveria: o Cameroon Tribune ou a FECAFOOT.",
+        "Datas de 2017 (33 jogos) e 2018 (12) diferentes no ogol: fica a RSSSF (CMR1-004, fechado em 25/12). A 3ª "
+        "fonte (o Soccerway de 2017 e o Betexplorer de 2018 guardados no Internet Archive) dá a data da RSSSF em 39 "
+        "dos 45 (os outros 6 sem fonte) e nenhuma a do ogol, que dá a data-base da rodada, não a do jogo adiado.",
         "Revisão de 24/12: RC5-125 feito (2001: Unisport com -3; os pontos de Coton Sport e Olympic Mvolyé pelos "
-        "jogos, com a tabela oficial na observação). Fica o CMR1-004.",
+        "jogos, com a tabela oficial na observação). O CMR1-004 fechou em 25/12 (3ª fonte).",
     ],
     "tan-1": [
         "1965 a 1998: só o campeão (1966 a 1982 e 1990 a 1995), só os primeiros colocados (1965, 1983, 1995/96) ou só a "
@@ -218,7 +220,8 @@ PENDENCIAS: dict[str, list[str]] = {
         "2026: título decidido fora de campo. A RSSSF dá o Al-Merreikh (clássico de 10/06 dado 2-0 em 13/07); o comitê de "
         "recursos anulou isso em novembro de 2026 e o pacote dá o Al-Hilal de Omdurman, com o 0-1 de campo. O Al-Merreikh "
         "recorreu ao CAS: quando sair a decisão, conferir e, se mudar, tirar a correção (explicacoes.py). Conferido em "
-        "10/12/2026: sem decisão do CAS (decisão D-28: fica o Al-Hilal; conferir de tempos em tempos).",
+        "10/12 e 25/12/2026: sem decisão do CAS nem audiência marcada (as notícias param em 11/11/2026; decisão D-28: "
+        "fica o Al-Hilal; conferir de tempos em tempos).",
         "1962 a 1998 (a era do \"Shield\", o playoff dos campeões provinciais, e os primeiros anos da liga): só o campeão "
         "e o vice da RSSSF, mais os primeiros colocados de 1992 a 1994 e de 1998; 2001 só com a tabela; 2002 e 2003 com "
         "jogos incompletos. Fonte que resolveria: jornais de Cartum (Al-Ayam, Al-Sahafa) ou o arquivo da federação.",
@@ -263,8 +266,12 @@ PENDENCIAS: dict[str, list[str]] = {
         "Identidade a conferir: USC Bassam = Onze Frères (campeão de 1960 e 1961); o \"ASI Abengourou Issia-Wazzi\" de "
         "1991 e 1993 entrou como AS Indenié; \"San Pedro\" até 2014 é o Séwé Sport e depois o FC San-Pédro; \"Bouaké\" "
         "até 2013 é o ASC Bouaké (o Alliance em 1998, pela tabela) e depois o Bouaké FC; AS Dibo e Lazer sem cidade.",
-        "Revisão de 24/12 (CIV1-001 a 023): feita, menos o CIV1-013 (datas de 9 jogos de 2017/18, 2019/20 e 2024/25 e"
-        " o mando de Issia x Stella de 2008 diferentes no Soccerway; fica a RSSSF até uma 3ª fonte). Faltam jogos: "
+        "Revisão de 24/12 (CIV1-001 a 023): feita. CIV1-013 (datas e mandos diferentes no Soccerway) pela 3ª fonte "
+        "em 25/12 (Fraternité Matin, sport-ivoire.ci, Xinhua no Abidjan.net, Le Kpakpato Sportif): a RSSSF certa em 17 "
+        "jogos e no mando de Issia x Stella de 2008; corrigidos pelo Soccerway 2019/20 SOL x Tanda (07/02/2020) e os 5 "
+        "da 12ª rodada de 2012/13 (27/01/2013); 2017/18 San-Pédro x WAC sem data (entre 17/04 e 30/05); 2024/25 Inova "
+        "SCA x SOL FC (18ª) com o mando da imprensa marfinense. Ficam: 2017/18 WAC x Bassam (10/05, sem prova) e 10 "
+        "jogos de 1 a 4 dias sem 3ª fonte. Faltam jogos: "
         "1999, 9 da 1ª fase; 2011, 9 da 1ª fase e os 6 do grupo do rebaixamento; 2012, 14 da 1ª fase. 2012, grupo A: "
         "não se sabe que jogos do Africa Sports e do EF Yéo Martial foram dados por 0-5 (ficam com o placar de "
         "campo).",
@@ -379,7 +386,10 @@ PENDENCIAS: dict[str, list[str]] = {
         "Ahmedi; Nouakchott King's = ASC Zem-Zem = NASR de Sebkha; FC Ksar = ACS Ksar; ASC Police = ASC Corpus "
         "Police; AS Armée Nationale = AS Forces Armées (ASFA); separados: os cinco Trarza de Rosso (SDPA, FC Trarza, "
         "Legwareb, Nadi Sporting, Médine), Amicale Douanes e AS Douanes, Ittihad Assaba e ASC Itihad de Sélibaby.",
-        "Revisão de 24/12 (MTN1-001 a 022): feita, menos o MTN1-011 (diferenças com o Soccerway, sem 3ª fonte). Ficam"
+        "Revisão de 24/12 (MTN1-001 a 022): feita. MTN1-011 (diferenças com o Soccerway) pela 3ª fonte em 25/12 "
+        "(calendário da FFRIM no Internet Archive e no ffrim.org, FFRIM TV, Essirage, Maurifoot): 2015/16 Police 2-0 "
+        "Kédia (a tabela da RSSSF conta 2-1) e 5 mandos pelo Soccerway; a RSSSF certa nos outros 4 placares e em 3 "
+        "mandos; sem fonte: 2015/16 Ksar x Police (2-1 no FFRIM TV, 2-0 no Essirage), os outros mandos e as datas. Ficam"
         " com nota: o 1-0 da RSSSF do MTN1-009 (falta outra fonte) e os 2 jogos de 2019/20 do MTN1-010 com o mando "
         "provavelmente invertido. 2024/25: a tabela publicada diverge no AS Pompiers e no FC Nzidane (2-2 de três "
         "fontes contra o 1-1 da RSSSF), explicado no relatório.",
@@ -425,7 +435,7 @@ PENDENCIAS: dict[str, list[str]] = {
         "ASC La Linguère, Renaissance de Dakar e RS Yoff, Touré Kunda e Mbour Petite Côte. Nomes com a cidade: AS "
         "Douanes de Dakar e ASC Police de Dakar (os da Mauritânia estão na mtn-1).",
         "Revisão de 24/12 (SEN1-001 a 027): feita, menos o SEN1-017 (rebaixados de 1988/89, CSS e \"Sonacos (1988)\", "
-        "só na Wikipédia fr: espera uma 2ª fonte). 2013: com o Touré Kunda juntado ao Mbour Petite Côte, o ogol casa "
+        "só na Wikipédia fr, que copia a RSSSF e se contradiz; a pesquisa de 25/12 não achou 2ª fonte: sem a marca). 2013: com o Touré Kunda juntado ao Mbour Petite Côte, o ogol casa "
         "todos os jogos; o DUC x Mbour PC diverge (RSSSF 1-0, ogol 2-1), fica a RSSSF (a tabela fecha). Identidade "
         "pela D-150 C, D-151 A e D-152 A.",
     ],

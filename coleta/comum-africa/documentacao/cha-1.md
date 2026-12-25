@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 393 (386 com placar); **gols:** 1224; **gols com autor:** 7 (1%); **cartões:** 0.
 - **Clubes:** 54; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 34 edições; **tabelas publicadas guardadas para conferência:** 89 linhas.
-- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
+- **No banco:** ainda não; **último commit do pacote:** ccb16f587.
 - **Observação da competição:** Campeonato nacional do Chade (Championnat National, LINAFOOT, Championnat National Intégral) de 1961/62 a 2025/26, como a lista de campeões da RSSSF: 34 edições, 32 com campeão e 2016 e 2017 sem campeão (abandonadas). Ficam de fora os anos de campeão desconhecido e os não disputados, inclusive 2010, 2011, 2012 e 2014, em que só houve a liga de N'Djaména (regional). De 1961/62 a 2008 só o campeão; jogos de 2009/10 em diante.
 
 ## 2. Edições, fontes e regras

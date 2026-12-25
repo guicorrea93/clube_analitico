@@ -52,7 +52,7 @@ Gerado por `python coleta/mtn-1/importar.py`. Pacote em `data/coleta/mtn-1/pacot
 | 2012/13 | 14 | 182 (182) | 434 | 0 | 1 / 0 | FC Nouadhibou | pontos corridos |
 | 2013/14 | 14 | 126 (126) | 320 | 0 | 4 / 0 | FC Nouadhibou | 2 grupos + grupos do título e do rebaixamento |
 | 2014/15 | 14 | 182 (182) | 472 | 0 | 1 / 0 | FC Tevragh-Zeïne | pontos corridos |
-| 2015/16 | 13 | 156 (156) | 389 | 0 | 1 / 0 | FC Tevragh-Zeïne | pontos corridos |
+| 2015/16 | 13 | 156 (156) | 388 | 0 | 0 / 1 | FC Tevragh-Zeïne | pontos corridos |
 | 2016/17 | 14 | 182 (182) | 446 | 0 | 1 / 0 | ASAC Concorde | pontos corridos |
 | 2017/18 | 14 | 182 (182) | 465 | 0 | 1 / 0 | FC Nouadhibou | pontos corridos |
 | 2018/19 | 14 | 183 (183) | 416 | 0 | 1 / 0 | FC Nouadhibou | pontos corridos |
@@ -276,6 +276,13 @@ Gerado por `python coleta/mtn-1/importar.py`. Pacote em `data/coleta/mtn-1/pacot
 ### 2015/16
 
 - o ASC Guemeul desistiu ("FC Guemeul de Satara (Rosso) withdrew"): 13 clubes
+- tabela publicada x jogos — maur2016:50: ASC Police tabela [24, 8, 6, 10, 26, 28] jogos [24, 8, 6, 10, 26, 27] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- tabela publicada x jogos — maur2016:50: ASC Kédia tabela [24, 3, 5, 16, 18, 47] jogos [24, 3, 5, 16, 17, 47] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- provável jogo da diferença: ASC Kédia 2-1 ASC Police (2015-12-26, maur2016:174); com 3-1 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
+- provável jogo da diferença: ASC Police 2-0 ASC Kédia (2016-05-01, maur2016:343); com 2-1 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
+- corrigido — AS Garde Nationale x FC Toujounine (2015-12-20): mando invertido: o calendário da FFRIM e o FFRIM TV dão Garde 3-0 Toujounine em 20/12/2015, como o Soccerway (MTN1-011)
+- corrigido — AS Garde Nationale x ASAC Concorde (2016-01-03): mando invertido: o calendário da FFRIM e o FFRIM TV dão Garde 2-1 Concorde em 03/01/2016, como o Soccerway (MTN1-011)
+- corrigido — ASC Police x ASC Kédia (2016-05-01): placar 2-0 (FFRIM TV "AS POLICE 2-0 ASC KEDIA 23em journée", Essirage e Soccerway); a RSSSF dá 2-1 (MTN1-011)
 - decidido fora de campo — FC Ksar ASC SNIM (2015-12-13): awarded 0-3; originally 0-1, Ksar fielded ineligible player
 
 ### 2016/17
@@ -284,8 +291,11 @@ Gerado por `python coleta/mtn-1/importar.py`. Pacote em `data/coleta/mtn-1/pacot
 
 ### 2017/18
 
-- ogol: 157 jogos casados (edição 125155 do ogol, 169 jogos)
+- ogol: 156 jogos casados (edição 125155 do ogol, 169 jogos)
+- corrigido — FC Teïssir x FC Tevragh-Zeïne (2017-12-19): mando invertido: o site da FFRIM e o Maurifoot dão Teïssir 2-8 Tevragh-Zeïne em 19/12/2017, como o Soccerway (MTN1-011)
+- corrigido — Chemal FC x AS Garde Nationale (2018-02-24): mando invertido: o site da FFRIM e o FFRIM TV dão Chemal (Tidjikja) 2-0 Garde em 24/02/2018, como o Soccerway (MTN1-011)
 - corrigido — Chemal FC x ASAC Concorde (2018-04-14): mando invertido: o Concorde já era o mandante no 1º turno (20/11/2017); o Soccerway dá Chemal 1-0 Concorde em 14/04/2018 (MTN1-010)
+- corrigido — ASAC Concorde x FC Teïssir (2018-06-10): mando invertido: o site da FFRIM dá Concorde 2-1 Teïssir em 10/06/2018, como o Soccerway (MTN1-011)
 - data diferente no ogol — FC Nouadhibou x Chemal FC: RSSSF 2017-12-21, ogol 2017-12-17; fica a da RSSSF
 - data diferente no ogol — FC Nouadhibou x Nouakchott King's: RSSSF 2018-02-16, ogol 2018-02-11; fica a da RSSSF
 - data diferente no ogol — ASC Kédia x FC Tevragh-Zeïne: RSSSF 2018-03-17, ogol 2018-03-21; fica a da RSSSF

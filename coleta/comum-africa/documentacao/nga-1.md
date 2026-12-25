@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 8906 (8832 com placar); **gols:** 17813; **gols com autor:** 78 (0%); **cartões:** 0.
 - **Clubes:** 82; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 802 linhas.
-- **No banco:** sim; **último commit do pacote:** e7c6e0946.
+- **No banco:** sim; **último commit do pacote:** ccb16f587.
 - **Observação da competição:** 1ª divisão nigeriana (hoje Nigeria Premier Football League) desde a criação da liga nacional, de 1972 a 2025/26. Sem a Amachree Gold Cup de 1971 (torneio anterior à liga). 2018 e 2019/20 abandonados, sem campeão. Pontos 2-1-0 (vitória, empate, derrota) até 1989; de 1990 a 1994, 3 por vitória, 2 por empate com gols e 1 por empate sem gols; 3-1-0 desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -419,6 +419,7 @@ ano_inicio da temporada.
 - 2009/10 a 2011/12: os jogos do ogol não fecham com a tabela da RSSSF em vários clubes (placar de campo de jogos decididos de outro jeito?); nenhum placar mudado.
 - Rebaixamento marcado só onde a página diz (tabela ou nota); nos anos 1970 e 1980, sem informação.
 - Autores dos gols quase nenhum; artilheiros, nenhum. Fonte que resolveria: o ogol jogo a jogo (2008/09 em diante).
+- 2008/09: 28 datas do ogol diferentes das da RSSSF; fica a RSSSF (CMR1-004, fechado em 25/12): o Soccerway guardado no Internet Archive dá a data da RSSSF em 25 (os outros 3 sem fonte).
 - Identidade a conferir: Heartland = Iwuanyanwu Nationale; Dolphin = Eagle Cement; Ifeanyi Ubah = Gabros International; ABS = Bukola Babes; NITEL Vasco = P&T Vasco da Gama; o "Akwa Star..." do ogol de 2011/12 = Akwa United.
 
 ## 10. Arquivos e comandos

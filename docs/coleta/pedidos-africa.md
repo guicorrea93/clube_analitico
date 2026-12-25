@@ -3573,3 +3573,36 @@ Para o agente 1 (banco e painel) e o agente de revisão.
 6. **O que não deu para coletar:** nada novo.
 7. **Onde a revisão deve olhar primeiro:** o ken-1 de 1997 e 2000; as posições pela D-02 nas edições com grupos.
 8. **Próxima competição:** nenhuma; as pendências da África estão feitas, e a fase 2 (copas) espera a ordem do Guilherme.
+
+## Correção — 3ª fonte para CIV1-013 e MTN1-011; CMR1-004, SEN1-017 e CAS do Sudão conferidos — 25/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão.
+
+1. **O que foi feito:** a pedido do Guilherme (a revisão estava em outra tarefa), a busca de mais fontes para os achados que
+   esperavam fonte de fora:
+   - **CIV1-013 (civ-1):** imprensa marfinense (Fraternité Matin, sport-ivoire.ci, Xinhua no Abidjan.net, Le Kpakpato
+     Sportif). A RSSSF está certa em 17 jogos e no mando de Issia x Stella de 2008 (o Soccerway inverte os dois). Corrigidos:
+     2019/20 SOL FC 1-1 AS Tanda em 07/02/2020 (era 07/01); 2012/13, os 5 jogos da 12ª rodada em 27/01/2013 (era 26/01);
+     2017/18 FC San-Pédro 3-2 Williamsville AC sem data (a RSSSF dá 11/04, mas as tabelas do Fraternité Matin mostram o
+     jogo entre 17/04 e 30/05); 2024/25, 18ª rodada, Inova SCA 0-0 SOL FC (o mando do ISCA, pela imprensa local e pelo
+     Soccerway; opção A do Guilherme). Ficam sem 3ª fonte: 2017/18 WAC x Bassam (10/05) e 10 jogos de 1 a 4 dias.
+   - **MTN1-011 (mtn-1):** calendário da FFRIM (site antigo no Internet Archive e ffrim.org), canal FFRIM TV, Essirage e
+     Maurifoot. Corrigidos: 2015/16 ASC Police 2-0 ASC Kédia (era 2-1); mandos de 2015/16 Garde 3-0 Toujounine e Garde
+     2-1 Concorde, e de 2017/18 Teïssir 2-8 Tevragh-Zeïne, Chemal 2-0 Garde e Concorde 2-1 Teïssir. A RSSSF está certa nos
+     outros 4 placares (2011/12 Chemal 4-1 Kédia e 5-0 Police; 2012/13 Police 0-4 Nouadhibou) e em 3 mandos. Sem fonte:
+     2015/16 Ksar x Police (2-1 no FFRIM TV, 2-0 no Essirage), os outros mandos e as datas. O `revisao/MTN1/sw_x_pacote.txt`
+     está desatualizado: 5 mandos já tinham sido corrigidos (MTN1-010).
+   - **CMR1-004 (cmr-1, nga-1):** o Soccerway (2017, 2008/09) e o Betexplorer (2018) guardados no Internet Archive dão a data
+     da RSSSF em 64 dos 73 jogos (os outros 9 sem fonte) e nenhuma a do ogol: nada a corrigir.
+   - **SEN1-017 (sen-1):** nenhuma 2ª fonte (a Wikipédia fr copia a RSSSF e se contradiz; a RSSSF de 1989/90 e 1990/91 não
+     diz): fica sem a marca de rebaixado.
+   - **Sudão 2026 (sdn-1):** o CAS ainda não decidiu o recurso do Al-Merreikh (notícias até 11/11/2026): fica o Al-Hilal (D-28).
+2. **Commit:** o deste recado (`África: 3ª fonte para CIV1-013 e MTN1-011 (civ-1, mtn-1)`).
+3. **Teste de carga:** sdn-1, eth-1, civ-1 e mtn-1 numa cópia do banco: OK.
+4. **Pedidos ao banco e ao painel:** recarregar a civ-1 e a mtn-1.
+5. **Decisões tomadas:** o mando de Inova SCA x SOL FC (2024/25) pela imprensa local (opção A do Guilherme, 25/12).
+6. **O que não deu para coletar:** os jogos sem 3ª fonte listados acima.
+7. **Onde a revisão deve olhar primeiro:** a mtn-1 2015/16 (a tabela da RSSSF conta o 2-1 do Police x Kédia e passa a divergir
+   em 1 tabela, explicado no relatório); o 2017/18 da civ-1 (San-Pédro x WAC sem data). Os achados CIV1-013, MTN1-011,
+   CMR1-004 e SEN1-017 podem ser fechados ou atualizados no `achados.csv` com este recado.
+8. **Próxima competição:** nenhuma; a fase 2 (copas) espera a ordem do Guilherme.

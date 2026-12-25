@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 5164 (5127 com placar); **gols:** 10403; **gols com autor:** 91 (1%); **cartões:** 0.
 - **Clubes:** 89; **artilheiros:** 14 edições com artilheiro (14 linhas, com empates).
 - **Classificação final:** 49 edições; **tabelas publicadas guardadas para conferência:** 533 linhas.
-- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
+- **No banco:** ainda não; **último commit do pacote:** ccb16f587.
 - **Observação da competição:** Campeonato nacional de Moçambique (Campeonato Nacional, Liga Moçambicana, Moçambola) de 1976 a 2026, como a lista de campeões da RSSSF: 49 campeões. A era colonial (1955 a 1974), a mini-liga não oficial de 1998 e 2020 (cancelado antes da 1ª rodada) ficam de fora. Até 1999, a fase de zonas e a fase final (sem os campeonatos provinciais).
 
 ## 2. Edições, fontes e regras

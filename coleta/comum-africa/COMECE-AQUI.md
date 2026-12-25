@@ -425,6 +425,12 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     54 ligas regeradas e conferidas contra o GitHub: 39 mudam (datas, rodadas, a ordem dos eliminados), nenhum rebaixado
     nem tabela publicada muda, e o vice só muda onde estava errado (ken-1 1997 Gor Mahia; 2000 Oserian, com a fase final
     do minitorneio lida pela ken-1). O que sobra para o agente 1 está no recado do `pedidos-africa.md`.
+    No GitHub ccb16f58. **3ª fonte para o que esperava fonte de fora (25/12, ordem do Guilherme; a revisão estava em
+    outra tarefa):** CAS do Sudão sem decisão (fica o Al-Hilal); SEN1-017 sem 2ª fonte (sem a marca); CMR1-004 fechado
+    (a RSSSF certa em 64 dos 73: Soccerway e Betexplorer guardados no Internet Archive); CIV1-013: 7 datas e 1 mando
+    corrigidos (2019/20, 2012/13, 2017/18, 2024/25 com o mando do ISCA, opção A do Guilherme); MTN1-011: 1 placar
+    (2015/16 Police 2-0 Kédia) e 5 mandos corrigidos pela federação. Detalhes no `documentar.py` e no recado do
+    `pedidos-africa.md`.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)

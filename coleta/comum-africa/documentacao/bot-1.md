@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 5565 (5500 com placar); **gols:** 14512; **gols com autor:** 359 (2%); **cartões:** 0.
 - **Clubes:** 51; **artilheiros:** 4 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 51 edições; **tabelas publicadas guardadas para conferência:** 480 linhas.
-- **No banco:** sim; **último commit do pacote:** e7c6e0946.
+- **No banco:** sim; **último commit do pacote:** ccb16f587.
 - **Observação da competição:** Campeonato nacional de Botsuana de 1967 a 2025/26, como a lista de campeões da RSSSF (Castle Super League, Premier League, FNB Premiership): 51 campeões. 1966, 1968 e 1971 a 1977 sem campeão conhecido; 2020/21 não teve campeonato. 1999 é a mini liga de transição (o título talvez não seja oficial) e 2003 a mini liga depois da briga entre as duas federações.
 
 ## 2. Edições, fontes e regras

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 8789 (8550 com placar); **gols:** 18412; **gols com autor:** 2293 (12%); **cartões:** 0.
 - **Clubes:** 131; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 832 linhas.
-- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
+- **No banco:** ainda não; **último commit do pacote:** ccb16f587.
 - **Observação da competição:** Campeonato nacional do Quênia de 1961 a 2025/26, como a lista de campeões da RSSSF (Kenyan National Football League, Super League, Premier League): 62 campeões, e 1961 e 1971 (abandonados) e 2021/22 (anulada) sem campeão. 1962 não teve campeonato. De 2002/03 a 2006/07 houve ligas paralelas; em 2003/04, a liga oficial e o torneio de 8 clubes que deu o título ao Ulinzi Stars.
 
 ## 2. Edições, fontes e regras

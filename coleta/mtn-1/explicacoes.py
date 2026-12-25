@@ -62,6 +62,28 @@ CORRIGE: dict[tuple[str, str], dict] = {
     ("2018/19", "maur2019:229"): {"inverte": True,
                                   "motivo": "mando invertido: o Chemal já era o mandante no 1º turno (29/09/2018); o "
                                             "Soccerway dá Tevragh-Zeïne 2-2 Chemal em 27/01/2019 (MTN1-010)"},
+    # (MTN1-011) 3ª fonte (pesquisa de 25/12): o canal FFRIM TV e o Essirage dão 2-0 ("خسر نادي الكديه من الشرطة بثنائية
+    # نظيفة"), como o Soccerway
+    ("2015/16", "maur2016:343"): {"gm": 2, "gv": 0,
+                                  "obs": "RSSSF 2-1; 2-0 no Soccerway, no canal da federação (FFRIM TV) e no Essirage",
+                                  "motivo": "placar 2-0 (FFRIM TV \"AS POLICE 2-0 ASC KEDIA 23em journée\", Essirage e "
+                                            "Soccerway); a RSSSF dá 2-1 (MTN1-011)"},
+    # (MTN1-011) mando invertido, confirmado pela federação (calendário da FFRIM, no Wayback ou no ffrim.org, e o FFRIM TV)
+    ("2015/16", "maur2016:167"): {"inverte": True,
+                                  "motivo": "mando invertido: o calendário da FFRIM e o FFRIM TV dão Garde 3-0 Toujounine "
+                                            "em 20/12/2015, como o Soccerway (MTN1-011)"},
+    ("2015/16", "maur2016:189"): {"inverte": True,
+                                  "motivo": "mando invertido: o calendário da FFRIM e o FFRIM TV dão Garde 2-1 Concorde "
+                                            "em 03/01/2016, como o Soccerway (MTN1-011)"},
+    ("2017/18", "maur2018:208"): {"inverte": True,
+                                  "motivo": "mando invertido: o site da FFRIM e o Maurifoot dão Teïssir 2-8 Tevragh-Zeïne "
+                                            "em 19/12/2017, como o Soccerway (MTN1-011)"},
+    ("2017/18", "maur2018:271"): {"inverte": True,
+                                  "motivo": "mando invertido: o site da FFRIM e o FFRIM TV dão Chemal (Tidjikja) 2-0 Garde "
+                                            "em 24/02/2018, como o Soccerway (MTN1-011)"},
+    ("2017/18", "maur2018:401"): {"inverte": True,
+                                  "motivo": "mando invertido: o site da FFRIM dá Concorde 2-1 Teïssir em 10/06/2018, como o "
+                                            "Soccerway (MTN1-011)"},
 }
 # nota de jogo (vai para a observação da partida), sem mudar o jogo: (temporada, "página:linha") -> nota
 NOTA_JOGO: dict[tuple[str, str], str] = {

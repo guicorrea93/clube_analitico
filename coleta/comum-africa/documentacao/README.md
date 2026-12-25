@@ -6,60 +6,60 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Egípcio | 73 (1948/49–2025/26) | 13 | 11574 | 3068 | 0 | 74 | 43 / 11 | sim | e7c6e0946 | 3 | [egy-1](egy-1.md) |
-| Campeonato Marroquino | 110 (1915/16–2025/26) | 41 | 11738 | 17 | 0 | 99 | 36 / 19 | sim | e7c6e0946 | 0 | [mar-1](mar-1.md) |
-| Campeonato Tunisiano | 109 (1907–2025/26) | 54 | 8322 | 780 | 0 | 73 | 34 / 11 | sim | e7c6e0946 | 1 | [tun-1](tun-1.md) |
-| Campeonato Argelino | 64 (1962/63–2025/26) | 0 | 15226 | 3833 | 0 | 81 | 22 / 39 | sim | 1127f788c | 0 | [alg-1](alg-1.md) |
-| Campeonato Sul-Africano | 55 (1971–2025/26) | 22 | 8108 | 4924 | 0 | 90 | 28 / 1 | sim | dfcdd90fb | 0 | [rsa-1](rsa-1.md) |
-| Campeonato Nigeriano | 55 (1972–2025/26) | 26 | 8906 | 78 | 0 | 82 | 13 / 8 | sim | e7c6e0946 | 0 | [nga-1](nga-1.md) |
-| Campeonato Ganês | 65 (1958–2025/26) | 39 | 6069 | 295 | 0 | 137 | 20 / 4 | sim | e7c6e0946 | 2 | [gha-1](gha-1.md) |
-| Campeonato Camaronês | 66 (1961–2026) | 37 | 6805 | 1137 | 0 | 86 | 23 / 2 | sim | e7c6e0946 | 1 | [cmr-1](cmr-1.md) |
-| Campeonato Tanzaniano | 62 (1965–2025/26) | 32 | 5945 | 1306 | 0 | 82 | 21 / 1 | sim | e7c6e0946 | 0 | [tan-1](tan-1.md) |
-| Campeonato Angolano | 48 (1979–2025/26) | 17 | 6488 | 436 | 0 | 88 | 27 / 3 | sim | dfcdd90fb | 0 | [ang-1](ang-1.md) |
-| Campeonato da RD Congo | 63 (1964–2025/26) | 21 | 4451 | 643 | 0 | 126 | 21 / 9 | sim | e7c6e0946 | 2 | [cod-1](cod-1.md) |
-| Campeonato Sudanês | 61 (1962–2026) | 35 | 4497 | 21 | 0 | 54 | 24 / 0 | sim | dfcdd90fb | 0 | [sdn-1](sdn-1.md) |
-| Campeonato Maliano | 57 (1966–2025/26) | 33 | 4568 | 444 | 0 | 52 | 19 / 2 | sim | e7c6e0946 | 0 | [mli-1](mli-1.md) |
-| Campeonato Marfinense | 67 (1960–2025/26) | 33 | 5218 | 235 | 0 | 59 | 23 / 5 | sim | e7c6e0946 | 23 | [civ-1](civ-1.md) |
-| Campeonato Líbio | 54 (1963/64–2025/26) | 7 | 5958 | 6 | 0 | 72 | 31 / 5 | sim | e7c6e0946 | 20 | [lby-1](lby-1.md) |
-| Campeonato Congolês | 53 (1961–2025) | 21 | 3491 | 303 | 0 | 92 | 16 / 0 | sim | e7c6e0946 | 27 | [cgo-1](cgo-1.md) |
-| Campeonato Zambiano | 65 (1962–2025/26) | 21 | 7522 | 12745 | 0 | 68 | 24 / 3 | sim | e7c6e0946 | 27 | [zam-1](zam-1.md) |
+| Campeonato Egípcio | 73 (1948/49–2025/26) | 13 | 11574 | 3068 | 0 | 74 | 43 / 11 | sim | ccb16f587 | 3 | [egy-1](egy-1.md) |
+| Campeonato Marroquino | 110 (1915/16–2025/26) | 41 | 11738 | 17 | 0 | 99 | 36 / 19 | sim | ccb16f587 | 0 | [mar-1](mar-1.md) |
+| Campeonato Tunisiano | 109 (1907–2025/26) | 54 | 8322 | 780 | 0 | 73 | 34 / 11 | sim | ccb16f587 | 1 | [tun-1](tun-1.md) |
+| Campeonato Argelino | 64 (1962/63–2025/26) | 0 | 15226 | 3833 | 0 | 81 | 22 / 39 | sim | ccb16f587 | 0 | [alg-1](alg-1.md) |
+| Campeonato Sul-Africano | 55 (1971–2025/26) | 22 | 8108 | 4924 | 0 | 90 | 28 / 1 | sim | ccb16f587 | 0 | [rsa-1](rsa-1.md) |
+| Campeonato Nigeriano | 55 (1972–2025/26) | 26 | 8906 | 78 | 0 | 82 | 13 / 8 | sim | ccb16f587 | 0 | [nga-1](nga-1.md) |
+| Campeonato Ganês | 65 (1958–2025/26) | 39 | 6069 | 295 | 0 | 137 | 20 / 4 | sim | ccb16f587 | 2 | [gha-1](gha-1.md) |
+| Campeonato Camaronês | 66 (1961–2026) | 37 | 6805 | 1137 | 0 | 86 | 23 / 2 | sim | ccb16f587 | 1 | [cmr-1](cmr-1.md) |
+| Campeonato Tanzaniano | 62 (1965–2025/26) | 32 | 5945 | 1306 | 0 | 82 | 21 / 1 | sim | ccb16f587 | 0 | [tan-1](tan-1.md) |
+| Campeonato Angolano | 48 (1979–2025/26) | 17 | 6488 | 436 | 0 | 88 | 27 / 3 | sim | ccb16f587 | 0 | [ang-1](ang-1.md) |
+| Campeonato da RD Congo | 63 (1964–2025/26) | 21 | 4451 | 643 | 0 | 126 | 21 / 9 | sim | ccb16f587 | 2 | [cod-1](cod-1.md) |
+| Campeonato Sudanês | 61 (1962–2026) | 35 | 4497 | 21 | 0 | 54 | 24 / 0 | sim | ccb16f587 | 0 | [sdn-1](sdn-1.md) |
+| Campeonato Maliano | 57 (1966–2025/26) | 33 | 4568 | 444 | 0 | 52 | 19 / 2 | sim | ccb16f587 | 0 | [mli-1](mli-1.md) |
+| Campeonato Marfinense | 67 (1960–2025/26) | 33 | 5218 | 235 | 0 | 59 | 23 / 5 | sim | ccb16f587 | 23 | [civ-1](civ-1.md) |
+| Campeonato Líbio | 54 (1963/64–2025/26) | 7 | 5958 | 6 | 0 | 72 | 31 / 5 | sim | ccb16f587 | 20 | [lby-1](lby-1.md) |
+| Campeonato Congolês | 53 (1961–2025) | 21 | 3491 | 303 | 0 | 92 | 16 / 0 | sim | ccb16f587 | 27 | [cgo-1](cgo-1.md) |
+| Campeonato Zambiano | 65 (1962–2025/26) | 21 | 7522 | 12745 | 0 | 68 | 24 / 3 | sim | ccb16f587 | 27 | [zam-1](zam-1.md) |
 | Campeonato Guineense | 55 (1965–2025/26) | 27 | 3274 | 18 | 0 | 42 | 17 / 2 | sim | e7c6e0946 | 18 | [gui-1](gui-1.md) |
-| Campeonato Mauritano | 47 (1976–2025/26) | 20 | 3793 | 58 | 0 | 57 | 19 / 3 | sim | e7c6e0946 | 20 | [mtn-1](mtn-1.md) |
-| Campeonato Botsuanês | 51 (1967–2025/26) | 24 | 5565 | 359 | 0 | 51 | 21 / 1 | sim | e7c6e0946 | 16 | [bot-1](bot-1.md) |
+| Campeonato Mauritano | 47 (1976–2025/26) | 20 | 3793 | 58 | 0 | 57 | 18 / 4 | sim | e7c6e0946 | 20 | [mtn-1](mtn-1.md) |
+| Campeonato Botsuanês | 51 (1967–2025/26) | 24 | 5565 | 359 | 0 | 51 | 21 / 1 | sim | ccb16f587 | 16 | [bot-1](bot-1.md) |
 | Campeonato Senegalês | 64 (1959/60–2025/26) | 28 | 6232 | 331 | 0 | 60 | 24 / 5 | sim | e7c6e0946 | 24 | [sen-1](sen-1.md) |
-| Campeonato Queniano | 65 (1961–2025/26) | 19 | 8789 | 2293 | 0 | 131 | 19 / 4 | não | e7c6e0946 | 0 | [ken-1](ken-1.md) |
-| Campeonato Ugandense | 59 (1968/69–2025/26) | 21 | 5990 | 1456 | 0 | 137 | 12 / 10 | não | e7c6e0946 | 0 | [uga-1](uga-1.md) |
-| Campeonato Moçambicano | 49 (1976–2026) | 2 | 5164 | 91 | 0 | 89 | 32 / 1 | não | e7c6e0946 | 0 | [moz-1](moz-1.md) |
-| Campeonato Togolês | 56 (1961–2025/26) | 36 | 3593 | 5 | 0 | 41 | 17 / 1 | não | e7c6e0946 | 0 | [tog-1](tog-1.md) |
-| Campeonato Nigerino | 56 (1966–2025/26) | 28 | 3808 | 0 | 0 | 46 | 21 / 0 | não | e7c6e0946 | 0 | [nig-1](nig-1.md) |
+| Campeonato Queniano | 65 (1961–2025/26) | 19 | 8789 | 2293 | 0 | 131 | 19 / 4 | não | ccb16f587 | 0 | [ken-1](ken-1.md) |
+| Campeonato Ugandense | 59 (1968/69–2025/26) | 21 | 5990 | 1456 | 0 | 137 | 12 / 10 | não | ccb16f587 | 0 | [uga-1](uga-1.md) |
+| Campeonato Moçambicano | 49 (1976–2026) | 2 | 5164 | 91 | 0 | 89 | 32 / 1 | não | ccb16f587 | 0 | [moz-1](moz-1.md) |
+| Campeonato Togolês | 56 (1961–2025/26) | 36 | 3593 | 5 | 0 | 41 | 17 / 1 | não | ccb16f587 | 0 | [tog-1](tog-1.md) |
+| Campeonato Nigerino | 56 (1966–2025/26) | 28 | 3808 | 0 | 0 | 46 | 21 / 0 | não | ccb16f587 | 0 | [nig-1](nig-1.md) |
 | Campeonato Essuatiniano | 51 (1971–2025/26) | 23 | 4322 | 2174 | 0 | 58 | 25 / 2 | não | e7c6e0946 | 0 | [swz-1](swz-1.md) |
-| Campeonato Burquinense | 64 (1960/61–2025/26) | 35 | 5502 | 189 | 0 | 48 | 23 / 2 | não | e7c6e0946 | 0 | [bfa-1](bfa-1.md) |
-| Campeonato Cabo-Verdiano | 45 (1976–2026) | 1 | 989 | 252 | 0 | 68 | 26 / 1 | não | e7c6e0946 | 0 | [cpv-1](cpv-1.md) |
-| Campeonato Beninense | 49 (1969–2025/26) | 28 | 5708 | 5 | 0 | 61 | 18 / 3 | não | e7c6e0946 | 0 | [ben-1](ben-1.md) |
-| Campeonato Gabonês | 47 (1977/78–2026) | 7 | 3588 | 79 | 0 | 67 | 25 / 3 | não | e7c6e0946 | 0 | [gab-1](gab-1.md) |
+| Campeonato Burquinense | 64 (1960/61–2025/26) | 35 | 5502 | 189 | 0 | 48 | 23 / 2 | não | ccb16f587 | 0 | [bfa-1](bfa-1.md) |
+| Campeonato Cabo-Verdiano | 45 (1976–2026) | 1 | 989 | 252 | 0 | 68 | 26 / 1 | não | ccb16f587 | 0 | [cpv-1](cpv-1.md) |
+| Campeonato Beninense | 49 (1969–2025/26) | 28 | 5708 | 5 | 0 | 61 | 18 / 3 | não | ccb16f587 | 0 | [ben-1](ben-1.md) |
+| Campeonato Gabonês | 47 (1977/78–2026) | 7 | 3588 | 79 | 0 | 67 | 25 / 3 | não | ccb16f587 | 0 | [gab-1](gab-1.md) |
 | Campeonato Comorense | 34 (1979/80–2025/26) | 13 | 89 | 55 | 0 | 24 | 17 / 0 | não | 1eb8e3459 | 0 | [com-1](com-1.md) |
-| Campeonato Gambiano | 60 (1965/66–2025/26) | 32 | 3604 | 527 | 0 | 43 | 21 / 0 | não | e7c6e0946 | 0 | [gam-1](gam-1.md) |
-| Campeonato Equato-Guineense | 44 (1979–2026) | 23 | 1529 | 3 | 0 | 74 | 6 / 1 | não | e7c6e0946 | 0 | [eqg-1](eqg-1.md) |
-| Campeonato Malgaxe | 62 (1960–2025/26) | 33 | 2119 | 96 | 0 | 228 | 24 / 1 | não | e7c6e0946 | 0 | [mad-1](mad-1.md) |
-| Campeonato Bissau-Guineense | 50 (1974/75–2025/26) | 2 | 6471 | 51 | 0 | 41 | 20 / 8 | não | e7c6e0946 | 0 | [gnb-1](gnb-1.md) |
+| Campeonato Gambiano | 60 (1965/66–2025/26) | 32 | 3604 | 527 | 0 | 43 | 21 / 0 | não | ccb16f587 | 0 | [gam-1](gam-1.md) |
+| Campeonato Equato-Guineense | 44 (1979–2026) | 23 | 1529 | 3 | 0 | 74 | 6 / 1 | não | ccb16f587 | 0 | [eqg-1](eqg-1.md) |
+| Campeonato Malgaxe | 62 (1960–2025/26) | 33 | 2119 | 96 | 0 | 228 | 24 / 1 | não | ccb16f587 | 0 | [mad-1](mad-1.md) |
+| Campeonato Bissau-Guineense | 50 (1974/75–2025/26) | 2 | 6471 | 51 | 0 | 41 | 20 / 8 | não | ccb16f587 | 0 | [gnb-1](gnb-1.md) |
 | Campeonato Ruandês | 47 (1969–2025/26) | 22 | 4239 | 615 | 0 | 46 | 20 / 0 | não | e7c6e0946 | 0 | [rwa-1](rwa-1.md) |
 | Campeonato Zimbabuense | 62 (1962–2026) | 24 | 6611 | 2890 | 0 | 114 | 23 / 0 | não | e7c6e0946 | 0 | [zim-1](zim-1.md) |
-| Campeonato Namibiano | 36 (1985–2025/26) | 11 | 4174 | 543 | 0 | 54 | 16 / 0 | não | e7c6e0946 | 0 | [nam-1](nam-1.md) |
-| Campeonato Malauiano | 42 (1983–2025) | 15 | 4898 | 451 | 0 | 65 | 18 / 0 | não | e7c6e0946 | 0 | [mwi-1](mwi-1.md) |
+| Campeonato Namibiano | 36 (1985–2025/26) | 11 | 4174 | 543 | 0 | 54 | 16 / 0 | não | ccb16f587 | 0 | [nam-1](nam-1.md) |
+| Campeonato Malauiano | 42 (1983–2025) | 15 | 4898 | 451 | 0 | 65 | 18 / 0 | não | ccb16f587 | 0 | [mwi-1](mwi-1.md) |
 | Campeonato Serra-Leonês | 38 (1980–2025/26) | 17 | 2384 | 172 | 0 | 43 | 11 / 1 | não | e7c6e0946 | 0 | [sle-1](sle-1.md) |
 | Campeonato Burundiano | 62 (1963–2025/26) | 35 | 3762 | 2 | 0 | 65 | 16 / 1 | não | e7c6e0946 | 0 | [bdi-1](bdi-1.md) |
-| Campeonato Liberiano | 55 (1963–2025/26) | 30 | 2296 | 408 | 0 | 75 | 10 / 1 | não | e7c6e0946 | 0 | [lbr-1](lbr-1.md) |
-| Campeonato Etíope | 80 (1944–2025/26) | 48 | 5175 | 6 | 0 | 75 | 21 / 3 | não | e7c6e0946 | 0 | [eth-1](eth-1.md) |
+| Campeonato Liberiano | 55 (1963–2025/26) | 30 | 2296 | 408 | 0 | 75 | 10 / 1 | não | ccb16f587 | 0 | [lbr-1](lbr-1.md) |
+| Campeonato Etíope | 80 (1944–2025/26) | 48 | 5175 | 6 | 0 | 75 | 21 / 3 | não | ccb16f587 | 0 | [eth-1](eth-1.md) |
 | Campeonato Lesotiano | 56 (1970–2025/26) | 30 | 3667 | 3 | 0 | 55 | 16 / 1 | não | e7c6e0946 | 0 | [les-1](les-1.md) |
-| Campeonato Centro-Africano | 52 (1968–2024/25) | 32 | 1041 | 0 | 0 | 37 | 4 / 0 | não | e7c6e0946 | 0 | [cta-1](cta-1.md) |
-| Campeonato Sul-Sudanês | 10 (2013–2025/26) | 0 | 493 | 7 | 0 | 49 | 7 / 0 | não | e7c6e0946 | 0 | [ssd-1](ssd-1.md) |
+| Campeonato Centro-Africano | 52 (1968–2024/25) | 32 | 1041 | 0 | 0 | 37 | 4 / 0 | não | ccb16f587 | 0 | [cta-1](cta-1.md) |
+| Campeonato Sul-Sudanês | 10 (2013–2025/26) | 0 | 493 | 7 | 0 | 49 | 7 / 0 | não | ccb16f587 | 0 | [ssd-1](ssd-1.md) |
 | Campeonato Mauriciano | 82 (1935–2025/26) | 55 | 2767 | 1360 | 0 | 51 | 19 / 5 | não | e7c6e0946 | 0 | [mri-1](mri-1.md) |
-| Campeonato Chadiano | 34 (1961/62–2025/26) | 23 | 393 | 7 | 0 | 54 | 8 / 0 | não | e7c6e0946 | 0 | [cha-1](cha-1.md) |
+| Campeonato Chadiano | 34 (1961/62–2025/26) | 23 | 393 | 7 | 0 | 54 | 8 / 0 | não | ccb16f587 | 0 | [cha-1](cha-1.md) |
 | Campeonato Eritreu | 25 (1994/95–2025/26) | 13 | 338 | 17 | 0 | 46 | 1 / 1 | não | e7c6e0946 | 0 | [eri-1](eri-1.md) |
 | Campeonato Santomense | 40 (1975/76–2026) | 13 | 41 | 91 | 0 | 17 | 0 / 0 | não | 2290997cb | 0 | [stp-1](stp-1.md) |
 | Campeonato Djibutiano | 36 (1987–2025/26) | 12 | 1421 | 0 | 0 | 48 | 15 / 0 | não | e7c6e0946 | 0 | [dji-1](dji-1.md) |
 | Campeonato Somali | 48 (1967–2025/26) | 33 | 1313 | 4 | 0 | 33 | 15 / 0 | não | e7c6e0946 | 0 | [som-1](som-1.md) |
-| Campeonato Seichelense | 46 (1979–2025/26) | 17 | 2708 | 580 | 0 | 44 | 22 / 1 | não | e7c6e0946 | 0 | [sey-1](sey-1.md) |
+| Campeonato Seichelense | 46 (1979–2025/26) | 17 | 2708 | 580 | 0 | 44 | 22 / 1 | não | ccb16f587 | 0 | [sey-1](sey-1.md) |
 
 ## Pendências de todas as competições
 
@@ -98,6 +98,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **nga-1:** 2009/10 a 2011/12: os jogos do ogol não fecham com a tabela da RSSSF em vários clubes (placar de campo de jogos decididos de outro jeito?); nenhum placar mudado.
 - **nga-1:** Rebaixamento marcado só onde a página diz (tabela ou nota); nos anos 1970 e 1980, sem informação.
 - **nga-1:** Autores dos gols quase nenhum; artilheiros, nenhum. Fonte que resolveria: o ogol jogo a jogo (2008/09 em diante).
+- **nga-1:** 2008/09: 28 datas do ogol diferentes das da RSSSF; fica a RSSSF (CMR1-004, fechado em 25/12): o Soccerway guardado no Internet Archive dá a data da RSSSF em 25 (os outros 3 sem fonte).
 - **nga-1:** Identidade a conferir: Heartland = Iwuanyanwu Nationale; Dolphin = Eagle Cement; Ifeanyi Ubah = Gabros International; ABS = Bukola Babes; NITEL Vasco = P&T Vasco da Gama; o "Akwa Star..." do ogol de 2011/12 = Akwa United.
 - **gha-1:** 1958 a 1996/97: só a tabela final (lista de tabelas finais até 1987; página do ano de 1989/90 a 1996/97); 1988/89 só o campeão ("Final table missing"); 1989/90 só posição, jogos e pontos. 1997/98 e 2006/07: parte dos jogos; 2011/12: só a tabela. O ogol só tem jogos de 2008/09 a 2010/11 e de 2015 em diante. Fonte que resolveria: jornais ganeses (Daily Graphic) ou o arquivo da GFA.
 - **gha-1:** 2010/11: os jogos do ogol não fecham com a tabela da RSSSF em sete clubes; nenhum placar mudado.
@@ -110,8 +111,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **cmr-1:** 2001: a classificação é a tabela oficial da FECAFOOT, que não fecha com os jogos (a página traz também a tabela pelos resultados conhecidos).
 - **cmr-1:** Autores dos gols só em 2004 e 2005; artilheiros só desses dois anos; cartões, nenhum. Fonte que resolveria: o ogol jogo a jogo (2005 em diante, fora 2013 a 2016).
 - **cmr-1:** Identidade a conferir: os dois Aigle Royal ("Aigle" sozinho até 2004 = o do Moungo, de Nkongsamba; de 2005 a 2023 = o da Menoua, de Dschang; 2024/25 = o do Moungo); PWD Bamenda x PWD Kumba; Unisport du Haut-Nkam = Unisport de Bafang. O Botafogo de Buéa (2004) e o de Douala (2015-2016) são dois clubes (D-66 b).
-- **cmr-1:** Datas de 2017 (33 jogos) e 2018 (12) diferentes no ogol: fica a RSSSF (CMR1-004). A única 3ª fonte achada (a Wikipédia en de 2017, Union Douala 3-3 YOSA em 22/03) dá a data da RSSSF; o worldfootball.net recusa o acesso. Fonte que resolveria: o Cameroon Tribune ou a FECAFOOT.
-- **cmr-1:** Revisão de 24/12: RC5-125 feito (2001: Unisport com -3; os pontos de Coton Sport e Olympic Mvolyé pelos jogos, com a tabela oficial na observação). Fica o CMR1-004.
+- **cmr-1:** Datas de 2017 (33 jogos) e 2018 (12) diferentes no ogol: fica a RSSSF (CMR1-004, fechado em 25/12). A 3ª fonte (o Soccerway de 2017 e o Betexplorer de 2018 guardados no Internet Archive) dá a data da RSSSF em 39 dos 45 (os outros 6 sem fonte) e nenhuma a do ogol, que dá a data-base da rodada, não a do jogo adiado.
+- **cmr-1:** Revisão de 24/12: RC5-125 feito (2001: Unisport com -3; os pontos de Coton Sport e Olympic Mvolyé pelos jogos, com a tabela oficial na observação). O CMR1-004 fechou em 25/12 (3ª fonte).
 - **tan-1:** 1965 a 1998: só o campeão (1966 a 1982 e 1990 a 1995), só os primeiros colocados (1965, 1983, 1995/96) ou só a tabela (1985 a 1987, 1989, 1996/97, 1998); 1988 e 2000 a 2006: parte dos jogos. Fonte que resolveria: jornais tanzanianos (Daily News, Mwananchi) ou o arquivo da TFF.
 - **tan-1:** 2011/12: os jogos vêm do ogol (a RSSSF só tem a tabela); um gol de diferença em 4 clubes, sem terceira fonte.
 - **tan-1:** Rebaixamento: 2000 (cancelado), 2001, 2002, 2004 e 2007 marcados à mão pelas notas da página; 2004 "seem to have been" (a página não tem certeza); 2006 sem informação.
@@ -128,7 +129,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **cod-1:** Autores dos gols em poucos jogos; cartões, nenhum. O ogol só tem jogos de 2017/18 em diante. Artilheiros só de 2003, 2006/07, 2007/08, 2013 e 2015/16 (a lista da Wikipédia fr onde ela se confirma: a RSSSF dá o mesmo ou a linha cita fonte); nas outras temporadas a fr não cita fonte ou a RSSSF dá outro (2004, 2005), e o 2000 da fr é o da liga de Kinshasa.
 - **cod-1:** Identidade a conferir: TP Mazembe = TP Englebert; DC Motema Pembe = CS Imana; AS Dragons = AS Bilima; US Tshinkunku = Union Saint-Gilloise; Tshipepele = FC Renaissance de Kananga; FC Tshisekedi Kasalu = FC Tshikas; o FC e o OC Renaissance du Congo separados.
 - **cod-1:** Revisão de 24/12: RC5-080, RC5-122, RC5-124 e COD1-009 feitos (saiu o artilheiro de 1988, sem 2ª fonte).
-- **sdn-1:** 2026: título decidido fora de campo. A RSSSF dá o Al-Merreikh (clássico de 10/06 dado 2-0 em 13/07); o comitê de recursos anulou isso em novembro de 2026 e o pacote dá o Al-Hilal de Omdurman, com o 0-1 de campo. O Al-Merreikh recorreu ao CAS: quando sair a decisão, conferir e, se mudar, tirar a correção (explicacoes.py). Conferido em 10/12/2026: sem decisão do CAS (decisão D-28: fica o Al-Hilal; conferir de tempos em tempos).
+- **sdn-1:** 2026: título decidido fora de campo. A RSSSF dá o Al-Merreikh (clássico de 10/06 dado 2-0 em 13/07); o comitê de recursos anulou isso em novembro de 2026 e o pacote dá o Al-Hilal de Omdurman, com o 0-1 de campo. O Al-Merreikh recorreu ao CAS: quando sair a decisão, conferir e, se mudar, tirar a correção (explicacoes.py). Conferido em 10/12 e 25/12/2026: sem decisão do CAS nem audiência marcada (as notícias param em 11/11/2026; decisão D-28: fica o Al-Hilal; conferir de tempos em tempos).
 - **sdn-1:** 1962 a 1998 (a era do "Shield", o playoff dos campeões provinciais, e os primeiros anos da liga): só o campeão e o vice da RSSSF, mais os primeiros colocados de 1992 a 1994 e de 1998; 2001 só com a tabela; 2002 e 2003 com jogos incompletos. Fonte que resolveria: jornais de Cartum (Al-Ayam, Al-Sahafa) ou o arquivo da federação.
 - **sdn-1:** A lista de campeões da Wikipédia diverge da RSSSF nos anos 1960 e 1970 (um ano deslocada em 1967 a 1969; 1971, 1975 e 1978 cancelados; 1973) e em 1988 (Al-Mawrada); o vice de 1962 a 2006 e o de 2025 só têm a RSSSF.
 - **sdn-1:** Autores dos gols só em 21 gols de 2009; artilheiros e cartões, nenhum. O ogol só tem jogos de 2008 a 2010, 2017 e 2018 em diante.
@@ -144,7 +145,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **civ-1:** W.O. com dois placares (1998 a 2016: 2-0 ou 3-0 para o vencedor e 0-5 contra o perdedor): o jogo fica com o placar do vencedor; os 0-5 estão na observação e na conferência.
 - **civ-1:** Autores dos gols só na fase final de 1999 e em 2008 (parte de 2009); cartões, nenhum. Os nomes dos jogadores levam o apóstrofo ("N'Da Kouadio", CIV1-015). Artilheiros em 15 temporadas (1992 a 2011), onde a lista da RSSSF ou a página da temporada confere com a Wikipédia; as outras linhas da Wikipédia ficaram de fora. O ogol e a ESPN não têm a liga.
 - **civ-1:** Identidade a conferir: USC Bassam = Onze Frères (campeão de 1960 e 1961); o "ASI Abengourou Issia-Wazzi" de 1991 e 1993 entrou como AS Indenié; "San Pedro" até 2014 é o Séwé Sport e depois o FC San-Pédro; "Bouaké" até 2013 é o ASC Bouaké (o Alliance em 1998, pela tabela) e depois o Bouaké FC; AS Dibo e Lazer sem cidade.
-- **civ-1:** Revisão de 24/12 (CIV1-001 a 023): feita, menos o CIV1-013 (datas de 9 jogos de 2017/18, 2019/20 e 2024/25 e o mando de Issia x Stella de 2008 diferentes no Soccerway; fica a RSSSF até uma 3ª fonte). Faltam jogos: 1999, 9 da 1ª fase; 2011, 9 da 1ª fase e os 6 do grupo do rebaixamento; 2012, 14 da 1ª fase. 2012, grupo A: não se sabe que jogos do Africa Sports e do EF Yéo Martial foram dados por 0-5 (ficam com o placar de campo).
+- **civ-1:** Revisão de 24/12 (CIV1-001 a 023): feita. CIV1-013 (datas e mandos diferentes no Soccerway) pela 3ª fonte em 25/12 (Fraternité Matin, sport-ivoire.ci, Xinhua no Abidjan.net, Le Kpakpato Sportif): a RSSSF certa em 17 jogos e no mando de Issia x Stella de 2008; corrigidos pelo Soccerway 2019/20 SOL x Tanda (07/02/2020) e os 5 da 12ª rodada de 2012/13 (27/01/2013); 2017/18 San-Pédro x WAC sem data (entre 17/04 e 30/05); 2024/25 Inova SCA x SOL FC (18ª) com o mando da imprensa marfinense. Ficam: 2017/18 WAC x Bassam (10/05, sem prova) e 10 jogos de 1 a 4 dias sem 3ª fonte. Faltam jogos: 1999, 9 da 1ª fase; 2011, 9 da 1ª fase e os 6 do grupo do rebaixamento; 2012, 14 da 1ª fase. 2012, grupo A: não se sabe que jogos do Africa Sports e do EF Yéo Martial foram dados por 0-5 (ficam com o placar de campo).
 - **lby-1:** Edições sem jogos: 1988/89 a 1990/91, 1994/95, 1995/96 e 1997/98 (só o campeão da lista da RSSSF); 1987/88 só com as 3 primeiras rodadas (a classificação fica só com o campeão); 1993/94 e 1996/97 só com o jogo do título (a classificação é a das tabelas dos grupos); 1998/99 só com a rodada 10 e 2000 só com parte das rodadas (as tabelas dão a classificação). Fonte que resolveria: o arquivo da federação líbia (LFF) ou jornais de Trípoli e Benghazi.
 - **lby-1:** 1992/93: os jogos vêm da tabela de confrontos da página (sem datas, 10 células em branco), que não fecha com a tabela final em nenhum clube; sem outra fonte, fica a tabela de confrontos.
 - **lby-1:** 2025/26: os jogos vêm do ogol (a RSSSF só tem as tabelas); 5 jogos sem placar no ogol ("ANU", "DA") e alguns placares diferentes da tabela da RSSSF.
@@ -176,7 +177,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **mtn-1:** Divergências que ficam (sem terceira fonte; tabelas sem alguns gols, a página avisa): 2005 ASAC Concorde (1 gol), 2005/06 ASAC Concorde (2 gols).
 - **mtn-1:** 2024/25: o Al-Hilal de Omdurman e o Al-Merreikh (Sudão) jogaram como convidados, fora da disputa do título; o Al-Hilal terminou em 1º e o campeão é o FC Nouadhibou, 2º (decisão do Guilherme, 16/12, opção A); os dois são os clubes da sdn-1. Artilheiros só nas 8 temporadas com duas fontes (COD1-009); autores dos gols quase nenhum; cartões, nenhum.
 - **mtn-1:** Identidade a conferir: ASC SNIM = CF Cansado; FC Tevragh-Zeïne = FC Khaïry; Chemal FC = ASC Tidjikja = El Ahmedi; Nouakchott King's = ASC Zem-Zem = NASR de Sebkha; FC Ksar = ACS Ksar; ASC Police = ASC Corpus Police; AS Armée Nationale = AS Forces Armées (ASFA); separados: os cinco Trarza de Rosso (SDPA, FC Trarza, Legwareb, Nadi Sporting, Médine), Amicale Douanes e AS Douanes, Ittihad Assaba e ASC Itihad de Sélibaby.
-- **mtn-1:** Revisão de 24/12 (MTN1-001 a 022): feita, menos o MTN1-011 (diferenças com o Soccerway, sem 3ª fonte). Ficam com nota: o 1-0 da RSSSF do MTN1-009 (falta outra fonte) e os 2 jogos de 2019/20 do MTN1-010 com o mando provavelmente invertido. 2024/25: a tabela publicada diverge no AS Pompiers e no FC Nzidane (2-2 de três fontes contra o 1-1 da RSSSF), explicado no relatório.
+- **mtn-1:** Revisão de 24/12 (MTN1-001 a 022): feita. MTN1-011 (diferenças com o Soccerway) pela 3ª fonte em 25/12 (calendário da FFRIM no Internet Archive e no ffrim.org, FFRIM TV, Essirage, Maurifoot): 2015/16 Police 2-0 Kédia (a tabela da RSSSF conta 2-1) e 5 mandos pelo Soccerway; a RSSSF certa nos outros 4 placares e em 3 mandos; sem fonte: 2015/16 Ksar x Police (2-1 no FFRIM TV, 2-0 no Essirage), os outros mandos e as datas. Ficam com nota: o 1-0 da RSSSF do MTN1-009 (falta outra fonte) e os 2 jogos de 2019/20 do MTN1-010 com o mando provavelmente invertido. 2024/25: a tabela publicada diverge no AS Pompiers e no FC Nzidane (2-2 de três fontes contra o 1-1 da RSSSF), explicado no relatório.
 - **bot-1:** 1967 a 1998: quase só o campeão (a RSSSF não tem página de 1967 a 1979, 1982, 1984 a 1987, 1989 e 1995; 1980 e 1981 com o vice; 1983, 1991 e 1996 com uma tabela do meio da temporada; 1990, 1993 e 1994 com o topo da tabela; 1988, 1992, 1997 e 1998 com a tabela final). Fonte que resolveria: o arquivo da BFA ou o Mmegi e o Daily News.
 - **bot-1:** Jogos incompletos ou incertos em 1999, 1999/00 (placares [?] e [inferred]), 2003 (a mini liga), 2003/04 (só uma tabela reportada; campeão e vice pela página) e 2004/05 (221 de 240 jogos). 2011/12: os jogos vêm do ogol (a RSSSF só traz a tabela); seis clubes não fecham por 1 a 4 gols (sem terceira fonte).
 - **bot-1:** Decisões do Guilherme (16/12, opção A): a mini liga de transição de 1999 entra, com a nota (a RSSSF: this title may not be official); 1967, 1969 e 1970 entram sem jogos. Desempates do título: 2003 (Fighters x Police) e 2015/16 (Township Rollers x Centre Chiefs).
@@ -188,7 +189,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 - **sen-1:** Decisões do Guilherme (16/12, opção A nas duas): antes da independência fora; 1965 (not awarded) e 2019/20 (abandonado) sem campeão. 1966: vale a RSSSF (Saint-Louisienne), a Wikipédia dá o Olympique de Thiès (como a D-44). A lista de campeões da Wikipédia en copia a da RSSSF.
 - **sen-1:** Divergências que ficam (sem terceira fonte): 1995, 1999, 2000, 2005, 2010/11, 2023/24 e 2025/26 (1 a 2 gols); 2006/07: os 9 jogos com 0-2 para os dois (a tabela conta os gols). Artilheiros só nas 4 temporadas com duas fontes (COD1-009); autores dos gols em parte dos jogos; cartões, nenhum.
 - **sen-1:** Identidade a conferir: ASC Jaraaf = Diaraf = Foyer France; Sonacos = Suneor = SEIB Diourbel (D-150 C; o SONACOS de 1988/89 é o "Sonacos (1988)"); Guédiawaye FC = GFC = Grand Yoff FC; US Ouakam = ESO; CSS = Assur; o ogol chama de Mbour Petite Cote o Touré Kunda de 2010/11 e 2011/12; separados: Espoir de Saint-Louis e ASC La Linguère, Renaissance de Dakar e RS Yoff, Touré Kunda e Mbour Petite Côte. Nomes com a cidade: AS Douanes de Dakar e ASC Police de Dakar (os da Mauritânia estão na mtn-1).
-- **sen-1:** Revisão de 24/12 (SEN1-001 a 027): feita, menos o SEN1-017 (rebaixados de 1988/89, CSS e "Sonacos (1988)", só na Wikipédia fr: espera uma 2ª fonte). 2013: com o Touré Kunda juntado ao Mbour Petite Côte, o ogol casa todos os jogos; o DUC x Mbour PC diverge (RSSSF 1-0, ogol 2-1), fica a RSSSF (a tabela fecha). Identidade pela D-150 C, D-151 A e D-152 A.
+- **sen-1:** Revisão de 24/12 (SEN1-001 a 027): feita, menos o SEN1-017 (rebaixados de 1988/89, CSS e "Sonacos (1988)", só na Wikipédia fr, que copia a RSSSF e se contradiz; a pesquisa de 25/12 não achou 2ª fonte: sem a marca). 2013: com o Touré Kunda juntado ao Mbour Petite Côte, o ogol casa todos os jogos; o DUC x Mbour PC diverge (RSSSF 1-0, ogol 2-1), fica a RSSSF (a tabela fecha). Identidade pela D-150 C, D-151 A e D-152 A.
 - **ken-1:** 1963 a 1999: jogos incompletos ou só a tabela (a RSSSF não tem página de 1966, 1969, 1972 e 1988 a 1991); 1965, 1970/71, 1975, 1976, 1978, 1979, 1981 e 1987 com a classificação incompleta; 1968, 1992, 1993 e 1995 só com o campeão. Fonte que resolveria: o arquivo da FKF ou o East African Standard e o Nation.
 - **ken-1:** Jogos que faltam na página de 1998 a 2005/06 (as tabelas contam mais jogos); 1977 com a tabela que a RSSSF chama de patently absurd. Divergências pequenas (sem terceira fonte) em 2001, 2006/07, 2014 e 2020/21.
 - **ken-1:** Decisões do Guilherme (16/12, opção A nas duas): 1961, 1971 (abandonados) e 2021/22 (anulada; o Tusker em 1º) sem campeão; 2003/04 com a liga oficial (KFF/STC) e o torneio de 8 clubes (Ulinzi Stars campeão), sem a liga rebelde. Pela RSSSF: 1969 (Nakuru All Stars) e 2002/03 (Ulinzi, depois do título cassado do Nzoia).

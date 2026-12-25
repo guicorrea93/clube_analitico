@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 5218 (5116 com placar); **gols:** 10809; **gols com autor:** 235 (2%); **cartões:** 0.
 - **Clubes:** 59; **artilheiros:** 21 edições com artilheiro (21 linhas, com empates).
 - **Classificação final:** 67 edições; **tabelas publicadas guardadas para conferência:** 504 linhas.
-- **No banco:** sim; **último commit do pacote:** e7c6e0946.
+- **No banco:** sim; **último commit do pacote:** ccb16f587.
 - **Observação da competição:** Campeonato nacional da Costa do Marfim de 1960 a 2025/26, como a lista de campeões da RSSSF (Championnat National; Ligue 1 desde 2008): ano civil até 2012, duas metades de 2012/13 em diante. Sem a era colonial (1956 e 1958).
 
 ## 2. Edições, fontes e regras
@@ -298,7 +298,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/civ-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 41)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 49)
 
 - **2002 · ivo02:232:** [wo_v, gm = None, gv = None] "awarded to Daloa; originally 3-1" sem placar: vitória do Daloa sem gols, como a tabela conta ("[*14] w/o goals awarded match round 14")
 - **2006 · ivo06:71:** [oficial = (0, 3)] "n/p" na página, mas com "awarded 0-3; Africa forfait": o 0-3 dado vale (a tabela conta o jogo)
@@ -341,6 +341,14 @@ Registradas em `coleta/civ-1/explicacoes.py`; cada uma também aparece no relat�
 - **2001 · ivo01:79:** [data = None, nota = a página dá a rodada 6 em "Mar 7-9", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): provável erro de digitação de 7 a 9/04; data deixada em branco] "Round 6 [Mar 7-9]", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): data deixada em branco
 - **2001 · ivo01:80:** [data = None, nota = a página dá a rodada 6 em "Mar 7-9", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): provável erro de digitação de 7 a 9/04; data deixada em branco] "Round 6 [Mar 7-9]", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): data deixada em branco
 - **2001 · ivo01:81:** [data = None, nota = a página dá a rodada 6 em "Mar 7-9", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): provável erro de digitação de 7 a 9/04; data deixada em branco] "Round 6 [Mar 7-9]", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): data deixada em branco
+- **2019/20 · ivo2020:253:** [data = 2020-02-07] a RSSSF dá 07/01/2020; o Soccerway e o Le Kpakpato Sportif (prévia de 06/02 e crônica de 07/02/2020, "match inaugural de la 16e journée") dão 07/02/2020 (CIV1-013)
+- **2012/13 · ivo2013:174:** [data = 2013-01-27] a RSSSF dá 26/01/2013; o Soccerway e a Xinhua (Abidjan.net, 28/01/2013: a 12ª rodada foi "disputée vendredi et dimanche", sem jogo no sábado) dão 27/01/2013 (CIV1-013)
+- **2012/13 · ivo2013:175:** [data = 2013-01-27] a RSSSF dá 26/01/2013; o Soccerway e a Xinhua (Abidjan.net, 28/01/2013: a 12ª rodada foi "disputée vendredi et dimanche", sem jogo no sábado) dão 27/01/2013 (CIV1-013)
+- **2012/13 · ivo2013:176:** [data = 2013-01-27] a RSSSF dá 26/01/2013; o Soccerway e a Xinhua (Abidjan.net, 28/01/2013: a 12ª rodada foi "disputée vendredi et dimanche", sem jogo no sábado) dão 27/01/2013 (CIV1-013)
+- **2012/13 · ivo2013:177:** [data = 2013-01-27] a RSSSF dá 26/01/2013; o Soccerway e a Xinhua (Abidjan.net, 28/01/2013: a 12ª rodada foi "disputée vendredi et dimanche", sem jogo no sábado) dão 27/01/2013 (CIV1-013)
+- **2012/13 · ivo2013:178:** [data = 2013-01-27] a RSSSF dá 26/01/2013; o Soccerway e a Xinhua (Abidjan.net, 28/01/2013: a 12ª rodada foi "disputée vendredi et dimanche", sem jogo no sábado) dão 27/01/2013 (CIV1-013)
+- **2017/18 · ivo2018:256:** [data = None, nota = jogo adiado em março; a tabela do Fraternité Matin de 16/04/2018 ainda não o conta e a de 31/05 já conta: jogado entre 17/04 e 30/05/2018, dia sem fonte] a RSSSF dá 11/04 e o Soccerway 12/03, as duas erradas pelas tabelas do Fraternité Matin (16/04 sem o jogo; 31/05 com ele): sem data (CIV1-013)
+- **2024/25 · ivo2025:296:** [troca_mando = True, obs = mando pela imprensa marfinense e pelo Soccerway (a RSSSF dá SOL FC x Inova SCA)] mando do ISCA (sport-ivoire 16/02/2025, mondialsport, ami-sportif, afad.ci e o Soccerway); a RSSSF e o Eurosport dão o SOL (CIV1-013)
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 21)
 
@@ -411,7 +419,7 @@ ano_inicio da temporada.
 - W.O. com dois placares (1998 a 2016: 2-0 ou 3-0 para o vencedor e 0-5 contra o perdedor): o jogo fica com o placar do vencedor; os 0-5 estão na observação e na conferência.
 - Autores dos gols só na fase final de 1999 e em 2008 (parte de 2009); cartões, nenhum. Os nomes dos jogadores levam o apóstrofo ("N'Da Kouadio", CIV1-015). Artilheiros em 15 temporadas (1992 a 2011), onde a lista da RSSSF ou a página da temporada confere com a Wikipédia; as outras linhas da Wikipédia ficaram de fora. O ogol e a ESPN não têm a liga.
 - Identidade a conferir: USC Bassam = Onze Frères (campeão de 1960 e 1961); o "ASI Abengourou Issia-Wazzi" de 1991 e 1993 entrou como AS Indenié; "San Pedro" até 2014 é o Séwé Sport e depois o FC San-Pédro; "Bouaké" até 2013 é o ASC Bouaké (o Alliance em 1998, pela tabela) e depois o Bouaké FC; AS Dibo e Lazer sem cidade.
-- Revisão de 24/12 (CIV1-001 a 023): feita, menos o CIV1-013 (datas de 9 jogos de 2017/18, 2019/20 e 2024/25 e o mando de Issia x Stella de 2008 diferentes no Soccerway; fica a RSSSF até uma 3ª fonte). Faltam jogos: 1999, 9 da 1ª fase; 2011, 9 da 1ª fase e os 6 do grupo do rebaixamento; 2012, 14 da 1ª fase. 2012, grupo A: não se sabe que jogos do Africa Sports e do EF Yéo Martial foram dados por 0-5 (ficam com o placar de campo).
+- Revisão de 24/12 (CIV1-001 a 023): feita. CIV1-013 (datas e mandos diferentes no Soccerway) pela 3ª fonte em 25/12 (Fraternité Matin, sport-ivoire.ci, Xinhua no Abidjan.net, Le Kpakpato Sportif): a RSSSF certa em 17 jogos e no mando de Issia x Stella de 2008; corrigidos pelo Soccerway 2019/20 SOL x Tanda (07/02/2020) e os 5 da 12ª rodada de 2012/13 (27/01/2013); 2017/18 San-Pédro x WAC sem data (entre 17/04 e 30/05); 2024/25 Inova SCA x SOL FC (18ª) com o mando da imprensa marfinense. Ficam: 2017/18 WAC x Bassam (10/05, sem prova) e 10 jogos de 1 a 4 dias sem 3ª fonte. Faltam jogos: 1999, 9 da 1ª fase; 2011, 9 da 1ª fase e os 6 do grupo do rebaixamento; 2012, 14 da 1ª fase. 2012, grupo A: não se sabe que jogos do Africa Sports e do EF Yéo Martial foram dados por 0-5 (ficam com o placar de campo).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/civ-1.md`):
 

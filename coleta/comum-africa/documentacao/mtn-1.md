@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 47, de 1976 a 2025/26; 20 sem jogos.
-- **Jogos:** 3793 (3743 com placar); **gols:** 8550; **gols com autor:** 58 (1%); **cartões:** 0.
+- **Jogos:** 3793 (3743 com placar); **gols:** 8549; **gols com autor:** 58 (1%); **cartões:** 0.
 - **Clubes:** 57; **artilheiros:** 8 edições com artilheiro (9 linhas, com empates).
 - **Classificação final:** 47 edições; **tabelas publicadas guardadas para conferência:** 391 linhas.
 - **No banco:** sim; **último commit do pacote:** e7c6e0946.
@@ -50,8 +50,8 @@ Pontos: 2-1-0 até 1993 (as somas das tabelas de 1988 e 1992 fecham com 2 pontos
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 19.
-- **Edições com alguma tabela divergente** (3; motivo no relatório, na edição): 2005, 2005/06, 2024/25.
+- **Edições em que todas as tabelas fecham com os jogos:** 18.
+- **Edições com alguma tabela divergente** (4; motivo no relatório, na edição): 2005, 2005/06, 2015/16, 2024/25.
 - **Edições sem tabela para conferir** (25): 1976, 1977, 1978, 1979, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1990, 1991, 1992, 1993, 1994, 1995, 1998, 1999, 2000, 2001, 2002, 2003, 2004.
 - **Edições com menos jogos que o esperado:** nenhuma.
 
@@ -248,7 +248,7 @@ Registradas em `coleta/mtn-1/explicacoes.py`; cada uma também aparece no relat�
 - **maur06 · 161:** «(Nouakchott)10» → «(Nouakchott) 10»: ASC Mauritel na tabela do grupo B da 1ª fase: o nome colado no número de jogos ("(Nouakchott)10") não era lido como linha de tabela, e a tabela se partia
 - **maur04 · 18:** «24 (+18) 52 Champions (15-7-2-38-20)» → «24 15  7  2  38-20  52 Champions»: FC Ksar na tabela "on Oct 5": a campanha vem entre parênteses depois dos pontos (vitórias, empates, derrotas, gols pró e contra); vai para as colunas da tabela (sem a troca o "15-7" era lido como os gols)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 9)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 15)
 
 - **2004 · maur04:242:** [descartado] o SNIM 0-0 Mauritel de 02/07/2004 está duas vezes na página ("Moved Matches" da rodada 16, l.242, e rodada 18, l.257): fica o da rodada 18 (MTN1-006)
 - **2019/20 · maur2020:125:** [data = 2020-09-15] jogo adiado da rodada 7 ("[Sep 15]" depois dos jogos de 23 e 24/10/2019), jogado depois da parada da covid-19: 15/09/2020, como o Soccerway (MTN1-007)
@@ -259,6 +259,12 @@ Registradas em `coleta/mtn-1/explicacoes.py`; cada uma também aparece no relat�
 - **2018/19 · maur2019:222:** [inverte = True] mando invertido: o Police já era o mandante no 1º turno (28/09/2018); o Soccerway dá Armée 1-2 Police em 27/01/2019 (MTN1-010)
 - **2018/19 · maur2019:228:** [inverte = True] mando invertido: o King's já era o mandante no 1º turno (30/09/2018); o Soccerway dá Garde 1-1 King's em 27/01/2019 (MTN1-010)
 - **2018/19 · maur2019:229:** [inverte = True] mando invertido: o Chemal já era o mandante no 1º turno (29/09/2018); o Soccerway dá Tevragh-Zeïne 2-2 Chemal em 27/01/2019 (MTN1-010)
+- **2015/16 · maur2016:343:** [gm = 2, gv = 0, obs = RSSSF 2-1; 2-0 no Soccerway, no canal da federação (FFRIM TV) e no Essirage] placar 2-0 (FFRIM TV "AS POLICE 2-0 ASC KEDIA 23em journée", Essirage e Soccerway); a RSSSF dá 2-1 (MTN1-011)
+- **2015/16 · maur2016:167:** [inverte = True] mando invertido: o calendário da FFRIM e o FFRIM TV dão Garde 3-0 Toujounine em 20/12/2015, como o Soccerway (MTN1-011)
+- **2015/16 · maur2016:189:** [inverte = True] mando invertido: o calendário da FFRIM e o FFRIM TV dão Garde 2-1 Concorde em 03/01/2016, como o Soccerway (MTN1-011)
+- **2017/18 · maur2018:208:** [inverte = True] mando invertido: o site da FFRIM e o Maurifoot dão Teïssir 2-8 Tevragh-Zeïne em 19/12/2017, como o Soccerway (MTN1-011)
+- **2017/18 · maur2018:271:** [inverte = True] mando invertido: o site da FFRIM e o FFRIM TV dão Chemal (Tidjikja) 2-0 Garde em 24/02/2018, como o Soccerway (MTN1-011)
+- **2017/18 · maur2018:401:** [inverte = True] mando invertido: o site da FFRIM dá Concorde 2-1 Teïssir em 10/06/2018, como o Soccerway (MTN1-011)
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 9)
 
@@ -334,7 +340,7 @@ ano_inicio da temporada.
 - Divergências que ficam (sem terceira fonte; tabelas sem alguns gols, a página avisa): 2005 ASAC Concorde (1 gol), 2005/06 ASAC Concorde (2 gols).
 - 2024/25: o Al-Hilal de Omdurman e o Al-Merreikh (Sudão) jogaram como convidados, fora da disputa do título; o Al-Hilal terminou em 1º e o campeão é o FC Nouadhibou, 2º (decisão do Guilherme, 16/12, opção A); os dois são os clubes da sdn-1. Artilheiros só nas 8 temporadas com duas fontes (COD1-009); autores dos gols quase nenhum; cartões, nenhum.
 - Identidade a conferir: ASC SNIM = CF Cansado; FC Tevragh-Zeïne = FC Khaïry; Chemal FC = ASC Tidjikja = El Ahmedi; Nouakchott King's = ASC Zem-Zem = NASR de Sebkha; FC Ksar = ACS Ksar; ASC Police = ASC Corpus Police; AS Armée Nationale = AS Forces Armées (ASFA); separados: os cinco Trarza de Rosso (SDPA, FC Trarza, Legwareb, Nadi Sporting, Médine), Amicale Douanes e AS Douanes, Ittihad Assaba e ASC Itihad de Sélibaby.
-- Revisão de 24/12 (MTN1-001 a 022): feita, menos o MTN1-011 (diferenças com o Soccerway, sem 3ª fonte). Ficam com nota: o 1-0 da RSSSF do MTN1-009 (falta outra fonte) e os 2 jogos de 2019/20 do MTN1-010 com o mando provavelmente invertido. 2024/25: a tabela publicada diverge no AS Pompiers e no FC Nzidane (2-2 de três fontes contra o 1-1 da RSSSF), explicado no relatório.
+- Revisão de 24/12 (MTN1-001 a 022): feita. MTN1-011 (diferenças com o Soccerway) pela 3ª fonte em 25/12 (calendário da FFRIM no Internet Archive e no ffrim.org, FFRIM TV, Essirage, Maurifoot): 2015/16 Police 2-0 Kédia (a tabela da RSSSF conta 2-1) e 5 mandos pelo Soccerway; a RSSSF certa nos outros 4 placares e em 3 mandos; sem fonte: 2015/16 Ksar x Police (2-1 no FFRIM TV, 2-0 no Essirage), os outros mandos e as datas. Ficam com nota: o 1-0 da RSSSF do MTN1-009 (falta outra fonte) e os 2 jogos de 2019/20 do MTN1-010 com o mando provavelmente invertido. 2024/25: a tabela publicada diverge no AS Pompiers e no FC Nzidane (2-2 de três fontes contra o 1-1 da RSSSF), explicado no relatório.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/mtn-1.md`):
 

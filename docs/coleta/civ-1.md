@@ -443,6 +443,11 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 ### 2012/13
 
 - W.O. com dois placares (regra da federação marfinense): o vencedor fica com o placar dado a ele ("awarded 2-0 to the winners") e a tabela conta 0-5 contra o perdedor ("and 0-5 against the losers"). O jogo fica com o placar do vencedor e a observação diz os 0-5; a conferência conta os 5 gols sofridos do perdedor
+- corrigido — ES Bingerville x Séwé Sport (2013-01-27): a RSSSF dá 26/01/2013; o Soccerway e a Xinhua (Abidjan.net, 28/01/2013: a 12ª rodada foi "disputée vendredi et dimanche", sem jogo no sábado) dão 27/01/2013 (CIV1-013)
+- corrigido — EF Yéo Martial x ASEC Mimosas (2013-01-27): a RSSSF dá 26/01/2013; o Soccerway e a Xinhua (Abidjan.net, 28/01/2013: a 12ª rodada foi "disputée vendredi et dimanche", sem jogo no sábado) dão 27/01/2013 (CIV1-013)
+- corrigido — SC Gagnoa x USC Bassam (2013-01-27): a RSSSF dá 26/01/2013; o Soccerway e a Xinhua (Abidjan.net, 28/01/2013: a 12ª rodada foi "disputée vendredi et dimanche", sem jogo no sábado) dão 27/01/2013 (CIV1-013)
+- corrigido — AS Denguélé x Jeunesse Club d'Abidjan (2013-01-27): a RSSSF dá 26/01/2013; o Soccerway e a Xinhua (Abidjan.net, 28/01/2013: a 12ª rodada foi "disputée vendredi et dimanche", sem jogo no sábado) dão 27/01/2013 (CIV1-013)
+- corrigido — AS Indenié x AFAD Djékanou (2013-01-27): a RSSSF dá 26/01/2013; o Soccerway e a Xinhua (Abidjan.net, 28/01/2013: a 12ª rodada foi "disputée vendredi et dimanche", sem jogo no sábado) dão 27/01/2013 (CIV1-013)
 - decidido fora de campo — Africa Sports Séwé Sport (2013-06-03): Africa dns; awarded 0-2 win to Séwé and 0-5 loss to Africa
 
 ### 2013/14
@@ -468,6 +473,7 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 
 ### 2017/18
 
+- corrigido — FC San-Pédro x Williamsville AC (None): a RSSSF dá 11/04 e o Soccerway 12/03, as duas erradas pelas tabelas do Fraternité Matin (16/04 sem o jogo; 31/05 com ele): sem data (CIV1-013)
 - abandonado/suspenso, sem valer — FC Moossou Africa Sports (2017-12-16): abandoned due to bad weather
 
 ### 2018/19
@@ -477,6 +483,7 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 ### 2019/20
 
 - interrompida em março de 2020 (Covid-19) depois de 20 das 26 rodadas (último jogo em 08/03/2020) e encerrada em 25/06/2020 com o título para o líder (L'Équipe, 26/06/2020; RSSSF: "Table at abandonment"); no começo foi anunciado que ninguém cairia, mas WAC e Issia Wazi foram rebaixados
+- corrigido — SOL FC x AS Tanda (2020-02-07): a RSSSF dá 07/01/2020; o Soccerway e o Le Kpakpato Sportif (prévia de 06/02 e crônica de 07/02/2020, "match inaugural de la 16e journée") dão 07/02/2020 (CIV1-013)
 
 ### 2020/21
 
@@ -503,7 +510,7 @@ Gerado por `python coleta/civ-1/importar.py`. Pacote em `data/coleta/civ-1/pacot
 
 ### 2024/25
 
-- sem ocorrências
+- corrigido — Inova SCA x SOL FC (2025-02-16): mando do ISCA (sport-ivoire 16/02/2025, mondialsport, ami-sportif, afad.ci e o Soccerway); a RSSSF e o Eurosport dão o SOL (CIV1-013)
 
 ### 2025/26
 
