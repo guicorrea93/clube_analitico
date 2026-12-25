@@ -1,7 +1,8 @@
 """Jogos e tabelas de cada fonte da liga do Catar, já com o nome de exibição dos clubes (clubes_qat.py).
 
 - rsssf_jogos(fim): jogos da página da RSSSF do ano que são da 1ª divisão (as copas, a 2ª divisão e a repescagem contra
-  ela ficam fora; ler_rsssf.py). Fase "Liga", menos o jogo de desempate do título de 1979/80 ("Championship Playoff") e
+  ela ficam fora; ler_rsssf.py); na rodada de vários dias ("Round 2 [Nov 25,26]"), "entre" leva o 1º e o último dia
+  (D-228: o importar.py tira a data do pacote). Fase "Liga", menos o jogo de desempate do título de 1979/80 ("Championship Playoff") e
   o de desempate do rebaixamento de 2010/11 ("Playoff against Relegation", entre os dois últimos);
 - rsssf_tabelas(fim): a tabela final da liga (a primeira da página; as de baixo são a repetição, a do meio do
   campeonato e as das copas), com a cidade entre colchetes tirada da observação;
@@ -83,7 +84,7 @@ def rsssf_jogos(fim: int) -> list[dict]:
                            prorrogacao=bool(re.search(r"(?i)aet|asdet|extra", j["obs"])), publico=publico,
                            rodada=int(rod.group(1)) if rod and fase == "Liga" else None, autores=autores,
                            obs_fonte=j["obs"], fase=fase, secao=j["secao"], bloco=j["bloco"], awd=j.get("awd", False),
-                           wo=j.get("wo", False), campo=j.get("campo")))
+                           wo=j.get("wo", False), campo=j.get("campo"), entre=j.get("entre")))
     return saida
 
 

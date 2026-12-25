@@ -262,7 +262,9 @@
 {
 "temporada": "1996/97",
 "difs": [],
-"obs": [],
+"obs": [
+"4 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228)"
+],
 "conf": {},
 "fonte_jogos": "RSSSF",
 "formato": "pontos corridos, 9 clubes (jogos incompletos)"
@@ -281,7 +283,8 @@
 "temporada": "1998/99",
 "difs": [],
 "obs": [
-"a RSSSF repete o mandante em 1 confronto(s) (mais jogos em casa do que os turnos permitem): o mando desses jogos não é confiável"
+"a RSSSF repete o mandante em 1 confronto(s) (mais jogos em casa do que os turnos permitem): o mando desses jogos não é confiável",
+"34 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -291,7 +294,8 @@
 "temporada": "1999/00",
 "difs": [],
 "obs": [
-"a RSSSF repete o mandante em 1 confronto(s) (mais jogos em casa do que os turnos permitem): o mando desses jogos não é confiável"
+"a RSSSF repete o mandante em 1 confronto(s) (mais jogos em casa do que os turnos permitem): o mando desses jogos não é confiável",
+"38 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",

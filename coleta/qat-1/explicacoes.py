@@ -14,6 +14,8 @@
 - ARTILHEIRO_PUBLICADO: o artilheiro publicado pela RSSSF, nas temporadas até 2001/02 sem a soma dos gols com autor
   (menos de 95% dos gols com autor); de 2002/03 a 2005/06 vale a soma, e de 2008/09 em diante a lista oficial do qsl.qa
   (importar.artilheiro); o publicado diferente fica na observação (ARTILHEIRO_DIFERENTE).
+
+D-228 (25/12/2026) não está aqui: a regra vale para todo jogo da RSSSF em rodada de vários dias (importar.d228).
 """
 from __future__ import annotations
 

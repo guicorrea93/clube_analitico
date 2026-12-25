@@ -13,44 +13,44 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0011,1996/97,Liga,,18,,,Al-Wakrah,Al-Ahli de Doha,3,2,,,,,,,RSSSF,qat1997,,
 1997-0012,1996/97,Liga,,18,,,Al-Sadd,Al-Shamal,4,0,,,,,,,RSSSF,qat1997,,
 1997-0013,1996/97,Liga,,18,,,Al-Arabi de Doha,Al-Gharafa,2,1,,,,,,,RSSSF,qat1997,,
-1997-0014,1996/97,Liga,,10,1997-02-20,,Al-Shamal,Al-Khor,3,1,,,,,,,RSSSF,qat1997,"M Kubeiyisi (2), Alberto; J Jaber",
-1997-0015,1996/97,Liga,,10,1997-02-20,,Al-Gharafa,Al-Ahli de Doha,3,0,,,,,,,RSSSF,qat1997,Ghazi Al Anizi (3),
-1997-0016,1996/97,Liga,,10,1997-02-20,,Al-Sadd,Qatar SC,1,0,,,,,,,RSSSF,qat1997,,
-1997-0017,1996/97,Liga,,10,1997-02-20,,Al-Wakrah,Al-Rayyan,1,0,,,,,,,RSSSF,qat1997,Franck Situra,
-1999-0001,1998/99,Liga,,1,1998-12-31,,Al-Wakrah,Qatar SC,3,0,,,,,,,RSSSF,qat1999,,
-1999-0002,1998/99,Liga,,1,1998-12-31,,Al-Sadd,Al-Shamal,1,1,,,,,,,RSSSF,qat1999,,
-1999-0003,1998/99,Liga,,1,1998-12-31,,Al-Khor,Al-Rayyan,2,3,,,,,,,RSSSF,qat1999,,
-1999-0004,1998/99,Liga,,1,1998-12-31,,Al-Gharafa,Al-Ahli de Doha,1,0,,,,,,,RSSSF,qat1999,,
-1999-0005,1998/99,Liga,,2,1999-01-07,,Al-Rayyan,Al-Shamal,3,3,,,,,,,RSSSF,qat1999,,
-1999-0006,1998/99,Liga,,2,1999-01-07,,Al-Gharafa,Al-Wakrah,5,0,,,,,,,RSSSF,qat1999,,
-1999-0007,1998/99,Liga,,2,1999-01-07,,Qatar SC,Al-Sadd,2,1,,,,,,,RSSSF,qat1999,,
-1999-0008,1998/99,Liga,,2,1999-01-07,,Al-Ahli de Doha,Al-Arabi de Doha,1,1,,,,,,,RSSSF,qat1999,,
-1999-0009,1998/99,Liga,,3,1999-01-14,,Al-Sadd,Al-Gharafa,1,0,,,,,,,RSSSF,qat1999,,
-1999-0010,1998/99,Liga,,3,1999-01-14,,Al-Wakrah,Al-Arabi de Doha,2,1,,,,,,,RSSSF,qat1999,,
-1999-0011,1998/99,Liga,,3,1999-01-14,,Qatar SC,Al-Rayyan,0,1,,,,,,,RSSSF,qat1999,,
-1999-0012,1998/99,Liga,,3,1999-01-14,,Al-Khor,Al-Shamal,0,2,,,,,,,RSSSF,qat1999,,
-1999-0013,1998/99,Liga,,4,1999-01-21,,Al-Ahli de Doha,Al-Wakrah,0,3,,,,,,,RSSSF,qat1999,,
-1999-0014,1998/99,Liga,,4,1999-01-21,,Al-Khor,Qatar SC,1,0,,,,,,,RSSSF,qat1999,,
-1999-0015,1998/99,Liga,,4,1999-01-21,,Al-Gharafa,Al-Rayyan,1,1,,,,,,,RSSSF,qat1999,,
-1999-0016,1998/99,Liga,,4,1999-01-21,,Al-Arabi de Doha,Al-Sadd,0,0,,,,,,,RSSSF,qat1999,,
-1999-0017,1998/99,Liga,,5,1999-01-28,,Al-Khor,Al-Gharafa,0,4,,,,,,,RSSSF,qat1999,,
-1999-0018,1998/99,Liga,,5,1999-01-28,,Al-Sadd,Al-Ahli de Doha,3,1,,,,,,,RSSSF,qat1999,,
-1999-0019,1998/99,Liga,,5,1999-01-28,,Qatar SC,Al-Shamal,2,2,,,,,,,RSSSF,qat1999,,
-1999-0020,1998/99,Liga,,6,1999-02-04,,Al-Rayyan,Al-Ahli de Doha,0,3,,,,,,,RSSSF,qat1999,,
-1999-0021,1998/99,Liga,,6,1999-02-04,,Al-Gharafa,Al-Shamal,1,0,,,,,,,RSSSF,qat1999,,
-1999-0022,1998/99,Liga,,6,1999-02-04,,Al-Sadd,Al-Wakrah,1,2,,,,,,,RSSSF,qat1999,,
-1999-0023,1998/99,Liga,,7,1999-02-11,,Al-Khor,Al-Ahli de Doha,2,3,,,,,,,RSSSF,qat1999,,
-1999-0024,1998/99,Liga,,7,1999-02-11,,Al-Arabi de Doha,Al-Shamal,7,0,,,,,,,RSSSF,qat1999,,
-1999-0025,1998/99,Liga,,7,1999-02-11,,Al-Rayyan,Al-Wakrah,2,3,,,,,,,RSSSF,qat1999,,
-1999-0026,1998/99,Liga,,7,1999-02-11,,Al-Gharafa,Qatar SC,3,1,,,,,,,RSSSF,qat1999,,
-1999-0027,1998/99,Liga,,8,1999-02-18,,Al-Khor,Al-Wakrah,1,4,,,,,,,RSSSF,qat1999,,
-1999-0028,1998/99,Liga,,8,1999-02-18,,Al-Ahli de Doha,Al-Shamal,4,2,,,,,,,RSSSF,qat1999,,
-1999-0029,1998/99,Liga,,8,1999-02-18,,Al-Sadd,Al-Rayyan,2,1,,,,,,,RSSSF,qat1999,,
-1999-0030,1998/99,Liga,,8,1999-02-18,,Qatar SC,Al-Arabi de Doha,1,0,,,,,,,RSSSF,qat1999,,
-1999-0031,1998/99,Liga,,9,1999-02-25,,Al-Ahli de Doha,Qatar SC,1,2,,,,,,,RSSSF,qat1999,,
-1999-0032,1998/99,Liga,,9,1999-02-25,,Al-Shamal,Al-Wakrah,1,4,,,,,,,RSSSF,qat1999,,
-1999-0033,1998/99,Liga,,9,1999-02-25,,Al-Arabi de Doha,Al-Gharafa,1,3,,,,,,,RSSSF,qat1999,,
-1999-0034,1998/99,Liga,,9,1999-02-25,,Al-Khor,Al-Sadd,1,2,,,,,,,RSSSF,qat1999,,
+1997-0014,1996/97,Liga,,10,,,Al-Shamal,Al-Khor,3,1,,,,,,,RSSSF,qat1997,"M Kubeiyisi (2), Alberto; J Jaber",data entre 20 e 21/02 (a página dá só o intervalo)
+1997-0015,1996/97,Liga,,10,,,Al-Gharafa,Al-Ahli de Doha,3,0,,,,,,,RSSSF,qat1997,Ghazi Al Anizi (3),data entre 20 e 21/02 (a página dá só o intervalo)
+1997-0016,1996/97,Liga,,10,,,Al-Sadd,Qatar SC,1,0,,,,,,,RSSSF,qat1997,,data entre 20 e 21/02 (a página dá só o intervalo)
+1997-0017,1996/97,Liga,,10,,,Al-Wakrah,Al-Rayyan,1,0,,,,,,,RSSSF,qat1997,Franck Situra,data entre 20 e 21/02 (a página dá só o intervalo)
+1999-0001,1998/99,Liga,,1,,,Al-Wakrah,Qatar SC,3,0,,,,,,,RSSSF,qat1999,,data entre 31/12 e 01/01 (a página dá só o intervalo)
+1999-0002,1998/99,Liga,,1,,,Al-Sadd,Al-Shamal,1,1,,,,,,,RSSSF,qat1999,,data entre 31/12 e 01/01 (a página dá só o intervalo)
+1999-0003,1998/99,Liga,,1,,,Al-Khor,Al-Rayyan,2,3,,,,,,,RSSSF,qat1999,,data entre 31/12 e 01/01 (a página dá só o intervalo)
+1999-0004,1998/99,Liga,,1,,,Al-Gharafa,Al-Ahli de Doha,1,0,,,,,,,RSSSF,qat1999,,data entre 31/12 e 01/01 (a página dá só o intervalo)
+1999-0005,1998/99,Liga,,2,,,Al-Rayyan,Al-Shamal,3,3,,,,,,,RSSSF,qat1999,,data entre 7 e 8/01 (a página dá só o intervalo)
+1999-0006,1998/99,Liga,,2,,,Al-Gharafa,Al-Wakrah,5,0,,,,,,,RSSSF,qat1999,,data entre 7 e 8/01 (a página dá só o intervalo)
+1999-0007,1998/99,Liga,,2,,,Qatar SC,Al-Sadd,2,1,,,,,,,RSSSF,qat1999,,data entre 7 e 8/01 (a página dá só o intervalo)
+1999-0008,1998/99,Liga,,2,,,Al-Ahli de Doha,Al-Arabi de Doha,1,1,,,,,,,RSSSF,qat1999,,data entre 7 e 8/01 (a página dá só o intervalo)
+1999-0009,1998/99,Liga,,3,,,Al-Sadd,Al-Gharafa,1,0,,,,,,,RSSSF,qat1999,,data entre 14 e 15/01 (a página dá só o intervalo)
+1999-0010,1998/99,Liga,,3,,,Al-Wakrah,Al-Arabi de Doha,2,1,,,,,,,RSSSF,qat1999,,data entre 14 e 15/01 (a página dá só o intervalo)
+1999-0011,1998/99,Liga,,3,,,Qatar SC,Al-Rayyan,0,1,,,,,,,RSSSF,qat1999,,data entre 14 e 15/01 (a página dá só o intervalo)
+1999-0012,1998/99,Liga,,3,,,Al-Khor,Al-Shamal,0,2,,,,,,,RSSSF,qat1999,,data entre 14 e 15/01 (a página dá só o intervalo)
+1999-0013,1998/99,Liga,,4,,,Al-Ahli de Doha,Al-Wakrah,0,3,,,,,,,RSSSF,qat1999,,data entre 21 e 22/01 (a página dá só o intervalo)
+1999-0014,1998/99,Liga,,4,,,Al-Khor,Qatar SC,1,0,,,,,,,RSSSF,qat1999,,data entre 21 e 22/01 (a página dá só o intervalo)
+1999-0015,1998/99,Liga,,4,,,Al-Gharafa,Al-Rayyan,1,1,,,,,,,RSSSF,qat1999,,data entre 21 e 22/01 (a página dá só o intervalo)
+1999-0016,1998/99,Liga,,4,,,Al-Arabi de Doha,Al-Sadd,0,0,,,,,,,RSSSF,qat1999,,data entre 21 e 22/01 (a página dá só o intervalo)
+1999-0017,1998/99,Liga,,5,,,Al-Khor,Al-Gharafa,0,4,,,,,,,RSSSF,qat1999,,data entre 28 e 29/01 (a página dá só o intervalo)
+1999-0018,1998/99,Liga,,5,,,Al-Sadd,Al-Ahli de Doha,3,1,,,,,,,RSSSF,qat1999,,data entre 28 e 29/01 (a página dá só o intervalo)
+1999-0019,1998/99,Liga,,5,,,Qatar SC,Al-Shamal,2,2,,,,,,,RSSSF,qat1999,,data entre 28 e 29/01 (a página dá só o intervalo)
+1999-0020,1998/99,Liga,,6,,,Al-Rayyan,Al-Ahli de Doha,0,3,,,,,,,RSSSF,qat1999,,data entre 4 e 5/02 (a página dá só o intervalo)
+1999-0021,1998/99,Liga,,6,,,Al-Gharafa,Al-Shamal,1,0,,,,,,,RSSSF,qat1999,,data entre 4 e 5/02 (a página dá só o intervalo)
+1999-0022,1998/99,Liga,,6,,,Al-Sadd,Al-Wakrah,1,2,,,,,,,RSSSF,qat1999,,data entre 4 e 5/02 (a página dá só o intervalo)
+1999-0023,1998/99,Liga,,7,,,Al-Khor,Al-Ahli de Doha,2,3,,,,,,,RSSSF,qat1999,,data entre 11 e 12/02 (a página dá só o intervalo)
+1999-0024,1998/99,Liga,,7,,,Al-Arabi de Doha,Al-Shamal,7,0,,,,,,,RSSSF,qat1999,,data entre 11 e 12/02 (a página dá só o intervalo)
+1999-0025,1998/99,Liga,,7,,,Al-Rayyan,Al-Wakrah,2,3,,,,,,,RSSSF,qat1999,,data entre 11 e 12/02 (a página dá só o intervalo)
+1999-0026,1998/99,Liga,,7,,,Al-Gharafa,Qatar SC,3,1,,,,,,,RSSSF,qat1999,,data entre 11 e 12/02 (a página dá só o intervalo)
+1999-0027,1998/99,Liga,,8,,,Al-Khor,Al-Wakrah,1,4,,,,,,,RSSSF,qat1999,,data entre 18 e 19/02 (a página dá só o intervalo)
+1999-0028,1998/99,Liga,,8,,,Al-Ahli de Doha,Al-Shamal,4,2,,,,,,,RSSSF,qat1999,,data entre 18 e 19/02 (a página dá só o intervalo)
+1999-0029,1998/99,Liga,,8,,,Al-Sadd,Al-Rayyan,2,1,,,,,,,RSSSF,qat1999,,data entre 18 e 19/02 (a página dá só o intervalo)
+1999-0030,1998/99,Liga,,8,,,Qatar SC,Al-Arabi de Doha,1,0,,,,,,,RSSSF,qat1999,,data entre 18 e 19/02 (a página dá só o intervalo)
+1999-0031,1998/99,Liga,,9,,,Al-Ahli de Doha,Qatar SC,1,2,,,,,,,RSSSF,qat1999,,data entre 25 e 26/02 (a página dá só o intervalo)
+1999-0032,1998/99,Liga,,9,,,Al-Shamal,Al-Wakrah,1,4,,,,,,,RSSSF,qat1999,,data entre 25 e 26/02 (a página dá só o intervalo)
+1999-0033,1998/99,Liga,,9,,,Al-Arabi de Doha,Al-Gharafa,1,3,,,,,,,RSSSF,qat1999,,data entre 25 e 26/02 (a página dá só o intervalo)
+1999-0034,1998/99,Liga,,9,,,Al-Khor,Al-Sadd,1,2,,,,,,,RSSSF,qat1999,,data entre 25 e 26/02 (a página dá só o intervalo)
 1999-0035,1998/99,Liga,,5,1999-03-01,,Al-Rayyan,Al-Arabi de Doha,0,1,,,,,,,RSSSF,qat1999,,
 1999-0036,1998/99,Liga,,6,1999-03-04,,Al-Arabi de Doha,Al-Khor,1,1,,,,,,,RSSSF,qat1999,,
 1999-0037,1998/99,Liga,,10,1999-03-09,,Qatar SC,Al-Wakrah,0,1,,,,,,,RSSSF,qat1999,,
@@ -92,42 +92,42 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0001,1999/00,Liga,,1,1999-11-18,,Qatar SC,Al-Wakrah,1,0,,,,,,,RSSSF,qat2000,,
 2000-0002,1999/00,Liga,,1,1999-11-19,,Al-Khor,Al-Shamal,2,1,,,,,,,RSSSF,qat2000,,
 2000-0003,1999/00,Liga,,1,1999-11-19,,Al-Rayyan,Al-Gharafa,1,1,,,,,,,RSSSF,qat2000,,
-2000-0004,1999/00,Liga,,2,1999-11-25,,Al-Arabi de Doha,Al-Rayyan,1,2,,,,,,,RSSSF,qat2000,,
-2000-0005,1999/00,Liga,,2,1999-11-25,,Al-Ahli de Doha,Al-Khor,2,2,,,,,,,RSSSF,qat2000,,
-2000-0006,1999/00,Liga,,2,1999-11-25,,Al-Wakrah,Al-Gharafa,0,2,,,,,,,RSSSF,qat2000,,
-2000-0007,1999/00,Liga,,2,1999-11-25,,Qatar SC,Al-Shamal,4,0,,,,,,,RSSSF,qat2000,,
-2000-0008,1999/00,Liga,,3,1999-12-02,,Al-Wakrah,Al-Arabi de Doha,2,3,,,,,,,RSSSF,qat2000,,
-2000-0009,1999/00,Liga,,3,1999-12-02,,Al-Gharafa,Al-Shamal,3,0,,,,,,,RSSSF,qat2000,,
-2000-0010,1999/00,Liga,,3,1999-12-02,,Qatar SC,Al-Ahli de Doha,2,2,,,,,,,RSSSF,qat2000,,
-2000-0011,1999/00,Liga,,4,1999-12-09,,Al-Shamal,Al-Arabi de Doha,1,4,,,,,,,RSSSF,qat2000,"Sobhi Adel (55') - Mubarak Mustapha (20' pen.; 37'; 65'), Mahmoud Soufi (27')",
-2000-0012,1999/00,Liga,,4,1999-12-09,,Al-Gharafa,Al-Ahli de Doha,1,1,,,,,,,RSSSF,qat2000,,
-2000-0013,1999/00,Liga,,4,1999-12-09,,Al-Sadd,Al-Wakrah,3,1,,,,,,,RSSSF,qat2000,"Adel Jaddouh (7'), Fahad Al-Kowari (71' pen.; 76') - Hussein Al-Meri (74')",
-2000-0014,1999/00,Liga,,4,1999-12-09,,Qatar SC,Al-Khor,0,2,,,,,,,RSSSF,qat2000,,
-2000-0015,1999/00,Liga,,5,1999-12-16,,Al-Arabi de Doha,Al-Ahli de Doha,1,0,,,,,,,RSSSF,qat2000,,
-2000-0016,1999/00,Liga,,5,1999-12-16,,Al-Shamal,Al-Sadd,0,5,,,,,,,RSSSF,qat2000,"Mohamed Gholam (15'; 25'), Abdulnasser Al-Obaidly (47'), Fahad Al-Kowari (67' pen.; 90')",
-2000-0017,1999/00,Liga,,5,1999-12-16,,Al-Gharafa,Al-Khor,3,0,,,,,,,RSSSF,qat2000,,
-2000-0018,1999/00,Liga,,5,1999-12-16,,Al-Wakrah,Al-Rayyan,0,1,,,,,,,RSSSF,qat2000,,
+2000-0004,1999/00,Liga,,2,,,Al-Arabi de Doha,Al-Rayyan,1,2,,,,,,,RSSSF,qat2000,,data entre 25 e 26/11 (a página dá só o intervalo)
+2000-0005,1999/00,Liga,,2,,,Al-Ahli de Doha,Al-Khor,2,2,,,,,,,RSSSF,qat2000,,data entre 25 e 26/11 (a página dá só o intervalo)
+2000-0006,1999/00,Liga,,2,,,Al-Wakrah,Al-Gharafa,0,2,,,,,,,RSSSF,qat2000,,data entre 25 e 26/11 (a página dá só o intervalo)
+2000-0007,1999/00,Liga,,2,,,Qatar SC,Al-Shamal,4,0,,,,,,,RSSSF,qat2000,,data entre 25 e 26/11 (a página dá só o intervalo)
+2000-0008,1999/00,Liga,,3,,,Al-Wakrah,Al-Arabi de Doha,2,3,,,,,,,RSSSF,qat2000,,data entre 2 e 3/12 (a página dá só o intervalo)
+2000-0009,1999/00,Liga,,3,,,Al-Gharafa,Al-Shamal,3,0,,,,,,,RSSSF,qat2000,,data entre 2 e 3/12 (a página dá só o intervalo)
+2000-0010,1999/00,Liga,,3,,,Qatar SC,Al-Ahli de Doha,2,2,,,,,,,RSSSF,qat2000,,data entre 2 e 3/12 (a página dá só o intervalo)
+2000-0011,1999/00,Liga,,4,,,Al-Shamal,Al-Arabi de Doha,1,4,,,,,,,RSSSF,qat2000,"Sobhi Adel (55') - Mubarak Mustapha (20' pen.; 37'; 65'), Mahmoud Soufi (27')",data entre 9 e 10/12 (a página dá só o intervalo)
+2000-0012,1999/00,Liga,,4,,,Al-Gharafa,Al-Ahli de Doha,1,1,,,,,,,RSSSF,qat2000,,data entre 9 e 10/12 (a página dá só o intervalo)
+2000-0013,1999/00,Liga,,4,,,Al-Sadd,Al-Wakrah,3,1,,,,,,,RSSSF,qat2000,"Adel Jaddouh (7'), Fahad Al-Kowari (71' pen.; 76') - Hussein Al-Meri (74')",data entre 9 e 10/12 (a página dá só o intervalo)
+2000-0014,1999/00,Liga,,4,,,Qatar SC,Al-Khor,0,2,,,,,,,RSSSF,qat2000,,data entre 9 e 10/12 (a página dá só o intervalo)
+2000-0015,1999/00,Liga,,5,,,Al-Arabi de Doha,Al-Ahli de Doha,1,0,,,,,,,RSSSF,qat2000,,data entre 16 e 17/12 (a página dá só o intervalo)
+2000-0016,1999/00,Liga,,5,,,Al-Shamal,Al-Sadd,0,5,,,,,,,RSSSF,qat2000,"Mohamed Gholam (15'; 25'), Abdulnasser Al-Obaidly (47'), Fahad Al-Kowari (67' pen.; 90')",data entre 16 e 17/12 (a página dá só o intervalo)
+2000-0017,1999/00,Liga,,5,,,Al-Gharafa,Al-Khor,3,0,,,,,,,RSSSF,qat2000,,data entre 16 e 17/12 (a página dá só o intervalo)
+2000-0018,1999/00,Liga,,5,,,Al-Wakrah,Al-Rayyan,0,1,,,,,,,RSSSF,qat2000,,data entre 16 e 17/12 (a página dá só o intervalo)
 2000-0019,1999/00,Liga,,1,1999-12-20,,Al-Sadd,Al-Arabi de Doha,1,0,,,,,,,RSSSF,qat2000,,
-2000-0020,1999/00,Liga,,6,1999-12-23,,Al-Ahli de Doha,Al-Sadd,1,6,,,,,,,RSSSF,qat2000,"Paulo Sergio (15') - Fahad Al-Kowari (1'; 48' pen.; 74' pen.), Joseph Ogu (64'; 76'), Dahi Al-Noubi (71')",
-2000-0021,1999/00,Liga,,6,1999-12-23,,Al-Arabi de Doha,Al-Khor,1,1,,,,,,,RSSSF,qat2000,,
-2000-0022,1999/00,Liga,,6,1999-12-23,,Al-Shamal,Al-Rayyan,1,7,,,,,,,RSSSF,qat2000,,
-2000-0023,1999/00,Liga,,6,1999-12-23,,Al-Gharafa,Qatar SC,1,1,,,,,,,RSSSF,qat2000,,
-2000-0024,1999/00,Liga,,7,1999-12-30,,Al-Sadd,Al-Khor,0,0,,,,,,,RSSSF,qat2000,,
-2000-0025,1999/00,Liga,,7,1999-12-30,,Al-Ahli de Doha,Al-Rayyan,2,1,,,,,,,RSSSF,qat2000,,
-2000-0026,1999/00,Liga,,7,1999-12-30,,Al-Arabi de Doha,Qatar SC,5,0,,,,,,,RSSSF,qat2000,,
-2000-0027,1999/00,Liga,,7,1999-12-30,,Al-Shamal,Al-Wakrah,0,1,,,,,,,RSSSF,qat2000,,
+2000-0020,1999/00,Liga,,6,,,Al-Ahli de Doha,Al-Sadd,1,6,,,,,,,RSSSF,qat2000,"Paulo Sergio (15') - Fahad Al-Kowari (1'; 48' pen.; 74' pen.), Joseph Ogu (64'; 76'), Dahi Al-Noubi (71')",data entre 23 e 24/12 (a página dá só o intervalo)
+2000-0021,1999/00,Liga,,6,,,Al-Arabi de Doha,Al-Khor,1,1,,,,,,,RSSSF,qat2000,,data entre 23 e 24/12 (a página dá só o intervalo)
+2000-0022,1999/00,Liga,,6,,,Al-Shamal,Al-Rayyan,1,7,,,,,,,RSSSF,qat2000,,data entre 23 e 24/12 (a página dá só o intervalo)
+2000-0023,1999/00,Liga,,6,,,Al-Gharafa,Qatar SC,1,1,,,,,,,RSSSF,qat2000,,data entre 23 e 24/12 (a página dá só o intervalo)
+2000-0024,1999/00,Liga,,7,,,Al-Sadd,Al-Khor,0,0,,,,,,,RSSSF,qat2000,,data entre 30 e 31/12 (a página dá só o intervalo)
+2000-0025,1999/00,Liga,,7,,,Al-Ahli de Doha,Al-Rayyan,2,1,,,,,,,RSSSF,qat2000,,data entre 30 e 31/12 (a página dá só o intervalo)
+2000-0026,1999/00,Liga,,7,,,Al-Arabi de Doha,Qatar SC,5,0,,,,,,,RSSSF,qat2000,,data entre 30 e 31/12 (a página dá só o intervalo)
+2000-0027,1999/00,Liga,,7,,,Al-Shamal,Al-Wakrah,0,1,,,,,,,RSSSF,qat2000,,data entre 30 e 31/12 (a página dá só o intervalo)
 2000-0028,1999/00,Liga,,3,2000-01-04,,Al-Sadd,Al-Rayyan,1,2,,,,,,,RSSSF,qat2000,,
-2000-0029,1999/00,Liga,,8,2000-01-06,,Al-Khor,Al-Rayyan,1,2,,,,,,,RSSSF,qat2000,,
-2000-0030,1999/00,Liga,,8,2000-01-06,,Al-Sadd,Qatar SC,2,0,,,,,,,RSSSF,qat2000,,
-2000-0031,1999/00,Liga,,8,2000-01-06,,Al-Arabi de Doha,Al-Gharafa,3,0,,,awd,,,,RSSSF,qat2000,,"decidido fora de campo: placar dado; 1-3 em campo (RSSSF: awarded 3-0, originally 1-3)"
-2000-0032,1999/00,Liga,,8,2000-01-06,,Al-Ahli de Doha,Al-Wakrah,1,0,,,,,,,RSSSF,qat2000,,
-2000-0033,1999/00,Liga,,9,2000-01-13,,Al-Rayyan,Qatar SC,0,0,,,,,,,RSSSF,qat2000,,
-2000-0034,1999/00,Liga,,9,2000-01-13,,Al-Khor,Al-Wakrah,1,2,,,,,,,RSSSF,qat2000,,
-2000-0035,1999/00,Liga,,9,2000-01-13,,Al-Ahli de Doha,Al-Shamal,3,2,,,,,,,RSSSF,qat2000,,
-2000-0036,1999/00,Liga,,9,2000-01-13,,Al-Sadd,Al-Gharafa,2,1,,,,,,,RSSSF,qat2000,,
-2000-0037,1999/00,Liga,,10,2000-01-28,,Al-Arabi de Doha,Al-Sadd,0,1,,,,,,,RSSSF,qat2000,,
-2000-0038,1999/00,Liga,,10,2000-01-28,,Al-Shamal,Al-Khor,2,2,,,,,,,RSSSF,qat2000,,
-2000-0039,1999/00,Liga,,10,2000-01-28,,Al-Wakrah,Qatar SC,0,0,,,,,,,RSSSF,qat2000,,
+2000-0029,1999/00,Liga,,8,,,Al-Khor,Al-Rayyan,1,2,,,,,,,RSSSF,qat2000,,data entre 6 e 7/01 (a página dá só o intervalo)
+2000-0030,1999/00,Liga,,8,,,Al-Sadd,Qatar SC,2,0,,,,,,,RSSSF,qat2000,,data entre 6 e 7/01 (a página dá só o intervalo)
+2000-0031,1999/00,Liga,,8,,,Al-Arabi de Doha,Al-Gharafa,3,0,,,awd,,,,RSSSF,qat2000,,"data entre 6 e 7/01 (a página dá só o intervalo); decidido fora de campo: placar dado; 1-3 em campo (RSSSF: awarded 3-0, originally 1-3)"
+2000-0032,1999/00,Liga,,8,,,Al-Ahli de Doha,Al-Wakrah,1,0,,,,,,,RSSSF,qat2000,,data entre 6 e 7/01 (a página dá só o intervalo)
+2000-0033,1999/00,Liga,,9,,,Al-Rayyan,Qatar SC,0,0,,,,,,,RSSSF,qat2000,,data entre 13 e 14/01 (a página dá só o intervalo)
+2000-0034,1999/00,Liga,,9,,,Al-Khor,Al-Wakrah,1,2,,,,,,,RSSSF,qat2000,,data entre 13 e 14/01 (a página dá só o intervalo)
+2000-0035,1999/00,Liga,,9,,,Al-Ahli de Doha,Al-Shamal,3,2,,,,,,,RSSSF,qat2000,,data entre 13 e 14/01 (a página dá só o intervalo)
+2000-0036,1999/00,Liga,,9,,,Al-Sadd,Al-Gharafa,2,1,,,,,,,RSSSF,qat2000,,data entre 13 e 14/01 (a página dá só o intervalo)
+2000-0037,1999/00,Liga,,10,,,Al-Arabi de Doha,Al-Sadd,0,1,,,,,,,RSSSF,qat2000,,data entre 28 e 29/01 (a página dá só o intervalo)
+2000-0038,1999/00,Liga,,10,,,Al-Shamal,Al-Khor,2,2,,,,,,,RSSSF,qat2000,,data entre 28 e 29/01 (a página dá só o intervalo)
+2000-0039,1999/00,Liga,,10,,,Al-Wakrah,Qatar SC,0,0,,,,,,,RSSSF,qat2000,,data entre 28 e 29/01 (a página dá só o intervalo)
 2000-0040,1999/00,Liga,,11,2000-02-04,,Al-Gharafa,Al-Wakrah,1,2,,,,,,,RSSSF,qat2000,,
 2000-0041,1999/00,Liga,,11,2000-02-04,,Al-Shamal,Qatar SC,0,1,,,,,,,RSSSF,qat2000,,
 2000-0042,1999/00,Liga,,11,2000-02-04,,Al-Khor,Al-Ahli de Doha,1,0,,,,,,,RSSSF,qat2000,,
@@ -141,10 +141,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0050,1999/00,Liga,,13,2000-02-11,,Al-Khor,Qatar SC,1,2,,,,,,,RSSSF,qat2000,,
 2000-0051,1999/00,Liga,,13,2000-02-11,,Al-Wakrah,Al-Sadd,1,2,,,,,,,RSSSF,qat2000,,
 2000-0052,1999/00,Liga,,10,2000-02-15,,Al-Rayyan,Al-Gharafa,0,0,,,,,,,RSSSF,qat2000,,
-2000-0053,1999/00,Liga,,14,2000-02-18,,Al-Ahli de Doha,Al-Arabi de Doha,1,0,,,,,,,RSSSF,qat2000,,
-2000-0054,1999/00,Liga,,14,2000-02-18,,Al-Sadd,Al-Shamal,5,0,,,,,,,RSSSF,qat2000,,
-2000-0055,1999/00,Liga,,14,2000-02-18,,Al-Khor,Al-Gharafa,0,0,,,,,,,RSSSF,qat2000,,
-2000-0056,1999/00,Liga,,14,2000-02-18,,Al-Rayyan,Al-Wakrah,1,1,,,,,,,RSSSF,qat2000,,
+2000-0053,1999/00,Liga,,14,,,Al-Ahli de Doha,Al-Arabi de Doha,1,0,,,,,,,RSSSF,qat2000,,data entre 18 e 19/02 (a página dá só o intervalo)
+2000-0054,1999/00,Liga,,14,,,Al-Sadd,Al-Shamal,5,0,,,,,,,RSSSF,qat2000,,data entre 18 e 19/02 (a página dá só o intervalo)
+2000-0055,1999/00,Liga,,14,,,Al-Khor,Al-Gharafa,0,0,,,,,,,RSSSF,qat2000,,data entre 18 e 19/02 (a página dá só o intervalo)
+2000-0056,1999/00,Liga,,14,,,Al-Rayyan,Al-Wakrah,1,1,,,,,,,RSSSF,qat2000,,data entre 18 e 19/02 (a página dá só o intervalo)
 2000-0057,1999/00,Liga,,15,2000-02-26,,Al-Sadd,Al-Ahli de Doha,2,0,,,,,,,RSSSF,qat2000,,
 2000-0058,1999/00,Liga,,15,2000-02-26,,Al-Khor,Al-Arabi de Doha,3,3,,,,,,,RSSSF,qat2000,,
 2000-0059,1999/00,Liga,,15,2000-02-26,,Al-Rayyan,Al-Shamal,2,1,,,,,,,RSSSF,qat2000,,

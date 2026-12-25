@@ -39,7 +39,9 @@ desempate: o do título de 1979/80 (Al-Sadd 1-0 Al-Arabi) e o do rebaixamento de
 fases próprias. Classificação: a tabela da RSSSF, com o campeão em cima. Pontos por vitória tirados da tabela: 2 até
 1991/92 e 3 de 1995/96 em diante; diferenças em `ajuste_pontos`. Rebaixado: o marcado na tabela da RSSSF (e o perdedor
 do desempate). Datas de 2010/11: as do qsl.qa (o ogol dá a data da rodada; com mais de 3 dias de diferença, jogo
-adiado, fica a do ogol). Autores dos gols do transfermarkt só onde somam o placar, lado a lado (gol contra com o clube
+adiado, fica a do ogol). Datas (D-228, 25/12/2026): jogo da RSSSF em rodada de vários dias ("Round 2 [Nov 25,26]",
+"Round 1 [Dec 31, Jan 1]"; 1996/97, 1998/99 e 1999/00) fica sem data, com "data entre ... (a página dá só o intervalo)"
+na observação (76 jogos; nenhuma outra fonte tem o dia desses jogos). Autores dos gols do transfermarkt só onde somam o placar, lado a lado (gol contra com o clube
 que ganhou o gol). Artilheiro: até 2001/02 o publicado pela RSSSF (`qattops.html` e páginas das temporadas, conferido
 com a Wikipédia en; sem 1973/74, 1976/77, 1977/78 e 1979/80); de 2002/03 a 2005/06 a soma dos gols com autor (ao menos
 95% dos gols com autor; o publicado diferente na observação); de 2008/09 em diante a lista oficial do qsl.qa (a soma do
@@ -310,6 +312,7 @@ Summary" do qsl.qa é um PDF por jogo, não baixado).
 
 - Formato: pontos corridos, 9 clubes (jogos incompletos).
 - Jogos: RSSSF.
+- 4 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 - Artilheiro: Mubarak Mustafa (Al-Arabi de Doha), 11; Albouri La (Al-Ahli de Doha), 11.
 
 ### 1997/98
@@ -323,6 +326,7 @@ Summary" do qsl.qa é um PDF por jogo, não baixado).
 - Formato: pontos corridos, 9 clubes.
 - Jogos: RSSSF.
 - a RSSSF repete o mandante em 1 confronto(s) (mais jogos em casa do que os turnos permitem): o mando desses jogos não é confiável.
+- 34 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 - Artilheiro: Fabrice Akwa (Al-Wakrah), 11.
 
 ### 1999/00
@@ -330,6 +334,7 @@ Summary" do qsl.qa é um PDF por jogo, não baixado).
 - Formato: pontos corridos, 9 clubes.
 - Jogos: RSSSF.
 - a RSSSF repete o mandante em 1 confronto(s) (mais jogos em casa do que os turnos permitem): o mando desses jogos não é confiável.
+- 38 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 - Artilheiro: Mohammed Salem Al-Enazi (Al-Rayyan), 14.
 
 ### 2000/01

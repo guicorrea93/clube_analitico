@@ -10,6 +10,8 @@
 - Pendência de fonte de 25/12/2026: em 2010/11 a data e a hora do site da liga (qsl.qa; o ogol dá a data da rodada;
   datas_qsl); em 2011/12 o transfermarkt e o qsl.qa como 2ª fonte (um mando e uma data em JOGO_CORRIGE); autores dos
   gols do transfermarkt de 2011/12 em diante (autores_tm); artilheiros publicados pela RSSSF e pelo qsl.qa (artilheiro).
+- Datas (D-228, 25/12/2026): jogo da RSSSF em rodada de vários dias ("Round 2 [Nov 25,26]"; 1996/97, 1998/99 e
+  1999/00) fica sem data, com "data entre ... (a página dá só o intervalo)" na observação (d228).
 - Classificação: a tabela final da RSSSF, com o campeão e o vice em cima e a ordem do desempate do rebaixamento.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; RSSSF x ogol nos placares.
 
@@ -246,11 +248,28 @@ def edicao(of: dict) -> dict:
             cc = calc.get(c)
             if not cc or any(cc[k] != v for k, v in pub.items()):
                 r["difs"].append(f"tabela, {c}: RSSSF {pub}, jogos { {k: (cc or {}).get(k) for k in pub} }")
+    d228(liga, r)
     r["clf"], r["pub"] = classificacao(fim, of, tab, liga, pv, r)
     r["jogos"] = liga
     r["fases"] = fases(liga, bool(tab or liga))
     r["formato"] = formato(fim, r)
     return r
+
+
+def d228(liga: list[dict], r: dict) -> None:
+    """D-228 (25/12/2026): jogo da RSSSF em rodada de vários dias ("Round 2 [Nov 25,26]", "Round 1 [Dec 31, Jan 1]";
+    1996/97, 1998/99 e 1999/00) fica sem data no pacote, com "data entre ... (a página dá só o intervalo)" na observação.
+    Nenhuma outra fonte tem esses anos (o ogol começa em 2008/09 com os jogos; o qsl.qa e o transfermarkt, depois). O 1º
+    dia fica só por dentro (ordem dos jogos: os ids não mudam)."""
+    n = 0
+    for j in liga:
+        if j.get("entre") and j["fonte"] == "RSSSF":
+            j["data_saida"] = None
+            j["obs"].append(F.ler_rsssf.entre(*j["entre"]))
+            n += 1
+    if n:
+        r["obs"].append(f"{n} jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação "
+                        "(a página não dá o dia do jogo; D-228)")
 
 
 def autores_tm(j: dict, t: dict) -> list[dict]:
@@ -504,7 +523,8 @@ def main() -> None:
                 esp = "awd"
                 obs.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo" if j.get("campo") else "")
                            + (f" (RSSSF: {j['obs_fonte']})" if j.get("obs_fonte") else ""))
-            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": j["data"],
+            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"],
+                         "data": j.get("data_saida", j["data"]),
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
                          "resultado_especial": esp, "estadio": None, "cidade": "", "publico": j.get("publico"),

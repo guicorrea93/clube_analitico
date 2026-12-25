@@ -58,7 +58,9 @@ desempate: o do título de 1979/80 (Al-Sadd 1-0 Al-Arabi) e o do rebaixamento de
 fases próprias. Classificação: a tabela da RSSSF, com o campeão em cima. Pontos por vitória tirados da tabela: 2 até
 1991/92 e 3 de 1995/96 em diante; diferenças em `ajuste_pontos`. Rebaixado: o marcado na tabela da RSSSF (e o perdedor
 do desempate). Datas de 2010/11: as do qsl.qa (o ogol dá a data da rodada; com mais de 3 dias de diferença, jogo
-adiado, fica a do ogol). Autores dos gols do transfermarkt só onde somam o placar, lado a lado (gol contra com o clube
+adiado, fica a do ogol). Datas (D-228, 25/12/2026): jogo da RSSSF em rodada de vários dias ("Round 2 [Nov 25,26]",
+"Round 1 [Dec 31, Jan 1]"; 1996/97, 1998/99 e 1999/00) fica sem data, com "data entre ... (a página dá só o intervalo)"
+na observação ({n_d228} jogos; nenhuma outra fonte tem o dia desses jogos). Autores dos gols do transfermarkt só onde somam o placar, lado a lado (gol contra com o clube
 que ganhou o gol). Artilheiro: até 2001/02 o publicado pela RSSSF (`qattops.html` e páginas das temporadas, conferido
 com a Wikipédia en; sem 1973/74, 1976/77, 1977/78 e 1979/80); de 2002/03 a 2005/06 a soma dos gols com autor (ao menos
 95% dos gols com autor; o publicado diferente na observação); de 2008/09 em diante a lista oficial do qsl.qa (a soma do
@@ -102,7 +104,9 @@ def main() -> None:
         q = F.qsl_arquivo(fim)
         e = por_tp.get(f"{fim - 1}/{fim % 100:02d}")
         n_qsl += bool(e and len(q["tabela"]) > 1 and (q["tabela"][0]["clube"], q["tabela"][1]["clube"]) == (e["campeao"], e["vice"]))
+    n_d228 = sum(1 for p_ in part if "data entre " in p_["observacao"] and not p_["data"])
     out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols), n_tm=n_tm, j_tm=j_tm,
+                            n_d228=n_d228,
                             n_rsssf=len(gols) - n_tm, n_qsl=n_qsl, n_art=len({a["temporada"] for a in art}),
                             titulos=", ".join(f"{c} {n}" for c, n in tit.most_common()),
                             sem_jogos=f"{len(sem)} ({', '.join(sem)})").strip(), "",
