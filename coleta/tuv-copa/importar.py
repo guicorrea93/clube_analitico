@@ -375,9 +375,9 @@ def main() -> None:
             "= Manu Laeva); clubes e nomes da tuv-1.",
             "- Finais sem página (1988, 1990, 1998-2001, 2003-2011, 2015): pela lista de copas, o vencedor como mandante, sem "
             "data.",
-            "- \"bt\" (finais de 2020 e 2023): resultado sem placar (`wo`, como na tuv-1).",
-            "- Autores dos gols (2020) só no `gols_texto`, como na tuv-1; artilheiros de 2020 pela linha \"Topscorers\" da "
-            "RSSSF (5 gols; pelos autores dos jogos, o Kelesoma tem 6 e o Nathan 5).",
+            "- \"bt\" (finais de 2020 e 2023): vitória sem placar conhecido (`vit_m`/`vit_v`, como na tuv-1).",
+            "- Autores dos gols (2020) só no `gols_texto`, como na tuv-1; sem artilheiros de 2020: a linha \"Topscorers\" da "
+            "RSSSF (5 gols) é fonte única e não bate com os autores dos jogos (o Kelesoma tem 6), D-75.",
             "- Estádio \"Funafuti Sports Ground\" de 2011 em diante e cidade Funafuti em todos os jogos, como na tuv-1.",
             *[f"- {a}: {t}." for a, t in OBS.items()], "",
             "## Conferência (página x lista de copas; tabelas dos grupos)", "", *([f"- {d}" for d in difs] or ["- Tudo bate."]),

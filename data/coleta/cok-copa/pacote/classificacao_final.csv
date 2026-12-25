@@ -19,16 +19,16 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1998/99,2,Tupapa Maraerenga,2,1,0,1,3,1,3,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 1998/99,3,Puaikura B,1,0,0,1,1,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
 1998/99,4,Nikao Sokattak,1,0,0,1,0,5,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal
-1999,1,Avatiu,1,1,0,0,3,1,3,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
-1999,2,Tupapa Maraerenga,1,0,0,1,1,3,0,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+1999,1,Avatiu,1,1,0,0,3,1,3,,campeao,calculada (só a final),alcançou: final
+1999,2,Tupapa Maraerenga,1,0,0,1,1,3,0,,vice,calculada (só a final),alcançou: final
 2000,1,Avatiu,1,1,0,0,3,1,3,,campeao,calculada (só a final),alcançou: final
 2000,2,Nikao Sokattak,1,0,0,1,1,3,0,,vice,calculada (só a final),alcançou: final
 2001,1,Tupapa Maraerenga,1,1,0,0,5,1,3,,campeao,calculada (só a final),alcançou: final
 2001,2,Avatiu,1,0,0,1,1,5,0,,vice,calculada (só a final),alcançou: final
-2002,1,Nikao Sokattak,1,1,0,0,3,2,3,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
-2002,2,Tupapa Maraerenga,1,0,0,1,2,3,0,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
-2003,1,Nikao Sokattak,1,1,0,0,3,1,3,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
-2003,2,Tupapa Maraerenga,1,0,0,1,1,3,0,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2002,1,Nikao Sokattak,1,1,0,0,3,2,3,,campeao,calculada (só a final),alcançou: final
+2002,2,Tupapa Maraerenga,1,0,0,1,2,3,0,,vice,calculada (só a final),alcançou: final
+2003,1,Nikao Sokattak,1,1,0,0,3,1,3,,campeao,calculada (só a final),alcançou: final
+2003,2,Tupapa Maraerenga,1,0,0,1,1,3,0,,vice,calculada (só a final),alcançou: final
 2004,1,Tupapa Maraerenga,1,0,1,0,3,3,1,,campeao,calculada (só a final),alcançou: final
 2004,2,Nikao Sokattak,1,0,1,0,3,3,1,,vice,calculada (só a final),alcançou: final
 2005,1,Nikao Sokattak,,,,,,,,,campeao,só o campeão (lista de campeões),
@@ -38,11 +38,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2006,4,Avatiu,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 2006,5,Titikaveka,1,0,1,0,1,1,1,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
 2006,6,Matavera,1,0,0,1,2,3,0,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: quartas de final
-2007,1,Nikao Sokattak,1,1,0,0,0,0,3,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
-2007,2,Tupapa Maraerenga,1,0,0,1,0,0,0,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2007,1,Nikao Sokattak,1,1,0,0,,,3,,campeao,calculada (só a final),alcançou: final
+2007,2,Tupapa Maraerenga,1,0,0,1,,,0,,vice,calculada (só a final),alcançou: final
 2008,1,Nikao Sokattak,,,,,,,,,campeao,só o campeão (lista de campeões),
-2009,1,Tupapa Maraerenga,1,1,0,0,1,0,3,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
-2009,2,Nikao Sokattak,1,0,0,1,0,1,0,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
+2009,1,Tupapa Maraerenga,1,1,0,0,1,0,3,,campeao,calculada (só a final),alcançou: final
+2009,2,Nikao Sokattak,1,0,0,1,0,1,0,,vice,calculada (só a final),alcançou: final
 2010,1,Nikao Sokattak,3,2,1,0,14,3,7,,campeao,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 2010,2,Tupapa Maraerenga,2,1,1,0,6,2,4,,vice,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: final
 2010,3,Matavera,2,1,0,1,2,4,3,,,"calculada (fase alcançada, pontos, saldo, gols pró)",alcançou: semifinal

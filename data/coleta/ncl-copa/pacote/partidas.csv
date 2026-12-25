@@ -159,7 +159,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0009,2003/04,Dezesseis-avos de final,,,2004-03-27,,AS Kunié,SC Thuahaïck,2,0,,,,,,,RSSSF,rsssf:newcal04:396,,
 2004-0010,2003/04,Dezesseis-avos de final,,,2004-04-03,,AS Auteuil,Gaïtcha FC,1,2,,,,,,,RSSSF,rsssf:newcal04:398,,
 2004-0011,2003/04,Dezesseis-avos de final,,,2004-04-03,,Olympique Nouméa,USC Nouméa,6,3,,,,,,,RSSSF,rsssf:newcal04:399,,depois da prorrogação
-2004-0012,2003/04,Dezesseis-avos de final,,,2004-04-03,,US Gélima,AS Poum,,,,,awd,,,,RSSSF,rsssf:newcal04:400,,"a RSSSF dá 2-3 com a nota ""3-2 or awarded to US Gélima?""; quem jogou as oitavas foi o US Gélima: vitória do US Gélima, placar desconhecido"
+2004-0012,2003/04,Dezesseis-avos de final,,,2004-04-03,,US Gélima,AS Poum,,,,,vit_m,,,,RSSSF,rsssf:newcal04:400,,"a RSSSF dá 2-3 com a nota ""3-2 or awarded to US Gélima?""; quem jogou as oitavas foi o US Gélima: vitória do US Gélima, placar desconhecido"
 2004-0013,2003/04,Dezesseis-avos de final,,,2004-04-03,,Entente Gélima,ACB Poya,1,4,,,,,,,RSSSF,rsssf:newcal04:401,,
 2004-0014,2003/04,Oitavas de final,,,2004-04-17,,JS Baco,AS Témala-Ouélisse,2,0,,,,,,,RSSSF,rsssf:newcal04:409,,
 2004-0015,2003/04,Oitavas de final,,,2004-04-17,,Olympique Nouméa,AS Mont-Dore,2,4,,,,,,,RSSSF,rsssf:newcal04:410,,

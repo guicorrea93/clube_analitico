@@ -6,8 +6,8 @@ Decisões do agente (16/12/2026):
 - "Tefana A" (2014) = AS Tefana; "Tefana B" (2014, o time reserva) é outro clube ("AS Tefana B");
 - "Paea" de 1969 e 1970 = AS Manu-Ura (a tah-1 já liga o "Paea" de 1971; "A.S. Manu Ura de Paea");
 - "Papeari" (1969-1970) separado do AS Juventus (de Papeari, 2001 em diante): nenhuma fonte liga os dois;
-- "Entente Tefana/CSA" (1969-1970, a entente do Tefana com o CSA) separada do AS Tefana; "ASPT" e "ASTG" como a RSSSF
-  escreve (as siglas não são explicadas);
+- "Entente Tefana/CSA" (1969-1970, a entente do Tefana com o CSA) separada do AS Tefana; "ASPT" = AS PTT ("A.S.P.T. aka
+  A.S. Postes", RSSSF tahiti69 e tahiti70; TAHC-003); "ASTG" como a RSSSF escreve (a sigla não é explicada);
 - "Marine" (1938) e "CAICT" (1945, Compagnie Autonome d'Infanterie Coloniale de Tahiti): times militares.
 
 Uso: clube(nome, ano) -> nome de exibição (ou None).

@@ -402,7 +402,7 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    fecha (1986 Ferris) ou sai (2007 Wrathall e 6 outros). RC5-164 (2005 Royal Navy na 2ª fase) e RC5-165 (1965 Western Suburbs
    (Wanganui), 1968 Northern (Wellington)) em `explicacoes.CORRIGE`. NZLC-016 (as 14 desclassificações com placar de campo)
    ficam "wo" (decisão do Guilherme, 25/12).
-51. **O resto do parecer de 24/12, parte 3 de 4: as outras ligas (ordem do Guilherme, 24/12; feito em 25/12).** NZL2-005:
+51. **O resto do parecer de 24/12, parte 3 de 4: as outras ligas (ordem do Guilherme, 24/12; feito em 25/12).** No GitHub (54b4adaf). NZL2-005:
    os autores dos playoffs de 2000-2002 no gols.csv (o leitor `nzl-1/autores.py`; 13 jogos, 51 gols; 3 ficam no texto: "x2",
    número de gols e "unknown"), o Metro 3-2 Caversham de 2000 com as duas linhas; formato do playoff com o último da NSL
    (4 clubes, 1971-1975 e 2002); tabelas de 2008 e 2017: "os jogos dão" (a RSSSF não tem a tabela). RC5-169: tga-1 2023 com a
@@ -410,7 +410,14 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    da final de 2013 ("result inferred from footage") na observação ("inferred" e "footage" nas palavras de nota do leitor
    comum). FIJ2-011: artilheiros de 2024 (Malakai Tiwa, 8) e 2026 (4 com 6), plataforma + Wikipédia (`baixar.py`: sl2024,
    sl2026). VAN2-004: o 0-1 do ogol em 30/03/2019 (`baixar_ogol.py`: 2018/19, edição 133644; `explicacoes.CORRIGE`). Carga OK
-   nas 7. Recado no fim de `docs/coleta/pedidos-oceania.md` ("Revisão de 24/12, parte 3"). Carga OK; avisos de mata-mata 47 -> 44. Recado no fim de `docs/coleta/pedidos-oceania.md`
+   nas 7. Recado no fim de `docs/coleta/pedidos-oceania.md` ("Revisão de 24/12, parte 3").
+52. **O resto do parecer de 24/12, parte 4 de 4: as copas (ordem do Guilherme, 24/12; feito em 25/12).** TGAC-002: a final de
+   2011 = 2-2 depois da prorrogação e 2-1 nos pênaltis para o Marist (notícia da federação, archives-285, pelas cópias do
+   Wayback em `data/coleta/tga-copa/tfa/`). NCLC-004: o 18º, 2003/04 US Gélima x AS Poum, "vit_m". RC5-162: na cok-copa, a
+   edição só com a final vai para `rsssf_oce.classificacao_minima` (2007 sem os gols 0 e 0). RC5-163: textos da tuv-copa
+   (finais "vit_m", sem artilheiros de 2020) e da tah-copa (ASPT = AS PTT). Carga OK nas 5. **O parecer de 24/12 está todo
+   feito**, menos o que não tem fonte (NZL1-004, NZLC-005, FIJC-002, NZL2-009). Recado no fim de
+   `docs/coleta/pedidos-oceania.md` ("Revisão de 24/12, parte 4"). Carga OK; avisos de mata-mata 47 -> 44. Recado no fim de `docs/coleta/pedidos-oceania.md`
    ("Revisão de 24/12, parte 2").
 
 ### Decisões do Guilherme (23/11)

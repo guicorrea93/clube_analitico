@@ -241,7 +241,9 @@ def main() -> None:
                     x["d"] += 1
                 x["gp"] += a or 0
                 x["gc"] += b or 0
-        if ano in L.TRECHOS:
+        # a edição só com a final vai para a regra comum (rsssf_oce.classificacao_minima), que deixa os gols em branco na
+        # final sem placar (revisão de 24/12/2026, RC5-162: 2007 gravava 0 e 0)
+        if ano in L.TRECHOS and ordem != [L.FI]:
             for k, c in enumerate(sorted(s, key=lambda c: (c != camp, c != vice, -s[c]["fase"], -(3 * s[c]["v"] + s[c]["e"]),
                                                            -(s[c]["gp"] - s[c]["gc"]), -s[c]["gp"], c)), 1):
                 x = s[c]

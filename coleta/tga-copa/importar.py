@@ -69,8 +69,12 @@ CORRIGE: dict[tuple, dict] = {
     (1988, "Ngele'ia", "3-3", "Navutoka"): {"especial": "awd", "gm": None, "gv": None, "vencedor": "m",
                                             "obs": "3-3 em campo; a taça foi dada ao Ngele'ia porque o Navutoka se recusou a "
                                                    "jogar a prorrogação"},
-    (2011, "Marist FC", "4-3", "Lotoha'apai FC"): {"obs": "a federação (archives-285) diz que a final foi decidida nos "
-                                                          "pênaltis: o 4-3 da RSSSF pode incluir os pênaltis"},
+    # TGAC-002: a notícia da federação (tongafootball.to/archives-285, 18/07/2011; cópia do Wayback de 19/07/2019 em
+    # data/coleta/tga-copa/tfa/): 2-1 no intervalo, empate do Lafaele Moala, "the dead lock could not be broken even after
+    # extra time", "an additional 2 goals to Marist from the penalty shoot out... Final score 4-3" = 2-2 e 2-1 nos pênaltis
+    ("tonga2011", 110): {"gm": 2, "gv": 2, "pm": 2, "pv": 1, "vencedor": "m",
+                         "obs": "2-2 depois da prorrogação e 2-1 nos pênaltis para o Marist (federação, archives-285: \"Final score "
+                                "4-3\", a soma; a RSSSF dá 4-3)"},
     (2020, "Ha'ateiho", "awd", "Fasi & Afi"): {"especial": "awd", "gm": None, "gv": None, "vencedor": None,
                                                "obs": "derrota dada aos dois (\"awarded 0-3 loss against both\")"},
     # revisão de 23/12/2026 (chave: página e linha da RSSSF)
@@ -297,7 +301,7 @@ def main() -> None:
         formato = "só o campeão" if not jogos else "só a final" if ordem == [FI] else \
             f"{'grupos e mata-mata' if GR in ordem else 'mata-mata'}, a partir de: {ordem[0].lower()} (jogos incompletos)"
         ed_l.append([temp, 2024 if ano == 2025 else ano, ano, nome, len(s) if len(ordem) > 1 else "", 3 if GR in ordem else "",
-                     rsssf_oce.formato_incompleto(formato), camp, vice, "", "RSSSF" if ano != 2025 else "federação + Sofascore", OBS.get(ano, ""), ""])
+                     rsssf_oce.formato_incompleto(formato), camp, vice, "", "RSSSF" if ano not in (2011, 2025) else "RSSSF + federação" if ano == 2011 else "federação + Sofascore", OBS.get(ano, ""), ""])
         co_l.append([temp, len(jogos), "", 0, 0, gols, 0, f"sem resultado: {len(sem)}" if sem else ""])
         resumo.append((temp, nome, len(jogos), gols, camp or "-", vice or "-", formato))
         if camp and not jogos:
@@ -338,6 +342,9 @@ def main() -> None:
            "- Escopo aprovado pelo Guilherme em 22/12/2026 (docstring de `coleta/tga-copa/importar.py`).", "",
            "## Fontes", "", "- **RSSSF** (`data/coleta/tga-copa/rsssf/`): tongacuphist (baixada) e as páginas de temporada (da "
            "tga-1).", "- **Federação** (tongafootball.to) e **Sofascore**: a final de 2024/25.",
+           "- **Federação** (tongafootball.to, archives-285 e archives-395, julho de 2011; o site está fora do ar, as cópias do "
+           "Wayback de 19/07/2019 estão em `data/coleta/tga-copa/tfa/`): a final de 2011, 2-2 e 2-1 nos pênaltis para o Marist "
+           "(revisão de 24/12/2026, TGAC-002), e as semifinais.",
            "- **Wikipédia** (\"Tonga Cup\"): copia a lista da RSSSF (diz \"not held\" onde a RSSSF diz \"not known\").", "",
            "## Edição a edição", "", "| Temporada | Torneio | Jogos | Gols | Campeão | Vice | Formato |",
            "|---|---|---|---|---|---|---|"]

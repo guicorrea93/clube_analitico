@@ -4,13 +4,14 @@ Gerado por `python coleta/tga-copa/importar.py`. Pacote em `data/coleta/tga-copa
 
 ## Resumo
 
-- 18 edições, 55 jogos, 292 gols, 32 clubes.
+- 18 edições, 55 jogos, 289 gols, 32 clubes.
 - Escopo aprovado pelo Guilherme em 22/12/2026 (docstring de `coleta/tga-copa/importar.py`).
 
 ## Fontes
 
 - **RSSSF** (`data/coleta/tga-copa/rsssf/`): tongacuphist (baixada) e as páginas de temporada (da tga-1).
 - **Federação** (tongafootball.to) e **Sofascore**: a final de 2024/25.
+- **Federação** (tongafootball.to, archives-285 e archives-395, julho de 2011; o site está fora do ar, as cópias do Wayback de 19/07/2019 estão em `data/coleta/tga-copa/tfa/`): a final de 2011, 2-2 e 2-1 nos pênaltis para o Marist (revisão de 24/12/2026, TGAC-002), e as semifinais.
 - **Wikipédia** ("Tonga Cup"): copia a lista da RSSSF (diz "not held" onde a RSSSF diz "not known").
 
 ## Edição a edição
@@ -32,7 +33,7 @@ Gerado por `python coleta/tga-copa/importar.py`. Pacote em `data/coleta/tga-copa
 | 2002 | Knock-Out Competition 2002 | 1 | 0 | Ngele'ia | Ma'ufanga | só a final |
 | 2003 | TFA Cup 2003 | 0 | 0 | Ngele'ia | - | só o campeão |
 | 2009 | TFA Cup 2009 | 3 | 10 | - | - | mata-mata, a partir de: 1ª fase (jogos incompletos) |
-| 2011 | Challenge Cup 2011 | 10 | 79 | Marist (Tonga) | Lotoha'apai United | grupos e mata-mata, a partir de: fase de grupos (jogos incompletos) |
+| 2011 | Challenge Cup 2011 | 10 | 76 | Marist (Tonga) | Lotoha'apai United | grupos e mata-mata, a partir de: fase de grupos (jogos incompletos) |
 | 2020 | Challenge Cup 2020 | 35 | 189 | Veitongo | Lavengatonga | grupos e mata-mata, a partir de: fase de grupos (jogos incompletos) |
 | 2024/25 | Challenge Cup 2024/25 | 1 | 2 | Nukuhetulu | Lavengatonga | só a final |
 

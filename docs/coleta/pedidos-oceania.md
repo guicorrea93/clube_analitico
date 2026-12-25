@@ -1843,3 +1843,30 @@ na 1ª fase e o Ultimate NZ Soccer dá folga e 0-2 com o Technical na 2ª (a cop
 6. **Ainda não feito:** nada desta parte.
 7. **Ids corrigidos (para a revisão reconferir):** NZL2-005, RC5-169, KIR1-010, FIJ2-011 e VAN2-004.
 8. **Próxima:** parte 4, as copas (TGAC-002, NCLC-004, RC5-162 e RC5-163).
+
+## Revisão de 24/12, parte 4 de 4: as copas — 25/12/2026
+
+1. **O que foi feito:**
+   - **TGAC-002 (tga-copa):** a final de 2011 fica Marist 2-2 Lotoha'apai United depois da prorrogação, com 2-1 nos pênaltis
+     para o Marist. A fonte é a notícia da federação (archives-285, 18/07/2011): 2-1 no intervalo, o empate do Lafaele
+     Moala, "the dead lock could not be broken even after extra time", "an additional 2 goals to Marist from the penalty
+     shoot out... Final score 4-3". As cópias do Wayback (archives-285 e archives-395) ficam em `data/coleta/tga-copa/tfa/`,
+     e as fontes da edição ficam "RSSSF + federação".
+   - **NCLC-004 (ncl-copa):** o 18º jogo, 2003/04 US Gélima x AS Poum, passa de "awd" para "vit_m" (vitória sem placar
+     conhecido), com a nota.
+   - **RC5-162 (cok-copa):** a edição só com a final vai para a regra comum (`rsssf_oce.classificacao_minima`): em 2007, a
+     final sem placar fica com os gols em branco (eram 0 e 0). Em 1999, 2002, 2003 e 2009 os números são os mesmos; só muda
+     o texto da origem ("calculada (só a final)").
+   - **RC5-163:** o relatório e a ficha da tuv-copa dizem "vitória sem placar conhecido (`vit_m`/`vit_v`)" nas finais de 2020
+     e 2023, e que não há artilheiros de 2020 (D-75); a ficha da tah-copa diz ASPT = AS PTT.
+   - **TGAC-001:** a observação repetida já tinha saído na parte 1.
+2. **Commit:** "Coleta Oceania: revisão de 24/12, parte 4 (copas)".
+3. **Teste de carga:** OK nos dois testes, nas 5 (tga-copa, ncl-copa, cok-copa, tuv-copa, tah-copa).
+4. **Pedidos ao banco e ao painel (agente 1):** recarregar a tga-copa, a ncl-copa e a cok-copa.
+5. **Decisões:**
+   - Do agente: na cok-copa, a mesma regra das outras copas para a edição só com a final.
+6. **Ainda não feito:** do parecer de 24/12, só o que não tem fonte: NZL1-004, NZLC-005 (pede o Papers Past), FIJC-002 (pede a
+   imprensa de Fiji) e NZL2-009 (nada liga o Papanui Working Mens Club ao Parklands).
+7. **Ids corrigidos (para a revisão reconferir):** TGAC-002, NCLC-004, RC5-162 e RC5-163.
+8. **Próxima:** as 4 partes do resto do parecer de 24/12 estão feitas. Falta a revisão reconferir (os ids estão nos 4
+   recados "Revisão de 24/12, parte N") e o agente 1 recarregar.

@@ -44,7 +44,9 @@ SEM_CAMPEAO = {2021: "a copa parou depois das oitavas: as quartas não foram jog
 CORRIGE: dict[tuple, dict] = {
     (1999, "USP Cuaden", "awd", "AS Magenta Nouméa"): {"vencedor": "v", "obs": "W.O.: o US Pénélo-Cuaden não compareceu "
                                                                                 "(\"forfeited\"); vitória dada ao Magenta"},
-    (2004, "US Gélima", "2-3", "AS Poum"): {"especial": "awd", "gm": None, "gv": None, "vencedor": "m",
+    # vitória sem placar conhecido ("vit_m"), não "awd": a página não sabe se foi jogo (3-2) ou decisão (revisão de 24/12/2026,
+    # NCLC-004, o 18º jogo)
+    (2004, "US Gélima", "2-3", "AS Poum"): {"especial": "vit_m", "gm": None, "gv": None, "vencedor": "m",
                                            "obs": "a RSSSF dá 2-3 com a nota \"3-2 or awarded to US Gélima?\"; quem jogou "
                                                   "as oitavas foi o US Gélima: vitória do US Gélima, placar desconhecido"},
     (2009, "JS Baco", "abd", "Thio Sports"): {"especial": "abd", "obs": "abandonado aos 5 minutos com 0-0, pela chuva; "

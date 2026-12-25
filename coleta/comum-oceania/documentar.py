@@ -274,7 +274,7 @@ PENDENCIAS: dict[str, list[str]] = {
         "A Independence Cup (só a Divisão A) pela lista de copas da RSSSF: 28 edições. Quase só finais: 1988-2011 e 2015 só com a final da lista, sem data e com mando desconhecido (salvo 2002); 2016, 2017, 2019 e 2024 só com o campeão.",
         "2018 só com a 1ª rodada do lado 'A' de Funafuti (campeão Manu Laeva pela lista); grupos de 2022 e 3º lugar de 2012 sem placar; finais de 2020 e 2023 só com o vencedor ('bt').",
         "Ilha = clube em todos os anos (a lista separa 'Vaitupu', 'Nanumea' e 'Nukulaelae'); o 'Vaitupu' de 2015 contado como Tofaga, com dúvida (NBT Cup de 2015 do 'All White (Vaitupu)').",
-        "Artilheiros de 2020 pela linha 'Topscorers' (5 gols), que não bate com os autores dos jogos (Kelesoma 6).",
+        "Sem artilheiros de 2020: a linha 'Topscorers' (5 gols) é fonte única e não bate com os autores dos jogos (Kelesoma 6), D-75.",
     ],
 }
 

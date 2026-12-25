@@ -17,7 +17,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0007,2011,Fase de grupos,D,1,2011-06-11,,Navutoka,Toa ko Va'epopua,0,2,,,,,,,RSSSF,rsssf:tonga2011:100,,
 2011-0008,2011,Semifinal,,,,,Marist (Tonga),Ngele'ia,2,1,,,,,,,RSSSF,rsssf:tonga2011:106,,
 2011-0009,2011,Semifinal,,,,,Lotoha'apai United,Palangi United,5,2,,,,,,,RSSSF,rsssf:tonga2011:107,,
-2011-0010,2011,Final,,,2011-07-16,,Marist (Tonga),Lotoha'apai United,4,3,,,,,,,RSSSF,rsssf:tonga2011:110,,a federação (archives-285) diz que a final foi decidida nos pênaltis: o 4-3 da RSSSF pode incluir os pênaltis
+2011-0010,2011,Final,,,2011-07-16,,Marist (Tonga),Lotoha'apai United,2,2,2,1,,,,,RSSSF,rsssf:tonga2011:110,,"2-2 depois da prorrogação e 2-1 nos pênaltis para o Marist (federação, archives-285: ""Final score 4-3"", a soma; a RSSSF dá 4-3)"
 2020-0001,2020,Fase de grupos,A,1,2020-09-05,,Longoteme,Fua'amotu,11,0,,,,,,,RSSSF,rsssf:tonga2020:51,,
 2020-0002,2020,Fase de grupos,A,1,2020-09-05,,Toloa,Folaha,0,3,,,,,,,RSSSF,rsssf:tonga2020:52,,
 2020-0003,2020,Fase de grupos,A,1,2020-09-05,,'Ahau,Fahefa,0,3,,,,,,,RSSSF,rsssf:tonga2020:53,,

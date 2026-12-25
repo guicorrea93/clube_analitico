@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 549 (527 com placar); **gols:** 2242; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 112; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 70 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** sim; **último commit do pacote:** f6744817.
+- **No banco:** sim; **último commit do pacote:** f67448171.
 - **Observação da competição:** A copa nacional da Nova Caledônia, desde 1954, aberta a todos os clubes (o campeão vai à 7ª fase da Copa da França). Não houve em 1955 nem em 2024; 2021 parou nas quartas (covid). De 1954 a 1998, só as finais; de 1999 em diante, a fase nacional (as eliminatórias das províncias ficam de fora).
 
 ## 2. Edições, fontes e regras
@@ -319,13 +319,7 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ncl-copa.md`):
 
-- NCLC-001 (baixa) F observação da edição — 1991: RSSSF newcalcuphist: "1991 JS Baco 3-1 AS Magenta Le Nickel"; Wikipédia de e nl: "JS Baco 3:1 AS Magenta Le Nickel" (finalista). O Magenta Le Nickel é o VICE, e não há título dele a contar | SUGESTÃO: "o vice aparece com
-- NCLC-002 (baixa) E clube (cidade) — 1972; 1983: RSSSF newcalcuphist: "Croix Bleue (Ponérihouen)" (1972 e 1983); Wikipédia de, nl e es: "CB Ponérihouen"; Les Nouvelles Calédoniennes, 12/08/2010 ("La légende de la Coupe"): "la Croix Bleue de Ponérihouen, encore battue 1
-- NCLC-003 (baixa) C data da final — 2010: Les Nouvelles Calédoniennes, quinta 12/08/2010: "En s'imposant samedi, Gaïtcha deviendrait le vingt-deuxième club vainqueur"; e no mesmo site, 16/08/2010 (segunda): "Samedi, Pierre Wajoka a remporté sa huitième Coupe de 
 - NCLC-004 (baixa) C W.O. (vitória sem placar) — 1999; 2001; 2002; 2003/04; 2011; 2012; 2013: RSSSF newcal2011 (linhas 278-288) e as outras páginas: bt/lt = venceu, placar desconhecido. É o CIV1-014 / LCA1-007 | SUGESTÃO: código próprio de "vitória sem placar", sem "W.O."; fonte: https://www.rsssf.org/tablesn/new
-- NCLC-005 (baixa) B classificação (edições só com a final) — 1954-1998: Regra que a coleta diz usar (D-31): edição só com o campeão tem uma linha; com a final, campeão e vice | SUGESTÃO: gravar campeão (1º) e vice (2º) com a campanha da final, como a fij-copa; fonte: data/coleta/fij-copa/pac
-- NCLC-006 (baixa) C data da final (rastreio) — 1988: RSSSF newcal88 linha 11: "Final [Oct 16]" (domingo); nenhuma 2ª fonte com a data (Wikipédias de/nl/es e LNC só dão o placar 1-0, que bate) | SUGESTÃO: citar a newcal88 na fonte ou na observação do jogo ("data: RSSSF newc
-- NCLC-007 (baixa) E identidade de clube — 2008/09: RSSSF newcal08 (linhas 803 e 826): "AS Wet [aka AS Wetr]" na Promotion d'Honneur do Sul; Wikipédia de "Coupe de Calédonie 2009": "ES Wetr 0:5 FC Gaitcha". Nenhuma fonte liga o Wet/Wetr do Sul ao AS Wetr de Lifou (Super L
 
 ## 10. Arquivos e comandos
 

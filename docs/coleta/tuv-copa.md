@@ -50,8 +50,8 @@ Gerado por `python coleta/tuv-copa/importar.py`. Pacote em `data/coleta/tuv-copa
 
 - Ilha = clube em todos os anos (Funafuti = Nauti, Vaitupu = Tofaga, Nanumea = Lakena United, Nukulaelae = Manu Laeva, Nanumaga/Nanumanga = Ha'apai United, Nukufetau = Tamanuku, Nui = Vaoloa, Niutao = Niutao; "Manu Leava" = Manu Laeva); clubes e nomes da tuv-1.
 - Finais sem página (1988, 1990, 1998-2001, 2003-2011, 2015): pela lista de copas, o vencedor como mandante, sem data.
-- "bt" (finais de 2020 e 2023): resultado sem placar (`wo`, como na tuv-1).
-- Autores dos gols (2020) só no `gols_texto`, como na tuv-1; artilheiros de 2020 pela linha "Topscorers" da RSSSF (5 gols; pelos autores dos jogos, o Kelesoma tem 6 e o Nathan 5).
+- "bt" (finais de 2020 e 2023): vitória sem placar conhecido (`vit_m`/`vit_v`, como na tuv-1).
+- Autores dos gols (2020) só no `gols_texto`, como na tuv-1; sem artilheiros de 2020: a linha "Topscorers" da RSSSF (5 gols) é fonte única e não bate com os autores dos jogos (o Kelesoma tem 6), D-75.
 - Estádio "Funafuti Sports Ground" de 2011 em diante e cidade Funafuti em todos os jogos, como na tuv-1.
 - 1988: a 1ª edição, no 10º aniversário da independência ("TATI tournament"); só a final, pela lista de copas da RSSSF ("Manu Leava" = Manu Laeva).
 - 1990: a 2ª edição; só a final, pela lista de copas da RSSSF; de 1991 a 1997 não houve futebol em Funafuti (obra no aeroporto).

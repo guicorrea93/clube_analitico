@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 612 (561 com placar); **gols:** 2522; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 70; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 81 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** sim; **último commit do pacote:** c930d3c16.
+- **No banco:** sim; **último commit do pacote:** fe0dc4e07.
 - **Observação da competição:** A copa nacional do Taiti e da Polinésia Francesa, da federação (FTF), desde 1938: "Coupe de Tahiti" nos anos 1960 e 1970, "Coupe de Polynésie", "Coupe Tahiti Nui" de 2010 a 2019 e "Coupe de Polynésie" de novo desde 2019/20. O campeão vai à Copa da França. Não houve em 1993; 2020 parou nas quartas (covid). Até 1998 quase só o campeão e a final.
 
 ## 2. Edições, fontes e regras
@@ -335,8 +335,8 @@ Decisões do agente (16/12/2026):
 - "Tefana A" (2014) = AS Tefana; "Tefana B" (2014, o time reserva) é outro clube ("AS Tefana B");
 - "Paea" de 1969 e 1970 = AS Manu-Ura (a tah-1 já liga o "Paea" de 1971; "A.S. Manu Ura de Paea");
 - "Papeari" (1969-1970) separado do AS Juventus (de Papeari, 2001 em diante): nenhuma fonte liga os dois;
-- "Entente Tefana/CSA" (1969-1970, a entente do Tefana com o CSA) separada do AS Tefana; "ASPT" e "ASTG" como a RSSSF
-  escreve (as siglas não são explicadas);
+- "Entente Tefana/CSA" (1969-1970, a entente do Tefana com o CSA) separada do AS Tefana; "ASPT" = AS PTT ("A.S.P.T. aka
+  A.S. Postes", RSSSF tahiti69 e tahiti70; TAHC-003); "ASTG" como a RSSSF escreve (a sigla não é explicada);
 - "Marine" (1938) e "CAICT" (1945, Compagnie Autonome d'Infanterie Coloniale de Tahiti): times militares.
 
 Uso: clube(nome, ano) -> nome de exibição (ou None).
