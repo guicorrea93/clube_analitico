@@ -86,6 +86,12 @@ SO_ACESSO_DA_FONTE = {"bra-serie-c"}
 # edições em que ninguém subiu, nem o campeão (SC-005: a fonte diz "promoted: none"; RC5-176): o quadro "Subiram" sai
 # vazio e quem jogou a divisão de cima no ano seguinte aparece com a divisão, sem "subiu"
 SEM_ACESSO = {"bra-serie-c": {"1988", "1990", "1992"}}
+# clube cujo único jogo no ano é um W.O. que não vale participação (RC5-200): os outros W.O. contam (per-1 1991: FBC
+# Aurora e Unión Minas jogaram o Regional II). Sportivo Barracas 1926: o W.O. foi anulado e os outros 12 jogos não se
+# disputaram; Fasi moe Afi 2023: desistiu antes de jogar; Acadêmica-PR 1919: só um W.O., fora da classificação
+WO_NAO_CONTA = {("arg-1", "Sportivo Barracas", 1926), ("tga-1", "Fasi moe Afi", 2023), ("bra-pr-1", "Acadêmica-PR", 1919)}
+# ordem da tabela: a linha sem posição (rebaixado fora da classificação parcial, RC5-193) vai para o fim
+POR_POS = lambda r: (r[1] is None, r[1] or 0)
 
 # bandeiras (data/worldcup_wikipedia/flags/<iso>.png, da parte da Copa do Mundo): código FIFA -> arquivo
 BANDEIRA = {"BRA": "br", "ARG": "ar", "URU": "uy", "CHI": "cl", "COL": "co", "PAR": "py", "PER": "pe", "ECU": "ec", "BOL": "bo", "VEN": "ve",
@@ -127,7 +133,7 @@ def catalogo(dados: dict) -> list[dict]:
 
 
 # pacotes que o Guilherme liberou para o painel (pacote em andamento fica no banco, mas não aparece no seletor)
-LIBERADAS = {"bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "arg-1", "eng-1", "esp-1", "uru-1", "ita-1", "chi-1", "col-1", "ger-1", "par-1", "per-1", "ecu-1", "bra-sp-2", "bol-1", "por-1", "ned-1", "ven-1", "fra-1", "sco-1", "bra-rj-1", "egy-1", "nzl-1", "bel-1", "tur-1", "usa-1", "gdr-1", "uru-copa", "par-copa", "ecu-copa", "col-copa", "arg-copa", "hon-1", "tah-1", "ncl-1", "mex-1", "jpn-1", "mar-1", "alg-1", "crc-1", "tun-1", "chi-copa", "rsa-1", "fij-1", "gua-1", "ven-copa", "kor-1", "nga-1", "gre-1", "gha-1", "png-1", "ksa-1", "slv-1", "pan-1", "cze-1", "bra-mg-1", "cmr-1", "sol-1", "tch-1", "bra-rs-1", "bra-pr-1", "bra-ce-1", "nor-1", "tan-1", "can-1", "ang-1", "bra-go-1", "bra-sc-1", "pol-1", "den-1", "cyp-1", "bra-ba-1", "bra-pe-1", "bra-al-1", "arg-2", "bra-pa-1", "van-1", "jam-1", "sui-1", "cod-1", "bra-mt-1", "col-2", "cuw-1", "sdn-1", "hai-1", "cok-1", "tri-1", "mli-1", "irn-1", "bra-am-1", "aut-1", "sam-1", "sur-1", "ecu-2", "uru-2", "uae-1", "cro-1", "civ-1", "asa-1", "qat-1", "tga-1", "hun-1", "dom-1", "lby-1", "guy-1", "swe-1", "pur-1",
+LIBERADAS = {"bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "arg-1", "eng-1", "esp-1", "uru-1", "ita-1", "chi-1", "col-1", "ger-1", "par-1", "per-1", "ecu-1", "bra-sp-2", "bol-1", "por-1", "ned-1", "ven-1", "fra-1", "sco-1", "bra-rj-1", "egy-1", "nzl-1", "bel-1", "tur-1", "usa-1", "gdr-1", "uru-copa", "par-copa", "ecu-copa", "col-copa", "arg-copa", "hon-1", "tah-1", "ncl-1", "mex-1", "jpn-1", "mar-1", "alg-1", "crc-1", "tun-1", "chi-copa", "rsa-1", "fij-1", "gua-1", "ven-copa", "kor-1", "nga-1", "gre-1", "gha-1", "png-1", "ksa-1", "slv-1", "pan-1", "cze-1", "bra-mg-1", "cmr-1", "sol-1", "tch-1", "bra-rs-1", "bra-pr-1", "bra-ce-1", "nor-1", "tan-1", "can-1", "ang-1", "bra-go-1", "bra-sc-1", "pol-1", "den-1", "cyp-1", "bra-ba-1", "bra-pe-1", "bra-al-1", "arg-2", "bra-pa-1", "van-1", "jam-1", "sui-1", "cod-1", "bra-mt-1", "col-2", "cuw-1", "sdn-1", "hai-1", "cok-1", "tri-1", "mli-1", "irn-1", "bra-am-1", "aut-1", "sam-1", "sur-1", "ecu-2", "uru-2", "uae-1", "cro-1", "civ-1", "asa-1", "qat-1", "tga-1", "hun-1", "dom-1", "lby-1", "guy-1", "swe-1", "pur-1", "nca-1",
              "nzl-2", "nzl-copa", "tuv-1", "sol-copa", "fij-copa", "ncl-copa", "tah-copa", "cok-copa", "sam-copa", "asa-copa", "tga-copa", "tuv-copa", "fij-2", "tah-2", "van-2", "sam-2", "asa-2", "tga-2", "kir-1"}   # Oceania (recado da revisão de 24/12)
 
 
@@ -239,7 +245,13 @@ def abrir(slug: str) -> sqlite3.Connection:
                       ELSE (SELECT padrao FROM rotulo) END AS competicao_nome,
                  CASE WHEN e.formato = 'mata-mata' THEN 'mata' ELSE '' END AS tipo,
                  e.pontos_vitoria, coalesce(e.pontos_empate, 1) AS pontos_empate, coalesce(e.pontos_derrota, 0) AS pontos_derrota,
-                 e.ano_inicio AS temporada_id, e.temporada, e.campeao_id IS NOT NULL AS tem_campeao, e.observacao, e.nome_oficial,
+                 e.ano_inicio AS temporada_id,
+                 -- temporada que começa noutro ano que o do nome (Cearense "1991", de 1990 a 1991): "1990/91", senão o seletor
+                 -- mostra duas edições "1990" (RC5-145)
+                 CASE WHEN instr(e.temporada, '/') = 0 AND substr(e.temporada, 1, 4) GLOB '[0-9][0-9][0-9][0-9]'
+                           AND CAST(substr(e.temporada, 1, 4) AS INTEGER) <> e.ano_inicio AND e.ano_fim > e.ano_inicio
+                      THEN e.ano_inicio || '/' || substr(CAST(e.ano_fim AS TEXT), 3, 2) ELSE e.temporada END AS temporada,
+                 e.campeao_id IS NOT NULL AS tem_campeao, e.observacao, e.nome_oficial,
                  (SELECT nome FROM f.clube WHERE clube_id = e.campeao_id) AS campeao_oficial,
                  (SELECT nome FROM f.clube WHERE clube_id = e.vice_id) AS vice_oficial,
                  coalesce(e.formato, '') LIKE 'jogos incompletos%' AS incompleta,
@@ -298,9 +310,10 @@ def abrir(slug: str) -> sqlite3.Connection:
 
 
 def temporada_texto(temporada: str) -> str | None:
-    """"1992/93" (temporada que cruza o ano; "1991/92 Apertura" -> "1991/92"); None quando é só o ano."""
+    """"1992/93" (temporada que cruza o ano; "1991/92 Apertura" -> "1991/92"), "1940-42" e "2021-I" como a fonte escreve
+    (sem isso, o seletor da cuw-1 mostra dois "1940" e o da col-2 dois "2021": RC5-145); None quando é só o ano."""
     t = (temporada or "").split(" ")[0]
-    return t if "/" in t else None
+    return t if "/" in t or "-" in t else None
 
 
 def rotulo_ed(con: sqlite3.Connection, comp: str) -> str:
@@ -554,8 +567,9 @@ def curiosidades(con: sqlite3.Connection, ed: list[dict], edp: list[dict], part:
     ultimo: dict[int, int] = {}
     for ps in part.values():
         for i, pos in ps:
-            ultimo[i] = max(ultimo.get(i, 0), pos)
-    lanterna = Counter(c for c, ps in part.items() for i, pos in ps if pos == ultimo[i])
+            if pos is not None:   # sem posição (RC5-193) não é lanterna: a posição é desconhecida
+                ultimo[i] = max(ultimo.get(i, 0), pos)
+    lanterna = Counter(c for c, ps in part.items() for i, pos in ps if pos is not None and pos == ultimo[i])
     mais_lant = max(lanterna.values(), default=0)   # ncl-2: edições sem classificação final (só jogos)
     sem_tit = max(((len(ps), c) for c, ps in part.items() if c not in anos_tit), default=(0, None))
     clubes = {
@@ -784,19 +798,19 @@ def edicoes_detalhe(con: sqlite3.Connection, edp: list[dict], part: dict, cjv: d
         da_fonte = True   # a tabela vem da fonte (linhas sem números ficam parciais), não da soma dos jogos
         if i in incompletas:
             tab = sorted(([c, pos, *[n or 0 for n in publicada.get((i, c), [0] * 6)]] for c, pos in da_ed),
-                         key=lambda r: r[1])
+                         key=POR_POS)
         elif jogos[i] and do_i and any(publicada.get((i, c), [None])[0] is not None for c in do_i):
             # (com "any": edição com só parte dos jogos em que a fonte publica a tabela de quase todos, ex.: Bolívia 1978)
             # o pacote traz a tabela oficial (pontos de W.O. sem os gols, jogos anulados etc.): vale ela
-            tab = sorted(([c, pos, *[n or 0 for n in publicada.get((i, c), [0] * 6)]] for c, pos in da_ed), key=lambda r: r[1])
+            tab = sorted(([c, pos, *[n or 0 for n in publicada.get((i, c), [0] * 6)]] for c, pos in da_ed), key=POR_POS)
         elif jogos[i]:
             da_fonte = False
             q = lambda d, c: d[c][i] if c in d else 0   # clube só com jogos sem placar (W.O.) não está nas somas
             tab = sorted(([c, pos, q(j, c), q(v, c), q(e_, c), q(j, c) - q(v, c) - q(e_, c), q(gp, c), q(gc, c)]
-                          for c, pos in da_ed), key=lambda r: r[1])
+                          for c, pos in da_ed), key=POR_POS)
         else:   # sem jogos no banco: a tabela como a fonte publicou (os jogos já contam nas edições de onde ela sai)
             tab = sorted(([c, pos, *[n or 0 for n in publicada.get((i, c), [0] * 6)]] for c, pos in da_ed),
-                         key=lambda r: r[1])
+                         key=POR_POS)
         for r in tab:
             r.append(ajuste.get((i, r[0]), 0))   # r[8]: pontos ganhos ou perdidos no tribunal
         pe, pd = edp[i].get("pe", 1), edp[i].get("pd", 0)
@@ -928,8 +942,9 @@ def cartoes(eds: list[dict], edp: list[dict], part: dict, jogos: int, total_gols
 def movimentos(dados: dict) -> None:
     """Em cada edição, de onde cada clube chegou e para onde foi: a divisão (nível) dele no ano anterior e no
     seguinte, olhando todas as ligas do banco do mesmo país. Põe em EDS[i]["mv"] um [veio, foi] por linha da
-    classificação: o nível, 0 se não jogou nenhuma delas naquele ano e null se o banco não tem aquele ano.
-    Numa copa (sem nível) é [divisão no próprio ano, null]."""
+    classificação: o nível, 0 se não jogou nenhuma delas naquele ano, -1 se só teve jogos não disputados (n/p, W.O.
+    anulado) e null se o banco não tem aquele ano. Quando o ano olhado não é o vizinho (a competição pulou o ano), a
+    linha leva também [ano do veio, ano do foi] (RC5-198). Numa copa (sem nível) é [divisão no próprio ano, null]."""
     con = sqlite3.connect(DB)
     try:
         nivel = {slug: n for slug, n in con.execute("SELECT slug, nivel FROM competicao")}
@@ -938,6 +953,7 @@ def movimentos(dados: dict) -> None:
                    for slug, p_, t, r in con.execute("SELECT slug, pais_id, tipo, regiao FROM competicao")}
         onde: dict[tuple, int] = {}   # (sistema, clube, ano) -> menor nível jogado
         na_comp: set[tuple] = set()   # (competição, clube, ano) em que o clube jogou
+        so_np: set[tuple] = set()   # (sistema, clube, ano) com jogos, mas nenhum disputado
         anos: dict[tuple, set] = defaultdict(set)   # sistema -> anos com alguma divisão no banco
         anos_div: dict[tuple, dict] = defaultdict(lambda: defaultdict(set))   # sistema -> divisão -> anos dela no banco
         for slug_k, p_, t, r, c, ano, n in con.execute("""SELECT k.slug, k.pais_id, k.tipo, k.regiao, cl.nome, e.ano_inicio, k.nivel FROM classificacao_final f
@@ -953,8 +969,10 @@ def movimentos(dados: dict) -> None:
         # o Central Sport subiu e jogou a tah-1 2000/01, mas a classificação da tah-1 só tem o AS Pirae). Fora as fases
         # que misturam divisões (desempate, barragem, playoff de acesso, repescagem, rebaixamento: a Fiorentina da Serie B
         # jogou o desempate da Serie A 2003/04). Jogo não disputado ou abandonado não é participação (RC5-181: per-1 2020
-        # Carlos Stein); o abandonado que foi repetido entra pelo jogo repetido
-        for slug_k, p_, t, r, c, ano, n in con.execute("""SELECT k.slug, k.pais_id, k.tipo, k.regiao, cl.nome, e.ano_inicio, k.nivel
+        # Carlos Stein); o abandonado que foi repetido entra pelo jogo repetido. Quem só teve jogos assim fica -1 ("—"; RC5-199:
+        # hai-1 2014, a seta não põe "subiu" na 1ª divisão)
+        for slug_k, p_, t, r, c, ano, n, disputados in con.execute("""SELECT k.slug, k.pais_id, k.tipo, k.regiao, cl.nome, e.ano_inicio, k.nivel,
+                                                         sum(coalesce(pa.resultado_especial, '') NOT IN ('n/p', 'abd'))
                                                   FROM competicao k JOIN edicao e USING (competicao_id)
                                                   JOIN partida pa ON pa.edicao_id = e.edicao_id JOIN fase fa ON fa.fase_id = pa.fase_id
                                                   JOIN clube cl ON cl.clube_id IN (pa.mandante_id, pa.visitante_id)
@@ -963,13 +981,16 @@ def movimentos(dados: dict) -> None:
                                                     AND lower(fa.nome) NOT LIKE '%playoff%' AND lower(fa.nome) NOT LIKE '%play-off%'
                                                     AND lower(fa.nome) NOT LIKE '%repescagem%' AND lower(fa.nome) NOT LIKE '%rebaixamento%'
                                                     AND lower(fa.nome) NOT LIKE '%acesso%' AND lower(fa.nome) NOT LIKE '%promo%'
-                                                    AND coalesce(pa.resultado_especial, '') NOT IN ('n/p', 'abd')
                                                   GROUP BY k.competicao_id, e.ano_inicio, cl.clube_id"""):
             k = ((p_, t, r if t == "estadual" else None), nome(c), ano)
+            if not disputados or (slug_k, nome(c), ano) in WO_NAO_CONTA:
+                so_np.add(k)
+                continue
             onde[k] = min(onde.get(k, n), n)
             na_comp.add((slug_k, nome(c), ano))
     finally:
         con.close()
+    so_np -= onde.keys()
 
     def completo(sis, a: int) -> bool:
         """O banco tem o ano `a` de todas as divisões do sistema que já existiam e não tinham acabado (PN4-004): só aí
@@ -987,7 +1008,8 @@ def movimentos(dados: dict) -> None:
         for e in d["EDS"]:
             ano = e["ano"]
             # o nível do clube no ano `a`; 0 se não jogou nenhuma divisão e o banco tem o ano de todas; null se falta divisão
-            lado = lambda a, c: onde[(sis, c, a)] if (sis, c, a) in onde else 0 if a in anos[sis] and completo(sis, a) else None
+            lado = lambda a, c: (onde[(sis, c, a)] if (sis, c, a) in onde else -1 if (sis, c, a) in so_np
+                                 else 0 if a in anos[sis] and completo(sis, a) else None)
             # anterior e seguinte: a edição vizinha da própria competição (PN4-004: a Série A 2025 não tem 2026, mesmo que a C
             # tenha); mas o clube achado numa divisão do ano vizinho, quando a competição pula esse ano, vale esse ano
             # (RC5-177: a Série C pula 1989 e o União São João de 1988 jogou a Série B 1989). Quem não é achado no ano
@@ -997,12 +1019,18 @@ def movimentos(dados: dict) -> None:
             ant = max((a for a in proprios if a < ano), default=None)
             seg = min((a for a in proprios if a > ano), default=None)
             buraco = {ano - 1: ant is None or ano - 1 > fim.get(ant, ant), ano + 1: ano + 1 > fim[ano]}
-            perto = lambda a, viz, c: (onde[(sis, c, a)] if a != viz and (sis, c, a) in onde and (buraco[a] or (slug, c, viz) not in na_comp)
-                                       else lado(viz, c) if viz else None)
+            # (nível, ano olhado)
+            perto = lambda a, viz, c: ((onde[(sis, c, a)], a) if a != viz and (sis, c, a) in onde and (buraco[a] or (slug, c, viz) not in na_comp)
+                                       else (lado(viz, c), viz) if viz else (None, None))
             if nivel[slug] is None:
                 e["mv"] = [[lado(ano, r[0]), None] for r in e["tab"]]
             else:
-                e["mv"] = [[perto(ano - 1, ant, r[0]), perto(ano + 1, seg, r[0])] for r in e["tab"]]
+                e["mv"] = []
+                for r in e["tab"]:
+                    (v1, a1), (v2, a2) = perto(ano - 1, ant, r[0]), perto(ano + 1, seg, r[0])
+                    x1 = a1 if v1 is not None and a1 != ano - 1 else None
+                    x2 = a2 if v2 is not None and a2 != ano + 1 else None
+                    e["mv"].append([v1, v2] + ([x1, x2] if x1 or x2 else []))
 
 
 def textos(slug: str, eds: list[dict], edp: list[dict], part: dict, jogos: int, total_gols: int, det: list[dict], artc: dict) -> tuple[dict, dict]:
@@ -2396,7 +2424,8 @@ function corridaPosicoes(id, medalhas) {
       '<th>J</th><th>V</th><th>E</th><th>D</th><th class="gpgc">GP</th><th class="gpgc">GC</th><th>SG</th></tr></thead><tbody>' + linhas + '</tbody></table></div>' +
       (tp.length > TOP ? '<button class="pt-mais" type="button">' + (todos ? 'Ver só os ' + TOP + ' primeiros' : 'Ver todos os ' + tp.length + ' clubes') + '</button>' : '') +
       (foraCl.length ? '<p class="cp-nota"><b>Classificação parcial.</b> Jogaram nesta edição, fora da classificação final: ' +
-        foraCl.map(r => '<a class="cl-link" href="#clube/resumo/' + slugClube(r[0]) + '">' + esc(nE(r[0])) + '</a>').join(', ') + '.</p>' : '');
+        foraCl.map(r => '<a class="cl-link" href="#clube/resumo/' + slugClube(r[0]) + '">' + esc(nE(r[0])) + '</a>' +
+          ((e.rb || []).includes(r[0]) ? ' (rebaixado, posição desconhecida)' : '')).join(', ') + '.</p>' : '');   // D-134, RC5-193
     resumo(e); participantes(e); jogos(e); duelo(e); corrida(e); artilharia(e);
   }
   // ---- Resumo: destaques e como foi a disputa
@@ -2420,10 +2449,11 @@ function corridaPosicoes(id, medalhas) {
     const naoConta = new Set((EDP[i].nc || []).map(x => x[0]));   // joga sem contar participação (D-21: Serie B na Itália 1945/46; IT-011)
     // subir só com acesso oficial, quando a fonte diz; quem jogou a divisão de cima no ano seguinte sem acesso na fonte não
     // "ficou" nem "subiu": mostra a divisão (RC5-180)
+    // aV/aF: o ano olhado (a edição vizinha, quando a competição pulou o ano: RC5-198)
     const linhas = t.map((r, k) => ({ c: r[0], pos: r[1], n: naoConta.has(r[0]) ? 0 : vezes(r[0]), veio: mv[k][0], foi: mv[k][1],
-      semAc: !!(e.ac && mv[k][1] && mv[k][1] < N && !e.ac.includes(r[0])) }));
+      aV: mv[k][2] || e.ano - 1, aF: mv[k][3] || e.ano + 1, semAc: !!(e.ac && mv[k][1] > 0 && mv[k][1] < N && !e.ac.includes(r[0])) }));
     // um quadro por divisão: a vizinha é "caíram/subiram", a de dois níveis ou mais é "vieram/foram" (RC5-183)
-    const porNivel = (campo, f) => [...new Set(linhas.filter(x => x[campo] && f(x[campo]) && !(campo === 'foi' && x.semAc)).map(x => x[campo]))]
+    const porNivel = (campo, f) => [...new Set(linhas.filter(x => x[campo] > 0 && f(x[campo]) && !(campo === 'foi' && x.semAc)).map(x => x[campo]))]
       .sort((a, b) => a - b).map(v => [v, linhas.filter(x => x[campo] === v && !(campo === 'foi' && x.semAc))]);
     const posF = x => x.pos == null ? '' : ' (' + x.pos + 'º)';
     const lista = (xs, txt) => xs.length ? '<div class="cu-escudos">' + xs.map(x => escP(x.c, true)).join('') + '</div>' + xs.map(x => esc(nE(x.c)) + (txt ? txt(x) : '')).join(', ') : '';
@@ -2441,22 +2471,26 @@ function corridaPosicoes(id, medalhas) {
     ].join('') + '</div>';
     // texto inteiro e, no celular, curto: '↓ caiu da Série A' vira '↓ Série A'; 'já estava' e 'ficou' viram '='
     const dois = (longo, curto) => '<span class="longo">' + longo + '</span><span class="curto">' + curto + '</span>';
-    const seta = (v, de, c, semAc) => semAc && !de ? '<span class="mv" title="jogou a ' + NV(v) + ' em ' + (e.ano + 1) + '; a fonte não dá acesso nesta edição">' + NV(v) + '</span>'
-      : v === 0 && N === 1 && (de ? i > 0 && EDS[i - 1].ano >= e.ano - 1 : (e.rb || []).includes(c))   // sem a 2ª divisão no banco (EN-009)
+    const rotA = a => (e.t || '').includes('/') ? a + '/' + String(a + 1).slice(2) : a;   // 2011 -> 2011/12 na liga de temporada cruzada
+    const seta = (de, x) => { const v = de ? x.veio : x.foi, a = rotA(de ? x.aV : x.aF);
+      return !de && x.semAc ? '<span class="mv" title="jogou a ' + NV(v) + ' em ' + a + '; a fonte não dá acesso nesta edição">' + NV(v) + '</span>'
+      : v === -1 ? '<span class="mv fora" title="em ' + a + ' só tem jogos não disputados (W.O., não realizados)">—</span>'   // RC5-199
+      : v === 0 && N === 1 && (de ? i > 0 && EDS[i - 1].ano >= e.ano - 1 : (e.rb || []).includes(x.c))   // sem a 2ª divisão no banco (EN-009)
         ? '<span class="mv ' + (de ? 'sobe' : 'cai') + '">' + dois(de ? '↑ subiu' : '↓ caiu', de ? '↑' : '↓') + '</span>'
-      : v === null ? '' : v === 0 ? '<span class="mv fora" title="não jogou nenhuma série do banco em ' + (e.ano + (de ? -1 : 1)) + '">—</span>'
+      : v === null ? '' : v === 0 ? '<span class="mv fora" title="não jogou nenhuma série do banco em ' + a + '">—</span>'
       : v === N ? '<span class="mv">' + dois(de ? 'já estava' : 'ficou', '=') + '</span>'
       : (v < N) === de ? '<span class="mv cai">' + dois('↓ ' + (de ? 'caiu da ' : 'caiu para a ') + NV(v), '↓ ' + NV(v)) + '</span>'
-      : '<span class="mv sobe">' + dois('↑ ' + (de ? 'subiu da ' : 'subiu para a ') + NV(v), '↑ ' + NV(v)) + '</span>';
+      : '<span class="mv sobe">' + dois('↑ ' + (de ? 'subiu da ' : 'subiu para a ') + NV(v), '↑ ' + NV(v)) + '</span>'; };
     document.getElementById('cpp-tabela').innerHTML = '<div class="cp-rolar"><table class="cp-tab cpp-tab"><thead><tr><th></th><th>Clube</th><th><span class="longo">Participação</span><span class="curto">Nº</span></th><th>Chegou</th><th><span class="longo">No ano seguinte</span><span class="curto">Depois</span></th></tr></thead><tbody>' +
       linhas.map(x => '<tr class="' + (x.pos != null && x.pos <= 3 ? 'p' + x.pos : '') + '"><td class="pos">' + (x.pos == null ? '—' : x.pos + 'º') + '</td><td class="clube"><a class="cl-link" href="#clube/resumo/' + slugClube(x.c) + '">' + escudo(x.c) + esc(nE(x.c)) + '</a></td>' +
         '<td><b class="' + (x.n === 1 ? 'n-novo' : x.n === maxN ? 'n-vet' : '') + '">' + (x.n ? x.n + 'ª' : '—') + '</b><span class="longo">' + (x.n === 1 ? ' <span class="mv novo">estreia</span>' : x.n === maxN ? ' <span class="mv vet">mais veterano</span>' : '') + '</span></td>' +
-        '<td>' + seta(x.veio, true, x.c) + '</td><td>' + seta(x.foi, false, x.c, x.semAc) + '</td></tr>').join('') + '</tbody></table></div>';
+        '<td>' + seta(true, x) + '</td><td>' + seta(false, x) + '</td></tr>').join('') + '</tbody></table></div>';
   }
   // copa: em vez de subir e cair, a divisão em que cada clube jogava naquele ano
   function participantesCopa(e, linhas, est, vet, maxN, lista, grupo, avisoParc) {
-    const div = v => v === null ? '' : v === 0 ? '<span class="mv fora">fora das séries</span>' : '<span class="mv">' + NV(v) + '</span>';
-    const niveis = [...new Set(linhas.map(x => x.veio).filter(v => v !== null))].sort((a, b) => (a || 99) - (b || 99));
+    const div = v => v === null ? '' : v === -1 ? '<span class="mv fora" title="só jogos não disputados na liga">—</span>'
+      : v === 0 ? '<span class="mv fora">fora das séries</span>' : '<span class="mv">' + NV(v) + '</span>';
+    const niveis = [...new Set(linhas.map(x => x.veio).filter(v => v !== null && v !== -1))].sort((a, b) => (a || 99) - (b || 99));
     document.getElementById('cpp-cartoes').innerHTML = avisoParc + '<div class="cu-cartoes">' + [
       grupo('Estreantes', est, null, est.length === 1 ? 'clube pela 1ª vez' : 'clubes pela 1ª vez'),
       maxN > 1 ? grupo(vet.length === 1 ? 'Mais veterano' : 'Mais veteranos', vet, maxN + 'ª', 'participação') : '',
@@ -2668,16 +2702,18 @@ function corridaPosicoes(id, medalhas) {
   function resumo(c, cs, js) {
     const N = EDS.length, W = 1000, H = 250, ML = 40, MR = 16, MT = 16, MB = 28;
     // escala raiz quadrada: abre o topo da tabela (onde está a briga) e comprime o fundo
-    const maxP = Math.max(20, ...cs.map(x => x[1])), X = i => ML + i * (W - ML - MR) / (N - 1),
+    // edição sem posição (rebaixado fora da tabela parcial, RC5-193) fica fora da linha
+    const cq = cs.filter(x => x[1] != null);
+    const maxP = Math.max(20, ...cq.map(x => x[1])), X = i => ML + i * (W - ML - MR) / (N - 1),
       Y = q => MT + (Math.sqrt(q) - 1) / (Math.sqrt(maxP) - 1) * (H - MT - MB);
     let svg = '', ultY = -99;
     for (const q of [1, 3, 5, 10, 20, 40, 60, 90].filter(q => q <= maxP)) { if (Y(q) - ultY < 16) continue; ultY = Y(q); svg += '<line class="cr-grade" x1="' + ML + '" x2="' + (W - MR) + '" y1="' + Y(q) + '" y2="' + Y(q) + '"/><text class="cr-eixo" x="' + (ML - 8) + '" y="' + (Y(q) + 4) + '" text-anchor="end">' + q + 'º</text>'; }
     EDS.forEach((e, i) => { if (i === 0 || (e.ano % 10 === 0 && EDS[i - 1].ano % 10 !== 0 && i > 3)) svg += '<text class="cr-eixo" x="' + X(i) + '" y="' + (H - 6) + '" text-anchor="middle">' + e.ano + '</text>'; });
     const onde = Object.fromEntries(cs.map(x => [x[0], x]));
     let d = '';
-    cs.forEach(([i, q], k) => { d += (k && cs[k - 1][0] === i - 1 ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(q).toFixed(1); });
+    cq.forEach(([i, q], k) => { d += (k && cq[k - 1][0] === i - 1 ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(q).toFixed(1); });
     svg += '<path class="cl-traj" d="' + d + '" stroke="' + corDe(c) + '"/>';
-    for (const [i, q, J, V, E, D] of cs) { const m = medalha(i, c);
+    for (const [i, q, J, V, E, D] of cq) { const m = medalha(i, c);
       svg += '<circle class="cl-ponto ' + (m || '') + '" cx="' + X(i) + '" cy="' + Y(q) + '" r="' + (m ? 6 : 4) + '" style="--c:' + corDe(c) + '" data-dica="' +
         esc('<b>' + nomeEd(i) + '</b><br>' + q + 'º de ' + nCl(EDS[i]) + (m ? ' · ' + MED[m] : '') + '<br>' + V + ' V · ' + E + ' E · ' + D + ' D') + '"/>'; }
     const traj = document.getElementById('cl-traj');
@@ -2685,8 +2721,8 @@ function corridaPosicoes(id, medalhas) {
     traj.scrollLeft = traj.scrollWidth;   // no celular rola de lado: começa nas edições mais novas
     // pódios: um selo por ano
     const pods = cs.filter(([i]) => medalha(i, c)).map(([i]) => '<span class="cl-pod ' + medalha(i, c) + '" data-dica="' + esc('<b>' + nomeEd(i) + '</b><br>' + MED[medalha(i, c)]) + '">' + inicial(EDP, i, k => String(EDS[k].ano)) + '</span>');   // PN4-011
-    document.getElementById('cl-podios').innerHTML = pods.length ? '<div class="cl-pods">' + pods.join('') + '</div>' : '<p class="cp-nota">Nenhum pódio ainda: a melhor colocação foi ' +
-      Math.min(...cs.map(x => x[1])) + 'º.</p>';
+    document.getElementById('cl-podios').innerHTML = pods.length ? '<div class="cl-pods">' + pods.join('') + '</div>' : '<p class="cp-nota">Nenhum pódio ainda' + (cq.length ? ': a melhor colocação foi ' +
+      Math.min(...cq.map(x => x[1])) + 'º' : '') + '.</p>';
     // destaques
     const ap = x => (3 * x[3] + x[4]) / (3 * x[2]), com10 = cs.filter(x => x[2] >= 10 && !x[9]);
     const bom = com10.length ? com10.reduce((a, x) => ap(x) > ap(a) ? x : a) : null, ruim = com10.length ? com10.reduce((a, x) => ap(x) < ap(a) ? x : a) : null;

@@ -150,7 +150,7 @@ CREATE TABLE estatistica_partida (           -- números de cada clube no jogo
 CREATE TABLE classificacao_final (
     edicao_id      INTEGER NOT NULL REFERENCES edicao(edicao_id),
     clube_id       INTEGER NOT NULL REFERENCES clube(clube_id),
-    posicao        INTEGER NOT NULL,
+    posicao        INTEGER,                   -- vazia: posição desconhecida (rebaixado fora da tabela parcial; RC5-193)
     jogos INTEGER, vitorias INTEGER, empates INTEGER, derrotas INTEGER, gols_pro INTEGER, gols_contra INTEGER,
     pontos         INTEGER,
     ajuste_pontos  INTEGER,                   -- punição (negativo) ou bônus

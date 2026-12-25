@@ -921,3 +921,65 @@ RC5-155; as outras esperam a sua reconferência.
   em 2025 o Guaynabo FC não está no banco.
 - Os dados mudaram em 12 competições (as acima). Nas outras 118, nada mudou. Conferido:
   testar_telas 447 telas (as mudadas, Séries A e B, Copa do Brasil, pur-1 e duas de cada outra), 0 erro.
+
+## Agente 1 (25/12/2026): conferência de 933b90a6 (RC5-193, 199, 145, 198, 200 e recargas da CONCACAF)
+
+**1º (errado no site ou impede liga de subir):**
+- **RC5-193:** o banco aceita posição vazia em `classificacao_final` (esquema e tabela refeitos; nenhuma linha
+  perdida, 139.086 antes e depois). A carga grava a posição vazia quando o pacote vem vazio ou traz a nota "posição
+  desconhecida". A nota é o que os pacotes de cfdf9236 trazem hoje: 57 linhas, as 51 das 11 ligas da CONCACAF e 6 da
+  África (bot-1, gui-1).
+  - **No banco agora:** sur-1 com 28 linhas em 17 edições, crc-1 1988/89 e nca-1 1988. As outras ligas estão fora do
+    site e não foram recarregadas.
+  - **Na tela:** a linha vai para a lista "Jogaram nesta edição, fora da classificação final", com "(rebaixado,
+    posição desconhecida)" (D-134). Fica fora do pódio (nca-1 1988 só com campeão e vice), da trajetória do clube e da
+    conta do lanterna.
+  - Quando a coleta gravar a posição vazia, a regra da nota pode sair.
+- **RC5-199:** o clube que no ano olhado só tem jogos não disputados (n/p, abd) vale -1 e aparece como "—", com a
+  dica "só tem jogos não disputados". Antes valia 0, e a seta da 1ª divisão punha "↑ subiu". São 12 valores:
+  - hai-1 2015 Ouverture e Clôture: 8;
+  - hai-1 2025 Spécial e 2025/26 Ouverture e Clôture (Violette): 3;
+  - per-1 1930 Alianza Lima: 1.
+
+  Do mesmo tipo: asa-1 2016 Tafuna Jets, e o "foi" da hai-1 2013 e 2020/2020/21. Os 0 do RC5-181 que já eram "—"
+  também viram -1 (arg-1, arg-2, cuw-1, tah-2, tri-1, sur-1): o que aparece não muda, só a dica.
+- **RC5-145:** confirmado que continuava no ar: o seletor do Cearense mostrava dois "1990". Corrigido de duas formas:
+  - a temporada cujo nome começa noutro ano que o de início vira "início/fim": Cearense "1991" passa a "1990/91", e
+    mex-1 "1986 México 86" passa a "1985/86";
+  - as temporadas com hífen aparecem como a fonte escreve: cuw-1 "1940-42" e "1944-46", col-2 "2021-I"/"2021-II",
+    2025 e 2026, col-copa "1950-51".
+
+  Conferido em todas as 131: nenhuma edição repetida no seletor. As de 2020 que terminaram em 2021 seguem "2020",
+  porque o nome bate com o ano de início.
+
+**2º:**
+- **RC5-198:** a dica de "Chegou" e "No ano seguinte" usa o ano olhado de fato, e na liga de temporada cruzada mostra
+  a temporada inteira. Exemplos: bra-serie-c 1992 "Série B em 1994", 1990 Campinense "1992", tah-2 2009/10 Roniu e
+  Tamarii Punaruu "1ª divisão em 2011/12". O ano vai em `mv` (3º e 4º valores) só quando não é o vizinho.
+- **RC5-200:** `WO_NAO_CONTA` no gerador: Sportivo Barracas (arg-1 1926), Fasi moe Afi (tga-1 2023) e Acadêmica-PR
+  (bra-pr-1 1919). O jogo de W.O. deles não conta, e os 4 valores viram "—": arg-1 1925 e 1927, tga-1 2022 e bra-pr-1
+  1918. Os outros W.O. contam: FBC Aurora e Unión Minas (per-1 1991) seguem certos.
+  - Os 4 casos errados e os 2 certos têm os mesmos dados (só W.O., fora da classificação), por isso é uma lista. Se o
+    pacote marcar esses jogos (por exemplo `n/p`), a lista sai.
+- **ncl-2 (D-227): NÃO feita.** O gerador hoje quebra nas curiosidades, porque a ncl-2 não tem campanha nem
+  classificação. A opção A pede uma tela nova: participantes e clubes tirados dos jogos, a tabela de cada grupo e
+  nenhum pódio. Fica para uma etapa própria e, depois, para o ok da revisão antes da LIBERADAS.
+
+**Recargas**, pelo pacote de cfdf9236, que nenhum commit posterior mexeu: can-1, crc-1, cuw-1, dom-1, gua-1, guy-1,
+hai-1, hon-1, jam-1, mex-1, pan-1, pur-1, slv-1, sur-1, tri-1 e usa-1, mais a nca-1. As 17 deram "-> OK"; vieram 8
+clubes novos na dom-1 e 1 na cuw-1. **A nca-1 voltou à LIBERADAS: 131 competições.** A Oceania não foi recarregada,
+porque espera a coleta. As outras esperam a revisão.
+
+**O que mudou no painel:**
+- **Só a dica do ano** (anos em `mv`): 66 competições.
+- **Valores de `mv`:** arg-1, arg-2, asa-1, bra-pr-1, hai-1, per-1, tah-2, tga-1, tri-1, cuw-1 e sur-1.
+- **Seletor:** bra-ce-1, col-2, col-copa, cuw-1 e mex-1.
+- **Recargas:** dados das recarregadas que mudaram (crc-1, cuw-1, dom-1, guy-1, hai-1, jam-1, mex-1, sur-1). Também
+  da recarga vêm sur-1 1992/93 Santos de Nickerie e crc-1 1987/88 Ramonense, de "—" para 1ª divisão.
+
+**Teste:** testar_telas com 738 telas (as 28 mudadas, a nca-1 e duas de cada outra), 0 erro. Conferido na tela:
+- nca-1 1988 e sur-1 1964, a lista com a marca de rebaixado;
+- a trajetória do Xilotepelt, sem 1988 e sem NaN;
+- hai-1 2015, o "—" com a dica;
+- bra-serie-c 1992, a dica de 1994;
+- tah-2 2009/10, a dica de 2011/12.
