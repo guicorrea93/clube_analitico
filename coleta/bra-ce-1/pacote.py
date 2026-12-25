@@ -142,6 +142,8 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
             vice_id = next((f["clube"] for f in final if nome(f["clube"]) == manual[0]), None)
         if not campeao or str(ano) in SEM_VICE:
             vice_id = None
+        if str(ano) in CAMPEOES_DIVIDIDOS and not manual:   # título dividido: ninguém "vice" (D-07; RC5-005/006, BRSE1-003)
+            vice_id = None
         for f in final:
             c = f["clube"]
             sit = ("campeao" if c == campeao or (campeao and nome(c) in divididos) else "acesso" if nome(c) in subiram
@@ -175,8 +177,8 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
         # edição
         num_clubes = len({x for p in ps for x in (p.mandante, p.visitante)})
         vice = next((nome(f["clube"]) for f in final if f["pos"] == 2), "") if campeao else ""
-        if str(ano) in CAMPEOES_DIVIDIDOS:   # título dividido (D-07): vice é o próximo que não é campeão
-            vice = next((nome(f["clube"]) for f in final if nome(f["clube"]) not in CAMPEOES_DIVIDIDOS[str(ano)]), "")
+        if str(ano) in CAMPEOES_DIVIDIDOS:   # título dividido: sem vice (D-07; RC5-005/006 no RJ e no MG, BRSE1-003 no SE 1982)
+            vice = ""
         if str(ano) in SEM_VICE:
             vice = ""
         if str(ano) in VICES_MANUAIS and str(ano) not in SEM_VICE:   # vice dado à mão (revisão de 03/12: BRAPR1-001)

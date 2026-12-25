@@ -311,6 +311,14 @@ def _finais_1949(t: str) -> str:
 
 _NOTA_ASTERISCO = (r"(?m)^[ \t]*(\*[^\n]*?)[ \t]*$", r"(\1)", "linha com \"*\" (\"* classificados para final\") é nota, não fase")
 _POR_PAGINA: list[tuple[str, list]] = [
+    # 1977: o desempate do grupo A do 2º turno ("Group A Tiebreaker") ficava dentro do grupo, como jogo do turno
+    # (BRMA1-002, revisão de 23/12, item 7)
+    # e a fase final ficava no 4º turno, com a "Fifth Stage" (a nota do bônus embaixo do título tomava o lugar dele)
+    ("ma1977.htm", [(r"(?m)^Group A Tiebreaker \(winner qualifies to 2nd stage decision\)[ \t]*$", "Tiebreaker",
+                     "desempate do grupo A do 2º turno como título de fase"),
+                    (r"(\[pen 11-10\][ \t]*\n(?:[ \t]*\n)*)(Group B)", r"\1Second Stage\n\n\2",
+                     "o grupo B do 2º turno depois do desempate do grupo A volta ao 2º turno"),
+                    (r"(?m)^(Teams earnt bonus points for each stage won)[ \t]*$", r"(\1)", "nota do bônus como nota")]),
     # 1988: "??/05 Moto Club  1-1 Imperatriz" (dia desconhecido): o jogo não era lido (revisão de 23/12, item 1)
     ("ma1988.htm", [(r"^\?\?/\d\d[ \t]+(\S[^\n]*)$", r"[date unknown]\n\1", "dia desconhecido na frente do jogo")]),
     # 1993: a página quebra as palavras dos títulos em linhas ("First" / "Stage", "Second" / "Phase"); sem juntar, todos os
@@ -469,14 +477,17 @@ INTER_SM = re.compile(r"$^")   # (no Gaúcho: o Internacional de Santa Maria esc
 # título do campeonato (FIM_DOS_TURNOS).
 ANOS_TURNOS = {*range(1975, 1997), 2003}   # 2003: "First Stage" / "Second Stage", com quartas, semifinais e finais
 _N_TURNO = {"primeiro": 1, "first": 1, "1": 1, "segundo": 2, "second": 2, "2": 2, "terceiro": 3, "third": 3, "3": 3,
-            "quarto": 4, "fourth": 4, "4": 4}
-TURNO_TITULO = re.compile(r"(?i)^(?:(primeiro|segundo|terceiro|quarto|[1-4])\s*\.?\s*[ºo°]?\s*turno\b|"
-                          r"(first|second|third|fourth)\s+stage\b|([1-4])\.\s*round\b)\s*[:\-–\ufffd]*\s*(.*)$")
+            "quarto": 4, "fourth": 4, "4": 4, "quinto": 5, "fifth": 5, "5": 5}
+TURNO_TITULO = re.compile(r"(?i)^(?:(primeiro|segundo|terceiro|quarto|quinto|[1-5])\s*\.?\s*[ºo°]?\s*turno\b|"
+                          r"(first|second|third|fourth|fifth)\s+stage\b|([1-5])\.\s*round\b)\s*[:\-–\ufffd]*\s*(.*)$")
 FIM_TURNOS = re.compile(r"(?i)campeonato|^total of points|^final standings|^superturno|^tabela - classifica[çc][ãa]o final:")
 # o turno no fim do título ("Quadrangular Final do Primeiro Turno", "Fase Final - Segunda Fase do 1º Turno")
 TURNO_NO_FIM = re.compile(r"(?i)^(.*?)[\s\-–]*\bdo\s+(primeiro|segundo|terceiro|quarto|[1-4])\s*[ºo°]?\s*turno\s*:?$")
-# títulos do campeonato sem a palavra "campeonato", por temporada
-FIM_DOS_TURNOS: dict[str, str] = {"1981": "FINAL STAGE:", "1993": "Final Stage", "2003": "Championship Finals"}
+# títulos do campeonato sem a palavra "campeonato", por temporada (1977: a tabela de todos os turnos vem antes da fase
+# final, e o "Fifth Stage" é o 5º turno; 1980: a "FINAL STAGE" é o triangular dos vencedores dos turnos, não o 3º turno;
+# BRMA1-001 e BRMA1-002, revisão de 23/12, item 7)
+FIM_DOS_TURNOS: dict[str, str] = {"1977": "Combined Table - all stages", "1980": "FINAL STAGE:", "1981": "FINAL STAGE:",
+                                  "1993": "Final Stage", "2003": "Championship Finals"}
 
 
 def _titulo(s: str) -> bool:
@@ -502,7 +513,7 @@ def _turno_nos_titulos(t: str, temporada: str) -> str:
             resto = re.sub(r"^\(.*\)$", "", m[4].strip(" :")).strip(" :")   # "(Taça Cidade do Salvador)", "(teams of...)"
             linha = f"{n}. Turno - {resto}" if resto else f"{n}. Turno"
         # ("Stage Semifinals:" é do turno; "Second Stage" abre outro)
-        elif n and _titulo(s) and not re.search(r"(?i)turno|\b(first|second|third|fourth)\s+stage", s):
+        elif n and _titulo(s) and not re.search(r"(?i)turno|\b(first|second|third|fourth|fifth)\s+stage", s):
             linha = f"{n}. Turno - {s}"
         saida.append(linha)
     return "\n".join(saida)

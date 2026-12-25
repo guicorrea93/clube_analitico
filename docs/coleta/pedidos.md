@@ -3606,3 +3606,40 @@ novas no `coleta/comum/COMECE-AQUI.md`, seção 6, "Junção com o ogol".
    - **SP 1990:** a página dá a data de cada jogo, e o ogol, outra, um mês depois; ficou a página.
 
 **Agente 1:** recarregar os 27 estaduais. **Revisão:** os ids acima ficam para reconferir.
+
+
+## Parecer da revisão de 23/12 (13 estaduais), parte 6: fases e classificação (item 7) — 25/12/2026
+
+Do parecer de 23/12 (`docs/revisao/bra-<uf>-1.md`), o item 7, nos 27 estaduais. Regras novas no
+`coleta/comum/COMECE-AQUI.md`, seção 6, "Fases e classificação".
+
+1. **Eliminados no mata-mata pela campanha toda (D-02 A; RC5-014, BRMS1-002).** Os pontos "sem a fase classificatória"
+   só desempatam quando há fase de liga da 1ª em diante. Sem ela, eram os pontos do próprio mata-mata.
+   - **MS 2000:** 3º Corinthians (Bataguassu), 4º Paranaibense.
+   - **MS 2011:** 3º Comercial, 4º Naviraiense, 5º Maracaju, 6º Águia Negra, 7º Ivinhema, como sugerido.
+   - **Pela mesma regra:** SC 1953 (Cruzeiro 5º) e RS 1928 (Nacional 4º, Guarany 5º).
+   - **O RC5-014 de fase final de liga** (CE 2004, 2009, 2011, 1994, 1948; pontos da última fase quando ela é de liga) não
+     mudou nesta parte. Conferir se a "Final standings" da página deve vencer (ela já vence quando fecha com os jogos e
+     começa pelo campeão e pelo vice).
+2. **Título dividido sem vice (D-07; RC5-005/006 chegam ao código copiado; BRSE1-003).** Nos 26 `pacote.py`: `vice`
+   vazio em `edicoes.csv` e ninguém "vice" na classificação, salvo `VICES_MANUAIS`.
+   - **Mudam:** SE 1982 (sai o Confiança), CE 1992 (sai o Guarani de Juazeiro) e PR 1980 (sai o Londrina).
+   - **Fica como está:** o Paulista 1973, com o vice da decisão (Palmeiras).
+3. **Fase a mais que se fundia com a anterior:**
+   - **MA 1980 (BRMA1-001):** a "FINAL STAGE" (triangular) separada do "3º Turno - Final". Vice Maranhão, 2º Maranhão e
+     3º Moto Club (`VICE_PELA_TABELA`: página, Futebol Nacional, campeoesdofutebol e Bola; só a Wikipédia dá o Moto).
+   - **MA 1977 (BRMA1-002):**
+     - fases "5º Turno" (28 jogos), "Fase final" (15) e "2º Turno - Desempate";
+     - classificação: 3º Maranhão, 4º Sampaio, 6º São José;
+     - vice Bacabal, como antes.
+   - **SE 2018 e 2016 (parte do BRSE1-008):** a página só tem a 1ª fase. Os jogos do hexagonal, que só o ogol tem (código
+     "HXF"), iam para a 1ª fase e agora vão para a "Segunda fase". A data da 1ª final de 2018 fica para o lote do SE.
+4. **Resumo do Futebol Nacional com duas linhas no ano (BRMA1-007):** MA 1927 vice Sampaio Corrêa e 1928 vice Luso
+   Brasileiro, pela Wikipédia e pela linha "(AMEA)" do Futebol Nacional.
+5. **Números:**
+   - nenhum jogo entra ou sai nos 27;
+   - mudam de fase 45 jogos do SE (2016 e 2018);
+   - mudam de classificação 10 temporadas e de vice 6 edições.
+   - Teste de carga OK nos 7 que mudaram (MA, MS, SE, CE, PR, RS, SC).
+
+**Agente 1:** recarregar MA, MS, SE, CE, PR, RS e SC. **Revisão:** os ids acima ficam para reconferir.

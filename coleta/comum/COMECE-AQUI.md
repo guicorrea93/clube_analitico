@@ -9,9 +9,9 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 24/12/2026 (revisão de 23/12, item 2: rebaixados pelo texto da página; item 3: punições e bônus
-pelas tabelas publicadas; item 5: datas; item 6: junção com o ogol; seção 6, "Rebaixados pelo texto da página", "Punições e bônus pelas tabelas
-publicadas", "Datas" e "Junção com o ogol"). Antes: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; páginas do Internet Archive conferidas com o site; revisão de 23/12, itens 1 e 4 (linhas não lidas, pênaltis e
+Última atualização: 25/12/2026 (revisão de 23/12, item 2: rebaixados pelo texto da página; item 3: punições e bônus
+pelas tabelas publicadas; item 5: datas; item 6: junção com o ogol; item 7: fases e classificação; seção 6, "Rebaixados pelo texto da página",
+"Punições e bônus pelas tabelas publicadas", "Datas", "Junção com o ogol" e "Fases e classificação"). Antes: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; páginas do Internet Archive conferidas com o site; revisão de 23/12, itens 1 e 4 (linhas não lidas, pênaltis e
 prorrogação; seção 6, "Linhas que o leitor não lê"); seção 3, item 1).
 
 **Documentação completa:** `coleta/comum/documentacao/`. Tem o índice (`README.md`) e uma ficha por competição, com:
@@ -1148,6 +1148,22 @@ Também mudou:
 **Cuidado:** os importadores regravam o cadastro comum (`data/coleta/comum/clubes_ogol.json`). Rodar um por vez: em
 paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
 
+**Fases e classificação (revisão de 23/12, item 7)**
+- **Eliminados no mata-mata pela campanha toda (D-02 A, RC5-014):** os "pontos sem a fase classificatória"
+  (`pts_nivel` na `classificacao()` dos 26 `importar.py`) só contam quando há fase de liga da 1ª em diante. Sem ela,
+  eram os pontos do mata-mata: MS 2000 e 2011 (a "Fase classificatória" é a 1ª fase de todos, e depois só mata-mata),
+  SC 1953 e RS 1928.
+- **Título dividido sem vice (D-07; RC5-005/006, BRSE1-003):** nos 26 `pacote.py`, o `vice` de `edicoes.csv` fica vazio e
+  ninguém leva "vice" na classificação, salvo `VICES_MANUAIS`. Mudaram SE 1982, CE 1992 e PR 1980. O Paulista 1973 tem o
+  vice da decisão (Palmeiras) e fica como está.
+- **Fase do ogol que a página não traz:** o jogo só do ogol com o código de hexagonal, quadrangular ou triangular
+  ("HXF", "QDF", "TRF") vai para a "Segunda fase", não para a 1ª fase em que os dois clubes já tinham se cruzado (SE
+  2016 e 2018: a página só tem a 1ª fase).
+- **Maranhense:** 1977 tem cinco turnos ("Fifth Stage"), a fase final à parte e o desempate do grupo A do 2º turno; 1980
+  tem a "FINAL STAGE" (triangular dos vencedores dos turnos) à parte do 3º turno, e o vice é o Maranhão
+  (`VICE_PELA_TABELA`; BRMA1-001 e BRMA1-002). 1927 e 1928: vice pela Wikipédia e pela linha "(AMEA)" do resumo do
+  Futebol Nacional, que tem duas linhas nesses anos (BRMA1-007).
+
 ## 7. Decisões do Guilherme já tomadas
 
 - **Novorizontino:** separado. "GE Novorizontino" (1973-1999) e "Novorizontino" (Grêmio Novorizontino, 2010) (20/11).
@@ -1165,7 +1181,8 @@ paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
 - **São José dos Campos (23/11, D-23c revista):** o "Esporte Clube São José" (1933) só mudou de nome para "São José
   Esporte Clube" em 24/12/1976; é um clube só (São José-SP, 9638), com os títulos da A2 de 1972 e 1980.
 - **Título dividido (D-07, formato do agente 1, 23/11):** coluna `co_campeao` em `edicoes.csv`, logo depois de `vice`;
-  `campeao` é o 1º da classificação; `vice` é o próximo que não é campeão (pode ficar vazio). Paulista 1973, Carioca 1907.
+  `campeao` é o 1º da classificação; `vice` vazio (revisão de 23/12, item 7: RC5-005/006 e BRSE1-003; até então era o
+  próximo que não é campeão). Paulista 1973 (vice Palmeiras, da decisão), Carioca 1907.
 - **Mineiro (24/11):** "se já fez o commit e push, pode seguir" — Mineiro coletado em 25/11, espera o ok do commit.
 - **Paulista A2:** incluir tudo o que existir, inclusive as edições sem jogos e as incompletas (21/11). O que só existe em
   jornal escaneado fica de fora.

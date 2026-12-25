@@ -750,6 +750,10 @@ def fase_do_ogol(o: dict, partidas: list[Partida]) -> tuple[str, str]:
                     return f.replace(" - Semifinal", " - Final"), g
     if o.get("fase") in ("1/16", "1/8", "QF", "SF", "F"):
         return OGOL_FASE[o["fase"]], ""
+    # hexagonal, quadrangular ou triangular que a página não traz: a fase depois da 1ª, não a 1ª fase em que os dois clubes
+    # já tinham se cruzado (SE 2018: a página só tem a 1ª fase; BRSE1-008, revisão de 23/12, item 7)
+    if o.get("fase") in ("HXF", "QDF", "TRF") and d:
+        return "Segunda fase", ""
     juntos = []
     for (f, g), ps in grupos.items():
         cl = {x for p in ps for x in (p.mandante, p.visitante)}
@@ -852,7 +856,9 @@ FASES_PT = [
     (r"^1\.?\s*(turno|round)\s*(\W+\s*1\S*\s*(fase|phase)|\W*jogos de ida)", "1º Turno"),
     (r"^2\.?\s*(turno|round)\s*(\W+\s*1\S*\s*(fase|phase)|\W*jogos de volta)", "2º Turno"),
     (r"^decis[ãa]o da zona", "Fase regional"),   # Baiano: as decisões de zona antes da fase estadual
-    (r"^3\.?\s*turno$", "3º Turno"), (r"^4\.?\s*turno$", "4º Turno"), (r"^fase classificat", "Primeira fase"),
+    (r"^3\.?\s*turno$", "3º Turno"), (r"^4\.?\s*turno$", "4º Turno"),
+    (r"^5\.?\s*turno$", "5º Turno"),   # 1977: a "Fifth Stage" (BRMA1-002)
+    (r"^fase classificat", "Primeira fase"),
     (r"^turno de classifica", "Primeira fase"), (r"^tie-?break", "Desempate"), (r"^decis[ãa]o\s*/\s*desempate", "Final"),
     (r"^1\.?\s*turno\s*-\s*fase preliminar", "1º Turno"), (r"^2\.?\s*turno\s*-\s*fase preliminar", "2º Turno"),
     (r"^3\.?\s*turno\s*-\s*fase preliminar", "3º Turno"), (r"^1\.?\s*turno\s*-\s*(fase )?final", "1º Turno - Fase final"),
@@ -1118,6 +1124,11 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
     def aj(c, fases):   # punições e bônus das fases dadas (punicoes.das_tabelas)
         return sum(d for (f, k), d in ajustes_fase.items() if k == c and f in fases)
     def pts_nivel(c):
+        # ... só quando há fase de liga a partir da 1ª: sem ela, seriam os pontos do mata-mata, e quem cai na mesma fase fica
+        # pela campanha toda (D-02 A; MS 2000 e 2011: a "Fase classificatória" é a 1ª fase de todos e depois só há mata-mata,
+        # e o Paranaibense, 25 pontos, ficava à frente do Corinthians, 26; RC5-014, BRMS1-002)
+        if not any(ordem_fase[f] >= 1 for f in fases_liga):
+            return 0
         x = camp_nivel.get(c)
         return pv * x[1] + x[2] + aj(c, {f for f, o in ordem_fase.items() if o >= 1}) if x else 0
     # pontos da última fase que o clube jogou (a de alcance igual ao dele): a tabela da fase final ordena quem chegou a ela
@@ -1205,8 +1216,8 @@ ORDEM = {"Fase única": 1, "Primeira fase": 1, "Segunda fase": 2, "Terceira fase
          "1º Turno - Fase final": 1.5, "2º Turno - Fase final": 2.5, "3º Turno - Fase final": 3.5, "3º Turno - Final": 3.6,
          "4º Turno - Fase final": 4.5, "4º Turno - Final": 4.6, "Turnos - Segunda fase": 4.7, "Turnos - Semifinal": 4.8,
          "Turnos - Fase final": 4.85, "Turnos - Final": 4.9}
-# 1975-1996: as fases de dentro de cada turno (rsssf_ma1._turno_nos_titulos)
-for _n in range(1, 5):
+# 1975-1996: as fases de dentro de cada turno (rsssf_ma1._turno_nos_titulos; 1977 tem 5)
+for _n in range(1, 6):
     for _suf, _d in (("", 0), (" - Segunda fase", 0.1), (" - Desempate", 0.15), (" - Quartas de final", 0.2),
                      (" - Semifinal", 0.3), (" - Fase final", 0.5), (" - Final", 0.6)):
         ORDEM.setdefault(f"{_n}º Turno{_suf}", _n + _d)
@@ -1224,7 +1235,7 @@ TURNO_ALCANCE = {"1º Turno": 1, "1º Turno - Semifinal": 1, "1º Turno - Final"
                  "3º Turno - Fase final": 1, "3º Turno - Final": 1, "4º Turno - Fase final": 1, "4º Turno - Final": 1,
                  "Turnos - Segunda fase": 1, "Turnos - Semifinal": 1, "Turnos - Fase final": 1, "Turnos - Final": 1}
 for _f in ORDEM:
-    if re.match(r"[1-4]º Turno", _f):
+    if re.match(r"[1-5]º Turno", _f):
         TURNO_ALCANCE.setdefault(_f, 1)
 
 
@@ -1251,7 +1262,7 @@ PODIO_SEM_JOGOS: dict[str, tuple[str, str]] = {
     # campeão pelas três listas (RSSSF, Futebol Nacional e Wikipédia), que concordam; vice só onde a Wikipédia e o Futebol
     # Nacional o dão igual (os outros em OBS_EDICAO)
     "1918": ("rs:Luso Brasileiro", "rs:Fênix"), "1922": ("rs:Luso Brasileiro", "rs:Anilense"),
-    "1923": ("rs:Luso Brasileiro", "rs:Football Athletic Club"), "1926": ("rs:Luso Brasileiro", "3444"), "1927": ("rs:Luso Brasileiro", ""), "1928": ("rs:Vasco da Gama", ""),
+    "1923": ("rs:Luso Brasileiro", "rs:Football Athletic Club"), "1926": ("rs:Luso Brasileiro", "3444"), "1927": ("rs:Luso Brasileiro", "3444"), "1928": ("rs:Vasco da Gama", "rs:Luso Brasileiro"),
     "1930": ("rs:Sírio", ""), "1932": ("rs:Tupan", "rs:América"), "1937": ("3337", "rs:Tupan"), "1938": ("rs:Tupan", ""),
     "1940": ("3444", ""), "1941": ("3337", ""), "1942": ("3444", "rs:Football Athletic Club"), "1943": ("3337", "3444"),
     "1944": ("3353", ""), "1945": ("3353", "3337"), "1946": ("3353", ""), "1949": ("3353", "3337"), "1950": ("3353", "3444"),
@@ -1283,6 +1294,8 @@ VICE_PELA_WIKI: dict[str, str] = {
     "2004": "Wikipédia e Futebol Nacional (Sampaio Corrêa); o 2º da tabela é o São Bento",
 }
 VICE_PELA_TABELA: dict[str, str] = {
+    "1980": "a fase final da página (triangular: Sampaio 3, Maranhão 2, Moto 1), a \"Final standings\", o Futebol Nacional, "
+            "o campeoesdofutebol e o Bola n@ Área (Maranhão); só a Wikipédia dá o Moto Club (BRMA1-001)",
     "2010": "tabela, Wikipédia e Futebol Nacional: o \"Santa Quitéria\" das listas é o Luminense (o mesmo clube no ogol)",
 }
 VICES_MANUAIS: dict[str, tuple[str, str]] = {
@@ -1299,8 +1312,10 @@ SEM_VICE: dict[str, str] = {
 }
 # observação de cada edição (coluna "observacao" de edicoes.csv)
 OBS_EDICAO: dict[str, list[str]] = {
-    "1927": ["vice indefinido: só a Wikipédia dá (Sampaio Corrêa)"],
-    "1928": ["vice indefinido: só a Wikipédia dá (Luso Brasileiro)"],
+    # o resumo do Futebol Nacional tem duas linhas nesses anos: "1927 (FMS)", não concluído, e "1927 (AMEA)" e "1928
+    # (AMEA)", com o vice igual ao da Wikipédia (BRMA1-007, revisão de 23/12, item 7)
+    "1927": ["vice pela Wikipédia e pelo Futebol Nacional (linha \"1927 (AMEA)\"; a \"1927 (FMS)\" não foi concluída)"],
+    "1928": ["vice pela Wikipédia e pelo Futebol Nacional (linha \"1928 (AMEA)\")"],
     "1930": ["vice indefinido: a Wikipédia dá o Anilense e o Futebol Nacional o Sampaio Corrêa"],
     "1938": ["vice indefinido: a Wikipédia dá o Sampaio Corrêa e o Futebol Nacional o Maranhão"],
     "1940": ["vice indefinido: a Wikipédia dá o Maranhão e o Futebol Nacional o FAC"],

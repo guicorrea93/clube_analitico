@@ -26,7 +26,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Amazonense | 110 (1914–2026) | 3755 | 2809 | 0 | 47 | 177 / 66 | sim (110 edições, 3755 jogos) | 5 | [bra-am-1](bra-am-1.md) |
 | Campeonato Potiguar | 107 (1919–2026) | 5737 | 2491 | 0 | 51 | 236 / 124 | sim (107 edições, 5725 jogos) | 5 | [bra-rn-1](bra-rn-1.md) |
 | Campeonato Paraibano | 104 (1919–2026) | 7844 | 2599 | 0 | 76 | 287 / 133 | sim (104 edições, 7779 jogos) | 5 | [bra-pb-1](bra-pb-1.md) |
-| Campeonato Maranhense | 105 (1918–2026) | 4599 | 3236 | 0 | 70 | 232 / 140 | não | 5 | [bra-ma-1](bra-ma-1.md) |
+| Campeonato Maranhense | 105 (1918–2026) | 4599 | 3236 | 0 | 70 | 236 / 136 | não | 5 | [bra-ma-1](bra-ma-1.md) |
 | Campeonato Sergipano | 103 (1918–2026) | 7183 | 3030 | 0 | 55 | 181 / 125 | não | 4 | [bra-se-1](bra-se-1.md) |
 | Campeonato Sul-Mato-Grossense | 48 (1979–2026) | 3520 | 2435 | 0 | 66 | 191 / 28 | não | 4 | [bra-ms-1](bra-ms-1.md) |
 | Campeonato Brasiliense | 71 (1959–2026) | 4103 | 3886 | 0 | 75 | 142 / 46 | não | 4 | [bra-df-1](bra-df-1.md) |

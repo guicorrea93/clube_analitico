@@ -74,10 +74,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1974 | RSSSF | 6 | 38 (0) | 75 | 0 | 4 / 1 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 | RSSSF | 7 | 42 (0) | 86 | 0 | 4 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1976 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1977 | RSSSF | 8 | 96 (0) | 176 | 0 | 7 / 4 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1977 | RSSSF | 8 | 96 (0) | 176 | 0 | 10 / 1 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF | 8 | 76 (0) | 138 | 0 | 3 / 1 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1979 | RSSSF | 6 | 37 (0) | 108 | 0 | 7 / 2 | Maranhão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1980 | RSSSF | 10 | 89 (0) | 210 | 4 | 13 / 1 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1980 | RSSSF | 10 | 89 (0) | 210 | 4 | 14 / 0 | Sampaio Corrêa | RSSSF (classificação geral publicada) |
 | 1981 | RSSSF | 9 | 117 (0) | 257 | 0 | 9 / 4 | Moto Club | RSSSF (classificação geral publicada) |
 | 1982 | RSSSF | 10 | 101 (0) | 305 | 0 | 17 / 1 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1983 | RSSSF | 10 | 102 (0) | 287 | 2 | 11 / 5 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -443,26 +443,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1977
 
-- tabela publicada x jogos — 2º Turno / Grupo A: Moto Club tabela [3, 1, 2, 0, 2, 1] jogos [4, 1, 3, 0, 2, 1] — a tabela conta 3 jogos e as fontes trazem 4
-- tabela publicada x jogos — 2º Turno / Grupo A: Sampaio Corrêa tabela [3, 1, 2, 0, 1, 0] jogos [4, 1, 3, 0, 1, 0] — a tabela conta 3 jogos e as fontes trazem 4
-- tabela publicada x jogos — 4º Turno / -: Moto Club tabela [7, 3, 3, 1, 13, 5] jogos [29, 13, 12, 4, 47, 14] — a tabela conta 7 jogos e as fontes trazem 29
-- tabela publicada x jogos — 4º Turno / -: Ferroviário-MA tabela [7, 3, 3, 1, 9, 3] jogos [24, 6, 9, 9, 17, 15] — a tabela conta 7 jogos e as fontes trazem 24
-- tabela publicada x jogos — 4º Turno / -: Maranhão tabela [7, 3, 3, 1, 5, 2] jogos [25, 10, 11, 4, 29, 14] — a tabela conta 7 jogos e as fontes trazem 25
-- tabela publicada x jogos — 4º Turno / -: Sampaio Corrêa tabela [7, 2, 4, 1, 6, 2] jogos [26, 11, 12, 3, 28, 13] — a tabela conta 7 jogos e as fontes trazem 26
-- tabela publicada x jogos — 4º Turno / -: Vitória do Mar tabela [7, 3, 2, 2, 6, 7] jogos [19, 5, 6, 8, 11, 21] — a tabela conta 7 jogos e as fontes trazem 19
-- tabela publicada x jogos — 4º Turno / -: Bacabal tabela [6, 1, 3, 2, 4, 6] jogos [24, 11, 7, 6, 26, 21] — a tabela conta 6 jogos e as fontes trazem 24
-- tabela publicada x jogos — 4º Turno / -: Tupan tabela [6, 1, 2, 3, 3, 8] jogos [17, 3, 4, 10, 7, 25] — a tabela conta 6 jogos e as fontes trazem 17
-- tabela publicada x jogos — 4º Turno / -: São José (São Luís) tabela [7, 0, 2, 5, 2, 15] jogos [24, 2, 5, 17, 11, 53] — a tabela conta 7 jogos e as fontes trazem 24
-- tabela publicada x jogos — 4º Turno / -: Moto Club tabela [19, 9, 9, 1, 33, 10] jogos [24, 10, 11, 3, 35, 12] — a tabela conta 19 jogos e as fontes trazem 24
-- tabela publicada x jogos — 4º Turno / -: Sampaio Corrêa tabela [19, 8, 10, 1, 25, 11] jogos [21, 9, 11, 1, 26, 11] — a tabela conta 19 jogos e as fontes trazem 21
-- tabela publicada x jogos — 4º Turno / -: Maranhão tabela [19, 8, 8, 3, 22, 11] jogos [20, 8, 9, 3, 22, 11] — a tabela conta 19 jogos e as fontes trazem 20
-- tabela publicada x jogos — 4º Turno / -: Bacabal tabela [17, 8, 5, 4, 22, 13] jogos [19, 9, 5, 5, 23, 15] — a tabela conta 17 jogos e as fontes trazem 19
-- tabela publicada x jogos — 4º Turno / -: Moto Club tabela [5, 3, 1, 1, 12, 2] jogos [29, 13, 12, 4, 47, 14] — a tabela conta 5 jogos e as fontes trazem 29
-- tabela publicada x jogos — 4º Turno / -: Bacabal tabela [5, 2, 2, 1, 3, 6] jogos [24, 11, 7, 6, 26, 21] — a tabela conta 5 jogos e as fontes trazem 24
-- tabela publicada x jogos — 4º Turno / -: Maranhão tabela [5, 2, 2, 1, 7, 3] jogos [25, 10, 11, 4, 29, 14] — a tabela conta 5 jogos e as fontes trazem 25
-- tabela publicada x jogos — 4º Turno / -: Sampaio Corrêa tabela [5, 2, 1, 2, 2, 2] jogos [26, 11, 12, 3, 28, 13] — a tabela conta 5 jogos e as fontes trazem 26
-- tabela publicada x jogos — 4º Turno / -: Ferroviário-MA tabela [5, 2, 1, 2, 4, 4] jogos [24, 6, 9, 9, 17, 15] — a tabela conta 5 jogos e as fontes trazem 24
-- tabela publicada x jogos — 4º Turno / -: São José (São Luís) tabela [5, 0, 1, 4, 0, 11] jogos [24, 2, 5, 17, 11, 53] — a tabela conta 5 jogos e as fontes trazem 24
+- tabela publicada x jogos — Combined Table - all stages / -: Moto Club tabela [19, 9, 9, 1, 33, 10] jogos [24, 10, 11, 3, 35, 12] — a tabela conta 19 jogos e as fontes trazem 24
+- tabela publicada x jogos — Combined Table - all stages / -: Sampaio Corrêa tabela [19, 8, 10, 1, 25, 11] jogos [21, 9, 11, 1, 26, 11] — a tabela conta 19 jogos e as fontes trazem 21
+- tabela publicada x jogos — Combined Table - all stages / -: Maranhão tabela [19, 8, 8, 3, 22, 11] jogos [20, 8, 9, 3, 22, 11] — a tabela conta 19 jogos e as fontes trazem 20
+- tabela publicada x jogos — Combined Table - all stages / -: Bacabal tabela [17, 8, 5, 4, 22, 13] jogos [19, 9, 5, 5, 23, 15] — a tabela conta 17 jogos e as fontes trazem 19
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vitória do Mar
 - Vitória do Mar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória do Mar)
 - vice pela Wikipédia: Bacabal (Wikipédia e Futebol Nacional (Bacabal); o 2º da tabela é o Sampaio Corrêa)
@@ -492,8 +476,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1980
 
-- tabela publicada x jogos — 3º Turno - Final / -: Sampaio Corrêa tabela [2, 1, 1, 0, 2, 1] jogos [3, 2, 1, 0, 3, 1] — a tabela conta 2 jogos e as fontes trazem 3
-- tabela publicada x jogos — 3º Turno - Final / -: Moto Club tabela [2, 0, 1, 1, 1, 2] jogos [3, 0, 1, 2, 1, 3] — a tabela conta 2 jogos e as fontes trazem 3
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ajax
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Expressinho
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vitória do Mar

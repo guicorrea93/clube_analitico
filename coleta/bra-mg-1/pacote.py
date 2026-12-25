@@ -139,6 +139,8 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
             vice_id = next((f["clube"] for f in final if nome(f["clube"]) == manual[0]), None)
         if not campeao or str(ano) in SEM_VICE:
             vice_id = None
+        if str(ano) in CAMPEOES_DIVIDIDOS and not manual:   # título dividido: ninguém "vice" (D-07; RC5-005/006, BRSE1-003)
+            vice_id = None
         for f in final:
             c = f["clube"]
             sit = ("campeao" if c == campeao or (campeao and nome(c) in divididos) else "acesso" if nome(c) in subiram

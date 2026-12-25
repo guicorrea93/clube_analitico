@@ -723,6 +723,10 @@ def fase_do_ogol(o: dict, partidas: list[Partida]) -> tuple[str, str]:
                     return f.replace(" - Semifinal", " - Final"), g
     if o.get("fase") in ("1/16", "1/8", "QF", "SF", "F"):
         return OGOL_FASE[o["fase"]], ""
+    # hexagonal, quadrangular ou triangular que a página não traz: a fase depois da 1ª, não a 1ª fase em que os dois clubes
+    # já tinham se cruzado (SE 2018: a página só tem a 1ª fase; BRSE1-008, revisão de 23/12, item 7)
+    if o.get("fase") in ("HXF", "QDF", "TRF") and d:
+        return "Segunda fase", ""
     juntos = []
     for (f, g), ps in grupos.items():
         cl = {x for p in ps for x in (p.mandante, p.visitante)}
@@ -1106,6 +1110,11 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
     def aj(c, fases):   # punições e bônus das fases dadas (punicoes.das_tabelas)
         return sum(d for (f, k), d in ajustes_fase.items() if k == c and f in fases)
     def pts_nivel(c):
+        # ... só quando há fase de liga a partir da 1ª: sem ela, seriam os pontos do mata-mata, e quem cai na mesma fase fica
+        # pela campanha toda (D-02 A; MS 2000 e 2011: a "Fase classificatória" é a 1ª fase de todos e depois só há mata-mata,
+        # e o Paranaibense, 25 pontos, ficava à frente do Corinthians, 26; RC5-014, BRMS1-002)
+        if not any(ordem_fase[f] >= 1 for f in fases_liga):
+            return 0
         x = camp_nivel.get(c)
         return pv * x[1] + x[2] + aj(c, {f for f, o in ordem_fase.items() if o >= 1}) if x else 0
     # pontos da última fase que o clube jogou (a de alcance igual ao dele): a tabela da fase final ordena quem chegou a ela

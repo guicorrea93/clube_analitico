@@ -158,7 +158,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2020: pontos corridos
 - 2021 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (33); Final (29); 1º Turno (26); 2º Turno (26); Fase final (18); Segunda fase (17); Fase regional (16); Semifinal (12); 2º Turno - Segunda fase (12); 2º Turno - Final (11); 1º Turno - Segunda fase (10); 1º Turno - Final (8); 3º Turno (7); 2º Turno - Fase final (7); Terceira fase (5); Fase única (4); 4º Turno (4); 2º Turno - Desempate (4); 1º Turno - Fase final (4); Quartas de final (4); 1º Turno - Desempate (3); 1º Turno - Semifinal (2); 3º Turno - Segunda fase (2); 4º Turno - Semifinal (2); 4º Turno - Final (2); 3º Turno - Desempate (2); 2º Turno - Semifinal (2); Disputa do 3º lugar (2); Torneio de rebaixamento (2); 4º Turno - Segunda fase (1); 4º Turno - Desempate (1); 3º Turno - Final (1); Desempate do vice (1).
+**Fases que aparecem** (número de temporadas): Primeira fase (33); Final (29); 1º Turno (26); 2º Turno (26); Segunda fase (19); Fase final (18); Fase regional (16); Semifinal (12); 2º Turno - Segunda fase (12); 2º Turno - Final (11); 1º Turno - Segunda fase (10); 1º Turno - Final (8); 3º Turno (7); 2º Turno - Fase final (7); Terceira fase (5); Fase única (4); 4º Turno (4); 2º Turno - Desempate (4); 1º Turno - Fase final (4); Quartas de final (4); 1º Turno - Desempate (3); 1º Turno - Semifinal (2); 3º Turno - Segunda fase (2); 4º Turno - Semifinal (2); 4º Turno - Final (2); 3º Turno - Desempate (2); 2º Turno - Semifinal (2); Disputa do 3º lugar (2); Torneio de rebaixamento (2); 4º Turno - Segunda fase (1); 4º Turno - Desempate (1); 3º Turno - Final (1); Desempate do vice (1).
 
 **Observações das edições:**
 
