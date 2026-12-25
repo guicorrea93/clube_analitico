@@ -9,7 +9,8 @@
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
-"formato": "fase regional (4 regiões) e fase final (2 grupos de 4, semifinais e final)"
+"formato": "fase regional (4 regiões) e fase final (2 grupos de 4, semifinais e final)",
+"autores": ""
 },
 {
 "temporada": "1971/72",
@@ -20,7 +21,8 @@
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
-"formato": "fase regional (4 regiões com grupos e mata-mata) e fase final de 8 em pontos corridos"
+"formato": "fase regional (4 regiões com grupos e mata-mata) e fase final de 8 em pontos corridos",
+"autores": ""
 },
 {
 "temporada": "1973/74",
@@ -30,7 +32,8 @@
 ],
 "conf": {},
 "fonte_jogos": "nenhuma",
-"formato": "pontos corridos, 12 clubes (sem jogos: só a tabela final)"
+"formato": "pontos corridos, 12 clubes (sem jogos: só a tabela final)",
+"autores": ""
 },
 {
 "temporada": "1974/75",
@@ -38,7 +41,8 @@
 "obs": [],
 "conf": {},
 "fonte_jogos": "nenhuma",
-"formato": "pontos corridos, 12 clubes (sem jogos: só a tabela final)"
+"formato": "pontos corridos, 12 clubes (sem jogos: só a tabela final)",
+"autores": ""
 },
 {
 "temporada": "1975/76",
@@ -48,7 +52,8 @@
 ],
 "conf": {},
 "fonte_jogos": "nenhuma",
-"formato": "pontos corridos, 16 clubes (sem jogos: só a tabela final)"
+"formato": "pontos corridos, 16 clubes (sem jogos: só a tabela final)",
+"autores": ""
 },
 {
 "temporada": "1976/77",
@@ -56,7 +61,8 @@
 "obs": [],
 "conf": {},
 "fonte_jogos": "nenhuma",
-"formato": "pontos corridos, 16 clubes (sem jogos: só a tabela final)"
+"formato": "pontos corridos, 16 clubes (sem jogos: só a tabela final)",
+"autores": ""
 },
 {
 "temporada": "1977/78",
@@ -64,7 +70,8 @@
 "obs": [],
 "conf": {},
 "fonte_jogos": "nenhuma",
-"formato": "pontos corridos, 16 clubes (sem jogos: só a tabela final)"
+"formato": "pontos corridos, 16 clubes (sem jogos: só a tabela final)",
+"autores": ""
 },
 {
 "temporada": "1978/79",
@@ -74,7 +81,8 @@
 ],
 "conf": {},
 "fonte_jogos": "nenhuma",
-"formato": "pontos corridos, 16 clubes (sem jogos: só a tabela na parada)"
+"formato": "pontos corridos, 16 clubes (sem jogos: só a tabela na parada)",
+"autores": ""
 },
 {
 "temporada": "1989/90",
@@ -85,7 +93,8 @@
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
-"formato": "dois grupos, semifinais e final"
+"formato": "dois grupos, semifinais e final",
+"autores": ""
 },
 {
 "temporada": "1991/92",
@@ -93,20 +102,22 @@
 "obs": [],
 "conf": {},
 "fonte_jogos": "nenhuma",
-"formato": "pontos corridos, 12 clubes (sem jogos: só a tabela final)"
+"formato": "pontos corridos, 12 clubes (sem jogos: só a tabela final)",
+"autores": ""
 },
 {
 "temporada": "1992/93",
 "difs": [],
 "obs": [
-"2 grupos de 8, semifinais e final; a semifinal Pas Tehran x Tractor (Pas classificado no agregado) não tem placares na RSSSF e fica de fora; final 1-1 com o Pas nos pênaltis",
+"2 grupos de 8, semifinais e final; semifinal Persepolis x Keshavarz em jogo único e Pas Tehran x Tractor em ida e volta (a RSSSF não tem os placares: 1-0 e 1-1 pelas Wikipédias en e fa); final 1-1 com o Pas nos pênaltis (5-3 pelas Wikipédias en e fa)",
 "classificação: campeão, vice e semifinalistas pelo mata-mata, os demais pela posição no grupo e pelos pontos; os números são os da fase de grupos",
 "Vahdat Sari: +1 ponto(s) na tabela da RSSSF (punição ou bônus)",
 "Aboomoslem: -2 ponto(s) na tabela da RSSSF (punição ou bônus)"
 ],
 "conf": {},
-"fonte_jogos": "RSSSF",
-"formato": "dois grupos, semifinais e final"
+"fonte_jogos": "RSSSF e Wikipédia (en e fa)",
+"formato": "dois grupos, semifinais e final",
+"autores": ""
 },
 {
 "temporada": "1993/94",
@@ -116,18 +127,20 @@
 ],
 "conf": {},
 "fonte_jogos": "nenhuma",
-"formato": "pontos corridos, 14 clubes (sem jogos: só a tabela final)"
+"formato": "pontos corridos, 14 clubes (sem jogos: só a tabela final)",
+"autores": ""
 },
 {
 "temporada": "1994/95",
 "difs": [],
 "obs": [
-"2 grupos de 12, semifinais de ida e volta e final; a semifinal Persepolis x Esteghlal (ida) foi abandonada em 2-2 aos 80' por invasão de campo e dada ao Esteghlal por 3-0; na tabela da RSSSF o Zob Ahan e o Nassaji não têm vitórias, empates e derrotas",
+"2 grupos de 12, semifinais de ida e volta e final; a semifinal Persepolis x Esteghlal (ida) foi abandonada em 2-2 aos 80' por invasão de campo e dada ao Esteghlal por 3-0; na tabela da RSSSF o Zob Ahan e o Nassaji não têm vitórias, empates e derrotas (as Wikipédias en e fa dão 6-11-5 ao Zob Ahan, que soma 23 pontos e não os 24 da RSSSF, e discordam no Nassaji: 5-6-11 na en, 3-9-10 na fa; ficam em branco)",
 "classificação: campeão, vice e semifinalistas pelo mata-mata, os demais pela posição no grupo e pelos pontos; os números são os da fase de grupos"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
-"formato": "dois grupos, semifinais e final"
+"formato": "dois grupos, semifinais e final",
+"autores": ""
 },
 {
 "temporada": "1995/96",
@@ -135,7 +148,8 @@
 "obs": [],
 "conf": {},
 "fonte_jogos": "nenhuma",
-"formato": "pontos corridos, 16 clubes (sem jogos: só a tabela final)"
+"formato": "pontos corridos, 16 clubes (sem jogos: só a tabela final)",
+"autores": ""
 },
 {
 "temporada": "1996/97",
@@ -143,7 +157,8 @@
 "obs": [],
 "conf": {},
 "fonte_jogos": "nenhuma",
-"formato": "pontos corridos, 16 clubes (sem jogos: só a tabela final)"
+"formato": "pontos corridos, 16 clubes (sem jogos: só a tabela final)",
+"autores": ""
 },
 {
 "temporada": "1997/98",
@@ -151,7 +166,8 @@
 "obs": [],
 "conf": {},
 "fonte_jogos": "nenhuma",
-"formato": "pontos corridos, 15 clubes (sem jogos: só a tabela final)"
+"formato": "pontos corridos, 15 clubes (sem jogos: só a tabela final)",
+"autores": ""
 },
 {
 "temporada": "1998/99",
@@ -165,11 +181,12 @@
 ],
 "obs": [
 "a RSSSF traz a tabela oficial e outra calculada dos resultados conhecidos (5 clubes marcados com diferença); fica a oficial",
-"A RSSSF publica a tabela oficial e avisa que ela não fecha com os resultados (\"* indicates discrepancy with results\"): Persepolis, Pas Tehran, Aboomoslem, Tractor, Zob Ahan e Malavan diferem por 1 a 3 gols. Fica a oficial na classificação; os jogos são os da página."
+"A RSSSF publica a tabela oficial e avisa que ela não fecha com os resultados (\"* indicates discrepancy with results\"): Persepolis, Pas Tehran, Aboomoslem, Tractor, Zob Ahan e Malavan diferem por 1 a 3 gols. Fica a oficial na classificação; os jogos são os da página. A tabela de resultados da Wikipédia en (240 jogos) dá os mesmos placares da RSSSF (só 2 com o mando trocado, ver MANDO_RSSSF): a diferença é da tabela oficial (pendência de fonte 2, 25/12/2026)."
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
-"formato": "pontos corridos, 16 clubes"
+"formato": "pontos corridos, 16 clubes",
+"autores": ""
 },
 {
 "temporada": "1999/00",
@@ -177,7 +194,8 @@
 "obs": [],
 "conf": {},
 "fonte_jogos": "RSSSF",
-"formato": "pontos corridos, 14 clubes"
+"formato": "pontos corridos, 14 clubes",
+"autores": ""
 },
 {
 "temporada": "2000/01",
@@ -185,7 +203,8 @@
 "obs": [],
 "conf": {},
 "fonte_jogos": "RSSSF",
-"formato": "pontos corridos, 12 clubes"
+"formato": "pontos corridos, 12 clubes",
+"autores": ""
 },
 {
 "temporada": "2001/02",
@@ -193,7 +212,8 @@
 "obs": [],
 "conf": {},
 "fonte_jogos": "RSSSF",
-"formato": "pontos corridos, 14 clubes"
+"formato": "pontos corridos, 14 clubes",
+"autores": ""
 },
 {
 "temporada": "2002/03",
@@ -201,7 +221,8 @@
 "obs": [],
 "conf": {},
 "fonte_jogos": "RSSSF",
-"formato": "pontos corridos, 14 clubes"
+"formato": "pontos corridos, 14 clubes",
+"autores": ""
 },
 {
 "temporada": "2003/04",
@@ -209,7 +230,8 @@
 "obs": [],
 "conf": {},
 "fonte_jogos": "RSSSF",
-"formato": "pontos corridos, 14 clubes"
+"formato": "pontos corridos, 14 clubes",
+"autores": ""
 },
 {
 "temporada": "2004/05",
@@ -217,7 +239,8 @@
 "obs": [],
 "conf": {},
 "fonte_jogos": "RSSSF",
-"formato": "pontos corridos, 16 clubes"
+"formato": "pontos corridos, 16 clubes",
+"autores": ""
 },
 {
 "temporada": "2005/06",
@@ -237,7 +260,8 @@
 ]
 },
 "fonte_jogos": "RSSSF",
-"formato": "pontos corridos, 16 clubes"
+"formato": "pontos corridos, 16 clubes",
+"autores": ""
 },
 {
 "temporada": "2006/07",
@@ -253,7 +277,8 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 16 clubes"
+"formato": "pontos corridos, 16 clubes",
+"autores": "fichas do transfermarkt, 210 de 211 jogos com gol (as outras fichas não têm os gols ou não somam o placar)"
 },
 {
 "temporada": "2007/08",
@@ -270,7 +295,8 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 18 clubes"
+"formato": "pontos corridos, 18 clubes",
+"autores": "fichas do transfermarkt, 271 de 271 jogos com gol (as outras fichas não têm os gols ou não somam o placar)"
 },
 {
 "temporada": "2008/09",
@@ -290,7 +316,8 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 18 clubes"
+"formato": "pontos corridos, 18 clubes",
+"autores": "fichas do transfermarkt, 285 de 286 jogos com gol (as outras fichas não têm os gols ou não somam o placar)"
 },
 {
 "temporada": "2009/10",
@@ -306,7 +333,8 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 18 clubes"
+"formato": "pontos corridos, 18 clubes",
+"autores": "fichas do transfermarkt, 274 de 277 jogos com gol (as outras fichas não têm os gols ou não somam o placar)"
 },
 {
 "temporada": "2010/11",
@@ -315,12 +343,13 @@
 "tabela, Naft Tehran: RSSSF {'jogos': 34, 'vitorias': 7, 'empates': 15, 'derrotas': 12, 'gols_pro': 37, 'gols_contra': 44}, jogos {'jogos': 34, 'vitorias': 7, 'empates': 15, 'derrotas': 12, 'gols_pro': 38, 'gols_contra': 44}"
 ],
 "obs": [
-"Sem os jogos na RSSSF (só a tabela). Com o Shahrdari Tabriz 2-4 Paykan do transfermarkt (IRN1-005), sobram Zob Ahan (1 gol sofrido a mais) e Naft Tehran (1 gol marcado a mais); os dois jogos entre eles (2-0 e 1-2) e os demais jogos dos dois batem no ogol, no transfermarkt e na Wikipédia en: a diferença deve ser da tabela da RSSSF.",
+"Sem os jogos na RSSSF (só a tabela). Com o Shahrdari Tabriz 2-4 Paykan do transfermarkt (IRN1-005), sobram Zob Ahan (1 gol sofrido a mais) e Naft Tehran (1 gol marcado a mais); os dois jogos entre eles (2-0 e 1-2) e os demais jogos dos dois batem no ogol, no transfermarkt e nas Wikipédias en e fa (a tabela de resultados da fa bate com os 306 jogos do pacote); a tabela da Wikipédia en dá Zob Ahan 49-31 e Naft Tehran 38-44, como os jogos: o gol a mais ou a menos é da tabela da RSSSF, que fica na classificação (pendência de fonte 2, 25/12/2026).",
 "7 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)"
 ],
 "conf": {},
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 18 clubes"
+"formato": "pontos corridos, 18 clubes",
+"autores": "fichas do transfermarkt, 268 de 270 jogos com gol (as outras fichas não têm os gols ou não somam o placar)"
 },
 {
 "temporada": "2011/12",
@@ -329,11 +358,12 @@
 "tabela, Persepolis: RSSSF {'jogos': 34, 'vitorias': 10, 'empates': 12, 'derrotas': 12, 'gols_pro': 51, 'gols_contra': 53}, jogos {'jogos': 34, 'vitorias': 10, 'empates': 12, 'derrotas': 12, 'gols_pro': 50, 'gols_contra': 54}"
 ],
 "obs": [
-"Sem os jogos na RSSSF (só a tabela), os jogos do ogol deixam Damash Gilan e Persepolis com 1 gol de diferença (um placar entre os dois, ou com um terceiro, deve ter 1 gol trocado); sem outra fonte, ficam os do ogol."
+"Sem os jogos na RSSSF (só a tabela), os jogos deixam Damash Gilan e Persepolis com 1 gol de diferença da tabela da RSSSF. Os placares do ogol batem com os do transfermarkt e com as tabelas de resultados das Wikipédias en e fa (só o Rah Ahan 2-1 Shahrdari Tabriz sai 2-0 nas duas, e assim os dois clubes deixariam de fechar), e a tabela da Wikipédia en dá Damash Gilan 34-38 e Persepolis 50-54, como os jogos: o gol trocado é da tabela da RSSSF, que fica na classificação (pendência de fonte 2, 25/12/2026)."
 ],
 "conf": {},
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 18 clubes"
+"formato": "pontos corridos, 18 clubes",
+"autores": "fichas do transfermarkt, 263 de 264 jogos com gol (as outras fichas não têm os gols ou não somam o placar)"
 },
 {
 "temporada": "2012/13",
@@ -348,7 +378,8 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 18 clubes"
+"formato": "pontos corridos, 18 clubes",
+"autores": "fichas do ogol, 260 de 260 jogos com gol (as outras fichas não têm os gols ou não somam o placar)"
 },
 {
 "temporada": "2013/14",
@@ -369,7 +400,8 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 16 clubes"
+"formato": "pontos corridos, 16 clubes",
+"autores": "fichas do ogol, 196 de 197 jogos com gol (as outras fichas não têm os gols ou não somam o placar)"
 },
 {
 "temporada": "2014/15",
@@ -384,7 +416,8 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 16 clubes"
+"formato": "pontos corridos, 16 clubes",
+"autores": "fichas do ogol, 210 de 210 jogos com gol (as outras fichas não têm os gols ou não somam o placar)"
 },
 {
 "temporada": "2015/16",
@@ -399,7 +432,8 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 16 clubes"
+"formato": "pontos corridos, 16 clubes",
+"autores": "fichas do ogol, 209 de 209 jogos com gol (as outras fichas não têm os gols ou não somam o placar)"
 },
 {
 "temporada": "2016/17",
@@ -412,7 +446,8 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 16 clubes"
+"formato": "pontos corridos, 16 clubes",
+"autores": "fichas do ogol, 209 de 209 jogos com gol (as outras fichas não têm os gols ou não somam o placar)"
 },
 {
 "temporada": "2017/18",
@@ -428,7 +463,8 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 16 clubes"
+"formato": "pontos corridos, 16 clubes",
+"autores": "fichas do ogol, 210 de 210 jogos com gol (as outras fichas não têm os gols ou não somam o placar)"
 },
 {
 "temporada": "2018/19",
@@ -436,7 +472,8 @@
 "obs": [
 "Machine Sazi x Persepolis: placar da RSSSF (o ogol dá 0-3)",
 "40 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)",
-"Esteghlal Khuzestan: -6 ponto(s) na tabela da RSSSF (punição ou bônus)"
+"Esteghlal Khuzestan: -6 ponto(s) na tabela da RSSSF (punição ou bônus)",
+"sem artilheiro: a soma dos autores dá Kiros com 16 e a Wikipédia en dá Kiros e Pereira com 16 (faltam autores ou a grafia muda entre as fichas)"
 ],
 "conf": {
 "RSSSF": [
@@ -445,7 +482,8 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 16 clubes"
+"formato": "pontos corridos, 16 clubes",
+"autores": "fichas do ogol, 198 de 199 jogos com gol (as outras fichas não têm os gols ou não somam o placar)"
 },
 {
 "temporada": "2019/20",
@@ -460,7 +498,8 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 16 clubes"
+"formato": "pontos corridos, 16 clubes",
+"autores": "fichas do ogol, 197 de 198 jogos com gol (as outras fichas não têm os gols ou não somam o placar)"
 },
 {
 "temporada": "2020/21",
@@ -476,7 +515,8 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 16 clubes"
+"formato": "pontos corridos, 16 clubes",
+"autores": "fichas do ogol, 210 de 210 jogos com gol (as outras fichas não têm os gols ou não somam o placar)"
 },
 {
 "temporada": "2021/22",
@@ -493,7 +533,8 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 16 clubes"
+"formato": "pontos corridos, 16 clubes",
+"autores": "fichas do ogol, 187 de 194 jogos com gol (as outras fichas não têm os gols ou não somam o placar)"
 },
 {
 "temporada": "2022/23",
@@ -508,7 +549,8 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 16 clubes"
+"formato": "pontos corridos, 16 clubes",
+"autores": "fichas do ogol, 197 de 197 jogos com gol (as outras fichas não têm os gols ou não somam o placar)"
 },
 {
 "temporada": "2023/24",
@@ -521,7 +563,8 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 16 clubes"
+"formato": "pontos corridos, 16 clubes",
+"autores": "fichas do ogol, 215 de 215 jogos com gol (as outras fichas não têm os gols ou não somam o placar)"
 },
 {
 "temporada": "2024/25",
@@ -534,7 +577,8 @@
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 16 clubes"
+"formato": "pontos corridos, 16 clubes",
+"autores": "fichas do ogol, 206 de 206 jogos com gol (as outras fichas não têm os gols ou não somam o placar)"
 },
 {
 "temporada": "2025/26",
@@ -546,10 +590,12 @@
 "temporada abandonada pela guerra de 2026 (ataques americanos e israelenses; lista oficial: não concluída); jogos e tabela até a parada, sem campeão",
 "A tabela da RSSSF na parada conta o Chadormalou 5-1 Gol Gohar de campo (20/02/2026); o jogo foi dado por 0-3 ao Gol Gohar (transfermarkt e Wikipédia en, IRN1-003), e por isso os dois diferem da tabela. O Esteghlal x Malavan dado por 3-0 fecha com ela.",
 "22 jogos marcados para depois da parada (adiados no ogol) não foram jogados",
-"1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)"
+"1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)",
+"sem artilheiro: a soma dos autores dá Amirhossein Hosseinzadeh com 10 e a Wikipédia en dá Hosseinzadeh com 11 (faltam autores ou a grafia muda entre as fichas)"
 ],
 "conf": {},
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 16 clubes (jogos até a parada)"
+"formato": "pontos corridos, 16 clubes (jogos até a parada)",
+"autores": "fichas do ogol, 141 de 144 jogos com gol (as outras fichas não têm os gols ou não somam o placar)"
 }
 ]

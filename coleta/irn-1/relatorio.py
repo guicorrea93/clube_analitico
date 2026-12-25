@@ -38,6 +38,20 @@ de 2005/06 a 2025/26: `data/coleta/irn-1/ogol/` e `data/cache/ogol-irn-1/`); Wik
 1970/71, nomes da Qods League de 1989/90 e a identidade dos clubes, em `data/coleta/irn-1/wikipedia/`). A ESPN não tem
 a liga.
 
+**Fontes novas (pendências de fonte, 25/12/2026):** autores dos gols de 2006/07 em diante pelas fichas dos jogos: o
+transfermarkt de 2006/07 a 2011/12 (`baixar_fichas_tm.py`, cache em `data/cache/tm-ficha-irn-1/`) e o ogol de 2012/13
+em diante (`baixar_fichas_ogol.py`, cache em `data/cache/ogol-ficha-irn-1/`), com o transfermarkt onde a ficha do ogol
+falta ou não soma; só entra a ficha cuja lista de gols soma o placar do pacote, com o número certo de gols do mandante
+(`autores_fichas.py`; a grafia do mesmo jogador é unificada no clube e na temporada). O artilheiro só entra
+quando a soma bate com o da Wikipédia en (`explicacoes.ARTILHEIRO_EN`): 2018/19 e 2025/26 ficam sem. Wikipédias en e fa (cache em
+`data/cache/wikipedia-irn-1/`, `baixar_wikipedia.py`): a semifinal Pas Tehran x Tractor de 1992/93 (1-0 e 1-1), os
+pênaltis (5-3) e os autores da final de 1992/93; os autores do mata-mata de 1989/90 e a data da final (25/05/1990); o
+mando de 7 jogos de 1998/99, 1999/00 e 2003/04 que a RSSSF repete nos dois turnos (tabelas de resultados da en) e o
+do Rah Ahan x Shahrdari Tabriz de 2010/11 (fa e transfermarkt); as tabelas de resultados da fa (2010/11 e 2011/12) e da
+en (1998/99, 2010/11 e 2011/12), que confirmam os jogos: o gol de diferença nessas temporadas é da tabela da RSSSF. As
+matrizes de resultados da Wikipédia fa de 1974/75 a 1978/79 (jornal Ettela'at) foram conferidas e não fecham com a
+tabela (1 a 9 gols em vários clubes por temporada): ficaram de fora.
+
 **Clubes:** {n_cl}. Nome atual, na grafia mais comum (Esteghlal, Persepolis, Tractor, Shahr Khodro), com a cidade quando
 as fontes a usam para distinguir. Identidade (decisões do Guilherme, 02/12): Taj = Esteghlal; Persepolis = Piroozi; Pas
 Tehran ≠ Pas Hamedan (vaga vendida em 2007); Saba Battery (Tehran) ≠ Saba Qom (mudou de cidade em 2008); Esteghlal Ahvaz
@@ -53,7 +67,8 @@ a tabela da RSSSF (e o `awd` da RSSSF vale sobre o ogol); os jogos sem placar no
 tabela da RSSSF, com o campeão e o vice oficiais em cima; nos anos de grupos e mata-mata, o campeão, o vice e os
 semifinalistas pelo mata-mata e os demais pela posição no grupo (números da fase de grupos). Pontos por vitória tirados
 da tabela: 2 até 1994/95 e 3 de 1995/96 em diante; punições em `ajuste_pontos`. Rebaixado: o marcado na tabela da RSSSF.
-Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor (fora dos anos de grupos e mata-mata, em
+que só o mata-mata tem jogos).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (temporadas de pontos corridos com os jogos todos); os
 placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
@@ -96,6 +111,8 @@ def main() -> None:
             linhas.append(f"- {fonte}: {ok} placares iguais, {dif} diferentes.")
         if d["difs"]:
             linhas.append("- Diferenças: " + "; ".join(d["difs"]) + ".")
+        if d.get("autores"):
+            linhas.append(f"- Autores dos gols: {d['autores']}.")
         if t in arts:
             linhas.append("- Artilheiro: " + "; ".join(f"{a['jogador']} ({a['clube']}), {a['gols']}" for a in arts[t]) + ".")
         out += linhas + [""]

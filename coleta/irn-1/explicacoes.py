@@ -11,6 +11,16 @@
   mandante e visitante no ogol) -> {"mandante", "visitante", "gm", "gv", "data" (os que mudam), "motivo"}; sem campo a
   mudar, só a observação com a divergência.
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por ano em que a temporada termina.
+
+Pendências de fonte (25/12/2026), com as Wikipédias en e fa (data/cache/wikipedia-irn-1/, baixar_wikipedia.py):
+- MANDO_RSSSF: jogo da RSSSF com o mando trocado (o par aparece com o mesmo mandante nos dois turnos): chave (ano em que
+  a temporada termina, data, mandante e visitante na RSSSF) -> motivo. Troca o mando, o placar e os autores de lado.
+- JOGOS_EXTRA: jogos que a RSSSF não tem e que duas fontes dão, por ano: [{mandante, visitante, gm, gv, fase, perna,
+  fonte_id, motivo}].
+- PENALTIS: disputa de pênaltis que a RSSSF não dá: chave (ano, mandante, visitante, fase) -> {pm, pv, motivo}.
+- GOLS_EXTRA: autores dos gols que a RSSSF não tem, nos jogos do mata-mata: chave (ano, mandante, visitante, fase) ->
+  {"gols": [(lado "m"/"v", jogador, minuto, tipo)], "fonte", "motivo"}; só entra a lista que soma o placar.
+- DATA_EXTRA: data que a RSSSF não dá, de duas fontes: chave (ano, mandante, visitante, fase) -> {"data", "motivo"}.
 """
 from __future__ import annotations
 
@@ -70,23 +80,121 @@ for _d, _m, _v, _g, _h in (("2010-10-15", "Malavan", "Zob Ahan", 3, 0), ("2011-0
                            ("2011-03-04", "Saba Qom", "Steel Azin", 3, 1)):
     JOGO_CORRIGE[(2011, _d, _m, _v)] = {"mandante": _v, "visitante": _m, "gm": _g, "gv": _h,
                                         "motivo": _MANDO.format(m=_m, v=_v, m2=_v, v2=_m, g=_g, h=_h)}
-for _d, _m, _v in (("2010-10-14", "Rah Ahan", "Shahrdari Tabriz"), ("2011-03-31", "Shahrdari Tabriz", "Rah Ahan")):
-    JOGO_CORRIGE[(2011, _d, _m, _v)] = {
-        "motivo": "as fontes discordam neste par: o ogol dá Rah Ahan 3-1 Shahrdari Tabriz (14/10/2010) e Shahrdari Tabriz "
-                  "1-0 Rah Ahan (31/03/2011); o transfermarkt, os mesmos placares com o mando trocado; " + _WIKI_2011 +
-                  ", Shahrdari Tabriz 1-0 Rah Ahan e Rah Ahan 0-1 Shahrdari Tabriz. Ficam os do ogol (a tabela da RSSSF "
-                  "fecha com os placares dele) (IRN1-005)"}
+# pendência de fonte 2 (25/12/2026): a tabela de resultados da Wikipédia fa ("لیگ برتر فوتبال ایران ۹۰–۱۳۸۹", fb r, linha =
+# mandante) dá Shahrdari Tabriz 1-3 Rah Ahan e Rah Ahan 0-1 Shahrdari Tabriz, como o transfermarkt (os outros 304 jogos
+# dela batem com o pacote); o ogol tem o mando trocado nos dois jogos. Os placares de cada clube não mudam (a tabela da
+# RSSSF continua fechando)
+_RAH = ("o ogol dá {m} {g}-{h} {v} ({d}); o transfermarkt e a tabela de resultados da Wikipédia fa (2010/11) dão {v} {h}-{g} "
+        "{m}, com o mando trocado{en}. Fica o mando do transfermarkt e da Wikipédia fa, com os placares de cada clube iguais "
+        "(IRN1-005; pendência de fonte 2)")
+for _d, _m, _v, _g, _h, _en in (("2010-10-14", "Rah Ahan", "Shahrdari Tabriz", 3, 1,
+                                 "; a Wikipédia en dá Shahrdari Tabriz 1-0 Rah Ahan, que não fecha com a tabela"),
+                                ("2011-03-31", "Shahrdari Tabriz", "Rah Ahan", 1, 0, " (a Wikipédia en também)")):
+    JOGO_CORRIGE[(2011, _d, _m, _v)] = {"mandante": _v, "visitante": _m, "gm": _h, "gv": _g,
+                                        "motivo": _RAH.format(m=_m, v=_v, g=_g, h=_h, d=_d, en=_en)}
 
 TABELA_RSSSF = {
     1999: "A RSSSF publica a tabela oficial e avisa que ela não fecha com os resultados (\"* indicates discrepancy with "
           "results\"): Persepolis, Pas Tehran, Aboomoslem, Tractor, Zob Ahan e Malavan diferem por 1 a 3 gols. Fica a "
-          "oficial na classificação; os jogos são os da página.",
+          "oficial na classificação; os jogos são os da página. A tabela de resultados da Wikipédia en (240 jogos) dá os "
+          "mesmos placares da RSSSF (só 2 com o mando trocado, ver MANDO_RSSSF): a diferença é da tabela oficial "
+          "(pendência de fonte 2, 25/12/2026).",
     2011: "Sem os jogos na RSSSF (só a tabela). Com o Shahrdari Tabriz 2-4 Paykan do transfermarkt (IRN1-005), sobram Zob "
           "Ahan (1 gol sofrido a mais) e Naft Tehran (1 gol marcado a mais); os dois jogos entre eles (2-0 e 1-2) e os "
-          "demais jogos dos dois batem no ogol, no transfermarkt e na Wikipédia en: a diferença deve ser da tabela da RSSSF.",
-    2012: "Sem os jogos na RSSSF (só a tabela), os jogos do ogol deixam Damash Gilan e Persepolis com 1 gol de diferença "
-          "(um placar entre os dois, ou com um terceiro, deve ter 1 gol trocado); sem outra fonte, ficam os do ogol.",
+          "demais jogos dos dois batem no ogol, no transfermarkt e nas Wikipédias en e fa (a tabela de resultados da fa "
+          "bate com os 306 jogos do pacote); a tabela da Wikipédia en dá Zob Ahan 49-31 e Naft Tehran 38-44, como os jogos: "
+          "o gol a mais ou a menos é da tabela da RSSSF, que fica na classificação (pendência de fonte 2, 25/12/2026).",
+    2012: "Sem os jogos na RSSSF (só a tabela), os jogos deixam Damash Gilan e Persepolis com 1 gol de diferença da tabela "
+          "da RSSSF. Os placares do ogol batem com os do transfermarkt e com as tabelas de resultados das Wikipédias en e fa "
+          "(só o Rah Ahan 2-1 Shahrdari Tabriz sai 2-0 nas duas, e assim os dois clubes deixariam de fechar), e a tabela da "
+          "Wikipédia en dá Damash Gilan 34-38 e Persepolis 50-54, como os jogos: o gol trocado é da tabela da RSSSF, que "
+          "fica na classificação (pendência de fonte 2, 25/12/2026).",
     2026: "A tabela da RSSSF na parada conta o Chadormalou 5-1 Gol Gohar de campo (20/02/2026); o jogo foi dado por 0-3 ao "
           "Gol Gohar (transfermarkt e Wikipédia en, IRN1-003), e por isso os dois diferem da tabela. O Esteghlal x Malavan "
           "dado por 3-0 fecha com ela.",
+}
+
+# pendência de fonte 2 (25/12/2026): a RSSSF repete o mandante nos dois turnos destes pares; a tabela de resultados da
+# Wikipédia en da temporada (linha = mandante) dá o jogo com o outro mando e o mesmo placar, e o outro jogo do par bate com
+# a RSSSF. O placar de cada clube não muda (a tabela calculada fica igual). Num turno e returno o par não repete o
+# mandante; o calendário do transfermarkt (2001/02 e 2003/04) repete a RSSSF e não serve de 2ª fonte. O Paykan x Saipa de
+# 2001/02 (1-0 nos dois turnos, rodadas 2 e 15) fica como está: a en dá Saipa 0-1 Paykan, mas não diz qual dos dois é
+_MANDO = ("a RSSSF dá {m} x {v} nos dois turnos; a tabela de resultados da Wikipédia en ({p}) dá {v} {gv}-{gm} {m} neste jogo "
+          "e o outro como a RSSSF: fica o mando da Wikipédia en, com o mesmo placar (pendência de fonte 2)")
+MANDO_RSSSF = {}
+for _fim, _d, _m, _v, _gm, _gv, _p in (
+        (1999, "1998-09-18", "Esteghlal", "Sanat Naft", 1, 1, "1998–99 Azadegan League"),
+        (1999, "1999-03-08", "Shahrdari Tabriz", "Pas Tehran", 0, 0, "1998–99 Azadegan League"),
+        (2000, "1999-10-29", "Saipa", "Bahman", 0, 1, "1999–2000 Azadegan League"),
+        (2000, "2000-02-13", "Esteghlal", "Saipa", 1, 0, "1999–2000 Azadegan League"),
+        (2004, "2004-01-22", "Fajr Sepasi", "Paykan", 0, 0, "2003–04 Iran Pro League"),
+        (2004, "2004-02-26", "Persepolis", "Pas Tehran", 3, 4, "2003–04 Iran Pro League"),
+        (2004, "2004-04-04", "Aboomoslem", "Bargh Shiraz", 0, 0, "2003–04 Iran Pro League")):
+    MANDO_RSSSF[(_fim, _d, _m, _v)] = _MANDO.format(m=_m, v=_v, gm=_gm, gv=_gv, p=_p)
+
+# pendência de fonte 1 (25/12/2026): a semifinal Pas Tehran x Tractor de 1992/93, que a RSSSF dá sem placares ("Paas on
+# agg"). A Wikipédia en ("1992–93 Azadegan League": PAS Tehran 2–1 Tractor Sazi no agregado, 1–0 e 1–1) e a fa ("لیگ
+# آزادگان ۱۳۷۱": پاس ۱ - تراکتورسازی ۰ "بازی رفت", تراکتورسازی ۱ - پاس ۱ "بازی برگشت") dão os dois jogos, com o mando;
+# sem data
+_SEMI_1993 = ("semifinal que a RSSSF dá sem placares (\"Paas on agg\"); placar e mando da Wikipédia en (1992–93 Azadegan "
+              "League, 2-1 no agregado) e da fa (لیگ آزادگان ۱۳۷۱: رفت e برگشت); sem data (pendência de fonte 1)")
+JOGOS_EXTRA = {
+    1993: [{"mandante": "Pas Tehran", "visitante": "Tractor", "gm": 1, "gv": 0, "fase": "Semifinais", "perna": 1,
+            "fonte_id": "wikipedia:en:1992–93_Azadegan_League", "motivo": _SEMI_1993},
+           {"mandante": "Tractor", "visitante": "Pas Tehran", "gm": 1, "gv": 1, "fase": "Semifinais", "perna": 2,
+            "fonte_id": "wikipedia:en:1992–93_Azadegan_League", "motivo": _SEMI_1993}],
+}
+
+PENALTIS = {
+    (1993, "Pas Tehran", "Persepolis", "Final"): {
+        "pm": 5, "pv": 3,
+        "motivo": "pênaltis da Wikipédia en (1992–93 Azadegan League: 1–1, 5–3 p) e da fa (لیگ آزادگان ۱۳۷۱: ۵ – ۳, com os "
+                  "cobradores); a RSSSF só diz \"Paas on pen\" (pendência de fonte 1)"},
+}
+
+# pendência de fonte 1 (25/12/2026): autores dos gols do mata-mata de 1989/90 (Wikipédia en "1989–90 Qods League" e fa
+# "جام قدس ۶۹–۱۳۶۸", que concordam; no Persepolis 6-1 Daraei a fa dá 6-2, com dois nomes num gol só do Daraei, e fica a en,
+# que fecha com o placar da RSSSF) e da final de 1992/93 (só a fa, que cita o livro de Sedaghat; a en não tem os autores)
+_EN_FA_1990 = "Wikipédia en (1989–90 Qods League) e fa (جام قدس ۶۹–۱۳۶۸), que concordam"
+GOLS_EXTRA = {
+    (1990, "Daraei", "Persepolis", "Semifinais"): {
+        "gols": [("v", "Farshad Pious", 70, "normal"), ("v", "Reza Abediyan", 87, "normal")], "fonte": "Wikipédia",
+        "motivo": _EN_FA_1990},
+    (1990, "Persepolis", "Daraei", "Semifinais"): {
+        "gols": [("m", "Karim Bavi", 16, "normal"), ("m", "Mojtaba Moharrami", 35, "normal"),
+                 ("m", "Farshad Pious", 41, "normal"), ("v", "Mostafa Emadi", 48, "penalti"),
+                 ("m", "Mohsen Ashouri", 64, "normal"), ("m", "Mojtaba Moharrami", 77, "penalti"),
+                 ("m", "Rahim Yosefi", 84, "normal")], "fonte": "Wikipédia",
+        "motivo": "Wikipédia en (1989–90 Qods League); a fa dá os mesmos 6 gols do Persepolis e 6-2 (dois nomes no gol do "
+                  "Daraei), que não fecha com o placar da RSSSF e da en"},
+    (1990, "Esteghlal", "Malavan", "Semifinais"): {
+        "gols": [("m", "Abbas Sorkhab", 2, "normal"), ("m", "Shahrokh Bayani", 23, "normal"),
+                 ("m", "Amir Hashemi Moghaddam", 38, "normal"), ("m", "Amir Hashemi Moghaddam", 54, "normal")],
+        "fonte": "Wikipédia", "motivo": _EN_FA_1990},
+    (1990, "Esteghlal", "Persepolis", "Final"): {
+        "gols": [("v", "Nader Mirahmadian", 8, "normal"), ("m", "Abbas Sorkhab", 47, "normal"),
+                 ("m", "Samad Marfavi", 74, "normal")], "fonte": "Wikipédia", "motivo": _EN_FA_1990},
+    (1993, "Pas Tehran", "Persepolis", "Final"): {
+        "gols": [("m", "Ali Asghar Modir Roosta", 40, "normal"), ("v", "Karim Bavi", 67, "normal")], "fonte": "Wikipédia",
+        "motivo": "Wikipédia fa (لیگ آزادگان ۱۳۷۱, do livro de Sedaghat); a en não tem os autores"},
+}
+
+DATA_EXTRA = {
+    (1990, "Esteghlal", "Persepolis", "Final"): {
+        "data": "1990-05-25",
+        "motivo": "data da final da Wikipédia en (25 May 1990) e da fa (۴ خرداد ۱۳۶۹ = 25/05/1990); a RSSSF não dá a data "
+                  "(pendência de fonte 1)"},
+}
+
+# pendência de fonte 3 (25/12/2026): o artilheiro da Wikipédia en de cada temporada (artigo da temporada, "Top
+# goalscorers"; data/cache/wikipedia-irn-1/), para conferir a soma dos autores das fichas: (gols, sobrenomes). O
+# artilheiro só entra no pacote quando a soma dá os mesmos gols e os mesmos jogadores
+ARTILHEIRO_EN = {
+    2007: (17, ("Olerum", "Rajabzadeh")), 2008: (18, ("Asghari", "Khalili")), 2009: (20, ("Borhani",)),
+    2010: (19, ("Mohammed",)), 2011: (24, ("Norouzi",)), 2012: (21, ("Ansarifard",)), 2013: (19, ("Rafkhaei",)),
+    2014: (14, ("Ansarifard",)), 2015: (20, ("Edinho",)), 2016: (16, ("Taremi",)), 2017: (18, ("Taremi",)),
+    2018: (19, ("Alipour",)), 2019: (16, ("Kiros", "Pereira")), 2020: (15, ("Diabaté",)), 2021: (20, ("Shahbazzadeh",)),
+    2022: (14, ("Mensah",)),   # a en escreve "Mensha"
+    2023: (13, ("Moghanlou",)), 2024: (16, ("Moghanlou",)), 2025: (14, ("Hosseinzadeh",)),
+    2026: (11, ("Hosseinzadeh",)),
 }

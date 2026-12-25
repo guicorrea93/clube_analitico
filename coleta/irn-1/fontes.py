@@ -8,6 +8,12 @@
   dos autores;
 - rsssf_tabelas(fim): as tabelas da página (uma por grupo ou fase), com a etapa;
 - ogol(fim): jogos do calendário do ogol (2005/06 em diante; só a fase de liga, R1, R2...; sem os jogos sem placar).
+
+Pendências de fonte (25/12/2026): os autores dos gols de 2006/07 em diante vêm das fichas dos jogos (autores_fichas.py:
+transfermarkt até 2011/12, ogol depois); o mando, os jogos, os pênaltis, os autores e a data que a RSSSF não tem e as
+Wikipédias en e fa dão estão em explicacoes.py (MANDO_RSSSF, JOGOS_EXTRA, PENALTIS, GOLS_EXTRA, DATA_EXTRA). As matrizes
+de resultados da Wikipédia fa de 1974/75 a 1978/79 (do jornal Ettela'at) foram conferidas e não fecham com a tabela da
+própria página nem com a da RSSSF: ficaram de fora (data/cache/wikipedia-irn-1/).
 """
 from __future__ import annotations
 
@@ -116,7 +122,7 @@ def ogol(fim: int) -> list[dict]:
         m, v = (OGOL_CORRIGE.get((fim, n), {}).get("clube") or _c(n, fim) for n in (o["mandante"], o["visitante"]))
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"],
                            o["data"], "ogol", f"ogol:{o['id']}", hora=o.get("hora"), rodada=o.get("rodada"),
-                           secao=o.get("fase")))
+                           secao=o.get("fase"), mandante_fonte=m))   # o mandante do ogol (autores_fichas.py)
     return saida
 
 

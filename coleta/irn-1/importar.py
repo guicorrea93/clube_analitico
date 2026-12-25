@@ -11,6 +11,11 @@
   da fase de grupos.
 - Classificação: a tabela da RSSSF, com o campeão e o vice da lista oficial em cima. Os números são os da tabela.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; RSSSF x ogol nos placares.
+- Pendências de fonte (25/12/2026): autores dos gols de 2006/07 em diante pelas fichas dos jogos (autores_fichas.py:
+  transfermarkt até 2011/12, ogol depois; só a ficha que soma o placar); pelas Wikipédias en e fa (explicacoes.py), o mando
+  de 7 jogos que a RSSSF repete (MANDO_RSSSF), a semifinal Pas Tehran x Tractor e os pênaltis da final de 1992/93
+  (JOGOS_EXTRA, PENALTIS), os autores do mata-mata de 1989/90 e da final de 1992/93 (GOLS_EXTRA) e a data da final de
+  1989/90 (DATA_EXTRA).
 
 Uso: python coleta/irn-1/importar.py [fim ...]   (fim = ano em que a temporada termina)
 """
@@ -26,12 +31,14 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
+import autores_fichas as AF  # noqa: E402
 import fontes as F  # noqa: E402
 sys.path.insert(0, str(AQUI.parent / "comum-asia"))
 import transfermarkt as TM  # noqa: E402
 from campeoes_wiki import lista  # noqa: E402
 from clubes_irn import CIDADE_POR_ANO, CLUBES, clube  # noqa: E402
-from explicacoes import AWD, JOGO_CORRIGE, TABELA_RSSSF  # noqa: E402
+from explicacoes import (AWD, DATA_EXTRA, GOLS_EXTRA, JOGO_CORRIGE, JOGOS_EXTRA, MANDO_RSSSF, PENALTIS,  # noqa: E402
+                         TABELA_RSSSF, ARTILHEIRO_EN)
 
 RAIZ = AQUI.parent.parent
 DADOS = RAIZ / "data" / "coleta" / "irn-1"
@@ -50,12 +57,14 @@ TEXTO_TEMPORADA = {
           "de cada região foram à fase final de 8 em turno e returno (só a tabela)",
     1979: "temporada abandonada pela revolução (lista oficial: não concluída); tabela na parada, sem os gols, e sem campeão",
     1990: "Qods League: 2 grupos de 11 em turno e returno, semifinais de ida e volta e final em jogo único",
-    1993: "2 grupos de 8, semifinais e final; a semifinal Pas Tehran x Tractor (Pas classificado no agregado) não tem "
-          "placares na RSSSF e fica de fora; final 1-1 com o Pas nos pênaltis",
+    1993: "2 grupos de 8, semifinais e final; semifinal Persepolis x Keshavarz em jogo único e Pas Tehran x Tractor em ida "
+          "e volta (a RSSSF não tem os placares: 1-0 e 1-1 pelas Wikipédias en e fa); final 1-1 com o Pas nos pênaltis "
+          "(5-3 pelas Wikipédias en e fa)",
     1994: "a RSSSF chama a temporada de \"Azadegan League 1993\"",
     1995: "2 grupos de 12, semifinais de ida e volta e final; a semifinal Persepolis x Esteghlal (ida) foi abandonada em 2-2 "
           "aos 80' por invasão de campo e dada ao Esteghlal por 3-0; na tabela da RSSSF o Zob Ahan e o Nassaji não têm "
-          "vitórias, empates e derrotas",
+          "vitórias, empates e derrotas (as Wikipédias en e fa dão 6-11-5 ao Zob Ahan, que soma 23 pontos e não os 24 da "
+          "RSSSF, e discordam no Nassaji: 5-6-11 na en, 3-9-10 na fa; ficam em branco)",
     1999: "a RSSSF traz a tabela oficial e outra calculada dos resultados conhecidos (5 clubes marcados com diferença); "
           "fica a oficial",
     2026: "temporada abandonada pela guerra de 2026 (ataques americanos e israelenses; lista oficial: não concluída); jogos "
@@ -135,7 +144,13 @@ def edicao(of: dict) -> dict:
     if fim in F.MATA_MATA:
         for j in rj:
             j["fase"], j["grupo"] = fase_do_jogo(fim, j)
-        liga, r["fonte_jogos"] = rj, "RSSSF"
+            p = PENALTIS.get((fim, j["mandante"], j["visitante"], j["fase"]))
+            if p and j["pm"] is None:
+                j["pm"], j["pv"] = p["pm"], p["pv"]
+                j["obs"].append(p["motivo"])
+        extra = [F._novo(x["mandante"], x["visitante"], x["gm"], x["gv"], None, "Wikipédia", x["fonte_id"], fase=x["fase"],
+                         perna=x["perna"], obs=[x["motivo"]]) for x in JOGOS_EXTRA.get(fim, [])]
+        liga, r["fonte_jogos"] = rj + extra, "RSSSF" + (" e Wikipédia (en e fa)" if extra else "")
     else:
         n = len(tabs[0]) if tabs else 0
         esperados = None if fim == 2026 else n * (n - 1)
@@ -165,6 +180,10 @@ def edicao(of: dict) -> dict:
     # correções com prova (explicacoes.py): jogo do ogol com placar, mando ou data errados e jogo decidido fora de campo
     # que o ogol dá com o placar de campo
     for j in liga:
+        m_r = MANDO_RSSSF.get((fim, j["data"], j["mandante"], j["visitante"])) if j["fonte"] == "RSSSF" else None
+        if m_r:   # mando trocado na RSSSF (pendência de fonte 2): os autores trocam de lado junto
+            j.update(mandante=j["visitante"], visitante=j["mandante"], gm=j["gv"], gv=j["gm"], lados_trocados=True)
+            j["obs"].append("corrigido: " + m_r)
         if j["fonte"] != "ogol":
             continue
         c = JOGO_CORRIGE.get((fim, j["data"], j["mandante"], j["visitante"]))
@@ -263,6 +282,30 @@ def edicao(of: dict) -> dict:
             j["gols"], txt = autores(j)
             if txt and not j["gols"]:
                 j["gols_texto"] = txt
+    # autores e data do mata-mata pelas Wikipédias (pendência de fonte 1): só a lista que soma o placar
+    for j in liga:
+        chave = (fim, j["mandante"], j["visitante"], j["fase"])
+        g = GOLS_EXTRA.get(chave)
+        if g and not j["gols"]:
+            lst = [{"clube": j["mandante"] if lado == "m" else j["visitante"], "jogador": nome, "minuto": mi, "acrescimo": None,
+                    "tipo": tipo, "fonte": g["fonte"]} for lado, nome, mi, tipo in g["gols"]]
+            if len(lst) == j["gm"] + j["gv"] and sum(1 for x in lst if x["clube"] == j["mandante"]) == j["gm"]:
+                j["gols"] = lst
+                j["obs"].append("autores dos gols: " + g["motivo"])
+        d = DATA_EXTRA.get(chave)
+        if d and not j["data"]:
+            j["data"] = d["data"]
+            j["obs"].append(d["motivo"])
+    # autores das fichas dos jogos (transfermarkt até 2011/12, ogol depois): só a ficha que soma o placar
+    r["autores"] = ""
+    if r["fonte_jogos"] == "ogol" and fim in AF.FONTE:
+        por_jogo = AF.gols(fim, liga)
+        for j in liga:
+            if id(j) in por_jogo and not j["gols"]:
+                j["gols"] = por_jogo[id(j)]
+        com_gol = [j for j in liga if j["gm"] is not None and j["gm"] + j["gv"]]
+        r["autores"] = (f"fichas do {AF.FONTE[fim]}, {sum(1 for j in com_gol if j['gols'])} de {len(com_gol)} jogos com gol "
+                        "(as outras fichas não têm os gols ou não somam o placar)")
     # conferência da tabela (temporadas de pontos corridos com os jogos todos)
     if tab0 and liga and pv and fim not in F.MATA_MATA and r["esperados"] and len(liga) >= r["esperados"]:
         calc = tabela(liga, pv)
@@ -290,7 +333,7 @@ def autores(j: dict) -> tuple[list[dict], str]:
     a = F.ler_rsssf.autores(j["autores"], j["gm"], j["gv"])
     if not a:
         return [], j["autores"].strip("[] ")
-    lados = (j["mandante"], j["visitante"])
+    lados = (j["visitante"], j["mandante"]) if j.get("lados_trocados") else (j["mandante"], j["visitante"])
     gols = [{"clube": lados[i], "jogador": re.sub(r"\s+", " ", nome).strip(" .,'"), "minuto": mi, "acrescimo": None,
              "tipo": tipo, "fonte": "RSSSF"} for i, lado in enumerate(a) for nome, mi, tipo in lado]
     if len(gols) != j["gm"] + j["gv"] or sum(1 for g in gols if g["clube"] == j["mandante"]) != j["gm"]:
@@ -380,7 +423,7 @@ def classificacao(fim: int, of: dict, tabs: list, ordem_final: list, liga: list,
         for c in perdedores:
             if c not in topo:
                 topo.append(c)
-        if fim == 1993:   # semifinal sem placares: o Tractor perdeu para o Pas Tehran
+        if fim == 1993:   # o Tractor perdeu a semifinal para o Pas Tehran (JOGOS_EXTRA; já vem dos jogos)
             topo += [c for c in ("Tractor",) if c not in topo]
         resto = sorted((x for x in linha.values() if x["clube"] not in topo),
                        key=lambda x: (x["pos"], -x["pontos"], -((x["gp"] or 0) - (x["gc"] or 0))))
@@ -475,7 +518,8 @@ def main() -> None:
                      "num_clubes": r["n"] or "", "pontos_vitoria": r["pv"] or "", "formato": r["formato"],
                      "campeao": of["campeao"] or "", "vice": of["vice"] or "",
                      "fontes": "lista de campeões (Wikipédia e RSSSF)" + (f"; jogos: {r['fonte_jogos']}" if r["jogos"] else "") +
-                               ("; tabela: RSSSF" if r["pub"] else ""),
+                               ("; tabela: RSSSF" if r["pub"] else "") +
+                               (f"; autores dos gols: fichas do {AF.FONTE[fim]}" if r.get("autores") else ""),
                      "observacao": "; ".join(([f"temporada {of['situacao']} (sem campeão)"] if of["situacao"] else []) + r["obs"])})
         for o, (f, tipo, serie, ng) in enumerate(r["fases"], 1):
             fa_l.append({"temporada": tp, "ordem": o, "fase": f, "tipo": tipo, "num_grupos": ng, "formato_serie": serie,
@@ -519,7 +563,7 @@ def main() -> None:
             pu_l.append(dict(p, temporada=tp))
             usados.add(p["clube"])
             nomes_fonte[p["clube"]]["rsssf"].add((p["nome_fonte"], fim))
-        if gols_ed and autores_ed >= 0.95 * gols_ed:
+        if gols_ed and autores_ed >= 0.95 * gols_ed and fim not in F.MATA_MATA:   # (só o mata-mata tem jogos nesses anos)
             por = defaultdict(Counter)
             for j in jogos:
                 for g in j["gols"]:
@@ -527,10 +571,20 @@ def main() -> None:
                         por[g["jogador"]][g["clube"]] += 1
             if por:
                 topo = max(sum(c.values()) for c in por.values())
-                for p_, c in por.items():
-                    if sum(c.values()) == topo:
-                        ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+                lideres = [p_ for p_, c in por.items() if sum(c.values()) == topo]
+                en = ARTILHEIRO_EN.get(fim)   # conferência com a Wikipédia en (pendência de fonte 3)
+                bate = en is None or (en[0] == topo and len(en[1]) == len(lideres) and all(
+                    any(sob.lower() in p_.lower() for p_ in lideres) for sob in en[1]))
+                if bate:
+                    for p_ in lideres:
+                        ar_l.append({"temporada": tp, "jogador": p_, "clube": por[p_].most_common(1)[0][0], "gols": topo,
+                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"
+                                              + ("; confere com a Wikipédia en" if en else "")})
+                else:
+                    nota = (f"sem artilheiro: a soma dos autores dá {', '.join(lideres)} com {topo} e a Wikipédia en dá "
+                            f"{' e '.join(en[1])} com {en[0]} (faltam autores ou a grafia muda entre as fichas)")
+                    r["obs"].append(nota)
+                    ed_l[-1]["observacao"] = "; ".join(o for o in (ed_l[-1]["observacao"], nota) if o)
         conferida = bool(r["pub"]) and bool(r["jogos"]) and fim not in F.MATA_MATA and bool(r["esperados"]) \
             and len(r["jogos"]) >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados"] or "") if r["jogos"] else "",
@@ -551,7 +605,7 @@ def main() -> None:
             por = defaultdict(set)
             for nm, a in s:
                 por[nm].add(a)
-            for nm, anos in sorted(por.items(), key=lambda x: min(x[1])):
+            for nm, anos in sorted(por.items(), key=lambda x: (min(x[1]), x[0])):   # o nome desempata
                 partes.append(f"{fonte}:{nm}:{min(anos) if min(anos) == max(anos) else f'{min(anos)}-{max(anos)}'}")
         cl_l.append({"clube": c, "regiao": provincia, "cidade": cidade, "pais": "IRN", "nomes_fonte": "|".join(partes)})
     (PACOTE / "competicao.json").write_text(json.dumps({
@@ -585,7 +639,7 @@ def main() -> None:
         print(r["of"]["temporada"], "|", r["fonte_jogos"], "| jogos", len(r["jogos"]), "esp", r["esperados"], "| pv", r["pv"],
               "| conf", r["conf"], "| difs", len(r["difs"]), r["difs"][:2], "|", "; ".join(r["obs"])[:90])
     json.dump([{"temporada": r["of"]["temporada"], "difs": r["difs"], "obs": r["obs"], "conf": r["conf"],
-                "fonte_jogos": r["fonte_jogos"], "formato": r["formato"]} for r in res],
+                "fonte_jogos": r["fonte_jogos"], "formato": r["formato"], "autores": r.get("autores", "")} for r in res],
               open(DADOS / "conferencia_detalhe.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
 
