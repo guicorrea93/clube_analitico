@@ -13,6 +13,13 @@
   da campanha toda; depois os outros pelos pontos. Os números somam a fase regular (tabela da RSSSF) e a fase final.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol
   nos placares; os placares que ficam contra a matriz de resultados da Wikipédia.
+- Pendências de fonte de 25/12/2026: 1984 entra com os jogos do ozfootball (a página repetia 3 blocos de jogo; sem as
+  cópias, a tabela fecha com a da RSSSF; ozfootball.jogos). De 1996/97 a 2003/04, os autores e o público dos jogos da
+  RSSSF pelas páginas das rodadas e da fase final do ozfootball (gols_rodadas_oz). Na A-League, o transfermarkt (baixar_tm.py: autores dos gols
+  e público; dados_tm) e a ESPN (baixar_espn.py: estádio, cartões, hora e o que o transfermarkt não deu; dados_espn), só
+  no jogo com o mesmo placar; o artilheiro da A-League quando a soma dos gols com autor é a do infobox da Wikipédia en
+  (artilheiros_aleague, D-75). D-228 (25/12/2026): o jogo da rodada de vários dias sem o dia em nenhuma fonte fica com a
+  data vazia e "data entre X e Y" na observação (ozfootball._jogos_9495, rodadas_oz; o 1º dia fica só por dentro).
 
 Uso: python coleta/aus-1/importar.py [temporada ...]   (ex.: 1977 2005/06)
 """
@@ -23,6 +30,7 @@ import datetime as dt
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
@@ -35,7 +43,7 @@ import ozfootball  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_aus import CLUBES, clube  # noqa: E402
 from explicacoes import (AJUSTE_MOTIVO, ARTILHEIROS, AWD, AWD_FONTE, DATA_OGOL_FICA, FASE_SEM_TITULO, JOGO_CORRIGE,  # noqa: E402
-                         NOTA_DATAS, REBAIXADOS, RSSSF_CORRIGE, SAIDAS, TABELA_RSSSF)
+                         NOTA_DATAS, NOTA_MATRIZ, REBAIXADOS, RSSSF_CORRIGE, SAIDAS, TABELA_RSSSF)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -78,7 +86,7 @@ OZ_JOGOS = {"1984", "1985", "1986", "1987", "1988", "1989", "1989/90", "1990/91"
             "1995/96"}
 OZ_FINAIS = {"1986", "1989/90", "1990/91"}
 # rodadas do ozfootball (datas e mandos dos jogos da RSSSF; AUS1-004, AUS1-031, AUS1-032)
-OZ_RODADAS = {"1996/97", "1997/98", "1998/99", "1999/00", "2000/01", "2001/02"}
+OZ_RODADAS = {"1996/97", "1997/98", "1998/99", "1999/00", "2000/01", "2001/02", "2002/03", "2003/04"}   # 2002/03 e 2003/04: só os autores e o público (25/12/2026)
 MANDO_OZ = {"1998/99", "2000/01", "2001/02"}   # temporadas em turno e returno em que o par repetido é erro de mando
 AVISO_OZ = ("jogos da fase regular do ozfootball (arquivo de John Punshon e Greg Stock; D-124): a tabela refeita deles fecha "
             "com a da RSSSF")
@@ -106,6 +114,244 @@ def hora_local(j: dict, tp: str) -> str | None:
         return None
     try:
         hh, mm = map(int, j["hora"].split(":"))
+        u = dt.datetime.fromisoformat(j["data_ogol"]).replace(hour=hh, minute=mm, tzinfo=SP).astimezone(ZoneInfo(zona))
+    except ValueError:
+        return None
+    return u.strftime("%H:%M") if u.date().isoformat() == j["data"] else None
+
+
+TM = DADOS / "transfermarkt"
+TM_TIPO = {"Goal": "normal", "Penalty goal": "penalti", "Penalty": "penalti", "Own-goal": "contra", "Own goal": "contra"}
+
+
+def dados_tm(tp: str, liga: list[dict], r: dict) -> None:
+    """Autores dos gols e público das rodadas e da fase final do transfermarkt (baixar_tm.py; pendências de fonte de
+    25/12/2026), de 2005/06 em diante. Os nomes do transfermarkt vão para os do pacote por votos (mesmo placar com até 1
+    dia de diferença; vale com 3 votos ou mais). Cada jogo do pacote casa com o do transfermarkt do mesmo mandante e
+    visitante com a data mais perto (até 1 dia). Os autores só entram quando o placar é o do pacote e os gols contam o
+    placar passo a passo ("1:0", "1:1"...: o lado do gol vem do placar, também no gol contra) até o placar final; o
+    público, quando o pacote não tem. A data, o mando e o placar do pacote não mudam: o transfermarkt só confere."""
+    arq = TM / f"rodadas_{tp[:4]}.json"
+    if "/" not in tp or not arq.exists():
+        return
+    tm = json.loads(arq.read_text(encoding="utf-8"))
+    perto = lambda a, b: bool(a and b) and abs((date.fromisoformat(a) - date.fromisoformat(b)).days) <= 1
+    votos = defaultdict(Counter)
+    for t in tm:
+        for j in liga:
+            if (t["gm"], t["gv"]) == (j["gm"], j["gv"]) and perto(t["data"], j["data"]):
+                votos[t["m"]][j["mandante"]] += 1
+                votos[t["v"]][j["visitante"]] += 1
+    mapa = {k: c.most_common(1)[0][0] for k, c in votos.items() if c.most_common(1)[0][1] >= 3}
+    if len(set(mapa.values())) != len(mapa):
+        raise SystemExit(f"{tp}: dois nomes do transfermarkt para o mesmo clube: {mapa}")
+    pares = sorted(((abs((date.fromisoformat(t["data"]) - date.fromisoformat(j["data"])).days), a, b, j, t)
+                    for a, j in enumerate(liga) for b, t in enumerate(tm)
+                    if (mapa.get(t["m"]), mapa.get(t["v"])) == (j["mandante"], j["visitante"]) and perto(t["data"], j["data"])),
+                   key=lambda x: x[:3])
+    casado, usados = {}, set()
+    for _, a, b, j, t in pares:
+        if a not in casado and b not in usados:
+            casado[a] = t
+            usados.add(b)
+    ok = dif = com = pub = 0
+    hora_conf = Counter()
+    for a, j in enumerate(liga):
+        t = casado.get(a)
+        if t is None or j.get("awd") or j.get("esp"):
+            continue
+        if (t["gm"], t["gv"]) != (j["gm"], j["gv"]):
+            dif += 1
+            r["difs"].append(f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} (transfermarkt {t['gm']}-{t['gv']})")
+            continue
+        ok += 1
+        zona = _zona(j, tp, j["data"])
+        if zona and t.get("hora_de") and t["hora_de"] != "00:00":   # "00:00" = sem a hora (2005/06 a 2008/09)
+            hh, mm = map(int, t["hora_de"].split(":"))
+            loc = dt.datetime.fromisoformat(t["data"]).replace(hour=hh, minute=mm, tzinfo=DE).astimezone(ZoneInfo(zona))
+            if loc.date().isoformat() == j["data"]:
+                j["hora_tm"] = loc.strftime("%H:%M")   # só para conferir com a ESPN (dados_espn)
+                if j.get("hora"):
+                    hora_conf[_perto_h(j["hora"], j["hora_tm"])] += 1
+        if j.get("publico") is None and t.get("publico"):
+            j["publico"] = t["publico"]
+            j["publico_tm"] = True
+            pub += 1
+        if j["gols"]:
+            continue
+        gols, antes = [], (0, 0)
+        for l in (l for l in t["lances"] if l["placar"]):
+            agora = tuple(l["placar"])
+            lado = 0 if agora == (antes[0] + 1, antes[1]) else 1 if agora == (antes[0], antes[1] + 1) else None
+            if lado is None or not l["jogador"] or l["tipo"] not in TM_TIPO:
+                gols = None
+                break
+            mi, ac = l["minuto"] or None, l["acrescimo"]   # "0'" = minuto desconhecido
+            if mi and mi > 90 and ac is None and j["fase"] == "Liga":
+                mi, ac = 90, mi - 90
+            gols.append({"clube": (j["mandante"], j["visitante"])[lado], "jogador": re.sub(r"\s+", " ", l["jogador"]).strip(" .,'"),
+                         "minuto": mi, "acrescimo": ac, "tipo": TM_TIPO[l["tipo"]], "fonte": "transfermarkt"})
+            antes = agora
+        if gols is not None and antes == (j["gm"], j["gv"]) and gols:
+            j["gols"] = gols
+            j["gols_texto"] = ""   # o texto da RSSSF que não fechava com o placar sai: os autores agora estão nos gols
+            com += 1
+    r["conf"]["transfermarkt"] = (ok, dif)
+    r["tm"] = (com, pub)
+    if com or pub:
+        r["obs"].append(f"transfermarkt (rodadas e fase final): autores dos gols em {com} jogo(s) e público em {pub} (só onde o "
+                        "placar é o do pacote e os gols somam o placar, lado a lado)")
+    if hora_conf:
+        r["obs"].append(f"hora do ogol x transfermarkt: {hora_conf[True]} iguais (até 5 minutos), {hora_conf[False]} diferentes")
+
+
+ESPN = DADOS / "espn"
+UTC = ZoneInfo("UTC")
+DE = ZoneInfo("Europe/Berlin")   # a hora do transfermarkt
+
+
+def _zona(j: dict, tp: str, quando: str) -> str | None:
+    """O fuso da cidade do mandante; None nos jogos fora de casa da covid (como hora_local)."""
+    if tp in ("2020/21", "2021/22") and j["mandante"] in ("Wellington Phoenix", "Perth Glory"):
+        return None
+    if tp == "2019/20" and quando >= "2020-07-01":
+        return "Australia/Sydney"
+    return FUSO.get(CLUBES[j["mandante"]][0])
+
+
+def _min_espn(s: str) -> tuple[int | None, int | None]:
+    m = re.match(r"(\d+)'?(?:\+(\d+))?", s or "")
+    return (int(m.group(1)), int(m.group(2)) if m.group(2) else None) if m else (None, None)
+
+
+def dados_espn(tp: str, liga: list[dict], r: dict) -> None:
+    """Estádio, cartões, público e hora da ESPN (baixar_espn.py; pendências de fonte de 25/12/2026), de 2005/06 em
+    diante. Os nomes da ESPN vão para os do pacote por votos (mesmo placar, a data local do jogo a até 1 dia da do
+    pacote; vale com 3 votos ou mais); cada jogo casa com o do mesmo mandante e visitante com a data mais perto. Só no
+    jogo com o placar do pacote: o estádio e os cartões (amarelos e vermelhos, com minuto e jogador); o público, quando o
+    transfermarkt não deu; os autores, quando o transfermarkt não deu e os gols da ESPN somam o placar lado a lado (o gol
+    contra já vem do lado de quem ganhou o gol). Hora: quando o pacote não tem hora (2005/06 a 2008/09, em que o ogol sozinho
+    não basta, AUS1-013; a fase final; os jogos em que a data local do ogol não é a do jogo), a da ESPN (UTC, na hora local
+    do mandante) tem de bater, a até 5 minutos, com a do ogol (de Brasília, na local) ou, sem ela, com a do transfermarkt (da
+    Alemanha, na local); fica a hora marcada da outra fonte (a ESPN às vezes dá 19:32 para 19:30). A hora que já existe
+    (do ogol) só é conferida. Os autores do transfermarkt também são conferidos
+    com os da ESPN (gols de cada lado)."""
+    arq = ESPN / f"aus1_{tp[:4]}.json"
+    if "/" not in tp or not arq.exists():
+        return
+    es = []
+    for e in json.loads(arq.read_text(encoding="utf-8")):
+        if e["situacao"] not in ("STATUS_FULL_TIME", "STATUS_FINAL_AET", "STATUS_FINAL_PEN", "STATUS_FINAL") or \
+                e["gols_mandante"] in (None, "") or e["gols_visitante"] in (None, ""):
+            continue
+        es.append(dict(e, gm=int(e["gols_mandante"]), gv=int(e["gols_visitante"]),
+                       utc=dt.datetime.fromisoformat(e["data_hora"].replace("Z", "+00:00"))))
+    perto = lambda e, j: bool(j["data"]) and abs((e["utc"].date() - date.fromisoformat(j["data"])).days) <= 1
+    votos = defaultdict(Counter)
+    for e in es:
+        for j in liga:
+            if (e["gm"], e["gv"]) == (j["gm"], j["gv"]) and perto(e, j):
+                votos[e["mandante"]][j["mandante"]] += 1
+                votos[e["visitante"]][j["visitante"]] += 1
+    mapa = {k: c.most_common(1)[0][0] for k, c in votos.items() if c.most_common(1)[0][1] >= 3}
+    if len(set(mapa.values())) != len(mapa):
+        raise SystemExit(f"{tp}: dois nomes da ESPN para o mesmo clube: {mapa}")
+    pares = sorted(((abs((e["utc"].date() - date.fromisoformat(j["data"])).days), a, b, j, e)
+                    for a, j in enumerate(liga) for b, e in enumerate(es)
+                    if (mapa.get(e["mandante"]), mapa.get(e["visitante"])) == (j["mandante"], j["visitante"]) and perto(e, j)),
+                   key=lambda x: x[:3])
+    casado, usados = {}, set()
+    for _, a, b, j, e in pares:
+        if a not in casado and b not in usados:
+            casado[a] = e
+            usados.add(b)
+    n = Counter()
+    for a, j in enumerate(liga):
+        e = casado.get(a)
+        if e is None:
+            continue
+        if (e["gm"], e["gv"]) != (j["gm"], j["gv"]):
+            n["dif"] += 1
+            if not j.get("awd"):
+                r["difs"].append(f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} (ESPN {e['gm']}-{e['gv']})")
+            continue
+        n["ok"] += 1
+        lados = {"home": j["mandante"], "away": j["visitante"]}
+        gols, cart = [], []
+        for l in e["lances"]:
+            if not l["jogadores"] or l["lado"] not in lados or not l["jogadores"][0]:
+                continue
+            mi, ac = _min_espn(l["minuto"])
+            nome = re.sub(r"\s+", " ", l["jogadores"][0]).strip(" .,'")
+            if l["gol"]:
+                gols.append({"clube": lados[l["lado"]], "jogador": nome, "minuto": mi, "acrescimo": ac, "fonte": "ESPN",
+                             "tipo": "contra" if l["contra"] else "penalti" if l["penalti"] else "normal"})
+            elif l["amarelo"] or l["vermelho"]:
+                cart.append({"clube": lados[l["lado"]], "jogador": nome, "minuto": mi, "acrescimo": ac,
+                             "cor": "vermelho" if l["vermelho"] else "amarelo", "fonte": "ESPN"})
+        gm_e = sum(1 for g in gols if g["clube"] == j["mandante"])
+        fecha = (gm_e, len(gols) - gm_e) == (j["gm"], j["gv"])
+        if j["gols"] and fecha and any(g["fonte"] == "transfermarkt" for g in j["gols"]):
+            n["autores_iguais" if sorted((g["clube"], g["tipo"] == "contra") for g in j["gols"])
+              == sorted((g["clube"], g["tipo"] == "contra") for g in gols) else "autores_dif"] += 1
+        if not j["gols"] and fecha and gols:
+            j["gols"] = gols
+            j["gols_texto"] = ""
+            n["gols"] += 1
+        if cart:
+            j["cartoes"] = cart
+            n["cartoes"] += len(cart)
+            n["jogos_cartoes"] += 1
+        if e.get("estadio"):
+            j["estadio"] = e["estadio"]
+            n["estadio"] += 1
+        if j.get("publico") is None and e.get("publico"):
+            j["publico"] = e["publico"]
+            n["publico"] += 1
+        zona = _zona(j, tp, j["data"])
+        if zona:
+            loc = e["utc"].astimezone(ZoneInfo(zona))
+            h = loc.strftime("%H:%M") if loc.date().isoformat() == j["data"] and (loc.hour, loc.minute) != (0, 0) else None
+            if h and j.get("hora"):
+                n["hora_igual" if _perto_h(h, j["hora"]) else "hora_dif"] += 1
+            elif h and not j.get("hora"):
+                # a ESPN dá às vezes a hora em que o jogo começou de fato (19:32 para 19:30): vale a até 5 minutos, e fica a
+                # hora marcada da outra fonte (o ogol; sem ele, o transfermarkt)
+                og, tm = hora_ogol(j, zona), j.get("hora_tm")
+                par = og if og and _perto_h(og, h) else tm if tm and _perto_h(tm, h) else None
+                if par:
+                    j["hora"] = par
+                    n["hora_nova"] += 1
+                else:
+                    n["hora_sem_par"] += 1
+    r["conf"]["ESPN"] = (n["ok"], n["dif"])
+    r["espn"] = dict(n)
+    partes = [f"estádio em {n['estadio']} jogo(s)" if n["estadio"] else "",
+              f"{n['cartoes']} cartões em {n['jogos_cartoes']} jogo(s)" if n["cartoes"] else "",
+              f"público em mais {n['publico']}" if n["publico"] else "", f"autores em mais {n['gols']}" if n["gols"] else "",
+              f"hora em {n['hora_nova']} jogo(s) que não tinham" if n["hora_nova"] else ""]
+    if any(partes):
+        r["obs"].append("ESPN (só no jogo com o mesmo placar): " + ", ".join(p for p in partes if p))
+    if n["hora_igual"] or n["hora_dif"]:
+        r["obs"].append(f"hora do ogol x ESPN: {n['hora_igual']} iguais (até 5 minutos), {n['hora_dif']} diferentes (fica a do "
+                        "ogol)")
+    if n["autores_iguais"] or n["autores_dif"]:
+        r["obs"].append(f"autores do transfermarkt x ESPN (gols de cada lado): {n['autores_iguais']} jogos iguais, "
+                        f"{n['autores_dif']} diferentes")
+
+
+def _perto_h(a: str, b: str) -> bool:
+    """Duas horas "HH:MM" a até 5 minutos uma da outra."""
+    ma, mb = (int(x[:2]) * 60 + int(x[3:]) for x in (a, b))
+    return abs(ma - mb) <= 5
+
+
+def hora_ogol(j: dict, zona: str) -> str | None:
+    """A hora do ogol (de Brasília) na hora local, sem a trava de 2009/10 do hora_local (só para conferir com a ESPN)."""
+    if j["fonte"] != "ogol" or not j.get("hora_ogol") or not j.get("data_ogol"):
+        return None
+    try:
+        hh, mm = map(int, j["hora_ogol"].split(":"))
         u = dt.datetime.fromisoformat(j["data_ogol"]).replace(hour=hh, minute=mm, tzinfo=SP).astimezone(ZoneInfo(zona))
     except ValueError:
         return None
@@ -339,6 +585,34 @@ def rodadas_oz(tp: str, jogos: list[dict], r: dict) -> None:
         r["obs"].append(f"{inv_n} mando(s) invertido(s) pelo ozfootball (o par tinha o mesmo mandante nos dois turnos)")
 
 
+def gols_rodadas_oz(tp: str, jogos: list[dict], r: dict) -> None:
+    """Autores dos jogos da RSSSF pelas rodadas e pela fase final do ozfootball (1996/97 a 2003/04; pendências de fonte de
+    25/12/2026): o jogo do ozfootball do mesmo par e placar (casar_oz, depois dos mandos corrigidos), quando a lista de
+    gols de cada lado soma o placar. A linha de autores da RSSSF, quando fecha, fica na frente (o laço dos autores, em
+    edicao)."""
+    oz = [dict(o, mandante=F._c(o["mandante"], tp), visitante=F._c(o["visitante"], tp)) for o in ozfootball.rodadas(tp)]
+    rs = [j for j in jogos if j["fonte"] == "RSSSF" and not j.get("awd")]
+    n = pub = 0
+    idx = casar_oz(rs, oz)
+    for j in rs:
+        x, _ = idx.get(id(j), (None, False))
+        if x and j.get("publico") is None and x.get("publico"):   # o público ("Crowd") da mesma página
+            j["publico"] = x["publico"]
+            pub += 1
+        if not x or j["gols"] or not (x["gols_m"] or x["gols_v"]):
+            continue
+        mesmo = x["mandante"] == j["mandante"]
+        g = gols_oz(dict(j, gols_m=x["gols_m"] if mesmo else x["gols_v"], gols_v=x["gols_v"] if mesmo else x["gols_m"]))
+        if g:
+            j["gols"] = g
+            n += 1
+    if n:
+        r["obs"].append(f"autores do ozfootball (páginas das rodadas e da fase final) em {n} jogo(s), onde a lista de gols de "
+                        "cada lado soma o placar")
+    if pub:
+        r["obs"].append(f"público do ozfootball (páginas das rodadas) em {pub} jogo(s) que a RSSSF não tem")
+
+
 def edicao(of: dict) -> dict:
     tp = of["temporada"]
     r = {"of": of, "tp": tp, "jogos": [], "clf": [], "pub": [], "fases": [], "difs": [], "obs": [], "conf": {},
@@ -354,6 +628,8 @@ def edicao(of: dict) -> dict:
         r["obs"].append(FASE_SEM_TITULO[tp])
     if tp in NOTA_DATAS:
         r["obs"].append(NOTA_DATAS[tp])
+    if tp in NOTA_MATRIZ:
+        r["obs"].append(NOTA_MATRIZ[tp])
     tabs = F.rsssf_tabelas(tp)
     tab = [x for t in tabs for x in t] if tp in F.CONFERENCIAS else (tabs[0] if tabs else [])
     if not tab or all(x.get("v") is None for x in tab):
@@ -503,6 +779,7 @@ def edicao(of: dict) -> dict:
                     j["obs"].append("data do ozfootball (a RSSSF não tem)")
     if tp in OZ_RODADAS:
         rodadas_oz(tp, liga + extra, r)
+        gols_rodadas_oz(tp, liga + extra, r)
     # onde o ogol discorda da RSSSF ou da matriz de resultados da Wikipédia, fica o placar que fecha a tabela da RSSSF
     # (2011 e 2012 não têm os jogos na RSSSF: a Wikipédia é a segunda fonte)
     idx = casar(liga, rj)
@@ -608,19 +885,26 @@ def edicao(of: dict) -> dict:
     n_hora = 0
     for j in liga:
         if j["fonte"] == "ogol" and j.get("hora"):
+            j["hora_ogol"] = j["hora"]   # a de Brasília, para conferir com a ESPN (dados_espn)
             h = hora_local(j, tp)
             j["hora"] = h
             n_hora += 1 if h else 0
     if any(j["fonte"] == "ogol" for j in liga) and int(tp[:4]) >= 2005:
-        r["obs"].append("hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora "
-                        "de casa da covid e quando a data local não é a do jogo" + (f" ({n_hora} jogos com hora)" if n_hora else ""))
+        r["obs"].append("hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, "
+                        "nos jogos fora de casa da covid e quando a data local não é a do jogo" +
+                        (f" ({n_hora} jogos com a hora do ogol)" if n_hora else "") + "; a ESPN completa onde pode (dados_espn)")
     liga += extra
     # autores (RSSSF)
     for j in liga:
         if j["fonte"] == "RSSSF" and j["autores"] and j["gm"] is not None:
-            j["gols"], txt = autores(j)
-            if txt and not j["gols"]:
+            gols_r, txt = autores(j)
+            if gols_r:   # a linha da RSSSF que fecha fica na frente dos autores do ozfootball (gols_rodadas_oz)
+                j["gols"] = gols_r
+            elif txt and not j["gols"]:
                 j["gols_texto"] = txt
+    # autores e público do transfermarkt (2005/06 em diante; pendências de fonte de 25/12/2026)
+    dados_tm(tp, liga, r)
+    dados_espn(tp, liga, r)
     # conferência da tabela (com os jogos todos)
     n_liga = sum(1 for j in liga if j["fase"] == "Liga")
     if tab0 and pv and esperados and n_liga >= esperados:
@@ -815,6 +1099,41 @@ def formato(tp: str, r: dict) -> str:
     return s
 
 
+def _chave_nome(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z ]", "", s).strip()
+
+
+def artilheiros_aleague(r: dict) -> list[dict]:
+    """O artilheiro da fase regular da A-League (D-75): os jogadores com mais gols na soma dos gols com autor do pacote
+    (sem os gols contra) têm de ser os do infobox da Wikipédia en, com o mesmo número de gols."""
+    tp = r["tp"]
+    if int(tp[:4]) < 2005:
+        return []
+    nomes_w, gols_w = F.wiki.artilheiros(tp)
+    if not nomes_w or not gols_w:
+        return []
+    soma, clubes_ = Counter(), defaultdict(Counter)
+    for j in r["jogos"]:
+        if j["fase"] != "Liga":
+            continue
+        for g in j["gols"]:
+            if g["tipo"] != "contra":
+                soma[g["jogador"]] += 1
+                clubes_[g["jogador"]][g["clube"]] += 1
+    if not soma:
+        return []
+    topo = max(soma.values())
+    lideres = sorted(n for n, k in soma.items() if k == topo)
+    if topo != gols_w or sorted(map(_chave_nome, lideres)) != sorted(map(_chave_nome, nomes_w)):
+        r["obs"].append(f"artilheiro: a soma dos gols com autor dá {', '.join(lideres)} ({topo}) e a Wikipédia en, "
+                        f"{', '.join(nomes_w)} ({gols_w}); sem as duas fontes iguais, fica de fora (D-75)")
+        return []
+    return [{"temporada": tp, "jogador": n, "clube": clubes_[n].most_common(1)[0][0], "gols": topo,
+             "fonte": "gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)"}
+            for n in lideres]
+
+
 def escrever(nome: str, campos: list[str], linhas: list[dict]) -> None:
     with (PACOTE / f"{nome}.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=campos, extrasaction="ignore", lineterminator="\n")
@@ -833,7 +1152,8 @@ def main() -> None:
     so = set(sys.argv[1:])
     titulos: dict[str, str] = {}
     res = [edicao(o) for o in lista() if not so or o["temporada"] in so]
-    ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
+    art_al = [linha for r in res for linha in artilheiros_aleague(r)]   # antes das edições: a nota vai na observação
+    ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l, ca_l = [], [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
         of, tp = r["of"], r["tp"]
@@ -842,6 +1162,8 @@ def main() -> None:
             (f"; tabela: {r['fonte_tabela']}" if r["pub"] else "")
         if r["fonte_jogos"] != "ozfootball" and any(j["fonte"] == "ozfootball" for j in r["jogos"]):
             fontes_txt += "; fase final: ozfootball"
+        if any(r.get("tm") or ()):
+            fontes_txt += "; autores e público: transfermarkt"
         ed_l.append({"temporada": tp, "ano_inicio": ini, "ano_fim": fim, "nome_oficial": nome_oficial(tp, titulos),
                      "num_clubes": r["n"] or "", "pontos_vitoria": r["pv"] or "", "formato": r["formato"],
                      "campeao": of["campeao"] or "", "vice": r.get("vice") or of["vice"] or "",
@@ -872,7 +1194,7 @@ def main() -> None:
             pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": data,
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
-                         "resultado_especial": esp, "estadio": None, "cidade": "", "publico": j.get("publico"),
+                         "resultado_especial": esp, "estadio": j.get("estadio"), "cidade": "", "publico": j.get("publico"),
                          "fonte": j["fonte"], "fonte_id": j["fonte_id"], "gols_texto": j.get("gols_texto", ""),
                          "observacao": "; ".join(obs)})
             usados |= {j["mandante"], j["visitante"]}
@@ -880,6 +1202,8 @@ def main() -> None:
             for g in j["gols"]:
                 go_l.append(dict(g, partida_id=pid))
                 autores_ed += 1
+            for c in j.get("cartoes") or []:   # ESPN (dados_espn)
+                ca_l.append(dict(c, partida_id=pid))
         for c in r["clf"]:
             cf_l.append(dict(c, temporada=tp))
             usados.add(c["clube"])
@@ -899,6 +1223,11 @@ def main() -> None:
         if not so or tp in so:
             ar_l.append({"temporada": tp, "jogador": jogador, "clube": cl, "gols": n, "fonte": f"{fonte} (fase regular; D-75)"})
             usados.add(cl)
+    # A-League (pendências de fonte de 25/12/2026): a soma dos gols com autor da fase regular (transfermarkt e ESPN) contra
+    # o artilheiro do infobox da temporada na Wikipédia en; entra quando os nomes e o número de gols são os mesmos (D-75)
+    for linha in art_al:
+        ar_l.append(linha)
+        usados.add(linha["clube"])
     for e in json.loads((DADOS / "ogol" / "edicoes.json").read_text(encoding="utf-8")):
         if not e["primeira"]:
             continue
@@ -935,7 +1264,7 @@ def main() -> None:
                           "gols_visitante", "penaltis_mandante", "penaltis_visitante", "resultado_especial", "estadio", "cidade",
                           "publico", "fonte", "fonte_id", "gols_texto", "observacao"], pa_l)
     escrever("gols", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "tipo", "fonte"], go_l)
-    escrever("cartoes", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "cor", "fonte"], [])
+    escrever("cartoes", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "cor", "fonte"], ca_l)
     escrever("classificacao_final", ["temporada", "posicao", "clube", "jogos", "vitorias", "empates", "derrotas", "gols_pro",
                                      "gols_contra", "pontos", "ajuste_pontos", "situacao", "fonte", "observacao"], cf_l)
     escrever("classificacao_rodada", ["temporada", "rodada", "clube", "posicao", "pontos", "jogos", "vitorias", "empates",

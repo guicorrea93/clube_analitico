@@ -6,7 +6,7 @@ revisão (revisao/AUS1/oz.py).
 - jogos(tp): a página "<ano>NSLResults.html" (1977 a 1993/94), na ordem dela: [{data, mandante, visitante, gm, gv, pm, pv,
   prorrogacao, secao, rodada, publico, estadio, notas, gols_m, gols_v}]; os nomes como o ozfootball escreve; 1994/95 e
   1995/96 (JOGOS_RODADAS) das páginas RoundNN.html, no mesmo formato, com nota_data ("data entre ...": a rodada de vários
-  dias sem o dia do jogo, D-228);
+  dias sem o dia do jogo, D-228); o bloco de jogo copiado duas vezes na página (1984, 3 jogos) fica uma vez só;
 - rodadas(tp): as páginas RoundNN.html e Playoff.html (1996/97 a 2001/02): [{data, mandante, visitante, gm, gv, pagina,
   rodada, publico}];
 - tabela(tp): a página "<ano>NSLTable.html" (ou ALTable.html): [{grupo, pos, nome, j, v, e, d, gp, gc, pts}];
@@ -164,7 +164,17 @@ def jogos(tp: str) -> list[dict]:
                     "estadio": cab.get("Venue", ""), "arbitro": cab.get("Referee"), "notas": " | ".join(notas),
                     "gols_m": gl(L[j:k]), "gols_v": gl(L[kv:fim])})
         i = k + 3
-    return out
+    # o mesmo bloco de jogo copiado duas vezes na página (mesmo dia, clubes, placar, árbitro, público e autores): fica um
+    # (pendências de fonte, 25/12/2026). Só em 1984: Brisbane Lions 1-1 Sydney Olympic (rodada 2) e Preston 1-2 Canberra e
+    # St George 1-2 Brisbane City (rodada 8); sem as cópias, 336 jogos (28 por clube) e a tabela fecha com a da RSSSF
+    vistos, unicos = set(), []
+    for x in out:
+        chave = (x["data"], x["mandante"], x["visitante"], x["gm"], x["gv"], x["arbitro"], x["publico"], x["gols_m"], x["gols_v"])
+        if chave in vistos and x["secao"].startswith("Round"):
+            continue
+        vistos.add(chave)
+        unicos.append(x)
+    return unicos
 
 
 def gols(txt: str) -> list[tuple[str, int | None, str]] | None:
@@ -185,10 +195,20 @@ def gols(txt: str) -> list[tuple[str, int | None, str]] | None:
 
 
 def rodadas(tp: str) -> list[dict]:
+    """As rodadas e a fase final de 1996/97 a 2003/04 (2002/03 com o grupo do título, PRoundNN), com os autores (gols_m, gols_v) do mesmo jogo lido como em 1995/96
+    (pendências de fonte de 25/12/2026: a página tem a lista de gols de cada lado)."""
+    com_gols = {(x["data"], x["mandante"], x["visitante"], x["gm"], x["gv"]): x
+                for x in _jogos_9596(tp) + _jogos_9596(tp, "PRound*") + _jogos_9596(tp, "Playoff*")}
+    return [dict(x, gols_m=com_gols.get((x["data"], x["mandante"], x["visitante"], x["gm"], x["gv"]), {}).get("gols_m", ""),
+                 gols_v=com_gols.get((x["data"], x["mandante"], x["visitante"], x["gm"], x["gv"]), {}).get("gols_v", ""))
+            for x in _rodadas(tp)]
+
+
+def _rodadas(tp: str) -> list[dict]:
     out = []
     for f in sorted(PASTA.glob(f"ark_NSL_{pasta(tp)}_*.html")):
         pag = f.stem[len(f"ark_NSL_{pasta(tp)}_"):]
-        if not re.match(r"Round\d+|Playoff", pag):
+        if not re.match(r"P?Round\d+|Playoff", pag):   # PRoundNN: o grupo do título de 2002/03
             continue
         L = texto(f)
         i = 0
@@ -354,12 +374,14 @@ def _lado_pen(quem: str, mand: str, vis: str, tp: str, rod: int) -> str:
     return lados[0]
 
 
-def _jogos_9596(tp: str) -> list[dict]:
+def _jogos_9596(tp: str, paginas: str = "Round*") -> list[dict]:
     """1995/96: como as rodadas de 1996/97 em diante ("Played (8/03/1996), estádio", árbitro e público, o mandante, a
-    escalação e "Goals : ...", o placar em três linhas, o visitante, a escalação e "Goals : ..."), com os autores."""
+    escalação e "Goals : ...", o placar em três linhas, o visitante, a escalação e "Goals : ..."), com os autores. Com
+    paginas="Playoff*", a fase final (rodada 0)."""
     out = []
-    for f in sorted(PASTA.glob(f"ark_NSL_{pasta(tp)}_Round*.html")):
-        rod = int(re.search(r"Round(\d+)", f.stem).group(1))
+    for f in sorted(PASTA.glob(f"ark_NSL_{pasta(tp)}_{paginas}.html")):
+        mr = re.search(r"Round(\d+)", f.stem)
+        rod = int(mr.group(1)) if mr else 0
         L = texto(f)
         ini = [i for i, x in enumerate(L) if re.match(r"(?i)^played\s*\(\d{1,2}/\d{1,2}/\d{4}\)", x)]
         for n, i in enumerate(ini):

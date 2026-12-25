@@ -10,6 +10,8 @@
   ogol) -> {"mandante", "visitante", "gm", "gv", "data" (os que mudam), "motivo"}; sem campo a mudar, só a observação
   com a divergência.
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada.
+- NOTA_DATAS e NOTA_MATRIZ (pendências de fonte de 25/12/2026): as datas do ogol sem 3ª fonte (AUS1-019) e os placares
+  que diferem da matriz de resultados da Wikipédia en, por temporada.
 """
 from __future__ import annotations
 
@@ -201,9 +203,28 @@ FASE_SEM_TITULO = {
             "Final pós-temporada (St George 4-0 APIA Leichhardt) não valia o título (ozfootball) e não entra",
 }
 # AUS1-019: datas do ogol um dia depois das do ozfootball, sem 3ª fonte (o infobox da Wikipédia en de 1977 fica 2 a 2)
+# Pendências de fonte de 25/12/2026: os artigos de temporada dos clubes na Wikipédia en ("1977 West Adelaide SC season"...,
+# 98 artigos de 1977 a 1983, em data/cache/wikiclubes-aus-1/) dão as datas do ozfootball, mas citam o próprio ozfootball em
+# todos os jogos: não são uma 3ª fonte. O Trove (jornais) pede chave na API (401) e a busca do site é em JavaScript
+_CLUBES_WIKI = ("; os artigos de temporada dos clubes na Wikipédia en dão as do ozfootball, mas copiam o ozfootball (citado em "
+                "todos os jogos): não são 3ª fonte")
 NOTA_DATAS = {
-    "1977": "datas do ogol; o ozfootball dá um dia antes em 158 dos 182 jogos, e sem 3ª fonte elas ficam (AUS1-019)",
-    "1979": "datas do ogol; o ozfootball dá um dia antes nas rodadas 1 a 6 (16 jogos), e sem 3ª fonte elas ficam (AUS1-019)",
+    "1977": "datas do ogol; o ozfootball dá um dia antes em 158 dos 182 jogos, e sem 3ª fonte elas ficam (AUS1-019)"
+            + _CLUBES_WIKI,
+    "1979": "datas do ogol; o ozfootball dá um dia antes nas rodadas 1 a 6 (16 jogos), e sem 3ª fonte elas ficam (AUS1-019)"
+            + _CLUBES_WIKI,
+}
+# Pendências de fonte de 25/12/2026: os placares do pacote que diferem da matriz de resultados da Wikipédia en. Em todos,
+# o placar do pacote (ogol) é o do ozfootball (o escrito ou o da lista de gols) e fecha a tabela da RSSSF; os artigos dos
+# clubes na Wikipédia en (que copiam o ozfootball) dão o mesmo. A matriz fica sozinha: é ela que erra
+_MATRIZ = ("os {n} placares que diferem da matriz de resultados da Wikipédia en ficam: são os do ogol e os do ozfootball ({x}) "
+           "e fecham a tabela da RSSSF; a matriz fica sozinha")
+NOTA_MATRIZ = {
+    "1977": _MATRIZ.format(n=6, x="placar e lista de gols"),
+    "1979": _MATRIZ.format(n=1, x="APIA Leichhardt 1-2 Brisbane City: a lista de gols dá 1-2; o placar escrito, 1-1"),
+    "1980": _MATRIZ.format(n=1, x="placar"),
+    "1983": _MATRIZ.format(n=2, x="pela lista de gols: St George 1-1 Preston Lions, com o gol contra de Odzakov, e Brisbane "
+                                  "City 3-0 South Melbourne, com Glockner e Hamilton 2; o placar escrito dá 1-2 e 2-0"),
 }
 # AUS1-005: artilheiros da fase regular onde duas fontes conferem (D-75): ozfootball (Goalscorers/TopScore), Wikipédia en
 # (infobox da temporada) e, de 1994/95 a 1998/99, a RSSSF (revisao/AUS1/artilheiros.txt). Divergem e ficam de fora: 1985,

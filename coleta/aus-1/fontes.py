@@ -15,6 +15,12 @@
   (1994/95 e 1995/96), com a fase (FASE_OZ); o importar.py só usa os de 1984 a 1995/96 (1994/95 e 1995/96: D-124
   estendida pelo Guilherme em 24/12/2026) e só se a tabela refeita fecha com a da RSSSF (D-124);
 - wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
+
+Fontes novas das pendências de fonte de 25/12/2026 (A-League, lidas no importar.py): transfermarkt (baixar_tm.py,
+data/coleta/aus-1/transfermarkt/rodadas_<ano>.json) e ESPN (baixar_espn.py, data/coleta/aus-1/espn/aus1_<ano>.json).
+Procuradas sem proveito: FBref (403), o site da A-League (keepup.com.au vai para aleagues.com.au, que mostra os jogos
+por um widget da Opta), o Trove (a API pede chave) e os artigos de temporada dos clubes na Wikipédia en de 1977 a 1983
+(copiam o ozfootball).
 """
 from __future__ import annotations
 

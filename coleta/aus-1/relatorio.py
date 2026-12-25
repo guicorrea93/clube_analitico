@@ -35,7 +35,16 @@ D-124: os jogos da fase regular de 1984 a 1993/94, e de 1994/95 e 1995/96 (esten
 nas temporadas em que a tabela refeita fecha com a da RSSSF, a fase final de 1989/90 e 1990/91, as datas e os mandos que
 faltam na RSSSF e os artilheiros; `data/coleta/aus-1/ozfootball/`);
 Wikipédia em inglês (lista de campeões com o vice, artigos das temporadas e dos clubes, em `data/coleta/aus-1/wikipedia/`).
-A ESPN não foi usada; o transfermarkt só confirma datas (revisão AUS1).
+Fontes novas das pendências de fonte de 25/12/2026, só na A-League (2005/06 em diante) e só no jogo com o mesmo placar do
+pacote: o transfermarkt (`baixar_tm.py`, rodadas e fase final, `data/coleta/aus-1/transfermarkt/`: autores dos gols
+quando somam o placar, lado a lado, e público) e a ESPN (`baixar_espn.py`, liga aus.1, `data/coleta/aus-1/espn/`:
+estádio, cartões amarelos e vermelhos, o público e os autores que o transfermarkt não deu, e a hora). As datas, os mandos
+e os placares não mudam por elas. Artilheiros da A-League: a soma dos gols com autor contra o infobox da Wikipédia en (D-75).
+Também das pendências de fonte: 1984 entra com os jogos do ozfootball (a página repetia 3 blocos de jogo; sem as cópias, a
+tabela fecha com a da RSSSF); de 1996/97 a 2003/04, os autores e o público dos jogos da RSSSF pelas páginas das rodadas e
+da fase final do ozfootball (quando a lista de gols de cada lado soma o placar). Procurados sem proveito: FBref (403), o
+site da A-League (aleagues.com.au, jogos num widget da Opta), o Trove (a API pede chave) e os artigos de temporada dos
+clubes de 1977 a 1983 na Wikipédia en (copiam o ozfootball: não são 3ª fonte para as datas e os mandos).
 
 **Clubes:** {n_cl}, com o país (os da Nova Zelândia: Football Kingz, New Zealand Knights, Wellington Phoenix e Auckland
 FC). Nome atual (ou o último); homônimos de outro país com a cidade (Western United de Melbourne, Carlton de Melbourne,
@@ -56,14 +65,20 @@ um clube em dois jogos no dia (menos onde o transfermarkt confirma a do ogol). C
 `coleta/aus-1/explicacoes.py`. Classificação (D-02): o campeão e o vice; em 2002/03 o grupo dos 6 pela tabela publicada
 (D-74); depois os eliminados por fase alcançada e, na mesma fase, pelos pontos da campanha toda; os outros pela tabela.
 Os números somam a fase regular (tabela da RSSSF) e a fase final. Artilheiros só onde duas fontes conferem (D-75). Hora:
-a local da cidade do mandante, de 2009/10 em diante (o ogol dá a de Brasília).
+a local da cidade do mandante: a do ogol (de Brasília, convertida) de 2009/10 em diante (o transfermarkt confere); onde o
+pacote não tem hora (2005/06 a 2008/09, a fase final, alguns jogos), a da ESPN quando bate, a até 5 minutos, com a do ogol
+ou, sem ela, com a do transfermarkt (fica a hora marcada da outra fonte); sem as duas, fica vazia.
+**D-228:** o jogo da rodada de vários dias, sem o dia em nenhuma fonte, fica sem data, com "data entre X e Y (a página dá
+só o intervalo)" na observação: {n_d228} jogos ({d228_txt}). O 1º dia fica só por dentro do código (ordem e casamento
+com as outras fontes).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 
 **Edições sem os jogos da fase regular:** {sem_jogos}.
 
-**Resumo:** {n_j} jogos, {n_g} gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** {n_j} jogos, {n_g} gols com autor, {n_c} cartões (ESPN, A-League), {n_e} jogos com estádio, {n_p} com
+público, {n_h} com hora. Sem cartões e estádio na NSL (nenhuma fonte acessível os tem).
 """
 
 
@@ -74,13 +89,18 @@ def ler(nome: str) -> list[dict]:
 
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
-    ed, part, gols, clubes, conf, art = (ler(n) for n in ("edicoes", "partidas", "gols", "clubes", "conferencia", "artilheiros"))
+    ed, part, gols, clubes, conf, art, cart = (ler(n) for n in ("edicoes", "partidas", "gols", "clubes", "conferencia",
+                                                                "artilheiros", "cartoes"))
+    d228 = Counter(p["temporada"] for p in part if "data entre " in p["observacao"] and not p["data"])
     det = {x["temporada"]: x for x in json.loads((PACOTE.parent / "conferencia_detalhe.json").read_text(encoding="utf-8"))}
     por = Counter(p["temporada"] for p in part)
     liga = Counter(p["temporada"] for p in part if p["fase"] == "Liga")
     sem = [e["temporada"] for e in ed if not liga[e["temporada"]]]
     tit = Counter(e["campeao"] for e in ed if e["campeao"])
-    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols),
+    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols), n_c=len(cart),
+                            n_e=sum(1 for p in part if p["estadio"]), n_p=sum(1 for p in part if p["publico"]),
+                            n_h=sum(1 for p in part if p["hora"]), n_d228=sum(d228.values()),
+                            d228_txt=", ".join(f"{t} {n}" for t, n in sorted(d228.items())),
                             titulos=", ".join(f"{c} {n}" for c, n in tit.most_common()),
                             sem_jogos=f"{len(sem)} ({', '.join(sem)})").strip(), "",
            "| Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |", "|---|---|---|---|---|---|---|---|"]

@@ -91,6 +91,18 @@ def resultados(tp: str) -> dict[tuple[str, str], tuple[int, int]]:
     return saida
 
 
+def artilheiros(tp: str) -> tuple[list[str], int | None]:
+    """O "top_goalscorer" do infobox da temporada: ([nomes], gols). "[[Sergio van Dijk]]<br />(16 goals)" ->
+    (["Sergio van Dijk"], 16). Pendências de fonte de 25/12/2026 (artilheiros da A-League, D-75)."""
+    m = re.search(r"(?m)^\|\s*top_goalscorer\s*=\s*(.+)$", _texto(tp))
+    if not m:
+        return [], None
+    s = re.sub(r"<ref.*?(</ref>|/>)", "", m.group(1))
+    g = re.search(r"\((\d+)\s*goals?", s)
+    nomes = [re.sub(r"\s*\([^)]*\)$", "", x.split("|")[-1]).strip() for x in re.findall(r"\[\[([^\]]+)\]\]", s)]
+    return [n for n in nomes if not re.match(r"(?i)^\d|goals?$", n)], int(g.group(1)) if g else None
+
+
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     for x in tabela(sys.argv[1]):

@@ -6,7 +6,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1981,240,240,1,0,626,0,
 1982,240,240,1,0,701,0,
 1983,240,240,1,0,638,0,1983-03-26 St George 1-1 Preston Lions (Wikipédia 1-2); 1983-04-24 Brisbane City 3-0 South Melbourne (Wikipédia 2-0)
-1984,14,,0,0,51,0,
+1984,350,336,1,0,969,869,
 1985,278,264,1,0,757,694,1985-06-30 Sydney Olympic 1-0 Wollongong Wolves (Wikipédia 2-0)
 1986,0,,0,0,0,0,
 1987,30,156,0,0,78,0,
@@ -19,32 +19,32 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1993/94,191,182,1,0,515,509,
 1994/95,165,156,1,0,473,447,
 1995/96,207,198,1,0,599,582,
-1996/97,191,182,1,0,598,0,
-1997/98,191,182,1,1,537,0,"tabela, Sydney Olympic: RSSSF {'jogos': 26, 'vitorias': 10, 'empates': 5, 'derrotas': 11, 'gols_pro': 37, 'gols_contra': 43}, jogos {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 36, 'gols_contra': 44}; tabela, Newcastle Breakers: RSSSF {'jogos': 26, 'vitorias': 4, 'empates': 9, 'derrotas': 13, 'gols_pro': 30, 'gols_contra': 50}, jogos {'jogos': 26, 'vitorias': 5, 'empates': 9, 'derrotas': 12, 'gols_pro': 31, 'gols_contra': 49}"
-1998/99,219,210,1,0,625,0,
-1999/00,279,272,1,0,799,7,
-2000/01,249,225,1,0,809,3,
-2001/02,165,156,1,0,471,1,
-2002/03,186,156,1,0,572,64,
-2003/04,165,156,1,0,438,27,
-2005/06,90,84,1,0,244,12,
-2006/07,90,84,1,0,234,0,
-2007/08,90,84,1,0,233,0,
-2008/09,90,84,1,0,262,13,
-2009/10,142,135,1,0,369,21,
-2010/11,172,165,1,0,452,0,
-2011/12,142,135,1,0,390,3,
-2012/13,140,135,1,0,381,0,
-2013/14,140,135,1,0,381,0,
-2014/15,140,135,1,0,417,0,
-2015/16,140,135,1,0,444,0,
-2016/17,140,135,1,0,419,0,
-2017/18,140,135,1,0,422,0,
-2018/19,140,135,1,0,440,0,
-2019/20,148,143,1,0,431,1,
-2020/21,161,156,1,0,471,0,
-2021/22,163,156,1,0,473,0,
-2022/23,163,156,1,0,500,0,
-2023/24,169,162,1,0,556,0,
-2024/25,176,169,1,0,573,0,
-2025/26,163,156,1,0,460,0,
+1996/97,191,182,1,0,598,572,
+1997/98,191,182,1,1,537,447,"tabela, Sydney Olympic: RSSSF {'jogos': 26, 'vitorias': 10, 'empates': 5, 'derrotas': 11, 'gols_pro': 37, 'gols_contra': 43}, jogos {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 36, 'gols_contra': 44}; tabela, Newcastle Breakers: RSSSF {'jogos': 26, 'vitorias': 4, 'empates': 9, 'derrotas': 13, 'gols_pro': 30, 'gols_contra': 50}, jogos {'jogos': 26, 'vitorias': 5, 'empates': 9, 'derrotas': 12, 'gols_pro': 31, 'gols_contra': 49}"
+1998/99,219,210,1,0,625,607,
+1999/00,279,272,1,0,799,787,
+2000/01,249,225,1,0,809,688,
+2001/02,165,156,1,0,471,448,
+2002/03,186,156,1,0,572,569,
+2003/04,165,156,1,0,438,438,
+2005/06,90,84,1,0,244,244,2005-10-14 Adelaide United 2-4 Newcastle Jets (ESPN 2-3); 2005-12-30 New Zealand Knights 2-2 Sydney FC (ESPN 1-0); 2006-02-04 Melbourne Victory 2-1 New Zealand Knights (ESPN 0-1)
+2006/07,90,84,1,0,234,213,2007-02-11 Adelaide United 1-1 Newcastle Jets (transfermarkt 5-4); 2006-09-02 Melbourne Victory 3-2 Sydney FC (ESPN 1-0); 2006-09-15 Brisbane Roar 5-0 New Zealand Knights (ESPN 1-0)
+2007/08,90,84,1,0,233,226,2007-10-12 Adelaide United 4-1 Melbourne Victory (ESPN 3-2)
+2008/09,90,84,1,0,262,248,2008-11-15 Central Coast Mariners 3-0 Adelaide United (transfermarkt 2-0)
+2009/10,142,135,1,0,369,363,2010-02-20 Gold Coast United 0-0 Newcastle Jets (transfermarkt 5-6); 2010-02-21 Wellington Phoenix 1-1 Perth Glory (transfermarkt 5-3); 2009-10-18 Gold Coast United 2-1 Perth Glory (ESPN 1-1)
+2010/11,172,165,1,0,452,448,2011-03-13 Brisbane Roar 2-2 Central Coast Mariners (transfermarkt 6-4)
+2011/12,142,135,1,0,390,384,
+2012/13,140,135,1,0,381,381,
+2013/14,140,135,1,0,381,381,
+2014/15,140,135,1,0,417,417,
+2015/16,140,135,1,0,444,444,
+2016/17,140,135,1,0,419,415,2017-04-21 Brisbane Roar 1-1 Western Sydney Wanderers (transfermarkt 7-6); 2017-05-07 Sydney FC 1-1 Melbourne Victory (transfermarkt 5-3)
+2017/18,140,135,1,0,422,422,
+2018/19,140,135,1,0,440,434,2019-05-10 Perth Glory 3-3 Adelaide United (transfermarkt 8-7); 2019-05-19 Perth Glory 0-0 Sydney FC (transfermarkt 1-4)
+2019/20,148,143,1,0,431,431,
+2020/21,161,156,1,0,471,471,
+2021/22,163,156,1,0,473,467,
+2022/23,163,156,1,0,500,500,
+2023/24,169,162,1,0,556,554,2024-05-05 Melbourne Victory 1-1 Melbourne City (transfermarkt 4-3)
+2024/25,176,169,1,0,573,573,
+2025/26,163,156,1,0,460,456,2026-05-02 Auckland FC 1-1 Melbourne City (transfermarkt 8-7); 2026-05-16 Newcastle Jets 1-1 Sydney FC (transfermarkt 3-5)

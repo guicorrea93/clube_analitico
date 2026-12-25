@@ -7,7 +7,8 @@ RSSSF, com aviso.
 - 1994/95 a 2003/04: o índice da temporada (NSL.html), a tabela (ALTable.html ou NSLTable.html), os artilheiros
   (TopScore.html) e, de 1994/95 a 2001/02, as rodadas (RoundNN.html) e a fase final (Playoff.html): de 1996/97 a
   2001/02 para as datas e os mandos (AUS1-004, AUS1-031, AUS1-032); em 1994/95 e 1995/96 para os jogos da fase regular
-  (D-124 estendida pelo Guilherme em 24/12/2026);
+  (D-124 estendida pelo Guilherme em 24/12/2026); de 1996/97 a 2003/04 também para os autores e o público (pendências de
+  fonte de 25/12/2026; 2002/03 e 2003/04 baixadas nesse dia, com as rodadas do grupo do título, PRoundNN.html);
 - a lista de campeões (NSLchamps.shtml).
 O nome do arquivo é o caminho com "_" ("ark_NSL_1984_1984NSLResults.html"). Download educado (comum-asia/baixar.py).
 
@@ -25,7 +26,7 @@ from baixar import pegar  # noqa: E402
 
 PASTA = AQUI.parent.parent / "data" / "coleta" / "aus-1" / "ozfootball"
 BASE = "https://www.ozfootball.net/"
-RODADAS = ("9495", "9596", "9697", "9798", "9899", "19992000", "20002001", "20012002")
+RODADAS = ("9495", "9596", "9697", "9798", "9899", "19992000", "20002001", "20012002", "20022003", "20032004")
 
 
 def baixa(caminho: str) -> bytes | None:
@@ -42,6 +43,6 @@ if __name__ == "__main__":
         print(l, len(d) if d else None, flush=True)
     for pasta in RODADAS:
         s = (PASTA / f"ark_NSL_{pasta}_NSL.html").read_bytes().decode("latin-1")
-        for l in sorted(set(re.findall(r'(?i)href="?((?:Round\d+|Playoff)\.html)', s))):
+        for l in sorted(set(re.findall(r'(?i)href="?((?:P?Round\d+|Playoff)\.html)', s))):
             d = baixa(f"ark/NSL/{pasta}/{l}")
             print(pasta, l, len(d) if d else None, flush=True)

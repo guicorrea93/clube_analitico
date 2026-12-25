@@ -1,0 +1,7407 @@
+[
+{
+"id": "371512",
+"data_hora": "2013-10-11T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Sydney FC",
+"mandante_id": "5327",
+"visitante": "Newcastle Jets",
+"visitante_id": "5323",
+"gols_mandante": "2",
+"gols_visitante": "0",
+"estadio": "Sydney Football Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371513",
+"data_hora": "2013-10-12T07:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Central Coast Mariners FC",
+"mandante_id": "5325",
+"visitante": "Western Sydney Wanderers FC",
+"visitante_id": "13696",
+"gols_mandante": "1",
+"gols_visitante": "1",
+"estadio": "Central Coast Stadium",
+"cidade": "New South Wales",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371514",
+"data_hora": "2013-10-12T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne Victory",
+"mandante_id": "5328",
+"visitante": "Melbourne City FC",
+"visitante_id": "11143",
+"gols_mandante": "0",
+"gols_visitante": "0",
+"estadio": "Etihad Stadium",
+"cidade": "Manchester",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371516",
+"data_hora": "2013-10-13T05:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Wellington Phoenix",
+"mandante_id": "8352",
+"visitante": "Brisbane Roar FC",
+"visitante_id": "5326",
+"gols_mandante": "1",
+"gols_visitante": "2",
+"estadio": "Sky Stadium",
+"cidade": "Wellington",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371515",
+"data_hora": "2013-10-13T07:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Adelaide United FC",
+"mandante_id": "5321",
+"visitante": "Perth Glory FC",
+"visitante_id": "5322",
+"gols_mandante": "3",
+"gols_visitante": "1",
+"estadio": "Hindmarsh Stadium",
+"cidade": "Adelaide",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371517",
+"data_hora": "2013-10-18T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Adelaide United FC",
+"mandante_id": "5321",
+"visitante": "Melbourne Victory",
+"visitante_id": "5328",
+"gols_mandante": "2",
+"gols_visitante": "2",
+"estadio": "Hindmarsh Stadium",
+"cidade": "Adelaide",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371518",
+"data_hora": "2013-10-19T07:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne City FC",
+"mandante_id": "11143",
+"visitante": "Central Coast Mariners FC",
+"visitante_id": "5325",
+"gols_mandante": "2",
+"gols_visitante": "2",
+"estadio": "AAMI Park",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371519",
+"data_hora": "2013-10-19T08:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Brisbane Roar FC",
+"mandante_id": "5326",
+"visitante": "Sydney FC",
+"visitante_id": "5327",
+"gols_mandante": "4",
+"gols_visitante": "0",
+"estadio": "Suncorp Stadium",
+"cidade": "Brisbane",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371520",
+"data_hora": "2013-10-20T05:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Newcastle Jets",
+"mandante_id": "5323",
+"visitante": "Perth Glory FC",
+"visitante_id": "5322",
+"gols_mandante": "0",
+"gols_visitante": "0",
+"estadio": "Energy Australia Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371521",
+"data_hora": "2013-10-20T07:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Western Sydney Wanderers FC",
+"mandante_id": "13696",
+"visitante": "Wellington Phoenix",
+"visitante_id": "8352",
+"gols_mandante": "1",
+"gols_visitante": "1",
+"estadio": "Pirtek Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371522",
+"data_hora": "2013-10-25T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne Victory",
+"mandante_id": "5328",
+"visitante": "Brisbane Roar FC",
+"visitante_id": "5326",
+"gols_mandante": "1",
+"gols_visitante": "0",
+"estadio": "Etihad Stadium",
+"cidade": "Manchester",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371523",
+"data_hora": "2013-10-26T07:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Central Coast Mariners FC",
+"mandante_id": "5325",
+"visitante": "Adelaide United FC",
+"visitante_id": "5321",
+"gols_mandante": "1",
+"gols_visitante": "0",
+"estadio": "Central Coast Stadium",
+"cidade": "New South Wales",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371524",
+"data_hora": "2013-10-26T09:45Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Sydney FC",
+"mandante_id": "5327",
+"visitante": "Western Sydney Wanderers FC",
+"visitante_id": "13696",
+"gols_mandante": "0",
+"gols_visitante": "2",
+"estadio": "Sydney Football Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371526",
+"data_hora": "2013-10-27T05:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Wellington Phoenix",
+"mandante_id": "8352",
+"visitante": "Newcastle Jets",
+"visitante_id": "5323",
+"gols_mandante": "0",
+"gols_visitante": "0",
+"estadio": "McLean Park",
+"cidade": "Napier",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371525",
+"data_hora": "2013-10-27T06:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Perth Glory FC",
+"mandante_id": "5322",
+"visitante": "Melbourne City FC",
+"visitante_id": "11143",
+"gols_mandante": "1",
+"gols_visitante": "0",
+"estadio": "Members Equity Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371527",
+"data_hora": "2013-11-01T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Western Sydney Wanderers FC",
+"mandante_id": "13696",
+"visitante": "Adelaide United FC",
+"visitante_id": "5321",
+"gols_mandante": "2",
+"gols_visitante": "1",
+"estadio": "Pirtek Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371528",
+"data_hora": "2013-11-02T06:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Perth Glory FC",
+"mandante_id": "5322",
+"visitante": "Sydney FC",
+"visitante_id": "5327",
+"gols_mandante": "1",
+"gols_visitante": "0",
+"estadio": "Members Equity Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371529",
+"data_hora": "2013-11-02T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Newcastle Jets",
+"mandante_id": "5323",
+"visitante": "Central Coast Mariners FC",
+"visitante_id": "5325",
+"gols_mandante": "2",
+"gols_visitante": "2",
+"estadio": "Energy Australia Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371530",
+"data_hora": "2013-11-03T06:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Brisbane Roar FC",
+"mandante_id": "5326",
+"visitante": "Melbourne City FC",
+"visitante_id": "11143",
+"gols_mandante": "3",
+"gols_visitante": "0",
+"estadio": "Suncorp Stadium",
+"cidade": "Brisbane",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371531",
+"data_hora": "2013-11-04T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne Victory",
+"mandante_id": "5328",
+"visitante": "Wellington Phoenix",
+"visitante_id": "8352",
+"gols_mandante": "3",
+"gols_visitante": "2",
+"estadio": "Etihad Stadium",
+"cidade": "Manchester",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371532",
+"data_hora": "2013-11-08T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne City FC",
+"mandante_id": "11143",
+"visitante": "Western Sydney Wanderers FC",
+"visitante_id": "13696",
+"gols_mandante": "0",
+"gols_visitante": "1",
+"estadio": "AAMI Park",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371534",
+"data_hora": "2013-11-09T05:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Wellington Phoenix",
+"mandante_id": "8352",
+"visitante": "Perth Glory FC",
+"visitante_id": "5322",
+"gols_mandante": "1",
+"gols_visitante": "1",
+"estadio": "AMI Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371533",
+"data_hora": "2013-11-09T07:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Adelaide United FC",
+"mandante_id": "5321",
+"visitante": "Newcastle Jets",
+"visitante_id": "5323",
+"gols_mandante": "1",
+"gols_visitante": "2",
+"estadio": "Hindmarsh Stadium",
+"cidade": "Adelaide",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371535",
+"data_hora": "2013-11-09T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Sydney FC",
+"mandante_id": "5327",
+"visitante": "Melbourne Victory",
+"visitante_id": "5328",
+"gols_mandante": "3",
+"gols_visitante": "2",
+"estadio": "Sydney Football Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371536",
+"data_hora": "2013-11-10T07:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Central Coast Mariners FC",
+"mandante_id": "5325",
+"visitante": "Brisbane Roar FC",
+"visitante_id": "5326",
+"gols_mandante": "0",
+"gols_visitante": "1",
+"estadio": "Central Coast Stadium",
+"cidade": "New South Wales",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371537",
+"data_hora": "2013-11-15T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne City FC",
+"mandante_id": "11143",
+"visitante": "Sydney FC",
+"visitante_id": "5327",
+"gols_mandante": "0",
+"gols_visitante": "2",
+"estadio": "AAMI Park",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371538",
+"data_hora": "2013-11-16T06:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Perth Glory FC",
+"mandante_id": "5322",
+"visitante": "Adelaide United FC",
+"visitante_id": "5321",
+"gols_mandante": "1",
+"gols_visitante": "1",
+"estadio": "Members Equity Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371539",
+"data_hora": "2013-11-16T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Western Sydney Wanderers FC",
+"mandante_id": "13696",
+"visitante": "Melbourne Victory",
+"visitante_id": "5328",
+"gols_mandante": "1",
+"gols_visitante": "0",
+"estadio": "Pirtek Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371540",
+"data_hora": "2013-11-17T07:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Newcastle Jets",
+"mandante_id": "5323",
+"visitante": "Brisbane Roar FC",
+"visitante_id": "5326",
+"gols_mandante": "2",
+"gols_visitante": "1",
+"estadio": "Energy Australia Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371542",
+"data_hora": "2013-11-22T08:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Brisbane Roar FC",
+"mandante_id": "5326",
+"visitante": "Western Sydney Wanderers FC",
+"visitante_id": "13696",
+"gols_mandante": "3",
+"gols_visitante": "1",
+"estadio": "Suncorp Stadium",
+"cidade": "Brisbane",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371543",
+"data_hora": "2013-11-23T07:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Sydney FC",
+"mandante_id": "5327",
+"visitante": "Wellington Phoenix",
+"visitante_id": "8352",
+"gols_mandante": "2",
+"gols_visitante": "1",
+"estadio": "Sydney Football Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371545",
+"data_hora": "2013-11-23T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne Victory",
+"mandante_id": "5328",
+"visitante": "Adelaide United FC",
+"visitante_id": "5321",
+"gols_mandante": "3",
+"gols_visitante": "0",
+"estadio": "Etihad Stadium",
+"cidade": "Manchester",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371544",
+"data_hora": "2013-11-23T10:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Perth Glory FC",
+"mandante_id": "5322",
+"visitante": "Central Coast Mariners FC",
+"visitante_id": "5325",
+"gols_mandante": "1",
+"gols_visitante": "2",
+"estadio": "Members Equity Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371546",
+"data_hora": "2013-11-24T07:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Newcastle Jets",
+"mandante_id": "5323",
+"visitante": "Melbourne City FC",
+"visitante_id": "11143",
+"gols_mandante": "3",
+"gols_visitante": "1",
+"estadio": "Energy Australia Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371547",
+"data_hora": "2013-11-29T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Central Coast Mariners FC",
+"mandante_id": "5325",
+"visitante": "Melbourne Victory",
+"visitante_id": "5328",
+"gols_mandante": "0",
+"gols_visitante": "0",
+"estadio": "Central Coast Stadium",
+"cidade": "New South Wales",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371548",
+"data_hora": "2013-11-30T06:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Brisbane Roar FC",
+"mandante_id": "5326",
+"visitante": "Perth Glory FC",
+"visitante_id": "5322",
+"gols_mandante": "1",
+"gols_visitante": "0",
+"estadio": "Suncorp Stadium",
+"cidade": "Brisbane",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371549",
+"data_hora": "2013-11-30T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Sydney FC",
+"mandante_id": "5327",
+"visitante": "Newcastle Jets",
+"visitante_id": "5323",
+"gols_mandante": "2",
+"gols_visitante": "0",
+"estadio": "Sydney Football Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371550",
+"data_hora": "2013-12-01T05:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Wellington Phoenix",
+"mandante_id": "8352",
+"visitante": "Western Sydney Wanderers FC",
+"visitante_id": "13696",
+"gols_mandante": "0",
+"gols_visitante": "0",
+"estadio": "Sky Stadium",
+"cidade": "Wellington",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371551",
+"data_hora": "2013-12-01T07:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne City FC",
+"mandante_id": "11143",
+"visitante": "Adelaide United FC",
+"visitante_id": "5321",
+"gols_mandante": "3",
+"gols_visitante": "3",
+"estadio": "AAMI Park",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371553",
+"data_hora": "2013-12-06T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Adelaide United FC",
+"mandante_id": "5321",
+"visitante": "Brisbane Roar FC",
+"visitante_id": "5326",
+"gols_mandante": "1",
+"gols_visitante": "2",
+"estadio": "Hindmarsh Stadium",
+"cidade": "Adelaide",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371552",
+"data_hora": "2013-12-06T10:45Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Perth Glory FC",
+"mandante_id": "5322",
+"visitante": "Wellington Phoenix",
+"visitante_id": "8352",
+"gols_mandante": "4",
+"gols_visitante": "2",
+"estadio": "Members Equity Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371554",
+"data_hora": "2013-12-07T07:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Western Sydney Wanderers FC",
+"mandante_id": "13696",
+"visitante": "Melbourne City FC",
+"visitante_id": "11143",
+"gols_mandante": "1",
+"gols_visitante": "1",
+"estadio": "Pirtek Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371555",
+"data_hora": "2013-12-07T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Central Coast Mariners FC",
+"mandante_id": "5325",
+"visitante": "Sydney FC",
+"visitante_id": "5327",
+"gols_mandante": "1",
+"gols_visitante": "0",
+"estadio": "Central Coast Stadium",
+"cidade": "New South Wales",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371556",
+"data_hora": "2013-12-08T07:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne Victory",
+"mandante_id": "5328",
+"visitante": "Newcastle Jets",
+"visitante_id": "5323",
+"gols_mandante": "1",
+"gols_visitante": "2",
+"estadio": "AAMI Park",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371557",
+"data_hora": "2013-12-13T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne Victory",
+"mandante_id": "5328",
+"visitante": "Perth Glory FC",
+"visitante_id": "5322",
+"gols_mandante": "2",
+"gols_visitante": "0",
+"estadio": "AAMI Park",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371559",
+"data_hora": "2013-12-14T05:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Wellington Phoenix",
+"mandante_id": "8352",
+"visitante": "Brisbane Roar FC",
+"visitante_id": "5326",
+"gols_mandante": "1",
+"gols_visitante": "2",
+"estadio": "Sky Stadium",
+"cidade": "Wellington",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371558",
+"data_hora": "2013-12-14T07:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Adelaide United FC",
+"mandante_id": "5321",
+"visitante": "Central Coast Mariners FC",
+"visitante_id": "5325",
+"gols_mandante": "4",
+"gols_visitante": "0",
+"estadio": "Hindmarsh Stadium",
+"cidade": "Adelaide",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371560",
+"data_hora": "2013-12-14T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Newcastle Jets",
+"mandante_id": "5323",
+"visitante": "Western Sydney Wanderers FC",
+"visitante_id": "13696",
+"gols_mandante": "0",
+"gols_visitante": "1",
+"estadio": "Energy Australia Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371561",
+"data_hora": "2013-12-15T07:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Sydney FC",
+"mandante_id": "5327",
+"visitante": "Melbourne City FC",
+"visitante_id": "11143",
+"gols_mandante": "2",
+"gols_visitante": "1",
+"estadio": "Sydney Football Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371541",
+"data_hora": "2013-12-19T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Central Coast Mariners FC",
+"mandante_id": "5325",
+"visitante": "Wellington Phoenix",
+"visitante_id": "8352",
+"gols_mandante": "1",
+"gols_visitante": "0",
+"estadio": "North Sydney Oval",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371562",
+"data_hora": "2013-12-20T09:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Brisbane Roar FC",
+"mandante_id": "5326",
+"visitante": "Newcastle Jets",
+"visitante_id": "5323",
+"gols_mandante": "0",
+"gols_visitante": "2",
+"estadio": "Suncorp Stadium",
+"cidade": "Brisbane",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371564",
+"data_hora": "2013-12-21T09:45Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne City FC",
+"mandante_id": "11143",
+"visitante": "Melbourne Victory",
+"visitante_id": "5328",
+"gols_mandante": "1",
+"gols_visitante": "3",
+"estadio": "AAMI Park",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371565",
+"data_hora": "2013-12-22T07:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Wellington Phoenix",
+"mandante_id": "8352",
+"visitante": "Sydney FC",
+"visitante_id": "5327",
+"gols_mandante": "1",
+"gols_visitante": "0",
+"estadio": "Sky Stadium",
+"cidade": "Wellington",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371563",
+"data_hora": "2013-12-22T11:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Perth Glory FC",
+"mandante_id": "5322",
+"visitante": "Adelaide United FC",
+"visitante_id": "5321",
+"gols_mandante": "0",
+"gols_visitante": "0",
+"estadio": "Members Equity Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371566",
+"data_hora": "2013-12-23T09:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Western Sydney Wanderers FC",
+"mandante_id": "13696",
+"visitante": "Central Coast Mariners FC",
+"visitante_id": "5325",
+"gols_mandante": "2",
+"gols_visitante": "0",
+"estadio": "Pirtek Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371567",
+"data_hora": "2013-12-26T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Sydney FC",
+"mandante_id": "5327",
+"visitante": "Brisbane Roar FC",
+"visitante_id": "5326",
+"gols_mandante": "2",
+"gols_visitante": "5",
+"estadio": "Sydney Football Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371568",
+"data_hora": "2013-12-27T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne City FC",
+"mandante_id": "11143",
+"visitante": "Wellington Phoenix",
+"visitante_id": "8352",
+"gols_mandante": "0",
+"gols_visitante": "1",
+"estadio": "AAMI Park",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371570",
+"data_hora": "2013-12-28T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne Victory",
+"mandante_id": "5328",
+"visitante": "Western Sydney Wanderers FC",
+"visitante_id": "13696",
+"gols_mandante": "1",
+"gols_visitante": "1",
+"estadio": "AAMI Park",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371569",
+"data_hora": "2013-12-29T07:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Adelaide United FC",
+"mandante_id": "5321",
+"visitante": "Newcastle Jets",
+"visitante_id": "5323",
+"gols_mandante": "1",
+"gols_visitante": "0",
+"estadio": "Hindmarsh Stadium",
+"cidade": "Adelaide",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371571",
+"data_hora": "2013-12-31T08:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Central Coast Mariners FC",
+"mandante_id": "5325",
+"visitante": "Perth Glory FC",
+"visitante_id": "5322",
+"gols_mandante": "2",
+"gols_visitante": "1",
+"estadio": "Central Coast Stadium",
+"cidade": "New South Wales",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371572",
+"data_hora": "2014-01-01T09:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Western Sydney Wanderers FC",
+"mandante_id": "13696",
+"visitante": "Wellington Phoenix",
+"visitante_id": "8352",
+"gols_mandante": "1",
+"gols_visitante": "3",
+"estadio": "Pirtek Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371573",
+"data_hora": "2014-01-03T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Adelaide United FC",
+"mandante_id": "5321",
+"visitante": "Sydney FC",
+"visitante_id": "5327",
+"gols_mandante": "2",
+"gols_visitante": "2",
+"estadio": "Hindmarsh Stadium",
+"cidade": "Adelaide",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371574",
+"data_hora": "2014-01-04T07:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Newcastle Jets",
+"mandante_id": "5323",
+"visitante": "Perth Glory FC",
+"visitante_id": "5322",
+"gols_mandante": "0",
+"gols_visitante": "1",
+"estadio": "Energy Australia Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371575",
+"data_hora": "2014-01-04T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne Victory",
+"mandante_id": "5328",
+"visitante": "Brisbane Roar FC",
+"visitante_id": "5326",
+"gols_mandante": "0",
+"gols_visitante": "3",
+"estadio": "AAMI Park",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371576",
+"data_hora": "2014-01-05T07:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Central Coast Mariners FC",
+"mandante_id": "5325",
+"visitante": "Melbourne City FC",
+"visitante_id": "11143",
+"gols_mandante": "0",
+"gols_visitante": "0",
+"estadio": "Central Coast Stadium",
+"cidade": "New South Wales",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371578",
+"data_hora": "2014-01-10T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Newcastle Jets",
+"mandante_id": "5323",
+"visitante": "Melbourne Victory",
+"visitante_id": "5328",
+"gols_mandante": "1",
+"gols_visitante": "1",
+"estadio": "Energy Australia Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371577",
+"data_hora": "2014-01-10T10:45Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Perth Glory FC",
+"mandante_id": "5322",
+"visitante": "Melbourne City FC",
+"visitante_id": "11143",
+"gols_mandante": "3",
+"gols_visitante": "0",
+"estadio": "Members Equity Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371579",
+"data_hora": "2014-01-11T06:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Brisbane Roar FC",
+"mandante_id": "5326",
+"visitante": "Adelaide United FC",
+"visitante_id": "5321",
+"gols_mandante": "1",
+"gols_visitante": "2",
+"estadio": "Suncorp Stadium",
+"cidade": "Brisbane",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371580",
+"data_hora": "2014-01-11T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Western Sydney Wanderers FC",
+"mandante_id": "13696",
+"visitante": "Sydney FC",
+"visitante_id": "5327",
+"gols_mandante": "1",
+"gols_visitante": "0",
+"estadio": "Pirtek Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371581",
+"data_hora": "2014-01-12T07:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Wellington Phoenix",
+"mandante_id": "8352",
+"visitante": "Central Coast Mariners FC",
+"visitante_id": "5325",
+"gols_mandante": "1",
+"gols_visitante": "1",
+"estadio": "Sky Stadium",
+"cidade": "Wellington",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371604",
+"data_hora": "2014-01-14T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne Victory",
+"mandante_id": "5328",
+"visitante": "Western Sydney Wanderers FC",
+"visitante_id": "13696",
+"gols_mandante": "3",
+"gols_visitante": "1",
+"estadio": "AAMI Park",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371583",
+"data_hora": "2014-01-17T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne City FC",
+"mandante_id": "11143",
+"visitante": "Newcastle Jets",
+"visitante_id": "5323",
+"gols_mandante": "3",
+"gols_visitante": "1",
+"estadio": "AAMI Park",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371582",
+"data_hora": "2014-01-17T10:45Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Perth Glory FC",
+"mandante_id": "5322",
+"visitante": "Brisbane Roar FC",
+"visitante_id": "5326",
+"gols_mandante": "0",
+"gols_visitante": "0",
+"estadio": "Members Equity Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371585",
+"data_hora": "2014-01-18T07:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Wellington Phoenix",
+"mandante_id": "8352",
+"visitante": "Melbourne Victory",
+"visitante_id": "5328",
+"gols_mandante": "5",
+"gols_visitante": "0",
+"estadio": "Sky Stadium",
+"cidade": "Wellington",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371584",
+"data_hora": "2014-01-18T08:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Sydney FC",
+"mandante_id": "5327",
+"visitante": "Central Coast Mariners FC",
+"visitante_id": "5325",
+"gols_mandante": "0",
+"gols_visitante": "1",
+"estadio": "Sydney Football Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371586",
+"data_hora": "2014-01-19T07:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Adelaide United FC",
+"mandante_id": "5321",
+"visitante": "Western Sydney Wanderers FC",
+"visitante_id": "13696",
+"gols_mandante": "1",
+"gols_visitante": "0",
+"estadio": "Hindmarsh Stadium",
+"cidade": "Adelaide",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371587",
+"data_hora": "2014-01-24T08:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Brisbane Roar FC",
+"mandante_id": "5326",
+"visitante": "Wellington Phoenix",
+"visitante_id": "8352",
+"gols_mandante": "2",
+"gols_visitante": "1",
+"estadio": "Suncorp Stadium",
+"cidade": "Brisbane",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371588",
+"data_hora": "2014-01-25T07:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Adelaide United FC",
+"mandante_id": "5321",
+"visitante": "Melbourne City FC",
+"visitante_id": "11143",
+"gols_mandante": "2",
+"gols_visitante": "2",
+"estadio": "Hindmarsh Stadium",
+"cidade": "Adelaide",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371589",
+"data_hora": "2014-01-25T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Central Coast Mariners FC",
+"mandante_id": "5325",
+"visitante": "Newcastle Jets",
+"visitante_id": "5323",
+"gols_mandante": "3",
+"gols_visitante": "0",
+"estadio": "Central Coast Stadium",
+"cidade": "New South Wales",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371591",
+"data_hora": "2014-01-26T07:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne Victory",
+"mandante_id": "5328",
+"visitante": "Sydney FC",
+"visitante_id": "5327",
+"gols_mandante": "0",
+"gols_visitante": "5",
+"estadio": "Etihad Stadium",
+"cidade": "Manchester",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371590",
+"data_hora": "2014-01-26T09:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Western Sydney Wanderers FC",
+"mandante_id": "13696",
+"visitante": "Perth Glory FC",
+"visitante_id": "5322",
+"gols_mandante": "3",
+"gols_visitante": "1",
+"estadio": "Pirtek Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371593",
+"data_hora": "2014-01-31T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne City FC",
+"mandante_id": "11143",
+"visitante": "Sydney FC",
+"visitante_id": "5327",
+"gols_mandante": "2",
+"gols_visitante": "1",
+"estadio": "AAMI Park",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371592",
+"data_hora": "2014-01-31T10:45Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Perth Glory FC",
+"mandante_id": "5322",
+"visitante": "Melbourne Victory",
+"visitante_id": "5328",
+"gols_mandante": "1",
+"gols_visitante": "1",
+"estadio": "Members Equity Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371594",
+"data_hora": "2014-02-01T07:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Wellington Phoenix",
+"mandante_id": "8352",
+"visitante": "Adelaide United FC",
+"visitante_id": "5321",
+"gols_mandante": "2",
+"gols_visitante": "1",
+"estadio": "Eden Park",
+"cidade": "Auckland",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371595",
+"data_hora": "2014-02-01T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Newcastle Jets",
+"mandante_id": "5323",
+"visitante": "Western Sydney Wanderers FC",
+"visitante_id": "13696",
+"gols_mandante": "2",
+"gols_visitante": "2",
+"estadio": "Energy Australia Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371596",
+"data_hora": "2014-02-02T06:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Brisbane Roar FC",
+"mandante_id": "5326",
+"visitante": "Central Coast Mariners FC",
+"visitante_id": "5325",
+"gols_mandante": "2",
+"gols_visitante": "1",
+"estadio": "Suncorp Stadium",
+"cidade": "Brisbane",
+"publico": 0,
+"lances": []
+},
+{
+"id": "371597",
+"data_hora": "2014-02-07T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Western Sydney Wanderers FC",
+"mandante_id": "13696",
+"visitante": "Brisbane Roar FC",
+"visitante_id": "5326",
+"gols_mandante": "1",
+"gols_visitante": "1",
+"estadio": "Pirtek Stadium",
+"cidade": null,
+"publico": 0,
+"lances": []
+},
+{
+"id": "371598",
+"data_hora": "2014-02-08T06:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Central Coast Mariners FC",
+"mandante_id": "5325",
+"visitante": "Melbourne Victory",
+"visitante_id": "5328",
+"gols_mandante": "1",
+"gols_visitante": "3",
+"estadio": "Central Coast Stadium",
+"cidade": "New South Wales",
+"publico": 9138,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "11'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Bernie Ibini-Isei"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "29'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Scott Galloway"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "33'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"James Troisi"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "35'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Anthony Cáceres"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "45'+1'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"James Troisi"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "50'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Archie Thompson"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "62'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"James Troisi"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "85'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Nathan Coe"
+]
+}
+]
+},
+{
+"id": "371599",
+"data_hora": "2014-02-08T08:45Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Sydney FC",
+"mandante_id": "5327",
+"visitante": "Adelaide United FC",
+"visitante_id": "5321",
+"gols_mandante": "0",
+"gols_visitante": "3",
+"estadio": "Sydney Football Stadium",
+"cidade": null,
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "16'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Bruce Djité"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "27'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Fábio Ferreira"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "33'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Sebastian Ryall"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "40'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Ranko Despotović"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "51'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Isaías "
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "58'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Tarek Elrich"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "69'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jeronimo Neumann"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "80'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Jeronimo Neumann"
+]
+}
+]
+},
+{
+"id": "371600",
+"data_hora": "2014-02-09T04:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne City FC",
+"mandante_id": "11143",
+"visitante": "Perth Glory FC",
+"visitante_id": "5322",
+"gols_mandante": "2",
+"gols_visitante": "1",
+"estadio": "TBC",
+"cidade": null,
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "51'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Patrick Kisnorbo"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "73'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Steven McGarry"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "82'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"David Williams"
+]
+}
+]
+},
+{
+"id": "371601",
+"data_hora": "2014-02-09T06:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Newcastle Jets",
+"mandante_id": "5323",
+"visitante": "Wellington Phoenix",
+"visitante_id": "8352",
+"gols_mandante": "2",
+"gols_visitante": "3",
+"estadio": "Energy Australia Stadium",
+"cidade": null,
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "21'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Carlos Hernandez"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "24'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Andrew Hoole"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "25'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Craig Goodwin"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "33'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Stijn Huysegems"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "42'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Zenon Caravella"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "43'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Manny Muscat"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "46'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Craig Goodwin"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "71'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Jason Hicks"
+]
+}
+]
+},
+{
+"id": "371602",
+"data_hora": "2014-02-14T08:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Adelaide United FC",
+"mandante_id": "5321",
+"visitante": "Central Coast Mariners FC",
+"visitante_id": "5325",
+"gols_mandante": "2",
+"gols_visitante": "0",
+"estadio": "Coopers Stadium",
+"cidade": "Adelaide",
+"publico": 0,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "20'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Joshua Rose"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "26'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Michael Zullo"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "33'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Marcelo Carrusca"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "35'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Storm Roux"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "44'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Nick Fitzgerald"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "45'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Fábio Ferreira"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "45'+2'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Fábio Ferreira"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'+3'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Matt Simon"
+]
+}
+]
+},
+{
+"id": "371603",
+"data_hora": "2014-02-15T06:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Sydney FC",
+"mandante_id": "5327",
+"visitante": "Perth Glory FC",
+"visitante_id": "5322",
+"gols_mandante": "2",
+"gols_visitante": "1",
+"estadio": "Allianz Stadium",
+"cidade": "Sydney",
+"publico": 0,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "8'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Rostyn Griffiths"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "17'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Ranko Despotović"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "35'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Michael Thwaite"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "51'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Aaron Calver"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "64'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Terry Antonis"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "67'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Rostyn Griffiths"
+]
+},
+{
+"tipo": "Red Card",
+"minuto": "88'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": true,
+"jogadores": [
+"Aaron Calver"
+]
+}
+]
+},
+{
+"id": "371606",
+"data_hora": "2014-02-16T04:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Wellington Phoenix",
+"mandante_id": "8352",
+"visitante": "Melbourne City FC",
+"visitante_id": "11143",
+"gols_mandante": "0",
+"gols_visitante": "5",
+"estadio": "Sky Stadium",
+"cidade": "Wellington",
+"publico": 9767,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "9'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Orlando Engelaar"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "19'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"David Williams"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "29'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Rob Wielaert"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "32'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jason Hoffman"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "45'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Patrick Gerhardt Nyema"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "51'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"David Williams"
+]
+},
+{
+"tipo": "Own Goal",
+"minuto": "54'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": true,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Glen Moss"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "61'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Vince Lia"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "63'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"David Williams"
+]
+}
+]
+},
+{
+"id": "371605",
+"data_hora": "2014-02-16T06:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Brisbane Roar FC",
+"mandante_id": "5326",
+"visitante": "Newcastle Jets",
+"visitante_id": "5323",
+"gols_mandante": "0",
+"gols_visitante": "1",
+"estadio": "Suncorp Stadium",
+"cidade": "Brisbane",
+"publico": 0,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "22'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Josh Mitchell"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "52'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Kew Jaliens"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "58'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Shane Stefanutto"
+]
+},
+{
+"tipo": "Penalty - Scored",
+"minuto": "59'",
+"lado": "away",
+"gol": true,
+"penalti": true,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Adam Taggart"
+]
+}
+]
+},
+{
+"id": "371607",
+"data_hora": "2014-02-21T08:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Central Coast Mariners FC",
+"mandante_id": "5325",
+"visitante": "Wellington Phoenix",
+"visitante_id": "8352",
+"gols_mandante": "1",
+"gols_visitante": "4",
+"estadio": "polytec Stadium",
+"cidade": "New South Wales",
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "20'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Bernie Ibini-Isei"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "26'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Bernie Ibini-Isei"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "34'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Kenny Cunningham"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "47'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Kenny Cunningham"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "55'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Matt Simon"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "64'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Carlos Hernandez"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "65'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Stijn Huysegems"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "74'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Zachary Anderson"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "82'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Jeremy Brockie"
+]
+}
+]
+},
+{
+"id": "371608",
+"data_hora": "2014-02-22T06:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Newcastle Jets",
+"mandante_id": "5323",
+"visitante": "Sydney FC",
+"visitante_id": "5327",
+"gols_mandante": "0",
+"gols_visitante": "2",
+"estadio": "McDonald Jones Stadium",
+"cidade": "Newcastle, New South Wales",
+"publico": 0,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "35'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Samuel Gallaway"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "60'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Sasa Ognenovski"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "73'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Mark Birighitti"
+]
+},
+{
+"tipo": "Penalty - Scored",
+"minuto": "73'",
+"lado": "away",
+"gol": true,
+"penalti": true,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Alessandro Del Piero"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'+4'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Ruben Zadkovich"
+]
+}
+]
+},
+{
+"id": "371610",
+"data_hora": "2014-02-22T08:45Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne Victory",
+"mandante_id": "5328",
+"visitante": "Adelaide United FC",
+"visitante_id": "5321",
+"gols_mandante": "4",
+"gols_visitante": "3",
+"estadio": "AAMI Park",
+"cidade": "Melbourne",
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "3'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Sergio Cirio"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "13'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Bruce Djité"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "15'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Guilherme Finkler"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "25'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jonathan McKain"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "39'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Pablo Contreras"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "45'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Sergio Cirio"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "47'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Osama Malik"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "56'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Guilherme Finkler"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "64'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Michael Marrone"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "66'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Archie Thompson"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "74'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Nicholas Ansell"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "75'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Kosta Barbarouses"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "83'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Sergio Cirio"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Scott Galloway"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'+1'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Nathan Coe"
+]
+}
+]
+},
+{
+"id": "371609",
+"data_hora": "2014-02-22T10:45Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Perth Glory FC",
+"mandante_id": "5322",
+"visitante": "Western Sydney Wanderers FC",
+"visitante_id": "13696",
+"gols_mandante": "0",
+"gols_visitante": "2",
+"estadio": "HBF Park",
+"cidade": "Perth",
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "12'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Mateo Poljak"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "41'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Mateo Poljak"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "57'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Michael Thwaite"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "70'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Tomi Juric"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "72'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Shane Smeltz"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "74'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Matthew Spiranovic"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "85'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jerrad Tyson"
+]
+}
+]
+},
+{
+"id": "371611",
+"data_hora": "2014-02-23T06:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne City FC",
+"mandante_id": "11143",
+"visitante": "Brisbane Roar FC",
+"visitante_id": "5326",
+"gols_mandante": "1",
+"gols_visitante": "0",
+"estadio": "AAMI Park",
+"cidade": "Melbourne",
+"publico": 0,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "10'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Iain Ramsay"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "30'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Massimo Murdocca"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "40'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Liam Miller"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "45'+1'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Patrick Gerhardt Nyema"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "50'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Shane Stefanutto"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "61'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Orlando Engelaar"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "89'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Aziz Behich"
+]
+}
+]
+},
+{
+"id": "388125",
+"data_hora": "2014-02-27T08:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Adelaide United FC",
+"mandante_id": "5321",
+"visitante": "Wellington Phoenix",
+"visitante_id": "8352",
+"gols_mandante": "5",
+"gols_visitante": "1",
+"estadio": "Coopers Stadium",
+"cidade": "Adelaide",
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "23'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Jeronimo Neumann"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "29'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Sergio Cirio"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "43'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Manny Muscat"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "52'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Osama Malik"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "59'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Fábio Ferreira"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "62'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Jeronimo Neumann"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "67'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Kenny Cunningham"
+]
+},
+{
+"tipo": "Red Card",
+"minuto": "73'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": true,
+"jogadores": [
+"Manny Muscat"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "78'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Michael Boxall"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "81'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Andrew Durante"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "90'+2'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Awer Mabil"
+]
+}
+]
+},
+{
+"id": "371612",
+"data_hora": "2014-02-28T09:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Brisbane Roar FC",
+"mandante_id": "5326",
+"visitante": "Perth Glory FC",
+"visitante_id": "5322",
+"gols_mandante": "3",
+"gols_visitante": "1",
+"estadio": "Suncorp Stadium",
+"cidade": "Brisbane",
+"publico": 0,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "5'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Nebojsa Marinkovic"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "46'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Rostyn Griffiths"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "56'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Ivan Franjic"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "80'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Liam Miller"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "85'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Thomas Broich"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "90'+1'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Shane Smeltz"
+]
+}
+]
+},
+{
+"id": "371613",
+"data_hora": "2014-03-01T06:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Central Coast Mariners FC",
+"mandante_id": "5325",
+"visitante": "Sydney FC",
+"visitante_id": "5327",
+"gols_mandante": "2",
+"gols_visitante": "1",
+"estadio": "polytec Stadium",
+"cidade": "New South Wales",
+"publico": 0,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "24'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Aaron Calver"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "26'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Seung-Yong Kim"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "34'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Marcel Seip"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "44'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Alessandro Del Piero"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "62'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Richard Garcia"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "69'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Hagi Gligor"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "75'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Mitchell Duke"
+]
+}
+]
+},
+{
+"id": "371614",
+"data_hora": "2014-03-01T08:45Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne City FC",
+"mandante_id": "11143",
+"visitante": "Melbourne Victory",
+"visitante_id": "5328",
+"gols_mandante": "4",
+"gols_visitante": "0",
+"estadio": "AAMI Park",
+"cidade": "Melbourne",
+"publico": 25546,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "9'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Orlando Engelaar"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "15'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Mate Dugandzic"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "28'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jonatan Germano"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "37'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Patrick Kisnorbo"
+]
+},
+{
+"tipo": "Red Card",
+"minuto": "41'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": true,
+"jogadores": [
+"Nicholas Ansell"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "45'+1'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Adama Traoré"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "45'+1'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Mate Dugandzic"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "48'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jason Hoffman"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "71'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"David Williams"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "83'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"David Williams"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "86'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Harry Kewell"
+]
+}
+]
+},
+{
+"id": "371616",
+"data_hora": "2014-03-02T06:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Western Sydney Wanderers FC",
+"mandante_id": "13696",
+"visitante": "Newcastle Jets",
+"visitante_id": "5323",
+"gols_mandante": "0",
+"gols_visitante": "2",
+"estadio": "Parramatta Stadium",
+"cidade": null,
+"publico": 12079,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "19'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Joel Griffiths"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "34'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Mark Bridge"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "37'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Kew Jaliens"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "49'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Kew Jaliens"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "64'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Adam Taggart"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "78'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Matthew Spiranovic"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "82'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"James Virgili"
+]
+}
+]
+},
+{
+"id": "371617",
+"data_hora": "2014-03-07T08:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne Victory",
+"mandante_id": "5328",
+"visitante": "Central Coast Mariners FC",
+"visitante_id": "5325",
+"gols_mandante": "3",
+"gols_visitante": "1",
+"estadio": "AAMI Park",
+"cidade": "Melbourne",
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "31'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"James Jeggo"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "36'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Zachary Anderson"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "63'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Zachary Anderson"
+]
+},
+{
+"tipo": "Penalty - Scored",
+"minuto": "77'",
+"lado": "home",
+"gol": true,
+"penalti": true,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"James Troisi"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "81'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"James Jeggo"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "87'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Rashid Mahazi"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "90'+2'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Kosta Barbarouses"
+]
+}
+]
+},
+{
+"id": "371618",
+"data_hora": "2014-03-08T06:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Newcastle Jets",
+"mandante_id": "5323",
+"visitante": "Melbourne City FC",
+"visitante_id": "11143",
+"gols_mandante": "1",
+"gols_visitante": "0",
+"estadio": "McDonald Jones Stadium",
+"cidade": "Newcastle, New South Wales",
+"publico": 0,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "24'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Josh Mitchell"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "50'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Orlando Engelaar"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "53'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Adam Taggart"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "80'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Ruben Zadkovich"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Mitchell Oxborrow"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"David Carney"
+]
+}
+]
+},
+{
+"id": "371619",
+"data_hora": "2014-03-08T08:45Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Sydney FC",
+"mandante_id": "5327",
+"visitante": "Western Sydney Wanderers FC",
+"visitante_id": "13696",
+"gols_mandante": "3",
+"gols_visitante": "1",
+"estadio": "Allianz Stadium",
+"cidade": "Sydney",
+"publico": 40285,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "22'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Brendon Santalab"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "27'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Matthew Jurman"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "49'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Shinji Ono"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "59'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Matthew Jurman"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "75'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Richard Garcia"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "78'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Aaron Mooy"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "86'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Ali Abbas"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "88'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Aaron Calver"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "88'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Labinot Haliti"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'+1'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Nikolai Topor-Stanley"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'+2'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jérôme Polenz"
+]
+},
+{
+"tipo": "Penalty - Scored",
+"minuto": "90'+3'",
+"lado": "home",
+"gol": true,
+"penalti": true,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Ali Abbas"
+]
+}
+]
+},
+{
+"id": "371621",
+"data_hora": "2014-03-09T04:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Wellington Phoenix",
+"mandante_id": "8352",
+"visitante": "Perth Glory FC",
+"visitante_id": "5322",
+"gols_mandante": "1",
+"gols_visitante": "1",
+"estadio": "Sky Stadium",
+"cidade": "Wellington",
+"publico": 0,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "30'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jack Clisby"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "32'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Carlos Hernandez"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "34'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"William Gallas"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "85'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Kenny Cunningham"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'+3'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Nebojsa Marinkovic"
+]
+}
+]
+},
+{
+"id": "371620",
+"data_hora": "2014-03-09T06:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Brisbane Roar FC",
+"mandante_id": "5326",
+"visitante": "Adelaide United FC",
+"visitante_id": "5321",
+"gols_mandante": "2",
+"gols_visitante": "1",
+"estadio": "Suncorp Stadium",
+"cidade": "Brisbane",
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "22'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Besart Berisha"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "30'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Luke Brattan"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "36'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Cameron Watson"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "40'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Fábio Ferreira"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "51'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Besart Berisha"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "61'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jonathan McKain"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "90'+3'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Jeronimo Neumann"
+]
+}
+]
+},
+{
+"id": "371622",
+"data_hora": "2014-03-14T08:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Sydney FC",
+"mandante_id": "5327",
+"visitante": "Brisbane Roar FC",
+"visitante_id": "5326",
+"gols_mandante": "1",
+"gols_visitante": "1",
+"estadio": "Allianz Stadium",
+"cidade": "Sydney",
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "23'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Besart Berisha"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "35'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Sebastian Ryall"
+]
+},
+{
+"tipo": "Red Card",
+"minuto": "40'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": true,
+"jogadores": [
+"Besart Berisha"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "40'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Sebastian Ryall"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "68'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Corey Brown"
+]
+}
+]
+},
+{
+"id": "388124",
+"data_hora": "2014-03-15T06:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Western Sydney Wanderers FC",
+"mandante_id": "13696",
+"visitante": "Adelaide United FC",
+"visitante_id": "5321",
+"gols_mandante": "0",
+"gols_visitante": "0",
+"estadio": "Parramatta Stadium",
+"cidade": null,
+"publico": 11982,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "9'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Adam D'Apuzzo"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "57'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Shannon Cole"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'+3'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Isaías "
+]
+}
+]
+},
+{
+"id": "371625",
+"data_hora": "2014-03-15T08:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Central Coast Mariners FC",
+"mandante_id": "5325",
+"visitante": "Newcastle Jets",
+"visitante_id": "5323",
+"gols_mandante": "3",
+"gols_visitante": "1",
+"estadio": "polytec Stadium",
+"cidade": "New South Wales",
+"publico": 7455,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "1'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Eddy Bosnar"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "6'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Bernie Ibini-Isei"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "13'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Zachary Anderson"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "18'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Zenon Caravella"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "23'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Joel Griffiths"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "81'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Benjamin Kantarovski"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "88'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Glen Trifiro"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'+2'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Josh Mitchell"
+]
+}
+]
+},
+{
+"id": "371624",
+"data_hora": "2014-03-15T10:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Perth Glory FC",
+"mandante_id": "5322",
+"visitante": "Melbourne Victory",
+"visitante_id": "5328",
+"gols_mandante": "1",
+"gols_visitante": "2",
+"estadio": "HBF Park",
+"cidade": "Perth",
+"publico": 0,
+"lances": [
+{
+"tipo": "Own Goal",
+"minuto": "28'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": true,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Mark Milligan"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "32'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Rostyn Griffiths"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "37'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Sidnei"
+]
+},
+{
+"tipo": "Penalty - Scored",
+"minuto": "40'",
+"lado": "away",
+"gol": true,
+"penalti": true,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Mark Milligan"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "45'+2'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jacob Burns"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "74'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Matthew Davies"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "90'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Archie Thompson"
+]
+}
+]
+},
+{
+"id": "371626",
+"data_hora": "2014-03-16T05:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne City FC",
+"mandante_id": "11143",
+"visitante": "Wellington Phoenix",
+"visitante_id": "8352",
+"gols_mandante": "2",
+"gols_visitante": "2",
+"estadio": "AAMI Park",
+"cidade": "Melbourne",
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "6'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Roy Krishna"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "20'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Roy Krishna"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "29'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Jonatan Germano"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "30'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Ben Sigmund"
+]
+},
+{
+"tipo": "Red Card",
+"minuto": "33'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": true,
+"jogadores": [
+"Ben Sigmund"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "56'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Tyler Boyd"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "61'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Manny Muscat"
+]
+},
+{
+"tipo": "Penalty - Scored",
+"minuto": "62'",
+"lado": "home",
+"gol": true,
+"penalti": true,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"David Williams"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "70'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jonatan Germano"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "85'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Andrew Durante"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'+3'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Ben Garuccio"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'+4'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Iain Ramsay"
+]
+}
+]
+},
+{
+"id": "371627",
+"data_hora": "2014-03-21T08:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Adelaide United FC",
+"mandante_id": "5321",
+"visitante": "Sydney FC",
+"visitante_id": "5327",
+"gols_mandante": "3",
+"gols_visitante": "1",
+"estadio": "Coopers Stadium",
+"cidade": "Adelaide",
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "13'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Fábio Ferreira"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "29'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Alec Urosevski"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "31'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Sasa Ognenovski"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "31'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Tarek Elrich"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "37'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Richard Garcia"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "54'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Sergio Cirio"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "59'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Joel Chianese"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "74'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Matt Thompson"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "84'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Terry Antonis"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "88'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Bruce Djité"
+]
+}
+]
+},
+{
+"id": "388123",
+"data_hora": "2014-03-22T06:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Newcastle Jets",
+"mandante_id": "5323",
+"visitante": "Wellington Phoenix",
+"visitante_id": "8352",
+"gols_mandante": "5",
+"gols_visitante": "0",
+"estadio": "McDonald Jones Stadium",
+"cidade": "Newcastle, New South Wales",
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "35'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Emile Heskey"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "36'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Josh Brillante"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "46'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Joel Griffiths"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "57'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Adam Taggart"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "75'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Ruben Zadkovich"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "77'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Adam Taggart"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "77'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Kenny Cunningham"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "90'+3'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Michael Bridges"
+]
+}
+]
+},
+{
+"id": "371629",
+"data_hora": "2014-03-22T08:45Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Brisbane Roar FC",
+"mandante_id": "5326",
+"visitante": "Melbourne Victory",
+"visitante_id": "5328",
+"gols_mandante": "1",
+"gols_visitante": "0",
+"estadio": "Suncorp Stadium",
+"cidade": "Brisbane",
+"publico": 17968,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "38'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Leigh Broxham"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "69'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Luke Brattan"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "89'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"James Jeggo"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "90'+2'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Luke Brattan"
+]
+}
+]
+},
+{
+"id": "371630",
+"data_hora": "2014-03-23T04:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne City FC",
+"mandante_id": "11143",
+"visitante": "Central Coast Mariners FC",
+"visitante_id": "5325",
+"gols_mandante": "1",
+"gols_visitante": "2",
+"estadio": "AAMI Park",
+"cidade": "Melbourne",
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "34'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Orlando Engelaar"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "35'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jonatan Germano"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "45'+2'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Seung-Yong Kim"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "59'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Nick Fitzgerald"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "77'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Bernie Ibini-Isei"
+]
+}
+]
+},
+{
+"id": "388122",
+"data_hora": "2014-03-23T06:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Western Sydney Wanderers FC",
+"mandante_id": "13696",
+"visitante": "Perth Glory FC",
+"visitante_id": "5322",
+"gols_mandante": "3",
+"gols_visitante": "0",
+"estadio": "Parramatta Stadium",
+"cidade": null,
+"publico": 12128,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "4'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Shannon Cole"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "25'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Matthew Davies"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "42'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Jérôme Polenz"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "44'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Ryan Edwards"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "55'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jérôme Polenz"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "61'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Mark Bridge"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "78'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Tomi Juric"
+]
+}
+]
+},
+{
+"id": "371632",
+"data_hora": "2014-03-28T09:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Brisbane Roar FC",
+"mandante_id": "5326",
+"visitante": "Melbourne City FC",
+"visitante_id": "11143",
+"gols_mandante": "2",
+"gols_visitante": "1",
+"estadio": "Suncorp Stadium",
+"cidade": "Brisbane",
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "18'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Aziz Behich"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "36'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Dimitrios Petratos"
+]
+},
+{
+"tipo": "Red Card",
+"minuto": "49'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": true,
+"jogadores": [
+"Besart Berisha"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "53'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Rob Wielaert"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "73'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Henrique"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Stefan Mauk"
+]
+}
+]
+},
+{
+"id": "388121",
+"data_hora": "2014-03-29T06:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Central Coast Mariners FC",
+"mandante_id": "5325",
+"visitante": "Western Sydney Wanderers FC",
+"visitante_id": "13696",
+"gols_mandante": "2",
+"gols_visitante": "1",
+"estadio": "polytec Stadium",
+"cidade": "New South Wales",
+"publico": 13157,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "32'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Joshua Rose"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "36'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Seung-Yong Kim"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "40'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Nikolai Topor-Stanley"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "61'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"John Hutchinson"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "90'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Bernie Ibini-Isei"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'+4'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Liam Reddy"
+]
+}
+]
+},
+{
+"id": "371635",
+"data_hora": "2014-03-29T08:45Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne Victory",
+"mandante_id": "5328",
+"visitante": "Sydney FC",
+"visitante_id": "5327",
+"gols_mandante": "1",
+"gols_visitante": "1",
+"estadio": "AAMI Park",
+"cidade": "Melbourne",
+"publico": 0,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "45'+2'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Pablo Contreras"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "48'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Joel Chianese"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "55'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"James Jeggo"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "58'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Ali Abbas"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "60'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Joel Chianese"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "64'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"James Troisi"
+]
+}
+]
+},
+{
+"id": "388120",
+"data_hora": "2014-03-30T02:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Wellington Phoenix",
+"mandante_id": "8352",
+"visitante": "Adelaide United FC",
+"visitante_id": "5321",
+"gols_mandante": "0",
+"gols_visitante": "1",
+"estadio": "Sky Stadium",
+"cidade": "Wellington",
+"publico": 0,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "12'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Shaun Timmins"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "37'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Michael Marrone"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "53'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Matthew Ridenton"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "57'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Andrew Durante"
+]
+},
+{
+"tipo": "Penalty - Scored",
+"minuto": "58'",
+"lado": "away",
+"gol": true,
+"penalti": true,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Marcelo Carrusca"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "75'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Vince Lia"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "78'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Manny Muscat"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "81'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Bruce Djité"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "88'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Isaías "
+]
+}
+]
+},
+{
+"id": "388119",
+"data_hora": "2014-03-30T08:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Perth Glory FC",
+"mandante_id": "5322",
+"visitante": "Newcastle Jets",
+"visitante_id": "5323",
+"gols_mandante": "2",
+"gols_visitante": "1",
+"estadio": "HBF Park",
+"cidade": "Perth",
+"publico": 0,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "45'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Joshua Risdon"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "61'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Adam Taggart"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "76'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Steven McGarry"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "81'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Sidnei"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "84'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Nebojsa Marinkovic"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "85'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Chris Harold"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'+1'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Emile Heskey"
+]
+}
+]
+},
+{
+"id": "371637",
+"data_hora": "2014-04-04T08:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Adelaide United FC",
+"mandante_id": "5321",
+"visitante": "Melbourne City FC",
+"visitante_id": "11143",
+"gols_mandante": "2",
+"gols_visitante": "2",
+"estadio": "Coopers Stadium",
+"cidade": "Adelaide",
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "1'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Marcelo Carrusca"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "18'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jeronimo Neumann"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "32'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Tarek Elrich"
+]
+},
+{
+"tipo": "Penalty - Scored",
+"minuto": "33'",
+"lado": "away",
+"gol": true,
+"penalti": true,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"David Williams"
+]
+},
+{
+"tipo": "Red Card",
+"minuto": "35'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": true,
+"jogadores": [
+"Tarek Elrich"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "36'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Eugene Galekovic"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "37'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Michael Zullo"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "42'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Mate Dugandzic"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "45'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Tando Velaphi"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "48'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Marcelo Carrusca"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "49'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"David Williams"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "61'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Nick Kalmar"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "70'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Isaías "
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "80'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Aziz Behich"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "80'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jordan Elsey"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "90'+3'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Fábio Ferreira"
+]
+}
+]
+},
+{
+"id": "388118",
+"data_hora": "2014-04-05T06:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Newcastle Jets",
+"mandante_id": "5323",
+"visitante": "Melbourne Victory",
+"visitante_id": "5328",
+"gols_mandante": "2",
+"gols_visitante": "2",
+"estadio": "McDonald Jones Stadium",
+"cidade": "Newcastle, New South Wales",
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "18'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Adam Taggart"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "21'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Mark Milligan"
+]
+},
+{
+"tipo": "Own Goal",
+"minuto": "22'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": true,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Adrian Leijer"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "45'+1'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"James Troisi"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "62'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Emile Heskey"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "63'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Kosta Barbarouses"
+]
+},
+{
+"tipo": "Penalty - Scored",
+"minuto": "86'",
+"lado": "away",
+"gol": true,
+"penalti": true,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Mark Milligan"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'+4'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Ruben Zadkovich"
+]
+}
+]
+},
+{
+"id": "371640",
+"data_hora": "2014-04-05T08:45Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Western Sydney Wanderers FC",
+"mandante_id": "13696",
+"visitante": "Brisbane Roar FC",
+"visitante_id": "5326",
+"gols_mandante": "1",
+"gols_visitante": "1",
+"estadio": "Parramatta Stadium",
+"cidade": null,
+"publico": 15573,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "35'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Liam Miller"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "61'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Tomi Juric"
+]
+}
+]
+},
+{
+"id": "371639",
+"data_hora": "2014-04-05T10:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Perth Glory FC",
+"mandante_id": "5322",
+"visitante": "Central Coast Mariners FC",
+"visitante_id": "5325",
+"gols_mandante": "3",
+"gols_visitante": "1",
+"estadio": "HBF Park",
+"cidade": "Perth",
+"publico": 0,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "7'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"John Hutchinson"
+]
+},
+{
+"tipo": "Penalty - Scored",
+"minuto": "8'",
+"lado": "home",
+"gol": true,
+"penalti": true,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Steven McGarry"
+]
+},
+{
+"tipo": "Penalty - Scored",
+"minuto": "19'",
+"lado": "away",
+"gol": true,
+"penalti": true,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Nick Fitzgerald"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "23'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Eddy Bosnar"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "26'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Matt Simon"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "71'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Sidnei"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "79'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jack Clisby"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "82'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Rostyn Griffiths"
+]
+},
+{
+"tipo": "Own Goal",
+"minuto": "85'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": true,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Zachary Anderson"
+]
+}
+]
+},
+{
+"id": "388117",
+"data_hora": "2014-04-06T06:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Sydney FC",
+"mandante_id": "5327",
+"visitante": "Wellington Phoenix",
+"visitante_id": "8352",
+"gols_mandante": "4",
+"gols_visitante": "1",
+"estadio": "Allianz Stadium",
+"cidade": "Sydney",
+"publico": 0,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "32'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jeremy Brockie"
+]
+},
+{
+"tipo": "Penalty - Scored",
+"minuto": "33'",
+"lado": "home",
+"gol": true,
+"penalti": true,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Alessandro Del Piero"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "34'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Milos Dimitrijevic"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "36'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Ben Sigmund"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "36'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Matthew Jurman"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "37'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Vedran Janjetovic"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "45'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Alessandro Del Piero"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "55'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Nikola Petkovic"
+]
+},
+{
+"tipo": "Penalty - Scored",
+"minuto": "56'",
+"lado": "away",
+"gol": true,
+"penalti": true,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Carlos Hernandez"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "57'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Sebastian Ryall"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "60'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Ali Abbas"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "68'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Alessandro Del Piero"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "74'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Michael Boxall"
+]
+}
+]
+},
+{
+"id": "371642",
+"data_hora": "2014-04-11T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Newcastle Jets",
+"mandante_id": "5323",
+"visitante": "Adelaide United FC",
+"visitante_id": "5321",
+"gols_mandante": "2",
+"gols_visitante": "0",
+"estadio": "McDonald Jones Stadium",
+"cidade": "Newcastle, New South Wales",
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "21'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Joel Griffiths"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "70'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Benjamin Kantarovski"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "80'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Nicholas Ward"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "86'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Ruben Zadkovich"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "87'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Michael Bridges"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "88'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jordan Elsey"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "90'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Adam Taggart"
+]
+}
+]
+},
+{
+"id": "371644",
+"data_hora": "2014-04-12T05:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Wellington Phoenix",
+"mandante_id": "8352",
+"visitante": "Melbourne Victory",
+"visitante_id": "5328",
+"gols_mandante": "1",
+"gols_visitante": "4",
+"estadio": "Sky Stadium",
+"cidade": "Wellington",
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "1'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Archie Thompson"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "20'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Nicholas Ansell"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "29'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"James Troisi"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "34'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Kenny Cunningham"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "45'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Guilherme Finkler"
+]
+},
+{
+"tipo": "Red Card",
+"minuto": "57'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": true,
+"jogadores": [
+"Shaun Timmins"
+]
+},
+{
+"tipo": "Penalty - Scored",
+"minuto": "59'",
+"lado": "away",
+"gol": true,
+"penalti": true,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Mark Milligan"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "81'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jeremy Brockie"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "90'+3'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Jeremy Brockie"
+]
+}
+]
+},
+{
+"id": "388116",
+"data_hora": "2014-04-12T07:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne City FC",
+"mandante_id": "11143",
+"visitante": "Western Sydney Wanderers FC",
+"visitante_id": "13696",
+"gols_mandante": "2",
+"gols_visitante": "3",
+"estadio": "AAMI Park",
+"cidade": "Melbourne",
+"publico": 10003,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "8'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Iacopo La Rocca"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "27'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Nikolai Topor-Stanley"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "28'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Nikolai Topor-Stanley"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "34'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Orlando Engelaar"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "45'+2'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Harry Kewell"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "49'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Youssouf Hersi"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "50'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Patrick Kisnorbo"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "53'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Ben Garuccio"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "65'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Adam D'Apuzzo"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "68'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Mate Dugandzic"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "72'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Jason Hoffman"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "81'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Brendon Santalab"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "82'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Mateo Poljak"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "86'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Youssouf Hersi"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'+5'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Rob Wielaert"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'+6'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Brendon Santalab"
+]
+}
+]
+},
+{
+"id": "371645",
+"data_hora": "2014-04-12T09:45Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Brisbane Roar FC",
+"mandante_id": "5326",
+"visitante": "Central Coast Mariners FC",
+"visitante_id": "5325",
+"gols_mandante": "0",
+"gols_visitante": "2",
+"estadio": "Suncorp Stadium",
+"cidade": "Brisbane",
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "22'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Nick Fitzgerald"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "28'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Anthony Cáceres"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "53'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Ivan Franjic"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "65'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Luke Brattan"
+]
+}
+]
+},
+{
+"id": "388115",
+"data_hora": "2014-04-13T07:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Sydney FC",
+"mandante_id": "5327",
+"visitante": "Perth Glory FC",
+"visitante_id": "5322",
+"gols_mandante": "2",
+"gols_visitante": "1",
+"estadio": "Allianz Stadium",
+"cidade": "Sydney",
+"publico": 0,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "30'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jacob Burns"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "38'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Terry Antonis"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "45'+1'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Rostyn Griffiths"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "51'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Rostyn Griffiths"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "90'+3'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Richard Garcia"
+]
+}
+]
+},
+{
+"id": "392044",
+"data_hora": "2014-04-18T09:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Melbourne Victory",
+"mandante_id": "5328",
+"visitante": "Sydney FC",
+"visitante_id": "5327",
+"gols_mandante": "2",
+"gols_visitante": "1",
+"estadio": null,
+"cidade": null,
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "19'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Archie Thompson"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "33'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Sebastian Ryall"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "53'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Pablo Contreras"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "75'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Nicholas Ansell"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "87'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Mark Milligan"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "90'+1'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Guilherme Finkler"
+]
+}
+]
+},
+{
+"id": "392043",
+"data_hora": "2014-04-19T06:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Central Coast Mariners FC",
+"mandante_id": "5325",
+"visitante": "Adelaide United FC",
+"visitante_id": "5321",
+"gols_mandante": "1",
+"gols_visitante": "0",
+"estadio": "polytec Stadium",
+"cidade": "New South Wales",
+"publico": 0,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "24'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Michael Zullo"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "65'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Cameron Watson"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "67'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Bernie Ibini-Isei"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "79'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Isaías "
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Eddy Bosnar"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Marcelo Carrusca"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'+4'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Zachary Anderson"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'+4'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jonathan McKain"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "90'+7'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Awer Mabil"
+]
+}
+]
+},
+{
+"id": "392068",
+"data_hora": "2014-04-26T08:30Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Western Sydney Wanderers FC",
+"mandante_id": "13696",
+"visitante": "Central Coast Mariners FC",
+"visitante_id": "5325",
+"gols_mandante": "2",
+"gols_visitante": "0",
+"estadio": "Parramatta Stadium",
+"cidade": null,
+"publico": 0,
+"lances": [
+{
+"tipo": "Goal",
+"minuto": "31'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Youssouf Hersi"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "41'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Nikolai Topor-Stanley"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "50'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Eddy Bosnar"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "74'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Shinji Ono"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "75'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Iacopo La Rocca"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "77'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Seung-Yong Kim"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "81'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Iacopo La Rocca"
+]
+}
+]
+},
+{
+"id": "392067",
+"data_hora": "2014-04-27T07:00Z",
+"situacao": "STATUS_FULL_TIME",
+"mandante": "Brisbane Roar FC",
+"mandante_id": "5326",
+"visitante": "Melbourne Victory",
+"visitante_id": "5328",
+"gols_mandante": "1",
+"gols_visitante": "0",
+"estadio": "Suncorp Stadium",
+"cidade": "Brisbane",
+"publico": 0,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "6'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Adama Traoré"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "58'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Besart Berisha"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "67'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Leigh Broxham"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "79'",
+"lado": "home",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Liam Miller"
+]
+}
+]
+},
+{
+"id": "392384",
+"data_hora": "2014-05-04T06:00Z",
+"situacao": "STATUS_FINAL_AET",
+"mandante": "Brisbane Roar FC",
+"mandante_id": "5326",
+"visitante": "Western Sydney Wanderers FC",
+"visitante_id": "13696",
+"gols_mandante": "2",
+"gols_visitante": "1",
+"estadio": "Suncorp Stadium",
+"cidade": "Brisbane",
+"publico": 51153,
+"lances": [
+{
+"tipo": "Yellow Card",
+"minuto": "24'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Brendon Santalab"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "39'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Adam D'Apuzzo"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "56'",
+"lado": "away",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Matthew Spiranovic"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "59'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Youssouf Hersi"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "86'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Besart Berisha"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "102'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Mateo Poljak"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "105'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Jérôme Polenz"
+]
+},
+{
+"tipo": "Goal",
+"minuto": "108'",
+"lado": "home",
+"gol": true,
+"penalti": false,
+"contra": false,
+"amarelo": false,
+"vermelho": false,
+"jogadores": [
+"Henrique"
+]
+},
+{
+"tipo": "Yellow Card",
+"minuto": "115'",
+"lado": "away",
+"gol": false,
+"penalti": false,
+"contra": false,
+"amarelo": true,
+"vermelho": false,
+"jogadores": [
+"Aaron Mooy"
+]
+}
+]
+}
+]

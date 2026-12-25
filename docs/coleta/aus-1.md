@@ -18,7 +18,16 @@ D-124: os jogos da fase regular de 1984 a 1993/94, e de 1994/95 e 1995/96 (esten
 nas temporadas em que a tabela refeita fecha com a da RSSSF, a fase final de 1989/90 e 1990/91, as datas e os mandos que
 faltam na RSSSF e os artilheiros; `data/coleta/aus-1/ozfootball/`);
 Wikipédia em inglês (lista de campeões com o vice, artigos das temporadas e dos clubes, em `data/coleta/aus-1/wikipedia/`).
-A ESPN não foi usada; o transfermarkt só confirma datas (revisão AUS1).
+Fontes novas das pendências de fonte de 25/12/2026, só na A-League (2005/06 em diante) e só no jogo com o mesmo placar do
+pacote: o transfermarkt (`baixar_tm.py`, rodadas e fase final, `data/coleta/aus-1/transfermarkt/`: autores dos gols
+quando somam o placar, lado a lado, e público) e a ESPN (`baixar_espn.py`, liga aus.1, `data/coleta/aus-1/espn/`:
+estádio, cartões amarelos e vermelhos, o público e os autores que o transfermarkt não deu, e a hora). As datas, os mandos
+e os placares não mudam por elas. Artilheiros da A-League: a soma dos gols com autor contra o infobox da Wikipédia en (D-75).
+Também das pendências de fonte: 1984 entra com os jogos do ozfootball (a página repetia 3 blocos de jogo; sem as cópias, a
+tabela fecha com a da RSSSF); de 1996/97 a 2003/04, os autores e o público dos jogos da RSSSF pelas páginas das rodadas e
+da fase final do ozfootball (quando a lista de gols de cada lado soma o placar). Procurados sem proveito: FBref (403), o
+site da A-League (aleagues.com.au, jogos num widget da Opta), o Trove (a API pede chave) e os artigos de temporada dos
+clubes de 1977 a 1983 na Wikipédia en (copiam o ozfootball: não são 3ª fonte para as datas e os mandos).
 
 **Clubes:** 55, com o país (os da Nova Zelândia: Football Kingz, New Zealand Knights, Wellington Phoenix e Auckland
 FC). Nome atual (ou o último); homônimos de outro país com a cidade (Western United de Melbourne, Carlton de Melbourne,
@@ -39,14 +48,20 @@ um clube em dois jogos no dia (menos onde o transfermarkt confirma a do ogol). C
 `coleta/aus-1/explicacoes.py`. Classificação (D-02): o campeão e o vice; em 2002/03 o grupo dos 6 pela tabela publicada
 (D-74); depois os eliminados por fase alcançada e, na mesma fase, pelos pontos da campanha toda; os outros pela tabela.
 Os números somam a fase regular (tabela da RSSSF) e a fase final. Artilheiros só onde duas fontes conferem (D-75). Hora:
-a local da cidade do mandante, de 2009/10 em diante (o ogol dá a de Brasília).
+a local da cidade do mandante: a do ogol (de Brasília, convertida) de 2009/10 em diante (o transfermarkt confere); onde o
+pacote não tem hora (2005/06 a 2008/09, a fase final, alguns jogos), a da ESPN quando bate, a até 5 minutos, com a do ogol
+ou, sem ela, com a do transfermarkt (fica a hora marcada da outra fonte); sem as duas, fica vazia.
+**D-228:** o jogo da rodada de vários dias, sem o dia em nenhuma fonte, fica sem data, com "data entre X e Y (a página dá
+só o intervalo)" na observação: 161 jogos (1994/95 129, 1999/00 3, 2000/01 29). O 1º dia fica só por dentro do código (ordem e casamento
+com as outras fontes).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 
-**Edições sem os jogos da fase regular:** 2 (1984, 1986).
+**Edições sem os jogos da fase regular:** 1 (1986).
 
-**Resumo:** 8048 jogos, 5256 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 8384 jogos, 19001 gols com autor, 11503 cartões (ESPN, A-League), 2920 jogos com estádio, 6390 com
+público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessível os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -57,7 +72,7 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 | 1981 | 16 | 240 | 626 | 0 | ogol | Hakoah Sydney City East | South Melbourne |
 | 1982 | 16 | 240 | 701 | 0 | ogol | Hakoah Sydney City East | St George |
 | 1983 | 16 | 240 | 638 | 0 | ogol | St George | Hakoah Sydney City East |
-| 1984 | 24 | 14 | 51 | 0 | RSSSF | South Melbourne | Sydney Olympic |
+| 1984 | 24 | 350 | 969 | 869 | ozfootball | South Melbourne | Sydney Olympic |
 | 1985 | 24 | 278 | 757 | 694 | ozfootball | Brunswick Zebras | Hakoah Sydney City East |
 | 1986 | 24 | 0 | 0 | 0 | nenhuma | Adelaide City | Sydney Olympic |
 | 1987 | 13 | 30 | 78 | 0 | RSSSF | APIA Leichhardt | Preston Lions |
@@ -70,35 +85,35 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 | 1993/94 | 14 | 191 | 515 | 509 | ozfootball | Adelaide City | Melbourne Knights |
 | 1994/95 | 13 | 165 | 473 | 447 | ozfootball | Melbourne Knights | Adelaide City |
 | 1995/96 | 12 | 207 | 599 | 582 | ozfootball | Melbourne Knights | Marconi Stallions |
-| 1996/97 | 14 | 191 | 598 | 0 | RSSSF | Brisbane Strikers | Sydney United |
-| 1997/98 | 14 | 191 | 537 | 0 | RSSSF | South Melbourne | Carlton de Melbourne |
-| 1998/99 | 15 | 219 | 625 | 0 | RSSSF | South Melbourne | Sydney United |
-| 1999/00 | 16 | 279 | 799 | 7 | RSSSF | Wollongong Wolves | Perth Glory |
-| 2000/01 | 16 | 249 | 809 | 3 | RSSSF | Wollongong Wolves | South Melbourne |
-| 2001/02 | 13 | 165 | 471 | 1 | RSSSF | Sydney Olympic | Perth Glory |
-| 2002/03 | 13 | 186 | 572 | 64 | RSSSF | Perth Glory | Sydney Olympic |
-| 2003/04 | 13 | 165 | 438 | 27 | RSSSF | Perth Glory | Parramatta Power |
-| 2005/06 | 8 | 90 | 244 | 12 | ogol | Sydney FC | Central Coast Mariners |
-| 2006/07 | 8 | 90 | 234 | 0 | ogol | Melbourne Victory | Adelaide United |
-| 2007/08 | 8 | 90 | 233 | 0 | ogol | Newcastle Jets | Central Coast Mariners |
-| 2008/09 | 8 | 90 | 262 | 13 | ogol | Melbourne Victory | Adelaide United |
-| 2009/10 | 10 | 142 | 369 | 21 | ogol | Sydney FC | Melbourne Victory |
-| 2010/11 | 11 | 172 | 452 | 0 | ogol | Brisbane Roar | Central Coast Mariners |
-| 2011/12 | 10 | 142 | 390 | 3 | ogol | Brisbane Roar | Perth Glory |
-| 2012/13 | 10 | 140 | 381 | 0 | ogol | Central Coast Mariners | Western Sydney Wanderers |
-| 2013/14 | 10 | 140 | 381 | 0 | ogol | Brisbane Roar | Western Sydney Wanderers |
-| 2014/15 | 10 | 140 | 417 | 0 | ogol | Melbourne Victory | Sydney FC |
-| 2015/16 | 10 | 140 | 444 | 0 | ogol | Adelaide United | Western Sydney Wanderers |
-| 2016/17 | 10 | 140 | 419 | 0 | ogol | Sydney FC | Melbourne Victory |
-| 2017/18 | 10 | 140 | 422 | 0 | ogol | Melbourne Victory | Newcastle Jets |
-| 2018/19 | 10 | 140 | 440 | 0 | ogol | Sydney FC | Perth Glory |
-| 2019/20 | 11 | 148 | 431 | 1 | ogol | Sydney FC | Melbourne City |
-| 2020/21 | 12 | 161 | 471 | 0 | ogol | Melbourne City | Sydney FC |
-| 2021/22 | 12 | 163 | 473 | 0 | ogol | Western United de Melbourne | Melbourne City |
-| 2022/23 | 12 | 163 | 500 | 0 | ogol | Central Coast Mariners | Melbourne City |
-| 2023/24 | 12 | 169 | 556 | 0 | ogol | Central Coast Mariners | Melbourne Victory |
-| 2024/25 | 13 | 176 | 573 | 0 | ogol | Melbourne City | Melbourne Victory |
-| 2025/26 | 12 | 163 | 460 | 0 | ogol | Auckland FC | Sydney FC |
+| 1996/97 | 14 | 191 | 598 | 572 | RSSSF | Brisbane Strikers | Sydney United |
+| 1997/98 | 14 | 191 | 537 | 447 | RSSSF | South Melbourne | Carlton de Melbourne |
+| 1998/99 | 15 | 219 | 625 | 607 | RSSSF | South Melbourne | Sydney United |
+| 1999/00 | 16 | 279 | 799 | 787 | RSSSF | Wollongong Wolves | Perth Glory |
+| 2000/01 | 16 | 249 | 809 | 688 | RSSSF | Wollongong Wolves | South Melbourne |
+| 2001/02 | 13 | 165 | 471 | 448 | RSSSF | Sydney Olympic | Perth Glory |
+| 2002/03 | 13 | 186 | 572 | 569 | RSSSF | Perth Glory | Sydney Olympic |
+| 2003/04 | 13 | 165 | 438 | 438 | RSSSF | Perth Glory | Parramatta Power |
+| 2005/06 | 8 | 90 | 244 | 244 | ogol | Sydney FC | Central Coast Mariners |
+| 2006/07 | 8 | 90 | 234 | 213 | ogol | Melbourne Victory | Adelaide United |
+| 2007/08 | 8 | 90 | 233 | 226 | ogol | Newcastle Jets | Central Coast Mariners |
+| 2008/09 | 8 | 90 | 262 | 248 | ogol | Melbourne Victory | Adelaide United |
+| 2009/10 | 10 | 142 | 369 | 363 | ogol | Sydney FC | Melbourne Victory |
+| 2010/11 | 11 | 172 | 452 | 448 | ogol | Brisbane Roar | Central Coast Mariners |
+| 2011/12 | 10 | 142 | 390 | 384 | ogol | Brisbane Roar | Perth Glory |
+| 2012/13 | 10 | 140 | 381 | 381 | ogol | Central Coast Mariners | Western Sydney Wanderers |
+| 2013/14 | 10 | 140 | 381 | 381 | ogol | Brisbane Roar | Western Sydney Wanderers |
+| 2014/15 | 10 | 140 | 417 | 417 | ogol | Melbourne Victory | Sydney FC |
+| 2015/16 | 10 | 140 | 444 | 444 | ogol | Adelaide United | Western Sydney Wanderers |
+| 2016/17 | 10 | 140 | 419 | 415 | ogol | Sydney FC | Melbourne Victory |
+| 2017/18 | 10 | 140 | 422 | 422 | ogol | Melbourne Victory | Newcastle Jets |
+| 2018/19 | 10 | 140 | 440 | 434 | ogol | Sydney FC | Perth Glory |
+| 2019/20 | 11 | 148 | 431 | 431 | ogol | Sydney FC | Melbourne City |
+| 2020/21 | 12 | 161 | 471 | 471 | ogol | Melbourne City | Sydney FC |
+| 2021/22 | 12 | 163 | 473 | 467 | ogol | Western United de Melbourne | Melbourne City |
+| 2022/23 | 12 | 163 | 500 | 500 | ogol | Central Coast Mariners | Melbourne City |
+| 2023/24 | 12 | 169 | 556 | 554 | ogol | Central Coast Mariners | Melbourne Victory |
+| 2024/25 | 13 | 176 | 573 | 573 | ogol | Melbourne City | Melbourne Victory |
+| 2025/26 | 12 | 163 | 460 | 456 | ogol | Auckland FC | Sydney FC |
 
 ## Conferência e observações, edição a edição
 
@@ -107,7 +122,8 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
 - primeira edição da liga nacional; até 1983 o campeão é o primeiro da tabela.
-- datas do ogol; o ozfootball dá um dia antes em 158 dos 182 jogos, e sem 3ª fonte elas ficam (AUS1-019).
+- datas do ogol; o ozfootball dá um dia antes em 158 dos 182 jogos, e sem 3ª fonte elas ficam (AUS1-019); os artigos de temporada dos clubes na Wikipédia en dão as do ozfootball, mas copiam o ozfootball (citado em todos os jogos): não são 3ª fonte.
+- os 6 placares que diferem da matriz de resultados da Wikipédia en ficam: são os do ogol e os do ozfootball (placar e lista de gols) e fecham a tabela da RSSSF; a matriz fica sozinha.
 - Wikipédia: 173 placares iguais, 6 diferentes.
 - Diferenças: 1977-04-11 West Adelaide 0-1 Western Suburbs de Sydney (Wikipédia 0-3); 1977-05-23 West Adelaide 3-3 St George (Wikipédia 2-0); 1977-06-06 West Adelaide 1-1 South Melbourne (Wikipédia 0-2); 1977-06-27 St George 2-2 Heidelberg United (Wikipédia 1-2); 1977-07-11 St George 2-0 Footscray JUST (Wikipédia 2-2); 1977-07-25 West Adelaide 1-0 Sydney Olympic (Wikipédia 0-4).
 - Artilheiro: John Deans (Adelaide City), 16.
@@ -127,7 +143,8 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - Jogos: ogol.
 - 2 pontos por vitória e 1 por empate, e 1 ponto de bônus por vitória por 4 gols ou mais (ozfootball e Wikipédia en; o bônus está no ajuste de pontos).
 - houve uma fase final com Grand Final em ida e volta (vencedor: Sydney City), que não valia o título (Wikipédia en); os jogos dela não entram.
-- datas do ogol; o ozfootball dá um dia antes nas rodadas 1 a 6 (16 jogos), e sem 3ª fonte elas ficam (AUS1-019).
+- datas do ogol; o ozfootball dá um dia antes nas rodadas 1 a 6 (16 jogos), e sem 3ª fonte elas ficam (AUS1-019); os artigos de temporada dos clubes na Wikipédia en dão as do ozfootball, mas copiam o ozfootball (citado em todos os jogos): não são 3ª fonte.
+- os 1 placares que diferem da matriz de resultados da Wikipédia en ficam: são os do ogol e os do ozfootball (APIA Leichhardt 1-2 Brisbane City: a lista de gols dá 1-2; o placar escrito, 1-1) e fecham a tabela da RSSSF; a matriz fica sozinha.
 - Newcastle KB United 3-0 South Melbourne, decidido fora de campo: jogo dado ao adversário: o South Melbourne usou um jogador sem condição (Tony Turner; ozfootball 1979).
 - South Melbourne 0-3 Sydney Olympic, decidido fora de campo: jogo dado ao adversário: o South Melbourne usou um jogador sem condição (Tony Turner; ozfootball 1979).
 - Heidelberg United 3-0 South Melbourne, decidido fora de campo: jogo dado ao adversário: o South Melbourne usou um jogador sem condição (Tony Turner; ozfootball 1979).
@@ -149,6 +166,7 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
 - houve uma fase final depois da tabela (vencedor: Heidelberg United), que não valia o título (Wikipédia en); os jogos dela não entram.
+- os 1 placares que diferem da matriz de resultados da Wikipédia en ficam: são os do ogol e os do ozfootball (placar) e fecham a tabela da RSSSF; a matriz fica sozinha.
 - Wikipédia: 178 placares iguais, 1 diferentes.
 - Diferenças: 1980-03-16 Adelaide City 0-0 Brisbane City (Wikipédia 1-1).
 - Artilheiro: Gary Cole (Heidelberg United), 21.
@@ -174,6 +192,7 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
+- os 2 placares que diferem da matriz de resultados da Wikipédia en ficam: são os do ogol e os do ozfootball (pela lista de gols: St George 1-1 Preston Lions, com o gol contra de Odzakov, e Brisbane City 3-0 South Melbourne, com Glockner e Hamilton 2; o placar escrito dá 1-2 e 2-0) e fecham a tabela da RSSSF; a matriz fica sozinha.
 - St George x APIA Leichhardt (0000-00-00): corrigido: o ogol não tem a data; a do ozfootball (rodada 20, 30/09/1983).
 - Wikipédia: 236 placares iguais, 2 diferentes.
 - Diferenças: 1983-03-26 St George 1-1 Preston Lions (Wikipédia 1-2); 1983-04-24 Brisbane City 3-0 South Melbourne (Wikipédia 2-0).
@@ -181,10 +200,10 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 
 ### 1984
 
-- Formato: duas conferências (norte e sul), 24 clubes, e fase final (Grand Final) (sem os jogos da fase regular).
-- Jogos: RSSSF.
+- Formato: duas conferências (norte e sul), 24 clubes, e fase final (Grand Final) (jogos do ozfootball, conferidos com a tabela da RSSSF).
+- Jogos: ozfootball.
 - duas conferências (norte e sul), cada uma com a sua fase final, e a final nacional em ida e volta.
-- o ozfootball tem os 339 jogos da fase regular, mas a tabela refeita deles não fecha com a da RSSSF (Sydney Olympic 28 16-8-4 61-27 na RSSSF, 29 16-9-4 62-28 nos jogos; Canberra City 28 12-1-15 47-39 na RSSSF, 29 13-1-15 49-40 nos jogos; St George 28 8-9-11 38-41 na RSSSF, 29 8-9-12 39-43 nos jogos; Brisbane Lions 28 12-6-10 38-36 na RSSSF, 29 12-7-10 39-37 nos jogos...): ficam de fora (D-124).
+- jogos da fase regular do ozfootball (arquivo de John Punshon e Greg Stock; D-124): a tabela refeita deles fecha com a da RSSSF; 1 placar(es) pela lista de gols da página: Brunswick Zebras 1-1 West Adelaide (1984-03-11): placar da lista de gols da página (o ozfootball escreve 1-2).
 - o Newcastle KB United jogou as 7 primeiras rodadas e o Adamstown Rosebud assumiu o time, que seguiu como Newcastle Rosebud United (ozfootball, tabela de 1984; Wikipédia en Newcastle KB United); a linha e os jogos ficam com o Rosebud (D-29 e B).
 - melhor campanha da fase regular (Premier): Hakoah Sydney City East (conferência norte) e South Melbourne (conferência sul); o campeão é o vencedor da Grand Final.
 - Artilheiro: Doug Brown (South Melbourne), 22.
@@ -300,6 +319,8 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 14 clubes, e fase final (Grand Final).
 - Jogos: RSSSF.
+- autores do ozfootball (páginas das rodadas e da fase final) em 169 jogo(s), onde a lista de gols de cada lado soma o placar.
+- público do ozfootball (páginas das rodadas) em 183 jogo(s) que a RSSSF não tem.
 - o Collingwood Warriors desistiu depois da temporada (RSSSF aus97: "Collingwood Warriors withdrew after the season").
 - melhor campanha da fase regular (Premier): Sydney United; o campeão é o vencedor da Grand Final.
 - Artilheiro: David Zdrilic (Sydney United), 21.
@@ -308,6 +329,8 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 14 clubes, e fase final (Grand Final).
 - Jogos: RSSSF.
+- autores do ozfootball (páginas das rodadas e da fase final) em 151 jogo(s), onde a lista de gols de cada lado soma o placar.
+- público do ozfootball (páginas das rodadas) em 178 jogo(s) que a RSSSF não tem.
 - Diferenças: tabela, Sydney Olympic: RSSSF {'jogos': 26, 'vitorias': 10, 'empates': 5, 'derrotas': 11, 'gols_pro': 37, 'gols_contra': 43}, jogos {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 36, 'gols_contra': 44}; tabela, Newcastle Breakers: RSSSF {'jogos': 26, 'vitorias': 4, 'empates': 9, 'derrotas': 13, 'gols_pro': 30, 'gols_contra': 50}, jogos {'jogos': 26, 'vitorias': 5, 'empates': 9, 'derrotas': 12, 'gols_pro': 31, 'gols_contra': 49}.
 - Artilheiro: Damian Mori (Adelaide City), 19.
 
@@ -317,6 +340,8 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - 7 jogo(s) com o dia do ozfootball dentro da rodada de vários dias da RSSSF.
 - 3 mando(s) invertido(s) pelo ozfootball (o par tinha o mesmo mandante nos dois turnos).
+- autores do ozfootball (páginas das rodadas e da fase final) em 199 jogo(s), onde a lista de gols de cada lado soma o placar.
+- público do ozfootball (páginas das rodadas) em 213 jogo(s) que a RSSSF não tem.
 - o West Adelaide desistiu depois da temporada (RSSSF aus99: "West Adelaide Sharks withdrew after the season").
 - melhor campanha da fase regular (Premier): Sydney United; o campeão é o vencedor da Grand Final.
 - Artilheiro: Pablo Cardozo (Sydney Olympic), 18.
@@ -328,6 +353,8 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - 10 data(s) do ozfootball, que a RSSSF não tem (D-124).
 - 16 jogo(s) com o dia do ozfootball dentro da rodada de vários dias da RSSSF.
 - 3 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (sem o dia no ozfootball; D-228).
+- autores do ozfootball (páginas das rodadas e da fase final) em 266 jogo(s), onde a lista de gols de cada lado soma o placar.
+- público do ozfootball (páginas das rodadas) em 273 jogo(s) que a RSSSF não tem.
 - os Newcastle Breakers foram desfeitos: a Soccer Australia cassou a licença (Wikipédia en Newcastle Jets); o Newcastle United de 2000/01 é outro clube (D-126 a).
 - melhor campanha da fase regular (Premier): Perth Glory; o campeão é o vencedor da Grand Final.
 
@@ -339,6 +366,8 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - 93 jogo(s) com o dia do ozfootball dentro da rodada de vários dias da RSSSF.
 - 29 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (sem o dia no ozfootball; D-228).
 - 7 mando(s) invertido(s) pelo ozfootball (o par tinha o mesmo mandante nos dois turnos).
+- autores do ozfootball (páginas das rodadas e da fase final) em 196 jogo(s), onde a lista de gols de cada lado soma o placar.
+- público do ozfootball (páginas das rodadas) em 208 jogo(s) que a RSSSF não tem.
 - saíram depois da temporada o Canberra Cosmos (excluído; RSSSF aus01) e o Eastern Pride (rebaixado e desfeito; Wikipédia en Falcons 2000 SC); o Carlton desistiu no meio dela.
 - melhor campanha da fase regular (Premier): South Melbourne; o campeão é o vencedor da Grand Final.
 - Eastern Pride: -20 ponto(s) na tabela (RSSSF; perdeu todos os pontos por quebra de regulamento (RSSSF aus01: "stripped of all their points following a breach of regulations")).
@@ -349,6 +378,8 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - 4 jogo(s) com o dia do ozfootball dentro da rodada de vários dias da RSSSF.
 - 1 mando(s) invertido(s) pelo ozfootball (o par tinha o mesmo mandante nos dois turnos).
+- autores do ozfootball (páginas das rodadas e da fase final) em 151 jogo(s), onde a lista de gols de cada lado soma o placar.
+- público do ozfootball (páginas das rodadas) em 158 jogo(s) que a RSSSF não tem.
 - melhor campanha da fase regular (Premier): Perth Glory; o campeão é o vencedor da Grand Final.
 
 ### 2002/03
@@ -356,6 +387,8 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 13 clubes, grupo dos 6 primeiros e Grand Final.
 - Jogos: RSSSF.
 - depois da fase regular, os 6 primeiros jogaram um grupo em turno e returno ("Championship Playoff") e os 2 primeiros dele, a Grand Final.
+- autores do ozfootball (páginas das rodadas e da fase final) em 175 jogo(s), onde a lista de gols de cada lado soma o placar.
+- público do ozfootball (páginas das rodadas) em 184 jogo(s) que a RSSSF não tem.
 - o Adelaide City saiu da liga depois da temporada (Wikipédia en Adelaide City FC).
 - melhor campanha da fase regular (Premier): Sydney Olympic; o campeão é o vencedor da Grand Final.
 - Artilheiro: Damian Mori (Perth Glory), 24.
@@ -364,116 +397,230 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 13 clubes, e fase final (Grand Final).
 - Jogos: RSSSF.
+- autores do ozfootball (páginas das rodadas e da fase final) em 143 jogo(s), onde a lista de gols de cada lado soma o placar.
+- público do ozfootball (páginas das rodadas) em 157 jogo(s) que a RSSSF não tem.
 - Artilheiro: Ante Milicic (Parramatta Power), 20.
 
 ### 2005/06
 
 - Formato: pontos corridos, 8 clubes, e fase final (Grand Final).
 - Jogos: ogol.
-- hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo.
+- hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo; a ESPN completa onde pode (dados_espn).
+- transfermarkt (rodadas e fase final): autores dos gols em 63 jogo(s) e público em 67 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
+- ESPN (só no jogo com o mesmo placar): estádio em 87 jogo(s), 313 cartões em 83 jogo(s), público em mais 23, autores em mais 16, hora em 73 jogo(s) que não tinham.
+- autores do transfermarkt x ESPN (gols de cada lado): 60 jogos iguais, 0 diferentes.
 - melhor campanha da fase regular (Premier): Adelaide United; o campeão é o vencedor da Grand Final.
 - RSSSF: 84 placares iguais, 0 diferentes.
+- transfermarkt: 84 placares iguais, 0 diferentes.
+- ESPN: 87 placares iguais, 3 diferentes.
+- Diferenças: 2005-10-14 Adelaide United 2-4 Newcastle Jets (ESPN 2-3); 2005-12-30 New Zealand Knights 2-2 Sydney FC (ESPN 1-0); 2006-02-04 Melbourne Victory 2-1 New Zealand Knights (ESPN 0-1).
+- Artilheiro: Alex Brosque (Brisbane Roar), 8; Archie Thompson (Melbourne Victory), 8; Bobby Despotovski (Perth Glory), 8; Stewart Petrie (Central Coast Mariners), 8.
 
 ### 2006/07
 
 - Formato: pontos corridos, 8 clubes, e fase final (Grand Final).
 - Jogos: ogol.
-- hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo.
+- hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo; a ESPN completa onde pode (dados_espn).
+- transfermarkt (rodadas e fase final): autores dos gols em 25 jogo(s) e público em 27 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
+- ESPN (só no jogo com o mesmo placar): estádio em 88 jogo(s), 317 cartões em 84 jogo(s), público em mais 20, autores em mais 51, hora em 68 jogo(s) que não tinham.
+- autores do transfermarkt x ESPN (gols de cada lado): 22 jogos iguais, 0 diferentes.
 - o New Zealand Knights perdeu a licença depois da temporada (Wikipédia en New Zealand Knights FC).
 - Sydney FC: -3 ponto(s) na tabela (RSSSF; 3 pontos tirados por estourar o teto salarial (Wikipédia en: "penalised three competition points following round 18 due to salary cap breaches")).
+- artilheiro: a soma dos gols com autor dá Archie Thompson (10) e a Wikipédia en, Archie Thompson (15); sem as duas fontes iguais, fica de fora (D-75).
 - RSSSF: 84 placares iguais, 0 diferentes.
+- transfermarkt: 89 placares iguais, 1 diferentes.
+- ESPN: 88 placares iguais, 2 diferentes.
+- Diferenças: 2007-02-11 Adelaide United 1-1 Newcastle Jets (transfermarkt 5-4); 2006-09-02 Melbourne Victory 3-2 Sydney FC (ESPN 1-0); 2006-09-15 Brisbane Roar 5-0 New Zealand Knights (ESPN 1-0).
 
 ### 2007/08
 
 - Formato: pontos corridos, 8 clubes, e fase final (Grand Final).
 - Jogos: ogol.
-- hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo.
+- hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo; a ESPN completa onde pode (dados_espn).
+- transfermarkt (rodadas e fase final): autores dos gols em 8 jogo(s) e público em 15 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
+- ESPN (só no jogo com o mesmo placar): estádio em 88 jogo(s), 449 cartões em 88 jogo(s), público em mais 3, autores em mais 69, hora em 46 jogo(s) que não tinham.
+- autores do transfermarkt x ESPN (gols de cada lado): 5 jogos iguais, 0 diferentes.
 - melhor campanha da fase regular (Premier): Central Coast Mariners; o campeão é o vencedor da Grand Final.
 - RSSSF: 84 placares iguais, 0 diferentes.
+- transfermarkt: 18 placares iguais, 0 diferentes.
+- ESPN: 88 placares iguais, 1 diferentes.
+- Diferenças: 2007-10-12 Adelaide United 4-1 Melbourne Victory (ESPN 3-2).
+- Artilheiro: Joel Griffiths (Newcastle Jets), 12.
 
 ### 2008/09
 
 - Formato: pontos corridos, 8 clubes, e fase final (Grand Final).
 - Jogos: ogol.
 - 14 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
-- hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo.
+- hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo; a ESPN completa onde pode (dados_espn).
+- transfermarkt (rodadas e fase final): autores dos gols em 28 jogo(s) e público em 67 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
+- ESPN (só no jogo com o mesmo placar): estádio em 90 jogo(s), 324 cartões em 85 jogo(s), público em mais 2, autores em mais 49, hora em 25 jogo(s) que não tinham.
+- autores do transfermarkt x ESPN (gols de cada lado): 24 jogos iguais, 1 diferentes.
 - RSSSF: 84 placares iguais, 0 diferentes.
+- transfermarkt: 87 placares iguais, 1 diferentes.
+- ESPN: 90 placares iguais, 0 diferentes.
+- Diferenças: 2008-11-15 Central Coast Mariners 3-0 Adelaide United (transfermarkt 2-0).
+- Artilheiro: Shane Smeltz (Wellington Phoenix), 12.
 
 ### 2009/10
 
 - Formato: pontos corridos, 10 clubes, e fase final (Grand Final).
 - Jogos: ogol.
 - 4 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
-- hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (130 jogos com hora).
+- hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (130 jogos com a hora do ogol); a ESPN completa onde pode (dados_espn).
+- transfermarkt (rodadas e fase final): autores dos gols em 126 jogo(s) e público em 136 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
+- hora do ogol x transfermarkt: 82 iguais (até 5 minutos), 16 diferentes.
+- ESPN (só no jogo com o mesmo placar): estádio em 138 jogo(s), 428 cartões em 120 jogo(s), hora em 2 jogo(s) que não tinham.
+- hora do ogol x ESPN: 68 iguais (até 5 minutos), 58 diferentes (fica a do ogol).
+- autores do transfermarkt x ESPN (gols de cada lado): 71 jogos iguais, 1 diferentes.
 - RSSSF: 135 placares iguais, 0 diferentes.
+- transfermarkt: 136 placares iguais, 2 diferentes.
+- ESPN: 138 placares iguais, 1 diferentes.
+- Diferenças: 2010-02-20 Gold Coast United 0-0 Newcastle Jets (transfermarkt 5-6); 2010-02-21 Wellington Phoenix 1-1 Perth Glory (transfermarkt 5-3); 2009-10-18 Gold Coast United 2-1 Perth Glory (ESPN 1-1).
+- Artilheiro: Shane Smeltz (Gold Coast United), 19.
 
 ### 2010/11
 
 - Formato: pontos corridos, 11 clubes, e fase final (Grand Final).
 - Jogos: ogol.
-- hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (154 jogos com hora).
+- hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (154 jogos com a hora do ogol); a ESPN completa onde pode (dados_espn).
+- transfermarkt (rodadas e fase final): autores dos gols em 157 jogo(s) e público em 171 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
+- hora do ogol x transfermarkt: 133 iguais (até 5 minutos), 19 diferentes.
+- ESPN (só no jogo com o mesmo placar): estádio em 171 jogo(s), 581 cartões em 162 jogo(s), autores em mais 1, hora em 8 jogo(s) que não tinham.
+- hora do ogol x ESPN: 76 iguais (até 5 minutos), 77 diferentes (fica a do ogol).
+- autores do transfermarkt x ESPN (gols de cada lado): 140 jogos iguais, 0 diferentes.
 - o North Queensland Fury foi tirado da liga em 01/03/2011, depois da temporada (Wikipédia en).
 - RSSSF: 165 placares iguais, 0 diferentes.
+- transfermarkt: 171 placares iguais, 1 diferentes.
+- ESPN: 171 placares iguais, 0 diferentes.
+- Diferenças: 2011-03-13 Brisbane Roar 2-2 Central Coast Mariners (transfermarkt 6-4).
+- Artilheiro: Sergio van Dijk (Adelaide United), 16.
 
 ### 2011/12
 
 - Formato: pontos corridos, 10 clubes, e fase final (Grand Final).
 - Jogos: ogol.
-- hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (132 jogos com hora).
+- hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (132 jogos com a hora do ogol); a ESPN completa onde pode (dados_espn).
+- transfermarkt (rodadas e fase final): autores dos gols em 129 jogo(s) e público em 136 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
+- hora do ogol x transfermarkt: 122 iguais (até 5 minutos), 4 diferentes.
+- ESPN (só no jogo com o mesmo placar): estádio em 139 jogo(s), 438 cartões em 129 jogo(s), autores em mais 2, hora em 2 jogo(s) que não tinham.
+- hora do ogol x ESPN: 36 iguais (até 5 minutos), 94 diferentes (fica a do ogol).
+- autores do transfermarkt x ESPN (gols de cada lado): 97 jogos iguais, 1 diferentes.
 - o Gold Coast United perdeu a licença em 29/02/2012 ("FFA revoked Palmer's Gold Coast United A-League licence"; Wikipédia en).
 - melhor campanha da fase regular (Premier): Central Coast Mariners; o campeão é o vencedor da Grand Final.
+- transfermarkt: 136 placares iguais, 0 diferentes.
+- ESPN: 139 placares iguais, 0 diferentes.
+- Artilheiro: Besart Berisha (Brisbane Roar), 19.
 
 ### 2012/13
 
 - Formato: pontos corridos, 10 clubes, e fase final (Grand Final).
 - Jogos: ogol.
-- hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (134 jogos com hora).
+- hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (134 jogos com a hora do ogol); a ESPN completa onde pode (dados_espn).
+- transfermarkt (rodadas e fase final): autores dos gols em 131 jogo(s) e público em 137 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
+- hora do ogol x transfermarkt: 130 iguais (até 5 minutos), 3 diferentes.
+- ESPN (só no jogo com o mesmo placar): estádio em 140 jogo(s), 660 cartões em 138 jogo(s), autores em mais 4, hora em 1 jogo(s) que não tinham.
+- hora do ogol x ESPN: 28 iguais (até 5 minutos), 106 diferentes (fica a do ogol).
+- autores do transfermarkt x ESPN (gols de cada lado): 118 jogos iguais, 0 diferentes.
 - melhor campanha da fase regular (Premier): Western Sydney Wanderers; o campeão é o vencedor da Grand Final.
+- artilheiro: a soma dos gols com autor dá Daniel McBreen (17) e a Wikipédia en, Daniel McBreen (19); sem as duas fontes iguais, fica de fora (D-75).
 - RSSSF: 135 placares iguais, 0 diferentes.
+- transfermarkt: 137 placares iguais, 0 diferentes.
+- ESPN: 140 placares iguais, 0 diferentes.
 
 ### 2013/14
 
 - Formato: pontos corridos, 10 clubes, e fase final (Grand Final).
 - Jogos: ogol.
-- hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (135 jogos com hora).
+- hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (135 jogos com a hora do ogol); a ESPN completa onde pode (dados_espn).
+- transfermarkt (rodadas e fase final): autores dos gols em 128 jogo(s) e público em 137 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
+- hora do ogol x transfermarkt: 115 iguais (até 5 minutos), 20 diferentes.
+- ESPN (só no jogo com o mesmo placar): estádio em 139 jogo(s), 241 cartões em 51 jogo(s), público em mais 1, autores em mais 3, hora em 2 jogo(s) que não tinham.
+- hora do ogol x ESPN: 55 iguais (até 5 minutos), 80 diferentes (fica a do ogol).
+- autores do transfermarkt x ESPN (gols de cada lado): 48 jogos iguais, 1 diferentes.
 - RSSSF: 135 placares iguais, 0 diferentes.
+- transfermarkt: 137 placares iguais, 0 diferentes.
+- ESPN: 140 placares iguais, 0 diferentes.
+- Artilheiro: Adam Taggart (Newcastle Jets), 16.
 
 ### 2014/15
 
 - Formato: pontos corridos, 10 clubes, e fase final (Grand Final).
 - Jogos: ogol.
-- hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (131 jogos com hora).
+- hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (131 jogos com a hora do ogol); a ESPN completa onde pode (dados_espn).
+- transfermarkt (rodadas e fase final): autores dos gols em 130 jogo(s) e público em 140 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
+- hora do ogol x transfermarkt: 86 iguais (até 5 minutos), 45 diferentes.
+- ESPN (só no jogo com o mesmo placar): estádio em 139 jogo(s), 587 cartões em 134 jogo(s), hora em 5 jogo(s) que não tinham.
+- hora do ogol x ESPN: 88 iguais (até 5 minutos), 42 diferentes (fica a do ogol).
+- autores do transfermarkt x ESPN (gols de cada lado): 124 jogos iguais, 1 diferentes.
 - RSSSF: 134 placares iguais, 0 diferentes.
+- transfermarkt: 140 placares iguais, 0 diferentes.
+- ESPN: 139 placares iguais, 0 diferentes.
+- Artilheiro: Marc Janko (Sydney FC), 16.
 
 ### 2015/16
 
 - Formato: pontos corridos, 10 clubes, e fase final (Grand Final).
 - Jogos: ogol.
-- hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (135 jogos com hora).
+- hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (135 jogos com a hora do ogol); a ESPN completa onde pode (dados_espn).
+- transfermarkt (rodadas e fase final): autores dos gols em 130 jogo(s) e público em 140 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
+- hora do ogol x transfermarkt: 121 iguais (até 5 minutos), 12 diferentes.
+- ESPN (só no jogo com o mesmo placar): estádio em 140 jogo(s), 719 cartões em 140 jogo(s), hora em 2 jogo(s) que não tinham.
+- hora do ogol x ESPN: 124 iguais (até 5 minutos), 11 diferentes (fica a do ogol).
+- autores do transfermarkt x ESPN (gols de cada lado): 128 jogos iguais, 2 diferentes.
+- artilheiro: a soma dos gols com autor dá Bruno Fornaroli (24) e a Wikipédia en, Bruno Fornaroli (25); sem as duas fontes iguais, fica de fora (D-75).
 - RSSSF: 135 placares iguais, 0 diferentes.
+- transfermarkt: 140 placares iguais, 0 diferentes.
+- ESPN: 140 placares iguais, 0 diferentes.
 
 ### 2016/17
 
 - Formato: pontos corridos, 10 clubes, e fase final (Grand Final).
 - Jogos: ogol.
-- hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (135 jogos com hora).
+- hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (135 jogos com a hora do ogol); a ESPN completa onde pode (dados_espn).
+- transfermarkt (rodadas e fase final): autores dos gols em 130 jogo(s) e público em 138 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
+- hora do ogol x transfermarkt: 122 iguais (até 5 minutos), 12 diferentes.
+- ESPN (só no jogo com o mesmo placar): estádio em 140 jogo(s), 662 cartões em 137 jogo(s), público em mais 2, autores em mais 1, hora em 1 jogo(s) que não tinham.
+- hora do ogol x ESPN: 132 iguais (até 5 minutos), 3 diferentes (fica a do ogol).
+- autores do transfermarkt x ESPN (gols de cada lado): 126 jogos iguais, 4 diferentes.
 - RSSSF: 135 placares iguais, 0 diferentes.
+- transfermarkt: 138 placares iguais, 2 diferentes.
+- ESPN: 140 placares iguais, 0 diferentes.
+- Diferenças: 2017-04-21 Brisbane Roar 1-1 Western Sydney Wanderers (transfermarkt 7-6); 2017-05-07 Sydney FC 1-1 Melbourne Victory (transfermarkt 5-3).
+- Artilheiro: Besart Berisha (Melbourne Victory), 19; Jamie Maclaren (Brisbane Roar), 19.
 
 ### 2017/18
 
 - Formato: pontos corridos, 10 clubes, e fase final (Grand Final).
 - Jogos: ogol.
-- hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (135 jogos com hora).
+- hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (135 jogos com a hora do ogol); a ESPN completa onde pode (dados_espn).
+- transfermarkt (rodadas e fase final): autores dos gols em 136 jogo(s) e público em 136 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
+- hora do ogol x transfermarkt: 127 iguais (até 5 minutos), 7 diferentes.
+- ESPN (só no jogo com o mesmo placar): estádio em 140 jogo(s), 604 cartões em 138 jogo(s), público em mais 4, hora em 2 jogo(s) que não tinham.
+- hora do ogol x ESPN: 131 iguais (até 5 minutos), 4 diferentes (fica a do ogol).
+- autores do transfermarkt x ESPN (gols de cada lado): 133 jogos iguais, 3 diferentes.
 - melhor campanha da fase regular (Premier): Sydney FC; o campeão é o vencedor da Grand Final.
 - RSSSF: 135 placares iguais, 0 diferentes.
+- transfermarkt: 140 placares iguais, 0 diferentes.
+- ESPN: 140 placares iguais, 0 diferentes.
+- Artilheiro: Bobô (Sydney FC), 27.
 
 ### 2018/19
 
 - Formato: pontos corridos, 10 clubes, e fase final (Grand Final).
 - Jogos: ogol.
-- hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (135 jogos com hora).
+- hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (135 jogos com a hora do ogol); a ESPN completa onde pode (dados_espn).
+- transfermarkt (rodadas e fase final): autores dos gols em 132 jogo(s) e público em 138 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
+- hora do ogol x transfermarkt: 117 iguais (até 5 minutos), 16 diferentes.
+- ESPN (só no jogo com o mesmo placar): estádio em 140 jogo(s), 607 cartões em 139 jogo(s), público em mais 2, hora em 1 jogo(s) que não tinham.
+- hora do ogol x ESPN: 121 iguais (até 5 minutos), 14 diferentes (fica a do ogol).
+- autores do transfermarkt x ESPN (gols de cada lado): 130 jogos iguais, 1 diferentes.
 - melhor campanha da fase regular (Premier): Perth Glory; o campeão é o vencedor da Grand Final.
 - RSSSF: 135 placares iguais, 0 diferentes.
+- transfermarkt: 138 placares iguais, 2 diferentes.
+- ESPN: 140 placares iguais, 0 diferentes.
+- Diferenças: 2019-05-10 Perth Glory 3-3 Adelaide United (transfermarkt 8-7); 2019-05-19 Perth Glory 0-0 Sydney FC (transfermarkt 1-4).
+- Artilheiro: Roy Krishna (Wellington Phoenix), 18.
 
 ### 2019/20
 
@@ -481,53 +628,110 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - Jogos: ogol.
 - temporada parada pela covid de março a julho de 2020 e terminada em agosto.
 - 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
-- hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (142 jogos com hora).
+- hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (142 jogos com a hora do ogol); a ESPN completa onde pode (dados_espn).
+- transfermarkt (rodadas e fase final): autores dos gols em 137 jogo(s) e público em 125 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
+- hora do ogol x transfermarkt: 78 iguais (até 5 minutos), 3 diferentes.
+- ESPN (só no jogo com o mesmo placar): estádio em 146 jogo(s), 568 cartões em 144 jogo(s), público em mais 1, autores em mais 3, hora em 6 jogo(s) que não tinham.
+- hora do ogol x ESPN: 135 iguais (até 5 minutos), 7 diferentes (fica a do ogol).
+- autores do transfermarkt x ESPN (gols de cada lado): 135 jogos iguais, 2 diferentes.
+- artilheiro: a soma dos gols com autor dá Jamie Maclaren (22) e a Wikipédia en, Jamie Maclaren (23); sem as duas fontes iguais, fica de fora (D-75).
 - RSSSF: 143 placares iguais, 0 diferentes.
+- transfermarkt: 148 placares iguais, 0 diferentes.
+- ESPN: 148 placares iguais, 0 diferentes.
 
 ### 2020/21
 
 - Formato: pontos corridos, 12 clubes, e fase final (Grand Final).
 - Jogos: ogol.
 - 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
-- hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (129 jogos com hora).
+- hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (129 jogos com a hora do ogol); a ESPN completa onde pode (dados_espn).
+- transfermarkt (rodadas e fase final): autores dos gols em 152 jogo(s) e público em 1 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
+- hora do ogol x transfermarkt: 124 iguais (até 5 minutos), 5 diferentes.
+- ESPN (só no jogo com o mesmo placar): estádio em 161 jogo(s), 667 cartões em 158 jogo(s), público em mais 155, hora em 6 jogo(s) que não tinham.
+- hora do ogol x ESPN: 124 iguais (até 5 minutos), 5 diferentes (fica a do ogol).
+- autores do transfermarkt x ESPN (gols de cada lado): 149 jogos iguais, 3 diferentes.
 - RSSSF: 156 placares iguais, 0 diferentes.
+- transfermarkt: 161 placares iguais, 0 diferentes.
+- ESPN: 161 placares iguais, 0 diferentes.
+- Artilheiro: Jamie Maclaren (Melbourne City), 25.
 
 ### 2021/22
 
 - Formato: pontos corridos, 12 clubes, e fase final (Grand Final).
 - Jogos: ogol.
 - Melbourne City x Western Sydney Wanderers (2021-12-22): corrigido: o ogol dá 22/12/2021 (data marcada antes do adiamento); a RSSSF e o transfermarkt dão 09/01/2022.
-- hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (129 jogos com hora).
+- hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (129 jogos com a hora do ogol); a ESPN completa onde pode (dados_espn).
+- transfermarkt (rodadas e fase final): autores dos gols em 148 jogo(s) e público em 140 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
+- hora do ogol x transfermarkt: 127 iguais (até 5 minutos), 0 diferentes.
+- ESPN (só no jogo com o mesmo placar): estádio em 163 jogo(s), 690 cartões em 161 jogo(s), público em mais 19, autores em mais 6, hora em 8 jogo(s) que não tinham.
+- hora do ogol x ESPN: 128 iguais (até 5 minutos), 1 diferentes (fica a do ogol).
+- autores do transfermarkt x ESPN (gols de cada lado): 145 jogos iguais, 3 diferentes.
 - melhor campanha da fase regular (Premier): Melbourne City; o campeão é o vencedor da Grand Final.
 - RSSSF: 154 placares iguais, 0 diferentes.
+- transfermarkt: 161 placares iguais, 0 diferentes.
+- ESPN: 163 placares iguais, 0 diferentes.
 
 ### 2022/23
 
 - Formato: pontos corridos, 12 clubes, e fase final (Grand Final).
 - Jogos: ogol.
-- hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (145 jogos com hora).
+- hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (145 jogos com a hora do ogol); a ESPN completa onde pode (dados_espn).
+- transfermarkt (rodadas e fase final): autores dos gols em 159 jogo(s) e público em 163 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
+- hora do ogol x transfermarkt: 141 iguais (até 5 minutos), 4 diferentes.
+- ESPN (só no jogo com o mesmo placar): estádio em 163 jogo(s), 753 cartões em 162 jogo(s), hora em 18 jogo(s) que não tinham.
+- hora do ogol x ESPN: 140 iguais (até 5 minutos), 5 diferentes (fica a do ogol).
+- autores do transfermarkt x ESPN (gols de cada lado): 159 jogos iguais, 0 diferentes.
 - melhor campanha da fase regular (Premier): Melbourne City; o campeão é o vencedor da Grand Final.
 - RSSSF: 156 placares iguais, 0 diferentes.
+- transfermarkt: 163 placares iguais, 0 diferentes.
+- ESPN: 163 placares iguais, 0 diferentes.
+- Artilheiro: Jamie Maclaren (Melbourne City), 24.
 
 ### 2023/24
 
 - Formato: pontos corridos, 12 clubes, e fase final (Grand Final).
 - Jogos: ogol.
-- hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (161 jogos com hora).
+- hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (161 jogos com a hora do ogol); a ESPN completa onde pode (dados_espn).
+- transfermarkt (rodadas e fase final): autores dos gols em 159 jogo(s) e público em 167 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
+- hora do ogol x transfermarkt: 160 iguais (até 5 minutos), 1 diferentes.
+- ESPN (só no jogo com o mesmo placar): estádio em 169 jogo(s), 682 cartões em 167 jogo(s), público em mais 2, hora em 6 jogo(s) que não tinham.
+- hora do ogol x ESPN: 159 iguais (até 5 minutos), 2 diferentes (fica a do ogol).
+- autores do transfermarkt x ESPN (gols de cada lado): 157 jogos iguais, 2 diferentes.
 - RSSSF: 162 placares iguais, 0 diferentes.
+- transfermarkt: 168 placares iguais, 1 diferentes.
+- ESPN: 169 placares iguais, 0 diferentes.
+- Diferenças: 2024-05-05 Melbourne Victory 1-1 Melbourne City (transfermarkt 4-3).
+- Artilheiro: Adam Taggart (Perth Glory), 20.
 
 ### 2024/25
 
 - Formato: pontos corridos, 13 clubes, e fase final (Grand Final).
 - Jogos: ogol.
-- hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (168 jogos com hora).
+- hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (168 jogos com a hora do ogol); a ESPN completa onde pode (dados_espn).
+- transfermarkt (rodadas e fase final): autores dos gols em 168 jogo(s) e público em 174 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
+- hora do ogol x transfermarkt: 166 iguais (até 5 minutos), 2 diferentes.
+- ESPN (só no jogo com o mesmo placar): estádio em 176 jogo(s), 600 cartões em 168 jogo(s), público em mais 2, hora em 8 jogo(s) que não tinham.
+- hora do ogol x ESPN: 166 iguais (até 5 minutos), 2 diferentes (fica a do ogol).
+- autores do transfermarkt x ESPN (gols de cada lado): 166 jogos iguais, 0 diferentes.
 - o Western United de Melbourne não jogou a 2025/26 (transfermarkt: "Western United FC (- 2026)").
 - melhor campanha da fase regular (Premier): Auckland FC; o campeão é o vencedor da Grand Final.
 - RSSSF: 169 placares iguais, 0 diferentes.
+- transfermarkt: 176 placares iguais, 0 diferentes.
+- ESPN: 176 placares iguais, 0 diferentes.
+- Artilheiro: Adrian Segečić (Sydney FC), 13; Archie Goodwin (Adelaide United), 13.
 
 ### 2025/26
 
 - Formato: pontos corridos, 12 clubes, e fase final (Grand Final).
 - Jogos: ogol.
-- hora: a local da cidade do mandante (o ogol dá a de Brasília); sem hora antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (146 jogos com hora).
+- hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (146 jogos com a hora do ogol); a ESPN completa onde pode (dados_espn).
+- transfermarkt (rodadas e fase final): autores dos gols em 152 jogo(s) e público em 159 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
+- hora do ogol x transfermarkt: 145 iguais (até 5 minutos), 0 diferentes.
+- ESPN (só no jogo com o mesmo placar): estádio em 163 jogo(s), 613 cartões em 160 jogo(s), público em mais 4, hora em 15 jogo(s) que não tinham.
+- hora do ogol x ESPN: 144 iguais (até 5 minutos), 1 diferentes (fica a do ogol).
+- autores do transfermarkt x ESPN (gols de cada lado): 151 jogos iguais, 1 diferentes.
 - melhor campanha da fase regular (Premier): Newcastle Jets; o campeão é o vencedor da Grand Final.
+- transfermarkt: 161 placares iguais, 2 diferentes.
+- ESPN: 163 placares iguais, 0 diferentes.
+- Diferenças: 2026-05-02 Auckland FC 1-1 Melbourne City (transfermarkt 8-7); 2026-05-16 Newcastle Jets 1-1 Sydney FC (transfermarkt 3-5).
+- Artilheiro: Luka Jovanović (Adelaide United), 11; Sam Cosgrove (Auckland FC), 11.
