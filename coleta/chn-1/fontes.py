@@ -12,7 +12,9 @@ ano ("1994"; a de 2021 terminou em janeiro de 2022).
 - ogol(tp): jogos do calendário do ogol (só a liga: R1, R2... ou a fase única "1F" de 2022 em diante; sem os sem
   placar; 2002 e 2003 sem jogos no ogol; 1998 e 1999 sem as datas), com a hora passada para a de Pequim (hora_local).
   A edição do ogol de cada temporada sai do rótulo;
-- wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
+- wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py);
+- tm_gols(tp): os jogos das rodadas do transfermarkt, com os autores dos gols (baixar_tm_gols.py; pendência de fonte de
+  25/12/2026).
 """
 from __future__ import annotations
 
@@ -208,6 +210,13 @@ def ogol_sem_placar(tp: str) -> list[dict]:
     """Jogos do calendário do ogol sem placar (ADI adiado, DA decisão administrativa, SUSP suspenso, ANU anulado)."""
     return [dict(o, mandante=_c(o["mandante"], tp), visitante=_c(o["visitante"], tp)) for o in _ogol_bruto(tp)
             if re.match(r"^(R\d+|1F)$", o.get("fase") or "") and o.get("gols_mandante") is None]
+
+
+def tm_gols(tp: str) -> list[dict]:
+    """Jogos das rodadas do transfermarkt ({rodada, data, m, v, gm, gv, tm_id, lances}; baixar_tm_gols.py), com o nome
+    do transfermarkt (pendência de fonte de 25/12/2026)."""
+    arq = DADOS / "transfermarkt" / f"gols_{tp}.json"
+    return json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else []
 
 
 def wiki_tabela(tp: str) -> list[dict]:

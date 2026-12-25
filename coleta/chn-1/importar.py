@@ -16,6 +16,11 @@
   explicacoes.py.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF (em 2020 e 2021, as da primeira fase); a tabela da RSSSF
   contra a da Wikipédia; RSSSF x ogol nos placares; os placares que ficam contra a matriz de resultados da Wikipédia.
+- Pendências de fonte de 25/12/2026: os autores dos gols que a RSSSF não tem (1994 a 2000, 2011 em diante e os jogos sem
+  autor de 2001 a 2010) vêm das rodadas do transfermarkt (autores_tm; baixar_tm_gols.py, nomes_tm.py), só quando somam o
+  placar lado a lado; o placar do transfermarkt também confere os do pacote. De 1951 a 1988, os jogos dos quadros do
+  zuqiuziliao.cn (historico.py, ler_zuqiuziliao.py). D-228: nenhum jogo de 1990 em diante tem intervalo de datas na
+  página (o ogol e o transfermarkt dão o dia); os de 1951 a 1988 sem data levam a nota "data entre X e Y".
 
 Uso: python coleta/chn-1/importar.py [temporada ...]   (ex.: 1994 2020)
 """
@@ -39,6 +44,7 @@ from explicacoes import (ARTILHEIROS, AWD, AWD_CLUBE, AWD_SEM_GOLS, CASSADO, CID
                          NOME_JOGADOR, NOTA_RSSSF, ORDEM_CORRIGE, PUNICAO, READMITIDO, REBAIXADO, SAIDA, TABELA_CORRIGE,
                          TABELA_RSSSF)
 from ler_rsssf import anos  # noqa: E402
+from nomes_tm import ordem_chinesa  # noqa: E402
 
 RAIZ = AQUI.parent.parent
 DADOS = RAIZ / "data" / "coleta" / "chn-1"
@@ -374,6 +380,8 @@ def edicao(of: dict) -> dict:
             j["gols"], txt = autores(j, tp)
             if txt and not j["gols"]:
                 j["gols_texto"] = txt
+    # autores do transfermarkt (rodadas) nos jogos sem autor (pendência de fonte de 25/12/2026)
+    autores_tm(tp, liga, r)
     # conferência da tabela (com os jogos todos)
     n_liga = sum(1 for j in liga if j["fase"] == fl)
     if tab0 and pv and esperados and n_liga >= esperados:
@@ -419,6 +427,78 @@ def autores(j: dict, tp: str = "") -> tuple[list[dict], str]:
         if g["minuto"] is not None and g["minuto"] > 90:
             g["minuto"], g["acrescimo"] = 90, g["minuto"] - 90
     return gols, ""
+
+
+TM_TIPO = {"Goal": "normal", "Penalty goal": "penalti", "Penalty": "penalti", "Own-goal": "contra", "Own goal": "contra"}
+
+
+def autores_tm(tp: str, liga: list[dict], r: dict) -> None:
+    """Autores dos gols das rodadas do transfermarkt (baixar_tm_gols.py; pendência de fonte de 25/12/2026, como na
+    ksa-1) nos jogos sem autor. Os nomes dos clubes do transfermarkt vão para os do pacote por votos (mesmo placar com
+    até 1 dia de diferença; vale com 3 votos ou mais). Cada jogo do pacote casa com o jogo do transfermarkt do mesmo par
+    na data mais perto (até 3 dias). O jogo só recebe os autores quando o placar do transfermarkt é o do pacote e os
+    gols com autor contam o placar passo a passo ("1:0", "1:1"...: o lado do gol vem do placar, também no gol contra)
+    até o placar final. O nome do jogador chinês vai para a ordem chinesa (nomes_tm.py)."""
+    tm = F.tm_gols(tp)
+    if not tm:
+        return
+    dias = lambda a, b: abs((date.fromisoformat(a) - date.fromisoformat(b)).days)
+    votos = defaultdict(Counter)
+    for t in tm:
+        for j in liga:
+            if j["gm"] is not None and (t["gm"], t["gv"]) == (j["gm"], j["gv"]) and t["data"] and j["data"] \
+                    and dias(t["data"], j["data"]) <= 1:
+                votos[t["m"]][j["mandante"]] += 1
+                votos[t["v"]][j["visitante"]] += 1
+    mapa = {k: c.most_common(1)[0][0] for k, c in votos.items() if c.most_common(1)[0][1] >= 3}
+    if len(set(mapa.values())) != len(mapa):
+        raise SystemExit(f"{tp}: dois nomes do transfermarkt para o mesmo clube: {mapa}")
+    por_par = defaultdict(list)
+    for t in tm:
+        por_par[(mapa.get(t["m"]), mapa.get(t["v"]))].append(t)
+    pares = sorted((dias(j["data"], t["data"]), k, i, j, t) for k, j in enumerate(liga) if j["data"] and j["gm"] is not None
+                   for i, t in enumerate(por_par.get((j["mandante"], j["visitante"]), [])) if t["data"]
+                   and dias(j["data"], t["data"]) <= 3)
+    casado, usados = {}, set()
+    for _, _, _, j, t in pares:
+        if id(j) not in casado and id(t) not in usados:
+            casado[id(j)] = t
+            usados.add(id(t))
+    ok = dif = com = 0
+    for j in liga:
+        t = casado.get(id(j))
+        if t is None or j.get("awd"):
+            continue
+        if (t["gm"], t["gv"]) != (j["gm"], j["gv"]):
+            dif += 1
+            r["difs"].append(f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} (transfermarkt {t['gm']}-{t['gv']})")
+            continue
+        ok += 1
+        if j["gols"]:
+            continue
+        gols, antes = [], (0, 0)
+        for l in (l for l in t["lances"] if l["placar"]):
+            agora = tuple(l["placar"])
+            lado = 0 if agora == (antes[0] + 1, antes[1]) else 1 if agora == (antes[0], antes[1] + 1) else None
+            if lado is None or not l["jogador"] or l["tipo"] not in TM_TIPO:
+                gols = None
+                break
+            mi, ac = l["minuto"] or None, l["acrescimo"]   # "0'" = minuto desconhecido
+            if mi and mi > 90 and ac is None:
+                mi, ac = 90, mi - 90
+            gols.append({"clube": (j["mandante"], j["visitante"])[lado], "jogador": ordem_chinesa(l["jogador"]),
+                         "minuto": mi, "acrescimo": ac, "tipo": TM_TIPO[l["tipo"]], "fonte": "transfermarkt",
+                         "id_tm": l["tm_jogador"]})
+            antes = agora
+        if gols is not None and antes == (j["gm"], j["gv"]) and (j["gm"] or j["gv"]):
+            j["gols"] = gols
+            j["gols_texto"] = ""   # o texto da RSSSF que o leitor não separava (2002) fica no lugar dos autores
+            com += 1
+    r["conf"]["transfermarkt"] = (ok, dif)
+    r["tm"] = com
+    if com:
+        r["obs"].append(f"autores dos gols de {com} jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um "
+                        "gol por vez e termina no placar do pacote)")
 
 
 def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: dict) -> tuple[list, list]:
@@ -518,8 +598,10 @@ def classificacao_2020(liga: list, r: dict) -> tuple[list, list]:
                         situacao="campeao" if pos == 1 else "rebaixado" if pos == 16 and ("2020", c) not in READMITIDO else "",
                         fonte="calculada: disputas de colocação da segunda fase (RSSSF); números da temporada toda",
                         observacao="; ".join(notas_da_linha("2020", c))))
-    r["obs"].append("classificação pelas disputas de colocação da segunda fase; o Shijiazhuang Ever Bright (16º) caiu, "
-                    "mas ficou na 1ª divisão de 2021 (já como Cangzhou Mighty Lions) porque o Jiangsu Suning foi desfeito")
+    r["obs"].append("classificação pelas disputas de colocação da segunda fase (é a classificação oficial: a RSSSF não dá a "
+                    "tabela final, e a ordem é igual à da \"Final ranking\" da Wikipédia en, 2020 Chinese Super League); o "
+                    "Shijiazhuang Ever Bright (16º) caiu, mas ficou na 1ª divisão de 2021 (já como Cangzhou Mighty Lions) "
+                    "porque o Jiangsu Suning foi desfeito")
     fonte_pub = lambda x: f"RSSSF ({F.ler_rsssf.ARQUIVO['2020'][:-5]}: {x['secao'][:40]})"
     pub = [{"fase": "Primeira fase", "grupo": x["bloco"].replace("Group ", ""), "posicao": x["pos"], "nome_fonte": x["nome"],
             "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
@@ -649,14 +731,20 @@ def main() -> None:
             for p_, c_, n_ in lista_:
                 ar_l.append({"temporada": tp, "jogador": p_, "clube": c_, "gols": n_, "fonte": fonte_})
         elif gols_ed and autores_ed >= 0.95 * gols_ed:
+            # o jogador pelo nome; dois jogadores do transfermarkt com o mesmo nome na temporada ficam à parte pelo id
+            ids = defaultdict(set)
+            for j in jogos:
+                for g in j["gols"]:
+                    if g.get("id_tm"):
+                        ids[g["jogador"]].add(g["id_tm"])
             por = defaultdict(Counter)
             for j in jogos:
                 for g in j["gols"]:
                     if g["tipo"] != "contra":
-                        por[g["jogador"]][g["clube"]] += 1
+                        por[(g["jogador"], g.get("id_tm") if len(ids[g["jogador"]]) > 1 else None)][g["clube"]] += 1
             if por:
                 topo = max(sum(c.values()) for c in por.values())
-                for p_, c in por.items():
+                for (p_, _), c in por.items():
                     if sum(c.values()) == topo:
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
                                      "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})

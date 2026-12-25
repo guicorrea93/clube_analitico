@@ -1,0 +1,2650 @@
+[
+{
+"rodada": 1,
+"data": "2000-03-19",
+"m": "Shenzhen FC",
+"v": "Sichuan Quanxing",
+"gm": 0,
+"gv": 0,
+"tm_id": "4849709",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2000-03-19",
+"m": "Qingdao Etsong Hainiu",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 1,
+"tm_id": "4849711",
+"lances": [
+{
+"lado": "home",
+"jogador": "Weijun Peng",
+"tm_jogador": "727391",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jun Liu",
+"tm_jogador": "484724",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2000-03-19",
+"m": "Dalian Shide",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 0,
+"tm_id": "4849712",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2000-03-19",
+"m": "Tianjin Teda",
+"v": "Yanbian FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4849713",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2000-03-19",
+"m": "Xiamen Blue Lions",
+"v": "Liaoning FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "4849708",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2000-03-19",
+"m": "Shenyang Haishi",
+"v": "Chongqing Huandao Hongyan",
+"gm": 0,
+"gv": 0,
+"tm_id": "4849710",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2000-03-19",
+"m": "Shandong Luneng Taishan",
+"v": "Yunnan Hongta",
+"gm": 0,
+"gv": 1,
+"tm_id": "4849707",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2000-03-25",
+"m": "Liaoning FC",
+"v": "Shenyang Haishi",
+"gm": 0,
+"gv": 0,
+"tm_id": "4849716",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2000-03-25",
+"m": "Chongqing Huandao Hongyan",
+"v": "Dalian Shide",
+"gm": 2,
+"gv": 0,
+"tm_id": "4849718",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2000-03-25",
+"m": "Xiamen Blue Lions",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 2,
+"tm_id": "4849714",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2000-03-25",
+"m": "Yunnan Hongta",
+"v": "Shenzhen FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4849715",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2000-03-25",
+"m": "Shanghai Shenhua",
+"v": "Yanbian FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4849719",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sasa Viciknez",
+"tm_jogador": "68930",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "András Telek",
+"tm_jogador": "172548",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Chengying Wu",
+"tm_jogador": "134261",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Guanghao Li",
+"tm_jogador": "283601",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 2,
+"data": "2000-03-25",
+"m": "Sichuan Quanxing",
+"v": "Qingdao Etsong Hainiu",
+"gm": 3,
+"gv": 1,
+"tm_id": "4849717",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2000-03-26",
+"m": "Beijing Guoan",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 2,
+"tm_id": "4849720",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2000-04-02",
+"m": "Qingdao Etsong Hainiu",
+"v": "Yunnan Hongta",
+"gm": 2,
+"gv": 0,
+"tm_id": "4849848",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2000-04-02",
+"m": "Yanbian FC",
+"v": "Sichuan Quanxing",
+"gm": 0,
+"gv": 0,
+"tm_id": "4849850",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2000-04-02",
+"m": "Tianjin Teda",
+"v": "Chongqing Huandao Hongyan",
+"gm": 0,
+"gv": 0,
+"tm_id": "4849851",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2000-04-02",
+"m": "Shenyang Haishi",
+"v": "Xiamen Blue Lions",
+"gm": 2,
+"gv": 0,
+"tm_id": "4849847",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2000-04-02",
+"m": "Dalian Shide",
+"v": "Liaoning FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4849849",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2000-04-02",
+"m": "Shanghai Shenhua",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 0,
+"tm_id": "4849852",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jun Bian",
+"tm_jogador": "269506",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2000-04-02",
+"m": "Shenzhen FC",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 2,
+"tm_id": "4849846",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2000-04-09",
+"m": "Liaoning FC",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 1,
+"tm_id": "4849857",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2000-04-09",
+"m": "Chongqing Huandao Hongyan",
+"v": "Shanghai Shenhua",
+"gm": 0,
+"gv": 0,
+"tm_id": "4849859",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2000-04-09",
+"m": "Xiamen Blue Lions",
+"v": "Dalian Shide",
+"gm": 0,
+"gv": 2,
+"tm_id": "4849855",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2000-04-09",
+"m": "Yunnan Hongta",
+"v": "Yanbian FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4849856",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2000-04-09",
+"m": "Sichuan Quanxing",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 0,
+"tm_id": "4849858",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2000-04-09",
+"m": "Shandong Luneng Taishan",
+"v": "Shenyang Haishi",
+"gm": 3,
+"gv": 0,
+"tm_id": "4849853",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2000-04-09",
+"m": "Shenzhen FC",
+"v": "Qingdao Etsong Hainiu",
+"gm": 2,
+"gv": 0,
+"tm_id": "4849854",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2000-04-16",
+"m": "Qingdao Etsong Hainiu",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 0,
+"tm_id": "4849860",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2000-04-16",
+"m": "Dalian Shide",
+"v": "Shenyang Haishi",
+"gm": 1,
+"gv": 1,
+"tm_id": "4849861",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2000-04-16",
+"m": "Yanbian FC",
+"v": "Shenzhen FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4849862",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2000-04-16",
+"m": "Tianjin Teda",
+"v": "Xiamen Blue Lions",
+"gm": 2,
+"gv": 1,
+"tm_id": "4849863",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2000-04-16",
+"m": "Beijing Guoan",
+"v": "Yunnan Hongta",
+"gm": 2,
+"gv": 1,
+"tm_id": "4849864",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2000-04-16",
+"m": "Sichuan Quanxing",
+"v": "Chongqing Huandao Hongyan",
+"gm": 4,
+"gv": 0,
+"tm_id": "4849866",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2000-04-16",
+"m": "Shanghai Shenhua",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4849865",
+"lances": [
+{
+"lado": "home",
+"jogador": "Si Shen",
+"tm_jogador": "134266",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2000-04-20",
+"m": "Dalian Shide",
+"v": "Shandong Luneng Taishan",
+"gm": 5,
+"gv": 0,
+"tm_id": "4849867",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2000-04-20",
+"m": "Yanbian FC",
+"v": "Qingdao Etsong Hainiu",
+"gm": 1,
+"gv": 1,
+"tm_id": "4849868",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2000-04-20",
+"m": "Xiamen Blue Lions",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 1,
+"tm_id": "4849871",
+"lances": [
+{
+"lado": "home",
+"jogador": "Guanghui Zhu",
+"tm_jogador": "1488394",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Chengying Wu",
+"tm_jogador": "134261",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Haibo Wang",
+"tm_jogador": "1399115",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 6,
+"data": "2000-04-20",
+"m": "Shenyang Haishi",
+"v": "Tianjin Teda",
+"gm": 5,
+"gv": 1,
+"tm_id": "4849869",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2000-04-20",
+"m": "Beijing Guoan",
+"v": "Shenzhen FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "4849870",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2000-04-20",
+"m": "Liaoning FC",
+"v": "Sichuan Quanxing",
+"gm": 0,
+"gv": 1,
+"tm_id": "4849873",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2000-04-20",
+"m": "Chongqing Huandao Hongyan",
+"v": "Yunnan Hongta",
+"gm": 4,
+"gv": 1,
+"tm_id": "4849872",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2000-04-23",
+"m": "Shandong Luneng Taishan",
+"v": "Yanbian FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4849874",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2000-04-23",
+"m": "Tianjin Teda",
+"v": "Dalian Shide",
+"gm": 1,
+"gv": 0,
+"tm_id": "4849875",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2000-04-23",
+"m": "Qingdao Etsong Hainiu",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 0,
+"tm_id": "4849876",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2000-04-23",
+"m": "Yunnan Hongta",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4849880",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2000-04-23",
+"m": "Shanghai Shenhua",
+"v": "Shenyang Haishi",
+"gm": 3,
+"gv": 1,
+"tm_id": "4849877",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hong Qi",
+"tm_jogador": "271730",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Xiaoou Zhang",
+"tm_jogador": "1502948",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sasa Raca",
+"tm_jogador": "1390834",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Dejan Saric",
+"tm_jogador": "16442",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2000-04-23",
+"m": "Shenzhen FC",
+"v": "Chongqing Huandao Hongyan",
+"gm": 1,
+"gv": 2,
+"tm_id": "4849878",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2000-04-23",
+"m": "Sichuan Quanxing",
+"v": "Xiamen Blue Lions",
+"gm": 0,
+"gv": 1,
+"tm_id": "4849879",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2000-04-30",
+"m": "Shandong Luneng Taishan",
+"v": "Tianjin Teda",
+"gm": 3,
+"gv": 0,
+"tm_id": "4849881",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2000-04-30",
+"m": "Yanbian FC",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4849882",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2000-04-30",
+"m": "Dalian Shide",
+"v": "Shanghai Shenhua",
+"gm": 2,
+"gv": 1,
+"tm_id": "4849883",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jihai Sun",
+"tm_jogador": "3806",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Zoran Rankovic",
+"tm_jogador": "453334",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Peng Wang",
+"tm_jogador": "50518",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Haidong Hao",
+"tm_jogador": "29325",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Dejan Saric",
+"tm_jogador": "16442",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2000-04-30",
+"m": "Liaoning FC",
+"v": "Shenzhen FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4849886",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2000-04-30",
+"m": "Yunnan Hongta",
+"v": "Xiamen Blue Lions",
+"gm": 1,
+"gv": 0,
+"tm_id": "4849887",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2000-04-30",
+"m": "Chongqing Huandao Hongyan",
+"v": "Qingdao Etsong Hainiu",
+"gm": 1,
+"gv": 0,
+"tm_id": "4849884",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2000-04-30",
+"m": "Sichuan Quanxing",
+"v": "Shenyang Haishi",
+"gm": 2,
+"gv": 1,
+"tm_id": "4849885",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2000-05-14",
+"m": "Beijing Guoan",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 1,
+"tm_id": "4849888",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2000-05-14",
+"m": "Dalian Shide",
+"v": "Sichuan Quanxing",
+"gm": 5,
+"gv": 2,
+"tm_id": "4849891",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2000-05-14",
+"m": "Qingdao Etsong Hainiu",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4849892",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2000-05-14",
+"m": "Yanbian FC",
+"v": "Chongqing Huandao Hongyan",
+"gm": 0,
+"gv": 1,
+"tm_id": "4849890",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2000-05-14",
+"m": "Shenyang Haishi",
+"v": "Yunnan Hongta",
+"gm": 2,
+"gv": 1,
+"tm_id": "4849893",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2000-05-14",
+"m": "Tianjin Teda",
+"v": "Shanghai Shenhua",
+"gm": 0,
+"gv": 1,
+"tm_id": "4849889",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dejan Saric",
+"tm_jogador": "16442",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2000-05-14",
+"m": "Xiamen Blue Lions",
+"v": "Shenzhen FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4849894",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2000-05-18",
+"m": "Yunnan Hongta",
+"v": "Dalian Shide",
+"gm": 0,
+"gv": 2,
+"tm_id": "4849899",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2000-05-18",
+"m": "Shanghai Shenhua",
+"v": "Shandong Luneng Taishan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4849895",
+"lances": [
+{
+"lado": "home",
+"jogador": "Si Shen",
+"tm_jogador": "134266",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Li Pang",
+"tm_jogador": "485303",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Maozhen Su",
+"tm_jogador": "134262",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Weiliang Yu",
+"tm_jogador": "271749",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Xiaopeng Li",
+"tm_jogador": "134264",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2000-05-18",
+"m": "Liaoning FC",
+"v": "Yanbian FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4849898",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2000-05-18",
+"m": "Shenzhen FC",
+"v": "Shenyang Haishi",
+"gm": 0,
+"gv": 1,
+"tm_id": "4849901",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2000-05-18",
+"m": "Chongqing Huandao Hongyan",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 2,
+"tm_id": "4849896",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2000-05-18",
+"m": "Xiamen Blue Lions",
+"v": "Qingdao Etsong Hainiu",
+"gm": 0,
+"gv": 0,
+"tm_id": "4849900",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2000-05-18",
+"m": "Sichuan Quanxing",
+"v": "Tianjin Teda",
+"gm": 2,
+"gv": 0,
+"tm_id": "4849897",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2000-05-21",
+"m": "Beijing Guoan",
+"v": "Liaoning FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4849904",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2000-05-21",
+"m": "Qingdao Etsong Hainiu",
+"v": "Shenyang Haishi",
+"gm": 1,
+"gv": 1,
+"tm_id": "4849908",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2000-05-21",
+"m": "Yunnan Hongta",
+"v": "Tianjin Teda",
+"gm": 2,
+"gv": 2,
+"tm_id": "4849905",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2000-05-21",
+"m": "Yanbian FC",
+"v": "Xiamen Blue Lions",
+"gm": 2,
+"gv": 1,
+"tm_id": "4849906",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2000-05-21",
+"m": "Shenzhen FC",
+"v": "Dalian Shide",
+"gm": 0,
+"gv": 0,
+"tm_id": "4849907",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2000-05-21",
+"m": "Shandong Luneng Taishan",
+"v": "Chongqing Huandao Hongyan",
+"gm": 3,
+"gv": 2,
+"tm_id": "4849902",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2000-05-21",
+"m": "Sichuan Quanxing",
+"v": "Shanghai Shenhua",
+"gm": 3,
+"gv": 1,
+"tm_id": "4849903",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sasa Raca",
+"tm_jogador": "1390834",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Lula",
+"tm_jogador": "172427",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jun Bian",
+"tm_jogador": "269506",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bing Li",
+"tm_jogador": "106881",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2000-05-28",
+"m": "Beijing Guoan",
+"v": "Xiamen Blue Lions",
+"gm": 0,
+"gv": 1,
+"tm_id": "4849916",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2000-05-28",
+"m": "Dalian Shide",
+"v": "Qingdao Etsong Hainiu",
+"gm": 3,
+"gv": 2,
+"tm_id": "4849919",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2000-05-28",
+"m": "Shenyang Haishi",
+"v": "Yanbian FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "4849918",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2000-05-28",
+"m": "Shandong Luneng Taishan",
+"v": "Sichuan Quanxing",
+"gm": 0,
+"gv": 0,
+"tm_id": "4849913",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2000-05-28",
+"m": "Shanghai Shenhua",
+"v": "Yunnan Hongta",
+"gm": 3,
+"gv": 0,
+"tm_id": "4849915",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zoran Rankovic",
+"tm_jogador": "453334",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dejan Saric",
+"tm_jogador": "16442",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Chengying Wu",
+"tm_jogador": "134261",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2000-05-28",
+"m": "Tianjin Teda",
+"v": "Shenzhen FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4849917",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2000-05-28",
+"m": "Chongqing Huandao Hongyan",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4849914",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2000-06-04",
+"m": "Shenyang Haishi",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 2,
+"tm_id": "4849924",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2000-06-04",
+"m": "Yunnan Hongta",
+"v": "Sichuan Quanxing",
+"gm": 1,
+"gv": 1,
+"tm_id": "4849921",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2000-06-04",
+"m": "Qingdao Etsong Hainiu",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 1,
+"tm_id": "4849925",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2000-06-04",
+"m": "Shenzhen FC",
+"v": "Shanghai Shenhua",
+"gm": 2,
+"gv": 1,
+"tm_id": "4849923",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dejan Saric",
+"tm_jogador": "16442",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Weifeng Li",
+"tm_jogador": "35216",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sandro Sotilli",
+"tm_jogador": "950207",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2000-06-04",
+"m": "Yanbian FC",
+"v": "Dalian Shide",
+"gm": 2,
+"gv": 3,
+"tm_id": "4849926",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2000-06-04",
+"m": "Liaoning FC",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 0,
+"tm_id": "4849920",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2000-06-04",
+"m": "Xiamen Blue Lions",
+"v": "Chongqing Huandao Hongyan",
+"gm": 0,
+"gv": 3,
+"tm_id": "4849922",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2000-06-18",
+"m": "Liaoning FC",
+"v": "Xiamen Blue Lions",
+"gm": 5,
+"gv": 0,
+"tm_id": "4849928",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2000-06-18",
+"m": "Yunnan Hongta",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 1,
+"tm_id": "4849927",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2000-06-18",
+"m": "Yanbian FC",
+"v": "Tianjin Teda",
+"gm": 2,
+"gv": 2,
+"tm_id": "4849933",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2000-06-18",
+"m": "Shanghai Shenhua",
+"v": "Qingdao Etsong Hainiu",
+"gm": 2,
+"gv": 0,
+"tm_id": "4849931",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dejan Saric",
+"tm_jogador": "16442",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zoran Rankovic",
+"tm_jogador": "453334",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2000-06-18",
+"m": "Beijing Guoan",
+"v": "Dalian Shide",
+"gm": 1,
+"gv": 2,
+"tm_id": "4849932",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2000-06-18",
+"m": "Chongqing Huandao Hongyan",
+"v": "Shenyang Haishi",
+"gm": 3,
+"gv": 0,
+"tm_id": "4849930",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2000-06-18",
+"m": "Sichuan Quanxing",
+"v": "Shenzhen FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4849929",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2000-06-25",
+"m": "Qingdao Etsong Hainiu",
+"v": "Sichuan Quanxing",
+"gm": 1,
+"gv": 0,
+"tm_id": "4849937",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2000-06-25",
+"m": "Shenzhen FC",
+"v": "Yunnan Hongta",
+"gm": 2,
+"gv": 0,
+"tm_id": "4849935",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2000-06-25",
+"m": "Yanbian FC",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 2,
+"tm_id": "4849939",
+"lances": [
+{
+"lado": "home",
+"jogador": "Guangwei Wang",
+"tm_jogador": "1422638",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jun Liu",
+"tm_jogador": "484724",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Si Shen",
+"tm_jogador": "134266",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2000-06-25",
+"m": "Shandong Luneng Taishan",
+"v": "Xiamen Blue Lions",
+"gm": 2,
+"gv": 0,
+"tm_id": "4849934",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2000-06-25",
+"m": "Shenyang Haishi",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4849936",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2000-06-25",
+"m": "Dalian Shide",
+"v": "Chongqing Huandao Hongyan",
+"gm": 2,
+"gv": 0,
+"tm_id": "4849938",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2000-06-25",
+"m": "Tianjin Teda",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 2,
+"tm_id": "4849940",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2000-07-02",
+"m": "Liaoning FC",
+"v": "Dalian Shide",
+"gm": 1,
+"gv": 2,
+"tm_id": "4849944",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2000-07-02",
+"m": "Yunnan Hongta",
+"v": "Qingdao Etsong Hainiu",
+"gm": 2,
+"gv": 1,
+"tm_id": "4849943",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2000-07-02",
+"m": "Shandong Luneng Taishan",
+"v": "Shenzhen FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "4849941",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2000-07-02",
+"m": "Beijing Guoan",
+"v": "Shanghai Shenhua",
+"gm": 3,
+"gv": 3,
+"tm_id": "4849947",
+"lances": [
+{
+"lado": "home",
+"jogador": "Tao Wang",
+"tm_jogador": "485038",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tao Wang",
+"tm_jogador": "485038",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hong Qi",
+"tm_jogador": "271730",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sandro Sotilli",
+"tm_jogador": "950207",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Hong Qi",
+"tm_jogador": "271730",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Zoran Rankovic",
+"tm_jogador": "453334",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+3
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2000-07-02",
+"m": "Xiamen Blue Lions",
+"v": "Shenyang Haishi",
+"gm": 1,
+"gv": 1,
+"tm_id": "4849942",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2000-07-02",
+"m": "Chongqing Huandao Hongyan",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 1,
+"tm_id": "4849946",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2000-07-02",
+"m": "Sichuan Quanxing",
+"v": "Yanbian FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4849945",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2000-07-09",
+"m": "Qingdao Etsong Hainiu",
+"v": "Shenzhen FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4849949",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2000-07-09",
+"m": "Yanbian FC",
+"v": "Yunnan Hongta",
+"gm": 3,
+"gv": 0,
+"tm_id": "4849951",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2000-07-09",
+"m": "Shenyang Haishi",
+"v": "Shandong Luneng Taishan",
+"gm": 3,
+"gv": 0,
+"tm_id": "4849948",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2000-07-09",
+"m": "Beijing Guoan",
+"v": "Sichuan Quanxing",
+"gm": 1,
+"gv": 0,
+"tm_id": "4849953",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2000-07-09",
+"m": "Shanghai Shenhua",
+"v": "Chongqing Huandao Hongyan",
+"gm": 0,
+"gv": 0,
+"tm_id": "4849954",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2000-07-09",
+"m": "Dalian Shide",
+"v": "Xiamen Blue Lions",
+"gm": 3,
+"gv": 1,
+"tm_id": "4849950",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2000-07-09",
+"m": "Tianjin Teda",
+"v": "Liaoning FC",
+"gm": 0,
+"gv": 4,
+"tm_id": "4849952",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2000-07-16",
+"m": "Yunnan Hongta",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 0,
+"tm_id": "4849959",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2000-07-16",
+"m": "Shenzhen FC",
+"v": "Yanbian FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "4849957",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2000-07-16",
+"m": "Shandong Luneng Taishan",
+"v": "Qingdao Etsong Hainiu",
+"gm": 4,
+"gv": 2,
+"tm_id": "4849955",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2000-07-16",
+"m": "Shenyang Haishi",
+"v": "Dalian Shide",
+"gm": 1,
+"gv": 2,
+"tm_id": "4849956",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2000-07-16",
+"m": "Xiamen Blue Lions",
+"v": "Tianjin Teda",
+"gm": 2,
+"gv": 2,
+"tm_id": "4849958",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2000-07-16",
+"m": "Liaoning FC",
+"v": "Shanghai Shenhua",
+"gm": 0,
+"gv": 1,
+"tm_id": "4849960",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dejan Saric",
+"tm_jogador": "16442",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2000-07-16",
+"m": "Chongqing Huandao Hongyan",
+"v": "Sichuan Quanxing",
+"gm": 2,
+"gv": 1,
+"tm_id": "4849961",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2000-07-30",
+"m": "Qingdao Etsong Hainiu",
+"v": "Yanbian FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4849963",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2000-07-30",
+"m": "Yunnan Hongta",
+"v": "Chongqing Huandao Hongyan",
+"gm": 2,
+"gv": 2,
+"tm_id": "4849967",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2000-07-30",
+"m": "Shenzhen FC",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 0,
+"tm_id": "4849965",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2000-07-30",
+"m": "Shandong Luneng Taishan",
+"v": "Dalian Shide",
+"gm": 2,
+"gv": 3,
+"tm_id": "4849962",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2000-07-30",
+"m": "Shanghai Shenhua",
+"v": "Xiamen Blue Lions",
+"gm": 2,
+"gv": 1,
+"tm_id": "4849966",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sasa Raca",
+"tm_jogador": "1390834",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Alpha Bah",
+"tm_jogador": "32867",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zoran Rankovic",
+"tm_jogador": "453334",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2000-07-30",
+"m": "Tianjin Teda",
+"v": "Shenyang Haishi",
+"gm": 2,
+"gv": 0,
+"tm_id": "4849964",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2000-07-30",
+"m": "Sichuan Quanxing",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4849968",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2000-08-06",
+"m": "Dalian Shide",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 2,
+"tm_id": "4850020",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2000-08-06",
+"m": "Yanbian FC",
+"v": "Shandong Luneng Taishan",
+"gm": 2,
+"gv": 0,
+"tm_id": "4850019",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2000-08-06",
+"m": "Beijing Guoan",
+"v": "Qingdao Etsong Hainiu",
+"gm": 4,
+"gv": 1,
+"tm_id": "4850021",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2000-08-06",
+"m": "Shenyang Haishi",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 2,
+"tm_id": "4850022",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dejan Saric",
+"tm_jogador": "16442",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jin Min",
+"tm_jogador": "877163",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dejan Saric",
+"tm_jogador": "16442",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2000-08-06",
+"m": "Xiamen Blue Lions",
+"v": "Sichuan Quanxing",
+"gm": 2,
+"gv": 2,
+"tm_id": "4850024",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2000-08-06",
+"m": "Liaoning FC",
+"v": "Yunnan Hongta",
+"gm": 2,
+"gv": 1,
+"tm_id": "4850025",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2000-08-06",
+"m": "Chongqing Huandao Hongyan",
+"v": "Shenzhen FC",
+"gm": 2,
+"gv": 2,
+"tm_id": "4850023",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2000-08-20",
+"m": "Beijing Guoan",
+"v": "Yanbian FC",
+"gm": 4,
+"gv": 1,
+"tm_id": "4850027",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2000-08-20",
+"m": "Shanghai Shenhua",
+"v": "Dalian Shide",
+"gm": 1,
+"gv": 0,
+"tm_id": "4850028",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zoran Rankovic",
+"tm_jogador": "453334",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2000-08-20",
+"m": "Qingdao Etsong Hainiu",
+"v": "Chongqing Huandao Hongyan",
+"gm": 1,
+"gv": 1,
+"tm_id": "4850029",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2000-08-20",
+"m": "Shenyang Haishi",
+"v": "Sichuan Quanxing",
+"gm": 4,
+"gv": 1,
+"tm_id": "4850030",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2000-08-20",
+"m": "Shenzhen FC",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4850031",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2000-08-20",
+"m": "Xiamen Blue Lions",
+"v": "Yunnan Hongta",
+"gm": 2,
+"gv": 0,
+"tm_id": "4850032",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2000-08-20",
+"m": "Tianjin Teda",
+"v": "Shandong Luneng Taishan",
+"gm": 2,
+"gv": 0,
+"tm_id": "4850026",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2000-09-10",
+"m": "Chongqing Huandao Hongyan",
+"v": "Yanbian FC",
+"gm": 7,
+"gv": 1,
+"tm_id": "4850035",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2000-09-10",
+"m": "Sichuan Quanxing",
+"v": "Dalian Shide",
+"gm": 0,
+"gv": 0,
+"tm_id": "4850036",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2000-09-10",
+"m": "Liaoning FC",
+"v": "Qingdao Etsong Hainiu",
+"gm": 1,
+"gv": 1,
+"tm_id": "4850037",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2000-09-10",
+"m": "Yunnan Hongta",
+"v": "Shenyang Haishi",
+"gm": 2,
+"gv": 2,
+"tm_id": "4850038",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2000-09-10",
+"m": "Shenzhen FC",
+"v": "Xiamen Blue Lions",
+"gm": 4,
+"gv": 0,
+"tm_id": "4850039",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2000-09-10",
+"m": "Shandong Luneng Taishan",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 1,
+"tm_id": "4850033",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2000-09-10",
+"m": "Shanghai Shenhua",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 1,
+"tm_id": "4850034",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hong Qi",
+"tm_jogador": "271730",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Genwei Yu",
+"tm_jogador": "269534",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Xiaorui Zhang",
+"tm_jogador": "1169",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2000-09-14",
+"m": "Beijing Guoan",
+"v": "Chongqing Huandao Hongyan",
+"gm": 3,
+"gv": 2,
+"tm_id": "4850041",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2000-09-14",
+"m": "Yanbian FC",
+"v": "Liaoning FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4850043",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2000-09-14",
+"m": "Dalian Shide",
+"v": "Yunnan Hongta",
+"gm": 4,
+"gv": 1,
+"tm_id": "4850044",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2000-09-14",
+"m": "Qingdao Etsong Hainiu",
+"v": "Xiamen Blue Lions",
+"gm": 2,
+"gv": 0,
+"tm_id": "4850045",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2000-09-14",
+"m": "Shenyang Haishi",
+"v": "Shenzhen FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4850046",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2000-09-14",
+"m": "Tianjin Teda",
+"v": "Sichuan Quanxing",
+"gm": 0,
+"gv": 2,
+"tm_id": "4850042",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2000-09-14",
+"m": "Shandong Luneng Taishan",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 2,
+"tm_id": "4850040",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hong Qi",
+"tm_jogador": "271730",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Chengying Wu",
+"tm_jogador": "134261",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Casiano Delvalle",
+"tm_jogador": "270777",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2000-09-17",
+"m": "Shanghai Shenhua",
+"v": "Sichuan Quanxing",
+"gm": 1,
+"gv": 1,
+"tm_id": "4850048",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zoran Rankovic",
+"tm_jogador": "453334",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Bing Li",
+"tm_jogador": "106881",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2000-09-17",
+"m": "Liaoning FC",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4850049",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2000-09-17",
+"m": "Xiamen Blue Lions",
+"v": "Yanbian FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4850051",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2000-09-17",
+"m": "Dalian Shide",
+"v": "Shenzhen FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "4850052",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2000-09-17",
+"m": "Shenyang Haishi",
+"v": "Qingdao Etsong Hainiu",
+"gm": 0,
+"gv": 0,
+"tm_id": "4850053",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2000-09-17",
+"m": "Chongqing Huandao Hongyan",
+"v": "Shandong Luneng Taishan",
+"gm": 2,
+"gv": 2,
+"tm_id": "4850047",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2000-09-17",
+"m": "Tianjin Teda",
+"v": "Yunnan Hongta",
+"gm": 1,
+"gv": 2,
+"tm_id": "4850050",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2000-09-24",
+"m": "Liaoning FC",
+"v": "Chongqing Huandao Hongyan",
+"gm": 5,
+"gv": 3,
+"tm_id": "4850065",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2000-09-24",
+"m": "Yunnan Hongta",
+"v": "Shanghai Shenhua",
+"gm": 2,
+"gv": 1,
+"tm_id": "4850066",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dejan Saric",
+"tm_jogador": "16442",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Fodé Camara",
+"tm_jogador": "559604",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yue Liu",
+"tm_jogador": "460310",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2000-09-24",
+"m": "Xiamen Blue Lions",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 4,
+"tm_id": "4850067",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2000-09-24",
+"m": "Yanbian FC",
+"v": "Shenyang Haishi",
+"gm": 1,
+"gv": 1,
+"tm_id": "4850069",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2000-09-24",
+"m": "Qingdao Etsong Hainiu",
+"v": "Dalian Shide",
+"gm": 0,
+"gv": 0,
+"tm_id": "4850070",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2000-09-24",
+"m": "Sichuan Quanxing",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 0,
+"tm_id": "4850064",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2000-09-24",
+"m": "Shenzhen FC",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 1,
+"tm_id": "4850068",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2000-10-01",
+"m": "Shandong Luneng Taishan",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4850071",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2000-10-01",
+"m": "Sichuan Quanxing",
+"v": "Yunnan Hongta",
+"gm": 3,
+"gv": 0,
+"tm_id": "4850072",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2000-10-01",
+"m": "Chongqing Huandao Hongyan",
+"v": "Xiamen Blue Lions",
+"gm": 3,
+"gv": 1,
+"tm_id": "4850073",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2000-10-01",
+"m": "Shanghai Shenhua",
+"v": "Shenzhen FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4850074",
+"lances": [
+{
+"lado": "away",
+"jogador": "Tiago",
+"tm_jogador": "112096",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Hongwei Wang",
+"tm_jogador": "762086",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Zoran Rankovic",
+"tm_jogador": "453334",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2000-10-01",
+"m": "Beijing Guoan",
+"v": "Shenyang Haishi",
+"gm": 3,
+"gv": 3,
+"tm_id": "4850075",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2000-10-01",
+"m": "Tianjin Teda",
+"v": "Qingdao Etsong Hainiu",
+"gm": 0,
+"gv": 1,
+"tm_id": "4850076",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2000-10-01",
+"m": "Dalian Shide",
+"v": "Yanbian FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "4850077",
+"lances": []
+}
+]

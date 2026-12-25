@@ -1,0 +1,8553 @@
+[
+{
+"rodada": 1,
+"data": "2006-03-11",
+"m": "Qingdao Jonoon",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 0,
+"tm_id": "3235130",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2006-03-11",
+"m": "Chongqing Lifan",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3235129",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zhiyu Huo",
+"tm_jogador": "1396097",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Liang Xu",
+"tm_jogador": "147825",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wenpeng Jia",
+"tm_jogador": "777631",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2006-03-11",
+"m": "Hubei Wuhan (-2008)",
+"v": "Shenyang Ginde",
+"gm": 2,
+"gv": 0,
+"tm_id": "3235132",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yi Zhou",
+"tm_jogador": "250609",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Wenhua Wang",
+"tm_jogador": "271029",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2006-03-12",
+"m": "Xi'an Chanba International",
+"v": "Shanghai United",
+"gm": 1,
+"gv": 1,
+"tm_id": "3235131",
+"lances": [
+{
+"lado": "away",
+"jogador": "Lin Yang",
+"tm_jogador": "74161",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Kwame Ayew",
+"tm_jogador": "46470",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2006-03-12",
+"m": "Shanghai Shenhua SVA SMEG",
+"v": "Changchun Yatai",
+"gm": 0,
+"gv": 0,
+"tm_id": "3235133",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2006-03-12",
+"m": "Xiamen Blue Lions",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 3,
+"tm_id": "3235134",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Branko Jelic",
+"tm_jogador": "63394",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2006-03-12",
+"m": "Shenzhen FC (1994-2024)",
+"v": "Tianjin Teda",
+"gm": 2,
+"gv": 3,
+"tm_id": "3235135",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jun Wang",
+"tm_jogador": "761293",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Benjian Li",
+"tm_jogador": "185092",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Bofei Lu",
+"tm_jogador": "63534",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Yi Li",
+"tm_jogador": "134267",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Wei'an Wu",
+"tm_jogador": "74183",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2006-03-18",
+"m": "Shanghai Shenhua SVA SMEG",
+"v": "Xiamen Blue Lions",
+"gm": 2,
+"gv": 2,
+"tm_id": "3235136",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ivan Jovanovic",
+"tm_jogador": "28680",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Branko Jelic",
+"tm_jogador": "63394",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Luís Ramírez",
+"tm_jogador": "77771",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ji Sun",
+"tm_jogador": "35230",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Taiyi Meng",
+"tm_jogador": "279715",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Branko Jelic",
+"tm_jogador": "63394",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2006-03-18",
+"m": "Dalian Shide",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3235137",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zoran Jankovic",
+"tm_jogador": "15355",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jie Zou",
+"tm_jogador": "35221",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Clément Lebe",
+"tm_jogador": "660376",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 2,
+"data": "2006-03-19",
+"m": "Chongqing Lifan",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 0,
+"tm_id": "3235138",
+"lances": [
+{
+"lado": "home",
+"jogador": "Darko Cordas",
+"tm_jogador": "28074",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2006-03-19",
+"m": "Tianjin Teda",
+"v": "Hubei Wuhan (-2008)",
+"gm": 3,
+"gv": 0,
+"tm_id": "3235141",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shuo Zhang",
+"tm_jogador": "113661",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marco Aurélio",
+"tm_jogador": "68682",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yang Cao",
+"tm_jogador": "35227",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2006-03-19",
+"m": "Xi'an Chanba International",
+"v": "Shenzhen FC (1994-2024)",
+"gm": 0,
+"gv": 0,
+"tm_id": "3235142",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2006-03-19",
+"m": "Beijing Guoan",
+"v": "Shanghai United",
+"gm": 1,
+"gv": 2,
+"tm_id": "3235139",
+"lances": [
+{
+"lado": "home",
+"jogador": "Krisztián Kenesei",
+"tm_jogador": "59593",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Xiaorui Zhang",
+"tm_jogador": "1169",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Tiago",
+"tm_jogador": "112096",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2006-03-19",
+"m": "Shandong Luneng Taishan",
+"v": "Qingdao Jonoon",
+"gm": 3,
+"gv": 1,
+"tm_id": "3235140",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Haibin Zhou",
+"tm_jogador": "50496",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Aleksandar Zivkovic",
+"tm_jogador": "28708",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Bo Qu",
+"tm_jogador": "172426",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2006-03-25",
+"m": "Shenzhen FC (1994-2024)",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 4,
+"tm_id": "3235144",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dawei Gao",
+"tm_jogador": "273015",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Hao Yang",
+"tm_jogador": "140378",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Yao Li",
+"tm_jogador": "271715",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Bowen Huang",
+"tm_jogador": "134427",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2006-03-26",
+"m": "Changchun Yatai",
+"v": "Dalian Shide",
+"gm": 2,
+"gv": 1,
+"tm_id": "3235146",
+"lances": [
+{
+"lado": "home",
+"jogador": "Elvis Scott",
+"tm_jogador": "62273",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jinsong Cao",
+"tm_jogador": "147765",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Xuri Zhao",
+"tm_jogador": "81816",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2006-03-26",
+"m": "Xiamen Blue Lions",
+"v": "Chongqing Lifan",
+"gm": 3,
+"gv": 2,
+"tm_id": "3235149",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yougen Zou",
+"tm_jogador": "269435",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Darko Cordas",
+"tm_jogador": "28074",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Branko Jelic",
+"tm_jogador": "63394",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Velibor Kopunovic",
+"tm_jogador": "5125",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Yougen Zou",
+"tm_jogador": "269435",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2006-03-26",
+"m": "Qingdao Jonoon",
+"v": "Shanghai Shenhua SVA SMEG",
+"gm": 1,
+"gv": 2,
+"tm_id": "3235143",
+"lances": [
+{
+"lado": "away",
+"jogador": "Weifeng Li",
+"tm_jogador": "35216",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ivan Jovanovic",
+"tm_jogador": "28680",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Jian Liu",
+"tm_jogador": "63546",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2006-03-26",
+"m": "Hubei Wuhan (-2008)",
+"v": "Xi'an Chanba International",
+"gm": 1,
+"gv": 0,
+"tm_id": "3235145",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bin Zheng",
+"tm_jogador": "269434",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2006-03-26",
+"m": "Shanghai United",
+"v": "Shandong Luneng Taishan",
+"gm": 5,
+"gv": 1,
+"tm_id": "3235147",
+"lances": [
+{
+"lado": "home",
+"jogador": "Lin Chang",
+"tm_jogador": "212141",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zhiqing Liu",
+"tm_jogador": "761360",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Xiaorui Zhang",
+"tm_jogador": "1169",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Lin Yang",
+"tm_jogador": "74161",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Tiago",
+"tm_jogador": "112096",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2006-03-26",
+"m": "Shenyang Ginde",
+"v": "Tianjin Teda",
+"gm": 0,
+"gv": 0,
+"tm_id": "3235148",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2006-03-29",
+"m": "Dalian Shide",
+"v": "Xiamen Blue Lions",
+"gm": 1,
+"gv": 1,
+"tm_id": "3235675",
+"lances": [
+{
+"lado": "away",
+"jogador": "Tiangang Zhang",
+"tm_jogador": "211136",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zoran Jankovic",
+"tm_jogador": "15355",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2006-03-29",
+"m": "Xi'an Chanba International",
+"v": "Shenyang Ginde",
+"gm": 3,
+"gv": 0,
+"tm_id": "3235671",
+"lances": [
+{
+"lado": "home",
+"jogador": "Chengying Wu",
+"tm_jogador": "134261",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zuojun Zhao",
+"tm_jogador": "211067",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yan Li",
+"tm_jogador": "42006",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Suolong Wang",
+"tm_jogador": "1422688",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 4,
+"data": "2006-03-29",
+"m": "Liaoning FC",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 1,
+"tm_id": "3235673",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jinsong Cao",
+"tm_jogador": "147765",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Liang Xu",
+"tm_jogador": "147825",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2006-03-29",
+"m": "Chongqing Lifan",
+"v": "Qingdao Jonoon",
+"gm": 3,
+"gv": 4,
+"tm_id": "3235674",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ning Jiang",
+"tm_jogador": "81820",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Velibor Kopunovic",
+"tm_jogador": "5125",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Junwei Liu",
+"tm_jogador": "212097",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Ning Jiang",
+"tm_jogador": "81820",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Velibor Kopunovic",
+"tm_jogador": "5125",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Ning Jiang",
+"tm_jogador": "81820",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Xiyang Huang",
+"tm_jogador": "155660",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+4
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2006-03-29",
+"m": "Shandong Luneng Taishan",
+"v": "Shenzhen FC (1994-2024)",
+"gm": 2,
+"gv": 0,
+"tm_id": "3235676",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2006-03-29",
+"m": "Beijing Guoan",
+"v": "Hubei Wuhan (-2008)",
+"gm": 1,
+"gv": 1,
+"tm_id": "3235672",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wei Tao",
+"tm_jogador": "147815",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Bin Zheng",
+"tm_jogador": "269434",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2006-03-30",
+"m": "Shanghai Shenhua SVA SMEG",
+"v": "Shanghai United",
+"gm": 0,
+"gv": 0,
+"tm_id": "3235677",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2006-04-01",
+"m": "Shenyang Ginde",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 1,
+"tm_id": "3235678",
+"lances": [
+{
+"lado": "away",
+"jogador": "Krisztián Kenesei",
+"tm_jogador": "59593",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2006-04-01",
+"m": "Hubei Wuhan (-2008)",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 2,
+"tm_id": "3235680",
+"lances": [
+{
+"lado": "home",
+"jogador": "Gilsinho",
+"tm_jogador": "761905",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Aleksandar Zivkovic",
+"tm_jogador": "28708",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Peng Han",
+"tm_jogador": "50489",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2006-04-01",
+"m": "Xiamen Blue Lions",
+"v": "Liaoning FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3235679",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2006-04-01",
+"m": "Tianjin Teda",
+"v": "Xi'an Chanba International",
+"gm": 2,
+"gv": 2,
+"tm_id": "3235681",
+"lances": [
+{
+"lado": "away",
+"jogador": "Chengying Wu",
+"tm_jogador": "134261",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yan Lu",
+"tm_jogador": "273084",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yong Huang",
+"tm_jogador": "498864",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Junmin Hao",
+"tm_jogador": "63549",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2006-04-02",
+"m": "Qingdao Jonoon",
+"v": "Dalian Shide",
+"gm": 0,
+"gv": 1,
+"tm_id": "3235682",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sheng Wang",
+"tm_jogador": "236673",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2006-04-02",
+"m": "Shanghai United",
+"v": "Chongqing Lifan",
+"gm": 3,
+"gv": 0,
+"tm_id": "3235684",
+"lances": [
+{
+"lado": "home",
+"jogador": "Kun Jiang",
+"tm_jogador": "148860",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Lin Chang",
+"tm_jogador": "212141",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xiaorui Zhang",
+"tm_jogador": "1169",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2006-04-02",
+"m": "Shenzhen FC (1994-2024)",
+"v": "Shanghai Shenhua SVA SMEG",
+"gm": 1,
+"gv": 0,
+"tm_id": "3235683",
+"lances": [
+{
+"lado": "home",
+"jogador": "Feng Xin",
+"tm_jogador": "76790",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Weifeng Li",
+"tm_jogador": "35216",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 6,
+"data": "2006-04-08",
+"m": "Dalian Shide",
+"v": "Shanghai United",
+"gm": 1,
+"gv": 0,
+"tm_id": "3237852",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jie Zou",
+"tm_jogador": "35221",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2006-04-08",
+"m": "Shandong Luneng Taishan",
+"v": "Shenyang Ginde",
+"gm": 3,
+"gv": 1,
+"tm_id": "3237850",
+"lances": [
+{
+"lado": "away",
+"jogador": "Tao Chen",
+"tm_jogador": "81821",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Aleksandar Zivkovic",
+"tm_jogador": "28708",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zheng Lü",
+"tm_jogador": "50540",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2006-04-08",
+"m": "Chongqing Lifan",
+"v": "Shenzhen FC (1994-2024)",
+"gm": 0,
+"gv": 1,
+"tm_id": "3237851",
+"lances": [
+{
+"lado": "away",
+"jogador": "Daniel Wansi",
+"tm_jogador": "21555",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Lin Yuan",
+"tm_jogador": "211505",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Lin Zhou",
+"tm_jogador": "272771",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 6,
+"data": "2006-04-08",
+"m": "Beijing Guoan",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 1,
+"tm_id": "3237848",
+"lances": [
+{
+"lado": "home",
+"jogador": "Krisztián Kenesei",
+"tm_jogador": "59593",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Wei'an Wu",
+"tm_jogador": "74183",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2006-04-08",
+"m": "Changchun Yatai",
+"v": "Xiamen Blue Lions",
+"gm": 3,
+"gv": 0,
+"tm_id": "3237849",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jian Gao",
+"tm_jogador": "147776",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ming Gao",
+"tm_jogador": "445399",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Elvis Scott",
+"tm_jogador": "62273",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2006-04-08",
+"m": "Liaoning FC",
+"v": "Qingdao Jonoon",
+"gm": 0,
+"gv": 0,
+"tm_id": "3237853",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2006-04-08",
+"m": "Shanghai Shenhua SVA SMEG",
+"v": "Hubei Wuhan (-2008)",
+"gm": 3,
+"gv": 1,
+"tm_id": "3237854",
+"lances": [
+{
+"lado": "home",
+"jogador": "Luís Ramírez",
+"tm_jogador": "77771",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zhanbo Xiao",
+"tm_jogador": "74185",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Si Tan",
+"tm_jogador": "156854",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Luís Ramírez",
+"tm_jogador": "77771",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2006-04-15",
+"m": "Hubei Wuhan (-2008)",
+"v": "Chongqing Lifan",
+"gm": 2,
+"gv": 1,
+"tm_id": "3237864",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bin Zheng",
+"tm_jogador": "269434",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Darko Cordas",
+"tm_jogador": "28074",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Gilsinho",
+"tm_jogador": "761905",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Feng Sun",
+"tm_jogador": "761391",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 7,
+"data": "2006-04-15",
+"m": "Xi'an Chanba International",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 2,
+"tm_id": "3237862",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yunlong Xu",
+"tm_jogador": "134268",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Xiangchuang Yan",
+"tm_jogador": "147827",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2006-04-15",
+"m": "Shanghai United",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3237863",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yonghai Zhang",
+"tm_jogador": "63570",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Aderaldo",
+"tm_jogador": "75372",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Junzhe Zhao",
+"tm_jogador": "63550",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2006-04-16",
+"m": "Tianjin Teda",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 3,
+"tm_id": "3237868",
+"lances": [
+{
+"lado": "away",
+"jogador": "Peng Han",
+"tm_jogador": "50489",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2006-04-16",
+"m": "Shenzhen FC (1994-2024)",
+"v": "Dalian Shide",
+"gm": 1,
+"gv": 2,
+"tm_id": "3237866",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jianhua Li",
+"tm_jogador": "63547",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Zoran Jankovic",
+"tm_jogador": "15355",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zoran Jankovic",
+"tm_jogador": "15355",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2006-04-16",
+"m": "Shenyang Ginde",
+"v": "Shanghai Shenhua SVA SMEG",
+"gm": 1,
+"gv": 0,
+"tm_id": "3237867",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bo Xu",
+"tm_jogador": "155225",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2006-04-16",
+"m": "Qingdao Jonoon",
+"v": "Changchun Yatai",
+"gm": 0,
+"gv": 1,
+"tm_id": "3237865",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jing Tang",
+"tm_jogador": "147814",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2006-04-19",
+"m": "Xiamen Blue Lions",
+"v": "Qingdao Jonoon",
+"gm": 0,
+"gv": 0,
+"tm_id": "3237871",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2006-04-19",
+"m": "Shandong Luneng Taishan",
+"v": "Xi'an Chanba International",
+"gm": 5,
+"gv": 1,
+"tm_id": "3237873",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Peng Han",
+"tm_jogador": "50489",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Zhanggen Ye",
+"tm_jogador": "213274",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2006-04-19",
+"m": "Changchun Yatai",
+"v": "Shanghai United",
+"gm": 2,
+"gv": 0,
+"tm_id": "3237870",
+"lances": [
+{
+"lado": "home",
+"jogador": "Elvis Scott",
+"tm_jogador": "62273",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jinsong Cao",
+"tm_jogador": "147765",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2006-04-19",
+"m": "Chongqing Lifan",
+"v": "Shenyang Ginde",
+"gm": 0,
+"gv": 1,
+"tm_id": "3237874",
+"lances": [
+{
+"lado": "away",
+"jogador": "Blaz Puc",
+"tm_jogador": "75626",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2006-04-19",
+"m": "Liaoning FC",
+"v": "Shenzhen FC (1994-2024)",
+"gm": 2,
+"gv": 1,
+"tm_id": "3237869",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hui Guo",
+"tm_jogador": "152400",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hui Guo",
+"tm_jogador": "152400",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Feng Xin",
+"tm_jogador": "76790",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2006-04-19",
+"m": "Shanghai Shenhua SVA SMEG",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 0,
+"tm_id": "3237872",
+"lances": [
+{
+"lado": "home",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2006-04-20",
+"m": "Dalian Shide",
+"v": "Hubei Wuhan (-2008)",
+"gm": 2,
+"gv": 0,
+"tm_id": "3237875",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zhaojun Hu",
+"tm_jogador": "74186",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Song Yan",
+"tm_jogador": "173276",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2006-04-22",
+"m": "Beijing Guoan",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 0,
+"tm_id": "3237876",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2006-04-23",
+"m": "Shenyang Ginde",
+"v": "Dalian Shide",
+"gm": 3,
+"gv": 2,
+"tm_id": "3237879",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bo Xu",
+"tm_jogador": "155225",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Zoran Jankovic",
+"tm_jogador": "15355",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zoran Jankovic",
+"tm_jogador": "15355",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Fusheng Yang",
+"tm_jogador": "155226",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Guijun Yu",
+"tm_jogador": "155228",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2006-04-23",
+"m": "Tianjin Teda",
+"v": "Chongqing Lifan",
+"gm": 1,
+"gv": 0,
+"tm_id": "3237882",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wei'an Wu",
+"tm_jogador": "74183",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2006-04-23",
+"m": "Shenzhen FC (1994-2024)",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 0,
+"tm_id": "3237877",
+"lances": [
+{
+"lado": "home",
+"jogador": "Fengtao Huang",
+"tm_jogador": "211098",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2006-04-23",
+"m": "Hubei Wuhan (-2008)",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3237878",
+"lances": [
+{
+"lado": "home",
+"jogador": "Gilsinho",
+"tm_jogador": "761905",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Liang Xu",
+"tm_jogador": "147825",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2006-04-23",
+"m": "Xi'an Chanba International",
+"v": "Shanghai Shenhua SVA SMEG",
+"gm": 0,
+"gv": 0,
+"tm_id": "3237880",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2006-04-23",
+"m": "Shanghai United",
+"v": "Xiamen Blue Lions",
+"gm": 1,
+"gv": 1,
+"tm_id": "3237881",
+"lances": [
+{
+"lado": "away",
+"jogador": "Branko Jelic",
+"tm_jogador": "63394",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Kun Jiang",
+"tm_jogador": "148860",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Kun Li",
+"tm_jogador": "761262",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 10,
+"data": "2006-04-29",
+"m": "Changchun Yatai",
+"v": "Hubei Wuhan (-2008)",
+"gm": 2,
+"gv": 0,
+"tm_id": "3237885",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dong Wang",
+"tm_jogador": "63539",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jian Gao",
+"tm_jogador": "147776",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2006-04-29",
+"m": "Qingdao Jonoon",
+"v": "Shanghai United",
+"gm": 1,
+"gv": 0,
+"tm_id": "3237883",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bo Qu",
+"tm_jogador": "172426",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2006-04-29",
+"m": "Xiamen Blue Lions",
+"v": "Shenzhen FC (1994-2024)",
+"gm": 0,
+"gv": 0,
+"tm_id": "3237886",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2006-04-30",
+"m": "Dalian Shide",
+"v": "Tianjin Teda",
+"gm": 2,
+"gv": 1,
+"tm_id": "3237889",
+"lances": [
+{
+"lado": "away",
+"jogador": "Marko Zoric",
+"tm_jogador": "48204",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zoran Jankovic",
+"tm_jogador": "15355",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mingyi Ji",
+"tm_jogador": "35215",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2006-04-30",
+"m": "Liaoning FC",
+"v": "Shenyang Ginde",
+"gm": 1,
+"gv": 1,
+"tm_id": "3237888",
+"lances": [
+{
+"lado": "away",
+"jogador": "Fusheng Yang",
+"tm_jogador": "155226",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yonghai Zhang",
+"tm_jogador": "63570",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Shanping Yang",
+"tm_jogador": "211021",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2006-04-30",
+"m": "Chongqing Lifan",
+"v": "Xi'an Chanba International",
+"gm": 1,
+"gv": 1,
+"tm_id": "3237884",
+"lances": [
+{
+"lado": "home",
+"jogador": "Qing Wu",
+"tm_jogador": "155677",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Vicente",
+"tm_jogador": "143845",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2006-04-30",
+"m": "Shanghai Shenhua SVA SMEG",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 0,
+"tm_id": "3237887",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2006-05-06",
+"m": "Shenyang Ginde",
+"v": "Changchun Yatai",
+"gm": 0,
+"gv": 2,
+"tm_id": "3237893",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jian Gao",
+"tm_jogador": "147776",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zhenyu Du",
+"tm_jogador": "147772",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2006-05-06",
+"m": "Shenzhen FC (1994-2024)",
+"v": "Qingdao Jonoon",
+"gm": 1,
+"gv": 0,
+"tm_id": "3237891",
+"lances": [
+{
+"lado": "home",
+"jogador": "Fei Li",
+"tm_jogador": "211323",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2006-05-06",
+"m": "Hubei Wuhan (-2008)",
+"v": "Xiamen Blue Lions",
+"gm": 1,
+"gv": 1,
+"tm_id": "3237892",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yougen Zou",
+"tm_jogador": "269435",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Gilsinho",
+"tm_jogador": "761905",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2006-05-06",
+"m": "Beijing Guoan",
+"v": "Chongqing Lifan",
+"gm": 1,
+"gv": 0,
+"tm_id": "3237890",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xiangchuang Yan",
+"tm_jogador": "147827",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2006-05-07",
+"m": "Xi'an Chanba International",
+"v": "Dalian Shide",
+"gm": 4,
+"gv": 2,
+"tm_id": "3237894",
+"lances": [
+{
+"lado": "home",
+"jogador": "Chengying Wu",
+"tm_jogador": "134261",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Vicente",
+"tm_jogador": "143845",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Chengying Wu",
+"tm_jogador": "134261",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Vicente",
+"tm_jogador": "143845",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Miodrag Pantelic",
+"tm_jogador": "48179",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yanpeng Zhai",
+"tm_jogador": "63520",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2006-05-07",
+"m": "Tianjin Teda",
+"v": "Liaoning FC",
+"gm": 4,
+"gv": 2,
+"tm_id": "3237896",
+"lances": [
+{
+"lado": "home",
+"jogador": "Benedict Akwuegbu",
+"tm_jogador": "5007",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Wei'an Wu",
+"tm_jogador": "74183",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hui Guo",
+"tm_jogador": "152400",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Benedict Akwuegbu",
+"tm_jogador": "5007",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yan Lu",
+"tm_jogador": "273084",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Xu Yang",
+"tm_jogador": "140382",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2006-05-07",
+"m": "Shandong Luneng Taishan",
+"v": "Shanghai Shenhua SVA SMEG",
+"gm": 2,
+"gv": 1,
+"tm_id": "3237895",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Kewei Zheng",
+"tm_jogador": "185659",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2006-05-10",
+"m": "Qingdao Jonoon",
+"v": "Hubei Wuhan (-2008)",
+"gm": 0,
+"gv": 0,
+"tm_id": "3237900",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2006-05-10",
+"m": "Liaoning FC",
+"v": "Xi'an Chanba International",
+"gm": 1,
+"gv": 1,
+"tm_id": "3237898",
+"lances": [
+{
+"lado": "away",
+"jogador": "Peng Wang",
+"tm_jogador": "50518",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Liang Xu",
+"tm_jogador": "147825",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2006-05-10",
+"m": "Changchun Yatai",
+"v": "Tianjin Teda",
+"gm": 3,
+"gv": 1,
+"tm_id": "3237899",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wei'an Wu",
+"tm_jogador": "74183",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jinsong Cao",
+"tm_jogador": "147765",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Dong Wang",
+"tm_jogador": "63539",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jinsong Cao",
+"tm_jogador": "147765",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2006-05-10",
+"m": "Xiamen Blue Lions",
+"v": "Shenyang Ginde",
+"gm": 1,
+"gv": 2,
+"tm_id": "3237903",
+"lances": [
+{
+"lado": "away",
+"jogador": "Zhenhong Li",
+"tm_jogador": "762052",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yougen Zou",
+"tm_jogador": "269435",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Fusheng Yang",
+"tm_jogador": "155226",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Zhenhong Li",
+"tm_jogador": "762052",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2006-05-10",
+"m": "Dalian Shide",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 0,
+"tm_id": "3237902",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2006-05-10",
+"m": "Chongqing Lifan",
+"v": "Shandong Luneng Taishan",
+"gm": 2,
+"gv": 2,
+"tm_id": "3237897",
+"lances": [
+{
+"lado": "away",
+"jogador": "Peng Cui",
+"tm_jogador": "151457",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Velibor Kopunovic",
+"tm_jogador": "5125",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Wei Hu",
+"tm_jogador": "155638",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2006-05-10",
+"m": "Shanghai United",
+"v": "Shenzhen FC (1994-2024)",
+"gm": 0,
+"gv": 0,
+"tm_id": "3237901",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2006-05-13",
+"m": "Tianjin Teda",
+"v": "Xiamen Blue Lions",
+"gm": 3,
+"gv": 2,
+"tm_id": "3237913",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yan Lu",
+"tm_jogador": "273084",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yougen Zou",
+"tm_jogador": "269435",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marco Aurélio",
+"tm_jogador": "68682",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Quinzinho",
+"tm_jogador": "254508",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Wei'an Wu",
+"tm_jogador": "74183",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2006-05-13",
+"m": "Xi'an Chanba International",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 1,
+"tm_id": "3237914",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dong Wang",
+"tm_jogador": "63539",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yun Wang",
+"tm_jogador": "211190",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2006-05-13",
+"m": "Hubei Wuhan (-2008)",
+"v": "Shanghai United",
+"gm": 1,
+"gv": 1,
+"tm_id": "3237912",
+"lances": [
+{
+"lado": "away",
+"jogador": "Kun Jiang",
+"tm_jogador": "148860",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Xiaoshi Wang",
+"tm_jogador": "236674",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Zhipeng Zhao",
+"tm_jogador": "319767",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2006-05-13",
+"m": "Beijing Guoan",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3237915",
+"lances": [
+{
+"lado": "away",
+"jogador": "Xing Chen",
+"tm_jogador": "211003",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Wei Tao",
+"tm_jogador": "147815",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2006-05-13",
+"m": "Shandong Luneng Taishan",
+"v": "Dalian Shide",
+"gm": 0,
+"gv": 0,
+"tm_id": "3237916",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2006-05-13",
+"m": "Shanghai Shenhua SVA SMEG",
+"v": "Chongqing Lifan",
+"gm": 2,
+"gv": 0,
+"tm_id": "3237917",
+"lances": [
+{
+"lado": "home",
+"jogador": "Luís Ramírez",
+"tm_jogador": "77771",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Weifeng Li",
+"tm_jogador": "35216",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2006-07-07",
+"m": "Shenyang Ginde",
+"v": "Qingdao Jonoon",
+"gm": 2,
+"gv": 2,
+"tm_id": "3237918",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bo Xu",
+"tm_jogador": "155225",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ning Jiang",
+"tm_jogador": "81820",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Gang Wang",
+"tm_jogador": "1486591",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jian Liu",
+"tm_jogador": "63546",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Penalty goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2006-05-20",
+"m": "Changchun Yatai",
+"v": "Beijing Guoan",
+"gm": 4,
+"gv": 1,
+"tm_id": "3237928",
+"lances": [
+{
+"lado": "home",
+"jogador": "Elvis Scott",
+"tm_jogador": "62273",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Shuai Zhang",
+"tm_jogador": "35226",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jing Tang",
+"tm_jogador": "147814",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Samuel Caballero",
+"tm_jogador": "5888",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jinsong Cao",
+"tm_jogador": "147765",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2006-05-20",
+"m": "Shenzhen FC (1994-2024)",
+"v": "Hubei Wuhan (-2008)",
+"gm": 1,
+"gv": 0,
+"tm_id": "3237927",
+"lances": [
+{
+"lado": "home",
+"jogador": "Feng Xin",
+"tm_jogador": "76790",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2006-05-21",
+"m": "Qingdao Jonoon",
+"v": "Tianjin Teda",
+"gm": 3,
+"gv": 2,
+"tm_id": "3237932",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yang Cao",
+"tm_jogador": "35227",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yi Bai",
+"tm_jogador": "273075",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jian Liu",
+"tm_jogador": "63546",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yang Cao",
+"tm_jogador": "35227",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Hanjun Shi",
+"tm_jogador": "633604",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2006-05-21",
+"m": "Xiamen Blue Lions",
+"v": "Xi'an Chanba International",
+"gm": 0,
+"gv": 1,
+"tm_id": "3237930",
+"lances": [
+{
+"lado": "away",
+"jogador": "Vicente",
+"tm_jogador": "143845",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2006-05-21",
+"m": "Liaoning FC",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 5,
+"tm_id": "3237931",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Yao Gao",
+"tm_jogador": "50535",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+5
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2006-05-21",
+"m": "Dalian Shide",
+"v": "Shanghai Shenhua SVA SMEG",
+"gm": 1,
+"gv": 2,
+"tm_id": "3237929",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wei Du",
+"tm_jogador": "34190",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jie Zou",
+"tm_jogador": "35221",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Luís Ramírez",
+"tm_jogador": "77771",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2006-08-04",
+"m": "Shanghai United",
+"v": "Shenyang Ginde",
+"gm": 1,
+"gv": 1,
+"tm_id": "3237933",
+"lances": [
+{
+"lado": "home",
+"jogador": "Saúl Martínez",
+"tm_jogador": "62252",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Gang Li",
+"tm_jogador": "211059",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2006-05-24",
+"m": "Xi'an Chanba International",
+"v": "Qingdao Jonoon",
+"gm": 2,
+"gv": 1,
+"tm_id": "3237934",
+"lances": [
+{
+"lado": "home",
+"jogador": "Tao Zheng",
+"tm_jogador": "211026",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Vicente",
+"tm_jogador": "143845",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Fabiano Dos Santos",
+"tm_jogador": "780251",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2006-05-24",
+"m": "Beijing Guoan",
+"v": "Xiamen Blue Lions",
+"gm": 1,
+"gv": 0,
+"tm_id": "3237937",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wei Tao",
+"tm_jogador": "147815",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2006-05-24",
+"m": "Shandong Luneng Taishan",
+"v": "Changchun Yatai",
+"gm": 2,
+"gv": 0,
+"tm_id": "3237938",
+"lances": [
+{
+"lado": "home",
+"jogador": "Chang Shu",
+"tm_jogador": "50488",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Peng Han",
+"tm_jogador": "50489",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2006-05-24",
+"m": "Chongqing Lifan",
+"v": "Dalian Shide",
+"gm": 1,
+"gv": 0,
+"tm_id": "3237935",
+"lances": [
+{
+"lado": "home",
+"jogador": "Darko Cordas",
+"tm_jogador": "28074",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2006-05-24",
+"m": "Tianjin Teda",
+"v": "Shanghai United",
+"gm": 3,
+"gv": 1,
+"tm_id": "3237936",
+"lances": [
+{
+"lado": "away",
+"jogador": "Saúl Martínez",
+"tm_jogador": "62252",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yan Lu",
+"tm_jogador": "273084",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Shuo Zhang",
+"tm_jogador": "113661",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yan Lu",
+"tm_jogador": "273084",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2006-05-25",
+"m": "Shanghai Shenhua SVA SMEG",
+"v": "Liaoning FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "3237939",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yuning Zhang",
+"tm_jogador": "43201",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Luís Ramírez",
+"tm_jogador": "77771",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Weifeng Li",
+"tm_jogador": "35216",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2006-08-09",
+"m": "Shenyang Ginde",
+"v": "Shenzhen FC (1994-2024)",
+"gm": 1,
+"gv": 2,
+"tm_id": "3237940",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ye Zhang",
+"tm_jogador": "156541",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ye Zhang",
+"tm_jogador": "156541",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Jianye Liu",
+"tm_jogador": "140379",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2006-05-27",
+"m": "Shenyang Ginde",
+"v": "Hubei Wuhan (-2008)",
+"gm": 0,
+"gv": 1,
+"tm_id": "3240563",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hao Rong",
+"tm_jogador": "133813",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Carlos Eduardo",
+"tm_jogador": "1329196",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Yang Xu",
+"tm_jogador": "8411",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 16,
+"data": "2006-05-27",
+"m": "Shanghai United",
+"v": "Xi'an Chanba International",
+"gm": 1,
+"gv": 1,
+"tm_id": "3240564",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shaoyan Qu",
+"tm_jogador": "251998",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Vicente",
+"tm_jogador": "143845",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2006-05-28",
+"m": "Changchun Yatai",
+"v": "Shanghai Shenhua SVA SMEG",
+"gm": 0,
+"gv": 1,
+"tm_id": "3240565",
+"lances": [
+{
+"lado": "away",
+"jogador": "Luís Ramírez",
+"tm_jogador": "77771",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2006-05-28",
+"m": "Beijing Guoan",
+"v": "Qingdao Jonoon",
+"gm": 1,
+"gv": 0,
+"tm_id": "3240567",
+"lances": [
+{
+"lado": "home",
+"jogador": "Changqing Wang",
+"tm_jogador": "147820",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2006-05-28",
+"m": "Tianjin Teda",
+"v": "Shenzhen FC (1994-2024)",
+"gm": 2,
+"gv": 0,
+"tm_id": "3240566",
+"lances": [
+{
+"lado": "home",
+"jogador": "Benedict Akwuegbu",
+"tm_jogador": "5007",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Biao Mao",
+"tm_jogador": "113656",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Xiaolong Yin",
+"tm_jogador": "211921",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 16,
+"data": "2006-05-28",
+"m": "Shandong Luneng Taishan",
+"v": "Xiamen Blue Lions",
+"gm": 2,
+"gv": 0,
+"tm_id": "3240568",
+"lances": [
+{
+"lado": "home",
+"jogador": "Haibin Zhou",
+"tm_jogador": "50496",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2006-05-28",
+"m": "Liaoning FC",
+"v": "Chongqing Lifan",
+"gm": 1,
+"gv": 0,
+"tm_id": "3240569",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xinxin Wang",
+"tm_jogador": "25373",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2006-07-12",
+"m": "Qingdao Jonoon",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 2,
+"tm_id": "3240571",
+"lances": [
+{
+"lado": "away",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jian Liu",
+"tm_jogador": "63546",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Haibin Zhou",
+"tm_jogador": "50496",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2006-07-12",
+"m": "Changchun Yatai",
+"v": "Chongqing Lifan",
+"gm": 3,
+"gv": 1,
+"tm_id": "3240572",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zhenyu Du",
+"tm_jogador": "147772",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Elvis Scott",
+"tm_jogador": "62273",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jing Tang",
+"tm_jogador": "147814",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marian Aliuta",
+"tm_jogador": "28532",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Penalty goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2006-07-12",
+"m": "Hubei Wuhan (-2008)",
+"v": "Tianjin Teda",
+"gm": 3,
+"gv": 4,
+"tm_id": "3240570",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hao Li",
+"tm_jogador": "1419305",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yan Lu",
+"tm_jogador": "273084",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yanming Han",
+"tm_jogador": "113663",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Wei'an Wu",
+"tm_jogador": "74183",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Yang Cao",
+"tm_jogador": "35227",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Gilsinho",
+"tm_jogador": "761905",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Gilsinho",
+"tm_jogador": "761905",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+4
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2006-07-12",
+"m": "Liaoning FC",
+"v": "Dalian Shide",
+"gm": 2,
+"gv": 1,
+"tm_id": "3240573",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ting Zhu",
+"tm_jogador": "156075",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hui Guo",
+"tm_jogador": "152400",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yaokun Zhang",
+"tm_jogador": "35218",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Junzhe Zhao",
+"tm_jogador": "63550",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2006-07-12",
+"m": "Shenzhen FC (1994-2024)",
+"v": "Xi'an Chanba International",
+"gm": 2,
+"gv": 2,
+"tm_id": "3240574",
+"lances": [
+{
+"lado": "home",
+"jogador": "Feng Xin",
+"tm_jogador": "76790",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ivan Bulat",
+"tm_jogador": "66560",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Vicente",
+"tm_jogador": "143845",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Bofei Lu",
+"tm_jogador": "63534",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2006-07-12",
+"m": "Shanghai United",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 0,
+"tm_id": "3240575",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2006-07-13",
+"m": "Xiamen Blue Lions",
+"v": "Shanghai Shenhua SVA SMEG",
+"gm": 2,
+"gv": 1,
+"tm_id": "3240576",
+"lances": [
+{
+"lado": "home",
+"jogador": "Tiangang Zhang",
+"tm_jogador": "211136",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yougen Zou",
+"tm_jogador": "269435",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Luís Ramírez",
+"tm_jogador": "77771",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2006-07-15",
+"m": "Xi'an Chanba International",
+"v": "Hubei Wuhan (-2008)",
+"gm": 3,
+"gv": 0,
+"tm_id": "3240577",
+"lances": [
+{
+"lado": "home",
+"jogador": "Peng Wang",
+"tm_jogador": "50518",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yun Wang",
+"tm_jogador": "211190",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Vicente",
+"tm_jogador": "143845",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2006-07-16",
+"m": "Dalian Shide",
+"v": "Changchun Yatai",
+"gm": 3,
+"gv": 2,
+"tm_id": "3240583",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zoran Jankovic",
+"tm_jogador": "15355",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Elvis Scott",
+"tm_jogador": "62273",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ting Zhu",
+"tm_jogador": "156075",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yu Liu",
+"tm_jogador": "211061",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Miodrag Pantelic",
+"tm_jogador": "48179",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zhenyu Du",
+"tm_jogador": "147772",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2006-07-16",
+"m": "Chongqing Lifan",
+"v": "Xiamen Blue Lions",
+"gm": 0,
+"gv": 1,
+"tm_id": "3240579",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yougen Zou",
+"tm_jogador": "269435",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Tiangang Zhang",
+"tm_jogador": "211136",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 18,
+"data": "2006-07-16",
+"m": "Beijing Guoan",
+"v": "Shenzhen FC (1994-2024)",
+"gm": 2,
+"gv": 0,
+"tm_id": "3240581",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dawei Gao",
+"tm_jogador": "273015",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dawei Gao",
+"tm_jogador": "273015",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2006-07-16",
+"m": "Tianjin Teda",
+"v": "Shenyang Ginde",
+"gm": 2,
+"gv": 0,
+"tm_id": "3240582",
+"lances": [
+{
+"lado": "home",
+"jogador": "Henry Makinwa",
+"tm_jogador": "18564",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yan Lu",
+"tm_jogador": "273084",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2006-07-16",
+"m": "Shandong Luneng Taishan",
+"v": "Shanghai United",
+"gm": 3,
+"gv": 1,
+"tm_id": "3240578",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Kun Jiang",
+"tm_jogador": "148860",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2006-07-16",
+"m": "Shanghai Shenhua SVA SMEG",
+"v": "Qingdao Jonoon",
+"gm": 2,
+"gv": 0,
+"tm_id": "3240580",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ke Wang",
+"tm_jogador": "147822",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Liang Cheng",
+"tm_jogador": "29062",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2006-07-22",
+"m": "Xiamen Blue Lions",
+"v": "Dalian Shide",
+"gm": 1,
+"gv": 0,
+"tm_id": "3240584",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yougen Zou",
+"tm_jogador": "269435",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mingyi Ji",
+"tm_jogador": "35215",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 19,
+"data": "2006-07-22",
+"m": "Shenyang Ginde",
+"v": "Xi'an Chanba International",
+"gm": 2,
+"gv": 1,
+"tm_id": "3240585",
+"lances": [
+{
+"lado": "home",
+"jogador": "Qiang Wang",
+"tm_jogador": "140380",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Nannan Qu",
+"tm_jogador": "269448",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jianye Liu",
+"tm_jogador": "140379",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Vicente",
+"tm_jogador": "143845",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 19,
+"data": "2006-07-22",
+"m": "Shenzhen FC (1994-2024)",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 3,
+"tm_id": "3240586",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jianhua Li",
+"tm_jogador": "63547",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2006-07-22",
+"m": "Shanghai United",
+"v": "Shanghai Shenhua SVA SMEG",
+"gm": 1,
+"gv": 1,
+"tm_id": "3240587",
+"lances": [
+{
+"lado": "home",
+"jogador": "Tiago",
+"tm_jogador": "112096",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Luís Ramírez",
+"tm_jogador": "77771",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2006-07-23",
+"m": "Changchun Yatai",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3240588",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dong Wang",
+"tm_jogador": "63539",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jinsong Cao",
+"tm_jogador": "147765",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2006-07-23",
+"m": "Qingdao Jonoon",
+"v": "Chongqing Lifan",
+"gm": 1,
+"gv": 1,
+"tm_id": "3240590",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bo Qu",
+"tm_jogador": "172426",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Pavle Delibasic",
+"tm_jogador": "89475",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2006-07-23",
+"m": "Hubei Wuhan (-2008)",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 1,
+"tm_id": "3240589",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dawei Gao",
+"tm_jogador": "273015",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Xiaoshi Wang",
+"tm_jogador": "236674",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2006-07-26",
+"m": "Dalian Shide",
+"v": "Qingdao Jonoon",
+"gm": 3,
+"gv": 1,
+"tm_id": "3240591",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jian Liu",
+"tm_jogador": "63546",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Junwei Liu",
+"tm_jogador": "212097",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ting Zhu",
+"tm_jogador": "156075",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Xuri Zhao",
+"tm_jogador": "81816",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2006-07-26",
+"m": "Liaoning FC",
+"v": "Xiamen Blue Lions",
+"gm": 0,
+"gv": 0,
+"tm_id": "3240592",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2006-07-26",
+"m": "Shandong Luneng Taishan",
+"v": "Hubei Wuhan (-2008)",
+"gm": 5,
+"gv": 1,
+"tm_id": "3240594",
+"lances": [
+{
+"lado": "home",
+"jogador": "Predrag Pazin",
+"tm_jogador": "7380",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yi Zhou",
+"tm_jogador": "250609",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Peng Han",
+"tm_jogador": "50489",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Predrag Pazin",
+"tm_jogador": "7380",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2006-07-26",
+"m": "Beijing Guoan",
+"v": "Shenyang Ginde",
+"gm": 1,
+"gv": 0,
+"tm_id": "3240595",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xiangchuang Yan",
+"tm_jogador": "147827",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2006-07-26",
+"m": "Shanghai Shenhua SVA SMEG",
+"v": "Shenzhen FC (1994-2024)",
+"gm": 1,
+"gv": 0,
+"tm_id": "3240593",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xiang Sun",
+"tm_jogador": "35217",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yi Li",
+"tm_jogador": "134267",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Fengtao Huang",
+"tm_jogador": "211098",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Kewei Zheng",
+"tm_jogador": "185659",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 20,
+"data": "2006-07-27",
+"m": "Xi'an Chanba International",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 1,
+"tm_id": "3240597",
+"lances": [
+{
+"lado": "home",
+"jogador": "Peng Wang",
+"tm_jogador": "50518",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yang Cao",
+"tm_jogador": "35227",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2006-07-27",
+"m": "Chongqing Lifan",
+"v": "Shanghai United",
+"gm": 0,
+"gv": 1,
+"tm_id": "3240596",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yu Rong",
+"tm_jogador": "252311",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Rui Gan",
+"tm_jogador": "155657",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 21,
+"data": "2006-07-29",
+"m": "Qingdao Jonoon",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3240600",
+"lances": [
+{
+"lado": "home",
+"jogador": "Junwei Liu",
+"tm_jogador": "212097",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ning Jiang",
+"tm_jogador": "81820",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2006-07-29",
+"m": "Shenyang Ginde",
+"v": "Shandong Luneng Taishan",
+"gm": 2,
+"gv": 7,
+"tm_id": "3240599",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Peng Han",
+"tm_jogador": "50489",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Peng Han",
+"tm_jogador": "50489",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Suolong Wang",
+"tm_jogador": "1422688",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+5
+]
+},
+{
+"lado": "away",
+"jogador": "Igor Gluscevic",
+"tm_jogador": "4482",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+6
+]
+},
+{
+"lado": "home",
+"jogador": "Fusheng Yang",
+"tm_jogador": "155226",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+6
+]
+},
+{
+"lado": "away",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+7
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2006-07-29",
+"m": "Hubei Wuhan (-2008)",
+"v": "Shanghai Shenhua SVA SMEG",
+"gm": 0,
+"gv": 2,
+"tm_id": "3240598",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wei Du",
+"tm_jogador": "34190",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Luís Ramírez",
+"tm_jogador": "77771",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2006-07-30",
+"m": "Xiamen Blue Lions",
+"v": "Changchun Yatai",
+"gm": 0,
+"gv": 0,
+"tm_id": "3240604",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2006-07-30",
+"m": "Tianjin Teda",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 0,
+"tm_id": "3240601",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2006-07-30",
+"m": "Shenzhen FC (1994-2024)",
+"v": "Chongqing Lifan",
+"gm": 0,
+"gv": 0,
+"tm_id": "3240602",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2006-07-30",
+"m": "Shanghai United",
+"v": "Dalian Shide",
+"gm": 1,
+"gv": 1,
+"tm_id": "3240603",
+"lances": [
+{
+"lado": "away",
+"jogador": "Lei Quan",
+"tm_jogador": "156060",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Tiago",
+"tm_jogador": "112096",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2006-08-19",
+"m": "Changchun Yatai",
+"v": "Qingdao Jonoon",
+"gm": 2,
+"gv": 1,
+"tm_id": "3240608",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bin Sun",
+"tm_jogador": "269252",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zhenyu Du",
+"tm_jogador": "147772",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Gang Lü",
+"tm_jogador": "271717",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2006-08-19",
+"m": "Dalian Shide",
+"v": "Shenzhen FC (1994-2024)",
+"gm": 5,
+"gv": 0,
+"tm_id": "3240606",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yaokun Zhang",
+"tm_jogador": "35218",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ting Zhu",
+"tm_jogador": "156075",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jie Zou",
+"tm_jogador": "35221",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zoran Jankovic",
+"tm_jogador": "15355",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ting Zhu",
+"tm_jogador": "156075",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2006-08-19",
+"m": "Chongqing Lifan",
+"v": "Hubei Wuhan (-2008)",
+"gm": 0,
+"gv": 2,
+"tm_id": "3240605",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wenhua Wang",
+"tm_jogador": "271029",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "You Di",
+"tm_jogador": "156811",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2006-08-19",
+"m": "Shanghai Shenhua SVA SMEG",
+"v": "Shenyang Ginde",
+"gm": 0,
+"gv": 0,
+"tm_id": "3240607",
+"lances": [
+{
+"lado": "home",
+"jogador": "Carsten Jancker",
+"tm_jogador": "202",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Suolong Wang",
+"tm_jogador": "1422688",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 22,
+"data": "2006-08-20",
+"m": "Shandong Luneng Taishan",
+"v": "Tianjin Teda",
+"gm": 2,
+"gv": 1,
+"tm_id": "3240609",
+"lances": [
+{
+"lado": "away",
+"jogador": "Marko Zoric",
+"tm_jogador": "48204",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2006-08-20",
+"m": "Beijing Guoan",
+"v": "Xi'an Chanba International",
+"gm": 3,
+"gv": 1,
+"tm_id": "3240610",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wei Tao",
+"tm_jogador": "147815",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Tao Zheng",
+"tm_jogador": "211026",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wei Tao",
+"tm_jogador": "147815",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Dawei Gao",
+"tm_jogador": "273015",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2006-08-20",
+"m": "Liaoning FC",
+"v": "Shanghai United",
+"gm": 2,
+"gv": 0,
+"tm_id": "3240611",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hui Guo",
+"tm_jogador": "152400",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Junzhe Zhao",
+"tm_jogador": "63550",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2006-08-23",
+"m": "Qingdao Jonoon",
+"v": "Xiamen Blue Lions",
+"gm": 0,
+"gv": 1,
+"tm_id": "3240614",
+"lances": [
+{
+"lado": "away",
+"jogador": "Quinzinho",
+"tm_jogador": "254508",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2006-08-23",
+"m": "Xi'an Chanba International",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 2,
+"tm_id": "3240615",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2006-08-23",
+"m": "Shenzhen FC (1994-2024)",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 2,
+"tm_id": "3240612",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ye Zhang",
+"tm_jogador": "156541",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bofei Lu",
+"tm_jogador": "63534",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Xu Yang",
+"tm_jogador": "140382",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Xu Yang",
+"tm_jogador": "140382",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2006-08-23",
+"m": "Shenyang Ginde",
+"v": "Chongqing Lifan",
+"gm": 1,
+"gv": 1,
+"tm_id": "3240617",
+"lances": [
+{
+"lado": "home",
+"jogador": "Lin Zhou",
+"tm_jogador": "272771",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Rui Gan",
+"tm_jogador": "155657",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2006-08-23",
+"m": "Hubei Wuhan (-2008)",
+"v": "Dalian Shide",
+"gm": 0,
+"gv": 1,
+"tm_id": "3240613",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yaokun Zhang",
+"tm_jogador": "35218",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ziqian Yu",
+"tm_jogador": "212154",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Gilsinho",
+"tm_jogador": "761905",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 23,
+"data": "2006-08-23",
+"m": "Tianjin Teda",
+"v": "Shanghai Shenhua SVA SMEG",
+"gm": 1,
+"gv": 1,
+"tm_id": "3240616",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hui Xie",
+"tm_jogador": "946",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marko Zoric",
+"tm_jogador": "48204",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2006-08-24",
+"m": "Shanghai United",
+"v": "Changchun Yatai",
+"gm": 2,
+"gv": 1,
+"tm_id": "3240618",
+"lances": [
+{
+"lado": "away",
+"jogador": "Zhenyu Du",
+"tm_jogador": "147772",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Saúl Martínez",
+"tm_jogador": "62252",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Tiago",
+"tm_jogador": "112096",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2006-08-26",
+"m": "Liaoning FC",
+"v": "Hubei Wuhan (-2008)",
+"gm": 2,
+"gv": 1,
+"tm_id": "3240619",
+"lances": [
+{
+"lado": "home",
+"jogador": "Liang Xu",
+"tm_jogador": "147825",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hui Guo",
+"tm_jogador": "152400",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hao Li",
+"tm_jogador": "1419305",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2006-08-26",
+"m": "Shanghai Shenhua SVA SMEG",
+"v": "Xi'an Chanba International",
+"gm": 1,
+"gv": 1,
+"tm_id": "3240620",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xiang Sun",
+"tm_jogador": "35217",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Vicente",
+"tm_jogador": "143845",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2006-08-27",
+"m": "Changchun Yatai",
+"v": "Shenzhen FC (1994-2024)",
+"gm": 3,
+"gv": 0,
+"tm_id": "3240623",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zhenyu Du",
+"tm_jogador": "147772",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ming Gao",
+"tm_jogador": "445399",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Wanpeng Wang",
+"tm_jogador": "63518",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2006-08-27",
+"m": "Xiamen Blue Lions",
+"v": "Shanghai United",
+"gm": 0,
+"gv": 0,
+"tm_id": "3240621",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2006-08-27",
+"m": "Chongqing Lifan",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 1,
+"tm_id": "3240622",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wei Liu",
+"tm_jogador": "761291",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Qing Wu",
+"tm_jogador": "155677",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2006-08-27",
+"m": "Dalian Shide",
+"v": "Shenyang Ginde",
+"gm": 3,
+"gv": 1,
+"tm_id": "3240624",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yaokun Zhang",
+"tm_jogador": "35218",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ting Zhu",
+"tm_jogador": "156075",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Blaz Puc",
+"tm_jogador": "75626",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Miodrag Pantelic",
+"tm_jogador": "48179",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2006-08-27",
+"m": "Shandong Luneng Taishan",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 0,
+"tm_id": "3240625",
+"lances": [
+{
+"lado": "home",
+"jogador": "Peng Han",
+"tm_jogador": "50489",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2006-09-09",
+"m": "Shenyang Ginde",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3240626",
+"lances": [
+{
+"lado": "home",
+"jogador": "Tao Chen",
+"tm_jogador": "81821",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2006-09-09",
+"m": "Beijing Guoan",
+"v": "Shanghai Shenhua SVA SMEG",
+"gm": 0,
+"gv": 1,
+"tm_id": "3240627",
+"lances": [
+{
+"lado": "away",
+"jogador": "Longyuan Shen",
+"tm_jogador": "81813",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2006-09-10",
+"m": "Xi'an Chanba International",
+"v": "Chongqing Lifan",
+"gm": 2,
+"gv": 0,
+"tm_id": "3240628",
+"lances": [
+{
+"lado": "home",
+"jogador": "Vicente",
+"tm_jogador": "143845",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Peng Wang",
+"tm_jogador": "50518",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2006-09-10",
+"m": "Tianjin Teda",
+"v": "Dalian Shide",
+"gm": 0,
+"gv": 0,
+"tm_id": "3240629",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2006-09-10",
+"m": "Hubei Wuhan (-2008)",
+"v": "Changchun Yatai",
+"gm": 4,
+"gv": 2,
+"tm_id": "3240630",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jinsong Cao",
+"tm_jogador": "147765",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Samuel Caballero",
+"tm_jogador": "5888",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Feng Sun",
+"tm_jogador": "761391",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Bin Zheng",
+"tm_jogador": "269434",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Gilsinho",
+"tm_jogador": "761905",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Xinxin Zhang",
+"tm_jogador": "147838",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2006-09-10",
+"m": "Shenzhen FC (1994-2024)",
+"v": "Xiamen Blue Lions",
+"gm": 3,
+"gv": 2,
+"tm_id": "3240631",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ye Zhang",
+"tm_jogador": "156541",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yougen Zou",
+"tm_jogador": "269435",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Quinzinho",
+"tm_jogador": "254508",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marek Zajac",
+"tm_jogador": "8686",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bogdan Zając",
+"tm_jogador": "16166",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Quinzinho",
+"tm_jogador": "254508",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2006-09-10",
+"m": "Shanghai United",
+"v": "Qingdao Jonoon",
+"gm": 1,
+"gv": 0,
+"tm_id": "3240632",
+"lances": [
+{
+"lado": "home",
+"jogador": "Lin Yang",
+"tm_jogador": "74161",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2006-09-16",
+"m": "Changchun Yatai",
+"v": "Shenyang Ginde",
+"gm": 0,
+"gv": 0,
+"tm_id": "3240634",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2006-09-16",
+"m": "Dalian Shide",
+"v": "Xi'an Chanba International",
+"gm": 1,
+"gv": 0,
+"tm_id": "3240635",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ting Zhu",
+"tm_jogador": "156075",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2006-09-16",
+"m": "Qingdao Jonoon",
+"v": "Shenzhen FC (1994-2024)",
+"gm": 2,
+"gv": 1,
+"tm_id": "3240633",
+"lances": [
+{
+"lado": "home",
+"jogador": "Feng Xin",
+"tm_jogador": "76790",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Bogdan Zając",
+"tm_jogador": "16166",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bo Qu",
+"tm_jogador": "172426",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2006-09-17",
+"m": "Xiamen Blue Lions",
+"v": "Hubei Wuhan (-2008)",
+"gm": 2,
+"gv": 0,
+"tm_id": "3240636",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bo Wang",
+"tm_jogador": "147819",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yuefeng Bai",
+"tm_jogador": "185082",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2006-09-17",
+"m": "Liaoning FC",
+"v": "Tianjin Teda",
+"gm": 0,
+"gv": 1,
+"tm_id": "3240637",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yang Cao",
+"tm_jogador": "35227",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2006-09-17",
+"m": "Chongqing Lifan",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 1,
+"tm_id": "3240638",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wenhui Du",
+"tm_jogador": "147771",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Qing Wu",
+"tm_jogador": "155677",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Leilei Gao",
+"tm_jogador": "51779",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Lin Zhou",
+"tm_jogador": "272771",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 26,
+"data": "2006-10-05",
+"m": "Shanghai Shenhua SVA SMEG",
+"v": "Shandong Luneng Taishan",
+"gm": 2,
+"gv": 1,
+"tm_id": "3240639",
+"lances": [
+{
+"lado": "away",
+"jogador": "Zheng Lü",
+"tm_jogador": "50540",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ivan Jovanovic",
+"tm_jogador": "28680",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Luís Ramírez",
+"tm_jogador": "77771",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2006-09-23",
+"m": "Xi'an Chanba International",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3240641",
+"lances": [
+{
+"lado": "away",
+"jogador": "Xing Chen",
+"tm_jogador": "211003",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Peng Wang",
+"tm_jogador": "50518",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ivan Bulat",
+"tm_jogador": "66560",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Yong Huang",
+"tm_jogador": "498864",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2006-09-23",
+"m": "Shenyang Ginde",
+"v": "Xiamen Blue Lions",
+"gm": 0,
+"gv": 0,
+"tm_id": "3240640",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2006-09-23",
+"m": "Hubei Wuhan (-2008)",
+"v": "Qingdao Jonoon",
+"gm": 2,
+"gv": 1,
+"tm_id": "3240642",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bo Qu",
+"tm_jogador": "172426",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Gilsinho",
+"tm_jogador": "761905",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Gilsinho",
+"tm_jogador": "761905",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2006-09-23",
+"m": "Shandong Luneng Taishan",
+"v": "Chongqing Lifan",
+"gm": 4,
+"gv": 0,
+"tm_id": "3240643",
+"lances": [
+{
+"lado": "home",
+"jogador": "Peng Han",
+"tm_jogador": "50489",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2006-09-24",
+"m": "Beijing Guoan",
+"v": "Dalian Shide",
+"gm": 1,
+"gv": 0,
+"tm_id": "3240644",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wenhui Du",
+"tm_jogador": "147771",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2006-09-24",
+"m": "Shenzhen FC (1994-2024)",
+"v": "Shanghai United",
+"gm": 0,
+"gv": 2,
+"tm_id": "3240645",
+"lances": [
+{
+"lado": "away",
+"jogador": "Xifu Yin",
+"tm_jogador": "270470",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Xifu Yin",
+"tm_jogador": "270470",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2006-09-24",
+"m": "Tianjin Teda",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 1,
+"tm_id": "3240646",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shuo Zhang",
+"tm_jogador": "113661",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Pengxiang Jiang",
+"tm_jogador": "147785",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2006-09-30",
+"m": "Qingdao Jonoon",
+"v": "Shenyang Ginde",
+"gm": 2,
+"gv": 1,
+"tm_id": "3240653",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ning Jiang",
+"tm_jogador": "81820",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ruoji Wang",
+"tm_jogador": "762053",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Bo Qu",
+"tm_jogador": "172426",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Tailson",
+"tm_jogador": "15488",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2006-09-30",
+"m": "Changchun Yatai",
+"v": "Xi'an Chanba International",
+"gm": 1,
+"gv": 1,
+"tm_id": "3240649",
+"lances": [
+{
+"lado": "away",
+"jogador": "Vicente",
+"tm_jogador": "143845",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jian Gao",
+"tm_jogador": "147776",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2006-09-30",
+"m": "Xiamen Blue Lions",
+"v": "Tianjin Teda",
+"gm": 3,
+"gv": 1,
+"tm_id": "3240650",
+"lances": [
+{
+"lado": "home",
+"jogador": "Quinzinho",
+"tm_jogador": "254508",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yuefeng Bai",
+"tm_jogador": "185082",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yang Cao",
+"tm_jogador": "35227",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Branko Jelic",
+"tm_jogador": "63394",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2006-09-30",
+"m": "Dalian Shide",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 4,
+"tm_id": "3240647",
+"lances": [
+{
+"lado": "away",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Jie Zou",
+"tm_jogador": "35221",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Peng Han",
+"tm_jogador": "50489",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2006-09-30",
+"m": "Shanghai United",
+"v": "Hubei Wuhan (-2008)",
+"gm": 0,
+"gv": 0,
+"tm_id": "3240648",
+"lances": []
+},
+{
+"rodada": 28,
+"data": "2006-10-01",
+"m": "Liaoning FC",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 2,
+"tm_id": "3240652",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wenhui Du",
+"tm_jogador": "147771",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hui Guo",
+"tm_jogador": "152400",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Changqing Wang",
+"tm_jogador": "147820",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2006-10-01",
+"m": "Chongqing Lifan",
+"v": "Shanghai Shenhua SVA SMEG",
+"gm": 2,
+"gv": 5,
+"tm_id": "3240651",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jianqing Mao",
+"tm_jogador": "63548",
+"minuto": 1,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Deniran Ortega",
+"tm_jogador": "87258",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Hui Xie",
+"tm_jogador": "946",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Weifeng Li",
+"tm_jogador": "35216",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Jianqing Mao",
+"tm_jogador": "63548",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+5
+]
+},
+{
+"lado": "home",
+"jogador": "Zhiyu Huo",
+"tm_jogador": "1396097",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+5
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2006-10-15",
+"m": "Shanghai Shenhua SVA SMEG",
+"v": "Dalian Shide",
+"gm": 1,
+"gv": 1,
+"tm_id": "3240654",
+"lances": [
+{
+"lado": "home",
+"jogador": "Luís Ramírez",
+"tm_jogador": "77771",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jie Zou",
+"tm_jogador": "35221",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2006-10-15",
+"m": "Shandong Luneng Taishan",
+"v": "Liaoning FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3240655",
+"lances": [
+{
+"lado": "away",
+"jogador": "Xinxin Wang",
+"tm_jogador": "25373",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Predrag Pazin",
+"tm_jogador": "7380",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2006-10-15",
+"m": "Beijing Guoan",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 0,
+"tm_id": "3240656",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wenhui Du",
+"tm_jogador": "147771",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2006-10-15",
+"m": "Xi'an Chanba International",
+"v": "Xiamen Blue Lions",
+"gm": 0,
+"gv": 2,
+"tm_id": "3240657",
+"lances": [
+{
+"lado": "away",
+"jogador": "Tao Feng",
+"tm_jogador": "218317",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yougen Zou",
+"tm_jogador": "269435",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Zhuangfei Li",
+"tm_jogador": "156834",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 29,
+"data": "2006-10-15",
+"m": "Tianjin Teda",
+"v": "Qingdao Jonoon",
+"gm": 1,
+"gv": 1,
+"tm_id": "3240658",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shuo Zhang",
+"tm_jogador": "113661",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ning Jiang",
+"tm_jogador": "81820",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2006-10-15",
+"m": "Hubei Wuhan (-2008)",
+"v": "Shenzhen FC (1994-2024)",
+"gm": 2,
+"gv": 1,
+"tm_id": "3240659",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xiaoshi Wang",
+"tm_jogador": "236674",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yi Li",
+"tm_jogador": "134267",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bin Zheng",
+"tm_jogador": "269434",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2006-10-15",
+"m": "Shenyang Ginde",
+"v": "Shanghai United",
+"gm": 1,
+"gv": 3,
+"tm_id": "3240660",
+"lances": [
+{
+"lado": "away",
+"jogador": "Xiaorui Zhang",
+"tm_jogador": "1169",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yu Rong",
+"tm_jogador": "252311",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Kun Jiang",
+"tm_jogador": "148860",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Tailson",
+"tm_jogador": "15488",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2006-10-22",
+"m": "Shanghai United",
+"v": "Tianjin Teda",
+"gm": 3,
+"gv": 0,
+"tm_id": "3240661",
+"lances": [
+{
+"lado": "home",
+"jogador": "Gang Li",
+"tm_jogador": "211059",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xifu Yin",
+"tm_jogador": "270470",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yu Rong",
+"tm_jogador": "252311",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2006-10-22",
+"m": "Qingdao Jonoon",
+"v": "Xi'an Chanba International",
+"gm": 0,
+"gv": 1,
+"tm_id": "3240662",
+"lances": [
+{
+"lado": "away",
+"jogador": "Peng Wang",
+"tm_jogador": "50518",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2006-10-22",
+"m": "Xiamen Blue Lions",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 0,
+"tm_id": "3240663",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yougen Zou",
+"tm_jogador": "269435",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bo Wang",
+"tm_jogador": "147819",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2006-10-22",
+"m": "Changchun Yatai",
+"v": "Shandong Luneng Taishan",
+"gm": 3,
+"gv": 2,
+"tm_id": "3240664",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zhenyu Du",
+"tm_jogador": "147772",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Dong Wang",
+"tm_jogador": "63539",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jinsong Cao",
+"tm_jogador": "147765",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2006-10-22",
+"m": "Dalian Shide",
+"v": "Chongqing Lifan",
+"gm": 6,
+"gv": 0,
+"tm_id": "3240665",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jie Zou",
+"tm_jogador": "35221",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zoran Jankovic",
+"tm_jogador": "15355",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ting Zhu",
+"tm_jogador": "156075",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Miodrag Pantelic",
+"tm_jogador": "48179",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yalin Zhang",
+"tm_jogador": "273124",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jie Zou",
+"tm_jogador": "35221",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+6,
+0
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2006-10-22",
+"m": "Shenzhen FC (1994-2024)",
+"v": "Shenyang Ginde",
+"gm": 2,
+"gv": 0,
+"tm_id": "3240666",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yi Li",
+"tm_jogador": "134267",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Fei Li",
+"tm_jogador": "211323",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2006-10-22",
+"m": "Liaoning FC",
+"v": "Shanghai Shenhua SVA SMEG",
+"gm": 1,
+"gv": 2,
+"tm_id": "3240667",
+"lances": [
+{
+"lado": "away",
+"jogador": "Liang Cheng",
+"tm_jogador": "29062",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Luís Ramírez",
+"tm_jogador": "77771",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Liang Xu",
+"tm_jogador": "147825",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+}
+]

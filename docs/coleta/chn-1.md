@@ -19,7 +19,16 @@ jogo das estrelas (2006).
 sem as datas; `data/coleta/chn-1/ogol/` e `data/cache/ogol-chn-1/`); RSSSF (`data/coleta/chn-1/rsssf/`, pasta
 `tablesc/`: uma página por temporada de 1990 a 2025, com a tabela e, menos em 2011 e 2025, os jogos, com os autores dos
 gols de 2001 a 2010; `chinahist.html`, as tabelas de 1951 a 1989, com poucos jogos); Wikipédia em inglês (lista de campeões, artigos das temporadas com a tabela e, em várias, a matriz
-de resultados, e os artigos dos clubes, em `data/coleta/chn-1/wikipedia/`).
+de resultados, e os artigos dos clubes, em `data/coleta/chn-1/wikipedia/`). Pendências de fonte de 25/12/2026:
+transfermarkt (rodadas, `baixar_tm_gols.py`, `data/coleta/chn-1/transfermarkt/` e `data/cache/tm-chn-1/`): os autores
+dos gols de 3592 jogos de 1994 a 2026 (só onde o placar parcial sobe um gol por vez e termina no placar do pacote; de
+1994 a 2001 o transfermarkt tem poucos lances; de 2002 a 2005 não tem os jogos); nome chinês na ordem chinesa
+(`nomes_tm.py`); os placares conferem com os do pacote em todos os jogos casados, menos 2 (1999, Tianjin 4-1 Yanbian, e
+2001, Guangzhou City 2-0 Bayi: fica o placar da RSSSF, que fecha a tabela);
+zuqiuziliao.cn (中文足球资料大全, pelo Web Archive; `baixar_zuqiuziliao.py`, `ler_zuqiuziliao.py`,
+`data/cache/zuqiuziliao-chn-1/`): os 1148 jogos de 1951 a 1988 dos quadros de resultados que fecham time a time com
+uma tabela da RSSSF (turno único em sede: sem mando nem data; os resultados levados de uma fase para a outra entram uma
+vez só).
 
 **Clubes:** 134, todos da China. Nome atual (ou o último), na grafia da Wikipédia em inglês; de 1951 a 1993, os times
 sem clube herdeiro com o nome da RSSSF (as seleções de província, as unidades do exército, os institutos, os times B e
@@ -55,31 +64,39 @@ soma dos gols com autor quando ao menos 95% dos gols têm autor.
 tabela da RSSSF contra a da Wikipédia; os placares do ogol contra os da RSSSF e os que ficam contra a matriz da
 Wikipédia.
 
-**Edições sem jogos:** 30 (1951, 1954, 1957, 1958, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1973, 1974, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992) (de 1951 a 1992 a RSSSF quase só tem as tabelas: entram a
+**Edições sem jogos:** 19 (1957, 1958, 1964, 1965, 1966, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1989, 1990, 1991, 1992) (de 1951 a 1992 a RSSSF quase só tem as tabelas: entram a
 classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, ficam vazios, com o valor na observação).
+Os quadros do zuqiuziliao de ida e volta (1978, 1989, 1991, 1992) fecham com a tabela da RSSSF, mas não dizem o mando:
+ficam fora. 1963: o 11º e o 12º (Shanghai e Bayi, sem ordem entre os dois) entram sem os números.
 
-**Resumo:** 6945 jogos, 4950 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**D-228 (25/12/2026):** jogo com intervalo de datas na página fica sem data, com "data entre X e Y (a página dá só o
+intervalo)" na observação. Nas páginas da RSSSF de 1990 a 2025, nenhum jogo da liga tem cabeçalho de vários dias (os que
+há são da copa e da 2ª divisão, fora do pacote), e o ogol e o transfermarkt dão o dia de cada jogo; a nota vai nos 1162
+jogos sem data dos torneios em sede de 1951 a 1988 (RSSSF e zuqiuziliao: "Held in Shanghai, February 25-March 5").
+
+**Resumo:** 8093 jogos, 15957 gols com autor; sem cartões (nenhuma fonte acessível os tem; o transfermarkt só mostra os
+vermelhos).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
-| 1951 | 8 | 0 | 0 | 0 | nenhuma | North East China | East China |
-| 1953 | 8 | 3 | 5 | 0 | RSSSF | Bayi | North East China |
-| 1954 | 5 | 0 | 0 | 0 | nenhuma | North East China | South Central China |
+| 1951 | 8 | 28 | 136 | 0 | zuqiuziliao | North East China | East China |
+| 1953 | 8 | 15 | 61 | 0 | RSSSF e zuqiuziliao | Bayi | North East China |
+| 1954 | 5 | 10 | 39 | 0 | zuqiuziliao | North East China | South Central China |
 | 1955 | 11 | 4 | 7 | 0 | RSSSF | Central Sports Institute | Dalian Shipyards |
-| 1956 | 10 | 7 | 19 | 0 | RSSSF | Beijing Youth B | Shanghai Sports Institute |
+| 1956 | 10 | 27 | 71 | 0 | RSSSF e zuqiuziliao | Beijing Youth B | Shanghai Sports Institute |
 | 1957 | 12 | 0 | 0 | 0 | nenhuma | Beijing Guoan | Tianjin Jinmen Tiger |
 | 1958 | 12 | 0 | 0 | 0 | nenhuma | Beijing Guoan | Shenyang |
-| 1960 | 25 | 0 | 0 | 0 | nenhuma | Tianjin Jinmen Tiger | Liaoning Whowin |
-| 1961 | 32 | 0 | 0 | 0 | nenhuma | Shanghai Shenhua | Bayi |
-| 1962 | 29 | 0 | 0 | 0 | nenhuma | Shanghai Shenhua | Bayi |
-| 1963 | 42 | 0 | 0 | 0 | nenhuma | Beijing Youth | Liaoning Whowin |
+| 1960 | 25 | 161 | 422 | 0 | zuqiuziliao | Tianjin Jinmen Tiger | Liaoning Whowin |
+| 1961 | 32 | 45 | 116 | 0 | zuqiuziliao | Shanghai Shenhua | Bayi |
+| 1962 | 29 | 177 | 436 | 0 | zuqiuziliao | Shanghai Shenhua | Bayi |
+| 1963 | 42 | 246 | 537 | 0 | zuqiuziliao | Beijing Youth | Liaoning Whowin |
 | 1964 | 12 | 0 | 0 | 0 | nenhuma | Beijing Sports Institute | Shanghai Shenhua |
 | 1965 | 12 | 0 | 0 | 0 | nenhuma | Yanbian Funde | Bayi |
 | 1966 | 10 | 0 | 0 | 0 | nenhuma | — | — |
-| 1973 | 41 | 0 | 0 | 0 | nenhuma | Beijing Guoan | Shanghai Shenhua |
-| 1974 | 45 | 0 | 0 | 0 | nenhuma | Bayi | Tianjin Jinmen Tiger |
-| 1976 | 36 | 0 | 0 | 0 | nenhuma | — | — |
-| 1977 | 40 | 0 | 0 | 0 | nenhuma | Bayi | Beijing Guoan |
+| 1973 | 41 | 21 | 60 | 0 | zuqiuziliao | Beijing Guoan | Shanghai Shenhua |
+| 1974 | 45 | 78 | 243 | 0 | zuqiuziliao | Bayi | Tianjin Jinmen Tiger |
+| 1976 | 36 | 109 | 277 | 0 | zuqiuziliao | — | — |
+| 1977 | 40 | 211 | 524 | 0 | zuqiuziliao | Bayi | Beijing Guoan |
 | 1978 | 16 | 0 | 0 | 0 | nenhuma | Liaoning Whowin | Bayi |
 | 1979 | 16 | 0 | 0 | 0 | nenhuma | Guangdong Hongyuan | Liaoning Whowin |
 | 1980 | 16 | 0 | 0 | 0 | nenhuma | Tianjin Jinmen Tiger | Liaoning Whowin |
@@ -90,64 +107,67 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 | 1985 | 16 | 0 | 0 | 0 | nenhuma | Liaoning Whowin | Bayi |
 | 1986 | 15 | 0 | 0 | 0 | nenhuma | Bayi | Wuhan Optics Valley |
 | 1987 | 8 | 0 | 0 | 0 | nenhuma | Liaoning Whowin | Tianjin Jinmen Tiger |
-| 1988 | 21 | 0 | 0 | 0 | nenhuma | Liaoning Whowin | China B |
+| 1988 | 21 | 30 | 69 | 0 | zuqiuziliao | Liaoning Whowin | China B |
 | 1989 | 8 | 0 | 0 | 0 | nenhuma | China B | Liaoning Whowin |
 | 1990 | 8 | 0 | 0 | 0 | nenhuma | Liaoning Whowin | Bayi |
 | 1991 | 8 | 0 | 0 | 0 | nenhuma | Liaoning Whowin | Shanghai Shenhua |
 | 1992 | 8 | 0 | 0 | 0 | nenhuma | Liaoning Whowin | Guangzhou FC |
 | 1993 | 8 | 39 | 102 | 0 | RSSSF | Liaoning Whowin | Guangdong Hongyuan |
-| 1994 | 12 | 132 | 354 | 0 | ogol | Dalian Shide | Guangzhou FC |
-| 1995 | 12 | 132 | 337 | 0 | ogol | Shanghai Shenhua | Beijing Guoan |
-| 1996 | 12 | 132 | 292 | 0 | ogol | Dalian Shide | Shanghai Shenhua |
-| 1997 | 12 | 132 | 303 | 0 | ogol | Dalian Shide | Shanghai Shenhua |
-| 1998 | 14 | 182 | 437 | 0 | ogol | Dalian Shide | Shanghai Shenhua |
-| 1999 | 14 | 182 | 428 | 0 | ogol | Shandong Taishan | Liaoning Whowin |
-| 2000 | 14 | 182 | 445 | 0 | ogol | Dalian Shide | Shanghai Shenhua |
+| 1994 | 12 | 132 | 354 | 87 | ogol | Dalian Shide | Guangzhou FC |
+| 1995 | 12 | 132 | 337 | 51 | ogol | Shanghai Shenhua | Beijing Guoan |
+| 1996 | 12 | 132 | 292 | 52 | ogol | Dalian Shide | Shanghai Shenhua |
+| 1997 | 12 | 132 | 303 | 58 | ogol | Dalian Shide | Shanghai Shenhua |
+| 1998 | 14 | 182 | 437 | 66 | ogol | Dalian Shide | Shanghai Shenhua |
+| 1999 | 14 | 182 | 428 | 51 | ogol | Shandong Taishan | Liaoning Whowin |
+| 2000 | 14 | 182 | 445 | 61 | ogol | Dalian Shide | Shanghai Shenhua |
 | 2001 | 14 | 182 | 474 | 459 | ogol | Dalian Shide | Shanghai Shenhua |
 | 2002 | 15 | 210 | 549 | 538 | RSSSF | Dalian Shide | Shenzhen FC |
 | 2003 | 15 | 210 | 546 | 546 | RSSSF | — | — |
 | 2004 | 12 | 132 | 363 | 353 | ogol | Shenzhen FC | Shandong Taishan |
 | 2005 | 14 | 182 | 466 | 466 | ogol | Dalian Shide | Shanghai Shenhua |
-| 2006 | 15 | 210 | 496 | 494 | ogol | Shandong Taishan | Shanghai Shenhua |
-| 2007 | 15 | 210 | 468 | 466 | ogol | Changchun Yatai | Beijing Guoan |
+| 2006 | 15 | 210 | 496 | 496 | ogol | Shandong Taishan | Shanghai Shenhua |
+| 2007 | 15 | 210 | 468 | 468 | ogol | Changchun Yatai | Beijing Guoan |
 | 2008 | 16 | 240 | 609 | 513 | ogol | Shandong Taishan | Shanghai Shenhua |
-| 2009 | 16 | 240 | 536 | 534 | ogol | Beijing Guoan | Changchun Yatai |
+| 2009 | 16 | 240 | 536 | 536 | ogol | Beijing Guoan | Changchun Yatai |
 | 2010 | 16 | 240 | 581 | 581 | ogol | Shandong Taishan | Tianjin Jinmen Tiger |
-| 2011 | 16 | 240 | 564 | 0 | ogol | Guangzhou FC | Beijing Guoan |
-| 2012 | 16 | 240 | 630 | 0 | ogol | Guangzhou FC | Jiangsu FC |
-| 2013 | 16 | 240 | 632 | 0 | ogol | Guangzhou FC | Shandong Taishan |
-| 2014 | 16 | 240 | 659 | 0 | ogol | Guangzhou FC | Beijing Guoan |
-| 2015 | 16 | 240 | 672 | 0 | ogol | Guangzhou FC | Shanghai Port |
-| 2016 | 16 | 240 | 640 | 0 | ogol | Guangzhou FC | Jiangsu FC |
-| 2017 | 16 | 240 | 732 | 0 | ogol | Guangzhou FC | Shanghai Port |
-| 2018 | 16 | 240 | 768 | 0 | ogol | Shanghai Port | Guangzhou FC |
-| 2019 | 16 | 240 | 741 | 0 | ogol | Guangzhou FC | Beijing Guoan |
-| 2020 | 16 | 160 | 451 | 0 | RSSSF | Jiangsu FC | Guangzhou FC |
-| 2021 | 16 | 176 | 447 | 0 | RSSSF | Shandong Taishan | Shanghai Port |
-| 2022 | 18 | 306 | 875 | 0 | ogol | Wuhan Three Towns | Shandong Taishan |
-| 2023 | 16 | 240 | 666 | 0 | ogol | Shanghai Port | Shandong Taishan |
-| 2024 | 16 | 240 | 750 | 0 | ogol | Shanghai Port | Shanghai Shenhua |
-| 2025 | 16 | 240 | 771 | 0 | ogol | Shanghai Port | Shanghai Shenhua |
-| 2026 | 16 | 240 | 762 | 0 | ogol | Dalian Yingbo | Chengdu Rongcheng |
+| 2011 | 16 | 240 | 564 | 558 | ogol | Guangzhou FC | Beijing Guoan |
+| 2012 | 16 | 240 | 630 | 626 | ogol | Guangzhou FC | Jiangsu FC |
+| 2013 | 16 | 240 | 632 | 626 | ogol | Guangzhou FC | Shandong Taishan |
+| 2014 | 16 | 240 | 659 | 656 | ogol | Guangzhou FC | Beijing Guoan |
+| 2015 | 16 | 240 | 672 | 672 | ogol | Guangzhou FC | Shanghai Port |
+| 2016 | 16 | 240 | 640 | 640 | ogol | Guangzhou FC | Jiangsu FC |
+| 2017 | 16 | 240 | 732 | 732 | ogol | Guangzhou FC | Shanghai Port |
+| 2018 | 16 | 240 | 768 | 768 | ogol | Shanghai Port | Guangzhou FC |
+| 2019 | 16 | 240 | 741 | 741 | ogol | Guangzhou FC | Beijing Guoan |
+| 2020 | 16 | 160 | 451 | 321 | RSSSF | Jiangsu FC | Guangzhou FC |
+| 2021 | 16 | 176 | 447 | 447 | RSSSF | Shandong Taishan | Shanghai Port |
+| 2022 | 18 | 306 | 875 | 848 | ogol | Wuhan Three Towns | Shandong Taishan |
+| 2023 | 16 | 240 | 666 | 657 | ogol | Shanghai Port | Shandong Taishan |
+| 2024 | 16 | 240 | 750 | 750 | ogol | Shanghai Port | Shanghai Shenhua |
+| 2025 | 16 | 240 | 771 | 771 | ogol | Shanghai Port | Shanghai Shenhua |
+| 2026 | 16 | 240 | 762 | 762 | ogol | Dalian Yingbo | Chengdu Rongcheng |
 
 ## Conferência e observações, edição a edição
 
 ### 1951
 
-- Formato: pontos corridos, 8 clubes (só a tabela).
-- Jogos: nenhuma.
+- Formato: pontos corridos, 8 clubes (jogos em parte).
+- Jogos: zuqiuziliao.
 - times de região e de indústria (Nordeste, Leste, Norte, Centro-Sul, Noroeste, Sudoeste, Exército e Ferrovias), em Tianjin, num turno só.
+- 28 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 1 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
 
 ### 1953
 
 - Formato: torneio em fases, 8 clubes (jogos em parte).
-- Jogos: RSSSF.
+- Jogos: RSSSF e zuqiuziliao.
 - dois grupos de 4 em Xangai e a final (Exército 2-0 Nordeste); sem tabela de colocação: o pódio é o da lista de campeões da Wikipédia.
+- 12 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 2 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
 
 ### 1954
 
-- Formato: pontos corridos, 5 clubes (só a tabela).
-- Jogos: nenhuma.
+- Formato: pontos corridos, 5 clubes (jogos em parte).
+- Jogos: zuqiuziliao.
+- 10 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 1 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
 
 ### 1955
 
@@ -158,8 +178,9 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 ### 1956
 
 - Formato: torneio em fases, 10 clubes (jogos em parte).
-- Jogos: RSSSF.
+- Jogos: RSSSF e zuqiuziliao.
 - dois grupos de 5 em Xi'an e jogos de colocação; a classificação é a "Final Placings" da RSSSF (só a ordem).
+- 20 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 2 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
 
 ### 1957
 
@@ -174,28 +195,31 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 
 ### 1960
 
-- Formato: torneio em fases, 25 clubes (só a tabela).
-- Jogos: nenhuma.
+- Formato: torneio em fases, 25 clubes (jogos em parte).
+- Jogos: zuqiuziliao.
 - Beijing Sports Institute ("Beijing Sports I.") jogou sem concorrer à colocação e fica fora da classificação.
+- 161 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 6 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
 
 ### 1961
 
-- Formato: torneio em fases, 32 clubes (só a tabela).
-- Jogos: nenhuma.
+- Formato: torneio em fases, 32 clubes (jogos em parte).
+- Jogos: zuqiuziliao.
 - torneios em Changchun, Changsha e Xangai e o grupo final em Pequim e Tianjin; a classificação é só a do grupo final (8 times).
+- 45 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 2 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
 
 ### 1962
 
-- Formato: torneio em fases, 29 clubes (só a tabela).
-- Jogos: nenhuma.
+- Formato: torneio em fases, 29 clubes (jogos em parte).
+- Jogos: zuqiuziliao.
 - Beijing Sports Institute ("Beijing Sports Inst.") jogou sem concorrer à colocação e fica fora da classificação.
+- 177 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 5 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
 
 ### 1963
 
-- Formato: torneio em fases, 42 clubes (só a tabela).
-- Jogos: nenhuma.
+- Formato: torneio em fases, 42 clubes (jogos em parte).
+- Jogos: zuqiuziliao.
 - Beijing Sports Institute ("Beijing Sports Inst.") jogou sem concorrer à colocação e fica fora da classificação.
-- Bayi ("August 1st") jogou sem concorrer à colocação e fica fora da classificação.
+- 246 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 11 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
 
 ### 1964
 
@@ -218,27 +242,31 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 
 ### 1973
 
-- Formato: torneio em fases, 41 clubes (só a tabela).
-- Jogos: nenhuma.
+- Formato: torneio em fases, 41 clubes (jogos em parte).
+- Jogos: zuqiuziliao.
 - China national team ("National Team") jogou sem concorrer à colocação e fica fora da classificação.
 - Bayi ("Army") jogou sem concorrer à colocação e fica fora da classificação.
+- 21 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 1 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
 
 ### 1974
 
-- Formato: torneio em fases, 45 clubes (só a tabela).
-- Jogos: nenhuma.
+- Formato: torneio em fases, 45 clubes (jogos em parte).
+- Jogos: zuqiuziliao.
+- 78 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 1 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
 
 ### 1976
 
-- Formato: torneio em fases, 36 clubes (só a tabela).
-- Jogos: nenhuma.
+- Formato: torneio em fases, 36 clubes (jogos em parte).
+- Jogos: zuqiuziliao.
 - campeonato não terminado: só a primeira fase (quatro grupos), sem classificação.
 - sem campeão: campeonato não terminado (RSSSF: "not finished"; só a primeira fase).
+- 109 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 3 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
 
 ### 1977
 
-- Formato: torneio em fases, 40 clubes (só a tabela).
-- Jogos: nenhuma.
+- Formato: torneio em fases, 40 clubes (jogos em parte).
+- Jogos: zuqiuziliao.
+- 211 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 11 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
 
 ### 1978
 
@@ -295,9 +323,10 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 
 ### 1988
 
-- Formato: torneio em fases, 21 clubes (só a tabela).
-- Jogos: nenhuma.
+- Formato: torneio em fases, 21 clubes (jogos em parte).
+- Jogos: zuqiuziliao.
 - primeira fase com os 20 times da Jia A e da Jia B de 1987 e a China B; os 12 primeiros em dois grupos de 6; a classificação é a agregada da RSSSF (12 primeiros) e a ordem do 13º ao 21º.
+- 30 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 2 tabela(s) da RSSSF; torneio em sede, sem mando nem data.
 
 ### 1989
 
@@ -331,20 +360,26 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
 - primeira temporada profissional (Jia-A); vitória valia 2 pontos.
+- autores dos gols de 23 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - RSSSF: 132 placares iguais, 0 diferentes.
+- transfermarkt: 132 placares iguais, 0 diferentes.
 
 ### 1995
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
+- autores dos gols de 20 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - RSSSF: 132 placares iguais, 0 diferentes.
+- transfermarkt: 132 placares iguais, 0 diferentes.
 
 ### 1996
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
 - Shenzhen FC x Shanghai Shenhua (1996-09-08): corrigido: data do ogol (1996-09-08) errada: a RSSSF (china96) e o transfermarkt (https://www.transfermarkt.com/chinese-super-league/gesamtspielplan/wettbewerb/CSL/saison_id/1995) dão 10/09/1996 (CHN1-009).
+- autores dos gols de 19 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - RSSSF: 132 placares iguais, 0 diferentes.
+- transfermarkt: 132 placares iguais, 0 diferentes.
 
 ### 1997
 
@@ -353,7 +388,9 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 - a tabela da RSSSF conta o Yanbian Funde 3-1 Bayi (Yanbian 23-23, Bayi 22-34); fica o 2-0 do ogol, do transfermarkt e da tabela da Wikipédia zh, e a classificação usa os gols dela (Yanbian 22-22, Bayi 21-33; CHN1-011).
 - Yanbian Funde x Bayi (1997-11-30): corrigido: fica o 2-0 do ogol: o transfermarkt (gesamtspielplan CSL 1996, 30/11/1997 Yanbian 2:0 Bayi) e a tabela de 1997 da Wikipédia zh (中国足球甲级A组联赛: Yanbian 22-22, Bayi 21-33) fecham com ele; a RSSSF (china97) dá 3-1, e a tabela dela conta o 3-1 (CHN1-011).
 - 11 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
+- autores dos gols de 18 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - RSSSF: 130 placares iguais, 1 diferentes.
+- transfermarkt: 131 placares iguais, 0 diferentes.
 - Diferenças: 1997-11-30 Yanbian Funde 2-0 Bayi (RSSSF 3-1).
 
 ### 1998
@@ -361,7 +398,9 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
 - 182 data(s) da RSSSF (o ogol não tem as datas da temporada).
+- autores dos gols de 21 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - RSSSF: 182 placares iguais, 0 diferentes.
+- transfermarkt: 181 placares iguais, 0 diferentes.
 
 ### 1999
 
@@ -375,17 +414,22 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 - Sichuan First City x Guangzhou City (sem data): corrigido: o ogol não tem a data; o transfermarkt (https://www.transfermarkt.com/chinese-super-league/gesamtspielplan/wettbewerb/CSL/saison_id/1998) dá 18/07/1999, e a RSSSF (china99) dá a rodada 14 na mesma data (CHN1-014).
 - Shandong Taishan x Qingdao Hainiu (sem data): corrigido: o ogol não tem a data; o transfermarkt (https://www.transfermarkt.com/chinese-super-league/gesamtspielplan/wettbewerb/CSL/saison_id/1998) dá 18/07/1999, e a RSSSF (china99) dá a rodada 14 na mesma data (CHN1-014).
 - Wuhan Optics Valley x Chongqing Liangjiang Athletic (sem data): corrigido: o ogol não tem a data; o transfermarkt (https://www.transfermarkt.com/chinese-super-league/gesamtspielplan/wettbewerb/CSL/saison_id/1998) dá 18/07/1999, e a RSSSF (china99) dá a rodada 14 na mesma data (CHN1-014).
-- Chongqing Liangjiang Athletic x Shandong Taishan (sem data): corrigido: o ogol não tem a data; o transfermarkt (https://www.transfermarkt.com/chinese-super-league/gesamtspielplan/wettbewerb/CSL/saison_id/1998) dá 29/08/1999, e a RSSSF (china99) dá a rodada 20 na mesma data (CHN1-014).
+- Chongqing Liangjiang Athletic x Shandong Taishan (sem data): corrigido: o ogol não tem a data; o transfermarkt (https://www.transfermarkt.com/chinese-super-league/gesamtspielplan/wettbewerb/CSL/saison_id/1998) dá 29/08/1999, e a RSSSF (china99) dá a rodada 20 na mesma data (CHN1-014); o placar fica 0-0 (ogol, RSSSF rodada 20 e transfermarkt, rodada 20: Vanguard Huandao 0:0 Shandong Luneng); o Chongqing 0-1 Shandong da rodada 13 da RSSSF é o Wuhan 0-1 Shandong (o transfermarkt dá Wuhan Hongtao 0:1 Shandong em 04/07/1999).
 - Shandong Taishan x Wuhan Optics Valley (sem data): corrigido: o ogol não tem a data; o transfermarkt (https://www.transfermarkt.com/chinese-super-league/gesamtspielplan/wettbewerb/CSL/saison_id/1998) dá 05/12/1999, e a RSSSF (china99) dá a rodada 26 na mesma data (CHN1-014).
 - Tianjin Jinmen Tiger x Yanbian Funde: placar da RSSSF (o ogol dá 4-0).
 - 172 data(s) da RSSSF (o ogol não tem as datas da temporada).
+- autores dos gols de 19 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - RSSSF: 173 placares iguais, 0 diferentes.
+- transfermarkt: 181 placares iguais, 1 diferentes.
+- Diferenças: 1999-07-29 Tianjin Jinmen Tiger 4-1 Yanbian Funde (transfermarkt 4-0).
 
 ### 2000
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
+- autores dos gols de 24 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - RSSSF: 182 placares iguais, 0 diferentes.
+- transfermarkt: 182 placares iguais, 0 diferentes.
 
 ### 2001
 
@@ -393,6 +437,8 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 - Jogos: ogol.
 - Guangzhou City x Bayi: placar da RSSSF (o ogol dá 2-1).
 - RSSSF: 180 placares iguais, 0 diferentes.
+- transfermarkt: 181 placares iguais, 1 diferentes.
+- Diferenças: 2001-03-25 Guangzhou City 2-0 Bayi (transfermarkt 2-1).
 - Artilheiro: Hao Haidong (Dalian Shide), 16.
 
 ### 2002
@@ -438,7 +484,9 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 
 - Formato: pontos corridos, 15 clubes.
 - Jogos: ogol.
+- autores dos gols de 1 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - RSSSF: 210 placares iguais, 0 diferentes.
+- transfermarkt: 210 placares iguais, 0 diferentes.
 - Artilheiro: Li Jinyu (Shandong Taishan), 26.
 
 ### 2007
@@ -450,7 +498,9 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 - Dalian Shide x Zhejiang FC (2007-04-11): corrigido: mando invertido no ogol (Dalian Shide x Zhejiang FC): a RSSSF (china07, rodada 28 [Nov 4]: Zhejiang 1-1 Dalian) e o transfermarkt (https://www.transfermarkt.com/chinese-super-league/gesamtspielplan/wettbewerb/CSL/saison_id/2006) dão o Zhejiang em casa em 04/11/2007; o ogol troca o dia e o mês (11/04) (CHN1-008).
 - Zhejiang FC x Dalian Shide (2007-06-16): corrigido: mando invertido no ogol (Zhejiang FC x Dalian Shide): a RSSSF (china07, rodada 13: Dalian Shide 1-3 Zhejiang) e o transfermarkt (https://www.transfermarkt.com/chinese-super-league/gesamtspielplan/wettbewerb/CSL/saison_id/2006) dão o Dalian em casa (CHN1-008).
 - 2 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
+- autores dos gols de 1 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - RSSSF: 210 placares iguais, 0 diferentes.
+- transfermarkt: 210 placares iguais, 0 diferentes.
 - Artilheiro: Li Jinyu (Shandong Taishan), 15.
 
 ### 2008
@@ -469,6 +519,7 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 - 3 data(s) da RSSSF no lugar das do ogol (jogo adiado que o ogol põe no dia de outro jogo do clube).
 - RSSSF: 209 placares iguais, 0 diferentes.
 - Wikipédia: 210 placares iguais, 0 diferentes.
+- transfermarkt: 208 placares iguais, 0 diferentes.
 
 ### 2009
 
@@ -477,9 +528,11 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 - Guangzhou City x Shandong Taishan (2009-06-28): corrigido: mando invertido no ogol (Guangzhou City x Shandong Taishan): a RSSSF (china09, rodada 13 [Jun 27]: Shandong 1-1 Changsha Ginde) e o transfermarkt (https://www.transfermarkt.com/chinese-super-league/gesamtspielplan/wettbewerb/CSL/saison_id/2008) dão o Shandong em casa em 27/06/2009 (CHN1-008).
 - Shandong Taishan x Guangzhou City (2009-10-17): corrigido: mando invertido no ogol (Shandong Taishan x Guangzhou City): a RSSSF (china09, rodada 28: Changsha 1-1 Shandong) e o transfermarkt (https://www.transfermarkt.com/chinese-super-league/gesamtspielplan/wettbewerb/CSL/saison_id/2008) dão o Changsha Ginde em casa (CHN1-008).
 - 2 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
+- autores dos gols de 1 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - Shenzhen FC: -3 ponto(s) na tabela (RSSSF; punição por jogar com o uniforme errado em casa contra o Shanghai Shenhua, com uma hora de atraso, em 30/08/2009 (Wikipédia en 2009)).
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Wikipédia: 240 placares iguais, 0 diferentes.
+- transfermarkt: 237 placares iguais, 0 diferentes.
 - Artilheiro: Barcos (Shenzhen FC), 17; Ramirez (Guangzhou FC), 17.
 
 ### 2010
@@ -489,6 +542,7 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 - 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Wikipédia: 240 placares iguais, 0 diferentes.
+- transfermarkt: 240 placares iguais, 0 diferentes.
 - Artilheiro: Riascos (Shanghai Shenhua), 20.
 
 ### 2011
@@ -496,57 +550,78 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
 - Changchun Yatai x Henan FC (2011-04-02): corrigido: mando invertido no ogol (Changchun Yatai x Henan FC): o transfermarkt (https://www.transfermarkt.com/chinese-super-league/gesamtspielplan/wettbewerb/CSL/saison_id/2010: 02/04/2011 Henan Jianye 0:1 Changchun) dá o Henan em casa, e a matriz de resultados da Wikipédia en (2011 Chinese Super League) dá Changchun 0-0 Henan, que é o jogo de 10/07; o ogol põe o Changchun em casa nos dois (CHN1-008).
+- autores dos gols de 211 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - Wikipédia: 240 placares iguais, 0 diferentes.
+- transfermarkt: 240 placares iguais, 0 diferentes.
+- Artilheiro: Muriqui (Guangzhou FC), 16.
 
 ### 2012
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
 - 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
+- autores dos gols de 212 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Wikipédia: 240 placares iguais, 0 diferentes.
+- transfermarkt: 240 placares iguais, 0 diferentes.
+- Artilheiro: Cristian Dănălache (Jiangsu FC), 23.
 
 ### 2013
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
 - 2 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
+- autores dos gols de 225 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - Shanghai Shenhua: -6 ponto(s) na tabela (RSSSF; punição pela manipulação de resultados de 2003 (Wikipédia en 2013: "deducted 6 points each because of match-fixing scandal in 2003")).
 - Tianjin Jinmen Tiger: -6 ponto(s) na tabela (RSSSF; punição pela manipulação de resultados de 2003 (Wikipédia en 2013: "deducted 6 points each because of match-fixing scandal in 2003")).
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Wikipédia: 240 placares iguais, 0 diferentes.
+- transfermarkt: 240 placares iguais, 0 diferentes.
+- Artilheiro: Elkeson (Guangzhou FC), 24.
 
 ### 2014
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
+- autores dos gols de 220 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - Zhejiang FC na frente do Changchun Yatai (empatados com 32 pontos; pelo confronto direto (1º critério da Super League) o Zhejiang fica na frente: Changchun 2-3 Zhejiang (20/07) e Zhejiang 1-1 Changchun (02/11), 4 pontos a 1; a Wikipédia en (2014 Chinese Super League) e o transfermarkt também põem o Zhejiang em 12º; a RSSSF inverte).
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Wikipédia: 240 placares iguais, 0 diferentes.
+- transfermarkt: 240 placares iguais, 0 diferentes.
+- Artilheiro: Elkeson (Guangzhou FC), 28.
 
 ### 2015
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
 - 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
+- autores dos gols de 222 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Wikipédia: 239 placares iguais, 1 diferentes.
+- transfermarkt: 240 placares iguais, 0 diferentes.
 - Diferenças: 2015-08-16 Liaoning Whowin 1-0 Guangzhou City (Wikipédia 0-0).
+- Artilheiro: Aloísio (Shandong Taishan), 22.
 
 ### 2016
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
+- autores dos gols de 218 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Wikipédia: 239 placares iguais, 1 diferentes.
+- transfermarkt: 240 placares iguais, 0 diferentes.
 - Diferenças: 2016-06-19 Changchun Yatai 0-2 Liaoning Whowin (Wikipédia 0-1).
+- Artilheiro: Ricardo Goulart (Guangzhou FC), 19.
 
 ### 2017
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
+- autores dos gols de 225 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Wikipédia: 240 placares iguais, 0 diferentes.
+- transfermarkt: 240 placares iguais, 0 diferentes.
+- Artilheiro: Eran Zahavi (Guangzhou City), 27.
 
 ### 2018
 
@@ -554,15 +629,21 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 - Jogos: ogol.
 - Tianjin Tianhai x Guizhou FC (2018-08-26): corrigido: data do ogol (2018-08-26) errada: a RSSSF (china2018, rodada 20) e o transfermarkt (https://www.transfermarkt.com/chinese-super-league/gesamtspielplan/wettbewerb/CSL/saison_id/2017) dão 24/08/2018 (CHN1-009).
 - 8 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
+- autores dos gols de 230 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Wikipédia: 231 placares iguais, 0 diferentes.
+- transfermarkt: 240 placares iguais, 0 diferentes.
+- Artilheiro: Wu Lei (Shanghai Port), 27.
 
 ### 2019
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
+- autores dos gols de 232 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Wikipédia: 232 placares iguais, 0 diferentes.
+- transfermarkt: 240 placares iguais, 0 diferentes.
+- Artilheiro: Eran Zahavi (Guangzhou City), 29.
 
 ### 2020
 
@@ -571,8 +652,10 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 - temporada da covid, em sede única: primeira fase em dois grupos de 8 (turno e returno) e segunda fase em mata-mata de ida e volta, o do título (1º a 8º) e o do rebaixamento (9º a 16º), com as disputas de colocação; a classificação sai das disputas; o Jiangsu Suning, campeão, foi desfeito em fevereiro de 2021.
 - tabela da Wikipédia (a RSSSF só tem os pontos ou não tem a tabela inteira).
 - jogos pela RSSSF (o ogol tem os jogos, mas não separa as fases).
-- classificação pelas disputas de colocação da segunda fase; o Shijiazhuang Ever Bright (16º) caiu, mas ficou na 1ª divisão de 2021 (já como Cangzhou Mighty Lions) porque o Jiangsu Suning foi desfeito.
+- autores dos gols de 105 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
+- classificação pelas disputas de colocação da segunda fase (é a classificação oficial: a RSSSF não dá a tabela final, e a ordem é igual à da "Final ranking" da Wikipédia en, 2020 Chinese Super League); o Shijiazhuang Ever Bright (16º) caiu, mas ficou na 1ª divisão de 2021 (já como Cangzhou Mighty Lions) porque o Jiangsu Suning foi desfeito.
 - Wikipédia: 54 placares iguais, 0 diferentes.
+- transfermarkt: 112 placares iguais, 0 diferentes.
 
 ### 2021
 
@@ -580,7 +663,10 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 - Jogos: RSSSF.
 - temporada da covid, terminada em janeiro de 2022 (RSSSF: "2021/22"): primeira fase em dois grupos de 8 e segunda fase em dois grupos de 8 (título e rebaixamento); a classificação é a das tabelas da segunda fase.
 - jogos pela RSSSF (o ogol tem os jogos, mas não separa as fases).
+- autores dos gols de 159 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - Wikipédia: 54 placares iguais, 0 diferentes.
+- transfermarkt: 176 placares iguais, 0 diferentes.
+- Artilheiro: Júnior Negrão (Changchun Yatai), 14.
 
 ### 2022
 
@@ -591,11 +677,14 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 - 6 jogo(s) sem placar no ogol entraram pela RSSSF.
 - 2 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
 - 1 data(s) da RSSSF no lugar das do ogol (jogo adiado que o ogol põe no dia de outro jogo do clube).
+- autores dos gols de 277 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - Shanghai Shenhua: -6 ponto(s) na tabela (RSSSF; punição de 6 pontos (23/11/2022) por salários atrasados (RSSSF china2022: "points deducted due to unpaid salaries"; Wikipédia en 2022)).
 - Wuhan Yangtze River: -9 ponto(s) na tabela (RSSSF; punições de 3 (05/11/2022) e 6 pontos (23/11/2022) por salários atrasados (RSSSF china2022: "points deducted due to unpaid salaries"; Wikipédia en 2022)).
 - Hebei FC: -9 ponto(s) na tabela (RSSSF; punições de 3 (05/11/2022) e 6 pontos (23/11/2022) por salários atrasados (RSSSF china2022: "points deducted due to unpaid salaries"; Wikipédia en 2022)).
 - RSSSF: 297 placares iguais, 0 diferentes.
 - Wikipédia: 293 placares iguais, 0 diferentes.
+- transfermarkt: 297 placares iguais, 0 diferentes.
+- Artilheiro: Marcão (Wuhan Three Towns), 27.
 
 ### 2023
 
@@ -603,8 +692,11 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 - Jogos: ogol.
 - Shandong Taishan x Chengdu Rongcheng (2023-08-08): placar da RSSSF e da Wikipédia (o ogol dá 2-2).
 - Chengdu Rongcheng x Shandong Taishan (2023-05-10): placar da RSSSF e da Wikipédia (o ogol dá 1-0).
+- autores dos gols de 224 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Wikipédia: 238 placares iguais, 0 diferentes.
+- transfermarkt: 240 placares iguais, 0 diferentes.
+- Artilheiro: Léo Souza (Changchun Yatai), 19.
 
 ### 2024
 
@@ -618,21 +710,28 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 - Beijing Guoan x Tianjin Jinmen Tiger (2024-08-25): corrigido: data do ogol (2024-08-25) errada: a rodada 24 inteira: a RSSSF (china2024) e o transfermarkt (https://www.transfermarkt.com/chinese-super-league/gesamtspielplan/wettbewerb/CSL/saison_id/2023) dão 21/07/2024 (CHN1-009).
 - Wuhan Three Towns x Chengdu Rongcheng (2024-08-25): corrigido: data do ogol (2024-08-25) errada: a rodada 24 inteira: a RSSSF (china2024) e o transfermarkt (https://www.transfermarkt.com/chinese-super-league/gesamtspielplan/wettbewerb/CSL/saison_id/2023) dão 20/07/2024 (CHN1-009).
 - 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
+- autores dos gols de 224 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Wikipédia: 236 placares iguais, 0 diferentes.
+- transfermarkt: 240 placares iguais, 0 diferentes.
+- Artilheiro: Wu Lei (Shanghai Port), 34.
 
 ### 2025
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
 - Dalian Yingbo x Qingdao West Coast (2025-08-30): corrigido: data do ogol (2025-08-30) errada: o transfermarkt (https://www.transfermarkt.com/chinese-super-league/gesamtspielplan/wettbewerb/CSL/saison_id/2024) e o Soccerway (Round 23) dão 04/10/2025 (a RSSSF não tem os jogos de 2025) (CHN1-009).
+- autores dos gols de 231 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - Wikipédia: 236 placares iguais, 0 diferentes.
+- transfermarkt: 240 placares iguais, 0 diferentes.
+- Artilheiro: Fabio Abreu (Beijing Guoan), 28.
 
 ### 2026
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
 - tabela da Wikipédia (a RSSSF só tem os pontos ou não tem a tabela inteira).
+- autores dos gols de 230 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
 - Beijing Guoan: -5 ponto(s) na tabela (Wikipédia; punição da CFA de 29/01/2026 por manipulação de resultados ("violation of sports ethics ... improper transactions"), descontada no início da temporada (Wikipédia en, 2026 Chinese Super League, startpoints; https://www.thecfa.cn/cftz/20260129/37309.html; o transfermarkt dá os mesmos pontos)).
 - Shandong Taishan: -6 ponto(s) na tabela (Wikipédia; punição da CFA de 29/01/2026 por manipulação de resultados ("violation of sports ethics ... improper transactions"), descontada no início da temporada (Wikipédia en, 2026 Chinese Super League, startpoints; https://www.thecfa.cn/cftz/20260129/37309.html; o transfermarkt dá os mesmos pontos)).
 - Shanghai Port: -5 ponto(s) na tabela (Wikipédia; punição da CFA de 29/01/2026 por manipulação de resultados ("violation of sports ethics ... improper transactions"), descontada no início da temporada (Wikipédia en, 2026 Chinese Super League, startpoints; https://www.thecfa.cn/cftz/20260129/37309.html; o transfermarkt dá os mesmos pontos)).
@@ -643,3 +742,5 @@ classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, 
 - Wuhan Three Towns: -5 ponto(s) na tabela (Wikipédia; punição da CFA de 29/01/2026 por manipulação de resultados ("violation of sports ethics ... improper transactions"), descontada no início da temporada (Wikipédia en, 2026 Chinese Super League, startpoints; https://www.thecfa.cn/cftz/20260129/37309.html; o transfermarkt dá os mesmos pontos)).
 - Qingdao Hainiu: -7 ponto(s) na tabela (Wikipédia; punição da CFA de 29/01/2026 por manipulação de resultados ("violation of sports ethics ... improper transactions"), descontada no início da temporada (Wikipédia en, 2026 Chinese Super League, startpoints; https://www.thecfa.cn/cftz/20260129/37309.html; o transfermarkt dá os mesmos pontos)).
 - Wikipédia: 236 placares iguais, 0 diferentes.
+- transfermarkt: 240 placares iguais, 0 diferentes.
+- Artilheiro: Oscar Taty Maritu (Yunnan Yukun), 23.

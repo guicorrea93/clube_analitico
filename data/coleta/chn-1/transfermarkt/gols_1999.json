@@ -1,0 +1,2518 @@
+[
+{
+"rodada": 1,
+"data": "1999-03-21",
+"m": "Dalian Wanda Shide",
+"v": "Liaoning FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4784920",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "1999-03-21",
+"m": "Shanghai Shenhua",
+"v": "Tianjin Teda",
+"gm": 0,
+"gv": 0,
+"tm_id": "4784921",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "1999-03-21",
+"m": "Shenzhen FC",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 0,
+"tm_id": "4784922",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "1999-03-21",
+"m": "Guangzhou Matsunichi",
+"v": "Yanbian FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4784923",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "1999-03-21",
+"m": "Shenyang Haishi",
+"v": "Sichuan Quanxing",
+"gm": 0,
+"gv": 0,
+"tm_id": "4784924",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "1999-03-21",
+"m": "Qingdao Etsong Hainiu",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 2,
+"tm_id": "4784925",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "1999-03-21",
+"m": "Vanguard Huandao",
+"v": "Wuhan Hongtao K",
+"gm": 1,
+"gv": 1,
+"tm_id": "4784926",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "1999-03-28",
+"m": "Shanghai Shenhua",
+"v": "Yanbian FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4784927",
+"lances": [
+{
+"lado": "home",
+"jogador": "Moreno",
+"tm_jogador": "1396357",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Olivier Blaise",
+"tm_jogador": "1502153",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Qi Zhu",
+"tm_jogador": "484727",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Júlio César",
+"tm_jogador": "785370",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 2,
+"data": "1999-03-28",
+"m": "Tianjin Teda",
+"v": "Dalian Wanda Shide",
+"gm": 0,
+"gv": 0,
+"tm_id": "4784928",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "1999-03-28",
+"m": "Liaoning FC",
+"v": "Shenzhen FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4784929",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "1999-03-28",
+"m": "Beijing Guoan",
+"v": "Shenyang Haishi",
+"gm": 4,
+"gv": 0,
+"tm_id": "4784930",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "1999-03-28",
+"m": "Shandong Luneng Taishan",
+"v": "Guangzhou Matsunichi",
+"gm": 2,
+"gv": 3,
+"tm_id": "4784931",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "1999-03-28",
+"m": "Wuhan Hongtao K",
+"v": "Sichuan Quanxing",
+"gm": 0,
+"gv": 3,
+"tm_id": "4784932",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "1999-03-28",
+"m": "Qingdao Etsong Hainiu",
+"v": "Vanguard Huandao",
+"gm": 1,
+"gv": 1,
+"tm_id": "4784933",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "1999-04-01",
+"m": "Shenzhen FC",
+"v": "Dalian Wanda Shide",
+"gm": 1,
+"gv": 1,
+"tm_id": "4784934",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "1999-04-01",
+"m": "Yanbian FC",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 1,
+"tm_id": "4784935",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "1999-04-01",
+"m": "Shenyang Haishi",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4784936",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "1999-04-01",
+"m": "Shandong Luneng Taishan",
+"v": "Shanghai Shenhua",
+"gm": 0,
+"gv": 0,
+"tm_id": "4784937",
+"lances": [
+{
+"lado": "away",
+"jogador": "Moreno",
+"tm_jogador": "1396357",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 3,
+"data": "1999-04-01",
+"m": "Wuhan Hongtao K",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 1,
+"tm_id": "4784938",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "1999-04-01",
+"m": "Guangzhou Matsunichi",
+"v": "Vanguard Huandao",
+"gm": 1,
+"gv": 0,
+"tm_id": "4784939",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "1999-04-01",
+"m": "Sichuan Quanxing",
+"v": "Qingdao Etsong Hainiu",
+"gm": 2,
+"gv": 0,
+"tm_id": "4784940",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "1999-04-04",
+"m": "Dalian Wanda Shide",
+"v": "Yanbian FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4784948",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "1999-04-04",
+"m": "Shenzhen FC",
+"v": "Shenyang Haishi",
+"gm": 1,
+"gv": 2,
+"tm_id": "4784949",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "1999-04-04",
+"m": "Tianjin Teda",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 0,
+"tm_id": "4784950",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "1999-04-04",
+"m": "Liaoning FC",
+"v": "Wuhan Hongtao K",
+"gm": 4,
+"gv": 0,
+"tm_id": "4784951",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "1999-04-04",
+"m": "Vanguard Huandao",
+"v": "Shanghai Shenhua",
+"gm": 0,
+"gv": 1,
+"tm_id": "4784952",
+"lances": [
+{
+"lado": "away",
+"jogador": "Zhiyu Huo",
+"tm_jogador": "1396097",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "1999-04-04",
+"m": "Beijing Guoan",
+"v": "Qingdao Etsong Hainiu",
+"gm": 1,
+"gv": 1,
+"tm_id": "4784953",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "1999-04-04",
+"m": "Sichuan Quanxing",
+"v": "Guangzhou Matsunichi",
+"gm": 3,
+"gv": 1,
+"tm_id": "4784954",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "1999-04-11",
+"m": "Shenyang Haishi",
+"v": "Dalian Wanda Shide",
+"gm": 2,
+"gv": 2,
+"tm_id": "4784955",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "1999-04-11",
+"m": "Yanbian FC",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 2,
+"tm_id": "4784956",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "1999-04-11",
+"m": "Wuhan Hongtao K",
+"v": "Shenzhen FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4784957",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "1999-04-11",
+"m": "Tianjin Teda",
+"v": "Vanguard Huandao",
+"gm": 0,
+"gv": 2,
+"tm_id": "4784958",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "1999-04-11",
+"m": "Qingdao Etsong Hainiu",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4784959",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "1999-04-11",
+"m": "Shanghai Shenhua",
+"v": "Sichuan Quanxing",
+"gm": 1,
+"gv": 1,
+"tm_id": "4784960",
+"lances": [
+{
+"lado": "home",
+"jogador": "Moreno",
+"tm_jogador": "1396357",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Mingyu Ma",
+"tm_jogador": "204063",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "1999-04-11",
+"m": "Guangzhou Matsunichi",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 0,
+"tm_id": "4784961",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "1999-04-25",
+"m": "Shandong Luneng Taishan",
+"v": "Dalian Wanda Shide",
+"gm": 0,
+"gv": 0,
+"tm_id": "4784962",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "1999-04-25",
+"m": "Wuhan Hongtao K",
+"v": "Shenyang Haishi",
+"gm": 1,
+"gv": 1,
+"tm_id": "4784963",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "1999-04-25",
+"m": "Vanguard Huandao",
+"v": "Yanbian FC",
+"gm": 6,
+"gv": 2,
+"tm_id": "4784964",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "1999-04-25",
+"m": "Qingdao Etsong Hainiu",
+"v": "Shenzhen FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4784965",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "1999-04-25",
+"m": "Sichuan Quanxing",
+"v": "Tianjin Teda",
+"gm": 2,
+"gv": 1,
+"tm_id": "4784966",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "1999-04-25",
+"m": "Liaoning FC",
+"v": "Guangzhou Matsunichi",
+"gm": 1,
+"gv": 0,
+"tm_id": "4784967",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "1999-04-25",
+"m": "Beijing Guoan",
+"v": "Shanghai Shenhua",
+"gm": 0,
+"gv": 1,
+"tm_id": "4784968",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yunlong Xu",
+"tm_jogador": "134268",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Hong Qi",
+"tm_jogador": "271730",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "1999-04-29",
+"m": "Shandong Luneng Taishan",
+"v": "Vanguard Huandao",
+"gm": 0,
+"gv": 0,
+"tm_id": "4784969",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "1999-04-29",
+"m": "Shenyang Haishi",
+"v": "Qingdao Etsong Hainiu",
+"gm": 2,
+"gv": 0,
+"tm_id": "4784970",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "1999-04-29",
+"m": "Yanbian FC",
+"v": "Sichuan Quanxing",
+"gm": 2,
+"gv": 1,
+"tm_id": "4784971",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "1999-04-29",
+"m": "Shenzhen FC",
+"v": "Guangzhou Matsunichi",
+"gm": 2,
+"gv": 0,
+"tm_id": "4784972",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "1999-04-29",
+"m": "Tianjin Teda",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4784973",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "1999-04-29",
+"m": "Shanghai Shenhua",
+"v": "Liaoning FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4784974",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "1999-07-22",
+"m": "Dalian Wanda Shide",
+"v": "Wuhan Hongtao K",
+"gm": 4,
+"gv": 2,
+"tm_id": "4784975",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "1999-05-02",
+"m": "Qingdao Etsong Hainiu",
+"v": "Wuhan Hongtao K",
+"gm": 2,
+"gv": 1,
+"tm_id": "4784976",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "1999-05-02",
+"m": "Sichuan Quanxing",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 2,
+"tm_id": "4784977",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "1999-05-02",
+"m": "Guangzhou Matsunichi",
+"v": "Shenyang Haishi",
+"gm": 0,
+"gv": 0,
+"tm_id": "4784978",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "1999-05-02",
+"m": "Yanbian FC",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 1,
+"tm_id": "4784979",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "1999-05-02",
+"m": "Shenzhen FC",
+"v": "Shanghai Shenhua",
+"gm": 0,
+"gv": 0,
+"tm_id": "4784980",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "1999-05-02",
+"m": "Liaoning FC",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 1,
+"tm_id": "4784981",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "1999-05-05",
+"m": "Dalian Wanda Shide",
+"v": "Vanguard Huandao",
+"gm": 1,
+"gv": 1,
+"tm_id": "4784982",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "1999-05-09",
+"m": "Qingdao Etsong Hainiu",
+"v": "Dalian Wanda Shide",
+"gm": 2,
+"gv": 1,
+"tm_id": "4784983",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "1999-05-09",
+"m": "Vanguard Huandao",
+"v": "Sichuan Quanxing",
+"gm": 2,
+"gv": 1,
+"tm_id": "4784984",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "1999-05-09",
+"m": "Wuhan Hongtao K",
+"v": "Guangzhou Matsunichi",
+"gm": 0,
+"gv": 0,
+"tm_id": "4784985",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "1999-05-09",
+"m": "Beijing Guoan",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 0,
+"tm_id": "4784986",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "1999-05-09",
+"m": "Shanghai Shenhua",
+"v": "Shenyang Haishi",
+"gm": 2,
+"gv": 1,
+"tm_id": "4784987",
+"lances": [
+{
+"lado": "away",
+"jogador": "Edvaldo Gonçalves",
+"tm_jogador": "1070740",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marcelo Sergipano",
+"tm_jogador": "1348630",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Edvaldo Gonçalves",
+"tm_jogador": "1070740",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Koucheng Li",
+"tm_jogador": "893847",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "1999-05-09",
+"m": "Liaoning FC",
+"v": "Yanbian FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "4784988",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "1999-05-09",
+"m": "Tianjin Teda",
+"v": "Shenzhen FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4784989",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "1999-06-20",
+"m": "Sichuan Quanxing",
+"v": "Dalian Wanda Shide",
+"gm": 2,
+"gv": 0,
+"tm_id": "4784990",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "1999-06-20",
+"m": "Guangzhou Matsunichi",
+"v": "Qingdao Etsong Hainiu",
+"gm": 3,
+"gv": 1,
+"tm_id": "4784991",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "1999-06-20",
+"m": "Beijing Guoan",
+"v": "Vanguard Huandao",
+"gm": 0,
+"gv": 1,
+"tm_id": "4784992",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "1999-06-20",
+"m": "Wuhan Hongtao K",
+"v": "Shanghai Shenhua",
+"gm": 0,
+"gv": 0,
+"tm_id": "4784993",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "1999-06-20",
+"m": "Shandong Luneng Taishan",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4784994",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "1999-06-20",
+"m": "Shenyang Haishi",
+"v": "Tianjin Teda",
+"gm": 2,
+"gv": 2,
+"tm_id": "4784995",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "1999-06-20",
+"m": "Yanbian FC",
+"v": "Shenzhen FC",
+"gm": 0,
+"gv": 3,
+"tm_id": "4784996",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "1999-06-24",
+"m": "Qingdao Etsong Hainiu",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 2,
+"tm_id": "4785000",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xuewei Fan",
+"tm_jogador": "269511",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Júlio César",
+"tm_jogador": "785370",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Marcelo Sergipano",
+"tm_jogador": "1348630",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "1999-06-24",
+"m": "Shenyang Haishi",
+"v": "Yanbian FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4785004",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "1999-06-24",
+"m": "Dalian Wanda Shide",
+"v": "Guangzhou Matsunichi",
+"gm": 3,
+"gv": 1,
+"tm_id": "4784998",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "1999-06-24",
+"m": "Vanguard Huandao",
+"v": "Liaoning FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "4785001",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "1999-06-24",
+"m": "Tianjin Teda",
+"v": "Wuhan Hongtao K",
+"gm": 0,
+"gv": 0,
+"tm_id": "4785002",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "1999-06-24",
+"m": "Shenzhen FC",
+"v": "Shandong Luneng Taishan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4785003",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "1999-06-24",
+"m": "Sichuan Quanxing",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 0,
+"tm_id": "4784999",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "1999-06-27",
+"m": "Beijing Guoan",
+"v": "Dalian Wanda Shide",
+"gm": 2,
+"gv": 1,
+"tm_id": "4785005",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "1999-06-27",
+"m": "Yanbian FC",
+"v": "Wuhan Hongtao K",
+"gm": 1,
+"gv": 0,
+"tm_id": "4785010",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "1999-06-27",
+"m": "Shandong Luneng Taishan",
+"v": "Shenyang Haishi",
+"gm": 1,
+"gv": 0,
+"tm_id": "4785011",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "1999-06-27",
+"m": "Liaoning FC",
+"v": "Sichuan Quanxing",
+"gm": 2,
+"gv": 1,
+"tm_id": "4785007",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "1999-06-27",
+"m": "Shanghai Shenhua",
+"v": "Guangzhou Matsunichi",
+"gm": 2,
+"gv": 1,
+"tm_id": "4785006",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marcelo Sergipano",
+"tm_jogador": "1348630",
+"minuto": 1,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Qi Zhu",
+"tm_jogador": "484727",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yimin Wei",
+"tm_jogador": "485040",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "1999-06-27",
+"m": "Tianjin Teda",
+"v": "Qingdao Etsong Hainiu",
+"gm": 1,
+"gv": 0,
+"tm_id": "4785008",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "1999-06-27",
+"m": "Vanguard Huandao",
+"v": "Shenzhen FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4785009",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "1999-07-04",
+"m": "Shenyang Haishi",
+"v": "Vanguard Huandao",
+"gm": 1,
+"gv": 2,
+"tm_id": "4785017",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "1999-07-04",
+"m": "Wuhan Hongtao K",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 1,
+"tm_id": "4785018",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "1999-07-04",
+"m": "Liaoning FC",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 1,
+"tm_id": "4785013",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "1999-07-04",
+"m": "Dalian Wanda Shide",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 3,
+"tm_id": "4785012",
+"lances": [
+{
+"lado": "away",
+"jogador": "Marcelo Sergipano",
+"tm_jogador": "1348630",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Tao Wang",
+"tm_jogador": "271745",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Marcelo Sergipano",
+"tm_jogador": "1348630",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Hui Xie",
+"tm_jogador": "946",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "1999-07-04",
+"m": "Guangzhou Matsunichi",
+"v": "Tianjin Teda",
+"gm": 2,
+"gv": 0,
+"tm_id": "4785014",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "1999-07-04",
+"m": "Shenzhen FC",
+"v": "Sichuan Quanxing",
+"gm": 0,
+"gv": 0,
+"tm_id": "4785015",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "1999-07-04",
+"m": "Yanbian FC",
+"v": "Qingdao Etsong Hainiu",
+"gm": 1,
+"gv": 2,
+"tm_id": "4785016",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "1999-07-18",
+"m": "Sichuan Quanxing",
+"v": "Shenyang Haishi",
+"gm": 1,
+"gv": 1,
+"tm_id": "4785023",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "1999-07-18",
+"m": "Liaoning FC",
+"v": "Dalian Wanda Shide",
+"gm": 2,
+"gv": 1,
+"tm_id": "4785019",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "1999-07-18",
+"m": "Yanbian FC",
+"v": "Guangzhou Matsunichi",
+"gm": 2,
+"gv": 1,
+"tm_id": "4785022",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "1999-07-18",
+"m": "Shandong Luneng Taishan",
+"v": "Qingdao Etsong Hainiu",
+"gm": 2,
+"gv": 0,
+"tm_id": "4785024",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "1999-07-18",
+"m": "Wuhan Hongtao K",
+"v": "Vanguard Huandao",
+"gm": 1,
+"gv": 1,
+"tm_id": "4785025",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "1999-07-18",
+"m": "Beijing Guoan",
+"v": "Shenzhen FC",
+"gm": 4,
+"gv": 1,
+"tm_id": "4785021",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "1999-07-18",
+"m": "Tianjin Teda",
+"v": "Shanghai Shenhua",
+"gm": 0,
+"gv": 0,
+"tm_id": "4785020",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "1999-07-25",
+"m": "Dalian Wanda Shide",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 0,
+"tm_id": "4785026",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "1999-07-25",
+"m": "Vanguard Huandao",
+"v": "Qingdao Etsong Hainiu",
+"gm": 2,
+"gv": 2,
+"tm_id": "4785032",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "1999-07-25",
+"m": "Shenzhen FC",
+"v": "Liaoning FC",
+"gm": 0,
+"gv": 3,
+"tm_id": "4785027",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "1999-07-25",
+"m": "Yanbian FC",
+"v": "Shanghai Shenhua",
+"gm": 2,
+"gv": 1,
+"tm_id": "4785028",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jun Bian",
+"tm_jogador": "269506",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Chunhao Xuan",
+"tm_jogador": "1422639",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zola Kiniambi",
+"tm_jogador": "269519",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "1999-07-25",
+"m": "Shenyang Haishi",
+"v": "Beijing Guoan",
+"gm": 3,
+"gv": 3,
+"tm_id": "4785029",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "1999-07-25",
+"m": "Guangzhou Matsunichi",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 3,
+"tm_id": "4785030",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "1999-07-25",
+"m": "Sichuan Quanxing",
+"v": "Wuhan Hongtao K",
+"gm": 4,
+"gv": 0,
+"tm_id": "4785031",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "1999-07-29",
+"m": "Qingdao Etsong Hainiu",
+"v": "Sichuan Quanxing",
+"gm": 1,
+"gv": 1,
+"tm_id": "4785039",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "1999-07-29",
+"m": "Dalian Wanda Shide",
+"v": "Shenzhen FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4785033",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "1999-07-29",
+"m": "Beijing Guoan",
+"v": "Wuhan Hongtao K",
+"gm": 6,
+"gv": 0,
+"tm_id": "4785037",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "1999-07-29",
+"m": "Tianjin Teda",
+"v": "Yanbian FC",
+"gm": 4,
+"gv": 0,
+"tm_id": "4785034",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "1999-07-29",
+"m": "Liaoning FC",
+"v": "Shenyang Haishi",
+"gm": 3,
+"gv": 1,
+"tm_id": "4785035",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "1999-07-29",
+"m": "Shanghai Shenhua",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 1,
+"tm_id": "4785036",
+"lances": [
+{
+"lado": "away",
+"jogador": "Lihui Song",
+"tm_jogador": "50510",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "1999-07-29",
+"m": "Vanguard Huandao",
+"v": "Guangzhou Matsunichi",
+"gm": 3,
+"gv": 0,
+"tm_id": "4785038",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "1999-08-01",
+"m": "Qingdao Etsong Hainiu",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 2,
+"tm_id": "4785045",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "1999-08-01",
+"m": "Yanbian FC",
+"v": "Dalian Wanda Shide",
+"gm": 1,
+"gv": 1,
+"tm_id": "4785040",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "1999-08-01",
+"m": "Shanghai Shenhua",
+"v": "Vanguard Huandao",
+"gm": 3,
+"gv": 1,
+"tm_id": "4785044",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marcelo Sergipano",
+"tm_jogador": "1348630",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marcelo Sergipano",
+"tm_jogador": "1348630",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Paul Rideout",
+"tm_jogador": "177275",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marcelo Sergipano",
+"tm_jogador": "1348630",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "1999-08-01",
+"m": "Shenyang Haishi",
+"v": "Shenzhen FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4785041",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "1999-08-01",
+"m": "Shandong Luneng Taishan",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 1,
+"tm_id": "4785042",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "1999-08-01",
+"m": "Guangzhou Matsunichi",
+"v": "Sichuan Quanxing",
+"gm": 1,
+"gv": 0,
+"tm_id": "4785046",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "1999-08-01",
+"m": "Wuhan Hongtao K",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 5,
+"tm_id": "4785043",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "1999-08-08",
+"m": "Shandong Luneng Taishan",
+"v": "Yanbian FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4785048",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "1999-08-08",
+"m": "Sichuan Quanxing",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 0,
+"tm_id": "4785052",
+"lances": [
+{
+"lado": "home",
+"jogador": "Qun Wei",
+"tm_jogador": "204077",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "1999-08-08",
+"m": "Dalian Wanda Shide",
+"v": "Shenyang Haishi",
+"gm": 1,
+"gv": 1,
+"tm_id": "4785047",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "1999-08-08",
+"m": "Beijing Guoan",
+"v": "Guangzhou Matsunichi",
+"gm": 3,
+"gv": 0,
+"tm_id": "4785053",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "1999-08-08",
+"m": "Shenzhen FC",
+"v": "Wuhan Hongtao K",
+"gm": 1,
+"gv": 0,
+"tm_id": "4785049",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "1999-08-08",
+"m": "Liaoning FC",
+"v": "Qingdao Etsong Hainiu",
+"gm": 2,
+"gv": 1,
+"tm_id": "4785051",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "1999-08-08",
+"m": "Vanguard Huandao",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 2,
+"tm_id": "4785050",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "1999-08-15",
+"m": "Dalian Wanda Shide",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 1,
+"tm_id": "4785054",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "1999-08-15",
+"m": "Yanbian FC",
+"v": "Vanguard Huandao",
+"gm": 3,
+"gv": 1,
+"tm_id": "4785056",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "1999-08-15",
+"m": "Shenyang Haishi",
+"v": "Wuhan Hongtao K",
+"gm": 0,
+"gv": 1,
+"tm_id": "4785055",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "1999-08-15",
+"m": "Guangzhou Matsunichi",
+"v": "Liaoning FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4785059",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "1999-08-15",
+"m": "Shenzhen FC",
+"v": "Qingdao Etsong Hainiu",
+"gm": 2,
+"gv": 1,
+"tm_id": "4785057",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "1999-08-15",
+"m": "Shanghai Shenhua",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 2,
+"tm_id": "4785060",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marcelo Sergipano",
+"tm_jogador": "1348630",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marcelo Sergipano",
+"tm_jogador": "1348630",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Casiano Delvalle",
+"tm_jogador": "270777",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yi Li",
+"tm_jogador": "134267",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "1999-08-15",
+"m": "Tianjin Teda",
+"v": "Sichuan Quanxing",
+"gm": 2,
+"gv": 3,
+"tm_id": "4785058",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "1999-08-29",
+"m": "Qingdao Etsong Hainiu",
+"v": "Shenyang Haishi",
+"gm": 1,
+"gv": 0,
+"tm_id": "4785063",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "1999-08-29",
+"m": "Liaoning FC",
+"v": "Shanghai Shenhua",
+"gm": 6,
+"gv": 1,
+"tm_id": "4785067",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yuning Zhang",
+"tm_jogador": "43201",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yuning Zhang",
+"tm_jogador": "43201",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hong Qi",
+"tm_jogador": "271730",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Shengqing Qu",
+"tm_jogador": "43106",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+6,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "1999-08-29",
+"m": "Beijing Guoan",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 1,
+"tm_id": "4785066",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "1999-08-29",
+"m": "Guangzhou Matsunichi",
+"v": "Shenzhen FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4785065",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "1999-08-29",
+"m": "Wuhan Hongtao K",
+"v": "Dalian Wanda Shide",
+"gm": 1,
+"gv": 3,
+"tm_id": "4785061",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "1999-08-29",
+"m": "Vanguard Huandao",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 0,
+"tm_id": "4785062",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "1999-08-29",
+"m": "Sichuan Quanxing",
+"v": "Yanbian FC",
+"gm": 2,
+"gv": 2,
+"tm_id": "4785064",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "1999-09-05",
+"m": "Shanghai Shenhua",
+"v": "Shenzhen FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4785073",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hui Xie",
+"tm_jogador": "946",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Vytautas Karvelis",
+"tm_jogador": "183579",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "1999-09-05",
+"m": "Shandong Luneng Taishan",
+"v": "Sichuan Quanxing",
+"gm": 0,
+"gv": 1,
+"tm_id": "4785070",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "1999-09-05",
+"m": "Shenyang Haishi",
+"v": "Guangzhou Matsunichi",
+"gm": 0,
+"gv": 1,
+"tm_id": "4785071",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "1999-09-05",
+"m": "Wuhan Hongtao K",
+"v": "Qingdao Etsong Hainiu",
+"gm": 3,
+"gv": 0,
+"tm_id": "4785069",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "1999-09-05",
+"m": "Beijing Guoan",
+"v": "Yanbian FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "4785072",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "1999-09-05",
+"m": "Tianjin Teda",
+"v": "Liaoning FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4785074",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "1999-09-05",
+"m": "Vanguard Huandao",
+"v": "Dalian Wanda Shide",
+"gm": 4,
+"gv": 2,
+"tm_id": "4785068",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "1999-09-09",
+"m": "Guangzhou Matsunichi",
+"v": "Wuhan Hongtao K",
+"gm": 2,
+"gv": 2,
+"tm_id": "4785077",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "1999-09-09",
+"m": "Yanbian FC",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4785080",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "1999-09-09",
+"m": "Shandong Luneng Taishan",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 0,
+"tm_id": "4785078",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "1999-09-09",
+"m": "Shenyang Haishi",
+"v": "Shanghai Shenhua",
+"gm": 0,
+"gv": 0,
+"tm_id": "4785079",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hyo-won Seo",
+"tm_jogador": "637464",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 22,
+"data": "1999-09-09",
+"m": "Dalian Wanda Shide",
+"v": "Qingdao Etsong Hainiu",
+"gm": 2,
+"gv": 0,
+"tm_id": "4785075",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "1999-09-09",
+"m": "Shenzhen FC",
+"v": "Tianjin Teda",
+"gm": 0,
+"gv": 3,
+"tm_id": "4785081",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "1999-09-09",
+"m": "Sichuan Quanxing",
+"v": "Vanguard Huandao",
+"gm": 0,
+"gv": 0,
+"tm_id": "4785076",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "1999-09-12",
+"m": "Liaoning FC",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 0,
+"tm_id": "4785086",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "1999-09-12",
+"m": "Qingdao Etsong Hainiu",
+"v": "Guangzhou Matsunichi",
+"gm": 0,
+"gv": 0,
+"tm_id": "4785083",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "1999-09-12",
+"m": "Dalian Wanda Shide",
+"v": "Sichuan Quanxing",
+"gm": 1,
+"gv": 1,
+"tm_id": "4785082",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "1999-09-12",
+"m": "Shanghai Shenhua",
+"v": "Wuhan Hongtao K",
+"gm": 3,
+"gv": 1,
+"tm_id": "4785085",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hui Xie",
+"tm_jogador": "946",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Maxime Poisson",
+"tm_jogador": "31093",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Si Shen",
+"tm_jogador": "134266",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marcelo Sergipano",
+"tm_jogador": "1348630",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "1999-09-12",
+"m": "Tianjin Teda",
+"v": "Shenyang Haishi",
+"gm": 1,
+"gv": 1,
+"tm_id": "4785087",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "1999-09-12",
+"m": "Shenzhen FC",
+"v": "Yanbian FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4785088",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "1999-09-12",
+"m": "Vanguard Huandao",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 0,
+"tm_id": "4785084",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "1999-11-21",
+"m": "Yanbian FC",
+"v": "Shenyang Haishi",
+"gm": 0,
+"gv": 3,
+"tm_id": "4785095",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "1999-11-21",
+"m": "Wuhan Hongtao K",
+"v": "Tianjin Teda",
+"gm": 0,
+"gv": 4,
+"tm_id": "4785093",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "1999-11-21",
+"m": "Guangzhou Matsunichi",
+"v": "Dalian Wanda Shide",
+"gm": 1,
+"gv": 1,
+"tm_id": "4785089",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "1999-11-21",
+"m": "Beijing Guoan",
+"v": "Sichuan Quanxing",
+"gm": 0,
+"gv": 1,
+"tm_id": "4785090",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "1999-11-21",
+"m": "Liaoning FC",
+"v": "Vanguard Huandao",
+"gm": 0,
+"gv": 0,
+"tm_id": "4785092",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "1999-11-21",
+"m": "Shandong Luneng Taishan",
+"v": "Shenzhen FC",
+"gm": 4,
+"gv": 0,
+"tm_id": "4785094",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "1999-11-21",
+"m": "Shanghai Shenhua",
+"v": "Qingdao Etsong Hainiu",
+"gm": 0,
+"gv": 2,
+"tm_id": "4785091",
+"lances": [
+{
+"lado": "away",
+"jogador": "Xuewei Fan",
+"tm_jogador": "269511",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yujie Ji",
+"tm_jogador": "1399102",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "1999-11-28",
+"m": "Wuhan Hongtao K",
+"v": "Yanbian FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4785101",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "1999-11-28",
+"m": "Qingdao Etsong Hainiu",
+"v": "Tianjin Teda",
+"gm": 4,
+"gv": 1,
+"tm_id": "4785099",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "1999-11-28",
+"m": "Guangzhou Matsunichi",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 2,
+"tm_id": "4785097",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yun Fan",
+"tm_jogador": "1396098",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yibing Liu",
+"tm_jogador": "782053",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Changhong Zhao",
+"tm_jogador": "271752",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Si Shen",
+"tm_jogador": "134266",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "1999-11-28",
+"m": "Shenzhen FC",
+"v": "Vanguard Huandao",
+"gm": 2,
+"gv": 5,
+"tm_id": "4785100",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "1999-11-28",
+"m": "Dalian Wanda Shide",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 1,
+"tm_id": "4785096",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "1999-11-28",
+"m": "Shenyang Haishi",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 1,
+"tm_id": "4785102",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "1999-11-28",
+"m": "Sichuan Quanxing",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4785098",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "1999-12-05",
+"m": "Shanghai Shenhua",
+"v": "Dalian Wanda Shide",
+"gm": 0,
+"gv": 1,
+"tm_id": "4784941",
+"lances": [
+{
+"lado": "away",
+"jogador": "Nando",
+"tm_jogador": "1343623",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "1999-12-05",
+"m": "Beijing Guoan",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "4784942",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "1999-12-05",
+"m": "Tianjin Teda",
+"v": "Guangzhou Matsunichi",
+"gm": 3,
+"gv": 2,
+"tm_id": "4784943",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "1999-12-05",
+"m": "Sichuan Quanxing",
+"v": "Shenzhen FC",
+"gm": 4,
+"gv": 0,
+"tm_id": "4784944",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "1999-12-05",
+"m": "Qingdao Etsong Hainiu",
+"v": "Yanbian FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "4784945",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "1999-12-05",
+"m": "Vanguard Huandao",
+"v": "Shenyang Haishi",
+"gm": 1,
+"gv": 2,
+"tm_id": "4784946",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "1999-12-05",
+"m": "Shandong Luneng Taishan",
+"v": "Wuhan Hongtao K",
+"gm": 5,
+"gv": 0,
+"tm_id": "4784947",
+"lances": []
+}
+]

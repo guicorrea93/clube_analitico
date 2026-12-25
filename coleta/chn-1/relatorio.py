@@ -36,7 +36,16 @@ jogo das estrelas (2006).
 sem as datas; `data/coleta/chn-1/ogol/` e `data/cache/ogol-chn-1/`); RSSSF (`data/coleta/chn-1/rsssf/`, pasta
 `tablesc/`: uma página por temporada de 1990 a 2025, com a tabela e, menos em 2011 e 2025, os jogos, com os autores dos
 gols de 2001 a 2010; `chinahist.html`, as tabelas de 1951 a 1989, com poucos jogos); Wikipédia em inglês (lista de campeões, artigos das temporadas com a tabela e, em várias, a matriz
-de resultados, e os artigos dos clubes, em `data/coleta/chn-1/wikipedia/`).
+de resultados, e os artigos dos clubes, em `data/coleta/chn-1/wikipedia/`). Pendências de fonte de 25/12/2026:
+transfermarkt (rodadas, `baixar_tm_gols.py`, `data/coleta/chn-1/transfermarkt/` e `data/cache/tm-chn-1/`): os autores
+dos gols de {n_tm} jogos de 1994 a 2026 (só onde o placar parcial sobe um gol por vez e termina no placar do pacote; de
+1994 a 2001 o transfermarkt tem poucos lances; de 2002 a 2005 não tem os jogos); nome chinês na ordem chinesa
+(`nomes_tm.py`); os placares conferem com os do pacote em todos os jogos casados, menos 2 (1999, Tianjin 4-1 Yanbian, e
+2001, Guangzhou City 2-0 Bayi: fica o placar da RSSSF, que fecha a tabela);
+zuqiuziliao.cn (中文足球资料大全, pelo Web Archive; `baixar_zuqiuziliao.py`, `ler_zuqiuziliao.py`,
+`data/cache/zuqiuziliao-chn-1/`): os {n_zq} jogos de 1951 a 1988 dos quadros de resultados que fecham time a time com
+uma tabela da RSSSF (turno único em sede: sem mando nem data; os resultados levados de uma fase para a outra entram uma
+vez só).
 
 **Clubes:** {n_cl}, todos da China. Nome atual (ou o último), na grafia da Wikipédia em inglês; de 1951 a 1993, os times
 sem clube herdeiro com o nome da RSSSF (as seleções de província, as unidades do exército, os institutos, os times B e
@@ -74,8 +83,16 @@ Wikipédia.
 
 **Edições sem jogos:** {sem_jogos} (de 1951 a 1992 a RSSSF quase só tem as tabelas: entram a
 classificação e as tabelas dos grupos; pontos com meio ponto de bônus, 1988, ficam vazios, com o valor na observação).
+Os quadros do zuqiuziliao de ida e volta (1978, 1989, 1991, 1992) fecham com a tabela da RSSSF, mas não dizem o mando:
+ficam fora. 1963: o 11º e o 12º (Shanghai e Bayi, sem ordem entre os dois) entram sem os números.
 
-**Resumo:** {n_j} jogos, {n_g} gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**D-228 (25/12/2026):** jogo com intervalo de datas na página fica sem data, com "data entre X e Y (a página dá só o
+intervalo)" na observação. Nas páginas da RSSSF de 1990 a 2025, nenhum jogo da liga tem cabeçalho de vários dias (os que
+há são da copa e da 2ª divisão, fora do pacote), e o ogol e o transfermarkt dão o dia de cada jogo; a nota vai nos {n_d228}
+jogos sem data dos torneios em sede de 1951 a 1988 (RSSSF e zuqiuziliao: "Held in Shanghai, February 25-March 5").
+
+**Resumo:** {n_j} jogos, {n_g} gols com autor; sem cartões (nenhuma fonte acessível os tem; o transfermarkt só mostra os
+vermelhos).
 """
 
 
@@ -91,7 +108,10 @@ def main() -> None:
     por = Counter(p["temporada"] for p in part)
     sem = [e["temporada"] for e in ed if not por[e["temporada"]]]
     tit = Counter(e["campeao"] for e in ed if e["campeao"])
-    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols),
+    n_tm = len({g["partida_id"] for g in gols if g["fonte"] == "transfermarkt"})
+    n_zq = sum(1 for p in part if p["fonte"] == "zuqiuziliao")
+    n_d228 = sum(1 for p in part if "a página dá só o intervalo" in p["observacao"])
+    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols), n_tm=n_tm, n_zq=n_zq, n_d228=n_d228,
                             titulos=", ".join(f"{c} {n}" for c, n in tit.most_common()),
                             sem_jogos=f"{len(sem)} ({', '.join(sem)})").strip(), "",
            "| Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |", "|---|---|---|---|---|---|---|---|"]

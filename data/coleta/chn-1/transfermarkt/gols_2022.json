@@ -1,0 +1,14138 @@
+[
+{
+"rodada": 1,
+"data": "2022-06-03",
+"m": "Shandong Taishan",
+"v": "Zhejiang FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3825245",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jadson",
+"tm_jogador": "388588",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zheng Zheng",
+"tm_jogador": "148011",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 1,
+"data": "2022-06-03",
+"m": "Guangzhou FC (1954 - 2024)",
+"v": "Shanghai Shenhua",
+"gm": 0,
+"gv": 1,
+"tm_id": "3825246",
+"lances": [
+{
+"lado": "away",
+"jogador": "Chenjie Zhu",
+"tm_jogador": "509001",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2022-06-03",
+"m": "Hebei FC",
+"v": "Wuhan Three Towns",
+"gm": 0,
+"gv": 4,
+"tm_id": "3825247",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wallace",
+"tm_jogador": "225335",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Davidson",
+"tm_jogador": "397090",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Haoyang Xu",
+"tm_jogador": "527754",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Yifei Sang",
+"tm_jogador": "251890",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+4
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2022-06-04",
+"m": "Shanghai Port",
+"v": "Wuhan Yangtze",
+"gm": 0,
+"gv": 1,
+"tm_id": "3825248",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xin Xu",
+"tm_jogador": "237852",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Bruno Viana",
+"tm_jogador": "411838",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2022-06-04",
+"m": "Shenzhen FC",
+"v": "Chengdu Rongcheng",
+"gm": 2,
+"gv": 0,
+"tm_id": "3825249",
+"lances": [
+{
+"lado": "home",
+"jogador": "Frank Acheampong",
+"tm_jogador": "157160",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Frank Acheampong",
+"tm_jogador": "157160",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2022-06-04",
+"m": "Changchun Yatai",
+"v": "Guangzhou City",
+"gm": 4,
+"gv": 1,
+"tm_id": "3825250",
+"lances": [
+{
+"lado": "home",
+"jogador": "Long Tan",
+"tm_jogador": "158315",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Long Tan",
+"tm_jogador": "158315",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Júnior Negrão",
+"tm_jogador": "52790",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Long Tan",
+"tm_jogador": "158315",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Chengru Wu",
+"tm_jogador": "468290",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2022-06-04",
+"m": "Meizhou Hakka",
+"v": "Tianjin Jinmen Tiger",
+"gm": 1,
+"gv": 1,
+"tm_id": "3825251",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rodrigo Henrique",
+"tm_jogador": "251815",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Dejan Radonjic",
+"tm_jogador": "67856",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2022-06-04",
+"m": "Henan Songshan Longmen",
+"v": "Dalian Professional",
+"gm": 2,
+"gv": 2,
+"tm_id": "3825252",
+"lances": [
+{
+"lado": "away",
+"jogador": "Liangming Lin",
+"tm_jogador": "359385",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yuhao Zhao",
+"tm_jogador": "261342",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Liangming Lin",
+"tm_jogador": "359385",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Fernando Karanga",
+"tm_jogador": "118654",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2022-06-05",
+"m": "Beijing Guoan",
+"v": "Cangzhou Mighty Lions",
+"gm": 1,
+"gv": 2,
+"tm_id": "3825253",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bughrahan Iskandar",
+"tm_jogador": "655793",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Chengdong Zhang",
+"tm_jogador": "138655",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Oscar Taty Maritu",
+"tm_jogador": "596689",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Hao Guo",
+"tm_jogador": "236635",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Dabao Yu",
+"tm_jogador": "58386",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2022-06-07",
+"m": "Wuhan Three Towns",
+"v": "Guangzhou FC (1954 - 2024)",
+"gm": 6,
+"gv": 0,
+"tm_id": "3825254",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nicolae Stanciu",
+"tm_jogador": "148372",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Davidson",
+"tm_jogador": "397090",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Pengfei Xie",
+"tm_jogador": "218247",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xiaobin Zhang",
+"tm_jogador": "302080",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Shaocong Wu",
+"tm_jogador": "468283",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Nicolae Stanciu",
+"tm_jogador": "148372",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+6,
+0
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2022-06-07",
+"m": "Wuhan Yangtze",
+"v": "Hebei FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3825255",
+"lances": [
+{
+"lado": "home",
+"jogador": "Felicio Brown",
+"tm_jogador": "67064",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Wei Zhang",
+"tm_jogador": "657156",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Felicio Brown",
+"tm_jogador": "67064",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2022-06-07",
+"m": "Zhejiang FC",
+"v": "Changchun Yatai",
+"gm": 0,
+"gv": 0,
+"tm_id": "3825256",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2022-06-08",
+"m": "Henan Songshan Longmen",
+"v": "Shandong Taishan",
+"gm": 4,
+"gv": 1,
+"tm_id": "3825257",
+"lances": [
+{
+"lado": "home",
+"jogador": "Henrique Dourado",
+"tm_jogador": "270959",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jingdao Jin",
+"tm_jogador": "198438",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Fernando Karanga",
+"tm_jogador": "118654",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Adrian Mierzejewski",
+"tm_jogador": "16955",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ke Shi",
+"tm_jogador": "218244",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Fernando Karanga",
+"tm_jogador": "118654",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2022-06-08",
+"m": "Chengdu Rongcheng",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 3,
+"tm_id": "3825258",
+"lances": [
+{
+"lado": "away",
+"jogador": "Pengxiang Jin",
+"tm_jogador": "156506",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zhuoyi Feng",
+"tm_jogador": "211095",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Samir Memisevic",
+"tm_jogador": "238595",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Abduhamit Abdugheni",
+"tm_jogador": "449191",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Zhuoyi Feng",
+"tm_jogador": "211095",
+"minuto": 45,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Junchen Gou",
+"tm_jogador": "279695",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Tim Chow",
+"tm_jogador": "196693",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 2,
+"data": "2022-06-08",
+"m": "Dalian Professional",
+"v": "Guangzhou City",
+"gm": 0,
+"gv": 3,
+"tm_id": "3825259",
+"lances": [
+{
+"lado": "home",
+"jogador": "Guowen Sun",
+"tm_jogador": "218235",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xiangchuang Yan",
+"tm_jogador": "147827",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2022-06-08",
+"m": "Shanghai Shenhua",
+"v": "Shanghai Port",
+"gm": 2,
+"gv": 0,
+"tm_id": "3825260",
+"lances": [
+{
+"lado": "home",
+"jogador": "Christian Bassogog",
+"tm_jogador": "374281",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xu Yang",
+"tm_jogador": "140382",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2022-06-09",
+"m": "Cangzhou Mighty Lions",
+"v": "Meizhou Hakka",
+"gm": 1,
+"gv": 1,
+"tm_id": "3825261",
+"lances": [
+{
+"lado": "home",
+"jogador": "Kaimu Zheng",
+"tm_jogador": "218291",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Rodrigo Henrique",
+"tm_jogador": "251815",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2022-06-09",
+"m": "Tianjin Jinmen Tiger",
+"v": "Shenzhen FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3825262",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wai-Tsun Dai",
+"tm_jogador": "522543",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Shuai Pei",
+"tm_jogador": "211424",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Éder Lima",
+"tm_jogador": "67819",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2022-06-11",
+"m": "Guangzhou FC (1954 - 2024)",
+"v": "Wuhan Yangtze",
+"gm": 0,
+"gv": 1,
+"tm_id": "3825263",
+"lances": [
+{
+"lado": "away",
+"jogador": "Peng Li",
+"tm_jogador": "211159",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2022-06-11",
+"m": "Henan Songshan Longmen",
+"v": "Zhejiang FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3825264",
+"lances": [
+{
+"lado": "home",
+"jogador": "Fernando Karanga",
+"tm_jogador": "118654",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Donovan Ewolo",
+"tm_jogador": "544138",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jiaqi Zhang",
+"tm_jogador": "127104",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Shuai Yang",
+"tm_jogador": "316458",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Xingyu Ma",
+"tm_jogador": "140459",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2022-06-11",
+"m": "Hebei FC",
+"v": "Shanghai Port",
+"gm": 0,
+"gv": 2,
+"tm_id": "3825265",
+"lances": [
+{
+"lado": "away",
+"jogador": "Linpeng Zhang",
+"tm_jogador": "140437",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Cherif Ndiaye",
+"tm_jogador": "480705",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2022-06-12",
+"m": "Guangzhou City",
+"v": "Shandong Taishan",
+"gm": 0,
+"gv": 1,
+"tm_id": "3825266",
+"lances": [
+{
+"lado": "away",
+"jogador": "Marouane Fellaini",
+"tm_jogador": "39679",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2022-06-12",
+"m": "Cangzhou Mighty Lions",
+"v": "Chengdu Rongcheng",
+"gm": 0,
+"gv": 0,
+"tm_id": "3825267",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2022-06-12",
+"m": "Changchun Yatai",
+"v": "Dalian Professional",
+"gm": 1,
+"gv": 1,
+"tm_id": "3825268",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yin Shang",
+"tm_jogador": "271023",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Erik",
+"tm_jogador": "262016",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2022-06-12",
+"m": "Shanghai Shenhua",
+"v": "Wuhan Three Towns",
+"gm": 1,
+"gv": 1,
+"tm_id": "3825269",
+"lances": [
+{
+"lado": "away",
+"jogador": "Pengfei Xie",
+"tm_jogador": "218247",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jinhao Bi",
+"tm_jogador": "211841",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2022-06-13",
+"m": "Beijing Guoan",
+"v": "Tianjin Jinmen Tiger",
+"gm": 1,
+"gv": 0,
+"tm_id": "3825270",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marko Dabro",
+"tm_jogador": "226065",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2022-06-13",
+"m": "Shenzhen FC",
+"v": "Meizhou Hakka",
+"gm": 1,
+"gv": 2,
+"tm_id": "3825271",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yilin Yang",
+"tm_jogador": "492328",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Romain Alessandrini",
+"tm_jogador": "98334",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Nebojsa Kosovic",
+"tm_jogador": "184171",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2022-06-15",
+"m": "Shanghai Port",
+"v": "Guangzhou FC (1954 - 2024)",
+"gm": 1,
+"gv": 0,
+"tm_id": "3825272",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jin Feng",
+"tm_jogador": "269399",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2022-06-15",
+"m": "Guangzhou City",
+"v": "Henan Songshan Longmen",
+"gm": 0,
+"gv": 3,
+"tm_id": "3825273",
+"lances": [
+{
+"lado": "away",
+"jogador": "Henrique Dourado",
+"tm_jogador": "270959",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dong Han",
+"tm_jogador": "589624",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Boxuan Feng",
+"tm_jogador": "412962",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2022-06-15",
+"m": "Wuhan Yangtze",
+"v": "Wuhan Three Towns",
+"gm": 1,
+"gv": 3,
+"tm_id": "3825274",
+"lances": [
+{
+"lado": "away",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Davidson",
+"tm_jogador": "397090",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Felicio Brown",
+"tm_jogador": "67064",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2022-06-16",
+"m": "Hebei FC",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 3,
+"tm_id": "3825275",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yunding Cao",
+"tm_jogador": "185084",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Chenjie Zhu",
+"tm_jogador": "509001",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Xinli Peng",
+"tm_jogador": "211062",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Wei Zhang",
+"tm_jogador": "657156",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2022-06-16",
+"m": "Tianjin Jinmen Tiger",
+"v": "Chengdu Rongcheng",
+"gm": 1,
+"gv": 1,
+"tm_id": "3825276",
+"lances": [
+{
+"lado": "away",
+"jogador": "Chao Gan",
+"tm_jogador": "269035",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Qiuming Wang",
+"tm_jogador": "261247",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2022-06-16",
+"m": "Dalian Professional",
+"v": "Zhejiang FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3825277",
+"lances": [
+{
+"lado": "home",
+"jogador": "Guowen Sun",
+"tm_jogador": "218235",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Nyasha Mushekwi",
+"tm_jogador": "146721",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2022-06-16",
+"m": "Shandong Taishan",
+"v": "Changchun Yatai",
+"gm": 4,
+"gv": 0,
+"tm_id": "3825278",
+"lances": [
+{
+"lado": "home",
+"jogador": "Weiguo Liu",
+"tm_jogador": "218209",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jingdao Jin",
+"tm_jogador": "198438",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Moisés",
+"tm_jogador": "128822",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Moisés",
+"tm_jogador": "128822",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2022-06-17",
+"m": "Shenzhen FC",
+"v": "Cangzhou Mighty Lions",
+"gm": 1,
+"gv": 0,
+"tm_id": "3825279",
+"lances": [
+{
+"lado": "home",
+"jogador": "Frank Acheampong",
+"tm_jogador": "157160",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2022-06-17",
+"m": "Meizhou Hakka",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 2,
+"tm_id": "3825280",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Aleksa Vukanovic",
+"tm_jogador": "145702",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Chaosheng Yang",
+"tm_jogador": "251936",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Rade Dugalic",
+"tm_jogador": "172802",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2022-06-19",
+"m": "Wuhan Three Towns",
+"v": "Shanghai Port",
+"gm": 2,
+"gv": 1,
+"tm_id": "3825281",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hang Ren",
+"tm_jogador": "155203",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Cherif Ndiaye",
+"tm_jogador": "480705",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2022-06-19",
+"m": "Guangzhou FC (1954 - 2024)",
+"v": "Hebei FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3825282",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wei Zhang",
+"tm_jogador": "657156",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Liyu Yang",
+"tm_jogador": "439771",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Afrden Asqer",
+"tm_jogador": "531398",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 5,
+"data": "2022-06-20",
+"m": "Chengdu Rongcheng",
+"v": "Meizhou Hakka",
+"gm": 0,
+"gv": 0,
+"tm_id": "3825283",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2022-06-20",
+"m": "Changchun Yatai",
+"v": "Henan Songshan Longmen",
+"gm": 0,
+"gv": 0,
+"tm_id": "3825284",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2022-06-20",
+"m": "Guangzhou City",
+"v": "Zhejiang FC",
+"gm": 2,
+"gv": 4,
+"tm_id": "3825285",
+"lances": [
+{
+"lado": "away",
+"jogador": "Franko Andrijasevic",
+"tm_jogador": "107377",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jin Cheng",
+"tm_jogador": "267530",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Franko Andrijasevic",
+"tm_jogador": "107377",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Donovan Ewolo",
+"tm_jogador": "544138",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Gong Zhang",
+"tm_jogador": "245721",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Tixiang Li",
+"tm_jogador": "150150",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2022-06-20",
+"m": "Shanghai Shenhua",
+"v": "Wuhan Yangtze",
+"gm": 2,
+"gv": 0,
+"tm_id": "3825286",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jianrong Zhu",
+"tm_jogador": "211164",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Alexander N'Doumbou",
+"tm_jogador": "127144",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2022-06-21",
+"m": "Beijing Guoan",
+"v": "Shenzhen FC",
+"gm": 4,
+"gv": 1,
+"tm_id": "3825287",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dabao Yu",
+"tm_jogador": "58386",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Frank Acheampong",
+"tm_jogador": "157160",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ziming Wang",
+"tm_jogador": "317148",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2022-06-21",
+"m": "Cangzhou Mighty Lions",
+"v": "Tianjin Jinmen Tiger",
+"gm": 0,
+"gv": 2,
+"tm_id": "3825288",
+"lances": [
+{
+"lado": "away",
+"jogador": "Weijun Xie",
+"tm_jogador": "525911",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dun Ba",
+"tm_jogador": "268766",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2022-06-21",
+"m": "Shandong Taishan",
+"v": "Dalian Professional",
+"gm": 3,
+"gv": 0,
+"tm_id": "3825289",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marouane Fellaini",
+"tm_jogador": "39679",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Moisés",
+"tm_jogador": "128822",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tianyu Qi",
+"tm_jogador": "236526",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2022-06-24",
+"m": "Guangzhou City",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 3,
+"tm_id": "3825290",
+"lances": [
+{
+"lado": "away",
+"jogador": "Serginho",
+"tm_jogador": "329013",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yufeng Zhang",
+"tm_jogador": "316215",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Zhizhao Chen",
+"tm_jogador": "211056",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Erik",
+"tm_jogador": "262016",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2022-06-24",
+"m": "Dalian Professional",
+"v": "Henan Songshan Longmen",
+"gm": 0,
+"gv": 2,
+"tm_id": "3825291",
+"lances": [
+{
+"lado": "away",
+"jogador": "Xingyu Ma",
+"tm_jogador": "140459",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Fernando Karanga",
+"tm_jogador": "118654",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Henrique Dourado",
+"tm_jogador": "270959",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2022-06-25",
+"m": "Cangzhou Mighty Lions",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 1,
+"tm_id": "3825292",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shihao Piao",
+"tm_jogador": "252307",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2022-06-25",
+"m": "Tianjin Jinmen Tiger",
+"v": "Meizhou Hakka",
+"gm": 1,
+"gv": 0,
+"tm_id": "3825293",
+"lances": [
+{
+"lado": "home",
+"jogador": "Farley Rosa",
+"tm_jogador": "197622",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2022-06-25",
+"m": "Zhejiang FC",
+"v": "Shandong Taishan",
+"gm": 2,
+"gv": 0,
+"tm_id": "3825294",
+"lances": [
+{
+"lado": "home",
+"jogador": "Franko Andrijasevic",
+"tm_jogador": "107377",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Nyasha Mushekwi",
+"tm_jogador": "146721",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2022-06-25",
+"m": "Wuhan Yangtze",
+"v": "Shanghai Port",
+"gm": 1,
+"gv": 2,
+"tm_id": "3825295",
+"lances": [
+{
+"lado": "away",
+"jogador": "Xin Xu",
+"tm_jogador": "237852",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bruno Viana",
+"tm_jogador": "411838",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Cherif Ndiaye",
+"tm_jogador": "480705",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2022-06-26",
+"m": "Wuhan Three Towns",
+"v": "Hebei FC",
+"gm": 5,
+"gv": 0,
+"tm_id": "3825296",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ademilson",
+"tm_jogador": "187208",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Nicolae Stanciu",
+"tm_jogador": "148372",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Davidson",
+"tm_jogador": "397090",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Davidson",
+"tm_jogador": "397090",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2022-06-26",
+"m": "Shanghai Shenhua",
+"v": "Guangzhou FC (1954 - 2024)",
+"gm": 2,
+"gv": 1,
+"tm_id": "3825297",
+"lances": [
+{
+"lado": "home",
+"jogador": "Haijian Wang",
+"tm_jogador": "655476",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yunding Cao",
+"tm_jogador": "185084",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Shihao Wei",
+"tm_jogador": "267556",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2022-06-26",
+"m": "Chengdu Rongcheng",
+"v": "Shenzhen FC",
+"gm": 2,
+"gv": 2,
+"tm_id": "3825298",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ruibao Hu",
+"tm_jogador": "316027",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ruibao Hu",
+"tm_jogador": "316027",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Chai-min Lim",
+"tm_jogador": "260196",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Tao Liu",
+"tm_jogador": "156838",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2022-06-28",
+"m": "Shandong Taishan",
+"v": "Henan Songshan Longmen",
+"gm": 2,
+"gv": 0,
+"tm_id": "3825299",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jingdao Jin",
+"tm_jogador": "198438",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jinbao Zhong",
+"tm_jogador": "259686",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 7,
+"data": "2022-06-28",
+"m": "Guangzhou City",
+"v": "Dalian Professional",
+"gm": 0,
+"gv": 3,
+"tm_id": "3825300",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yupeng He",
+"tm_jogador": "527717",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Xiangchuang Yan",
+"tm_jogador": "147827",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Liangming Lin",
+"tm_jogador": "359385",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2022-06-29",
+"m": "Shanghai Port",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 1,
+"tm_id": "3825301",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jianrong Zhu",
+"tm_jogador": "211164",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Chenjie Zhu",
+"tm_jogador": "509001",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Cherif Ndiaye",
+"tm_jogador": "480705",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2022-06-29",
+"m": "Meizhou Hakka",
+"v": "Cangzhou Mighty Lions",
+"gm": 4,
+"gv": 1,
+"tm_id": "3825302",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rade Dugalic",
+"tm_jogador": "172802",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rodrigo Henrique",
+"tm_jogador": "251815",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Rade Dugalic",
+"tm_jogador": "172802",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Nebojsa Kosovic",
+"tm_jogador": "184171",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hongbo Yin",
+"tm_jogador": "230443",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2022-06-29",
+"m": "Shenzhen FC",
+"v": "Tianjin Jinmen Tiger",
+"gm": 2,
+"gv": 3,
+"tm_id": "3825303",
+"lances": [
+{
+"lado": "home",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Dun Ba",
+"tm_jogador": "268766",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yue Xu",
+"tm_jogador": "509013",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dun Ba",
+"tm_jogador": "268766",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Robert Berić",
+"tm_jogador": "91415",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2022-06-29",
+"m": "Changchun Yatai",
+"v": "Zhejiang FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3825304",
+"lances": [
+{
+"lado": "away",
+"jogador": "Franko Andrijasevic",
+"tm_jogador": "107377",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Dino Ndlovu",
+"tm_jogador": "126633",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2022-06-30",
+"m": "Guangzhou FC (1954 - 2024)",
+"v": "Wuhan Three Towns",
+"gm": 1,
+"gv": 2,
+"tm_id": "3825305",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dinghao Yan",
+"tm_jogador": "437947",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Nicolae Stanciu",
+"tm_jogador": "148372",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Pengfei Xie",
+"tm_jogador": "218247",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2022-06-30",
+"m": "Beijing Guoan",
+"v": "Chengdu Rongcheng",
+"gm": 0,
+"gv": 0,
+"tm_id": "3825306",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2022-06-30",
+"m": "Hebei FC",
+"v": "Wuhan Yangtze",
+"gm": 2,
+"gv": 1,
+"tm_id": "3825307",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wei Zhang",
+"tm_jogador": "657156",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Tian Ming",
+"tm_jogador": "312368",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wei Zhang",
+"tm_jogador": "657156",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2022-07-03",
+"m": "Meizhou Hakka",
+"v": "Shenzhen FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3825310",
+"lances": [
+{
+"lado": "home",
+"jogador": "Guokang Chen",
+"tm_jogador": "509010",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2022-07-03",
+"m": "Dalian Professional",
+"v": "Changchun Yatai",
+"gm": 2,
+"gv": 2,
+"tm_id": "3825308",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yin Shang",
+"tm_jogador": "271023",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jores Okore",
+"tm_jogador": "129085",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wei Wu",
+"tm_jogador": "359404",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Júnior Negrão",
+"tm_jogador": "52790",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2022-07-03",
+"m": "Tianjin Jinmen Tiger",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 2,
+"tm_id": "3825311",
+"lances": [
+{
+"lado": "away",
+"jogador": "Samir Memisevic",
+"tm_jogador": "238595",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Samir Memisevic",
+"tm_jogador": "238595",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Yuanjie Su",
+"tm_jogador": "292786",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2022-07-03",
+"m": "Shandong Taishan",
+"v": "Guangzhou City",
+"gm": 2,
+"gv": 0,
+"tm_id": "3825309",
+"lances": [
+{
+"lado": "home",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zheng Zheng",
+"tm_jogador": "148011",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2022-07-03",
+"m": "Wuhan Three Towns",
+"v": "Shanghai Shenhua",
+"gm": 4,
+"gv": 2,
+"tm_id": "3825313",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Nicolae Stanciu",
+"tm_jogador": "148372",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jianrong Zhu",
+"tm_jogador": "211164",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jianrong Zhu",
+"tm_jogador": "211164",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2022-07-03",
+"m": "Zhejiang FC",
+"v": "Henan Songshan Longmen",
+"gm": 0,
+"gv": 1,
+"tm_id": "3825312",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yihao Zhong",
+"tm_jogador": "317154",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2022-07-04",
+"m": "Wuhan Yangtze",
+"v": "Guangzhou FC (1954 - 2024)",
+"gm": 2,
+"gv": 1,
+"tm_id": "3825314",
+"lances": [
+{
+"lado": "home",
+"jogador": "Asmir Kajevic",
+"tm_jogador": "84712",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Liyu Yang",
+"tm_jogador": "439771",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Felicio Brown",
+"tm_jogador": "67064",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2022-07-04",
+"m": "Shanghai Port",
+"v": "Hebei FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3825315",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wenjun Lü",
+"tm_jogador": "236649",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Wei Zhang",
+"tm_jogador": "657156",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zhurun Liu",
+"tm_jogador": "589611",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2022-07-04",
+"m": "Chengdu Rongcheng",
+"v": "Cangzhou Mighty Lions",
+"gm": 1,
+"gv": 1,
+"tm_id": "3825316",
+"lances": [
+{
+"lado": "home",
+"jogador": "Min-woo Kim",
+"tm_jogador": "128376",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Oscar Taty Maritu",
+"tm_jogador": "596689",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2022-07-06",
+"m": "Zhejiang FC",
+"v": "Dalian Professional",
+"gm": 2,
+"gv": 0,
+"tm_id": "3825317",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nyasha Mushekwi",
+"tm_jogador": "146721",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xianjun Wang",
+"tm_jogador": "468293",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bin Gu",
+"tm_jogador": "192979",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Guowen Sun",
+"tm_jogador": "218235",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 9,
+"data": "2022-07-06",
+"m": "Changchun Yatai",
+"v": "Shandong Taishan",
+"gm": 1,
+"gv": 2,
+"tm_id": "3825318",
+"lances": [
+{
+"lado": "away",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Júnior Negrão",
+"tm_jogador": "52790",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Pu Chen",
+"tm_jogador": "376597",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2022-07-07",
+"m": "Shanghai Shenhua",
+"v": "Hebei FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3825319",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jianrong Zhu",
+"tm_jogador": "211164",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2022-07-07",
+"m": "Beijing Guoan",
+"v": "Meizhou Hakka",
+"gm": 0,
+"gv": 0,
+"tm_id": "3825320",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2022-07-07",
+"m": "Cangzhou Mighty Lions",
+"v": "Shenzhen FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3825321",
+"lances": [
+{
+"lado": "home",
+"jogador": "Fuyu Ma",
+"tm_jogador": "589605",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Wai-Tsun Dai",
+"tm_jogador": "522543",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Shuai Pei",
+"tm_jogador": "211424",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Yongpo Wang",
+"tm_jogador": "50536",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 9,
+"data": "2022-07-07",
+"m": "Henan Songshan Longmen",
+"v": "Guangzhou City",
+"gm": 2,
+"gv": 1,
+"tm_id": "3825322",
+"lances": [
+{
+"lado": "away",
+"jogador": "Chun-Lok Tan",
+"tm_jogador": "278983",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zichang Huang",
+"tm_jogador": "437944",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zichang Huang",
+"tm_jogador": "437944",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2022-07-08",
+"m": "Chengdu Rongcheng",
+"v": "Tianjin Jinmen Tiger",
+"gm": 2,
+"gv": 1,
+"tm_id": "3825323",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ruibao Hu",
+"tm_jogador": "316027",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Dun Ba",
+"tm_jogador": "268766",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mutallep Iminqari",
+"tm_jogador": "1014231",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2022-07-08",
+"m": "Wuhan Three Towns",
+"v": "Wuhan Yangtze",
+"gm": 5,
+"gv": 0,
+"tm_id": "3825324",
+"lances": [
+{
+"lado": "home",
+"jogador": "Davidson",
+"tm_jogador": "397090",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ademilson",
+"tm_jogador": "187208",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Nicolae Stanciu",
+"tm_jogador": "148372",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ademilson",
+"tm_jogador": "187208",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Kuo Yang",
+"tm_jogador": "252011",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2022-07-08",
+"m": "Guangzhou FC (1954 - 2024)",
+"v": "Shanghai Port",
+"gm": 0,
+"gv": 1,
+"tm_id": "3825325",
+"lances": [
+{
+"lado": "away",
+"jogador": "Oscar",
+"tm_jogador": "85314",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2022-07-10",
+"m": "Dalian Professional",
+"v": "Shandong Taishan",
+"gm": 1,
+"gv": 3,
+"tm_id": "3825326",
+"lances": [
+{
+"lado": "away",
+"jogador": "Lisheng Liao",
+"tm_jogador": "251910",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Marouane Fellaini",
+"tm_jogador": "39679",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Ting Zhu",
+"tm_jogador": "156075",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2022-07-10",
+"m": "Zhejiang FC",
+"v": "Guangzhou City",
+"gm": 2,
+"gv": 0,
+"tm_id": "3825327",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ablikim Abdusalam",
+"tm_jogador": "1015923",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jiaqi Zhang",
+"tm_jogador": "127104",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2022-07-11",
+"m": "Meizhou Hakka",
+"v": "Chengdu Rongcheng",
+"gm": 1,
+"gv": 2,
+"tm_id": "3825328",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aleksa Vukanovic",
+"tm_jogador": "145702",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hetao Hu",
+"tm_jogador": "1014230",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Tim Chow",
+"tm_jogador": "196693",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2022-07-11",
+"m": "Shenzhen FC",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 1,
+"tm_id": "3825329",
+"lances": [
+{
+"lado": "away",
+"jogador": "Gang Wang",
+"tm_jogador": "61353",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mincheng Yuan",
+"tm_jogador": "365550",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2022-07-11",
+"m": "Henan Songshan Longmen",
+"v": "Changchun Yatai",
+"gm": 6,
+"gv": 2,
+"tm_id": "3825330",
+"lances": [
+{
+"lado": "home",
+"jogador": "Serginho",
+"tm_jogador": "329013",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Erik",
+"tm_jogador": "262016",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Henrique Dourado",
+"tm_jogador": "270959",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yihao Zhong",
+"tm_jogador": "317154",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zichang Huang",
+"tm_jogador": "437944",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Júnior Negrão",
+"tm_jogador": "52790",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Dilmurat Mawlanniyaz",
+"tm_jogador": "449187",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Dong Han",
+"tm_jogador": "589624",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+6,
+2
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2022-07-11",
+"m": "Hebei FC",
+"v": "Guangzhou FC (1954 - 2024)",
+"gm": 0,
+"gv": 1,
+"tm_id": "3825331",
+"lances": [
+{
+"lado": "home",
+"jogador": "Junzhe Zhang",
+"tm_jogador": "217836",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Liyu Yang",
+"tm_jogador": "439771",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Afrden Asqer",
+"tm_jogador": "531398",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 10,
+"data": "2022-07-12",
+"m": "Wuhan Yangtze",
+"v": "Shanghai Shenhua",
+"gm": 2,
+"gv": 2,
+"tm_id": "3825332",
+"lances": [
+{
+"lado": "away",
+"jogador": "Christian Bassogog",
+"tm_jogador": "374281",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bruno Viana",
+"tm_jogador": "411838",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Rentian Hu",
+"tm_jogador": "185720",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yunding Cao",
+"tm_jogador": "185084",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2022-07-12",
+"m": "Shanghai Port",
+"v": "Wuhan Three Towns",
+"gm": 0,
+"gv": 1,
+"tm_id": "3825334",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yiming Liu",
+"tm_jogador": "257394",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2022-07-12",
+"m": "Tianjin Jinmen Tiger",
+"v": "Cangzhou Mighty Lions",
+"gm": 3,
+"gv": 0,
+"tm_id": "3825333",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yingjie Zhao",
+"tm_jogador": "218026",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Chuangyi Lin",
+"tm_jogador": "236647",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Taoyu Piao",
+"tm_jogador": "260808",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yan Shi",
+"tm_jogador": "819843",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2022-08-05",
+"m": "Shanghai Shenhua",
+"v": "Changchun Yatai",
+"gm": 0,
+"gv": 0,
+"tm_id": "3894958",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aidi Fulangxisi",
+"tm_jogador": "218195",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Zexiang Yang",
+"tm_jogador": "261251",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 11,
+"data": "2022-08-05",
+"m": "Hebei FC",
+"v": "Chengdu Rongcheng",
+"gm": 0,
+"gv": 1,
+"tm_id": "3894959",
+"lances": [
+{
+"lado": "away",
+"jogador": "Felipe Silva",
+"tm_jogador": "592377",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2022-08-05",
+"m": "Shenzhen FC",
+"v": "Zhejiang FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "3894960",
+"lances": [
+{
+"lado": "away",
+"jogador": "Di Gao",
+"tm_jogador": "140427",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Di Gao",
+"tm_jogador": "140427",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Yongpo Wang",
+"tm_jogador": "50536",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 11,
+"data": "2022-08-06",
+"m": "Dalian Professional",
+"v": "Shanghai Port",
+"gm": 1,
+"gv": 1,
+"tm_id": "3894961",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wenjun Lü",
+"tm_jogador": "236649",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Liangming Lin",
+"tm_jogador": "359385",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2022-08-06",
+"m": "Guangzhou City",
+"v": "Wuhan Three Towns",
+"gm": 0,
+"gv": 3,
+"tm_id": "3894962",
+"lances": [
+{
+"lado": "away",
+"jogador": "Davidson",
+"tm_jogador": "397090",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Pengfei Xie",
+"tm_jogador": "218247",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Ademilson",
+"tm_jogador": "187208",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2022-08-06",
+"m": "Tianjin Jinmen Tiger",
+"v": "Shandong Taishan",
+"gm": 0,
+"gv": 1,
+"tm_id": "3894963",
+"lances": [
+{
+"lado": "away",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2022-08-07",
+"m": "Meizhou Hakka",
+"v": "Wuhan Yangtze",
+"gm": 2,
+"gv": 1,
+"tm_id": "3894964",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aleksa Vukanovic",
+"tm_jogador": "145702",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Asmir Kajevic",
+"tm_jogador": "84712",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Nebojsa Kosovic",
+"tm_jogador": "184171",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2022-08-07",
+"m": "Henan Songshan Longmen",
+"v": "Beijing Guoan",
+"gm": 3,
+"gv": 0,
+"tm_id": "3894965",
+"lances": [
+{
+"lado": "home",
+"jogador": "Henrique Dourado",
+"tm_jogador": "270959",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yihao Zhong",
+"tm_jogador": "317154",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Fernando Karanga",
+"tm_jogador": "118654",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2022-08-07",
+"m": "Cangzhou Mighty Lions",
+"v": "Guangzhou FC (1954 - 2024)",
+"gm": 2,
+"gv": 0,
+"tm_id": "3894966",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yiming Yang",
+"tm_jogador": "424774",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xinyu Liu",
+"tm_jogador": "251188",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2022-08-11",
+"m": "Hebei FC",
+"v": "Tianjin Jinmen Tiger",
+"gm": 3,
+"gv": 4,
+"tm_id": "3894975",
+"lances": [
+{
+"lado": "away",
+"jogador": "Weijun Xie",
+"tm_jogador": "525911",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wei Zhang",
+"tm_jogador": "657156",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Weijun Xie",
+"tm_jogador": "525911",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Fran Mérida",
+"tm_jogador": "42920",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Xuchen Yao",
+"tm_jogador": "577830",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Ziye Zhao",
+"tm_jogador": "944624",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Dun Ba",
+"tm_jogador": "268766",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+4
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2022-08-12",
+"m": "Wuhan Three Towns",
+"v": "Beijing Guoan",
+"gm": 5,
+"gv": 1,
+"tm_id": "3894968",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Davidson",
+"tm_jogador": "397090",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2022-08-13",
+"m": "Henan Songshan Longmen",
+"v": "Meizhou Hakka",
+"gm": 0,
+"gv": 1,
+"tm_id": "3894973",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xin Luo",
+"tm_jogador": "252137",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Yilin Yang",
+"tm_jogador": "492328",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2022-08-13",
+"m": "Guangzhou City",
+"v": "Wuhan Yangtze",
+"gm": 0,
+"gv": 5,
+"tm_id": "3894971",
+"lances": [
+{
+"lado": "away",
+"jogador": "Felicio Brown",
+"tm_jogador": "67064",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Felicio Brown",
+"tm_jogador": "67064",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Teng Yi",
+"tm_jogador": "153214",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Felicio Brown",
+"tm_jogador": "67064",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Peng Li",
+"tm_jogador": "211159",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+5
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2022-08-31",
+"m": "Shanghai Shenhua",
+"v": "Shandong Taishan",
+"gm": 2,
+"gv": 1,
+"tm_id": "3894974",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yangyang Jin",
+"tm_jogador": "218231",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Xi Wu",
+"tm_jogador": "148891",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hanchao Yu",
+"tm_jogador": "45308",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2022-09-01",
+"m": "Cangzhou Mighty Lions",
+"v": "Shanghai Port",
+"gm": 0,
+"gv": 0,
+"tm_id": "3894970",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2022-09-01",
+"m": "Zhejiang FC",
+"v": "Guangzhou FC (1954 - 2024)",
+"gm": 3,
+"gv": 0,
+"tm_id": "3894967",
+"lances": [
+{
+"lado": "home",
+"jogador": "Franko Andrijasevic",
+"tm_jogador": "107377",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Donovan Ewolo",
+"tm_jogador": "544138",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Franko Andrijasevic",
+"tm_jogador": "107377",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2022-09-01",
+"m": "Dalian Professional",
+"v": "Shenzhen FC",
+"gm": 5,
+"gv": 1,
+"tm_id": "3894969",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yeljan Shinar",
+"tm_jogador": "658465",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yu Fei",
+"tm_jogador": "211902",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yu Fei",
+"tm_jogador": "211902",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Borislav Tsonev",
+"tm_jogador": "188477",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Streli Mamba",
+"tm_jogador": "161060",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Liangming Lin",
+"tm_jogador": "359385",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2022-09-01",
+"m": "Changchun Yatai",
+"v": "Chengdu Rongcheng",
+"gm": 0,
+"gv": 1,
+"tm_id": "3894972",
+"lances": [
+{
+"lado": "away",
+"jogador": "Rômulo",
+"tm_jogador": "345544",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Tim Chow",
+"tm_jogador": "196693",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 13,
+"data": "2022-08-15",
+"m": "Tianjin Jinmen Tiger",
+"v": "Changchun Yatai",
+"gm": 2,
+"gv": 2,
+"tm_id": "3894984",
+"lances": [
+{
+"lado": "home",
+"jogador": "Tong Zhou",
+"tm_jogador": "212157",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Erik",
+"tm_jogador": "262016",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Tong Zhou",
+"tm_jogador": "212157",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Long Tan",
+"tm_jogador": "158315",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Wei Zhang",
+"tm_jogador": "254642",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Fan Yang",
+"tm_jogador": "425206",
+"minuto": 90,
+"acrescimo": 9,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Jie Sun",
+"tm_jogador": "147813",
+"minuto": 90,
+"acrescimo": 9,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 13,
+"data": "2022-08-16",
+"m": "Shanghai Port",
+"v": "Shenzhen FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3894977",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shuai Pei",
+"tm_jogador": "211424",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cherif Ndiaye",
+"tm_jogador": "480705",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2022-08-17",
+"m": "Shanghai Shenhua",
+"v": "Chengdu Rongcheng",
+"gm": 0,
+"gv": 2,
+"tm_id": "3894981",
+"lances": [
+{
+"lado": "away",
+"jogador": "Guichao Wu",
+"tm_jogador": "424968",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Felipe Silva",
+"tm_jogador": "592377",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2022-08-17",
+"m": "Henan Songshan Longmen",
+"v": "Wuhan Three Towns",
+"gm": 0,
+"gv": 3,
+"tm_id": "3894976",
+"lances": [
+{
+"lado": "away",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Xiaobin Zhang",
+"tm_jogador": "302080",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Nicolae Stanciu",
+"tm_jogador": "148372",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2022-08-17",
+"m": "Meizhou Hakka",
+"v": "Guangzhou City",
+"gm": 2,
+"gv": 1,
+"tm_id": "3894980",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jihong Jiang",
+"tm_jogador": "156052",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wei Cui",
+"tm_jogador": "254174",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Aleksa Vukanovic",
+"tm_jogador": "145702",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2022-08-17",
+"m": "Wuhan Yangtze",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 4,
+"tm_id": "3894982",
+"lances": [
+{
+"lado": "away",
+"jogador": "Xizhe Zhang",
+"tm_jogador": "150163",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Sang-woo Kang",
+"tm_jogador": "261394",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Yongjing Cao",
+"tm_jogador": "316120",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Asmir Kajevic",
+"tm_jogador": "84712",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2022-08-17",
+"m": "Hebei FC",
+"v": "Shandong Taishan",
+"gm": 0,
+"gv": 7,
+"tm_id": "3894983",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jingdao Jin",
+"tm_jogador": "198438",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Marouane Fellaini",
+"tm_jogador": "39679",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Binbin Liu",
+"tm_jogador": "218268",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Hailong Li",
+"tm_jogador": "337524",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+5
+]
+},
+{
+"lado": "away",
+"jogador": "Binbin Liu",
+"tm_jogador": "218268",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+6
+]
+},
+{
+"lado": "away",
+"jogador": "Tianyu Guo",
+"tm_jogador": "424769",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+7
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2022-08-24",
+"m": "Cangzhou Mighty Lions",
+"v": "Zhejiang FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3894978",
+"lances": [
+{
+"lado": "away",
+"jogador": "Nyasha Mushekwi",
+"tm_jogador": "146721",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zhe Jiang",
+"tm_jogador": "211811",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2022-08-24",
+"m": "Guangzhou FC (1954 - 2024)",
+"v": "Dalian Professional",
+"gm": 0,
+"gv": 0,
+"tm_id": "3894979",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rijin Chen",
+"tm_jogador": "839291",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 14,
+"data": "2022-08-18",
+"m": "Dalian Professional",
+"v": "Cangzhou Mighty Lions",
+"gm": 2,
+"gv": 0,
+"tm_id": "3894992",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yin Shang",
+"tm_jogador": "271023",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Liangming Lin",
+"tm_jogador": "359385",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2022-08-19",
+"m": "Hebei FC",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 7,
+"tm_id": "3894990",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jinxian Wang",
+"tm_jogador": "267553",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Júnior Negrão",
+"tm_jogador": "52790",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Long Tan",
+"tm_jogador": "158315",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Jinxian Wang",
+"tm_jogador": "267553",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Serginho",
+"tm_jogador": "329013",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+5
+]
+},
+{
+"lado": "away",
+"jogador": "Júnior Negrão",
+"tm_jogador": "52790",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+6
+]
+},
+{
+"lado": "away",
+"jogador": "Júnior Negrão",
+"tm_jogador": "52790",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+7
+]
+},
+{
+"lado": "home",
+"jogador": "Haifeng Ding",
+"tm_jogador": "150014",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+7
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2022-08-20",
+"m": "Shanghai Port",
+"v": "Zhejiang FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3894985",
+"lances": [
+{
+"lado": "away",
+"jogador": "Nyasha Mushekwi",
+"tm_jogador": "146721",
+"minuto": 1,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wenjun Lü",
+"tm_jogador": "236649",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2022-08-21",
+"m": "Shanghai Shenhua",
+"v": "Tianjin Jinmen Tiger",
+"gm": 1,
+"gv": 1,
+"tm_id": "3894991",
+"lances": [
+{
+"lado": "home",
+"jogador": "Haijian Wang",
+"tm_jogador": "655476",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Fran Mérida",
+"tm_jogador": "42920",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2022-08-21",
+"m": "Wuhan Yangtze",
+"v": "Henan Songshan Longmen",
+"gm": 2,
+"gv": 2,
+"tm_id": "3894986",
+"lances": [
+{
+"lado": "home",
+"jogador": "Huajun Zhang",
+"tm_jogador": "915963",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rentian Hu",
+"tm_jogador": "185720",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Henrique Dourado",
+"tm_jogador": "270959",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Zichang Huang",
+"tm_jogador": "437944",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yihao Zhong",
+"tm_jogador": "317154",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2022-08-21",
+"m": "Shandong Taishan",
+"v": "Chengdu Rongcheng",
+"gm": 2,
+"gv": 1,
+"tm_id": "3894989",
+"lances": [
+{
+"lado": "home",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Felipe Silva",
+"tm_jogador": "592377",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Moisés",
+"tm_jogador": "128822",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2022-08-21",
+"m": "Guangzhou FC (1954 - 2024)",
+"v": "Shenzhen FC",
+"gm": 4,
+"gv": 1,
+"tm_id": "3894987",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yuezheng Du",
+"tm_jogador": "1012801",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Frank Acheampong",
+"tm_jogador": "157160",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Shihao Wei",
+"tm_jogador": "267556",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Shihao Wei",
+"tm_jogador": "267556",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Liyu Yang",
+"tm_jogador": "439771",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2022-08-22",
+"m": "Meizhou Hakka",
+"v": "Wuhan Three Towns",
+"gm": 1,
+"gv": 2,
+"tm_id": "3894988",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aleksa Vukanovic",
+"tm_jogador": "145702",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Pengfei Xie",
+"tm_jogador": "218247",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2022-08-22",
+"m": "Beijing Guoan",
+"v": "Guangzhou City",
+"gm": 1,
+"gv": 0,
+"tm_id": "3894993",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xizhe Zhang",
+"tm_jogador": "150163",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 15,
+"data": "2022-08-26",
+"m": "Beijing Guoan",
+"v": "Shanghai Shenhua",
+"gm": 0,
+"gv": 2,
+"tm_id": "3894994",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hanchao Yu",
+"tm_jogador": "45308",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Christian Bassogog",
+"tm_jogador": "374281",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2022-08-27",
+"m": "Shanghai Port",
+"v": "Tianjin Jinmen Tiger",
+"gm": 1,
+"gv": 0,
+"tm_id": "3894998",
+"lances": [
+{
+"lado": "home",
+"jogador": "Huachen Zhang",
+"tm_jogador": "424938",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2022-08-27",
+"m": "Guangzhou City",
+"v": "Chengdu Rongcheng",
+"gm": 1,
+"gv": 2,
+"tm_id": "3894996",
+"lances": [
+{
+"lado": "away",
+"jogador": "Rômulo",
+"tm_jogador": "345544",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Guichao Wu",
+"tm_jogador": "424968",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Hong Gui",
+"tm_jogador": "336035",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2022-08-27",
+"m": "Wuhan Yangtze",
+"v": "Shandong Taishan",
+"gm": 1,
+"gv": 2,
+"tm_id": "3894999",
+"lances": [
+{
+"lado": "away",
+"jogador": "Pu Chen",
+"tm_jogador": "376597",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Pu Chen",
+"tm_jogador": "376597",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Asmir Kajevic",
+"tm_jogador": "84712",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2022-08-28",
+"m": "Cangzhou Mighty Lions",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 2,
+"tm_id": "3895001",
+"lances": [
+{
+"lado": "away",
+"jogador": "Erik",
+"tm_jogador": "262016",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Oscar Taty Maritu",
+"tm_jogador": "596689",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Serginho",
+"tm_jogador": "329013",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2022-08-28",
+"m": "Henan Songshan Longmen",
+"v": "Guangzhou FC (1954 - 2024)",
+"gm": 2,
+"gv": 1,
+"tm_id": "3895000",
+"lances": [
+{
+"lado": "home",
+"jogador": "Adrian Mierzejewski",
+"tm_jogador": "16955",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Shuai Yang",
+"tm_jogador": "316458",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jie Ling",
+"tm_jogador": "776223",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2022-08-28",
+"m": "Meizhou Hakka",
+"v": "Dalian Professional",
+"gm": 4,
+"gv": 2,
+"tm_id": "3894995",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yin Shang",
+"tm_jogador": "271023",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Rodrigo Henrique",
+"tm_jogador": "251815",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wei Cui",
+"tm_jogador": "254174",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Aleksa Vukanovic",
+"tm_jogador": "145702",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hongbo Yin",
+"tm_jogador": "230443",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Borislav Tsonev",
+"tm_jogador": "188477",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2022-08-28",
+"m": "Zhejiang FC",
+"v": "Hebei FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "3894997",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nyasha Mushekwi",
+"tm_jogador": "146721",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Di Gao",
+"tm_jogador": "140427",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Donovan Ewolo",
+"tm_jogador": "544138",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2022-08-28",
+"m": "Wuhan Three Towns",
+"v": "Shenzhen FC",
+"gm": 5,
+"gv": 1,
+"tm_id": "3895002",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ademilson",
+"tm_jogador": "187208",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Chao He",
+"tm_jogador": "316317",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Davidson",
+"tm_jogador": "397090",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Frank Acheampong",
+"tm_jogador": "157160",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+5,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zhipeng Jiang",
+"tm_jogador": "211125",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 16,
+"data": "2022-08-12",
+"m": "Guangzhou FC (1954 - 2024)",
+"v": "Chengdu Rongcheng",
+"gm": 1,
+"gv": 2,
+"tm_id": "3899789",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shihao Wei",
+"tm_jogador": "267556",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Felipe Silva",
+"tm_jogador": "592377",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zhuoyi Feng",
+"tm_jogador": "211095",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2022-08-12",
+"m": "Cangzhou Mighty Lions",
+"v": "Shandong Taishan",
+"gm": 0,
+"gv": 2,
+"tm_id": "3899790",
+"lances": [
+{
+"lado": "away",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Moisés",
+"tm_jogador": "128822",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2022-09-03",
+"m": "Guangzhou City",
+"v": "Tianjin Jinmen Tiger",
+"gm": 2,
+"gv": 0,
+"tm_id": "3899786",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wenjie Song",
+"tm_jogador": "211354",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Wenjie Song",
+"tm_jogador": "211354",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2022-09-06",
+"m": "Beijing Guoan",
+"v": "Zhejiang FC",
+"gm": 2,
+"gv": 2,
+"tm_id": "3899793",
+"lances": [
+{
+"lado": "away",
+"jogador": "Franko Andrijasevic",
+"tm_jogador": "107377",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Matheus",
+"tm_jogador": "35245",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2022-09-20",
+"m": "Changchun Yatai",
+"v": "Wuhan Three Towns",
+"gm": 1,
+"gv": 2,
+"tm_id": "3899787",
+"lances": [
+{
+"lado": "away",
+"jogador": "Davidson",
+"tm_jogador": "397090",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Júnior Negrão",
+"tm_jogador": "52790",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ademilson",
+"tm_jogador": "187208",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2022-09-20",
+"m": "Shanghai Shenhua",
+"v": "Meizhou Hakka",
+"gm": 1,
+"gv": 0,
+"tm_id": "3899792",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xu Yang",
+"tm_jogador": "140382",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2022-09-20",
+"m": "Wuhan Yangtze",
+"v": "Shenzhen FC",
+"gm": 0,
+"gv": 3,
+"tm_id": "3899785",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yuanyi Li",
+"tm_jogador": "265712",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yuan Zhang",
+"tm_jogador": "439768",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Zhipeng Jiang",
+"tm_jogador": "211125",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2022-09-20",
+"m": "Henan Songshan Longmen",
+"v": "Shanghai Port",
+"gm": 1,
+"gv": 2,
+"tm_id": "3899788",
+"lances": [
+{
+"lado": "away",
+"jogador": "Tyias Browning",
+"tm_jogador": "156934",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Huikang Cai",
+"tm_jogador": "236609",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Yihao Zhong",
+"tm_jogador": "317154",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Huachen Zhang",
+"tm_jogador": "424938",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Tomás Pina",
+"tm_jogador": "139895",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2022-09-20",
+"m": "Dalian Professional",
+"v": "Hebei FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3899791",
+"lances": [
+{
+"lado": "home",
+"jogador": "Borislav Tsonev",
+"tm_jogador": "188477",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Huaze Gao",
+"tm_jogador": "363583",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Xiangchuang Yan",
+"tm_jogador": "147827",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2022-09-09",
+"m": "Guangzhou FC (1954 - 2024)",
+"v": "Tianjin Jinmen Tiger",
+"gm": 0,
+"gv": 0,
+"tm_id": "3899798",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yan Shi",
+"tm_jogador": "819843",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Robert Berić",
+"tm_jogador": "91415",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 17,
+"data": "2022-09-10",
+"m": "Zhejiang FC",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 1,
+"tm_id": "3899800",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hanchao Yu",
+"tm_jogador": "45308",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Nyasha Mushekwi",
+"tm_jogador": "146721",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2022-09-10",
+"m": "Meizhou Hakka",
+"v": "Hebei FC",
+"gm": 6,
+"gv": 0,
+"tm_id": "3899802",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hongbo Yin",
+"tm_jogador": "230443",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rodrigo Henrique",
+"tm_jogador": "251815",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Guokang Chen",
+"tm_jogador": "509010",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Guokang Chen",
+"tm_jogador": "509010",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Aleksa Vukanovic",
+"tm_jogador": "145702",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yi Guo",
+"tm_jogador": "254084",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+6,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2022-09-24",
+"m": "Changchun Yatai",
+"v": "Wuhan Yangtze",
+"gm": 2,
+"gv": 0,
+"tm_id": "3899797",
+"lances": [
+{
+"lado": "home",
+"jogador": "Erik",
+"tm_jogador": "262016",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Júnior Negrão",
+"tm_jogador": "52790",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2022-09-24",
+"m": "Wuhan Three Towns",
+"v": "Cangzhou Mighty Lions",
+"gm": 3,
+"gv": 4,
+"tm_id": "3899799",
+"lances": [
+{
+"lado": "away",
+"jogador": "José Kanté",
+"tm_jogador": "247276",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Davidson",
+"tm_jogador": "397090",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "José Kanté",
+"tm_jogador": "247276",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "José Kanté",
+"tm_jogador": "247276",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Davidson",
+"tm_jogador": "397090",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Xiaobin Zhang",
+"tm_jogador": "302080",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "José Kanté",
+"tm_jogador": "247276",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+3,
+4
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2022-09-24",
+"m": "Dalian Professional",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 2,
+"tm_id": "3899801",
+"lances": [
+{
+"lado": "home",
+"jogador": "Borislav Tsonev",
+"tm_jogador": "188477",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Xizhe Zhang",
+"tm_jogador": "150163",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Xizhe Zhang",
+"tm_jogador": "150163",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "César Manzoki",
+"tm_jogador": "642650",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2022-09-24",
+"m": "Shenzhen FC",
+"v": "Shandong Taishan",
+"gm": 0,
+"gv": 4,
+"tm_id": "3899794",
+"lances": [
+{
+"lado": "away",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Moisés",
+"tm_jogador": "128822",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Tianyu Guo",
+"tm_jogador": "424769",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2022-09-25",
+"m": "Shanghai Port",
+"v": "Guangzhou City",
+"gm": 2,
+"gv": 0,
+"tm_id": "3899795",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shenchao Wang",
+"tm_jogador": "236672",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cherif Ndiaye",
+"tm_jogador": "480705",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2022-09-25",
+"m": "Chengdu Rongcheng",
+"v": "Henan Songshan Longmen",
+"gm": 0,
+"gv": 0,
+"tm_id": "3899796",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2022-09-13",
+"m": "Guangzhou City",
+"v": "Guangzhou FC (1954 - 2024)",
+"gm": 1,
+"gv": 0,
+"tm_id": "3899818",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yongjia Li",
+"tm_jogador": "1015929",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2022-09-14",
+"m": "Shandong Taishan",
+"v": "Wuhan Three Towns",
+"gm": 1,
+"gv": 1,
+"tm_id": "3899822",
+"lances": [
+{
+"lado": "away",
+"jogador": "Zhunyi Gao",
+"tm_jogador": "279521",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yang Liu",
+"tm_jogador": "316041",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2022-09-14",
+"m": "Meizhou Hakka",
+"v": "Zhejiang FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "3899823",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2022-09-14",
+"m": "Beijing Guoan",
+"v": "Hebei FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "3899824",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xizhe Zhang",
+"tm_jogador": "150163",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yunhua Chen",
+"tm_jogador": "575980",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ziming Wang",
+"tm_jogador": "317148",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2022-09-14",
+"m": "Henan Songshan Longmen",
+"v": "Tianjin Jinmen Tiger",
+"gm": 0,
+"gv": 1,
+"tm_id": "3899825",
+"lances": [
+{
+"lado": "away",
+"jogador": "Weijun Xie",
+"tm_jogador": "525911",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2022-09-29",
+"m": "Shanghai Port",
+"v": "Chengdu Rongcheng",
+"gm": 3,
+"gv": 0,
+"tm_id": "3899819",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wenjun Lü",
+"tm_jogador": "236649",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Lei Wu",
+"tm_jogador": "140436",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Lei Wu",
+"tm_jogador": "140436",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2022-09-29",
+"m": "Wuhan Yangtze",
+"v": "Cangzhou Mighty Lions",
+"gm": 1,
+"gv": 4,
+"tm_id": "3899820",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dong Xu",
+"tm_jogador": "252182",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Deabeas Owusu-Sekyere",
+"tm_jogador": "387137",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Oscar Taty Maritu",
+"tm_jogador": "596689",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Deabeas Owusu-Sekyere",
+"tm_jogador": "387137",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Oscar Taty Maritu",
+"tm_jogador": "596689",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2022-09-29",
+"m": "Dalian Professional",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 2,
+"tm_id": "3899821",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yanfeng Dong",
+"tm_jogador": "267531",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jianrong Zhu",
+"tm_jogador": "211164",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jianrong Zhu",
+"tm_jogador": "211164",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2022-09-30",
+"m": "Changchun Yatai",
+"v": "Shenzhen FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3899817",
+"lances": [
+{
+"lado": "home",
+"jogador": "Long Tan",
+"tm_jogador": "158315",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2022-10-24",
+"m": "Henan Songshan Longmen",
+"v": "Cangzhou Mighty Lions",
+"gm": 3,
+"gv": 0,
+"tm_id": "3899835",
+"lances": [
+{
+"lado": "home",
+"jogador": "Guido Carrillo",
+"tm_jogador": "184672",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tomás Pina",
+"tm_jogador": "139895",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Fernando Karanga",
+"tm_jogador": "118654",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2022-10-24",
+"m": "Chengdu Rongcheng",
+"v": "Zhejiang FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3899837",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yu Dong",
+"tm_jogador": "218239",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Donovan Ewolo",
+"tm_jogador": "544138",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2022-10-24",
+"m": "Changchun Yatai",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 1,
+"tm_id": "3899834",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2022-10-24",
+"m": "Shanghai Port",
+"v": "Meizhou Hakka",
+"gm": 7,
+"gv": 0,
+"tm_id": "3899832",
+"lances": [
+{
+"lado": "home",
+"jogador": "Lei Wu",
+"tm_jogador": "140436",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Lei Wu",
+"tm_jogador": "140436",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tyias Browning",
+"tm_jogador": "156934",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Lei Wu",
+"tm_jogador": "140436",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Paulinho",
+"tm_jogador": "212923",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Baiyang Liu",
+"tm_jogador": "991482",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+6,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Baiyang Liu",
+"tm_jogador": "991482",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+7,
+0
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2022-10-24",
+"m": "Shandong Taishan",
+"v": "Guangzhou FC (1954 - 2024)",
+"gm": 3,
+"gv": 0,
+"tm_id": "3899833",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yang Liu",
+"tm_jogador": "316041",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2022-10-24",
+"m": "Tianjin Jinmen Tiger",
+"v": "Wuhan Yangtze",
+"gm": 3,
+"gv": 1,
+"tm_id": "3899836",
+"lances": [
+{
+"lado": "home",
+"jogador": "Qiuming Wang",
+"tm_jogador": "261247",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Robert Berić",
+"tm_jogador": "91415",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yuanjie Su",
+"tm_jogador": "292786",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jia'nan Wang",
+"tm_jogador": "211859",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2022-10-24",
+"m": "Shenzhen FC",
+"v": "Hebei FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "3899840",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wei Liao",
+"tm_jogador": "661924",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2022-10-25",
+"m": "Shanghai Shenhua",
+"v": "Guangzhou City",
+"gm": 1,
+"gv": 1,
+"tm_id": "3899838",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hong Gui",
+"tm_jogador": "336035",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Christian Bassogog",
+"tm_jogador": "374281",
+"minuto": 90,
+"acrescimo": 13,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2022-10-25",
+"m": "Wuhan Three Towns",
+"v": "Dalian Professional",
+"gm": 4,
+"gv": 0,
+"tm_id": "3899839",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Davidson",
+"tm_jogador": "397090",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ademilson",
+"tm_jogador": "187208",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2022-10-29",
+"m": "Hebei FC",
+"v": "Guangzhou City",
+"gm": 0,
+"gv": 4,
+"tm_id": "3899857",
+"lances": [
+{
+"lado": "away",
+"jogador": "Chugui Ye",
+"tm_jogador": "269271",
+"minuto": 45,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Chugui Ye",
+"tm_jogador": "269271",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Hong Gui",
+"tm_jogador": "336035",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Wenjie Song",
+"tm_jogador": "211354",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2022-10-29",
+"m": "Changchun Yatai",
+"v": "Meizhou Hakka",
+"gm": 1,
+"gv": 0,
+"tm_id": "3899850",
+"lances": [
+{
+"lado": "home",
+"jogador": "Changcheng Cheng",
+"tm_jogador": "147768",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2022-10-29",
+"m": "Shanghai Shenhua",
+"v": "Cangzhou Mighty Lions",
+"gm": 1,
+"gv": 2,
+"tm_id": "3899858",
+"lances": [
+{
+"lado": "away",
+"jogador": "Shihao Piao",
+"tm_jogador": "252307",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "José Kanté",
+"tm_jogador": "247276",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Ruofan Liu",
+"tm_jogador": "465128",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2022-10-29",
+"m": "Shenzhen FC",
+"v": "Henan Songshan Longmen",
+"gm": 0,
+"gv": 2,
+"tm_id": "3991282",
+"lances": [
+{
+"lado": "away",
+"jogador": "Keqiang Chen",
+"tm_jogador": "662481",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Frank Acheampong",
+"tm_jogador": "157160",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Toni Sunjic",
+"tm_jogador": "60790",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2022-10-29",
+"m": "Beijing Guoan",
+"v": "Guangzhou FC (1954 - 2024)",
+"gm": 4,
+"gv": 1,
+"tm_id": "3899851",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Samuel Adegbenro",
+"tm_jogador": "356119",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Samir Memisevic",
+"tm_jogador": "238595",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Samuel Adegbenro",
+"tm_jogador": "356119",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Liyu Yang",
+"tm_jogador": "439771",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2022-10-29",
+"m": "Wuhan Three Towns",
+"v": "Chengdu Rongcheng",
+"gm": 0,
+"gv": 1,
+"tm_id": "3899856",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mutallep Iminqari",
+"tm_jogador": "1014231",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2022-10-29",
+"m": "Tianjin Jinmen Tiger",
+"v": "Zhejiang FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "3899854",
+"lances": [
+{
+"lado": "home",
+"jogador": "Fran Mérida",
+"tm_jogador": "42920",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Nyasha Mushekwi",
+"tm_jogador": "146721",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yinong Tian",
+"tm_jogador": "224160",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2022-10-30",
+"m": "Shandong Taishan",
+"v": "Shanghai Port",
+"gm": 3,
+"gv": 1,
+"tm_id": "3899852",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xinghan Wu",
+"tm_jogador": "221670",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Lei Wu",
+"tm_jogador": "140436",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2022-10-30",
+"m": "Dalian Professional",
+"v": "Wuhan Yangtze",
+"gm": 2,
+"gv": 1,
+"tm_id": "3899853",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jinghang Hu",
+"tm_jogador": "316465",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Liangming Lin",
+"tm_jogador": "359385",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yu Fei",
+"tm_jogador": "211902",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2022-10-04",
+"m": "Hebei FC",
+"v": "Cangzhou Mighty Lions",
+"gm": 0,
+"gv": 5,
+"tm_id": "3899872",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yifeng Zang",
+"tm_jogador": "224622",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yifeng Zang",
+"tm_jogador": "224622",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Oscar Taty Maritu",
+"tm_jogador": "596689",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "José Kanté",
+"tm_jogador": "247276",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Yifeng Zang",
+"tm_jogador": "224622",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "José Kanté",
+"tm_jogador": "247276",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+5
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2022-10-04",
+"m": "Dalian Professional",
+"v": "Tianjin Jinmen Tiger",
+"gm": 0,
+"gv": 2,
+"tm_id": "3899868",
+"lances": [
+{
+"lado": "away",
+"jogador": "Qiuming Wang",
+"tm_jogador": "261247",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "David Andújar",
+"tm_jogador": "531267",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2022-10-04",
+"m": "Guangzhou City",
+"v": "Shenzhen FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3899869",
+"lances": [
+{
+"lado": "home",
+"jogador": "Chugui Ye",
+"tm_jogador": "269271",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Haolun Mi",
+"tm_jogador": "236524",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2022-10-04",
+"m": "Zhejiang FC",
+"v": "Wuhan Three Towns",
+"gm": 2,
+"gv": 1,
+"tm_id": "3899870",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nyasha Mushekwi",
+"tm_jogador": "146721",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Nok-Hang Leung",
+"tm_jogador": "279000",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xin Yue",
+"tm_jogador": "288513",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2022-10-04",
+"m": "Shanghai Shenhua",
+"v": "Henan Songshan Longmen",
+"gm": 1,
+"gv": 0,
+"tm_id": "3899871",
+"lances": [
+{
+"lado": "home",
+"jogador": "Christian Bassogog",
+"tm_jogador": "374281",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2022-10-05",
+"m": "Changchun Yatai",
+"v": "Guangzhou FC (1954 - 2024)",
+"gm": 0,
+"gv": 0,
+"tm_id": "3899873",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2022-10-05",
+"m": "Meizhou Hakka",
+"v": "Shandong Taishan",
+"gm": 1,
+"gv": 2,
+"tm_id": "3899874",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nebojsa Kosovic",
+"tm_jogador": "184171",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zheng Zheng",
+"tm_jogador": "148011",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2022-10-05",
+"m": "Shanghai Port",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 1,
+"tm_id": "3899875",
+"lances": [
+{
+"lado": "away",
+"jogador": "Tianyi Gao",
+"tm_jogador": "425245",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2022-10-05",
+"m": "Wuhan Yangtze",
+"v": "Chengdu Rongcheng",
+"gm": 0,
+"gv": 1,
+"tm_id": "3899876",
+"lances": [
+{
+"lado": "away",
+"jogador": "Richard Windbichler",
+"tm_jogador": "74770",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2022-10-08",
+"m": "Henan Songshan Longmen",
+"v": "Hebei FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "3899895",
+"lances": [
+{
+"lado": "home",
+"jogador": "Fernando Karanga",
+"tm_jogador": "118654",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2022-10-08",
+"m": "Tianjin Jinmen Tiger",
+"v": "Wuhan Three Towns",
+"gm": 0,
+"gv": 1,
+"tm_id": "3899896",
+"lances": [
+{
+"lado": "away",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2022-10-08",
+"m": "Cangzhou Mighty Lions",
+"v": "Guangzhou City",
+"gm": 0,
+"gv": 0,
+"tm_id": "3899897",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2022-10-09",
+"m": "Changchun Yatai",
+"v": "Shanghai Port",
+"gm": 1,
+"gv": 4,
+"tm_id": "3899898",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wenjun Lü",
+"tm_jogador": "236649",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Wenjun Lü",
+"tm_jogador": "236649",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Changcheng Cheng",
+"tm_jogador": "147768",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Paulinho",
+"tm_jogador": "212923",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Shenglong Li",
+"tm_jogador": "254611",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2022-10-09",
+"m": "Dalian Professional",
+"v": "Chengdu Rongcheng",
+"gm": 2,
+"gv": 0,
+"tm_id": "3899899",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yin Shang",
+"tm_jogador": "271023",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Streli Mamba",
+"tm_jogador": "161060",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2022-10-09",
+"m": "Wuhan Yangtze",
+"v": "Zhejiang FC",
+"gm": 0,
+"gv": 3,
+"tm_id": "3899900",
+"lances": [
+{
+"lado": "away",
+"jogador": "Matheus",
+"tm_jogador": "35245",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Franko Andrijasevic",
+"tm_jogador": "107377",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Nyasha Mushekwi",
+"tm_jogador": "146721",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2022-10-09",
+"m": "Beijing Guoan",
+"v": "Shandong Taishan",
+"gm": 3,
+"gv": 3,
+"tm_id": "3899902",
+"lances": [
+{
+"lado": "home",
+"jogador": "Tianyi Gao",
+"tm_jogador": "425245",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Dabao Yu",
+"tm_jogador": "58386",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Tianyi Gao",
+"tm_jogador": "425245",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Moisés",
+"tm_jogador": "128822",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Moisés",
+"tm_jogador": "128822",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Penalty goal",
+"placar": [
+3,
+3
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2022-10-09",
+"m": "Guangzhou FC (1954 - 2024)",
+"v": "Meizhou Hakka",
+"gm": 1,
+"gv": 3,
+"tm_id": "3899903",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yilin Yang",
+"tm_jogador": "492328",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Aleksa Vukanovic",
+"tm_jogador": "145702",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Liyu Yang",
+"tm_jogador": "439771",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Aleksa Vukanovic",
+"tm_jogador": "145702",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2022-10-09",
+"m": "Shenzhen FC",
+"v": "Shanghai Shenhua",
+"gm": 0,
+"gv": 0,
+"tm_id": "3899901",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2022-11-03",
+"m": "Changchun Yatai",
+"v": "Shanghai Shenhua",
+"gm": 0,
+"gv": 0,
+"tm_id": "3899919",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2022-11-03",
+"m": "Shandong Taishan",
+"v": "Tianjin Jinmen Tiger",
+"gm": 4,
+"gv": 1,
+"tm_id": "3899920",
+"lances": [
+{
+"lado": "home",
+"jogador": "Pu Chen",
+"tm_jogador": "376597",
+"minuto": 1,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Pu Chen",
+"tm_jogador": "376597",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Fan Yang",
+"tm_jogador": "425206",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Fran Mérida",
+"tm_jogador": "42920",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "David Andújar",
+"tm_jogador": "531267",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Dalei Wang",
+"tm_jogador": "143068",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 23,
+"data": "2022-11-03",
+"m": "Zhejiang FC",
+"v": "Shenzhen FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "3899914",
+"lances": [
+{
+"lado": "away",
+"jogador": "Boyu Yang",
+"tm_jogador": "156069",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Romain Alessandrini",
+"tm_jogador": "98334",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Jiaqi Zhang",
+"tm_jogador": "127104",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Nyasha Mushekwi",
+"tm_jogador": "146721",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 23,
+"data": "2022-11-03",
+"m": "Wuhan Three Towns",
+"v": "Guangzhou City",
+"gm": 4,
+"gv": 1,
+"tm_id": "3899913",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nicolae Stanciu",
+"tm_jogador": "148372",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Guilherme",
+"tm_jogador": "139607",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Davidson",
+"tm_jogador": "397090",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Pengfei Xie",
+"tm_jogador": "218247",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Davidson",
+"tm_jogador": "397090",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2022-11-03",
+"m": "Chengdu Rongcheng",
+"v": "Hebei FC",
+"gm": 6,
+"gv": 0,
+"tm_id": "3899921",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rômulo",
+"tm_jogador": "345544",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Matheus Saldanha",
+"tm_jogador": "740059",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rômulo",
+"tm_jogador": "345544",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rômulo",
+"tm_jogador": "345544",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Junchen Gou",
+"tm_jogador": "279695",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hanlin Wang",
+"tm_jogador": "211291",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+6,
+0
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2022-11-04",
+"m": "Shanghai Port",
+"v": "Dalian Professional",
+"gm": 2,
+"gv": 1,
+"tm_id": "3899915",
+"lances": [
+{
+"lado": "home",
+"jogador": "Lei Wu",
+"tm_jogador": "140436",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "César Manzoki",
+"tm_jogador": "642650",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jin Feng",
+"tm_jogador": "269399",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2022-11-04",
+"m": "Guangzhou FC (1954 - 2024)",
+"v": "Cangzhou Mighty Lions",
+"gm": 3,
+"gv": 3,
+"tm_id": "3899916",
+"lances": [
+{
+"lado": "away",
+"jogador": "Oscar Taty Maritu",
+"tm_jogador": "596689",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Deabeas Owusu-Sekyere",
+"tm_jogador": "387137",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Mingmin Cai",
+"tm_jogador": "491235",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Liyu Yang",
+"tm_jogador": "439771",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Liyu Yang",
+"tm_jogador": "439771",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Shihao Piao",
+"tm_jogador": "252307",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+3
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2022-11-04",
+"m": "Wuhan Yangtze",
+"v": "Meizhou Hakka",
+"gm": 0,
+"gv": 0,
+"tm_id": "3899917",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2022-11-04",
+"m": "Beijing Guoan",
+"v": "Henan Songshan Longmen",
+"gm": 2,
+"gv": 1,
+"tm_id": "3899918",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Keqiang Chen",
+"tm_jogador": "662481",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sang-woo Kang",
+"tm_jogador": "261394",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2022-11-07",
+"m": "Shandong Taishan",
+"v": "Shanghai Shenhua",
+"gm": 2,
+"gv": 0,
+"tm_id": "3899928",
+"lances": [
+{
+"lado": "home",
+"jogador": "Moisés",
+"tm_jogador": "128822",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Long Song",
+"tm_jogador": "211680",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2022-11-07",
+"m": "Tianjin Jinmen Tiger",
+"v": "Hebei FC",
+"gm": 5,
+"gv": 0,
+"tm_id": "3899930",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jiarun Gao",
+"tm_jogador": "279520",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dun Ba",
+"tm_jogador": "268766",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Farley Rosa",
+"tm_jogador": "197622",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Fran Mérida",
+"tm_jogador": "42920",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Robert Berić",
+"tm_jogador": "91415",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Robert Berić",
+"tm_jogador": "91415",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2022-11-07",
+"m": "Chengdu Rongcheng",
+"v": "Changchun Yatai",
+"gm": 2,
+"gv": 2,
+"tm_id": "3899927",
+"lances": [
+{
+"lado": "away",
+"jogador": "Serginho",
+"tm_jogador": "329013",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Serginho",
+"tm_jogador": "329013",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Rômulo",
+"tm_jogador": "345544",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Min-woo Kim",
+"tm_jogador": "128376",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2022-11-08",
+"m": "Guangzhou FC (1954 - 2024)",
+"v": "Zhejiang FC",
+"gm": 1,
+"gv": 5,
+"tm_id": "3899924",
+"lances": [
+{
+"lado": "away",
+"jogador": "Nok-Hang Leung",
+"tm_jogador": "279000",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Franko Andrijasevic",
+"tm_jogador": "107377",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Nok-Hang Leung",
+"tm_jogador": "279000",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Franko Andrijasevic",
+"tm_jogador": "107377",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Dinghao Yan",
+"tm_jogador": "437947",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Nyasha Mushekwi",
+"tm_jogador": "146721",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+5
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2022-11-08",
+"m": "Wuhan Yangtze",
+"v": "Guangzhou City",
+"gm": 2,
+"gv": 1,
+"tm_id": "3899929",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bruno Viana",
+"tm_jogador": "411838",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Felicio Brown",
+"tm_jogador": "67064",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jown Cardona",
+"tm_jogador": "380700",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2022-11-08",
+"m": "Shanghai Port",
+"v": "Cangzhou Mighty Lions",
+"gm": 2,
+"gv": 0,
+"tm_id": "3899922",
+"lances": [
+{
+"lado": "home",
+"jogador": "Paulinho",
+"tm_jogador": "212923",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Chunxin Chen",
+"tm_jogador": "491968",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2022-11-08",
+"m": "Meizhou Hakka",
+"v": "Henan Songshan Longmen",
+"gm": 3,
+"gv": 2,
+"tm_id": "3899925",
+"lances": [
+{
+"lado": "away",
+"jogador": "Fernando Karanga",
+"tm_jogador": "118654",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Adrian Mierzejewski",
+"tm_jogador": "16955",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Hongbo Yin",
+"tm_jogador": "230443",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Xueming Liang",
+"tm_jogador": "267542",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Tze-Nam Yue",
+"tm_jogador": "542228",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2022-11-08",
+"m": "Beijing Guoan",
+"v": "Wuhan Three Towns",
+"gm": 0,
+"gv": 2,
+"tm_id": "3899926",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hanwen Deng",
+"tm_jogador": "269033",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ademilson",
+"tm_jogador": "187208",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2022-11-08",
+"m": "Shenzhen FC",
+"v": "Dalian Professional",
+"gm": 0,
+"gv": 2,
+"tm_id": "3899923",
+"lances": [
+{
+"lado": "away",
+"jogador": "Liangming Lin",
+"tm_jogador": "359385",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Streli Mamba",
+"tm_jogador": "161060",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2022-11-12",
+"m": "Shandong Taishan",
+"v": "Hebei FC",
+"gm": 4,
+"gv": 0,
+"tm_id": "3899935",
+"lances": [
+{
+"lado": "home",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Pu Chen",
+"tm_jogador": "376597",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xinghan Wu",
+"tm_jogador": "221670",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2022-11-12",
+"m": "Changchun Yatai",
+"v": "Tianjin Jinmen Tiger",
+"gm": 2,
+"gv": 3,
+"tm_id": "3899932",
+"lances": [
+{
+"lado": "home",
+"jogador": "Serginho",
+"tm_jogador": "329013",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Serginho",
+"tm_jogador": "329013",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Dun Ba",
+"tm_jogador": "268766",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zhenghao Wang",
+"tm_jogador": "657129",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Weijun Xie",
+"tm_jogador": "525911",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2022-11-12",
+"m": "Chengdu Rongcheng",
+"v": "Shanghai Shenhua",
+"gm": 3,
+"gv": 2,
+"tm_id": "3899933",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hanchao Yu",
+"tm_jogador": "45308",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Tao Liu",
+"tm_jogador": "156838",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Xu Yang",
+"tm_jogador": "140382",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Min-woo Kim",
+"tm_jogador": "128376",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Junchen Gou",
+"tm_jogador": "279695",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2022-11-12",
+"m": "Guangzhou City",
+"v": "Meizhou Hakka",
+"gm": 0,
+"gv": 1,
+"tm_id": "3899934",
+"lances": [
+{
+"lado": "away",
+"jogador": "Junjian Liao",
+"tm_jogador": "236646",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2022-11-13",
+"m": "Dalian Professional",
+"v": "Guangzhou FC (1954 - 2024)",
+"gm": 1,
+"gv": 1,
+"tm_id": "3899931",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mingmin Cai",
+"tm_jogador": "491235",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Peng Lü",
+"tm_jogador": "156057",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2022-11-13",
+"m": "Shenzhen FC",
+"v": "Shanghai Port",
+"gm": 0,
+"gv": 3,
+"tm_id": "3899939",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wenjun Lü",
+"tm_jogador": "236649",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Shenchao Wang",
+"tm_jogador": "236672",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Lei Wu",
+"tm_jogador": "140436",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2022-11-13",
+"m": "Wuhan Three Towns",
+"v": "Henan Songshan Longmen",
+"gm": 1,
+"gv": 3,
+"tm_id": "3899936",
+"lances": [
+{
+"lado": "home",
+"jogador": "Pengfei Xie",
+"tm_jogador": "218247",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yihao Zhong",
+"tm_jogador": "317154",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Shuai Yang",
+"tm_jogador": "316458",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Guido Carrillo",
+"tm_jogador": "184672",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2022-11-13",
+"m": "Zhejiang FC",
+"v": "Cangzhou Mighty Lions",
+"gm": 3,
+"gv": 3,
+"tm_id": "3899937",
+"lances": [
+{
+"lado": "away",
+"jogador": "Fuyu Ma",
+"tm_jogador": "589605",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Franko Andrijasevic",
+"tm_jogador": "107377",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Nyasha Mushekwi",
+"tm_jogador": "146721",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "José Kanté",
+"tm_jogador": "247276",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Nyasha Mushekwi",
+"tm_jogador": "146721",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "José Kanté",
+"tm_jogador": "247276",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+3
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2022-11-13",
+"m": "Beijing Guoan",
+"v": "Wuhan Yangtze",
+"gm": 3,
+"gv": 1,
+"tm_id": "3899938",
+"lances": [
+{
+"lado": "away",
+"jogador": "Felicio Brown",
+"tm_jogador": "67064",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Samuel Adegbenro",
+"tm_jogador": "356119",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Gang Wang",
+"tm_jogador": "61353",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sang-woo Kang",
+"tm_jogador": "261394",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2022-11-21",
+"m": "Tianjin Jinmen Tiger",
+"v": "Shanghai Shenhua",
+"gm": 2,
+"gv": 1,
+"tm_id": "3899942",
+"lances": [
+{
+"lado": "home",
+"jogador": "Taoyu Piao",
+"tm_jogador": "260808",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Xu Yang",
+"tm_jogador": "140382",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yinong Tian",
+"tm_jogador": "224160",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2022-11-21",
+"m": "Changchun Yatai",
+"v": "Hebei FC",
+"gm": 4,
+"gv": 1,
+"tm_id": "3899945",
+"lances": [
+{
+"lado": "home",
+"jogador": "Serginho",
+"tm_jogador": "329013",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Peter Zulj",
+"tm_jogador": "128105",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Huaze Gao",
+"tm_jogador": "363583",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Guan He",
+"tm_jogador": "236638",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Long Tan",
+"tm_jogador": "158315",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2022-11-21",
+"m": "Guangzhou City",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 2,
+"tm_id": "3899940",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Sang-woo Kang",
+"tm_jogador": "261394",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Dabao Yu",
+"tm_jogador": "58386",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Guilherme",
+"tm_jogador": "139607",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2022-11-21",
+"m": "Wuhan Three Towns",
+"v": "Meizhou Hakka",
+"gm": 3,
+"gv": 0,
+"tm_id": "3899943",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ademilson",
+"tm_jogador": "187208",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Aleksa Vukanovic",
+"tm_jogador": "145702",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Junjian Liao",
+"tm_jogador": "236646",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Davidson",
+"tm_jogador": "397090",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2022-11-21",
+"m": "Chengdu Rongcheng",
+"v": "Shandong Taishan",
+"gm": 2,
+"gv": 1,
+"tm_id": "3899944",
+"lances": [
+{
+"lado": "home",
+"jogador": "Rômulo",
+"tm_jogador": "345544",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rômulo",
+"tm_jogador": "345544",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2022-11-22",
+"m": "Cangzhou Mighty Lions",
+"v": "Dalian Professional",
+"gm": 1,
+"gv": 1,
+"tm_id": "3899941",
+"lances": [
+{
+"lado": "home",
+"jogador": "José Kanté",
+"tm_jogador": "247276",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yin Shang",
+"tm_jogador": "271023",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2022-11-22",
+"m": "Henan Songshan Longmen",
+"v": "Wuhan Yangtze",
+"gm": 3,
+"gv": 0,
+"tm_id": "3899946",
+"lances": [
+{
+"lado": "home",
+"jogador": "Adrian Mierzejewski",
+"tm_jogador": "16955",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yihao Zhong",
+"tm_jogador": "317154",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Fernando Karanga",
+"tm_jogador": "118654",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Shangyuan Wang",
+"tm_jogador": "228326",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2022-11-22",
+"m": "Zhejiang FC",
+"v": "Shanghai Port",
+"gm": 2,
+"gv": 1,
+"tm_id": "3899947",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nyasha Mushekwi",
+"tm_jogador": "146721",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Nok-Hang Leung",
+"tm_jogador": "279000",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Lei Wu",
+"tm_jogador": "140436",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Donovan Ewolo",
+"tm_jogador": "544138",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2022-11-22",
+"m": "Shenzhen FC",
+"v": "Guangzhou FC (1954 - 2024)",
+"gm": 2,
+"gv": 1,
+"tm_id": "3899948",
+"lances": [
+{
+"lado": "home",
+"jogador": "Frank Acheampong",
+"tm_jogador": "157160",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Frank Acheampong",
+"tm_jogador": "157160",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jiaheng Li",
+"tm_jogador": "811825",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2022-11-25",
+"m": "Chengdu Rongcheng",
+"v": "Guangzhou City",
+"gm": 3,
+"gv": 0,
+"tm_id": "3899955",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jing Hu",
+"tm_jogador": "363561",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Matheus Saldanha",
+"tm_jogador": "740059",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rômulo",
+"tm_jogador": "345544",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2022-11-25",
+"m": "Shanghai Shenhua",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 2,
+"tm_id": "3899954",
+"lances": [
+{
+"lado": "home",
+"jogador": "Denny Wang",
+"tm_jogador": "383668",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Xizhe Zhang",
+"tm_jogador": "150163",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2022-11-26",
+"m": "Changchun Yatai",
+"v": "Cangzhou Mighty Lions",
+"gm": 0,
+"gv": 2,
+"tm_id": "3899949",
+"lances": [
+{
+"lado": "away",
+"jogador": "Fuyu Ma",
+"tm_jogador": "589605",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Deabeas Owusu-Sekyere",
+"tm_jogador": "387137",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2022-11-26",
+"m": "Dalian Professional",
+"v": "Meizhou Hakka",
+"gm": 2,
+"gv": 1,
+"tm_id": "3899953",
+"lances": [
+{
+"lado": "home",
+"jogador": "Borislav Tsonev",
+"tm_jogador": "188477",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Junjian Liao",
+"tm_jogador": "236646",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yin Shang",
+"tm_jogador": "271023",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2022-11-26",
+"m": "Shandong Taishan",
+"v": "Wuhan Yangtze",
+"gm": 5,
+"gv": 0,
+"tm_id": "3899956",
+"lances": [
+{
+"lado": "home",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Pu Chen",
+"tm_jogador": "376597",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Moisés",
+"tm_jogador": "128822",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Abdurasul Abudulam",
+"tm_jogador": "509012",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tianyu Guo",
+"tm_jogador": "424769",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2022-11-26",
+"m": "Hebei FC",
+"v": "Zhejiang FC",
+"gm": 1,
+"gv": 6,
+"tm_id": "3899957",
+"lances": [
+{
+"lado": "away",
+"jogador": "Nyasha Mushekwi",
+"tm_jogador": "146721",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Huaze Gao",
+"tm_jogador": "363583",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Donovan Ewolo",
+"tm_jogador": "544138",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Donovan Ewolo",
+"tm_jogador": "544138",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Franko Andrijasevic",
+"tm_jogador": "107377",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Ablikim Abdusalam",
+"tm_jogador": "1015923",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+5
+]
+},
+{
+"lado": "away",
+"jogador": "Matheus",
+"tm_jogador": "35245",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+6
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2022-11-26",
+"m": "Guangzhou FC (1954 - 2024)",
+"v": "Henan Songshan Longmen",
+"gm": 1,
+"gv": 1,
+"tm_id": "3899950",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shihao Wei",
+"tm_jogador": "267556",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Zichang Huang",
+"tm_jogador": "437944",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2022-11-26",
+"m": "Shenzhen FC",
+"v": "Wuhan Three Towns",
+"gm": 0,
+"gv": 4,
+"tm_id": "3899951",
+"lances": [
+{
+"lado": "away",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ademilson",
+"tm_jogador": "187208",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Hanwen Deng",
+"tm_jogador": "269033",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2022-11-26",
+"m": "Tianjin Jinmen Tiger",
+"v": "Shanghai Port",
+"gm": 1,
+"gv": 0,
+"tm_id": "3899952",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yingjie Zhao",
+"tm_jogador": "218026",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Qiuming Wang",
+"tm_jogador": "261247",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2022-11-30",
+"m": "Shandong Taishan",
+"v": "Cangzhou Mighty Lions",
+"gm": 2,
+"gv": 3,
+"tm_id": "3899960",
+"lances": [
+{
+"lado": "away",
+"jogador": "José Kanté",
+"tm_jogador": "247276",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "José Kanté",
+"tm_jogador": "247276",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Xinghan Wu",
+"tm_jogador": "221670",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "José Kanté",
+"tm_jogador": "247276",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Penalty goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2022-11-30",
+"m": "Tianjin Jinmen Tiger",
+"v": "Guangzhou City",
+"gm": 1,
+"gv": 0,
+"tm_id": "3899963",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yingjie Zhao",
+"tm_jogador": "218026",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2022-11-30",
+"m": "Hebei FC",
+"v": "Dalian Professional",
+"gm": 1,
+"gv": 4,
+"tm_id": "3899966",
+"lances": [
+{
+"lado": "away",
+"jogador": "Liangming Lin",
+"tm_jogador": "359385",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Borislav Tsonev",
+"tm_jogador": "188477",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Xiangchuang Yan",
+"tm_jogador": "147827",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Wei Liao",
+"tm_jogador": "661924",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Borislav Tsonev",
+"tm_jogador": "188477",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Yu Fei",
+"tm_jogador": "211902",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2022-11-30",
+"m": "Shanghai Port",
+"v": "Henan Songshan Longmen",
+"gm": 1,
+"gv": 3,
+"tm_id": "3899958",
+"lances": [
+{
+"lado": "away",
+"jogador": "Fernando Karanga",
+"tm_jogador": "118654",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Lei Wu",
+"tm_jogador": "140436",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zichang Huang",
+"tm_jogador": "437944",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Zhao Ke",
+"tm_jogador": "250207",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2022-11-30",
+"m": "Wuhan Three Towns",
+"v": "Changchun Yatai",
+"gm": 2,
+"gv": 3,
+"tm_id": "3899961",
+"lances": [
+{
+"lado": "away",
+"jogador": "Erik",
+"tm_jogador": "262016",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Serginho",
+"tm_jogador": "329013",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Ademilson",
+"tm_jogador": "187208",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Pengfei Xie",
+"tm_jogador": "218247",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Hanwen Deng",
+"tm_jogador": "269033",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Own goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2022-11-30",
+"m": "Zhejiang FC",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 0,
+"tm_id": "3899964",
+"lances": [
+{
+"lado": "home",
+"jogador": "Donovan Ewolo",
+"tm_jogador": "544138",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Franko Andrijasevic",
+"tm_jogador": "107377",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2022-11-30",
+"m": "Shenzhen FC",
+"v": "Wuhan Yangtze",
+"gm": 1,
+"gv": 2,
+"tm_id": "3899965",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bruno Viana",
+"tm_jogador": "411838",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Dong Xu",
+"tm_jogador": "252182",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Felicio Brown",
+"tm_jogador": "67064",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2022-12-01",
+"m": "Chengdu Rongcheng",
+"v": "Guangzhou FC (1954 - 2024)",
+"gm": 2,
+"gv": 0,
+"tm_id": "3899959",
+"lances": [
+{
+"lado": "home",
+"jogador": "Min-woo Kim",
+"tm_jogador": "128376",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rômulo",
+"tm_jogador": "345544",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2022-12-01",
+"m": "Meizhou Hakka",
+"v": "Shanghai Shenhua",
+"gm": 0,
+"gv": 1,
+"tm_id": "3899962",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ruofan Liu",
+"tm_jogador": "465128",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2022-12-04",
+"m": "Cangzhou Mighty Lions",
+"v": "Wuhan Three Towns",
+"gm": 0,
+"gv": 4,
+"tm_id": "3899976",
+"lances": [
+{
+"lado": "away",
+"jogador": "Davidson",
+"tm_jogador": "397090",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Nicolae Stanciu",
+"tm_jogador": "148372",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Oscar Taty Maritu",
+"tm_jogador": "596689",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Hanwen Deng",
+"tm_jogador": "269033",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2022-12-04",
+"m": "Guangzhou City",
+"v": "Shanghai Port",
+"gm": 1,
+"gv": 2,
+"tm_id": "3899977",
+"lances": [
+{
+"lado": "away",
+"jogador": "Matías Vargas",
+"tm_jogador": "376211",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yongjun Wen",
+"tm_jogador": "795777",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Lei Wu",
+"tm_jogador": "140436",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2022-12-04",
+"m": "Wuhan Yangtze",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 1,
+"tm_id": "3899983",
+"lances": [
+{
+"lado": "away",
+"jogador": "Erik",
+"tm_jogador": "262016",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Dong Xu",
+"tm_jogador": "252182",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2022-12-05",
+"m": "Beijing Guoan",
+"v": "Dalian Professional",
+"gm": 1,
+"gv": 3,
+"tm_id": "3899981",
+"lances": [
+{
+"lado": "away",
+"jogador": "Liangming Lin",
+"tm_jogador": "359385",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Liangming Lin",
+"tm_jogador": "359385",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Peng Lü",
+"tm_jogador": "156057",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Ziming Wang",
+"tm_jogador": "317148",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2022-12-05",
+"m": "Hebei FC",
+"v": "Meizhou Hakka",
+"gm": 0,
+"gv": 4,
+"tm_id": "3899978",
+"lances": [
+{
+"lado": "away",
+"jogador": "Chisom Egbuchulam",
+"tm_jogador": "267079",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Chaosheng Yang",
+"tm_jogador": "251936",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Chisom Egbuchulam",
+"tm_jogador": "267079",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Chisom Egbuchulam",
+"tm_jogador": "267079",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2022-12-05",
+"m": "Tianjin Jinmen Tiger",
+"v": "Guangzhou FC (1954 - 2024)",
+"gm": 0,
+"gv": 0,
+"tm_id": "3899980",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2022-12-05",
+"m": "Henan Songshan Longmen",
+"v": "Chengdu Rongcheng",
+"gm": 0,
+"gv": 1,
+"tm_id": "3899975",
+"lances": [
+{
+"lado": "away",
+"jogador": "Matheus Saldanha",
+"tm_jogador": "740059",
+"minuto": 90,
+"acrescimo": 7,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Fernando Karanga",
+"tm_jogador": "118654",
+"minuto": 90,
+"acrescimo": 8,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 29,
+"data": "2022-12-05",
+"m": "Shanghai Shenhua",
+"v": "Zhejiang FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "3899982",
+"lances": [
+{
+"lado": "away",
+"jogador": "Nyasha Mushekwi",
+"tm_jogador": "146721",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Matheus",
+"tm_jogador": "35245",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2022-12-19",
+"m": "Shandong Taishan",
+"v": "Shenzhen FC",
+"gm": 8,
+"gv": 0,
+"tm_id": "3899979",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marouane Fellaini",
+"tm_jogador": "39679",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Moisés",
+"tm_jogador": "128822",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marouane Fellaini",
+"tm_jogador": "39679",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Pu Chen",
+"tm_jogador": "376597",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+6,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+7,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cryzan",
+"tm_jogador": "373300",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+8,
+0
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2022-12-09",
+"m": "Cangzhou Mighty Lions",
+"v": "Wuhan Yangtze",
+"gm": 1,
+"gv": 0,
+"tm_id": "3900000",
+"lances": [
+{
+"lado": "home",
+"jogador": "José Kanté",
+"tm_jogador": "247276",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2022-12-09",
+"m": "Shanghai Shenhua",
+"v": "Dalian Professional",
+"gm": 1,
+"gv": 2,
+"tm_id": "3899992",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xu Yang",
+"tm_jogador": "140382",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Jianrong Zhu",
+"tm_jogador": "211164",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Borislav Tsonev",
+"tm_jogador": "188477",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Liangming Lin",
+"tm_jogador": "359385",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2022-12-09",
+"m": "Wuhan Three Towns",
+"v": "Shandong Taishan",
+"gm": 1,
+"gv": 1,
+"tm_id": "3899993",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Xinghan Wu",
+"tm_jogador": "221670",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2022-12-10",
+"m": "Hebei FC",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 4,
+"tm_id": "3899997",
+"lances": [
+{
+"lado": "away",
+"jogador": "Qilong Ruan",
+"tm_jogador": "672454",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Huan Liu",
+"tm_jogador": "245706",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Qilong Ruan",
+"tm_jogador": "672454",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Ximing Pan",
+"tm_jogador": "269730",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+4
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2022-12-10",
+"m": "Chengdu Rongcheng",
+"v": "Shanghai Port",
+"gm": 0,
+"gv": 0,
+"tm_id": "3899998",
+"lances": []
+},
+{
+"rodada": 30,
+"data": "2022-12-10",
+"m": "Shenzhen FC",
+"v": "Changchun Yatai",
+"gm": 0,
+"gv": 2,
+"tm_id": "3899999",
+"lances": [
+{
+"lado": "away",
+"jogador": "Long Tan",
+"tm_jogador": "158315",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Long Tan",
+"tm_jogador": "158315",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2022-12-10",
+"m": "Zhejiang FC",
+"v": "Meizhou Hakka",
+"gm": 2,
+"gv": 0,
+"tm_id": "3899995",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wei Long",
+"tm_jogador": "279526",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Nyasha Mushekwi",
+"tm_jogador": "146721",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2022-12-10",
+"m": "Guangzhou FC (1954 - 2024)",
+"v": "Guangzhou City",
+"gm": 0,
+"gv": 0,
+"tm_id": "3899996",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shaocong Wu",
+"tm_jogador": "468283",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 30,
+"data": "2022-12-10",
+"m": "Tianjin Jinmen Tiger",
+"v": "Henan Songshan Longmen",
+"gm": 1,
+"gv": 1,
+"tm_id": "3899994",
+"lances": [
+{
+"lado": "away",
+"jogador": "Adrian Mierzejewski",
+"tm_jogador": "16955",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Weijun Xie",
+"tm_jogador": "525911",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 31,
+"data": "2022-12-14",
+"m": "Dalian Professional",
+"v": "Wuhan Three Towns",
+"gm": 1,
+"gv": 2,
+"tm_id": "3900007",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jianbo Zhao",
+"tm_jogador": "796128",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Nicolae Stanciu",
+"tm_jogador": "148372",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 31,
+"data": "2022-12-14",
+"m": "Guangzhou City",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 1,
+"tm_id": "3900001",
+"lances": [
+{
+"lado": "away",
+"jogador": "Aidi Fulangxisi",
+"tm_jogador": "218195",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Tixiang Li",
+"tm_jogador": "150150",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Yunding Cao",
+"tm_jogador": "185084",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Guilherme",
+"tm_jogador": "139607",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 31,
+"data": "2022-12-14",
+"m": "Wuhan Yangtze",
+"v": "Tianjin Jinmen Tiger",
+"gm": 0,
+"gv": 3,
+"tm_id": "3900003",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yan Shi",
+"tm_jogador": "819843",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Weijun Xie",
+"tm_jogador": "525911",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Yumiao Qian",
+"tm_jogador": "520997",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 31,
+"data": "2022-12-15",
+"m": "Beijing Guoan",
+"v": "Changchun Yatai",
+"gm": 3,
+"gv": 0,
+"tm_id": "3900004",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ziming Wang",
+"tm_jogador": "317148",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ziming Wang",
+"tm_jogador": "317148",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 31,
+"data": "2022-12-15",
+"m": "Cangzhou Mighty Lions",
+"v": "Henan Songshan Longmen",
+"gm": 1,
+"gv": 1,
+"tm_id": "3900005",
+"lances": [
+{
+"lado": "away",
+"jogador": "Shangyuan Wang",
+"tm_jogador": "228326",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Shihao Piao",
+"tm_jogador": "252307",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 31,
+"data": "2022-12-15",
+"m": "Zhejiang FC",
+"v": "Chengdu Rongcheng",
+"gm": 1,
+"gv": 1,
+"tm_id": "3900002",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nok-Hang Leung",
+"tm_jogador": "279000",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Lucas Possignolo",
+"tm_jogador": "312123",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Rômulo",
+"tm_jogador": "345544",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 31,
+"data": "2022-12-15",
+"m": "Guangzhou FC (1954 - 2024)",
+"v": "Shandong Taishan",
+"gm": 2,
+"gv": 4,
+"tm_id": "3900006",
+"lances": [
+{
+"lado": "away",
+"jogador": "Moisés",
+"tm_jogador": "128822",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Shihao Wei",
+"tm_jogador": "267556",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Liyu Yang",
+"tm_jogador": "439771",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Moisés",
+"tm_jogador": "128822",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Penalty goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Marouane Fellaini",
+"tm_jogador": "39679",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Jingdao Jin",
+"tm_jogador": "198438",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+4
+]
+}
+]
+},
+{
+"rodada": 31,
+"data": "2022-12-15",
+"m": "Meizhou Hakka",
+"v": "Shanghai Port",
+"gm": 0,
+"gv": 1,
+"tm_id": "3900008",
+"lances": [
+{
+"lado": "away",
+"jogador": "Deming Li",
+"tm_jogador": "1089260",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 31,
+"data": "2022-12-15",
+"m": "Hebei FC",
+"v": "Shenzhen FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3900009",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xuchen Yao",
+"tm_jogador": "577830",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ziye Zhao",
+"tm_jogador": "944624",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 32,
+"data": "2022-12-23",
+"m": "Meizhou Hakka",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 0,
+"tm_id": "3900010",
+"lances": [
+{
+"lado": "home",
+"jogador": "Tze-Nam Yue",
+"tm_jogador": "542228",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Honglin Dong",
+"tm_jogador": "316136",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 32,
+"data": "2022-12-23",
+"m": "Henan Songshan Longmen",
+"v": "Shenzhen FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "3900012",
+"lances": []
+},
+{
+"rodada": 32,
+"data": "2022-12-23",
+"m": "Zhejiang FC",
+"v": "Tianjin Jinmen Tiger",
+"gm": 3,
+"gv": 0,
+"tm_id": "3900013",
+"lances": []
+},
+{
+"rodada": 32,
+"data": "2022-12-23",
+"m": "Guangzhou FC (1954 - 2024)",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 3,
+"tm_id": "3900015",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jie Ling",
+"tm_jogador": "776223",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yu Yan",
+"tm_jogador": "944888",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dezhi Duan",
+"tm_jogador": "811812",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Yuda Tian",
+"tm_jogador": "571341",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 32,
+"data": "2022-12-23",
+"m": "Guangzhou City",
+"v": "Hebei FC",
+"gm": 4,
+"gv": 1,
+"tm_id": "3900016",
+"lances": [
+{
+"lado": "home",
+"jogador": "Feiya Chang",
+"tm_jogador": "251948",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Wenjie Song",
+"tm_jogador": "211354",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yixuan Yang",
+"tm_jogador": "607993",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Guilherme",
+"tm_jogador": "139607",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Guilherme",
+"tm_jogador": "139607",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 32,
+"data": "2022-12-23",
+"m": "Wuhan Yangtze",
+"v": "Dalian Professional",
+"gm": 3,
+"gv": 0,
+"tm_id": "3900018",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yuhao Chen",
+"tm_jogador": "589598",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Felicio Brown",
+"tm_jogador": "67064",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Peng Li",
+"tm_jogador": "211159",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 32,
+"data": "2022-12-23",
+"m": "Chengdu Rongcheng",
+"v": "Wuhan Three Towns",
+"gm": 1,
+"gv": 0,
+"tm_id": "3900011",
+"lances": [
+{
+"lado": "home",
+"jogador": "Felipe Silva",
+"tm_jogador": "592377",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 32,
+"data": "2022-12-23",
+"m": "Shanghai Port",
+"v": "Shandong Taishan",
+"gm": 2,
+"gv": 0,
+"tm_id": "3900014",
+"lances": [
+{
+"lado": "home",
+"jogador": "Cherif Ndiaye",
+"tm_jogador": "480705",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zhurun Liu",
+"tm_jogador": "589611",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 32,
+"data": "2022-12-23",
+"m": "Cangzhou Mighty Lions",
+"v": "Shanghai Shenhua",
+"gm": 0,
+"gv": 3,
+"tm_id": "3900017",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hanchao Yu",
+"tm_jogador": "45308",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Longhai He",
+"tm_jogador": "587421",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Zexiang Yang",
+"tm_jogador": "261251",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 33,
+"data": "2022-12-27",
+"m": "Beijing Guoan",
+"v": "Shanghai Port",
+"gm": 0,
+"gv": 3,
+"tm_id": "3900019",
+"lances": []
+},
+{
+"rodada": 33,
+"data": "2022-12-27",
+"m": "Shenzhen FC",
+"v": "Guangzhou City",
+"gm": 0,
+"gv": 3,
+"tm_id": "3900020",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wenjie Song",
+"tm_jogador": "211354",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Peng Wang",
+"tm_jogador": "439769",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Guilherme",
+"tm_jogador": "139607",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 33,
+"data": "2022-12-27",
+"m": "Cangzhou Mighty Lions",
+"v": "Hebei FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "3900021",
+"lances": []
+},
+{
+"rodada": 33,
+"data": "2022-12-27",
+"m": "Chengdu Rongcheng",
+"v": "Wuhan Yangtze",
+"gm": 3,
+"gv": 1,
+"tm_id": "3900023",
+"lances": [
+{
+"lado": "away",
+"jogador": "Felicio Brown",
+"tm_jogador": "67064",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Rômulo",
+"tm_jogador": "345544",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Felipe Silva",
+"tm_jogador": "592377",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Felipe Silva",
+"tm_jogador": "592377",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 33,
+"data": "2022-12-27",
+"m": "Henan Songshan Longmen",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 1,
+"tm_id": "3900025",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shangyuan Wang",
+"tm_jogador": "228326",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Longhai He",
+"tm_jogador": "587421",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 33,
+"data": "2022-12-27",
+"m": "Guangzhou FC (1954 - 2024)",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 4,
+"tm_id": "3900026",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jinxian Wang",
+"tm_jogador": "267553",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Dinghao Yan",
+"tm_jogador": "437947",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Changcheng Cheng",
+"tm_jogador": "147768",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Jiaheng Li",
+"tm_jogador": "811825",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Long Tan",
+"tm_jogador": "158315",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 33,
+"data": "2022-12-27",
+"m": "Tianjin Jinmen Tiger",
+"v": "Dalian Professional",
+"gm": 0,
+"gv": 3,
+"tm_id": "3900022",
+"lances": []
+},
+{
+"rodada": 33,
+"data": "2022-12-27",
+"m": "Shandong Taishan",
+"v": "Meizhou Hakka",
+"gm": 3,
+"gv": 0,
+"tm_id": "3900024",
+"lances": []
+},
+{
+"rodada": 33,
+"data": "2022-12-27",
+"m": "Wuhan Three Towns",
+"v": "Zhejiang FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3900027",
+"lances": [
+{
+"lado": "home",
+"jogador": "Nicolae Stanciu",
+"tm_jogador": "148372",
+"minuto": 45,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Davidson",
+"tm_jogador": "397090",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 34,
+"data": "2022-12-30",
+"m": "Hebei FC",
+"v": "Henan Songshan Longmen",
+"gm": 0,
+"gv": 4,
+"tm_id": "3900034",
+"lances": [
+{
+"lado": "away",
+"jogador": "Keqiang Chen",
+"tm_jogador": "662481",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zichang Huang",
+"tm_jogador": "437944",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Yihao Zhong",
+"tm_jogador": "317154",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Adrian Mierzejewski",
+"tm_jogador": "16955",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+}
+]
+},
+{
+"rodada": 34,
+"data": "2022-12-30",
+"m": "Shanghai Shenhua",
+"v": "Shenzhen FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3900035",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yangyang Jin",
+"tm_jogador": "218231",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Denny Wang",
+"tm_jogador": "383668",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 34,
+"data": "2022-12-31",
+"m": "Meizhou Hakka",
+"v": "Guangzhou FC (1954 - 2024)",
+"gm": 1,
+"gv": 0,
+"tm_id": "3900028",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yihu Yang",
+"tm_jogador": "211295",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 34,
+"data": "2022-12-31",
+"m": "Chengdu Rongcheng",
+"v": "Dalian Professional",
+"gm": 3,
+"gv": 0,
+"tm_id": "3900029",
+"lances": [
+{
+"lado": "home",
+"jogador": "Tim Chow",
+"tm_jogador": "196693",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tim Chow",
+"tm_jogador": "196693",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ting Zhu",
+"tm_jogador": "156075",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Mutallep Iminqari",
+"tm_jogador": "1014231",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 34,
+"data": "2022-12-31",
+"m": "Shandong Taishan",
+"v": "Beijing Guoan",
+"gm": 3,
+"gv": 0,
+"tm_id": "3900030",
+"lances": []
+},
+{
+"rodada": 34,
+"data": "2022-12-31",
+"m": "Guangzhou City",
+"v": "Cangzhou Mighty Lions",
+"gm": 1,
+"gv": 4,
+"tm_id": "3900031",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jing Luo",
+"tm_jogador": "236650",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ziyu Mao",
+"tm_jogador": "796250",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Fuyu Ma",
+"tm_jogador": "589605",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Yiming Yang",
+"tm_jogador": "424774",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Chugui Ye",
+"tm_jogador": "269271",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 34,
+"data": "2022-12-31",
+"m": "Zhejiang FC",
+"v": "Wuhan Yangtze",
+"gm": 4,
+"gv": 0,
+"tm_id": "3900032",
+"lances": [
+{
+"lado": "home",
+"jogador": "Donovan Ewolo",
+"tm_jogador": "544138",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Junsheng Yao",
+"tm_jogador": "316083",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Nyasha Mushekwi",
+"tm_jogador": "146721",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Matheus",
+"tm_jogador": "35245",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 34,
+"data": "2022-12-31",
+"m": "Shanghai Port",
+"v": "Changchun Yatai",
+"gm": 4,
+"gv": 0,
+"tm_id": "3900033",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wenjun Lü",
+"tm_jogador": "236649",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cherif Ndiaye",
+"tm_jogador": "480705",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cherif Ndiaye",
+"tm_jogador": "480705",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Issa Kallon",
+"tm_jogador": "212191",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 34,
+"data": "2022-12-31",
+"m": "Wuhan Three Towns",
+"v": "Tianjin Jinmen Tiger",
+"gm": 3,
+"gv": 0,
+"tm_id": "3900036",
+"lances": []
+}
+]

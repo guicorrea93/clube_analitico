@@ -1,0 +1,9690 @@
+[
+{
+"rodada": 1,
+"data": "2011-04-01",
+"m": "Shandong Luneng Taishan",
+"v": "Chengdu Blades",
+"gm": 3,
+"gv": 3,
+"tm_id": "1174857",
+"lances": [
+{
+"lado": "home",
+"jogador": "Peng Han",
+"tm_jogador": "50489",
+"minuto": 1,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Brendon Santalab",
+"tm_jogador": "21202",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yongpo Wang",
+"tm_jogador": "50536",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Brendon Santalab",
+"tm_jogador": "21202",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Obina",
+"tm_jogador": "53076",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Adam John Kwasnik",
+"tm_jogador": "43162",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+3
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2011-04-01",
+"m": "Tianjin Teda",
+"v": "Shenzhen Ruby",
+"gm": 1,
+"gv": 0,
+"tm_id": "1174858",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marko Zoric",
+"tm_jogador": "48204",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2011-04-01",
+"m": "Hangzhou Greentown",
+"v": "Nanchang Bayi Hengyuan",
+"gm": 2,
+"gv": 0,
+"tm_id": "1174859",
+"lances": [
+{
+"lado": "home",
+"jogador": "Paulo Pezzolano",
+"tm_jogador": "74369",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Luís Ramírez",
+"tm_jogador": "77771",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2011-04-01",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Qingdao Jonoon",
+"gm": 3,
+"gv": 3,
+"tm_id": "1174860",
+"lances": [
+{
+"lado": "home",
+"jogador": "Luis Salmerón",
+"tm_jogador": "54652",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Éber",
+"tm_jogador": "55482",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Luis Salmerón",
+"tm_jogador": "54652",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Léo San",
+"tm_jogador": "106329",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Duvier Riascos",
+"tm_jogador": "119229",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Zheng Zou",
+"tm_jogador": "211165",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Goal",
+"placar": [
+3,
+3
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2011-04-02",
+"m": "Henan Jianye",
+"v": "Changchun Yatai",
+"gm": 0,
+"gv": 1,
+"tm_id": "1174861",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wanpeng Wang",
+"tm_jogador": "63518",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2011-04-02",
+"m": "Guangzhou Evergrande",
+"v": "Dalian Shide",
+"gm": 1,
+"gv": 0,
+"tm_id": "1174862",
+"lances": [
+{
+"lado": "home",
+"jogador": "Cléo",
+"tm_jogador": "48929",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2011-04-03",
+"m": "Shaanxi Chanba",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "1174863",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wilson",
+"tm_jogador": "52850",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Wilson",
+"tm_jogador": "52850",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2011-04-03",
+"m": "Jiangsu Sainty",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 2,
+"tm_id": "1174864",
+"lances": [
+{
+"lado": "away",
+"jogador": "Changqing Wang",
+"tm_jogador": "147820",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Joel Griffiths",
+"tm_jogador": "9552",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2011-04-09",
+"m": "Chengdu Blades",
+"v": "Dalian Shide",
+"gm": 0,
+"gv": 0,
+"tm_id": "1174937",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2011-04-09",
+"m": "Qingdao Jonoon",
+"v": "Jiangsu Sainty",
+"gm": 1,
+"gv": 0,
+"tm_id": "1174938",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zhibo Ai",
+"tm_jogador": "147758",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2011-04-09",
+"m": "Nanchang Bayi Hengyuan",
+"v": "Guangzhou Evergrande",
+"gm": 1,
+"gv": 1,
+"tm_id": "1174939",
+"lances": [
+{
+"lado": "away",
+"jogador": "Cléo",
+"tm_jogador": "48929",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bin Teng",
+"tm_jogador": "149963",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2011-04-09",
+"m": "Henan Jianye",
+"v": "Tianjin Teda",
+"gm": 0,
+"gv": 0,
+"tm_id": "1174940",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2011-04-10",
+"m": "Liaoning FC",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 1,
+"gv": 0,
+"tm_id": "1174941",
+"lances": [
+{
+"lado": "home",
+"jogador": "Junzhe Zhao",
+"tm_jogador": "63550",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dean Heffernan",
+"tm_jogador": "38670",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 2,
+"data": "2011-04-10",
+"m": "Shenzhen Ruby",
+"v": "Shaanxi Chanba",
+"gm": 0,
+"gv": 1,
+"tm_id": "1174942",
+"lances": [
+{
+"lado": "away",
+"jogador": "Tomáš Oravec",
+"tm_jogador": "18405",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2011-04-10",
+"m": "Beijing Guoan",
+"v": "Hangzhou Greentown",
+"gm": 1,
+"gv": 3,
+"tm_id": "1174943",
+"lances": [
+{
+"lado": "home",
+"jogador": "Joel Griffiths",
+"tm_jogador": "9552",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Luís Ramírez",
+"tm_jogador": "77771",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Bari Memeteli",
+"tm_jogador": "185642",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Luís Ramírez",
+"tm_jogador": "77771",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2011-04-10",
+"m": "Shandong Luneng Taishan",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 0,
+"tm_id": "1174944",
+"lances": [
+{
+"lado": "home",
+"jogador": "Roda Antar",
+"tm_jogador": "1369",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2011-04-15",
+"m": "Tianjin Teda",
+"v": "Shandong Luneng Taishan",
+"gm": 3,
+"gv": 1,
+"tm_id": "1174945",
+"lances": [
+{
+"lado": "home",
+"jogador": "Tao Chen",
+"tm_jogador": "81821",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Obiorah Odita",
+"tm_jogador": "29234",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Benjian Li",
+"tm_jogador": "185092",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Peng Han",
+"tm_jogador": "50489",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2011-04-15",
+"m": "Hangzhou Greentown",
+"v": "Qingdao Jonoon",
+"gm": 1,
+"gv": 0,
+"tm_id": "1174946",
+"lances": [
+{
+"lado": "home",
+"jogador": "Paulo Pezzolano",
+"tm_jogador": "74369",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2011-04-15",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Shenzhen Ruby",
+"gm": 2,
+"gv": 0,
+"tm_id": "1174947",
+"lances": [
+{
+"lado": "home",
+"jogador": "Fei Li",
+"tm_jogador": "211323",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Luis Salmerón",
+"tm_jogador": "54652",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2011-04-16",
+"m": "Dalian Shide",
+"v": "Nanchang Bayi Hengyuan",
+"gm": 2,
+"gv": 1,
+"tm_id": "1174948",
+"lances": [
+{
+"lado": "home",
+"jogador": "Martin Kamburov",
+"tm_jogador": "27808",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Lei Li",
+"tm_jogador": "211060",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Martin Kamburov",
+"tm_jogador": "27808",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2011-04-16",
+"m": "Shaanxi Chanba",
+"v": "Henan Jianye",
+"gm": 3,
+"gv": 2,
+"tm_id": "1174949",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dino Djulbic",
+"tm_jogador": "48295",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Leandro Netto",
+"tm_jogador": "24888",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Tomáš Oravec",
+"tm_jogador": "18405",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yang Xu",
+"tm_jogador": "148185",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Bo Qu",
+"tm_jogador": "172426",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2011-04-16",
+"m": "Jiangsu Sainty",
+"v": "Liaoning FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "1174950",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hanchao Yu",
+"tm_jogador": "45308",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2011-04-16",
+"m": "Changchun Yatai",
+"v": "Chengdu Blades",
+"gm": 1,
+"gv": 1,
+"tm_id": "1174951",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wenzhao Zhang",
+"tm_jogador": "147837",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yuan Zhang",
+"tm_jogador": "211066",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2011-04-17",
+"m": "Guangzhou Evergrande",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 2,
+"tm_id": "1174952",
+"lances": [
+{
+"lado": "away",
+"jogador": "Liang Xu",
+"tm_jogador": "147825",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Muriqui",
+"tm_jogador": "74249",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Xiaolong Wang",
+"tm_jogador": "50534",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Muriqui",
+"tm_jogador": "74249",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2011-04-23",
+"m": "Qingdao Jonoon",
+"v": "Guangzhou Evergrande",
+"gm": 0,
+"gv": 2,
+"tm_id": "1174953",
+"lances": [
+{
+"lado": "away",
+"jogador": "Cléo",
+"tm_jogador": "48929",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2011-04-23",
+"m": "Henan Jianye",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 1,
+"gv": 2,
+"tm_id": "1174954",
+"lances": [
+{
+"lado": "away",
+"jogador": "Luis Salmerón",
+"tm_jogador": "54652",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Juan Angulo",
+"tm_jogador": "84109",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Leandro Netto",
+"tm_jogador": "24888",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Luis Salmerón",
+"tm_jogador": "54652",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 4,
+"data": "2011-04-24",
+"m": "Liaoning FC",
+"v": "Hangzhou Greentown",
+"gm": 1,
+"gv": 0,
+"tm_id": "1174955",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jiashu Tang",
+"tm_jogador": "156518",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Xu Yang",
+"tm_jogador": "140382",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bo Wang",
+"tm_jogador": "147819",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 4,
+"data": "2011-04-24",
+"m": "Changchun Yatai",
+"v": "Tianjin Teda",
+"gm": 3,
+"gv": 3,
+"tm_id": "1174956",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wanpeng Wang",
+"tm_jogador": "63518",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zhenyu Du",
+"tm_jogador": "147772",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Wei'an Wu",
+"tm_jogador": "74183",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Luciano Olguín",
+"tm_jogador": "33199",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Luciano Olguín",
+"tm_jogador": "33199",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Nei",
+"tm_jogador": "24879",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+3
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2011-04-24",
+"m": "Chengdu Blades",
+"v": "Nanchang Bayi Hengyuan",
+"gm": 0,
+"gv": 1,
+"tm_id": "1174957",
+"lances": [
+{
+"lado": "away",
+"jogador": "Diego Vera",
+"tm_jogador": "72657",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2011-04-24",
+"m": "Shandong Luneng Taishan",
+"v": "Shaanxi Chanba",
+"gm": 2,
+"gv": 1,
+"tm_id": "1174958",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bo Qu",
+"tm_jogador": "172426",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Obina",
+"tm_jogador": "53076",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Obina",
+"tm_jogador": "53076",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2011-04-25",
+"m": "Beijing Guoan",
+"v": "Dalian Shide",
+"gm": 3,
+"gv": 0,
+"tm_id": "1174959",
+"lances": [
+{
+"lado": "home",
+"jogador": "Joel Griffiths",
+"tm_jogador": "9552",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xizhe Zhang",
+"tm_jogador": "150163",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Wálter Martínez",
+"tm_jogador": "62253",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2011-08-26",
+"m": "Shenzhen Ruby",
+"v": "Jiangsu Sainty",
+"gm": 2,
+"gv": 1,
+"tm_id": "1174960",
+"lances": [
+{
+"lado": "home",
+"jogador": "Chao Liu",
+"tm_jogador": "150373",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Fengtao Huang",
+"tm_jogador": "211098",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Aleksandar Jevtic",
+"tm_jogador": "47645",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2011-04-29",
+"m": "Tianjin Teda",
+"v": "Chengdu Blades",
+"gm": 0,
+"gv": 1,
+"tm_id": "1174961",
+"lances": [
+{
+"lado": "home",
+"jogador": "Tao Chen",
+"tm_jogador": "81821",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Jiakang Hui",
+"tm_jogador": "211058",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2011-04-29",
+"m": "Hangzhou Greentown",
+"v": "Shenzhen Ruby",
+"gm": 2,
+"gv": 1,
+"tm_id": "1174962",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xiaodong Fan",
+"tm_jogador": "156500",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Luís Ramírez",
+"tm_jogador": "77771",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Chris Killen",
+"tm_jogador": "37766",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2011-04-29",
+"m": "Guangzhou Evergrande",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "1174963",
+"lances": [
+{
+"lado": "home",
+"jogador": "Cléo",
+"tm_jogador": "48929",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "You-jin Kim",
+"tm_jogador": "141107",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Cléo",
+"tm_jogador": "48929",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yang Liu",
+"tm_jogador": "211013",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 5,
+"data": "2011-04-29",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 0,
+"tm_id": "1174964",
+"lances": [
+{
+"lado": "home",
+"jogador": "Duvier Riascos",
+"tm_jogador": "119229",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2011-04-30",
+"m": "Shaanxi Chanba",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 1,
+"tm_id": "1174965",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wenzhao Zhang",
+"tm_jogador": "147837",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Tomáš Oravec",
+"tm_jogador": "18405",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2011-04-30",
+"m": "Jiangsu Sainty",
+"v": "Henan Jianye",
+"gm": 1,
+"gv": 1,
+"tm_id": "1174966",
+"lances": [
+{
+"lado": "away",
+"jogador": "Peng Zhao",
+"tm_jogador": "86795",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bruce Djite",
+"tm_jogador": "43093",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2011-04-30",
+"m": "Qingdao Jonoon",
+"v": "Dalian Shide",
+"gm": 2,
+"gv": 1,
+"tm_id": "1174967",
+"lances": [
+{
+"lado": "home",
+"jogador": "Éber",
+"tm_jogador": "55482",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Éber",
+"tm_jogador": "55482",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Martin Kamburov",
+"tm_jogador": "27808",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Éber",
+"tm_jogador": "55482",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 5,
+"data": "2011-04-30",
+"m": "Nanchang Bayi Hengyuan",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 3,
+"tm_id": "1174968",
+"lances": [
+{
+"lado": "away",
+"jogador": "Roberto",
+"tm_jogador": "24769",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Wálter Martínez",
+"tm_jogador": "62253",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Changqing Wang",
+"tm_jogador": "147820",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2011-05-07",
+"m": "Shandong Luneng Taishan",
+"v": "Jiangsu Sainty",
+"gm": 1,
+"gv": 0,
+"tm_id": "1174969",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zhuoxiang Deng",
+"tm_jogador": "134429",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2011-05-07",
+"m": "Changchun Yatai",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 0,
+"gv": 0,
+"tm_id": "1174970",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2011-05-07",
+"m": "Tianjin Teda",
+"v": "Shaanxi Chanba",
+"gm": 2,
+"gv": 2,
+"tm_id": "1174971",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bo Qu",
+"tm_jogador": "172426",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wei'an Wu",
+"tm_jogador": "74183",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Luciano Olguín",
+"tm_jogador": "33199",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dino Djulbic",
+"tm_jogador": "48295",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2011-05-08",
+"m": "Chengdu Blades",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 3,
+"tm_id": "1174972",
+"lances": [
+{
+"lado": "away",
+"jogador": "Xiaolong Wang",
+"tm_jogador": "50534",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Wálter Martínez",
+"tm_jogador": "62253",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Liang Xu",
+"tm_jogador": "147825",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2011-05-08",
+"m": "Qingdao Jonoon",
+"v": "Nanchang Bayi Hengyuan",
+"gm": 4,
+"gv": 1,
+"tm_id": "1174973",
+"lances": [
+{
+"lado": "home",
+"jogador": "Peng Li",
+"tm_jogador": "211159",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jhonathan Ramis",
+"tm_jogador": "100907",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jiangshan Yao",
+"tm_jogador": "211308",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wenjie Song",
+"tm_jogador": "211354",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wenjie Song",
+"tm_jogador": "211354",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2011-05-08",
+"m": "Liaoning FC",
+"v": "Dalian Shide",
+"gm": 3,
+"gv": 0,
+"tm_id": "1174974",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xu Yang",
+"tm_jogador": "140382",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Valdo",
+"tm_jogador": "143786",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xu Yang",
+"tm_jogador": "140382",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2011-05-08",
+"m": "Shenzhen Ruby",
+"v": "Guangzhou Evergrande",
+"gm": 0,
+"gv": 1,
+"tm_id": "1174975",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ning Jiang",
+"tm_jogador": "81820",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2011-05-08",
+"m": "Henan Jianye",
+"v": "Hangzhou Greentown",
+"gm": 0,
+"gv": 0,
+"tm_id": "1174976",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2011-05-15",
+"m": "Dalian Shide",
+"v": "Shenzhen Ruby",
+"gm": 0,
+"gv": 0,
+"tm_id": "1174977",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2011-05-15",
+"m": "Nanchang Bayi Hengyuan",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "1174978",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hanchao Yu",
+"tm_jogador": "45308",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Xu Yang",
+"tm_jogador": "140382",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Baojie Zhu",
+"tm_jogador": "211068",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2011-05-15",
+"m": "Shaanxi Chanba",
+"v": "Chengdu Blades",
+"gm": 0,
+"gv": 1,
+"tm_id": "1174979",
+"lances": [
+{
+"lado": "away",
+"jogador": "Adam John Kwasnik",
+"tm_jogador": "43162",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2011-05-15",
+"m": "Hangzhou Greentown",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 0,
+"tm_id": "1174980",
+"lances": [
+{
+"lado": "home",
+"jogador": "Longyuan Shen",
+"tm_jogador": "81813",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2011-05-15",
+"m": "Beijing Guoan",
+"v": "Qingdao Jonoon",
+"gm": 2,
+"gv": 0,
+"tm_id": "1174981",
+"lances": [
+{
+"lado": "home",
+"jogador": "Roberto",
+"tm_jogador": "24769",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Wálter Martínez",
+"tm_jogador": "62253",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2011-05-15",
+"m": "Jiangsu Sainty",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 0,
+"tm_id": "1174982",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xiang Ji",
+"tm_jogador": "211307",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2011-05-15",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Tianjin Teda",
+"gm": 2,
+"gv": 1,
+"tm_id": "1174983",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marko Zoric",
+"tm_jogador": "48204",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Duvier Riascos",
+"tm_jogador": "119229",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Dabao Yu",
+"tm_jogador": "58386",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2011-05-15",
+"m": "Guangzhou Evergrande",
+"v": "Henan Jianye",
+"gm": 3,
+"gv": 1,
+"tm_id": "1174984",
+"lances": [
+{
+"lado": "away",
+"jogador": "Leandro Netto",
+"tm_jogador": "24888",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Weichao Ye",
+"tm_jogador": "198528",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Xiaoting Feng",
+"tm_jogador": "81815",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2011-05-20",
+"m": "Tianjin Teda",
+"v": "Jiangsu Sainty",
+"gm": 2,
+"gv": 1,
+"tm_id": "1174985",
+"lances": [
+{
+"lado": "home",
+"jogador": "Tao Chen",
+"tm_jogador": "81821",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Eleílson",
+"tm_jogador": "143827",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yuefeng Bai",
+"tm_jogador": "185082",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Marko Zoric",
+"tm_jogador": "48204",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2011-05-20",
+"m": "Shandong Luneng Taishan",
+"v": "Guangzhou Evergrande",
+"gm": 0,
+"gv": 0,
+"tm_id": "1174986",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2011-05-21",
+"m": "Changchun Yatai",
+"v": "Hangzhou Greentown",
+"gm": 1,
+"gv": 1,
+"tm_id": "1174987",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zhenyu Du",
+"tm_jogador": "147772",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Bari Memeteli",
+"tm_jogador": "185642",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2011-05-21",
+"m": "Shaanxi Chanba",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 1,
+"gv": 0,
+"tm_id": "1174988",
+"lances": [
+{
+"lado": "home",
+"jogador": "Milos Bajalica",
+"tm_jogador": "17188",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2011-05-21",
+"m": "Henan Jianye",
+"v": "Dalian Shide",
+"gm": 0,
+"gv": 1,
+"tm_id": "1174989",
+"lances": [
+{
+"lado": "away",
+"jogador": "Xuebin Zhao",
+"tm_jogador": "211446",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2011-05-22",
+"m": "Chengdu Blades",
+"v": "Qingdao Jonoon",
+"gm": 0,
+"gv": 0,
+"tm_id": "1174990",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2011-05-22",
+"m": "Liaoning FC",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 0,
+"tm_id": "1174991",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sheng Qin",
+"tm_jogador": "156846",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 8,
+"data": "2011-05-22",
+"m": "Shenzhen Ruby",
+"v": "Nanchang Bayi Hengyuan",
+"gm": 2,
+"gv": 1,
+"tm_id": "1174992",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xiaoshun Geng",
+"tm_jogador": "211329",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Diego Vera",
+"tm_jogador": "72657",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Fengtao Huang",
+"tm_jogador": "211098",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2011-05-28",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Chengdu Blades",
+"gm": 4,
+"gv": 1,
+"tm_id": "1174993",
+"lances": [
+{
+"lado": "home",
+"jogador": "Luis Salmerón",
+"tm_jogador": "54652",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Luis Salmerón",
+"tm_jogador": "54652",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cun Wang",
+"tm_jogador": "211290",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Luis Salmerón",
+"tm_jogador": "54652",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Adam John Kwasnik",
+"tm_jogador": "43162",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2011-05-29",
+"m": "Dalian Shide",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 3,
+"tm_id": "1174994",
+"lances": [
+{
+"lado": "away",
+"jogador": "Roda Antar",
+"tm_jogador": "1369",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Peng Han",
+"tm_jogador": "50489",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Peng Han",
+"tm_jogador": "50489",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2011-05-29",
+"m": "Qingdao Jonoon",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "1174995",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zheng Zou",
+"tm_jogador": "211165",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Long Zheng",
+"tm_jogador": "133815",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2011-05-29",
+"m": "Nanchang Bayi Hengyuan",
+"v": "Henan Jianye",
+"gm": 0,
+"gv": 0,
+"tm_id": "1174996",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2011-05-29",
+"m": "Hangzhou Greentown",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 2,
+"tm_id": "1174997",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dabao Yu",
+"tm_jogador": "58386",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wei Du",
+"tm_jogador": "34190",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yanming Han",
+"tm_jogador": "113663",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2011-05-29",
+"m": "Jiangsu Sainty",
+"v": "Shaanxi Chanba",
+"gm": 1,
+"gv": 0,
+"tm_id": "1174998",
+"lances": [
+{
+"lado": "home",
+"jogador": "Cristian Dănălache",
+"tm_jogador": "48830",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2011-05-29",
+"m": "Guangzhou Evergrande",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 1,
+"tm_id": "1174999",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dorielton",
+"tm_jogador": "74794",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Muriqui",
+"tm_jogador": "74249",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2011-05-30",
+"m": "Beijing Guoan",
+"v": "Shenzhen Ruby",
+"gm": 4,
+"gv": 0,
+"tm_id": "1175000",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wálter Martínez",
+"tm_jogador": "62253",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yang Yu",
+"tm_jogador": "150166",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Wálter Martínez",
+"tm_jogador": "62253",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Joel Griffiths",
+"tm_jogador": "9552",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2011-06-11",
+"m": "Chengdu Blades",
+"v": "Liaoning FC",
+"gm": 0,
+"gv": 4,
+"tm_id": "1175001",
+"lances": [
+{
+"lado": "away",
+"jogador": "Junzhe Zhao",
+"tm_jogador": "63550",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Xu Yang",
+"tm_jogador": "140382",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Hanchao Yu",
+"tm_jogador": "45308",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Vladimir Bogdanovic",
+"tm_jogador": "42426",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2011-06-11",
+"m": "Changchun Yatai",
+"v": "Dalian Shide",
+"gm": 2,
+"gv": 2,
+"tm_id": "1175002",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zhenyu Du",
+"tm_jogador": "147772",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jung-hwan Ahn",
+"tm_jogador": "3489",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jung-hwan Ahn",
+"tm_jogador": "3489",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Anzur Ismoilov",
+"tm_jogador": "86710",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2011-06-11",
+"m": "Shaanxi Chanba",
+"v": "Hangzhou Greentown",
+"gm": 2,
+"gv": 1,
+"tm_id": "1175003",
+"lances": [
+{
+"lado": "away",
+"jogador": "Sebastián Vázquez",
+"tm_jogador": "56069",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wilson",
+"tm_jogador": "52850",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Bo Qu",
+"tm_jogador": "172426",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2011-06-11",
+"m": "Shandong Luneng Taishan",
+"v": "Nanchang Bayi Hengyuan",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175004",
+"lances": [
+{
+"lado": "home",
+"jogador": "Roda Antar",
+"tm_jogador": "1369",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2011-06-11",
+"m": "Henan Jianye",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175005",
+"lances": [
+{
+"lado": "away",
+"jogador": "Joel Griffiths",
+"tm_jogador": "9552",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Leandro Netto",
+"tm_jogador": "24888",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2011-06-11",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Jiangsu Sainty",
+"gm": 3,
+"gv": 2,
+"tm_id": "1175006",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bofei Lu",
+"tm_jogador": "63534",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Cristian Dănălache",
+"tm_jogador": "48830",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Luis Salmerón",
+"tm_jogador": "54652",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Luis Salmerón",
+"tm_jogador": "54652",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Duvier Riascos",
+"tm_jogador": "119229",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2011-06-12",
+"m": "Shenzhen Ruby",
+"v": "Qingdao Jonoon",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175007",
+"lances": [
+{
+"lado": "away",
+"jogador": "Éber",
+"tm_jogador": "55482",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Takashi Rakuyama",
+"tm_jogador": "49353",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2011-06-12",
+"m": "Tianjin Teda",
+"v": "Guangzhou Evergrande",
+"gm": 0,
+"gv": 1,
+"tm_id": "1175008",
+"lances": [
+{
+"lado": "away",
+"jogador": "Xiaoting Feng",
+"tm_jogador": "81815",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2011-06-18",
+"m": "Qingdao Jonoon",
+"v": "Henan Jianye",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175009",
+"lances": [
+{
+"lado": "away",
+"jogador": "Xiyang Huang",
+"tm_jogador": "155660",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jian Liu",
+"tm_jogador": "63546",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2011-06-18",
+"m": "Liaoning FC",
+"v": "Shenzhen Ruby",
+"gm": 6,
+"gv": 1,
+"tm_id": "1175010",
+"lances": [
+{
+"lado": "home",
+"jogador": "Junzhe Zhao",
+"tm_jogador": "63550",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xu Yang",
+"tm_jogador": "140382",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hanchao Yu",
+"tm_jogador": "45308",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Valdo",
+"tm_jogador": "143786",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xing Chen",
+"tm_jogador": "211003",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "You-jin Kim",
+"tm_jogador": "141107",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+5,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hanchao Yu",
+"tm_jogador": "45308",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+6,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2011-06-18",
+"m": "Dalian Shide",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175011",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zhichao Li",
+"tm_jogador": "156053",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Dabao Yu",
+"tm_jogador": "58386",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zhichao Li",
+"tm_jogador": "156053",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Tao Chen",
+"tm_jogador": "81821",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 11,
+"data": "2011-06-18",
+"m": "Hangzhou Greentown",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175012",
+"lances": [
+{
+"lado": "home",
+"jogador": "Paulo Pezzolano",
+"tm_jogador": "74369",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2011-06-18",
+"m": "Nanchang Bayi Hengyuan",
+"v": "Changchun Yatai",
+"gm": 0,
+"gv": 1,
+"tm_id": "1175013",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yifan Sun",
+"tm_jogador": "211134",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2011-06-18",
+"m": "Beijing Guoan",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175014",
+"lances": [
+{
+"lado": "home",
+"jogador": "Joel Griffiths",
+"tm_jogador": "9552",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Obina",
+"tm_jogador": "53076",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2011-06-18",
+"m": "Jiangsu Sainty",
+"v": "Chengdu Blades",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175015",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bruce Djite",
+"tm_jogador": "43093",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2011-06-18",
+"m": "Guangzhou Evergrande",
+"v": "Shaanxi Chanba",
+"gm": 2,
+"gv": 0,
+"tm_id": "1175016",
+"lances": [
+{
+"lado": "home",
+"jogador": "Muriqui",
+"tm_jogador": "74249",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Houliang Wan",
+"tm_jogador": "81812",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Pingfeng Wu",
+"tm_jogador": "208086",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2011-09-14",
+"m": "Shaanxi Chanba",
+"v": "Dalian Shide",
+"gm": 1,
+"gv": 3,
+"tm_id": "1175017",
+"lances": [
+{
+"lado": "away",
+"jogador": "Xiangchuang Yan",
+"tm_jogador": "147827",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hai Yu",
+"tm_jogador": "46827",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Martin Kamburov",
+"tm_jogador": "27808",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Xuanhong Wang",
+"tm_jogador": "156067",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2011-09-14",
+"m": "Chengdu Blades",
+"v": "Shenzhen Ruby",
+"gm": 2,
+"gv": 2,
+"tm_id": "1175018",
+"lances": [
+{
+"lado": "away",
+"jogador": "Xuesheng Dong",
+"tm_jogador": "148846",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Brendon Santalab",
+"tm_jogador": "21202",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hongyang Li",
+"tm_jogador": "211090",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Xuesheng Dong",
+"tm_jogador": "148846",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2011-09-14",
+"m": "Shandong Luneng Taishan",
+"v": "Qingdao Jonoon",
+"gm": 0,
+"gv": 1,
+"tm_id": "1175019",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wenjie Song",
+"tm_jogador": "211354",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2011-09-14",
+"m": "Changchun Yatai",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 1,
+"tm_id": "1175020",
+"lances": [
+{
+"lado": "away",
+"jogador": "Ladji Keita",
+"tm_jogador": "31003",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Dong Wang",
+"tm_jogador": "63539",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Nei",
+"tm_jogador": "24879",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2011-09-14",
+"m": "Tianjin Teda",
+"v": "Nanchang Bayi Hengyuan",
+"gm": 3,
+"gv": 0,
+"tm_id": "1175021",
+"lances": [
+{
+"lado": "home",
+"jogador": "Dabao Yu",
+"tm_jogador": "58386",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tao Chen",
+"tm_jogador": "81821",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tao Chen",
+"tm_jogador": "81821",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2011-09-14",
+"m": "Jiangsu Sainty",
+"v": "Hangzhou Greentown",
+"gm": 2,
+"gv": 0,
+"tm_id": "1175022",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ke Sun",
+"tm_jogador": "156851",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Aleksandar Jevtic",
+"tm_jogador": "47645",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2011-09-14",
+"m": "Henan Jianye",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "1175023",
+"lances": [
+{
+"lado": "away",
+"jogador": "Valdo",
+"tm_jogador": "143786",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Leandro Netto",
+"tm_jogador": "24888",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Leandro Netto",
+"tm_jogador": "24888",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2011-09-14",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Guangzhou Evergrande",
+"gm": 0,
+"gv": 2,
+"tm_id": "1175024",
+"lances": [
+{
+"lado": "away",
+"jogador": "Darío Conca",
+"tm_jogador": "53877",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Pingfeng Wu",
+"tm_jogador": "208086",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Liang Cheng",
+"tm_jogador": "29062",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 13,
+"data": "2011-06-26",
+"m": "Qingdao Jonoon",
+"v": "Changchun Yatai",
+"gm": 0,
+"gv": 1,
+"tm_id": "1175025",
+"lances": [
+{
+"lado": "away",
+"jogador": "Nei",
+"tm_jogador": "24879",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2011-06-26",
+"m": "Shenzhen Ruby",
+"v": "Henan Jianye",
+"gm": 2,
+"gv": 1,
+"tm_id": "1175026",
+"lances": [
+{
+"lado": "home",
+"jogador": "Chris Killen",
+"tm_jogador": "37766",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Chris Killen",
+"tm_jogador": "37766",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Leandro Netto",
+"tm_jogador": "24888",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2011-06-26",
+"m": "Dalian Shide",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 1,
+"gv": 2,
+"tm_id": "1175027",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ting Zhu",
+"tm_jogador": "156075",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Luis Salmerón",
+"tm_jogador": "54652",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Kun Jiang",
+"tm_jogador": "148860",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2011-06-26",
+"m": "Hangzhou Greentown",
+"v": "Chengdu Blades",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175028",
+"lances": [
+{
+"lado": "home",
+"jogador": "Paulo Pezzolano",
+"tm_jogador": "74369",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zezhi Yang",
+"tm_jogador": "211296",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2011-06-26",
+"m": "Nanchang Bayi Hengyuan",
+"v": "Shaanxi Chanba",
+"gm": 2,
+"gv": 3,
+"tm_id": "1175029",
+"lances": [
+{
+"lado": "away",
+"jogador": "Milos Bajalica",
+"tm_jogador": "17188",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jae-sung Ko",
+"tm_jogador": "134671",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Diego Vera",
+"tm_jogador": "72657",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Fabio Firmani",
+"tm_jogador": "22083",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Kai Li",
+"tm_jogador": "201761",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2011-06-26",
+"m": "Beijing Guoan",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175030",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dabao Yu",
+"tm_jogador": "58386",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Roberto",
+"tm_jogador": "24769",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2011-06-26",
+"m": "Liaoning FC",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 1,
+"tm_id": "1175031",
+"lances": [
+{
+"lado": "away",
+"jogador": "Roda Antar",
+"tm_jogador": "1369",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2011-06-26",
+"m": "Guangzhou Evergrande",
+"v": "Jiangsu Sainty",
+"gm": 2,
+"gv": 1,
+"tm_id": "1175032",
+"lances": [
+{
+"lado": "home",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cléo",
+"tm_jogador": "48929",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Bruce Djite",
+"tm_jogador": "43093",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2011-07-02",
+"m": "Changchun Yatai",
+"v": "Liaoning FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "1175057",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2011-07-02",
+"m": "Shaanxi Chanba",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175042",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bo Qu",
+"tm_jogador": "172426",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Liang Xu",
+"tm_jogador": "147825",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2011-07-02",
+"m": "Chengdu Blades",
+"v": "Henan Jianye",
+"gm": 0,
+"gv": 2,
+"tm_id": "1175043",
+"lances": [
+{
+"lado": "away",
+"jogador": "Leandro Netto",
+"tm_jogador": "24888",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Feng Lu",
+"tm_jogador": "74144",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2011-07-02",
+"m": "Shandong Luneng Taishan",
+"v": "Shenzhen Ruby",
+"gm": 2,
+"gv": 0,
+"tm_id": "1175044",
+"lances": [
+{
+"lado": "home",
+"jogador": "Roda Antar",
+"tm_jogador": "1369",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Obina",
+"tm_jogador": "53076",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2011-07-02",
+"m": "Tianjin Teda",
+"v": "Qingdao Jonoon",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175045",
+"lances": [
+{
+"lado": "away",
+"jogador": "Éber",
+"tm_jogador": "55482",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Luciano Olguín",
+"tm_jogador": "33199",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2011-07-02",
+"m": "Hangzhou Greentown",
+"v": "Guangzhou Evergrande",
+"gm": 1,
+"gv": 3,
+"tm_id": "1175046",
+"lances": [
+{
+"lado": "away",
+"jogador": "Cléo",
+"tm_jogador": "48929",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Muriqui",
+"tm_jogador": "74249",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Bari Memeteli",
+"tm_jogador": "185642",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2011-07-02",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Nanchang Bayi Hengyuan",
+"gm": 0,
+"gv": 1,
+"tm_id": "1175047",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jae-sung Ko",
+"tm_jogador": "134671",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2011-07-02",
+"m": "Jiangsu Sainty",
+"v": "Dalian Shide",
+"gm": 4,
+"gv": 0,
+"tm_id": "1175048",
+"lances": [
+{
+"lado": "home",
+"jogador": "Cristian Dănălache",
+"tm_jogador": "48830",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Bruce Djite",
+"tm_jogador": "43093",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cristian Dănălache",
+"tm_jogador": "48830",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Si Tan",
+"tm_jogador": "156854",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2011-07-06",
+"m": "Dalian Shide",
+"v": "Hangzhou Greentown",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175049",
+"lances": [
+{
+"lado": "home",
+"jogador": "Boyu Yang",
+"tm_jogador": "156069",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Paulo Pezzolano",
+"tm_jogador": "74369",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2011-07-06",
+"m": "Nanchang Bayi Hengyuan",
+"v": "Jiangsu Sainty",
+"gm": 0,
+"gv": 1,
+"tm_id": "1175050",
+"lances": [
+{
+"lado": "away",
+"jogador": "Eleílson",
+"tm_jogador": "143827",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2011-07-06",
+"m": "Beijing Guoan",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 3,
+"gv": 0,
+"tm_id": "1175051",
+"lances": [
+{
+"lado": "home",
+"jogador": "Joel Griffiths",
+"tm_jogador": "9552",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tenglong Lei",
+"tm_jogador": "150144",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xiaolong Wang",
+"tm_jogador": "50534",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xiaolong Wang",
+"tm_jogador": "50534",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Lin Dai",
+"tm_jogador": "148842",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 15,
+"data": "2011-07-06",
+"m": "Qingdao Jonoon",
+"v": "Shaanxi Chanba",
+"gm": 0,
+"gv": 1,
+"tm_id": "1175052",
+"lances": [
+{
+"lado": "away",
+"jogador": "Milos Bajalica",
+"tm_jogador": "17188",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2011-07-06",
+"m": "Liaoning FC",
+"v": "Tianjin Teda",
+"gm": 2,
+"gv": 0,
+"tm_id": "1175053",
+"lances": [
+{
+"lado": "home",
+"jogador": "You-jin Kim",
+"tm_jogador": "141107",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hanchao Yu",
+"tm_jogador": "45308",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2011-07-06",
+"m": "Shenzhen Ruby",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 2,
+"tm_id": "1175054",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dorielton",
+"tm_jogador": "74794",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Chris Killen",
+"tm_jogador": "37766",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dorielton",
+"tm_jogador": "74794",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2011-07-06",
+"m": "Henan Jianye",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175055",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yang Xu",
+"tm_jogador": "148185",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Peng Han",
+"tm_jogador": "50489",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2011-07-06",
+"m": "Guangzhou Evergrande",
+"v": "Chengdu Blades",
+"gm": 4,
+"gv": 0,
+"tm_id": "1175056",
+"lances": [
+{
+"lado": "home",
+"jogador": "Muriqui",
+"tm_jogador": "74249",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cléo",
+"tm_jogador": "48929",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ning Jiang",
+"tm_jogador": "81820",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2011-07-10",
+"m": "Changchun Yatai",
+"v": "Henan Jianye",
+"gm": 0,
+"gv": 0,
+"tm_id": "1175139",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2011-07-10",
+"m": "Qingdao Jonoon",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 2,
+"gv": 1,
+"tm_id": "1175140",
+"lances": [
+{
+"lado": "away",
+"jogador": "Renliang Feng",
+"tm_jogador": "148850",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jianrong Zhu",
+"tm_jogador": "211164",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Peng Li",
+"tm_jogador": "211159",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2011-07-10",
+"m": "Dalian Shide",
+"v": "Guangzhou Evergrande",
+"gm": 1,
+"gv": 3,
+"tm_id": "1175141",
+"lances": [
+{
+"lado": "away",
+"jogador": "Cléo",
+"tm_jogador": "48929",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "James Chamanga",
+"tm_jogador": "66331",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Muriqui",
+"tm_jogador": "74249",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Muriqui",
+"tm_jogador": "74249",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2011-07-10",
+"m": "Shenzhen Ruby",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 2,
+"tm_id": "1175142",
+"lances": [
+{
+"lado": "away",
+"jogador": "Weifeng Li",
+"tm_jogador": "35216",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dabao Yu",
+"tm_jogador": "58386",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Chris Killen",
+"tm_jogador": "37766",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Weifeng Li",
+"tm_jogador": "35216",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Rony Flores",
+"tm_jogador": "125437",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2011-07-10",
+"m": "Chengdu Blades",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 2,
+"tm_id": "1175143",
+"lances": [
+{
+"lado": "home",
+"jogador": "Adam John Kwasnik",
+"tm_jogador": "43162",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Zhuoxiang Deng",
+"tm_jogador": "134429",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Julio de León",
+"tm_jogador": "6074",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2011-07-10",
+"m": "Liaoning FC",
+"v": "Shaanxi Chanba",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175144",
+"lances": [
+{
+"lado": "home",
+"jogador": "Junzhe Zhao",
+"tm_jogador": "63550",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2011-07-10",
+"m": "Beijing Guoan",
+"v": "Jiangsu Sainty",
+"gm": 2,
+"gv": 1,
+"tm_id": "1175145",
+"lances": [
+{
+"lado": "home",
+"jogador": "Liang Xu",
+"tm_jogador": "147825",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Liang Xu",
+"tm_jogador": "147825",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Aleksandar Jevtic",
+"tm_jogador": "47645",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 16,
+"data": "2011-07-10",
+"m": "Nanchang Bayi Hengyuan",
+"v": "Hangzhou Greentown",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175146",
+"lances": [
+{
+"lado": "home",
+"jogador": "Chongqiu Ye",
+"tm_jogador": "211309",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2011-07-14",
+"m": "Shaanxi Chanba",
+"v": "Shenzhen Ruby",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175147",
+"lances": [
+{
+"lado": "home",
+"jogador": "Houliang Wan",
+"tm_jogador": "81812",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Fengtao Huang",
+"tm_jogador": "211098",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2011-07-14",
+"m": "Dalian Shide",
+"v": "Chengdu Blades",
+"gm": 2,
+"gv": 0,
+"tm_id": "1175148",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yaokun Zhang",
+"tm_jogador": "35218",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xiangchuang Yan",
+"tm_jogador": "147827",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2011-07-14",
+"m": "Hangzhou Greentown",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 0,
+"tm_id": "1175149",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2011-07-14",
+"m": "Tianjin Teda",
+"v": "Henan Jianye",
+"gm": 3,
+"gv": 1,
+"tm_id": "1175150",
+"lances": [
+{
+"lado": "home",
+"jogador": "Luciano Olguín",
+"tm_jogador": "33199",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dabao Yu",
+"tm_jogador": "58386",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yang Xu",
+"tm_jogador": "148185",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Luciano Olguín",
+"tm_jogador": "33199",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2011-07-14",
+"m": "Changchun Yatai",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175151",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yovanny Arrechea",
+"tm_jogador": "55140",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Peng Han",
+"tm_jogador": "50489",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2011-07-14",
+"m": "Jiangsu Sainty",
+"v": "Qingdao Jonoon",
+"gm": 3,
+"gv": 1,
+"tm_id": "1175152",
+"lances": [
+{
+"lado": "home",
+"jogador": "Cristian Dănălache",
+"tm_jogador": "48830",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Aleksandar Jevtic",
+"tm_jogador": "47645",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jian Liu",
+"tm_jogador": "63546",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Cristian Dănălache",
+"tm_jogador": "48830",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2011-07-14",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175153",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xi Wu",
+"tm_jogador": "148891",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Xu Yang",
+"tm_jogador": "140382",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dean Heffernan",
+"tm_jogador": "38670",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 17,
+"data": "2011-07-14",
+"m": "Guangzhou Evergrande",
+"v": "Nanchang Bayi Hengyuan",
+"gm": 5,
+"gv": 0,
+"tm_id": "1175154",
+"lances": [
+{
+"lado": "home",
+"jogador": "Pingfeng Wu",
+"tm_jogador": "208086",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cléo",
+"tm_jogador": "48929",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Muriqui",
+"tm_jogador": "74249",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Darío Conca",
+"tm_jogador": "53877",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ning Jiang",
+"tm_jogador": "81820",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2011-07-31",
+"m": "Qingdao Jonoon",
+"v": "Hangzhou Greentown",
+"gm": 3,
+"gv": 1,
+"tm_id": "1175155",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jian Liu",
+"tm_jogador": "63546",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Paulo Pezzolano",
+"tm_jogador": "74369",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zheng Zou",
+"tm_jogador": "211165",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jianrong Zhu",
+"tm_jogador": "211164",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2011-07-31",
+"m": "Shandong Luneng Taishan",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175156",
+"lances": [
+{
+"lado": "away",
+"jogador": "Luciano Olguín",
+"tm_jogador": "33199",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Roda Antar",
+"tm_jogador": "1369",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2011-07-31",
+"m": "Liaoning FC",
+"v": "Jiangsu Sainty",
+"gm": 2,
+"gv": 4,
+"tm_id": "1175157",
+"lances": [
+{
+"lado": "away",
+"jogador": "Kamoliddin Tadzhiev",
+"tm_jogador": "114548",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Ke Sun",
+"tm_jogador": "156851",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Aleksandar Jevtic",
+"tm_jogador": "47645",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Aleksandar Jevtic",
+"tm_jogador": "47645",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Junzhe Zhao",
+"tm_jogador": "63550",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Hanchao Yu",
+"tm_jogador": "45308",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2011-07-31",
+"m": "Nanchang Bayi Hengyuan",
+"v": "Dalian Shide",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175158",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wen Xu",
+"tm_jogador": "211064",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2011-07-31",
+"m": "Chengdu Blades",
+"v": "Changchun Yatai",
+"gm": 2,
+"gv": 2,
+"tm_id": "1175159",
+"lances": [
+{
+"lado": "home",
+"jogador": "Javier Estupiñán",
+"tm_jogador": "167365",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "John Hutchinson",
+"tm_jogador": "43119",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Wenzhao Zhang",
+"tm_jogador": "147837",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Wanpeng Wang",
+"tm_jogador": "63518",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2011-07-31",
+"m": "Shenzhen Ruby",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 2,
+"gv": 0,
+"tm_id": "1175160",
+"lances": [
+{
+"lado": "home",
+"jogador": "Fengtao Huang",
+"tm_jogador": "211098",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Fengtao Huang",
+"tm_jogador": "211098",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2011-07-31",
+"m": "Henan Jianye",
+"v": "Shaanxi Chanba",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175161",
+"lances": [
+{
+"lado": "home",
+"jogador": "Leandro Netto",
+"tm_jogador": "24888",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2011-08-01",
+"m": "Beijing Guoan",
+"v": "Guangzhou Evergrande",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175162",
+"lances": [
+{
+"lado": "away",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wálter Martínez",
+"tm_jogador": "62253",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Xiaoting Feng",
+"tm_jogador": "81815",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 19,
+"data": "2011-08-06",
+"m": "Shaanxi Chanba",
+"v": "Shandong Luneng Taishan",
+"gm": 2,
+"gv": 1,
+"tm_id": "1175163",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hai Yu",
+"tm_jogador": "46827",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ricardo Silva",
+"tm_jogador": "19375",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Obina",
+"tm_jogador": "53076",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2011-08-06",
+"m": "Nanchang Bayi Hengyuan",
+"v": "Chengdu Blades",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175164",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hongyang Li",
+"tm_jogador": "211090",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Paulão",
+"tm_jogador": "186580",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2011-08-06",
+"m": "Dalian Shide",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 0,
+"tm_id": "1175165",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2011-08-06",
+"m": "Jiangsu Sainty",
+"v": "Shenzhen Ruby",
+"gm": 3,
+"gv": 0,
+"tm_id": "1175166",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xiang Ji",
+"tm_jogador": "211307",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Eleílson",
+"tm_jogador": "143827",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Aleksandar Jevtic",
+"tm_jogador": "47645",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2011-08-06",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Henan Jianye",
+"gm": 1,
+"gv": 2,
+"tm_id": "1175167",
+"lances": [
+{
+"lado": "home",
+"jogador": "Lin Dai",
+"tm_jogador": "148842",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Leandro Netto",
+"tm_jogador": "24888",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yang Xu",
+"tm_jogador": "148185",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2011-08-06",
+"m": "Guangzhou Evergrande",
+"v": "Qingdao Jonoon",
+"gm": 4,
+"gv": 0,
+"tm_id": "1175168",
+"lances": [
+{
+"lado": "home",
+"jogador": "Darío Conca",
+"tm_jogador": "53877",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Darío Conca",
+"tm_jogador": "53877",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zhilin Gao",
+"tm_jogador": "211279",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2011-08-07",
+"m": "Hangzhou Greentown",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175169",
+"lances": [
+{
+"lado": "home",
+"jogador": "Luís Ramírez",
+"tm_jogador": "77771",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2011-10-02",
+"m": "Tianjin Teda",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 2,
+"tm_id": "1175170",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yovanny Arrechea",
+"tm_jogador": "55140",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dorielton",
+"tm_jogador": "74794",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Marko Zoric",
+"tm_jogador": "48204",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2011-08-12",
+"m": "Liaoning FC",
+"v": "Guangzhou Evergrande",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175171",
+"lances": [
+{
+"lado": "home",
+"jogador": "You-jin Kim",
+"tm_jogador": "141107",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2011-08-13",
+"m": "Changchun Yatai",
+"v": "Shaanxi Chanba",
+"gm": 3,
+"gv": 0,
+"tm_id": "1175172",
+"lances": [
+{
+"lado": "home",
+"jogador": "Modeste M'Bami",
+"tm_jogador": "6631",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Modeste M'Bami",
+"tm_jogador": "6631",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yovanny Arrechea",
+"tm_jogador": "55140",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2011-08-13",
+"m": "Chengdu Blades",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175173",
+"lances": [
+{
+"lado": "home",
+"jogador": "John Hutchinson",
+"tm_jogador": "43119",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Luciano Olguín",
+"tm_jogador": "33199",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2011-08-13",
+"m": "Shandong Luneng Taishan",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 2,
+"gv": 0,
+"tm_id": "1175174",
+"lances": [
+{
+"lado": "home",
+"jogador": "Obina",
+"tm_jogador": "53076",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Roda Antar",
+"tm_jogador": "1369",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2011-08-13",
+"m": "Dalian Shide",
+"v": "Qingdao Jonoon",
+"gm": 3,
+"gv": 2,
+"tm_id": "1175175",
+"lances": [
+{
+"lado": "away",
+"jogador": "Aziz Ibragimov",
+"tm_jogador": "63610",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Long Zheng",
+"tm_jogador": "133815",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Martin Kamburov",
+"tm_jogador": "27808",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "James Chamanga",
+"tm_jogador": "66331",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Martin Kamburov",
+"tm_jogador": "27808",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2011-08-13",
+"m": "Beijing Guoan",
+"v": "Nanchang Bayi Hengyuan",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175176",
+"lances": [
+{
+"lado": "home",
+"jogador": "Changqing Wang",
+"tm_jogador": "147820",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2011-08-13",
+"m": "Shenzhen Ruby",
+"v": "Hangzhou Greentown",
+"gm": 0,
+"gv": 0,
+"tm_id": "1175177",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2011-08-13",
+"m": "Henan Jianye",
+"v": "Jiangsu Sainty",
+"gm": 0,
+"gv": 0,
+"tm_id": "1175178",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2011-08-17",
+"m": "Shaanxi Chanba",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175033",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hai Yu",
+"tm_jogador": "46827",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Marius Bilașco",
+"tm_jogador": "46505",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2011-08-17",
+"m": "Beijing Guoan",
+"v": "Chengdu Blades",
+"gm": 3,
+"gv": 1,
+"tm_id": "1175034",
+"lances": [
+{
+"lado": "home",
+"jogador": "Changqing Wang",
+"tm_jogador": "147820",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ting Zhou",
+"tm_jogador": "147839",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hongyang Li",
+"tm_jogador": "211090",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Brendon Santalab",
+"tm_jogador": "21202",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Liang Xu",
+"tm_jogador": "147825",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2011-08-17",
+"m": "Nanchang Bayi Hengyuan",
+"v": "Qingdao Jonoon",
+"gm": 0,
+"gv": 0,
+"tm_id": "1175035",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2011-08-17",
+"m": "Dalian Shide",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175036",
+"lances": [
+{
+"lado": "home",
+"jogador": "Adriano Michael Jackson",
+"tm_jogador": "147841",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "You-jin Kim",
+"tm_jogador": "141107",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2011-08-17",
+"m": "Hangzhou Greentown",
+"v": "Henan Jianye",
+"gm": 1,
+"gv": 2,
+"tm_id": "1175037",
+"lances": [
+{
+"lado": "away",
+"jogador": "Fabão",
+"tm_jogador": "26098",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Fabão",
+"tm_jogador": "26098",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yang Xu",
+"tm_jogador": "148185",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2011-08-17",
+"m": "Jiangsu Sainty",
+"v": "Shandong Luneng Taishan",
+"gm": 2,
+"gv": 0,
+"tm_id": "1175038",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hang Ren",
+"tm_jogador": "155203",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Aleksandar Jevtic",
+"tm_jogador": "47645",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2011-08-17",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Changchun Yatai",
+"gm": 0,
+"gv": 2,
+"tm_id": "1175039",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wenzhao Zhang",
+"tm_jogador": "147837",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Dong Wang",
+"tm_jogador": "63539",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2011-08-17",
+"m": "Guangzhou Evergrande",
+"v": "Shenzhen Ruby",
+"gm": 4,
+"gv": 1,
+"tm_id": "1175040",
+"lances": [
+{
+"lado": "away",
+"jogador": "Rony Flores",
+"tm_jogador": "125437",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Darío Conca",
+"tm_jogador": "53877",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2011-08-21",
+"m": "Changchun Yatai",
+"v": "Jiangsu Sainty",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175058",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yovanny Arrechea",
+"tm_jogador": "55140",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2011-08-21",
+"m": "Qingdao Jonoon",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175059",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wenjie Song",
+"tm_jogador": "211354",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2011-08-21",
+"m": "Chengdu Blades",
+"v": "Shaanxi Chanba",
+"gm": 1,
+"gv": 3,
+"tm_id": "1175060",
+"lances": [
+{
+"lado": "away",
+"jogador": "Houliang Wan",
+"tm_jogador": "81812",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Derek Riordan",
+"tm_jogador": "12702",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Houliang Wan",
+"tm_jogador": "81812",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Javier Estupiñán",
+"tm_jogador": "167365",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2011-08-21",
+"m": "Tianjin Teda",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175061",
+"lances": [
+{
+"lado": "away",
+"jogador": "Fei Xiong",
+"tm_jogador": "148892",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Yang Cao",
+"tm_jogador": "35227",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2011-08-21",
+"m": "Shandong Luneng Taishan",
+"v": "Hangzhou Greentown",
+"gm": 1,
+"gv": 2,
+"tm_id": "1175062",
+"lances": [
+{
+"lado": "home",
+"jogador": "Peng Han",
+"tm_jogador": "50489",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Zhiyu Xie",
+"tm_jogador": "156532",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Wei Du",
+"tm_jogador": "34190",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2011-08-21",
+"m": "Shenzhen Ruby",
+"v": "Dalian Shide",
+"gm": 4,
+"gv": 2,
+"tm_id": "1175063",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xuesheng Dong",
+"tm_jogador": "148846",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Chris Killen",
+"tm_jogador": "37766",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xuesheng Dong",
+"tm_jogador": "148846",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Adriano Michael Jackson",
+"tm_jogador": "147841",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Xuesheng Dong",
+"tm_jogador": "148846",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Adriano Michael Jackson",
+"tm_jogador": "147841",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2011-08-21",
+"m": "Henan Jianye",
+"v": "Guangzhou Evergrande",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175064",
+"lances": [
+{
+"lado": "away",
+"jogador": "Zhilin Gao",
+"tm_jogador": "211279",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Leandro Netto",
+"tm_jogador": "24888",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2011-08-21",
+"m": "Liaoning FC",
+"v": "Nanchang Bayi Hengyuan",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175065",
+"lances": [
+{
+"lado": "home",
+"jogador": "Valdo",
+"tm_jogador": "143786",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2011-09-10",
+"m": "Qingdao Jonoon",
+"v": "Chengdu Blades",
+"gm": 0,
+"gv": 0,
+"tm_id": "1175179",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2011-09-10",
+"m": "Beijing Guoan",
+"v": "Liaoning FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "1175180",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2011-09-10",
+"m": "Nanchang Bayi Hengyuan",
+"v": "Shenzhen Ruby",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175181",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jae-sung Ko",
+"tm_jogador": "134671",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Xiaoshun Geng",
+"tm_jogador": "211329",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 23,
+"data": "2011-09-10",
+"m": "Dalian Shide",
+"v": "Henan Jianye",
+"gm": 2,
+"gv": 1,
+"tm_id": "1175182",
+"lances": [
+{
+"lado": "home",
+"jogador": "Lei Quan",
+"tm_jogador": "156060",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Christopher Katongo",
+"tm_jogador": "46005",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Martin Kamburov",
+"tm_jogador": "27808",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Adriano Michael Jackson",
+"tm_jogador": "147841",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 23,
+"data": "2011-09-10",
+"m": "Hangzhou Greentown",
+"v": "Changchun Yatai",
+"gm": 2,
+"gv": 0,
+"tm_id": "1175183",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zhiyu Xie",
+"tm_jogador": "156532",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Luís Ramírez",
+"tm_jogador": "77771",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2011-09-10",
+"m": "Jiangsu Sainty",
+"v": "Tianjin Teda",
+"gm": 2,
+"gv": 2,
+"tm_id": "1175184",
+"lances": [
+{
+"lado": "home",
+"jogador": "Cristian Dănălache",
+"tm_jogador": "48830",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Marius Bilașco",
+"tm_jogador": "46505",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Cristian Dănălache",
+"tm_jogador": "48830",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Chong-gug Song",
+"tm_jogador": "4437",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2011-09-10",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Shaanxi Chanba",
+"gm": 2,
+"gv": 1,
+"tm_id": "1175185",
+"lances": [
+{
+"lado": "home",
+"jogador": "Luis Salmerón",
+"tm_jogador": "54652",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dino Djulbic",
+"tm_jogador": "48295",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Bo Qu",
+"tm_jogador": "172426",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 23,
+"data": "2011-09-10",
+"m": "Guangzhou Evergrande",
+"v": "Shandong Luneng Taishan",
+"gm": 2,
+"gv": 0,
+"tm_id": "1175186",
+"lances": [
+{
+"lado": "home",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Pingfeng Wu",
+"tm_jogador": "208086",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2011-09-17",
+"m": "Chengdu Blades",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 2,
+"gv": 0,
+"tm_id": "1175074",
+"lances": [
+{
+"lado": "home",
+"jogador": "Kai Wang",
+"tm_jogador": "155675",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Tianyi Qiu",
+"tm_jogador": "148875",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Gang Li",
+"tm_jogador": "211059",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "John Hutchinson",
+"tm_jogador": "43119",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 24,
+"data": "2011-09-17",
+"m": "Liaoning FC",
+"v": "Qingdao Jonoon",
+"gm": 0,
+"gv": 0,
+"tm_id": "1175075",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2011-09-17",
+"m": "Henan Jianye",
+"v": "Nanchang Bayi Hengyuan",
+"gm": 2,
+"gv": 0,
+"tm_id": "1175076",
+"lances": [
+{
+"lado": "home",
+"jogador": "Leandro Netto",
+"tm_jogador": "24888",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Leandro Netto",
+"tm_jogador": "24888",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2011-09-18",
+"m": "Shaanxi Chanba",
+"v": "Jiangsu Sainty",
+"gm": 0,
+"gv": 0,
+"tm_id": "1175077",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2011-09-18",
+"m": "Changchun Yatai",
+"v": "Guangzhou Evergrande",
+"gm": 2,
+"gv": 1,
+"tm_id": "1175078",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yovanny Arrechea",
+"tm_jogador": "55140",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Xiang Sun",
+"tm_jogador": "35217",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Shuai Pei",
+"tm_jogador": "211424",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2011-09-18",
+"m": "Shenzhen Ruby",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 3,
+"tm_id": "1175079",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wálter Martínez",
+"tm_jogador": "62253",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Joel Griffiths",
+"tm_jogador": "9552",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Liang Xu",
+"tm_jogador": "147825",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2011-09-18",
+"m": "Tianjin Teda",
+"v": "Hangzhou Greentown",
+"gm": 2,
+"gv": 2,
+"tm_id": "1175080",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jianqing Mao",
+"tm_jogador": "63548",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Rentian Hu",
+"tm_jogador": "185720",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Luciano Olguín",
+"tm_jogador": "33199",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Adam Griffiths",
+"tm_jogador": "20557",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 24,
+"data": "2011-09-18",
+"m": "Shandong Luneng Taishan",
+"v": "Dalian Shide",
+"gm": 0,
+"gv": 0,
+"tm_id": "1175081",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2011-09-24",
+"m": "Liaoning FC",
+"v": "Chengdu Blades",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175082",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xu Yang",
+"tm_jogador": "140382",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2011-09-24",
+"m": "Qingdao Jonoon",
+"v": "Shenzhen Ruby",
+"gm": 2,
+"gv": 0,
+"tm_id": "1175083",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jianrong Zhu",
+"tm_jogador": "211164",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Long Zheng",
+"tm_jogador": "133815",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2011-09-24",
+"m": "Beijing Guoan",
+"v": "Henan Jianye",
+"gm": 3,
+"gv": 0,
+"tm_id": "1175084",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wálter Martínez",
+"tm_jogador": "62253",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Joel Griffiths",
+"tm_jogador": "9552",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Liang Xu",
+"tm_jogador": "147825",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2011-09-24",
+"m": "Dalian Shide",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175085",
+"lances": [
+{
+"lado": "home",
+"jogador": "Martin Kamburov",
+"tm_jogador": "27808",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yovanny Arrechea",
+"tm_jogador": "55140",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2011-09-24",
+"m": "Hangzhou Greentown",
+"v": "Shaanxi Chanba",
+"gm": 0,
+"gv": 0,
+"tm_id": "1175086",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2011-09-24",
+"m": "Nanchang Bayi Hengyuan",
+"v": "Shandong Luneng Taishan",
+"gm": 2,
+"gv": 5,
+"tm_id": "1175087",
+"lances": [
+{
+"lado": "away",
+"jogador": "Zheng Lü",
+"tm_jogador": "50540",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Roda Antar",
+"tm_jogador": "1369",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Camilo",
+"tm_jogador": "74286",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Obina",
+"tm_jogador": "53076",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Obina",
+"tm_jogador": "53076",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Zheng Lü",
+"tm_jogador": "50540",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+5
+]
+},
+{
+"lado": "home",
+"jogador": "Zhipeng Jiang",
+"tm_jogador": "211125",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+5
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2011-09-24",
+"m": "Jiangsu Sainty",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 3,
+"gv": 2,
+"tm_id": "1175088",
+"lances": [
+{
+"lado": "home",
+"jogador": "Cristian Dănălache",
+"tm_jogador": "48830",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yunding Cao",
+"tm_jogador": "185084",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Aleksandar Jevtic",
+"tm_jogador": "47645",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Aleksandar Jevtic",
+"tm_jogador": "47645",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Eisner Loboa",
+"tm_jogador": "73703",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2011-09-24",
+"m": "Guangzhou Evergrande",
+"v": "Tianjin Teda",
+"gm": 4,
+"gv": 0,
+"tm_id": "1175089",
+"lances": [
+{
+"lado": "home",
+"jogador": "Darío Conca",
+"tm_jogador": "53877",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Muriqui",
+"tm_jogador": "74249",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Darío Conca",
+"tm_jogador": "53877",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2011-09-28",
+"m": "Changchun Yatai",
+"v": "Nanchang Bayi Hengyuan",
+"gm": 0,
+"gv": 2,
+"tm_id": "1175090",
+"lances": [
+{
+"lado": "away",
+"jogador": "Camilo",
+"tm_jogador": "74286",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Paulo Roberto",
+"tm_jogador": "75514",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2011-09-28",
+"m": "Shaanxi Chanba",
+"v": "Guangzhou Evergrande",
+"gm": 1,
+"gv": 4,
+"tm_id": "1175091",
+"lances": [
+{
+"lado": "home",
+"jogador": "Houliang Wan",
+"tm_jogador": "81812",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Darío Conca",
+"tm_jogador": "53877",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2011-09-28",
+"m": "Shandong Luneng Taishan",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175092",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yongpo Wang",
+"tm_jogador": "50536",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ting Zhou",
+"tm_jogador": "147839",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2011-09-28",
+"m": "Chengdu Blades",
+"v": "Jiangsu Sainty",
+"gm": 0,
+"gv": 0,
+"tm_id": "1175093",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2011-09-28",
+"m": "Tianjin Teda",
+"v": "Dalian Shide",
+"gm": 2,
+"gv": 2,
+"tm_id": "1175094",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marius Bilașco",
+"tm_jogador": "46505",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Rentian Hu",
+"tm_jogador": "185720",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Adriano Michael Jackson",
+"tm_jogador": "147841",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Martin Kamburov",
+"tm_jogador": "27808",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2011-09-28",
+"m": "Shenzhen Ruby",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "1175095",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hanchao Yu",
+"tm_jogador": "45308",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yehya Ablikim",
+"tm_jogador": "211419",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2011-09-28",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Hangzhou Greentown",
+"gm": 3,
+"gv": 2,
+"tm_id": "1175096",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jiajun Jiang",
+"tm_jogador": "148859",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xi Wu",
+"tm_jogador": "148891",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jianqing Mao",
+"tm_jogador": "63548",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Luís Ramírez",
+"tm_jogador": "77771",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Jiashu Tang",
+"tm_jogador": "156518",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Luis Salmerón",
+"tm_jogador": "54652",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2011-09-28",
+"m": "Henan Jianye",
+"v": "Qingdao Jonoon",
+"gm": 4,
+"gv": 1,
+"tm_id": "1175097",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xiyang Huang",
+"tm_jogador": "155660",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Leandro Netto",
+"tm_jogador": "24888",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yang Xu",
+"tm_jogador": "148185",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zhi Xiao",
+"tm_jogador": "148184",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Long Zheng",
+"tm_jogador": "133815",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2011-10-15",
+"m": "Liaoning FC",
+"v": "Henan Jianye",
+"gm": 2,
+"gv": 0,
+"tm_id": "1175098",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hanchao Yu",
+"tm_jogador": "45308",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hanchao Yu",
+"tm_jogador": "45308",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2011-10-15",
+"m": "Qingdao Jonoon",
+"v": "Shandong Luneng Taishan",
+"gm": 2,
+"gv": 0,
+"tm_id": "1175099",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jianrong Zhu",
+"tm_jogador": "211164",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Wenjie Song",
+"tm_jogador": "211354",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2011-10-15",
+"m": "Dalian Shide",
+"v": "Shaanxi Chanba",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175100",
+"lances": [
+{
+"lado": "home",
+"jogador": "Martin Kamburov",
+"tm_jogador": "27808",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2011-10-15",
+"m": "Beijing Guoan",
+"v": "Changchun Yatai",
+"gm": 4,
+"gv": 1,
+"tm_id": "1175101",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xiaolong Wang",
+"tm_jogador": "50534",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Dorielton",
+"tm_jogador": "74794",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Xiaolong Wang",
+"tm_jogador": "50534",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Joel Griffiths",
+"tm_jogador": "9552",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Wanpeng Wang",
+"tm_jogador": "63518",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Pengxiang Jiang",
+"tm_jogador": "147785",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2011-10-15",
+"m": "Nanchang Bayi Hengyuan",
+"v": "Tianjin Teda",
+"gm": 0,
+"gv": 0,
+"tm_id": "1175102",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2011-10-16",
+"m": "Shenzhen Ruby",
+"v": "Chengdu Blades",
+"gm": 2,
+"gv": 2,
+"tm_id": "1175103",
+"lances": [
+{
+"lado": "away",
+"jogador": "Brendon Santalab",
+"tm_jogador": "21202",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jonas Salley",
+"tm_jogador": "43185",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Xinli Peng",
+"tm_jogador": "211062",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Chris Killen",
+"tm_jogador": "37766",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Chris Killen",
+"tm_jogador": "37766",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2011-10-16",
+"m": "Hangzhou Greentown",
+"v": "Jiangsu Sainty",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175104",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bo Jiang",
+"tm_jogador": "156504",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yun Zhou",
+"tm_jogador": "156877",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 27,
+"data": "2011-10-16",
+"m": "Guangzhou Evergrande",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 3,
+"gv": 0,
+"tm_id": "1175105",
+"lances": [
+{
+"lado": "home",
+"jogador": "Darío Conca",
+"tm_jogador": "53877",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Muriqui",
+"tm_jogador": "74249",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Muriqui",
+"tm_jogador": "74249",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Lin Dai",
+"tm_jogador": "148842",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 28,
+"data": "2011-10-22",
+"m": "Chengdu Blades",
+"v": "Hangzhou Greentown",
+"gm": 2,
+"gv": 0,
+"tm_id": "1175106",
+"lances": [
+{
+"lado": "home",
+"jogador": "Peipei Fan",
+"tm_jogador": "211275",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jianbin Li",
+"tm_jogador": "173251",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2011-10-22",
+"m": "Jiangsu Sainty",
+"v": "Guangzhou Evergrande",
+"gm": 5,
+"gv": 2,
+"tm_id": "1175107",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aleksandar Jevtic",
+"tm_jogador": "47645",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ke Sun",
+"tm_jogador": "156851",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cristian Dănălache",
+"tm_jogador": "48830",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Zhi Zheng",
+"tm_jogador": "21556",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Cristian Dănălache",
+"tm_jogador": "48830",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Muriqui",
+"tm_jogador": "74249",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Muriqui",
+"tm_jogador": "74249",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Paolo de la Haza",
+"tm_jogador": "58533",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+2
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2011-10-22",
+"m": "Changchun Yatai",
+"v": "Qingdao Jonoon",
+"gm": 0,
+"gv": 2,
+"tm_id": "1175108",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jian Liu",
+"tm_jogador": "63546",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Nei",
+"tm_jogador": "24879",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2011-10-22",
+"m": "Tianjin Teda",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 1,
+"tm_id": "1175109",
+"lances": [
+{
+"lado": "away",
+"jogador": "Joel Griffiths",
+"tm_jogador": "9552",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2011-10-22",
+"m": "Shandong Luneng Taishan",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "1175110",
+"lances": [
+{
+"lado": "home",
+"jogador": "Junmin Hao",
+"tm_jogador": "63549",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hanchao Yu",
+"tm_jogador": "45308",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Fabiano Medina",
+"tm_jogador": "58452",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2011-10-22",
+"m": "Henan Jianye",
+"v": "Shenzhen Ruby",
+"gm": 0,
+"gv": 0,
+"tm_id": "1175111",
+"lances": []
+},
+{
+"rodada": 28,
+"data": "2011-10-23",
+"m": "Shaanxi Chanba",
+"v": "Nanchang Bayi Hengyuan",
+"gm": 1,
+"gv": 3,
+"tm_id": "1175112",
+"lances": [
+{
+"lado": "away",
+"jogador": "Chen Yang",
+"tm_jogador": "211132",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Chenglin Zhang",
+"tm_jogador": "155236",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Johnny",
+"tm_jogador": "87156",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Zheng Lang",
+"tm_jogador": "143792",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2011-10-23",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Dalian Shide",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175113",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xi Wu",
+"tm_jogador": "148891",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2011-10-29",
+"m": "Henan Jianye",
+"v": "Chengdu Blades",
+"gm": 2,
+"gv": 3,
+"tm_id": "1175114",
+"lances": [
+{
+"lado": "away",
+"jogador": "Javier Estupiñán",
+"tm_jogador": "167365",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Kai Wang",
+"tm_jogador": "155675",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Zhi Xiao",
+"tm_jogador": "148184",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Christopher Katongo",
+"tm_jogador": "46005",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "John Hutchinson",
+"tm_jogador": "43119",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2011-10-29",
+"m": "Shenzhen Ruby",
+"v": "Shandong Luneng Taishan",
+"gm": 2,
+"gv": 3,
+"tm_id": "1175115",
+"lances": [
+{
+"lado": "home",
+"jogador": "Fengtao Huang",
+"tm_jogador": "211098",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Obina",
+"tm_jogador": "53076",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Peng Han",
+"tm_jogador": "50489",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Chris Killen",
+"tm_jogador": "37766",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Roda Antar",
+"tm_jogador": "1369",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2011-10-29",
+"m": "Liaoning FC",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175116",
+"lances": [
+{
+"lado": "home",
+"jogador": "Valdo",
+"tm_jogador": "143786",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yovanny Arrechea",
+"tm_jogador": "55140",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 29,
+"data": "2011-10-29",
+"m": "Qingdao Jonoon",
+"v": "Tianjin Teda",
+"gm": 3,
+"gv": 0,
+"tm_id": "1175117",
+"lances": [
+{
+"lado": "home",
+"jogador": "Long Zheng",
+"tm_jogador": "133815",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Long Zheng",
+"tm_jogador": "133815",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jianrong Zhu",
+"tm_jogador": "211164",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2011-10-29",
+"m": "Beijing Guoan",
+"v": "Shaanxi Chanba",
+"gm": 2,
+"gv": 3,
+"tm_id": "1175118",
+"lances": [
+{
+"lado": "away",
+"jogador": "Bo Qu",
+"tm_jogador": "172426",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Xiaolong Wang",
+"tm_jogador": "50534",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Bo Qu",
+"tm_jogador": "172426",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Wálter Martínez",
+"tm_jogador": "62253",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Dino Djulbic",
+"tm_jogador": "48295",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2011-10-29",
+"m": "Nanchang Bayi Hengyuan",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 0,
+"gv": 0,
+"tm_id": "1175119",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2011-10-29",
+"m": "Dalian Shide",
+"v": "Jiangsu Sainty",
+"gm": 0,
+"gv": 3,
+"tm_id": "1175120",
+"lances": [
+{
+"lado": "away",
+"jogador": "Cristian Dănălache",
+"tm_jogador": "48830",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Cristian Dănălache",
+"tm_jogador": "48830",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Bofei Lu",
+"tm_jogador": "63534",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 29,
+"data": "2011-10-29",
+"m": "Guangzhou Evergrande",
+"v": "Hangzhou Greentown",
+"gm": 3,
+"gv": 0,
+"tm_id": "1175121",
+"lances": [
+{
+"lado": "home",
+"jogador": "Muriqui",
+"tm_jogador": "74249",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ning Jiang",
+"tm_jogador": "81820",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Muriqui",
+"tm_jogador": "74249",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2011-11-02",
+"m": "Chengdu Blades",
+"v": "Guangzhou Evergrande",
+"gm": 2,
+"gv": 2,
+"tm_id": "1175122",
+"lances": [
+{
+"lado": "home",
+"jogador": "Kai Wang",
+"tm_jogador": "155675",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Zhilin Gao",
+"tm_jogador": "211279",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Xinli Peng",
+"tm_jogador": "211062",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Linpeng Zhang",
+"tm_jogador": "140437",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2011-11-02",
+"m": "Jiangsu Sainty",
+"v": "Nanchang Bayi Hengyuan",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175125",
+"lances": [
+{
+"lado": "home",
+"jogador": "Aleksandar Jevtic",
+"tm_jogador": "47645",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2011-11-02",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175126",
+"lances": [
+{
+"lado": "home",
+"jogador": "Kun Jiang",
+"tm_jogador": "148860",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2011-11-02",
+"m": "Shaanxi Chanba",
+"v": "Qingdao Jonoon",
+"gm": 2,
+"gv": 2,
+"tm_id": "1175127",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jianrong Zhu",
+"tm_jogador": "211164",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Fabio Firmani",
+"tm_jogador": "22083",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Aziz Ibragimov",
+"tm_jogador": "63610",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Jie Chen",
+"tm_jogador": "201784",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2011-11-02",
+"m": "Tianjin Teda",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 3,
+"tm_id": "1175128",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hanchao Yu",
+"tm_jogador": "45308",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jie Ding",
+"tm_jogador": "211007",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Xu Yang",
+"tm_jogador": "140382",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Rentian Hu",
+"tm_jogador": "185720",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2011-11-02",
+"m": "Changchun Yatai",
+"v": "Shenzhen Ruby",
+"gm": 2,
+"gv": 1,
+"tm_id": "1175129",
+"lances": [
+{
+"lado": "away",
+"jogador": "Chris Killen",
+"tm_jogador": "37766",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Modeste M'Bami",
+"tm_jogador": "6631",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wenzhao Zhang",
+"tm_jogador": "147837",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2011-11-02",
+"m": "Hangzhou Greentown",
+"v": "Dalian Shide",
+"gm": 0,
+"gv": 0,
+"tm_id": "1175130",
+"lances": []
+},
+{
+"rodada": 30,
+"data": "2011-11-02",
+"m": "Shandong Luneng Taishan",
+"v": "Henan Jianye",
+"gm": 1,
+"gv": 0,
+"tm_id": "1175131",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zheng Lü",
+"tm_jogador": "50540",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+}
+]

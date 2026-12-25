@@ -17,7 +17,8 @@
   (queda que a tabela final não marca), READMITIDO (caiu em campo e ficou na liga: sem a marca, com a nota; D-18 d),
   SAIDA (saiu da liga sem ser pelo rebaixamento), CASSADO (resultados cassados pela CFA em 2013; D-157 A),
   CIDADE_EPOCA (cidade de cada época; D-29 a 1), ORDEM_CORRIGE (empatados fora da ordem do confronto direto).
-- ARTILHEIROS: a lista publicada no lugar da soma dos gols com autor, onde duas fontes se conferem (D-75 A);
+- ARTILHEIROS: a lista publicada no lugar da soma dos gols com autor, onde duas fontes se conferem (D-75 A; 2023 e 2026
+  com a nota da pendência de fonte de 25/12/2026);
   NOME_JOGADOR: duas grafias do mesmo jogador nos autores da RSSSF.
 """
 from __future__ import annotations
@@ -163,6 +164,13 @@ for _m, _v, _rod, _nd in (("Wuhan Optics Valley", "Shandong Taishan", 13, "1999-
     JOGO_CORRIGE[("1999", None, _m, _v)] = {
         "data": _nd, "motivo": f"o ogol não tem a data; o transfermarkt ({_TM.format(1998)}) dá {_nd[8:]}/{_nd[5:7]}/1999, "
                                f"e a RSSSF (china99) dá a rodada {_rod} na mesma data (CHN1-014)"}
+# pendência de fonte de 25/12/2026: o "Chongqing 0-1 Shandong" da rodada 13 da RSSSF é o Wuhan 0-1 Shandong (nome trocado);
+# a 3ª fonte, as rodadas do transfermarkt (spieltag CSL 1998, rodadas 13 e 20), dá Wuhan Hongtao 0-1 Shandong em 04/07 e
+# Vanguard Huandao (Chongqing) 0-0 Shandong em 29/08, como o ogol e a rodada 20 da RSSSF
+JOGO_CORRIGE[("1999", None, "Chongqing Liangjiang Athletic", "Shandong Taishan")]["motivo"] += (
+    "; o placar fica 0-0 (ogol, RSSSF rodada 20 e transfermarkt, rodada 20: Vanguard Huandao 0:0 Shandong Luneng); o "
+    "Chongqing 0-1 Shandong da rodada 13 da RSSSF é o Wuhan 0-1 Shandong (o transfermarkt dá Wuhan Hongtao 0:1 Shandong "
+    "em 04/07/1999)")
 
 NOTA_RSSSF = {
     # revisão de 16/12/2026 (CHN1-010): o revisor sugeriu trocar o mando deste jogo (o par fica com o mesmo mandante duas
@@ -324,7 +332,9 @@ ARTILHEIROS = {
              "gols com autor da RSSSF dá 15"),
     "2002": ([("Li Jinyu", "Liaoning Whowin", 16)],
              "Wikipédia en 2002 Chinese Jia-A League e Wikipédia zh 2002年中国足球甲级A组联赛 (金靴奖: 李金羽 16); a en dá também "
-             "o Tiago (Shenzhen) com 16, e a zh dá 11 a ele: sem duas fontes, o Tiago fica fora (D-75)"),
+             "o Tiago (Shenzhen) com 16, mas a zh dá 11 a ele, e os autores da RSSSF (china02) também dão 11 (10 nos "
+             "jogos lidos e 1 no Shanghai Shenhua 1-5 Shenzhen de 18/07): com duas fontes, o Tiago tem 11 e fica fora "
+             "(pendência de fonte de 25/12/2026; D-75)"),
     "2005": ([("Jelic", "Beijing Guoan", 21)],
              "RSSSF china05 (\"Topscorers: 21 Branko Jelic\") e Wikipédia en 2005 Chinese Super League (21); a soma dos gols "
              "com autor dá 20"),
@@ -333,6 +343,17 @@ ARTILHEIROS = {
              "en 2009 Chinese Super League (17); o Barcos marcou pelos dois clubes, 3 pelo Shanghai Shenhua e 14 pelo "
              "Shenzhen (Wikipédia en e zh: \"Shanghai Shenhua & Shenzhen\")"),
 }
+# pendência de fonte de 25/12/2026: com os autores do transfermarkt, a soma dá o artilheiro de 2011 a 2026 (menos 2020);
+# confere com a caixa da Wikipédia en em todos, menos nestes dois, que ficam com a nota
+ARTILHEIROS.update({
+    "2023": ([("Léo Souza", "Changchun Yatai", 19)],
+             "soma dos gols com autor do transfermarkt (19: 10 pelo Changchun Yatai e 9 pelo Zhejiang FC) e Wikipédia en "
+             "2023 Chinese Super League (Leonardo, 19, \"Changchun Yatai / Zhejiang\"): o mesmo jogador, que mudou de "
+             "clube no meio da temporada; o clube é o dos 10 gols"),
+    "2026": ([("Oscar Taty Maritu", "Yunnan Yukun", 23)],
+             "soma dos gols com autor do transfermarkt (23) e Wikipédia zh 2026年中国足球超级联赛 (league topscorer: "
+             "奥斯卡·马里图, 23球, 云南玉昆); a caixa da Wikipédia en dá 20 (desatualizada)"),
+})
 NOME_JOGADOR = {   # (temporada, clube, nome nos autores da RSSSF) -> nome único (CHN1-012)
     ("2002", "Shenzhen FC", "Tiago Jorge Honorio"): "Tiago",
 }

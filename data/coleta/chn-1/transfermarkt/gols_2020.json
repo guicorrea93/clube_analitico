@@ -1,0 +1,5380 @@
+[
+{
+"rodada": 1,
+"data": "2020-07-25",
+"m": "Guangzhou Evergrande Taobao",
+"v": "Shanghai Greenland Shenhua",
+"gm": 2,
+"gv": 0,
+"tm_id": "3396448",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shihao Wei",
+"tm_jogador": "267556",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Shihao Wei",
+"tm_jogador": "267556",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2020-07-25",
+"m": "Wuhan Zall",
+"v": "Qingdao Huanghai",
+"gm": 2,
+"gv": 0,
+"tm_id": "3396452",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yun Liu",
+"tm_jogador": "317136",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yun Liu",
+"tm_jogador": "317136",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2020-07-26",
+"m": "Dalian Professional",
+"v": "Shandong Luneng Taishan",
+"gm": 2,
+"gv": 3,
+"tm_id": "3396449",
+"lances": [
+{
+"lado": "home",
+"jogador": "Salomón Rondón",
+"tm_jogador": "80197",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Marouane Fellaini",
+"tm_jogador": "39679",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Marouane Fellaini",
+"tm_jogador": "39679",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Marouane Fellaini",
+"tm_jogador": "39679",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Marcus Danielson",
+"tm_jogador": "48249",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2020-07-26",
+"m": "Shenzhen FC",
+"v": "Guangzhou R&F",
+"gm": 3,
+"gv": 0,
+"tm_id": "3396450",
+"lances": [
+{
+"lado": "home",
+"jogador": "Songyi Li",
+"tm_jogador": "229719",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hárold Preciado",
+"tm_jogador": "362668",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2020-07-26",
+"m": "Hebei China Fortune",
+"v": "Shijiazhuang Ever Bright",
+"gm": 2,
+"gv": 2,
+"tm_id": "3396453",
+"lances": [
+{
+"lado": "home",
+"jogador": "Haifeng Ding",
+"tm_jogador": "150014",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Peng Wang",
+"tm_jogador": "287567",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Xuesheng Dong",
+"tm_jogador": "148846",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Matheus",
+"tm_jogador": "35245",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2020-07-26",
+"m": "Henan Jianye",
+"v": "Jiangsu Suning",
+"gm": 3,
+"gv": 4,
+"tm_id": "3396451",
+"lances": [
+{
+"lado": "home",
+"jogador": "Henrique Dourado",
+"tm_jogador": "270959",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Henrique Dourado",
+"tm_jogador": "270959",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Pengfei Xie",
+"tm_jogador": "218247",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Éder",
+"tm_jogador": "37418",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Ivan Santini",
+"tm_jogador": "45832",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Xi Wu",
+"tm_jogador": "148891",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Zhao Ke",
+"tm_jogador": "250207",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+4
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2020-07-26",
+"m": "Chongqing Dangdai Lifan",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 2,
+"tm_id": "3396454",
+"lances": [
+{
+"lado": "away",
+"jogador": "Fan Yang",
+"tm_jogador": "425206",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Lei Li",
+"tm_jogador": "211060",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Cheng Piao",
+"tm_jogador": "211254",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Shuai Yang",
+"tm_jogador": "316458",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2020-07-27",
+"m": "Tianjin Teda",
+"v": "Shanghai SIPG",
+"gm": 1,
+"gv": 3,
+"tm_id": "3396455",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hao Rong",
+"tm_jogador": "133813",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ricardo Lopes",
+"tm_jogador": "375226",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Shenchao Wang",
+"tm_jogador": "236672",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Ricardo Lopes",
+"tm_jogador": "375226",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2020-07-30",
+"m": "Shanghai Greenland Shenhua",
+"v": "Shenzhen FC",
+"gm": 3,
+"gv": 2,
+"tm_id": "3396456",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mingjian Zhao",
+"tm_jogador": "156073",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Baojie Zhu",
+"tm_jogador": "211068",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "John Mary",
+"tm_jogador": "354214",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Shin-wook Kim",
+"tm_jogador": "152689",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "John Mary",
+"tm_jogador": "354214",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Penalty goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2020-07-30",
+"m": "Guangzhou R&F",
+"v": "Guangzhou Evergrande Taobao",
+"gm": 0,
+"gv": 5,
+"tm_id": "3396457",
+"lances": [
+{
+"lado": "away",
+"jogador": "Paulinho",
+"tm_jogador": "57229",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Shihao Wei",
+"tm_jogador": "267556",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Zhunyi Gao",
+"tm_jogador": "279521",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Talisca",
+"tm_jogador": "258626",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Elkeson",
+"tm_jogador": "103588",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+0,
+5
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2020-07-31",
+"m": "Jiangsu Suning",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 0,
+"tm_id": "3396458",
+"lances": [
+{
+"lado": "away",
+"jogador": "Tamás Kádár",
+"tm_jogador": "64313",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 2,
+"data": "2020-07-31",
+"m": "Dalian Professional",
+"v": "Henan Jianye",
+"gm": 1,
+"gv": 1,
+"tm_id": "3396459",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sam Larsson",
+"tm_jogador": "159668",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marcus Danielson",
+"tm_jogador": "48249",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Henrique Dourado",
+"tm_jogador": "270959",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2020-08-01",
+"m": "Beijing Guoan",
+"v": "Wuhan Zall",
+"gm": 1,
+"gv": 0,
+"tm_id": "3396460",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jonathan Viera",
+"tm_jogador": "153238",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2020-08-01",
+"m": "Shijiazhuang Ever Bright",
+"v": "Qingdao Huanghai",
+"gm": 2,
+"gv": 2,
+"tm_id": "3396461",
+"lances": [
+{
+"lado": "home",
+"jogador": "Oscar Taty Maritu",
+"tm_jogador": "596689",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Romain Alessandrini",
+"tm_jogador": "98334",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Stoppila Sunzu",
+"tm_jogador": "82324",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Romain Alessandrini",
+"tm_jogador": "98334",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2020-08-02",
+"m": "Shanghai SIPG",
+"v": "Hebei China Fortune",
+"gm": 4,
+"gv": 0,
+"tm_id": "3396462",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marko Arnautovic",
+"tm_jogador": "41384",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marko Arnautovic",
+"tm_jogador": "41384",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ricardo Lopes",
+"tm_jogador": "375226",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ricardo Lopes",
+"tm_jogador": "375226",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2020-08-02",
+"m": "Chongqing Dangdai Lifan",
+"v": "Tianjin Teda",
+"gm": 2,
+"gv": 2,
+"tm_id": "3396463",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mincheng Yuan",
+"tm_jogador": "365550",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jin Feng",
+"tm_jogador": "269399",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Honglüe Zhao",
+"tm_jogador": "156072",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Honglin Dong",
+"tm_jogador": "316136",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mincheng Yuan",
+"tm_jogador": "365550",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Hao Rong",
+"tm_jogador": "133813",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2020-08-04",
+"m": "Shenzhen FC",
+"v": "Guangzhou Evergrande Taobao",
+"gm": 1,
+"gv": 3,
+"tm_id": "3396464",
+"lances": [
+{
+"lado": "away",
+"jogador": "Shihao Wei",
+"tm_jogador": "267556",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Linpeng Zhang",
+"tm_jogador": "140437",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "John Mary",
+"tm_jogador": "354214",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Paulinho",
+"tm_jogador": "57229",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2020-08-04",
+"m": "Jiangsu Suning",
+"v": "Dalian Professional",
+"gm": 2,
+"gv": 1,
+"tm_id": "3396465",
+"lances": [
+{
+"lado": "home",
+"jogador": "Alex Teixeira ",
+"tm_jogador": "66515",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Salomón Rondón",
+"tm_jogador": "80197",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Éder",
+"tm_jogador": "37418",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2020-08-05",
+"m": "Shandong Luneng Taishan",
+"v": "Shanghai Greenland Shenhua",
+"gm": 0,
+"gv": 1,
+"tm_id": "3396466",
+"lances": [
+{
+"lado": "away",
+"jogador": "Shin-wook Kim",
+"tm_jogador": "152689",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2020-08-05",
+"m": "Henan Jianye",
+"v": "Guangzhou R&F",
+"gm": 1,
+"gv": 1,
+"tm_id": "3396467",
+"lances": [
+{
+"lado": "home",
+"jogador": "Boxuan Feng",
+"tm_jogador": "412962",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Eran Zahavi",
+"tm_jogador": "85093",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2020-08-06",
+"m": "Tianjin Teda",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 3,
+"tm_id": "3396468",
+"lances": [
+{
+"lado": "away",
+"jogador": "Alan",
+"tm_jogador": "73460",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hao Rong",
+"tm_jogador": "133813",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Xizhe Zhang",
+"tm_jogador": "150163",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Dabao Yu",
+"tm_jogador": "58386",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2020-08-06",
+"m": "Qingdao Huanghai",
+"v": "Shanghai SIPG",
+"gm": 1,
+"gv": 1,
+"tm_id": "3396469",
+"lances": [
+{
+"lado": "away",
+"jogador": "Zhen Wei",
+"tm_jogador": "424939",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Dong Wang",
+"tm_jogador": "63539",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Oscar",
+"tm_jogador": "85314",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2020-08-07",
+"m": "Wuhan Zall",
+"v": "Shijiazhuang Ever Bright",
+"gm": 2,
+"gv": 1,
+"tm_id": "3396470",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jean Evrard Kouassi",
+"tm_jogador": "178322",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jean Evrard Kouassi",
+"tm_jogador": "178322",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Muriqui",
+"tm_jogador": "74249",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "2020-08-07",
+"m": "Hebei China Fortune",
+"v": "Chongqing Dangdai Lifan",
+"gm": 2,
+"gv": 2,
+"tm_id": "3396471",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ricardo Goulart",
+"tm_jogador": "106076",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Alan Kardec",
+"tm_jogador": "53922",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Alan Kardec",
+"tm_jogador": "53922",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2020-08-09",
+"m": "Guangzhou Evergrande Taobao",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 1,
+"tm_id": "3396472",
+"lances": [
+{
+"lado": "away",
+"jogador": "Tianyu Guo",
+"tm_jogador": "424769",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2020-08-09",
+"m": "Guangzhou R&F",
+"v": "Jiangsu Suning",
+"gm": 0,
+"gv": 2,
+"tm_id": "3396473",
+"lances": [
+{
+"lado": "away",
+"jogador": "Alex Teixeira ",
+"tm_jogador": "66515",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Alex Teixeira ",
+"tm_jogador": "66515",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Eran Zahavi",
+"tm_jogador": "85093",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 4,
+"data": "2020-08-10",
+"m": "Shanghai Greenland Shenhua",
+"v": "Dalian Professional",
+"gm": 2,
+"gv": 2,
+"tm_id": "3396474",
+"lances": [
+{
+"lado": "home",
+"jogador": "Shin-wook Kim",
+"tm_jogador": "152689",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Salomón Rondón",
+"tm_jogador": "80197",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Alexander N'Doumbou",
+"tm_jogador": "127144",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Salomón Rondón",
+"tm_jogador": "80197",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Penalty goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2020-08-10",
+"m": "Shenzhen FC",
+"v": "Henan Jianye",
+"gm": 1,
+"gv": 2,
+"tm_id": "3396475",
+"lances": [
+{
+"lado": "home",
+"jogador": "John Mary",
+"tm_jogador": "354214",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yuan Zhang",
+"tm_jogador": "439768",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Zhipeng Jiang",
+"tm_jogador": "211125",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Fernando Karanga",
+"tm_jogador": "118654",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2020-08-11",
+"m": "Shijiazhuang Ever Bright",
+"v": "Tianjin Teda",
+"gm": 3,
+"gv": 0,
+"tm_id": "3396476",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jiyu Zhong",
+"tm_jogador": "287570",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Honglüe Zhao",
+"tm_jogador": "156072",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Yifeng Zang",
+"tm_jogador": "224622",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Muriqui",
+"tm_jogador": "74249",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2020-08-11",
+"m": "Chongqing Dangdai Lifan",
+"v": "Qingdao Huanghai",
+"gm": 0,
+"gv": 0,
+"tm_id": "3396477",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wei Wang",
+"tm_jogador": "252106",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 4,
+"data": "2020-08-12",
+"m": "Shanghai SIPG",
+"v": "Wuhan Zall",
+"gm": 2,
+"gv": 1,
+"tm_id": "3396478",
+"lances": [
+{
+"lado": "away",
+"jogador": "Chenglin Zhang",
+"tm_jogador": "155236",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marko Arnautovic",
+"tm_jogador": "41384",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Oscar",
+"tm_jogador": "85314",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2020-08-12",
+"m": "Beijing Guoan",
+"v": "Hebei China Fortune",
+"gm": 3,
+"gv": 1,
+"tm_id": "3396479",
+"lances": [
+{
+"lado": "home",
+"jogador": "Taiyan Jin",
+"tm_jogador": "211012",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Xuesheng Dong",
+"tm_jogador": "148846",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "John Hou Saeter",
+"tm_jogador": "323446",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2020-08-14",
+"m": "Henan Jianye",
+"v": "Guangzhou Evergrande Taobao",
+"gm": 1,
+"gv": 3,
+"tm_id": "3396493",
+"lances": [
+{
+"lado": "away",
+"jogador": "Paulinho",
+"tm_jogador": "57229",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Shihao Wei",
+"tm_jogador": "267556",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Shihao Wei",
+"tm_jogador": "267556",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Shihao Wei",
+"tm_jogador": "267556",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Fernando Karanga",
+"tm_jogador": "118654",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2020-08-14",
+"m": "Jiangsu Suning",
+"v": "Shanghai Greenland Shenhua",
+"gm": 0,
+"gv": 1,
+"tm_id": "3396494",
+"lances": [
+{
+"lado": "away",
+"jogador": "Giovanni Moreno",
+"tm_jogador": "74661",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2020-08-15",
+"m": "Shandong Luneng Taishan",
+"v": "Shenzhen FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3396495",
+"lances": [
+{
+"lado": "home",
+"jogador": "Graziano Pellè",
+"tm_jogador": "29594",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Binbin Liu",
+"tm_jogador": "218268",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2020-08-16",
+"m": "Dalian Professional",
+"v": "Guangzhou R&F",
+"gm": 0,
+"gv": 1,
+"tm_id": "3396496",
+"lances": [
+{
+"lado": "away",
+"jogador": "Eran Zahavi",
+"tm_jogador": "85093",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2020-08-16",
+"m": "Qingdao Huanghai",
+"v": "Beijing Guoan",
+"gm": 3,
+"gv": 3,
+"tm_id": "3396497",
+"lances": [
+{
+"lado": "away",
+"jogador": "Cédric Bakambu",
+"tm_jogador": "127048",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Alan",
+"tm_jogador": "73460",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "John Hou Saeter",
+"tm_jogador": "323446",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Romain Alessandrini",
+"tm_jogador": "98334",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Jianrong Zhu",
+"tm_jogador": "211164",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Romain Alessandrini",
+"tm_jogador": "98334",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+3
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2020-08-16",
+"m": "Shanghai SIPG",
+"v": "Shijiazhuang Ever Bright",
+"gm": 1,
+"gv": 1,
+"tm_id": "3396498",
+"lances": [
+{
+"lado": "away",
+"jogador": "Yifeng Zang",
+"tm_jogador": "224622",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hulk",
+"tm_jogador": "80562",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2020-08-17",
+"m": "Wuhan Zall",
+"v": "Chongqing Dangdai Lifan",
+"gm": 2,
+"gv": 0,
+"tm_id": "3396499",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jinghang Hu",
+"tm_jogador": "316465",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Léo Baptistão",
+"tm_jogador": "221899",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2020-08-17",
+"m": "Hebei China Fortune",
+"v": "Tianjin Teda",
+"gm": 2,
+"gv": 0,
+"tm_id": "3396500",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ricardo Goulart",
+"tm_jogador": "106076",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2020-08-19",
+"m": "Shandong Luneng Taishan",
+"v": "Henan Jianye",
+"gm": 2,
+"gv": 1,
+"tm_id": "3396501",
+"lances": [
+{
+"lado": "home",
+"jogador": "Moisés",
+"tm_jogador": "128822",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Henrique Dourado",
+"tm_jogador": "270959",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Graziano Pellè",
+"tm_jogador": "29594",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Marouane Fellaini",
+"tm_jogador": "39679",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2020-08-19",
+"m": "Shanghai Greenland Shenhua",
+"v": "Guangzhou R&F",
+"gm": 2,
+"gv": 3,
+"tm_id": "3396502",
+"lances": [
+{
+"lado": "away",
+"jogador": "Eran Zahavi",
+"tm_jogador": "85093",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Eran Zahavi",
+"tm_jogador": "85093",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Dia Saba",
+"tm_jogador": "193928",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Xinli Peng",
+"tm_jogador": "211062",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Giovanni Moreno",
+"tm_jogador": "74661",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+3
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2020-08-20",
+"m": "Guangzhou Evergrande Taobao",
+"v": "Jiangsu Suning",
+"gm": 2,
+"gv": 1,
+"tm_id": "3396503",
+"lances": [
+{
+"lado": "home",
+"jogador": "Elkeson",
+"tm_jogador": "103588",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Linpeng Zhang",
+"tm_jogador": "140437",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Éder",
+"tm_jogador": "37418",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Paulinho",
+"tm_jogador": "57229",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2020-08-20",
+"m": "Shenzhen FC",
+"v": "Dalian Professional",
+"gm": 3,
+"gv": 2,
+"tm_id": "3396504",
+"lances": [
+{
+"lado": "home",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hárold Preciado",
+"tm_jogador": "362668",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Salomón Rondón",
+"tm_jogador": "80197",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Marek Hamsik",
+"tm_jogador": "38593",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "John Mary",
+"tm_jogador": "354214",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2020-08-21",
+"m": "Hebei China Fortune",
+"v": "Wuhan Zall",
+"gm": 3,
+"gv": 1,
+"tm_id": "3396505",
+"lances": [
+{
+"lado": "home",
+"jogador": "Mohamed Buya Turay",
+"tm_jogador": "340745",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hang Li",
+"tm_jogador": "251155",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hongbo Yin",
+"tm_jogador": "230443",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2020-08-21",
+"m": "Chongqing Dangdai Lifan",
+"v": "Shijiazhuang Ever Bright",
+"gm": 1,
+"gv": 0,
+"tm_id": "3396506",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marcelo Cirino",
+"tm_jogador": "114514",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2020-08-22",
+"m": "Tianjin Teda",
+"v": "Qingdao Huanghai",
+"gm": 0,
+"gv": 2,
+"tm_id": "3396507",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jianrong Zhu",
+"tm_jogador": "211164",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Junchen Zhou",
+"tm_jogador": "509011",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "2020-08-22",
+"m": "Beijing Guoan",
+"v": "Shanghai SIPG",
+"gm": 1,
+"gv": 2,
+"tm_id": "3396508",
+"lances": [
+{
+"lado": "home",
+"jogador": "Cédric Bakambu",
+"tm_jogador": "127048",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Shenchao Wang",
+"tm_jogador": "236672",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Oscar",
+"tm_jogador": "85314",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2020-08-24",
+"m": "Jiangsu Suning",
+"v": "Shenzhen FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "3396510",
+"lances": [
+{
+"lado": "home",
+"jogador": "Alex Teixeira ",
+"tm_jogador": "66515",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "John Mary",
+"tm_jogador": "354214",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2020-08-25",
+"m": "Guangzhou R&F",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 5,
+"tm_id": "3396511",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jingdao Jin",
+"tm_jogador": "198438",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Graziano Pellè",
+"tm_jogador": "29594",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Graziano Pellè",
+"tm_jogador": "29594",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Liuyu Duan",
+"tm_jogador": "571342",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Tianyu Guo",
+"tm_jogador": "424769",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+5
+]
+},
+{
+"lado": "home",
+"jogador": "Dia Saba",
+"tm_jogador": "193928",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+5
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2020-08-25",
+"m": "Dalian Professional",
+"v": "Guangzhou Evergrande Taobao",
+"gm": 2,
+"gv": 2,
+"tm_id": "3396512",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yaopeng Wang",
+"tm_jogador": "267554",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Sam Larsson",
+"tm_jogador": "159668",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Paulinho",
+"tm_jogador": "57229",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Fernandinho",
+"tm_jogador": "230937",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2020-08-26",
+"m": "Henan Jianye",
+"v": "Shanghai Greenland Shenhua",
+"gm": 0,
+"gv": 0,
+"tm_id": "3396509",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2020-08-26",
+"m": "Shanghai SIPG",
+"v": "Chongqing Dangdai Lifan",
+"gm": 3,
+"gv": 0,
+"tm_id": "3396513",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marko Arnautovic",
+"tm_jogador": "41384",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Shenchao Wang",
+"tm_jogador": "236672",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Oscar",
+"tm_jogador": "85314",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2020-08-26",
+"m": "Wuhan Zall",
+"v": "Tianjin Teda",
+"gm": 2,
+"gv": 1,
+"tm_id": "3396514",
+"lances": [
+{
+"lado": "away",
+"jogador": "Johnathan",
+"tm_jogador": "100122",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jean Evrard Kouassi",
+"tm_jogador": "178322",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Junjian Liao",
+"tm_jogador": "236646",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2020-08-27",
+"m": "Shijiazhuang Ever Bright",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 2,
+"tm_id": "3396515",
+"lances": [
+{
+"lado": "away",
+"jogador": "Alan",
+"tm_jogador": "73460",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Muriqui",
+"tm_jogador": "74249",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Quanbo Guo",
+"tm_jogador": "424960",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Stoppila Sunzu",
+"tm_jogador": "82324",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Cédric Bakambu",
+"tm_jogador": "127048",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2020-08-27",
+"m": "Qingdao Huanghai",
+"v": "Hebei China Fortune",
+"gm": 1,
+"gv": 2,
+"tm_id": "3396516",
+"lances": [
+{
+"lado": "away",
+"jogador": "Qiuming Wang",
+"tm_jogador": "261247",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jianrong Zhu",
+"tm_jogador": "211164",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Samir Memisevic",
+"tm_jogador": "238595",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Romain Alessandrini",
+"tm_jogador": "98334",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Chengdong Zhang",
+"tm_jogador": "138655",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 8,
+"data": "2020-08-29",
+"m": "Guangzhou R&F",
+"v": "Shenzhen FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "3396517",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wai-Tsun Dai",
+"tm_jogador": "522543",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Mousa Dembélé",
+"tm_jogador": "19368",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Yang Xu",
+"tm_jogador": "148185",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2020-08-29",
+"m": "Shandong Luneng Taishan",
+"v": "Dalian Professional",
+"gm": 0,
+"gv": 1,
+"tm_id": "3396518",
+"lances": [
+{
+"lado": "away",
+"jogador": "Liangming Lin",
+"tm_jogador": "359385",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2020-08-30",
+"m": "Jiangsu Suning",
+"v": "Henan Jianye",
+"gm": 5,
+"gv": 2,
+"tm_id": "3396519",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ivan Santini",
+"tm_jogador": "45832",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Ivan Santini",
+"tm_jogador": "45832",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Henrique Dourado",
+"tm_jogador": "270959",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yusong Ni",
+"tm_jogador": "156058",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Éder",
+"tm_jogador": "37418",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Yusong Ni",
+"tm_jogador": "156058",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Ivan Santini",
+"tm_jogador": "45832",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Éder",
+"tm_jogador": "37418",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+2
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2020-08-30",
+"m": "Shanghai Greenland Shenhua",
+"v": "Guangzhou Evergrande Taobao",
+"gm": 1,
+"gv": 4,
+"tm_id": "3396520",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yunding Cao",
+"tm_jogador": "185084",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Talisca",
+"tm_jogador": "258626",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Chenjie Zhu",
+"tm_jogador": "509001",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Fernandinho",
+"tm_jogador": "230937",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Elkeson",
+"tm_jogador": "103588",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2020-08-31",
+"m": "Shijiazhuang Ever Bright",
+"v": "Hebei China Fortune",
+"gm": 3,
+"gv": 1,
+"tm_id": "3396521",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hang Ren",
+"tm_jogador": "155203",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Muriqui",
+"tm_jogador": "74249",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Matheus",
+"tm_jogador": "35245",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Hang Ren",
+"tm_jogador": "155203",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Oscar Taty Maritu",
+"tm_jogador": "596689",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2020-08-31",
+"m": "Shanghai SIPG",
+"v": "Tianjin Teda",
+"gm": 4,
+"gv": 1,
+"tm_id": "3396522",
+"lances": [
+{
+"lado": "home",
+"jogador": "Odil Akhmedov",
+"tm_jogador": "63606",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hulk",
+"tm_jogador": "80562",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Frank Acheampong",
+"tm_jogador": "157160",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Marko Arnautovic",
+"tm_jogador": "41384",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Oscar",
+"tm_jogador": "85314",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Honglüe Zhao",
+"tm_jogador": "156072",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2020-09-01",
+"m": "Qingdao Huanghai",
+"v": "Wuhan Zall",
+"gm": 0,
+"gv": 3,
+"tm_id": "3396523",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jinghang Hu",
+"tm_jogador": "316465",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jinghang Hu",
+"tm_jogador": "316465",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Jean Evrard Kouassi",
+"tm_jogador": "178322",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2020-09-01",
+"m": "Beijing Guoan",
+"v": "Chongqing Dangdai Lifan",
+"gm": 5,
+"gv": 2,
+"tm_id": "3396524",
+"lances": [
+{
+"lado": "home",
+"jogador": "Cédric Bakambu",
+"tm_jogador": "127048",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cédric Bakambu",
+"tm_jogador": "127048",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Alan Kardec",
+"tm_jogador": "53922",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ziming Wang",
+"tm_jogador": "317148",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Cédric Bakambu",
+"tm_jogador": "127048",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Cédric Bakambu",
+"tm_jogador": "127048",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Fernandinho",
+"tm_jogador": "76902",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+5,
+2
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2020-09-03",
+"m": "Henan Jianye",
+"v": "Dalian Professional",
+"gm": 0,
+"gv": 4,
+"tm_id": "3396746",
+"lances": [
+{
+"lado": "away",
+"jogador": "Salomón Rondón",
+"tm_jogador": "80197",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Marek Hamsik",
+"tm_jogador": "38593",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Sam Larsson",
+"tm_jogador": "159668",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Zhao Ke",
+"tm_jogador": "250207",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "away",
+"jogador": "Ming'an Cui",
+"tm_jogador": "231433",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 9,
+"data": "2020-09-03",
+"m": "Shandong Luneng Taishan",
+"v": "Jiangsu Suning",
+"gm": 0,
+"gv": 1,
+"tm_id": "3396747",
+"lances": [
+{
+"lado": "away",
+"jogador": "Éder",
+"tm_jogador": "37418",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2020-09-04",
+"m": "Shenzhen FC",
+"v": "Shanghai Greenland Shenhua",
+"gm": 0,
+"gv": 0,
+"tm_id": "3396748",
+"lances": [
+{
+"lado": "home",
+"jogador": "John Mary",
+"tm_jogador": "354214",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 9,
+"data": "2020-09-04",
+"m": "Guangzhou Evergrande Taobao",
+"v": "Guangzhou R&F",
+"gm": 2,
+"gv": 1,
+"tm_id": "3396749",
+"lances": [
+{
+"lado": "away",
+"jogador": "Zhengyu Huang",
+"tm_jogador": "424780",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Talisca",
+"tm_jogador": "258626",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Paulinho",
+"tm_jogador": "57229",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2020-09-05",
+"m": "Hebei China Fortune",
+"v": "Shanghai SIPG",
+"gm": 2,
+"gv": 0,
+"tm_id": "3396750",
+"lances": [
+{
+"lado": "home",
+"jogador": "Qiuming Wang",
+"tm_jogador": "261247",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2020-09-05",
+"m": "Qingdao Huanghai",
+"v": "Shijiazhuang Ever Bright",
+"gm": 0,
+"gv": 1,
+"tm_id": "3396751",
+"lances": [
+{
+"lado": "away",
+"jogador": "Pu Chen",
+"tm_jogador": "376597",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2020-09-06",
+"m": "Tianjin Teda",
+"v": "Chongqing Dangdai Lifan",
+"gm": 1,
+"gv": 2,
+"tm_id": "3396752",
+"lances": [
+{
+"lado": "away",
+"jogador": "Alan Kardec",
+"tm_jogador": "53922",
+"minuto": 1,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Adrian Mierzejewski",
+"tm_jogador": "16955",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Jiakang Hui",
+"tm_jogador": "211058",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Felix Bastians",
+"tm_jogador": "39083",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 9,
+"data": "2020-09-06",
+"m": "Wuhan Zall",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 2,
+"tm_id": "3396753",
+"lances": [
+{
+"lado": "away",
+"jogador": "Cédric Bakambu",
+"tm_jogador": "127048",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Léo Baptistão",
+"tm_jogador": "221899",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Jean Evrard Kouassi",
+"tm_jogador": "178322",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2020-09-08",
+"m": "Guangzhou R&F",
+"v": "Henan Jianye",
+"gm": 3,
+"gv": 1,
+"tm_id": "3396754",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hao Chen",
+"tm_jogador": "236518",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Henrique Dourado",
+"tm_jogador": "270959",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Dia Saba",
+"tm_jogador": "193928",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Chugui Ye",
+"tm_jogador": "269271",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2020-09-08",
+"m": "Dalian Professional",
+"v": "Jiangsu Suning",
+"gm": 1,
+"gv": 1,
+"tm_id": "3396755",
+"lances": [
+{
+"lado": "home",
+"jogador": "Salomón Rondón",
+"tm_jogador": "80197",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Miranda",
+"tm_jogador": "33357",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2020-09-09",
+"m": "Guangzhou Evergrande Taobao",
+"v": "Shenzhen FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "3396756",
+"lances": [
+{
+"lado": "home",
+"jogador": "Paulinho",
+"tm_jogador": "57229",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Fernandinho",
+"tm_jogador": "230937",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2020-09-09",
+"m": "Shanghai Greenland Shenhua",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 1,
+"tm_id": "3396757",
+"lances": [
+{
+"lado": "away",
+"jogador": "Graziano Pellè",
+"tm_jogador": "29594",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Giovanni Moreno",
+"tm_jogador": "74661",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2020-09-10",
+"m": "Beijing Guoan",
+"v": "Tianjin Teda",
+"gm": 2,
+"gv": 0,
+"tm_id": "3396758",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yuning Zhang",
+"tm_jogador": "264429",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Renato Augusto",
+"tm_jogador": "53058",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2020-09-10",
+"m": "Shanghai SIPG",
+"v": "Qingdao Huanghai",
+"gm": 2,
+"gv": 1,
+"tm_id": "3396759",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marko Arnautovic",
+"tm_jogador": "41384",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hulk",
+"tm_jogador": "80562",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Romain Alessandrini",
+"tm_jogador": "98334",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2020-09-11",
+"m": "Chongqing Dangdai Lifan",
+"v": "Hebei China Fortune",
+"gm": 3,
+"gv": 1,
+"tm_id": "3396760",
+"lances": [
+{
+"lado": "away",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Fernandinho",
+"tm_jogador": "76902",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Alan Kardec",
+"tm_jogador": "53922",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Adrian Mierzejewski",
+"tm_jogador": "16955",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 10,
+"data": "2020-09-11",
+"m": "Shijiazhuang Ever Bright",
+"v": "Wuhan Zall",
+"gm": 1,
+"gv": 0,
+"tm_id": "3396761",
+"lances": [
+{
+"lado": "home",
+"jogador": "Matheus",
+"tm_jogador": "35245",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2020-09-13",
+"m": "Jiangsu Suning",
+"v": "Guangzhou R&F",
+"gm": 3,
+"gv": 3,
+"tm_id": "3396762",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dia Saba",
+"tm_jogador": "193928",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Ivan Santini",
+"tm_jogador": "45832",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Alex Teixeira ",
+"tm_jogador": "66515",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Éder",
+"tm_jogador": "37418",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Wenjie Song",
+"tm_jogador": "211354",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Feiya Chang",
+"tm_jogador": "251948",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+3
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2020-09-13",
+"m": "Shandong Luneng Taishan",
+"v": "Guangzhou Evergrande Taobao",
+"gm": 1,
+"gv": 2,
+"tm_id": "3396763",
+"lances": [
+{
+"lado": "away",
+"jogador": "Paulinho",
+"tm_jogador": "57229",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Elkeson",
+"tm_jogador": "103588",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Xinghan Wu",
+"tm_jogador": "221670",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Aloísio",
+"tm_jogador": "55246",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Lin Dai",
+"tm_jogador": "148842",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 11,
+"data": "2020-09-14",
+"m": "Henan Jianye",
+"v": "Shenzhen FC",
+"gm": 1,
+"gv": 3,
+"tm_id": "3396764",
+"lances": [
+{
+"lado": "away",
+"jogador": "John Mary",
+"tm_jogador": "354214",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "John Mary",
+"tm_jogador": "354214",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Christian Bassogog",
+"tm_jogador": "374281",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2020-09-14",
+"m": "Dalian Professional",
+"v": "Shanghai Greenland Shenhua",
+"gm": 1,
+"gv": 1,
+"tm_id": "3396765",
+"lances": [
+{
+"lado": "home",
+"jogador": "Salomón Rondón",
+"tm_jogador": "80197",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jinhao Bi",
+"tm_jogador": "211841",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2020-09-15",
+"m": "Wuhan Zall",
+"v": "Shanghai SIPG",
+"gm": 1,
+"gv": 2,
+"tm_id": "3396766",
+"lances": [
+{
+"lado": "away",
+"jogador": "Marko Arnautovic",
+"tm_jogador": "41384",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Aaron Mooy",
+"tm_jogador": "123951",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Eddy Gnahoré",
+"tm_jogador": "168933",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2020-09-15",
+"m": "Hebei China Fortune",
+"v": "Beijing Guoan",
+"gm": 3,
+"gv": 3,
+"tm_id": "3396767",
+"lances": [
+{
+"lado": "home",
+"jogador": "Ricardo Goulart",
+"tm_jogador": "106076",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Renato Augusto",
+"tm_jogador": "53058",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Cédric Bakambu",
+"tm_jogador": "127048",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Alan",
+"tm_jogador": "73460",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Chengdong Zhang",
+"tm_jogador": "138655",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+2,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 90,
+"acrescimo": 9,
+"tipo": "Penalty goal",
+"placar": [
+3,
+3
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2020-09-16",
+"m": "Qingdao Huanghai",
+"v": "Chongqing Dangdai Lifan",
+"gm": 0,
+"gv": 3,
+"tm_id": "3396768",
+"lances": [
+{
+"lado": "away",
+"jogador": "Fernandinho",
+"tm_jogador": "76902",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Alan Kardec",
+"tm_jogador": "53922",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Adrian Mierzejewski",
+"tm_jogador": "16955",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2020-09-16",
+"m": "Tianjin Teda",
+"v": "Shijiazhuang Ever Bright",
+"gm": 1,
+"gv": 1,
+"tm_id": "3396769",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sandro Lima",
+"tm_jogador": "284739",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Pu Chen",
+"tm_jogador": "376597",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2020-09-21",
+"m": "Guangzhou Evergrande Taobao",
+"v": "Henan Jianye",
+"gm": 2,
+"gv": 1,
+"tm_id": "3396770",
+"lances": [
+{
+"lado": "home",
+"jogador": "Elkeson",
+"tm_jogador": "103588",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Paulinho",
+"tm_jogador": "57229",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Ivo",
+"tm_jogador": "55499",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Fernando Karanga",
+"tm_jogador": "118654",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 12,
+"data": "2020-09-21",
+"m": "Shenzhen FC",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 2,
+"tm_id": "3396771",
+"lances": [
+{
+"lado": "away",
+"jogador": "Liuyu Duan",
+"tm_jogador": "571342",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Graziano Pellè",
+"tm_jogador": "29594",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2020-09-21",
+"m": "Shanghai Greenland Shenhua",
+"v": "Jiangsu Suning",
+"gm": 0,
+"gv": 0,
+"tm_id": "3396772",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2020-09-21",
+"m": "Guangzhou R&F",
+"v": "Dalian Professional",
+"gm": 1,
+"gv": 0,
+"tm_id": "3396773",
+"lances": [
+{
+"lado": "home",
+"jogador": "Chugui Ye",
+"tm_jogador": "269271",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2020-09-22",
+"m": "Beijing Guoan",
+"v": "Qingdao Huanghai",
+"gm": 5,
+"gv": 1,
+"tm_id": "3396774",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yang Yu",
+"tm_jogador": "150166",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jonathan Viera",
+"tm_jogador": "153238",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Fernando",
+"tm_jogador": "105456",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Yaki Yen",
+"tm_jogador": "93629",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Jonathan Viera",
+"tm_jogador": "153238",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cédric Bakambu",
+"tm_jogador": "127048",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Denis Popovič",
+"tm_jogador": "85574",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Penalty goal",
+"placar": [
+5,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2020-09-22",
+"m": "Tianjin Teda",
+"v": "Hebei China Fortune",
+"gm": 0,
+"gv": 1,
+"tm_id": "3396775",
+"lances": [
+{
+"lado": "away",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2020-09-22",
+"m": "Chongqing Dangdai Lifan",
+"v": "Wuhan Zall",
+"gm": 1,
+"gv": 0,
+"tm_id": "3396776",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marcelo Cirino",
+"tm_jogador": "114514",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Eddy Gnahoré",
+"tm_jogador": "168933",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 12,
+"data": "2020-09-22",
+"m": "Shijiazhuang Ever Bright",
+"v": "Shanghai SIPG",
+"gm": 0,
+"gv": 1,
+"tm_id": "3396777",
+"lances": [
+{
+"lado": "away",
+"jogador": "Hulk",
+"tm_jogador": "80562",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2020-09-24",
+"m": "Henan Jianye",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 2,
+"tm_id": "3396780",
+"lances": [
+{
+"lado": "away",
+"jogador": "Róger Guedes",
+"tm_jogador": "348263",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Graziano Pellè",
+"tm_jogador": "29594",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2020-09-24",
+"m": "Jiangsu Suning",
+"v": "Guangzhou Evergrande Taobao",
+"gm": 2,
+"gv": 1,
+"tm_id": "3396781",
+"lances": [
+{
+"lado": "home",
+"jogador": "Alex Teixeira ",
+"tm_jogador": "66515",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Chao He",
+"tm_jogador": "316317",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Éder",
+"tm_jogador": "37418",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2020-09-24",
+"m": "Guangzhou R&F",
+"v": "Shanghai Greenland Shenhua",
+"gm": 0,
+"gv": 2,
+"tm_id": "3396778",
+"lances": [
+{
+"lado": "away",
+"jogador": "Xinli Peng",
+"tm_jogador": "211062",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jinhao Bi",
+"tm_jogador": "211841",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2020-09-24",
+"m": "Dalian Professional",
+"v": "Shenzhen FC",
+"gm": 1,
+"gv": 3,
+"tm_id": "3396779",
+"lances": [
+{
+"lado": "away",
+"jogador": "Morteza Pouraliganji",
+"tm_jogador": "132563",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Hárold Preciado",
+"tm_jogador": "362668",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Salomón Rondón",
+"tm_jogador": "80197",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2020-09-25",
+"m": "Qingdao Huanghai",
+"v": "Tianjin Teda",
+"gm": 3,
+"gv": 0,
+"tm_id": "3396783",
+"lances": [
+{
+"lado": "home",
+"jogador": "Xiang Gao",
+"tm_jogador": "104806",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Romain Alessandrini",
+"tm_jogador": "98334",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Romain Alessandrini",
+"tm_jogador": "98334",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2020-09-25",
+"m": "Shijiazhuang Ever Bright",
+"v": "Chongqing Dangdai Lifan",
+"gm": 1,
+"gv": 4,
+"tm_id": "3396782",
+"lances": [
+{
+"lado": "away",
+"jogador": "Adrian Mierzejewski",
+"tm_jogador": "16955",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Alan Kardec",
+"tm_jogador": "53922",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Xiaofei Deng",
+"tm_jogador": "50533",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Stoppila Sunzu",
+"tm_jogador": "82324",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Adrian Mierzejewski",
+"tm_jogador": "16955",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Adrian Mierzejewski",
+"tm_jogador": "16955",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "Penalty goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2020-09-25",
+"m": "Wuhan Zall",
+"v": "Hebei China Fortune",
+"gm": 0,
+"gv": 2,
+"tm_id": "3396784",
+"lances": [
+{
+"lado": "away",
+"jogador": "Mohamed Buya Turay",
+"tm_jogador": "340745",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "2020-09-25",
+"m": "Shanghai SIPG",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 0,
+"tm_id": "3396785",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hulk",
+"tm_jogador": "80562",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2020-09-27",
+"m": "Shandong Luneng Taishan",
+"v": "Guangzhou R&F",
+"gm": 0,
+"gv": 0,
+"tm_id": "3396787",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2020-09-27",
+"m": "Shanghai Greenland Shenhua",
+"v": "Henan Jianye",
+"gm": 2,
+"gv": 0,
+"tm_id": "3396788",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jinhao Bi",
+"tm_jogador": "211841",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jinhao Bi",
+"tm_jogador": "211841",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2020-09-27",
+"m": "Shenzhen FC",
+"v": "Jiangsu Suning",
+"gm": 0,
+"gv": 1,
+"tm_id": "3396789",
+"lances": [
+{
+"lado": "away",
+"jogador": "Alex Teixeira ",
+"tm_jogador": "66515",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Boyu Yang",
+"tm_jogador": "156069",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+}
+]
+},
+{
+"rodada": 14,
+"data": "2020-09-27",
+"m": "Guangzhou Evergrande Taobao",
+"v": "Dalian Professional",
+"gm": 1,
+"gv": 0,
+"tm_id": "3396786",
+"lances": [
+{
+"lado": "home",
+"jogador": "Pengfei Shan",
+"tm_jogador": "231440",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2020-09-28",
+"m": "Beijing Guoan",
+"v": "Shijiazhuang Ever Bright",
+"gm": 4,
+"gv": 0,
+"tm_id": "3396790",
+"lances": [
+{
+"lado": "home",
+"jogador": "Fernando",
+"tm_jogador": "105456",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Cédric Bakambu",
+"tm_jogador": "127048",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Fernando",
+"tm_jogador": "105456",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Dun Ba",
+"tm_jogador": "268766",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2020-09-28",
+"m": "Tianjin Teda",
+"v": "Wuhan Zall",
+"gm": 0,
+"gv": 0,
+"tm_id": "3396792",
+"lances": [
+{
+"lado": "home",
+"jogador": "Frank Acheampong",
+"tm_jogador": "157160",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 14,
+"data": "2020-09-28",
+"m": "Hebei China Fortune",
+"v": "Qingdao Huanghai",
+"gm": 3,
+"gv": 1,
+"tm_id": "3396791",
+"lances": [
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Huaze Gao",
+"tm_jogador": "363583",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Memet-Abdulla Ezmat",
+"tm_jogador": "657461",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Marcão",
+"tm_jogador": "476102",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2020-09-28",
+"m": "Chongqing Dangdai Lifan",
+"v": "Shanghai SIPG",
+"gm": 1,
+"gv": 0,
+"tm_id": "3396793",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wei Zhang",
+"tm_jogador": "254642",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Mincheng Yuan",
+"tm_jogador": "365550",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+}
+]

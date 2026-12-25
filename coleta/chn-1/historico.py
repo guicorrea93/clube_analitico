@@ -7,7 +7,13 @@
   a seleção em 1958, 1960 e 1973) fica fora da classificação, com a observação. Sem tabela de colocação (1953, 1976,
   1983), a classificação fica só com o campeão, o vice e o 3º da lista de campeões da Wikipédia (1953) ou vazia.
 - Jogos: os que a RSSSF tem na seção do campeonato (poucos até 1989: finais, desempates, jogos de colocação; 1993 quase
-  todos), na fase "Campeonato" com o grupo do título acima deles (a fase "Liga" nos anos de tabela única).
+  todos), na fase "Campeonato" com o grupo do título acima deles (a fase "Liga" nos anos de tabela única). Pendência de
+  fonte de 25/12/2026: entram também os jogos dos quadros de resultados do zuqiuziliao.cn (Web Archive;
+  ler_zuqiuziliao.py) que fecham time a time com uma tabela da RSSSF (turno único em sede, sem mando nem data); os de
+  ida e volta (1978, 1989, 1991, 1992) ficam fora (o quadro não diz o mando).
+- D-228: os jogos dos torneios em que a página só dá o intervalo ficam sem data, com a nota "data entre X e Y"
+  (INTERVALO; nos do zuqiuziliao, o intervalo do título da página).
+- 1963: o 11º e o 12º (Shanghai e Bayi, sem ordem entre os dois) entram sem os números (COLOCADOS).
 - Tabelas publicadas: todas as do campeonato (grupos das cidades-sede, grupos finais e de colocação), com o título.
 - Pontos: os da tabela (vitória valendo 2 até 1993; de 1981 a 1985 os empates eram decididos na prorrogação ou nos
   pênaltis, sem empate na tabela; bônus por jogador na seleção e, em 1973 e 1985, por gol de cabeça; meio ponto em 1988).
@@ -21,6 +27,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import ler_hist  # noqa: E402
+import ler_zuqiuziliao  # noqa: E402
 from clubes_chn import clube  # noqa: E402
 
 # ano -> os títulos (pelo começo) das tabelas que formam a classificação final, na ordem
@@ -39,6 +46,21 @@ CLASSIFICACAO = {
     "1993": ["Final Table"],
 }
 SEM_CLASSIFICACAO = {"1953", "1976", "1983"}   # sem tabela de colocação (1953: só o pódio da Wikipédia)
+# D-228 (25/12/2026): a página só dá o intervalo do torneio, e os jogos ficam sem data, com a nota. 1953: "Held in
+# Shanghai, February 25-March 5" (RSSSF chinahist; zuqiuziliao 1953a: "1953年2月25日-3月5日 上海"); 1955: os desempates
+# vieram depois do turno único da segunda fase, "Wuhan (2nd Round, May 20-June 8)" (RSSSF; zuqiuziliao 1955a: "第二阶段
+# （1955年5月20日-6月8日 武汉）", "于六月八日闭幕"); 1956: "Held in Xi'an, April 1-15" (RSSSF)
+INTERVALO = {"1953": "data entre 25/02 e 05/03", "1955": "data entre 20/05 e 08/06", "1956": "data entre 01 e 15/04"}
+# 1963: o 11º e o 12º (revisão de 25/12/2026, pendência de fonte): o Shanghai e o Bayi (August 1st) não jogaram a fase
+# de colocação e ficam com o 11º e o 12º, sem ordem entre os dois; vão nessa ordem, a da RSSSF, sem os números
+COLOCADOS = {
+    "1963": [(11, "Shanghai", "11º ou 12º, sem ordem entre os dois (RSSSF chinahist: \"Shanghai and August 1st considered "
+                              "to have finished 11th and 12th\"; zuqiuziliao 1963a: \"上海队、八一队名次均保留在前12名以内\"); "
+                              "não jogou a segunda fase (compromisso internacional)"),
+             (12, "August 1st", "11º ou 12º, sem ordem entre os dois (RSSSF chinahist: \"Shanghai and August 1st considered "
+                                "to have finished 11th and 12th\"; zuqiuziliao 1963a: \"上海队、八一队名次均保留在前12名以内\"); "
+                                "jogou a fase final sem concorrer à colocação")],
+}
 TEXTO = {
     "1951": "times de região e de indústria (Nordeste, Leste, Norte, Centro-Sul, Noroeste, Sudoeste, Exército e "
             "Ferrovias), em Tianjin, num turno só",
@@ -123,8 +145,10 @@ def edicao_hist(of: dict) -> dict:
     else:
         escolhidas = list(tabs)
     fora = [x for x in escolhidas if x["pos"] is None]
+    colocados = {_c(n, tp) for _, n, _ in COLOCADOS.get(tp, [])}
     for x in fora:
-        r["obs"].append(f"{x['clube']} (\"{x['nome']}\") jogou sem concorrer à colocação e fica fora da classificação")
+        if x["clube"] not in colocados:
+            r["obs"].append(f"{x['clube']} (\"{x['nome']}\") jogou sem concorrer à colocação e fica fora da classificação")
     escolhidas = [x for x in escolhidas if x["pos"] is not None]
     camp = of["campeao"]
     for i, x in enumerate(escolhidas, 1):
@@ -137,6 +161,10 @@ def edicao_hist(of: dict) -> dict:
                          "fonte": f"RSSSF ({fonte_id}: {_limpo(x['titulo'])[:40]})",
                          "observacao": "; ".join(o for o in (x.get("obs") or "", nota,
                                                             "desistiu" if x.get("desistiu") else "") if o)})
+    for pos, nome, nota in COLOCADOS.get(tp, []):   # colocação sem tabela (1963: o 11º e o 12º)
+        r["clf"].append({"posicao": pos, "clube": _c(nome, tp), "situacao": "", "ajuste_pontos": "",
+                         "fonte": f"RSSSF ({fonte_id}) e zuqiuziliao (Web Archive)", "observacao": nota})
+    r["clf"].sort(key=lambda x: x["posicao"])
     if not r["clf"] and tp == "1953":   # o pódio da Wikipédia
         for pos, c in enumerate((of["campeao"], of.get("vice"), of.get("terceiro")), 1):
             if c:
@@ -160,8 +188,35 @@ def edicao_hist(of: dict) -> dict:
                                 fonte_id=fonte_id, obs_fonte=j["obs"],
                                 pm=int(pen.group(1)) if pen else None, pv=int(pen.group(2)) if pen else None,
                                 prorrogacao=bool(re.search(r"(?i)\baet\b|extra time", j["obs"]))))
+        if tp in INTERVALO and not j["data"]:   # D-228
+            r["jogos"][-1]["obs"].append(INTERVALO[tp] + " (a página dá só o intervalo)")
     if r["jogos"]:
         r["fonte_jogos"] = "RSSSF"
+    # os jogos dos quadros de resultados do zuqiuziliao que fecham com uma tabela da RSSSF (pendência de fonte de
+    # 25/12/2026; ler_zuqiuziliao.py), depois dos da RSSSF (os ids dos jogos que já existiam não mudam)
+    if a <= 1992:
+        zq = ler_zuqiuziliao.quadros(a, p["tabelas"])
+        ja = {(j["grupo"], frozenset((j["mandante"], j["visitante"]))) for j in r["jogos"]}
+        novos = 0
+        for x in zq["jogos"]:
+            m, v = _c(x["mandante"], tp), _c(x["visitante"], tp)
+            g = "" if unica else _limpo(x["titulo"])[:60]
+            if (g, frozenset((m, v))) in ja:
+                continue
+            obs = ["quadro de resultados do zuqiuziliao (Web Archive, " + f"{a}a.htm), que fecha com a tabela da RSSSF; "
+                   "torneio em sede, sem mando: o primeiro time é o da linha do quadro"]
+            if x.get("levado"):   # o par já tinha jogado na fase anterior (quadro que não entrou): o resultado foi levado
+                obs.append("resultado da fase anterior, levado para esta tabela (o par não jogou de novo)")
+            if zq["intervalo"]:
+                obs.append(zq["intervalo"] + " (a página dá só o intervalo)")   # D-228
+            r["jogos"].append(_novo(m, v, x["gm"], x["gv"], None, fase=fase, grupo=g, fonte="zuqiuziliao",
+                                    fonte_id=f"zuqiuziliao:{a}a", obs=obs))
+            novos += 1
+        if novos:
+            r["fonte_jogos"] = "RSSSF e zuqiuziliao" if r["fonte_jogos"] == "RSSSF" else "zuqiuziliao"
+            grupos = sorted({x["titulo"] for x in zq["jogos"]})
+            r["obs"].append(f"{novos} jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time "
+                            f"com {len(grupos)} tabela(s) da RSSSF; torneio em sede, sem mando nem data")
     tem = bool(r["clf"] or r["jogos"] or r["pub"])
     if tem:
         ng = len({x["grupo"] for x in r["jogos"]} | {x["grupo"] for x in r["pub"]})

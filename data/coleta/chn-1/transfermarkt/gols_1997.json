@@ -1,0 +1,2104 @@
+[
+{
+"rodada": 1,
+"data": "1997-03-16",
+"m": "Vanguard Huandao",
+"v": "Dalian Wanda",
+"gm": 0,
+"gv": 2,
+"tm_id": "4638465",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "1997-03-16",
+"m": "Shanghai Shenhua",
+"v": "Yanbian FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "4638466",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jun Liu",
+"tm_jogador": "484724",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Zhiyi Fan",
+"tm_jogador": "204051",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "1997-03-16",
+"m": "Tianjin Lifei",
+"v": "August 1st",
+"gm": 0,
+"gv": 1,
+"tm_id": "4638467",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "1997-03-16",
+"m": "Beijing Guoan",
+"v": "Sichuan Quanxing",
+"gm": 0,
+"gv": 0,
+"tm_id": "4638468",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "1997-03-16",
+"m": "Jinan Taishan General",
+"v": "Qingdao Etsong Hainiu",
+"gm": 0,
+"gv": 1,
+"tm_id": "4638469",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "1997-03-16",
+"m": "Guangzhou Apollo",
+"v": "Guangdong Winnerway",
+"gm": 1,
+"gv": 0,
+"tm_id": "4638470",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "1997-03-23",
+"m": "Dalian Wanda",
+"v": "Yanbian FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4638471",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "1997-03-23",
+"m": "Vanguard Huandao",
+"v": "Tianjin Lifei",
+"gm": 3,
+"gv": 0,
+"tm_id": "4638472",
+"lances": [
+{
+"lado": "away",
+"jogador": "Genwei Yu",
+"tm_jogador": "269534",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "1997-03-23",
+"m": "Shanghai Shenhua",
+"v": "Sichuan Quanxing",
+"gm": 1,
+"gv": 1,
+"tm_id": "4638473",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bing Wu",
+"tm_jogador": "484728",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Marcelo Marmelo",
+"tm_jogador": "1404742",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "1997-03-23",
+"m": "August 1st",
+"v": "Qingdao Etsong Hainiu",
+"gm": 1,
+"gv": 1,
+"tm_id": "4638474",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "1997-03-23",
+"m": "Guangdong Winnerway",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4638475",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "1997-03-23",
+"m": "Jinan Taishan General",
+"v": "Guangzhou Apollo",
+"gm": 0,
+"gv": 0,
+"tm_id": "4638476",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "1997-03-27",
+"m": "Tianjin Lifei",
+"v": "Dalian Wanda",
+"gm": 0,
+"gv": 2,
+"tm_id": "4638477",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "1997-03-27",
+"m": "Sichuan Quanxing",
+"v": "Yanbian FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "4638478",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "1997-03-27",
+"m": "Qingdao Etsong Hainiu",
+"v": "Vanguard Huandao",
+"gm": 2,
+"gv": 0,
+"tm_id": "4638479",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "1997-03-27",
+"m": "Guangdong Winnerway",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 4,
+"tm_id": "4638480",
+"lances": [
+{
+"lado": "away",
+"jogador": "Christian Perez",
+"tm_jogador": "101117",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Valentin Stanchev",
+"tm_jogador": "190656",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Zhiyi Fan",
+"tm_jogador": "204051",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Zhiyi Fan",
+"tm_jogador": "204051",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Yuzhan Li",
+"tm_jogador": "727405",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 3,
+"data": "1997-03-27",
+"m": "August 1st",
+"v": "Guangzhou Apollo",
+"gm": 0,
+"gv": 0,
+"tm_id": "4638481",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "1997-03-27",
+"m": "Beijing Guoan",
+"v": "Jinan Taishan General",
+"gm": 2,
+"gv": 1,
+"tm_id": "4638482",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "1997-03-30",
+"m": "Sichuan Quanxing",
+"v": "Dalian Wanda",
+"gm": 1,
+"gv": 3,
+"tm_id": "4638483",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "1997-03-30",
+"m": "Qingdao Etsong Hainiu",
+"v": "Tianjin Lifei",
+"gm": 0,
+"gv": 1,
+"tm_id": "4638484",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "1997-03-30",
+"m": "Yanbian FC",
+"v": "Guangdong Winnerway",
+"gm": 0,
+"gv": 0,
+"tm_id": "4638485",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "1997-03-30",
+"m": "Guangzhou Apollo",
+"v": "Vanguard Huandao",
+"gm": 2,
+"gv": 1,
+"tm_id": "4638486",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "1997-03-30",
+"m": "Jinan Taishan General",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 1,
+"tm_id": "4638487",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jun Liu",
+"tm_jogador": "484724",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yanjie Shao",
+"tm_jogador": "727371",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "1997-03-30",
+"m": "Beijing Guoan",
+"v": "August 1st",
+"gm": 1,
+"gv": 1,
+"tm_id": "4638488",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "1997-04-06",
+"m": "Dalian Wanda",
+"v": "Qingdao Etsong Hainiu",
+"gm": 1,
+"gv": 0,
+"tm_id": "4638489",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "1997-04-06",
+"m": "Guangdong Winnerway",
+"v": "Sichuan Quanxing",
+"gm": 0,
+"gv": 2,
+"tm_id": "4638490",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "1997-04-06",
+"m": "Tianjin Lifei",
+"v": "Guangzhou Apollo",
+"gm": 0,
+"gv": 0,
+"tm_id": "4638491",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "1997-04-06",
+"m": "Yanbian FC",
+"v": "Jinan Taishan General",
+"gm": 0,
+"gv": 1,
+"tm_id": "4638492",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "1997-04-06",
+"m": "Vanguard Huandao",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 0,
+"tm_id": "4638493",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "1997-04-06",
+"m": "Shanghai Shenhua",
+"v": "August 1st",
+"gm": 4,
+"gv": 0,
+"tm_id": "4638494",
+"lances": [
+{
+"lado": "home",
+"jogador": "Qi Zhu",
+"tm_jogador": "484727",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hui Xie",
+"tm_jogador": "946",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hui Xie",
+"tm_jogador": "946",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Peng Guo",
+"tm_jogador": "525229",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Hui Xie",
+"tm_jogador": "946",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+0
+]
+}
+]
+},
+{
+"rodada": 6,
+"data": "1997-06-29",
+"m": "Guangdong Winnerway",
+"v": "Dalian Wanda",
+"gm": 0,
+"gv": 1,
+"tm_id": "4638505",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "1997-06-29",
+"m": "Qingdao Etsong Hainiu",
+"v": "Guangzhou Apollo",
+"gm": 2,
+"gv": 0,
+"tm_id": "4638506",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "1997-06-29",
+"m": "Sichuan Quanxing",
+"v": "Jinan Taishan General",
+"gm": 1,
+"gv": 1,
+"tm_id": "4638507",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "1997-06-29",
+"m": "Tianjin Lifei",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 1,
+"tm_id": "4638508",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "1997-06-29",
+"m": "August 1st",
+"v": "Yanbian FC",
+"gm": 0,
+"gv": 2,
+"tm_id": "4638509",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "1997-06-29",
+"m": "Vanguard Huandao",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 0,
+"tm_id": "4638510",
+"lances": [
+{
+"lado": "home",
+"jogador": "Feng Gao",
+"tm_jogador": "204053",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "1997-07-06",
+"m": "Guangzhou Apollo",
+"v": "Dalian Wanda",
+"gm": 1,
+"gv": 1,
+"tm_id": "4638511",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "1997-07-06",
+"m": "Jinan Taishan General",
+"v": "Guangdong Winnerway",
+"gm": 2,
+"gv": 0,
+"tm_id": "4638512",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "1997-07-06",
+"m": "Beijing Guoan",
+"v": "Qingdao Etsong Hainiu",
+"gm": 2,
+"gv": 0,
+"tm_id": "4638513",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "1997-07-06",
+"m": "Sichuan Quanxing",
+"v": "August 1st",
+"gm": 4,
+"gv": 0,
+"tm_id": "4638514",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "1997-07-06",
+"m": "Shanghai Shenhua",
+"v": "Tianjin Lifei",
+"gm": 0,
+"gv": 0,
+"tm_id": "4638515",
+"lances": [
+{
+"lado": "home",
+"jogador": "Bing Wu",
+"tm_jogador": "484728",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 7,
+"data": "1997-07-06",
+"m": "Yanbian FC",
+"v": "Vanguard Huandao",
+"gm": 2,
+"gv": 1,
+"tm_id": "4638516",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "1997-07-10",
+"m": "Dalian Wanda",
+"v": "Jinan Taishan General",
+"gm": 3,
+"gv": 0,
+"tm_id": "4638517",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "1997-07-10",
+"m": "Guangzhou Apollo",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 3,
+"tm_id": "4638518",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "1997-07-10",
+"m": "August 1st",
+"v": "Guangdong Winnerway",
+"gm": 1,
+"gv": 1,
+"tm_id": "4638519",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "1997-07-10",
+"m": "Qingdao Etsong Hainiu",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 1,
+"tm_id": "4638520",
+"lances": [
+{
+"lado": "away",
+"jogador": "Zhiyi Fan",
+"tm_jogador": "204051",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Sidney Mambwe",
+"tm_jogador": "1422694",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "1997-07-10",
+"m": "Vanguard Huandao",
+"v": "Sichuan Quanxing",
+"gm": 0,
+"gv": 0,
+"tm_id": "4638521",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "1997-07-10",
+"m": "Yanbian FC",
+"v": "Tianjin Lifei",
+"gm": 1,
+"gv": 0,
+"tm_id": "4638522",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "1997-07-13",
+"m": "Dalian Wanda",
+"v": "Beijing Guoan",
+"gm": 5,
+"gv": 1,
+"tm_id": "4638523",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "1997-07-13",
+"m": "Jinan Taishan General",
+"v": "August 1st",
+"gm": 1,
+"gv": 0,
+"tm_id": "4638524",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "1997-07-13",
+"m": "Shanghai Shenhua",
+"v": "Guangzhou Apollo",
+"gm": 0,
+"gv": 0,
+"tm_id": "4638525",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "1997-07-13",
+"m": "Guangdong Winnerway",
+"v": "Vanguard Huandao",
+"gm": 2,
+"gv": 3,
+"tm_id": "4638526",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "1997-07-13",
+"m": "Qingdao Etsong Hainiu",
+"v": "Yanbian FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "4638527",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "1997-07-13",
+"m": "Tianjin Lifei",
+"v": "Sichuan Quanxing",
+"gm": 1,
+"gv": 1,
+"tm_id": "4638528",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "1997-07-20",
+"m": "August 1st",
+"v": "Dalian Wanda",
+"gm": 1,
+"gv": 1,
+"tm_id": "4638529",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "1997-07-20",
+"m": "Beijing Guoan",
+"v": "Shanghai Shenhua",
+"gm": 9,
+"gv": 1,
+"tm_id": "4638530",
+"lances": [
+{
+"lado": "home",
+"jogador": "Andrés Olivas",
+"tm_jogador": "270786",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Xiandong Cao",
+"tm_jogador": "269134",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Chengying Wu",
+"tm_jogador": "134261",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Casiano Delvalle",
+"tm_jogador": "270777",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jorge Luis Campos",
+"tm_jogador": "130285",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jorge Luis Campos",
+"tm_jogador": "130285",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+5,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Casiano Delvalle",
+"tm_jogador": "270777",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+6,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Andrés Olivas",
+"tm_jogador": "270786",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+7,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Andrés Olivas",
+"tm_jogador": "270786",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+8,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Casiano Delvalle",
+"tm_jogador": "270777",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+9,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jianjun Liu",
+"tm_jogador": "727346",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+}
+]
+},
+{
+"rodada": 10,
+"data": "1997-07-20",
+"m": "Jinan Taishan General",
+"v": "Vanguard Huandao",
+"gm": 2,
+"gv": 2,
+"tm_id": "4638531",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "1997-07-20",
+"m": "Yanbian FC",
+"v": "Guangzhou Apollo",
+"gm": 0,
+"gv": 0,
+"tm_id": "4638532",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "1997-07-20",
+"m": "Guangdong Winnerway",
+"v": "Tianjin Lifei",
+"gm": 2,
+"gv": 1,
+"tm_id": "4638533",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "1997-07-20",
+"m": "Sichuan Quanxing",
+"v": "Qingdao Etsong Hainiu",
+"gm": 1,
+"gv": 1,
+"tm_id": "4638534",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "1997-07-24",
+"m": "Dalian Wanda",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 0,
+"tm_id": "4638535",
+"lances": [
+{
+"lado": "home",
+"jogador": "Haidong Hao",
+"tm_jogador": "29325",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "1997-07-24",
+"m": "Vanguard Huandao",
+"v": "August 1st",
+"gm": 1,
+"gv": 2,
+"tm_id": "4638536",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "1997-07-24",
+"m": "Yanbian FC",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 2,
+"tm_id": "4638537",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "1997-07-24",
+"m": "Tianjin Lifei",
+"v": "Jinan Taishan General",
+"gm": 2,
+"gv": 1,
+"tm_id": "4638538",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "1997-07-24",
+"m": "Guangzhou Apollo",
+"v": "Sichuan Quanxing",
+"gm": 0,
+"gv": 3,
+"tm_id": "4638539",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "1997-07-24",
+"m": "Qingdao Etsong Hainiu",
+"v": "Guangdong Winnerway",
+"gm": 1,
+"gv": 0,
+"tm_id": "4638540",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "1997-07-27",
+"m": "Dalian Wanda",
+"v": "Vanguard Huandao",
+"gm": 3,
+"gv": 1,
+"tm_id": "4638541",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "1997-07-27",
+"m": "Yanbian FC",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 0,
+"tm_id": "4638542",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zola Kiniambi",
+"tm_jogador": "269519",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "1997-07-27",
+"m": "August 1st",
+"v": "Tianjin Lifei",
+"gm": 1,
+"gv": 1,
+"tm_id": "4638543",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "1997-07-27",
+"m": "Sichuan Quanxing",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 2,
+"tm_id": "4638544",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "1997-07-27",
+"m": "Qingdao Etsong Hainiu",
+"v": "Jinan Taishan General",
+"gm": 1,
+"gv": 0,
+"tm_id": "4638545",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "1997-07-27",
+"m": "Guangdong Winnerway",
+"v": "Guangzhou Apollo",
+"gm": 1,
+"gv": 0,
+"tm_id": "4638546",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "1997-08-03",
+"m": "Yanbian FC",
+"v": "Dalian Wanda",
+"gm": 2,
+"gv": 2,
+"tm_id": "4638547",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "1997-08-03",
+"m": "Tianjin Lifei",
+"v": "Vanguard Huandao",
+"gm": 1,
+"gv": 3,
+"tm_id": "4638548",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "1997-08-03",
+"m": "Sichuan Quanxing",
+"v": "Shanghai Shenhua",
+"gm": 1,
+"gv": 3,
+"tm_id": "4638549",
+"lances": [
+{
+"lado": "away",
+"jogador": "Si Shen",
+"tm_jogador": "134266",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Qi Zhu",
+"tm_jogador": "484727",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Hui Xie",
+"tm_jogador": "946",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "home",
+"jogador": "Bing Li",
+"tm_jogador": "106881",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+3
+]
+}
+]
+},
+{
+"rodada": 13,
+"data": "1997-08-03",
+"m": "Qingdao Etsong Hainiu",
+"v": "August 1st",
+"gm": 1,
+"gv": 1,
+"tm_id": "4638550",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "1997-08-03",
+"m": "Beijing Guoan",
+"v": "Guangdong Winnerway",
+"gm": 4,
+"gv": 1,
+"tm_id": "4638551",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "1997-08-03",
+"m": "Guangzhou Apollo",
+"v": "Jinan Taishan General",
+"gm": 0,
+"gv": 1,
+"tm_id": "4638552",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "1997-11-16",
+"m": "Dalian Wanda",
+"v": "Tianjin Lifei",
+"gm": 3,
+"gv": 1,
+"tm_id": "4638553",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "1997-11-16",
+"m": "Yanbian FC",
+"v": "Sichuan Quanxing",
+"gm": 1,
+"gv": 0,
+"tm_id": "4638554",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "1997-11-16",
+"m": "Vanguard Huandao",
+"v": "Qingdao Etsong Hainiu",
+"gm": 1,
+"gv": 1,
+"tm_id": "4638555",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "1997-11-16",
+"m": "Shanghai Shenhua",
+"v": "Guangdong Winnerway",
+"gm": 2,
+"gv": 0,
+"tm_id": "4638556",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jun Bian",
+"tm_jogador": "269506",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Paul Raynor",
+"tm_jogador": "282002",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Hong Qi",
+"tm_jogador": "271730",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "1997-11-16",
+"m": "Guangzhou Apollo",
+"v": "August 1st",
+"gm": 3,
+"gv": 0,
+"tm_id": "4638557",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "1997-11-16",
+"m": "Jinan Taishan General",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 0,
+"tm_id": "4638558",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "1997-11-20",
+"m": "Tianjin Lifei",
+"v": "Qingdao Etsong Hainiu",
+"gm": 4,
+"gv": 0,
+"tm_id": "4638560",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "1997-11-20",
+"m": "Guangdong Winnerway",
+"v": "Yanbian FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "4638561",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "1997-11-20",
+"m": "Vanguard Huandao",
+"v": "Guangzhou Apollo",
+"gm": 3,
+"gv": 0,
+"tm_id": "4638562",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "1997-11-20",
+"m": "Shanghai Shenhua",
+"v": "Jinan Taishan General",
+"gm": 4,
+"gv": 1,
+"tm_id": "4638563",
+"lances": [
+{
+"lado": "home",
+"jogador": "Zhiyi Fan",
+"tm_jogador": "204051",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Bing Wu",
+"tm_jogador": "484728",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Qi Zhu",
+"tm_jogador": "484727",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Si Shen",
+"tm_jogador": "134266",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Edgar Denis",
+"tm_jogador": "771974",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "1997-11-20",
+"m": "August 1st",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 0,
+"tm_id": "4638564",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "1997-11-26",
+"m": "Dalian Wanda",
+"v": "Sichuan Quanxing",
+"gm": 4,
+"gv": 0,
+"tm_id": "4638559",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "1997-11-23",
+"m": "Qingdao Etsong Hainiu",
+"v": "Dalian Wanda",
+"gm": 0,
+"gv": 3,
+"tm_id": "4638574",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "1997-11-23",
+"m": "Sichuan Quanxing",
+"v": "Guangdong Winnerway",
+"gm": 1,
+"gv": 0,
+"tm_id": "4638575",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "1997-11-23",
+"m": "Guangzhou Apollo",
+"v": "Tianjin Lifei",
+"gm": 0,
+"gv": 0,
+"tm_id": "4638576",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "1997-11-23",
+"m": "Jinan Taishan General",
+"v": "Yanbian FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4638577",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "1997-11-23",
+"m": "Beijing Guoan",
+"v": "Vanguard Huandao",
+"gm": 0,
+"gv": 0,
+"tm_id": "4638578",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "1997-11-23",
+"m": "August 1st",
+"v": "Shanghai Shenhua",
+"gm": 0,
+"gv": 1,
+"tm_id": "4638579",
+"lances": [
+{
+"lado": "away",
+"jogador": "Chengying Wu",
+"tm_jogador": "134261",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "1997-11-30",
+"m": "Guangzhou Apollo",
+"v": "Qingdao Etsong Hainiu",
+"gm": 3,
+"gv": 0,
+"tm_id": "4638581",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "1997-11-30",
+"m": "Jinan Taishan General",
+"v": "Sichuan Quanxing",
+"gm": 2,
+"gv": 1,
+"tm_id": "4638582",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "1997-11-30",
+"m": "Beijing Guoan",
+"v": "Tianjin Lifei",
+"gm": 1,
+"gv": 1,
+"tm_id": "4638583",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "1997-11-30",
+"m": "Yanbian FC",
+"v": "August 1st",
+"gm": 2,
+"gv": 0,
+"tm_id": "4638584",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "1997-11-30",
+"m": "Shanghai Shenhua",
+"v": "Vanguard Huandao",
+"gm": 3,
+"gv": 0,
+"tm_id": "4638585",
+"lances": [
+{
+"lado": "home",
+"jogador": "Chengying Wu",
+"tm_jogador": "134261",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Jun Bian",
+"tm_jogador": "269506",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Chengying Wu",
+"tm_jogador": "134261",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "1997-12-10",
+"m": "Dalian Wanda",
+"v": "Guangdong Winnerway",
+"gm": 5,
+"gv": 2,
+"tm_id": "4638580",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "1997-11-26",
+"m": "Qingdao Etsong Hainiu",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 1,
+"tm_id": "4638588",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "1997-12-04",
+"m": "Dalian Wanda",
+"v": "Guangzhou Apollo",
+"gm": 2,
+"gv": 0,
+"tm_id": "4638586",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "1997-12-04",
+"m": "Guangdong Winnerway",
+"v": "Jinan Taishan General",
+"gm": 0,
+"gv": 0,
+"tm_id": "4638587",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "1997-12-04",
+"m": "August 1st",
+"v": "Sichuan Quanxing",
+"gm": 2,
+"gv": 2,
+"tm_id": "4638589",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "1997-12-04",
+"m": "Tianjin Lifei",
+"v": "Shanghai Shenhua",
+"gm": 0,
+"gv": 0,
+"tm_id": "4638590",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "1997-12-04",
+"m": "Vanguard Huandao",
+"v": "Yanbian FC",
+"gm": 0,
+"gv": 1,
+"tm_id": "4638591",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "1997-12-07",
+"m": "Jinan Taishan General",
+"v": "Dalian Wanda",
+"gm": 0,
+"gv": 0,
+"tm_id": "4638592",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "1997-12-07",
+"m": "Beijing Guoan",
+"v": "Guangzhou Apollo",
+"gm": 1,
+"gv": 1,
+"tm_id": "4638593",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "1997-12-07",
+"m": "Guangdong Winnerway",
+"v": "August 1st",
+"gm": 2,
+"gv": 2,
+"tm_id": "4638594",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "1997-12-07",
+"m": "Shanghai Shenhua",
+"v": "Qingdao Etsong Hainiu",
+"gm": 3,
+"gv": 1,
+"tm_id": "4638595",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jun Zhang",
+"tm_jogador": "1220192",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Yong Zhang",
+"tm_jogador": "484723",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Jun Liu",
+"tm_jogador": "484724",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Qi Zhu",
+"tm_jogador": "484727",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "1997-12-07",
+"m": "Sichuan Quanxing",
+"v": "Vanguard Huandao",
+"gm": 2,
+"gv": 3,
+"tm_id": "4638596",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "1997-12-07",
+"m": "Tianjin Lifei",
+"v": "Yanbian FC",
+"gm": 3,
+"gv": 2,
+"tm_id": "4638597",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "1997-12-14",
+"m": "Beijing Guoan",
+"v": "Dalian Wanda",
+"gm": 0,
+"gv": 0,
+"tm_id": "4638598",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "1997-12-14",
+"m": "August 1st",
+"v": "Jinan Taishan General",
+"gm": 2,
+"gv": 1,
+"tm_id": "4638599",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "1997-12-14",
+"m": "Guangzhou Apollo",
+"v": "Shanghai Shenhua",
+"gm": 0,
+"gv": 0,
+"tm_id": "4638600",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "1997-12-14",
+"m": "Vanguard Huandao",
+"v": "Guangdong Winnerway",
+"gm": 2,
+"gv": 0,
+"tm_id": "4638601",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "1997-12-14",
+"m": "Yanbian FC",
+"v": "Qingdao Etsong Hainiu",
+"gm": 2,
+"gv": 0,
+"tm_id": "4638602",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "1997-12-14",
+"m": "Sichuan Quanxing",
+"v": "Tianjin Lifei",
+"gm": 4,
+"gv": 0,
+"tm_id": "4638603",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "1997-12-18",
+"m": "Dalian Wanda",
+"v": "August 1st",
+"gm": 2,
+"gv": 2,
+"tm_id": "4638604",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "1997-12-18",
+"m": "Shanghai Shenhua",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 1,
+"tm_id": "4638605",
+"lances": [
+{
+"lado": "home",
+"jogador": "Chengying Wu",
+"tm_jogador": "134261",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Jorge Luis Campos",
+"tm_jogador": "130285",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hong Qi",
+"tm_jogador": "271730",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zhiyi Fan",
+"tm_jogador": "204051",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 21,
+"data": "1997-12-18",
+"m": "Vanguard Huandao",
+"v": "Jinan Taishan General",
+"gm": 1,
+"gv": 0,
+"tm_id": "4638606",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "1997-12-18",
+"m": "Guangzhou Apollo",
+"v": "Yanbian FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4638607",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "1997-12-18",
+"m": "Tianjin Lifei",
+"v": "Guangdong Winnerway",
+"gm": 3,
+"gv": 0,
+"tm_id": "4638608",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "1997-12-18",
+"m": "Qingdao Etsong Hainiu",
+"v": "Sichuan Quanxing",
+"gm": 1,
+"gv": 1,
+"tm_id": "4638609",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "1997-12-21",
+"m": "Shanghai Shenhua",
+"v": "Dalian Wanda",
+"gm": 4,
+"gv": 2,
+"tm_id": "4638610",
+"lances": [
+{
+"lado": "home",
+"jogador": "Adolfo Fatecha",
+"tm_jogador": "1013180",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hong Qi",
+"tm_jogador": "271730",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Tao Wang",
+"tm_jogador": "271745",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Zhiyi Fan",
+"tm_jogador": "204051",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Jens Fjellström",
+"tm_jogador": "265727",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Bing Wu",
+"tm_jogador": "484728",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Edgar Denis",
+"tm_jogador": "771974",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+2
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "1997-12-21",
+"m": "August 1st",
+"v": "Vanguard Huandao",
+"gm": 3,
+"gv": 2,
+"tm_id": "4638611",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "1997-12-21",
+"m": "Beijing Guoan",
+"v": "Yanbian FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "4638612",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "1997-12-21",
+"m": "Jinan Taishan General",
+"v": "Tianjin Lifei",
+"gm": 2,
+"gv": 0,
+"tm_id": "4638613",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "1997-12-21",
+"m": "Sichuan Quanxing",
+"v": "Guangzhou Apollo",
+"gm": 1,
+"gv": 1,
+"tm_id": "4638614",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "1997-12-21",
+"m": "Guangdong Winnerway",
+"v": "Qingdao Etsong Hainiu",
+"gm": 1,
+"gv": 2,
+"tm_id": "4638615",
+"lances": []
+}
+]

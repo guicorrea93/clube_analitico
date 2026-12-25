@@ -1,0 +1,3467 @@
+[
+{
+"rodada": 1,
+"data": "2008-03-29",
+"m": "Chengdu Blades",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699827",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2008-03-29",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Shenzhen Xiangxue Shangqingyin",
+"gm": 2,
+"gv": 0,
+"tm_id": "2699823",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wei Du",
+"tm_jogador": "34190",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Tao Yu",
+"tm_jogador": "116517",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 1,
+"data": "2008-03-30",
+"m": "Changsha Ginde",
+"v": "Changchun Yatai",
+"gm": 2,
+"gv": 2,
+"tm_id": "2699826",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2008-03-30",
+"m": "Shandong Luneng Taishan",
+"v": "Shaanxi Chanba",
+"gm": 0,
+"gv": 0,
+"tm_id": "2699829",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2008-03-30",
+"m": "Hubei Wuhan (-2008)",
+"v": "Guangzhou GPC",
+"gm": 0,
+"gv": 3,
+"tm_id": "2699830",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2008-03-30",
+"m": "Tianjin Teda",
+"v": "Zhejiang Greentown",
+"gm": 4,
+"gv": 0,
+"tm_id": "2699824",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2008-03-30",
+"m": "Dalian Shide",
+"v": "Qingdao Jonoon",
+"gm": 1,
+"gv": 0,
+"tm_id": "2699825",
+"lances": []
+},
+{
+"rodada": 1,
+"data": "2008-03-30",
+"m": "Beijing Guoan",
+"v": "Henan Jianye",
+"gm": 2,
+"gv": 0,
+"tm_id": "2699828",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2008-04-05",
+"m": "Shaanxi Chanba",
+"v": "Hubei Wuhan (-2008)",
+"gm": 3,
+"gv": 0,
+"tm_id": "2699832",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2008-04-05",
+"m": "Changchun Yatai",
+"v": "Chengdu Blades",
+"gm": 2,
+"gv": 1,
+"tm_id": "2699835",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2008-04-05",
+"m": "Beijing Guoan",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699833",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2008-04-05",
+"m": "Henan Jianye",
+"v": "Liaoning FC",
+"gm": 3,
+"gv": 3,
+"tm_id": "2699834",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2008-04-05",
+"m": "Zhejiang Greentown",
+"v": "Qingdao Jonoon",
+"gm": 0,
+"gv": 2,
+"tm_id": "2699837",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2008-04-05",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Tianjin Teda",
+"gm": 2,
+"gv": 1,
+"tm_id": "2699838",
+"lances": [
+{
+"lado": "away",
+"jogador": "Junmin Hao",
+"tm_jogador": "63549",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 2,
+"data": "2008-04-06",
+"m": "Dalian Shide",
+"v": "Changsha Ginde",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699836",
+"lances": []
+},
+{
+"rodada": 2,
+"data": "2008-04-06",
+"m": "Shenzhen Xiangxue Shangqingyin",
+"v": "Guangzhou GPC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699831",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2008-04-12",
+"m": "Chengdu Blades",
+"v": "Dalian Shide",
+"gm": 2,
+"gv": 1,
+"tm_id": "2699842",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2008-04-12",
+"m": "Changsha Ginde",
+"v": "Zhejiang Greentown",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699841",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2008-04-12",
+"m": "Guangzhou GPC",
+"v": "Shaanxi Chanba",
+"gm": 0,
+"gv": 1,
+"tm_id": "2699846",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2008-04-12",
+"m": "Shandong Luneng Taishan",
+"v": "Liaoning FC",
+"gm": 3,
+"gv": 1,
+"tm_id": "2699844",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2008-04-13",
+"m": "Qingdao Jonoon",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 0,
+"gv": 0,
+"tm_id": "2699840",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2008-04-13",
+"m": "Tianjin Teda",
+"v": "Shenzhen Xiangxue Shangqingyin",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699839",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2008-04-13",
+"m": "Hubei Wuhan (-2008)",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 3,
+"tm_id": "2699845",
+"lances": []
+},
+{
+"rodada": 3,
+"data": "2008-04-13",
+"m": "Henan Jianye",
+"v": "Changchun Yatai",
+"gm": 2,
+"gv": 0,
+"tm_id": "2699843",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2008-04-09",
+"m": "Dalian Shide",
+"v": "Henan Jianye",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699851",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2008-04-09",
+"m": "Tianjin Teda",
+"v": "Qingdao Jonoon",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699854",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2008-04-09",
+"m": "Liaoning FC",
+"v": "Hubei Wuhan (-2008)",
+"gm": 3,
+"gv": 0,
+"tm_id": "2699849",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2008-04-09",
+"m": "Shenzhen Xiangxue Shangqingyin",
+"v": "Shaanxi Chanba",
+"gm": 0,
+"gv": 0,
+"tm_id": "2699847",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2008-04-09",
+"m": "Zhejiang Greentown",
+"v": "Chengdu Blades",
+"gm": 0,
+"gv": 1,
+"tm_id": "2699852",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2008-04-09",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Changsha Ginde",
+"gm": 2,
+"gv": 0,
+"tm_id": "2699853",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hámilton Ricard",
+"tm_jogador": "103230",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Longyuan Shen",
+"tm_jogador": "81813",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 4,
+"data": "2008-07-16",
+"m": "Beijing Guoan",
+"v": "Guangzhou GPC",
+"gm": 3,
+"gv": 2,
+"tm_id": "2699848",
+"lances": []
+},
+{
+"rodada": 4,
+"data": "2008-09-04",
+"m": "Changchun Yatai",
+"v": "Shandong Luneng Taishan",
+"gm": 2,
+"gv": 2,
+"tm_id": "2699850",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2008-04-26",
+"m": "Henan Jianye",
+"v": "Zhejiang Greentown",
+"gm": 1,
+"gv": 0,
+"tm_id": "2699858",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2008-04-27",
+"m": "Qingdao Jonoon",
+"v": "Shenzhen Xiangxue Shangqingyin",
+"gm": 1,
+"gv": 0,
+"tm_id": "2699855",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2008-04-27",
+"m": "Changsha Ginde",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 3,
+"tm_id": "2699856",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2008-04-27",
+"m": "Chengdu Blades",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 2,
+"gv": 1,
+"tm_id": "2699857",
+"lances": [
+{
+"lado": "away",
+"jogador": "Emil Martínez",
+"tm_jogador": "62250",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Denílson",
+"tm_jogador": "59332",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Luiz Rodrigues",
+"tm_jogador": "11266",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 5,
+"data": "2008-04-27",
+"m": "Hubei Wuhan (-2008)",
+"v": "Changchun Yatai",
+"gm": 0,
+"gv": 3,
+"tm_id": "2699860",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2008-04-27",
+"m": "Liaoning FC",
+"v": "Guangzhou GPC",
+"gm": 0,
+"gv": 2,
+"tm_id": "2699861",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2008-04-27",
+"m": "Shaanxi Chanba",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 1,
+"tm_id": "2699862",
+"lances": []
+},
+{
+"rodada": 5,
+"data": "2008-04-27",
+"m": "Shandong Luneng Taishan",
+"v": "Dalian Shide",
+"gm": 2,
+"gv": 0,
+"tm_id": "2699859",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2008-05-02",
+"m": "Tianjin Teda",
+"v": "Chengdu Blades",
+"gm": 3,
+"gv": 1,
+"tm_id": "2699869",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2008-05-03",
+"m": "Qingdao Jonoon",
+"v": "Changsha Ginde",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699870",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2008-05-03",
+"m": "Shenzhen Xiangxue Shangqingyin",
+"v": "Beijing Guoan",
+"gm": 0,
+"gv": 0,
+"tm_id": "2699863",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2008-05-03",
+"m": "Guangzhou GPC",
+"v": "Changchun Yatai",
+"gm": 3,
+"gv": 2,
+"tm_id": "2699865",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2008-05-03",
+"m": "Liaoning FC",
+"v": "Shaanxi Chanba",
+"gm": 1,
+"gv": 2,
+"tm_id": "2699864",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2008-05-03",
+"m": "Dalian Shide",
+"v": "Hubei Wuhan (-2008)",
+"gm": 3,
+"gv": 0,
+"tm_id": "2699866",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2008-05-03",
+"m": "Zhejiang Greentown",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 0,
+"tm_id": "2699867",
+"lances": []
+},
+{
+"rodada": 6,
+"data": "2008-05-03",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Henan Jianye",
+"gm": 2,
+"gv": 0,
+"tm_id": "2699868",
+"lances": [
+{
+"lado": "home",
+"jogador": "Kun Jiang",
+"tm_jogador": "148860",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Emil Martínez",
+"tm_jogador": "62250",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Emil Martínez",
+"tm_jogador": "62250",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+}
+]
+},
+{
+"rodada": 7,
+"data": "2008-05-10",
+"m": "Chengdu Blades",
+"v": "Qingdao Jonoon",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699872",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2008-05-10",
+"m": "Guangzhou GPC",
+"v": "Dalian Shide",
+"gm": 3,
+"gv": 0,
+"tm_id": "2699876",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2008-05-10",
+"m": "Hubei Wuhan (-2008)",
+"v": "Zhejiang Greentown",
+"gm": 0,
+"gv": 3,
+"tm_id": "2699875",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2008-05-10",
+"m": "Changsha Ginde",
+"v": "Shenzhen Xiangxue Shangqingyin",
+"gm": 2,
+"gv": 1,
+"tm_id": "2699871",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2008-05-10",
+"m": "Henan Jianye",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699873",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2008-05-10",
+"m": "Beijing Guoan",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2699878",
+"lances": []
+},
+{
+"rodada": 7,
+"data": "2008-05-10",
+"m": "Shandong Luneng Taishan",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 2,
+"gv": 1,
+"tm_id": "2699874",
+"lances": [
+{
+"lado": "away",
+"jogador": "Kun Jiang",
+"tm_jogador": "148860",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Peng Han",
+"tm_jogador": "50489",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wei Du",
+"tm_jogador": "34190",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+2,
+1
+]
+}
+]
+},
+{
+"rodada": 7,
+"data": "2008-05-11",
+"m": "Shaanxi Chanba",
+"v": "Changchun Yatai",
+"gm": 4,
+"gv": 3,
+"tm_id": "2699877",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2008-05-14",
+"m": "Shenzhen Xiangxue Shangqingyin",
+"v": "Liaoning FC",
+"gm": 4,
+"gv": 0,
+"tm_id": "2699879",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2008-05-14",
+"m": "Dalian Shide",
+"v": "Shaanxi Chanba",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699881",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2008-05-14",
+"m": "Changchun Yatai",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699880",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2008-05-14",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Hubei Wuhan (-2008)",
+"gm": 3,
+"gv": 0,
+"tm_id": "2699883",
+"lances": [
+{
+"lado": "home",
+"jogador": "Éric Scott",
+"tm_jogador": "26850",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+}
+]
+},
+{
+"rodada": 8,
+"data": "2008-05-17",
+"m": "Guangzhou GPC",
+"v": "Zhejiang Greentown",
+"gm": 1,
+"gv": 3,
+"tm_id": "2699882",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2008-05-17",
+"m": "Tianjin Teda",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699884",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2008-05-17",
+"m": "Changsha Ginde",
+"v": "Chengdu Blades",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699886",
+"lances": []
+},
+{
+"rodada": 8,
+"data": "2008-05-18",
+"m": "Henan Jianye",
+"v": "Qingdao Jonoon",
+"gm": 2,
+"gv": 0,
+"tm_id": "2699885",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2008-09-06",
+"m": "Shenzhen Xiangxue Shangqingyin",
+"v": "Chengdu Blades",
+"gm": 0,
+"gv": 0,
+"tm_id": "2699887",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2008-09-06",
+"m": "Hubei Wuhan (-2008)",
+"v": "Tianjin Teda",
+"gm": 0,
+"gv": 3,
+"tm_id": "2699890",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2008-09-06",
+"m": "Guangzhou GPC",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 0,
+"gv": 1,
+"tm_id": "2699891",
+"lances": [
+{
+"lado": "away",
+"jogador": "Emil Martínez",
+"tm_jogador": "62250",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+}
+]
+},
+{
+"rodada": 9,
+"data": "2008-09-06",
+"m": "Dalian Shide",
+"v": "Beijing Guoan",
+"gm": 3,
+"gv": 1,
+"tm_id": "2699893",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2008-09-07",
+"m": "Changchun Yatai",
+"v": "Liaoning FC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2699894",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2008-09-07",
+"m": "Shaanxi Chanba",
+"v": "Zhejiang Greentown",
+"gm": 2,
+"gv": 2,
+"tm_id": "2699892",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2008-09-07",
+"m": "Henan Jianye",
+"v": "Changsha Ginde",
+"gm": 0,
+"gv": 1,
+"tm_id": "2699888",
+"lances": []
+},
+{
+"rodada": 9,
+"data": "2008-09-07",
+"m": "Shandong Luneng Taishan",
+"v": "Qingdao Jonoon",
+"gm": 2,
+"gv": 1,
+"tm_id": "2699889",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2008-06-05",
+"m": "Zhejiang Greentown",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699897",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2008-06-15",
+"m": "Tianjin Teda",
+"v": "Guangzhou GPC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2699899",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2008-06-25",
+"m": "Shenzhen Xiangxue Shangqingyin",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 2,
+"tm_id": "2699895",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2008-06-25",
+"m": "Qingdao Jonoon",
+"v": "Hubei Wuhan (-2008)",
+"gm": 3,
+"gv": 0,
+"tm_id": "2699900",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2008-06-25",
+"m": "Dalian Shide",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2699896",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2008-06-25",
+"m": "Changsha Ginde",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 1,
+"tm_id": "2699901",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2008-06-25",
+"m": "Henan Jianye",
+"v": "Chengdu Blades",
+"gm": 0,
+"gv": 0,
+"tm_id": "2699902",
+"lances": []
+},
+{
+"rodada": 10,
+"data": "2008-06-25",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Shaanxi Chanba",
+"gm": 2,
+"gv": 0,
+"tm_id": "2699898",
+"lances": [
+{
+"lado": "home",
+"jogador": "Wai-Chiu Ng",
+"tm_jogador": "156509",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Kewei Zheng",
+"tm_jogador": "185659",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Chen Jiang",
+"tm_jogador": "120312",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Kun Jiang",
+"tm_jogador": "148860",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 11,
+"data": "2008-06-28",
+"m": "Guangzhou GPC",
+"v": "Qingdao Jonoon",
+"gm": 3,
+"gv": 2,
+"tm_id": "2699906",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2008-06-28",
+"m": "Shaanxi Chanba",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 0,
+"tm_id": "2699907",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2008-06-28",
+"m": "Henan Jianye",
+"v": "Shenzhen Xiangxue Shangqingyin",
+"gm": 2,
+"gv": 1,
+"tm_id": "2699903",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2008-06-28",
+"m": "Shandong Luneng Taishan",
+"v": "Chengdu Blades",
+"gm": 2,
+"gv": 1,
+"tm_id": "2699904",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2008-06-28",
+"m": "Liaoning FC",
+"v": "Zhejiang Greentown",
+"gm": 0,
+"gv": 1,
+"tm_id": "2699908",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2008-06-29",
+"m": "Hubei Wuhan (-2008)",
+"v": "Changsha Ginde",
+"gm": 0,
+"gv": 3,
+"tm_id": "2699905",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2008-06-29",
+"m": "Changchun Yatai",
+"v": "Dalian Shide",
+"gm": 2,
+"gv": 0,
+"tm_id": "2699909",
+"lances": []
+},
+{
+"rodada": 11,
+"data": "2008-06-29",
+"m": "Beijing Guoan",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 0,
+"gv": 2,
+"tm_id": "2700434",
+"lances": [
+{
+"lado": "away",
+"jogador": "Tao Yu",
+"tm_jogador": "116517",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Kun Jiang",
+"tm_jogador": "148860",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2008-07-01",
+"m": "Zhejiang Greentown",
+"v": "Changchun Yatai",
+"gm": 3,
+"gv": 0,
+"tm_id": "2699911",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2008-07-02",
+"m": "Qingdao Jonoon",
+"v": "Shaanxi Chanba",
+"gm": 1,
+"gv": 3,
+"tm_id": "2699914",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2008-07-02",
+"m": "Shenzhen Xiangxue Shangqingyin",
+"v": "Dalian Shide",
+"gm": 0,
+"gv": 0,
+"tm_id": "2699910",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2008-07-02",
+"m": "Tianjin Teda",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 3,
+"tm_id": "2699913",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2008-07-02",
+"m": "Henan Jianye",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 2,
+"tm_id": "2699917",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2008-07-02",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699912",
+"lances": [
+{
+"lado": "home",
+"jogador": "Liang Cheng",
+"tm_jogador": "29062",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Xinxin Wang",
+"tm_jogador": "25373",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 12,
+"data": "2008-07-02",
+"m": "Chengdu Blades",
+"v": "Hubei Wuhan (-2008)",
+"gm": 3,
+"gv": 0,
+"tm_id": "2699916",
+"lances": []
+},
+{
+"rodada": 12,
+"data": "2008-07-03",
+"m": "Changsha Ginde",
+"v": "Guangzhou GPC",
+"gm": 4,
+"gv": 2,
+"tm_id": "2699915",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2008-07-05",
+"m": "Dalian Shide",
+"v": "Zhejiang Greentown",
+"gm": 0,
+"gv": 0,
+"tm_id": "2699925",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2008-07-05",
+"m": "Shandong Luneng Taishan",
+"v": "Shenzhen Xiangxue Shangqingyin",
+"gm": 2,
+"gv": 1,
+"tm_id": "2699918",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2008-07-06",
+"m": "Liaoning FC",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 2,
+"tm_id": "2699923",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2008-07-06",
+"m": "Shaanxi Chanba",
+"v": "Changsha Ginde",
+"gm": 2,
+"gv": 1,
+"tm_id": "2699921",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2008-07-06",
+"m": "Hubei Wuhan (-2008)",
+"v": "Henan Jianye",
+"gm": 0,
+"gv": 3,
+"tm_id": "2699919",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2008-07-06",
+"m": "Guangzhou GPC",
+"v": "Chengdu Blades",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699920",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2008-07-06",
+"m": "Beijing Guoan",
+"v": "Qingdao Jonoon",
+"gm": 1,
+"gv": 0,
+"tm_id": "2699922",
+"lances": []
+},
+{
+"rodada": 13,
+"data": "2008-07-06",
+"m": "Changchun Yatai",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 2,
+"gv": 2,
+"tm_id": "2699924",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jinsong Cao",
+"tm_jogador": "147765",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Matías Marchesini",
+"tm_jogador": "202306",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Hámilton Ricard",
+"tm_jogador": "103230",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "Penalty goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Gabriel Melkam",
+"tm_jogador": "1154",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2008-07-12",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Dalian Shide",
+"gm": 3,
+"gv": 1,
+"tm_id": "2699927",
+"lances": [
+{
+"lado": "home",
+"jogador": "Liang Cheng",
+"tm_jogador": "29062",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Wei Du",
+"tm_jogador": "34190",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Kun Jiang",
+"tm_jogador": "148860",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Kai Li",
+"tm_jogador": "201761",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+}
+]
+},
+{
+"rodada": 14,
+"data": "2008-07-12",
+"m": "Tianjin Teda",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 2,
+"tm_id": "2699928",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2008-07-12",
+"m": "Changsha Ginde",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699930",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2008-07-12",
+"m": "Henan Jianye",
+"v": "Guangzhou GPC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2699932",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2008-07-12",
+"m": "Shandong Luneng Taishan",
+"v": "Hubei Wuhan (-2008)",
+"gm": 3,
+"gv": 0,
+"tm_id": "2699933",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2008-07-13",
+"m": "Qingdao Jonoon",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 1,
+"tm_id": "2699929",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2008-07-13",
+"m": "Shenzhen Xiangxue Shangqingyin",
+"v": "Zhejiang Greentown",
+"gm": 0,
+"gv": 1,
+"tm_id": "2699926",
+"lances": []
+},
+{
+"rodada": 14,
+"data": "2008-07-13",
+"m": "Chengdu Blades",
+"v": "Shaanxi Chanba",
+"gm": 0,
+"gv": 1,
+"tm_id": "2699931",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2008-08-30",
+"m": "Guangzhou GPC",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 0,
+"tm_id": "2699935",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2008-08-30",
+"m": "Shaanxi Chanba",
+"v": "Henan Jianye",
+"gm": 2,
+"gv": 1,
+"tm_id": "2699936",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2008-08-30",
+"m": "Chengdu Blades",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699937",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2008-08-30",
+"m": "Dalian Shide",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699940",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2008-08-30",
+"m": "Zhejiang Greentown",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699941",
+"lances": [
+{
+"lado": "home",
+"jogador": "Valdo",
+"tm_jogador": "143786",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 15,
+"data": "2008-08-30",
+"m": "Liaoning FC",
+"v": "Changsha Ginde",
+"gm": 1,
+"gv": 0,
+"tm_id": "2699938",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2008-08-31",
+"m": "Qingdao Jonoon",
+"v": "Changchun Yatai",
+"gm": 2,
+"gv": 2,
+"tm_id": "2699939",
+"lances": []
+},
+{
+"rodada": 15,
+"data": "2008-09-01",
+"m": "Hubei Wuhan (-2008)",
+"v": "Shenzhen Xiangxue Shangqingyin",
+"gm": 0,
+"gv": 3,
+"tm_id": "2699934",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2008-09-12",
+"m": "Zhejiang Greentown",
+"v": "Tianjin Teda",
+"gm": 0,
+"gv": 1,
+"tm_id": "2699943",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2008-09-13",
+"m": "Guangzhou GPC",
+"v": "Hubei Wuhan (-2008)",
+"gm": 3,
+"gv": 0,
+"tm_id": "2699949",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2008-09-13",
+"m": "Changchun Yatai",
+"v": "Changsha Ginde",
+"gm": 0,
+"gv": 0,
+"tm_id": "2699945",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2008-09-13",
+"m": "Liaoning FC",
+"v": "Chengdu Blades",
+"gm": 0,
+"gv": 0,
+"tm_id": "2699946",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2008-09-13",
+"m": "Henan Jianye",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 2,
+"tm_id": "2699947",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2008-09-15",
+"m": "Qingdao Jonoon",
+"v": "Dalian Shide",
+"gm": 2,
+"gv": 1,
+"tm_id": "2699944",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2008-09-15",
+"m": "Shaanxi Chanba",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 2,
+"tm_id": "2699948",
+"lances": []
+},
+{
+"rodada": 16,
+"data": "2008-09-15",
+"m": "Shenzhen Xiangxue Shangqingyin",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 2,
+"gv": 0,
+"tm_id": "2699942",
+"lances": [
+{
+"lado": "home",
+"jogador": "Johnson Macaba",
+"tm_jogador": "56547",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Johnson Macaba",
+"tm_jogador": "56547",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 17,
+"data": "2008-09-20",
+"m": "Guangzhou GPC",
+"v": "Shenzhen Xiangxue Shangqingyin",
+"gm": 1,
+"gv": 0,
+"tm_id": "2699950",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2008-09-20",
+"m": "Hubei Wuhan (-2008)",
+"v": "Shaanxi Chanba",
+"gm": 0,
+"gv": 3,
+"tm_id": "2699951",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2008-09-20",
+"m": "Shandong Luneng Taishan",
+"v": "Beijing Guoan",
+"gm": 2,
+"gv": 0,
+"tm_id": "2699952",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2008-09-21",
+"m": "Changsha Ginde",
+"v": "Dalian Shide",
+"gm": 0,
+"gv": 0,
+"tm_id": "2699955",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2008-09-21",
+"m": "Chengdu Blades",
+"v": "Changchun Yatai",
+"gm": 1,
+"gv": 2,
+"tm_id": "2699954",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2008-09-21",
+"m": "Qingdao Jonoon",
+"v": "Zhejiang Greentown",
+"gm": 2,
+"gv": 1,
+"tm_id": "2699956",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2008-09-21",
+"m": "Liaoning FC",
+"v": "Henan Jianye",
+"gm": 0,
+"gv": 0,
+"tm_id": "2699953",
+"lances": []
+},
+{
+"rodada": 17,
+"data": "2008-09-21",
+"m": "Tianjin Teda",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699957",
+"lances": [
+{
+"lado": "home",
+"jogador": "Yang Cao",
+"tm_jogador": "35227",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Zhanbo Xiao",
+"tm_jogador": "74185",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 18,
+"data": "2008-09-27",
+"m": "Shaanxi Chanba",
+"v": "Guangzhou GPC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699965",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2008-09-27",
+"m": "Zhejiang Greentown",
+"v": "Changsha Ginde",
+"gm": 3,
+"gv": 0,
+"tm_id": "2699960",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2008-09-27",
+"m": "Dalian Shide",
+"v": "Chengdu Blades",
+"gm": 1,
+"gv": 2,
+"tm_id": "2699961",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2008-09-27",
+"m": "Changchun Yatai",
+"v": "Henan Jianye",
+"gm": 0,
+"gv": 0,
+"tm_id": "2699962",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2008-09-27",
+"m": "Liaoning FC",
+"v": "Shandong Luneng Taishan",
+"gm": 2,
+"gv": 4,
+"tm_id": "2699963",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2008-09-28",
+"m": "Shenzhen Xiangxue Shangqingyin",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699958",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2008-09-28",
+"m": "Beijing Guoan",
+"v": "Hubei Wuhan (-2008)",
+"gm": 3,
+"gv": 0,
+"tm_id": "2699964",
+"lances": []
+},
+{
+"rodada": 18,
+"data": "2008-09-28",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Qingdao Jonoon",
+"gm": 4,
+"gv": 1,
+"tm_id": "2699959",
+"lances": [
+{
+"lado": "home",
+"jogador": "Emil Martínez",
+"tm_jogador": "62250",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Long Zheng",
+"tm_jogador": "133815",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hámilton Ricard",
+"tm_jogador": "103230",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hámilton Ricard",
+"tm_jogador": "103230",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+4,
+1
+]
+}
+]
+},
+{
+"rodada": 19,
+"data": "2008-10-02",
+"m": "Hubei Wuhan (-2008)",
+"v": "Liaoning FC",
+"gm": 0,
+"gv": 3,
+"tm_id": "2699968",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2008-10-02",
+"m": "Guangzhou GPC",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699967",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2008-10-02",
+"m": "Qingdao Jonoon",
+"v": "Tianjin Teda",
+"gm": 0,
+"gv": 1,
+"tm_id": "2699973",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2008-10-02",
+"m": "Chengdu Blades",
+"v": "Zhejiang Greentown",
+"gm": 2,
+"gv": 2,
+"tm_id": "2699971",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2008-10-02",
+"m": "Shaanxi Chanba",
+"v": "Shenzhen Xiangxue Shangqingyin",
+"gm": 1,
+"gv": 0,
+"tm_id": "2699966",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2008-10-02",
+"m": "Shandong Luneng Taishan",
+"v": "Changchun Yatai",
+"gm": 3,
+"gv": 1,
+"tm_id": "2699969",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2008-10-02",
+"m": "Henan Jianye",
+"v": "Dalian Shide",
+"gm": 3,
+"gv": 0,
+"tm_id": "2699970",
+"lances": []
+},
+{
+"rodada": 19,
+"data": "2008-10-02",
+"m": "Changsha Ginde",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699972",
+"lances": [
+{
+"lado": "home",
+"jogador": "Sandro",
+"tm_jogador": "103225",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Hámilton Ricard",
+"tm_jogador": "103230",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2008-10-05",
+"m": "Tianjin Teda",
+"v": "Changsha Ginde",
+"gm": 2,
+"gv": 0,
+"tm_id": "2699975",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2008-10-05",
+"m": "Guangzhou GPC",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 2,
+"tm_id": "2699980",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2008-10-05",
+"m": "Dalian Shide",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 0,
+"tm_id": "2699978",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2008-10-05",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Chengdu Blades",
+"gm": 2,
+"gv": 0,
+"tm_id": "2699976",
+"lances": [
+{
+"lado": "home",
+"jogador": "Hámilton Ricard",
+"tm_jogador": "103230",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+}
+]
+},
+{
+"rodada": 20,
+"data": "2008-10-05",
+"m": "Shenzhen Xiangxue Shangqingyin",
+"v": "Qingdao Jonoon",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699974",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2008-10-05",
+"m": "Zhejiang Greentown",
+"v": "Henan Jianye",
+"gm": 2,
+"gv": 0,
+"tm_id": "2699977",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2008-10-05",
+"m": "Changchun Yatai",
+"v": "Hubei Wuhan (-2008)",
+"gm": 3,
+"gv": 0,
+"tm_id": "2699979",
+"lances": []
+},
+{
+"rodada": 20,
+"data": "2008-10-05",
+"m": "Beijing Guoan",
+"v": "Shaanxi Chanba",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699981",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2008-10-10",
+"m": "Hubei Wuhan (-2008)",
+"v": "Dalian Shide",
+"gm": 0,
+"gv": 3,
+"tm_id": "2699985",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2008-10-11",
+"m": "Changchun Yatai",
+"v": "Guangzhou GPC",
+"gm": 6,
+"gv": 0,
+"tm_id": "2699984",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2008-10-11",
+"m": "Chengdu Blades",
+"v": "Tianjin Teda",
+"gm": 0,
+"gv": 2,
+"tm_id": "2699988",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2008-10-11",
+"m": "Changsha Ginde",
+"v": "Qingdao Jonoon",
+"gm": 1,
+"gv": 5,
+"tm_id": "2699989",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2008-10-11",
+"m": "Shandong Luneng Taishan",
+"v": "Zhejiang Greentown",
+"gm": 2,
+"gv": 1,
+"tm_id": "2699986",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2008-10-11",
+"m": "Henan Jianye",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 0,
+"gv": 2,
+"tm_id": "2699987",
+"lances": [
+{
+"lado": "away",
+"jogador": "Wei Qiao",
+"tm_jogador": "148183",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "Own goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Éric Scott",
+"tm_jogador": "26850",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+}
+]
+},
+{
+"rodada": 21,
+"data": "2008-10-12",
+"m": "Beijing Guoan",
+"v": "Shenzhen Xiangxue Shangqingyin",
+"gm": 1,
+"gv": 0,
+"tm_id": "2699982",
+"lances": []
+},
+{
+"rodada": 21,
+"data": "2008-10-13",
+"m": "Shaanxi Chanba",
+"v": "Liaoning FC",
+"gm": 3,
+"gv": 0,
+"tm_id": "2699983",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2008-10-18",
+"m": "Dalian Shide",
+"v": "Guangzhou GPC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2699995",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2008-10-18",
+"m": "Shenzhen Xiangxue Shangqingyin",
+"v": "Changsha Ginde",
+"gm": 0,
+"gv": 0,
+"tm_id": "2699990",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2008-10-18",
+"m": "Zhejiang Greentown",
+"v": "Hubei Wuhan (-2008)",
+"gm": 3,
+"gv": 0,
+"tm_id": "2699994",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2008-10-18",
+"m": "Liaoning FC",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 2,
+"tm_id": "2699997",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2008-10-18",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Shandong Luneng Taishan",
+"gm": 3,
+"gv": 2,
+"tm_id": "2699993",
+"lances": [
+{
+"lado": "home",
+"jogador": "Emil Martínez",
+"tm_jogador": "62250",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Hámilton Ricard",
+"tm_jogador": "103230",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+0
+]
+},
+{
+"lado": "home",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Aleksandar Zivkovic",
+"tm_jogador": "28708",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Wei Du",
+"tm_jogador": "34190",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "Second yellow card",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Jinyu Li",
+"tm_jogador": "50501",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 22,
+"data": "2008-10-18",
+"m": "Qingdao Jonoon",
+"v": "Chengdu Blades",
+"gm": 1,
+"gv": 0,
+"tm_id": "2699991",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2008-10-18",
+"m": "Tianjin Teda",
+"v": "Henan Jianye",
+"gm": 2,
+"gv": 1,
+"tm_id": "2699992",
+"lances": []
+},
+{
+"rodada": 22,
+"data": "2008-10-18",
+"m": "Changchun Yatai",
+"v": "Shaanxi Chanba",
+"gm": 1,
+"gv": 0,
+"tm_id": "2699996",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2008-10-22",
+"m": "Shandong Luneng Taishan",
+"v": "Tianjin Teda",
+"gm": 1,
+"gv": 1,
+"tm_id": "2700003",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2008-10-22",
+"m": "Qingdao Jonoon",
+"v": "Henan Jianye",
+"gm": 0,
+"gv": 0,
+"tm_id": "2700004",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2008-10-22",
+"m": "Liaoning FC",
+"v": "Shenzhen Xiangxue Shangqingyin",
+"gm": 1,
+"gv": 2,
+"tm_id": "2699998",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2008-10-22",
+"m": "Hubei Wuhan (-2008)",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 0,
+"gv": 3,
+"tm_id": "2700002",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2008-10-22",
+"m": "Chengdu Blades",
+"v": "Changsha Ginde",
+"gm": 0,
+"gv": 1,
+"tm_id": "2700005",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2008-10-22",
+"m": "Shaanxi Chanba",
+"v": "Dalian Shide",
+"gm": 2,
+"gv": 0,
+"tm_id": "2700000",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2008-10-22",
+"m": "Beijing Guoan",
+"v": "Changchun Yatai",
+"gm": 2,
+"gv": 1,
+"tm_id": "2699999",
+"lances": []
+},
+{
+"rodada": 23,
+"data": "2008-10-22",
+"m": "Zhejiang Greentown",
+"v": "Guangzhou GPC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2700001",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2008-10-25",
+"m": "Qingdao Jonoon",
+"v": "Shandong Luneng Taishan",
+"gm": 1,
+"gv": 1,
+"tm_id": "2700008",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2008-10-25",
+"m": "Chengdu Blades",
+"v": "Shenzhen Xiangxue Shangqingyin",
+"gm": 3,
+"gv": 1,
+"tm_id": "2700006",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2008-10-26",
+"m": "Tianjin Teda",
+"v": "Hubei Wuhan (-2008)",
+"gm": 3,
+"gv": 0,
+"tm_id": "2700009",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2008-10-26",
+"m": "Liaoning FC",
+"v": "Changchun Yatai",
+"gm": 3,
+"gv": 0,
+"tm_id": "2700013",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2008-10-26",
+"m": "Changsha Ginde",
+"v": "Henan Jianye",
+"gm": 0,
+"gv": 0,
+"tm_id": "2700007",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2008-10-26",
+"m": "Zhejiang Greentown",
+"v": "Shaanxi Chanba",
+"gm": 2,
+"gv": 1,
+"tm_id": "2700011",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2008-10-26",
+"m": "Beijing Guoan",
+"v": "Dalian Shide",
+"gm": 2,
+"gv": 1,
+"tm_id": "2700012",
+"lances": []
+},
+{
+"rodada": 24,
+"data": "2008-10-26",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Guangzhou GPC",
+"gm": 3,
+"gv": 2,
+"tm_id": "2700010",
+"lances": [
+{
+"lado": "away",
+"jogador": "Luís Ramírez",
+"tm_jogador": "77771",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Diego Barcellos",
+"tm_jogador": "55253",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Wei Du",
+"tm_jogador": "34190",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Hámilton Ricard",
+"tm_jogador": "103230",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Éric Scott",
+"tm_jogador": "26850",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2008-11-01",
+"m": "Shaanxi Chanba",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 1,
+"gv": 4,
+"tm_id": "2700017",
+"lances": [
+{
+"lado": "away",
+"jogador": "Jianqing Mao",
+"tm_jogador": "63548",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Emil Martínez",
+"tm_jogador": "62250",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Hámilton Ricard",
+"tm_jogador": "103230",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Emil Martínez",
+"tm_jogador": "62250",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Yun Wang",
+"tm_jogador": "211190",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+}
+]
+},
+{
+"rodada": 25,
+"data": "2008-11-01",
+"m": "Chengdu Blades",
+"v": "Henan Jianye",
+"gm": 0,
+"gv": 0,
+"tm_id": "2700021",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2008-11-02",
+"m": "Hubei Wuhan (-2008)",
+"v": "Qingdao Jonoon",
+"gm": 0,
+"gv": 3,
+"tm_id": "2700019",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2008-11-02",
+"m": "Shandong Luneng Taishan",
+"v": "Changsha Ginde",
+"gm": 4,
+"gv": 1,
+"tm_id": "2700020",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2008-11-02",
+"m": "Guangzhou GPC",
+"v": "Tianjin Teda",
+"gm": 4,
+"gv": 3,
+"tm_id": "2700018",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2008-11-02",
+"m": "Liaoning FC",
+"v": "Dalian Shide",
+"gm": 0,
+"gv": 0,
+"tm_id": "2700015",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2008-11-02",
+"m": "Changchun Yatai",
+"v": "Shenzhen Xiangxue Shangqingyin",
+"gm": 4,
+"gv": 2,
+"tm_id": "2700014",
+"lances": []
+},
+{
+"rodada": 25,
+"data": "2008-11-02",
+"m": "Beijing Guoan",
+"v": "Zhejiang Greentown",
+"gm": 1,
+"gv": 0,
+"tm_id": "2700016",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2008-11-08",
+"m": "Dalian Shide",
+"v": "Changchun Yatai",
+"gm": 2,
+"gv": 3,
+"tm_id": "2700029",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2008-11-08",
+"m": "Chengdu Blades",
+"v": "Shandong Luneng Taishan",
+"gm": 2,
+"gv": 4,
+"tm_id": "2700023",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2008-11-08",
+"m": "Shenzhen Xiangxue Shangqingyin",
+"v": "Henan Jianye",
+"gm": 3,
+"gv": 1,
+"tm_id": "2700022",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2008-11-08",
+"m": "Tianjin Teda",
+"v": "Shaanxi Chanba",
+"gm": 1,
+"gv": 0,
+"tm_id": "2700026",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2008-11-08",
+"m": "Zhejiang Greentown",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2700028",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2008-11-08",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 1,
+"tm_id": "2700027",
+"lances": [
+{
+"lado": "home",
+"jogador": "Jianqing Mao",
+"tm_jogador": "63548",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Wenhui Du",
+"tm_jogador": "147771",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+}
+]
+},
+{
+"rodada": 26,
+"data": "2008-11-09",
+"m": "Changsha Ginde",
+"v": "Hubei Wuhan (-2008)",
+"gm": 3,
+"gv": 0,
+"tm_id": "2700024",
+"lances": []
+},
+{
+"rodada": 26,
+"data": "2008-11-09",
+"m": "Qingdao Jonoon",
+"v": "Guangzhou GPC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2700025",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2008-11-12",
+"m": "Hubei Wuhan (-2008)",
+"v": "Chengdu Blades",
+"gm": 0,
+"gv": 3,
+"tm_id": "2700036",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2008-11-12",
+"m": "Dalian Shide",
+"v": "Shenzhen Xiangxue Shangqingyin",
+"gm": 2,
+"gv": 1,
+"tm_id": "2700030",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2008-11-12",
+"m": "Liaoning FC",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 4,
+"gv": 4,
+"tm_id": "2700032",
+"lances": [
+{
+"lado": "away",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Éric Scott",
+"tm_jogador": "26850",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "away",
+"jogador": "Emil Martínez",
+"tm_jogador": "62250",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+3
+]
+},
+{
+"lado": "away",
+"jogador": "Éric Scott",
+"tm_jogador": "26850",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Junzhe Zhao",
+"tm_jogador": "63550",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Xu Yang",
+"tm_jogador": "140382",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Chao Wang",
+"tm_jogador": "381807",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "Red card",
+"placar": null
+},
+{
+"lado": "home",
+"jogador": "Xu Yang",
+"tm_jogador": "140382",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+3,
+4
+]
+},
+{
+"lado": "home",
+"jogador": "Xiaohui Qu",
+"tm_jogador": "211187",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+4,
+4
+]
+}
+]
+},
+{
+"rodada": 27,
+"data": "2008-11-12",
+"m": "Shandong Luneng Taishan",
+"v": "Henan Jianye",
+"gm": 1,
+"gv": 0,
+"tm_id": "2700037",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2008-11-12",
+"m": "Shaanxi Chanba",
+"v": "Qingdao Jonoon",
+"gm": 0,
+"gv": 2,
+"tm_id": "2700034",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2008-11-12",
+"m": "Guangzhou GPC",
+"v": "Changsha Ginde",
+"gm": 0,
+"gv": 0,
+"tm_id": "2700035",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2008-11-12",
+"m": "Changchun Yatai",
+"v": "Zhejiang Greentown",
+"gm": 2,
+"gv": 2,
+"tm_id": "2700031",
+"lances": []
+},
+{
+"rodada": 27,
+"data": "2008-11-12",
+"m": "Beijing Guoan",
+"v": "Tianjin Teda",
+"gm": 2,
+"gv": 2,
+"tm_id": "2700033",
+"lances": []
+},
+{
+"rodada": 28,
+"data": "2008-11-16",
+"m": "Henan Jianye",
+"v": "Hubei Wuhan (-2008)",
+"gm": 3,
+"gv": 0,
+"tm_id": "2700039",
+"lances": []
+},
+{
+"rodada": 28,
+"data": "2008-11-16",
+"m": "Shenzhen Xiangxue Shangqingyin",
+"v": "Shandong Luneng Taishan",
+"gm": 3,
+"gv": 2,
+"tm_id": "2700038",
+"lances": []
+},
+{
+"rodada": 28,
+"data": "2008-11-16",
+"m": "Chengdu Blades",
+"v": "Guangzhou GPC",
+"gm": 1,
+"gv": 1,
+"tm_id": "2700040",
+"lances": []
+},
+{
+"rodada": 28,
+"data": "2008-11-16",
+"m": "Changsha Ginde",
+"v": "Shaanxi Chanba",
+"gm": 1,
+"gv": 1,
+"tm_id": "2700041",
+"lances": []
+},
+{
+"rodada": 28,
+"data": "2008-11-16",
+"m": "Qingdao Jonoon",
+"v": "Beijing Guoan",
+"gm": 1,
+"gv": 2,
+"tm_id": "2700042",
+"lances": []
+},
+{
+"rodada": 28,
+"data": "2008-11-16",
+"m": "Tianjin Teda",
+"v": "Liaoning FC",
+"gm": 2,
+"gv": 0,
+"tm_id": "2700043",
+"lances": []
+},
+{
+"rodada": 28,
+"data": "2008-11-16",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Changchun Yatai",
+"gm": 3,
+"gv": 2,
+"tm_id": "2700044",
+"lances": [
+{
+"lado": "away",
+"jogador": "Dong Wang",
+"tm_jogador": "63539",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+1
+]
+},
+{
+"lado": "away",
+"jogador": "Jinsong Cao",
+"tm_jogador": "147765",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+0,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Ji Sun",
+"tm_jogador": "35230",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Lin Gao",
+"tm_jogador": "74160",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+},
+{
+"lado": "home",
+"jogador": "Liang Cheng",
+"tm_jogador": "29062",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "Goal",
+"placar": [
+3,
+2
+]
+}
+]
+},
+{
+"rodada": 28,
+"data": "2008-11-16",
+"m": "Zhejiang Greentown",
+"v": "Dalian Shide",
+"gm": 1,
+"gv": 1,
+"tm_id": "2700045",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2008-11-23",
+"m": "Hubei Wuhan (-2008)",
+"v": "Shandong Luneng Taishan",
+"gm": 0,
+"gv": 3,
+"tm_id": "2700053",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2008-11-23",
+"m": "Zhejiang Greentown",
+"v": "Shenzhen Xiangxue Shangqingyin",
+"gm": 2,
+"gv": 3,
+"tm_id": "2700046",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2008-11-23",
+"m": "Dalian Shide",
+"v": "Shanghai Shenhua Liansheng",
+"gm": 0,
+"gv": 0,
+"tm_id": "2700047",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2008-11-23",
+"m": "Changchun Yatai",
+"v": "Tianjin Teda",
+"gm": 0,
+"gv": 2,
+"tm_id": "2700048",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2008-11-23",
+"m": "Liaoning FC",
+"v": "Qingdao Jonoon",
+"gm": 3,
+"gv": 2,
+"tm_id": "2700049",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2008-11-23",
+"m": "Beijing Guoan",
+"v": "Changsha Ginde",
+"gm": 1,
+"gv": 0,
+"tm_id": "2700050",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2008-11-23",
+"m": "Shaanxi Chanba",
+"v": "Chengdu Blades",
+"gm": 3,
+"gv": 0,
+"tm_id": "2700051",
+"lances": []
+},
+{
+"rodada": 29,
+"data": "2008-11-23",
+"m": "Guangzhou GPC",
+"v": "Henan Jianye",
+"gm": 4,
+"gv": 2,
+"tm_id": "2700052",
+"lances": []
+},
+{
+"rodada": 30,
+"data": "2008-11-30",
+"m": "Shenzhen Xiangxue Shangqingyin",
+"v": "Hubei Wuhan (-2008)",
+"gm": 3,
+"gv": 0,
+"tm_id": "2700054",
+"lances": []
+},
+{
+"rodada": 30,
+"data": "2008-11-30",
+"m": "Changsha Ginde",
+"v": "Liaoning FC",
+"gm": 1,
+"gv": 0,
+"tm_id": "2700058",
+"lances": []
+},
+{
+"rodada": 30,
+"data": "2008-11-30",
+"m": "Shanghai Shenhua Liansheng",
+"v": "Zhejiang Greentown",
+"gm": 2,
+"gv": 2,
+"tm_id": "2700061",
+"lances": [
+{
+"lado": "home",
+"jogador": "Justo Meza",
+"tm_jogador": "858813",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+0
+]
+},
+{
+"lado": "away",
+"jogador": "Karim Benounes",
+"tm_jogador": "140639",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+1,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Liang Cheng",
+"tm_jogador": "29062",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "Goal",
+"placar": [
+2,
+1
+]
+},
+{
+"lado": "home",
+"jogador": "Hámilton Ricard",
+"tm_jogador": "103230",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "Missed penalty",
+"placar": null
+},
+{
+"lado": "away",
+"jogador": "Yang Tan",
+"tm_jogador": "156516",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "Goal",
+"placar": [
+2,
+2
+]
+}
+]
+},
+{
+"rodada": 30,
+"data": "2008-11-30",
+"m": "Shandong Luneng Taishan",
+"v": "Guangzhou GPC",
+"gm": 0,
+"gv": 0,
+"tm_id": "2700055",
+"lances": []
+},
+{
+"rodada": 30,
+"data": "2008-11-30",
+"m": "Henan Jianye",
+"v": "Shaanxi Chanba",
+"gm": 1,
+"gv": 0,
+"tm_id": "2700056",
+"lances": []
+},
+{
+"rodada": 30,
+"data": "2008-11-30",
+"m": "Beijing Guoan",
+"v": "Chengdu Blades",
+"gm": 2,
+"gv": 0,
+"tm_id": "2700057",
+"lances": []
+},
+{
+"rodada": 30,
+"data": "2008-11-30",
+"m": "Changchun Yatai",
+"v": "Qingdao Jonoon",
+"gm": 3,
+"gv": 1,
+"tm_id": "2700059",
+"lances": []
+},
+{
+"rodada": 30,
+"data": "2008-11-30",
+"m": "Tianjin Teda",
+"v": "Dalian Shide",
+"gm": 5,
+"gv": 3,
+"tm_id": "2700060",
+"lances": []
+}
+]
