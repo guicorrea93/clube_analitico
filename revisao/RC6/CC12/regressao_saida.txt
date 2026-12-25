@@ -1,0 +1,42 @@
+===== ber-1: edições 63 -> 63; clubes 34 -> 32
+  total jogos: 2323 -> 2337
+  total gols: 8229 -> 8257
+  total sem_data: 318 -> 332
+  total fora: 0 -> 0
+  total ncls: 427 -> 436
+  clube SUMIU: Devonshire Recreation Club
+  clube SUMIU: West End Rovers
+  1963/64: p3: 'West End Rovers' -> 'Somerset Trojans'; classificação: saiu ['West End Rovers'] entrou ['Somerset Trojans']
+  1964/65: rebaixados: 'Devonshire Recreation Club|Southampton Rangers' -> 'Devonshire Cougars|Southampton Rangers'; classificação: saiu ['Devonshire Recreation Club'] entrou ['Devonshire Cougars']
+  1969/70: vice: '' -> "St. George's Colts"; p2: '' -> "St. George's Colts"; ncls: 1 -> 2; classificação: saiu [] entrou ["St. George's Colts"]
+  1974/75: jogos: 36 -> 34; gols: 112 -> 108; sem_data: 36 -> 34
+  1978/79: vice: 'Devonshire Recreation Club' -> 'Devonshire Cougars'; p2: 'Devonshire Recreation Club' -> 'Devonshire Cougars'; classificação: saiu ['Devonshire Recreation Club'] entrou ['Devonshire Cougars']
+  1995/96: rebaixados: '' -> 'Somerset Eagles|Somerset Trojans'
+  1996/97: sem_data: 79 -> 84
+  1997/98: p3: '' -> 'Boulevard Blazers'; ncls: 2 -> 10; rebaixados: '' -> 'Hotels International|PHC Zebras'; classificação: saiu [] entrou ['Boulevard Blazers', 'Devonshire Colts', 'Devonshire Cougars', 'Hotels International', 'North Village Community Club', 'PHC Zebras', 'Somerset Trojans', 'Southampton Rangers']
+  1998/99: rebaixados: '' -> 'Devonshire Cougars|Hamilton Parish'
+  1999/00: jogos: 44 -> 45; sem_data: 14 -> 15; rebaixados: "Boulevard Blazers|Southampton Rangers|St. David's" -> "Boulevard Blazers|St. David's"
+  2000/01: jogos: 53 -> 57; sem_data: 27 -> 29
+  2001/02: jogos: 54 -> 56; sem_data: 23 -> 26
+  2006/07: rebaixados: "PHC Zebras|Paget Lions|St. David's" -> "Paget Lions|St. David's"
+  2010/11: jogos: 81 -> 90; gols: 286 -> 318
+  2019/20: sem_data: 0 -> 5
+  -- varreduras no pacote atual (NOVO = não havia em 78959d9d):
+  clube com 2+ jogos no mesmo dia: 0 casos em 0 edições: 
+  [78959d9d] clube com 2+ jogos no mesmo dia: 0 casos em 0 edições:
+===== brb-1: edições 67 -> 67; clubes 51 -> 51
+  total jogos: 2250 -> 2251
+  total gols: 7662 -> 7662
+  total sem_data: 53 -> 53
+  total fora: 0 -> 0
+  total ncls: 344 -> 361
+  1951: vice: 'Carlton (Barbados)' -> 'Notre Dame SC'; p2: 'Carlton (Barbados)' -> 'Notre Dame SC'; p3: 'Notre Dame SC' -> 'Carlton (Barbados)'
+  1964: vice: '' -> 'Everton (Barbados)'; p2: '' -> 'Everton (Barbados)'; p3: '' -> 'Empire (Barbados)'; ncls: 1 -> 10; rebaixados: '' -> 'Pickwick Rovers'; classificação: saiu [] entrou ['Carlton (Barbados)', 'Combermere', 'Empire (Barbados)', 'Everton (Barbados)', 'Harrison College', 'Lodge School', 'Pickwick Rovers', 'Rangers (Barbados)', 'Weymouth Wales']
+  1967: p3: 'Empire (Barbados)' -> 'Everton (Barbados)'
+  1999: vice: 'Pride of Gall Hill' -> 'Youth Milan'; p2: 'Pride of Gall Hill' -> 'Youth Milan'; rebaixados: 'Empire (Barbados)' -> "Clarke's Hill|Empire (Barbados)"
+  2000: jogos: 42 -> 43
+  2001: vice: '' -> 'Youth Milan'; p2: '' -> 'Youth Milan'; p3: '' -> 'Notre Dame SC'; ncls: 1 -> 9; rebaixados: '' -> 'Pinelands'; classificação: saiu [] entrou ['Barbados U-21', 'Benfica (Barbados)', 'Brittons Hill', 'Haynesville United', 'Notre Dame SC', 'Pinelands', 'Pride of Gall Hill', 'Youth Milan']
+  2007: rebaixados: 'Eden Stars|Haggatt Hall' -> 'Eden Stars'
+  -- varreduras no pacote atual (NOVO = não havia em 78959d9d):
+  clube com 2+ jogos no mesmo dia: 0 casos em 0 edições: 
+  [78959d9d] clube com 2+ jogos no mesmo dia: 0 casos em 0 edições:

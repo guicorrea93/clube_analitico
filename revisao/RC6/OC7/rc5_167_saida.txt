@@ -1,0 +1,29 @@
+cok-1: 'data aproximada (RSSSF: de X a Y)' (intervalo) 6 (com data 6) por edição {'2007': 3, '2009': 3}; 'data entre' 0; 'early/end of...' 5 (com data 0)
+    ex.: 2007 2007-10-26 Nikao Sokattak 1-2 Avatiu: 'data aproximada (RSSSF: de 26 a 28/10)'
+    ex.: 2007 2007-10-26 Tupapa Maraerenga 2-0 Matavera: 'data aproximada (RSSSF: de 26 a 28/10)'
+    ex.: 2007 2007-10-26 Titikaveka 1-1 Takuvaine: 'data aproximada (RSSSF: de 26 a 28/10)'
+fij-1: 'data aproximada (RSSSF: de X a Y)' (intervalo) 67 (com data 67) por edição {'1999': 4, '2000': 7, '2001': 27, '2003': 11, '2004': 8, '2005': 9, '2006': 1}; 'data entre' 0; 'early/end of...' 1 (com data 0)
+    ex.: 1999 1999-09-10 Lautoka 1-0 Suva: 'data aproximada (RSSSF: de 10 a 12/09)'
+    ex.: 1999 1999-09-10 Nadi 2-2 Tavua: 'data aproximada (RSSSF: de 10 a 12/09)'
+    ex.: 1999 1999-09-10 Ba FC 2-1 Labasa: 'data aproximada (RSSSF: de 10 a 12/09)'
+fij-2: 'data aproximada (RSSSF: de X a Y)' (intervalo) 2 (com data 2) por edição {'1999': 2}; 'data entre' 0; 'early/end of...' 0 (com data 0)
+    ex.: 1999 1999-09-10 Rewa - Rakiraki: 'abandonado com 5-1; não vale na tabela; data aproximada (RSSSF: de 10 a 12/09)'
+    ex.: 1999 1999-09-10 Vatukoula - Nadroga: 'abandonado com 1-1; não vale na tabela; data aproximada (RSSSF: de 10 a 12/09)'
+ncl-2: 'data aproximada (RSSSF: de X a Y)' (intervalo) 0 (com data 0) por edição {}; 'data entre' 0; 'early/end of...' 3 (com data 0)
+nzl-1: 'data aproximada (RSSSF: de X a Y)' (intervalo) 85 (com data 85) por edição {'1997/98': 85}; 'data entre' 0; 'early/end of...' 0 (com data 0)
+    ex.: 1997/98 1997-11-01 Lower Hutt City 0-2 Miramar Rangers: 'data aproximada (RSSSF: de 1 a 2/11)'
+    ex.: 1997/98 1997-11-01 Napier City Rovers 3-3 Waitakere City: 'data aproximada (RSSSF: de 1 a 2/11)'
+    ex.: 1997/98 1997-11-01 North Shore United 2-3 Melville United: 'data aproximada (RSSSF: de 1 a 2/11)'
+nzl-copa: 'data aproximada (RSSSF: de X a Y)' (intervalo) 21 (com data 21) por edição {'2003': 2, '2006': 16, '2007': 3}; 'data entre' 0; 'early/end of...' 0 (com data 0)
+    ex.: 2003 2003-04-25 NZ Celtic Supporters 12-1 Glen Eden United: 'data da RSSSF; data aproximada (RSSSF: de 25 a 27/04)'
+    ex.: 2003 2003-04-25 Norwest United 1-2 Bohemian Celtic: 'data da RSSSF; data aproximada (RSSSF: de 25 a 27/04)'
+    ex.: 2006 2006-06-17 Central United 4-1 Bay Olympic: 'data da RSSSF; data aproximada (RSSSF: de 17 a 26/06)'
+tah-1: 'data aproximada (RSSSF: de X a Y)' (intervalo) 8 (com data 8) por edição {'1970': 4, '2006/07': 4}; 'data entre' 0; 'early/end of...' 0 (com data 0)
+    ex.: 1970 1970-05-03 AS Vénus 2-1 Central Sport: 'data aproximada (RSSSF: de 3 a 8/05)'
+    ex.: 1970 1970-05-03 AS Fei Pi 4-0 AS Excelsior: 'data aproximada (RSSSF: de 3 a 8/05)'
+    ex.: 1970 1970-05-03 AS Arue 0-1 AS Racing: 'data aproximada (RSSSF: de 3 a 8/05)'
+tah-copa: 'data aproximada (RSSSF: de X a Y)' (intervalo) 16 (com data 16) por edição {'2003': 4, '2005': 4, '2006': 8}; 'data entre' 0; 'early/end of...' 0 (com data 0)
+    ex.: 2003 2003-04-23 AS Tiare Hinano - AS Arue: 'vitória do AS Tiare Hinano sem placar conhecido (a RSSSF diz só quem venceu); data aproximada (RSSSF'
+    ex.: 2003 2003-04-23 AS PTT - AS Pirae: 'vitória do AS Pirae sem placar conhecido (a RSSSF diz só quem venceu); data aproximada (RSSSF: de 23'
+    ex.: 2003 2003-04-23 AS Tefana - AS Manu-Ura: 'vitória do AS Manu-Ura sem placar conhecido (a RSSSF diz só quem venceu); data aproximada (RSSSF: de'
+TOTAL com data e intervalo 'data aproximada (RSSSF: de X a Y)': 205

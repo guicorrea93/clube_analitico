@@ -1,0 +1,283 @@
+
+======== aru-1
+edições 89 -> 89; jogos 2481 -> 2485; classificação 540 -> 540; clubes 49 -> 49; artilheiros 0 -> 0; gols(autor) 802 -> 801
+rebaixados 45 -> 54
+clubes sumidos: ['Pan Am', 'Riverplate', 'Sportboys']
+clubes novos: ['Pan Am (Aruba)', 'Riverplate (Aruba)', 'Sportboys (Aruba)']
+  1930/31: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1938: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1939: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1940: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1941: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1943: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1944: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1945: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1946: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1948: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1949: rebaixados: [] -> ['La Fama']
+  1952/53: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1957: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1962/63: rebaixados: ['Riverplate'] -> ['Riverplate (Aruba)']
+  1969/70: rebaixados: ['Sportboys'] -> ['Sportboys (Aruba)']
+  1971/72: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1975: rebaixados: ['Sportboys'] -> ['Sportboys (Aruba)']
+  1979: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1980: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1982: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1986: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1987: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1988: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1989: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1990: rebaixados: ['Sportboys'] -> ['Sportboys (Aruba)']
+  1991: sem_data: 5 -> 4
+  1992: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1993: campeao: Riverplate -> Riverplate (Aruba)
+  1995: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1996: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1997: campeao: Riverplate -> Riverplate (Aruba); formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1998: jogos: 10 -> 13; sem_data: 9 -> 12
+  2000: ano: ('2000', '2000') -> ('2000', '2001'); fora: 3 -> 0
+  2001: jogos: 48 -> 49; sem_data: 39 -> 40
+  2003/04: rebaixados: [] -> ['Riverplate (Aruba)']
+  2006/07: rebaixados: ['Caiquetio'] -> ['Caiquetio', 'Juventud Tanki Leendert']
+  2009/10: rebaixados: ['Dakota'] -> ['Brazil Juniors', 'Dakota', 'Sportboys (Aruba)']
+  2011/12: rebaixados: ['Juventud Tanki Leendert'] -> ['Independiente Caravel', 'Juventud Tanki Leendert']
+  2013/14: rebaixados: ['Independiente Caravel'] -> ['Caiquetio', 'Independiente Caravel']
+  2018/19: rebaixados: ['Caiquetio', 'Riverplate'] -> ['Caiquetio', 'Riverplate (Aruba)']
+  2022/23: rebaixados: [] -> ['Independiente Porto Caravel', 'SC United']
+jogos que saíram (3) / entraram (7) (renomes: {'Pan Am': 'Pan Am (Aruba)', 'Sportboys': 'Sportboys (Aruba)', 'Riverplate': 'Riverplate (Aruba)'}):
+   - ('1991', '', 'Racing Club Aruba', 'Dakota', '2', '1', '')
+   - ('2016/17', '2017-03-10', 'Dakota', 'Riverplate (Aruba)', '3', '0', '')
+   - ('2016/17', '2017-03-10', 'Deportivo Nacional (Aruba)', 'Estrella (Aruba)', '0', '2', '')
+   + ('1991', '1991-11-26', 'Racing Club Aruba', 'Dakota', '2', '1', '')
+   + ('1998', '', 'Dakota', 'Racing Club Aruba', '', '', 'emp')
+   + ('1998', '', 'Deportivo Nacional (Aruba)', 'Dakota', '', '', 'emp')
+   + ('1998', '', 'Deportivo Nacional (Aruba)', 'Racing Club Aruba', '', '', 'emp')
+   + ('2001', '', 'Deportivo Nacional (Aruba)', 'Independiente Caravel', '', '', 'emp')
+   + ('2016/17', '2017-03-11', 'Dakota', 'Riverplate (Aruba)', '3', '0', '')
+   + ('2016/17', '2017-03-11', 'Deportivo Nacional (Aruba)', 'Estrella (Aruba)', '0', '2', '')
+   classif ~ ('1949', 'La Fama'): situacao ''->'rebaixado'
+   classif ~ ('1953/54', 'San Nicolas Juniors'): ajuste_pontos '-5'->'-10'
+   classif ~ ('2002', 'Dakota'): pontos '22'->'10', ajuste_pontos '12'->'0'
+   classif ~ ('2002', 'Estrella (Aruba)'): pontos '35'->'11', ajuste_pontos '24'->'0'
+   classif ~ ('2002', 'Independiente Caravel'): pontos '32'->'10', ajuste_pontos '22'->'0'
+   classif ~ ('2003/04', 'Riverplate (Aruba)'): situacao ''->'rebaixado'
+   classif ~ ('2006/07', 'Juventud Tanki Leendert'): situacao ''->'rebaixado'
+   classif ~ ('2009/10', 'Brazil Juniors'): situacao ''->'rebaixado'
+   classif ~ ('2009/10', 'Sportboys (Aruba)'): situacao ''->'rebaixado'
+   classif ~ ('2011/12', 'Independiente Caravel'): situacao ''->'rebaixado'
+   classif ~ ('2013/14', 'Caiquetio'): situacao ''->'rebaixado'
+   classif ~ ('2022/23', 'Independiente Porto Caravel'): situacao ''->'rebaixado'
+   classif ~ ('2022/23', 'SC United'): situacao ''->'rebaixado'
+varreduras: nada
+
+======== sxm-1
+edições 15 -> 15; jogos 344 -> 345; classificação 70 -> 70; clubes 24 -> 24; artilheiros 0 -> 0; gols(autor) 1 -> 1
+rebaixados 0 -> 0
+clubes sumidos: ['Hot Spurs']
+clubes novos: ['Hot Spurs (Sint Maarten)']
+clube mudou: Antillian Racing Club: cidade ''->'Cul de Sac'; regiao ''->'Cul de Sac'; nomes_fonte +[] -[]
+clube mudou: Shell (Sint Maarten): cidade ''->'Cul de Sac'; regiao ''->'Cul de Sac'; nomes_fonte +[] -[]
+clube mudou: Veendam (Sint Maarten): cidade ''->''; regiao ''->''; nomes_fonte +['ogol:Veendam FC:2016|rsssf:Veendam:2016|rsssf:Veendam/Spurs B:2018'] -['rsssf:Veendam:2016|rsssf:Veendam/Spurs B:2018']
+  2001: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  2002: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  2005: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  2005/06: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  2006/07: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  2015: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  2018/19: jogos: 50 -> 51; sem_data: 12 -> 13
+jogos que saíram (0) / entraram (1) (renomes: {'Hot Spurs': 'Hot Spurs (Sint Maarten)'}):
+   + ('2018/19', '', 'Young Strikers', 'Soualiga', '', '', 'emp')
+varreduras: nada
+
+======== smn-1
+edições 54 -> 54; jogos 308 -> 310; classificação 146 -> 146; clubes 22 -> 22; artilheiros 2 -> 0; gols(autor) 0 -> 0
+rebaixados 0 -> 0
+clubes sumidos: ['Panam']
+clubes novos: ['Panam (Saint-Martin)']
+  1970/71: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1971/72: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1972/73: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1973/74: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1974/75: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1975/76: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1976/77: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1977/78: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1978/79: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1979/80: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1980/81: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1981/82: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1982/83: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1983/84: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1984/85: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1985/86: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1986/87: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1987/88: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1988/89: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1989/90: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1990/91: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1991/92: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1992/93: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1993/94: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1994/95: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1995/96: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1996/97: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1997/98: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1998/99: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  2001/02: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  2003/04: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  2004/05: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  2005/06: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  2006/07: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  2007/08: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  2010/11: jogos: 35 -> 36
+  2011/12: jogos: 33 -> 34
+  2018/19: campeao:  -> Junior Stars; formato: 'pontos corridos (abandonado)' -> 'pontos corridos (interrompido; campeão declarado)'
+  2021/22: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  2023/24: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+jogos que saíram (0) / entraram (2) (renomes: {'Panam': 'Panam (Saint-Martin)'}):
+   + ('2010/11', '2011-04-10', 'Orléans Attackers', 'FC Marigot', '', '', 'emp')
+   + ('2011/12', '2012-01-13', 'Saint-Louis Stars', 'Juventus de Saint-Martin', '', '', 'emp')
+   classif ~ ('2018/19', 'Junior Stars'): situacao ''->'campeao'
+   artilheiro saiu: ('2010/11', 'John Addi "Cham"', 'Junior Stars', '14')
+   artilheiro saiu: ('2010/11', 'Ryan Steward', 'Junior Stars', '14')
+varreduras:
+  jogo repetido: 2015/16 2016-03-19 ['FC Concordia', 'Orléans Attackers'] x2
+  clube com 2 jogos no mesmo dia: 2016-03-19 FC Concordia
+  clube com 2 jogos no mesmo dia: 2016-03-19 Orléans Attackers
+
+======== tca-1
+edições 27 -> 27; jogos 885 -> 886; classificação 158 -> 158; clubes 45 -> 45; artilheiros 0 -> 0; gols(autor) 21 -> 21
+rebaixados 0 -> 0
+clube mudou: Academy Eagles (2018): cidade 'Providenciales'->'Providenciales'; regiao 'Providenciales'->'Providenciales'; nomes_fonte +['rsssf:Academy Eagles:2018-2019'] -['ogol:Academy Eagles:2018|rsssf:Academy Eagles:2018-2019']
+clube mudou: HAB FC: cidade 'Providenciales'->'Providenciales'; regiao 'Providenciales'->'Providenciales'; nomes_fonte +['ogol:Hab:2012|rsssf:HAB FC:2012'] -['rsssf:HAB FC:2012']
+clube mudou: Small World United FC: cidade 'Providenciales'->'Providenciales'; regiao 'Providenciales'->'Providenciales'; nomes_fonte +['ogol:Small World:2017|rsssf:Small World United:2017|rsssf:Small World Utd:2017'] -['rsssf:Small World United:2017|rsssf:Small World Utd:2017']
+clube mudou: Teachers FC: cidade 'Providenciales'->'Providenciales'; regiao 'Providenciales'->'Providenciales'; nomes_fonte +['ogol:Pedagogue:2012|ogol:Teachers:2012-2025|rsssf:Pedagogue FC:2012|rsssf:Teachers:2013-2023|rsssf:Teachers FC:2024-2025'] -['ogol:Teachers:2012-2025|rsssf:Pedagogue FC:2012|rsssf:Teachers:2013-2023|rsssf:Teachers FC:2024-2025']
+  2001: jogos: 52 -> 53
+jogos que saíram (0) / entraram (1) (renomes: {}):
+   + ('2001', '2001-01-13', 'Allegro', 'Atlas FC', '', '', 'emp')
+   classif ~ ('2001', 'Allegro'): jogos '11'->'12', empates '2'->'3', pontos '20'->'21'
+   classif ~ ('2001', 'Atlas FC'): jogos '9'->'10', derrotas '4'->'5'
+varreduras:
+  jogo repetido: 2012 2012-04-07 ['HAB FC', 'SWA Sharks FC'] x2
+  clube com 2 jogos no mesmo dia: 2001-02-24 Coxco
+  clube com 2 jogos no mesmo dia: 2001-02-24 Team TCIFA
+  clube com 2 jogos no mesmo dia: 2001-03-31 Coxco
+  clube com 2 jogos no mesmo dia: 2001-03-31 SWA Sharks FC
+  clube com 2 jogos no mesmo dia: 2001-03-31 Allegro
+  clube com 2 jogos no mesmo dia: 2001-03-31 Projetech
+  clube com 2 jogos no mesmo dia: 2012-04-07 HAB FC
+  clube com 2 jogos no mesmo dia: 2012-04-07 SWA Sharks FC
+  clube com 2 jogos no mesmo dia: 2015-01-24 Beaches FC
+  clube com 2 jogos no mesmo dia: 2016-01-23 Grand Turk United FC
+  clube com 2 jogos no mesmo dia: 2016-02-06 Grand Turk United FC
+  clube com 2 jogos no mesmo dia: 2016-02-27 Grand Turk United FC
+  clube com 2 jogos no mesmo dia: 2016-04-09 Grand Turk United FC
+
+======== vir-1
+edições 19 -> 19; jogos 150 -> 150; classificação 81 -> 81; clubes 18 -> 18; artilheiros 5 -> 0; gols(autor) 74 -> 74
+rebaixados 0 -> 0
+  1997/98: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+   artilheiro saiu: ('2008/09', 'Brian Charlery', 'New Vibes', '3')
+   artilheiro saiu: ('2013/14', 'Carlton Daniel', 'Helenites', '2')
+   artilheiro saiu: ('2015/16', 'Alanje Rogers', 'Raymix', '3')
+   artilheiro saiu: ('2015/16', 'Trevol Smith', 'Haitian Victory', '3')
+   artilheiro saiu: ('2018/19', 'Amon Bascome', 'United We Stand', '30')
+varreduras: nada
+
+======== bah-1
+edições 27 -> 27; jogos 916 -> 919; classificação 172 -> 172; clubes 29 -> 29; artilheiros 3 -> 0; gols(autor) 122 -> 122
+rebaixados 1 -> 1
+clube mudou: Caledonia FC: cidade 'Nassau'->'Nassau'; regiao 'Nassau'->'Nassau'; nomes_fonte +['ogol:Caledonia Celtic:2008|rsssf:Caledonia:2008'] -['rsssf:Caledonia:2008']
+  1992/93: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1993/94: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1994/95: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1996/97: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1997/98: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1998/99: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  2009/10: jogos: 47 -> 48
+  2016/17: jogos: 23 -> 25; sem_data: 2 -> 3
+jogos que saíram (0) / entraram (3) (renomes: {}):
+   + ('2009/10', '2010-01-17', 'United FC', 'Cavalier FC', '', '', 'emp')
+   + ('2016/17', '', 'Dynamos FC', 'Bears FC', '', '', 'emp')
+   + ('2016/17', '2016-12-11', 'University of the Bahamas FC', 'Baha Juniors FC', '', '', 'emp')
+   classif ~ ('2016/17', 'Baha Juniors FC'): jogos '3'->'4', empates '0'->'1', pontos '0'->'1'
+   classif ~ ('2016/17', 'Bears FC'): jogos '5'->'6', empates '0'->'1', pontos '9'->'10'
+   classif ~ ('2016/17', 'Dynamos FC'): jogos '5'->'6', empates '0'->'1', pontos '15'->'16'
+   classif ~ ('2016/17', 'University of the Bahamas FC'): jogos '3'->'4', empates '1'->'2', pontos '1'->'2'
+   artilheiro saiu: ('2000/01', 'B. Monestone', 'Abacom United', '1')
+   artilheiro saiu: ('2000/01', 'K. Davies', 'Cavalier FC', '1')
+   artilheiro saiu: ('2000/01', 'L. Havven', 'Cavalier FC', '1')
+varreduras: nada
+
+======== vgb-1
+edições 16 -> 16; jogos 1034 -> 1035; classificação 152 -> 152; clubes 18 -> 18; artilheiros 0 -> 0; gols(autor) 618 -> 618
+rebaixados 7 -> 7
+clube mudou: Positive FC: cidade ''->''; regiao ''->''; nomes_fonte +['ogol:FC Positive:2024-2025|ogol:Rhe Vibe CT105:2022|rsssf:Positive:2022-2025'] -['ogol:FC Positive:2024-2025|rsssf:Positive:2022-2025']
+clube mudou: Wolues FC: cidade ''->'Road Town'; regiao ''->'Tortola'; nomes_fonte +[] -[]
+  2015/16: jogos: 16 -> 17
+jogos que saíram (0) / entraram (1) (renomes: {}):
+   + ('2015/16', '2015-10-28', 'VG Ballstars', 'Sugar Boys FC', '', '', 'emp')
+varreduras:
+  clube com 2 jogos no mesmo dia: 2026-03-15 Wolues FC
+
+======== aia-1
+edições 27 -> 27; jogos 653 -> 653; classificação 161 -> 161; clubes 22 -> 22; artilheiros 1 -> 0; gols(autor) 12 -> 12
+rebaixados 0 -> 0
+  1997/98: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1998/99: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  2002/03: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  2011/12: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  2013/14: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+   artilheiro saiu: ('2010/11', 'Glenville Allen', 'Kicks United', '14')
+varreduras: nada
+
+======== msr-1
+edições 9 -> 9; jogos 3 -> 3; classificação 16 -> 16; clubes 7 -> 7; artilheiros 2 -> 0; gols(autor) 0 -> 0
+rebaixados 0 -> 0
+  1974: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1975: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1995/96: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  2004: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  2016: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+   artilheiro saiu: ('2001', 'Ottley Laborde', 'Royal Montserrat Police Force', '21')
+   artilheiro saiu: ('2002/03', 'Ottley Laborde', 'Royal Montserrat Police Force', '8')
+varreduras: nada
+
+======== bon-1
+edições 52 -> 52; jogos 1258 -> 1259; classificação 250 -> 253; clubes 15 -> 15; artilheiros 0 -> 0; gols(autor) 379 -> 379
+rebaixados 1 -> 4
+clube mudou: Flamingo (Bonaire): cidade 'Kralendijk'->'Kralendijk'; regiao 'Kralendijk'->'Kralendijk'; nomes_fonte +['rsssf:Flamingo:1983-1988|rsssf:Flamingo (Bonaire):1967-1988'] -['rsssf:Flamingo:1983-1988|rsssf:Flamingo (Bonaire):1983-1988']
+  1960/61: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1961/62: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1962/63: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1963/64: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1965/66: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1967/68: nclas: 4 -> 7; rebaixados: [] -> ['Flamingo (Bonaire)', 'Uruguay (Bonaire)', 'Vespo']; formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1969/70: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1970/71: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  1971/72: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1977: jogos: 10 -> 11; sem_data: 3 -> 4
+  1978: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1979: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1980/81: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1984: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1984/85: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1986: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1987: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1989: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1990/91: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1992: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1993: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1994: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1995: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1996: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+  1998/99: formato: 'sem jogos (só a tabela final)' -> 'só o campeão'
+  2012: formato: 'sem jogos (só a tabela final)' -> 'só o campeão e o vice'
+jogos que saíram (0) / entraram (1) (renomes: {}):
+   + ('1977', '', 'Real Rincon', 'Juventus (Bonaire)', '', '', 'emp')
+   classif + ('1967/68', 'Flamingo (Bonaire)'): pos 5 sit 'rebaixado' obs 'posição desconhecida; a página dá como rebaixado'
+   classif + ('1967/68', 'Uruguay (Bonaire)'): pos 6 sit 'rebaixado' obs 'posição desconhecida; a página dá como rebaixado'
+   classif + ('1967/68', 'Vespo'): pos 7 sit 'rebaixado' obs 'posição desconhecida; a página dá como rebaixado'
+varreduras:
+  clube com 2 jogos no mesmo dia: 2010-04-21 Vitesse (Bonaire)

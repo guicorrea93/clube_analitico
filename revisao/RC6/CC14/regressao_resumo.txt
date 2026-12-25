@@ -1,0 +1,39 @@
+RC6/CC14 (25/12/2026): regressão das 20 ligas antigas da CONCACAF, pacote de 78959d9d x pacote atual (cfdf9236; nenhum
+commit depois mexeu nesses pacotes). Scripts: regressao.py (saída regressao_saida.txt, detalhe regressao_detalhe.txt),
+varreduras.py, reverso_datas.py (usa revisao/RC6/CC6/datas_intervalo.py só para ler), achar.py e linha.py (contexto da página).
+
+Números (78959d9d -> atual): edições, clubes e campeões iguais nas 20 (só nomes: Industriales -> Industriales (Cuba),
+cub-1 1963/64/72/73 e vice 1966; Hercules -> Hercules (Curaçao), cuw-1 vice 1934/35; D-35). Nenhum vice trocado.
+Rebaixados 703 -> 737 (+34 dos 150 a mais nas 41): crc-1 +1 (1988/89 Ramonense, cos88 "10.Ramonense Relegated"), jam-1 +2
+(1998/99 White Horses e Legend, jam99 "Relegated: ... White Horses ... and Legend FC"), lca-1 +2 (2016, LCA1-001), atg-1 +2
+(ATG1-010), sur-1 +27 (23 sem posição nas edições só com campeão e vice, conferidos um a um nas páginas suriAA "Relegated: ...";
+1952 P.V.V. "also P.V.V. were relegated"; 2023 Santos, S.N.L. e Slee Junior). Todos estão na página. Nenhum rebaixado sumiu.
+Os 28 sem posição estão no fim, sem números, sem ser vice; mas com posicao = última + 1 (CC14-N01: pódio/trajetória).
+
+Jogos: mex-1 =, crc-1 =, hon-1 =, gua-1 =, slv-1 =, pan-1 -1 (CC14-N04), jam-1 +1 (drw 2002/03), tri-1 +1 (drw 1999), hai-1 =,
+sur-1 +13 (drw; um é da copa: CC14-N02), cuw-1 +3 (2 drw + 1925/26 anulado), dom-1 +2 (drw), cub-1 +29 (drw, muitos "on pen"),
+guy-1 +3 (drw), pur-1 =, lca-1 +1 (ida drw 2000), atg-1 =, vin-1 =, usa-1 =, can-1 =. Os "sumidos" de cuw-1 1937/38 e cub-1
+1966/1968/1970/71 são só a troca de nome (D-35).
+Placar/resultado mudado: mex-1 1919/20 (RC5-158); jam-1 1998/99 2 wo -> awd (nota inteira: "awarded to Wadadah/JDF") e 2022/23
+Waterhouse x Cavalier 0-3 -> awd sem gols ("loss against both"; Cavalier 29 -> 28 J, a fase regular volta a 26 J como a página);
+hai-1 2003 (Violette x Roulado abd -> n/p "annulled"; Valencia 0-0 Roulado passa a valer; Carrefour x Baltimore ganha o 0-3 e
+Cavaly 2-1 Racing CH volta ao placar de campo: a nota estava no jogo errado); cuw-1 2004/05 Dominguito 0-4 Victory Boys e 2006/07
+Dominguito 0-0 Sithoc ("result stood"/"allowed to stand"), 1965/66 e 2009/10 abd -> n/p ("annulled"); sur-1 2012/13 WBC x SNL
+abd -> n/p ("annulled"); lca-1 2000 Square United x Orion wo -> emp (ida drw). Todos conferidos na página: melhoram.
+Datas: os "tinha data -> sem data" têm todos a nota ("data entre" ou "a página dá só o mês"), menos usa-1 2001 rodada 27
+(CC14-N05); os "trocou" (mex-1 2000 Verano, pan-1 2007 Clausura, jam-1 4, hai-1 1, sur-1 2, cuw-1 7) são a data da linha de
+data que a nota da coluna da direita escondia ("[Mar 22] [replay]", "[Feb 17]", "[Dec 4, replay]"...), todos certos na página;
+lca-1 2005/06 ganhou 19/11/2005 ("Nov 19 (replay Aug 27?)"). RC5-159: falta blz-1 2002/03 (reverso_datas_saida.txt).
+pur-1 2005: 2 jogos sem data e sem nota desde 56be6d25 (CC14-N06).
+Classificação (números): mex-1 1919/20 (RC5-158), sur-1 1971 (RC5-157), cub-1 2002/03 e cuw-1 2003/04, 2004/05, 2006/07 e guy-1
+1992 pelos drw/"result stood" (batem com a página), jam-1 2022/23 Cavalier. Observações: 'punição/bônus' -> 'os números da página
+não fecham' (item 1), notas da lista nos rebaixados que já tinham marca (hon-1), crc-1 1988/89 bônus (recado). sur-1 1955/56
+Billiton perdeu a nota (CC14-N08).
+Artilheiros que saíram (D-75): mex-1 2025 Apertura e 2026 Clausura, crc-1 2005/06 e 2011 Clausura, hon-1 2010 Clausura, gua-1 2009
+Clausura, pan-1 2008 Clausura, 2009 Apertura e 2009 Apertura ANAPROF, jam-1 2006/07 e 2007/08: todos eram "contagem dos gols com
+autor". Entraram 36 na cub-1 (CUB1-013, conferidos com cubatops e Wikipédia es).
+Formato: 366 edições 'sem jogos (só a tabela final)' -> 'só o campeão' / 'só o campeão e o vice' (item 6); nenhuma delas tem
+jogos nem linha com números; 7 não têm campeão (CC14-N07).
+Varreduras (varreduras_saida.txt): nenhum jogo repetido nem clube 2x no dia novo; nenhuma data fora da janela; nenhum nome quebrado.
+Fora da regressão (antigo): crc-1 1988/89 com Uruguay de Coronado em 3º, no ar (CC14-N03); "decidido fora de campo" em decisão
+desfeita na hai-1 e na atg-1 (CC14-N09).

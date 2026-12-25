@@ -1,0 +1,398 @@
+==============================================================================================================
+mex-1
+edições 158 -> 158; jogos 26598 -> 26598; gols(linhas) 72145 -> 72145; artilheiros 185 -> 183; clubes 92 -> 92; linhas de classificação 2282 -> 2282
+  rebaixados 55 -> 55
+  classif-números 1919/20 Pachuca: jogos 6->5; vitorias 4->3; gols_pro 13->7; pontos 10->8
+  classif-números 1919/20 Club México: jogos 7->5; vitorias 3->2; derrotas 2->1; gols_pro 6->4; gols_contra 6->3; pontos 8->6
+  classif-números 1919/20 Asturias: jogos 6->5; empates 2->1; pontos 6->5
+  classif-números 1919/20 América do México: jogos 6->5; vitorias 2->1; gols_pro 9->8; pontos 5->3
+  classif-números 1919/20 Deportivo Español de México: jogos 6->5; vitorias 1->0; gols_pro 2->1; pontos 3->1
+  classif-números 1919/20 Tigres (1918): posicao 8->7; jogos 5->; vitorias 0->; empates 1->; derrotas 4->; gols_pro 0->; gols_contra 9->; pontos 1->; ajuste_pontos 0->
+  classif-números 1919/20 España de Veracruz: posicao 7->8; jogos 1->; vitorias 1->; empates 0->; derrotas 0->; gols_pro 3->; gols_contra 1->; pontos 2->; ajuste_pontos 0->
+  jogo mudou 1919/20 1919-10-26 Club México x España de Veracruz rsssf:mex20:22: gols_mandante: '1'->''; gols_visitante: '3'->''; resultado_especial: ''->'n/p'
+  jogo mudou 1919/20 1919-11-02 Tigres (1918) x Asturias rsssf:mex20:26: gols_mandante: '0'->''; gols_visitante: '0'->''; resultado_especial: ''->'n/p'
+  jogo mudou 1919/20 1919-11-16 Pachuca x Tigres (1918) rsssf:mex20:41: gols_mandante: '6'->''; gols_visitante: '0'->''; resultado_especial: ''->'n/p'
+  jogo mudou 1919/20 1919-12-21 América do México x Tigres (1918) rsssf:mex20:59: gols_mandante: '1'->''; gols_visitante: '0'->''; resultado_especial: 'awd'->'n/p'
+  jogo mudou 1919/20 1920-01-04 Deportivo Español de México x Tigres (1918) rsssf:mex20:68: gols_mandante: '1'->''; gols_visitante: '0'->''; resultado_especial: 'awd'->'n/p'
+  jogo mudou 1919/20 1920-01-18 Club México x Tigres (1918) rsssf:mex20:77: gols_mandante: '1'->''; gols_visitante: '0'->''; resultado_especial: 'awd'->'n/p'
+  data trocou: 2000 Verano 2000-03-15 -> 2000-03-22 Tigres x Toluca rsssf:mex00:820 obs=''
+  campos mudados nos jogos pareados: {'gols_mandante': 6, 'gols_visitante': 6, 'resultado_especial': 6, 'observacao': 13, 'data': 1}
+  datas: {'trocou': 1}
+  artilheiro saiu: ('2025 Apertura', 'Paulinho', 'Toluca', '14')
+  artilheiro saiu: ('2026 Clausura', 'João Pedro', 'Atlético de San Luis', '14')
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 7
+==============================================================================================================
+crc-1
+edições 123 -> 123; jogos 7063 -> 7063; gols(linhas) 2995 -> 2995; artilheiros 2 -> 0; clubes 57 -> 57; linhas de classificação 1169 -> 1170
+  rebaixados 63 -> 64
+    + 1988/89 Ramonense (SEM POSIÇÃO/NÚMEROS; pos 9; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+  classificação 1988/89: 8 -> 9 linhas; saíram [], entraram ['Ramonense']
+  campos mudados nos jogos pareados: {'observacao': 43, 'data': 13, 'gols_texto': 1}
+  datas: {'tinha->vazia intervalo': 12, 'tinha->vazia mês': 1}
+  artilheiro saiu: ('2005/06', 'Kurt Bernard', 'Puntarenas FC', '22')
+  artilheiro saiu: ('2011 Clausura', 'Jonathan McDonald', 'Alajuelense', '4')
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 0
+==============================================================================================================
+hon-1
+edições 89 -> 89; jogos 5389 -> 5389; gols(linhas) 2585 -> 2585; artilheiros 1 -> 0; clubes 54 -> 54; linhas de classificação 894 -> 894
+  rebaixados 59 -> 59
+  campos mudados nos jogos pareados: {'data': 15, 'observacao': 45}
+  datas: {'tinha->vazia intervalo': 15}
+  artilheiro saiu: ('2010 Clausura', 'Jerry Bengtson', 'Vida', '13')
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 1
+==============================================================================================================
+gua-1
+edições 101 -> 101; jogos 6799 -> 6799; gols(linhas) 3003 -> 3003; artilheiros 1 -> 0; clubes 72 -> 72; linhas de classificação 1139 -> 1139
+  rebaixados 88 -> 88
+  campos mudados nos jogos pareados: {'observacao': 45, 'data': 9}
+  datas: {'tinha->vazia intervalo': 9}
+  artilheiro saiu: ('2009 Clausura', 'Carlos Gonzalez', 'Municipal', '10')
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 4
+==============================================================================================================
+slv-1
+edições 111 -> 111; jogos 6026 -> 6026; gols(linhas) 2796 -> 2796; artilheiros 0 -> 0; clubes 73 -> 73; linhas de classificação 1100 -> 1100
+  rebaixados 71 -> 71
+  campos mudados nos jogos pareados: {'observacao': 41, 'data': 9}
+  datas: {'tinha->vazia intervalo': 9}
+  varredura: jogos repetidos (mesmo dia, clubes) 1; clube 2x no dia 6
+==============================================================================================================
+pan-1
+edições 66 -> 66; jogos 4519 -> 4518; gols(linhas) 1665 -> 1665; artilheiros 3 -> 0; clubes 34 -> 34; linhas de classificação 581 -> 581
+  rebaixados 17 -> 17
+  JOGO SUMIU: 2007 Apertura 2007-03-02 Plaza Amador - Atlético Chiriquí [abd] rsssf:panama07:52 obs="abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 63' due"
+  data trocou: 2007 Clausura 2007-11-04 -> 2007-11-07 CD Universitario x San Francisco rsssf:panama07:539 obs='jogo repetido (o primeiro foi suspenso)'
+  campos mudados nos jogos pareados: {'observacao': 31, 'data': 7}
+  datas: {'tinha->vazia intervalo': 6, 'trocou': 1}
+  artilheiro saiu: ('2008 Clausura', 'Orlando Rodríguez', 'Árabe Unido', '15')
+  artilheiro saiu: ('2009 Apertura', 'Edwin Aguilar', 'Tauro', '25')
+  artilheiro saiu: ('2009 Apertura ANAPROF', 'Edwin Aguilar', 'Tauro', '18')
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 1
+==============================================================================================================
+jam-1
+edições 52 -> 52; jogos 5672 -> 5673; gols(linhas) 2503 -> 2503; artilheiros 2 -> 0; clubes 55 -> 55; linhas de classificação 395 -> 395
+  rebaixados 50 -> 52
+    + 1998/99 Legend (12º 21j; pos 12; antes: linha existia) obs: ''
+    + 1998/99 White Horses (11º 21j; pos 11; antes: linha existia) obs: ''
+  classif-números 2022/23 Cavalier: jogos 29->28; vitorias 19->18; gols_pro 54->51; pontos 61->58
+  jogos novos: 1: 2002/03 emp x1
+  jogo mudou 1998/99 1998-11-04 White Horses x Wadadah rsssf:jam99:66: resultado_especial: 'wo'->'awd'
+  jogo mudou 1998/99 1998-12-06 White Horses x Jamaica Defence Force rsssf:jam99:119: resultado_especial: 'wo'->'awd'
+  data trocou: 2001/02 2001-11-25 -> 2001-12-04 Wadadah x Waterhouse rsssf:jam02:94 obs=''
+  data trocou: 2019/20 2020-02-16 -> 2020-02-17 Cavalier x Tivoli Gardens rsssf:jam2020:305 obs=''
+  jogo mudou 2022/23 2023-04-23 Waterhouse x Cavalier rsssf:jam2023:328: gols_mandante: '0'->''; gols_visitante: '3'->''
+  data trocou: 2022/23 2023-04-23 -> 2023-04-24 Dunbeholden x Vere United rsssf:jam2023:331 obs=''
+  data trocou: 2022/23 2023-04-23 -> 2023-04-24 Mount Pleasant x Chapelton Maroons rsssf:jam2023:332 obs=''
+  campos mudados nos jogos pareados: {'resultado_especial': 2, 'observacao': 48, 'data': 9, 'gols_mandante': 1, 'gols_visitante': 1}
+  datas: {'tinha->vazia intervalo': 5, 'trocou': 4}
+  artilheiro saiu: ('2006/07', 'Kavin Bryan', 'Harbour View', '16')
+  artilheiro saiu: ('2007/08', 'Roen Nelson', 'Portmore United', '16')
+  varredura: jogos repetidos (mesmo dia, clubes) 1; clube 2x no dia 18
+==============================================================================================================
+tri-1
+edições 113 -> 113; jogos 2577 -> 2578; gols(linhas) 265 -> 265; artilheiros 0 -> 0; clubes 60 -> 60; linhas de classificação 428 -> 428
+  rebaixados 3 -> 3
+  jogos novos: 1: 1999 emp x1
+  campos mudados nos jogos pareados: {'data': 5, 'observacao': 14, 'gols_texto': 1}
+  datas: {'tinha->vazia intervalo': 4, 'tinha->vazia mês': 1}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 0
+==============================================================================================================
+hai-1
+edições 70 -> 70; jogos 4241 -> 4241; gols(linhas) 992 -> 996; artilheiros 0 -> 0; clubes 53 -> 53; linhas de classificação 697 -> 697
+  rebaixados 47 -> 47
+  jogo mudou 2003 Ouverture 2003-03-23 Violette x Roulado rsssf:haiti03:143: resultado_especial: 'abd'->'n/p'
+  data trocou: 2003 Ouverture 2003-03-23 -> 2003-03-30 Valencia de Léogâne x FICA rsssf:haiti03:145 obs=''
+  jogo mudou 2003 Ouverture 2003-04-06 Valencia de Léogâne x Roulado rsssf:haiti03:169: gols_mandante: ''->'0'; gols_visitante: ''->'0'; resultado_especial: 'n/p'->''
+  jogo mudou 2003 Clôture 2003-11-02 AS Carrefour x Baltimore rsssf:haiti03:431: gols_mandante: ''->'0'; gols_visitante: ''->'3'
+  jogo mudou 2003 Clôture 2003-11-02 Cavaly x Racing Club Haïtien rsssf:haiti03:432: gols_mandante: '0'->'2'; gols_visitante: '3'->'1'; resultado_especial: 'awd'->''
+  campos mudados nos jogos pareados: {'observacao': 64, 'resultado_especial': 3, 'data': 1, 'gols_mandante': 3, 'gols_visitante': 3, 'gols_texto': 1}
+  datas: {'trocou': 1}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 3
+==============================================================================================================
+sur-1
+edições 89 -> 89; jogos 4857 -> 4870; gols(linhas) 1472 -> 1472; artilheiros 0 -> 0; clubes 102 -> 102; linhas de classificação 659 -> 687
+  EDIÇÃO 1991/92 num_clubes: '10' -> '11'
+  rebaixados 69 -> 96
+    + 1952 P.V.V. (7º 7j; pos 7; antes: linha existia) obs: ''
+    + 1953 Xerxes de Paramaribo (SEM POSIÇÃO/NÚMEROS; pos 3; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1964 Hercules de Paramaribo (SEM POSIÇÃO/NÚMEROS; pos 4; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1964 Uruguay (SEM POSIÇÃO/NÚMEROS; pos 5; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1965 Sonny Boys (SEM POSIÇÃO/NÚMEROS; pos 4; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1966 Barcelona de Paramaribo (SEM POSIÇÃO/NÚMEROS; pos 7; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1966 Nautico de Paramaribo (SEM POSIÇÃO/NÚMEROS; pos 8; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1967 N.A.K.S. (SEM POSIÇÃO/NÚMEROS; pos 4; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1968 Paramount (SEM POSIÇÃO/NÚMEROS; pos 4; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1979/80 Indramaju (SEM POSIÇÃO/NÚMEROS; pos 3; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1980/81 Fortuna (SEM POSIÇÃO/NÚMEROS; pos 4; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1981/82 Paloeloe (SEM POSIÇÃO/NÚMEROS; pos 4; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1982/83 Boxel (SEM POSIÇÃO/NÚMEROS; pos 3; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1983/84 Paraguay (SEM POSIÇÃO/NÚMEROS; pos 3; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1983/84 Takdier Boys (SEM POSIÇÃO/NÚMEROS; pos 4; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1984 Producers (SEM POSIÇÃO/NÚMEROS; pos 3; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1985/86 Jai Hind (SEM POSIÇÃO/NÚMEROS; pos 3; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1985/86 Leo Victor (SEM POSIÇÃO/NÚMEROS; pos 4; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1986 Producers (SEM POSIÇÃO/NÚMEROS; pos 3; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1986 Real Moengotapoe (SEM POSIÇÃO/NÚMEROS; pos 4; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1987/88 Santos de Nickerie (SEM POSIÇÃO/NÚMEROS; pos 3; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1987/88 Voorwaarts (SEM POSIÇÃO/NÚMEROS; pos 4; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1988 Jai Hind (SEM POSIÇÃO/NÚMEROS; pos 3; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 1988 P.V.V. (SEM POSIÇÃO/NÚMEROS; pos 4; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 2023 S.N.L. (9º 24j; pos 9; antes: linha existia) obs: 'rebaixado: RSSSF suri2023 («SNL, Slee Junior, Santos and Sunny Point (who had won promotion) were effectively relegated»)'
+    + 2023 Santos de Nickerie (13º 24j; pos 13; antes: linha existia) obs: ''
+    + 2023 Slee Junior (11º 24j; pos 11; antes: linha existia) obs: 'rebaixado: RSSSF suri2023 («SNL, Slee Junior, Santos and Sunny Point (who had won promotion) were effectively relegated»)'
+  PÓDIO 1953: ['Robinhood']/['M.V.V. de Paramaribo']/[] -> ['Robinhood']/['M.V.V. de Paramaribo']/['Xerxes de Paramaribo']
+  classificação 1953: 2 -> 3 linhas; saíram [], entraram ['Xerxes de Paramaribo']
+  PÓDIO 1964: ['Robinhood']/['Transvaal de Paramaribo']/[] -> ['Robinhood']/['Transvaal de Paramaribo']/['Leo Victor']
+  classificação 1964: 2 -> 5 linhas; saíram [], entraram ['Hercules de Paramaribo', 'Leo Victor', 'Uruguay']
+  PÓDIO 1965: ['Transvaal de Paramaribo']/['Robinhood']/[] -> ['Transvaal de Paramaribo']/['Robinhood']/['Leo Victor']
+  classificação 1965: 2 -> 4 linhas; saíram [], entraram ['Leo Victor', 'Sonny Boys']
+  classificação 1966: 2 -> 4 linhas; saíram [], entraram ['Barcelona de Paramaribo', 'Nautico de Paramaribo']
+  classificação 1967: 3 -> 4 linhas; saíram [], entraram ['N.A.K.S.']
+  PÓDIO 1968: ['Transvaal de Paramaribo']/['Robinhood']/[] -> ['Transvaal de Paramaribo']/['Robinhood']/['Leo Victor']
+  classificação 1968: 2 -> 4 linhas; saíram [], entraram ['Leo Victor', 'Paramount']
+  PÓDIO 1971: ['Robinhood']/['Transvaal de Paramaribo']/['Coronie Boys'] -> ['Robinhood']/['Transvaal de Paramaribo']/['Voorwaarts']
+  classif-números 1971 Voorwaarts: posicao 6->3
+  classif-números 1971 Coronie Boys: posicao 3->4
+  classif-números 1971 Tuna: posicao 9->5
+  classif-números 1971 M.V.V. de Paramaribo: posicao 4->6
+  classif-números 1971 P.V.V.: posicao 5->7
+  classif-números 1971 Jai Hind: posicao 7->8
+  classif-números 1971 Leo Victor: posicao 8->9
+  PÓDIO 1979/80: ['Robinhood']/['Transvaal de Paramaribo']/[] -> ['Robinhood']/['Transvaal de Paramaribo']/['Indramaju']
+  classificação 1979/80: 2 -> 3 linhas; saíram [], entraram ['Indramaju']
+  PÓDIO 1980/81: ['Robinhood']/['Transvaal de Paramaribo']/[] -> ['Robinhood']/['Transvaal de Paramaribo']/['Leo Victor']
+  classificação 1980/81: 2 -> 4 linhas; saíram [], entraram ['Fortuna', 'Leo Victor']
+  PÓDIO 1981/82: ['Robinhood']/['Transvaal de Paramaribo']/[] -> ['Robinhood']/['Transvaal de Paramaribo']/['Voorwaarts']
+  classificação 1981/82: 2 -> 4 linhas; saíram [], entraram ['Paloeloe', 'Voorwaarts']
+  PÓDIO 1982/83: ['Leo Victor']/['Robinhood']/[] -> ['Leo Victor']/['Robinhood']/['Boxel']
+  classificação 1982/83: 2 -> 3 linhas; saíram [], entraram ['Boxel']
+  PÓDIO 1983/84: ['Robinhood']/['Transvaal de Paramaribo']/[] -> ['Robinhood']/['Transvaal de Paramaribo']/['Paraguay']
+  classificação 1983/84: 2 -> 4 linhas; saíram [], entraram ['Paraguay', 'Takdier Boys']
+  PÓDIO 1984: ['Robinhood']/['Transvaal de Paramaribo']/[] -> ['Robinhood']/['Transvaal de Paramaribo']/['Producers']
+  classificação 1984: 2 -> 3 linhas; saíram [], entraram ['Producers']
+  PÓDIO 1985/86: ['Robinhood']/['Transvaal de Paramaribo']/[] -> ['Robinhood']/['Transvaal de Paramaribo']/['Jai Hind']
+  classificação 1985/86: 2 -> 4 linhas; saíram [], entraram ['Jai Hind', 'Leo Victor']
+  PÓDIO 1986: ['Robinhood']/['Paloeloe']/[] -> ['Robinhood']/['Paloeloe']/['Producers']
+  classificação 1986: 2 -> 4 linhas; saíram [], entraram ['Producers', 'Real Moengotapoe']
+  PÓDIO 1987/88: ['Robinhood']/['Leo Victor']/[] -> ['Robinhood']/['Leo Victor']/['Santos de Nickerie']
+  classificação 1987/88: 2 -> 4 linhas; saíram [], entraram ['Santos de Nickerie', 'Voorwaarts']
+  PÓDIO 1988: ['Robinhood']/['Transvaal de Paramaribo']/[] -> ['Robinhood']/['Transvaal de Paramaribo']/['Jai Hind']
+  classificação 1988: 2 -> 4 linhas; saíram [], entraram ['Jai Hind', 'P.V.V.']
+  jogos novos: 13: 1926 emp x1, 1936/37 emp x1, 1954/55 emp x1, 1959 emp x1, 1974 emp x5, 1975/76 emp x1, 1991/92 emp x1, 2005/06 emp x2
+  jogo mudou 2012/13 2013-02-08 Walking Bout Company x S.N.L. rsssf:suri2013:128: resultado_especial: 'abd'->'n/p'
+  data trocou: 2012/13 2013-02-08 -> 2013-02-09 Notch x Boskamp rsssf:suri2013:130 obs=''
+  data trocou: 2012/13 2013-02-08 -> 2013-02-09 Robinhood x Randjiet Boys rsssf:suri2013:131 obs=''
+  campos mudados nos jogos pareados: {'observacao': 47, 'data': 26, 'gols_texto': 6, 'resultado_especial': 1}
+  datas: {'tinha->vazia intervalo': 16, 'tinha->vazia mês': 8, 'trocou': 2}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 10
+==============================================================================================================
+cuw-1
+edições 96 -> 96; jogos 2906 -> 2909; gols(linhas) 964 -> 964; artilheiros 0 -> 0; clubes 50 -> 50; linhas de classificação 553 -> 553
+  clubes sumidos: ['Hercules'] | novos: ['Hercules (Curaçao)']
+  EDIÇÃO 1934/35 vice: 'Hercules' -> 'Hercules (Curaçao)'
+  rebaixados 36 -> 36
+  PÓDIO 1934/35: ['Asiento']/['Hercules']/['R.C.C.'] -> ['Asiento']/['Hercules (Curaçao)']/['R.C.C.']
+  VICE (situação) 1934/35: ['Hercules'] -> ['Hercules (Curaçao)']
+  classif-números 2003/04 Victory Boys: jogos 21->22; empates 7->8; pontos 40->41
+  classif-números 2003/04 Sithoc: jogos 20->21; empates 4->5; pontos 40->41
+  classif-números 2004/05 Victory Boys: jogos 24->25; vitorias 12->13; gols_pro 45->49; pontos 45->48
+  classif-números 2004/05 Centro Dominguito: jogos 21->22; derrotas 7->8; gols_contra 24->28
+  classif-números 2006/07 Undeba: jogos 25->26; empates 4->5; pontos 40->41
+  classif-números 2006/07 Sithoc: jogos 22->23; empates 5->6; pontos 32->33
+  JOGO SUMIU: 1937/38 1938-03-28 Scherpenheuvel 7-0 Hercules [] rsssf:nedant37:19 obs=''
+  JOGO SUMIU: 1937/38 1938-04-11 Hollandia 3-2 Hercules [] rsssf:nedant37:29 obs=''
+  JOGO SUMIU: 1937/38 1938-04-18 Hercules 0-1 R.C.C. [] rsssf:nedant37:33 obs=''
+  JOGO SUMIU: 1937/38 1938-04-25 Transvaal 1-0 Hercules [] rsssf:nedant37:37 obs=''
+  JOGO SUMIU: 1937/38 1938-05-30 Jong Holland 3-0 Hercules [] rsssf:nedant37:45 obs=''
+  JOGO SUMIU: 1937/38 1938-06-13 S.U.B.T. 0-1 Hercules [] rsssf:nedant37:54 obs=''
+  JOGO SUMIU: 1937/38 1938-06-20 Hercules 0-0 Volharding de Willemstad [] rsssf:nedant37:58 obs=''
+  JOGO SUMIU: 1937/38 1938-06-27 Hercules 2-0 Asiento [] rsssf:nedant37:65 obs=''
+  JOGO SUMIU: 1937/38 1938-08-08 Hollandia 5-0 Hercules [] rsssf:nedant37:101 obs=''
+  JOGO SUMIU: 1937/38 1938-08-15 Hercules 1-0 Transvaal [] rsssf:nedant37:106 obs=''
+  JOGO SUMIU: 1937/38 1938-09-05 Volharding de Willemstad 5-0 Hercules [] rsssf:nedant37:114 obs=''
+  JOGO SUMIU: 1937/38 1938-09-26 Scherpenheuvel - Hercules [n/p] rsssf:nedant37:124 obs=''
+  JOGO SUMIU: 1937/38 1938-10-31 Jong Holland 6-1 Hercules [] rsssf:nedant37:127 obs=''
+  JOGO SUMIU: 1937/38 1938-11-14 Asiento 4-1 Hercules [] rsssf:nedant37:138 obs=''
+  JOGO SUMIU: 1937/38 1938-12-12 Hercules 2-0 S.U.B.T. [] rsssf:nedant37:146 obs=''
+  jogos novos: 18: 1925/26 n/p x1, 1937/38 - x14, 1937/38 n/p x1, 2003/04 emp x1, 2006/07 emp x1
+  jogo mudou 1965/66 1965-10-13 Jong Colombia x Veendam de Willemstad rsssf:nedant66:97: resultado_especial: 'abd'->'n/p'
+  data trocou: 1965/66 1965-10-13 -> 1965-10-15 Scherpenheuvel x Centro Deportivo Mahuma rsssf:nedant66:99 obs=''
+  data trocou: 1966/67 1966-08-15 -> 1966-08-19 Jong Colombia x S.U.B.T. rsssf:nedant67:94 obs=''
+  data trocou: 1969/70 1971-06-21 -> 1971-06-25 Country Club Wacao x Jong Holland rsssf:nedant70:385 obs=''
+  jogo mudou 2004/05 2004-11-26 Centro Dominguito x Victory Boys rsssf:nedant05:96: gols_mandante: ''->'0'; gols_visitante: ''->'4'; resultado_especial: 'abd'->''
+  data trocou: 2005/06 2006-03-19 -> 2006-05-06 Victory Boys x S.U.B.T. rsssf:nedant06:246 obs=''
+  jogo mudou 2006/07 2006-12-08 Centro Dominguito x Sithoc rsssf:nedant07:125: gols_mandante: ''->'0'; gols_visitante: ''->'0'; resultado_especial: 'abd'->''
+  data trocou: 2006/07 2006-12-08 -> 2006-12-09 Centro Barber x Victory Boys rsssf:nedant07:127 obs=''
+  jogo mudou 2009/10 2009-12-20 Centro Dominguito x Centro Barber rsssf:nedant2010:122: resultado_especial: 'abd'->'n/p'; gols_texto: ''->'Ashar Bernardus 1-1, Shannon De La Merced 2-1; Ruwensley Girigorie 0-1'
+  data trocou: 2017/18 2018-02-24 -> 2018-02-25 Jong Holland x Jong Colombia rsssf:curacao2018:160 obs=''
+  data trocou: 2017/18 2018-02-24 -> 2018-02-25 Scherpenheuvel x Centro Barber rsssf:curacao2018:161 obs=''
+  campos mudados nos jogos pareados: {'observacao': 47, 'resultado_especial': 4, 'data': 9, 'gols_texto': 6, 'gols_mandante': 2, 'gols_visitante': 2}
+  datas: {'trocou': 7, 'tinha->vazia mês': 2}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 4
+==============================================================================================================
+dom-1
+edições 48 -> 48; jogos 1623 -> 1625; gols(linhas) 397 -> 397; artilheiros 11 -> 11; clubes 52 -> 52; linhas de classificação 190 -> 190
+  rebaixados 1 -> 1
+  jogos novos: 2: 2005 emp x1, 2007 emp x1
+  campos mudados nos jogos pareados: {'observacao': 9}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 0
+==============================================================================================================
+cub-1
+edições 107 -> 107; jogos 3729 -> 3758; gols(linhas) 3460 -> 3460; artilheiros 11 -> 47; clubes 55 -> 55; linhas de classificação 525 -> 525
+  clubes sumidos: ['Industriales'] | novos: ['Industriales (Cuba)']
+  EDIÇÃO 1963 campeao: 'Industriales' -> 'Industriales (Cuba)'
+  EDIÇÃO 1964 campeao: 'Industriales' -> 'Industriales (Cuba)'
+  EDIÇÃO 1966 vice: 'Industriales' -> 'Industriales (Cuba)'
+  EDIÇÃO 1972 campeao: 'Industriales' -> 'Industriales (Cuba)'
+  EDIÇÃO 1973 campeao: 'Industriales' -> 'Industriales (Cuba)'
+  rebaixados 23 -> 23
+  PÓDIO 1963: ['Industriales']/[]/[] -> ['Industriales (Cuba)']/[]/[]
+  CAMPEÃO (situação) 1963: ['Industriales'] -> ['Industriales (Cuba)']
+  PÓDIO 1964: ['Industriales']/[]/[] -> ['Industriales (Cuba)']/[]/[]
+  CAMPEÃO (situação) 1964: ['Industriales'] -> ['Industriales (Cuba)']
+  PÓDIO 1966: ['Habana (seleção provincial)']/['Industriales']/['Camagüey'] -> ['Habana (seleção provincial)']/['Industriales (Cuba)']/['Camagüey']
+  VICE (situação) 1966: ['Industriales'] -> ['Industriales (Cuba)']
+  PÓDIO 1968: ['Granjeros']/['Orientales']/['Industriales'] -> ['Granjeros']/['Orientales']/['Industriales (Cuba)']
+  PÓDIO 1970/71: ['Granjeros']/['Habana (seleção provincial)']/['Industriales'] -> ['Granjeros']/['Habana (seleção provincial)']/['Industriales (Cuba)']
+  PÓDIO 1972: ['Industriales']/[]/[] -> ['Industriales (Cuba)']/[]/[]
+  CAMPEÃO (situação) 1972: ['Industriales'] -> ['Industriales (Cuba)']
+  PÓDIO 1973: ['Industriales']/[]/[] -> ['Industriales (Cuba)']/[]/[]
+  CAMPEÃO (situação) 1973: ['Industriales'] -> ['Industriales (Cuba)']
+  classif-números 2002/03 Villa Clara: jogos 34->36; empates 6->8; pontos 84->86
+  classif-números 2002/03 La Habana: jogos 34->36; empates 6->8; pontos 57->59
+  classif-números 2002/03 Pinar del Río: jogos 30->33; empates 7->10; pontos 53->56
+  classif-números 2002/03 Camagüey: jogos 31->32; empates 10->11; pontos 57->58
+  classif-números 2002/03 Granma: jogos 29->31; empates 11->13; pontos 41->43
+  classif-números 2002/03 Holguín: jogos 30->32; empates 7->9; pontos 39->41
+  classif-números 2002/03 Sancti Spíritus: jogos 29->32; empates 8->11; pontos 36->39
+  classif-números 2002/03 Provincia de La Habana: jogos 30->31; empates 2->3; pontos 29->30
+  JOGO SUMIU: 1966 1966-11-20 Industriales 2-0 Mineros [] rsssf:cuba66:41 obs=''
+  JOGO SUMIU: 1966 1966-11-22 Industriales 5-0 Henequeneros [] rsssf:cuba66:42 obs=''
+  JOGO SUMIU: 1966 1966-11-24 Industriales 4-0 Pinar del Río [] rsssf:cuba66:46 obs=''
+  JOGO SUMIU: 1966 1966-11-26 Industriales 2-0 Las Villas [] rsssf:cuba66:50 obs=''
+  JOGO SUMIU: 1966 1966-11-28 Industriales 0-0 Camagüey [] rsssf:cuba66:53 obs=''
+  JOGO SUMIU: 1966 1966-12-02 Industriales 2-1 Oriente [] rsssf:cuba66:64 obs=''
+  JOGO SUMIU: 1966 1966-12-04 Habana (seleção provincial) 0-0 Industriales [] rsssf:cuba66:66 obs=''
+  JOGO SUMIU: 1966 1966-12-06 Industriales 1-0 Camagüey [] rsssf:cuba66:68 obs=''
+  JOGO SUMIU: 1966 1966-12-11 Habana (seleção provincial) 1-0 Industriales [] rsssf:cuba66:76 obs=''
+  JOGO SUMIU: 1968 1968-10-20 Industriales 1-1 Occidentales [] rsssf:cuba68:36 obs=''
+  JOGO SUMIU: 1968 1968-10-24 Industriales 1-1 Azucareros (Cuba) [] rsssf:cuba68:44 obs=''
+  JOGO SUMIU: 1968 1968-10-27 Industriales 4-0 Centrales [] rsssf:cuba68:47 obs=''
+  JOGO SUMIU: 1968 1968-11-03 Industriales 1-0 Granjeros [] rsssf:cuba68:52 obs=''
+  JOGO SUMIU: 1968 1968-11-07 Industriales 3-1 Occidentales [] rsssf:cuba68:58 obs=''
+  JOGO SUMIU: 1968 1968-11-10 Orientales 2-0 Industriales [] rsssf:cuba68:66 obs=''
+  JOGO SUMIU: 1968 1968-11-14 Industriales - Centrales [wo] rsssf:cuba68:69 obs='vitória do Industriales sem placar conhecido (a página diz só quem venceu)'
+  JOGO SUMIU: 1968 1968-11-17 Azucareros (Cuba) 0-0 Industriales [] rsssf:cuba68:76 obs=''
+  JOGO SUMIU: 1968 1968-11-21 Orientales 3-0 Industriales [] rsssf:cuba68:80 obs=''
+  JOGO SUMIU: 1968 1968-11-24 Granjeros 1-0 Industriales [] rsssf:cuba68:86 obs=''
+  JOGO SUMIU: 1970/71 1970-12-20 Pinar del Río 0-8 Industriales [] rsssf:cuba70:34 obs=''
+  JOGO SUMIU: 1970/71 1970-12-22 Azucareros (Cuba) 1-1 Industriales [] rsssf:cuba70:41 obs=''
+  JOGO SUMIU: 1970/71 1970-12-25 Oriente 2-2 Industriales [] rsssf:cuba70:45 obs=''
+  JOGO SUMIU: 1970/71 1970-12-27 Industriales 2-0 Mineros [] rsssf:cuba70:56 obs=''
+  JOGO SUMIU: 1970/71 1970-12-30 Las Villas 0-2 Industriales [] rsssf:cuba70:61 obs=''
+  JOGO SUMIU: 1970/71 1971-01-03 Granjeros 1-1 Industriales [] rsssf:cuba70:67 obs=''
+  JOGO SUMIU: 1970/71 1971-01-06 Industriales 8-0 Matanzas [] rsssf:cuba70:76 obs=''
+  JOGO SUMIU: 1970/71 1971-01-10 Habana (seleção provincial) 2-2 Industriales [] rsssf:cuba70:81 obs=''
+  JOGO SUMIU: 1970/71 1971-01-13 Industriales 0-0 Camagüey [] rsssf:cuba70:89 obs=''
+  jogos novos: 57: 1966 - x9, 1968 - x9, 1968 wo x1, 1970/71 - x9, 1998 emp x3, 2000/01 emp x4, 2001/02 emp x6, 2002/03 emp x8, 2003 emp x8
+  campos mudados nos jogos pareados: {'observacao': 7}
+  artilheiro entrou: ('1941', 'Juan Tuñas', 'Juventud Asturiana', '28')
+  artilheiro entrou: ('1944', 'Antonio Dagoberto Vinyets Rojas', 'Juventud Asturiana', '12')
+  artilheiro entrou: ('1975', 'Ramón Núñez', 'Mineros', '9')
+  artilheiro entrou: ('1976', 'Ramón Núñez', 'Mineros', '11')
+  artilheiro entrou: ('1977', 'Ramón Núñez', 'Mineros', '13')
+  artilheiro entrou: ('1978/79', 'Urbano Ankle', 'Las Tunas', '14')
+  artilheiro entrou: ('1979', 'Carlos Azcuy', 'La Habana', '7')
+  artilheiro entrou: ('1979', 'Ramón Núñez', 'Las Tunas', '7')
+  artilheiro entrou: ('1979', 'Regino Delgado', 'Villa Clara', '7')
+  artilheiro entrou: ('1979', 'Roberto Pereira', 'Villa Clara', '7')
+  artilheiro entrou: ('1981', 'Agustín Pérez', 'Camagüey', '8')
+  artilheiro entrou: ('1983', 'Frank Pérez Espinosa', 'Cienfuegos', '9')
+  artilheiro entrou: ('1984', 'Andrés Roldán', 'Cienfuegos', '14')
+  artilheiro entrou: ('1985', 'Roberto Pereira', 'Villa Clara', '19')
+  artilheiro entrou: ('1986', 'Osvaldo Alonso', 'Pinar del Río', '19')
+  artilheiro entrou: ('1987', 'Guillermo Matos', 'Cienfuegos', '14')
+  artilheiro entrou: ('1988/89', 'Frank Pérez Espinosa', 'Cienfuegos', '6')
+  artilheiro entrou: ('1988/89', 'Raimundo García', 'Pinar del Río', '6')
+  artilheiro entrou: ('1989/90', 'Raúl Depestre', 'Villa Clara', '7')
+  artilheiro entrou: ('1990/91', 'Camilo Kindelán', 'La Habana', '5')
+  artilheiro entrou: ('1990/91', 'William Sánchez', 'Santiago de Cuba', '5')
+  artilheiro entrou: ('1991/92', 'Raimundo García', 'Pinar del Río', '5')
+  artilheiro entrou: ('1992', 'Ariel Betancourt', 'Villa Clara', '8')
+  artilheiro entrou: ('1993', 'Reemberto Piedra', 'Ciego de Ávila', '5')
+  artilheiro entrou: ('1994', 'Raimundo García', 'Pinar del Río', '7')
+  artilheiro entrou: ('1995', 'Raimundo García', 'Pinar del Río', '4')
+  artilheiro entrou: ('1996', 'Osmín Hernández', 'Pinar del Río', '7')
+  artilheiro entrou: ('1997', 'Osmín Hernández', 'Pinar del Río', '5')
+  artilheiro entrou: ('1998', 'Ariel Betancourt', 'Villa Clara', '14')
+  artilheiro entrou: ('2005/06', 'Yordanis Tielves', 'Matanzas', '11')
+  artilheiro entrou: ('2008/09', 'Maikel Celada', 'Las Tunas', '16')
+  artilheiro entrou: ('2008/09', 'Osmani Montero', 'Camagüey', '16')
+  artilheiro entrou: ('2012', 'Roberto Linares', 'Villa Clara', '12')
+  artilheiro entrou: ('2013', 'Yénier Márquez', 'Villa Clara', '16')
+  artilheiro entrou: ('2015', 'Sander Fernández', 'Ciego de Ávila', '15')
+  artilheiro entrou: ('2016', 'Sander Fernández', 'Ciego de Ávila', '16')
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 0
+==============================================================================================================
+guy-1
+edições 22 -> 22; jogos 1036 -> 1039; gols(linhas) 472 -> 472; artilheiros 2 -> 2; clubes 44 -> 44; linhas de classificação 163 -> 163
+  rebaixados 15 -> 15
+  classif-números 1992 Topp XX: jogos 3->4; empates 0->1; pontos 9->10
+  classif-números 1992 Seawall United: posicao 5->4; jogos 1->2; empates 0->1; pontos 3->4
+  classif-números 1992 Uitvlugt: posicao 4->5
+  jogos novos: 3: 1992 emp x1, 1994/95 emp x1, 2000/01 emp x1
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 0
+==============================================================================================================
+pur-1
+edições 90 -> 90; jogos 1228 -> 1228; gols(linhas) 223 -> 223; artilheiros 0 -> 0; clubes 78 -> 78; linhas de classificação 291 -> 291
+  rebaixados 0 -> 0
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 0
+==============================================================================================================
+lca-1
+edições 26 -> 26; jogos 536 -> 537; gols(linhas) 155 -> 155; artilheiros 1 -> 1; clubes 52 -> 52; linhas de classificação 165 -> 167
+  rebaixados 23 -> 25
+    + 2016 Ciceron Seagulls (SEM POSIÇÃO/NÚMEROS; pos 4; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+    + 2016 Rovers United (SEM POSIÇÃO/NÚMEROS; pos 5; antes: sem linha) obs: 'posição desconhecida; a página dá como rebaixado'
+  classificação 2016: 3 -> 5 linhas; saíram [], entraram ['Ciceron Seagulls', 'Rovers United']
+  jogos novos: 1: 2000 wo x1
+  jogo mudou 2000  Square United x Orion (Santa Lúcia) rsssf:stlucia00:38 (ida): resultado_especial: 'wo'->'emp'
+  data vazia->tem: 2005/06 - -> 2005-11-19 GSYO x Roots Alley Ballers rsssf:stlucia05:299 obs='a página dá a data como "Nov 19 (replay Aug 27?)"'
+  campos mudados nos jogos pareados: {'resultado_especial': 1, 'observacao': 4, 'fonte_id': 1, 'data': 1}
+  datas: {'vazia->tem': 1}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 0
+==============================================================================================================
+atg-1
+edições 53 -> 53; jogos 2433 -> 2433; gols(linhas) 1367 -> 1367; artilheiros 7 -> 7; clubes 46 -> 46; linhas de classificação 315 -> 317
+  rebaixados 64 -> 66
+    + 1983/84 Empire (SEM POSIÇÃO/NÚMEROS; pos 2; antes: sem linha) obs: 'posição desconhecida; rebaixado: lista de campeões da RSSSF (antigchamp, [*5]: "they were first relegated in 1984 but immediately returned")'
+    + 1994/95 Tryum (SEM POSIÇÃO/NÚMEROS; pos 2; antes: sem linha) obs: 'posição desconhecida; rebaixado: antig95 ("Tryum FC were relegated in spite of winning their first three matches")'
+  PÓDIO 1983/84: ['Aston Villa (Antígua)']/[]/[] -> ['Aston Villa (Antígua)']/['Empire']/[]
+  classificação 1983/84: 1 -> 2 linhas; saíram [], entraram ['Empire']
+  PÓDIO 1994/95: ['English Harbour']/[]/[] -> ['English Harbour']/['Tryum']/[]
+  classificação 1994/95: 1 -> 2 linhas; saíram [], entraram ['Tryum']
+  campos mudados nos jogos pareados: {'observacao': 30, 'data': 7, 'gols_texto': 1}
+  datas: {'tinha->vazia mês': 1, 'tinha->vazia intervalo': 6}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 0
+==============================================================================================================
+vin-1
+edições 18 -> 18; jogos 839 -> 839; gols(linhas) 229 -> 229; artilheiros 0 -> 0; clubes 35 -> 35; linhas de classificação 171 -> 171
+  EDIÇÃO 2003/04 num_clubes: '2' -> '28'
+  rebaixados 19 -> 19
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 0
+==============================================================================================================
+usa-1
+edições 63 -> 63; jogos 8710 -> 8710; gols(linhas) 22417 -> 22417; artilheiros 37 -> 37; clubes 135 -> 135; linhas de classificação 950 -> 950
+  rebaixados 0 -> 0
+  data tinha->vazia SEM MOTIVO NA OBS: 2001 2001-09-12 -> - Colorado Rapids x Columbus Crew rsssf:usa01:284 obs=''
+  data tinha->vazia SEM MOTIVO NA OBS: 2001 2001-09-12 -> - DC United x FC Dallas rsssf:usa01:285 obs=''
+  data tinha->vazia SEM MOTIVO NA OBS: 2001 2001-09-12 -> - New York Red Bulls x Miami Fusion rsssf:usa01:286 obs=''
+  data tinha->vazia SEM MOTIVO NA OBS: 2001 2001-09-12 -> - Los Angeles Galaxy x San Jose Earthquakes rsssf:usa01:287 obs=''
+  campos mudados nos jogos pareados: {'observacao': 9, 'data': 4}
+  datas: {'tinha->vazia SEM MOTIVO NA OBS': 4}
+  varredura: jogos repetidos (mesmo dia, clubes) 1; clube 2x no dia 2
+==============================================================================================================
+can-1
+edições 15 -> 15; jogos 922 -> 922; gols(linhas) 3 -> 3; artilheiros 9 -> 9; clubes 28 -> 28; linhas de classificação 121 -> 121
+  rebaixados 0 -> 0
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 0
+==============================================================================================================
+TOTAL rebaixados nas 20 antigas: 703 -> 737

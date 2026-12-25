@@ -1,0 +1,162 @@
+arg-1	1925 Asociación	foi	Nueva Chicago	(2º)	1	->	0
+arg-1	1925 Asociación	foi	El Porvenir	(3º)	1	->	0
+arg-1	1925 Asociación	foi	Temperley	(4º)	1	->	0
+arg-1	1925 Asociación	foi	Colegiales	(14º)	1	->	0
+arg-1	1925 Asociación	foi	All Boys	(16º)	1	->	0
+arg-2	1927	veio	El Porvenir	(1º)	1	->	0
+arg-2	1927	veio	Temperley	(3º)	1	->	0
+arg-2	1927	veio	Nueva Chicago	(4º)	1	->	0
+arg-2	1927	veio	All Boys	(5º)	1	->	0
+arg-2	1927	veio	Colegiales	(7º)	1	->	0
+asa-1	2016	veio	Tafuna Jets	(4º)	2	->	0
+bra-serie-c	1981	foi	Baraúnas	(7º)	3	->	SEMAC:2
+bra-serie-c	1981	foi	Taguatinga	(15º)	3	->	SEMAC:1
+bra-serie-c	1981	foi	Moto Club	(16º)	3	->	SEMAC:1
+bra-serie-c	1981	foi	Colatina	(20º)	3	->	SEMAC:2
+bra-serie-c	1981	foi	Sergipe	(22º)	3	->	SEMAC:2
+bra-serie-c	1987 Azul	foi	Uberlândia	(2º)	3	->	SEMAC:2
+bra-serie-c	1987 Azul	foi	Juventude	(3º)	3	->	SEMAC:2
+bra-serie-c	1987 Azul	foi	Ponte Preta	(4º)	3	->	SEMAC:2
+bra-serie-c	1987 Azul	foi	Botafogo-SP	(5º)	3	->	SEMAC:2
+bra-serie-c	1987 Azul	foi	Caxias	(6º)	3	->	SEMAC:2
+bra-serie-c	1987 Azul	foi	Juventus-SP	(7º)	3	->	SEMAC:2
+bra-serie-c	1987 Azul	foi	Avaí	(13º)	3	->	SEMAC:2
+bra-serie-c	1987 Azul	foi	América-MG	(15º)	3	->	SEMAC:2
+bra-serie-c	1987 Azul	foi	Londrina	(22º)	3	->	SEMAC:2
+bra-serie-c	1987 Branco	foi	Catuense	(7º)	3	->	SEMAC:2
+bra-serie-c	1987 Branco	foi	Central	(23º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	União São João	(1º)	2	->	SEMAC:2
+bra-serie-c	1988	foi	Esportivo-MG	(2º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	Botafogo-PB	(3º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	Marcílio Dias	(4º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	Lagarto EC	(6º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	ABC	(7º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	Santo André	(8º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	Blumenau	(9º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	Volta Redonda	(10º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	Figueirense	(14º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	Desportiva-ES	(16º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	Brusque	(17º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	Sergipe	(19º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	Ubiratan	(20º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	GE Novorizontino	(21º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	Confiança	(23º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	Esportivo-RS	(25º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	Tupi	(26º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	XV de Piracicaba	(29º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	Mogi Mirim	(31º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	Ferroviário-CE	(32º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	Taguatinga	(33º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	Mixto	(34º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	América-RN	(36º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	AA Cabofriense	(37º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	Douradense	(39º)	3	->	SEMAC:2
+bra-serie-c	1988	foi	Capelense-AL	(40º)	3	->	SEMAC:2
+bra-serie-c	1988	AC	('União São João',)	->	()
+bra-serie-c	1990	foi	Atlético-GO	(1º)	2	->	SEMAC:2
+bra-serie-c	1990	foi	América-MG	(2º)	3	->	SEMAC:2
+bra-serie-c	1990	foi	Paraná	(3º)	3	->	SEMAC:2
+bra-serie-c	1990	foi	América-RN	(4º)	3	->	SEMAC:2
+bra-serie-c	1990	foi	Paysandu	(5º)	3	->	SEMAC:2
+bra-serie-c	1990	foi	Gama	(6º)	3	->	SEMAC:2
+bra-serie-c	1990	foi	Fortaleza	(7º)	3	->	SEMAC:2
+bra-serie-c	1990	foi	Bangu	(8º)	3	->	SEMAC:2
+bra-serie-c	1990	foi	Noroeste	(9º)	3	->	SEMAC:2
+bra-serie-c	1990	foi	Estudantes	(10º)	3	->	SEMAC:2
+bra-serie-c	1990	foi	Colatina	(11º)	3	->	SEMAC:2
+bra-serie-c	1990	foi	Vila Nova-GO	(12º)	3	->	SEMAC:2
+bra-serie-c	1990	foi	Caxias	(13º)	3	->	SEMAC:2
+bra-serie-c	1990	foi	Maranhão	(14º)	3	->	SEMAC:2
+bra-serie-c	1990	foi	América-RJ	(15º)	3	->	SEMAC:2
+bra-serie-c	1990	foi	Esportivo-MG	(16º)	3	->	SEMAC:2
+bra-serie-c	1990	foi	CSA	(17º)	3	->	SEMAC:2
+bra-serie-c	1990	foi	Ponte Preta	(18º)	3	->	SEMAC:2
+bra-serie-c	1990	foi	Fluminense-BA	(21º)	3	->	SEMAC:2
+bra-serie-c	1990	foi	América-PE	(24º)	3	->	SEMAC:2
+bra-serie-c	1990	foi	Ubiratan	(26º)	3	->	SEMAC:2
+bra-serie-c	1990	foi	Campo Grande-RJ	(27º)	3	->	SEMAC:2
+bra-serie-c	1990	foi	Campinense	(29º)	3	->	SEMAC:2
+bra-serie-c	1990	AC	('Atlético-GO',)	->	()
+bra-serie-c	1992	foi	Tuna Luso	(1º)	2	->	SEMAC:2
+bra-serie-c	1992	foi	CRB	(8º)	3	->	SEMAC:2
+bra-serie-c	1992	foi	Moto Club	(9º)	3	->	SEMAC:2
+bra-serie-c	1992	foi	Sergipe	(28º)	3	->	SEMAC:2
+bra-serie-c	1992	foi	Tiradentes-DF	(30º)	3	->	SEMAC:2
+bra-serie-c	1992	AC	('Tuna Luso',)	->	()
+bra-serie-c	1999	foi	Serra	(3º)	3	->	SEMAC:2
+bra-serie-c	1999	foi	Náutico	(4º)	3	->	SEMAC:2
+bra-serie-c	1999	foi	Caxias	(5º)	3	->	SEMAC:2
+bra-serie-c	1999	foi	Figueirense	(6º)	3	->	SEMAC:2
+bra-serie-c	1999	foi	Americano-RJ	(7º)	3	->	SEMAC:2
+bra-serie-c	1999	foi	Villa Nova-MG	(10º)	3	->	SEMAC:2
+bra-serie-c	1999	foi	Brasil de Pelotas	(15º)	3	->	SEMAC:2
+bra-serie-c	1999	foi	Anapolina	(19º)	3	->	SEMAC:2
+bra-serie-c	1999	foi	Bangu	(21º)	3	->	SEMAC:2
+bra-serie-c	1999	foi	Fortaleza	(22º)	3	->	SEMAC:2
+bra-serie-c	1999	foi	CSA	(24º)	3	->	SEMAC:2
+bra-serie-c	2000	foi	Tuna Luso	(3º)	3	->	SEMAC:2
+bra-serie-c	2000	foi	Sergipe	(28º)	3	->	SEMAC:2
+cuw-1	1921	foi	Juliana de Willemstad	(2º)	1	->	0
+cuw-1	1921/22	foi	Juliana de Willemstad	(1º)	1	->	0
+cuw-1	1932	foi	Trekvogels	(9º)	1	->	0
+hai-1	2013	foi	Valencia de Léogâne	(2º)	1	->	0
+hai-1	2013	foi	Racing Club Haïtien	(3º)	1	->	0
+hai-1	2013	foi	FICA	(8º)	1	->	0
+hai-1	2013	foi	Victory	(11º)	1	->	0
+hai-1	2015 Ouverture	veio	Racing Club Haïtien	(4º)	1	->	0
+hai-1	2015 Ouverture	veio	AS Capoise	(5º)	1	->	0
+hai-1	2015 Ouverture	veio	FICA	(10º)	1	->	0
+hai-1	2015 Ouverture	veio	Valencia de Léogâne	(18º)	1	->	0
+hai-1	2015 Clôture	veio	FICA	(1º)	1	->	0
+hai-1	2015 Clôture	veio	AS Capoise	(6º)	1	->	0
+hai-1	2015 Clôture	veio	Racing Club Haïtien	(7º)	1	->	0
+hai-1	2015 Clôture	veio	Valencia de Léogâne	(8º)	1	->	0
+hai-1	2020 Ouverture	foi	Violette	(10º)	1	->	0
+hai-1	2020/21 Ouverture	foi	Violette	(1º)	1	->	0
+hai-1	2020/21 Clôture	foi	Violette	(12º)	1	->	0
+hai-1	2025 Spécial	veio	Violette	(3º)	1	->	0
+hai-1	2025/26 Ouverture	veio	Violette	(1º)	1	->	0
+hai-1	2025/26 Clôture	veio	Violette	(1º)	1	->	0
+nzl-1	1997/98	foi	Napier City Rovers	(1º)	2	->	1
+nzl-1	1997/98	foi	Central United	(2º)	2	->	1
+nzl-1	1997/98	foi	Miramar Rangers	(4º)	2	->	1
+nzl-1	1997/98	foi	Mount Wellington	(8º)	2	->	1
+nzl-1	1997/98	foi	Woolston	(10º)	2	->	1
+nzl-1	1997/98	foi	Lower Hutt City	(11º)	2	->	1
+nzl-1	1999	veio	Central United	(1º)	2	->	1
+nzl-1	1999	veio	Woolston	(5º)	2	->	1
+nzl-1	1999	veio	Napier City Rovers	(6º)	2	->	1
+nzl-1	1999	veio	Mount Wellington	(8º)	2	->	1
+nzl-1	1999	veio	Miramar Rangers	(10º)	2	->	1
+nzl-1	1999	veio	Lower Hutt City	(17º)	2	->	1
+per-1	1928	foi	Alianza Lima	(1º)	1	->	0
+per-1	1930	veio	Alianza Lima	(2º)	1	->	0
+per-1	2020	foi	Carlos Stein	(19º)	1	->	2
+per-1	2022	veio	Carlos Stein	(19º)	1	->	2
+sur-1	1928	foi	Excelsior de Paramaribo	(Noneº)	1	->	None
+sur-1	1928	foi	M.V.V. de Paramaribo	(Noneº)	1	->	None
+sur-1	1932	foi	Velocitas de Paramaribo	(7º)	1	->	0
+tah-2	2008/09	foi	AS Jeunes Tahitiens	(Noneº)	2	->	SEMAC:1
+tah-2	2008/09	foi	AS Tamarii Faa'a	(Noneº)	2	->	SEMAC:1
+tah-2	2008/09	foi	AS Vaiete	(Noneº)	2	->	SEMAC:1
+tah-2	2009/10	foi	AS Roniu	(5º)	2	->	SEMAC:1
+tah-2	2009/10	foi	AS Tamarii Punaruu	(9º)	2	->	SEMAC:1
+tah-2	2009/10	foi	AS Vénus	(Noneº)	2	->	SEMAC:1
+tah-2	2012/13	foi	AS Olympic Mahina	(Noneº)	2	->	SEMAC:1
+tah-2	2012/13	foi	AS Pirae	(Noneº)	2	->	SEMAC:1
+tah-2	2012/13	foi	AS Vénus	(Noneº)	2	->	SEMAC:1
+tah-2	2014/15	foi	AS Vénus	(Noneº)	2	->	SEMAC:1
+tah-2	2015/16	foi	AS Taiarapu	(Noneº)	2	->	SEMAC:1
+tah-2	2018/19	foi	AS Vaiete	(7º)	2	->	0
+tah-2	2020/21	foi	AS Pirae B	(3º)	2	->	0
+tah-2	2020/21	foi	AS Mataiea B	(10º)	2	->	0
+tah-2	2022/23	foi	AS Taiarapu	(Noneº)	2	->	SEMAC:1
+tah-2	2024/25	foi	AS Taiarapu	(Noneº)	2	->	SEMAC:1
+tri-1	2009	foi	Tobago United	(10º)	1	->	0
+van-2	2014/15	foi	Amicale	(1º)	1	->	2
+van-2	2014/15	foi	Erakor Golden Star	(2º)	1	->	2
+van-2	2014/15	foi	Ifira Black Bird	(3º)	1	->	2
+van-2	2014/15	foi	Tafea	(4º)	1	->	2
+van-2	2016	veio	Ifira Black Bird	(4º)	1	->	2
+van-2	2024	veio	Ifira Black Bird	(1º)	1	->	2
+van-2	2024/25	veio	Ifira Black Bird	(2º)	1	->	2

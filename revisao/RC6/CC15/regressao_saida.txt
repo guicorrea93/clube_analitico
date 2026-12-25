@@ -1,0 +1,56 @@
+===== grn-1: edições 35 -> 35; clubes 35 -> 35
+  total jogos: 1635 -> 1642
+  total gols: 5196 -> 5197
+  total sem_data: 117 -> 117
+  total fora: 3 -> 0
+  total ncls: 239 -> 246
+  clube SUMIU: Hard Rock FC
+  clube SUMIU: Honved
+  clube NOVO: Hard Rock (Granada)
+  clube NOVO: Honved (Granada)
+  1986: vice: 'Honved' -> 'Honved (Granada)'; p2: 'Honved' -> 'Honved (Granada)'; classificação: saiu ['Honved'] entrou ['Honved (Granada)']
+  1995: jogos: 0 -> 1; gols: 0 -> 1; sem_data: 0 -> 1; num_clubes: '0' -> '2'
+  1999: jogos: 35 -> 37; sem_data: 32 -> 34; rebaixados: 'Eagles Super Strikers|Happy Hill SC|Police (Granada)' -> 'Eagles Super Strikers|Happy Hill SC|Hurricanes FC|Police (Granada)'; classificação: saiu ['Hard Rock FC'] entrou ['Hard Rock (Granada)']
+  2000: rebaixados: '' -> 'Hard Rock (Granada)|Paradise FC'; classificação: saiu ['Hard Rock FC'] entrou ['Hard Rock (Granada)']
+  2002: p2: '' -> 'Eagles Super Strikers'; ncls: 1 -> 2; rebaixados: '' -> 'Eagles Super Strikers'; classificação: saiu [] entrou ['Eagles Super Strikers']
+  2003: jogos: 74 -> 77; classificação: saiu ['Hard Rock FC'] entrou ['Hard Rock (Granada)']
+  2004: classificação: saiu ['Hard Rock FC'] entrou ['Hard Rock (Granada)']
+  2005: jogos: 88 -> 89; sem_data: 38 -> 39; classificação: saiu ['Hard Rock FC'] entrou ['Hard Rock (Granada)']
+  2006: p3: 'Hard Rock FC' -> 'Hard Rock (Granada)'; rebaixados: 'Springs' -> 'Morne Jaloux|Springs'; classificação: saiu ['Hard Rock FC'] entrou ['Hard Rock (Granada)']
+  2007: rebaixados: 'Police (Granada)' -> 'Hard Rock (Granada)|Police (Granada)'; classificação: saiu ['Hard Rock FC'] entrou ['Hard Rock (Granada)']
+  2010: fora: 3 -> 0; classificação: saiu ['Hard Rock FC'] entrou ['Hard Rock (Granada)']
+  2011: campeao: 'Hard Rock FC' -> 'Hard Rock (Granada)'; p1: 'Hard Rock FC' -> 'Hard Rock (Granada)'; classificação: saiu ['Hard Rock FC'] entrou ['Hard Rock (Granada)']
+  2012: campeao: 'Hard Rock FC' -> 'Hard Rock (Granada)'; p1: 'Hard Rock FC' -> 'Hard Rock (Granada)'; rebaixados: 'Boca Juniors (Granada)|Police (Granada)' -> 'Boca Juniors (Granada)|Chantimelle FC|Police (Granada)'; classificação: saiu ['Hard Rock FC'] entrou ['Hard Rock (Granada)']
+  2013: campeao: 'Hard Rock FC' -> 'Hard Rock (Granada)'; p1: 'Hard Rock FC' -> 'Hard Rock (Granada)'; sem_data: 2 -> 0; classificação: saiu ['Hard Rock FC'] entrou ['Hard Rock (Granada)']
+  2014: classificação: saiu ['Hard Rock FC'] entrou ['Hard Rock (Granada)']
+  2015: classificação: saiu ['Hard Rock FC'] entrou ['Hard Rock (Granada)']
+  2016: p1: 'Paradise FC' -> 'Hard Rock (Granada)'; p2: 'Hard Rock FC' -> 'Paradise FC'; sem_data: 2 -> 0; classificação: saiu ['Hard Rock FC'] entrou ['Hard Rock (Granada)']
+  2017/18: p3: 'Hard Rock FC' -> 'Hard Rock (Granada)'; classificação: saiu ['Hard Rock FC'] entrou ['Hard Rock (Granada)']
+  2018/19: classificação: saiu ['Hard Rock FC'] entrou ['Hard Rock (Granada)']
+  2019/20: p2: 'SAB Spartans' -> "St. John's Sports"; p3: '' -> 'Hurricanes FC'; ncls: 2 -> 8; classificação: saiu [] entrou ['FC Camerhogne', 'Hard Rock (Granada)', 'Hurricanes FC', 'Mount Rich SC', 'Queens Park Rangers', "St. John's Sports"]
+  2021/22: rebaixados: 'Chantimelle FC|Eagles Super Strikers|SAB Spartans' -> 'Chantimelle FC|Eagles Super Strikers'; classificação: saiu ['Hard Rock FC'] entrou ['Hard Rock (Granada)']
+  2023/24: rebaixados: '' -> 'Happy Hill SC'; classificação: saiu ['Hard Rock FC'] entrou ['Hard Rock (Granada)']
+  2024/25: classificação: saiu ['Hard Rock FC'] entrou ['Hard Rock (Granada)']
+  2025: classificação: saiu ['Hard Rock FC'] entrou ['Hard Rock (Granada)']
+  -- varreduras no pacote atual (NOVO = não havia em 78959d9d):
+  clube com 2+ jogos no mesmo dia: 0 casos em 0 edições: 
+  [78959d9d] clube com 2+ jogos no mesmo dia: 0 casos em 0 edições:
+===== dma-1: edições 62 -> 62; clubes 50 -> 50
+  total jogos: 1343 -> 1346
+  total gols: 5048 -> 5048
+  total sem_data: 124 -> 125
+  total fora: 0 -> 0
+  total ncls: 317 -> 321
+  1965: jogos: 14 -> 15
+  1968: vice: '' -> 'Combermere SC'; p2: '' -> 'Combermere SC'; ncls: 1 -> 2; classificação: saiu [] entrou ['Combermere SC']
+  1986: p2: '' -> 'Celtic United'; ncls: 1 -> 2; rebaixados: '' -> 'Celtic United'; classificação: saiu [] entrou ['Celtic United']
+  1987: num_clubes: '1' -> '8'
+  2006/07: ncls: 2 -> 4; rebaixados: '' -> 'ACS Zebians'; classificação: saiu [] entrou ['ACS Zebians', 'Pointe Michel FC']
+  2007/08: p2: '' -> 'Kensborough United'; ncls: 1 -> 2; rebaixados: '' -> 'Kensborough United'; classificação: saiu [] entrou ['Kensborough United']
+  2009/10: p3: 'Portsmouth Bombers' -> ''; ncls: 3 -> 2; classificação: saiu ['Portsmouth Bombers'] entrou []
+  2016/17: jogos: 85 -> 86
+  2018/19: jogos: 87 -> 89; sem_data: 3 -> 4
+  2026: jogos: 91 -> 90
+  -- varreduras no pacote atual (NOVO = não havia em 78959d9d):
+  clube com 2+ jogos no mesmo dia: 0 casos em 0 edições: 
+  [78959d9d] clube com 2+ jogos no mesmo dia: 0 casos em 0 edições:

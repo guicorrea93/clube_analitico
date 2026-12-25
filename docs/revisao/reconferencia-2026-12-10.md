@@ -407,3 +407,24 @@ em 81 linhas; jogos "n/p" contados como participação em 9 competições; ano v
 
 `achados.csv`: 2980 achados, 1105 abertos (127 altos, 438 médios, 540 baixos), 1442 corrigidos, 433 `nao-e-erro`;
 banco e painel 112 abertos.
+
+## 19. CONCACAF, Oceania e agente 1: reconferências de 25/12/2026
+
+- **CONCACAF (cfdf9236, 8f156ec4):** seis revisores (CC10 a CC15) reconferiram os 182 ids contra 78959d9d: 173 corrigidos,
+  7 abertos, 2 `nao-e-erro`, nenhuma regressão de dado (nas 20 ligas antigas nenhum campeão ou vice mudou; os 34 rebaixados
+  novos estão na página). Novos: RC5-184 a RC5-197 e RC5-201 a RC5-208; alto: RC5-184 (aru-1 2005/06). O rebaixado "sem
+  posição" sai numerado (RC5-193, 41 linhas em 11 ligas): coleta e agente 1. A nca-1 pode voltar ao site depois da recarga e
+  do RC5-193.
+- **Oceania (fe0dc4e0, fa25fa5c, 54b4adaf, ea6b1c5a):** OC7 reconferiu os 25 ids contra c8258267a: 18 corrigidos, 6 abertos,
+  1 `nao-e-erro` (NZLC-016 pela D-229). Novos: RC5-209 a RC5-212 (RC5-209: 71 jogos da nzl-copa com a data da rodada
+  anterior). A Oceania pôs o 1º dia nos intervalos, contra a D-228.
+- **Decisões:** D-228 (25/12, regra comum: intervalo de datas = sem data + "data entre ..." em todas as coletas) e D-229
+  (NZLC-016 "wo", dada pelo Guilherme à coleta Oceania em 25/12, numerada aqui).
+- **Agente 1 (933b90a6):** T7: RC5-176, 180, 181, 182 e 183 corrigidos e no ar; novos RC5-198 a RC5-200 (RC5-199: "↑ subiu"
+  para quem só tinha jogos n/p na própria 1ª divisão).
+- Recados: seções "Agente CONCACAF (25/12)", "Agente Oceania (25/12)" e "Agente 1 (banco e painel), conferência de 933b90a6
+  (25/12)" de `recado-rc6-2026-12-15.md`.
+
+`achados.csv` em 25/12: 3009 achados, 935 abertos (97 altos, 372 médios, 466 baixos), 1638 corrigidos, 436 `nao-e-erro`.
+Abertos por dono: América do Sul 270, África 186, Brasil 173, banco e painel 110, Ásia 109,
+Europa 48, CONCACAF 29, Oceania 10.

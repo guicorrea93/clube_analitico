@@ -182,3 +182,32 @@ RC5-180,T6-N01,bra-serie-c,media,banco-painel
 RC5-181,T6-N02,per-1; arg-1; arg-2; hai-1; cuw-1; sur-1; tah-2; tri-1; asa-1,media,banco-painel
 RC5-182,T6-N03,nzl-1; van-2,baixa,banco-painel
 RC5-183,T6-N04,bra-serie-c,baixa,banco-painel
+RC5-184,CC13-N01,aru-1,alta,coleta-concacaf
+RC5-185,CC13-N02,bah-1,baixa,coleta-concacaf
+RC5-186,CC11-N01,skn-1,media,coleta-concacaf
+RC5-187,CC11-N02,skn-1,baixa,coleta-concacaf
+RC5-188,CC15-N01,grn-1,baixa,coleta-concacaf
+RC5-189,CC15-N02,dma-1,baixa,coleta-concacaf
+RC5-190,CC15-N03,dma-1,baixa,coleta-concacaf
+RC5-191,CC15-N04,dma-1,baixa,coleta-concacaf
+RC5-192,CC15-N05,grn-1,baixa,coleta-concacaf
+RC5-193,CC15-N06,grn-1,media,coleta-concacaf
+RC5-194,CC12-N01,brb-1,baixa,coleta-concacaf
+RC5-195,CC12-N02,ber-1,baixa,coleta-concacaf
+RC5-196,CC10-N01,guf-1,baixa,coleta-concacaf
+RC5-197,CC10-N02,cay-1,baixa,coleta-concacaf
+RC5-198,T7-N01,bra-serie-c; tah-2,baixa,banco-painel
+RC5-199,T7-N02,hai-1; per-1,media,banco-painel
+RC5-200,T7-N03,arg-1; tga-1; bra-pr-1,baixa,banco-painel
+RC5-201,CC14-N02,sur-1,media,coleta-concacaf
+RC5-202,CC14-N03,crc-1,media,coleta-concacaf
+RC5-203,CC14-N04,pan-1,baixa,coleta-concacaf
+RC5-204,CC14-N05,usa-1,baixa,coleta-concacaf
+RC5-205,CC14-N06,pur-1,baixa,coleta-concacaf
+RC5-206,CC14-N07,sur-1,baixa,coleta-concacaf
+RC5-207,CC14-N08,sur-1,baixa,coleta-concacaf
+RC5-208,CC14-N09,hai-1,baixa,coleta-concacaf
+RC5-209,OC7-N01,nzl-copa,media,coleta-oceania
+RC5-210,OC7-N02,nzl-copa,baixa,coleta-oceania
+RC5-211,OC7-N03,nzl-copa,media,coleta-oceania
+RC5-212,OC7-N04,van-2,baixa,coleta-oceania

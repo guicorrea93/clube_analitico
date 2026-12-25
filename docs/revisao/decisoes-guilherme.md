@@ -176,6 +176,8 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
   parte, muda o escopo de 23/12; D-199 B, D-202 B, D-203 B, D-204 B e D-205 B).
 - **D-210 a D-226 (CONCACAF, respondidas em 24/12):** recomendação em todas (D-218 a B e b A; D-221 B; D-226 B).
 - **D-227 (painel, ncl-2, respondida em 24/12):** A, a ncl-2 espera o painel aceitar competição só com jogos.
+- **D-228 (regra comum, respondida em 25/12):** A, intervalo de datas = sem data + "data entre ..." em todas as coletas.
+- **D-229 (nzl-copa, dada à coleta em 25/12):** NZLC-016 fica "wo" (vencedor sem placar oficial).
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -3599,6 +3601,34 @@ Pergunta do agente 1 depois da carga da Oceania (docs/revisao/pedidos-painel.md,
   campeão (o painel mostraria um 1º lugar que não existiu, contra a D-31); C) a ncl-2 fica fora do site de vez.
 - **Recomendação:** A. Mantém a D-31 e serve para as outras ligas regionais sem campeão nacional que virão.
 - **Ids:** nenhum (pedido do agente 1, 24/12).
+
+## Decisões novas (25/12/2026, regra comum: intervalo de datas)
+
+Pergunta da revisão ao ver a Oceania (fe0dc4e0) e a CONCACAF (56be6d25) com regras diferentes. **Respondida em 25/12: recomendação.**
+
+| D | Competição | Pergunta | Recomendação |
+|---|---|---|---|
+| D-228 | todas as coletas | Jogo com intervalo de datas na página ("[Nov 1-2]", "[Apr 9-11]"): qual regra vale para todas? | A: sem data + "data entre ..." (**respondida 25/12: recomendação**) |
+
+#### D-228 (regra comum) Intervalo de datas: sem data ou o 1º dia?
+- **Hoje:** a CONCACAF (decisão do Guilherme de 23/12, em docs/coleta/pedidos-concacaf.md) deixa o jogo sem data, com
+  "data entre ... (a página dá só o intervalo)" na observação (~2.228 jogos nas 41 ligas). A Oceania (fe0dc4e0, decisão do
+  agente, não do Guilherme) põe o 1º dia com "data aproximada (RSSSF: de X a Y/MM)", também na tah-copa (~160 jogos das ligas
+  no site, quase todos de rodadas de fim de semana).
+- **Opções:** A) sem data + "data entre ..." em todas as coletas (a decisão de 23/12 vale para todas); B) o 1º dia + "data
+  aproximada" em todas (a CONCACAF refaz ~2.228 jogos); C) cada coleta como está.
+- **Recomendação:** A. É a decisão já tomada pelo Guilherme e uma regra só; a data aproximada passaria por certa em listas,
+  ordens e "jogos no mesmo dia".
+- **Ids:** RC5-167 (Oceania); RC5-159 (CONCACAF: intervalo que atravessa o mês).
+
+## Decisão do Guilherme registrada pela coleta (25/12/2026, nzl-copa)
+
+Dada pelo Guilherme à coleta Oceania em 25/12 (docs/coleta/pedidos-oceania.md, recado "Revisão de 24/12, parte 2", item 5);
+numerada aqui pela revisão.
+
+| D | Competição | Pergunta | Resposta |
+|---|---|---|---|
+| D-229 | Chatham Cup (nzl-copa) | As desclassificações com placar de campo (NZLC-016): "wo" ou "awd"? | "wo": há vencedor e não há placar oficial; o placar de campo e o motivo ficam na observação ("awd" sem gols é derrota para os dois) |
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

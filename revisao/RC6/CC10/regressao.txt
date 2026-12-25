@@ -1,0 +1,440 @@
+
+================ cay-1: 78959d9d (1ª revisão) -> atual
+  edicoes: 55 -> 55
+  partidas: 3074 -> 3170
+  classificacao_final: 521 -> 521
+  clubes: 75 -> 75
+  gols: 409 -> 409
+  artilheiros: 0 -> 13
+  fases: 75 -> 76
+  conferencia: 55 -> 55
+  rebaixados: 33 -> 35
+  1970/71: vazias 59 -> 60
+  1989/90: jogos 37 -> 38; rebaix +['Soweto United'] -[]
+  1990/91: rebaix +['Hadsphaltic Eagles', "Ramoon's Rangers"] -[]
+  1991/92: jogos 43 -> 44; vazias 8 -> 10
+  1998/99: jogos 80 -> 84; vazias 19 -> 21
+  2007/08: jogos 100 -> 106
+  2008/09: rebaix +[] -['Roma United']
+  2011/12: jogos 0 -> 84; gols 0 -> 273
+  2013/14: rebaix +['Academy SC'] -[]
+  2016/17: rebaix +[] -['Cayman Athletic SC']
+  clubes sumidos: []
+  clubes novos: []
+  clube mudou 345 FC: {'regiao': ('', 'George Town'), 'cidade': ('', 'George Town')}
+  clube mudou Academy SC: {'regiao': ('', 'George Town'), 'cidade': ('', 'George Town')}
+  clube mudou Roma United: {'regiao': ('', 'George Town'), 'cidade': ('', 'George Town')}
+  clube mudou Sunset FC: {'regiao': ('', 'George Town'), 'cidade': ('', 'George Town')}
+  datas perdidas por temporada: {'1970/71': 1, '1991/92': 2}
+  datas perdidas SEM nota de intervalo: []
+  datas ganhas por temporada: {}
+  datas trocadas por temporada: {}
+  jogos (temporada, mandante, visitante, placar) só no antigo: 0; só no atual: 96
+    + ('1989/90', 'Scholars International', 'Strikers FC (Ilhas Cayman)', '', '') x 1
+    + ('1991/92', 'Yobbo Rangers', 'East End United', '', '') x 1
+    + ('1998/99', 'Bodden Town FC', 'Sunset FC', '', '') x 1
+    + ('1998/99', 'FC International', 'Scholars International', '', '') x 1
+    + ('1998/99', 'Soweto United', 'Naya Sporting', '', '') x 1
+    + ('1998/99', 'Soweto United', 'Scholars International', '', '') x 1
+    + ('2007/08', 'Bodden Town FC', 'Roma United', '', '') x 1
+    + ('2007/08', 'East End United', 'Bodden Town FC', '', '') x 1
+    + ('2007/08', 'East End United', 'Tigers FC', '', '') x 1
+    + ('2007/08', 'Roma United', 'George Town SC', '', '') x 1
+    + ('2007/08', 'Roma United', 'Latinos FC', '', '') x 1
+    + ('2007/08', 'Tigers FC', 'Latinos FC', '', '') x 1
+    + ('2011/12', 'Bodden Town FC', 'Cayman Athletic SC', '3', '0') x 1
+    + ('2011/12', 'Bodden Town FC', 'Elite SC', '0', '2') x 1
+    + ('2011/12', 'Bodden Town FC', 'Future SC', '3', '0') x 1
+    + ('2011/12', 'Bodden Town FC', 'Future SC', '6', '1') x 1
+    + ('2011/12', 'Bodden Town FC', 'George Town SC', '2', '2') x 1
+    + ('2011/12', 'Bodden Town FC', 'George Town SC', '4', '0') x 1
+    + ('2011/12', 'Bodden Town FC', 'Roma United', '3', '1') x 1
+    + ('2011/12', 'Bodden Town FC', 'Roma United', '4', '0') x 1
+    + ('2011/12', 'Bodden Town FC', 'Scholars International', '1', '2') x 1
+    + ('2011/12', 'Bodden Town FC', 'Tigers FC', '5', '0') x 1
+    + ('2011/12', 'Cayman Athletic SC', 'Bodden Town FC', '1', '2') x 1
+    + ('2011/12', 'Cayman Athletic SC', 'Bodden Town FC', '1', '5') x 1
+    + ('2011/12', 'Cayman Athletic SC', 'Elite SC', '0', '0') x 1
+    + ('2011/12', 'Cayman Athletic SC', 'Future SC', '0', '2') x 1
+    + ('2011/12', 'Cayman Athletic SC', 'George Town SC', '1', '2') x 2
+    + ('2011/12', 'Cayman Athletic SC', 'Roma United', '3', '0') x 1
+    + ('2011/12', 'Cayman Athletic SC', 'Roma United', '3', '1') x 1
+    + ('2011/12', 'Cayman Athletic SC', 'Scholars International', '2', '2') x 1
+    + ('2011/12', 'Cayman Athletic SC', 'Tigers FC', '3', '2') x 1
+    + ('2011/12', 'Elite SC', 'Bodden Town FC', '4', '2') x 1
+    + ('2011/12', 'Elite SC', 'Bodden Town FC', '5', '1') x 1
+    + ('2011/12', 'Elite SC', 'Cayman Athletic SC', '1', '1') x 1
+    + ('2011/12', 'Elite SC', 'Cayman Athletic SC', '10', '1') x 1
+    + ('2011/12', 'Elite SC', 'Future SC', '6', '3') x 1
+    + ('2011/12', 'Elite SC', 'George Town SC', '0', '0') x 1
+    + ('2011/12', 'Elite SC', 'Roma United', '2', '0') x 1
+    + ('2011/12', 'Elite SC', 'Scholars International', '0', '0') x 1
+    + ('2011/12', 'Elite SC', 'Tigers FC', '3', '1') x 2
+    + ('2011/12', 'Future SC', 'Bodden Town FC', '1', '2') x 1
+    + ('2011/12', 'Future SC', 'Cayman Athletic SC', '0', '0') x 1
+    + ('2011/12', 'Future SC', 'Cayman Athletic SC', '1', '1') x 1
+    + ('2011/12', 'Future SC', 'Elite SC', '1', '2') x 1
+    + ('2011/12', 'Future SC', 'Elite SC', '1', '5') x 1
+    + ('2011/12', 'Future SC', 'George Town SC', '0', '1') x 1
+    + ('2011/12', 'Future SC', 'Roma United', '1', '1') x 1
+    + ('2011/12', 'Future SC', 'Scholars International', '0', '0') x 1
+    + ('2011/12', 'Future SC', 'Scholars International', '0', '3') x 1
+    + ('2011/12', 'Future SC', 'Tigers FC', '0', '0') x 1
+    + ('2011/12', 'Future SC', 'Tigers FC', '1', '3') x 1
+    + ('2011/12', 'George Town SC', 'Bodden Town FC', '1', '2') x 1
+    + ('2011/12', 'George Town SC', 'Cayman Athletic SC', '1', '0') x 1
+    + ('2011/12', 'George Town SC', 'Elite SC', '1', '2') x 1
+    + ('2011/12', 'George Town SC', 'Elite SC', '2', '2') x 1
+    + ('2011/12', 'George Town SC', 'Future SC', '3', '2') x 1
+    + ('2011/12', 'George Town SC', 'Future SC', '5', '0') x 1
+    + ('2011/12', 'George Town SC', 'Roma United', '1', '0') x 1
+    + ('2011/12', 'George Town SC', 'Scholars International', '1', '3') x 1
+    + ('2011/12', 'George Town SC', 'Tigers FC', '2', '1') x 1
+    + ('2011/12', 'Roma United', 'Bodden Town FC', '1', '3') x 1
+    + ('2011/12', 'Roma United', 'Cayman Athletic SC', '0', '2') x 1
+    + ('2011/12', 'Roma United', 'Elite SC', '0', '1') x 1
+    + ('2011/12', 'Roma United', 'Elite SC', '1', '0') x 1
+    + ('2011/12', 'Roma United', 'Future SC', '2', '0') x 1
+    + ('2011/12', 'Roma United', 'Future SC', '4', '2') x 1
+    + ('2011/12', 'Roma United', 'George Town SC', '0', '3') x 1
+    + ('2011/12', 'Roma United', 'George Town SC', '1', '3') x 1
+    + ('2011/12', 'Roma United', 'Scholars International', '0', '2') x 1
+    + ('2011/12', 'Roma United', 'Scholars International', '0', '5') x 1
+    + ('2011/12', 'Roma United', 'Tigers FC', '0', '3') x 1
+    + ('2011/12', 'Scholars International', 'Bodden Town FC', '1', '1') x 1
+    + ('2011/12', 'Scholars International', 'Bodden Town FC', '3', '2') x 1
+    + ('2011/12', 'Scholars International', 'Cayman Athletic SC', '2', '0') x 1
+    + ('2011/12', 'Scholars International', 'Cayman Athletic SC', '5', '2') x 1
+    + ('2011/12', 'Scholars International', 'Elite SC', '0', '0') x 1
+    + ('2011/12', 'Scholars International', 'Elite SC', '2', '2') x 1
+    + ('2011/12', 'Scholars International', 'Future SC', '3', '1') x 1
+    + ('2011/12', 'Scholars International', 'George Town SC', '2', '0') x 1
+    + ('2011/12', 'Scholars International', 'George Town SC', '2', '1') x 1
+    + ('2011/12', 'Scholars International', 'Roma United', '4', '0') x 1
+    + ('2011/12', 'Scholars International', 'Tigers FC', '0', '1') x 1
+    + ('2011/12', 'Tigers FC', 'Bodden Town FC', '0', '1') x 1
+    + ('2011/12', 'Tigers FC', 'Bodden Town FC', '3', '3') x 1
+    + ('2011/12', 'Tigers FC', 'Cayman Athletic SC', '1', '0') x 1
+    + ('2011/12', 'Tigers FC', 'Cayman Athletic SC', '3', '1') x 1
+    + ('2011/12', 'Tigers FC', 'Elite SC', '1', '2') x 1
+    + ('2011/12', 'Tigers FC', 'Future SC', '2', '1') x 1
+    + ('2011/12', 'Tigers FC', 'George Town SC', '1', '1') x 2
+    + ('2011/12', 'Tigers FC', 'Roma United', '1', '1') x 1
+    + ('2011/12', 'Tigers FC', 'Roma United', '3', '1') x 1
+    + ('2011/12', 'Tigers FC', 'Scholars International', '0', '4') x 1
+    + ('2011/12', 'Tigers FC', 'Scholars International', '1', '4') x 1
+
+### Varreduras no pacote atual (cay-1)
+  clube com 2 jogos no mesmo dia: ('2006-10-08', 'Scholars International') 2
+  total de ocorrências: 1
+
+================ mtq-1: 78959d9d (1ª revisão) -> atual
+  edicoes: 108 -> 108
+  partidas: 4454 -> 4461
+  classificacao_final: 894 -> 896
+  clubes: 65 -> 65
+  gols: 0 -> 0
+  artilheiros: 6 -> 5
+  fases: 77 -> 78
+  conferencia: 108 -> 108
+  rebaixados: 89 -> 158
+  1919: num_clubes '1' -> '3'
+  1947: vice 'Good Luck' -> ''; terceiro 'Intrépide' -> 'Club Franciscain'; clas 6 -> 8
+  1951/52: rebaix +['Club Franciscain', 'Samaritaine'] -[]
+  1952/53: rebaix +['Intrépide', 'Olympique (Martinica)', 'Racing Club (Martinica)'] -[]
+  1953/54: rebaix +['Club Franciscain', 'Excelsior (Martinica)', 'Renouveau'] -[]
+  1955/56: rebaix +['Aigle Sportif', 'Aiglon du Lamentin', 'Olympique (Martinica)'] -[]
+  1956/57: rebaix +['Club Franciscain', 'Renouveau'] -[]
+  1957/58: rebaix +['Excelsior (Martinica)', 'La Gauloise de Trinité'] -[]
+  1958/59: rebaix +['Olympique (Martinica)', 'US Robert'] -[]
+  1959/60: jogos 16 -> 17; vazias 16 -> 17; rebaix +['Intrépide', 'New Club (Martinica)'] -[]
+  1960/61: jogos 31 -> 36; vazias 31 -> 36; rebaix +['La Gauloise de Trinité', 'Renouveau'] -[]
+  1961/62: rebaix +['Excelsior (Martinica)', 'Olympique (Martinica)'] -[]
+  1962/63: rebaix +['Club Franciscain', 'SC Lamentinois'] -[]
+  1963/64: rebaix +['RC Rivière-Pilote', 'Stade Spiritain'] -[]
+  1964/65: rebaix +['SC Lamentinois', 'Samaritaine'] -[]
+  1965/66: rebaix +['Excelsior (Martinica)', 'US Robert'] -[]
+  1966/67: rebaix +['La Gauloise de Trinité', 'Rapid Club Lorrain'] -[]
+  1967/68: rebaix +['Excelsior (Martinica)', 'Olympique (Martinica)'] -[]
+  1968/69: rebaix +['Good Luck', 'US Robert'] -[]
+  1970/71: rebaix +['Eclair (Martinica)', 'Golden Lion', 'Good Luck', 'Renouveau', 'Samaritaine', 'US Robert'] -[]
+  1971/72: rebaix +['CS Case-Pilote', 'Excelsior (Martinica)', 'Stade Spiritain'] -[]
+  1972/73: rebaix +['Eclair (Martinica)', 'Good Luck', 'La Gauloise de Trinité'] -[]
+  1973/74: rebaix +['Club Franciscain', 'Essor-Préchotain', 'Stade Spiritain'] -[]
+  1974/75: rebaix +['AC Vert-Pré', 'Aiglon du Lamentin', 'CS Vauclinois'] -[]
+  1975/76: rebaix +['Club Colonial', 'Club Franciscain', 'Good Luck', 'Renouveau'] -[]
+  1976/77: rebaix +['Etoile de Basse-Pointe', 'FC Schoelcher', 'SC Lamentinois', 'US Riveraine'] -[]
+  1977/78: rebaix +['AC Vert-Pré', 'CS Case-Pilote', 'Stade Spiritain', 'US Robert'] -[]
+  1978/79: rebaix +['Aiglon du Lamentin', 'Etendard', 'Réveil Sportif', 'SC Lamentinois'] -[]
+  2000/01: jogos 158 -> 159; vazias 158 -> 159
+  2012/13: rebaix +[] -['CS Bélimois', 'US Marinoise']
+  clubes sumidos: []
+  clubes novos: []
+  datas perdidas por temporada: {}
+  datas perdidas SEM nota de intervalo: []
+  datas ganhas por temporada: {}
+  datas trocadas por temporada: {}
+  jogos (temporada, mandante, visitante, placar) só no antigo: 7; só no atual: 14
+    - ('2011/12', 'RC Rivière-Pilote', 'Golden Lion', '1', '0') x 1
+    - ('2012/13', 'Golden Star (Martinica)', 'Aiglon du Lamentin', '1', '2') x 1
+    - ('2012/13', 'Good Luck', 'RC Rivière-Pilote', '0', '0') x 1
+    - ('2012/13', 'RC Rivière-Pilote', 'Good Luck', '1', '1') x 1
+    - ('2013/14', 'Golden Lion', 'US Marinoise', '1', '0') x 1
+    - ('2013/14', 'RC Rivière-Pilote', 'US Robert', '2', '1') x 1
+    - ('2013/14', 'US Marinoise', 'Golden Lion', '0', '3') x 1
+    + ('1959/60', 'New Club (Martinica)', 'Aiglon du Lamentin', '', '') x 1
+    + ('1960/61', 'Aiglon du Lamentin', 'Club Colonial', '', '') x 1
+    + ('1960/61', 'Aiglon du Lamentin', 'Excelsior (Martinica)', '', '') x 1
+    + ('1960/61', 'Good Luck', 'La Gauloise de Trinité', '', '') x 1
+    + ('1960/61', 'Good Luck', 'Stade Spiritain', '', '') x 1
+    + ('1960/61', 'Stade Spiritain', 'Renouveau', '', '') x 1
+    + ('2000/01', 'RC Rivière-Pilote', 'Assaut', '', '') x 1
+    + ('2011/12', 'Golden Lion', 'RC Rivière-Pilote', '0', '1') x 1
+    + ('2012/13', 'Aiglon du Lamentin', 'Golden Star (Martinica)', '2', '1') x 1
+    + ('2012/13', 'Good Luck', 'RC Rivière-Pilote', '1', '1') x 1
+    + ('2012/13', 'RC Rivière-Pilote', 'Good Luck', '0', '0') x 1
+    + ('2013/14', 'Golden Lion', 'US Marinoise', '3', '0') x 1
+    + ('2013/14', 'US Marinoise', 'Golden Lion', '0', '1') x 1
+    + ('2013/14', 'US Robert', 'RC Rivière-Pilote', '1', '2') x 1
+
+### Varreduras no pacote atual (mtq-1)
+  clube com 2 jogos no mesmo dia: ('2004-04-25', 'Club Franciscain') 2
+  total de ocorrências: 1
+
+================ glp-1: 78959d9d (1ª revisão) -> atual
+  edicoes: 88 -> 88
+  partidas: 4012 -> 3991
+  classificacao_final: 510 -> 510
+  clubes: 58 -> 58
+  gols: 0 -> 0
+  artilheiros: 18 -> 0
+  fases: 31 -> 31
+  conferencia: 88 -> 88
+  rebaixados: 81 -> 80
+  1996/97: jogos 107 -> 83; gols 245 -> 184; vazias 107 -> 83; num_clubes '12' -> '6'
+  2002/03: jogos 159 -> 162; vazias 65 -> 68
+  2007/08: vazias 11 -> 10
+  2012/13: rebaix +[] -['La Gauloise de Basse-Terre']
+  clubes sumidos: []
+  clubes novos: []
+  clube mudou AS Le Moule: {'nomes_fonte': ('ogol:AS Le Moule:2025|rsssf:AS Le Moule:2024-2025', 'ogol:AS Le Moule:2025|ogol:AS Moulienne:2024|rsssf:AS Le Moule:2024-2025')}
+  clube mudou USR: {'nomes_fonte': ('rsssf:US Rosienne:2000|rsssf:US Ste.-Rose:2021|rsssf:USR:2008-2018', 'ogol:USR Sainte-Rose:2017-2021|rsssf:US Rosienne:2000|rsssf:US Ste.-Rose:2021|rsssf:USR:2008-2018')}
+  datas perdidas por temporada: {}
+  datas perdidas SEM nota de intervalo: []
+  datas ganhas por temporada: {'2007/08': 1}
+  datas trocadas por temporada: {}
+  jogos (temporada, mandante, visitante, placar) só no antigo: 24; só no atual: 3
+    - ('1996/97', 'Aiglon du Lamentin', 'CS Vauclinois', '0', '0') x 1
+    - ('1996/97', 'Aiglon du Lamentin', 'Club Franciscain', '1', '1') x 1
+    - ('1996/97', 'Aiglon du Lamentin', 'RC Rivière-Pilote', '2', '0') x 1
+    - ('1996/97', 'Aiglon du Lamentin', 'Rapid Club Lorrain', '4', '0') x 1
+    - ('1996/97', 'CS Vauclinois', 'Aiglon du Lamentin', '1', '4') x 1
+    - ('1996/97', 'CS Vauclinois', 'RC Rivière-Pilote', '1', '1') x 1
+    - ('1996/97', 'CS Vauclinois', 'Rapid Club Lorrain', '1', '0') x 1
+    - ('1996/97', 'CS Vauclinois', 'US Robert', '0', '3') x 1
+    - ('1996/97', 'Club Franciscain', 'Aiglon du Lamentin', '3', '0') x 1
+    - ('1996/97', 'Club Franciscain', 'CS Vauclinois', '4', '0') x 1
+    - ('1996/97', 'Club Franciscain', 'RC Rivière-Pilote', '3', '0') x 1
+    - ('1996/97', 'Club Franciscain', 'Rapid Club Lorrain', '6', '1') x 1
+    - ('1996/97', 'Club Franciscain', 'US Robert', '3', '1') x 1
+    - ('1996/97', 'RC Rivière-Pilote', 'Aiglon du Lamentin', '1', '2') x 1
+    - ('1996/97', 'RC Rivière-Pilote', 'CS Vauclinois', '2', '2') x 1
+    - ('1996/97', 'RC Rivière-Pilote', 'US Robert', '1', '0') x 1
+    - ('1996/97', 'Rapid Club Lorrain', 'Aiglon du Lamentin', '0', '1') x 1
+    - ('1996/97', 'Rapid Club Lorrain', 'CS Vauclinois', '2', '1') x 1
+    - ('1996/97', 'Rapid Club Lorrain', 'Club Franciscain', '3', '1') x 1
+    - ('1996/97', 'Rapid Club Lorrain', 'RC Rivière-Pilote', '0', '0') x 1
+    - ('1996/97', 'US Robert', 'Aiglon du Lamentin', '0', '0') x 1
+    - ('1996/97', 'US Robert', 'CS Vauclinois', '1', '0') x 1
+    - ('1996/97', 'US Robert', 'RC Rivière-Pilote', '0', '1') x 1
+    - ('1996/97', 'US Robert', 'Rapid Club Lorrain', '0', '3') x 1
+    + ('2002/03', 'Cygne Noir', 'Frégate', '', '') x 1
+    + ('2002/03', "Etoile de Morne-à-l'Eau", 'Racing Club (Guadalupe)', '', '') x 1
+    + ('2002/03', 'Racing Club (Guadalupe)', 'Evolucas', '', '') x 1
+
+### Varreduras no pacote atual (glp-1)
+  clube com 2 jogos no mesmo dia: ('2011-03-18', 'AS Dragon (Guadalupe)') 2
+  clube com 2 jogos no mesmo dia: ('2011-03-18', 'CS Moulien') 2
+  total de ocorrências: 2
+
+================ guf-1: 78959d9d (1ª revisão) -> atual
+  edicoes: 63 -> 63
+  partidas: 3113 -> 3226
+  classificacao_final: 437 -> 438
+  clubes: 46 -> 45
+  gols: 0 -> 0
+  artilheiros: 9 -> 3
+  fases: 26 -> 27
+  conferencia: 63 -> 63
+  rebaixados: 56 -> 57
+  1962/63: num_clubes '0' -> ''
+  1963/64: num_clubes '0' -> ''
+  1964/65: num_clubes '0' -> ''
+  1965/66: num_clubes '0' -> ''
+  1966/67: num_clubes '0' -> ''
+  1967/68: num_clubes '0' -> ''
+  1968/69: num_clubes '0' -> ''
+  1969/70: num_clubes '0' -> ''
+  1970/71: num_clubes '0' -> ''
+  1971/72: num_clubes '0' -> ''
+  1972/73: num_clubes '0' -> ''
+  1973/74: num_clubes '0' -> ''
+  1974/75: num_clubes '0' -> ''
+  1975/76: num_clubes '0' -> ''
+  1976/77: num_clubes '0' -> ''
+  1977/78: num_clubes '0' -> ''
+  1978/79: num_clubes '0' -> ''
+  1979/80: num_clubes '0' -> ''
+  1980/81: num_clubes '0' -> ''
+  1982/83: num_clubes '0' -> ''
+  1983/84: num_clubes '0' -> ''
+  1984/85: num_clubes '0' -> ''
+  1985/86: num_clubes '0' -> '12'
+  1986/87: num_clubes '0' -> ''
+  1987/88: num_clubes '0' -> ''
+  1988/89: num_clubes '0' -> ''
+  1989/90: num_clubes '0' -> ''
+  1990/91: num_clubes '0' -> '12'
+  1991/92: num_clubes '0' -> ''
+  1993/94: num_clubes '0' -> ''
+  1994/95: campeao 'AS Jahouvey' -> 'AS Javouhey'; num_clubes '0' -> ''
+  1995/96: num_clubes '0' -> ''
+  1997/98: campeao 'AS Jahouvey' -> 'AS Javouhey'
+  2000/01: rebaix +['AS Javouhey'] -['AS Jahouvey']; num_clubes '0' -> '12'
+  2001/02: clas 1 -> 2; rebaix +['US Macouria'] -[]; num_clubes '0' -> ''
+  2002/03: jogos 131 -> 132; vazias 107 -> 108
+  2013/14: rebaix +['AS Javouhey'] -['AOJ Mana']
+  2024/25: jogos 0 -> 112; gols 0 -> 427
+  clubes sumidos: ['AOJ Mana', 'AS Jahouvey']
+  clubes novos: ['AS Javouhey']
+  clube mudou ASC Agouado: {'regiao': ('', 'Apatou'), 'cidade': ('', 'Apatou')}
+  clube mudou ASC Karib: {'regiao': ('', 'Cayenne'), 'cidade': ('', 'Cayenne')}
+  clube mudou ASC Ouest: {'regiao': ('', 'Saint-Laurent-du-Maroni'), 'cidade': ('', 'Saint-Laurent-du-Maroni')}
+  clube mudou Cosma Foot: {'regiao': ('', 'Saint-Laurent-du-Maroni'), 'cidade': ('', 'Saint-Laurent-du-Maroni')}
+  clube mudou Dynamo de Soula: {'regiao': ('', 'Macouria'), 'cidade': ('', 'Macouria')}
+  clube mudou Loyola OC: {'regiao': ('', 'Remire-Montjoly'), 'cidade': ('', 'Remire-Montjoly')}
+  datas perdidas por temporada: {}
+  datas perdidas SEM nota de intervalo: []
+  datas ganhas por temporada: {}
+  datas trocadas por temporada: {}
+  jogos (temporada, mandante, visitante, placar) só no antigo: 0; só no atual: 113
+    + ('2002/03', 'SC Kouroucien', 'Cosma Foot', '', '') x 1
+    + ('2024/25', 'AJ Saint-Georges', 'AS Etoile Matoury', '0', '5') x 1
+    + ('2024/25', 'AJ Saint-Georges', 'ASC Agouado', '3', '0') x 1
+    + ('2024/25', 'AJ Saint-Georges', 'ASC Karib', '1', '5') x 1
+    + ('2024/25', 'AJ Saint-Georges', 'ASU Grand Santi', '1', '0') x 1
+    + ('2024/25', 'AJ Saint-Georges', 'Loyola OC', '1', '1') x 1
+    + ('2024/25', 'AJ Saint-Georges', 'Olympique de Cayenne', '0', '2') x 1
+    + ('2024/25', 'AJ Saint-Georges', 'USC Montsinery', '5', '2') x 1
+    + ('2024/25', 'AS Etoile Matoury', 'ASC Karib', '0', '2') x 1
+    + ('2024/25', 'AS Etoile Matoury', 'ASC Le Geldar', '5', '2') x 1
+    + ('2024/25', 'AS Etoile Matoury', 'ASC Remire', '3', '0') x 1
+    + ('2024/25', 'AS Etoile Matoury', 'ASU Grand Santi', '3', '1') x 1
+    + ('2024/25', 'AS Etoile Matoury', 'Loyola OC', '1', '2') x 1
+    + ('2024/25', 'AS Etoile Matoury', 'Olympique de Cayenne', '1', '0') x 1
+    + ('2024/25', 'AS Etoile Matoury', 'SC Kouroucien', '3', '2') x 1
+    + ('2024/25', 'AS Etoile Matoury', 'US Sinnamary', '2', '1') x 1
+    + ('2024/25', 'ASC Agouado', 'AJ Saint-Georges', '3', '0') x 1
+    + ('2024/25', 'ASC Agouado', 'AS Etoile Matoury', '3', '3') x 1
+    + ('2024/25', 'ASC Agouado', 'ASC Karib', '1', '2') x 1
+    + ('2024/25', 'ASC Agouado', 'ASC Le Geldar', '4', '1') x 1
+    + ('2024/25', 'ASC Agouado', 'CSC de Cayenne', '3', '2') x 1
+    + ('2024/25', 'ASC Agouado', 'Loyola OC', '3', '0') x 1
+    + ('2024/25', 'ASC Agouado', 'US Matoury', '2', '0') x 1
+    + ('2024/25', 'ASC Agouado', 'US Sinnamary', '1', '2') x 1
+    + ('2024/25', 'ASC Karib', 'AJ Saint-Georges', '4', '2') x 1
+    + ('2024/25', 'ASC Karib', 'ASC Agouado', '1', '1') x 1
+    + ('2024/25', 'ASC Karib', 'ASC Le Geldar', '0', '2') x 1
+    + ('2024/25', 'ASC Karib', 'ASC Remire', '0', '2') x 1
+    + ('2024/25', 'ASC Karib', 'ASU Grand Santi', '2', '1') x 1
+    + ('2024/25', 'ASC Karib', 'Olympique de Cayenne', '3', '2') x 1
+    + ('2024/25', 'ASC Karib', 'SC Kouroucien', '4', '2') x 1
+    + ('2024/25', 'ASC Karib', 'USC Montsinery', '4', '1') x 1
+    + ('2024/25', 'ASC Le Geldar', 'AJ Saint-Georges', '4', '1') x 1
+    + ('2024/25', 'ASC Le Geldar', 'ASC Karib', '1', '2') x 1
+    + ('2024/25', 'ASC Le Geldar', 'ASC Remire', '2', '1') x 1
+    + ('2024/25', 'ASC Le Geldar', 'ASU Grand Santi', '2', '0') x 1
+    + ('2024/25', 'ASC Le Geldar', 'Olympique de Cayenne', '3', '2') x 1
+    + ('2024/25', 'ASC Le Geldar', 'SC Kouroucien', '3', '0') x 1
+    + ('2024/25', 'ASC Le Geldar', 'US Matoury', '3', '1') x 1
+    + ('2024/25', 'ASC Le Geldar', 'USC Montsinery', '10', '0') x 1
+    + ('2024/25', 'ASC Remire', 'AJ Saint-Georges', '5', '1') x 1
+    + ('2024/25', 'ASC Remire', 'ASC Agouado', '3', '6') x 1
+    + ('2024/25', 'ASC Remire', 'ASC Le Geldar', '2', '0') x 1
+    + ('2024/25', 'ASC Remire', 'ASU Grand Santi', '3', '1') x 1
+    + ('2024/25', 'ASC Remire', 'Olympique de Cayenne', '1', '3') x 1
+    + ('2024/25', 'ASC Remire', 'SC Kouroucien', '2', '3') x 1
+    + ('2024/25', 'ASC Remire', 'US Matoury', '2', '0') x 1
+    + ('2024/25', 'ASC Remire', 'US Sinnamary', '0', '5') x 1
+    + ('2024/25', 'ASC Remire', 'USC Montsinery', '2', '0') x 1
+    + ('2024/25', 'ASU Grand Santi', 'AJ Saint-Georges', '2', '0') x 1
+    + ('2024/25', 'ASU Grand Santi', 'AS Etoile Matoury', '0', '2') x 1
+    + ('2024/25', 'ASU Grand Santi', 'ASC Agouado', '0', '2') x 1
+    + ('2024/25', 'ASU Grand Santi', 'CSC de Cayenne', '7', '1') x 1
+    + ('2024/25', 'ASU Grand Santi', 'Loyola OC', '2', '1') x 1
+    + ('2024/25', 'ASU Grand Santi', 'Olympique de Cayenne', '1', '1') x 1
+    + ('2024/25', 'ASU Grand Santi', 'US Matoury', '2', '0') x 1
+    + ('2024/25', 'ASU Grand Santi', 'USC Montsinery', '3', '0') x 1
+    + ('2024/25', 'CSC de Cayenne', 'AJ Saint-Georges', '1', '4') x 1
+    + ('2024/25', 'CSC de Cayenne', 'AS Etoile Matoury', '1', '2') x 1
+    + ('2024/25', 'CSC de Cayenne', 'ASC Karib', '1', '2') x 1
+    + ('2024/25', 'CSC de Cayenne', 'ASC Le Geldar', '0', '4') x 1
+    + ('2024/25', 'CSC de Cayenne', 'ASC Remire', '1', '0') x 1
+    + ('2024/25', 'CSC de Cayenne', 'Loyola OC', '2', '1') x 1
+    + ('2024/25', 'CSC de Cayenne', 'Olympique de Cayenne', '1', '4') x 1
+    + ('2024/25', 'CSC de Cayenne', 'US Sinnamary', '0', '3') x 1
+    + ('2024/25', 'CSC de Cayenne', 'USC Montsinery', '3', '0') x 1
+    + ('2024/25', 'Loyola OC', 'AS Etoile Matoury', '0', '2') x 1
+    + ('2024/25', 'Loyola OC', 'ASC Karib', '1', '2') x 1
+    + ('2024/25', 'Loyola OC', 'ASC Le Geldar', '0', '2') x 1
+    + ('2024/25', 'Loyola OC', 'ASC Remire', '2', '3') x 1
+    + ('2024/25', 'Loyola OC', 'ASU Grand Santi', '1', '1') x 1
+    + ('2024/25', 'Loyola OC', 'SC Kouroucien', '4', '0') x 1
+    + ('2024/25', 'Loyola OC', 'US Sinnamary', '0', '3') x 1
+    + ('2024/25', 'Loyola OC', 'USC Montsinery', '4', '0') x 1
+    + ('2024/25', 'Olympique de Cayenne', 'AS Etoile Matoury', '0', '1') x 1
+    + ('2024/25', 'Olympique de Cayenne', 'ASC Agouado', '2', '2') x 1
+    + ('2024/25', 'Olympique de Cayenne', 'CSC de Cayenne', '1', '2') x 1
+    + ('2024/25', 'Olympique de Cayenne', 'Loyola OC', '4', '1') x 1
+    + ('2024/25', 'Olympique de Cayenne', 'SC Kouroucien', '3', '2') x 1
+    + ('2024/25', 'Olympique de Cayenne', 'US Matoury', '1', '3') x 1
+    + ('2024/25', 'Olympique de Cayenne', 'USC Montsinery', '9', '0') x 1
+    + ('2024/25', 'SC Kouroucien', 'AJ Saint-Georges', '1', '2') x 1
+    + ('2024/25', 'SC Kouroucien', 'ASC Agouado', '1', '4') x 1
+    + ('2024/25', 'SC Kouroucien', 'ASU Grand Santi', '3', '2') x 1
+    + ('2024/25', 'SC Kouroucien', 'CSC de Cayenne', '0', '1') x 1
+    + ('2024/25', 'SC Kouroucien', 'Loyola OC', '1', '1') x 1
+    + ('2024/25', 'SC Kouroucien', 'Olympique de Cayenne', '3', '3') x 1
+    + ('2024/25', 'SC Kouroucien', 'US Matoury', '1', '4') x 1
+    + ('2024/25', 'SC Kouroucien', 'US Sinnamary', '2', '4') x 1
+    + ('2024/25', 'SC Kouroucien', 'USC Montsinery', '6', '1') x 1
+    + ('2024/25', 'US Matoury', 'AJ Saint-Georges', '2', '2') x 1
+    + ('2024/25', 'US Matoury', 'AS Etoile Matoury', '1', '2') x 1
+    + ('2024/25', 'US Matoury', 'ASC Agouado', '3', '1') x 1
+    + ('2024/25', 'US Matoury', 'ASC Karib', '2', '1') x 1
+    + ('2024/25', 'US Matoury', 'ASC Le Geldar', '1', '1') x 1
+    + ('2024/25', 'US Matoury', 'CSC de Cayenne', '1', '1') x 1
+    + ('2024/25', 'US Matoury', 'Loyola OC', '1', '0') x 1
+    + ('2024/25', 'US Matoury', 'US Sinnamary', '1', '1') x 1
+    + ('2024/25', 'US Matoury', 'USC Montsinery', '2', '0') x 1
+    + ('2024/25', 'US Sinnamary', 'AJ Saint-Georges', '5', '0') x 1
+    + ('2024/25', 'US Sinnamary', 'ASC Karib', '3', '0') x 1
+    + ('2024/25', 'US Sinnamary', 'ASC Le Geldar', '5', '1') x 1
+    + ('2024/25', 'US Sinnamary', 'ASC Remire', '3', '1') x 1
+    + ('2024/25', 'US Sinnamary', 'ASU Grand Santi', '2', '1') x 1
+    + ('2024/25', 'US Sinnamary', 'CSC de Cayenne', '3', '0') x 1
+    + ('2024/25', 'US Sinnamary', 'Olympique de Cayenne', '3', '0') x 1
+    + ('2024/25', 'US Sinnamary', 'SC Kouroucien', '3', '1') x 1
+    + ('2024/25', 'USC Montsinery', 'AS Etoile Matoury', '0', '3') x 1
+    + ('2024/25', 'USC Montsinery', 'ASC Agouado', '0', '0') x 1
+    + ('2024/25', 'USC Montsinery', 'ASC Remire', '1', '7') x 1
+    + ('2024/25', 'USC Montsinery', 'CSC de Cayenne', '0', '3') x 1
+    + ('2024/25', 'USC Montsinery', 'US Matoury', '2', '7') x 1
+    + ('2024/25', 'USC Montsinery', 'US Sinnamary', '2', '9') x 1
+
+### Varreduras no pacote atual (guf-1)
+  clube com 2 jogos no mesmo dia: ('2000-05-07', 'AJ Balata Abriba') 2
+  clube com 2 jogos no mesmo dia: ('2000-05-07', 'ASC Agouado') 2
+  clube com 2 jogos no mesmo dia: ('2000-05-07', 'US Matoury') 2
+  clube com 2 jogos no mesmo dia: ('2000-05-07', 'US Sinnamary') 2
+  total de ocorrências: 4

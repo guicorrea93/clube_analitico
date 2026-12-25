@@ -1,0 +1,462 @@
+===== asa-1 =====
+total: edições 30 -> 30; jogos 1068 -> 1068; gols 6336 -> 6336; datas vazias 1 -> 1; fora da janela 0 -> 0
+  [edicoes] linhas 30 -> 30; saíram 0; entraram 0; mudaram: fontes 1
+     fontes 2025: 'RSSSF' -> 'RSSSF + FFAS (plataforma Comet)'
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== cok-1 =====
+total: edições 53 -> 53; jogos 817 -> 817; gols 3679 -> 3679; datas vazias 20 -> 20; fora da janela 0 -> 0
+  [partidas] linhas 817 -> 817; saíram 0; entraram 0; mudaram: observacao 11
+     observacao ('2007', 'rsssf:cook07:34'): '' -> 'data aproximada (RSSSF: de 26 a 28/10)'
+     observacao ('2007', 'rsssf:cook07:35'): '' -> 'data aproximada (RSSSF: de 26 a 28/10)'
+     observacao ('2000', 'rsssf:cook01:18'): '' -> 'data desconhecida (RSSSF: "End of Nov")'
+     observacao ('1998/99', 'rsssf:cook99:19'): '' -> 'data desconhecida (RSSSF: "Early Jan")'
+     observacao ('2009', 'rsssf:cook09:55|ogol:7350216'): '' -> 'data aproximada (RSSSF: de 4 a 7/11)'
+     observacao ('2009', 'rsssf:cook09:57|ogol:7350218'): '' -> 'data aproximada (RSSSF: de 4 a 7/11)'
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== cok-copa =====
+total: edições 45 -> 45; jogos 103 -> 103; gols 387 -> 387; datas vazias 21 -> 21; fora da janela 0 -> 0
+  [classificacao_final] linhas 148 -> 148; saíram 0; entraram 0; mudaram: fonte 10, gols_contra 2, gols_pro 2
+     fonte ('2002', 'Tupapa Maraerenga'): 'calculada (fase alcançada, pontos, saldo, gols pró)' -> 'calculada (só a final)'
+     fonte ('1999', 'Avatiu'): 'calculada (fase alcançada, pontos, saldo, gols pró)' -> 'calculada (só a final)'
+     fonte ('2003', 'Nikao Sokattak'): 'calculada (fase alcançada, pontos, saldo, gols pró)' -> 'calculada (só a final)'
+     fonte ('2007', 'Tupapa Maraerenga'): 'calculada (fase alcançada, pontos, saldo, gols pró)' -> 'calculada (só a final)'
+     fonte ('2009', 'Tupapa Maraerenga'): 'calculada (fase alcançada, pontos, saldo, gols pró)' -> 'calculada (só a final)'
+     fonte ('2002', 'Nikao Sokattak'): 'calculada (fase alcançada, pontos, saldo, gols pró)' -> 'calculada (só a final)'
+     gols_contra ('2007', 'Tupapa Maraerenga'): '0' -> ''
+     gols_contra ('2007', 'Nikao Sokattak'): '0' -> ''
+     gols_pro ('2007', 'Tupapa Maraerenga'): '0' -> ''
+     gols_pro ('2007', 'Nikao Sokattak'): '0' -> ''
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== fij-1 =====
+total: edições 50 -> 50; jogos 2175 -> 2175; gols 6719 -> 6719; datas vazias 14 -> 15; fora da janela 0 -> 0
+  2000: vazias 5->6
+  [partidas] linhas 2175 -> 2175; saíram 0; entraram 0; mudaram: data 1, gols_texto 11, observacao 75
+     data ('2000', 'rsssf:fiji00:103'): '2000-04-29' -> ''
+     gols_texto ('2008', 'rsssf:fiji08:39'): "Esala Ali (2), Monit Chand, Rajnesh Raju (2) Nasinu protested Navua's fielding of Simone Tamanisau claiming he was ineligible to play until March 2008" -> 'Esala Ali (2), Monit Chand, Rajnesh Raju (2)'
+     gols_texto ('2008', 'rsssf:fiji08:298'): 'Ronil Chetty, Vijendra Deepak;           registered more than 3 players Johnson Lovu, Rohit Chand,               from outside their district' -> 'Ronil Chetty, Vijendra Deepak; Johnson Lovu, Rohit Chand, Petero Dauniseka, Nemani Vuli'
+     gols_texto ('2000', 'rsssf:fiji00:100'): 'early May' -> ''
+     gols_texto ('2009', 'rsssf:fiji09:98'): 'Viliame Batidegei 75;                 Tavua fielded ineligible Kamal Hassan 0-1' -> 'Viliame Batidegei 75; Kamal Hassan 0-1'
+     gols_texto ('2009', 'rsssf:fiji09:72'): 'Aldrine Kilua 1-0;                    Labasa fielded improperly Ajesh Narayan 1-1,                    registered player Salesi Ravusua 1-2' -> 'Aldrine Kilua 1-0; Ajesh Narayan 1-1, Salesi Ravusua 1-2'
+     gols_texto ('2008', 'rsssf:fiji08:35'): "Navin Reddy 44, Pita Bolaitoga 90 Rewa protested Labasa's fielding of Livai Duguca claiming he was ineligible to play until April 2008" -> ''
+     observacao ('2004', 'rsssf:fiji04:135'): '' -> 'data aproximada (RSSSF: de 25 a 27/06)'
+     observacao ('2003', 'rsssf:fiji03:164'): '' -> 'data aproximada (RSSSF: de 16 a 18/05)'
+     observacao ('2000', 'rsssf:fiji00:182'): '' -> 'data aproximada (RSSSF: de 20 a 23/10)'
+     observacao ('2008', 'rsssf:fiji08:39'): '' -> "Nasinu protested Navua's fielding of Simone Tamanisau claiming he was ineligible to play until March 2008"
+     observacao ('2001', 'rsssf:fiji01:200'): '' -> 'data aproximada (RSSSF: de 22 a 24/09)'
+     observacao ('2004', 'rsssf:fiji04:134'): '' -> 'data aproximada (RSSSF: de 25 a 27/06)'
+  [conferencia] linhas 50 -> 50; saíram 0; entraram 0; mudaram: gols_com_autor 1
+     gols_com_autor 2008: '32' -> '42'
+  [gols] 191 -> 201; partidas com nº de gols mudado 4: [('2008-0001', (0, 2)), ('2008-0004', (0, 2)), ('2008-0035', (0, 4)), ('2008-0064', (0, 2))]
+  varreduras: 45 em 24/12 -> 43 hoje; novos 0:
+    (saiu) 2 jogos no mesmo dia: 2000 2000-04-29 Lautoka: Labasa 4-1 Lautoka (Fase única); Lautoka 5-0 Navua (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2000 2000-04-29 Navua: Nadroga 3-3 Navua (Fase única); Lautoka 5-0 Navua (Fase única)
+===== fij-2 =====
+total: edições 26 -> 26; jogos 526 -> 526; gols 1617 -> 1617; datas vazias 36 -> 36; fora da janela 0 -> 0
+  [partidas] linhas 526 -> 526; saíram 0; entraram 0; mudaram: observacao 2
+     observacao ('1999', 'rsssf:fiji99:327'): 'abandonado com 5-1; não vale na tabela' -> 'abandonado com 5-1; não vale na tabela; data aproximada (RSSSF: de 10 a 12/09)'
+     observacao ('1999', 'rsssf:fiji99:328'): 'abandonado com 1-1; não vale na tabela' -> 'abandonado com 1-1; não vale na tabela; data aproximada (RSSSF: de 10 a 12/09)'
+  [artilheiros] linhas 0 -> 5; saíram 0; entraram 5; mudaram: 
+     entraram (amostra): [('2024', 'Malakai Tiwa', 'Tavua'), ('2026', 'Henry Rabuka', 'Dreketi'), ('2026', 'Lisala Bonatoba', 'Seaqaqa'), ('2026', 'Ratu Dau', 'Tavua'), ('2026', 'Sahil Naresh', 'Lami')]
+  varreduras: 27 em 24/12 -> 27 hoje; novos 0:
+===== kir-1 =====
+total: edições 17 -> 17; jogos 433 -> 433; gols 2079 -> 2079; datas vazias 10 -> 10; fora da janela 0 -> 0
+  2017: terceiro 'Butaritari'->'Abemama'
+  [partidas] linhas 433 -> 433; saíram 0; entraram 0; mudaram: gols_texto 1, observacao 1
+     gols_texto ('2013', 'rsssf:kiri2013:177'): 'result inferred from footage at https://www.youtube.com/watch?v=Ie7Ef7uAjMU' -> ''
+     observacao ('2013', 'rsssf:kiri2013:177'): '' -> 'placar tirado do vídeo do jogo ("result inferred from footage")'
+  [classificacao_final] linhas 189 -> 189; saíram 0; entraram 0; mudaram: posicao 2
+     posicao ('2017', 'Abemama'): '4' -> '3'
+     posicao ('2017', 'Butaritari'): '3' -> '4'
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== ncl-1 =====
+total: edições 76 -> 76; jogos 2473 -> 2473; gols 9963 -> 9963; datas vazias 17 -> 17; fora da janela 0 -> 0
+  [partidas] linhas 2473 -> 2473; saíram 0; entraram 0; mudaram: gols_texto 1, observacao 1
+     gols_texto ('2011', 'rsssf:newcal2011:122'): 'Hmaé 14pen, Wadrenges 81; Makalu 40,      originally 2-4' -> 'Hmaé 14pen, Wadrenges 81; Makalu 40, Sinedo 53, Poatinda 67, 90'
+     observacao ('2011', 'rsssf:newcal2011:122'): 'decidido fora de campo; awarded 2-0 to Mont-Dore; Sinedo 53, Poatinda 67, 90' -> 'placar em campo 2-4; awarded 2-0 to Mont-Dore; originally 2-4'
+  varreduras: 3 em 24/12 -> 3 hoje; novos 0:
+===== ncl-copa =====
+total: edições 71 -> 71; jogos 549 -> 549; gols 2242 -> 2242; datas vazias 94 -> 94; fora da janela 0 -> 0
+  [partidas] linhas 549 -> 549; saíram 0; entraram 0; mudaram: resultado_especial 1
+     resultado_especial ('2003/04', 'rsssf:newcal04:400'): 'awd' -> 'vit_m'
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== nzl-1 =====
+total: edições 56 -> 56; jogos 7849 -> 7849; gols 27683 -> 27683; datas vazias 3875 -> 3875; fora da janela 0 -> 0
+  [partidas] linhas 7849 -> 7849; saíram 0; entraram 0; mudaram: observacao 87
+     observacao ('1997/98', 'rsssf:nz98:93'): '' -> 'data aproximada (RSSSF: de 20 a 21/12)'
+     observacao ('1997/98', 'rsssf:nz98:173'): '' -> 'data aproximada (RSSSF: de 7 a 8/03)'
+     observacao ('1997/98', 'rsssf:nz98:109'): '' -> 'data aproximada (RSSSF: de 17 a 18/01)'
+     observacao ('1997/98', 'rsssf:nz98:147'): '' -> 'data aproximada (RSSSF: de 14 a 15/02)'
+     observacao ('1997/98', 'rsssf:nz98:84'): '' -> 'data aproximada (RSSSF: de 13 a 14/12)'
+     observacao ('1997/98', 'rsssf:nz98:36'): '' -> 'data aproximada (RSSSF: de 1 a 2/11)'
+  varreduras: 7 em 24/12 -> 7 hoje; novos 0:
+===== nzl-2 =====
+total: edições 57 -> 57; jogos 20670 -> 20670; gols 74060 -> 74060; datas vazias 19020 -> 19020; fora da janela 0 -> 0
+  [partidas] linhas 20670 -> 20670; saíram 0; entraram 0; mudaram: gols_texto 12
+     gols_texto ('2000', 'rsssf:nz00:1607'): 'Brent Archer 44p - Nathan McCullum 20, 72, Gary McCosh 42og, Mark McGregor 70' -> ''
+     gols_texto ('2002', 'rsssf:nz02:1017'): 'Nick Haig, T Meinan, R de Gregorio' -> ''
+     gols_texto ('2002', 'rsssf:nz02:369'): 'P Satos 44, 67pen - P Hobson 51' -> ''
+     gols_texto ('2001', 'rsssf:nz01:353'): 'Rob Ward 29, Steve Cullinan 79' -> ''
+     gols_texto ('2000', 'rsssf:nz00:1051'): 'M Disley, M Woodside, R Espinoza - B Razos, G Duncan, R McCourt, G Whitington' -> ''
+     gols_texto ('2002', 'rsssf:nz02:353'): 'R Fleming 14, J Trenberth 39, N McCullum 86 - R Dawkins 48, P Hobson 66' -> ''
+  [edicoes] linhas 57 -> 57; saíram 0; entraram 0; mudaram: formato 5
+     formato 1975: 'ligas regionais (Northern 10, Central 10, Southern 10 clubes) + playoff de acesso à NSL (3 clubes)' -> 'ligas regionais (Northern 10, Central 10, Southern 10 clubes) + playoff de acesso à NSL (4 clubes)'
+     formato 2002: 'ligas regionais (Northern 12, Capital 10, Central Federation 10, Mainland 12, Football South 9 clubes) + finais de zona + série de acesso (3 clubes)' -> 'ligas regionais (Northern 12, Capital 10, Central Federation 10, Mainland 12, Football South 9 clubes) + finais de zona + séri
+     formato 1974: 'ligas regionais (Northern 10, Central 10, Southern Norte 8, Southern Sul 8 clubes) + playoff da Southern League (4 clubes) + playoff de acesso à NSL (3 clubes)' -> 'ligas regionais (Northern 10, Central 10, Southern Norte 8, Southern Sul 8 clubes) + playoff da Southern League (4 
+     formato 1971: 'ligas regionais (Northern 10, Central 10, Southern 10 clubes) + playoff de acesso à NSL (3 clubes)' -> 'ligas regionais (Northern 10, Central 10, Southern 10 clubes) + playoff de acesso à NSL (4 clubes)'
+     formato 1973: 'ligas regionais (Northern 11, Central 10, Southern 10 clubes) + playoff de acesso à NSL (3 clubes)' -> 'ligas regionais (Northern 11, Central 10, Southern 10 clubes) + playoff de acesso à NSL (4 clubes)'
+  [tabelas_publicadas] linhas 2396 -> 2396; saíram 0; entraram 0; mudaram: fonte 3
+     fonte ('2008', 'Ligas regionais', 'Football South Premier League', 'Green Island'): 'Ultimate NZ Soccer (FootballSouth_2008); corrigido: d 8 -> 9 (erro de digitação no Ultimate NZ Soccer; a RSSSF e os jogos dão 9)' -> 'Ultimate NZ Soccer (FootballSouth_2008); corrigido: d 8 -> 9 (erro de digita
+     fonte ('2008', 'Ligas regionais', 'Football South Premier League', 'Queenstown Rovers'): 'Ultimate NZ Soccer (FootballSouth_2008); corrigido: d 6 -> 7 (erro de digitação no Ultimate NZ Soccer; a RSSSF e os jogos dão 7)' -> 'Ultimate NZ Soccer (FootballSouth_2008); corrigido: d 6 -> 7 (erro de d
+     fonte ('2017', 'Ligas regionais', 'Football South Premier League', 'Dunedin Technical'): 'Ultimate NZ Soccer (FootballSouth_2017); corrigido: d 5 -> 3 (erro de digitação no Ultimate NZ Soccer; a RSSSF e os jogos dão 3)' -> 'Ultimate NZ Soccer (FootballSouth_2017); corrigido: d 5 -> 3 (erro de d
+  [conferencia] linhas 57 -> 57; saíram 0; entraram 0; mudaram: gols_com_autor 3
+     gols_com_autor 2002: '0' -> '25'
+     gols_com_autor 2001: '0' -> '9'
+     gols_com_autor 2000: '0' -> '17'
+  [gols] 0 -> 51; partidas com nº de gols mudado 13: [('2000-0534', (0, 7)), ('2000-0535', (0, 5)), ('2000-0539', (0, 5)), ('2001-0537', (0, 2)), ('2001-0538', (0, 5)), ('2001-0539', (0, 2)), ('2002-0517', (0, 3)), ('2002-0519', (0, 5)), ('2002-0520', (0, 4)), ('2002-0521', (0, 3)), ('2002-0522', (0, 4)), ('2002-0523', (0, 3))]
+  varreduras: 3 em 24/12 -> 3 hoje; novos 0:
+===== nzl-copa =====
+total: edições 98 -> 98; jogos 8361 -> 8361; gols 36714 -> 36712; datas vazias 6029 -> 4771; fora da janela 0 -> 0
+  1965: nclas 102->103; clubes -[] +['Western Suburbs (Wanganui)']
+  1968: nclas 90->91; clubes -[] +['Northern (Wellington)']
+  1998: nclas 131->130; vazias 118->4; clubes -['Maycenvale', 'South End United'] +['Southend United']
+  1999: vazias 128->124; clubes -['South End United'] +['Southend United']
+  2000: gols 573->571; vazias 112->6
+  2001: vazias 120->11; clubes -['Maycenvale'] +['Maycenvale United']
+  2002: vazias 128->18
+  2003: vazias 115->12
+  2004: vazias 118->7
+  2005: vazias 113->3
+  2006: vazias 124->2; clubes -['Maycenvale'] +['Maycenvale United']
+  2007: vazias 118->0
+  2008: vazias 116->102; clubes -['Fury', 'South End United'] +['AFC Fury', 'Southend United']
+  2009: vazias 122->0; clubes -['South End United'] +['Southend United']
+  2010: clubes -['Selwyn'] +['Selwyn United']
+  2012: clubes -['Selwyn'] +['Selwyn United']
+  2014: vazias 2->0
+  2015: vazias 124->17
+  2016: vazias 68->67
+  2017: vazias 5->3
+  2018: vazias 4->3
+  2023: vazias 5->3
+  [partidas] linhas 8361 -> 8361; saíram 1; entraram 1; mudaram: data 1257, fase 1, gols_texto 43, grupo 845, id 919, mandante 8, observacao 1291, visitante 6
+     saíram (amostra): [('2000', 'unzs:2000:3:5')]
+     entraram: temporadas Counter({'2000': 1})
+     data ('2004', 'unzs:2004:33:5|rsssf:nz04:1439'): '' -> '2004-05-01'
+     data ('2014', 'unzs:2014:41:1|rsssf:nz2014:255'): '' -> '2014-06-02'
+     data ('2003', 'unzs:2003:38:5|rsssf:nz03:495|wikipedia:2003:65'): '' -> '2003-06-02'
+     data ('2004', 'unzs:2004:28:5|rsssf:nz04:1461'): '' -> '2004-05-01'
+     data ('2009', 'unzs:2009:69:5|rsssf:nz09:316|wikipedia:2009:559'): '' -> '2009-06-01'
+     data ('2004', 'unzs:2004:61:1|rsssf:nz04:1562|wikipedia:2004:468'): '' -> '2004-06-12'
+     data ('2015', 'unzs:2015:46:5|rsssf:nz2015:334|wikipedia:2015:136'): '' -> '2015-05-31'
+     data ('2006', 'unzs:2006:6:1|rsssf:nz06:634'): '' -> '2006-04-25'
+     data ('2008', 'unzs:2008:63:5|rsssf:nz08:292|wikipedia:2008:433'): '' -> '2008-06-14'
+     data ('2015', 'unzs:2015:60:5|rsssf:nz2015:358|wikipedia:2015:173'): '' -> '2015-06-27'
+     data ('2004', 'unzs:2004:18:5|rsssf:nz04:1376'): '' -> '2004-05-01'
+     data ('2001', 'unzs:2001:25:1|rsssf:nz01:479'): '' -> '2001-05-06'
+     data ('1998', 'unzs:1998:12:5|rsssf:nz98:286'): '' -> '1998-04-25'
+     data ('2009', 'unzs:2009:2:1|rsssf:nz09:181'): '' -> '2009-04-25'
+     data ('2007', 'unzs:2007:42:5|rsssf:nz07:440|wikipedia:2007:99'): '' -> '2007-06-04'
+     data ('2015', 'unzs:2015:43:1|rsssf:nz2015:320|wikipedia:2015:140'): '' -> '2015-05-30'
+     data ('2015', 'unzs:2015:54:1|rsssf:nz2015:335|wikipedia:2015:122'): '' -> '2015-05-31'
+     data ('2006', 'unzs:2006:36:5|rsssf:nz06:659'): '' -> '2006-05-20'
+     data ('2009', 'unzs:2009:32:5|rsssf:nz09:226'): '' -> '2009-04-25'
+     data ('2002', 'unzs:2002:66:5|rsssf:nz02:567|wikipedia:2002:541'): '' -> '2002-06-02'
+     data ('2002', 'unzs:2002:20:5|rsssf:nz02:441'): '' -> '2002-04-25'
+     data ('2007', 'unzs:2007:49:1|rsssf:nz07:447|wikipedia:2007:255'): '' -> '2007-06-04'
+     data ('2000', 'unzs:2000:32:5|rsssf:nz00:459'): '' -> '2000-04-29'
+     data ('2007', 'unzs:2007:29:5|rsssf:nz07:426'): '' -> '2007-05-19'
+     data ('2009', 'unzs:2009:43:5|rsssf:nz09:243'): '' -> '2009-04-25'
+     data ('1998', 'unzs:1998:26:1|rsssf:nz98:322'): '' -> '1998-04-25'
+     data ('2015', 'unzs:2015:46:1|rsssf:nz2015:326|wikipedia:2015:134'): '' -> '2015-05-31'
+     data ('2009', 'unzs:2009:70:5|rsssf:nz09:318|wikipedia:2009:583'): '' -> '2009-06-01'
+     data ('2006', 'unzs:2006:1:1|rsssf:nz06:629'): '' -> '2006-04-25'
+     data ('2006', 'unzs:2006:10:1|rsssf:nz06:620'): '' -> '2006-04-25'
+     data ('2004', 'unzs:2004:60:1|rsssf:nz04:1586|wikipedia:2004:444'): '' -> '2004-06-12'
+     data ('2005', 'unzs:2005:18:5|rsssf:nz05:381'): '' -> '2005-05-07'
+     data ('2001', 'unzs:2001:56:1|rsssf:nz01:559|wikipedia:2001:322'): '' -> '2001-06-09'
+     data ('2003', 'unzs:2003:50:1|rsssf:nz03:522|wikipedia:2003:341'): '' -> '2003-06-02'
+     data ('2007', 'unzs:2007:43:5|rsssf:nz07:441|wikipedia:2007:123'): '' -> '2007-06-04'
+     data ('1998', 'unzs:1998:47:5|rsssf:nz98:360|wikipedia:1998:283'): '' -> '1998-05-09'
+     data ('1998', 'unzs:1998:19:1|rsssf:nz98:296'): '' -> '1998-04-25'
+     data ('2001', 'unzs:2001:26:1|rsssf:nz01:446'): '' -> '2001-05-05'
+     data ('2006', 'unzs:2006:47:1|rsssf:nz06:709|wikipedia:2006:75'): '' -> '2006-06-05'
+     data ('1998', 'unzs:1998:12:1|rsssf:nz98:285'): '' -> '1998-04-25'
+     fase ('2005', 'rsssf:nz05:384'): '1ª fase' -> '2ª fase'
+     gols_texto ('2023', 'unzs:2023:72:5|rsssf:nz2023:333|wikipedia:2023:2281'): 'Forrest; Rogerson, van Rijssel, ney' -> ''
+     gols_texto ('2023', 'unzs:2023:5:5|rsssf:nz2023:224|wikipedia:2023:152'): 'J. Harris; Prasad, Karimo' -> ''
+     gols_texto ('2023', 'unzs:2023:80:1|rsssf:nz2023:359|wikipedia:2023:2653'): 'Ferrer Sendra; MacLennan, Philip, Godden' -> ''
+     gols_texto ('2023', 'unzs:2023:36:1|wikipedia:2023:924'): 'Anderson, Taylor, Hicks; Mulrooney, Johnston' -> ''
+     gols_texto ('2023', 'unzs:2023:73:5|rsssf:nz2023:326|wikipedia:2023:2110'): 'Turner, Kay, Millar, Foulds; Rose, Tieku, Lamb, Bayliss' -> ''
+     gols_texto ('2023', 'unzs:2023:54:5|rsssf:nz2023:318|wikipedia:2023:1884'): 'McFarlane, Bertham, Hibberd; Abrahaberhe, Abrahaberhe, Delaney, Scott' -> ''
+     grupo ('1966', 'unzs:1966:30:1|rsssf:nz66:635'): '' -> 'Wellington'
+     grupo ('1979', 'unzs:1979:20:5|rsssf:nz79:91'): '' -> 'Central'
+     grupo ('1973', 'unzs:1973:4:1|rsssf:nz73:104'): '' -> 'Central'
+     grupo ('1993', 'unzs:1993:79:1|rsssf:nz93:256|wikipedia:1993:709'): 'Central/Southern' -> ''
+     grupo ('1979', 'unzs:1979:5:1|rsssf:nz79:100'): '' -> 'Southern'
+     grupo ('1978', 'unzs:1978:23:5|rsssf:nz78:115'): '' -> 'Central'
+     id ('2004', 'unzs:2004:33:5|rsssf:nz04:1439'): '2004-0056' -> '2004-0048'
+     id ('2014', 'unzs:2014:41:1|rsssf:nz2014:255'): '2014-0094' -> '2014-0065'
+     id ('2003', 'unzs:2003:38:5|rsssf:nz03:495|wikipedia:2003:65'): '2003-0071' -> '2003-0070'
+     id ('2004', 'unzs:2004:28:5|rsssf:nz04:1461'): '2004-0047' -> '2004-0039'
+     id ('2015', 'unzs:2015:46:5|rsssf:nz2015:334|wikipedia:2015:136'): '2015-0073' -> '2015-0071'
+     id ('2004', 'unzs:2004:18:5|rsssf:nz04:1376'): '2004-0029' -> '2004-0025'
+     mandante ('2006', 'unzs:2006:49:5|rsssf:nz06:726|wikipedia:2006:135'): 'Maycenvale' -> 'Maycenvale United'
+     mandante ('2001', 'unzs:2001:5:5'): 'Maycenvale' -> 'Maycenvale United'
+     mandante ('1999', 'unzs:1999:2:5'): 'South End United' -> 'Southend United'
+     mandante ('2012', 'unzs:2012:30:1|rsssf:nz2012:108'): 'Selwyn' -> 'Selwyn United'
+     mandante ('2009', 'unzs:2009:7:1|rsssf:nz09:191'): 'South End United' -> 'Southend United'
+     mandante ('1998', 'unzs:1998:5:1'): 'Maycenvale' -> 'Maycenvale United'
+     mandante ('1998', 'unzs:1998:28:5|rsssf:nz98:337'): 'South End United' -> 'Southend United'
+     mandante ('2008', 'unzs:2008:20:5'): 'Fury' -> 'AFC Fury'
+     observacao ('2004', 'unzs:2004:33:5|rsssf:nz04:1439'): '' -> 'data da RSSSF'
+     observacao ('2014', 'unzs:2014:41:1|rsssf:nz2014:255'): '' -> 'data da RSSSF'
+     observacao ('2003', 'unzs:2003:38:5|rsssf:nz03:495|wikipedia:2003:65'): '' -> 'data da RSSSF'
+     observacao ('2004', 'unzs:2004:28:5|rsssf:nz04:1461'): '' -> 'data da RSSSF'
+     observacao ('2009', 'unzs:2009:69:5|rsssf:nz09:316|wikipedia:2009:559'): '' -> 'data da RSSSF'
+     observacao ('2004', 'unzs:2004:61:1|rsssf:nz04:1562|wikipedia:2004:468'): '' -> 'data da RSSSF'
+     visitante ('2010', 'unzs:2010:42:1|rsssf:nz2010:245'): 'Selwyn' -> 'Selwyn United'
+     visitante ('2008', 'unzs:2008:22:5'): 'South End United' -> 'Southend United'
+     visitante ('1968', 'unzs:1968:13:1'): 'Northern AFC' -> 'Northern (Wellington)'
+     visitante ('2006', 'unzs:2006:34:5|rsssf:nz06:675'): 'Maycenvale' -> 'Maycenvale United'
+     visitante ('1998', 'unzs:1998:5:5|rsssf:nz98:276'): 'South End United' -> 'Southend United'
+     visitante ('1965', 'unzs:1965:42:1|rsssf:nz65:740|wikipedia:1965:271'): 'Western Suburbs' -> 'Western Suburbs (Wanganui)'
+  [edicoes] linhas 98 -> 98; saíram 0; entraram 0; mudaram: num_clubes 3
+     num_clubes 1965: '102' -> '103'
+     num_clubes 1968: '90' -> '91'
+     num_clubes 1998: '131' -> '130'
+  [classificacao_final] linhas 8429 -> 8430; saíram 10; entraram 11; mudaram: derrotas 2, gols_contra 4, gols_pro 3, jogos 3, observacao 2, pontos 1, posicao 151, vitorias 1
+     saíram (amostra): [('1998', 'South End United'), ('1998', 'Maycenvale'), ('1999', 'South End United'), ('2001', 'Maycenvale'), ('2006', 'Maycenvale'), ('2008', 'South End United')]
+     entraram (amostra): [('1965', 'Western Suburbs (Wanganui)'), ('1968', 'Northern (Wellington)'), ('1998', 'Southend United'), ('1999', 'Southend United'), ('2001', 'Maycenvale United'), ('2006', 'Maycenvale United')]
+     derrotas ('1965', 'Western Suburbs'): '2' -> '1'
+     derrotas ('1968', 'Northern AFC'): '2' -> '1'
+     gols_contra ('2000', 'Greenhithe City'): '2' -> '0'
+     gols_contra ('1965', 'Western Suburbs'): '7' -> '6'
+     gols_contra ('1998', 'Maycenvale United'): '1' -> '2'
+     gols_contra ('1968', 'Northern AFC'): '7' -> '5'
+     gols_pro ('1998', 'Maycenvale United'): '0' -> '2'
+     gols_pro ('1968', 'Northern AFC'): '4' -> '3'
+     gols_pro ('2000', 'Drury United'): '8' -> '6'
+     jogos ('1965', 'Western Suburbs'): '2' -> '1'
+     jogos ('1998', 'Maycenvale United'): '1' -> '2'
+     jogos ('1968', 'Northern AFC'): '2' -> '1'
+     observacao ('1965', 'Western Suburbs'): 'alcançou: 3ª fase' -> 'alcançou: 2ª fase'
+     observacao ('2005', 'Royal Navy (Auckland)'): 'alcançou: 1ª fase' -> 'alcançou: 2ª fase'
+     pontos ('1998', 'Maycenvale United'): '0' -> '3'
+     posicao ('2005', 'Onehunga-Mangere United'): '115' -> '116'
+     posicao ('1968', 'Dunedin Technical'): '47' -> '48'
+     posicao ('1968', 'Raumati Hearts'): '74' -> '75'
+     posicao ('2005', 'Central Brown'): '110' -> '111'
+     posicao ('1968', 'Blockhouse Bay'): '88' -> '89'
+     posicao ('2005', 'Eastbourne'): '73' -> '74'
+     posicao ('2005', 'Norwest United'): '121' -> '122'
+     posicao ('2005', 'Greenhithe'): '102' -> '103'
+     posicao ('1965', 'Kiwi United'): '98' -> '99'
+     posicao ('1968', 'Western AFC'): '66' -> '67'
+     posicao ('1968', 'Gisborne Thistle'): '75' -> '76'
+     posicao ('1965', 'Richmond Athletic'): '51' -> '52'
+     posicao ('1998', 'Caversham'): '73' -> '74'
+     posicao ('2000', 'Greenhithe City'): '106' -> '90'
+     posicao ('2005', 'Brooklyn Northern United'): '83' -> '84'
+     posicao ('1998', 'Ashburton Collegiate'): '130' -> '129'
+     posicao ('1965', 'Victoria University'): '88' -> '89'
+     posicao ('2005', 'Ferrymead Bays'): '85' -> '86'
+     posicao ('1968', 'East Coast Bays'): '82' -> '83'
+     posicao ('1965', 'Hamilton United'): '94' -> '95'
+     posicao ('2005', 'Bucklands Beach'): '112' -> '113'
+     posicao ('1968', 'Onehunga-Mangere United'): '89' -> '90'
+     posicao ('2005', 'Waitemata'): '117' -> '118'
+     posicao ('1968', 'Tokoroa'): '76' -> '77'
+     posicao ('1968', 'Courier Rangers'): '77' -> '78'
+     posicao ('1968', 'Papakura City'): '68' -> '69'
+     posicao ('1968', 'New Plymouth United'): '72' -> '73'
+     posicao ('1965', 'Wairoa'): '102' -> '103'
+     posicao ('2000', 'Takaro'): '104' -> '105'
+     posicao ('1968', 'Woolston'): '84' -> '85'
+     posicao ('2005', 'Hibiscus Coast'): '113' -> '114'
+     posicao ('2000', 'Wainuiomata'): '97' -> '98'
+     posicao ('1968', 'Glenfield Rovers'): '81' -> '82'
+     posicao ('2005', 'Nelson Suburbs'): '95' -> '96'
+     posicao ('2005', 'Otorohanga'): '78' -> '79'
+     posicao ('1998', 'Pukekohe'): '125' -> '124'
+     posicao ('2005', 'Kapiti Coast United'): '76' -> '77'
+     posicao ('1965', 'Western Suburbs'): '53' -> '85'
+     posicao ('2005', 'West Auckland'): '81' -> '82'
+     posicao ('1965', 'New Brighton'): '95' -> '96'
+     vitorias ('1998', 'Maycenvale United'): '0' -> '1'
+  [clubes] linhas 666 -> 662; saíram 4; entraram 0; mudaram: nomes_fonte 8
+     saíram (amostra): ['Fury', 'Maycenvale', 'Selwyn', 'South End United']
+     nomes_fonte Selwyn United: 'rsssf:Selwyn United:2013-2022|rsssf:Selwyn United FC:2023|unzs:Selwyn United:2013-2026|wikipedia:Selwyn United:2013-2026' -> 'rsssf:Selwyn:2010-2012|rsssf:Selwyn United:2013-2022|rsssf:Selwyn United FC:2023|unzs:Selwyn:2010-2012|unzs:Selwyn United:2013-2026|wikipedia
+     nomes_fonte Northern (Wellington): 'rsssf:Northern:1966-1970|rsssf:Northern Wellington:1965-1971|unzs:Northern (Well.):1965-1971|unzs:Northern (Wellington):1969-1970|wikipedia:Northern:1962|wikipedia:Northern (Wellington):1960-1963' -> 'rsssf:Northern:1966-1970|rsssf:Northern Wellington:1965-19
+     nomes_fonte Maycenvale United: 'rsssf:Maycenvale:1998|rsssf:Maycenvale United:2007-2012|rsssf:Maycenvale Utd:2008|unzs:Maycenvale United:1998-2012|wikipedia:Maycenvale United:2008-2012|wikipedia:Maycenvale United (Hastings):2007-2008' -> 'rsssf:Maycenvale:1998-2006|rsssf:Maycenvale United:2007-
+     nomes_fonte Western Suburbs: 'rsssf:Western Suburbs:1965-2025|rsssf:Western Suburbs (asdet):2003|rsssf:Western Suburbs FC:2023|unzs:Western Subrubs:1998|unzs:Western Suburbs:1965-2026|unzs:Western Suburbs (Well.):1965-1970|wikipedia:Hospital:1923-1940|wikipedia:Western Suburbs:1961-2026|wikiped
+     nomes_fonte Greenhithe City: 'unzs:Greenhithe City:2000-2001' -> 'rsssf:Malthouse Greenhithe City:2000|unzs:Greenhithe City:2000-2001'
+     nomes_fonte Southend United: 'rsssf:Southend United:2005-2015|unzs:Southend United:2005-2015|wikipedia:Southend United:2010-2014' -> 'rsssf:South End:1998|rsssf:South End United:2009|rsssf:Southend United:2005-2015|unzs:South End United:1998-2009|unzs:Southend United:2005-2015|wikipedia:Southen
+  [conferencia] linhas 98 -> 98; saíram 0; entraram 0; mudaram: gols 1, gols_com_autor 3
+     gols 2000: '573' -> '571'
+     gols_com_autor 1986: '5' -> '6'
+     gols_com_autor 2023: '401' -> '529'
+     gols_com_autor 2024: '23' -> '27'
+  [gols] 4801 -> 4934; partidas com nº de gols mudado 105: [('1986-0142', (0, 1)), ('2017-0004', (4, 0)), ('2017-0005', (0, 4)), ('2017-0006', (3, 0)), ('2017-0007', (0, 3)), ('2017-0009', (4, 0)), ('2017-0010', (0, 4)), ('2017-0012', (2, 0)), ('2017-0014', (0, 2)), ('2017-0036', (3, 0)), ('2017-0037', (9, 3)), ('2017-0038', (0, 9))]
+  varreduras: 0 em 24/12 -> 62 hoje; novos 62:
+    2 jogos no mesmo dia: 1998 1998-06-20 Dunedin Technical: Dunedin Technical 2-0 Christchurch Technical (5ª fase); Tawa 0-5 Dunedin Technical (Quartas de final)
+    2 jogos no mesmo dia: 1998 1998-06-20 Bay Olympic: Glenfield Rovers 2-3 Bay Olympic (5ª fase); Ngaruawahia United 2-1 Bay Olympic (Quartas de final)
+    2 jogos no mesmo dia: 1998 1998-06-20 Metro FC: Metro FC 1-0 West Auckland (5ª fase); Metro FC 3-1 Ellerslie (Quartas de final)
+    2 jogos no mesmo dia: 1998 1998-06-20 Ngaruawahia United: Ngaruawahia United 1-0 Hamilton Wanderers (5ª fase); Ngaruawahia United 2-1 Bay Olympic (Quartas de final)
+    2 jogos no mesmo dia: 1998 1998-06-20 Ellerslie: Oratia United 0-5 Ellerslie (5ª fase); Metro FC 3-1 Ellerslie (Quartas de final)
+    2 jogos no mesmo dia: 1998 1998-06-20 Central United: Tauranga City 1-2 Central United (5ª fase); Central United 2-1 Western Suburbs (Quartas de final)
+    2 jogos no mesmo dia: 1998 1998-06-20 Tawa: Tawa 2-1 North Wellington (5ª fase); Tawa 0-5 Dunedin Technical (Quartas de final)
+    2 jogos no mesmo dia: 1998 1998-06-20 Western Suburbs: Western Suburbs 3-2 Wellington Olympic (5ª fase); Central United 2-1 Western Suburbs (Quartas de final)
+    2 jogos no mesmo dia: 2004 2004-05-01 Whangarei: Whangarei - Papatoetoe (2ª fase); Whangarei 1-5 Kerikeri (4ª fase)
+    2 jogos no mesmo dia: 2009 2009-04-25 Stop Out: Wainuiomata 3-5 Stop Out (1ª fase); Stop Out 3-2 Naenae (2ª fase)
+    2 jogos no mesmo dia: 2009 2009-04-25 Waitemata: Waitemata 2-1 Pukekohe (1ª fase); Kerikeri 4-1 Waitemata (2ª fase)
+    2 jogos no mesmo dia: 2009 2009-04-25 West End: West End 9-0 Redemption (1ª fase); Queenstown Rovers 8-1 West End (2ª fase)
+    2 jogos no mesmo dia: 2009 2009-04-25 Kerikeri: Western Springs 1-2 Kerikeri (1ª fase); Kerikeri 4-1 Waitemata (2ª fase)
+    2 jogos no mesmo dia: 2009 2009-04-25 Westlake Boys High School: Westlake Boys High School 3-1 Beachlands Maraetai (1ª fase); Mt Albert-Ponsonby 6-1 Westlake Boys High School (2ª fase)
+    2 jogos no mesmo dia: 2009 2009-04-25 Naenae: Brooklyn Northern United 1-2 Naenae (1ª fase); Stop Out 3-2 Naenae (2ª fase)
+    2 jogos no mesmo dia: 2009 2009-04-25 Bohemian Celtic: Glen Eden United 1-4 Bohemian Celtic (1ª fase); Whangarei 1-2 Bohemian Celtic (2ª fase)
+    2 jogos no mesmo dia: 2009 2009-04-25 Hamilton North: Hamilton North 2-1 West Hamilton United (1ª fase); Claudelands Rovers 5-1 Hamilton North (2ª fase)
+    2 jogos no mesmo dia: 2009 2009-04-25 Whangarei: Internationale 2-5 Whangarei (1ª fase); Whangarei 1-2 Bohemian Celtic (2ª fase)
+    2 jogos no mesmo dia: 2009 2009-04-25 Island Bay United: Wellington Marist 1-2 Island Bay United (1ª fase); Island Bay United 0-4 Miramar Rangers (2ª fase)
+    2 jogos no mesmo dia: 2009 2009-04-25 Mount Albert Grammar: Mount Albert Grammar 4-1 Old Blues (1ª fase); Mount Albert Grammar 0-3 Papatoetoe (2ª fase)
+    2 jogos no mesmo dia: 2009 2009-04-25 North Wellington: North Wellington 2-1 Wellington College (1ª fase); North Wellington 0-3 Tawa (2ª fase)
+    2 jogos no mesmo dia: 2009 2009-04-25 O'Carrolls: Okaihau/Kaeo United 0-6 O'Carrolls (1ª fase); O'Carrolls 3-1 Taupo (2ª fase)
+    2 jogos no mesmo dia: 2009 2009-04-25 Waterside Karori: Paekakariki 1-4 Waterside Karori (1ª fase); Wairarapa United 1-1 Waterside Karori (2ª fase)
+    2 jogos no mesmo dia: 2009 2009-04-25 Eastbourne: Porirua City 0-1 Eastbourne (1ª fase); Eastbourne 0-10 Western Suburbs (2ª fase)
+    2 jogos no mesmo dia: 2009 2009-04-25 Invercargill Old Boys: Southend United 1-1 Invercargill Old Boys (1ª fase); Green Island 0-3 Invercargill Old Boys (2ª fase)
+    2 jogos no mesmo dia: 2009 2009-04-25 Te Puke United: Tauranga Boys High School 0-1 Te Puke United (1ª fase); Te Puke United 3-1 Otorohanga Wanderers (2ª fase)
+    2 jogos no mesmo dia: 2009 2009-04-25 Tawa: Tawa 4-1 Douglas Villa (1ª fase); North Wellington 0-3 Tawa (2ª fase)
+    2 jogos no mesmo dia: 2009 2009-04-25 Te Atatu: Te Atatu 3-1 Otahuhu United (1ª fase); Te Atatu 3-1 Huntly Thistle (2ª fase)
+    2 jogos no mesmo dia: 2009 2009-04-25 Kapiti Coast United: Upper Hutt City 1-2 Kapiti Coast United (1ª fase); Kapiti Coast United 1-3 Wellington United (2ª fase)
+    2 jogos no mesmo dia: 2009 2009-04-25 Stokes Valley: Victoria University 2-3 Stokes Valley (1ª fase); Petone 6-1 Stokes Valley (2ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Glenfield Rovers: Birkenhead United 2-4 Glenfield Rovers (3ª fase); Papatoetoe 1-2 Glenfield Rovers (4ª fase); Glenfield Rovers 2-5 Forrest Hill-Milford United (5ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Bohemian Celtic: Bohemian Celtic 1-1 Albany United (3ª fase); Metro FC 3-0 Bohemian Celtic (4ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Christchurch United: Cashmere Wanderers 1-5 Christchurch United (3ª fase); Christchurch United 0-1 Woolston Technical (4ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Caversham: Caversham 5-1 Northern AFC (3ª fase); Invercargill Old Boys 0-6 Caversham (4ª fase); Caversham 3-0 Dunedin Technical (5ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Central United: Central United 2-0 Warkworth (3ª fase); Onehunga-Mangere United 0-6 Central United (4ª fase); Waitakere City 3-2 Central United (5ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Woolston Technical: Coastal Spirit 1-3 Woolston Technical (3ª fase); Christchurch United 0-1 Woolston Technical (4ª fase); Nelson Suburbs 2-0 Woolston Technical (5ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Dunedin Technical: Dunedin Technical 3-0 Roslyn-Wakari (3ª fase); Otago University 1-3 Dunedin Technical (4ª fase); Caversham 3-0 Dunedin Technical (5ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 East Coast Bays: East Coast Bays 4-0 Claudelands Rovers (3ª fase); Manurewa 1-1 East Coast Bays (4ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Eastern Suburbs: Eastern Suburbs 2-1 Mt Albert-Ponsonby (3ª fase); Waitakere City 5-1 Eastern Suburbs (4ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Ferrymead Bays: Ferrymead Bays 0-0 Nomads United (3ª fase); Ferrymead Bays 0-0 Nelson Suburbs (4ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Hamilton Wanderers: Hamilton Wanderers 2-0 Papakura City (3ª fase); Three Kings United 4-1 Hamilton Wanderers (4ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Takapuna: Kerikeri 0-1 Takapuna (3ª fase); Lynn-Avon United 4-3 Takapuna (4ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Lynn-Avon United: Lynn-Avon United 7-2 Mangere United (3ª fase); Lynn-Avon United 4-3 Takapuna (4ª fase); Lynn-Avon United 1-2 Three Kings United (5ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Manurewa: Manurewa 1-0 Ngaruawahia United (3ª fase); Manurewa 1-1 East Coast Bays (4ª fase); Manurewa 3-1 Metro FC (5ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Maycenvale United: Maycenvale United 5-2 Feilding United (3ª fase); Miramar Rangers 10-2 Maycenvale United (4ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Forrest Hill-Milford United: Melville United 2-3 Forrest Hill-Milford United (3ª fase); Ellerslie 0-1 Forrest Hill-Milford United (4ª fase); Glenfield Rovers 2-5 Forrest Hill-Milford United (5ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Metro FC: Metro FC 2-0 Onehunga Sports (3ª fase); Metro FC 3-0 Bohemian Celtic (4ª fase); Manurewa 3-1 Metro FC (5ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Miramar Rangers: Miramar Rangers 2-1 Western Suburbs (3ª fase); Miramar Rangers 10-2 Maycenvale United (4ª fase); Miramar Rangers 6-1 Wellington United (5ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Palmerston North End: Napier City Rovers 0-1 Palmerston North End (3ª fase); Waterside Karori 3-2 Palmerston North End (4ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Nelson Suburbs: Nelson City 0-6 Nelson Suburbs (3ª fase); Ferrymead Bays 0-0 Nelson Suburbs (4ª fase); Nelson Suburbs 2-0 Woolston Technical (5ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Ellerslie: O'Carrolls 3-4 Ellerslie (3ª fase); Ellerslie 0-1 Forrest Hill-Milford United (4ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Invercargill Old Boys: Invercargill Old Boys 3-1 Waihopai (3ª fase); Invercargill Old Boys 0-6 Caversham (4ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Onehunga-Mangere United: Onehunga-Mangere United 4-0 Te Puke United (3ª fase); Onehunga-Mangere United 0-6 Central United (4ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Otago University: Queenstown Rovers 0-1 Otago University (3ª fase); Otago University 1-3 Dunedin Technical (4ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Red Sox Manawatu: Red Sox Manawatu 4-0 Western (Taranaki) (3ª fase); Wellington Olympic 4-2 Red Sox Manawatu (4ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Taradale: Taradale 4-0 Moturoa (3ª fase); Wellington United 6-0 Taradale (4ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Three Kings United: Three Kings United 13-2 Te Atatu (3ª fase); Three Kings United 4-1 Hamilton Wanderers (4ª fase); Lynn-Avon United 1-2 Three Kings United (5ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Waitakere City: Waitakere City 9-0 Bay Olympic (3ª fase); Waitakere City 5-1 Eastern Suburbs (4ª fase); Waitakere City 3-2 Central United (5ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Papatoetoe: Waiuku 1-3 Papatoetoe (3ª fase); Papatoetoe 1-2 Glenfield Rovers (4ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Waterside Karori: Waterside Karori 2-0 Tawa (3ª fase); Waterside Karori 3-2 Palmerston North End (4ª fase); Wellington Olympic 2-1 Waterside Karori (5ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Wellington Olympic: Wellington Olympic 2-0 Petone (3ª fase); Wellington Olympic 4-2 Red Sox Manawatu (4ª fase); Wellington Olympic 2-1 Waterside Karori (5ª fase)
+    2 jogos no mesmo dia: 2009 2009-06-01 Wellington United: Wellington United 1-0 Stop Out (3ª fase); Wellington United 6-0 Taradale (4ª fase); Miramar Rangers 6-1 Wellington United (5ª fase)
+===== png-1 =====
+total: edições 19 -> 19; jogos 1337 -> 1337; gols 4704 -> 4704; datas vazias 1 -> 1; fora da janela 0 -> 0
+  [partidas] linhas 1337 -> 1337; saíram 0; entraram 0; mudaram: observacao 2
+     observacao ('2013', 'rsssf:png2012a:106|ogol:4316288'): 'inferred; data desconhecida (RSSSF: "date?")' -> 'inferred; data do ogol (a da rodada 9 no ogol); a RSSSF não tem a data ("date?")'
+     observacao ('2013', 'rsssf:png2012a:96|ogol:4316284'): 'inferred; data desconhecida (RSSSF: "date?")' -> 'inferred; data do ogol (a da rodada 8 no ogol); a RSSSF não tem a data ("date?")'
+  varreduras: 5 em 24/12 -> 5 hoje; novos 0:
+===== sol-1 =====
+total: edições 25 -> 25; jogos 1464 -> 1464; gols 5857 -> 5857; datas vazias 3 -> 3; fora da janela 0 -> 0
+  varreduras: 6 em 24/12 -> 6 hoje; novos 0:
+===== tah-1 =====
+total: edições 79 -> 79; jogos 2647 -> 2647; gols 11748 -> 11748; datas vazias 124 -> 124; fora da janela 0 -> 0
+  [partidas] linhas 2647 -> 2647; saíram 0; entraram 0; mudaram: gols_texto 1, observacao 9
+     gols_texto ('2004/05', 'rsssf:tahiti05:19'): '?]            4-2 Manu Ura' -> ''
+     observacao ('2022/23', 'rsssf:tahiti2023:245'): 'placar em campo 0-2; awarded 3-0; originally 0-2, Pirae fielded two suspended' -> 'placar em campo 0-2; awarded 3-0; originally 0-2, Pirae fielded two suspended players'
+     observacao ('2006/07', 'rsssf:tahiti07:43'): 'data aproximada (RSSSF)' -> 'data aproximada (RSSSF: de 7 a 9/09)'
+     observacao ('1970', 'rsssf:tahiti70:132'): '' -> 'data aproximada (RSSSF: de 3 a 8/05)'
+     observacao ('1970', 'rsssf:tahiti70:133'): '' -> 'data aproximada (RSSSF: de 3 a 8/05)'
+     observacao ('2006/07', 'rsssf:tahiti07:40'): 'data aproximada (RSSSF)' -> 'data aproximada (RSSSF: de 7 a 9/09)'
+     observacao ('1970', 'rsssf:tahiti70:134'): '' -> 'data aproximada (RSSSF: de 3 a 8/05)'
+  [edicoes] linhas 79 -> 79; saíram 0; entraram 0; mudaram: observacao 1
+     observacao 2004/05: 'a página da RSSSF traz só parte dos jogos (muitos só com "venceu"/"perdeu", sem placar, que ficam de fora) e tabelas às vezes parciais' -> 'na 1ª rodada, a RSSSF dá um "[?] 4-2 Manu Ura" sem o nome do mandante: fica de fora (revisão de 24/12/2026, RC5-139); a página da RSSS
+  varreduras: 3 em 24/12 -> 3 hoje; novos 0:
+===== tah-copa =====
+total: edições 82 -> 82; jogos 612 -> 612; gols 2522 -> 2522; datas vazias 110 -> 94; fora da janela 0 -> 0
+  2003: vazias 17->13
+  2005: vazias 4->0
+  2006: vazias 8->0
+  [partidas] linhas 612 -> 612; saíram 0; entraram 0; mudaram: data 16, observacao 16
+     data ('2003', 'rsssf:tahiti03:422'): '' -> '2003-04-23'
+     data ('2003', 'rsssf:tahiti03:424'): '' -> '2003-04-23'
+     data ('2006', 'rsssf:tahiti06:408'): '' -> '2006-02-24'
+     data ('2006', 'rsssf:tahiti06:409'): '' -> '2006-02-24'
+     data ('2006', 'rsssf:tahiti06:407'): '' -> '2006-02-24'
+     data ('2006', 'rsssf:tahiti06:410'): '' -> '2006-02-24'
+     data ('2006', 'rsssf:tahiti06:412'): '' -> '2006-02-24'
+     data ('2006', 'rsssf:tahiti06:405'): '' -> '2006-02-24'
+     data ('2005', 'rsssf:tahiti05:177'): '' -> '2005-04-09'
+     data ('2005', 'rsssf:tahiti05:192'): '' -> '2005-05-06'
+     data ('2006', 'rsssf:tahiti06:406'): '' -> '2006-02-24'
+     data ('2003', 'rsssf:tahiti03:425'): '' -> '2003-04-23'
+     data ('2005', 'rsssf:tahiti05:191'): '' -> '2005-05-06'
+     data ('2003', 'rsssf:tahiti03:423'): '' -> '2003-04-23'
+     data ('2006', 'rsssf:tahiti06:411'): '' -> '2006-02-24'
+     data ('2005', 'rsssf:tahiti05:178'): '' -> '2005-04-09'
+     observacao ('2003', 'rsssf:tahiti03:422'): 'vitória do AS Tiare Hinano sem placar conhecido (a RSSSF diz só quem venceu); data entre 23 e 27/04 (RSSSF: "Apr 23-27")' -> 'vitória do AS Tiare Hinano sem placar conhecido (a RSSSF diz só quem venceu); data aproximada (RSSSF: de 23 a 27/04)'
+     observacao ('2003', 'rsssf:tahiti03:424'): 'vitória do AS Manu-Ura sem placar conhecido (a RSSSF diz só quem venceu); data entre 23 e 27/04 (RSSSF: "Apr 23-27")' -> 'vitória do AS Manu-Ura sem placar conhecido (a RSSSF diz só quem venceu); data aproximada (RSSSF: de 23 a 27/04)'
+     observacao ('2006', 'rsssf:tahiti06:408'): 'data entre 24 e 26/02 (RSSSF: "Feb 24-26")' -> 'data aproximada (RSSSF: de 24 a 26/02)'
+     observacao ('2006', 'rsssf:tahiti06:409'): 'data entre 24 e 26/02 (RSSSF: "Feb 24-26")' -> 'data aproximada (RSSSF: de 24 a 26/02)'
+     observacao ('2006', 'rsssf:tahiti06:407'): 'data entre 24 e 26/02 (RSSSF: "Feb 24-26")' -> 'data aproximada (RSSSF: de 24 a 26/02)'
+     observacao ('2006', 'rsssf:tahiti06:410'): 'data entre 24 e 26/02 (RSSSF: "Feb 24-26")' -> 'data aproximada (RSSSF: de 24 a 26/02)'
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== tga-1 =====
+total: edições 43 -> 43; jogos 237 -> 237; gols 1147 -> 1147; datas vazias 40 -> 40; fora da janela 0 -> 0
+  [edicoes] linhas 43 -> 43; saíram 0; entraram 0; mudaram: fontes 1, observacao 1
+     fontes 2023: 'RSSSF' -> 'RSSSF + TFA (plataforma Comet)'
+     observacao 2023: 'fase regular (7 clubes, turno e returno; o Fasi moe Afi desistiu antes de jogar) e mata-mata dos 4 primeiros; a fase regular só com a ordem na RSSSF (os números só do 1º, o Navutoka: 14 vitórias em 14 jogos)' -> 'fase regular (7 clubes, turno e returno; o Fasi moe Afi desistiu
+  [conferencia] linhas 43 -> 43; saíram 0; entraram 0; mudaram: observacao 1
+     observacao 2023: 'campeão Veitongo (RSSSF: Veitongo FC; Wikipédia: Veitongo); a fase regular só com a ordem na RSSSF (os números só do 1º, o Navutoka: 14 vitórias em 14 jogos)' -> 'campeão Veitongo (RSSSF: Veitongo FC; Wikipédia: Veitongo); a fase regular com 36 jogos da plataforma de resultado
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== tga-copa =====
+total: edições 18 -> 18; jogos 55 -> 55; gols 292 -> 289; datas vazias 6 -> 6; fora da janela 0 -> 0
+  2011: gols 79->76
+  [partidas] linhas 55 -> 55; saíram 0; entraram 0; mudaram: gols_mandante 1, gols_visitante 1, observacao 2, penaltis_mandante 1, penaltis_visitante 1
+     gols_mandante ('2011', 'rsssf:tonga2011:110'): '4' -> '2'
+     gols_visitante ('2011', 'rsssf:tonga2011:110'): '3' -> '2'
+     observacao ('2020', 'rsssf:tonga2020:276'): "empate sem placar conhecido (a RSSSF diz só que foi empate); empate sem placar conhecido; o Nukuhetulu passou nos pênaltis: a RSSSF escreve 5-4 para o Lotoha'apai, mas o Nukuhetulu jogou as quartas e a disputa de 5º a 8º (D-170)" -> "empate sem placa
+     observacao ('2011', 'rsssf:tonga2011:110'): 'a federação (archives-285) diz que a final foi decidida nos pênaltis: o 4-3 da RSSSF pode incluir os pênaltis' -> '2-2 depois da prorrogação e 2-1 nos pênaltis para o Marist (federação, archives-285: "Final score 4-3", a soma; a RSSSF dá 4-3)'
+     penaltis_mandante ('2011', 'rsssf:tonga2011:110'): '' -> '2'
+     penaltis_visitante ('2011', 'rsssf:tonga2011:110'): '' -> '1'
+  [edicoes] linhas 18 -> 18; saíram 0; entraram 0; mudaram: fontes 1
+     fontes 2011: 'RSSSF' -> 'RSSSF + federação'
+  [classificacao_final] linhas 58 -> 58; saíram 0; entraram 0; mudaram: derrotas 1, empates 2, gols_contra 2, gols_pro 2, pontos 2, vitorias 1
+     derrotas ('2011', "Lotoha'apai United"): '1' -> '0'
+     empates ('2011', 'Marist (Tonga)'): '0' -> '1'
+     empates ('2011', "Lotoha'apai United"): '0' -> '1'
+     gols_contra ('2011', 'Marist (Tonga)'): '5' -> '4'
+     gols_contra ('2011', "Lotoha'apai United"): '6' -> '4'
+     gols_pro ('2011', 'Marist (Tonga)'): '19' -> '17'
+     gols_pro ('2011', "Lotoha'apai United"): '22' -> '21'
+     pontos ('2011', 'Marist (Tonga)'): '9' -> '7'
+     pontos ('2011', "Lotoha'apai United"): '6' -> '7'
+     vitorias ('2011', 'Marist (Tonga)'): '3' -> '2'
+  [conferencia] linhas 18 -> 18; saíram 0; entraram 0; mudaram: gols 1
+     gols 2011: '79' -> '76'
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== van-2 =====
+total: edições 17 -> 17; jogos 1067 -> 1067; gols 3385 -> 3386; datas vazias 8 -> 8; fora da janela 0 -> 0
+  2018/19: gols 219->220
+  [partidas] linhas 1067 -> 1067; saíram 0; entraram 0; mudaram: data 1, gols_mandante 1, gols_visitante 1, observacao 1, resultado_especial 1
+     data ('2018/19', 'rsssf:vanuatu2019:171'): '2019-02-09' -> '2019-03-30'
+     gols_mandante ('2018/19', 'rsssf:vanuatu2019:171'): '' -> '0'
+     gols_visitante ('2018/19', 'rsssf:vanuatu2019:171'): '' -> '1'
+     observacao ('2018/19', 'rsssf:vanuatu2019:171'): 'vitória do ABM Galaxy sem placar conhecido (a RSSSF diz só quem venceu; a tabela conta o jogo sem os gols); data aproximada (RSSSF)' -> 'corrigido: placar e data do ogol (jogo 6893651, rodada 14); a RSSSF dá só quem venceu, em "[Feb 9?]", e a ta
+     resultado_especial ('2018/19', 'rsssf:vanuatu2019:171'): 'vit_v' -> ''
+  [conferencia] linhas 17 -> 17; saíram 0; entraram 0; mudaram: gols 1, observacao 1, tabelas_divergentes 1
+     gols 2018/19: '219' -> '220'
+     observacao 2018/19: 'campeão Tafea (lista da RSSSF: Tafea FC; 1º da tabela final da página); Top-4: ABM Galaxy (igual à lista da RSSSF)' -> 'campeão Tafea (lista da RSSSF: Tafea FC; 1º da tabela final da página); Top-4: ABM Galaxy (igual à lista da RSSSF); divergência sem explicação'
+     tabelas_divergentes 2018/19: '0' -> '1'
+  varreduras: 0 em 24/12 -> 1 hoje; novos 1:
+    2 jogos no mesmo dia: 2018/19 2019-03-30 Tupuji Imere: Tupuji Imere 4-1 Ifira Black Bird (Fase única); Tupuji Imere 0-1 ABM Galaxy (Fase única)
