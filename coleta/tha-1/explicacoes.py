@@ -20,6 +20,11 @@
 
 Revisão de 16/12/2026 (docs/revisao/tha-1.md): os ids THA1-0xx estão em cada entrada. As fontes novas que a revisão usou
 (transfermarkt, Soccerway e Wikipédia th) estão no cache dela (data/cache/revisao/THA1/); as provas citam a página.
+
+Fim dos achados em parte (25/12/2026; THA1-007, 017, 018 e 021), fontes novas (cache fora do git): a federação (FAT), site
+antigo pelo archive.org (fat.or.th/web/tpl1996.php a tpl2007.php: a tabela oficial e, em alguns anos, o artilheiro; sem os
+jogos), em data/cache/fat-tha-1/; o feed completo do Soccerway por temporada (página de resultados, "show more"), em
+data/cache/sw-tha-1/; a lista de artilheiros por temporada da Wikipédia th (artigo ไทยลีก, "ผู้ทำประตูสูงสุดของฤดูกาล").
 """
 from __future__ import annotations
 
@@ -102,9 +107,10 @@ JOGO_CORRIGE.update({
                   "Wikipédia en, TOT 1-0 Samut Songkhram (o Samut Songkhram 3-1 TOT é o jogo de 15/05); a data é a do "
                   "Soccerway, a única fonte com o mando certo (THA1-008)"},
     ("2012", "2012-10-10", "Police United", "BG Pathum United"): {
-        "motivo": "o Soccerway (thai-league-1-2012) dá BG Pathum United 1-3 Police United nesta data; o ogol e a matriz de "
-                  "resultados da Wikipédia en dão o Police United mandante (e o BG mandante no 2-0 de 07/04): fica o do "
-                  "ogol (THA1-007)"},
+        "motivo": "o Soccerway (thai-league-1-2012) dá BG Pathum United 1-3 Police United nesta data, mas dá o BG mandante "
+                  "também no 2-0 de 07/04 (feed completo da temporada, os dois jogos do par com o mesmo mandante); o ogol, "
+                  "a matriz de resultados da Wikipédia en e a da th (ไทยพรีเมียร์ลีก ฤดูกาล 2555: \"match_POL_BKG=3–1\", "
+                  "\"match_BKG_POL=2–0\") dão o Police United mandante neste: fica o do ogol (THA1-007)"},
     # 2014, 2018 e 2019 (THA1-007)
     ("2014", "2014-03-15", "Buriram United", "Police Tero"): {
         "mandante": "Police Tero", "visitante": "Buriram United", "gm": 3, "gv": 2,
@@ -179,7 +185,9 @@ TABELA_RSSSF = {
                "(mistake with RTAF?)\"), e a linha do Royal Thai Air Force (14-12-8, 60-50) é igual à do Royal Thai Army; a "
                "Wikipédia en e a th dão ao Air Force 48-35 e ao Singha-Thamrongthai 26-101 (a RSSSF, 26-111), números que "
                "ficam na classificação (TABELA_CORRIGE; THA1-018), mas também não fecham (836 a 832); a th dá ainda "
-               "Sinthana 45-53 e Police 51-39 (a RSSSF e a en, 45-45 e 53-39), que ficam como estão (só uma fonte)",
+               "Sinthana 45-53 e Police 51-39 (a RSSSF e a en, 45-45 e 53-39), que ficam como estão (só uma fonte); a "
+               "tabela da federação (fat.or.th/web/tpl1996.php, arquivo de 25/02/2008), a fonte da en e da th, dá os "
+               "mesmos números da th e também não fecha (834 marcados e 840 sofridos): nenhuma fonte achada fecha a tabela",
     "2001/02": "A RSSSF não tem um dos dois BEC Tero Sasana x Bangkok Bank (só o Bangkok Bank 0-0 BEC Tero Sasana): 131 "
                "dos 132 jogos.",
 }
@@ -192,6 +200,14 @@ TABELA_CORRIGE = {
     "1996/97": {
         "Air Force United": {"gp": 48, "gc": 35, "motivo": _T97.format(gp=48, gc=35, r="60-50 (a linha do Army)")},
         "Singha-Thamrongthai": {"gp": 26, "gc": 101, "motivo": _T97.format(gp=26, gc=101, r="26-111")},
+    },
+    # THA1-017 (25/12/2026): nenhuma fonte dá punição ao Customs; os 17 pontos da RSSSF não fecham com a campanha dela
+    # (5-5-20 = 20 pontos)
+    "2008": {
+        "Customs United": {"pontos": 20, "motivo": "20 pontos (5-5-20, sem punição), como a Wikipédia en (2008 Thailand "
+                           "Premier League, tabela sem ajuste: win 5, draw 5, loss 20) e a th (ไทยแลนด์พรีเมียร์ลีก ฤดูกาล 2551: "
+                           "\"30 || 5 || 5 || 20 || 18 || 39 || -21 || 20\"); a RSSSF (thai08) dá 17 sem nota nem motivo, e "
+                           "os 240 jogos dão 5 vitórias e 5 empates; o 16º lugar não muda (THA1-017)"},
     },
 }
 
@@ -232,18 +248,22 @@ PUNICOES = {
     ("2014", "Port"): "punição de 9 pontos pela briga das torcidas no jogo com o Muangthong United (Wikipédia en, 2014 Thai "
                       "Premier League: \"Muangthong United and Singhtarua a nine-point deduction following a fight between "
                       "their fans\")",
-    ("2008", "Customs United"): "3 pontos a menos na tabela da RSSSF (thai08: 5-5-20 e 17 pontos), sem o motivo; a Wikipédia "
-                                "th dá 20 pontos, sem a punição; motivo não achado",
 }
 
 # THA1-021 (regra D-75: artilheiro só onde duas fontes conferem): o artilheiro e os gols da lista de campeões da Wikipédia
-# en (campeoes.py) entram nas temporadas em que a 2ª fonte dá o mesmo jogador com os mesmos gols. Ficam de fora: 1997 (a
-# Wikipédia th dá o mesmo Worrawoot Srimaka, mas sem os gols), 2010 e 2011 (a th não tem a lista e o transfermarkt não
-# tem a lista dessas temporadas) e 2025/26 (a en ainda não tem)
+# en (campeoes.py) entram nas temporadas em que a 2ª fonte dá o mesmo jogador com os mesmos gols. 25/12/2026: entram 1997
+# (a federação e a lista da th) e 2010 e 2011 (a lista da th); fica de fora 2025/26 (a en ainda não tem, e a th sozinha é
+# uma fonte só)
 _TH = "Wikipédia th, artigo da temporada, seção \"ผู้ทำประตูสูงสุด\": "
+_THL = "Wikipédia th, artigo ไทยลีก, seção \"ผู้ทำประตูสูงสุดของฤดูกาล\": "
 _TMA = "transfermarkt, torschuetzenliste THA1 saison_id {s} (data/cache/tm-tha-1/artilheiros_{s}.html): {n}, {g} gols"
 ARTILHEIROS = {
     "1996/97": _TH + "\"21 ประตู\" อัมพร อำพันสุวรรณ (องค์การโทรศัพท์ฯ = TOT)",
+    "1997": "federação (fat.or.th/web/tpl1997.php, arquivo de 25/02/2008): \"ดาวซัลโวประจำฤดูกาล วรวุธ ศรีมะฆะ (เทโรศาสน) "
+            "จำนวน 17 ประตู\"; e " + _THL + "2540, วรวุฒิ ศรีมะฆะ (บีอีซี เทโรศาสน), 17",
+    "2010": _THL + "2553, ลูโดวิด ทาคาม (พัทยา ยูไนเต็ด = Samut Prakan City), 17; o infobox do artigo da temporada "
+                   "(ไทยพรีเมียร์ลีก ฤดูกาล 2553) dá o mesmo: \"ลูโดวิค ทาคาม พัทยา ยูไนเต็ด 17 ประตู\"",
+    "2011": _THL + "2554, แฟรงค์ โอฮานด์ซา (บุรีรัมย์ พีอีเอ = Buriram United), 19",
     "1998": _TH + "รณชัย สยมชัย (การท่าเรือฯ = Port), \"23 ประตู\"",
     "1999": _TH + "\"13 ประตู\" สุธี สุขสมกิจ (ธนาคารกสิกรไทย = Thai Farmers Bank)",
     "2000": _TH + "\"16 ประตู\" สุธี สุขสมกิจ (ธนาคารกสิกรไทย = Thai Farmers Bank)",

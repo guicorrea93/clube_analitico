@@ -18,7 +18,9 @@ e 2013 em diante; autores dos gols em poucos jogos); ogol (competição "liga-ta
 com a tabela final até 2016 e a matriz de resultados de 2007 a 2016 e de 2025/26, e os artigos dos clubes, em
 `data/coleta/tha-1/wikipedia/`). A ESPN não tem a liga. Desde a revisão de 16/12/2026 (`docs/revisao/tha-1.md`):
 transfermarkt (lista de artilheiros de 2013 a 2024/25, `data/cache/tm-tha-1/`) e as fontes que a revisão usou
-(transfermarkt, Soccerway e Wikipédia th, citadas nas provas do `coleta/tha-1/explicacoes.py`).
+(transfermarkt, Soccerway e Wikipédia th, citadas nas provas do `coleta/tha-1/explicacoes.py`); no fim dos achados em
+parte (25/12/2026): a federação (FAT, site antigo pelo archive.org, `data/cache/fat-tha-1/`), o feed completo do
+Soccerway por temporada (`data/cache/sw-tha-1/`) e a lista de artilheiros por temporada da Wikipédia th.
 
 **Clubes:** 54. Nome atual (ou o último), sem patrocinador. Identidade pela regra D-29 a, pelos artigos dos clubes
 (motivos no `coleta/tha-1/clubes_tha.py`): Buriram United = PEA; Samut Prakan City = Pattaya United = Coke-Bangpra;
@@ -36,7 +38,8 @@ põe um clube em dois jogos no dia. Correções com prova em `coleta/tha-1/expli
 RSSSF (a da Wikipédia em 1997), com o campeão e o vice em cima; 1996/97 com os semifinalistas da fase final em 3º e 4º.
 3 pontos por vitória em todas. Rebaixado: o marcado na tabela da RSSSF e os 13 que ela não marca (redução da liga em
 1996/97 e 2001/02, repescagem; `REBAIXADOS`). Artilheiro: o da lista de campeões da Wikipédia en, nas temporadas em que
-o transfermarkt ou a Wikipédia th dão o mesmo jogador com os mesmos gols (regra D-75). Hora: a da Tailândia (o ogol dá a
+o transfermarkt, a Wikipédia th ou a federação dão o mesmo jogador com os mesmos gols (regra D-75). Customs United de
+2008 com 20 pontos, sem punição (a RSSSF dá 17 sem motivo; THA1-017). Hora: a da Tailândia (o ogol dá a
 de Brasília).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
@@ -85,7 +88,7 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 18 clubes, e fase final dos 4 primeiros (semifinais e final) (jogos incompletos).
 - Jogos: RSSSF.
 - primeira edição da liga, 18 clubes em turno e returno; os 4 primeiros jogaram a fase final (semifinais e final em jogo único) e o Bangkok Bank foi campeão; a RSSSF só tem 43 jogos da fase de liga ("known results") e a tabela (os do bloco "23/25- 1-97" ficam com o dia 23; 2 abandonados, sem resultado, ficam de fora).
-- A tabela da RSSSF não fecha (848 gols marcados e 857 sofridos; a própria RSSSF avisa: "total GD -5 (mistake with RTAF?)"), e a linha do Royal Thai Air Force (14-12-8, 60-50) é igual à do Royal Thai Army; a Wikipédia en e a th dão ao Air Force 48-35 e ao Singha-Thamrongthai 26-101 (a RSSSF, 26-111), números que ficam na classificação (TABELA_CORRIGE; THA1-018), mas também não fecham (836 a 832); a th dá ainda Sinthana 45-53 e Police 51-39 (a RSSSF e a en, 45-45 e 53-39), que ficam como estão (só uma fonte).
+- A tabela da RSSSF não fecha (848 gols marcados e 857 sofridos; a própria RSSSF avisa: "total GD -5 (mistake with RTAF?)"), e a linha do Royal Thai Air Force (14-12-8, 60-50) é igual à do Royal Thai Army; a Wikipédia en e a th dão ao Air Force 48-35 e ao Singha-Thamrongthai 26-101 (a RSSSF, 26-111), números que ficam na classificação (TABELA_CORRIGE; THA1-018), mas também não fecham (836 a 832); a th dá ainda Sinthana 45-53 e Police 51-39 (a RSSSF e a en, 45-45 e 53-39), que ficam como estão (só uma fonte); a tabela da federação (fat.or.th/web/tpl1996.php, arquivo de 25/02/2008), a fonte da en e da th, dá os mesmos números da th e também não fecha (834 marcados e 840 sofridos): nenhuma fonte achada fecha a tabela.
 - TOT x Bangkok Bank (1997-01-08): divergência: a RSSSF dá os dois jogos do par em dias seguidos (TOT 1-1 Bangkok Bank em 08/01 e Bangkok Bank 0-0 TOT em 09/01/1997), e o par ainda se encontra na semifinal; um dos dois pode ser de outra competição; nenhuma outra fonte tem os jogos da fase de liga de 1996/97 (THA1-013).
 - Bangkok Bank x TOT (1997-01-09): divergência: a RSSSF dá os dois jogos do par em dias seguidos (TOT 1-1 Bangkok Bank em 08/01 e Bangkok Bank 0-0 TOT em 09/01/1997), e o par ainda se encontra na semifinal; um dos dois pode ser de outra competição; nenhuma outra fonte tem os jogos da fase de liga de 1996/97 (THA1-013).
 - Port x Rajvithi (1997-01-23): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só ("23/25- 1-97"), e o pacote põe todos no dia 23; o Port tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013).
@@ -101,6 +104,7 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 12 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
 - temporada de 12 clubes, de abril a outubro de 1997; sem os jogos (a RSSSF não tem página e o ogol não tem os jogos): só a tabela da Wikipédia.
+- Artilheiro: Worrawoot Srimaka (Police Tero), 17.
 
 ### 1998
 
@@ -177,7 +181,6 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 16 clubes.
 - Jogos: RSSSF.
-- Customs United: -3 ponto(s) na tabela (RSSSF; 3 pontos a menos na tabela da RSSSF (thai08: 5-5-20 e 17 pontos), sem o motivo; a Wikipédia th dá 20 pontos, sem a punição; motivo não achado).
 - Wikipédia: 240 placares iguais, 0 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Bangkok United: 30 9-8-13 27-36 x 30 9-8-13 28-36.
 - Artilheiro: Anon Sangsanoi (Police Tero), 20.
@@ -205,6 +208,7 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - 9 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Wikipédia: 240 placares iguais, 0 diferentes.
+- Artilheiro: Kengne Ludovick (Samut Prakan City), 17.
 
 ### 2011
 
@@ -225,12 +229,13 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 - Army United x Buriram United: placar da Wikipédia (o ogol dá 0-3).
 - Wikipédia: 305 placares iguais, 1 diferentes.
 - Diferenças: 2011-08-01 Chiangrai United 3-0 Navy (Wikipédia 3-1); tabela RSSSF x Wikipédia, Chonburi: 34 20-9-5 60-30 x 34 20-9-5 58-29; tabela RSSSF x Wikipédia, Port: 34 12-9-13 33-37 x 34 12-9-13 33-38; tabela RSSSF x Wikipédia, Navy: 34 9-6-19 28-52 x 34 9-6-19 28-51; tabela RSSSF x Wikipédia, Sriracha: 34 7-11-16 33-43 x 34 7-11-16 32-43.
+- Artilheiro: Franck Ohandza (Buriram United), 19.
 
 ### 2012
 
 - Formato: pontos corridos, 18 clubes.
 - Jogos: ogol.
-- Police United x BG Pathum United (2012-10-10): divergência: o Soccerway (thai-league-1-2012) dá BG Pathum United 1-3 Police United nesta data; o ogol e a matriz de resultados da Wikipédia en dão o Police United mandante (e o BG mandante no 2-0 de 07/04): fica o do ogol (THA1-007).
+- Police United x BG Pathum United (2012-10-10): divergência: o Soccerway (thai-league-1-2012) dá BG Pathum United 1-3 Police United nesta data, mas dá o BG mandante também no 2-0 de 07/04 (feed completo da temporada, os dois jogos do par com o mesmo mandante); o ogol, a matriz de resultados da Wikipédia en e a da th (ไทยพรีเมียร์ลีก ฤดูกาล 2555: "match_POL_BKG=3–1", "match_BKG_POL=2–0") dão o Police United mandante neste: fica o do ogol (THA1-007).
 - 2 jogos com a rodada da ida trocada com a da volta no ogol: ficam com a do outro jogo.
 - Wikipédia: 306 placares iguais, 0 diferentes.
 - Artilheiro: Cleiton Silva (Police Tero), 24; Teerasil Dangda (Muangthong United), 24.

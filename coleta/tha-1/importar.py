@@ -384,8 +384,9 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
     for i, x in enumerate(ordem, 1):
         notas = [obs_linha.get(x["clube"], "")]
         ajuste = ""
-        if pv and x.get("v") is not None and x["pontos"] is not None and x["pontos"] != pv * x["v"] + x["e"]:
-            ajuste = x["pontos"] - (pv * x["v"] + x["e"])
+        pontos = corrige.get(x["clube"], {}).get("pontos", x["pontos"])   # 2008, Customs (THA1-017)
+        if pv and x.get("v") is not None and pontos is not None and pontos != pv * x["v"] + x["e"]:
+            ajuste = pontos - (pv * x["v"] + x["e"])
             motivo = PUNICOES.get((tp, x["clube"]), "punição ou bônus")   # THA1-017
             r["obs"].append(f"{x['clube']}: {ajuste:+d} ponto(s) na tabela ({r['fonte_tabela']}; {motivo})")
             if (tp, x["clube"]) in PUNICOES:
@@ -395,17 +396,18 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
             caiu = True
             notas.append(rebaixados[x["clube"]])
         gp, gc = x["gp"], x["gc"]
-        if x["clube"] in corrige:   # THA1-018: gols de outra fonte (o tabelas_publicadas fica com os da RSSSF)
-            gp, gc = corrige[x["clube"]]["gp"], corrige[x["clube"]]["gc"]
+        if x["clube"] in corrige:   # THA1-018: gols (ou pontos, THA1-017) de outra fonte (o tabelas_publicadas fica com os da RSSSF)
+            gp, gc = corrige[x["clube"]].get("gp", gp), corrige[x["clube"]].get("gc", gc)
             notas.append(corrige[x["clube"]]["motivo"])
         if (tp, x["clube"]) in SAIDAS:   # THA1-016
             notas.append(SAIDAS[(tp, x["clube"])])
         notas.append(cidade_da_epoca(x["clube"], tp))
         sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else ""
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
-                    "gols_pro": gp, "gols_contra": gc, "pontos": x["pontos"], "ajuste_pontos": ajuste,
+                    "gols_pro": gp, "gols_contra": gc, "pontos": pontos, "ajuste_pontos": ajuste,
                     "situacao": sit, "fonte": r["fonte_tabela"] + (" (com o campeão e o vice da lista em cima)" if camp else "")
-                    + (" e gols da Wikipédia" if x["clube"] in corrige else ""),
+                    + ((" e gols da Wikipédia" if "gp" in corrige[x["clube"]] else " e pontos da Wikipédia")
+                       if x["clube"] in corrige else ""),
                     "observacao": "; ".join(o for o in notas if o)})
     return clf, pub
 
@@ -515,7 +517,8 @@ def main() -> None:
         elif tp in ARTILHEIROS:   # THA1-021 (D-75): o da lista da Wikipédia en, onde uma 2ª fonte confere
             assert of["artilheiros"], tp
             for x in of["artilheiros"]:
-                outra = "transfermarkt" if ARTILHEIROS[tp].startswith("transfermarkt") else "Wikipédia th"
+                outra = ("transfermarkt" if ARTILHEIROS[tp].startswith("transfermarkt") else
+                         "federação (FAT) e Wikipédia th" if ARTILHEIROS[tp].startswith("federação") else "Wikipédia th")
                 ar_l.append(dict(x, temporada=tp, fonte=f"Wikipédia en (lista de campeões), conferido com: {outra}"))
         n_liga = sum(1 for j in jogos if j["fase"] == "Liga")
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]

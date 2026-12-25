@@ -35,7 +35,9 @@ e 2013 em diante; autores dos gols em poucos jogos); ogol (competição "liga-ta
 com a tabela final até 2016 e a matriz de resultados de 2007 a 2016 e de 2025/26, e os artigos dos clubes, em
 `data/coleta/tha-1/wikipedia/`). A ESPN não tem a liga. Desde a revisão de 16/12/2026 (`docs/revisao/tha-1.md`):
 transfermarkt (lista de artilheiros de 2013 a 2024/25, `data/cache/tm-tha-1/`) e as fontes que a revisão usou
-(transfermarkt, Soccerway e Wikipédia th, citadas nas provas do `coleta/tha-1/explicacoes.py`).
+(transfermarkt, Soccerway e Wikipédia th, citadas nas provas do `coleta/tha-1/explicacoes.py`); no fim dos achados em
+parte (25/12/2026): a federação (FAT, site antigo pelo archive.org, `data/cache/fat-tha-1/`), o feed completo do
+Soccerway por temporada (`data/cache/sw-tha-1/`) e a lista de artilheiros por temporada da Wikipédia th.
 
 **Clubes:** {n_cl}. Nome atual (ou o último), sem patrocinador. Identidade pela regra D-29 a, pelos artigos dos clubes
 (motivos no `coleta/tha-1/clubes_tha.py`): Buriram United = PEA; Samut Prakan City = Pattaya United = Coke-Bangpra;
@@ -53,7 +55,8 @@ põe um clube em dois jogos no dia. Correções com prova em `coleta/tha-1/expli
 RSSSF (a da Wikipédia em 1997), com o campeão e o vice em cima; 1996/97 com os semifinalistas da fase final em 3º e 4º.
 3 pontos por vitória em todas. Rebaixado: o marcado na tabela da RSSSF e os 13 que ela não marca (redução da liga em
 1996/97 e 2001/02, repescagem; `REBAIXADOS`). Artilheiro: o da lista de campeões da Wikipédia en, nas temporadas em que
-o transfermarkt ou a Wikipédia th dão o mesmo jogador com os mesmos gols (regra D-75). Hora: a da Tailândia (o ogol dá a
+o transfermarkt, a Wikipédia th ou a federação dão o mesmo jogador com os mesmos gols (regra D-75). Customs United de
+2008 com 20 pontos, sem punição (a RSSSF dá 17 sem motivo; THA1-017). Hora: a da Tailândia (o ogol dá a
 de Brasília).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares

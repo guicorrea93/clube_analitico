@@ -7,7 +7,7 @@
 ],
 "obs": [
 "primeira edição da liga, 18 clubes em turno e returno; os 4 primeiros jogaram a fase final (semifinais e final em jogo único) e o Bangkok Bank foi campeão; a RSSSF só tem 43 jogos da fase de liga (\"known results\") e a tabela (os do bloco \"23/25- 1-97\" ficam com o dia 23; 2 abandonados, sem resultado, ficam de fora)",
-"A tabela da RSSSF não fecha (848 gols marcados e 857 sofridos; a própria RSSSF avisa: \"total GD -5 (mistake with RTAF?)\"), e a linha do Royal Thai Air Force (14-12-8, 60-50) é igual à do Royal Thai Army; a Wikipédia en e a th dão ao Air Force 48-35 e ao Singha-Thamrongthai 26-101 (a RSSSF, 26-111), números que ficam na classificação (TABELA_CORRIGE; THA1-018), mas também não fecham (836 a 832); a th dá ainda Sinthana 45-53 e Police 51-39 (a RSSSF e a en, 45-45 e 53-39), que ficam como estão (só uma fonte)",
+"A tabela da RSSSF não fecha (848 gols marcados e 857 sofridos; a própria RSSSF avisa: \"total GD -5 (mistake with RTAF?)\"), e a linha do Royal Thai Air Force (14-12-8, 60-50) é igual à do Royal Thai Army; a Wikipédia en e a th dão ao Air Force 48-35 e ao Singha-Thamrongthai 26-101 (a RSSSF, 26-111), números que ficam na classificação (TABELA_CORRIGE; THA1-018), mas também não fecham (836 a 832); a th dá ainda Sinthana 45-53 e Police 51-39 (a RSSSF e a en, 45-45 e 53-39), que ficam como estão (só uma fonte); a tabela da federação (fat.or.th/web/tpl1996.php, arquivo de 25/02/2008), a fonte da en e da th, dá os mesmos números da th e também não fecha (834 marcados e 840 sofridos): nenhuma fonte achada fecha a tabela",
 "TOT x Bangkok Bank (1997-01-08): divergência: a RSSSF dá os dois jogos do par em dias seguidos (TOT 1-1 Bangkok Bank em 08/01 e Bangkok Bank 0-0 TOT em 09/01/1997), e o par ainda se encontra na semifinal; um dos dois pode ser de outra competição; nenhuma outra fonte tem os jogos da fase de liga de 1996/97 (THA1-013)",
 "Bangkok Bank x TOT (1997-01-09): divergência: a RSSSF dá os dois jogos do par em dias seguidos (TOT 1-1 Bangkok Bank em 08/01 e Bangkok Bank 0-0 TOT em 09/01/1997), e o par ainda se encontra na semifinal; um dos dois pode ser de outra competição; nenhuma outra fonte tem os jogos da fase de liga de 1996/97 (THA1-013)",
 "Port x Rajvithi (1997-01-23): divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloco só (\"23/25- 1-97\"), e o pacote põe todos no dia 23; o Port tem dois jogos no bloco, um deles deve ser de 25/01 (THA1-013)",
@@ -141,9 +141,7 @@
 "difs": [
 "tabela RSSSF x Wikipédia, Bangkok United: 30 9-8-13 27-36 x 30 9-8-13 28-36"
 ],
-"obs": [
-"Customs United: -3 ponto(s) na tabela (RSSSF; 3 pontos a menos na tabela da RSSSF (thai08: 5-5-20 e 17 pontos), sem o motivo; a Wikipédia th dá 20 pontos, sem a punição; motivo não achado)"
-],
+"obs": [],
 "conf": {
 "Wikipédia": [
 240,
@@ -235,7 +233,7 @@
 "temporada": "2012",
 "difs": [],
 "obs": [
-"Police United x BG Pathum United (2012-10-10): divergência: o Soccerway (thai-league-1-2012) dá BG Pathum United 1-3 Police United nesta data; o ogol e a matriz de resultados da Wikipédia en dão o Police United mandante (e o BG mandante no 2-0 de 07/04): fica o do ogol (THA1-007)",
+"Police United x BG Pathum United (2012-10-10): divergência: o Soccerway (thai-league-1-2012) dá BG Pathum United 1-3 Police United nesta data, mas dá o BG mandante também no 2-0 de 07/04 (feed completo da temporada, os dois jogos do par com o mesmo mandante); o ogol, a matriz de resultados da Wikipédia en e a da th (ไทยพรีเมียร์ลีก ฤดูกาล 2555: \"match_POL_BKG=3–1\", \"match_BKG_POL=2–0\") dão o Police United mandante neste: fica o do ogol (THA1-007)",
 "2 jogos com a rodada da ida trocada com a da volta no ogol: ficam com a do outro jogo"
 ],
 "conf": {
