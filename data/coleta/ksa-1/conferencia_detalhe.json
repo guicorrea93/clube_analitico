@@ -419,7 +419,9 @@
 "tabela, Al-Ettifaq: RSSSF {'jogos': 22, 'vitorias': 8, 'empates': 7, 'derrotas': 7, 'gols_pro': 28, 'gols_contra': 33, 'pontos': 31}, jogos {'jogos': 22, 'vitorias': 8, 'empates': 7, 'derrotas': 7, 'gols_pro': 29, 'gols_contra': 33, 'pontos': 31}",
 "tabela, Al-Taawoun: RSSSF {'jogos': 22, 'vitorias': 3, 'empates': 5, 'derrotas': 14, 'gols_pro': 17, 'gols_contra': 37, 'pontos': 14}, jogos {'jogos': 22, 'vitorias': 3, 'empates': 5, 'derrotas': 14, 'gols_pro': 18, 'gols_contra': 38, 'pontos': 14}"
 ],
-"obs": [],
+"obs": [
+"107 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228)"
+],
 "conf": {},
 "gols_dif": [],
 "fonte_jogos": "RSSSF",
@@ -446,6 +448,8 @@
 "tabela, Al-Wehda de Meca: RSSSF {'jogos': 22, 'vitorias': 6, 'empates': 5, 'derrotas': 11, 'gols_pro': 31, 'gols_contra': 58, 'pontos': 23}, jogos {'jogos': 22, 'vitorias': 6, 'empates': 4, 'derrotas': 12, 'gols_pro': 31, 'gols_contra': 58, 'pontos': 22}"
 ],
 "obs": [
+"78 jogo(s) da rodada de vários dias da RSSSF com o dia do ogol (D-228)",
+"19 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228)",
 "Al-Wehda de Meca: -1 ponto(s) na tabela da RSSSF (punição ou bônus)",
 "Al-Tai: -1 ponto(s) na tabela da RSSSF (punição ou bônus)"
 ],

@@ -1,7 +1,8 @@
 """Jogos e tabelas de cada fonte da liga saudita, já com o nome de exibição dos clubes (clubes_ksa.py), no formato que o
 importar usa.
 
-- rsssf_liga(fim) / rsssf_playoff(fim): jogos da fase de liga e do playoff do título da página da RSSSF do ano;
+- rsssf_liga(fim) / rsssf_playoff(fim): jogos da fase de liga e do playoff do título da página da RSSSF do ano; na
+  rodada de vários dias ("[Oct 15,16]"), "entre" leva o 1º e o último dia (D-228: o importar.py tira a data do pacote);
 - rsssf_tabelas(fim): as tabelas da liga da página (uma por grupo, ou a final), na ordem, sem a do meio do campeonato e
   sem as repetidas;
 - rsssf_artilheiro(fim): o 1º da lista de artilheiros da página, quando há;
@@ -53,7 +54,7 @@ def _jogo(j: dict, fonte: str, fase: str, fim: int) -> dict:
             "rodada": int(rod.group(1)) if rod else None, "fase": fase, "grupo": "", "estadio": None, "publico": None,
             "fonte": fonte, "fonte_id": f"sau{fim}", "autores": j.get("autores", ""), "obs_fonte": j["obs"],
             "perna": j.get("perna"), "secao": j["secao"], "gols": [], "cartoes": [], "obs": [],
-            "awd": j.get("awd", False), "campo": j.get("campo")}
+            "awd": j.get("awd", False), "campo": j.get("campo"), "entre": j.get("entre")}
 
 
 def _data_rsssf(jogos: list[dict], fim: int) -> list[dict]:
@@ -63,7 +64,7 @@ def _data_rsssf(jogos: list[dict], fim: int) -> list[dict]:
         chave = (fim, j["fase"], j["mandante"], j["visitante"])
         d = DATA_RSSSF.get(chave)
         if d:
-            j["data"] = d["data"] or None
+            j["data"], j["entre"] = d["data"] or None, None   # data de outra fonte: não é caso de D-228
             j["obs"].append(("data fora da RSSSF: " if d["data"] else "sem data: ") + d["motivo"])
         c = RSSSF_CORRIGE.get(chave)
         if c:

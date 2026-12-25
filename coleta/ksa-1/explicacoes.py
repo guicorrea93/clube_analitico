@@ -10,6 +10,9 @@
   (gols e pênaltis, já no mando certo), "prorrogacao", "gols" ([(clube, jogador, minuto)] de outra fonte, no lugar dos da página), "estadio", "cidade"
   (todos opcionais), "motivo"}; sem campo a mudar, só a observação com a divergência.
 - EXTRAS: jogos que a página da RSSSF não tem (finais do playoff), por ano em que a temporada termina, com a fonte.
+
+D-228 (25/12/2026) não está aqui: a regra vale para todo jogo da RSSSF em rodada de vários dias (importar.d228; o dia do
+ogol quando ele tem o par e o placar dentro do intervalo, senão sem data). Com data em DATA_RSSSF, não é caso de D-228.
 """
 from __future__ import annotations
 

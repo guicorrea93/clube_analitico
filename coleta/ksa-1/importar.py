@@ -9,6 +9,9 @@
 - Classificação final: o campeão e o vice oficiais em cima; os outros pela ordem da tabela da RSSSF (nos anos de dois
   grupos, por pontos e saldo). Os números são os da tabela da RSSSF (só a fase de liga); quando a RSSSF dá só jogos e
   pontos, ou só a ordem, o resto fica vazio.
+- Datas (D-228, 25/12/2026): jogo da RSSSF em rodada de vários dias ("[Oct 20,21]", 1997/98 e 1999/00) fica sem data,
+  com "data entre ... (a página dá só o intervalo)" na observação, ou com o dia do ogol quando ele tem o mesmo par e
+  placar dentro do intervalo (d228).
 - Conferência: a tabela calculada dos jogos contra a tabela da RSSSF; o campeão e o vice contra a lista oficial; os
   placares contra o ogol e a ESPN.
 
@@ -197,6 +200,39 @@ def pontos_vitoria(tab: list[dict]) -> int | None:
     return None
 
 
+def d228(jogos: list[dict], liga_o: list[dict], r: dict) -> None:
+    """D-228 (25/12/2026): jogo da RSSSF em rodada de vários dias ("Round 2 [Oct 20,21]", "[Oct 27,29,30]"): fica o dia
+    do ogol quando ele tem o mesmo par e placar dentro do intervalo; senão o jogo fica sem data no pacote, com "data entre
+    ... (a página dá só o intervalo)" na observação. O 1º dia fica só por dentro (ordem dos jogos: os ids não mudam)."""
+    og = defaultdict(list)
+    for o in liga_o:
+        og[(o["mandante"], o["visitante"])].append(o)
+    n_og = n_sem = 0
+    for j in jogos:
+        ent = j.get("entre")
+        if not ent or j["fonte"] != "RSSSF":
+            continue
+        d1, d2 = ent
+        nota = F.ler_rsssf.entre(d1, d2)
+        o = next((x for x in og.get((j["mandante"], j["visitante"]), []) if (x["gm"], x["gv"]) == (j["gm"], j["gv"])
+                  and x["data"]), None)
+        if o and d1 <= o["data"] <= d2:
+            j["data_saida"] = o["data"]
+            j["obs"].append("dia do ogol (a RSSSF dá a rodada " + nota[len("data "):].split(" (")[0] + ")")
+            n_og += 1
+        else:
+            j["data_saida"] = None
+            if o:
+                nota = nota[:-1] + f"; o ogol dá {o['data'][8:]}/{o['data'][5:7]}/{o['data'][:4]}, fora desses dias)"
+            j["obs"].append(nota)
+            n_sem += 1
+    if n_og:
+        r["obs"].append(f"{n_og} jogo(s) da rodada de vários dias da RSSSF com o dia do ogol (D-228)")
+    if n_sem:
+        r["obs"].append(f"{n_sem} jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação "
+                        "(a página não dá o dia do jogo; D-228)")
+
+
 # ----------------------------------------------------------------------------------------------------- uma edição
 def edicao(of: dict, finais_copa: list[dict], usadas: set) -> dict:
     fim = of["fim"]
@@ -331,6 +367,7 @@ def edicao(of: dict, finais_copa: list[dict], usadas: set) -> dict:
                 else:
                     r["difs"].append(f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} (ogol {x['gm']}-{x['gv']})")
         r["conf"]["ogol"] = (ok, len(liga) - ok)
+    d228(jogos, liga_o, r)
     # tabela calculada x tabela da RSSSF
     if liga and pv and fim != 1976:
         calc = tabela(liga, pv)
@@ -490,7 +527,8 @@ def main() -> None:
             if j.get("perna"):
                 obs.append("jogo de ida" if j["perna"] == 1 else "jogo de volta")
             pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"],
-                         "data": j["data"], "hora": j["hora"], "mandante": j["mandante"], "visitante": j["visitante"],
+                         "data": j.get("data_saida", j["data"]), "hora": j["hora"], "mandante": j["mandante"],
+                         "visitante": j["visitante"],
                          "gols_mandante": j["gm"], "gols_visitante": j["gv"], "penaltis_mandante": j["pm"],
                          "penaltis_visitante": j["pv"], "resultado_especial": "awd" if j.get("awd") else "",
                          "estadio": j["estadio"], "cidade": j.get("cidade", ""),

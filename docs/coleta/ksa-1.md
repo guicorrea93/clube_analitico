@@ -40,7 +40,10 @@ playoff); nos anos em que a RSSSF dá só jogos e pontos (1977/78-1981/82) ou s�
 Pontos por vitória: 2 até 1992/93, 3 de 1993/94 em diante (tirado das tabelas). `ajuste_pontos`: punições e bônus da
 tabela da RSSSF. Rebaixado: o marcado na tabela da RSSSF. 1957/58-1973/74: campeão e vice da lista oficial; o jogo da final
 da Copa do Rei da RSSSF quando ela tem o mesmo par (o rótulo da temporada às vezes é o anterior). Artilheiro: o da lista da
-página da RSSSF; sem ela, a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+página da RSSSF; sem ela, a soma dos gols com autor quando ao menos 95% dos gols têm autor. Datas (D-228, 25/12/2026):
+jogo da RSSSF em rodada de vários dias ("Round 2 [Oct 20,21]", "[Oct 27,29,30]"; 1997/98 e 1999/00) fica sem data, com
+"data entre ... (a página dá só o intervalo)" na observação (126 jogos), ou com o dia do ogol quando ele tem o mesmo
+par e placar dentro do intervalo (78 jogos de 1999/00; em 13 o dia do ogol não é o 1º do intervalo).
 
 **Conferência:** a tabela calculada dos jogos contra a tabela da RSSSF (jogos, vitórias, empates, derrotas, gols e pontos
 sem o ajuste); os placares da fonte dos jogos contra a outra (RSSSF x ogol) e contra a ESPN; o campeão contra a final do
@@ -363,6 +366,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
 - Formato: pontos corridos, 12 clubes; playoff do título entre os 4 primeiros.
 - Jogos: RSSSF.
+- 107 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 - Diferenças: tabela, Al-Najma de Unaizah: RSSSF {'jogos': 22, 'vitorias': 13, 'empates': 2, 'derrotas': 7, 'gols_pro': 34, 'gols_contra': 28, 'pontos': 41}, jogos {'jogos': 22, 'vitorias': 13, 'empates': 2, 'derrotas': 7, 'gols_pro': 34, 'gols_contra': 29, 'pontos': 41}; tabela, Al-Ahli de Jeddah: RSSSF {'jogos': 22, 'vitorias': 12, 'empates': 2, 'derrotas': 8, 'gols_pro': 38, 'gols_contra': 30, 'pontos': 38}, jogos {'jogos': 22, 'vitorias': 12, 'empates': 2, 'derrotas': 8, 'gols_pro': 39, 'gols_contra': 31, 'pontos': 38}; tabela, Al-Ettifaq: RSSSF {'jogos': 22, 'vitorias': 8, 'empates': 7, 'derrotas': 7, 'gols_pro': 28, 'gols_contra': 33, 'pontos': 31}, jogos {'jogos': 22, 'vitorias': 8, 'empates': 7, 'derrotas': 7, 'gols_pro': 29, 'gols_contra': 33, 'pontos': 31}; tabela, Al-Taawoun: RSSSF {'jogos': 22, 'vitorias': 3, 'empates': 5, 'derrotas': 14, 'gols_pro': 17, 'gols_contra': 37, 'pontos': 14}, jogos {'jogos': 22, 'vitorias': 3, 'empates': 5, 'derrotas': 14, 'gols_pro': 18, 'gols_contra': 38, 'pontos': 14}.
 
 ### 1998/99
@@ -375,6 +379,8 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
 - Formato: pontos corridos, 12 clubes; playoff do título entre os 4 primeiros.
 - Jogos: RSSSF.
+- 78 jogo(s) da rodada de vários dias da RSSSF com o dia do ogol (D-228).
+- 19 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 - Al-Wehda de Meca: -1 ponto(s) na tabela da RSSSF (punição ou bônus).
 - Al-Tai: -1 ponto(s) na tabela da RSSSF (punição ou bônus).
 - ogol: 126 placares iguais, 6 diferentes.

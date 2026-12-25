@@ -6,7 +6,9 @@ Cada página traz, em seções: a tabela final (às vezes por grupo), as rodadas
 leitura é por linha:
 - título de seção: linha sem placar que não é data nem autores ("Round 1", "Playoffs", "Kings Cup 1991/92"...); a seção
   vale para os jogos abaixo, e o que vem depois de uma copa ou de outra divisão não é da liga (ver `da_liga`);
-- data: "[Oct 24]", "Round 1 [Oct 15,16]" (vale a primeira) ou no fim da linha do jogo ("... [Dec 18]", jogo remarcado);
+- data: "[Oct 24]" ou no fim da linha do jogo ("... [Dec 18]", jogo remarcado); intervalo ("Round 1 [Oct 15,16]",
+  "Round 4 [Oct 27,29,30]"): a data é a do 1º dia (ordem dos jogos) e "entre" guarda o 1º e o último (D-228, 25/12/2026:
+  o jogo fica sem data no pacote, com a nota "data entre ...");
 - jogo: "Mandante   2-1  Visitante"; ida e volta numa linha só: "Ahly 0-2 0-0 Ittifaq";
 - autores: a linha de baixo entre colchetes, "[Nasser Eid 55, 61; Idris Adam 85]" (mandante; visitante), com o minuto em
   vários jeitos ("34", "(54')", "45+1", "50pen", "7og", "(og)");
@@ -23,7 +25,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "comum-asia"))
-from datas_rsssf import ano_na_temporada, mes_dia  # noqa: E402
+from datas_rsssf import DATA, MES_RX, ano_na_temporada, mes_dia  # noqa: E402
 
 AQUI = Path(__file__).resolve().parent
 PASTA = AQUI.parent.parent / "data" / "coleta" / "ksa-1" / "rsssf"
@@ -64,6 +66,38 @@ def _data(s: str, fim: int) -> str | None:
     if mes <= 6 and ano == fim:
         _VIROU[0] = True
     return d.isoformat()
+
+
+_OUTRO_DIA = re.compile(r"\s*(?:,|-|&|/)\s*(?:" + MES_RX + r"\.?\s+)?(\d{1,2})(?!\d)", re.I)
+
+
+def _intervalo(s: str, fim: int) -> tuple[str, str] | None:
+    """O 1º e o último dia de "[Oct 15,16]", "[Oct 27,29,30]" ou "[Nov 30, Dec 1]" (D-228, 25/12/2026: o jogo fica sem
+    data, com a nota "data entre ..."); None quando o colchete tem um dia só. Não mexe na virada do ano (_VIROU)."""
+    m = DATA.search(s or "")
+    if not m:
+        return None
+    resto, pos, outros = m.group(3), 0, []
+    while (o := _OUTRO_DIA.match(resto, pos)) and o.end() > pos:
+        outros.append(o)
+        pos = o.end()
+    if not outros or resto[pos:].strip():
+        return None
+    mes1, dia1 = MESES[m.group(1).lower()[:3]], int(m.group(2))
+    mes2 = next((MESES[o.group(1).lower()[:3]] for o in reversed(outros) if o.group(1)), mes1)
+    dia2 = int(outros[-1].group(2))
+    try:
+        d1 = datetime.date(ano_na_temporada(mes1, dia1, fim, _VIROU[0]), mes1, dia1)
+        d2 = datetime.date(ano_na_temporada(mes2, dia2, fim, _VIROU[0] or mes2 <= 6), mes2, dia2)
+    except ValueError:
+        return None
+    return (d1.isoformat(), d2.isoformat()) if d2 > d1 else None
+
+
+def entre(d1: str, d2: str) -> str:
+    """Texto da nota D-228: "data entre 15 e 16/10 (a página dá só o intervalo)"; "30/11 e 01/12" se o mês muda."""
+    dias = f"{int(d1[8:])} e {int(d2[8:])}/{d2[5:7]}" if d1[5:7] == d2[5:7] else f"{d1[8:]}/{d1[5:7]} e {d2[8:]}/{d2[5:7]}"
+    return f"data entre {dias} (a página dá só o intervalo)"
 
 
 def autores(texto_: str, gm: int, gv: int) -> tuple[list, list] | None:
@@ -109,6 +143,7 @@ def pagina(fim: int) -> dict:
     linhas = texto(fim).split("\n")
     tabelas, jogos = [], []
     secao, data, fora, viu_liga = "", None, False, False
+    entre_ = None   # o 1º e o último dia quando a data da rodada é um intervalo (D-228)
     i = 0
     while i < len(linhas):
         linha = linhas[i]
@@ -143,7 +178,8 @@ def pagina(fim: int) -> dict:
             dado = re.search(r"awarded (\d+)-(\d+)", txt)
             campo = re.search(r"originally (\d+)-(\d+)", txt)
             if dado:
-                jogos.append({"secao": secao, "fora": fora, "data": _data(txt, fim) or data, "mandante": a.group(1).strip(),
+                jogos.append({"secao": secao, "fora": fora, "data": _data(txt, fim) or data,
+                              "entre": _intervalo(txt, fim) if _data(txt, fim) else entre_, "mandante": a.group(1).strip(),
                               "visitante": a.group(2).strip(), "obs": txt.strip(" []"), "linha": s, "autores": "",
                               "gm": int(dado.group(1)), "gv": int(dado.group(2)), "awd": True,
                               "campo": (int(campo.group(1)), int(campo.group(2))) if campo else None})
@@ -151,7 +187,9 @@ def pagina(fim: int) -> dict:
             continue
         j = JOGO.match(linha)
         if j and not re.match(r"^\s*\d+\.", linha):
-            d = _data(j.group(7), fim) or data
+            d_linha = _data(j.group(7), fim)
+            d = d_linha or data
+            e_ = _intervalo(j.group(7), fim) if d_linha else entre_
             aut, k = "", i
             while k < len(linhas) and not linhas[k].strip():
                 k += 1
@@ -162,7 +200,7 @@ def pagina(fim: int) -> dict:
                     k += 1
                     aut += " " + linhas[k].strip()
                 i = k + 1
-            base = {"secao": secao, "fora": fora, "data": d, "mandante": j.group(1).strip(), "visitante": j.group(6).strip(),
+            base = {"secao": secao, "fora": fora, "data": d, "entre": e_, "mandante": j.group(1).strip(), "visitante": j.group(6).strip(),
                     "obs": j.group(7).strip(), "linha": s}
             if j.group(4) is not None:   # ida e volta na mesma linha
                 jogos.append(dict(base, gm=int(j.group(2)), gv=int(j.group(3)), autores="", perna=1))
@@ -175,6 +213,7 @@ def pagina(fim: int) -> dict:
         d = _data(s, fim)
         if d:
             data = d
+            entre_ = _intervalo(s, fim)
             cab = re.sub(r"\[[^\]]*\]", "", s).strip()
             if cab and not cab.startswith("["):
                 secao = cab
@@ -184,7 +223,7 @@ def pagina(fim: int) -> dict:
         if len(s) < 70 and not re.search(r"\d+\s*-\s*\d+", s) and not s.startswith(("NB", "(", "*", "-")):
             secao = s
             if re.match(r"(?i)^(round|week|matchday|third place|semi|quarter|final\b|first leg|second leg|playoff)", s):
-                data = None   # seção nova sem data não herda a da anterior (KSA1-002)
+                data = entre_ = None   # seção nova sem data não herda a da anterior (KSA1-002)
             if FORA_DA_LIGA.search(s) and viu_liga:   # nota antes da liga ("... Saudi First Division") não conta
                 fora = True
             elif re.match(r"(?i)^(round|playoff|semi|final|championship|regular|group|saudi league|professional league|"

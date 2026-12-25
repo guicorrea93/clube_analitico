@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import csv
 import json
+import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -60,7 +61,10 @@ playoff); nos anos em que a RSSSF dá só jogos e pontos (1977/78-1981/82) ou s�
 Pontos por vitória: 2 até 1992/93, 3 de 1993/94 em diante (tirado das tabelas). `ajuste_pontos`: punições e bônus da
 tabela da RSSSF. Rebaixado: o marcado na tabela da RSSSF. 1957/58-1973/74: campeão e vice da lista oficial; o jogo da final
 da Copa do Rei da RSSSF quando ela tem o mesmo par (o rótulo da temporada às vezes é o anterior). Artilheiro: o da lista da
-página da RSSSF; sem ela, a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+página da RSSSF; sem ela, a soma dos gols com autor quando ao menos 95% dos gols têm autor. Datas (D-228, 25/12/2026):
+jogo da RSSSF em rodada de vários dias ("Round 2 [Oct 20,21]", "[Oct 27,29,30]"; 1997/98 e 1999/00) fica sem data, com
+"data entre ... (a página dá só o intervalo)" na observação ({n_d228} jogos), ou com o dia do ogol quando ele tem o mesmo
+par e placar dentro do intervalo ({n_d228_ogol} jogos de 1999/00; em {n_d228_outro} o dia do ogol não é o 1º do intervalo).
 
 **Conferência:** a tabela calculada dos jogos contra a tabela da RSSSF (jogos, vitórias, empates, derrotas, gols e pontos
 sem o ajuste); os placares da fonte dos jogos contra a outra (RSSSF x ogol) e contra a ESPN; o campeão contra a final do
@@ -89,7 +93,11 @@ def main() -> None:
     sem = [e["temporada"] for e in ed if not por_temp[e["temporada"]]]
     n_tm = sum(x.get("tm") or 0 for x in det.values())
     n_gtm = sum(1 for g in gols if g["fonte"] == "transfermarkt")
+    n_d228 = sum(1 for p in part if "data entre " in p["observacao"] and not p["data"])
+    ogol_d228 = [p for p in part if "dia do ogol (a RSSSF dá a rodada entre " in p["observacao"]]
+    n_outro = sum(1 for p in ogol_d228 if int(p["data"][8:]) != int(re.search(r"rodada entre (\d+)", p["observacao"]).group(1)))
     out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols), n_c=len(cart), n_tm=n_tm, n_gtm=n_gtm,
+                            n_d228=n_d228, n_d228_ogol=len(ogol_d228), n_d228_outro=n_outro,
                             sem_jogos=f"{len(sem)} ({', '.join(sem)})").strip(), "",
            "| Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |", "|---|---|---|---|---|---|---|---|"]
     cf = {c["temporada"]: c for c in conf}
